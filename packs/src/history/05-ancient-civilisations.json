@@ -18,7 +18,14 @@
     "Ancient Egyptian",
     "Ancient Kemet",
     "Egypt civilisation",
-    "Kemet civilisation"
+    "Kemet civilisation",
+    "Egyptian Empire",
+    "Egypt Empire",
+    "Kingdom of Egypt",
+    "Old Kingdom",
+    "New Kingdom",
+    "Pharaonic Egypt",
+    "Predynastic Egypt"
    ],
    "tier": 1,
    "lore": "Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid."
@@ -35,7 +42,10 @@
     "Roman civilisation",
     "Ancient Roman",
     "Rome civilisation",
-    "Roma Empire"
+    "Roma Empire",
+    "Western Roman Empire",
+    "Roman Kingdom",
+    "SPQR"
    ],
    "tier": 1,
    "lore": "At its height, under Trajan around AD 117, its empire stretched from Britain to Mesopotamia."
@@ -60,7 +70,9 @@
     "Ancient Hellenistic",
     "Ancient Classical Greece",
     "Greece civilisation",
-    "Hellenes civilisation"
+    "Hellenes civilisation",
+    "Hellas",
+    "Greek city-states"
    ],
    "tier": 1,
    "lore": "The Greeks called themselves Hellenes. The name Greek comes from the Romans, who called them Graeci."
@@ -75,7 +87,9 @@
     "Ancient Mayans",
     "Ancient Mayas",
     "Ancient Mayan",
-    "Mayan civilisation"
+    "Mayan civilisation",
+    "Mayan Empire",
+    "Maya Empire"
    ],
    "tier": 1,
    "lore": "The Maya never vanished. Millions of their descendants still speak Mayan languages today."
@@ -128,7 +142,8 @@
     "Ancient Sumerians",
     "Sumerian civilisation",
     "Ancient Sumerian",
-    "Sumer civilisation"
+    "Sumer civilisation",
+    "Sumeria"
    ],
    "tier": 1,
    "lore": "The Sumerians were among the first to write, and their counting in sixties lives on in our minutes and seconds."
@@ -156,7 +171,10 @@
     "Babylonia civilisation",
     "Chaldeans civilisation",
     "Chaldea civilisation",
-    "Neo-Babylonians civilisation"
+    "Neo-Babylonians civilisation",
+    "Old Babylonian",
+    "Old Babylonian Empire",
+    "Neo-Babylonian"
    ],
    "tier": 2
   },
@@ -234,7 +252,16 @@
     "Xia civilisation",
     "Tang civilisation",
     "Song civilisation",
-    "Yuan civilisation"
+    "Yuan civilisation",
+    "Chinese Empire",
+    "Yellow River civilisation",
+    "Yellow River",
+    "Three Kingdoms",
+    "Warring States",
+    "Spring and Autumn",
+    "Sui",
+    "Sui dynasty",
+    "Jin dynasty"
    ],
    "tier": 2
   },
@@ -254,7 +281,10 @@
     "Ancient Harappan",
     "Ancient Meluhha",
     "Ancient Indus",
-    "Meluhha civilisation"
+    "Meluhha civilisation",
+    "Harappa",
+    "Indus River Valley",
+    "Indus River"
    ],
    "tier": 2,
    "lore": "Its cities had covered drains, but its script has never been deciphered."
@@ -273,7 +303,11 @@
     "Ancient Indo-Aryans",
     "India civilisation",
     "Indo-Aryans civilisation",
-    "Ancient Indians"
+    "Ancient Indians",
+    "Vedic",
+    "Vedic culture",
+    "Aryans",
+    "Vedic Aryans"
    ],
    "tier": 2
   },
@@ -287,7 +321,8 @@
     "Ancient Mesopotamians",
     "Ancient Mesopotamian",
     "Mesopotamia civilisation",
-    "Ancient Iraq"
+    "Ancient Iraq",
+    "Iraq"
    ],
    "tier": 2
   },
@@ -301,7 +336,8 @@
     "Ancient Phoenicia",
     "Ancient Phoenician",
     "Phoenicia civilisation",
-    "Ancient Lebanon"
+    "Ancient Lebanon",
+    "Lebanon"
    ],
    "tier": 2,
    "lore": "Their alphabet is the ancestor of the Greek and Latin alphabets, and so of the letters you are reading."
@@ -448,7 +484,10 @@
     "Meroë civilisation",
     "Meroitic civilisation",
     "Napata civilisation",
-    "Ancient Sudan"
+    "Ancient Sudan",
+    "Sudan",
+    "Kushite dynasty",
+    "Black Pharaohs"
    ],
    "tier": 2
   },
@@ -477,7 +516,8 @@
     "Ancient Gallic",
     "Gaul civilisation",
     "Gallic civilisation",
-    "Ancient France"
+    "Ancient France",
+    "France"
    ],
    "tier": 2
   },
@@ -570,7 +610,8 @@
     "Ancient Sassanids",
     "Ancient Sasanians",
     "Sassanids civilisation",
-    "Sasanians civilisation"
+    "Sasanians civilisation",
+    "Sassanian"
    ],
    "tier": 3
   },
@@ -623,7 +664,9 @@
     "Judah civilisation",
     "Judeans civilisation",
     "Judaeans civilisation",
-    "Jews civilisation"
+    "Jews civilisation",
+    "Judea",
+    "Judaea"
    ],
    "tier": 3
   },
@@ -665,7 +708,9 @@
     "Ancient Nabatean",
     "Nabataeans civilisation",
     "Nabataea civilisation",
-    "Nabatean civilisation"
+    "Nabatean civilisation",
+    "Nabatea",
+    "Nabataean Kingdom"
    ],
    "tier": 3,
    "lore": "They carved Petra out of the rock and grew rich on the incense trade."
@@ -695,7 +740,10 @@
     "Ancient Troy",
     "Ancient Trojan",
     "Troy civilisation",
-    "Trojan civilisation"
+    "Trojan civilisation",
+    "Wilusa",
+    "Ilium",
+    "Ilion"
    ],
    "tier": 3
   },
@@ -786,7 +834,12 @@
     "Ancient Heian Japan",
     "Japan civilisation",
     "Japanese civilisation",
-    "Yamato civilisation"
+    "Yamato civilisation",
+    "Heian",
+    "Nara period",
+    "Asuka period",
+    "Kamakura",
+    "Kamakura period"
    ],
    "tier": 3
   },
@@ -798,7 +851,8 @@
     "Ancient Khmer",
     "Khmer civilisation",
     "Ancient Angkor",
-    "Angkor civilisation"
+    "Angkor civilisation",
+    "Angkor Empire"
    ],
    "tier": 3,
    "lore": "Their West Baray, a reservoir at Angkor some 8 km long, was built by hand nearly a thousand years ago."
@@ -819,7 +873,9 @@
     "Aksum civilisation",
     "Axum civilisation",
     "Aksumites civilisation",
-    "Abyssinia civilisation"
+    "Abyssinia civilisation",
+    "Ethiopia",
+    "Ethiopians"
    ],
    "tier": 3
   },
@@ -901,7 +957,8 @@
     "Ancient Songhai",
     "Ancient Songhay",
     "Songhai civilisation",
-    "Songhay civilisation"
+    "Songhay civilisation",
+    "Gao"
    ],
    "tier": 3
   },
@@ -1031,7 +1088,33 @@
     "Ancient Aboriginal Australian",
     "Ancient Indigenous Australians",
     "Ancient First Australians",
-    "Aborigines civilisation"
+    "Aborigines civilisation",
+    "First Nations",
+    "Ancient First Nations",
+    "First Nations people",
+    "First Nations peoples",
+    "First Nations Australians",
+    "First Peoples",
+    "Indigenous peoples",
+    "Indigenous",
+    "Indigenous Australia",
+    "Aboriginal",
+    "Aboriginals",
+    "Aboriginal people",
+    "Aboriginal peoples",
+    "Aboriginal Australia",
+    "Australian Aboriginals",
+    "Australian Aborigines",
+    "Aboriginal and Torres Strait Islander",
+    "Aboriginal and Torres Strait Islanders",
+    "Aboriginal and Torres Strait Islander peoples",
+    "Australia",
+    "Koori",
+    "Koorie",
+    "Kooris",
+    "Murri",
+    "Murris",
+    "Goori"
    ],
    "tier": 3,
    "lore": "Their cultures are among the oldest continuous cultures on Earth, going back at least 50,000 years."
@@ -1051,7 +1134,8 @@
    "aliases": [
     "Easter Islanders",
     "Ancient Rapa Nui",
-    "Rapa Nui civilisation"
+    "Rapa Nui civilisation",
+    "Easter Island"
    ],
    "tier": 3,
    "lore": "On a tiny island far out in the Pacific, they carved nearly a thousand moai statues."
@@ -1081,7 +1165,9 @@
     "Ancient Brythons",
     "Britons civilisation",
     "Brythons civilisation",
-    "Ancient Britain"
+    "Ancient Britain",
+    "Britain",
+    "Britannia"
    ],
    "tier": 3
   },
@@ -1095,7 +1181,9 @@
     "Ancient Germanic tribes",
     "Ancient Germani",
     "Germani civilisation",
-    "Germans civilisation"
+    "Germans civilisation",
+    "Germany",
+    "Germania"
    ],
    "tier": 3
   },
@@ -1134,7 +1222,8 @@
     "Ancient Golden Horde",
     "Ancient Ilkhanate",
     "Mongol civilisation",
-    "Ilkhanate civilisation"
+    "Ilkhanate civilisation",
+    "Mongolia"
    ],
    "tier": 3,
    "lore": "Their empire was the largest contiguous land empire in history."
@@ -1167,7 +1256,10 @@
     "Ancient Saracens",
     "Arab civilisation",
     "Arabians civilisation",
-    "Saracens civilisation"
+    "Saracens civilisation",
+    "Arabia",
+    "Bedouin",
+    "Bedouins"
    ],
    "tier": 3,
    "lore": "The first known mention of Arabs is an Assyrian record of 853 BC naming Gindibu the Arab, who brought 1,000 camels to the battle of Qarqar."
@@ -1491,7 +1583,8 @@
     "Dorian",
     "Ancient Dorians",
     "Ancient Dorian",
-    "Dorian civilisation"
+    "Dorian civilisation",
+    "Doric"
    ],
    "tier": 4
   },
@@ -1511,7 +1604,8 @@
     "Achaean",
     "Ancient Achaeans",
     "Ancient Achaean",
-    "Achaean civilisation"
+    "Achaean civilisation",
+    "Ahhiyawa"
    ],
    "tier": 4
   },
@@ -1613,7 +1707,8 @@
     "Amorite",
     "Ancient Amorites",
     "Ancient Amorite",
-    "Amorite civilisation"
+    "Amorite civilisation",
+    "Amurru"
    ],
    "tier": 4
   },
@@ -1680,7 +1775,8 @@
     "Ancient Ptolemaic Egypt",
     "Ancient Ptolemies",
     "Ptolemaic Egypt civilisation",
-    "Ptolemies civilisation"
+    "Ptolemies civilisation",
+    "Ptolemaic"
    ],
    "tier": 4
   },
@@ -1759,7 +1855,8 @@
    "aliases": [
     "Jomon culture",
     "Ancient Jōmon",
-    "Jōmon civilisation"
+    "Jōmon civilisation",
+    "Jomon Japan"
    ],
    "tier": 4
   },
@@ -1795,7 +1892,8 @@
    "answer": "Silla",
    "aliases": [
     "Ancient Silla",
-    "Silla civilisation"
+    "Silla civilisation",
+    "Unified Silla"
    ],
    "tier": 4
   },
@@ -1873,7 +1971,8 @@
    "answer": "Mapungubwe",
    "aliases": [
     "Ancient Mapungubwe",
-    "Mapungubwe civilisation"
+    "Mapungubwe civilisation",
+    "Bambandyanalo"
    ],
    "tier": 4
   },
@@ -1912,7 +2011,8 @@
     "Ancient Bornu",
     "Kanem civilisation",
     "Kanem-Bornu civilisation",
-    "Bornu civilisation"
+    "Bornu civilisation",
+    "Borno"
    ],
    "tier": 4
   },
@@ -2077,7 +2177,8 @@
    "aliases": [
     "Mississippian culture",
     "Ancient Mississippians",
-    "Mississippians civilisation"
+    "Mississippians civilisation",
+    "Cahokia"
    ],
    "tier": 4
   },
@@ -2112,7 +2213,9 @@
    "answer": "Māori",
    "aliases": [
     "Ancient Māori",
-    "Māori civilisation"
+    "Māori civilisation",
+    "New Zealand",
+    "Aotearoa"
    ],
    "tier": 4
   },
@@ -2120,7 +2223,8 @@
    "answer": "Ancient Hawaiians",
    "aliases": [
     "Hawaiians",
-    "Hawaiians civilisation"
+    "Hawaiians civilisation",
+    "Hawaii"
    ],
    "tier": 4
   },
@@ -2376,7 +2480,12 @@
     "Ancient Sinhalese",
     "Ancient Sinhala",
     "Sinhalese civilisation",
-    "Sinhala civilisation"
+    "Sinhala civilisation",
+    "Sri Lanka",
+    "Ceylon",
+    "Anuradhapura",
+    "Polonnaruwa",
+    "Kingdom of Polonnaruwa"
    ],
    "tier": 4,
    "lore": "The Mahavamsa chronicle says Prince Vijaya founded the first Sinhalese kingdom in 543 BC, a date that belongs to legend."
@@ -2427,7 +2536,8 @@
    "answer": "Sarmatians",
    "aliases": [
     "Ancient Sarmatians",
-    "Sarmatians civilisation"
+    "Sarmatians civilisation",
+    "Sarmatia"
    ],
    "tier": 4
   },
@@ -2558,7 +2668,8 @@
    "answer": "Galatians",
    "aliases": [
     "Ancient Galatians",
-    "Galatians civilisation"
+    "Galatians civilisation",
+    "Galatia"
    ],
    "tier": 4,
    "lore": "Celts who settled in central Anatolia; St Paul wrote them a letter."
@@ -2661,6 +2772,66 @@
     "Nahua civilisation"
    ],
    "tier": 4
+  },
+  {
+   "answer": "Eora",
+   "aliases": [
+    "Eora Nation",
+    "Gadigal",
+    "Cadigal",
+    "Cammeraygal",
+    "Gamaragal"
+   ],
+   "tier": 4,
+   "lore": "The people of the Sydney coast. Their name is thought to mean simply 'here', or 'from this place'."
+  },
+  {
+   "answer": "Dharug",
+   "aliases": [
+    "Darug",
+    "Dharuk",
+    "Daruk"
+   ],
+   "tier": 4,
+   "lore": "The people of the Sydney basin, from Parramatta to the Blue Mountains."
+  },
+  {
+   "answer": "Wiradjuri",
+   "aliases": [
+    "Wiradyuri"
+   ],
+   "tier": 4,
+   "lore": "The people of the three rivers, the Macquarie, the Lachlan and the Murrumbidgee: the largest nation in New South Wales."
+  },
+  {
+   "answer": "Yolngu",
+   "aliases": [
+    "Yolŋu",
+    "Yolngu people"
+   ],
+   "tier": 4,
+   "lore": "The people of north-east Arnhem Land, who traded with Makassan sailors from Indonesia well before the British came."
+  },
+  {
+   "answer": "Noongar",
+   "aliases": [
+    "Nyungar",
+    "Nyoongar",
+    "Nyoongah",
+    "Nyungah"
+   ],
+   "tier": 4,
+   "lore": "The people of Australia's south-west corner, who count six seasons in the year."
+  },
+  {
+   "answer": "Bantu peoples",
+   "aliases": [
+    "Bantu",
+    "Bantus",
+    "Bantu expansion"
+   ],
+   "tier": 4,
+   "lore": "Their slow spread from West Africa, over some three thousand years, carried farming, iron and a family of languages across half a continent."
   },
   {
    "answer": "Angles",
@@ -2889,7 +3060,9 @@
    "aliases": [
     "Bell Beaker culture",
     "Beaker folk",
-    "Ancient Beaker folk"
+    "Ancient Beaker folk",
+    "Bell Beaker",
+    "Beaker people"
    ],
    "tier": 5
   },
@@ -3008,7 +3181,9 @@
     "Ancient Edomites",
     "Ancient Edom",
     "Edomites civilisation",
-    "Edom civilisation"
+    "Edom civilisation",
+    "Idumea",
+    "Idumaeans"
    ],
    "tier": 5
   },
@@ -3072,7 +3247,9 @@
     "BMAC",
     "Bactria-Margiana",
     "Ancient Bactria-Margiana",
-    "Bactria-Margiana civilisation"
+    "Bactria-Margiana civilisation",
+    "Oxus",
+    "Margiana"
    ],
    "tier": 5
   },
@@ -3104,7 +3281,8 @@
     "Pandya",
     "Ancient Pandyas",
     "Ancient Pandya",
-    "Pandya civilisation"
+    "Pandya civilisation",
+    "Pandyan"
    ],
    "tier": 5
   },
@@ -3174,6 +3352,10 @@
   },
   {
    "answer": "Pagan Kingdom",
+   "aliases": [
+    "Pagan",
+    "Bagan"
+   ],
    "tier": 5
   },
   {
@@ -3191,7 +3373,9 @@
     "Tibetans",
     "Ancient Tibet",
     "Ancient Tibetans",
-    "Tibetans civilisation"
+    "Tibetans civilisation",
+    "Tibet",
+    "Tubo"
    ],
    "tier": 5
   },
@@ -3207,7 +3391,8 @@
    "answer": "Igbo-Ukwu",
    "aliases": [
     "Ancient Igbo-Ukwu",
-    "Igbo-Ukwu civilisation"
+    "Igbo-Ukwu civilisation",
+    "Igbo"
    ],
    "tier": 5
   },
@@ -3306,6 +3491,9 @@
   },
   {
    "answer": "Valdivia culture",
+   "aliases": [
+    "Valdivia"
+   ],
    "tier": 5
   },
   {
@@ -3338,14 +3526,23 @@
   },
   {
    "answer": "Poverty Point culture",
+   "aliases": [
+    "Poverty Point"
+   ],
    "tier": 5
   },
   {
    "answer": "Fremont culture",
+   "aliases": [
+    "Fremont"
+   ],
    "tier": 5
   },
   {
    "answer": "Dorset culture",
+   "aliases": [
+    "Dorset"
+   ],
    "tier": 5
   },
   {
@@ -3363,7 +3560,9 @@
    "aliases": [
     "Saudeleur dynasty",
     "Ancient Saudeleur",
-    "Saudeleur civilisation"
+    "Saudeleur civilisation",
+    "Nan Madol",
+    "Pohnpei"
    ],
    "tier": 5
   },
@@ -3372,7 +3571,11 @@
    "aliases": [
     "Tui Tonga Empire",
     "Ancient Tu'i Tonga",
-    "Tu'i Tonga civilisation"
+    "Tu'i Tonga civilisation",
+    "Tonga",
+    "Tongan Empire",
+    "Tongans",
+    "Tongan maritime empire"
    ],
    "tier": 5
   },
@@ -3776,7 +3979,8 @@
     "Liao dynasty",
     "Ancient Khitans",
     "Ancient Khitan",
-    "Khitan civilisation"
+    "Khitan civilisation",
+    "Liao"
    ],
    "tier": 5,
    "lore": "Their name gave medieval Europe its word for China: Cathay."
@@ -3970,7 +4174,8 @@
     "Mon people",
     "Mon kingdoms",
     "Ancient Mon",
-    "Mon civilisation"
+    "Mon civilisation",
+    "Thaton"
    ],
    "tier": 5
   },
@@ -4291,7 +4496,8 @@
    "answer": "Samaritans",
    "aliases": [
     "Ancient Samaritans",
-    "Samaritans civilisation"
+    "Samaritans civilisation",
+    "Samaria"
    ],
    "tier": 5
   },
@@ -4487,13 +4693,944 @@
   },
   {
    "answer": "Torres Strait Islanders",
+   "aliases": [
+    "Meriam",
+    "Meriam people",
+    "Murray Islanders"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Arrernte",
+   "aliases": [
+    "Aranda",
+    "Arunta"
+   ],
+   "tier": 5,
+   "lore": "The people of Mparntwe, the place the maps call Alice Springs."
+  },
+  {
+   "answer": "Anangu",
+   "aliases": [
+    "Pitjantjatjara",
+    "Yankunytjatjara"
+   ],
+   "tier": 5,
+   "lore": "Keepers of Uluru and Kata Tjuta."
+  },
+  {
+   "answer": "Gunditjmara",
+   "aliases": [
+    "Budj Bim"
+   ],
+   "tier": 5,
+   "lore": "At Budj Bim in Victoria they built stone channels and traps to farm eels at least 6,600 years ago, before the pyramids."
+  },
+  {
+   "answer": "Kamilaroi",
+   "aliases": [
+    "Gamilaraay",
+    "Gomeroi",
+    "Gamilaroi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kulin",
+   "aliases": [
+    "Kulin Nation"
+   ],
+   "tier": 5,
+   "lore": "An alliance of five nations around Port Phillip, where Melbourne now stands."
+  },
+  {
+   "answer": "Wurundjeri",
+   "aliases": [
+    "Woiwurrung"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bunurong",
+   "aliases": [
+    "Boon Wurrung"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wathaurong",
+   "aliases": [
+    "Wadawurrung"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bundjalung",
+   "aliases": [
+    "Bunjalung"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yuin",
+   "tier": 5
+  },
+  {
+   "answer": "Tharawal",
+   "aliases": [
+    "Dharawal"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Guringai",
+   "aliases": [
+    "Kuringgai"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Awabakal",
+   "tier": 5
+  },
+  {
+   "answer": "Darkinjung",
+   "aliases": [
+    "Darkinyung"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wonnarua",
+   "tier": 5
+  },
+  {
+   "answer": "Gumbaynggirr",
+   "aliases": [
+    "Gumbaingirr"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dunghutti",
+   "aliases": [
+    "Dhanggati",
+    "Thunghutti"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Biripi",
+   "aliases": [
+    "Birpai"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Worimi",
+   "tier": 5
+  },
+  {
+   "answer": "Ngunnawal",
+   "aliases": [
+    "Ngunawal"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kaurna",
+   "tier": 5,
+   "lore": "The people of the Adelaide Plains."
+  },
+  {
+   "answer": "Ngarrindjeri",
+   "tier": 5
+  },
+  {
+   "answer": "Palawa",
+   "aliases": [
+    "Tasmanian Aboriginals",
+    "Aboriginal Tasmanians",
+    "Tasmanian Aborigines"
+   ],
+   "tier": 5,
+   "lore": "The Aboriginal people of Tasmania, cut off from the mainland when the seas rose about 12,000 years ago."
+  },
+  {
+   "answer": "Larrakia",
+   "tier": 5
+  },
+  {
+   "answer": "Tiwi",
+   "aliases": [
+    "Tiwi Islanders"
+   ],
+   "tier": 5,
+   "lore": "The islanders of Bathurst and Melville, north of Darwin, famed for their carved burial poles."
+  },
+  {
+   "answer": "Yawuru",
+   "tier": 5
+  },
+  {
+   "answer": "Martu",
+   "tier": 5
+  },
+  {
+   "answer": "Warlpiri",
+   "aliases": [
+    "Walpiri"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Luritja",
+   "tier": 5
+  },
+  {
+   "answer": "Kuku Yalanji",
+   "tier": 5
+  },
+  {
+   "answer": "Yidinji",
+   "tier": 5
+  },
+  {
+   "answer": "Turrbal",
+   "tier": 5
+  },
+  {
+   "answer": "Jagera",
+   "aliases": [
+    "Yuggera"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Quandamooka",
+   "tier": 5,
+   "lore": "The people of Moreton Bay and its sand islands."
+  },
+  {
+   "answer": "Wik",
+   "aliases": [
+    "Wik peoples"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kalkadoon",
+   "aliases": [
+    "Kalkatungu"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Barkindji",
+   "aliases": [
+    "Paakantyi",
+    "Barkandji"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ngemba",
+   "aliases": [
+    "Brewarrina fish traps"
+   ],
+   "tier": 5,
+   "lore": "Keepers of the Brewarrina fish traps on the Barwon River, said to be among the oldest things built by human hands."
+  },
+  {
+   "answer": "Yorta Yorta",
+   "tier": 5
+  },
+  {
+   "answer": "Gunaikurnai",
+   "aliases": [
+    "Gunai",
+    "Kurnai"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Samoans",
+   "aliases": [
+    "Samoa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fijians",
+   "aliases": [
+    "Fiji"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Micronesians",
+   "aliases": [
+    "Micronesia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Melanesians",
+   "aliases": [
+    "Melanesia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Papuans",
+   "aliases": [
+    "Papua New Guinea",
+    "New Guinea",
+    "Papua",
+    "Kuk",
+    "Kuk Swamp"
+   ],
+   "tier": 5,
+   "lore": "At Kuk Swamp in the New Guinea highlands, people were draining land to grow taro and bananas some 7,000 years ago."
+  },
+  {
+   "answer": "Yapese Empire",
+   "aliases": [
+    "Yap",
+    "Yapese"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tahitians",
+   "aliases": [
+    "Tahiti"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Marquesans",
+   "aliases": [
+    "Marquesas"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Thebans",
+   "aliases": [
+    "Thebes"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Corinthians",
+   "aliases": [
+    "Corinth"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Syracusans",
+   "aliases": [
+    "Syracuse"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Magna Graecia",
+   "tier": 5
+  },
+  {
+   "answer": "Bosporan Kingdom",
+   "aliases": [
+    "Bosporans",
+    "Cimmerian Bosporus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pontus",
+   "aliases": [
+    "Kingdom of Pontus",
+    "Pontic Kingdom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pergamon",
+   "aliases": [
+    "Pergamum",
+    "Attalids",
+    "Attalid Kingdom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bithynia",
+   "aliases": [
+    "Bithynians"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cappadocia",
+   "aliases": [
+    "Cappadocians"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Commagene",
+   "tier": 5
+  },
+  {
+   "answer": "Hasmoneans",
+   "aliases": [
+    "Hasmonean dynasty",
+    "Hasmonean Kingdom",
+    "Maccabees"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mari",
+   "tier": 5,
+   "lore": "A city-state on the Euphrates. Its palace archive of some 20,000 clay tablets survived because Hammurabi burned the place down."
+  },
+  {
+   "answer": "Yamhad",
+   "tier": 5
+  },
+  {
+   "answer": "Qatna",
+   "tier": 5
+  },
+  {
+   "answer": "Kizzuwatna",
+   "tier": 5
+  },
+  {
+   "answer": "Neo-Hittite states",
+   "aliases": [
+    "Neo-Hittites",
+    "Syro-Hittite states",
+    "Syro-Hittites"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Paphlagonians",
+   "aliases": [
+    "Paphlagonia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tabal",
+   "tier": 5
+  },
+  {
+   "answer": "Mushki",
+   "tier": 5
+  },
+  {
+   "answer": "Mannaeans",
+   "aliases": [
+    "Mannea",
+    "Mannai"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lullubi",
+   "tier": 5
+  },
+  {
+   "answer": "Midianites",
+   "tier": 5
+  },
+  {
+   "answer": "Qedarites",
+   "aliases": [
+    "Qedar",
+    "Kedar",
+    "Kedarites"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Awsan",
+   "tier": 5
+  },
+  {
+   "answer": "Gerrha",
+   "tier": 5
+  },
+  {
+   "answer": "Kindah",
+   "aliases": [
+    "Kingdom of Kinda"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tanukhids",
+   "aliases": [
+    "Tanukh"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Salihids",
+   "tier": 5
+  },
+  {
+   "answer": "Caucasian Albania",
+   "tier": 5
+  },
+  {
+   "answer": "Gaetuli",
+   "aliases": [
+    "Gaetulians"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Meshwesh",
+   "tier": 5
+  },
+  {
+   "answer": "Cyrene",
+   "aliases": [
+    "Cyrenaica"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Medjay",
+   "tier": 5
+  },
+  {
+   "answer": "C-Group culture",
+   "aliases": [
+    "C-Group"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "A-Group culture",
+   "aliases": [
+    "A-Group"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pan-Grave culture",
+   "aliases": [
+    "Pan-Grave"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Capsian culture",
+   "aliases": [
+    "Capsian"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tasian culture",
+   "aliases": [
+    "Tasian"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Merimde culture",
+   "aliases": [
+    "Merimde"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Faiyum A culture",
+   "aliases": [
+    "Faiyum culture",
+    "Fayum culture",
+    "Faiyum"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Maadi culture",
+   "aliases": [
+    "Buto-Maadi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Indo-Parthians",
+   "aliases": [
+    "Indo-Parthian Kingdom",
+    "Gondopharids"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Western Satraps",
+   "aliases": [
+    "Western Kshatrapas"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nanda Empire",
+   "aliases": [
+    "Nandas",
+    "Nanda dynasty"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shunga Empire",
+   "aliases": [
+    "Shungas",
+    "Shunga dynasty"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kanva dynasty",
+   "aliases": [
+    "Kanvas"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vakatakas",
+   "aliases": [
+    "Vakataka"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kadambas",
+   "aliases": [
+    "Kadamba"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Western Gangas",
+   "aliases": [
+    "Ganga dynasty",
+    "Gangas",
+    "Western Ganga dynasty"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sena dynasty",
+   "tier": 5
+  },
+  {
+   "answer": "Pushyabhuti dynasty",
+   "aliases": [
+    "Pushyabhutis",
+    "Vardhana dynasty",
+    "Empire of Harsha",
+    "Harsha's empire"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kambojas",
+   "tier": 5
+  },
+  {
+   "answer": "Dravidians",
+   "tier": 5
+  },
+  {
+   "answer": "Mehrgarh",
+   "tier": 5
+  },
+  {
+   "answer": "Wusun",
+   "tier": 5
+  },
+  {
+   "answer": "Kangju",
+   "tier": 5
+  },
+  {
+   "answer": "Dayuan",
+   "tier": 5
+  },
+  {
+   "answer": "Rouran",
+   "aliases": [
+    "Rouran Khaganate",
+    "Juan-juan"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tatars",
+   "aliases": [
+    "Tartars"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kipchaks",
+   "aliases": [
+    "Cumans",
+    "Polovtsians",
+    "Cuman-Kipchaks"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pechenegs",
+   "tier": 5
+  },
+  {
+   "answer": "Chagatai Khanate",
+   "aliases": [
+    "Chagatai"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bulgars",
+   "aliases": [
+    "Volga Bulgars",
+    "Old Great Bulgaria"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Avars",
+   "aliases": [
+    "Pannonian Avars",
+    "Avar Khaganate"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yamatai",
+   "tier": 5,
+   "lore": "Queen Himiko's realm, known only from Chinese chronicles. Japan still argues over where it stood."
+  },
+  {
+   "answer": "Ryukyu Kingdom",
+   "aliases": [
+    "Ryukyu",
+    "Ryukyuans"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Emishi",
+   "tier": 5
+  },
+  {
+   "answer": "Tamna",
+   "tier": 5
+  },
+  {
+   "answer": "Zhangzhung",
+   "tier": 5
+  },
+  {
+   "answer": "Lan Xang",
+   "tier": 5
+  },
+  {
+   "answer": "Lan Na",
+   "tier": 5
+  },
+  {
+   "answer": "Hariphunchai",
+   "tier": 5
+  },
+  {
+   "answer": "Tambralinga",
+   "tier": 5
+  },
+  {
+   "answer": "Langkasuka",
+   "tier": 5
+  },
+  {
+   "answer": "Kedah Tua",
+   "aliases": [
+    "Old Kedah",
+    "Kedah",
+    "Bujang Valley"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tarumanagara",
+   "aliases": [
+    "Taruma"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Singhasari",
+   "aliases": [
+    "Singosari"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kediri",
+   "aliases": [
+    "Kediri Kingdom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sunda Kingdom",
+   "aliases": [
+    "Sunda"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kutai",
+   "aliases": [
+    "Kutai Martadipura"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kalingga Kingdom",
+   "aliases": [
+    "Kalingga",
+    "Holing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bali Kingdom",
+   "aliases": [
+    "Bali"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tondo",
+   "tier": 5
+  },
+  {
+   "answer": "Butuan",
+   "tier": 5
+  },
+  {
+   "answer": "Sa Huỳnh culture",
+   "aliases": [
+    "Sa Huynh"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lima culture",
+   "tier": 5
+  },
+  {
+   "answer": "Djenné-Djenno",
+   "aliases": [
+    "Jenne-Jeno",
+    "Djenne",
+    "Jenne"
+   ],
+   "tier": 5,
+   "lore": "One of the oldest cities south of the Sahara: it throve on the Niger a thousand years before Timbuktu."
+  },
+  {
+   "answer": "Tichitt culture",
+   "aliases": [
+    "Tichitt",
+    "Dhar Tichitt"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Takrur",
+   "aliases": [
+    "Tekrur"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bonoman",
+   "aliases": [
+    "Bono state"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nri",
+   "aliases": [
+    "Kingdom of Nri"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hadza",
+   "tier": 5
+  },
+  {
+   "answer": "Pygmy peoples",
+   "aliases": [
+    "Pygmies",
+    "Mbuti",
+    "Twa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Urewe culture",
+   "aliases": [
+    "Urewe"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Thulamela",
+   "tier": 5
+  },
+  {
+   "answer": "Ingombe Ilede",
+   "tier": 5
+  },
+  {
+   "answer": "Leopard's Kopje",
+   "tier": 5
+  },
+  {
+   "answer": "Toutswe",
+   "tier": 5
+  },
+  {
+   "answer": "Khami",
+   "aliases": [
+    "Butua",
+    "Kingdom of Butua",
+    "Torwa"
+   ],
    "tier": 5
   },
   {
    "answer": "Garamantes",
    "aliases": [
     "Ancient Garamantes",
-    "Garamantes civilisation"
+    "Garamantes civilisation",
+    "Garamantian"
    ],
    "tier": 6,
    "lore": "A Saharan people of southern Libya who dug underground channels to tap water from beneath the desert."
@@ -4506,7 +5643,9 @@
     "Nuraghi",
     "Ancient Nuragic",
     "Ancient Nuraghi",
-    "Nuraghi civilisation"
+    "Nuraghi civilisation",
+    "Nuraghe",
+    "Ancient Sardinia"
    ],
    "tier": 6,
    "lore": "Bronze Age Sardinians who left thousands of stone towers, the nuraghi, across their island."
@@ -4585,7 +5724,19 @@
     "Asante civilisation",
     "Dahomey civilisation",
     "Zulu civilisation",
-    "Comanche civilisation"
+    "Comanche civilisation",
+    "British Empire",
+    "Spanish Empire",
+    "Portuguese Empire",
+    "Russian Empire",
+    "Conquistadors",
+    "Kievan Rus",
+    "Kyivan Rus",
+    "Rus",
+    "Soviet Union",
+    "USSR",
+    "United States",
+    "USA"
    ],
    "reason": "Too late to count as ancient."
   },
@@ -4595,7 +5746,20 @@
     "Pharaoh",
     "Ancient Pharaohs",
     "Ancient Pharaoh",
-    "Pharaoh civilisation"
+    "Pharaoh civilisation",
+    "Alexander the Great",
+    "Julius Caesar",
+    "Caesar",
+    "Cleopatra",
+    "Tutankhamun",
+    "King Tut",
+    "Genghis Khan",
+    "Ramses",
+    "Hammurabi",
+    "Nebuchadnezzar",
+    "Qin Shi Huang",
+    "Tamerlane",
+    "Queen of Sheba"
    ],
    "reason": "Rulers, not a civilisation. Name the land they ruled."
   },
@@ -4652,15 +5816,12 @@
    "answer": "Native Americans",
    "aliases": [
     "American Indians",
-    "First Nations",
-    "Indigenous peoples",
     "Pre-Columbian",
     "Mesoamericans",
     "Plains Indians",
     "Indians of the Americas",
     "Ancient Native Americans",
     "Ancient American Indians",
-    "Ancient First Nations",
     "Ancient Pre-Columbian",
     "Ancient Mesoamericans",
     "Ancient Plains Indians",
@@ -4750,7 +5911,15 @@
     "Hyperborea civilisation",
     "Hyperboreans civilisation",
     "Amazons civilisation",
-    "Agartha civilisation"
+    "Agartha civilisation",
+    "Shangri-La",
+    "Camelot",
+    "Avalon",
+    "Shambhala",
+    "Lyonesse",
+    "Tartaria",
+    "Tartarian Empire",
+    "Kumari Kandam"
    ],
    "reason": "A legend, not a real civilisation."
   },
@@ -4906,7 +6075,15 @@
     "Cuzco civilisation",
     "Timbuktu civilisation",
     "Jericho civilisation",
-    "Palmyra civilisation"
+    "Palmyra civilisation",
+    "Memphis",
+    "Alexandria",
+    "Luxor",
+    "Jerusalem",
+    "Delphi",
+    "Olympia",
+    "Ephesus",
+    "Constantinople"
    ],
    "reason": "A city rather than a civilisation. Name the people who built it."
   },
@@ -4993,7 +6170,17 @@
     "Ancient Sphinx",
     "Ancient Great Sphinx",
     "Pyramids civilisation",
-    "Sphinx civilisation"
+    "Sphinx civilisation",
+    "Great Wall of China",
+    "Great Wall",
+    "Colosseum",
+    "Parthenon",
+    "Acropolis",
+    "Terracotta Army",
+    "Nazca Lines",
+    "Hanging Gardens",
+    "Hanging Gardens of Babylon",
+    "Borobudur"
    ],
    "reason": "A monument, not a civilisation. Name the people who built it."
   },
@@ -5039,9 +6226,39 @@
     "Ancient Asians",
     "African civilisation",
     "European civilisation",
-    "Asian civilisation"
+    "Asian civilisation",
+    "Fertile Crescent",
+    "Cradle of civilisation",
+    "Cradle of civilization",
+    "Levant",
+    "Near East",
+    "Middle East",
+    "Anatolia",
+    "Asia Minor",
+    "Africa",
+    "Europe",
+    "Mediterranean",
+    "Italy",
+    "Spain",
+    "Russia",
+    "Thailand",
+    "Cambodia",
+    "Indonesia",
+    "Vietnam",
+    "Malaysia",
+    "Myanmar",
+    "Nigeria",
+    "Morocco",
+    "Algeria",
+    "Tunisia",
+    "Ireland",
+    "Scotland"
    ],
    "reason": "Many peoples lived there. Name one of them."
+  },
+  {
+   "answer": "Dinosaurs",
+   "reason": "They ruled the Earth for far longer, but built nothing."
   }
  ],
  "section": "World history",

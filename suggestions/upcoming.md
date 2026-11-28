@@ -94,13 +94,13 @@ Each day's dive has seven questions, the same for every player on that local dat
 
 ## Wednesday, 9 December 2026
 
-1. [Name a book of the Bible.](questions/bible-books.md) (`bible-books`, 77 answers so far)
-2. [Name a poison.](questions/poisons.md) (`poisons`, 393 answers so far)
-3. [Name an ancient civilisation.](questions/ancient-civilisations.md) (`ancient-civilisations`, 399 answers so far)
-4. [Name a Greek island.](questions/greek-islands.md) (`greek-islands`, 134 answers so far)
-5. [Name a punctuation mark.](questions/punctuation-marks.md) (`punctuation-marks`, 85 answers so far)
-6. [Name a god of the Aztecs, the Maya or the Inca.](questions/mesoamerican-gods.md) (`mesoamerican-gods`, 179 answers so far)
-7. [Name a weapon from before the age of gunpowder.](questions/weapons.md) (`weapons`, 321 answers so far)
+1. [Name a book of the Bible.](questions/bible-books.md) (`bible-books`, 82 answers so far)
+2. [Name a poison.](questions/poisons.md) (`poisons`, 430 answers so far)
+3. [Name an ancient civilisation.](questions/ancient-civilisations.md) (`ancient-civilisations`, 552 answers so far)
+4. [Name a Greek island.](questions/greek-islands.md) (`greek-islands`, 151 answers so far)
+5. [Name a punctuation mark.](questions/punctuation-marks.md) (`punctuation-marks`, 122 answers so far)
+6. [Name a god of the Aztecs, the Maya or the Inca.](questions/mesoamerican-gods.md) (`mesoamerican-gods`, 230 answers so far)
+7. [Name a weapon from before the age of gunpowder.](questions/weapons.md) (`weapons`, 383 answers so far)
 
 ## Thursday, 10 December 2026
 

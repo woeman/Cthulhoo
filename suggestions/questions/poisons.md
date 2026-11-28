@@ -6,37 +6,37 @@ Rules: Any poison, toxin, venom or poison gas, natural or man-made. Poisonous pl
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (393 answers)
+## Accepted now (430 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (11)
 
-- Arsenic — Arsenic trioxide | White arsenic | As2O3 | Arsenous oxide | Arsenic poisoning | Inheritance powder | Poudre de succession
+- Arsenic — Arsenic trioxide | White arsenic | As2O3 | Arsenous oxide | Arsenic poisoning | Inheritance powder | Poudre de succession | Arsenic and Old Lace
 - Cyanide — Potassium cyanide | Sodium cyanide | KCN | NaCN | Cyanide pill | Cyanide capsule | Cyanide poisoning
 - Strychnine — Strychnine poisoning
 - Hemlock — Poison hemlock | Conium | Conium maculatum | Hemlock poisoning
-- Deadly nightshade — Belladonna | Nightshade | Atropa belladonna | Dwale | Deadly nightshade poisoning
+- Deadly nightshade — Belladonna | Nightshade | Atropa belladonna | Dwale | Deadly nightshade poisoning | Deadly nightshade berries | Nightshade berries | Belladonna berries
 - Ricin — Ricin poisoning
-- Carbon monoxide — CO | Carbon monoxide poisoning | Coal gas | Town gas
+- Carbon monoxide — CO | Carbon monoxide poisoning | Coal gas | Town gas | Car exhaust | Exhaust fumes | Car fumes | Exhaust
 - Mercury — Quicksilver | Mercury poisoning | Mercury vapour | Mercury vapor
-- Lead — Lead paint | Lead poisoning
-- Rat poison — Rodenticide | Rat bait
+- Lead — Lead paint | Lead poisoning | Lead pipes | Lead pipe
+- Rat poison — Rodenticide | Rat bait | Ratsak | Ratsack | Rat killer | Rat pellets | Mouse bait | Mouse poison | Mice poison | Mouse killer | Rodent bait
 - Snake venom — Snake | Snakebite | Snake poison
 
 ### Tier 2: common (30)
 
 - Polonium — Polonium-210 | Po-210 | Polonium poisoning
-- Thallium — Thallium poisoning | Thallium sulfate | Thallium sulphate
+- Thallium — Thallium poisoning | Thallium sulfate | Thallium sulphate | Thall-Rat
 - Sarin — Sarin gas | GB | Sarin poisoning
 - VX — VX nerve agent | VX gas | VX poisoning
 - Novichok — Novichok agent | A-234 | Novichok poisoning | A-232 | A-230
-- Mustard gas — Sulfur mustard | Sulphur mustard | Yperite | Mustard agent | Mustard gas poisoning
-- Chlorine — Chlorine gas | Chlorine poisoning
-- Hydrogen cyanide — Prussic acid | Hydrocyanic acid | HCN | Zyklon B | Hydrogen cyanide poisoning
+- Mustard gas — Sulfur mustard | Sulphur mustard | Yperite | Mustard agent | Mustard gas poisoning | Mustard
+- Chlorine — Chlorine gas | Chlorine poisoning | Pool chlorine
+- Hydrogen cyanide — Prussic acid | Hydrocyanic acid | HCN | Zyklon B | Hydrogen cyanide poisoning | Cyanide gas
 - Botulinum toxin — Botulinum | Botox | Botulism | Botulin | Botulism toxin | Botulinum neurotoxin | Botulinum toxin poisoning
-- Tetrodotoxin — TTX | Fugu | Fugu poison | Pufferfish | Pufferfish poison | Blowfish | Blue-ringed octopus | Tetrodotoxin poisoning | Rough-skinned newt | Newt | Taricha
-- Curare — Curare poisoning
+- Tetrodotoxin — TTX | Fugu | Fugu poison | Pufferfish | Pufferfish poison | Blowfish | Blue-ringed octopus | Tetrodotoxin poisoning | Rough-skinned newt | Newt | Taricha | Toadfish | Toado | Toadie | Blowie | Blue ring octopus | Blue ringed | Blue ring
+- Curare — Curare poisoning | Arrow poison | Poison arrow | Poisoned arrow | Dart poison
 - Digitalis — Digitalin | Digitalis poisoning
 - Foxglove — Digitalis purpurea | Foxglove poisoning
 - Wolfsbane — Aconite | Monkshood | Aconitum | Queen of poisons | Devil's helmet | Wolfsbane poisoning
@@ -45,15 +45,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Death cap — Death cap mushroom | Amanita phalloides | Death cap poisoning | Amanita
 - Mandrake — Mandragora | Mandrake root | Mandrake poisoning
 - Atropine — Atropine poisoning
-- Bleach — Sodium hypochlorite | Chlorine bleach | Bleach poisoning
-- Ethylene glycol — Antifreeze | Ethylene glycol poisoning | Glycol
+- Bleach — Sodium hypochlorite | Chlorine bleach | Bleach poisoning | Domestos | White King
+- Ethylene glycol — Antifreeze | Ethylene glycol poisoning | Glycol | Coolant | Radiator fluid | Radiator coolant | Engine coolant
 - DDT — Dichlorodiphenyltrichloroethane | DDT poisoning
 - Weedkiller — Herbicide
-- Insecticide — Bug spray | Fly spray
+- Insecticide — Bug spray | Fly spray | Mortein | Baygon | Insect spray | Cockroach spray | Roach spray | Cockroach bait | Surface spray | Sheep dip | Flea powder
 - Warfarin — Warfarin poisoning
 - Poison ivy — Toxicodendron radicans | Poison ivy poisoning
 - Scorpion venom — Scorpion | Scorpion sting | Deathstalker | Deathstalker scorpion | Bark scorpion | Arizona bark scorpion | Fat-tailed scorpion | Indian red scorpion
-- Spider venom — Spider | Spider bite | Tarantula
+- Spider venom — Spider | Spider bite | Tarantula | White-tailed spider | White tail spider | White tail | Huntsman | Huntsman spider | Wolf spider | Trapdoor spider | Daddy long legs
 - Bee venom — Bee | Bee sting | Apitoxin | Honeybee venom | Honey bee
 - Pesticide
 
@@ -64,7 +64,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tabun — GA | Tabun poisoning
 - Soman — GD | Soman poisoning
 - Hydrogen sulfide — Hydrogen sulphide | H2S | Hydrogen sulfide poisoning
-- Methanol — Wood alcohol | Methyl alcohol | Methanol poisoning
+- Methanol — Wood alcohol | Methyl alcohol | Methanol poisoning | Windscreen washer fluid | Windshield washer fluid | Washer fluid
 - Paraquat — Paraquat poisoning
 - Agent Orange — Agent Orange poisoning
 - Dioxin — TCDD | Dioxins | Doxin | Dioxin poisoning
@@ -75,7 +75,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Antimony — Antimony poisoning
 - Plutonium — Plutonium poisoning
 - Fentanyl — Fentanyl poisoning
-- Ethanol — Alcohol | Ethyl alcohol | Ethanol poisoning
+- Ethanol — Alcohol | Ethyl alcohol | Ethanol poisoning | Booze | Grog | Liquor | Hand sanitiser | Hand sanitizer
 - Aconitine — Aconitine poisoning
 - Coniine — Coniine poisoning
 - Digoxin — Digoxin poisoning
@@ -89,8 +89,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Aflatoxin — Aflatoxin poisoning
 - Amatoxin — Amanitin | Alpha-amanitin | Amatoxin poisoning
 - Abrin — Abrin poisoning
-- Batrachotoxin — Batracotoxin | Poison dart frog | Poison dart frog poison | Dart frog | Poison frog | Golden poison frog | Pitohui | Hooded pitohui | Batrachotoxin poisoning
-- Saxitoxin — STX | Paralytic shellfish poison | Saxitoxin poisoning
+- Batrachotoxin — Batracotoxin | Poison dart frog | Poison dart frog poison | Dart frog | Poison frog | Golden poison frog | Pitohui | Hooded pitohui | Batrachotoxin poisoning | Poison arrow frog | Arrow frog
+- Saxitoxin — STX | Paralytic shellfish poison | Saxitoxin poisoning | Shellfish poisoning | Paralytic shellfish poisoning | PSP | Shellfish toxin
 - Tetanus toxin — Tetanospasmin | Tetanus | Tetanus toxin poisoning
 - Anthrax toxin — Anthrax | Anthrax toxin poisoning
 - Fly agaric — Amanita muscaria | Fly amanita | Fly agaric poisoning
@@ -103,19 +103,19 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lily of the valley — Convallaria | Lily of the valley poisoning
 - Laburnum — Golden chain tree | Golden rain | Laburnum poisoning
 - Poison oak — Poison oak poisoning
-- Tobacco — Tobacco plant | Nicotiana | Tobacco poisoning
-- Cobra venom — Cobra | King cobra | King cobra venom | Spitting cobra | Egyptian cobra | Asp | Indian cobra
+- Tobacco — Tobacco plant | Nicotiana | Tobacco poisoning | Cigarettes | Ciggies | Durries | Cigarette smoke | Tobacco smoke | Smoking | Cigars
+- Cobra venom — Cobra | King cobra | King cobra venom | Spitting cobra | Egyptian cobra | Asp | Indian cobra | Cleopatra's asp
 - Black mamba venom — Black mamba | Mamba | Mamba venom | Green mamba
 - Rattlesnake venom — Rattlesnake | Rattler | Diamondback | Western diamondback
 - Black widow venom — Black widow | Black widow spider | Black widow bite
-- Wasp venom — Wasp | Wasp sting | Hornet | Hornet venom | Asian giant hornet | Murder hornet | Northern giant hornet
+- Wasp venom — Wasp | Wasp sting | Hornet | Hornet venom | Asian giant hornet | Murder hornet | Northern giant hornet | European wasp | Paper wasp
 - Jellyfish venom — Jellyfish | Jellyfish sting
-- Box jellyfish venom — Box jellyfish | Sea wasp | Irukandji | Irukandji jellyfish | Chironex
+- Box jellyfish venom — Box jellyfish | Sea wasp | Irukandji | Irukandji jellyfish | Chironex | Stinger | Marine stinger | Marine stingers
 - Stonefish venom — Stonefish
 
-### Tier 4: obscure (113)
+### Tier 4: obscure (116)
 
-- Ammonia — Ammonia poisoning
+- Ammonia — Ammonia poisoning | Cloudy ammonia
 - Arsine — Arsine poisoning
 - Phosphine — Phosphine poisoning
 - Beryllium — Beryllium poisoning
@@ -123,7 +123,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Uranium — Uranium poisoning
 - Radium — Radium poisoning
 - Hexavalent chromium — Chromium-6 | Chromium VI | Hexavalent chromium poisoning
-- Fluorine — Fluorine poisoning
+- Fluorine — Fluorine poisoning | Fluoride | Sodium fluoride
 - Dimethylmercury — Dimethylmercury poisoning
 - Methylmercury — Methylmercury poisoning
 - Tetraethyl lead — Leaded petrol | Leaded gasoline | TEL | Tetraethyl lead poisoning
@@ -131,8 +131,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Paris green — Emerald green | Copper acetoarsenite | Paris green poisoning
 - Benzene — Benzene poisoning
 - Carbon tetrachloride — Carbon tetrachloride poisoning
-- Diethylene glycol — Diethylene glycol poisoning
-- Caustic soda — Lye | Sodium hydroxide | Drain cleaner | Caustic soda poisoning | Oven cleaner
+- Diethylene glycol — Diethylene glycol poisoning | Brake fluid
+- Caustic soda — Lye | Sodium hydroxide | Drain cleaner | Caustic soda poisoning | Oven cleaner | Drano | Draino
 - Hydrofluoric acid — Hydrogen fluoride | Hydrofluoric acid poisoning
 - Sodium azide — Sodium azide poisoning
 - Cyclosarin — GF | Cyclosarin poisoning
@@ -143,11 +143,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Parathion — Parathion poisoning
 - Malathion — Malathion poisoning
 - Rotenone — Rotenone poisoning
-- Brodifacoum — Brodifacoum poisoning
+- Brodifacoum — Brodifacoum poisoning | Talon
 - Zinc phosphide — Zinc phosphide poisoning
 - Aluminium phosphide — Aluminum phosphide | Phostoxin | Aluminium phosphide poisoning
-- Sodium fluoroacetate — 1080 | Compound 1080 | Fluoroacetate | Sodium fluoroacetate poisoning
-- Metaldehyde — Slug pellets | Metaldehyde poisoning
+- Sodium fluoroacetate — 1080 | Compound 1080 | Fluoroacetate | Sodium fluoroacetate poisoning | Fox bait | Dingo bait | Wild dog bait
+- Metaldehyde — Slug pellets | Metaldehyde poisoning | Snail bait | Snail pellets | Snail killer | Slug bait | Slug killer
 - Diphtheria toxin — Diphtheria | Diphtheria toxin poisoning
 - Cholera toxin — Cholera | Cholera toxin poisoning
 - Shiga toxin — Shiga toxin poisoning
@@ -173,7 +173,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ciguatoxin — Ciguatera | Ciguatoxin poisoning
 - Domoic acid — Amnesic shellfish poison | Domoic acid poisoning
 - Palytoxin — Palytoxin poisoning
-- Conotoxin — Cone snail | Cone snail venom | Cone shell | Conotoxin poisoning
+- Conotoxin — Cone snail | Cone snail venom | Cone shell | Conotoxin poisoning | Cone shells
 - Melittin — Melittin poisoning
 - Latrotoxin — Alpha-latrotoxin | Latrotoxin poisoning
 - Bungarotoxin — Alpha-bungarotoxin | Bungarotoxin poisoning
@@ -188,11 +188,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rhododendron — Azalea | Rhododendron poisoning
 - Mistletoe — Mistletoe poisoning
 - Poison sumac — Poison sumac poisoning
-- Strychnine tree — Nux vomica | Strychnos nux-vomica | Poison nut | Strychnine tree poisoning
+- Strychnine tree — Nux vomica | Strychnos nux-vomica | Poison nut | Strychnine tree poisoning | Strychnos
 - Ackee — Akee | Unripe ackee | Ackee poisoning
 - Cassava — Manioc | Bitter cassava | Cassava poisoning
 - Manchineel — Manchineel tree | Beach apple | Little apple of death | Manzanilla de la muerte | Hippomane mancinella | Manchineel poisoning
-- Gympie-gympie — Stinging tree | Dendrocnide moroides | Gympie-gympie poisoning
+- Gympie-gympie — Stinging tree | Dendrocnide moroides | Gympie-gympie poisoning | Gympie stinger | Gympie | Suicide plant | Giant stinging tree
 - Giant hogweed — Hogweed | Heracleum mantegazzianum | Giant hogweed poisoning
 - Hellebore — Christmas rose | Helleborus | Lenten rose | Black hellebore | Hellebore poisoning
 - White snakeroot — Snakeroot | Ageratina altissima | White snakeroot poisoning
@@ -207,10 +207,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Redback venom — Redback | Redback spider
 - Funnel-web venom — Funnel-web spider | Funnel-web | Sydney funnel-web | Atracotoxin
 - Brown recluse venom — Brown recluse | Recluse spider | Violin spider
-- Stingray venom — Stingray
+- Stingray venom — Stingray | Stingray barb
 - Hydrochloric acid — Muriatic acid | Spirit of salt | Spirits of salt | Brick acid | Hydrochloric acid poisoning
 - Sulfuric acid — Sulphuric acid | Battery acid | Oil of vitriol | Vitriol | Sulfuric acid poisoning
-- Pepper spray — Capsaicin | OC spray | Mace | Pepper spray poisoning
+- Pepper spray — Capsaicin | OC spray | Mace | Pepper spray poisoning | Capsicum spray
 - Morphine — Diamorphine | Heroin | Morphine poisoning
 - Opium — Laudanum | Opium poppy | Poppy | Papaver somniferum | Opium poisoning
 - Lilies — Lily | Easter lily | Tiger lily | Lilium | Lilies poisoning
@@ -223,13 +223,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Xylitol — Xylitol poisoning
 - Magic mushrooms — Liberty cap | Psilocybin | Psilocybin mushrooms | Psilocybe | Magic mushrooms poisoning
 - Petrol — Gasoline | Petrol poisoning
-- Kerosene — Paraffin | Paraffin oil | Lamp oil | Kerosene poisoning
+- Kerosene — Paraffin | Paraffin oil | Lamp oil | Kerosene poisoning | Kero
 - Turpentine — Turps | Turpentine poisoning
-- Methylated spirits — Meths | Methylated spirit | Denatured alcohol | Methylated spirits poisoning
+- Methylated spirits — Meths | Methylated spirit | Denatured alcohol | Methylated spirits poisoning | Metho
 - Mothballs — Naphthalene | Paradichlorobenzene | Mothballs poisoning
-- Ant venom — Ant | Ants | Ant sting | Fire ant | Fire ants | Bullet ant | Solenopsin | Poneratoxin
+- Ant venom — Ant | Ants | Ant sting | Fire ant | Fire ants | Bullet ant | Solenopsin | Poneratoxin | Jack jumper | Jack jumper ant | Jumping jack | Jumper ant | Bull ant | Bulldog ant
+- Cocaine — Crack | Crack cocaine
+- Methamphetamine — Meth | Crystal meth | Ice | Amphetamine | Amphetamines | Speed
+- MDMA — Ecstasy | Pingers
 
-### Tier 5: expert (183)
+### Tier 5: expert (217)
 
 - Osmium tetroxide — Osmium tetroxide poisoning
 - Nickel carbonyl — Nickel carbonyl poisoning
@@ -249,7 +252,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Nitrogen dioxide — Nitrogen dioxide poisoning
 - Ozone — Ozone poisoning
 - Sulfur dioxide — Sulphur dioxide | Sulfur dioxide poisoning
-- Carbon dioxide — Carbon dioxide poisoning
+- Carbon dioxide — Carbon dioxide poisoning | CO2
 - Chloramine — Chloramine poisoning | Chloramine gas | Chloramines | Bleach and ammonia
 - Ethylene oxide — Ethylene oxide poisoning
 - Methyl isocyanate — Methyl isocyanate poisoning
@@ -295,7 +298,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Caffeine — Caffeine poisoning
 - Pertussis toxin — Pertussis toxin poisoning
 - Staphylococcal enterotoxin B — SEB | Staphylococcal enterotoxin B poisoning
-- Microcystin — Microcystin poisoning
+- Microcystin — Microcystin poisoning | Blue-green algae | Cyanobacteria | Cyanotoxin | Algal bloom | Toxic algae
 - Anatoxin-a — Very Fast Death Factor | Anatoxin-a poisoning
 - Ochratoxin — Ochratoxin poisoning
 - Patulin — Patulin poisoning
@@ -335,7 +338,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fool's funnel — Clitocybe rivulosa | Fool's funnel poisoning
 - Poison fire coral — Podostroma cornu-damae | Trichoderma cornu-damae | Poison fire coral poisoning
 - Woody nightshade — Bittersweet | Bittersweet nightshade | Solanum dulcamara | Woody nightshade poisoning
-- Black nightshade — Solanum nigrum | Black nightshade poisoning
+- Black nightshade — Solanum nigrum | Black nightshade poisoning | Blackberry nightshade
 - Lords-and-ladies — Cuckoo pint | Arum maculatum | Wild arum | Lords-and-ladies poisoning
 - Larkspur — Delphinium | Larkspur poisoning
 - White hellebore — Veratrum | Veratrum album | False hellebore | White hellebore poisoning
@@ -352,35 +355,35 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pokeweed — Pokeberry | Pokeweed poisoning
 - Jerusalem cherry — Jerusalem cherry poisoning
 - Dieffenbachia — Dumb cane | Dieffenbachia poisoning
-- Sago palm — Cycad | Sago palm poisoning
+- Sago palm — Cycad | Sago palm poisoning | Macrozamia | Burrawang | Zamia | Zamia palm | Cycads
 - Tutu — Tutu poisoning
 - Bracken — Bracken poisoning
 - Spurge — Euphorbia | Sun spurge | Spurge poisoning
 - Horse chestnut — Conker | Conkers | Horse chestnut poisoning
 - Boomslang venom — Boomslang
 - Tiger snake venom — Tiger snake
-- Brown snake venom — Brown snake | Eastern brown snake
-- Death adder venom — Death adder
+- Brown snake venom — Brown snake | Eastern brown snake | Eastern brown | Common brown snake | Dugite | Gwardar | Western brown snake | Western brown
+- Death adder venom — Death adder | Deaf adder
 - Fer-de-lance venom — Fer-de-lance
 - Bushmaster venom — Bushmaster
 - Copperhead venom — Copperhead
 - Cottonmouth venom — Cottonmouth | Water moccasin
 - Coral snake venom — Coral snake
 - Wandering spider venom — Brazilian wandering spider | Wandering spider | Banana spider | Phoneutria
-- Portuguese man o' war venom — Portuguese man o' war | Man o' war | Bluebottle
+- Portuguese man o' war venom — Portuguese man o' war | Man o' war | Bluebottle | Bluebottles
 - Lionfish venom — Lionfish
 - Weever fish venom — Weever fish | Weever
-- Platypus venom — Platypus
+- Platypus venom — Platypus | Platypus spur
 - Gila monster venom — Gila monster | Beaded lizard | Mexican beaded lizard
 - Komodo dragon venom — Komodo dragon
-- Centipede venom — Centipede
+- Centipede venom — Centipede | Giant centipede
 - Solenodon venom — Solenodon
 - Nitric acid — Aqua fortis | Nitric acid poisoning
 - Grapes — Raisins | Sultanas | Currants | Grapes poisoning
-- White spirit — Mineral spirits | Paint thinner | White spirit poisoning
-- Camphor — Camphor poisoning | Camphorated oil
-- Laundry pods — Laundry capsules | Detergent pods | Liquitabs | Tide pods | Laundry pods poisoning
-- Butane — Lighter gas | Lighter refill | Butane poisoning
+- White spirit — Mineral spirits | Paint thinner | White spirit poisoning | Thinners | Paint thinners
+- Camphor — Camphor poisoning | Camphorated oil | Camphor laurel
+- Laundry pods — Laundry capsules | Detergent pods | Liquitabs | Tide pods | Laundry pods poisoning | Dishwasher tablets | Dishwasher pods | Dishwasher powder | Dishwasher detergent | Laundry detergent | Washing powder | Detergent
+- Butane — Lighter gas | Lighter refill | Butane poisoning | Lighter fluid
 - Toluene — Toluene poisoning
 - Caesium-137 — Cesium-137 | Caesium | Cesium | Radiocaesium | Caesium-137 poisoning
 - Strontium-90 — Radiostrontium | Strontium-90 poisoning
@@ -407,13 +410,47 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Deadly dapperling — Lepiota | Deadly dapperling poisoning
 - Angel's wings — Pleurocybella porrigens | Angel's wings poisoning
 - Shrew venom — Shrew | Short-tailed shrew | Water shrew
-- Caterpillar venom — Puss caterpillar | Lonomia | Oak processionary caterpillar
+- Caterpillar venom — Puss caterpillar | Lonomia | Oak processionary caterpillar | Hairy caterpillar | Itchy grub | Itchy grubs | Processionary caterpillar
 - Sea urchin venom — Sea urchin | Flower urchin
 - Samandarin — Fire salamander | Salamander | Salamander poison | Samandarin poisoning
 - Aqua Tofana — Acqua Tofana | Aqua Toffana | Aqua Tofana poisoning
 - Cantarella — La Cantarella | Cantarella poisoning
 - Calomel — Mercurous chloride | Calomel poisoning
 - Cinnabar — Vermilion | Mercury sulfide | Mercuric sulfide | Cinnabar poisoning
+- Mulga snake venom — Mulga snake | King brown | King brown snake | Mulga
+- Red-bellied black snake venom — Red-bellied black snake | Red belly black snake | Red-bellied black | Red belly black | Red belly | Black snake
+- Paralysis tick venom — Paralysis tick | Tick | Tick bite | Tick venom | Tick toxin | Tick paralysis | Holocyclotoxin | Ixodes holocyclus | Bush tick | Scrub tick | Dog tick
+- Mouse spider venom — Mouse spider | Missulena
+- Crown-of-thorns starfish venom — Crown-of-thorns starfish | Crown of thorns
+- Moreton Bay chestnut — Black bean | Castanospermum | Castanospermine
+- Nardoo
+- Finger cherry
+- Gastrolobium — Poison pea | Poison peas | Heart-leaf poison bush | Heartleaf poison | York Road poison | Box poison | Poison bush
+- Paterson's curse — Patterson's curse | Salvation Jane | Riverina bluebell
+- Ghost fungus — Ghost mushroom | Omphalotus nidiformis
+- White cedar — Cape lilac | Chinaberry | Melia azedarach | White cedar berries
+- Rhus tree — Rhus | Wax tree | Japanese wax tree
+- Mother of millions — Bryophyllum
+- Arum lily — Calla lily | Zantedeschia
+- Hydrangea — Hydrangeas
+- Macadamia nuts — Macadamia | Macadamias
+- Onions — Onion | Garlic | Chives | Leeks
+- Avocado — Avocados | Persin
+- Melamine
+- Formic acid — Methanoic acid
+- Potassium chloride — KCl
+- Acetone — Nail polish remover | Nail varnish remover | Propanone
+- Bromine
+- Iodine
+- Selenium
+- Tributyltin — TBT | Organotin
+- Hydrogen peroxide — Peroxide
+- Borax — Sodium borate
+- Pindone
+- Eucalyptus oil — Eucalyptus | Eucalyptol | Cineole | Eucalyptus leaves | Gum leaves
+- Tea tree oil — Ti tree oil | Melaleuca oil
+- Diesel
+- Barbiturates — Barbiturate | Pentobarbital | Pentobarbitone | Nembutal | Phenobarbital | Phenobarbitone | Veronal | Barbital | Barbitone | Sodium thiopental | Thiopental
 
 ### Tier 6: rare jackpots (3)
 
@@ -421,7 +458,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Slow loris venom — Slow loris | Loris
 - Upas tree — Upas | Antiaris toxicaria | Antiaris | Upas tree poisoning
 
-## Refused on purpose (24)
+## Refused on purpose (28)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -430,7 +467,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Venom | Venoms — "Whose venom? Name the animal or its toxin."
 - Poison gas | Gas | Toxic gas | Poisonous gas — "Many gases are poisonous. Name one."
 - Poisonous mushroom | Toadstool | Poisonous fungus | Mushroom | Poisonous plant | Poisonous berries | Berries — "That covers a great many. Name one."
-- Paracetamol | Acetaminophen | Tylenol | Calpol | Panadol | Aspirin | Ibuprofen | Insulin — "A medicine, safe at the right dose, though an overdose is dangerous."
+- Paracetamol | Acetaminophen | Tylenol | Calpol | Panadol | Aspirin | Ibuprofen | Insulin | Sleeping pills | Sleeping tablets | Xanax | Temazepam | Nurofen | Antibiotics | Penicillin | Cough medicine | Cough syrup | Medicine | Medication | Painkillers | Tablets | Pills — "A medicine, safe at the right dose, though an overdose is dangerous."
 - Water | H2O — "Paracelsus said the dose makes the poison, but water still isn't counted as one."
 - Asbestos — "Deadly to breathe in, but its fibres do the harm; it isn't a poison."
 - Radiation | Radioactivity | Nuclear radiation | Gamma rays — "Harmful energy, not a substance. Name a radioactive poison instead."
@@ -449,3 +486,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Stinging nettle | Nettle | Nettles | Stinging nettles — "It stings, but it won't poison you. Its young leaves make a fair soup."
 - Chromium — "Most chromium is harmless. Only one form of it is a poison, and you'd have to name it."
 - Natural gas | Propane | Mains gas — "It can suffocate or explode, but it isn't poisonous. Old coal gas was, for its carbon monoxide."
+- Silica gel | Silica gel sachet | Silica gel packet | Silica beads — "The sachet says DO NOT EAT, but the beads are harmless. The warning is about choking."
+- Python | Carpet python | Diamond python | Boa | Boa constrictor | Anaconda | Constrictor — "No venom at all. A python squeezes."
+- Sugar | Junk food | Fast food — "Bad for you by the bagful, but not a poison."
+- The Strangler | Tears of Lys | Manticore venom | Sweetsleep | Essence of Nightshade | Widow's Blood — "Fiction: one of the poisons of Game of Thrones."
