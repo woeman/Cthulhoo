@@ -12,7 +12,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 1: what most people say (15)
 
-- Roger Federer — Fed | FedEx | King Roger | Fedrer | Feder | Roger | Federer
+- Roger Federer — Fed | FedEx | King Roger | Fedrer | Feder | Roger | Federer | Fed Express | Swiss Maestro
 - Rafael Nadal — Rafa | Rafa Nadal | King of Clay | Nadal
 - Novak Djokovic — Nole | Djoker | Novak Djokovich | Novak | Djokovic
 - Andy Murray — Sir Andy Murray | Muzza | Murray
@@ -34,7 +34,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Virginia Wade — Wade
 - Chris Evert — Chris Evert Lloyd | Chrissie Evert | Chrissie | Christine Evert | Evert
 - Billie Jean King — Billie Jean | BJK | Billie Jean Moffitt | Billie Jean Moffitt King | King
-- Boris Becker — Boom Boom Becker | Becker
+- Boris Becker — Boom Boom Becker | Becker | Boom Boom
 - Jimmy Connors — Jimbo | Jimmy Conners | Connors
 - Ivan Lendl — Lendl
 - Stefan Edberg — Edberg
@@ -42,7 +42,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rod Laver — Rocket Rod | The Rocket | Laver
 - Arthur Ashe — Ashe
 - Margaret Court — Margaret Smith Court | Margaret Smith | Court
-- Evonne Goolagong — Evonne Goolagong Cawley | Evonne Cawley | Goolagong | Cawley
+- Evonne Goolagong — Evonne Goolagong Cawley | Evonne Cawley | Goolagong | Cawley | Goolagong Cawley
 - Maria Sharapova — Masha Sharapova | Sharapova
 - Monica Seles — Seles
 - Martina Hingis — Swiss Miss | Hingis
@@ -51,13 +51,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Coco Gauff — Coco | Cori Gauff | Gauff
 - Naomi Osaka — Osaka
 - Ashleigh Barty — Ash Barty | Barty
-- Kim Clijsters — Clijsters
+- Kim Clijsters — Clijsters | Aussie Kim
 - Justine Henin — Justine Henin-Hardenne | Henin
 - Stan Wawrinka — Stanislas Wawrinka | Stanimal | Stan the Man | Wawrinka
-- Lleyton Hewitt — Rusty Hewitt | Hewitt
+- Lleyton Hewitt — Rusty Hewitt | Hewitt | Rusty
 - Andy Roddick — Roddick
 - Goran Ivanišević — Ivanišević
-- Pat Cash — Cash
+- Pat Cash — Cash | Patrick Cash
 - Daniil Medvedev — Medvedev
 - Elena Rybakina — Rybakina
 - Lindsay Davenport — Davenport
@@ -83,7 +83,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Carlos Moyá — Moyá
 - Juan Carlos Ferrero — JC Ferrero | Ferrero
 - Thomas Muster — Muster
-- Ken Rosewall — Muscles Rosewall | Rosewall
+- Ken Rosewall — Muscles Rosewall | Rosewall | Muscles
 - Roy Emerson — Emerson
 - John Newcombe — Newk | Newcombe
 - Lew Hoad — Hoad
@@ -181,13 +181,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mervyn Rose — Rose
 - Ken McGregor — McGregor
 - Nicola Pietrangeli — Pietrangeli
-- Bill Bowrey
-- Richard Sears — Sears
+- Bill Bowrey — William Bowrey
+- Richard Sears — Sears | Dick Sears
 - Iva Majoli — Majoli
 - Anastasia Myskina — Myskina
 - Mima Jaušovec — Jaušovec
 - Virginia Ruzici — Ruzici
-- Chris O'Neil — O'Neil
+- Chris O'Neil — O'Neil | Christine O'Neil
 - Barbara Jordan — Jordan
 - Kerry Melville Reid — Kerry Reid | Kerry Melville | Melville
 - Nancy Richey — Nancy Richey Gunter | Richey
@@ -237,7 +237,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bob Falkenburg — Falkenburg
 - Henry Slocum — Slocum
 - Oliver Campbell — Campbell
-- Robert Wrenn — Wrenn
+- Robert Wrenn — Wrenn | Bob Wrenn
 - Fred Hovey — Hovey
 - Malcolm Whitman — Whitman
 - William Larned — Bill Larned | Larned
@@ -366,7 +366,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lottie Dod — Charlotte Dod | Dod
 - Spencer Gore
 
-## Refused on purpose (51)
+## Refused on purpose (59)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -380,7 +380,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Taylor Fritz | Fritz — "Runner-up at the 2024 US Open, but no title."
 - Ben Shelton | Shelton — "Runner-up at the 2026 US Open, but no title yet."
 - Flavio Cobolli | Cobolli — "Runner-up at the 2026 French Open, but no title yet."
-- Jack Draper | Draper | Holger Rune | Andrey Rublev | Grigor Dimitrov | Hubert Hurkacz | Alex de Minaur | Felix Auger-Aliassime | Gael Monfils | Richard Gasquet | Cameron Norrie | Lorenzo Musetti | Norrie | Rublev | de Minaur | Dimitrov | Hurkacz | Rune | Musetti | Monfils | Gasquet | Auger-Aliassime | FAA — "No Grand Slam singles title, at least not yet."
+- Jack Draper | Draper | Holger Rune | Andrey Rublev | Grigor Dimitrov | Hubert Hurkacz | Alex de Minaur | Felix Auger-Aliassime | Gael Monfils | Richard Gasquet | Cameron Norrie | Lorenzo Musetti | Norrie | Rublev | de Minaur | Dimitrov | Hurkacz | Rune | Musetti | Monfils | Gasquet | Auger-Aliassime | FAA | Demon — "No Grand Slam singles title, at least not yet."
 - Matteo Berrettini | Berrettini — "Runner-up at Wimbledon in 2021, but never a champion."
 - Nick Kyrgios | Kyrgios — "Runner-up at Wimbledon in 2022, but never a champion."
 - David Ferrer | Ferrer — "Runner-up at the 2013 French Open, but never a champion."
@@ -419,5 +419,13 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Johanna Konta | Konta — "Three Grand Slam semi-finals, but never a final."
 - Helena Suková | Sukova — "Four times a Grand Slam runner-up, never a champion."
 - Elizabeth Ryan | Ryan — "Won 19 Wimbledon titles, every one of them in doubles."
-- Jamie Murray | Bob Bryan | Mike Bryan | Bryan brothers | Todd Woodbridge | Mark Woodforde | Leander Paes | Mahesh Bhupathi | Sania Mirza | Pam Shriver | Joe Salisbury | Neal Skupski | Rohan Bopanna | Katerina Siniakova | Hsieh Su-wei | Rennae Stubbs | Gigi Fernandez — "A doubles champion. Only singles titles count here."
+- Jamie Murray | Bob Bryan | Mike Bryan | Bryan brothers | Todd Woodbridge | Mark Woodforde | Leander Paes | Mahesh Bhupathi | Sania Mirza | Pam Shriver | Joe Salisbury | Neal Skupski | Rohan Bopanna | Katerina Siniakova | Hsieh Su-wei | Rennae Stubbs | Gigi Fernandez | Thanasi Kokkinakis | Kokkinakis | Max Purcell | Matt Ebden | Matthew Ebden | John Peers | Rinky Hijikata | Jordan Thompson | Storm Hunter | Storm Sanders | Paul McNamee | Peter McNamara | John Fitzgerald | Sandon Stolle | Liz Smylie | John Alexander | Scott Draper | Nicole Bradtke | Nicole Provis | Alicia Molik | Molik | Casey Dellacqua | The Woodies — "A doubles champion. Only singles titles count here."
 - Bernard Destremau | Destremau — "Won the French title in 1941, under the occupation. Those wartime years don't count."
+- Jelena Dokic | Dokic — "A Wimbledon semi-finalist at 17, but never a Grand Slam finalist."
+- Ajla Tomljanović | Tomljanovic | Ajla — "Beat Serena Williams in Serena's last match, at the 2022 US Open, but has no Grand Slam title."
+- Bernard Tomic | Tomic — "A Wimbledon quarter-finalist at 18, but never a Grand Slam finalist."
+- John Millman | Millman — "Beat Roger Federer at the 2018 US Open, but never reached a Grand Slam final."
+- Wendy Turnbull | Turnbull | Dianne Fromholtz | Fromholtz | Dianne Balestrat | Jan Lehane | Jan O'Neill | Phil Dent | John Marks | Kim Warwick | Harry Hopman | Rex Hartwig | Judy Tegart | Judy Dalton | Todd Martin | Andrea Jaeger | Zina Garrison | Rosie Casals | Betty Stöve | Natasha Zvereva | MaliVai Washington | Henri Leconte | Miloslav Mečíř | Kevin Curren | Chris Lewis | Steve Denton | Brian Gottfried | Harold Solomon | Alex Metreveli | Tom Okker | Cliff Drysdale | Dennis Ralston | Luis Ayala | Kurt Nielsen | Frank Shields | George Lott — "A Grand Slam singles finalist, but never the champion."
+- Tiger Woods | Don Bradman | Ian Thorpe | Cathy Freeman | Greg Norman | Michael Jordan | Lionel Messi | Cristiano Ronaldo | Shane Warne | Usain Bolt | LeBron James | Tom Brady — "A champion, but of another sport."
+- Wimbledon | Australian Open | French Open | US Open | Roland Garros | Grand Slam | Golden Slam | Calendar Slam | Davis Cup — "A tournament, not a player."
+- Big Three | Big Four | Four Musketeers — "A whole era's worth of champions. Name one of them."

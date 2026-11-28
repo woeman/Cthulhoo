@@ -104,13 +104,13 @@ Each day's dive has seven questions, the same for every player on that local dat
 
 ## Thursday, 10 December 2026
 
-1. [Name a god, hero or creature of Chinese mythology.](questions/chinese-myth.md) (`chinese-myth`, 270 answers so far)
-2. [Name a type of rock.](questions/rocks.md) (`rocks`, 275 answers so far)
+1. [Name a god, hero or creature of Chinese mythology.](questions/chinese-myth.md) (`chinese-myth`, 313 answers so far)
+2. [Name a type of rock.](questions/rocks.md) (`rocks`, 312 answers so far)
 3. [Name the capital of a US state.](questions/us-state-capitals.md) (`us-state-capitals`, 50 answers so far)
-4. [Name a creature of the deep sea.](questions/deep-sea-creatures.md) (`deep-sea-creatures`, 283 answers so far)
-5. [Name a piece of furniture.](questions/furniture.md) (`furniture`, 262 answers so far)
+4. [Name a creature of the deep sea.](questions/deep-sea-creatures.md) (`deep-sea-creatures`, 343 answers so far)
+5. [Name a piece of furniture.](questions/furniture.md) (`furniture`, 289 answers so far)
 6. [Name a player who has won a Grand Slam singles title in tennis.](questions/tennis-slam-champions.md) (`tennis-slam-champions`, 338 answers so far)
-7. [Name a Latin phrase used in English.](questions/latin-phrases.md) (`latin-phrases`, 405 answers so far)
+7. [Name a Latin phrase used in English.](questions/latin-phrases.md) (`latin-phrases`, 602 answers so far)
 
 ## Friday, 11 December 2026
 

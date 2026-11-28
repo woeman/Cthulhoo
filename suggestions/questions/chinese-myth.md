@@ -6,16 +6,16 @@ Rules: Any god, immortal, hero, demon or creature of Chinese myth, legend and fo
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (270 answers)
+## Accepted now (313 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (10)
 
-- Sun Wukong — Monkey King | Monkey | Wukong | Sun Wu-k'ung | Great Sage Equal to Heaven | Great Sage | Qitian Dasheng | Monkey Magic | Son Goku | Wuong | Handsome Monkey King | Mei Hou Wang | Stone Monkey | Suen Ng Hung | Syun Ng-hung | Wulong | Wujong | Wumong | Wuiong
+- Sun Wukong — Monkey King | Monkey | Wukong | Sun Wu-k'ung | Great Sage Equal to Heaven | Great Sage | Qitian Dasheng | Monkey Magic | Son Goku | Wuong | Handsome Monkey King | Mei Hou Wang | Stone Monkey | Suen Ng Hung | Syun Ng-hung | Wulong | Wujong | Wumong | Wuiong | Chai Tin Tai Sing | Tai Sing | Dai Sing
 - Jade Emperor — Yu Huang | Yuhuang Dadi | Yu Di | August Personage of Jade | Jade Ruler | Yuk Wong | Yuk Wong Tai Dai | Yuk Wong Dai Dai
 - Chinese dragon — Dragon | Long | Lung | Loong | Oriental dragon | Eastern dragon | Golden dragon
-- Guanyin — Kuan Yin | Kwan Yin | Quan Yin | Kwun Yam | Guanshiyin | Kuan Shih Yin | Goddess of Mercy | Avalokiteshvara | Avalokitesvara | Kannon | Guanyn | Kuanyn | Guanyin Pusa | Guanshiyin Pusa | Gwun Yam | Kwan Im | Quan Âm
+- Guanyin — Kuan Yin | Kwan Yin | Quan Yin | Kwun Yam | Guanshiyin | Kuan Shih Yin | Goddess of Mercy | Avalokiteshvara | Avalokitesvara | Kannon | Guanyn | Kuanyn | Guanyin Pusa | Guanshiyin Pusa | Gwun Yam | Kwan Im | Quan Âm | Songzi Guanyin | Child-giving Guanyin | Child-sending Guanyin | Kun Iam | Kanzeon | Gwaneum | Thousand-armed Guanyin
 - Chang'e — Chang-o | Heng'e | Heng-o | Moon goddess | Lady of the Moon | Moon Lady | Heng | Jōga
 - Qilin — Kirin | Ch'i-lin | Kylin | Kilin | Chinese unicorn | Kei lun | Qili
 - Fenghuang — Fung wong | Chinese phoenix | Phoenix | Feng | Hōō | Houou
@@ -33,14 +33,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dragon King — Dragon Kings | Longwang | Lung Wang | Ao Guang | Ao Run | Ao Shun | Dragon King of the East Sea | Dragon Kings of the Four Seas | Sea Dragon King | Ryūjin | Ryuujin | Ryūō | Ao Qin
 - Queen Mother of the West — Xiwangmu | Hsi Wang Mu | Wangmu Niangniang | Wangmu | Queen Mother | Golden Mother | Yaochi Jinmu | Seiōbo
 - Houyi — Yi | Yi the Archer | Hou I | Archer Yi | Divine Archer
-- Jade Rabbit — Moon Rabbit | Moon Hare | Jade Hare | Yutu | Rabbit in the Moon | Rabbit | Hare | Moon bunny | Yuetu
+- Jade Rabbit — Moon Rabbit | Moon Hare | Jade Hare | Yutu | Rabbit in the Moon | Rabbit | Hare | Moon bunny | Yuetu | Jade Rabbit Spirit | Tu'er Ye | Rabbit Lord | Grandpa Rabbit
 - Fuxi — Fu Hsi | Paoxi | Bao Xi | Fukki | Taihao | Fixi
 - Shennong — Shen-nung | Divine Farmer | Divine Husbandman | Emperor Shennong | Shenong | Shinnō
 - Yellow Emperor — Huangdi | Huang-ti | Xuanyuan | Xuanyuan Huangdi | Hsuan-yuan | Yellow Thearch | Hangdi | Hang-ti | Huandi | Huan-ti | Kōtei
-- Kitchen God — Stove God | Zao Jun | Zao Shen | Tsao Chün | Tsao Shen | Zao Wang | Kitchen Lord | Stove Master | Tsao Wang
+- Kitchen God — Stove God | Zao Jun | Zao Shen | Tsao Chün | Tsao Shen | Zao Wang | Kitchen Lord | Stove Master | Tsao Wang | God of the Kitchen | God of the stove | Stove king
 - Caishen — Ts'ai Shen | God of Wealth | Choi San | Tsai Shen Yeh | Caishen Ye | Wealth god | Money god
 - Mazu — Matsu | Tin Hau | Tianhou | T'ien Hou | Empress of Heaven | Queen of Heaven | Lin Moniang | Mazu Niangniang | A-Ma | Goddess of the Sea | Sea goddess | Masu | Matu
-- Guan Yu — Guandi | Kuan Yu | Kuan Ti | Kwan Tai | Kwan Kung | Guan Gong | Kuan Kung | Lord Guan | Emperor Guan | Guan Yunchang | Guan Laoye | Gandi | Guany | Kuany | Kan'u | Kan'u Unchō
+- Guan Yu — Guandi | Kuan Yu | Kuan Ti | Kwan Tai | Kwan Kung | Guan Gong | Kuan Kung | Lord Guan | Emperor Guan | Guan Yunchang | Guan Laoye | Gandi | Guany | Kuany | Kan'u | Kan'u Unchō | God of War | War god | Chinese god of war | Mo Tai
 - Budai — Laughing Buddha | Pu-tai | Hotei | Happy Buddha | Fat Buddha | Milefo | Mi-lo Fo | Maitreya | Maitreya Buddha | Big Belly Buddha | Budi | Mi-lo
 - Jiangshi — Hopping vampire | Hopping corpse | Chinese vampire | Chinese zombie | Geung si | Kyonshi | Chiang-shih | Hopping ghost
 - Huli jing — Fox spirit | Hu-li ching | Fox fairy | Fox demon | Fox
@@ -67,16 +67,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Princess Iron Fan — Iron Fan Princess | Tieshan Gongzhu | Raksasi | Lady Iron Fan | Iron Fan | Rasetsunyo | T'ieh-shan Kung-chu
 - Red Boy — Honghaier | Red Child | Shancai | Shancai Tongzi | Hung Hai-erh | Sudhana | Holy Child King | Kōgaiji | Kougaiji
 - White Bone Demon — Baigujing | White Bone Spirit | Lady White Bone | White Bone Lady | White Skeleton Demon | Skeleton Demon | White Bone Demoness | Pai-ku Ching
-- Li Jing — Pagoda-Bearing Heavenly King | Pagoda Bearer | Li Tianwang | Heavenly King Li | Tota Li Tianwang | Pagoda King | Li Ching | Li T'ien-wang
+- Li Jing — Pagoda-Bearing Heavenly King | Pagoda Bearer | Li Tianwang | Heavenly King Li | Tota Li Tianwang | Pagoda King | Li Ching | Li T'ien-wang | Tota Li | Tuota Li | Pagoda-Bearing King | Li the Pagoda Bearer | Li Jing the Pagoda Bearer | Nezha's father
 - Rulai Buddha — Buddha | Rulai | Rulai Fo | Tathagata | Ju-lai | Sakyamuni | Shakyamuni | Gautama Buddha | Lord Buddha | Siddhartha
 - Zhong Kui — Chung K'uei | Chung Kwai | Demon Queller | Ghost catcher | Demon catcher | Shōki | Shouki
-- Tudigong — Tudi | Earth God | Earth Deity | Tu Ti | Tu-ti Kung | Tou Tei | Fude Zhengshen | Lord of the Soil | Land god | God of the Earth
+- Tudigong — Tudi | Earth God | Earth Deity | Tu Ti | Tu-ti Kung | Tou Tei | Fude Zhengshen | Lord of the Soil | Land god | God of the Earth | To Dei Gung | To Dei | Tou Dei Gung | To Tei Kung | Earth Grandfather | Grandfather Earth
 - Chenghuang — City God | Town God | Shing Wong | Chenghuang Ye
-- Menshen — Door god | Door gods | Shentu | Yulei | Qin Qiong | Yuchi Gong | Yuchi Jingde | Qin Shubao | Door guardian
-- Shouxing — Shou | Shou Lao | God of Longevity | Longevity Star | Star of Longevity | Old Man of the South Pole | Nanji Xianweng | Sau Sing | Shou-hsing | Old Man Star
-- Fuxing — Fu | Fu Star | Fortune Star | Star of Fortune | God of Fortune | Fu-hsing | Fuk Sing | Fuxin | Blessing Star
+- Menshen — Door god | Door gods | Shentu | Yulei | Qin Qiong | Yuchi Gong | Yuchi Jingde | Qin Shubao | Door guardian | Shentu and Yulu | Shenshu and Yulü | Shenshu | Mun San | Gate gods | Gate god | Door spirits | Door guardians
+- Shouxing — Shou | Shou Lao | God of Longevity | Longevity Star | Star of Longevity | Old Man of the South Pole | Nanji Xianweng | Sau Sing | Shou-hsing | Old Man Star | Nanji Laoren | Canopus | God of long life | Sau Sing Gung
+- Fuxing — Fu | Fu Star | Fortune Star | Star of Fortune | God of Fortune | Fu-hsing | Fuk Sing | Fuxin | Blessing Star | God of Happiness | God of good fortune | God of blessings
 - Luxing — Lu Star | Star of Prosperity | God of Prosperity | Prosperity Star | Lu-hsing | Luk Sing | Star of Status
-- Yue Lao — Yueh Lao | Yuexia Laoren | Old Man under the Moon | Old Man of the Moon | God of Marriage | Matchmaker god | Yu Lao
+- Yue Lao — Yueh Lao | Yuexia Laoren | Old Man under the Moon | Old Man of the Moon | God of Marriage | Matchmaker god | Yu Lao | Matchmaker | God of matchmaking | Old Matchmaker | God of love
 - Leigong — Lei Kung | Thunder God | God of Thunder | Duke of Thunder | Lord of Thunder | Ligong
 - Lü Dongbin — Lü Tung-pin | Lü Zu | Ancestor Lü
 - Jiang Ziya — Jiang Taigong | Jiang Shang | Lü Shang | Taigong Wang | Chiang Tzu-ya | Chiang Tai-kung | Grand Duke Jiang | Ziya | Taikōbō | Taikoubou | Taigong
@@ -89,11 +89,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kuafu
 - Yu the Great — Da Yu | Great Yu | Yu | Ta Yu
 - Tiangou — Heavenly Dog | Celestial Dog | T'ien-kou | Sky dog | Heavenly Hound
-- Sanzuwu — Three-legged crow | Sun crow | Golden Crow | Jinwu | Three-legged bird | Crow of the Sun | Yangwu | San-tsu-wu
+- Sanzuwu — Three-legged crow | Sun crow | Golden Crow | Jinwu | Three-legged bird | Crow of the Sun | Yangwu | San-tsu-wu | Yatagarasu | Samjok-o | Ten Suns | Ten sun crows | Sun crows | Sun bird | Three-legged raven | Golden raven
 - Jin Chan — Money toad | Money frog | Three-legged toad | Golden Toad | Chan Chu | Lucky toad | Fortune toad | Moon toad | Chin Ch'an
 - Bai Ze — Pai-tse | Hakutaku
 - Taotie — T'ao-t'ieh | Glutton | Tōtetsu
-- Peng — Peng bird | Dapeng | Kunpeng | Great Peng | Golden-winged Peng
+- Peng — Peng bird | Dapeng | Kunpeng | Great Peng | Golden-winged Peng | Golden-winged Great Peng | Golden-Winged Great Peng Eagle | Golden-winged bird | Garuda | Jialouluo
 - Hungry ghost — E gui | Preta | Hungry spirit | Gaki
 - Yaoguai — Yao-kuai | Yaojing | Yaomo | Yokai
 - Xiaoqing — Green Snake | Qingshe | Little Green | Blue Snake | Hsiao-ch'ing
@@ -114,7 +114,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Yuanshi Tianzun — Yuanshi | Yuan-shih T'ien-tsun | Primordial Lord of Heaven | Celestial Worthy of Primordial Beginning | Yuqing
 - Wenchang Wang — Wenchang | Wenchang Dijun | God of Literature | Man Cheong
 - Dianmu — Tien Mu | Mother of Lightning | Lightning Goddess | Goddess of Lightning
-- Fengbo — Fei Lian | Wind God | God of the Wind | Earl of Wind | Lord of the Wind | Feng Po
+- Fengbo — Fei Lian | Wind God | God of the Wind | Earl of Wind | Lord of the Wind | Feng Po | Wind Earl | Count of the Wind | Uncle Wind | Wind Uncle | Wind Master
 - Yushi — Rain Master | Master of Rain | Rain God | God of Rain | Yü-shih | Lord of Rain
 - He Bo — River Earl | Earl of the River | Count of the River | Lord of the River | Ho Po | River God | Bingyi | Yellow River god
 - Zhang Guolao — Chang Kuo-lao | Zhang Guo | Elder Zhang Guo
@@ -144,14 +144,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Qiongqi — Ch'iung-ch'i
 - Taowu
 - Yellow Dragon — Huanglong | Huang-lung | Yellow Dragon of the Centre | Yellow Dragon of the Center | Kōryū
-- Bixi — Baxia | Stele-bearing tortoise
+- Bixi — Baxia | Stele-bearing tortoise | Dragon turtle | Dragon tortoise | Longgui | Stone tortoise | Stele tortoise
 - Jiaolong — Jiao | Flood dragon | Chiao-lung
 - Yinglong — Ying-lung | Responding Dragon | Winged dragon
 - Shenlong — Spirit Dragon | Divine Dragon | Shenron | Shen-lung
 - Kun — Kun fish
 - Bifang — Pi-fang | Bifang bird
 - Xiangliu — Hsiang-liu | Xiangyao | Nine-headed snake
-- Kui — Kui ox | One-legged Kui
+- Kui — Kui ox | One-legged Kui | Kui Niu | One-legged ox
 - Gui — Kuei | Kwei | Gwai | Chinese ghost
 - Shangdi — Shang Ti | Lord on High
 - Tian — T'ien | Heaven god
@@ -168,12 +168,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Longnü — Dragon Girl | Dragon Maiden | Lung Nü | Ryūnyo
 - Yugong — Foolish Old Man | Foolish Old Man who removed the mountains | Foolish Old Man Who Moved the Mountains
 - Nie Xiaoqian — Nip Siu-sin | Nie Hsiao-ch'ien | Siu Sin
-- Jiutian Xuannü — Xuannü | Mysterious Lady of the Nine Heavens | Dark Lady
+- Jiutian Xuannü — Xuannü | Mysterious Lady of the Nine Heavens | Dark Lady | Mysterious Lady | Dark Lady of the Nine Heavens | Mysterious Woman
 
-### Tier 5: expert (120)
+### Tier 5: expert (163)
 
 - Yellow Wind Demon — Yellow Wind King | Huangfeng Guai | Yellow Wind Monster | Yellow Wind Sage
-- Black Bear Demon — Black Bear Spirit | Black Bear King | Black Wind King | Heixiong Jing | Black Bear Monster | Black Bear Guai
+- Black Bear Demon — Black Bear Spirit | Black Bear King | Black Wind King | Heixiong Jing | Black Bear Monster | Black Bear Guai | Black Wind Demon | Black Wind Monster
 - Spider Demons — Spider Demon | Spider Spirits | Seven Spider Demons | Spider women | Spider Sisters
 - Scorpion Demon — Scorpion Spirit | Scorpion Demoness | Scorpion Queen
 - Yellow-Robed Demon — Yellow Robe Demon | Huangpao Guai | Yellow-robed Monster
@@ -192,7 +192,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tam Kung
 - Hung Shing — Hong Sheng | Hung Shing Kung | Hung Hei
 - Baosheng Dadi — Baosheng | Wu Tao | Wu Ben | Emperor Baosheng
-- Bixia Yuanjun — Lady of Mount Tai | Goddess of Mount Tai | Taishan Niangniang | Princess of the Azure Clouds | Sovereign of the Azure Clouds
+- Bixia Yuanjun — Lady of Mount Tai | Goddess of Mount Tai | Taishan Niangniang | Princess of the Azure Clouds | Sovereign of the Azure Clouds | Bixia | Jade Lady of Mount Tai
 - Qianliyan and Shunfeng'er — Qianliyan | Shunfeng'er | Thousand Li Eye | Thousand-Mile Eye | Wind-Following Ear | Thousand Li Eye and Wind Following Ear
 - Wen Zhong — Grand Tutor Wen | Wen Taishi
 - Hongjun Laozu — Hongjun | Hung-chün Lao-tsu | Daoist Hongjun | Patriarch Hongjun
@@ -203,11 +203,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Di Ku — Emperor Ku | Ku | Ti K'u | Gaoxin
 - Suiren — Suirenshi | Sui-jen | Fire Driller
 - Goumang — Kou-mang | God of Spring | Spring god
-- Dongyue Dadi — Dongyue | Great Emperor of the Eastern Peak | Emperor of the Eastern Peak | Emperor of Mount Tai | Lord of Mount Tai | Taishan Fujun | Tung-yüeh Ta-ti | God of Mount Tai
+- Dongyue Dadi — Dongyue | Great Emperor of the Eastern Peak | Emperor of the Eastern Peak | Emperor of Mount Tai | Lord of Mount Tai | Taishan Fujun | Tung-yüeh Ta-ti | God of Mount Tai | Great Emperor of Mount Tai
 - Doumu — Tou Mu | Mother of the Big Dipper | Dipper Mother | Doumu Yuanjun
 - Lu Ban — Lu Pan | Gongshu Ban | Kung-shu Pan
 - Wu Zixu — Wu Tzu-hsü | Tide god | God of the Tide
-- Zhang Daoling — Zhang Tianshi | Celestial Master Zhang | Chang Tao-ling | Zhang Ling | Heavenly Master Zhang
+- Zhang Daoling — Zhang Tianshi | Celestial Master Zhang | Chang Tao-ling | Zhang Ling | Heavenly Master Zhang | Celestial Master | Heavenly Master
 - Magu — Hemp Maiden | Ma Ku
 - Pengzu — P'eng Tsu | Old Peng
 - Dongfang Shuo — Tung-fang Shuo
@@ -226,8 +226,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jiaotu — Chiao-t'u
 - Zhulong — Torch Dragon | Zhuyin | Candle Dragon
 - Panlong — P'an-lung | Coiled dragon
-- Longmu — Dragon Mother | Lung Mo
-- Jiufeng — Nine-headed bird | Nine-headed phoenix | Chiu-feng
+- Longmu — Dragon Mother | Lung Mo | Mother of Dragons | Lung Mou
+- Jiufeng — Nine-headed bird | Nine-headed phoenix | Chiu-feng | Jiutouniao | Guiche
 - Yeren — Yeh-jen | Chinese wildman | Wildman | Chinese Bigfoot | Chinese yeti | Shennongjia wildman
 - Bashe — Ba snake | Pa She | Elephant-eating snake
 - Mencius — Mengzi | Meng-tzu | Second Sage
@@ -241,7 +241,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Koxinga — Zheng Chenggong | Kaishan Shengwang
 - Muzha — Mucha | Huian
 - Jinzha
-- Qingniao — Ch'ing-niao | Blue Bird of the Queen Mother | Three Green Birds
+- Qingniao — Ch'ing-niao | Blue Bird of the Queen Mother | Three Green Birds | Bluebird | Blue birds | Azure bird | Green bird | Three blue birds
 - Shaohao — Jintian | Shaohao Jintian
 - Youchao — Youchaoshi | Nest Builder
 - Fangfeng — Fangfeng Shi
@@ -258,20 +258,20 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Zaochi — Chisel Teeth
 - Dafeng — Great Wind
 - Feiyi — Fei-i
-- Zhenniao — Zhen bird | Chen-niao | Poison bird
+- Zhenniao — Zhen bird | Chen-niao | Poison bird | Poison-feather bird
 - Chimei Wangliang — Chimei | Wangliang | Ch'ih-mei Wang-liang
 - Painted Skin — Hua Pi | Painted skin demon
 - Nü gui — Female ghost
-- Shuigui — Water ghost | Drowned ghost
+- Shuigui — Water ghost | Drowned ghost | Water monkey | Water monkeys | Shuihouzi
 - Diaosigui — Hanged ghost
 - Mu Guiying — Mu Kuei-ying
 - Qingshui Zushi — Qingshui | Chhing-chui Chou-su | Ancestral Master of Clear Water
 - Wangye — Royal Lords | Ong-ia | Wangye gods
 - Jinhua Niangniang — Kam Fa | Lady Golden Flower | Golden Flower Lady
-- Zigu — Keng San Gu | Lady Purple | Toilet goddess
-- Hehe Erxian — He-He Twins | Twin Immortals of Harmony | Hanshan and Shide
+- Zigu — Keng San Gu | Lady Purple | Toilet goddess | Purple Maiden | Purple Lady
+- Hehe Erxian — He-He Twins | Twin Immortals of Harmony | Hanshan and Shide | Twin Immortals | Two Immortals of Harmony | Immortals of Harmony and Union | Hanshan | Shide
 - Liu Hai — Liu Haichan | Lau Hoi
-- Matouniang — Can Nü | Horse-headed Lady | Silkworm maiden
+- Matouniang — Can Nü | Horse-headed Lady | Silkworm maiden | Lady Silkworm | Silkworm Girl | Silkworm Mother
 - Linshui Furen — Chen Jinggu | Lady Linshui
 - Chisongzi — Master Red Pine | Red Pine | Ch'ih-sung-tzu
 - Huye — Tiger Lord | Tiger God
@@ -292,13 +292,56 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wang Lingguan — Lingguan | Wang Shan
 - Tianguan — Heavenly Official | Tianguan Dadi | Official of Heaven
 - Mo — Mo beast | Mo tapir
+- Tianlong — Celestial dragon | Heavenly dragon | Sky dragon
+- Dilong — Earth dragon
+- Fucanglong — Treasure dragon | Dragon of hidden treasures
+- Chilong — Chi dragon | Hornless dragon
+- Tengshe — Flying snake | Soaring snake | Flying serpent | Soaring serpent
+- Yuqiang — Yujiang | Xuanming
+- Chuangmu — Bed Mother | Bed goddess | Chuanggong and Chuangmu | Lady of the Bed
+- Feitian — Apsara | Apsaras | Flying Apsara | Flying Apsaras | Flying celestial | Flying celestials
+- Biyiniao — Biyi bird | Jianniao | Jian bird | Birds that share wings | Bird with one wing | Linked-wing birds | Wing-sharing birds
+- Shangyang — Rain bird
+- Tianma — Heavenly horse | Celestial horse | Horse of heaven
+- Qianlima — Chollima | Senrima | Thousand-li horse | Thousand-mile horse
+- Shangui — Mountain Spirit | Mountain Ghost | Mountain goddess | Spirit of the mountain
+- Shanxiao — Mountain demon | Mountain goblin | Mountain elf
+- Du Kang — God of wine | Wine god | Jiu Shen
+- Bian Que — Pien Chueh
+- Cai Lun — Tsai Lun | God of paper | Paper god
+- Lu Yu — Luk Yu | Tea god | Tea Sage | God of tea | Sage of tea | Tea saint
+- Kangjinlong — Kang-Jin Loong | Kang-Jin Star | Gullet Metal Dragon
+- White-Clad Scholar — Whiteclad Noble | White-Robed Scholar | Baiyi Xiushi
+- Gongfu
+- Tudipo — Earth Grandmother | Grandmother Earth
+- King of Spiritual Touch — Linggan Dawang | Goldfish Demon | Goldfish spirit | Golden Fish Demon | King of Inspiration
+- Tu'er Shen — Hu Tianbao
+- Asura — Asuras | Axiuluo | Ashura
+- Fei — Fei beast
+- Xianhe — Immortal crane | Celestial crane | Fairy crane | Red-crowned crane | Crane of the immortals | White crane
+- White Deer Spirit — White deer | White Deer Demon
+- Ao turtle — Giant turtle | Great turtle | Giant sea turtle | World turtle | Cosmic turtle | Ao the turtle
+- Linggui — Spirit turtle | Spirit tortoise | Divine tortoise | Sacred tortoise
+- Yingzhao
+- Zouyu — Zouwu
+- Denglong — Wangtianhou | Chaotian Hou | Hou beast | Hou
+- Golden Boy and Jade Maiden — Golden Boy and Jade Girl | Jintong Yunü | Golden Boy | Jade Maiden | Jade Girl | Golden Youth and Jade Maiden
+- Zhusheng Niangniang — Songzi Niangniang | Child-giving Goddess | Goddess of childbirth | Goddess of fertility | Birth goddess
+- Shuixian Zunwang — Shuixian | Water Immortals | Water Immortal Kings | Five Water Immortals
+- Sunü — Plain Girl | Plain Maiden | Immaculate Girl
+- Rushou — God of autumn | Autumn god
+- Dijun
+- Lushu
+- King Zhou of Shang — King Zhou | Zhou Wang | Di Xin | Emperor Xin
+- King Wu of Zhou — King Wu | Ji Fa | Zhou Wu Wang
+- King Wen of Zhou — King Wen | Zhou Wen Wang | Earl of the West
 
 ### Tier 6: rare jackpots (2)
 
 - Luduan — Lu-tuan
-- Hanba — Han-pa | Drought demon | Drought goddess | Drought fiend | Goddess of drought
+- Hanba — Han-pa | Drought demon | Drought goddess | Drought fiend | Goddess of drought | Drought ghost
 
-## Refused on purpose (42)
+## Refused on purpose (48)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -319,28 +362,34 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Vampire | Zombie | Ghoul — "From other lands. China's undead hop, and have a name of their own."
 - Unicorn — "The European one. China's one-horned beasts have names of their own."
 - Roc | Rukh — "The giant bird of Arabian tales. China's has a name of its own."
-- Diyu | Chinese hell | Hell | Naraka | Fengdu | Youdu | Underworld | Heaven | Penglai | Mount Penglai | Kunlun | Mount Kunlun | Jade Palace | Celestial Court | Heavenly Court | Mount Huaguo | Flower Fruit Mountain | Moon Palace | Guanghan Palace | Mount Buzhou | Tianting | Dragon Palace | Crystal Palace | Yaochi | Jade Pool | Five Elements Mountain | Mount Tai — "A place, not a being. Name someone who lives there."
-- Ruyi Jingu Bang | Golden Cudgel | Jingu Bang | Ruyi Bang | Monkey's staff | Peach of Immortality | Peaches of Immortality | Elixir of life | Elixir of immortality | Dragon pearl | Wind Fire Wheels | Universe Ring | Golden Headband | Banana Leaf Fan | Red thread of fate — "An object, not a being. Name whoever owned it."
-- Yin and yang | Yin yang | Tao | Dao | Taoism | Daoism | Qi | Chi | Feng shui | Bagua | I Ching | Five Elements | Tai chi | Kung fu | Karma | Confucianism | Buddhism — "An idea or a practice, not a being."
+- Diyu | Chinese hell | Hell | Naraka | Fengdu | Youdu | Underworld | Heaven | Penglai | Mount Penglai | Kunlun | Mount Kunlun | Jade Palace | Celestial Court | Heavenly Court | Mount Huaguo | Flower Fruit Mountain | Moon Palace | Guanghan Palace | Mount Buzhou | Tianting | Dragon Palace | Crystal Palace | Yaochi | Jade Pool | Five Elements Mountain | Mount Tai | Buzhou Mountain | Naihe Bridge | Bridge of Helplessness | Yellow Springs | Huangquan | Ghost City | Dragon Gate | Lion Camel Ridge | Mountain of Flowers and Fruit | Huaguoshan | Flaming Mountains | Flaming Mountain | Water Curtain Cave — "A place, not a being. Name someone who lives there."
+- Ruyi Jingu Bang | Golden Cudgel | Jingu Bang | Ruyi Bang | Monkey's staff | Peach of Immortality | Peaches of Immortality | Elixir of life | Elixir of immortality | Dragon pearl | Wind Fire Wheels | Universe Ring | Golden Headband | Banana Leaf Fan | Red thread of fate | Golden-banded staff | Gold-banded staff | Golden-hooped rod | Monkey King's staff | Magic staff — "An object, not a being. Name whoever owned it."
+- Yin and yang | Yin yang | Tao | Dao | Taoism | Daoism | Qi | Chi | Feng shui | Bagua | I Ching | Five Elements | Tai chi | Kung fu | Karma | Confucianism | Buddhism | Shaolin | Shaolin monks | Shaolin Temple | Shaolin kung fu | Acupuncture — "An idea or a practice, not a being."
 - Journey to the West | Xiyouji | Investiture of the Gods | Fengshen Yanyi | Creation of the Gods | Water Margin | Romance of the Three Kingdoms | Three Kingdoms | Dream of the Red Chamber | Classic of Mountains and Seas | Shanhaijing | Black Myth: Wukong | Black Myth | Legend of the White Snake | Strange Tales from a Chinese Studio | Liaozhai — "A book, story or game, not a being. Name someone in it."
 - Sun Tzu | Sunzi | The Art of War — "A general of history, credited with The Art of War, not a figure of myth."
 - Qin Shi Huang | First Emperor | Shi Huangdi | Qin Shi Huangdi — "China's first emperor, a real man, though he hunted for the elixir of life."
-- Terracotta Army | Terracotta Warriors — "Real clay soldiers, buried with China's first emperor. Not a myth."
+- Terracotta Army | Terracotta Warriors | Great Wall | Great Wall of China | Forbidden City | Temple of Heaven | Summer Palace — "Real clay soldiers, buried with China's first emperor. Not a myth."
 - Cao Cao | Lü Bu | Sun Quan | Sima Yi | Dong Zhuo | Huang Zhong | Ma Chao | Zhao Yun | Diaochan — "A real man of the Three Kingdoms, a hero or villain of history and the novel rather than a god."
 - Song Jiang | Wu Song | Lin Chong | Li Kui | Lu Zhishen | Yan Qing | Hu Sanniang — "An outlaw hero of the novel Water Margin, a tale of bandits rather than of gods."
 - Eight Immortals | Ba Xian | Pa Hsien — "Which one? Name one of the eight."
-- Immortal | Immortals | God | Gods | Goddess | Deity | Spirit | Demon | Monster | Ghost | Fairy | Celestial | Hsien | Chinese god | Chinese gods | Chinese demon | Shen — "Which one? Name a particular god, immortal, spirit or beast."
+- Immortal | Immortals | God | Gods | Goddess | Deity | Spirit | Demon | Monster | Ghost | Fairy | Celestial | Hsien | Chinese god | Chinese gods | Chinese demon | Shen | Bodhisattva | Bodhisattvas | Arhat | Arhats | Eighteen Arhats | Eighteen Luohan | 18 Arhats | Five Hundred Arhats | Star god | Star gods — "Which one? Name a particular god, immortal, spirit or beast."
 - Four Symbols | Four Guardians | Si Xiang | Four Benevolent Animals | Four Auspicious Beasts | Four Celestial Animals | Four Holy Beasts — "Which one? Name one of the four."
 - Four Perils | Four Fiends | Si Xiong | Four Evils — "Which one? Name one of the four."
 - Nine Sons of the Dragon | Nine Sons | Dragon's sons | Longsheng Jiuzi — "Which one? Name one of the nine."
 - Four Heavenly Kings | Four Great Heavenly Kings | Four Kings | Sida Tianwang | Four Diamond Kings | Lokapalas — "Which one? Name one of the four."
 - Three Pure Ones | Sanqing | Three Purities — "Which one? Name one of the three."
-- Fu Lu Shou | Three Star Gods | Sanxing | Three Stars | Fuk Luk Sau | Three Lucky Gods — "Which one? Name one of the three star gods."
+- Fu Lu Shou | Three Star Gods | Sanxing | Three Stars | Fuk Luk Sau | Three Lucky Gods | Fu Lu Shou Xing — "Which one? Name one of the three star gods."
 - Butterfly Lovers | Liang Zhu | Liang Shanbo and Zhu Yingtai — "Which one? Name one of the two lovers."
 - Cowherd and Weaver Girl | The Cowherd and the Weaver Girl | Niulang and Zhinu | Cowherd and Weaver — "Which one? Name one of the two lovers."
 - Five Emperors | Three Sovereigns | Three Sovereigns and Five Emperors | San Huang Wu Di | Three August Ones — "Which one? Name one of them."
 - Ten Kings of Hell | Ten Kings | Ten Yama Kings | Ten Judges of Hell | Ten Courts of Hell — "Which one? Name one, or the best known of them."
-- Chinese New Year | Lunar New Year | Spring Festival | Mid-Autumn Festival | Moon Festival | Lantern Festival | Dragon Boat Festival | Qixi | Qixi Festival | Ghost Festival | Hungry Ghost Festival | Qingming | Double Ninth | Lion dance | Dragon dance | Firecrackers | Red envelope | Hongbao | Mooncake | Lantern — "A festival or a custom, not a being. Name someone who turns up for it."
+- Chinese New Year | Lunar New Year | Spring Festival | Mid-Autumn Festival | Moon Festival | Lantern Festival | Dragon Boat Festival | Qixi | Qixi Festival | Ghost Festival | Hungry Ghost Festival | Qingming | Double Ninth | Lion dance | Dragon dance | Firecrackers | Red envelope | Hongbao | Mooncake | Lantern | Dragon Boat | Dragon boat racing | Dragon boat race | Dragon boats | Tomb Sweeping Day | Red packet | Red packets | Lai see — "A festival or a custom, not a being. Name someone who turns up for it."
 - Cat — "Legend says the rat tricked the cat out of the zodiac race. A real animal: name a god or a creature of legend."
 - Li Shang | Captain Li Shang — "Made up for Disney's 1998 film Mulan, not the old ballad."
 - Destined One — "The hero made up for the game Black Myth: Wukong. Name someone from the novel."
+- Genghis Khan | Kublai Khan | Mao Zedong | Chairman Mao | Mao Tse-tung | Bruce Lee | Jackie Chan | Jet Li | Marco Polo | Empress Wu | Wu Zetian | Empress Dowager Cixi | Sun Yat-sen | Chiang Kai-shek | Deng Xiaoping | Xi Jinping | Dalai Lama | Yang Guifei | Wang Zhaojun | Four Beauties — "A real person, not a figure of myth."
+- Maneki-neko | Lucky cat | Waving cat | Beckoning cat | Fortune cat | Lucky waving cat — "Japanese, though it waves from the counter of every Chinese restaurant."
+- Fortune cookie | Fortune cookies — "Born in California about a century ago. No myth here."
+- Godzilla | Pikachu | Totoro | Falkor | Chun-Li | Shang Tsung | Fu Manchu | Mortal Kombat | Raya and the Last Dragon | Avatar: The Last Airbender | Pokemon — "A star of the screen, not of the old stories."
+- Wandering Wight | Yin Tiger | Scorpionlord | Macaque Chief — "A boss made up for the game Black Myth: Wukong, not a figure of the old stories."
+- Samurai | Geisha — "From Japan, and from history rather than myth."

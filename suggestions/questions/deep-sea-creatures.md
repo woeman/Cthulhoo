@@ -6,54 +6,54 @@ Rules: Any creature that lives or hunts mainly below about 200 metres, from the 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (283 answers)
+## Accepted now (343 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (10)
 
-- Anglerfish — Anglefish | Angler | Deep-sea anglerfish | Deep sea angler | Sea devil | Ceratioid
+- Anglerfish — Anglefish | Angler | Deep-sea anglerfish | Deep sea angler | Sea devil | Ceratioid | Fish with a light | Fish with a light on its head | Fish with the light | Fish with a lantern | Finding Nemo anglerfish
 - Giant Squid — Architeuthis
 - Colossal Squid — Mesonychoteuthis
-- Blobfish — Psychrolutes | Smooth-head blobfish
+- Blobfish — Psychrolutes | Smooth-head blobfish | Mr Blobby | Mister Blobby | Blob sculpin | Western blobfish | Mr Blobby the blobfish
 - Gulper Eel — Pelican eel | Pelican gulper | Umbrella-mouth gulper | Gulper | Eurypharynx
 - Vampire Squid — Vampyroteuthis | Vampire squid from hell | Vampyroteuthis infernalis
-- Giant Isopod — Bathynomus | Giant deep-sea isopod | Isopod | Bathynomus giganteus
+- Giant Isopod — Bathynomus | Giant deep-sea isopod | Isopod | Bathynomus giganteus | Giant slater | Giant woodlouse | Giant pill bug | Giant roly poly | Giant sea louse
 - Dumbo Octopus — Dumbo | Grimpoteuthis
 - Giant Tube Worm — Tube worm | Riftia | Riftia pachyptila
-- Sperm Whale — Cachalot | Physeter | Physeter macrocephalus
+- Sperm Whale — Cachalot | Physeter | Physeter macrocephalus | Moby Dick
 
 ### Tier 2: common (16)
 
 - Viperfish — Sloane's viperfish | Chauliodus
 - Fangtooth — Fangtooth fish | Common fangtooth | Ogrefish | Anoplogaster
 - Lanternfish — Myctophid
-- Hatchetfish — Marine hatchetfish | Deep-sea hatchetfish | Argyropelecus
-- Barreleye — Barreleye fish | Spookfish | Macropinna | Pacific barreleye
+- Hatchetfish — Marine hatchetfish | Deep-sea hatchetfish | Argyropelecus | Silver hatchetfish
+- Barreleye — Barreleye fish | Spookfish | Macropinna | Pacific barreleye | Fish with a see-through head | See-through head fish | Transparent head fish
 - Dragonfish — Black dragonfish | Barbeled dragonfish | Deep-sea dragonfish | Stomiid
-- Oarfish — Giant oarfish | King of herrings | Regalecus
-- Coelacanth — Latimeria
+- Oarfish — Giant oarfish | King of herrings | Regalecus | Doomsday fish | Earthquake fish | Messenger from the Sea God's Palace
+- Coelacanth — Latimeria | Living fossil | Old fourlegs | Dinofish
 - Frilled Shark — Frill shark | Chlamydoselachus
 - Goblin Shark — Goblin | Mitsukurina
 - Greenland Shark — Greenland sleeper | Gurry shark | Grey shark | Somniosus microcephalus
 - Yeti Crab — Kiwa | Yeti lobster | Hoff crab
 - Japanese Spider Crab — Giant spider crab | Spider crab | Taka-ashi-gani
 - Sea Pig — Scotoplanes
-- Zombie Worm — Osedax | Bone-eating worm | Bone-eating snot-flower | Boneworm
+- Zombie Worm — Osedax | Bone-eating worm | Bone-eating snot-flower | Boneworm | Bone-eating snot-flower worm
 - Nautilus — Chambered nautilus | Nautilus pompilius | Palau nautilus | Bellybutton nautilus | Crusty nautilus | Allonautilus
 
 ### Tier 3: known to fans (42)
 
-- Black Swallower — Great swallower | Chiasmodon
-- Stoplight Loosejaw — Loosejaw | Malacosteus
+- Black Swallower — Great swallower | Chiasmodon | Swallower
+- Stoplight Loosejaw — Loosejaw | Malacosteus | Stoplight fish | Rat-trap fish
 - Bristlemouth — Cyclothone
-- Snailfish — Liparid
-- Tripod Fish — Tripod spiderfish | Bathypterois | Spiderfish
-- Rattail — Grenadier | Macrourid
-- Orange Roughy — Roughy | Slimehead | Deep sea perch | Red roughy
+- Snailfish — Liparid | Deepest fish
+- Tripod Fish — Tripod spiderfish | Bathypterois | Spiderfish | Abyssal spiderfish
+- Rattail — Grenadier | Macrourid | Abyssal grenadier | Giant grenadier | Whiptail | Pacific grenadier
+- Orange Roughy — Roughy | Slimehead | Deep sea perch | Red roughy | Roughie
 - Patagonian Toothfish — Chilean sea bass | Toothfish | Mero
 - Hagfish — Slime eel
-- Chimaera — Chimera | Ghost shark | Ratfish | Rabbitfish
+- Chimaera — Chimera | Ghost shark | Ratfish | Rabbitfish | Elephant fish | Elephant shark | Australian ghostshark
 - Megamouth Shark — Megamouth | Megachasma
 - Cookiecutter Shark — Cookiecutter | Cigar shark | Isistius
 - Sixgill Shark — Bluntnose sixgill | Sixgill | Cow shark | Hexanchus | Bluntnose sixgill shark | Hexanchus griseus
@@ -69,53 +69,53 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Firefly Squid — Sparkling enope squid | Hotaru-ika | Watasenia
 - Strawberry Squid — Cock-eyed squid | Histioteuthis
 - Humboldt Squid — Jumbo squid | Red devil
-- Atolla Jellyfish — Atolla | Coronate jellyfish | Alarm jellyfish
-- Siphonophore
-- Deep-sea Coral — Cold-water coral | Deep-water coral | Lophelia
+- Atolla Jellyfish — Atolla | Coronate jellyfish | Alarm jellyfish | Crown jellyfish | Crown jelly
+- Siphonophore — Hula skirt siphonophore | Erenna
+- Deep-sea Coral — Cold-water coral | Deep-water coral | Lophelia | Gorgonian | Gorgonians | Sea fan
 - Sea Lily — Crinoid | Stalked crinoid
 - Venus's Flower Basket — Venus flower basket | Euplectella
 - Glass Sponge — Hexactinellid
 - Scaly-foot Snail — Scaly-foot gastropod | Volcano snail | Sea pangolin | Chrysomallon
-- Vent Shrimp — Rimicaris | Eyeless shrimp
+- Vent Shrimp — Rimicaris | Eyeless shrimp | Blind shrimp | Hydrothermal vent shrimp
 - Squat Lobster — Munidopsis
 - Sea Spider — Pycnogonid
 - Phronima — Pram bug
 - Cuvier's Beaked Whale — Goose-beaked whale | Ziphius | Ziphius cavirostris
 - Beaked Whale — Mesoplodon | Ziphiid
 - Elephant Seal — Southern elephant seal | Northern elephant seal
-- Headless Chicken Monster — Headless chicken fish | Swimming sea cucumber | Enypniastes
+- Headless Chicken Monster — Headless chicken fish | Swimming sea cucumber | Enypniastes | Headless chicken | Pink see-through fantasia
 - Telescope Octopus — Amphitretus
 - Giant Phantom Jelly — Stygiomedusa | Phantom jellyfish
 
-### Tier 4: obscure (68)
+### Tier 4: obscure (72)
 
 - Football Fish — Himantolophus
 - Triplewart Seadevil — Cryptopsaras
-- Hairy Angler — Caulophryne | Fanfin seadevil | Fanfin angler
+- Hairy Angler — Caulophryne | Fanfin seadevil | Fanfin angler | Fanfin | Hairy seadevil
 - Sabretooth Fish — Sabretooth | Evermannella | Sabertooth Fish
 - Daggertooth — Anotopterus
 - Lancetfish — Longnose lancetfish | Alepisaurus
 - Telescopefish — Gigantura
 - Snaggletooth — Astronesthes
 - Barracudina
-- Whalefish — Cetomimid
-- Deep-sea Lizardfish — Bathysaurus
-- Cusk Eel — Abyssobrotula | Ophidiid | Abyssobrotula galatheae
+- Whalefish — Cetomimid | Tapetail | Bignose fish
+- Deep-sea Lizardfish — Bathysaurus | Lizardfish
+- Cusk Eel — Abyssobrotula | Ophidiid | Abyssobrotula galatheae | Brotula | Cusk
 - Eelpout — Zoarcid | Vent eelpout
 - Greenland Halibut — Greenland turbot | Black halibut
 - Sablefish — Black cod
 - Hoki — Blue grenadier | Blue hake
-- Black Scabbardfish — Black scabbard | Espada
+- Black Scabbardfish — Black scabbard | Espada | Scabbardfish
 - Escolar — Walu
 - Oilfish
 - Dealfish — Ribbonfish | Trachipterus
 - Sea Toad — Coffinfish | Chaunax
 - Deep-sea Batfish — Ogcocephalid
 - Antarctic Toothfish
-- Mariana Snailfish — Hadal snailfish | Pseudoliparis
+- Mariana Snailfish — Hadal snailfish | Pseudoliparis | Kermadec snailfish | Mariana hadal snailfish
 - Pacific Blackdragon — Black dragon | Ribbon sawtail fish | Idiacanthus
 - Pacific Sleeper Shark
-- Gulper Shark
+- Gulper Shark — Endeavour dogfish | Harrisson's dogfish | Harrisson's deepsea dogfish | Southern dogfish | Deepwater dogfish | Deep-sea dogfish
 - Kitefin Shark — Kitefin | Seal shark | Dalatias
 - Viper Dogfish — Viper shark
 - Portuguese Dogfish — Portuguese shark
@@ -131,9 +131,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Whiplash Squid — Mastigoteuthis
 - Cirrate Octopus — Cirrate | Finned octopus | Cirroteuthis
 - Jewel Squid
-- Big Red Jelly — Tiburonia
+- Big Red Jelly — Tiburonia | Big red jellyfish | Big red
 - Deepstaria
-- Helmet Jellyfish — Helmet jelly | Periphylla
+- Helmet Jellyfish — Helmet jelly | Periphylla | Santa's hat jellyfish | Santa hat jellyfish
 - Black Coral — Antipatharian
 - Venus Flytrap Anemone — Flytrap anemone
 - Carnivorous Sponge — Chondrocladia | Death-ball sponge
@@ -153,35 +153,39 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Narwhal — Unicorn whale | Unicorn of the sea | Monodon
 - Bearded Seadevil — Linophryne | Netdevil
 - Swordfish — Broadbill | Xiphias | Xiphias gladius
-- Deep-sea Skate — Bathyraja
+- Deep-sea Skate — Bathyraja | Deepwater skate
 - Bigeye Thresher — Bigeye thresher shark | Alopias superciliosus
 - Deep-water Catshark — Catshark | Apristurus | Pentanchid
 - Pyrosome — Sea pickle | Pyrosoma
+- Pink ling — Ling | Pink cusk-eel
+- Blue-eye trevalla — Blue-eye | Blue-eye cod | Deep sea trevalla | Blue-eye trevally | Bluenose
+- Tasmanian giant crab — Giant crab | Giant Tasmanian crab | Tasmanian king crab | Giant deepwater crab
+- Scampi — Langoustine | Langoustines | Norway lobster | Dublin Bay prawn | Deep-sea scampi
 
-### Tier 5: expert (144)
+### Tier 5: expert (200)
 
 - Wolftrap Angler — Lasiognathus | Wolftrap seadevil
 - Whipnose Angler — Whipnose | Gigantactis
 - Ghostly Seadevil — Haplophryne
 - Dreamer — Oneirodes
 - Bigscale — Ridgehead | Melamphaid
-- Cutthroat Eel — Synaphobranchid
+- Cutthroat Eel — Synaphobranchid | Arrowtooth eel
 - Deep-sea Spiny Eel — Notacanth | Notacanthid
 - Halosaur
 - Slickhead — Alepocephalid
 - Tubeshoulder
 - Pearleye
 - Waryfish
-- Crestfish — Lophotus
+- Crestfish — Lophotus | Unicorn crestfish
 - Tube-eye — Thread-tail | Stylephorus
 - Flabby Whalefish
-- Red Velvet Whalefish
+- Red Velvet Whalefish — Red whalefish
 - Scaly Dragonfish
 - Lightfish
 - Deep-sea Smelt — Bathylagid
 - Greeneye
-- Alfonsino — Splendid alfonsino | Beryx
-- Oreo — Oreo dory | Smooth oreo | Black oreo
+- Alfonsino — Splendid alfonsino | Beryx | Imperador
+- Oreo — Oreo dory | Smooth oreo | Black oreo | Oreo dories | Spiky oreo | Warty oreo
 - Pelagic Armourhead — Pelagic Armorhead
 - Thornyhead — Shortspine thornyhead | Idiot fish
 - Roundnose Grenadier
@@ -193,7 +197,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pocket Shark — Mollisquama
 - Prickly Shark
 - Bramble Shark
-- Angular Roughshark
+- Angular Roughshark — Roughshark
 - Birdbeak Dogfish
 - Crocodile Shark
 - Smalltooth Sand Tiger
@@ -204,7 +208,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Chiroteuthis
 - Octopoteuthis
 - Apolemia
-- Giant Siphonophore — Praya
+- Giant Siphonophore — Praya | Praya dubia
 - Flying Spaghetti Monster — Bathyphysa
 - Darth Vader Jellyfish — Bathykorus
 - Red Paper Lantern Jellyfish — Benthocodon
@@ -304,6 +308,62 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Umbellula — Deep-sea sea pen | Deep sea pen
 - Shortraker Rockfish — Sebastes borealis
 - Rougheye Rockfish — Sebastes aleutianus
+- Blue ling
+- Gemfish — King barracouta
+- Ribaldo — Common mora | Deep-sea cod
+- Royal red prawn — Royal red | Royal red shrimp
+- Scarlet prawn — Carabinero | Carabineros | Scarlet shrimp | Cardinal prawn
+- Faceless cusk — Faceless fish | Faceless cusk eel | Typhlonus nasus
+- King dory
+- Mirror dory
+- Hapuku — Hapuka | New Zealand groper
+- Wreckfish — Bass groper | Bass grouper | Stone bass | Polyprion
+- Frostfish — Silver scabbardfish | Southern frostfish
+- Ocean perch — Bigeye ocean perch | Pacific ocean perch | Redfish
+- Deepwater flathead — Deep-sea flathead
+- Prickly dogfish
+- False catshark
+- Sixgill stingray
+- Icefish — Crocodile icefish | White-blooded fish | Antarctic icefish
+- Pomfret — Ray's bream | Atlantic pomfret | Bigscale pomfret
+- Atlantic halibut — Halibut | Pacific halibut
+- Sawtooth eel
+- Bony-eared assfish — Assfish
+- Bloodybelly comb jelly — Blood-belly comb jelly
+- Stubby squid — Bobtail squid | Googly-eyed squid | North Pacific bobtail squid
+- Gummy squirrel
+- Arrow worm — Arrow worms | Chaetognath
+- Beard worm — Beard worms | Pogonophoran
+- Elvis worm — Elvis worms | Scale worm | Scale worms | Glitter worm
+- Gossamer worm — Tomopteris
+- Green bomber worm — Green bomber | Bomber worm | Swima
+- Pigbutt worm — Flying buttocks
+- Pancake urchin — Leather urchin | Tam o' Shanter urchin
+- Precious coral — Red coral | Pink coral
+- Gold coral
+- Cosmic jellyfish — Cosmic jelly
+- Dinner plate jelly — Dinner plate jellyfish | Solmissus
+- Dandelion siphonophore — Dandelion animal
+- Pearlside — Pearlsides
+- Flashlight fish — Splitfin flashlightfish
+- Jellynose fish — Jellynose | Tadpole fish | Ateleopus
+- Grideye fish — Grideye | Ipnops
+- Ocean sunfish — Sunfish | Mola mola | Mola
+- Stargazer — Stargazers | Giant stargazer
+- Bar cod — Banded rockcod | Bar rockcod
+- Greeneye spurdog — Greeneye dogfish | Green-eyed dogfish
+- Silky jelly — Silky medusa | Colobonema
+- Gibberfish
+- Pricklefish
+- Hammerjaw
+- Bobtail snipe eel — Bobtail eel
+- Snubnosed eel — Snubnose eel | Pugnose eel
+- Duckbill eel — Witch eel
+- Longneck eel
+- Ethereal snailfish
+- Deep-sea sole
+- Tonguefish
+- Armoured searobin — Armored searobin | Armoured gurnard
 
 ### Tier 6: rare jackpots (3)
 
@@ -311,44 +371,50 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Xenophyophore — Syringammina
 - Sea Daisy — Xyloplax
 
-## Refused on purpose (37)
+## Refused on purpose (43)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Deep-sea fish | Deep sea creature | Deep sea animal | Deep sea monster | Deep sea shark | Deep sea squid | Deep sea octopus | Deep sea jellyfish | Deep sea crabs | Deep sea shrimp | Deep sea worm | Deep sea eel | Abyssal fish | Glowing fish | Bioluminescent fish — "There are thousands of those. Name one."
-- Octopus | Octopi | Giant octopus | Giant Pacific octopus | Common octopus | Blue-ringed octopus | Mimic octopus — "Octopuses live at every depth. Name one of the deep ones."
+- Octopus | Octopi | Giant octopus | Giant Pacific octopus | Common octopus | Blue-ringed octopus | Mimic octopus | Blanket octopus — "Octopuses live at every depth. Name one of the deep ones."
 - Squid — "Squid live at every depth. Name one of the deep ones."
 - Jellyfish | Jelly — "Most drift near the surface. Name one of the deep ones."
-- Shark | Gummy shark | Sawshark | Piked dogfish | Spiny dogfish | Spurdog | Dogfish | Sevengill shark — "Most sharks hunt nearer the surface. Name one of the deep ones."
-- Whale | Blue whale | Humpback whale | Killer whale | Orca | Grey whale | Gray whale | Minke whale | Right whale | Bowhead whale | Fin whale | Sei whale | Bryde's whale | Beluga — "Most whales feed near the surface. Name one that dives deep."
-- Seal | Sea lion | Walrus — "Most seals feed in the shallows. Name one that dives deep."
-- Crab | Shrimp | Prawn | Lobster | Eel | Worm | Starfish | Sea star | Brittle star | Sea cucumber | Sea urchin | Sea anemone | Anemone | Sponge | Snail | Clam | Comb jelly | Ctenophore | Spiny lobster | Rock lobster | King crab | Red king crab | Snow crab | Feather star | Basket star | Sea pen | Amphipod | Copepod | Skate — "They live at every depth. Name one of the deep ones."
-- Fish | Whitefish — "That covers a lot of water. Name a deep one."
+- Shark | Gummy shark | Sawshark | Piked dogfish | Spiny dogfish | Spurdog | Dogfish | Sevengill shark | Flake | Wobbegong | Port Jackson shark | Grey nurse shark | Gray nurse shark | Bronze whaler | Reef shark | Blacktip reef shark | Nurse shark | Lemon shark — "Most sharks hunt nearer the surface. Name one of the deep ones."
+- Whale | Blue whale | Humpback whale | Killer whale | Orca | Grey whale | Gray whale | Minke whale | Right whale | Bowhead whale | Fin whale | Sei whale | Bryde's whale | Beluga | Humpback | Southern right whale | Beluga whale — "Most whales feed near the surface. Name one that dives deep."
+- Seal | Sea lion | Walrus | Fur seal | Leopard seal | Australian sea lion | Monk seal — "Most seals feed in the shallows. Name one that dives deep."
+- Crab | Shrimp | Prawn | Lobster | Eel | Worm | Starfish | Sea star | Brittle star | Sea cucumber | Sea urchin | Sea anemone | Anemone | Sponge | Snail | Clam | Comb jelly | Ctenophore | Spiny lobster | Rock lobster | King crab | Red king crab | Snow crab | Feather star | Basket star | Sea pen | Amphipod | Copepod | Skate | Mussel | Mussels | Tiger prawn | King prawn | Banana prawn | Bristle worm | Bobbit worm | Ribbon worm | Spoon worm | Peanut worm | Urchin | Barnacle | Barnacles | Sea snail | Clams | Scallop | Scallops | Sea sponge | Plankton | Zooplankton — "They live at every depth. Name one of the deep ones."
+- Fish | Whitefish | Ugly fish | Weird fish — "That covers a lot of water. Name a deep one."
 - Coral | Coral reef | Brain coral — "Reef corals need sunlight. Name one of the cold, dark kinds."
-- Clownfish | Nemo | Dory | Blue tang | Seahorse | Pufferfish | Lionfish | Parrotfish | Sea turtle | Turtle | Sea otter | Octopus Paul | Pipefishs | Hogfishs | Ponyfish | Bonefish | Milkfish | Ladyfish | Weakfish | Cuttlefish — "A creature of the sunlit shallows."
-- Manta ray | Stingray | Ray | Eagle ray — "Rays keep mostly to the shallows and the upper ocean."
-- Great white shark | Great white | Hammerhead shark | Hammerhead | Tiger shark | Bull shark | Whale shark — "Dives deep at times, but hunts near the surface."
+- Clownfish | Nemo | Dory | Blue tang | Seahorse | Pufferfish | Lionfish | Parrotfish | Sea turtle | Turtle | Sea otter | Octopus Paul | Pipefishs | Hogfishs | Ponyfish | Bonefish | Milkfish | Ladyfish | Weakfish | Cuttlefish | Slipper lobster | Spotted handfish | Flounder | Spanish dancer | Nudibranch | Sea slug | Sea hare | Loggerhead turtle | Green turtle | Hawksbill turtle | Leafy sea dragon | Weedy sea dragon | Sea dragon | Giant cuttlefish | Crown-of-thorns starfish | Blue groper | Eastern blue groper | Barramundi | Snapper | Flathead | Bream | Whiting | Mullet | Kingfish | Yellowtail kingfish | Mulloway | Leatherjacket | Stonefish | Oyster | Oysters | Abalone | Pipi | Pipis | Moreton Bay bug | Balmain bug | Mud crab | Blue swimmer crab | Soldier crab — "A creature of the sunlit shallows."
+- Manta ray | Stingray | Ray | Eagle ray | Manta | Electric ray | Torpedo ray — "Rays keep mostly to the shallows and the upper ocean."
+- Great white shark | Great white | Hammerhead shark | Hammerhead | Tiger shark | Bull shark | Whale shark | Basking shark | Thresher shark | Thresher | Common thresher | Oceanic whitetip | Porbeagle | Salmon shark | Jaws | White shark | White pointer | Mako shark | Shortfin mako | Blue shark — "Dives deep at times, but hunts near the surface."
 - Moray eel | Moray — "A reef eel of the shallows."
 - Electric eel — "A freshwater fish of South America, and not an eel at all."
-- Box jellyfish | Portuguese man o' war | Man o' war | Moon jellyfish | Lion's mane jellyfish — "A drifter of the surface and the shallows."
-- Dolphin | Porpoise | Manatee | Dugong — "Never strays far from the air above."
-- Emperor penguin | Penguin — "Dives to 500 m, but lives on the ice and in the upper ocean."
+- Box jellyfish | Portuguese man o' war | Man o' war | Moon jellyfish | Lion's mane jellyfish | Bluebottle | Irukandji | Sea wasp | Marine stinger — "A drifter of the surface and the shallows."
+- Dolphin | Porpoise | Manatee | Dugong | Bottlenose dolphin | Otter | Sea snake | Crocodile | Saltwater crocodile | Polar bear — "Never strays far from the air above."
+- Emperor penguin | Penguin | King penguin | Little penguin | Fairy penguin — "Dives to 500 m, but lives on the ice and in the upper ocean."
 - Leatherback turtle | Leatherback — "Dives past 1,000 m now and then, but lives mostly near the surface."
-- Tuna | Barracudas | Marlin | Mackerel | Sailfishs | Bluefish | Garfishs | Salmon | Flying fish — "A hunter of the upper ocean."
+- Tuna | Barracudas | Marlin | Mackerel | Sailfishs | Bluefish | Garfishs | Salmon | Flying fish | Bluefin tuna | Yellowfin tuna | Southern bluefin tuna — "A hunter of the upper ocean."
 - Frogfish — "An anglerfish, but one of shallow reefs."
 - Red-lipped batfish — "A Galápagos oddity of fairly shallow water."
-- Megalodon | The Meg — "Extinct, and a hunter of warm coastal seas. The films moved it to the deep."
+- Megalodon | The Meg | Megalodon shark — "Extinct, and a hunter of warm coastal seas. The films moved it to the deep."
 - Kraken — "A myth, probably born of the giant squid. Name the real thing."
 - Leviathan — "A sea monster of the Bible. Name a real one."
-- Cthulhu | Great Cthulhu — "Asleep in the deep, but invented by H. P. Lovecraft for his stories."
+- Cthulhu | Great Cthulhu | Dagon | Father Dagon | Mother Hydra | Shoggoth — "Asleep in the deep, but invented by H. P. Lovecraft for his stories."
 - Deep One | Deep Ones — "A creature from H. P. Lovecraft's stories, not the real deep."
 - Bloop — "A loud, deep sound heard in 1997, later traced to breaking ice. Not a creature."
-- SpongeBob | SpongeBob SquarePants | Patrick Star | Squidward — "Lives in Bikini Bottom, under a tropical lagoon."
+- SpongeBob | SpongeBob SquarePants | Patrick Star | Squidward | Mr Krabs | Sandy Cheeks | Gary the Snail | Patrick — "Lives in Bikini Bottom, under a tropical lagoon."
 - Sea pansy — "A soft coral of sandy coastal shallows, not the deep."
-- Crayfish | Crawfish | Crawdad | Yabby | Freshwater crayfish — "Freshwater crayfish live in rivers and lakes, and sea crayfish on coastal reefs. Not the deep."
+- Crayfish | Crawfish | Crawdad | Yabby | Freshwater crayfish | Marron — "Freshwater crayfish live in rivers and lakes, and sea crayfish on coastal reefs. Not the deep."
 - Angelfishs — "A fish of sunlit reefs and rivers. Did you mean the anglerfish?"
 - Goldfish | Catfish | Tigerfish | Leaf fish | Carp | Pike | Trout | Perch | Piranha — "A fish of rivers and lakes, not the deep sea."
 - Batfish — "Some batfish live deep and some on shallow reefs. Name one of the deep ones."
 - Rockfish — "Some rockfish live deep, but most keep to reefs and the shelf. Name one of the deep ones."
 - Krill | Antarctic krill — "Swarms mostly in the upper ocean, where whales come to feed."
 - Conger eel | Conger — "An eel of rocky coasts and wrecks, mostly in shallow water."
+- Mermaid | Mermaids | Merman | Siren | Sirens | Sea monster | Sea monsters | Loch Ness monster | Nessie | Scylla | Charybdis | Davy Jones | Godzilla | Poseidon | Neptune | Aquaman | Ariel | Ursula — "A creature of stories, not of the deep."
+- Sea serpent | Sea serpents — "A sailor's tale, most likely born of the oarfish. Name the real thing."
+- Seaweed | Kelp | Giant kelp | Algae | Phytoplankton | Seagrass — "A plant of the sunlit shallows. Nothing green grows in the dark."
+- Mosasaur | Mosasaurus | Plesiosaur | Plesiosaurus | Ichthyosaur | Liopleurodon | Dunkleosteus | Trilobite | Ammonite | Dinosaur — "Extinct for millions of years. The deep wants a living creature."
+- Submarine | Submersible | Titanic | Shipwreck | Diver | Scuba diver | James Cameron — "It visits the deep. It doesn't live there."
+- Mariana Trench | Challenger Deep | Hydrothermal vent | Black smoker | Abyss | Midnight zone | Twilight zone | Whale fall | Marine snow | Bioluminescence | Seamount — "A place in the deep, not a creature of it."

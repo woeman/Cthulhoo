@@ -6,7 +6,7 @@ Rules: A phrase of two or more Latin words, or the Latin behind an abbreviation 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (405 answers)
+## Accepted now (602 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -41,7 +41,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Habeas corpus
 - Ad nauseam
 - Mea culpa — Mea maxima culpa
-- Per annum
+- Per annum — p.a.
 - Per capita
 - Per diem
 - Pro bono — Pro bono publico
@@ -50,7 +50,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tempus fugit
 - Memento mori
 - Persona non grata
-- Deus ex machina — Ex machina
+- Deus ex machina — Ex machina | Deus ex
 - In vitro — In vitro fertilisation | In vitro fertilization
 - In memoriam
 - Magnum opus
@@ -70,7 +70,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Circa — ca
 - Ave Maria
 
-### Tier 3: known to fans (74)
+### Tier 3: known to fans (75)
 
 - Lorem ipsum — Lorem ipsum dolor sit amet | Lorem ipsum dolor
 - Alea iacta est — Alea jacta est | Iacta alea est
@@ -146,8 +146,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Aurora borealis
 - Spina bifida
 - Gluteus maximus
+- Ceteris paribus — Caeteris paribus | Cœteris paribus | Ceterus paribus | Cetirus paribus
 
-### Tier 4: obscure (129)
+### Tier 4: obscure (150)
 
 - Videlicet — viz
 - Confer — cf
@@ -158,7 +159,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Floruit — fl.
 - Per procurationem — pp | Per pro
 - Fidei defensor — Fid def | FD
-- Dei gratia — DG
+- Dei gratia — DG | Dei gratia regina | Dei gratia rex
 - Deo volente — DV
 - Deo gratias
 - Ad majorem Dei gloriam — Ad maiorem Dei gloriam | AMDG | A.M.D.G.
@@ -168,7 +169,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Stare decisis
 - Amicus curiae
 - Ultra vires
-- Obiter dictum
+- Obiter dictum — Obiter
 - Mutatis mutandis
 - Nolo contendere
 - Ex parte
@@ -176,7 +177,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ex cathedra
 - Ex nihilo — Ex nihilo nihil fit | Creatio ex nihilo | Nihil ex nihilo
 - Ex tempore
-- De minimis
+- De minimis — De minimis non curat lex
 - Mala fide
 - Jus soli — Ius soli
 - Jus sanguinis — Ius sanguinis
@@ -193,7 +194,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ab initio
 - De novo
 - De profundis
-- De mortuis nil nisi bonum — De mortuis nihil nisi bonum
+- De mortuis nil nisi bonum — De mortuis nihil nisi bonum | Nil nisi bonum
 - De gustibus non est disputandum — De gustibus
 - Ad interim
 - Ad valorem
@@ -212,7 +213,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ars longa, vita brevis — Ars longa
 - Festina lente
 - Nemo me impune lacessit
-- Si vis pacem, para bellum — Si vis pacem
+- Si vis pacem, para bellum — Si vis pacem | Para bellum
 - Fortes fortuna adiuvat — Fortes fortuna juvat | Audentes fortuna iuvat | Fortuna audaces iuvat
 - Panem et circenses
 - Carpe noctem
@@ -278,8 +279,29 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pie Jesu
 - O Fortuna
 - Homo erectus
+- Ex ante
+- Ex post
+- Homo economicus — Homo oeconomicus
+- Consensus ad idem — Ad idem
+- Non est factum
+- Contra proferentem — Contra proferentum
+- Novus actus interveniens — Novus actus
+- Nemo dat quod non habet — Nemo dat
+- Forum non conveniens
+- Cum hoc ergo propter hoc — Cum hoc
+- Terra Australis — Terra Australis Incognita
+- Carthago delenda est — Delenda est Carthago | Ceterum censeo Carthaginem esse delendam
+- Numero
+- Nova Scotia
+- Lapis lazuli
+- Aloe vera
+- Boa constrictor
+- Ursa Major
+- Ursa Minor
+- Proxima Centauri
+- Divide et impera — Divide ut regnes
 
-### Tier 5: expert (145)
+### Tier 5: expert (320)
 
 - Loco citato — loc cit
 - Et sequens — et seq | Et sequentes | Et sequentia
@@ -287,7 +309,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Librae, solidi, denarii — LSD | £sd
 - Nemine contradicente — Nem con
 - Pro re nata — PRN
-- Bis in die — BID
+- Bis in die — BID | BD
 - Nil per os — NPO | Nihil per os
 - Ab urbe condita — AUC | A.U.C.
 - Intra vires
@@ -299,7 +321,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Audi alteram partem
 - Nemo judex in causa sua
 - Quantum meruit
-- Volenti non fit injuria
+- Volenti non fit injuria — Volenti
 - Corpus juris
 - Pendente lite
 - Sui juris
@@ -323,7 +345,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Inter vivos
 - In propria persona
 - In hoc signo vinces
-- In nomine Patris
+- In nomine Patris — In nomine Patris et Filii et Spiritus Sancti
 - In omnia paratus
 - Multum in parvo
 - Nolens volens
@@ -363,7 +385,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pari passu
 - Locus standi
 - Locus classicus
-- Sua sponte
+- Sua sponte — Sponte sua
 - Pro hac vice
 - Nolle prosequi
 - Lis pendens
@@ -383,7 +405,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Miserere mei, Deus — Miserere | Miserere mei
 - Hoc est corpus meum — Hoc est corpus
 - Sede vacante
-- Motu proprio
+- Motu proprio — Ex proprio motu | Proprio motu
 - Vade retro Satana — Vade retro | Vade retro Satanas
 - Si monumentum requiris, circumspice — Si monumentum requiris | Lector, si monumentum requiris, circumspice
 - Timor mortis conturbat me
@@ -426,6 +448,181 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Statim — Stat
 - Ter in die — TID | Ter die sumendum | TDS
 - Quater in die — QID | Quater die sumendum | QDS
+- Quantum valebat
+- Lex loci — Lex loci contractus | Lex loci delicti
+- Lex fori
+- Locus in quo
+- Quo warranto
+- Scire facias
+- Fieri facias
+- Subpoena duces tecum — Duces tecum
+- Subpoena ad testificandum — Ad testificandum
+- Ad litem — Guardian ad litem
+- Functus officio
+- Ex turpi causa non oritur actio — Ex turpi causa
+- Parens patriae
+- Pro se
+- In forma pauperis
+- Per stirpes
+- Per incuriam
+- Per curiam
+- Per quod
+- Jus cogens — Ius cogens
+- Uti possidetis — Uti possidetis juris
+- Rebus sic stantibus
+- Opinio juris — Opinio iuris
+- Erga omnes
+- Vis major — Vis maior
+- Animus possidendi
+- Bona vacantia
+- Caveat venditor
+- Mare liberum
+- Mare clausum
+- Res communis
+- Nunc pro tunc
+- In pari delicto
+- In pari materia
+- In limine
+- In terrorem
+- In transitu
+- In specie
+- Inter se
+- Inter partes
+- Ex aequo et bono — Ex aequo
+- Ex abundanti cautela
+- De die in diem
+- Argumentum ad baculum — Ad baculum
+- Argumentum ad verecundiam — Ad verecundiam
+- Argumentum ad ignorantiam — Ad ignorantiam
+- Argumentum ad misericordiam — Ad misericordiam
+- Non causa pro causa
+- Circulus in probando
+- Salva veritate
+- Ex silentio — Argumentum ex silentio
+- Ex vi termini
+- Ab origine
+- Orta recens quam pura nites
+- Sidere mens eadem mutato
+- Scientia manu et mente
+- Postera crescam laude
+- Sub cruce lumen
+- Naturam primum cognoscere rerum
+- Scientia ac labore
+- Cygnis insignis
+- Veritate et virtute
+- Laus Deo
+- Luceat lux vestra
+- Nil sine labore
+- Quantum potes tantum aude
+- Crux Australis
+- Floreat Etona
+- Pro Deo et patria
+- Deo duce
+- Nil sine numine
+- Labore et honore
+- Virtute et labore
+- Vincit veritas — Vincit omnia veritas | Veritas vincit
+- Vincit qui se vincit
+- Ad altiora — Altiora peto
+- Sic itur ad astra
+- Mens agitat molem
+- Non sibi sed omnibus — Non sibi
+- Non nobis solum
+- Non ducor, duco
+- Vivat, crescat, floreat
+- Nil satis nisi optimum
+- Superbia in proelio
+- Arte et labore
+- Victoria concordia crescit
+- Acta non verba — Facta non verba | Res non verba
+- Aut Caesar aut nihil — Aut Caesar aut nullus
+- Aut vincere aut mori
+- Sic parvis magna
+- Decus et tutamen
+- Vivat Rex — Vivat Regina
+- Elizabeth Regina — Charles Rex | Elizabeth II Regina | Victoria Regina
+- Draco dormiens nunquam titillandus
+- Caecilius est in horto
+- Romani ite domum
+- Horribile dictu
+- Sola fide
+- Sola scriptura
+- Veni Creator Spiritus
+- Et cum spiritu tuo
+- Fiat voluntas tua
+- Non nobis Domine — Non nobis
+- Lux lucet in tenebris
+- Non serviam
+- Veritas vos liberabit
+- In saecula saeculorum — In secula seculorum
+- In partibus infidelium — In partibus
+- In pectore
+- Ex voto
+- Anno mundi
+- Anno regni
+- Anno urbis conditae
+- Ante Christum — Ante Christum natum
+- Aetatis suae — Aetatis | Aetat | Aet
+- Obiit — ob.
+- Vide infra
+- Vide supra
+- Ut supra
+- Ut infra
+- Idem quod — i.q.
+- Editio princeps
+- Et uxor
+- Per mille — Per mil
+- Recipe — Rx
+- Per os
+- Legum Magister — LLM
+- Corpus callosum
+- Corpus luteum
+- Pia mater
+- Linea alba
+- Foramen magnum
+- Rectus abdominis
+- Latissimus dorsi
+- Placenta praevia — Placenta previa
+- Dementia praecox
+- Anorexia nervosa
+- Diabetes mellitus
+- Tinea pedis
+- Livor mortis
+- Algor mortis
+- Ante partum
+- Canis Major
+- Canis Minor
+- Corona Borealis
+- Mare Tranquillitatis
+- Ultima Thule
+- Canis lupus — Canis lupus familiaris
+- Felis catus
+- Panthera leo
+- Escherichia coli — E coli
+- Arbor vitae
+- Lignum vitae
+- Sal volatile
+- Nux vomica
+- Vox humana
+- Camera lucida
+- Cursus honorum
+- Mos maiorum
+- Pax deorum
+- Primus pilus
+- Gratias tibi ago
+- Bellum omnium contra omnes
+- Imperium in imperio
+- Ab extra
+- Ab intra
+- Ab irato
+- Ex animo
+- Inter nos
+- In esse
+- In posse
+- In nuce
+- In ovo
+- In statu nascendi
+- In statu pupillari
 
 ### Tier 6: rare jackpots (3)
 
@@ -433,19 +630,19 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ignis fatuus
 - Pons asinorum
 
-## Refused on purpose (16)
+## Refused on purpose (20)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Latin | Latin phrase | Phrase | Motto — "Which one? Name a phrase."
-- Ergo | Sic | Verbatim | Gratis | Passim | Stet | Via | Quasi | Alibi | Agenda | Bonus | Ego | Veto | Status | Quorum | Data | Alumni | Memorandum | Memo | Referendum | Excelsior | Veritas | Caveat | Placebo | Alias | Minutiae | Addendum | Exit | Tandem | Ditto — "A single word, not a phrase."
-- Déjà vu | De rigueur | Raison d'être | Je ne sais quoi | Coup de grâce | Fait accompli | Esprit de corps | Carte blanche | Joie de vivre | Bon appétit | Faux pas | Laissez-faire | Noblesse oblige | Savoir faire | Hors d'oeuvre | Tête-à-tête | Vis-à-vis | C'est la vie | Honi soit qui mal y pense | Pièce de résistance | Crème de la crème | Nom de plume | Femme fatale | Bête noire | Cul-de-sac | Par excellence | En masse | En route | RSVP | Bon voyage | Avant-garde | Coup d'état | Double entendre | Fin de siècle | Ménage à trois | Enfant terrible | Dieu et mon droit | Plus ça change | Voilà | Danse macabre | Je pense, donc je suis | Bon vivant | Touché — "French, not Latin."
-- Sotto voce | Al fresco | Al dente | A cappella | Prima donna | La dolce vita | Dolce vita | Dolce far niente | Bravo | Ciao | Terracotta — "Italian, not Latin."
+- Ergo | Sic | Verbatim | Gratis | Passim | Stet | Via | Quasi | Alibi | Agenda | Bonus | Ego | Veto | Status | Quorum | Data | Alumni | Memorandum | Memo | Referendum | Excelsior | Veritas | Caveat | Placebo | Alias | Minutiae | Addendum | Exit | Tandem | Ditto | Affidavit | Emeritus | Ratio | Imprimatur | Magnificat | Curriculum | Alumnus | Campus | Media | Exeunt | Ultimatum | Audio | Superego | Regina | Rex | Erratum | Certiorari | Mandamus | Quota | Moratorium | Prospectus | Dictum | Animus | Imperium | Princeps | Aquila | Ave | Salve | Vale | Valete | Gloria | Sanctus | Credo | Confiteor | Benedictus | Benedicite | Requiescat | Australia | Victoria | Amicus — "A single word, not a phrase."
+- Déjà vu | De rigueur | Raison d'être | Je ne sais quoi | Coup de grâce | Fait accompli | Esprit de corps | Carte blanche | Joie de vivre | Bon appétit | Faux pas | Laissez-faire | Noblesse oblige | Savoir faire | Hors d'oeuvre | Tête-à-tête | Vis-à-vis | C'est la vie | Honi soit qui mal y pense | Pièce de résistance | Crème de la crème | Nom de plume | Femme fatale | Bête noire | Cul-de-sac | Par excellence | En masse | En route | RSVP | Bon voyage | Avant-garde | Coup d'état | Double entendre | Fin de siècle | Ménage à trois | Enfant terrible | Dieu et mon droit | Plus ça change | Voilà | Danse macabre | Je pense, donc je suis | Bon vivant | Touché | Force majeure | In lieu of | Née — "French, not Latin."
+- Sotto voce | Al fresco | Al dente | A cappella | Prima donna | La dolce vita | Dolce vita | Dolce far niente | Bravo | Ciao | Terracotta | Ancora imparo — "Italian, not Latin."
 - Kyrie eleison | Hoi polloi | Eureka | Hubris | Kudos | Gnothi seauton | Panta rhei | Alpha and omega — "Greek, not Latin."
 - Hasta la vista | Hasta la vista, baby | Mi casa es su casa | Que sera sera — "Spanish, or near enough. Not Latin."
 - Zeitgeist | Schadenfreude | Wanderlust | Gesundheit | Angst | Ich dien — "German, not Latin."
 - Hakuna matata — "Swahili, not Latin."
-- Rest in peace | The die is cast | I came, I saw, I conquered | Seize the day | I think, therefore I am | Time flies | Here be dragons | Know thyself | Fortune favours the bold | Who watches the watchmen | Buyer beware | Let the buyer beware | Nil by mouth | Bread and circuses | Peace be with you | Behold the man | In wine there is truth | Out of many, one | Remember you must die | God wills it | Dare to know — "That's the English. Try the Latin."
+- Rest in peace | The die is cast | I came, I saw, I conquered | Seize the day | I think, therefore I am | Time flies | Here be dragons | Know thyself | Fortune favours the bold | Who watches the watchmen | Buyer beware | Let the buyer beware | Nil by mouth | Bread and circuses | Peace be with you | Behold the man | In wine there is truth | Out of many, one | Remember you must die | God wills it | Dare to know | Faster higher stronger | All else equal | All else being equal | All other things being equal | Other things being equal | Divide and conquer | Divide and rule | Grain of salt | With a grain of salt | Southern lights | Northern lights | Doctor of Philosophy | And so on | And so forth | Southern land | Unknown southern land | In perpetuity — "That's the English. Try the Latin."
 - BC | Before Christ — "English: Before Christ. Its partner AD is the Latin one."
 - CE | BCE | Common Era | Before Common Era — "English: Common Era, not Latin."
 - Pig Latin — "A word game, not Latin."
@@ -453,3 +650,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Tyrannosaurus rex | T rex — "Mostly Greek: only rex is Latin."
 - Abracadabra — "A magic word of unknown origin, not a Latin phrase."
 - Hallelujah | Alleluia | Hosanna | Amen — "Hebrew, though the Latin Mass sings it too."
+- ASAP | FYI | DIY | AKA — "An abbreviation of English words, not of Latin ones."
+- Semper ubi sub ubi — "A schoolroom joke: 'always where under where'. Not a real phrase."
+- Romanes eunt domus | Romanes eunt domus est — "The centurion in Life of Brian would have you write out the correct version a hundred times."
+- Nolite te bastardes carborundorum — "Mock Latin from The Handmaid's Tale. It only looks the part."

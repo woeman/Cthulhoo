@@ -6,7 +6,7 @@ Rules: Any kind of rock, igneous, sedimentary or metamorphic, including the big 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (275 answers)
+## Accepted now (312 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -14,48 +14,48 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Granite — Pink granite | Grey granite | Gray granite | Red granite | Aberdeen granite | Cornish granite | Shap granite | Rubislaw granite | Barre granite | Quincy granite | Dartmoor granite | Moorstone
 - Marble
-- Limestone
-- Sandstone — Red sandstone
-- Basalt — Basaltic rock | Columnar basalt | Pillow basalt | Pillow lava | Flood basalt | Basaltic lava
-- Slate — Welsh slate | Delabole slate | Cornish slate
-- Chalk
+- Limestone — Limerock
+- Sandstone — Red sandstone | Sandrock | Bush rock | Quartz sandstone
+- Basalt — Basaltic rock | Columnar basalt | Pillow basalt | Pillow lava | Flood basalt | Basaltic lava | Blue metal | Vesicular basalt | Olivine basalt | MORB | Mid-ocean ridge basalt | Amygdaloidal basalt
+- Slate — Welsh slate | Delabole slate | Cornish slate | Roofing slate | Slate tile | Slate tiles
+- Chalk — Chalkstone
 - Igneous — Igneous rock
 - Sedimentary — Sedimentary rock
 - Metamorphic — Metamorphic rock
-- Pumice — Pumice stone
-- Obsidian — Volcanic glass | Dragonglass | Snowflake obsidian | Apache tear | Rainbow obsidian | Mahogany obsidian | Black obsidian
+- Pumice — Pumice stone | Pumicite
+- Obsidian — Volcanic glass | Dragonglass | Snowflake obsidian | Apache tear | Rainbow obsidian | Mahogany obsidian | Black obsidian | Obsidian glass
 
 ### Tier 2: common (22)
 
 - Shale
 - Flint — Flintstone
-- Coal — Coal rock
+- Coal — Coal rock | Coal seam | Coal measures
 - Quartzite — Metaquartzite | Orthoquartzite | Sioux quartzite
-- Gneiss
+- Gneiss — Nice | Neiss | Niess
 - Schist
 - Gabbro — Black granite | Absolute Black
 - Diorite
 - Andesite
-- Rhyolite
+- Rhyolite — Riolite
 - Tuff
 - Mudstone
 - Siltstone
 - Conglomerate
-- Breccia
+- Breccia — Brecha | Brechia | Bretcha
 - Dolomite — Dolostone | Dolomite rock
-- Volcanic rock — Lava rock | Volcanic stone | Lava | Lava stone | Pahoehoe | Aa lava | Aa | Ropy lava
-- Scoria — Cinder | Volcanic cinder
+- Volcanic rock — Lava rock | Volcanic stone | Lava | Lava stone | Pahoehoe | Aa lava | Aa | Ropy lava | Volcano rock | Volcano stone | Volcanic
+- Scoria — Cinder | Volcanic cinder | Red scoria
 - Chert — Hornstone | Lydite | Lydian stone
 - Soapstone — Steatite | Soap rock
 - Travertine
-- Rock salt — Halite
+- Rock salt — Halite | Himalayan salt | Pink salt | Himalayan pink salt | Himalayan rock salt | Salt | Table salt
 
 ### Tier 3: known to fans (43)
 
 - Peridotite
 - Dacite
-- Dolerite — Diabase | Whinstone | Microgabbro
-- Porphyry — Quartz porphyry | Rhomb porphyry
+- Dolerite — Diabase | Whinstone | Microgabbro | Tasmanian dolerite | Jurassic dolerite
+- Porphyry — Quartz porphyry | Rhomb porphyry | Granite porphyry
 - Pegmatite
 - Syenite
 - Trachyte
@@ -67,15 +67,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Migmatite
 - Claystone
 - Greywacke — Graywacke
-- Arkose
+- Arkose — Uluru arkose | Mutitjulu Arkose
 - Marl — Marlstone
 - Oolite — Oolitic limestone
 - Coquina
 - Tufa
-- Ironstone — Iron ore
+- Ironstone — Iron ore | Pilbara iron ore | Hematite ore | Haematite ore | Bog iron | Bog iron ore | Bog ore
 - Anthracite — Hard coal
 - Lignite — Brown coal
-- Bituminous coal — Black coal | Soft coal
+- Bituminous coal — Black coal | Soft coal | Coking coal | Thermal coal | Steaming coal | Metallurgical coal
 - Gypsum — Rock gypsum
 - Alabaster — Onyx marble | Egyptian alabaster | Calcite alabaster
 - Evaporite
@@ -96,7 +96,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Phonolite
 - Portland stone — Portland limestone
 
-### Tier 4: obscure (40)
+### Tier 4: obscure (41)
 
 - Tonalite
 - Norite
@@ -104,22 +104,22 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Perlite
 - Pitchstone
 - Larvikite — Blue Pearl granite | Blue Pearl | Emerald Pearl
-- Bluestone — Preseli bluestone | Spotted dolerite
+- Bluestone — Preseli bluestone | Spotted dolerite | Melbourne bluestone | Victorian bluestone
 - Puddingstone — Hertfordshire puddingstone
 - Greensand
 - Gritstone — Grit
 - Flagstone
 - Millstone grit
 - Oil shale
-- Banded iron formation — Banded ironstone | BIF
+- Banded iron formation — Banded ironstone | BIF | Banded iron | Brockman Iron Formation | Marra Mamba Iron Formation | Marra Mamba
 - Tillite
 - Blueschist — Glaucophane schist
 - Greenschist
-- Greenstone
+- Greenstone — Greenstone belt
 - Mica schist
 - Tektite
-- Chondrite — Carbonaceous chondrite | Ordinary chondrite
-- Moon rock — Lunar rock
+- Chondrite — Carbonaceous chondrite | Ordinary chondrite | Murchison meteorite
+- Moon rock — Lunar rock | Lunar basalt | Mare basalt
 - Plutonic rock — Plutonic
 - Intrusive rock — Intrusive
 - Extrusive rock — Extrusive
@@ -138,8 +138,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Agate
 - Bloodstone — Heliotrope
 - Tiger's eye — Tiger eye
+- Ore — Gold ore | Copper ore | Uranium ore | Silver ore | Tin ore | Nickel ore | Lead ore | Zinc ore | Ore body | Metal ore
 
-### Tier 5: expert (157)
+### Tier 5: expert (193)
 
 - Lamproite
 - Pyroxenite
@@ -173,12 +174,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ragstone — Kentish ragstone | Kentish rag
 - Freestone
 - Black shale
-- Laterite
+- Laterite — Nickel laterite
 - Calcrete
 - Silcrete
 - Ferricrete
 - Caliche
-- Phosphorite
+- Phosphorite — Phosphate rock | Rock phosphate | Phosphate
 - Radiolarite
 - Novaculite — Arkansas stone
 - Anhydrite
@@ -193,9 +194,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Argillite
 - Cataclasite
 - Pseudotachylite
-- Impactite
+- Impactite — Impact glass
 - Suevite
-- Fulgurite
+- Fulgurite — Lightning stone | Petrified lightning | Fossilised lightning | Fossilized lightning | Lightning glass
 - Moldavite
 - Pallasite
 - Achondrite — Eucrite | Howardite | Diogenite | HED meteorite
@@ -206,7 +207,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lewisian gneiss
 - Coral rag
 - Petrified wood — Fossilised wood | Fossilized wood
-- Nephrite
+- Nephrite — Pounamu | New Zealand greenstone | NZ greenstone
 - Jadeite — Jadeitite
 - Taconite
 - Elvan
@@ -221,7 +222,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Indiana limestone — Bedford stone
 - Jerusalem stone
 - Kota stone
-- Sydney sandstone — Hawkesbury sandstone
+- Sydney sandstone — Hawkesbury sandstone | Yellowblock | Yellowblock sandstone | Pyrmont sandstone | Pyrmont yellowblock | Gosford sandstone
 - Tyndall stone
 - Pietra serena
 - Istrian stone
@@ -270,7 +271,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hypabyssal rock — Hypabyssal
 - Granitoid
 - Microgranite
-- Monzogranite
+- Monzogranite — Adamellite
 - Leucogranite
 - Quartz diorite
 - Quartz monzonite
@@ -295,49 +296,85 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Metabasalt
 - Metagabbro
 - Sinter — Siliceous sinter | Geyserite
-- Sylvinite
+- Sylvinite — Potash | Potash ore
 - Jaspilite
 - Itabirite
+- Glacier ice — Glacial ice | Ice | Glacier
+- Tholeiite — Tholeiitic basalt | Tholeite
+- Alkali basalt — Alkali olivine basalt | Alkaline basalt
+- Wianamatta shale — Ashfield shale | Bringelly shale | Wianamatta
+- Bowral trachyte — Bowral stone | Mount Gibraltar trachyte
+- Moruya granite — Moruya stone
+- Helidon sandstone — Helidon freestone | Helidon stone
+- Mount Gambier limestone — Mount Gambier stone | Mt Gambier limestone | Gambier limestone
+- Tamala limestone — Coastal limestone | Tamala
+- Donnybrook stone — Donnybrook sandstone
+- Harcourt granite
+- Wombeyan marble
+- Angaston marble
+- Mintaro slate
+- Grampians sandstone — Stawell stone | Stawell freestone | Heatherlie sandstone | Heatherlie stone
+- Gabo Island granite — Gabo granite
+- Chillagoe marble
+- Buchan marble
+- Tiger iron
+- Zebra rock — Zebra stone
+- Mookaite — Mookaite jasper | Mook jasper
+- Coffee rock — Indurated sand | Humate rock
+- Duricrust — Hardpan | Iron pan
+- Gossan — Iron cap | Iron hat
+- Ophiolite
+- Beachrock
+- Australite
+- Pisolite — Pisolitic limestone | Pisolitic iron | Pisolitic ironstone | Channel iron | Channel iron deposit
+- Floatstone
+- Bafflestone
+- Bindstone
+- Framestone
+- Limu o Pele — Pele's seaweed
+- Palagonite — Palagonite tuff
+- Bentonite
+- Oil sand — Oil sands | Tar sand | Tar sands | Bituminous sand | Bituminous sands
 
 ### Tier 6: rare jackpots (1)
 
 - Itacolumite — Flexible sandstone
 
-## Refused on purpose (38)
+## Refused on purpose (54)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Quartz | Feldspar | Mica | Calcite | Pyrite | Haematite | Magnetite | Lodestone | Olivine | Garnet | Diamond | Ruby | Sapphire | Emerald | Topaz | Turquoise | Opal | Amethyst | Fluorite | Talc | Graphite | Asbestos | Galena | Malachite | Azurite | Moonstone | Rose quartz | Zircon | Beryl | Corundum | Hornblende | Pyroxene | Muscovite | Biotite | Orthoclase | Plagioclase | Kaolinite | Chalcedony | Cinnabar | Sulphur | Sulfur | Mineral | Brimstone | Rock crystal | Selenite — "A mineral, not a rock. Rocks are made of minerals."
-- Gold | Silver | Iron | Copper | Lead | Tin | Platinum | Aluminium | Metal — "A metal, not a rock."
+- Quartz | Feldspar | Mica | Calcite | Pyrite | Haematite | Magnetite | Lodestone | Olivine | Garnet | Diamond | Ruby | Sapphire | Emerald | Topaz | Turquoise | Opal | Amethyst | Fluorite | Talc | Graphite | Asbestos | Galena | Malachite | Azurite | Moonstone | Rose quartz | Zircon | Beryl | Corundum | Hornblende | Pyroxene | Muscovite | Biotite | Orthoclase | Plagioclase | Kaolinite | Chalcedony | Cinnabar | Sulphur | Sulfur | Mineral | Brimstone | Rock crystal | Selenite | Chrysoprase | Onyx | Citrine | Tourmaline | Peridot | Aquamarine | Spodumene | Cassiterite | Rutile | Ilmenite | Fool's gold | Labradorite | Quartz reef | Milky quartz | Smoky quartz | Boulder opal | Potch | Quartz vein | Vein quartz | Reef quartz | White quartz | Matrix opal — "A mineral, not a rock. Rocks are made of minerals."
+- Gold | Silver | Iron | Copper | Lead | Tin | Platinum | Aluminium | Metal | Nickel | Zinc | Lithium | Uranium | Gold nugget | Nugget — "A metal, not a rock."
 - Amber | Copal — "Fossilised tree resin, not a rock."
 - Coral — "An animal. Its skeletons build reefs that can turn into limestone."
 - Fossil | Ammonite | Trilobite — "Rocks hold them, but a fossil isn't a kind of rock."
 - Magma | Molten rock — "Molten rock. Once it cools and sets, it becomes a rock such as basalt."
 - Volcanic ash | Ash — "Loose ash. Settled and hardened, it becomes tuff."
-- Sand | Sediment — "Loose sediment, not yet a rock. Cemented together, it becomes sandstone."
+- Sand | Sediment | Mineral sands | Black sand | Beach sand — "Loose sediment, not yet a rock. Cemented together, it becomes sandstone."
 - Mud | Clay | Silt | Ooze | Kaolin | China clay — "Loose sediment, not yet a rock. Pressed into stone, it becomes mudstone."
 - Soil | Dirt | Earth | Loam | Topsoil — "A mix of rock grains, rotting plants and life. Not a rock."
 - Peat — "Not yet a rock. Given time and pressure, it becomes coal."
-- Boulder | Pebble | Cobble | Cobblestone | Gravel — "A size of rock, not a kind of rock."
+- Boulder | Pebble | Cobble | Cobblestone | Gravel | River rock | River stone | River pebbles — "A size of rock, not a kind of rock."
 - Crystal — "A shape that minerals grow in, not a rock."
 - Geode | Thunder egg — "A hollow stone lined with crystals: a shape, not a kind of rock."
 - Stalactite | Stalagmite — "A shape that rock takes in caves, not a kind of rock."
 - Meteor | Shooting star — "The streak of light, not the rock. The rock that lands has another name."
 - Asteroid | Comet — "A rocky body in space, not a kind of rock."
-- Concrete | Brick | Cement | Tarmac | Asphalt | Mortar | Terrazzo | Glass | Breeze block | Cinder block | Clinker | Porcelain | Coke — "Made by people, not by nature."
+- Concrete | Brick | Cement | Tarmac | Asphalt | Mortar | Terrazzo | Glass | Breeze block | Cinder block | Clinker | Porcelain | Coke | Engineered stone | Caesarstone | Bitumen | Plaster | Gyprock | Plasterboard | Tiles | Fibro | Besser block | Besser brick | Pavers | Terracotta | Ceramic | Quicklime | Lime | Trinitite | Dry ice — "Made by people, not by nature."
 - Rock and roll | Rock 'n' roll | Punk rock | Hard rock | Glam rock | Prog rock | Indie rock | Soft rock | Classic rock | Rock music — "Music, not geology."
-- Brighton rock | Seaside rock | Edinburgh rock | Rock candy | Rocky road | Rock cake | Rock bun — "Something to eat, not geology."
+- Brighton rock | Seaside rock | Edinburgh rock | Rock candy | Rocky road | Rock cake | Rock bun | Rock sugar | Pop Rocks | Rock lollies — "Something to eat, not geology."
 - Dwayne Johnson — "A wrestler and actor, not geology."
-- Uluru | Ayers Rock | Rock of Gibraltar | Gibraltar | Plymouth Rock | Giant's Causeway — "A famous place, not a kind of rock. Name what it is made of."
+- Uluru | Ayers Rock | Rock of Gibraltar | Gibraltar | Plymouth Rock | Giant's Causeway | Kata Tjuta | The Olgas | Devils Marbles | Karlu Karlu | Three Sisters | Twelve Apostles | 12 Apostles | Hanging Rock | Remarkable Rocks | Bald Rock | Mount Augustus | Half Dome | El Capitan | Devils Tower | Table Mountain | Yellowstone | Coober Pedy — "A famous place, not a kind of rock. Name what it is made of."
 - Stonehenge — "A monument, not a kind of rock. It is built from two main kinds: name one."
 - Kidney stone | Gallstone — "Not that kind of stone."
 - Philosopher's stone | Sorcerer's stone — "A legend of the alchemists, never found."
 - Kryptonite — "A mineral from Superman's stories, and not a real one."
 - Charcoal — "Wood charred by people, not a rock."
-- Birthstone | Gemstone | Gem — "A jeweller's word. Most gems are minerals, not rocks."
-- Whetstone | Grindstone | Millstone | Curling stone | Hagstone | Touchstone | Hearthstone | Gravestone | Headstone | Tombstone | Cornerstone | Stepping stone — "Named for its use or shape, not a kind of rock. Name what it is made of."
+- Birthstone | Gemstone | Gem | Jewel | Jewels | Precious stone | Precious stones | Semi-precious stone — "A jeweller's word. Most gems are minerals, not rocks."
+- Whetstone | Grindstone | Millstone | Curling stone | Hagstone | Touchstone | Hearthstone | Gravestone | Headstone | Tombstone | Cornerstone | Stepping stone | Paving stone — "Named for its use or shape, not a kind of rock. Name what it is made of."
 - Coade stone — "A fired clay made by people to look like carved stone."
-- Rock | Stone — "That covers every rock. Name one kind."
+- Rock | Stone | Solid rock | Big rock | Small rock | Round rock | Flat rock | Garden rock — "That covers every rock. Name one kind."
 - Bedrock — "The solid rock beneath the soil, whatever kind it happens to be."
 - Scree | Shingle — "Loose broken rock or pebbles, not a kind of rock."
 - Tephra | Lapilli — "Loose fragments thrown out by a volcano. Hardened together, they become rock such as tuff."
@@ -345,3 +382,19 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Till | Boulder clay | Glacial till — "Loose sediment left by glaciers, not yet a rock."
 - Loess — "Wind-blown dust: loose sediment, not a rock."
 - Rosetta Stone | Blarney Stone | Stone of Scone | Stone of Destiny — "A famous stone, not a kind of rock. Name what it is made of."
+- Petroleum | Crude oil | Oil | Natural gas — "A liquid, however deep it lies. A rock has to be solid."
+- Seashell | Seashells | Shells | Bone | Bones | Dinosaur bones | Ivory — "Made by a living thing, not a rock."
+- School of Rock | Fraggle Rock | 30 Rock | Third Rock from the Sun | Rocky | Rocky Balboa — "The screen, not geology."
+- Building stone | Ashlar | Dimension stone | Quarry rock — "Any rock cut for building. Name the kind."
+- Megalith | Menhir | Monolith | Dolmen | Standing stone | Standing stones | Obelisk | Stone circle — "A stone that people set up, whatever kind of rock it is."
+- Vibranium | Adamantium | Unobtainium | Mithril | Dilithium | Kyber crystal | Infinity Stones | Infinity Stone — "Found only in stories."
+- Netherrack | Deepslate | Cobbled deepslate | Crying obsidian | Prismarine | Smooth stone — "A block from Minecraft, not a rock you can pick up."
+- Rock paper scissors | Scissors | Scissors paper rock | Paper scissors rock | Rock scissors paper — "A game, not geology."
+- Rock lobster | Rockmelon | Rock wallaby | Rock oyster | Sydney rock oyster | Rock cod | Rock lily | Rockfish | Rock pigeon | Rock dove | Rock hyrax | Rockhopper penguin | Rockhopper | Rock python — "Alive, and only named after the rocks it lives among."
+- Pet rock — "Any rock will do for one. Name the kind."
+- Aggregate | Road base | Road metal | Crushed rock | Crusher dust | Ballast | Riprap | Rubble — "Crushed or loose rock for building, whatever kind it came from."
+- Country rock | Host rock | Wall rock | Source rock | Reservoir rock | Parent rock | Basement rock — "To a geologist, the rock that surrounds a newer one, whatever kind it is. To everyone else, music."
+- Overburden | Gangue | Tailings | Mine waste | Waste rock | Mullock heap — "Waste rock from a mine, whatever kind it is."
+- Mountain | Cliff | Canyon | Gorge | Island | Outcrop | Rock pool | Inselberg | Monadnock — "A landform, not a kind of rock. Name what it is made of."
+- Karst — "A landscape of caves and sinkholes dissolved out of rock, not a kind of rock."
+- Gibber | Gibbers | Gibber plain | Gibber plains | Gibber stone | Gibber stones | Desert pavement — "The stones of the gibber plains: a desert pavement, not a kind of rock."
