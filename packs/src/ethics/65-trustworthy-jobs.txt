@@ -1,0 +1,41 @@
+id: ethics-trustworthy-jobs
+text: Name a job where people must be very trustworthy.
+flavor: The drowned lighthouse keeper kept the light burning for forty years. Ships trusted him. He trusted the ships.
+rules: Any job where honesty and trust are especially important because of the power, money, secrets or safety involved.
+section: Character
+---
+1 Doctor | Doctors | GP | Surgeon | Nurse | Nurses | Paramedic | Midwife
+1 Police officer | Police | Cop | Detective
+1 Teacher | Teachers | Principal | Childcare worker | Babysitter | Nanny
+1 Judge | Lawyer | Barrister | Solicitor | Magistrate
+1 Banker | Bank teller | Accountant | Financial adviser | Bookkeeper | Auditor
+1 Pilot | Pilots | Bus driver | Train driver | Air traffic controller
+2 Politician | Prime Minister | Member of Parliament | President | Mayor
+2 Pharmacist | Dentist | Psychologist | Counsellor | Therapist
+2 Firefighter | Lifeguard | Lifesaver | Soldier | Security guard | Bodyguard
+2 Spy | Intelligence officer | ASIO officer | Secret agent
+2 Journalist | Reporter | News reader
+2 Priest | Minister | Pastor | Imam | Rabbi | Religious leader
+2 Locksmith | Electrician | Plumber | Builder | Mechanic | Tradie
+2 Real estate agent | Property manager | Conveyancer
+2 Scientist | Researcher | Pathologist | Lab technician | Librarian
+2 Cashier | Shop assistant | Casino dealer | Cash-in-transit guard
+2 Carer | Aged care worker | Disability support worker | Social worker
+2 Referee | Umpire | Judge at a competition
+2 Executor | Trustee | Guardian
+2 Engineer | Architect | Building inspector
+2 IT administrator | Cybersecurity expert | Programmer | Hacker
+2 Election official | Vote counter | AEC worker
+2 Postie | Courier | Delivery driver
+2 Interpreter | Translator
+2 Vet | Zookeeper | Dog walker | Pet sitter
+2 Chef | Food inspector | Health inspector
+2 Personal assistant | Secretary | Receptionist
+2 Prison officer | Corrections officer | Probation officer
+2 Jeweller | Pawnbroker | Antique dealer
+2 Bus monitor | Crossing supervisor | Lollipop person | School crossing supervisor
+3 Notary public | Notary | Justice of the Peace | JP :: A Justice of the Peace in Australia is a trusted volunteer who witnesses statutory declarations and certifies documents.
+3 Ombudsman
+3 Auditor-General
+6 Keeper of the Privy Seal | Lord Privy Seal :: The Lord Privy Seal once guarded the English monarch's personal seal; the title survives as a cabinet post with no seal to keep.
+x Everyone | Every job | Anyone :: True, but the deep wants one job.

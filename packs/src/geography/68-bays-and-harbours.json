@@ -1,0 +1,859 @@
+{
+ "id": "geography-bays-and-harbours",
+ "text": "Name a famous bay or harbour.",
+ "category": "geography",
+ "flavor": "Calm water inside the heads, boats at rest, lights on the hills. Out past the heads, the deep is waiting.",
+ "rules": "Any named bay, gulf, cove, sound or natural harbour anywhere in the world. The word Bay or Harbour is optional.",
+ "answers": [
+  {
+   "answer": "Sydney Harbour",
+   "aliases": [
+    "Port Jackson",
+    "Sydney Harbor"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Botany Bay",
+   "tier": 1
+  },
+  {
+   "answer": "Port Phillip",
+   "aliases": [
+    "Port Phillip Bay",
+    "Port Phillip Bay Melbourne"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Moreton Bay",
+   "tier": 1
+  },
+  {
+   "answer": "Byron Bay",
+   "tier": 1
+  },
+  {
+   "answer": "Hudson Bay",
+   "tier": 1
+  },
+  {
+   "answer": "Bay of Bengal",
+   "tier": 1
+  },
+  {
+   "answer": "San Francisco Bay",
+   "aliases": [
+    "SF Bay"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pearl Harbor",
+   "aliases": [
+    "Pearl Harbour"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ha Long Bay",
+   "tier": 1
+  },
+  {
+   "answer": "Bay of Biscay",
+   "aliases": [
+    "Biscay"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gulf of Mexico",
+   "tier": 2
+  },
+  {
+   "answer": "Persian Gulf",
+   "aliases": [
+    "Arabian Gulf",
+    "The Gulf"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bay of Fundy",
+   "aliases": [
+    "Fundy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chesapeake Bay",
+   "aliases": [
+    "Chesapeake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cape Cod Bay",
+   "tier": 2
+  },
+  {
+   "answer": "Massachusetts Bay",
+   "tier": 2
+  },
+  {
+   "answer": "Monterey Bay",
+   "tier": 2
+  },
+  {
+   "answer": "Guanabara Bay",
+   "aliases": [
+    "Rio harbour"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bay of Naples",
+   "aliases": [
+    "Gulf of Naples"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bay of Pigs",
+   "tier": 2
+  },
+  {
+   "answer": "Guantánamo Bay",
+   "aliases": [
+    "Guantanamo",
+    "Gitmo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tokyo Bay",
+   "tier": 2
+  },
+  {
+   "answer": "Victoria Harbour",
+   "aliases": [
+    "Hong Kong Harbour"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Manila Bay",
+   "tier": 2
+  },
+  {
+   "answer": "Table Bay",
+   "tier": 2
+  },
+  {
+   "answer": "Walvis Bay",
+   "tier": 2
+  },
+  {
+   "answer": "Jervis Bay",
+   "tier": 2
+  },
+  {
+   "answer": "Port Stephens",
+   "tier": 2
+  },
+  {
+   "answer": "Shark Bay",
+   "tier": 2
+  },
+  {
+   "answer": "Hervey Bay",
+   "tier": 2
+  },
+  {
+   "answer": "Wineglass Bay",
+   "tier": 2
+  },
+  {
+   "answer": "Twofold Bay",
+   "tier": 2
+  },
+  {
+   "answer": "Watsons Bay",
+   "tier": 2
+  },
+  {
+   "answer": "Rose Bay",
+   "tier": 2
+  },
+  {
+   "answer": "Double Bay",
+   "tier": 2
+  },
+  {
+   "answer": "Darling Harbour",
+   "tier": 2
+  },
+  {
+   "answer": "Circular Quay",
+   "aliases": [
+    "Sydney Cove"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Waitematā Harbour",
+   "aliases": [
+    "Auckland Harbour"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bay of Islands",
+   "tier": 2
+  },
+  {
+   "answer": "Milford Sound",
+   "aliases": [
+    "Piopiotahi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Poole Harbour",
+   "tier": 2
+  },
+  {
+   "answer": "Galway Bay",
+   "tier": 2
+  },
+  {
+   "answer": "Dublin Bay",
+   "tier": 2
+  },
+  {
+   "answer": "Port Hacking",
+   "tier": 3
+  },
+  {
+   "answer": "Broken Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Pittwater",
+   "tier": 3
+  },
+  {
+   "answer": "Middle Harbour",
+   "tier": 3
+  },
+  {
+   "answer": "Neutral Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Lavender Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Mosman Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Farm Cove",
+   "tier": 3
+  },
+  {
+   "answer": "Batemans Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Corio Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Western Port",
+   "aliases": [
+    "Western Port Bay"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Portland Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Encounter Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Gulf St Vincent",
+   "tier": 3
+  },
+  {
+   "answer": "Spencer Gulf",
+   "tier": 3
+  },
+  {
+   "answer": "Coffin Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Streaky Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Great Australian Bight",
+   "aliases": [
+    "The Bight"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "King George Sound",
+   "tier": 3
+  },
+  {
+   "answer": "Geographe Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Cockburn Sound",
+   "tier": 3
+  },
+  {
+   "answer": "Exmouth Gulf",
+   "tier": 3
+  },
+  {
+   "answer": "Roebuck Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Darwin Harbour",
+   "aliases": [
+    "Port Darwin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gulf of Carpentaria",
+   "aliases": [
+    "Carpentaria"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Trinity Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Storm Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Macquarie Harbour",
+   "tier": 3
+  },
+  {
+   "answer": "Port Arthur",
+   "tier": 3
+  },
+  {
+   "answer": "Great Oyster Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Lyttelton Harbour",
+   "aliases": [
+    "Lyttelton"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Akaroa Harbour",
+   "tier": 3
+  },
+  {
+   "answer": "Wellington Harbour",
+   "aliases": [
+    "Port Nicholson",
+    "Te Whanganui-a-Tara"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hawke Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Bay of Plenty",
+   "tier": 3
+  },
+  {
+   "answer": "Tasman Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Doubtful Sound",
+   "tier": 3
+  },
+  {
+   "answer": "Otago Harbour",
+   "tier": 3
+  },
+  {
+   "answer": "Manukau Harbour",
+   "tier": 3
+  },
+  {
+   "answer": "Hauraki Gulf",
+   "tier": 3
+  },
+  {
+   "answer": "Scapa Flow",
+   "tier": 3
+  },
+  {
+   "answer": "Morecambe Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Cardigan Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Torbay",
+   "tier": 3
+  },
+  {
+   "answer": "Plymouth Sound",
+   "tier": 3
+  },
+  {
+   "answer": "Falmouth",
+   "aliases": [
+    "Carrick Roads"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Portsmouth Harbour",
+   "tier": 3
+  },
+  {
+   "answer": "Southampton Water",
+   "tier": 3
+  },
+  {
+   "answer": "The Wash",
+   "tier": 3
+  },
+  {
+   "answer": "Firth of Forth",
+   "tier": 3
+  },
+  {
+   "answer": "Firth of Clyde",
+   "tier": 3
+  },
+  {
+   "answer": "Moray Firth",
+   "tier": 3
+  },
+  {
+   "answer": "Belfast Lough",
+   "tier": 3
+  },
+  {
+   "answer": "Strangford Lough",
+   "tier": 3
+  },
+  {
+   "answer": "Cork Harbour",
+   "tier": 3
+  },
+  {
+   "answer": "Bantry Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Dingle Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Mount's Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Baie des Anges",
+   "aliases": [
+    "Bay of Angels"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bay of Kotor",
+   "aliases": [
+    "Boka Kotorska",
+    "Kotor Bay"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Golden Horn",
+   "tier": 3
+  },
+  {
+   "answer": "Gulf of Corinth",
+   "tier": 3
+  },
+  {
+   "answer": "Gulf of Bothnia",
+   "tier": 3
+  },
+  {
+   "answer": "Gulf of Finland",
+   "tier": 3
+  },
+  {
+   "answer": "Gulf of Aden",
+   "tier": 3
+  },
+  {
+   "answer": "Gulf of Oman",
+   "tier": 3
+  },
+  {
+   "answer": "Gulf of Aqaba",
+   "tier": 3
+  },
+  {
+   "answer": "Gulf of Thailand",
+   "aliases": [
+    "Gulf of Siam"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gulf of Tonkin",
+   "tier": 3
+  },
+  {
+   "answer": "Bohai Sea",
+   "aliases": [
+    "Bohai Bay"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Osaka Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Matsushima Bay",
+   "aliases": [
+    "Matsushima"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nagasaki Harbour",
+   "tier": 3
+  },
+  {
+   "answer": "Subic Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Cam Ranh Bay",
+   "aliases": [
+    "Cam Ranh"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Phang Nga Bay",
+   "aliases": [
+    "Phang Nga"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bombay Harbour",
+   "aliases": [
+    "Mumbai Harbour"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Trincomalee Harbour",
+   "aliases": [
+    "Trincomalee"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "False Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Algoa Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Mossel Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Delagoa Bay",
+   "aliases": [
+    "Maputo Bay"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gulf of Guinea",
+   "tier": 3
+  },
+  {
+   "answer": "Gulf of Sidra",
+   "aliases": [
+    "Gulf of Sirte"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gulf of St. Lawrence",
+   "tier": 3
+  },
+  {
+   "answer": "Halifax Harbour",
+   "tier": 3
+  },
+  {
+   "answer": "Baffin Bay",
+   "tier": 3
+  },
+  {
+   "answer": "James Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Prudhoe Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Bristol Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Cook Inlet",
+   "tier": 3
+  },
+  {
+   "answer": "Glacier Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Puget Sound",
+   "tier": 3
+  },
+  {
+   "answer": "Half Moon Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Santa Monica Bay",
+   "tier": 3
+  },
+  {
+   "answer": "San Diego Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Galveston Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Mobile Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Tampa Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Biscayne Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Narragansett Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Buzzards Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Long Island Sound",
+   "tier": 3
+  },
+  {
+   "answer": "New York Harbor",
+   "aliases": [
+    "New York Harbour"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Delaware Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Baltimore Harbor",
+   "aliases": [
+    "Inner Harbor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Boston Harbor",
+   "aliases": [
+    "Boston Harbour"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hanauma Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Bay of Campeche",
+   "tier": 3
+  },
+  {
+   "answer": "Banderas Bay",
+   "aliases": [
+    "Puerto Vallarta"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Acapulco Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Sea of Cortez",
+   "aliases": [
+    "Gulf of California"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Montego Bay",
+   "aliases": [
+    "MoBay"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kingston Harbour",
+   "tier": 3
+  },
+  {
+   "answer": "Havana Bay",
+   "aliases": [
+    "Havana Harbour"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gulf of Panama",
+   "tier": 3
+  },
+  {
+   "answer": "Bay of All Saints",
+   "aliases": [
+    "Baía de Todos os Santos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Valparaíso Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Río de la Plata",
+   "aliases": [
+    "River Plate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gulf of Paria",
+   "tier": 4
+  },
+  {
+   "answer": "Bahía Blanca",
+   "tier": 4
+  },
+  {
+   "answer": "McMurdo Sound",
+   "tier": 4
+  },
+  {
+   "answer": "Commonwealth Bay",
+   "tier": 4
+  },
+  {
+   "answer": "Bay of Whales",
+   "tier": 4
+  },
+  {
+   "answer": "Lituya Bay",
+   "tier": 6,
+   "lore": "An Alaskan bay where a landslide in 1958 sent a wave racing 524 metres up the opposite slope, the tallest wave ever recorded."
+  },
+  {
+   "answer": "Recherche Bay",
+   "tier": 6,
+   "lore": "A Tasmanian bay where French explorers under d'Entrecasteaux camped in 1792 and 1793, planting what may be Australia's first European garden."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Bay",
+   "aliases": [
+    "Harbour",
+    "Harbor",
+    "Cove",
+    "Port",
+    "Marina",
+    "Beach",
+    "Ocean",
+    "Sea"
+   ],
+   "reason": "Which bay? The deep wants a name."
+  },
+  {
+   "answer": "Pacific",
+   "aliases": [
+    "Atlantic",
+    "Indian Ocean",
+    "Mediterranean",
+    "Tasman Sea",
+    "Coral Sea"
+   ],
+   "reason": "An ocean or sea, not a bay."
+  },
+  {
+   "answer": "Michael Bay",
+   "aliases": [
+    "eBay",
+    "Bay leaf"
+   ],
+   "reason": "Not a bay of water. Which one would hold a ship?"
+  }
+ ],
+ "section": "World"
+}

@@ -1,0 +1,798 @@
+{
+ "id": "geography-southeast-asian-cities",
+ "text": "Name a city in Southeast Asia.",
+ "category": "geography",
+ "flavor": "Monsoon rain on tin roofs, scooters in the steam, temples in the jungle. The warm sea is never far.",
+ "rules": "Any city or large town in Southeast Asia, from Myanmar to Timor-Leste and the Philippines, by its local or English name.",
+ "answers": [
+  {
+   "answer": "Bangkok",
+   "aliases": [
+    "Krung Thep"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Singapore",
+   "tier": 1
+  },
+  {
+   "answer": "Kuala Lumpur",
+   "aliases": [
+    "KL"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Jakarta",
+   "aliases": [
+    "Djakarta"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Manila",
+   "tier": 1
+  },
+  {
+   "answer": "Ho Chi Minh City",
+   "aliases": [
+    "Saigon",
+    "HCMC"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hanoi",
+   "tier": 1
+  },
+  {
+   "answer": "Phuket",
+   "tier": 1
+  },
+  {
+   "answer": "Denpasar",
+   "tier": 1
+  },
+  {
+   "answer": "Ubud",
+   "tier": 2
+  },
+  {
+   "answer": "Kuta",
+   "tier": 2
+  },
+  {
+   "answer": "Seminyak",
+   "tier": 2
+  },
+  {
+   "answer": "Chiang Mai",
+   "tier": 2
+  },
+  {
+   "answer": "Pattaya",
+   "tier": 2
+  },
+  {
+   "answer": "Phnom Penh",
+   "tier": 2
+  },
+  {
+   "answer": "Siem Reap",
+   "tier": 2
+  },
+  {
+   "answer": "Vientiane",
+   "tier": 2
+  },
+  {
+   "answer": "Luang Prabang",
+   "tier": 2
+  },
+  {
+   "answer": "Yangon",
+   "aliases": [
+    "Rangoon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mandalay",
+   "tier": 2
+  },
+  {
+   "answer": "Naypyidaw",
+   "aliases": [
+    "Nay Pyi Taw"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bandar Seri Begawan",
+   "tier": 2
+  },
+  {
+   "answer": "Dili",
+   "tier": 2
+  },
+  {
+   "answer": "Penang",
+   "aliases": [
+    "George Town"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Malacca",
+   "aliases": [
+    "Melaka"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kota Kinabalu",
+   "tier": 2
+  },
+  {
+   "answer": "Kuching",
+   "tier": 2
+  },
+  {
+   "answer": "Langkawi",
+   "tier": 2
+  },
+  {
+   "answer": "Cebu",
+   "aliases": [
+    "Cebu City"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Davao",
+   "aliases": [
+    "Davao City"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Quezon City",
+   "tier": 2
+  },
+  {
+   "answer": "Makati",
+   "tier": 2
+  },
+  {
+   "answer": "Boracay",
+   "tier": 2
+  },
+  {
+   "answer": "Da Nang",
+   "tier": 2
+  },
+  {
+   "answer": "Hoi An",
+   "tier": 2
+  },
+  {
+   "answer": "Hue",
+   "tier": 2
+  },
+  {
+   "answer": "Nha Trang",
+   "tier": 2
+  },
+  {
+   "answer": "Ha Long",
+   "tier": 2
+  },
+  {
+   "answer": "Yogyakarta",
+   "aliases": [
+    "Jogja",
+    "Jogjakarta"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Surabaya",
+   "tier": 2
+  },
+  {
+   "answer": "Bandung",
+   "tier": 2
+  },
+  {
+   "answer": "Krabi",
+   "tier": 2
+  },
+  {
+   "answer": "Medan",
+   "tier": 3
+  },
+  {
+   "answer": "Semarang",
+   "tier": 3
+  },
+  {
+   "answer": "Makassar",
+   "aliases": [
+    "Ujung Pandang"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Palembang",
+   "tier": 3
+  },
+  {
+   "answer": "Pekanbaru",
+   "tier": 3
+  },
+  {
+   "answer": "Padang",
+   "tier": 3
+  },
+  {
+   "answer": "Banda Aceh",
+   "aliases": [
+    "Aceh"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Balikpapan",
+   "tier": 3
+  },
+  {
+   "answer": "Samarinda",
+   "tier": 3
+  },
+  {
+   "answer": "Pontianak",
+   "tier": 3
+  },
+  {
+   "answer": "Banjarmasin",
+   "tier": 3
+  },
+  {
+   "answer": "Manado",
+   "tier": 3
+  },
+  {
+   "answer": "Ambon",
+   "tier": 3
+  },
+  {
+   "answer": "Jayapura",
+   "tier": 3
+  },
+  {
+   "answer": "Kupang",
+   "tier": 3
+  },
+  {
+   "answer": "Mataram",
+   "tier": 3
+  },
+  {
+   "answer": "Malang",
+   "tier": 3
+  },
+  {
+   "answer": "Solo",
+   "aliases": [
+    "Surakarta"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bogor",
+   "tier": 3
+  },
+  {
+   "answer": "Batam",
+   "tier": 3
+  },
+  {
+   "answer": "Nusantara",
+   "tier": 3
+  },
+  {
+   "answer": "Sanur",
+   "tier": 3
+  },
+  {
+   "answer": "Canggu",
+   "tier": 3
+  },
+  {
+   "answer": "Nusa Dua",
+   "tier": 3
+  },
+  {
+   "answer": "Johor Bahru",
+   "aliases": [
+    "JB"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ipoh",
+   "tier": 3
+  },
+  {
+   "answer": "Putrajaya",
+   "tier": 3
+  },
+  {
+   "answer": "Shah Alam",
+   "tier": 3
+  },
+  {
+   "answer": "Petaling Jaya",
+   "tier": 3
+  },
+  {
+   "answer": "Kota Bharu",
+   "tier": 3
+  },
+  {
+   "answer": "Kuantan",
+   "tier": 3
+  },
+  {
+   "answer": "Seremban",
+   "tier": 3
+  },
+  {
+   "answer": "Sandakan",
+   "tier": 3
+  },
+  {
+   "answer": "Miri",
+   "tier": 3
+  },
+  {
+   "answer": "Alor Setar",
+   "tier": 3
+  },
+  {
+   "answer": "Cameron Highlands",
+   "tier": 3
+  },
+  {
+   "answer": "Ayutthaya",
+   "tier": 3
+  },
+  {
+   "answer": "Sukhothai",
+   "tier": 3
+  },
+  {
+   "answer": "Chiang Rai",
+   "tier": 3
+  },
+  {
+   "answer": "Hua Hin",
+   "tier": 3
+  },
+  {
+   "answer": "Ko Samui",
+   "aliases": [
+    "Koh Samui"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Khon Kaen",
+   "tier": 3
+  },
+  {
+   "answer": "Udon Thani",
+   "tier": 3
+  },
+  {
+   "answer": "Nakhon Ratchasima",
+   "aliases": [
+    "Korat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hat Yai",
+   "tier": 3
+  },
+  {
+   "answer": "Surat Thani",
+   "tier": 3
+  },
+  {
+   "answer": "Kanchanaburi",
+   "tier": 3
+  },
+  {
+   "answer": "Pai",
+   "tier": 3
+  },
+  {
+   "answer": "Battambang",
+   "tier": 3
+  },
+  {
+   "answer": "Sihanoukville",
+   "tier": 3
+  },
+  {
+   "answer": "Kampot",
+   "tier": 3
+  },
+  {
+   "answer": "Kep",
+   "tier": 3
+  },
+  {
+   "answer": "Pakse",
+   "tier": 3
+  },
+  {
+   "answer": "Vang Vieng",
+   "tier": 3
+  },
+  {
+   "answer": "Bagan",
+   "aliases": [
+    "Pagan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Inle Lake",
+   "aliases": [
+    "Nyaungshwe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mawlamyine",
+   "aliases": [
+    "Moulmein"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bago",
+   "aliases": [
+    "Pegu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sittwe",
+   "tier": 3
+  },
+  {
+   "answer": "Haiphong",
+   "tier": 3
+  },
+  {
+   "answer": "Can Tho",
+   "tier": 3
+  },
+  {
+   "answer": "Dalat",
+   "tier": 3
+  },
+  {
+   "answer": "Vung Tau",
+   "tier": 3
+  },
+  {
+   "answer": "Sapa",
+   "tier": 3
+  },
+  {
+   "answer": "Phu Quoc",
+   "tier": 3
+  },
+  {
+   "answer": "Quy Nhon",
+   "tier": 3
+  },
+  {
+   "answer": "Mui Ne",
+   "tier": 3
+  },
+  {
+   "answer": "Dien Bien Phu",
+   "tier": 3
+  },
+  {
+   "answer": "Baguio",
+   "tier": 3
+  },
+  {
+   "answer": "Iloilo",
+   "tier": 3
+  },
+  {
+   "answer": "Zamboanga",
+   "tier": 3
+  },
+  {
+   "answer": "Cagayan de Oro",
+   "tier": 3
+  },
+  {
+   "answer": "Bacolod",
+   "tier": 3
+  },
+  {
+   "answer": "Puerto Princesa",
+   "tier": 3
+  },
+  {
+   "answer": "El Nido",
+   "tier": 3
+  },
+  {
+   "answer": "Tagaytay",
+   "tier": 3
+  },
+  {
+   "answer": "Vigan",
+   "tier": 3
+  },
+  {
+   "answer": "Legazpi",
+   "tier": 3
+  },
+  {
+   "answer": "Tacloban",
+   "tier": 3
+  },
+  {
+   "answer": "Angeles",
+   "aliases": [
+    "Angeles City"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Baucau",
+   "tier": 3
+  },
+  {
+   "answer": "Bukittinggi",
+   "tier": 4
+  },
+  {
+   "answer": "Tanjung Pinang",
+   "tier": 4
+  },
+  {
+   "answer": "Jambi",
+   "tier": 4
+  },
+  {
+   "answer": "Bengkulu",
+   "tier": 4
+  },
+  {
+   "answer": "Cirebon",
+   "tier": 4
+  },
+  {
+   "answer": "Tasikmalaya",
+   "tier": 4
+  },
+  {
+   "answer": "Ternate",
+   "tier": 4
+  },
+  {
+   "answer": "Sorong",
+   "tier": 4
+  },
+  {
+   "answer": "Labuan Bajo",
+   "tier": 4
+  },
+  {
+   "answer": "Labuan",
+   "tier": 4
+  },
+  {
+   "answer": "Bintulu",
+   "tier": 4
+  },
+  {
+   "answer": "Sibu",
+   "tier": 4
+  },
+  {
+   "answer": "Taiping",
+   "tier": 4
+  },
+  {
+   "answer": "Kuala Terengganu",
+   "tier": 4
+  },
+  {
+   "answer": "Kangar",
+   "tier": 4
+  },
+  {
+   "answer": "Lampang",
+   "tier": 4
+  },
+  {
+   "answer": "Nan",
+   "tier": 4
+  },
+  {
+   "answer": "Mae Hong Son",
+   "tier": 4
+  },
+  {
+   "answer": "Nong Khai",
+   "tier": 4
+  },
+  {
+   "answer": "Ubon Ratchathani",
+   "tier": 4
+  },
+  {
+   "answer": "Trang",
+   "tier": 4
+  },
+  {
+   "answer": "Kratie",
+   "tier": 4
+  },
+  {
+   "answer": "Kampong Cham",
+   "tier": 4
+  },
+  {
+   "answer": "Savannakhet",
+   "tier": 4
+  },
+  {
+   "answer": "Phonsavan",
+   "tier": 4
+  },
+  {
+   "answer": "Luang Namtha",
+   "tier": 4
+  },
+  {
+   "answer": "Myitkyina",
+   "tier": 4
+  },
+  {
+   "answer": "Taunggyi",
+   "tier": 4
+  },
+  {
+   "answer": "Pyin Oo Lwin",
+   "aliases": [
+    "Maymyo"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dawei",
+   "tier": 4
+  },
+  {
+   "answer": "Pathein",
+   "tier": 4
+  },
+  {
+   "answer": "Nam Dinh",
+   "tier": 4
+  },
+  {
+   "answer": "Vinh",
+   "tier": 4
+  },
+  {
+   "answer": "Buon Ma Thuot",
+   "tier": 4
+  },
+  {
+   "answer": "Pleiku",
+   "tier": 4
+  },
+  {
+   "answer": "Lao Cai",
+   "tier": 4
+  },
+  {
+   "answer": "Dumaguete",
+   "tier": 4
+  },
+  {
+   "answer": "Tuguegarao",
+   "tier": 4
+  },
+  {
+   "answer": "Cotabato",
+   "tier": 4
+  },
+  {
+   "answer": "Marawi",
+   "tier": 4
+  },
+  {
+   "answer": "General Santos",
+   "tier": 4
+  },
+  {
+   "answer": "Ormoc",
+   "tier": 4
+  },
+  {
+   "answer": "Kuala Belait",
+   "tier": 4
+  },
+  {
+   "answer": "Seria",
+   "tier": 4
+  },
+  {
+   "answer": "Maliana",
+   "tier": 4
+  },
+  {
+   "answer": "Mrauk U",
+   "tier": 6,
+   "lore": "A temple-strewn town in Myanmar's Rakhine State, once capital of the rich Arakan kingdom whose port drew Portuguese, Dutch and Persian traders."
+  },
+  {
+   "answer": "Trowulan",
+   "tier": 6,
+   "lore": "A village in East Java on the site of Majapahit's capital, seat of the great Hindu-Buddhist empire that ruled much of the archipelago in the 1300s."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "City",
+   "aliases": [
+    "Town",
+    "Asia",
+    "Southeast Asia",
+    "Thailand",
+    "Vietnam",
+    "Indonesia",
+    "Bali",
+    "Java",
+    "Borneo",
+    "Malaysia"
+   ],
+   "reason": "That is a country or an island. Which city?"
+  },
+  {
+   "answer": "Angkor Wat",
+   "aliases": [
+    "Borobudur"
+   ],
+   "reason": "A great temple site, not a city today."
+  },
+  {
+   "answer": "Hong Kong",
+   "aliases": [
+    "Taipei",
+    "Guangzhou",
+    "Kolkata",
+    "Dhaka"
+   ],
+   "reason": "A city in Asia, but outside Southeast Asia."
+  }
+ ],
+ "section": "Our region"
+}

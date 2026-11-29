@@ -1,0 +1,3412 @@
+{
+ "id": "economics-wine-grapes",
+ "text": "Name a grape variety used to make wine.",
+ "category": "food",
+ "flavor": "Vines have crept up the rigging overnight. The fruit is dark, and every bunch has a name.",
+ "rules": "Any grape variety used to make wine, under any of its names. Wine regions, styles, blends and brands don't count.",
+ "answers": [
+  {
+   "answer": "Chardonnay",
+   "aliases": [
+    "Chard",
+    "Chardy",
+    "Chardonnay grape",
+    "Chard grape",
+    "Chardy grape",
+    "Morillon"
+   ],
+   "tier": 1,
+   "lore": "Named after a village in the Mâconnais, in southern Burgundy."
+  },
+  {
+   "answer": "Merlot",
+   "aliases": [
+    "Merlot grape"
+   ],
+   "tier": 1,
+   "lore": "Said to be named after the merle, the blackbird, which loves its grapes."
+  },
+  {
+   "answer": "Cabernet Sauvignon",
+   "aliases": [
+    "Cab Sauv",
+    "Cab Sav",
+    "Cabernet Sauv",
+    "Cab",
+    "Cab Sauvignon",
+    "Cabernet Sauvignon grape",
+    "Cab Sauv grape",
+    "Cab Sav grape",
+    "Cabernet Sauv grape",
+    "Cab Sauvignon grape",
+    "Cabernet",
+    "Cabernet grape"
+   ],
+   "tier": 1,
+   "lore": "DNA showed in 1996 that it is a cross of Cabernet Franc and Sauvignon Blanc, probably born by chance in a Bordeaux vineyard."
+  },
+  {
+   "answer": "Sauvignon Blanc",
+   "aliases": [
+    "Sauv Blanc",
+    "Sav Blanc",
+    "Savvy B",
+    "Fumé Blanc",
+    "Blanc Fumé",
+    "Sauvignon Blanc grape",
+    "Sauv Blanc grape",
+    "Sav Blanc grape",
+    "Savvy B grape",
+    "Fumé Blanc grape",
+    "Blanc Fumé grape",
+    "Sauvignon",
+    "Sauv",
+    "Savvy"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Savvy B",
+      "Savvy B grape",
+      "Savvy"
+     ],
+     "line": "Wine-bar slang. The deep will not be ordering it that way. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Pinot Noir",
+   "aliases": [
+    "Pinot Nero",
+    "Spätburgunder",
+    "Blauburgunder",
+    "Pinot Noir grape",
+    "Pinot Nero grape",
+    "Spätburgunder grape",
+    "Blauburgunder grape",
+    "Pinot",
+    "Pinot grape"
+   ],
+   "tier": 1,
+   "lore": "Pinot comes from pine: its tight bunches are said to look like pine cones."
+  },
+  {
+   "answer": "Pinot Gris",
+   "aliases": [
+    "Pinot Grigio",
+    "Grauburgunder",
+    "Ruländer",
+    "Grigio",
+    "Szürkebarát",
+    "Pinot Gris grape",
+    "Pinot Grigio grape",
+    "Grauburgunder grape",
+    "Ruländer grape",
+    "Grigio grape",
+    "Szürkebarát grape",
+    "Pinot G",
+    "PG"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Syrah",
+   "aliases": [
+    "Shiraz",
+    "Sirah",
+    "Syrah grape",
+    "Shiraz grape",
+    "Sirah grape"
+   ],
+   "tier": 1,
+   "lore": "Not from Shiraz in Persia, whatever the legend says. DNA shows its parents are two obscure grapes from south-east France."
+  },
+  {
+   "answer": "Malbec",
+   "aliases": [
+    "Côt",
+    "Malbec grape"
+   ],
+   "tier": 1,
+   "lore": "Once famous for the 'black wine' of Cahors, it found new glory in Argentina."
+  },
+  {
+   "answer": "Riesling",
+   "aliases": [
+    "Rhine Riesling",
+    "Johannisberg Riesling",
+    "White Riesling",
+    "Weisser Riesling",
+    "Riesling grape",
+    "Rhine Riesling grape",
+    "Johannisberg Riesling grape",
+    "White Riesling grape",
+    "Weisser Riesling grape"
+   ],
+   "tier": 1,
+   "lore": "First recorded in 1435, in a cellar inventory from Rüsselsheim on the Rhine."
+  },
+  {
+   "answer": "Zinfandel",
+   "aliases": [
+    "Zin",
+    "Primitivo",
+    "Tribidrag",
+    "Crljenak Kaštelanski",
+    "Red Zinfandel",
+    "Zinfandel grape",
+    "Primitivo grape",
+    "Tribidrag grape",
+    "Crljenak Kaštelanski grape",
+    "Red Zinfandel grape",
+    "Kratošija",
+    "Crljenak"
+   ],
+   "tier": 2,
+   "lore": "DNA showed California's grape is Croatia's Tribidrag, the same vine Italy calls Primitivo."
+  },
+  {
+   "answer": "Chenin Blanc",
+   "aliases": [
+    "Chenin",
+    "Steen",
+    "Pineau de la Loire",
+    "Chenin Blanc grape",
+    "Chenin grape",
+    "Steen grape",
+    "Pineau de la Loire grape"
+   ],
+   "tier": 2,
+   "lore": "South Africa grows more of it than anywhere else, and long called it Steen."
+  },
+  {
+   "answer": "Grenache",
+   "aliases": [
+    "Garnacha",
+    "Garnatxa",
+    "Cannonau",
+    "Grenache Noir",
+    "Garnacha Tinta",
+    "Grenache grape",
+    "Garnacha grape",
+    "Garnatxa grape",
+    "Cannonau grape",
+    "Grenache Noir grape",
+    "Garnacha Tinta grape",
+    "Lledoner Pelut"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tempranillo",
+   "aliases": [
+    "Tinta Roriz",
+    "Aragonez",
+    "Tinto Fino",
+    "Cencibel",
+    "Tinta del País",
+    "Tinto del País",
+    "Ull de Llebre",
+    "Tinto de Toro",
+    "Tempranillo grape",
+    "Tinta Roriz grape",
+    "Aragonez grape",
+    "Tinto Fino grape",
+    "Cencibel grape",
+    "Tinta del País grape",
+    "Tinto del País grape",
+    "Ull de Llebre grape",
+    "Tinto de Toro grape"
+   ],
+   "tier": 2,
+   "lore": "Named from temprano, 'early', because it ripens weeks before other Spanish grapes."
+  },
+  {
+   "answer": "Sangiovese",
+   "aliases": [
+    "Brunello",
+    "Morellino",
+    "Prugnolo Gentile",
+    "Nielluccio",
+    "Sangiovese Grosso",
+    "Sangioveto",
+    "Sangiovese grape",
+    "Brunello grape",
+    "Morellino grape",
+    "Prugnolo Gentile grape",
+    "Nielluccio grape",
+    "Sangiovese Grosso grape",
+    "Sangioveto grape"
+   ],
+   "tier": 2,
+   "lore": "Its name is said to come from sanguis Jovis, Latin for 'the blood of Jupiter'."
+  },
+  {
+   "answer": "Nebbiolo",
+   "aliases": [
+    "Spanna",
+    "Chiavennasca",
+    "Nebbiolo grape",
+    "Spanna grape",
+    "Chiavennasca grape"
+   ],
+   "tier": 2,
+   "lore": "Named, it is said, after the nebbia, the autumn fog of Piedmont, where it ripens late."
+  },
+  {
+   "answer": "Cabernet Franc",
+   "aliases": [
+    "Cab Franc",
+    "Bouchet",
+    "Breton",
+    "Cabernet Franc grape",
+    "Cab Franc grape",
+    "Bouchet grape",
+    "Breton grape"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gewürztraminer",
+   "aliases": [
+    "Gewürz",
+    "Traminer",
+    "Traminer Aromatico",
+    "Tramini",
+    "Gewürztraminer grape",
+    "Gewürz grape",
+    "Traminer grape",
+    "Traminer Aromatico grape",
+    "Tramini grape"
+   ],
+   "tier": 2,
+   "lore": "Gewürz is German for 'spice'. It is famous for smelling of lychees and roses."
+  },
+  {
+   "answer": "Viognier",
+   "aliases": [
+    "Viognier grape"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pinotage",
+   "aliases": [
+    "Pinotage grape"
+   ],
+   "tier": 2,
+   "lore": "Made in South Africa in 1925 by crossing Pinot Noir with Cinsaut, then known there as Hermitage."
+  },
+  {
+   "answer": "Gamay",
+   "aliases": [
+    "Gamay Noir",
+    "Gamay grape",
+    "Gamay Noir grape"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Muscat",
+   "aliases": [
+    "Moscato",
+    "Moscatel",
+    "Muskat",
+    "Muskateller",
+    "Gelber Muskateller",
+    "Muscat Blanc",
+    "Muscat Blanc à Petits Grains",
+    "Muscat of Alexandria",
+    "Muscat d'Alexandrie",
+    "Zibibbo",
+    "Hanepoot",
+    "Moscato Bianco",
+    "Muscat de Frontignan",
+    "Muscadel",
+    "Sárgamuskotály",
+    "Moscato d'Asti",
+    "Orange Muscat",
+    "Black Muscat",
+    "Moscatel de Setúbal",
+    "Muscat grape",
+    "Moscato grape",
+    "Moscatel grape",
+    "Muskat grape",
+    "Muskateller grape",
+    "Gelber Muskateller grape",
+    "Muscat Blanc grape",
+    "Muscat Blanc à Petits Grains grape",
+    "Muscat of Alexandria grape",
+    "Muscat d'Alexandrie grape",
+    "Zibibbo grape",
+    "Hanepoot grape",
+    "Moscato Bianco grape",
+    "Muscat de Frontignan grape",
+    "Muscadel grape",
+    "Sárgamuskotály grape",
+    "Moscato d'Asti grape",
+    "Orange Muscat grape",
+    "Black Muscat grape",
+    "Moscatel de Setúbal grape",
+    "Moscatel de Alejandría",
+    "Moscato Giallo",
+    "Goldmuskateller",
+    "Rosenmuskateller",
+    "Moscato Rosa",
+    "Brown Muscat",
+    "Muscat Hamburg",
+    "Muscat of Hamburg"
+   ],
+   "tier": 2,
+   "lore": "One of the oldest grape families, and one of the few whose wines taste of fresh grapes."
+  },
+  {
+   "answer": "Sémillon",
+   "aliases": [
+    "Sémillon grape"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grüner Veltliner",
+   "aliases": [
+    "Grüner",
+    "Veltliner",
+    "GV",
+    "Grüner Veltliner grape",
+    "Grüner grape",
+    "Veltliner grape",
+    "Groovy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Albariño",
+   "aliases": [
+    "Alvarinho",
+    "Albariño grape",
+    "Alvarinho grape"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Carménère",
+   "aliases": [
+    "Grande Vidure",
+    "Cabernet Gernischt",
+    "Carménère grape",
+    "Grande Vidure grape",
+    "Cabernet Gernischt grape"
+   ],
+   "tier": 2,
+   "lore": "Chile grew it for decades thinking it was Merlot, until an expert spotted the difference in 1994."
+  },
+  {
+   "answer": "Pinot Blanc",
+   "aliases": [
+    "Pinot Bianco",
+    "Weissburgunder",
+    "Pinot Blanc grape",
+    "Pinot Bianco grape",
+    "Weissburgunder grape",
+    "Klevner",
+    "Clevner"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trebbiano",
+   "aliases": [
+    "Ugni Blanc",
+    "Trebbiano Toscano",
+    "Trebbiano grape",
+    "Ugni Blanc grape",
+    "Trebbiano Toscano grape"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Petit Verdot",
+   "aliases": [
+    "Petit Verdot grape"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mourvèdre",
+   "aliases": [
+    "Monastrell",
+    "Mataro",
+    "Mourvèdre grape",
+    "Monastrell grape",
+    "Mataro grape"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Barbera",
+   "aliases": [
+    "Barbera grape"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Montepulciano",
+   "aliases": [
+    "Montepulciano d'Abruzzo",
+    "Montepulciano grape",
+    "Montepulciano d'Abruzzo grape"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Torrontés",
+   "aliases": [
+    "Torrontés grape"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Verdejo",
+   "aliases": [
+    "Verdejo grape"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Petite Sirah",
+   "aliases": [
+    "Durif",
+    "Petite Syrah",
+    "Petit Sirah",
+    "Petite Sirah grape",
+    "Durif grape",
+    "Petite Syrah grape",
+    "Petit Sirah grape"
+   ],
+   "tier": 2,
+   "lore": "Not a small Syrah but Durif, a cross of Syrah and the obscure Peloursin."
+  },
+  {
+   "answer": "Pinot Meunier",
+   "aliases": [
+    "Meunier",
+    "Schwarzriesling",
+    "Müllerrebe",
+    "Pinot Meunier grape",
+    "Meunier grape",
+    "Schwarzriesling grape",
+    "Müllerrebe grape"
+   ],
+   "tier": 2,
+   "lore": "Its leaves look dusted with flour underneath, hence meunier, French for 'miller'."
+  },
+  {
+   "answer": "Glera",
+   "aliases": [
+    "Prosecco grape",
+    "Glera grape",
+    "Prosecco"
+   ],
+   "tier": 2,
+   "lore": "Prosecco's grape was itself called Prosecco until 2009, when the name was kept for the wine and its region."
+  },
+  {
+   "answer": "Nero d'Avola",
+   "aliases": [
+    "Calabrese",
+    "Nero d'Avola grape",
+    "Calabrese grape"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aglianico",
+   "aliases": [
+    "Aglianico grape"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dolcetto",
+   "aliases": [
+    "Dolcetto grape"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Corvina",
+   "aliases": [
+    "Corvina grape"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Carignan",
+   "aliases": [
+    "Cariñena",
+    "Mazuelo",
+    "Carignano",
+    "Samsó",
+    "Carignane",
+    "Carignan grape",
+    "Cariñena grape",
+    "Mazuelo grape",
+    "Carignano grape",
+    "Samsó grape",
+    "Carignane grape"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cinsault",
+   "aliases": [
+    "Cinsaut",
+    "Cinsault grape",
+    "Cinsaut grape",
+    "Hermitage"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Touriga Nacional",
+   "aliases": [
+    "Touriga",
+    "Touriga Nacional grape",
+    "Touriga grape"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tannat",
+   "aliases": [
+    "Tannat grape"
+   ],
+   "tier": 3,
+   "lore": "Among the most tannic grapes of all, and now Uruguay's national grape."
+  },
+  {
+   "answer": "Marsanne",
+   "aliases": [
+    "Marsanne grape"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Roussanne",
+   "aliases": [
+    "Roussanne grape"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vermentino",
+   "aliases": [
+    "Rolle",
+    "Pigato",
+    "Favorita",
+    "Vermentinu",
+    "Vermentino grape",
+    "Rolle grape",
+    "Pigato grape",
+    "Favorita grape",
+    "Vermentinu grape"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Garganega",
+   "aliases": [
+    "Garganega grape"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fiano",
+   "aliases": [
+    "Fiano grape"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Greco",
+   "aliases": [
+    "Greco di Tufo",
+    "Greco Bianco",
+    "Greco grape",
+    "Greco di Tufo grape",
+    "Greco Bianco grape"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Falanghina",
+   "aliases": [
+    "Falanghina grape"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cortese",
+   "aliases": [
+    "Cortese grape"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Arneis",
+   "aliases": [
+    "Arneis grape"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Müller-Thurgau",
+   "aliases": [
+    "Rivaner",
+    "Mueller-Thurgau",
+    "Müller-Thurgau grape",
+    "Rivaner grape",
+    "Mueller-Thurgau grape"
+   ],
+   "tier": 3,
+   "lore": "Bred in 1882 by Hermann Müller, from the Swiss canton of Thurgau."
+  },
+  {
+   "answer": "Silvaner",
+   "aliases": [
+    "Sylvaner",
+    "Grüner Silvaner",
+    "Silvaner grape",
+    "Sylvaner grape",
+    "Grüner Silvaner grape"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Melon de Bourgogne",
+   "aliases": [
+    "Melon",
+    "Muscadet",
+    "Melon Blanc",
+    "Melon de Bourgogne grape",
+    "Melon grape",
+    "Muscadet grape",
+    "Melon Blanc grape"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Furmint",
+   "aliases": [
+    "Šipon",
+    "Moslavac",
+    "Furmint grape",
+    "Šipon grape",
+    "Moslavac grape"
+   ],
+   "tier": 3,
+   "lore": "The grape of Tokaji, which, legend says, Louis XIV called the wine of kings and the king of wines."
+  },
+  {
+   "answer": "Blaufränkisch",
+   "aliases": [
+    "Lemberger",
+    "Limberger",
+    "Kékfrankos",
+    "Frankovka",
+    "Modra frankinja",
+    "Blaufränkisch grape",
+    "Lemberger grape",
+    "Limberger grape",
+    "Kékfrankos grape",
+    "Frankovka grape",
+    "Modra frankinja grape"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zweigelt",
+   "aliases": [
+    "Zweigelt grape",
+    "Rotburger",
+    "Blauer Zweigelt"
+   ],
+   "tier": 3,
+   "lore": "Bred in Austria in 1922 by Fritz Zweigelt, from Blaufränkisch and St. Laurent."
+  },
+  {
+   "answer": "Assyrtiko",
+   "aliases": [
+    "Assyrtiko grape"
+   ],
+   "tier": 3,
+   "lore": "On Santorini its vines are coiled into baskets on the volcanic ground, to shelter the grapes from the wind."
+  },
+  {
+   "answer": "Xinomavro",
+   "aliases": [
+    "Xinomavro grape"
+   ],
+   "tier": 3,
+   "lore": "Its name means 'sour black'."
+  },
+  {
+   "answer": "Agiorgitiko",
+   "aliases": [
+    "Saint George",
+    "St George",
+    "Agiorgitiko grape",
+    "Saint George grape",
+    "St George grape"
+   ],
+   "tier": 3,
+   "lore": "Its name means 'Saint George's grape'."
+  },
+  {
+   "answer": "Macabeo",
+   "aliases": [
+    "Viura",
+    "Macabeu",
+    "Macabeo grape",
+    "Viura grape",
+    "Macabeu grape"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Xarel·lo",
+   "aliases": [
+    "Pansa Blanca",
+    "Xarel·lo grape",
+    "Pansa Blanca grape"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Parellada",
+   "aliases": [
+    "Parellada grape"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Palomino",
+   "aliases": [
+    "Listán",
+    "Palomino Fino",
+    "Listán Blanco",
+    "Palomino grape",
+    "Listán grape",
+    "Palomino Fino grape",
+    "Listán Blanco grape"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pedro Ximénez",
+   "aliases": [
+    "PX",
+    "Pedro Jiménez",
+    "Pedro Ximénez grape",
+    "Pedro Jiménez grape"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Godello",
+   "aliases": [
+    "Gouveio",
+    "Godello grape",
+    "Gouveio grape"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mencía",
+   "aliases": [
+    "Jaen",
+    "Mencía grape",
+    "Jaen grape"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bobal",
+   "aliases": [
+    "Bobal grape"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Graciano",
+   "aliases": [
+    "Graciano grape",
+    "Tintilla de Rota"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Colombard",
+   "aliases": [
+    "Colombard grape"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Malvasia",
+   "aliases": [
+    "Malvoisie",
+    "Malmsey",
+    "Malvasia Bianca",
+    "Malvasia Fina",
+    "Malvasia grape",
+    "Malvoisie grape",
+    "Malmsey grape",
+    "Malvasia Bianca grape",
+    "Malvasia Fina grape"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lambrusco",
+   "aliases": [
+    "Lambrusco Grasparossa",
+    "Lambrusco di Sorbara",
+    "Lambrusco Salamino",
+    "Lambrusco grape",
+    "Lambrusco Grasparossa grape",
+    "Lambrusco di Sorbara grape",
+    "Lambrusco Salamino grape"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Concord",
+   "aliases": [
+    "Concord grape"
+   ],
+   "tier": 3,
+   "lore": "Bred by Ephraim Wales Bull in Concord, Massachusetts, in 1849. Better known in juice and jam."
+  },
+  {
+   "answer": "Saperavi",
+   "aliases": [
+    "Saperavi grape"
+   ],
+   "tier": 3,
+   "lore": "Georgia's great red, with red flesh as well as red skin. It is often made in qvevri, clay jars buried in the ground."
+  },
+  {
+   "answer": "Negroamaro",
+   "aliases": [
+    "Negroamaro grape"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Verdicchio",
+   "aliases": [
+    "Verdicchio grape",
+    "Turbiana",
+    "Trebbiano di Lugana",
+    "Trebbiano di Soave"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aligoté",
+   "aliases": [
+    "Aligoté grape"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chasselas",
+   "aliases": [
+    "Fendant",
+    "Gutedel",
+    "Chasselas grape",
+    "Fendant grape",
+    "Gutedel grape"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Picpoul",
+   "aliases": [
+    "Piquepoul",
+    "Picpoul de Pinet",
+    "Picpoul Blanc",
+    "Picpoul grape",
+    "Piquepoul grape",
+    "Picpoul de Pinet grape",
+    "Picpoul Blanc grape"
+   ],
+   "tier": 3,
+   "lore": "Its name means 'lip-stinger', for its sharp acidity."
+  },
+  {
+   "answer": "Bacchus",
+   "aliases": [
+    "Bacchus grape"
+   ],
+   "tier": 3,
+   "lore": "England's signature white grape, though it was bred in Germany."
+  },
+  {
+   "answer": "Airén",
+   "aliases": [
+    "Airén grape"
+   ],
+   "tier": 3,
+   "lore": "Long one of the world's most planted grapes, on Spain's hot central plains. Much of it was distilled into brandy."
+  },
+  {
+   "answer": "Verdelho",
+   "aliases": [
+    "Verdelho grape"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bonarda",
+   "aliases": [
+    "Douce Noir",
+    "Charbono",
+    "Bonarda grape",
+    "Douce Noir grape",
+    "Charbono grape"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Seyval Blanc",
+   "aliases": [
+    "Seyval",
+    "Seyval Blanc grape",
+    "Seyval grape"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vidal",
+   "aliases": [
+    "Vidal Blanc",
+    "Vidal grape",
+    "Vidal Blanc grape"
+   ],
+   "tier": 3,
+   "lore": "Canada's main grape for icewine, picked frozen on the vine in the depths of winter."
+  },
+  {
+   "answer": "Grenache Blanc",
+   "aliases": [
+    "Garnacha Blanca",
+    "Garnatxa Blanca",
+    "Grenache Blanc grape",
+    "Garnacha Blanca grape",
+    "Garnatxa Blanca grape"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alicante Bouschet",
+   "aliases": [
+    "Garnacha Tintorera",
+    "Alicante",
+    "Alicante Bouschet grape",
+    "Garnacha Tintorera grape",
+    "Alicante grape"
+   ],
+   "tier": 3,
+   "lore": "One of the few grapes with red flesh as well as red skin."
+  },
+  {
+   "answer": "St. Laurent",
+   "aliases": [
+    "Sankt Laurent",
+    "Svatovavřinecké",
+    "St. Laurent grape",
+    "Sankt Laurent grape",
+    "Svatovavřinecké grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kerner",
+   "aliases": [
+    "Kerner grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Scheurebe",
+   "aliases": [
+    "Scheurebe grape",
+    "Sämling 88"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dornfelder",
+   "aliases": [
+    "Dornfelder grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Welschriesling",
+   "aliases": [
+    "Olaszrizling",
+    "Graševina",
+    "Laški rizling",
+    "Riesling Italico",
+    "Welschriesling grape",
+    "Olaszrizling grape",
+    "Graševina grape",
+    "Laški rizling grape",
+    "Riesling Italico grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hárslevelű",
+   "aliases": [
+    "Hárslevelű grape"
+   ],
+   "tier": 4,
+   "lore": "Its name means 'linden leaf'."
+  },
+  {
+   "answer": "Kadarka",
+   "aliases": [
+    "Kadarka grape",
+    "Gamza"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Moschofilero",
+   "aliases": [
+    "Moschofilero grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Roditis",
+   "aliases": [
+    "Roditis grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Malagousia",
+   "aliases": [
+    "Malagousia grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mavrodaphne",
+   "aliases": [
+    "Mavrodaphne grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rkatsiteli",
+   "aliases": [
+    "Rkatsiteli grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Plavac Mali",
+   "aliases": [
+    "Plavac",
+    "Plavac Mali grape",
+    "Plavac grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Vranac",
+   "aliases": [
+    "Vranac grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mavrud",
+   "aliases": [
+    "Mavrud grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fetească Neagră",
+   "aliases": [
+    "Fetească Neagră grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lagrein",
+   "aliases": [
+    "Lagrein grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Teroldego",
+   "aliases": [
+    "Teroldego grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Schiava",
+   "aliases": [
+    "Trollinger",
+    "Vernatsch",
+    "Schiava Grossa",
+    "Black Hamburg",
+    "Schiava grape",
+    "Trollinger grape",
+    "Vernatsch grape",
+    "Schiava Grossa grape",
+    "Black Hamburg grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Refosco",
+   "aliases": [
+    "Refošk",
+    "Refosco dal Peduncolo Rosso",
+    "Refosco grape",
+    "Refošk grape",
+    "Refosco dal Peduncolo Rosso grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sagrantino",
+   "aliases": [
+    "Sagrantino grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nerello Mascalese",
+   "aliases": [
+    "Nerello Mascalese grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Frappato",
+   "aliases": [
+    "Frappato grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Canaiolo",
+   "aliases": [
+    "Canaiolo grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Grechetto",
+   "aliases": [
+    "Grechetto grape",
+    "Pignoletto"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Friulano",
+   "aliases": [
+    "Tocai Friulano",
+    "Tocai",
+    "Sauvignonasse",
+    "Sauvignon Vert",
+    "Friulano grape",
+    "Tocai Friulano grape",
+    "Tocai grape",
+    "Sauvignonasse grape",
+    "Sauvignon Vert grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ribolla Gialla",
+   "aliases": [
+    "Ribolla",
+    "Rebula",
+    "Ribolla Gialla grape",
+    "Ribolla grape",
+    "Rebula grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pecorino",
+   "aliases": [
+    "Pecorino grape"
+   ],
+   "tier": 4,
+   "lore": "Shares its name with the sheep's cheese. Sheep, it's said, loved to graze on it."
+  },
+  {
+   "answer": "Catarratto",
+   "aliases": [
+    "Catarratto grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Grillo",
+   "aliases": [
+    "Grillo grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Inzolia",
+   "aliases": [
+    "Insolia",
+    "Ansonica",
+    "Inzolia grape",
+    "Insolia grape",
+    "Ansonica grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Vernaccia",
+   "aliases": [
+    "Vernaccia di San Gimignano",
+    "Vernaccia grape",
+    "Vernaccia di San Gimignano grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Touriga Franca",
+   "aliases": [
+    "Touriga Franca grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tinta Barroca",
+   "aliases": [
+    "Tinta Barroca grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Baga",
+   "aliases": [
+    "Baga grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Castelão",
+   "aliases": [
+    "Periquita",
+    "Castelão grape",
+    "Periquita grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Trincadeira",
+   "aliases": [
+    "Tinta Amarela",
+    "Trincadeira grape",
+    "Tinta Amarela grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Arinto",
+   "aliases": [
+    "Arinto grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Loureiro",
+   "aliases": [
+    "Loureira",
+    "Loureiro grape",
+    "Loureira grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Encruzado",
+   "aliases": [
+    "Encruzado grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fernão Pires",
+   "aliases": [
+    "Fernão Pires grape",
+    "Maria Gomes"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Antão Vaz",
+   "aliases": [
+    "Antão Vaz grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bual",
+   "aliases": [
+    "Bual grape",
+    "Boal"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sercial",
+   "aliases": [
+    "Esgana Cão",
+    "Sercial grape",
+    "Esgana Cão grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Muscadelle",
+   "aliases": [
+    "Topaque",
+    "Muscadelle grape",
+    "Topaque grape",
+    "Tokay"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Muscadine",
+   "aliases": [
+    "Muscadine grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Norton",
+   "aliases": [
+    "Cynthiana",
+    "Norton grape",
+    "Cynthiana grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Chambourcin",
+   "aliases": [
+    "Chambourcin grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Catawba",
+   "aliases": [
+    "Catawba grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Niagara",
+   "aliases": [
+    "Niagara grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Baco Noir",
+   "aliases": [
+    "Baco",
+    "Baco Noir grape",
+    "Baco grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Maréchal Foch",
+   "aliases": [
+    "Foch",
+    "Maréchal Foch grape",
+    "Foch grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Marquette",
+   "aliases": [
+    "Marquette grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Frontenac",
+   "aliases": [
+    "Frontenac grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Traminette",
+   "aliases": [
+    "Traminette grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Koshu",
+   "aliases": [
+    "Koshu grape"
+   ],
+   "tier": 4,
+   "lore": "Japan's own wine grape. Legend says it arrived with a Buddhist monk more than a thousand years ago."
+  },
+  {
+   "answer": "Clairette",
+   "aliases": [
+    "Clairette grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bourboulenc",
+   "aliases": [
+    "Bourboulenc grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gros Manseng",
+   "aliases": [
+    "Gros Manseng grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Petit Manseng",
+   "aliases": [
+    "Petit Manseng grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mauzac",
+   "aliases": [
+    "Mauzac grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Folle Blanche",
+   "aliases": [
+    "Folle Blanche grape",
+    "Gros Plant"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Savagnin",
+   "aliases": [
+    "Savagnin Blanc",
+    "Heida",
+    "Savagnin grape",
+    "Savagnin Blanc grape",
+    "Heida grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Poulsard",
+   "aliases": [
+    "Ploussard",
+    "Poulsard grape",
+    "Ploussard grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Trousseau",
+   "aliases": [
+    "Bastardo",
+    "Trousseau grape",
+    "Bastardo grape",
+    "Merenzao"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mondeuse",
+   "aliases": [
+    "Mondeuse Noire",
+    "Mondeuse grape",
+    "Mondeuse Noire grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Petite Arvine",
+   "aliases": [
+    "Petite Arvine grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ruby Cabernet",
+   "aliases": [
+    "Ruby Cabernet grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Marselan",
+   "aliases": [
+    "Marselan grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Muscat Ottonel",
+   "aliases": [
+    "Ottonel",
+    "Muscat Ottonel grape",
+    "Ottonel grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Portugieser",
+   "aliases": [
+    "Blauer Portugieser",
+    "Portugieser grape",
+    "Blauer Portugieser grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ortega",
+   "aliases": [
+    "Ortega grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Solaris",
+   "aliases": [
+    "Solaris grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Regent",
+   "aliases": [
+    "Regent grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Madeleine Angevine",
+   "aliases": [
+    "Madeleine Angevine grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Reichensteiner",
+   "aliases": [
+    "Reichensteiner grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Frühburgunder",
+   "aliases": [
+    "Pinot Précoce",
+    "Frühburgunder grape",
+    "Pinot Précoce grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sultana",
+   "aliases": [
+    "Thompson Seedless",
+    "Sultanina",
+    "Sultana grape",
+    "Thompson Seedless grape",
+    "Sultanina grape"
+   ],
+   "tier": 4,
+   "lore": "Used for raisins, table grapes and cheap wine, and once California's most planted grape."
+  },
+  {
+   "answer": "País",
+   "aliases": [
+    "Mission",
+    "Listán Prieto",
+    "Criolla Chica",
+    "País grape",
+    "Mission grape",
+    "Listán Prieto grape",
+    "Criolla Chica grape"
+   ],
+   "tier": 4,
+   "lore": "Brought by Spanish settlers and missionaries, it was among the first European wine grapes in the Americas."
+  },
+  {
+   "answer": "Tinto Cão",
+   "aliases": [
+    "Tinto Cão grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sousão",
+   "aliases": [
+    "Sousão grape",
+    "Sousón"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tinta Negra",
+   "aliases": [
+    "Tinta Negra Mole",
+    "Tinta Negra grape",
+    "Tinta Negra Mole grape",
+    "Negramoll"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Isabella",
+   "aliases": [
+    "Isabella grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Delaware",
+   "aliases": [
+    "Delaware grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Brachetto",
+   "aliases": [
+    "Brachetto grape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rondinella",
+   "aliases": [
+    "Rondinella grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Molinara",
+   "aliases": [
+    "Molinara grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Corvinone",
+   "aliases": [
+    "Corvinone grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Marzemino",
+   "aliases": [
+    "Marzemino grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Schioppettino",
+   "aliases": [
+    "Schioppettino grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pignolo",
+   "aliases": [
+    "Pignolo grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cesanese",
+   "aliases": [
+    "Cesanese grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gaglioppo",
+   "aliases": [
+    "Gaglioppo grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nerello Cappuccio",
+   "aliases": [
+    "Nerello Cappuccio grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Perricone",
+   "aliases": [
+    "Perricone grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Monica",
+   "aliases": [
+    "Monica grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bovale",
+   "aliases": [
+    "Bovale grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ciliegiolo",
+   "aliases": [
+    "Ciliegiolo grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Colorino",
+   "aliases": [
+    "Colorino grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Freisa",
+   "aliases": [
+    "Freisa grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Grignolino",
+   "aliases": [
+    "Grignolino grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ruchè",
+   "aliases": [
+    "Ruchè grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pelaverga",
+   "aliases": [
+    "Pelaverga grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Croatina",
+   "aliases": [
+    "Croatina grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vespolina",
+   "aliases": [
+    "Vespolina grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nero di Troia",
+   "aliases": [
+    "Uva di Troia",
+    "Nero di Troia grape",
+    "Uva di Troia grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Susumaniello",
+   "aliases": [
+    "Susumaniello grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Piedirosso",
+   "aliases": [
+    "Piedirosso grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lacrima",
+   "aliases": [
+    "Lacrima grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Raboso",
+   "aliases": [
+    "Raboso grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Picolit",
+   "aliases": [
+    "Picolit grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Verduzzo",
+   "aliases": [
+    "Verduzzo grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Passerina",
+   "aliases": [
+    "Passerina grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Coda di Volpe",
+   "aliases": [
+    "Coda di Volpe grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Carricante",
+   "aliases": [
+    "Carricante grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Timorasso",
+   "aliases": [
+    "Timorasso grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Erbaluce",
+   "aliases": [
+    "Erbaluce grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Albana",
+   "aliases": [
+    "Albana grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bombino Bianco",
+   "aliases": [
+    "Bombino Bianco grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nuragus",
+   "aliases": [
+    "Nuragus grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Torbato",
+   "aliases": [
+    "Torbato grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nosiola",
+   "aliases": [
+    "Nosiola grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vitovska",
+   "aliases": [
+    "Vitovska grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hondarrabi Zuri",
+   "aliases": [
+    "Hondarribi Zuri",
+    "Hondarrabi Zuri grape",
+    "Hondarribi Zuri grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Treixadura",
+   "aliases": [
+    "Trajadura",
+    "Treixadura grape",
+    "Trajadura grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Prieto Picudo",
+   "aliases": [
+    "Prieto Picudo grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Listán Negro",
+   "aliases": [
+    "Listán Negro grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Trepat",
+   "aliases": [
+    "Trepat grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Callet",
+   "aliases": [
+    "Callet grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Manto Negro",
+   "aliases": [
+    "Manto Negro grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Albillo",
+   "aliases": [
+    "Albillo grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Alfrocheiro",
+   "aliases": [
+    "Alfrocheiro grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vinhão",
+   "aliases": [
+    "Vinhão grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bical",
+   "aliases": [
+    "Bical grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Avesso",
+   "aliases": [
+    "Avesso grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Viosinho",
+   "aliases": [
+    "Viosinho grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Terrantez",
+   "aliases": [
+    "Terrantez grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Roter Veltliner",
+   "aliases": [
+    "Roter Veltliner grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Neuburger",
+   "aliases": [
+    "Neuburger grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zierfandler",
+   "aliases": [
+    "Zierfandler grape",
+    "Spätrot"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rotgipfler",
+   "aliases": [
+    "Rotgipfler grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Elbling",
+   "aliases": [
+    "Elbling grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Huxelrebe",
+   "aliases": [
+    "Huxelrebe grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Siegerrebe",
+   "aliases": [
+    "Siegerrebe grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rondo",
+   "aliases": [
+    "Rondo grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Phoenix",
+   "aliases": [
+    "Phoenix grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Juhfark",
+   "aliases": [
+    "Juhfark grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Irsai Olivér",
+   "aliases": [
+    "Irsai Olivér grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ezerjó",
+   "aliases": [
+    "Ezerjó grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kéknyelű",
+   "aliases": [
+    "Kéknyelű grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cserszegi Fűszeres",
+   "aliases": [
+    "Cserszegi Fűszeres grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Leányka",
+   "aliases": [
+    "Leányka grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Királyleányka",
+   "aliases": [
+    "Királyleányka grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fetească Albă",
+   "aliases": [
+    "Fetească Albă grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fetească Regală",
+   "aliases": [
+    "Fetească Regală grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Grasă de Cotnari",
+   "aliases": [
+    "Grasă de Cotnari grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tămâioasă Românească",
+   "aliases": [
+    "Tămâioasă Românească grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Băbească Neagră",
+   "aliases": [
+    "Băbească Neagră grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Melnik",
+   "aliases": [
+    "Shiroka Melnishka",
+    "Melnik grape",
+    "Shiroka Melnishka grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rubin",
+   "aliases": [
+    "Rubin grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dimyat",
+   "aliases": [
+    "Dimyat grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Misket",
+   "aliases": [
+    "Misket grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pošip",
+   "aliases": [
+    "Pošip grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Malvazija Istarska",
+   "aliases": [
+    "Malvazija Istarska grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Teran",
+   "aliases": [
+    "Terrano",
+    "Teran grape",
+    "Terrano grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Babić",
+   "aliases": [
+    "Babić grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Žilavka",
+   "aliases": [
+    "Žilavka grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Blatina",
+   "aliases": [
+    "Blatina grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Prokupac",
+   "aliases": [
+    "Prokupac grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tamjanika",
+   "aliases": [
+    "Tamjanika grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vidiano",
+   "aliases": [
+    "Vidiano grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Robola",
+   "aliases": [
+    "Robola grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Savatiano",
+   "aliases": [
+    "Savatiano grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Liatiko",
+   "aliases": [
+    "Liatiko grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Limnio",
+   "aliases": [
+    "Limnio grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mandilaria",
+   "aliases": [
+    "Mandilaria grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kotsifali",
+   "aliases": [
+    "Kotsifali grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Athiri",
+   "aliases": [
+    "Athiri grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Xynisteri",
+   "aliases": [
+    "Xynisteri grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Maratheftiko",
+   "aliases": [
+    "Maratheftiko grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Öküzgözü",
+   "aliases": [
+    "Öküzgözü grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Boğazkere",
+   "aliases": [
+    "Boğazkere grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kalecik Karası",
+   "aliases": [
+    "Kalecik Karası grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Narince",
+   "aliases": [
+    "Narince grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Emir",
+   "aliases": [
+    "Emir grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Obaideh",
+   "aliases": [
+    "Obeidi",
+    "Obaideh grape",
+    "Obeidi grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Merwah",
+   "aliases": [
+    "Merwah grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dabouki",
+   "aliases": [
+    "Dabouki grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mtsvane",
+   "aliases": [
+    "Mtsvane grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kisi",
+   "aliases": [
+    "Kisi grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tsolikouri",
+   "aliases": [
+    "Tsolikouri grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aleksandrouli",
+   "aliases": [
+    "Aleksandrouli grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Areni",
+   "aliases": [
+    "Areni grape"
+   ],
+   "tier": 5,
+   "lore": "Shares its name with the Armenian village by the Areni-1 cave, where a winery about 6,100 years old was found."
+  },
+  {
+   "answer": "Muscat Bailey A",
+   "aliases": [
+    "Muscat Bailey A grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Grolleau",
+   "aliases": [
+    "Groslot",
+    "Grolleau grape",
+    "Groslot grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pineau d'Aunis",
+   "aliases": [
+    "Chenin Noir",
+    "Pineau d'Aunis grape",
+    "Chenin Noir grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Romorantin",
+   "aliases": [
+    "Romorantin grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Len de l'El",
+   "aliases": [
+    "Len de l'El grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Négrette",
+   "aliases": [
+    "Négrette grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fer Servadou",
+   "aliases": [
+    "Fer",
+    "Mansois",
+    "Braucol",
+    "Fer Servadou grape",
+    "Mansois grape",
+    "Braucol grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Duras",
+   "aliases": [
+    "Duras grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Counoise",
+   "aliases": [
+    "Counoise grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tibouren",
+   "aliases": [
+    "Tibouren grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sciaccerellu",
+   "aliases": [
+    "Sciaccarello",
+    "Sciaccerellu grape",
+    "Sciaccarello grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jacquère",
+   "aliases": [
+    "Jacquère grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Altesse",
+   "aliases": [
+    "Roussette",
+    "Altesse grape",
+    "Roussette grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cornalin",
+   "aliases": [
+    "Cornalin grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Humagne Rouge",
+   "aliases": [
+    "Humagne Rouge grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Completer",
+   "aliases": [
+    "Completer grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Amigne",
+   "aliases": [
+    "Amigne grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Auxerrois",
+   "aliases": [
+    "Auxerrois Blanc",
+    "Pinot Auxerrois",
+    "Auxerrois grape",
+    "Auxerrois Blanc grape",
+    "Pinot Auxerrois grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sauvignon Gris",
+   "aliases": [
+    "Sauvignon Gris grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Arbane",
+   "aliases": [
+    "Arbane grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Petit Meslier",
+   "aliases": [
+    "Petit Meslier grape"
+   ],
+   "tier": 5,
+   "lore": "One of the seven grapes allowed in Champagne, though hardly anyone grows it."
+  },
+  {
+   "answer": "Scuppernong",
+   "aliases": [
+    "Scuppernong grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Léon Millot",
+   "aliases": [
+    "Léon Millot grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "La Crescent",
+   "aliases": [
+    "La Crescent grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vignoles",
+   "aliases": [
+    "Vignoles grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cayuga White",
+   "aliases": [
+    "Cayuga",
+    "Cayuga White grape",
+    "Cayuga grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Noiret",
+   "aliases": [
+    "Noiret grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Brianna",
+   "aliases": [
+    "Brianna grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "St. Croix",
+   "aliases": [
+    "St. Croix grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Petite Pearl",
+   "aliases": [
+    "Petite Pearl grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Itasca",
+   "aliases": [
+    "Itasca grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Muscardin",
+   "aliases": [
+    "Muscardin grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Valdiguié",
+   "aliases": [
+    "Napa Gamay",
+    "Valdiguié grape",
+    "Napa Gamay grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vaccarèse",
+   "aliases": [
+    "Brun Argenté",
+    "Vaccarèse grape",
+    "Brun Argenté grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Picardan",
+   "aliases": [
+    "Picardan grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Terret Noir",
+   "aliases": [
+    "Terret",
+    "Terret Noir grape",
+    "Terret grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Schönburger",
+   "aliases": [
+    "Schönburger grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "L'Acadie Blanc",
+   "aliases": [
+    "L'Acadie Blanc grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tarrango",
+   "aliases": [
+    "Tarrango grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Uva Rara",
+   "aliases": [
+    "Uva Rara grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ancellotta",
+   "aliases": [
+    "Ancellotta grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mammolo",
+   "aliases": [
+    "Mammolo grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pamid",
+   "aliases": [
+    "Pamid grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Plavina",
+   "aliases": [
+    "Plavina grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Grk",
+   "tier": 5
+  },
+  {
+   "answer": "Debit",
+   "aliases": [
+    "Debit grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zelen",
+   "aliases": [
+    "Zelen grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chinuri",
+   "aliases": [
+    "Chinuri grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ojaleshi",
+   "aliases": [
+    "Ojaleshi grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Usakhelauri",
+   "aliases": [
+    "Usakhelauri grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Voskehat",
+   "aliases": [
+    "Voskehat grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Argaman",
+   "aliases": [
+    "Argaman grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mavro",
+   "aliases": [
+    "Mavro grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vilana",
+   "aliases": [
+    "Vilana grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rabigato",
+   "aliases": [
+    "Rabigato grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ramisco",
+   "aliases": [
+    "Ramisco grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Juan García",
+   "aliases": [
+    "Juan García grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rufete",
+   "aliases": [
+    "Rufete grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Caíño",
+   "aliases": [
+    "Caiño Tinto",
+    "Caíño Blanco",
+    "Caíño grape",
+    "Caiño Tinto grape",
+    "Caíño Blanco grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Brancellao",
+   "aliases": [
+    "Brancellao grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hondarrabi Beltza",
+   "aliases": [
+    "Hondarrabi Beltza grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Doña Blanca",
+   "aliases": [
+    "Doña Blanca grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Moristel",
+   "aliases": [
+    "Moristel grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sumoll",
+   "aliases": [
+    "Sumoll grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Picapoll",
+   "aliases": [
+    "Picapoll grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Courbu",
+   "aliases": [
+    "Courbu grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Prunelard",
+   "aliases": [
+    "Prunelard grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Abouriou",
+   "aliases": [
+    "Abouriou grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Biancu Gentile",
+   "aliases": [
+    "Biancu Gentile grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Caladoc",
+   "aliases": [
+    "Caladoc grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Egiodola",
+   "aliases": [
+    "Egiodola grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Arinarnoa",
+   "aliases": [
+    "Arinarnoa grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chenanson",
+   "aliases": [
+    "Chenanson grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Carignan Blanc",
+   "aliases": [
+    "Carignan Blanc grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Morio-Muskat",
+   "aliases": [
+    "Morio-Muskat grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pinotin",
+   "aliases": [
+    "Pinotin grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Acolon",
+   "aliases": [
+    "Acolon grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cabernet Cortis",
+   "aliases": [
+    "Cabernet Cortis grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dunkelfelder",
+   "aliases": [
+    "Dunkelfelder grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ehrenfelser",
+   "aliases": [
+    "Ehrenfelser grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Faberrebe",
+   "aliases": [
+    "Faberrebe grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Optima",
+   "aliases": [
+    "Optima grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Würzer",
+   "aliases": [
+    "Würzer grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Blauer Wildbacher",
+   "aliases": [
+    "Wildbacher",
+    "Blauer Wildbacher grape",
+    "Wildbacher grape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Žametovka",
+   "aliases": [
+    "Žametna črnina",
+    "Modra kavčina",
+    "Žametovka grape",
+    "Žametna črnina grape",
+    "Modra kavčina grape"
+   ],
+   "tier": 6,
+   "lore": "A Žametovka on a house in Maribor, Slovenia, over 400 years old, is listed by Guinness as the world's oldest vine still bearing fruit."
+  },
+  {
+   "answer": "Gouais Blanc",
+   "aliases": [
+    "Heunisch",
+    "Weisser Heunisch",
+    "Gouais",
+    "Gouais Blanc grape",
+    "Heunisch grape",
+    "Weisser Heunisch grape",
+    "Gouais grape"
+   ],
+   "tier": 6,
+   "lore": "Scorned for centuries as a peasants' grape and often banned, yet DNA shows it is a parent of Chardonnay, Gamay and Riesling."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Grape",
+   "aliases": [
+    "Grapes",
+    "Red grape",
+    "White grape",
+    "Green grape",
+    "Black grape",
+    "Vine",
+    "Grapevine",
+    "Vitis vinifera",
+    "Wine grape"
+   ],
+   "reason": "Which grape?"
+  },
+  {
+   "answer": "Tokaji",
+   "aliases": [
+    "Tokaj"
+   ],
+   "reason": "A Hungarian wine and its region, not a grape."
+  },
+  {
+   "answer": "White Zinfandel",
+   "aliases": [
+    "White Zin",
+    "Blush Zinfandel"
+   ],
+   "reason": "A rosé style, not a grape. Drop the first word."
+  },
+  {
+   "answer": "Champagne",
+   "aliases": [
+    "Cava",
+    "Crémant",
+    "Franciacorta",
+    "Sekt",
+    "Asti",
+    "Asti Spumante",
+    "Spumante",
+    "Cap Classique"
+   ],
+   "reason": "A region and a wine, not a grape."
+  },
+  {
+   "answer": "Rioja",
+   "aliases": [
+    "Ribera del Duero",
+    "Priorat",
+    "Rueda",
+    "Rías Baixas",
+    "Jerez",
+    "Toro",
+    "Jumilla",
+    "Penedès",
+    "Navarra",
+    "Bordeaux",
+    "Burgundy",
+    "Bourgogne",
+    "Beaujolais",
+    "Chablis",
+    "Sancerre",
+    "Pouilly-Fumé",
+    "Pouilly-Fuissé",
+    "Vouvray",
+    "Rhône",
+    "Côtes du Rhône",
+    "Châteauneuf-du-Pape",
+    "Côte-Rôtie",
+    "Condrieu",
+    "Gigondas",
+    "Médoc",
+    "Saint-Émilion",
+    "Pomerol",
+    "Margaux",
+    "Pauillac",
+    "Graves",
+    "Cahors",
+    "Bandol",
+    "Tavel",
+    "Provence",
+    "Alsace",
+    "Languedoc",
+    "Loire",
+    "Jura",
+    "Savoie",
+    "Mosel",
+    "Rheingau",
+    "Pfalz",
+    "Wachau",
+    "Chianti",
+    "Chianti Classico",
+    "Barolo",
+    "Barbaresco",
+    "Brunello di Montalcino",
+    "Montalcino",
+    "Valpolicella",
+    "Amarone",
+    "Soave",
+    "Frascati",
+    "Orvieto",
+    "Gavi",
+    "Etna",
+    "Douro",
+    "Dão",
+    "Alentejo",
+    "Vinho Verde",
+    "Napa",
+    "Napa Valley",
+    "Sonoma",
+    "Barossa",
+    "Barossa Valley",
+    "Marlborough",
+    "Hawke's Bay",
+    "Coonawarra",
+    "Hunter Valley",
+    "Margaret River",
+    "Mendoza",
+    "Stellenbosch",
+    "Vino Nobile di Montepulciano"
+   ],
+   "reason": "A region, not a grape."
+  },
+  {
+   "answer": "Rosé",
+   "aliases": [
+    "Rosé wine",
+    "Blush",
+    "Rosado",
+    "Red wine",
+    "White wine",
+    "Red",
+    "White",
+    "Orange wine",
+    "Sparkling wine",
+    "Dessert wine",
+    "Fortified wine",
+    "Ice wine",
+    "Eiswein",
+    "Table wine",
+    "House wine",
+    "Claret",
+    "Hock",
+    "Sack",
+    "Retsina",
+    "Vin Santo",
+    "Plonk",
+    "Natural wine",
+    "Organic wine",
+    "Beaujolais Nouveau",
+    "Late harvest",
+    "Spätlese",
+    "Auslese",
+    "Kabinett",
+    "Trockenbeerenauslese",
+    "Grand cru"
+   ],
+   "reason": "A style, not a grape."
+  },
+  {
+   "answer": "Port",
+   "aliases": [
+    "Sherry",
+    "Madeira",
+    "Marsala",
+    "Manzanilla",
+    "Amontillado",
+    "Oloroso",
+    "Vermouth",
+    "Sangria",
+    "Mulled wine",
+    "Glühwein",
+    "Commandaria"
+   ],
+   "reason": "A style of wine, not a grape."
+  },
+  {
+   "answer": "GSM",
+   "aliases": [
+    "Meritage",
+    "Bordeaux blend",
+    "Super Tuscan",
+    "Red blend",
+    "Field blend",
+    "Gemischter Satz",
+    "Cuvée",
+    "Blend",
+    "Bull's Blood",
+    "Egri Bikavér"
+   ],
+   "reason": "A blend of grapes, not one."
+  },
+  {
+   "answer": "Red Globe",
+   "aliases": [
+    "Crimson Seedless",
+    "Flame Seedless",
+    "Cotton Candy",
+    "Autumn Royal",
+    "Moon Drops"
+   ],
+   "reason": "A table grape, not one for wine."
+  },
+  {
+   "answer": "Elderberry",
+   "aliases": [
+    "Elderflower",
+    "Damson",
+    "Blackberry",
+    "Plum",
+    "Rhubarb",
+    "Dandelion",
+    "Parsnip",
+    "Gooseberry",
+    "Cherry",
+    "Apple",
+    "Pear",
+    "Honey",
+    "Rice",
+    "Plum wine",
+    "Fruit wine",
+    "Mead"
+   ],
+   "reason": "Country wines use it, but it isn't a grape."
+  },
+  {
+   "answer": "Yellow Tail",
+   "aliases": [
+    "Blossom Hill",
+    "Echo Falls",
+    "Barefoot",
+    "Jacob's Creek",
+    "Hardys",
+    "Casillero del Diablo",
+    "Oyster Bay",
+    "Cloudy Bay",
+    "Kumala",
+    "Lindeman's",
+    "Blue Nun",
+    "Mateus",
+    "Black Tower",
+    "Lambrini",
+    "Buckfast",
+    "Two Buck Chuck",
+    "Penfolds",
+    "Grange",
+    "Opus One",
+    "Sassicaia",
+    "Château Lafite",
+    "Pétrus",
+    "Dom Pérignon",
+    "Moët",
+    "Moët & Chandon",
+    "Veuve Clicquot",
+    "Krug",
+    "Bollinger",
+    "Cristal",
+    "Manischewitz",
+    "MD 20/20",
+    "Mad Dog",
+    "Thunderbird",
+    "Wolf Blass",
+    "Campo Viejo",
+    "19 Crimes",
+    "Apothic",
+    "Kendall-Jackson",
+    "Robert Mondavi",
+    "Beringer"
+   ],
+   "reason": "A brand, not a grape."
+  }
+ ],
+ "section": "Trade"
+}

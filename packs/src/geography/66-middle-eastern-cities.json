@@ -1,0 +1,818 @@
+{
+ "id": "geography-middle-eastern-cities",
+ "text": "Name a city in the Middle East.",
+ "category": "geography",
+ "flavor": "Minarets at dawn, spice in the souk, a desert wind off the dunes. Old cities sleep on older ones.",
+ "rules": "Any city, living or ancient, in the Middle East, from Egypt and Turkey east to Iran and south to Yemen, by its local or English name.",
+ "answers": [
+  {
+   "answer": "Dubai",
+   "aliases": [
+    "Dubay"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Jerusalem",
+   "aliases": [
+    "Al-Quds"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Baghdad",
+   "tier": 1
+  },
+  {
+   "answer": "Tehran",
+   "aliases": [
+    "Teheran"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Istanbul",
+   "aliases": [
+    "Constantinople",
+    "Byzantium"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cairo",
+   "tier": 1
+  },
+  {
+   "answer": "Mecca",
+   "aliases": [
+    "Makkah"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Riyadh",
+   "tier": 1
+  },
+  {
+   "answer": "Abu Dhabi",
+   "tier": 1
+  },
+  {
+   "answer": "Doha",
+   "tier": 1
+  },
+  {
+   "answer": "Damascus",
+   "tier": 2
+  },
+  {
+   "answer": "Beirut",
+   "tier": 2
+  },
+  {
+   "answer": "Amman",
+   "tier": 2
+  },
+  {
+   "answer": "Tel Aviv",
+   "aliases": [
+    "Tel Aviv-Yafo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ankara",
+   "tier": 2
+  },
+  {
+   "answer": "Kuwait City",
+   "aliases": [
+    "Kuwait"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Muscat",
+   "tier": 2
+  },
+  {
+   "answer": "Manama",
+   "tier": 2
+  },
+  {
+   "answer": "Sana'a",
+   "aliases": [
+    "Sana"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Medina",
+   "aliases": [
+    "Madinah"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jeddah",
+   "aliases": [
+    "Jiddah",
+    "Jedda"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Petra",
+   "tier": 2
+  },
+  {
+   "answer": "Bethlehem",
+   "tier": 2
+  },
+  {
+   "answer": "Nazareth",
+   "tier": 2
+  },
+  {
+   "answer": "Haifa",
+   "tier": 2
+  },
+  {
+   "answer": "Jericho",
+   "tier": 2
+  },
+  {
+   "answer": "Gaza",
+   "aliases": [
+    "Gaza City"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aleppo",
+   "tier": 2
+  },
+  {
+   "answer": "Mosul",
+   "tier": 2
+  },
+  {
+   "answer": "Basra",
+   "aliases": [
+    "Basrah"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Isfahan",
+   "aliases": [
+    "Esfahan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shiraz",
+   "tier": 2
+  },
+  {
+   "answer": "Tabriz",
+   "tier": 2
+  },
+  {
+   "answer": "Mashhad",
+   "tier": 2
+  },
+  {
+   "answer": "Izmir",
+   "aliases": [
+    "Smyrna"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Antalya",
+   "tier": 2
+  },
+  {
+   "answer": "Alexandria",
+   "tier": 2
+  },
+  {
+   "answer": "Aqaba",
+   "tier": 2
+  },
+  {
+   "answer": "Eilat",
+   "tier": 2
+  },
+  {
+   "answer": "Sharjah",
+   "tier": 2
+  },
+  {
+   "answer": "Ramallah",
+   "tier": 2
+  },
+  {
+   "answer": "Hebron",
+   "tier": 2
+  },
+  {
+   "answer": "Jaffa",
+   "aliases": [
+    "Yafo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Acre",
+   "aliases": [
+    "Akko"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tiberias",
+   "tier": 3
+  },
+  {
+   "answer": "Beersheba",
+   "aliases": [
+    "Be'er Sheva"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ashdod",
+   "tier": 3
+  },
+  {
+   "answer": "Netanya",
+   "tier": 3
+  },
+  {
+   "answer": "Nablus",
+   "tier": 3
+  },
+  {
+   "answer": "Jenin",
+   "tier": 3
+  },
+  {
+   "answer": "Khan Yunis",
+   "aliases": [
+    "Khan Younis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rafah",
+   "tier": 3
+  },
+  {
+   "answer": "Tyre",
+   "aliases": [
+    "Sour"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sidon",
+   "aliases": [
+    "Saida"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Byblos",
+   "aliases": [
+    "Jbeil"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tripoli Lebanon",
+   "aliases": [
+    "Tripoli"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Baalbek",
+   "tier": 3
+  },
+  {
+   "answer": "Homs",
+   "tier": 3
+  },
+  {
+   "answer": "Hama",
+   "tier": 3
+  },
+  {
+   "answer": "Latakia",
+   "tier": 3
+  },
+  {
+   "answer": "Palmyra",
+   "aliases": [
+    "Tadmur"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Raqqa",
+   "tier": 3
+  },
+  {
+   "answer": "Deir ez-Zor",
+   "tier": 3
+  },
+  {
+   "answer": "Irbid",
+   "tier": 3
+  },
+  {
+   "answer": "Zarqa",
+   "tier": 3
+  },
+  {
+   "answer": "Madaba",
+   "tier": 3
+  },
+  {
+   "answer": "Jerash",
+   "tier": 3
+  },
+  {
+   "answer": "Wadi Musa",
+   "tier": 3
+  },
+  {
+   "answer": "Erbil",
+   "aliases": [
+    "Arbil"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kirkuk",
+   "tier": 3
+  },
+  {
+   "answer": "Sulaymaniyah",
+   "tier": 3
+  },
+  {
+   "answer": "Najaf",
+   "tier": 3
+  },
+  {
+   "answer": "Karbala",
+   "tier": 3
+  },
+  {
+   "answer": "Fallujah",
+   "tier": 3
+  },
+  {
+   "answer": "Samarra",
+   "tier": 3
+  },
+  {
+   "answer": "Babylon",
+   "tier": 3
+  },
+  {
+   "answer": "Nineveh",
+   "tier": 3
+  },
+  {
+   "answer": "Ur",
+   "tier": 3
+  },
+  {
+   "answer": "Qom",
+   "tier": 3
+  },
+  {
+   "answer": "Yazd",
+   "tier": 3
+  },
+  {
+   "answer": "Kerman",
+   "tier": 3
+  },
+  {
+   "answer": "Bandar Abbas",
+   "tier": 3
+  },
+  {
+   "answer": "Kish",
+   "tier": 3
+  },
+  {
+   "answer": "Ahvaz",
+   "tier": 3
+  },
+  {
+   "answer": "Hamadan",
+   "tier": 3
+  },
+  {
+   "answer": "Kermanshah",
+   "tier": 3
+  },
+  {
+   "answer": "Persepolis",
+   "tier": 3
+  },
+  {
+   "answer": "Bursa",
+   "tier": 3
+  },
+  {
+   "answer": "Konya",
+   "tier": 3
+  },
+  {
+   "answer": "Adana",
+   "tier": 3
+  },
+  {
+   "answer": "Gaziantep",
+   "tier": 3
+  },
+  {
+   "answer": "Trabzon",
+   "tier": 3
+  },
+  {
+   "answer": "Edirne",
+   "tier": 3
+  },
+  {
+   "answer": "Bodrum",
+   "tier": 3
+  },
+  {
+   "answer": "Ephesus",
+   "tier": 3
+  },
+  {
+   "answer": "Troy",
+   "tier": 3
+  },
+  {
+   "answer": "Göreme",
+   "tier": 3
+  },
+  {
+   "answer": "Diyarbakır",
+   "tier": 3
+  },
+  {
+   "answer": "Şanlıurfa",
+   "aliases": [
+    "Urfa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Van",
+   "tier": 3
+  },
+  {
+   "answer": "Taif",
+   "tier": 3
+  },
+  {
+   "answer": "Dammam",
+   "tier": 3
+  },
+  {
+   "answer": "Khobar",
+   "aliases": [
+    "Al Khobar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dhahran",
+   "tier": 3
+  },
+  {
+   "answer": "Tabuk",
+   "tier": 3
+  },
+  {
+   "answer": "Abha",
+   "tier": 3
+  },
+  {
+   "answer": "NEOM",
+   "tier": 3
+  },
+  {
+   "answer": "Al Ain",
+   "tier": 3
+  },
+  {
+   "answer": "Ras Al Khaimah",
+   "tier": 3
+  },
+  {
+   "answer": "Ajman",
+   "tier": 3
+  },
+  {
+   "answer": "Fujairah",
+   "tier": 3
+  },
+  {
+   "answer": "Umm Al Quwain",
+   "tier": 3
+  },
+  {
+   "answer": "Salalah",
+   "tier": 3
+  },
+  {
+   "answer": "Nizwa",
+   "tier": 3
+  },
+  {
+   "answer": "Sohar",
+   "tier": 3
+  },
+  {
+   "answer": "Aden",
+   "tier": 3
+  },
+  {
+   "answer": "Taiz",
+   "tier": 3
+  },
+  {
+   "answer": "Hodeidah",
+   "tier": 3
+  },
+  {
+   "answer": "Mukalla",
+   "tier": 3
+  },
+  {
+   "answer": "Shibam",
+   "tier": 3
+  },
+  {
+   "answer": "Muharraq",
+   "tier": 3
+  },
+  {
+   "answer": "Al Wakrah",
+   "tier": 3
+  },
+  {
+   "answer": "Lusail",
+   "tier": 3
+  },
+  {
+   "answer": "Port Said",
+   "tier": 3
+  },
+  {
+   "answer": "Suez",
+   "tier": 3
+  },
+  {
+   "answer": "Luxor",
+   "tier": 3
+  },
+  {
+   "answer": "Aswan",
+   "tier": 3
+  },
+  {
+   "answer": "Nicosia",
+   "tier": 3
+  },
+  {
+   "answer": "Limassol",
+   "tier": 3
+  },
+  {
+   "answer": "Larnaca",
+   "tier": 3
+  },
+  {
+   "answer": "Paphos",
+   "tier": 3
+  },
+  {
+   "answer": "Safed",
+   "aliases": [
+    "Tzfat"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Masada",
+   "tier": 4
+  },
+  {
+   "answer": "Qumran",
+   "tier": 4
+  },
+  {
+   "answer": "Zahle",
+   "tier": 4
+  },
+  {
+   "answer": "Daraa",
+   "tier": 4
+  },
+  {
+   "answer": "Bosra",
+   "tier": 4
+  },
+  {
+   "answer": "Salt",
+   "tier": 4
+  },
+  {
+   "answer": "Ma'an",
+   "tier": 4
+  },
+  {
+   "answer": "Karak",
+   "tier": 4
+  },
+  {
+   "answer": "Dohuk",
+   "tier": 4
+  },
+  {
+   "answer": "Ramadi",
+   "tier": 4
+  },
+  {
+   "answer": "Tikrit",
+   "tier": 4
+  },
+  {
+   "answer": "Nasiriyah",
+   "tier": 4
+  },
+  {
+   "answer": "Rasht",
+   "tier": 4
+  },
+  {
+   "answer": "Tus",
+   "tier": 4
+  },
+  {
+   "answer": "Nishapur",
+   "tier": 4
+  },
+  {
+   "answer": "Kashan",
+   "tier": 4
+  },
+  {
+   "answer": "Bushehr",
+   "tier": 4
+  },
+  {
+   "answer": "Abadan",
+   "tier": 4
+  },
+  {
+   "answer": "Sardis",
+   "tier": 4
+  },
+  {
+   "answer": "Antakya",
+   "aliases": [
+    "Antioch"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mersin",
+   "tier": 4
+  },
+  {
+   "answer": "Kayseri",
+   "tier": 4
+  },
+  {
+   "answer": "Malatya",
+   "tier": 4
+  },
+  {
+   "answer": "Mardin",
+   "tier": 4
+  },
+  {
+   "answer": "Erzurum",
+   "tier": 4
+  },
+  {
+   "answer": "Sinop",
+   "tier": 4
+  },
+  {
+   "answer": "Hail",
+   "tier": 4
+  },
+  {
+   "answer": "Al-Ula",
+   "tier": 4
+  },
+  {
+   "answer": "Najran",
+   "tier": 4
+  },
+  {
+   "answer": "Hofuf",
+   "tier": 4
+  },
+  {
+   "answer": "Khasab",
+   "tier": 4
+  },
+  {
+   "answer": "Sur",
+   "tier": 4
+  },
+  {
+   "answer": "Marib",
+   "tier": 4
+  },
+  {
+   "answer": "Zabid",
+   "tier": 4
+  },
+  {
+   "answer": "Famagusta",
+   "tier": 4
+  },
+  {
+   "answer": "Kyrenia",
+   "tier": 4
+  },
+  {
+   "answer": "Çatalhöyük",
+   "aliases": [
+    "Catal Huyuk"
+   ],
+   "tier": 6,
+   "lore": "Not a city today but a vast Stone Age town in Turkey, over 9,000 years old. Its people entered their mudbrick houses through holes in the roof."
+  },
+  {
+   "answer": "Mari",
+   "aliases": [
+    "Tell Hariri"
+   ],
+   "tier": 6,
+   "lore": "A great Bronze Age city on the Euphrates in Syria. Its royal palace held some 25,000 clay tablets that tell of its kings, trade and diplomacy."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "City",
+   "aliases": [
+    "Town",
+    "Middle East",
+    "Arabia",
+    "Persia",
+    "Mesopotamia",
+    "Saudi Arabia",
+    "Iran",
+    "Iraq",
+    "Israel",
+    "Turkey"
+   ],
+   "reason": "That is a country or a region. Which city?"
+  },
+  {
+   "answer": "Agrabah",
+   "aliases": [
+    "Atlantis"
+   ],
+   "reason": "A city from story. The deep wants one on the map."
+  },
+  {
+   "answer": "Tashkent",
+   "aliases": [
+    "Samarkand",
+    "Bukhara",
+    "Almaty"
+   ],
+   "reason": "A Central Asian city, beyond the Middle East."
+  }
+ ],
+ "section": "World"
+}

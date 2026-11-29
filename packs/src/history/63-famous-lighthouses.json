@@ -1,0 +1,811 @@
+{
+ "id": "history-famous-lighthouses",
+ "text": "Name a famous lighthouse.",
+ "category": "history",
+ "flavor": "A beam sweeping the black water, round and round, all night. Something out there is always watching it.",
+ "rules": "Any real named lighthouse, past or present, anywhere in the world. The word Lighthouse is optional.",
+ "answers": [
+  {
+   "answer": "Lighthouse of Alexandria",
+   "aliases": [
+    "Pharos",
+    "Pharos of Alexandria",
+    "Alexandria lighthouse"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cape Byron",
+   "aliases": [
+    "Cape Byron Lighthouse",
+    "Byron Bay lighthouse"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Macquarie Lighthouse",
+   "aliases": [
+    "Macquarie"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hornby Lighthouse",
+   "aliases": [
+    "Hornby",
+    "Candy cane lighthouse"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Peggy's Cove",
+   "aliases": [
+    "Peggys Point",
+    "Peggy's Point Lighthouse"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Eddystone",
+   "aliases": [
+    "Eddystone Lighthouse",
+    "Smeaton's Tower"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cape Otway",
+   "aliases": [
+    "Cape Otway Lighthouse"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Split Point",
+   "aliases": [
+    "Split Point Lighthouse",
+    "White Queen"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cape Hatteras",
+   "aliases": [
+    "Cape Hatteras Lighthouse"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bell Rock",
+   "aliases": [
+    "Bell Rock Lighthouse",
+    "Inchcape"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Portland Head Light",
+   "aliases": [
+    "Portland Head"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tower of Hercules",
+   "aliases": [
+    "Torre de Hércules"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fastnet",
+   "aliases": [
+    "Fastnet Rock"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Beachy Head",
+   "tier": 2
+  },
+  {
+   "answer": "Longships",
+   "tier": 2
+  },
+  {
+   "answer": "Bishop Rock",
+   "tier": 2
+  },
+  {
+   "answer": "Skerryvore",
+   "tier": 2
+  },
+  {
+   "answer": "Mull of Kintyre",
+   "tier": 2
+  },
+  {
+   "answer": "South Stack",
+   "tier": 2
+  },
+  {
+   "answer": "Hook Head",
+   "aliases": [
+    "Hook Lighthouse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cordouan",
+   "aliases": [
+    "Phare de Cordouan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Phare du Créac'h",
+   "aliases": [
+    "Creach"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "La Jument",
+   "tier": 2
+  },
+  {
+   "answer": "Les Éclaireurs",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Point",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Agulhas",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Reinga",
+   "aliases": [
+    "Te Rerenga Wairua"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pencarrow",
+   "tier": 3
+  },
+  {
+   "answer": "Nugget Point",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Leeuwin",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Naturaliste",
+   "tier": 2
+  },
+  {
+   "answer": "Point Lonsdale",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Schanck",
+   "tier": 2
+  },
+  {
+   "answer": "Gabo Island",
+   "tier": 2
+  },
+  {
+   "answer": "Green Cape",
+   "tier": 2
+  },
+  {
+   "answer": "Point Perpendicular",
+   "tier": 3
+  },
+  {
+   "answer": "Barrenjoey",
+   "tier": 3
+  },
+  {
+   "answer": "Norah Head",
+   "tier": 3
+  },
+  {
+   "answer": "Nobbys Head",
+   "aliases": [
+    "Nobbys"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sugarloaf Point",
+   "aliases": [
+    "Seal Rocks"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Smoky Cape",
+   "tier": 3
+  },
+  {
+   "answer": "Point Danger",
+   "tier": 3
+  },
+  {
+   "answer": "Point Cartwright",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Moreton",
+   "tier": 3
+  },
+  {
+   "answer": "Sandy Cape",
+   "tier": 3
+  },
+  {
+   "answer": "Bustard Head",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Bruny",
+   "tier": 2
+  },
+  {
+   "answer": "Iron Pot",
+   "tier": 3
+  },
+  {
+   "answer": "Tasman Island",
+   "tier": 3
+  },
+  {
+   "answer": "Low Head",
+   "tier": 3
+  },
+  {
+   "answer": "Table Cape",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Willoughby",
+   "tier": 3
+  },
+  {
+   "answer": "Cape du Couedic",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Borda",
+   "tier": 3
+  },
+  {
+   "answer": "Rottnest",
+   "aliases": [
+    "Wadjemup"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cape Inscription",
+   "tier": 3
+  },
+  {
+   "answer": "Vlamingh Head",
+   "tier": 3
+  },
+  {
+   "answer": "Point Hicks",
+   "aliases": [
+    "Cape Everard"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wilsons Promontory Lighthouse",
+   "aliases": [
+    "South East Point"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cape Nelson",
+   "tier": 3
+  },
+  {
+   "answer": "Port Fairy",
+   "aliases": [
+    "Griffiths Island"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Queenscliff",
+   "aliases": [
+    "Black Lighthouse",
+    "White Lighthouse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cape Jervis",
+   "tier": 3
+  },
+  {
+   "answer": "Lady Elliot Island",
+   "tier": 3
+  },
+  {
+   "answer": "Low Isles",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Cleveland",
+   "tier": 3
+  },
+  {
+   "answer": "Bradleys Head",
+   "tier": 3
+  },
+  {
+   "answer": "Montague Island",
+   "tier": 3
+  },
+  {
+   "answer": "Crowdy Head",
+   "tier": 3
+  },
+  {
+   "answer": "South Solitary Island",
+   "tier": 3
+  },
+  {
+   "answer": "Clarence River",
+   "aliases": [
+    "Yamba"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Richmond River",
+   "aliases": [
+    "Ballina"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kiama",
+   "tier": 3
+  },
+  {
+   "answer": "Wollongong Head",
+   "aliases": [
+    "Flagstaff Point"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cape Palliser",
+   "tier": 3
+  },
+  {
+   "answer": "Tiritiri Matangi",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Brett",
+   "tier": 3
+  },
+  {
+   "answer": "Godley Head",
+   "tier": 3
+  },
+  {
+   "answer": "Boston Light",
+   "tier": 3
+  },
+  {
+   "answer": "Statue of Liberty",
+   "aliases": [
+    "Lady Liberty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sandy Hook",
+   "tier": 3
+  },
+  {
+   "answer": "Montauk Point",
+   "aliases": [
+    "Montauk"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fire Island",
+   "tier": 3
+  },
+  {
+   "answer": "Little Red Lighthouse",
+   "aliases": [
+    "Jeffrey's Hook"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nantucket",
+   "aliases": [
+    "Brant Point",
+    "Sankaty Head"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nauset",
+   "tier": 3
+  },
+  {
+   "answer": "Highland Light",
+   "aliases": [
+    "Cape Cod Light"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pemaquid Point",
+   "tier": 3
+  },
+  {
+   "answer": "West Quoddy Head",
+   "tier": 3
+  },
+  {
+   "answer": "Bass Harbor Head",
+   "tier": 3
+  },
+  {
+   "answer": "Nubble",
+   "aliases": [
+    "Cape Neddick"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cape Henry",
+   "tier": 3
+  },
+  {
+   "answer": "Bodie Island",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Lookout",
+   "tier": 3
+  },
+  {
+   "answer": "St. Augustine",
+   "aliases": [
+    "St Augustine Lighthouse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Key West Lighthouse",
+   "tier": 3
+  },
+  {
+   "answer": "Split Rock",
+   "tier": 3
+  },
+  {
+   "answer": "Point Reyes",
+   "tier": 3
+  },
+  {
+   "answer": "Pigeon Point",
+   "tier": 3
+  },
+  {
+   "answer": "Point Bonita",
+   "tier": 3
+  },
+  {
+   "answer": "Alcatraz Lighthouse",
+   "tier": 3
+  },
+  {
+   "answer": "Point Loma",
+   "tier": 3
+  },
+  {
+   "answer": "Heceta Head",
+   "tier": 3
+  },
+  {
+   "answer": "Yaquina Head",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Disappointment",
+   "tier": 3
+  },
+  {
+   "answer": "Kilauea Point",
+   "tier": 3
+  },
+  {
+   "answer": "Diamond Head Lighthouse",
+   "tier": 3
+  },
+  {
+   "answer": "Makapuu Point",
+   "aliases": [
+    "Makapu'u"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cape Spear",
+   "tier": 3
+  },
+  {
+   "answer": "Sambro Island",
+   "tier": 3
+  },
+  {
+   "answer": "El Morro",
+   "aliases": [
+    "Morro Castle lighthouse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Faro de Colón",
+   "aliases": [
+    "Columbus Lighthouse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cabo de São Vicente",
+   "aliases": [
+    "Cape St Vincent"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cabo da Roca",
+   "tier": 3
+  },
+  {
+   "answer": "Cabo de Gata",
+   "tier": 3
+  },
+  {
+   "answer": "Cabo Finisterre",
+   "aliases": [
+    "Finisterre",
+    "Fisterra"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Phare de Kéréon",
+   "aliases": [
+    "Kereon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ar-Men",
+   "tier": 3
+  },
+  {
+   "answer": "Phare de Gatteville",
+   "tier": 3
+  },
+  {
+   "answer": "Planier",
+   "tier": 3
+  },
+  {
+   "answer": "Lanterna",
+   "aliases": [
+    "Lanterna of Genoa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kõpu",
+   "tier": 3
+  },
+  {
+   "answer": "Westerheversand",
+   "tier": 3
+  },
+  {
+   "answer": "Roter Sand",
+   "tier": 3
+  },
+  {
+   "answer": "Rubjerg Knude",
+   "tier": 3
+  },
+  {
+   "answer": "Lindesnes",
+   "tier": 3
+  },
+  {
+   "answer": "Belle Tout",
+   "tier": 3
+  },
+  {
+   "answer": "Souter",
+   "tier": 3
+  },
+  {
+   "answer": "North Foreland",
+   "tier": 3
+  },
+  {
+   "answer": "Dungeness",
+   "tier": 3
+  },
+  {
+   "answer": "Needles",
+   "tier": 3
+  },
+  {
+   "answer": "St Catherine's",
+   "aliases": [
+    "St Catherines Point"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lizard Lighthouse",
+   "aliases": [
+    "The Lizard"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Godrevy",
+   "tier": 3
+  },
+  {
+   "answer": "Wolf Rock",
+   "tier": 3
+  },
+  {
+   "answer": "Flamborough Head",
+   "tier": 3
+  },
+  {
+   "answer": "Whitby",
+   "tier": 3
+  },
+  {
+   "answer": "St Mary's Lighthouse",
+   "aliases": [
+    "St Marys Island"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lundy",
+   "tier": 3
+  },
+  {
+   "answer": "Muckle Flugga",
+   "tier": 3
+  },
+  {
+   "answer": "Kinnaird Head",
+   "tier": 3
+  },
+  {
+   "answer": "Ardnamurchan",
+   "tier": 3
+  },
+  {
+   "answer": "Neist Point",
+   "tier": 3
+  },
+  {
+   "answer": "Butt of Lewis",
+   "tier": 3
+  },
+  {
+   "answer": "Eilean Mòr",
+   "aliases": [
+    "Flannan Isles"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dunnet Head",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Wrath",
+   "tier": 3
+  },
+  {
+   "answer": "Baily",
+   "aliases": [
+    "Howth lighthouse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Poolbeg",
+   "tier": 3
+  },
+  {
+   "answer": "Loop Head",
+   "tier": 3
+  },
+  {
+   "answer": "Ballycotton",
+   "tier": 3
+  },
+  {
+   "answer": "Old Head of Kinsale",
+   "tier": 3
+  },
+  {
+   "answer": "Mizen Head",
+   "tier": 3
+  },
+  {
+   "answer": "Rathlin West",
+   "tier": 3
+  },
+  {
+   "answer": "Tillamook Rock",
+   "aliases": [
+    "Terrible Tilly"
+   ],
+   "tier": 6,
+   "lore": "An Oregon lighthouse on a sea rock so storm-battered it earned that nickname. Decommissioned in 1957, it later became a columbarium for ashes."
+  },
+  {
+   "answer": "Jeddah Light",
+   "tier": 6,
+   "lore": "A steel tower at Jeddah's port in Saudi Arabia, about 133 metres tall, often listed as the tallest lighthouse in the world."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Lighthouse",
+   "aliases": [
+    "Lamp",
+    "Beacon",
+    "Light",
+    "Keeper",
+    "Lantern",
+    "Foghorn"
+   ],
+   "reason": "Which lighthouse? The deep wants a name."
+  },
+  {
+   "answer": "Big Ben",
+   "aliases": [
+    "Leaning Tower of Pisa",
+    "CN Tower",
+    "Eiffel Tower"
+   ],
+   "reason": "A tower, but not a lighthouse."
+  }
+ ],
+ "section": "World"
+}

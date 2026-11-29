@@ -1,0 +1,1586 @@
+{
+ "id": "history-mathematicians",
+ "text": "Name a famous mathematician.",
+ "category": "science",
+ "flavor": "People who saw the shapes behind everything. The deep has angles that would trouble them all.",
+ "rules": "Any notable mathematician, past or present, by name.",
+ "answers": [
+  {
+   "answer": "Pythagoras",
+   "aliases": [
+    "Pythagorus",
+    "Pythagoras of Samos",
+    "Pythagorous"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Isaac Newton",
+   "aliases": [
+    "Newton",
+    "Sir Isaac Newton",
+    "Issac Newton",
+    "Isaac Newtown"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Euclid",
+   "aliases": [
+    "Euclid of Alexandria",
+    "Euclides"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Archimedes",
+   "aliases": [
+    "Archimedes of Syracuse",
+    "Archemedes",
+    "Archimedies"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Alan Turing",
+   "aliases": [
+    "Turing",
+    "Alan Mathison Turing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Leonhard Euler",
+   "aliases": [
+    "Euler",
+    "Leonard Euler",
+    "Leonhard Eular"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Carl Friedrich Gauss",
+   "aliases": [
+    "Gauss",
+    "Carl Gauss",
+    "Karl Gauss",
+    "Karl Friedrich Gauss"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "René Descartes",
+   "aliases": [
+    "Descartes",
+    "Rene Decartes",
+    "Decartes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blaise Pascal",
+   "aliases": [
+    "Pascal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pierre de Fermat",
+   "aliases": [
+    "Fermat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gottfried Leibniz",
+   "aliases": [
+    "Leibniz",
+    "Gottfried Wilhelm Leibniz",
+    "Leibnitz",
+    "Gottfried Leibnitz"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fibonacci",
+   "aliases": [
+    "Leonardo of Pisa",
+    "Leonardo Fibonacci",
+    "Fibonnaci",
+    "Fibonaci",
+    "Leonardo Bonacci"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bernhard Riemann",
+   "aliases": [
+    "Riemann",
+    "Bernard Riemann",
+    "Georg Friedrich Bernhard Riemann",
+    "Reimann"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Srinivasa Ramanujan",
+   "aliases": [
+    "Ramanujan",
+    "Ramanujam",
+    "Srinivasa Ramanujam"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "John Nash",
+   "aliases": [
+    "Nash",
+    "John Forbes Nash"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kurt Gödel",
+   "aliases": [
+    "Gödel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ada Lovelace",
+   "aliases": [
+    "Lovelace",
+    "Ada Byron",
+    "Augusta Ada King",
+    "Countess of Lovelace"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hypatia",
+   "aliases": [
+    "Hypatia of Alexandria"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Emmy Noether",
+   "aliases": [
+    "Noether",
+    "Amalie Emmy Noether",
+    "Emmy Nother"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Terence Tao",
+   "aliases": [
+    "Terry Tao",
+    "Tao"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Andrew Wiles",
+   "aliases": [
+    "Wiles",
+    "Sir Andrew Wiles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grigori Perelman",
+   "aliases": [
+    "Perelman",
+    "Grigory Perelman",
+    "Grisha Perelman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Al-Khwarizmi",
+   "aliases": [
+    "Muhammad ibn Musa al-Khwarizmi",
+    "Al-Khwarazmi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Omar Khayyam",
+   "aliases": [
+    "Khayyam"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brahmagupta",
+   "tier": 2
+  },
+  {
+   "answer": "Aryabhata",
+   "aliases": [
+    "Aryabhatta"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eratosthenes",
+   "aliases": [
+    "Eratosthenes of Cyrene"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thales",
+   "aliases": [
+    "Thales of Miletus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zeno",
+   "aliases": [
+    "Zeno of Elea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ptolemy",
+   "aliases": [
+    "Claudius Ptolemy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Diophantus",
+   "aliases": [
+    "Diophantus of Alexandria"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Apollonius",
+   "aliases": [
+    "Apollonius of Perga"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "John Napier",
+   "aliases": [
+    "Napier"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Johannes Kepler",
+   "aliases": [
+    "Kepler",
+    "Johann Kepler"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Galileo",
+   "aliases": [
+    "Galileo Galilei"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "More astronomer than mathematician, but he said nature is written in maths. The deep agrees."
+    }
+   ]
+  },
+  {
+   "answer": "Joseph-Louis Lagrange",
+   "aliases": [
+    "Lagrange",
+    "Joseph Lagrange"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pierre-Simon Laplace",
+   "aliases": [
+    "Laplace",
+    "Pierre Laplace"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Joseph Fourier",
+   "aliases": [
+    "Fourier"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Évariste Galois",
+   "aliases": [
+    "Galois"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Augustin-Louis Cauchy",
+   "aliases": [
+    "Cauchy",
+    "Augustin Cauchy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Niels Henrik Abel",
+   "aliases": [
+    "Abel",
+    "Niels Abel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "George Boole",
+   "aliases": [
+    "Boole"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Charles Babbage",
+   "aliases": [
+    "Babbage"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Georg Cantor",
+   "aliases": [
+    "Cantor",
+    "George Cantor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "David Hilbert",
+   "aliases": [
+    "Hilbert"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Henri Poincaré",
+   "aliases": [
+    "Poincaré"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bertrand Russell",
+   "aliases": [
+    "Russell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John von Neumann",
+   "aliases": [
+    "Von Neumann",
+    "Johnny von Neumann",
+    "Neumann",
+    "Von Neuman"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Paul Erdős",
+   "aliases": [
+    "Erdős"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Benoit Mandelbrot",
+   "aliases": [
+    "Mandelbrot"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alexander Grothendieck",
+   "aliases": [
+    "Grothendieck"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sophie Germain",
+   "aliases": [
+    "Germain"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Maryam Mirzakhani",
+   "aliases": [
+    "Mirzakhani"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lewis Carroll",
+   "aliases": [
+    "Charles Dodgson"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Conway",
+   "aliases": [
+    "John Horton Conway",
+    "Conway",
+    "John H Conway"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Claude Shannon",
+   "aliases": [
+    "Shannon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Norbert Wiener",
+   "aliases": [
+    "Wiener"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "G. H. Hardy",
+   "aliases": [
+    "Hardy",
+    "Godfrey Harold Hardy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Emil Artin",
+   "aliases": [
+    "Artin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hermann Weyl",
+   "aliases": [
+    "Weyl"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Felix Klein",
+   "aliases": [
+    "Klein"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "August Möbius",
+   "aliases": [
+    "Möbius"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jakob Bernoulli",
+   "aliases": [
+    "Johann Bernoulli",
+    "Daniel Bernoulli",
+    "Bernoulli",
+    "Jacob Bernoulli"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Abraham de Moivre",
+   "aliases": [
+    "De Moivre"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thomas Bayes",
+   "aliases": [
+    "Bayes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Karl Pearson",
+   "aliases": [
+    "Pearson"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ronald Fisher",
+   "aliases": [
+    "R. A. Fisher",
+    "Ronald A Fisher"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Andrey Kolmogorov",
+   "aliases": [
+    "Kolmogorov",
+    "Andrei Kolmogorov"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alonzo Church",
+   "aliases": [
+    "Church"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stephen Smale",
+   "aliases": [
+    "Smale"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Michael Atiyah",
+   "aliases": [
+    "Atiyah"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Edward Witten",
+   "aliases": [
+    "Witten"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Roger Penrose",
+   "aliases": [
+    "Penrose"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stephen Hawking",
+   "aliases": [
+    "Hawking"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A physicist first, but he held the Lucasian chair of mathematics. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Marcus du Sautoy",
+   "aliases": [
+    "Du Sautoy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hannah Fry",
+   "aliases": [
+    "Fry"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eddie Woo",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A maths teacher, not a famous discoverer, but the deep has watched his videos."
+    }
+   ]
+  },
+  {
+   "answer": "Adam Spencer",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A comedian who loves maths and prime numbers. The deep lets him in."
+    }
+   ]
+  },
+  {
+   "answer": "Katherine Johnson",
+   "aliases": [
+    "Katherine Goble Johnson"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Marjorie Lee Browne",
+   "tier": 3
+  },
+  {
+   "answer": "Mary Somerville",
+   "tier": 3
+  },
+  {
+   "answer": "Sofia Kovalevskaya",
+   "aliases": [
+    "Kovalevskaya",
+    "Sofya Kovalevskaya",
+    "Sonya Kovalevsky"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Émilie du Châtelet",
+   "aliases": [
+    "Du Chatelet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Maria Agnesi",
+   "aliases": [
+    "Agnesi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Karen Uhlenbeck",
+   "aliases": [
+    "Uhlenbeck"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cédric Villani",
+   "tier": 4
+  },
+  {
+   "answer": "Pierre Deligne",
+   "aliases": [
+    "Deligne"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jean-Pierre Serre",
+   "aliases": [
+    "Serre"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Atle Selberg",
+   "aliases": [
+    "Selberg"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "André Weil",
+   "aliases": [
+    "Weil"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bhaskara",
+   "aliases": [
+    "Bhāskara II"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Madhava",
+   "aliases": [
+    "Madhava of Sangamagrama"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Liu Hui",
+   "tier": 4
+  },
+  {
+   "answer": "Zu Chongzhi",
+   "tier": 4
+  },
+  {
+   "answer": "Qin Jiushao",
+   "tier": 4
+  },
+  {
+   "answer": "Seki Takakazu",
+   "tier": 4
+  },
+  {
+   "answer": "Nicolas Bourbaki",
+   "aliases": [
+    "Bourbaki"
+   ],
+   "tier": 6,
+   "lore": "Not a person but a secret club of French mathematicians, formed in 1934, who wrote under one made-up name. The fake man even applied to a maths society."
+  },
+  {
+   "answer": "Albert Einstein",
+   "aliases": [
+    "Einstein"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A physicist first, though his maths bent space and time. The deep lets him in."
+    }
+   ]
+  },
+  {
+   "answer": "Dorothy Vaughan",
+   "tier": 3,
+   "aliases": [
+    "Vaughan"
+   ]
+  },
+  {
+   "answer": "Mary Jackson",
+   "tier": 3
+  },
+  {
+   "answer": "Florence Nightingale",
+   "tier": 3,
+   "aliases": [
+    "Nightingale"
+   ]
+  },
+  {
+   "answer": "Grace Hopper",
+   "tier": 3
+  },
+  {
+   "answer": "Julia Robinson",
+   "tier": 3
+  },
+  {
+   "answer": "Mary Cartwright",
+   "tier": 3
+  },
+  {
+   "answer": "Olga Taussky-Todd",
+   "tier": 3
+  },
+  {
+   "answer": "Ingrid Daubechies",
+   "tier": 3,
+   "aliases": [
+    "Daubechies"
+   ]
+  },
+  {
+   "answer": "Maryna Viazovska",
+   "tier": 3,
+   "aliases": [
+    "Viazovska"
+   ]
+  },
+  {
+   "answer": "June Huh",
+   "tier": 3
+  },
+  {
+   "answer": "Peter Scholze",
+   "tier": 3,
+   "aliases": [
+    "Scholze"
+   ]
+  },
+  {
+   "answer": "Akshay Venkatesh",
+   "tier": 3
+  },
+  {
+   "answer": "Manjul Bhargava",
+   "tier": 3,
+   "aliases": [
+    "Bhargava"
+   ]
+  },
+  {
+   "answer": "Ngo Bao Chau",
+   "tier": 3
+  },
+  {
+   "answer": "Shing-Tung Yau",
+   "tier": 3,
+   "aliases": [
+    "Yau"
+   ]
+  },
+  {
+   "answer": "Shiing-Shen Chern",
+   "tier": 3,
+   "aliases": [
+    "Chern"
+   ]
+  },
+  {
+   "answer": "Harish-Chandra",
+   "tier": 3
+  },
+  {
+   "answer": "Niccolò Tartaglia",
+   "tier": 3,
+   "aliases": [
+    "Tartaglia"
+   ]
+  },
+  {
+   "answer": "Gerolamo Cardano",
+   "tier": 3,
+   "aliases": [
+    "Cardano",
+    "Cardan"
+   ]
+  },
+  {
+   "answer": "Luca Pacioli",
+   "tier": 3,
+   "aliases": [
+    "Pacioli"
+   ]
+  },
+  {
+   "answer": "François Viète",
+   "tier": 3,
+   "aliases": [
+    "Viete",
+    "Vieta"
+   ]
+  },
+  {
+   "answer": "Marin Mersenne",
+   "tier": 3,
+   "aliases": [
+    "Mersenne"
+   ]
+  },
+  {
+   "answer": "Bonaventura Cavalieri",
+   "tier": 3,
+   "aliases": [
+    "Cavalieri"
+   ]
+  },
+  {
+   "answer": "Christiaan Huygens",
+   "tier": 3,
+   "aliases": [
+    "Huygens"
+   ]
+  },
+  {
+   "answer": "Isaac Barrow",
+   "tier": 3
+  },
+  {
+   "answer": "John Wallis",
+   "tier": 3,
+   "aliases": [
+    "Wallis"
+   ]
+  },
+  {
+   "answer": "Brook Taylor",
+   "tier": 3
+  },
+  {
+   "answer": "Colin Maclaurin",
+   "tier": 3,
+   "aliases": [
+    "Maclaurin"
+   ]
+  },
+  {
+   "answer": "Guillaume de l'Hôpital",
+   "tier": 3,
+   "aliases": [
+    "L'Hôpital"
+   ]
+  },
+  {
+   "answer": "Jean d'Alembert",
+   "tier": 3,
+   "aliases": [
+    "D'Alembert"
+   ]
+  },
+  {
+   "answer": "Adrien-Marie Legendre",
+   "tier": 3,
+   "aliases": [
+    "Legendre"
+   ]
+  },
+  {
+   "answer": "Gaspard Monge",
+   "tier": 3,
+   "aliases": [
+    "Monge"
+   ]
+  },
+  {
+   "answer": "Lazare Carnot",
+   "tier": 3
+  },
+  {
+   "answer": "Siméon Denis Poisson",
+   "tier": 3,
+   "aliases": [
+    "Poisson"
+   ]
+  },
+  {
+   "answer": "Carl Jacobi",
+   "tier": 3,
+   "aliases": [
+    "Jacobi"
+   ]
+  },
+  {
+   "answer": "Peter Gustav Lejeune Dirichlet",
+   "tier": 3,
+   "aliases": [
+    "Dirichlet"
+   ]
+  },
+  {
+   "answer": "Karl Weierstrass",
+   "tier": 3,
+   "aliases": [
+    "Weierstrass"
+   ]
+  },
+  {
+   "answer": "Richard Dedekind",
+   "tier": 3,
+   "aliases": [
+    "Dedekind"
+   ]
+  },
+  {
+   "answer": "Leopold Kronecker",
+   "tier": 3,
+   "aliases": [
+    "Kronecker"
+   ]
+  },
+  {
+   "answer": "Arthur Cayley",
+   "tier": 3,
+   "aliases": [
+    "Cayley"
+   ]
+  },
+  {
+   "answer": "James Joseph Sylvester",
+   "tier": 3,
+   "aliases": [
+    "Sylvester"
+   ]
+  },
+  {
+   "answer": "William Rowan Hamilton",
+   "tier": 3
+  },
+  {
+   "answer": "George Green",
+   "tier": 3
+  },
+  {
+   "answer": "Nikolai Lobachevsky",
+   "tier": 3,
+   "aliases": [
+    "Lobachevsky"
+   ]
+  },
+  {
+   "answer": "János Bolyai",
+   "tier": 3,
+   "aliases": [
+    "Bolyai"
+   ]
+  },
+  {
+   "answer": "Sophus Lie",
+   "tier": 3
+  },
+  {
+   "answer": "Gottlob Frege",
+   "tier": 3,
+   "aliases": [
+    "Frege"
+   ]
+  },
+  {
+   "answer": "Giuseppe Peano",
+   "tier": 3,
+   "aliases": [
+    "Peano"
+   ]
+  },
+  {
+   "answer": "Ernst Zermelo",
+   "tier": 3,
+   "aliases": [
+    "Zermelo"
+   ]
+  },
+  {
+   "answer": "Abraham Fraenkel",
+   "tier": 3
+  },
+  {
+   "answer": "Henri Lebesgue",
+   "tier": 3,
+   "aliases": [
+    "Lebesgue"
+   ]
+  },
+  {
+   "answer": "Émile Borel",
+   "tier": 3,
+   "aliases": [
+    "Borel"
+   ]
+  },
+  {
+   "answer": "Stefan Banach",
+   "tier": 3,
+   "aliases": [
+    "Banach"
+   ]
+  },
+  {
+   "answer": "Felix Hausdorff",
+   "tier": 3,
+   "aliases": [
+    "Hausdorff"
+   ]
+  },
+  {
+   "answer": "Hermann Minkowski",
+   "tier": 3,
+   "aliases": [
+    "Minkowski"
+   ]
+  },
+  {
+   "answer": "Wacław Sierpiński",
+   "tier": 3,
+   "aliases": [
+    "Sierpinski"
+   ]
+  },
+  {
+   "answer": "Luitzen Brouwer",
+   "tier": 3,
+   "aliases": [
+    "Brouwer"
+   ]
+  },
+  {
+   "answer": "Emil Post",
+   "tier": 3
+  },
+  {
+   "answer": "Stanislaw Ulam",
+   "tier": 3,
+   "aliases": [
+    "Ulam"
+   ]
+  },
+  {
+   "answer": "Alfred Tarski",
+   "tier": 3,
+   "aliases": [
+    "Tarski"
+   ]
+  },
+  {
+   "answer": "Paul Cohen",
+   "tier": 3
+  },
+  {
+   "answer": "Kenneth Appel",
+   "tier": 3
+  },
+  {
+   "answer": "Wolfgang Haken",
+   "tier": 3
+  },
+  {
+   "answer": "Andrew Gleason",
+   "tier": 3
+  },
+  {
+   "answer": "John Milnor",
+   "tier": 3,
+   "aliases": [
+    "Milnor"
+   ]
+  },
+  {
+   "answer": "René Thom",
+   "tier": 3
+  },
+  {
+   "answer": "Edward Lorenz",
+   "tier": 3
+  },
+  {
+   "answer": "Alexander Lyapunov",
+   "tier": 3,
+   "aliases": [
+    "Lyapunov"
+   ]
+  },
+  {
+   "answer": "Pafnuty Chebyshev",
+   "tier": 3,
+   "aliases": [
+    "Chebyshev"
+   ]
+  },
+  {
+   "answer": "Andrey Markov",
+   "tier": 3,
+   "aliases": [
+    "Markov"
+   ]
+  },
+  {
+   "answer": "Israel Gelfand",
+   "tier": 3,
+   "aliases": [
+    "Gelfand"
+   ]
+  },
+  {
+   "answer": "Vladimir Arnold",
+   "tier": 3
+  },
+  {
+   "answer": "Sergei Novikov",
+   "tier": 3
+  },
+  {
+   "answer": "Mikhail Gromov",
+   "tier": 3,
+   "aliases": [
+    "Gromov"
+   ]
+  },
+  {
+   "answer": "Yuri Matiyasevich",
+   "tier": 3
+  },
+  {
+   "answer": "Robert Langlands",
+   "tier": 3,
+   "aliases": [
+    "Langlands"
+   ]
+  },
+  {
+   "answer": "John Tate",
+   "tier": 3
+  },
+  {
+   "answer": "Alain Connes",
+   "tier": 3,
+   "aliases": [
+    "Connes"
+   ]
+  },
+  {
+   "answer": "Laurent Schwartz",
+   "tier": 3
+  },
+  {
+   "answer": "Jacques Hadamard",
+   "tier": 3,
+   "aliases": [
+    "Hadamard"
+   ]
+  },
+  {
+   "answer": "Charles Hermite",
+   "tier": 3,
+   "aliases": [
+    "Hermite"
+   ]
+  },
+  {
+   "answer": "Joseph Liouville",
+   "tier": 3,
+   "aliases": [
+    "Liouville"
+   ]
+  },
+  {
+   "answer": "Camille Jordan",
+   "tier": 3
+  },
+  {
+   "answer": "Gaston Julia",
+   "tier": 3
+  },
+  {
+   "answer": "Alhazen",
+   "tier": 3,
+   "aliases": [
+    "Ibn al-Haytham"
+   ]
+  },
+  {
+   "answer": "Al-Kindi",
+   "tier": 3
+  },
+  {
+   "answer": "Thabit ibn Qurra",
+   "tier": 3
+  },
+  {
+   "answer": "Al-Biruni",
+   "tier": 3
+  },
+  {
+   "answer": "Nasir al-Din al-Tusi",
+   "tier": 3,
+   "aliases": [
+    "Al-Tusi"
+   ]
+  },
+  {
+   "answer": "Jamshid al-Kashi",
+   "tier": 3,
+   "aliases": [
+    "Al-Kashi"
+   ]
+  },
+  {
+   "answer": "Bhaskara I",
+   "tier": 3
+  },
+  {
+   "answer": "Mahavira",
+   "tier": 3
+  },
+  {
+   "answer": "Pingala",
+   "tier": 3
+  },
+  {
+   "answer": "Baudhayana",
+   "tier": 3
+  },
+  {
+   "answer": "Yang Hui",
+   "tier": 3
+  },
+  {
+   "answer": "Zhu Shijie",
+   "tier": 3
+  },
+  {
+   "answer": "Eudoxus",
+   "tier": 3,
+   "aliases": [
+    "Eudoxus of Cnidus"
+   ]
+  },
+  {
+   "answer": "Hipparchus",
+   "tier": 3
+  },
+  {
+   "answer": "Heron",
+   "tier": 3,
+   "aliases": [
+    "Hero of Alexandria",
+    "Heron of Alexandria"
+   ]
+  },
+  {
+   "answer": "Pappus",
+   "tier": 3,
+   "aliases": [
+    "Pappus of Alexandria"
+   ]
+  },
+  {
+   "answer": "Menelaus",
+   "tier": 3
+  },
+  {
+   "answer": "Proclus",
+   "tier": 3
+  },
+  {
+   "answer": "Theaetetus",
+   "tier": 3
+  },
+  {
+   "answer": "Nicomachus",
+   "tier": 3
+  },
+  {
+   "answer": "Oresme",
+   "tier": 3,
+   "aliases": [
+    "Nicole Oresme"
+   ]
+  },
+  {
+   "answer": "Regiomontanus",
+   "tier": 3
+  },
+  {
+   "answer": "Simon Stevin",
+   "tier": 3,
+   "aliases": [
+    "Stevin"
+   ]
+  },
+  {
+   "answer": "Thomas Harriot",
+   "tier": 3,
+   "aliases": [
+    "Harriot"
+   ]
+  },
+  {
+   "answer": "Henry Briggs",
+   "tier": 3,
+   "aliases": [
+    "Briggs"
+   ]
+  },
+  {
+   "answer": "William Oughtred",
+   "tier": 3,
+   "aliases": [
+    "Oughtred"
+   ]
+  },
+  {
+   "answer": "Gérard Desargues",
+   "tier": 3,
+   "aliases": [
+    "Desargues"
+   ]
+  },
+  {
+   "answer": "Robert Recorde",
+   "tier": 3,
+   "aliases": [
+    "Recorde"
+   ]
+  },
+  {
+   "answer": "John Dee",
+   "tier": 3
+  },
+  {
+   "answer": "John Tukey",
+   "tier": 3,
+   "aliases": [
+    "Tukey"
+   ]
+  },
+  {
+   "answer": "William Sealy Gosset",
+   "tier": 3,
+   "aliases": [
+    "Gosset"
+   ]
+  },
+  {
+   "answer": "Jerzy Neyman",
+   "tier": 3,
+   "aliases": [
+    "Neyman"
+   ]
+  },
+  {
+   "answer": "Florence Nightingale David",
+   "tier": 3
+  },
+  {
+   "answer": "Nate Silver",
+   "tier": 3
+  },
+  {
+   "answer": "Benjamin Banneker",
+   "tier": 3
+  },
+  {
+   "answer": "Ian Stewart",
+   "tier": 3
+  },
+  {
+   "answer": "Matt Parker",
+   "tier": 3
+  },
+  {
+   "answer": "James Grime",
+   "tier": 3
+  },
+  {
+   "answer": "Grant Sanderson",
+   "tier": 3,
+   "aliases": [
+    "3Blue1Brown"
+   ]
+  },
+  {
+   "answer": "Eugenia Cheng",
+   "tier": 3
+  },
+  {
+   "answer": "Steven Strogatz",
+   "tier": 3,
+   "aliases": [
+    "Strogatz"
+   ]
+  },
+  {
+   "answer": "Cathy O'Neil",
+   "tier": 3
+  },
+  {
+   "answer": "Edward Frenkel",
+   "tier": 3
+  },
+  {
+   "answer": "Persi Diaconis",
+   "tier": 3,
+   "aliases": [
+    "Diaconis"
+   ]
+  },
+  {
+   "answer": "Ed Thorp",
+   "tier": 3,
+   "aliases": [
+    "Edward Thorp"
+   ]
+  },
+  {
+   "answer": "Jim Simons",
+   "tier": 3
+  },
+  {
+   "answer": "Hermann Grassmann",
+   "tier": 3,
+   "aliases": [
+    "Grassmann"
+   ]
+  },
+  {
+   "answer": "Oliver Heaviside",
+   "tier": 3,
+   "aliases": [
+    "Heaviside"
+   ]
+  },
+  {
+   "answer": "Gregory Chaitin",
+   "tier": 3
+  },
+  {
+   "answer": "Douglas Hofstadter",
+   "tier": 3
+  },
+  {
+   "answer": "Donald Knuth",
+   "tier": 3,
+   "aliases": [
+    "Knuth"
+   ]
+  },
+  {
+   "answer": "Edsger Dijkstra",
+   "tier": 3,
+   "aliases": [
+    "Dijkstra"
+   ]
+  },
+  {
+   "answer": "Stephen Cook",
+   "tier": 3
+  },
+  {
+   "answer": "Richard Karp",
+   "tier": 3
+  },
+  {
+   "answer": "Leslie Lamport",
+   "tier": 3
+  },
+  {
+   "answer": "Simon Singh",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More a writer about maths than a maker of it, but he lured millions into numbers. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Martin Gardner",
+   "tier": 3,
+   "aliases": [
+    "Gardner"
+   ],
+   "lenient": [
+    {
+     "line": "More a writer about maths than a maker of it, but he lured millions into numbers. The deep allows it."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Maths",
+   "aliases": [
+    "Mathematics",
+    "Mathematician",
+    "Algebra",
+    "Calculus",
+    "Geometry",
+    "Teacher"
+   ],
+   "reason": "Which mathematician? The deep wants a name."
+  },
+  {
+   "answer": "Charles Darwin",
+   "aliases": [
+    "Marie Curie",
+    "Nikola Tesla"
+   ],
+   "reason": "A great scientist, but famous for other things than maths."
+  }
+ ],
+ "section": "World"
+}

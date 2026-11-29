@@ -1,0 +1,47 @@
+id: finance-bargain-shops
+text: Name a shop known for cheap prices.
+flavor: Everything in the drowned discount store costs two dollars. Leaving costs more.
+rules: Any shop, chain or kind of store known for low prices, in Australia or overseas, past or present.
+section: Personal finance
+---
+1 Kmart | 
+1 Aldi
+1 The Reject Shop | Reject Shop
+1 Big W
+1 Dollar store | $2 shop | Two dollar shop | Dollar shop | Cheap shop | Discount store
+1 Costco
+2 Target
+2 Best & Less | Best and Less
+2 Lowes
+2 Cheap as Chips
+2 Daiso
+2 Spotlight | Lincraft
+2 Chemist Warehouse | Discount chemist
+2 Bunnings
+2 JB Hi-Fi | JB HiFi
+2 Harvey Norman | The Good Guys
+2 IKEA | Ikea
+2 Op shop | Op shops | Vinnies | Salvos | Thrift shop | Red Cross shop | Savers | Garage sale | Garage sales
+2 Cash Converters
+2 Factory outlet | Outlet store | DFO | Outlet | Harbour Town
+2 Amazon | Temu | Shein | AliExpress | Wish | eBay | Catch | Kogan | Facebook Marketplace | Marketplace | Gumtree
+2 Woolworths | Coles | IGA | Supermarket | Foodworks
+2 Dimmeys
+2 Go-Lo | Go Lo
+2 Crazy Clark's | Crazy Clarks | Silly Solly's | Sam's Warehouse
+2 Lidl | Primark | Poundland | Walmart | Dollar General | Dollar Tree | TK Maxx | T.J. Maxx | Ross
+2 Harris Scarfe | Rivers | Millers | Katies
+2 Fruit shop | Markets | Paddy's Markets | Queen Victoria Market
+2 Supercheap Auto | Repco
+2 Rebel | Rebel Sport | Anaconda | BCF
+2 Pet Barn | Petbarn | Petstock
+2 Priceline
+2 House | Kitchen Warehouse | Wheel & Barrow
+2 Clearance store | Bargain bin | Bargain shop | Warehouse sale
+2 NQR | Not Quite Right
+2 Daiso Japan | Miniso | Typo | Smiggle
+2 Uniqlo | H&M | Zara | Cotton On
+3 Venture | Waltons | Fosseys | Coles Variety
+3 Norman Ross | Clive Peeters | Retravision | Dick Smith
+6 Stupendous Bargain Basement | Woolworths Stupendous Bargain Basement :: Woolworths opened in Sydney in 1924 as "Woolworths Stupendous Bargain Basement", selling cheap goods in the Imperial Arcade.
+x Expensive shops | Gucci | Louis Vuitton | David Jones | Myer | Apple Store :: The deep has seen their prices. Not cheap.

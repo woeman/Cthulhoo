@@ -1,0 +1,36 @@
+id: finance-keep-money
+text: Name a place where people keep their money.
+flavor: The drowned hid their money everywhere: in mattresses, in tins, under floorboards. The deep found it all.
+rules: Any place, account or container where people keep money, safe or otherwise.
+section: Banking
+---
+1 Bank | Bank account | Savings account | In the bank | Bank vault | Offset account | Mortgage offset
+1 Wallet | Purse | Pocket | Pockets
+1 Piggy bank | Money box | Moneybox | Coin jar | Jar | Money jar | Tin
+1 Under the mattress | Mattress | Under the bed | Under your pillow
+1 Safe | Home safe | Safety deposit box | Safe deposit box | Lockbox | Cash box
+1 Phone | Digital wallet | Apple Pay | PayPal | Online | Phone wallet | Google Pay
+2 Sock | Socks | Shoe | Shoebox | Sock drawer
+2 Superannuation | Super | Super fund
+2 Shares | Stocks | Investments | Share market | ETFs
+2 Property | House | Real estate
+2 Gold | Gold bars | Jewellery
+2 Crypto | Crypto wallet | Bitcoin wallet | Crypto exchange
+2 Term deposit | Credit union | Building society
+2 Envelope | Envelopes | Cash envelope
+2 Freezer | Fridge | Cereal box | Tea caddy | Biscuit tin | Cookie jar
+2 Bra | Money belt | Bum bag | Fanny pack | Shoe insole
+2 Under the floorboards | In the wall | Behind a painting | Buried in the backyard | Buried treasure
+2 Book | Inside a book | Hollow book | Hollowed-out book
+2 Car | Glovebox | Centre console
+2 Offshore account | Tax haven | Cayman Islands
+2 Gift card | Gift cards | Store credit
+2 Treasure chest | Chest
+2 Handbag | Backpack | School bag
+2 Cash register | Till | Float
+2 Post office | Post Office Savings Bank | School banking :: Dollarmites, the Commonwealth Bank's school banking program from 1931, was shut down in 2023.
+2 Pillowcase | Drawer | Underwear drawer
+3 False bottom | Secret compartment
+3 Prepaid card | Travel card
+6 Swiss bank account | Numbered account :: Swiss banking secrecy was written into law in 1934, making numbered Swiss accounts famous for privacy.
+x Money | Cash | Dollars :: That's what's kept. Name where.

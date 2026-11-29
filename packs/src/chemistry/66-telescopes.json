@@ -1,0 +1,1573 @@
+{
+ "id": "chemistry-telescopes",
+ "text": "Name a famous telescope or observatory.",
+ "category": "science",
+ "flavor": "Great glass eyes turned to the sky. The deep has never needed one; it waits for the stars to come down.",
+ "rules": "Any notable telescope, space telescope or observatory, by its name.",
+ "answers": [
+  {
+   "answer": "Hubble",
+   "aliases": [
+    "Hubble Space Telescope",
+    "HST",
+    "Hubbel"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "James Webb Space Telescope",
+   "aliases": [
+    "James Webb",
+    "JWST",
+    "Webb",
+    "Webb Space Telescope",
+    "JWT",
+    "James Web"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Parkes",
+   "aliases": [
+    "Parkes radio telescope",
+    "The Dish",
+    "Murriyang",
+    "CSIRO Parkes",
+    "The Dish at Parkes",
+    "The Dish film"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Siding Spring",
+   "aliases": [
+    "Siding Spring Observatory"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Arecibo",
+   "aliases": [
+    "Arecibo Observatory",
+    "Arecibo telescope",
+    "Arecibo radio telescope",
+    "Arecibo dish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jodrell Bank",
+   "aliases": [
+    "Lovell Telescope",
+    "Lovell",
+    "Jodrell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mount Palomar",
+   "aliases": [
+    "Palomar",
+    "Palomar Observatory",
+    "Hale Telescope",
+    "Palomar Mountain",
+    "200-inch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mauna Kea",
+   "aliases": [
+    "Mauna Kea Observatories",
+    "Keck",
+    "Keck Observatory",
+    "W. M. Keck Observatory"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Very Large Telescope",
+   "aliases": [
+    "VLT",
+    "VLT Paranal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Very Large Array",
+   "aliases": [
+    "VLA",
+    "Karl G. Jansky Very Large Array",
+    "Jansky VLA"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Square Kilometre Array",
+   "aliases": [
+    "SKA",
+    "Square Kilometer Array",
+    "SKA-Low",
+    "SKA-Mid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kepler",
+   "aliases": [
+    "Kepler Space Telescope",
+    "Kepler mission",
+    "K2"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chandra",
+   "aliases": [
+    "Chandra X-ray Observatory"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spitzer",
+   "aliases": [
+    "Spitzer Space Telescope"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Royal Observatory Greenwich",
+   "aliases": [
+    "Greenwich Observatory",
+    "Greenwich"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mount Stromlo",
+   "aliases": [
+    "Mount Stromlo Observatory",
+    "Stromlo",
+    "Mt Stromlo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sydney Observatory",
+   "aliases": [
+    "Sydney Observatory Hill",
+    "Observatory Hill"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mount Wilson",
+   "aliases": [
+    "Mount Wilson Observatory",
+    "Hooker Telescope",
+    "Mt Wilson",
+    "100-inch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yerkes Observatory",
+   "aliases": [
+    "Yerkes",
+    "Yerkes refractor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lowell Observatory",
+   "aliases": [
+    "Lowell",
+    "Lowell Observatory Flagstaff",
+    "Flagstaff"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Griffith Observatory",
+   "aliases": [
+    "Griffith",
+    "Griffith Park Observatory"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Atacama Large Millimeter Array",
+   "aliases": [
+    "ALMA",
+    "Atacama Large Millimeter/submillimeter Array",
+    "Atacama array"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Event Horizon Telescope",
+   "aliases": [
+    "EHT"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "FAST",
+   "aliases": [
+    "Five-hundred-metre Aperture Spherical Telescope",
+    "Tianyan",
+    "China's FAST",
+    "Sky Eye",
+    "China Sky Eye"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gran Telescopio Canarias",
+   "aliases": [
+    "GTC",
+    "GranTeCan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Extremely Large Telescope",
+   "aliases": [
+    "ELT",
+    "European Extremely Large Telescope",
+    "E-ELT",
+    "ELT Chile"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vera C. Rubin Observatory",
+   "aliases": [
+    "Rubin Observatory",
+    "Large Synoptic Survey Telescope",
+    "LSST",
+    "Vera Rubin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Giant Magellan Telescope",
+   "aliases": [
+    "GMT"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thirty Meter Telescope",
+   "aliases": [
+    "TMT"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gaia",
+   "aliases": [
+    "Gaia mission"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "TESS",
+   "aliases": [
+    "Transiting Exoplanet Survey Satellite"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Planck",
+   "aliases": [
+    "Planck telescope",
+    "Planck satellite"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Herschel",
+   "aliases": [
+    "Herschel Space Observatory"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Euclid",
+   "aliases": [
+    "Euclid mission"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nancy Grace Roman Space Telescope",
+   "aliases": [
+    "Roman Space Telescope",
+    "Roman",
+    "Nancy Grace Roman",
+    "WFIRST"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fermi",
+   "aliases": [
+    "Fermi Gamma-ray Space Telescope"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Compton",
+   "aliases": [
+    "Compton Gamma Ray Observatory"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "COBE",
+   "aliases": [
+    "WMAP",
+    "Cosmic Background Explorer",
+    "Wilkinson Microwave Anisotropy Probe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "XMM-Newton",
+   "aliases": [
+    "XMM"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "LIGO",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A gravitational-wave detector rather than a telescope. The deep felt the ripples."
+    }
+   ]
+  },
+  {
+   "answer": "Virgo",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A gravitational-wave detector rather than a telescope. The deep felt the ripples."
+    }
+   ]
+  },
+  {
+   "answer": "IceCube",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A neutrino detector buried in Antarctic ice, an observatory of a kind. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Super-Kamiokande",
+   "aliases": [
+    "Kamiokande",
+    "Super-K"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Murchison Widefield Array",
+   "aliases": [
+    "MWA"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "ASKAP",
+   "aliases": [
+    "Australian Square Kilometre Array Pathfinder",
+    "Australian SKA Pathfinder"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anglo-Australian Telescope",
+   "aliases": [
+    "AAT"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Australia Telescope Compact Array",
+   "aliases": [
+    "ATCA",
+    "Narrabri",
+    "Paul Wild Observatory"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tidbinbilla",
+   "aliases": [
+    "Canberra Deep Space Communication Complex",
+    "CDSCC",
+    "Canberra Deep Space"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Molonglo",
+   "aliases": [
+    "Molonglo Observatory",
+    "Mills Cross",
+    "MOST"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Perth Observatory",
+   "tier": 3
+  },
+  {
+   "answer": "Paranal",
+   "aliases": [
+    "Paranal Observatory",
+    "La Silla",
+    "Cerro Tololo",
+    "Cerro Paranal",
+    "CTIO"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "South African Large Telescope",
+   "aliases": [
+    "SALT",
+    "MeerKAT",
+    "Southern African Large Telescope"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Green Bank Telescope",
+   "aliases": [
+    "Green Bank",
+    "Robert C. Byrd Green Bank Telescope",
+    "GBT"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Effelsberg",
+   "aliases": [
+    "Effelsberg radio telescope"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Leviathan of Parsonstown",
+   "aliases": [
+    "Leviathan",
+    "Birr Castle",
+    "Rosse telescope",
+    "Lord Rosse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Herschel's 40-foot telescope",
+   "aliases": [
+    "Herschel 40-foot",
+    "Herschel 40 ft"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Uraniborg",
+   "aliases": [
+    "Tycho Brahe's observatory",
+    "Stjerneborg",
+    "Tycho's observatory"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jantar Mantar",
+   "aliases": [
+    "Jaipur Jantar Mantar",
+    "Delhi Jantar Mantar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ulugh Beg Observatory",
+   "aliases": [
+    "Ulugh Beg",
+    "Samarkand observatory"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cheomseongdae",
+   "tier": 3
+  },
+  {
+   "answer": "Stonehenge",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A stone circle aligned with the sun, perhaps the oldest observatory of all. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Chankillo",
+   "tier": 3
+  },
+  {
+   "answer": "Pic du Midi",
+   "tier": 3
+  },
+  {
+   "answer": "Kitt Peak",
+   "aliases": [
+    "Kitt Peak National Observatory"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "McDonald Observatory",
+   "aliases": [
+    "Hobby–Eberly Telescope",
+    "HET"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lick Observatory",
+   "aliases": [
+    "Mount Hamilton"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pulkovo Observatory",
+   "tier": 4
+  },
+  {
+   "answer": "BTA-6",
+   "aliases": [
+    "Large Altazimuth Telescope"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Subaru",
+   "aliases": [
+    "Subaru Telescope"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gemini",
+   "aliases": [
+    "Gemini Observatory",
+    "Gemini North",
+    "Gemini South"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Large Binocular Telescope",
+   "aliases": [
+    "LBT"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sloan Digital Sky Survey",
+   "aliases": [
+    "SDSS",
+    "Sloan"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Wide-field Infrared Survey Explorer",
+   "aliases": [
+    "WISE",
+    "NEOWISE"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hipparcos",
+   "tier": 4
+  },
+  {
+   "answer": "CHEOPS",
+   "tier": 4
+  },
+  {
+   "answer": "SOHO",
+   "aliases": [
+    "Solar and Heliospheric Observatory"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Parker Solar Probe",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A spacecraft that touches the sun rather than a telescope. The deep was impressed."
+    }
+   ]
+  },
+  {
+   "answer": "Allen Telescope Array",
+   "aliases": [
+    "ATA",
+    "SETI",
+    "SETI Institute"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Big Ear",
+   "aliases": [
+    "Big Ear radio telescope",
+    "Wow! signal"
+   ],
+   "tier": 6,
+   "lore": "In 1977 Ohio's Big Ear radio telescope caught a strong 72-second signal. Astronomer Jerry Ehman circled it and wrote Wow! It never came back."
+  },
+  {
+   "answer": "Royal Observatory",
+   "tier": 2,
+   "aliases": [
+    "Royal Greenwich Observatory",
+    "Greenwich Royal Observatory",
+    "Flamsteed House"
+   ]
+  },
+  {
+   "answer": "Murchison Radio-astronomy Observatory",
+   "tier": 3,
+   "aliases": [
+    "Murchison"
+   ]
+  },
+  {
+   "answer": "Mopra",
+   "tier": 3,
+   "aliases": [
+    "Mopra telescope"
+   ]
+  },
+  {
+   "answer": "Honeysuckle Creek",
+   "tier": 3,
+   "aliases": [
+    "Honeysuckle Creek Tracking Station"
+   ]
+  },
+  {
+   "answer": "Carnarvon Tracking Station",
+   "tier": 3
+  },
+  {
+   "answer": "Melbourne Observatory",
+   "tier": 3,
+   "aliases": [
+    "Great Melbourne Telescope"
+   ]
+  },
+  {
+   "answer": "Adelaide Observatory",
+   "tier": 3
+  },
+  {
+   "answer": "Mount Burnett Observatory",
+   "tier": 3
+  },
+  {
+   "answer": "Mount John",
+   "tier": 3,
+   "aliases": [
+    "Mount John Observatory",
+    "University of Canterbury Mount John"
+   ]
+  },
+  {
+   "answer": "Gingin",
+   "tier": 3,
+   "aliases": [
+    "Gingin Observatory"
+   ]
+  },
+  {
+   "answer": "Zadko Telescope",
+   "tier": 3
+  },
+  {
+   "answer": "UK Schmidt",
+   "tier": 3,
+   "aliases": [
+    "UK Schmidt Telescope"
+   ]
+  },
+  {
+   "answer": "SkyMapper",
+   "tier": 3
+  },
+  {
+   "answer": "Skylab ATM",
+   "tier": 3
+  },
+  {
+   "answer": "Macquarie University Observatory",
+   "tier": 3
+  },
+  {
+   "answer": "Thomas Brisbane",
+   "tier": 3,
+   "aliases": [
+    "Parramatta Observatory"
+   ]
+  },
+  {
+   "answer": "Mount Graham",
+   "tier": 3
+  },
+  {
+   "answer": "MMT",
+   "tier": 3,
+   "aliases": [
+    "Multiple Mirror Telescope"
+   ]
+  },
+  {
+   "answer": "Magellan",
+   "tier": 3,
+   "aliases": [
+    "Magellan telescopes",
+    "Baade",
+    "Clay"
+   ]
+  },
+  {
+   "answer": "Blanco",
+   "tier": 3,
+   "aliases": [
+    "Blanco telescope",
+    "Dark Energy Camera",
+    "DECam"
+   ]
+  },
+  {
+   "answer": "Mayall",
+   "tier": 3,
+   "aliases": [
+    "Mayall telescope",
+    "DESI"
+   ]
+  },
+  {
+   "answer": "Isaac Newton Telescope",
+   "tier": 3,
+   "aliases": [
+    "INT",
+    "Galileo Galilei",
+    "Edwin Hubble",
+    "Caroline Herschel",
+    "Patrick Moore",
+    "Carl Sagan",
+    "Neil deGrasse Tyson"
+   ]
+  },
+  {
+   "answer": "William Herschel Telescope",
+   "tier": 3,
+   "aliases": [
+    "WHT"
+   ]
+  },
+  {
+   "answer": "Nordic Optical Telescope",
+   "tier": 3,
+   "aliases": [
+    "NOT"
+   ]
+  },
+  {
+   "answer": "Telescopio Nazionale Galileo",
+   "tier": 3,
+   "aliases": [
+    "TNG"
+   ]
+  },
+  {
+   "answer": "Roque de los Muchachos",
+   "tier": 3,
+   "aliases": [
+    "Roque de los Muchachos Observatory",
+    "La Palma"
+   ]
+  },
+  {
+   "answer": "Teide Observatory",
+   "tier": 3,
+   "aliases": [
+    "Teide"
+   ]
+  },
+  {
+   "answer": "Calar Alto",
+   "tier": 3
+  },
+  {
+   "answer": "Mauna Loa",
+   "tier": 3
+  },
+  {
+   "answer": "Haleakalā",
+   "tier": 3,
+   "aliases": [
+    "Daniel K. Inouye Solar Telescope",
+    "DKIST",
+    "Inouye"
+   ]
+  },
+  {
+   "answer": "Big Bear Solar Observatory",
+   "tier": 3
+  },
+  {
+   "answer": "McMath–Pierce",
+   "tier": 3,
+   "aliases": [
+    "McMath-Pierce Solar Telescope"
+   ]
+  },
+  {
+   "answer": "Kodaikanal",
+   "tier": 3
+  },
+  {
+   "answer": "Giant Metrewave Radio Telescope",
+   "tier": 3,
+   "aliases": [
+    "GMRT"
+   ]
+  },
+  {
+   "answer": "Devasthal",
+   "tier": 3,
+   "aliases": [
+    "Devasthal Optical Telescope",
+    "Aryabhatta"
+   ]
+  },
+  {
+   "answer": "Mount Abu",
+   "tier": 3
+  },
+  {
+   "answer": "Xinglong",
+   "tier": 3,
+   "aliases": [
+    "LAMOST",
+    "Guo Shoujing"
+   ]
+  },
+  {
+   "answer": "Purple Mountain Observatory",
+   "tier": 3
+  },
+  {
+   "answer": "Nobeyama",
+   "tier": 3,
+   "aliases": [
+    "Nobeyama Radio Observatory"
+   ]
+  },
+  {
+   "answer": "Kiso",
+   "tier": 3
+  },
+  {
+   "answer": "Okayama",
+   "tier": 3
+  },
+  {
+   "answer": "Seimei",
+   "tier": 3
+  },
+  {
+   "answer": "Bohyunsan",
+   "tier": 3
+  },
+  {
+   "answer": "Lulin",
+   "tier": 3
+  },
+  {
+   "answer": "Sutherland",
+   "tier": 3,
+   "aliases": [
+    "South African Astronomical Observatory",
+    "SAAO"
+   ]
+  },
+  {
+   "answer": "HESS",
+   "tier": 3,
+   "aliases": [
+    "High Energy Stereoscopic System"
+   ]
+  },
+  {
+   "answer": "MAGIC",
+   "tier": 3
+  },
+  {
+   "answer": "VERITAS",
+   "tier": 3
+  },
+  {
+   "answer": "Cherenkov Telescope Array",
+   "tier": 3,
+   "aliases": [
+    "CTA",
+    "CTAO"
+   ]
+  },
+  {
+   "answer": "Pierre Auger",
+   "tier": 3,
+   "aliases": [
+    "Pierre Auger Observatory"
+   ]
+  },
+  {
+   "answer": "IceCube Neutrino Observatory",
+   "tier": 3
+  },
+  {
+   "answer": "KM3NeT",
+   "tier": 3
+  },
+  {
+   "answer": "ANTARES",
+   "tier": 3
+  },
+  {
+   "answer": "Sudbury Neutrino Observatory",
+   "tier": 3,
+   "aliases": [
+    "SNO"
+   ]
+  },
+  {
+   "answer": "Kamioka",
+   "tier": 3
+  },
+  {
+   "answer": "Daya Bay",
+   "tier": 3
+  },
+  {
+   "answer": "JUNO",
+   "tier": 3
+  },
+  {
+   "answer": "LIGO Hanford",
+   "tier": 3,
+   "aliases": [
+    "LIGO Livingston"
+   ]
+  },
+  {
+   "answer": "KAGRA",
+   "tier": 3
+  },
+  {
+   "answer": "GEO600",
+   "tier": 3
+  },
+  {
+   "answer": "LISA",
+   "tier": 3,
+   "aliases": [
+    "Laser Interferometer Space Antenna"
+   ]
+  },
+  {
+   "answer": "Jodrell Bank Mark II",
+   "tier": 3
+  },
+  {
+   "answer": "Dwingeloo",
+   "tier": 3,
+   "aliases": [
+    "Dwingeloo Radio Observatory"
+   ]
+  },
+  {
+   "answer": "Westerbork",
+   "tier": 3,
+   "aliases": [
+    "Westerbork Synthesis Radio Telescope"
+   ]
+  },
+  {
+   "answer": "LOFAR",
+   "tier": 3,
+   "aliases": [
+    "Low-Frequency Array"
+   ]
+  },
+  {
+   "answer": "Nançay",
+   "tier": 3
+  },
+  {
+   "answer": "IRAM",
+   "tier": 3,
+   "aliases": [
+    "Pico Veleta",
+    "NOEMA",
+    "Plateau de Bure"
+   ]
+  },
+  {
+   "answer": "James Clerk Maxwell Telescope",
+   "tier": 3,
+   "aliases": [
+    "JCMT"
+   ]
+  },
+  {
+   "answer": "Submillimeter Array",
+   "tier": 3,
+   "aliases": [
+    "SMA"
+   ]
+  },
+  {
+   "answer": "APEX",
+   "tier": 3,
+   "aliases": [
+    "Atacama Pathfinder Experiment"
+   ]
+  },
+  {
+   "answer": "South Pole Telescope",
+   "tier": 3,
+   "aliases": [
+    "SPT"
+   ]
+  },
+  {
+   "answer": "BICEP",
+   "tier": 3,
+   "aliases": [
+    "BICEP2",
+    "BICEP3",
+    "Keck Array"
+   ]
+  },
+  {
+   "answer": "Atacama Cosmology Telescope",
+   "tier": 3,
+   "aliases": [
+    "ACT"
+   ]
+  },
+  {
+   "answer": "Simons Observatory",
+   "tier": 3
+  },
+  {
+   "answer": "CHIME",
+   "tier": 3,
+   "aliases": [
+    "Canadian Hydrogen Intensity Mapping Experiment"
+   ]
+  },
+  {
+   "answer": "Dominion Radio Astrophysical Observatory",
+   "tier": 3,
+   "aliases": [
+    "DRAO"
+   ]
+  },
+  {
+   "answer": "Algonquin Radio Observatory",
+   "tier": 3
+  },
+  {
+   "answer": "Haystack",
+   "tier": 3,
+   "aliases": [
+    "Haystack Observatory"
+   ]
+  },
+  {
+   "answer": "Owens Valley",
+   "tier": 3,
+   "aliases": [
+    "OVRO"
+   ]
+  },
+  {
+   "answer": "Hat Creek",
+   "tier": 3
+  },
+  {
+   "answer": "RATAN-600",
+   "tier": 3,
+   "aliases": [
+    "RATAN"
+   ]
+  },
+  {
+   "answer": "Mount Hopkins",
+   "tier": 3,
+   "aliases": [
+    "Whipple Observatory"
+   ]
+  },
+  {
+   "answer": "Apache Point",
+   "tier": 3,
+   "aliases": [
+    "Apache Point Observatory"
+   ]
+  },
+  {
+   "answer": "Very Long Baseline Array",
+   "tier": 3,
+   "aliases": [
+    "VLBA"
+   ]
+  },
+  {
+   "answer": "Mount Lemmon",
+   "tier": 3
+  },
+  {
+   "answer": "Catalina Sky Survey",
+   "tier": 3,
+   "aliases": [
+    "Catalina"
+   ]
+  },
+  {
+   "answer": "Pan-STARRS",
+   "tier": 3
+  },
+  {
+   "answer": "ATLAS",
+   "tier": 3,
+   "aliases": [
+    "ATLAS survey"
+   ]
+  },
+  {
+   "answer": "Zwicky Transient Facility",
+   "tier": 3,
+   "aliases": [
+    "ZTF",
+    "Samuel Oschin Telescope",
+    "Oschin"
+   ]
+  },
+  {
+   "answer": "Palomar 48-inch",
+   "tier": 3,
+   "aliases": [
+    "Palomar Schmidt"
+   ]
+  },
+  {
+   "answer": "Galileo",
+   "tier": 3,
+   "aliases": [
+    "Galileo's telescope",
+    "Galilean telescope"
+   ]
+  },
+  {
+   "answer": "Newton's telescope",
+   "tier": 3,
+   "aliases": [
+    "Newtonian telescope",
+    "Newtonian reflector"
+   ]
+  },
+  {
+   "answer": "Huygens",
+   "tier": 3
+  },
+  {
+   "answer": "Hevelius",
+   "tier": 3
+  },
+  {
+   "answer": "Cassini",
+   "tier": 3,
+   "aliases": [
+    "Paris Observatory",
+    "Observatoire de Paris"
+   ]
+  },
+  {
+   "answer": "Dunsink",
+   "tier": 3
+  },
+  {
+   "answer": "Armagh",
+   "tier": 3,
+   "aliases": [
+    "Armagh Observatory"
+   ]
+  },
+  {
+   "answer": "Royal Observatory Edinburgh",
+   "tier": 3,
+   "aliases": [
+    "Calton Hill"
+   ]
+  },
+  {
+   "answer": "Cape Observatory",
+   "tier": 3
+  },
+  {
+   "answer": "Dudley Observatory",
+   "tier": 3
+  },
+  {
+   "answer": "Harvard College Observatory",
+   "tier": 3
+  },
+  {
+   "answer": "US Naval Observatory",
+   "tier": 3,
+   "aliases": [
+    "USNO"
+   ]
+  },
+  {
+   "answer": "Allegheny",
+   "tier": 3
+  },
+  {
+   "answer": "Dearborn",
+   "tier": 3
+  },
+  {
+   "answer": "Lowell's Mars Hill",
+   "tier": 3,
+   "aliases": [
+    "Mars Hill"
+   ]
+  },
+  {
+   "answer": "Clark refractor",
+   "tier": 3,
+   "aliases": [
+    "Alvan Clark"
+   ]
+  },
+  {
+   "answer": "Great Refractor",
+   "tier": 3
+  },
+  {
+   "answer": "Potsdam",
+   "tier": 3,
+   "aliases": [
+    "Einstein Tower",
+    "Einsteinturm"
+   ]
+  },
+  {
+   "answer": "Swift",
+   "tier": 3,
+   "aliases": [
+    "Neil Gehrels Swift Observatory"
+   ]
+  },
+  {
+   "answer": "NuSTAR",
+   "tier": 3
+  },
+  {
+   "answer": "IXPE",
+   "tier": 3
+  },
+  {
+   "answer": "eROSITA",
+   "tier": 3
+  },
+  {
+   "answer": "Suzaku",
+   "tier": 3
+  },
+  {
+   "answer": "ASCA",
+   "tier": 3
+  },
+  {
+   "answer": "ROSAT",
+   "tier": 3
+  },
+  {
+   "answer": "Einstein Observatory",
+   "tier": 3,
+   "aliases": [
+    "HEAO-2"
+   ]
+  },
+  {
+   "answer": "Uhuru",
+   "tier": 3
+  },
+  {
+   "answer": "INTEGRAL",
+   "tier": 3
+  },
+  {
+   "answer": "AstroSat",
+   "tier": 3
+  },
+  {
+   "answer": "Hisaki",
+   "tier": 3
+  },
+  {
+   "answer": "Hinode",
+   "tier": 3
+  },
+  {
+   "answer": "SDO",
+   "tier": 3,
+   "aliases": [
+    "Solar Dynamics Observatory"
+   ]
+  },
+  {
+   "answer": "Solar Orbiter",
+   "tier": 3
+  },
+  {
+   "answer": "STEREO",
+   "tier": 3
+  },
+  {
+   "answer": "IRAS",
+   "tier": 3,
+   "aliases": [
+    "Infrared Astronomical Satellite"
+   ]
+  },
+  {
+   "answer": "ISO",
+   "tier": 3,
+   "aliases": [
+    "Infrared Space Observatory"
+   ]
+  },
+  {
+   "answer": "Akari",
+   "tier": 3
+  },
+  {
+   "answer": "GALEX",
+   "tier": 3
+  },
+  {
+   "answer": "Copernicus",
+   "tier": 3,
+   "aliases": [
+    "OAO-3"
+   ]
+  },
+  {
+   "answer": "IUE",
+   "tier": 3,
+   "aliases": [
+    "International Ultraviolet Explorer"
+   ]
+  },
+  {
+   "answer": "FUSE",
+   "tier": 3
+  },
+  {
+   "answer": "Corot",
+   "tier": 3
+  },
+  {
+   "answer": "PLATO",
+   "tier": 3
+  },
+  {
+   "answer": "Ariel",
+   "tier": 3
+  },
+  {
+   "answer": "Xuntian",
+   "tier": 3,
+   "aliases": [
+    "CSST",
+    "Chinese Space Station Telescope"
+   ]
+  },
+  {
+   "answer": "Spektr-RG",
+   "tier": 3
+  },
+  {
+   "answer": "Spektr-R",
+   "tier": 3,
+   "aliases": [
+    "RadioAstron"
+   ]
+  },
+  {
+   "answer": "HALCA",
+   "tier": 3
+  },
+  {
+   "answer": "LUVOIR",
+   "tier": 3,
+   "aliases": [
+    "Habitable Worlds Observatory",
+    "HWO"
+   ]
+  },
+  {
+   "answer": "Lynx",
+   "tier": 3
+  },
+  {
+   "answer": "Athena",
+   "tier": 3
+  },
+  {
+   "answer": "SPHEREx",
+   "tier": 3
+  },
+  {
+   "answer": "Pandora",
+   "tier": 3
+  },
+  {
+   "answer": "Telescope Peak",
+   "tier": 3,
+   "aliases": [
+    "Mount Telescope"
+   ],
+   "lenient": [
+    {
+     "line": "A mountain named for it. Counted, from a distance."
+    }
+   ]
+  },
+  {
+   "answer": "Eye of Sauron",
+   "tier": 4,
+   "aliases": [
+    "Palantír",
+    "Death Star",
+    "Deep Thought"
+   ],
+   "lenient": [
+    {
+     "line": "A seeing thing of fiction. The deep counts the gaze."
+    }
+   ]
+  },
+  {
+   "answer": "Mount Kent",
+   "tier": 4,
+   "aliases": [
+    "Mount Kent Observatory"
+   ]
+  },
+  {
+   "answer": "Voyager",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A probe rather than a telescope, but it looked. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Voyager 1",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A probe rather than a telescope, but it looked. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Pioneer",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A probe rather than a telescope, but it looked. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "New Horizons",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A probe rather than a telescope, but it looked. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Ulysses probe",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A probe rather than a telescope, but it looked. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Cassini probe",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A probe rather than a telescope, but it looked. Counted."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Telescope",
+   "aliases": [
+    "Observatory",
+    "Space telescope",
+    "Radio telescope",
+    "Binoculars",
+    "Microscope",
+    "Lens",
+    "Satellite"
+   ],
+   "reason": "Which one? The deep wants a name."
+  }
+ ],
+ "section": "Practical skills"
+}

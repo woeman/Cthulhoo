@@ -1,0 +1,771 @@
+{
+ "id": "geography-french-cities",
+ "text": "Name a city or town in France.",
+ "category": "geography",
+ "flavor": "Cobbles, cafés and church bells over the river. The drowned villages ring theirs underwater.",
+ "rules": "Any city or town in mainland France or Corsica, by its French or English name.",
+ "answers": [
+  {
+   "answer": "Paris",
+   "aliases": [
+    "Paree"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Marseille",
+   "aliases": [
+    "Marseilles",
+    "Marsielle"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lyon",
+   "aliases": [
+    "Lyons"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Nice",
+   "aliases": [
+    "Nizza"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bordeaux",
+   "aliases": [
+    "Bordeau"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Toulouse",
+   "tier": 1
+  },
+  {
+   "answer": "Cannes",
+   "tier": 1
+  },
+  {
+   "answer": "Lille",
+   "tier": 1
+  },
+  {
+   "answer": "Strasbourg",
+   "aliases": [
+    "Strasburg"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Nantes",
+   "tier": 2
+  },
+  {
+   "answer": "Montpellier",
+   "aliases": [
+    "Montpelier"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rennes",
+   "tier": 2
+  },
+  {
+   "answer": "Reims",
+   "aliases": [
+    "Rheims"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Calais",
+   "tier": 2
+  },
+  {
+   "answer": "Versailles",
+   "tier": 2
+  },
+  {
+   "answer": "Avignon",
+   "tier": 2
+  },
+  {
+   "answer": "Grenoble",
+   "tier": 2
+  },
+  {
+   "answer": "Dijon",
+   "tier": 2
+  },
+  {
+   "answer": "Le Havre",
+   "tier": 2
+  },
+  {
+   "answer": "Rouen",
+   "tier": 2
+  },
+  {
+   "answer": "Orléans",
+   "tier": 2
+  },
+  {
+   "answer": "Tours",
+   "tier": 2
+  },
+  {
+   "answer": "Caen",
+   "tier": 2
+  },
+  {
+   "answer": "Cherbourg",
+   "tier": 2
+  },
+  {
+   "answer": "Brest",
+   "tier": 2
+  },
+  {
+   "answer": "Saint-Tropez",
+   "aliases": [
+    "St Tropez"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chamonix",
+   "tier": 2
+  },
+  {
+   "answer": "Lourdes",
+   "tier": 2
+  },
+  {
+   "answer": "Le Mans",
+   "tier": 2
+  },
+  {
+   "answer": "Limoges",
+   "tier": 2
+  },
+  {
+   "answer": "Nîmes",
+   "tier": 2
+  },
+  {
+   "answer": "Arles",
+   "tier": 2
+  },
+  {
+   "answer": "Aix-en-Provence",
+   "aliases": [
+    "Aix"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Biarritz",
+   "tier": 2
+  },
+  {
+   "answer": "Carcassonne",
+   "tier": 2
+  },
+  {
+   "answer": "Dunkirk",
+   "aliases": [
+    "Dunkerque"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boulogne",
+   "aliases": [
+    "Boulogne-sur-Mer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chartres",
+   "tier": 2
+  },
+  {
+   "answer": "Amiens",
+   "tier": 2
+  },
+  {
+   "answer": "Toulon",
+   "tier": 2
+  },
+  {
+   "answer": "Antibes",
+   "tier": 2
+  },
+  {
+   "answer": "Perpignan",
+   "tier": 2
+  },
+  {
+   "answer": "Clermont-Ferrand",
+   "tier": 2
+  },
+  {
+   "answer": "Metz",
+   "tier": 2
+  },
+  {
+   "answer": "Nancy",
+   "tier": 2
+  },
+  {
+   "answer": "Ajaccio",
+   "tier": 2
+  },
+  {
+   "answer": "Saint-Étienne",
+   "aliases": [
+    "St Etienne"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Angers",
+   "tier": 3
+  },
+  {
+   "answer": "Pau",
+   "tier": 3
+  },
+  {
+   "answer": "Bayonne",
+   "tier": 3
+  },
+  {
+   "answer": "Saint-Malo",
+   "aliases": [
+    "St Malo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint-Nazaire",
+   "aliases": [
+    "St Nazaire"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "La Rochelle",
+   "tier": 3
+  },
+  {
+   "answer": "Poitiers",
+   "tier": 3
+  },
+  {
+   "answer": "Angoulême",
+   "tier": 3
+  },
+  {
+   "answer": "Cognac",
+   "tier": 3
+  },
+  {
+   "answer": "Épernay",
+   "tier": 3
+  },
+  {
+   "answer": "Troyes",
+   "tier": 3
+  },
+  {
+   "answer": "Besançon",
+   "tier": 3
+  },
+  {
+   "answer": "Mulhouse",
+   "tier": 3
+  },
+  {
+   "answer": "Colmar",
+   "tier": 3
+  },
+  {
+   "answer": "Annecy",
+   "tier": 3
+  },
+  {
+   "answer": "Chambéry",
+   "tier": 3
+  },
+  {
+   "answer": "Valence",
+   "tier": 3
+  },
+  {
+   "answer": "Vichy",
+   "tier": 3
+  },
+  {
+   "answer": "Bourges",
+   "tier": 3
+  },
+  {
+   "answer": "Blois",
+   "tier": 3
+  },
+  {
+   "answer": "Amboise",
+   "tier": 3
+  },
+  {
+   "answer": "Vannes",
+   "tier": 3
+  },
+  {
+   "answer": "Quimper",
+   "tier": 3
+  },
+  {
+   "answer": "Lorient",
+   "tier": 3
+  },
+  {
+   "answer": "Saint-Brieuc",
+   "aliases": [
+    "St Brieuc"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Menton",
+   "tier": 3
+  },
+  {
+   "answer": "Grasse",
+   "tier": 3
+  },
+  {
+   "answer": "Fréjus",
+   "tier": 3
+  },
+  {
+   "answer": "Saint-Raphaël",
+   "aliases": [
+    "St Raphael"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bastia",
+   "tier": 3
+  },
+  {
+   "answer": "Calvi",
+   "tier": 3
+  },
+  {
+   "answer": "Bonifacio",
+   "tier": 3
+  },
+  {
+   "answer": "Montélimar",
+   "tier": 3
+  },
+  {
+   "answer": "Orange",
+   "tier": 3
+  },
+  {
+   "answer": "Carpentras",
+   "tier": 3
+  },
+  {
+   "answer": "Albi",
+   "tier": 3
+  },
+  {
+   "answer": "Cahors",
+   "tier": 3
+  },
+  {
+   "answer": "Montauban",
+   "tier": 3
+  },
+  {
+   "answer": "Narbonne",
+   "tier": 3
+  },
+  {
+   "answer": "Béziers",
+   "tier": 3
+  },
+  {
+   "answer": "Sète",
+   "tier": 3
+  },
+  {
+   "answer": "Agen",
+   "tier": 3
+  },
+  {
+   "answer": "Périgueux",
+   "tier": 3
+  },
+  {
+   "answer": "Bergerac",
+   "tier": 3
+  },
+  {
+   "answer": "Verdun",
+   "tier": 3
+  },
+  {
+   "answer": "Sedan",
+   "tier": 3
+  },
+  {
+   "answer": "Arras",
+   "tier": 3
+  },
+  {
+   "answer": "Lens",
+   "tier": 3
+  },
+  {
+   "answer": "Roubaix",
+   "tier": 3
+  },
+  {
+   "answer": "Tourcoing",
+   "tier": 3
+  },
+  {
+   "answer": "Valenciennes",
+   "tier": 3
+  },
+  {
+   "answer": "Beauvais",
+   "tier": 3
+  },
+  {
+   "answer": "Compiègne",
+   "tier": 3
+  },
+  {
+   "answer": "Fontainebleau",
+   "tier": 3
+  },
+  {
+   "answer": "Giverny",
+   "tier": 3
+  },
+  {
+   "answer": "Deauville",
+   "tier": 3
+  },
+  {
+   "answer": "Honfleur",
+   "tier": 3
+  },
+  {
+   "answer": "Bayeux",
+   "tier": 3
+  },
+  {
+   "answer": "Étretat",
+   "tier": 3
+  },
+  {
+   "answer": "Le Touquet",
+   "tier": 3
+  },
+  {
+   "answer": "Mont-Saint-Michel",
+   "aliases": [
+    "Mont St Michel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Évian",
+   "aliases": [
+    "Évian-les-Bains"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Courchevel",
+   "tier": 3
+  },
+  {
+   "answer": "Val d'Isère",
+   "tier": 3
+  },
+  {
+   "answer": "Limoux",
+   "tier": 3
+  },
+  {
+   "answer": "Saint-Denis",
+   "aliases": [
+    "St Denis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Boulogne-Billancourt",
+   "tier": 4
+  },
+  {
+   "answer": "Nanterre",
+   "tier": 4
+  },
+  {
+   "answer": "Argenteuil",
+   "tier": 4
+  },
+  {
+   "answer": "Montreuil",
+   "tier": 4
+  },
+  {
+   "answer": "Créteil",
+   "tier": 4
+  },
+  {
+   "answer": "Vincennes",
+   "tier": 4
+  },
+  {
+   "answer": "Saint-Germain-en-Laye",
+   "tier": 4
+  },
+  {
+   "answer": "Chantilly",
+   "tier": 4
+  },
+  {
+   "answer": "Laon",
+   "tier": 4
+  },
+  {
+   "answer": "Soissons",
+   "tier": 4
+  },
+  {
+   "answer": "Charleville-Mézières",
+   "aliases": [
+    "Charleville"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Auxerre",
+   "tier": 4
+  },
+  {
+   "answer": "Chablis",
+   "tier": 4
+  },
+  {
+   "answer": "Beaune",
+   "tier": 4
+  },
+  {
+   "answer": "Mâcon",
+   "tier": 4
+  },
+  {
+   "answer": "Nevers",
+   "tier": 4
+  },
+  {
+   "answer": "Châteauroux",
+   "tier": 4
+  },
+  {
+   "answer": "Niort",
+   "tier": 4
+  },
+  {
+   "answer": "Brive",
+   "aliases": [
+    "Brive-la-Gaillarde"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tulle",
+   "tier": 4
+  },
+  {
+   "answer": "Rodez",
+   "tier": 4
+  },
+  {
+   "answer": "Millau",
+   "tier": 4
+  },
+  {
+   "answer": "Aurillac",
+   "tier": 4
+  },
+  {
+   "answer": "Le Puy-en-Velay",
+   "aliases": [
+    "Le Puy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gap",
+   "tier": 4
+  },
+  {
+   "answer": "Briançon",
+   "tier": 4
+  },
+  {
+   "answer": "Digne",
+   "tier": 4
+  },
+  {
+   "answer": "Draguignan",
+   "tier": 4
+  },
+  {
+   "answer": "Hyères",
+   "tier": 4
+  },
+  {
+   "answer": "Auch",
+   "tier": 4
+  },
+  {
+   "answer": "Tarbes",
+   "tier": 4
+  },
+  {
+   "answer": "Foix",
+   "tier": 4
+  },
+  {
+   "answer": "Dax",
+   "tier": 4
+  },
+  {
+   "answer": "Mont-de-Marsan",
+   "tier": 4
+  },
+  {
+   "answer": "Laval",
+   "tier": 4
+  },
+  {
+   "answer": "Cholet",
+   "tier": 4
+  },
+  {
+   "answer": "Saumur",
+   "tier": 4
+  },
+  {
+   "answer": "Chinon",
+   "tier": 4
+  },
+  {
+   "answer": "Alençon",
+   "tier": 4
+  },
+  {
+   "answer": "Évreux",
+   "tier": 4
+  },
+  {
+   "answer": "Dieppe",
+   "tier": 4
+  },
+  {
+   "answer": "Fécamp",
+   "tier": 4
+  },
+  {
+   "answer": "Abbeville",
+   "tier": 4
+  },
+  {
+   "answer": "Saint-Quentin",
+   "aliases": [
+    "St Quentin"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Épinal",
+   "tier": 4
+  },
+  {
+   "answer": "Belfort",
+   "tier": 4
+  },
+  {
+   "answer": "Thionville",
+   "tier": 4
+  },
+  {
+   "answer": "Haguenau",
+   "tier": 4
+  },
+  {
+   "answer": "Oradour-sur-Glane",
+   "tier": 6,
+   "lore": "A village left in ruins since June 1944 as a memorial to the 642 people killed there by an SS unit. A new village was built beside it."
+  },
+  {
+   "answer": "Ornans",
+   "tier": 6,
+   "lore": "A small town on the Loue river in eastern France where the realist painter Gustave Courbet was born in 1819, and which he painted again and again."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "City",
+   "aliases": [
+    "Town",
+    "France",
+    "Provence",
+    "Normandy",
+    "Brittany",
+    "Burgundy",
+    "Alsace",
+    "Riviera",
+    "Côte d'Azur"
+   ],
+   "reason": "That is a region. Which city or town?"
+  },
+  {
+   "answer": "Monaco",
+   "aliases": [
+    "Monte Carlo"
+   ],
+   "reason": "A tiny country of its own beside France, not a French town."
+  },
+  {
+   "answer": "Brussels",
+   "aliases": [
+    "Geneva",
+    "Quebec",
+    "Montreal",
+    "Luxembourg"
+   ],
+   "reason": "French-speaking, but not in France."
+  }
+ ],
+ "section": "World"
+}

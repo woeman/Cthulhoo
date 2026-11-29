@@ -1,0 +1,1298 @@
+{
+ "id": "economics-cattle-breeds",
+ "text": "Name a breed of cattle.",
+ "category": "nature",
+ "flavor": "Horns, humps and a lot of grass. The deep has only sea cows, and they do not answer to a whistle.",
+ "rules": "Any breed of domestic cattle, beef or dairy, by its name.",
+ "answers": [
+  {
+   "answer": "Angus",
+   "aliases": [
+    "Aberdeen Angus",
+    "Black Angus",
+    "Red Angus",
+    "Angus beef",
+    "Certified Angus"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hereford",
+   "aliases": [
+    "Herefords",
+    "Polled Hereford",
+    "Black Hereford",
+    "Herford"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Holstein",
+   "aliases": [
+    "Friesian",
+    "Holstein Friesian",
+    "Holstein cow",
+    "Friesian cow",
+    "British Friesian"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Jersey",
+   "aliases": [
+    "Jerseys",
+    "Jersey cow"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Wagyu",
+   "aliases": [
+    "Kobe",
+    "Kobe beef",
+    "Wagyu beef",
+    "Japanese Black",
+    "Kuroge Washu",
+    "Waygu",
+    "Wagu",
+    "Matsusaka",
+    "Japanese Brown",
+    "Akaushi"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Brahman",
+   "aliases": [
+    "Brahmin",
+    "American Brahman",
+    "Brahma"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Highland",
+   "aliases": [
+    "Highland cattle",
+    "Scottish Highland",
+    "Hairy coo",
+    "Highland cow",
+    "Highland coo",
+    "Hieland coo",
+    "Kyloe",
+    "Heelan coo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Charolais",
+   "aliases": [
+    "Charolaise",
+    "Charlois"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Limousin",
+   "aliases": [
+    "Limousine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shorthorn",
+   "aliases": [
+    "Durham",
+    "Beef Shorthorn",
+    "Dairy Shorthorn",
+    "Milking Shorthorn"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Simmental",
+   "aliases": [
+    "Fleckvieh",
+    "Simmenthal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Guernsey",
+   "aliases": [
+    "Guernsey cow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Texas Longhorn",
+   "aliases": [
+    "Longhorn",
+    "Longhorns"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Murray Grey",
+   "aliases": [
+    "Murray Gray"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Droughtmaster",
+   "tier": 2
+  },
+  {
+   "answer": "Santa Gertrudis",
+   "tier": 2
+  },
+  {
+   "answer": "Brangus",
+   "aliases": [
+    "Black Brangus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Belted Galloway",
+   "aliases": [
+    "Galloway",
+    "Beltie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dexter",
+   "aliases": [
+    "Irish Dexter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ayrshire",
+   "tier": 2
+  },
+  {
+   "answer": "Brown Swiss",
+   "aliases": [
+    "Braunvieh",
+    "Swiss Brown"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Illawarra",
+   "aliases": [
+    "Illawarra Shorthorn"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Belgian Blue",
+   "aliases": [
+    "Belgian Blue Bull",
+    "Blanc Bleu Belge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zebu",
+   "aliases": [
+    "Humped cattle",
+    "Bos indicus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Devon",
+   "aliases": [
+    "Red Devon",
+    "Ruby Red"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Speckle Park",
+   "aliases": [
+    "Speckled Park"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Red Poll",
+   "tier": 3
+  },
+  {
+   "answer": "Sussex",
+   "tier": 3
+  },
+  {
+   "answer": "South Devon",
+   "tier": 3
+  },
+  {
+   "answer": "Lincoln Red",
+   "tier": 3
+  },
+  {
+   "answer": "Welsh Black",
+   "tier": 3
+  },
+  {
+   "answer": "Kerry",
+   "tier": 3
+  },
+  {
+   "answer": "Chianina",
+   "tier": 3
+  },
+  {
+   "answer": "Piedmontese",
+   "aliases": [
+    "Piemontese"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Marchigiana",
+   "tier": 3
+  },
+  {
+   "answer": "Romagnola",
+   "tier": 3
+  },
+  {
+   "answer": "Maine-Anjou",
+   "tier": 3
+  },
+  {
+   "answer": "Salers",
+   "tier": 3
+  },
+  {
+   "answer": "Aubrac",
+   "tier": 3
+  },
+  {
+   "answer": "Blonde d'Aquitaine",
+   "tier": 3
+  },
+  {
+   "answer": "Normande",
+   "aliases": [
+    "Normandy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Montbéliarde",
+   "tier": 3
+  },
+  {
+   "answer": "Tarentaise",
+   "tier": 3
+  },
+  {
+   "answer": "Gelbvieh",
+   "tier": 3
+  },
+  {
+   "answer": "Pinzgauer",
+   "tier": 3
+  },
+  {
+   "answer": "Tuli",
+   "tier": 3
+  },
+  {
+   "answer": "Africander",
+   "aliases": [
+    "Afrikaner"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ankole-Watusi",
+   "aliases": [
+    "Ankole",
+    "Watusi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Boran",
+   "tier": 3
+  },
+  {
+   "answer": "Nguni",
+   "tier": 3
+  },
+  {
+   "answer": "Gir",
+   "aliases": [
+    "Gyr"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sahiwal",
+   "tier": 3
+  },
+  {
+   "answer": "Red Sindhi",
+   "tier": 3
+  },
+  {
+   "answer": "Nelore",
+   "aliases": [
+    "Nellore"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ongole",
+   "tier": 3
+  },
+  {
+   "answer": "Kankrej",
+   "tier": 3
+  },
+  {
+   "answer": "Belmont Red",
+   "tier": 3
+  },
+  {
+   "answer": "Australian Lowline",
+   "aliases": [
+    "Lowline"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Australian Milking Zebu",
+   "tier": 3
+  },
+  {
+   "answer": "Mashona",
+   "tier": 3
+  },
+  {
+   "answer": "Senepol",
+   "tier": 3
+  },
+  {
+   "answer": "Beefmaster",
+   "tier": 3
+  },
+  {
+   "answer": "Florida Cracker",
+   "tier": 3
+  },
+  {
+   "answer": "Randall",
+   "tier": 3
+  },
+  {
+   "answer": "Holstein Red",
+   "aliases": [
+    "Red Holstein"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Swedish Red",
+   "aliases": [
+    "Norwegian Red"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Danish Red",
+   "tier": 3
+  },
+  {
+   "answer": "Hungarian Grey",
+   "aliases": [
+    "Hungarian Steppe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Podolica",
+   "tier": 3
+  },
+  {
+   "answer": "White Park",
+   "tier": 3
+  },
+  {
+   "answer": "Chillingham",
+   "aliases": [
+    "Chillingham cattle"
+   ],
+   "tier": 6,
+   "lore": "A wild white herd shut in a Northumberland park for some 700 years. Never tamed or crossbred, they are so inbred they are almost clones."
+  },
+  {
+   "answer": "Vaynol",
+   "tier": 3
+  },
+  {
+   "answer": "Kuri",
+   "tier": 3
+  },
+  {
+   "answer": "Yak",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A cousin of cattle, kept like cattle in the Himalayas. The deep lets it graze."
+    }
+   ]
+  },
+  {
+   "answer": "Water buffalo",
+   "aliases": [
+    "Buffalo"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A cousin of cattle, kept like cattle in much of Asia. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Beefalo",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Part bison, part cow. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "English Longhorn",
+   "aliases": [
+    "Old Longhorn"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Australian Braford",
+   "tier": 3,
+   "aliases": [
+    "Braford"
+   ]
+  },
+  {
+   "answer": "Charbray",
+   "tier": 3
+  },
+  {
+   "answer": "Brahmousin",
+   "tier": 3
+  },
+  {
+   "answer": "Simbrah",
+   "tier": 3
+  },
+  {
+   "answer": "Barzona",
+   "tier": 3
+  },
+  {
+   "answer": "Bonsmara",
+   "tier": 3
+  },
+  {
+   "answer": "Drakensberger",
+   "tier": 3
+  },
+  {
+   "answer": "Afrigus",
+   "tier": 3
+  },
+  {
+   "answer": "Hallikar",
+   "tier": 3
+  },
+  {
+   "answer": "Amrit Mahal",
+   "tier": 3
+  },
+  {
+   "answer": "Kangayam",
+   "tier": 3
+  },
+  {
+   "answer": "Tharparkar",
+   "tier": 3
+  },
+  {
+   "answer": "Rathi",
+   "tier": 3
+  },
+  {
+   "answer": "Hariana",
+   "tier": 3
+  },
+  {
+   "answer": "Deoni",
+   "tier": 3
+  },
+  {
+   "answer": "Vechur",
+   "tier": 3
+  },
+  {
+   "answer": "Punganur",
+   "tier": 3
+  },
+  {
+   "answer": "Kasaragod",
+   "tier": 3
+  },
+  {
+   "answer": "Bali cattle",
+   "tier": 3
+  },
+  {
+   "answer": "Madura",
+   "tier": 3
+  },
+  {
+   "answer": "Hanwoo",
+   "tier": 3
+  },
+  {
+   "answer": "Mishima",
+   "tier": 3
+  },
+  {
+   "answer": "Yanbian",
+   "tier": 3
+  },
+  {
+   "answer": "Qinchuan",
+   "tier": 3
+  },
+  {
+   "answer": "Luxi",
+   "tier": 3
+  },
+  {
+   "answer": "Mongolian cattle",
+   "tier": 3
+  },
+  {
+   "answer": "Yakutian",
+   "tier": 3
+  },
+  {
+   "answer": "Kalmyk",
+   "tier": 3
+  },
+  {
+   "answer": "Kostroma",
+   "tier": 3
+  },
+  {
+   "answer": "Yaroslavl",
+   "tier": 3
+  },
+  {
+   "answer": "Kholmogory",
+   "tier": 3
+  },
+  {
+   "answer": "Bestuzhev",
+   "tier": 3
+  },
+  {
+   "answer": "Ukrainian Grey",
+   "tier": 3
+  },
+  {
+   "answer": "Grauvieh",
+   "tier": 3,
+   "aliases": [
+    "Tyrolean Grey"
+   ]
+  },
+  {
+   "answer": "Pustertaler",
+   "tier": 3
+  },
+  {
+   "answer": "Murnau-Werdenfels",
+   "tier": 3
+  },
+  {
+   "answer": "Hinterwald",
+   "tier": 3
+  },
+  {
+   "answer": "Vorderwald",
+   "tier": 3
+  },
+  {
+   "answer": "Angler",
+   "tier": 3
+  },
+  {
+   "answer": "German Black Pied",
+   "tier": 3
+  },
+  {
+   "answer": "Rotes Höhenvieh",
+   "tier": 3
+  },
+  {
+   "answer": "Glan",
+   "tier": 3
+  },
+  {
+   "answer": "Evolène",
+   "tier": 3
+  },
+  {
+   "answer": "Hérens",
+   "tier": 3
+  },
+  {
+   "answer": "Eringer",
+   "tier": 3
+  },
+  {
+   "answer": "Abondance",
+   "tier": 3
+  },
+  {
+   "answer": "Vosgienne",
+   "tier": 3
+  },
+  {
+   "answer": "Bretonne Pie Noir",
+   "tier": 3
+  },
+  {
+   "answer": "Parthenaise",
+   "tier": 3
+  },
+  {
+   "answer": "Bazadaise",
+   "tier": 3
+  },
+  {
+   "answer": "Gasconne",
+   "tier": 3
+  },
+  {
+   "answer": "Mirandaise",
+   "tier": 3
+  },
+  {
+   "answer": "Villard-de-Lans",
+   "tier": 3
+  },
+  {
+   "answer": "Ferrandaise",
+   "tier": 3
+  },
+  {
+   "answer": "Flamande",
+   "tier": 3
+  },
+  {
+   "answer": "Rouge des Prés",
+   "tier": 3
+  },
+  {
+   "answer": "Casta",
+   "tier": 3
+  },
+  {
+   "answer": "Corsican",
+   "tier": 3
+  },
+  {
+   "answer": "Lourdaise",
+   "tier": 3
+  },
+  {
+   "answer": "Betizu",
+   "tier": 3
+  },
+  {
+   "answer": "Pirenaica",
+   "tier": 3
+  },
+  {
+   "answer": "Rubia Gallega",
+   "tier": 3
+  },
+  {
+   "answer": "Asturiana de los Valles",
+   "tier": 3
+  },
+  {
+   "answer": "Asturiana de la Montaña",
+   "tier": 3
+  },
+  {
+   "answer": "Avileña-Negra Ibérica",
+   "tier": 3,
+   "aliases": [
+    "Avilena"
+   ]
+  },
+  {
+   "answer": "Morucha",
+   "tier": 3
+  },
+  {
+   "answer": "Retinta",
+   "tier": 3
+  },
+  {
+   "answer": "Lidia",
+   "tier": 3,
+   "aliases": [
+    "Spanish fighting bull",
+    "Toro bravo"
+   ]
+  },
+  {
+   "answer": "Berrenda",
+   "tier": 3
+  },
+  {
+   "answer": "Tudanca",
+   "tier": 3
+  },
+  {
+   "answer": "Alentejana",
+   "tier": 3
+  },
+  {
+   "answer": "Mertolenga",
+   "tier": 3
+  },
+  {
+   "answer": "Barrosã",
+   "tier": 3
+  },
+  {
+   "answer": "Mirandesa",
+   "tier": 3
+  },
+  {
+   "answer": "Maronesa",
+   "tier": 3
+  },
+  {
+   "answer": "Arouquesa",
+   "tier": 3
+  },
+  {
+   "answer": "Cachena",
+   "tier": 3
+  },
+  {
+   "answer": "Mostrenca",
+   "tier": 3
+  },
+  {
+   "answer": "Maremmana",
+   "tier": 3
+  },
+  {
+   "answer": "Valdostana",
+   "tier": 3
+  },
+  {
+   "answer": "Rendena",
+   "tier": 3
+  },
+  {
+   "answer": "Cabannina",
+   "tier": 3
+  },
+  {
+   "answer": "Modicana",
+   "tier": 3
+  },
+  {
+   "answer": "Cinisara",
+   "tier": 3
+  },
+  {
+   "answer": "Reggiana",
+   "tier": 3
+  },
+  {
+   "answer": "Bianca Modenese",
+   "tier": 3
+  },
+  {
+   "answer": "Agerolese",
+   "tier": 3
+  },
+  {
+   "answer": "Sardo-Modicana",
+   "tier": 3
+  },
+  {
+   "answer": "Pezzata Rossa",
+   "tier": 3
+  },
+  {
+   "answer": "Busha",
+   "tier": 3
+  },
+  {
+   "answer": "Boškarin",
+   "tier": 3,
+   "aliases": [
+    "Istrian cattle"
+   ]
+  },
+  {
+   "answer": "Slavonian Syrmian Podolian",
+   "tier": 3
+  },
+  {
+   "answer": "Rhodopean Shorthorn",
+   "tier": 3
+  },
+  {
+   "answer": "Greek Shorthorn",
+   "tier": 3
+  },
+  {
+   "answer": "Anatolian Black",
+   "tier": 3
+  },
+  {
+   "answer": "East Anatolian Red",
+   "tier": 3
+  },
+  {
+   "answer": "South Anatolian Red",
+   "tier": 3
+  },
+  {
+   "answer": "Damascus cattle",
+   "tier": 3,
+   "aliases": [
+    "Shami"
+   ]
+  },
+  {
+   "answer": "Baladi",
+   "tier": 3
+  },
+  {
+   "answer": "Kenana",
+   "tier": 3
+  },
+  {
+   "answer": "Butana",
+   "tier": 3
+  },
+  {
+   "answer": "Fulani",
+   "tier": 3,
+   "aliases": [
+    "White Fulani"
+   ]
+  },
+  {
+   "answer": "Sokoto Gudali",
+   "tier": 3
+  },
+  {
+   "answer": "N'Dama",
+   "tier": 3
+  },
+  {
+   "answer": "Muturu",
+   "tier": 3
+  },
+  {
+   "answer": "Baoulé",
+   "tier": 3
+  },
+  {
+   "answer": "Lagune",
+   "tier": 3
+  },
+  {
+   "answer": "Somba",
+   "tier": 3
+  },
+  {
+   "answer": "Sheko",
+   "tier": 3
+  },
+  {
+   "answer": "Fogera",
+   "tier": 3
+  },
+  {
+   "answer": "Horro",
+   "tier": 3
+  },
+  {
+   "answer": "Arsi",
+   "tier": 3
+  },
+  {
+   "answer": "Karamojong",
+   "tier": 3
+  },
+  {
+   "answer": "Sanga",
+   "tier": 3
+  },
+  {
+   "answer": "Tswana",
+   "tier": 3
+  },
+  {
+   "answer": "Mpwapwa",
+   "tier": 3
+  },
+  {
+   "answer": "Criollo",
+   "tier": 3
+  },
+  {
+   "answer": "Romosinuano",
+   "tier": 3
+  },
+  {
+   "answer": "Blanco Orejinegro",
+   "tier": 3
+  },
+  {
+   "answer": "Costeño con Cuernos",
+   "tier": 3
+  },
+  {
+   "answer": "Caracu",
+   "tier": 3
+  },
+  {
+   "answer": "Crioulo Lageano",
+   "tier": 3
+  },
+  {
+   "answer": "Pantaneiro",
+   "tier": 3
+  },
+  {
+   "answer": "Curraleiro",
+   "tier": 3
+  },
+  {
+   "answer": "Indo-Brazil",
+   "tier": 3,
+   "aliases": [
+    "Indubrasil"
+   ]
+  },
+  {
+   "answer": "Guzerat",
+   "tier": 3,
+   "aliases": [
+    "Guzera"
+   ]
+  },
+  {
+   "answer": "Tabapuã",
+   "tier": 3
+  },
+  {
+   "answer": "Pineywoods",
+   "tier": 3
+  },
+  {
+   "answer": "Corriente",
+   "tier": 3
+  },
+  {
+   "answer": "Ankina",
+   "tier": 3
+  },
+  {
+   "answer": "American Milking Devon",
+   "tier": 3
+  },
+  {
+   "answer": "Milking Devon",
+   "tier": 3
+  },
+  {
+   "answer": "Dutch Belted",
+   "tier": 3,
+   "aliases": [
+    "Lakenvelder"
+   ]
+  },
+  {
+   "answer": "Groningen White-headed",
+   "tier": 3,
+   "aliases": [
+    "Groninger Blaarkop"
+   ]
+  },
+  {
+   "answer": "Meuse-Rhine-Issel",
+   "tier": 3,
+   "aliases": [
+    "MRI"
+   ]
+  },
+  {
+   "answer": "Kempen",
+   "tier": 3
+  },
+  {
+   "answer": "Blanc-Bleu Mixte",
+   "tier": 3
+  },
+  {
+   "answer": "Dutch Friesian",
+   "tier": 3
+  },
+  {
+   "answer": "Fries Roodbont",
+   "tier": 3
+  },
+  {
+   "answer": "Jutland cattle",
+   "tier": 3
+  },
+  {
+   "answer": "Red Danish",
+   "tier": 3
+  },
+  {
+   "answer": "Finncattle",
+   "tier": 3,
+   "aliases": [
+    "Finnish cattle"
+   ]
+  },
+  {
+   "answer": "Swedish Mountain",
+   "tier": 3,
+   "aliases": [
+    "Fjällko"
+   ]
+  },
+  {
+   "answer": "Telemark",
+   "tier": 3
+  },
+  {
+   "answer": "Vestland Fjord",
+   "tier": 3
+  },
+  {
+   "answer": "Icelandic cattle",
+   "tier": 3
+  },
+  {
+   "answer": "Faroe cattle",
+   "tier": 3
+  },
+  {
+   "answer": "Shetland cattle",
+   "tier": 3
+  },
+  {
+   "answer": "Irish Moiled",
+   "tier": 3
+  },
+  {
+   "answer": "Gloucester",
+   "tier": 3
+  },
+  {
+   "answer": "British White",
+   "tier": 3
+  },
+  {
+   "answer": "Northern Dairy Shorthorn",
+   "tier": 3
+  },
+  {
+   "answer": "Whitebred Shorthorn",
+   "tier": 3
+  },
+  {
+   "answer": "Blue Grey",
+   "tier": 3
+  },
+  {
+   "answer": "Luing",
+   "tier": 3
+  },
+  {
+   "answer": "Glamorgan",
+   "tier": 3
+  },
+  {
+   "answer": "Pembroke",
+   "tier": 3
+  },
+  {
+   "answer": "Hereford Black Baldy",
+   "tier": 3,
+   "aliases": [
+    "Black Baldy"
+   ]
+  },
+  {
+   "answer": "Norfolk Red",
+   "tier": 3
+  },
+  {
+   "answer": "Suffolk Dun",
+   "tier": 3
+  },
+  {
+   "answer": "Dairy Devon",
+   "tier": 3
+  },
+  {
+   "answer": "British Blue",
+   "tier": 3
+  },
+  {
+   "answer": "Stabiliser",
+   "tier": 3
+  },
+  {
+   "answer": "Australian Friesian Sahiwal",
+   "tier": 3
+  },
+  {
+   "answer": "Australian Red",
+   "tier": 3
+  },
+  {
+   "answer": "Mandalong Special",
+   "tier": 3
+  },
+  {
+   "answer": "Greyman",
+   "tier": 3
+  },
+  {
+   "answer": "Square Meater",
+   "tier": 3
+  },
+  {
+   "answer": "Red Brangus",
+   "tier": 3
+  },
+  {
+   "answer": "Tasmanian Grey",
+   "tier": 3
+  },
+  {
+   "answer": "Wokalup",
+   "tier": 3
+  },
+  {
+   "answer": "Belmont Adaptaur",
+   "tier": 3,
+   "aliases": [
+    "Adaptaur"
+   ]
+  },
+  {
+   "answer": "Miniature Hereford",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A tiny version of a real breed. The deep lets the little cow graze."
+    }
+   ]
+  },
+  {
+   "answer": "Miniature Zebu",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A tiny version of a real breed. The deep lets the little cow graze."
+    }
+   ]
+  },
+  {
+   "answer": "Mini cow",
+   "tier": 3,
+   "aliases": [
+    "Miniature cow"
+   ],
+   "lenient": [
+    {
+     "line": "A tiny version of a real breed. The deep lets the little cow graze."
+    }
+   ]
+  },
+  {
+   "answer": "Gayal",
+   "aliases": [
+    "Mithun"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A tamed gaur, kept by hill farmers in India and Myanmar. Not quite a cattle breed, but the deep lets it graze."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Cow",
+   "aliases": [
+    "Cows",
+    "Cattle",
+    "Bull",
+    "Steer",
+    "Heifer",
+    "Calf",
+    "Ox",
+    "Dairy",
+    "Beef"
+   ],
+   "reason": "Which breed? The deep wants a name."
+  },
+  {
+   "answer": "Bison",
+   "aliases": [
+    "American bison",
+    "Wisent"
+   ],
+   "reason": "A wild cousin, not a breed of domestic cattle."
+  },
+  {
+   "answer": "Gaur",
+   "aliases": [
+    "Banteng",
+    "Aurochs",
+    "Musk ox",
+    "Kouprey"
+   ],
+   "reason": "A wild cousin, not a breed of domestic cattle."
+  }
+ ],
+ "section": "Australia"
+}

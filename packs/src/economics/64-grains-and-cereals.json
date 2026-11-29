@@ -1,0 +1,546 @@
+{
+ "id": "economics-grains-and-cereals",
+ "text": "Name a grain or cereal crop.",
+ "category": "food",
+ "flavor": "Wheat waving gold in the paddock, rice standing in water. The deep grows nothing at all.",
+ "rules": "Any cereal grass grown for its grain, or a seed eaten like a grain such as quinoa or buckwheat. Breakfast cereal brands do not count.",
+ "answers": [
+  {
+   "answer": "Wheat",
+   "aliases": [
+    "Wheats",
+    "Wheat grain",
+    "Whole wheat"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rice",
+   "aliases": [
+    "Brown rice",
+    "White rice",
+    "Paddy rice",
+    "Rices"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Oats",
+   "aliases": [
+    "Oat",
+    "Rolled oats",
+    "Porridge oats",
+    "Oatmeal"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Corn",
+   "aliases": [
+    "Maize",
+    "Sweetcorn",
+    "Indian corn"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Popcorn",
+   "aliases": [
+    "Popping corn"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Barley",
+   "aliases": [
+    "Pearl barley"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rye",
+   "aliases": [
+    "Rye grain"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Quinoa",
+   "aliases": [
+    "Keen-wah",
+    "Quinua"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Millet",
+   "aliases": [
+    "Pearl millet",
+    "Proso millet",
+    "Foxtail millet",
+    "Finger millet",
+    "Ragi"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sorghum",
+   "aliases": [
+    "Milo",
+    "Jowar",
+    "Great millet"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Spelt",
+   "aliases": [
+    "Dinkel"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Buckwheat",
+   "aliases": [
+    "Kasha",
+    "Soba"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Couscous",
+   "tier": 2
+  },
+  {
+   "answer": "Bulgur",
+   "aliases": [
+    "Burghul",
+    "Bulghur",
+    "Cracked wheat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Semolina",
+   "aliases": [
+    "Durum wheat",
+    "Durum",
+    "Durum semolina"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Freekeh",
+   "aliases": [
+    "Frikeh",
+    "Green wheat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Teff",
+   "aliases": [
+    "Tef"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Amaranth",
+   "tier": 2
+  },
+  {
+   "answer": "Chia",
+   "aliases": [
+    "Chia seeds"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Farro",
+   "aliases": [
+    "Emmer",
+    "Emmer wheat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Einkorn",
+   "aliases": [
+    "Einkorn wheat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kamut",
+   "aliases": [
+    "Khorasan wheat",
+    "Khorasan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Triticale",
+   "tier": 2
+  },
+  {
+   "answer": "Wild rice",
+   "aliases": [
+    "Zizania"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Basmati rice",
+   "aliases": [
+    "Basmati"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jasmine rice",
+   "aliases": [
+    "Jasmine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Arborio rice",
+   "aliases": [
+    "Arborio",
+    "Risotto rice",
+    "Carnaroli"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sticky rice",
+   "aliases": [
+    "Glutinous rice",
+    "Sweet rice"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Black rice",
+   "aliases": [
+    "Forbidden rice"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Red rice",
+   "aliases": [
+    "Camargue red rice"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bomba rice",
+   "aliases": [
+    "Calasparra",
+    "Paella rice"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sushi rice",
+   "aliases": [
+    "Japonica",
+    "Calrose"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Polenta",
+   "aliases": [
+    "Cornmeal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hominy",
+   "aliases": [
+    "Grits",
+    "Masa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fonio",
+   "tier": 3
+  },
+  {
+   "answer": "Job's tears",
+   "aliases": [
+    "Coix"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kodo millet",
+   "tier": 3
+  },
+  {
+   "answer": "Little millet",
+   "tier": 3
+  },
+  {
+   "answer": "Barnyard millet",
+   "tier": 3
+  },
+  {
+   "answer": "Browntop millet",
+   "tier": 3
+  },
+  {
+   "answer": "Canary seed",
+   "aliases": [
+    "Canary grass"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kañiwa",
+   "aliases": [
+    "Canihua"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wattleseed",
+   "tier": 3
+  },
+  {
+   "answer": "Native millet",
+   "aliases": [
+    "Panicum decompositum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kangaroo grass seed",
+   "aliases": [
+    "Kangaroo grass"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hulled barley",
+   "aliases": [
+    "Black barley",
+    "Purple barley"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hull-less oats",
+   "aliases": [
+    "Naked oats"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Steel-cut oats",
+   "aliases": [
+    "Pinhead oats",
+    "Irish oats"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rye berries",
+   "aliases": [
+    "Wheat berries",
+    "Spelt berries"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Koshihikari",
+   "tier": 3
+  },
+  {
+   "answer": "Sona masoori",
+   "tier": 3
+  },
+  {
+   "answer": "Ponni rice",
+   "tier": 3
+  },
+  {
+   "answer": "Matta rice",
+   "aliases": [
+    "Kerala red rice"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bhutanese red rice",
+   "tier": 3
+  },
+  {
+   "answer": "Vialone nano",
+   "tier": 3
+  },
+  {
+   "answer": "Baldo rice",
+   "tier": 3
+  },
+  {
+   "answer": "Broken rice",
+   "aliases": [
+    "Com tam"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Parboiled rice",
+   "aliases": [
+    "Converted rice"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Puffed rice",
+   "aliases": [
+    "Murmura"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Beaten rice",
+   "aliases": [
+    "Poha",
+    "Flattened rice"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Flint corn",
+   "tier": 3
+  },
+  {
+   "answer": "Dent corn",
+   "aliases": [
+    "Field corn"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blue corn",
+   "tier": 3
+  },
+  {
+   "answer": "Purple corn",
+   "aliases": [
+    "Maíz morado"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Baby corn",
+   "tier": 3
+  },
+  {
+   "answer": "Red Fife",
+   "tier": 3
+  },
+  {
+   "answer": "Turkey Red wheat",
+   "tier": 3
+  },
+  {
+   "answer": "Marquis wheat",
+   "tier": 3
+  },
+  {
+   "answer": "Hard red winter wheat",
+   "tier": 3
+  },
+  {
+   "answer": "Soft white wheat",
+   "tier": 3
+  },
+  {
+   "answer": "Club wheat",
+   "tier": 3
+  },
+  {
+   "answer": "Teosinte",
+   "tier": 3
+  },
+  {
+   "answer": "Federation wheat",
+   "tier": 6,
+   "lore": "A rust-resistant wheat bred by William Farrer and released in 1901, the year of Federation. It helped spread wheat farming across Australia."
+  },
+  {
+   "answer": "Carolina Gold",
+   "aliases": [
+    "Carolina Gold rice"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bran",
+   "tier": 3,
+   "aliases": [
+    "Oat bran",
+    "Wheat bran"
+   ],
+   "lenient": [
+    {
+     "line": "Part of a grain, or a grain after milling or malting. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Wheat germ",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Part of a grain, or a grain after milling or malting. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Malt",
+   "tier": 3,
+   "aliases": [
+    "Malted barley"
+   ],
+   "lenient": [
+    {
+     "line": "Part of a grain, or a grain after milling or malting. The deep lets it in."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Cereal",
+   "aliases": [
+    "Grain",
+    "Grains",
+    "Seeds",
+    "Bread",
+    "Flour",
+    "Pasta"
+   ],
+   "reason": "Which grain? The deep wants a crop."
+  },
+  {
+   "answer": "Weet-Bix",
+   "aliases": [
+    "Corn Flakes",
+    "Coco Pops",
+    "Nutri-Grain",
+    "Rice Bubbles",
+    "Cheerios",
+    "Froot Loops"
+   ],
+   "reason": "A breakfast cereal brand, not a grain. Which grain?"
+  }
+ ],
+ "section": "Australia"
+}

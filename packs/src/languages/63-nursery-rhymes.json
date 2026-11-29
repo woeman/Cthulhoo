@@ -1,0 +1,981 @@
+{
+ "id": "languages-nursery-rhymes",
+ "text": "Name a nursery rhyme.",
+ "category": "culture",
+ "flavor": "Plague, beheadings and a baby falling from a tree, sung sweetly at bedtime. We start them young.",
+ "rules": "Any traditional nursery rhyme, bedtime song or children's singing rhyme, by its title or first line.",
+ "answers": [
+  {
+   "answer": "Twinkle, Twinkle, Little Star",
+   "aliases": [
+    "Twinkle Twinkle",
+    "Twinkle twinkle litle star",
+    "Little Star",
+    "Twinkle"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Humpty Dumpty",
+   "aliases": [
+    "Humpty",
+    "Humpty Dumpty sat on a wall",
+    "Humty Dumpty",
+    "Humpty Dumty"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Baa, Baa, Black Sheep",
+   "aliases": [
+    "Ba Ba Black Sheep",
+    "Baa Baa",
+    "Black Sheep",
+    "Bah bah black sheep"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Jack and Jill",
+   "aliases": [
+    "Jack and Jill went up the hill",
+    "Jack and Gill"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mary Had a Little Lamb",
+   "aliases": [
+    "Mary had a lamb",
+    "Mary's Lamb",
+    "Mary's little lamb",
+    "Little Lamb"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Old MacDonald Had a Farm",
+   "aliases": [
+    "Old MacDonald",
+    "Old McDonald",
+    "Old McDonald had a farm",
+    "Old Macdonalds farm",
+    "E-I-E-I-O",
+    "Ol MacDonald"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Incy Wincy Spider",
+   "aliases": [
+    "Itsy Bitsy Spider",
+    "Incy Wincy",
+    "Itsy Bitsy",
+    "Eency Weency Spider",
+    "Incey Wincey Spider",
+    "Insy Winsy Spider",
+    "Itsy bitsy spider climbed up the water spout",
+    "Eensy Weensy Spider",
+    "Inky Dinky Spider"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Row, Row, Row Your Boat",
+   "aliases": [
+    "Row Your Boat",
+    "Row row row",
+    "Row row"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Wheels on the Bus",
+   "aliases": [
+    "Wheels on the bus go round and round"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hickory Dickory Dock",
+   "aliases": [
+    "Hickory Dickory",
+    "Hickery Dickery Dock",
+    "Hickety Dickety Dock",
+    "The mouse ran up the clock"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Three Blind Mice",
+   "aliases": [
+    "Three blind mouse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Little Miss Muffet",
+   "aliases": [
+    "Miss Muffet",
+    "Little Miss Muffett",
+    "Miss Muffett"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ring a Ring o' Roses",
+   "aliases": [
+    "Ring a Ring a Rosie",
+    "Ring Around the Rosie",
+    "Ring a Rosie",
+    "Ring a ring of roses",
+    "Ring-a-ring-a-roses",
+    "Ring around the roses",
+    "Ring around a rosie",
+    "Ring a ring o rosie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "London Bridge Is Falling Down",
+   "aliases": [
+    "London Bridge",
+    "London Bridges",
+    "London Bridge is falling"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hey Diddle Diddle",
+   "aliases": [
+    "Hey Diddle Diddle the cat and the fiddle",
+    "The Cat and the Fiddle",
+    "Hi Diddle Diddle",
+    "The cow jumped over the moon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Little Bo-Peep",
+   "aliases": [
+    "Bo Peep",
+    "Little Bo Peep has lost her sheep"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rock-a-bye Baby",
+   "aliases": [
+    "Hush-a-bye Baby",
+    "Rock-a-bye baby on the tree top",
+    "Rockabye"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Head, Shoulders, Knees and Toes",
+   "aliases": [
+    "Heads Shoulders Knees and Toes",
+    "Heads and shoulders knees and toes",
+    "Heads shoulders"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "If You're Happy and You Know It",
+   "aliases": [
+    "If You're Happy and You Know It Clap Your Hands",
+    "Happy and you know it"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pop Goes the Weasel",
+   "aliases": [
+    "Half a pound of tuppenny rice",
+    "All around the mulberry bush"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Five Little Ducks",
+   "aliases": [
+    "Five little ducks went out one day",
+    "Six Little Ducks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Grand Old Duke of York",
+   "aliases": [
+    "The Noble Duke of York",
+    "Duke of York",
+    "Grand Ol Duke of York"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Little Jack Horner",
+   "aliases": [
+    "Jack Horner"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Old King Cole",
+   "aliases": [
+    "King Cole",
+    "Old King Cole was a merry old soul"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sing a Song of Sixpence",
+   "aliases": [
+    "Four and twenty blackbirds",
+    "Song of Sixpence"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "This Little Piggy",
+   "aliases": [
+    "This Little Pig",
+    "This Little Piggy Went to Market",
+    "This little pig went to market",
+    "Five Little Piggies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pat-a-cake",
+   "aliases": [
+    "Pat-a-cake, pat-a-cake, baker's man",
+    "Patty cake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hot Cross Buns",
+   "aliases": [
+    "Hot cross bun",
+    "One a penny two a penny"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mary, Mary, Quite Contrary",
+   "aliases": [
+    "Mistress Mary",
+    "Mary Mary",
+    "Contrary Mary"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Five Little Monkeys",
+   "aliases": [
+    "Five Little Monkeys Jumping on the Bed",
+    "Five cheeky monkeys",
+    "Three little monkeys",
+    "Monkeys jumping on the bed",
+    "Ten little monkeys"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Old Mother Hubbard",
+   "aliases": [
+    "Mother Hubbard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "One, Two, Buckle My Shoe",
+   "aliases": [
+    "Buckle my shoe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jack Be Nimble",
+   "aliases": [
+    "Jack be nimble Jack be quick"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Hokey Pokey",
+   "aliases": [
+    "Hokey Cokey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Here We Go Round the Mulberry Bush",
+   "aliases": [
+    "Mulberry Bush",
+    "Round the Mulberry Bush"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Georgie Porgie",
+   "tier": 3
+  },
+  {
+   "answer": "Polly Put the Kettle On",
+   "tier": 3
+  },
+  {
+   "answer": "Little Boy Blue",
+   "tier": 3
+  },
+  {
+   "answer": "Wee Willie Winkie",
+   "tier": 3
+  },
+  {
+   "answer": "Peter Peter Pumpkin Eater",
+   "tier": 3
+  },
+  {
+   "answer": "Simple Simon",
+   "tier": 3
+  },
+  {
+   "answer": "The Queen of Hearts",
+   "tier": 3
+  },
+  {
+   "answer": "There Was an Old Woman Who Lived in a Shoe",
+   "tier": 3
+  },
+  {
+   "answer": "Old Woman Who Lived in a Shoe",
+   "tier": 3
+  },
+  {
+   "answer": "There Was a Crooked Man",
+   "tier": 3
+  },
+  {
+   "answer": "Rub-a-dub-dub",
+   "tier": 3
+  },
+  {
+   "answer": "Three Men in a Tub",
+   "tier": 3
+  },
+  {
+   "answer": "One, Two, Three, Four, Five",
+   "tier": 3
+  },
+  {
+   "answer": "Once I Caught a Fish Alive",
+   "tier": 3
+  },
+  {
+   "answer": "Ten Green Bottles",
+   "tier": 3
+  },
+  {
+   "answer": "Ten in the Bed",
+   "tier": 3
+  },
+  {
+   "answer": "There Were Ten in the Bed",
+   "tier": 3
+  },
+  {
+   "answer": "Five Little Speckled Frogs",
+   "tier": 3
+  },
+  {
+   "answer": "Five Speckled Frogs",
+   "tier": 3
+  },
+  {
+   "answer": "Five Currant Buns",
+   "tier": 3
+  },
+  {
+   "answer": "Five Fat Sausages",
+   "tier": 3
+  },
+  {
+   "answer": "Ten Fat Sausages",
+   "tier": 3
+  },
+  {
+   "answer": "Miss Polly Had a Dolly",
+   "tier": 3
+  },
+  {
+   "answer": "Miss Polly",
+   "tier": 3
+  },
+  {
+   "answer": "Round and Round the Garden",
+   "tier": 3
+  },
+  {
+   "answer": "Two Little Dickie Birds",
+   "tier": 3
+  },
+  {
+   "answer": "Two Little Dicky Birds",
+   "tier": 3
+  },
+  {
+   "answer": "I'm a Little Teapot",
+   "tier": 3
+  },
+  {
+   "answer": "Little Teapot",
+   "tier": 3
+  },
+  {
+   "answer": "Teapot",
+   "tier": 3
+  },
+  {
+   "answer": "Oranges and Lemons",
+   "tier": 3
+  },
+  {
+   "answer": "Girls and Boys Come Out to Play",
+   "tier": 3
+  },
+  {
+   "answer": "Boys and Girls Come Out to Play",
+   "tier": 3
+  },
+  {
+   "answer": "Lavender's Blue",
+   "tier": 3
+  },
+  {
+   "answer": "Hush, Little Baby",
+   "tier": 3
+  },
+  {
+   "answer": "Brahms' Lullaby",
+   "tier": 3
+  },
+  {
+   "answer": "Lullaby",
+   "tier": 3
+  },
+  {
+   "answer": "All the Pretty Horses",
+   "tier": 3
+  },
+  {
+   "answer": "Frère Jacques",
+   "tier": 3
+  },
+  {
+   "answer": "Are You Sleeping",
+   "tier": 3
+  },
+  {
+   "answer": "Brother John",
+   "tier": 3
+  },
+  {
+   "answer": "The Farmer in the Dell",
+   "tier": 3
+  },
+  {
+   "answer": "A-Tisket, A-Tasket",
+   "tier": 3
+  },
+  {
+   "answer": "This Old Man",
+   "tier": 3
+  },
+  {
+   "answer": "Knick Knack Paddy Whack",
+   "tier": 3
+  },
+  {
+   "answer": "Nick Nack Paddy Whack",
+   "tier": 3
+  },
+  {
+   "answer": "Bingo",
+   "tier": 3
+  },
+  {
+   "answer": "There was a farmer had a dog",
+   "tier": 3
+  },
+  {
+   "answer": "The Muffin Man",
+   "tier": 3
+  },
+  {
+   "answer": "Do You Know the Muffin Man",
+   "tier": 3
+  },
+  {
+   "answer": "Doctor Foster",
+   "tier": 3
+  },
+  {
+   "answer": "Ding Dong Bell",
+   "tier": 3
+  },
+  {
+   "answer": "Pussy Cat, Pussy Cat",
+   "tier": 3
+  },
+  {
+   "answer": "Ride a Cock Horse",
+   "tier": 3
+  },
+  {
+   "answer": "Ride a Cock Horse to Banbury Cross",
+   "tier": 3
+  },
+  {
+   "answer": "Banbury Cross",
+   "tier": 3
+  },
+  {
+   "answer": "Goosey Goosey Gander",
+   "tier": 3
+  },
+  {
+   "answer": "Goosey Gander",
+   "tier": 3
+  },
+  {
+   "answer": "Who Killed Cock Robin",
+   "tier": 3
+  },
+  {
+   "answer": "Cock Robin",
+   "tier": 3
+  },
+  {
+   "answer": "Little Robin Redbreast",
+   "tier": 3
+  },
+  {
+   "answer": "The North Wind Doth Blow",
+   "tier": 3
+  },
+  {
+   "answer": "Rain, Rain, Go Away",
+   "tier": 3
+  },
+  {
+   "answer": "It's Raining, It's Pouring",
+   "tier": 3
+  },
+  {
+   "answer": "Star Light, Star Bright",
+   "tier": 3
+  },
+  {
+   "answer": "I Had a Little Nut Tree",
+   "tier": 3
+  },
+  {
+   "answer": "Little Nut Tree",
+   "tier": 3
+  },
+  {
+   "answer": "Jack Sprat",
+   "tier": 3
+  },
+  {
+   "answer": "Tom, Tom, the Piper's Son",
+   "tier": 3
+  },
+  {
+   "answer": "Little Tommy Tucker",
+   "tier": 3
+  },
+  {
+   "answer": "Lucy Locket",
+   "tier": 3
+  },
+  {
+   "answer": "Little Polly Flinders",
+   "tier": 3
+  },
+  {
+   "answer": "Curly Locks",
+   "tier": 3
+  },
+  {
+   "answer": "Little Miss Muffet sat on a tuffet",
+   "tier": 3
+  },
+  {
+   "answer": "See Saw Margery Daw",
+   "tier": 3
+  },
+  {
+   "answer": "Pease Porridge Hot",
+   "tier": 3
+  },
+  {
+   "answer": "Peas Porridge Hot",
+   "tier": 3
+  },
+  {
+   "answer": "One Potato, Two Potato",
+   "tier": 3
+  },
+  {
+   "answer": "Eeny, Meeny, Miny, Moe",
+   "tier": 3
+  },
+  {
+   "answer": "Eeny Meeny Miny Mo",
+   "tier": 3
+  },
+  {
+   "answer": "One for Sorrow",
+   "tier": 3
+  },
+  {
+   "answer": "Monday's Child",
+   "tier": 3
+  },
+  {
+   "answer": "Solomon Grundy",
+   "tier": 3
+  },
+  {
+   "answer": "Thirty Days Hath September",
+   "tier": 3
+  },
+  {
+   "answer": "Remember, Remember",
+   "tier": 3
+  },
+  {
+   "answer": "Remember Remember the Fifth of November",
+   "tier": 3
+  },
+  {
+   "answer": "The House That Jack Built",
+   "tier": 3
+  },
+  {
+   "answer": "This Is the House That Jack Built",
+   "tier": 3
+  },
+  {
+   "answer": "There Was an Old Lady Who Swallowed a Fly",
+   "tier": 3
+  },
+  {
+   "answer": "Old Lady Who Swallowed a Fly",
+   "tier": 3
+  },
+  {
+   "answer": "I Know an Old Lady",
+   "tier": 3
+  },
+  {
+   "answer": "The Owl and the Pussycat",
+   "tier": 3
+  },
+  {
+   "answer": "Wynken, Blynken, and Nod",
+   "tier": 3
+  },
+  {
+   "answer": "The Animals Went in Two by Two",
+   "tier": 3
+  },
+  {
+   "answer": "The Ants Go Marching",
+   "tier": 3
+  },
+  {
+   "answer": "She'll Be Coming Round the Mountain",
+   "tier": 3
+  },
+  {
+   "answer": "Skip to My Lou",
+   "tier": 3
+  },
+  {
+   "answer": "Yankee Doodle",
+   "tier": 3
+  },
+  {
+   "answer": "Oh Dear! What Can the Matter Be?",
+   "tier": 3
+  },
+  {
+   "answer": "Bobby Shafto",
+   "tier": 3
+  },
+  {
+   "answer": "Cobbler, Cobbler",
+   "tier": 3
+  },
+  {
+   "answer": "Hark, Hark! The Dogs Do Bark",
+   "tier": 3
+  },
+  {
+   "answer": "The Lion and the Unicorn",
+   "tier": 3
+  },
+  {
+   "answer": "A Wise Old Owl",
+   "tier": 3
+  },
+  {
+   "answer": "As I Was Going to St Ives",
+   "tier": 3
+  },
+  {
+   "answer": "St Ives",
+   "tier": 3
+  },
+  {
+   "answer": "For Want of a Nail",
+   "tier": 3
+  },
+  {
+   "answer": "If Wishes Were Horses",
+   "tier": 3
+  },
+  {
+   "answer": "Little Bunny Foo Foo",
+   "tier": 3
+  },
+  {
+   "answer": "Sleeping Bunnies",
+   "tier": 3
+  },
+  {
+   "answer": "Dingle Dangle Scarecrow",
+   "tier": 3
+  },
+  {
+   "answer": "Wind the Bobbin Up",
+   "tier": 3
+  },
+  {
+   "answer": "Open Shut Them",
+   "tier": 3
+  },
+  {
+   "answer": "Where Is Thumbkin",
+   "tier": 3
+  },
+  {
+   "answer": "Tommy Thumb",
+   "tier": 3
+  },
+  {
+   "answer": "One Finger One Thumb",
+   "tier": 3
+  },
+  {
+   "answer": "Dance to Your Daddy",
+   "tier": 3
+  },
+  {
+   "answer": "Horsey Horsey",
+   "tier": 3
+  },
+  {
+   "answer": "Baby Shark",
+   "tier": 3
+  },
+  {
+   "answer": "Kookaburra Sits in the Old Gum Tree",
+   "tier": 3
+  },
+  {
+   "answer": "Kookaburra",
+   "tier": 3
+  },
+  {
+   "answer": "Kookaburra Sits",
+   "tier": 3
+  },
+  {
+   "answer": "Waltzing Matilda",
+   "tier": 3
+  },
+  {
+   "answer": "Give Me a Home Among the Gumtrees",
+   "tier": 3
+  },
+  {
+   "answer": "Der Glumph",
+   "tier": 3
+  },
+  {
+   "answer": "Galumph Went the Little Green Frog",
+   "tier": 3
+  },
+  {
+   "answer": "Dr Knickerbocker",
+   "tier": 3
+  },
+  {
+   "answer": "Bananas in Pyjamas",
+   "tier": 3
+  },
+  {
+   "answer": "Hot Potato",
+   "tier": 3
+  },
+  {
+   "answer": "Fruit Salad",
+   "tier": 3
+  },
+  {
+   "answer": "Toot Toot Chugga Chugga",
+   "tier": 3
+  },
+  {
+   "answer": "The Wiggles",
+   "tier": 3
+  },
+  {
+   "answer": "Michael Finnegan",
+   "tier": 3
+  },
+  {
+   "answer": "There's a Hole in My Bucket",
+   "tier": 3
+  },
+  {
+   "answer": "Hole in the Bucket",
+   "tier": 3
+  },
+  {
+   "answer": "On Top of Spaghetti",
+   "tier": 3
+  },
+  {
+   "answer": "Do Your Ears Hang Low",
+   "tier": 3
+  },
+  {
+   "answer": "I'm a Little Teapot short and stout",
+   "tier": 3
+  },
+  {
+   "answer": "Alphabet Song",
+   "tier": 3
+  },
+  {
+   "answer": "ABC",
+   "tier": 3
+  },
+  {
+   "answer": "ABC Song",
+   "tier": 3
+  },
+  {
+   "answer": "A B C",
+   "tier": 3
+  },
+  {
+   "answer": "Happy Birthday",
+   "tier": 3
+  },
+  {
+   "answer": "Twinkle Twinkle Little Bat",
+   "tier": 3
+  },
+  {
+   "answer": "Ladybird, Ladybird",
+   "aliases": [
+    "Ladybird Ladybird fly away home",
+    "Ladybug Ladybug"
+   ],
+   "tier": 6,
+   "lore": "Thought to come from farmers burning stubble after harvest: a warning to the beetles that their home was about to go up."
+  },
+  {
+   "answer": "Orange and Lemons chop",
+   "aliases": [
+    "Here Comes a Candle",
+    "Here comes a chopper to chop off your head"
+   ],
+   "tier": 6,
+   "lore": "The last lines of Oranges and Lemons. Children file under an arch of arms, which drops on whoever is passing at \"chop\"."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Nursery rhyme",
+   "aliases": [
+    "Rhyme",
+    "Song",
+    "Lullaby song",
+    "Poem",
+    "Story",
+    "Fairy tale",
+    "Mother Goose"
+   ],
+   "reason": "Which rhyme? The deep wants a name."
+  },
+  {
+   "answer": "Cinderella",
+   "aliases": [
+    "Snow White",
+    "Goldilocks",
+    "Goldilocks and the Three Bears",
+    "Three Little Pigs",
+    "Little Red Riding Hood",
+    "Red Riding Hood",
+    "Jack and the Beanstalk",
+    "Hansel and Gretel",
+    "Sleeping Beauty",
+    "Rapunzel",
+    "The Gingerbread Man",
+    "The Ugly Duckling",
+    "Three Billy Goats Gruff",
+    "Rumpelstiltskin",
+    "The Gruffalo",
+    "The Very Hungry Caterpillar",
+    "Possum Magic",
+    "Peter Rabbit",
+    "Winnie the Pooh",
+    "Cat in the Hat",
+    "Green Eggs and Ham",
+    "Where the Wild Things Are"
+   ],
+   "reason": "A story, not a rhyme. Nobody sings it."
+  },
+  {
+   "answer": "Let It Go",
+   "aliases": [
+    "Happy",
+    "Shake It Off",
+    "Wheels of Steel",
+    "Jingle Bells",
+    "Silent Night",
+    "Advance Australia Fair",
+    "We Will Rock You"
+   ],
+   "reason": "A song, but not from the nursery."
+  }
+ ],
+ "decoys": [
+  "Jack",
+  "Mary",
+  "Humphrey",
+  "Twin",
+  "Row"
+ ],
+ "section": "Word play"
+}

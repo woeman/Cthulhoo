@@ -1,0 +1,35 @@
+id: law-cluedo
+text: Name a suspect, weapon or room in the board game Cluedo.
+flavor: A body in the library. Six suspects. Six weapons. In the drowned house, nobody has ever been able to leave.
+rules: Any suspect, weapon or room from Cluedo (called Clue in North America), in any edition.
+section: Culture
+---
+1 Colonel Mustard | Mustard | Col Mustard
+1 Miss Scarlett | Scarlett | Miss Scarlet | Scarlet
+1 Professor Plum | Plum | Prof Plum
+1 Mrs Peacock | Peacock | Mrs. Peacock
+1 Reverend Green | Green | Mr Green | Rev Green
+1 Mrs White | White | Mrs. White
+1 Candlestick | Candle stick | Candelabra
+1 Rope | Noose
+1 Lead pipe | Lead piping | Pipe
+1 Knife | Dagger
+1 Revolver | Gun | Pistol
+1 Spanner | Wrench
+2 Library
+2 Kitchen
+2 Ballroom | Ball room
+2 Conservatory
+2 Dining room | Dining hall
+2 Billiard room | Billiards room | Games room
+2 Lounge | Living room
+2 Hall | Entrance hall
+2 Study | Office
+2 Dr Orchid | Doctor Orchid | Orchid :: Dr Orchid replaced Mrs White in 2016, the first new suspect since the game came out.
+2 Detective notebook | Detective notes | Notepad | Score sheet
+2 Envelope | Confidential envelope | Case file
+3 Cellar | Staircase :: In the classic board the cellar sits in the middle, holding the envelope with the answer: who, with what and where.
+3 Tudor Mansion | Tudor Close | Mansion | Manor :: Classic Cluedo is set in a big Tudor-style country house.
+3 Mr Boddy | Mr. Boddy | Boddy :: The victim is called Mr Boddy in the North American game, Clue.
+6 Dr Black | Doctor Black | Dr. Black | The victim :: Dr Black is the murder victim. Anthony Pratt, a Birmingham musician, invented the game, and Waddingtons first sold it in 1949.
+x Sherlock Holmes | Detective | Murderer | Monopoly :: Not part of Cluedo.

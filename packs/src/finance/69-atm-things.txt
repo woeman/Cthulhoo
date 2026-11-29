@@ -1,0 +1,35 @@
+id: finance-atm-things
+text: Name something you can do at an ATM.
+flavor: The drowned ATM still glows. INSERT CARD, it says. Nobody has a card. It keeps asking.
+rules: Any task or service available at automatic teller machines, in Australia or overseas.
+section: Banking
+---
+1 Withdraw cash | Get cash | Get money | Take out money | Withdraw money | Cash out | Withdrawal | Cash | Money | Withdraw | Take out cash
+1 Check your balance | Check balance | Balance | Balance enquiry | See your balance
+1 Deposit money | Deposit cash | Deposits | Put money in | Deposit
+1 Change your PIN | Change PIN | PIN change | Reset PIN | PIN | Enter your PIN | Enter PIN | Type your PIN
+1 Print a receipt | Receipt | Get a receipt | Mini statement | Statement
+1 Transfer money | Transfers | Transfer between accounts
+2 Cardless cash | Withdraw with your phone | Tap your phone | Get cash without a card
+2 Deposit cheques | Cheque deposit | Deposit a cheque
+2 Pay bills | BPAY
+2 Get foreign currency | Foreign cash | Currency exchange | Get euros | Get US dollars
+2 Activate a card | Activate a new card
+2 Choose a language | Change language | Language
+2 Pay a fee | ATM fee | Pay ATM fees | Fees | Fee
+2 Top up a phone | Mobile recharge | Phone credit
+2 Buy Bitcoin | Crypto ATM | Bitcoin ATM :: Australia had over 1,000 crypto ATMs by 2024, one of the most in the world, before regulators cracked down on scams.
+2 Lose your card | Card swallowed | Machine keeps your card | Retained card
+2 Cancel | Cancel transaction
+2 Tap your card | Contactless | Card | Insert your card | Put your card in | Use your card
+2 Deposit coins | Coin deposit
+2 Make a donation | Donate
+2 Pay a credit card | Credit card repayment
+2 Get a cash advance | Cash advance
+2 Choose amount | Choose notes | Pick notes | Choose $20 notes | Notes | Get notes | Press buttons | Buttons | Enter | Use the keypad | Keypad | Screen | Touch screen
+2 Request a cheque book | Order a cheque book
+2 Update your details | Change details
+3 Buy stamps | Buy train tickets | Buy event tickets
+3 Talking ATM | Audio ATM | Headphone jack :: Most Australian ATMs have a headphone socket so blind and low-vision customers can hear spoken instructions.
+6 Biometric withdrawal | Palm scan | Fingerprint ATM :: Some ATMs in Japan and Brazil let customers withdraw cash with a palm or fingerprint scan instead of a card.
+x Rob it | Steal | Get free money :: The deep notes that's a crime, not a feature.

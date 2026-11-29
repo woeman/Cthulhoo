@@ -1,0 +1,2218 @@
+{
+ "id": "history-arthurian-legend",
+ "text": "Name a character from the legends of King Arthur.",
+ "category": "myth",
+ "flavor": "He is only sleeping, they say, under a hill, with his knights around him. Try not to wake them.",
+ "rules": "Anyone from the legends of King Arthur, from the Welsh tales and Geoffrey of Monmouth to Malory, Tennyson and later retellings on page and screen. The writers who told the tales don't count.",
+ "answers": [
+  {
+   "answer": "King Arthur",
+   "aliases": [
+    "Arthur",
+    "Arthur Pendragon",
+    "Artorius",
+    "Arturus",
+    "The Once and Future King",
+    "Wart",
+    "Arthur of Britain",
+    "Arthur Rex",
+    "Artus",
+    "Artie",
+    "Artoria",
+    "Artoria Pendragon",
+    "Arthur, King of the Britons",
+    "Prince Arthur"
+   ],
+   "tier": 1,
+   "lore": "In 1191 the monks of Glastonbury said they had dug up his grave, under a lead cross that named him.",
+   "lenient": [
+    {
+     "said": [
+      "Wart"
+     ],
+     "line": "What Merlin called him as a boy, in one book. The deep counts the king he grew into."
+    },
+    {
+     "said": [
+      "Artoria",
+      "Artoria Pendragon"
+     ],
+     "line": "Arthur as a girl, from an anime game. The legend has survived worse. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Merlin",
+   "aliases": [
+    "Myrddin",
+    "Merlyn",
+    "Merlinus",
+    "Myrddin Wyllt",
+    "Merlin Ambrosius",
+    "Myrddin Emrys",
+    "Emrys",
+    "Merlinus Ambrosius",
+    "Merlin the Wizard",
+    "Merlin the Magician",
+    "Merlin Emrys",
+    "Ambrosius Merlinus",
+    "Dragoon the Great",
+    "Dragoon"
+   ],
+   "tier": 1,
+   "lore": "Fathered by a spirit, says Geoffrey of Monmouth. T. H. White had him live backwards through time, remembering the future.",
+   "lenient": [
+    {
+     "said": [
+      "Dragoon",
+      "Dragoon the Great"
+     ],
+     "line": "Merlin in an old-man disguise, on television. The beard fooled nobody. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Lancelot",
+   "aliases": [
+    "Launcelot",
+    "Lancelot du Lac",
+    "Lancelot of the Lake",
+    "Lancelot du Lake",
+    "Sir Lancelot the Brave",
+    "Sir Lancelot",
+    "Launcelot du Lake",
+    "Sir Launcelot",
+    "Sir Lancelot du Lac",
+    "Sir Lancelot of the Lake",
+    "Sir Lancelot du Lake",
+    "Sir Launcelot du Lake"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Guinevere",
+   "aliases": [
+    "Gwenhwyfar",
+    "Guenevere",
+    "Guinever",
+    "Guanhumara",
+    "Ginevra",
+    "Gwen",
+    "Guenievre",
+    "Wenneuereia",
+    "Queen Guinevere"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Morgan le Fay",
+   "aliases": [
+    "Morgana",
+    "Morgan",
+    "Morgaine",
+    "Morgain",
+    "Morgen",
+    "Morgan la Fée",
+    "Morgana le Fay",
+    "Queen Morgan le Fay",
+    "Fata Morgana",
+    "Morgana Pendragon",
+    "Lady Morgana"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Galahad",
+   "aliases": [
+    "Galaad",
+    "Sir Galahad the Pure",
+    "Sir Galahad",
+    "Sir Galaad"
+   ],
+   "tier": 1,
+   "lore": "So pure he could sit safely in the Siege Perilous, the seat at the Round Table that destroyed anyone else."
+  },
+  {
+   "answer": "Gawain",
+   "aliases": [
+    "Gawaine",
+    "Gwalchmai",
+    "Gauvain",
+    "Walwen",
+    "Gawan",
+    "Walwanus",
+    "Sir Gawain",
+    "Gwaine",
+    "Sir Gawaine",
+    "Sir Gwalchmai",
+    "Sir Gauvain",
+    "Sir Walwen",
+    "Sir Gawan",
+    "Sir Walwanus",
+    "Sir Gwaine"
+   ],
+   "tier": 1,
+   "lore": "His strength grew all morning until noon and waned after it, like the sun's."
+  },
+  {
+   "answer": "Mordred",
+   "aliases": [
+    "Modred",
+    "Medrawd",
+    "Medraut",
+    "Modredus",
+    "Sir Mordred",
+    "Mordred Pendragon",
+    "Sir Modred",
+    "Sir Medrawd",
+    "Sir Medraut",
+    "Sir Modredus",
+    "Sir Mordred Pendragon"
+   ],
+   "tier": 1,
+   "lore": "Arthur's nephew, or in later tellings his son. They killed each other at the Battle of Camlann."
+  },
+  {
+   "answer": "Percival",
+   "aliases": [
+    "Perceval",
+    "Parsifal",
+    "Parzival",
+    "Peredur",
+    "Percivale",
+    "Perlesvaus",
+    "Sir Percival",
+    "Percivale de Galis",
+    "Perceval le Gallois",
+    "Perceval of Wales",
+    "Percival of Wales",
+    "Sir Perceval",
+    "Sir Parsifal",
+    "Sir Parzival",
+    "Sir Peredur",
+    "Sir Percivale",
+    "Sir Perlesvaus",
+    "Sir Percivale de Galis",
+    "Sir Perceval le Gallois",
+    "Sir Perceval of Wales",
+    "Sir Percival of Wales"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Uther Pendragon",
+   "aliases": [
+    "Uther",
+    "Uthyr",
+    "Uthr Pendragon",
+    "King Uther Pendragon",
+    "Pendragon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lady of the Lake",
+   "aliases": [
+    "Lady in the Lake",
+    "Dame du Lac",
+    "La Dame du Lac"
+   ],
+   "tier": 2,
+   "lore": "Gave Arthur his sword, and took it back when Bedivere at last threw it into the water."
+  },
+  {
+   "answer": "Tristan",
+   "aliases": [
+    "Tristram",
+    "Tristrem",
+    "Drystan",
+    "Tristan of Lyonesse",
+    "Sir Tristan",
+    "Tristram de Lyones",
+    "Tristram of Lyonesse",
+    "Tantris",
+    "Sir Tristram",
+    "Sir Tristrem",
+    "Sir Drystan",
+    "Sir Tristan of Lyonesse",
+    "Sir Tristram de Lyones",
+    "Sir Tristram of Lyonesse",
+    "Sir Tantris"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Isolde",
+   "aliases": [
+    "Iseult",
+    "Isolt",
+    "Isoud",
+    "Yseult",
+    "Essyllt",
+    "Isolde the Fair",
+    "La Beale Isoud",
+    "Isolde of Ireland",
+    "Queen Isolde"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kay",
+   "aliases": [
+    "Cai",
+    "Cei",
+    "Keu",
+    "Kei",
+    "Sir Kay",
+    "Kay the Seneschal",
+    "Kay le Seneschal",
+    "Sir Cai",
+    "Sir Cei",
+    "Sir Keu",
+    "Sir Kei",
+    "Sir Kay the Seneschal",
+    "Sir Kay le Seneschal"
+   ],
+   "tier": 2,
+   "lore": "Arthur's foster-brother and the court's rudest knight. The Welsh tales say he could go nine days without sleep."
+  },
+  {
+   "answer": "Bedivere",
+   "aliases": [
+    "Bedwyr",
+    "Bedevere",
+    "Bedwere",
+    "Sir Bedivere",
+    "Bedwyr Bedrydant",
+    "Bedevere the Wise",
+    "Sir Bedwyr",
+    "Sir Bedevere",
+    "Sir Bedwere",
+    "Sir Bedwyr Bedrydant",
+    "Sir Bedevere the Wise"
+   ],
+   "tier": 2,
+   "lore": "The knight who threw Excalibur back into the lake, after lying twice that he had."
+  },
+  {
+   "answer": "Gareth",
+   "aliases": [
+    "Beaumains",
+    "Gareth of Orkney",
+    "Sir Gareth",
+    "Sir Beaumains",
+    "Sir Gareth of Orkney"
+   ],
+   "tier": 2,
+   "lore": "Came to court in disguise and worked a year in the kitchens. Kay mocked him as Beaumains, 'fair hands'."
+  },
+  {
+   "answer": "Green Knight",
+   "aliases": [
+    "Bertilak",
+    "Bertilak de Hautdesert",
+    "Bercilak",
+    "Bercilak de Hautdesert",
+    "Lord Bertilak",
+    "Sir Bertilak",
+    "Sir Bercilak"
+   ],
+   "tier": 2,
+   "lore": "Let any knight strike him with an axe, then picked up his own head and rode off, promising a return blow."
+  },
+  {
+   "answer": "Elaine of Astolat",
+   "aliases": [
+    "Lady of Shalott",
+    "Elaine the Fair",
+    "Fair Maid of Astolat",
+    "Elaine of Shalott",
+    "Lady Elaine of Astolat",
+    "Dame Elaine of Astolat",
+    "Elaine",
+    "Elaine le Blank"
+   ],
+   "tier": 2,
+   "lore": "Died of love for Lancelot and drifted to Camelot in a boat. Tennyson's Lady of Shalott tells a version of her story.",
+   "lenient": [
+    {
+     "said": [
+      "Lady of Shalott"
+     ],
+     "line": "Tennyson's version of her, floating down the river to Camelot. The deep counts her."
+    }
+   ]
+  },
+  {
+   "answer": "Nimue",
+   "aliases": [
+    "Nimueh",
+    "Niniane",
+    "Nineve",
+    "Nyneve",
+    "Viviane",
+    "Vivien",
+    "Vivienne",
+    "Niviene"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fisher King",
+   "aliases": [
+    "Wounded King",
+    "Maimed King",
+    "Roi Pecheur",
+    "Rich Fisher"
+   ],
+   "tier": 2,
+   "lore": "Wounded and never healing, he fished while his land wasted. Perceval could have cured him with one question, and didn't ask it."
+  },
+  {
+   "answer": "Bors",
+   "aliases": [
+    "Bors de Ganis",
+    "Bohort",
+    "Sir Bors",
+    "Bos",
+    "Sir Bors de Ganis",
+    "Sir Bohort",
+    "Sir Bos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pellinore",
+   "aliases": [
+    "Pellinor",
+    "Sir Pellinore",
+    "King Pellinore",
+    "Sir Pellinor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Igraine",
+   "aliases": [
+    "Ygraine",
+    "Igerna",
+    "Ygerna",
+    "Eigr",
+    "Igrayne",
+    "Queen Igraine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Morgause",
+   "aliases": [
+    "Morgawse",
+    "Margawse",
+    "Queen Morgause",
+    "Bellicent"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Black Knight",
+   "tier": 3
+  },
+  {
+   "answer": "Elaine of Corbenic",
+   "aliases": [
+    "Elaine of Carbonek",
+    "Lady Elaine of Corbenic",
+    "Dame Elaine of Corbenic"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lot",
+   "aliases": [
+    "Lot of Orkney",
+    "Loth",
+    "King Lot"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gaheris",
+   "aliases": [
+    "Gaheriet",
+    "Sir Gaheris",
+    "Sir Gaheriet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Agravain",
+   "aliases": [
+    "Agravaine",
+    "Sir Agravain",
+    "Agravaine de Bois",
+    "Sir Agravaine",
+    "Sir Agravaine de Bois"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lionel",
+   "aliases": [
+    "Sir Lionel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ector",
+   "aliases": [
+    "Ector of the Forest Sauvage",
+    "Antor",
+    "Sir Ector",
+    "Sir Ector of the Forest Sauvage",
+    "Sir Antor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "King Mark",
+   "aliases": [
+    "Mark of Cornwall",
+    "Marc'h",
+    "Mark"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Palamedes",
+   "aliases": [
+    "Palomides",
+    "Sir Palamedes",
+    "Sir Palomides"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lamorak",
+   "aliases": [
+    "Lamorack",
+    "Lamorat",
+    "Sir Lamorak",
+    "Lamorak de Galis",
+    "Sir Lamorack",
+    "Sir Lamorat",
+    "Sir Lamorak de Galis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yvain",
+   "aliases": [
+    "Ywain",
+    "Owain",
+    "Iwein",
+    "Owein",
+    "Knight of the Lion",
+    "Sir Yvain",
+    "Uwaine",
+    "Uwaine le Blanchemains",
+    "Owain mab Urien",
+    "Sir Ywain",
+    "Sir Owain",
+    "Sir Iwein",
+    "Sir Owein",
+    "Sir Uwaine",
+    "Sir Uwaine le Blanchemains"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Erec",
+   "aliases": [
+    "Sir Erec"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Enide",
+   "aliases": [
+    "Enid",
+    "Lady Enide",
+    "Dame Enide"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Geraint",
+   "aliases": [
+    "Sir Geraint"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Balin",
+   "aliases": [
+    "Balin le Savage",
+    "Knight with the Two Swords",
+    "Sir Balin",
+    "Sir Balin le Savage"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lynette",
+   "aliases": [
+    "Linet",
+    "Lynet",
+    "Lynnette",
+    "Lady Lynette",
+    "Dame Lynette"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vortigern",
+   "aliases": [
+    "Gwrtheyrn",
+    "King Vortigern"
+   ],
+   "tier": 3,
+   "lore": "A king whose tower kept falling down. The boy Merlin revealed two dragons fighting in a pool beneath it."
+  },
+  {
+   "answer": "Questing Beast",
+   "aliases": [
+    "Beast Glatisant",
+    "Glatisant"
+   ],
+   "tier": 3,
+   "lore": "A serpent's head, a leopard's body and the noise of hounds in its belly. Pellinore chased it all his life."
+  },
+  {
+   "answer": "Gorlois",
+   "tier": 3,
+   "lore": "Duke of Cornwall. Merlin disguised Uther as him for one night, and Arthur was the result."
+  },
+  {
+   "answer": "Sir Robin",
+   "aliases": [
+    "Brave Sir Robin",
+    "Robin",
+    "Sir Robin the Not-Quite-So-Brave-as-Sir-Lancelot"
+   ],
+   "tier": 3,
+   "lore": "From Monty Python and the Holy Grail. When danger reared its ugly head, he bravely turned his tail and fled."
+  },
+  {
+   "answer": "Knights Who Say Ni",
+   "aliases": [
+    "Knights of Ni",
+    "Knight Who Says Ni",
+    "Head Knight of Ni"
+   ],
+   "tier": 3,
+   "lore": "Monty Python's keepers of the sacred words. They demanded a shrubbery."
+  },
+  {
+   "answer": "Dagonet",
+   "aliases": [
+    "Sir Dagonet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Galehaut",
+   "aliases": [
+    "Galahalt",
+    "Galehault",
+    "Galeotto",
+    "Sir Galehaut",
+    "Sir Galahalt",
+    "Sir Galehault",
+    "Sir Galeotto"
+   ],
+   "tier": 3,
+   "lore": "The High Prince who gave up a war he was winning, for love of Lancelot. He brought Lancelot and Guinevere together; in Dante, a go-between is 'a Galehaut'."
+  },
+  {
+   "answer": "Archimedes",
+   "tier": 3
+  },
+  {
+   "answer": "Madam Mim",
+   "aliases": [
+    "Mad Madam Mim",
+    "Madame Mim"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Prince Valiant",
+   "aliases": [
+    "Valiant",
+    "Prince Valiant of Thule",
+    "Sir Valiant"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ector de Maris",
+   "aliases": [
+    "Hector de Maris",
+    "Hector des Mares",
+    "Ector de Mares",
+    "Sir Ector de Maris",
+    "Sir Hector de Maris",
+    "Sir Hector des Mares",
+    "Sir Ector de Mares"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Balan",
+   "aliases": [
+    "Sir Balan"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lucan",
+   "aliases": [
+    "Lucan the Butler",
+    "Sir Lucan",
+    "Sir Lucan the Butler"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dinadan",
+   "aliases": [
+    "Sir Dinadan"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sagramore",
+   "aliases": [
+    "Sagremor",
+    "Sagramore le Desirous",
+    "Sir Sagramore",
+    "Sir Sagremor",
+    "Sir Sagramore le Desirous"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Accolon",
+   "aliases": [
+    "Sir Accolon",
+    "Accolon of Gaul",
+    "Sir Accolon of Gaul"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Uriens",
+   "aliases": [
+    "Urien",
+    "Urien Rheged",
+    "Urien of Gore",
+    "King Uriens"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Leodegrance",
+   "aliases": [
+    "Leodegan",
+    "Leodogran",
+    "Leodegraunce",
+    "King Leodegrance"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ban",
+   "aliases": [
+    "Ban of Benwick",
+    "Ban of Benoic",
+    "King Ban"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pelles",
+   "aliases": [
+    "King Pelles"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pellam",
+   "aliases": [
+    "King Pellam"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Meleagant",
+   "aliases": [
+    "Meliagaunce",
+    "Meliagrance",
+    "Melwas",
+    "Meliagant",
+    "Sir Meleagant",
+    "Sir Meliagaunce",
+    "Sir Meliagrance",
+    "Sir Melwas",
+    "Sir Meliagant"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pelleas",
+   "aliases": [
+    "Sir Pelleas"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ettard",
+   "aliases": [
+    "Ettarre",
+    "Lady Ettard",
+    "Dame Ettard"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Laudine",
+   "aliases": [
+    "Lady of the Fountain",
+    "Queen Laudine",
+    "Lady Laudine",
+    "Dame Laudine"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lunete",
+   "aliases": [
+    "Luned",
+    "Lunet",
+    "Lady Lunete",
+    "Dame Lunete"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Blanchefleur",
+   "aliases": [
+    "Blancheflor",
+    "Lady Blanchefleur",
+    "Dame Blanchefleur"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Brangaine",
+   "aliases": [
+    "Brangane",
+    "Brangwain",
+    "Brangien",
+    "Bragnae",
+    "Lady Brangaine",
+    "Dame Brangaine"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Morholt",
+   "aliases": [
+    "Marhaus",
+    "Morold",
+    "Marhalt",
+    "Sir Morholt",
+    "Sir Marhaus",
+    "Sir Morold",
+    "Sir Marhalt"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Isolde of the White Hands",
+   "aliases": [
+    "Iseult of the White Hands",
+    "Isolde Blanchemains",
+    "Isoud la Blanche Mains",
+    "Iseult Blanchemains",
+    "Iseut aux Blanches Mains"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ironside",
+   "aliases": [
+    "Red Knight of the Red Lands",
+    "Red Knight",
+    "Red Knight of the Red Launds",
+    "Sir Ironside",
+    "Sir Red Knight of the Red Lands",
+    "Sir Red Knight",
+    "Sir Red Knight of the Red Launds"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Breunor",
+   "aliases": [
+    "La Cote Male Taile",
+    "Breunor le Noir",
+    "Sir Breunor",
+    "Sir La Cote Male Taile",
+    "Sir Breunor le Noir"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gringamore",
+   "aliases": [
+    "Sir Gringamore"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Turquine",
+   "aliases": [
+    "Tarquin",
+    "Sir Turquine",
+    "Sir Tarquin"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tor",
+   "aliases": [
+    "Torre",
+    "Sir Tor",
+    "Sir Torre"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Aglovale",
+   "aliases": [
+    "Sir Aglovale"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Joseph of Arimathea",
+   "tier": 4,
+   "lore": "In legend he brought the Grail to Britain, and his staff, planted at Glastonbury, became a thorn that flowers at Christmas."
+  },
+  {
+   "answer": "Aurelius Ambrosius",
+   "aliases": [
+    "Ambrosius Aurelianus",
+    "Ambrosius",
+    "Emrys Wledig"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Taliesin",
+   "aliases": [
+    "Gwion Bach",
+    "Gwion"
+   ],
+   "tier": 4,
+   "lore": "A Welsh bard who began as a servant boy. Three drops of a witch's brew made him wise, and he was reborn from the witch herself."
+  },
+  {
+   "answer": "Culhwch",
+   "aliases": [
+    "Kilhwch"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Olwen",
+   "aliases": [
+    "Lady Olwen",
+    "Dame Olwen"
+   ],
+   "tier": 4,
+   "lore": "White flowers sprang up wherever she walked. Her name means 'white footprint'."
+  },
+  {
+   "answer": "Ysbaddaden",
+   "aliases": [
+    "Ysbaddaden Pencawr",
+    "Chief Giant"
+   ],
+   "tier": 4,
+   "lore": "A giant whose eyelids had to be propped open with forks. He set Culhwch about forty impossible tasks."
+  },
+  {
+   "answer": "Mabon",
+   "aliases": [
+    "Mabon ap Modron"
+   ],
+   "tier": 4,
+   "lore": "Stolen from his mother at three nights old and imprisoned so long that only the oldest animals in the world knew where."
+  },
+  {
+   "answer": "Amfortas",
+   "aliases": [
+    "Anfortas",
+    "King Amfortas"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kundry",
+   "aliases": [
+    "Cundrie"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Klingsor",
+   "aliases": [
+    "Clinschor"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gurnemanz",
+   "aliases": [
+    "Gornemant",
+    "Sir Gurnemanz",
+    "Gornemant de Goort",
+    "Gornemant de Gohort",
+    "Sir Gornemant",
+    "Sir Gornemant de Goort",
+    "Sir Gornemant de Gohort"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lohengrin",
+   "aliases": [
+    "Swan Knight",
+    "Knight of the Swan",
+    "Sir Lohengrin",
+    "Sir Swan Knight"
+   ],
+   "tier": 4,
+   "lore": "The Swan Knight, Parzival's son, who must leave his bride the moment she asks his name."
+  },
+  {
+   "answer": "Dame Ragnell",
+   "aliases": [
+    "Ragnell",
+    "Lady Ragnell",
+    "Loathly Lady"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tim the Enchanter",
+   "aliases": [
+    "Tim"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Killer Rabbit",
+   "aliases": [
+    "Rabbit of Caerbannog",
+    "Killer Rabbit of Caerbannog",
+    "Killer Bunny"
+   ],
+   "tier": 4,
+   "lore": "The Rabbit of Caerbannog, from Monty Python. It took the Holy Hand Grenade of Antioch to stop it."
+  },
+  {
+   "answer": "Gaius",
+   "tier": 4
+  },
+  {
+   "answer": "Kilgharrah",
+   "aliases": [
+    "Great Dragon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lady Bertilak",
+   "aliases": [
+    "Lady of Hautdesert"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lyonesse",
+   "aliases": [
+    "Dame Lyonesse",
+    "Lyonors",
+    "Lionesse",
+    "Lady Lyonesse"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Griflet",
+   "aliases": [
+    "Girflet",
+    "Gifflet",
+    "Sir Griflet",
+    "Sir Girflet",
+    "Sir Gifflet"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Red Dragon",
+   "aliases": [
+    "Y Ddraig Goch",
+    "Dragon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Meliodas",
+   "aliases": [
+    "King Meliodas"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Patsy",
+   "tier": 4
+  },
+  {
+   "answer": "Bridgekeeper",
+   "aliases": [
+    "Keeper of the Bridge of Death",
+    "Old Man from Scene 24"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "French Taunter",
+   "tier": 4
+  },
+  {
+   "answer": "Dennis",
+   "aliases": [
+    "Dennis the Peasant"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Balinor",
+   "tier": 4
+  },
+  {
+   "answer": "Freya",
+   "tier": 4
+  },
+  {
+   "answer": "Brother Maynard",
+   "aliases": [
+    "Maynard"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lanval",
+   "aliases": [
+    "Launfal",
+    "Sir Lanval",
+    "Sir Launfal"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cador",
+   "aliases": [
+    "King Cador"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hoel",
+   "aliases": [
+    "King Hoel"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ryence",
+   "aliases": [
+    "Rience",
+    "Rions",
+    "King Ryence"
+   ],
+   "tier": 5,
+   "lore": "A king who demanded Arthur's beard to trim his cloak, which already bore the beards of eleven kings."
+  },
+  {
+   "answer": "Claudas",
+   "aliases": [
+    "King Claudas"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bagdemagus",
+   "aliases": [
+    "Bademagu",
+    "King Bagdemagus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Constantine",
+   "aliases": [
+    "King Constantine"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lucius Tiberius",
+   "aliases": [
+    "Lucius"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hengist",
+   "tier": 5
+  },
+  {
+   "answer": "Horsa",
+   "tier": 5
+  },
+  {
+   "answer": "Rowena",
+   "aliases": [
+    "Renwein"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vortimer",
+   "tier": 5
+  },
+  {
+   "answer": "Carados",
+   "aliases": [
+    "Sir Carados"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Persant",
+   "aliases": [
+    "Sir Persant"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pertolepe",
+   "aliases": [
+    "Sir Pertolepe"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Priamus",
+   "aliases": [
+    "Sir Priamus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Safir",
+   "aliases": [
+    "Sir Safir"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Segwarides",
+   "aliases": [
+    "Sir Segwarides"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mador de la Porte",
+   "aliases": [
+    "Mador",
+    "Sir Mador de la Porte",
+    "Sir Mador"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Patrise",
+   "aliases": [
+    "Sir Patrise"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pinel",
+   "aliases": [
+    "Sir Pinel"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Brastias",
+   "aliases": [
+    "Sir Brastias"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ulfius",
+   "aliases": [
+    "Sir Ulfius"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Urry",
+   "aliases": [
+    "Sir Urry"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lavaine",
+   "aliases": [
+    "Sir Lavaine"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bernard of Astolat",
+   "tier": 5
+  },
+  {
+   "answer": "Garlon",
+   "aliases": [
+    "Sir Garlon"
+   ],
+   "tier": 5,
+   "lore": "A knight who rode invisible, striking others down unseen, until Balin killed him at his brother's feast."
+  },
+  {
+   "answer": "Hellawes",
+   "aliases": [
+    "Lady Hellawes",
+    "Dame Hellawes"
+   ],
+   "tier": 5,
+   "lore": "A sorceress who loved Lancelot. Unable to win him alive, she hoped to keep his body instead."
+  },
+  {
+   "answer": "Brisen",
+   "aliases": [
+    "Lady Brisen",
+    "Dame Brisen"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dindrane",
+   "aliases": [
+    "Lady Dindrane",
+    "Dame Dindrane"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nascien",
+   "tier": 5
+  },
+  {
+   "answer": "Evalach",
+   "aliases": [
+    "Mordrains"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Josephus",
+   "tier": 5
+  },
+  {
+   "answer": "Bron",
+   "aliases": [
+    "Hebron"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Alain",
+   "aliases": [
+    "Alain le Gros"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Titurel",
+   "aliases": [
+    "King Titurel"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sigune",
+   "aliases": [
+    "Lady Sigune",
+    "Dame Sigune"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Repanse de Schoye",
+   "aliases": [
+    "Repanse"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gahmuret",
+   "tier": 5
+  },
+  {
+   "answer": "Herzeloyde",
+   "tier": 5
+  },
+  {
+   "answer": "Trevrizent",
+   "tier": 5
+  },
+  {
+   "answer": "Condwiramurs",
+   "tier": 5
+  },
+  {
+   "answer": "Elsa",
+   "aliases": [
+    "Elsa of Brabant",
+    "Lady Elsa",
+    "Dame Elsa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Governal",
+   "aliases": [
+    "Gorvenal",
+    "Kurwenal",
+    "Kurvenal",
+    "Gouvernail"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kaherdin",
+   "aliases": [
+    "Kehydius"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Andret",
+   "tier": 5
+  },
+  {
+   "answer": "Frocin",
+   "tier": 5
+  },
+  {
+   "answer": "Rivalin",
+   "tier": 5
+  },
+  {
+   "answer": "Calogrenant",
+   "aliases": [
+    "Sir Calogrenant",
+    "Colgrevance",
+    "Sir Colgrevance"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Esclados",
+   "aliases": [
+    "Esclados the Red",
+    "Sir Esclados",
+    "Sir Esclados the Red"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mabonagrain",
+   "tier": 5
+  },
+  {
+   "answer": "Cligès",
+   "aliases": [
+    "Sir Cligès"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fenice",
+   "tier": 5
+  },
+  {
+   "answer": "Soredamors",
+   "tier": 5
+  },
+  {
+   "answer": "Yder",
+   "aliases": [
+    "Sir Yder"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dodinel",
+   "aliases": [
+    "Sir Dodinel"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bleoberis",
+   "aliases": [
+    "Sir Bleoberis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Blamore",
+   "aliases": [
+    "Sir Blamore"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Twrch Trwyth",
+   "aliases": [
+    "Troynt"
+   ],
+   "tier": 5,
+   "lore": "A king turned into a giant boar, with a comb, a razor and shears between his ears for Arthur's men to snatch."
+  },
+  {
+   "answer": "Rhonabwy",
+   "tier": 5
+  },
+  {
+   "answer": "Gwyn ap Nudd",
+   "aliases": [
+    "Gwyn"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Menw",
+   "tier": 5
+  },
+  {
+   "answer": "Gwrhyr",
+   "tier": 5
+  },
+  {
+   "answer": "Llacheu",
+   "aliases": [
+    "Loholt"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gwydre",
+   "tier": 5
+  },
+  {
+   "answer": "Morfran",
+   "tier": 5,
+   "lore": "So ugly, say the Welsh tales, that no one at Camlann dared strike him. They took him for a devil."
+  },
+  {
+   "answer": "Sandde Angel-face",
+   "tier": 5
+  },
+  {
+   "answer": "Custennin",
+   "tier": 5
+  },
+  {
+   "answer": "Llamrei",
+   "tier": 5
+  },
+  {
+   "answer": "Gringolet",
+   "aliases": [
+    "Guingalet",
+    "Keincaled"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Blaise",
+   "tier": 5
+  },
+  {
+   "answer": "Ganieda",
+   "aliases": [
+    "Gwenddydd"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gwendoloena",
+   "aliases": [
+    "Gwendolena"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Borre",
+   "aliases": [
+    "Bohart"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lohot",
+   "tier": 5
+  },
+  {
+   "answer": "Aithusa",
+   "tier": 5
+  },
+  {
+   "answer": "Hunith",
+   "tier": 5
+  },
+  {
+   "answer": "Leon",
+   "aliases": [
+    "Sir Leon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Elyan",
+   "aliases": [
+    "Elyan the White",
+    "Sir Elyan",
+    "Sir Elyan the White"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Grummore",
+   "aliases": [
+    "Grummore Grummursum",
+    "Grummor Grummorson",
+    "Sir Grummore",
+    "Sir Grummore Grummursum",
+    "Sir Grummor Grummorson"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hank Morgan",
+   "aliases": [
+    "Connecticut Yankee",
+    "The Boss"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sandy",
+   "aliases": [
+    "Alisande"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Clarence",
+   "tier": 5
+  },
+  {
+   "answer": "Roger the Shrubber",
+   "tier": 5
+  },
+  {
+   "answer": "Zoot",
+   "tier": 5
+  },
+  {
+   "answer": "Prince Herbert",
+   "aliases": [
+    "Herbert"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Concorde",
+   "tier": 5
+  },
+  {
+   "answer": "Sir Not-appearing-in-this-film",
+   "tier": 5
+  },
+  {
+   "answer": "White Dragon",
+   "tier": 5
+  },
+  {
+   "answer": "Derfel",
+   "aliases": [
+    "Derfel Gadarn",
+    "Derfel Cadarn"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Galapas",
+   "tier": 5
+  },
+  {
+   "answer": "Lailoken",
+   "tier": 5
+  },
+  {
+   "answer": "Robin Wood",
+   "tier": 5
+  },
+  {
+   "answer": "Hob",
+   "tier": 5
+  },
+  {
+   "answer": "Uncle Dap",
+   "tier": 5
+  },
+  {
+   "answer": "Tom of Warwick",
+   "tier": 5
+  },
+  {
+   "answer": "Yniol",
+   "tier": 5
+  },
+  {
+   "answer": "Edyrn",
+   "tier": 5
+  },
+  {
+   "answer": "Doorm",
+   "aliases": [
+    "Earl Doorm"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Limours",
+   "aliases": [
+    "Earl Limours"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gloriana",
+   "aliases": [
+    "Faerie Queene",
+    "Faerie Queen"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Timias",
+   "tier": 5
+  },
+  {
+   "answer": "Gingalain",
+   "aliases": [
+    "Guinglain",
+    "Fair Unknown",
+    "Le Bel Inconnu",
+    "Libeaus Desconus",
+    "Lybeaus Desconus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gromer Somer Joure",
+   "aliases": [
+    "Gromer",
+    "Sir Gromer Somer Joure",
+    "Sir Gromer"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Escanor",
+   "tier": 5
+  },
+  {
+   "answer": "Belacane",
+   "aliases": [
+    "Belakane"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Orgeluse",
+   "tier": 5
+  },
+  {
+   "answer": "Schionatulander",
+   "tier": 5
+  },
+  {
+   "answer": "Gramoflanz",
+   "tier": 5
+  },
+  {
+   "answer": "Jeschute",
+   "tier": 5
+  },
+  {
+   "answer": "Orilus",
+   "tier": 5
+  },
+  {
+   "answer": "Cunneware",
+   "tier": 5
+  },
+  {
+   "answer": "Telramund",
+   "aliases": [
+    "Friedrich von Telramund"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ortrud",
+   "tier": 5
+  },
+  {
+   "answer": "Melot",
+   "tier": 5
+  },
+  {
+   "answer": "Rual",
+   "aliases": [
+    "Rual li Foitenant"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Modron",
+   "tier": 5
+  },
+  {
+   "answer": "Iddawg",
+   "tier": 5
+  },
+  {
+   "answer": "Glewlwyd Gafaelfawr",
+   "aliases": [
+    "Glewlwyd"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kilydd",
+   "aliases": [
+    "Cilydd"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Goleuddydd",
+   "tier": 5
+  },
+  {
+   "answer": "Goreu",
+   "tier": 5
+  },
+  {
+   "answer": "Manawydan",
+   "aliases": [
+    "Manawyddan",
+    "Manawydan fab Llyr"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ceridwen",
+   "aliases": [
+    "Cerridwen"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Elffin",
+   "aliases": [
+    "Elphin"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Breuse Saunce Pite",
+   "aliases": [
+    "Breuse sans Pitie",
+    "Breunis sans Pitie",
+    "Breunis Saunce Pite",
+    "Breuse",
+    "Sir Breuse Saunce Pite",
+    "Sir Breuse sans Pitie",
+    "Sir Breunis sans Pitie",
+    "Sir Breunis Saunce Pite",
+    "Sir Breuse"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dinas",
+   "aliases": [
+    "Dinas the Seneschal",
+    "Sir Dinas",
+    "Sir Dinas the Seneschal"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Anguish",
+   "aliases": [
+    "King Anguish",
+    "Anguish of Ireland"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nentres",
+   "aliases": [
+    "King Nentres"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Meliot de Logres",
+   "aliases": [
+    "Meliot",
+    "Sir Meliot de Logres",
+    "Sir Meliot"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Alisander le Orphelin",
+   "aliases": [
+    "Alisander",
+    "Sir Alisander le Orphelin",
+    "Sir Alisander"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Perimones",
+   "aliases": [
+    "Sir Perimones"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dubricius",
+   "aliases": [
+    "Dubric",
+    "Dyfrig",
+    "Saint Dubricius"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gildas",
+   "aliases": [
+    "Saint Gildas"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hueil",
+   "aliases": [
+    "Huail"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cerdic",
+   "tier": 5
+  },
+  {
+   "answer": "Colgrin",
+   "tier": 5
+  },
+  {
+   "answer": "Cheldric",
+   "tier": 5
+  },
+  {
+   "answer": "Aleta",
+   "aliases": [
+    "Queen Aleta"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cenred",
+   "aliases": [
+    "King Cenred"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mithian",
+   "aliases": [
+    "Princess Mithian"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Annis",
+   "aliases": [
+    "Queen Annis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Alator",
+   "tier": 5
+  },
+  {
+   "answer": "Kayley",
+   "tier": 5
+  },
+  {
+   "answer": "Ruber",
+   "tier": 5
+  },
+  {
+   "answer": "Garrett",
+   "tier": 5
+  },
+  {
+   "answer": "Dingo",
+   "tier": 5
+  },
+  {
+   "answer": "Black Beast of Aaargh",
+   "aliases": [
+    "Legendary Black Beast of Aaargh",
+    "Black Beast of Arrrghhh",
+    "Black Beast"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Historian",
+   "aliases": [
+    "Famous Historian"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "King of Swamp Castle",
+   "aliases": [
+    "Swamp Castle King"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Not Dead Fred",
+   "tier": 5
+  },
+  {
+   "answer": "Cabal",
+   "aliases": [
+    "Cafall",
+    "Cavall"
+   ],
+   "tier": 6,
+   "lore": "Arthur's hound. Legend says he left a paw print in a stone while hunting a giant boar, and the stone came back whenever it was taken."
+  },
+  {
+   "answer": "Amr",
+   "aliases": [
+    "Anir",
+    "Amhar"
+   ],
+   "tier": 6,
+   "lore": "Arthur's son, killed by Arthur himself, say the old tales. His grave by a spring in Herefordshire never measured the same twice."
+  },
+  {
+   "answer": "Feirefiz",
+   "aliases": [
+    "Feirefis",
+    "Sir Feirefiz",
+    "Sir Feirefis"
+   ],
+   "tier": 6,
+   "lore": "Parzival's half-brother, whose skin was patched black and white like a magpie's. The two fought before they knew each other."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Excalibur",
+   "aliases": [
+    "Caliburn",
+    "Caledfwlch",
+    "Sword in the Stone",
+    "Clarent"
+   ],
+   "reason": "Arthur's sword, not a character."
+  },
+  {
+   "answer": "Camelot",
+   "aliases": [
+    "Avalon",
+    "Tintagel",
+    "Glastonbury",
+    "Camlann",
+    "Caerleon",
+    "Carbonek",
+    "Corbenic",
+    "Astolat",
+    "Shalott"
+   ],
+   "reason": "A place, not a character."
+  },
+  {
+   "answer": "Thomas Malory",
+   "aliases": [
+    "Malory"
+   ],
+   "reason": "He wrote the legends down, probably in prison, but he isn't in them."
+  },
+  {
+   "answer": "Robin Hood",
+   "aliases": [
+    "Maid Marian",
+    "Little John",
+    "Friar Tuck"
+   ],
+   "reason": "Another legend, from Sherwood rather than Camelot."
+  },
+  {
+   "answer": "Beowulf",
+   "aliases": [
+    "Grendel",
+    "Siegfried",
+    "Roland",
+    "Charlemagne",
+    "El Cid"
+   ],
+   "reason": "From a different legend."
+  },
+  {
+   "answer": "Saint George",
+   "reason": "England's patron saint, from a different legend."
+  },
+  {
+   "answer": "Gandalf",
+   "reason": "Tolkien's wizard, though he owes Merlin a debt."
+  },
+  {
+   "answer": "Cthulhu",
+   "reason": "A monster from H. P. Lovecraft's stories. It never sat at the Round Table."
+  },
+  {
+   "answer": "Holy Grail",
+   "aliases": [
+    "The Grail",
+    "Round Table",
+    "Carnwennan",
+    "Rhongomyniad",
+    "Prydwen",
+    "Holy Hand Grenade",
+    "Siege Perilous"
+   ],
+   "reason": "An object, not a character."
+  },
+  {
+   "answer": "Geoffrey of Monmouth",
+   "aliases": [
+    "Geoffrey",
+    "Chrétien de Troyes",
+    "Chretien",
+    "Tennyson",
+    "Alfred Tennyson",
+    "Lord Tennyson",
+    "T. H. White",
+    "Wace",
+    "Layamon",
+    "Wolfram von Eschenbach",
+    "Wolfram",
+    "Mark Twain",
+    "Nennius",
+    "Richard Wagner",
+    "Wagner",
+    "Marie de France",
+    "Robert de Boron",
+    "Gottfried von Strassburg",
+    "Hartmann von Aue",
+    "Edmund Spenser",
+    "Spenser",
+    "John Steinbeck",
+    "Steinbeck",
+    "Mary Stewart",
+    "Bernard Cornwell",
+    "Monty Python"
+   ],
+   "reason": "A writer who told the tales, not a character in them."
+  },
+  {
+   "answer": "Dumbledore",
+   "reason": "Harry Potter's headmaster, though he owes Merlin a debt."
+  },
+  {
+   "answer": "King Lear",
+   "aliases": [
+    "Lear",
+    "Leir",
+    "Brutus of Troy",
+    "Cymbeline",
+    "Cordelia",
+    "Bladud",
+    "Locrinus",
+    "Sabrina",
+    "Gorboduc"
+   ],
+   "reason": "From Geoffrey of Monmouth's history, but long before Arthur."
+  },
+  {
+   "answer": "Knights of the Round Table",
+   "aliases": [
+    "Round Table Knights"
+   ],
+   "reason": "Which knight? Name one."
+  }
+ ],
+ "section": "World"
+}

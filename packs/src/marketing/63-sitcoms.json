@@ -1,0 +1,2730 @@
+{
+ "id": "marketing-sitcoms",
+ "text": "Name a TV sitcom.",
+ "category": "culture",
+ "flavor": "Laugh tracks echo strangely underwater. The deep has watched every rerun, waiting for its spin-off.",
+ "rules": "Any situation comedy made for television, from anywhere, by its title.",
+ "answers": [
+  {
+   "answer": "Friends",
+   "aliases": [
+    "Freinds"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Simpsons",
+   "tier": 1
+  },
+  {
+   "answer": "Seinfeld",
+   "aliases": [
+    "Seinfield",
+    "Sienfeld"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Office",
+   "aliases": [
+    "The Office US",
+    "The Office UK",
+    "US Office",
+    "UK Office"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fawlty Towers",
+   "tier": 1
+  },
+  {
+   "answer": "Mr. Bean",
+   "aliases": [
+    "Mister Bean"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Big Bang Theory",
+   "aliases": [
+    "TBBT",
+    "Big Bang"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Modern Family",
+   "tier": 1
+  },
+  {
+   "answer": "How I Met Your Mother",
+   "aliases": [
+    "HIMYM",
+    "How I Met Ur Mother"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Frasier",
+   "aliases": [
+    "Fraiser",
+    "Frazier"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cheers",
+   "tier": 2
+  },
+  {
+   "answer": "Parks and Recreation",
+   "aliases": [
+    "Parks and Rec"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brooklyn Nine-Nine",
+   "aliases": [
+    "B99"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Arrested Development",
+   "tier": 2
+  },
+  {
+   "answer": "Curb Your Enthusiasm",
+   "aliases": [
+    "Curb",
+    "Curb Your Enthusiam"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "It's Always Sunny in Philadelphia",
+   "aliases": [
+    "Always Sunny",
+    "It's Always Sunny",
+    "Sunny"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blackadder",
+   "aliases": [
+    "Blackadder Goes Forth",
+    "Blackadder II",
+    "Blackadder the Third"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Only Fools and Horses",
+   "tier": 2
+  },
+  {
+   "answer": "Father Ted",
+   "tier": 2
+  },
+  {
+   "answer": "The IT Crowd",
+   "tier": 2
+  },
+  {
+   "answer": "Peep Show",
+   "tier": 2
+  },
+  {
+   "answer": "Gavin & Stacey",
+   "tier": 2
+  },
+  {
+   "answer": "Kath & Kim",
+   "tier": 2
+  },
+  {
+   "answer": "Mother and Son",
+   "tier": 2
+  },
+  {
+   "answer": "Upper Middle Bogan",
+   "tier": 2
+  },
+  {
+   "answer": "Utopia",
+   "tier": 2
+  },
+  {
+   "answer": "Schitt's Creek",
+   "aliases": [
+    "Schitt Creek"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ted Lasso",
+   "tier": 2
+  },
+  {
+   "answer": "Community",
+   "tier": 2
+  },
+  {
+   "answer": "Scrubs",
+   "tier": 2
+  },
+  {
+   "answer": "30 Rock",
+   "tier": 2
+  },
+  {
+   "answer": "Two and a Half Men",
+   "tier": 2
+  },
+  {
+   "answer": "That '70s Show",
+   "aliases": [
+    "That Seventies Show"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Malcolm in the Middle",
+   "tier": 2
+  },
+  {
+   "answer": "Everybody Loves Raymond",
+   "tier": 2
+  },
+  {
+   "answer": "The Fresh Prince of Bel-Air",
+   "aliases": [
+    "Fresh Prince"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Family Guy",
+   "tier": 2
+  },
+  {
+   "answer": "South Park",
+   "tier": 2
+  },
+  {
+   "answer": "Futurama",
+   "tier": 2
+  },
+  {
+   "answer": "King of the Hill",
+   "tier": 2
+  },
+  {
+   "answer": "Bob's Burgers",
+   "tier": 2
+  },
+  {
+   "answer": "Rick and Morty",
+   "tier": 2
+  },
+  {
+   "answer": "New Girl",
+   "tier": 2
+  },
+  {
+   "answer": "The Good Place",
+   "tier": 2
+  },
+  {
+   "answer": "What We Do in the Shadows",
+   "aliases": [
+    "WWDITS"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Abbott Elementary",
+   "tier": 2
+  },
+  {
+   "answer": "Veep",
+   "tier": 2
+  },
+  {
+   "answer": "Silicon Valley",
+   "tier": 2
+  },
+  {
+   "answer": "Superstore",
+   "tier": 2
+  },
+  {
+   "answer": "Young Sheldon",
+   "tier": 3
+  },
+  {
+   "answer": "The Golden Girls",
+   "tier": 3
+  },
+  {
+   "answer": "I Love Lucy",
+   "tier": 3
+  },
+  {
+   "answer": "M*A*S*H",
+   "tier": 3
+  },
+  {
+   "answer": "Happy Days",
+   "tier": 3
+  },
+  {
+   "answer": "Taxi",
+   "tier": 3
+  },
+  {
+   "answer": "The Brady Bunch",
+   "tier": 3
+  },
+  {
+   "answer": "Gilligan's Island",
+   "tier": 3
+  },
+  {
+   "answer": "The Addams Family",
+   "tier": 3
+  },
+  {
+   "answer": "The Munsters",
+   "tier": 3
+  },
+  {
+   "answer": "Bewitched",
+   "tier": 3
+  },
+  {
+   "answer": "I Dream of Jeannie",
+   "tier": 3
+  },
+  {
+   "answer": "Full House",
+   "tier": 3
+  },
+  {
+   "answer": "Roseanne",
+   "aliases": [
+    "The Conners"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Home Improvement",
+   "tier": 3
+  },
+  {
+   "answer": "Married... with Children",
+   "tier": 3
+  },
+  {
+   "answer": "The Cosby Show",
+   "tier": 3
+  },
+  {
+   "answer": "Will & Grace",
+   "tier": 3
+  },
+  {
+   "answer": "Sex and the City",
+   "tier": 3
+  },
+  {
+   "answer": "Absolutely Fabulous",
+   "aliases": [
+    "Ab Fab"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Red Dwarf",
+   "tier": 3
+  },
+  {
+   "answer": "The Young Ones",
+   "tier": 3
+  },
+  {
+   "answer": "Yes Minister",
+   "aliases": [
+    "Yes, Prime Minister",
+    "Yes Minster"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dad's Army",
+   "tier": 3
+  },
+  {
+   "answer": "Are You Being Served?",
+   "tier": 3
+  },
+  {
+   "answer": "Keeping Up Appearances",
+   "tier": 3
+  },
+  {
+   "answer": "One Foot in the Grave",
+   "tier": 3
+  },
+  {
+   "answer": "Porridge",
+   "tier": 3
+  },
+  {
+   "answer": "Steptoe and Son",
+   "tier": 3
+  },
+  {
+   "answer": "The Vicar of Dibley",
+   "tier": 3
+  },
+  {
+   "answer": "The Inbetweeners",
+   "tier": 3
+  },
+  {
+   "answer": "Miranda",
+   "tier": 3
+  },
+  {
+   "answer": "Ghosts",
+   "tier": 3
+  },
+  {
+   "answer": "Derry Girls",
+   "tier": 3
+  },
+  {
+   "answer": "Fleabag",
+   "tier": 3
+  },
+  {
+   "answer": "Spaced",
+   "tier": 3
+  },
+  {
+   "answer": "Black Books",
+   "tier": 3
+  },
+  {
+   "answer": "Men Behaving Badly",
+   "tier": 3
+  },
+  {
+   "answer": "Phoenix Nights",
+   "tier": 3
+  },
+  {
+   "answer": "The Royle Family",
+   "tier": 3
+  },
+  {
+   "answer": "Mrs Brown's Boys",
+   "tier": 3
+  },
+  {
+   "answer": "Still Game",
+   "tier": 3
+  },
+  {
+   "answer": "Rab C. Nesbitt",
+   "tier": 3
+  },
+  {
+   "answer": "Kingswood Country",
+   "tier": 3
+  },
+  {
+   "answer": "Hey Dad..!",
+   "tier": 3
+  },
+  {
+   "answer": "Frontline",
+   "tier": 3
+  },
+  {
+   "answer": "Housos",
+   "tier": 3
+  },
+  {
+   "answer": "Fat Pizza",
+   "tier": 3
+  },
+  {
+   "answer": "Summer Heights High",
+   "tier": 3
+  },
+  {
+   "answer": "We Can Be Heroes",
+   "tier": 3
+  },
+  {
+   "answer": "Angry Boys",
+   "tier": 3
+  },
+  {
+   "answer": "Ja'mie: Private School Girl",
+   "aliases": [
+    "Ja'mie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Please Like Me",
+   "tier": 3
+  },
+  {
+   "answer": "Rosehaven",
+   "tier": 3
+  },
+  {
+   "answer": "Colin from Accounts",
+   "tier": 3
+  },
+  {
+   "answer": "Stath Lets Flats",
+   "tier": 3
+  },
+  {
+   "answer": "Flight of the Conchords",
+   "tier": 3
+  },
+  {
+   "answer": "Wellington Paranormal",
+   "tier": 3
+  },
+  {
+   "answer": "Bro'Town",
+   "tier": 3
+  },
+  {
+   "answer": "The Thick of It",
+   "tier": 3
+  },
+  {
+   "answer": "The Larry Sanders Show",
+   "tier": 4
+  },
+  {
+   "answer": "Atlanta",
+   "tier": 4
+  },
+  {
+   "answer": "Insecure",
+   "tier": 4
+  },
+  {
+   "answer": "Black-ish",
+   "aliases": [
+    "Grown-ish",
+    "Mixed-ish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Everybody Hates Chris",
+   "tier": 4
+  },
+  {
+   "answer": "Fresh Off the Boat",
+   "tier": 4
+  },
+  {
+   "answer": "Kim's Convenience",
+   "tier": 4
+  },
+  {
+   "answer": "Corner Gas",
+   "tier": 4
+  },
+  {
+   "answer": "Letterkenny",
+   "tier": 4
+  },
+  {
+   "answer": "The Middle",
+   "tier": 4
+  },
+  {
+   "answer": "Last Man Standing",
+   "tier": 4
+  },
+  {
+   "answer": "Mom",
+   "tier": 4
+  },
+  {
+   "answer": "2 Broke Girls",
+   "aliases": [
+    "Two Broke Girls"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The King of Queens",
+   "tier": 4
+  },
+  {
+   "answer": "Becker",
+   "tier": 4
+  },
+  {
+   "answer": "Wings",
+   "tier": 4
+  },
+  {
+   "answer": "Night Court",
+   "tier": 4
+  },
+  {
+   "answer": "Mork & Mindy",
+   "aliases": [
+    "Mork n Mindy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Laverne & Shirley",
+   "tier": 4
+  },
+  {
+   "answer": "Three's Company",
+   "tier": 4
+  },
+  {
+   "answer": "Diff'rent Strokes",
+   "aliases": [
+    "Different Strokes"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Family Ties",
+   "tier": 4
+  },
+  {
+   "answer": "Who's the Boss?",
+   "tier": 4
+  },
+  {
+   "answer": "Growing Pains",
+   "tier": 4
+  },
+  {
+   "answer": "Saved by the Bell",
+   "tier": 4
+  },
+  {
+   "answer": "Boy Meets World",
+   "tier": 4
+  },
+  {
+   "answer": "Sabrina the Teenage Witch",
+   "tier": 4
+  },
+  {
+   "answer": "Hannah Montana",
+   "tier": 4
+  },
+  {
+   "answer": "iCarly",
+   "tier": 4
+  },
+  {
+   "answer": "Drake & Josh",
+   "tier": 4
+  },
+  {
+   "answer": "Outnumbered",
+   "tier": 4
+  },
+  {
+   "answer": "Not Going Out",
+   "tier": 4
+  },
+  {
+   "answer": "Brassic",
+   "tier": 4
+  },
+  {
+   "answer": "Detectorists",
+   "tier": 4
+  },
+  {
+   "answer": "Car Share",
+   "aliases": [
+    "Peter Kay's Car Share"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Toast of London",
+   "tier": 4
+  },
+  {
+   "answer": "Extras",
+   "tier": 4
+  },
+  {
+   "answer": "After Life",
+   "tier": 4
+  },
+  {
+   "answer": "Lead Balloon",
+   "tier": 4
+  },
+  {
+   "answer": "Benidorm",
+   "tier": 4
+  },
+  {
+   "answer": "Hi-de-Hi!",
+   "tier": 4
+  },
+  {
+   "answer": "'Allo 'Allo!",
+   "tier": 4
+  },
+  {
+   "answer": "Rising Damp",
+   "tier": 4
+  },
+  {
+   "answer": "The Good Life",
+   "tier": 4
+  },
+  {
+   "answer": "Open All Hours",
+   "tier": 4
+  },
+  {
+   "answer": "Last of the Summer Wine",
+   "tier": 4
+  },
+  {
+   "answer": "Bottom",
+   "tier": 4
+  },
+  {
+   "answer": "The Thin Blue Line",
+   "tier": 4
+  },
+  {
+   "answer": "Drop the Dead Donkey",
+   "tier": 4
+  },
+  {
+   "answer": "The New Statesman",
+   "tier": 4
+  },
+  {
+   "answer": "Waiting for God",
+   "tier": 4
+  },
+  {
+   "answer": "Birds of a Feather",
+   "tier": 4
+  },
+  {
+   "answer": "Goodnight Sweetheart",
+   "tier": 4
+  },
+  {
+   "answer": "2point4 Children",
+   "aliases": [
+    "2.4 Children",
+    "Two Point Four Children"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "My Family",
+   "tier": 4
+  },
+  {
+   "answer": "Two Pints of Lager and a Packet of Crisps",
+   "tier": 4
+  },
+  {
+   "answer": "Him & Her",
+   "tier": 4
+  },
+  {
+   "answer": "Friday Night Dinner",
+   "tier": 4
+  },
+  {
+   "answer": "Plebs",
+   "tier": 4
+  },
+  {
+   "answer": "Hancock's Half Hour",
+   "aliases": [
+    "Hancock"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Phil Silvers Show",
+   "aliases": [
+    "Sergeant Bilko",
+    "Bilko"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Honeymooners",
+   "tier": 5
+  },
+  {
+   "answer": "The Dick Van Dyke Show",
+   "tier": 5
+  },
+  {
+   "answer": "Get Smart",
+   "tier": 5
+  },
+  {
+   "answer": "The Beverly Hillbillies",
+   "tier": 5
+  },
+  {
+   "answer": "Green Acres",
+   "tier": 5
+  },
+  {
+   "answer": "Hogan's Heroes",
+   "tier": 5
+  },
+  {
+   "answer": "F Troop",
+   "tier": 5
+  },
+  {
+   "answer": "Car 54, Where Are You?",
+   "tier": 5
+  },
+  {
+   "answer": "Mister Ed",
+   "aliases": [
+    "Mr Ed"
+   ],
+   "tier": 6,
+   "lore": "A 1960s sitcom about a talking horse. To make him move his lips, his trainers are said to have used peanut butter."
+  },
+  {
+   "answer": "Unbreakable Kimmy Schmidt",
+   "tier": 2,
+   "aliases": [
+    "Kimmy Schmidt"
+   ]
+  },
+  {
+   "answer": "The Mindy Project",
+   "tier": 2
+  },
+  {
+   "answer": "Happy Endings",
+   "tier": 2
+  },
+  {
+   "answer": "Don't Trust the B---- in Apartment 23",
+   "tier": 2,
+   "aliases": [
+    "Apartment 23"
+   ]
+  },
+  {
+   "answer": "Cougar Town",
+   "tier": 2
+  },
+  {
+   "answer": "Suburgatory",
+   "tier": 2
+  },
+  {
+   "answer": "The Goldbergs",
+   "tier": 2
+  },
+  {
+   "answer": "Speechless",
+   "tier": 2
+  },
+  {
+   "answer": "Single Parents",
+   "tier": 2
+  },
+  {
+   "answer": "Selfie",
+   "tier": 2
+  },
+  {
+   "answer": "Man with a Plan",
+   "tier": 2
+  },
+  {
+   "answer": "The Neighborhood",
+   "tier": 2
+  },
+  {
+   "answer": "Bob Hearts Abishola",
+   "tier": 2
+  },
+  {
+   "answer": "B Positive",
+   "tier": 2
+  },
+  {
+   "answer": "United States of Al",
+   "tier": 2
+  },
+  {
+   "answer": "Mike & Molly",
+   "tier": 2
+  },
+  {
+   "answer": "The Millers",
+   "tier": 2
+  },
+  {
+   "answer": "Dharma & Greg",
+   "tier": 2
+  },
+  {
+   "answer": "Spin City",
+   "tier": 2
+  },
+  {
+   "answer": "Just Shoot Me",
+   "tier": 2
+  },
+  {
+   "answer": "Murphy Brown",
+   "tier": 2
+  },
+  {
+   "answer": "NewsRadio",
+   "tier": 2
+  },
+  {
+   "answer": "Ellen",
+   "tier": 2
+  },
+  {
+   "answer": "The Ellen Show",
+   "tier": 2
+  },
+  {
+   "answer": "Mad About You",
+   "tier": 2
+  },
+  {
+   "answer": "Grace Under Fire",
+   "tier": 2
+  },
+  {
+   "answer": "Caroline in the City",
+   "tier": 2
+  },
+  {
+   "answer": "Coach",
+   "tier": 2
+  },
+  {
+   "answer": "Designing Women",
+   "tier": 2
+  },
+  {
+   "answer": "The Nanny",
+   "tier": 2
+  },
+  {
+   "answer": "Sister, Sister",
+   "tier": 2
+  },
+  {
+   "answer": "Family Matters",
+   "tier": 2
+  },
+  {
+   "answer": "Moesha",
+   "tier": 2
+  },
+  {
+   "answer": "Martin",
+   "tier": 2
+  },
+  {
+   "answer": "Living Single",
+   "tier": 2
+  },
+  {
+   "answer": "A Different World",
+   "tier": 2
+  },
+  {
+   "answer": "The Jeffersons",
+   "tier": 2
+  },
+  {
+   "answer": "Sanford and Son",
+   "tier": 2
+  },
+  {
+   "answer": "Good Times",
+   "tier": 2
+  },
+  {
+   "answer": "All in the Family",
+   "tier": 2
+  },
+  {
+   "answer": "Maude",
+   "tier": 2
+  },
+  {
+   "answer": "The Mary Tyler Moore Show",
+   "tier": 2,
+   "aliases": [
+    "Mary Tyler Moore"
+   ]
+  },
+  {
+   "answer": "Rhoda",
+   "tier": 2
+  },
+  {
+   "answer": "The Bob Newhart Show",
+   "tier": 2,
+   "aliases": [
+    "Newhart"
+   ]
+  },
+  {
+   "answer": "Barney Miller",
+   "tier": 2
+  },
+  {
+   "answer": "WKRP in Cincinnati",
+   "tier": 2,
+   "aliases": [
+    "WKRP"
+   ]
+  },
+  {
+   "answer": "Soap",
+   "tier": 2
+  },
+  {
+   "answer": "Benson",
+   "tier": 2
+  },
+  {
+   "answer": "Alf",
+   "tier": 2
+  },
+  {
+   "answer": "Perfect Strangers",
+   "tier": 2
+  },
+  {
+   "answer": "Small Wonder",
+   "tier": 2
+  },
+  {
+   "answer": "Punky Brewster",
+   "tier": 2
+  },
+  {
+   "answer": "The Facts of Life",
+   "tier": 2
+  },
+  {
+   "answer": "Silver Spoons",
+   "tier": 2
+  },
+  {
+   "answer": "Webster",
+   "tier": 2
+  },
+  {
+   "answer": "Gimme a Break!",
+   "tier": 2
+  },
+  {
+   "answer": "Charles in Charge",
+   "tier": 2
+  },
+  {
+   "answer": "Head of the Class",
+   "tier": 2
+  },
+  {
+   "answer": "Empty Nest",
+   "tier": 2
+  },
+  {
+   "answer": "Major Dad",
+   "tier": 2
+  },
+  {
+   "answer": "Evening Shade",
+   "tier": 2
+  },
+  {
+   "answer": "Dinosaurs",
+   "tier": 2
+  },
+  {
+   "answer": "Step by Step",
+   "tier": 2
+  },
+  {
+   "answer": "Hangin' with Mr. Cooper",
+   "tier": 2
+  },
+  {
+   "answer": "Blossom",
+   "tier": 2
+  },
+  {
+   "answer": "Clarissa Explains It All",
+   "tier": 2
+  },
+  {
+   "answer": "Kenan & Kel",
+   "tier": 2
+  },
+  {
+   "answer": "Even Stevens",
+   "tier": 2
+  },
+  {
+   "answer": "Lizzie McGuire",
+   "tier": 2
+  },
+  {
+   "answer": "That's So Raven",
+   "tier": 2
+  },
+  {
+   "answer": "The Suite Life of Zack & Cody",
+   "tier": 2,
+   "aliases": [
+    "Suite Life"
+   ]
+  },
+  {
+   "answer": "Wizards of Waverly Place",
+   "tier": 2
+  },
+  {
+   "answer": "Good Luck Charlie",
+   "tier": 2
+  },
+  {
+   "answer": "Victorious",
+   "tier": 2
+  },
+  {
+   "answer": "Sam & Cat",
+   "tier": 2
+  },
+  {
+   "answer": "Jessie",
+   "tier": 2
+  },
+  {
+   "answer": "Austin & Ally",
+   "tier": 2
+  },
+  {
+   "answer": "Liv and Maddie",
+   "tier": 2
+  },
+  {
+   "answer": "Girl Meets World",
+   "tier": 2
+  },
+  {
+   "answer": "Bunk'd",
+   "tier": 2
+  },
+  {
+   "answer": "Raven's Home",
+   "tier": 2
+  },
+  {
+   "answer": "Henry Danger",
+   "tier": 2
+  },
+  {
+   "answer": "The Thundermans",
+   "tier": 2
+  },
+  {
+   "answer": "Big Time Rush",
+   "tier": 2
+  },
+  {
+   "answer": "Zoey 101",
+   "tier": 2
+  },
+  {
+   "answer": "Ned's Declassified",
+   "tier": 2,
+   "aliases": [
+    "Ned's Declassified School Survival Guide"
+   ]
+  },
+  {
+   "answer": "Unfabulous",
+   "tier": 2
+  },
+  {
+   "answer": "True Jackson VP",
+   "tier": 2
+  },
+  {
+   "answer": "3rd Rock from the Sun",
+   "tier": 2,
+   "aliases": [
+    "Third Rock from the Sun",
+    "3rd Rock"
+   ]
+  },
+  {
+   "answer": "That '80s Show",
+   "tier": 2
+  },
+  {
+   "answer": "The Drew Carey Show",
+   "tier": 2,
+   "aliases": [
+    "Drew Carey"
+   ]
+  },
+  {
+   "answer": "According to Jim",
+   "tier": 2
+  },
+  {
+   "answer": "Yes, Dear",
+   "tier": 2
+  },
+  {
+   "answer": "My Wife and Kids",
+   "tier": 2
+  },
+  {
+   "answer": "Reba",
+   "tier": 2
+  },
+  {
+   "answer": "George Lopez",
+   "tier": 2
+  },
+  {
+   "answer": "The Bernie Mac Show",
+   "tier": 2,
+   "aliases": [
+    "Bernie Mac"
+   ]
+  },
+  {
+   "answer": "8 Simple Rules",
+   "tier": 2,
+   "aliases": [
+    "8 Simple Rules for Dating My Teenage Daughter"
+   ]
+  },
+  {
+   "answer": "Still Standing",
+   "tier": 2
+  },
+  {
+   "answer": "Grounded for Life",
+   "tier": 2
+  },
+  {
+   "answer": "Titus",
+   "tier": 2
+  },
+  {
+   "answer": "Andy Richter Controls the Universe",
+   "tier": 2
+  },
+  {
+   "answer": "Sports Night",
+   "tier": 2
+  },
+  {
+   "answer": "Ed",
+   "tier": 2
+  },
+  {
+   "answer": "The Comeback",
+   "tier": 2
+  },
+  {
+   "answer": "Episodes",
+   "tier": 2
+  },
+  {
+   "answer": "Louie",
+   "tier": 2
+  },
+  {
+   "answer": "Wilfred",
+   "tier": 2
+  },
+  {
+   "answer": "Girls",
+   "tier": 2
+  },
+  {
+   "answer": "Broad City",
+   "tier": 2
+  },
+  {
+   "answer": "Master of None",
+   "tier": 2
+  },
+  {
+   "answer": "Ramy",
+   "tier": 2
+  },
+  {
+   "answer": "Barry",
+   "tier": 2
+  },
+  {
+   "answer": "The Last Man on Earth",
+   "tier": 2
+  },
+  {
+   "answer": "Man Seeking Woman",
+   "tier": 2
+  },
+  {
+   "answer": "You're the Worst",
+   "tier": 2
+  },
+  {
+   "answer": "Catastrophe",
+   "tier": 2
+  },
+  {
+   "answer": "Lady Dynamite",
+   "tier": 2
+  },
+  {
+   "answer": "Love",
+   "tier": 2
+  },
+  {
+   "answer": "Russian Doll",
+   "tier": 2
+  },
+  {
+   "answer": "Grace and Frankie",
+   "tier": 2
+  },
+  {
+   "answer": "The Kominsky Method",
+   "tier": 2
+  },
+  {
+   "answer": "Hacks",
+   "tier": 2
+  },
+  {
+   "answer": "Only Murders in the Building",
+   "tier": 2
+  },
+  {
+   "answer": "Reservation Dogs",
+   "tier": 2
+  },
+  {
+   "answer": "Somebody Somewhere",
+   "tier": 2
+  },
+  {
+   "answer": "Shrinking",
+   "tier": 2
+  },
+  {
+   "answer": "Poker Face",
+   "tier": 2
+  },
+  {
+   "answer": "Jury Duty",
+   "tier": 2
+  },
+  {
+   "answer": "Party Down",
+   "tier": 2
+  },
+  {
+   "answer": "Childrens Hospital",
+   "tier": 2
+  },
+  {
+   "answer": "Reno 911!",
+   "tier": 2
+  },
+  {
+   "answer": "Eastbound & Down",
+   "tier": 2
+  },
+  {
+   "answer": "Vice Principals",
+   "tier": 2
+  },
+  {
+   "answer": "The Righteous Gemstones",
+   "tier": 2
+  },
+  {
+   "answer": "Detroiters",
+   "tier": 2
+  },
+  {
+   "answer": "Review",
+   "tier": 2
+  },
+  {
+   "answer": "Corporate",
+   "tier": 2
+  },
+  {
+   "answer": "Big Mouth",
+   "tier": 2
+  },
+  {
+   "answer": "BoJack Horseman",
+   "tier": 2,
+   "aliases": [
+    "Bojack"
+   ]
+  },
+  {
+   "answer": "Archer",
+   "tier": 2
+  },
+  {
+   "answer": "American Dad!",
+   "tier": 2
+  },
+  {
+   "answer": "The Cleveland Show",
+   "tier": 2
+  },
+  {
+   "answer": "Solar Opposites",
+   "tier": 2
+  },
+  {
+   "answer": "Central Park",
+   "tier": 2
+  },
+  {
+   "answer": "Duncanville",
+   "tier": 2
+  },
+  {
+   "answer": "F Is for Family",
+   "tier": 2
+  },
+  {
+   "answer": "Paradise PD",
+   "tier": 2
+  },
+  {
+   "answer": "Daria",
+   "tier": 2
+  },
+  {
+   "answer": "Beavis and Butt-Head",
+   "tier": 2
+  },
+  {
+   "answer": "The Critic",
+   "tier": 2
+  },
+  {
+   "answer": "Clone High",
+   "tier": 2
+  },
+  {
+   "answer": "Home Movies",
+   "tier": 2
+  },
+  {
+   "answer": "Squidbillies",
+   "tier": 2
+  },
+  {
+   "answer": "Aqua Teen Hunger Force",
+   "tier": 2
+  },
+  {
+   "answer": "The Boondocks",
+   "tier": 2
+  },
+  {
+   "answer": "Disenchantment",
+   "tier": 2
+  },
+  {
+   "answer": "Inside Job",
+   "tier": 2
+  },
+  {
+   "answer": "Krapopolis",
+   "tier": 2
+  },
+  {
+   "answer": "Harley Quinn",
+   "tier": 2
+  },
+  {
+   "answer": "Hit-Monkey",
+   "tier": 2
+  },
+  {
+   "answer": "Velma",
+   "tier": 2
+  },
+  {
+   "answer": "Fresh Meat",
+   "tier": 2
+  },
+  {
+   "answer": "Lovesick",
+   "tier": 2
+  },
+  {
+   "answer": "Toast",
+   "tier": 2
+  },
+  {
+   "answer": "Uncle",
+   "tier": 2
+  },
+  {
+   "answer": "Cuckoo",
+   "tier": 2
+  },
+  {
+   "answer": "Man Down",
+   "tier": 2
+  },
+  {
+   "answer": "Stella",
+   "tier": 2
+  },
+  {
+   "answer": "Two Doors Down",
+   "tier": 2
+  },
+  {
+   "answer": "Motherland",
+   "tier": 2
+  },
+  {
+   "answer": "Here We Go",
+   "tier": 2
+  },
+  {
+   "answer": "This Country",
+   "tier": 2
+  },
+  {
+   "answer": "People Just Do Nothing",
+   "tier": 2
+  },
+  {
+   "answer": "Famalam",
+   "tier": 2
+  },
+  {
+   "answer": "Chewing Gum",
+   "tier": 2
+  },
+  {
+   "answer": "Crashing",
+   "tier": 2
+  },
+  {
+   "answer": "Back to Life",
+   "tier": 2
+  },
+  {
+   "answer": "Starstruck",
+   "tier": 2
+  },
+  {
+   "answer": "Such Brave Girls",
+   "tier": 2
+  },
+  {
+   "answer": "Juice",
+   "tier": 2
+  },
+  {
+   "answer": "The League of Gentlemen",
+   "tier": 2
+  },
+  {
+   "answer": "Psychoville",
+   "tier": 2
+  },
+  {
+   "answer": "Inside No. 9",
+   "tier": 2
+  },
+  {
+   "answer": "Nighty Night",
+   "tier": 2
+  },
+  {
+   "answer": "Green Wing",
+   "tier": 2
+  },
+  {
+   "answer": "Toast of Tinseltown",
+   "tier": 2
+  },
+  {
+   "answer": "Early Doors",
+   "tier": 2
+  },
+  {
+   "answer": "dinnerladies",
+   "tier": 2
+  },
+  {
+   "answer": "Jam & Jerusalem",
+   "tier": 2
+  },
+  {
+   "answer": "The Vicar",
+   "tier": 2
+  },
+  {
+   "answer": "Gimme Gimme Gimme",
+   "tier": 2
+  },
+  {
+   "answer": "Absolutely",
+   "tier": 2
+  },
+  {
+   "answer": "I'm Alan Partridge",
+   "tier": 2,
+   "aliases": [
+    "Alan Partridge",
+    "This Time with Alan Partridge"
+   ]
+  },
+  {
+   "answer": "Knowing Me Knowing You",
+   "tier": 2
+  },
+  {
+   "answer": "Mid Morning Matters",
+   "tier": 2
+  },
+  {
+   "answer": "Nathan Barley",
+   "tier": 2
+  },
+  {
+   "answer": "Ideal",
+   "tier": 2
+  },
+  {
+   "answer": "The Mighty Boosh",
+   "tier": 2
+  },
+  {
+   "answer": "Count Arthur Strong",
+   "tier": 2
+  },
+  {
+   "answer": "Rev",
+   "tier": 2
+  },
+  {
+   "answer": "Twenty Twelve",
+   "tier": 2
+  },
+  {
+   "answer": "W1A",
+   "tier": 2
+  },
+  {
+   "answer": "The Wrong Mans",
+   "tier": 2
+  },
+  {
+   "answer": "Cradle to Grave",
+   "tier": 2
+  },
+  {
+   "answer": "Hold the Sunset",
+   "tier": 2
+  },
+  {
+   "answer": "Still Open All Hours",
+   "tier": 2
+  },
+  {
+   "answer": "Citizen Smith",
+   "tier": 2
+  },
+  {
+   "answer": "Butterflies",
+   "tier": 2
+  },
+  {
+   "answer": "Ever Decreasing Circles",
+   "tier": 2
+  },
+  {
+   "answer": "To the Manor Born",
+   "tier": 2
+  },
+  {
+   "answer": "Sorry!",
+   "tier": 2
+  },
+  {
+   "answer": "Bread",
+   "tier": 2
+  },
+  {
+   "answer": "Brush Strokes",
+   "tier": 2
+  },
+  {
+   "answer": "Only When I Laugh",
+   "tier": 2
+  },
+  {
+   "answer": "George and Mildred",
+   "tier": 2
+  },
+  {
+   "answer": "Man About the House",
+   "tier": 2
+  },
+  {
+   "answer": "Robin's Nest",
+   "tier": 2
+  },
+  {
+   "answer": "On the Buses",
+   "tier": 2
+  },
+  {
+   "answer": "Please Sir!",
+   "tier": 2
+  },
+  {
+   "answer": "Mind Your Language",
+   "tier": 2
+  },
+  {
+   "answer": "It Ain't Half Hot Mum",
+   "tier": 2
+  },
+  {
+   "answer": "Some Mothers Do 'Ave 'Em",
+   "tier": 2
+  },
+  {
+   "answer": "Terry and June",
+   "tier": 2
+  },
+  {
+   "answer": "Duty Free",
+   "tier": 2
+  },
+  {
+   "answer": "Just Good Friends",
+   "tier": 2
+  },
+  {
+   "answer": "Dear John",
+   "tier": 2
+  },
+  {
+   "answer": "May to December",
+   "tier": 2
+  },
+  {
+   "answer": "As Time Goes By",
+   "tier": 2
+  },
+  {
+   "answer": "Keeping Mum",
+   "tier": 2
+  },
+  {
+   "answer": "Men of a Certain Age",
+   "tier": 2
+  },
+  {
+   "answer": "Coupling",
+   "tier": 2
+  },
+  {
+   "answer": "Game On",
+   "tier": 2
+  },
+  {
+   "answer": "Babes in the Wood",
+   "tier": 2
+  },
+  {
+   "answer": "Desmond's",
+   "tier": 2
+  },
+  {
+   "answer": "The Fosters",
+   "tier": 2
+  },
+  {
+   "answer": "The Kumars at No. 42",
+   "tier": 2,
+   "aliases": [
+    "The Kumars"
+   ]
+  },
+  {
+   "answer": "Citizen Khan",
+   "tier": 2
+  },
+  {
+   "answer": "Man Like Mobeen",
+   "tier": 2
+  },
+  {
+   "answer": "Porters",
+   "tier": 2
+  },
+  {
+   "answer": "Sick Note",
+   "tier": 2
+  },
+  {
+   "answer": "Bad Education",
+   "tier": 2
+  },
+  {
+   "answer": "Big School",
+   "tier": 2
+  },
+  {
+   "answer": "Blackadder Back & Forth",
+   "tier": 2
+  },
+  {
+   "answer": "Upstart Crow",
+   "tier": 2
+  },
+  {
+   "answer": "Mum",
+   "tier": 2
+  },
+  {
+   "answer": "Acropolis Now",
+   "tier": 2
+  },
+  {
+   "answer": "All Together Now",
+   "tier": 2
+  },
+  {
+   "answer": "Bingles",
+   "tier": 2
+  },
+  {
+   "answer": "Welcher & Welcher",
+   "tier": 2
+  },
+  {
+   "answer": "Mr Black",
+   "tier": 2
+  },
+  {
+   "answer": "The Librarians",
+   "tier": 2
+  },
+  {
+   "answer": "Very Small Business",
+   "tier": 2
+  },
+  {
+   "answer": "The Games",
+   "tier": 2
+  },
+  {
+   "answer": "Swift and Shift Couriers",
+   "tier": 2
+  },
+  {
+   "answer": "The Moodys",
+   "tier": 2
+  },
+  {
+   "answer": "Squinters",
+   "tier": 2
+  },
+  {
+   "answer": "Bad Mothers",
+   "tier": 2
+  },
+  {
+   "answer": "Fisk",
+   "tier": 2
+  },
+  {
+   "answer": "Aftertaste",
+   "tier": 2
+  },
+  {
+   "answer": "Frayed",
+   "tier": 2
+  },
+  {
+   "answer": "Wakefield",
+   "tier": 2
+  },
+  {
+   "answer": "The Letdown",
+   "tier": 2
+  },
+  {
+   "answer": "Diary of an Uber Driver",
+   "tier": 2
+  },
+  {
+   "answer": "Content",
+   "tier": 2
+  },
+  {
+   "answer": "Superwog",
+   "tier": 2
+  },
+  {
+   "answer": "The Family Law",
+   "tier": 2
+  },
+  {
+   "answer": "Here Come the Habibs",
+   "tier": 2
+  },
+  {
+   "answer": "Upright",
+   "tier": 2
+  },
+  {
+   "answer": "Why Are You Like This",
+   "tier": 2
+  },
+  {
+   "answer": "Deadloch",
+   "tier": 2
+  },
+  {
+   "answer": "Bump",
+   "tier": 2
+  },
+  {
+   "answer": "Funny Girls",
+   "tier": 2
+  },
+  {
+   "answer": "Golden Boy",
+   "tier": 2
+  },
+  {
+   "answer": "Willy Nilly",
+   "tier": 2
+  },
+  {
+   "answer": "Educators",
+   "tier": 2
+  },
+  {
+   "answer": "Super City",
+   "tier": 2
+  },
+  {
+   "answer": "Hounds",
+   "tier": 2
+  },
+  {
+   "answer": "Find Me a Maori Bride",
+   "tier": 2
+  },
+  {
+   "answer": "Corner Gas Animated",
+   "tier": 2
+  },
+  {
+   "answer": "Trailer Park Boys",
+   "tier": 2
+  },
+  {
+   "answer": "Little Mosque on the Prairie",
+   "tier": 2
+  },
+  {
+   "answer": "Workin' Moms",
+   "tier": 2
+  },
+  {
+   "answer": "Run the Burbs",
+   "tier": 2
+  },
+  {
+   "answer": "Son of a Critch",
+   "tier": 2
+  },
+  {
+   "answer": "Shoresy",
+   "tier": 2
+  },
+  {
+   "answer": "Jann",
+   "tier": 2
+  },
+  {
+   "answer": "Mr. D",
+   "tier": 2
+  },
+  {
+   "answer": "Sunnyside",
+   "tier": 2
+  },
+  {
+   "answer": "Dan for Mayor",
+   "tier": 2
+  },
+  {
+   "answer": "Call Me Fitz",
+   "tier": 2
+  },
+  {
+   "answer": "Seed",
+   "tier": 2
+  },
+  {
+   "answer": "Spun Out",
+   "tier": 2
+  },
+  {
+   "answer": "Mohawk Girls",
+   "tier": 2
+  },
+  {
+   "answer": "The Flintstones",
+   "tier": 2
+  },
+  {
+   "answer": "The Jetsons",
+   "tier": 2
+  },
+  {
+   "answer": "Top Cat",
+   "tier": 2
+  },
+  {
+   "answer": "Wait Till Your Father Gets Home",
+   "tier": 2
+  },
+  {
+   "answer": "Mission Hill",
+   "tier": 2
+  },
+  {
+   "answer": "Georgie & Mandy's First Marriage",
+   "tier": 2
+  },
+  {
+   "answer": "How I Met Your Father",
+   "tier": 2
+  },
+  {
+   "answer": "Fuller House",
+   "tier": 2
+  },
+  {
+   "answer": "That '90s Show",
+   "tier": 2
+  },
+  {
+   "answer": "Bel-Air",
+   "tier": 2
+  },
+  {
+   "answer": "Kevin Can Wait",
+   "tier": 2
+  },
+  {
+   "answer": "Kevin Can F**k Himself",
+   "tier": 2,
+   "aliases": [
+    "Kevin Can F Himself"
+   ]
+  },
+  {
+   "answer": "The Ranch",
+   "tier": 2
+  },
+  {
+   "answer": "Disjointed",
+   "tier": 2
+  },
+  {
+   "answer": "Mr. Iglesias",
+   "tier": 2
+  },
+  {
+   "answer": "The Upshaws",
+   "tier": 2
+  },
+  {
+   "answer": "Family Reunion",
+   "tier": 2
+  },
+  {
+   "answer": "Dad Stop Embarrassing Me",
+   "tier": 2
+  },
+  {
+   "answer": "Uncoupled",
+   "tier": 2
+  },
+  {
+   "answer": "Space Force",
+   "tier": 2
+  },
+  {
+   "answer": "Living with Yourself",
+   "tier": 2
+  },
+  {
+   "answer": "Mo",
+   "tier": 2
+  },
+  {
+   "answer": "Rutherford Falls",
+   "tier": 2
+  },
+  {
+   "answer": "Grand Crew",
+   "tier": 2
+  },
+  {
+   "answer": "Mr. Mayor",
+   "tier": 2
+  },
+  {
+   "answer": "Kenan",
+   "tier": 2
+  },
+  {
+   "answer": "Great News",
+   "tier": 2
+  },
+  {
+   "answer": "Trial & Error",
+   "tier": 2
+  },
+  {
+   "answer": "A.P. Bio",
+   "tier": 2,
+   "aliases": [
+    "AP Bio"
+   ]
+  },
+  {
+   "answer": "Abby's",
+   "tier": 2
+  },
+  {
+   "answer": "Perfect Couples",
+   "tier": 2
+  },
+  {
+   "answer": "Up All Night",
+   "tier": 2
+  },
+  {
+   "answer": "Go On",
+   "tier": 2
+  },
+  {
+   "answer": "The New Normal",
+   "tier": 2
+  },
+  {
+   "answer": "Whitney",
+   "tier": 2
+  },
+  {
+   "answer": "Are You There, Chelsea?",
+   "tier": 2
+  },
+  {
+   "answer": "Outsourced",
+   "tier": 2
+  },
+  {
+   "answer": "Free Agents",
+   "tier": 2
+  },
+  {
+   "answer": "Animal Practice",
+   "tier": 2
+  },
+  {
+   "answer": "1600 Penn",
+   "tier": 2
+  },
+  {
+   "answer": "Bent",
+   "tier": 2
+  },
+  {
+   "answer": "Undateable",
+   "tier": 2
+  },
+  {
+   "answer": "Telenovela",
+   "tier": 2
+  },
+  {
+   "answer": "Powerless",
+   "tier": 2
+  },
+  {
+   "answer": "Marry Me",
+   "tier": 2
+  },
+  {
+   "answer": "About a Boy",
+   "tier": 2
+  },
+  {
+   "answer": "The Michael J. Fox Show",
+   "tier": 2
+  },
+  {
+   "answer": "Sean Saves the World",
+   "tier": 2
+  },
+  {
+   "answer": "Welcome to Sweden",
+   "tier": 2
+  },
+  {
+   "answer": "Truth Be Told",
+   "tier": 2
+  },
+  {
+   "answer": "Mixology",
+   "tier": 2
+  },
+  {
+   "answer": "Trophy Wife",
+   "tier": 2
+  },
+  {
+   "answer": "Super Fun Night",
+   "tier": 2
+  },
+  {
+   "answer": "Back in the Game",
+   "tier": 2
+  },
+  {
+   "answer": "The Crazy Ones",
+   "tier": 2
+  },
+  {
+   "answer": "We Are Men",
+   "tier": 2
+  },
+  {
+   "answer": "Dads",
+   "tier": 2
+  },
+  {
+   "answer": "Enlisted",
+   "tier": 2
+  },
+  {
+   "answer": "Ben and Kate",
+   "tier": 2
+  },
+  {
+   "answer": "The Mick",
+   "tier": 2
+  },
+  {
+   "answer": "Life in Pieces",
+   "tier": 2
+  },
+  {
+   "answer": "Angie Tribeca",
+   "tier": 2
+  },
+  {
+   "answer": "Bless This Mess",
+   "tier": 2
+  },
+  {
+   "answer": "Carol's Second Act",
+   "tier": 2
+  },
+  {
+   "answer": "Indebted",
+   "tier": 2
+  },
+  {
+   "answer": "Call Your Mother",
+   "tier": 2
+  },
+  {
+   "answer": "Home Economics",
+   "tier": 2
+  },
+  {
+   "answer": "Pivoting",
+   "tier": 2
+  },
+  {
+   "answer": "The Kids Are Alright",
+   "tier": 2
+  },
+  {
+   "answer": "American Housewife",
+   "tier": 2
+  },
+  {
+   "answer": "Alex, Inc.",
+   "tier": 2
+  },
+  {
+   "answer": "Splitting Up Together",
+   "tier": 2
+  },
+  {
+   "answer": "The Real O'Neals",
+   "tier": 2
+  },
+  {
+   "answer": "Dr. Ken",
+   "tier": 2
+  },
+  {
+   "answer": "Manhattan Love Story",
+   "tier": 2
+  },
+  {
+   "answer": "Cristela",
+   "tier": 2
+  },
+  {
+   "answer": "Galavant",
+   "tier": 2
+  },
+  {
+   "answer": "Downward Dog",
+   "tier": 2
+  },
+  {
+   "answer": "Imaginary Mary",
+   "tier": 2
+  },
+  {
+   "answer": "Not Dead Yet",
+   "tier": 2
+  },
+  {
+   "answer": "Extended Family",
+   "tier": 2
+  },
+  {
+   "answer": "St. Denis Medical",
+   "tier": 2
+  },
+  {
+   "answer": "Shifting Gears",
+   "tier": 2
+  },
+  {
+   "answer": "Clipped",
+   "tier": 2
+  },
+  {
+   "answer": "Gliding On",
+   "tier": 2
+  },
+  {
+   "answer": "Gilmore Girls",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More comedy-drama than sitcom, but it made people laugh in half-hour doses. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Ugly Betty",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More comedy-drama than sitcom, but it made people laugh in half-hour doses. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Weeds",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More comedy-drama than sitcom, but it made people laugh in half-hour doses. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Nurse Jackie",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More comedy-drama than sitcom, but it made people laugh in half-hour doses. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Californication",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More comedy-drama than sitcom, but it made people laugh in half-hour doses. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Dead to Me",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More comedy-drama than sitcom, but it made people laugh in half-hour doses. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Sex Education",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More comedy-drama than sitcom, but it made people laugh in half-hour doses. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Shameless",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More comedy-drama than sitcom, but it made people laugh in half-hour doses. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Outrageous Fortune",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More comedy-drama than sitcom, but it made people laugh in half-hour doses. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "The End of the F***ing World",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More comedy-drama than sitcom, but it made people laugh in half-hour doses. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "The Almighty Johnsons",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More comedy-drama than sitcom, but it made people laugh in half-hour doses. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Rake",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More comedy-drama than sitcom, but it made people laugh in half-hour doses. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Never Have I Ever",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More comedy-drama than sitcom, but it made people laugh in half-hour doses. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Entourage",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More comedy-drama than sitcom, but it made people laugh in half-hour doses. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Thou Shalt Not Steal",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More comedy-drama than sitcom, but it made people laugh in half-hour doses. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Mr Inbetween",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More comedy-drama than sitcom, but it made people laugh in half-hour doses. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "The Bear",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More comedy-drama than sitcom, but it made people laugh in half-hour doses. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Bluey",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A cartoon for children rather than a sitcom. The deep allows it, and hums the theme."
+    }
+   ]
+  },
+  {
+   "answer": "Peppa Pig",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A cartoon for children rather than a sitcom. The deep allows it, and hums the theme."
+    }
+   ]
+  },
+  {
+   "answer": "SpongeBob SquarePants",
+   "tier": 3,
+   "aliases": [
+    "Spongebob"
+   ],
+   "lenient": [
+    {
+     "line": "A cartoon for children rather than a sitcom. The deep allows it, and hums the theme."
+    }
+   ]
+  },
+  {
+   "answer": "Kim Possible",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A cartoon for children rather than a sitcom. The deep allows it, and hums the theme."
+    }
+   ]
+  },
+  {
+   "answer": "Phineas and Ferb",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A cartoon for children rather than a sitcom. The deep allows it, and hums the theme."
+    }
+   ]
+  },
+  {
+   "answer": "Gravity Falls",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A cartoon for children rather than a sitcom. The deep allows it, and hums the theme."
+    }
+   ]
+  },
+  {
+   "answer": "The Fairly OddParents",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A cartoon for children rather than a sitcom. The deep allows it, and hums the theme."
+    }
+   ]
+  },
+  {
+   "answer": "Rugrats",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A cartoon for children rather than a sitcom. The deep allows it, and hums the theme."
+    }
+   ]
+  },
+  {
+   "answer": "Doug",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A cartoon for children rather than a sitcom. The deep allows it, and hums the theme."
+    }
+   ]
+  },
+  {
+   "answer": "Rocko's Modern Life",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A cartoon for children rather than a sitcom. The deep allows it, and hums the theme."
+    }
+   ]
+  },
+  {
+   "answer": "The Ren & Stimpy Show",
+   "tier": 3,
+   "aliases": [
+    "Ren and Stimpy"
+   ],
+   "lenient": [
+    {
+     "line": "A cartoon for children rather than a sitcom. The deep allows it, and hums the theme."
+    }
+   ]
+  },
+  {
+   "answer": "Animaniacs",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A cartoon for children rather than a sitcom. The deep allows it, and hums the theme."
+    }
+   ]
+  },
+  {
+   "answer": "Pinky and the Brain",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A cartoon for children rather than a sitcom. The deep allows it, and hums the theme."
+    }
+   ]
+  },
+  {
+   "answer": "The Proud Family",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A cartoon for children rather than a sitcom. The deep allows it, and hums the theme."
+    }
+   ]
+  },
+  {
+   "answer": "Hey Arnold!",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A cartoon for children rather than a sitcom. The deep allows it, and hums the theme."
+    }
+   ]
+  },
+  {
+   "answer": "Big City Greens",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A cartoon for children rather than a sitcom. The deep allows it, and hums the theme."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Sitcom",
+   "aliases": [
+    "Comedy",
+    "TV show",
+    "Cartoon",
+    "Laugh track",
+    "Netflix",
+    "BBC",
+    "Sketch show"
+   ],
+   "reason": "Which show? The deep wants a title."
+  },
+  {
+   "answer": "Breaking Bad",
+   "aliases": [
+    "Game of Thrones",
+    "The Sopranos",
+    "Neighbours",
+    "Home and Away",
+    "Doctor Who",
+    "Taskmaster",
+    "Saturday Night Live",
+    "SNL",
+    "Monty Python's Flying Circus",
+    "Monty Python"
+   ],
+   "reason": "A TV show, but not a sitcom."
+  }
+ ],
+ "section": "Promotion"
+}

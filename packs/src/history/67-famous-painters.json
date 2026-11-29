@@ -1,0 +1,1930 @@
+{
+ "id": "history-famous-painters",
+ "text": "Name a famous painter.",
+ "category": "culture",
+ "flavor": "Oil, egg and pigment on canvas. The deep keeps a gallery where the paint never dries.",
+ "rules": "Any real artist known mainly for painting, by surname or full name. Sculptors and photographers only count if they also painted.",
+ "answers": [
+  {
+   "answer": "Leonardo da Vinci",
+   "aliases": [
+    "Leonardo",
+    "Da Vinci"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Vincent van Gogh",
+   "aliases": [
+    "Van Gogh",
+    "Vincent",
+    "Van Gough",
+    "Van Goh"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pablo Picasso",
+   "aliases": [
+    "Picasso",
+    "Picaso"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Claude Monet",
+   "aliases": [
+    "Monet"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Michelangelo",
+   "aliases": [
+    "Michelangelo Buonarroti",
+    "Michaelangelo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rembrandt",
+   "aliases": [
+    "Rembrandt van Rijn",
+    "Rembrant",
+    "Rembrandt van Ryn"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Salvador Dalí",
+   "aliases": [
+    "Dali"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Frida Kahlo",
+   "aliases": [
+    "Kahlo",
+    "Frida"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Andy Warhol",
+   "aliases": [
+    "Warhol"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Raphael",
+   "aliases": [
+    "Raffaello",
+    "Raffaello Sanzio",
+    "Rafael"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Johannes Vermeer",
+   "aliases": [
+    "Vermeer",
+    "Jan Vermeer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pierre-Auguste Renoir",
+   "aliases": [
+    "Renoir",
+    "Auguste Renoir"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Edgar Degas",
+   "aliases": [
+    "Degas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paul Cézanne",
+   "aliases": [
+    "Cezanne"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paul Gauguin",
+   "aliases": [
+    "Gauguin",
+    "Gaugin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Henri Matisse",
+   "aliases": [
+    "Matisse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Édouard Manet",
+   "aliases": [
+    "Manet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Georgia O'Keeffe",
+   "aliases": [
+    "O'Keeffe",
+    "Georgia O'Keefe",
+    "O'Keefe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jackson Pollock",
+   "aliases": [
+    "Pollock"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gustav Klimt",
+   "aliases": [
+    "Klimt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Edvard Munch",
+   "aliases": [
+    "Munch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wassily Kandinsky",
+   "aliases": [
+    "Kandinsky",
+    "Vasily Kandinsky"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Joan Miró",
+   "aliases": [
+    "Miro"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "René Magritte",
+   "aliases": [
+    "Magritte"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sandro Botticelli",
+   "aliases": [
+    "Botticelli",
+    "Boticelli"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Caravaggio",
+   "aliases": [
+    "Michelangelo Merisi da Caravaggio"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "J. M. W. Turner",
+   "aliases": [
+    "Turner",
+    "William Turner"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "John Constable",
+   "aliases": [
+    "Constable"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Francisco Goya",
+   "aliases": [
+    "Goya",
+    "Francisco de Goya"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Diego Velázquez",
+   "aliases": [
+    "Velazquez"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Titian",
+   "aliases": [
+    "Tiziano",
+    "Tiziano Vecellio"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Edward Hopper",
+   "aliases": [
+    "Hopper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Roy Lichtenstein",
+   "aliases": [
+    "Lichtenstein"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Piet Mondrian",
+   "aliases": [
+    "Mondrian"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Georges Seurat",
+   "aliases": [
+    "Seurat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Henri de Toulouse-Lautrec",
+   "aliases": [
+    "Toulouse-Lautrec",
+    "Lautrec"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mark Rothko",
+   "aliases": [
+    "Rothko"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jean-Michel Basquiat",
+   "aliases": [
+    "Basquiat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Banksy",
+   "tier": 2
+  },
+  {
+   "answer": "Bob Ross",
+   "tier": 2
+  },
+  {
+   "answer": "Sidney Nolan",
+   "aliases": [
+    "Nolan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Albert Namatjira",
+   "aliases": [
+    "Namatjira"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ken Done",
+   "tier": 2
+  },
+  {
+   "answer": "Pro Hart",
+   "aliases": [
+    "Kevin Charles Hart"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tom Roberts",
+   "tier": 2
+  },
+  {
+   "answer": "Frederick McCubbin",
+   "aliases": [
+    "McCubbin",
+    "Fred McCubbin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Arthur Streeton",
+   "aliases": [
+    "Streeton"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brett Whiteley",
+   "aliases": [
+    "Whiteley"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Norman Lindsay",
+   "tier": 2
+  },
+  {
+   "answer": "Margaret Olley",
+   "aliases": [
+    "Olley"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "David Hockney",
+   "aliases": [
+    "Hockney"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hieronymus Bosch",
+   "aliases": [
+    "Bosch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pieter Bruegel",
+   "aliases": [
+    "Bruegel",
+    "Brueghel",
+    "Breughel",
+    "Pieter Bruegel the Elder"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jan van Eyck",
+   "aliases": [
+    "Van Eyck"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peter Paul Rubens",
+   "aliases": [
+    "Rubens"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marc Chagall",
+   "aliases": [
+    "Chagall"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paul Klee",
+   "aliases": [
+    "Klee"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Camille Pissarro",
+   "aliases": [
+    "Pissarro",
+    "Pisarro"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alfred Sisley",
+   "aliases": [
+    "Sisley"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Berthe Morisot",
+   "aliases": [
+    "Morisot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mary Cassatt",
+   "aliases": [
+    "Cassatt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grant Wood",
+   "tier": 2
+  },
+  {
+   "answer": "Norman Rockwell",
+   "aliases": [
+    "Rockwell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Andrew Wyeth",
+   "aliases": [
+    "Wyeth"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gustave Courbet",
+   "aliases": [
+    "Courbet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eugène Delacroix",
+   "aliases": [
+    "Delacroix"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jacques-Louis David",
+   "tier": 2
+  },
+  {
+   "answer": "Francis Bacon",
+   "tier": 2
+  },
+  {
+   "answer": "Lucian Freud",
+   "aliases": [
+    "Freud"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "L. S. Lowry",
+   "aliases": [
+    "Lowry"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gustave Caillebotte",
+   "aliases": [
+    "Caillebotte"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Amedeo Modigliani",
+   "aliases": [
+    "Modigliani"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Egon Schiele",
+   "aliases": [
+    "Schiele"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Katsushika Hokusai",
+   "aliases": [
+    "Hokusai"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Giotto",
+   "aliases": [
+    "Giotto di Bondone"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "El Greco",
+   "aliases": [
+    "Domenikos Theotokopoulos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Albrecht Dürer",
+   "aliases": [
+    "Durer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hans Holbein",
+   "aliases": [
+    "Holbein",
+    "Hans Holbein the Younger"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thomas Gainsborough",
+   "aliases": [
+    "Gainsborough"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Joshua Reynolds",
+   "aliases": [
+    "Sir Joshua Reynolds",
+    "Reynolds"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "William Blake",
+   "tier": 2
+  },
+  {
+   "answer": "Dante Gabriel Rossetti",
+   "aliases": [
+    "Rossetti"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "John Everett Millais",
+   "aliases": [
+    "Millais"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yayoi Kusama",
+   "aliases": [
+    "Kusama"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Keith Haring",
+   "aliases": [
+    "Haring"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grace Cossington Smith",
+   "aliases": [
+    "Cossington Smith"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Clarice Beckett",
+   "aliases": [
+    "Beckett"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Russell Drysdale",
+   "aliases": [
+    "Drysdale"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "William Dobell",
+   "aliases": [
+    "Dobell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Arthur Boyd",
+   "tier": 3
+  },
+  {
+   "answer": "Charles Conder",
+   "aliases": [
+    "Conder"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jane Sutherland",
+   "tier": 3
+  },
+  {
+   "answer": "Hugh Ramsay",
+   "tier": 3
+  },
+  {
+   "answer": "John Olsen",
+   "aliases": [
+    "Olsen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fred Williams",
+   "tier": 3
+  },
+  {
+   "answer": "Lloyd Rees",
+   "tier": 3
+  },
+  {
+   "answer": "Emily Kame Kngwarreye",
+   "aliases": [
+    "Emily Kngwarreye",
+    "Kngwarreye"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Clifford Possum Tjapaltjarri",
+   "aliases": [
+    "Clifford Possum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rover Thomas",
+   "tier": 3
+  },
+  {
+   "answer": "Margaret Preston",
+   "aliases": [
+    "Preston"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ben Quilty",
+   "aliases": [
+    "Quilty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Del Kathryn Barton",
+   "tier": 3
+  },
+  {
+   "answer": "Tom Thomson",
+   "tier": 3
+  },
+  {
+   "answer": "Emily Carr",
+   "tier": 3
+  },
+  {
+   "answer": "Lawren Harris",
+   "tier": 3
+  },
+  {
+   "answer": "Colin McCahon",
+   "aliases": [
+    "McCahon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Frances Hodgkins",
+   "aliases": [
+    "Hodgkins"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gerhard Richter",
+   "aliases": [
+    "Richter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anselm Kiefer",
+   "aliases": [
+    "Kiefer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Willem de Kooning",
+   "aliases": [
+    "de Kooning"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Franz Kline",
+   "tier": 3
+  },
+  {
+   "answer": "Helen Frankenthaler",
+   "aliases": [
+    "Frankenthaler"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Joan Mitchell",
+   "tier": 3
+  },
+  {
+   "answer": "Lee Krasner",
+   "aliases": [
+    "Krasner"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cy Twombly",
+   "aliases": [
+    "Twombly"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jasper Johns",
+   "tier": 3
+  },
+  {
+   "answer": "Robert Rauschenberg",
+   "aliases": [
+    "Rauschenberg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Frank Stella",
+   "tier": 3
+  },
+  {
+   "answer": "Bridget Riley",
+   "tier": 3
+  },
+  {
+   "answer": "Agnes Martin",
+   "tier": 3
+  },
+  {
+   "answer": "Alice Neel",
+   "aliases": [
+    "Neel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tamara de Lempicka",
+   "aliases": [
+    "de Lempicka",
+    "Lempicka"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Georges Braque",
+   "aliases": [
+    "Braque"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Juan Gris",
+   "tier": 3
+  },
+  {
+   "answer": "Fernand Léger",
+   "aliases": [
+    "Leger"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "André Derain",
+   "aliases": [
+    "Derain"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Maurice de Vlaminck",
+   "aliases": [
+    "Vlaminck"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Raoul Dufy",
+   "aliases": [
+    "Dufy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pierre Bonnard",
+   "aliases": [
+    "Bonnard"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Édouard Vuillard",
+   "aliases": [
+    "Vuillard"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Henri Rousseau",
+   "aliases": [
+    "Rousseau",
+    "Le Douanier Rousseau"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Paul Signac",
+   "aliases": [
+    "Signac"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Odilon Redon",
+   "aliases": [
+    "Redon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gustave Moreau",
+   "tier": 3
+  },
+  {
+   "answer": "Pierre Puvis de Chavannes",
+   "aliases": [
+    "Puvis de Chavannes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jean-François Millet",
+   "aliases": [
+    "Millet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Camille Corot",
+   "aliases": [
+    "Corot",
+    "Jean-Baptiste-Camille Corot"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jean-Auguste-Dominique Ingres",
+   "aliases": [
+    "Ingres"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Théodore Géricault",
+   "aliases": [
+    "Gericault"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Antoine Watteau",
+   "aliases": [
+    "Watteau"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jean-Honoré Fragonard",
+   "aliases": [
+    "Fragonard"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "François Boucher",
+   "aliases": [
+    "Boucher"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nicolas Poussin",
+   "aliases": [
+    "Poussin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Claude Lorrain",
+   "aliases": [
+    "Claude Lorraine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Georges de La Tour",
+   "tier": 3
+  },
+  {
+   "answer": "Élisabeth Vigée Le Brun",
+   "aliases": [
+    "Vigee Le Brun"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Artemisia Gentileschi",
+   "aliases": [
+    "Gentileschi",
+    "Artemisia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Canaletto",
+   "tier": 3
+  },
+  {
+   "answer": "Tintoretto",
+   "tier": 3
+  },
+  {
+   "answer": "Paolo Veronese",
+   "aliases": [
+    "Veronese"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Giovanni Bellini",
+   "aliases": [
+    "Bellini"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Andrea Mantegna",
+   "aliases": [
+    "Mantegna"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Piero della Francesca",
+   "aliases": [
+    "Della Francesca"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fra Angelico",
+   "tier": 3
+  },
+  {
+   "answer": "Masaccio",
+   "tier": 3
+  },
+  {
+   "answer": "Filippo Lippi",
+   "aliases": [
+    "Fra Filippo Lippi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Domenico Ghirlandaio",
+   "aliases": [
+    "Ghirlandaio"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Giorgione",
+   "tier": 3
+  },
+  {
+   "answer": "Correggio",
+   "tier": 3
+  },
+  {
+   "answer": "Parmigianino",
+   "tier": 3
+  },
+  {
+   "answer": "Tiepolo",
+   "aliases": [
+    "Giovanni Battista Tiepolo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anthony van Dyck",
+   "aliases": [
+    "Van Dyck",
+    "Anthony Van Dyke"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Frans Hals",
+   "aliases": [
+    "Hals"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jan Steen",
+   "tier": 3
+  },
+  {
+   "answer": "Pieter de Hooch",
+   "aliases": [
+    "de Hooch"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rogier van der Weyden",
+   "aliases": [
+    "Van der Weyden"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hans Memling",
+   "aliases": [
+    "Memling"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lucas Cranach",
+   "aliases": [
+    "Cranach"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Caspar David Friedrich",
+   "aliases": [
+    "Friedrich"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Francisco de Zurbarán",
+   "aliases": [
+    "Zurbaran"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bartolomé Esteban Murillo",
+   "aliases": [
+    "Murillo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Joaquín Sorolla",
+   "aliases": [
+    "Sorolla"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Diego Rivera",
+   "aliases": [
+    "Rivera"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "José Clemente Orozco",
+   "aliases": [
+    "Orozco"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fernando Botero",
+   "aliases": [
+    "Botero"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ilya Repin",
+   "aliases": [
+    "Repin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ivan Aivazovsky",
+   "aliases": [
+    "Aivazovsky"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kazimir Malevich",
+   "aliases": [
+    "Malevich"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alphonse Mucha",
+   "aliases": [
+    "Mucha"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Utagawa Hiroshige",
+   "aliases": [
+    "Hiroshige",
+    "Ando Hiroshige"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "James McNeill Whistler",
+   "aliases": [
+    "Whistler"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Singer Sargent",
+   "aliases": [
+    "Sargent"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Winslow Homer",
+   "aliases": [
+    "Homer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thomas Cole",
+   "tier": 3
+  },
+  {
+   "answer": "Albert Bierstadt",
+   "aliases": [
+    "Bierstadt"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Frederic Edwin Church",
+   "tier": 3
+  },
+  {
+   "answer": "Gilbert Stuart",
+   "tier": 3
+  },
+  {
+   "answer": "George Stubbs",
+   "aliases": [
+    "Stubbs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "William Hogarth",
+   "aliases": [
+    "Hogarth"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John William Waterhouse",
+   "aliases": [
+    "Waterhouse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Edward Burne-Jones",
+   "aliases": [
+    "Burne-Jones"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "William Holman Hunt",
+   "aliases": [
+    "Holman Hunt"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Walter Sickert",
+   "aliases": [
+    "Sickert"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stanley Spencer",
+   "tier": 3
+  },
+  {
+   "answer": "Paula Rego",
+   "aliases": [
+    "Rego"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jenny Saville",
+   "aliases": [
+    "Saville"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Peter Doig",
+   "aliases": [
+    "Doig"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Damien Hirst",
+   "aliases": [
+    "Hirst"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Howard Arkley",
+   "aliases": [
+    "Arkley"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jeffrey Smart",
+   "tier": 3
+  },
+  {
+   "answer": "John Brack",
+   "aliases": [
+    "Brack"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eugene von Guérard",
+   "aliases": [
+    "von Guerard"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Glover",
+   "tier": 3
+  },
+  {
+   "answer": "Conrad Martens",
+   "aliases": [
+    "Martens"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hilma af Klint",
+   "aliases": [
+    "af Klint"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sofonisba Anguissola",
+   "aliases": [
+    "Anguissola"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Judith Leyster",
+   "aliases": [
+    "Leyster"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rachel Ruysch",
+   "aliases": [
+    "Ruysch"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Clara Peeters",
+   "aliases": [
+    "Peeters"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Angelica Kauffman",
+   "aliases": [
+    "Kauffman",
+    "Angelika Kauffmann"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rosa Bonheur",
+   "aliases": [
+    "Bonheur"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Suzanne Valadon",
+   "aliases": [
+    "Valadon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gwen John",
+   "tier": 4
+  },
+  {
+   "answer": "Leonora Carrington",
+   "aliases": [
+    "Carrington"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Remedios Varo",
+   "aliases": [
+    "Varo"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Yves Tanguy",
+   "aliases": [
+    "Tanguy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Giorgio de Chirico",
+   "aliases": [
+    "de Chirico"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Max Ernst",
+   "aliases": [
+    "Ernst"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Paul Delvaux",
+   "aliases": [
+    "Delvaux"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Arshile Gorky",
+   "aliases": [
+    "Gorky"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Clyfford Still",
+   "tier": 4
+  },
+  {
+   "answer": "Barnett Newman",
+   "tier": 4
+  },
+  {
+   "answer": "Robert Motherwell",
+   "aliases": [
+    "Motherwell"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hans Hofmann",
+   "tier": 4
+  },
+  {
+   "answer": "Morris Louis",
+   "tier": 4
+  },
+  {
+   "answer": "Ellsworth Kelly",
+   "tier": 4
+  },
+  {
+   "answer": "Mark Tobey",
+   "tier": 4
+  },
+  {
+   "answer": "Ernst Ludwig Kirchner",
+   "aliases": [
+    "Kirchner"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Franz Marc",
+   "tier": 4
+  },
+  {
+   "answer": "August Macke",
+   "aliases": [
+    "Macke"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Emil Nolde",
+   "aliases": [
+    "Nolde"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Oskar Kokoschka",
+   "aliases": [
+    "Kokoschka"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Otto Dix",
+   "tier": 4
+  },
+  {
+   "answer": "Max Beckmann",
+   "aliases": [
+    "Beckmann"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lyonel Feininger",
+   "aliases": [
+    "Feininger"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Chaim Soutine",
+   "aliases": [
+    "Soutine"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Maurice Utrillo",
+   "aliases": [
+    "Utrillo"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kees van Dongen",
+   "aliases": [
+    "Van Dongen"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "James Ensor",
+   "aliases": [
+    "Ensor"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Vilhelm Hammershøi",
+   "aliases": [
+    "Hammershoi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Akseli Gallen-Kallela",
+   "aliases": [
+    "Gallen-Kallela"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Anders Zorn",
+   "aliases": [
+    "Zorn"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Carl Larsson",
+   "tier": 4
+  },
+  {
+   "answer": "Ivan Shishkin",
+   "aliases": [
+    "Shishkin"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Arkhip Kuindzhi",
+   "aliases": [
+    "Kuindzhi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Isaac Levitan",
+   "aliases": [
+    "Levitan"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Natalia Goncharova",
+   "aliases": [
+    "Goncharova"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lubaina Himid",
+   "aliases": [
+    "Himid"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ito Jakuchu",
+   "aliases": [
+    "Jakuchu"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ogata Korin",
+   "aliases": [
+    "Korin"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Qi Baishi",
+   "tier": 4
+  },
+  {
+   "answer": "Amrita Sher-Gil",
+   "aliases": [
+    "Sher-Gil"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Raja Ravi Varma",
+   "aliases": [
+    "Ravi Varma"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jean Siméon Chardin",
+   "aliases": [
+    "Jean-Baptiste-Simeon Chardin",
+    "Chardin"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hubert Robert",
+   "tier": 4
+  },
+  {
+   "answer": "Joseph Wright of Derby",
+   "aliases": [
+    "Wright of Derby"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Richard Dadd",
+   "aliases": [
+    "Dadd"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "John Martin",
+   "tier": 4
+  },
+  {
+   "answer": "Samuel Palmer",
+   "tier": 4
+  },
+  {
+   "answer": "Ford Madox Brown",
+   "tier": 4
+  },
+  {
+   "answer": "Atkinson Grimshaw",
+   "aliases": [
+    "Grimshaw"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Thomas Eakins",
+   "aliases": [
+    "Eakins"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "George Bellows",
+   "tier": 4
+  },
+  {
+   "answer": "Charles Demuth",
+   "tier": 4
+  },
+  {
+   "answer": "Stuart Davis",
+   "tier": 4
+  },
+  {
+   "answer": "Thomas Hart Benton",
+   "tier": 4
+  },
+  {
+   "answer": "Jacob Lawrence",
+   "tier": 4
+  },
+  {
+   "answer": "Horace Pippin",
+   "tier": 4
+  },
+  {
+   "answer": "Henry Ossawa Tanner",
+   "aliases": [
+    "Henry Tanner"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ethel Carrick",
+   "tier": 4
+  },
+  {
+   "answer": "Hilda Rix Nicholas",
+   "tier": 4
+  },
+  {
+   "answer": "E. Phillips Fox",
+   "aliases": [
+    "Emanuel Phillips Fox",
+    "Phillips Fox"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ian Fairweather",
+   "aliases": [
+    "Fairweather"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Roy de Maistre",
+   "aliases": [
+    "de Maistre"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Albert Tucker",
+   "tier": 4
+  },
+  {
+   "answer": "Joy Hester",
+   "tier": 4
+  },
+  {
+   "answer": "Antonello da Messina",
+   "tier": 5
+  },
+  {
+   "answer": "Cimabue",
+   "tier": 5
+  },
+  {
+   "answer": "Duccio",
+   "aliases": [
+    "Duccio di Buoninsegna"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Simone Martini",
+   "tier": 5
+  },
+  {
+   "answer": "Paolo Uccello",
+   "aliases": [
+    "Uccello"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Carlo Crivelli",
+   "aliases": [
+    "Crivelli"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Adriaen Coorte",
+   "aliases": [
+    "Coorte"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Carel Fabritius",
+   "aliases": [
+    "Fabritius"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Michael Sweerts",
+   "aliases": [
+    "Sweerts"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hendrick Avercamp",
+   "aliases": [
+    "Avercamp"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jean Fouquet",
+   "aliases": [
+    "Fouquet"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Konrad Witz",
+   "tier": 5
+  },
+  {
+   "answer": "Matthias Grünewald",
+   "aliases": [
+    "Grunewald"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jan Gossaert",
+   "aliases": [
+    "Mabuse"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Benjamin Duterrau",
+   "aliases": [
+    "Duterrau"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Louis Buvelot",
+   "aliases": [
+    "Buvelot"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Augustus Earle",
+   "aliases": [
+    "Earle"
+   ],
+   "tier": 6,
+   "lore": "A roving English painter who sailed on the Beagle with Darwin as its first artist and painted early Sydney and New Zealand scenes."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Painter",
+   "aliases": [
+    "Artist",
+    "Painting",
+    "Impressionist",
+    "Impressionism",
+    "Cubism",
+    "Surrealism",
+    "Renaissance"
+   ],
+   "reason": "A style or the job itself, not a painter. Which painter?"
+  },
+  {
+   "answer": "Mona Lisa",
+   "aliases": [
+    "The Starry Night",
+    "The Scream",
+    "Sunflowers",
+    "Water Lilies"
+   ],
+   "reason": "A famous painting, not the person who made it."
+  },
+  {
+   "answer": "Auguste Rodin",
+   "aliases": [
+    "Rodin",
+    "Donatello",
+    "Ron Mueck"
+   ],
+   "reason": "A sculptor, not a painter."
+  },
+  {
+   "answer": "Ansel Adams",
+   "aliases": [
+    "Annie Leibovitz",
+    "Max Dupain"
+   ],
+   "reason": "A photographer, not a painter."
+  }
+ ],
+ "section": "World"
+}

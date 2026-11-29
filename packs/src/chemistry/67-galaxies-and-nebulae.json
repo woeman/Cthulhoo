@@ -1,0 +1,879 @@
+{
+ "id": "chemistry-galaxies-and-nebulae",
+ "text": "Name a galaxy, nebula or star cluster.",
+ "category": "science",
+ "flavor": "Clouds of glowing gas, spirals of a billion suns, all impossibly far. The dark between them is the oldest sea.",
+ "rules": "Any named galaxy, nebula, supernova remnant or star cluster, by its name or catalogue number such as M31 or NGC 7293.",
+ "answers": [
+  {
+   "answer": "Milky Way",
+   "aliases": [
+    "Our galaxy",
+    "Milky Way galaxy"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Andromeda",
+   "aliases": [
+    "Andromeda Galaxy",
+    "M31",
+    "Messier 31"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Orion Nebula",
+   "aliases": [
+    "M42",
+    "Great Orion Nebula"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pleiades",
+   "aliases": [
+    "Seven Sisters",
+    "M45",
+    "Subaru"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Crab Nebula",
+   "aliases": [
+    "M1",
+    "Crab"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Large Magellanic Cloud",
+   "aliases": [
+    "LMC"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Small Magellanic Cloud",
+   "aliases": [
+    "SMC"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Magellanic Clouds",
+   "aliases": [
+    "Magellanic Cloud"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Horsehead Nebula",
+   "aliases": [
+    "Horsehead",
+    "Barnard 33"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pillars of Creation",
+   "tier": 1
+  },
+  {
+   "answer": "Eagle Nebula",
+   "aliases": [
+    "M16",
+    "Star Queen Nebula"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Carina Nebula",
+   "aliases": [
+    "Eta Carinae Nebula",
+    "Great Nebula in Carina"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ring Nebula",
+   "aliases": [
+    "M57"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Helix Nebula",
+   "aliases": [
+    "Eye of God",
+    "NGC 7293",
+    "Eye of Sauron"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cat's Eye Nebula",
+   "aliases": [
+    "NGC 6543"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lagoon Nebula",
+   "aliases": [
+    "M8"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trifid Nebula",
+   "aliases": [
+    "M20"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Omega Nebula",
+   "aliases": [
+    "Swan Nebula",
+    "M17"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rosette Nebula",
+   "tier": 2
+  },
+  {
+   "answer": "Tarantula Nebula",
+   "aliases": [
+    "30 Doradus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Butterfly Nebula",
+   "tier": 2
+  },
+  {
+   "answer": "Dumbbell Nebula",
+   "aliases": [
+    "M27"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Veil Nebula",
+   "aliases": [
+    "Cygnus Loop"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "North America Nebula",
+   "tier": 2
+  },
+  {
+   "answer": "Triangulum Galaxy",
+   "aliases": [
+    "M33",
+    "Pinwheel Triangulum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Whirlpool Galaxy",
+   "aliases": [
+    "M51"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pinwheel Galaxy",
+   "aliases": [
+    "M101"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sombrero Galaxy",
+   "aliases": [
+    "M104"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Black Eye Galaxy",
+   "aliases": [
+    "M64"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cigar Galaxy",
+   "aliases": [
+    "M82"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bode's Galaxy",
+   "aliases": [
+    "M81"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Centaurus A",
+   "aliases": [
+    "NGC 5128"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Messier 87",
+   "aliases": [
+    "M87",
+    "Virgo A"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Omega Centauri",
+   "tier": 2
+  },
+  {
+   "answer": "Jewel Box",
+   "aliases": [
+    "Kappa Crucis Cluster"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hyades",
+   "tier": 2
+  },
+  {
+   "answer": "Beehive Cluster",
+   "aliases": [
+    "Praesepe",
+    "M44"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coalsack",
+   "aliases": [
+    "Coalsack Nebula"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Emu in the Sky",
+   "tier": 2
+  },
+  {
+   "answer": "Hercules Cluster",
+   "aliases": [
+    "Great Globular Cluster in Hercules",
+    "M13"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "47 Tucanae",
+   "aliases": [
+    "47 Tuc"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Double Cluster",
+   "aliases": [
+    "h and Chi Persei"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wild Duck Cluster",
+   "aliases": [
+    "M11"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Butterfly Cluster",
+   "aliases": [
+    "M6"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ptolemy Cluster",
+   "aliases": [
+    "M7"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wishing Well Cluster",
+   "tier": 3
+  },
+  {
+   "answer": "Southern Pleiades",
+   "aliases": [
+    "IC 2602",
+    "Theta Carinae Cluster"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Christmas Tree Cluster",
+   "tier": 3
+  },
+  {
+   "answer": "Westerlund 1",
+   "tier": 3
+  },
+  {
+   "answer": "Arches Cluster",
+   "tier": 3
+  },
+  {
+   "answer": "Quintuplet Cluster",
+   "tier": 3
+  },
+  {
+   "answer": "Trapezium",
+   "tier": 3
+  },
+  {
+   "answer": "M3",
+   "aliases": [
+    "Messier 3"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "M4",
+   "aliases": [
+    "Messier 4"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "M15",
+   "aliases": [
+    "Messier 15"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "M22",
+   "aliases": [
+    "Messier 22"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "M92",
+   "tier": 3
+  },
+  {
+   "answer": "M80",
+   "tier": 3
+  },
+  {
+   "answer": "NGC 6397",
+   "tier": 3
+  },
+  {
+   "answer": "Running Chicken Nebula",
+   "aliases": [
+    "Lambda Centauri Nebula"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Southern Ring Nebula",
+   "aliases": [
+    "Eight-Burst Nebula"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ghost of Jupiter",
+   "tier": 3
+  },
+  {
+   "answer": "Eskimo Nebula",
+   "aliases": [
+    "Clown-faced Nebula"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Red Rectangle",
+   "tier": 3
+  },
+  {
+   "answer": "Boomerang Nebula",
+   "tier": 3
+  },
+  {
+   "answer": "Egg Nebula",
+   "tier": 3
+  },
+  {
+   "answer": "Hourglass Nebula",
+   "tier": 3
+  },
+  {
+   "answer": "Owl Nebula",
+   "aliases": [
+    "M97"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Little Dumbbell",
+   "aliases": [
+    "M76"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saturn Nebula",
+   "tier": 3
+  },
+  {
+   "answer": "Blinking Planetary",
+   "tier": 3
+  },
+  {
+   "answer": "Bubble Nebula",
+   "tier": 3
+  },
+  {
+   "answer": "Cone Nebula",
+   "tier": 3
+  },
+  {
+   "answer": "Flame Nebula",
+   "tier": 3
+  },
+  {
+   "answer": "Running Man Nebula",
+   "tier": 3
+  },
+  {
+   "answer": "Witch Head Nebula",
+   "tier": 3
+  },
+  {
+   "answer": "Heart Nebula",
+   "tier": 3
+  },
+  {
+   "answer": "Soul Nebula",
+   "tier": 3
+  },
+  {
+   "answer": "Pelican Nebula",
+   "tier": 3
+  },
+  {
+   "answer": "California Nebula",
+   "tier": 3
+  },
+  {
+   "answer": "Iris Nebula",
+   "tier": 3
+  },
+  {
+   "answer": "Pacman Nebula",
+   "tier": 3
+  },
+  {
+   "answer": "Crescent Nebula",
+   "tier": 3
+  },
+  {
+   "answer": "Elephant's Trunk Nebula",
+   "aliases": [
+    "Elephants Trunk"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cocoon Nebula",
+   "tier": 3
+  },
+  {
+   "answer": "Thor's Helmet",
+   "tier": 3
+  },
+  {
+   "answer": "Medusa Nebula",
+   "tier": 3
+  },
+  {
+   "answer": "Prawn Nebula",
+   "tier": 3
+  },
+  {
+   "answer": "Cat's Paw Nebula",
+   "tier": 3
+  },
+  {
+   "answer": "Statue of Liberty Nebula",
+   "tier": 3
+  },
+  {
+   "answer": "Fox Fur Nebula",
+   "tier": 3
+  },
+  {
+   "answer": "Seagull Nebula",
+   "tier": 3
+  },
+  {
+   "answer": "Monkey Head Nebula",
+   "tier": 3
+  },
+  {
+   "answer": "Gum Nebula",
+   "tier": 3
+  },
+  {
+   "answer": "Barnard's Loop",
+   "tier": 3
+  },
+  {
+   "answer": "Rho Ophiuchi",
+   "aliases": [
+    "Rho Ophiuchi cloud complex"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pipe Nebula",
+   "aliases": [
+    "Dark Horse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Snake Nebula",
+   "tier": 3
+  },
+  {
+   "answer": "Cassiopeia A",
+   "tier": 3
+  },
+  {
+   "answer": "Tycho's supernova remnant",
+   "aliases": [
+    "Tycho's Nova remnant"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kepler's supernova remnant",
+   "tier": 3
+  },
+  {
+   "answer": "SN 1987A",
+   "tier": 3
+  },
+  {
+   "answer": "Vela supernova remnant",
+   "aliases": [
+    "Vela remnant"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Simeis 147",
+   "aliases": [
+    "Spaghetti Nebula"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jellyfish Nebula",
+   "tier": 3
+  },
+  {
+   "answer": "Sculptor Galaxy",
+   "aliases": [
+    "Silver Dollar Galaxy",
+    "NGC 253"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sunflower Galaxy",
+   "aliases": [
+    "M63"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tadpole Galaxy",
+   "tier": 3
+  },
+  {
+   "answer": "Antennae Galaxies",
+   "aliases": [
+    "Antennae"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cartwheel Galaxy",
+   "tier": 3
+  },
+  {
+   "answer": "Mice Galaxies",
+   "aliases": [
+    "The Mice"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hoag's Object",
+   "tier": 3
+  },
+  {
+   "answer": "Stephan's Quintet",
+   "tier": 3
+  },
+  {
+   "answer": "Seyfert's Sextet",
+   "tier": 3
+  },
+  {
+   "answer": "Leo Triplet",
+   "tier": 3
+  },
+  {
+   "answer": "Fireworks Galaxy",
+   "tier": 3
+  },
+  {
+   "answer": "Needle Galaxy",
+   "tier": 3
+  },
+  {
+   "answer": "Southern Pinwheel",
+   "aliases": [
+    "M83"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Circinus Galaxy",
+   "tier": 3
+  },
+  {
+   "answer": "Sagittarius Dwarf",
+   "aliases": [
+    "Sagittarius Dwarf Elliptical"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Canis Major Dwarf",
+   "tier": 3
+  },
+  {
+   "answer": "Barnard's Galaxy",
+   "tier": 3
+  },
+  {
+   "answer": "Wolf-Lundmark-Melotte",
+   "aliases": [
+    "WLM"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Phoenix Dwarf",
+   "tier": 3
+  },
+  {
+   "answer": "Leo I",
+   "tier": 3
+  },
+  {
+   "answer": "Draco Dwarf",
+   "tier": 3
+  },
+  {
+   "answer": "Fornax Dwarf",
+   "tier": 3
+  },
+  {
+   "answer": "Sculptor Dwarf",
+   "tier": 3
+  },
+  {
+   "answer": "Maffei 1",
+   "tier": 3
+  },
+  {
+   "answer": "IC 1101",
+   "tier": 3
+  },
+  {
+   "answer": "Malin 1",
+   "tier": 3
+  },
+  {
+   "answer": "Virgo Cluster",
+   "tier": 3
+  },
+  {
+   "answer": "Coma Cluster",
+   "tier": 3
+  },
+  {
+   "answer": "Local Group",
+   "tier": 3
+  },
+  {
+   "answer": "Laniakea",
+   "aliases": [
+    "Laniakea Supercluster"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bullet Cluster",
+   "tier": 3
+  },
+  {
+   "answer": "El Gordo",
+   "tier": 3
+  },
+  {
+   "answer": "Pandora's Cluster",
+   "aliases": [
+    "Abell 2744"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "GN-z11",
+   "tier": 3
+  },
+  {
+   "answer": "JADES-GS-z14-0",
+   "tier": 3
+  },
+  {
+   "answer": "Cosmos Redshift 7",
+   "tier": 3
+  },
+  {
+   "answer": "3C 273",
+   "tier": 3
+  },
+  {
+   "answer": "TON 618",
+   "tier": 3
+  },
+  {
+   "answer": "Hanny's Voorwerp",
+   "tier": 3
+  },
+  {
+   "answer": "Abell 1689",
+   "tier": 4
+  },
+  {
+   "answer": "Fornax Cluster",
+   "tier": 4
+  },
+  {
+   "answer": "Perseus Cluster",
+   "tier": 4
+  },
+  {
+   "answer": "Hydra Cluster",
+   "tier": 4
+  },
+  {
+   "answer": "Norma Cluster",
+   "tier": 4
+  },
+  {
+   "answer": "Shapley Supercluster",
+   "tier": 4
+  },
+  {
+   "answer": "Hercules-Corona Borealis Great Wall",
+   "tier": 4
+  },
+  {
+   "answer": "Gaia-Enceladus",
+   "aliases": [
+    "Gaia Sausage"
+   ],
+   "tier": 6,
+   "lore": "A small galaxy that crashed into the Milky Way about 10 billion years ago. Its stars still move on strange, stretched-out orbits through ours."
+  },
+  {
+   "answer": "Mystic Mountain",
+   "tier": 6,
+   "lore": "A three-light-year pillar of gas and dust in the Carina Nebula, made famous by a Hubble photo for the telescope's 20th birthday in 2010."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Galaxy",
+   "aliases": [
+    "Nebula",
+    "Star",
+    "Cluster",
+    "Universe",
+    "Space",
+    "Black hole",
+    "Constellation"
+   ],
+   "reason": "Which one? The deep wants a name."
+  },
+  {
+   "answer": "Orion",
+   "aliases": [
+    "Scorpius",
+    "Southern Cross",
+    "Crux",
+    "Big Dipper",
+    "Ursa Major",
+    "Saucepan"
+   ],
+   "reason": "A constellation or star pattern, not a galaxy or nebula. What lies inside it?"
+  },
+  {
+   "answer": "Sirius",
+   "aliases": [
+    "Betelgeuse",
+    "Polaris",
+    "Alpha Centauri",
+    "Sun"
+   ],
+   "reason": "A star or star system, not a cluster, nebula or galaxy."
+  },
+  {
+   "answer": "Galaxy Far Far Away",
+   "aliases": [
+    "Death Star"
+   ],
+   "reason": "From the films. Which one is real?"
+  }
+ ],
+ "section": "Starters"
+}

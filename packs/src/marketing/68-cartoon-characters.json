@@ -1,0 +1,1100 @@
+{
+ "id": "marketing-cartoon-characters",
+ "text": "Name a cartoon character.",
+ "category": "culture",
+ "flavor": "Saturday mornings of anvils, carrots and talking dogs. Even the drowned remember the theme songs.",
+ "rules": "Any character from an animated TV show, film or comic strip, by name.",
+ "answers": [
+  {
+   "answer": "Mickey Mouse",
+   "aliases": [
+    "Mickey",
+    "Micky Mouse"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bugs Bunny",
+   "aliases": [
+    "Bugs"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "SpongeBob",
+   "aliases": [
+    "SpongeBob SquarePants"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Homer Simpson",
+   "tier": 1,
+   "aliases": [
+    "Homer"
+   ]
+  },
+  {
+   "answer": "Bart Simpson",
+   "tier": 1,
+   "aliases": [
+    "Bart"
+   ]
+  },
+  {
+   "answer": "Lisa Simpson",
+   "tier": 1
+  },
+  {
+   "answer": "Marge Simpson",
+   "tier": 1
+  },
+  {
+   "answer": "Maggie Simpson",
+   "tier": 1
+  },
+  {
+   "answer": "Scooby-Doo",
+   "tier": 1,
+   "aliases": [
+    "Scooby"
+   ]
+  },
+  {
+   "answer": "Shaggy",
+   "tier": 1
+  },
+  {
+   "answer": "Donald Duck",
+   "aliases": [
+    "Donald"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Peppa Pig",
+   "tier": 1,
+   "aliases": [
+    "Peppa"
+   ]
+  },
+  {
+   "answer": "George Pig",
+   "tier": 1
+  },
+  {
+   "answer": "Bluey",
+   "tier": 1
+  },
+  {
+   "answer": "Bingo",
+   "tier": 1
+  },
+  {
+   "answer": "Bandit",
+   "tier": 1
+  },
+  {
+   "answer": "Tom and Jerry",
+   "tier": 1
+  },
+  {
+   "answer": "Tom",
+   "tier": 1
+  },
+  {
+   "answer": "Jerry",
+   "tier": 1
+  },
+  {
+   "answer": "Pikachu",
+   "tier": 1
+  },
+  {
+   "answer": "Ash Ketchum",
+   "tier": 1,
+   "aliases": [
+    "Ash"
+   ]
+  },
+  {
+   "answer": "Goofy",
+   "tier": 2
+  },
+  {
+   "answer": "Pluto",
+   "tier": 2
+  },
+  {
+   "answer": "Minnie Mouse",
+   "tier": 2,
+   "aliases": [
+    "Minnie"
+   ]
+  },
+  {
+   "answer": "Daisy Duck",
+   "tier": 2
+  },
+  {
+   "answer": "Daffy Duck",
+   "tier": 2
+  },
+  {
+   "answer": "Porky Pig",
+   "tier": 2
+  },
+  {
+   "answer": "Tweety",
+   "tier": 2,
+   "aliases": [
+    "Tweety Bird"
+   ]
+  },
+  {
+   "answer": "Sylvester",
+   "tier": 2
+  },
+  {
+   "answer": "Road Runner",
+   "tier": 2
+  },
+  {
+   "answer": "Wile E. Coyote",
+   "tier": 2
+  },
+  {
+   "answer": "Taz",
+   "tier": 2,
+   "aliases": [
+    "Tasmanian Devil"
+   ]
+  },
+  {
+   "answer": "Elmer Fudd",
+   "tier": 2
+  },
+  {
+   "answer": "Yosemite Sam",
+   "tier": 2
+  },
+  {
+   "answer": "Foghorn Leghorn",
+   "tier": 2
+  },
+  {
+   "answer": "Speedy Gonzales",
+   "tier": 2
+  },
+  {
+   "answer": "Pepé Le Pew",
+   "tier": 2
+  },
+  {
+   "answer": "Marvin the Martian",
+   "tier": 2
+  },
+  {
+   "answer": "Lola Bunny",
+   "tier": 2
+  },
+  {
+   "answer": "Patrick Star",
+   "tier": 2,
+   "aliases": [
+    "Patrick"
+   ]
+  },
+  {
+   "answer": "Squidward",
+   "tier": 2
+  },
+  {
+   "answer": "Mr Krabs",
+   "tier": 2
+  },
+  {
+   "answer": "Sandy Cheeks",
+   "tier": 2
+  },
+  {
+   "answer": "Plankton",
+   "tier": 2
+  },
+  {
+   "answer": "Gary",
+   "tier": 2
+  },
+  {
+   "answer": "Fred Flintstone",
+   "tier": 2,
+   "aliases": [
+    "Fred"
+   ]
+  },
+  {
+   "answer": "Wilma",
+   "tier": 2
+  },
+  {
+   "answer": "Barney Rubble",
+   "tier": 2
+  },
+  {
+   "answer": "Betty Rubble",
+   "tier": 2
+  },
+  {
+   "answer": "Pebbles",
+   "tier": 2
+  },
+  {
+   "answer": "Bamm-Bamm",
+   "tier": 2
+  },
+  {
+   "answer": "Dino",
+   "tier": 2
+  },
+  {
+   "answer": "George Jetson",
+   "tier": 2
+  },
+  {
+   "answer": "The Jetsons",
+   "tier": 2
+  },
+  {
+   "answer": "Astro",
+   "tier": 2
+  },
+  {
+   "answer": "Rosie the Robot",
+   "tier": 2
+  },
+  {
+   "answer": "Yogi Bear",
+   "tier": 2
+  },
+  {
+   "answer": "Boo-Boo",
+   "tier": 2
+  },
+  {
+   "answer": "Huckleberry Hound",
+   "tier": 2
+  },
+  {
+   "answer": "Top Cat",
+   "tier": 2
+  },
+  {
+   "answer": "Snagglepuss",
+   "tier": 2
+  },
+  {
+   "answer": "Quick Draw McGraw",
+   "tier": 2
+  },
+  {
+   "answer": "Popeye",
+   "tier": 2
+  },
+  {
+   "answer": "Olive Oyl",
+   "tier": 2
+  },
+  {
+   "answer": "Bluto",
+   "tier": 2
+  },
+  {
+   "answer": "Garfield",
+   "tier": 2
+  },
+  {
+   "answer": "Odie",
+   "tier": 2
+  },
+  {
+   "answer": "Jon Arbuckle",
+   "tier": 2
+  },
+  {
+   "answer": "Snoopy",
+   "tier": 2
+  },
+  {
+   "answer": "Charlie Brown",
+   "tier": 2
+  },
+  {
+   "answer": "Woodstock",
+   "tier": 2
+  },
+  {
+   "answer": "Linus",
+   "tier": 2
+  },
+  {
+   "answer": "Lucy",
+   "tier": 2
+  },
+  {
+   "answer": "Peppermint Patty",
+   "tier": 2
+  },
+  {
+   "answer": "Winnie the Pooh",
+   "tier": 2,
+   "aliases": [
+    "Pooh",
+    "Pooh Bear"
+   ]
+  },
+  {
+   "answer": "Tigger",
+   "tier": 2
+  },
+  {
+   "answer": "Piglet",
+   "tier": 2
+  },
+  {
+   "answer": "Eeyore",
+   "tier": 2
+  },
+  {
+   "answer": "Christopher Robin",
+   "tier": 2
+  },
+  {
+   "answer": "Shrek",
+   "tier": 2
+  },
+  {
+   "answer": "Donkey",
+   "tier": 2
+  },
+  {
+   "answer": "Fiona",
+   "tier": 2
+  },
+  {
+   "answer": "Puss in Boots",
+   "tier": 2
+  },
+  {
+   "answer": "Woody",
+   "tier": 2
+  },
+  {
+   "answer": "Buzz Lightyear",
+   "tier": 2,
+   "aliases": [
+    "Buzz"
+   ]
+  },
+  {
+   "answer": "Jessie",
+   "tier": 2
+  },
+  {
+   "answer": "Rex",
+   "tier": 2
+  },
+  {
+   "answer": "Mr Potato Head",
+   "tier": 2
+  },
+  {
+   "answer": "Nemo",
+   "tier": 2
+  },
+  {
+   "answer": "Dory",
+   "tier": 2
+  },
+  {
+   "answer": "Marlin",
+   "tier": 2
+  },
+  {
+   "answer": "Simba",
+   "tier": 2
+  },
+  {
+   "answer": "Mufasa",
+   "tier": 2
+  },
+  {
+   "answer": "Scar",
+   "tier": 2
+  },
+  {
+   "answer": "Timon",
+   "tier": 2
+  },
+  {
+   "answer": "Pumbaa",
+   "tier": 2
+  },
+  {
+   "answer": "Nala",
+   "tier": 2
+  },
+  {
+   "answer": "Elsa",
+   "tier": 2
+  },
+  {
+   "answer": "Anna",
+   "tier": 2
+  },
+  {
+   "answer": "Olaf",
+   "tier": 2
+  },
+  {
+   "answer": "Kristoff",
+   "tier": 2
+  },
+  {
+   "answer": "Sven",
+   "tier": 2
+  },
+  {
+   "answer": "Ariel",
+   "tier": 2
+  },
+  {
+   "answer": "Belle",
+   "tier": 2
+  },
+  {
+   "answer": "Cinderella",
+   "tier": 2
+  },
+  {
+   "answer": "Snow White",
+   "tier": 2
+  },
+  {
+   "answer": "Aurora",
+   "tier": 2
+  },
+  {
+   "answer": "Jasmine",
+   "tier": 2
+  },
+  {
+   "answer": "Moana",
+   "tier": 2
+  },
+  {
+   "answer": "Rapunzel",
+   "tier": 2
+  },
+  {
+   "answer": "Mulan",
+   "tier": 2
+  },
+  {
+   "answer": "Tiana",
+   "tier": 2
+  },
+  {
+   "answer": "Pocahontas",
+   "tier": 2
+  },
+  {
+   "answer": "Stitch",
+   "aliases": [
+    "Lilo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dumbo",
+   "tier": 2
+  },
+  {
+   "answer": "Bambi",
+   "tier": 2
+  },
+  {
+   "answer": "Thumper",
+   "tier": 2
+  },
+  {
+   "answer": "Pinocchio",
+   "tier": 2
+  },
+  {
+   "answer": "Jiminy Cricket",
+   "tier": 2
+  },
+  {
+   "answer": "Peter Griffin",
+   "tier": 2
+  },
+  {
+   "answer": "Stewie",
+   "tier": 2
+  },
+  {
+   "answer": "Brian",
+   "tier": 2
+  },
+  {
+   "answer": "Family Guy",
+   "tier": 2
+  },
+  {
+   "answer": "Rick",
+   "tier": 2
+  },
+  {
+   "answer": "Morty",
+   "tier": 2
+  },
+  {
+   "answer": "Rick and Morty",
+   "tier": 2
+  },
+  {
+   "answer": "Ben 10 / Ben Tennyson",
+   "tier": 2
+  },
+  {
+   "answer": "Dora",
+   "tier": 2,
+   "aliases": [
+    "Dora the Explorer"
+   ]
+  },
+  {
+   "answer": "Boots",
+   "tier": 2
+  },
+  {
+   "answer": "Swiper",
+   "tier": 2
+  },
+  {
+   "answer": "Paw Patrol",
+   "tier": 2
+  },
+  {
+   "answer": "Chase",
+   "tier": 2
+  },
+  {
+   "answer": "Marshall",
+   "tier": 2
+  },
+  {
+   "answer": "Skye",
+   "tier": 2
+  },
+  {
+   "answer": "Rubble",
+   "tier": 2
+  },
+  {
+   "answer": "Ryder",
+   "tier": 2
+  },
+  {
+   "answer": "Thomas the Tank Engine / Thomas",
+   "tier": 2
+  },
+  {
+   "answer": "Teletubbies",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A puppet show rather than a cartoon, but the deep says eh-oh."
+    }
+   ]
+  },
+  {
+   "answer": "Dennis the Menace",
+   "tier": 2
+  },
+  {
+   "answer": "Gnasher",
+   "tier": 2
+  },
+  {
+   "answer": "Calvin",
+   "tier": 2
+  },
+  {
+   "answer": "Hobbes",
+   "tier": 2
+  },
+  {
+   "answer": "Calvin and Hobbes",
+   "tier": 2
+  },
+  {
+   "answer": "Tintin",
+   "tier": 2
+  },
+  {
+   "answer": "Snowy",
+   "tier": 2
+  },
+  {
+   "answer": "Captain Haddock",
+   "tier": 2
+  },
+  {
+   "answer": "Asterix",
+   "tier": 2
+  },
+  {
+   "answer": "Obelix",
+   "tier": 2
+  },
+  {
+   "answer": "Getafix",
+   "tier": 2
+  },
+  {
+   "answer": "Astro Boy",
+   "tier": 2
+  },
+  {
+   "answer": "Doraemon",
+   "tier": 2
+  },
+  {
+   "answer": "Hello Kitty",
+   "tier": 2
+  },
+  {
+   "answer": "Totoro",
+   "tier": 2
+  },
+  {
+   "answer": "Sailor Moon",
+   "tier": 2
+  },
+  {
+   "answer": "Goku",
+   "tier": 2
+  },
+  {
+   "answer": "Naruto",
+   "tier": 2
+  },
+  {
+   "answer": "Luffy",
+   "tier": 2
+  },
+  {
+   "answer": "Mario",
+   "tier": 2
+  },
+  {
+   "answer": "Luigi",
+   "tier": 2
+  },
+  {
+   "answer": "Sonic",
+   "tier": 2,
+   "aliases": [
+    "Sonic the Hedgehog"
+   ]
+  },
+  {
+   "answer": "Pink Panther",
+   "tier": 2
+  },
+  {
+   "answer": "Inspector Gadget",
+   "tier": 2
+  },
+  {
+   "answer": "Penny",
+   "tier": 2
+  },
+  {
+   "answer": "Brain",
+   "tier": 2
+  },
+  {
+   "answer": "Felix the Cat",
+   "tier": 2
+  },
+  {
+   "answer": "Betty Boop",
+   "tier": 2
+  },
+  {
+   "answer": "Casper",
+   "tier": 2,
+   "aliases": [
+    "Casper the Friendly Ghost"
+   ]
+  },
+  {
+   "answer": "Woody Woodpecker",
+   "tier": 2
+  },
+  {
+   "answer": "Mighty Mouse",
+   "tier": 2
+  },
+  {
+   "answer": "Underdog",
+   "tier": 2
+  },
+  {
+   "answer": "He-Man",
+   "tier": 2
+  },
+  {
+   "answer": "She-Ra",
+   "tier": 2
+  },
+  {
+   "answer": "Skeletor",
+   "tier": 2
+  },
+  {
+   "answer": "Optimus Prime",
+   "tier": 2
+  },
+  {
+   "answer": "Megatron",
+   "tier": 2
+  },
+  {
+   "answer": "Transformers",
+   "tier": 2
+  },
+  {
+   "answer": "Leonardo",
+   "tier": 2
+  },
+  {
+   "answer": "Michelangelo",
+   "tier": 2
+  },
+  {
+   "answer": "Donatello",
+   "tier": 2
+  },
+  {
+   "answer": "Raphael",
+   "tier": 2
+  },
+  {
+   "answer": "Teenage Mutant Ninja Turtles",
+   "tier": 2,
+   "aliases": [
+    "Ninja Turtles"
+   ]
+  },
+  {
+   "answer": "Splinter",
+   "tier": 2
+  },
+  {
+   "answer": "Shredder",
+   "tier": 2
+  },
+  {
+   "answer": "Powerpuff Girls",
+   "tier": 2
+  },
+  {
+   "answer": "Blossom",
+   "tier": 2
+  },
+  {
+   "answer": "Bubbles",
+   "tier": 2
+  },
+  {
+   "answer": "Buttercup",
+   "tier": 2
+  },
+  {
+   "answer": "Mojo Jojo",
+   "tier": 2
+  },
+  {
+   "answer": "Dexter",
+   "tier": 2
+  },
+  {
+   "answer": "Johnny Bravo",
+   "tier": 2
+  },
+  {
+   "answer": "Courage the Cowardly Dog",
+   "tier": 2,
+   "aliases": [
+    "Courage"
+   ]
+  },
+  {
+   "answer": "Phineas",
+   "tier": 2
+  },
+  {
+   "answer": "Ferb",
+   "tier": 2
+  },
+  {
+   "answer": "Perry the Platypus",
+   "tier": 2
+  },
+  {
+   "answer": "Doofenshmirtz",
+   "tier": 2
+  },
+  {
+   "answer": "Finn",
+   "tier": 2
+  },
+  {
+   "answer": "Jake",
+   "tier": 2
+  },
+  {
+   "answer": "Adventure Time",
+   "tier": 2
+  },
+  {
+   "answer": "Fireman Sam",
+   "tier": 2
+  },
+  {
+   "answer": "Postman Pat",
+   "tier": 2
+  },
+  {
+   "answer": "Bob the Builder",
+   "tier": 2
+  },
+  {
+   "answer": "Noddy",
+   "tier": 2
+  },
+  {
+   "answer": "Wallace",
+   "tier": 2
+  },
+  {
+   "answer": "Gromit",
+   "tier": 2
+  },
+  {
+   "answer": "Shaun the Sheep",
+   "tier": 2
+  },
+  {
+   "answer": "Dogtanian",
+   "tier": 2
+  },
+  {
+   "answer": "Danger Mouse",
+   "tier": 2
+  },
+  {
+   "answer": "Penfold",
+   "tier": 2
+  },
+  {
+   "answer": "Count Duckula",
+   "tier": 2
+  },
+  {
+   "answer": "Bananaman",
+   "tier": 2
+  },
+  {
+   "answer": "Kim Possible",
+   "tier": 2
+  },
+  {
+   "answer": "Ron Stoppable",
+   "tier": 2
+  },
+  {
+   "answer": "Rufus",
+   "tier": 2
+  },
+  {
+   "answer": "Arthur",
+   "tier": 2
+  },
+  {
+   "answer": "DW",
+   "tier": 2
+  },
+  {
+   "answer": "Franklin",
+   "tier": 2
+  },
+  {
+   "answer": "Clifford",
+   "tier": 2
+  },
+  {
+   "answer": "Caillou",
+   "tier": 2
+  },
+  {
+   "answer": "The Wiggles",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Real people, not cartoons, though they have been drawn. The deep lets them dance in."
+    }
+   ]
+  },
+  {
+   "answer": "Blinky Bill",
+   "tier": 2
+  },
+  {
+   "answer": "Ruff Ruff",
+   "tier": 2
+  },
+  {
+   "answer": "Possum Magic",
+   "tier": 2
+  },
+  {
+   "answer": "Grug",
+   "tier": 2
+  },
+  {
+   "answer": "Hamish the Hippo",
+   "tier": 2
+  },
+  {
+   "answer": "Bananas in Pyjamas",
+   "tier": 2
+  },
+  {
+   "answer": "Mr Magoo",
+   "tier": 3
+  },
+  {
+   "answer": "Droopy",
+   "tier": 3
+  },
+  {
+   "answer": "Deputy Dawg",
+   "tier": 3
+  },
+  {
+   "answer": "Hong Kong Phooey",
+   "tier": 3
+  },
+  {
+   "answer": "Scrappy-Doo",
+   "tier": 3
+  },
+  {
+   "answer": "Jessica Rabbit",
+   "aliases": [
+    "Roger Rabbit"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bojack Horseman",
+   "tier": 3
+  },
+  {
+   "answer": "Bob Belcher",
+   "tier": 3
+  },
+  {
+   "answer": "Tina Belcher",
+   "tier": 3
+  },
+  {
+   "answer": "Hank Hill",
+   "tier": 3
+  },
+  {
+   "answer": "Beavis",
+   "tier": 3
+  },
+  {
+   "answer": "Butt-Head",
+   "tier": 3
+  },
+  {
+   "answer": "Dick Dastardly",
+   "tier": 3
+  },
+  {
+   "answer": "Muttley",
+   "tier": 3
+  },
+  {
+   "answer": "Penelope Pitstop",
+   "tier": 3
+  },
+  {
+   "answer": "Gumby",
+   "aliases": [
+    "Pokey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ludwig",
+   "tier": 3
+  },
+  {
+   "answer": "Roobarb",
+   "tier": 3
+  },
+  {
+   "answer": "Custard",
+   "tier": 3
+  },
+  {
+   "answer": "Mr Benn",
+   "tier": 3
+  },
+  {
+   "answer": "Bod",
+   "tier": 3
+  },
+  {
+   "answer": "Gertie the Dinosaur",
+   "tier": 6,
+   "lore": "Winsor McCay's 1914 dinosaur, one of the first cartoon characters with a personality of her own."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Cartoon",
+   "aliases": [
+    "Cartoons",
+    "Animation",
+    "Anime",
+    "Comic",
+    "Disney",
+    "Pixar",
+    "Looney Tunes",
+    "Nickelodeon",
+    "Cartoon Network"
+   ],
+   "reason": "A studio or a kind of show. Which character?"
+  }
+ ],
+ "section": "Brands"
+}

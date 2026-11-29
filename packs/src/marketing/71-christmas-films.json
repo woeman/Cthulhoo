@@ -1,0 +1,486 @@
+{
+ "id": "marketing-christmas-films",
+ "text": "Name a Christmas film.",
+ "category": "culture",
+ "flavor": "Snow on the window, tinsel on the tree. In the deep, the carols are sung by things with no mouths.",
+ "rules": "Any film set at Christmas or about Christmas, live action or animated, by its title. TV specials count.",
+ "answers": [
+  {
+   "answer": "Home Alone",
+   "aliases": [
+    "Home Alone 2",
+    "Home Alone 2: Lost in New York"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Elf",
+   "tier": 1
+  },
+  {
+   "answer": "The Grinch",
+   "aliases": [
+    "How the Grinch Stole Christmas",
+    "Dr. Seuss' How the Grinch Stole Christmas"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Love Actually",
+   "tier": 1
+  },
+  {
+   "answer": "The Polar Express",
+   "tier": 1
+  },
+  {
+   "answer": "A Christmas Carol",
+   "aliases": [
+    "Scrooge"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "It's a Wonderful Life",
+   "tier": 1
+  },
+  {
+   "answer": "The Santa Clause",
+   "aliases": [
+    "The Santa Clause 2"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Miracle on 34th Street",
+   "tier": 1
+  },
+  {
+   "answer": "The Nightmare Before Christmas",
+   "tier": 1
+  },
+  {
+   "answer": "The Muppet Christmas Carol",
+   "tier": 2
+  },
+  {
+   "answer": "Die Hard",
+   "tier": 2
+  },
+  {
+   "answer": "National Lampoon's Christmas Vacation",
+   "aliases": [
+    "Christmas Vacation"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Holiday",
+   "tier": 2
+  },
+  {
+   "answer": "Bad Santa",
+   "tier": 2
+  },
+  {
+   "answer": "Jingle All the Way",
+   "tier": 2
+  },
+  {
+   "answer": "Arthur Christmas",
+   "tier": 2
+  },
+  {
+   "answer": "Klaus",
+   "tier": 2
+  },
+  {
+   "answer": "Frosty the Snowman",
+   "tier": 2
+  },
+  {
+   "answer": "Rudolph the Red-Nosed Reindeer",
+   "aliases": [
+    "Rudolph"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Snowman",
+   "tier": 2
+  },
+  {
+   "answer": "A Charlie Brown Christmas",
+   "tier": 2
+  },
+  {
+   "answer": "Scrooged",
+   "tier": 2
+  },
+  {
+   "answer": "White Christmas",
+   "tier": 2
+  },
+  {
+   "answer": "Holiday Inn",
+   "tier": 2
+  },
+  {
+   "answer": "Gremlins",
+   "tier": 2
+  },
+  {
+   "answer": "Jack Frost",
+   "tier": 2
+  },
+  {
+   "answer": "Four Christmases",
+   "tier": 2
+  },
+  {
+   "answer": "Fred Claus",
+   "tier": 2
+  },
+  {
+   "answer": "Christmas with the Kranks",
+   "tier": 2
+  },
+  {
+   "answer": "Noelle",
+   "tier": 2
+  },
+  {
+   "answer": "The Christmas Chronicles",
+   "tier": 2
+  },
+  {
+   "answer": "Last Christmas",
+   "tier": 2
+  },
+  {
+   "answer": "Deck the Halls",
+   "tier": 2
+  },
+  {
+   "answer": "Surviving Christmas",
+   "tier": 2
+  },
+  {
+   "answer": "A Bad Moms Christmas",
+   "tier": 2
+  },
+  {
+   "answer": "Office Christmas Party",
+   "tier": 2
+  },
+  {
+   "answer": "The Night Before",
+   "tier": 2
+  },
+  {
+   "answer": "Happiest Season",
+   "tier": 2
+  },
+  {
+   "answer": "Violent Night",
+   "tier": 2
+  },
+  {
+   "answer": "Red One",
+   "tier": 2
+  },
+  {
+   "answer": "Santa Claus: The Movie",
+   "tier": 2
+  },
+  {
+   "answer": "Santa Claus Conquers the Martians",
+   "tier": 4
+  },
+  {
+   "answer": "A Christmas Story",
+   "tier": 2
+  },
+  {
+   "answer": "The Bishop's Wife",
+   "tier": 4
+  },
+  {
+   "answer": "Christmas in Connecticut",
+   "tier": 4
+  },
+  {
+   "answer": "The Shop Around the Corner",
+   "tier": 4
+  },
+  {
+   "answer": "Mickey's Christmas Carol",
+   "tier": 2
+  },
+  {
+   "answer": "Mickey's Once Upon a Christmas",
+   "tier": 3
+  },
+  {
+   "answer": "Olaf's Frozen Adventure",
+   "tier": 3
+  },
+  {
+   "answer": "Joyeux Noël",
+   "tier": 3
+  },
+  {
+   "answer": "Silent Night",
+   "tier": 3
+  },
+  {
+   "answer": "Black Christmas",
+   "tier": 3
+  },
+  {
+   "answer": "Krampus",
+   "tier": 3
+  },
+  {
+   "answer": "The Family Stone",
+   "tier": 3
+  },
+  {
+   "answer": "Edward Scissorhands",
+   "tier": 3
+  },
+  {
+   "answer": "Trading Places",
+   "tier": 3
+  },
+  {
+   "answer": "Batman Returns",
+   "tier": 3
+  },
+  {
+   "answer": "Lethal Weapon",
+   "tier": 3
+  },
+  {
+   "answer": "Kiss Kiss Bang Bang",
+   "tier": 3
+  },
+  {
+   "answer": "Little Women",
+   "tier": 3
+  },
+  {
+   "answer": "Spirited",
+   "tier": 4
+  },
+  {
+   "answer": "The Man Who Invented Christmas",
+   "tier": 3
+  },
+  {
+   "answer": "Ernest Saves Christmas",
+   "tier": 4
+  },
+  {
+   "answer": "The Year Without a Santa Claus",
+   "tier": 3
+  },
+  {
+   "answer": "'Twas the Night Before Christmas",
+   "tier": 3
+  },
+  {
+   "answer": "Santa Paws",
+   "tier": 4
+  },
+  {
+   "answer": "The Search for Santa Paws",
+   "tier": 4
+  },
+  {
+   "answer": "Prancer",
+   "tier": 4
+  },
+  {
+   "answer": "Eight Crazy Nights",
+   "tier": 4
+  },
+  {
+   "answer": "Tokyo Godfathers",
+   "tier": 4
+  },
+  {
+   "answer": "Get Santa",
+   "tier": 4
+  },
+  {
+   "answer": "Nativity!",
+   "tier": 3
+  },
+  {
+   "answer": "The Christmas Prince",
+   "tier": 3
+  },
+  {
+   "answer": "The Princess Switch",
+   "tier": 3
+  },
+  {
+   "answer": "Single All the Way",
+   "tier": 4
+  },
+  {
+   "answer": "Love Hard",
+   "tier": 4
+  },
+  {
+   "answer": "Falling for Christmas",
+   "tier": 3
+  },
+  {
+   "answer": "Godmothered",
+   "tier": 4
+  },
+  {
+   "answer": "Better Watch Out",
+   "tier": 4
+  },
+  {
+   "answer": "Anna and the Apocalypse",
+   "tier": 4
+  },
+  {
+   "answer": "A Sunburnt Christmas",
+   "tier": 3
+  },
+  {
+   "answer": "Carol",
+   "tier": 3
+  },
+  {
+   "answer": "Meet Me in St. Louis",
+   "tier": 3
+  },
+  {
+   "answer": "Babes in Toyland",
+   "tier": 4
+  },
+  {
+   "answer": "The Lemon Drop Kid",
+   "tier": 4
+  },
+  {
+   "answer": "Christmas with the Coopers",
+   "aliases": [
+    "Love the Coopers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Star",
+   "tier": 3
+  },
+  {
+   "answer": "Jingle Jangle: A Christmas Journey",
+   "aliases": [
+    "Jingle Jangle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Holdovers",
+   "tier": 3
+  },
+  {
+   "answer": "The Preacher's Wife",
+   "tier": 3
+  },
+  {
+   "answer": "Rise of the Guardians",
+   "tier": 3
+  },
+  {
+   "answer": "Shrek the Halls",
+   "tier": 3
+  },
+  {
+   "answer": "The Best Christmas Pageant Ever",
+   "tier": 3
+  },
+  {
+   "answer": "The Nutcracker and the Four Realms",
+   "tier": 3
+  },
+  {
+   "answer": "Rare Exports",
+   "aliases": [
+    "Rare Exports: A Christmas Tale"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Elliot the Littlest Reindeer",
+   "tier": 4
+  },
+  {
+   "answer": "Christmas Eve on Sesame Street",
+   "tier": 4
+  },
+  {
+   "answer": "Toy Story That Time Forgot",
+   "tier": 4
+  },
+  {
+   "answer": "Prep & Landing",
+   "tier": 4
+  },
+  {
+   "answer": "Mickey's Twice Upon a Christmas",
+   "tier": 4
+  },
+  {
+   "answer": "The Holly and the Ivy",
+   "tier": 4
+  },
+  {
+   "answer": "The Apartment",
+   "tier": 4
+  },
+  {
+   "answer": "Fatman",
+   "tier": 4
+  },
+  {
+   "answer": "Dashing Through the Snow",
+   "tier": 4
+  },
+  {
+   "answer": "Remember the Night",
+   "tier": 6,
+   "lore": "A 1940 film written by Preston Sturges in which a prosecutor takes a shoplifter home to his family for Christmas. Barbara Stanwyck starred."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Christmas",
+   "aliases": [
+    "Christmas film",
+    "Christmas movie",
+    "Santa",
+    "Santa Claus",
+    "Father Christmas"
+   ],
+   "reason": "Which film? The deep wants a title."
+  },
+  {
+   "answer": "Jingle Bells",
+   "aliases": [
+    "Silent Night Holy Night",
+    "All I Want for Christmas Is You",
+    "Mariah Carey"
+   ],
+   "reason": "A Christmas song, not a film."
+  }
+ ],
+ "section": "Promotion"
+}

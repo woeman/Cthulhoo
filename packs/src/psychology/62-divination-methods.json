@@ -1,0 +1,1210 @@
+{
+ "id": "psychology-divination-methods",
+ "text": "Name a way people have tried to tell the future.",
+ "category": "language",
+ "flavor": "Tea leaves, tarot and the entrails of a goat. The deep knows your future. It is wet.",
+ "rules": "Any method of fortune-telling or divination, by its name, including the -mancy words.",
+ "answers": [
+  {
+   "answer": "Tarot",
+   "aliases": [
+    "Tarot cards",
+    "Tarot reading",
+    "Taro cards",
+    "Tarrot",
+    "Tarot card reading",
+    "Tarot spread",
+    "Reading tarot"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Palm reading",
+   "aliases": [
+    "Palmistry",
+    "Reading palms",
+    "Chiromancy",
+    "Palmestry",
+    "Reading your palm",
+    "Hand reading",
+    "Chirology"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Astrology",
+   "aliases": [
+    "Horoscope",
+    "Horoscopes",
+    "Star signs",
+    "Astrologer",
+    "Zodiac signs",
+    "Birth chart",
+    "Natal chart",
+    "Western astrology",
+    "Reading the stars",
+    "Zodiac"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Crystal ball",
+   "aliases": [
+    "Crystal gazing",
+    "Scrying",
+    "Crystallomancy",
+    "Scrying mirror",
+    "Black mirror",
+    "Mirror gazing",
+    "Catoptromancy"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tea leaves",
+   "aliases": [
+    "Tea leaf reading",
+    "Tasseography",
+    "Reading tea leaves",
+    "Tea leaf",
+    "Tasseomancy",
+    "Coffee grounds",
+    "Reading coffee grounds",
+    "Turkish coffee reading"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ouija board",
+   "aliases": [
+    "Ouija",
+    "Spirit board",
+    "Talking board",
+    "Weegee board"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Magic 8 Ball",
+   "aliases": [
+    "Magic eight ball",
+    "8 Ball"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A toy, but people still shake it for answers. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Fortune cookie",
+   "aliases": [
+    "Fortune cookies",
+    "Fortune cookie message"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "I Ching",
+   "aliases": [
+    "Yi Jing",
+    "Book of Changes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Runes",
+   "aliases": [
+    "Rune casting",
+    "Rune stones",
+    "Rune reading",
+    "Norse runes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Numerology",
+   "aliases": [
+    "Numerologist",
+    "Life path number"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Necromancy",
+   "aliases": [
+    "Speaking to the dead"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pendulum",
+   "aliases": [
+    "Pendulum dowsing",
+    "Pendulum reading"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dowsing",
+   "aliases": [
+    "Water divining",
+    "Divining rod",
+    "Water witching",
+    "Dowsing rods",
+    "Water dowsing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coin toss",
+   "aliases": [
+    "Flipping a coin",
+    "Heads or tails",
+    "Coin flip",
+    "Toss a coin"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Less telling than deciding, but the deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Dice",
+   "aliases": [
+    "Throwing dice",
+    "Cleromancy",
+    "Casting lots",
+    "Dice throwing",
+    "Astragalomancy",
+    "Knucklebones"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bones",
+   "aliases": [
+    "Throwing the bones",
+    "Osteomancy",
+    "Bone throwing",
+    "Bone reading",
+    "Scapulimancy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oracle",
+   "aliases": [
+    "Oracle of Delphi",
+    "Pythia",
+    "Delphi",
+    "Delphic oracle",
+    "Consulting an oracle",
+    "Sibyl",
+    "Sibylline Books"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Augury",
+   "aliases": [
+    "Bird signs",
+    "Reading birds",
+    "Auspices",
+    "Auspicy",
+    "Flight of birds",
+    "Augurs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Entrails",
+   "aliases": [
+    "Haruspicy",
+    "Extispicy",
+    "Reading entrails",
+    "Liver reading",
+    "Hepatoscopy",
+    "Hepatomancy",
+    "Animal entrails"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oracle bones",
+   "aliases": [
+    "Pyromancy",
+    "Plastromancy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dream interpretation",
+   "aliases": [
+    "Oneiromancy",
+    "Dreams",
+    "Dream reading",
+    "Reading dreams",
+    "Dream analysis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cartomancy",
+   "aliases": [
+    "Playing cards",
+    "Card reading",
+    "Lenormand",
+    "Lenormand cards",
+    "Oracle cards",
+    "Angel cards"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lithomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Geomancy",
+   "aliases": [
+    "Sand divination"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hydromancy",
+   "tier": 2
+  },
+  {
+   "answer": "Aeromancy",
+   "tier": 2
+  },
+  {
+   "answer": "Capnomancy",
+   "aliases": [
+    "Smoke reading",
+    "Libanomancy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ceromancy",
+   "aliases": [
+    "Wax reading",
+    "Molybdomancy",
+    "Molten lead",
+    "Candle wax",
+    "Wax dripping",
+    "Lead pouring",
+    "Bleigiessen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bibliomancy",
+   "aliases": [
+    "Sortes Biblicae"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rhabdomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Ornithomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Alectryomancy",
+   "aliases": [
+    "Alectromancy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Phrenology",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Reading character, not the future, from bumps on the head. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Face reading",
+   "aliases": [
+    "Physiognomy",
+    "Mien shiang",
+    "Metoposcopy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Graphology",
+   "aliases": [
+    "Handwriting analysis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Psychic",
+   "tier": 3
+  },
+  {
+   "answer": "Clairvoyance",
+   "tier": 3,
+   "aliases": [
+    "Clairvoyant",
+    "Second sight"
+   ]
+  },
+  {
+   "answer": "Medium",
+   "tier": 3
+  },
+  {
+   "answer": "Séance",
+   "tier": 3
+  },
+  {
+   "answer": "Prophecy",
+   "aliases": [
+    "Prophet",
+    "Visions",
+    "Prophesy",
+    "Seers",
+    "Psychic reading",
+    "Channelling",
+    "Channeling",
+    "ESP",
+    "Precognition",
+    "Premonition"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nostradamus",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A prophet, not a method, but the deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Daisy petals",
+   "aliases": [
+    "He loves me, he loves me not",
+    "Pulling petals",
+    "Loves me, loves me not",
+    "She loves me, she loves me not"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wishbone",
+   "aliases": [
+    "Breaking the wishbone"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Groundhog Day",
+   "aliases": [
+    "Groundhog",
+    "Punxsutawney Phil"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A rodent forecasting spring. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Paul the Octopus",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An octopus who picked World Cup winners. Kin of the deep, so it is allowed."
+    }
+   ]
+  },
+  {
+   "answer": "Feng shui",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More arranging than foretelling. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Chinese zodiac",
+   "aliases": [
+    "Bazi",
+    "Four Pillars",
+    "Chinese astrology",
+    "Zi wei dou shu / Purple Star astrology"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vedic astrology",
+   "aliases": [
+    "Jyotisha",
+    "Jyotish",
+    "Hindu astrology",
+    "Indian astrology"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kau cim",
+   "aliases": [
+    "Chien tung",
+    "Fortune sticks",
+    "Kau chim",
+    "Chi chi sticks",
+    "Lottery poetry",
+    "Chinese fortune sticks",
+    "Kau cim sticks"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Omikuji",
+   "tier": 3
+  },
+  {
+   "answer": "Ifá",
+   "aliases": [
+    "Ifa divination",
+    "Opele",
+    "Merindinlogun",
+    "Dilogun"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sortes",
+   "aliases": [
+    "Sortes Virgilianae",
+    "Sortes Homericae"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ailuromancy",
+   "aliases": [
+    "Cat behaviour"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Myomancy",
+   "tier": 3
+  },
+  {
+   "answer": "Tyromancy",
+   "aliases": [
+    "Tiromancy"
+   ],
+   "tier": 6,
+   "lore": "Telling the future from cheese, by the holes, the mould or how it curdles. It was mentioned by ancient writers, though few seem to have tried it."
+  },
+  {
+   "answer": "Tarot of Marseille",
+   "tier": 2,
+   "aliases": [
+    "Tarot de Marseille"
+   ]
+  },
+  {
+   "answer": "Rider-Waite",
+   "tier": 2,
+   "aliases": [
+    "Rider-Waite tarot"
+   ]
+  },
+  {
+   "answer": "Thoth tarot",
+   "tier": 2
+  },
+  {
+   "answer": "Major Arcana",
+   "tier": 2
+  },
+  {
+   "answer": "Arithmancy",
+   "tier": 2
+  },
+  {
+   "answer": "Gematria",
+   "tier": 2
+  },
+  {
+   "answer": "Onomancy",
+   "tier": 2,
+   "aliases": [
+    "Onomatomancy"
+   ]
+  },
+  {
+   "answer": "Aleuromancy",
+   "tier": 2
+  },
+  {
+   "answer": "Alphitomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Amniomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Anthropomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Apantomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Armomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Astromancy",
+   "tier": 2
+  },
+  {
+   "answer": "Austromancy",
+   "tier": 2
+  },
+  {
+   "answer": "Belomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Botanomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Brontomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Causimancy",
+   "tier": 2
+  },
+  {
+   "answer": "Cephalomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Chalcomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Chronomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Cledonomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Cleidomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Coscinomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Critomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Crithomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Cromniomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Cubomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Dactylomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Daphnomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Demonomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Gastromancy",
+   "tier": 2
+  },
+  {
+   "answer": "Gyromancy",
+   "tier": 2
+  },
+  {
+   "answer": "Halomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Hippomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Ichthyomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Lampadomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Lecanomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Margaritomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Metopomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Moleosophy",
+   "tier": 2
+  },
+  {
+   "answer": "Nephomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Oenomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Oinomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Omphalomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Oneirocritica",
+   "tier": 2
+  },
+  {
+   "answer": "Onychomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Ophiomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Oomancy",
+   "tier": 2,
+   "aliases": [
+    "Ovomancy",
+    "Egg reading"
+   ]
+  },
+  {
+   "answer": "Pegomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Phyllomancy",
+   "tier": 2,
+   "aliases": [
+    "Phyllorhodomancy"
+   ]
+  },
+  {
+   "answer": "Psychomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Pyroscopy",
+   "tier": 2
+  },
+  {
+   "answer": "Rhapsodomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Sciomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Selenomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Sideromancy",
+   "tier": 2
+  },
+  {
+   "answer": "Spodomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Stichomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Sycomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Tephramancy",
+   "tier": 2
+  },
+  {
+   "answer": "Theomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Uromancy",
+   "tier": 2
+  },
+  {
+   "answer": "Xylomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Zoomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Felidomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Cynomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Arachnomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Entomomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Myrmomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Spatulamancy",
+   "tier": 2
+  },
+  {
+   "answer": "Logarithmancy",
+   "tier": 2
+  },
+  {
+   "answer": "Meteoromancy",
+   "tier": 2
+  },
+  {
+   "answer": "Ceraunoscopy",
+   "tier": 2
+  },
+  {
+   "answer": "Podomancy",
+   "tier": 2,
+   "aliases": [
+    "Foot reading"
+   ]
+  },
+  {
+   "answer": "Iridology",
+   "tier": 2,
+   "aliases": [
+    "Eye reading"
+   ]
+  },
+  {
+   "answer": "Moles",
+   "tier": 2,
+   "aliases": [
+    "Mole reading"
+   ]
+  },
+  {
+   "answer": "Birthmarks",
+   "tier": 2
+  },
+  {
+   "answer": "Shoulder blade reading",
+   "tier": 2
+  },
+  {
+   "answer": "Apple peel",
+   "tier": 2,
+   "aliases": [
+    "Apple peeling",
+    "Throwing apple peel"
+   ]
+  },
+  {
+   "answer": "Nut burning",
+   "tier": 2
+  },
+  {
+   "answer": "Mistletoe",
+   "tier": 2
+  },
+  {
+   "answer": "Yarrow stalks",
+   "tier": 2
+  },
+  {
+   "answer": "Bamboo sticks",
+   "tier": 2
+  },
+  {
+   "answer": "Poe",
+   "tier": 2,
+   "aliases": [
+    "Jiaobei",
+    "Moon blocks",
+    "Bwa bwei"
+   ]
+  },
+  {
+   "answer": "Kola nut divination",
+   "tier": 2,
+   "aliases": [
+    "Kola nuts"
+   ]
+  },
+  {
+   "answer": "Opon Ifá",
+   "tier": 2,
+   "aliases": [
+    "Divination tray"
+   ]
+  },
+  {
+   "answer": "Sikidy",
+   "tier": 2
+  },
+  {
+   "answer": "Horary astrology",
+   "tier": 2
+  },
+  {
+   "answer": "Electional astrology",
+   "tier": 2
+  },
+  {
+   "answer": "Mundane astrology",
+   "tier": 2
+  },
+  {
+   "answer": "Natal astrology",
+   "tier": 2
+  },
+  {
+   "answer": "Sidereal astrology",
+   "tier": 2
+  },
+  {
+   "answer": "Mayan calendar",
+   "tier": 2,
+   "aliases": [
+    "Mayan astrology",
+    "Tzolk'in"
+   ]
+  },
+  {
+   "answer": "Aztec calendar",
+   "tier": 2
+  },
+  {
+   "answer": "Celtic tree astrology",
+   "tier": 2,
+   "aliases": [
+    "Ogham",
+    "Ogham divination"
+   ]
+  },
+  {
+   "answer": "Haruspex",
+   "tier": 2
+  },
+  {
+   "answer": "Lots",
+   "tier": 2,
+   "aliases": [
+    "Urim and Thummim",
+    "Urim"
+   ]
+  },
+  {
+   "answer": "Teraphim",
+   "tier": 2
+  },
+  {
+   "answer": "Lekanomancy",
+   "tier": 2
+  },
+  {
+   "answer": "Sieve and shears",
+   "tier": 2
+  },
+  {
+   "answer": "Ring and thread",
+   "tier": 2,
+   "aliases": [
+    "Wedding ring pendulum",
+    "Pregnancy pendulum"
+   ]
+  },
+  {
+   "answer": "Ring on a string",
+   "tier": 2
+  },
+  {
+   "answer": "Needle test",
+   "tier": 2
+  },
+  {
+   "answer": "Chinese gender chart",
+   "tier": 2,
+   "aliases": [
+    "Chinese birth chart"
+   ]
+  },
+  {
+   "answer": "Weather lore",
+   "tier": 2,
+   "aliases": [
+    "Red sky at night",
+    "Woolly bear caterpillar",
+    "Persimmon seeds"
+   ]
+  },
+  {
+   "answer": "Obsidian mirror",
+   "tier": 2,
+   "aliases": [
+    "John Dee's mirror"
+   ]
+  },
+  {
+   "answer": "Shew stone",
+   "tier": 2
+  },
+  {
+   "answer": "Automatic writing",
+   "tier": 2
+  },
+  {
+   "answer": "Planchette",
+   "tier": 2
+  },
+  {
+   "answer": "Table tipping",
+   "tier": 2,
+   "aliases": [
+    "Table turning"
+   ]
+  },
+  {
+   "answer": "Biorhythms",
+   "tier": 2
+  },
+  {
+   "answer": "MASH",
+   "tier": 2
+  },
+  {
+   "answer": "Cootie catcher",
+   "tier": 2,
+   "aliases": [
+    "Fortune teller paper",
+    "Chatterbox",
+    "Paper fortune teller"
+   ]
+  },
+  {
+   "answer": "Zoltar",
+   "tier": 2,
+   "aliases": [
+    "Zoltar machine",
+    "Fortune teller machine"
+   ]
+  },
+  {
+   "answer": "Dandelion clock",
+   "tier": 2,
+   "aliases": [
+    "Dandelion"
+   ]
+  },
+  {
+   "answer": "Apple seeds",
+   "tier": 2
+  },
+  {
+   "answer": "Cherry stones",
+   "tier": 2,
+   "aliases": [
+    "Tinker tailor"
+   ]
+  },
+  {
+   "answer": "Buttons",
+   "tier": 2,
+   "aliases": [
+    "Tinker tailor soldier sailor"
+   ]
+  },
+  {
+   "answer": "Magpie rhyme",
+   "tier": 2,
+   "aliases": [
+    "One for sorrow"
+   ]
+  },
+  {
+   "answer": "Oracle at Dodona",
+   "tier": 2,
+   "aliases": [
+    "Dodona"
+   ]
+  },
+  {
+   "answer": "Oracle of Siwa",
+   "tier": 2,
+   "aliases": [
+    "Siwa",
+    "Ammon"
+   ]
+  },
+  {
+   "answer": "Oracle of Trophonius",
+   "tier": 2
+  },
+  {
+   "answer": "Cumaean Sibyl",
+   "tier": 2
+  },
+  {
+   "answer": "Babylonian astrology",
+   "tier": 2
+  },
+  {
+   "answer": "Omen texts",
+   "tier": 2,
+   "aliases": [
+    "Enuma Anu Enlil"
+   ]
+  },
+  {
+   "answer": "Pyroscapulimancy",
+   "tier": 2
+  },
+  {
+   "answer": "Kumalak",
+   "tier": 2
+  },
+  {
+   "answer": "Bhrigu Samhita",
+   "tier": 2,
+   "aliases": [
+    "Nadi astrology",
+    "Nadi leaf reading"
+   ]
+  },
+  {
+   "answer": "Parrot astrology",
+   "tier": 2,
+   "aliases": [
+    "Parrot fortune telling"
+   ]
+  },
+  {
+   "answer": "Kili josiyam",
+   "tier": 2
+  },
+  {
+   "answer": "Palm leaf reading",
+   "tier": 2
+  },
+  {
+   "answer": "Tibetan mo",
+   "tier": 2,
+   "aliases": [
+    "Mo divination"
+   ]
+  },
+  {
+   "answer": "Sangomas",
+   "tier": 2,
+   "aliases": [
+    "Sangoma"
+   ]
+  },
+  {
+   "answer": "Vision quest",
+   "tier": 2
+  },
+  {
+   "answer": "Oracle trance",
+   "tier": 2,
+   "aliases": [
+    "Nechung Oracle"
+   ]
+  },
+  {
+   "answer": "Cowrie shells",
+   "tier": 3,
+   "aliases": [
+    "Cowrie shell divination",
+    "Cowries"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Fortune",
+   "aliases": [
+    "Future",
+    "Fate",
+    "Destiny",
+    "Luck",
+    "Magic",
+    "Witch"
+   ],
+   "reason": "Which method? The deep wants a name."
+  }
+ ],
+ "section": "Cognition"
+}

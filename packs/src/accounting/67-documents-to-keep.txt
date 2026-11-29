@@ -1,0 +1,40 @@
+id: accounting-documents-to-keep
+text: Name an important document people should keep safe.
+flavor: The captain's papers dried out on the seabed long ago. He still keeps them in a tin, just in case.
+rules: Any personal, legal, money or household document worth keeping somewhere safe.
+section: Recording
+---
+1 Birth certificate | Birth certificates
+1 Passport | Passports
+1 Driver's licence | Drivers licence | Licence | Learner's permit | Learners permit | L plates permit
+1 Medicare card | Medicare | Health card | Health insurance card
+1 Bank statements | Bank cards | Bank card | Credit card | Debit card | Bank details
+1 Receipts | Receipt | Dockets | Proof of purchase
+2 Tax returns | Tax records | Tax documents | Notice of assessment | Payment summary | Income statement | Group certificate :: The ATO says to keep tax records for five years from the date you lodge your return.
+2 Will | Wills | Last will and testament
+2 Marriage certificate | Divorce papers | Divorce certificate
+2 Tax file number | TFN | Tax file number letter
+2 Warranties | Warranty cards | Guarantees | Manuals | Instruction manuals | Warranty
+2 Insurance papers | Insurance policy | Insurance documents | Car insurance | Home insurance | Insurance
+2 Contracts | Lease | Rental agreement | Tenancy agreement | Employment contract
+2 Payslips | Pay slips | Payslip
+2 School reports | Report cards | Certificates | Awards | Diplomas | Degree | Transcripts | ATAR results
+2 Medical records | Vaccination records | Immunisation records | Immunisation history | X-rays | Prescriptions
+2 Superannuation statements | Super statements | Super
+2 Car registration | Rego | Registration papers | Rego papers | Pink slip
+2 Mortgage papers | Loan documents | Home loan papers | Mortgage
+2 Citizenship certificate | Visa | Visa papers | Residency papers
+2 Death certificate | Death certificates
+2 Power of attorney | Enduring power of attorney | Advance care directive
+2 Bills | Utility bills | Electricity bills | Rates notices
+2 Pet papers | Pet registration | Microchip papers | Vet records
+2 Passwords | Password list | Recovery codes
+2 Share certificates | Investment statements | Shares | Bonds
+2 Keys | Spare keys
+2 Photos | Family photos | Letters | Old letters
+2 Adoption papers | Name change certificate | Change of name certificate | Deed poll | Change of name
+2 Student card | Student ID | ID card | Proof of age card | Photo ID | ID | Identification
+3 Pension card | Seniors card | Health care card | Concession card
+3 Social security number | Centrelink letters | Centrelink
+6 Certificate of title | Land title | Title deeds | House deeds | Deeds | Title :: A certificate of title proves who owns a piece of land. Most Australian states now keep titles electronically, under the Torrens system.
+x Money | Cash | Phone | Wallet :: Precious, but not a document.

@@ -1,0 +1,2135 @@
+{
+ "id": "history-saints",
+ "text": "Name a saint.",
+ "category": "myth",
+ "flavor": "Martyrs, healers and patrons of lost things. Sailors have prayed to a few of them on the way down.",
+ "rules": "Any saint recognised by a Christian church, by name with or without Saint or St.",
+ "answers": [
+  {
+   "answer": "Saint Patrick",
+   "aliases": [
+    "St Patrick",
+    "Patrick"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Saint Nicholas",
+   "aliases": [
+    "St Nicholas",
+    "Nicholas"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Saint Peter",
+   "aliases": [
+    "St Peter",
+    "Peter",
+    "Simon Peter"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Saint Paul",
+   "aliases": [
+    "St Paul",
+    "Paul"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Saint George",
+   "aliases": [
+    "St George",
+    "George"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Saint Francis of Assisi",
+   "aliases": [
+    "St Francis",
+    "Francis of Assisi"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Saint Valentine",
+   "aliases": [
+    "St Valentine",
+    "Valentine"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Saint Andrew",
+   "aliases": [
+    "St Andrew",
+    "Andrew"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saint David",
+   "aliases": [
+    "St David",
+    "David",
+    "Dewi Sant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saint John",
+   "aliases": [
+    "St John",
+    "John the Apostle",
+    "John the Evangelist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saint John the Baptist",
+   "aliases": [
+    "John the Baptist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saint Joseph",
+   "aliases": [
+    "St Joseph",
+    "Joseph"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mary",
+   "aliases": [
+    "Virgin Mary",
+    "Saint Mary",
+    "Our Lady",
+    "Mary, mother of Jesus",
+    "Blessed Virgin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saint Mary MacKillop",
+   "aliases": [
+    "Mary MacKillop",
+    "MacKillop",
+    "St Mary of the Cross"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mother Teresa",
+   "aliases": [
+    "Saint Teresa of Calcutta",
+    "Teresa of Calcutta",
+    "St Teresa of Calcutta"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Joan of Arc",
+   "aliases": [
+    "Saint Joan",
+    "Jeanne d'Arc"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saint Christopher",
+   "aliases": [
+    "St Christopher",
+    "Christopher"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saint Anthony",
+   "aliases": [
+    "St Anthony",
+    "Anthony of Padua",
+    "Anthony the Great",
+    "St Anthony of Padua",
+    "St Anthony the Great",
+    "Anthony of Egypt",
+    "Antony the Great"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saint Augustine",
+   "aliases": [
+    "Augustine of Hippo",
+    "Augustine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saint Thomas Aquinas",
+   "aliases": [
+    "Thomas Aquinas",
+    "Aquinas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saint Thomas",
+   "aliases": [
+    "Doubting Thomas",
+    "Thomas the Apostle",
+    "Saint Thomas the Apostle",
+    "St Thomas the Apostle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saint Matthew",
+   "aliases": [
+    "Matthew"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saint Mark",
+   "aliases": [
+    "Mark"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saint Luke",
+   "aliases": [
+    "Luke"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saint Stephen",
+   "aliases": [
+    "Stephen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saint James",
+   "aliases": [
+    "James"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saint Jude",
+   "aliases": [
+    "Jude"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saint Bartholomew",
+   "aliases": [
+    "Bartholomew"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saint Philip",
+   "aliases": [
+    "Philip"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saint Simon",
+   "aliases": [
+    "Simon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saint Matthias",
+   "aliases": [
+    "Matthias"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mary Magdalene",
+   "aliases": [
+    "Saint Mary Magdalene"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saint Benedict",
+   "aliases": [
+    "Benedict"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saint Bernadette",
+   "aliases": [
+    "Bernadette"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saint Teresa of Ávila",
+   "aliases": [
+    "Teresa of Avila"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saint Thérèse of Lisieux",
+   "aliases": [
+    "Therese of Lisieux",
+    "The Little Flower"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saint Catherine",
+   "aliases": [
+    "Catherine of Siena",
+    "Catherine of Alexandria",
+    "St Catherine of Siena",
+    "St Catherine of Alexandria"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saint Bridget",
+   "aliases": [
+    "Saint Brigid",
+    "Brigid of Kildare",
+    "St Brigid of Kildare",
+    "St Brigid",
+    "Saint Bride",
+    "St Bride"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint Columba",
+   "aliases": [
+    "Columba"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint Swithin",
+   "aliases": [
+    "St Swithun",
+    "Swithin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint Cecilia",
+   "aliases": [
+    "Cecilia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint Agnes",
+   "aliases": [
+    "Agnes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint Lucy",
+   "aliases": [
+    "Santa Lucia",
+    "Lucia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint Barbara",
+   "aliases": [
+    "Barbara"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint Sebastian",
+   "aliases": [
+    "Sebastian"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint Lawrence",
+   "aliases": [
+    "Lawrence"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint Jerome",
+   "aliases": [
+    "Jerome"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint Ambrose",
+   "aliases": [
+    "Ambrose"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint Gregory",
+   "aliases": [
+    "Gregory the Great",
+    "St Gregory the Great",
+    "Pope Gregory the Great",
+    "Gregory I"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint Basil",
+   "aliases": [
+    "Basil"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint Cyril",
+   "aliases": [
+    "Saint Methodius",
+    "Cyril and Methodius",
+    "St Methodius",
+    "St Cyril and Methodius"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint Boniface",
+   "aliases": [
+    "Boniface"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint Bede",
+   "aliases": [
+    "Venerable Bede",
+    "Bede"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint Cuthbert",
+   "aliases": [
+    "Cuthbert"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint Aidan",
+   "aliases": [
+    "Aidan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint Alban",
+   "aliases": [
+    "Alban"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint Thomas Becket",
+   "aliases": [
+    "Thomas Becket",
+    "Becket"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint Thomas More",
+   "aliases": [
+    "Thomas More"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint Edward the Confessor",
+   "aliases": [
+    "Edward the Confessor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint Dunstan",
+   "aliases": [
+    "Dunstan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint Hilda",
+   "aliases": [
+    "Hilda"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint Ignatius of Loyola",
+   "aliases": [
+    "Ignatius Loyola",
+    "Ignatius"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint Francis Xavier",
+   "aliases": [
+    "Francis Xavier"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint Dominic",
+   "aliases": [
+    "Dominic"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint Clare",
+   "aliases": [
+    "Clare of Assisi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint Vincent de Paul",
+   "aliases": [
+    "Vincent de Paul"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint Padre Pio",
+   "aliases": [
+    "Padre Pio",
+    "Pio"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint John Paul II",
+   "aliases": [
+    "Pope John Paul II",
+    "John Paul II"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint Maximilian Kolbe",
+   "aliases": [
+    "Maximilian Kolbe",
+    "Kolbe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint Josephine Bakhita",
+   "aliases": [
+    "Bakhita"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint Kateri Tekakwitha",
+   "aliases": [
+    "Kateri Tekakwitha"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint Juan Diego",
+   "aliases": [
+    "Juan Diego"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint Rose of Lima",
+   "aliases": [
+    "Rose of Lima"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint Martin of Tours",
+   "aliases": [
+    "Martin of Tours"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint Martin de Porres",
+   "aliases": [
+    "Martin de Porres"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint Wenceslas",
+   "aliases": [
+    "Good King Wenceslas",
+    "Wenceslaus",
+    "Saint Wenceslaus",
+    "St Wenceslaus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint Olaf",
+   "aliases": [
+    "Olaf"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint Stanislaus",
+   "aliases": [
+    "Stanislaus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint Casimir",
+   "aliases": [
+    "Casimir"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint Elizabeth of Hungary",
+   "tier": 3
+  },
+  {
+   "answer": "Saint Hildegard",
+   "aliases": [
+    "Hildegard of Bingen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint Gertrude",
+   "tier": 3
+  },
+  {
+   "answer": "Saint Ursula",
+   "tier": 3
+  },
+  {
+   "answer": "Saint Denis",
+   "aliases": [
+    "Saint Dionysius"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint Genevieve",
+   "tier": 3
+  },
+  {
+   "answer": "Saint Bernard",
+   "aliases": [
+    "Bernard of Clairvaux"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint Blaise",
+   "tier": 3
+  },
+  {
+   "answer": "Saint Erasmus",
+   "aliases": [
+    "Saint Elmo",
+    "St Elmo"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Saint Brendan",
+   "aliases": [
+    "Brendan the Navigator"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Saint Kevin",
+   "aliases": [
+    "Kevin of Glendalough"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Saint Columbanus",
+   "aliases": [
+    "Columbanus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Saint Kilian",
+   "tier": 4
+  },
+  {
+   "answer": "Saint Ninian",
+   "tier": 4
+  },
+  {
+   "answer": "Saint Mungo",
+   "aliases": [
+    "Kentigern",
+    "Saint Kentigern",
+    "St Kentigern"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Saint Margaret of Scotland",
+   "tier": 4
+  },
+  {
+   "answer": "Saint Piran",
+   "tier": 4
+  },
+  {
+   "answer": "Saint Petroc",
+   "tier": 4
+  },
+  {
+   "answer": "Saint Monica",
+   "tier": 4
+  },
+  {
+   "answer": "Saint Anne",
+   "aliases": [
+    "Saint Ann",
+    "Anne"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Saint Joachim",
+   "aliases": [
+    "Joachim"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Saint Elizabeth",
+   "aliases": [
+    "Elizabeth"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Saint Mary of Egypt",
+   "tier": 4
+  },
+  {
+   "answer": "Saint Simeon Stylites",
+   "aliases": [
+    "Simeon Stylites"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Saint Expedite",
+   "aliases": [
+    "Expeditus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Saint Drogo",
+   "aliases": [
+    "Drogo"
+   ],
+   "tier": 6,
+   "lore": "The patron saint of ugly people, and of coffee. Struck by a disfiguring illness, he lived for decades as a hermit."
+  },
+  {
+   "answer": "Saint Michael",
+   "tier": 4,
+   "aliases": [
+    "St Michael",
+    "Michael the Archangel",
+    "Archangel Michael"
+   ]
+  },
+  {
+   "answer": "Saint Gabriel",
+   "tier": 4,
+   "aliases": [
+    "St Gabriel",
+    "Archangel Gabriel",
+    "Gabriel the Archangel"
+   ]
+  },
+  {
+   "answer": "Saint Raphael",
+   "tier": 4,
+   "aliases": [
+    "St Raphael",
+    "Archangel Raphael",
+    "Raphael the Archangel"
+   ]
+  },
+  {
+   "answer": "Saint Athanasius",
+   "tier": 4,
+   "aliases": [
+    "St Athanasius",
+    "Athanasius"
+   ]
+  },
+  {
+   "answer": "Saint John Chrysostom",
+   "tier": 4,
+   "aliases": [
+    "St John Chrysostom",
+    "John Chrysostom",
+    "Saint Chrysostom",
+    "St Chrysostom"
+   ]
+  },
+  {
+   "answer": "Saint Leo the Great",
+   "tier": 4,
+   "aliases": [
+    "St Leo the Great",
+    "Leo the Great",
+    "Pope Leo the Great",
+    "Leo I"
+   ]
+  },
+  {
+   "answer": "Saint Irenaeus",
+   "tier": 4,
+   "aliases": [
+    "St Irenaeus",
+    "Irenaeus"
+   ]
+  },
+  {
+   "answer": "Saint Polycarp",
+   "tier": 4,
+   "aliases": [
+    "St Polycarp",
+    "Polycarp"
+   ]
+  },
+  {
+   "answer": "Saint Ignatius of Antioch",
+   "tier": 4,
+   "aliases": [
+    "St Ignatius of Antioch",
+    "Ignatius of Antioch"
+   ]
+  },
+  {
+   "answer": "Saint Justin Martyr",
+   "tier": 4,
+   "aliases": [
+    "St Justin Martyr",
+    "Justin Martyr"
+   ]
+  },
+  {
+   "answer": "Saint Perpetua",
+   "tier": 4,
+   "aliases": [
+    "St Perpetua",
+    "Perpetua"
+   ]
+  },
+  {
+   "answer": "Saint Felicity",
+   "tier": 4,
+   "aliases": [
+    "St Felicity",
+    "Saint Felicitas",
+    "St Felicitas"
+   ]
+  },
+  {
+   "answer": "Saint Agatha",
+   "tier": 4,
+   "aliases": [
+    "St Agatha"
+   ]
+  },
+  {
+   "answer": "Saint Margaret of Antioch",
+   "tier": 4,
+   "aliases": [
+    "St Margaret of Antioch",
+    "Margaret of Antioch"
+   ]
+  },
+  {
+   "answer": "Saint Bridget of Sweden",
+   "tier": 4,
+   "aliases": [
+    "St Bridget of Sweden",
+    "Bridget of Sweden",
+    "Saint Birgitta",
+    "St Birgitta"
+   ]
+  },
+  {
+   "answer": "Saint Dymphna",
+   "tier": 4,
+   "aliases": [
+    "St Dymphna",
+    "Dymphna"
+   ]
+  },
+  {
+   "answer": "Saint Rita of Cascia",
+   "tier": 4,
+   "aliases": [
+    "St Rita of Cascia",
+    "Rita of Cascia",
+    "Saint Rita",
+    "St Rita"
+   ]
+  },
+  {
+   "answer": "Saint Bonaventure",
+   "tier": 4,
+   "aliases": [
+    "St Bonaventure",
+    "Bonaventure"
+   ]
+  },
+  {
+   "answer": "Saint Albert the Great",
+   "tier": 4,
+   "aliases": [
+    "St Albert the Great",
+    "Albert the Great",
+    "Albertus Magnus"
+   ]
+  },
+  {
+   "answer": "Saint Francis de Sales",
+   "tier": 4,
+   "aliases": [
+    "St Francis de Sales",
+    "Francis de Sales"
+   ]
+  },
+  {
+   "answer": "Saint Charles Borromeo",
+   "tier": 4,
+   "aliases": [
+    "St Charles Borromeo",
+    "Charles Borromeo"
+   ]
+  },
+  {
+   "answer": "Saint Philip Neri",
+   "tier": 4,
+   "aliases": [
+    "St Philip Neri",
+    "Philip Neri"
+   ]
+  },
+  {
+   "answer": "Saint Aloysius Gonzaga",
+   "tier": 4,
+   "aliases": [
+    "St Aloysius Gonzaga",
+    "Aloysius Gonzaga",
+    "Saint Aloysius",
+    "St Aloysius"
+   ]
+  },
+  {
+   "answer": "Saint John of the Cross",
+   "tier": 4,
+   "aliases": [
+    "St John of the Cross",
+    "John of the Cross"
+   ]
+  },
+  {
+   "answer": "Saint John Bosco",
+   "tier": 4,
+   "aliases": [
+    "St John Bosco",
+    "John Bosco",
+    "Don Bosco"
+   ]
+  },
+  {
+   "answer": "Saint John Vianney",
+   "tier": 4,
+   "aliases": [
+    "St John Vianney",
+    "John Vianney",
+    "Curé of Ars"
+   ]
+  },
+  {
+   "answer": "Saint Pius X",
+   "tier": 4,
+   "aliases": [
+    "St Pius X",
+    "Pius X",
+    "Pope Pius X"
+   ]
+  },
+  {
+   "answer": "Saint Peter Claver",
+   "tier": 4,
+   "aliases": [
+    "St Peter Claver",
+    "Peter Claver"
+   ]
+  },
+  {
+   "answer": "Saint Isidore of Seville",
+   "tier": 4,
+   "aliases": [
+    "St Isidore of Seville",
+    "Isidore of Seville"
+   ]
+  },
+  {
+   "answer": "Saint Isidore the Farmer",
+   "tier": 4,
+   "aliases": [
+    "St Isidore the Farmer",
+    "Isidore the Farmer"
+   ]
+  },
+  {
+   "answer": "Saint Gerard Majella",
+   "tier": 4,
+   "aliases": [
+    "St Gerard Majella",
+    "Gerard Majella"
+   ]
+  },
+  {
+   "answer": "Saint Faustina",
+   "tier": 4,
+   "aliases": [
+    "St Faustina",
+    "Faustina",
+    "Faustina Kowalska"
+   ]
+  },
+  {
+   "answer": "Saint Edith Stein",
+   "tier": 4,
+   "aliases": [
+    "St Edith Stein",
+    "Edith Stein",
+    "Teresa Benedicta of the Cross"
+   ]
+  },
+  {
+   "answer": "Saint Oscar Romero",
+   "tier": 4,
+   "aliases": [
+    "St Oscar Romero",
+    "Oscar Romero",
+    "Archbishop Romero"
+   ]
+  },
+  {
+   "answer": "Saint John XXIII",
+   "tier": 4,
+   "aliases": [
+    "St John XXIII",
+    "John XXIII",
+    "Pope John XXIII"
+   ]
+  },
+  {
+   "answer": "Saint Paul VI",
+   "tier": 4,
+   "aliases": [
+    "St Paul VI",
+    "Paul VI",
+    "Pope Paul VI"
+   ]
+  },
+  {
+   "answer": "Saint Frances Xavier Cabrini",
+   "tier": 4,
+   "aliases": [
+    "St Frances Xavier Cabrini",
+    "Frances Xavier Cabrini",
+    "Mother Cabrini",
+    "Frances Cabrini"
+   ]
+  },
+  {
+   "answer": "Saint Elizabeth Ann Seton",
+   "tier": 4,
+   "aliases": [
+    "St Elizabeth Ann Seton",
+    "Elizabeth Ann Seton",
+    "Mother Seton"
+   ]
+  },
+  {
+   "answer": "Saint Katharine Drexel",
+   "tier": 4,
+   "aliases": [
+    "St Katharine Drexel",
+    "Katharine Drexel"
+   ]
+  },
+  {
+   "answer": "Saint Damien of Molokai",
+   "tier": 4,
+   "aliases": [
+    "St Damien of Molokai",
+    "Damien of Molokai",
+    "Father Damien",
+    "Saint Damien",
+    "St Damien"
+   ]
+  },
+  {
+   "answer": "Saint Marianne Cope",
+   "tier": 4,
+   "aliases": [
+    "St Marianne Cope",
+    "Marianne Cope",
+    "Mother Marianne"
+   ]
+  },
+  {
+   "answer": "Saint Junípero Serra",
+   "tier": 4,
+   "aliases": [
+    "St Junípero Serra",
+    "Junípero Serra"
+   ]
+  },
+  {
+   "answer": "Saint André Bessette",
+   "tier": 4,
+   "aliases": [
+    "St André Bessette",
+    "André Bessette",
+    "Brother André"
+   ]
+  },
+  {
+   "answer": "Saint Peter Chanel",
+   "tier": 4,
+   "aliases": [
+    "St Peter Chanel",
+    "Peter Chanel"
+   ]
+  },
+  {
+   "answer": "Saint Lorenzo Ruiz",
+   "tier": 4,
+   "aliases": [
+    "St Lorenzo Ruiz",
+    "Lorenzo Ruiz"
+   ]
+  },
+  {
+   "answer": "Saint Andrew Kim Taegon",
+   "tier": 4,
+   "aliases": [
+    "St Andrew Kim Taegon",
+    "Andrew Kim Taegon"
+   ]
+  },
+  {
+   "answer": "Saint Paul Miki",
+   "tier": 4,
+   "aliases": [
+    "St Paul Miki",
+    "Paul Miki"
+   ]
+  },
+  {
+   "answer": "Saint Charles Lwanga",
+   "tier": 4,
+   "aliases": [
+    "St Charles Lwanga",
+    "Charles Lwanga"
+   ]
+  },
+  {
+   "answer": "Saint Josemaría Escrivá",
+   "tier": 4,
+   "aliases": [
+    "St Josemaría Escrivá",
+    "Josemaría Escrivá"
+   ]
+  },
+  {
+   "answer": "Saint Gianna Beretta Molla",
+   "tier": 4,
+   "aliases": [
+    "St Gianna Beretta Molla",
+    "Gianna Beretta Molla"
+   ]
+  },
+  {
+   "answer": "Saint Carlo Acutis",
+   "tier": 4,
+   "aliases": [
+    "St Carlo Acutis",
+    "Carlo Acutis"
+   ]
+  },
+  {
+   "answer": "Saint Pier Giorgio Frassati",
+   "tier": 4,
+   "aliases": [
+    "St Pier Giorgio Frassati",
+    "Pier Giorgio Frassati"
+   ]
+  },
+  {
+   "answer": "Saint Louis IX",
+   "tier": 4,
+   "aliases": [
+    "St Louis IX",
+    "Louis IX",
+    "Saint Louis",
+    "King Louis IX"
+   ]
+  },
+  {
+   "answer": "Saint Helena",
+   "tier": 4,
+   "aliases": [
+    "St Helena",
+    "Helena of Constantinople"
+   ]
+  },
+  {
+   "answer": "Saint Vladimir the Great",
+   "tier": 4,
+   "aliases": [
+    "St Vladimir the Great",
+    "Vladimir the Great",
+    "Vladimir of Kiev"
+   ]
+  },
+  {
+   "answer": "Saint Olga of Kiev",
+   "tier": 4,
+   "aliases": [
+    "St Olga of Kiev",
+    "Olga of Kiev"
+   ]
+  },
+  {
+   "answer": "Saint Sergius of Radonezh",
+   "tier": 4,
+   "aliases": [
+    "St Sergius of Radonezh",
+    "Sergius of Radonezh"
+   ]
+  },
+  {
+   "answer": "Saint Seraphim of Sarov",
+   "tier": 4,
+   "aliases": [
+    "St Seraphim of Sarov",
+    "Seraphim of Sarov"
+   ]
+  },
+  {
+   "answer": "Saint Nino",
+   "tier": 4,
+   "aliases": [
+    "St Nino",
+    "Nino of Georgia"
+   ]
+  },
+  {
+   "answer": "Saint Gregory the Illuminator",
+   "tier": 4,
+   "aliases": [
+    "St Gregory the Illuminator",
+    "Gregory the Illuminator"
+   ]
+  },
+  {
+   "answer": "Saint Moses the Black",
+   "tier": 4,
+   "aliases": [
+    "St Moses the Black",
+    "Moses the Black"
+   ]
+  },
+  {
+   "answer": "Saint Pachomius",
+   "tier": 4,
+   "aliases": [
+    "St Pachomius",
+    "Pachomius"
+   ]
+  },
+  {
+   "answer": "Saint Ephrem",
+   "tier": 4,
+   "aliases": [
+    "St Ephrem",
+    "Ephrem",
+    "Ephrem the Syrian"
+   ]
+  },
+  {
+   "answer": "Saint Barnabas",
+   "tier": 4,
+   "aliases": [
+    "St Barnabas",
+    "Barnabas"
+   ]
+  },
+  {
+   "answer": "Saint Timothy",
+   "tier": 4,
+   "aliases": [
+    "St Timothy"
+   ]
+  },
+  {
+   "answer": "Saint Titus",
+   "tier": 4,
+   "aliases": [
+    "St Titus"
+   ]
+  },
+  {
+   "answer": "Saint Martha",
+   "tier": 4,
+   "aliases": [
+    "St Martha"
+   ]
+  },
+  {
+   "answer": "Saint Lazarus",
+   "tier": 4,
+   "aliases": [
+    "St Lazarus"
+   ]
+  },
+  {
+   "answer": "Saint Joseph of Arimathea",
+   "tier": 4,
+   "aliases": [
+    "St Joseph of Arimathea",
+    "Joseph of Arimathea"
+   ]
+  },
+  {
+   "answer": "Saint Nicodemus",
+   "tier": 4,
+   "aliases": [
+    "St Nicodemus",
+    "Nicodemus"
+   ]
+  },
+  {
+   "answer": "Saint Longinus",
+   "tier": 4,
+   "aliases": [
+    "St Longinus",
+    "Longinus"
+   ]
+  },
+  {
+   "answer": "Saint Veronica",
+   "tier": 4,
+   "aliases": [
+    "St Veronica"
+   ]
+  },
+  {
+   "answer": "Saint Dismas",
+   "tier": 4,
+   "aliases": [
+    "St Dismas",
+    "Dismas",
+    "The Good Thief"
+   ]
+  },
+  {
+   "answer": "Saint Zechariah",
+   "tier": 4,
+   "aliases": [
+    "St Zechariah"
+   ]
+  },
+  {
+   "answer": "Saint Apollonia",
+   "tier": 4,
+   "aliases": [
+    "St Apollonia",
+    "Apollonia"
+   ]
+  },
+  {
+   "answer": "Saint Vitus",
+   "tier": 4,
+   "aliases": [
+    "St Vitus"
+   ]
+  },
+  {
+   "answer": "Saint Florian",
+   "tier": 4,
+   "aliases": [
+    "St Florian"
+   ]
+  },
+  {
+   "answer": "Saint Hubert",
+   "tier": 4,
+   "aliases": [
+    "St Hubert"
+   ]
+  },
+  {
+   "answer": "Saint Giles",
+   "tier": 4,
+   "aliases": [
+    "St Giles"
+   ]
+  },
+  {
+   "answer": "Saint Roch",
+   "tier": 4,
+   "aliases": [
+    "St Roch",
+    "Saint Rocco",
+    "St Rocco"
+   ]
+  },
+  {
+   "answer": "Saint Leonard",
+   "tier": 4,
+   "aliases": [
+    "St Leonard"
+   ]
+  },
+  {
+   "answer": "Saint Eligius",
+   "tier": 4,
+   "aliases": [
+    "St Eligius",
+    "Eligius",
+    "Saint Eloi",
+    "St Eloi"
+   ]
+  },
+  {
+   "answer": "Saint Crispin",
+   "tier": 4,
+   "aliases": [
+    "St Crispin",
+    "Crispin"
+   ]
+  },
+  {
+   "answer": "Saint Crispian",
+   "tier": 4,
+   "aliases": [
+    "St Crispian",
+    "Crispian"
+   ]
+  },
+  {
+   "answer": "Saint Fiacre",
+   "tier": 4,
+   "aliases": [
+    "St Fiacre",
+    "Fiacre"
+   ]
+  },
+  {
+   "answer": "Saint Chad",
+   "tier": 4,
+   "aliases": [
+    "St Chad"
+   ]
+  },
+  {
+   "answer": "Saint Wilfrid",
+   "tier": 4,
+   "aliases": [
+    "St Wilfrid",
+    "Wilfrid"
+   ]
+  },
+  {
+   "answer": "Saint Oswald",
+   "tier": 4,
+   "aliases": [
+    "St Oswald"
+   ]
+  },
+  {
+   "answer": "Saint Edmund the Martyr",
+   "tier": 4,
+   "aliases": [
+    "St Edmund the Martyr",
+    "Edmund the Martyr",
+    "Saint Edmund",
+    "St Edmund"
+   ]
+  },
+  {
+   "answer": "Saint Etheldreda",
+   "tier": 4,
+   "aliases": [
+    "St Etheldreda",
+    "Etheldreda",
+    "Saint Audrey",
+    "St Audrey"
+   ]
+  },
+  {
+   "answer": "Saint Frideswide",
+   "tier": 4,
+   "aliases": [
+    "St Frideswide",
+    "Frideswide"
+   ]
+  },
+  {
+   "answer": "Saint Anselm",
+   "tier": 4,
+   "aliases": [
+    "St Anselm",
+    "Anselm",
+    "Anselm of Canterbury"
+   ]
+  },
+  {
+   "answer": "Saint Hugh of Lincoln",
+   "tier": 4,
+   "aliases": [
+    "St Hugh of Lincoln",
+    "Hugh of Lincoln"
+   ]
+  },
+  {
+   "answer": "Saint Augustine of Canterbury",
+   "tier": 4,
+   "aliases": [
+    "St Augustine of Canterbury",
+    "Augustine of Canterbury"
+   ]
+  },
+  {
+   "answer": "Saint Winefride",
+   "tier": 4,
+   "aliases": [
+    "St Winefride",
+    "Winefride",
+    "Saint Winifred",
+    "St Winifred"
+   ]
+  },
+  {
+   "answer": "Saint Teilo",
+   "tier": 4,
+   "aliases": [
+    "St Teilo",
+    "Teilo"
+   ]
+  },
+  {
+   "answer": "Saint Illtud",
+   "tier": 4,
+   "aliases": [
+    "St Illtud",
+    "Illtud"
+   ]
+  },
+  {
+   "answer": "Saint Asaph",
+   "tier": 4,
+   "aliases": [
+    "St Asaph",
+    "Asaph"
+   ]
+  },
+  {
+   "answer": "Saint Beuno",
+   "tier": 4,
+   "aliases": [
+    "St Beuno",
+    "Beuno"
+   ]
+  },
+  {
+   "answer": "Saint Malachy",
+   "tier": 4,
+   "aliases": [
+    "St Malachy",
+    "Malachy"
+   ]
+  },
+  {
+   "answer": "Saint Oliver Plunkett",
+   "tier": 4,
+   "aliases": [
+    "St Oliver Plunkett",
+    "Oliver Plunkett"
+   ]
+  },
+  {
+   "answer": "Saint Finbarr",
+   "tier": 4,
+   "aliases": [
+    "St Finbarr",
+    "Finbarr",
+    "Fin Barre"
+   ]
+  },
+  {
+   "answer": "Saint Ciarán",
+   "tier": 4,
+   "aliases": [
+    "St Ciarán",
+    "Ciarán",
+    "Saint Kieran",
+    "St Kieran"
+   ]
+  },
+  {
+   "answer": "Saint Canice",
+   "tier": 4,
+   "aliases": [
+    "St Canice",
+    "Canice"
+   ]
+  },
+  {
+   "answer": "Saint Fursey",
+   "tier": 4,
+   "aliases": [
+    "St Fursey",
+    "Fursey"
+   ]
+  },
+  {
+   "answer": "Saint Gall",
+   "tier": 4,
+   "aliases": [
+    "St Gall"
+   ]
+  },
+  {
+   "answer": "Saint Willibrord",
+   "tier": 4,
+   "aliases": [
+    "St Willibrord",
+    "Willibrord"
+   ]
+  },
+  {
+   "answer": "Saint Ansgar",
+   "tier": 4,
+   "aliases": [
+    "St Ansgar",
+    "Ansgar"
+   ]
+  },
+  {
+   "answer": "Saint Eric of Sweden",
+   "tier": 4,
+   "aliases": [
+    "St Eric of Sweden",
+    "Eric of Sweden"
+   ]
+  },
+  {
+   "answer": "Saint Canute",
+   "tier": 4,
+   "aliases": [
+    "St Canute",
+    "Saint Knut",
+    "St Knut"
+   ]
+  },
+  {
+   "answer": "Saint Henry II",
+   "tier": 4,
+   "aliases": [
+    "St Henry II",
+    "Henry II"
+   ]
+  },
+  {
+   "answer": "Saint Stephen of Hungary",
+   "tier": 4,
+   "aliases": [
+    "St Stephen of Hungary",
+    "Stephen of Hungary"
+   ]
+  },
+  {
+   "answer": "Saint Ladislaus",
+   "tier": 4,
+   "aliases": [
+    "St Ladislaus",
+    "Ladislaus"
+   ]
+  },
+  {
+   "answer": "Saint Adalbert",
+   "tier": 4,
+   "aliases": [
+    "St Adalbert",
+    "Adalbert"
+   ]
+  },
+  {
+   "answer": "Saint Hedwig",
+   "tier": 4,
+   "aliases": [
+    "St Hedwig",
+    "Hedwig"
+   ]
+  },
+  {
+   "answer": "Saint Jadwiga",
+   "tier": 4,
+   "aliases": [
+    "St Jadwiga",
+    "Jadwiga"
+   ]
+  },
+  {
+   "answer": "Saint John of Nepomuk",
+   "tier": 4,
+   "aliases": [
+    "St John of Nepomuk",
+    "John of Nepomuk",
+    "John Nepomucene"
+   ]
+  },
+  {
+   "answer": "Saint Ludmila",
+   "tier": 4,
+   "aliases": [
+    "St Ludmila",
+    "Ludmila"
+   ]
+  },
+  {
+   "answer": "Saint Nicholas of Flüe",
+   "tier": 4,
+   "aliases": [
+    "St Nicholas of Flüe",
+    "Nicholas of Flüe",
+    "Brother Klaus"
+   ]
+  },
+  {
+   "answer": "Saint Bruno",
+   "tier": 4,
+   "aliases": [
+    "St Bruno"
+   ]
+  },
+  {
+   "answer": "Saint Norbert",
+   "tier": 4,
+   "aliases": [
+    "St Norbert",
+    "Norbert"
+   ]
+  },
+  {
+   "answer": "Saint Romuald",
+   "tier": 4,
+   "aliases": [
+    "St Romuald",
+    "Romuald"
+   ]
+  },
+  {
+   "answer": "Saint Scholastica",
+   "tier": 4,
+   "aliases": [
+    "St Scholastica",
+    "Scholastica"
+   ]
+  },
+  {
+   "answer": "Saint Peter Canisius",
+   "tier": 4,
+   "aliases": [
+    "St Peter Canisius",
+    "Peter Canisius"
+   ]
+  },
+  {
+   "answer": "Saint Robert Bellarmine",
+   "tier": 4,
+   "aliases": [
+    "St Robert Bellarmine",
+    "Robert Bellarmine"
+   ]
+  },
+  {
+   "answer": "Saint Edmund Campion",
+   "tier": 4,
+   "aliases": [
+    "St Edmund Campion",
+    "Edmund Campion"
+   ]
+  },
+  {
+   "answer": "Saint John Fisher",
+   "tier": 4,
+   "aliases": [
+    "St John Fisher",
+    "John Fisher"
+   ]
+  },
+  {
+   "answer": "Saint Margaret Clitherow",
+   "tier": 4,
+   "aliases": [
+    "St Margaret Clitherow",
+    "Margaret Clitherow"
+   ]
+  },
+  {
+   "answer": "Saint Nicholas Owen",
+   "tier": 4,
+   "aliases": [
+    "St Nicholas Owen",
+    "Nicholas Owen"
+   ]
+  },
+  {
+   "answer": "Saint Bernardine of Siena",
+   "tier": 4,
+   "aliases": [
+    "St Bernardine of Siena",
+    "Bernardine of Siena"
+   ]
+  },
+  {
+   "answer": "Saint Anthony Mary Claret",
+   "tier": 4,
+   "aliases": [
+    "St Anthony Mary Claret",
+    "Anthony Mary Claret"
+   ]
+  },
+  {
+   "answer": "Saint Alphonsus Liguori",
+   "tier": 4,
+   "aliases": [
+    "St Alphonsus Liguori",
+    "Alphonsus Liguori"
+   ]
+  },
+  {
+   "answer": "Saint Louis de Montfort",
+   "tier": 4,
+   "aliases": [
+    "St Louis de Montfort",
+    "Louis de Montfort"
+   ]
+  },
+  {
+   "answer": "Saint Catherine Labouré",
+   "tier": 4,
+   "aliases": [
+    "St Catherine Labouré",
+    "Catherine Labouré"
+   ]
+  },
+  {
+   "answer": "Saint John Baptist de La Salle",
+   "tier": 4,
+   "aliases": [
+    "St John Baptist de La Salle",
+    "John Baptist de La Salle",
+    "Jean-Baptiste de La Salle"
+   ]
+  },
+  {
+   "answer": "Saint Vincent Ferrer",
+   "tier": 4,
+   "aliases": [
+    "St Vincent Ferrer",
+    "Vincent Ferrer"
+   ]
+  },
+  {
+   "answer": "Saint John of God",
+   "tier": 4,
+   "aliases": [
+    "St John of God",
+    "John of God"
+   ]
+  },
+  {
+   "answer": "Saint Peter of Alcántara",
+   "tier": 4,
+   "aliases": [
+    "St Peter of Alcántara",
+    "Peter of Alcántara"
+   ]
+  },
+  {
+   "answer": "Saint James the Greater",
+   "tier": 4,
+   "aliases": [
+    "St James the Greater",
+    "James the Greater",
+    "Saint Santiago",
+    "St Santiago",
+    "James son of Zebedee"
+   ]
+  },
+  {
+   "answer": "Saint James the Less",
+   "tier": 4,
+   "aliases": [
+    "St James the Less",
+    "James the Less"
+   ]
+  },
+  {
+   "answer": "Saint Toribio",
+   "tier": 4,
+   "aliases": [
+    "St Toribio",
+    "Toribio"
+   ]
+  },
+  {
+   "answer": "Saint Mariana de Jesús",
+   "tier": 4,
+   "aliases": [
+    "St Mariana de Jesús",
+    "Mariana de Jesús"
+   ]
+  },
+  {
+   "answer": "Saint Zélie Martin",
+   "tier": 4,
+   "aliases": [
+    "St Zélie Martin",
+    "Zélie Martin",
+    "Louis Martin"
+   ]
+  },
+  {
+   "answer": "Saint Margaret Mary Alacoque",
+   "tier": 4,
+   "aliases": [
+    "St Margaret Mary Alacoque",
+    "Margaret Mary Alacoque"
+   ]
+  },
+  {
+   "answer": "Saint Maria Goretti",
+   "tier": 4,
+   "aliases": [
+    "St Maria Goretti",
+    "Maria Goretti"
+   ]
+  },
+  {
+   "answer": "Saint Gemma Galgani",
+   "tier": 4,
+   "aliases": [
+    "St Gemma Galgani",
+    "Gemma Galgani"
+   ]
+  },
+  {
+   "answer": "Saint Elizabeth of Portugal",
+   "tier": 4,
+   "aliases": [
+    "St Elizabeth of Portugal",
+    "Elizabeth of Portugal"
+   ]
+  },
+  {
+   "answer": "Saint Clotilde",
+   "tier": 4,
+   "aliases": [
+    "St Clotilde",
+    "Clotilde"
+   ]
+  },
+  {
+   "answer": "Saint Radegund",
+   "tier": 4,
+   "aliases": [
+    "St Radegund",
+    "Radegund"
+   ]
+  },
+  {
+   "answer": "Saint Odile",
+   "tier": 4,
+   "aliases": [
+    "St Odile",
+    "Odile"
+   ]
+  },
+  {
+   "answer": "Saint Walburga",
+   "tier": 4,
+   "aliases": [
+    "St Walburga",
+    "Walburga"
+   ]
+  },
+  {
+   "answer": "Saint Lioba",
+   "tier": 4,
+   "aliases": [
+    "St Lioba",
+    "Lioba"
+   ]
+  },
+  {
+   "answer": "Saint Ita",
+   "tier": 4,
+   "aliases": [
+    "St Ita"
+   ]
+  },
+  {
+   "answer": "Saint Thecla",
+   "tier": 4,
+   "aliases": [
+    "St Thecla",
+    "Thecla"
+   ]
+  },
+  {
+   "answer": "Saint Frumentius",
+   "tier": 4,
+   "aliases": [
+    "St Frumentius",
+    "Frumentius"
+   ]
+  },
+  {
+   "answer": "Saint Mesrop",
+   "tier": 4,
+   "aliases": [
+    "St Mesrop",
+    "Mesrop"
+   ]
+  },
+  {
+   "answer": "Saint Macarius",
+   "tier": 4,
+   "aliases": [
+    "St Macarius",
+    "Macarius"
+   ]
+  },
+  {
+   "answer": "Saint Cosmas and Damian",
+   "tier": 4,
+   "aliases": [
+    "St Cosmas and Damian",
+    "Cosmas and Damian",
+    "Saint Cosmas",
+    "St Cosmas",
+    "Saint Damian",
+    "St Damian"
+   ]
+  },
+  {
+   "answer": "Saint Benedict Joseph Labre",
+   "tier": 4,
+   "aliases": [
+    "St Benedict Joseph Labre",
+    "Benedict Joseph Labre"
+   ]
+  },
+  {
+   "answer": "Saint Joseph of Cupertino",
+   "tier": 4,
+   "aliases": [
+    "St Joseph of Cupertino",
+    "Joseph of Cupertino"
+   ]
+  },
+  {
+   "answer": "Saint John Henry Newman",
+   "tier": 4,
+   "aliases": [
+    "St John Henry Newman",
+    "John Henry Newman",
+    "Cardinal Newman"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Saint",
+   "aliases": [
+    "Saints",
+    "Holy",
+    "Pope",
+    "Bishop",
+    "Priest",
+    "Nun",
+    "Monk",
+    "Martyr",
+    "Angel"
+   ],
+   "reason": "Which saint? The deep wants a name."
+  },
+  {
+   "answer": "Jesus",
+   "aliases": [
+    "Christ",
+    "God",
+    "Buddha",
+    "Muhammad"
+   ],
+   "reason": "Holy, but not usually called a saint."
+  }
+ ],
+ "section": "World"
+}

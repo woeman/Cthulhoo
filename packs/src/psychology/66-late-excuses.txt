@@ -1,0 +1,38 @@
+id: psychology-late-excuses
+text: Name an excuse people give for being late.
+flavor: The ferry was due in 1931. It is still on its way. It has an excellent excuse.
+rules: Any common excuse or reason people give for turning up late.
+section: Cognition
+---
+1 Traffic | Stuck in traffic | Bad traffic | Roadworks | Car accident on the way
+1 Overslept | Slept in | Alarm didn't go off | Didn't hear my alarm | Woke up late | Sleeping in
+1 Bus was late | Missed the bus | Train was late | Missed the train | Public transport | Tram was late
+1 Car broke down | Car trouble | Flat tyre | Flat tire | Car wouldn't start | Ran out of petrol | Flat battery
+1 Lost my keys | Couldn't find my keys | Lost my phone | Couldn't find my shoes
+1 Sick | Felt sick | Not feeling well | Doctor's appointment | Dentist
+2 Got lost | Wrong way | GPS | Google Maps | Couldn't find it | Wrong address
+2 Parking | Couldn't find a park | Couldn't find parking
+2 Family emergency | Emergency | Something came up
+2 Weather | Rain | Storm | Flood | Fog | Snow
+2 Dog | Pet | Dog got out | Feeding the pets | Walking the dog
+2 Kids | Kids were slow | Dropping off the kids | Little brother | Little sister | Baby
+2 Mum | Mum was late | Parents | Dad | Lift was late | My mum
+2 Lost track of time | Forgot | Forgot the time | Didn't realise the time
+2 Phone died | Phone battery | Phone was flat | No battery
+2 Wrong time | Thought it was later | Got the time wrong | Wrong day
+2 Shower | Hair | Getting ready | Makeup | Couldn't decide what to wear
+2 Queue | Long line | Waiting in line | Coffee line | Getting coffee
+2 Train strike | Cancelled flight | Flight delayed | Delays | Delay
+2 Locked out | Locked my keys in the car
+2 Toilet | Bathroom | Had to go to the toilet
+2 Work | Meeting ran over | Last meeting | Boss kept me back
+2 Ran into a friend | Bumped into someone | Got talking
+2 Forgot something | Had to go back home | Left my bag | Forgot my lunch
+2 Road closed | Detour | Accident | Police
+2 Tired | Didn't sleep well | Insomnia
+2 Breakfast | Eating breakfast
+2 Clocks changed | Daylight saving | Time zone
+2 Bike | Flat bike tyre | Bike chain fell off
+2 Ducks crossing | Animals on the road | Kangaroo on the road | Cows on the road
+6 Planning fallacy :: Kahneman and Tversky named the planning fallacy in 1979: people keep underestimating how long things take, however often they've been late.
+x Late | Sorry | Time | Clock :: Name the excuse.

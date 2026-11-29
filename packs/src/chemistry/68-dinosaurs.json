@@ -1,0 +1,5319 @@
+{
+ "id": "chemistry-dinosaurs",
+ "text": "Name a dinosaur.",
+ "category": "science",
+ "flavor": "They ruled for 165 million years. Something older is still waiting its turn.",
+ "rules": "Any dinosaur genus. Flying pterosaurs and swimming plesiosaurs weren't dinosaurs. Birds technically are.",
+ "answers": [
+  {
+   "answer": "Tyrannosaurus",
+   "aliases": [
+    "T. rex",
+    "Tyrannosaurus rex",
+    "Tyrannosaur",
+    "Rex",
+    "Tyrant lizard king",
+    "Tyrannosaurid",
+    "Dynamosaurus"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Rex"
+     ],
+     "line": "Just Rex. Also a common name for a dog. The deep assumes the tyrant. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Triceratops",
+   "aliases": [
+    "Trike",
+    "Triceratops horridus",
+    "Triceratops prorsus"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Velociraptor",
+   "aliases": [
+    "Velociraptors",
+    "Raptor",
+    "Velociraptor mongoliensis",
+    "Velociraptor osmolskae"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Stegosaurus",
+   "aliases": [
+    "Stegosaur",
+    "Stego",
+    "Stegosaurid",
+    "Stegosaurus stenops",
+    "Stegosaurus ungulatus"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Brachiosaurus",
+   "aliases": [
+    "Brachio",
+    "Brachiosaur",
+    "Brachiosaurid",
+    "Brachiosaurus altithorax"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Diplodocus",
+   "aliases": [
+    "Seismosaurus",
+    "Dippy",
+    "Diplodocid",
+    "Diplodocus carnegii",
+    "Diplodocus longus",
+    "Diplodocus hallorum"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Dippy"
+     ],
+     "line": "{said} is one famous skeleton, not a genus. The deep counts the whole lot."
+    }
+   ]
+  },
+  {
+   "answer": "Spinosaurus",
+   "aliases": [
+    "Spino",
+    "Spinosaur",
+    "Spinosaurid",
+    "Spinosaurus aegyptiacus",
+    "Sipnosaurus"
+   ],
+   "tier": 2,
+   "lore": "Probably spent much of its life in rivers, hunting fish like a giant heron."
+  },
+  {
+   "answer": "Ankylosaurus",
+   "aliases": [
+    "Anky",
+    "Ankylosaur",
+    "Ankylosaurid",
+    "Ankylosaurus magniventris"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brontosaurus",
+   "aliases": [
+    "Bronto",
+    "Brontosaur",
+    "Thunder lizard",
+    "Brontosaurus excelsus"
+   ],
+   "tier": 2,
+   "lore": "Demoted for over a century, then reinstated as its own genus in 2015."
+  },
+  {
+   "answer": "Allosaurus",
+   "aliases": [
+    "Allo",
+    "Allosaur",
+    "Allosaurid",
+    "Big Al",
+    "Allosaurus fragilis",
+    "Antrodemus",
+    "Creosaurus"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Big Al"
+     ],
+     "line": "{said} is one famous skeleton, not a genus. The deep counts the whole lot."
+    }
+   ]
+  },
+  {
+   "answer": "Iguanodon",
+   "aliases": [
+    "Iguanodont",
+    "Iguanodontid",
+    "Iguanodon bernissartensis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Parasaurolophus",
+   "aliases": [
+    "Parasaur",
+    "Parasaurolophus walkeri"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pachycephalosaurus",
+   "aliases": [
+    "Pachy",
+    "Pachycephalosaur",
+    "Pachycephalosaurid",
+    "Bonehead",
+    "Bone-headed dinosaur",
+    "Dome-headed dinosaur",
+    "Pachycephalosaurus wyomingensis"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Bonehead"
+     ],
+     "line": "A description, and an insult. The deep knows the thick-skulled one you mean. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Apatosaurus",
+   "aliases": [
+    "Apato",
+    "Apatosaur",
+    "Apatosaurus ajax",
+    "Apatosaurus louisae"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dilophosaurus",
+   "aliases": [
+    "Dilophosaur",
+    "Dilophosaurus wetherilli"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bird",
+   "aliases": [
+    "Birds",
+    "Chicken",
+    "Pigeon",
+    "Sparrow",
+    "Ostrich",
+    "Emu",
+    "Penguin",
+    "Turkey",
+    "Robin",
+    "Eagle",
+    "Crow",
+    "Duck",
+    "Owl",
+    "Parrot",
+    "Seagull",
+    "Hummingbird",
+    "Blackbird",
+    "Thrush",
+    "Starling",
+    "Wren",
+    "Blue tit",
+    "Great tit",
+    "Finch",
+    "Goldfinch",
+    "Chaffinch",
+    "Bullfinch",
+    "Canary",
+    "Budgie",
+    "Budgerigar",
+    "Parakeet",
+    "Cockatoo",
+    "Macaw",
+    "Lovebird",
+    "Cockatiel",
+    "Kea",
+    "Kakapo",
+    "Dove",
+    "Raven",
+    "Rook",
+    "Jackdaw",
+    "Magpie",
+    "Jay",
+    "Blue jay",
+    "Cardinal",
+    "Swallow",
+    "Swift",
+    "Kingfisher",
+    "Woodpecker",
+    "Toucan",
+    "Hornbill",
+    "Cuckoo",
+    "Roadrunner",
+    "Hawk",
+    "Falcon",
+    "Peregrine",
+    "Kestrel",
+    "Buzzard",
+    "Kite",
+    "Vulture",
+    "Condor",
+    "Osprey",
+    "Heron",
+    "Egret",
+    "Stork",
+    "Crane",
+    "Ibis",
+    "Spoonbill",
+    "Flamingo",
+    "Pelican",
+    "Cormorant",
+    "Gannet",
+    "Albatross",
+    "Petrel",
+    "Puffin",
+    "Guillemot",
+    "Auk",
+    "Great auk",
+    "Gull",
+    "Tern",
+    "Goose",
+    "Swan",
+    "Mallard",
+    "Grebe",
+    "Loon",
+    "Coot",
+    "Moorhen",
+    "Hen",
+    "Rooster",
+    "Pheasant",
+    "Partridge",
+    "Quail",
+    "Grouse",
+    "Peacock",
+    "Peafowl",
+    "Guineafowl",
+    "Rhea",
+    "Cassowary",
+    "Kiwi",
+    "Moa",
+    "Dodo",
+    "Elephant bird",
+    "Lark",
+    "Skylark",
+    "Nightingale",
+    "Warbler",
+    "Wagtail",
+    "Nuthatch",
+    "Oriole",
+    "Mockingbird",
+    "Bluebird",
+    "Kookaburra",
+    "Lyrebird",
+    "Bird of paradise",
+    "Sandpiper",
+    "Plover",
+    "Lapwing",
+    "Curlew",
+    "Snipe",
+    "Woodcock",
+    "Oystercatcher",
+    "Nightjar",
+    "Frigatebird",
+    "Shoebill",
+    "Hoatzin",
+    "Myna",
+    "Hoopoe",
+    "Chickadee",
+    "Haast's eagle",
+    "Avian dinosaur",
+    "Avian",
+    "Aves",
+    "Emperor Penguin",
+    "King Penguin",
+    "Takahe",
+    "Weka",
+    "Adélie Penguin",
+    "Gentoo Penguin",
+    "Chinstrap Penguin",
+    "Macaroni Penguin",
+    "Rockhopper Penguin",
+    "Little Penguin",
+    "African Penguin",
+    "Humboldt Penguin",
+    "Galápagos Penguin",
+    "Magellanic Penguin",
+    "Yellow-eyed Penguin",
+    "Steamer Duck",
+    "Flightless Cormorant",
+    "Kagu",
+    "Ratite",
+    "Royal Penguin",
+    "Fiordland Penguin",
+    "Snares Penguin",
+    "Erect-crested Penguin",
+    "Greater Rhea",
+    "Lesser Rhea",
+    "Southern Cassowary",
+    "Northern Cassowary",
+    "Dwarf Cassowary",
+    "North Island Brown Kiwi",
+    "Great Spotted Kiwi",
+    "Little Spotted Kiwi",
+    "Tokoeka",
+    "Rowi",
+    "Rodrigues Solitaire",
+    "Giant Moa",
+    "Lord Howe Woodhen",
+    "Guam Rail",
+    "Titicaca Grebe",
+    "Tasmanian Native-hen",
+    "Somali Ostrich",
+    "Aldabra Rail",
+    "Auckland Teal",
+    "Campbell Teal",
+    "Gough Moorhen",
+    "Tristan Moorhen",
+    "Moa-nalo",
+    "Adzebill",
+    "Upland Moa",
+    "Little Bush Moa",
+    "Laysan Rail",
+    "Wake Island Rail",
+    "Chatham Rail",
+    "Red Rail",
+    "Falkland Steamer Duck",
+    "Magellanic Steamer Duck",
+    "Chubut Steamer Duck",
+    "Snipe-rail",
+    "Hawaiian Rail",
+    "Saint Helena Crake",
+    "Makira Moorhen",
+    "Vorombe",
+    "King Island Emu",
+    "Kangaroo Island Emu",
+    "Tasmanian Emu",
+    "Atitlán Grebe",
+    "Apteribis",
+    "Stephens Island Wren",
+    "Inaccessible Island Rail",
+    "Bald Eagle",
+    "Golden Eagle",
+    "Peregrine Falcon",
+    "Red Kite",
+    "Sparrowhawk",
+    "Harrier",
+    "Hen Harrier",
+    "Marsh Harrier",
+    "Merlin",
+    "Hobby",
+    "Goshawk",
+    "Barn Owl",
+    "Tawny Owl",
+    "Snowy Owl",
+    "Great Horned Owl",
+    "Eagle Owl",
+    "Little Owl",
+    "Harpy Eagle",
+    "Secretary Bird",
+    "Andean Condor",
+    "California Condor",
+    "Red-tailed Hawk",
+    "White-tailed Eagle",
+    "Sea Eagle",
+    "Griffon Vulture",
+    "Turkey Vulture",
+    "Caracara",
+    "Gyrfalcon",
+    "Bearded Vulture",
+    "Common Buzzard",
+    "Honey Buzzard",
+    "Rough-legged Buzzard",
+    "Black Kite",
+    "Montagu's Harrier",
+    "Northern Harrier",
+    "Pallid Harrier",
+    "Cooper's Hawk",
+    "Sharp-shinned Hawk",
+    "Red-shouldered Hawk",
+    "Broad-winged Hawk",
+    "Swainson's Hawk",
+    "Ferruginous Hawk",
+    "Harris's Hawk",
+    "American Kestrel",
+    "Lesser Kestrel",
+    "Saker Falcon",
+    "Lanner Falcon",
+    "Prairie Falcon",
+    "Red-footed Falcon",
+    "Eleonora's Falcon",
+    "Steppe Eagle",
+    "Imperial Eagle",
+    "Spanish Imperial Eagle",
+    "Booted Eagle",
+    "Bonelli's Eagle",
+    "Short-toed Eagle",
+    "Martial Eagle",
+    "Crowned Eagle",
+    "Tawny Eagle",
+    "Verreaux's Eagle",
+    "Black Eagle",
+    "Wedge-tailed Eagle",
+    "Philippine Eagle",
+    "Steller's Sea Eagle",
+    "African Fish Eagle",
+    "Fish Eagle",
+    "Bateleur",
+    "Snake Eagle",
+    "Serpent Eagle",
+    "Hawk-Eagle",
+    "Crested Caracara",
+    "Egyptian Vulture",
+    "Black Vulture",
+    "Cinereous Vulture",
+    "King Vulture",
+    "Hooded Vulture",
+    "Lappet-faced Vulture",
+    "White-backed Vulture",
+    "Rüppell's Vulture",
+    "Cape Vulture",
+    "Snail Kite",
+    "Swallow-tailed Kite",
+    "Mississippi Kite",
+    "Black-winged Kite",
+    "Brahminy Kite",
+    "Whistling Kite",
+    "White-tailed Kite",
+    "Shikra",
+    "Old World Vulture",
+    "New World Vulture",
+    "Long-eared Owl",
+    "Short-eared Owl",
+    "Burrowing Owl",
+    "Screech Owl",
+    "Elf Owl",
+    "Great Grey Owl",
+    "Barred Owl",
+    "Spotted Owl",
+    "Pygmy Owl",
+    "Scops Owl",
+    "Hawk Owl",
+    "Fish Owl",
+    "Saw-whet Owl",
+    "Tengmalm's Owl",
+    "Ural Owl",
+    "Morepork",
+    "Boobook",
+    "Owlet",
+    "Accipiter",
+    "Buteo",
+    "Falconet",
+    "Forest Falcon",
+    "Bat Hawk",
+    "Bat Falcon",
+    "Aplomado Falcon",
+    "Barbary Falcon",
+    "Sooty Falcon",
+    "Amur Falcon",
+    "New Zealand Falcon",
+    "Brown Falcon",
+    "Black Falcon",
+    "Grey Falcon",
+    "Australian Hobby",
+    "Pygmy Falcon",
+    "Nankeen Kestrel",
+    "Mauritius Kestrel",
+    "Striated Caracara",
+    "Chimango Caracara",
+    "Yellow-headed Caracara",
+    "White-headed Vulture",
+    "Himalayan Vulture",
+    "Indian Vulture",
+    "White-rumped Vulture",
+    "Teratorn",
+    "White-bellied Sea Eagle",
+    "Pallas's Fish Eagle",
+    "Little Eagle",
+    "Lesser Spotted Eagle",
+    "Greater Spotted Eagle",
+    "Indian Spotted Eagle",
+    "Wahlberg's Eagle",
+    "Long-crested Eagle",
+    "African Hawk-Eagle",
+    "Ornate Hawk-Eagle",
+    "Black Hawk-Eagle",
+    "Changeable Hawk-Eagle",
+    "Mountain Hawk-Eagle",
+    "Crested Serpent Eagle",
+    "Brown Snake Eagle",
+    "Black-chested Snake Eagle",
+    "Crested Eagle",
+    "Black-chested Buzzard-Eagle",
+    "Buzzard-Eagle",
+    "Augur Buzzard",
+    "Jackal Buzzard",
+    "Long-legged Buzzard",
+    "Upland Buzzard",
+    "Lizard Buzzard",
+    "Grasshopper Buzzard",
+    "White-eyed Buzzard",
+    "Grey-faced Buzzard",
+    "Black-breasted Buzzard",
+    "Crested Honey Buzzard",
+    "Zone-tailed Hawk",
+    "Short-tailed Hawk",
+    "Grey Hawk",
+    "Roadside Hawk",
+    "Common Black Hawk",
+    "Great Black Hawk",
+    "Savanna Hawk",
+    "Crane Hawk",
+    "White Hawk",
+    "Galápagos Hawk",
+    "Hawaiian Hawk",
+    "Ridgway's Hawk",
+    "White-tailed Hawk",
+    "Variable Hawk",
+    "American Goshawk",
+    "Brown Goshawk",
+    "Grey Goshawk",
+    "Chanting Goshawk",
+    "Dark Chanting Goshawk",
+    "Pale Chanting Goshawk",
+    "Gabar Goshawk",
+    "Crested Goshawk",
+    "Black Sparrowhawk",
+    "Levant Sparrowhawk",
+    "Japanese Sparrowhawk",
+    "Besra",
+    "Collared Sparrowhawk",
+    "Baza",
+    "Pacific Baza",
+    "Black-shouldered Kite",
+    "Hook-billed Kite",
+    "Letter-winged Kite",
+    "Square-tailed Kite",
+    "Plumbeous Kite",
+    "Swamp Harrier",
+    "Pied Harrier",
+    "Spotted Harrier",
+    "African Marsh Harrier",
+    "Eastern Marsh Harrier",
+    "African Harrier-Hawk",
+    "Collared Forest Falcon",
+    "Oriental Hobby",
+    "Taita Falcon",
+    "Orange-breasted Falcon",
+    "Laggar Falcon",
+    "Red-necked Falcon",
+    "Greater Kestrel",
+    "Rock Kestrel",
+    "Collared Falconet",
+    "Mountain Caracara",
+    "Lesser Yellow-headed Vulture",
+    "Greater Yellow-headed Vulture",
+    "Slender-billed Vulture",
+    "Red-headed Vulture",
+    "Eastern Screech Owl",
+    "Western Screech Owl",
+    "Whiskered Screech Owl",
+    "Flammulated Owl",
+    "Northern Pygmy Owl",
+    "Eurasian Pygmy Owl",
+    "Ferruginous Pygmy Owl",
+    "Barking Owl",
+    "Powerful Owl",
+    "Masked Owl",
+    "Grass Owl",
+    "Sooty Owl",
+    "Spectacled Owl",
+    "Mottled Owl",
+    "Crested Owl",
+    "Striped Owl",
+    "Stygian Owl",
+    "Rufous Owl",
+    "Spotted Eagle-Owl",
+    "Verreaux's Eagle-Owl",
+    "Pharaoh Eagle-Owl",
+    "Cape Eagle-Owl",
+    "Indian Eagle-Owl",
+    "Blakiston's Fish Owl",
+    "Pel's Fishing Owl",
+    "Brown Fish Owl",
+    "Buffy Fish Owl",
+    "Spotted Owlet",
+    "Jungle Owlet",
+    "Forest Owlet",
+    "Wood Owl",
+    "Brown Wood Owl",
+    "Collared Scops Owl",
+    "Oriental Scops Owl",
+    "Brown Hawk-Owl",
+    "Desert Owl",
+    "Laughing Owl",
+    "Marsh Owl",
+    "White-faced Owl",
+    "African Wood Owl",
+    "Pearl-spotted Owlet",
+    "Red Goshawk",
+    "African Goshawk",
+    "Spotted Eagle",
+    "Yellow-headed Vulture",
+    "Yellow-billed Kite",
+    "Javan Hawk-Eagle",
+    "Cassin's Hawk-Eagle",
+    "Ayres's Hawk-Eagle",
+    "Black-and-white Hawk-Eagle",
+    "Solitary Eagle",
+    "Chaco Eagle",
+    "Gurney's Eagle",
+    "Sanford's Sea Eagle",
+    "Madagascar Fish Eagle",
+    "Grey-headed Fish Eagle",
+    "Lesser Fish Eagle",
+    "Beaudouin's Snake Eagle",
+    "Congo Serpent Eagle",
+    "Philippine Serpent Eagle",
+    "Madagascar Serpent Eagle",
+    "Malagasy Crowned Eagle",
+    "Forest Buzzard",
+    "Mountain Buzzard",
+    "Madagascar Buzzard",
+    "Red-necked Buzzard",
+    "Rufous-winged Buzzard",
+    "Himalayan Buzzard",
+    "Japanese Buzzard",
+    "Grey-lined Hawk",
+    "Bicoloured Hawk",
+    "Tiny Hawk",
+    "Semicollared Hawk",
+    "Plumbeous Hawk",
+    "Slate-coloured Hawk",
+    "Black-collared Hawk",
+    "Mantled Hawk",
+    "Barred Hawk",
+    "Rufous Crab Hawk",
+    "Chinese Sparrowhawk",
+    "Ovambo Sparrowhawk",
+    "Little Sparrowhawk",
+    "Frances's Sparrowhawk",
+    "Rufous-breasted Sparrowhawk",
+    "Black Baza",
+    "Jerdon's Baza",
+    "African Cuckoo-Hawk",
+    "Double-toothed Kite",
+    "Grey-headed Kite",
+    "Pearl Kite",
+    "Slender-billed Kite",
+    "Scissor-tailed Kite",
+    "Cuban Kite",
+    "Cinereous Harrier",
+    "Long-winged Harrier",
+    "Black Harrier",
+    "Réunion Harrier",
+    "Malagasy Harrier",
+    "Madagascar Harrier-Hawk",
+    "Barred Forest Falcon",
+    "African Hobby",
+    "Seychelles Kestrel",
+    "Madagascar Kestrel",
+    "Fox Kestrel",
+    "Grey Kestrel",
+    "Dickinson's Kestrel",
+    "Banded Kestrel",
+    "Spotted Kestrel",
+    "Philippine Falconet",
+    "Pied Falconet",
+    "White-rumped Falcon",
+    "Carunculated Caracara",
+    "White-throated Caracara",
+    "Black Caracara",
+    "Red-throated Caracara",
+    "Guadalupe Caracara",
+    "Titanohierax",
+    "Least Pygmy Owl",
+    "Mottled Wood Owl",
+    "Seychelles Scops Owl",
+    "Philippine Eagle-Owl",
+    "Dusky Eagle-Owl",
+    "Tawny Fish Owl",
+    "Oriental Bay Owl",
+    "Long-whiskered Owlet",
+    "Asian Barred Owlet",
+    "Collared Owlet",
+    "Cuban Giant Owl",
+    "Omani Owl",
+    "Indian Scops Owl",
+    "African Scops Owl",
+    "Tropical Screech Owl",
+    "Sokoke Scops Owl",
+    "Lesser Sooty Owl",
+    "Ashy-faced Owl",
+    "Madagascar Red Owl",
+    "Fearful Owl",
+    "Maned Owl",
+    "Black-and-white Owl",
+    "Chaco Owl",
+    "Rusty-barred Owl",
+    "Variable Goshawk",
+    "Barred Eagle-Owl",
+    "Spotted Wood Owl",
+    "Papuan Eagle",
+    "Black-and-chestnut Eagle",
+    "Rufous-bellied Eagle",
+    "Pygmy Eagle",
+    "Western Banded Snake Eagle",
+    "Southern Banded Snake Eagle",
+    "Andaman Serpent Eagle",
+    "Great Nicobar Serpent Eagle",
+    "Mountain Serpent Eagle",
+    "Wallace's Hawk-Eagle",
+    "Blyth's Hawk-Eagle",
+    "Sulawesi Hawk-Eagle",
+    "Philippine Hawk-Eagle",
+    "Legge's Hawk-Eagle",
+    "Flores Hawk-Eagle",
+    "Pinsker's Hawk-Eagle",
+    "Barred Honey Buzzard",
+    "Socotra Buzzard",
+    "Archer's Buzzard",
+    "Papuan Harrier",
+    "Lined Forest Falcon",
+    "Slaty-backed Forest Falcon",
+    "Spot-winged Falconet",
+    "Rufous-thighed Kite",
+    "Gundlach's Hawk",
+    "Rufous-tailed Hawk",
+    "Andean Pygmy Owl",
+    "Pallid Scops Owl",
+    "Mountain Scops Owl",
+    "Rajah Scops Owl",
+    "Moluccan Scops Owl",
+    "Príncipe Scops Owl",
+    "Rufous Fishing Owl",
+    "Vermiculated Fishing Owl",
+    "Fraser's Eagle-Owl",
+    "Akun Eagle-Owl",
+    "Shelley's Eagle-Owl",
+    "Spot-bellied Eagle-Owl",
+    "Usambara Eagle-Owl",
+    "Chestnut-backed Owlet",
+    "Himalayan Wood Owl",
+    "Hume's Hawk-Owl",
+    "Christmas Island Hawk-Owl",
+    "Papuan Hawk-Owl",
+    "Tawny-bellied Screech Owl",
+    "Jalca Horned Owl",
+    "Palm-nut Vulture",
+    "Black-thighed Falconet",
+    "Laughing Falcon",
+    "Wood pigeon",
+    "Turtle dove",
+    "Collared dove",
+    "Rock dove",
+    "Passenger pigeon",
+    "Mourning dove",
+    "Bittern",
+    "Avocet",
+    "Godwit",
+    "Dunlin",
+    "Turnstone",
+    "Sanderling",
+    "Redshank",
+    "Greenshank",
+    "Phalarope",
+    "Skua",
+    "Kittiwake",
+    "Fulmar",
+    "Shearwater",
+    "Storm petrel",
+    "Razorbill",
+    "Eider",
+    "Teal",
+    "Wigeon",
+    "Pintail",
+    "Shoveler",
+    "Pochard",
+    "Merganser",
+    "Goosander",
+    "Shelduck",
+    "Canada goose",
+    "Greylag",
+    "Mute swan",
+    "Black swan",
+    "Rail",
+    "Corncrake",
+    "Bustard",
+    "Lorikeet",
+    "Rosella",
+    "Galah",
+    "Conure",
+    "African grey",
+    "Turaco",
+    "Quetzal",
+    "Bee-eater",
+    "Roller",
+    "Barbet",
+    "Shrike",
+    "Drongo",
+    "Bowerbird",
+    "Fairywren",
+    "Honeyeater",
+    "Chough",
+    "Treecreeper",
+    "Dipper",
+    "Bulbul",
+    "Goldcrest",
+    "Chiffchaff",
+    "Blackcap",
+    "Redstart",
+    "Wheatear",
+    "Stonechat",
+    "Fieldfare",
+    "Redwing",
+    "Waxwing",
+    "Dunnock",
+    "Pipit",
+    "Bunting",
+    "Yellowhammer",
+    "Tanager",
+    "Grosbeak",
+    "Weaver bird",
+    "Zebra finch",
+    "House sparrow",
+    "Siskin",
+    "Linnet",
+    "Crossbill",
+    "Greenfinch",
+    "Hawfinch",
+    "Junco",
+    "Meadowlark",
+    "Grackle",
+    "Oxpecker",
+    "Sunbird",
+    "House martin",
+    "Sand martin",
+    "Frogmouth",
+    "Potoo",
+    "Nighthawk",
+    "Whip-poor-will",
+    "Jacana",
+    "Stilt",
+    "Booby",
+    "Blue-footed booby",
+    "Shag",
+    "Marabou",
+    "Mandarin duck",
+    "Wood duck",
+    "Muscovy duck",
+    "Ptarmigan",
+    "Capercaillie",
+    "Bobwhite",
+    "Tui",
+    "Pukeko",
+    "Cockerel",
+    "Kiqi"
+   ],
+   "tier": 2,
+   "openSecret": true,
+   "lore": "Technically correct: birds are living dinosaurs.",
+   "lenient": [
+    {
+     "line": "{said}: a dinosaur. The deep has checked. It is furious, but it has checked. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Gallimimus",
+   "aliases": [
+    "Gallimimus bullatus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Carnotaurus",
+   "aliases": [
+    "Carno",
+    "Carnotaur",
+    "Carnotaurus sastrei"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Giganotosaurus",
+   "aliases": [
+    "Giga",
+    "Giganotosaur",
+    "Giganotosaurus carolinii"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Compsognathus",
+   "aliases": [
+    "Compy",
+    "Compsognathid",
+    "Compsognathus longipes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oviraptor",
+   "aliases": [
+    "Oviraptorid",
+    "Oviraptorosaur",
+    "Oviraptor philoceratops",
+    "Ovraptor",
+    "Oiraptor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Protoceratops",
+   "aliases": [
+    "Protoceratopsid",
+    "Protoceratops andrewsi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Archaeopteryx",
+   "aliases": [
+    "Urvogel",
+    "Archaeopteryx lithographica"
+   ],
+   "tier": 3,
+   "lore": "A feathered dinosaur close to the first birds, found in the Bavarian limestone once used for printing."
+  },
+  {
+   "answer": "Deinonychus",
+   "aliases": [
+    "Deinonychus antirrhopus",
+    "Deinonychosaur"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Utahraptor",
+   "aliases": [
+    "Utahraptor ostrommaysi",
+    "Utahraptor ostrommaysorum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Baryonyx",
+   "aliases": [
+    "Baryonyx walkeri"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Megalosaurus",
+   "aliases": [
+    "Megalosaur",
+    "Megalosaurid",
+    "Megalosaurus bucklandii"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Styracosaurus",
+   "aliases": [
+    "Styracosaurus albertensis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Therizinosaurus",
+   "aliases": [
+    "Therizino",
+    "Therizinosaur",
+    "Therizinosaurid",
+    "Therizinosaurus cheloniformis",
+    "Scythe lizard"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Argentinosaurus",
+   "aliases": [
+    "Argentinosaurus huinculensis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Maiasaura",
+   "aliases": [
+    "Maiasaura peeblesorum",
+    "Good mother lizard"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Troodon",
+   "aliases": [
+    "Troodontid",
+    "Troodon formosus",
+    "Trodon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hadrosaurus",
+   "aliases": [
+    "Hadrosaurid",
+    "Duck-billed dinosaur",
+    "Duckbill",
+    "Hadrosaurus foulkii"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Edmontosaurus",
+   "aliases": [
+    "Anatosaurus",
+    "Anatotitan",
+    "Edmontosaurus regalis",
+    "Edmontosaurus annectens"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ceratosaurus",
+   "aliases": [
+    "Ceratosaur",
+    "Ceratosaurus nasicornis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Microraptor",
+   "aliases": [
+    "Microraptor gui"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coelophysis",
+   "aliases": [
+    "Coelophysid",
+    "Coelophysoid",
+    "Coelophysis bauri",
+    "Rioarribasaurus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Herrerasaurus",
+   "aliases": [
+    "Herrerasaurid",
+    "Herrerasaurus ischigualastensis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eoraptor",
+   "aliases": [
+    "Eoraptor lunensis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Corythosaurus",
+   "aliases": [
+    "Corythosaurus casuarius"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lambeosaurus",
+   "aliases": [
+    "Lambeosaurine",
+    "Lambeosaurus lambei"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kentrosaurus",
+   "aliases": [
+    "Kentrosaurus aethiopicus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Amargasaurus",
+   "aliases": [
+    "Amargasaurus cazaui"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dreadnoughtus",
+   "aliases": [
+    "Dreadnoughtus schrani"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Patagotitan",
+   "aliases": [
+    "Patagotitan mayorum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mamenchisaurus",
+   "aliases": [
+    "Mamenchisaurid"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Camarasaurus",
+   "aliases": [
+    "Camarasaurid"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Plateosaurus",
+   "aliases": [
+    "Plateosaurid"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nodosaurus",
+   "aliases": [
+    "Nodosaur",
+    "Nodosaurid"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Euoplocephalus",
+   "aliases": [
+    "Euoplocephalus tutus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Psittacosaurus",
+   "aliases": [
+    "Psittacosaur",
+    "Parrot lizard",
+    "Psittacosaurus mongoliensis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pentaceratops",
+   "tier": 4
+  },
+  {
+   "answer": "Chasmosaurus",
+   "aliases": [
+    "Chasmosaurine"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Centrosaurus",
+   "aliases": [
+    "Centrosaurine"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pachyrhinosaurus",
+   "aliases": [
+    "Pachyrhinosaurus canadensis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Einiosaurus",
+   "tier": 4
+  },
+  {
+   "answer": "Torosaurus",
+   "tier": 4
+  },
+  {
+   "answer": "Albertosaurus",
+   "aliases": [
+    "Albertosaurus sarcophagus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Daspletosaurus",
+   "tier": 4
+  },
+  {
+   "answer": "Gorgosaurus",
+   "tier": 4
+  },
+  {
+   "answer": "Tarbosaurus",
+   "aliases": [
+    "Tarbosaurus bataar"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Yutyrannus",
+   "aliases": [
+    "Yutyrannus huali"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Guanlong",
+   "tier": 4
+  },
+  {
+   "answer": "Dilong",
+   "tier": 4
+  },
+  {
+   "answer": "Sinosauropteryx",
+   "aliases": [
+    "Sinosauropteryx prima"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Caudipteryx",
+   "tier": 4
+  },
+  {
+   "answer": "Ornithomimus",
+   "aliases": [
+    "Ornithomimid",
+    "Ornithomimosaur",
+    "Ostrich dinosaur",
+    "Ostrich mimic"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Struthiomimus",
+   "tier": 4
+  },
+  {
+   "answer": "Deinocheirus",
+   "aliases": [
+    "Deinocheirus mirificus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Saurolophus",
+   "aliases": [
+    "Saurolophine"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Shantungosaurus",
+   "aliases": [
+    "Zhuchengosaurus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Muttaburrasaurus",
+   "tier": 4
+  },
+  {
+   "answer": "Leaellynasaura",
+   "tier": 4
+  },
+  {
+   "answer": "Minmi",
+   "tier": 4
+  },
+  {
+   "answer": "Australovenator",
+   "tier": 4
+  },
+  {
+   "answer": "Cryolophosaurus",
+   "tier": 4
+  },
+  {
+   "answer": "Majungasaurus",
+   "aliases": [
+    "Majungatholus",
+    "Majungasaurus crenatissimus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Abelisaurus",
+   "aliases": [
+    "Abelisaur",
+    "Abelisaurid"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Suchomimus",
+   "tier": 4
+  },
+  {
+   "answer": "Irritator",
+   "tier": 4
+  },
+  {
+   "answer": "Carcharodontosaurus",
+   "aliases": [
+    "Carcharodontosaur",
+    "Carcharodontosaurid",
+    "Carcharodontosaurus saharicus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Acrocanthosaurus",
+   "aliases": [
+    "Acro",
+    "Acrocanthosaurus atokensis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Torvosaurus",
+   "tier": 4
+  },
+  {
+   "answer": "Monolophosaurus",
+   "tier": 4
+  },
+  {
+   "answer": "Sinraptor",
+   "tier": 4
+  },
+  {
+   "answer": "Saltasaurus",
+   "aliases": [
+    "Saltasaurid"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Titanosaurus",
+   "aliases": [
+    "Titanosaur"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Supersaurus",
+   "aliases": [
+    "Ultrasauros",
+    "Ultrasaurus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sauroposeidon",
+   "aliases": [
+    "Paluxysaurus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Brachylophosaurus",
+   "tier": 4
+  },
+  {
+   "answer": "Ouranosaurus",
+   "tier": 4
+  },
+  {
+   "answer": "Tenontosaurus",
+   "tier": 4
+  },
+  {
+   "answer": "Hypsilophodon",
+   "aliases": [
+    "Hypsilophodont",
+    "Hypsilophodontid"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Heterodontosaurus",
+   "aliases": [
+    "Heterodontosaurid"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Scelidosaurus",
+   "tier": 4
+  },
+  {
+   "answer": "Edmontonia",
+   "tier": 4
+  },
+  {
+   "answer": "Borealopelta",
+   "tier": 4,
+   "lore": "Fossilised so well that its armour still shows the shape of its skin. It looks like a statue."
+  },
+  {
+   "answer": "Giraffatitan",
+   "aliases": [
+    "Giraffatitan brancai",
+    "Brachiosaurus brancai"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Barosaurus",
+   "tier": 4
+  },
+  {
+   "answer": "Mussaurus",
+   "tier": 4
+  },
+  {
+   "answer": "Massospondylus",
+   "aliases": [
+    "Massospondylid"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nigersaurus",
+   "aliases": [
+    "Nigersaurus taqueti"
+   ],
+   "tier": 4,
+   "lore": "Had around 500 teeth, constantly replaced, for mowing low plants like a Mesozoic lawnmower."
+  },
+  {
+   "answer": "Alamosaurus",
+   "tier": 4
+  },
+  {
+   "answer": "Mapusaurus",
+   "tier": 4
+  },
+  {
+   "answer": "Concavenator",
+   "tier": 4
+  },
+  {
+   "answer": "Kosmoceratops",
+   "tier": 4,
+   "lore": "Bore fifteen horns, more than any other known dinosaur."
+  },
+  {
+   "answer": "Mononykus",
+   "tier": 4
+  },
+  {
+   "answer": "Citipati",
+   "tier": 4
+  },
+  {
+   "answer": "Velafrons",
+   "tier": 4
+  },
+  {
+   "answer": "Dromaeosaurus",
+   "aliases": [
+    "Dromaeosaur",
+    "Dromaeosaurid"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hylaeosaurus",
+   "tier": 4
+  },
+  {
+   "answer": "Dryptosaurus",
+   "aliases": [
+    "Laelaps"
+   ],
+   "tier": 4,
+   "lore": "Painted by Charles R. Knight in 1897 as 'Leaping Laelaps', one of the first pictures of dinosaurs as quick, active animals."
+  },
+  {
+   "answer": "Microceratus",
+   "aliases": [
+    "Microceratops"
+   ],
+   "tier": 4,
+   "lore": "First named Microceratops, but a wasp already had that name, so in 2008 it became Microceratus."
+  },
+  {
+   "answer": "Bambiraptor",
+   "tier": 4
+  },
+  {
+   "answer": "Amphicoelias",
+   "tier": 4
+  },
+  {
+   "answer": "Saurornitholestes",
+   "tier": 4
+  },
+  {
+   "answer": "Yangchuanosaurus",
+   "tier": 4
+  },
+  {
+   "answer": "Dromiceiomimus",
+   "tier": 4
+  },
+  {
+   "answer": "Trachodon",
+   "tier": 4
+  },
+  {
+   "answer": "Monoclonius",
+   "tier": 4
+  },
+  {
+   "answer": "Coelurus",
+   "tier": 4
+  },
+  {
+   "answer": "Saurophaganax",
+   "tier": 4
+  },
+  {
+   "answer": "Hesperosaurus",
+   "tier": 4
+  },
+  {
+   "answer": "Raptorex",
+   "tier": 4
+  },
+  {
+   "answer": "Gasosaurus",
+   "tier": 4
+  },
+  {
+   "answer": "Szechuanosaurus",
+   "tier": 4
+  },
+  {
+   "answer": "Lexovisaurus",
+   "tier": 4
+  },
+  {
+   "answer": "Moros",
+   "tier": 4
+  },
+  {
+   "answer": "Lesothosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Scutellosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Gastonia",
+   "tier": 5
+  },
+  {
+   "answer": "Polacanthus",
+   "tier": 5
+  },
+  {
+   "answer": "Sauropelta",
+   "tier": 5
+  },
+  {
+   "answer": "Pinacosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Saichania",
+   "tier": 5
+  },
+  {
+   "answer": "Tarchia",
+   "tier": 5
+  },
+  {
+   "answer": "Talarurus",
+   "tier": 5
+  },
+  {
+   "answer": "Crichtonsaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Scolosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Anodontosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Shunosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Omeisaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Euhelopus",
+   "tier": 5
+  },
+  {
+   "answer": "Dicraeosaurus",
+   "aliases": [
+    "Dicraeosaurid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rebbachisaurus",
+   "aliases": [
+    "Rebbachisaurid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Europasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Abydosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Rapetosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Isisaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Futalognkosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Puertasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Antarctosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Opisthocoelicaudia",
+   "tier": 5
+  },
+  {
+   "answer": "Nemegtosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Cetiosaurus",
+   "tier": 5,
+   "lore": "Its name means 'whale lizard'. Its discoverers thought it was a huge sea creature."
+  },
+  {
+   "answer": "Vulcanodon",
+   "tier": 5
+  },
+  {
+   "answer": "Barapasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Haplocanthosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Anchisaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Thecodontosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Riojasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Lufengosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Saturnalia",
+   "tier": 5
+  },
+  {
+   "answer": "Staurikosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Pisanosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Eodromaeus",
+   "tier": 5
+  },
+  {
+   "answer": "Tawa",
+   "tier": 5
+  },
+  {
+   "answer": "Daemonosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Liliensternus",
+   "tier": 5
+  },
+  {
+   "answer": "Megapnosaurus",
+   "aliases": [
+    "Syntarsus"
+   ],
+   "tier": 5,
+   "lore": "Renamed because its first name, Syntarsus, already belonged to a beetle."
+  },
+  {
+   "answer": "Segisaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Alvarezsaurus",
+   "aliases": [
+    "Alvarezsaur",
+    "Alvarezsaurid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shuvuuia",
+   "tier": 5
+  },
+  {
+   "answer": "Avimimus",
+   "tier": 5
+  },
+  {
+   "answer": "Incisivosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Halszkaraptor",
+   "tier": 5
+  },
+  {
+   "answer": "Austroraptor",
+   "tier": 5
+  },
+  {
+   "answer": "Buitreraptor",
+   "tier": 5
+  },
+  {
+   "answer": "Unenlagia",
+   "tier": 5
+  },
+  {
+   "answer": "Rahonavis",
+   "tier": 5
+  },
+  {
+   "answer": "Dakotaraptor",
+   "tier": 5
+  },
+  {
+   "answer": "Achillobator",
+   "tier": 5
+  },
+  {
+   "answer": "Pyroraptor",
+   "tier": 5
+  },
+  {
+   "answer": "Balaur",
+   "tier": 5
+  },
+  {
+   "answer": "Nothronychus",
+   "tier": 5
+  },
+  {
+   "answer": "Segnosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Beipiaosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Falcarius",
+   "tier": 5
+  },
+  {
+   "answer": "Nanotyrannus",
+   "tier": 5
+  },
+  {
+   "answer": "Lythronax",
+   "tier": 5
+  },
+  {
+   "answer": "Teratophoneus",
+   "tier": 5
+  },
+  {
+   "answer": "Bistahieversor",
+   "tier": 5
+  },
+  {
+   "answer": "Zhuchengtyrannus",
+   "tier": 5
+  },
+  {
+   "answer": "Qianzhousaurus",
+   "tier": 5,
+   "lore": "A long-snouted tyrannosaur nicknamed Pinocchio rex."
+  },
+  {
+   "answer": "Alioramus",
+   "tier": 5
+  },
+  {
+   "answer": "Eotyrannus",
+   "tier": 5
+  },
+  {
+   "answer": "Proceratosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Ornitholestes",
+   "tier": 5
+  },
+  {
+   "answer": "Juravenator",
+   "tier": 5
+  },
+  {
+   "answer": "Sciurumimus",
+   "tier": 5
+  },
+  {
+   "answer": "Scipionyx",
+   "tier": 5
+  },
+  {
+   "answer": "Eustreptospondylus",
+   "tier": 5
+  },
+  {
+   "answer": "Afrovenator",
+   "tier": 5
+  },
+  {
+   "answer": "Elaphrosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Limusaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Masiakasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Rugops",
+   "tier": 5
+  },
+  {
+   "answer": "Skorpiovenator",
+   "tier": 5
+  },
+  {
+   "answer": "Aucasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Tyrannotitan",
+   "tier": 5
+  },
+  {
+   "answer": "Neovenator",
+   "tier": 5
+  },
+  {
+   "answer": "Megaraptor",
+   "aliases": [
+    "Megaraptoran",
+    "Megaraptorid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fukuiraptor",
+   "tier": 5
+  },
+  {
+   "answer": "Kulindadromeus",
+   "tier": 5
+  },
+  {
+   "answer": "Tianyulong",
+   "tier": 5
+  },
+  {
+   "answer": "Fruitadens",
+   "tier": 5
+  },
+  {
+   "answer": "Thescelosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Oryctodromeus",
+   "tier": 5
+  },
+  {
+   "answer": "Dryosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Camptosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Mantellisaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Altirhinus",
+   "tier": 5
+  },
+  {
+   "answer": "Bactrosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Tsintaosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Olorotitan",
+   "tier": 5
+  },
+  {
+   "answer": "Charonosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Hypacrosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Gryposaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Kritosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Prosaurolophus",
+   "tier": 5
+  },
+  {
+   "answer": "Leptoceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Zuniceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Diabloceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Utahceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Nasutoceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Medusaceratops",
+   "tier": 5,
+   "lore": "Named after Medusa, for the snake-like hooks on its frill."
+  },
+  {
+   "answer": "Sinoceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Achelousaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Regaliceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Xenoceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Titanoceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Anchiceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Arrhinoceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Yinlong",
+   "tier": 5
+  },
+  {
+   "answer": "Stegoceras",
+   "tier": 5
+  },
+  {
+   "answer": "Prenocephale",
+   "tier": 5
+  },
+  {
+   "answer": "Homalocephale",
+   "tier": 5
+  },
+  {
+   "answer": "Dracorex",
+   "aliases": [
+    "Dracorex hogwartsia"
+   ],
+   "tier": 5,
+   "lore": "Its full name, Dracorex hogwartsia, means 'dragon king of Hogwarts'."
+  },
+  {
+   "answer": "Huayangosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Tuojiangosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Dacentrurus",
+   "tier": 5
+  },
+  {
+   "answer": "Miragaia",
+   "tier": 5
+  },
+  {
+   "answer": "Gigantspinosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Wuerhosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Gargoyleosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Panoplosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Struthiosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Hungarosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Mei",
+   "tier": 5
+  },
+  {
+   "answer": "Sinornithosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Anchiornis",
+   "tier": 5
+  },
+  {
+   "answer": "Epidexipteryx",
+   "tier": 5
+  },
+  {
+   "answer": "Yi",
+   "aliases": [
+    "Yi qi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ambopteryx",
+   "tier": 5
+  },
+  {
+   "answer": "Gigantoraptor",
+   "tier": 5
+  },
+  {
+   "answer": "Khaan",
+   "tier": 5
+  },
+  {
+   "answer": "Conchoraptor",
+   "tier": 5
+  },
+  {
+   "answer": "Elmisaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Anzu",
+   "tier": 5
+  },
+  {
+   "answer": "Chirostenotes",
+   "tier": 5
+  },
+  {
+   "answer": "Spinophorosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Jobaria",
+   "tier": 5
+  },
+  {
+   "answer": "Turiasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Galvesaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Leinkupal",
+   "tier": 5
+  },
+  {
+   "answer": "Bajadasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Brachytrachelopan",
+   "tier": 5
+  },
+  {
+   "answer": "Ampelosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Magyarosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Paralititan",
+   "tier": 5
+  },
+  {
+   "answer": "Aegyptosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Bahariasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Deltadromeus",
+   "tier": 5
+  },
+  {
+   "answer": "Spinostropheus",
+   "tier": 5
+  },
+  {
+   "answer": "Ichthyovenator",
+   "tier": 5
+  },
+  {
+   "answer": "Oxalaia",
+   "tier": 5
+  },
+  {
+   "answer": "Sigilmassasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Siamosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Siamotyrannus",
+   "tier": 5
+  },
+  {
+   "answer": "Pelecanimimus",
+   "tier": 5
+  },
+  {
+   "answer": "Harpymimus",
+   "tier": 5
+  },
+  {
+   "answer": "Garudimimus",
+   "tier": 5
+  },
+  {
+   "answer": "Anserimimus",
+   "tier": 5
+  },
+  {
+   "answer": "Sinornithomimus",
+   "tier": 5
+  },
+  {
+   "answer": "Nqwebasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Noasaurus",
+   "aliases": [
+    "Noasaurid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Atrociraptor",
+   "tier": 5
+  },
+  {
+   "answer": "Eotriceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Procompsognathus",
+   "tier": 5
+  },
+  {
+   "answer": "Rajasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Confuciusornis",
+   "tier": 5
+  },
+  {
+   "answer": "Ichthyornis",
+   "tier": 5
+  },
+  {
+   "answer": "Hesperornis",
+   "tier": 5
+  },
+  {
+   "answer": "Gastornis",
+   "aliases": [
+    "Diatryma"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Phorusrhacos",
+   "aliases": [
+    "Terror bird"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Micropachycephalosaurus",
+   "tier": 5,
+   "lore": "At 23 letters, the longest name of any dinosaur, for a small plant-eater from China."
+  },
+  {
+   "answer": "Borogovia",
+   "tier": 5,
+   "lore": "Named after the borogoves of Lewis Carroll's poem Jabberwocky."
+  },
+  {
+   "answer": "Stegouros",
+   "tier": 5,
+   "lore": "Named in 2021, in Chile. Its tail was a flat club edged with blades, like an Aztec macuahuitl."
+  },
+  {
+   "answer": "Kamuysaurus",
+   "aliases": [
+    "Mukawaryu"
+   ],
+   "tier": 5,
+   "lore": "Japan's most complete dinosaur skeleton, nicknamed Mukawaryu after the town where it was found."
+  },
+  {
+   "answer": "Juratyrant",
+   "tier": 5
+  },
+  {
+   "answer": "Stokesosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Xiongguanlong",
+   "tier": 5
+  },
+  {
+   "answer": "Appalachiosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Suskityrannus",
+   "tier": 5
+  },
+  {
+   "answer": "Timurlengia",
+   "tier": 5
+  },
+  {
+   "answer": "Kileskus",
+   "tier": 5
+  },
+  {
+   "answer": "Sinotyrannus",
+   "tier": 5
+  },
+  {
+   "answer": "Aviatyrannis",
+   "tier": 5
+  },
+  {
+   "answer": "Thanatotheristes",
+   "tier": 5
+  },
+  {
+   "answer": "Dynamoterror",
+   "tier": 5
+  },
+  {
+   "answer": "Nanuqsaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Alectrosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Bagaraatan",
+   "tier": 5
+  },
+  {
+   "answer": "Deinodon",
+   "tier": 5
+  },
+  {
+   "answer": "Aublysodon",
+   "tier": 5
+  },
+  {
+   "answer": "Labocania",
+   "tier": 5
+  },
+  {
+   "answer": "Epanterias",
+   "tier": 5
+  },
+  {
+   "answer": "Metriacanthosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Aerosteon",
+   "tier": 5
+  },
+  {
+   "answer": "Orkoraptor",
+   "tier": 5
+  },
+  {
+   "answer": "Murusraptor",
+   "tier": 5
+  },
+  {
+   "answer": "Shaochilong",
+   "tier": 5
+  },
+  {
+   "answer": "Eocarcharia",
+   "tier": 5
+  },
+  {
+   "answer": "Veterupristisaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Siamraptor",
+   "tier": 5
+  },
+  {
+   "answer": "Meraxes",
+   "tier": 5
+  },
+  {
+   "answer": "Chilantaisaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Xuanhanosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Kaijiangosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Erectopus",
+   "tier": 5
+  },
+  {
+   "answer": "Becklespinax",
+   "tier": 5
+  },
+  {
+   "answer": "Valdoraptor",
+   "tier": 5
+  },
+  {
+   "answer": "Altispinax",
+   "tier": 5
+  },
+  {
+   "answer": "Dubreuillosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Piatnitzkysaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Condorraptor",
+   "tier": 5
+  },
+  {
+   "answer": "Marshosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Duriavenator",
+   "tier": 5
+  },
+  {
+   "answer": "Magnosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Wiehenvenator",
+   "tier": 5
+  },
+  {
+   "answer": "Leshansaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Poekilopleuron",
+   "tier": 5
+  },
+  {
+   "answer": "Streptospondylus",
+   "tier": 5
+  },
+  {
+   "answer": "Lourinhanosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Angaturama",
+   "tier": 5
+  },
+  {
+   "answer": "Cristatusaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Vallibonavenatrix",
+   "tier": 5
+  },
+  {
+   "answer": "Ceratosuchops",
+   "tier": 5
+  },
+  {
+   "answer": "Riparovenator",
+   "tier": 5
+  },
+  {
+   "answer": "Iberospinus",
+   "tier": 5
+  },
+  {
+   "answer": "Camarillasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Ostafrikasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Indosuchus",
+   "tier": 5
+  },
+  {
+   "answer": "Indosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Ekrixinatosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Ilokelesia",
+   "tier": 5
+  },
+  {
+   "answer": "Pycnonemosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Quilmesaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Xenotarsosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Arcovenator",
+   "tier": 5
+  },
+  {
+   "answer": "Kryptops",
+   "tier": 5
+  },
+  {
+   "answer": "Eoabelisaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Dahalokely",
+   "tier": 5
+  },
+  {
+   "answer": "Genyodectes",
+   "tier": 5
+  },
+  {
+   "answer": "Berberosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Viavenator",
+   "tier": 5
+  },
+  {
+   "answer": "Llukalkan",
+   "tier": 5
+  },
+  {
+   "answer": "Tralkasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Spectrovenator",
+   "tier": 5
+  },
+  {
+   "answer": "Velocisaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Chenanisaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Rahiolisaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Lametasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Thanos",
+   "tier": 5
+  },
+  {
+   "answer": "Vespersaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Berthasaura",
+   "tier": 5
+  },
+  {
+   "answer": "Tarascosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Zupaysaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Dracovenator",
+   "tier": 5
+  },
+  {
+   "answer": "Sinosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Tachiraptor",
+   "tier": 5
+  },
+  {
+   "answer": "Panguraptor",
+   "tier": 5
+  },
+  {
+   "answer": "Lophostropheus",
+   "tier": 5
+  },
+  {
+   "answer": "Sarcosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Saltriovenator",
+   "tier": 5
+  },
+  {
+   "answer": "Dracoraptor",
+   "tier": 5
+  },
+  {
+   "answer": "Pendraig",
+   "tier": 5
+  },
+  {
+   "answer": "Chindesaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Sanjuansaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Buriolestes",
+   "tier": 5
+  },
+  {
+   "answer": "Gnathovorax",
+   "tier": 5
+  },
+  {
+   "answer": "Nyasasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Chromogisaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Panphagia",
+   "tier": 5
+  },
+  {
+   "answer": "Pampadromaeus",
+   "tier": 5
+  },
+  {
+   "answer": "Guaibasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Eocursor",
+   "tier": 5
+  },
+  {
+   "answer": "Mbiresaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Tanycolagreus",
+   "tier": 5
+  },
+  {
+   "answer": "Huaxiagnathus",
+   "tier": 5
+  },
+  {
+   "answer": "Mirischia",
+   "tier": 5
+  },
+  {
+   "answer": "Aorun",
+   "tier": 5
+  },
+  {
+   "answer": "Zuolong",
+   "tier": 5
+  },
+  {
+   "answer": "Bicentenaria",
+   "tier": 5
+  },
+  {
+   "answer": "Haplocheirus",
+   "tier": 5
+  },
+  {
+   "answer": "Aristosuchus",
+   "tier": 5
+  },
+  {
+   "answer": "Santanaraptor",
+   "tier": 5
+  },
+  {
+   "answer": "Archaeornithomimus",
+   "tier": 5
+  },
+  {
+   "answer": "Beishanlong",
+   "tier": 5
+  },
+  {
+   "answer": "Qiupalong",
+   "tier": 5
+  },
+  {
+   "answer": "Rativates",
+   "tier": 5
+  },
+  {
+   "answer": "Shenzhousaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Hexing",
+   "tier": 5
+  },
+  {
+   "answer": "Kinnareemimus",
+   "tier": 5
+  },
+  {
+   "answer": "Tototlmimus",
+   "tier": 5
+  },
+  {
+   "answer": "Aepyornithomimus",
+   "tier": 5
+  },
+  {
+   "answer": "Arkansaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Timimus",
+   "tier": 5
+  },
+  {
+   "answer": "Patagonykus",
+   "tier": 5
+  },
+  {
+   "answer": "Linhenykus",
+   "tier": 5
+  },
+  {
+   "answer": "Albertonykus",
+   "tier": 5
+  },
+  {
+   "answer": "Parvicursor",
+   "tier": 5
+  },
+  {
+   "answer": "Xixianykus",
+   "tier": 5
+  },
+  {
+   "answer": "Achillesaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Bonapartenykus",
+   "tier": 5
+  },
+  {
+   "answer": "Qiupanykus",
+   "tier": 5
+  },
+  {
+   "answer": "Kol",
+   "tier": 5
+  },
+  {
+   "answer": "Ceratonykus",
+   "tier": 5
+  },
+  {
+   "answer": "Albinykus",
+   "tier": 5
+  },
+  {
+   "answer": "Alxasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Erlikosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Nanshiungosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Suzhousaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Enigmosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Neimongosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Erliansaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Jianchangosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Eshanosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Martharaptor",
+   "tier": 5
+  },
+  {
+   "answer": "Paralitherizinosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Protarchaeopteryx",
+   "tier": 5
+  },
+  {
+   "answer": "Similicaudipteryx",
+   "tier": 5
+  },
+  {
+   "answer": "Rinchenia",
+   "tier": 5
+  },
+  {
+   "answer": "Nemegtomaia",
+   "tier": 5
+  },
+  {
+   "answer": "Heyuannia",
+   "tier": 5
+  },
+  {
+   "answer": "Ajancingenia",
+   "tier": 5
+  },
+  {
+   "answer": "Banji",
+   "tier": 5
+  },
+  {
+   "answer": "Wulatelong",
+   "tier": 5
+  },
+  {
+   "answer": "Nankangia",
+   "tier": 5
+  },
+  {
+   "answer": "Ganzhousaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Jiangxisaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Huanansaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Corythoraptor",
+   "tier": 5
+  },
+  {
+   "answer": "Tongtianlong",
+   "tier": 5
+  },
+  {
+   "answer": "Yulong",
+   "tier": 5
+  },
+  {
+   "answer": "Microvenator",
+   "tier": 5
+  },
+  {
+   "answer": "Caenagnathus",
+   "tier": 5
+  },
+  {
+   "answer": "Hagryphus",
+   "tier": 5
+  },
+  {
+   "answer": "Epichirostenotes",
+   "tier": 5
+  },
+  {
+   "answer": "Leptorhynchos",
+   "tier": 5
+  },
+  {
+   "answer": "Apatoraptor",
+   "tier": 5
+  },
+  {
+   "answer": "Oksoko",
+   "tier": 5
+  },
+  {
+   "answer": "Gobiraptor",
+   "tier": 5
+  },
+  {
+   "answer": "Machairasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Shixinggia",
+   "tier": 5
+  },
+  {
+   "answer": "Luoyanggia",
+   "tier": 5
+  },
+  {
+   "answer": "Beibeilong",
+   "tier": 5
+  },
+  {
+   "answer": "Nomingia",
+   "tier": 5
+  },
+  {
+   "answer": "Adasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Tsaagan",
+   "tier": 5
+  },
+  {
+   "answer": "Linheraptor",
+   "tier": 5
+  },
+  {
+   "answer": "Changyuraptor",
+   "tier": 5
+  },
+  {
+   "answer": "Zhenyuanlong",
+   "tier": 5
+  },
+  {
+   "answer": "Tianyuraptor",
+   "tier": 5
+  },
+  {
+   "answer": "Graciliraptor",
+   "tier": 5
+  },
+  {
+   "answer": "Hesperonychus",
+   "tier": 5
+  },
+  {
+   "answer": "Acheroraptor",
+   "tier": 5
+  },
+  {
+   "answer": "Boreonykus",
+   "tier": 5
+  },
+  {
+   "answer": "Kuru",
+   "tier": 5
+  },
+  {
+   "answer": "Shri",
+   "tier": 5
+  },
+  {
+   "answer": "Variraptor",
+   "tier": 5
+  },
+  {
+   "answer": "Mahakala",
+   "tier": 5
+  },
+  {
+   "answer": "Neuquenraptor",
+   "tier": 5
+  },
+  {
+   "answer": "Yurgovuchia",
+   "tier": 5
+  },
+  {
+   "answer": "Hulsanpes",
+   "tier": 5
+  },
+  {
+   "answer": "Luanchuanraptor",
+   "tier": 5
+  },
+  {
+   "answer": "Itemirus",
+   "tier": 5
+  },
+  {
+   "answer": "Dineobellator",
+   "tier": 5
+  },
+  {
+   "answer": "Natovenator",
+   "tier": 5
+  },
+  {
+   "answer": "Shanag",
+   "tier": 5
+  },
+  {
+   "answer": "Imperobator",
+   "tier": 5
+  },
+  {
+   "answer": "Saurornithoides",
+   "tier": 5
+  },
+  {
+   "answer": "Zanabazar",
+   "tier": 5
+  },
+  {
+   "answer": "Sinovenator",
+   "tier": 5
+  },
+  {
+   "answer": "Jinfengopteryx",
+   "tier": 5
+  },
+  {
+   "answer": "Sinornithoides",
+   "tier": 5
+  },
+  {
+   "answer": "Byronosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Talos",
+   "tier": 5
+  },
+  {
+   "answer": "Gobivenator",
+   "tier": 5
+  },
+  {
+   "answer": "Linhevenator",
+   "tier": 5
+  },
+  {
+   "answer": "Latenivenatrix",
+   "tier": 5
+  },
+  {
+   "answer": "Stenonychosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Xiaotingia",
+   "tier": 5
+  },
+  {
+   "answer": "Aurornis",
+   "tier": 5
+  },
+  {
+   "answer": "Eosinopteryx",
+   "tier": 5
+  },
+  {
+   "answer": "Serikornis",
+   "tier": 5
+  },
+  {
+   "answer": "Ostromia",
+   "tier": 5
+  },
+  {
+   "answer": "Philovenator",
+   "tier": 5
+  },
+  {
+   "answer": "Almas",
+   "tier": 5
+  },
+  {
+   "answer": "Liaoningvenator",
+   "tier": 5
+  },
+  {
+   "answer": "Jianianhualong",
+   "tier": 5
+  },
+  {
+   "answer": "Sinusonasus",
+   "tier": 5
+  },
+  {
+   "answer": "Xixiasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Urbacodon",
+   "tier": 5
+  },
+  {
+   "answer": "Geminiraptor",
+   "tier": 5
+  },
+  {
+   "answer": "Tochisaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Yaverlandia",
+   "tier": 5
+  },
+  {
+   "answer": "Epidendrosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Scansoriopteryx",
+   "tier": 5
+  },
+  {
+   "answer": "Jeholornis",
+   "tier": 5
+  },
+  {
+   "answer": "Sapeornis",
+   "tier": 5
+  },
+  {
+   "answer": "Iberomesornis",
+   "tier": 5
+  },
+  {
+   "answer": "Vegavis",
+   "tier": 5
+  },
+  {
+   "answer": "Gansus",
+   "tier": 5
+  },
+  {
+   "answer": "Wellnhoferia",
+   "tier": 5
+  },
+  {
+   "answer": "Alcmonavis",
+   "tier": 5
+  },
+  {
+   "answer": "Eoalulavis",
+   "tier": 5
+  },
+  {
+   "answer": "Concornis",
+   "tier": 5
+  },
+  {
+   "answer": "Patagopteryx",
+   "tier": 5
+  },
+  {
+   "answer": "Apsaravis",
+   "tier": 5
+  },
+  {
+   "answer": "Baptornis",
+   "tier": 5
+  },
+  {
+   "answer": "Enantiornis",
+   "tier": 5
+  },
+  {
+   "answer": "Longipteryx",
+   "tier": 5
+  },
+  {
+   "answer": "Coloradisaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Efraasia",
+   "tier": 5
+  },
+  {
+   "answer": "Sellosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Yunnanosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Jingshanosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Melanorosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Antetonitrus",
+   "tier": 5
+  },
+  {
+   "answer": "Ledumahadi",
+   "tier": 5
+  },
+  {
+   "answer": "Aardonyx",
+   "tier": 5
+  },
+  {
+   "answer": "Leyesaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Adeopapposaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Seitaad",
+   "tier": 5
+  },
+  {
+   "answer": "Sarahsaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Ammosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Yimenosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Camelotia",
+   "tier": 5
+  },
+  {
+   "answer": "Euskelosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Eucnemesaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Glacialisaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Unaysaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Pantydraco",
+   "tier": 5
+  },
+  {
+   "answer": "Macrocollum",
+   "tier": 5
+  },
+  {
+   "answer": "Bagualosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Plateosauravus",
+   "tier": 5
+  },
+  {
+   "answer": "Ruehleia",
+   "tier": 5
+  },
+  {
+   "answer": "Ignavusaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Arcusaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Pulanesaura",
+   "tier": 5
+  },
+  {
+   "answer": "Isanosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Tazoudasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Gongxianosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Kotasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Lessemsaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Ingentia",
+   "tier": 5
+  },
+  {
+   "answer": "Ohmdenosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Atlasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Lapparentosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Volkheimeria",
+   "tier": 5
+  },
+  {
+   "answer": "Patagosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Amygdalodon",
+   "tier": 5
+  },
+  {
+   "answer": "Datousaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Bellusaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Klamelisaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Chuanjiesaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Yuanmousaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Tienshanosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Xinjiangtitan",
+   "tier": 5
+  },
+  {
+   "answer": "Qijianglong",
+   "tier": 5
+  },
+  {
+   "answer": "Hudiesaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Zigongosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Kaatedocus",
+   "tier": 5
+  },
+  {
+   "answer": "Tornieria",
+   "tier": 5
+  },
+  {
+   "answer": "Dinheirosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Australodocus",
+   "tier": 5
+  },
+  {
+   "answer": "Galeamopus",
+   "tier": 5
+  },
+  {
+   "answer": "Maraapunisaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Suuwassea",
+   "tier": 5
+  },
+  {
+   "answer": "Dyslocosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Losillasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Atlantosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Dystrophaeus",
+   "tier": 5
+  },
+  {
+   "answer": "Limaysaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Cathartesaura",
+   "tier": 5
+  },
+  {
+   "answer": "Demandasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Nopcsaspondylus",
+   "tier": 5
+  },
+  {
+   "answer": "Zapalasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Tataouinea",
+   "tier": 5
+  },
+  {
+   "answer": "Amazonsaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Histriasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Comahuesaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Lavocatisaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Katepensaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Itapeuasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Rayososaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Agustinia",
+   "tier": 5
+  },
+  {
+   "answer": "Lusotitan",
+   "tier": 5
+  },
+  {
+   "answer": "Lourinhasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Aragosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Cedarosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Venenosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Pleurocoelus",
+   "tier": 5
+  },
+  {
+   "answer": "Astrodon",
+   "tier": 5
+  },
+  {
+   "answer": "Cetiosauriscus",
+   "tier": 5
+  },
+  {
+   "answer": "Xenoposeidon",
+   "tier": 5
+  },
+  {
+   "answer": "Pelorosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Eucamerotus",
+   "tier": 5
+  },
+  {
+   "answer": "Daxiatitan",
+   "tier": 5
+  },
+  {
+   "answer": "Ruyangosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Huanghetitan",
+   "tier": 5
+  },
+  {
+   "answer": "Dongbeititan",
+   "tier": 5
+  },
+  {
+   "answer": "Gobititan",
+   "tier": 5
+  },
+  {
+   "answer": "Tangvayosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Phuwiangosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Fusuisaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Sibirotitan",
+   "tier": 5
+  },
+  {
+   "answer": "Chubutisaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Malawisaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Karongasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Andesaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Argyrosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Epachthosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Bonitasaura",
+   "tier": 5
+  },
+  {
+   "answer": "Rinconsaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Neuquensaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Rocasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Aeolosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Gondwanatitan",
+   "tier": 5
+  },
+  {
+   "answer": "Maxakalisaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Uberabatitan",
+   "tier": 5
+  },
+  {
+   "answer": "Trigonosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Baurutitan",
+   "tier": 5
+  },
+  {
+   "answer": "Austroposeidon",
+   "tier": 5
+  },
+  {
+   "answer": "Mendozasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Notocolossus",
+   "tier": 5
+  },
+  {
+   "answer": "Elaltitan",
+   "tier": 5
+  },
+  {
+   "answer": "Drusilasaura",
+   "tier": 5
+  },
+  {
+   "answer": "Traukutitan",
+   "tier": 5
+  },
+  {
+   "answer": "Narambuenatitan",
+   "tier": 5
+  },
+  {
+   "answer": "Pellegrinisaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Laplatasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Bonatitan",
+   "tier": 5
+  },
+  {
+   "answer": "Muyelensaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Overosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Pitekunsaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Petrobrasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Quaesitosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Atsinganosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Lirainosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Paludititan",
+   "tier": 5
+  },
+  {
+   "answer": "Jainosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Shingopana",
+   "tier": 5
+  },
+  {
+   "answer": "Rukwatitan",
+   "tier": 5
+  },
+  {
+   "answer": "Mansourasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Vahiny",
+   "tier": 5
+  },
+  {
+   "answer": "Savannasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Diamantinasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Wintonotitan",
+   "tier": 5
+  },
+  {
+   "answer": "Australotitan",
+   "tier": 5
+  },
+  {
+   "answer": "Austrosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Rhoetosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Tehuelchesaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Mierasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Moabosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Sonorasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Brontomerus",
+   "tier": 5
+  },
+  {
+   "answer": "Janenschia",
+   "tier": 5
+  },
+  {
+   "answer": "Tendaguria",
+   "tier": 5
+  },
+  {
+   "answer": "Wamweracaudia",
+   "tier": 5
+  },
+  {
+   "answer": "Tapuiasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Arrudatitan",
+   "tier": 5
+  },
+  {
+   "answer": "Ibirania",
+   "tier": 5
+  },
+  {
+   "answer": "Garumbatitan",
+   "tier": 5
+  },
+  {
+   "answer": "Lohuecotitan",
+   "tier": 5
+  },
+  {
+   "answer": "Fukuititan",
+   "tier": 5
+  },
+  {
+   "answer": "Tambatitanis",
+   "tier": 5
+  },
+  {
+   "answer": "Siats",
+   "tier": 5
+  },
+  {
+   "answer": "Mongolosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Erketu",
+   "tier": 5
+  },
+  {
+   "answer": "Loricatosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Chungkingosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Chialingosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Jiangjunosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Paranthodon",
+   "tier": 5
+  },
+  {
+   "answer": "Alcovasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Yingshanosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Bashanosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Adratiklit",
+   "tier": 5
+  },
+  {
+   "answer": "Isaberrysaura",
+   "tier": 5
+  },
+  {
+   "answer": "Dravidosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Craterosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Regnosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Emausaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Dyoplosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Ziapelta",
+   "tier": 5
+  },
+  {
+   "answer": "Akainacephalus",
+   "tier": 5
+  },
+  {
+   "answer": "Nodocephalosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Shamosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Gobisaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Zhongyuansaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Crichtonpelta",
+   "tier": 5
+  },
+  {
+   "answer": "Liaoningosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Chuanqilong",
+   "tier": 5
+  },
+  {
+   "answer": "Zaraapelta",
+   "tier": 5
+  },
+  {
+   "answer": "Minotaurasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Tsagantegia",
+   "tier": 5
+  },
+  {
+   "answer": "Cedarpelta",
+   "tier": 5
+  },
+  {
+   "answer": "Peloroplites",
+   "tier": 5
+  },
+  {
+   "answer": "Animantarx",
+   "tier": 5
+  },
+  {
+   "answer": "Pawpawsaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Silvisaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Texasetes",
+   "tier": 5
+  },
+  {
+   "answer": "Niobrarasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Hoplitosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Mymoorapelta",
+   "tier": 5
+  },
+  {
+   "answer": "Europelta",
+   "tier": 5
+  },
+  {
+   "answer": "Anoplosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Acanthopholis",
+   "tier": 5
+  },
+  {
+   "answer": "Antarctopelta",
+   "tier": 5
+  },
+  {
+   "answer": "Kunbarrasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Tianzhenosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Dongyangopelta",
+   "tier": 5
+  },
+  {
+   "answer": "Glyptodontopelta",
+   "tier": 5
+  },
+  {
+   "answer": "Stegopelta",
+   "tier": 5
+  },
+  {
+   "answer": "Aletopelta",
+   "tier": 5
+  },
+  {
+   "answer": "Denversaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Patagopelta",
+   "tier": 5
+  },
+  {
+   "answer": "Ahshislepelta",
+   "tier": 5
+  },
+  {
+   "answer": "Bissektipelta",
+   "tier": 5
+  },
+  {
+   "answer": "Sarcolestes",
+   "tier": 5
+  },
+  {
+   "answer": "Priconodon",
+   "tier": 5
+  },
+  {
+   "answer": "Probactrosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Eolambia",
+   "tier": 5
+  },
+  {
+   "answer": "Protohadros",
+   "tier": 5
+  },
+  {
+   "answer": "Telmatosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Tethyshadros",
+   "tier": 5
+  },
+  {
+   "answer": "Gilmoreosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Claosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Lophorhothon",
+   "tier": 5
+  },
+  {
+   "answer": "Eotrachodon",
+   "tier": 5
+  },
+  {
+   "answer": "Nipponosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Amurosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Sahaliyania",
+   "tier": 5
+  },
+  {
+   "answer": "Magnapaulia",
+   "tier": 5
+  },
+  {
+   "answer": "Aralosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Jaxartosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Pararhabdodon",
+   "tier": 5
+  },
+  {
+   "answer": "Arenysaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Blasisaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Barsboldia",
+   "tier": 5
+  },
+  {
+   "answer": "Kerberosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Wulagasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Kundurosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Augustynolophus",
+   "tier": 5
+  },
+  {
+   "answer": "Acristavus",
+   "tier": 5
+  },
+  {
+   "answer": "Probrachylophosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Naashoibitosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Anasazisaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Secernosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Willinakaqe",
+   "tier": 5
+  },
+  {
+   "answer": "Bonapartesaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Huehuecanauhtlus",
+   "tier": 5
+  },
+  {
+   "answer": "Latirhinus",
+   "tier": 5
+  },
+  {
+   "answer": "Aquilarhinus",
+   "tier": 5
+  },
+  {
+   "answer": "Tlatolophus",
+   "tier": 5
+  },
+  {
+   "answer": "Ajnabia",
+   "tier": 5
+  },
+  {
+   "answer": "Yamatosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Laiyangosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Plesiohadros",
+   "tier": 5
+  },
+  {
+   "answer": "Gobihadros",
+   "tier": 5
+  },
+  {
+   "answer": "Batyrosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Tanius",
+   "tier": 5
+  },
+  {
+   "answer": "Nanyangosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Equijubus",
+   "tier": 5
+  },
+  {
+   "answer": "Jinzhousaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Lanzhousaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Bolong",
+   "tier": 5
+  },
+  {
+   "answer": "Xuwulong",
+   "tier": 5
+  },
+  {
+   "answer": "Jeyawati",
+   "tier": 5
+  },
+  {
+   "answer": "Fukuisaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Koshisaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Albalophosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Ugrunaaluk",
+   "tier": 5
+  },
+  {
+   "answer": "Mochlodon",
+   "tier": 5
+  },
+  {
+   "answer": "Rhabdodon",
+   "tier": 5
+  },
+  {
+   "answer": "Zalmoxes",
+   "tier": 5
+  },
+  {
+   "answer": "Atlascopcosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Qantassaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Fulgurotherium",
+   "tier": 5
+  },
+  {
+   "answer": "Diluvicursor",
+   "tier": 5
+  },
+  {
+   "answer": "Weewarrasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Fostoria",
+   "tier": 5
+  },
+  {
+   "answer": "Galleonosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Talenkauen",
+   "tier": 5
+  },
+  {
+   "answer": "Macrogryphosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Gasparinisaura",
+   "tier": 5
+  },
+  {
+   "answer": "Anabisetia",
+   "tier": 5
+  },
+  {
+   "answer": "Notohypsilophodon",
+   "tier": 5
+  },
+  {
+   "answer": "Trinisaura",
+   "tier": 5
+  },
+  {
+   "answer": "Morrosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Parksosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Orodromeus",
+   "tier": 5
+  },
+  {
+   "answer": "Zephyrosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Haya",
+   "tier": 5
+  },
+  {
+   "answer": "Changchunsaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Jeholosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Hexinlusaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Agilisaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Othnielosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Othnielia",
+   "tier": 5
+  },
+  {
+   "answer": "Nanosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Drinker",
+   "tier": 5
+  },
+  {
+   "answer": "Valdosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Callovosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Elrhazosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Dysalotosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Eousdryosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Uteodon",
+   "tier": 5
+  },
+  {
+   "answer": "Cumnoria",
+   "tier": 5
+  },
+  {
+   "answer": "Theiophytalia",
+   "tier": 5
+  },
+  {
+   "answer": "Hippodraco",
+   "tier": 5
+  },
+  {
+   "answer": "Iguanacolossus",
+   "tier": 5
+  },
+  {
+   "answer": "Dakotadon",
+   "tier": 5
+  },
+  {
+   "answer": "Barilium",
+   "tier": 5
+  },
+  {
+   "answer": "Hypselospinus",
+   "tier": 5
+  },
+  {
+   "answer": "Kukufeldia",
+   "tier": 5
+  },
+  {
+   "answer": "Sellacoxa",
+   "tier": 5
+  },
+  {
+   "answer": "Proa",
+   "tier": 5
+  },
+  {
+   "answer": "Morelladon",
+   "tier": 5
+  },
+  {
+   "answer": "Delapparentia",
+   "tier": 5
+  },
+  {
+   "answer": "Lurdusaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Owenodon",
+   "tier": 5
+  },
+  {
+   "answer": "Sirindhorna",
+   "tier": 5
+  },
+  {
+   "answer": "Draconyx",
+   "tier": 5
+  },
+  {
+   "answer": "Kangnasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Abrictosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Lycorhinus",
+   "tier": 5
+  },
+  {
+   "answer": "Manidens",
+   "tier": 5
+  },
+  {
+   "answer": "Echinodon",
+   "tier": 5
+  },
+  {
+   "answer": "Pegomastax",
+   "tier": 5
+  },
+  {
+   "answer": "Lanasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Stormbergia",
+   "tier": 5
+  },
+  {
+   "answer": "Laquintasaura",
+   "tier": 5
+  },
+  {
+   "answer": "Fabrosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Agujaceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Coahuilaceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Mojoceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Vagaceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Spiclypeus",
+   "tier": 5
+  },
+  {
+   "answer": "Wendiceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Machairoceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Spinops",
+   "tier": 5
+  },
+  {
+   "answer": "Rubeosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Albertaceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Avaceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Brachyceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Coronosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Crittendenceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Judiceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Mercuriceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Bravoceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Ojoceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Tatankaceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Nedoceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Sierraceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Stellasaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Lokiceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Yehuecauhceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Turanoceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Ajkaceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Bagaceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Breviceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Graciliceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Montanoceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Cerasinops",
+   "tier": 5
+  },
+  {
+   "answer": "Udanoceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Prenoceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Zhuchengceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Auroraceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Archaeoceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Liaoceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Aquilops",
+   "tier": 5
+  },
+  {
+   "answer": "Hualianceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Chaoyangsaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Xuanhuaceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Gryphoceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Unescoceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Koreaceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Mosaiceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Magnirostris",
+   "tier": 5
+  },
+  {
+   "answer": "Platyceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Helioceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Yamaceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Asiaceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Ceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Agathaumas",
+   "tier": 5
+  },
+  {
+   "answer": "Serendipaceratops",
+   "tier": 5
+  },
+  {
+   "answer": "Goyocephale",
+   "tier": 5
+  },
+  {
+   "answer": "Tylocephale",
+   "tier": 5
+  },
+  {
+   "answer": "Sphaerotholus",
+   "tier": 5
+  },
+  {
+   "answer": "Colepiocephale",
+   "tier": 5
+  },
+  {
+   "answer": "Hanssuesia",
+   "tier": 5
+  },
+  {
+   "answer": "Gravitholus",
+   "tier": 5
+  },
+  {
+   "answer": "Acrotholus",
+   "tier": 5
+  },
+  {
+   "answer": "Amtocephale",
+   "tier": 5
+  },
+  {
+   "answer": "Wannanosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Alaskacephale",
+   "tier": 5
+  },
+  {
+   "answer": "Foraminacephale",
+   "tier": 5
+  },
+  {
+   "answer": "Texacephale",
+   "tier": 5
+  },
+  {
+   "answer": "Zavacephale",
+   "tier": 5
+  },
+  {
+   "answer": "Ozraptor",
+   "tier": 5
+  },
+  {
+   "answer": "Rapator",
+   "tier": 5
+  },
+  {
+   "answer": "Kakuru",
+   "tier": 5
+  },
+  {
+   "answer": "Walgettosuchus",
+   "tier": 5
+  },
+  {
+   "answer": "Zby",
+   "tier": 5
+  },
+  {
+   "answer": "Koreanosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Pukyongosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Fukuivenator",
+   "tier": 5
+  },
+  {
+   "answer": "Phuwiangvenator",
+   "tier": 5
+  },
+  {
+   "answer": "Vayuraptor",
+   "tier": 5
+  },
+  {
+   "answer": "Minimocursor",
+   "tier": 5
+  },
+  {
+   "answer": "Bullockornis",
+   "aliases": [
+    "Demon Duck of Doom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Titanis",
+   "tier": 5
+  },
+  {
+   "answer": "Kelenken",
+   "tier": 5
+  },
+  {
+   "answer": "Argentavis",
+   "tier": 5
+  },
+  {
+   "answer": "Pelagornis",
+   "tier": 5
+  },
+  {
+   "answer": "Dromornis",
+   "tier": 5
+  },
+  {
+   "answer": "Genyornis",
+   "tier": 5
+  },
+  {
+   "answer": "Teratornis",
+   "tier": 5
+  },
+  {
+   "answer": "Andalgalornis",
+   "tier": 5
+  },
+  {
+   "answer": "Paraphysornis",
+   "tier": 5
+  },
+  {
+   "answer": "Llallawavis",
+   "tier": 5
+  },
+  {
+   "answer": "Brontornis",
+   "tier": 5
+  },
+  {
+   "answer": "Presbyornis",
+   "tier": 5
+  },
+  {
+   "answer": "Osteodontornis",
+   "tier": 5
+  },
+  {
+   "answer": "Sylviornis",
+   "tier": 5
+  },
+  {
+   "answer": "Zuul",
+   "tier": 6,
+   "lore": "Named after the demon Zuul from Ghostbusters, because its skull looks just like the monster."
+  },
+  {
+   "answer": "Stygimoloch",
+   "tier": 6,
+   "lore": "Its name means 'horned demon from the River Styx'. It was found in Hell Creek."
+  },
+  {
+   "answer": "Gojirasaurus",
+   "aliases": [
+    "Gojirasaurus quayi"
+   ],
+   "tier": 6,
+   "lore": "Named after Godzilla, known in Japan as Gojira."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Pterodactyl",
+   "aliases": [
+    "Pterodactylus",
+    "Pteranodon",
+    "Quetzalcoatlus",
+    "Pterosaur",
+    "Rhamphorhynchus",
+    "Dimorphodon",
+    "Dsungaripterus",
+    "Hatzegopteryx",
+    "Tapejara",
+    "Tupandactylus",
+    "Ornithocheirus",
+    "Anhanguera",
+    "Nyctosaurus",
+    "Pterodaustro",
+    "Ctenochasma",
+    "Eudimorphodon",
+    "Darwinopterus",
+    "Thalassodromeus",
+    "Tropeognathus",
+    "Arambourgiania",
+    "Caiuajara",
+    "Peteinosaurus",
+    "Pterosauria",
+    "Azhdarchid",
+    "Cryodrakon",
+    "Jeholopterus",
+    "Anurognathus",
+    "Scaphognathus",
+    "Coloborhynchus",
+    "Barbaridactylus",
+    "Flying reptile"
+   ],
+   "reason": "A pterosaur, a flying reptile, not a dinosaur."
+  },
+  {
+   "answer": "Plesiosaur",
+   "aliases": [
+    "Plesiosaurus",
+    "Elasmosaurus",
+    "Liopleurodon",
+    "Kronosaurus",
+    "Nothosaurus",
+    "Pliosaurus",
+    "Pliosaur",
+    "Predator X",
+    "Thalassomedon",
+    "Styxosaurus",
+    "Futabasaurus",
+    "Albertonectes",
+    "Rhomaleosaurus",
+    "Peloneustes",
+    "Dolichorhynchops",
+    "Polycotylus",
+    "Cryptoclidus",
+    "Muraenosaurus",
+    "Tuarangisaurus",
+    "Attenborosaurus",
+    "Placodus",
+    "Placodont",
+    "Megacephalosaurus"
+   ],
+   "reason": "A marine reptile, not a dinosaur."
+  },
+  {
+   "answer": "Mosasaurus",
+   "aliases": [
+    "Mosasaur",
+    "Tylosaurus",
+    "Prognathodon",
+    "Platecarpus",
+    "Clidastes",
+    "Globidens",
+    "Hainosaurus",
+    "Halisaurus"
+   ],
+   "reason": "A giant sea lizard, not a dinosaur."
+  },
+  {
+   "answer": "Ichthyosaurus",
+   "aliases": [
+    "Ichthyosaur",
+    "Temnodontosaurus",
+    "Ophthalmosaurus",
+    "Mixosaurus",
+    "Cymbospondylus",
+    "Shastasaurus",
+    "Stenopterygius",
+    "Platypterygius",
+    "Excalibosaurus"
+   ],
+   "reason": "A marine reptile, not a dinosaur."
+  },
+  {
+   "answer": "Dimetrodon",
+   "aliases": [
+    "Edaphosaurus",
+    "Lystrosaurus",
+    "Moschops",
+    "Inostrancevia",
+    "Gorgonops",
+    "Gorgonopsid",
+    "Estemmenosuchus",
+    "Sphenacodon",
+    "Ophiacodon",
+    "Cotylorhynchus",
+    "Pelycosaur"
+   ],
+   "reason": "Older than the dinosaurs, and more closely related to you than to them."
+  },
+  {
+   "answer": "Megalodon",
+   "aliases": [
+    "Otodus",
+    "Carcharocles"
+   ],
+   "reason": "A giant shark, and much later."
+  },
+  {
+   "answer": "Woolly mammoth",
+   "aliases": [
+    "Mammoth",
+    "Mastodon",
+    "Woolly rhinoceros",
+    "Woolly rhino",
+    "Megatherium",
+    "Giant ground sloth",
+    "Glyptodon",
+    "Irish elk",
+    "Megaloceros",
+    "Cave bear",
+    "Dire wolf",
+    "Diprotodon",
+    "Doedicurus",
+    "Macrauchenia",
+    "Thylacoleo",
+    "Cave lion",
+    "Elasmotherium",
+    "Megalonyx"
+   ],
+   "reason": "A mammal of the Ice Age."
+  },
+  {
+   "answer": "Sabre-toothed tiger",
+   "aliases": [
+    "Smilodon",
+    "Saber-toothed tiger",
+    "Sabretooth",
+    "Sabertooth tiger",
+    "Sabre-toothed cat",
+    "Saber-toothed cat"
+   ],
+   "reason": "An Ice Age cat."
+  },
+  {
+   "answer": "Godzilla",
+   "reason": "Fictional, though a real dinosaur is named after him."
+  },
+  {
+   "answer": "Indominus rex",
+   "aliases": [
+    "Indoraptor",
+    "Scorpios rex"
+   ],
+   "reason": "Invented for Jurassic World."
+  },
+  {
+   "answer": "Barney",
+   "reason": "Fictional. Purple, too."
+  },
+  {
+   "answer": "Loch Ness Monster",
+   "aliases": [
+    "Nessie"
+   ],
+   "reason": "Unconfirmed. The deep is keeping quiet."
+  },
+  {
+   "answer": "Crocodile",
+   "aliases": [
+    "Alligator",
+    "Sarcosuchus",
+    "Deinosuchus",
+    "Postosuchus",
+    "Purussaurus",
+    "Kaprosuchus",
+    "Metriorhynchus",
+    "Desmatosuchus",
+    "Prestosuchus",
+    "Saurosuchus",
+    "Effigia",
+    "Rauisuchus",
+    "Aetosaur",
+    "Gharial",
+    "Caiman",
+    "Simosuchus"
+   ],
+   "reason": "On the crocodile side of the family tree: a cousin of the dinosaurs, not one."
+  },
+  {
+   "answer": "Komodo dragon",
+   "reason": "A lizard, very much alive today."
+  },
+  {
+   "answer": "Archelon",
+   "aliases": [
+    "Protostega"
+   ],
+   "reason": "A giant sea turtle."
+  },
+  {
+   "answer": "Dragon",
+   "reason": "Mythical. Probably."
+  },
+  {
+   "answer": "Basilosaurus",
+   "reason": "An early whale, despite the name."
+  },
+  {
+   "answer": "Dinosaur",
+   "aliases": [
+    "Dinosauria",
+    "Dino"
+   ],
+   "reason": "That's the whole family. Name one of them."
+  },
+  {
+   "answer": "Sauropod",
+   "aliases": [
+    "Sauropoda",
+    "Long-necked dinosaur",
+    "Longneck",
+    "Sauropodomorph",
+    "Prosauropod"
+   ],
+   "reason": "A whole group of long-necked plant-eaters. Name one of them."
+  },
+  {
+   "answer": "Theropod",
+   "aliases": [
+    "Theropoda",
+    "Coelurosaur",
+    "Maniraptoran",
+    "Carnosaur"
+   ],
+   "reason": "A whole group: the meat-eaters, and the birds. Name one of them."
+  },
+  {
+   "answer": "Ornithopod",
+   "aliases": [
+    "Ornithopoda"
+   ],
+   "reason": "A whole group of plant-eaters. Name one of them."
+  },
+  {
+   "answer": "Ceratopsian",
+   "aliases": [
+    "Ceratopsia",
+    "Ceratopsid",
+    "Horned dinosaur"
+   ],
+   "reason": "A whole group: the horned dinosaurs. Name one of them."
+  },
+  {
+   "answer": "Ornithischian",
+   "aliases": [
+    "Ornithischia",
+    "Bird-hipped dinosaur",
+    "Saurischian",
+    "Saurischia",
+    "Lizard-hipped dinosaur"
+   ],
+   "reason": "Half the dinosaur family tree. Name one of them."
+  },
+  {
+   "answer": "Armoured dinosaur",
+   "aliases": [
+    "Armored dinosaur",
+    "Thyreophoran"
+   ],
+   "reason": "A whole group. Name one of them."
+  },
+  {
+   "answer": "Paraceratherium",
+   "aliases": [
+    "Indricotherium",
+    "Andrewsarchus",
+    "Entelodon",
+    "Uintatherium",
+    "Arsinoitherium",
+    "Chalicotherium",
+    "Deinotherium",
+    "Moeritherium",
+    "Hyaenodon",
+    "Brontotherium",
+    "Megacerops"
+   ],
+   "reason": "A prehistoric mammal, from long after the dinosaurs."
+  },
+  {
+   "answer": "Titanoboa",
+   "reason": "A giant snake, from just after the dinosaurs died out."
+  },
+  {
+   "answer": "Dunkleosteus",
+   "reason": "An armoured fish, far older than the dinosaurs."
+  },
+  {
+   "answer": "Trilobite",
+   "reason": "A sea creature far older than the dinosaurs."
+  }
+ ],
+ "section": "Starters"
+}

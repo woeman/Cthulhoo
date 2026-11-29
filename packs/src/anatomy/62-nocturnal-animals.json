@@ -1,0 +1,1129 @@
+{
+ "id": "anatomy-nocturnal-animals",
+ "text": "Name a nocturnal animal.",
+ "category": "nature",
+ "flavor": "They wake when you sleep and hunt by starlight. Down here every hour is night, and all of them are awake.",
+ "rules": "Any animal that is mainly active at night, by its everyday name.",
+ "answers": [
+  {
+   "answer": "Owl",
+   "aliases": [
+    "Owls",
+    "Barn owl",
+    "Powerful owl",
+    "Boobook",
+    "Mopoke",
+    "Tawny owl",
+    "Barking owl",
+    "Masked owl",
+    "Sooty owl",
+    "Snowy owl"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bat",
+   "aliases": [
+    "Bats",
+    "Fruit bat",
+    "Flying fox",
+    "Flying foxes",
+    "Microbat",
+    "Vampire bat"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Possum",
+   "aliases": [
+    "Possums",
+    "Brushtail possum",
+    "Ringtail possum",
+    "Opossum",
+    "Ringtail",
+    "Brushtail",
+    "Possom"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Wombat",
+   "aliases": [
+    "Wombats",
+    "Hairy-nosed wombat",
+    "Common wombat"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fox",
+   "aliases": [
+    "Foxes",
+    "Red fox"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Moth",
+   "aliases": [
+    "Moths"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hedgehog",
+   "aliases": [
+    "Hedgehogs"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Raccoon",
+   "aliases": [
+    "Racoon",
+    "Raccoons",
+    "Trash panda"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bilby",
+   "aliases": [
+    "Bilbies",
+    "Easter bilby"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Echidna",
+   "aliases": [
+    "Echidnas",
+    "Spiny anteater"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Platypus",
+   "aliases": [
+    "Platypuses",
+    "Platypi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bandicoot",
+   "aliases": [
+    "Bandicoots"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sugar glider",
+   "aliases": [
+    "Sugar gliders",
+    "Glider",
+    "Gliders",
+    "Greater glider",
+    "Squirrel glider",
+    "Feathertail glider"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Quoll",
+   "aliases": [
+    "Quolls",
+    "Spotted-tailed quoll",
+    "Tiger quoll",
+    "Eastern quoll",
+    "Native cat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tasmanian devil",
+   "aliases": [
+    "Tassie devil",
+    "Devil",
+    "Tasmanian devils"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kiwi",
+   "aliases": [
+    "Kiwis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Badger",
+   "aliases": [
+    "Badgers",
+    "Honey badger"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Firefly",
+   "aliases": [
+    "Fireflies",
+    "Glow-worm",
+    "Lightning bug"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cockroach",
+   "aliases": [
+    "Cockroaches",
+    "Roach",
+    "Roaches"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mosquito",
+   "aliases": [
+    "Mosquitoes",
+    "Mozzie",
+    "Mozzies",
+    "Mossie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cricket",
+   "aliases": [
+    "Crickets"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Frog",
+   "aliases": [
+    "Frogs",
+    "Tree frog",
+    "Toad",
+    "Toads",
+    "Cane toad"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gecko",
+   "aliases": [
+    "Geckos",
+    "Geckoes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scorpion",
+   "aliases": [
+    "Scorpions"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spider",
+   "aliases": [
+    "Spiders",
+    "Huntsman",
+    "Funnel-web",
+    "Wolf spider"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Slug",
+   "aliases": [
+    "Slugs",
+    "Snail",
+    "Snails"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aye-aye",
+   "tier": 2
+  },
+  {
+   "answer": "Lemur",
+   "aliases": [
+    "Mouse lemur",
+    "Lemurs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Loris",
+   "aliases": [
+    "Slow loris",
+    "Lorises"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bushbaby",
+   "aliases": [
+    "Galago",
+    "Bushbabies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tarsier",
+   "aliases": [
+    "Tarsiers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Leopard",
+   "aliases": [
+    "Leopards"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lion",
+   "aliases": [
+    "Lions"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tiger",
+   "aliases": [
+    "Tigers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cat",
+   "aliases": [
+    "Cats",
+    "Feral cat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hyena",
+   "aliases": [
+    "Hyenas",
+    "Hyaena",
+    "Spotted hyena"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aardvark",
+   "aliases": [
+    "Aardvarks",
+    "Ant bear"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Armadillo",
+   "aliases": [
+    "Armadillos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Skunk",
+   "aliases": [
+    "Skunks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mouse",
+   "aliases": [
+    "Mice",
+    "Rat",
+    "Rats",
+    "Rodent"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hamster",
+   "aliases": [
+    "Hamsters"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kangaroo rat",
+   "tier": 2
+  },
+  {
+   "answer": "Porcupine",
+   "aliases": [
+    "Porcupines"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sloth",
+   "aliases": [
+    "Sloths"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kinkajou",
+   "aliases": [
+    "Honey bear"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ocelot",
+   "aliases": [
+    "Ocelots"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bobcat",
+   "aliases": [
+    "Lynx"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wolf",
+   "aliases": [
+    "Wolves"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coyote",
+   "aliases": [
+    "Coyotes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dingo",
+   "aliases": [
+    "Dingoes",
+    "Dingos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fennec fox",
+   "aliases": [
+    "Fennec"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cougar",
+   "aliases": [
+    "Puma",
+    "Mountain lion"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jaguar",
+   "aliases": [
+    "Jaguars"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tawny frogmouth",
+   "aliases": [
+    "Frogmouth",
+    "Frogmouths"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nightjar",
+   "aliases": [
+    "Nightjars"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Night heron",
+   "aliases": [
+    "Nankeen night heron",
+    "Black-crowned night heron"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kakapo",
+   "tier": 3
+  },
+  {
+   "answer": "Shark",
+   "aliases": [
+    "Sharks"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eel",
+   "aliases": [
+    "Eels",
+    "Moray eel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Octopus",
+   "aliases": [
+    "Octopuses"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Crab",
+   "aliases": [
+    "Crabs",
+    "Ghost crab"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lobster",
+   "aliases": [
+    "Lobsters",
+    "Crayfish",
+    "Yabby",
+    "Yabbies"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Catfish",
+   "tier": 3
+  },
+  {
+   "answer": "Snake",
+   "aliases": [
+    "Snakes",
+    "Python",
+    "Carpet python",
+    "Death adder"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tapir",
+   "aliases": [
+    "Tapirs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hippo",
+   "aliases": [
+    "Hippopotamus",
+    "Hippos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pangolin",
+   "aliases": [
+    "Pangolins"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Owl monkey",
+   "aliases": [
+    "Night monkey",
+    "Douroucouli"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Koala",
+   "aliases": [
+    "Koalas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sugar ant",
+   "aliases": [
+    "Sugar ants"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Earwig",
+   "aliases": [
+    "Earwigs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Earthworm",
+   "aliases": [
+    "Worm",
+    "Worms"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wētā",
+   "aliases": [
+    "Wetas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Flying squirrel",
+   "aliases": [
+    "Flying squirrels"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dormouse",
+   "aliases": [
+    "Dormice"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Potoroo",
+   "aliases": [
+    "Potoroos"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bettong",
+   "aliases": [
+    "Bettongs",
+    "Woylie"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Antechinus",
+   "aliases": [
+    "Antechinuses"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dunnart",
+   "aliases": [
+    "Dunnarts"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rock-wallaby",
+   "aliases": [
+    "Pademelon",
+    "Pademelons"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Quokka",
+   "aliases": [
+    "Quokkas"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cuscus",
+   "aliases": [
+    "Spotted cuscus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mulgara",
+   "tier": 4
+  },
+  {
+   "answer": "Planigale",
+   "aliases": [
+    "Ningaui"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Leadbeater's possum",
+   "tier": 4
+  },
+  {
+   "answer": "Mountain pygmy possum",
+   "aliases": [
+    "Pygmy possum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Honey possum",
+   "aliases": [
+    "Noolbenger"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Striped possum",
+   "tier": 4
+  },
+  {
+   "answer": "Yellow-bellied glider",
+   "tier": 4
+  },
+  {
+   "answer": "Ghost bat",
+   "tier": 4
+  },
+  {
+   "answer": "Bush stone-curlew",
+   "aliases": [
+    "Stone curlew",
+    "Curlew",
+    "Bush thick-knee"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Owlet-nightjar",
+   "aliases": [
+    "Australian owlet-nightjar"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Night parrot",
+   "tier": 4
+  },
+  {
+   "answer": "Potoo",
+   "aliases": [
+    "Potoos"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Whip-poor-will",
+   "tier": 4
+  },
+  {
+   "answer": "Binturong",
+   "aliases": [
+    "Bearcat"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Civet",
+   "aliases": [
+    "Civets",
+    "Palm civet"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Genet",
+   "aliases": [
+    "Genets"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Aardwolf",
+   "tier": 4
+  },
+  {
+   "answer": "Bat-eared fox",
+   "tier": 4
+  },
+  {
+   "answer": "Serval",
+   "tier": 4
+  },
+  {
+   "answer": "Caracal",
+   "tier": 4
+  },
+  {
+   "answer": "Margay",
+   "tier": 4
+  },
+  {
+   "answer": "Clouded leopard",
+   "tier": 4
+  },
+  {
+   "answer": "Fishing cat",
+   "tier": 4
+  },
+  {
+   "answer": "Sand cat",
+   "tier": 4
+  },
+  {
+   "answer": "Black-footed cat",
+   "tier": 4
+  },
+  {
+   "answer": "Maned wolf",
+   "tier": 4
+  },
+  {
+   "answer": "Raccoon dog",
+   "aliases": [
+    "Tanuki"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ringtail cat",
+   "aliases": [
+    "Cacomistle"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Olingo",
+   "tier": 4
+  },
+  {
+   "answer": "Spotted skunk",
+   "tier": 4
+  },
+  {
+   "answer": "Polecat",
+   "aliases": [
+    "Ferret"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pine marten",
+   "aliases": [
+    "Marten"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Beaver",
+   "aliases": [
+    "Beavers"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Paca",
+   "tier": 4
+  },
+  {
+   "answer": "Jerboa",
+   "aliases": [
+    "Jerboas"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Chinchilla",
+   "aliases": [
+    "Chinchillas"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hopping mouse",
+   "aliases": [
+    "Spinifex hopping mouse"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rakali",
+   "aliases": [
+    "Water rat"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Springhare",
+   "tier": 4
+  },
+  {
+   "answer": "Pygmy hippo",
+   "aliases": [
+    "Pygmy hippopotamus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Silky anteater",
+   "tier": 4
+  },
+  {
+   "answer": "Tenrec",
+   "aliases": [
+    "Tenrecs"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Solenodon",
+   "tier": 4
+  },
+  {
+   "answer": "Moonrat",
+   "aliases": [
+    "Gymnure"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Spectral tarsier",
+   "tier": 4
+  },
+  {
+   "answer": "Potto",
+   "tier": 4
+  },
+  {
+   "answer": "Angwantibo",
+   "tier": 4
+  },
+  {
+   "answer": "Sportive lemur",
+   "tier": 4
+  },
+  {
+   "answer": "Fat-tailed dwarf lemur",
+   "aliases": [
+    "Dwarf lemur"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Leaf-tailed gecko",
+   "tier": 4
+  },
+  {
+   "answer": "Tokay gecko",
+   "aliases": [
+    "Tokay"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tuatara",
+   "tier": 4
+  },
+  {
+   "answer": "Brown tree snake",
+   "tier": 4
+  },
+  {
+   "answer": "Barn spider",
+   "tier": 4
+  },
+  {
+   "answer": "New Zealand glowworm",
+   "aliases": [
+    "Arachnocampa"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bogong moth",
+   "aliases": [
+    "Bogong"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Atlas moth",
+   "aliases": [
+    "Luna moth",
+    "Hawk moth",
+    "Emperor moth"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cane spider",
+   "tier": 4
+  },
+  {
+   "answer": "Tarantula",
+   "aliases": [
+    "Tarantulas"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Vinegaroon",
+   "aliases": [
+    "Whip scorpion"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Centipede",
+   "aliases": [
+    "Centipedes"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Millipede",
+   "aliases": [
+    "Millipedes"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Silverfish",
+   "tier": 4
+  },
+  {
+   "answer": "Bed bug",
+   "aliases": [
+    "Bed bugs"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Termite",
+   "aliases": [
+    "Termites",
+    "White ant"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Christmas beetle",
+   "tier": 4
+  },
+  {
+   "answer": "Lanternfish",
+   "tier": 4
+  },
+  {
+   "answer": "Flashlight fish",
+   "tier": 4
+  },
+  {
+   "answer": "Squirrelfish",
+   "aliases": [
+    "Soldierfish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cardinalfish",
+   "tier": 4
+  },
+  {
+   "answer": "Nautilus",
+   "tier": 4
+  },
+  {
+   "answer": "Basket star",
+   "tier": 4
+  },
+  {
+   "answer": "Hermit crab",
+   "tier": 4
+  },
+  {
+   "answer": "Bobtail squid",
+   "tier": 4
+  },
+  {
+   "answer": "Brittle star",
+   "tier": 4
+  },
+  {
+   "answer": "Cat shark",
+   "aliases": [
+    "Port Jackson shark",
+    "Wobbegong"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nurse shark",
+   "tier": 4
+  },
+  {
+   "answer": "Horn shark",
+   "tier": 4
+  },
+  {
+   "answer": "Mahogany glider",
+   "tier": 6,
+   "lore": "A glider of north Queensland that went unrecorded for more than a century, until it was found again in 1989."
+  },
+  {
+   "answer": "Oilbird",
+   "aliases": [
+    "Guácharo"
+   ],
+   "tier": 6,
+   "lore": "A South American bird that roosts in caves and finds its way in the dark by clicking, like a bat. It eats fruit."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Animal",
+   "aliases": [
+    "Night animal",
+    "Nocturnal",
+    "Creature"
+   ],
+   "reason": "Which nocturnal animal? The deep wants a name."
+  },
+  {
+   "answer": "Vampire",
+   "aliases": [
+    "Werewolf",
+    "Ghost",
+    "Dracula"
+   ],
+   "reason": "A creature of the night from stories, not a real animal. Which animal?"
+  },
+  {
+   "answer": "Kookaburra",
+   "aliases": [
+    "Magpie",
+    "Squirrel",
+    "Chipmunk",
+    "Butterfly",
+    "Bee",
+    "Honeybee"
+   ],
+   "reason": "Busy by day, not at night. Which nocturnal animal?"
+  },
+  {
+   "answer": "Rooster",
+   "aliases": [
+    "Chicken"
+   ],
+   "reason": "Up with the sun, not the moon. Which nocturnal animal?"
+  }
+ ],
+ "section": "Senses"
+}

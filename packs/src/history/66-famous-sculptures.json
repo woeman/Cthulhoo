@@ -1,0 +1,832 @@
+{
+ "id": "history-famous-sculptures",
+ "text": "Name a famous sculpture or statue.",
+ "category": "culture",
+ "flavor": "Marble does not mind the cold or the dark. Down here the statues have stood very still for ages.",
+ "rules": "Any famous real sculpture, statue, carved monument or large public artwork. Name the work itself, not the artist.",
+ "answers": [
+  {
+   "answer": "David",
+   "aliases": [
+    "Michelangelo's David",
+    "Statue of David",
+    "David by Michelangelo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Thinker",
+   "aliases": [
+    "Le Penseur",
+    "The Thinking Man"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Venus de Milo",
+   "aliases": [
+    "Venus di Milo",
+    "Aphrodite of Milos",
+    "Venus de Milo statue"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Statue of Liberty",
+   "aliases": [
+    "Lady Liberty",
+    "Liberty Enlightening the World",
+    "Statue of Libety"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Christ the Redeemer",
+   "aliases": [
+    "Cristo Redentor",
+    "Jesus statue in Rio",
+    "Christ the Redeemer statue"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mount Rushmore",
+   "aliases": [
+    "Mt Rushmore",
+    "Rushmore"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Little Mermaid",
+   "aliases": [
+    "Little Mermaid statue",
+    "Den lille Havfrue"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Great Sphinx",
+   "aliases": [
+    "Great Sphinx of Giza",
+    "Sphinx"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Angel of the North",
+   "tier": 1
+  },
+  {
+   "answer": "Terracotta Army",
+   "aliases": [
+    "Terracotta Warriors",
+    "Terracotta soldiers"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pietà",
+   "tier": 2
+  },
+  {
+   "answer": "Moai",
+   "aliases": [
+    "Easter Island heads",
+    "Easter Island statues",
+    "Moai statues"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Discobolus",
+   "aliases": [
+    "The Discus Thrower",
+    "Discobolos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Winged Victory of Samothrace",
+   "aliases": [
+    "Winged Victory",
+    "Nike of Samothrace"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Kiss",
+   "tier": 2
+  },
+  {
+   "answer": "Manneken Pis",
+   "aliases": [
+    "Mannekin Pis",
+    "Manneken Piss"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Charging Bull",
+   "aliases": [
+    "Wall Street Bull",
+    "Bowling Green Bull",
+    "The Bull"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cloud Gate",
+   "aliases": [
+    "The Bean",
+    "Chicago Bean"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Balloon Dog",
+   "tier": 2
+  },
+  {
+   "answer": "Lincoln Memorial statue",
+   "aliases": [
+    "Statue of Abraham Lincoln",
+    "Lincoln statue"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bust of Nefertiti",
+   "aliases": [
+    "Nefertiti Bust",
+    "Nefertiti"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Laocoön and His Sons",
+   "aliases": [
+    "Laocoon",
+    "Laocoon Group"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Apollo Belvedere",
+   "aliases": [
+    "Apollo of the Belvedere"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Venus of Willendorf",
+   "aliases": [
+    "Woman of Willendorf"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Colossus of Rhodes",
+   "tier": 2
+  },
+  {
+   "answer": "Statue of Zeus at Olympia",
+   "aliases": [
+    "Statue of Zeus",
+    "Zeus at Olympia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Parthenon Marbles",
+   "aliases": [
+    "Elgin Marbles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Athena Parthenos",
+   "tier": 2
+  },
+  {
+   "answer": "Nelson's Column",
+   "tier": 2
+  },
+  {
+   "answer": "Trevi Fountain",
+   "aliases": [
+    "Fontana di Trevi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Statue of Unity",
+   "tier": 2
+  },
+  {
+   "answer": "Tian Tan Buddha",
+   "aliases": [
+    "Big Buddha",
+    "Big Buddha Hong Kong"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Leshan Giant Buddha",
+   "aliases": [
+    "Leshan Buddha"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Great Buddha of Kamakura",
+   "aliases": [
+    "Kamakura Daibutsu",
+    "Kamakura Buddha"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Maman",
+   "aliases": [
+    "Maman spider",
+    "Louise Bourgeois spider"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spoonbridge and Cherry",
+   "aliases": [
+    "Spoon and Cherry"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fearless Girl",
+   "tier": 2
+  },
+  {
+   "answer": "Hachikō statue",
+   "aliases": [
+    "Hachiko"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Greyfriars Bobby",
+   "aliases": [
+    "Greyfriars Bobby statue"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peter Pan statue",
+   "tier": 2
+  },
+  {
+   "answer": "Merlion",
+   "tier": 2
+  },
+  {
+   "answer": "The Kelpies",
+   "tier": 2
+  },
+  {
+   "answer": "Little Dancer Aged Fourteen",
+   "aliases": [
+    "Little Dancer",
+    "Degas dancer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fountain",
+   "aliases": [
+    "Duchamp's Fountain",
+    "The Urinal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Moses",
+   "aliases": [
+    "Michelangelo's Moses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dog on the Tuckerbox",
+   "aliases": [
+    "Gundagai dog"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Big Banana",
+   "tier": 2
+  },
+  {
+   "answer": "Big Pineapple",
+   "tier": 2
+  },
+  {
+   "answer": "Big Merino",
+   "aliases": [
+    "Rambo the ram"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Big Prawn",
+   "tier": 2
+  },
+  {
+   "answer": "Big Lobster",
+   "aliases": [
+    "Larry the Lobster",
+    "Larry the Big Lobster"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Il Porcellino",
+   "aliases": [
+    "Porcellino",
+    "Sydney Hospital boar",
+    "The Boar",
+    "The Lucky boar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Archibald Fountain",
+   "aliases": [
+    "Archibald Memorial Fountain"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Three Businessmen Who Brought Their Own Lunch",
+   "aliases": [
+    "Three Businessmen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Spheres",
+   "aliases": [
+    "Mall's Balls",
+    "Rundle Mall balls"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vault",
+   "aliases": [
+    "Yellow Peril"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Golden Guitar",
+   "aliases": [
+    "Big Golden Guitar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bird in Space",
+   "tier": 3
+  },
+  {
+   "answer": "The Endless Column",
+   "aliases": [
+    "Column of the Infinite"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sleeping Muse",
+   "tier": 3
+  },
+  {
+   "answer": "Walking Man",
+   "aliases": [
+    "L'Homme qui marche",
+    "Walking Man I"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Reclining Figure",
+   "tier": 3
+  },
+  {
+   "answer": "Single Form",
+   "tier": 3
+  },
+  {
+   "answer": "Unique Forms of Continuity in Space",
+   "tier": 3
+  },
+  {
+   "answer": "The Burghers of Calais",
+   "tier": 3
+  },
+  {
+   "answer": "The Gates of Hell",
+   "tier": 3
+  },
+  {
+   "answer": "Monument to Balzac",
+   "aliases": [
+    "Balzac"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Waltz",
+   "aliases": [
+    "La Valse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ecstasy of Saint Teresa",
+   "aliases": [
+    "The Ecstasy of St Teresa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Apollo and Daphne",
+   "tier": 3
+  },
+  {
+   "answer": "Bernini's David",
+   "tier": 3
+  },
+  {
+   "answer": "Donatello's David",
+   "aliases": [
+    "David by Donatello"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fountain of the Four Rivers",
+   "aliases": [
+    "Fontana dei Quattro Fiumi",
+    "Four Rivers Fountain"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Elephant and Obelisk",
+   "aliases": [
+    "Bernini's Elephant",
+    "Pulcino della Minerva"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fountain of Neptune",
+   "aliases": [
+    "Neptune Fountain"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Psyche Revived by Cupid's Kiss",
+   "aliases": [
+    "Cupid and Psyche"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Three Graces",
+   "tier": 3
+  },
+  {
+   "answer": "Bacchus",
+   "aliases": [
+    "Michelangelo's Bacchus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gates of Paradise",
+   "aliases": [
+    "Ghiberti's doors"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Puppy",
+   "aliases": [
+    "Jeff Koons Puppy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rabbit",
+   "aliases": [
+    "Koons Rabbit"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "LOVE",
+   "aliases": [
+    "Love sculpture"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Clothespin",
+   "tier": 3
+  },
+  {
+   "answer": "Pumpkin",
+   "aliases": [
+    "Kusama Pumpkin",
+    "Yellow Pumpkin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chicago Picasso",
+   "aliases": [
+    "The Picasso"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Flamingo",
+   "tier": 3
+  },
+  {
+   "answer": "Atlas",
+   "tier": 3
+  },
+  {
+   "answer": "Prometheus",
+   "tier": 3
+  },
+  {
+   "answer": "Sun Voyager",
+   "aliases": [
+    "Sólfar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mermaid of Warsaw",
+   "aliases": [
+    "Syrenka",
+    "Warsaw Mermaid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Another Place",
+   "aliases": [
+    "Iron Men"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Crazy Horse Memorial",
+   "aliases": [
+    "Crazy Horse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spring Temple Buddha",
+   "tier": 3
+  },
+  {
+   "answer": "Great Buddha of Nara",
+   "aliases": [
+    "Nara Daibutsu",
+    "Todai-ji Buddha"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Capitoline Wolf",
+   "aliases": [
+    "She-wolf",
+    "Lupa Capitolina",
+    "Romulus and Remus statue"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Augustus of Prima Porta",
+   "aliases": [
+    "Prima Porta Augustus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Riace bronzes",
+   "aliases": [
+    "Riace Warriors"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Equestrian Statue of Marcus Aurelius",
+   "aliases": [
+    "Marcus Aurelius statue"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Colossus of Constantine",
+   "tier": 3
+  },
+  {
+   "answer": "Farnese Hercules",
+   "tier": 3
+  },
+  {
+   "answer": "Belvedere Torso",
+   "tier": 3
+  },
+  {
+   "answer": "Charioteer of Delphi",
+   "aliases": [
+    "Delphi Charioteer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Artemision Bronze",
+   "tier": 3
+  },
+  {
+   "answer": "Colossi of Memnon",
+   "tier": 3
+  },
+  {
+   "answer": "Abu Simbel statues",
+   "aliases": [
+    "Abu Simbel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tutankhamun's mask",
+   "aliases": [
+    "Mask of Tutankhamun",
+    "Tutankhamun mask",
+    "King Tut mask"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Olmec heads",
+   "aliases": [
+    "Olmec colossal heads"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lamassu",
+   "tier": 3
+  },
+  {
+   "answer": "Benin Bronzes",
+   "tier": 3
+  },
+  {
+   "answer": "Ife heads",
+   "aliases": [
+    "Ife bronze heads"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shaftesbury Memorial Fountain",
+   "aliases": [
+    "Eros",
+    "Anteros",
+    "Eros statue"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Paddington statue",
+   "aliases": [
+    "Paddington Bear statue"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alice in Wonderland statue",
+   "tier": 3
+  },
+  {
+   "answer": "Mask II",
+   "tier": 3
+  },
+  {
+   "answer": "In Bed",
+   "tier": 3
+  },
+  {
+   "answer": "Boy",
+   "aliases": [
+    "Ron Mueck Boy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Big Koala",
+   "tier": 3
+  },
+  {
+   "answer": "Big Rocking Horse",
+   "tier": 3
+  },
+  {
+   "answer": "Big Trout",
+   "tier": 3
+  },
+  {
+   "answer": "Big Galah",
+   "tier": 3
+  },
+  {
+   "answer": "Big Penguin",
+   "tier": 3
+  },
+  {
+   "answer": "Big Mango",
+   "tier": 3
+  },
+  {
+   "answer": "Petrie Tableau",
+   "tier": 3
+  },
+  {
+   "answer": "Lion Man",
+   "aliases": [
+    "Löwenmensch",
+    "Lion-man of the Hohlenstein-Stadel"
+   ],
+   "tier": 6,
+   "lore": "Carved from mammoth ivory about 40,000 years ago and found in a German cave, it is a lion-headed figure, among the oldest known sculptures."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Statue",
+   "aliases": [
+    "Sculpture",
+    "Bust",
+    "Marble",
+    "Bronze",
+    "Monument",
+    "Carving"
+   ],
+   "reason": "Which sculpture? The deep wants a name."
+  },
+  {
+   "answer": "Mona Lisa",
+   "aliases": [
+    "The Scream",
+    "Starry Night",
+    "Sunflowers"
+   ],
+   "reason": "A painting, not a sculpture."
+  },
+  {
+   "answer": "Eiffel Tower",
+   "aliases": [
+    "Sydney Opera House",
+    "Big Ben",
+    "Colosseum",
+    "Leaning Tower of Pisa",
+    "Taj Mahal"
+   ],
+   "reason": "A building, not a sculpture."
+  },
+  {
+   "answer": "Michelangelo",
+   "aliases": [
+    "Rodin",
+    "Auguste Rodin",
+    "Donatello",
+    "Bernini",
+    "Henry Moore",
+    "Jeff Koons"
+   ],
+   "reason": "That is the artist. Name one of the works."
+  }
+ ],
+ "section": "World"
+}

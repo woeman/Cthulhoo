@@ -1,0 +1,551 @@
+{
+ "id": "anatomy-bathroom-things",
+ "text": "Name something you would find in a bathroom.",
+ "category": "misc",
+ "flavor": "Taps, tiles and a drain that gurgles at night. The deep is always listening at the plughole.",
+ "rules": "Anything found in a bathroom: fittings, toiletries or bits and pieces, by its everyday name.",
+ "answers": [
+  {
+   "answer": "Toilet",
+   "aliases": [
+    "Loo",
+    "Dunny",
+    "Toilet bowl",
+    "Lavatory",
+    "Commode",
+    "Throne"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bath",
+   "aliases": [
+    "Bathtub",
+    "Tub"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Shower",
+   "aliases": [
+    "Shower head",
+    "Shower screen",
+    "Shower curtain"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sink",
+   "aliases": [
+    "Basin",
+    "Hand basin",
+    "Washbasin",
+    "Vanity"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Toothbrush",
+   "aliases": [
+    "Electric toothbrush",
+    "Toothbrushes"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Toothpaste",
+   "aliases": [
+    "Colgate"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Soap",
+   "aliases": [
+    "Soap bar",
+    "Hand soap",
+    "Hand wash",
+    "Liquid soap"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Towel",
+   "aliases": [
+    "Towels",
+    "Bath towel",
+    "Hand towel",
+    "Face washer",
+    "Flannel",
+    "Washcloth"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Toilet paper",
+   "aliases": [
+    "Toilet roll",
+    "Loo roll",
+    "Bog roll",
+    "Dunny roll",
+    "TP",
+    "Toilet tissue"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mirror",
+   "aliases": [
+    "Bathroom mirror",
+    "Mirrors"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Shampoo",
+   "aliases": [
+    "Conditioner",
+    "Shampoo and conditioner"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tap",
+   "aliases": [
+    "Taps",
+    "Faucet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Plug",
+   "aliases": [
+    "Plughole",
+    "Drain"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bath mat",
+   "aliases": [
+    "Mat",
+    "Rug"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Body wash",
+   "aliases": [
+    "Shower gel",
+    "Bubble bath",
+    "Bath bomb",
+    "Bath salts",
+    "Bath oil"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Razor",
+   "aliases": [
+    "Razors",
+    "Shaver",
+    "Shaving cream",
+    "Shaving foam"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Deodorant",
+   "aliases": [
+    "Deodorant spray",
+    "Roll-on",
+    "Antiperspirant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hairbrush",
+   "aliases": [
+    "Brush",
+    "Comb",
+    "Hair dryer",
+    "Straightener",
+    "Hair straightener",
+    "Curling iron"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Floss",
+   "aliases": [
+    "Dental floss",
+    "Mouthwash"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cotton buds",
+   "aliases": [
+    "Cotton swabs",
+    "Q-tips",
+    "Ear buds",
+    "Cotton balls",
+    "Cotton wool"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Medicine cabinet",
+   "aliases": [
+    "Cabinet",
+    "Cupboard",
+    "Shelf",
+    "Shelves"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toilet brush",
+   "aliases": [
+    "Plunger",
+    "Toilet cleaner",
+    "Bleach",
+    "Cleaning spray",
+    "Sponge",
+    "Scrubbing brush"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scales",
+   "aliases": [
+    "Bathroom scales",
+    "Weighing scales"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rubber duck",
+   "aliases": [
+    "Rubber ducky",
+    "Bath toys",
+    "Duck"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Moisturiser",
+   "aliases": [
+    "Moisturizer",
+    "Lotion",
+    "Body lotion",
+    "Face cream",
+    "Hand cream",
+    "Sunscreen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Makeup",
+   "tier": 2
+  },
+  {
+   "answer": "Lipstick",
+   "tier": 2
+  },
+  {
+   "answer": "Mascara",
+   "tier": 2
+  },
+  {
+   "answer": "Foundation",
+   "tier": 2
+  },
+  {
+   "answer": "Nail polish",
+   "tier": 2
+  },
+  {
+   "answer": "Perfume",
+   "tier": 2
+  },
+  {
+   "answer": "Aftershave",
+   "tier": 2
+  },
+  {
+   "answer": "Cologne",
+   "tier": 2
+  },
+  {
+   "answer": "Tissues",
+   "aliases": [
+    "Tissue",
+    "Kleenex"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bin",
+   "aliases": [
+    "Rubbish bin",
+    "Pedal bin",
+    "Sanitary bin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toilet seat",
+   "aliases": [
+    "Seat",
+    "Lid",
+    "Cistern",
+    "Flush",
+    "Flush button"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tiles",
+   "aliases": [
+    "Tile",
+    "Grout"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Exhaust fan",
+   "aliases": [
+    "Fan",
+    "Window",
+    "Heat lamp",
+    "Heater"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Towel rail",
+   "aliases": [
+    "Towel rack",
+    "Heated towel rail",
+    "Hook",
+    "Hooks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Laundry basket",
+   "aliases": [
+    "Washing basket",
+    "Hamper",
+    "Dirty clothes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bathrobe",
+   "aliases": [
+    "Robe",
+    "Dressing gown",
+    "Shower cap"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tweezers",
+   "aliases": [
+    "Nail clippers",
+    "Nail file",
+    "Clippers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Glasses",
+   "aliases": [
+    "Contact lenses",
+    "Contacts",
+    "Glasses case"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Medicine",
+   "aliases": [
+    "Tablets",
+    "Pills",
+    "Band-Aids",
+    "Plasters",
+    "First aid kit",
+    "Panadol"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Air freshener",
+   "aliases": [
+    "Spray",
+    "Candle",
+    "Diffuser"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spider",
+   "tier": 2,
+   "aliases": [
+    "Spiders"
+   ]
+  },
+  {
+   "answer": "Huntsman",
+   "tier": 2
+  },
+  {
+   "answer": "Cockroach",
+   "tier": 2
+  },
+  {
+   "answer": "Silverfish",
+   "tier": 2
+  },
+  {
+   "answer": "Mould",
+   "tier": 2,
+   "aliases": [
+    "Mold"
+   ]
+  },
+  {
+   "answer": "Hair",
+   "aliases": [
+    "Hair in the drain",
+    "Hair ties",
+    "Bobby pins"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Loofah",
+   "aliases": [
+    "Luffa",
+    "Pumice stone",
+    "Pumice",
+    "Exfoliator",
+    "Body scrub"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Soap dish",
+   "aliases": [
+    "Soap dispenser",
+    "Toothbrush holder",
+    "Cup"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Squeegee",
+   "tier": 2
+  },
+  {
+   "answer": "Bidet",
+   "aliases": [
+    "Urinal",
+    "Bidet spray"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hot water",
+   "aliases": [
+    "Steam",
+    "Water",
+    "Cold water"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Magazine",
+   "tier": 2
+  },
+  {
+   "answer": "Book",
+   "tier": 2
+  },
+  {
+   "answer": "Phone",
+   "tier": 2
+  },
+  {
+   "answer": "Chamber pot",
+   "aliases": [
+    "Potty",
+    "Potty chair",
+    "Step stool"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Claw-foot bath",
+   "aliases": [
+    "Clawfoot tub",
+    "Spa",
+    "Spa bath",
+    "Jacuzzi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bath plug chain",
+   "aliases": [
+    "Plug chain"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shaving brush",
+   "aliases": [
+    "Shaving mug",
+    "Cut-throat razor",
+    "Strop"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Towel warmer",
+   "aliases": [
+    "Underfloor heating"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rubber gloves",
+   "aliases": [
+    "Mop",
+    "Bucket"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Garderobe",
+   "tier": 6,
+   "lore": "A medieval castle toilet: a seat over a shaft that dropped straight down the outer wall, often into the moat."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Bathroom",
+   "aliases": [
+    "Toilet room",
+    "Ensuite",
+    "Washroom",
+    "Restroom",
+    "Powder room"
+   ],
+   "reason": "The room itself. What is in it?"
+  }
+ ],
+ "section": "Starters"
+}

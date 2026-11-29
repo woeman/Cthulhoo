@@ -1,0 +1,667 @@
+{
+ "id": "marketing-marvel-films",
+ "text": "Name a Marvel film.",
+ "category": "culture",
+ "flavor": "Heroes in capes keep crashing into the sea. The deep has a growing collection of shields and hammers.",
+ "rules": "Any feature film based on Marvel Comics, from the MCU, the X-Men and Spider-Man films, or earlier, by its title.",
+ "answers": [
+  {
+   "answer": "Avengers: Endgame",
+   "aliases": [
+    "Endgame",
+    "Avengers 4"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Avengers: Infinity War",
+   "aliases": [
+    "Infinity War",
+    "Avengers 3"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Avengers",
+   "aliases": [
+    "Avengers Assemble",
+    "Marvel's The Avengers",
+    "Avengers 1",
+    "The Avengers 2012"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Iron Man",
+   "aliases": [
+    "Iron Man 1"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Black Panther",
+   "tier": 1
+  },
+  {
+   "answer": "Spider-Man",
+   "aliases": [
+    "Spider-Man 2002",
+    "Spiderman 1"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Guardians of the Galaxy",
+   "aliases": [
+    "Guardians",
+    "GOTG",
+    "Guardians of the Galaxy Vol. 1",
+    "Guardians of the Galaxy 1",
+    "Guardians of Galaxy",
+    "GOTG 1"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Thor",
+   "aliases": [
+    "Thor 2011",
+    "Thor 1"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Thor: Ragnarok",
+   "aliases": [
+    "Ragnarok",
+    "Thor 3"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Captain America: The First Avenger",
+   "aliases": [
+    "Captain America",
+    "The First Avenger",
+    "Captain America First Avenger",
+    "Captain America 1"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Captain America: The Winter Soldier",
+   "aliases": [
+    "Winter Soldier",
+    "Captain America Winter Soldier",
+    "Captain America 2"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Captain America: Civil War",
+   "aliases": [
+    "Civil War",
+    "Captain America 3"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Captain America: Brave New World",
+   "aliases": [
+    "Brave New World",
+    "Captain America 4"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Iron Man 2",
+   "tier": 2,
+   "aliases": [
+    "Iron Man Two"
+   ]
+  },
+  {
+   "answer": "Iron Man 3",
+   "tier": 2,
+   "aliases": [
+    "Iron Man Three"
+   ]
+  },
+  {
+   "answer": "The Incredible Hulk",
+   "tier": 2
+  },
+  {
+   "answer": "Thor: The Dark World",
+   "tier": 2,
+   "aliases": [
+    "The Dark World",
+    "Thor 2"
+   ]
+  },
+  {
+   "answer": "Thor: Love and Thunder",
+   "tier": 2,
+   "aliases": [
+    "Love and Thunder",
+    "Thor 4"
+   ]
+  },
+  {
+   "answer": "Avengers: Age of Ultron",
+   "aliases": [
+    "Age of Ultron",
+    "Avengers 2"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Black Panther: Wakanda Forever",
+   "tier": 2,
+   "aliases": [
+    "Wakanda Forever",
+    "Black Panther 2"
+   ]
+  },
+  {
+   "answer": "Ant-Man",
+   "tier": 2
+  },
+  {
+   "answer": "Ant-Man and the Wasp",
+   "tier": 2,
+   "aliases": [
+    "Ant-Man 2"
+   ]
+  },
+  {
+   "answer": "Ant-Man and the Wasp: Quantumania",
+   "tier": 2,
+   "aliases": [
+    "Quantumania",
+    "Ant-Man 3",
+    "Antman Quantumania"
+   ]
+  },
+  {
+   "answer": "Doctor Strange",
+   "tier": 2,
+   "aliases": [
+    "Dr Strange"
+   ]
+  },
+  {
+   "answer": "Doctor Strange in the Multiverse of Madness",
+   "tier": 2,
+   "aliases": [
+    "Multiverse of Madness",
+    "Doctor Strange 2",
+    "Dr Strange 2",
+    "Doctor Strange Multiverse of Madness",
+    "Dr Strange Multiverse of Madness"
+   ]
+  },
+  {
+   "answer": "Captain Marvel",
+   "tier": 2
+  },
+  {
+   "answer": "The Marvels",
+   "tier": 2,
+   "aliases": [
+    "Captain Marvel 2"
+   ]
+  },
+  {
+   "answer": "Black Widow",
+   "tier": 2
+  },
+  {
+   "answer": "Shang-Chi",
+   "aliases": [
+    "Shang-Chi and the Legend of the Ten Rings"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eternals",
+   "tier": 2
+  },
+  {
+   "answer": "Spider-Man: Homecoming",
+   "tier": 2,
+   "aliases": [
+    "Homecoming"
+   ]
+  },
+  {
+   "answer": "Spider-Man: Far From Home",
+   "tier": 2,
+   "aliases": [
+    "Far From Home"
+   ]
+  },
+  {
+   "answer": "Spider-Man: No Way Home",
+   "tier": 2,
+   "aliases": [
+    "No Way Home"
+   ]
+  },
+  {
+   "answer": "Spider-Man: Into the Spider-Verse",
+   "tier": 2,
+   "aliases": [
+    "Into the Spider-Verse",
+    "Spider-Verse"
+   ]
+  },
+  {
+   "answer": "Spider-Man: Across the Spider-Verse",
+   "tier": 2,
+   "aliases": [
+    "Across the Spider-Verse"
+   ]
+  },
+  {
+   "answer": "Spider-Man 2",
+   "tier": 2
+  },
+  {
+   "answer": "Spider-Man 3",
+   "tier": 2
+  },
+  {
+   "answer": "The Amazing Spider-Man",
+   "tier": 2
+  },
+  {
+   "answer": "The Amazing Spider-Man 2",
+   "tier": 2
+  },
+  {
+   "answer": "Guardians of the Galaxy Vol. 2",
+   "tier": 2,
+   "aliases": [
+    "Guardians 2",
+    "Guardians of the Galaxy Volume 2",
+    "GOTG 2",
+    "GOTG Vol 2"
+   ]
+  },
+  {
+   "answer": "Guardians of the Galaxy Vol. 3",
+   "tier": 2,
+   "aliases": [
+    "Guardians 3",
+    "Guardians of the Galaxy Volume 3",
+    "GOTG 3",
+    "GOTG Vol 3"
+   ]
+  },
+  {
+   "answer": "Deadpool",
+   "tier": 2
+  },
+  {
+   "answer": "Deadpool 2",
+   "tier": 2
+  },
+  {
+   "answer": "Deadpool & Wolverine",
+   "tier": 2,
+   "aliases": [
+    "Deadpool 3"
+   ]
+  },
+  {
+   "answer": "Logan",
+   "aliases": [
+    "Wolverine 3"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "X-Men",
+   "tier": 2
+  },
+  {
+   "answer": "X2",
+   "tier": 2,
+   "aliases": [
+    "X2: X-Men United",
+    "X-Men United",
+    "X-Men 2"
+   ]
+  },
+  {
+   "answer": "X-Men: The Last Stand",
+   "tier": 2,
+   "aliases": [
+    "The Last Stand",
+    "X3",
+    "X-Men 3"
+   ]
+  },
+  {
+   "answer": "X-Men: First Class",
+   "tier": 2,
+   "aliases": [
+    "First Class"
+   ]
+  },
+  {
+   "answer": "X-Men: Days of Future Past",
+   "tier": 2,
+   "aliases": [
+    "Days of Future Past"
+   ]
+  },
+  {
+   "answer": "X-Men: Apocalypse",
+   "tier": 2
+  },
+  {
+   "answer": "Dark Phoenix",
+   "tier": 2,
+   "aliases": [
+    "X-Men: Dark Phoenix"
+   ]
+  },
+  {
+   "answer": "X-Men Origins: Wolverine",
+   "tier": 2,
+   "aliases": [
+    "Wolverine",
+    "X-Men Origins",
+    "Wolverine Origins"
+   ]
+  },
+  {
+   "answer": "Fantastic Four",
+   "tier": 2
+  },
+  {
+   "answer": "Fantastic Four: Rise of the Silver Surfer",
+   "tier": 2,
+   "aliases": [
+    "Rise of the Silver Surfer",
+    "Fantastic Four 2"
+   ]
+  },
+  {
+   "answer": "The Fantastic Four: First Steps",
+   "tier": 2,
+   "aliases": [
+    "Fantastic 4 First Steps"
+   ]
+  },
+  {
+   "answer": "Thunderbolts",
+   "aliases": [
+    "The New Avengers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blade",
+   "tier": 2
+  },
+  {
+   "answer": "Blade II",
+   "tier": 2
+  },
+  {
+   "answer": "Blade: Trinity",
+   "tier": 2,
+   "aliases": [
+    "Blade 3"
+   ]
+  },
+  {
+   "answer": "Venom",
+   "tier": 2
+  },
+  {
+   "answer": "Venom: Let There Be Carnage",
+   "tier": 2,
+   "aliases": [
+    "Let There Be Carnage",
+    "Venom 2"
+   ]
+  },
+  {
+   "answer": "Venom: The Last Dance",
+   "tier": 2,
+   "aliases": [
+    "Venom 3"
+   ]
+  },
+  {
+   "answer": "Morbius",
+   "tier": 3
+  },
+  {
+   "answer": "Madame Web",
+   "tier": 3
+  },
+  {
+   "answer": "Kraven the Hunter",
+   "tier": 3,
+   "aliases": [
+    "Kraven"
+   ]
+  },
+  {
+   "answer": "Daredevil",
+   "tier": 2
+  },
+  {
+   "answer": "Elektra",
+   "tier": 2
+  },
+  {
+   "answer": "Ghost Rider",
+   "tier": 2
+  },
+  {
+   "answer": "Ghost Rider: Spirit of Vengeance",
+   "tier": 2,
+   "aliases": [
+    "Spirit of Vengeance",
+    "Ghost Rider 2"
+   ]
+  },
+  {
+   "answer": "The Punisher",
+   "tier": 2
+  },
+  {
+   "answer": "Punisher: War Zone",
+   "tier": 2
+  },
+  {
+   "answer": "Hulk",
+   "aliases": [
+    "Ang Lee's Hulk"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The New Mutants",
+   "tier": 3
+  },
+  {
+   "answer": "Big Hero 6",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A Disney film from a Marvel comic. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Fant4stic",
+   "tier": 3
+  },
+  {
+   "answer": "Captain America 1990",
+   "tier": 3
+  },
+  {
+   "answer": "The Punisher 1989",
+   "tier": 3
+  },
+  {
+   "answer": "Fantastic Four 1994",
+   "tier": 3
+  },
+  {
+   "answer": "Nick Fury: Agent of S.H.I.E.L.D.",
+   "tier": 3
+  },
+  {
+   "answer": "Man-Thing",
+   "tier": 3
+  },
+  {
+   "answer": "Generation X",
+   "tier": 3
+  },
+  {
+   "answer": "Dr Strange 1978",
+   "tier": 3
+  },
+  {
+   "answer": "The Incredible Hulk Returns",
+   "tier": 3
+  },
+  {
+   "answer": "The Trial of the Incredible Hulk",
+   "tier": 3
+  },
+  {
+   "answer": "The Death of the Incredible Hulk",
+   "tier": 3
+  },
+  {
+   "answer": "Spider-Man Strikes Back",
+   "tier": 3
+  },
+  {
+   "answer": "Spider-Man: The Dragon's Challenge",
+   "tier": 3
+  },
+  {
+   "answer": "Captain America II: Death Too Soon",
+   "tier": 3
+  },
+  {
+   "answer": "Werewolf by Night",
+   "tier": 4
+  },
+  {
+   "answer": "The Guardians of the Galaxy Holiday Special",
+   "tier": 4
+  },
+  {
+   "answer": "Ultimate Avengers",
+   "tier": 4
+  },
+  {
+   "answer": "Planet Hulk",
+   "tier": 4
+  },
+  {
+   "answer": "Hulk Versus",
+   "tier": 4
+  },
+  {
+   "answer": "Iron Man: Rise of Technovore",
+   "tier": 4
+  },
+  {
+   "answer": "Next Avengers",
+   "tier": 4
+  },
+  {
+   "answer": "The Invincible Iron Man",
+   "tier": 4
+  },
+  {
+   "answer": "Doctor Strange: The Sorcerer Supreme",
+   "tier": 4
+  },
+  {
+   "answer": "Thor: Tales of Asgard",
+   "tier": 4
+  },
+  {
+   "answer": "Howard the Duck",
+   "tier": 6,
+   "lore": "Lucasfilm's 1986 film of Marvel's cigar-smoking duck flopped so hard it became a byword for disaster. Howard returned for cameos in the MCU."
+  },
+  {
+   "answer": "Captain America 1944",
+   "aliases": [
+    "Captain America serial"
+   ],
+   "tier": 6,
+   "lore": "Marvel's first screen hero was Captain America in a 1944 Republic serial of 15 chapters, though there he was a district attorney with no shield."
+  },
+  {
+   "answer": "Spider-Man: Beyond the Spider-Verse",
+   "tier": 2,
+   "aliases": [
+    "Beyond the Spider-Verse"
+   ]
+  },
+  {
+   "answer": "Spider-Man: Brand New Day",
+   "tier": 2
+  },
+  {
+   "answer": "Avengers: Doomsday",
+   "tier": 2
+  },
+  {
+   "answer": "Avengers: Secret Wars",
+   "tier": 2
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Marvel",
+   "aliases": [
+    "MCU",
+    "Marvel film",
+    "Superhero film",
+    "Superhero movie",
+    "Disney",
+    "Stan Lee",
+    "Comic",
+    "Superhero"
+   ],
+   "reason": "Which film? The deep wants a title."
+  },
+  {
+   "answer": "Batman",
+   "aliases": [
+    "The Dark Knight",
+    "Superman",
+    "Man of Steel",
+    "Wonder Woman",
+    "Aquaman",
+    "Joker",
+    "Justice League",
+    "Shazam",
+    "The Flash",
+    "Suicide Squad",
+    "Watchmen",
+    "The Boys"
+   ],
+   "reason": "Not Marvel: that one is DC's, or someone else's."
+  }
+ ],
+ "section": "Brands"
+}

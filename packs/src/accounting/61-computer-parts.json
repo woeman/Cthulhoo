@@ -1,0 +1,1301 @@
+{
+ "id": "accounting-computer-parts",
+ "text": "Name a part of a computer.",
+ "category": "science",
+ "flavor": "Fans whirring, lights blinking, a warm hum in the dark. Something in the machine is thinking.",
+ "rules": "Any hardware part inside a computer or plugged into one, by its name, abbreviation or brand-free everyday term.",
+ "answers": [
+  {
+   "answer": "Keyboard",
+   "aliases": [
+    "Keybaord"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mouse",
+   "aliases": [
+    "Computer mouse"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Monitor",
+   "aliases": [
+    "Screen",
+    "Display",
+    "Computer screen"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "CPU",
+   "aliases": [
+    "Processor",
+    "Central processing unit",
+    "Microprocessor",
+    "Chip"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "RAM",
+   "aliases": [
+    "Memory",
+    "Random access memory",
+    "Ram stick",
+    "Memory stick"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hard drive",
+   "aliases": [
+    "Hard disk",
+    "HDD",
+    "Hard disk drive",
+    "Hard disc"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Motherboard",
+   "aliases": [
+    "Mainboard",
+    "Mobo",
+    "Logic board",
+    "System board"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Graphics card",
+   "aliases": [
+    "GPU",
+    "Video card",
+    "Graphics processing unit",
+    "Graphics processor"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Power supply",
+   "aliases": [
+    "PSU",
+    "Power supply unit"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fan",
+   "aliases": [
+    "Cooling fan",
+    "Case fan",
+    "CPU fan"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "SSD",
+   "aliases": [
+    "Solid state drive",
+    "NVMe",
+    "M.2 drive"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Case",
+   "aliases": [
+    "Tower",
+    "Computer case",
+    "Chassis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Heat sink",
+   "tier": 2
+  },
+  {
+   "answer": "Speakers",
+   "aliases": [
+    "Speaker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Webcam",
+   "aliases": [
+    "Camera"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Microphone",
+   "aliases": [
+    "Mic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Headphones",
+   "aliases": [
+    "Headset"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Printer",
+   "tier": 2
+  },
+  {
+   "answer": "Scanner",
+   "tier": 2
+  },
+  {
+   "answer": "USB port",
+   "aliases": [
+    "USB",
+    "USB stick",
+    "Flash drive",
+    "Thumb drive",
+    "Pen drive"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "CD drive",
+   "aliases": [
+    "DVD drive",
+    "Optical drive",
+    "CD-ROM",
+    "Disc drive",
+    "Blu-ray drive"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Floppy disk",
+   "aliases": [
+    "Floppy drive",
+    "Floppy",
+    "Diskette"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trackpad",
+   "aliases": [
+    "Touchpad"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Touchscreen",
+   "tier": 2
+  },
+  {
+   "answer": "Battery",
+   "aliases": [
+    "Laptop battery"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Charger",
+   "aliases": [
+    "Power cable",
+    "Power cord",
+    "Adapter",
+    "Power adapter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cable",
+   "aliases": [
+    "Cables",
+    "Wires"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Network card",
+   "aliases": [
+    "NIC",
+    "Ethernet card",
+    "Network adapter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wi-Fi card",
+   "aliases": [
+    "Wireless card",
+    "WiFi adapter",
+    "Wi-Fi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ethernet port",
+   "aliases": [
+    "Ethernet",
+    "LAN port",
+    "RJ45"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "HDMI",
+   "aliases": [
+    "HDMI port",
+    "HDMI cable"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sound card",
+   "aliases": [
+    "Audio card"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "BIOS",
+   "aliases": [
+    "UEFI",
+    "Firmware"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "CMOS battery",
+   "aliases": [
+    "CMOS",
+    "Coin cell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thermal paste",
+   "aliases": [
+    "Thermal compound",
+    "Thermal grease"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Liquid cooling",
+   "aliases": [
+    "Water cooling",
+    "AIO",
+    "Radiator",
+    "Water block"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cooler",
+   "aliases": [
+    "CPU cooler"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Router",
+   "tier": 2
+  },
+  {
+   "answer": "Modem",
+   "tier": 2
+  },
+  {
+   "answer": "Joystick",
+   "tier": 2
+  },
+  {
+   "answer": "Game controller",
+   "aliases": [
+    "Controller",
+    "Gamepad"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stylus",
+   "aliases": [
+    "Pen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Drawing tablet",
+   "aliases": [
+    "Graphics tablet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "External hard drive",
+   "aliases": [
+    "External drive",
+    "Portable drive"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cache",
+   "aliases": [
+    "CPU cache",
+    "L1 cache",
+    "L2 cache",
+    "L3 cache"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Register",
+   "aliases": [
+    "Registers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Transistor",
+   "aliases": [
+    "Transistors"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Microchip",
+   "aliases": [
+    "Integrated circuit",
+    "IC",
+    "Silicon chip"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Circuit board",
+   "aliases": [
+    "PCB",
+    "Printed circuit board"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Expansion card",
+   "aliases": [
+    "Expansion slot",
+    "PCIe slot",
+    "PCI slot",
+    "PCIe",
+    "PCI Express"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Power button",
+   "aliases": [
+    "On switch",
+    "Reset button"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hinge",
+   "tier": 2
+  },
+  {
+   "answer": "Bezel",
+   "tier": 2
+  },
+  {
+   "answer": "Keycap",
+   "aliases": [
+    "Keycaps",
+    "Key",
+    "Keys"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Space bar",
+   "tier": 2
+  },
+  {
+   "answer": "Enter key",
+   "aliases": [
+    "Return key"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scroll wheel",
+   "tier": 2
+  },
+  {
+   "answer": "Mouse pad",
+   "tier": 2
+  },
+  {
+   "answer": "ALU",
+   "aliases": [
+    "Arithmetic logic unit"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Control unit",
+   "tier": 3
+  },
+  {
+   "answer": "Clock",
+   "aliases": [
+    "System clock",
+    "Crystal oscillator"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Core",
+   "aliases": [
+    "CPU core",
+    "Cores"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Socket",
+   "aliases": [
+    "CPU socket",
+    "LGA",
+    "PGA"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chipset",
+   "aliases": [
+    "Northbridge",
+    "Southbridge",
+    "Platform controller hub"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bus",
+   "aliases": [
+    "System bus",
+    "Front-side bus",
+    "Data bus",
+    "Address bus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "VRAM",
+   "aliases": [
+    "Video memory",
+    "GDDR"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "DIMM",
+   "aliases": [
+    "SO-DIMM",
+    "DIMM slot",
+    "RAM slot",
+    "Memory slot"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "DDR",
+   "aliases": [
+    "DDR4",
+    "DDR5",
+    "DDR3",
+    "SDRAM",
+    "DRAM"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "ROM",
+   "aliases": [
+    "Read-only memory",
+    "EEPROM",
+    "Flash memory",
+    "NAND"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "SATA",
+   "aliases": [
+    "SATA cable",
+    "SATA port",
+    "IDE",
+    "PATA",
+    "Ribbon cable"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Molex",
+   "aliases": [
+    "Molex connector"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "VRM",
+   "aliases": [
+    "Voltage regulator"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Capacitor",
+   "aliases": [
+    "Capacitors"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Resistor",
+   "aliases": [
+    "Resistors"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Diode",
+   "aliases": [
+    "Diodes",
+    "LED",
+    "LEDs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jumper",
+   "aliases": [
+    "Jumpers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Header",
+   "aliases": [
+    "Front panel header",
+    "Pin header"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "I/O shield",
+   "aliases": [
+    "Back plate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Standoffs",
+   "aliases": [
+    "Motherboard standoffs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Drive bay",
+   "aliases": [
+    "Drive cage"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dust filter",
+   "tier": 3
+  },
+  {
+   "answer": "Riser cable",
+   "aliases": [
+    "Riser"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thunderbolt",
+   "aliases": [
+    "Thunderbolt port"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "USB-C",
+   "aliases": [
+    "Type-C"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "DisplayPort",
+   "tier": 3
+  },
+  {
+   "answer": "VGA",
+   "aliases": [
+    "VGA port"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "DVI",
+   "tier": 3
+  },
+  {
+   "answer": "Serial port",
+   "aliases": [
+    "COM port",
+    "RS-232"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Parallel port",
+   "aliases": [
+    "LPT"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "PS/2 port",
+   "tier": 3
+  },
+  {
+   "answer": "Headphone jack",
+   "aliases": [
+    "Audio jack",
+    "3.5mm jack",
+    "Line in",
+    "Line out"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "SD card",
+   "aliases": [
+    "SD card reader",
+    "Card reader",
+    "MicroSD"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "KVM switch",
+   "aliases": [
+    "KVM"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Docking station",
+   "aliases": [
+    "Dock",
+    "Hub",
+    "USB hub"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "UPS",
+   "aliases": [
+    "Uninterruptible power supply"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Surge protector",
+   "aliases": [
+    "Power board",
+    "Power strip"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bluetooth",
+   "aliases": [
+    "Bluetooth adapter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Antenna",
+   "aliases": [
+    "Wi-Fi antenna"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Trackball",
+   "tier": 3
+  },
+  {
+   "answer": "Pointing stick",
+   "aliases": [
+    "TrackPoint"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Numpad",
+   "aliases": [
+    "Number pad",
+    "Numeric keypad"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Function keys",
+   "aliases": [
+    "F keys",
+    "Fn key"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Escape key",
+   "aliases": [
+    "Esc"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shift key",
+   "aliases": [
+    "Shift"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Control key",
+   "aliases": [
+    "Ctrl"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alt key",
+   "aliases": [
+    "Alt"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tab key",
+   "aliases": [
+    "Tab"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Caps Lock",
+   "aliases": [
+    "Caps lock key"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Backspace",
+   "aliases": [
+    "Delete key",
+    "Delete"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Arrow keys",
+   "aliases": [
+    "Cursor keys"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Windows key",
+   "aliases": [
+    "Command key",
+    "Cmd"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mechanical switches",
+   "aliases": [
+    "Key switches",
+    "Cherry MX"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Left click",
+   "aliases": [
+    "Right click",
+    "Mouse button",
+    "Mouse buttons"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Optical sensor",
+   "aliases": [
+    "Mouse sensor",
+    "Mouse ball"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Screen panel",
+   "aliases": [
+    "LCD",
+    "LED panel",
+    "OLED",
+    "IPS panel",
+    "CRT",
+    "Cathode ray tube"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Backlight",
+   "tier": 3
+  },
+  {
+   "answer": "Pixel",
+   "aliases": [
+    "Pixels"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Digitizer",
+   "tier": 3
+  },
+  {
+   "answer": "Inverter",
+   "tier": 3
+  },
+  {
+   "answer": "Fingerprint reader",
+   "aliases": [
+    "Fingerprint sensor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Accelerometer",
+   "aliases": [
+    "Gyroscope"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "TPM",
+   "aliases": [
+    "Trusted Platform Module"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "NPU",
+   "aliases": [
+    "Neural processing unit",
+    "AI accelerator"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "APU",
+   "tier": 3
+  },
+  {
+   "answer": "FPGA",
+   "tier": 3
+  },
+  {
+   "answer": "SoC",
+   "aliases": [
+    "System on a chip"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coprocessor",
+   "aliases": [
+    "Math coprocessor",
+    "FPU",
+    "Floating point unit"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tape drive",
+   "aliases": [
+    "Magnetic tape",
+    "Tape"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zip drive",
+   "tier": 3
+  },
+  {
+   "answer": "Punch card",
+   "aliases": [
+    "Punched card"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vacuum tube",
+   "aliases": [
+    "Valve"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Platter",
+   "aliases": [
+    "Platters"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Read/write head",
+   "aliases": [
+    "Disk head"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spindle",
+   "aliases": [
+    "Spindle motor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Actuator arm",
+   "aliases": [
+    "Actuator"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Controller chip",
+   "aliases": [
+    "Disk controller",
+    "Storage controller",
+    "RAID controller"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Server",
+   "aliases": [
+    "Server rack",
+    "Rack"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "NAS",
+   "aliases": [
+    "Network attached storage"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Projector",
+   "tier": 3
+  },
+  {
+   "answer": "3D printer",
+   "tier": 3
+  },
+  {
+   "answer": "Plotter",
+   "tier": 3
+  },
+  {
+   "answer": "Barcode scanner",
+   "tier": 3
+  },
+  {
+   "answer": "Light pen",
+   "tier": 3
+  },
+  {
+   "answer": "VR headset",
+   "aliases": [
+    "Virtual reality headset"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Memory controller",
+   "aliases": [
+    "IMC"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "MMU",
+   "aliases": [
+    "Memory management unit"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Program counter",
+   "aliases": [
+    "Instruction pointer"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Accumulator",
+   "tier": 4
+  },
+  {
+   "answer": "Instruction decoder",
+   "aliases": [
+    "Decoder"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Branch predictor",
+   "tier": 4
+  },
+  {
+   "answer": "Pipeline",
+   "aliases": [
+    "Instruction pipeline"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "TLB",
+   "aliases": [
+    "Translation lookaside buffer"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Die",
+   "aliases": [
+    "CPU die",
+    "Chiplet"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "IHS",
+   "aliases": [
+    "Integrated heat spreader",
+    "Heat spreader"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Heat pipe",
+   "tier": 4
+  },
+  {
+   "answer": "Thermal pad",
+   "aliases": [
+    "Thermal pads"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Peltier",
+   "aliases": [
+    "Thermoelectric cooler"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fan controller",
+   "aliases": [
+    "Fan hub"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "RGB strip",
+   "aliases": [
+    "LED strip",
+    "RGB"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cable ties",
+   "aliases": [
+    "Zip ties"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Modular cables",
+   "aliases": [
+    "Cable extensions"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Super I/O",
+   "tier": 4
+  },
+  {
+   "answer": "Embedded controller",
+   "aliases": [
+    "EC"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Clock generator",
+   "tier": 4
+  },
+  {
+   "answer": "Core memory",
+   "aliases": [
+    "Magnetic-core memory"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Drum memory",
+   "aliases": [
+    "Magnetic drum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Delay line memory",
+   "aliases": [
+    "Mercury delay line",
+    "Williams tube"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Relay",
+   "aliases": [
+    "Relays"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nixie tube",
+   "tier": 4
+  },
+  {
+   "answer": "Front panel",
+   "aliases": [
+    "Blinkenlights",
+    "Toggle switches"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Teletype",
+   "aliases": [
+    "Teleprinter",
+    "TTY"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Terminal",
+   "aliases": [
+    "Dumb terminal",
+    "VT100"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Light gun",
+   "tier": 4
+  },
+  {
+   "answer": "Paper tape",
+   "aliases": [
+    "Punched tape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Selectron tube",
+   "aliases": [
+    "Selectron"
+   ],
+   "tier": 6,
+   "lore": "An RCA memory tube of the 1940s planned for the IAS computer. It proved so hard to build that only one machine, the JOHNNIAC, used it."
+  },
+  {
+   "answer": "Turbo button",
+   "tier": 6,
+   "lore": "A button on 1980s and 90s PCs that, despite the name, mostly slowed the machine down so old software would run at the right speed."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Computer",
+   "aliases": [
+    "PC",
+    "Laptop",
+    "Desktop",
+    "Tablet",
+    "iPad",
+    "Mac",
+    "Chromebook"
+   ],
+   "reason": "That is the whole machine. Which part?"
+  },
+  {
+   "answer": "Windows",
+   "aliases": [
+    "macOS",
+    "Linux",
+    "Operating system",
+    "Software",
+    "App",
+    "Program",
+    "Internet",
+    "Google",
+    "Browser"
+   ],
+   "reason": "Software, not hardware. Which part can you touch?"
+  },
+  {
+   "answer": "Cloud",
+   "aliases": [
+    "Email",
+    "Password",
+    "Data"
+   ],
+   "reason": "Not a part of the computer. The deep wants hardware."
+  }
+ ],
+ "section": "Tools"
+}

@@ -1,0 +1,1095 @@
+{
+ "id": "languages-childrens-authors",
+ "text": "Name a famous children's author.",
+ "category": "culture",
+ "flavor": "Bedtime stories drift down in the dark, page by page. The deep has never once fallen asleep before the end.",
+ "rules": "Any real author (or writer-illustrator) famous for children's or young adult books, by surname or full name. Pen names count.",
+ "answers": [
+  {
+   "answer": "Roald Dahl",
+   "aliases": [
+    "Dahl",
+    "Ronald Dahl",
+    "Roald Dhal",
+    "Ronald Dhal",
+    "Rold Dahl"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dr. Seuss",
+   "aliases": [
+    "Seuss",
+    "Dr Suess",
+    "Theodor Geisel",
+    "Theodor Seuss Geisel",
+    "Geisel"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "J. K. Rowling",
+   "aliases": [
+    "Rowling",
+    "Rowlings",
+    "Joanne Rowling"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Enid Blyton",
+   "aliases": [
+    "Blyton",
+    "Enid Blighton"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Beatrix Potter",
+   "aliases": [
+    "Potter"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mem Fox",
+   "tier": 1
+  },
+  {
+   "answer": "Eric Carle",
+   "aliases": [
+    "Carle"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Julia Donaldson",
+   "aliases": [
+    "Donaldson"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "David Walliams",
+   "aliases": [
+    "Walliams",
+    "David Williams"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Andy Griffiths",
+   "aliases": [
+    "Griffiths"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "C. S. Lewis",
+   "aliases": [
+    "Clive Staples Lewis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "A. A. Milne",
+   "aliases": [
+    "AA Milne",
+    "Milne"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lewis Carroll",
+   "aliases": [
+    "Carroll",
+    "Lewis Carol",
+    "Charles Dodgson"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jacqueline Wilson",
+   "tier": 2
+  },
+  {
+   "answer": "Maurice Sendak",
+   "aliases": [
+    "Sendak"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shel Silverstein",
+   "aliases": [
+    "Silverstein"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Judy Blume",
+   "aliases": [
+    "Blume"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jeff Kinney",
+   "aliases": [
+    "Kinney"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dav Pilkey",
+   "aliases": [
+    "Pilkey",
+    "Dave Pilkey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rick Riordan",
+   "aliases": [
+    "Riordan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Morris Gleitzman",
+   "aliases": [
+    "Gleitzman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paul Jennings",
+   "tier": 2
+  },
+  {
+   "answer": "May Gibbs",
+   "tier": 2
+  },
+  {
+   "answer": "Norman Lindsay",
+   "tier": 2
+  },
+  {
+   "answer": "Graeme Base",
+   "aliases": [
+    "Graham Base"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aaron Blabey",
+   "aliases": [
+    "Blabey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jackie French",
+   "tier": 2
+  },
+  {
+   "answer": "Pamela Allen",
+   "tier": 2
+  },
+  {
+   "answer": "Lynley Dodd",
+   "aliases": [
+    "Dodd"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Margaret Wild",
+   "tier": 2
+  },
+  {
+   "answer": "Emily Rodda",
+   "aliases": [
+    "Rodda"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "John Marsden",
+   "aliases": [
+    "Marsden"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shaun Tan",
+   "tier": 2
+  },
+  {
+   "answer": "Alison Lester",
+   "tier": 2
+  },
+  {
+   "answer": "Terry Denton",
+   "aliases": [
+    "Denton"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "R. L. Stine",
+   "aliases": [
+    "Stine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lemony Snicket",
+   "aliases": [
+    "Daniel Handler",
+    "Snicket"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Philip Pullman",
+   "aliases": [
+    "Pullman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Michael Morpurgo",
+   "aliases": [
+    "Morpurgo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Anthony Browne",
+   "tier": 2
+  },
+  {
+   "answer": "Quentin Blake",
+   "tier": 2
+  },
+  {
+   "answer": "Mo Willems",
+   "aliases": [
+    "Willems"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oliver Jeffers",
+   "aliases": [
+    "Jeffers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kate DiCamillo",
+   "aliases": [
+    "DiCamillo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "E. B. White",
+   "tier": 2
+  },
+  {
+   "answer": "Beverly Cleary",
+   "aliases": [
+    "Cleary"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Astrid Lindgren",
+   "aliases": [
+    "Lindgren"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hans Christian Andersen",
+   "aliases": [
+    "Andersen",
+    "Hans Christian Anderson"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Brothers Grimm",
+   "aliases": [
+    "Grimm",
+    "Jacob Grimm",
+    "Wilhelm Grimm",
+    "Grimm Brothers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Charles Perrault",
+   "aliases": [
+    "Perrault"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kenneth Grahame",
+   "aliases": [
+    "Grahame"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "J. M. Barrie",
+   "aliases": [
+    "Barrie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "L. Frank Baum",
+   "aliases": [
+    "Frank Baum",
+    "Baum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Frances Hodgson Burnett",
+   "aliases": [
+    "Hodgson Burnett"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Louisa May Alcott",
+   "aliases": [
+    "Alcott"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "L. M. Montgomery",
+   "aliases": [
+    "Lucy Maud Montgomery"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rudyard Kipling",
+   "aliases": [
+    "Kipling"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Roger Hargreaves",
+   "aliases": [
+    "Hargreaves"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Michael Bond",
+   "tier": 2
+  },
+  {
+   "answer": "Raymond Briggs",
+   "aliases": [
+    "Briggs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Judith Kerr",
+   "tier": 2
+  },
+  {
+   "answer": "Eric Hill",
+   "tier": 2
+  },
+  {
+   "answer": "Richard Scarry",
+   "aliases": [
+    "Scarry"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Margaret Wise Brown",
+   "tier": 2
+  },
+  {
+   "answer": "Cressida Cowell",
+   "aliases": [
+    "Cowell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Liz Pichon",
+   "aliases": [
+    "Pichon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Francesca Simon",
+   "tier": 2
+  },
+  {
+   "answer": "Anthony Horowitz",
+   "aliases": [
+    "Horowitz"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eoin Colfer",
+   "aliases": [
+    "Colfer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Neil Gaiman",
+   "aliases": [
+    "Gaiman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Suzanne Collins",
+   "tier": 2
+  },
+  {
+   "answer": "Lauren Child",
+   "tier": 2
+  },
+  {
+   "answer": "Jessica Townsend",
+   "tier": 2
+  },
+  {
+   "answer": "R. A. Spratt",
+   "aliases": [
+    "Spratt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jacqueline Harvey",
+   "tier": 2
+  },
+  {
+   "answer": "Sally Rippin",
+   "aliases": [
+    "Rippin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Colin Thiele",
+   "aliases": [
+    "Thiele"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ruth Park",
+   "tier": 2
+  },
+  {
+   "answer": "P. L. Travers",
+   "aliases": [
+    "Travers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dorothy Wall",
+   "tier": 2
+  },
+  {
+   "answer": "Bob Graham",
+   "tier": 3
+  },
+  {
+   "answer": "Jeannie Baker",
+   "tier": 3
+  },
+  {
+   "answer": "Ursula Dubosarsky",
+   "aliases": [
+    "Dubosarsky"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Libby Gleeson",
+   "aliases": [
+    "Gleeson"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Leigh Hobbs",
+   "tier": 3
+  },
+  {
+   "answer": "Ethel Turner",
+   "tier": 3
+  },
+  {
+   "answer": "Ivan Southall",
+   "aliases": [
+    "Southall"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Patricia Wrightson",
+   "aliases": [
+    "Wrightson"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Robin Klein",
+   "tier": 3
+  },
+  {
+   "answer": "Nadia Wheatley",
+   "tier": 3
+  },
+  {
+   "answer": "Wendy Orr",
+   "tier": 3
+  },
+  {
+   "answer": "Gus Gordon",
+   "tier": 3
+  },
+  {
+   "answer": "Tim Winton",
+   "tier": 3
+  },
+  {
+   "answer": "Allan Ahlberg",
+   "aliases": [
+    "Janet Ahlberg",
+    "Ahlberg",
+    "The Ahlbergs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Martin Waddell",
+   "aliases": [
+    "Waddell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sam McBratney",
+   "aliases": [
+    "McBratney"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nick Butterworth",
+   "tier": 3
+  },
+  {
+   "answer": "Mick Inkpen",
+   "aliases": [
+    "Inkpen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shirley Hughes",
+   "tier": 3
+  },
+  {
+   "answer": "Jan Pieńkowski",
+   "aliases": [
+    "Pienkowski"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jill Murphy",
+   "tier": 3
+  },
+  {
+   "answer": "Dick King-Smith",
+   "aliases": [
+    "King-Smith"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anne Fine",
+   "tier": 3
+  },
+  {
+   "answer": "Malorie Blackman",
+   "aliases": [
+    "Blackman"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chris Riddell",
+   "aliases": [
+    "Riddell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Terry Pratchett",
+   "aliases": [
+    "Pratchett"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Katherine Rundell",
+   "aliases": [
+    "Rundell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Andy Stanton",
+   "tier": 3
+  },
+  {
+   "answer": "Tom Fletcher",
+   "tier": 3
+  },
+  {
+   "answer": "David Baddiel",
+   "aliases": [
+    "Baddiel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Michael Rosen",
+   "tier": 3
+  },
+  {
+   "answer": "Spike Milligan",
+   "aliases": [
+    "Milligan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Edward Lear",
+   "aliases": [
+    "Lear"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Diana Wynne Jones",
+   "tier": 3
+  },
+  {
+   "answer": "Joan Aiken",
+   "aliases": [
+    "Aiken"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Noel Streatfeild",
+   "aliases": [
+    "Streatfeild",
+    "Noel Streatfield"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Arthur Ransome",
+   "aliases": [
+    "Ransome"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Richmal Crompton",
+   "aliases": [
+    "Crompton"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "E. Nesbit",
+   "aliases": [
+    "Edith Nesbit",
+    "Nesbit"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mary Norton",
+   "tier": 3
+  },
+  {
+   "answer": "Rosemary Sutcliff",
+   "aliases": [
+    "Sutcliff"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Philippa Pearce",
+   "tier": 3
+  },
+  {
+   "answer": "Alan Garner",
+   "tier": 3
+  },
+  {
+   "answer": "Susan Cooper",
+   "tier": 3
+  },
+  {
+   "answer": "Hugh Lofting",
+   "aliases": [
+    "Lofting"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anna Sewell",
+   "aliases": [
+    "Sewell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Johanna Spyri",
+   "aliases": [
+    "Spyri"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Carlo Collodi",
+   "aliases": [
+    "Collodi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Antoine de Saint-Exupéry",
+   "aliases": [
+    "Saint-Exupery"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tove Jansson",
+   "aliases": [
+    "Jansson"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Michael Ende",
+   "tier": 3
+  },
+  {
+   "answer": "Cornelia Funke",
+   "aliases": [
+    "Funke"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Erich Kästner",
+   "aliases": [
+    "Kastner"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hergé",
+   "tier": 3
+  },
+  {
+   "answer": "René Goscinny",
+   "aliases": [
+    "Goscinny"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Laura Ingalls Wilder",
+   "aliases": [
+    "Ingalls Wilder"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "H. A. Rey",
+   "aliases": [
+    "Margret Rey",
+    "The Reys"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ezra Jack Keats",
+   "tier": 3
+  },
+  {
+   "answer": "Arnold Lobel",
+   "aliases": [
+    "Lobel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sandra Boynton",
+   "aliases": [
+    "Boynton"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mercer Mayer",
+   "tier": 3
+  },
+  {
+   "answer": "Tomie dePaola",
+   "aliases": [
+    "dePaola"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chris Van Allsburg",
+   "aliases": [
+    "Van Allsburg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jon Scieszka",
+   "aliases": [
+    "Scieszka"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jon Klassen",
+   "aliases": [
+    "Klassen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Peggy Parish",
+   "tier": 3
+  },
+  {
+   "answer": "Barbara Park",
+   "tier": 3
+  },
+  {
+   "answer": "Ann M. Martin",
+   "tier": 3
+  },
+  {
+   "answer": "Lois Lowry",
+   "aliases": [
+    "Lowry"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Madeleine L'Engle",
+   "aliases": [
+    "L'Engle",
+    "Madeline L'Engle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Norton Juster",
+   "aliases": [
+    "Juster"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lloyd Alexander",
+   "tier": 3
+  },
+  {
+   "answer": "Ursula K. Le Guin",
+   "aliases": [
+    "Ursula Le Guin",
+    "Le Guin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Christopher Paolini",
+   "aliases": [
+    "Paolini"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brian Selznick",
+   "aliases": [
+    "Selznick"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jeff Brown",
+   "tier": 3
+  },
+  {
+   "answer": "Stan and Jan Berenstain",
+   "aliases": [
+    "Berenstain",
+    "Stan Berenstain",
+    "Jan Berenstain"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kevin Henkes",
+   "aliases": [
+    "Henkes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Patricia Polacco",
+   "aliases": [
+    "Polacco"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Peter H. Reynolds",
+   "aliases": [
+    "Peter Reynolds"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Todd Parr",
+   "tier": 3
+  },
+  {
+   "answer": "David Shannon",
+   "tier": 3
+  },
+  {
+   "answer": "Jan Brett",
+   "tier": 3
+  },
+  {
+   "answer": "Doreen Cronin",
+   "tier": 3
+  },
+  {
+   "answer": "Gertrude Chandler Warner",
+   "tier": 3
+  },
+  {
+   "answer": "Carolyn Keene",
+   "tier": 3
+  },
+  {
+   "answer": "Franklin W. Dixon",
+   "aliases": [
+    "Franklin Dixon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Darren Shan",
+   "tier": 3
+  },
+  {
+   "answer": "Rev. W. Awdry",
+   "aliases": [
+    "Reverend W Awdry",
+    "Wilbert Awdry",
+    "W. Awdry",
+    "Awdry"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Felix Salten",
+   "aliases": [
+    "Salten"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kate Greenaway",
+   "aliases": [
+    "Greenaway"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ethel Pedley",
+   "aliases": [
+    "Pedley"
+   ],
+   "tier": 6,
+   "lore": "Her 1899 Dot and the Kangaroo, about a lost girl helped through the bush by a kangaroo, was an early Australian children's classic."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Author",
+   "aliases": [
+    "Writer",
+    "Illustrator"
+   ],
+   "reason": "Which author? The deep wants a name."
+  },
+  {
+   "answer": "Harry Potter",
+   "aliases": [
+    "The Gruffalo",
+    "Matilda",
+    "The BFG",
+    "Charlie and the Chocolate Factory",
+    "The Very Hungry Caterpillar",
+    "Possum Magic"
+   ],
+   "reason": "A famous book, not the author. Who wrote it?"
+  },
+  {
+   "answer": "Walt Disney",
+   "aliases": [
+    "Disney"
+   ],
+   "reason": "A film-maker and studio, not an author of children's books."
+  }
+ ],
+ "section": "Word play"
+}
