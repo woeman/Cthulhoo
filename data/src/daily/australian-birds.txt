@@ -1,0 +1,108 @@
+id: australian-birds
+text: Name a bird found in Australia.
+category: nature
+flavor: Laughing, screeching, swooping. The deep hears the magpies even down here, every spring.
+rules: Any bird species that lives in Australia, native or introduced, by its common name.
+---
+1 Kookaburra | Laughing kookaburra | Kookaburras | Blue-winged kookaburra
+1 Emu | Emus
+1 Magpie | Australian magpie | Maggie | Magpies
+1 Cockatoo | Sulphur-crested cockatoo | Cockatoos | Cocky
+1 Galah | Galahs
+1 Rainbow lorikeet | Lorikeet | Lorikeets
+1 Ibis | Australian white ibis | Bin chicken | Tip turkey | Ibises
+2 Cassowary | Southern cassowary
+2 Black swan | Swan | Swans
+2 Budgerigar | Budgie | Budgies | Budgerigars
+2 Lyrebird | Superb lyrebird | Lyrebirds
+2 Wedge-tailed eagle | Wedgie | Wedge-tail | Wedgetail eagle
+2 Pelican | Australian pelican | Pelicans
+2 Crow | Raven | Australian raven | Torresian crow
+2 Kingfisher | Sacred kingfisher | Azure kingfisher
+2 Crimson rosella | Rosella | Eastern rosella | Rosellas
+2 Willie wagtail | Wagtail | Willy wagtail
+2 Noisy miner | Miner
+2 Tawny frogmouth | Frogmouth
+2 Superb fairywren | Fairy wren | Fairywren | Blue wren | Superb fairy-wren
+2 Bowerbird | Satin bowerbird
+2 Brolga
+2 Plover | Masked lapwing | Spur-winged plover | Masked plover
+2 Pied currawong | Currawong
+2 Peewee | Magpie-lark | Mudlark | Pee-wee
+2 Black cockatoo | Red-tailed black cockatoo | Yellow-tailed black cockatoo | Gang-gang cockatoo | Carnaby's cockatoo | Glossy black cockatoo
+2 Corella | Little corella | Long-billed corella
+2 Cockatiel | Cockatiels | Quarrion
+2 Penguin | Little penguin | Fairy penguin
+2 Seagull | Silver gull | Gull | Seagulls
+2 Brush turkey | Australian brushturkey | Scrub turkey | Bush turkey
+2 Malleefowl
+2 Jabiru | Black-necked stork
+2 Honeyeater | New Holland honeyeater | Wattlebird | Red wattlebird
+2 Pardalote | Spotted pardalote
+2 Silvereye | Wax-eye
+2 Superb parrot | King parrot | Australian king parrot | Eclectus parrot | Red-winged parrot
+3 Owl | Powerful owl | Barn owl | Boobook | Southern boobook | Barking owl | Masked owl
+3 Whistling kite | Black kite | Kite | Brahminy kite | Black-shouldered kite
+3 Peregrine falcon | Nankeen kestrel | Brown falcon | Kestrel | Falcon
+3 Osprey | Eastern osprey
+3 White-bellied sea eagle | Sea eagle
+3 Spoonbill | Royal spoonbill
+3 Heron | White-faced heron
+3 Egret | Great egret | Cattle egret
+3 Cormorant | Shag
+3 Darter | Snakebird
+3 Duck | Pacific black duck | Wood duck | Australian wood duck | Maned duck
+3 Musk duck | Freckled duck | Pink-eared duck
+3 Grebe | Australasian grebe
+3 Purple swamphen | Swamphen | Pukeko
+3 Coot | Eurasian coot | Dusky moorhen | Moorhen
+3 Bush stone-curlew | Stone-curlew | Curlew
+3 Eastern whipbird | Whipbird
+3 Paradise riflebird | Victoria's riflebird
+3 Regent honeyeater
+3 Gouldian finch | Zebra finch | Finch | Double-barred finch | Red-browed finch
+3 Diamond firetail
+3 Grey butcherbird | Pied butcherbird | Butcherbird
+3 Apostlebird
+3 Chough | White-winged chough
+3 Babbler | Grey-crowned babbler
+3 Dollarbird
+3 Rainbow bee-eater | Bee-eater
+3 Pitta | Noisy pitta
+3 Koel | Pacific koel | Storm bird | Channel-billed cuckoo | Cuckoo
+3 Fantail | Grey fantail | Rufous fantail
+3 Robin | Eastern yellow robin | Scarlet robin | Flame robin | Rose robin
+3 Thornbill
+3 Treecreeper
+3 Sittella
+3 Shrike-thrush | Grey shrike-thrush
+3 Golden whistler | Whistler
+3 Mistletoebird
+3 Spinifexbird
+3 Emu-wren
+3 Grasswren
+3 Bristlebird
+3 Scrubwren | White-browed scrubwren
+3 Bellbird | Bell miner
+3 Friarbird | Noisy friarbird
+3 Spinebill | Eastern spinebill
+3 Pied oystercatcher | Oystercatcher
+3 Albatross | Wandering albatross
+3 Shearwater | Muttonbird | Short-tailed shearwater
+3 Gannet | Australasian gannet
+3 Tern | Crested tern
+4 Frigatebird
+4 Mallee ringneck | Twenty-eight parrot | Port Lincoln parrot | Ringneck
+4 Major Mitchell's cockatoo | Pink cockatoo | Major Mitchell
+4 Orange-bellied parrot
+4 Swift parrot
+4 Ground parrot
+4 Indian myna | Common myna | Myna | Mynah
+4 Starling | Common starling
+4 Sparrow | House sparrow
+4 Pigeon | Rock dove | Feral pigeon | Spotted dove
+4 Crested pigeon | Topknot pigeon | Wonga pigeon | Wompoo fruit dove | Bronzewing | Common bronzewing | Peaceful dove
+4~ Chicken | Domestic chicken :: Not exactly wild, but Australia has a lot of them. The deep counts it.
+6 Night parrot :: A plump green parrot of the outback so secretive it was thought extinct for most of the 1900s. It was finally photographed alive in 2013.
+x Bird | Birds | Parrot | Raptor | Waterbird | Songbird :: Which bird? The deep wants a name.
+x Kiwi | Kea | Kakapo | Tui | Takahē | Bald eagle | Toucan | Flamingo | Puffin | Robin redbreast :: A real bird, but not one that lives in Australia.

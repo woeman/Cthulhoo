@@ -1,0 +1,84 @@
+id: sheep-breeds
+text: Name a breed of sheep.
+category: nature
+flavor: The country once rode on the sheep's back. The deep counts them, endlessly, and never sleeps.
+rules: Any breed of domestic sheep, for wool, meat or milk, by its name.
+---
+1 Merino | Merinos | Australian Merino
+2 Suffolk
+2 Dorper
+2 Border Leicester
+2 Corriedale
+2 Poll Dorset | Dorset | Dorset Horn
+2 Romney | Romney Marsh
+2 Texel
+2 Jacob | Jacob sheep
+2 Herdwick
+2 Cheviot
+2 Southdown
+2 Wiltshire Horn | Wiltshire
+2 Blackface | Scottish Blackface
+2 Shetland
+2 Leicester | Leicester Longwool
+2 Lincoln | Lincoln Longwool
+2 Polwarth
+2 Coopworth
+2 Perendale
+2 Drysdale
+2 Damara
+2 Awassi
+2 Karakul | Astrakhan
+2 Dohne | Dohne Merino
+3 SAMM | South African Meat Merino
+3 White Suffolk
+3 Hampshire | Hampshire Down
+3 Shropshire
+3 Oxford | Oxford Down
+3 Ryeland
+3 Wensleydale
+3 Teeswater
+3 Swaledale
+3 Welsh Mountain
+3 Soay
+3 Manx Loaghtan | Loaghtan
+3 Hebridean
+3 North Ronaldsay | Orkney
+3 Icelandic
+3 Faroese
+3 Finnsheep | Finn | Finnish Landrace
+3 Gotland
+3 Rambouillet
+3 Navajo-Churro | Churro
+3 Katahdin
+3 Barbados Blackbelly
+3 East Friesian | Friesian milk sheep
+3 Lacaune
+3 Assaf
+3 Valais Blacknose
+3 Racka | Hortobágy Racka
+3 Zwartbles
+3 Bluefaced Leicester
+3 Kerry Hill
+3 Clun Forest
+3 Badger Face
+3 Lleyn
+3 Charollais
+3 Ile de France
+3 Bleu du Maine
+3 Rouge de l'Ouest
+3 Merinolandschaf
+4 Booroola | Booroola Merino
+4 Camden Park Merino | Camden Park
+4 Peppin | Peppin Merino
+4 Elliottdale
+4 Wiltipoll
+4 Australian White
+4 Wairere
+4 Arapawa
+4 Babydoll | Babydoll Southdown
+4 Dorset Down
+4 Fat-tailed sheep | Fat-tailed | Fat tail
+4+~ Bighorn | Mouflon | Argali | Dall sheep | Urial :: A wild sheep rather than a breed. The deep lets it climb in.
+6 Shrek | Shrek the sheep :: A New Zealand merino that hid in caves for six years. When found in 2004 he was shorn on live TV, and his fleece weighed 27 kg.
+x Sheep | Lamb | Ram | Ewe | Wether | Hogget | Mutton | Wool | Fleece :: Which breed? The deep wants a name.
+x Goat | Goats | Alpaca | Llama | Angora | Cashmere | Mohair :: Woolly, but not a sheep.

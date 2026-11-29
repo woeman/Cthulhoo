@@ -1,0 +1,53 @@
+id: famous-canals
+text: Name a famous canal.
+category: geography
+flavor: Rivers drawn with a ruler. Water that goes where it is told, mostly. The deep has opinions about locks.
+rules: Any notable man-made canal or ship canal, by its name.
+---
+1 Suez Canal | Suez
+1 Panama Canal | Panama
+2 Grand Canal | Grand Canal of China | Beijing-Hangzhou Grand Canal | Venice Grand Canal | Canal Grande
+2 Erie Canal | Erie
+2 Kiel Canal | Kiel | Nord-Ostsee-Kanal
+2 Corinth Canal | Corinth
+2 Manchester Ship Canal
+3 Canal du Midi | Midi
+3 Rideau Canal | Rideau
+3 Welland Canal | Welland
+3 Caledonian Canal | Caledonian
+3 Göta Canal | Gota Canal | Göta
+3 Bridgewater Canal
+3 Grand Union Canal | Grand Union
+3 Leeds and Liverpool Canal
+3 Kennet and Avon Canal
+3 Llangollen Canal | Pontcysyllte Aqueduct
+3 Forth and Clyde Canal | Union Canal
+3 Regent's Canal | Regents Canal
+3 Canal Saint-Martin | Canal St Martin
+3 Herengracht | Prinsengracht | Keizersgracht | Singel | Amsterdam canals
+3 North Sea Canal | Noordzeekanaal
+3 Cape Cod Canal
+3 Love Canal
+3 Chicago Sanitary and Ship Canal | Illinois and Michigan Canal
+3 Houston Ship Channel
+3 Saint Lawrence Seaway | St Lawrence Seaway
+4 White Sea–Baltic Canal | White Sea Canal | Belomorkanal
+4 Volga–Don Canal | Volga-Don Canal
+4 Moscow Canal
+4 Rhine–Main–Danube Canal | Main-Danube Canal | Main–Danube Canal
+4 Mittelland Canal | Mittellandkanal
+4 Chesapeake and Delaware Canal
+4 Canal de Briare
+4 Canal de Bourgogne | Burgundy Canal
+4 Grand Canal Dublin
+4 Royal Canal
+4 Karakum Canal
+4 Gold Coast canals
+4 Indira Gandhi Canal
+4 Danube–Black Sea Canal
+4 Albert Canal
+3+~ Venice | Amsterdam | Bruges | Birmingham :: A city of canals rather than one canal. The deep floats it through.
+3~ Falkirk Wheel :: A boat lift joining two canals, not a canal itself. The deep goes round with it.
+6 Canal of the Pharaohs | Necho's Canal | Ancient Suez Canal :: Pharaohs dug a canal from the Nile to the Red Sea, finished under the Persian king Darius around 500 BC, a forerunner of Suez.
+x Canal | Waterway | Lock | River | Channel | Narrowboat | Barge :: Which canal? The deep wants a name.
+x Thames | Nile | Mississippi | Rhine | Danube | Amazon | Murray | English Channel :: A river or a strait, not a man-made canal.

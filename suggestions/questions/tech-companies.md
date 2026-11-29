@@ -1,0 +1,330 @@
+# Name a tech company.
+
+Question id: `tech-companies` · category: misc · source: `data/daily-more.json`
+
+Rules: Any company best known for computers, software, phones, chips, the internet or electronics, past or present.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (298 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (7)
+
+- Apple — Apple Inc | Apple Computer | Apple Computers
+- Google — Alphabet | Google LLC
+- Microsoft — MS | MSFT
+- Amazon — Amazon Web Services | AWS
+- Meta — Facebook | Meta Platforms | FB
+- Samsung — Samsung Electronics
+- Tesla
+
+### Tier 2: common (26)
+
+- IBM — International Business Machines | Big Blue
+- Intel
+- Nvidia — Invidia | Nvidea
+- Sony
+- Netflix
+- Atlassian
+- Canva
+- Dell — Dell Technologies | Dell Computers
+- HP — Hewlett-Packard | HPE
+- Oracle
+- Twitter — X | X Corp
+- OpenAI — ChatGPT
+- Anthropic — Claude
+- Huawei — Hauwei
+- Xiaomi
+- Lenovo
+- Uber
+- Airbnb
+- Spotify
+- Adobe
+- Cisco — Cisco Systems
+- AMD — Advanced Micro Devices
+- Nintendo
+- Tencent
+- Alibaba
+- ByteDance — TikTok
+
+### Tier 3: known to fans (238)
+
+- Salesforce
+- SAP
+- Qualcomm
+- Broadcom
+- TSMC — Taiwan Semiconductor
+- ASML
+- Arm — ARM Holdings
+- Micron
+- Texas Instruments — TI
+- Siemens
+- Philips
+- Panasonic
+- Toshiba
+- Hitachi
+- Fujitsu
+- NEC
+- Sharp
+- LG — LG Electronics
+- Nokia
+- Ericsson
+- Motorola
+- BlackBerry — RIM | Research in Motion
+- Asus
+- Acer
+- Logitech
+- Canon
+- Nikon
+- Kodak
+- Xerox
+- Snapchat — Snap
+- Pinterest
+- Reddit
+- LinkedIn
+- Instagram
+- WhatsApp
+- YouTube
+- Discord
+- Slack
+- Zoom
+- Dropbox
+- PayPal
+- Stripe
+- Square — Block
+- Shopify
+- eBay
+- Yahoo
+- AOL — America Online
+- MySpace
+- Netscape
+- Mozilla — Firefox
+- Wikipedia — Wikimedia
+- Telegram
+- Signal
+- Twitch
+- Roblox
+- Epic Games
+- Valve
+- Steam
+- Electronic Arts — EA
+- Activision — Activision Blizzard
+- Blizzard
+- Ubisoft
+- Rockstar
+- Mojang
+- Afterpay
+- Xero
+- WiseTech — WiseTech Global
+- Seek
+- REA Group — realestate.com.au
+- Domain
+- Carsales
+- Xinja
+- Airwallex
+- Zip
+- SafetyCulture
+- Culture Amp
+- Envato
+- 99designs
+- Freelancer
+- Campaign Monitor
+- Nearmap
+- Appen
+- Megaport
+- NextDC
+- Cochlear
+- Computershare
+- Dick Smith
+- JB Hi-Fi
+- Telstra
+- Optus
+- TPG
+- Aussie Broadband
+- Vocus
+- iiNet
+- Kogan
+- Linktree
+- Employment Hero
+- Rokt
+- Judo
+- Tyro
+- Palantir
+- Snowflake
+- Databricks
+- ServiceNow
+- Workday
+- Intuit
+- Autodesk
+- VMware
+- Red Hat
+- Unity
+- Twilio
+- Okta
+- CrowdStrike
+- Palo Alto Networks
+- Fortinet
+- Cloudflare
+- Akamai
+- DigitalOcean
+- GitHub
+- GitLab
+- Atari
+- Commodore
+- Sinclair
+- Amstrad
+- Acorn
+- Compaq
+- Gateway
+- Packard Bell
+- Sun Microsystems — Sun
+- Silicon Graphics — SGI
+- Digital Equipment — DEC
+- Wang — Wang Laboratories
+- Novell
+- Lotus
+- WordPerfect
+- Borland
+- Fairchild — Fairchild Semiconductor
+- Bell Labs
+- Baidu
+- JD.com
+- Meituan
+- Pinduoduo — PDD
+- NetEase
+- DJI
+- BYD
+- Oppo
+- Vivo
+- OnePlus
+- Realme
+- Honor
+- ZTE
+- SMIC
+- Foxconn — Hon Hai
+- MediaTek
+- HTC
+- Rakuten
+- SoftBank
+- Line
+- Kakao
+- Naver
+- Coupang
+- SK Hynix
+- Infosys
+- Wipro
+- TCS — Tata Consultancy
+- Flipkart
+- Paytm
+- Grab
+- Sea — Shopee
+- Gojek
+- Yandex
+- Kaspersky
+- Spotify Sweden
+- Skype
+- Klarna
+- Revolut
+- Wise
+- N26
+- Booking.com
+- Zalando
+- Delivery Hero
+- Rovio
+- Supercell
+- King
+- Arm Cambridge
+- Raspberry Pi
+- Dyson
+- Ocado
+- Darktrace
+- DeepMind
+- Uber Eats
+- DoorDash
+- Lyft
+- Instacart
+- Robinhood
+- Coinbase
+- Binance
+- Oculus
+- Fitbit
+- GoPro
+- Garmin
+- TomTom
+- Sonos
+- Bose
+- Beats
+- Peloton
+- Ring
+- Nest
+- Tile
+- Theranos
+- WeWork
+- Juicero
+- Quibi
+- Vine
+- Friendster
+- Bebo
+- Pets.com
+- Webvan
+- Enron Online
+- Napster
+- LimeWire
+- Kazaa
+- Pirate Bay
+- Hugging Face
+- Mistral
+- Cohere
+- Stability AI
+- Midjourney
+- xAI
+- Perplexity
+- Inflection
+- Scale AI
+- Character.AI
+- Runway
+- Cerebras
+- Graphcore
+- SambaNova
+- CoreWeave
+
+### Tier 4: obscure (25)
+
+- Burroughs
+- Sperry — Sperry Rand
+- UNIVAC
+- Remington Rand
+- Control Data
+- Cray
+- Honeywell
+- Olivetti
+- ICL
+- Ferranti
+- LEO — Lyons Electronic Office
+- Zuse KG
+- Osborne
+- Kaypro
+- Tandy — RadioShack
+- Texas Instruments calculators
+- Psion
+- Palm
+- Handspring
+- General Magic
+- Be Inc
+- NeXT
+- Thinking Machines
+- Xerox PARC
+- Shockley Semiconductor
+
+### Tier 6: rare jackpots (2)
+
+- Hewlett-Packard garage — HP Garage | Addison Avenue garage
+- Tabulating Machine Company — Computing-Tabulating-Recording Company | CTR
+
+## Refused on purpose (1)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Tech | Technology | Tech company | Big Tech | Startup | Silicon Valley | Computer | Phone | Internet | App | Software | AI | Robot | Social media — "Which company? The deep wants a name on the server farm."

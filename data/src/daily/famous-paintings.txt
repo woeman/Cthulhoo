@@ -1,0 +1,136 @@
+id: famous-paintings
+text: Name a famous painting.
+category: culture
+flavor: Oils, frames and eyes that follow you. The deep keeps a gallery of things that sank on the way to auction.
+rules: Any well-known painting, by its title or the name it is commonly known by.
+---
+1 Mona Lisa | La Gioconda | La Joconde | Monalisa
+1 The Starry Night | Starry Night
+1 The Scream | Scream
+1 The Last Supper | Last Supper
+1 Girl with a Pearl Earring | Girl With A Pearl Earring
+1 Sunflowers | The Sunflowers
+2 The Birth of Venus | Birth of Venus
+2 The Persistence of Memory | Persistence of Memory | Melting clocks
+2 The Creation of Adam | Creation of Adam | Sistine Chapel ceiling | Sistine Chapel
+2 Guernica
+2 The Night Watch | Night Watch
+2 American Gothic
+2 The Kiss
+2 Water Lilies | Nymphéas | Waterlilies
+2 The Great Wave off Kanagawa | The Great Wave | Great Wave
+2 Las Meninas
+2 The Garden of Earthly Delights | Garden of Earthly Delights
+2 Nighthawks
+2 Whistler's Mother | Arrangement in Grey and Black
+2 Impression, Sunrise | Impression Sunrise
+2 The Arnolfini Portrait | Arnolfini Portrait | Arnolfini Wedding
+2 The Son of Man | Son of Man
+2 Liberty Leading the People
+2 The Raft of the Medusa | Raft of the Medusa
+2 The School of Athens | School of Athens
+2 The Hay Wain | Hay Wain
+2 The Fighting Temeraire | Fighting Temeraire
+2 Wanderer above the Sea of Fog | Wanderer Above the Sea of Fog
+2 Campbell's Soup Cans | Campbells Soup Cans | Soup Cans
+2 Marilyn Diptych | Marilyn Monroe
+2 Les Demoiselles d'Avignon | Demoiselles d'Avignon
+2 A Sunday Afternoon on the Island of La Grande Jatte | A Sunday on La Grande Jatte | La Grande Jatte | Sunday Afternoon
+2 The Third of May 1808 | The Third of May | Third of May
+2 Saturn Devouring His Son
+2 The Ambassadors | Ambassadors
+2 Café Terrace at Night | Cafe Terrace at Night
+2 The Potato Eaters | Potato Eaters
+2 Bedroom in Arles | The Bedroom
+2 Wheatfield with Crows
+2 Self-Portrait with Bandaged Ear | Self Portrait with Bandaged Ear
+2 Olympia
+2 Luncheon on the Grass | Le Déjeuner sur l'herbe | Dejeuner sur l'herbe
+2 A Bar at the Folies-Bergère | Bar at the Folies-Bergere
+2 Dance at Le Moulin de la Galette | Bal du moulin de la Galette
+3 Luncheon of the Boating Party
+3 The Card Players | Card Players
+3 Christina's World
+3 The Treachery of Images | Ceci n'est pas une pipe | This is not a pipe
+3 The Gleaners | Gleaners
+3 The Angelus | Angelus
+3 Ophelia
+3 The Lady of Shalott | Lady of Shalott
+3 The Nightmare
+3 Primavera
+3 Judith Slaying Holofernes
+3 The Tower of Babel | Tower of Babel
+3 Netherlandish Proverbs
+3 Hunters in the Snow
+3 The Swing
+3 Napoleon Crossing the Alps
+3 The Death of Marat | Death of Marat
+3 Washington Crossing the Delaware
+3 Composition with Red, Blue and Yellow | Composition with Red Blue and Yellow
+3 No. 5, 1948 | Number 5 | No 5 1948
+3 Blue Poles
+3 Portrait of Adele Bloch-Bauer I | Adele Bloch-Bauer | Woman in Gold | The Woman in Gold
+3 The Two Fridas | Two Fridas
+3 Self-Portrait with Thorn Necklace and Hummingbird
+3 Whaam!
+3 Dogs Playing Poker | A Friend in Need
+3 Salvator Mundi
+3 The Laughing Cavalier | Laughing Cavalier
+3 Flaming June
+3 The Blue Boy | Blue Boy
+3 The Milkmaid | Milkmaid
+3 View of Delft
+3 Shearing the Rams
+3 Golden Summer, Eaglemont | Golden Summer
+3 A Break Away! | A Break Away
+3 The Pioneer
+3 Ned Kelly | Kelly series
+3 Down on His Luck
+3 The Bathers | Bathers at Asnières | The Large Bathers
+3 Rain, Steam and Speed | Rain Steam and Speed
+3 Snow Storm | Hannibal Crossing the Alps | The Slave Ship
+3 The Isle of the Dead | Isle of the Dead
+3 Mr and Mrs Andrews
+3 Boulevard Montmartre
+3 The Basket of Apples
+3 The Dream
+3 The Sleeping Gypsy
+3 Tiger in a Tropical Storm | Surprised!
+3 The Old Guitarist | Old Guitarist
+3 Weeping Woman | The Weeping Woman
+3 Dora Maar au Chat
+3 Garçon à la pipe | Boy with a Pipe
+3 Nude Descending a Staircase
+3 Broadway Boogie Woogie
+3 The Dance | La Danse
+3 The Snail
+3 Black Square
+3 Composition VIII
+3 Ivan the Terrible and His Son Ivan | Ivan the Terrible and His Son
+3 Bacchus
+3 The Calling of Saint Matthew | Calling of St Matthew
+3 Medusa
+3 Lady with an Ermine
+3 Ginevra de' Benci
+3 The Virgin of the Rocks | Virgin of the Rocks
+3 Sistine Madonna
+3 The Anatomy Lesson of Dr. Nicolaes Tulp | The Anatomy Lesson
+3 The Jewish Bride
+3 Self-Portrait with Two Circles
+3 The Lacemaker
+3 The Hireling Shepherd
+3 The Light of the World
+3 Christ in the House of His Parents
+3 Beata Beatrix
+3 Proserpine
+3 The Sleep of Reason Produces Monsters
+3 The Clothed Maja | The Nude Maja | La Maja
+3 The Execution of Lady Jane Grey
+3 Portrait of Madame X | Madame X
+3 Carnation, Lily, Lily, Rose
+3 Gassed
+3 Shot Marilyns | Shot Sage Blue Marilyn
+3 Interchange
+6 Portrait of Dr. Gachet | Portrait of Dr Gachet | Dr Gachet :: Van Gogh painted his doctor in 1890. A century later it sold for 82.5 million dollars, the record at the time, and then vanished from view.
+x Painting | Portrait | Landscape | Still life | Self-portrait | Masterpiece | Picasso | Van Gogh | Monet | Da Vinci | Leonardo | Rembrandt | Vermeer :: A painter or kind of picture. Which painting?
+x David | The Thinker | Venus de Milo | Pietà | Pieta | Statue of Liberty :: A sculpture, not a painting.

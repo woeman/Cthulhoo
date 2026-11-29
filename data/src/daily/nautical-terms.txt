@@ -1,0 +1,114 @@
+id: nautical-terms
+text: Name a nautical word: part of a ship, or sailors' talk.
+category: language
+flavor: Port, starboard, and a few words not fit for polite company. The deep speaks fluent sailor.
+rules: Any word for part of a ship or boat, or any term sailors use, by its name.
+---
+1 Port
+1 Starboard
+1 Bow
+1 Stern
+1 Deck
+1 Mast
+1 Anchor
+1 Hull
+2 Keel
+2 Rudder
+2 Helm | Wheel | Tiller
+2+ Sail / Sails | Mainsail | Jib | Spinnaker
+2 Galley
+2 Cabin | Berth | Bunk
+2 Hatch
+2 Porthole
+2 Crow's nest
+2 Rigging
+2 Boom
+2 Bilge | Bilges
+2 Ahoy | Ahoy there
+2 Aye aye | Aye
+2 Avast | Avast ye
+2 Knot | Knots
+2 Fathom | Fathoms
+2 Nautical mile
+2 Mayday
+2 Man overboard
+2 Aft
+2 Fore | Forward
+2 Abaft
+2 Leeward | Windward | Lee
+2 Bulkhead
+2 Gangplank | Gangway
+2 Poop deck
+2 Forecastle | Fo'c'sle
+2 Quarterdeck
+2 Bowsprit
+2 Figurehead
+2 Yardarm | Yard
+2 Mizzen | Mizzenmast
+2 Foremast | Mainmast
+3 Capstan | Windlass
+3 Davit
+3 Bollard
+3 Cleat
+3 Halyard | Sheet | Line
+3 Bosun | Boatswain
+3 Coxswain | Cox
+3 Skipper | Captain
+3 First mate | Mate
+3 Deckhand | Swab | Swabbie
+3 Landlubber
+3 Shipshape
+3 Batten down the hatches
+3 Splice the mainbrace
+3 Walk the plank
+3~ Shiver me timbers :: More pirate film than real sailor, but the deep cannot resist.
+3 Davy Jones' locker | Davy Jones's locker | Davy Jones
+3 Scuttle | Scuttlebutt
+3 Bulwark
+3 Gunwale | Gunnel
+3 Transom
+3 Prow
+3 Stem
+3 Beam
+3 Draught | Draft
+3 Ballast
+3 Brig
+3 Hold | Cargo hold
+3 Head | The head
+3 Plimsoll line | Load line
+3 Sextant
+3 Compass | Binnacle
+3 Log | Logbook
+3 Ensign | Jolly Roger
+3+ Tack / Tacking | Jibe / Gybe
+3 Heave to
+3 Leeway
+3 Keelhaul
+3 Bilge rat
+3 Grog
+3 Hardtack
+3 Doldrums
+3 Dog watch | Watch
+3 Bells | Eight bells
+3 Squall
+3 Swell
+3 Wake
+3+ Flotsam | Jetsam | Lagan | Derelict
+3 Mooring | Moor
+3+ Dock | Quay | Wharf | Pier | Jetty
+3 Hawser
+3 Painter
+3 Fender
+3 Outrigger
+3+ Catamaran | Trimaran
+3 Dinghy | Tender
+4+ Lifeboat | Life raft | Life jacket
+4 Bight
+4 Spar
+4 Gaff
+4 Shroud | Shrouds | Stay | Stays
+4 Ratlines
+4 Belaying pin
+4 Topgallant | Royal
+6 Futtock shrouds | Futtocks :: Short iron rods or ropes running from the mast up to the edge of the fighting top. Sailors climbing past them hung almost upside down.
+x Ship | Boat | Sea | Ocean | Sailor | Pirate | Navy | Water :: Which word? The deep wants the sailor's term.

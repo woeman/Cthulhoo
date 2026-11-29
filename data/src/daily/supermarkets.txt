@@ -1,0 +1,58 @@
+id: supermarkets
+text: Name a supermarket chain.
+category: misc
+flavor: Fluorescent light, cold aisles, a trolley with one bad wheel. The deep does its weekly shop.
+rules: Any chain of supermarkets or grocery stores, past or present, anywhere in the world.
+---
+1 Woolworths | Woolies | Woolworth's | Woolworths Supermarkets | Woollies | Woolworth | Woolworths Metro | Countdown
+1 Coles | Coles Supermarkets | Coles Express | Coles Local | Coles Myer | G J Coles
+1 Aldi | ALDI | Aldi Sud | Aldi Nord | Aldi Süd
+1+ IGA | Independent Grocers / Independent Grocers of Australia | Supa IGA / IGA Xpress | Friendly Grocer | Foodland | IGA Plus Liquor
+1 Tesco | Tesco Extra | Tesco Express | Tesco Metro
+1 Walmart | Wal-Mart | Wal Mart | Walmart Supercenter | Asda | ASDA
+1 Costco | Costco Wholesale | Price Club
+2 Sainsbury's | Sainsburys | Sainsbury | J Sainsbury
+2 Lidl
+2 Harris Farm | Harris Farm Markets | Harris Farms
+2 Foodworks | FoodWorks | Food Works
+2 Drakes | Drakes Supermarkets | Drakes Supermarket
+2 Spar | SPAR | Eurospar | Interspar
+3+~ Kmart / K-Mart / K Mart | Target | Big W / BigW :: A department store, though the deep has bought milk there.
+2 Franklins | Franklins No Frills | No Frills | Franklin's
+2 Bi-Lo | BiLo | Bi Lo | BILO
+2 Jewel | Jewel Food Stores | Jewel Osco | Jewel-Osco
+4+ Kroger | Ralphs | Fred Meyer | Harris Teeter | Fry's | Smith's | King Soopers | Dillons
+2 Whole Foods | Whole Foods Market | Wholefoods
+2 Trader Joe's | Trader Joes | Trader Joe
+4+ Safeway | Albertsons | Vons | Shaw's | Acme | Jewel Osco Albertsons | Randalls | Tom Thumb | Pavilions
+2 Publix | Publix Super Markets
+2 Morrisons | Wm Morrisons | Morrison's | Morrisons Daily
+2 Waitrose | Waitrose & Partners | Waitrose and Partners | John Lewis
+2 Marks & Spencer | M&S | Marks and Spencer | M and S | Marks & Sparks | Marks
+2 Iceland | Iceland Foods
+2 Co-op | The Co-op | Coop | Co-operative | Cooperative | Co op | Co-op Food | Migros | Coop Switzerland
+2 Pak'nSave | Pak n Save | PaknSave | Pak N Save | Paknsave
+2 New World
+2 Four Square | 4 Square | Foursquare
+2 Carrefour | Carrefour Market | Carrefour Express
+4+ Auchan | Leclerc / E.Leclerc / E Leclerc | Intermarche / Intermarché | Casino | Monoprix | Franprix | Super U | Hyper U | Systeme U
+4+ Edeka | Rewe / REWE | Kaufland | Netto | Penny | Real | Norma | Tegut | Globus
+4+ Mercadona | Dia | Eroski | Alcampo | Consum | Hipercor | El Corte Ingles
+4+ Albert Heijn / AH | Jumbo | Plus | Dirk | Hoogvliet | Delhaize | Colruyt
+4+ Esselunga | Conad | Coop Italia | Pam | Despar | Eurospin | Penny Market
+3+ Loblaws / Loblaw | No Frills Canada | Sobeys | Metro | Real Canadian Superstore / Superstore | FreshCo | Save-On-Foods | Safeway Canada / IGA Canada
+3+ Woolworths South Africa | Pick n Pay / Pick 'n Pay | Checkers | Shoprite | Spar South Africa | Boxer | OK Foods | Game
+3+~ Seven Eleven / 7-Eleven / 7 Eleven | 7/11 | Lawson | FamilyMart / Family Mart | Circle K | Ministop | Am Pm / ampm | On the Run | OTR | Night Owl :: A corner shop, not quite a supermarket. Accepted all the same.
+4+ Aeon / AEON | Ito-Yokado / Ito Yokado | Seiyu | Life | Maruetsu | Summit | Gyomu Super | OK Store | Don Quijote | Donki / Don Don Donki
+4+ Fairprice / NTUC FairPrice / FairPrice | Cold Storage | Giant | Sheng Siong | Wellcome | ParknShop / Park n Shop | Lotte Mart / E-Mart / Emart | Homeplus | Big C | Tops | Lotus's | Tesco Lotus | Hypermart | Hero | Alfamart | Indomaret | Robinsons | SM Supermarket | Puregold | Reliance Fresh | DMart / D-Mart | Big Bazaar | More | Spencer's | Nature's Basket | Lulu / LuLu Hypermarket | Carrefour UAE | Spinneys | Choithrams | Panda | Danube | Tamimi
+4+ Food Lion | Giant Eagle | Hannaford | Stop & Shop / Stop and Shop | Wegmans | H-E-B / HEB | Meijer | Hy-Vee / Hy Vee | Winn-Dixie / Winn Dixie | ShopRite / Shop Rite | Price Chopper | Market Basket | Food 4 Less | WinCo | Sprouts | Aldi US | Lidl US | Save A Lot / Save-A-Lot | Grocery Outlet | Stater Bros | Raley's | Bashas | Smart & Final | Sam's Club / Sams Club | BJ's / BJs | Target supermarket | Dollar General / Family Dollar | Food City | Ingles | Weis | Schnucks | Dierbergs | Lowes Foods | Harris Teeter US | Fresh Market | The Fresh Market | Erewhon | Gelson's | Bristol Farms
+4+ Asda Living | Budgens | Londis | Nisa | Costcutter | Premier | One Stop | Booths | Farmfoods | Heron Foods | B&M | Home Bargains | Ocado | Spar UK | Dunnes / Dunnes Stores | SuperValu / Supervalu | Centra | Musgrave | Tesco Ireland
+3+ Romeo's / Romeos / Romeo's Foodland | Ritchies / Ritchies IGA | Supabarn | Spudshed / Spud Shed | Farmer Jack's / Farmer Jacks | Leo's / Leos Fine Food | Foodary | Fresh Provisions | Thomas Dux | About Life | Macro / Macro Wholefoods | Romeos Retail | Croydon | Campbells / Campbells Wholesale | Metcash | Supa Valu
+3+~ Amazon Fresh / Amazon Go | Ocado Retail | Instacart | Milkrun | Voly | Woolworths Online | Coles Online :: An online grocer. The deep has had it delivered.
+3+ Jack the Slasher | Purity | Safeway Australia | Foodtown | Dick Smith | Payless | Flemings | Shoeys | Cut Price | 4 Square Australia | Tuckerbag | Clancy's | Bilo Australia | Jack's | Jewel Australia | Half Case Warehouse | Pick 'n' Pay Australia | Action / Action Supermarkets | Food For Less / Food for Less | Festival | Halfway | Ritters | Moore's | Pacific Supermarket | Coles New World | New World Australia
+3+ Sabre | Sainsbury's Savacentre / Savacentre | Safeway UK | Somerfield | Kwik Save / Kwiksave | Gateway | Fine Fare | Presto | Hillards | Bejam | Liptons / Lipton's | International Stores | Victor Value | Wm Low | Mace | VG | Spar 1960s | Netto UK
+3+ A&P | A & P | Great Atlantic & Pacific Tea Company / Great Atlantic and Pacific | Grand Union | Pathmark | Winn-Dixie US | Kmart Supercenter / Super Kmart | Jitney Jungle | Bohack | Red Owl | Bi-Rite | Dominick's / Dominicks | Eagle Food Centers | Kash n' Karry / Kash n Karry
+6 Piggly Wiggly :: In 1916 Clarence Saunders opened Piggly Wiggly in Memphis, the first self-service grocery: shoppers took their own goods off the shelves. He patented it.
+6 King Kullen | Michael Cullen :: Michael Cullen's King Kullen opened in Queens in 1930 and is often called America's first true supermarket: pile it high, sell it cheap.
+x Supermarket | Grocery | Grocer | Shop | Store | Corner shop | Milk bar | Deli | Market | Greengrocer | Butcher | Bakery | Servo | Petrol station :: Which chain? The deep wants a name over the door.
+x Bunnings | Officeworks | JB Hi-Fi | JB Hifi | Harvey Norman | Myer | David Jones | Ikea | IKEA | Chemist Warehouse | Priceline | Dan Murphy's | Dan Murphys | BWS | Liquorland | Amazon :: A chain, but not one that sells your weekly groceries.

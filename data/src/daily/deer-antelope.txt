@@ -1,0 +1,72 @@
+id: deer-antelope
+text: Name a kind of deer or antelope.
+category: nature
+flavor: Antlers, horns and long legs built for running. The deep has seen a few swim, but never for long.
+rules: Any species of deer, antelope, gazelle or their close kin, by common name.
+---
+1 Reindeer | Caribou
+1 Red deer
+1 Moose | Elk
+1 Gazelle | Gazelles | Thomson's gazelle | Grant's gazelle
+1 Impala
+1 Fallow deer | Fallow
+2 Roe deer | Roe
+2 Wapiti | American elk
+2 White-tailed deer | Whitetail
+2 Mule deer
+2 Sika deer | Sika
+2 Muntjac | Barking deer
+2 Chital | Spotted deer | Axis deer
+2 Sambar | Sambar deer
+2 Rusa deer | Rusa
+2 Hog deer
+2 Water deer | Chinese water deer
+2 Musk deer
+2 Père David's deer | Pere David's deer | Milu
+2 Pudu
+2 Wildebeest | Gnu
+2 Springbok
+2 Oryx | Gemsbok | Arabian oryx | Scimitar oryx
+2 Kudu | Greater kudu | Lesser kudu
+2 Eland
+2~ Pronghorn | Pronghorn antelope :: The pronghorn is not a true antelope, but everyone calls it one. The deep does too.
+2 Gerenuk
+2 Dik-dik | Dik dik
+2 Duiker
+2 Bongo
+2 Nyala
+2 Sable antelope | Sable
+3 Roan antelope | Roan
+3 Hartebeest | Topi
+3 Addax
+3 Saiga
+3 Chamois
+3~ Ibex :: A wild goat rather than an antelope, but it leaps like one. The deep allows it.
+3 Blackbuck
+3 Nilgai | Blue bull
+3 Chinkara | Indian gazelle
+3 Klipspringer
+3 Steenbok
+3 Waterbuck
+3 Reedbuck
+3 Bushbuck
+3 Sitatunga
+3 Lechwe
+3 Puku
+3 Kob | Uganda kob
+3~ Okapi :: A giraffe's cousin, not an antelope, though it looks a bit like one. The deep allows it.
+3 Chevrotain | Mouse deer
+3 Brocket deer
+3 Marsh deer
+3 Huemul | Taruca
+3 Barasingha | Swamp deer
+3 Thamin | Eld's deer
+3 Tufted deer
+3 Takin
+3 Tibetan antelope | Chiru
+3 Goral | Serow
+3 Mountain goat
+3+~ Rudolph | Bambi :: A famous deer by name. The deep allows it.
+6 Irish elk | Giant deer | Megaloceros :: An Ice Age deer with antlers up to 3.6 m across, the largest of any deer. It died out about 7,700 years ago, in Siberia.
+x Deer | Antelope | Doe | Stag | Buck | Fawn | Hind | Antler | Antlers | Venison :: Which kind? The deep wants a name.
+x Kangaroo | Goat | Sheep | Horse | Giraffe | Camel | Llama :: A grazer, but not a deer or antelope.

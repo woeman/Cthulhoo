@@ -1,0 +1,77 @@
+id: basketball-players
+text: Name a famous basketball player.
+category: sport
+flavor: Slam dunks and buzzer-beaters. The deep is very tall, too, but it has never been drafted.
+rules: Any notable basketball player, past or present, from the NBA, WNBA, NBL or anywhere, by name or famous nickname.
+---
+1 Michael Jordan | Jordan | MJ | Air Jordan
+1 LeBron James | LeBron | King James
+1 Kobe Bryant | Kobe | Black Mamba
+1 Shaquille O'Neal | Shaq | Shaquille
+1 Stephen Curry | Steph Curry | Curry
+2 Magic Johnson | Magic | Earvin Johnson
+2 Larry Bird | Bird
+2 Kareem Abdul-Jabbar | Kareem | Lew Alcindor
+2 Wilt Chamberlain | Wilt | Chamberlain
+2 Bill Russell | Russell
+2 Tim Duncan | Duncan
+2 Kevin Durant | Durant | KD
+2 Giannis Antetokounmpo | Giannis | Greek Freak
+2 Nikola Jokić | Nikola Jokic | Jokic | Joker
+2 Luka Dončić | Luka Doncic | Luka | Doncic
+2 Dennis Rodman | Rodman | The Worm
+2 Scottie Pippen | Pippen
+2 Allen Iverson | Iverson | AI | The Answer
+2 Dirk Nowitzki | Dirk
+2 Hakeem Olajuwon | Hakeem | The Dream
+2 Patrick Ewing | Ewing
+2 Charles Barkley | Barkley | Sir Charles
+2 Karl Malone | The Mailman
+2 John Stockton | Stockton
+2 Kevin Garnett | KG
+2 Dwyane Wade | Wade
+2 Yao Ming | Yao
+2 Victor Wembanyama | Wembanyama | Wemby
+2 James Harden | Harden
+2 Kawhi Leonard | Kawhi
+2 Jayson Tatum | Tatum
+2 Joel Embiid | Embiid
+2 Anthony Davis
+2 Kyrie Irving | Kyrie
+2 Damian Lillard | Dame
+2 Ja Morant
+2 Russell Westbrook | Westbrook
+2 Chris Paul | CP3
+2 Klay Thompson | Klay
+3 Draymond Green | Draymond
+3 Carmelo Anthony | Melo
+3 Vince Carter | Tracy McGrady | T-Mac
+3+ Paul Pierce | Ray Allen | Reggie Miller
+3 Steve Nash | Nash
+3 Jason Kidd | Kidd
+3 Pau Gasol | Marc Gasol | Gasol
+3+ Tony Parker | Manu Ginóbili | Manu Ginobili
+3+ Jerry West | Elgin Baylor | Oscar Robertson / Big O
+3 Julius Erving | Dr J
+3+ Moses Malone | Bob Cousy | George Mikan | Pete Maravich / Pistol Pete | Isiah Thomas
+3+ Grant Hill | Penny Hardaway | Muggsy Bogues | Spud Webb | Gheorghe Mureșan
+3+ Derrick Rose | Blake Griffin | Dwight Howard | Chris Bosh
+3 Shai Gilgeous-Alexander | SGA | Anthony Edwards | Ant
+3 Zion Williamson | Zion
+3+ Caitlin Clark | A'ja Wilson | Diana Taurasi | Sue Bird | Candace Parker | Lisa Leslie | Sheryl Swoopes | Breanna Stewart | Maya Moore
+3 Lauren Jackson | LJ
+3 Patty Mills
+3 Andrew Bogut | Bogut
+3 Ben Simmons | Simmons
+3 Luc Longley | Longley
+3 Joe Ingles | Ingles
+3 Josh Giddey | Giddey
+3 Andrew Gaze | Gaze
+3 Matthew Dellavedova | Delly
+3+ Dyson Daniels | Jock Landale | Josh Green | Dante Exum | Thon Maker
+4 Liz Cambage | Cambage
+4 Steven Adams | Adams
+4+ Phil Gordon | Ian Davies | Leroy Loggins | Mark Bradtke | Shane Heal | Chris Anstey
+4+~ Harlem Globetrotters | Meadowlark Lemon | Curly Neal :: A team of showmen. The deep allows them.
+6 Manute Bol | Bol :: At 2.31 m one of the tallest men to play in the NBA. Born in South Sudan, he gave most of his earnings to causes back home.
+x Basketball | NBA | Player | Lakers | Bulls | Celtics | Warriors | Hoop :: A team or the game. Which player?

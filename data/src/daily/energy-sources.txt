@@ -1,0 +1,61 @@
+id: energy-sources
+text: Name a source of energy.
+category: science
+flavor: Coal, sun, wind and atoms split in half. The deep still runs on the oldest one: pressure and darkness.
+rules: Any fuel or source used to make power or heat, renewable or not.
+---
+1 Solar | Solar power | Solar energy | Sun | Sunlight | Solar panels
+1 Wind | Wind power | Wind energy | Wind turbines | Wind farm
+1 Coal
+1 Nuclear | Nuclear power | Nuclear energy | Nuclear fission | Fission | Uranium
+1 Oil | Petroleum | Crude oil | Petrol | Gasoline | Diesel
+1 Gas | Natural gas | LNG | Methane
+1 Hydro | Hydroelectric | Hydroelectricity | Hydropower | Water | Dams | Hydro power
+2 Geothermal | Geothermal energy | Geothermal power
+2 Tidal | Tidal power | Tidal energy | Tides
+2 Wave | Wave power | Wave energy | Waves
+2 Biomass | Biofuel | Biofuels | Bioenergy
+2 Wood | Firewood | Timber | Logs
+2 Hydrogen | Green hydrogen | Fuel cell | Hydrogen fuel cell
+2 Nuclear fusion | Fusion
+2 Ethanol | Bioethanol
+2 Biodiesel
+2 Biogas
+2 Batteries | Battery
+2 Food | Calories
+2 Kerosene | Paraffin | Jet fuel
+2 LPG | Propane | Butane | Autogas
+2 Charcoal
+2 Peat
+2 Muscle power | Human power | Pedal power | Elbow grease
+2 Animal power | Horses | Oxen
+2 Coal seam gas | Fracking | Shale gas | Coal seam
+2 Oil sands | Tar sands | Shale oil
+3 Thorium
+3 Plutonium
+3 Lignite | Brown coal
+3 Anthracite | Black coal | Coke
+3 Dung | Cow dung | Manure
+3 Tallow
+3 Landfill gas
+3 Waste-to-energy | Rubbish | Garbage | Incineration
+3 Ocean thermal energy | OTEC
+3 Osmotic power | Blue energy | Salinity gradient
+3 Pumped hydro | Snowy 2.0
+3 Concentrated solar | Solar thermal | CSP
+3 Solar hot water
+3 Heat pump
+3 Static electricity
+3 Lightning
+3 Compressed air
+3 Flywheel
+3~ Dark energy :: A cosmic mystery, not something we can plug into. The deep lets you dream.
+3~ Hamster wheel :: Small, furry and unreliable. The deep allows it.
+3 Piezoelectricity | Piezoelectric
+3 Radioisotope | RTG | Radioisotope thermoelectric generator
+3 Methane hydrate | Fire ice
+3 Algae fuel | Algae
+3 Bagasse | Sugar cane
+3 Ammonia
+6 Whale oil | Sperm oil | Spermaceti :: Oil from whales lit the lamps of the 1800s and sent whalers to every ocean. The deep remembers what it cost the whales.
+x Energy | Power | Electricity | Fuel | Power station | Power plant | Grid | Renewable | Renewables | Fossil fuel | Fossil fuels :: Which source? The deep wants a name.

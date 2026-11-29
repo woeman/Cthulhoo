@@ -1,0 +1,29 @@
+id: chinese-dynasties
+text: Name a Chinese dynasty.
+category: history
+flavor: Mandates of heaven given and taken away. The deep keeps the jade seals of every one.
+rules: Any dynasty or era of imperial China, from legend to the Qing, by its usual name.
+---
+1 Ming | Ming dynasty | Ming Dynasty
+1 Qing | Qing dynasty | Ching | Ch'ing | Manchu | Manchu dynasty | Ching dynasty
+1 Han | Han dynasty
+1 Tang | Tang dynasty | T'ang
+1 Song | Song dynasty | Sung | Sung dynasty
+1 Qin | Qin dynasty | Chin | Ch'in | Qin Shi Huang
+2 Yuan | Yuan dynasty | Mongol dynasty | Kublai Khan
+2 Zhou | Zhou dynasty | Chou | Chou dynasty | Western Zhou | Eastern Zhou
+2 Shang | Shang dynasty | Yin
+2 Xia | Xia dynasty | Hsia
+2 Sui | Sui dynasty
+2 Jin | Jin dynasty | Western Jin | Eastern Jin | Chin dynasty
+2+ Northern Song | Southern Song
+2+ Western Han / Former Han | Eastern Han / Later Han
+2+ Three Kingdoms / Three Kingdoms period | Wei / Cao Wei | Shu / Shu Han | Wu / Eastern Wu
+2+ Warring States / Warring States period | Spring and Autumn / Spring and Autumn period
+2~ Republic of China | ROC | People's Republic | PRC | Communist China :: No dynasty, though some say otherwise. The deep lets it pass.
+3+ Liao / Khitan | Jurchen Jin / Later Jin | Western Xia / Tangut | Xin / Xin dynasty / Wang Mang | Northern Wei / Tuoba Wei | Eastern Wei | Western Wei | Northern Qi | Northern Zhou | Liu Song | Southern Qi | Liang / Liang dynasty | Chen / Chen dynasty | Five Dynasties / Five Dynasties and Ten Kingdoms | Later Liang | Later Tang | Later Jin | Later Han | Later Zhou | Wu Zhou / Zhou of Wu Zetian | Shun | Southern Ming | Northern and Southern dynasties / Six Dynasties | Sixteen Kingdoms
+3+ Nanzhao | Dali | Southern Tang | Wuyue | Former Shu | Later Shu | Min | Southern Han | Chu | Jingnan | Northern Han | Former Qin | Later Qin | Western Qin | Cheng Han | Northern Liang | Western Liang | Former Yan | Later Yan | Han Zhao | Later Zhao | Dai
+6 Hongxian | Empire of China 1915 | Yuan Shikai :: In 1915 the president Yuan Shikai declared himself emperor of a new dynasty, Hongxian. It lasted 83 days.
+6 Taiping Heavenly Kingdom | Taiping | Heavenly Kingdom :: Hong Xiuquan, who believed himself Jesus' younger brother, ruled much of southern China from Nanjing (1851 to 1864) in a war that killed some 20 million.
+x Dynasty | Emperor | Empire | China | Chinese | Chinese empire | Mandate of Heaven | Imperial China :: Which dynasty? The deep wants it by name.
+x Joseon | Goryeo | Tokugawa | Edo | Meiji | Mughal | Nguyen | Ly dynasty | Tran dynasty | Habsburg | Tudor | Romanov :: A dynasty, but not a Chinese one.

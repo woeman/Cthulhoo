@@ -112,9 +112,11 @@ function parseSource(path, packId) {
   for (const raw of body.split("\n")) {
     const line = raw.trim();
     if (!line || line.startsWith("#")) continue;
-    const m = line.match(/^([1-6]|[x!-])([*+]?)\s+(.*)$/);
+    const m = line.match(/^([1-6]|[x!-])([*+]?)(~?)\s+(.*)$/);
     if (!m) throw new Error(`${path}: cannot read line "${line}"`);
-    const [, kind, star, restOfLine] = m;
+    const [, kind, star, tilde, restOfLine] = m;
+    // "~" after the tier: the text after "::" is a lenient line for every spelling, not lore.
+    if (tilde && !/^[1-6]$/.test(kind)) throw new Error(`${path}: "~" belongs on an answer line`);
     const [namesPart, extra] = restOfLine.split(/\s+::\s+/);
     const names = namesPart.split(/\s+\|\s+/).map((s) => s.trim()).filter(Boolean);
     if (kind === "-") decoys.push(...names);
@@ -126,16 +128,21 @@ function parseSource(path, packId) {
       traps.push(t);
     } else if (star === "+") {
       // "5+ A | B | C": a run of separate answers of one tier, each its own name.
-      names.forEach((name, i) => {
+      // Within such a run, "Name / Other spelling" gives one answer its own spellings.
+      names.forEach((entry, i) => {
+        const [name, ...own] = entry.split(/\s+\/\s+/).map((s) => s.trim()).filter(Boolean);
         const a = { answer: name, tier: Number(kind) };
-        if (extra && i === 0) a.lore = extra.trim();
+        if (own.length) a.aliases = own;
+        if (extra && tilde) a.lenient = [{ line: extra.trim() }];
+        else if (extra && i === 0) a.lore = extra.trim();
         answers.push(a);
       });
     } else {
       const a = { answer: names[0] };
       if (names.length > 1) a.aliases = names.slice(1);
       a.tier = Number(kind);
-      if (extra) a.lore = extra.trim();
+      if (extra && tilde) a.lenient = [{ line: extra.trim() }];
+      else if (extra) a.lore = extra.trim();
       if (star) a.openSecret = true;
       answers.push(a);
     }
@@ -288,6 +295,20 @@ if (existsSync(easyDir)) {
   if (prompts.length) {
     writeFileSync(join(root, "data", "easy.json"), JSON.stringify({ prompts }) + "\n");
     console.log(`easy daily questions: ${prompts.length} prompts, ${prompts.reduce((n, q) => n + q.answers.length, 0)} answers`);
+  }
+}
+
+// ---------------------------------------------------- more daily file ----
+// More Classic daily questions, written in the same plain-text format in
+// data/src/daily/*.txt (each names its own category), are built into
+// data/daily-more.json. Unlike the easy file they are planned into Classic
+// dives like any question in data/<category>.json.
+const moreDir = join(root, "data", "src", "daily");
+if (existsSync(moreDir)) {
+  const prompts = readdirSync(moreDir).filter((f) => f.endsWith(".txt")).sort().map((f) => buildPrompt(join(moreDir, f), null));
+  if (prompts.length) {
+    writeFileSync(join(root, "data", "daily-more.json"), JSON.stringify({ prompts }) + "\n");
+    console.log(`more daily questions: ${prompts.length} prompts, ${prompts.reduce((n, q) => n + q.answers.length, 0)} answers`);
   }
 }
 

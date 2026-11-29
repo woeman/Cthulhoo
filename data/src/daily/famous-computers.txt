@@ -1,0 +1,77 @@
+id: famous-computers
+text: Name a famous computer, real or fictional.
+category: science
+flavor: Room-sized brains, beige boxes and voices that won't open the pod bay doors. The deep runs on older hardware.
+rules: Any famous computer, computer model or AI from history, fiction or film, by its name.
+---
+1 HAL 9000 | HAL | Hal
+1 Apple Macintosh | Macintosh | Mac | Apple Mac
+1 iMac
+1 ENIAC
+1 Deep Blue
+2 Commodore 64 | C64 | Commodore
+2 ZX Spectrum | Spectrum | Sinclair Spectrum
+2 Apple II | Apple 2 | Apple I | Apple 1
+2 IBM PC | IBM Personal Computer
+2 Colossus
+2+~ Enigma machine | Enigma :: A cipher machine rather than a computer, but the deep allows it.
+2 Bombe | Turing's Bombe | Christopher
+2 Watson | IBM Watson
+2 AlphaGo | AlphaZero | DeepMind
+2 Skynet
+2 Deep Thought
+2 Mother | MU-TH-UR 6000
+2 JARVIS | Jarvis | FRIDAY
+2+~ Siri | Alexa | Cortana :: A digital assistant, not quite a computer. The deep listens anyway.
+2+~ ChatGPT | Claude | Gemini :: An AI program rather than a machine. The deep lets it in.
+2 MacBook | MacBook Air | MacBook Pro | PowerBook | iBook
+2 Amiga | Commodore Amiga
+2 Atari ST | Atari 800 | Atari
+2 BBC Micro
+2 Raspberry Pi
+2 Cray-1 | Cray
+2 UNIVAC | UNIVAC I
+2 Analytical Engine | Difference Engine | Babbage's engine
+2+~ Antikythera mechanism | Antikythera :: An ancient Greek gear machine for the heavens, perhaps the first computer. The deep found it in a shipwreck.
+2 Z3 | Zuse Z3
+2 Manchester Baby | Baby | SSEM
+2 EDSAC
+2 CSIRAC
+2 Apollo Guidance Computer | AGC
+2 Lisa | Apple Lisa
+3 NeXT | NeXTcube
+3 Osborne 1
+3 TRS-80 | Tandy
+3 Microbee
+3 Dick Smith VZ200 | VZ200
+3 Amstrad CPC | Amstrad
+3 MSX
+3 ThinkPad
+3 Chromebook
+3 Surface | Microsoft Surface
+3+~ Dell | Compaq | HP :: A maker rather than one computer. The deep lets it in.
+3+ Fugaku | Frontier | Summit | El Capitan
+3 Joshua | WOPR
+3 KITT | K.I.T.T.
+3 Holly
+3 Zen | Orac
+3 Ultron
+3 Samaritan
+3 Wintermute
+3 Multivac
+3~ Marvin :: The Paranoid Android, more robot than computer. The deep, too, is depressed.
+3 Master Control Program | MCP
+3 GLaDOS
+3 SHODAN
+3 Cerebro
+3 Brainiac
+3 VIKI
+3 Ava
+3 Samantha
+3 TARS | CASE
+3 Ziggy
+3 Max Headroom
+3 Gerty | GERTY
+6 Mechanical Turk | The Turk :: A chess-playing machine that toured Europe from 1770, beating Napoleon. A human chess master was hiding inside it.
+x Computer | PC | Laptop | Desktop | Tablet | Phone | Smartphone | Robot | Calculator | AI :: Which computer? The deep wants a name.
+x Windows | Linux | macOS | Google | Microsoft | Apple | Intel | Nvidia :: A software or company name, not a computer.

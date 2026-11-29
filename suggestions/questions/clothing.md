@@ -1,0 +1,540 @@
+# Name an item of clothing.
+
+Question id: `clothing` · category: misc · source: `data/easy.json`
+
+Rules: Any garment worn on the body, including underwear, outerwear, footwear and things worn on the head or hands. Jewellery, bags and fabrics don't count.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (501 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (11)
+
+- Shirt — T-shirt | Tee | Tee shirt | Top | Polo shirt | Polo | Button-up | Dress shirt | Business shirt | Long sleeve | Crop top | Tops | Shirts | Flannelette shirt | Flanno | Flannie | Henley | Rugby top | Footy jumper | Jersey | Guernsey | Tunic | Camisole | Cami | Halter top | Tube top | Boob tube | Rashie | Rash vest | Rash shirt
+- Pants — Trousers | Pant | Trouser | Slacks | Chinos | Trackies | Tracksuit pants | Trackpants | Trackie dacks | Daks | Dacks | Strides | Cargo pants | Cargos | Sweatpants | Cords | Corduroys | Khakis | Bell bottoms | Flares | Dungarees | Britches | Breeches | Jodhpurs | Capris | Culottes | Harem pants | Palazzo pants | Long pants
+- Socks — Sock | Ankle socks | Long socks | Sox | Footy socks | Stockings | Pantyhose | Hosiery | Knee socks | Bed socks | Explorer socks
+- Shoes — Shoe | Sneakers | Runners | Joggers | Trainers | Heels | High heels | Slippers | Footwear | Loafers | Flats | School shoes | Sandshoes | Crocs | Stilettos | Pumps | Brogues | Clogs | Moccasins | Kicks | Trainer | Sports shoes | Athletic shoes | Training shoes | Sneaks | Cross trainers | House shoes | Carpet slippers | Slipper | Slipers | High-heeled shoes | Stiletto heels | Stilletos | Stiletto shoes | Loafer shoes | Slip-on loafers | Brogue shoes | Full brogues | Semi-brogues | Longwings | Plimsolls | Plimsoles | Gym shoes | Gym pumps | Daps | Sannies | Gutties | Tackies | Takkies | Canvas shoes | PT shoes | Sabots | Klompen | Clog shoes | Klompen clogs | Dutch clogs | Wooden shoes | Wooden clogs | Croc | Mocassins | Mocs | Moccasin shoes | Ballet flats | Ballet pumps | Ballerinas | Ballerina flats | Dolly shoes | Bellies
+- Jumper — Sweater | Pullover | Sweatshirt | Windcheater | Sloppy joe | Jumpers | Fleece | Polar fleece | Knit | Woolly jumper | Skivvy | Turtleneck | Polo neck | Roll neck | Sweater vest | Crew neck | Bunnyhug
+- Jacket — Jackets | Blazer | Parka | Puffer jacket | Puffer | Anorak | Windbreaker | Bomber jacket | Denim jacket | Leather jacket | Mac | Mackintosh | Duffle coat | Duffel coat | Peacoat | Driza-Bone | Oilskin | Poncho | Cape | Cloak | Suit jacket | Sport coat | Spray jacket | Rain jacket | Greatcoat | Down jacket | Gilet | Body warmer | Bolero | Shrug | Shawl | Wrap | Pashmina | Stole
+- Dress — Frock | Dresses | Sundress | Gown | Ball gown | Evening gown | Wedding dress | Maxi dress | Mini dress | Cocktail dress | Pinafore | School dress | Shift dress | Little black dress | LBD | Muumuu | Kaftan | Caftan | Smock | Formal dress | Party dress
+- Hat — Hats | Bucket hat | Sun hat | Akubra | Beret | Bonnet | Fedora | Top hat | Bowler | Visor | Sombrero | Cowboy hat | Slouch hat | Trilby | Flat cap | Toque | Tuque | Balaclava | Headband | Bandana | Bandanna | Turban | Hijab | Headscarf | Veil | Hood | Legionnaire hat | Broad-brimmed hat | Panama hat | Boater | Fascinator | Tiara | Crown | Kippah | Yarmulke | Fez | Topper | Silk hat | Topper hat | Magician's hat | Chimney pot hat | Stetson | Ten-gallon hat | Stetson hat | Cowboy | Western hat | Cattleman hat | Rodeo hat | Bowler hat | Derby | Derby hat | Billycock | Billycock hat | Bombin | Fedora hat | Indiana Jones hat | Beret hat | Basque beret | Txapela | Boina | Green beret | Red beret | Military beret | Beray | Baray | Mariachi hat | Sombrero hat | Mexican hat | Charro hat | Trilby hat | Fisherman's hat | Bucket | Gilligan hat | Fishing hat | Terry towelling hat | Towelling hat | Bob hat | Ivy cap | Cloth cap | Driving cap | Scally cap | Flat | Golf cap | Duckbill cap | Paddy cap | Ascot cap | Cheese cutter | Tweed cap | Panama | Montecristi hat | Jipijapa | Toquilla hat | Toquilla straw hat | Straw boater | Skimmer | Boater hat | Straw boater hat | Skimmer hat | Canotier | Tarboosh | Tarboosh hat | Tarbush | Fezzes | Fezes | Fezz | Dastar | Pagri | Pagdi | Turban hat | Dastar hat | Pagri hat | Pagdi hat | Puggaree | Pugree | Dastaar | Sun visor | Visor hat | Sun visor hat | Eyeshade | Green eyeshade | Dealer's visor | Golf visor | Tennis visor | Ski mask | Balaclava hat | Ski mask hat | Bonnet hat | Easter bonnet | Baby bonnet | Satin bonnet | Hair bonnet | Sleep bonnet | Easter hat | Chef's hat | Toque blanche | Chef hat | Toque hat | Toque blanche hat | Chef's | Cook's hat | Chef's toque | Fascinator hat | Hatinator | Beach hat | Garden hat | Crown hat | King's crown | Queen's crown | Royal crown | Imperial crown | Kipa | Kippa | Yamaka | Kippot | Kippah hat | Yarmulke hat | Kipa hat | Kippa hat | Yamaka hat | Kippot hat | Yarmulka | Yarmulkah | Tiara hat | Babushka | Headscarf hat | Babushka hat | Kerchief | Headkerchief | Hijab hat | Hejab | Tudung | Bandana hat | Bandanna hat | Veil hat | Bridal veil | Wedding veil | Cowl | Hood hat | Cowl hat | Hairband | Sweatband | Headband hat | Hairband hat | Sweatband hat | Alice band | Floppy hat | Floppy sun hat | Wide-brimmed hat | Wide brim hat | Broad brim | Broad brim hat | Akubra hat | Akoobra | Crocodile Dundee hat | Croc Dundee hat | Stockman's hat | Stockman hat | Drover's hat | Digger hat | Legionnaire cap | Legionnaires hat | Legionnaires cap | Flap hat | Hat with flap | Neck flap hat
+- Jeans — Denim | Denims | Skinny jeans | Jean
+- Hoodie — Hoody | Hooded jumper
+- Coat — Raincoat | Overcoat | Trench coat | Winter coat
+
+### Tier 2: common (18)
+
+- Blouse
+- Singlet — Tank top | Muscle top | Wifebeater
+- Leggings — Tights | Jeggings | Yoga pants
+- Boots — Boot | Ugg boots | Uggs | Gumboots | Wellies | Blundstones | Blunnies | Work boots | Steel caps | RM Williams | Wellington boots | Welly | Wellingtons | Rain boots | Rubber boots | Welly boots | Wellie boots | Galosh boots | Muck boots | Safety boots | Steel-toe boots | Rigger boots | Steel-toecap boots | Toetectors | Steelies | Work shoes | Steel-capped boots | Ugg | Ugh boots | Sheepskin boots
+- Thongs — Flip flops | Sandals | Sandal | Slides | Pluggers | Jandals | Double pluggers | Chappals | Chappal | Sandles | Hawaii chappals | Chanclas | Thong sandals | Rubber slippers | Hawaii slippers | Bathroom slippers | Rubber chappals | Slippahs | Tsinelas | Japanese slippers | Slops | Sliders | Pool slides | Slide sandals | Sliders sandals
+- Cardigan — Cardy | Cardie
+- Beanie — Beany | Woolly hat | Wooly hat | Knit cap | Watch cap | Toboggan | Stocking cap | Ski hat | Knit hat | Winter hat | Beanie hat | Tuque hat | Toboggan hat | Wool hat | Woollen hat | Ski cap | Sock hat | Slouchy beanie | Knitted hat | Bobble beanie | Bini | Beeny | Touque | Fisherman beanie
+- Cap — Baseball cap | Snapback | Trucker cap | Ball cap | Fitted cap | Baseball | Dad hat | Dad cap | Strapback | Five-panel cap | Six-panel cap | Fitted hat | Baseball hat | Trucker hat | Trucker | Snapback cap | Snapback hat
+- Shorts — Short | Boardshorts | Boardies | Footy shorts | Stubbies | Bike shorts | Bermuda shorts | Hot pants | Cargo shorts | Short shorts | Jorts | Skort | Bike pants | Ruggers | Cut-offs
+- Skirt — Skirts | Mini skirt | Maxi skirt | Pencil skirt | Kilt | Tutu | Sarong | Pleated skirt | A-line skirt | Petticoat | Lavalava | Sulu | Pareo | Wrap skirt | Grass skirt | Hula skirt | Poodle skirt
+- Underpants — Undies | Underwear | Jocks | Knickers | Boxers | Briefs | Panties | Boxer shorts | Reg Grundies | Grundies | Y-fronts | Trunks | G-string | Thong | Bloomers | Long johns | Thermals | Thermal underwear | Smalls | Unmentionables | Drawers | Jockstrap | Nappy | Diaper | Boxer briefs | Underdaks | Scungies | Bum shorts | Tighty whities
+- Bra — Brassiere | Bras | Sports bra | Bralette | Corset | Bustier | Bodice | Girdle | Lingerie | Slip | Negligee | Teddy | Bodysuit | Leotard | Unitard | Shapewear | Spanx | Basque | Chemise
+- Scarf — Scarves | Scarfs | Neck warmer | Muffler | Neckerchief | Cravat | Snood | Buff | Snood hat
+- Gloves — Glove | Mittens | Mitts | Mitten | Gauntlets | Fingerless gloves
+- Tie — Necktie | Bow tie | Bolo tie | School tie | Dicky bow
+- Belt — Belts | Braces | Suspenders | Sash | Cummerbund | Garter | Garters
+- Swimmers — Bathers | Togs | Cossie | Cozzie | Swimsuit | Swimming costume | Bikini | Budgie smugglers | Speedos | Speedo | Swimwear | One-piece | Swim trunks | Swimming trunks | Wetsuit | Tankini | Burkini | Bathing suit | Cossies | Swimming togs | Sluggos | Dick togs | DTs | Stinger suit
+- Pyjamas — Pajamas | PJs | Jammies | Nightie | Nightgown | Nightdress | Dressing gown | Bathrobe | Robe | Onesie | Nightshirt | Housecoat | Oodie | Sleepwear | Jim-jams | Jarmies | Nightwear | Snuggie | Peignoir
+
+### Tier 3: known to fans (3)
+
+- Vest — Waistcoat
+- Helmet — Bike helmet | Hard hat | Safety helmet | Hard | Miner's helmet | Miner's hat | Construction hat | Builder's hat | Safety hat | Crash helmet | Motorcycle helmet | Bicycle helmet | Football helmet | Combat helmet | Army helmet | Military helmet | Ski helmet | Riding helmet | Batting helmet | Hockey helmet | Cycling helmet | Climbing helmet | Racing helmet | Helm | Stackhat | Cricket helmet | Welding helmet
+- Suit — Tuxedo | Tux | Dinner suit | Three-piece suit | Business suit | Tracksuit | Pantsuit | Trouser suit | Jumpsuit | Overalls | Boiler suit | Coveralls | Romper | Playsuit | Uniform | School uniform | Hi-vis | High-vis | Hi-vis vest | Apron | Lab coat | Scrubs | Morning suit | Tails | Tailcoat | Dinner jacket | Zoot suit | Shell suit | Catsuit | Growsuit | Bib | Costume | Wondersuit | Bonds
+
+### Tier 4: obscure (221)
+
+- Kimono
+- Sari
+- Saree
+- Kilt and sporran
+- Sporran
+- Lederhosen
+- Dirndl
+- Cheongsam
+- Qipao
+- Hanbok
+- Ao dai
+- Salwar kameez
+- Shalwar kameez
+- Kurta
+- Lehenga
+- Dhoti
+- Lungi
+- Sherwani
+- Dashiki
+- Kente
+- Boubou
+- Djellaba
+- Thobe
+- Thawb
+- Abaya
+- Burqa — Burka | Burqa hat | Burka hat | Burkha
+- Niqab — Niqab hat
+- Chador
+- Keffiyeh — Kufiya | Shemagh | Ghutra | Keffiyeh hat | Kufiya hat | Shemagh hat | Ghutra hat | Kaffiyeh | Kafiya | Keffiya | Shemag | Hattah
+- Agal — Igal | Egal
+- Toga
+- Tabard
+- Doublet
+- Hose
+- Codpiece
+- Ruff
+- Jerkin
+- Farthingale
+- Crinoline
+- Bustle
+- Pantaloons
+- Knickerbockers
+- Plus fours
+- Spats
+- Gaiters
+- Puttees
+- Chaps
+- Leg warmers
+- Arm warmers
+- Sleeves
+- Cuffs
+- Collar
+- Dickey
+- Epaulettes
+- Serape
+- Huipil
+- Guayabera
+- Barong
+- Barong Tagalog
+- Terno
+- Yukata
+- Hakama
+- Obi
+- Happi
+- Jinbei
+- Tabi — Jika-tabi | Tabi boots | Split-toe boots | Tabi shoes
+- Geta
+- Zori — Zoris
+- Hanfu
+- Mao suit
+- Tangzhuang
+- Deel
+- Chuba
+- Gho
+- Kira
+- Longyi
+- Sampot
+- Sinh
+- Baju kurung
+- Kebaya
+- Batik shirt
+- Songkok — Peci | Kopiah
+- Tais
+- Ta'ovala
+- Puletasi
+- Possum skin cloak
+- Korowai
+- Piupiu
+- Amauti
+- Mukluks — Mukluk | Mukluk boots
+- Kamik — Kamiks
+- Gákti
+- Bunad
+- Folk costume
+- Cassock
+- Surplice
+- Chasuble
+- Mitre — Miter | Pope hat | Bishop's hat | Mitre hat | Miter hat | Bishop's mitre
+- Habit
+- Wimple — Wimple hat | Nun's headdress | Nun's wimple
+- Vestments
+- Alb
+- Tallit
+- Kittel
+- Ihram
+- Robes
+- Academic gown
+- Mortarboard — Graduation cap | Square cap | Trencher | Mortarboard hat | Trencher hat | Academic cap | Cap and gown
+- Wig
+- Judge's wig
+- Armour
+- Chainmail
+- Breastplate
+- Gauntlet
+- Greaves
+- Loincloth
+- Fig leaf
+- Straitjacket
+- Hospital gown
+- Garter belt
+- Fishnets
+- Nipple tassels
+- Pasties
+- Merkin
+- Bobble hat — Pom-pom hat | Bobble | Pom pom beanie
+- Deerstalker — Sherlock Holmes hat | Deerstalker hat | Sherlock hat
+- Stovepipe hat — Stovepipe | Lincoln hat | Abe Lincoln hat
+- Pork pie hat — Porkpie
+- Tam o' shanter — Tam | Tammy | Tam o' shanter hat | Tammy hat
+- Pith helmet — Sola topee | Topee | Sun helmet | Safari helmet | Topi | Sola topee hat | Topee hat | Topi hat | Pith
+- Busby — Busby hat
+- Bearskin — Bearskin hat
+- Witch's hat — Witch hat | Witch's | Witches' hat
+- Wizard hat — Wizard's hat | Wizard
+- Party hat — Party | Birthday hat | Cone hat | Party cone
+- Dunce cap — Dunce's cap | Dunce hat | Dunce
+- Sailor hat — Sailor's hat | Dixie cup hat | Sailor | Sailor cap | Navy hat | Gob hat | Dixie cup
+- Tricorne — Tricorn | Three-cornered hat | Pirate hat | Tricorne hat | Tricorn hat
+- Santa hat — Father Christmas hat | Christmas hat | Santa | Santa Claus hat | Santa cap
+- Straw hat — Straw | Raffia hat | Straw sun hat
+- Fur hat — Mink hat | Fur cap | Fox fur hat
+- Conical hat — Rice hat | Non la | Asian conical hat | Non la hat | Conical | Vietnamese hat | Paddy hat | Rice paddy hat | Bamboo hat | Douli
+- Bicorne — Bicorn | Napoleon hat | Cocked hat | Bicorne hat | Bicorn hat | Admiral's hat | Chapeau bras | Admiral hat
+- Cloche — Cloche hat | Flapper hat | Bell hat
+- Ushanka — Trapper hat | Russian hat | Bomber hat | Aviator hat | Ushanka hat | Shapka
+- Homburg — Homburg hat | Eden hat
+- Skullcap
+- Pillbox hat — Pillbox
+- Bush hat — Boonie hat | Boonie | Safari hat | Outback hat | Bushman's hat | Giggle hat | Booney hat
+- Sou'wester — Southwester | Sou'wester hat | Southwester hat | Rain hat | Oilskin hat
+- Newsboy cap — Baker boy cap | Gatsby cap | Newsboy | Cabbie hat | Cabbie cap | Paperboy hat | Applejack cap | Eight-panel cap | Newsie cap | Baker boy hat | Bakerboy | Peaky Blinders cap | Peaky Blinders hat | Peaky blinder
+- Peaked cap — Captain's hat | Officer's cap | Skipper cap | Peaked | Police hat | Police cap | Policeman's hat | Pilot's hat | Chauffeur's cap | Conductor's cap | Service cap | Combination cap | Officer's hat | Yachting cap | Peak cap | Captain hat
+- Jester hat — Jester's cap | Fool's cap | Cap and bells | Jester | Harlequin hat | Joker hat | Fool's hat
+- Nightcap — Sleep cap | Sleeping cap
+- Tyrolean hat — Alpine hat | Bavarian hat | Tyrolean | Trachtenhut
+- Swim cap — Swimming cap | Bathing cap | Swim | Swimming hat
+- Shower cap — Shower
+- Tin foil hat — Tin foil | Foil hat | Aluminium foil hat | Aluminum foil hat | Alfoil hat
+- War bonnet — Feathered headdress | War bonnet hat | Feathered headdress hat | Native American headdress | Plains headdress
+- Viking helmet — Horned helmet | Viking hat
+- Fireman's helmet — Firefighter helmet | Firefighter's helmet | Fire helmet | Fireman's hat
+- Elf hat — Elf's hat | Elf cap | Pixie hat | Gnome hat
+- Headwrap — Head tie | Doek
+- Flower crown — Floral crown | Flower wreath | Floral wreath | Flower garland | Daisy crown
+- Cowboy boots — Western boots | Cowgirl boots
+- Mules — Mule shoes | Mule slippers
+- Oxfords — Oxford shoes | Balmorals
+- Court shoes — Courts | Court
+- Wedges — Wedge heels | Wedge shoes
+- Platform shoes — Platforms | Platform heels | Platform soles
+- Slingbacks — Slingback shoes
+- Mary Janes — Mary Jane shoes | Bar shoes
+- Kitten heels
+- Ankle boots — Booties | Ankle booties
+- Chelsea boots — Chelseas | Chelsea | Elastic-sided boots | Elastic sides | Dealer boots
+- Knee-high boots — Knee boots | Knee highs | Long boots | Tall boots
+- Combat boots — Army boots | Military boots | Jump boots | Assault boots | Tactical boots
+- Hiking boots — Walking boots | Hikers | Trekking boots | Hill boots | Hiking shoes | Hike shoes
+- Riding boots — Equestrian boots | Top boots | Field boots
+- Snow boots — Winter boots
+- Football boots — Soccer cleats | Cleats | Soccer boots | Footy boots | Studs | Football cleats | Baseball cleats
+- Running shoes — Running trainers | Running spikes
+- Ballet shoes — Ballet slippers
+- Tap shoes — Tap dancing shoes
+- Boat shoes — Top-Siders | Boaters
+- Gladiator sandals — Gladiators | Roman sandals
+- Deck shoes — Deck shoe
+- Espadrilles — Espadrille | Alpargatas | Espadrille shoes
+- Galoshes — Overshoes | Rubbers | Golashes | Galosh
+- Waders — Chest waders | Thigh waders | Hip waders | Wading boots | Fishing boots
+- Derby shoes — Derbies | Gibsons | Bluchers | Blucher
+- Monk shoes — Monk straps | Monk-strap shoes | Double monks | Monk strap
+- Saddle shoes — Saddle oxfords
+- Penny loafers — Penny loafer
+- Dress shoes — Formal shoes | Smart shoes | Office shoes
+- Block heels — Chunky heels | Stacked heels
+- Peep-toes — Peep-toe shoes | Open-toe shoes | Open-toed shoes
+- Brothel creepers — Creepers | Beetle crushers
+- Winklepickers — Winklepicker boots | Winklepicker shoes
+- Jelly shoes — Jellies | Jelly sandals
+- Slip-ons — Slip-on shoes
+- High-tops — Hi-tops | High top trainers | High-top sneakers | High-top shoes
+- Tennis shoes — Tennis trainers | Tennies
+- Basketball shoes — Basketball trainers | Basketball sneakers
+- Spikes — Track spikes | Sprint spikes | Spike shoes | Spiked shoes
+- Golf shoes
+- Bowling shoes
+- Climbing shoes — Rock shoes | Rock-climbing shoes
+- Pointe shoes — Pointes | Toe shoes | Pointe slippers
+- Ski boots
+- Water shoes — Aqua shoes | Beach shoes | Reef shoes | Swim shoes | Surf shoes | Reef walkers
+- Desert boots
+- Chukka boots — Chukkas | Chukka
+- Jackboots — Jackboot
+- Motorcycle boots — Biker boots | Bike boots | Motorbike boots
+- Thigh-high boots — Over-the-knee boots | Thigh boots | Thigh highs | Kinky boots
+- Go-go boots
+- Moon boots — Moon boot | Apres-ski boots
+- Walking shoes
+- Wingtips — Wingtip shoes
+- Steel toe caps — Steel-toe shoes | Safety shoes
+
+### Tier 5: expert (245)
+
+- Kepi — Kepi hat
+- Shako — Shako hat
+- Glengarry — Glengarry hat | Glengarry bonnet
+- Balmoral — Balmoral hat | Balmoral bonnet | Scottish bonnet
+- Garrison cap — Side cap | Forage cap | Overseas cap | Envelope cap | Flight cap | Wedge cap
+- Cavalier hat — Musketeer hat | Plumed hat
+- Phrygian cap — Liberty cap | Smurf hat | Bonnet rouge
+- Pickelhaube — Pickelhaube hat | Spiked helmet
+- Papal tiara — Triregnum | Papal tiara hat | Triregnum hat | Triple crown | Triple tiara
+- Davy Crockett hat — Coonskin cap | Raccoon-skin cap | Raccoon hat | Coonskin hat
+- Paper crown — Paper hat | Cracker hat | Paper crown hat | Newspaper hat | Christmas cracker hat | Bon bon hat
+- Mob cap — Dust cap
+- Durag — Do-rag | Durag hat | Do-rag hat | Doo-rag | Wave cap
+- Kufi — Kufi hat | Kofia
+- Chullo — Earflap hat | Chullo hat | Peruvian hat | Sherpa hat
+- Mantilla — Mantilla hat
+- Diadem — Diadem hat
+- Coronet — Coronet hat
+- Laurel wreath — Laurel crown | Laurel wreath hat | Laurel crown hat | Wreath | Olive wreath | Laurels
+- Cocktail hat
+- Nurse's cap — Nurse cap | Nursing cap
+- Propeller beanie — Propeller hat | Beanie copter | Propeller beanie hat | Beanie copter hat | Whirlybird hat | Propeller cap
+- Sunbonnet — Sunbonnet hat | Prairie bonnet
+- Greek fisherman's cap — Fisherman's cap | Breton cap | Greek fisherman's hat | Lenin cap | Mariner's cap | Fiddler cap
+- Beaver hat
+- Campaign hat — Smokey Bear hat | Drill sergeant hat | Mountie hat | Ranger hat | Scout hat | Lemon squeezer
+- Jockey cap — Jockey's cap
+- Scrum cap — Rugby headguard | Headguard
+- Mao cap — Mao hat
+- Brodie helmet — Tin hat | Brodie | Doughboy helmet | Tommy helmet
+- Gandhi cap — Gandhi topi | Nehru cap
+- Corinthian helmet — Spartan helmet | Greek helmet | Hoplite helmet
+- Galea — Roman helmet | Legionary helmet
+- Nemes — Nemes headdress | Pharaoh headdress | Pharaoh's headdress | Pharaoh hat
+- Space helmet — Astronaut helmet | Spacesuit helmet
+- Diving helmet — Diver's helmet | Deep-sea diving helmet
+- Cork hat — Corks hat | Swagman's hat | Hat with corks | Swaggie hat
+- Cheesehead — Cheesehead hat
+- Beer hat — Drinking hat | Beer helmet | Guzzler helmet | Drinking helmet
+- Mickey Mouse ears — Mouse ears | Mickey ears | Mouseketeer hat
+- Tudor bonnet — Beefeater hat | Yeoman's bonnet
+- Patrol cap — Field cap | Army cap | Fatigue cap | Castro cap | Military cap
+- Cycling cap — Casquette | Cycling hat
+- Cricket cap — Baggy green | Baggy green cap
+- Flying helmet — Aviator cap | Leather flying helmet | Flying cap
+- Hairnet
+- Scrub cap — Surgical cap | Surgeon's cap | Theatre cap | Bouffant cap
+- Engineer cap — Railroad cap | Engineer's cap | Train driver's cap | Railroad hat
+- Gele — Gele head tie
+- Hachimaki
+- Capeline — Pamela hat
+- Bycocket — Robin Hood hat | Peter Pan hat
+- Welsh hat — Welsh tall hat | Welsh chimney hat
+- Pschent — Double Crown | Double crown of Egypt
+- Zucchetto — Zucchetto hat | Pileolus | Solideo
+- Biretta — Biretta hat | Berretta
+- Galero — Galero hat | Cardinal's hat
+- Capirote — Coroza
+- Montera — Montera hat | Bullfighter's hat | Matador hat | Matador's hat
+- Capotain — Pilgrim hat | Copotain | Copotain hat | Puritan hat | Sugarloaf hat
+- Hennin — Princess hat | Steeple headdress | Hennin hat | Steeple headdress hat
+- Pileus — Pileus hat | Pilleus
+- Petasos — Petasos hat | Petasus
+- Poke bonnet — Poke bonnet hat
+- Coif — Coif hat
+- Kokoshnik — Kokoshnik hat
+- Papakha — Papakha hat | Cossack hat
+- Karakul — Jinnah cap | Qaraqul | Karakul hat | Qaraqul hat | Astrakhan hat
+- Pakol — Pakol hat | Chitrali cap | Chitrali topi
+- Taqiyah — Taqiya | Taqiyah hat | Taqiya hat | Prayer cap
+- Shtreimel — Shtreimel hat | Streimel
+- Salakot — Salakot hat
+- Juliet cap
+- Picture hat — Gainsborough hat
+- Cartwheel hat
+- Cordobés — Sombrero cordobés | Cordobés hat | Sombrero cordobés hat | Flamenco hat
+- Custodian helmet — Bobby helmet | Police helmet | British police helmet
+- Morion — Morion hat | Conquistador helmet
+- Kabuto — Kabuto hat | Samurai helmet
+- Stahlhelm — Stahlhelm hat | Coal scuttle helmet | German helmet
+- Circlet — Circlet hat
+- Gat — Korean hat | Gat hat
+- Great helm — Pot helm | Barrel helm | Crusader helmet | Heaume
+- Bascinet — Basinet
+- Sallet
+- Armet
+- Close helmet
+- Kettle hat — Chapel de fer
+- Burgonet
+- Barbute
+- Spangenhelm
+- Nasal helmet — Norman helmet
+- Adrian helmet
+- Tarleton helmet
+- Czapka — Lancer cap | Chapka
+- Colback — Kolpak | Calpac
+- Kilmarnock bonnet
+- Feather bonnet
+- Cap comforter
+- Spodik
+- Kolpik
+- Kamilavka — Kamilavkion | Kalimavkion
+- Klobuk
+- Skufia — Skoufos
+- Cornette
+- Patka
+- Dhaka topi — Nepali topi | Dhaka cap
+- Khimar
+- Tichel
+- Tignon
+- Tagelmust — Tuareg turban
+- Chechia — Shashia
+- Kalpak — Ak kalpak
+- Tubeteika — Tyubeteika | Doppa | Duppi
+- Bollenhut
+- Barretina
+- Sombrero vueltiao — Vueltiao
+- Chupalla
+- Eboshi
+- Kanmuri
+- Jingasa
+- Sugegasa — Kasa
+- Pilos
+- Kausia
+- Hedjet — White Crown
+- Deshret — Red Crown
+- Khepresh — Blue Crown | War crown
+- Atef — Atef crown
+- Chaperon
+- Liripipe
+- Escoffion
+- Gable hood — English hood
+- French hood
+- Caul
+- Barbette
+- Calash — Calèche
+- Bergère hat — Bergere | Shepherdess hat | Milkmaid hat
+- Monmouth cap
+- Rastacap — Rasta hat | Rastafarian hat
+- Surf lifesaving cap — Lifesaver cap | Lifesaver's cap | Surf cap | Red and yellow cap
+- Cabbage tree hat
+- Merry Widow hat
+- Camauro — Camauro hat
+- Gibus — Opera hat | Chapeau claque | Collapsible top hat | Gibus hat | Chapeau claque hat
+- Tassel loafers
+- Driving shoes — Driving moccasins | Drivers
+- Spectator shoes — Co-respondent shoes | Co-respondents | Correspondent shoes | Two-tone shoes | Spectators | Two-tones
+- Patent shoes — Patent leather shoes | Patents
+- Cuban heels — Cuban-heeled boots
+- T-bar shoes — T-bars | T-straps
+- Jazz shoes
+- Rugby boots
+- Cycling shoes — Clipless shoes | Cycle shoes | Spin shoes | Bike shoes
+- Skate shoes — Skateboarding shoes
+- Trail shoes — Trail runners | Trail running shoes | Fell shoes
+- Mountaineering boots — Climbing boots | Alpine boots | Plastic boots
+- Snowboard boots
+- Ice skates — Skates | Figure skates | Hockey skates | Skating boots
+- Roller skates — Quad skates
+- Inline skates — Rollerblades
+- Snowshoes
+- Beatle boots
+- Jodhpur boots — Jodhpurs boots
+- Hobnail boots — Hobnailed boots | Hobnails
+- Engineer boots
+- Platform boots
+- Duck boots — Bean boots
+- Bootees — Baby booties | Bootie | Bootee
+- Clown shoes
+- Babouches — Moroccan slippers | Balgha | Babouche
+- Bunny slippers — Animal slippers
+- Mojari — Mojaris | Khussa | Nagra shoes | Nagra
+- Kolhapuri chappals — Kolhapuris | Kolhapuri | Kolhapuri sandals
+- Huaraches — Huarache sandals | Huaraches sandals | Huarache shoes
+- Jesus sandals — Jesus boots | Jesus creepers
+- Strappy sandals
+- Fisherman sandals — Fishermans | Fisherman's sandals
+- Toe-post sandals — Toe-posts | Toe-loop sandals
+- Sport sandals — Hiking sandals | Walking sandals | Trekking sandals | Floaters
+- Light-up shoes — Light-up trainers | Light-up sneakers | Flashing trainers
+- Orthopaedic shoes — Orthopedic shoes | Surgical shoes | Surgical boots
+- Barefoot shoes — Minimalist shoes | Five-finger shoes
+- Ghillies — Ghillie brogues | Gillies | Ghillie shoes
+- Clodhoppers — Clodhopper
+- Wedge sandals
+- Lace-ups — Lace-up shoes | Lace-up boots
+- Veldskoen — Vellies | Velskoen | Veldskoene
+- Turf shoes — Astro trainers | Astros | Astroturf trainers
+- Ballroom shoes — Dance shoes | Dancing shoes | Latin shoes
+- Cricket shoes — Cricket boots | Cricket spikes
+- Slipper socks
+- Peshawari chappals — Peshawari sandals | Charsadda chappals
+- White bucks — Bucks | Buckskin shoes
+- Velcro shoes — Velcro trainers
+- Slouch boots
+- Horsebit loafers — Bit loafers
+- Wholecut shoes — Wholecut | Wholecuts
+- Opera pumps — Opera slippers
+- D'Orsay pumps — D'Orsay shoes
+- Louis heels — Louis heel shoes | French heels
+- Character shoes
+- Boxing boots — Boxing shoes
+- Wrestling shoes — Wrestling boots
+- Approach shoes
+- Ammunition boots — Ammo boots | Ammunition shoes
+- Harness boots
+- Ropers — Roper boots
+- Hessian boots — Hessians
+- Buskins — Cothurnus | Cothurni | Buskin
+- Pattens — Patten
+- Lotus shoes — Bound-foot shoes
+- Waraji — Straw sandals
+- Okobo — Pokkuri
+- Valenki — Felt boots | Valenky
+- Opanci — Opanak | Opanke
+- Brogans — Brogan
+- Pampooties — Pampootie
+- Sea boots — Fisherman's boots | Deck boots
+- Wetsuit boots — Dive boots | Neoprene boots | Surf boots | Wetsuit booties
+- Diving boots — Diver's boots | Lead boots
+- Pantofles — Pantoufles | Pantofle
+- Albert slippers — Velvet slippers | Smoking slippers
+- Scuffs
+- Roller shoes — Wheelie shoes | Wheeled shoes | Skate trainers
+- Footbed sandals
+- Bast shoes — Lapti | Bark shoes | Birch bark shoes
+- Button boots — Button-up boots
+- Riding pumps
+- Sabaton — Sabatons | Solleret | Sollerets
+- Jutti — Juttis | Punjabi jutti
+- Hunting boots
+- Paddock boots
+- Turnshoes
+- Weightlifting shoes — Lifting shoes
+- Monkey boots
+- Pixie boots
+- Cavalier boots — Bucket-top boots | Bucket boots
+- Kung fu shoes — Kung fu slippers
+- Uwabaki
+- Tsarouhi — Tsarouchi
+- Soccus
+- Calcei — Calceus
+- Caligae — Caliga | Caligula boots
+- Paduka — Padukas | Paadukas | Toe-knob sandals | Khadau | Khadaun
+- Poulaines — Poulaine | Crakows | Crakow | Cracowes | Krakows | Pike shoes
+
+### Tier 6: rare jackpots (3)
+
+- Chopines — Chopine | Zoccoli
+- Liberty bodice
+- Emperor's new clothes — Birthday suit
+
+## Refused on purpose (10)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Clothes | Clothing | Clothe | Garment | Outfit | Fashion | Wardrobe | Apparel | Attire | Gear | Threads — "Which one? The deep wants a name."
+- Necklace | Ring | Earrings | Bracelet | Watch | Jewellery | Handbag | Bag | Backpack | Purse | Wallet | Umbrella | Sunglasses | Glasses | Sunnies | Brooch | Cufflinks | Lanyard | Piercing — "Worn or carried, but an accessory, not clothing."
+- Cotton | Wool | Silk | Leather | Polyester | Linen | Nylon | Lycra | Velvet | Zip | Zipper | Button | Buttons | Pocket | Sleeve | Hem | Hanger | Washing machine — "What clothes are made of, or part of one. The deep wants the whole garment."
+- Nike | Adidas | Gucci | Zara | Kmart | Uniqlo | Cotton On | Country Road | Levi's | Lululemon | Prada — "A brand or a shop, not an item of clothing."
+- Refused without a reason (near misses of real answers): Shift | Dross | Cot | Boat | Has | Pans

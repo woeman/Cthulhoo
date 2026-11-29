@@ -1,0 +1,936 @@
+# Name a part of the human body.
+
+Question id: `body-parts` · category: science · source: `data/easy.json`
+
+Rules: Any part of the human body, outside or inside, by its everyday or medical name.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (898 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (11)
+
+- Head — Heads | Noggin | Bonce | Noodle | Crown | Hed
+- Arm — Arms | Upper arm | Lower arm
+- Leg — Legs | Lower leg | Upper leg | Pins
+- Hand — Hands | Palm | Fist | Paw | Mitt | Knuckle | Knuckles | Back of the hand
+- Foot — Feet | Sole | Heel | Arch | Instep | Ball of the foot | Tootsies | Foots
+- Eye — Eyes | Eyeball | Eyeballs | Peepers | Eye socket | Globe | Orbit | Socket
+- Nose — Nostril | Nostrils | Schnoz | Hooter | Snout | Conk | Bridge of the nose | Septum | Sinus | Sinuses | Snoz | Paranasal sinuses | Nares | Nasal septum | Septum pellucidum
+- Ear — Ears | Lugs | Lugholes | Earhole | Inner ear | Labyrinth
+- Mouth — Gob | Cakehole | Trap | Kisser | Oral cavity
+- Heart — Ticker | Hart | Cardiac muscle | Myocardium | Heart muscle
+- Stomach — Tummy | Belly | Tum | Abdomen | Gut | Guts | Midriff | Paunch | Beer belly | Stumach | Bread basket | Core | Core muscles
+
+### Tier 2: common (61)
+
+- Skull — Skull bone | Head bone | Human skull
+- Scalp
+- Forehead
+- Temple
+- Brow
+- Cranium — Braincase | Cranium bone | Skullcap | Calvaria | Calvarium | Neurocranium | Cranial bones | Cranial bone | Crania
+- Forearm — Forearm muscles
+- Armpit
+- Bicep
+- Tricep
+- Thigh
+- Shin
+- Hamstring — Hamstrings | Hammies
+- Quad — Quadriceps | Quads | Quadriceps femoris | Thigh muscle
+- Calf — Claf | Calves | Calf muscle | Gastrocnemius | Triceps surae
+- Eyelid — Eyelids | Lid | Upper eyelid | Lower eyelid
+- Eyelash — Eyelashes | Lashes
+- Eyebrow
+- Pupil
+- Iris — Iris sphincter | Pupillary sphincter
+- Retina
+- Cornea — Conea
+- Lips — Lip | Libs
+- Tongue — Tung
+- Belly button — Navel | Tummy button | Umbilicus
+- Finger — Fingers | Index finger | Pointer | Pinky | Pinkie | Little finger | Ring finger | Middle finger | Fingertip | Digit | Digits
+- Thumb — Thumbs
+- Nails — Nail | Fingernail | Fingernails | Toenail | Toenails | Cuticle
+- Toe — Toes | Big toe | Little toe | Pinky toe | Tootsie | Piggies
+- Knee — Knees | Kneecap | Patella | Nee | Patella bone | Knee bone | Kneepan | Patellae
+- Elbow — Elbows | Funny bone | Elbo | Ulnar nerve | Ulnar | Funny bone nerve
+- Shoulder — Shoulders | Deltoid | Deltoids | Delts | Shoulder muscle | Delt
+- Neck — Nape | Scruff
+- Throat — Windpipe | Trachea | Gullet | Pharynx
+- Back — Lower back | Small of the back | Lumbar | Bcak
+- Spine — Backbone | Spinal cord | Spinal column | Vertebra | Vertebrae | Vertebral column | Vertebrae bones | Vertebra bone | Cervical vertebra | Cervical vertebrae | Thoracic vertebra | Thoracic vertebrae | Lumbar vertebra | Lumbar vertebrae | Neck bone | Neck bones | Neck vertebrae | Spinal bone | Spinal bones | Spinal vertebrae | Cervical spine | Thoracic spine | Lumbar spine | Vertebrae bone | Vertebral bone | Vertebral bones | Dorsal vertebrae | Back bones | Spine bone | Spin | L5 | L4 | L1 | T1 | T12 | C7 | Spinal nerve | Spinal nerves
+- Chest — Torso | Trunk | Pecs | Thorax | Upper body | Pectorals | Pectoralis major | Pectoral | Pec | Chest muscle | Pectoralis
+- Breast — Breasts | Boobs | Boob | Bust | Bosom | Tits | Mammary glands | Mammary gland
+- Ribs — Rib | Rib cage | Rib bone | Costa | Costae | Floating rib | Floating ribs | True rib | True ribs | False rib | False ribs | Thoracic cage | Rib bones
+- Brain — Brains | Mind | Grey matter | Brane | Gray matter | Grey cells | Little grey cells
+- Teeth — Tooth | Molar | Molars | Incisor | Canine | Wisdom teeth | Wisdom tooth | Fangs | Chompers | Pearly whites | Enamel | Toofs | Incisors | Canine teeth | Premolars | Canines | Milk teeth | Baby teeth | Deciduous teeth | Primary teeth | Front teeth | Eye teeth | Third molars | Third molar | Tooth enamel
+- Hair — Hairs | Locks | Fringe | Body hair | Follicle | Hair follicles | Hair follicle | Follicles
+- Face — Mug | Visage | Dial
+- Cheek
+- Chin
+- Jaw
+- Skin — Flesh | Epidermis | Dermis
+- Bum — Bottom | Butt | Buttocks | Backside | Behind | Rear | Arse | Ass | Bum cheeks | Tush | Derriere | Rump | Glutes | Gluteus maximus | Booty | Posterior | Buttock | Date | Khyber | Fanny | Tail | Seat | Bot bot | Gluteals | Gluteus | Glute
+- Lungs — Lung | Lings | Lugns
+- Wrist — Wrists | Rist
+- Ankle — Ankles | Ancle
+- Hip — Hips
+- Waist — Side | Flank | Love handles
+- Bones — Bone | Skeleton | Femur | Thigh bone | Tibia | Shin bone | Fibula | Humerus | Radius | Ulna | Maxilla | Sacrum | Phalanges | Metacarpals | Metatarsals | Carpals | Tarsals | Talus | Calcaneus | Heel bone | Scaphoid | Ilium | Ischium | Pubis | Sphenoid | Ethmoid | Occipital bone | Parietal bone | Temporal bone | Frontal bone | Nasal bone
+- Muscle — Muscles | Muscel | Mussel | Soleus | Trapezius | Latissimus dorsi | Lats | Sartorius | Masseter | Obliques | Skeletal muscle | Psoas | Rotator cuff | Intercostal muscles | Sphincter | Sphincters | Anal sphincter | Oesophageal sphincter | Esophageal sphincter | Pyloric sphincter | Hip flexors | Sphincter of Oddi
+- Blood
+- Veins — Vein | Blood vessels | Vessels | Blood vessel | Vessel | Jugular vein | Femoral vein | Pulmonary vein | Saphenous vein | Renal vein | Hepatic vein | Venule | Venules
+- Liver
+- Kidney — Kidneys
+- Bladder — Urinary bladder
+- Intestines — Intestine | Bowel | Bowels | Entrails | Innards
+
+### Tier 3: known to fans (100)
+
+- Earlobe — Earlobes | Lobe | Lobule
+- Eardrum — Tympanic membrane | Tympanum
+- Cochlea
+- Gums — Gum | Gingiva
+- Palate — Roof of the mouth | Hard palate | Soft palate | Roof of mouth
+- Uvula
+- Tonsils — Tonsil | Palatine tonsils
+- Taste buds — Taste bud
+- Abs — Six-pack | Abdominals | Rectus abdominis | Abdominal muscles | Stomach muscles
+- Shoulder blade
+- Collarbone
+- Clavicle — Clavicle bone | Clavicula | Clavical | Clavicles
+- Scapula — Scapula bone | Shoulder bone | Blade bone | Scapulae | Omoplate
+- Adam's apple
+- Larynx — Voice box
+- Vocal cords — Vocal cord | Vocal chords | Vocal chord | Vocal folds | Vocal fold
+- Oesophagus — Esophagus | Food pipe
+- Jugular
+- Tailbone — Coccyx | Coccyx bone | Os coccygis | Coccygeal vertebrae | Coxyx | Coxix | Coccyks | Cocksix | Koksix
+- Nipple — Nipples | Areola
+- Sternum — Breastbone | Sternum bone | Chest bone | Sterna
+- Beard
+- Moustache
+- Whiskers
+- Stubble
+- Sideburns
+- Pubic hair
+- Cheekbone — Zygomatic | Zygoma | Malar bone | Zygomatic bone | Zygomatic arch | Jugal | Jugal bone | Os zygomaticum | Cheekbones
+- Dimple
+- Mandible — Jawbone | Lower jaw | Mandible bone | Chin bone | Mandibula | Lower jawbone | Mandable
+- Pelvis — Hip bone | Os coxae | Innominate bone | Coxal bone | Pelvic bone | Pelvis bone | Pelvic girdle | Os innominatum | Ossa coxae | Pelvic bones | Hip bones | Innominate
+- Groin — Adductors | Hip adductors
+- Loins
+- Lap
+- Pelvic floor — Pelvic floor muscles | Levator ani | Pubococcygeus | Kegel muscles
+- Femur bone — Femora | Leg bone | Upper leg bone | Femoral bone | Os femoris | Femurs | Fema | Femmer | Feemer
+- Tibia bone — Lower leg bone | Tibiae | Shin bones | Shins | Tibier
+- Fibula bone — Calf bone | Fibulae | Calf bones | Fibuler
+- Humorous — Humerus bone | Humeri | Arm bone | Upper arm bone | Humourous | Humerous | Humerous bone | Hewmerus
+- Radius bone — Radii | Forearm bone | Lower arm bone | Radial bone
+- Ulna bone — Ulnae | Elbow bone | Ulnar bone | Ulner
+- Joint — Joints | Synovial joint | Synovial joints | Knee joint | Hip joint | Shoulder joint | Elbow joint | Jaw joint | Temporomandibular joint | TMJ
+- Cartilage
+- Ligament — Ligaments | Cruciate ligament | Anterior cruciate ligament | ACL
+- Tendon — Tendons | Achilles tendon
+- Marrow — Bone marrow
+- Sinew
+- Artery — Arteries | Carotid artery | Carotid arteries | Carotid | Coronary artery | Coronary arteries | Femoral artery | Pulmonary artery | Radial artery | Brachial artery | Subclavian artery | Renal artery | Iliac artery | Arteriole | Arterioles
+- Capillaries — Capillary
+- Plasma
+- Red blood cells
+- White blood cells
+- Platelets
+- Pulse
+- Small intestine — Small bowel | Small intestines
+- Large intestine — Large bowel | Large intestines
+- Colon — Ascending colon | Transverse colon | Descending colon
+- Pancreas
+- Spleen
+- Gallbladder
+- Appendix — Vermiform appendix
+- Rectum
+- Anus — Anal canal
+- Duodenum
+- Organs
+- Viscera
+- Penis — Willy | Willie | Doodle | Dick | Cock | Old fella | Todger | Knob | Pecker | Schlong | Member | Manhood | Wee-wee | Pee-pee
+- Testicles — Testicle | Balls | Scrotum | Nuts | Goolies | Crown jewels | Family jewels | Testes | Testis
+- Vagina — Vulva | Front bottom | Labia | Labia majora | Labia minora
+- Privates — Private parts | Genitals | Bits | Tackle | Wedding tackle | Junk | Genitalia | Sex organs | Reproductive organs
+- Uterus — Womb | Myometrium
+- Ovaries — Ovary
+- Clitoris
+- Prostate — Prostate gland
+- Cervix
+- Foreskin — Prepuce
+- Fallopian tubes — Fallopian tube | Oviduct | Oviducts | Uterine tubes | Uterine tube | Fallopian
+- Hymen
+- Perineum
+- Nerves — Nerve | Radial nerve | Median nerve | Femoral nerve | Phrenic nerve | Facial nerve | Trigeminal nerve | Olfactory nerve | Auditory nerve | Vestibulocochlear nerve | Cranial nerves
+- Nervous system
+- Glands
+- Thyroid — Thyroid gland
+- Lymph nodes — Lymph node | Lymph glands | Lymph gland
+- Hormones
+- Immune system
+- Adrenal gland — Adrenal glands | Adrenals | Adrenal | Suprarenal glands | Suprarenal gland
+- Pituitary gland — Pituitary | Hypophysis | Master gland | Anterior pituitary | Posterior pituitary | Adenohypophysis | Neurohypophysis
+- Hypothalamus — Hypothalmus
+- Sweat glands — Sweat gland | Eccrine glands | Eccrine gland | Apocrine glands | Apocrine gland
+- Tissue
+- Cells
+- DNA
+- Fat
+- Membrane
+- Fascia
+- Sciatic nerve — Sciatic | Sciatica
+- Optic nerve — Optic | Cranial nerve II | CN II | Second cranial nerve
+- Vagus nerve — Vagus | Cranial nerve X | CN X | Tenth cranial nerve | Vagal nerve
+- Saliva
+
+### Tier 4: obscure (274)
+
+- Underarm
+- Biceps — Biceps brachii | Bis
+- Triceps — Triceps brachii | Tris
+- Tear duct — Tear ducts | Lacrimal duct | Nasolacrimal duct | Tear gland | Lacrimal gland
+- Lens — Crystalline lens
+- Aorta — Aortic arch | Ascending aorta | Descending aorta | Abdominal aorta | Thoracic aorta
+- Ventricle — Ventricles | Left ventricle | Right ventricle | Ventricular system | Brain ventricles | Cerebral ventricles
+- Atrium — Atria | Left atrium | Right atrium
+- Heart valve — Heart valves | Mitral valve | Aortic valve | Tricuspid valve | Pulmonary valve | Bicuspid valve
+- Fingerprint — Fingerprints
+- Cerebrum — Telencephalon
+- Cerebellum — Little brain
+- Brain stem
+- Pores
+- Freckle
+- Mole
+- Bronchi — Bronchus | Bronchial tubes | Bronchial tube
+- Alveoli — Alveolus | Air sacs | Air sac
+- Diaphragm
+- Philtrum
+- Glabella
+- Canthus — Corner of the eye
+- Lunula
+- Hallux
+- Popliteal fossa
+- Axilla
+- Tragus
+- Pinna — Outer ear | Auricle | Ear flap | External ear
+- Nasolabial fold
+- Columella
+- Frenulum — Frenum | Lingual frenulum
+- Epiglottis
+- Hyoid — Hyoid bone | Tongue bone | Lingual bone | Os hyoideum
+- Stapes — Stirrup | Stapes bone | Stirrup bone | Stirrups | Stapeez | Ossicles | Ossicle | Ear bones | Ear bone | Auditory ossicles | Malleus | Incus | Hammer | Anvil
+- Incus bone — Anvil bone
+- Malleus bone — Hammer bone | Malleous
+- Sacrum bone — Os sacrum | Sacral bone | Sacral vertebrae
+- Iliac bone — Ilium bone | Os ilium | Iliac
+- Ischial bone — Ischium bone | Sit bone | Sitting bone | Sitz bone | Os ischii | Ischia | Sitting bones
+- Pubic bone — Pubis bone | Os pubis | Pubic bones | Pubic
+- Metatarsal — Metatarsus | Metatarsal bone | Foot bone | Foot bones | Os metatarsale | Metatarsi
+- Metacarpal — Metacarpus | Metacarpal bone | Hand bone | Hand bones | Palm bone | Palm bones | Knucklebone | Os metacarpale | Metacarpi
+- Phalanx — Finger bone | Finger bones | Toe bone | Toe bones | Phalanges bone | Phalanxes | Proximal phalanx | Middle phalanx | Distal phalanx | Thumb bone | Flanges | Fallanges
+- Carpal — Carpus | Wrist bone | Wrist bones | Carpal bone | Carpal bones | Ossa carpi | Carple
+- Tarsal — Tarsus | Tarsal bone | Tarsal bones | Ossa tarsi
+- Calcaneum — Calcaneus bone | Os calcis | Calcanei
+- Ankle bone — Astragalus | Talus bone | Tali
+- Atlas — Atlas bone | C1 | C1 vertebra | Atlas vertebra
+- Axis — Axis bone | C2 | C2 vertebra | Axis vertebra | Epistropheus
+- Meniscus
+- Traps
+- Lat — Latissimus
+- External oblique — Internal oblique | Oblique | External obliques | Internal obliques
+- Hip flexor — Iliopsoas
+- Jaw muscle
+- Thymus — Thymus gland
+- Pineal gland — Pineal | Pineal body | Third eye | Epiphysis cerebri
+- Amygdala — Amygdalae | Amygdaloid body | Amygdaloid nucleus
+- Hippocampus — Hippocampi | Hippocampal formation | Ammon's horn | Cornu ammonis | CA1 | CA3
+- Cortex — Cerebral cortex | Neocortex | Isocortex | Cerebral mantle
+- Frontal lobe — Frontal lobes | Frontal cortex | Frontal
+- Medulla — Medulla oblongata | Myelencephalon
+- Corpus callosum
+- Ureter — Ureters
+- Urethra
+- Ileum
+- Jejunum
+- Caecum — Cecum
+- External anal sphincter
+- Peritoneum — Perioneum | Peritneum
+- Pericardium — Epicardium
+- Pleura — Pleurae | Pleural membrane | Pleural membranes
+- Vena cava — Venae cavae | Superior vena cava | Inferior vena cava | SVC | IVC
+- Common carotid artery — Internal carotid artery | External carotid artery | Carotids
+- Internal jugular vein — External jugular vein | Jugular veins | Internal jugular | External jugular
+- Islets of Langerhans — Pancreatic islets | Islets
+- Eustachian tube — Eustachian tubes | Auditory tube | Pharyngotympanic tube
+- Semicircular canals — Semicircular canal
+- Vitreous humour — Vitreous humor | Vitreous body | Vitreous
+- Sclera — White of the eye | White
+- Macula — Macula lutea | Yellow spot
+- Fovea — Fovea centralis
+- Conjunctiva
+- Dimples of Venus
+- Solar plexus — Coeliac plexus | Celiac plexus
+- Perineal
+- Fontanelle
+- Soft spot
+- Umbilical cord
+- Placenta — Afterbirth
+- Foetus
+- Upper jaw — Maxillae | Maxilla bone | Maxillary bone | Maxillary | Upper jawbone
+- Middle ear bones — Ear ossicles | Hearing bones
+- Facial bones — Face bones | Face bone | Facial skeleton | Viscerocranium | Splanchnocranium
+- Salivary glands — Salivary gland
+- Adenoids — Adenoid | Pharyngeal tonsil
+- Gonads — Sex glands | Goands
+- Parathyroid glands — Parathyroid gland | Parathyroid | Parathyroids
+- Dencephalon — Iencephalon
+- Gluteus medius
+- Gluteus minimus
+- Rectus femoris
+- Vastus lateralis
+- Vastus medialis — VMO
+- Vastus intermedius
+- Biceps femoris
+- Semitendinosus
+- Semimembranosus
+- Tibialis anterior — Shin muscle
+- Tibialis posterior
+- Rhomboids — Rhomboid | Rhomboid major | Rhomboid minor
+- Serratus anterior — Serratus | Boxer's muscle
+- Pectoralis minor
+- Transversus abdominis — Transverse abdominis | TVA
+- Erector spinae — Spinal erectors | Lower back muscles
+- Sternocleidomastoid — SCM | Sternomastoid
+- Supraspinatus
+- Infraspinatus
+- Teres minor
+- Teres major
+- Subscapularis
+- Brachialis
+- Brachioradialis
+- Coracobrachialis
+- Psoas major — Psoas minor
+- Iliacus
+- Piriformis
+- Adductor longus — Adductor magnus | Adductor brevis
+- Gracilis
+- Pectineus
+- Tensor fasciae latae — TFL | Tensor fascia lata
+- Intercostals — External intercostals | Internal intercostals
+- Temporalis
+- Orbicularis oculi
+- Orbicularis oris
+- Buccinator
+- Zygomaticus — Zygomaticus major | Zygomaticus minor | Smiling muscle
+- Frontalis — Occipitofrontalis
+- Platysma
+- Levator scapulae
+- Multifidus
+- Quadratus lumborum — QL
+- Popliteus
+- Peroneus longus — Fibularis longus | Peroneals | Peroneus brevis | Fibularis brevis
+- Anconeus
+- Pronator teres
+- Supinator
+- Flexor carpi radialis
+- Flexor carpi ulnaris
+- Extensor carpi radialis — Extensor carpi radialis longus | Extensor carpi radialis brevis
+- Extensor carpi ulnaris
+- Flexor digitorum profundus — Flexor digitorum superficialis | Flexor digitorum
+- Extensor digitorum — Extensor digitorum longus
+- Flexor hallucis longus — Extensor hallucis longus
+- Scalenes — Scalene | Anterior scalene
+- Splenius capitis — Splenius
+- Obturator internus — Obturator externus
+- Quadratus femoris
+- Gemellus — Gemelli | Superior gemellus | Inferior gemellus
+- Detrusor — Bladder muscle
+- Smooth muscle
+- Pulmonary arteries — Pulmonary trunk
+- Pulmonary veins
+- Left coronary artery — Right coronary artery | Coronary
+- Femoral
+- Varicose vein — Varicose veins | Spider vein
+- Radial
+- Brachial
+- Subclavian
+- Subclavian vein
+- Renal arteries
+- Renal veins
+- Hepatic artery — Common hepatic artery
+- Hepatic veins
+- Great saphenous vein — Long saphenous vein | Small saphenous vein | Saphenous
+- Common iliac artery — Internal iliac artery | External iliac artery
+- Iliac vein — Common iliac vein | External iliac vein | Internal iliac vein
+- Ulnar artery
+- Popliteal artery — Popliteal
+- Popliteal vein
+- Tibial artery — Anterior tibial artery | Posterior tibial artery
+- Dorsalis pedis — Dorsalis pedis artery
+- Axillary artery
+- Axillary vein
+- Cephalic vein
+- Basilic vein
+- Median cubital vein — Cubital vein
+- Brachiocephalic artery — Brachiocephalic trunk | Innominate artery
+- Brachiocephalic vein — Innominate vein
+- Vertebral artery — Vertebral arteries
+- MCA — Cerebral artery
+- Temporal artery — Superficial temporal artery
+- Facial artery
+- Umbilical artery — Umbilical vein | Umbilical vessels
+- Mesenteric artery — Superior mesenteric artery | Inferior mesenteric artery
+- Coeliac trunk — Celiac trunk | Coeliac artery | Celiac artery
+- Splenic artery
+- Splenic vein
+- Left anterior descending artery — LAD | Widowmaker | Anterior interventricular artery
+- Circumflex artery — Left circumflex artery
+- Coronary sinus
+- Azygos vein — Azygos
+- Gonadal artery — Testicular artery | Ovarian artery | Uterine artery
+- Intercostal artery — Intercostal arteries
+- Internal thoracic artery — Internal mammary artery
+- Sinusoid — Sinusoids
+- Ductus arteriosus
+- Cochlear nerve — Acoustic nerve | Vestibulocochlear | Cranial nerve VIII | CN VIII | Vestibular nerve | Hearing nerve
+- Olfactory — Cranial nerve I | CN I | First cranial nerve
+- Facial — Cranial nerve VII | CN VII
+- Trigeminal — Cranial nerve V | CN V
+- Median — Carpal tunnel nerve
+- Phrenic
+- Oculomotor nerve — Oculomotor | Cranial nerve III | CN III
+- Trochlear nerve — Trochlear | Cranial nerve IV | CN IV
+- Abducens nerve — Abducens | Abducent nerve | Cranial nerve VI | CN VI
+- Glossopharyngeal nerve — Glossopharyngeal | Cranial nerve IX | CN IX
+- Accessory nerve — Spinal accessory nerve | Accessory | Cranial nerve XI | CN XI
+- Hypoglossal nerve — Hypoglossal | Cranial nerve XII | CN XII
+- Tibial nerve — Tibial
+- Peroneal nerve — Common peroneal nerve | Common fibular nerve | Fibular nerve | Deep peroneal nerve | Superficial peroneal nerve
+- Pudendal nerve — Pudendal
+- Axillary nerve
+- Musculocutaneous nerve — Musculocutaneous
+- Brachial plexus
+- Lumbar plexus — Lumbosacral plexus | Sacral plexus
+- Cervical plexus
+- Obturator nerve
+- Sural nerve
+- Saphenous nerve
+- Intercostal nerve — Intercostal nerves
+- Recurrent laryngeal nerve — Laryngeal nerve | Superior laryngeal nerve
+- Ophthalmic nerve — Maxillary nerve | Mandibular nerve
+- Inferior alveolar nerve — Dental nerve | Alveolar nerve
+- Lingual nerve
+- Chorda tympani
+- Cauda equina
+- Sympathetic trunk — Sympathetic chain | Sympathetic nerve | Splanchnic nerve | Splanchnic nerves
+- Occipital nerve — Greater occipital nerve | Lesser occipital nerve
+- Long thoracic nerve
+- Thoracodorsal nerve
+- Suprascapular nerve
+- Gluteal nerve — Superior gluteal nerve | Inferior gluteal nerve
+- Lateral femoral cutaneous nerve — Lateral cutaneous nerve of the thigh
+- Genitofemoral nerve
+- Ilioinguinal nerve
+- Iliohypogastric nerve
+- Plantar nerve — Medial plantar nerve | Lateral plantar nerve
+- Digital nerve — Digital nerves
+- External acoustic meatus — External auditory meatus
+- Rods — Rod | Rod cells
+- Cones — Cone | Cone cells
+- Tympanic cavity
+- Aqueous humour — Aqueous humor | Aqueous
+- Hair cells — Hair cell | Stereocilia
+- Basilar membrane
+- Oval window
+- Round window
+- Helix
+- Antihelix
+- Concha
+- Anterior chamber
+- Posterior chamber
+- Photoreceptors — Photoreceptor
+- Suspensory ligaments — Zonules | Zonule of Zinn | Zonular fibres | Suspensory ligament
+- Extraocular muscles — Eye muscles
+- Earwax — Cerumen
+- Utricle
+- Saccule
+- Otoliths — Otolith | Otoconia | Ear stones | Ear crystals
+- Caruncle — Lacrimal caruncle
+- Tear film — Tears
+- Retinal pigment epithelium — RPE
+- Ganglion cells — Retinal ganglion cells | Bipolar cells
+
+### Tier 5: expert (449)
+
+- Scaphoid bone — Os scaphoideum | Navicular of the hand | Scafoid
+- Occipital — Occiput | Os occipitale | Occipital bones
+- Parietal — Os parietale | Parietal bones
+- Temporal — Temple bone | Os temporale | Petrous bone | Temporal bones
+- Forehead bone — Brow bone | Os frontale
+- Nasal — Nose bone | Os nasale | Nasal bones
+- Pectoral girdle — Shoulder girdle | Shoulder girdles
+- Sphenoid bone — Os sphenoidale | Sphenoidal bone | Sfenoid
+- Ethmoid bone — Os ethmoidale | Ethmoidal bone
+- Lacrimal — Lacrimal bone | Lachrymal | Lacrymal | Lachrymal bone | Tear bone | Os lacrimale
+- Vomer — Vomer bone | Ploughshare bone
+- Palatine — Palatine bone | Palate bone | Palatine bones | Os palatinum
+- Lunate — Lunate bone | Semilunar bone | Semilunar | Os lunatum
+- Triquetrum — Triquetrum bone | Triquetral | Triquetral bone | Triangular bone | Pyramidal bone | Os triquetrum
+- Pisiform — Pisiform bone | Os pisiforme
+- Trapezium — Trapezium bone | Greater multangular | Os trapezium | Os multangulum majus
+- Trapezoid — Trapezoid bone | Lesser multangular | Os trapezoideum | Os multangulum minus
+- Capitate — Capitate bone | Os capitatum | Os magnum
+- Hamate — Hamate bone | Unciform | Os hamatum | Hamatum
+- Navicular — Scaphoid of the foot | Navicular bone | Os naviculare | Navicular of the foot
+- Cuboid — Cuboid bone | Os cuboideum
+- Cuneiform — Cuneiforms | Medial cuneiform | Intermediate cuneiform | Lateral cuneiform | Cuneiform bone | Os cuneiforme | Cuneiform bones | First cuneiform | Second cuneiform | Third cuneiform | Middle cuneiform
+- Xiphoid process — Xiphoid | Xiphisternum | Xiphoid process bone | Zyphoid
+- Manubrium — Manubrium bone | Manubrium sterni
+- Sesamoid — Sesamoids | Sesamoid bones | Sesamoid bone
+- Inferior nasal concha — Nasal concha | Turbinate | Inferior turbinate | Inferior nasal concha bone | Inferior concha | Concha nasalis inferior | Nasal conchae | Turbinates
+- Gladiolus — Body of sternum | Body of the sternum | Sternal body | Mesosternum | Corpus sterni
+- Os trigonum — Trigonum
+- Accessory navicular — Accessory navicular bone | Os tibiale externum | Os naviculare accessorium
+- Os peroneum
+- Os acromiale
+- Os vesalianum
+- Cervical rib — Cervical ribs | Neck rib
+- Sutural bone — Wormian bone | Wormian bones | Sutural bones | Sutural
+- Inca bone — Interparietal bone | Interparietal | Os incae
+- Bile duct — Bile ducts | Common bile duct | Hepatic duct | Common hepatic duct
+- Bronchioles — Bronchiole
+- Lacrimal glands — Tear glands
+- Middle ear
+- Ear canal — Auditory canal | External auditory canal
+- Sebaceous glands — Sebaceous gland | Oil glands | Oil gland
+- Epididymis
+- Vas deferens — Ductus deferens | Sperm duct | Sperm ducts | Vasa deferentia
+- Seminal vesicles — Seminal vesicle
+- Thalamus — Thalami
+- Parotid glands — Parotid gland | Parotid
+- Endometrium — Womb lining | Lining of the womb
+- Milk ducts — Milk duct | Lactiferous ducts | Lactiferous duct
+- Cerebral hemispheres — Cerebral hemisphere | Hemisphere | Hemispheres | Left hemisphere | Right hemisphere | Left brain | Right brain
+- Amniotic sac — Amnion | Amniotic membrane | Bag of waters
+- Interstitium
+- Plica semilunaris — Semilunar fold | Third eyelid
+- Palmaris longus
+- Auricular muscles — Auricular muscle | Auricularis | Ear muscles | Ear-wiggling muscles
+- Arrector pili — Arrector pili muscles | Arrector pili muscle | Goosebump muscles
+- Plantaris
+- Pyramidalis
+- Darwin's tubercle — Darwinian tubercle | Woolner's tip
+- Peyer's patches — Peyer's patch
+- Brunner's glands — Duodenal glands
+- Submandibular glands — Submandibular gland
+- Sublingual glands — Sublingual gland
+- Meibomian glands — Meibomian gland | Tarsal glands
+- Ceruminous glands — Ceruminous gland | Earwax glands
+- Bulbourethral glands — Bulbourethral gland | Cowper's glands | Cowper's gland
+- Bartholin's glands — Bartholin's gland | Bartholin glands
+- Skene's glands — Skene's gland | Paraurethral glands
+- Hypodermis — Subcutaneous layer | Subcutis
+- Omentum — Greater omentum | Lesser omentum
+- Pylorus
+- Villi — Villus | Intestinal villi
+- Nephrons — Nephron
+- Glomerulus — Glomeruli
+- Loop of Henle
+- Bowman's capsule — Glomerular capsule
+- Renal pelvis
+- Lymphatic vessels — Lymphatic vessel | Lymph vessels | Lymph vessel | Lymphatics | Thoracic duct
+- Sinoatrial node — SA node | Sinus node | Natural pacemaker
+- Atrioventricular node — AV node
+- Choroid
+- Ciliary body — Ciliary muscle
+- Optic chiasm — Optic chiasma
+- Vestibular system — Vestibule | Inner ear labyrinth
+- Nasal cavity — Nasal passages | Nasal passage
+- Olfactory bulb — Olfactory bulbs
+- Pons — Pons Varolii
+- Midbrain — Mesencephalon
+- Temporal lobe — Temporal lobes | Temporal cortex
+- Parietal lobe — Parietal lobes | Parietal cortex
+- Occipital lobe — Occipital lobes | Occipital cortex
+- Prefrontal cortex — PFC | Dorsolateral prefrontal cortex | Ventromedial prefrontal cortex | vmPFC | DLPFC
+- Basal ganglia — Basal nuclei
+- Limbic system — Limbic lobe
+- Meninges — Dura mater | Arachnoid mater | Pia mater | Meninx | Brain membranes | Dura | Pia | Arachnoid | Arachnoid membrane
+- Choroid plexus
+- Ganglia — Ganglion
+- Interventricular septum — Heart septum
+- Sigmoid colon — Sigmoid
+- Hepatic portal vein — Portal vein
+- Cystic duct
+- Pancreatic duct
+- Prostate utricle
+- Glans — Glans penis | Glans clitoridis | Head of the penis
+- White matter
+- Broca's area — Broca area | Broca's | Broca's region
+- Wernicke's area — Wernicke area | Wernicke's
+- Motor cortex — Primary motor cortex | Motor strip
+- Visual cortex — Primary visual cortex | Striate cortex | V1
+- Lateral ventricles — Lateral ventricle | Third ventricle | Fourth ventricle | Ventricles of the brain | 3rd ventricle | 4th ventricle
+- Insula — Insular cortex | Island of Reil | Insular lobe
+- Substantia nigra — Substantia nigra pars compacta | Pars compacta | Pars reticulata
+- Forebrain — Prosencephalon
+- Hindbrain — Rhombencephalon
+- Optic disc — Optic disk | Blind spot | Optic nerve head
+- Adrenal cortex
+- Adrenal medulla
+- Renal cortex
+- Renal medulla
+- Corpus luteum
+- Ovarian follicles — Ovarian follicle
+- Seminiferous tubules — Seminiferous tubule
+- Spermatic cord
+- Endocardium
+- Bundle of His — His bundle | Atrioventricular bundle
+- Purkinje fibres — Purkinje fibers | Purkinje fibre | Purkinje fiber
+- Chordae tendineae — Heart strings
+- Gastric glands — Gastric gland | Stomach glands
+- Dentine — Dentin
+- Dental pulp — Pulp | Tooth pulp
+- Ileocaecal valve — Ileocecal valve
+- Ampulla of Vater — Hepatopancreatic ampulla
+- Fornix
+- Striatum — Corpus striatum | Dorsal striatum | Ventral striatum | Neostriatum
+- Caudate nucleus — Caudate
+- Putamen
+- Globus pallidus — Pallidum
+- Nucleus accumbens — Accumbens | Pleasure centre | Pleasure center | Reward centre | Reward center
+- Diencephalon — Interbrain
+- Mammillary bodies — Mammillary body | Mamillary bodies | Mamillary body
+- Cingulate gyrus — Cingulate cortex | Anterior cingulate cortex | Anterior cingulate | Posterior cingulate cortex | Cingulum | Cingulate
+- Gyri — Gyrus | Convolutions
+- Sulci — Sulcus | Fissures | Fissure
+- Central sulcus — Fissure of Rolando | Rolandic fissure | Central fissure
+- Lateral sulcus — Sylvian fissure | Lateral fissure | Fissure of Sylvius
+- Somatosensory cortex — Primary somatosensory cortex | Sensory cortex
+- Auditory cortex — Primary auditory cortex
+- Premotor cortex
+- Cerebral aqueduct — Aqueduct of Sylvius | Sylvian aqueduct | Mesencephalic aqueduct
+- Reticular formation — Reticular activating system
+- Vermis — Cerebellar vermis
+- Longitudinal fissure — Great longitudinal fissure | Interhemispheric fissure
+- Suprachiasmatic nucleus — SCN | Suprachiasmatic nuclei
+- Orbitofrontal cortex — OFC
+- Entorhinal cortex
+- Dentate gyrus
+- Precentral gyrus
+- Postcentral gyrus
+- Brodmann areas — Brodmann area
+- Epithalamus
+- Subthalamus
+- Subthalamic nucleus — Subthalamic nuclei
+- Tectum — Corpora quadrigemina | Quadrigeminal plate | Tectal plate | Colliculi
+- Tegmentum
+- Superior colliculus — Superior colliculi
+- Inferior colliculus — Inferior colliculi
+- Cerebral peduncles — Cerebral peduncle | Crus cerebri
+- Cerebellar peduncles — Cerebellar peduncle
+- Red nucleus
+- Ventral tegmental area — VTA
+- Periaqueductal grey — Periaqueductal gray | Central grey | Central gray
+- Raphe nuclei — Raphe nucleus
+- Olive — Olivary body | Olivary nucleus | Olives
+- Medullary pyramids — Pyramids | Pyramids of the medulla
+- Flocculus
+- Cerebellar hemispheres — Cerebellar hemisphere
+- Dentate nucleus
+- Deep cerebellar nuclei — Cerebellar nuclei | Fastigial nucleus | Interposed nucleus | Emboliform nucleus | Globose nucleus
+- Lateral geniculate nucleus — LGN | Lateral geniculate body
+- Medial geniculate nucleus — MGN | Medial geniculate body
+- Pulvinar
+- Habenula
+- Paraventricular nucleus — Paraventricular nuclei
+- Supraoptic nucleus
+- Arcuate nucleus
+- Preoptic area
+- Infundibulum — Pituitary stalk
+- Median eminence
+- Optic tract
+- Olfactory tract
+- Septal nuclei — Septal area
+- Anterior commissure
+- Posterior commissure
+- Internal capsule
+- Corona radiata
+- Parahippocampal gyrus
+- Fusiform gyrus — Fusiform face area
+- Angular gyrus
+- Supramarginal gyrus
+- Heschl's gyrus — Transverse temporal gyrus | Heschl gyrus
+- Cuneus
+- Precuneus
+- Lingual gyrus
+- Supplementary motor area — SMA
+- Frontal eye fields — Frontal eye field
+- Calcarine sulcus — Calcarine fissure
+- Parieto-occipital sulcus
+- Interventricular foramen — Foramen of Monro | Interventricular foramina
+- Subarachnoid space
+- Falx cerebri
+- Tentorium cerebelli — Tentorium
+- Circle of Willis — Cerebral arterial circle | Circulus arteriosus
+- Blood-brain barrier — BBB
+- Lentiform nucleus — Lenticular nucleus
+- Uncus
+- Metencephalon
+- Perirhinal cortex
+- Corticospinal tract — Pyramidal tract
+- Mesolimbic pathway — Reward pathway
+- Arcuate fasciculus
+- Area postrema
+- Arbor vitae
+- Foramen of Magendie — Median aperture
+- Foramina of Luschka — Foramen of Luschka | Lateral apertures
+- Central canal
+- Arachnoid granulations — Arachnoid villi | Pacchionian granulations
+- Dural venous sinuses — Dural sinuses | Superior sagittal sinus | Venous sinuses
+- Glymphatic system
+- Flocculonodular lobe
+- Nucleus of the solitary tract — Solitary nucleus | Nucleus tractus solitarius | NTS
+- Nucleus ambiguus
+- Vestibular nuclei
+- Cochlear nuclei
+- Trigeminal nuclei
+- Hypoglossal nucleus
+- Facial nucleus
+- Edinger-Westphal nucleus
+- Oculomotor nucleus
+- Abducens nucleus
+- Nucleus basalis — Nucleus basalis of Meynert | Basal nucleus of Meynert
+- Ventromedial nucleus
+- Dorsomedial nucleus
+- Lateral hypothalamus
+- Tuber cinereum
+- Bed nucleus of the stria terminalis — BNST
+- Stria terminalis
+- Stria medullaris
+- Mammillothalamic tract
+- Indusium griseum
+- External capsule
+- Extreme capsule
+- Superior frontal gyrus
+- Middle frontal gyrus
+- Inferior frontal gyrus
+- Superior temporal gyrus
+- Middle temporal gyrus
+- Inferior temporal gyrus
+- Superior parietal lobule
+- Inferior parietal lobule
+- Gyrus rectus
+- Paracentral lobule
+- Retrosplenial cortex
+- Piriform cortex
+- Medial forebrain bundle
+- Uncinate fasciculus
+- Superior longitudinal fasciculus
+- Cerebellar tonsils
+- Nodulus
+- Hippocampal commissure
+- Lamina terminalis
+- Interthalamic adhesion — Massa intermedia | Intermediate mass
+- Pretectum
+- Substantia innominata
+- Ventral pallidum
+- Thalamic reticular nucleus
+- Nigrostriatal pathway
+- Inferior olivary nucleus
+- Pontine nuclei
+- Mesocortical pathway
+- Tuberoinfundibular pathway
+- Cerebral arteries — Middle cerebral artery | Anterior cerebral artery | Posterior cerebral artery | Basilar artery
+- Purkinje layer
+- Granular layer
+- Molecular layer
+- Archicortex
+- Paleocortex
+- Allocortex
+- Subiculum
+- Hippocampal sulcus
+- Operculum
+- Planum temporale
+- Claustrum
+- Locus coeruleus — Locus ceruleus | Locus caeruleus | Blue spot
+- Zona incerta
+- Rhinencephalon — Smell brain | Olfactory brain
+- Basal forebrain
+- Cerebellar cortex
+- Pyramidal decussation — Decussation of the pyramids | Motor decussation
+- Area MT — V5 | MT | Middle temporal area
+- Organ of Corti — Spiral organ
+- Vomeronasal organ — Jacobson's organ | Organ of Jacobson | VNO
+- Lateral pterygoid — Medial pterygoid | Pterygoids | Pterygoid
+- Digastric
+- Mylohyoid
+- Geniohyoid
+- Sternohyoid
+- Omohyoid
+- Thyrohyoid — Sternothyroid
+- Genioglossus
+- Hyoglossus — Styloglossus | Palatoglossus
+- Risorius
+- Mentalis
+- Procerus
+- Corrugator supercilii — Corrugator
+- Nasalis
+- Levator labii superioris — Levator labii superioris alaeque nasi
+- Depressor anguli oris
+- Levator palpebrae superioris
+- Superior rectus — Inferior rectus | Medial rectus | Lateral rectus
+- Superior oblique — Inferior oblique
+- Tensor tympani
+- Cricothyroid — Posterior cricoarytenoid
+- Longus colli — Longus capitis
+- Semispinalis — Semispinalis capitis
+- Longissimus
+- Iliocostalis
+- Spinalis
+- Rotatores
+- Serratus posterior — Serratus posterior superior | Serratus posterior inferior
+- Subclavius
+- Pronator quadratus
+- Flexor pollicis longus — Flexor pollicis brevis
+- Abductor pollicis longus — Abductor pollicis brevis
+- Extensor pollicis longus — Extensor pollicis brevis
+- Opponens pollicis
+- Adductor pollicis
+- Lumbricals — Lumbrical
+- Interossei — Dorsal interossei | Palmar interossei
+- Abductor digiti minimi
+- Extensor indicis
+- Extensor digiti minimi
+- Cremaster
+- Bulbospongiosus — Ischiocavernosus
+- Coccygeus
+- Abductor hallucis
+- Flexor digitorum brevis — Flexor digitorum longus
+- Quadratus plantae
+- Peroneus tertius — Fibularis tertius
+- Articularis genus
+- Dartos
+- Stapedius
+- Arrector pilorum — Goosebump muscle | Erector pili
+- Ductus venosus
+- Vasa vasorum
+- Vasa recta
+- Afferent arteriole — Efferent arteriole
+- Ophthalmic artery — Central retinal artery
+- Maxillary artery
+- Lingual artery
+- Occipital artery
+- Superior thyroid artery — Inferior thyroid artery | Thyroid artery
+- Thyrocervical trunk
+- Middle meningeal artery
+- Anterior communicating artery — Posterior communicating artery
+- Sagittal sinus — Dural sinus | Transverse sinus | Sigmoid sinus | Cavernous sinus
+- Great cerebral vein — Vein of Galen
+- Bronchial artery — Bronchial arteries
+- Phrenic artery — Inferior phrenic artery
+- Suprarenal artery — Adrenal artery
+- Gastric artery — Left gastric artery | Right gastric artery
+- Gastroduodenal artery
+- Gastroepiploic artery — Gastro-omental artery
+- Cystic artery
+- Superior mesenteric vein — Inferior mesenteric vein | Mesenteric vein
+- Pudendal artery — Internal pudendal artery
+- Obturator artery
+- Gluteal artery — Superior gluteal artery | Inferior gluteal artery
+- Deep femoral artery — Profunda femoris | Deep artery of the thigh
+- Peroneal artery — Fibular artery
+- Plantar arch — Palmar arch | Deep palmar arch | Superficial palmar arch
+- Hemiazygos vein
+- Retromandibular vein
+- Emissary vein — Emissary veins
+- Thebesian veins — Venae cordis minimae
+- Great cardiac vein — Middle cardiac vein
+- Marginal artery — Marginal artery of Drummond
+- Artery of Adamkiewicz — Adamkiewicz | Great radicular artery
+- Dorsal scapular nerve
+- Subscapular nerve
+- Pectoral nerve — Medial pectoral nerve | Lateral pectoral nerve
+- Anterior interosseous nerve — Posterior interosseous nerve
+- Supraorbital nerve — Supratrochlear nerve | Frontal nerve
+- Infraorbital nerve
+- Mental nerve
+- Auriculotemporal nerve
+- Great auricular nerve
+- Nasociliary nerve — Lacrimal nerve
+- Zygomatic nerve
+- Buccal nerve
+- Greater petrosal nerve — Lesser petrosal nerve | Petrosal nerve
+- Hypogastric nerve — Pelvic splanchnic nerves
+- Subcostal nerve
+- Suboccipital nerve
+- Ansa cervicalis
+- Supraclavicular nerve — Supraclavicular nerves
+- Transverse cervical nerve
+- Posterior femoral cutaneous nerve
+- Nerve to obturator internus — Nerve to quadratus femoris
+- Medial cutaneous nerve of the forearm — Medial antebrachial cutaneous nerve
+- Vidian nerve — Nerve of the pterygoid canal
+- Nervus intermedius — Nerve of Wrisberg
+- Carotid sinus nerve — Hering's nerve
+- Coccygeal nerve
+- Cluneal nerves — Cluneal nerve
+- Terminal nerve — Cranial nerve zero | Nervus terminalis | CN 0
+- Arnold's nerve — Auricular branch of the vagus | Alderman's nerve
+- Antitragus
+- Scapha
+- Triangular fossa
+- Intertragic notch
+- Endolymph
+- Perilymph
+- Scala vestibuli — Scala tympani | Scala media | Cochlear duct
+- Tectorial membrane
+- Reissner's membrane — Vestibular membrane
+- Stria vascularis
+- Ampulla — Crista ampullaris | Cupula
+- Modiolus
+- Helicotrema
+- Mastoid — Mastoid air cells | Mastoid antrum
+- Umbo
+- Pars flaccida — Pars tensa
+- Limbus — Corneal limbus
+- Trabecular meshwork
+- Canal of Schlemm — Schlemm's canal
+- Bowman's layer — Bowman's membrane
+- Descemet's membrane
+- Corneal endothelium — Corneal epithelium | Corneal stroma
+- Ora serrata
+- Lens capsule
+- Hyaloid canal — Cloquet's canal
+- Tenon's capsule
+- Tarsal plate
+- Punctum — Lacrimal punctum | Puncta
+- Canaliculus — Lacrimal canaliculus | Lacrimal sac
+- Bruch's membrane
+- Uvea — Uveal tract
+- Dilator pupillae — Iris dilator | Sphincter pupillae
+- Muller cells — Amacrine cells | Horizontal cells
+- Dua's layer — Dua layer | Pre-Descemet's layer
+
+### Tier 6: rare jackpots (3)
+
+- Anatomical snuffbox — Snuffbox
+- Fabella — Fabella bone
+- Mesentery
+
+## Refused on purpose (12)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Body | Body part | Part | Parts | Human | Person | Everything | Limb | Limbs | Organ | Inside | Outside — "Which part? The deep wants a name."
+- Wing | Wings | Beak | Fin | Horn | Horns | Hoof | Claw | Gills | Tentacle | Antenna | Scales | Feathers | Fur — "Not on a human. Not on the surface, anyway."
+- Shirt | Shoe | Hat | Glasses | Ring | Watch | Tattoo | Wig — "Worn on the body, but not part of it."
+- Refused without a reason (near misses of real answers): Hard | Harm | Beg | Log | Band | Hind | Eel | Rose | Bark

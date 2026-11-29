@@ -1,0 +1,125 @@
+id: stadiums
+text: Name a famous sports stadium or ground.
+category: sport
+flavor: Roaring crowds under floodlights. The deep has its own amphitheatre, but nobody comes to the games.
+rules: Any stadium, ground, arena or sporting venue, past or present, by its name or common nickname.
+---
+1 MCG | Melbourne Cricket Ground | The G
+1 SCG | Sydney Cricket Ground
+1 Wembley | Wembley Stadium
+1 Old Trafford
+1 The Gabba | Gabba | Brisbane Cricket Ground
+1 Lord's | Lords | Lord's Cricket Ground
+2 Adelaide Oval
+2 Optus Stadium | Perth Stadium
+2 Marvel Stadium | Docklands | Etihad Stadium
+2 Accor Stadium | Stadium Australia | ANZ Stadium | Homebush
+2 Suncorp Stadium | Lang Park
+2 Allianz Stadium | Sydney Football Stadium
+2 AAMI Park
+2 Rod Laver Arena
+2 Bellerive Oval | Blundstone Arena
+2 WACA | The WACA
+2 Kardinia Park | GMHBA Stadium
+2 Brookvale Oval | 4 Pines Park
+2 Eden Park
+2 Camp Nou | Nou Camp | Spotify Camp Nou
+2 Santiago Bernabéu | Bernabeu | Bernabéu
+2 Anfield
+2 Stamford Bridge
+2 Emirates Stadium | The Emirates
+2 Highbury
+2 Etihad | City of Manchester Stadium
+2 Tottenham Hotspur Stadium | White Hart Lane
+2 St James' Park | St James Park
+2 Goodison Park
+2 Villa Park
+2 Celtic Park | Parkhead
+2 Ibrox
+2 Hampden Park
+2 Murrayfield
+2 Twickenham
+2 Millennium Stadium | Principality Stadium
+3 Croke Park
+3 Aviva Stadium | Lansdowne Road
+3 Stade de France
+3 Parc des Princes
+3 San Siro | Giuseppe Meazza
+3 Allianz Arena
+3 Signal Iduna Park | Westfalenstadion
+3 Johan Cruyff Arena | Amsterdam Arena
+3 Maracanã | Maracana
+3 Estadio Azteca | Azteca
+3 La Bombonera | Bombonera
+3 Monumental | El Monumental
+3 Yankee Stadium
+3 Fenway Park
+3 Wrigley Field
+3 Dodger Stadium
+3 Madison Square Garden | MSG
+3 Lambeau Field
+3 AT&T Stadium | Cowboys Stadium
+3 SoFi Stadium
+3 Rose Bowl
+3 Soldier Field
+3 MetLife Stadium
+3 Arrowhead Stadium
+3 Superdome | Caesars Superdome
+3 Staples Center | Crypto.com Arena
+3 Augusta National | Augusta
+3 St Andrews | Old Course
+3 Wimbledon | All England Club | Centre Court
+3 Roland Garros | Stade Roland Garros
+3 Arthur Ashe Stadium | Flushing Meadows
+3 Melbourne Park
+3 Flemington
+3 Randwick | Royal Randwick
+3 Bathurst | Mount Panorama
+3 Albert Park
+3 Silverstone
+3 Monza
+3 Monaco | Circuit de Monaco
+3 Spa | Spa-Francorchamps
+3 Suzuka
+3 Indianapolis Motor Speedway | Indy | The Brickyard
+3 Daytona | Daytona International Speedway
+3 Eden Gardens
+3 Narendra Modi Stadium | Motera
+3 Wankhede | Wankhede Stadium
+3 The Oval | Kennington Oval
+3 Headingley
+3 Trent Bridge
+3 Edgbaston
+3 Old Trafford Cricket Ground
+3 Newlands
+3 Wanderers
+3 Basin Reserve
+3 Hagley Oval
+4 Lancaster Park
+4 Ellis Park
+4 Loftus Versfeld
+4 Bird's Nest | Beijing National Stadium
+4 Colosseum | The Colosseum
+4 Circus Maximus
+4 Tokyo Dome
+4 Lusail Stadium
+4 Waverley Park | VFL Park
+4 Princes Park | Ikon Park
+4 Victoria Park
+4 Moorabbin
+4 Arden Street
+4 Windy Hill
+4 Punt Road | Punt Road Oval
+4 Junction Oval
+4 Leichhardt Oval
+4 Henson Park
+4 Belmore Oval
+4 Penrith Stadium | BlueBet Stadium
+4 Shark Park | PointsBet Stadium
+4 McDonald Jones Stadium | Newcastle International Sports Centre
+4 Cbus Super Stadium | Robina
+4 Manuka Oval
+4 Canberra Stadium | GIO Stadium
+3 Panathenaic Stadium | Panathinaiko
+6 Rungrado 1st of May Stadium | Rungrado | May Day Stadium :: Pyongyang's great stadium, said to hold 114,000, built in 1989 to look like a magnolia. It hosts North Korea's mass games.
+x Stadium | Ground | Arena | Oval | Field | Pitch | Court | Track :: Which one? The deep wants a name.

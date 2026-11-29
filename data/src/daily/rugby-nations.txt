@@ -1,0 +1,48 @@
+id: rugby-nations
+text: Name a country that plays international rugby union.
+category: sport
+flavor: Scrums, lineouts and anthems sung through tears. The deep has watched a few rucks tumble overboard.
+rules: Any country or national union with a men's or women's rugby union Test side, by its name or its team's nickname.
+---
+1 New Zealand | NZ | All Blacks | Black Ferns | Aotearoa | Kiwis
+1 Australia | Wallabies | Wallaroos
+1 South Africa | Springboks | Boks | Bokke
+1 England | Red Roses
+1 Wales | Cymru
+1 Ireland | Irish
+1 Scotland
+1 France | Les Bleus
+2 Argentina | Los Pumas | Pumas
+2 Italy | Azzurri | Italia
+2 Fiji | Flying Fijians
+2 Samoa | Manu Samoa
+2 Tonga | Ikale Tahi | Sea Eagles
+2 Japan | Brave Blossoms
+2 Georgia | Lelos | Sakartvelo
+2 Uruguay | Los Teros
+2 Romania | The Oaks | Stejarii
+2 Canada | Canucks
+2 United States | USA | US Eagles | America
+2 Portugal | Os Lobos
+2 Namibia | Welwitschias
+2 Chile | Los Cóndores | Los Condores
+2 Spain | Los Leones | España
+2 Russia | The Bears
+2 Hong Kong | Hong Kong China
+2 Kenya | Simbas
+2 Zimbabwe | Sables
+2 Germany
+2 Netherlands | Holland
+2 Belgium | Black Devils
+3 Papua New Guinea | PNG
+3+ Cook Islands | Niue | Tahiti | American Samoa | Solomon Islands | Vanuatu | New Caledonia
+3+ South Korea / Korea | Sri Lanka | Malaysia | Singapore | Philippines | Kazakhstan | China | Taiwan / Chinese Taipei | Thailand | India | UAE / United Arab Emirates
+3+ Brazil / Tupis | Paraguay | Colombia | Mexico | Jamaica | Trinidad and Tobago | Cayman Islands | Bermuda | Guyana
+3+ Ivory Coast / Côte d'Ivoire | Morocco | Tunisia | Madagascar | Senegal | Uganda | Zambia | Nigeria | Algeria | Ghana | Botswana
+3+ Poland | Switzerland | Sweden | Czechia / Czech Republic | Ukraine | Lithuania | Latvia | Croatia | Serbia | Malta | Moldova | Israel | Denmark | Norway | Finland | Hungary | Austria | Luxembourg | Andorra | Slovenia | Bulgaria
+3+~ British and Irish Lions / British & Irish Lions / Lions :: A touring side of four nations, not one country. The deep counts it.
+3~ Barbarians | Baa-Baas :: An invitational club, not a country. The deep lets it run on anyway.
+3~ Great Britain :: Britain plays rugby sevens at the Olympics. The deep counts it.
+6 Monaco :: Monaco's national rugby team has played in Europe's lower divisions and in sevens. The deep finds a team of a principality charming.
+6 Guam :: The tiny Pacific island has had its own rugby union, with a Test side that has played in Asian tournaments. The deep counts every islander.
+x Rugby | Rugby league | Union | League | Six Nations | World Cup | Tri Nations | Rugby Championship | Super Rugby :: A competition, not a country. Who plays in it?

@@ -1,0 +1,77 @@
+id: shipping-ports
+text: Name a major cargo port.
+category: geography
+flavor: Cranes like iron herons, ships stacked with boxes. Every so often a container falls overboard to the deep.
+rules: Any port known for container, bulk or other cargo shipping, by the port or its city.
+---
+1 Shanghai
+1 Singapore
+1 Rotterdam
+2 Hong Kong
+2 Los Angeles | LA | Port of Los Angeles
+2 Long Beach
+2 Hamburg
+2 Antwerp | Antwerpen | Antwerp-Bruges
+2 Dubai | Jebel Ali
+2 Shenzhen | Yantian
+2 Busan | Pusan
+2 Sydney | Port Botany | Botany Bay
+2 Melbourne
+2 New York | New Jersey | Newark | Port Elizabeth
+3 Ningbo | Ningbo-Zhoushan
+3 Guangzhou | Canton
+3 Qingdao
+3 Tianjin
+3 Xiamen
+3 Kaohsiung
+3 Port Klang | Klang
+3 Felixstowe
+3 Southampton
+3 Bremerhaven | Bremen
+3 Le Havre
+3 Marseille | Marseilles
+3 Valencia
+3 Algeciras
+3 Piraeus
+3 Genoa
+3 Brisbane
+3 Fremantle | Perth
+3 Port Hedland
+3 Newcastle
+3 Tokyo
+3 Yokohama
+3 Kobe
+3 Osaka
+3 Nagoya
+3 Auckland
+3 Tauranga
+3 Vancouver
+3 Savannah
+3 Houston
+3 Seattle | Tacoma
+3 Oakland
+3 Santos
+3 Durban
+3 Mumbai | Bombay | Nhava Sheva | Jawaharlal Nehru Port | JNPT
+3 Colombo
+3 Jeddah
+3 Port Said
+3 Mombasa
+3 Lagos | Apapa
+3 Liverpool
+3 London | Tilbury | London Gateway
+3 St Petersburg
+3 Gdansk
+3 Istanbul | Ambarli
+3 Haifa
+3 New Orleans
+3 Montreal
+3 Halifax
+3 Manila
+3 Jakarta | Tanjung Priok
+3 Ho Chi Minh City | Saigon | Cat Lai
+3 Laem Chabang | Bangkok
+4+ Tanjung Pelepas | Tangier Med / Tanger Med / Tangier | Salalah | Gioia Tauro | Mundra | Karachi | Chittagong | Callao | Buenos Aires | Cartagena | Balboa | Colon | Manzanillo | Prince Rupert | Corpus Christi | Novorossiysk | Dampier | Gladstone | Hay Point | Port Kembla | Geelong | Adelaide | Darwin | Townsville | Lyttelton | Dalian | Lianyungang | Rizhao | Tangshan | Yingkou | Incheon | Gwangyang | Khalifa Port / Abu Dhabi | Dammam | Sohar | Djibouti | Dar es Salaam | Tema | Abidjan | Dakar | Cape Town | Port Elizabeth South Africa | Ngqura | Gothenburg | Aarhus | Zeebrugge | Dunkirk | Barcelona | Trieste | Koper | Constanta | Odessa | Riga | Klaipeda | Bilbao | Lisbon | Sines | Baltimore | Norfolk | Charleston | Jacksonville | Miami | Philadelphia | Portland | Anchorage | Veracruz | Lazaro Cardenas | Kingston | Freeport | Montevideo | Valparaiso | San Antonio
+6 South Louisiana | Port of South Louisiana :: It stretches 54 miles along the Mississippi between New Orleans and Baton Rouge, one of the busiest bulk ports in the Americas by tonnage.
+x Port | Harbour | Harbor | Dock | Docks | Wharf | Container | Ship :: Which port? The deep wants a name.
+x Suez Canal | Panama Canal | Suez | Panama | Strait of Malacca | Strait of Hormuz :: A busy shipping route, but not a port.

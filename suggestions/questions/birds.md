@@ -1,0 +1,669 @@
+# Name a bird.
+
+Question id: `birds` · category: nature · source: `data/easy.json`
+
+Rules: Any kind of bird, wild or tame, by its everyday name or its species. Birds from fiction don't count.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (630 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (7)
+
+- Robin — Robins | Robin redbreast | European robin | American robin
+- Sparrow — Sparrows | House sparrow
+- Eagle — Eagles | Bald eagle | Golden eagle | Wedge-tailed eagle | Wedgie | Aquila | American Eagle | American Bald Eagle | Haliaeetus leucocephalus | Berkut | Aquila chrysaetos | Eaglehawk | Wedge-tail | Aquila audax
+- Parrot — Parrots | Polly
+- Pigeon — Pigeons | Dove | Doves | Rock dove | Rock pigeon | Turtle dove | Wood pigeon
+- Owl — Owls | Barn owl | Snowy owl | Tawny owl | Hoot owl | Ullu | Strigiformes | Strigidae | Strigid | Western Barn Owl | American Barn Owl | Common Barn Owl | Tyto | White owl | Australian barn owl | Tyto alba | Tytonidae | Tytonid | Brown Owl | Strix aluco | Arctic Owl | Bubo scandiacus | Nyctea scandiaca | Snowy | Snow owl | Great Horned Owl | Tiger Owl | Horned owl | Bubo virginianus
+- Penguin — Penguins | Emperor penguin | Little penguin | Fairy penguin | King penguin | Spheniscidae | Sphenisciformes | Penguin bird | Pengwen | Emperor | Aptenodytes forsteri | King | Aptenodytes patagonicus | Little Blue Penguin | Blue Penguin | Korora | Little blue | Eudyptula | Phillip Island penguin
+
+### Tier 2: common (23)
+
+- Crow — Crows | Raven | Ravens | Rook | Jackdaw | Magpie | Magpies | Australian magpie | Currawong
+- Duck — Ducks | Duckling | Mallard | Drake
+- Swan — Swans | Black swan | Mute swan | Cygnet
+- Seagull — Gull | Gulls | Seagulls | Silver gull
+- Chicken — Hen | Rooster | Cockerel | Chook | Chooks | Chickens
+- Kookaburra — Laughing kookaburra | Kookaburras
+- Cockatoo — Sulphur-crested cockatoo | Galah | Corella | Cocky
+- Budgie — Budgerigar | Budgies
+- Emu — Emus | Dromaius | Dromaius novaehollandiae | Emu bird | Emoo | Emew | Eemu | Emue | Eemoo
+- Ostrich — Ostriches | Common Ostrich | Struthio camelus | Struthio | African ostrich | Ostrich bird | Ostridge | Ostrige | Austrich
+- Flamingo — Flamingos | Flamingoes
+- Hummingbird — Hummingbirds
+- Peacock — Peafowl | Peahen | Peacocks
+- Hawk — Hawks | Falcon | Falcons | Peregrine falcon | Kestrel | Chicken Hawk | Hen Hawk | Baaz | Baz | Accipitridae | Accipitrid | Accipitriformes | Tiercel | Tercel | Falco | Falconid | Falconidae | Falconiformes | Common Kestrel | Eurasian Kestrel | Windhover | Kestrel falcon | Kestrel hawk | Falco tinnunculus | Peregrine | Duck Hawk | Shaheen | Shaheen Falcon | Shahin | Black shaheen | Falco peregrinus | Paragon falcon | Peregrin | Perigrine
+- Blackbird — Blackbirds
+- Woodpecker — Woodpeckers
+- Turkey — Turkeys
+- Goose — Geese | Gander | Gosling
+- Kiwi — Kiwis | Kiwi bird | Apteryx | Keewee | Kiwee
+- Pelican — Pelicans
+- Lorikeet — Rainbow lorikeet | Lorikeets
+- Starling — Starlings
+- Canary — Canaries
+
+### Tier 3: known to fans (32)
+
+- Blue jay — Jay | Jays
+- Cardinal — Northern cardinal
+- Wren — Wrens | Fairy-wren | Superb fairy-wren | Blue wren
+- Finch — Finches | Goldfinch | Zebra finch | Chaffinch | Bullfinch | Greenfinch
+- Swallow — Swallows | Welcome swallow | Martin | House martin
+- Swift — Swifts
+- Thrush — Song thrush | Mistle thrush
+- Heron — Herons | Egret | Egrets | Grey heron
+- Stork — Storks
+- Crane — Cranes | Brolga
+- Ibis — Bin chicken | Australian white ibis | Tip turkey | Ibises
+- Toucan — Toucans
+- Macaw — Macaws
+- Cockatiel — Cockatiels
+- Vulture — Vultures | Condor | Buzzard | Gidh | Giddh | Vulcher | Vultcher | Condors
+- Albatross — Albatrosses
+- Puffin — Puffins
+- Kingfisher — Kingfishers
+- Lyrebird — Superb lyrebird
+- Cassowary — Cassowaries | Casuarius | Cassowary bird
+- Pheasant — Pheasants
+- Quail — Quails
+- Lark — Skylark | Larks
+- Nightingale — Nightingales
+- Tit — Blue tit | Great tit | Chickadee
+- Myna — Mynah | Indian myna | Noisy miner | Miner bird
+- Willie wagtail — Wagtail
+- Cuckoo — Cuckoos
+- Rosella — Crimson rosella | Eastern rosella
+- Tawny frogmouth — Frogmouth
+- Cormorant — Shag
+- Oriole — Baltimore oriole
+
+### Tier 4: obscure (152)
+
+- Bowerbird — Satin bowerbird
+- Kea
+- Kakapo — Owl parrot | Strigops | Strigops habroptilus | Kakapo parrot | Cacapo | Cackapo | Flightless parrot
+- Tui
+- Dodo — Raphus | Dodo bird | Raphus cucullatus | Doe doe | Doh doh
+- Bird of paradise — Birds of paradise
+- Roadrunner
+- Mockingbird
+- Grouse — Ptarmigan
+- Partridge
+- Sandpiper — Curlew | Plover | Lapwing | Masked lapwing | Spur-winged plover
+- Osprey — Fish Hawk | Sea Hawk | Western Osprey | Eastern Osprey | Pandion | Pandion haliaetus | Pandionidae
+- Tern — Arctic tern
+- Gannet — Booby | Blue-footed booby
+- Hornbill
+- Nuthatch
+- Treecreeper
+- Warbler
+- Pardalote
+- Honeyeater
+- Moorhen — Coot | Swamphen | Purple swamphen | Pukeko
+- Grebe
+- Loon — Diver
+- Bittern
+- Spoonbill
+- Frigatebird
+- Shoebill
+- Secretary bird — Sagittarius serpentarius | Sagittariidae
+- Quetzal
+- Hoatzin
+- Kite — Milvus
+- Red Kite — Glede | Milvus milvus
+- Sparrowhawk — Eurasian Sparrowhawk | Accipiter nisus
+- Harrier — Circus
+- Hen Harrier — Circus cyaneus
+- Marsh Harrier — Western Marsh Harrier
+- Merlin — Pigeon Hawk | Merlin falcon | Falco columbarius
+- Hobby — Eurasian Hobby | Hobby falcon | Falco subbuteo
+- Goshawk — Northern Goshawk | Eurasian Goshawk | Accipiter gentilis | Astur gentilis | Astur
+- Eagle Owl — Eurasian Eagle-Owl | Bubo | Bubo bubo
+- Little Owl — Athene | Athene noctua
+- Harpy Eagle — Harpy | American Harpy Eagle | Harpia harpyja
+- Andean Condor — Vultur gryphus
+- California Condor — Gymnogyps | Gymnogyps californianus
+- Red-tailed Hawk — Redtail | Red-tailed buzzard | Buteo jamaicensis
+- White-tailed Eagle — White-tailed Sea Eagle | Erne | Grey Sea Eagle | Eurasian Sea Eagle
+- Sea Eagle — Haliaeetus
+- Griffon Vulture — Griffon | Eurasian Griffon | Gyps | Gyps fulvus
+- Turkey Vulture — Turkey Buzzard | Cathartes | Cathartes aura
+- Caracara
+- Gyrfalcon — Gyr | Gryfalcon | Falco rusticolus
+- Bearded Vulture — Lammergeier | Lammergeyer | Ossifrage | Lammergeier vulture | Gypaetus | Gypaetus barbatus
+- Common Buzzard — Eurasian Buzzard | Steppe Buzzard | Buteo buteo
+- Honey Buzzard — European Honey Buzzard | Pernis | Pernis apivorus
+- Rough-legged Buzzard — Rough-legged Hawk | Roughleg
+- Black Kite — Pariah Kite | Cheel | Chil | Fork-tailed kite | Black-eared kite | Milvus migrans | Firehawk | Firehawks
+- Montagu's Harrier — Montague's Harrier
+- Northern Harrier — Marsh Hawk
+- Pallid Harrier
+- Cooper's Hawk
+- Sharp-shinned Hawk — Sharpie
+- Red-shouldered Hawk
+- Broad-winged Hawk
+- Swainson's Hawk
+- Ferruginous Hawk
+- Harris's Hawk — Harris Hawk | Bay-winged Hawk
+- American Kestrel — American sparrowhawk | Falco sparverius
+- Lesser Kestrel
+- Saker Falcon — Saker
+- Lanner Falcon — Lanner | Lanneret | Falco biarmicus
+- Prairie Falcon
+- Red-footed Falcon
+- Eleonora's Falcon
+- Steppe Eagle
+- Imperial Eagle — Eastern Imperial Eagle
+- Spanish Imperial Eagle — Iberian Imperial Eagle | Adalbert's Eagle
+- Booted Eagle
+- Bonelli's Eagle
+- Short-toed Eagle — Short-toed Snake Eagle
+- Martial Eagle — Polemaetus | Polemaetus bellicosus
+- Crowned Eagle — African Crowned Eagle | Crowned Hawk-Eagle | Stephanoaetus | Stephanoaetus coronatus
+- Tawny Eagle
+- Verreaux's Eagle
+- Black Eagle — Indian black eagle | Ictinaetus malaiensis
+- Philippine Eagle — Monkey-eating Eagle | Great Philippine Eagle | Haribon | Pithecophaga | Pithecophaga jefferyi
+- Steller's Sea Eagle — Steller's Eagle | Pacific Sea Eagle | Kamchatka sea eagle | Kamchatkan sea eagle | Haliaeetus pelagicus
+- African Fish Eagle — African Sea Eagle | African eagle
+- Fish Eagle — Fishing Eagle
+- Bateleur — Bateleur Eagle | Terathopius | Terathopius ecaudatus
+- Snake Eagle — Circaetus
+- Serpent Eagle — Spilornis
+- Hawk-Eagle — Spizaetus | Nisaetus
+- Crested Caracara — Northern Crested Caracara | Southern Crested Caracara | Mexican eagle | Mexican buzzard | Audubon's caracara | Northern caracara | Southern caracara
+- Egyptian Vulture — Pharaoh's Chicken | White Scavenger Vulture | Scavenger Vulture | Neophron | Neophron percnopterus
+- Black Vulture — American Black Vulture | Coragyps | Coragyps atratus
+- Cinereous Vulture — Monk Vulture | Eurasian Black Vulture | Aegypius | Aegypius monachus
+- King Vulture — Sarcoramphus | Sarcoramphus papa
+- Hooded Vulture
+- Lappet-faced Vulture — Nubian Vulture
+- White-backed Vulture — African White-backed Vulture
+- Rüppell's Vulture — Rüppell's Griffon
+- Cape Vulture — Cape Griffon
+- Snail Kite — Everglade Kite
+- Swallow-tailed Kite
+- Mississippi Kite
+- Black-winged Kite — Elanus | Elanus caeruleus
+- Brahminy Kite — Red-backed Sea Eagle
+- Whistling Kite
+- White-tailed Kite
+- Haast's Eagle — Harpagornis | Pouakai | Hokioi | Hieraaetus moorei
+- Shikra
+- Old World Vulture — Old World Vultures
+- New World Vulture — New World Vultures | Cathartidae | Cathartid | Cathartiformes
+- Long-eared Owl — Asio otus
+- Short-eared Owl — Pueo | Asio flammeus
+- Burrowing Owl — Burrowing Owls
+- Screech Owl — Megascops
+- Elf Owl — Micrathene | Micrathene whitneyi
+- Great Grey Owl — Lapland Owl | Great Gray Owl
+- Barred Owl
+- Spotted Owl — Northern Spotted Owl | Mexican Spotted Owl | California spotted owl | Strix occidentalis
+- Pygmy Owl — Glaucidium
+- Scops Owl — Eurasian Scops Owl | Common Scops Owl | Otus | Otus scops
+- Hawk Owl — Northern Hawk-Owl | Surnia | Surnia ulula
+- Fish Owl — Fishing Owl | Ketupa
+- Saw-whet Owl — Northern Saw-whet Owl | Aegolius | Aegolius acadicus
+- Tengmalm's Owl — Boreal Owl
+- Ural Owl
+- Morepork — Ruru | Morepork owl
+- Boobook — Southern Boobook | Mopoke | Ninox | Boobook owl | Southern boobook owl | Mopoke owl
+- Owlet — Owlets
+- Rhea — Nandu | Rhea bird | Rea | Ria | Reah
+- Moa — Dinornithiformes | Moa bird | Moah
+- Great Auk — Garefowl | Pinguinus | Pinguinus impennis | Penguin of the north
+- Takahe — South Island Takahe | Notornis | Porphyrio hochstetteri
+- Weka — Maori hen | Woodhen | Gallirallus australis | Weka rail
+- Adélie Penguin — Adelie | Pygoscelis adeliae
+- Gentoo Penguin — Gentoo | Pygoscelis papua
+- Chinstrap Penguin — Chinstrap | Ringed penguin | Bearded penguin | Stonecracker penguin
+- Macaroni Penguin — Macaroni
+- Rockhopper Penguin — Rockhopper | Southern Rockhopper | Northern Rockhopper | Eastern Rockhopper | Moseley's penguin | Southern rockhopper penguin
+- African Penguin — Jackass Penguin | Cape Penguin | Black-footed penguin | Spheniscus demersus
+- Humboldt Penguin — Humboldt | Peruvian penguin
+- Galápagos Penguin — Galapagos
+- Magellanic Penguin — Magellanic
+- Yellow-eyed Penguin — Yellow-eyed | Hoiho | Megadyptes
+- Elephant Bird — Aepyornis | Aepyornis maximus | Vorompatra | Apyornis
+- Steamer Duck — Tachyeres | Flightless duck
+- Flightless Cormorant — Galápagos Cormorant | Phalacrocorax harrisi | Nannopterum harrisi
+- Kagu — Cagou | Rhynochetos jubatus
+- Terror Bird — Terror birds | Phorusrhacid | Phorusrhacos | Phorusrhacidae
+- Ratite — Ratites
+
+### Tier 5: expert (415)
+
+- Bee hummingbird
+- Passenger pigeon
+- Accipiter — Accipiters
+- Buteo — Buteos
+- Falconet — Falconets
+- Forest Falcon
+- Bat Hawk
+- Bat Falcon
+- Aplomado Falcon
+- Barbary Falcon
+- Sooty Falcon
+- Amur Falcon — Eastern red-footed falcon | Falco amurensis
+- New Zealand Falcon — Kārearea | Bush Falcon
+- Brown Falcon
+- Black Falcon
+- Grey Falcon — Gray Falcon
+- Australian Hobby — Little Falcon
+- Pygmy Falcon — African Pygmy Falcon
+- Nankeen Kestrel — Australian Kestrel
+- Mauritius Kestrel
+- Striated Caracara — Johnny Rook | Forster's Caracara
+- Chimango Caracara — Chimango
+- Yellow-headed Caracara
+- White-headed Vulture
+- Himalayan Vulture — Himalayan Griffon
+- Indian Vulture — Long-billed Vulture
+- White-rumped Vulture — Oriental White-backed Vulture
+- Teratorn — Teratornis | Aiolornis | Teratornithidae
+- Argentavis — Argentavis magnificens | Giant Teratorn
+- White-bellied Sea Eagle — White-breasted Sea Eagle
+- Pallas's Fish Eagle — Pallas's Sea Eagle
+- Little Eagle
+- Lesser Spotted Eagle
+- Greater Spotted Eagle
+- Indian Spotted Eagle
+- Wahlberg's Eagle
+- Long-crested Eagle
+- African Hawk-Eagle
+- Ornate Hawk-Eagle
+- Black Hawk-Eagle
+- Changeable Hawk-Eagle — Crested Hawk-Eagle | Nisaetus cirrhatus
+- Mountain Hawk-Eagle — Hodgson's Hawk-Eagle
+- Crested Serpent Eagle
+- Brown Snake Eagle
+- Black-chested Snake Eagle
+- Crested Eagle
+- Black-chested Buzzard-Eagle — Grey Eagle-Buzzard
+- Buzzard-Eagle
+- Augur Buzzard
+- Jackal Buzzard
+- Long-legged Buzzard
+- Upland Buzzard
+- Lizard Buzzard
+- Grasshopper Buzzard — Grasshopper Buzzard-Eagle
+- White-eyed Buzzard — White-eyed Buzzard-Eagle
+- Grey-faced Buzzard — Grey-faced Buzzard-Eagle | Gray-faced Buzzard
+- Black-breasted Buzzard — Black-breasted kite | Hamirostra melanosternon
+- Crested Honey Buzzard — Oriental Honey Buzzard
+- Zone-tailed Hawk
+- Short-tailed Hawk
+- Grey Hawk — Gray Hawk
+- Roadside Hawk
+- Common Black Hawk — Black hawk | Buteogallus anthracinus
+- Great Black Hawk
+- Savanna Hawk
+- Crane Hawk
+- White Hawk
+- Galápagos Hawk
+- Hawaiian Hawk — ʻIo
+- Ridgway's Hawk
+- White-tailed Hawk
+- Variable Hawk — Red-backed Hawk | Puna Hawk
+- American Goshawk
+- Brown Goshawk
+- Grey Goshawk — White Goshawk | Gray Goshawk
+- Chanting Goshawk
+- Dark Chanting Goshawk
+- Pale Chanting Goshawk
+- Gabar Goshawk
+- Crested Goshawk
+- Black Sparrowhawk — Black Goshawk
+- Levant Sparrowhawk
+- Japanese Sparrowhawk
+- Besra
+- Collared Sparrowhawk
+- Baza — Cuckoo-Hawk
+- Pacific Baza — Crested Hawk | Crested Baza
+- Black-shouldered Kite
+- Hook-billed Kite
+- Letter-winged Kite
+- Square-tailed Kite
+- Plumbeous Kite
+- Swamp Harrier — Australasian Harrier | Kāhu
+- Pied Harrier
+- Spotted Harrier
+- African Marsh Harrier
+- Eastern Marsh Harrier
+- African Harrier-Hawk — Gymnogene | Harrier-Hawk
+- Collared Forest Falcon
+- Oriental Hobby
+- Taita Falcon
+- Orange-breasted Falcon
+- Laggar Falcon — Laggar | Jugger | Falco jugger
+- Red-necked Falcon — Turumti | Red-headed merlin | Falco chicquera
+- Greater Kestrel — White-eyed Kestrel
+- Rock Kestrel
+- Collared Falconet
+- Mountain Caracara
+- Lesser Yellow-headed Vulture
+- Greater Yellow-headed Vulture
+- Slender-billed Vulture
+- Red-headed Vulture — Asian King Vulture | Pondicherry Vulture
+- Eastern Screech Owl
+- Western Screech Owl
+- Whiskered Screech Owl
+- Flammulated Owl
+- Northern Pygmy Owl
+- Eurasian Pygmy Owl
+- Ferruginous Pygmy Owl — Cactus ferruginous pygmy owl | Glaucidium brasilianum
+- Barking Owl — Winking owl | Ninox connivens
+- Powerful Owl
+- Masked Owl — Australian masked owl | Tasmanian masked owl | Tyto novaehollandiae
+- Grass Owl — Australasian Grass Owl | African Grass Owl | Eastern grass owl | Tyto longimembris | Tyto capensis
+- Sooty Owl — Greater sooty owl | Tyto tenebricosa
+- Spectacled Owl — Pulsatrix | Pulsatrix perspicillata
+- Mottled Owl
+- Crested Owl
+- Striped Owl
+- Stygian Owl
+- Rufous Owl
+- Spotted Eagle-Owl
+- Verreaux's Eagle-Owl — Milky Eagle-Owl | Giant Eagle-Owl
+- Pharaoh Eagle-Owl
+- Cape Eagle-Owl
+- Indian Eagle-Owl — Rock Eagle-Owl | Bengal Eagle-Owl
+- Blakiston's Fish Owl — Blakiston's Eagle-Owl
+- Pel's Fishing Owl — Scotopelia | Scotopelia peli
+- Brown Fish Owl
+- Buffy Fish Owl
+- Spotted Owlet — Indian Spotted Owlet
+- Jungle Owlet
+- Forest Owlet
+- Wood Owl — Strix
+- Brown Wood Owl
+- Collared Scops Owl
+- Oriental Scops Owl
+- Brown Hawk-Owl
+- Desert Owl — Hume's Owl
+- Laughing Owl — Whēkau
+- Marsh Owl
+- White-faced Owl — Southern White-faced Owl | Northern White-faced Owl
+- African Wood Owl
+- Pearl-spotted Owlet
+- Red Goshawk — Erythrotriorchis radiatus
+- African Goshawk — Accipiter tachiro
+- Spotted Eagle — Spotted eagles | Clanga
+- Yellow-headed Vulture — Yellow-headed vultures
+- Yellow-billed Kite — Milvus aegyptius
+- Javan Hawk-Eagle
+- Cassin's Hawk-Eagle
+- Ayres's Hawk-Eagle
+- Black-and-white Hawk-Eagle
+- Solitary Eagle — Black Solitary Eagle
+- Chaco Eagle — Crowned Solitary Eagle
+- Gurney's Eagle
+- Sanford's Sea Eagle
+- Madagascar Fish Eagle
+- Grey-headed Fish Eagle — Gray-headed Fish Eagle
+- Lesser Fish Eagle
+- Beaudouin's Snake Eagle
+- Congo Serpent Eagle
+- Philippine Serpent Eagle
+- Madagascar Serpent Eagle
+- Malagasy Crowned Eagle — Stephanoaetus mahery
+- Forest Buzzard
+- Mountain Buzzard
+- Madagascar Buzzard
+- Red-necked Buzzard
+- Rufous-winged Buzzard — Rufous-winged Buzzard-Eagle
+- Himalayan Buzzard
+- Japanese Buzzard
+- Grey-lined Hawk — Gray-lined Hawk
+- Bicoloured Hawk — Bicolored Hawk
+- Tiny Hawk
+- Semicollared Hawk
+- Plumbeous Hawk
+- Slate-coloured Hawk — Slate-colored Hawk
+- Black-collared Hawk
+- Mantled Hawk
+- Barred Hawk
+- Rufous Crab Hawk
+- Chinese Sparrowhawk
+- Ovambo Sparrowhawk
+- Little Sparrowhawk
+- Frances's Sparrowhawk
+- Rufous-breasted Sparrowhawk
+- Black Baza
+- Jerdon's Baza
+- African Cuckoo-Hawk — African Baza
+- Double-toothed Kite
+- Grey-headed Kite — Gray-headed Kite
+- Pearl Kite
+- Slender-billed Kite
+- Scissor-tailed Kite — African Swallow-tailed Kite
+- Cuban Kite
+- Cinereous Harrier
+- Long-winged Harrier
+- Black Harrier
+- Réunion Harrier
+- Malagasy Harrier
+- Madagascar Harrier-Hawk
+- Barred Forest Falcon
+- African Hobby
+- Seychelles Kestrel
+- Madagascar Kestrel
+- Fox Kestrel
+- Grey Kestrel — Gray Kestrel
+- Dickinson's Kestrel
+- Banded Kestrel
+- Spotted Kestrel — Moluccan kestrel | Falco moluccensis
+- Philippine Falconet
+- Pied Falconet
+- White-rumped Falcon — White-rumped pygmy falcon | Polihierax insignis
+- Carunculated Caracara
+- White-throated Caracara
+- Black Caracara
+- Red-throated Caracara
+- Guadalupe Caracara
+- Titanohierax
+- Least Pygmy Owl
+- Mottled Wood Owl
+- Seychelles Scops Owl
+- Philippine Eagle-Owl
+- Dusky Eagle-Owl
+- Tawny Fish Owl
+- Oriental Bay Owl — Phodilus | Phodilus badius
+- Long-whiskered Owlet
+- Asian Barred Owlet — Barred Owlet
+- Collared Owlet
+- Cuban Giant Owl — Ornimegalonyx | Giant Cuban Owl
+- Omani Owl
+- Indian Scops Owl
+- African Scops Owl
+- Tropical Screech Owl
+- Sokoke Scops Owl
+- Lesser Sooty Owl
+- Ashy-faced Owl
+- Madagascar Red Owl
+- Fearful Owl
+- Maned Owl
+- Black-and-white Owl
+- Chaco Owl
+- Rusty-barred Owl
+- Variable Goshawk — Accipiter hiogaster
+- Barred Eagle-Owl — Malay eagle-owl | Ketupa sumatrana | Bubo sumatranus
+- Spotted Wood Owl — Strix seloputo
+- Papuan Eagle — New Guinea harpy eagle | New Guinea eagle | Harpyopsis novaeguineae
+- Black-and-chestnut Eagle — Isidor's eagle | Spizaetus isidori
+- Rufous-bellied Eagle — Rufous-bellied hawk-eagle | Lophotriorchis kienerii
+- Pygmy Eagle — Hieraaetus weiskei
+- Western Banded Snake Eagle — Banded snake eagle | Circaetus cinerascens
+- Southern Banded Snake Eagle — Circaetus fasciolatus
+- Andaman Serpent Eagle — Spilornis elgini
+- Great Nicobar Serpent Eagle — Spilornis klossi
+- Mountain Serpent Eagle — Kinabalu serpent eagle | Spilornis kinabaluensis
+- Wallace's Hawk-Eagle — Nisaetus nanus
+- Blyth's Hawk-Eagle — Nisaetus alboniger
+- Sulawesi Hawk-Eagle — Nisaetus lanceolatus
+- Philippine Hawk-Eagle — Nisaetus philippensis
+- Legge's Hawk-Eagle — Nisaetus kelaarti
+- Flores Hawk-Eagle — Nisaetus floris
+- Pinsker's Hawk-Eagle — Nisaetus pinskeri
+- Barred Honey Buzzard — Pernis celebensis
+- Socotra Buzzard — Buteo socotraensis
+- Archer's Buzzard — Buteo archeri
+- Papuan Harrier — Circus spilothorax
+- Lined Forest Falcon — Micrastur gilvicollis
+- Slaty-backed Forest Falcon — Micrastur mirandollei
+- Spot-winged Falconet — Spiziapteryx circumcincta
+- Rufous-thighed Kite — Harpagus diodon
+- Gundlach's Hawk — Astur gundlachi | Accipiter gundlachi
+- Rufous-tailed Hawk — Buteo ventralis
+- Andean Pygmy Owl — Glaucidium jardinii
+- Pallid Scops Owl — Striated scops owl | Otus brucei
+- Mountain Scops Owl — Otus spilocephalus
+- Rajah Scops Owl — Otus brookii
+- Moluccan Scops Owl — Otus magicus
+- Príncipe Scops Owl — Otus bikegila
+- Rufous Fishing Owl — Scotopelia ussheri
+- Vermiculated Fishing Owl — Scotopelia bouvieri
+- Fraser's Eagle-Owl — Bubo poensis | Ketupa poensis
+- Akun Eagle-Owl — Bubo leucostictus | Ketupa leucosticta
+- Shelley's Eagle-Owl — Bubo shelleyi | Ketupa shelleyi
+- Spot-bellied Eagle-Owl — Forest eagle-owl | Bubo nipalensis | Ketupa nipalensis
+- Usambara Eagle-Owl — Bubo vosseleri
+- Chestnut-backed Owlet — Glaucidium castanotum
+- Himalayan Wood Owl — Himalayan owl | Strix nivicolum
+- Hume's Hawk-Owl — Ninox obscura
+- Christmas Island Hawk-Owl — Christmas boobook | Ninox natalis
+- Papuan Hawk-Owl — Uroglaux dimorpha
+- Tawny-bellied Screech Owl — Megascops watsonii
+- Jalca Horned Owl — Bubo jalca
+- Palm-nut Vulture — Vulturine Fish Eagle
+- Black-thighed Falconet
+- Laughing Falcon — Herpetotheres
+- Royal Penguin — Eudyptes schlegeli
+- Fiordland Penguin — Fiordland | Tawaki | Fiordland crested penguin
+- Snares Penguin — Snares | Snares crested penguin
+- Erect-crested Penguin — Erect-crested
+- Greater Rhea — American Rhea | Common rhea | Rhea americana
+- Lesser Rhea — Darwin's Rhea | Puna rhea | Rhea pennata
+- Southern Cassowary — Double-wattled cassowary | Casuarius casuarius | Australian cassowary
+- Northern Cassowary — Single-wattled cassowary | Casuarius unappendiculatus
+- Dwarf Cassowary — Bennett's cassowary | Casuarius bennetti
+- North Island Brown Kiwi — Brown Kiwi | North Island kiwi
+- Great Spotted Kiwi — Roroa | Great grey kiwi | Spotted kiwi | Roa
+- Little Spotted Kiwi — Kiwi pukupuku | Little grey kiwi
+- Tokoeka — Southern Brown Kiwi | Haast tokoeka | Stewart Island tokoeka | Fiordland tokoeka
+- Rowi — Okarito Kiwi | Okarito brown kiwi
+- Rodrigues Solitaire — Solitaire | Pezophaps | Pezophaps solitaria
+- Giant Moa — Dinornis | South Island giant moa | North Island giant moa
+- Lord Howe Woodhen — Lord Howe Island woodhen | Lord Howe rail
+- Guam Rail — Ko'ko' | Koko bird
+- Titicaca Grebe — Short-winged grebe | Titicaca flightless grebe | Flightless grebe
+- Gastornis — Diatryma
+- Dromornis — Mihirung | Stirton's thunderbird
+- Hesperornis — Hesperornithes
+- Tasmanian Native-hen — Narkie | Native hen | Tassie native hen | Turbo chook
+- Silkie — Silkie chicken | Silky chicken | Silkies
+- Crested Penguin — Crested penguins | Eudyptes
+- Okinawa Rail — Yanbaru kuina
+- Anthropornis — Giant penguin | Nordenskjold's giant penguin
+- Kumimanu
+- Titanis — Titanis walleri
+- Bullockornis — Demon duck of doom | Demon duck
+- Mullerornis
+- Somali Ostrich — Blue-necked ostrich | Struthio molybdophanes
+- Aldabra Rail — Aldabra white-throated rail
+- Auckland Teal — Auckland Islands teal | Flightless teal
+- Campbell Teal — Campbell Island teal
+- Gough Moorhen — Gough Island moorhen
+- Tristan Moorhen — Tristan da Cunha moorhen
+- Moa-nalo
+- Adzebill — Aptornis
+- Upland Moa — Megalapteryx
+- Little Bush Moa — Anomalopteryx | Bush moa
+- Laysan Rail — Laysan crake
+- Wake Island Rail — Wake rail
+- Chatham Rail
+- Red Rail — Mauritius red rail | Aphanapteryx
+- Falkland Steamer Duck
+- Magellanic Steamer Duck — Fuegian Steamer Duck
+- Chubut Steamer Duck — White-headed steamer duck
+- Genyornis
+- Kelenken
+- Brontornis
+- Snipe-rail — Capellirallus
+- Hawaiian Rail — Hawaiian crake
+- Saint Helena Crake — Saint Helena rail
+- Makira Moorhen — San Cristobal moorhen
+- Sylviornis
+- Vorombe
+- King Island Emu — Dwarf emu
+- Kangaroo Island Emu
+- Tasmanian Emu
+- Atitlán Grebe — Giant Pied-billed Grebe
+- Apteribis — Hawaiian Ibis | Hawaiian Flightless Ibis
+- White-flippered Penguin — White-flippered little penguin
+- Brush-tailed Penguin — Brush-tailed penguins | Pygoscelis
+- Banded Penguin — Banded penguins | Spheniscus
+- Palaeeudyptes — Colossus penguin
+- Kairuku
+- Waimanu
+- Pachydyptes
+- Icadyptes
+- Inkayacu
+- Chatham Penguin — Chatham Islands penguin
+- Masai Ostrich — Maasai ostrich | Pink-necked ostrich
+- Arabian Ostrich — Syrian ostrich
+- North African Ostrich — Red-necked ostrich | Barbary ostrich
+- South African Ostrich — Southern ostrich
+- Heavy-footed Moa — Pachyornis elephantopus | Pachyornis
+- Eastern Moa — Emeus | Emeus crassus
+- Crested Moa — Pachyornis australis
+- Broad-billed Moa — Coastal moa | Stout-legged moa | Euryapteryx
+- Mantell's Moa — Pachyornis geranoides
+- North Island Takahe — Porphyrio mantelli
+- Calayan Rail
+- Bar-winged Rail — Barred-wing rail
+- Dieffenbach's Rail — Dieffenbach rail
+- Hawkins's Rail — Hawkins' rail | Diaphorapteryx
+- Ascension Crake — Ascension rail
+- Rodrigues Rail — Erythromachus
+- Henderson Crake — Henderson rail
+- Kosrae Crake — Kusaie crake
+- New Guinea Flightless Rail — Megacrex
+- Invisible Rail — Habroptila
+- Roviana Rail
+- Viti Levu Giant Pigeon — Natunaornis
+- Xenicibis — Jamaican ibis | Jamaican flightless ibis
+- Long-legged Bunting — Emberiza alcoveri
+- Patagopteryx
+- Baptornis
+- Mancalla — Mancalline auk | Mancallines
+- Chendytes
+- Cnemiornis — New Zealand goose
+- Finsch's Duck — Finsch duck
+- Amsterdam Duck — Amsterdam Island duck
+- Kauai Mole Duck — Talpanas
+- Junin Grebe
+- Giant Coot
+- Indian Runner Duck — Runner duck | Indian runner
+- Domestic Turkey — Broad Breasted White | Farm turkey
+- Stephens Island Wren — Lyall's Wren
+- Inaccessible Island Rail — Inaccessible rail | Flightless rail
+
+### Tier 6: rare jackpots (1)
+
+- Huia
+
+## Refused on purpose (5)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Bat | Bats | Flying fox — "A bat is a mammal, not a bird."
+- Pterodactyl | Pterosaur | Pteranodon — "A flying reptile, not a bird."
+- Phoenix | Thunderbird | Roc | Griffin | Big Bird | Tweety | Woody Woodpecker | Daffy Duck | Donald Duck — "A bird of story. The deep wants a real one."
+- Bird | Birds — "Which one? The deep wants a name."
+- Butterfly | Bee | Dragonfly | Moth — "An insect, not a bird."

@@ -1,0 +1,36 @@
+id: eu-countries
+text: Name a country in the European Union.
+category: geography
+flavor: Twenty-seven flags on one blue banner. The deep is not a member, but it borders all of them eventually.
+rules: Any of the 27 current member states of the European Union, by name.
+---
+1 France | République française
+1 Germany | Deutschland
+1 Italy | Italia
+1 Spain | España | Espana
+2 Netherlands | The Netherlands | Holland | Nederland
+2 Belgium
+2 Portugal
+2 Greece | Hellas
+2 Ireland | Republic of Ireland | Eire | Éire
+2 Austria | Österreich
+2 Sweden | Sverige
+2 Poland | Polska
+2 Denmark | Danmark
+3 Finland | Suomi
+3 Czechia | Czech Republic | Czech | Czechoslovakia
+3 Hungary | Magyarország
+3 Romania | Rumania
+3 Bulgaria
+3 Croatia | Hrvatska
+4 Slovakia
+4 Slovenia
+4 Lithuania
+4 Latvia
+4 Estonia
+4 Luxembourg | Luxemburg
+5 Cyprus
+3~ United Kingdom | UK | Britain | Great Britain | England | Scotland | Wales | Northern Ireland :: A member until 2020. The deep remembers, and lets it back in for one dive.
+6 Malta :: The smallest member of the EU by size and by people. It joined in 2004 with nine other countries.
+x Norway | Switzerland | Iceland | Turkey | Serbia | Ukraine | Albania | Bosnia | Montenegro | North Macedonia | Macedonia | Moldova | Georgia | Russia | Belarus | Liechtenstein | Monaco | Andorra | San Marino | Vatican City | Vatican | Kosovo :: In Europe, but not in the EU.
+x EU | Europe | European Union | Brussels | Schengen | Eurozone :: Which country? The deep wants a name.

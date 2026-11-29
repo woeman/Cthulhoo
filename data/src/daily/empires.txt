@@ -1,0 +1,67 @@
+id: empires
+text: Name an empire.
+category: history
+flavor: Every empire believes it will last forever. The deep has their crowns in a heap on the seabed.
+rules: Any historical empire, by its usual name or the people or dynasty that ruled it.
+---
+1 Roman Empire | Rome | Roman | Romans | Roman Republic
+1 British Empire | Britain | British | Empire on which the sun never sets
+1 Ottoman Empire | Ottoman | Ottomans | Turkish Empire | Ottoman Turks | Sublime Porte
+1 Mongol Empire | Mongol | Mongols | Genghis Khan
+1 Persian Empire | Persia | Persian | Persians | Achaemenid Empire | Achaemenid | Achaemenids
+1 Aztec Empire | Aztec | Aztecs | Mexica | Triple Alliance
+1 Inca Empire | Inca | Incas | Tawantinsuyu | Inka
+2 Byzantine Empire | Byzantium | Byzantine | Byzantines | Eastern Roman Empire
+2 Holy Roman Empire | HRE
+2 Russian Empire | Russia | Tsarist Russia | Imperial Russia
+2 Spanish Empire | Spain | Spanish
+2 French Empire | Napoleonic Empire | First French Empire | Second French Empire | Napoleon's empire | French colonial empire
+2 Egyptian Empire | Ancient Egypt | Egypt | New Kingdom | Pharaohs
+2 Chinese Empire | China | Imperial China
+2+ Han Empire / Han / Han dynasty | Qing Empire / Qing | Ming | Tang | Yuan | Qin
+2 Japanese Empire | Empire of Japan | Imperial Japan | Japan
+2+ German Empire | Kaiserreich | Second Reich / Third Reich | Nazi Germany | Reich
+2 Austro-Hungarian Empire | Austria-Hungary | Austro Hungarian | Habsburg Empire | Habsburgs | Austrian Empire
+2 Portuguese Empire | Portugal | Portuguese
+2 Dutch Empire | Netherlands | Dutch | Dutch colonial empire
+2 Mughal Empire | Mughal | Mughals | Moghul | Mogul Empire | Moghul Empire
+2 Macedonian Empire | Alexander the Great | Alexander's empire | Macedonia | Macedon
+2 Babylonian Empire | Babylon | Babylonian | Neo-Babylonian Empire
+2 Assyrian Empire | Assyria | Assyrian | Neo-Assyrian Empire
+2 Carthaginian Empire | Carthage | Carthaginian
+2 Maurya Empire | Mauryan Empire | Maurya | Mauryan | Ashoka
+2 Gupta Empire | Gupta
+2 Mali Empire | Mali | Mansa Musa
+2 Songhai Empire | Songhai | Songhay
+2 Ghana Empire | Wagadou | Ghana
+2 Khmer Empire | Khmer | Angkor | Angkor Empire
+2 Ethiopian Empire | Abyssinia | Ethiopia | Abyssinian Empire
+2 Zulu Empire | Zulu Kingdom | Zulu | Shaka
+2~ Soviet Union | USSR | Soviet Empire :: An empire in all but name, some say. The deep lets it march in.
+2~ American Empire | USA | United States | America :: Some call it one. The deep stays out of the argument and lets it pass.
+2+~ Galactic Empire / The Empire | Klingon Empire | Romulan Empire :: An empire from fiction. The deep lets it in, but keeps the Death Star out.
+2 Seleucid Empire | Seleucid | Seleucids | Ptolemaic | Ptolemaic Kingdom | Ptolemies
+2 Parthian Empire | Parthia | Parthian | Sasanian Empire | Sassanid Empire | Sasanian | Sassanid | Sassanids
+2 Hittite Empire | Hittite | Hittites
+2 Akkadian Empire | Akkad | Akkadian | Sargon
+2+ Umayyad Caliphate / Umayyad / Umayyads / Abbasid Caliphate / Abbasid / Abbasids / Caliphate / Islamic Caliphate | Rashidun | Fatimid / Fatimids | Arab Empire
+2 Seljuk Empire | Seljuk | Seljuks | Timurid Empire | Timurid | Tamerlane | Timur
+2 Carolingian Empire | Carolingian | Charlemagne | Frankish Empire | Franks
+2 Angevin Empire | Angevin | Plantagenet
+2 Swedish Empire | Sweden | Danish Empire | Denmark | Kalmar Union | North Sea Empire | Cnut
+2 Polish-Lithuanian Commonwealth | Poland-Lithuania | Lithuania
+2 Venetian Empire | Venice | Republic of Venice | Genoa
+2 Brazilian Empire | Empire of Brazil | Mexican Empire | First Mexican Empire
+2 Korean Empire | Joseon | Goryeo | Silla
+2 Vijayanagara Empire | Vijayanagara | Chola Empire | Chola | Cholas | Maratha Empire | Maratha | Marathas | Sikh Empire | Delhi Sultanate
+2+ Srivijaya | Majapahit | Ayutthaya | Pagan Empire | Bagan | Champa | Dai Viet
+2+ Benin Empire / Kingdom of Benin / Ashanti Empire | Asante | Kanem-Bornu / Kanem / Bornu | Oyo Empire | Kongo / Kingdom of Kongo | Aksum / Aksumite Empire | Axum | Kush / Kushite | Great Zimbabwe | Mutapa | Monomotapa
+2+~ Olmec | Maya | Mayan Empire | Mayans | Toltec | Toltec Empire | Tiwanaku | Wari | Chimú | Chimu :: More a civilisation than an empire, but the deep is in no mood to quibble.
+2+ Hunnic Empire | Huns | Attila / Attila the Hun | Avar Khaganate / Avars | Golden Horde | Khazar Khaganate / Khazars | Xiongnu | Göktürks | Gokturks | Uyghur Khaganate
+2 Italian Empire | Italy | Belgian Empire | Belgium | Congo Free State
+3+ Elamite Empire / Elam | Median Empire / Medes | Neo-Sumerian Empire / Ur III | Mitanni | Urartu | Kushan Empire / Kushan | Pala Empire | Rashtrakuta | Chalukya | Pallava | Satavahana | Hoysala | Kanva | Shunga | Gurjara-Pratihara | Ahom | Durrani Empire | Afsharid | Safavid Empire / Safavid | Qajar | Ilkhanate | Chagatai Khanate | Mamluk Sultanate / Mamluks | Ayyubid / Ayyubids | Almohad / Almohads | Almoravid / Almoravids | Ghaznavid | Khwarazmian Empire | Latin Empire | Nicaean Empire | Bulgarian Empire | Serbian Empire | Great Moravia | Kievan Rus / Kyivan Rus
+3+ Tondo | Sultanate of Malacca / Malacca | Mataram | Brunei Empire | Sulu | Toungoo Empire | Konbaung | Lan Xang | Funan | Kingdom of Hawaii | Kalinga | Rouran Khaganate | Tibetan Empire | Liao | Jin | Western Xia | Nanzhao | Dali
+6 Tuʻi Tonga Empire | Tu'i Tonga | Tui Tonga | Tongan Empire :: From around 950 AD Tonga's sacred kings ruled or took tribute across much of western Polynesia, from Samoa to Niue, by great double-hulled canoe.
+6 Empire of Trebizond | Trebizond :: A Byzantine breakaway on the Black Sea that outlived Constantinople, falling to the Ottomans only in 1461.
+x Empire | Kingdom | Country | Nation | Colony | Colonies | Dynasty | Republic | Emperor :: Which empire? The deep wants it by name.
+x Empire State Building | Empire Strikes Back | The Empire Strikes Back | Boardwalk Empire | Empire magazine :: That is only a namesake. Which real empire?
