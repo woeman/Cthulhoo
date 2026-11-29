@@ -1,0 +1,65 @@
+id: old-companies
+text: Name a company founded before 1900.
+category: history
+flavor: Some firms are older than nations. Their ledgers go back further than anyone dares to read.
+rules: Any company or bank founded before 1900, still trading or long gone, by its name.
+---
+1+ East India Company / British East India Company | EIC | Honourable East India Company | John Company | HEIC
+1 Dutch East India Company | VOC | Vereenigde Oostindische Compagnie | Dutch East India Co
+1 Hudson's Bay Company | Hudsons Bay Company | HBC | Hudson's Bay | The Bay
+1 Coca-Cola | Coca Cola | Coke | The Coca-Cola Company
+1~ Ford | Ford Motor Company :: Founded in 1903, a few years too late. The deep lets it through on a technicality.
+1 Nintendo | Nintendo Koppai :: Founded in Kyoto in 1889 to make hanafuda playing cards.
+1 Bank of England | The Old Lady of Threadneedle Street | Old Lady of Threadneedle Street
+2 Levi's | Levi Strauss | Levi Strauss & Co | Levis
+2 Cadbury | Cadburys | Cadbury's | Cadbury Brothers
+2 Guinness | Arthur Guinness | Guinness brewery
+2 Twinings | Twinings tea
+2 Lloyd's of London | Lloyd's | Lloyds | Lloyd's Coffee House | Lloyds Bank | Lloyds TSB
+2 Barclays | Barclays Bank
+2 Westpac | Bank of New South Wales | Bank of NSW
+2~ Commonwealth Bank | CBA | Commbank :: Founded in 1911, too young by a decade. The deep lets it slide.
+2 ANZ | Bank of Australasia | Union Bank of Australia | Australia and New Zealand Bank
+2 NAB | National Bank of Australasia | National Australia Bank
+2 BHP | Broken Hill Proprietary | Broken Hill Proprietary Company | BHP Billiton
+2 CSR | Colonial Sugar Refining | Colonial Sugar Refining Company
+2 David Jones | DJs | DJ's
+2~ Myer :: Sidney Myer opened in Bendigo in 1900, a whisker late. The deep allows it.
+2 Arnott's | Arnotts | Arnott's Biscuits
+2+ Cascade / Cascade Brewery | Boag's / Boags | J Boag | Coopers / Coopers Brewery | Tooth's / Tooths | Castlemaine | XXXX | Carlton & United | Foster's / Fosters | Toohey's / Tooheys
+2+ Penfolds | Yalumba | Lindeman's / Lindemans | Seppelt / Seppeltsfield | Tyrrell's / Tyrrells | Henschke
+2~ Wolf Blass :: Wolf Blass dates from 1966. Too young, but the deep was distracted by the wine list.
+2 AMP | Australian Mutual Provident | Australian Mutual Provident Society
+2 Cobb & Co | Cobb and Co
+2+ Bushells / Bushells tea | IXL / Henry Jones IXL | Rosella | MacRobertson's / MacRobertsons | Peters | Swallow & Ariell / Swallow and Ariell | Rosella tomato sauce
+2~ Royal Mail | Post Office | General Post Office | GPO :: A state service, not a firm. But the deep is in no rush.
+2+ Harrods | Selfridges | Fortnum & Mason / Fortnum and Mason | Liberty | Hamleys | John Lewis | Marks & Spencer / M&S | Sainsbury's | Boots | WHSmith / W H Smith | Debenhams
+2 Rothschild | N M Rothschild | Rothschild & Co | Rothschilds
+2+ Coutts | Hoare's | C. Hoare & Co | Child & Co | Barings / Baring Brothers / Barings Bank
+2 HSBC | Hongkong and Shanghai Banking Corporation | Hong Kong and Shanghai Bank
+2+ Standard Chartered | Jardine Matheson / Jardines | Swire / Butterfield & Swire | Dent & Co
+2+ J P Morgan / JP Morgan / J.P. Morgan | Goldman Sachs / Goldman | Lehman Brothers / Lehman | Citibank | City Bank of New York | Wells Fargo | American Express | Amex | BNY | Bank of New York
+2~ Morgan Stanley :: Founded in 1935, a little late. The deep is lenient with Wall Street, as is the tradition.
+2+ Procter & Gamble / P&G / Procter and Gamble | Colgate / Colgate-Palmolive | Johnson & Johnson / J&J | Kellogg's / Kelloggs | Heinz / H J Heinz | Campbell's | Hershey / Hershey's | Pepsi / Pepsi-Cola | Dr Pepper | Quaker Oats | Wrigley / Wrigley's | Gillette | Kodak / Eastman Kodak | General Electric / GE | Westinghouse | AT&T | Bell / Bell Telephone | Western Union | Singer | Remington | Smith & Wesson | Colt | Winchester | Steinway | DuPont / Du Pont | Dow / Dow Chemical | Pfizer | Merck | Eli Lilly / Lilly | Bristol-Myers | Abbott | Sears / Sears Roebuck | Macy's / Macys | Tiffany / Tiffany & Co | Anheuser-Busch | Budweiser | Jack Daniel's / Jack Daniels | Jim Beam | Brown-Forman
+2~ Harley-Davidson :: Harley rode in from 1903, a few years late. The deep waves it through.
+2+ Siemens | Bosch | Bayer | BASF | Krupp | Thyssen | Daimler | Benz | Mercedes | Opel | Deutsche Bank | Commerzbank | Allianz | Munich Re | Lufthansa | Beck's / Becks
+2~ Haribo :: Haribo was founded in 1920. Too late, but the deep had a gummy bear and softened.
+2+ Michelin | Peugeot | Renault | L'Oréal | L'Oreal | Hermès / Hermes | Louis Vuitton | Cartier | Moët & Chandon | Moet | Veuve Clicquot | Saint-Gobain | Société Générale | BNP | Crédit Lyonnais / Credit Lyonnais
+2~ Chanel :: Coco Chanel opened in 1910. Too late, but the deep was dazzled.
+2~ Lacoste :: Lacoste dates from 1933. The deep let the crocodile in anyway.
+2+ Nestlé / Nestle | Lindt / Lindt & Sprüngli | Toblerone | Rolex | Omega | Patek Philippe | Credit Suisse | UBS | Swiss Re | Novartis | Roche / Hoffmann-La Roche
+2+ Heineken | Philips | Shell / Royal Dutch Shell | Unilever | ABN AMRO | ING | Douwe Egberts | Van Houten | KLM
+2+ Carlsberg | Tuborg | Maersk | Ericsson | Nokia | Saab | SKF | Electrolux
+2~ Lego :: Lego began in 1932. Far too young, but the deep stepped on one and lost its train of thought.
+2~ Volvo :: Volvo began in 1927. Too young, but the deep is in a forgiving mood.
+2~ Absolut :: Absolut is from 1979. Far too young. The deep may have had a glass.
+2+ Mitsubishi / Mitsui | Sumitomo | Yasuda | Kikkoman | Yamaha | Shimadzu | Toshiba | Takashimaya | Mitsukoshi | Nomura | Suntory | Kirin | Asahi | Sapporo | Shiseido | Seiko | Hattori
+2+ Fiat | Pirelli | Beretta / Fabbrica d'Armi Pietro Beretta | Barilla | Peroni | Martini | Campari | Banca Monte dei Paschi / Monte dei Paschi / Monte dei Paschi di Siena | Bianchi | Bulgari | Ginori
+2+~ Fugger / Fuggers | Medici Bank / Medici | Bardi | Peruzzi :: A medieval banking house. The deep remembers the florins.
+2+ Muscovy Company | Levant Company | Royal African Company | South Sea Company | Virginia Company | Plymouth Company | Massachusetts Bay Company | Mississippi Company | Company of the Indies | French East India Company / Danish East India Company / Swedish East India Company | Ostend Company | Dutch West India Company | WIC | Royal Niger Company | British South Africa Company | North Borneo Chartered Company | Imperial British East Africa Company | Van Diemen's Land Company | Australian Agricultural Company | South Australian Company
+3+ Hōshi Ryokan / Hoshi Ryokan | Nishiyama Onsen Keiunkan | Château de Goulaine | Fonderia Pontificia Marinelli / Marinelli bell foundry | Barone Ricasoli | Barovier & Toso | Hotel Pilgrim Haus | Richard de Bas | Torrini | Antinori / Marchesi Antinori | Camuffo | Berenberg Bank / Berenberg | Whitechapel Bell Foundry | Shepherd Neame | Sean's Bar | John Brooke and Sons | R Durtnell & Sons / Durtnell | Royal Mint | Folio Society
+3+ Beretta 1526 | Zildjian | Avedis Zildjian | Faber-Castell | Villeroy & Boch | Meissen | Wedgwood | Royal Doulton | Waterford | Spode | Fabergé / Faberge | Asprey | Garrard | Purdey | Holland & Holland | Lock & Co / James Lock | Floris | Berry Bros. & Rudd / Berry Bros | Justerini & Brooks | Schweppes | Bass | Whitbread | Truman's / Truman | Courage | Greene King | Fuller's
+6 Kongō Gumi | Kongo Gumi :: A Japanese temple builder founded in 578 AD, run by one family for over 1,400 years, until it was taken over in 2006.
+6 Stora Kopparberg | Stora | Stora Enso :: Sweden's copper mine at Falun was granted a charter in 1347 and may be the world's oldest company still trading, as Stora Enso.
+x Company | Firm | Business | Corporation | Bank | Shop | Brewery | Factory | Guild | Trading company :: Which one? The deep wants the old firm's name.
+x Apple | Google | Microsoft | Amazon | Facebook | Tesla | McDonald's | Toyota | Sony | Samsung | Qantas | Coles | Disney :: Far too young: the deep wants a firm from before 1900.
