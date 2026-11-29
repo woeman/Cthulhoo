@@ -13,7 +13,11 @@
     "24 carat gold",
     "Aurum",
     "Bullion",
-    "Gould"
+    "Gould",
+    "18 carat gold",
+    "9 carat gold",
+    "14 carat gold",
+    "18k gold"
    ],
    "tier": 1
   },
@@ -23,7 +27,9 @@
     "Sterling silver",
     "Argentum",
     "Sliver",
-    "Siver"
+    "Siver",
+    "Sterling",
+    "925 silver"
    ],
    "tier": 1
   },
@@ -55,7 +61,11 @@
     "Colorbond",
     "Galvanised iron",
     "Galvo",
-    "Tin roof"
+    "Tin roof",
+    "Inox",
+    "High-speed steel",
+    "Wootz steel",
+    "Damascus"
    ],
    "tier": 1
   },
@@ -88,7 +98,8 @@
    "aliases": [
     "Bronz",
     "Gunmetal",
-    "Bell metal"
+    "Bell metal",
+    "Red brass"
    ],
    "tier": 2
   },
@@ -239,7 +250,11 @@
   },
   {
    "answer": "Rose gold",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Pink gold",
+    "Red gold"
+   ]
   },
   {
    "answer": "White gold",
@@ -247,7 +262,10 @@
   },
   {
    "answer": "Electrum",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Green gold"
+   ]
   },
   {
    "answer": "Radium",
@@ -260,7 +278,9 @@
   {
    "answer": "Solder",
    "aliases": [
-    "Amalgam"
+    "Amalgam",
+    "Dental amalgam",
+    "Mercury amalgam"
    ],
    "tier": 3
   },
@@ -618,44 +638,6 @@
    "lore": "The alloy of the 10, 20 and 50 cent euro coins. It contains no gold at all: it is mostly copper, with aluminium, zinc and tin."
   },
   {
-   "answer": "Inox",
-   "tier": 4
-  },
-  {
-   "answer": "Sterling",
-   "tier": 4,
-   "aliases": [
-    "925 silver"
-   ]
-  },
-  {
-   "answer": "Pink gold",
-   "tier": 4,
-   "aliases": [
-    "Red gold"
-   ]
-  },
-  {
-   "answer": "Dental amalgam",
-   "tier": 4,
-   "aliases": [
-    "Mercury amalgam"
-   ]
-  },
-  {
-   "answer": "18 carat gold",
-   "tier": 4,
-   "aliases": [
-    "9 carat gold",
-    "14 carat gold",
-    "18k gold"
-   ]
-  },
-  {
-   "answer": "Green gold",
-   "tier": 4
-  },
-  {
    "answer": "Duralumin",
    "tier": 4,
    "aliases": [
@@ -669,10 +651,6 @@
   },
   {
    "answer": "Invar",
-   "tier": 4
-  },
-  {
-   "answer": "Red brass",
    "tier": 4
   },
   {
@@ -701,17 +679,6 @@
    "aliases": [
     "Chrome-moly",
     "Chromium-molybdenum steel"
-   ]
-  },
-  {
-   "answer": "High-speed steel",
-   "tier": 4
-  },
-  {
-   "answer": "Wootz steel",
-   "tier": 4,
-   "aliases": [
-    "Damascus"
    ]
   },
   {

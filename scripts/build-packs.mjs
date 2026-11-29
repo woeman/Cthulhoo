@@ -241,10 +241,21 @@ function buildPrompt(path, packId) {
     // "pool: bones, organs": a broad question also accepts everything these
     // narrower questions accept, one tier deeper (4 at least, 5 at most) and
     // without lore, wherever its own lines do not already cover the spelling.
+    const ownKey = new Map();
+    for (const o of all) for (const f of [o.answer, ...(o.aliases ?? [])]) for (const k of keysOf(f, exact)) if (!ownKey.has(k)) ownKey.set(k, o);
     for (const id of meta.pool.split(",").map((x) => x.trim()).filter(Boolean)) {
       const from = bankLookup().get(id);
       if (!from) throw new Error(`${path}: pool names unknown question "${id}"`);
       for (const a of from.answers) {
+        // A pooled answer that this question already names (any spelling in
+        // common) is the same thing: its other spellings join that answer, so a
+        // slip of "Koala" is never credited as a deeper pooled "Native bear".
+        const forms = [a.answer, ...(a.aliases ?? [])];
+        const home = forms.map((f) => ownKey.get(keysOf(f, exact)[0])).find(Boolean);
+        if (home) {
+          home.aliases = [...(home.aliases ?? []), ...forms];
+          continue;
+        }
         const out = { answer: a.answer, tier: Math.min(5, Math.max(4, a.tier + 1)) };
         if (a.aliases?.length) out.aliases = [...a.aliases];
         tail.push(out);

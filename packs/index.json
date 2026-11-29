@@ -46,7 +46,7 @@
    "asOf": "2026-11-28",
    "file": "anatomy.json",
    "prompts": 12,
-   "answers": 2551
+   "answers": 2366
   },
   {
    "id": "chemistry",
@@ -58,7 +58,7 @@
    "asOf": "2026-11-28",
    "file": "chemistry.json",
    "prompts": 11,
-   "answers": 1706
+   "answers": 1697
   },
   {
    "id": "geography",
