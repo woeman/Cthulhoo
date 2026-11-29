@@ -121,7 +121,8 @@ const answersFor = (text) => {
       if (await until(ask.waitFor({ timeout: 10000 }))) {
         await shot('02b-leave-the-dive');
         await tap(ask.getByRole('button', { name: 'Return to the surface' }));
-        if (await until(page.getByRole('button', { name: /Begin the descent/ }).first().waitFor({ timeout: 20000 })))
+        // the title offers the dive again: "Resume your dive" once a question has been asked
+        if (await until(page.getByRole('button', { name: /Begin the descent|Resume your dive/ }).first().waitFor({ timeout: 20000 })))
           pass('Back during a dive asks before leaving it, and leaving returns to the title.');
         else fail('"Return to the surface" did not return to the title.');
       } else fail(`Back during a dive did not ask before leaving it (in front: ${await focus()}).`);
