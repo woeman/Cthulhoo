@@ -1,0 +1,65 @@
+id: ice-cream-flavours
+text: Name a flavour of ice cream.
+category: food
+flavor: Something cold and sweet to hold while the sun is out. It never lasts. Nothing up there does.
+rules: Any flavour of ice cream, gelato or sorbet you could buy in a shop or scoop from a tub. Named products on a stick, such as a Magnum, don't count.
+pool: fruits, nuts
+---
+1 Vanilla | Vanila | Vanilla bean | French vanilla | Vannila | Vanella | Plain | Vaniglia | Madagascar vanilla | Old fashioned vanilla
+1 Chocolate | Choc | Choccy | Chocolat | Milk chocolate | Cioccolato | Choclate | Chocolate fudge | Double chocolate | Triple chocolate | Death by chocolate | Belgian chocolate | Chocolate fudge brownie | Double choc | Choc fudge
+1 Strawberry | Strawbery | Strawberries | Strawberries and cream | Fragola | Stawberry | Strawbs
+2 Mint choc chip | Mint chocolate chip | Mint choc | Choc mint | Mint | Peppermint | Mint chip | Choc chip mint | Chocolate mint | Peppermint choc chip | Menta | After dinner mint | Mint choc-chip
+2 Cookies and cream | Cookies & cream | Cookies n cream | Cookies 'n' cream | Cookie and cream | Oreo | Cookies and creme | Cookies & creme
+2 Caramel | Salted caramel | Caramel swirl | Carmel | Salted carmel | Caramello | Sea salt caramel | Burnt caramel | Caramel fudge | Toffee | Butter toffee | English toffee
+2 Neapolitan | Napolitan | Neopolitan | Napoleon | Neapolitian | Harlequin
+2 Choc chip | Chocolate chip | Choc-chip | Chocolate chips | Chip | Stracciatella | Straciatella | Choc chunk | Chocolate chunk
+2 Rainbow | Rainbow swirl | Paddle Pop rainbow | Superman | Unicorn | Fairy floss | Cotton candy | Candy floss | Tutti frutti | Tutti-frutti
+2 Bubblegum | Bubble gum | Bubble o Bill | Blue heaven | Blue moon | Smurf | Blue
+2 Banana | Bananna | Banana split | Banana caramel | Chunky Monkey
+2 Cookie dough | Choc chip cookie dough | Chocolate chip cookie dough | Cookie doh
+2 Lemon | Lemon sorbet | Lemon gelato | Limone | Lemon lime | Lemon meringue | Lemon curd | Lemon cheesecake | Sicilian lemon
+2 Hokey pokey | Hokey-pokey | Honeycomb | Honey comb | Crunchie | Violet Crumble | Golden Gaytime | Gaytime | Cinder toffee
+2 Coffee | Espresso | Mocha | Cappuccino | Caffe | Caffè | Coffee bean | Latte | Affogato | Kahlua | Vietnamese coffee | Coffee choc | Irish coffee
+2 Mango | Mango sorbet | Mango gelato | Weis bar | Mango and cream | Alphonso mango
+2 Rum and raisin | Rum & raisin | Rum raisin | Rum n raisin | Malaga
+3 Pistachio | Pistacchio | Pistachio nut | Pistacio | Pistaccio | Pistachio almond
+3 Raspberry | Raspberry ripple | Raspberry sorbet | Raspberry swirl | Rasberry | Lampone | White chocolate raspberry | White choc raspberry
+3 Coconut | Coconut rough | Cocco | Toasted coconut | Coconut milk | Bounty | Pina colada | Piña colada
+3 Hazelnut | Nocciola | Nutella | Gianduja | Bacio | Baci | Ferrero Rocher | Hazlenut | Chocolate hazelnut | Choc hazelnut
+3 Boysenberry | Boysenberry swirl | Boysenberry ripple
+3 Macadamia | Macadamia nut | Honey macadamia | Maple macadamia | White chocolate macadamia
+3 Peanut butter | Peanut butter cup | Peanut | Peanut butter chocolate | Snickers | Reese's | Chocolate peanut butter | Peanut brittle | Peanut butter swirl
+3 Butterscotch | Butter scotch | Scotch | Buttered scotch
+3 Rocky road | Rockyroad | Rocky rd | Heavenly hash
+3 Passionfruit | Passion fruit | Passionfruit sorbet | Maracuja
+3 Cherry | Black cherry | Cherry ripe | Cherry Garcia | Black forest | Amarena | Cherries | Sour cherry | Cherry vanilla | Maraschino
+3 Orange | Orange sorbet | Blood orange | Jaffa | Choc orange | Chocolate orange | Orange choc chip | Mandarin | Orange creamsicle | Arancia | Tangerine | Clementine
+3 Lime | Lime sorbet | Key lime | Key lime pie | Lime and coconut | Lemon and lime
+3 Dark chocolate | Dark choc | Cioccolato fondente | Fondente | Bitter chocolate | 70% chocolate | Chocolate sorbet
+3 White chocolate | White choc | Cioccolato bianco | Milkybar
+3 Blueberry | Blueberries | Blueberry cheesecake | Blue berry | Mixed berry | Berry | Mixed berries | Forest berries | Frutti di bosco | Wild berry | Triple berry | Berries | Summer berries | Blackberry | Blackcurrant | Cassis | Mulberry | Cranberry | Loganberry | Bramble
+3 Watermelon | Melon | Rockmelon | Cantaloupe | Honeydew
+3 Pineapple | Pineapple sorbet | Ananas | Pine lime | Pine-lime | Splice
+3 Cheesecake | Strawberry cheesecake | New York cheesecake | Baked cheesecake
+3 Green tea | Matcha | Macha | Matcha green tea | Hojicha
+3 Fudge | Fudge swirl | Hot fudge | Fudge brownie | Brownie | Chocolate brownie | Fudge ripple | Choc ripple | Chocolate ripple
+3 Peach | Peaches and cream | Peach melba | Nectarine | Apricot | Pesca
+3 Maple | Maple walnut | Maple syrup | Maple pecan | Maple bacon | Walnut | Pecan | Butter pecan | Pecan pie | Pralines and cream | Praline | Pralines & cream | Almond | Toasted almond | Burnt almond | Mandorla | Amaretto | Amaretti | Marzipan | Cashew | Nut | Nuts | Brazil nut | Chestnut | Marron glacé | Pine nut | Pinoli | Burnt fig honeycomb and caramelised walnut
+4+ Fior di latte | Fiordilatte | Milk | Sweet cream | Clotted cream | Panna | Crema | Custard | Egg custard | Zabaglione | Zabaione | Malt | Malted milk | Malteser | Maltesers | Milo | Ovaltine | Horlicks | Condensed milk | Dulce de leche | Cajeta | Caramelised milk | Buttermilk | Yoghurt | Yogurt | Frozen yoghurt | Greek yoghurt | Honey | Honey and yoghurt | Milk and honey | Leatherwood honey | Manuka honey
+4+ Tiramisu | Tiramisù | Trifle | Christmas pudding | Plum pudding | Sticky date | Sticky toffee pudding | Pavlova | Lamington | Apple pie | Apple crumble | Banoffee | Banoffee pie | Pumpkin pie | Birthday cake | Cake batter | Red velvet | Carrot cake | Black Forest cake | Crème brûlée | Creme brulee | Creme caramel | Eton mess | Bread and butter pudding | Cinnamon bun | Cinnamon roll | Doughnut | Donut | Jam doughnut | Waffle | Waffle cone | Pancake | French toast | S'mores | Smores | Vanilla slice | Anzac biscuit | Tim Tam | Gingerbread | Shortbread | Speculoos | Biscoff | Cookie butter | Baklava | Cannoli | Churro | Churros | Caramel slice | Iced VoVo | Fairy bread | Mince pie | Hot cross bun | Lemon tart | Jelly | Peanut butter and jelly | Popcorn | Caramel popcorn | Cereal milk | Froot Loops | Coco Pops | Weet-Bix
+4+ Liquorice | Licorice | Black liquorice | Aniseed | Sambuca | Salmiak | Salmiakki
+4 Ginger | Stem ginger | Ginger nut | Gingernut | Ginger and honey
+4+ Cinnamon | Cardamom | Chai | Masala chai | Saffron | Kesar | Kesar pista | Nutmeg | Clove | Star anise | Turmeric | Golden milk | Vanilla chai | Pumpkin spice | Spiced pumpkin | Pumpkin
+4+ Lavender | Rose | Rosewater | Rose petal | Violet | Elderflower | Jasmine | Orange blossom | Hibiscus | Honey lavender | Chamomile | Earl Grey | Tea | Black tea | Thai tea | Milk tea | Bubble tea | Boba | Brown sugar boba | Brown sugar
+4+ Kulfi | Malai | Mawa | Falooda | Paan | Gulkand | Rabri | Tender coconut | Sitaphal | Custard apple | Chikoo | Sapota | Jackfruit | Guava | Lychee | Litchi | Rambutan | Longan | Dragonfruit | Dragon fruit | Durian | Papaya | Pawpaw | Soursop | Guanabana | Tamarind | Calamansi | Yuzu | Ube | Purple yam | Taro | Pandan | Black sesame | Sesame | Red bean | Azuki | Adzuki | Sweet potato | Sakura | Cherry blossom | Kinako | Mochi | Halo-halo | Halo halo | Coconut pandan | Mango sticky rice | Thai tea ice cream | Queso | Mais con queso | Corn | Sweetcorn | Avocado | Lucuma | Açaí | Acai | Mamey | Tres leches | Horchata | Tequila | Mexican chocolate | Chilli chocolate | Chili chocolate | Chocolate chilli | Mole
+4+ Apple | Green apple | Pear | Plum | Grape | Kiwi | Kiwifruit | Fig | Fig and honey | Date | Pomegranate | Rhubarb | Rhubarb and custard | Feijoa | Quince | Persimmon | Grapefruit | Pink grapefruit | Bergamot | Finger lime | Davidson plum | Lemon myrtle | Wattleseed | Quandong | Riberry | Strawberry gum | Bush honey | Fruit salad | Tropical | Fruit | Tropical fruit | Fruits of the forest | Strawberry banana | Banana choc chip | Strawberry sorbet | Coconut sorbet | Berry sorbet
+4+ Whisky | Whiskey | Bourbon | Rum | Brandy | Baileys | Irish cream | Champagne | Prosecco | Gin and tonic | Gin | Guinness | Stout | Beer | Wine | Red wine | Marsala | Limoncello | Grand Marnier | Cointreau | Frangelico | Tia Maria | Eggnog | Egg nog | Mojito | Margarita | Aperol spritz | Cola | Coke | Root beer | Creaming soda | Cream soda | Lemonade | Ginger beer | Sarsaparilla | Spider | Bubbly
+4+ Turkish delight | Marshmallow | Musk | Musk stick | Jelly bean | Gummy bear | Lolly | Sherbet | Sherbert | Wizz Fizz | Popping candy | Redskin | Fantales | Minties | Jaffas | Freckles | Smarties | M&Ms | Kit Kat | Mars bar | Twix | Toblerone | Maltesers flavour | Caramilk | Cadbury | Flake | Picnic | Milky Way | After Eight | Kinder | Kinder Bueno | Bueno | Raffaello | Lindt | Nougat | Torrone | Halva | Halvah | Fig and pistachio | Honey nougat | Candy cane | Christmas | Easter egg | Hundreds and thousands | Sprinkles
+5+ Olive oil | Balsamic | Balsamic vinegar | Strawberry balsamic | Basil | Rosemary | Thyme | Sage | Tomato | Beetroot | Carrot | Cucumber | Celery | Sweet pea | Pea | Garlic | Onion | Mushroom | Truffle | Black truffle | Parmesan | Blue cheese | Gorgonzola | Goat's cheese | Goat cheese | Cheese | Cheddar | Cream cheese | Mascarpone | Ricotta | Brown bread | Brown butter | Butter | Toast | Burnt toast | Vegemite | Marmite | Bacon | Bacon and egg | Candied bacon | Prosciutto | Foie gras | Lobster | Crab | Oyster | Squid ink | Fish | Smoked salmon | Octopus | Eel | Shark fin | Seaweed | Wasabi | Soy sauce | Miso | Curry | Mustard | Horseradish | Chilli | Jalapeño | Jalapeno | Sriracha | Ghost pepper | Pepper | Black pepper | Pink peppercorn | Sea salt | Salt | Salt and vinegar | Tomato sauce | Ketchup | Pizza | Fried chicken | Chicken wing | Hot dog | Haggis | Pork pie | Sausage | Mashed potato | Baked beans | Potato | Chips | Pickle | Dill pickle | Sauerkraut | Charcoal | Activated charcoal | Black | Gold | Hay | Grass | Pine | Pine needle | Tobacco | Cedar | Smoke | Smoked | Incense | Breast milk | Horse meat | Raw horse | Cicada | Cricket | Insect
+6 Brown bread ice cream :: A Victorian favourite: caramelised wholemeal crumbs folded through cream. Fashionable in London from the 1890s.
+6 Oyster ice cream :: One of the first ice cream recipes printed in America, in 1824, was for oyster. Mark Twain put it on Tom Sawyer's table.
+6 Akutaq | Eskimo ice cream | Agutak :: An Alaskan Native dish of whipped fat, once from reindeer or seal, mixed with berries and snow.
+x Ice cream | Icecream | Flavour | Flavor | Gelato | Sorbet | Cone | Cup | Scoop | Soft serve | Sundae :: Which flavour? The deep wants a name.
+x Magnum | Cornetto | Drumstick | Paddle Pop | Calippo | Zooper Dooper | Icy Pole | Maxibon | Golden North | Peters | Streets | Ben and Jerry's | Haagen-Dazs | Connoisseur | Messina | Bulla | Mr Whippy | Choc top | Choc wedge | Frosty Fruit | Twister | Fab | Solero | 99 | Feast | Viennetta | Billabong :: A brand or a product, not a flavour.
+x Cold | Frozen | Sweet | Yum | Yummy | Delicious :: True, but not a flavour.
+- Chocolate cake | Strawberry jam

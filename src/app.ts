@@ -1,5 +1,5 @@
 import { loadBank, type Bank } from './game/bank';
-import { PROMPTS_PER_DAY, dateKeyForDay, dayNumberFor, localDateKey, msUntilNextDay, practiceQueue, practiceRank, promptsForDay, repairDive } from './game/daily';
+import { PROMPTS_PER_DAY, dateKeyForDay, dayNumberFor, easyPromptsForDay, localDateKey, msUntilNextDay, practiceQueue, practiceRank, promptsForDay, repairDive } from './game/daily';
 import { matchAnswer } from './game/matcher';
 import { omenById, omenForDay } from './game/omens';
 import { SANITY, clampSanity, depthFor, isBellQuestion, sanityAfterAnswer, timeLimitMs, totalDepth } from './game/scoring';
@@ -12,6 +12,7 @@ import { computeSigils } from './game/sigils';
 import { isEphemeral, loadTopics, saveTopics, keepCensus, loadCensusKept, loadDays, loadDisputes, loadFlag, loadNumber, loadRiddles, loadSettings, loadSightings, loadStory, keepStory, playerId, saveDay, saveFlag, saveNumber, saveSettings, saveSighting } from './game/storage';
 import { lenientFor, lenientRemark, type Leniency } from './game/lenient';
 import { slipRemark } from './game/slips';
+import { easyHint } from './game/hint';
 import { cultRankFor, landmarkFor, pickLine, tierDef, zoneFor } from './game/theme';
 import { TopicBook, filedUnder, packFetcher } from './game/packs';
 import { dealByTopic, dropCopies, packOfTopic } from './game/topics';
@@ -629,17 +630,38 @@ export class App {
     if (this.aheadFor === rec.day) return;
     this.aheadFor = rec.day;
     const next = rec.day + 1;
-    window.setTimeout(() => void this.bank.whole(promptsForDay(this.bank.prompts, next, this.bank.days, dateKeyForDay(next))), 5000);
+    window.setTimeout(() => void this.bank.whole(this.planFor(next, dateKeyForDay(next), loadFlag('easy'))), 5000);
+  }
+
+  /** A day's seven, Classic or Easy. Easy's are kept clear of that day's Classic seven. */
+  private planFor(day: number, dateKey: string, easy: boolean): string[] {
+    const classic = promptsForDay(this.bank.prompts, day, this.bank.days, dateKey);
+    if (!easy) return classic;
+    const ids = easyPromptsForDay(this.bank.easy, day, classic);
+    return ids.length >= PROMPTS_PER_DAY ? ids : classic;
+  }
+
+  /** Whether Easy mode can be offered: there are easy questions enough for a day. */
+  private get hasEasy(): boolean {
+    return this.bank.easy.length >= PROMPTS_PER_DAY * 2;
   }
 
   private dailyRecord(): DayRecord {
     const now = new Date();
     this.today = dayNumberFor(now);
     const existing = loadDays()[this.today];
-    const ids = promptsForDay(this.bank.prompts, this.today, this.bank.days, localDateKey(now));
+    // A dive begun keeps the mode it began in; a fresh one takes the switch on the title.
+    const easy = existing ? !!existing.easy : this.hasEasy && loadFlag('easy');
+    const ids = this.planFor(this.today, localDateKey(now), easy);
     // If the bank changed since the dive began, keep what was played and swap only
     // the questions that no longer exist (the one in progress restarts fresh).
-    if (existing) return repairDive(existing, (id) => this.bank.has(id), ids);
+    if (existing) {
+      // The switch can still be thrown before the first question rises.
+      const unbegun = !existing.answers.length && !existing.active && !existing.finished;
+      const want = this.hasEasy && loadFlag('easy');
+      if (unbegun && want !== easy) return { ...existing, promptIds: this.planFor(this.today, localDateKey(now), want), ...(want ? { easy: true } : { easy: undefined }) };
+      return repairDive(existing, (id) => this.bank.has(id), ids);
+    }
     return {
       day: this.today,
       date: localDateKey(now),
@@ -649,7 +671,33 @@ export class App {
       sanity: SANITY.start,
       finished: false,
       active: null,
+      ...(easy ? { easy: true } : {}),
     };
+  }
+
+  /** The Easy / Classic switch on the title: thrown only before the day's dive has begun. */
+  private modeSwitch(rec: DayRecord): HTMLElement | null {
+    if (!this.hasEasy) return null;
+    const begun = rec.answers.length > 0 || !!rec.active || rec.finished;
+    if (begun) return rec.easy ? h('p', { class: 'mode-note' }, 'Today’s dive is an Easy dive.') : null;
+    const easy = !!rec.easy;
+    const pick = (on: boolean) => {
+      if (on === easy) return;
+      this.sound.click();
+      saveFlag('easy', on);
+      // A dive started and saved but not yet begun takes the new mode at once.
+      const fresh = this.dailyRecord();
+      if (loadDays()[fresh.day]) saveDay(fresh);
+      this.showTitle();
+    };
+    const opt = (on: boolean, name: string, line: string) =>
+      h('button', { class: `mode-opt${on === easy ? ' on' : ''}`, type: 'button', 'aria-pressed': String(on === easy), onclick: () => pick(on) }, h('span', { class: 'mode-name' }, name), h('span', { class: 'mode-line' }, line));
+    return h(
+      'div',
+      { class: 'mode-switch', role: 'group', 'aria-label': 'How hard the dive is' },
+      opt(false, 'Classic', '25 seconds · every kind of question'),
+      opt(true, 'Easy', '40 seconds · easier questions · a free hint'),
+    );
   }
 
   private showTitle() {
@@ -683,15 +731,17 @@ export class App {
       const total = totalDepth(rec);
       primary = h('button', { class: 'btn primary', type: 'button', onclick: () => void this.readLog(rec) }, 'Read your log');
       actions.append(
-        h('p', { class: 'done-note' }, `You reached ${fmtMetres(total)} m today.`),
+        h('p', { class: 'done-note' }, `You reached ${fmtMetres(total)} m today${rec.easy ? ' on an Easy dive' : ''}.`),
         primary,
         h('button', { class: 'btn', type: 'button', onclick: () => void this.beginPractice() }, 'Practice dive'),
         this.countdownEl(rec.day),
       );
     } else {
       // A dive already begun (even one reloaded in the middle of its first question) is resumed, not begun.
-      const label = progress || rec.active ? `Resume your dive · question ${progress + 1} of ${rec.promptIds.length}` : 'Begin the descent';
+      const label = progress || rec.active ? `Resume your dive · question ${progress + 1} of ${rec.promptIds.length}` : rec.easy ? 'Begin the Easy descent' : 'Begin the descent';
       primary = h('button', { class: 'btn primary', type: 'button', onclick: () => this.beginDaily() }, label);
+      const sw = this.modeSwitch(rec);
+      if (sw) actions.append(sw);
       actions.append(primary);
     }
     actions.append(
@@ -724,7 +774,7 @@ export class App {
           h('p', { class: 'kicker' }, "Today's omen"),
           h('div', { class: 'glyph', 'aria-hidden': 'true' }, omen.glyph),
           h('h2', {}, omen.name),
-          h('p', { class: 'effect' }, omen.effect),
+          h('p', { class: 'effect' }, omen.effect, rec.easy && omen.timeMs ? h('span', { class: 'easy-air' }, ' An Easy dive keeps its 40 seconds.') : null),
           h('p', { class: 'flavor' }, omen.flavor),
         ),
       ),
@@ -1005,7 +1055,7 @@ export class App {
       return;
     }
     const omen = omenById(rec.omen);
-    const limit = timeLimitMs(omen);
+    const limit = timeLimitMs(omen, !!rec.easy);
     const words = prompt.text.split(/\s+/).length;
     // The words start to rise once the last screen has drifted off, and the clock waits for them.
     const lead = this.reduced ? 0 : 180;
@@ -1018,7 +1068,7 @@ export class App {
     }
     const act = active;
     const count = rec.promptIds.length;
-    this.hud.title.textContent = `${rec.practice ? 'Practice' : `No. ${rec.day}`} · ${index + 1}/${count}`;
+    this.hud.title.textContent = `${rec.practice ? 'Practice' : `No. ${rec.day}${rec.easy ? ' · Easy' : ''}`} · ${index + 1}/${count}`;
     const filed = filedUnder(this.theme, prompt);
     const bell = isBellQuestion(rec, index);
 
@@ -1076,6 +1126,29 @@ export class App {
         html: `${icon('hint')}<span>Listen for a whisper</span>`,
       });
       plate.append(btn);
+    }
+    // Easy mode: one free hint a question, the first letter of a common answer.
+    const hint = rec.easy ? easyHint(prompt) : null;
+    if (hint) {
+      const shown = () => h('p', { class: 'whisper-text easy-hint' }, h('span', { 'aria-hidden': 'true' }, hint.shown), h('span', { class: 'visually-hidden' }, hint.spoken));
+      if (act.hinted) plate.append(shown());
+      else {
+        const btn = h('button', {
+          class: 'btn ghost whisper-btn easy-hint-btn',
+          type: 'button',
+          onmousedown: keepFocus,
+          onclick: () => {
+            act.hinted = true;
+            saveDay(rec);
+            btn.replaceWith(shown());
+            this.announce(hint.spoken);
+            this.sound.whisper(0.4);
+            input.focus();
+          },
+          html: `${icon('hint')}<span>A free hint: the first letter</span>`,
+        });
+        plate.append(btn);
+      }
     }
     const screen = h('section', { class: 'screen prompt-screen', 'aria-labelledby': 'question' }, plate);
     const token = this.show(screen, 'down', { back: () => this.askLeaveDive() });
@@ -1261,7 +1334,7 @@ export class App {
       tier: 0,
       depth: 0,
       rejects: rec.active?.rejects ?? [],
-      timeMs: timeLimitMs(omenById(rec.omen)),
+      timeMs: timeLimitMs(omenById(rec.omen), !!rec.easy),
       category: prompt.category,
     };
     rec.answers.push(record);
@@ -2133,6 +2206,8 @@ export class App {
     const tier = (t: number) => Math.max(1, Math.min(6, Math.round(t) || 1)) as Tier;
     return {
       prompts: this.bank.prompts,
+      easy: this.bank.easy,
+      level: (id) => this.bank.level(id),
       byId: this.bank.byId,
       whole: (ids) => this.bank.whole(ids),
       days: this.bank.days,
@@ -2406,3 +2481,4 @@ export class App {
     ]);
   }
 }
+

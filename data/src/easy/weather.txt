@@ -1,0 +1,44 @@
+id: weather
+text: Name a type of weather.
+category: science
+flavor: The sky has moods. Sailors learned to read them. The sky learned to lie.
+rules: Any kind of weather or weather event, from a fine day to a disaster, by its everyday or scientific name.
+---
+1 Rain | Rainy | Raining | Showers | Shower | Drizzle | Downpour | Wet | Rainfall | Light rain | Heavy rain | Pouring | Spitting | Sprinkle | Sprinkling | Mizzle | Rainstorm | Raining cats and dogs | Precipitation | Cloudburst | Deluge | Torrential rain | Bucketing | Scotch mist | Sun shower | Sunshower
+1 Sunny | Sun | Sunshine | Fine | Clear | Fine weather | Clear skies | Fair | Sunshiny | Bright | Nice | Fine and sunny | Clear sky | Blue sky | Blue skies | Fair weather | Beautiful day
+1 Snow | Snowy | Snowing | Snowfall | Snowstorm | Flurries | Flurry | Snow shower | Powder | Snows
+1 Wind | Windy | Breeze | Breezy | Gale | Gust | Gusty | Blustery | Gales | Gale force winds | Strong winds | Winds | Squall | Southerly | Southerly buster | Sea breeze | Fremantle Doctor | Nor'easter | Northerly | Westerly | Gust of wind | Draught | Zephyr | Windstorm
+1 Storm | Stormy | Thunderstorm | Thunder storm | Storms | Tempest | Thunder and lightning | Electrical storm | Supercell | Severe storm | Storm cell | Thundery | Lightning storm
+1 Cloudy | Cloud | Clouds | Overcast | Grey | Gray | Dull | Gloomy | Partly cloudy | Mostly cloudy | Cloud cover | Murky | Grey skies | Cloudy skies
+2 Hot | Heat | Heatwave | Heat wave | Scorcher | Scorching | Boiling | Stinker | Hot weather | Sweltering | Warm | Balmy | Mild | Stinking hot | Hot and dry | Baking | Roasting
+2 Cold | Freezing | Chilly | Cool | Cold snap | Cold front | Frosty | Icy | Nippy | Brisk | Bitter | Brass monkey weather | Fresh | Cold weather | Cold spell | Parky | Polar blast | Arctic blast | Big freeze | Deep freeze | Wind chill
+2 Fog | Foggy | Mist | Misty | Haze | Hazy | Smog | Pea souper | Pea soup | Sea fog | Sea mist | Haar | Fret | Sea fret | Brume | Fogg
+2 Hail | Hailstorm | Hailstones | Hailing | Hail storm | Hale | Hailstone | Sleet | Graupel | Soft hail | Ice pellets
+2 Lightning | Thunder | Lightening | Thunderbolt | Thunderclap | Lightning strike | Lightning bolt | Sheet lightning | Fork lightning | Forked lightning | Bolt of lightning | Dry lightning | Ball lightning | Heat lightning
+2 Cyclone | Hurricane | Typhoon | Tropical cyclone | Tropical storm | Tropical low | Tropical depression | Willy-willy | Hurricanes | Cyclones
+2 Tornado | Twister | Tornadoes | Tornado warning | Whirlwind | Waterspout | Dust devil | Willy willy | Cockeyed bob | Funnel cloud | Landspout | Firenado | Fire tornado | Fire whirl
+2 Flood | Flooding | Floods | Flash flood | Flash flooding | Big wet | Inundation | Storm surge | King tide
+2 Drought | Dry | Dry spell | The dry | Big dry | Arid | Dry season
+2 Rainbow | Rainbows | Double rainbow
+3+ Moonbow | Fogbow | Sun dog | Halo | St Elmo's fire | Green flash | Mirage
+3 Aurora | Northern lights | Southern lights | Aurora australis | Aurora borealis
+2 Frost | Ice | Black ice | Hoar frost | Hoarfrost | Icy conditions | Freezing rain | Ice storm | Rime | Glaze | Ground frost | Freeze | Hard frost | Jack Frost | Dew | Icicles | Verglas
+2 Humid | Humidity | Muggy | Sticky | Steamy | Close | Sultry | Clammy | Damp | Tropical | The build-up | Oppressive
+2 Blizzard | Whiteout | White-out | Snow squall | Ground blizzard | Snowdrift | Avalanche | Thundersnow
+3 Dust storm | Sandstorm | Duststorm | Haboob | Dust | Red dust | Sand storm | Simoom
+3 Monsoon | Wet season | The wet | Rainy season | Monsoonal | Monsoon rain | Trough | Monsoon trough
+3 Bushfire weather | Fire weather | Total fire ban | Catastrophic fire danger | Smoke | Smoke haze | Smoky | Bushfire | Fire danger | Code red
+3 El Niño | El Nino
+3 La Niña | La Nina
+4+ Indian Ocean Dipole | Climate change | Global warming
+3+ High pressure | Low pressure | High | Low | Anticyclone | Depression | East coast low | Warm front | Front | Occluded front | Ridge | Jet stream | Polar vortex | Bomb cyclone | Derecho | Microburst | Downburst | Atmospheric river | Change | Cool change | Southerly change | Weather bomb
+3+ Indian summer | Changeable | Four seasons in one day | Unsettled | Variable | Calm | Still | Doldrums | Mild weather | Inclement | Foul | Miserable | Lovely | Perfect | Nice weather | Bad weather | Good weather | Dreich
+4+ Chinook | Föhn | Foehn | Mistral | Sirocco | Scirocco | Bora | Harmattan | Khamsin | Santa Ana | Zonda | Brickfielder | Levanter | Tramontane | Trade winds | Roaring Forties | Furious Fifties | Katabatic wind | Williwaw | Berg wind | Pampero | Shamal | Meltemi | Etesian | Bise | Helm Wind | Cape Doctor | Nor'wester | Southerly storm | Morning Glory | Morning Glory cloud | Virga | Mammatus | Cumulonimbus | Cumulus | Stratus | Cirrus | Nimbus | Noctilucent clouds | Lenticular cloud | Roll cloud | Shelf cloud | Wall cloud | Anvil | Diamond dust | Ice fog | Freezing fog | Radiation fog | Advection fog | Petrichor | Heat dome | Heat burst | Dry thunderstorm | Thermal | Updraft | Inversion | Temperature inversion | Sea state | Swell | King tides | Tsunami | Volcanic ash | Ashfall | Acid rain | Red rain | Blood rain | Raining frogs | Raining fish | Meteor shower | Solar storm | Space weather | Geomagnetic storm | Solar flare | Eclipse | Twilight | Gloaming | Dusk | Dawn | Midnight sun | Polar night | Nuclear winter | Volcanic winter | Ice age | Snizzle | Graupel shower | Mackerel sky | Mare's tails | Red sky at night | Crepuscular rays | Sunbeams | God rays | Alpenglow | Brocken spectre | Glory | Corona | Zodiacal light | Sprites | Blue jets | Elves
+6 Catatumbo lightning | Relámpago del Catatumbo :: Over one lake in Venezuela, lightning flashes on up to 260 nights a year, as often as 28 times a minute, for hours on end.
+6 Pogonip :: A freezing fog of ice needles in the valleys of the American West. The name is Shoshone, said to mean white death.
+6 Sprite | Red sprite :: Vast red flashes shaped like jellyfish, 80 km above thunderstorms. Pilots reported them for decades before anyone had proof.
+x Weather | Climate | Forecast | Temperature | Sky | Atmosphere | Outside | Season | Seasons | Spring | Summer | Autumn | Winter | Degrees | BOM | Bureau of Meteorology | Weather report | Barometer | Thermometer :: Which kind? The deep wants a name.
+x Earthquake | Volcano | Eruption | Landslide | Mudslide | Sinkhole | Meteor | Asteroid | Comet :: A disaster, but the ground's or the heavens', not the weather's.
+x Umbrella | Raincoat | Sunscreen | Gumboots | Jumper :: What you take with you, not the weather.
+x Day | Night | Morning | Evening | Sunrise | Sunset :: A time of day, not weather.
+- Rail | Ran | Son | Sin | Show | Wing | Wand | Hog | Fig | Hall | Colt | Hat | Hit

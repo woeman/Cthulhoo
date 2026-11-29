@@ -1,0 +1,102 @@
+id: months
+text: Name a month of the year.
+category: language
+flavor: Twelve months, counted by Romans who ran out of names at the seventh and never went back.
+rules: Any of the twelve months in English, or a month of another calendar, such as the Islamic, Hebrew or French Revolutionary ones. Abbreviations are fine.
+---
+1 December | Dec | Dec. | Decemeber | Desember | Décembre | Diciembre | Dezember | Dicembre
+1 January | Jan | Jan. | Janurary | Januray | Janury | Janvier | Enero | Januar | Gennaio | Janeiro
+1 July | Jul | Jul. | Juli | Juillet | Julio | Luglio | Julho | Quintilis
+1 June | Jun | Jun. | Juni | Juin | Junio | Giugno | Junho
+2 August | Aug | Aug. | Agust | Août | Aout | Agosto | Sextilis
+2 March | Mar | Mar. | Mars | Marzo | März | Marz | Março | Marco
+2 May | Mai | Mayo | Maggio | Maio
+2 April | Apr | Apr. | Aprl | Avril | Abril | Aprile
+2 October | Oct | Oct. | Octobre | Octubre | Oktober | Ottobre | Outubro | Ocotber
+2 February | Feb | Feb. | Febuary | Feburary | Febrary | Février | Fevrier | Febrero | Februar | Febbraio | Fevereiro
+3 September | Sep | Sept | Sep. | Sept. | Setember | Septembre | Septiembre | Settembre | Setembro
+3 November | Nov | Nov. | Novembre | Noviembre | Novembro | Movember
+4 Ramadan | Ramadhan | Ramazan | Ramzan
+5 Muharram
+5 Safar
+5 Rabi al-Awwal | Rabi I | Rabi al-Awal | Rabi' al-Awwal
+5 Rabi al-Thani | Rabi II | Rabi al-Akhir
+5 Jumada al-Awwal | Jumada I | Jumada al-Ula
+5 Jumada al-Thani | Jumada II | Jumada al-Akhirah
+5 Rajab
+5 Shaban | Sha'ban | Shaaban
+5 Shawwal
+5 Dhu al-Qadah | Dhu al-Qi'dah | Dhul Qadah | Zulkaedah
+5 Dhu al-Hijjah | Dhul Hijjah | Zulhijjah | Dhu al-Hijja
+5 Nisan | Nissan
+5 Iyar | Iyyar
+5 Sivan
+5 Tammuz | Tamuz
+5 Av | Ab | Menachem Av
+5 Elul
+5 Tishrei | Tishri
+5 Cheshvan | Marcheshvan | Heshvan
+5 Kislev
+5 Tevet | Teves
+5 Shevat | Shvat
+5 Adar | Adar I | Adar II | Adar Sheni
+5 Vendémiaire | Vendemiaire
+5 Brumaire
+5 Frimaire
+5 Nivôse | Nivose
+5 Pluviôse | Pluviose
+5 Ventôse | Ventose
+5 Germinal
+5 Floréal | Floreal
+5 Prairial
+5 Messidor
+5 Thermidor :: The month of heat in the French Revolutionary calendar, mid July to mid August. Robespierre fell in it; the lobster dish is named after a play about it.
+5 Fructidor
+5 Chaitra | Chait
+5 Vaisakha | Vaisakh | Baisakh | Vaishakha
+5 Jyeshtha | Jeth | Jyaistha
+5 Ashadha | Asadha | Ashadh
+5 Shravana | Shravan | Sawan | Sravana
+5 Bhadrapada | Bhadra | Bhado
+5 Ashvin | Ashwin | Asvina
+5 Kartika | Kartik
+5 Margashirsha | Agrahayana | Aghan
+5 Pausha | Paush | Poush
+5 Magha | Magh
+5 Phalguna | Phalgun | Phagun
+5 Farvardin
+5 Ordibehesht
+5 Khordad
+5 Tir
+5 Mordad
+5 Shahrivar
+5 Mehr
+5 Aban
+5 Azar
+5 Dey
+5 Bahman
+5 Esfand
+5 Thoth | Thout
+5 Paopi | Phaophi
+5 Hathor | Athyr
+5 Koiak | Choiak
+5 Tobi | Tybi
+5 Meshir | Mechir
+5 Paremhat | Phamenoth
+5 Paremoude | Pharmouthi
+5 Pashons | Pachon
+5 Paoni | Payni
+5 Epip | Epiphi
+5 Mesori
+5+ Hekatombaion | Metageitnion | Boedromion | Pyanepsion | Maimakterion | Poseideon | Gamelion | Anthesterion | Elaphebolion | Mounichion | Thargelion | Skirophorion
+5+ Yule | Solmonath | Hrethmonath | Eosturmonath | Thrimilce | Litha | Weodmonath | Haligmonath | Winterfylleth | Blotmonath
+5+ Meskerem | Tikimt | Hidar | Tahsas | Yekatit | Megabit | Miazia | Ginbot | Sene | Hamle | Nehase | Pagume
+6 Mercedonius | Intercalaris | Mercedinus :: A spare month the Romans slotted into February now and then to drag the calendar back in line. Priests abused it to extend allies' terms.
+6 Undecimber | Undecember | Duodecimber :: A thirteenth month, real only in software and accounting calendars that need one more than twelve.
+6 Sol :: The extra month between June and July in the 13-month International Fixed Calendar, which Kodak used inside the company until 1989.
+x Month | Months | Year | Season | Week | Fortnight :: Which month? The deep wants a name.
+x Summer | Winter | Autumn | Spring | Fall :: A season, not a month.
+x Monday | Tuesday | Wednesday | Thursday | Friday | Saturday | Sunday :: A day, not a month.
+x Christmas | Easter | Halloween | Lent | Advent :: A festival, not a month.
+x Smarch :: Lousy weather, but only in Springfield.
+- Mayday | Marsh | Jane | Julie | Augustus | Octopus

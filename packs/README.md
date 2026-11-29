@@ -38,7 +38,8 @@ x Dow Jones | S&P 500 :: The reason shown for this wrong answer.
 
 A line is a tier (1 to 6), the name shown, then other spellings after ` | `,
 then lore after ` :: `. `2*` marks an Open Secret, `x` a trap with its reason,
-`-` decoys. Lines starting with `#` are ignored.
+`-` decoys. `5+ A | B | C` is a run of separate answers of one tier (each name
+its own answer, not spellings of the first). Lines starting with `#` are ignored.
 
 Listed-company questions add `listing: nasdaq-listed.csv` (every company in the
 snapshot is accepted at tier 5) and `curated: us-companies.inc` (hand-picked

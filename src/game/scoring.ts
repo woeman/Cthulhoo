@@ -2,10 +2,12 @@ import type { DayRecord, ThemeCopy } from './types';
 import { bellIndexFor, omenById, type OmenDef } from './omens';
 
 export const BASE_TIME_MS = 25_000;
+/** Easy mode's air for a question, whatever the omen says of the air. */
+export const EASY_TIME_MS = 40_000;
 export const FLOOR_DEPTH = 7_000;
 
-export function timeLimitMs(omen: OmenDef): number {
-  return omen.timeMs ?? BASE_TIME_MS;
+export function timeLimitMs(omen: OmenDef, easy = false): number {
+  return easy ? EASY_TIME_MS : (omen.timeMs ?? BASE_TIME_MS);
 }
 
 export function baseDepth(theme: ThemeCopy, tier: number): number {

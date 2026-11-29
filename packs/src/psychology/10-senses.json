@@ -1,0 +1,416 @@
+{
+ "id": "psychology-senses",
+ "text": "Name one of the human senses.",
+ "category": "science",
+ "flavor": "Five senses, they told you. There are more, and one of them is how you know you are being watched.",
+ "rules": "Any of the traditional five, or any other sense the body has, such as the ones that keep you upright or tell you that you are hungry. Scientific names are fine.",
+ "answers": [
+  {
+   "answer": "Sight",
+   "aliases": [
+    "Vision",
+    "Seeing",
+    "See",
+    "Eyesight",
+    "Sight sense",
+    "Visual",
+    "Eyes",
+    "Looking",
+    "Ophthalmoception",
+    "Visual sense",
+    "Site"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hearing",
+   "aliases": [
+    "Hear",
+    "Sound",
+    "Audition",
+    "Auditory",
+    "Ears",
+    "Listening",
+    "Audioception",
+    "Hering",
+    "Heering"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Smell",
+   "aliases": [
+    "Smelling",
+    "Olfaction",
+    "Olfactory",
+    "Scent",
+    "Nose",
+    "Olfacception",
+    "Sense of smell",
+    "Smel"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Taste",
+   "aliases": [
+    "Tasting",
+    "Gustation",
+    "Gustatory",
+    "Tongue",
+    "Flavour",
+    "Flavor",
+    "Gustaoception",
+    "Tast"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Touch",
+   "aliases": [
+    "Touching",
+    "Feeling",
+    "Feel",
+    "Tactile",
+    "Tactition",
+    "Tactioception",
+    "Somatosensation",
+    "Skin",
+    "Tuch",
+    "Somatosensory"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sixth sense",
+   "aliases": [
+    "Intuition",
+    "ESP",
+    "Extrasensory perception",
+    "Gut feeling",
+    "Spidey sense",
+    "Spider sense",
+    "Instinct",
+    "Premonition",
+    "Psychic",
+    "Telepathy",
+    "Clairvoyance",
+    "Second sight"
+   ],
+   "tier": 2,
+   "openSecret": true
+  },
+  {
+   "answer": "Balance",
+   "aliases": [
+    "Equilibrioception",
+    "Sense of balance",
+    "Vestibular sense",
+    "Vestibular",
+    "Equilibrium"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pain",
+   "aliases": [
+    "Nociception",
+    "Nociceptive",
+    "Sense of pain",
+    "Hurt"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Temperature",
+   "aliases": [
+    "Thermoception",
+    "Thermoreception",
+    "Heat",
+    "Cold",
+    "Warmth",
+    "Hot and cold",
+    "Sense of temperature",
+    "Hot",
+    "Thermal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Proprioception",
+   "aliases": [
+    "Kinaesthesia",
+    "Kinesthesia",
+    "Body awareness",
+    "Body position",
+    "Kinaesthetic",
+    "Kinesthetic",
+    "Position sense",
+    "Movement",
+    "Sense of movement",
+    "Muscle sense"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hunger",
+   "aliases": [
+    "Sense of hunger",
+    "Appetite"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thirst",
+   "aliases": [
+    "Sense of thirst"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sense of time",
+   "aliases": [
+    "Time",
+    "Chronoception",
+    "Time perception",
+    "Passage of time"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Interoception",
+   "aliases": [
+    "Internal sense",
+    "Visceral sense"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pressure",
+   "aliases": [
+    "Baroreception",
+    "Sense of pressure",
+    "Deep pressure"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Itch",
+   "aliases": [
+    "Pruriception",
+    "Pruritus",
+    "Itching",
+    "Tickle",
+    "Tickling"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Direction",
+   "aliases": [
+    "Sense of direction",
+    "Magnetoreception",
+    "Magnetoception"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sense of humour",
+   "aliases": [
+    "Humour",
+    "Sense of humor",
+    "Humor"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Common sense",
+   "tier": 4
+  },
+  {
+   "answer": "Stretch",
+   "tier": 5
+  },
+  {
+   "answer": "Stretch receptors",
+   "tier": 5
+  },
+  {
+   "answer": "Fullness",
+   "tier": 5
+  },
+  {
+   "answer": "Full bladder",
+   "tier": 5
+  },
+  {
+   "answer": "Need to wee",
+   "tier": 5
+  },
+  {
+   "answer": "Need to urinate",
+   "tier": 5
+  },
+  {
+   "answer": "Bladder fullness",
+   "tier": 5
+  },
+  {
+   "answer": "Vibration",
+   "aliases": [
+    "Pallesthesia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sense of self",
+   "aliases": [
+    "Agency",
+    "Sense of agency",
+    "Sense of ownership"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nausea",
+   "aliases": [
+    "Chemoreception",
+    "Suffocation",
+    "Air hunger",
+    "Breathlessness",
+    "Carbon dioxide"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Familiarity",
+   "aliases": [
+    "Recognition",
+    "Deja vu"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Stereognosis",
+   "aliases": [
+    "Texture",
+    "Wetness",
+    "Hygroreception"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sense of rhythm",
+   "tier": 5
+  },
+  {
+   "answer": "Rhythm",
+   "tier": 5
+  },
+  {
+   "answer": "Sense of occasion",
+   "tier": 5
+  },
+  {
+   "answer": "Sense of style",
+   "tier": 5
+  },
+  {
+   "answer": "Sense of purpose",
+   "tier": 5
+  },
+  {
+   "answer": "Sense of wonder",
+   "tier": 5
+  },
+  {
+   "answer": "Sense of belonging",
+   "tier": 5
+  },
+  {
+   "answer": "Sense of place",
+   "tier": 5
+  },
+  {
+   "answer": "Sense of dread",
+   "tier": 5
+  },
+  {
+   "answer": "Dread",
+   "tier": 5
+  },
+  {
+   "answer": "Sense of smell and taste",
+   "tier": 5
+  },
+  {
+   "answer": "Umami sense",
+   "aliases": [
+    "Sweetness",
+    "Bitterness"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tension",
+   "aliases": [
+    "Muscle tension",
+    "Golgi tendon sense"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Echolocation",
+   "tier": 5,
+   "lore": "Some blind people learn it: clicking the tongue and reading the echoes well enough to ride a bicycle."
+  },
+  {
+   "answer": "Graviception",
+   "aliases": [
+    "Sense of gravity",
+    "Gravity"
+   ],
+   "tier": 6,
+   "lore": "Tiny crystals of chalk in the inner ear, the otoliths, shift under gravity and tell you which way is down, even in the dark."
+  },
+  {
+   "answer": "Synaesthesia",
+   "aliases": [
+    "Synesthesia"
+   ],
+   "tier": 6,
+   "lore": "A crossing of the senses in about one person in twenty-five: letters have colours, sounds have tastes, Tuesdays have a shape."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Sense",
+   "aliases": [
+    "Senses",
+    "Five senses",
+    "Perception",
+    "Sensation",
+    "Brain",
+    "Nerves"
+   ],
+   "reason": "Which sense? The deep wants a name."
+  },
+  {
+   "answer": "Sensible",
+   "aliases": [
+    "Nonsense",
+    "Cents",
+    "Incense"
+   ],
+   "reason": "Not that kind of sense."
+  }
+ ],
+ "decoys": [
+  "Tough",
+  "Sigh",
+  "Tasty",
+  "Smile",
+  "Heading"
+ ],
+ "section": "Starters"
+}

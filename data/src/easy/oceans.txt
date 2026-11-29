@@ -1,0 +1,36 @@
+id: oceans
+text: Name an ocean.
+category: geography
+flavor: There is only one ocean, really. We gave it several names so it would seem smaller.
+rules: Any of the world's oceans, including the halves of the Atlantic and Pacific, and oceans that vanished long ago. Seas, gulfs and bays don't count.
+---
+1 Pacific Ocean | Pacific | The Pacific | Pacific Sea | Pasific | Mar Pacifico | Great Ocean
+1 Atlantic Ocean | Atlantic | The Atlantic | The Pond | Atlantic Sea | Ethiopian Ocean | Western Ocean
+1 Indian Ocean | Indian | The Indian | Indian Sea | Eastern Ocean
+2 Arctic Ocean | Arctic | The Arctic | Artic | Artic Ocean | Arctic Sea | Northern Ocean | North Polar Ocean | Frozen Ocean
+2 Southern Ocean | Southern | Antarctic Ocean | Antarctic | Antartic Ocean | Austral Ocean | South Polar Ocean | Great Southern Ocean
+3 North Atlantic Ocean | North Atlantic | Northern Atlantic
+3 South Atlantic Ocean | South Atlantic | Southern Atlantic
+3 North Pacific Ocean | North Pacific | Northern Pacific
+3 South Pacific Ocean | South Pacific | Southern Pacific | South Sea | South Seas
+4 World Ocean | Global Ocean | Seven Seas | Ocean Sea
+5 Panthalassa | Panthalassic Ocean | Panthalassan Ocean :: The single vast ocean that surrounded the supercontinent Pangaea. Its name is Greek for all sea.
+5 Tethys Ocean | Tethys | Tethys Sea | Neotethys | Neo-Tethys
+5 Iapetus Ocean | Iapetus
+5 Paleo-Tethys Ocean | Paleo-Tethys | Palaeo-Tethys | Paleotethys
+5 Rheic Ocean | Rheic
+5 Oceanus | Okeanos | Ocean River | River Ocean
+5 Mirovia | Mirovoi | Pan-African Ocean
+5 Proto-Tethys Ocean | Proto-Tethys
+5 Ural Ocean
+5 Tornquist Sea | Tornquist Ocean
+5 Khanty Ocean
+5 Poseidon Ocean
+5 Central Pacific | Equatorial Pacific | Western Pacific | Eastern Pacific
+5 Mid-Atlantic | Central Atlantic | Equatorial Atlantic
+6 Europa's ocean | Europa ocean | Europa :: Under the ice of Jupiter's moon Europa lies a salt ocean holding about twice the water of all Earth's oceans.
+6 Oceanus Procellarum | Ocean of Storms :: The only ocean on the Moon: a plain of dark lava wider than the Mediterranean, named by a Jesuit astronomer in 1651.
+x Ocean | Oceans | Sea | The sea | Water | Salt water :: Which one? The deep wants a name.
+x Mediterranean | Mediterranean Sea | Caribbean | Caribbean Sea | North Sea | Red Sea | Black Sea | Dead Sea | Tasman Sea | Coral Sea | Baltic | Baltic Sea | Arabian Sea | South China Sea | Bering Sea | Sargasso Sea | Caspian Sea | Tasman :: A sea, not an ocean.
+x Gulf of Mexico | Hudson Bay | Bay of Bengal | Persian Gulf | Great Australian Bight | Bass Strait :: A gulf, bay or strait, not an ocean.
+- Specific | Pacifist | Atlantis | India | Indiana

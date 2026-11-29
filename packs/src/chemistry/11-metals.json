@@ -1,0 +1,1256 @@
+{
+ "id": "chemistry-metals",
+ "text": "Name a metal.",
+ "category": "science",
+ "flavor": "Dug out of the dark and hammered into crowns. The dark notes each one it is owed.",
+ "rules": "Any metallic element, or any everyday mixture of metals such as steel or bronze. Chemical symbols alone don't count.",
+ "answers": [
+  {
+   "answer": "Gold",
+   "aliases": [
+    "Golden",
+    "Yellow gold",
+    "24 carat gold",
+    "Aurum",
+    "Bullion",
+    "Gould",
+    "18 carat gold",
+    "9 carat gold",
+    "14 carat gold",
+    "18k gold"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Silver",
+   "aliases": [
+    "Sterling silver",
+    "Argentum",
+    "Sliver",
+    "Siver",
+    "Sterling",
+    "925 silver"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Iron",
+   "aliases": [
+    "Ferrum",
+    "Cast iron",
+    "Wrought iron",
+    "Pig iron",
+    "Irn",
+    "Ion"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Steel",
+   "aliases": [
+    "Stainless steel",
+    "Carbon steel",
+    "Mild steel",
+    "Stainless",
+    "Galvanised steel",
+    "Tool steel",
+    "Damascus steel",
+    "Wootz",
+    "Steal",
+    "Corrugated iron",
+    "Colorbond",
+    "Galvanised iron",
+    "Galvo",
+    "Tin roof",
+    "Inox",
+    "High-speed steel",
+    "Wootz steel",
+    "Damascus"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Copper",
+   "aliases": [
+    "Cuprum",
+    "Coper",
+    "Cooper"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Aluminium",
+   "aliases": [
+    "Aluminum",
+    "Alumium",
+    "Alfoil",
+    "Tinfoil",
+    "Ali",
+    "Alu",
+    "Aluminium foil",
+    "Alluminium",
+    "Aluminuim"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bronze",
+   "aliases": [
+    "Bronz",
+    "Gunmetal",
+    "Bell metal",
+    "Red brass"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tin",
+   "aliases": [
+    "Stannum",
+    "Tinplate"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lead",
+   "aliases": [
+    "Plumbum",
+    "Led"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brass",
+   "aliases": [
+    "Bras"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Platinum",
+   "aliases": [
+    "Platnum",
+    "Platinium",
+    "Platina"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zinc",
+   "aliases": [
+    "Zink",
+    "Spelter",
+    "Galvanising"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Titanium",
+   "aliases": [
+    "Titanum",
+    "Titainium"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mercury",
+   "aliases": [
+    "Quicksilver",
+    "Hydrargyrum",
+    "Liquid silver",
+    "Mecury"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nickel",
+   "aliases": [
+    "Nickle",
+    "Nikel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Uranium",
+   "aliases": [
+    "Depleted uranium",
+    "Yellowcake",
+    "Uraniam"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Magnesium",
+   "aliases": [
+    "Mag",
+    "Magnesuim"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lithium",
+   "aliases": [
+    "Lithum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sodium",
+   "aliases": [
+    "Natrium"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Calcium",
+   "aliases": [
+    "Calcuim"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Potassium",
+   "aliases": [
+    "Kalium",
+    "Potasium"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tungsten",
+   "aliases": [
+    "Wolfram",
+    "Tungston"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chromium",
+   "aliases": [
+    "Chrome",
+    "Cromium"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cobalt",
+   "tier": 3
+  },
+  {
+   "answer": "Plutonium",
+   "tier": 3
+  },
+  {
+   "answer": "Pewter",
+   "tier": 3
+  },
+  {
+   "answer": "Manganese",
+   "tier": 3
+  },
+  {
+   "answer": "Rose gold",
+   "tier": 3,
+   "aliases": [
+    "Pink gold",
+    "Red gold"
+   ]
+  },
+  {
+   "answer": "White gold",
+   "tier": 3
+  },
+  {
+   "answer": "Electrum",
+   "tier": 3,
+   "aliases": [
+    "Green gold"
+   ]
+  },
+  {
+   "answer": "Radium",
+   "tier": 3
+  },
+  {
+   "answer": "Palladium",
+   "tier": 3
+  },
+  {
+   "answer": "Solder",
+   "aliases": [
+    "Amalgam",
+    "Dental amalgam",
+    "Mercury amalgam"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rhodium",
+   "tier": 4
+  },
+  {
+   "answer": "Iridium",
+   "tier": 4
+  },
+  {
+   "answer": "Osmium",
+   "tier": 4
+  },
+  {
+   "answer": "Barium",
+   "tier": 4
+  },
+  {
+   "answer": "Bismuth",
+   "tier": 4
+  },
+  {
+   "answer": "Cadmium",
+   "tier": 4
+  },
+  {
+   "answer": "Vanadium",
+   "tier": 4
+  },
+  {
+   "answer": "Zirconium",
+   "tier": 4
+  },
+  {
+   "answer": "Molybdenum",
+   "aliases": [
+    "Moly"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Caesium",
+   "aliases": [
+    "Cesium"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Beryllium",
+   "tier": 4
+  },
+  {
+   "answer": "Gallium",
+   "tier": 4
+  },
+  {
+   "answer": "Strontium",
+   "tier": 4
+  },
+  {
+   "answer": "Thorium",
+   "tier": 4
+  },
+  {
+   "answer": "Polonium",
+   "tier": 4
+  },
+  {
+   "answer": "Neodymium",
+   "tier": 4
+  },
+  {
+   "answer": "Arsenic",
+   "tier": 4
+  },
+  {
+   "answer": "Antimony",
+   "tier": 4
+  },
+  {
+   "answer": "Silicon",
+   "tier": 4
+  },
+  {
+   "answer": "Germanium",
+   "tier": 4
+  },
+  {
+   "answer": "Tellurium",
+   "tier": 4
+  },
+  {
+   "answer": "Boron",
+   "tier": 4
+  },
+  {
+   "answer": "Scandium",
+   "tier": 5
+  },
+  {
+   "answer": "Yttrium",
+   "tier": 5
+  },
+  {
+   "answer": "Niobium",
+   "tier": 5
+  },
+  {
+   "answer": "Technetium",
+   "tier": 5
+  },
+  {
+   "answer": "Ruthenium",
+   "tier": 5
+  },
+  {
+   "answer": "Indium",
+   "tier": 5
+  },
+  {
+   "answer": "Hafnium",
+   "tier": 5
+  },
+  {
+   "answer": "Tantalum",
+   "tier": 5
+  },
+  {
+   "answer": "Rhenium",
+   "tier": 5
+  },
+  {
+   "answer": "Thallium",
+   "tier": 5
+  },
+  {
+   "answer": "Rubidium",
+   "tier": 5
+  },
+  {
+   "answer": "Francium",
+   "tier": 5
+  },
+  {
+   "answer": "Lanthanum",
+   "tier": 5
+  },
+  {
+   "answer": "Cerium",
+   "tier": 5
+  },
+  {
+   "answer": "Praseodymium",
+   "tier": 5
+  },
+  {
+   "answer": "Promethium",
+   "tier": 5
+  },
+  {
+   "answer": "Samarium",
+   "tier": 5
+  },
+  {
+   "answer": "Europium",
+   "tier": 5
+  },
+  {
+   "answer": "Gadolinium",
+   "tier": 5
+  },
+  {
+   "answer": "Terbium",
+   "tier": 5
+  },
+  {
+   "answer": "Dysprosium",
+   "tier": 5
+  },
+  {
+   "answer": "Holmium",
+   "tier": 5
+  },
+  {
+   "answer": "Erbium",
+   "tier": 5
+  },
+  {
+   "answer": "Thulium",
+   "tier": 5
+  },
+  {
+   "answer": "Ytterbium",
+   "tier": 5
+  },
+  {
+   "answer": "Lutetium",
+   "tier": 5
+  },
+  {
+   "answer": "Actinium",
+   "tier": 5
+  },
+  {
+   "answer": "Protactinium",
+   "tier": 5
+  },
+  {
+   "answer": "Neptunium",
+   "tier": 5
+  },
+  {
+   "answer": "Americium",
+   "tier": 5
+  },
+  {
+   "answer": "Curium",
+   "tier": 5
+  },
+  {
+   "answer": "Berkelium",
+   "tier": 5
+  },
+  {
+   "answer": "Californium",
+   "tier": 5
+  },
+  {
+   "answer": "Einsteinium",
+   "tier": 5
+  },
+  {
+   "answer": "Fermium",
+   "tier": 5
+  },
+  {
+   "answer": "Mendelevium",
+   "tier": 5
+  },
+  {
+   "answer": "Nobelium",
+   "tier": 5
+  },
+  {
+   "answer": "Lawrencium",
+   "tier": 5
+  },
+  {
+   "answer": "Rutherfordium",
+   "tier": 5
+  },
+  {
+   "answer": "Dubnium",
+   "tier": 5
+  },
+  {
+   "answer": "Seaborgium",
+   "tier": 5
+  },
+  {
+   "answer": "Bohrium",
+   "tier": 5
+  },
+  {
+   "answer": "Hassium",
+   "tier": 5
+  },
+  {
+   "answer": "Meitnerium",
+   "tier": 5
+  },
+  {
+   "answer": "Darmstadtium",
+   "tier": 5
+  },
+  {
+   "answer": "Roentgenium",
+   "tier": 5
+  },
+  {
+   "answer": "Copernicium",
+   "tier": 5
+  },
+  {
+   "answer": "Nihonium",
+   "tier": 5
+  },
+  {
+   "answer": "Flerovium",
+   "tier": 5
+  },
+  {
+   "answer": "Moscovium",
+   "tier": 5
+  },
+  {
+   "answer": "Livermorium",
+   "tier": 5
+  },
+  {
+   "answer": "Rare earth",
+   "tier": 5
+  },
+  {
+   "answer": "Rare earths",
+   "tier": 5
+  },
+  {
+   "answer": "Lanthanide",
+   "tier": 5
+  },
+  {
+   "answer": "Actinide",
+   "tier": 5
+  },
+  {
+   "answer": "Alkali metal",
+   "tier": 5
+  },
+  {
+   "answer": "Transition metal",
+   "tier": 5
+  },
+  {
+   "answer": "Precious metal",
+   "tier": 5
+  },
+  {
+   "answer": "Heavy metal",
+   "tier": 5
+  },
+  {
+   "answer": "Base metal",
+   "tier": 5
+  },
+  {
+   "answer": "Ununennium",
+   "aliases": [
+    "Element 119",
+    "Eka-francium"
+   ],
+   "tier": 6,
+   "lore": "Not yet made. Laboratories in Japan and Russia have been firing atoms at each other for years trying to create a single atom of it."
+  },
+  {
+   "answer": "Galinstan",
+   "tier": 6,
+   "lore": "An alloy of gallium, indium and tin that stays liquid at room temperature. It replaced mercury in thermometers."
+  },
+  {
+   "answer": "Nordic gold",
+   "tier": 6,
+   "lore": "The alloy of the 10, 20 and 50 cent euro coins. It contains no gold at all: it is mostly copper, with aluminium, zinc and tin."
+  },
+  {
+   "answer": "Duralumin",
+   "tier": 4,
+   "aliases": [
+    "Duraluminium",
+    "Dural"
+   ]
+  },
+  {
+   "answer": "Nichrome",
+   "tier": 4
+  },
+  {
+   "answer": "Invar",
+   "tier": 4
+  },
+  {
+   "answer": "Cupronickel",
+   "tier": 4,
+   "aliases": [
+    "Copper-nickel"
+   ]
+  },
+  {
+   "answer": "Nickel silver",
+   "tier": 4,
+   "aliases": [
+    "German silver",
+    "Alpaca",
+    "Nickel brass"
+   ]
+  },
+  {
+   "answer": "Nitinol",
+   "tier": 4
+  },
+  {
+   "answer": "Chromoly",
+   "tier": 4,
+   "aliases": [
+    "Chrome-moly",
+    "Chromium-molybdenum steel"
+   ]
+  },
+  {
+   "answer": "Monel",
+   "tier": 5
+  },
+  {
+   "answer": "Inconel",
+   "tier": 5
+  },
+  {
+   "answer": "Hastelloy",
+   "tier": 5
+  },
+  {
+   "answer": "Zamak",
+   "tier": 5,
+   "aliases": [
+    "Mazak",
+    "Pot metal",
+    "White metal"
+   ]
+  },
+  {
+   "answer": "Babbitt",
+   "tier": 5,
+   "aliases": [
+    "Babbitt metal",
+    "Bearing metal"
+   ]
+  },
+  {
+   "answer": "Britannia metal",
+   "tier": 5,
+   "aliases": [
+    "Britannium"
+   ]
+  },
+  {
+   "answer": "Britannia silver",
+   "tier": 5
+  },
+  {
+   "answer": "Phosphor bronze",
+   "tier": 5
+  },
+  {
+   "answer": "Aluminium bronze",
+   "tier": 5,
+   "aliases": [
+    "Aluminum bronze"
+   ]
+  },
+  {
+   "answer": "Manganese bronze",
+   "tier": 5
+  },
+  {
+   "answer": "Silicon bronze",
+   "tier": 5
+  },
+  {
+   "answer": "Beryllium copper",
+   "tier": 5,
+   "aliases": [
+    "Beryllium bronze"
+   ]
+  },
+  {
+   "answer": "Constantan",
+   "tier": 5
+  },
+  {
+   "answer": "Manganin",
+   "tier": 5
+  },
+  {
+   "answer": "Alnico",
+   "tier": 5
+  },
+  {
+   "answer": "Mu-metal",
+   "tier": 5
+  },
+  {
+   "answer": "Permalloy",
+   "tier": 5
+  },
+  {
+   "answer": "Kovar",
+   "tier": 5
+  },
+  {
+   "answer": "Elinvar",
+   "tier": 5
+  },
+  {
+   "answer": "Stellite",
+   "tier": 5
+  },
+  {
+   "answer": "Vitallium",
+   "tier": 5
+  },
+  {
+   "answer": "Magnalium",
+   "tier": 5
+  },
+  {
+   "answer": "Elektron",
+   "tier": 5
+  },
+  {
+   "answer": "Field's metal",
+   "tier": 5
+  },
+  {
+   "answer": "Wood's metal",
+   "tier": 5,
+   "aliases": [
+    "Lipowitz's alloy",
+    "Cerrobend"
+   ]
+  },
+  {
+   "answer": "Rose's metal",
+   "tier": 5,
+   "aliases": [
+    "Rose metal"
+   ]
+  },
+  {
+   "answer": "NaK",
+   "tier": 5,
+   "aliases": [
+    "Sodium-potassium alloy"
+   ]
+  },
+  {
+   "answer": "Type metal",
+   "tier": 5
+  },
+  {
+   "answer": "Terne",
+   "tier": 5,
+   "aliases": [
+    "Terneplate"
+   ]
+  },
+  {
+   "answer": "Spiegeleisen",
+   "tier": 5,
+   "aliases": [
+    "Ferromanganese",
+    "Ferrochrome",
+    "Ferrosilicon",
+    "Ferroalloy"
+   ]
+  },
+  {
+   "answer": "Muntz metal",
+   "tier": 5
+  },
+  {
+   "answer": "Admiralty brass",
+   "tier": 5,
+   "aliases": [
+    "Naval brass",
+    "Cartridge brass"
+   ]
+  },
+  {
+   "answer": "Dutch metal",
+   "tier": 5,
+   "aliases": [
+    "Dutch gold"
+   ]
+  },
+  {
+   "answer": "Pinchbeck",
+   "tier": 5
+  },
+  {
+   "answer": "Tombac",
+   "tier": 5
+  },
+  {
+   "answer": "Billon",
+   "tier": 5
+  },
+  {
+   "answer": "Shakudo",
+   "tier": 5
+  },
+  {
+   "answer": "Shibuichi",
+   "tier": 5
+  },
+  {
+   "answer": "Tumbaga",
+   "tier": 5
+  },
+  {
+   "answer": "Corinthian bronze",
+   "tier": 5,
+   "aliases": [
+    "Corinthian brass"
+   ]
+  },
+  {
+   "answer": "Hepatizon",
+   "tier": 5
+  },
+  {
+   "answer": "Aurichalcum",
+   "tier": 5
+  },
+  {
+   "answer": "Speculum metal",
+   "tier": 5,
+   "aliases": [
+    "Speculum"
+   ]
+  },
+  {
+   "answer": "Maraging steel",
+   "tier": 5
+  },
+  {
+   "answer": "Spring steel",
+   "tier": 5
+  },
+  {
+   "answer": "Weathering steel",
+   "tier": 5,
+   "aliases": [
+    "Corten",
+    "COR-TEN steel"
+   ]
+  },
+  {
+   "answer": "Manganese steel",
+   "tier": 5,
+   "aliases": [
+    "Hadfield steel",
+    "Mangalloy"
+   ]
+  },
+  {
+   "answer": "Silicon steel",
+   "tier": 5,
+   "aliases": [
+    "Electrical steel"
+   ]
+  },
+  {
+   "answer": "Crucible steel",
+   "tier": 5
+  },
+  {
+   "answer": "Bulat steel",
+   "tier": 5,
+   "aliases": [
+    "Bulat"
+   ]
+  },
+  {
+   "answer": "Tamahagane",
+   "tier": 5
+  },
+  {
+   "answer": "Surgical steel",
+   "tier": 5,
+   "aliases": [
+    "316L"
+   ]
+  },
+  {
+   "answer": "Titanium alloy",
+   "tier": 5,
+   "aliases": [
+    "Ti-6Al-4V",
+    "Grade 5 titanium"
+   ]
+  },
+  {
+   "answer": "Aluminium alloy",
+   "tier": 5,
+   "aliases": [
+    "Aluminum alloy",
+    "6061",
+    "7075",
+    "Aircraft aluminium"
+   ]
+  },
+  {
+   "answer": "Magnesium alloy",
+   "tier": 5,
+   "aliases": [
+    "Mag alloy"
+   ]
+  },
+  {
+   "answer": "Zircaloy",
+   "tier": 5
+  },
+  {
+   "answer": "Ferrocerium",
+   "tier": 5,
+   "aliases": [
+    "Mischmetal",
+    "Lighter flint"
+   ]
+  },
+  {
+   "answer": "Cunife",
+   "tier": 5,
+   "aliases": [
+    "Cunico"
+   ]
+  },
+  {
+   "answer": "Fernico",
+   "tier": 5
+  },
+  {
+   "answer": "Nicrosil",
+   "tier": 5,
+   "aliases": [
+    "Nisil",
+    "Chromel",
+    "Alumel"
+   ]
+  },
+  {
+   "answer": "Platinum-iridium",
+   "tier": 5,
+   "aliases": [
+    "Platiniridium"
+   ]
+  },
+  {
+   "answer": "Osmiridium",
+   "tier": 5,
+   "aliases": [
+    "Iridosmine"
+   ]
+  },
+  {
+   "answer": "Goloid",
+   "tier": 5
+  },
+  {
+   "answer": "Argentium",
+   "tier": 5,
+   "aliases": [
+    "Argentium silver"
+   ]
+  },
+  {
+   "answer": "Coin silver",
+   "tier": 5
+  },
+  {
+   "answer": "Crown gold",
+   "tier": 5
+  },
+  {
+   "answer": "Purple gold",
+   "tier": 5,
+   "aliases": [
+    "Blue gold",
+    "Black gold"
+   ]
+  },
+  {
+   "answer": "Antimonial lead",
+   "tier": 5,
+   "aliases": [
+    "Hard lead"
+   ]
+  },
+  {
+   "answer": "Gilding metal",
+   "tier": 5
+  },
+  {
+   "answer": "Prince's metal",
+   "tier": 5,
+   "aliases": [
+    "Prince Rupert's metal"
+   ]
+  },
+  {
+   "answer": "Latten",
+   "tier": 5
+  },
+  {
+   "answer": "Paktong",
+   "tier": 5
+  },
+  {
+   "answer": "Tibetan silver",
+   "tier": 5
+  },
+  {
+   "answer": "Melchior",
+   "tier": 5
+  },
+  {
+   "answer": "Kanthal",
+   "tier": 5
+  },
+  {
+   "answer": "Waspaloy",
+   "tier": 5
+  },
+  {
+   "answer": "Rene 41",
+   "tier": 5
+  },
+  {
+   "answer": "Nimonic",
+   "tier": 5
+  },
+  {
+   "answer": "Incoloy",
+   "tier": 5
+  },
+  {
+   "answer": "Sendust",
+   "tier": 5
+  },
+  {
+   "answer": "Terfenol-D",
+   "tier": 5
+  },
+  {
+   "answer": "Staballoy",
+   "tier": 5
+  },
+  {
+   "answer": "Reynolds 531",
+   "tier": 5,
+   "aliases": [
+    "531"
+   ]
+  },
+  {
+   "answer": "Y alloy",
+   "tier": 5
+  },
+  {
+   "answer": "Hiduminium",
+   "tier": 5
+  },
+  {
+   "answer": "Birmabright",
+   "tier": 5
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Adamantium",
+   "aliases": [
+    "Vibranium",
+    "Mithril",
+    "Unobtainium",
+    "Kryptonite",
+    "Orichalcum",
+    "Valyrian steel",
+    "Beskar",
+    "Mythril"
+   ],
+   "reason": "A metal of fiction. The deep wants one you could dig up."
+  },
+  {
+   "answer": "Metal",
+   "aliases": [
+    "Metals",
+    "Alloy",
+    "Alloys",
+    "Scrap metal",
+    "Ore",
+    "Element",
+    "Mineral",
+    "Metallic",
+    "Shiny",
+    "Hard",
+    "Mine",
+    "Mining"
+   ],
+   "reason": "Which metal? The deep wants a name."
+  },
+  {
+   "answer": "Wood",
+   "aliases": [
+    "Plastic",
+    "Glass",
+    "Stone",
+    "Rock",
+    "Diamond",
+    "Carbon",
+    "Coal",
+    "Oxygen",
+    "Hydrogen",
+    "Helium",
+    "Neon",
+    "Sulphur",
+    "Sulfur",
+    "Salt",
+    "Rubber",
+    "Concrete",
+    "Marble",
+    "Granite",
+    "Quartz",
+    "Crystal",
+    "Graphite",
+    "Ruby",
+    "Emerald",
+    "Opal",
+    "Pearl",
+    "Carbon fibre",
+    "Fibreglass",
+    "Kevlar",
+    "Ceramic"
+   ],
+   "reason": "Hard or shiny, perhaps, but not a metal."
+  },
+  {
+   "answer": "Metallica",
+   "aliases": [
+    "Iron Maiden",
+    "Black Sabbath",
+    "Heavy metal music",
+    "Death metal",
+    "Thrash",
+    "AC/DC",
+    "Slayer",
+    "Megadeth"
+   ],
+   "reason": "Wrong kind of metal. The deep does approve."
+  },
+  {
+   "answer": "Rust",
+   "aliases": [
+    "Coin",
+    "Coins",
+    "Nail",
+    "Wire",
+    "Sword",
+    "Knife",
+    "Can",
+    "Foil",
+    "Magnet",
+    "Medal"
+   ],
+   "reason": "Made of metal, or what becomes of it, not a metal itself."
+  }
+ ],
+ "decoys": [
+  "Golf",
+  "God",
+  "Old",
+  "Liver",
+  "Icon",
+  "Tan",
+  "Ten",
+  "Lad",
+  "Bass",
+  "Zing",
+  "Steep"
+ ],
+ "section": "Starters"
+}

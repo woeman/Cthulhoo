@@ -1,0 +1,1831 @@
+{
+ "id": "geography-countries",
+ "text": "Name a country.",
+ "category": "geography",
+ "flavor": "Lines drawn on a map by people long dead. From far enough below, none of them show.",
+ "rules": "Any country in the world today: the 193 members of the United Nations, others widely treated as countries, the four nations of the United Kingdom, and self-governing countries inside a kingdom.",
+ "answers": [
+  {
+   "answer": "Australia",
+   "aliases": [
+    "Aus",
+    "Oz"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "United States",
+   "aliases": [
+    "USA",
+    "US",
+    "United States of America",
+    "America",
+    "The States",
+    "Estados Unidos",
+    "Amrica",
+    "Americaa",
+    "Aerica",
+    "Americs",
+    "Amercia"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "China",
+   "aliases": [
+    "People's Republic of China",
+    "PRC",
+    "Zhongguo",
+    "Mainland China",
+    "Cathay"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "England",
+   "tier": 1
+  },
+  {
+   "answer": "France",
+   "tier": 1
+  },
+  {
+   "answer": "Japan",
+   "aliases": [
+    "Nippon",
+    "Nihon"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "New Zealand",
+   "aliases": [
+    "NZ",
+    "Aotearoa"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Italy",
+   "aliases": [
+    "Italia"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Germany",
+   "aliases": [
+    "Deutschland"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "India",
+   "aliases": [
+    "Bharat",
+    "Republic of India",
+    "Hindustan"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Canada",
+   "tier": 1
+  },
+  {
+   "answer": "United Kingdom",
+   "aliases": [
+    "UK",
+    "Great Britain",
+    "Britain",
+    "GB",
+    "United Kingdom of Great Britain and Northern Ireland"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Brazil",
+   "aliases": [
+    "Brasil",
+    "Federative Republic of Brazil"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Spain",
+   "aliases": [
+    "España"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Russia",
+   "aliases": [
+    "Russian Federation",
+    "Rossiya"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Greece",
+   "aliases": [
+    "Hellas",
+    "Hellenic Republic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Portugal",
+   "tier": 2
+  },
+  {
+   "answer": "Ireland",
+   "aliases": [
+    "Republic of Ireland",
+    "Eire",
+    "Irish Republic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Netherlands",
+   "aliases": [
+    "Holland"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Switzerland",
+   "aliases": [
+    "Swiss Confederation",
+    "Schweiz",
+    "Suisse",
+    "Svizzera",
+    "Helvetia",
+    "Swiss",
+    "Confoederatio Helvetica",
+    "Svizra",
+    "Swissland"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sweden",
+   "tier": 2
+  },
+  {
+   "answer": "Norway",
+   "tier": 2
+  },
+  {
+   "answer": "Poland",
+   "tier": 2
+  },
+  {
+   "answer": "Belgium",
+   "tier": 2
+  },
+  {
+   "answer": "Austria",
+   "aliases": [
+    "Österreich",
+    "Oesterreich",
+    "Republic of Austria",
+    "Ostria",
+    "Austrier"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Denmark",
+   "tier": 2
+  },
+  {
+   "answer": "Scotland",
+   "tier": 2
+  },
+  {
+   "answer": "Ukraine",
+   "tier": 2
+  },
+  {
+   "answer": "Croatia",
+   "tier": 2
+  },
+  {
+   "answer": "Finland",
+   "tier": 2
+  },
+  {
+   "answer": "Turkey",
+   "aliases": [
+    "Türkiye",
+    "Republic of Türkiye"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wales",
+   "aliases": [
+    "Cymru"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Iceland",
+   "tier": 2
+  },
+  {
+   "answer": "Thailand",
+   "aliases": [
+    "Siam",
+    "Kingdom of Thailand",
+    "Prathet Thai"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vietnam",
+   "aliases": [
+    "South Vietnam",
+    "North Vietnam"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "South Korea",
+   "aliases": [
+    "Republic of Korea",
+    "ROK",
+    "S Korea",
+    "Hanguk",
+    "Daehan Minguk",
+    "Korea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Indonesia",
+   "aliases": [
+    "Republic of Indonesia",
+    "Dutch East Indies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Philippines",
+   "aliases": [
+    "Pilipinas",
+    "Filipinas",
+    "Philippine Islands",
+    "Republic of the Philippines"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pakistan",
+   "aliases": [
+    "Islamic Republic of Pakistan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Malaysia",
+   "aliases": [
+    "Malaya",
+    "Federation of Malaya"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "North Korea",
+   "aliases": [
+    "DPRK",
+    "Democratic People's Republic of Korea",
+    "N Korea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Singapore",
+   "aliases": [
+    "Republic of Singapore",
+    "Singapura"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Iran",
+   "aliases": [
+    "Persia",
+    "Islamic Republic of Iran"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Iraq",
+   "aliases": [
+    "Irak",
+    "Republic of Iraq"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Afghanistan",
+   "aliases": [
+    "Islamic Emirate of Afghanistan",
+    "Islamic Republic of Afghanistan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saudi Arabia",
+   "aliases": [
+    "Saudi",
+    "KSA",
+    "Kingdom of Saudi Arabia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nepal",
+   "tier": 2
+  },
+  {
+   "answer": "Sri Lanka",
+   "aliases": [
+    "Ceylon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Israel",
+   "aliases": [
+    "State of Israel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Egypt",
+   "aliases": [
+    "Misr",
+    "Arab Republic of Egypt",
+    "United Arab Republic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nigeria",
+   "aliases": [
+    "Naija",
+    "Federal Republic of Nigeria"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "South Africa",
+   "aliases": [
+    "RSA",
+    "Republic of South Africa",
+    "Union of South Africa",
+    "S Africa",
+    "SA",
+    "Mzansi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kenya",
+   "aliases": [
+    "Kenya Colony",
+    "East Africa Protectorate"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Morocco",
+   "aliases": [
+    "Maroc",
+    "Al-Maghrib",
+    "Kingdom of Morocco"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mexico",
+   "aliases": [
+    "Méjico",
+    "United Mexican States",
+    "Estados Unidos Mexicanos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Argentina",
+   "aliases": [
+    "Argentine Republic",
+    "The Argentine",
+    "República Argentina"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chile",
+   "tier": 2
+  },
+  {
+   "answer": "Peru",
+   "tier": 2
+  },
+  {
+   "answer": "Colombia",
+   "aliases": [
+    "Columbia",
+    "Republic of Colombia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cuba",
+   "tier": 2
+  },
+  {
+   "answer": "Jamaica",
+   "tier": 2
+  },
+  {
+   "answer": "Fiji",
+   "tier": 2
+  },
+  {
+   "answer": "Papua New Guinea",
+   "aliases": [
+    "PNG",
+    "Papua Niugini"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Samoa",
+   "aliases": [
+    "Western Samoa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tonga",
+   "aliases": [
+    "Friendly Islands"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hungary",
+   "aliases": [
+    "Magyarország",
+    "Republic of Hungary",
+    "Hungaria"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Malta",
+   "tier": 3
+  },
+  {
+   "answer": "Cyprus",
+   "aliases": [
+    "Kypros",
+    "Republic of Cyprus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Luxembourg",
+   "aliases": [
+    "Luxemburg",
+    "Lëtzebuerg",
+    "Grand Duchy of Luxembourg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vatican City",
+   "aliases": [
+    "Vatican",
+    "Holy See",
+    "Vatican City State",
+    "Vatican State",
+    "State of the Vatican City",
+    "Città del Vaticano"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Liechtenstein",
+   "aliases": [
+    "Principality of Liechtenstein",
+    "Lickenstein",
+    "Liktenstein",
+    "Lichtenstine",
+    "Likenstine",
+    "Lickenstine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Andorra",
+   "aliases": [
+    "Principality of Andorra"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kazakhstan",
+   "aliases": [
+    "Kazakstan",
+    "Qazaqstan",
+    "Kazakh SSR",
+    "Kazakh Soviet Socialist Republic",
+    "Republic of Kazakhstan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bangladesh",
+   "aliases": [
+    "East Pakistan",
+    "East Bengal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cambodia",
+   "aliases": [
+    "Kampuchea",
+    "Khmer Republic",
+    "Kingdom of Cambodia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mongolia",
+   "aliases": [
+    "Outer Mongolia",
+    "Mongol Uls",
+    "Mongolier"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Taiwan",
+   "aliases": [
+    "Republic of China",
+    "ROC",
+    "Formosa",
+    "Chinese Taipei"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Myanmar",
+   "aliases": [
+    "Burma",
+    "Republic of the Union of Myanmar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Laos",
+   "aliases": [
+    "Lao PDR",
+    "Lao",
+    "Lao People's Democratic Republic"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "United Arab Emirates",
+   "aliases": [
+    "UAE",
+    "Emirates",
+    "Trucial States"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Qatar",
+   "aliases": [
+    "State of Qatar",
+    "Katar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Syria",
+   "aliases": [
+    "Syrian Arab Republic"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Palestine",
+   "aliases": [
+    "State of Palestine",
+    "Palestinian Territories",
+    "West Bank",
+    "Gaza",
+    "Gaza Strip"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Maldives",
+   "aliases": [
+    "Maldive Islands"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bahrain",
+   "aliases": [
+    "Bahrein",
+    "Kingdom of Bahrain"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ethiopia",
+   "aliases": [
+    "Abyssinia",
+    "Ityopia",
+    "Ethiopier"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ghana",
+   "aliases": [
+    "Gold Coast"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Madagascar",
+   "aliases": [
+    "Malagasy Republic",
+    "Madagasikara"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Algeria",
+   "aliases": [
+    "Algérie",
+    "Al-Jazair"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Libya",
+   "aliases": [
+    "Libyan Arab Jamahiriya",
+    "Jamahiriya",
+    "State of Libya"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Somalia",
+   "aliases": [
+    "Soomaaliya",
+    "Somali Republic",
+    "Italian Somaliland"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zimbabwe",
+   "aliases": [
+    "Rhodesia",
+    "Southern Rhodesia",
+    "Zim",
+    "Zimbabwe Rhodesia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Uganda",
+   "aliases": [
+    "Republic of Uganda",
+    "Ugander"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tanzania",
+   "aliases": [
+    "Tanganyika",
+    "United Republic of Tanzania"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sudan",
+   "aliases": [
+    "North Sudan",
+    "Republic of the Sudan",
+    "Anglo-Egyptian Sudan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tunisia",
+   "aliases": [
+    "Tunisie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rwanda",
+   "aliases": [
+    "Ruanda",
+    "Republic of Rwanda",
+    "Rwander"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Democratic Republic of the Congo",
+   "aliases": [
+    "DR Congo",
+    "DRC",
+    "Democratic Republic of Congo",
+    "Congo-Kinshasa",
+    "Zaire",
+    "Belgian Congo",
+    "Congo Free State",
+    "Congo",
+    "DROC",
+    "Congo DR",
+    "Congo-Léopoldville"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mauritius",
+   "tier": 3
+  },
+  {
+   "answer": "Seychelles",
+   "tier": 3
+  },
+  {
+   "answer": "Venezuela",
+   "aliases": [
+    "Bolivarian Republic of Venezuela"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bolivia",
+   "aliases": [
+    "Plurinational State of Bolivia",
+    "Republic of Bolivia",
+    "Bolivier"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ecuador",
+   "tier": 3
+  },
+  {
+   "answer": "Uruguay",
+   "aliases": [
+    "Oriental Republic of Uruguay"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Paraguay",
+   "aliases": [
+    "Republic of Paraguay"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Panama",
+   "tier": 3
+  },
+  {
+   "answer": "Costa Rica",
+   "tier": 3
+  },
+  {
+   "answer": "Haiti",
+   "aliases": [
+    "Ayiti",
+    "Saint-Domingue"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dominican Republic",
+   "aliases": [
+    "DR",
+    "Dominican",
+    "República Dominicana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bahamas",
+   "aliases": [
+    "Commonwealth of the Bahamas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Barbados",
+   "tier": 3
+  },
+  {
+   "answer": "Trinidad and Tobago",
+   "aliases": [
+    "Trinidad",
+    "Tobago",
+    "T&T"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vanuatu",
+   "aliases": [
+    "New Hebrides"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Czechia",
+   "aliases": [
+    "Czech Republic",
+    "Česko",
+    "Czech",
+    "Czech Rep",
+    "Česká republika",
+    "Czechoslovakia",
+    "Checkia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Romania",
+   "tier": 4
+  },
+  {
+   "answer": "Serbia",
+   "aliases": [
+    "Srbija",
+    "Republic of Serbia",
+    "Servia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bulgaria",
+   "tier": 4
+  },
+  {
+   "answer": "Northern Ireland",
+   "tier": 4
+  },
+  {
+   "answer": "Slovakia",
+   "aliases": [
+    "Slovak Republic",
+    "Slovensko"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Slovenia",
+   "tier": 4
+  },
+  {
+   "answer": "Albania",
+   "tier": 4
+  },
+  {
+   "answer": "Estonia",
+   "tier": 4
+  },
+  {
+   "answer": "Latvia",
+   "tier": 4
+  },
+  {
+   "answer": "Lithuania",
+   "tier": 4
+  },
+  {
+   "answer": "Belarus",
+   "aliases": [
+    "Byelorussia",
+    "Belorussia",
+    "White Russia",
+    "Byelorussian SSR",
+    "Belarusian SSR",
+    "Byelorussian Soviet Socialist Republic",
+    "Belarusian Soviet Socialist Republic",
+    "Republic of Belarus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Monaco",
+   "tier": 4
+  },
+  {
+   "answer": "Bosnia and Herzegovina",
+   "aliases": [
+    "Bosnia",
+    "Bosnia-Herzegovina",
+    "BiH"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Georgia",
+   "aliases": [
+    "Sakartvelo"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "San Marino",
+   "aliases": [
+    "Most Serene Republic of San Marino",
+    "Republic of San Marino"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Uzbekistan",
+   "aliases": [
+    "O'zbekiston",
+    "Uzbek SSR",
+    "Uzbek Soviet Socialist Republic",
+    "Republic of Uzbekistan"
+   ],
+   "tier": 4,
+   "lore": "The other doubly landlocked country. Reaching the sea means crossing two borders."
+  },
+  {
+   "answer": "Jordan",
+   "aliases": [
+    "Hashemite Kingdom of Jordan",
+    "Transjordan"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lebanon",
+   "aliases": [
+    "Lebanese Republic"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kuwait",
+   "aliases": [
+    "State of Kuwait"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Yemen",
+   "aliases": [
+    "North Yemen",
+    "South Yemen",
+    "Republic of Yemen"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Oman",
+   "aliases": [
+    "Sultanate of Oman",
+    "Muscat and Oman"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bhutan",
+   "aliases": [
+    "Druk Yul",
+    "Kingdom of Bhutan",
+    "Bootan"
+   ],
+   "tier": 4,
+   "lore": "Measures its progress by Gross National Happiness as well as money."
+  },
+  {
+   "answer": "Timor-Leste",
+   "aliases": [
+    "East Timor"
+   ],
+   "tier": 4,
+   "lore": "Became independent in 2002, the first new sovereign state of the 21st century."
+  },
+  {
+   "answer": "Senegal",
+   "tier": 4
+  },
+  {
+   "answer": "Cameroon",
+   "aliases": [
+    "Kamerun",
+    "Cameroun"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Namibia",
+   "aliases": [
+    "South West Africa"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Chad",
+   "aliases": [
+    "Tchad",
+    "Republic of Chad"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mali",
+   "aliases": [
+    "French Sudan",
+    "Republic of Mali"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Botswana",
+   "aliases": [
+    "Bechuanaland",
+    "Republic of Botswana"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Angola",
+   "aliases": [
+    "Portuguese West Africa"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Zambia",
+   "aliases": [
+    "Northern Rhodesia",
+    "Republic of Zambia",
+    "Zambier"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Niger",
+   "aliases": [
+    "Republic of Niger"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Côte d'Ivoire",
+   "aliases": [
+    "Ivory Coast",
+    "Republic of Côte d'Ivoire"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mozambique",
+   "aliases": [
+    "Portuguese East Africa"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Liberia",
+   "tier": 4
+  },
+  {
+   "answer": "Sierra Leone",
+   "aliases": [
+    "Salone"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cabo Verde",
+   "aliases": [
+    "Cape Verde",
+    "Cape Verde Islands"
+   ],
+   "tier": 4,
+   "lore": "In 2013 it asked the world to stop translating its name and call it Cabo Verde."
+  },
+  {
+   "answer": "Comoros",
+   "aliases": [
+    "Comoro Islands",
+    "Union of the Comoros"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Guatemala",
+   "tier": 4
+  },
+  {
+   "answer": "Honduras",
+   "tier": 4
+  },
+  {
+   "answer": "Nicaragua",
+   "tier": 4
+  },
+  {
+   "answer": "El Salvador",
+   "aliases": [
+    "Salvador"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Belize",
+   "aliases": [
+    "British Honduras"
+   ],
+   "tier": 4,
+   "lore": "The only country in Central America with English as its official language."
+  },
+  {
+   "answer": "Grenada",
+   "tier": 4
+  },
+  {
+   "answer": "Saint Lucia",
+   "aliases": [
+    "St Lucia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Antigua and Barbuda",
+   "aliases": [
+    "Antigua",
+    "Barbuda"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dominica",
+   "aliases": [
+    "Commonwealth of Dominica"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Saint Kitts and Nevis",
+   "aliases": [
+    "St Kitts and Nevis",
+    "Saint Kitts",
+    "St Kitts",
+    "Saint Christopher and Nevis",
+    "St Christopher and Nevis",
+    "Nevis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Saint Vincent and the Grenadines",
+   "aliases": [
+    "St Vincent and the Grenadines",
+    "Saint Vincent",
+    "St Vincent",
+    "SVG"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Solomon Islands",
+   "aliases": [
+    "Solomons"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cook Islands",
+   "aliases": [
+    "Rarotonga",
+    "Cooks"
+   ],
+   "tier": 4,
+   "lore": "Self-governing since 1965, in free association with New Zealand. Its people carry New Zealand passports."
+  },
+  {
+   "answer": "Kiribati",
+   "aliases": [
+    "Gilbert Islands"
+   ],
+   "tier": 4,
+   "lore": "The only country that lies in all four hemispheres."
+  },
+  {
+   "answer": "Montenegro",
+   "tier": 5
+  },
+  {
+   "answer": "North Macedonia",
+   "aliases": [
+    "Macedonia",
+    "Republic of Macedonia",
+    "FYROM",
+    "Republic of North Macedonia",
+    "Former Yugoslav Republic of Macedonia",
+    "Makedonija",
+    "Severna Makedonija"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kosovo",
+   "aliases": [
+    "Kosova",
+    "Republic of Kosovo"
+   ],
+   "tier": 5,
+   "lore": "Declared independence in 2008 and is recognised by roughly half the world's countries."
+  },
+  {
+   "answer": "Moldova",
+   "aliases": [
+    "Moldavia",
+    "Republic of Moldova",
+    "Moldavian SSR",
+    "Moldavian Soviet Socialist Republic"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Armenia",
+   "aliases": [
+    "Hayastan",
+    "Armenian SSR",
+    "Armenian Soviet Socialist Republic",
+    "Republic of Armenia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Azerbaijan",
+   "aliases": [
+    "Azerbaidzhan",
+    "Azerbaijan SSR",
+    "Azerbaijani SSR",
+    "Azerbaijan Soviet Socialist Republic",
+    "Azerbaycan",
+    "Republic of Azerbaijan"
+   ],
+   "tier": 5,
+   "lore": "Its long shoreline faces only the Caspian, usually counted as a lake, so it is landlocked after all."
+  },
+  {
+   "answer": "Tajikistan",
+   "aliases": [
+    "Tadjikistan",
+    "Tadzhikistan",
+    "Tajik SSR",
+    "Tajik Soviet Socialist Republic",
+    "Tadzhik SSR"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kyrgyzstan",
+   "aliases": [
+    "Kirghizia",
+    "Kyrgyz Republic",
+    "Kirgizstan",
+    "Kyrgyzia",
+    "Kirgizia",
+    "Kirghizstan",
+    "Kirghiz SSR",
+    "Kyrgyz SSR",
+    "Kirghiz Soviet Socialist Republic",
+    "Kyrgyz Soviet Socialist Republic"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Turkmenistan",
+   "aliases": [
+    "Turkmenia",
+    "Turkmen SSR",
+    "Turkmen Soviet Socialist Republic"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Brunei",
+   "aliases": [
+    "Brunei Darussalam"
+   ],
+   "tier": 5,
+   "lore": "Ruled by the same sultan since 1967."
+  },
+  {
+   "answer": "Eritrea",
+   "tier": 5
+  },
+  {
+   "answer": "Malawi",
+   "aliases": [
+    "Nyasaland",
+    "Republic of Malawi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gambia",
+   "tier": 5
+  },
+  {
+   "answer": "Gabon",
+   "aliases": [
+    "Gabonese Republic"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Togo",
+   "aliases": [
+    "Togoland",
+    "French Togoland"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Benin",
+   "aliases": [
+    "Dahomey"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Burkina Faso",
+   "aliases": [
+    "Burkina",
+    "Upper Volta",
+    "Haute-Volta",
+    "Republic of Upper Volta"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Guinea",
+   "aliases": [
+    "Guinea-Conakry",
+    "French Guinea"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mauritania",
+   "tier": 5
+  },
+  {
+   "answer": "South Sudan",
+   "aliases": [
+    "S Sudan",
+    "Southern Sudan",
+    "Republic of South Sudan"
+   ],
+   "tier": 5,
+   "lore": "The world's newest country, independent since 2011."
+  },
+  {
+   "answer": "Burundi",
+   "aliases": [
+    "Urundi",
+    "Republic of Burundi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Central African Republic",
+   "aliases": [
+    "CAR",
+    "Central African Empire",
+    "Ubangi-Shari",
+    "Oubangui-Chari",
+    "Centrafrique",
+    "Central African Rep",
+    "Central Africa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Djibouti",
+   "aliases": [
+    "French Somaliland",
+    "French Territory of the Afars and the Issas",
+    "Jibuti"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eswatini",
+   "aliases": [
+    "Swaziland",
+    "Kingdom of Eswatini",
+    "Kingdom of Swaziland"
+   ],
+   "tier": 5,
+   "lore": "Called Swaziland until 2018. Africa's last absolute monarchy."
+  },
+  {
+   "answer": "Republic of the Congo",
+   "aliases": [
+    "Republic of Congo",
+    "Congo-Brazzaville",
+    "Congo Republic",
+    "French Congo",
+    "Middle Congo",
+    "People's Republic of the Congo"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Equatorial Guinea",
+   "aliases": [
+    "Spanish Guinea"
+   ],
+   "tier": 5,
+   "lore": "The only African country with Spanish as an official language."
+  },
+  {
+   "answer": "Guinea-Bissau",
+   "aliases": [
+    "Portuguese Guinea"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "São Tomé and Príncipe",
+   "aliases": [
+    "São Tomé"
+   ],
+   "tier": 5,
+   "lore": "Africa's second-smallest country: two volcanic islands, with the equator crossing a tiny islet just offshore."
+  },
+  {
+   "answer": "Guyana",
+   "aliases": [
+    "British Guiana",
+    "Co-operative Republic of Guyana",
+    "Guiana"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Suriname",
+   "aliases": [
+    "Surinam",
+    "Dutch Guiana"
+   ],
+   "tier": 5,
+   "lore": "South America's smallest country, and the only one where Dutch is the official language."
+  },
+  {
+   "answer": "Palau",
+   "aliases": [
+    "Belau"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Marshall Islands",
+   "aliases": [
+    "Marshalls",
+    "Republic of the Marshall Islands"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Micronesia",
+   "aliases": [
+    "Federated States of Micronesia",
+    "FSM"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Niue",
+   "aliases": [
+    "Savage Island"
+   ],
+   "tier": 5,
+   "lore": "One of the largest raised coral islands on Earth, home to fewer than 2,000 people. Captain Cook called it Savage Island."
+  },
+  {
+   "answer": "Lesotho",
+   "aliases": [
+    "Basutoland",
+    "Kingdom of Lesotho",
+    "Lesuto",
+    "Lesutu",
+    "Lesootoo",
+    "Lasutu"
+   ],
+   "tier": 6,
+   "lore": "Entirely surrounded by South Africa."
+  },
+  {
+   "answer": "Nauru",
+   "aliases": [
+    "Pleasant Island"
+   ],
+   "tier": 6,
+   "lore": "The smallest island country, and one of the few countries with no official capital."
+  },
+  {
+   "answer": "Tuvalu",
+   "aliases": [
+    "Ellice Islands"
+   ],
+   "tier": 6,
+   "lore": "Earns part of its income by renting out its internet domain, .tv."
+  },
+  {
+   "answer": "Greenland",
+   "aliases": [
+    "Kalaallit Nunaat",
+    "Gronland"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hong Kong",
+   "aliases": [
+    "HK"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Puerto Rico",
+   "aliases": [
+    "Porto Rico"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Faroe Islands",
+   "tier": 5
+  },
+  {
+   "answer": "Aruba",
+   "tier": 5
+  },
+  {
+   "answer": "Curaçao",
+   "tier": 5
+  },
+  {
+   "answer": "Sint Maarten",
+   "tier": 5
+  },
+  {
+   "answer": "Macau",
+   "tier": 5
+  },
+  {
+   "answer": "Western Sahara",
+   "tier": 5
+  },
+  {
+   "answer": "Somaliland",
+   "tier": 5
+  },
+  {
+   "answer": "Northern Cyprus",
+   "tier": 5
+  },
+  {
+   "answer": "Abkhazia",
+   "tier": 5
+  },
+  {
+   "answer": "South Ossetia",
+   "tier": 5
+  },
+  {
+   "answer": "Transnistria",
+   "tier": 5
+  },
+  {
+   "answer": "Bermuda",
+   "tier": 5
+  },
+  {
+   "answer": "Gibraltar",
+   "tier": 5
+  },
+  {
+   "answer": "Cayman Islands",
+   "tier": 5
+  },
+  {
+   "answer": "Isle of Man",
+   "tier": 5
+  },
+  {
+   "answer": "Jersey",
+   "tier": 5
+  },
+  {
+   "answer": "Guernsey",
+   "tier": 5
+  },
+  {
+   "answer": "New Caledonia",
+   "tier": 5
+  },
+  {
+   "answer": "French Polynesia",
+   "tier": 5
+  },
+  {
+   "answer": "Tahiti",
+   "tier": 5
+  },
+  {
+   "answer": "Guam",
+   "tier": 5
+  },
+  {
+   "answer": "American Samoa",
+   "tier": 5
+  },
+  {
+   "answer": "Tokelau",
+   "tier": 5
+  },
+  {
+   "answer": "Falkland Islands",
+   "tier": 5
+  },
+  {
+   "answer": "Sealand",
+   "tier": 5
+  },
+  {
+   "answer": "Hutt River",
+   "tier": 5
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Country",
+   "aliases": [
+    "Countries",
+    "Nation",
+    "State",
+    "Land",
+    "World",
+    "Earth",
+    "Overseas",
+    "Abroad",
+    "Home"
+   ],
+   "reason": "Which one? The deep wants a name."
+  },
+  {
+   "answer": "Africa",
+   "aliases": [
+    "Asia",
+    "Europe",
+    "Antarctica",
+    "South America",
+    "North America",
+    "Oceania",
+    "Americas",
+    "Arctic",
+    "Middle East",
+    "Scandinavia",
+    "Caribbean",
+    "Balkans",
+    "Central America",
+    "Latin America",
+    "Pacific",
+    "Polynesia"
+   ],
+   "reason": "A continent or a region, not a country."
+  },
+  {
+   "answer": "Sydney",
+   "aliases": [
+    "Melbourne",
+    "London",
+    "Paris",
+    "New York",
+    "Tokyo",
+    "Rome",
+    "Dubai",
+    "Los Angeles",
+    "Bali",
+    "Amsterdam",
+    "Barcelona",
+    "Venice",
+    "Las Vegas",
+    "Phuket",
+    "Brisbane",
+    "Perth",
+    "Auckland",
+    "Berlin",
+    "Moscow",
+    "Beijing",
+    "Shanghai"
+   ],
+   "reason": "A city or an island, not a country."
+  },
+  {
+   "answer": "Hawaii",
+   "aliases": [
+    "California",
+    "Texas",
+    "Florida",
+    "Alaska",
+    "Queensland",
+    "Victoria",
+    "New South Wales",
+    "Tasmania",
+    "Western Australia",
+    "Tibet",
+    "Siberia",
+    "Sicily",
+    "Catalonia",
+    "Bavaria",
+    "Quebec",
+    "Kashmir",
+    "Kurdistan",
+    "Punjab",
+    "Zanzibar",
+    "Crimea"
+   ],
+   "reason": "Part of a country, not a country of its own."
+  },
+  {
+   "answer": "Soviet Union",
+   "aliases": [
+    "USSR",
+    "Yugoslavia",
+    "East Germany",
+    "West Germany",
+    "Prussia",
+    "Ottoman Empire",
+    "Roman Empire",
+    "British Empire",
+    "Austria-Hungary",
+    "Mesopotamia",
+    "Babylon"
+   ],
+   "reason": "It was once. It is not on the map any more."
+  },
+  {
+   "answer": "Narnia",
+   "aliases": [
+    "Wakanda",
+    "Atlantis",
+    "Mordor",
+    "Genovia",
+    "Neverland",
+    "Westeros",
+    "Hogwarts",
+    "Middle-earth",
+    "Gilead",
+    "Panem",
+    "Latveria",
+    "Ruritania",
+    "Freedonia"
+   ],
+   "reason": "The deep has looked. It is not on any chart."
+  }
+ ],
+ "section": "Starters"
+}

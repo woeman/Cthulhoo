@@ -1,0 +1,48 @@
+id: clothing
+text: Name an item of clothing.
+category: misc
+flavor: We cover ourselves in cloth and call it decency. The things below wear nothing, and are not cold.
+rules: Any garment worn on the body, including underwear, outerwear, footwear and things worn on the head or hands. Jewellery, bags and fabrics don't count.
+pool: hats, shoes
+---
+1 Shirt | T-shirt | Tee | Tee shirt | Tshirt | T shirt | Top | Polo shirt | Polo | Button-up | Dress shirt | Business shirt | Long sleeve | Crop top | Tops | Shirts | Flannelette shirt | Flanno | Flannie | Henley | Rugby top | Footy jumper | Jersey | Guernsey | Tunic | Camisole | Cami | Halter top | Tube top | Boob tube | Rashie | Rash vest | Rash shirt
+1 Pants | Trousers | Pant | Trouser | Slacks | Chinos | Trackies | Tracksuit pants | Trackpants | Track pants | Trackie dacks | Daks | Dacks | Strides | Cargo pants | Cargos | Sweatpants | Cords | Corduroys | Khakis | Bell bottoms | Flares | Dungarees | Britches | Breeches | Jodhpurs | Capris | Culottes | Harem pants | Palazzo pants | Long pants
+1 Socks | Sock | Ankle socks | Long socks | Sox | Footy socks | Stockings | Pantyhose | Hosiery | Knee socks | Bed socks | Explorer socks
+1 Shoes | Shoe | Sneakers | Runners | Joggers | Trainers | Heels | High heels | Slippers | Footwear | Loafers | Flats | School shoes | Sandshoes | Crocs | Stilettos | Pumps | Brogues | Clogs | Moccasins | Kicks
+1 Jumper | Sweater | Pullover | Sweatshirt | Windcheater | Sloppy joe | Jumpers | Fleece | Polar fleece | Knit | Woolly jumper | Skivvy | Turtleneck | Polo neck | Roll neck | Sweater vest | Crew neck | Bunnyhug
+1 Jacket | Jackets | Blazer | Parka | Puffer jacket | Puffer | Anorak | Windbreaker | Bomber jacket | Denim jacket | Leather jacket | Mac | Mackintosh | Duffle coat | Duffel coat | Peacoat | Pea coat | Driza-Bone | Drizabone | Oilskin | Poncho | Cape | Cloak | Suit jacket | Sport coat | Spray jacket | Rain jacket | Greatcoat | Down jacket | Gilet | Body warmer | Bolero | Shrug | Shawl | Wrap | Pashmina | Stole
+1 Dress | Frock | Dresses | Sundress | Gown | Ball gown | Evening gown | Wedding dress | Maxi dress | Mini dress | Cocktail dress | Pinafore | School dress | Shift dress | Little black dress | LBD | Muumuu | Kaftan | Caftan | Smock | Sun dress | Formal dress | Party dress
+1 Hat | Hats | Bucket hat | Sun hat | Akubra | Beret | Bonnet | Fedora | Top hat | Bowler | Visor | Sombrero | Cowboy hat | Slouch hat | Trilby | Flat cap | Toque | Tuque | Balaclava | Headband | Bandana | Bandanna | Turban | Hijab | Headscarf | Veil | Hood | Legionnaire hat | Broad-brimmed hat | Panama hat | Boater | Fascinator | Tiara | Crown | Kippah | Yarmulke | Fez
+2 Blouse
+2 Singlet | Tank top | Muscle top | Wifebeater
+1 Jeans | Denim | Denims | Skinny jeans | Jean
+2 Leggings | Tights | Jeggings | Yoga pants
+2 Boots | Boot | Ugg boots | Uggs | Gumboots | Wellies | Blundstones | Blunnies | Work boots | Steel caps | RM Williams
+2 Thongs | Flip flops | Sandals | Sandal | Slides | Pluggers | Jandals | Double pluggers
+1 Hoodie | Hoody | Hooded jumper
+2 Cardigan | Cardy | Cardie
+1 Coat | Raincoat | Overcoat | Trench coat | Winter coat
+3 Vest | Waistcoat
+2 Beanie | Beany | Woolly hat
+2 Cap | Baseball cap | Snapback | Trucker cap
+3 Helmet | Bike helmet | Hard hat
+2 Shorts | Short | Boardshorts | Board shorts | Boardies | Footy shorts | Stubbies | Bike shorts | Bermuda shorts | Hot pants | Cargo shorts | Short shorts | Jorts | Skort | Bike pants | Ruggers | Cut-offs
+2 Skirt | Skirts | Mini skirt | Miniskirt | Maxi skirt | Pencil skirt | Kilt | Tutu | Sarong | Pleated skirt | A-line skirt | Petticoat | Lavalava | Lava-lava | Sulu | Pareo | Wrap skirt | Grass skirt | Hula skirt | Poodle skirt
+2 Underpants | Undies | Underwear | Jocks | Knickers | Boxers | Briefs | Panties | Boxer shorts | Reg Grundies | Grundies | Y-fronts | Trunks | G-string | Thong | Bloomers | Long johns | Thermals | Thermal underwear | Smalls | Unmentionables | Drawers | Jockstrap | Nappy | Diaper | Boxer briefs | Underdaks | Scungies | Bum shorts | Tighty whities
+2 Bra | Brassiere | Bras | Sports bra | Bralette | Corset | Bustier | Bodice | Girdle | Lingerie | Slip | Negligee | Teddy | Bodysuit | Leotard | Unitard | Shapewear | Spanx | Basque | Chemise
+2 Scarf | Scarves | Scarfs | Neck warmer | Muffler | Neckerchief | Cravat | Snood | Buff
+2 Gloves | Glove | Mittens | Mitts | Mitten | Gauntlets | Fingerless gloves
+2 Tie | Necktie | Bow tie | Bowtie | Neck tie | Bolo tie | School tie | Dicky bow
+2 Belt | Belts | Braces | Suspenders | Sash | Cummerbund | Garter | Garters
+2 Swimmers | Bathers | Togs | Cossie | Cozzie | Swimsuit | Swimming costume | Bikini | Budgie smugglers | Speedos | Speedo | Swimwear | One-piece | Swim trunks | Swimming trunks | Wetsuit | Tankini | Burkini | Bathing suit | Cossies | Swimming togs | Sluggos | Dick togs | DTs | Stinger suit
+2 Pyjamas | Pajamas | PJs | Jammies | Nightie | Nightgown | Nightdress | Dressing gown | Bathrobe | Robe | Onesie | Nightshirt | Housecoat | Oodie | Sleepwear | Jim-jams | Jarmies | Nightwear | Snuggie | Peignoir
+3 Suit | Tuxedo | Tux | Dinner suit | Three-piece suit | Business suit | Tracksuit | Pantsuit | Trouser suit | Jumpsuit | Overalls | Boiler suit | Coveralls | Romper | Playsuit | Uniform | School uniform | Hi-vis | High-vis | Hi-vis vest | Apron | Lab coat | Scrubs | Morning suit | Tails | Tailcoat | Dinner jacket | Zoot suit | Shell suit | Catsuit | Growsuit | Bib | Costume | Wondersuit | Bonds
+4+ Kimono | Sari | Saree | Kilt and sporran | Sporran | Lederhosen | Dirndl | Cheongsam | Qipao | Hanbok | Ao dai | Salwar kameez | Shalwar kameez | Kurta | Lehenga | Dhoti | Lungi | Sherwani | Dashiki | Kente | Boubou | Djellaba | Thobe | Thawb | Abaya | Burqa | Burka | Niqab | Chador | Keffiyeh | Agal | Toga | Tabard | Doublet | Hose | Codpiece | Ruff | Jerkin | Farthingale | Crinoline | Bustle | Pantaloons | Knickerbockers | Plus fours | Spats | Gaiters | Puttees | Chaps | Leg warmers | Legwarmers | Arm warmers | Sleeves | Cuffs | Collar | Dickey | Epaulettes | Serape | Huipil | Guayabera | Barong | Barong Tagalog | Terno | Yukata | Hakama | Obi | Happi | Jinbei | Tabi | Geta | Zori | Hanfu | Mao suit | Tangzhuang | Deel | Chuba | Gho | Kira | Longyi | Sampot | Sinh | Baju kurung | Kebaya | Batik shirt | Songkok | Peci | Tais | Ta'ovala | Puletasi | Possum skin cloak | Korowai | Piupiu | Amauti | Mukluks | Kamik | Gákti | Bunad | Folk costume | Cassock | Surplice | Chasuble | Mitre | Habit | Wimple | Vestments | Alb | Tallit | Kittel | Ihram | Robes | Academic gown | Mortarboard | Wig | Judge's wig | Armour | Chainmail | Chain mail | Breastplate | Gauntlet | Greaves | Loincloth | Fig leaf | Straitjacket | Hospital gown | Wedding veil | Garter belt | Fishnets | Nipple tassels | Pasties | Merkin
+6 Chopines | Chopine :: Platform shoes of Renaissance Venice, some half a metre tall. Wearers needed a servant on each side to walk at all.
+6 Liberty bodice :: A soft, buttoned vest sold to British mothers from 1908 as freedom from the corset. Children wore them into the 1960s and hated the rubber buttons.
+6 Emperor's new clothes | Birthday suit :: The one outfit that always fits. The tailors swore only a fool could not see it.
+x Clothes | Clothing | Clothe | Garment | Outfit | Fashion | Wardrobe | Apparel | Attire | Gear | Threads :: Which one? The deep wants a name.
+x Necklace | Ring | Earrings | Bracelet | Watch | Jewellery | Handbag | Bag | Backpack | Purse | Wallet | Umbrella | Sunglasses | Glasses | Sunnies | Brooch | Cufflinks | Lanyard | Piercing :: Worn or carried, but an accessory, not clothing.
+x Cotton | Wool | Silk | Leather | Polyester | Linen | Nylon | Lycra | Velvet | Zip | Zipper | Button | Buttons | Pocket | Sleeve | Hem | Hanger | Washing machine :: What clothes are made of, or part of one. The deep wants the whole garment.
+x Nike | Adidas | Gucci | Zara | Kmart | Uniqlo | Cotton On | Country Road | Levi's | Lululemon | Prada :: A brand or a shop, not an item of clothing.
+- Shift | Short | Dross | Cot | Boat | Has | Pans

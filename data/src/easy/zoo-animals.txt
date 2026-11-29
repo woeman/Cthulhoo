@@ -1,0 +1,87 @@
+id: zoo-animals
+text: Name an animal you might see at a zoo.
+category: nature
+flavor: Behind the glass they pace, and watch us pace. Neither side is sure which is the exhibit.
+rules: Any animal kept in zoos, wildlife parks or aquariums somewhere, by its everyday name or its species.
+pool: marsupials, wild-cats, primates, snakes, amphibians, flightless-birds, birds-of-prey
+---
+1 Lion | Lions | Lioness | Lion cub
+1 Elephant | Elephants | African elephant | Asian elephant | Elefant
+1 Giraffe | Giraffes | Girafe
+1 Monkey | Monkeys | Spider monkey | Capuchin | Baboon | Mandrill | Macaque
+1 Tiger | Tigers | Bengal tiger | Sumatran tiger | Siberian tiger
+1 Zebra | Zebras
+1 Kangaroo | Kangaroos | Roo | Wallaby | Wallabies
+1 Penguin | Penguins
+2 Gorilla | Gorillas | Silverback
+2 Chimpanzee | Chimp | Chimps | Chimpanzees | Bonobo
+2 Orangutan | Orangutans | Orang-utan
+2 Bear | Bears | Brown bear | Grizzly | Grizzly bear | Black bear | Sun bear
+2 Polar bear | Polar bears
+2 Panda | Giant panda | Pandas | Red panda
+2 Koala | Koalas | Koala bear
+2 Hippo | Hippopotamus | Hippos | Pygmy hippo
+2 Rhino | Rhinoceros | Rhinos | White rhino | Black rhino
+2 Crocodile | Crocodiles | Croc | Alligator | Alligators | Gator | Saltwater crocodile | Saltie
+2 Snake | Snakes | Python | Cobra | Boa
+2 Meerkat | Meerkats
+2 Leopard | Leopards | Snow leopard | Jaguar | Cheetah | Cheetahs
+2 Camel | Camels | Dromedary | Bactrian camel
+2 Flamingo | Flamingos
+2 Wolf | Wolves | Grey wolf
+2 Seal | Seals | Sea lion | Sea lions
+2 Otter | Otters | Sea otter
+2 Lemur | Lemurs | Ring-tailed lemur
+2 Wombat | Wombats
+2 Emu | Emus | Ostrich | Cassowary
+2 Tortoise | Giant tortoise | Galapagos tortoise | Turtle
+2 Parrot | Parrots | Macaw | Cockatoo
+2 Deer | Reindeer | Moose | Elk
+2 Hyena | Hyenas | Laughing hyena
+2 Tasmanian devil | Tassie devil
+2 Platypus | Platypuses
+2 Echidna | Echidnas
+2 Gibbon | Gibbons
+3 Dingo | Dingoes | Dingos
+3 Lizard | Komodo dragon | Iguana | Goanna | Monitor lizard | Frilled lizard | Bearded dragon
+3 Bison | Buffalo | Water buffalo
+3 Antelope | Gazelle | Impala | Springbok | Oryx | Kudu | Eland | Wildebeest | Gnu
+3 Okapi
+3 Tapir | Tapirs
+3 Sloth | Sloths
+3 Anteater | Giant anteater | Armadillo | Aardvark
+3 Llama | Llamas
+3 Warthog | Warthogs
+3 Fennec fox | Fox | Arctic fox
+3 Porcupine | Hedgehog
+3 Bat | Bats | Flying fox | Fruit bat
+3 Peacock | Peafowl
+3 Owl | Owls | Eagle | Vulture | Condor
+3 Frog | Poison dart frog | Tree frog | Axolotl
+3 Tarantula | Spider
+3 Capybara | Capybaras
+3 Quokka | Quokkas
+3 Numbat | Bilby | Quoll
+3 Mongoose | Mongooses
+3 Ocelot | Serval | Lynx | Caracal | Puma | Cougar
+3 Hyrax | Rock hyrax
+3 Yak
+3 Shark | Sharks | Stingray | Ray
+3 Dolphin | Dolphins
+3 Jellyfish | Octopus | Seahorse
+4 Binturong :: A tree-climbing cousin of the civet whose fur smells like hot buttered popcorn.
+4 Pangolin | Pangolins
+4 Aye-aye
+4 Fossa
+4 Saola
+4 Takin
+4 Gharial
+4 Tuatara
+4 Kakapo | Kiwi
+4 Shoebill
+6 Quagga :: A zebra striped only at the front, from southern Africa. The last one died in Amsterdam's zoo in 1883.
+3+ Goat | Sheep | Pig | Cow | Horse | Donkey | Chicken | Rabbit | Guinea pig | Duck | Pony | Alpaca
+3 Wild dog | African wild dog | Painted dog | Dhole
+x Dragon | Unicorn | Griffin | Yeti | Bigfoot :: A creature of story. No zoo keeps one, though some have tried.
+x Dinosaur | T. rex | Tyrannosaurus | Mammoth | Woolly mammoth | Dodo | Sabre-toothed tiger :: Long gone. No zoo keeps one.
+x Animal | Animals :: Which one? The deep wants a name.

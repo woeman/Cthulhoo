@@ -1,0 +1,349 @@
+{
+ "id": "languages-days-of-the-week",
+ "text": "Name a day of the week.",
+ "category": "language",
+ "flavor": "Seven days, named for old gods who are still owed. Something collects on the eighth.",
+ "rules": "Any of the seven days in English, or its usual name in another language. Abbreviations are fine. Days of the ten-day French Revolutionary week count too.",
+ "answers": [
+  {
+   "answer": "Friday",
+   "aliases": [
+    "Fri",
+    "Fryday",
+    "Friyay",
+    "Frigg's day",
+    "Freya's day",
+    "Vendredi",
+    "Viernes",
+    "Freitag",
+    "Venerdi",
+    "Sexta-feira",
+    "Sexta",
+    "Vrijdag",
+    "Fredag",
+    "Jumat",
+    "Jumu'ah",
+    "Jumaa",
+    "Kinyobi",
+    "Piatok",
+    "Piątek",
+    "Pyatnitsa",
+    "Paraskevi",
+    "Dies Veneris",
+    "Cuma",
+    "Shukravar",
+    "Aoine",
+    "Dydd Gwener",
+    "Good Friday",
+    "Black Friday",
+    "TGIF"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Saturday",
+   "aliases": [
+    "Sat",
+    "Saterday",
+    "Satuday",
+    "Caturday",
+    "Saturn's day",
+    "Samedi",
+    "Sabado",
+    "Samstag",
+    "Sonnabend",
+    "Sabato",
+    "Zaterdag",
+    "Lordag",
+    "Sabtu",
+    "Doyobi",
+    "Sobota",
+    "Subbota",
+    "Savvato",
+    "Dies Saturni",
+    "Cumartesi",
+    "Shanivar",
+    "Satharn",
+    "Dydd Sadwrn",
+    "Shabbat",
+    "Sabbath",
+    "Shabbos"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sunday",
+   "aliases": [
+    "Sun",
+    "Sundy",
+    "Sun's day",
+    "Dimanche",
+    "Domingo",
+    "Sonntag",
+    "Domenica",
+    "Zondag",
+    "Sondag",
+    "Minggu",
+    "Ahad",
+    "Nichiyobi",
+    "Niedziela",
+    "Voskresenye",
+    "Kyriaki",
+    "Dies Solis",
+    "Dies Dominica",
+    "Pazar",
+    "Ravivar",
+    "Domhnach",
+    "Dydd Sul",
+    "Lord's Day"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Monday",
+   "aliases": [
+    "Mon",
+    "Munday",
+    "Mondy",
+    "Moon's day",
+    "Moonday",
+    "Lundi",
+    "Lunes",
+    "Montag",
+    "Lunedi",
+    "Segunda-feira",
+    "Segunda",
+    "Maandag",
+    "Mandag",
+    "Senin",
+    "Isnin",
+    "Getsuyobi",
+    "Poniedzialek",
+    "Ponedelnik",
+    "Deftera",
+    "Dies Lunae",
+    "Pazartesi",
+    "Somvar",
+    "Luan",
+    "Dydd Llun",
+    "Mondayitis",
+    "Moday"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Wednesday",
+   "aliases": [
+    "Wed",
+    "Weds",
+    "Wednsday",
+    "Wensday",
+    "Wendsday",
+    "Wedensday",
+    "Wednesay",
+    "Hump Day",
+    "Woden's day",
+    "Odin's day",
+    "Mercredi",
+    "Miercoles",
+    "Mittwoch",
+    "Mercoledi",
+    "Quarta-feira",
+    "Quarta",
+    "Woensdag",
+    "Onsdag",
+    "Rabu",
+    "Suiyobi",
+    "Sroda",
+    "Sreda",
+    "Tetarti",
+    "Dies Mercurii",
+    "Carsamba",
+    "Budhvar",
+    "Ceadaoin",
+    "Dydd Mercher",
+    "Ash Wednesday"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tuesday",
+   "aliases": [
+    "Tue",
+    "Tues",
+    "Teusday",
+    "Tuseday",
+    "Tusday",
+    "Tiw's day",
+    "Tyr's day",
+    "Mardi",
+    "Martes",
+    "Dienstag",
+    "Martedi",
+    "Terca-feira",
+    "Terca",
+    "Dinsdag",
+    "Tirsdag",
+    "Tisdag",
+    "Selasa",
+    "Kayobi",
+    "Wtorek",
+    "Vtornik",
+    "Triti",
+    "Dies Martis",
+    "Sali",
+    "Mangalvar",
+    "Mairt",
+    "Dydd Mawrth",
+    "Shrove Tuesday",
+    "Pancake Day",
+    "Choosday",
+    "Tuday",
+    "Tosday"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thursday",
+   "aliases": [
+    "Thu",
+    "Thur",
+    "Thurs",
+    "Thrusday",
+    "Thurday",
+    "Thursdy",
+    "Thor's day",
+    "Jeudi",
+    "Jueves",
+    "Donnerstag",
+    "Giovedi",
+    "Quinta-feira",
+    "Quinta",
+    "Donderdag",
+    "Torsdag",
+    "Kamis",
+    "Khamis",
+    "Mokuyobi",
+    "Czwartek",
+    "Chetverg",
+    "Pempti",
+    "Dies Iovis",
+    "Dies Jovis",
+    "Persembe",
+    "Guruvar",
+    "Deardaoin",
+    "Dydd Iau",
+    "Maundy Thursday",
+    "Thirstday"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Primidi",
+   "tier": 5
+  },
+  {
+   "answer": "Duodi",
+   "tier": 5
+  },
+  {
+   "answer": "Tridi",
+   "tier": 5
+  },
+  {
+   "answer": "Quartidi",
+   "tier": 5
+  },
+  {
+   "answer": "Quintidi",
+   "tier": 5
+  },
+  {
+   "answer": "Sextidi",
+   "tier": 5
+  },
+  {
+   "answer": "Septidi",
+   "tier": 5
+  },
+  {
+   "answer": "Octidi",
+   "tier": 5
+  },
+  {
+   "answer": "Nonidi",
+   "tier": 5
+  },
+  {
+   "answer": "Décadi",
+   "tier": 6,
+   "lore": "The day of rest in the ten-day week of the French Revolutionary calendar. One day off in ten, not seven, did not make it popular."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Day",
+   "aliases": [
+    "Days",
+    "Weekday",
+    "Week",
+    "Weekend",
+    "Today",
+    "Tomorrow",
+    "Yesterday"
+   ],
+   "reason": "Which day? The deep wants a name."
+  },
+  {
+   "answer": "January",
+   "aliases": [
+    "February",
+    "March",
+    "April",
+    "May",
+    "June",
+    "July",
+    "August",
+    "September",
+    "October",
+    "November",
+    "December"
+   ],
+   "reason": "A month, not a day."
+  },
+  {
+   "answer": "Christmas",
+   "aliases": [
+    "Christmas Day",
+    "Easter",
+    "Birthday",
+    "New Year's Day",
+    "Halloween",
+    "Australia Day",
+    "Anzac Day",
+    "Boxing Day"
+   ],
+   "reason": "A date, not a day of the week."
+  },
+  {
+   "answer": "Funday",
+   "aliases": [
+    "Someday",
+    "Doomsday",
+    "Octoday",
+    "Eighth day",
+    "Blursday"
+   ],
+   "reason": "Not on any calendar the surface keeps."
+  }
+ ],
+ "decoys": [
+  "Midday",
+  "Holiday",
+  "Payday",
+  "Noon",
+  "Morning",
+  "Night"
+ ],
+ "section": "Starters"
+}

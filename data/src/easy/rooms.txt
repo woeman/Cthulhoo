@@ -1,0 +1,32 @@
+id: rooms
+text: Name a room in a house.
+category: misc
+flavor: Count the rooms from outside, then again from inside. Houses near the water rarely agree.
+rules: Any room or enclosed space of a house or home, grand or humble, by its British, Australian or American name. Pieces of furniture and whole buildings don't count.
+---
+1 Kitchen | Kitchenette | Kitchin | Kichen | Galley | Kitchen diner | Cookhouse
+1 Bedroom | Bed room | Master bedroom | Main bedroom | Spare bedroom | Guest bedroom | Bedrooms | Kids' room | Kids room | Child's room | Guest room | Spare room | Boudoir | Bedchamber | Chamber | Master | Box room | Sleepout | Sleep-out | Dorm | My room
+1 Bathroom | Bath room | Bath | Washroom | Shower room | Wet room | Main bathroom | Family bathroom | Bathrom | Shower
+1 Lounge | Lounge room | Living room | Loungeroom | Sitting room | Front room | Livingroom | Family room | Drawing room | Parlour | Parlor | Den | Rumpus room | Rumpus | TV room | Reception room | Great room | Salon | Snug | Living area | Lounge-dining
+2 Toilet | Loo | Dunny | WC | Lavatory | Water closet | Restroom | Powder room | Cloakroom | Half bath | Bog | Lav | Privy | Outhouse | Thunderbox | John | Khazi | Toilets | Little room | Smallest room | Crapper | Cloaks
+2 Dining room | Dining | Diningroom | Dinning room | Dining area | Dining hall | Breakfast room | Meals area | Meals | Eat-in kitchen | Dinette
+2 Laundry | Laundry room | Utility room | Utility | Washhouse | Wash house | Laundrette | Mud room | Mudroom | Boot room | Drying room | Linen room
+2 Garage | Carport | Garidge | Double garage | Car port | Shed | Garden shed | Workshop | Tool shed | Toolshed | Man cave | She shed | Woodshed
+2 Attic | Loft | Atic | Garret | Roof space | Attic room | Roof cavity | Loft room
+2 Basement | Cellar | Wine cellar | Basment | Root cellar | Undercroft | Crypt | Dungeon | Bunker | Panic room | Safe room | Under the house | Vault | Storm cellar | Coal cellar
+2 Study | Office | Home office | Library | Reading room | Studio | Computer room | Study nook | Workroom | Sewing room | Craft room | Art studio | Music room
+2 Hallway | Hall | Entrance hall | Corridor | Passage | Passageway | Entry | Entryway | Foyer | Vestibule | Lobby | Entrance | Landing | Stairwell | Stairs | Staircase | Atrium | Breezeway | Porch | Front porch | Hall way | Entry hall
+3 Pantry | Larder | Walk-in pantry | Butler's pantry | Scullery | Buttery | Stillroom | Storeroom | Store room | Storage room | Cupboard | Linen cupboard | Broom cupboard | Closet | Under the stairs | Cupboard under the stairs | Linen closet | Airing cupboard | Cool room | Pantries
+3 Ensuite | En suite | En-suite | Ensuite bathroom | On suite | Onsuite | Master bath
+3 Nursery | Baby's room | Babys room | Playroom | Play room | Games room | Toy room | Billiard room | Billiards room | Pool room | Rec room | Recreation room | Theatre room | Home theatre | Home cinema | Media room | Cinema room | Home gym | Gym | Bar | Activity room
+3 Walk-in wardrobe | Walk-in robe | Walk in wardrobe | Dressing room | Wardrobe | Walk-in closet | WIR | Robe | Walk in robe
+3 Sunroom | Sun room | Conservatory | Verandah | Veranda | Balcony | Patio | Deck | Alfresco | Solarium | Orangery | Florida room | Lanai | Pergola | Terrace | Courtyard | Enclosed verandah | Back porch | Garden room | Greenhouse | Winter garden | Loggia
+4+ Ballroom | Great hall | Gallery | Long gallery | Chapel | Armoury | Smoking room | Morning room | Servants' quarters | Servants' hall | Butler's room | Maid's room | Granny flat | Guest suite | Bedsit | Studio apartment | Annex | Annexe | Tower | Turret | Throne room | Banquet hall | Banqueting hall | Trophy room | Gun room | Map room | Observatory | Sauna | Steam room | Spa | Pool house | Indoor pool | Bowling alley | Wine room | Cigar room | Tasting room | Darkroom | Dark room | Server room | Plant room | Boiler room | Furnace room | Meter room | Cistern | Icehouse | Dairy | Bakehouse | Brewhouse | Gatehouse | Stable | Stables | Tack room | Kennel | Aviary | Nook | Breakfast nook | Alcove | Inglenook | Cubby | Cubby house | Treehouse | Secret room | Secret passage | Priest hole | Oubliette | Tatami room | Washitsu | Genkan | Hammam | Majlis | Zenana | Harem | Solar | Minstrels' gallery | Withdrawing room | Antechamber | Anteroom | Oratory | Shrine room | Prayer room | Pooja room | Puja room | Meditation room | Yoga room | Mancave
+6 Conversation pit | Sunken lounge :: A sunken, cushion-lined square in the floor, the height of 1960s style. Many were later filled in after guests kept falling into them.
+6 Garderobe :: A medieval castle toilet: a small room jutting from the wall with a hole over the moat. Clothes were hung in it, as the smell kept moths away.
+6 Widow's walk | Widow's watch :: A railed rooftop room on old seaport houses. Sailors' wives were said to pace there, watching for ships that did not return.
+x Room | Rooms | House | Home | Upstairs | Downstairs | Inside | Indoors | Floor | Storey :: Which room? The deep wants a name.
+x Bed | Sofa | Couch | Table | Chair | Fridge | Oven | Sink | Bathtub | TV | Desk | Stove | Fireplace | Window | Door | Roof | Wall | Ceiling | Chimney :: Something in a room, or part of the house, not a room.
+x Garden | Backyard | Back yard | Front yard | Yard | Driveway | Lawn | Pool | Swimming pool :: Outside the house altogether.
+x Classroom | Courtroom | Boardroom | Waiting room | Staffroom | Hospital | Church | Shop | School | Changing room | Locker room | Operating theatre | Mushroom | Elbow room | Headroom :: Not in a house. The deep hopes.
+- Bedroll | Kitten | Launch | Stud | Hull | Mall

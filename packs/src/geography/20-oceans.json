@@ -1,0 +1,280 @@
+{
+ "id": "geography-oceans",
+ "text": "Name an ocean.",
+ "category": "geography",
+ "flavor": "There is only one ocean, really. We gave it several names so it would seem smaller.",
+ "rules": "Any of the world's oceans, including the halves of the Atlantic and Pacific, and oceans that vanished long ago. Seas, gulfs and bays don't count.",
+ "answers": [
+  {
+   "answer": "Pacific Ocean",
+   "aliases": [
+    "Pacific",
+    "Pacific Sea",
+    "Pasific",
+    "Mar Pacifico",
+    "Great Ocean"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Atlantic Ocean",
+   "aliases": [
+    "Atlantic",
+    "The Pond",
+    "Atlantic Sea",
+    "Ethiopian Ocean",
+    "Western Ocean"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Indian Ocean",
+   "aliases": [
+    "Indian",
+    "Indian Sea",
+    "Eastern Ocean"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Arctic Ocean",
+   "aliases": [
+    "Arctic",
+    "Artic",
+    "Artic Ocean",
+    "Arctic Sea",
+    "Northern Ocean",
+    "North Polar Ocean",
+    "Frozen Ocean"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Southern Ocean",
+   "aliases": [
+    "Southern",
+    "Antarctic Ocean",
+    "Antarctic",
+    "Antartic Ocean",
+    "Austral Ocean",
+    "South Polar Ocean",
+    "Great Southern Ocean"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "North Atlantic Ocean",
+   "aliases": [
+    "North Atlantic",
+    "Northern Atlantic"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "South Atlantic Ocean",
+   "aliases": [
+    "South Atlantic",
+    "Southern Atlantic"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "North Pacific Ocean",
+   "aliases": [
+    "North Pacific",
+    "Northern Pacific"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "South Pacific Ocean",
+   "aliases": [
+    "South Pacific",
+    "Southern Pacific",
+    "South Sea",
+    "South Seas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "World Ocean",
+   "aliases": [
+    "Global Ocean",
+    "Seven Seas",
+    "Ocean Sea"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Panthalassa",
+   "aliases": [
+    "Panthalassic Ocean",
+    "Panthalassan Ocean"
+   ],
+   "tier": 5,
+   "lore": "The single vast ocean that surrounded the supercontinent Pangaea. Its name is Greek for all sea."
+  },
+  {
+   "answer": "Tethys Ocean",
+   "aliases": [
+    "Tethys",
+    "Tethys Sea",
+    "Neotethys"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Iapetus Ocean",
+   "aliases": [
+    "Iapetus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Paleo-Tethys Ocean",
+   "aliases": [
+    "Paleo-Tethys",
+    "Palaeo-Tethys"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rheic Ocean",
+   "aliases": [
+    "Rheic"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Oceanus",
+   "aliases": [
+    "Okeanos",
+    "Ocean River",
+    "River Ocean"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mirovia",
+   "aliases": [
+    "Mirovoi",
+    "Pan-African Ocean"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Proto-Tethys Ocean",
+   "aliases": [
+    "Proto-Tethys"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ural Ocean",
+   "tier": 5
+  },
+  {
+   "answer": "Tornquist Sea",
+   "aliases": [
+    "Tornquist Ocean"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Khanty Ocean",
+   "tier": 5
+  },
+  {
+   "answer": "Poseidon Ocean",
+   "tier": 5
+  },
+  {
+   "answer": "Central Pacific",
+   "aliases": [
+    "Equatorial Pacific",
+    "Western Pacific",
+    "Eastern Pacific"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mid-Atlantic",
+   "aliases": [
+    "Central Atlantic",
+    "Equatorial Atlantic"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Europa's ocean",
+   "aliases": [
+    "Europa ocean",
+    "Europa"
+   ],
+   "tier": 6,
+   "lore": "Under the ice of Jupiter's moon Europa lies a salt ocean holding about twice the water of all Earth's oceans."
+  },
+  {
+   "answer": "Oceanus Procellarum",
+   "aliases": [
+    "Ocean of Storms"
+   ],
+   "tier": 6,
+   "lore": "The only ocean on the Moon: a plain of dark lava wider than the Mediterranean, named by a Jesuit astronomer in 1651."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Ocean",
+   "aliases": [
+    "Oceans",
+    "Sea",
+    "Water",
+    "Salt water"
+   ],
+   "reason": "Which one? The deep wants a name."
+  },
+  {
+   "answer": "Mediterranean",
+   "aliases": [
+    "Mediterranean Sea",
+    "Caribbean",
+    "Caribbean Sea",
+    "North Sea",
+    "Red Sea",
+    "Black Sea",
+    "Dead Sea",
+    "Tasman Sea",
+    "Coral Sea",
+    "Baltic",
+    "Baltic Sea",
+    "Arabian Sea",
+    "South China Sea",
+    "Bering Sea",
+    "Sargasso Sea",
+    "Caspian Sea",
+    "Tasman"
+   ],
+   "reason": "A sea, not an ocean."
+  },
+  {
+   "answer": "Gulf of Mexico",
+   "aliases": [
+    "Hudson Bay",
+    "Bay of Bengal",
+    "Persian Gulf",
+    "Great Australian Bight",
+    "Bass Strait"
+   ],
+   "reason": "A gulf, bay or strait, not an ocean."
+  }
+ ],
+ "decoys": [
+  "Specific",
+  "Pacifist",
+  "Atlantis",
+  "India",
+  "Indiana"
+ ],
+ "section": "Starters"
+}

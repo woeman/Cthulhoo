@@ -1,0 +1,269 @@
+{
+ "id": "geography-australian-states",
+ "text": "Name a state or territory of Australia.",
+ "category": "geography",
+ "flavor": "Six states, a clutch of territories, and a red silence in the middle that belongs to no one.",
+ "rules": "Any of the six states, the mainland territories or Australia's external territories, by name or usual abbreviation.",
+ "answers": [
+  {
+   "answer": "New South Wales",
+   "aliases": [
+    "NSW",
+    "New South Whales",
+    "Premier State"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Victoria",
+   "aliases": [
+    "Vic",
+    "Victora",
+    "Garden State"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Queensland",
+   "aliases": [
+    "QLD",
+    "Sunshine State",
+    "Queenland"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Western Australia",
+   "aliases": [
+    "WA",
+    "West Australia",
+    "Western Aus",
+    "West Aus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tasmania",
+   "aliases": [
+    "Tas",
+    "Tassie",
+    "Tazzie",
+    "Tasmainia",
+    "Van Diemen's Land",
+    "Apple Isle",
+    "Lutruwita"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "South Australia",
+   "aliases": [
+    "SA",
+    "South Aus",
+    "Sth Australia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Northern Territory",
+   "aliases": [
+    "NT",
+    "The Territory",
+    "Top End",
+    "Northern Territories",
+    "North Territory"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Australian Capital Territory",
+   "aliases": [
+    "ACT",
+    "A.C.T.",
+    "Canberra",
+    "Capital Territory",
+    "Federal Capital Territory"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jervis Bay Territory",
+   "aliases": [
+    "Jervis Bay",
+    "JBT"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Norfolk Island",
+   "aliases": [
+    "Norfolk",
+    "Norfolk Is"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Christmas Island",
+   "aliases": [
+    "Christmas Is",
+    "Territory of Christmas Island"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cocos (Keeling) Islands",
+   "aliases": [
+    "Cocos Islands",
+    "Keeling Islands",
+    "Cocos",
+    "Cocos Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Australian Antarctic Territory",
+   "aliases": [
+    "AAT",
+    "Antarctic Territory",
+    "Australian Antarctica",
+    "Antarctica"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lord Howe Island",
+   "aliases": [
+    "Lord Howe"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Torres Strait Islands",
+   "aliases": [
+    "Torres Strait"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Papua",
+   "aliases": [
+    "Territory of Papua",
+    "Territory of New Guinea",
+    "Papua New Guinea",
+    "Territory of Papua and New Guinea",
+    "PNG",
+    "New Guinea"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nauru",
+   "aliases": [
+    "Territory of Nauru"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Central Australia",
+   "aliases": [
+    "Territory of Central Australia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "North Australia",
+   "aliases": [
+    "Territory of North Australia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Macquarie Island",
+   "tier": 5
+  },
+  {
+   "answer": "Heard Island and McDonald Islands",
+   "aliases": [
+    "Heard Island",
+    "McDonald Islands",
+    "Heard and McDonald Islands",
+    "HIMI",
+    "Heard Island and the McDonald Islands"
+   ],
+   "tier": 6,
+   "lore": "Home to Big Ben, an active volcano that is the highest Australian peak outside Antarctica. Nobody lives there."
+  },
+  {
+   "answer": "Ashmore and Cartier Islands",
+   "aliases": [
+    "Ashmore Reef",
+    "Cartier Island",
+    "Ashmore and Cartier",
+    "Ashmore Islands"
+   ],
+   "tier": 6,
+   "lore": "Uninhabited specks of sand and reef in the Timor Sea, closer to Indonesia than to any Australian town."
+  },
+  {
+   "answer": "Coral Sea Islands",
+   "aliases": [
+    "Coral Sea Islands Territory",
+    "Coral Sea Territory",
+    "Willis Island"
+   ],
+   "tier": 6,
+   "lore": "A million square kilometres of sea and a few sandy cays. Its only residents are four weather staff on Willis Island."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "State",
+   "aliases": [
+    "States",
+    "Australia",
+    "Aussie",
+    "Mainland"
+   ],
+   "reason": "Which one? The deep wants a name."
+  },
+  {
+   "answer": "New Zealand",
+   "aliases": [
+    "NZ",
+    "Aotearoa"
+   ],
+   "reason": "Invited to join in 1901, and declined. It is still welcome under the constitution."
+  },
+  {
+   "answer": "Sydney",
+   "aliases": [
+    "Melbourne",
+    "Brisbane",
+    "Perth",
+    "Adelaide",
+    "Hobart",
+    "Darwin",
+    "Gold Coast",
+    "Newcastle",
+    "Alice Springs"
+   ],
+   "reason": "A city, not a state or territory."
+  },
+  {
+   "answer": "Fiji",
+   "aliases": [
+    "Bali"
+   ],
+   "reason": "Not part of Australia, however many Australians are there right now."
+  }
+ ],
+ "decoys": [
+  "North Queensland",
+  "Northern Australia",
+  "New England",
+  "Eastern Australia",
+  "New South",
+  "Victorian"
+ ],
+ "section": "Starters"
+}

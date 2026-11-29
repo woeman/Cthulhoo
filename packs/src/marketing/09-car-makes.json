@@ -1,0 +1,3051 @@
+{
+ "id": "marketing-car-makes",
+ "text": "Name a make of car.",
+ "category": "misc",
+ "flavor": "Engines growl along the coast road at night. Some of the companies that built them are long buried.",
+ "rules": "Any car brand, past or present. Model names, like the Mustang, don't count.",
+ "answers": [
+  {
+   "answer": "Ford",
+   "aliases": [
+    "Ford Motor Company",
+    "Ford Motor Co",
+    "Ford Falcon",
+    "Ford Ranger",
+    "Ford Mustang",
+    "Ford Territory",
+    "Ford Focus",
+    "Ford Fiesta",
+    "Ford Everest",
+    "Ford Escape",
+    "Ford Mondeo",
+    "Ford Laser",
+    "Ford Cortina",
+    "Ford Escort",
+    "Ford Capri",
+    "Ford F-150",
+    "Ford Model T",
+    "Ford Transit",
+    "Ford Fairlane",
+    "Ford Fairmont",
+    "Ford GT",
+    "Ford Bronco",
+    "Ford Puma",
+    "Ford Explorer",
+    "Ford Thunderbird",
+    "Ford ute"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Toyota",
+   "aliases": [
+    "Toyota Motor",
+    "Toyoda",
+    "Yota",
+    "Toyota Motor Corporation",
+    "Toyota Hilux",
+    "Toyota Corolla",
+    "Toyota Camry",
+    "Toyota LandCruiser",
+    "Toyota Prado",
+    "Toyota RAV4",
+    "Toyota Kluger",
+    "Toyota Yaris",
+    "Toyota Prius",
+    "Toyota Supra",
+    "Toyota Celica",
+    "Toyota 86",
+    "Toyota HiAce",
+    "Toyota Aurion",
+    "Toyota Tarago",
+    "Toyota Echo",
+    "Toyota Crown",
+    "Toyota Cressida",
+    "Toyota Corona",
+    "Toyota C-HR",
+    "Toyota Fortuner",
+    "Toyota MR2",
+    "Toyota ute"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "BMW",
+   "aliases": [
+    "Beemer",
+    "Bimmer",
+    "Beamer",
+    "Bayerische Motoren Werke",
+    "Bavarian Motor Works",
+    "BMW 3 Series",
+    "BMW 5 Series",
+    "BMW X5",
+    "BMW X3",
+    "BMW M3",
+    "BMW M5"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mercedes-Benz",
+   "aliases": [
+    "Mercedes",
+    "Merc",
+    "Benz",
+    "AMG",
+    "Mercedes-AMG",
+    "Daimler-Benz",
+    "Merc Benz",
+    "Mercedes-Benz A-Class",
+    "Mercedes-Benz C-Class",
+    "Mercedes-Benz E-Class",
+    "Mercedes-Benz S-Class",
+    "Mercedes-Benz G-Wagon",
+    "Mercedes-Benz Sprinter",
+    "Mercedes A-Class",
+    "Mercedes C-Class",
+    "Mercedes E-Class",
+    "Mercedes S-Class",
+    "Mercedes G-Wagon",
+    "Mercedes Sprinter",
+    "Merc A-Class",
+    "Merc C-Class",
+    "Merc E-Class",
+    "Merc S-Class",
+    "Merc G-Wagon",
+    "Merc Sprinter"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Merc A-Class",
+      "Merc C-Class",
+      "Merc E-Class",
+      "Merc S-Class",
+      "Merc G-Wagon",
+      "Merc Sprinter"
+     ],
+     "line": "{said} is a model, and models do not count. The make is right there in front of it, so it does."
+    },
+    {
+     "said": [
+      "AMG"
+     ],
+     "line": "AMG is the go-faster department, not a make of its own. The deep counts Mercedes."
+    }
+   ]
+  },
+  {
+   "answer": "Volkswagen",
+   "aliases": [
+    "VW",
+    "Vee-Dub",
+    "V-Dub",
+    "Volksy",
+    "Volkswagen AG",
+    "Volkswagen Golf",
+    "Volkswagen Polo",
+    "Volkswagen Beetle",
+    "Volkswagen Kombi",
+    "Volkswagen Passat",
+    "Volkswagen Tiguan",
+    "Volkswagen Amarok",
+    "Volkswagen Touareg",
+    "Volkswagen Jetta",
+    "Volkswagen Transporter",
+    "VW Golf",
+    "VW Polo",
+    "VW Beetle",
+    "VW Kombi",
+    "VW Passat",
+    "VW Tiguan",
+    "VW Amarok",
+    "VW Touareg",
+    "VW Jetta",
+    "VW Transporter"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "VW Golf",
+      "VW Polo",
+      "VW Beetle",
+      "VW Kombi",
+      "VW Passat",
+      "VW Tiguan",
+      "VW Amarok",
+      "VW Touareg",
+      "VW Jetta",
+      "VW Transporter"
+     ],
+     "line": "{said} is a model, and models do not count. The make is right there in front of it, so it does."
+    }
+   ]
+  },
+  {
+   "answer": "Honda",
+   "aliases": [
+    "Hond",
+    "Honda Motor",
+    "Honda Motor Company",
+    "Honda Civic",
+    "Honda Accord",
+    "Honda CR-V",
+    "Honda Jazz",
+    "Honda HR-V",
+    "Honda Odyssey",
+    "Honda NSX",
+    "Honda Integra",
+    "Honda Prelude"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ferrari",
+   "aliases": [
+    "Ferrari F40",
+    "Ferrari Enzo",
+    "Ferrari Testarossa",
+    "Ferrari 458"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Audi",
+   "aliases": [
+    "Audi A3",
+    "Audi A4",
+    "Audi Q5",
+    "Audi Q7",
+    "Audi TT",
+    "Audi R8",
+    "Audi Quattro"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tesla",
+   "aliases": [
+    "Tesla Motors",
+    "Tesla Model 3",
+    "Tesla Model Y",
+    "Tesla Model S",
+    "Tesla Model X",
+    "Tesla Cybertruck",
+    "Tesla Roadster"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Nissan",
+   "aliases": [
+    "Nissan Motor",
+    "Nissan Motor Company",
+    "Nissan Patrol",
+    "Nissan Navara",
+    "Nissan X-Trail",
+    "Nissan Qashqai",
+    "Nissan Pulsar",
+    "Nissan Skyline",
+    "Nissan GT-R",
+    "Nissan Micra",
+    "Nissan Juke",
+    "Nissan Leaf",
+    "Nissan Pathfinder",
+    "Nissan 350Z",
+    "Nissan Silvia",
+    "Nissan Dualis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Porsche",
+   "aliases": [
+    "Porsh",
+    "Porsche 911",
+    "Porsche Cayenne",
+    "Porsche Boxster",
+    "Porsche Macan",
+    "Porsche Taycan",
+    "Porsche Cayman",
+    "Porsche Carrera"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lamborghini",
+   "aliases": [
+    "Lambo",
+    "Lamborghini Countach",
+    "Lamborghini Aventador",
+    "Lamborghini Huracan",
+    "Lamborghini Diablo",
+    "Lamborghini Urus",
+    "Lamborghini Miura"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chevrolet",
+   "aliases": [
+    "Chevy",
+    "Chev",
+    "Chevvy",
+    "Chevrolet Camaro",
+    "Chevrolet Corvette",
+    "Chevrolet Silverado",
+    "Chevrolet Impala",
+    "Chevrolet Bel Air",
+    "Chevy Camaro",
+    "Chevy Corvette",
+    "Chevy Silverado",
+    "Chevy Impala",
+    "Chevy Bel Air"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Chevy Camaro",
+      "Chevy Corvette",
+      "Chevy Silverado",
+      "Chevy Impala",
+      "Chevy Bel Air"
+     ],
+     "line": "{said} is a model, and models do not count. The make is right there in front of it, so it does."
+    }
+   ]
+  },
+  {
+   "answer": "Jaguar",
+   "aliases": [
+    "Jag",
+    "Jaguar E-Type",
+    "Jaguar XJ",
+    "Jaguar F-Type",
+    "Jaguar XJ6"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Land Rover",
+   "aliases": [
+    "Range Rover",
+    "Landie",
+    "Landy",
+    "Rangie",
+    "Land Rover Defender",
+    "Land Rover Discovery",
+    "Range Rover Sport",
+    "Range Rover Evoque"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Volvo",
+   "aliases": [
+    "Olvo",
+    "Volvo XC90",
+    "Volvo XC60",
+    "Volvo 240"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hyundai",
+   "aliases": [
+    "Hyundai Motor Company",
+    "Hyundai i30",
+    "Hyundai Tucson",
+    "Hyundai Santa Fe",
+    "Hyundai Getz",
+    "Hyundai Excel",
+    "Hyundai Kona",
+    "Hyundai i20",
+    "Hyundai Accent",
+    "Hyundai Elantra",
+    "Hyundai Ioniq"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kia",
+   "aliases": [
+    "Kia Motors",
+    "Kya",
+    "Kia Sportage",
+    "Kia Cerato",
+    "Kia Sorento",
+    "Kia Carnival",
+    "Kia Rio",
+    "Kia Picanto",
+    "Kia Seltos",
+    "Kia Stinger"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mazda",
+   "aliases": [
+    "Mazda Motor Corporation",
+    "Mazda 3",
+    "Mazda 2",
+    "Mazda 6",
+    "Mazda CX-5",
+    "Mazda CX-3",
+    "Mazda CX-9",
+    "Mazda BT-50",
+    "Mazda MX-5",
+    "Mazda RX-7",
+    "Mazda RX-8",
+    "Mazda 323",
+    "Mazda 626"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fiat",
+   "aliases": [
+    "Fabbrica Italiana Automobili Torino",
+    "Fiat 500",
+    "Fiat Panda",
+    "Fiat Punto",
+    "Fiat Uno"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peugeot",
+   "aliases": [
+    "Pug",
+    "Peugeot 206",
+    "Peugeot 208",
+    "Peugeot 308",
+    "Peugeot 504"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Renault",
+   "aliases": [
+    "Reno",
+    "Renault Clio",
+    "Renault Megane",
+    "Renault Koleos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rolls-Royce",
+   "aliases": [
+    "Rolls",
+    "Roller",
+    "Rolls-Royce Phantom",
+    "Rolls-Royce Ghost",
+    "Rolls-Royce Silver Shadow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bentley",
+   "tier": 2
+  },
+  {
+   "answer": "Aston Martin",
+   "aliases": [
+    "Aston",
+    "Aton",
+    "Ason",
+    "Asto",
+    "Aston Martin DB5",
+    "Aston Martin DB9",
+    "Aston Martin Vantage"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mini",
+   "aliases": [
+    "Mini Cooper",
+    "BMW Mini",
+    "Mini Minor",
+    "Mini Moke",
+    "Mini Countryman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Subaru",
+   "aliases": [
+    "Subie",
+    "Subaroo",
+    "Subaru WRX",
+    "Subaru Forester",
+    "Subaru Outback",
+    "Subaru Impreza",
+    "Subaru Liberty",
+    "Subaru XV",
+    "Subaru Crosstrek",
+    "Subaru BRZ",
+    "Subaru Brumby"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mitsubishi",
+   "aliases": [
+    "Mitsi",
+    "Mitsu",
+    "Mitsy",
+    "Mitsubishi Motors",
+    "Mitsubishi Lancer",
+    "Mitsubishi Triton",
+    "Mitsubishi Pajero",
+    "Mitsubishi Outlander",
+    "Mitsubishi Magna",
+    "Mitsubishi ASX",
+    "Mitsubishi Mirage",
+    "Mitsubishi Evo",
+    "Mitsubishi Sigma",
+    "Mitsubishi Colt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lexus",
+   "aliases": [
+    "Lexus IS",
+    "Lexus RX",
+    "Lexus LFA"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jeep",
+   "aliases": [
+    "Jeep Wrangler",
+    "Jeep Cherokee",
+    "Jeep Grand Cherokee",
+    "Jeep Compass",
+    "Jeep Gladiator"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vauxhall",
+   "tier": 2
+  },
+  {
+   "answer": "Citroën",
+   "aliases": [
+    "Citroën 2CV",
+    "Citroën DS",
+    "Citroën C3"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Maserati",
+   "tier": 2
+  },
+  {
+   "answer": "Bugatti",
+   "aliases": [
+    "Buggati",
+    "Buggatti",
+    "Bugatti Veyron",
+    "Bugatti Chiron"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Škoda",
+   "tier": 2
+  },
+  {
+   "answer": "SEAT",
+   "aliases": [
+    "Seta"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dodge",
+   "aliases": [
+    "Dodge Charger",
+    "Dodge Challenger",
+    "Dodge Viper",
+    "Dodge Ram"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cadillac",
+   "aliases": [
+    "Caddy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "McLaren",
+   "tier": 2
+  },
+  {
+   "answer": "Suzuki",
+   "aliases": [
+    "Suzuki Swift",
+    "Suzuki Jimny",
+    "Suzuki Vitara",
+    "Suzuki Grand Vitara",
+    "Suzuki Baleno",
+    "Suzuki Ignis",
+    "Suzuki Sierra"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alfa Romeo",
+   "aliases": [
+    "Alfa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lotus",
+   "aliases": [
+    "Lotus Elise",
+    "Lotus Esprit",
+    "Lotus Seven"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Opel",
+   "aliases": [
+    "Poel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "MG",
+   "aliases": [
+    "Morris Garages",
+    "MG Motor",
+    "MG Motors",
+    "MG MGB",
+    "MG ZS",
+    "MG MG3"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Buick",
+   "aliases": [
+    "Buic"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "GMC",
+   "tier": 3
+  },
+  {
+   "answer": "Lincoln",
+   "tier": 3
+  },
+  {
+   "answer": "Chrysler",
+   "aliases": [
+    "Chrysler Valiant",
+    "Chrysler 300C",
+    "Chrysler 300"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ram",
+   "aliases": [
+    "Ram Trucks"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Infiniti",
+   "tier": 3
+  },
+  {
+   "answer": "Acura",
+   "tier": 3
+  },
+  {
+   "answer": "Genesis",
+   "tier": 3
+  },
+  {
+   "answer": "Polestar",
+   "tier": 3
+  },
+  {
+   "answer": "Rivian",
+   "tier": 3
+  },
+  {
+   "answer": "Lucid",
+   "tier": 3
+  },
+  {
+   "answer": "BYD",
+   "aliases": [
+    "Build Your Dreams",
+    "BYD Atto 3",
+    "BYD Seal",
+    "BYD Dolphin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dacia",
+   "tier": 3
+  },
+  {
+   "answer": "Smart",
+   "aliases": [
+    "Smart car"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cupra",
+   "aliases": [
+    "Upra",
+    "Kupra"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saab",
+   "aliases": [
+    "Sab"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pagani",
+   "tier": 3
+  },
+  {
+   "answer": "Koenigsegg",
+   "tier": 3
+  },
+  {
+   "answer": "Maybach",
+   "aliases": [
+    "Mercedes-Maybach"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lada",
+   "aliases": [
+    "AvtoVAZ",
+    "Zhiguli",
+    "VAZ",
+    "Lada Niva"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Daewoo",
+   "tier": 3
+  },
+  {
+   "answer": "Proton",
+   "aliases": [
+    "Roton",
+    "Poton",
+    "Priton",
+    "Riton"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tata",
+   "aliases": [
+    "Tata Motors"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mahindra",
+   "aliases": [
+    "Mahindra & Mahindra"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Holden",
+   "aliases": [
+    "Holden Commodore",
+    "Holden Monaro",
+    "Holden Torana",
+    "Holden Kingswood",
+    "Holden ute",
+    "Holden Barina",
+    "Holden Astra",
+    "Holden Cruze",
+    "Holden Colorado",
+    "Holden Captiva",
+    "Holden Gemini",
+    "Holden Camira",
+    "Holden Statesman",
+    "Holden Caprice",
+    "Holden Rodeo",
+    "Holden Sandman",
+    "Holden Calais",
+    "Holden Trax"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pontiac",
+   "aliases": [
+    "Pontiac GTO",
+    "Pontiac Firebird",
+    "Pontiac Trans Am"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hummer",
+   "aliases": [
+    "Hummer H1",
+    "Hummer H2"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Daihatsu",
+   "tier": 3
+  },
+  {
+   "answer": "Isuzu",
+   "aliases": [
+    "Isuzu D-Max",
+    "Isuzu MU-X",
+    "Isuzu ute"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rover",
+   "tier": 3
+  },
+  {
+   "answer": "Triumph",
+   "tier": 3
+  },
+  {
+   "answer": "Morgan",
+   "tier": 3
+  },
+  {
+   "answer": "TVR",
+   "tier": 3
+  },
+  {
+   "answer": "Abarth",
+   "tier": 3
+  },
+  {
+   "answer": "Lancia",
+   "tier": 3
+  },
+  {
+   "answer": "Alpine",
+   "tier": 3
+  },
+  {
+   "answer": "Oldsmobile",
+   "aliases": [
+    "Olds"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Plymouth",
+   "tier": 3
+  },
+  {
+   "answer": "Saturn",
+   "tier": 3
+  },
+  {
+   "answer": "Mercury",
+   "tier": 3
+  },
+  {
+   "answer": "DeLorean",
+   "aliases": [
+    "DMC",
+    "DeLorean DMC-12"
+   ],
+   "tier": 3,
+   "lore": "Its stainless-steel DMC-12 became a time machine in Back to the Future."
+  },
+  {
+   "answer": "Trabant",
+   "aliases": [
+    "Trabi",
+    "Sachsenring",
+    "Tarbant"
+   ],
+   "tier": 3,
+   "lore": "East Germany's people's car, with a body made partly of cotton waste and resin."
+  },
+  {
+   "answer": "Datsun",
+   "aliases": [
+    "Datsun 120Y",
+    "Datsun 240Z",
+    "Datsun 180B",
+    "Datsun 1600",
+    "Datsun 260Z"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "SsangYong",
+   "aliases": [
+    "KGM",
+    "KG Mobility"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Scion",
+   "tier": 3
+  },
+  {
+   "answer": "Austin",
+   "aliases": [
+    "Austin Mini",
+    "Austin 7",
+    "Austin Seven"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chery",
+   "tier": 4
+  },
+  {
+   "answer": "Geely",
+   "tier": 4
+  },
+  {
+   "answer": "Great Wall",
+   "aliases": [
+    "GWM",
+    "Great Wall Motors",
+    "Great Wall Cannon",
+    "Great Wall ute",
+    "GWM Cannon",
+    "GWM ute"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "GWM Cannon",
+      "GWM ute"
+     ],
+     "line": "{said} is a model, and models do not count. The make is right there in front of it, so it does."
+    }
+   ]
+  },
+  {
+   "answer": "NIO",
+   "aliases": [
+    "Weilai"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Xpeng",
+   "aliases": [
+    "Xiaopeng"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Li Auto",
+   "aliases": [
+    "Lixiang"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Zeekr",
+   "tier": 4
+  },
+  {
+   "answer": "Lynk & Co",
+   "tier": 4
+  },
+  {
+   "answer": "Hongqi",
+   "aliases": [
+    "Red Flag"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Haval",
+   "aliases": [
+    "Haval Jolion",
+    "Haval H6"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Changan",
+   "tier": 4
+  },
+  {
+   "answer": "Wuling",
+   "tier": 4
+  },
+  {
+   "answer": "Xiaomi",
+   "tier": 4
+  },
+  {
+   "answer": "Perodua",
+   "tier": 4
+  },
+  {
+   "answer": "Maruti Suzuki",
+   "aliases": [
+    "Maruti"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Yugo",
+   "tier": 4
+  },
+  {
+   "answer": "Zastava",
+   "tier": 4
+  },
+  {
+   "answer": "Morris",
+   "aliases": [
+    "Morris Minor",
+    "Morris Mini",
+    "Morris Marina"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hillman",
+   "tier": 4
+  },
+  {
+   "answer": "Reliant",
+   "aliases": [
+    "Reliant Robin"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "AMC",
+   "aliases": [
+    "American Motors"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Studebaker",
+   "tier": 4
+  },
+  {
+   "answer": "Packard",
+   "tier": 4
+  },
+  {
+   "answer": "Edsel",
+   "tier": 4,
+   "lore": "Ford's own brand of 1958, a flop so famous its name became shorthand for failure."
+  },
+  {
+   "answer": "Jensen",
+   "tier": 4
+  },
+  {
+   "answer": "Austin-Healey",
+   "aliases": [
+    "Healey",
+    "Haley",
+    "Haeley"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Simca",
+   "tier": 4
+  },
+  {
+   "answer": "Talbot",
+   "tier": 4
+  },
+  {
+   "answer": "Caterham",
+   "tier": 4
+  },
+  {
+   "answer": "Ariel",
+   "tier": 4
+  },
+  {
+   "answer": "Noble",
+   "tier": 4
+  },
+  {
+   "answer": "Fisker",
+   "tier": 4
+  },
+  {
+   "answer": "Rimac",
+   "tier": 4
+  },
+  {
+   "answer": "Shelby",
+   "aliases": [
+    "Shelby American"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "DS",
+   "aliases": [
+    "DS Automobiles"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Alpina",
+   "tier": 4
+  },
+  {
+   "answer": "Spyker",
+   "tier": 4
+  },
+  {
+   "answer": "Moskvitch",
+   "aliases": [
+    "Moskvich"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "GAZ",
+   "tier": 4
+  },
+  {
+   "answer": "Volga",
+   "tier": 4
+  },
+  {
+   "answer": "Tatra",
+   "tier": 4
+  },
+  {
+   "answer": "Wartburg",
+   "tier": 4
+  },
+  {
+   "answer": "Daimler",
+   "tier": 4
+  },
+  {
+   "answer": "AC",
+   "aliases": [
+    "AC Cars"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "De Tomaso",
+   "tier": 4
+  },
+  {
+   "answer": "Willys",
+   "aliases": [
+    "Willys-Overland",
+    "Overland"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "VinFast",
+   "tier": 4
+  },
+  {
+   "answer": "Omoda",
+   "tier": 4
+  },
+  {
+   "answer": "Jaecoo",
+   "tier": 4
+  },
+  {
+   "answer": "Leapmotor",
+   "tier": 4
+  },
+  {
+   "answer": "Geo",
+   "tier": 4
+  },
+  {
+   "answer": "Dongfeng",
+   "tier": 4
+  },
+  {
+   "answer": "Ineos",
+   "aliases": [
+    "Ineos Automotive"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Aurus",
+   "aliases": [
+    "Aurus Motors"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "International Harvester",
+   "aliases": [
+    "International",
+    "IH"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Scout Motors",
+   "aliases": [
+    "Scout"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pininfarina",
+   "aliases": [
+    "Automobili Pininfarina"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Leyland",
+   "aliases": [
+    "Leyland Motors",
+    "Leyland Australia",
+    "Leyland P76",
+    "Leyland Mini"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Frazer Nash",
+   "tier": 4
+  },
+  {
+   "answer": "Standard",
+   "aliases": [
+    "Standard Motor Company",
+    "Standard Vanguard"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Eunos",
+   "tier": 4
+  },
+  {
+   "answer": "Ruf",
+   "aliases": [
+    "RUF Automobile"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Renault Samsung",
+   "aliases": [
+    "Samsung Motors",
+    "Renault Korea",
+    "Samsung"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "HSV",
+   "aliases": [
+    "Holden Special Vehicles"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "SRT",
+   "aliases": [
+    "Street and Racing Technology"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "LDV",
+   "aliases": [
+    "Leyland DAF Vans",
+    "LDV Maxus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Brabham",
+   "aliases": [
+    "Brabham Automotive"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sunbeam",
+   "tier": 5
+  },
+  {
+   "answer": "Humber",
+   "tier": 5
+  },
+  {
+   "answer": "Wolseley",
+   "tier": 5
+  },
+  {
+   "answer": "Riley",
+   "tier": 5
+  },
+  {
+   "answer": "Bristol",
+   "tier": 5
+  },
+  {
+   "answer": "DeSoto",
+   "tier": 5
+  },
+  {
+   "answer": "Hudson",
+   "tier": 5
+  },
+  {
+   "answer": "Nash",
+   "tier": 5
+  },
+  {
+   "answer": "Duesenberg",
+   "tier": 5,
+   "lore": "So grand that 'it's a doozy' is often said to come from its name, though the word was in print by 1916, before its first road car."
+  },
+  {
+   "answer": "Cord",
+   "tier": 5
+  },
+  {
+   "answer": "Auburn",
+   "tier": 5
+  },
+  {
+   "answer": "Tucker",
+   "tier": 5,
+   "lore": "Preston Tucker's 1948 car of tomorrow had a third headlight that turned with the wheels. Only 51 were built."
+  },
+  {
+   "answer": "Panhard",
+   "tier": 5
+  },
+  {
+   "answer": "Borgward",
+   "tier": 5
+  },
+  {
+   "answer": "NSU",
+   "tier": 5
+  },
+  {
+   "answer": "ZiL",
+   "aliases": [
+    "ZiS"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "UAZ",
+   "tier": 5
+  },
+  {
+   "answer": "DAF",
+   "tier": 5,
+   "lore": "A Dutch maker whose little cars of the 1960s used a belt-driven gearbox, the Variomatic."
+  },
+  {
+   "answer": "Hindustan",
+   "aliases": [
+    "Hindustan Motors"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Saleen",
+   "tier": 5
+  },
+  {
+   "answer": "Hennessey",
+   "tier": 5
+  },
+  {
+   "answer": "Vector",
+   "tier": 5
+  },
+  {
+   "answer": "Ginetta",
+   "tier": 5
+  },
+  {
+   "answer": "Karma",
+   "tier": 5
+  },
+  {
+   "answer": "Checker",
+   "tier": 5
+  },
+  {
+   "answer": "Imperial",
+   "tier": 5
+  },
+  {
+   "answer": "Eagle",
+   "tier": 5
+  },
+  {
+   "answer": "Matra",
+   "tier": 5
+  },
+  {
+   "answer": "DKW",
+   "tier": 5
+  },
+  {
+   "answer": "Auto Union",
+   "tier": 5
+  },
+  {
+   "answer": "Lagonda",
+   "tier": 5
+  },
+  {
+   "answer": "Alvis",
+   "tier": 5
+  },
+  {
+   "answer": "Messerschmitt",
+   "tier": 5
+  },
+  {
+   "answer": "Rambler",
+   "tier": 5
+  },
+  {
+   "answer": "Pierce-Arrow",
+   "tier": 5
+  },
+  {
+   "answer": "Stutz",
+   "tier": 5
+  },
+  {
+   "answer": "LaSalle",
+   "tier": 5
+  },
+  {
+   "answer": "Brabus",
+   "tier": 5
+  },
+  {
+   "answer": "Iso",
+   "aliases": [
+    "Isetta",
+    "Iso Isetta",
+    "Iso Rivolta"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "said": [
+      "Isetta"
+     ],
+     "line": "The Isetta is a model, the bubble car. Iso made it first, so the deep counts the make."
+    }
+   ]
+  },
+  {
+   "answer": "Bizzarrini",
+   "tier": 5
+  },
+  {
+   "answer": "Autobianchi",
+   "tier": 5
+  },
+  {
+   "answer": "Innocenti",
+   "tier": 5
+  },
+  {
+   "answer": "Cisitalia",
+   "tier": 5
+  },
+  {
+   "answer": "Delage",
+   "tier": 5
+  },
+  {
+   "answer": "Delahaye",
+   "tier": 5
+  },
+  {
+   "answer": "Hotchkiss",
+   "tier": 5
+  },
+  {
+   "answer": "Venturi",
+   "tier": 5
+  },
+  {
+   "answer": "Ligier",
+   "tier": 5
+  },
+  {
+   "answer": "Aixam",
+   "tier": 5
+  },
+  {
+   "answer": "Pegaso",
+   "tier": 5
+  },
+  {
+   "answer": "Horch",
+   "tier": 5
+  },
+  {
+   "answer": "ARO",
+   "tier": 5
+  },
+  {
+   "answer": "ZAZ",
+   "aliases": [
+    "Zaporozhets"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "FSO",
+   "tier": 5
+  },
+  {
+   "answer": "Polski Fiat",
+   "tier": 5
+  },
+  {
+   "answer": "Singer",
+   "tier": 5
+  },
+  {
+   "answer": "Lanchester",
+   "tier": 5
+  },
+  {
+   "answer": "Armstrong Siddeley",
+   "tier": 5
+  },
+  {
+   "answer": "Jowett",
+   "tier": 5
+  },
+  {
+   "answer": "Allard",
+   "tier": 5
+  },
+  {
+   "answer": "Marcos",
+   "tier": 5
+  },
+  {
+   "answer": "Lister",
+   "tier": 5
+  },
+  {
+   "answer": "Vanden Plas",
+   "tier": 5
+  },
+  {
+   "answer": "Kaiser",
+   "tier": 5
+  },
+  {
+   "answer": "Crosley",
+   "tier": 5
+  },
+  {
+   "answer": "Hupmobile",
+   "tier": 5
+  },
+  {
+   "answer": "REO",
+   "tier": 5
+  },
+  {
+   "answer": "Bricklin",
+   "tier": 5
+  },
+  {
+   "answer": "Donkervoort",
+   "tier": 5
+  },
+  {
+   "answer": "Wiesmann",
+   "tier": 5
+  },
+  {
+   "answer": "Zenvo",
+   "tier": 5
+  },
+  {
+   "answer": "SSC",
+   "tier": 5
+  },
+  {
+   "answer": "Mitsuoka",
+   "tier": 5
+  },
+  {
+   "answer": "Roewe",
+   "tier": 5
+  },
+  {
+   "answer": "GAC",
+   "tier": 5
+  },
+  {
+   "answer": "JAC",
+   "tier": 5
+  },
+  {
+   "answer": "Maxus",
+   "tier": 5
+  },
+  {
+   "answer": "Ora",
+   "tier": 5
+  },
+  {
+   "answer": "Denza",
+   "tier": 5
+  },
+  {
+   "answer": "Jetour",
+   "tier": 5
+  },
+  {
+   "answer": "Iran Khodro",
+   "aliases": [
+    "IKCO"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Togg",
+   "tier": 5
+  },
+  {
+   "answer": "Invicta",
+   "tier": 5
+  },
+  {
+   "answer": "Lea-Francis",
+   "tier": 5
+  },
+  {
+   "answer": "Gordon-Keeble",
+   "tier": 5
+  },
+  {
+   "answer": "Bond",
+   "aliases": [
+    "Bond Cars"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Peel",
+   "aliases": [
+    "Peel Engineering"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Elva",
+   "tier": 5
+  },
+  {
+   "answer": "Berkeley",
+   "tier": 5
+  },
+  {
+   "answer": "Gilbern",
+   "tier": 5
+  },
+  {
+   "answer": "Westfield",
+   "tier": 5
+  },
+  {
+   "answer": "Radical",
+   "aliases": [
+    "Radical Sportscars"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ultima",
+   "tier": 5
+  },
+  {
+   "answer": "Ascari",
+   "tier": 5
+  },
+  {
+   "answer": "BAC",
+   "aliases": [
+    "Briggs Automotive Company"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gordon Murray Automotive",
+   "aliases": [
+    "GMA",
+    "Gordon Murray"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "David Brown Automotive",
+   "aliases": [
+    "David Brown"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sinclair",
+   "aliases": [
+    "Sinclair Vehicles"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wanderer",
+   "tier": 5
+  },
+  {
+   "answer": "Goggomobil",
+   "aliases": [
+    "Goggo",
+    "Go Go Mobile",
+    "Gogomobil",
+    "Goggo mobile"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Glas",
+   "aliases": [
+    "Hans Glas"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Heinkel",
+   "tier": 5
+  },
+  {
+   "answer": "Lloyd",
+   "tier": 5
+  },
+  {
+   "answer": "Adler",
+   "tier": 5
+  },
+  {
+   "answer": "Melkus",
+   "tier": 5
+  },
+  {
+   "answer": "Gumpert",
+   "tier": 5
+  },
+  {
+   "answer": "Apollo",
+   "aliases": [
+    "Apollo Automobil"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Artega",
+   "tier": 5
+  },
+  {
+   "answer": "Isdera",
+   "tier": 5
+  },
+  {
+   "answer": "Amphicar",
+   "tier": 5
+  },
+  {
+   "answer": "Salmson",
+   "tier": 5
+  },
+  {
+   "answer": "Amilcar",
+   "tier": 5
+  },
+  {
+   "answer": "Voisin",
+   "aliases": [
+    "Avions Voisin"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Darracq",
+   "tier": 5
+  },
+  {
+   "answer": "De Dion-Bouton",
+   "aliases": [
+    "De Dion"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lorraine-Dietrich",
+   "tier": 5
+  },
+  {
+   "answer": "Gordini",
+   "tier": 5
+  },
+  {
+   "answer": "Chatenet",
+   "tier": 5
+  },
+  {
+   "answer": "Microcar",
+   "tier": 5
+  },
+  {
+   "answer": "PGO",
+   "tier": 5
+  },
+  {
+   "answer": "ATS",
+   "tier": 5
+  },
+  {
+   "answer": "OSCA",
+   "tier": 5
+  },
+  {
+   "answer": "Siata",
+   "tier": 5
+  },
+  {
+   "answer": "Moretti",
+   "tier": 5
+  },
+  {
+   "answer": "Vignale",
+   "tier": 5
+  },
+  {
+   "answer": "Ghia",
+   "tier": 5
+  },
+  {
+   "answer": "Bertone",
+   "tier": 5
+  },
+  {
+   "answer": "Zagato",
+   "tier": 5
+  },
+  {
+   "answer": "Mazzanti",
+   "tier": 5
+  },
+  {
+   "answer": "Itala",
+   "tier": 5
+  },
+  {
+   "answer": "Ceirano",
+   "tier": 5
+  },
+  {
+   "answer": "Diatto",
+   "tier": 5
+  },
+  {
+   "answer": "Stanguellini",
+   "tier": 5
+  },
+  {
+   "answer": "DR Automobiles",
+   "aliases": [
+    "DR"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bianchi",
+   "tier": 5
+  },
+  {
+   "answer": "GTA Spano",
+   "aliases": [
+    "Spania GTA"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Santana",
+   "aliases": [
+    "Santana Motor"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ebro",
+   "tier": 5
+  },
+  {
+   "answer": "Biscúter",
+   "tier": 5
+  },
+  {
+   "answer": "Lightyear",
+   "tier": 5
+  },
+  {
+   "answer": "Minerva",
+   "tier": 5
+  },
+  {
+   "answer": "Sbarro",
+   "tier": 5
+  },
+  {
+   "answer": "Monteverdi",
+   "tier": 5
+  },
+  {
+   "answer": "Microlino",
+   "aliases": [
+    "Micro Mobility"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Piëch",
+   "aliases": [
+    "Piech Automotive"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Think",
+   "aliases": [
+    "TH!NK",
+    "Think Global"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Praga",
+   "tier": 5
+  },
+  {
+   "answer": "Aero",
+   "tier": 5
+  },
+  {
+   "answer": "Velorex",
+   "tier": 5
+  },
+  {
+   "answer": "Laurin & Klement",
+   "tier": 5
+  },
+  {
+   "answer": "FSM",
+   "tier": 5
+  },
+  {
+   "answer": "Arrinera",
+   "tier": 5
+  },
+  {
+   "answer": "Izera",
+   "tier": 5
+  },
+  {
+   "answer": "IZh",
+   "tier": 5
+  },
+  {
+   "answer": "TagAZ",
+   "tier": 5
+  },
+  {
+   "answer": "Marussia",
+   "tier": 5
+  },
+  {
+   "answer": "LuAZ",
+   "tier": 5
+  },
+  {
+   "answer": "Bogdan",
+   "tier": 5
+  },
+  {
+   "answer": "Oltcit",
+   "tier": 5
+  },
+  {
+   "answer": "Anadol",
+   "tier": 5
+  },
+  {
+   "answer": "Tofaş",
+   "tier": 5
+  },
+  {
+   "answer": "Saipa",
+   "tier": 5
+  },
+  {
+   "answer": "Premier",
+   "aliases": [
+    "Premier Automobiles"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Force Motors",
+   "tier": 5
+  },
+  {
+   "answer": "Reva",
+   "aliases": [
+    "G-Wiz",
+    "Reva G-Wiz"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "said": [
+      "G-Wiz"
+     ],
+     "line": "The G-Wiz is a model. The maker was Reva, which the deep will accept on your behalf. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Bajaj",
+   "tier": 5
+  },
+  {
+   "answer": "Aiways",
+   "tier": 5
+  },
+  {
+   "answer": "Neta",
+   "aliases": [
+    "Hozon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Avatr",
+   "tier": 5
+  },
+  {
+   "answer": "Aito",
+   "tier": 5
+  },
+  {
+   "answer": "Seres",
+   "tier": 5
+  },
+  {
+   "answer": "Deepal",
+   "tier": 5
+  },
+  {
+   "answer": "Voyah",
+   "tier": 5
+  },
+  {
+   "answer": "Wey",
+   "tier": 5
+  },
+  {
+   "answer": "Baojun",
+   "tier": 5
+  },
+  {
+   "answer": "BAIC",
+   "tier": 5
+  },
+  {
+   "answer": "Arcfox",
+   "tier": 5
+  },
+  {
+   "answer": "Brilliance",
+   "tier": 5
+  },
+  {
+   "answer": "Lifan",
+   "tier": 5
+  },
+  {
+   "answer": "Zotye",
+   "tier": 5
+  },
+  {
+   "answer": "Haima",
+   "tier": 5
+  },
+  {
+   "answer": "FAW",
+   "tier": 5
+  },
+  {
+   "answer": "Bestune",
+   "tier": 5
+  },
+  {
+   "answer": "Exeed",
+   "tier": 5
+  },
+  {
+   "answer": "Yangwang",
+   "tier": 5
+  },
+  {
+   "answer": "IM Motors",
+   "tier": 5
+  },
+  {
+   "answer": "HiPhi",
+   "tier": 5
+  },
+  {
+   "answer": "Soueast",
+   "tier": 5
+  },
+  {
+   "answer": "Trumpchi",
+   "tier": 5
+  },
+  {
+   "answer": "Aion",
+   "aliases": [
+    "GAC Aion"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Luxeed",
+   "tier": 5
+  },
+  {
+   "answer": "Onvo",
+   "tier": 5
+  },
+  {
+   "answer": "Qoros",
+   "tier": 5
+  },
+  {
+   "answer": "Venucia",
+   "tier": 5
+  },
+  {
+   "answer": "Landwind",
+   "tier": 5
+  },
+  {
+   "answer": "Xiali",
+   "tier": 5
+  },
+  {
+   "answer": "Jiangling",
+   "aliases": [
+    "JMC"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Prince",
+   "aliases": [
+    "Prince Motor Company"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hino",
+   "tier": 5
+  },
+  {
+   "answer": "Autozam",
+   "tier": 5
+  },
+  {
+   "answer": "Toyopet",
+   "tier": 5
+  },
+  {
+   "answer": "Afeela",
+   "aliases": [
+    "Sony Honda Mobility"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Asia Motors",
+   "tier": 5
+  },
+  {
+   "answer": "Bufori",
+   "tier": 5
+  },
+  {
+   "answer": "Luxgen",
+   "tier": 5
+  },
+  {
+   "answer": "Bolwell",
+   "tier": 5
+  },
+  {
+   "answer": "Elfin",
+   "tier": 5
+  },
+  {
+   "answer": "Trekka",
+   "tier": 5
+  },
+  {
+   "answer": "Birkin",
+   "tier": 5
+  },
+  {
+   "answer": "Gurgel",
+   "tier": 5
+  },
+  {
+   "answer": "Troller",
+   "tier": 5
+  },
+  {
+   "answer": "Mastretta",
+   "tier": 5
+  },
+  {
+   "answer": "Laraki",
+   "tier": 5
+  },
+  {
+   "answer": "W Motors",
+   "tier": 5
+  },
+  {
+   "answer": "Czinger",
+   "tier": 5
+  },
+  {
+   "answer": "Glickenhaus",
+   "aliases": [
+    "Scuderia Cameron Glickenhaus",
+    "SCG"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Panoz",
+   "tier": 5
+  },
+  {
+   "answer": "Mosler",
+   "tier": 5
+  },
+  {
+   "answer": "Rossion",
+   "tier": 5
+  },
+  {
+   "answer": "Canoo",
+   "tier": 5
+  },
+  {
+   "answer": "Faraday Future",
+   "tier": 5
+  },
+  {
+   "answer": "Aptera",
+   "tier": 5
+  },
+  {
+   "answer": "Bollinger",
+   "tier": 5
+  },
+  {
+   "answer": "Drako",
+   "tier": 5
+  },
+  {
+   "answer": "Rezvani",
+   "tier": 5
+  },
+  {
+   "answer": "Frazer",
+   "aliases": [
+    "Kaiser-Frazer"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Graham-Paige",
+   "aliases": [
+    "Graham"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Essex",
+   "tier": 5
+  },
+  {
+   "answer": "Terraplane",
+   "tier": 5
+  },
+  {
+   "answer": "Marmon",
+   "tier": 5
+  },
+  {
+   "answer": "Franklin",
+   "tier": 5
+  },
+  {
+   "answer": "Peerless",
+   "tier": 5
+  },
+  {
+   "answer": "Locomobile",
+   "tier": 5
+  },
+  {
+   "answer": "Stanley",
+   "aliases": [
+    "Stanley Steamer"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cunningham",
+   "tier": 5
+  },
+  {
+   "answer": "Chalmers",
+   "tier": 5
+  },
+  {
+   "answer": "Maxwell",
+   "tier": 5
+  },
+  {
+   "answer": "Durant",
+   "tier": 5
+  },
+  {
+   "answer": "Oakland",
+   "tier": 5
+  },
+  {
+   "answer": "Whippet",
+   "tier": 5
+  },
+  {
+   "answer": "Winton",
+   "tier": 5
+  },
+  {
+   "answer": "Muntz",
+   "tier": 5
+  },
+  {
+   "answer": "Avanti",
+   "tier": 5
+  },
+  {
+   "answer": "Excalibur",
+   "tier": 5
+  },
+  {
+   "answer": "Foton",
+   "aliases": [
+    "Foton Motor"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "FPV",
+   "aliases": [
+    "Ford Performance Vehicles"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lightburn",
+   "aliases": [
+    "Lightburn Zeta"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hartnett",
+   "tier": 5
+  },
+  {
+   "answer": "Australian Six",
+   "aliases": [
+    "Aussie Six"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Purvis",
+   "aliases": [
+    "Purvis Eureka"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Giocattolo",
+   "tier": 5
+  },
+  {
+   "answer": "Nota",
+   "aliases": [
+    "Nota Sports and Racing Cars"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Devaux",
+   "aliases": [
+    "Devaux Cars"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Joss",
+   "aliases": [
+    "Joss Developments"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Buckle",
+   "aliases": [
+    "Buckle Motors"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ascort",
+   "tier": 5
+  },
+  {
+   "answer": "Tarrant",
+   "aliases": [
+    "Tarrant Motor"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tank",
+   "aliases": [
+    "GWM Tank"
+   ],
+   "tier": 5,
+   "lore": "Great Wall's off-road brand, sold in Australia since 2023."
+  },
+  {
+   "answer": "Valiant",
+   "tier": 5,
+   "lore": "A make of its own in Canada, and for one year in America. Australia built it for twenty."
+  },
+  {
+   "answer": "Moke",
+   "aliases": [
+    "Moke International"
+   ],
+   "tier": 5,
+   "lore": "Born as the Mini Moke, and now a make of its own."
+  },
+  {
+   "answer": "Cooper",
+   "aliases": [
+    "Cooper Car Company"
+   ],
+   "tier": 5,
+   "lore": "The racing cars of Charles and John Cooper, before the name went on a Mini."
+  },
+  {
+   "answer": "KTM",
+   "tier": 5,
+   "lore": "Motorbikes, mostly. But the X-Bow has four wheels and a number plate."
+  },
+  {
+   "answer": "LEVC",
+   "aliases": [
+    "London EV Company",
+    "London Electric Vehicle Company",
+    "London Taxi Company",
+    "London Taxis International",
+    "LTI",
+    "Carbodies"
+   ],
+   "tier": 5,
+   "lore": "The maker of London's black cabs, under its newest name."
+  },
+  {
+   "answer": "NEVS",
+   "aliases": [
+    "National Electric Vehicle Sweden"
+   ],
+   "tier": 5,
+   "lore": "What was left of Saab, bought to build electric cars."
+  },
+  {
+   "answer": "Steyr",
+   "aliases": [
+    "Steyr-Puch",
+    "Steyr-Daimler-Puch",
+    "Puch"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Efini",
+   "aliases": [
+    "Mazda Efini",
+    "Anfini"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Skywell",
+   "aliases": [
+    "Skyworth"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Southern Cross",
+   "tier": 5,
+   "lore": "Built in Sydney in the early 1930s. Kingsford Smith put his name to it."
+  },
+  {
+   "answer": "Ilinga",
+   "tier": 5
+  },
+  {
+   "answer": "Birchfield",
+   "tier": 5
+  },
+  {
+   "answer": "PRB",
+   "tier": 5
+  },
+  {
+   "answer": "Alpha Sports",
+   "tier": 5
+  },
+  {
+   "answer": "Kaditcha",
+   "tier": 5
+  },
+  {
+   "answer": "Isotta Fraschini",
+   "aliases": [
+    "Isotta"
+   ],
+   "tier": 6,
+   "lore": "Italian luxury cars of the 1920s. In Sunset Boulevard, the faded star Norma Desmond is driven in one."
+  },
+  {
+   "answer": "Facel Vega",
+   "aliases": [
+    "Facel"
+   ],
+   "tier": 6,
+   "lore": "French grand tourers of the 1950s and 1960s. Albert Camus was killed as a passenger in one in 1960."
+  },
+  {
+   "answer": "Hispano-Suiza",
+   "tier": 6,
+   "lore": "Its cars wore a flying stork, borrowed from a French fighter squadron of the First World War."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Mustang",
+   "aliases": [
+    "Corvette",
+    "Beetle",
+    "Golf",
+    "Civic",
+    "Corolla",
+    "Model T",
+    "Model S",
+    "Prius",
+    "Camaro",
+    "Fiesta",
+    "Focus",
+    "Escort",
+    "Cortina",
+    "Capri",
+    "Mondeo",
+    "Astra",
+    "Corsa",
+    "Clio",
+    "Polo",
+    "Panda",
+    "Punto",
+    "Twingo",
+    "Micra",
+    "Qashqai",
+    "Land Cruiser",
+    "Hilux",
+    "F-150",
+    "Charger",
+    "Challenger",
+    "Wrangler",
+    "Thunderbird",
+    "Countach",
+    "Diablo",
+    "Aventador",
+    "Veyron",
+    "Chiron",
+    "Enzo",
+    "Testarossa",
+    "Passat",
+    "Jetta",
+    "Cayenne",
+    "Countryman",
+    "Model 3",
+    "Model Y",
+    "Model X",
+    "Cybertruck",
+    "Accord",
+    "Camry",
+    "Altima",
+    "Sentra",
+    "Leaf",
+    "Skyline",
+    "GT-R",
+    "Supra",
+    "RAV4",
+    "CR-V",
+    "Outback",
+    "Impreza",
+    "Lancer",
+    "Miata",
+    "MX-5",
+    "Boxster",
+    "Cayman",
+    "Macan",
+    "Defender",
+    "Discovery",
+    "Evoque",
+    "Silverado",
+    "Tahoe",
+    "Suburban",
+    "Escalade",
+    "Navigator",
+    "Explorer",
+    "Bronco",
+    "Ranger",
+    "Transit",
+    "Kuga",
+    "Zafira",
+    "Insignia",
+    "Vectra",
+    "Cavalier",
+    "Megane",
+    "Scenic",
+    "Laguna",
+    "2CV",
+    "Octavia",
+    "Fabia",
+    "Ibiza",
+    "Juke",
+    "Almera",
+    "Yaris",
+    "Aygo",
+    "Celica",
+    "Tundra",
+    "Tacoma",
+    "Odyssey",
+    "Jazz",
+    "Prelude",
+    "NSX",
+    "E-Type",
+    "F-Type",
+    "Huracan",
+    "Urus",
+    "Gallardo",
+    "Murcielago",
+    "Miura",
+    "LaFerrari",
+    "F40",
+    "GT40",
+    "DB5",
+    "Vantage",
+    "Phantom",
+    "Silver Ghost",
+    "Bentayga",
+    "Viper",
+    "Durango",
+    "Cherokee",
+    "Impala",
+    "Malibu",
+    "Bel Air",
+    "El Camino",
+    "Firebird",
+    "Trans Am",
+    "Spitfire",
+    "Allegro",
+    "Anglia",
+    "Esprit",
+    "Elise",
+    "Cobra",
+    "Commodore",
+    "Falcon",
+    "Kingswood",
+    "Monaro",
+    "Torana",
+    "Kombi",
+    "Barina",
+    "Cruze",
+    "Territory",
+    "Triton",
+    "Navara",
+    "Patrol",
+    "Pajero",
+    "Magna",
+    "Swift",
+    "Jimny",
+    "WRX",
+    "Forester",
+    "Kluger",
+    "Prado",
+    "Tarago",
+    "CX-5",
+    "RX-7",
+    "Silvia",
+    "Pulsar",
+    "X-Trail",
+    "i30",
+    "Tucson",
+    "Santa Fe",
+    "Sportage",
+    "Cerato",
+    "Rio",
+    "Carnival",
+    "Stinger",
+    "Captiva",
+    "Colorado",
+    "D-Max",
+    "BT-50",
+    "Amarok",
+    "Maloo",
+    "Statesman",
+    "Caprice",
+    "Camira",
+    "Fairlane",
+    "Fairmont",
+    "Festiva",
+    "Hiace",
+    "Brumby",
+    "Tiguan",
+    "Outlander",
+    "Liberty",
+    "MU-X",
+    "Sorento",
+    "911",
+    "Ghost",
+    "Sandman",
+    "P76",
+    "Gemini",
+    "Bluebird",
+    "Corona",
+    "Crown",
+    "Cressida",
+    "MR2",
+    "Troopy",
+    "Troop Carrier",
+    "LTD",
+    "GTS",
+    "GT-HO",
+    "Falcon GT",
+    "XY GT",
+    "XY Falcon",
+    "A9X",
+    "Brock Commodore",
+    "Kingswood ute",
+    "Landcruiser ute",
+    "Vanguard",
+    "Everest",
+    "Escape",
+    "Seltos",
+    "Picanto",
+    "HR-V",
+    "Pathfinder",
+    "Dualis",
+    "ASX",
+    "Mirage",
+    "XV",
+    "Crosstrek",
+    "BRZ",
+    "Touareg",
+    "Transporter",
+    "Taycan",
+    "Carrera",
+    "GTO",
+    "Aurion",
+    "Fortuner",
+    "Baleno",
+    "Ignis",
+    "Compass",
+    "Gladiator",
+    "Integra",
+    "Koleos",
+    "Jolion"
+   ],
+   "reason": "A model, not a make of car."
+  },
+  {
+   "answer": "General Motors",
+   "aliases": [
+    "GM",
+    "Stellantis",
+    "Volkswagen Group",
+    "Hyundai Motor Group",
+    "Jaguar Land Rover",
+    "JLR",
+    "British Leyland",
+    "Fiat Chrysler",
+    "FCA",
+    "Fiat Chrysler Automobiles",
+    "Groupe PSA",
+    "PSA Group",
+    "Renault-Nissan Alliance",
+    "British Motor Corporation",
+    "Rootes Group",
+    "SAIC",
+    "Daimler AG",
+    "Mercedes-Benz Group",
+    "Geely Holding",
+    "BMC",
+    "Rootes",
+    "PSA",
+    "VAG",
+    "VW Group",
+    "BMW Group"
+   ],
+   "reason": "A carmaking group, not a make. Name one of its brands."
+  },
+  {
+   "answer": "Harley-Davidson",
+   "aliases": [
+    "Ducati",
+    "Yamaha",
+    "Kawasaki",
+    "Royal Enfield",
+    "Indian",
+    "Norton",
+    "Vespa",
+    "Aprilia",
+    "MV Agusta",
+    "Moto Guzzi",
+    "Husqvarna",
+    "Buell",
+    "Harley"
+   ],
+   "reason": "Motorcycles, not cars."
+  },
+  {
+   "answer": "Scania",
+   "aliases": [
+    "MAN",
+    "Iveco",
+    "Kenworth",
+    "Peterbilt",
+    "Mack",
+    "Freightliner",
+    "KamAZ",
+    "Fuso",
+    "UD Trucks",
+    "Western Star"
+   ],
+   "reason": "Trucks and buses, not cars."
+  },
+  {
+   "answer": "Caterpillar",
+   "aliases": [
+    "JCB",
+    "John Deere",
+    "Komatsu",
+    "Kubota",
+    "Massey Ferguson",
+    "New Holland",
+    "Bobcat"
+   ],
+   "reason": "Diggers and bulldozers, not cars."
+  },
+  {
+   "answer": "Michelin",
+   "aliases": [
+    "Pirelli",
+    "Goodyear",
+    "Bridgestone",
+    "Dunlop"
+   ],
+   "reason": "Tyres, not cars."
+  },
+  {
+   "answer": "Herbie",
+   "aliases": [
+    "KITT",
+    "Christine",
+    "General Lee",
+    "Batmobile",
+    "Lightning McQueen",
+    "Chitty Chitty Bang Bang",
+    "Ecto-1",
+    "Bumblebee",
+    "Mystery Machine",
+    "Bluesmobile",
+    "Greased Lightning",
+    "Mach 5"
+   ],
+   "reason": "A famous car, not a make. Name the maker."
+  },
+  {
+   "answer": "Ute",
+   "aliases": [
+    "Utes",
+    "SUV",
+    "Hatchback",
+    "Hatch",
+    "Station wagon",
+    "Wagon",
+    "4WD",
+    "Four-wheel drive",
+    "4x4",
+    "Van",
+    "Car",
+    "Truck",
+    "Coupe",
+    "Convertible",
+    "People mover",
+    "Electric car",
+    "Limousine",
+    "Sports car",
+    "Race car",
+    "Racing car",
+    "Hot rod",
+    "Minivan",
+    "Pickup",
+    "Pickup truck",
+    "Campervan",
+    "Motorhome",
+    "Bus",
+    "Motorbike",
+    "Motorcycle"
+   ],
+   "reason": "A kind of car, not a make. Who built it?"
+  },
+  {
+   "answer": "Boeing",
+   "aliases": [
+    "Cessna",
+    "Lockheed Martin",
+    "Qantas"
+   ],
+   "reason": "Aircraft, not cars."
+  },
+  {
+   "answer": "Castrol",
+   "aliases": [
+    "BP",
+    "Mobil",
+    "Caltex",
+    "Ampol",
+    "Valvoline",
+    "Penrite"
+   ],
+   "reason": "Fuel and oil, not cars."
+  },
+  {
+   "answer": "Hot Wheels",
+   "aliases": [
+    "Matchbox",
+    "Scalextric",
+    "Tamiya",
+    "Micro Machines"
+   ],
+   "reason": "Toy cars. The deep wants the full-size kind."
+  }
+ ],
+ "section": "Starters"
+}

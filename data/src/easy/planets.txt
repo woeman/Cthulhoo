@@ -1,0 +1,69 @@
+id: planets
+text: Name a planet.
+category: science
+flavor: Eight worlds circle one small fire. The dark between them is not as empty as you were told.
+rules: Any planet or dwarf planet of our solar system, or a named planet of another star. Planets from fiction, moons and stars don't count.
+---
+1 Earth | The Earth | Terra | Tellus | Gaia | World | Blue Planet | Home | Planet Earth | Erth
+1 Mars | Red Planet | The Red Planet | Marz
+1 Jupiter | Jove | Jupitor | Juipter | Jupter
+1 Saturn | Saturnus | Satern | Saturne | Ringed Planet
+2 Venus | Morning Star | Evening Star | Venis | Venice
+2 Mercury | Mercurius | Mercery | Murcury
+2 Neptune | Neptun | Neptunus | Neptoon
+2 Uranus | Ouranos | Urectum | Uranis | Georgium Sidus | Herschel
+2* Pluto | Plouton
+3 Ceres
+3 Eris | Xena
+4 Makemake | Maki Maki | Make Make
+4 Haumea
+4 Planet Nine | Planet 9 | Planet X | Ninth Planet | Nibiru
+5 Sedna
+5 Quaoar
+5 Gonggong
+5 Orcus
+5 Salacia
+5 Varuna
+5 Ixion
+5 Vesta
+5 Pallas
+5 Hygiea
+5 Chiron
+5 Vulcan :: A planet once thought to orbit inside Mercury, to explain a wobble in its path. Einstein's relativity explained the wobble instead.
+5 Theia
+5 Phaeton | Phaethon
+5 Tyche
+5 Proxima Centauri b | Proxima b | Proxima Centauri B planet
+5 51 Pegasi b | Dimidium | Bellerophon | 51 Peg b
+5 Kepler-452b | Kepler 452b | Earth 2.0
+5 Kepler-22b | Kepler 22b
+5 Kepler-186f | Kepler 186f
+5 Kepler-16b | Kepler 16b
+5+ TRAPPIST-1e | Trappist 1e | TRAPPIST-1d | TRAPPIST-1f | TRAPPIST-1b | TRAPPIST-1c | TRAPPIST-1g | TRAPPIST-1h
+5 Gliese 581c | Gliese 581 c | Gliese 581g | Gliese 581d | Zarmina
+5 HD 209458 b | Osiris
+5 HD 189733 b
+5 55 Cancri e | Janssen
+5 WASP-12b | WASP 12b
+5 WASP-39b | Bocaprins
+5 K2-18b | K2 18b
+5 TOI-700 d | TOI 700 d
+5 LHS 1140 b
+5 Tau Ceti e | Tau Ceti f
+5 Fomalhaut b | Dagon
+5 Beta Pictoris b
+5 Poltergeist | PSR B1257+12 c | Phobetor | Draugr
+5 Methuselah | PSR B1620-26 b :: About 12.7 billion years old, nearly three times the age of Earth. It circles a pulsar and a white dwarf.
+5+ Arion | Smertrios | Galileo | Brahe | Lipperhey | Harriot | Spe | Arber | Hypatia | Quijote | Dulcinea | Rocinante | Sancho | Saffar | Samh | Majriti | Taphao Thong | Taphao Kaew | Aegir | Amateru | Fortitudo | Thestias | Tadmor | Meztli
+5 Ross 128 b
+5 Barnard's Star b | Barnard b
+5 Epsilon Eridani b
+5 Varda | 2003 AZ84 | 2002 MS4 | Gǃkúnǁʼhòmdímà | 2007 OR10
+6 Farfarout | 2018 AG37 | Farout | 2018 VG18 :: The most distant known body in the solar system when found, about 132 times as far from the Sun as Earth is.
+6 The Goblin | Goblin | 2015 TG387 | Leleakuhonua :: A small icy world found near Halloween 2015. Its orbit takes about 40,000 years and hints at something large and unseen beyond.
+x Planet | Planets | Dwarf planet | Exoplanet | Gas giant :: Which one? The deep wants a name.
+x Sun | The Sun | Sol | Sirius | North Star | Polaris | Alpha Centauri | Star :: A star, not a planet.
+x Moon | The Moon | Luna | Titan | Europa | Ganymede | Io | Callisto | Triton | Enceladus | Phobos | Deimos | Charon :: A moon, not a planet.
+x Krypton | Tatooine | Arrakis | Dune | Pandora | Gallifrey | Alderaan | Hoth | Endor | Naboo | Cybertron | Namek | Coruscant | Mustafar :: A world of fiction. The deep wants a real one.
+x Milky Way | Andromeda | Galaxy | Halley's Comet | Comet | Asteroid | Asteroid belt | Black hole :: Not a planet.
+- Goofy | Mickey | Minerva | Apollo | Zeus | Jupiter's | Mar | Sat

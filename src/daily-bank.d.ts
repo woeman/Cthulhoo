@@ -11,4 +11,8 @@ declare module 'virtual:daily-bank' {
   export const riddleFiles: unknown[];
   /** Every question whole, by id, when the build could publish no files; null otherwise. */
   export const bundled: Record<string, unknown> | null;
+  /** data/difficulty.json's labels: { id: "easy" | "hard" }, unlisted = medium. */
+  export const difficulty: Record<string, unknown>;
+  /** Ids asked only in Easy mode: never in the Classic plan. */
+  export const easyOnly: unknown[];
 }

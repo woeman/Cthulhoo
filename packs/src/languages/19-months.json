@@ -1,0 +1,808 @@
+{
+ "id": "languages-months",
+ "text": "Name a month of the year.",
+ "category": "language",
+ "flavor": "Twelve months, counted by Romans who ran out of names at the seventh and never went back.",
+ "rules": "Any of the twelve months in English, or a month of another calendar, such as the Islamic, Hebrew or French Revolutionary ones. Abbreviations are fine.",
+ "answers": [
+  {
+   "answer": "December",
+   "aliases": [
+    "Dec",
+    "Decemeber",
+    "Desember",
+    "Décembre",
+    "Diciembre",
+    "Dezember",
+    "Dicembre"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "January",
+   "aliases": [
+    "Jan",
+    "Janurary",
+    "Januray",
+    "Janury",
+    "Janvier",
+    "Enero",
+    "Januar",
+    "Gennaio",
+    "Janeiro"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "July",
+   "aliases": [
+    "Jul",
+    "Juli",
+    "Juillet",
+    "Julio",
+    "Luglio",
+    "Julho",
+    "Quintilis"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "June",
+   "aliases": [
+    "Jun",
+    "Juni",
+    "Juin",
+    "Junio",
+    "Giugno",
+    "Junho"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "August",
+   "aliases": [
+    "Aug",
+    "Agust",
+    "Août",
+    "Agosto",
+    "Sextilis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "March",
+   "aliases": [
+    "Mar",
+    "Mars",
+    "Marzo",
+    "März",
+    "Março"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "May",
+   "aliases": [
+    "Mai",
+    "Mayo",
+    "Maggio",
+    "Maio"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "April",
+   "aliases": [
+    "Apr",
+    "Aprl",
+    "Avril",
+    "Abril",
+    "Aprile"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "October",
+   "aliases": [
+    "Oct",
+    "Octobre",
+    "Octubre",
+    "Oktober",
+    "Ottobre",
+    "Outubro",
+    "Ocotber"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "February",
+   "aliases": [
+    "Feb",
+    "Febuary",
+    "Feburary",
+    "Febrary",
+    "Février",
+    "Febrero",
+    "Februar",
+    "Febbraio",
+    "Fevereiro"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "September",
+   "aliases": [
+    "Sep",
+    "Sept",
+    "Setember",
+    "Septembre",
+    "Septiembre",
+    "Settembre",
+    "Setembro"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "November",
+   "aliases": [
+    "Nov",
+    "Novembre",
+    "Noviembre",
+    "Novembro",
+    "Movember"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ramadan",
+   "aliases": [
+    "Ramadhan",
+    "Ramazan",
+    "Ramzan"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Muharram",
+   "tier": 5
+  },
+  {
+   "answer": "Safar",
+   "tier": 5
+  },
+  {
+   "answer": "Rabi al-Awwal",
+   "aliases": [
+    "Rabi I",
+    "Rabi al-Awal"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rabi al-Thani",
+   "aliases": [
+    "Rabi II",
+    "Rabi al-Akhir"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jumada al-Awwal",
+   "aliases": [
+    "Jumada I",
+    "Jumada al-Ula"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jumada al-Thani",
+   "aliases": [
+    "Jumada II",
+    "Jumada al-Akhirah"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rajab",
+   "tier": 5
+  },
+  {
+   "answer": "Shaban",
+   "aliases": [
+    "Shaaban"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shawwal",
+   "tier": 5
+  },
+  {
+   "answer": "Dhu al-Qadah",
+   "aliases": [
+    "Dhu al-Qi'dah",
+    "Dhul Qadah",
+    "Zulkaedah"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dhu al-Hijjah",
+   "aliases": [
+    "Dhul Hijjah",
+    "Zulhijjah",
+    "Dhu al-Hijja"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nisan",
+   "aliases": [
+    "Nissan"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Iyar",
+   "aliases": [
+    "Iyyar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sivan",
+   "tier": 5
+  },
+  {
+   "answer": "Tammuz",
+   "aliases": [
+    "Tamuz"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Av",
+   "aliases": [
+    "Ab",
+    "Menachem Av"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Elul",
+   "tier": 5
+  },
+  {
+   "answer": "Tishrei",
+   "aliases": [
+    "Tishri"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cheshvan",
+   "aliases": [
+    "Marcheshvan",
+    "Heshvan"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kislev",
+   "tier": 5
+  },
+  {
+   "answer": "Tevet",
+   "aliases": [
+    "Teves"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shevat",
+   "aliases": [
+    "Shvat"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Adar",
+   "aliases": [
+    "Adar I",
+    "Adar II",
+    "Adar Sheni"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vendémiaire",
+   "tier": 5
+  },
+  {
+   "answer": "Brumaire",
+   "tier": 5
+  },
+  {
+   "answer": "Frimaire",
+   "tier": 5
+  },
+  {
+   "answer": "Nivôse",
+   "tier": 5
+  },
+  {
+   "answer": "Pluviôse",
+   "tier": 5
+  },
+  {
+   "answer": "Ventôse",
+   "tier": 5
+  },
+  {
+   "answer": "Germinal",
+   "tier": 5
+  },
+  {
+   "answer": "Floréal",
+   "tier": 5
+  },
+  {
+   "answer": "Prairial",
+   "tier": 5
+  },
+  {
+   "answer": "Messidor",
+   "tier": 5
+  },
+  {
+   "answer": "Thermidor",
+   "tier": 5,
+   "lore": "The month of heat in the French Revolutionary calendar, mid July to mid August. Robespierre fell in it; the lobster dish is named after a play about it."
+  },
+  {
+   "answer": "Fructidor",
+   "tier": 5
+  },
+  {
+   "answer": "Chaitra",
+   "aliases": [
+    "Chait"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vaisakha",
+   "aliases": [
+    "Vaisakh",
+    "Baisakh",
+    "Vaishakha"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jyeshtha",
+   "aliases": [
+    "Jeth",
+    "Jyaistha"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ashadha",
+   "aliases": [
+    "Asadha",
+    "Ashadh"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shravana",
+   "aliases": [
+    "Shravan",
+    "Sawan",
+    "Sravana"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bhadrapada",
+   "aliases": [
+    "Bhadra",
+    "Bhado"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ashvin",
+   "aliases": [
+    "Ashwin",
+    "Asvina"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kartika",
+   "aliases": [
+    "Kartik"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Margashirsha",
+   "aliases": [
+    "Agrahayana",
+    "Aghan"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pausha",
+   "aliases": [
+    "Paush",
+    "Poush"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Magha",
+   "aliases": [
+    "Magh"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Phalguna",
+   "aliases": [
+    "Phalgun",
+    "Phagun"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Farvardin",
+   "tier": 5
+  },
+  {
+   "answer": "Ordibehesht",
+   "tier": 5
+  },
+  {
+   "answer": "Khordad",
+   "tier": 5
+  },
+  {
+   "answer": "Tir",
+   "tier": 5
+  },
+  {
+   "answer": "Mordad",
+   "tier": 5
+  },
+  {
+   "answer": "Shahrivar",
+   "tier": 5
+  },
+  {
+   "answer": "Mehr",
+   "tier": 5
+  },
+  {
+   "answer": "Aban",
+   "tier": 5
+  },
+  {
+   "answer": "Azar",
+   "tier": 5
+  },
+  {
+   "answer": "Dey",
+   "tier": 5
+  },
+  {
+   "answer": "Bahman",
+   "tier": 5
+  },
+  {
+   "answer": "Esfand",
+   "tier": 5
+  },
+  {
+   "answer": "Thoth",
+   "aliases": [
+    "Thout"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Paopi",
+   "aliases": [
+    "Phaophi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hathor",
+   "aliases": [
+    "Athyr"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Koiak",
+   "aliases": [
+    "Choiak"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tobi",
+   "aliases": [
+    "Tybi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Meshir",
+   "aliases": [
+    "Mechir"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Paremhat",
+   "aliases": [
+    "Phamenoth"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Paremoude",
+   "aliases": [
+    "Pharmouthi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pashons",
+   "aliases": [
+    "Pachon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Paoni",
+   "aliases": [
+    "Payni"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Epip",
+   "aliases": [
+    "Epiphi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mesori",
+   "tier": 5
+  },
+  {
+   "answer": "Hekatombaion",
+   "tier": 5
+  },
+  {
+   "answer": "Metageitnion",
+   "tier": 5
+  },
+  {
+   "answer": "Boedromion",
+   "tier": 5
+  },
+  {
+   "answer": "Pyanepsion",
+   "tier": 5
+  },
+  {
+   "answer": "Maimakterion",
+   "tier": 5
+  },
+  {
+   "answer": "Poseideon",
+   "tier": 5
+  },
+  {
+   "answer": "Gamelion",
+   "tier": 5
+  },
+  {
+   "answer": "Anthesterion",
+   "tier": 5
+  },
+  {
+   "answer": "Elaphebolion",
+   "tier": 5
+  },
+  {
+   "answer": "Mounichion",
+   "tier": 5
+  },
+  {
+   "answer": "Thargelion",
+   "tier": 5
+  },
+  {
+   "answer": "Skirophorion",
+   "tier": 5
+  },
+  {
+   "answer": "Yule",
+   "tier": 5
+  },
+  {
+   "answer": "Solmonath",
+   "tier": 5
+  },
+  {
+   "answer": "Hrethmonath",
+   "tier": 5
+  },
+  {
+   "answer": "Eosturmonath",
+   "tier": 5
+  },
+  {
+   "answer": "Thrimilce",
+   "tier": 5
+  },
+  {
+   "answer": "Litha",
+   "tier": 5
+  },
+  {
+   "answer": "Weodmonath",
+   "tier": 5
+  },
+  {
+   "answer": "Haligmonath",
+   "tier": 5
+  },
+  {
+   "answer": "Winterfylleth",
+   "tier": 5
+  },
+  {
+   "answer": "Blotmonath",
+   "tier": 5
+  },
+  {
+   "answer": "Meskerem",
+   "tier": 5
+  },
+  {
+   "answer": "Tikimt",
+   "tier": 5
+  },
+  {
+   "answer": "Hidar",
+   "tier": 5
+  },
+  {
+   "answer": "Tahsas",
+   "tier": 5
+  },
+  {
+   "answer": "Yekatit",
+   "tier": 5
+  },
+  {
+   "answer": "Megabit",
+   "tier": 5
+  },
+  {
+   "answer": "Miazia",
+   "tier": 5
+  },
+  {
+   "answer": "Ginbot",
+   "tier": 5
+  },
+  {
+   "answer": "Sene",
+   "tier": 5
+  },
+  {
+   "answer": "Hamle",
+   "tier": 5
+  },
+  {
+   "answer": "Nehase",
+   "tier": 5
+  },
+  {
+   "answer": "Pagume",
+   "tier": 5
+  },
+  {
+   "answer": "Mercedonius",
+   "aliases": [
+    "Intercalaris",
+    "Mercedinus"
+   ],
+   "tier": 6,
+   "lore": "A spare month the Romans slotted into February now and then to drag the calendar back in line. Priests abused it to extend allies' terms."
+  },
+  {
+   "answer": "Undecimber",
+   "aliases": [
+    "Undecember",
+    "Duodecimber"
+   ],
+   "tier": 6,
+   "lore": "A thirteenth month, real only in software and accounting calendars that need one more than twelve."
+  },
+  {
+   "answer": "Sol",
+   "tier": 6,
+   "lore": "The extra month between June and July in the 13-month International Fixed Calendar, which Kodak used inside the company until 1989."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Month",
+   "aliases": [
+    "Months",
+    "Year",
+    "Season",
+    "Week",
+    "Fortnight"
+   ],
+   "reason": "Which month? The deep wants a name."
+  },
+  {
+   "answer": "Summer",
+   "aliases": [
+    "Winter",
+    "Autumn",
+    "Spring",
+    "Fall"
+   ],
+   "reason": "A season, not a month."
+  },
+  {
+   "answer": "Monday",
+   "aliases": [
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday",
+    "Saturday",
+    "Sunday"
+   ],
+   "reason": "A day, not a month."
+  },
+  {
+   "answer": "Christmas",
+   "aliases": [
+    "Easter",
+    "Halloween",
+    "Lent",
+    "Advent"
+   ],
+   "reason": "A festival, not a month."
+  },
+  {
+   "answer": "Smarch",
+   "reason": "Lousy weather, but only in Springfield."
+  }
+ ],
+ "decoys": [
+  "Mayday",
+  "Marsh",
+  "Jane",
+  "Julie",
+  "Augustus",
+  "Octopus"
+ ],
+ "section": "Starters"
+}

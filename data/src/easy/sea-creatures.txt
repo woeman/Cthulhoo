@@ -1,0 +1,88 @@
+id: sea-creatures
+text: Name a creature that lives in the sea.
+category: nature
+flavor: Most of the sea has never been seen by anyone. Most of what lives there has never seen the sun.
+rules: Any animal that lives in the sea or the ocean, by its everyday name or its species. Seabirds that only feed there, and creatures of legend, don't count.
+pool: fish, sharks, whales-dolphins, cephalopods, crustaceans, deep-sea-creatures
+---
+1 Shark | Sharks | Great white | Great white shark | White shark | Hammerhead | Tiger shark | Bull shark
+1 Whale | Whales | Blue whale | Humpback | Humpback whale | Sperm whale
+1 Dolphin | Dolphins | Bottlenose dolphin | Porpoise
+1 Octopus | Octopuses | Octopi | Octopusses
+1 Fish | Fishes
+1 Jellyfish | Jelly fish | Jellies | Box jellyfish | Bluebottle | Portuguese man o' war | Man o' war | Stinger
+1 Crab | Crabs | Hermit crab | Mud crab | Blue swimmer | Carb
+2 Starfish | Sea star | Sea stars | Star fish
+2 Seal | Seals | Fur seal | Elephant seal | Leopard seal
+2 Sea lion | Sea lions
+2 Turtle | Sea turtle | Turtles | Green turtle | Leatherback | Loggerhead | Hawksbill
+2 Squid | Squids | Giant squid | Calamari
+2 Lobster | Lobsters | Crayfish | Rock lobster | Crays
+2 Prawn | Prawns | Shrimp | Shrimps
+2 Orca | Killer whale | Orcas
+2 Clownfish | Clown fish | Nemo | Anemonefish
+2 Stingray | Stingrays | Ray | Manta ray | Manta | Eagle ray
+2 Seahorse | Sea horse | Seahorses
+2 Eel | Eels | Moray | Moray eel
+2 Tuna | Bluefin tuna
+2 Salmon
+2 Coral | Corals
+2 Sea urchin | Urchin | Urchins | Sea egg
+2 Oyster | Oysters | Mussel | Mussels | Clam | Clams | Scallop | Scallops | Cockle | Pipi | Pipis
+2 Walrus | Walruses
+2 Narwhal | Narwhals
+2 Manatee | Dugong | Sea cow
+2 Sea anemone | Anemone | Anemones
+2 Barracuda
+2 Swordfish | Marlin | Sailfish
+2 Pufferfish | Puffer fish | Blowfish | Toadfish
+2 Sardine | Sardines | Anchovy | Anchovies | Pilchard
+2 Cod
+2 Snapper
+2 Barramundi | Barra
+3 Sea slug | Nudibranch | Sea hare
+3 Sea cucumber | Sea cucumbers | Beche-de-mer
+3 Cuttlefish | Cuttle fish
+3 Nautilus
+3 Krill
+3 Plankton | Zooplankton | Copepod
+3 Sea otter | Otter
+3 Sea snake | Sea snakes | Sea krait
+3 Sponge | Sponges | Sea sponge
+3 Barnacle | Barnacles
+3 Anglerfish | Angler fish | Angler
+3 Sunfish | Ocean sunfish | Mola
+3 Flounder | Flatfish | Sole | Plaice | Halibut | Turbot
+3 Mackerel | Herring
+3 Grouper | Groper
+3 Parrotfish | Parrot fish
+3 Lionfish | Lion fish
+3 Stonefish | Stone fish
+3 Blue-ringed octopus | Blue ringed octopus
+3 Whale shark
+3 Beluga | Beluga whale
+3 Minke whale | Fin whale | Right whale | Southern right whale | Grey whale | Bowhead
+3 Abalone | Paua
+3 Limpet | Limpets | Periwinkle | Whelk | Sea snail | Cowrie | Conch
+3 Sea dragon | Leafy sea dragon | Weedy sea dragon
+3 Flying fish
+3 Moon jelly | Lion's mane jellyfish | Irukandji
+4 Giant isopod
+4 Vampire squid
+4 Viperfish | Gulper eel | Dragonfish | Fangtooth
+4 Coelacanth
+4 Hagfish
+4 Oarfish
+4 Siphonophore
+4 Sea pen | Sea pens
+4 Sea lily | Feather star | Crinoid
+4 Tube worm | Tubeworm | Giant tube worm
+4 Mantis shrimp
+4 Horseshoe crab
+4 Basking shark | Megamouth shark | Goblin shark | Greenland shark
+5 Immortal jellyfish | Turritopsis :: A tiny jellyfish that can turn itself young again when hurt or starving, and begin its life over.
+6 Yeti crab :: A pale, hairy crab first found in 2005 at deep-sea vents. It grows bacteria on its bristly arms, and eats them.
+x Kraken | Mermaid | Leviathan | Loch Ness Monster | Nessie | Cthulhu | Sea serpent :: A creature of story. The deep wants one that is real, or at least proven.
+x Penguin | Seagull | Gull | Pelican | Albatross | Puffin :: A bird that feeds in the sea but lives on land and in the air.
+x Goldfish | Trout | Carp | Pike | Catfish | Platypus | Frog | Hippo | Hippopotamus :: That one lives in fresh water.
+x Sea | Ocean | Sea creature | Sea animal | Marine life :: Which one? The deep wants a name.

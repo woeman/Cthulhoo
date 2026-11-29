@@ -126,7 +126,8 @@ describe('collecting the bank', () => {
     } else {
       expect(bank.prompts.length).toBeGreaterThanOrEqual(7);
     }
-    expect(bank.byId.size).toBe(bank.prompts.length);
+    // The questions asked only in Easy mode are whole too, but never in the Classic plan.
+    expect(bank.byId.size).toBe(new Set([...bank.prompts, ...bank.easy].map((p) => p.id)).size);
   });
 });
 

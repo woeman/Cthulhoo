@@ -13,7 +13,7 @@ import '../styles/seance.css';
 import '../styles/classroom.css';
 import { dealTwo, loadOwnSets, ownPrompts, ownQueue } from '../game/ownsets';
 import { ownOfTopic } from '../game/topics';
-import type { PromptDef } from '../game/types';
+import type { PromptDef, PromptMeta } from '../game/types';
 import { ledgerId, listClassLogs, loadClassLog, saveClassLog, withLedger, type ClassLog } from '../party/class-log';
 import { ClassLink, clearClassPlace, loadClassPlace, openClass, peekClass, saveClassPlace, type ClassHandlers, type ClassHello, type ClassLinkLike, type ClassPeek, type ClassPlace, type ViewCause } from '../party/class-link';
 import { CLASS_MAX_SEATS, type ClassErrorCode, type ClassView } from '../party/class-types';
@@ -24,7 +24,7 @@ import { icon } from '../ui/art';
 import { h } from '../ui/dom';
 import { DiverAskScene, DiverEndScene, DiverLobbyScene, DiverRevealScene } from './classroom/diver';
 import { BAD_CLASS_SIGN, ClassCallingScene, ClassEntryScene, NO_CLASS_RELAY, type ClassEntryInit } from './classroom/entry';
-import { HostAskScene, HostEndScene, HostLobbyScene, HostRevealScene } from './classroom/host';
+import { HostAskScene, HostEndScene, HostLobbyScene, HostRevealScene, loadClassLevel } from './classroom/host';
 import { DiverLastScene, HostLastScene } from './classroom/last';
 import { PastClassesScene, ResultsScene } from './classroom/results';
 import { SetEditScene, SetsScene } from './classroom/sets';
@@ -657,11 +657,24 @@ class ClassScreen {
     const mine = ownQueue(ownPrompts(choice), a.asked);
     const rest = choice.filter((id) => !ownOfTopic(id));
     if (mine.length && !rest.length) return mine.slice(0, count);
+    const level = loadClassLevel();
+    const lv = this.env.level;
     const deep = async (n: number): Promise<PromptDef[]> => {
       if (n <= 0) return [];
-      if (!topics || !rest.length) return choosePrompts(this.env, this.env.avoid, key, a.sittings, this.env.today, n, a.asked);
-      const among = await topics.pool(rest);
-      return choosePrompts(this.env, this.env.avoid, key, a.sittings, this.env.today, n, a.asked, { among, topicOf: (p) => topics.topicOf(p), sameAs: (id) => topics.sameAs(id) });
+      const ticked = topics && rest.length ? await topics.pool(rest) : null;
+      const from = ticked && topics ? { topicOf: (p: Pick<PromptDef, 'id' | 'category'>) => topics.topicOf(p), sameAs: (id: string) => topics.sameAs(id) } : {};
+      if (level === 'mixed' || !lv) {
+        if (!ticked) return choosePrompts(this.env, this.env.avoid, key, a.sittings, this.env.today, n, a.asked);
+        return choosePrompts(this.env, this.env.avoid, key, a.sittings, this.env.today, n, a.asked, { among: ticked, ...from });
+      }
+      // Easy or Hard: questions of that level first, then medium ones if the topics run short.
+      const all: PromptMeta[] = ticked ?? (level === 'easy' ? [...(this.env.easy ?? []), ...this.env.prompts.filter((p) => lv(p.id) === 'medium')] : this.env.prompts);
+      const want = all.filter((p) => lv(p.id) === level);
+      const first = want.length ? await choosePrompts(this.env, this.env.avoid, key, a.sittings, this.env.today, Math.min(n, want.length), a.asked, { among: want, ...from }) : [];
+      if (first.length >= n) return first;
+      const mid = all.filter((p) => lv(p.id) === 'medium' && !first.some((q) => q.id === p.id));
+      const more = mid.length ? await choosePrompts(this.env, this.env.avoid, key, a.sittings, this.env.today, n - first.length, [...a.asked, ...first.map((q) => q.id)], { among: mid, ...from }) : [];
+      return [...first, ...more];
     };
     if (!mine.length) return deep(count);
     // Own sets ticked beside other topics: dealt in turn, the host's own leading.

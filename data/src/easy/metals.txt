@@ -1,0 +1,65 @@
+id: metals
+text: Name a metal.
+category: science
+flavor: Dug out of the dark and hammered into crowns. The dark notes each one it is owed.
+rules: Any metallic element, or any everyday mixture of metals such as steel or bronze. Chemical symbols alone don't count.
+pool: chemistry-alloys
+---
+1 Gold | Golden | Yellow gold | 24 carat gold | Aurum | Bullion | Gould
+1 Silver | Sterling silver | Argentum | Sliver | Siver
+1 Iron | Ferrum | Cast iron | Wrought iron | Pig iron | Irn | Ion
+1 Steel | Stainless steel | Carbon steel | Mild steel | Stainless | Galvanised steel | Tool steel | Damascus steel | Wootz | Steal | Corrugated iron | Colorbond | Galvanised iron | Galvo | Tin roof
+1 Copper | Cuprum | Coper | Cooper
+1 Aluminium | Aluminum | Alumium | Alfoil | Tinfoil | Tin foil | Ali | Alu | Aluminium foil | Alluminium | Aluminuim
+2 Bronze | Bronz | Gunmetal | Bell metal
+2 Tin | Stannum | Tinplate | Tin plate
+2 Lead | Plumbum | Led
+2 Brass | Bras
+2 Platinum | Platnum | Platinium | Platina
+2 Zinc | Zink | Spelter | Galvanising
+2 Titanium | Titanum | Titainium
+2 Mercury | Quicksilver | Hydrargyrum | Liquid silver | Mecury
+2 Nickel | Nickle | Nikel
+2 Uranium | Depleted uranium | Yellowcake | Uraniam
+2 Magnesium | Mag | Magnesuim
+2 Lithium | Lithum
+2 Sodium | Natrium
+2 Calcium | Calcuim
+2 Potassium | Kalium | Potasium
+3 Tungsten | Wolfram | Tungston
+3 Chromium | Chrome | Cromium
+3 Cobalt
+3 Plutonium
+3 Pewter
+3 Manganese
+3+ Rose gold | White gold | Electrum
+3 Radium
+3 Palladium
+3 Solder | Amalgam
+4 Rhodium
+4 Iridium
+4 Osmium
+4 Barium
+4 Bismuth
+4 Cadmium
+4 Vanadium
+4 Zirconium
+4 Molybdenum | Moly
+4 Caesium | Cesium
+4 Beryllium
+4 Gallium
+4 Strontium
+4 Thorium
+4 Polonium
+4 Neodymium
+4+ Arsenic | Antimony | Silicon | Germanium | Tellurium | Boron
+5+ Scandium | Yttrium | Niobium | Technetium | Ruthenium | Indium | Hafnium | Tantalum | Rhenium | Thallium | Rubidium | Francium | Lanthanum | Cerium | Praseodymium | Promethium | Samarium | Europium | Gadolinium | Terbium | Dysprosium | Holmium | Erbium | Thulium | Ytterbium | Lutetium | Actinium | Protactinium | Neptunium | Americium | Curium | Berkelium | Californium | Einsteinium | Fermium | Mendelevium | Nobelium | Lawrencium | Rutherfordium | Dubnium | Seaborgium | Bohrium | Hassium | Meitnerium | Darmstadtium | Roentgenium | Copernicium | Nihonium | Flerovium | Moscovium | Livermorium | Rare earth | Rare earths | Lanthanide | Actinide | Alkali metal | Transition metal | Precious metal | Heavy metal | Base metal
+6 Ununennium | Element 119 | Eka-francium :: Not yet made. Laboratories in Japan and Russia have been firing atoms at each other for years trying to create a single atom of it.
+6 Galinstan :: An alloy of gallium, indium and tin that stays liquid at room temperature. It replaced mercury in thermometers.
+6 Nordic gold :: The alloy of the 10, 20 and 50 cent euro coins. It contains no gold at all: it is mostly copper, with aluminium, zinc and tin.
+x Adamantium | Vibranium | Mithril | Unobtainium | Kryptonite | Orichalcum | Valyrian steel | Beskar | Mythril :: A metal of fiction. The deep wants one you could dig up.
+x Metal | Metals | Alloy | Alloys | Scrap metal | Ore | Element | Mineral | Metallic | Shiny | Hard | Mine | Mining :: Which metal? The deep wants a name.
+x Wood | Plastic | Glass | Stone | Rock | Diamond | Carbon | Coal | Oxygen | Hydrogen | Helium | Neon | Sulphur | Sulfur | Salt | Rubber | Concrete | Marble | Granite | Quartz | Crystal | Graphite | Ruby | Emerald | Opal | Pearl | Carbon fibre | Fibreglass | Kevlar | Ceramic :: Hard or shiny, perhaps, but not a metal.
+x Metallica | Iron Maiden | Black Sabbath | Heavy metal music | Death metal | Thrash | AC/DC | Slayer | Megadeth :: Wrong kind of metal. The deep does approve.
+x Rust | Coin | Coins | Nail | Wire | Sword | Knife | Can | Foil | Magnet | Medal :: Made of metal, or what becomes of it, not a metal itself.
+- Golf | God | Old | Sliver | Liver | Icon | Tan | Ten | Lad | Bass | Zing | Steep

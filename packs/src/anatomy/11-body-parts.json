@@ -1,0 +1,6259 @@
+{
+ "id": "anatomy-body-parts",
+ "text": "Name a part of the human body.",
+ "category": "science",
+ "flavor": "You have never seen most of what you are made of. It works in the dark, and does not need you awake.",
+ "rules": "Any part of the human body, outside or inside, by its everyday or medical name.",
+ "answers": [
+  {
+   "answer": "Head",
+   "aliases": [
+    "Heads",
+    "Noggin",
+    "Bonce",
+    "Noodle",
+    "Crown",
+    "Hed"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Skull",
+   "tier": 2,
+   "aliases": [
+    "Skull bone",
+    "Head bone",
+    "Human skull"
+   ]
+  },
+  {
+   "answer": "Scalp",
+   "tier": 2
+  },
+  {
+   "answer": "Forehead",
+   "tier": 2
+  },
+  {
+   "answer": "Temple",
+   "tier": 2
+  },
+  {
+   "answer": "Brow",
+   "tier": 2
+  },
+  {
+   "answer": "Cranium",
+   "tier": 2,
+   "aliases": [
+    "Braincase",
+    "Cranium bone",
+    "Skullcap",
+    "Calvaria",
+    "Calvarium",
+    "Neurocranium",
+    "Cranial bones",
+    "Cranial bone",
+    "Crania"
+   ]
+  },
+  {
+   "answer": "Arm",
+   "aliases": [
+    "Arms",
+    "Upper arm",
+    "Lower arm"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Forearm",
+   "tier": 2,
+   "aliases": [
+    "Forearm muscles"
+   ]
+  },
+  {
+   "answer": "Armpit",
+   "tier": 2
+  },
+  {
+   "answer": "Bicep",
+   "tier": 2
+  },
+  {
+   "answer": "Tricep",
+   "tier": 2
+  },
+  {
+   "answer": "Underarm",
+   "tier": 4
+  },
+  {
+   "answer": "Biceps",
+   "tier": 4,
+   "aliases": [
+    "Biceps brachii",
+    "Bis"
+   ]
+  },
+  {
+   "answer": "Triceps",
+   "tier": 4,
+   "aliases": [
+    "Triceps brachii",
+    "Tris"
+   ]
+  },
+  {
+   "answer": "Leg",
+   "aliases": [
+    "Legs",
+    "Lower leg",
+    "Upper leg",
+    "Pins"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Thigh",
+   "tier": 2
+  },
+  {
+   "answer": "Shin",
+   "tier": 2
+  },
+  {
+   "answer": "Hamstring",
+   "tier": 2,
+   "aliases": [
+    "Hamstrings",
+    "Hammies"
+   ]
+  },
+  {
+   "answer": "Quad",
+   "tier": 2,
+   "aliases": [
+    "Quadriceps",
+    "Quads",
+    "Quadriceps femoris",
+    "Thigh muscle"
+   ]
+  },
+  {
+   "answer": "Calf",
+   "aliases": [
+    "Claf",
+    "Calves",
+    "Calf muscle",
+    "Gastrocnemius",
+    "Triceps surae"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hand",
+   "aliases": [
+    "Hands",
+    "Palm",
+    "Fist",
+    "Paw",
+    "Mitt",
+    "Knuckle",
+    "Knuckles",
+    "Back of the hand"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Foot",
+   "aliases": [
+    "Feet",
+    "Sole",
+    "Heel",
+    "Arch",
+    "Instep",
+    "Ball of the foot",
+    "Tootsies",
+    "Foots"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Eye",
+   "aliases": [
+    "Eyes",
+    "Eyeball",
+    "Eyeballs",
+    "Peepers",
+    "Eye socket",
+    "Globe",
+    "Orbit",
+    "Socket"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Eyelid",
+   "tier": 2,
+   "aliases": [
+    "Eyelids",
+    "Lid",
+    "Upper eyelid",
+    "Lower eyelid"
+   ]
+  },
+  {
+   "answer": "Eyelash",
+   "tier": 2,
+   "aliases": [
+    "Eyelashes",
+    "Lashes"
+   ]
+  },
+  {
+   "answer": "Eyebrow",
+   "tier": 2
+  },
+  {
+   "answer": "Pupil",
+   "tier": 2
+  },
+  {
+   "answer": "Iris",
+   "tier": 2,
+   "aliases": [
+    "Iris sphincter",
+    "Pupillary sphincter"
+   ]
+  },
+  {
+   "answer": "Retina",
+   "tier": 2
+  },
+  {
+   "answer": "Cornea",
+   "tier": 2,
+   "aliases": [
+    "Conea"
+   ]
+  },
+  {
+   "answer": "Tear duct",
+   "tier": 4,
+   "aliases": [
+    "Tear ducts",
+    "Lacrimal duct",
+    "Nasolacrimal duct",
+    "Tear gland",
+    "Lacrimal gland"
+   ]
+  },
+  {
+   "answer": "Lens",
+   "tier": 4,
+   "aliases": [
+    "Crystalline lens"
+   ]
+  },
+  {
+   "answer": "Nose",
+   "aliases": [
+    "Nostril",
+    "Nostrils",
+    "Schnoz",
+    "Hooter",
+    "Snout",
+    "Conk",
+    "Bridge of the nose",
+    "Septum",
+    "Sinus",
+    "Sinuses",
+    "Snoz",
+    "Paranasal sinuses",
+    "Nares",
+    "Nasal septum",
+    "Septum pellucidum"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ear",
+   "aliases": [
+    "Ears",
+    "Lugs",
+    "Lugholes",
+    "Earhole",
+    "Inner ear",
+    "Labyrinth"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Earlobe",
+   "tier": 3,
+   "aliases": [
+    "Earlobes",
+    "Lobe",
+    "Lobule"
+   ]
+  },
+  {
+   "answer": "Eardrum",
+   "tier": 3,
+   "aliases": [
+    "Tympanic membrane",
+    "Tympanum"
+   ]
+  },
+  {
+   "answer": "Cochlea",
+   "tier": 3
+  },
+  {
+   "answer": "Mouth",
+   "aliases": [
+    "Gob",
+    "Cakehole",
+    "Trap",
+    "Kisser",
+    "Oral cavity"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lips",
+   "aliases": [
+    "Lip",
+    "Libs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tongue",
+   "aliases": [
+    "Tung"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gums",
+   "tier": 3,
+   "aliases": [
+    "Gum",
+    "Gingiva"
+   ]
+  },
+  {
+   "answer": "Palate",
+   "tier": 3,
+   "aliases": [
+    "Roof of the mouth",
+    "Hard palate",
+    "Soft palate",
+    "Roof of mouth"
+   ]
+  },
+  {
+   "answer": "Uvula",
+   "tier": 3
+  },
+  {
+   "answer": "Tonsils",
+   "tier": 3,
+   "aliases": [
+    "Tonsil",
+    "Palatine tonsils"
+   ]
+  },
+  {
+   "answer": "Taste buds",
+   "tier": 3,
+   "aliases": [
+    "Taste bud"
+   ]
+  },
+  {
+   "answer": "Heart",
+   "aliases": [
+    "Ticker",
+    "Hart",
+    "Cardiac muscle",
+    "Myocardium",
+    "Heart muscle"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Aorta",
+   "tier": 4,
+   "aliases": [
+    "Aortic arch",
+    "Ascending aorta",
+    "Descending aorta",
+    "Abdominal aorta",
+    "Thoracic aorta"
+   ]
+  },
+  {
+   "answer": "Ventricle",
+   "tier": 4,
+   "aliases": [
+    "Ventricles",
+    "Left ventricle",
+    "Right ventricle",
+    "Ventricular system",
+    "Brain ventricles",
+    "Cerebral ventricles"
+   ]
+  },
+  {
+   "answer": "Atrium",
+   "tier": 4,
+   "aliases": [
+    "Atria",
+    "Left atrium",
+    "Right atrium"
+   ]
+  },
+  {
+   "answer": "Heart valve",
+   "tier": 4,
+   "aliases": [
+    "Heart valves",
+    "Mitral valve",
+    "Aortic valve",
+    "Tricuspid valve",
+    "Pulmonary valve",
+    "Bicuspid valve"
+   ]
+  },
+  {
+   "answer": "Stomach",
+   "aliases": [
+    "Tummy",
+    "Belly",
+    "Tum",
+    "Abdomen",
+    "Gut",
+    "Guts",
+    "Midriff",
+    "Paunch",
+    "Beer belly",
+    "Stumach",
+    "Bread basket",
+    "Core",
+    "Core muscles"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Belly button",
+   "aliases": [
+    "Navel",
+    "Tummy button",
+    "Umbilicus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Abs",
+   "aliases": [
+    "Six-pack",
+    "Abdominals",
+    "Rectus abdominis",
+    "Abdominal muscles",
+    "Stomach muscles"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Finger",
+   "aliases": [
+    "Fingers",
+    "Index finger",
+    "Pointer",
+    "Pinky",
+    "Pinkie",
+    "Little finger",
+    "Ring finger",
+    "Middle finger",
+    "Fingertip",
+    "Digit",
+    "Digits"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thumb",
+   "aliases": [
+    "Thumbs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nails",
+   "aliases": [
+    "Nail",
+    "Fingernail",
+    "Fingernails",
+    "Toenail",
+    "Toenails",
+    "Cuticle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fingerprint",
+   "aliases": [
+    "Fingerprints"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Toe",
+   "aliases": [
+    "Toes",
+    "Big toe",
+    "Little toe",
+    "Pinky toe",
+    "Tootsie",
+    "Piggies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Knee",
+   "aliases": [
+    "Knees",
+    "Kneecap",
+    "Patella",
+    "Nee",
+    "Patella bone",
+    "Knee bone",
+    "Kneepan",
+    "Patellae"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Elbow",
+   "aliases": [
+    "Elbows",
+    "Funny bone",
+    "Elbo",
+    "Ulnar nerve",
+    "Ulnar",
+    "Funny bone nerve"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shoulder",
+   "aliases": [
+    "Shoulders",
+    "Deltoid",
+    "Deltoids",
+    "Delts",
+    "Shoulder muscle",
+    "Delt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shoulder blade",
+   "tier": 3
+  },
+  {
+   "answer": "Collarbone",
+   "tier": 3
+  },
+  {
+   "answer": "Clavicle",
+   "tier": 3,
+   "aliases": [
+    "Clavicle bone",
+    "Clavicula",
+    "Clavical",
+    "Clavicles"
+   ]
+  },
+  {
+   "answer": "Scapula",
+   "tier": 3,
+   "aliases": [
+    "Scapula bone",
+    "Shoulder bone",
+    "Blade bone",
+    "Scapulae",
+    "Omoplate"
+   ]
+  },
+  {
+   "answer": "Neck",
+   "aliases": [
+    "Nape",
+    "Scruff"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Throat",
+   "aliases": [
+    "Windpipe",
+    "Trachea",
+    "Gullet",
+    "Pharynx"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Adam's apple",
+   "tier": 3
+  },
+  {
+   "answer": "Larynx",
+   "tier": 3,
+   "aliases": [
+    "Voice box"
+   ]
+  },
+  {
+   "answer": "Vocal cords",
+   "tier": 3,
+   "aliases": [
+    "Vocal cord",
+    "Vocal chords",
+    "Vocal chord",
+    "Vocal folds",
+    "Vocal fold"
+   ]
+  },
+  {
+   "answer": "Oesophagus",
+   "tier": 3,
+   "aliases": [
+    "Esophagus",
+    "Food pipe"
+   ]
+  },
+  {
+   "answer": "Jugular",
+   "tier": 3
+  },
+  {
+   "answer": "Back",
+   "aliases": [
+    "Lower back",
+    "Small of the back",
+    "Lumbar",
+    "Bcak"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spine",
+   "aliases": [
+    "Backbone",
+    "Spinal cord",
+    "Spinal column",
+    "Vertebra",
+    "Vertebrae",
+    "Vertebral column",
+    "Vertebrae bones",
+    "Vertebra bone",
+    "Cervical vertebra",
+    "Cervical vertebrae",
+    "Thoracic vertebra",
+    "Thoracic vertebrae",
+    "Lumbar vertebra",
+    "Lumbar vertebrae",
+    "Neck bone",
+    "Neck bones",
+    "Neck vertebrae",
+    "Spinal bone",
+    "Spinal bones",
+    "Spinal vertebrae",
+    "Cervical spine",
+    "Thoracic spine",
+    "Lumbar spine",
+    "Vertebrae bone",
+    "Vertebral bone",
+    "Vertebral bones",
+    "Dorsal vertebrae",
+    "Back bones",
+    "Spine bone",
+    "Spin",
+    "L5",
+    "L4",
+    "L1",
+    "T1",
+    "T12",
+    "C7",
+    "Spinal nerve",
+    "Spinal nerves"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tailbone",
+   "aliases": [
+    "Coccyx",
+    "Coccyx bone",
+    "Os coccygis",
+    "Coccygeal vertebrae",
+    "Coxyx",
+    "Coxix",
+    "Coccyks",
+    "Cocksix",
+    "Koksix"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chest",
+   "aliases": [
+    "Torso",
+    "Trunk",
+    "Pecs",
+    "Thorax",
+    "Upper body",
+    "Pectorals",
+    "Pectoralis major",
+    "Pectoral",
+    "Pec",
+    "Chest muscle",
+    "Pectoralis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Breast",
+   "aliases": [
+    "Breasts",
+    "Boobs",
+    "Boob",
+    "Bust",
+    "Bosom",
+    "Tits",
+    "Mammary glands",
+    "Mammary gland"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ribs",
+   "aliases": [
+    "Rib",
+    "Rib cage",
+    "Rib bone",
+    "Costa",
+    "Costae",
+    "Floating rib",
+    "Floating ribs",
+    "True rib",
+    "True ribs",
+    "False rib",
+    "False ribs",
+    "Thoracic cage",
+    "Rib bones"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nipple",
+   "tier": 3,
+   "aliases": [
+    "Nipples",
+    "Areola"
+   ]
+  },
+  {
+   "answer": "Sternum",
+   "tier": 3,
+   "aliases": [
+    "Breastbone",
+    "Sternum bone",
+    "Chest bone",
+    "Sterna"
+   ]
+  },
+  {
+   "answer": "Brain",
+   "aliases": [
+    "Brains",
+    "Mind",
+    "Grey matter",
+    "Brane",
+    "Gray matter",
+    "Grey cells",
+    "Little grey cells"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cerebrum",
+   "tier": 4,
+   "aliases": [
+    "Telencephalon"
+   ]
+  },
+  {
+   "answer": "Cerebellum",
+   "tier": 4,
+   "aliases": [
+    "Little brain"
+   ]
+  },
+  {
+   "answer": "Brain stem",
+   "tier": 4
+  },
+  {
+   "answer": "Teeth",
+   "aliases": [
+    "Tooth",
+    "Molar",
+    "Molars",
+    "Incisor",
+    "Canine",
+    "Wisdom teeth",
+    "Wisdom tooth",
+    "Fangs",
+    "Chompers",
+    "Pearly whites",
+    "Enamel",
+    "Toofs",
+    "Incisors",
+    "Canine teeth",
+    "Premolars",
+    "Canines",
+    "Milk teeth",
+    "Baby teeth",
+    "Deciduous teeth",
+    "Primary teeth",
+    "Front teeth",
+    "Eye teeth",
+    "Third molars",
+    "Third molar",
+    "Tooth enamel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hair",
+   "aliases": [
+    "Hairs",
+    "Locks",
+    "Fringe",
+    "Body hair",
+    "Follicle",
+    "Hair follicles",
+    "Hair follicle",
+    "Follicles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Beard",
+   "tier": 3
+  },
+  {
+   "answer": "Moustache",
+   "tier": 3
+  },
+  {
+   "answer": "Whiskers",
+   "tier": 3
+  },
+  {
+   "answer": "Stubble",
+   "tier": 3
+  },
+  {
+   "answer": "Sideburns",
+   "tier": 3
+  },
+  {
+   "answer": "Pubic hair",
+   "tier": 3
+  },
+  {
+   "answer": "Face",
+   "aliases": [
+    "Mug",
+    "Visage",
+    "Dial"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cheek",
+   "tier": 2
+  },
+  {
+   "answer": "Chin",
+   "tier": 2
+  },
+  {
+   "answer": "Jaw",
+   "tier": 2
+  },
+  {
+   "answer": "Cheekbone",
+   "tier": 3,
+   "aliases": [
+    "Zygomatic",
+    "Zygoma",
+    "Malar bone",
+    "Zygomatic bone",
+    "Zygomatic arch",
+    "Jugal",
+    "Jugal bone",
+    "Os zygomaticum",
+    "Cheekbones"
+   ]
+  },
+  {
+   "answer": "Dimple",
+   "tier": 3
+  },
+  {
+   "answer": "Mandible",
+   "tier": 3,
+   "aliases": [
+    "Jawbone",
+    "Lower jaw",
+    "Mandible bone",
+    "Chin bone",
+    "Mandibula",
+    "Lower jawbone",
+    "Mandable"
+   ]
+  },
+  {
+   "answer": "Skin",
+   "aliases": [
+    "Flesh",
+    "Epidermis",
+    "Dermis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pores",
+   "tier": 4
+  },
+  {
+   "answer": "Freckle",
+   "tier": 4
+  },
+  {
+   "answer": "Mole",
+   "tier": 4
+  },
+  {
+   "answer": "Bum",
+   "aliases": [
+    "Bottom",
+    "Butt",
+    "Buttocks",
+    "Backside",
+    "Behind",
+    "Rear",
+    "Arse",
+    "Ass",
+    "Bum cheeks",
+    "Tush",
+    "Derriere",
+    "Rump",
+    "Glutes",
+    "Gluteus maximus",
+    "Booty",
+    "Posterior",
+    "Buttock",
+    "Date",
+    "Khyber",
+    "Fanny",
+    "Tail",
+    "Seat",
+    "Bot bot",
+    "Gluteals",
+    "Gluteus",
+    "Glute"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lungs",
+   "aliases": [
+    "Lung",
+    "Lings",
+    "Lugns"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bronchi",
+   "tier": 4,
+   "aliases": [
+    "Bronchus",
+    "Bronchial tubes",
+    "Bronchial tube"
+   ]
+  },
+  {
+   "answer": "Alveoli",
+   "tier": 4,
+   "aliases": [
+    "Alveolus",
+    "Air sacs",
+    "Air sac"
+   ]
+  },
+  {
+   "answer": "Diaphragm",
+   "tier": 4
+  },
+  {
+   "answer": "Wrist",
+   "aliases": [
+    "Wrists",
+    "Rist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ankle",
+   "aliases": [
+    "Ankles",
+    "Ancle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hip",
+   "aliases": [
+    "Hips"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Waist",
+   "aliases": [
+    "Side",
+    "Flank",
+    "Love handles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pelvis",
+   "tier": 3,
+   "aliases": [
+    "Hip bone",
+    "Os coxae",
+    "Innominate bone",
+    "Coxal bone",
+    "Pelvic bone",
+    "Pelvis bone",
+    "Pelvic girdle",
+    "Os innominatum",
+    "Ossa coxae",
+    "Pelvic bones",
+    "Hip bones",
+    "Innominate"
+   ]
+  },
+  {
+   "answer": "Groin",
+   "tier": 3,
+   "aliases": [
+    "Adductors",
+    "Hip adductors"
+   ]
+  },
+  {
+   "answer": "Loins",
+   "tier": 3
+  },
+  {
+   "answer": "Lap",
+   "tier": 3
+  },
+  {
+   "answer": "Pelvic floor",
+   "tier": 3,
+   "aliases": [
+    "Pelvic floor muscles",
+    "Levator ani",
+    "Pubococcygeus",
+    "Kegel muscles"
+   ]
+  },
+  {
+   "answer": "Bones",
+   "aliases": [
+    "Bone",
+    "Skeleton",
+    "Femur",
+    "Thigh bone",
+    "Tibia",
+    "Shin bone",
+    "Fibula",
+    "Humerus",
+    "Radius",
+    "Ulna",
+    "Maxilla",
+    "Sacrum",
+    "Phalanges",
+    "Metacarpals",
+    "Metatarsals",
+    "Carpals",
+    "Tarsals",
+    "Talus",
+    "Calcaneus",
+    "Heel bone",
+    "Scaphoid",
+    "Ilium",
+    "Ischium",
+    "Pubis",
+    "Sphenoid",
+    "Ethmoid",
+    "Occipital bone",
+    "Parietal bone",
+    "Temporal bone",
+    "Frontal bone",
+    "Nasal bone"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Femur bone",
+   "tier": 3,
+   "aliases": [
+    "Femora",
+    "Leg bone",
+    "Upper leg bone",
+    "Femoral bone",
+    "Os femoris",
+    "Femurs",
+    "Fema",
+    "Femmer",
+    "Feemer"
+   ]
+  },
+  {
+   "answer": "Tibia bone",
+   "tier": 3,
+   "aliases": [
+    "Lower leg bone",
+    "Tibiae",
+    "Shin bones",
+    "Shins",
+    "Tibier"
+   ]
+  },
+  {
+   "answer": "Fibula bone",
+   "tier": 3,
+   "aliases": [
+    "Calf bone",
+    "Fibulae",
+    "Calf bones",
+    "Fibuler"
+   ]
+  },
+  {
+   "answer": "Humorous",
+   "tier": 3,
+   "aliases": [
+    "Humerus bone",
+    "Humeri",
+    "Arm bone",
+    "Upper arm bone",
+    "Humourous",
+    "Humerous",
+    "Humerous bone",
+    "Hewmerus"
+   ]
+  },
+  {
+   "answer": "Radius bone",
+   "tier": 3,
+   "aliases": [
+    "Radii",
+    "Forearm bone",
+    "Lower arm bone",
+    "Radial bone"
+   ]
+  },
+  {
+   "answer": "Ulna bone",
+   "tier": 3,
+   "aliases": [
+    "Ulnae",
+    "Elbow bone",
+    "Ulnar bone",
+    "Ulner"
+   ]
+  },
+  {
+   "answer": "Joint",
+   "tier": 3,
+   "aliases": [
+    "Joints",
+    "Synovial joint",
+    "Synovial joints",
+    "Knee joint",
+    "Hip joint",
+    "Shoulder joint",
+    "Elbow joint",
+    "Jaw joint",
+    "Temporomandibular joint",
+    "TMJ"
+   ]
+  },
+  {
+   "answer": "Cartilage",
+   "tier": 3
+  },
+  {
+   "answer": "Ligament",
+   "tier": 3,
+   "aliases": [
+    "Ligaments",
+    "Cruciate ligament",
+    "Anterior cruciate ligament",
+    "ACL"
+   ]
+  },
+  {
+   "answer": "Tendon",
+   "tier": 3,
+   "aliases": [
+    "Tendons",
+    "Achilles tendon"
+   ]
+  },
+  {
+   "answer": "Marrow",
+   "tier": 3,
+   "aliases": [
+    "Bone marrow"
+   ]
+  },
+  {
+   "answer": "Sinew",
+   "tier": 3
+  },
+  {
+   "answer": "Muscle",
+   "aliases": [
+    "Muscles",
+    "Muscel",
+    "Mussel",
+    "Soleus",
+    "Trapezius",
+    "Latissimus dorsi",
+    "Lats",
+    "Sartorius",
+    "Masseter",
+    "Obliques",
+    "Skeletal muscle",
+    "Psoas",
+    "Rotator cuff",
+    "Intercostal muscles",
+    "Sphincter",
+    "Sphincters",
+    "Anal sphincter",
+    "Oesophageal sphincter",
+    "Esophageal sphincter",
+    "Pyloric sphincter",
+    "Hip flexors",
+    "Sphincter of Oddi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blood",
+   "tier": 2
+  },
+  {
+   "answer": "Veins",
+   "aliases": [
+    "Vein",
+    "Blood vessels",
+    "Vessels",
+    "Blood vessel",
+    "Vessel",
+    "Jugular vein",
+    "Femoral vein",
+    "Pulmonary vein",
+    "Saphenous vein",
+    "Renal vein",
+    "Hepatic vein",
+    "Venule",
+    "Venules"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Artery",
+   "tier": 3,
+   "aliases": [
+    "Arteries",
+    "Carotid artery",
+    "Carotid arteries",
+    "Carotid",
+    "Coronary artery",
+    "Coronary arteries",
+    "Femoral artery",
+    "Pulmonary artery",
+    "Radial artery",
+    "Brachial artery",
+    "Subclavian artery",
+    "Renal artery",
+    "Iliac artery",
+    "Arteriole",
+    "Arterioles"
+   ]
+  },
+  {
+   "answer": "Capillaries",
+   "tier": 3,
+   "aliases": [
+    "Capillary"
+   ]
+  },
+  {
+   "answer": "Plasma",
+   "tier": 3
+  },
+  {
+   "answer": "Red blood cells",
+   "tier": 3
+  },
+  {
+   "answer": "White blood cells",
+   "tier": 3
+  },
+  {
+   "answer": "Platelets",
+   "tier": 3
+  },
+  {
+   "answer": "Pulse",
+   "tier": 3
+  },
+  {
+   "answer": "Liver",
+   "tier": 2
+  },
+  {
+   "answer": "Kidney",
+   "tier": 2,
+   "aliases": [
+    "Kidneys"
+   ]
+  },
+  {
+   "answer": "Bladder",
+   "tier": 2,
+   "aliases": [
+    "Urinary bladder"
+   ]
+  },
+  {
+   "answer": "Intestines",
+   "tier": 2,
+   "aliases": [
+    "Intestine",
+    "Bowel",
+    "Bowels",
+    "Entrails",
+    "Innards"
+   ]
+  },
+  {
+   "answer": "Small intestine",
+   "tier": 3,
+   "aliases": [
+    "Small bowel",
+    "Small intestines"
+   ]
+  },
+  {
+   "answer": "Large intestine",
+   "tier": 3,
+   "aliases": [
+    "Large bowel",
+    "Large intestines"
+   ]
+  },
+  {
+   "answer": "Colon",
+   "tier": 3,
+   "aliases": [
+    "Ascending colon",
+    "Transverse colon",
+    "Descending colon"
+   ]
+  },
+  {
+   "answer": "Pancreas",
+   "tier": 3
+  },
+  {
+   "answer": "Spleen",
+   "tier": 3
+  },
+  {
+   "answer": "Gallbladder",
+   "tier": 3
+  },
+  {
+   "answer": "Appendix",
+   "tier": 3,
+   "aliases": [
+    "Vermiform appendix"
+   ]
+  },
+  {
+   "answer": "Rectum",
+   "tier": 3
+  },
+  {
+   "answer": "Anus",
+   "tier": 3,
+   "aliases": [
+    "Anal canal"
+   ]
+  },
+  {
+   "answer": "Duodenum",
+   "tier": 3
+  },
+  {
+   "answer": "Organs",
+   "tier": 3
+  },
+  {
+   "answer": "Viscera",
+   "tier": 3
+  },
+  {
+   "answer": "Penis",
+   "aliases": [
+    "Willy",
+    "Willie",
+    "Doodle",
+    "Dick",
+    "Cock",
+    "Old fella",
+    "Todger",
+    "Knob",
+    "Pecker",
+    "Schlong",
+    "Member",
+    "Manhood",
+    "Wee-wee",
+    "Pee-pee"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Testicles",
+   "aliases": [
+    "Testicle",
+    "Balls",
+    "Scrotum",
+    "Nuts",
+    "Goolies",
+    "Crown jewels",
+    "Family jewels",
+    "Testes",
+    "Testis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vagina",
+   "aliases": [
+    "Vulva",
+    "Front bottom",
+    "Labia",
+    "Labia majora",
+    "Labia minora"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Privates",
+   "aliases": [
+    "Private parts",
+    "Genitals",
+    "Bits",
+    "Tackle",
+    "Wedding tackle",
+    "Junk",
+    "Genitalia",
+    "Sex organs",
+    "Reproductive organs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Uterus",
+   "tier": 3,
+   "aliases": [
+    "Womb",
+    "Myometrium"
+   ]
+  },
+  {
+   "answer": "Ovaries",
+   "tier": 3,
+   "aliases": [
+    "Ovary"
+   ]
+  },
+  {
+   "answer": "Clitoris",
+   "tier": 3
+  },
+  {
+   "answer": "Prostate",
+   "tier": 3,
+   "aliases": [
+    "Prostate gland"
+   ]
+  },
+  {
+   "answer": "Cervix",
+   "tier": 3
+  },
+  {
+   "answer": "Foreskin",
+   "tier": 3,
+   "aliases": [
+    "Prepuce"
+   ]
+  },
+  {
+   "answer": "Fallopian tubes",
+   "tier": 3,
+   "aliases": [
+    "Fallopian tube",
+    "Oviduct",
+    "Oviducts",
+    "Uterine tubes",
+    "Uterine tube",
+    "Fallopian"
+   ]
+  },
+  {
+   "answer": "Hymen",
+   "tier": 3
+  },
+  {
+   "answer": "Perineum",
+   "tier": 3
+  },
+  {
+   "answer": "Nerves",
+   "tier": 3,
+   "aliases": [
+    "Nerve",
+    "Radial nerve",
+    "Median nerve",
+    "Femoral nerve",
+    "Phrenic nerve",
+    "Facial nerve",
+    "Trigeminal nerve",
+    "Olfactory nerve",
+    "Auditory nerve",
+    "Vestibulocochlear nerve",
+    "Cranial nerves"
+   ]
+  },
+  {
+   "answer": "Nervous system",
+   "tier": 3
+  },
+  {
+   "answer": "Glands",
+   "tier": 3
+  },
+  {
+   "answer": "Thyroid",
+   "tier": 3,
+   "aliases": [
+    "Thyroid gland"
+   ]
+  },
+  {
+   "answer": "Lymph nodes",
+   "tier": 3,
+   "aliases": [
+    "Lymph node",
+    "Lymph glands",
+    "Lymph gland"
+   ]
+  },
+  {
+   "answer": "Hormones",
+   "tier": 3
+  },
+  {
+   "answer": "Immune system",
+   "tier": 3
+  },
+  {
+   "answer": "Adrenal gland",
+   "tier": 3,
+   "aliases": [
+    "Adrenal glands",
+    "Adrenals",
+    "Adrenal",
+    "Suprarenal glands",
+    "Suprarenal gland"
+   ]
+  },
+  {
+   "answer": "Pituitary gland",
+   "tier": 3,
+   "aliases": [
+    "Pituitary",
+    "Hypophysis",
+    "Master gland",
+    "Anterior pituitary",
+    "Posterior pituitary",
+    "Adenohypophysis",
+    "Neurohypophysis"
+   ]
+  },
+  {
+   "answer": "Hypothalamus",
+   "tier": 3,
+   "aliases": [
+    "Hypothalmus"
+   ]
+  },
+  {
+   "answer": "Sweat glands",
+   "tier": 3,
+   "aliases": [
+    "Sweat gland",
+    "Eccrine glands",
+    "Eccrine gland",
+    "Apocrine glands",
+    "Apocrine gland"
+   ]
+  },
+  {
+   "answer": "Tissue",
+   "tier": 3
+  },
+  {
+   "answer": "Cells",
+   "tier": 3
+  },
+  {
+   "answer": "DNA",
+   "tier": 3
+  },
+  {
+   "answer": "Fat",
+   "tier": 3
+  },
+  {
+   "answer": "Membrane",
+   "tier": 3
+  },
+  {
+   "answer": "Fascia",
+   "tier": 3
+  },
+  {
+   "answer": "Sciatic nerve",
+   "tier": 3,
+   "aliases": [
+    "Sciatic",
+    "Sciatica"
+   ]
+  },
+  {
+   "answer": "Optic nerve",
+   "tier": 3,
+   "aliases": [
+    "Optic",
+    "Cranial nerve II",
+    "CN II",
+    "Second cranial nerve"
+   ]
+  },
+  {
+   "answer": "Vagus nerve",
+   "tier": 3,
+   "aliases": [
+    "Vagus",
+    "Cranial nerve X",
+    "CN X",
+    "Tenth cranial nerve",
+    "Vagal nerve"
+   ]
+  },
+  {
+   "answer": "Saliva",
+   "tier": 3
+  },
+  {
+   "answer": "Philtrum",
+   "tier": 4
+  },
+  {
+   "answer": "Glabella",
+   "tier": 4
+  },
+  {
+   "answer": "Canthus",
+   "tier": 4,
+   "aliases": [
+    "Corner of the eye"
+   ]
+  },
+  {
+   "answer": "Lunula",
+   "tier": 4
+  },
+  {
+   "answer": "Hallux",
+   "tier": 4
+  },
+  {
+   "answer": "Popliteal fossa",
+   "tier": 4
+  },
+  {
+   "answer": "Axilla",
+   "tier": 4
+  },
+  {
+   "answer": "Tragus",
+   "tier": 4
+  },
+  {
+   "answer": "Pinna",
+   "tier": 4,
+   "aliases": [
+    "Outer ear",
+    "Auricle",
+    "Ear flap",
+    "External ear"
+   ]
+  },
+  {
+   "answer": "Nasolabial fold",
+   "tier": 4
+  },
+  {
+   "answer": "Columella",
+   "tier": 4
+  },
+  {
+   "answer": "Frenulum",
+   "tier": 4,
+   "aliases": [
+    "Frenum",
+    "Lingual frenulum"
+   ]
+  },
+  {
+   "answer": "Epiglottis",
+   "tier": 4
+  },
+  {
+   "answer": "Hyoid",
+   "tier": 4,
+   "aliases": [
+    "Hyoid bone",
+    "Tongue bone",
+    "Lingual bone",
+    "Os hyoideum"
+   ]
+  },
+  {
+   "answer": "Stapes",
+   "tier": 4,
+   "aliases": [
+    "Stirrup",
+    "Stapes bone",
+    "Stirrup bone",
+    "Stirrups",
+    "Stapeez",
+    "Ossicles",
+    "Ossicle",
+    "Ear bones",
+    "Ear bone",
+    "Auditory ossicles",
+    "Malleus",
+    "Incus",
+    "Hammer",
+    "Anvil"
+   ]
+  },
+  {
+   "answer": "Incus bone",
+   "tier": 4,
+   "aliases": [
+    "Anvil bone"
+   ]
+  },
+  {
+   "answer": "Malleus bone",
+   "tier": 4,
+   "aliases": [
+    "Hammer bone",
+    "Malleous"
+   ]
+  },
+  {
+   "answer": "Sacrum bone",
+   "tier": 4,
+   "aliases": [
+    "Os sacrum",
+    "Sacral bone",
+    "Sacral vertebrae"
+   ]
+  },
+  {
+   "answer": "Iliac bone",
+   "tier": 4,
+   "aliases": [
+    "Ilium bone",
+    "Os ilium",
+    "Iliac"
+   ]
+  },
+  {
+   "answer": "Ischial bone",
+   "tier": 4,
+   "aliases": [
+    "Ischium bone",
+    "Sit bone",
+    "Sitting bone",
+    "Sitz bone",
+    "Os ischii",
+    "Ischia",
+    "Sitting bones"
+   ]
+  },
+  {
+   "answer": "Pubic bone",
+   "tier": 4,
+   "aliases": [
+    "Pubis bone",
+    "Os pubis",
+    "Pubic bones",
+    "Pubic"
+   ]
+  },
+  {
+   "answer": "Metatarsal",
+   "tier": 4,
+   "aliases": [
+    "Metatarsus",
+    "Metatarsal bone",
+    "Foot bone",
+    "Foot bones",
+    "Os metatarsale",
+    "Metatarsi"
+   ]
+  },
+  {
+   "answer": "Metacarpal",
+   "tier": 4,
+   "aliases": [
+    "Metacarpus",
+    "Metacarpal bone",
+    "Hand bone",
+    "Hand bones",
+    "Palm bone",
+    "Palm bones",
+    "Knucklebone",
+    "Os metacarpale",
+    "Metacarpi"
+   ]
+  },
+  {
+   "answer": "Phalanx",
+   "tier": 4,
+   "aliases": [
+    "Finger bone",
+    "Finger bones",
+    "Toe bone",
+    "Toe bones",
+    "Phalanges bone",
+    "Phalanxes",
+    "Proximal phalanx",
+    "Middle phalanx",
+    "Distal phalanx",
+    "Thumb bone",
+    "Flanges",
+    "Fallanges"
+   ]
+  },
+  {
+   "answer": "Carpal",
+   "tier": 4,
+   "aliases": [
+    "Carpus",
+    "Wrist bone",
+    "Wrist bones",
+    "Carpal bone",
+    "Carpal bones",
+    "Ossa carpi",
+    "Carple"
+   ]
+  },
+  {
+   "answer": "Tarsal",
+   "tier": 4,
+   "aliases": [
+    "Tarsus",
+    "Tarsal bone",
+    "Tarsal bones",
+    "Ossa tarsi"
+   ]
+  },
+  {
+   "answer": "Calcaneum",
+   "tier": 4,
+   "aliases": [
+    "Calcaneus bone",
+    "Os calcis",
+    "Calcanei"
+   ]
+  },
+  {
+   "answer": "Ankle bone",
+   "tier": 4,
+   "aliases": [
+    "Astragalus",
+    "Talus bone",
+    "Tali"
+   ]
+  },
+  {
+   "answer": "Atlas",
+   "tier": 4,
+   "aliases": [
+    "Atlas bone",
+    "C1",
+    "C1 vertebra",
+    "Atlas vertebra"
+   ]
+  },
+  {
+   "answer": "Axis",
+   "tier": 4,
+   "aliases": [
+    "Axis bone",
+    "C2",
+    "C2 vertebra",
+    "Axis vertebra",
+    "Epistropheus"
+   ]
+  },
+  {
+   "answer": "Meniscus",
+   "tier": 4
+  },
+  {
+   "answer": "Traps",
+   "tier": 4
+  },
+  {
+   "answer": "Lat",
+   "tier": 4,
+   "aliases": [
+    "Latissimus"
+   ]
+  },
+  {
+   "answer": "External oblique",
+   "tier": 4,
+   "aliases": [
+    "Internal oblique",
+    "Oblique",
+    "External obliques",
+    "Internal obliques"
+   ]
+  },
+  {
+   "answer": "Hip flexor",
+   "tier": 4,
+   "aliases": [
+    "Iliopsoas"
+   ]
+  },
+  {
+   "answer": "Jaw muscle",
+   "tier": 4
+  },
+  {
+   "answer": "Thymus",
+   "tier": 4,
+   "aliases": [
+    "Thymus gland"
+   ]
+  },
+  {
+   "answer": "Pineal gland",
+   "tier": 4,
+   "aliases": [
+    "Pineal",
+    "Pineal body",
+    "Third eye",
+    "Epiphysis cerebri"
+   ]
+  },
+  {
+   "answer": "Amygdala",
+   "tier": 4,
+   "aliases": [
+    "Amygdalae",
+    "Amygdaloid body",
+    "Amygdaloid nucleus"
+   ]
+  },
+  {
+   "answer": "Hippocampus",
+   "tier": 4,
+   "aliases": [
+    "Hippocampi",
+    "Hippocampal formation",
+    "Ammon's horn",
+    "Cornu ammonis",
+    "CA1",
+    "CA3"
+   ]
+  },
+  {
+   "answer": "Cortex",
+   "tier": 4,
+   "aliases": [
+    "Cerebral cortex",
+    "Neocortex",
+    "Isocortex",
+    "Cerebral mantle"
+   ]
+  },
+  {
+   "answer": "Frontal lobe",
+   "tier": 4,
+   "aliases": [
+    "Frontal lobes",
+    "Frontal cortex",
+    "Frontal"
+   ]
+  },
+  {
+   "answer": "Medulla",
+   "tier": 4,
+   "aliases": [
+    "Medulla oblongata",
+    "Myelencephalon"
+   ]
+  },
+  {
+   "answer": "Corpus callosum",
+   "tier": 4
+  },
+  {
+   "answer": "Ureter",
+   "tier": 4,
+   "aliases": [
+    "Ureters"
+   ]
+  },
+  {
+   "answer": "Urethra",
+   "tier": 4
+  },
+  {
+   "answer": "Ileum",
+   "tier": 4
+  },
+  {
+   "answer": "Jejunum",
+   "tier": 4
+  },
+  {
+   "answer": "Caecum",
+   "tier": 4,
+   "aliases": [
+    "Cecum"
+   ]
+  },
+  {
+   "answer": "External anal sphincter",
+   "tier": 4
+  },
+  {
+   "answer": "Peritoneum",
+   "tier": 4,
+   "aliases": [
+    "Perioneum",
+    "Peritneum"
+   ]
+  },
+  {
+   "answer": "Pericardium",
+   "tier": 4,
+   "aliases": [
+    "Epicardium"
+   ]
+  },
+  {
+   "answer": "Pleura",
+   "tier": 4,
+   "aliases": [
+    "Pleurae",
+    "Pleural membrane",
+    "Pleural membranes"
+   ]
+  },
+  {
+   "answer": "Vena cava",
+   "tier": 4,
+   "aliases": [
+    "Venae cavae",
+    "Superior vena cava",
+    "Inferior vena cava",
+    "SVC",
+    "IVC"
+   ]
+  },
+  {
+   "answer": "Common carotid artery",
+   "tier": 4,
+   "aliases": [
+    "Internal carotid artery",
+    "External carotid artery",
+    "Carotids"
+   ]
+  },
+  {
+   "answer": "Internal jugular vein",
+   "tier": 4,
+   "aliases": [
+    "External jugular vein",
+    "Jugular veins",
+    "Internal jugular",
+    "External jugular"
+   ]
+  },
+  {
+   "answer": "Islets of Langerhans",
+   "tier": 4,
+   "aliases": [
+    "Pancreatic islets",
+    "Islets"
+   ]
+  },
+  {
+   "answer": "Eustachian tube",
+   "tier": 4,
+   "aliases": [
+    "Eustachian tubes",
+    "Auditory tube",
+    "Pharyngotympanic tube"
+   ]
+  },
+  {
+   "answer": "Semicircular canals",
+   "tier": 4,
+   "aliases": [
+    "Semicircular canal"
+   ]
+  },
+  {
+   "answer": "Vitreous humour",
+   "tier": 4,
+   "aliases": [
+    "Vitreous humor",
+    "Vitreous body",
+    "Vitreous"
+   ]
+  },
+  {
+   "answer": "Sclera",
+   "tier": 4,
+   "aliases": [
+    "White of the eye",
+    "White"
+   ]
+  },
+  {
+   "answer": "Macula",
+   "tier": 4,
+   "aliases": [
+    "Macula lutea",
+    "Yellow spot"
+   ]
+  },
+  {
+   "answer": "Fovea",
+   "tier": 4,
+   "aliases": [
+    "Fovea centralis"
+   ]
+  },
+  {
+   "answer": "Conjunctiva",
+   "tier": 4
+  },
+  {
+   "answer": "Dimples of Venus",
+   "tier": 4
+  },
+  {
+   "answer": "Solar plexus",
+   "tier": 4,
+   "aliases": [
+    "Coeliac plexus",
+    "Celiac plexus"
+   ]
+  },
+  {
+   "answer": "Perineal",
+   "tier": 4
+  },
+  {
+   "answer": "Fontanelle",
+   "tier": 4
+  },
+  {
+   "answer": "Soft spot",
+   "tier": 4
+  },
+  {
+   "answer": "Umbilical cord",
+   "tier": 4
+  },
+  {
+   "answer": "Placenta",
+   "tier": 4,
+   "aliases": [
+    "Afterbirth"
+   ]
+  },
+  {
+   "answer": "Foetus",
+   "tier": 4
+  },
+  {
+   "answer": "Anatomical snuffbox",
+   "aliases": [
+    "Snuffbox"
+   ],
+   "tier": 6,
+   "lore": "The small hollow at the base of the thumb when you stretch it out. People once sniffed powdered tobacco from it."
+  },
+  {
+   "answer": "Fabella",
+   "tier": 6,
+   "lore": "A bean-sized bone behind the knee that evolution had nearly removed. It is about three times as common now as a century ago.",
+   "aliases": [
+    "Fabella bone"
+   ]
+  },
+  {
+   "answer": "Mesentery",
+   "tier": 6,
+   "lore": "A fan of tissue that anchors the intestines. Drawn by Leonardo, it was reclassified as a single organ in its own right in 2016."
+  },
+  {
+   "answer": "Upper jaw",
+   "tier": 4,
+   "aliases": [
+    "Maxillae",
+    "Maxilla bone",
+    "Maxillary bone",
+    "Maxillary",
+    "Upper jawbone"
+   ]
+  },
+  {
+   "answer": "Middle ear bones",
+   "tier": 4,
+   "aliases": [
+    "Ear ossicles",
+    "Hearing bones"
+   ]
+  },
+  {
+   "answer": "Facial bones",
+   "tier": 4,
+   "aliases": [
+    "Face bones",
+    "Face bone",
+    "Facial skeleton",
+    "Viscerocranium",
+    "Splanchnocranium"
+   ]
+  },
+  {
+   "answer": "Scaphoid bone",
+   "tier": 5,
+   "aliases": [
+    "Os scaphoideum",
+    "Navicular of the hand",
+    "Scafoid"
+   ]
+  },
+  {
+   "answer": "Occipital",
+   "tier": 5,
+   "aliases": [
+    "Occiput",
+    "Os occipitale",
+    "Occipital bones"
+   ]
+  },
+  {
+   "answer": "Parietal",
+   "tier": 5,
+   "aliases": [
+    "Os parietale",
+    "Parietal bones"
+   ]
+  },
+  {
+   "answer": "Temporal",
+   "tier": 5,
+   "aliases": [
+    "Temple bone",
+    "Os temporale",
+    "Petrous bone",
+    "Temporal bones"
+   ]
+  },
+  {
+   "answer": "Forehead bone",
+   "tier": 5,
+   "aliases": [
+    "Brow bone",
+    "Os frontale"
+   ]
+  },
+  {
+   "answer": "Nasal",
+   "tier": 5,
+   "aliases": [
+    "Nose bone",
+    "Os nasale",
+    "Nasal bones"
+   ]
+  },
+  {
+   "answer": "Pectoral girdle",
+   "tier": 5,
+   "aliases": [
+    "Shoulder girdle",
+    "Shoulder girdles"
+   ]
+  },
+  {
+   "answer": "Sphenoid bone",
+   "tier": 5,
+   "aliases": [
+    "Os sphenoidale",
+    "Sphenoidal bone",
+    "Sfenoid"
+   ]
+  },
+  {
+   "answer": "Ethmoid bone",
+   "tier": 5,
+   "aliases": [
+    "Os ethmoidale",
+    "Ethmoidal bone"
+   ]
+  },
+  {
+   "answer": "Lacrimal",
+   "tier": 5,
+   "aliases": [
+    "Lacrimal bone",
+    "Lachrymal",
+    "Lacrymal",
+    "Lachrymal bone",
+    "Tear bone",
+    "Os lacrimale"
+   ]
+  },
+  {
+   "answer": "Vomer",
+   "tier": 5,
+   "aliases": [
+    "Vomer bone",
+    "Ploughshare bone"
+   ]
+  },
+  {
+   "answer": "Palatine",
+   "tier": 5,
+   "aliases": [
+    "Palatine bone",
+    "Palate bone",
+    "Palatine bones",
+    "Os palatinum"
+   ]
+  },
+  {
+   "answer": "Lunate",
+   "tier": 5,
+   "aliases": [
+    "Lunate bone",
+    "Semilunar bone",
+    "Semilunar",
+    "Os lunatum"
+   ]
+  },
+  {
+   "answer": "Triquetrum",
+   "tier": 5,
+   "aliases": [
+    "Triquetrum bone",
+    "Triquetral",
+    "Triquetral bone",
+    "Triangular bone",
+    "Pyramidal bone",
+    "Os triquetrum"
+   ]
+  },
+  {
+   "answer": "Pisiform",
+   "tier": 5,
+   "aliases": [
+    "Pisiform bone",
+    "Os pisiforme"
+   ]
+  },
+  {
+   "answer": "Trapezium",
+   "tier": 5,
+   "aliases": [
+    "Trapezium bone",
+    "Greater multangular",
+    "Os trapezium",
+    "Os multangulum majus"
+   ]
+  },
+  {
+   "answer": "Trapezoid",
+   "tier": 5,
+   "aliases": [
+    "Trapezoid bone",
+    "Lesser multangular",
+    "Os trapezoideum",
+    "Os multangulum minus"
+   ]
+  },
+  {
+   "answer": "Capitate",
+   "tier": 5,
+   "aliases": [
+    "Capitate bone",
+    "Os capitatum",
+    "Os magnum"
+   ]
+  },
+  {
+   "answer": "Hamate",
+   "tier": 5,
+   "aliases": [
+    "Hamate bone",
+    "Unciform",
+    "Os hamatum",
+    "Hamatum"
+   ]
+  },
+  {
+   "answer": "Navicular",
+   "tier": 5,
+   "aliases": [
+    "Scaphoid of the foot",
+    "Navicular bone",
+    "Os naviculare",
+    "Navicular of the foot"
+   ]
+  },
+  {
+   "answer": "Cuboid",
+   "tier": 5,
+   "aliases": [
+    "Cuboid bone",
+    "Os cuboideum"
+   ]
+  },
+  {
+   "answer": "Cuneiform",
+   "tier": 5,
+   "aliases": [
+    "Cuneiforms",
+    "Medial cuneiform",
+    "Intermediate cuneiform",
+    "Lateral cuneiform",
+    "Cuneiform bone",
+    "Os cuneiforme",
+    "Cuneiform bones",
+    "First cuneiform",
+    "Second cuneiform",
+    "Third cuneiform",
+    "Middle cuneiform"
+   ]
+  },
+  {
+   "answer": "Xiphoid process",
+   "tier": 5,
+   "aliases": [
+    "Xiphoid",
+    "Xiphisternum",
+    "Xiphoid process bone",
+    "Zyphoid"
+   ]
+  },
+  {
+   "answer": "Manubrium",
+   "tier": 5,
+   "aliases": [
+    "Manubrium bone",
+    "Manubrium sterni"
+   ]
+  },
+  {
+   "answer": "Sesamoid",
+   "tier": 5,
+   "aliases": [
+    "Sesamoids",
+    "Sesamoid bones",
+    "Sesamoid bone"
+   ]
+  },
+  {
+   "answer": "Inferior nasal concha",
+   "tier": 5,
+   "aliases": [
+    "Nasal concha",
+    "Turbinate",
+    "Inferior turbinate",
+    "Inferior nasal concha bone",
+    "Inferior concha",
+    "Concha nasalis inferior",
+    "Nasal conchae",
+    "Turbinates"
+   ]
+  },
+  {
+   "answer": "Gladiolus",
+   "tier": 5,
+   "aliases": [
+    "Body of sternum",
+    "Body of the sternum",
+    "Sternal body",
+    "Mesosternum",
+    "Corpus sterni"
+   ]
+  },
+  {
+   "answer": "Os trigonum",
+   "tier": 5,
+   "aliases": [
+    "Trigonum"
+   ]
+  },
+  {
+   "answer": "Accessory navicular",
+   "tier": 5,
+   "aliases": [
+    "Accessory navicular bone",
+    "Os tibiale externum",
+    "Os naviculare accessorium"
+   ]
+  },
+  {
+   "answer": "Os peroneum",
+   "tier": 5
+  },
+  {
+   "answer": "Os acromiale",
+   "tier": 5
+  },
+  {
+   "answer": "Os vesalianum",
+   "tier": 5
+  },
+  {
+   "answer": "Cervical rib",
+   "tier": 5,
+   "aliases": [
+    "Cervical ribs",
+    "Neck rib"
+   ]
+  },
+  {
+   "answer": "Sutural bone",
+   "tier": 5,
+   "aliases": [
+    "Wormian bone",
+    "Wormian bones",
+    "Sutural bones",
+    "Sutural"
+   ]
+  },
+  {
+   "answer": "Inca bone",
+   "tier": 5,
+   "aliases": [
+    "Interparietal bone",
+    "Interparietal",
+    "Os incae"
+   ]
+  },
+  {
+   "answer": "Salivary glands",
+   "tier": 4,
+   "aliases": [
+    "Salivary gland"
+   ]
+  },
+  {
+   "answer": "Adenoids",
+   "tier": 4,
+   "aliases": [
+    "Adenoid",
+    "Pharyngeal tonsil"
+   ]
+  },
+  {
+   "answer": "Gonads",
+   "tier": 4,
+   "aliases": [
+    "Sex glands",
+    "Goands"
+   ]
+  },
+  {
+   "answer": "Parathyroid glands",
+   "tier": 4,
+   "aliases": [
+    "Parathyroid gland",
+    "Parathyroid",
+    "Parathyroids"
+   ]
+  },
+  {
+   "answer": "Bile duct",
+   "tier": 5,
+   "aliases": [
+    "Bile ducts",
+    "Common bile duct",
+    "Hepatic duct",
+    "Common hepatic duct"
+   ]
+  },
+  {
+   "answer": "Bronchioles",
+   "tier": 5,
+   "aliases": [
+    "Bronchiole"
+   ]
+  },
+  {
+   "answer": "Lacrimal glands",
+   "tier": 5,
+   "aliases": [
+    "Tear glands"
+   ]
+  },
+  {
+   "answer": "Middle ear",
+   "tier": 5
+  },
+  {
+   "answer": "Ear canal",
+   "tier": 5,
+   "aliases": [
+    "Auditory canal",
+    "External auditory canal"
+   ]
+  },
+  {
+   "answer": "Sebaceous glands",
+   "tier": 5,
+   "aliases": [
+    "Sebaceous gland",
+    "Oil glands",
+    "Oil gland"
+   ]
+  },
+  {
+   "answer": "Epididymis",
+   "tier": 5
+  },
+  {
+   "answer": "Vas deferens",
+   "tier": 5,
+   "aliases": [
+    "Ductus deferens",
+    "Sperm duct",
+    "Sperm ducts",
+    "Vasa deferentia"
+   ]
+  },
+  {
+   "answer": "Seminal vesicles",
+   "tier": 5,
+   "aliases": [
+    "Seminal vesicle"
+   ]
+  },
+  {
+   "answer": "Thalamus",
+   "tier": 5,
+   "aliases": [
+    "Thalami"
+   ]
+  },
+  {
+   "answer": "Parotid glands",
+   "tier": 5,
+   "aliases": [
+    "Parotid gland",
+    "Parotid"
+   ]
+  },
+  {
+   "answer": "Endometrium",
+   "tier": 5,
+   "aliases": [
+    "Womb lining",
+    "Lining of the womb"
+   ]
+  },
+  {
+   "answer": "Milk ducts",
+   "tier": 5,
+   "aliases": [
+    "Milk duct",
+    "Lactiferous ducts",
+    "Lactiferous duct"
+   ]
+  },
+  {
+   "answer": "Cerebral hemispheres",
+   "tier": 5,
+   "aliases": [
+    "Cerebral hemisphere",
+    "Hemisphere",
+    "Hemispheres",
+    "Left hemisphere",
+    "Right hemisphere",
+    "Left brain",
+    "Right brain"
+   ]
+  },
+  {
+   "answer": "Amniotic sac",
+   "tier": 5,
+   "aliases": [
+    "Amnion",
+    "Amniotic membrane",
+    "Bag of waters"
+   ]
+  },
+  {
+   "answer": "Interstitium",
+   "tier": 5
+  },
+  {
+   "answer": "Plica semilunaris",
+   "tier": 5,
+   "aliases": [
+    "Semilunar fold",
+    "Third eyelid"
+   ]
+  },
+  {
+   "answer": "Palmaris longus",
+   "tier": 5
+  },
+  {
+   "answer": "Auricular muscles",
+   "tier": 5,
+   "aliases": [
+    "Auricular muscle",
+    "Auricularis",
+    "Ear muscles",
+    "Ear-wiggling muscles"
+   ]
+  },
+  {
+   "answer": "Arrector pili",
+   "tier": 5,
+   "aliases": [
+    "Arrector pili muscles",
+    "Arrector pili muscle",
+    "Goosebump muscles"
+   ]
+  },
+  {
+   "answer": "Plantaris",
+   "tier": 5
+  },
+  {
+   "answer": "Pyramidalis",
+   "tier": 5
+  },
+  {
+   "answer": "Darwin's tubercle",
+   "tier": 5,
+   "aliases": [
+    "Darwinian tubercle",
+    "Woolner's tip"
+   ]
+  },
+  {
+   "answer": "Peyer's patches",
+   "tier": 5,
+   "aliases": [
+    "Peyer's patch"
+   ]
+  },
+  {
+   "answer": "Brunner's glands",
+   "tier": 5,
+   "aliases": [
+    "Duodenal glands"
+   ]
+  },
+  {
+   "answer": "Submandibular glands",
+   "tier": 5,
+   "aliases": [
+    "Submandibular gland"
+   ]
+  },
+  {
+   "answer": "Sublingual glands",
+   "tier": 5,
+   "aliases": [
+    "Sublingual gland"
+   ]
+  },
+  {
+   "answer": "Meibomian glands",
+   "tier": 5,
+   "aliases": [
+    "Meibomian gland",
+    "Tarsal glands"
+   ]
+  },
+  {
+   "answer": "Ceruminous glands",
+   "tier": 5,
+   "aliases": [
+    "Ceruminous gland",
+    "Earwax glands"
+   ]
+  },
+  {
+   "answer": "Bulbourethral glands",
+   "tier": 5,
+   "aliases": [
+    "Bulbourethral gland",
+    "Cowper's glands",
+    "Cowper's gland"
+   ]
+  },
+  {
+   "answer": "Bartholin's glands",
+   "tier": 5,
+   "aliases": [
+    "Bartholin's gland",
+    "Bartholin glands"
+   ]
+  },
+  {
+   "answer": "Skene's glands",
+   "tier": 5,
+   "aliases": [
+    "Skene's gland",
+    "Paraurethral glands"
+   ]
+  },
+  {
+   "answer": "Hypodermis",
+   "tier": 5,
+   "aliases": [
+    "Subcutaneous layer",
+    "Subcutis"
+   ]
+  },
+  {
+   "answer": "Omentum",
+   "tier": 5,
+   "aliases": [
+    "Greater omentum",
+    "Lesser omentum"
+   ]
+  },
+  {
+   "answer": "Pylorus",
+   "tier": 5
+  },
+  {
+   "answer": "Villi",
+   "tier": 5,
+   "aliases": [
+    "Villus",
+    "Intestinal villi"
+   ]
+  },
+  {
+   "answer": "Nephrons",
+   "tier": 5,
+   "aliases": [
+    "Nephron"
+   ]
+  },
+  {
+   "answer": "Glomerulus",
+   "tier": 5,
+   "aliases": [
+    "Glomeruli"
+   ]
+  },
+  {
+   "answer": "Loop of Henle",
+   "tier": 5
+  },
+  {
+   "answer": "Bowman's capsule",
+   "tier": 5,
+   "aliases": [
+    "Glomerular capsule"
+   ]
+  },
+  {
+   "answer": "Renal pelvis",
+   "tier": 5
+  },
+  {
+   "answer": "Lymphatic vessels",
+   "tier": 5,
+   "aliases": [
+    "Lymphatic vessel",
+    "Lymph vessels",
+    "Lymph vessel",
+    "Lymphatics",
+    "Thoracic duct"
+   ]
+  },
+  {
+   "answer": "Sinoatrial node",
+   "tier": 5,
+   "aliases": [
+    "SA node",
+    "Sinus node",
+    "Natural pacemaker"
+   ]
+  },
+  {
+   "answer": "Atrioventricular node",
+   "tier": 5,
+   "aliases": [
+    "AV node"
+   ]
+  },
+  {
+   "answer": "Choroid",
+   "tier": 5
+  },
+  {
+   "answer": "Ciliary body",
+   "tier": 5,
+   "aliases": [
+    "Ciliary muscle"
+   ]
+  },
+  {
+   "answer": "Optic chiasm",
+   "tier": 5,
+   "aliases": [
+    "Optic chiasma"
+   ]
+  },
+  {
+   "answer": "Vestibular system",
+   "tier": 5,
+   "aliases": [
+    "Vestibule",
+    "Inner ear labyrinth"
+   ]
+  },
+  {
+   "answer": "Nasal cavity",
+   "tier": 5,
+   "aliases": [
+    "Nasal passages",
+    "Nasal passage"
+   ]
+  },
+  {
+   "answer": "Olfactory bulb",
+   "tier": 5,
+   "aliases": [
+    "Olfactory bulbs"
+   ]
+  },
+  {
+   "answer": "Pons",
+   "tier": 5,
+   "aliases": [
+    "Pons Varolii"
+   ]
+  },
+  {
+   "answer": "Midbrain",
+   "tier": 5,
+   "aliases": [
+    "Mesencephalon"
+   ]
+  },
+  {
+   "answer": "Temporal lobe",
+   "tier": 5,
+   "aliases": [
+    "Temporal lobes",
+    "Temporal cortex"
+   ]
+  },
+  {
+   "answer": "Parietal lobe",
+   "tier": 5,
+   "aliases": [
+    "Parietal lobes",
+    "Parietal cortex"
+   ]
+  },
+  {
+   "answer": "Occipital lobe",
+   "tier": 5,
+   "aliases": [
+    "Occipital lobes",
+    "Occipital cortex"
+   ]
+  },
+  {
+   "answer": "Prefrontal cortex",
+   "tier": 5,
+   "aliases": [
+    "PFC",
+    "Dorsolateral prefrontal cortex",
+    "Ventromedial prefrontal cortex",
+    "vmPFC",
+    "DLPFC"
+   ]
+  },
+  {
+   "answer": "Basal ganglia",
+   "tier": 5,
+   "aliases": [
+    "Basal nuclei"
+   ]
+  },
+  {
+   "answer": "Limbic system",
+   "tier": 5,
+   "aliases": [
+    "Limbic lobe"
+   ]
+  },
+  {
+   "answer": "Meninges",
+   "tier": 5,
+   "aliases": [
+    "Dura mater",
+    "Arachnoid mater",
+    "Pia mater",
+    "Meninx",
+    "Brain membranes",
+    "Dura",
+    "Pia",
+    "Arachnoid",
+    "Arachnoid membrane"
+   ]
+  },
+  {
+   "answer": "Choroid plexus",
+   "tier": 5
+  },
+  {
+   "answer": "Ganglia",
+   "tier": 5,
+   "aliases": [
+    "Ganglion"
+   ]
+  },
+  {
+   "answer": "Interventricular septum",
+   "tier": 5,
+   "aliases": [
+    "Heart septum"
+   ]
+  },
+  {
+   "answer": "Sigmoid colon",
+   "tier": 5,
+   "aliases": [
+    "Sigmoid"
+   ]
+  },
+  {
+   "answer": "Hepatic portal vein",
+   "tier": 5,
+   "aliases": [
+    "Portal vein"
+   ]
+  },
+  {
+   "answer": "Cystic duct",
+   "tier": 5
+  },
+  {
+   "answer": "Pancreatic duct",
+   "tier": 5
+  },
+  {
+   "answer": "Prostate utricle",
+   "tier": 5
+  },
+  {
+   "answer": "Glans",
+   "tier": 5,
+   "aliases": [
+    "Glans penis",
+    "Glans clitoridis",
+    "Head of the penis"
+   ]
+  },
+  {
+   "answer": "White matter",
+   "tier": 5
+  },
+  {
+   "answer": "Broca's area",
+   "tier": 5,
+   "aliases": [
+    "Broca area",
+    "Broca's",
+    "Broca's region"
+   ]
+  },
+  {
+   "answer": "Wernicke's area",
+   "tier": 5,
+   "aliases": [
+    "Wernicke area",
+    "Wernicke's"
+   ]
+  },
+  {
+   "answer": "Motor cortex",
+   "tier": 5,
+   "aliases": [
+    "Primary motor cortex",
+    "Motor strip"
+   ]
+  },
+  {
+   "answer": "Visual cortex",
+   "tier": 5,
+   "aliases": [
+    "Primary visual cortex",
+    "Striate cortex",
+    "V1"
+   ]
+  },
+  {
+   "answer": "Lateral ventricles",
+   "tier": 5,
+   "aliases": [
+    "Lateral ventricle",
+    "Third ventricle",
+    "Fourth ventricle",
+    "Ventricles of the brain",
+    "3rd ventricle",
+    "4th ventricle"
+   ]
+  },
+  {
+   "answer": "Insula",
+   "tier": 5,
+   "aliases": [
+    "Insular cortex",
+    "Island of Reil",
+    "Insular lobe"
+   ]
+  },
+  {
+   "answer": "Substantia nigra",
+   "tier": 5,
+   "aliases": [
+    "Substantia nigra pars compacta",
+    "Pars compacta",
+    "Pars reticulata"
+   ]
+  },
+  {
+   "answer": "Forebrain",
+   "tier": 5,
+   "aliases": [
+    "Prosencephalon"
+   ]
+  },
+  {
+   "answer": "Hindbrain",
+   "tier": 5,
+   "aliases": [
+    "Rhombencephalon"
+   ]
+  },
+  {
+   "answer": "Optic disc",
+   "tier": 5,
+   "aliases": [
+    "Optic disk",
+    "Blind spot",
+    "Optic nerve head"
+   ]
+  },
+  {
+   "answer": "Adrenal cortex",
+   "tier": 5
+  },
+  {
+   "answer": "Adrenal medulla",
+   "tier": 5
+  },
+  {
+   "answer": "Renal cortex",
+   "tier": 5
+  },
+  {
+   "answer": "Renal medulla",
+   "tier": 5
+  },
+  {
+   "answer": "Corpus luteum",
+   "tier": 5
+  },
+  {
+   "answer": "Ovarian follicles",
+   "tier": 5,
+   "aliases": [
+    "Ovarian follicle"
+   ]
+  },
+  {
+   "answer": "Seminiferous tubules",
+   "tier": 5,
+   "aliases": [
+    "Seminiferous tubule"
+   ]
+  },
+  {
+   "answer": "Spermatic cord",
+   "tier": 5
+  },
+  {
+   "answer": "Endocardium",
+   "tier": 5
+  },
+  {
+   "answer": "Bundle of His",
+   "tier": 5,
+   "aliases": [
+    "His bundle",
+    "Atrioventricular bundle"
+   ]
+  },
+  {
+   "answer": "Purkinje fibres",
+   "tier": 5,
+   "aliases": [
+    "Purkinje fibers",
+    "Purkinje fibre",
+    "Purkinje fiber"
+   ]
+  },
+  {
+   "answer": "Chordae tendineae",
+   "tier": 5,
+   "aliases": [
+    "Heart strings"
+   ]
+  },
+  {
+   "answer": "Gastric glands",
+   "tier": 5,
+   "aliases": [
+    "Gastric gland",
+    "Stomach glands"
+   ]
+  },
+  {
+   "answer": "Dentine",
+   "tier": 5,
+   "aliases": [
+    "Dentin"
+   ]
+  },
+  {
+   "answer": "Dental pulp",
+   "tier": 5,
+   "aliases": [
+    "Pulp",
+    "Tooth pulp"
+   ]
+  },
+  {
+   "answer": "Ileocaecal valve",
+   "tier": 5,
+   "aliases": [
+    "Ileocecal valve"
+   ]
+  },
+  {
+   "answer": "Ampulla of Vater",
+   "tier": 5,
+   "aliases": [
+    "Hepatopancreatic ampulla"
+   ]
+  },
+  {
+   "answer": "Fornix",
+   "tier": 5
+  },
+  {
+   "answer": "Striatum",
+   "tier": 5,
+   "aliases": [
+    "Corpus striatum",
+    "Dorsal striatum",
+    "Ventral striatum",
+    "Neostriatum"
+   ]
+  },
+  {
+   "answer": "Caudate nucleus",
+   "tier": 5,
+   "aliases": [
+    "Caudate"
+   ]
+  },
+  {
+   "answer": "Putamen",
+   "tier": 5
+  },
+  {
+   "answer": "Globus pallidus",
+   "tier": 5,
+   "aliases": [
+    "Pallidum"
+   ]
+  },
+  {
+   "answer": "Nucleus accumbens",
+   "tier": 5,
+   "aliases": [
+    "Accumbens",
+    "Pleasure centre",
+    "Pleasure center",
+    "Reward centre",
+    "Reward center"
+   ]
+  },
+  {
+   "answer": "Diencephalon",
+   "tier": 5,
+   "aliases": [
+    "Interbrain"
+   ]
+  },
+  {
+   "answer": "Mammillary bodies",
+   "tier": 5,
+   "aliases": [
+    "Mammillary body",
+    "Mamillary bodies",
+    "Mamillary body"
+   ]
+  },
+  {
+   "answer": "Cingulate gyrus",
+   "tier": 5,
+   "aliases": [
+    "Cingulate cortex",
+    "Anterior cingulate cortex",
+    "Anterior cingulate",
+    "Posterior cingulate cortex",
+    "Cingulum",
+    "Cingulate"
+   ]
+  },
+  {
+   "answer": "Gyri",
+   "tier": 5,
+   "aliases": [
+    "Gyrus",
+    "Convolutions"
+   ]
+  },
+  {
+   "answer": "Sulci",
+   "tier": 5,
+   "aliases": [
+    "Sulcus",
+    "Fissures",
+    "Fissure"
+   ]
+  },
+  {
+   "answer": "Central sulcus",
+   "tier": 5,
+   "aliases": [
+    "Fissure of Rolando",
+    "Rolandic fissure",
+    "Central fissure"
+   ]
+  },
+  {
+   "answer": "Lateral sulcus",
+   "tier": 5,
+   "aliases": [
+    "Sylvian fissure",
+    "Lateral fissure",
+    "Fissure of Sylvius"
+   ]
+  },
+  {
+   "answer": "Somatosensory cortex",
+   "tier": 5,
+   "aliases": [
+    "Primary somatosensory cortex",
+    "Sensory cortex"
+   ]
+  },
+  {
+   "answer": "Auditory cortex",
+   "tier": 5,
+   "aliases": [
+    "Primary auditory cortex"
+   ]
+  },
+  {
+   "answer": "Premotor cortex",
+   "tier": 5
+  },
+  {
+   "answer": "Cerebral aqueduct",
+   "tier": 5,
+   "aliases": [
+    "Aqueduct of Sylvius",
+    "Sylvian aqueduct",
+    "Mesencephalic aqueduct"
+   ]
+  },
+  {
+   "answer": "Reticular formation",
+   "tier": 5,
+   "aliases": [
+    "Reticular activating system"
+   ]
+  },
+  {
+   "answer": "Vermis",
+   "tier": 5,
+   "aliases": [
+    "Cerebellar vermis"
+   ]
+  },
+  {
+   "answer": "Longitudinal fissure",
+   "tier": 5,
+   "aliases": [
+    "Great longitudinal fissure",
+    "Interhemispheric fissure"
+   ]
+  },
+  {
+   "answer": "Suprachiasmatic nucleus",
+   "tier": 5,
+   "aliases": [
+    "SCN",
+    "Suprachiasmatic nuclei"
+   ]
+  },
+  {
+   "answer": "Orbitofrontal cortex",
+   "tier": 5,
+   "aliases": [
+    "OFC"
+   ]
+  },
+  {
+   "answer": "Entorhinal cortex",
+   "tier": 5
+  },
+  {
+   "answer": "Dentate gyrus",
+   "tier": 5
+  },
+  {
+   "answer": "Precentral gyrus",
+   "tier": 5
+  },
+  {
+   "answer": "Postcentral gyrus",
+   "tier": 5
+  },
+  {
+   "answer": "Brodmann areas",
+   "tier": 5,
+   "aliases": [
+    "Brodmann area"
+   ]
+  },
+  {
+   "answer": "Epithalamus",
+   "tier": 5
+  },
+  {
+   "answer": "Subthalamus",
+   "tier": 5
+  },
+  {
+   "answer": "Subthalamic nucleus",
+   "tier": 5,
+   "aliases": [
+    "Subthalamic nuclei"
+   ]
+  },
+  {
+   "answer": "Tectum",
+   "tier": 5,
+   "aliases": [
+    "Corpora quadrigemina",
+    "Quadrigeminal plate",
+    "Tectal plate",
+    "Colliculi"
+   ]
+  },
+  {
+   "answer": "Tegmentum",
+   "tier": 5
+  },
+  {
+   "answer": "Superior colliculus",
+   "tier": 5,
+   "aliases": [
+    "Superior colliculi"
+   ]
+  },
+  {
+   "answer": "Inferior colliculus",
+   "tier": 5,
+   "aliases": [
+    "Inferior colliculi"
+   ]
+  },
+  {
+   "answer": "Cerebral peduncles",
+   "tier": 5,
+   "aliases": [
+    "Cerebral peduncle",
+    "Crus cerebri"
+   ]
+  },
+  {
+   "answer": "Cerebellar peduncles",
+   "tier": 5,
+   "aliases": [
+    "Cerebellar peduncle"
+   ]
+  },
+  {
+   "answer": "Red nucleus",
+   "tier": 5
+  },
+  {
+   "answer": "Ventral tegmental area",
+   "tier": 5,
+   "aliases": [
+    "VTA"
+   ]
+  },
+  {
+   "answer": "Periaqueductal grey",
+   "tier": 5,
+   "aliases": [
+    "Periaqueductal gray",
+    "Central grey",
+    "Central gray"
+   ]
+  },
+  {
+   "answer": "Raphe nuclei",
+   "tier": 5,
+   "aliases": [
+    "Raphe nucleus"
+   ]
+  },
+  {
+   "answer": "Olive",
+   "tier": 5,
+   "aliases": [
+    "Olivary body",
+    "Olivary nucleus",
+    "Olives"
+   ]
+  },
+  {
+   "answer": "Medullary pyramids",
+   "tier": 5,
+   "aliases": [
+    "Pyramids",
+    "Pyramids of the medulla"
+   ]
+  },
+  {
+   "answer": "Flocculus",
+   "tier": 5
+  },
+  {
+   "answer": "Cerebellar hemispheres",
+   "tier": 5,
+   "aliases": [
+    "Cerebellar hemisphere"
+   ]
+  },
+  {
+   "answer": "Dentate nucleus",
+   "tier": 5
+  },
+  {
+   "answer": "Deep cerebellar nuclei",
+   "tier": 5,
+   "aliases": [
+    "Cerebellar nuclei",
+    "Fastigial nucleus",
+    "Interposed nucleus",
+    "Emboliform nucleus",
+    "Globose nucleus"
+   ]
+  },
+  {
+   "answer": "Lateral geniculate nucleus",
+   "tier": 5,
+   "aliases": [
+    "LGN",
+    "Lateral geniculate body"
+   ]
+  },
+  {
+   "answer": "Medial geniculate nucleus",
+   "tier": 5,
+   "aliases": [
+    "MGN",
+    "Medial geniculate body"
+   ]
+  },
+  {
+   "answer": "Pulvinar",
+   "tier": 5
+  },
+  {
+   "answer": "Habenula",
+   "tier": 5
+  },
+  {
+   "answer": "Paraventricular nucleus",
+   "tier": 5,
+   "aliases": [
+    "Paraventricular nuclei"
+   ]
+  },
+  {
+   "answer": "Supraoptic nucleus",
+   "tier": 5
+  },
+  {
+   "answer": "Arcuate nucleus",
+   "tier": 5
+  },
+  {
+   "answer": "Preoptic area",
+   "tier": 5
+  },
+  {
+   "answer": "Infundibulum",
+   "tier": 5,
+   "aliases": [
+    "Pituitary stalk"
+   ]
+  },
+  {
+   "answer": "Median eminence",
+   "tier": 5
+  },
+  {
+   "answer": "Optic tract",
+   "tier": 5
+  },
+  {
+   "answer": "Olfactory tract",
+   "tier": 5
+  },
+  {
+   "answer": "Septal nuclei",
+   "tier": 5,
+   "aliases": [
+    "Septal area"
+   ]
+  },
+  {
+   "answer": "Anterior commissure",
+   "tier": 5
+  },
+  {
+   "answer": "Posterior commissure",
+   "tier": 5
+  },
+  {
+   "answer": "Internal capsule",
+   "tier": 5
+  },
+  {
+   "answer": "Corona radiata",
+   "tier": 5
+  },
+  {
+   "answer": "Parahippocampal gyrus",
+   "tier": 5
+  },
+  {
+   "answer": "Fusiform gyrus",
+   "tier": 5,
+   "aliases": [
+    "Fusiform face area"
+   ]
+  },
+  {
+   "answer": "Angular gyrus",
+   "tier": 5
+  },
+  {
+   "answer": "Supramarginal gyrus",
+   "tier": 5
+  },
+  {
+   "answer": "Heschl's gyrus",
+   "tier": 5,
+   "aliases": [
+    "Transverse temporal gyrus",
+    "Heschl gyrus"
+   ]
+  },
+  {
+   "answer": "Cuneus",
+   "tier": 5
+  },
+  {
+   "answer": "Precuneus",
+   "tier": 5
+  },
+  {
+   "answer": "Lingual gyrus",
+   "tier": 5
+  },
+  {
+   "answer": "Supplementary motor area",
+   "tier": 5,
+   "aliases": [
+    "SMA"
+   ]
+  },
+  {
+   "answer": "Frontal eye fields",
+   "tier": 5,
+   "aliases": [
+    "Frontal eye field"
+   ]
+  },
+  {
+   "answer": "Calcarine sulcus",
+   "tier": 5,
+   "aliases": [
+    "Calcarine fissure"
+   ]
+  },
+  {
+   "answer": "Parieto-occipital sulcus",
+   "tier": 5
+  },
+  {
+   "answer": "Interventricular foramen",
+   "tier": 5,
+   "aliases": [
+    "Foramen of Monro",
+    "Interventricular foramina"
+   ]
+  },
+  {
+   "answer": "Subarachnoid space",
+   "tier": 5
+  },
+  {
+   "answer": "Falx cerebri",
+   "tier": 5
+  },
+  {
+   "answer": "Tentorium cerebelli",
+   "tier": 5,
+   "aliases": [
+    "Tentorium"
+   ]
+  },
+  {
+   "answer": "Circle of Willis",
+   "tier": 5,
+   "aliases": [
+    "Cerebral arterial circle",
+    "Circulus arteriosus"
+   ]
+  },
+  {
+   "answer": "Blood-brain barrier",
+   "tier": 5,
+   "aliases": [
+    "BBB"
+   ]
+  },
+  {
+   "answer": "Lentiform nucleus",
+   "tier": 5,
+   "aliases": [
+    "Lenticular nucleus"
+   ]
+  },
+  {
+   "answer": "Uncus",
+   "tier": 5
+  },
+  {
+   "answer": "Metencephalon",
+   "tier": 5
+  },
+  {
+   "answer": "Perirhinal cortex",
+   "tier": 5
+  },
+  {
+   "answer": "Corticospinal tract",
+   "tier": 5,
+   "aliases": [
+    "Pyramidal tract"
+   ]
+  },
+  {
+   "answer": "Mesolimbic pathway",
+   "tier": 5,
+   "aliases": [
+    "Reward pathway"
+   ]
+  },
+  {
+   "answer": "Arcuate fasciculus",
+   "tier": 5
+  },
+  {
+   "answer": "Area postrema",
+   "tier": 5
+  },
+  {
+   "answer": "Arbor vitae",
+   "tier": 5
+  },
+  {
+   "answer": "Foramen of Magendie",
+   "tier": 5,
+   "aliases": [
+    "Median aperture"
+   ]
+  },
+  {
+   "answer": "Foramina of Luschka",
+   "tier": 5,
+   "aliases": [
+    "Foramen of Luschka",
+    "Lateral apertures"
+   ]
+  },
+  {
+   "answer": "Central canal",
+   "tier": 5
+  },
+  {
+   "answer": "Arachnoid granulations",
+   "tier": 5,
+   "aliases": [
+    "Arachnoid villi",
+    "Pacchionian granulations"
+   ]
+  },
+  {
+   "answer": "Dural venous sinuses",
+   "tier": 5,
+   "aliases": [
+    "Dural sinuses",
+    "Superior sagittal sinus",
+    "Venous sinuses"
+   ]
+  },
+  {
+   "answer": "Glymphatic system",
+   "tier": 5
+  },
+  {
+   "answer": "Flocculonodular lobe",
+   "tier": 5
+  },
+  {
+   "answer": "Nucleus of the solitary tract",
+   "tier": 5,
+   "aliases": [
+    "Solitary nucleus",
+    "Nucleus tractus solitarius",
+    "NTS"
+   ]
+  },
+  {
+   "answer": "Nucleus ambiguus",
+   "tier": 5
+  },
+  {
+   "answer": "Vestibular nuclei",
+   "tier": 5
+  },
+  {
+   "answer": "Cochlear nuclei",
+   "tier": 5
+  },
+  {
+   "answer": "Trigeminal nuclei",
+   "tier": 5
+  },
+  {
+   "answer": "Hypoglossal nucleus",
+   "tier": 5
+  },
+  {
+   "answer": "Facial nucleus",
+   "tier": 5
+  },
+  {
+   "answer": "Edinger-Westphal nucleus",
+   "tier": 5
+  },
+  {
+   "answer": "Oculomotor nucleus",
+   "tier": 5
+  },
+  {
+   "answer": "Abducens nucleus",
+   "tier": 5
+  },
+  {
+   "answer": "Nucleus basalis",
+   "tier": 5,
+   "aliases": [
+    "Nucleus basalis of Meynert",
+    "Basal nucleus of Meynert"
+   ]
+  },
+  {
+   "answer": "Ventromedial nucleus",
+   "tier": 5
+  },
+  {
+   "answer": "Dorsomedial nucleus",
+   "tier": 5
+  },
+  {
+   "answer": "Lateral hypothalamus",
+   "tier": 5
+  },
+  {
+   "answer": "Tuber cinereum",
+   "tier": 5
+  },
+  {
+   "answer": "Bed nucleus of the stria terminalis",
+   "tier": 5,
+   "aliases": [
+    "BNST"
+   ]
+  },
+  {
+   "answer": "Stria terminalis",
+   "tier": 5
+  },
+  {
+   "answer": "Stria medullaris",
+   "tier": 5
+  },
+  {
+   "answer": "Mammillothalamic tract",
+   "tier": 5
+  },
+  {
+   "answer": "Indusium griseum",
+   "tier": 5
+  },
+  {
+   "answer": "External capsule",
+   "tier": 5
+  },
+  {
+   "answer": "Extreme capsule",
+   "tier": 5
+  },
+  {
+   "answer": "Superior frontal gyrus",
+   "tier": 5
+  },
+  {
+   "answer": "Middle frontal gyrus",
+   "tier": 5
+  },
+  {
+   "answer": "Inferior frontal gyrus",
+   "tier": 5
+  },
+  {
+   "answer": "Superior temporal gyrus",
+   "tier": 5
+  },
+  {
+   "answer": "Middle temporal gyrus",
+   "tier": 5
+  },
+  {
+   "answer": "Inferior temporal gyrus",
+   "tier": 5
+  },
+  {
+   "answer": "Superior parietal lobule",
+   "tier": 5
+  },
+  {
+   "answer": "Inferior parietal lobule",
+   "tier": 5
+  },
+  {
+   "answer": "Gyrus rectus",
+   "tier": 5
+  },
+  {
+   "answer": "Paracentral lobule",
+   "tier": 5
+  },
+  {
+   "answer": "Retrosplenial cortex",
+   "tier": 5
+  },
+  {
+   "answer": "Piriform cortex",
+   "tier": 5
+  },
+  {
+   "answer": "Medial forebrain bundle",
+   "tier": 5
+  },
+  {
+   "answer": "Uncinate fasciculus",
+   "tier": 5
+  },
+  {
+   "answer": "Superior longitudinal fasciculus",
+   "tier": 5
+  },
+  {
+   "answer": "Cerebellar tonsils",
+   "tier": 5
+  },
+  {
+   "answer": "Nodulus",
+   "tier": 5
+  },
+  {
+   "answer": "Hippocampal commissure",
+   "tier": 5
+  },
+  {
+   "answer": "Lamina terminalis",
+   "tier": 5
+  },
+  {
+   "answer": "Interthalamic adhesion",
+   "tier": 5,
+   "aliases": [
+    "Massa intermedia",
+    "Intermediate mass"
+   ]
+  },
+  {
+   "answer": "Pretectum",
+   "tier": 5
+  },
+  {
+   "answer": "Substantia innominata",
+   "tier": 5
+  },
+  {
+   "answer": "Ventral pallidum",
+   "tier": 5
+  },
+  {
+   "answer": "Thalamic reticular nucleus",
+   "tier": 5
+  },
+  {
+   "answer": "Nigrostriatal pathway",
+   "tier": 5
+  },
+  {
+   "answer": "Inferior olivary nucleus",
+   "tier": 5
+  },
+  {
+   "answer": "Pontine nuclei",
+   "tier": 5
+  },
+  {
+   "answer": "Mesocortical pathway",
+   "tier": 5
+  },
+  {
+   "answer": "Tuberoinfundibular pathway",
+   "tier": 5
+  },
+  {
+   "answer": "Cerebral arteries",
+   "tier": 5,
+   "aliases": [
+    "Middle cerebral artery",
+    "Anterior cerebral artery",
+    "Posterior cerebral artery",
+    "Basilar artery"
+   ]
+  },
+  {
+   "answer": "Purkinje layer",
+   "tier": 5
+  },
+  {
+   "answer": "Granular layer",
+   "tier": 5
+  },
+  {
+   "answer": "Molecular layer",
+   "tier": 5
+  },
+  {
+   "answer": "Archicortex",
+   "tier": 5
+  },
+  {
+   "answer": "Paleocortex",
+   "tier": 5
+  },
+  {
+   "answer": "Allocortex",
+   "tier": 5
+  },
+  {
+   "answer": "Subiculum",
+   "tier": 5
+  },
+  {
+   "answer": "Hippocampal sulcus",
+   "tier": 5
+  },
+  {
+   "answer": "Operculum",
+   "tier": 5
+  },
+  {
+   "answer": "Planum temporale",
+   "tier": 5
+  },
+  {
+   "answer": "Claustrum",
+   "tier": 5
+  },
+  {
+   "answer": "Locus coeruleus",
+   "tier": 5,
+   "aliases": [
+    "Locus ceruleus",
+    "Locus caeruleus",
+    "Blue spot"
+   ]
+  },
+  {
+   "answer": "Zona incerta",
+   "tier": 5
+  },
+  {
+   "answer": "Rhinencephalon",
+   "tier": 5,
+   "aliases": [
+    "Smell brain",
+    "Olfactory brain"
+   ]
+  },
+  {
+   "answer": "Basal forebrain",
+   "tier": 5
+  },
+  {
+   "answer": "Cerebellar cortex",
+   "tier": 5
+  },
+  {
+   "answer": "Pyramidal decussation",
+   "tier": 5,
+   "aliases": [
+    "Decussation of the pyramids",
+    "Motor decussation"
+   ]
+  },
+  {
+   "answer": "Area MT",
+   "tier": 5,
+   "aliases": [
+    "V5",
+    "MT",
+    "Middle temporal area"
+   ]
+  },
+  {
+   "answer": "Organ of Corti",
+   "tier": 5,
+   "aliases": [
+    "Spiral organ"
+   ]
+  },
+  {
+   "answer": "Vomeronasal organ",
+   "tier": 5,
+   "aliases": [
+    "Jacobson's organ",
+    "Organ of Jacobson",
+    "VNO"
+   ]
+  },
+  {
+   "answer": "Dencephalon",
+   "tier": 4,
+   "aliases": [
+    "Iencephalon"
+   ]
+  },
+  {
+   "answer": "Gluteus medius",
+   "tier": 4
+  },
+  {
+   "answer": "Gluteus minimus",
+   "tier": 4
+  },
+  {
+   "answer": "Rectus femoris",
+   "tier": 4
+  },
+  {
+   "answer": "Vastus lateralis",
+   "tier": 4
+  },
+  {
+   "answer": "Vastus medialis",
+   "tier": 4,
+   "aliases": [
+    "VMO"
+   ]
+  },
+  {
+   "answer": "Vastus intermedius",
+   "tier": 4
+  },
+  {
+   "answer": "Biceps femoris",
+   "tier": 4
+  },
+  {
+   "answer": "Semitendinosus",
+   "tier": 4
+  },
+  {
+   "answer": "Semimembranosus",
+   "tier": 4
+  },
+  {
+   "answer": "Tibialis anterior",
+   "tier": 4,
+   "aliases": [
+    "Shin muscle"
+   ]
+  },
+  {
+   "answer": "Tibialis posterior",
+   "tier": 4
+  },
+  {
+   "answer": "Rhomboids",
+   "tier": 4,
+   "aliases": [
+    "Rhomboid",
+    "Rhomboid major",
+    "Rhomboid minor"
+   ]
+  },
+  {
+   "answer": "Serratus anterior",
+   "tier": 4,
+   "aliases": [
+    "Serratus",
+    "Boxer's muscle"
+   ]
+  },
+  {
+   "answer": "Pectoralis minor",
+   "tier": 4
+  },
+  {
+   "answer": "Transversus abdominis",
+   "tier": 4,
+   "aliases": [
+    "Transverse abdominis",
+    "TVA"
+   ]
+  },
+  {
+   "answer": "Erector spinae",
+   "tier": 4,
+   "aliases": [
+    "Spinal erectors",
+    "Lower back muscles"
+   ]
+  },
+  {
+   "answer": "Sternocleidomastoid",
+   "tier": 4,
+   "aliases": [
+    "SCM",
+    "Sternomastoid"
+   ]
+  },
+  {
+   "answer": "Supraspinatus",
+   "tier": 4
+  },
+  {
+   "answer": "Infraspinatus",
+   "tier": 4
+  },
+  {
+   "answer": "Teres minor",
+   "tier": 4
+  },
+  {
+   "answer": "Teres major",
+   "tier": 4
+  },
+  {
+   "answer": "Subscapularis",
+   "tier": 4
+  },
+  {
+   "answer": "Brachialis",
+   "tier": 4
+  },
+  {
+   "answer": "Brachioradialis",
+   "tier": 4
+  },
+  {
+   "answer": "Coracobrachialis",
+   "tier": 4
+  },
+  {
+   "answer": "Psoas major",
+   "tier": 4,
+   "aliases": [
+    "Psoas minor"
+   ]
+  },
+  {
+   "answer": "Iliacus",
+   "tier": 4
+  },
+  {
+   "answer": "Piriformis",
+   "tier": 4
+  },
+  {
+   "answer": "Adductor longus",
+   "tier": 4,
+   "aliases": [
+    "Adductor magnus",
+    "Adductor brevis"
+   ]
+  },
+  {
+   "answer": "Gracilis",
+   "tier": 4
+  },
+  {
+   "answer": "Pectineus",
+   "tier": 4
+  },
+  {
+   "answer": "Tensor fasciae latae",
+   "tier": 4,
+   "aliases": [
+    "TFL",
+    "Tensor fascia lata"
+   ]
+  },
+  {
+   "answer": "Intercostals",
+   "tier": 4,
+   "aliases": [
+    "External intercostals",
+    "Internal intercostals"
+   ]
+  },
+  {
+   "answer": "Temporalis",
+   "tier": 4
+  },
+  {
+   "answer": "Orbicularis oculi",
+   "tier": 4
+  },
+  {
+   "answer": "Orbicularis oris",
+   "tier": 4
+  },
+  {
+   "answer": "Buccinator",
+   "tier": 4
+  },
+  {
+   "answer": "Zygomaticus",
+   "tier": 4,
+   "aliases": [
+    "Zygomaticus major",
+    "Zygomaticus minor",
+    "Smiling muscle"
+   ]
+  },
+  {
+   "answer": "Frontalis",
+   "tier": 4,
+   "aliases": [
+    "Occipitofrontalis"
+   ]
+  },
+  {
+   "answer": "Platysma",
+   "tier": 4
+  },
+  {
+   "answer": "Levator scapulae",
+   "tier": 4
+  },
+  {
+   "answer": "Multifidus",
+   "tier": 4
+  },
+  {
+   "answer": "Quadratus lumborum",
+   "tier": 4,
+   "aliases": [
+    "QL"
+   ]
+  },
+  {
+   "answer": "Popliteus",
+   "tier": 4
+  },
+  {
+   "answer": "Peroneus longus",
+   "tier": 4,
+   "aliases": [
+    "Fibularis longus",
+    "Peroneals",
+    "Peroneus brevis",
+    "Fibularis brevis"
+   ]
+  },
+  {
+   "answer": "Anconeus",
+   "tier": 4
+  },
+  {
+   "answer": "Pronator teres",
+   "tier": 4
+  },
+  {
+   "answer": "Supinator",
+   "tier": 4
+  },
+  {
+   "answer": "Flexor carpi radialis",
+   "tier": 4
+  },
+  {
+   "answer": "Flexor carpi ulnaris",
+   "tier": 4
+  },
+  {
+   "answer": "Extensor carpi radialis",
+   "tier": 4,
+   "aliases": [
+    "Extensor carpi radialis longus",
+    "Extensor carpi radialis brevis"
+   ]
+  },
+  {
+   "answer": "Extensor carpi ulnaris",
+   "tier": 4
+  },
+  {
+   "answer": "Flexor digitorum profundus",
+   "tier": 4,
+   "aliases": [
+    "Flexor digitorum superficialis",
+    "Flexor digitorum"
+   ]
+  },
+  {
+   "answer": "Extensor digitorum",
+   "tier": 4,
+   "aliases": [
+    "Extensor digitorum longus"
+   ]
+  },
+  {
+   "answer": "Flexor hallucis longus",
+   "tier": 4,
+   "aliases": [
+    "Extensor hallucis longus"
+   ]
+  },
+  {
+   "answer": "Scalenes",
+   "tier": 4,
+   "aliases": [
+    "Scalene",
+    "Anterior scalene"
+   ]
+  },
+  {
+   "answer": "Splenius capitis",
+   "tier": 4,
+   "aliases": [
+    "Splenius"
+   ]
+  },
+  {
+   "answer": "Obturator internus",
+   "tier": 4,
+   "aliases": [
+    "Obturator externus"
+   ]
+  },
+  {
+   "answer": "Quadratus femoris",
+   "tier": 4
+  },
+  {
+   "answer": "Gemellus",
+   "tier": 4,
+   "aliases": [
+    "Gemelli",
+    "Superior gemellus",
+    "Inferior gemellus"
+   ]
+  },
+  {
+   "answer": "Detrusor",
+   "tier": 4,
+   "aliases": [
+    "Bladder muscle"
+   ]
+  },
+  {
+   "answer": "Smooth muscle",
+   "tier": 4
+  },
+  {
+   "answer": "Lateral pterygoid",
+   "tier": 5,
+   "aliases": [
+    "Medial pterygoid",
+    "Pterygoids",
+    "Pterygoid"
+   ]
+  },
+  {
+   "answer": "Digastric",
+   "tier": 5
+  },
+  {
+   "answer": "Mylohyoid",
+   "tier": 5
+  },
+  {
+   "answer": "Geniohyoid",
+   "tier": 5
+  },
+  {
+   "answer": "Sternohyoid",
+   "tier": 5
+  },
+  {
+   "answer": "Omohyoid",
+   "tier": 5
+  },
+  {
+   "answer": "Thyrohyoid",
+   "tier": 5,
+   "aliases": [
+    "Sternothyroid"
+   ]
+  },
+  {
+   "answer": "Genioglossus",
+   "tier": 5
+  },
+  {
+   "answer": "Hyoglossus",
+   "tier": 5,
+   "aliases": [
+    "Styloglossus",
+    "Palatoglossus"
+   ]
+  },
+  {
+   "answer": "Risorius",
+   "tier": 5
+  },
+  {
+   "answer": "Mentalis",
+   "tier": 5
+  },
+  {
+   "answer": "Procerus",
+   "tier": 5
+  },
+  {
+   "answer": "Corrugator supercilii",
+   "tier": 5,
+   "aliases": [
+    "Corrugator"
+   ]
+  },
+  {
+   "answer": "Nasalis",
+   "tier": 5
+  },
+  {
+   "answer": "Levator labii superioris",
+   "tier": 5,
+   "aliases": [
+    "Levator labii superioris alaeque nasi"
+   ]
+  },
+  {
+   "answer": "Depressor anguli oris",
+   "tier": 5
+  },
+  {
+   "answer": "Levator palpebrae superioris",
+   "tier": 5
+  },
+  {
+   "answer": "Superior rectus",
+   "tier": 5,
+   "aliases": [
+    "Inferior rectus",
+    "Medial rectus",
+    "Lateral rectus"
+   ]
+  },
+  {
+   "answer": "Superior oblique",
+   "tier": 5,
+   "aliases": [
+    "Inferior oblique"
+   ]
+  },
+  {
+   "answer": "Tensor tympani",
+   "tier": 5
+  },
+  {
+   "answer": "Cricothyroid",
+   "tier": 5,
+   "aliases": [
+    "Posterior cricoarytenoid"
+   ]
+  },
+  {
+   "answer": "Longus colli",
+   "tier": 5,
+   "aliases": [
+    "Longus capitis"
+   ]
+  },
+  {
+   "answer": "Semispinalis",
+   "tier": 5,
+   "aliases": [
+    "Semispinalis capitis"
+   ]
+  },
+  {
+   "answer": "Longissimus",
+   "tier": 5
+  },
+  {
+   "answer": "Iliocostalis",
+   "tier": 5
+  },
+  {
+   "answer": "Spinalis",
+   "tier": 5
+  },
+  {
+   "answer": "Rotatores",
+   "tier": 5
+  },
+  {
+   "answer": "Serratus posterior",
+   "tier": 5,
+   "aliases": [
+    "Serratus posterior superior",
+    "Serratus posterior inferior"
+   ]
+  },
+  {
+   "answer": "Subclavius",
+   "tier": 5
+  },
+  {
+   "answer": "Pronator quadratus",
+   "tier": 5
+  },
+  {
+   "answer": "Flexor pollicis longus",
+   "tier": 5,
+   "aliases": [
+    "Flexor pollicis brevis"
+   ]
+  },
+  {
+   "answer": "Abductor pollicis longus",
+   "tier": 5,
+   "aliases": [
+    "Abductor pollicis brevis"
+   ]
+  },
+  {
+   "answer": "Extensor pollicis longus",
+   "tier": 5,
+   "aliases": [
+    "Extensor pollicis brevis"
+   ]
+  },
+  {
+   "answer": "Opponens pollicis",
+   "tier": 5
+  },
+  {
+   "answer": "Adductor pollicis",
+   "tier": 5
+  },
+  {
+   "answer": "Lumbricals",
+   "tier": 5,
+   "aliases": [
+    "Lumbrical"
+   ]
+  },
+  {
+   "answer": "Interossei",
+   "tier": 5,
+   "aliases": [
+    "Dorsal interossei",
+    "Palmar interossei"
+   ]
+  },
+  {
+   "answer": "Abductor digiti minimi",
+   "tier": 5
+  },
+  {
+   "answer": "Extensor indicis",
+   "tier": 5
+  },
+  {
+   "answer": "Extensor digiti minimi",
+   "tier": 5
+  },
+  {
+   "answer": "Cremaster",
+   "tier": 5
+  },
+  {
+   "answer": "Bulbospongiosus",
+   "tier": 5,
+   "aliases": [
+    "Ischiocavernosus"
+   ]
+  },
+  {
+   "answer": "Coccygeus",
+   "tier": 5
+  },
+  {
+   "answer": "Abductor hallucis",
+   "tier": 5
+  },
+  {
+   "answer": "Flexor digitorum brevis",
+   "tier": 5,
+   "aliases": [
+    "Flexor digitorum longus"
+   ]
+  },
+  {
+   "answer": "Quadratus plantae",
+   "tier": 5
+  },
+  {
+   "answer": "Peroneus tertius",
+   "tier": 5,
+   "aliases": [
+    "Fibularis tertius"
+   ]
+  },
+  {
+   "answer": "Articularis genus",
+   "tier": 5
+  },
+  {
+   "answer": "Dartos",
+   "tier": 5
+  },
+  {
+   "answer": "Stapedius",
+   "tier": 5
+  },
+  {
+   "answer": "Arrector pilorum",
+   "tier": 5,
+   "aliases": [
+    "Goosebump muscle",
+    "Erector pili"
+   ]
+  },
+  {
+   "answer": "Pulmonary arteries",
+   "tier": 4,
+   "aliases": [
+    "Pulmonary trunk"
+   ]
+  },
+  {
+   "answer": "Pulmonary veins",
+   "tier": 4
+  },
+  {
+   "answer": "Left coronary artery",
+   "tier": 4,
+   "aliases": [
+    "Right coronary artery",
+    "Coronary"
+   ]
+  },
+  {
+   "answer": "Femoral",
+   "tier": 4
+  },
+  {
+   "answer": "Varicose vein",
+   "tier": 4,
+   "aliases": [
+    "Varicose veins",
+    "Spider vein"
+   ]
+  },
+  {
+   "answer": "Radial",
+   "tier": 4
+  },
+  {
+   "answer": "Brachial",
+   "tier": 4
+  },
+  {
+   "answer": "Subclavian",
+   "tier": 4
+  },
+  {
+   "answer": "Subclavian vein",
+   "tier": 4
+  },
+  {
+   "answer": "Renal arteries",
+   "tier": 4
+  },
+  {
+   "answer": "Renal veins",
+   "tier": 4
+  },
+  {
+   "answer": "Hepatic artery",
+   "tier": 4,
+   "aliases": [
+    "Common hepatic artery"
+   ]
+  },
+  {
+   "answer": "Hepatic veins",
+   "tier": 4
+  },
+  {
+   "answer": "Great saphenous vein",
+   "tier": 4,
+   "aliases": [
+    "Long saphenous vein",
+    "Small saphenous vein",
+    "Saphenous"
+   ]
+  },
+  {
+   "answer": "Common iliac artery",
+   "tier": 4,
+   "aliases": [
+    "Internal iliac artery",
+    "External iliac artery"
+   ]
+  },
+  {
+   "answer": "Iliac vein",
+   "tier": 4,
+   "aliases": [
+    "Common iliac vein",
+    "External iliac vein",
+    "Internal iliac vein"
+   ]
+  },
+  {
+   "answer": "Ulnar artery",
+   "tier": 4
+  },
+  {
+   "answer": "Popliteal artery",
+   "tier": 4,
+   "aliases": [
+    "Popliteal"
+   ]
+  },
+  {
+   "answer": "Popliteal vein",
+   "tier": 4
+  },
+  {
+   "answer": "Tibial artery",
+   "tier": 4,
+   "aliases": [
+    "Anterior tibial artery",
+    "Posterior tibial artery"
+   ]
+  },
+  {
+   "answer": "Dorsalis pedis",
+   "tier": 4,
+   "aliases": [
+    "Dorsalis pedis artery"
+   ]
+  },
+  {
+   "answer": "Axillary artery",
+   "tier": 4
+  },
+  {
+   "answer": "Axillary vein",
+   "tier": 4
+  },
+  {
+   "answer": "Cephalic vein",
+   "tier": 4
+  },
+  {
+   "answer": "Basilic vein",
+   "tier": 4
+  },
+  {
+   "answer": "Median cubital vein",
+   "tier": 4,
+   "aliases": [
+    "Cubital vein"
+   ]
+  },
+  {
+   "answer": "Brachiocephalic artery",
+   "tier": 4,
+   "aliases": [
+    "Brachiocephalic trunk",
+    "Innominate artery"
+   ]
+  },
+  {
+   "answer": "Brachiocephalic vein",
+   "tier": 4,
+   "aliases": [
+    "Innominate vein"
+   ]
+  },
+  {
+   "answer": "Vertebral artery",
+   "tier": 4,
+   "aliases": [
+    "Vertebral arteries"
+   ]
+  },
+  {
+   "answer": "MCA",
+   "tier": 4,
+   "aliases": [
+    "Cerebral artery"
+   ]
+  },
+  {
+   "answer": "Temporal artery",
+   "tier": 4,
+   "aliases": [
+    "Superficial temporal artery"
+   ]
+  },
+  {
+   "answer": "Facial artery",
+   "tier": 4
+  },
+  {
+   "answer": "Umbilical artery",
+   "tier": 4,
+   "aliases": [
+    "Umbilical vein",
+    "Umbilical vessels"
+   ]
+  },
+  {
+   "answer": "Mesenteric artery",
+   "tier": 4,
+   "aliases": [
+    "Superior mesenteric artery",
+    "Inferior mesenteric artery"
+   ]
+  },
+  {
+   "answer": "Coeliac trunk",
+   "tier": 4,
+   "aliases": [
+    "Celiac trunk",
+    "Coeliac artery",
+    "Celiac artery"
+   ]
+  },
+  {
+   "answer": "Splenic artery",
+   "tier": 4
+  },
+  {
+   "answer": "Splenic vein",
+   "tier": 4
+  },
+  {
+   "answer": "Left anterior descending artery",
+   "tier": 4,
+   "aliases": [
+    "LAD",
+    "Widowmaker",
+    "Anterior interventricular artery"
+   ]
+  },
+  {
+   "answer": "Circumflex artery",
+   "tier": 4,
+   "aliases": [
+    "Left circumflex artery"
+   ]
+  },
+  {
+   "answer": "Coronary sinus",
+   "tier": 4
+  },
+  {
+   "answer": "Azygos vein",
+   "tier": 4,
+   "aliases": [
+    "Azygos"
+   ]
+  },
+  {
+   "answer": "Gonadal artery",
+   "tier": 4,
+   "aliases": [
+    "Testicular artery",
+    "Ovarian artery",
+    "Uterine artery"
+   ]
+  },
+  {
+   "answer": "Intercostal artery",
+   "tier": 4,
+   "aliases": [
+    "Intercostal arteries"
+   ]
+  },
+  {
+   "answer": "Internal thoracic artery",
+   "tier": 4,
+   "aliases": [
+    "Internal mammary artery"
+   ]
+  },
+  {
+   "answer": "Sinusoid",
+   "tier": 4,
+   "aliases": [
+    "Sinusoids"
+   ]
+  },
+  {
+   "answer": "Ductus arteriosus",
+   "tier": 4
+  },
+  {
+   "answer": "Ductus venosus",
+   "tier": 5
+  },
+  {
+   "answer": "Vasa vasorum",
+   "tier": 5
+  },
+  {
+   "answer": "Vasa recta",
+   "tier": 5
+  },
+  {
+   "answer": "Afferent arteriole",
+   "tier": 5,
+   "aliases": [
+    "Efferent arteriole"
+   ]
+  },
+  {
+   "answer": "Ophthalmic artery",
+   "tier": 5,
+   "aliases": [
+    "Central retinal artery"
+   ]
+  },
+  {
+   "answer": "Maxillary artery",
+   "tier": 5
+  },
+  {
+   "answer": "Lingual artery",
+   "tier": 5
+  },
+  {
+   "answer": "Occipital artery",
+   "tier": 5
+  },
+  {
+   "answer": "Superior thyroid artery",
+   "tier": 5,
+   "aliases": [
+    "Inferior thyroid artery",
+    "Thyroid artery"
+   ]
+  },
+  {
+   "answer": "Thyrocervical trunk",
+   "tier": 5
+  },
+  {
+   "answer": "Middle meningeal artery",
+   "tier": 5
+  },
+  {
+   "answer": "Anterior communicating artery",
+   "tier": 5,
+   "aliases": [
+    "Posterior communicating artery"
+   ]
+  },
+  {
+   "answer": "Sagittal sinus",
+   "tier": 5,
+   "aliases": [
+    "Dural sinus",
+    "Transverse sinus",
+    "Sigmoid sinus",
+    "Cavernous sinus"
+   ]
+  },
+  {
+   "answer": "Great cerebral vein",
+   "tier": 5,
+   "aliases": [
+    "Vein of Galen"
+   ]
+  },
+  {
+   "answer": "Bronchial artery",
+   "tier": 5,
+   "aliases": [
+    "Bronchial arteries"
+   ]
+  },
+  {
+   "answer": "Phrenic artery",
+   "tier": 5,
+   "aliases": [
+    "Inferior phrenic artery"
+   ]
+  },
+  {
+   "answer": "Suprarenal artery",
+   "tier": 5,
+   "aliases": [
+    "Adrenal artery"
+   ]
+  },
+  {
+   "answer": "Gastric artery",
+   "tier": 5,
+   "aliases": [
+    "Left gastric artery",
+    "Right gastric artery"
+   ]
+  },
+  {
+   "answer": "Gastroduodenal artery",
+   "tier": 5
+  },
+  {
+   "answer": "Gastroepiploic artery",
+   "tier": 5,
+   "aliases": [
+    "Gastro-omental artery"
+   ]
+  },
+  {
+   "answer": "Cystic artery",
+   "tier": 5
+  },
+  {
+   "answer": "Superior mesenteric vein",
+   "tier": 5,
+   "aliases": [
+    "Inferior mesenteric vein",
+    "Mesenteric vein"
+   ]
+  },
+  {
+   "answer": "Pudendal artery",
+   "tier": 5,
+   "aliases": [
+    "Internal pudendal artery"
+   ]
+  },
+  {
+   "answer": "Obturator artery",
+   "tier": 5
+  },
+  {
+   "answer": "Gluteal artery",
+   "tier": 5,
+   "aliases": [
+    "Superior gluteal artery",
+    "Inferior gluteal artery"
+   ]
+  },
+  {
+   "answer": "Deep femoral artery",
+   "tier": 5,
+   "aliases": [
+    "Profunda femoris",
+    "Deep artery of the thigh"
+   ]
+  },
+  {
+   "answer": "Peroneal artery",
+   "tier": 5,
+   "aliases": [
+    "Fibular artery"
+   ]
+  },
+  {
+   "answer": "Plantar arch",
+   "tier": 5,
+   "aliases": [
+    "Palmar arch",
+    "Deep palmar arch",
+    "Superficial palmar arch"
+   ]
+  },
+  {
+   "answer": "Hemiazygos vein",
+   "tier": 5
+  },
+  {
+   "answer": "Retromandibular vein",
+   "tier": 5
+  },
+  {
+   "answer": "Emissary vein",
+   "tier": 5,
+   "aliases": [
+    "Emissary veins"
+   ]
+  },
+  {
+   "answer": "Thebesian veins",
+   "tier": 5,
+   "aliases": [
+    "Venae cordis minimae"
+   ]
+  },
+  {
+   "answer": "Great cardiac vein",
+   "tier": 5,
+   "aliases": [
+    "Middle cardiac vein"
+   ]
+  },
+  {
+   "answer": "Marginal artery",
+   "tier": 5,
+   "aliases": [
+    "Marginal artery of Drummond"
+   ]
+  },
+  {
+   "answer": "Artery of Adamkiewicz",
+   "tier": 5,
+   "aliases": [
+    "Adamkiewicz",
+    "Great radicular artery"
+   ]
+  },
+  {
+   "answer": "Cochlear nerve",
+   "tier": 4,
+   "aliases": [
+    "Acoustic nerve",
+    "Vestibulocochlear",
+    "Cranial nerve VIII",
+    "CN VIII",
+    "Vestibular nerve",
+    "Hearing nerve"
+   ]
+  },
+  {
+   "answer": "Olfactory",
+   "tier": 4,
+   "aliases": [
+    "Cranial nerve I",
+    "CN I",
+    "First cranial nerve"
+   ]
+  },
+  {
+   "answer": "Facial",
+   "tier": 4,
+   "aliases": [
+    "Cranial nerve VII",
+    "CN VII"
+   ]
+  },
+  {
+   "answer": "Trigeminal",
+   "tier": 4,
+   "aliases": [
+    "Cranial nerve V",
+    "CN V"
+   ]
+  },
+  {
+   "answer": "Median",
+   "tier": 4,
+   "aliases": [
+    "Carpal tunnel nerve"
+   ]
+  },
+  {
+   "answer": "Phrenic",
+   "tier": 4
+  },
+  {
+   "answer": "Oculomotor nerve",
+   "tier": 4,
+   "aliases": [
+    "Oculomotor",
+    "Cranial nerve III",
+    "CN III"
+   ]
+  },
+  {
+   "answer": "Trochlear nerve",
+   "tier": 4,
+   "aliases": [
+    "Trochlear",
+    "Cranial nerve IV",
+    "CN IV"
+   ]
+  },
+  {
+   "answer": "Abducens nerve",
+   "tier": 4,
+   "aliases": [
+    "Abducens",
+    "Abducent nerve",
+    "Cranial nerve VI",
+    "CN VI"
+   ]
+  },
+  {
+   "answer": "Glossopharyngeal nerve",
+   "tier": 4,
+   "aliases": [
+    "Glossopharyngeal",
+    "Cranial nerve IX",
+    "CN IX"
+   ]
+  },
+  {
+   "answer": "Accessory nerve",
+   "tier": 4,
+   "aliases": [
+    "Spinal accessory nerve",
+    "Accessory",
+    "Cranial nerve XI",
+    "CN XI"
+   ]
+  },
+  {
+   "answer": "Hypoglossal nerve",
+   "tier": 4,
+   "aliases": [
+    "Hypoglossal",
+    "Cranial nerve XII",
+    "CN XII"
+   ]
+  },
+  {
+   "answer": "Tibial nerve",
+   "tier": 4,
+   "aliases": [
+    "Tibial"
+   ]
+  },
+  {
+   "answer": "Peroneal nerve",
+   "tier": 4,
+   "aliases": [
+    "Common peroneal nerve",
+    "Common fibular nerve",
+    "Fibular nerve",
+    "Deep peroneal nerve",
+    "Superficial peroneal nerve"
+   ]
+  },
+  {
+   "answer": "Pudendal nerve",
+   "tier": 4,
+   "aliases": [
+    "Pudendal"
+   ]
+  },
+  {
+   "answer": "Axillary nerve",
+   "tier": 4
+  },
+  {
+   "answer": "Musculocutaneous nerve",
+   "tier": 4,
+   "aliases": [
+    "Musculocutaneous"
+   ]
+  },
+  {
+   "answer": "Brachial plexus",
+   "tier": 4
+  },
+  {
+   "answer": "Lumbar plexus",
+   "tier": 4,
+   "aliases": [
+    "Lumbosacral plexus",
+    "Sacral plexus"
+   ]
+  },
+  {
+   "answer": "Cervical plexus",
+   "tier": 4
+  },
+  {
+   "answer": "Obturator nerve",
+   "tier": 4
+  },
+  {
+   "answer": "Sural nerve",
+   "tier": 4
+  },
+  {
+   "answer": "Saphenous nerve",
+   "tier": 4
+  },
+  {
+   "answer": "Intercostal nerve",
+   "tier": 4,
+   "aliases": [
+    "Intercostal nerves"
+   ]
+  },
+  {
+   "answer": "Recurrent laryngeal nerve",
+   "tier": 4,
+   "aliases": [
+    "Laryngeal nerve",
+    "Superior laryngeal nerve"
+   ]
+  },
+  {
+   "answer": "Ophthalmic nerve",
+   "tier": 4,
+   "aliases": [
+    "Maxillary nerve",
+    "Mandibular nerve"
+   ]
+  },
+  {
+   "answer": "Inferior alveolar nerve",
+   "tier": 4,
+   "aliases": [
+    "Dental nerve",
+    "Alveolar nerve"
+   ]
+  },
+  {
+   "answer": "Lingual nerve",
+   "tier": 4
+  },
+  {
+   "answer": "Chorda tympani",
+   "tier": 4
+  },
+  {
+   "answer": "Cauda equina",
+   "tier": 4
+  },
+  {
+   "answer": "Sympathetic trunk",
+   "tier": 4,
+   "aliases": [
+    "Sympathetic chain",
+    "Sympathetic nerve",
+    "Splanchnic nerve",
+    "Splanchnic nerves"
+   ]
+  },
+  {
+   "answer": "Occipital nerve",
+   "tier": 4,
+   "aliases": [
+    "Greater occipital nerve",
+    "Lesser occipital nerve"
+   ]
+  },
+  {
+   "answer": "Long thoracic nerve",
+   "tier": 4
+  },
+  {
+   "answer": "Thoracodorsal nerve",
+   "tier": 4
+  },
+  {
+   "answer": "Suprascapular nerve",
+   "tier": 4
+  },
+  {
+   "answer": "Gluteal nerve",
+   "tier": 4,
+   "aliases": [
+    "Superior gluteal nerve",
+    "Inferior gluteal nerve"
+   ]
+  },
+  {
+   "answer": "Lateral femoral cutaneous nerve",
+   "tier": 4,
+   "aliases": [
+    "Lateral cutaneous nerve of the thigh"
+   ]
+  },
+  {
+   "answer": "Genitofemoral nerve",
+   "tier": 4
+  },
+  {
+   "answer": "Ilioinguinal nerve",
+   "tier": 4
+  },
+  {
+   "answer": "Iliohypogastric nerve",
+   "tier": 4
+  },
+  {
+   "answer": "Plantar nerve",
+   "tier": 4,
+   "aliases": [
+    "Medial plantar nerve",
+    "Lateral plantar nerve"
+   ]
+  },
+  {
+   "answer": "Digital nerve",
+   "tier": 4,
+   "aliases": [
+    "Digital nerves"
+   ]
+  },
+  {
+   "answer": "Dorsal scapular nerve",
+   "tier": 5
+  },
+  {
+   "answer": "Subscapular nerve",
+   "tier": 5
+  },
+  {
+   "answer": "Pectoral nerve",
+   "tier": 5,
+   "aliases": [
+    "Medial pectoral nerve",
+    "Lateral pectoral nerve"
+   ]
+  },
+  {
+   "answer": "Anterior interosseous nerve",
+   "tier": 5,
+   "aliases": [
+    "Posterior interosseous nerve"
+   ]
+  },
+  {
+   "answer": "Supraorbital nerve",
+   "tier": 5,
+   "aliases": [
+    "Supratrochlear nerve",
+    "Frontal nerve"
+   ]
+  },
+  {
+   "answer": "Infraorbital nerve",
+   "tier": 5
+  },
+  {
+   "answer": "Mental nerve",
+   "tier": 5
+  },
+  {
+   "answer": "Auriculotemporal nerve",
+   "tier": 5
+  },
+  {
+   "answer": "Great auricular nerve",
+   "tier": 5
+  },
+  {
+   "answer": "Nasociliary nerve",
+   "tier": 5,
+   "aliases": [
+    "Lacrimal nerve"
+   ]
+  },
+  {
+   "answer": "Zygomatic nerve",
+   "tier": 5
+  },
+  {
+   "answer": "Buccal nerve",
+   "tier": 5
+  },
+  {
+   "answer": "Greater petrosal nerve",
+   "tier": 5,
+   "aliases": [
+    "Lesser petrosal nerve",
+    "Petrosal nerve"
+   ]
+  },
+  {
+   "answer": "Hypogastric nerve",
+   "tier": 5,
+   "aliases": [
+    "Pelvic splanchnic nerves"
+   ]
+  },
+  {
+   "answer": "Subcostal nerve",
+   "tier": 5
+  },
+  {
+   "answer": "Suboccipital nerve",
+   "tier": 5
+  },
+  {
+   "answer": "Ansa cervicalis",
+   "tier": 5
+  },
+  {
+   "answer": "Supraclavicular nerve",
+   "tier": 5,
+   "aliases": [
+    "Supraclavicular nerves"
+   ]
+  },
+  {
+   "answer": "Transverse cervical nerve",
+   "tier": 5
+  },
+  {
+   "answer": "Posterior femoral cutaneous nerve",
+   "tier": 5
+  },
+  {
+   "answer": "Nerve to obturator internus",
+   "tier": 5,
+   "aliases": [
+    "Nerve to quadratus femoris"
+   ]
+  },
+  {
+   "answer": "Medial cutaneous nerve of the forearm",
+   "tier": 5,
+   "aliases": [
+    "Medial antebrachial cutaneous nerve"
+   ]
+  },
+  {
+   "answer": "Vidian nerve",
+   "tier": 5,
+   "aliases": [
+    "Nerve of the pterygoid canal"
+   ]
+  },
+  {
+   "answer": "Nervus intermedius",
+   "tier": 5,
+   "aliases": [
+    "Nerve of Wrisberg"
+   ]
+  },
+  {
+   "answer": "Carotid sinus nerve",
+   "tier": 5,
+   "aliases": [
+    "Hering's nerve"
+   ]
+  },
+  {
+   "answer": "Coccygeal nerve",
+   "tier": 5
+  },
+  {
+   "answer": "Cluneal nerves",
+   "tier": 5,
+   "aliases": [
+    "Cluneal nerve"
+   ]
+  },
+  {
+   "answer": "Terminal nerve",
+   "tier": 5,
+   "aliases": [
+    "Cranial nerve zero",
+    "Nervus terminalis",
+    "CN 0"
+   ]
+  },
+  {
+   "answer": "Arnold's nerve",
+   "tier": 5,
+   "aliases": [
+    "Auricular branch of the vagus",
+    "Alderman's nerve"
+   ]
+  },
+  {
+   "answer": "External acoustic meatus",
+   "tier": 4,
+   "aliases": [
+    "External auditory meatus"
+   ]
+  },
+  {
+   "answer": "Rods",
+   "tier": 4,
+   "aliases": [
+    "Rod",
+    "Rod cells"
+   ]
+  },
+  {
+   "answer": "Cones",
+   "tier": 4,
+   "aliases": [
+    "Cone",
+    "Cone cells"
+   ]
+  },
+  {
+   "answer": "Tympanic cavity",
+   "tier": 4
+  },
+  {
+   "answer": "Aqueous humour",
+   "tier": 4,
+   "aliases": [
+    "Aqueous humor",
+    "Aqueous"
+   ]
+  },
+  {
+   "answer": "Hair cells",
+   "tier": 4,
+   "aliases": [
+    "Hair cell",
+    "Stereocilia"
+   ]
+  },
+  {
+   "answer": "Basilar membrane",
+   "tier": 4
+  },
+  {
+   "answer": "Oval window",
+   "tier": 4
+  },
+  {
+   "answer": "Round window",
+   "tier": 4
+  },
+  {
+   "answer": "Helix",
+   "tier": 4
+  },
+  {
+   "answer": "Antihelix",
+   "tier": 4
+  },
+  {
+   "answer": "Concha",
+   "tier": 4
+  },
+  {
+   "answer": "Anterior chamber",
+   "tier": 4
+  },
+  {
+   "answer": "Posterior chamber",
+   "tier": 4
+  },
+  {
+   "answer": "Photoreceptors",
+   "tier": 4,
+   "aliases": [
+    "Photoreceptor"
+   ]
+  },
+  {
+   "answer": "Suspensory ligaments",
+   "tier": 4,
+   "aliases": [
+    "Zonules",
+    "Zonule of Zinn",
+    "Zonular fibres",
+    "Suspensory ligament"
+   ]
+  },
+  {
+   "answer": "Extraocular muscles",
+   "tier": 4,
+   "aliases": [
+    "Eye muscles"
+   ]
+  },
+  {
+   "answer": "Earwax",
+   "tier": 4,
+   "aliases": [
+    "Cerumen"
+   ]
+  },
+  {
+   "answer": "Utricle",
+   "tier": 4
+  },
+  {
+   "answer": "Saccule",
+   "tier": 4
+  },
+  {
+   "answer": "Otoliths",
+   "tier": 4,
+   "aliases": [
+    "Otolith",
+    "Otoconia",
+    "Ear stones",
+    "Ear crystals"
+   ]
+  },
+  {
+   "answer": "Caruncle",
+   "tier": 4,
+   "aliases": [
+    "Lacrimal caruncle"
+   ]
+  },
+  {
+   "answer": "Tear film",
+   "tier": 4,
+   "aliases": [
+    "Tears"
+   ]
+  },
+  {
+   "answer": "Retinal pigment epithelium",
+   "tier": 4,
+   "aliases": [
+    "RPE"
+   ]
+  },
+  {
+   "answer": "Ganglion cells",
+   "tier": 4,
+   "aliases": [
+    "Retinal ganglion cells",
+    "Bipolar cells"
+   ]
+  },
+  {
+   "answer": "Antitragus",
+   "tier": 5
+  },
+  {
+   "answer": "Scapha",
+   "tier": 5
+  },
+  {
+   "answer": "Triangular fossa",
+   "tier": 5
+  },
+  {
+   "answer": "Intertragic notch",
+   "tier": 5
+  },
+  {
+   "answer": "Endolymph",
+   "tier": 5
+  },
+  {
+   "answer": "Perilymph",
+   "tier": 5
+  },
+  {
+   "answer": "Scala vestibuli",
+   "tier": 5,
+   "aliases": [
+    "Scala tympani",
+    "Scala media",
+    "Cochlear duct"
+   ]
+  },
+  {
+   "answer": "Tectorial membrane",
+   "tier": 5
+  },
+  {
+   "answer": "Reissner's membrane",
+   "tier": 5,
+   "aliases": [
+    "Vestibular membrane"
+   ]
+  },
+  {
+   "answer": "Stria vascularis",
+   "tier": 5
+  },
+  {
+   "answer": "Ampulla",
+   "tier": 5,
+   "aliases": [
+    "Crista ampullaris",
+    "Cupula"
+   ]
+  },
+  {
+   "answer": "Modiolus",
+   "tier": 5
+  },
+  {
+   "answer": "Helicotrema",
+   "tier": 5
+  },
+  {
+   "answer": "Mastoid",
+   "tier": 5,
+   "aliases": [
+    "Mastoid air cells",
+    "Mastoid antrum"
+   ]
+  },
+  {
+   "answer": "Umbo",
+   "tier": 5
+  },
+  {
+   "answer": "Pars flaccida",
+   "tier": 5,
+   "aliases": [
+    "Pars tensa"
+   ]
+  },
+  {
+   "answer": "Limbus",
+   "tier": 5,
+   "aliases": [
+    "Corneal limbus"
+   ]
+  },
+  {
+   "answer": "Trabecular meshwork",
+   "tier": 5
+  },
+  {
+   "answer": "Canal of Schlemm",
+   "tier": 5,
+   "aliases": [
+    "Schlemm's canal"
+   ]
+  },
+  {
+   "answer": "Bowman's layer",
+   "tier": 5,
+   "aliases": [
+    "Bowman's membrane"
+   ]
+  },
+  {
+   "answer": "Descemet's membrane",
+   "tier": 5
+  },
+  {
+   "answer": "Corneal endothelium",
+   "tier": 5,
+   "aliases": [
+    "Corneal epithelium",
+    "Corneal stroma"
+   ]
+  },
+  {
+   "answer": "Ora serrata",
+   "tier": 5
+  },
+  {
+   "answer": "Lens capsule",
+   "tier": 5
+  },
+  {
+   "answer": "Hyaloid canal",
+   "tier": 5,
+   "aliases": [
+    "Cloquet's canal"
+   ]
+  },
+  {
+   "answer": "Tenon's capsule",
+   "tier": 5
+  },
+  {
+   "answer": "Tarsal plate",
+   "tier": 5
+  },
+  {
+   "answer": "Punctum",
+   "tier": 5,
+   "aliases": [
+    "Lacrimal punctum",
+    "Puncta"
+   ]
+  },
+  {
+   "answer": "Canaliculus",
+   "tier": 5,
+   "aliases": [
+    "Lacrimal canaliculus",
+    "Lacrimal sac"
+   ]
+  },
+  {
+   "answer": "Bruch's membrane",
+   "tier": 5
+  },
+  {
+   "answer": "Uvea",
+   "tier": 5,
+   "aliases": [
+    "Uveal tract"
+   ]
+  },
+  {
+   "answer": "Dilator pupillae",
+   "tier": 5,
+   "aliases": [
+    "Iris dilator",
+    "Sphincter pupillae"
+   ]
+  },
+  {
+   "answer": "Muller cells",
+   "tier": 5,
+   "aliases": [
+    "Amacrine cells",
+    "Horizontal cells"
+   ]
+  },
+  {
+   "answer": "Dua's layer",
+   "tier": 5,
+   "aliases": [
+    "Dua layer",
+    "Pre-Descemet's layer"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Body",
+   "aliases": [
+    "Body part",
+    "Part",
+    "Parts",
+    "Human",
+    "Person",
+    "Everything",
+    "Limb",
+    "Limbs",
+    "Organ",
+    "Inside",
+    "Outside"
+   ],
+   "reason": "Which part? The deep wants a name."
+  },
+  {
+   "answer": "Wing",
+   "aliases": [
+    "Wings",
+    "Beak",
+    "Fin",
+    "Horn",
+    "Horns",
+    "Hoof",
+    "Claw",
+    "Gills",
+    "Tentacle",
+    "Antenna",
+    "Scales",
+    "Feathers",
+    "Fur"
+   ],
+   "reason": "Not on a human. Not on the surface, anyway."
+  },
+  {
+   "answer": "Shirt",
+   "aliases": [
+    "Shoe",
+    "Hat",
+    "Glasses",
+    "Ring",
+    "Watch",
+    "Tattoo",
+    "Wig"
+   ],
+   "reason": "Worn on the body, but not part of it."
+  }
+ ],
+ "decoys": [
+  "Hard",
+  "Harm",
+  "Beg",
+  "Log",
+  "Band",
+  "Hind",
+  "Eel",
+  "Rose",
+  "Bark"
+ ],
+ "section": "Starters"
+}

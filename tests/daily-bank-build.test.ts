@@ -155,7 +155,9 @@ describe('the daily bank in the repo, as the build publishes it', () => {
     // Under test the build puts every question into the script (see vite.config.ts).
     const game = loadBank();
     if (game.source === 'placeholder') return;
-    expect(game.prompts.map((p) => p.id)).toEqual([...bank.prompts.keys()]);
+    // Classic plans over every question but those asked only in Easy mode.
+    expect(game.prompts.map((p) => p.id)).toEqual([...bank.prompts.keys()].filter((id) => !bank.easyOnly.includes(id)));
+    expect(game.easy.map((p) => p.id)).toEqual([...bank.prompts.keys()].filter((id) => bank.difficulty[id] === 'easy'));
     for (const [id, p] of bank.prompts) expect(game.byId.get(id), id).toEqual(cleanPrompt(JSON.parse(p.source)));
   });
 

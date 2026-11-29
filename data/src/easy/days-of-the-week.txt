@@ -1,0 +1,28 @@
+id: days-of-the-week
+text: Name a day of the week.
+category: language
+flavor: Seven days, named for old gods who are still owed. Something collects on the eighth.
+rules: Any of the seven days in English, or its usual name in another language. Abbreviations are fine. Days of the ten-day French Revolutionary week count too.
+---
+1 Friday | Fri | Fryday | Friyay | Fri. | Frigg's day | Freya's day | Vendredi | Viernes | Freitag | Venerdi | Venerdì | Sexta-feira | Sexta | Vrijdag | Fredag | Jumat | Jumu'ah | Jumaa | Kinyobi | Piatok | Piątek | Pyatnitsa | Paraskevi | Dies Veneris | Cuma | Shukravar | Aoine | Dydd Gwener | Good Friday | Black Friday | TGIF
+1 Saturday | Sat | Sat. | Saterday | Satuday | Caturday | Saturn's day | Samedi | Sabado | Sábado | Samstag | Sonnabend | Sabato | Zaterdag | Lordag | Lördag | Lørdag | Sabtu | Doyobi | Sobota | Subbota | Savvato | Dies Saturni | Cumartesi | Shanivar | Satharn | Dydd Sadwrn | Shabbat | Sabbath | Shabbos
+1 Sunday | Sun | Sun. | Sundy | Sun's day | Dimanche | Domingo | Sonntag | Domenica | Zondag | Sondag | Söndag | Søndag | Minggu | Ahad | Nichiyobi | Niedziela | Voskresenye | Kyriaki | Dies Solis | Dies Dominica | Pazar | Ravivar | Domhnach | Dydd Sul | Lord's Day | Lords Day
+1 Monday | Mon | Mon. | Munday | Mondy | Moon's day | Moonday | Lundi | Lunes | Montag | Lunedi | Lunedì | Segunda-feira | Segunda | Maandag | Mandag | Måndag | Senin | Isnin | Getsuyobi | Poniedzialek | Poniedziałek | Ponedelnik | Deftera | Dies Lunae | Pazartesi | Somvar | Luan | Dydd Llun | Mondayitis | Moday | Mondy
+2 Wednesday | Wed | Wed. | Weds | Wednsday | Wensday | Wendsday | Wedensday | Wednesay | Hump Day | Humpday | Woden's day | Wodensday | Odin's day | Mercredi | Miercoles | Miércoles | Mittwoch | Mercoledi | Mercoledì | Quarta-feira | Quarta | Woensdag | Onsdag | Rabu | Suiyobi | Sroda | Środa | Sreda | Tetarti | Dies Mercurii | Carsamba | Çarşamba | Budhvar | Ceadaoin | Dydd Mercher | Ash Wednesday
+2 Tuesday | Tue | Tues | Tue. | Tues. | Teusday | Tuseday | Tusday | Tiw's day | Tyr's day | Mardi | Martes | Dienstag | Martedi | Martedì | Terca-feira | Terça-feira | Terca | Terça | Dinsdag | Tirsdag | Tisdag | Selasa | Kayobi | Wtorek | Vtornik | Triti | Dies Martis | Sali | Salı | Mangalvar | Mairt | Dydd Mawrth | Shrove Tuesday | Pancake Day | Choosday | Tuday | Tosday | Tusday
+2 Thursday | Thu | Thur | Thurs | Thu. | Thurs. | Thrusday | Thurday | Thursdy | Thor's day | Thorsday | Jeudi | Jueves | Donnerstag | Giovedi | Giovedì | Quinta-feira | Quinta | Donderdag | Torsdag | Kamis | Khamis | Mokuyobi | Czwartek | Chetverg | Pempti | Dies Iovis | Dies Jovis | Persembe | Perşembe | Guruvar | Deardaoin | Dydd Iau | Maundy Thursday | Thirstday
+5 Primidi
+5 Duodi
+5 Tridi
+5 Quartidi
+5 Quintidi
+5 Sextidi
+5 Septidi
+5 Octidi
+5 Nonidi
+6 Décadi | Decadi :: The day of rest in the ten-day week of the French Revolutionary calendar. One day off in ten, not seven, did not make it popular.
+x Day | Days | Weekday | Week | Weekend | The weekend | Today | Tomorrow | Yesterday :: Which day? The deep wants a name.
+x January | February | March | April | May | June | July | August | September | October | November | December :: A month, not a day.
+x Christmas | Christmas Day | Easter | Birthday | New Year's Day | Halloween | Australia Day | Anzac Day | Boxing Day :: A date, not a day of the week.
+x Funday | Someday | Doomsday | Octoday | Eighth day | Blursday :: Not on any calendar the surface keeps.
+- Midday | Holiday | Payday | Noon | Morning | Night

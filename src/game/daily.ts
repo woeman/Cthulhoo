@@ -263,3 +263,20 @@ export function repairDive(rec: DayRecord, has: (id: string) => boolean, plan: s
   const moved = promptIds[done] !== rec.promptIds[done];
   return { ...rec, promptIds, active: rec.active && rec.active.index === done && moved ? null : rec.active };
 }
+
+/**
+ * Easy mode's seven for a day, the same for everyone on Easy: planned like the
+ * Classic days but over the easy questions alone (so a cycle through them
+ * repeats nothing), with any of the day's Classic questions swapped out for
+ * easy ones not asked that day, so the two modes never share a question on
+ * one day and the census of each stays apart.
+ */
+export function easyPromptsForDay(easy: Question[], day: number, classicToday: string[] = []): string[] {
+  if (!easy.length) return [];
+  const planned = promptsForDay(easy, day);
+  const clash = new Set(classicToday);
+  if (!planned.some((id) => clash.has(id))) return planned;
+  const taken = new Set([...planned, ...classicToday]);
+  const spare = seededShuffle(easy.map((p) => p.id).sort(), hashString(`easy:${day}`)).filter((id) => !taken.has(id));
+  return planned.flatMap((id) => (!clash.has(id) ? [id] : spare.length ? [spare.shift()!] : []));
+}

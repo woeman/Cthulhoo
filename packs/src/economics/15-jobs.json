@@ -1,0 +1,984 @@
+{
+ "id": "economics-jobs",
+ "text": "Name a job.",
+ "category": "misc",
+ "flavor": "Everyone up there has work to do. Down here there is only one job, and it is never finished.",
+ "rules": "Any job, trade or profession, paid or not, by its everyday name.",
+ "answers": [
+  {
+   "answer": "Teacher",
+   "aliases": [
+    "Teachers",
+    "Schoolteacher",
+    "Primary teacher",
+    "High school teacher",
+    "Tutor",
+    "Lecturer",
+    "Professor",
+    "Educator"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Doctor",
+   "aliases": [
+    "Doctors",
+    "GP",
+    "General practitioner",
+    "Physician",
+    "Surgeon",
+    "Dr",
+    "Medic"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Nurse",
+   "aliases": [
+    "Nurses",
+    "Midwife",
+    "Registered nurse"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Police officer",
+   "aliases": [
+    "Policeman",
+    "Policewoman",
+    "Police",
+    "Cop",
+    "Copper",
+    "Constable",
+    "Officer"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Firefighter",
+   "aliases": [
+    "Fireman",
+    "Firefighters",
+    "Firey",
+    "Firie"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lawyer",
+   "aliases": [
+    "Lawyers",
+    "Solicitor",
+    "Barrister",
+    "Attorney"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Judge",
+   "aliases": [
+    "Magistrate",
+    "Judges"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chef",
+   "aliases": [
+    "Cook",
+    "Chefs",
+    "Cooks"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Farmer",
+   "aliases": [
+    "Farmers",
+    "Grazier",
+    "Rancher",
+    "Dairy farmer"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Builder",
+   "aliases": [
+    "Builders",
+    "Carpenter",
+    "Chippy",
+    "Joiner",
+    "Bricklayer",
+    "Brickie",
+    "Tradie",
+    "Tradesman",
+    "Construction worker",
+    "Labourer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Plumber",
+   "aliases": [
+    "Plumbers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Electrician",
+   "aliases": [
+    "Sparky",
+    "Sparkie",
+    "Electricians"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mechanic",
+   "aliases": [
+    "Mechanics",
+    "Motor mechanic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pilot",
+   "aliases": [
+    "Pilots",
+    "Airline pilot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dentist",
+   "aliases": [
+    "Dentists",
+    "Orthodontist",
+    "Dental nurse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vet",
+   "aliases": [
+    "Veterinarian",
+    "Veterinary surgeon",
+    "Vets"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Accountant",
+   "aliases": [
+    "Accountants",
+    "Bookkeeper",
+    "Auditor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Engineer",
+   "aliases": [
+    "Engineers",
+    "Civil engineer",
+    "Software engineer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scientist",
+   "aliases": [
+    "Scientists",
+    "Physicist",
+    "Biologist",
+    "Researcher"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hairdresser",
+   "aliases": [
+    "Barber",
+    "Hairstylist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Waiter",
+   "aliases": [
+    "Waitress",
+    "Server",
+    "Barista",
+    "Bartender",
+    "Barman",
+    "Barmaid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shop assistant",
+   "aliases": [
+    "Cashier",
+    "Checkout operator",
+    "Retail assistant",
+    "Shopkeeper",
+    "Sales assistant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Driver",
+   "aliases": [
+    "Bus driver",
+    "Taxi driver",
+    "Truck driver",
+    "Truckie",
+    "Delivery driver",
+    "Courier",
+    "Chauffeur",
+    "Uber driver"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Soldier",
+   "aliases": [
+    "Soldiers",
+    "Airman",
+    "Marine",
+    "Army",
+    "Navy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Artist",
+   "aliases": [
+    "Painter",
+    "Sculptor",
+    "Illustrator"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Musician",
+   "aliases": [
+    "Singer",
+    "Drummer",
+    "Guitarist",
+    "Pianist",
+    "Composer",
+    "DJ"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Actor",
+   "aliases": [
+    "Actress",
+    "Actors"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Writer",
+   "aliases": [
+    "Author",
+    "Novelist",
+    "Poet",
+    "Journalist",
+    "Reporter",
+    "Editor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pharmacist",
+   "aliases": [
+    "Chemist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Architect",
+   "aliases": [
+    "Architects"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Programmer",
+   "aliases": [
+    "Developer",
+    "Coder",
+    "Software developer",
+    "Web developer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Postman",
+   "aliases": [
+    "Postie",
+    "Mail carrier",
+    "Postal worker",
+    "Mailman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cleaner",
+   "aliases": [
+    "Janitor",
+    "Caretaker",
+    "Custodian"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Banker",
+   "aliases": [
+    "Bank teller",
+    "Financial adviser",
+    "Stockbroker",
+    "Trader"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gardener",
+   "aliases": [
+    "Landscaper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Butcher",
+   "aliases": [
+    "Baker",
+    "Fishmonger",
+    "Grocer",
+    "Greengrocer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Athlete",
+   "aliases": [
+    "Footballer",
+    "Sportsperson",
+    "Cricketer",
+    "Coach"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Astronaut",
+   "aliases": [
+    "Astronauts"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fisherman",
+   "aliases": [
+    "Fisher",
+    "Fishermen",
+    "Deckhand"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Receptionist",
+   "aliases": [
+    "Secretary",
+    "Personal assistant",
+    "Office worker",
+    "Admin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Manager",
+   "aliases": [
+    "Boss",
+    "CEO",
+    "Director",
+    "Business owner"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paramedic",
+   "aliases": [
+    "Ambulance officer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Psychologist",
+   "aliases": [
+    "Counsellor",
+    "Therapist",
+    "Psychiatrist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Physiotherapist",
+   "aliases": [
+    "Physio"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Librarian",
+   "aliases": [
+    "Librarians"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Photographer",
+   "aliases": [
+    "Photographers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Designer",
+   "aliases": [
+    "Graphic designer",
+    "Fashion designer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Salesperson",
+   "aliases": [
+    "Sales rep",
+    "Real estate agent",
+    "Estate agent",
+    "Realtor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lifeguard",
+   "aliases": [
+    "Lifesaver"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zookeeper",
+   "tier": 3
+  },
+  {
+   "answer": "Miner",
+   "aliases": [
+    "Coal miner"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Painter and decorator",
+   "aliases": [
+    "House painter",
+    "Tiler",
+    "Plasterer",
+    "Roofer",
+    "Glazier"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Welder",
+   "aliases": [
+    "Boilermaker",
+    "Fitter",
+    "Machinist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Locksmith",
+   "tier": 3
+  },
+  {
+   "answer": "Tailor",
+   "aliases": [
+    "Seamstress",
+    "Dressmaker"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jeweller",
+   "aliases": [
+    "Jeweler",
+    "Watchmaker"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Optometrist",
+   "aliases": [
+    "Optician"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Flight attendant",
+   "aliases": [
+    "Air hostess",
+    "Steward",
+    "Stewardess"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Air traffic controller",
+   "tier": 3
+  },
+  {
+   "answer": "Security guard",
+   "aliases": [
+    "Bouncer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Politician",
+   "aliases": [
+    "Prime minister",
+    "President",
+    "Senator",
+    "MP",
+    "Mayor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Priest",
+   "aliases": [
+    "Minister",
+    "Vicar",
+    "Rabbi",
+    "Imam",
+    "Nun",
+    "Monk",
+    "Pastor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Social worker",
+   "aliases": [
+    "Youth worker",
+    "Carer",
+    "Nanny",
+    "Babysitter",
+    "Childcare worker"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Translator",
+   "aliases": [
+    "Interpreter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Surveyor",
+   "aliases": [
+    "Geologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Comedian",
+   "aliases": [
+    "Clown",
+    "Magician",
+    "Circus performer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dancer",
+   "aliases": [
+    "Ballerina"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Model",
+   "tier": 3
+  },
+  {
+   "answer": "YouTuber",
+   "aliases": [
+    "Influencer",
+    "Streamer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Detective",
+   "aliases": [
+    "Private investigator",
+    "Spy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Undertaker",
+   "aliases": [
+    "Funeral director",
+    "Mortician",
+    "Embalmer",
+    "Gravedigger"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Diver",
+   "aliases": [
+    "Commercial diver",
+    "Deep-sea diver"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sailor",
+   "aliases": [
+    "Captain",
+    "Ship's captain",
+    "Lighthouse keeper"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blacksmith",
+   "aliases": [
+    "Farrier"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shearer",
+   "aliases": [
+    "Jackaroo",
+    "Jillaroo",
+    "Stockman"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tour guide",
+   "aliases": [
+    "Park ranger",
+    "Ranger"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Crane operator",
+   "aliases": [
+    "Forklift driver"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Train driver",
+   "aliases": [
+    "Engine driver",
+    "Conductor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cartographer",
+   "tier": 4
+  },
+  {
+   "answer": "Archaeologist",
+   "aliases": [
+    "Palaeontologist",
+    "Paleontologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Actuary",
+   "tier": 4
+  },
+  {
+   "answer": "Sommelier",
+   "tier": 4
+  },
+  {
+   "answer": "Chimney sweep",
+   "tier": 4
+  },
+  {
+   "answer": "Taxidermist",
+   "tier": 4
+  },
+  {
+   "answer": "Cooper",
+   "aliases": [
+    "Wheelwright",
+    "Thatcher",
+    "Cobbler",
+    "Chandler",
+    "Fletcher"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Auctioneer",
+   "tier": 4
+  },
+  {
+   "answer": "Stenographer",
+   "aliases": [
+    "Court reporter"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lexicographer",
+   "tier": 4
+  },
+  {
+   "answer": "Ventriloquist",
+   "tier": 4
+  },
+  {
+   "answer": "Puppeteer",
+   "tier": 4
+  },
+  {
+   "answer": "Beekeeper",
+   "aliases": [
+    "Apiarist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Toll collector",
+   "tier": 4
+  },
+  {
+   "answer": "Knocker-up",
+   "tier": 5,
+   "lore": "Before alarm clocks, paid to tap on windows with a long pole each morning until the sleeper woke."
+  },
+  {
+   "answer": "Lamplighter",
+   "tier": 5
+  },
+  {
+   "answer": "Sin-eater",
+   "tier": 6,
+   "lore": "Paid with bread and ale to eat a meal set on a corpse, taking on the dead one's sins. Recorded in Wales and the English borders into the 1800s."
+  },
+  {
+   "answer": "Economist",
+   "tier": 3
+  },
+  {
+   "answer": "Statistician",
+   "tier": 3
+  },
+  {
+   "answer": "Mathematician",
+   "tier": 3
+  },
+  {
+   "answer": "Historian",
+   "tier": 3
+  },
+  {
+   "answer": "Philosopher",
+   "tier": 3
+  },
+  {
+   "answer": "Dietitian",
+   "tier": 3
+  },
+  {
+   "answer": "Nutritionist",
+   "tier": 3
+  },
+  {
+   "answer": "Radiographer",
+   "tier": 3
+  },
+  {
+   "answer": "Sonographer",
+   "tier": 3
+  },
+  {
+   "answer": "Anaesthetist",
+   "tier": 3
+  },
+  {
+   "answer": "Pathologist",
+   "tier": 3
+  },
+  {
+   "answer": "Podiatrist",
+   "tier": 3
+  },
+  {
+   "answer": "Chiropractor",
+   "tier": 3
+  },
+  {
+   "answer": "Occupational therapist",
+   "tier": 3
+  },
+  {
+   "answer": "Speech pathologist",
+   "tier": 3
+  },
+  {
+   "answer": "Principal",
+   "tier": 3
+  },
+  {
+   "answer": "Teacher's aide",
+   "tier": 3
+  },
+  {
+   "answer": "Lab technician",
+   "tier": 3
+  },
+  {
+   "answer": "IT support",
+   "tier": 3
+  },
+  {
+   "answer": "Data scientist",
+   "tier": 3
+  },
+  {
+   "answer": "Analyst",
+   "tier": 3
+  },
+  {
+   "answer": "Consultant",
+   "tier": 3
+  },
+  {
+   "answer": "Project manager",
+   "tier": 3
+  },
+  {
+   "answer": "Recruiter",
+   "tier": 3
+  },
+  {
+   "answer": "Copywriter",
+   "tier": 3
+  },
+  {
+   "answer": "Producer",
+   "tier": 3
+  },
+  {
+   "answer": "Film director",
+   "tier": 3
+  },
+  {
+   "answer": "Camera operator",
+   "tier": 3
+  },
+  {
+   "answer": "Animator",
+   "tier": 3
+  },
+  {
+   "answer": "Game developer",
+   "tier": 3
+  },
+  {
+   "answer": "Florist",
+   "tier": 3
+  },
+  {
+   "answer": "Stonemason",
+   "tier": 3
+  },
+  {
+   "answer": "Concreter",
+   "tier": 3
+  },
+  {
+   "answer": "Scaffolder",
+   "tier": 3
+  },
+  {
+   "answer": "Arborist",
+   "tier": 3
+  },
+  {
+   "answer": "Logger",
+   "tier": 3
+  },
+  {
+   "answer": "Jockey",
+   "tier": 3
+  },
+  {
+   "answer": "Dog walker",
+   "tier": 3
+  },
+  {
+   "answer": "Pet groomer",
+   "tier": 3
+  },
+  {
+   "answer": "Pastry chef",
+   "tier": 3
+  },
+  {
+   "answer": "Kitchen hand",
+   "tier": 3
+  },
+  {
+   "answer": "Dishwasher",
+   "tier": 3
+  },
+  {
+   "answer": "Fruit picker",
+   "tier": 3
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Job",
+   "aliases": [
+    "Jobs",
+    "Work",
+    "Worker",
+    "Employee"
+   ],
+   "reason": "Which one? The deep wants a name."
+  },
+  {
+   "answer": "Student",
+   "aliases": [
+    "Unemployed",
+    "Retired",
+    "Pupil"
+   ],
+   "reason": "Not a job, though it can feel like one."
+  }
+ ],
+ "section": "Starters"
+}

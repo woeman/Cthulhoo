@@ -1,0 +1,34 @@
+id: australian-states
+text: Name a state or territory of Australia.
+category: geography
+flavor: Six states, a clutch of territories, and a red silence in the middle that belongs to no one.
+rules: Any of the six states, the mainland territories or Australia's external territories, by name or usual abbreviation.
+---
+1 New South Wales | NSW | N.S.W. | New South Whales | Premier State
+1 Victoria | Vic | VIC. | Victora | Garden State
+1 Queensland | QLD | Qld. | Queens Land | Sunshine State | Queenland
+2 Western Australia | WA | W.A. | West Australia | Western Aus | West Aus
+2 Tasmania | Tas | Tassie | Tazzie | Tasmainia | Van Diemen's Land | Apple Isle | Lutruwita
+2 South Australia | SA | S.A. | South Aus | Sth Australia
+2 Northern Territory | NT | N.T. | The Territory | Top End | Northern Territories | North Territory
+3 Australian Capital Territory | ACT | A.C.T. | Canberra | Capital Territory | Federal Capital Territory
+4 Jervis Bay Territory | Jervis Bay | JBT
+4 Norfolk Island | Norfolk | Norfolk Is
+4 Christmas Island | Christmas Is | Territory of Christmas Island
+5 Cocos (Keeling) Islands | Cocos Islands | Keeling Islands | Cocos Keeling Islands | Cocos | Cocos Island
+5 Australian Antarctic Territory | AAT | Antarctic Territory | Australian Antarctica | Antarctica
+5 Lord Howe Island | Lord Howe
+5 Torres Strait Islands | Torres Strait
+5 Papua | Territory of Papua | Territory of New Guinea | Papua New Guinea | Territory of Papua and New Guinea | PNG | New Guinea
+5 Nauru | Territory of Nauru
+5 Central Australia | Territory of Central Australia
+5 North Australia | Territory of North Australia
+5 Macquarie Island
+6 Heard Island and McDonald Islands | Heard Island | McDonald Islands | Heard and McDonald Islands | HIMI | Heard Island and the McDonald Islands :: Home to Big Ben, an active volcano that is the highest Australian peak outside Antarctica. Nobody lives there.
+6 Ashmore and Cartier Islands | Ashmore Reef | Cartier Island | Ashmore and Cartier | Ashmore Islands :: Uninhabited specks of sand and reef in the Timor Sea, closer to Indonesia than to any Australian town.
+6 Coral Sea Islands | Coral Sea Islands Territory | Coral Sea Territory | Willis Island :: A million square kilometres of sea and a few sandy cays. Its only residents are four weather staff on Willis Island.
+x State | Territory | States | Australia | Aussie | Mainland :: Which one? The deep wants a name.
+x New Zealand | NZ | Aotearoa :: Invited to join in 1901, and declined. It is still welcome under the constitution.
+x Sydney | Melbourne | Brisbane | Perth | Adelaide | Hobart | Darwin | Gold Coast | Newcastle | Alice Springs :: A city, not a state or territory.
+x Fiji | Bali :: Not part of Australia, however many Australians are there right now.
+- North Queensland | Northern Australia | New England | Eastern Australia | New South | Victorian

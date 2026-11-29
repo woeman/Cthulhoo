@@ -1,0 +1,104 @@
+id: jobs
+text: Name a job.
+category: misc
+flavor: Everyone up there has work to do. Down here there is only one job, and it is never finished.
+rules: Any job, trade or profession, paid or not, by its everyday name.
+---
+1 Teacher | Teachers | Schoolteacher | School teacher | Primary teacher | High school teacher | Tutor | Lecturer | Professor | Educator
+1 Doctor | Doctors | GP | General practitioner | Physician | Surgeon | Dr | Medic
+1 Nurse | Nurses | Midwife | Registered nurse
+1 Police officer | Policeman | Policewoman | Police | Cop | Copper | Constable | Officer
+1 Firefighter | Fireman | Firefighters | Firey | Firie
+1 Lawyer | Lawyers | Solicitor | Barrister | Attorney
+2 Judge | Magistrate | Judges
+1 Chef | Cook | Chefs | Cooks
+1 Farmer | Farmers | Grazier | Rancher | Dairy farmer
+2 Builder | Builders | Carpenter | Chippy | Joiner | Bricklayer | Brickie | Tradie | Tradesman | Construction worker | Labourer
+2 Plumber | Plumbers
+2 Electrician | Sparky | Sparkie | Electricians
+2 Mechanic | Mechanics | Motor mechanic
+2 Pilot | Pilots | Airline pilot
+2 Dentist | Dentists | Orthodontist | Dental nurse
+2 Vet | Veterinarian | Veterinary surgeon | Vets
+2 Accountant | Accountants | Bookkeeper | Auditor
+2 Engineer | Engineers | Civil engineer | Software engineer
+2 Scientist | Scientists | Physicist | Biologist | Researcher
+2 Hairdresser | Barber | Hairstylist | Hair stylist
+2 Waiter | Waitress | Server | Barista | Bartender | Barman | Barmaid
+2 Shop assistant | Cashier | Checkout operator | Retail assistant | Shopkeeper | Sales assistant
+2 Driver | Bus driver | Taxi driver | Truck driver | Truckie | Delivery driver | Courier | Chauffeur | Uber driver
+2 Soldier | Soldiers | Airman | Marine | Army | Navy
+2 Artist | Painter | Sculptor | Illustrator
+2 Musician | Singer | Drummer | Guitarist | Pianist | Composer | DJ
+2 Actor | Actress | Actors
+2 Writer | Author | Novelist | Poet | Journalist | Reporter | Editor
+2 Pharmacist | Chemist
+2 Architect | Architects
+2 Programmer | Developer | Coder | Software developer | Web developer
+2 Postman | Postie | Mail carrier | Postal worker | Mailman
+2 Cleaner | Janitor | Caretaker | Custodian
+2 Banker | Bank teller | Financial adviser | Stockbroker | Trader
+2 Gardener | Landscaper
+2 Butcher | Baker | Fishmonger | Grocer | Greengrocer
+2 Athlete | Footballer | Sportsperson | Cricketer | Coach
+2 Astronaut | Astronauts
+2 Fisherman | Fisher | Fishermen | Deckhand
+2 Receptionist | Secretary | Personal assistant | Office worker | Admin
+2 Manager | Boss | CEO | Director | Business owner
+2 Paramedic | Ambulance officer
+2 Psychologist | Counsellor | Therapist | Psychiatrist
+2 Physiotherapist | Physio
+2 Librarian | Librarians
+2 Photographer | Photographers
+2 Designer | Graphic designer | Fashion designer
+2 Salesperson | Sales rep | Real estate agent | Estate agent | Realtor
+3 Lifeguard | Lifesaver
+3 Zookeeper | Zoo keeper
+3 Miner | Coal miner
+3 Painter and decorator | House painter | Tiler | Plasterer | Roofer | Glazier
+3 Welder | Boilermaker | Fitter | Machinist
+3 Locksmith
+3 Tailor | Seamstress | Dressmaker
+3 Jeweller | Jeweler | Watchmaker
+3 Optometrist | Optician
+3 Flight attendant | Air hostess | Steward | Stewardess
+3 Air traffic controller
+3 Security guard | Bouncer
+3 Politician | Prime minister | President | Senator | MP | Mayor
+3 Priest | Minister | Vicar | Rabbi | Imam | Nun | Monk | Pastor
+3 Social worker | Youth worker | Carer | Nanny | Babysitter | Childcare worker
+3 Translator | Interpreter
+3 Surveyor | Geologist
+3 Comedian | Clown | Magician | Circus performer
+3 Dancer | Ballerina
+3 Model
+3 YouTuber | Influencer | Streamer
+3 Detective | Private investigator | Spy
+3 Undertaker | Funeral director | Mortician | Embalmer | Gravedigger
+3 Diver | Commercial diver | Deep-sea diver
+3 Sailor | Captain | Ship's captain | Lighthouse keeper
+3 Blacksmith | Farrier
+3 Shearer | Jackaroo | Jillaroo | Stockman
+3 Tour guide | Park ranger | Ranger
+3 Crane operator | Forklift driver
+3 Train driver | Engine driver | Conductor
+4 Cartographer
+4 Archaeologist | Palaeontologist | Paleontologist
+4 Actuary
+4 Sommelier
+4 Chimney sweep
+4 Taxidermist
+4 Cooper | Wheelwright | Thatcher | Cobbler | Chandler | Fletcher
+4 Auctioneer
+4 Stenographer | Court reporter
+4 Lexicographer
+4 Ventriloquist
+4 Puppeteer
+4 Beekeeper | Apiarist
+4 Toll collector
+5 Knocker-up :: Before alarm clocks, paid to tap on windows with a long pole each morning until the sleeper woke.
+5 Lamplighter
+6 Sin-eater | Sin eater :: Paid with bread and ale to eat a meal set on a corpse, taking on the dead one's sins. Recorded in Wales and the English borders into the 1800s.
+3+ Economist | Statistician | Mathematician | Historian | Philosopher | Dietitian | Nutritionist | Radiographer | Sonographer | Anaesthetist | Pathologist | Podiatrist | Chiropractor | Occupational therapist | Speech pathologist | Principal | Teacher's aide | Lab technician | IT support | Data scientist | Analyst | Consultant | Project manager | Recruiter | Copywriter | Producer | Film director | Camera operator | Animator | Game developer | Florist | Stonemason | Concreter | Scaffolder | Arborist | Logger | Jockey | Dog walker | Pet groomer | Pastry chef | Kitchen hand | Dishwasher | Fruit picker
+x Job | Jobs | Work | Worker | Employee :: Which one? The deep wants a name.
+x Student | Unemployed | Retired | Pupil :: Not a job, though it can feel like one.

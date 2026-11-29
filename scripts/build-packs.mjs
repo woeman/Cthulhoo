@@ -101,7 +101,7 @@ function parseSource(path, packId) {
     if (!m) continue;
     const [, k, v] = m;
     if (k === "exact") prompt.exact = true;
-    else if (["listing", "mode", "tail", "curated"].includes(k)) meta[k] = v.trim();
+    else if (["listing", "mode", "tail", "curated", "pool"].includes(k)) meta[k] = v.trim();
     else prompt[k] = v.trim();
   }
   if (packId && !prompt.id?.startsWith(`${packId}-`)) throw new Error(`${path}: id must start with "${packId}-"`);
@@ -112,7 +112,7 @@ function parseSource(path, packId) {
   for (const raw of body.split("\n")) {
     const line = raw.trim();
     if (!line || line.startsWith("#")) continue;
-    const m = line.match(/^([1-6]|[x!-])(\*?)\s+(.*)$/);
+    const m = line.match(/^([1-6]|[x!-])([*+]?)\s+(.*)$/);
     if (!m) throw new Error(`${path}: cannot read line "${line}"`);
     const [, kind, star, restOfLine] = m;
     const [namesPart, extra] = restOfLine.split(/\s+::\s+/);
@@ -124,6 +124,13 @@ function parseSource(path, packId) {
       if (names.length > 1) t.aliases = names.slice(1);
       t.reason = extra.trim();
       traps.push(t);
+    } else if (star === "+") {
+      // "5+ A | B | C": a run of separate answers of one tier, each its own name.
+      names.forEach((name, i) => {
+        const a = { answer: name, tier: Number(kind) };
+        if (extra && i === 0) a.lore = extra.trim();
+        answers.push(a);
+      });
     } else {
       const a = { answer: names[0] };
       if (names.length > 1) a.aliases = names.slice(1);
@@ -171,6 +178,20 @@ function settle(id, answers, traps, decoys, exact) {
   return { claimAll, owners };
 }
 
+// Every built question on disk by id (data/ except the easy file, and packs/), for "pool:".
+let lookup = null;
+function bankLookup() {
+  if (lookup) return lookup;
+  lookup = new Map();
+  for (const dir of ["data", "packs"]) {
+    for (const f of readdirSync(join(root, dir)).filter((f) => f.endsWith(".json") && f !== "easy.json" && f !== "index.json")) {
+      const bank = JSON.parse(readFileSync(join(root, dir, f), "utf8"));
+      for (const q of Array.isArray(bank.prompts) ? bank.prompts : []) if (!lookup.has(q.id)) lookup.set(q.id, q);
+    }
+  }
+  return lookup;
+}
+
 function buildPrompt(path, packId) {
   const parsed = parseSource(path, packId);
   const { prompt, meta, traps, decoys } = parsed;
@@ -216,6 +237,31 @@ function buildPrompt(path, packId) {
     }
     for (const a of [...all, ...tail]) if (a.aliases && a.aliases.length === 0) delete a.aliases;
   }
+  if (meta.pool) {
+    // "pool: bones, organs": a broad question also accepts everything these
+    // narrower questions accept, one tier deeper (4 at least, 5 at most) and
+    // without lore, wherever its own lines do not already cover the spelling.
+    const ownKey = new Map();
+    for (const o of all) for (const f of [o.answer, ...(o.aliases ?? [])]) for (const k of keysOf(f, exact)) if (!ownKey.has(k)) ownKey.set(k, o);
+    for (const id of meta.pool.split(",").map((x) => x.trim()).filter(Boolean)) {
+      const from = bankLookup().get(id);
+      if (!from) throw new Error(`${path}: pool names unknown question "${id}"`);
+      for (const a of from.answers) {
+        // A pooled answer that this question already names (any spelling in
+        // common) is the same thing: its other spellings join that answer, so a
+        // slip of "Koala" is never credited as a deeper pooled "Native bear".
+        const forms = [a.answer, ...(a.aliases ?? [])];
+        const home = forms.map((f) => ownKey.get(keysOf(f, exact)[0])).find(Boolean);
+        if (home) {
+          home.aliases = [...(home.aliases ?? []), ...forms];
+          continue;
+        }
+        const out = { answer: a.answer, tier: Math.min(5, Math.max(4, a.tier + 1)) };
+        if (a.aliases?.length) out.aliases = [...a.aliases];
+        tail.push(out);
+      }
+    }
+  }
   const s = settle(prompt.id, all, traps, decoys, exact);
   const outAnswers = s.claimAll(all, "answer");
   const outTraps = s.claimAll(traps, "trap");
@@ -230,6 +276,19 @@ function buildPrompt(path, packId) {
   if (outTraps.length) out.traps = outTraps;
   if (decoyItems.length) out.decoys = decoyItems.map((d) => d.answer);
   return out;
+}
+
+// ---------------------------------------------------- easy daily file ----
+// The easy daily questions are written in the same plain-text format, in
+// data/src/easy/*.txt (each names its own category), and built into
+// data/easy.json. They are ordinary daily questions once built.
+const easyDir = join(root, "data", "src", "easy");
+if (existsSync(easyDir)) {
+  const prompts = readdirSync(easyDir).filter((f) => f.endsWith(".txt")).sort().map((f) => buildPrompt(join(easyDir, f), null));
+  if (prompts.length) {
+    writeFileSync(join(root, "data", "easy.json"), JSON.stringify({ prompts }) + "\n");
+    console.log(`easy daily questions: ${prompts.length} prompts, ${prompts.reduce((n, q) => n + q.answers.length, 0)} answers`);
+  }
 }
 
 // Every daily question in data/, by id, for the reused questions below.
@@ -279,3 +338,41 @@ for (const packId of readdirSync(srcDir).sort()) {
 index.sort((a, b) => (a.order ?? 99) - (b.order ?? 99));
 writeFileSync(join(outDir, "index.json"), JSON.stringify({ packs: index }, null, 1) + "\n");
 if (!quiet) for (const n of notes) console.log(`note  ${n}`);
+
+// ---------------------------------------------------- difficulty labels ----
+// data/difficulty.json is built, never edited by hand, from data/src/difficulty.txt
+// (lines "easy: id, id, ..." and "hard: id, id, ..."; # starts a comment) and the
+// easy daily file: every question in data/easy.json is easy and asked only in
+// Easy mode ("easyOnly"), so the Classic plan never moves for them. A class
+// pack's copy of a daily question (<pack>-<daily id>) takes the daily label
+// unless it has its own. Anything unlabelled is medium.
+{
+  const labels = new Map();
+  const src = join(root, "data", "src", "difficulty.txt");
+  if (existsSync(src)) {
+    for (const raw of readFileSync(src, "utf8").split("\n")) {
+      const line = raw.replace(/#.*/, "").trim();
+      if (!line) continue;
+      const m = line.match(/^(easy|hard):\s*(.*)$/);
+      if (!m) throw new Error(`data/src/difficulty.txt: cannot read line "${line}"`);
+      for (const id of m[2].split(",").map((x) => x.trim()).filter(Boolean)) {
+        if (labels.has(id) && labels.get(id) !== m[1]) throw new Error(`data/src/difficulty.txt: "${id}" is labelled both easy and hard`);
+        labels.set(id, m[1]);
+      }
+    }
+  }
+  const easyFile = join(root, "data", "easy.json");
+  const easyOnly = existsSync(easyFile) ? JSON.parse(readFileSync(easyFile, "utf8")).prompts.map((p) => p.id) : [];
+  for (const id of easyOnly) labels.set(id, "easy");
+  for (const entry of index) {
+    const packId = entry.file.replace(/\.json$/, "");
+    for (const p of JSON.parse(readFileSync(join(outDir, entry.file), "utf8")).prompts) {
+      const daily = p.id.slice(packId.length + 1);
+      if (!labels.has(p.id) && labels.has(daily)) labels.set(p.id, labels.get(daily));
+    }
+  }
+  const difficulty = Object.fromEntries([...labels].sort(([a], [b]) => (a < b ? -1 : 1)));
+  writeFileSync(join(root, "data", "difficulty.json"), JSON.stringify({ difficulty, easyOnly: [...easyOnly].sort() }, null, 1) + "\n");
+  const count = (lv) => [...labels.values()].filter((v) => v === lv).length;
+  console.log(`difficulty: ${count("easy")} easy, ${count("hard")} hard (${easyOnly.length} asked only in Easy mode)`);
+}

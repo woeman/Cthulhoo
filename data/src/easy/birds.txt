@@ -1,0 +1,107 @@
+id: birds
+text: Name a bird.
+category: nature
+flavor: They were dinosaurs once. On the wire outside your window, some of them still remember.
+rules: Any kind of bird, wild or tame, by its everyday name or its species. Birds from fiction don't count.
+pool: birds-of-prey, flightless-birds
+---
+1 Robin | Robins | Robin redbreast | European robin | American robin
+1 Sparrow | Sparrows | House sparrow
+1 Eagle | Eagles | Bald eagle | Golden eagle | Wedge-tailed eagle | Wedgie
+1 Parrot | Parrots | Polly
+1 Pigeon | Pigeons | Dove | Doves | Rock dove | Rock pigeon | Turtle dove | Wood pigeon
+1 Owl | Owls | Barn owl | Snowy owl | Tawny owl | Hoot owl
+1 Penguin | Penguins | Emperor penguin | Little penguin | Fairy penguin | King penguin
+2 Crow | Crows | Raven | Ravens | Rook | Jackdaw | Magpie | Magpies | Australian magpie | Currawong
+2 Duck | Ducks | Duckling | Mallard | Drake
+2 Swan | Swans | Black swan | Mute swan | Cygnet
+2 Seagull | Gull | Gulls | Seagulls | Silver gull
+2 Chicken | Hen | Rooster | Cockerel | Chook | Chooks | Chickens
+2 Kookaburra | Laughing kookaburra | Kookaburras
+2 Cockatoo | Sulphur-crested cockatoo | Galah | Corella | Cocky
+2 Budgie | Budgerigar | Budgies
+2 Emu | Emus
+2 Ostrich | Ostriches
+2 Flamingo | Flamingos | Flamingoes
+2 Hummingbird | Hummingbirds | Humming bird
+2 Peacock | Peafowl | Peahen | Peacocks
+2 Hawk | Hawks | Falcon | Falcons | Peregrine falcon | Kestrel
+2 Blackbird | Blackbirds
+2 Woodpecker | Woodpeckers
+2 Turkey | Turkeys
+2 Goose | Geese | Gander | Gosling
+2 Kiwi | Kiwis
+2 Pelican | Pelicans
+2 Lorikeet | Rainbow lorikeet | Lorikeets
+2 Starling | Starlings
+2 Canary | Canaries
+3 Blue jay | Jay | Jays
+3 Cardinal | Northern cardinal
+3 Wren | Wrens | Fairy-wren | Superb fairy-wren | Blue wren
+3 Finch | Finches | Goldfinch | Zebra finch | Chaffinch | Bullfinch | Greenfinch
+3 Swallow | Swallows | Welcome swallow | Martin | House martin
+3 Swift | Swifts
+3 Thrush | Song thrush | Mistle thrush
+3 Heron | Herons | Egret | Egrets | Grey heron
+3 Stork | Storks
+3 Crane | Cranes | Brolga
+3 Ibis | Bin chicken | Australian white ibis | Tip turkey | Ibises
+3 Toucan | Toucans
+3 Macaw | Macaws
+3 Cockatiel | Cockatiels
+3 Vulture | Vultures | Condor | Buzzard
+3 Albatross | Albatrosses
+3 Puffin | Puffins
+3 Kingfisher | Kingfishers
+3 Lyrebird | Superb lyrebird
+3 Cassowary | Cassowaries
+3 Pheasant | Pheasants
+3 Quail | Quails
+3 Lark | Skylark | Larks
+3 Nightingale | Nightingales
+3 Tit | Blue tit | Great tit | Chickadee
+3 Myna | Mynah | Indian myna | Noisy miner | Miner bird
+3 Willie wagtail | Wagtail
+3 Cuckoo | Cuckoos
+3 Rosella | Crimson rosella | Eastern rosella
+3 Tawny frogmouth | Frogmouth
+3 Cormorant | Shag
+3 Oriole | Baltimore oriole
+4 Bowerbird | Satin bowerbird
+4 Kea
+4 Kakapo
+4 Tui
+4 Dodo :: Gone from Mauritius by about 1690, not a century after sailors first came ashore.
+4 Bird of paradise | Birds of paradise
+4 Roadrunner
+4 Mockingbird
+4 Grouse | Ptarmigan
+4 Partridge
+4 Sandpiper | Curlew | Plover | Lapwing | Masked lapwing | Spur-winged plover
+4 Osprey
+4 Tern | Arctic tern
+4 Gannet | Booby | Blue-footed booby
+4 Hornbill
+4 Nuthatch
+4 Treecreeper
+4 Warbler
+4 Pardalote
+4 Honeyeater
+4 Moorhen | Coot | Swamphen | Purple swamphen | Pukeko
+4 Grebe
+4 Loon | Diver
+4 Bittern
+4 Spoonbill
+4 Frigatebird | Frigate bird
+4 Shoebill
+4 Secretary bird
+4 Quetzal
+4 Hoatzin
+5 Bee hummingbird :: The smallest bird alive, about five centimetres long, with a nest the size of a thimble.
+5 Passenger pigeon :: Once perhaps the commonest bird in North America. The last, named Martha, died in a zoo in 1914.
+6 Huia :: A New Zealand bird gone since about 1907. The male's beak was short and stout, the female's long and curved, as if two birds shared one name.
+x Bat | Bats | Flying fox :: A bat is a mammal, not a bird.
+x Pterodactyl | Pterosaur | Pteranodon :: A flying reptile, not a bird.
+x Phoenix | Thunderbird | Roc | Griffin | Big Bird | Tweety | Woody Woodpecker | Daffy Duck | Donald Duck :: A bird of story. The deep wants a real one.
+x Bird | Birds :: Which one? The deep wants a name.
+x Butterfly | Bee | Dragonfly | Moth :: An insect, not a bird.

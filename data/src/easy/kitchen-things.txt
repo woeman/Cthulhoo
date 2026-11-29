@@ -1,0 +1,93 @@
+id: kitchen-things
+text: Name something you would find in a kitchen.
+category: misc
+flavor: The knives are kept in a drawer, for now. In the small hours the fridge hums a tune nobody taught it.
+rules: Any appliance, utensil, piece of cookware, fitting or food you would find in a kitchen. Food counts, but it will not take you deep.
+pool: hand-tools, fruits, vegetables, cheeses, breads, sauces, herbs-spices, nuts
+---
+1 Fridge | Refrigerator | Refridgerator | Freezer | Fridge freezer | Icebox
+1 Oven | Stove | Cooker | Range | Cooktop | Hob | Stovetop
+1 Microwave | Microwave oven
+1 Knife | Knives | Kitchen knife | Bread knife | Carving knife | Chef's knife
+1 Fork | Forks
+1 Spoon | Spoons | Teaspoon | Tablespoon | Wooden spoon | Soup spoon | Dessert spoon
+1 Sink | Kitchen sink | Tap | Taps | Faucet
+1 Plate | Plates | Dish | Dishes | Bowl | Bowls
+1 Kettle | Electric kettle | Jug
+1 Toaster | Sandwich press | Jaffle iron | Toastie maker
+1 Frying pan | Pan | Skillet | Fry pan | Wok
+2 Saucepan | Pot | Pots | Pots and pans | Stockpot | Casserole dish | Dutch oven
+2 Cup | Cups | Mug | Mugs | Teacup | Glass | Glasses | Tumbler
+2 Dishwasher
+2 Blender | Food processor | Stick blender | Mixer | Stand mixer | Thermomix | Nutribullet
+2 Spatula | Egg flip | Fish slice | Turner
+2 Whisk | Egg beater
+2 Ladle
+2 Tongs
+2 Peeler | Potato peeler | Vegetable peeler
+2 Grater | Cheese grater
+2 Can opener | Tin opener | Bottle opener | Corkscrew
+2 Chopping board | Cutting board
+2 Rolling pin
+2 Colander | Strainer | Sieve
+2 Measuring cup | Measuring cups | Measuring spoons | Measuring jug
+2 Scales | Kitchen scales
+2 Tea towel | Dish towel | Dishcloth | Sponge | Scourer | Steel wool | Dish brush
+2 Bin | Rubbish bin | Garbage bin | Trash can | Compost bin | Recycling bin
+2 Cupboard | Cupboards | Cabinet | Pantry | Drawer | Drawers | Shelf | Bench | Benchtop | Countertop | Island
+2 Coffee machine | Coffee maker | Espresso machine | Percolator | French press | Plunger | Moka pot | Nespresso
+2 Teapot | Tea pot
+2 Chopsticks
+2 Baking tray | Oven tray | Cake tin | Muffin tin | Baking dish | Roasting tin | Loaf tin
+2 Mixing bowl
+2 Oven mitt | Oven gloves | Pot holder
+2 Apron
+2 Tupperware | Container | Lunchbox | Glad wrap | Cling film | Foil | Tin foil | Aluminium foil | Baking paper
+2 Rice cooker | Slow cooker | Pressure cooker | Air fryer | Deep fryer | Bread maker | Waffle maker
+2 Salt and pepper | Salt shaker | Pepper grinder | Pepper mill
+2 Kitchen table | Table | Chairs | Stool | Bar stool
+2 Dish rack | Dish drainer | Drying rack
+2 Cookbook | Recipe book
+3 Pestle and mortar | Mortar and pestle
+3 Garlic press | Garlic crusher
+3 Masher | Potato masher
+3 Funnel
+3 Skewer | Skewers | Toothpick
+3 Timer | Egg timer | Kitchen timer | Clock
+3 Rangehood | Extractor fan | Exhaust fan
+3 Pizza cutter | Pizza stone
+3 Ice cube tray | Ice tray
+3 Juicer | Citrus press | Lemon squeezer
+3 Zester | Microplane | Mandoline
+3 Piping bag | Cookie cutter | Pastry brush | Cooling rack
+3 Salad spinner
+3 Meat thermometer | Thermometer
+3 Kitchen scissors | Scissors
+3 Napkin | Napkins | Serviette | Placemat | Tablecloth
+3 Fruit bowl
+3 Spice rack
+3 Knife block | Knife sharpener | Steel
+3 Teaspoon holder | Utensil holder | Cutlery drawer | Cutlery
+3 Fire extinguisher | Fire blanket | Smoke alarm
+3 Splashback | Tiles
+3 Dishwashing liquid | Detergent | Dish soap
+3 Butter dish | Bread bin | Cake stand | Cookie jar | Biscuit tin
+3 Gravy boat | Carafe | Decanter | Pitcher
+3 Paper towel | Kitchen roll
+3 Magnet | Fridge magnet
+4 Mezzaluna
+4 Tagine
+
+4 Ramekin
+4 Bain-marie | Double boiler
+4 Chinois
+4 Spurtle
+4 Soda stream | SodaStream
+4 Sous vide
+4 Salamander grill
+4 Aga | Range cooker
+4 Lazy Susan
+6 Turnspit | Turnspit dog :: A short-legged dog bred to run in a wheel by the fire, turning the roasting spit. The breed died out in the 1800s.
+3+ Milk | Eggs | Butter | Flour | Sugar | Salt | Rice | Pasta | Cereal | Tea bags | Coffee beans | Honey | Jam | Vegemite | Oil | Olive oil | Vinegar
+x Kitchen | Food :: Which thing? The deep wants a name.
+x Bed | Toilet | Bath | Shower | Sofa | Couch :: That one lives in another room.

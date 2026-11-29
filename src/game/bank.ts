@@ -13,9 +13,19 @@ import type { AnswerDef, BankDay, PromptDef, PromptMeta, ThemeCopy, TrapDef } fr
 // first load growing with it. Where the data cannot fill a day, the placeholders
 // in src/content make up the numbers.
 
+/** How hard a question is: data/difficulty.json labels easy and hard ones, and the rest are medium. */
+export type Level = 'easy' | 'medium' | 'hard';
+
 export interface Bank {
-  /** Every question of the daily bank, without its answers: the day's plan and the topics are made from these. */
+  /**
+   * Every question of the Classic daily bank, without its answers: the day's plan and the topics are made from these.
+   * The questions asked only in Easy mode are not among them, so adding them never moves a Classic day.
+   */
   prompts: PromptMeta[];
+  /** Easy mode's questions: every daily question labelled easy, those asked only in Easy mode included. */
+  easy: PromptMeta[];
+  /** A question's level, daily or class pack. */
+  level(id: string): Level;
   /** The questions that are here whole: those fetched so far, and a class pack's once it is loaded. */
   byId: Map<string, PromptDef>;
   days: BankDay[];
@@ -217,6 +227,17 @@ export interface BankParts {
   fallback?: unknown;
   /** How a question's file is fetched; without it, only what is bundled can be had. */
   fetchJson?: BankFetcher | null;
+  /** The difficulty labels, { id: "easy" | "hard" }, as written. */
+  difficulty?: Record<string, unknown>;
+  /** Ids asked only in Easy mode, as written. */
+  easyOnly?: unknown[];
+}
+
+/** A level reader from the labels as written: anything but "easy" or "hard" is medium. */
+export function levelsFrom(raw: Record<string, unknown> | undefined): (id: string) => Level {
+  const labels = new Map<string, Level>();
+  for (const [id, v] of Object.entries(isObj(raw) ? raw : {})) if (v === 'easy' || v === 'hard') labels.set(id, v);
+  return (id) => labels.get(id) ?? 'medium';
 }
 
 /** The bank's questions and how to have them whole: everything but the theme. */
@@ -275,8 +296,15 @@ export function makeBank(parts: BankParts): Omit<Bank, 'theme'> {
     return load;
   };
 
+  const level = levelsFrom(parts.difficulty);
+  const easyOnly = new Set((Array.isArray(parts.easyOnly) ? parts.easyOnly : []).filter((id): id is string => typeof id === 'string'));
+  const all = [...entries.values()].map((e) => e.meta);
+  const classic = all.filter((p) => !easyOnly.has(p.id));
   return {
-    prompts: [...entries.values()].map((e) => e.meta),
+    // A bank of only Easy questions still plays Classic from them rather than from nothing.
+    prompts: classic.length >= PROMPTS_PER_DAY ? classic : all,
+    easy: all.filter((p) => level(p.id) === 'easy'),
+    level,
     byId,
     days,
     source,
@@ -292,6 +320,8 @@ export function wholeBank(prompts: PromptDef[], days: BankDay[] = []): Omit<Bank
   const byId = new Map(own);
   return {
     prompts,
+    easy: [],
+    level: () => 'medium',
     byId,
     days,
     source: 'data',
@@ -304,5 +334,5 @@ export function wholeBank(prompts: PromptDef[], days: BankDay[] = []): Omit<Bank
 /** The bank the build made. In a page, questions are fetched from beside it; elsewhere only bundled ones can be had. */
 export function loadBank(fetchJson: BankFetcher | null = typeof document === 'undefined' ? null : bankFetcher(document.baseURI)): Bank {
   const theme = built.theme ? buildTheme(built.theme) : PLACEHOLDER_THEME;
-  return { ...makeBank({ index: built.prompts, days: built.days, bundled: built.bundled, fallback: placeholderBank, fetchJson }), theme };
+  return { ...makeBank({ index: built.prompts, days: built.days, bundled: built.bundled, fallback: placeholderBank, fetchJson, difficulty: built.difficulty, easyOnly: built.easyOnly }), theme };
 }

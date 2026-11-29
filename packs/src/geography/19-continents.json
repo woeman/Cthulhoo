@@ -1,0 +1,308 @@
+{
+ "id": "geography-continents",
+ "text": "Name a continent.",
+ "category": "geography",
+ "flavor": "Seven great rafts of stone, drifting on a sea of fire. They have been one before. They will be again.",
+ "rules": "Any of the seven continents, or a continent on another common way of counting them. Lost supercontinents count too.",
+ "answers": [
+  {
+   "answer": "Africa",
+   "tier": 1
+  },
+  {
+   "answer": "Asia",
+   "tier": 1
+  },
+  {
+   "answer": "Europe",
+   "tier": 1
+  },
+  {
+   "answer": "Australia",
+   "aliases": [
+    "Oceania",
+    "Australasia",
+    "Australia and Oceania",
+    "Australia/Oceania",
+    "Sahul",
+    "Oz",
+    "Straya"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "North America",
+   "aliases": [
+    "N America",
+    "Northern America",
+    "Nth America"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "South America",
+   "aliases": [
+    "S America",
+    "Latin America",
+    "Sth America"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Antarctica",
+   "aliases": [
+    "Antarctic",
+    "Antartica",
+    "Antartic",
+    "South Pole"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eurasia",
+   "aliases": [
+    "Euro-Asia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "America",
+   "aliases": [
+    "The Americas"
+   ],
+   "tier": 3,
+   "lore": "Taught as one continent across much of Latin America and southern Europe."
+  },
+  {
+   "answer": "Zealandia",
+   "aliases": [
+    "Te Riu-a-Maui",
+    "Tasmantis",
+    "New Zealand continent"
+   ],
+   "tier": 4,
+   "lore": "Almost entirely drowned. Only about 6% of it stands above the sea, mostly as New Zealand and New Caledonia."
+  },
+  {
+   "answer": "Afro-Eurasia",
+   "aliases": [
+    "Eurafrasia",
+    "Old World",
+    "The World Island"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pangaea",
+   "aliases": [
+    "Pangea"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gondwana",
+   "aliases": [
+    "Gondwanaland"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Laurasia",
+   "tier": 5
+  },
+  {
+   "answer": "Laurentia",
+   "tier": 5
+  },
+  {
+   "answer": "Atlantis",
+   "aliases": [
+    "Lost continent of Atlantis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lemuria",
+   "tier": 5
+  },
+  {
+   "answer": "Mu",
+   "aliases": [
+    "Lost continent of Mu"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rodinia",
+   "tier": 5
+  },
+  {
+   "answer": "Pannotia",
+   "tier": 5
+  },
+  {
+   "answer": "Baltica",
+   "tier": 5
+  },
+  {
+   "answer": "Avalonia",
+   "tier": 5
+  },
+  {
+   "answer": "Columbia",
+   "aliases": [
+    "Nuna"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kenorland",
+   "tier": 5
+  },
+  {
+   "answer": "Ur",
+   "tier": 5
+  },
+  {
+   "answer": "Vaalbara",
+   "tier": 5
+  },
+  {
+   "answer": "Arctica",
+   "tier": 5
+  },
+  {
+   "answer": "Siberia",
+   "aliases": [
+    "Angara",
+    "Angaraland"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Euramerica",
+   "aliases": [
+    "Laurussia",
+    "Old Red Continent"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cimmeria",
+   "tier": 5
+  },
+  {
+   "answer": "Kazakhstania",
+   "tier": 5
+  },
+  {
+   "answer": "Appalachia",
+   "tier": 5
+  },
+  {
+   "answer": "Laramidia",
+   "tier": 5
+  },
+  {
+   "answer": "Sundaland",
+   "aliases": [
+    "Sunda"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Doggerland",
+   "tier": 5
+  },
+  {
+   "answer": "Beringia",
+   "tier": 5
+  },
+  {
+   "answer": "Amasia",
+   "aliases": [
+    "Pangaea Proxima",
+    "Pangaea Ultima",
+    "Novopangaea"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Central America",
+   "aliases": [
+    "Middle America",
+    "Mesoamerica"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hyperborea",
+   "tier": 5
+  },
+  {
+   "answer": "Kerguelen Plateau",
+   "aliases": [
+    "Kerguelen",
+    "Kerguelen microcontinent"
+   ],
+   "tier": 6,
+   "lore": "A drowned microcontinent in the southern Indian Ocean, three times the size of Japan. Its sunken rocks hold fossil wood and soil."
+  },
+  {
+   "answer": "Mauritia",
+   "tier": 6,
+   "lore": "A sliver of lost continent found under Mauritius in 2013, given away by zircon crystals far older than the island itself."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Continent",
+   "aliases": [
+    "Continents",
+    "Land",
+    "Landmass",
+    "Supercontinent"
+   ],
+   "reason": "Which one? The deep wants a name."
+  },
+  {
+   "answer": "Arctic",
+   "aliases": [
+    "North Pole"
+   ],
+   "reason": "Sea ice over open ocean, with no continent beneath it."
+  },
+  {
+   "answer": "Greenland",
+   "reason": "The largest island, but not a continent."
+  },
+  {
+   "answer": "India",
+   "aliases": [
+    "Indian subcontinent",
+    "Subcontinent",
+    "Arabia",
+    "Middle East"
+   ],
+   "reason": "A region of Asia, not a continent of its own."
+  },
+  {
+   "answer": "Earth",
+   "aliases": [
+    "World"
+   ],
+   "reason": "All of them at once. The deep wants just one."
+  }
+ ],
+ "decoys": [
+  "Asian",
+  "African",
+  "European",
+  "Russia",
+  "China",
+  "Canada",
+  "Brazil",
+  "New Zealand"
+ ],
+ "section": "Starters"
+}

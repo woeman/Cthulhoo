@@ -63,6 +63,14 @@ export function shareText(theme: ThemeCopy, rec: DayRecord, career?: ShareCareer
     return f.trim() || !t.trim() ? [f] : [];
   });
   let text = lines.join('\n');
+  // An Easy dive says so, on the line that names the dive.
+  if (rec.easy && !rec.practice) {
+    const at = text.split('\n').findIndex((l) => l.includes(String(rec.day)));
+    const all = text.split('\n');
+    if (at >= 0) all[at] = `${all[at]} · Easy`;
+    else all.unshift('Easy dive');
+    text = all.join('\n');
+  }
   if (omen.id !== 'still' && !theme.share.template.includes('{omen}')) text += `\nOmen: ${omen.name} ${omen.glyph}`;
   // The career, unless the template already places it.
   if (career && !rec.practice && career.depth > 0 && !theme.share.template.includes('{career}')) {
@@ -293,7 +301,7 @@ export async function renderCard(theme: ThemeCopy, rec: DayRecord, career?: Shar
   g.font = 'italic 36px "IM Fell English", Georgia, serif';
   g.fillStyle = '#5b5143';
   const omen = omenById(rec.omen);
-  const subtitle = rec.practice ? 'a practice dive' : `Dive No. ${rec.day}${omen.id !== 'still' ? ` · ${omen.name}` : ''}`;
+  const subtitle = rec.practice ? 'a practice dive' : `Dive No. ${rec.day}${rec.easy ? ' · Easy' : ''}${omen.id !== 'still' ? ` · ${omen.name}` : ''}`;
   g.fillText(subtitle, W / 2, 228);
   // Who dived it: the title the deep has given them, left of the buoy, and their
   // lifetime depth beside the buoy, written like a sounding on a chart.
