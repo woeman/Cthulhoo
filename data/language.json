@@ -795,9 +795,9 @@
       "flavor": "Down here, every fear has a name. Some of them have names longer than you would think possible.",
       "rules": "Any named phobia, by its -phobia name. Phobias coined as jokes don't count.",
       "answers": [
-        {"answer": "Arachnophobia", "aliases": ["Araknophobia", "Spider phobia"], "tier": 1},
+        {"answer": "Arachnophobia", "aliases": ["Araknophobia", "Spider phobia", "Huntsman phobia"], "tier": 1},
         {"answer": "Claustrophobia", "aliases": ["Closterphobia", "Clostrofobia"], "tier": 1},
-        {"answer": "Agoraphobia", "aliases": ["Agrophobia", "Agorophobia"], "tier": 1},
+        {"answer": "Agoraphobia", "aliases": ["Agrophobia", "Agorophobia", "Agarophobia"], "tier": 1},
         {"answer": "Acrophobia", "aliases": ["Altophobia", "Hypsiphobia", "Hypsophobia", "Aeroacrophobia"], "tier": 1},
         {"answer": "Hydrophobia", "tier": 2, "lore": "Also an old name for rabies, which makes swallowing so painful that its victims come to dread water."},
         {"answer": "Aquaphobia", "tier": 2},
@@ -854,7 +854,7 @@
         {"answer": "Atychiphobia", "tier": 4},
         {"answer": "Ergophobia", "aliases": ["Workplace phobia"], "tier": 4},
         {"answer": "Anthropophobia", "tier": 4},
-        {"answer": "Autophobia", "aliases": ["Monophobia", "Isolophobia"], "tier": 4},
+        {"answer": "Autophobia", "aliases": ["Monophobia", "Isolophobia", "Eremophobia"], "tier": 4},
         {"answer": "Catoptrophobia", "aliases": ["Eisoptrophobia"], "tier": 4},
         {"answer": "Spectrophobia", "tier": 4},
         {"answer": "Samhainophobia", "tier": 4},
@@ -875,7 +875,7 @@
         {"answer": "Haphephobia", "aliases": ["Aphenphosmphobia", "Haptephobia", "Chiraptophobia", "Aphephobia"], "tier": 4},
         {"answer": "Cherophobia", "tier": 4},
         {"answer": "Gerontophobia", "tier": 4},
-        {"answer": "Nosophobia", "aliases": ["Nosemaphobia"], "tier": 4},
+        {"answer": "Nosophobia", "aliases": ["Nosemaphobia", "Pathophobia"], "tier": 4},
         {"answer": "Chemophobia", "tier": 4},
         {"answer": "Sinophobia", "tier": 4},
         {"answer": "Francophobia", "aliases": ["Gallophobia"], "tier": 4},
@@ -949,7 +949,7 @@
         {"answer": "Radiophobia", "tier": 5},
         {"answer": "Ochlophobia", "aliases": ["Enochlophobia", "Demophobia"], "tier": 5},
         {"answer": "Arithmophobia", "aliases": ["Numerophobia"], "tier": 5},
-        {"answer": "Algophobia", "aliases": ["Agliophobia"], "tier": 5},
+        {"answer": "Algophobia", "aliases": ["Agliophobia", "Odynophobia"], "tier": 5},
         {"answer": "Osmophobia", "aliases": ["Olfactophobia"], "tier": 5},
         {"answer": "Oikophobia", "aliases": ["Domatophobia", "Ecophobia", "Oecophobia"], "tier": 5},
         {"answer": "Dysmorphophobia", "tier": 5},
@@ -994,7 +994,7 @@
         {"answer": "Autodysomophobia", "tier": 5},
         {"answer": "Automysophobia", "tier": 5},
         {"answer": "Ankylophobia", "tier": 5},
-        {"answer": "Bacteriophobia", "aliases": ["Bacillophobia"], "tier": 5},
+        {"answer": "Bacteriophobia", "aliases": ["Bacillophobia", "Microbiophobia"], "tier": 5},
         {"answer": "Verminophobia", "tier": 5},
         {"answer": "Microphobia", "tier": 5},
         {"answer": "Ophthalmophobia", "tier": 5},
@@ -1187,7 +1187,8 @@
         {"answer": "Photoaugliaphobia", "tier": 5, "lore": "Fear of glaring lights."},
         {"answer": "Syngenesophobia", "tier": 5, "lore": "Fear of relatives."},
         {"answer": "Siderodromophobia", "tier": 6, "lore": "Fear of trains or rail travel. The word was coined in the 1870s, when the railway age was about fifty years old."},
-        {"answer": "Hellenologophobia", "tier": 6, "lore": "Fear of Greek terms or jargon. Most of this list would set it off."}
+        {"answer": "Hellenologophobia", "tier": 6, "lore": "Fear of Greek terms or jargon. Most of this list would set it off."},
+        {"answer": "Dishabiliophobia", "tier": 6, "lore": "The fear of undressing in front of someone."}
       ],
       "traps": [
         {"answer": "Fear of spiders", "aliases": ["Fear of heights", "Fear of the dark", "Fear of clowns", "Fear of snakes", "Fear of flying", "Fear of water", "Fear of death", "Fear of needles", "Fear of small spaces", "Fear of open spaces", "Fear of the sea", "Fear", "Fear of everything", "Fear of germs", "Fear of dogs", "Fear of cats", "Fear of blood", "Fear of crowds", "Fear of fire", "Fear of birds", "Fear of thunder", "Fear of public speaking", "Fear of the number 13", "Fear of holes", "Fear of long words", "Fear of missing out", "FOMO", "Fear of failure", "Fear of vomiting", "Fear of enclosed spaces", "Spiders", "Heights", "Snakes", "Clowns", "The dark", "Scared of spiders", "Scared of heights"], "reason": "Give it its proper name, ending in -phobia."},
@@ -1201,7 +1202,8 @@
         {"answer": "Luposlipaphobia", "reason": "A Far Side joke about wolves, socks and a freshly waxed floor."},
         {"answer": "Counterphobia", "reason": "Seeking out the thing that frightens you: the opposite of a phobia."},
         {"answer": "Vertigo", "reason": "A spinning sensation, not a fear. The fear of heights has another name."},
-        {"answer": "Hypochondria", "aliases": ["Social anxiety", "Paruresis", "Shy bladder", "Anxiety", "Stage fright", "Panic attack", "PTSD", "OCD"], "reason": "A real anxiety, but not one with a -phobia name."}
+        {"answer": "Hypochondria", "aliases": ["Social anxiety", "Paruresis", "Shy bladder", "Anxiety", "Stage fright", "Panic attack", "PTSD", "OCD", "Panic", "Panic disorder"], "reason": "A real anxiety, but not one with a -phobia name."},
+        {"answer": "Dropbearaphobia", "aliases": ["Drop bear phobia"], "reason": "Drop bears are a story Australians tell tourists. The fear is a joke too, so the deep won't have it."}
       ]
     },
     {
@@ -1234,7 +1236,7 @@
         {"answer": "Nymph", "aliases": ["Nymphs"], "tier": 2},
         {"answer": "Sync", "aliases": ["Synch", "Syncs"], "tier": 2},
         {"answer": "Hmm", "aliases": ["Hmmm", "Hmmmm"], "tier": 2},
-        {"answer": "Shh", "aliases": ["Shhh", "Shhhh"], "tier": 2},
+        {"answer": "Shh", "aliases": ["Shhh", "Shhhh", "Ssh"], "tier": 2},
         {"answer": "Lynch", "tier": 2},
         {"answer": "Mmm", "aliases": ["Mmmm"], "tier": 2},
         {"answer": "Ply", "tier": 3},
@@ -1338,16 +1340,20 @@
       ],
       "traps": [
         {"answer": "Strength", "aliases": ["Strengths", "Twelfth", "Angst", "Script", "Schism"], "reason": "One vowel, hiding in there."},
-        {"answer": "Mr", "aliases": ["Mrs", "Dr", "St", "TV", "DVD", "BBC", "NHS", "Ms", "Ltd", "CD", "PC", "HQ", "BRB", "TBC", "PhD", "km", "cm", "kg", "BBQ", "LOL", "OMG", "WTF", "NSW", "NRL", "BMW", "DJ", "RSVP", "PS", "PTSD", "Rd", "Sq", "Mph", "Ft", "Lb", "Lbs", "Hr", "Hrs", "Yr", "Yrs", "Pls", "Thx", "Ttyl", "Jk", "Btw", "Idk", "Tbh", "Nvm", "Smh", "Ngl", "Bff", "Sms", "Www", "Html", "Mhm"], "reason": "An abbreviation, not a word."},
-        {"answer": "Sphinx", "aliases": ["Psychic", "Rhythmic", "Mystic", "Physics", "Lyric", "Cynic", "Cryptic", "Mythic"], "reason": "An I is hiding in it."},
-        {"answer": "Rhyme", "aliases": ["Thyme", "Style", "Type", "Byte", "Gyre", "Hype", "Lynxes", "Rye", "Dye", "Bye", "Lye", "Pyre", "Lyre", "Tyre", "Stye", "Scythe", "Eye", "Rhymes", "Cycle", "System", "Mystery", "Psyched"], "reason": "An E has crept in."},
-        {"answer": "Gypsy", "aliases": ["Gipsy", "Gyp", "Gyps"], "reason": "Many Roma people find it offensive, so the deep won't take it."},
+        {"answer": "Mr", "aliases": ["Mrs", "Dr", "St", "TV", "DVD", "BBC", "NHS", "Ms", "Ltd", "CD", "PC", "HQ", "BRB", "TBC", "PhD", "km", "cm", "kg", "BBQ", "LOL", "OMG", "WTF", "NSW", "NRL", "BMW", "DJ", "RSVP", "PS", "PTSD", "Rd", "Sq", "Mph", "Ft", "Lb", "Lbs", "Hr", "Hrs", "Yr", "Yrs", "Pls", "Thx", "Ttyl", "Jk", "Btw", "Idk", "Tbh", "Nvm", "Smh", "Ngl", "Bff", "Sms", "Www", "Html", "Mhm", "NBC", "Pty", "Pty Ltd", "HTTP", "PDF", "JPG", "Lmk", "Hbd", "Rn", "Ty", "Plz"], "reason": "An abbreviation, not a word."},
+        {"answer": "Sphinx", "aliases": ["Psychic", "Rhythmic", "Mystic", "Physics", "Lyric", "Cynic", "Cryptic", "Mythic", "Lynchpin", "Him", "Jim", "Sink", "Links", "Flies", "Mith"], "reason": "An I is hiding in it."},
+        {"answer": "Rhyme", "aliases": ["Thyme", "Style", "Type", "Byte", "Gyre", "Hype", "Lynxes", "Rye", "Dye", "Bye", "Lye", "Pyre", "Lyre", "Tyre", "Stye", "Scythe", "Eye", "Rhymes", "Cycle", "System", "Mystery", "Psyched", "Skye", "Flye", "Mythe", "Syke", "Crypte", "Cwtched", "Nth degree"], "reason": "An E has crept in."},
+        {"answer": "Gypsy", "aliases": ["Gipsy", "Gyp", "Gyps", "Gypsy moth"], "reason": "Many Roma people find it offensive, so the deep won't take it."},
         {"answer": "Y", "aliases": ["W"], "reason": "A letter, not a word."},
         {"answer": "Queue", "reason": "Nearly all vowel."},
-        {"answer": "Crystal", "aliases": ["Gymnast", "Sylvan", "Dynasty"], "reason": "An A is hiding in it."},
-        {"answer": "Rythm", "aliases": ["Rhythym", "Rythym", "Rhythmn", "Rhytm", "Rhytmh", "Ryhthm", "Rhthym"], "reason": "So near. It is r-h-y-t-h-m, and here spelling is the whole game."},
-        {"answer": "Syrup", "aliases": ["Gypsum", "Sulphur"], "reason": "A U is hiding in it."},
-        {"answer": "Symbol", "aliases": ["Python", "Nylon", "Pylon", "Mythology", "Hydro", "Typhoon"], "reason": "An O is hiding in it."}
+        {"answer": "Crystal", "aliases": ["Gymnast", "Sylvan", "Dynasty", "Crybaby", "Flyway", "Skyway", "Byway", "Nymphal", "Myspace", "Wyndham", "Rhythm and blues", "Myths and legends", "Gym class", "Lynx Africa", "By the way"], "reason": "An A is hiding in it."},
+        {"answer": "Rythm", "aliases": ["Rhythym", "Rythym", "Rhythmn", "Rhytm", "Rhytmh", "Ryhthm", "Rhthym", "Rhthm"], "reason": "So near. It is r-h-y-t-h-m, and here spelling is the whole game."},
+        {"answer": "Syrup", "aliases": ["Gypsum", "Sulphur", "Humph", "Shy guy", "Sky blue"], "reason": "A U is hiding in it."},
+        {"answer": "Symbol", "aliases": ["Python", "Nylon", "Pylon", "Mythology", "Hydro", "Typhoon", "Psycho", "Pygmy goat"], "reason": "An O is hiding in it."},
+        {"answer": "Flynn", "aliases": ["Lyn", "Lynn", "Bryn", "Brynn", "Glyn", "Glynn", "Gwyn", "Gwynn", "Nyx"], "reason": "A name, not a word in the dictionary."},
+        {"answer": "Cwrw", "aliases": ["Cwch", "Bwlch", "Llwyd", "Dwr", "Twll", "Fydd", "Llyn", "Gwynt", "Hwch", "Crwc"], "reason": "Welsh, where W and Y are vowels. A few such words made it into English; this one hasn't."},
+        {"answer": "Cwtsh", "reason": "The Welsh spelling. English borrowed the word with one letter changed, and that one counts."},
+        {"answer": "Skys", "reason": "The plural is skies, which brings an I and an E with it."}
       ]
     },
     {

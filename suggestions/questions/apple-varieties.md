@@ -6,15 +6,15 @@ Rules: Any named apple variety, eating or cooking, old or new. Trademark names c
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (301 answers)
+## Accepted now (306 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (10)
 
 - Granny Smith — Granny Smith apple | Granny | Smith | Granny apple | Smith apple
-- Pink Lady — Cripps Pink | Pink Lady apple | Cripps Pink apple | Pink | Pink apple | Lady in Red | Pink Lady Cripps
-- Gala — Royal Gala | Gala apple | Royal Gala apple | Galaxy | Brookfield Gala | Buckeye Gala | Mondial Gala | Galaxy apple | Brookfield Gala apple | Buckeye Gala apple | Mondial Gala apple | Red Gala | Imperial Gala | Alvina Gala | Tenroy | Royal Beaut | Gala Royal
+- Pink Lady — Cripps Pink | Pink Lady apple | Cripps Pink apple | Pink | Pink apple | Lady in Red | Pink Lady Cripps | Pink Cripps | Rosy Glow
+- Gala — Royal Gala | Gala apple | Royal Gala apple | Galaxy | Brookfield Gala | Buckeye Gala | Mondial Gala | Galaxy apple | Brookfield Gala apple | Buckeye Gala apple | Mondial Gala apple | Red Gala | Imperial Gala | Alvina Gala | Tenroy | Royal Beaut | Gala Royal | Scarlet Gala
 - Golden Delicious — Golden | Yellow Delicious | Golden Delicious apple | Yellow Delicious apple | Mullins Yellow Seedling | Golden apple | Mullins Yellow Seedling apple | Golden Delish
 - Braeburn — Braeburn apple
 - Red Delicious — Red Delicious apple | Delicious | Starking | Starking Delicious | Starkrimson | Hawkeye | Red Chief | Delicious apple | Starking apple | Starking Delicious apple | Starkrimson apple | Hawkeye apple | Red Chief apple | Red Delish
@@ -35,7 +35,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cosmic Crisp — Cosmic Crisp apple | Cosmic | Cosmic apple
 - Ambrosia — Ambrosia apple
 - Opal — Opal apple
-- Rubens — Rubens apple
+- Rubens — Rubens apple | Civni
 - Kanzi — Nicoter | Kanzi apple | Nicoter apple
 - Discovery — Discovery apple
 - Worcester Pearmain — Worcester Pearmain apple | Worcester | Pearmain | Worcester apple | Pearmain apple
@@ -149,7 +149,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Yarlington Mill — Yarlington Mill apple
 - Arlet — Swiss Gourmet | Arlet apple | Swiss Gourmet apple
 
-### Tier 5: expert (172)
+### Tier 5: expert (176)
 
 - Ludacrisp — Ludacrisp apple
 - Esopus Spitzenburg — Spitzenburg | Esopus Spitzenburg apple | Spitzenburg apple | Spitzenberg | Esopus Spitzenberg | Spitzenberg apple | Esopus Spitzenberg apple
@@ -323,23 +323,30 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Shizuka
 - Crimson Snow — MC38
 - Bonza
+- Story — Inored
+- Sonya
+- Sansa
+- Redfield
 
-### Tier 6: rare jackpots (2)
+### Tier 6: rare jackpots (3)
 
 - Bloody Ploughman — Bloody Ploughman apple
 - Westfield Seek-No-Further — Seek-No-Further | Westfield Seek-No-Further apple | Seek-No-Further apple
+- Natyra
 
-## Refused on purpose (10)
+## Refused on purpose (12)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Apple | Apples | Red apple | Green apple | Eating apple | Cooking apple | Cooker | Malus domestica | Malus | Yellow apple | Dessert apple | Yellow — "Which variety?"
-- Crab apple | Crab — "A wild species, not a variety."
+- Apple | Apples | Red apple | Green apple | Eating apple | Cooking apple | Cooker | Malus domestica | Malus | Yellow apple | Dessert apple | Yellow | Red | Green — "Which variety?"
+- Crab apple | Crab | Wild apple — "A wild species, not a variety."
 - Pear | Quince | Asian pear | Nashi | Nashi pear — "A different fruit, if a close cousin."
 - Big Apple — "New York."
 - Adam's apple — "A throat, not a fruit."
 - Toffee apple | Candy apple | Apple pie | Apple crumble | Cider | Apple juice | Apple cider | Apple sauce | Somersby | Strongbow — "A treat, not a variety."
 - Apple of Discord — "A myth. The deep prefers real orchards."
 - Custard apple | Pineapple | Sugar apple | Wax apple | Thorn apple | Cashew apple | Wood apple | Elephant apple | Kei apple — "Not an apple at all, whatever its name says."
-- iPhone | MacBook | iMac | Apple Watch | AirPods — "Wrong orchard. That one grows in Cupertino."
+- iPhone | MacBook | iMac | Apple Watch | AirPods | Apple Inc | Apple Computer — "Wrong orchard. That one grows in Cupertino."
 - Batlow | Batlow apple | Batlow apples | Stanthorpe | Huon Valley | Huon — "Apple country, and proud of it. A place, not a variety."
+- Poisoned apple | Poison apple | Snow White apple | Snow White's apple — "A fairy tale's apple. The deep prefers real orchards."
+- Forbidden fruit | Apple of Eden | Garden of Eden apple — "Genesis only says fruit, and names no variety."

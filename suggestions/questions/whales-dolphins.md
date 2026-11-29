@@ -13,25 +13,25 @@ Each answer is followed by the other spellings the game takes for it, separated 
 ### Tier 1: what most people say (6)
 
 - Blue Whale — Blue | Sibbald's rorqual | Sulphur-bottom | Sulphur-bottom whale | Balaenoptera musculus | Blue wail
-- Killer Whale — Orca | Willy | Free Willy | Shamu | Keiko | Tilikum | Orca whale | Orcinus orca | Killer | Old Tom | Lolita | Tokitae | Tahlequah | Luna | Springer | Corky | Killers of Eden | Eden killer whales | Southern resident | Southern resident killer whale | Transient orca | Bigg's killer whale | Type D orca | Ross Sea killer whale
+- Killer Whale — Orca | Willy | Free Willy | Shamu | Keiko | Tilikum | Orca whale | Orcinus orca | Killer | Old Tom | Lolita | Tokitae | Tahlequah | Luna | Springer | Corky | Killers of Eden | Eden killer whales | Southern resident | Southern resident killer whale | Transient orca | Bigg's killer whale | Type D orca | Ross Sea killer whale | Killa whale | Old Tom the killer whale
 - Humpback Whale — Humpback | Migaloo | Megaptera novaeangliae | Megaptera | Humphrey | Humpy | Humpie
 - Dolphin — Dolphins | Delfin | Delphin | Dolfin | Dholphin | Olphin
-- Sperm Whale — Cachalot | Moby Dick | Sperm | Physeter macrocephalus | Spermaceti whale | Mocha Dick | Moby | Monstro
+- Sperm Whale — Cachalot | Moby Dick | Sperm | Physeter macrocephalus | Spermaceti whale | Mocha Dick | Moby | Monstro | Physeter
 - Whale — Whales
 
 ### Tier 2: common (17)
 
-- Beluga — Beluga Whale | White Whale | Sea Canary | Belukha | Delphinapterus leucas | Hvaldimir | Belooga | Baby beluga
-- Narwhal — Narwhale | Unicorn of the sea | Narwal | Monodon monoceros | Unicorn whale
-- Bottlenose Dolphin — Bottle-nosed Dolphin | Common Bottlenose Dolphin | Flipper | Bottlenose | Tursiops truncatus | Tursiops | Fungie | Moko | Monkey Mia dolphin | Port River dolphin | Bunbury dolphin
+- Beluga — Beluga Whale | White Whale | Sea Canary | Belukha | Delphinapterus leucas | Hvaldimir | Belooga | Baby beluga | Delphinapterus
+- Narwhal — Narwhale | Unicorn of the sea | Narwal | Monodon monoceros | Unicorn whale | Monodon
+- Bottlenose Dolphin — Bottle-nosed Dolphin | Common Bottlenose Dolphin | Flipper | Bottlenose | Tursiops truncatus | Tursiops | Fungie | Moko | Monkey Mia dolphin | Port River dolphin | Bunbury dolphin | Opo | Opo the dolphin | Winter the dolphin
 - Grey Whale — Gray Whale | Grey | Gray | Eschrichtius robustus | Devil fish
 - Minke Whale — Minke | Common Minke Whale | Lesser rorqual | Little piked whale | Piked whale | Balaenoptera acutorostrata
 - Fin Whale — Finback | Finback Whale | Fin | Razorback | Common rorqual | Herring whale | Balaenoptera physalus
 - Right Whale — Eubalaena
-- Bowhead Whale — Greenland Right Whale | Bowhead | Greenland whale | Arctic whale | Polar whale | Arctic right whale | Balaena mysticetus
+- Bowhead Whale — Greenland Right Whale | Bowhead | Greenland whale | Arctic whale | Polar whale | Arctic right whale | Balaena mysticetus | Balaena
 - Pilot Whale — Blackfish | Pothead Whale | Pilot | Globicephala | Caaing whale | Ca'ing whale
 - Porpoise — Porpoises | Porpus | Porpose
-- Harbour Porpoise — Harbor Porpoise | Common Porpoise | Phocoena phocoena | Puffing pig | Herring hog | Mereswine
+- Harbour Porpoise — Harbor Porpoise | Common Porpoise | Phocoena phocoena | Puffing pig | Herring hog | Mereswine | Phocoena
 - Pink River Dolphin — Amazon River Dolphin | Boto | Amazon Dolphin | Pink Dolphin | Inia geoffrensis | Inia | Bouto | Bufeo
 - River Dolphin
 - Sei Whale — Sei | Coalfish whale | Pollack whale | Rudolphi's rorqual | Balaenoptera borealis | Say whale
@@ -46,13 +46,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bryde's Whale — Tropical Whale | Bryde's | Balaenoptera brydei
 - Pygmy Sperm Whale — Kogia breviceps | Kogia | Pygmy sperm
 - Dwarf Sperm Whale — Kogia sima
-- Spinner Dolphin — Spinner | Long-snouted spinner dolphin | Stenella longirostris
+- Spinner Dolphin — Spinner | Long-snouted spinner dolphin | Stenella longirostris | Stenella
 - Common Dolphin — Short-beaked Common Dolphin | Long-beaked Common Dolphin | Saddleback dolphin | Delphinus delphis | Delphinus
 - Risso's Dolphin — Grampus | Risso's | Grey grampus | Grampus griseus | Pelorus Jack
 - Dusky Dolphin — Dusky | Lagenorhynchus obscurus
-- Hector's Dolphin — Hector's | Upokohue | Cephalorhynchus hectori
+- Hector's Dolphin — Hector's | Upokohue | Cephalorhynchus hectori | Cephalorhynchus
 - Maui Dolphin — Popoto
-- Irrawaddy Dolphin — Irrawaddy | Orcaella brevirostris | Pesut | Mahakam river dolphin
+- Irrawaddy Dolphin — Irrawaddy | Orcaella brevirostris | Pesut | Mahakam river dolphin | Orcaella
 - Vaquita — Gulf of California Porpoise | Phocoena sinus | Cochito | Panda of the sea
 - False Killer Whale — Pseudorca | Pseudorca crassidens | False killer
 - Pygmy Killer Whale — Slender blackfish | Feresa
@@ -60,7 +60,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Spotted Dolphin
 - Striped Dolphin — Striped | Euphrosyne dolphin | Blue-white dolphin
 - White-sided Dolphin
-- White-beaked Dolphin — Squidhound
+- White-beaked Dolphin — Squidhound | Lagenorhynchus
 - Commerson's Dolphin — Commerson's | Skunk dolphin | Panda dolphin | Piebald dolphin
 - Dall's Porpoise — Dall's | Phocoenoides dalli
 - Finless Porpoise — Neophocaena | East Asian finless porpoise
@@ -84,13 +84,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 4: obscure (35)
 
-- Baird's Beaked Whale — Baird's whale | Baird's | Giant beaked whale | North Pacific bottlenose whale
+- Baird's Beaked Whale — Baird's whale | Baird's | Giant beaked whale | North Pacific bottlenose whale | Berardius
 - Northern Bottlenose Whale — Bottlenose whale | Hyperoodon ampullatus | Hyperoodon
 - Blainville's Beaked Whale — Dense-beaked Whale | Blainville's whale | Blainville's
 - Gervais' Beaked Whale — Gervais' whale | Gervais' | Antillean beaked whale | Gulf Stream beaked whale
 - Sowerby's Beaked Whale — Sowerby's whale | Sowerby's | North Sea beaked whale
 - Strap-toothed Whale — Layard's beaked whale | Layard's whale | Strap-toothed beaked whale
-- Tucuxi — Sotalia fluviatilis | Grey river dolphin
+- Tucuxi — Sotalia fluviatilis | Grey river dolphin | Sotalia
 - Guiana Dolphin — Costero | Sotalia guianensis
 - Australian Snubfin Dolphin — Snubfin | Snubfin dolphin | Orcaella heinsohni | Snubby
 - Atlantic Humpback Dolphin — Cameroon dolphin | Sousa teuszii
@@ -137,7 +137,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Deraniyagala's Beaked Whale — Deraniyagala's whale
 - Perrin's Beaked Whale — Perrin's whale
 - Ramari's Beaked Whale — Ramari's whale
-- Burrunan Dolphin — Tursiops australis
+- Burrunan Dolphin — Tursiops australis | Burrunan
 - Araguaian River Dolphin
 - Bolivian River Dolphin
 - Burmeister's Porpoise — Burmeister's | Black porpoise
@@ -197,7 +197,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Spade-toothed Whale — Spade-toothed Beaked Whale | Bahamonde's beaked whale
 - Livyatan — Livyatan melvillei | Leviathan whale
 
-## Refused on purpose (11)
+## Refused on purpose (12)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -212,3 +212,4 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Cetacean | Cetacea — "That's the whole group. Name one of its members."
 - Penguin | Platypus | Sea otter | Otter | Turtle | Sea turtle | Polar bear | Octopus | Squid | Giant squid | Jellyfish | Krill | Plankton — "It lives in the sea, but it is no cetacean."
 - Jonah's whale | Jonah | Jonah and the whale — "The Book of Jonah says only 'a great fish'. Name a kind the deep can check."
+- Whale of a time — "Clearly. Now name a whale."

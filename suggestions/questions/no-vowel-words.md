@@ -37,7 +37,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Nymph — Nymphs
 - Sync — Synch | Syncs
 - Hmm — Hmmm | Hmmmm
-- Shh — Shhh | Shhhh
+- Shh — Shhh | Shhhh | Ssh
 - Lynch
 - Mmm — Mmmm
 
@@ -151,18 +151,22 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Crwth — Crwths
 - Cwtch
 
-## Refused on purpose (11)
+## Refused on purpose (15)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Strength | Strengths | Twelfth | Angst | Script | Schism — "One vowel, hiding in there."
-- Mr | Mrs | Dr | St | TV | DVD | BBC | NHS | Ms | Ltd | CD | PC | HQ | BRB | TBC | PhD | km | cm | kg | BBQ | LOL | OMG | WTF | NSW | NRL | BMW | DJ | RSVP | PS | PTSD | Rd | Sq | Mph | Ft | Lb | Lbs | Hr | Hrs | Yr | Yrs | Pls | Thx | Ttyl | Jk | Btw | Idk | Tbh | Nvm | Smh | Ngl | Bff | Sms | Www | Html | Mhm — "An abbreviation, not a word."
-- Sphinx | Psychic | Rhythmic | Mystic | Physics | Lyric | Cynic | Cryptic | Mythic — "An I is hiding in it."
-- Rhyme | Thyme | Style | Type | Byte | Gyre | Hype | Lynxes | Rye | Dye | Bye | Lye | Pyre | Lyre | Tyre | Stye | Scythe | Eye | Rhymes | Cycle | System | Mystery | Psyched — "An E has crept in."
-- Gypsy | Gipsy | Gyp | Gyps — "Many Roma people find it offensive, so the deep won't take it."
+- Mr | Mrs | Dr | St | TV | DVD | BBC | NHS | Ms | Ltd | CD | PC | HQ | BRB | TBC | PhD | km | cm | kg | BBQ | LOL | OMG | WTF | NSW | NRL | BMW | DJ | RSVP | PS | PTSD | Rd | Sq | Mph | Ft | Lb | Lbs | Hr | Hrs | Yr | Yrs | Pls | Thx | Ttyl | Jk | Btw | Idk | Tbh | Nvm | Smh | Ngl | Bff | Sms | Www | Html | Mhm | NBC | Pty | Pty Ltd | HTTP | PDF | JPG | Lmk | Hbd | Rn | Ty | Plz — "An abbreviation, not a word."
+- Sphinx | Psychic | Rhythmic | Mystic | Physics | Lyric | Cynic | Cryptic | Mythic | Lynchpin | Him | Jim | Sink | Links | Flies | Mith — "An I is hiding in it."
+- Rhyme | Thyme | Style | Type | Byte | Gyre | Hype | Lynxes | Rye | Dye | Bye | Lye | Pyre | Lyre | Tyre | Stye | Scythe | Eye | Rhymes | Cycle | System | Mystery | Psyched | Skye | Flye | Mythe | Syke | Crypte | Cwtched | Nth degree — "An E has crept in."
+- Gypsy | Gipsy | Gyp | Gyps | Gypsy moth — "Many Roma people find it offensive, so the deep won't take it."
 - Y | W — "A letter, not a word."
 - Queue — "Nearly all vowel."
-- Crystal | Gymnast | Sylvan | Dynasty — "An A is hiding in it."
-- Rythm | Rhythym | Rythym | Rhythmn | Rhytm | Rhytmh | Ryhthm | Rhthym — "So near. It is r-h-y-t-h-m, and here spelling is the whole game."
-- Syrup | Gypsum | Sulphur — "A U is hiding in it."
-- Symbol | Python | Nylon | Pylon | Mythology | Hydro | Typhoon — "An O is hiding in it."
+- Crystal | Gymnast | Sylvan | Dynasty | Crybaby | Flyway | Skyway | Byway | Nymphal | Myspace | Wyndham | Rhythm and blues | Myths and legends | Gym class | Lynx Africa | By the way — "An A is hiding in it."
+- Rythm | Rhythym | Rythym | Rhythmn | Rhytm | Rhytmh | Ryhthm | Rhthym | Rhthm — "So near. It is r-h-y-t-h-m, and here spelling is the whole game."
+- Syrup | Gypsum | Sulphur | Humph | Shy guy | Sky blue — "A U is hiding in it."
+- Symbol | Python | Nylon | Pylon | Mythology | Hydro | Typhoon | Psycho | Pygmy goat — "An O is hiding in it."
+- Flynn | Lyn | Lynn | Bryn | Brynn | Glyn | Glynn | Gwyn | Gwynn | Nyx — "A name, not a word in the dictionary."
+- Cwrw | Cwch | Bwlch | Llwyd | Dwr | Twll | Fydd | Llyn | Gwynt | Hwch | Crwc — "Welsh, where W and Y are vowels. A few such words made it into English; this one hasn't."
+- Cwtsh — "The Welsh spelling. English borrowed the word with one letter changed, and that one counts."
+- Skys — "The plural is skies, which brings an I and an E with it."

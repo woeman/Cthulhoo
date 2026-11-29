@@ -6,7 +6,7 @@ Rules: Any named knot, bend, hitch, loop, splice or lashing. Necktie knots and d
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (262 answers)
+## Accepted now (267 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -51,7 +51,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bowline on a bight — Bowline on a bight knot
 - Water knot — Tape knot | Ring bend | Overhand follow-through
 - Blood knot — Barrel knot | Blood
-- Clinch knot — Improved clinch knot | Clinch | Half blood knot | Tucked half blood knot
+- Clinch knot — Improved clinch knot | Clinch | Half blood knot | Tucked half blood knot | Improved clinch | Improved clench | Improved clench knot | Clench knot
 - Palomar knot — Palomar
 - Constrictor knot — Constrictor
 - Cleat hitch — Cleat | Cleat knot
@@ -60,8 +60,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Anchor bend — Fisherman's bend | Anchor | Anchor knot | Anchor hitch
 - Munter hitch — Italian hitch | Munter | Munter knot | HMS knot
 - Surgeon's knot — Surgeon's
-- Figure-eight loop — Figure of eight loop | Figure 8 loop | Figure-eight on a bight | Figure-eight follow-through | Rethreaded figure eight | Figure-of-eight follow-through | Figure-eight on a bight knot | Figure-eight follow-through knot | Rethreaded figure eight knot | Figure-of-eight follow-through knot | Retraced figure eight
-- Double fisherman's knot — Grapevine knot | Grapevine bend | Double fisherman's | Double Englishman's knot
+- Figure-eight loop — Figure of eight loop | Figure 8 loop | Figure-eight on a bight | Figure-eight follow-through | Rethreaded figure eight | Figure-of-eight follow-through | Figure-eight on a bight knot | Figure-eight follow-through knot | Rethreaded figure eight knot | Figure-of-eight follow-through knot | Retraced figure eight | Rewoven figure eight
+- Double fisherman's knot — Grapevine knot | Grapevine bend | Double fisherman's | Double Englishman's knot | Grapevine
 - Overhand loop — Loop knot
 - Cat's paw — Cat's paw knot
 - Eye splice
@@ -80,7 +80,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Klemheist knot — Klemheist
 - Diamond knot — Lanyard knot | Diamond | Knife lanyard knot
 - Crown knot — Crown
-- Uni knot — Grinner knot | Duncan loop
+- Uni knot — Grinner knot | Duncan loop | Uni
 - Surgeon's loop
 - Dropper loop — Dropper | Dropper knot | Blood loop
 - Perfection loop — Angler's loop | Perfection | Perfection knot
@@ -95,7 +95,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pratt knot — Shelby knot | Pratt
 - Trinity knot — Trinity | Triquetra
 - Josephine knot — Josephine
-- Endless knot — Eternal knot | Mystic knot | Pan chang knot | Panchang
+- Endless knot — Eternal knot | Mystic knot | Pan chang knot | Panchang | Eternity knot
 - Double bowline — Round turn bowline | Double bowline knot | Round turn bowline knot
 - True lover's knot — Lover's knot | Love knot | True love knot | True lover's
 - Nail knot — Nail
@@ -108,7 +108,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Honda knot — Lariat loop | Honda | Lariat | Lasso | Lasso knot
 - Blake's hitch — Blake's | Blake's knot
 - Scaffold knot — Scaffold
-- Siberian hitch — Evenk hitch | Evenk knot | Siberian knot
+- Siberian hitch — Evenk hitch | Evenk knot | Siberian knot | Siberian
 - Double sheet bend
 - Ashley bend
 - Tom Fool's knot — Tom Fool knot
@@ -122,7 +122,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Chain sinnet — Daisy chain | Monkey chain | Monkey braid
 - Double constrictor knot — Double constrictor
 
-### Tier 5: expert (159)
+### Tier 5: expert (164)
 
 - Icicle hitch — Icicle | Icicle knot
 - Bachmann hitch — Bachmann | Bachmann knot
@@ -176,7 +176,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bell ringer's knot
 - Adjustable grip hitch
 - Distel hitch — Distel
-- Valdotain tresse — Valdotain | VT hitch
+- Valdotain tresse — Valdotain | VT hitch | VT prusik
 - Schwabisch hitch
 - Purcell prusik
 - Munter mule — Mule hitch | Mule knot
@@ -283,6 +283,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Surgeon's shoelace knot — Surgeon's bow | Shoemaker's knot | Tibetan trekking knot | Sherpa knot | Better bow knot
 - Loop-to-loop connection — Loop to loop
 - Sebile knot
+- Double figure-eight loop — Double figure eight | Double figure of eight | Figure-eight double loop
+- Harness bend
+- Poldo tackle
+- Prolong knot
+- Shamrock knot
 
 ### Tier 6: rare jackpots (3)
 
@@ -290,18 +295,20 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Balthus knot — Balthus
 - Matthew Walker knot — Matthew Walker
 
-## Refused on purpose (11)
+## Refused on purpose (13)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Knot | Hitch | Bend | Loop | Splice | Rope | Lashing | String — "Which knot? The deep wants a name."
+- Knot | Hitch | Bend | Loop | Splice | Rope | Lashing | String | Twine — "Which knot? The deep wants a name."
 - Tie knot | Necktie knot | Tie | Necktie — "Which tie knot? Name it, from the Windsor to the four-in-hand."
 - Knotweed | Japanese knotweed — "A plant, not a knot."
-- Red knot | Great knot — "A bird, not a knot. A fine bird, though."
-- Top knot | Bun | Man bun | Ponytail | French braid — "A hairstyle. The deep wants rope."
+- Red knot | Great knot | Knot bird — "A bird, not a knot. A fine bird, though."
+- Top knot | Bun | Man bun | Ponytail | French braid | Hair bun | Chignon — "A hairstyle. The deep wants rope."
 - Pretzel — "A twisted bread, not a knot."
 - Tying the knot | Tie the knot — "That's a wedding. Congratulations, though."
 - Woggle — "A woggle holds a scout's scarf. Name the knot it is plaited from."
-- Macrame | Macrame knot — "A craft made of knots. Name one of them."
+- Macrame | Macrame knot | Paracord bracelet — "A craft made of knots. Name one of them."
 - Muscle knot | Stomach knot | Knot in my stomach | Knot in wood — "A knot, but not one anybody tied."
 - Velcro | Zip tie | Cable tie — "The opposite of a knot."
+- Whatnot | Not | Naught | Nought — "Not a knot, whatever it sounds like."
+- Nautical mile | Nautical miles per hour — "A knot is one of those an hour. Here the deep wants rope."

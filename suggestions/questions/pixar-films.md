@@ -41,7 +41,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cars 3 — Cars 3 movie | Cars 3 the movie
 - Onward — Onward movie | Onward the movie
 - Elemental — Elemental movie | Elemental the movie
-- The Good Dinosaur — The Good Dinosaur movie | The Good Dinosaur the movie
+- The Good Dinosaur — The Good Dinosaur movie | The Good Dinosaur the movie | Good Dino
 - Lightyear — Lightyear movie | Lightyear the movie | Buzz Lightyear | Buzz Lightyear movie
 - Toy Story 5 — Toy Story 5 movie | Toy Story 5 the movie
 - Elio — Elio movie | Elio the movie
@@ -117,7 +117,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - The Adventures of André & Wally B. — André and Wally B.
 - Red's Dream
 
-## Refused on purpose (23)
+## Refused on purpose (25)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -131,7 +131,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Win or Lose | Dug Days | Cars on the Road | Forky Asks a Question | Monsters at Work | Dream Productions | Pixar Popcorn | Mater's Tall Tales | Cars Toons | Tales from Radiator Springs | Toy Story Toons | Toy Story Treats — "A Pixar series, not a film or short."
 - Coraline — "Laika's stop-motion nightmare, not Pixar."
 - Spirited Away | My Neighbor Totoro | Ponyo | Howl's Moving Castle | Princess Mononoke | Kiki's Delivery Service | The Boy and the Heron | Castle in the Sky | Grave of the Fireflies | Porco Rosso | The Wind Rises | Arrietty | The Secret World of Arrietty — "Studio Ghibli."
-- Incredibles 3 — "Not out yet."
+- Incredibles 3 | Toy Story 6 | Coco 2 | Ratatouille 2 | WALL-E 2 | Brave 2 | Soul 2 | Up 2 | Luca 2 | Turning Red 2 | Elemental 2 | Cars 4 | Inside Out 3 | Finding Dory 2 — "Not out yet."
 - Planes | Planes: Fire & Rescue | Planes 2 — "A spin-off from the world of Cars, made by DisneyToon Studios, not Pixar."
 - Spider-Man: Into the Spider-Verse | Into the Spider-Verse | Spider-Verse | Across the Spider-Verse | Spider-Man: Across the Spider-Verse | Cloudy with a Chance of Meatballs | Hotel Transylvania | The Mitchells vs. the Machines | KPop Demon Hunters | Surf's Up | Open Season | The Angry Birds Movie | Arthur Christmas — "Sony Pictures Animation, not Pixar."
 - The Iron Giant | Space Jam | Happy Feet | Storks | Smallfoot | Quest for Camelot | Corpse Bride | Scoob! — "Warner Bros., not Pixar."
@@ -141,6 +141,8 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Pixar | Pixar Animation Studios | Pixar film | Pixar short — "That's the studio. Name one of its films or shorts."
 - The Nightmare Before Christmas | James and the Giant Peach | A Goofy Movie | Frankenweenie | Tinker Bell | The Tigger Movie | The Lion King II: Simba's Pride | The Lion King 2 | The Lion King 1½ | Return to Never Land | The Jungle Book 2 | Lilo & Stitch 2 | Gnomeo & Juliet | The Wild | Mars Needs Moms | A Christmas Carol | Strange Magic | Mufasa | Mufasa: The Lion King | Buzz Lightyear of Star Command | Buzz Lightyear of Star Command: The Adventure Begins — "A Disney film, but not one of Pixar's."
 - Bluey | Bluey movie | Bluey the movie — "Made by Ludo Studio in Brisbane, not Pixar."
-- Woody | Buzz | Lightning McQueen | Mike Wazowski | Sulley | Mater | Marlin | Mr Potato Head | Jessie | Edna Mode | Elastigirl | Bing Bong — "A character, not a film. Name a film they are in."
+- Woody | Buzz | Lightning McQueen | Mike Wazowski | Sulley | Mater | Marlin | Mr Potato Head | Jessie | Edna Mode | Elastigirl | Bing Bong | Remy the rat | Linguini | Boo | Eve | Russell | Merida | Joy | Sadness | Anger | Disgust | Fear | Riley | Riley Andersen | Miguel | Bo Peep | Joe Gardner | Mei | Mei Lee | Ember | Kevin | Violet | Dash | Rex | Hamm | Lotso | Dug | Mike — "A character, not a film. Name a film they are in."
 - Disney | Walt Disney | Disney Pixar | Disney movie — "The parent company. Name one of Pixar's films."
 - SparkShorts — "A programme of shorts, not a short. Name one of them."
+- DreamWorks | DreamWorks Animation | Illumination | Illumination Entertainment | Blue Sky Studios | Blue Sky | Studio Ghibli | Ghibli | Aardman | Aardman Animations | Sony Pictures Animation | Walt Disney Animation Studios | Disney Animation | Warner Bros. Animation — "Another studio altogether. Name a film Pixar made."
+- Toy Story Land | Pixar Pier | Cars Land | Pixar Place — "A theme park land, not a film."

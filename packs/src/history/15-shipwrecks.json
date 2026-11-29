@@ -14,7 +14,10 @@
     "SS Titanic",
     "HMS Titanic",
     "Titanic wreck",
-    "Wreck of the Titanic"
+    "Wreck of the Titanic",
+    "Titanic ship",
+    "Titanic sinking",
+    "Sinking of the Titanic"
    ],
    "tier": 1,
    "lore": "Sank in 1912 on her maiden voyage. Her wreck lies 3,800 m down, slowly being eaten by bacteria."
@@ -25,7 +28,9 @@
     "RMS Lusitania",
     "SS Lusitania",
     "Lusitania wreck",
-    "Wreck of the Lusitania"
+    "Wreck of the Lusitania",
+    "Lusitania sinking",
+    "Sinking of the Lusitania"
    ],
    "tier": 2,
    "lore": "Torpedoed by a U-boat in 1915, helping to turn American opinion against Germany."
@@ -37,7 +42,8 @@
     "Henry VIII's ship",
     "HMS Mary Rose",
     "Mary Rose wreck",
-    "Wreck of the Mary Rose"
+    "Wreck of the Mary Rose",
+    "Mary Rose ship"
    ],
    "tier": 2,
    "lore": "Henry VIII's warship, which sank in 1545 as he watched. Raised from the Solent in 1982.",
@@ -85,7 +91,9 @@
     "Shackleton's Endurance",
     "HMS Endurance",
     "Endurance wreck",
-    "Wreck of the Endurance"
+    "Wreck of the Endurance",
+    "Endurance ship",
+    "Endurance22"
    ],
    "tier": 2,
    "lore": "Shackleton's ship, crushed by Antarctic ice in 1915. Found 3,000 m down in 2022, her name still on the stern.",
@@ -95,6 +103,12 @@
       "Shackleton's ship"
      ],
      "line": "Shackleton had a few ships. The deep gave you the one the ice crushed. Counted."
+    },
+    {
+     "said": [
+      "Endurance22"
+     ],
+     "line": "That's the 2022 expedition that found her, three kilometres down. The deep credits the ship. Counted."
     }
    ]
   },
@@ -255,14 +269,17 @@
    "aliases": [
     "Erebus",
     "Franklin's ship",
-    "Franklin expedition"
+    "Franklin expedition",
+    "Erebus ship",
+    "Erebus and Terror"
    ],
    "tier": 3,
    "lenient": [
     {
      "said": [
       "Franklin's ship",
-      "Franklin expedition"
+      "Franklin expedition",
+      "Erebus and Terror"
      ],
      "line": "Franklin had two ships, and both were lost. The deep gave you the Erebus. Counted."
     }
@@ -463,7 +480,8 @@
   {
    "answer": "Moskva",
    "aliases": [
-    "Moskva cruiser"
+    "Moskva cruiser",
+    "Cruiser Moskva"
    ],
    "tier": 3
   },
@@ -548,6 +566,9 @@
   },
   {
    "answer": "Goya",
+   "aliases": [
+    "MV Goya"
+   ],
    "tier": 4
   },
   {
@@ -1050,7 +1071,8 @@
    "answer": "AHS Centaur",
    "aliases": [
     "Centaur",
-    "HMAS Centaur"
+    "HMAS Centaur",
+    "Hospital ship Centaur"
    ],
    "tier": 4
   },
@@ -1224,6 +1246,14 @@
     "Emden"
    ],
    "tier": 4
+  },
+  {
+   "answer": "SS Portland",
+   "aliases": [
+    "Portland"
+   ],
+   "tier": 4,
+   "lore": "A paddle steamer lost with everyone aboard in the Portland Gale of 1898, off Cape Cod."
   },
   {
    "answer": "Flor de la Mar",
@@ -2031,7 +2061,8 @@
   {
    "answer": "HMAS Voyager",
    "aliases": [
-    "Voyager"
+    "Voyager",
+    "Melbourne-Voyager"
    ],
    "tier": 5
   },
@@ -3664,6 +3695,45 @@
    "lore": "A liner sunk by German raiders off New Zealand in 1940."
   },
   {
+   "answer": "SS Dandenong",
+   "aliases": [
+    "Dandenong"
+   ],
+   "tier": 5,
+   "lore": "A steamer that foundered in a gale off Jervis Bay in 1865."
+  },
+  {
+   "answer": "Queen of Nations",
+   "tier": 5,
+   "lore": "A clipper wrecked at Corrimal Beach, north of Wollongong, in 1881."
+  },
+  {
+   "answer": "SS Coogee",
+   "aliases": [
+    "Coogee"
+   ],
+   "tier": 5,
+   "lore": "A Bass Strait passenger steamer, now a dive wreck off Port Phillip Heads."
+  },
+  {
+   "answer": "RMS Tahiti",
+   "aliases": [
+    "Tahiti"
+   ],
+   "tier": 5,
+   "lore": "A liner that sank between Rarotonga and Tahiti in 1930 after her propeller shaft broke. Everyone aboard was rescued."
+  },
+  {
+   "answer": "Seawise Giant",
+   "aliases": [
+    "Knock Nevis",
+    "Happy Giant",
+    "Jahre Viking"
+   ],
+   "tier": 5,
+   "lore": "The longest ship ever built. Iraqi jets sank her in 1988; she was raised, rebuilt, and scrapped in 2010."
+  },
+  {
    "answer": "Baychimo",
    "aliases": [
     "SS Baychimo"
@@ -3687,6 +3757,10 @@
   },
   {
    "answer": "Ourang Medan",
+   "aliases": [
+    "Octavius",
+    "Jenny"
+   ],
    "reason": "A legendary 'death ship' found with all its crew dead. There is no proof it ever existed."
   },
   {
@@ -3923,6 +3997,46 @@
     "Tampa"
    ],
    "reason": "The Tampa rescued 433 people from a sinking boat in 2001, and sailed on."
+  },
+  {
+   "answer": "Kaz II",
+   "reason": "Found adrift off Queensland in 2007, its crew of three missing. The boat itself was towed home."
+  },
+  {
+   "answer": "Discovery",
+   "aliases": [
+    "RRS Discovery"
+   ],
+   "reason": "Scott's ship is preserved in Dundee."
+  },
+  {
+   "answer": "Moby Dick",
+   "reason": "A fictional whale. The real whaleship that inspired the book would have counted."
+  },
+  {
+   "answer": "Titanic II",
+   "aliases": [
+    "Titanic 2"
+   ],
+   "reason": "Planned, announced more than once, and not yet afloat. The first one would have counted."
+  },
+  {
+   "answer": "HMS Resolute",
+   "aliases": [
+    "Resolute"
+   ],
+   "reason": "Abandoned in the ice in 1854 and found adrift a year later. Its timbers became the Resolute desk."
+  },
+  {
+   "answer": "HMS Supply",
+   "aliases": [
+    "Supply"
+   ],
+   "reason": "A First Fleet ship that came through safely, and was sold in 1792."
+  },
+  {
+   "answer": "First Fleet",
+   "reason": "Eleven ships, and all of them arrived. One was wrecked at Norfolk Island two years later."
   }
  ],
  "section": "World"

@@ -47,7 +47,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Switzerland — Swiss | Schweiz | Suisse | Svizzera | Helvetia | Confoederatio Helvetica | Swiss Confederation
 
-## Refused on purpose (19)
+## Refused on purpose (21)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -66,7 +66,9 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Austria | Poland | Ukraine — "Has co-hosted a European Championship, but never a World Cup."
 - North America | CONCACAF — "Three countries share the 2026 finals. Name one of them."
 - Europe | South America | Asia | Oceania — "A continent. Name a country."
-- Wembley | Rio | Rio de Janeiro | Maracana | Moscow | Doha | Paris | London | Berlin | Rome | Madrid | Mexico City | Buenos Aires | Johannesburg | Montevideo | Lusail — "A stadium or a city. Name the country around it."
+- Wembley | Rio | Rio de Janeiro | Maracana | Moscow | Doha | Paris | London | Berlin | Rome | Madrid | Mexico City | Buenos Aires | Johannesburg | Montevideo | Lusail | Los Angeles | Pasadena | Rose Bowl | New York | MetLife Stadium | Miami | Dallas | Houston | Atlanta | Seattle | Boston | Philadelphia | Kansas City | San Francisco | Toronto | Vancouver | Guadalajara | Monterrey | Estadio Azteca | Azteca | Seoul | Busan | Tokyo | Yokohama | Sapporo | Osaka | Munich | Hamburg | Frankfurt | Stockholm | Bern | Santiago | Barcelona | Camp Nou | Bernabeu | Santiago Bernabeu | Milan | San Siro | Turin | Naples | Marseille | Cape Town | Durban | Soccer City | Sochi | Saint Petersburg | Luzhniki — "A stadium or a city. Name the country around it."
 - Nigeria | Egypt | Ghana | Cameroon | Senegal | Algeria | Tunisia | Ivory Coast | Kenya — "Never hosted. Africa's only finals so far were in 2010, far to the south."
-- Turkey | Greece | Croatia | Denmark | Norway | Hungary | Yugoslavia | Czechoslovakia | India — "Never hosted."
+- Turkey | Greece | Croatia | Denmark | Norway | Hungary | Yugoslavia | Czechoslovakia | India | Peru | Indonesia | Finland | Serbia | Romania | Bulgaria | Czech Republic | Czechia | Iraq | UAE | United Arab Emirates | Kuwait | Bahrain | Oman | Jamaica | Trinidad | Trinidad and Tobago | Costa Rica | Honduras | Cuba | Haiti | Bolivia | Ecuador | Venezuela | Libya — "Never hosted."
+- Socceroos | Matildas — "A national team, not a host. Australia has never hosted the men's World Cup."
+- Women's World Cup | FIFA Women's World Cup — "A different tournament, and not a country. Name a host of the men's."
 - Refused without a reason (near misses of real answers): Prussia

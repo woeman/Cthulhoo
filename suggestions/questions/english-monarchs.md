@@ -12,10 +12,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 1: what most people say (6)
 
-- Henry VIII — Henry 8 | Henry the Eighth | King Henry VIII | Henry | King Henry | Bluff King Hal | Old Coppernose
+- Henry VIII — Henry 8 | Henry the Eighth | King Henry VIII | Henry | King Henry | Bluff King Hal | Old Coppernose | King Hal
 - Elizabeth I — Queen Elizabeth I | The Virgin Queen | Gloriana | Good Queen Bess | Elizabeth 1 | Elizabeth the First | Queen Bess | Elizabeth Tudor
 - Elizabeth II — The Queen | Queen Elizabeth II | Elizabeth 2 | Elizabeth the Second | Elizabeth | Queen Elizabeth | Lilibet | Queen Elizabeth the Second | QE2 | QEII | Queen Liz | Lizzie | Lizzy | Liz | Queen Lizzie | Liz II | Elizabeth Windsor | The late Queen | Her Majesty | Her Majesty the Queen | HM The Queen
-- Victoria — Queen Victoria | Victoria I | Queen Victoria I | Alexandrina Victoria | Grandmother of Europe | Widow of Windsor | Queen Vic | Vicky | Vic | Queen Vicky | Victoria Regina
+- Victoria — Queen Victoria | Victoria I | Queen Victoria I | Alexandrina Victoria | Grandmother of Europe | Widow of Windsor | Queen Vic | Vicky | Vic | Queen Vicky | Victoria Regina | Victoria the Great
 - Charles III — King Charles | Prince Charles | King Charles III | Charles 3 | Charles the Third | Charles | Chuck | King Chuck | Charles Windsor | The King | Current king | His Majesty | His Majesty the King | HM The King
 - William the Conqueror — William I | William 1 | William the First | William the Bastard | William of Normandy | The Conqueror | King William the Conqueror | King William I | King William of Normandy | William | King William
 
@@ -25,7 +25,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - George III — Mad King George | Farmer George | George 3 | George the Third | King George III | George | King George
 - Charles I — Charles 1 | Charles the First | King Charles I | Charles the Martyr | King Charles the Martyr
 - Charles II — Charles 2 | Charles the Second | The Merry Monarch | King Charles II | Old Rowley
-- Henry V — Henry 5 | Henry the Fifth | Prince Hal | Henry of Monmouth | King Henry V | King Henry of Monmouth
+- Henry V — Henry 5 | Henry the Fifth | Prince Hal | Henry of Monmouth | King Henry V | King Henry of Monmouth | Hal
 - Richard the Lionheart — Richard I | Richard 1 | Richard the First | Richard Coeur de Lion | Lionheart | Coeur de Lion | Richard Lionheart | King Richard the Lionheart | King Richard I | King Richard Coeur de Lion | King Coeur de Lion | King Richard Lionheart
 - King John — John | John Lackland | Bad King John | Lackland | King John Lackland
 - Edward VIII — Duke of Windsor | Edward 8 | Edward the Eighth | King Edward VIII | Edward | King Edward
@@ -115,7 +115,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Edgar Ætheling — Edgar Atheling | Edgar the Atheling | Edgar II | Edgar 2 | Edgar the Second | King Edgar Ætheling | King Edgar Atheling | King Edgar the Atheling | King Edgar II
 - Ælfweard — Elfweard | Alfweard | King Ælfweard | King Elfweard | King Alfweard
 
-## Refused on purpose (40)
+## Refused on purpose (48)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -128,7 +128,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Robert the Bruce | Robert Bruce | King Robert the Bruce | King Robert Bruce — "King of Scots, who beat the English at Bannockburn."
 - Macbeth | King Macbeth — "A real King of Scots, from 1040. Never of England."
 - James IV | James 4 | King James IV — "King of Scots, killed at Flodden in 1513. Never King of England."
-- Harald Hardrada | Harald | Harald III | King Harald Hardrada | King Harald | King Harald III — "King of Norway, killed invading England at Stamford Bridge in 1066."
+- Harald Hardrada | Harald | Harald III | King Harald Hardrada | King Harald | King Harald III | Hardrada — "King of Norway, killed invading England at Stamford Bridge in 1066."
 - Prince Albert | Albert — "Victoria's husband. A prince, never king."
 - Prince Philip — "The Queen's husband for 73 years, but never king."
 - The Black Prince | Edward the Black Prince — "Edward III's heir, who died a year before his father."
@@ -147,7 +147,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Philip — "Which Philip? A pair of them married a queen, but only one was called king."
 - James V | James 5 | King James V — "King of Scots, and father of Mary, Queen of Scots. Never King of England."
 - Louis of France | Prince Louis | Louis VIII | Louis the Lion | Louis | King Louis of France | King Louis VIII | King Louis the Lion | King Louis — "Proclaimed king in London in 1216 by rebel barons, but never crowned. He was paid to go home."
-- Anne Boleyn | Catherine of Aragon | Jane Seymour | Anne of Cleves | Catherine Howard | Catherine Parr | Queen Anne Boleyn | Queen Catherine of Aragon | Queen Jane Seymour | Queen Anne of Cleves | Queen Catherine Howard | Queen Catherine Parr — "One of Henry VIII's six wives: a queen by marriage, never a ruler."
+- Anne Boleyn | Catherine of Aragon | Jane Seymour | Anne of Cleves | Catherine Howard | Catherine Parr | Queen Anne Boleyn | Queen Catherine of Aragon | Queen Jane Seymour | Queen Anne of Cleves | Queen Catherine Howard | Queen Catherine Parr | Katherine of Aragon | Katherine Howard | Katherine Parr — "One of Henry VIII's six wives: a queen by marriage, never a ruler."
 - Eleanor of Aquitaine | Queen Eleanor of Aquitaine — "Queen of England by marriage, twice a regent, never the monarch."
 - Queen Camilla | Camilla — "Queen by marriage. Charles III is the monarch."
 - Mary III | Mary 3 | Queen Mary III — "There have only been two."
@@ -158,4 +158,12 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Princess Diana | Diana | Lady Diana | Diana Spencer | Lady Di | Diana, Princess of Wales | Kate Middleton | Princess Kate | Princess Catherine — "Princess of Wales, never queen."
 - Prince Harry | Duke of Sussex — "A prince, but never a king."
 - Meghan Markle | Meghan | Megan Markle | Duchess of Sussex — "A duchess, never a queen."
-- Tudor | Tudors | House of Tudor | Windsor | Windsors | House of Windsor | Stuart | Stuarts | House of Stuart | Plantagenet | Plantagenets | Hanover | Hanoverians | House of Hanover | House of York | House of Lancaster — "A dynasty, not a monarch. Name one of the family."
+- Tudor | Tudors | House of Tudor | Windsor | Windsors | House of Windsor | Stuart | Stuarts | House of Stuart | Plantagenet | Plantagenets | Hanover | Hanoverians | House of Hanover | House of York | House of Lancaster | York | Yorkists | Lancaster | Lancastrians | Norman | Normans | House of Normandy | Wessex | House of Wessex | Saxe-Coburg | Saxe-Coburg and Gotha | House of Saxe-Coburg and Gotha | Angevin | Angevins | Mountbatten-Windsor | House of Blois — "A dynasty, not a monarch. Name one of the family."
+- Catherine | Katherine | Queen Catherine | Catherine of Braganza | Catherine of Valois — "Several queens were called Catherine, all of them by marriage. None ruled."
+- Llywelyn the Great | Llywelyn | Llywelyn ap Gruffudd | Llywelyn the Last | Owain Glyndwr | Owen Glendower | Glyndwr — "A Welsh prince, never king of England."
+- Brian Boru — "High King of Ireland, never of England."
+- Napoleon | Napoleon Bonaparte | Louis XIV | Louis XVI | Kaiser Wilhelm | Wilhelm II | Charlemagne | Catherine the Great | Peter the Great | Frederick the Great — "A ruler of somewhere else, never of England."
+- John of Gaunt — "A king's son and a king's father, never king of England himself."
+- Lady Godiva | Godiva — "A real countess with a legendary ride. Never a queen."
+- Robin Hood — "An outlaw of legend. The kings he defied would have counted."
+- Richard of York | Richard, Duke of York — "Duke of York and father of two kings, killed at Wakefield in 1460 before he could take the crown."

@@ -132,7 +132,8 @@
    "answer": "Shh",
    "aliases": [
     "Shhh",
-    "Shhhh"
+    "Shhhh",
+    "Ssh"
    ],
    "tier": 2
   },
@@ -777,7 +778,18 @@
     "Sms",
     "Www",
     "Html",
-    "Mhm"
+    "Mhm",
+    "NBC",
+    "Pty",
+    "Pty Ltd",
+    "HTTP",
+    "PDF",
+    "JPG",
+    "Lmk",
+    "Hbd",
+    "Rn",
+    "Ty",
+    "Plz"
    ],
    "reason": "An abbreviation, not a word."
   },
@@ -791,7 +803,14 @@
     "Lyric",
     "Cynic",
     "Cryptic",
-    "Mythic"
+    "Mythic",
+    "Lynchpin",
+    "Him",
+    "Jim",
+    "Sink",
+    "Links",
+    "Flies",
+    "Mith"
    ],
    "reason": "An I is hiding in it."
   },
@@ -819,7 +838,14 @@
     "Cycle",
     "System",
     "Mystery",
-    "Psyched"
+    "Psyched",
+    "Skye",
+    "Flye",
+    "Mythe",
+    "Syke",
+    "Crypte",
+    "Cwtched",
+    "Nth degree"
    ],
    "reason": "An E has crept in."
   },
@@ -828,7 +854,8 @@
    "aliases": [
     "Gipsy",
     "Gyp",
-    "Gyps"
+    "Gyps",
+    "Gypsy moth"
    ],
    "reason": "Many Roma people find it offensive, so the deep won't take it."
   },
@@ -848,7 +875,19 @@
    "aliases": [
     "Gymnast",
     "Sylvan",
-    "Dynasty"
+    "Dynasty",
+    "Crybaby",
+    "Flyway",
+    "Skyway",
+    "Byway",
+    "Nymphal",
+    "Myspace",
+    "Wyndham",
+    "Rhythm and blues",
+    "Myths and legends",
+    "Gym class",
+    "Lynx Africa",
+    "By the way"
    ],
    "reason": "An A is hiding in it."
   },
@@ -861,7 +900,8 @@
     "Rhytm",
     "Rhytmh",
     "Ryhthm",
-    "Rhthym"
+    "Rhthym",
+    "Rhthm"
    ],
    "reason": "So near. It is r-h-y-t-h-m, and here spelling is the whole game."
   },
@@ -869,7 +909,10 @@
    "answer": "Syrup",
    "aliases": [
     "Gypsum",
-    "Sulphur"
+    "Sulphur",
+    "Humph",
+    "Shy guy",
+    "Sky blue"
    ],
    "reason": "A U is hiding in it."
   },
@@ -881,9 +924,50 @@
     "Pylon",
     "Mythology",
     "Hydro",
-    "Typhoon"
+    "Typhoon",
+    "Psycho",
+    "Pygmy goat"
    ],
    "reason": "An O is hiding in it."
+  },
+  {
+   "answer": "Flynn",
+   "aliases": [
+    "Lyn",
+    "Lynn",
+    "Bryn",
+    "Brynn",
+    "Glyn",
+    "Glynn",
+    "Gwyn",
+    "Gwynn",
+    "Nyx"
+   ],
+   "reason": "A name, not a word in the dictionary."
+  },
+  {
+   "answer": "Cwrw",
+   "aliases": [
+    "Cwch",
+    "Bwlch",
+    "Llwyd",
+    "Dwr",
+    "Twll",
+    "Fydd",
+    "Llyn",
+    "Gwynt",
+    "Hwch",
+    "Crwc"
+   ],
+   "reason": "Welsh, where W and Y are vowels. A few such words made it into English; this one hasn't."
+  },
+  {
+   "answer": "Cwtsh",
+   "reason": "The Welsh spelling. English borrowed the word with one letter changed, and that one counts."
+  },
+  {
+   "answer": "Skys",
+   "reason": "The plural is skies, which brings an I and an E with it."
   }
  ],
  "section": "Word play"

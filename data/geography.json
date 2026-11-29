@@ -108,10 +108,10 @@
         {"answer": "Mongolia", "aliases": ["Outer Mongolia", "Mongol Uls", "Mongolier"], "tier": 1},
         {"answer": "Paraguay", "aliases": ["Republic of Paraguay"], "tier": 1},
         {"answer": "Nepal", "tier": 2},
-        {"answer": "Afghanistan", "aliases": ["Islamic Emirate of Afghanistan", "Islamic Republic of Afghanistan"], "tier": 2},
+        {"answer": "Afghanistan", "aliases": ["Islamic Emirate of Afghanistan", "Islamic Republic of Afghanistan", "Afghan"], "tier": 2},
         {"answer": "Czechia", "aliases": ["Czech Republic", "Česko", "Czech", "Czech Rep", "Česká republika", "Czechoslovakia", "Checkia"], "tier": 2, "lenient": [{"said": ["Czechoslovakia"], "line": "That country has not existed since 1993. Both halves are landlocked, which is the only reason this works. Counted."}]},
         {"answer": "Luxembourg", "aliases": ["Luxemburg", "Lëtzebuerg", "Grand Duchy of Luxembourg"], "tier": 2},
-        {"answer": "Kazakhstan", "aliases": ["Kazakstan", "Qazaqstan", "Kazakh SSR", "Kazakh Soviet Socialist Republic", "Republic of Kazakhstan"], "tier": 2, "lore": "The largest landlocked country on Earth."},
+        {"answer": "Kazakhstan", "aliases": ["Kazakstan", "Qazaqstan", "Kazakh SSR", "Kazakh Soviet Socialist Republic", "Republic of Kazakhstan", "Kazakh"], "tier": 2, "lore": "The largest landlocked country on Earth."},
         {"answer": "Liechtenstein", "aliases": ["Principality of Liechtenstein", "Lickenstein", "Liktenstein", "Lichtenstine", "Likenstine", "Lickenstine"], "tier": 2, "openSecret": true, "lore": "One of only two doubly landlocked countries: every neighbour is landlocked too."},
         {"answer": "Vatican City", "aliases": ["Vatican", "Holy See", "Vatican City State", "Vatican State", "State of the Vatican City", "Città del Vaticano"], "tier": 2, "openSecret": true, "lore": "The smallest country in the world, sealed inside Rome."},
         {"answer": "Andorra", "aliases": ["Principality of Andorra"], "tier": 2, "openSecret": true},
@@ -129,7 +129,7 @@
         {"answer": "San Marino", "aliases": ["Republic of San Marino", "Most Serene Republic of San Marino"], "tier": 3},
         {"answer": "Laos", "aliases": ["Lao PDR", "Lao", "Lao People's Democratic Republic"], "tier": 3},
         {"answer": "Bhutan", "aliases": ["Druk Yul", "Kingdom of Bhutan", "Bootan"], "tier": 3},
-        {"answer": "Uzbekistan", "aliases": ["Uzbek SSR", "Uzbek Soviet Socialist Republic", "O'zbekiston", "Republic of Uzbekistan"], "tier": 4, "lore": "The other doubly landlocked country. Reaching the sea means crossing two borders."},
+        {"answer": "Uzbekistan", "aliases": ["Uzbek SSR", "Uzbek Soviet Socialist Republic", "O'zbekiston", "Republic of Uzbekistan", "Uzbek"], "tier": 4, "lore": "The other doubly landlocked country. Reaching the sea means crossing two borders."},
         {"answer": "Botswana", "aliases": ["Bechuanaland", "Republic of Botswana"], "tier": 4, "lenient": [{"said": ["Bechuanaland"], "line": "{said}: you are working from a very old atlas. Landlocked under either name, so it squeaks through. Counted."}]},
         {"answer": "Lesotho", "aliases": ["Basutoland", "Kingdom of Lesotho", "Lesuto", "Lesutu", "Lesootoo", "Lasutu"], "tier": 4, "lore": "Entirely surrounded by South Africa.", "lenient": [{"said": ["Basutoland"], "line": "{said}: you are working from a very old atlas. Landlocked under either name, so it squeaks through. Counted."}]},
         {"answer": "Malawi", "aliases": ["Nyasaland", "Republic of Malawi"], "tier": 4, "lenient": [{"said": ["Nyasaland"], "line": "{said}: you are working from a very old atlas. Landlocked under either name, so it squeaks through. Counted."}]},
@@ -137,9 +137,9 @@
         {"answer": "North Macedonia", "aliases": ["Macedonia", "FYROM", "Republic of North Macedonia", "Former Yugoslav Republic of Macedonia", "Republic of Macedonia", "Makedonija", "Severna Makedonija"], "tier": 4},
         {"answer": "Burkina Faso", "aliases": ["Burkina", "Upper Volta", "Haute-Volta", "Republic of Upper Volta"], "tier": 4, "lenient": [{"said": ["Upper Volta"], "line": "{said}: you are working from a very old atlas. Landlocked under either name, so it squeaks through. Counted."}]},
         {"answer": "Armenia", "aliases": ["Hayastan", "Armenian SSR", "Armenian Soviet Socialist Republic", "Republic of Armenia"], "tier": 4},
-        {"answer": "Kyrgyzstan", "aliases": ["Kirghizia", "Kyrgyz Republic", "Kirgizstan", "Kyrgyzia", "Kirgizia", "Kirghizstan", "Kirghiz SSR", "Kyrgyz SSR", "Kirghiz Soviet Socialist Republic", "Kyrgyz Soviet Socialist Republic"], "tier": 5},
-        {"answer": "Tajikistan", "aliases": ["Tadjikistan", "Tadzhikistan", "Tajik SSR", "Tajik Soviet Socialist Republic", "Tadzhik SSR"], "tier": 5},
-        {"answer": "Turkmenistan", "aliases": ["Turkmenia", "Turkmen SSR", "Turkmen Soviet Socialist Republic"], "tier": 5},
+        {"answer": "Kyrgyzstan", "aliases": ["Kirghizia", "Kyrgyz Republic", "Kirgizstan", "Kyrgyzia", "Kirgizia", "Kirghizstan", "Kirghiz SSR", "Kyrgyz SSR", "Kirghiz Soviet Socialist Republic", "Kyrgyz Soviet Socialist Republic", "Kyrgyz"], "tier": 5},
+        {"answer": "Tajikistan", "aliases": ["Tadjikistan", "Tadzhikistan", "Tajik SSR", "Tajik Soviet Socialist Republic", "Tadzhik SSR", "Tajik"], "tier": 5},
+        {"answer": "Turkmenistan", "aliases": ["Turkmenia", "Turkmen SSR", "Turkmen Soviet Socialist Republic", "Turkmen"], "tier": 5},
         {"answer": "Burundi", "aliases": ["Urundi", "Republic of Burundi"], "tier": 5, "lenient": [{"said": ["Urundi"], "line": "{said}: you are working from a very old atlas. Landlocked under either name, so it squeaks through. Counted."}]},
         {"answer": "Central African Republic", "aliases": ["CAR", "Central African Empire", "Ubangi-Shari", "Oubangui-Chari", "Centrafrique", "Central African Rep", "Central Africa"], "tier": 5, "lenient": [{"said": ["Ubangi-Shari"], "line": "{said}: you are working from a very old atlas. Landlocked under either name, so it squeaks through. Counted."}]},
         {"answer": "South Sudan", "aliases": ["S Sudan", "Southern Sudan", "Republic of South Sudan"], "tier": 5, "lore": "The world's newest country, independent since 2011."},
@@ -162,15 +162,14 @@
         {"answer": "Artsakh", "aliases": ["Nagorno-Karabakh", "Republic of Artsakh"], "reason": "A breakaway republic in the Caucasus that no UN member recognised. It was dissolved in 2024."},
         {"answer": "Australian Capital Territory", "aliases": ["ACT", "Canberra", "Alice Springs", "Kansas", "Nebraska", "Colorado", "Wyoming", "Utah", "Bavaria", "Tyrol", "Transylvania", "Bohemia", "Kashmir"], "reason": "Landlocked, yes. A country, no."},
         {"answer": "Wakanda", "aliases": ["Mordor", "Rohan", "Narnia", "Genovia"], "reason": "Landlocked, yes. Real, no."},
-        {"answer": "The Stans", "aliases": ["Central Asia"], "reason": "Several countries, most of them landlocked. Name one."}
+        {"answer": "The Stans", "aliases": ["Central Asia"], "reason": "Several countries, most of them landlocked. Name one."},
+        {"answer": "Vienna", "aliases": ["Prague", "Budapest", "Bratislava", "Vaduz", "Bern", "Berne", "Andorra la Vella", "Luxembourg City", "Minsk", "Belgrade", "Skopje", "Pristina", "Chisinau", "Yerevan", "Baku", "Kathmandu", "Thimphu", "Vientiane", "Kabul", "Tashkent", "Astana", "Nur-Sultan", "Bishkek", "Dushanbe", "Ashgabat", "Ulaanbaatar", "Ulan Bator", "La Paz", "Sucre", "Asuncion", "Kampala", "Kigali", "Gitega", "Lusaka", "Harare", "Lilongwe", "Gaborone", "Maseru", "Mbabane", "Lobamba", "Addis Ababa", "Juba", "N'Djamena", "Bangui", "Niamey", "Bamako", "Ouagadougou"], "reason": "A capital city. Its country would have counted."},
+        {"answer": "Germany", "aliases": ["Poland", "Ukraine", "Russia", "Georgia", "Turkey", "Pakistan", "India", "China", "Thailand", "Vietnam", "Peru", "Chile", "Brazil", "Argentina", "Uruguay", "Albania", "Mauritania", "Algeria", "Somalia", "Romania", "Bulgaria", "Liberia", "Ghana", "Guinea", "Iran", "Cambodia", "Myanmar", "Mozambique", "Tanzania", "Kenya", "Cameroon", "Gabon", "Angola", "Belgium", "Montenegro", "Croatia", "Ecuador", "Venezuela", "Colombia", "Burma", "Senegal", "Benin", "Togo", "Djibouti", "Netherlands", "Bangladesh", "Cyprus", "Iceland", "Lebanon", "France", "Spain", "Italy", "Greece", "Egypt"], "reason": "It touches the sea, so it is not landlocked."},
+        {"answer": "Ruanda-Urundi", "reason": "A Belgian-run territory, split into two landlocked countries in 1962. Either would have counted."}
       ],
       "decoys": [
-        "Australia", "Gambia", "Nigeria", "Uruguay", "Albania", "Malta", "Mauritania", "Algeria", "Somalia",
-        "Romania", "Bulgaria", "Siberia", "Liberia", "Ghana", "Guinea", "Iran", "Syria", "Cambodia",
-        "Myanmar", "Mozambique", "Namibia", "Tanzania", "Kenya", "Cameroon", "Gabon", "Angola", "Belgium",
-        "Germany", "Poland", "Ukraine", "Russia", "Georgia", "Turkey", "Pakistan", "India", "China",
-        "Thailand", "Vietnam", "Peru", "Chile", "Brazil", "Argentina", "Wales", "Scotland", "Brunei",
-        "Persia", "Bali", "Moravia"
+        "Australia", "Gambia", "Nigeria", "Malta", "Siberia", "Syria", "Namibia", "Wales", "Scotland",
+        "Brunei", "Persia", "Bali", "Moravia"
       ]
     },
     {

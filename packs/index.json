@@ -58,7 +58,7 @@
    "asOf": "2026-11-28",
    "file": "chemistry.json",
    "prompts": 90,
-   "answers": 16231
+   "answers": 16234
   },
   {
    "id": "geography",
@@ -94,7 +94,7 @@
    "asOf": "2026-11-28",
    "file": "history.json",
    "prompts": 90,
-   "answers": 19275
+   "answers": 19281
   },
   {
    "id": "accounting",
@@ -142,7 +142,7 @@
    "asOf": "2026-11-28",
    "file": "psychology.json",
    "prompts": 90,
-   "answers": 6584
+   "answers": 6585
   }
  ]
 }

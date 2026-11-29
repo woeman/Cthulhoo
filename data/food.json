@@ -1511,7 +1511,7 @@
         {"answer": "Banana", "aliases": ["Bananas", "Cavendish", "Cavendish banana", "Lady finger banana", "Red banana", "Gros Michel", "Nana", "Lady finger", "Sugar banana"], "tier": 1, "lore": "Botanically a berry, unlike the strawberry. Also very slightly radioactive."},
         {"answer": "Orange", "aliases": ["Navel orange", "Valencia orange", "Jaffa orange", "Jaffa", "Sweet orange", "Cara Cara orange", "Navel", "Valencia", "Cara Cara", "Orinj"], "tier": 1},
         {"answer": "Strawberry", "aliases": ["Strawb", "Strawbs", "Strawbies"], "tier": 1, "lore": "Not really a berry at all. Its seeds are on the outside."},
-        {"answer": "Grape", "aliases": ["Grapes", "Raisin", "Sultana", "Red grape", "Green grape", "White grape", "Black grape", "Seedless grape", "Concord grape", "Muscat", "Muscat grape", "Zante currant", "Thompson seedless", "Cotton candy grape"], "tier": 1, "lenient": [{"said": ["Raisin", "Sultana", "Zante currant"], "line": "A grape that has been left in the sun far too long. Still a fruit, just a tired one. Counted."}]},
+        {"answer": "Grape", "aliases": ["Grapes", "Raisin", "Sultana", "Red grape", "Green grape", "White grape", "Black grape", "Seedless grape", "Concord grape", "Muscat", "Muscat grape", "Zante currant", "Thompson seedless", "Cotton candy grape", "Native grape"], "tier": 1, "lenient": [{"said": ["Raisin", "Sultana", "Zante currant"], "line": "A grape that has been left in the sun far too long. Still a fruit, just a tired one. Counted."}]},
         {"answer": "Pear", "aliases": ["Pears", "Conference pear", "Conference", "Williams pear", "Bartlett", "Bartlett pear", "Comice", "Comice pear", "Bosc", "Bosc pear", "Anjou", "Anjou pear", "Concorde pear", "Packham pear", "Packham", "Beurre Bosc", "Corella pear", "Corella"], "tier": 1},
         {"answer": "Mango", "aliases": ["Bowen mango", "Kensington Pride", "Kensington Pride mango", "R2E2", "R2E2 mango", "Honey Gold", "Honey Gold mango", "Calypso mango", "Calypso"], "tier": 1},
         {"answer": "Pineapple", "tier": 1, "lore": "Once so costly in Georgian Britain that people rented them to show off at parties."},
@@ -1774,7 +1774,7 @@
         {"answer": "Illawarra plum", "aliases": ["Plum pine"], "tier": 5},
         {"answer": "Burdekin plum", "tier": 5},
         {"answer": "Midyim", "aliases": ["Midyim berry", "Midgen berry", "Midjim berry"], "tier": 5},
-        {"answer": "Desert lime", "aliases": ["Outback lime", "Bush lime", "Native cumquat", "Native kumquat"], "tier": 5},
+        {"answer": "Desert lime", "aliases": ["Outback lime", "Bush lime", "Native cumquat", "Native kumquat", "Wild lime"], "tier": 5},
         {"answer": "Blood lime", "aliases": ["Australian blood lime", "Red centre lime"], "tier": 5},
         {"answer": "Sunrise lime", "aliases": ["Australian sunrise lime"], "tier": 5},
         {"answer": "Dooja", "aliases": ["Round lime", "Gympie lime", "Australian round lime"], "tier": 5},
@@ -1813,6 +1813,7 @@
         {"answer": "Ruby saltbush", "tier": 5, "lore": "A desert shrub whose tiny red berries taste salty and sweet at once."},
         {"answer": "Doum palm fruit", "aliases": ["Doum", "Doum palm", "Doum fruit", "Gingerbread palm"], "tier": 5, "lore": "The fruit of an African palm, tasting of gingerbread. Baskets of it were buried with Tutankhamun."},
         {"answer": "Jelly palm fruit", "aliases": ["Jelly palm", "Pindo", "Pindo palm", "Pindo palm fruit", "Butia"], "tier": 5, "lore": "The small orange fruit of a South American palm, tart and fibrous, and best as jelly."},
+        {"answer": "Breadnut", "tier": 5, "lore": "Breadfruit's seedy cousin. The young fruit is cooked as a vegetable, and the seeds are roasted like chestnuts."},
         {"answer": "Pequi", "tier": 6, "lore": "A Brazilian fruit whose flesh hides hundreds of tiny spines. Bite carelessly and you will regret it."},
         {"answer": "Ice cream bean", "aliases": ["Inga"], "tier": 6, "lore": "A pod from Latin America whose seeds sit in sweet, cottony pulp said to taste of vanilla ice cream."}
       ],
@@ -1820,13 +1821,18 @@
         {"answer": "Fruit", "aliases": ["Berry", "Berries", "Citrus", "Stone fruit", "Tropical fruit", "Citrus fruit", "Dried fruit", "Soft fruit", "Exotic fruit"], "reason": "Which one?"},
         {"answer": "Carrot", "aliases": ["Potato", "Onion", "Turnip", "Parsnip", "Beetroot", "Radish", "Sweet potato", "Yam", "Swede", "Ginger", "Cassava", "Celeriac", "Garlic"], "reason": "A root. Delicious, but a root."},
         {"answer": "Mushroom", "reason": "A fungus. Its fruiting body does not count, however much it sounds like it should."},
-        {"answer": "Sweetcorn", "aliases": ["Corn", "Maize", "Rice", "Wheat"], "reason": "A grain. The deep has to draw the line somewhere."},
+        {"answer": "Sweetcorn", "aliases": ["Corn", "Maize", "Rice", "Wheat", "Cereal"], "reason": "A grain. The deep has to draw the line somewhere."},
         {"answer": "Peanut", "aliases": ["Pea", "Peas", "Bean", "Lentil", "Chickpea", "Green beans", "Green bean", "String beans"], "reason": "A legume. The deep has to draw the line somewhere."},
         {"answer": "Almond", "aliases": ["Walnut", "Hazelnut", "Cashew", "Pistachio", "Chestnut", "Pecan", "Brazil nut", "Macadamia", "Nut", "Pine nut", "Acorn", "Bunya nut", "Bunya", "Bunya nuts", "Sunflower seeds", "Sunflower seed", "Seeds", "Macadamia nut", "Candlenut", "Wattleseed", "Betel nut"], "reason": "A nut, as far as the kitchen is concerned."},
-        {"answer": "Jam", "aliases": ["Marmalade", "Fruit salad", "Smoothie", "Juice", "Fruit cake", "Tinned fruit", "Two fruits", "Fruit cup", "Fruit leather"], "reason": "Made of fruit, but not a fruit."},
+        {"answer": "Jam", "aliases": ["Marmalade", "Fruit salad", "Smoothie", "Juice", "Fruit cake", "Tinned fruit", "Two fruits", "Fruit cup", "Fruit leather", "Apple pie", "Apple crumble", "Banana bread", "Banana split", "Orange juice", "Apple juice", "Fruit juice", "Fruit punch"], "reason": "Made of fruit, but not a fruit."},
         {"answer": "Forbidden fruit", "reason": "A figure of speech. Which fruit?"},
         {"answer": "Lettuce", "aliases": ["Broccoli", "Cabbage", "Spinach", "Celery", "Cauliflower", "Kale", "Asparagus", "Leek", "Brussels sprout", "Artichoke"], "reason": "A vegetable that isn't a fruit, even to a botanist."},
-        {"answer": "Elderflower", "reason": "The flower. Wait a few months for its berries."}
+        {"answer": "Elderflower", "reason": "The flower. Wait a few months for its berries."},
+        {"answer": "Big Apple", "reason": "New York, not a fruit."},
+        {"answer": "Passion pop", "reason": "A sweet fizzy wine. The passionfruit it's named after would have counted."},
+        {"answer": "Bush tucker", "aliases": ["Bush food"], "reason": "Bush food in general. Name one of its fruits."},
+        {"answer": "Lemon myrtle", "aliases": ["Warrigal greens", "Bay leaf", "Mint", "Parsley", "Coriander", "Rosemary", "Thyme"], "reason": "A leaf, eaten as a herb or a green. Not a fruit."},
+        {"answer": "Froot Loops", "aliases": ["Fruit Loops", "Froot Loop"], "reason": "A breakfast cereal. The fruit is mostly in the name."}
       ]
     },
     {
@@ -2431,8 +2437,8 @@
       "rules": "Any named apple variety, eating or cooking, old or new. Trademark names count.",
       "answers": [
         {"answer": "Granny Smith", "aliases": ["Granny Smith apple", "Granny", "Smith", "Granny apple", "Smith apple"], "tier": 1, "lore": "Found as a chance seedling by Maria Ann Smith in Sydney in the 1860s.", "lenient": [{"said": ["Granny"], "line": "On a first-name basis with an apple. Mrs Smith of Ryde would raise an eyebrow. Counted."}, {"said": ["Smith"], "line": "Smith. There are a few. The deep picked Granny out of the phone book for you. Counted."}]},
-        {"answer": "Pink Lady", "aliases": ["Cripps Pink", "Pink Lady apple", "Cripps Pink apple", "Pink", "Pink apple", "Lady in Red", "Pink Lady Cripps"], "tier": 1, "lenient": [{"said": ["Pink"], "line": "Half a name. The deep has supplied the Lady, who was frankly expecting more. Counted."}]},
-        {"answer": "Gala", "aliases": ["Royal Gala", "Gala apple", "Royal Gala apple", "Galaxy", "Brookfield Gala", "Buckeye Gala", "Mondial Gala", "Galaxy apple", "Brookfield Gala apple", "Buckeye Gala apple", "Mondial Gala apple", "Red Gala", "Imperial Gala", "Alvina Gala", "Tenroy", "Royal Beaut", "Gala Royal"], "tier": 1},
+        {"answer": "Pink Lady", "aliases": ["Cripps Pink", "Pink Lady apple", "Cripps Pink apple", "Pink", "Pink apple", "Lady in Red", "Pink Lady Cripps", "Pink Cripps", "Rosy Glow"], "tier": 1, "lenient": [{"said": ["Pink"], "line": "Half a name. The deep has supplied the Lady, who was frankly expecting more. Counted."}]},
+        {"answer": "Gala", "aliases": ["Royal Gala", "Gala apple", "Royal Gala apple", "Galaxy", "Brookfield Gala", "Buckeye Gala", "Mondial Gala", "Galaxy apple", "Brookfield Gala apple", "Buckeye Gala apple", "Mondial Gala apple", "Red Gala", "Imperial Gala", "Alvina Gala", "Tenroy", "Royal Beaut", "Gala Royal", "Scarlet Gala"], "tier": 1},
         {"answer": "Golden Delicious", "aliases": ["Golden", "Yellow Delicious", "Golden Delicious apple", "Yellow Delicious apple", "Mullins Yellow Seedling", "Golden apple", "Mullins Yellow Seedling apple", "Golden Delish"], "tier": 1, "lenient": [{"said": ["Golden", "Golden apple"], "line": "Half a name. The deep supplied the Delicious, and makes no promises about the taste. Counted."}]},
         {"answer": "Braeburn", "aliases": ["Braeburn apple"], "tier": 1},
         {"answer": "Red Delicious", "aliases": ["Red Delicious apple", "Delicious", "Starking", "Starking Delicious", "Starkrimson", "Hawkeye", "Red Chief", "Delicious apple", "Starking apple", "Starking Delicious apple", "Starkrimson apple", "Hawkeye apple", "Red Chief apple", "Red Delish"], "tier": 1, "lore": "Once the most widely grown apple in America.", "lenient": [{"said": ["Delicious"], "line": "There is also a Golden one. The deep gave you the Red, out of kindness you did not earn. Counted."}]},
@@ -2450,7 +2456,7 @@
         {"answer": "Cosmic Crisp", "aliases": ["Cosmic Crisp apple", "Cosmic", "Cosmic apple"], "tier": 2, "lore": "Launched by Washington State in 2019 with a ten-million-dollar marketing campaign."},
         {"answer": "Ambrosia", "aliases": ["Ambrosia apple"], "tier": 2},
         {"answer": "Opal", "aliases": ["Opal apple"], "tier": 2},
-        {"answer": "Rubens", "aliases": ["Rubens apple"], "tier": 2},
+        {"answer": "Rubens", "aliases": ["Rubens apple", "Civni"], "tier": 2},
         {"answer": "Kanzi", "aliases": ["Nicoter", "Kanzi apple", "Nicoter apple"], "tier": 2},
         {"answer": "Discovery", "aliases": ["Discovery apple"], "tier": 2},
         {"answer": "Worcester Pearmain", "aliases": ["Worcester Pearmain apple", "Worcester", "Pearmain", "Worcester apple", "Pearmain apple"], "tier": 2},
@@ -2729,20 +2735,27 @@
         {"answer": "Shizuka", "tier": 5, "lore": "A Japanese cross of Golden Delicious and Indo, which makes it a sister of Mutsu."},
         {"answer": "Crimson Snow", "aliases": ["MC38"], "tier": 5, "lore": "A chance seedling from an Australian orchard: dark crimson skin over bright white flesh."},
         {"answer": "Bonza", "tier": 5, "lore": "Found as a chance seedling at Batlow in New South Wales around 1950, probably a child of Jonathan."},
+        {"answer": "Story", "aliases": ["Inored"], "tier": 5, "lore": "A late French apple bred to resist scab, and sold under the name Story."},
+        {"answer": "Sonya", "tier": 5, "lore": "A sweet New Zealand cross of Gala and Red Delicious."},
+        {"answer": "Sansa", "tier": 5, "lore": "An early cross of Akane and Gala, bred in New Zealand and Japan."},
+        {"answer": "Redfield", "tier": 5, "lore": "A red-fleshed apple bred in New York in the 1930s, mostly for cider and colour."},
         {"answer": "Bloody Ploughman", "aliases": ["Bloody Ploughman apple"], "tier": 6, "lore": "Said to have grown from apples found on a ploughman shot for stealing them. Its skin is blood red."},
-        {"answer": "Westfield Seek-No-Further", "aliases": ["Seek-No-Further", "Westfield Seek-No-Further apple", "Seek-No-Further apple"], "tier": 6, "lore": "An 18th-century American apple whose name dares you to look for a better one."}
+        {"answer": "Westfield Seek-No-Further", "aliases": ["Seek-No-Further", "Westfield Seek-No-Further apple", "Seek-No-Further apple"], "tier": 6, "lore": "An 18th-century American apple whose name dares you to look for a better one."},
+        {"answer": "Natyra", "tier": 6, "lore": "A Dutch apple bred for organic orchards."}
       ],
       "traps": [
-        {"answer": "Apple", "aliases": ["Apples", "Red apple", "Green apple", "Eating apple", "Cooking apple", "Cooker", "Malus domestica", "Malus", "Yellow apple", "Dessert apple", "Yellow"], "reason": "Which variety?"},
-        {"answer": "Crab apple", "aliases": ["Crab"], "reason": "A wild species, not a variety."},
+        {"answer": "Apple", "aliases": ["Apples", "Red apple", "Green apple", "Eating apple", "Cooking apple", "Cooker", "Malus domestica", "Malus", "Yellow apple", "Dessert apple", "Yellow", "Red", "Green"], "reason": "Which variety?"},
+        {"answer": "Crab apple", "aliases": ["Crab", "Wild apple"], "reason": "A wild species, not a variety."},
         {"answer": "Pear", "aliases": ["Quince", "Asian pear", "Nashi", "Nashi pear"], "reason": "A different fruit, if a close cousin."},
         {"answer": "Big Apple", "reason": "New York."},
         {"answer": "Adam's apple", "reason": "A throat, not a fruit."},
         {"answer": "Toffee apple", "aliases": ["Candy apple", "Apple pie", "Apple crumble", "Cider", "Apple juice", "Apple cider", "Apple sauce", "Somersby", "Strongbow"], "reason": "A treat, not a variety."},
         {"answer": "Apple of Discord", "reason": "A myth. The deep prefers real orchards."},
         {"answer": "Custard apple", "aliases": ["Pineapple", "Sugar apple", "Wax apple", "Thorn apple", "Cashew apple", "Wood apple", "Elephant apple", "Kei apple"], "reason": "Not an apple at all, whatever its name says."},
-        {"answer": "iPhone", "aliases": ["MacBook", "iMac", "Apple Watch", "AirPods"], "reason": "Wrong orchard. That one grows in Cupertino."},
-        {"answer": "Batlow", "aliases": ["Batlow apple", "Batlow apples", "Stanthorpe", "Huon Valley", "Huon"], "reason": "Apple country, and proud of it. A place, not a variety."}
+        {"answer": "iPhone", "aliases": ["MacBook", "iMac", "Apple Watch", "AirPods", "Apple Inc", "Apple Computer"], "reason": "Wrong orchard. That one grows in Cupertino."},
+        {"answer": "Batlow", "aliases": ["Batlow apple", "Batlow apples", "Stanthorpe", "Huon Valley", "Huon"], "reason": "Apple country, and proud of it. A place, not a variety."},
+        {"answer": "Poisoned apple", "aliases": ["Poison apple", "Snow White apple", "Snow White's apple"], "reason": "A fairy tale's apple. The deep prefers real orchards."},
+        {"answer": "Forbidden fruit", "aliases": ["Apple of Eden", "Garden of Eden apple"], "reason": "Genesis only says fruit, and names no variety."}
       ]
     },
     {

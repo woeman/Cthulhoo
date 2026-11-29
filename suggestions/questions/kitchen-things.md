@@ -226,7 +226,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Banana — Bananas | Cavendish | Cavendish banana | Lady finger banana | Red banana | Gros Michel | Nana | Lady finger | Sugar banana
 - Orange — Navel orange | Valencia orange | Jaffa orange | Jaffa | Sweet orange | Cara Cara orange | Navel | Valencia | Cara Cara | Orinj
 - Strawberry — Strawb | Strawbs | Strawbies
-- Grape — Grapes | Raisin | Sultana | Red grape | Green grape | White grape | Black grape | Seedless grape | Concord grape | Muscat | Muscat grape | Zante currant | Thompson seedless | Cotton candy grape
+- Grape — Grapes | Raisin | Sultana | Red grape | Green grape | White grape | Black grape | Seedless grape | Concord grape | Muscat | Muscat grape | Zante currant | Thompson seedless | Cotton candy grape | Native grape
 - Pear — Pears | Conference pear | Conference | Williams pear | Bartlett | Bartlett pear | Comice | Comice pear | Bosc | Bosc pear | Anjou | Anjou pear | Concorde pear | Packham pear | Packham | Beurre Bosc | Corella pear | Corella
 - Mango — Bowen mango | Kensington Pride | Kensington Pride mango | R2E2 | R2E2 mango | Honey Gold | Honey Gold mango | Calypso mango | Calypso
 - Pineapple
@@ -1184,7 +1184,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Illawarra plum — Plum pine
 - Burdekin plum
 - Midyim — Midyim berry | Midgen berry | Midjim berry
-- Desert lime — Outback lime | Bush lime | Native cumquat | Native kumquat
+- Desert lime — Outback lime | Bush lime | Native cumquat | Native kumquat | Wild lime
 - Blood lime — Australian blood lime | Red centre lime
 - Sunrise lime — Australian sunrise lime
 - Dooja — Round lime | Gympie lime | Australian round lime
@@ -1223,6 +1223,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ruby saltbush
 - Doum palm fruit — Doum | Doum palm | Doum fruit | Gingerbread palm
 - Jelly palm fruit — Jelly palm | Pindo | Pindo palm | Pindo palm fruit | Butia
+- Breadnut
 - Pequi
 - Ice cream bean — Inga
 - Taro — Dasheen | Eddoe | Kalo | Arbi | Colocasia | Cocoyam
@@ -2553,7 +2554,6 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lotus nut — Lotus seed
 - Apricot kernel — Apricot seed | Chinese almond | Apricot nut
 - Paradise nut — Sapucaia | Sapucaia nut | Monkey pot nut
-- Breadnut
 - Monkey puzzle nut — Monkey puzzle seed | Pehuén | Monkey puzzle
 - Yeheb nut — Yeheb
 - Chilean hazelnut — Gevuina | Avellano

@@ -14,7 +14,8 @@
     "Henry",
     "King Henry",
     "Bluff King Hal",
-    "Old Coppernose"
+    "Old Coppernose",
+    "King Hal"
    ],
    "tier": 1,
    "lore": "Six wives: divorced, beheaded, died, divorced, beheaded, survived.",
@@ -125,7 +126,8 @@
     "Vicky",
     "Vic",
     "Queen Vicky",
-    "Victoria Regina"
+    "Victoria Regina",
+    "Victoria the Great"
    ],
    "tier": 1,
    "lore": "Reigned for 63 years. Her descendants filled so many of Europe's thrones that she was called its grandmother.",
@@ -306,9 +308,18 @@
     "Prince Hal",
     "Henry of Monmouth",
     "King Henry V",
-    "King Henry of Monmouth"
+    "King Henry of Monmouth",
+    "Hal"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Hal"
+     ],
+     "line": "Hal could be Henry V or Henry VIII. The deep sides with Shakespeare. Counted."
+    }
+   ]
   },
   {
    "answer": "Richard the Lionheart",
@@ -1269,7 +1280,8 @@
     "Harald III",
     "King Harald Hardrada",
     "King Harald",
-    "King Harald III"
+    "King Harald III",
+    "Hardrada"
    ],
    "reason": "King of Norway, killed invading England at Stamford Bridge in 1066."
   },
@@ -1432,7 +1444,10 @@
     "Queen Jane Seymour",
     "Queen Anne of Cleves",
     "Queen Catherine Howard",
-    "Queen Catherine Parr"
+    "Queen Catherine Parr",
+    "Katherine of Aragon",
+    "Katherine Howard",
+    "Katherine Parr"
    ],
    "reason": "One of Henry VIII's six wives: a queen by marriage, never a ruler."
   },
@@ -1551,9 +1566,88 @@
     "Hanoverians",
     "House of Hanover",
     "House of York",
-    "House of Lancaster"
+    "House of Lancaster",
+    "York",
+    "Yorkists",
+    "Lancaster",
+    "Lancastrians",
+    "Norman",
+    "Normans",
+    "House of Normandy",
+    "Wessex",
+    "House of Wessex",
+    "Saxe-Coburg",
+    "Saxe-Coburg and Gotha",
+    "House of Saxe-Coburg and Gotha",
+    "Angevin",
+    "Angevins",
+    "Mountbatten-Windsor",
+    "House of Blois"
    ],
    "reason": "A dynasty, not a monarch. Name one of the family."
+  },
+  {
+   "answer": "Catherine",
+   "aliases": [
+    "Katherine",
+    "Queen Catherine",
+    "Catherine of Braganza",
+    "Catherine of Valois"
+   ],
+   "reason": "Several queens were called Catherine, all of them by marriage. None ruled."
+  },
+  {
+   "answer": "Llywelyn the Great",
+   "aliases": [
+    "Llywelyn",
+    "Llywelyn ap Gruffudd",
+    "Llywelyn the Last",
+    "Owain Glyndwr",
+    "Owen Glendower",
+    "Glyndwr"
+   ],
+   "reason": "A Welsh prince, never king of England."
+  },
+  {
+   "answer": "Brian Boru",
+   "reason": "High King of Ireland, never of England."
+  },
+  {
+   "answer": "Napoleon",
+   "aliases": [
+    "Napoleon Bonaparte",
+    "Louis XIV",
+    "Louis XVI",
+    "Kaiser Wilhelm",
+    "Wilhelm II",
+    "Charlemagne",
+    "Catherine the Great",
+    "Peter the Great",
+    "Frederick the Great"
+   ],
+   "reason": "A ruler of somewhere else, never of England."
+  },
+  {
+   "answer": "John of Gaunt",
+   "reason": "A king's son and a king's father, never king of England himself."
+  },
+  {
+   "answer": "Lady Godiva",
+   "aliases": [
+    "Godiva"
+   ],
+   "reason": "A real countess with a legendary ride. Never a queen."
+  },
+  {
+   "answer": "Robin Hood",
+   "reason": "An outlaw of legend. The kings he defied would have counted."
+  },
+  {
+   "answer": "Richard of York",
+   "aliases": [
+    "Richard, Duke of York"
+   ],
+   "reason": "Duke of York and father of two kings, killed at Wakefield in 1460 before he could take the crown."
   }
  ],
  "section": "World history",

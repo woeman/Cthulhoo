@@ -726,9 +726,11 @@
         {"answer": "Austria", "aliases": ["Poland", "Ukraine"], "reason": "Has co-hosted a European Championship, but never a World Cup."},
         {"answer": "North America", "aliases": ["CONCACAF"], "reason": "Three countries share the 2026 finals. Name one of them."},
         {"answer": "Europe", "aliases": ["South America", "Asia", "Oceania"], "reason": "A continent. Name a country."},
-        {"answer": "Wembley", "aliases": ["Rio", "Rio de Janeiro", "Maracana", "Moscow", "Doha", "Paris", "London", "Berlin", "Rome", "Madrid", "Mexico City", "Buenos Aires", "Johannesburg", "Montevideo", "Lusail"], "reason": "A stadium or a city. Name the country around it."},
+        {"answer": "Wembley", "aliases": ["Rio", "Rio de Janeiro", "Maracana", "Moscow", "Doha", "Paris", "London", "Berlin", "Rome", "Madrid", "Mexico City", "Buenos Aires", "Johannesburg", "Montevideo", "Lusail", "Los Angeles", "Pasadena", "Rose Bowl", "New York", "MetLife Stadium", "Miami", "Dallas", "Houston", "Atlanta", "Seattle", "Boston", "Philadelphia", "Kansas City", "San Francisco", "Toronto", "Vancouver", "Guadalajara", "Monterrey", "Estadio Azteca", "Azteca", "Seoul", "Busan", "Tokyo", "Yokohama", "Sapporo", "Osaka", "Munich", "Hamburg", "Frankfurt", "Stockholm", "Bern", "Santiago", "Barcelona", "Camp Nou", "Bernabeu", "Santiago Bernabeu", "Milan", "San Siro", "Turin", "Naples", "Marseille", "Cape Town", "Durban", "Soccer City", "Sochi", "Saint Petersburg", "Luzhniki"], "reason": "A stadium or a city. Name the country around it."},
         {"answer": "Nigeria", "aliases": ["Egypt", "Ghana", "Cameroon", "Senegal", "Algeria", "Tunisia", "Ivory Coast", "Kenya"], "reason": "Never hosted. Africa's only finals so far were in 2010, far to the south."},
-        {"answer": "Turkey", "aliases": ["Greece", "Croatia", "Denmark", "Norway", "Hungary", "Yugoslavia", "Czechoslovakia", "India"], "reason": "Never hosted."}
+        {"answer": "Turkey", "aliases": ["Greece", "Croatia", "Denmark", "Norway", "Hungary", "Yugoslavia", "Czechoslovakia", "India", "Peru", "Indonesia", "Finland", "Serbia", "Romania", "Bulgaria", "Czech Republic", "Czechia", "Iraq", "UAE", "United Arab Emirates", "Kuwait", "Bahrain", "Oman", "Jamaica", "Trinidad", "Trinidad and Tobago", "Costa Rica", "Honduras", "Cuba", "Haiti", "Bolivia", "Ecuador", "Venezuela", "Libya"], "reason": "Never hosted."},
+        {"answer": "Socceroos", "aliases": ["Matildas"], "reason": "A national team, not a host. Australia has never hosted the men's World Cup."},
+        {"answer": "Women's World Cup", "aliases": ["FIFA Women's World Cup"], "reason": "A different tournament, and not a country. Name a host of the men's."}
       ],
       "decoys": [
         "Prussia"

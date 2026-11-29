@@ -15,8 +15,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hey Jude — Hey Jules | Hey Jood | Hey Jude Don't Make It Bad | Jude
 - Let It Be
 - Yesterday — Scrambled Eggs
-- Yellow Submarine — We All Live in a Yellow Submarine | Yellow Sub
-- Help! — Help Me If You Can | Help I Need Somebody | I Need Somebody
+- Yellow Submarine — We All Live in a Yellow Submarine | Yellow Sub | Submarine
+- Help! — Help Me If You Can | Help I Need Somebody | I Need Somebody | Help Me
 - Here Comes the Sun — Sun Sun Sun Here It Comes
 - Come Together — Come Together Right Now | Here Come Old Flat Top
 - Twist and Shout — Shake It Up Baby
@@ -25,7 +25,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Love Me Do — Love Love Me Do
 - She Loves You — She Loves You Yeah Yeah Yeah | Yeah Yeah Yeah
 - Eleanor Rigby — All the Lonely People | Elenor Rigby | Eleanor Rigsby
-- Strawberry Fields Forever — Strawberry Fields
+- Strawberry Fields Forever — Strawberry Fields | Strawberry
 - Penny Lane
 - Lucy in the Sky with Diamonds — Lucy in the Sky | Lucy
 - A Hard Day's Night — It's Been a Hard Day's Night
@@ -52,14 +52,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Nowhere Man
 - Back in the U.S.S.R. — Back in the Soviet Union | USSR | Back in USSR
 - Helter Skelter — Helta Skelta
-- I Am the Walrus — I'm the Walrus | The Walrus | Goo Goo G'joob | I am the Eggman | Eggman
+- I Am the Walrus — I'm the Walrus | The Walrus | Goo Goo G'joob | I am the Eggman | Eggman | I Am a Walrus
 - Magical Mystery Tour
 - Please Please Me
 - From Me to You
 - Lady Madonna
 - All My Loving
 - Here, There and Everywhere
-- When I'm Sixty-Four
+- When I'm Sixty-Four — Sixty-Four | When I'm 64
 - A Day in the Life — I Read the News Today | I Read the News Today Oh Boy
 - Across the Universe — Nothing's Gonna Change My World | Jai Guru Deva | Jai Guru Deva Om
 - Eight Days a Week
@@ -142,7 +142,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - P.S. I Love You
 - Do You Want to Know a Secret
 - Money (That's What I Want) — Money
-- Please Mr. Postman — Please Mister Postman | Mr. Postman
+- Please Mr. Postman — Please Mister Postman | Mr. Postman | Postman
 - Roll Over Beethoven
 - Till There Was You
 - I Should Have Known Better
@@ -347,7 +347,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Carnival of Light
 - Cry for a Shadow
 
-## Refused on purpose (30)
+## Refused on purpose (32)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -365,19 +365,21 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Maybe I'm Amazed — "From Paul's first solo album, 1970."
 - Silly Love Songs — "Wings, 1976."
 - Ebony and Ivory — "Paul and Stevie Wonder, 1982."
-- My Sweet Lord | What Is Life — "George's solo hits, after the split."
+- My Sweet Lord | What Is Life | Isn't It a Pity — "George's solo hits, after the split."
 - Got My Mind Set on You — "George, 1987. A cover, and a solo hit."
 - Photograph | It Don't Come Easy — "Ringo's solo hits, both with help from George."
 - Hey Joe — "Jimi Hendrix. You want Jude."
 - Wonderwall — "Oasis. The influence is audible, but no."
 - Bohemian Rhapsody — "Queen."
 - Satisfaction | (I Can't Get No) Satisfaction | Paint It Black | Sympathy for the Devil | Angie | Let It Bleed | Gimme Shelter | Jumpin' Jack Flash | Brown Sugar | Ruby Tuesday | Start Me Up | You Can't Always Get What You Want — "The Rolling Stones."
-- Abbey Road | Rubber Soul | Revolver | Beatles for Sale | With the Beatles | White Album | The Beatles | Past Masters | Anthology | Meet the Beatles — "An album, not a song. Name one of its tracks."
+- Abbey Road | Rubber Soul | Revolver | Beatles for Sale | With the Beatles | White Album | The Beatles | Past Masters | Anthology | Meet the Beatles | Let It Be... Naked — "An album, not a song. Name one of its tracks."
 - Beautiful Boy | Beautiful Boy (Darling Boy) | Watching the Wheels | Mind Games | Power to the People | Nobody Told Me | Whatever Gets You Thru the Night | #9 Dream | Stand by Me — "John Lennon on his own, after the band."
 - Wonderful Christmastime | Say Say Say | Coming Up | Uncle Albert/Admiral Halsey | Uncle Albert | Let 'Em In | With a Little Luck | My Love | No More Lonely Nights | Hope of Deliverance | Pipes of Peace | Hi, Hi, Hi | Junior's Farm | Listen to What the Man Said | Helen Wheels | Venus and Mars | Goodnight Tonight | The Girl Is Mine | Temporary Secretary | We All Stand Together | Frog Chorus — "Paul McCartney after the Beatles, solo or with Wings."
-- All Those Years Ago | Give Me Love (Give Me Peace on Earth) | Give Me Love | Crackerbox Palace | Blow Away | When We Was Fab | Handle with Care | End of the Line — "George Harrison after the Beatles, solo or with the Traveling Wilburys."
+- All Those Years Ago | Give Me Love (Give Me Peace on Earth) | Give Me Love | Crackerbox Palace | Blow Away | When We Was Fab | Handle with Care | End of the Line | Here Comes the Moon — "George Harrison after the Beatles, solo or with the Traveling Wilburys."
 - Back Off Boogaloo | You're Sixteen | Oh My My | No No Song — "Ringo on his own, after the band."
 - Mrs. Robinson | Good Vibrations | Mr. Tambourine Man | Happy Together | Daydream Believer | I'm a Believer | House of the Rising Sun | My Generation | Waterloo Sunset | You Really Got Me | Sweet Caroline | Brown Eyed Girl | California Dreamin | California Dreaming | The Sound of Silence | Space Oddity | Surfin USA | Blowin in the Wind | Blowing in the Wind | Like a Rolling Stone | Friday on My Mind | Wild Thing | The Twist | Let's Twist Again | Hey Hey We're the Monkees | Bridge Over Troubled Water — "A sixties classic, but not one of theirs."
 - A World Without Love — "Written by Paul, but a hit for Peter and Gordon in 1964."
 - John Lennon | Paul McCartney | George Harrison | Ringo Starr | Ringo | Lennon | McCartney | Lennon and McCartney | Lennon McCartney — "One of the band, not one of the songs."
-- Stairway to Heaven | Hotel California | Dancing Queen | Rocket Man | Goodbye Yellow Brick Road | Khe Sanh | Down Under | You're the Voice | Sweet Child o' Mine | Smells Like Teen Spirit | Billie Jean | Thriller | Don't Stop Believin' | Livin' on a Prayer | Hey Ya | Yellow Brick Road — "Someone else's song, and from after the band had split."
+- Stairway to Heaven | Hotel California | Dancing Queen | Rocket Man | Goodbye Yellow Brick Road | Khe Sanh | Down Under | You're the Voice | Sweet Child o' Mine | Smells Like Teen Spirit | Billie Jean | Thriller | Don't Stop Believin' | Livin' on a Prayer | Hey Ya | Yellow Brick Road | Hey There Delilah | Yesterday Once More | Here Comes the Rain Again — "Someone else's song, and from after the band had split."
+- Yoko Ono | Yoko — "An artist, and John's wife. Not a song."
+- The Rolling Stones | The Stones | The Who | Oasis | Queen | The Beach Boys | The Kinks | The Hollies | The Monkees | Wings | Plastic Ono Band | Traveling Wilburys | Travelling Wilburys — "Another band altogether. Name a song."

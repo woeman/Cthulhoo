@@ -94,6 +94,9 @@
     "Monkey Mia dolphin",
     "Port River dolphin",
     "Bunbury dolphin",
+    "Opo",
+    "Opo the dolphin",
+    "Winter the dolphin",
     "Porpoises",
     "Porpus",
     "Porpose"
@@ -323,7 +326,9 @@
     "Transient orca",
     "Bigg's killer whale",
     "Type D orca",
-    "Ross Sea killer whale"
+    "Ross Sea killer whale",
+    "Killa whale",
+    "Old Tom the killer whale"
    ],
    "tier": 2
   },
@@ -801,7 +806,8 @@
     "Delphinapterus leucas",
     "Hvaldimir",
     "Belooga",
-    "Baby beluga"
+    "Baby beluga",
+    "Delphinapterus"
    ],
    "tier": 3
   },
@@ -838,6 +844,7 @@
     "Polar whale",
     "Arctic right whale",
     "Balaena mysticetus",
+    "Balaena",
     "Eubalaena australis",
     "Southern right"
    ],
@@ -9132,7 +9139,8 @@
     "Phocoena phocoena",
     "Puffing pig",
     "Herring hog",
-    "Mereswine"
+    "Mereswine",
+    "Phocoena"
    ]
   },
   {
@@ -9233,7 +9241,8 @@
    "tier": 4,
    "aliases": [
     "Long-snouted spinner dolphin",
-    "Stenella longirostris"
+    "Stenella longirostris",
+    "Stenella"
    ]
   },
   {
@@ -9271,7 +9280,8 @@
    "aliases": [
     "Hector's",
     "Upokohue",
-    "Cephalorhynchus hectori"
+    "Cephalorhynchus hectori",
+    "Cephalorhynchus"
    ]
   },
   {
@@ -9288,7 +9298,8 @@
     "Irrawaddy",
     "Orcaella brevirostris",
     "Pesut",
-    "Mahakam river dolphin"
+    "Mahakam river dolphin",
+    "Orcaella"
    ]
   },
   {
@@ -9349,7 +9360,8 @@
    "answer": "White-beaked Dolphin",
    "tier": 4,
    "aliases": [
-    "Squidhound"
+    "Squidhound",
+    "Lagenorhynchus"
    ]
   },
   {
@@ -9507,7 +9519,8 @@
     "Baird's whale",
     "Baird's",
     "Giant beaked whale",
-    "North Pacific bottlenose whale"
+    "North Pacific bottlenose whale",
+    "Berardius"
    ]
   },
   {
@@ -9561,7 +9574,8 @@
    "tier": 5,
    "aliases": [
     "Sotalia fluviatilis",
-    "Grey river dolphin"
+    "Grey river dolphin",
+    "Sotalia"
    ]
   },
   {
@@ -9873,7 +9887,8 @@
    "answer": "Burrunan Dolphin",
    "tier": 5,
    "aliases": [
-    "Tursiops australis"
+    "Tursiops australis",
+    "Burrunan"
    ]
   },
   {
