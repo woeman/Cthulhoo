@@ -9,7 +9,7 @@ import { careerDay, computeCareer, type Career } from './game/career';
 import { resultsNews, titleNews, type News } from './game/news';
 import { personaFor } from './game/persona';
 import { computeSigils } from './game/sigils';
-import { isEphemeral, loadTopics, saveTopics, keepCensus, loadCensusKept, loadDays, loadDisputes, loadFlag, loadNumber, loadRiddles, loadSettings, loadSightings, playerId, saveDay, saveFlag, saveNumber, saveSettings, saveSighting } from './game/storage';
+import { isEphemeral, loadTopics, saveTopics, keepCensus, loadCensusKept, loadDays, loadDisputes, loadFlag, loadNumber, loadRiddles, loadSettings, loadSightings, loadStory, keepStory, playerId, saveDay, saveFlag, saveNumber, saveSettings, saveSighting } from './game/storage';
 import { slipRemark } from './game/slips';
 import { cultRankFor, landmarkFor, pickLine, tierDef, zoneFor } from './game/theme';
 import { TopicBook, filedUnder, packFetcher } from './game/packs';
@@ -29,6 +29,7 @@ import { loadPlate } from './ui/plates';
 import { SIGHTING_TIER, sightingAlong, type Sighting } from './game/bestiary';
 import { disputesText } from './game/disputes';
 import { logbookScreen, type Keepsake } from './screens/logbook';
+import { STORY, storyBody, storyFacts, storyNote, storyNotice, storyProgress } from './screens/story';
 import { breathsLeft, codexPages, loadRiddleDeck, todaysRiddle, type RiddleDeck, type RiddleResult } from './game/riddles';
 import { codexBody, riddleScreen } from './screens/riddle';
 import { classScreen } from './screens/classroom';
@@ -1503,6 +1504,8 @@ export class App {
     const day = rec.practice ? null : careerDay(career, rec.day);
     const gain = day?.dive ? careerGainPlate(career, day, marks, resultsNews(career, this.theme.career, playerId(), rec.day)) : null;
     const deepestTier = Math.max(0, ...rec.answers.map((a) => a.tier));
+    // What the dive brought to hand of the story: told once, here, and kept in the Logbook.
+    const storyEl = rec.practice ? null : this.storyNews(career, days);
 
     const sightings = loadSightings();
     const log = h('ol', { class: 'plate dive-log', 'aria-label': 'Your answers' });
@@ -1602,6 +1605,7 @@ export class App {
         h('div', {}, h('span', { class: 'v rank' }, rank.name), h('span', { class: 'k' }, 'rank')),
       ),
       gain?.el ?? null,
+      storyEl,
       h('div', { class: 'share-row' }, shareBtn, cardBtn),
       !rec.practice && rec.day === dayNumberFor(new Date()) ? this.countdownEl(rec.day) : null,
       log,
@@ -1895,6 +1899,36 @@ export class App {
     this.sheet('The Reliquary', reliquaryBody(relics(), { theme: this.theme, min: CENSUS_MIN, today: dayNumberFor(new Date()) }));
   }
 
+  /** Where the diver stands in the story: what is found, what is unread, what waits. */
+  private storyNow(career: Career, days: ReturnType<typeof loadDays>) {
+    const relics = collectRelics(days, (id) => this.bank.about(id), this.theme).length;
+    const kept = loadStory(STORY.id);
+    return storyProgress(STORY, storyFacts(career, relics), kept.read, kept.told);
+  }
+
+  /** The results' word of any page to hand that the diver has not yet looked at: it stays until the story is opened. */
+  private storyNews(career: Career, days: ReturnType<typeof loadDays>): HTMLElement | null {
+    const { fresh } = this.storyNow(career, days);
+    if (!fresh.length) return null;
+    return storyNotice(STORY, fresh, (id) => this.openStory(id));
+  }
+
+  /** The story so far, a page to a leaf, opened at the one asked for or the first unread. */
+  private openStory(open?: string) {
+    this.sound.click();
+    const { days, career } = this.careerNow();
+    const progress = this.storyNow(career, days);
+    keepStory(STORY.id, { told: progress.found.map((p) => p.fragment.id) });
+    this.sheet(STORY.title, storyBody(STORY, progress, { open, onRead: (id) => void keepStory(STORY.id, { read: [id] }) }), {
+      // The Logbook's line counts the unread: draw it again if that is where we are.
+      onClose: () => {
+        const btn = [...document.querySelectorAll<HTMLElement>('.lb-keepsake')].find((b) => b.querySelector('.lb-keepsake__label')?.textContent === STORY.title);
+        const note = btn?.querySelector('.lb-keepsake__note');
+        if (note) note.textContent = storyNote(STORY, this.storyNow(career, days));
+      },
+    });
+  }
+
   /** Every page the riddles have given up, the newest open. */
   private openCodex() {
     this.sound.click();
@@ -2102,7 +2136,9 @@ export class App {
     const seen = Object.keys(loadSightings()).filter((id) => this.theme.bestiary.some((c) => c.id === id)).length;
     const codex = codexPages(this.riddles, loadRiddles());
     const relics = collectRelics(days, (id) => this.bank.about(id), this.theme);
+    const story = this.storyNow(career, days);
     const keepsakes: Keepsake[] = [
+      ...(story.total ? [{ icon: 'career' as const, label: STORY.title, note: storyNote(STORY, story), onOpen: () => this.openStory() }] : []),
       { icon: 'hint', label: 'Sightings', note: `${seen} of ${this.theme.bestiary.length} creatures`, onOpen: () => this.openSightings() },
       { icon: 'depth', iconHtml: sealSvg(6, 'icon'), label: 'The Reliquary', note: reliquaryNote(relics, this.theme), onOpen: () => void this.openReliquary() },
       {
