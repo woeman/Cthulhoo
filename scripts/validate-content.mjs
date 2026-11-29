@@ -309,6 +309,7 @@ try {
 
 const packsSeen = [];
 const dailyById = new Map();
+const difficultyFiles = [];
 for (const where of [...files, ...packFiles]) {
   const isPack = where.startsWith("packs/");
   const data = readJson(join(root, where));
@@ -333,6 +334,12 @@ for (const where of [...files, ...packFiles]) {
   }
   // Fixed daily dives ({ "days": [ ... ] }) belong to the daily bank in data/, never to a pack.
   const fixedDays = !isPack && Array.isArray(data.days);
+  // Difficulty labels ({ "difficulty": { id: "easy" | "hard" }, "easyOnly": [ids] }) are checked once every id is known.
+  if (!isPack && data.difficulty && typeof data.difficulty === "object" && !Array.isArray(data.difficulty)) {
+    for (const key of Object.keys(data)) if (!["difficulty", "easyOnly"].includes(key)) warn(where, `unknown top-level field "${key}"`);
+    difficultyFiles.push({ where, data });
+    continue;
+  }
   if (!Array.isArray(data.prompts) && !Array.isArray(data.riddles) && !fixedDays) {
     error(where, isPack ? 'expected { "prompts": [ ... ] } or { "riddles": [ ... ] }' : 'expected { "prompts": [ ... ] }, { "riddles": [ ... ] } or { "days": [ ... ] }');
     continue;
@@ -375,6 +382,22 @@ for (const { where, days } of promptDays) {
       if (!seenIds.has(id)) error(where, `day ${date} names unknown prompt "${id}"`);
       else if (!seenIds.get(id).startsWith("data/")) error(where, `day ${date} names "${id}", which is a class pack's prompt (${seenIds.get(id)}), not a daily one`);
     }
+  }
+}
+
+// Difficulty labels: every id must be a real question, "easyOnly" ids must be
+// daily questions labelled easy, and a word-play ("exact") question is never
+// easy, because Easy mode's first-letter hint cannot serve it.
+for (const { where, data } of difficultyFiles) {
+  for (const [id, level] of Object.entries(data.difficulty)) {
+    if (!seenIds.has(id)) error(where, `difficulty names unknown question "${id}"`);
+    if (level !== "easy" && level !== "hard") error(where, `difficulty of "${id}" must be "easy" or "hard" (leave medium ones out)`);
+    if (level === "easy" && dailyById.get(id)?.exact) error(where, `"${id}" is a word-play question and cannot be easy`);
+  }
+  if (data.easyOnly !== undefined && !isTextList(data.easyOnly)) error(where, "easyOnly must be a list of ids");
+  for (const id of Array.isArray(data.easyOnly) ? data.easyOnly : []) {
+    if (!dailyById.has(id)) error(where, `easyOnly names "${id}", which is not a daily question`);
+    else if (data.difficulty[id] !== "easy") error(where, `easyOnly names "${id}", which is not labelled easy`);
   }
 }
 

@@ -1,0 +1,38 @@
+{
+ "difficulty": {
+  "animal-noises": "easy",
+  "australian-states": "easy",
+  "baby-animals": "easy",
+  "chess-pieces": "easy",
+  "continents": "easy",
+  "days-of-the-week": "easy",
+  "farm-animals": "easy",
+  "ice-cream-flavours": "easy",
+  "months": "easy",
+  "oceans": "easy",
+  "pets": "easy",
+  "pizza-toppings": "easy",
+  "planets": "easy",
+  "santas-reindeer": "easy",
+  "senses": "easy",
+  "seven-dwarfs": "easy"
+ },
+ "easyOnly": [
+  "animal-noises",
+  "australian-states",
+  "baby-animals",
+  "chess-pieces",
+  "continents",
+  "days-of-the-week",
+  "farm-animals",
+  "ice-cream-flavours",
+  "months",
+  "oceans",
+  "pets",
+  "pizza-toppings",
+  "planets",
+  "santas-reindeer",
+  "senses",
+  "seven-dwarfs"
+ ]
+}

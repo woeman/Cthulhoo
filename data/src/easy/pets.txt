@@ -1,0 +1,74 @@
+id: pets
+text: Name an animal people keep as a pet.
+category: nature
+flavor: We bring small animals indoors and give them names. They watch the corner of the room, and we don't ask.
+rules: Any animal that people commonly keep as a pet or companion somewhere in the world, by its everyday name. Breeds count as the animal.
+---
+1 Dog | Dogs | Puppy | Pup | Doggy | Doggo | Pooch | Hound | Mutt | Canine | Labrador | Poodle | Pug | Bulldog | Terrier | Spaniel | Golden Retriever | German Shepherd | Cavoodle | Greyhound | Dachshund | Chihuahua | Beagle | Staffy | Kelpie | Border Collie | Mongrel | Bitzer | Woofer | Doge | Puppy dog | Labradoodle | Husky
+1 Cat | Cats | Kitten | Kitty | Pussy cat | Pussycat | Puss | Moggy | Moggie | Feline | Tabby | Siamese | Persian | Ragdoll | Kitty cat | Tomcat | Maine Coon | Burmese | Kat | Meow
+1 Fish | Goldfish | Gold fish | Fishes | Tropical fish | Betta | Siamese fighting fish | Fighting fish | Guppy | Guppies | Koi | Tetra | Neon tetra | Angelfish | Clownfish | Molly | Platy | Cichlid | Oscar | Pet fish | Aquarium fish
+1 Rabbit | Rabbits | Bunny | Bunnies | Bunny rabbit | Lop | Mini lop | Dwarf rabbit | Rabit | Bun
+1 Hamster | Hamsters | Hampster | Syrian hamster | Dwarf hamster
+2 Guinea pig | Guinea pigs | Cavy | Guinea | Ginny pig | Guineapig | Piggie
+2 Bird | Budgie | Budgerigar | Budgies | Parakeet | Budgy | Birds | Pet bird
+2 Parrot | Parrots | Cockatoo | Cockatiel | Galah | Macaw | Lorikeet | African grey | Lovebird | Lovebirds | Conure | Corella | Rosella | Amazon parrot | Polly | Quarrion | Eclectus | Cocky
+2 Horse | Pony | Horses | Ponies | Shetland pony | Miniature horse
+2 Mouse | Mice | Pet mouse | Fancy mouse
+2 Turtle | Tortoise | Turtles | Terrapin | Tortoises | Long-necked turtle
+2 Snake | Python | Snakes | Carpet python | Corn snake | Boa | Boa constrictor | Ball python | Children's python | Royal python
+3 Rat | Rats | Pet rat | Fancy rat
+3 Lizard | Bearded dragon | Gecko | Blue-tongue | Blue tongue lizard | Bluetongue | Iguana | Chameleon | Skink | Leopard gecko | Beardie | Monitor | Lizards | Dragon | Water dragon | Reptile
+3 Ferret | Ferrets | Polecat
+3 Gerbil | Gerbils | Jird
+3 Canary | Canaries | Finch | Zebra finch | Finches
+3 Chicken | Chook | Hen | Chickens | Chooks | Backyard chickens | Bantam | Rooster
+3 Frog | Frogs | Tree frog | Green tree frog | Tadpole | Tadpoles | Toad | Axolotl | Salamander | Newt | Mexican walking fish | Walking fish
+3 Spider | Tarantula | Tarantulas | Bird-eating spider
+3 Hermit crab | Hermit crabs | Crab | Crazy crab
+3 Chinchilla | Chinchillas
+4 Goat | Pygmy goat | Miniature goat
+4 Pig | Miniature pig | Pot-bellied pig | Micro pig | Teacup pig | Mini pig | Piglet
+4 Duck | Ducks | Duckling | Goose
+4 Stick insect | Stick insects | Phasmid | Spiny leaf insect | Praying mantis | Mantis | Leaf insect
+4 Hedgehog | Hedgehogs | Pygmy hedgehog | African pygmy hedgehog
+4 Sheep | Lamb | Pet lamb | Poddy lamb
+4 Donkey | Miniature donkey | Mule
+4 Pigeon | Dove | Doves | Homing pigeon | Racing pigeon
+4 Sea monkeys | Sea-Monkeys | Brine shrimp | Sea monkey | Triops | Shrimp | Cherry shrimp
+4 Snail | Giant African land snail | Garden snail | Snails | Mystery snail
+4 Ant | Ants | Ant farm
+4 Alpaca | Llama
+4 Yabby | Yabbies | Crayfish | Marron
+4 Cow | Calf | Pet cow | Miniature cow
+4 Rock | Pet rock :: Sold in 1975 in a cardboard box with air holes and a training manual. Its inventor became a millionaire in six months.
+5 Sugar glider | Sugar gliders | Glider
+5 Degu
+5 Monkey | Capuchin | Marmoset | Chimpanzee | Chimp
+5 Scorpion | Emperor scorpion
+5 Cockroach | Hissing cockroach | Madagascar hissing cockroach | Giant burrowing cockroach | Cockroaches
+5 Millipede | Giant millipede | Centipede
+5 Skunk
+5 Raccoon
+5 Fox | Fennec fox | Fennec
+5 Wallaby | Kangaroo | Joey | Possum | Quoll | Dingo
+5 Owl | Hawk | Falcon | Eagle
+5 Peacock | Peafowl | Quail | Turkey | Emu
+5+ Silkworm | Silkworms | Caterpillar | Butterfly | Bee | Bees | Cricket | Worm | Worms | Mealworm
+5 Squirrel | Chipmunk | Prairie dog | Flying squirrel
+5 Capybara
+5+ Tiger | Lion | Big cat | Cheetah | Serval | Ocelot | Caracal
+5 Wolf | Wolfdog
+5 Crocodile | Alligator | Caiman
+5+ Octopus | Seahorse | Jellyfish | Starfish | Eel | Stingray | Shark
+5 Dormouse | Vole | Lemming | Jerboa
+5+ Kinkajou | Coati | Sloth | Otter | Mink | Mongoose | Meerkat | Tenrec | Bushbaby
+5 Bat | Fruit bat
+5+ Elephant | Camel | Reindeer | Yak | Deer | Fawn | Bear | Zebra
+5+ Tamagotchi | Virtual pet | Furby | Robot dog | Chia Pet | Neopet | Nintendog
+6 Mongoose lemur | Lemur | Ring-tailed lemur :: Thought to be the commonest illegal pet in Madagascar: tens of thousands are kept in homes and hotels, though it is forbidden.
+6 Wombat | Rossetti's wombat :: The painter Rossetti kept a wombat called Top, which slept in the dining table's centrepiece and ate a guest's straw hat.
+x Pet | Pets | Animal | Animals | Mammal | Creature :: Which animal? The deep wants a name.
+x Dinosaur | Unicorn | Pokemon | Pikachu | Gremlin | Mogwai :: Not from any pet shop on the surface.
+x Brother | Sister | Husband | Wife | Boyfriend | Child | Kids | Baby | Human | Teacher's pet :: Funny, but no.
+x Whale | Blue whale | Giraffe | Hippo | Rhino | Great white shark | Gorilla | Polar bear | Penguin | Koala | Platypus :: Nobody keeps one of those at home. Not for long.
+- Dot | Cot | Fist | Bid | Hose | Moose | Rate

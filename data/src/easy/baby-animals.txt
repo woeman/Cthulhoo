@@ -1,0 +1,74 @@
+id: baby-animals
+text: Name a word for a baby animal.
+category: nature
+flavor: Everything down here was small once. Some of it remembers, and is hungry in the old way.
+rules: Any special word for an animal in its first days or months, such as the word for a very little dog or frog. The animal's own name doesn't count.
+---
+1 Puppy | Pup | Puppies | Pups | Puppy dog | Whelp
+1 Kitten | Kittens | Kitty
+1 Calf | Calves | Calfs | Carf
+1 Lamb | Lambs | Lambkin | Lam
+1 Chick | Chicks | Chicky | Chickling | Baby chick
+1 Cub | Cubs | Bear cub | Lion cub | Tiger cub | Wolf cub
+1 Foal | Foals | Fole
+1 Duckling | Ducklings | Duckie | Ducklin
+1 Piglet | Piglets | Piggy | Shoat | Piglit | Farrow | Suckling pig | Sucker
+1 Joey | Joeys | Joe | Joy
+2 Tadpole | Tadpoles | Polliwog | Pollywog | Tadpol | Taddie | Taddy
+2 Kid | Kids | Kidling
+2 Fawn | Fawns | Faun | Forn
+2 Bunny | Bunnies | Kit | Kits | Leveret | Leverets | Bunny rabbit
+2 Caterpillar | Caterpillars | Catapillar | Grub | Grubs | Larva | Larvae | Maggot | Maggots | Nymph | Wriggler | Pupa | Chrysalis | Witchetty grub
+2 Gosling | Goslings
+2 Cygnet | Cygnets | Signet | Cignet
+2 Colt | Filly | Fillies | Colts | Yearling | Weanling
+2 Owlet | Owlets
+2 Hatchling | Hatchlings
+3 Fry | Fingerling | Fingerlings | Small fry | Whitebait | Minnow fry
+3 Eaglet | Eaglets
+3 Heifer | Poddy | Poddy calf | Vealer | Weaner | Bobby calf
+3 Fledgling | Fledgeling | Nestling | Fledglings | Nestlings
+3 Baby | Infant | Bub | Bubba | Toddler | Newborn | Babe | Child | Bairn | Neonate
+3 Spiderling | Spiderlings
+3 Puggle | Puggles :: The word for a baby echidna or platypus was borrowed from a 1990s range of soft toys.
+3 Hoglet | Hoglets | Piggie | Urchin
+3 Pinkie | Pinky | Pinkies
+3 Squab | Squeaker | Squabs
+3 Poult | Poults | Turkey chick
+3 Elver | Elvers | Leptocephalus
+3 Smolt | Parr | Alevin | Grilse | Samlet
+3 Gilt | Hogget | Teg | Shearling
+4 Cria | Crias
+4 Keet | Keets
+4 Cockerel | Pullet | Pullets | Cockerels | Poussin | Spring chicken
+4 Porcupette | Porcupettes
+4 Antling | Antlings
+4 Ephyra | Ephyrae | Planula | Polyp
+4 Spat | Spats
+4 Codling | Codlings | Sprag
+4 Eyas | Eyass | Eyases
+4 Snakelet | Snakeling
+4 Froglet | Froglets | Toadlet | Toadlets
+4 Whelps | Peep | Peeps | Crocklet | Turtlet
+5 Juvenile | Subadult | Sub-adult | Youngster
+5 Runt | Bonham | Bonnive
+5 Cosset | Cade | Cade lamb | Poddy lamb | Pet lamb
+4 Cheeper | Cheepers
+4 Sprat | Brit | Blenny fry
+5+ Zoea | Megalopa | Nauplius | Naupliar | Veliger | Glochidium | Trochophore | Cyprid | Tornaria | Bipinnaria | Pluteus | Phyllosoma
+5 Paralarva | Paralarvae
+5 Naiad | Instar | Imago
+5 Stirk | Stot | Maverick | Dogie
+5 Hob | Jill
+5 Brocket | Pricket | Knobber | Spiker
+5 Pickerel | Jack | Jackfish | Pinkeen
+5+ Chicklet | Ducky | Birdling | Catling | Kitling | Wolfling | Bearling
+5 Scrag | Tegling
+5 Kindle | Kindling
+5 Poot | Pout
+6 Flapper | Flappers :: A young wild duck that cannot yet fly is a flapper. The dancers of the 1920s were named after it.
+6 Glass eel | Glass eels :: European eels hatch in the Sargasso Sea and drift 5,000 km to Europe as see-through glass eels before they darken.
+x Dog | Cat | Cow | Sheep | Horse | Pig | Duck | Goat | Frog | Kangaroo | Bear | Lion | Chicken | Swan | Goose | Deer | Rabbit :: That's the grown animal. The deep wants the word for its little one.
+x Baby animal | Animal | Young animal | Young | Offspring | Small | Little one | Cute :: Which word? The deep wants a name.
+x Egg | Eggs | Cocoon | Nest | Pouch | Womb :: Where it starts, not what it's called.
+- Pop | Pip | Cab | Cob | Fool | Foil | Chic | Chuck | Kip | Lamp | Limb

@@ -1,0 +1,53 @@
+id: continents
+text: Name a continent.
+category: geography
+flavor: Seven great rafts of stone, drifting on a sea of fire. They have been one before. They will be again.
+rules: Any of the seven continents, or a continent on another common way of counting them. Lost supercontinents count too.
+---
+1 Africa
+1 Asia
+1 Europe
+1 Australia | Oceania | Australasia | Australia and Oceania | Australia/Oceania | Sahul | Oz | Straya
+1 North America | N America | N. America | Northern America | Nth America
+1 South America | S America | S. America | Latin America | Sth America
+2 Antarctica | Antarctic | The Antarctic | Antartica | Antartic | South Pole
+3 Eurasia | Euro-Asia
+3 America | The Americas | Americas :: Taught as one continent across much of Latin America and southern Europe.
+4 Zealandia | Te Riu-a-Maui | Tasmantis | New Zealand continent :: Almost entirely drowned. Only about 6% of it stands above the sea, mostly as New Zealand and New Caledonia.
+4 Afro-Eurasia | Afroeurasia | Eurafrasia | Old World | The World Island
+4 Pangaea | Pangea | Pangæa
+5 Gondwana | Gondwanaland
+5 Laurasia
+5 Laurentia
+5 Atlantis | Lost continent of Atlantis
+5 Lemuria
+5 Mu | Lost continent of Mu
+5 Rodinia
+5 Pannotia
+5 Baltica
+5 Avalonia
+5 Columbia | Nuna
+5 Kenorland
+5 Ur
+5 Vaalbara
+5 Arctica
+5 Siberia | Angara | Angaraland
+5 Euramerica | Laurussia | Old Red Continent
+5 Cimmeria
+5 Kazakhstania
+5 Appalachia
+5 Laramidia
+5 Sundaland | Sunda
+5 Doggerland
+5 Beringia
+5 Amasia | Pangaea Proxima | Pangaea Ultima | Novopangaea
+5 Central America | Middle America | Mesoamerica
+5 Hyperborea
+6 Kerguelen Plateau | Kerguelen | Kerguelen microcontinent :: A drowned microcontinent in the southern Indian Ocean, three times the size of Japan. Its sunken rocks hold fossil wood and soil.
+6 Mauritia :: A sliver of lost continent found under Mauritius in 2013, given away by zircon crystals far older than the island itself.
+x Continent | Continents | Land | Landmass | Supercontinent :: Which one? The deep wants a name.
+x Arctic | The Arctic | North Pole :: Sea ice over open ocean, with no continent beneath it.
+x Greenland :: The largest island, but not a continent.
+x India | Indian subcontinent | Subcontinent | Arabia | Middle East :: A region of Asia, not a continent of its own.
+x Earth | World | The world :: All of them at once. The deep wants just one.
+- Asian | African | European | Russia | China | Canada | Brazil | New Zealand

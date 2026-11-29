@@ -112,7 +112,7 @@ function parseSource(path, packId) {
   for (const raw of body.split("\n")) {
     const line = raw.trim();
     if (!line || line.startsWith("#")) continue;
-    const m = line.match(/^([1-6]|[x!-])(\*?)\s+(.*)$/);
+    const m = line.match(/^([1-6]|[x!-])([*+]?)\s+(.*)$/);
     if (!m) throw new Error(`${path}: cannot read line "${line}"`);
     const [, kind, star, restOfLine] = m;
     const [namesPart, extra] = restOfLine.split(/\s+::\s+/);
@@ -124,6 +124,13 @@ function parseSource(path, packId) {
       if (names.length > 1) t.aliases = names.slice(1);
       t.reason = extra.trim();
       traps.push(t);
+    } else if (star === "+") {
+      // "5+ A | B | C": a run of separate answers of one tier, each its own name.
+      names.forEach((name, i) => {
+        const a = { answer: name, tier: Number(kind) };
+        if (extra && i === 0) a.lore = extra.trim();
+        answers.push(a);
+      });
     } else {
       const a = { answer: names[0] };
       if (names.length > 1) a.aliases = names.slice(1);
@@ -230,6 +237,19 @@ function buildPrompt(path, packId) {
   if (outTraps.length) out.traps = outTraps;
   if (decoyItems.length) out.decoys = decoyItems.map((d) => d.answer);
   return out;
+}
+
+// ---------------------------------------------------- easy daily file ----
+// The easy daily questions are written in the same plain-text format, in
+// data/src/easy/*.txt (each names its own category), and built into
+// data/easy.json. They are ordinary daily questions once built.
+const easyDir = join(root, "data", "src", "easy");
+if (existsSync(easyDir)) {
+  const prompts = readdirSync(easyDir).filter((f) => f.endsWith(".txt")).sort().map((f) => buildPrompt(join(easyDir, f), null));
+  if (prompts.length) {
+    writeFileSync(join(root, "data", "easy.json"), JSON.stringify({ prompts }) + "\n");
+    console.log(`easy daily questions: ${prompts.length} prompts, ${prompts.reduce((n, q) => n + q.answers.length, 0)} answers`);
+  }
 }
 
 // Every daily question in data/, by id, for the reused questions below.

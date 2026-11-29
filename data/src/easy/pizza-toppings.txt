@@ -1,0 +1,72 @@
+id: pizza-toppings
+text: Name a pizza topping.
+category: food
+flavor: A flat round altar, an offering laid out in slices. Someone always wants the fruit on it.
+rules: Anything commonly put on a pizza as a topping, sauce or cheese, anywhere in the world. A named pizza, such as a margherita, doesn't count.
+---
+1 Cheese | Mozzarella | Mozarella | Mozzarela | Mozerella | Extra cheese | Mozza | Motzarella | Fior di latte | Buffalo mozzarella | Bocconcini | Tasty cheese | Pizza cheese
+1 Pepperoni | Peperoni | Pepperonni | Peperonni | Pepporoni | Peperonie
+1 Ham | Leg ham | Shaved ham | Ham off the bone | Prosciutto cotto
+1 Pineapple | Pine apple | Pinapple | Pineaple | Ananas
+1 Mushroom | Mushrooms | Mushies | Shrooms | Funghi | Fungi | Champignon | Champignons | Field mushroom | Porcini | Portobello
+1 Tomato | Tomatoes | Tomato sauce | Tomato base | Pizza sauce | Passata | Napoli sauce | Napoletana sauce | Marinara sauce | Red sauce | Cherry tomato | Cherry tomatoes | Sugo | Tomato paste | Sliced tomato | Tomatos | Pomodoro
+2 Olives | Olive | Black olives | Kalamata olives | Green olives | Kalamata | Black olive
+2 Bacon | Rasher | Bacon bits | Streaky bacon | Pancetta | Speck | Guanciale
+2 Onion | Onions | Red onion | Spanish onion | Caramelised onion | Caramelized onion | Spring onion | Shallots | Shallot | Scallion
+2 Capsicum | Peppers | Pepper | Bell pepper | Bell peppers | Green pepper | Red pepper | Green capsicum | Red capsicum | Roasted capsicum | Roasted peppers | Peperoni peppers | Paprika pepper
+2 Sausage | Italian sausage | Sausages | Pork sausage | Salsiccia | Cabanossi | Kabana | Chorizo | Nduja | 'Nduja | Hot dog | Frankfurter | Frankfurt | Sausage meat
+2 Chicken | BBQ chicken | Barbecue chicken | Grilled chicken | Roast chicken | Tandoori chicken | Peri peri chicken | Chook | Satay chicken | Chicken breast | Butter chicken
+2 Salami | Salame | Hot salami | Mild salami | Sopressa | Soppressata | Sopressata | Calabrese | Spicy salami
+2 Anchovies | Anchovy | Anchovie | Anchovys | Acciughe | Alici
+2 Basil | Fresh basil | Basil leaves | Basilico
+2 Beef | Ground beef | Minced beef | Mince | Beef mince | Meatballs | Meatball | Steak | Hamburger | Beef strips | Polpette
+3 Prawns | Prawn | Shrimp | Garlic prawns | King prawns | Gamberi | Scampi
+3 Garlic | Garlic oil | Roasted garlic | Aglio | Garlic butter
+3 Spinach | Baby spinach | Silverbeet | Spinaci
+3 BBQ sauce | Barbecue sauce | Barbeque sauce | Bbq base | Barbecue base | Smoky BBQ sauce
+3 Jalapeños | Jalapenos | Jalapeno | Jalapeño | Chilli | Chili | Chillies | Chilli flakes | Chili flakes | Fresh chilli | Hot peppers | Peperoncino | Peperoncini | Chilli oil | Chile | Hot honey
+3 Egg | Eggs | Fried egg | Cracked egg | Uovo
+3 Prosciutto | Parma ham | Prosciutto crudo | Proscuitto | San Daniele | Jamon | Jamón | Serrano ham
+3 Rocket | Arugula | Rucola | Roquette
+3 Feta | Fetta | Feta cheese | Goat's cheese | Goat cheese | Chevre
+3 Parmesan | Parmigiano | Parmigiano Reggiano | Parmesan cheese | Grana Padano | Pecorino | Parmigiana | Romano
+3 Sweetcorn | Corn | Sweet corn | Corn kernels | Maize
+3 Eggplant | Aubergine | Melanzane | Grilled eggplant
+3 Zucchini | Courgette | Zucchine | Zucchini flowers
+3 Pumpkin | Roast pumpkin | Butternut | Butternut pumpkin | Squash
+3 Artichoke | Artichokes | Artichoke hearts | Carciofi
+3 Oregano | Origano | Dried oregano | Mixed herbs | Italian herbs | Herbs
+3 Sun-dried tomatoes | Sundried tomato | Sun dried tomatoes | Sundried tomatoes | Semi-dried tomatoes | Semi dried tomatoes
+3 Tuna | Tinned tuna | Tonno
+3 Lamb | Roast lamb | Lamb mince | Pulled lamb | Doner | Kebab meat | Gyros | Doner meat | Döner | Donner
+3 Pulled pork | Pork | Roast pork | Pork belly | Porchetta | Ribs | BBQ pork | Char siu
+4+ Seafood | Marinara | Marinara mix | Frutti di mare | Mixed seafood | Calamari | Squid | Octopus | Mussels | Clams | Vongole | Scallops | Smoked salmon | Salmon | Crab | Lobster | Oysters | Fish | Crab stick | Surimi | Baby octopus
+4 Ricotta | Ricotta cheese
+4 Gorgonzola | Blue cheese | Bleu cheese | Stilton
+4 Pesto | Basil pesto | Pesto base | Pesto sauce
+4 Capers | Caper | Capperi
+4+ Potato | Potatoes | Sliced potato | Patate | Hot chips | Chips | French fries | Fries | Wedges
+4 Broccoli | Broccolini | Friarielli | Rapini | Cime di rapa | Cauliflower
+4 Avocado | Avo | Guacamole
+4+ Cheddar | Cheddar cheese | Brie | Camembert | Haloumi | Halloumi | Provolone | Scamorza | Fontina | Taleggio | Burrata | Stracciatella | Mascarpone | Gruyere | Emmental | Paneer | Vegan cheese | Four cheeses | Monterey Jack | Cream cheese | Stracchino | Raclette | Asiago | Smoked cheese
+4 Truffle | Truffle oil | Truffles | Tartufo | Truffle paste
+4+ Cream | White sauce | White base | Garlic base | Bianca | Bechamel | Béchamel | Alfredo sauce | Sour cream | Creme fraiche | Crème fraîche | Ranch | Ranch dressing | Aioli | Mayonnaise | Mayo | Kewpie mayo | Hollandaise | Garlic sauce | Garlic aioli
+4 Olive oil | Extra virgin olive oil | Oil | EVOO | Drizzle of oil
+4+ Salt | Pepper seasoning | Sea salt | Black pepper | Rock salt | Rosemary | Thyme | Parsley | Coriander | Cilantro | Sage | Mint | Dill | Chives | Fennel seeds | Sesame seeds | Paprika | Dukkah | Za'atar | Zaatar
+4+ Bresaola | Mortadella | Coppa | Capocollo | Capicola | Gabagool | Lardo | Culatello | Wurstel | Würstel
+4+ Hot sauce | Sriracha | Buffalo sauce | Peri peri sauce | Tabasco | Sweet chilli sauce | Chilli sauce | Hoisin | Hoisin sauce | Teriyaki sauce | Satay sauce | Tomato ketchup | Ketchup | Mustard | Hummus | Tzatziki | Balsamic glaze | Balsamic | Balsamic vinegar | Honey | Maple syrup | Tahini | Chimichurri | Salsa | Curry sauce | Gravy | Vegemite
+4+ Duck | Peking duck | Roast duck | Turkey | Kangaroo | Emu | Crocodile | Venison | Rabbit | Wagyu | Brisket | Pastrami | Corned beef | Spam | Black pudding | Haggis | Liver | Goat | Horse | Reindeer
+4+ Leek | Fennel | Asparagus | Peas | Kale | Radicchio | Cabbage | Carrot | Beetroot | Sweet potato | Kumara | Celery | Cucumber | Lettuce | Bean sprouts | Tomatillo | Chard | Brussels sprouts | Green beans | Edamame | Okra | Gherkin | Gherkins | Pickles | Pickle | Dill pickle | Pickled onions | Sauerkraut | Kimchi | Giardiniera | Banana peppers | Pepperoncini | Pimento
+4+ Banana | Pear | Fig | Figs | Apple | Peach | Grapes | Strawberries | Strawberry | Mango | Kiwi | Kiwifruit | Lemon | Lemon juice | Pomegranate | Cranberry | Cranberry sauce | Sultanas | Raisins | Dates | Blueberries | Coconut | Orange | Melon | Rockmelon | Apricot
+4+ Nutella | Chocolate | Marshmallows | Marshmallow | M&Ms | Lollies | Ice cream | Custard | Caramel | Nuts | Walnuts | Pine nuts | Pistachio | Pistachios | Almonds | Cashews | Peanuts | Hazelnuts | Sprinkles | Banoffee | Biscoff | Oreo | Smarties
+4+ Tofu | Tempeh | Falafel | Lentils | Chickpeas | Beans | Baked beans | Black beans | Refried beans | Plant-based meat | Vegan pepperoni | Seitan | Quorn | Jackfruit
+4+ Pasta | Spaghetti | Mac and cheese | Macaroni | Noodles | Rice | Lasagne | Gnocchi | Breadcrumbs | Croutons | Garlic bread | Tortilla chips | Nachos | Doritos | Corn chips | Crisps | Potato chips | Chicken nuggets | Schnitzel | Chicken schnitzel | Parmigiana chicken | Fish fingers | Pie | Meat pie
+5+ Caviar | Gold leaf | Edible gold | Foie gras | Sea urchin | Uni | Bottarga | Squid ink | Snails | Escargot | Frog legs | Crickets | Insects | Scorpion | Eel | Unagi | Seaweed | Nori | Bonito flakes | Mochi | Natto | Mentaiko | Cod roe | Tuna mayo | Teriyaki chicken | Bulgogi | Tandoori paneer | Paneer tikka | Butter paneer | Tikka | Keema | Sucuk | Sujuk | Pastirma | Basturma | Biltong | Boerewors | Reindeer sausage | Smoked reindeer | Lingonberry | Kebab | Shawarma | Souvlaki | Yiros | Moussaka | Curry | Kangaroo sausage
+5+ Mexican mince | Taco mince | Taco meat | Chilli con carne | Bolognese | Bolognaise | Ragu | Ragù | Spag bol | Spaghetti bolognese | Pulled beef | Cheeseburger | Burger sauce | Big Mac sauce | Philly cheesesteak | Buffalo chicken | Chicken tikka | Crispy chicken | Popcorn chicken | Fried chicken | Chicken wings | Hash browns | Hash brown | Onion rings | Mashed potato | Roast potato | Yorkshire pudding | Stuffing | Pigs in blankets
+6 Banana curry | Banana and curry | Curry powder and banana :: In Sweden a favourite pizza is the Africana: ham, banana, peanuts and curry powder. It outsells pineapple there.
+6 Mayo jaga | Mayonnaise potato | Mayo potato | Corn and mayonnaise :: A standard in Japan: potato, sweetcorn, bacon and a lattice of mayonnaise. Domino's Japan has sold it for decades.
+6 Green peas | Ervilha :: In Brazil, pizzerias scatter peas over pizza as a matter of course, often with hard-boiled egg, corn and hearts of palm.
+x Topping | Toppings | Pizza | Everything | The lot | Meat | Meats | Vegetables | Veggies | Veg | Vegetable | Fruit | Sauce | Base | Crust | Dough | Stuffed crust | Bread :: Which topping? The deep wants a name.
+x Margherita | Margarita | Hawaiian | Supreme | Meat lovers | Meatlovers | Vegetarian | Capricciosa | Napoletana | Marinara pizza | Aussie | Quattro formaggi | Quattro stagioni | Four seasons | Diavola | Calzone | Mexicana | Vegorama | BBQ meatlovers | Americana | Siciliana | Deep dish :: That's a whole pizza. The deep wants one thing on top of it.
+x Box | Pizza box | Plate | Cutter | Oven | Napkin :: Not for eating.
+- Ham and pineapple | Cheesy | Hammy | Onion ring

@@ -1,0 +1,80 @@
+id: farm-animals
+text: Name a farm animal.
+category: nature
+flavor: The animals in the barn all face the same wall at night. The farmer has stopped asking why.
+rules: Any animal commonly kept or bred on farms anywhere in the world for food, wool, work or eggs, including farmed fish and the farm's working animals. Words for the male, female or young count as the animal.
+---
+1 Cow | Cows | Cattle | Bull | Bulls | Calf | Calves | Heifer | Steer | Ox | Oxen | Bullock | Dairy cow | Beef cattle | Moo cow | Moo | Bovine | Friesian | Angus | Hereford | Jersey cow | Holstein | Highland cow | Brahman | Wagyu | Milking cow | Kine
+1 Pig | Pigs | Hog | Hogs | Sow | Boar | Piglet | Piglets | Swine | Piggy | Porker | Oinker | Oink | Gilt | Porcine
+1 Sheep | Ewe | Ewes | Ram | Rams | Lamb | Lambs | Merino | Hogget | Wether | Sheeps | Baa lamb | Jumbuck | Mutton | Shep
+1 Chicken | Chickens | Hen | Hens | Rooster | Roosters | Cock | Cockerel | Chook | Chooks | Chick | Chicks | Fowl | Poultry | Broiler | Bantam | Pullet | Capon | Chicken hen | Chiken | Chickin | Chooky | Rhode Island Red | Leghorn
+1 Horse | Horses | Mare | Stallion | Foal | Pony | Ponies | Colt | Filly | Gelding | Draught horse | Draft horse | Clydesdale | Shire horse | Carthorse | Cart horse | Plough horse | Workhorse | Stockhorse | Stock horse | Horsey | Nag
+2 Goat | Goats | Billy goat | Nanny goat | Kid | Kids | Billy | Nanny | Angora goat | Dairy goat | Boer goat
+2 Duck | Ducks | Drake | Duckling | Ducklings | Pekin duck | Muscovy duck | Muscovy | Quack | Runner duck | Indian Runner
+2 Donkey | Donkeys | Ass | Jackass | Jenny | Burro | Moke | Neddy | Donky
+2 Turkey | Turkeys | Gobbler | Tom turkey | Poult
+2 Dog | Sheepdog | Sheep dog | Farm dog | Cattle dog | Working dog | Kelpie | Border Collie | Collie | Blue Heeler | Heeler | Maremma | Dogs | Livestock guardian dog | Herding dog | Puppy
+3 Goose | Geese | Gander | Gosling | Goslings
+3 Cat | Farm cat | Barn cat | Mouser | Cats | Kitten | Moggy
+3 Rabbit | Rabbits | Bunny | Bunnies | Doe rabbit | Buck rabbit | Coney
+3 Alpaca | Alpacas | Alpacca
+3 Llama | Llamas | Lama | Cria
+3 Mule | Mules | Hinny
+3 Bee | Bees | Honey bee | Honeybee | Honeybees | Honey bees
+3 Deer | Farmed deer | Venison | Red deer | Fallow deer | Stag | Hind | Fawn
+4 Buffalo | Water buffalo | Carabao | Buffalos | Buffaloes
+4 Camel | Camels | Dromedary | Bactrian camel
+4 Ostrich | Ostriches
+4 Emu | Emus
+4 Yak | Yaks | Dzo
+4 Reindeer | Caribou
+4 Salmon | Farmed salmon | Atlantic salmon
+4 Trout | Rainbow trout
+4 Bison | American bison | Beefalo | Cattalo
+4 Guinea fowl | Guineafowl | Guinea hen
+4 Quail | Quails
+4 Pheasant | Pheasants
+4 Pigeon | Pigeons | Squab | Dove
+4 Guinea pig | Cuy | Cavy
+4 Peacock | Peafowl | Peahen
+4 Mink
+4 Crocodile | Crocodiles | Croc | Saltwater crocodile | Alligator | Gator
+4 Oyster | Oysters | Pearl oyster
+4 Prawn | Prawns | Shrimp
+4 Silkworm | Silkworms | Silk moth
+5 Zebu | Zebu cattle
+5 Elk | Wapiti | Moose
+5 Kangaroo | Wallaby
+5 Barramundi | Barra
+5 Tilapia
+5 Carp | Koi
+5 Catfish
+5 Mussel | Mussels
+5 Abalone
+5 Yabby | Yabbies | Marron | Crayfish | Redclaw | Crawfish
+5 Tuna | Southern bluefin tuna | Kingfish
+5 Snail | Snails | Escargot
+5+ Cricket | Crickets | Mealworm | Mealworms | Black soldier fly | Worm | Worms | Earthworm
+5 Elephant | Working elephant
+5 Chinchilla
+5 Fox | Silver fox | Arctic fox
+5 Partridge | Grouse
+5 Swan | Mute swan
+5 Rhea | Cassowary
+5 Gayal | Mithun | Banteng | Bali cattle
+5 Musk ox | Muskox
+5 Eland
+5 Sturgeon | Caviar sturgeon | Eel | Eels
+5 Frog | Bullfrog | Turtle | Softshell turtle
+5 Cochineal | Lac insect
+5 Nutria | Coypu | Raccoon dog | Sable
+5 Ferret | Ferrets
+5+ Lobster | Crab | Scallop | Scallops | Clam | Clams | Sea cucumber | Seahorse
+6 Vicuña | Vicuna :: Never truly tamed: herds are rounded up in the Andes every few years, shorn of the world's costliest wool, and set free.
+6 Civet | Asian palm civet | Luwak :: Kept in Indonesia to eat coffee cherries; the beans that pass through become kopi luwak, among the dearest coffee on Earth.
+x Animal | Animals | Livestock | Farm | Farm animal | Farmer | Stock | Herd | Flock | Mammal | Bird :: Which animal? The deep wants a name.
+x Tractor | Barn | Scarecrow | Hay | Wheat | Corn :: On the farm, but not an animal.
+x Lion | Tiger | Bear | Giraffe | Zebra | Monkey | Hippo | Rhino | Penguin | Shark | Whale | Dolphin | Koala | Wombat | Gorilla | Panda :: Nobody farms those. One for the zoo.
+x Mouse | Rat | Crow | Snake | Spider | Fly | Magpie :: Found on a farm, but nobody is keeping it there on purpose.
+x Beef | Pork | Bacon | Ham | Milk | Eggs | Wool | Lamb chop :: What the farm makes, not what lives on it.
+- Cod | Pug | Shop | God | Boat | Coat | Dock | Hose | House

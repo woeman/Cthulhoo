@@ -1,0 +1,50 @@
+id: chess-pieces
+text: Name a chess piece.
+category: sport
+flavor: Thirty-two pieces on a board of night and bone. The game was already in progress when you sat down.
+rules: Any of the six pieces, by any common name, or a piece from an older or regional form of chess, such as shogi or fairy chess.
+---
+1 King | Kings | K | Monarch | Rey | Roi | Konig | König
+1 Queen | Queens | Q | Lady | Dame | Reina
+1 Knight | Knights | Horse | Horsey | Horsie | Night | N | Kt | Springer | Cavalier | Steed | Knite
+1 Pawn | Pawns | Prawn | Peon | Foot soldier | Pon | Porn | Bauer | Pion
+2 Rook | Rooks | Castle | Castles | Tower | R | Rock | Ruk | Rukh | Turret | Torre | Tour | Turm
+2 Bishop | Bishops | B | Bishup | Laufer | Läufer | Fou | Runner
+4 Fers | Ferz | Firzan | Vizier | Counsellor | Advisor | Adviser | General | Wazir
+4 Alfil | Elephant | Fil | Pil | Aufin
+5 Amazon | Maharaja | Superqueen
+5 Chancellor | Marshal | Marshall | Empress
+5 Archbishop | Cardinal | Princess | Janus
+5 Nightrider | Knightrider
+5 Grasshopper
+5 Camel
+5 Zebra
+5 Giraffe
+5 Dabbaba | War machine | Dabaaba
+5 Mann | Commoner | Man
+5 Cannon | Pao | Catapult
+5 Chariot | Ratha
+5 Lance | Kyosha | Incense chariot
+5 Gold general | Gold | Kinsho
+5 Silver general | Silver | Ginsho
+5 Dragon king | Ryuo | Dragon
+5 Dragon horse | Ryuma
+5 Jade general | Gyokusho | King general
+5 Soldier | Zu | Bing | Foot
+5 Minister | Xiang
+5 Guard | Shi | Mandarin
+5 Berolina pawn
+5 Unicorn
+5 Wizard | Champion
+5 Hawk | Falcon | Hunter
+5 Ship | Boat | Roka
+5 Prince | Crown prince
+5 Leo | Vao | Mao | Moa | Nao
+5 Kraken | Joker | Fool | Jester
+5+ Lion | Kirin | Phoenix | Drunk elephant | Blind tiger | Ferocious leopard | Copper general | Go-between
+6 Courier | Schleich | Sage | Smuggler | Sneak :: Pieces of Courier chess, played on a board twelve squares wide in Germany for six hundred years from about 1200.
+6 Tokin | Promoted pawn | To :: A shogi pawn that reaches the far ranks turns over and becomes a tokin, moving like a gold general.
+x Piece | Pieces | Chess piece | Chessman | Board | Chessboard | Square | Black | White :: Which piece? The deep wants a name.
+x Check | Checkmate | Stalemate | Castling | En passant | Gambit | Fork | Pin | Promotion :: A move or a state of play, not a piece.
+x Checker | Checkers | Draughts | Draught | Counter | Dice | Die | Domino | Ace | Jack :: Wrong game.
+- Kind | Quern | Nights | Paw | Roof | Brook
