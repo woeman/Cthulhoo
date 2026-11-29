@@ -7,8 +7,19 @@
  "answers": [
   {
    "answer": "Kindergarten",
+   "aliases": [
+    "Kinder"
+   ],
    "tier": 1,
-   "lore": "Coined by Friedrich Fröbel in 1840: a garden of children."
+   "lore": "Coined by Friedrich Fröbel in 1840: a garden of children.",
+   "lenient": [
+    {
+     "said": [
+      "Kinder"
+     ],
+     "line": "That's kindergarten, cut short the Melbourne way. Counted."
+    }
+   ]
   },
   {
    "answer": "Wanderlust",
@@ -47,7 +58,8 @@
    "answer": "Pretzel",
    "aliases": [
     "Bretzel",
-    "Brezel"
+    "Brezel",
+    "Pretzle"
    ],
    "tier": 1
   },
@@ -88,6 +100,10 @@
   },
   {
    "answer": "Bratwurst",
+   "aliases": [
+    "Brat",
+    "Brats"
+   ],
    "tier": 2
   },
   {
@@ -229,6 +245,9 @@
   },
   {
    "answer": "Flak",
+   "aliases": [
+    "Flak jacket"
+   ],
    "tier": 2,
    "lore": "Short for Flugabwehrkanone, an anti-aircraft gun."
   },
@@ -266,6 +285,9 @@
   },
   {
    "answer": "Gestalt",
+   "aliases": [
+    "Gestalt therapy"
+   ],
    "tier": 3
   },
   {
@@ -354,6 +376,9 @@
   },
   {
    "answer": "Reich",
+   "aliases": [
+    "Third Reich"
+   ],
    "tier": 3
   },
   {
@@ -847,6 +872,31 @@
    "answer": "Stuka",
    "tier": 4,
    "lore": "Short for Sturzkampfflugzeug, 'dive combat aircraft'."
+  },
+  {
+   "answer": "Kristallnacht",
+   "tier": 4
+  },
+  {
+   "answer": "Krampus",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "More a name than a word, but English has taken him in, chains and all. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Deutschmark",
+   "aliases": [
+    "Deutsche Mark",
+    "D-Mark"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pfennig",
+   "tier": 4
   },
   {
    "answer": "Festschrift",
@@ -1371,6 +1421,114 @@
    "tier": 5
   },
   {
+   "answer": "Bundesrat",
+   "tier": 5
+  },
+  {
+   "answer": "Tannenbaum",
+   "aliases": [
+    "O Tannenbaum"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Thaler",
+   "aliases": [
+    "Taler"
+   ],
+   "tier": 5,
+   "lore": "The silver coin whose name became the dollar."
+  },
+  {
+   "answer": "Sprachgefühl",
+   "tier": 5
+  },
+  {
+   "answer": "Stammtisch",
+   "tier": 5
+  },
+  {
+   "answer": "Mittelschmerz",
+   "tier": 5
+  },
+  {
+   "answer": "Krautrock",
+   "tier": 5
+  },
+  {
+   "answer": "Schlager",
+   "tier": 5
+  },
+  {
+   "answer": "Schnecken",
+   "tier": 5
+  },
+  {
+   "answer": "Altbier",
+   "tier": 5
+  },
+  {
+   "answer": "Berliner Weisse",
+   "tier": 5
+  },
+  {
+   "answer": "Maibock",
+   "tier": 5
+  },
+  {
+   "answer": "Schwarzbier",
+   "tier": 5
+  },
+  {
+   "answer": "Gose",
+   "tier": 5
+  },
+  {
+   "answer": "Kellerbier",
+   "tier": 5
+  },
+  {
+   "answer": "Sitzfleisch",
+   "tier": 5
+  },
+  {
+   "answer": "Vergangenheitsbewältigung",
+   "tier": 5
+  },
+  {
+   "answer": "Blende",
+   "aliases": [
+    "Zinc blende"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aspirin",
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "Bayer's brand name, now everyone's word for the pill. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Gummi",
+   "aliases": [
+    "Gummi bear",
+    "Gummibär",
+    "Gummy bear"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "said": [
+      "Gummy bear"
+     ],
+     "line": "English spells it gummy, but the bear came from German Gummibär. Counted."
+    }
+   ]
+  },
+  {
    "answer": "Plunder",
    "tier": 6,
    "lore": "Picked up during the Thirty Years' War, from German plündern: at first, to carry off a household's furniture and goods."
@@ -1547,7 +1705,9 @@
     "Brother",
     "Finger",
     "Wind",
-    "Arm"
+    "Arm",
+    "Elf",
+    "Dwarf"
    ],
    "reason": "Native English. German just has a cousin of it."
   },
@@ -1571,7 +1731,20 @@
     "Einstein",
     "Beethoven",
     "Bach",
-    "Goethe"
+    "Goethe",
+    "Geiger counter",
+    "Bunsen burner",
+    "Mozart",
+    "Kafka",
+    "Nietzsche",
+    "Hegel",
+    "Immanuel Kant",
+    "Karl Marx",
+    "Grimm",
+    "Brothers Grimm",
+    "Martin Luther",
+    "Kinder egg",
+    "Kinder Surprise"
    ],
    "reason": "A name, not a borrowed word."
   },
@@ -1612,7 +1785,9 @@
     "Guten Tag",
     "Guten Morgen",
     "Bitte",
-    "Ja"
+    "Ja",
+    "Brötchen",
+    "Schwarzwälder Kirschtorte"
    ],
    "reason": "Just German. English never took it in."
   },
@@ -1646,6 +1821,36 @@
   {
    "answer": "Pomeranian",
    "reason": "An English name, after the region of Pomerania, not a borrowed word."
+  },
+  {
+   "answer": "Kafkaesque",
+   "aliases": [
+    "Freudian",
+    "Wagnerian",
+    "Faustian",
+    "Hegelian",
+    "Kantian",
+    "Nietzschean",
+    "Marxist"
+   ],
+   "reason": "An English word made from a German name, not a word borrowed from German."
+  },
+  {
+   "answer": "Rumpelstiltskin",
+   "aliases": [
+    "Lorelei",
+    "Mephistopheles",
+    "Hansel and Gretel"
+   ],
+   "reason": "A character from a German tale, not a word English borrowed."
+  },
+  {
+   "answer": "Ego",
+   "aliases": [
+    "Libido",
+    "Superego"
+   ],
+   "reason": "Latin, not German, though it came into English through Freud."
   }
  ],
  "decoys": [

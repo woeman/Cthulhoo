@@ -13,7 +13,8 @@
     "Winston S. Churchill",
     "Sir Winston",
     "Winnie",
-    "Winston"
+    "Winston",
+    "Winston Spencer Churchill"
    ],
    "tier": 1,
    "lore": "The only prime minister to win the Nobel Prize in Literature, in 1953."
@@ -56,7 +57,8 @@
     "Johnson",
     "Boris",
     "BoJo",
-    "Alexander Boris de Pfeffel Johnson"
+    "Alexander Boris de Pfeffel Johnson",
+    "Alexander Johnson"
    ],
    "tier": 1,
    "lore": "Born in New York. He held American citizenship until he gave it up in 2016."
@@ -66,7 +68,8 @@
    "aliases": [
     "Cameron",
     "Lord Cameron",
-    "Dave Cameron"
+    "Dave Cameron",
+    "Call Me Dave"
    ],
    "tier": 1
   },
@@ -74,7 +77,8 @@
    "answer": "Keir Starmer",
    "aliases": [
     "Starmer",
-    "Sir Keir Starmer"
+    "Sir Keir Starmer",
+    "Sir Keir"
    ],
    "tier": 1,
    "lore": "His parents named him after Keir Hardie, the Labour Party's first leader."
@@ -90,7 +94,8 @@
    "answer": "Andy Burnham",
    "aliases": [
     "Burnham",
-    "Andrew Burnham"
+    "Andrew Burnham",
+    "King of the North"
    ],
    "tier": 1,
    "lore": "Took office in July 2026, a month after winning a by-election at Makerfield to return to the Commons."
@@ -707,7 +712,8 @@
   {
    "answer": "Oliver Cromwell",
    "aliases": [
-    "Cromwell"
+    "Cromwell",
+    "Lord Protector"
    ],
    "reason": "Lord Protector in the 1650s, decades before there was a prime minister."
   },
@@ -833,7 +839,23 @@
     "Jawaharlal Nehru",
     "Indira Gandhi",
     "Mark Carney",
-    "Benjamin Netanyahu"
+    "Benjamin Netanyahu",
+    "Trudeau",
+    "Albanese",
+    "Albo",
+    "Ardern",
+    "John Howard",
+    "Kevin Rudd",
+    "Malcolm Fraser",
+    "Harold Holt",
+    "Paul Keating",
+    "Julia Gillard",
+    "Scott Morrison",
+    "ScoMo",
+    "Malcolm Turnbull",
+    "Tony Abbott",
+    "Gough Whitlam",
+    "Christopher Luxon"
    ],
    "reason": "A prime minister, but not of the United Kingdom."
   },
@@ -877,6 +899,110 @@
     "Charles Fox"
    ],
    "reason": "Pitt the Younger's great rival, and three times Foreign Secretary, but never prime minister."
+  },
+  {
+   "answer": "Queen Victoria",
+   "aliases": [
+    "Victoria",
+    "Queen Elizabeth",
+    "Elizabeth II",
+    "Queen Elizabeth II",
+    "The Queen",
+    "King Charles",
+    "Charles III",
+    "King George",
+    "George III",
+    "Henry VIII",
+    "Queen Anne",
+    "Edward VII"
+   ],
+   "reason": "A monarch, not a prime minister. It's the monarch who asks one to form a government."
+  },
+  {
+   "answer": "Larry the Cat",
+   "aliases": [
+    "Larry",
+    "Chief Mouser"
+   ],
+   "reason": "The Chief Mouser at Number Ten. He has outlasted several prime ministers, but never been one."
+  },
+  {
+   "answer": "Lettuce",
+   "reason": "It outlasted Liz Truss in 2022, but it never moved into Number Ten."
+  },
+  {
+   "answer": "Prime Minister",
+   "aliases": [
+    "PM",
+    "Prime Ministers",
+    "Premier"
+   ],
+   "reason": "Which one? Name a particular prime minister."
+  },
+  {
+   "answer": "George Osborne",
+   "aliases": [
+    "Osborne",
+    "Jeremy Hunt",
+    "Rachel Reeves",
+    "Michael Gove",
+    "Priti Patel",
+    "Jacob Rees-Mogg",
+    "Rees-Mogg",
+    "Enoch Powell",
+    "Denis Healey",
+    "Roy Jenkins",
+    "Tony Benn",
+    "Barbara Castle",
+    "Yvette Cooper",
+    "Penny Mordaunt",
+    "Suella Braverman",
+    "Kwasi Kwarteng",
+    "Kwarteng",
+    "Sajid Javid",
+    "David Miliband",
+    "Ken Clarke",
+    "Kenneth Clarke",
+    "Nigel Lawson",
+    "Vince Cable",
+    "Peter Mandelson"
+   ],
+   "reason": "A senior minister who never made it to Number Ten."
+  },
+  {
+   "answer": "Dominic Cummings",
+   "aliases": [
+    "Alastair Campbell"
+   ],
+   "reason": "An adviser at Number Ten, never the one in charge."
+  },
+  {
+   "answer": "John Bercow",
+   "aliases": [
+    "Bercow",
+    "Betty Boothroyd",
+    "Lindsay Hoyle"
+   ],
+   "reason": "A Speaker of the House of Commons, who calls prime ministers to order but never was one."
+  },
+  {
+   "answer": "Gordon Ramsay",
+   "reason": "A chef, not a prime minister. The Gordon at Number Ten was Brown."
+  },
+  {
+   "answer": "Hugh Grant",
+   "aliases": [
+    "Love Actually"
+   ],
+   "reason": "He played one in Love Actually, but only on screen."
+  },
+  {
+   "answer": "Sir Humphrey",
+   "aliases": [
+    "Humphrey Appleby",
+    "Sir Humphrey Appleby"
+   ],
+   "reason": "The civil servant of Yes, Prime Minister. He ran the country, he'd tell you, but never as prime minister."
   }
  ],
  "section": "World history",
