@@ -6,20 +6,20 @@ Rules: Any word English took from German and still uses, from kindergarten to wa
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (280 answers)
+## Accepted now (304 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (12)
 
-- Kindergarten
+- Kindergarten — Kinder
 - Wanderlust
 - Zeitgeist
 - Schadenfreude
 - Angst — Angsty
 - Doppelgänger — Doppleganger | Doppelgaenger
 - Poltergeist
-- Pretzel — Bretzel | Brezel
+- Pretzel — Bretzel | Brezel | Pretzle
 - Sauerkraut — Kraut
 - Hamburger — Burger
 - Gesundheit
@@ -28,7 +28,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 ### Tier 2: common (32)
 
 - Frankfurter — Frank | Frankfurt
-- Bratwurst
+- Bratwurst — Brat | Brats
 - Strudel — Apfelstrudel | Apple strudel
 - Lager
 - Rucksack
@@ -51,7 +51,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Autobahn
 - Uber
 - U-boat — U-Boot
-- Flak
+- Flak — Flak jacket
 - Oktoberfest — Octoberfest
 - Wunderkind
 - Hinterland
@@ -62,7 +62,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 3: known to fans (51)
 
-- Gestalt
+- Gestalt — Gestalt therapy
 - Ubermensch
 - Waltz
 - Fest
@@ -79,7 +79,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Weimaraner
 - Zeppelin
 - Kaiser — Kaiser roll
-- Reich
+- Reich — Third Reich
 - Panzer
 - Putsch
 - Hausfrau
@@ -114,7 +114,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Auf Wiedersehen — Auf Wiedersehn
 - Neanderthal — Neandertal | Neanderthal man
 
-### Tier 4: obscure (65)
+### Tier 4: obscure (69)
 
 - Lebensraum
 - Anschluss
@@ -181,8 +181,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Streusel
 - Torte — Linzer torte
 - Stuka
+- Kristallnacht
+- Krampus
+- Deutschmark — Deutsche Mark | D-Mark
+- Pfennig
 
-### Tier 5: expert (117)
+### Tier 5: expert (137)
 
 - Festschrift
 - Gesamtkunstwerk
@@ -301,6 +305,26 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Zwischenzug
 - Trockenbeerenauslese
 - Beerenauslese
+- Bundesrat
+- Tannenbaum — O Tannenbaum
+- Thaler — Taler
+- Sprachgefühl
+- Stammtisch
+- Mittelschmerz
+- Krautrock
+- Schlager
+- Schnecken
+- Altbier
+- Berliner Weisse
+- Maibock
+- Schwarzbier
+- Gose
+- Kellerbier
+- Sitzfleisch
+- Vergangenheitsbewältigung
+- Blende — Zinc blende
+- Aspirin
+- Gummi — Gummi bear | Gummibär | Gummy bear
 
 ### Tier 6: rare jackpots (3)
 
@@ -308,7 +332,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Carouse — Carousal
 - Swindler — Swindle
 
-## Refused on purpose (25)
+## Refused on purpose (28)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -324,15 +348,18 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - German shepherd | Alsatian — "An English name. Germans call it the Deutscher Schäferhund."
 - Great Dane — "An English name. Germans call it the Deutsche Dogge."
 - Gift — "Not from German. In German, Gift means poison."
-- Hand | House | Water | Mother | Father | Brother | Finger | Wind | Arm — "Native English. German just has a cousin of it."
-- Volkswagen | Audi | Porsche | Mercedes | BMW | Adidas | Haribo | Aldi | Bosch | Siemens | Lufthansa | Jägermeister | Berlin | Munich | Bavaria | Einstein | Beethoven | Bach | Goethe — "A name, not a borrowed word."
+- Hand | House | Water | Mother | Father | Brother | Finger | Wind | Arm | Elf | Dwarf — "Native English. German just has a cousin of it."
+- Volkswagen | Audi | Porsche | Mercedes | BMW | Adidas | Haribo | Aldi | Bosch | Siemens | Lufthansa | Jägermeister | Berlin | Munich | Bavaria | Einstein | Beethoven | Bach | Goethe | Geiger counter | Bunsen burner | Mozart | Kafka | Nietzsche | Hegel | Immanuel Kant | Karl Marx | Grimm | Brothers Grimm | Martin Luther | Kinder egg | Kinder Surprise — "A name, not a borrowed word."
 - Hertz | Ohm | Fahrenheit | Gauss | Mach | Roentgen — "A unit named after a scientist, not a word taken from German."
 - Achtung | Danke | Danke schön | Jawohl | Wunderbar — "German, but English only says it in jest. It never moved in."
-- Schmetterling | Hund | Haus | Wasser | Kartoffel | Handschuh | Krankenwagen | Kummerspeck | Torschlusspanik | Backpfeifengesicht | Sprechen Sie Deutsch | Guten Tag | Guten Morgen | Bitte | Ja — "Just German. English never took it in."
+- Schmetterling | Hund | Haus | Wasser | Kartoffel | Handschuh | Krankenwagen | Kummerspeck | Torschlusspanik | Backpfeifengesicht | Sprechen Sie Deutsch | Guten Tag | Guten Morgen | Bitte | Ja | Brötchen | Schwarzwälder Kirschtorte — "Just German. English never took it in."
 - Ich bin ein Berliner — "A famous line from a 1963 speech, not a word English borrowed."
 - German word | German | Deutsch — "Which one? Name a particular word."
 - Kris Kringle | Kriss Kringle — "A name, not a borrowed word, though it does come from German Christkindl, the Christ child."
 - Boxer — "The breed is German, but the name is English: Germany borrowed it from us."
 - Rappel — "French, not German. The British word for it is the German one."
 - Pomeranian — "An English name, after the region of Pomerania, not a borrowed word."
+- Kafkaesque | Freudian | Wagnerian | Faustian | Hegelian | Kantian | Nietzschean | Marxist — "An English word made from a German name, not a word borrowed from German."
+- Rumpelstiltskin | Lorelei | Mephistopheles | Hansel and Gretel — "A character from a German tale, not a word English borrowed."
+- Ego | Libido | Superego — "Latin, not German, though it came into English through Freud."
 - Refused without a reason (near misses of real answers): Blunder | Arouse
