@@ -6,12 +6,12 @@ rules: Any card network, card, digital wallet, buy-now-pay-later firm or payment
 ---
 1 Visa | VISA | Visa card | Visa Debit | Visa Credit | Visa Electron
 1 Mastercard | MasterCard | Master Card | Master | Mastercard Debit | Maestro | Cirrus | Master card
-1 American Express | Amex | AmEx | AMEX | Am Ex | Amex card | Centurion | Black Card | Amex Black
+1+ American Express | Amex / AmEx / AMEX / Am Ex / Amex card | Centurion | Black Card / Amex Black
 1 PayPal | Paypal | Pay Pal
 1 Apple Pay | ApplePay | Apple Card | Apple Wallet | Apple Cash
 1 Afterpay | After Pay | Clearpay | Cash App Afterpay
 2 Google Pay | GooglePay | Google Wallet | G Pay | GPay | Android Pay | Google Pay Send
-2 Diners Club | Diners | Diners Club International | Diner's Club | Diners Club Card
+2 Diners Club | Diners | Diners Club International | Diner's Club | Diners Club Card :: In 1950 Frank McNamara forgot his wallet at a New York dinner. His cardboard Diners Club card is often called the first modern charge card.
 2 Discover | Discover Card | Discover Network
 2 EFTPOS | Eftpos | eftpos | Eftpos Australia | Interac | Debit card | EFTPOS card
 2 Zip | Zip Pay | ZipPay | Zip Money | Zipmoney | Quadpay
@@ -26,22 +26,20 @@ rules: Any card network, card, digital wallet, buy-now-pay-later firm or payment
 2 WeChat Pay | Wechat Pay | WeChatPay | Weixin Pay | Tenpay
 2 BPAY | Bpay | B Pay | B-Pay
 2 PayID | Pay ID | Osko | NPP | New Payments Platform
-2 Humm | Hummgroup | Flexigroup | Oxipay | Bundll | Openpay | Latitude Pay | LatitudePay | Laybuy
-2 Latitude | Latitude Financial | Latitude Gem | Gem Visa | GE Money | Go Mastercard | 28 Degrees | 28 Degrees Mastercard | 28 Degrees card | Coles Mastercard | Woolworths card | Qantas Money | Qantas card | Virgin Money
-2 Zelle | Wise | TransferWise | Revolut | Western Union | MoneyGram | Money Gram | Remitly | WorldRemit | OFX | Payoneer
-2 Paytm | PhonePe | UPI | Unified Payments Interface | M-Pesa | MPesa | M Pesa | Pix | PIX | Paystack | Flutterwave | GCash | GrabPay | Grab Pay | Dana | OVO | GoPay | Touch n Go | PayNow | PayMe | Kakao Pay | Naver Pay | Line Pay | PayPay | Rakuten Pay | Suica | Octopus | Octopus card
-2 Opal | Opal card | Myki | myki | Go Card | go card | Oyster | Oyster card | SmartRider | MetroCard | Metro Card
-2 Amazon Pay | Shop Pay | ShopPay | Shopify Pay | Meta Pay | Facebook Pay | Microsoft Pay | Click to Pay | Masterpass | Visa Checkout
+3+ Humm / Hummgroup | Flexigroup | Oxipay | Bundll | Openpay | Latitude Pay / LatitudePay | Laybuy
+3+ Latitude / Latitude Financial / Latitude Gem / Gem Visa | GE Money | Go Mastercard | 28 Degrees / 28 Degrees Mastercard / 28 Degrees card / Coles Mastercard | Woolworths card | Qantas Money / Qantas card | Virgin Money
+3+ Zelle | Wise | TransferWise | Revolut | Western Union | MoneyGram / Money Gram | Remitly | WorldRemit | OFX | Payoneer
+3+ Paytm | PhonePe | UPI / Unified Payments Interface | M-Pesa / MPesa / M Pesa | Pix / PIX | Paystack | Flutterwave | GCash | GrabPay / Grab Pay | Dana | OVO | GoPay | Touch n Go | PayNow | PayMe | Kakao Pay | Naver Pay | Line Pay | PayPay | Rakuten Pay | Suica | Octopus / Octopus card
+3+ Opal / Opal card | Myki / myki | Go Card / go card | Oyster / Oyster card | SmartRider | MetroCard / Metro Card
+3+ Amazon Pay | Shop Pay / ShopPay / Shopify Pay | Meta Pay | Facebook Pay | Microsoft Pay | Click to Pay | Masterpass | Visa Checkout
 2 Bitcoin | Crypto | Crypto.com card | Coinbase Card | Binance Card
-2 Barclaycard | Barclays card | Capital One | Chase Sapphire | Sapphire | Citi | Citibank card | Citi card | Amex Platinum | Platinum card | Gold card | Gold Amex | Bankcard | BankAmericard | Access card | Access
-2 Up | Up Bank | ING | Macquarie card | CommBank | Commbank | NetBank | Westpac | ANZ | NAB | Bankwest | Suncorp | St George | Bendigo Bank | Beem | Beem It | BeemIt
-2 Payright | Brighte | Splitit | Affirm | Sezzle | Afterpay Card | Zip Plus | ApplePayLater | PayPal Pay in 4 | Pay in 4
-2 Cheque | Check | Bank transfer | Direct debit | Cash | Money order | Postal order | Traveller's cheque | Travellers cheque | Travelers check :: A way to pay, though not a brand. It counts.
+3+ Barclaycard / Barclays card | Capital One | Chase Sapphire / Sapphire | Citi / Citibank card / Citi card | Amex Platinum / Platinum card | Gold card / Gold Amex | Bankcard / BankAmericard | Access card / Access
+3+ Up | Up Bank | ING | Macquarie card | CommBank / Commbank | NetBank | Westpac | ANZ | NAB | Bankwest | Suncorp | St George | Bendigo Bank | Beem / Beem It / BeemIt
+3+ Payright | Brighte | Splitit | Affirm | Sezzle | Afterpay Card | Zip Plus | ApplePayLater | PayPal Pay in 4 | Pay in 4
+3+~ Cheque | Check | Bank transfer | Direct debit | Cash | Money order / Postal order | Traveller's cheque / Travellers cheque / Travelers check :: A way to pay, though not a brand. It counts.
 3 Mondex | Proton | Moneo | Geldkarte
-3 Carte Bleue | Carte Bancaire | CB | Girocard | EC card | Bancontact | Maestro card | iDEAL | Ideal | Dankort | BankAxept | Swish | Vipps | MobilePay | Twint | Bizum | Multibanco | Blik | BLIK | Sofort | Giropay | Trustly | Satispay | Payconiq
-3 Elo | Hipercard | RuPay | Rupay | Mir | MIR | Troy | Verve | BC Card | Interswitch | Napas | PromptPay | DuitNow | NETS | Nets | EasyCard | Jaringan Prima | GPN
+3+ Carte Bleue / Carte Bancaire / CB | Girocard | EC card | Bancontact | Maestro card | iDEAL / Ideal | Dankort | BankAxept | Swish | Vipps | MobilePay | Twint | Bizum | Multibanco | Blik / BLIK | Sofort | Giropay | Trustly | Satispay | Payconiq
+3+ Elo | Hipercard | RuPay / Rupay | Mir / MIR | Troy | Verve | BC Card | Interswitch | Napas | PromptPay | DuitNow | NETS / Nets | EasyCard | Jaringan Prima | GPN
 3 Charge card | Charga-Plate | Charga Plate | Charge plate :: Before plastic: little metal plates that department stores issued from the 1930s.
-6 Diners Club cardboard | Frank McNamara | First Diners card :: In 1950 Frank McNamara forgot his wallet at a New York dinner. The cardboard Diners Club card that followed is often called the first modern charge card.
-6 Kerb Pay | Lettre de change | Bill of exchange | Hawala | Hundi | Fei qian | Flying money :: Old ways to send money without moving coin: hawala brokers' trust, Italian bills of exchange, Tang China's "flying money" notes.
+6+~ Hawala | Hundi | Fei qian | Flying money | Bill of exchange | Lettre de change :: Old ways to send money without moving coin: hawala brokers' trust, Italian bills of exchange, Tang China's "flying money" notes.
 x Card | Credit card | A credit card | Debit | Bank card | Plastic | Tap | Contactless | Wallet | Money :: Which brand? The deep wants a name stamped on the card.
-- Vista | Vice | Amax | Pay

@@ -1,0 +1,67 @@
+id: insurance-types
+text: Name a type of insurance.
+category: misc
+flavor: Pay a little every month against the day the sea rises. The sea always rises.
+rules: Any kind of insurance cover, by what it protects against or what it is called in the trade.
+---
+1+ Car insurance | Car | Motor insurance / Motor | Auto insurance / Auto | Vehicle insurance | Comprehensive / Comprehensive car insurance / Comprehensive insurance | Fully comp | Third party / Third party property / Third party fire and theft / Third party insurance
+1+ Home insurance / Home | House insurance / House | Building insurance / Buildings insurance / Buildings | Homeowners insurance / Homeowner's insurance / Home and contents
+1+ Health insurance / Health | Private health / Private health insurance | Medical insurance / Medical | Hospital cover / Extras cover / Extras / Hospital insurance
+1+ Life insurance / Life / Life cover / Life assurance | Term life / Term life insurance | Whole life / Whole of life | Death cover
+1 Travel insurance | Travel | Holiday insurance
+1 Contents insurance | Contents | Home contents
+2 Pet insurance | Pet | Pets | Dog insurance | Cat insurance
+2 Income protection | Income protection insurance | Salary continuance | Disability income
+3+ Landlord insurance / Landlord / Landlords insurance | Rental property insurance / Renters insurance / Renter's insurance | Tenant insurance / Tenants insurance
+2 CTP | Compulsory third party | Green slip | Greenslip | Pink slip | Compulsory Third Party insurance | CTP insurance
+2 Funeral insurance | Funeral | Funeral cover | Funeral plan
+2 Dental insurance | Dental | Dental cover
+2 Business insurance | Business | Commercial insurance | Small business insurance | Business interruption | Business interruption insurance
+2 Public liability | Public liability insurance | Liability | Liability insurance | General liability | Third party liability
+3+ Professional indemnity / Professional indemnity insurance / PI | PI insurance | Indemnity | Malpractice / Malpractice insurance | Errors and omissions / E&O
+2 Workers compensation | Workers comp | Workers' compensation | Workcover | WorkCover | Work cover | Workers compensation insurance | Employers liability
+2 Flood insurance | Flood | Flood cover
+2 Fire insurance | Fire
+2 Earthquake insurance | Earthquake | Earthquake cover
+3+ Storm insurance / Storm | Cyclone insurance | Hurricane insurance | Natural disaster / Natural disaster insurance | Bushfire insurance
+2 Theft insurance | Theft | Burglary insurance | Burglary
+2 Total and permanent disability | TPD | Total permanent disability | Disability insurance | Disability
+2 Trauma insurance | Trauma | Critical illness | Critical illness insurance | Recovery insurance
+2 Mortgage insurance | Lenders mortgage insurance | LMI | Mortgage protection | Mortgage protection insurance | Mortgage
+3+ Boat insurance / Boat | Marine insurance / Marine | Hull insurance | Cargo insurance / Cargo
+2 Motorcycle insurance | Motorbike insurance | Motorcycle | Motorbike | Bike insurance | Bicycle insurance
+2 Caravan insurance | Caravan | RV insurance
+2 Unemployment insurance | Unemployment | Redundancy insurance
+2 Accident insurance | Accident | Personal accident | Personal accident insurance | Sickness and accident
+2 Car hire insurance | Rental car insurance | Rental car excess | Hire car excess | Excess insurance
+2 Gap insurance | GAP insurance | Gap cover
+2 Cyber insurance | Cyber | Cyber liability
+3+ Crop insurance / Crop | Farm insurance / Farm | Livestock insurance / Livestock | Hail insurance / Hail
+2 Wedding insurance | Wedding | Event insurance | Event cancellation | Cancellation insurance
+3+ Phone insurance / Mobile phone insurance | Gadget insurance | Device insurance | Extended warranty / Warranty | AppleCare
+2 Key person insurance | Keyman insurance | Key man insurance | Key person
+2 Directors and officers | D&O | Directors and officers insurance | D and O
+2 Product liability | Product liability insurance | Product recall insurance | Product recall
+2 Strata insurance | Strata | Body corporate insurance | Condo insurance
+2 Long-term care | Long term care insurance | Aged care insurance | Nursing home insurance | Care insurance
+3+ Annuity / Annuities | Endowment / Endowment policy | Universal life | Variable life | Whole life policy
+2 Reinsurance | Retrocession
+3+ Credit insurance | Trade credit insurance | Consumer credit insurance | Payment protection | PPI | Payment protection insurance / Loan protection | Credit card insurance
+2 Title insurance | Title
+2 Legal expenses insurance | Legal insurance | Legal cover
+2 Sports insurance | Ski insurance | Golf insurance | Snow sports cover
+3+ Fidelity insurance / Fidelity bond / Fidelity guarantee | Crime insurance | Surety / Surety bond
+3+ Builders warranty / Home warranty / Home building compensation | Construction insurance | Contract works / Contractors all risk / Builders risk
+2 Aviation insurance | Aviation | Aircraft insurance | Space insurance | Satellite insurance
+3+ Terrorism insurance / Terrorism | Political risk / Political risk insurance / War risk / War risk insurance | Kidnap and ransom / K&R / Kidnap insurance / Ransom insurance
+2 Environmental insurance | Pollution insurance | Pollution liability
+2 Parametric insurance | Catastrophe bond | Cat bond | Weather insurance | Rain insurance
+2~ Medicare | NHS | Social insurance | National insurance | Social security :: Public cover, paid through tax. The deep counts it.
+3+ Self insurance / Self-insurance | Captive insurance / Captive | Mutual insurance | Takaful | Lloyd's / Lloyds / Lloyd's of London
+3 Body part insurance | Leg insurance | Voice insurance | Hand insurance | Celebrity body part insurance
+3 Alien abduction insurance | Abduction insurance | Ghost insurance | Zombie insurance
+3 Pluvius insurance | Pluvius | Hole in one insurance | Hole-in-one insurance | Prize indemnity
+3 Respondentia | General average | Jettison
+6 Tontine :: A pool where each member pays in and the last survivors share the lot. Named after Lorenzo de Tonti, banned in many places as a motive for murder.
+6 Bottomry | Bottomry bond | Sea loan :: Ancient Greek merchants borrowed against their ship at sky-high interest. If the ship sank, the debt sank with it: insurance's ancestor.
+x Insurance | Cover | A policy | Policy | Premium | Excess | Claim | Insurer | Underwriter | Broker | Allianz | AAMI | NRMA | Budget Direct | Suncorp | QBE | Medibank | Bupa | HCF | NIB | Youi | RACV | RACQ | GIO :: That is the insurer or the paperwork. Which kind of cover?

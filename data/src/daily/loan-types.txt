@@ -1,0 +1,53 @@
+id: loan-types
+text: Name a type of loan or credit.
+category: misc
+flavor: Borrowed time, borrowed money, borrowed breath. The deep always collects, with interest.
+rules: Any kind of borrowing, from mortgages to payday loans, by its usual name.
+---
+1 Mortgage | Home loan | Housing loan | Mortgages | House loan
+1+ Car loan | Auto loan | Car finance | Vehicle loan | Motor loan | Car lease
+1 Personal loan | Personal loans
+1 Credit card | Credit cards | Credit card debt | Store card
+1+ Student loan | HECS | HELP / HECS-HELP / HECS debt / HELP debt | Student debt | Uni loan | FEE-HELP | Student loans
+1 Overdraft | Bank overdraft | Overdraft facility
+1+ Payday loan / Payday / Payday lender | Cash advance | Short term loan | Small amount credit contract
+3+ Buy now pay later | BNPL | Afterpay | Zip | Lay-by / Layby / Lay by / Laybuy | Instalment plan / Installment plan | Hire purchase / HP | Rent to own / Rent-to-own
+2 Business loan | Commercial loan | Small business loan | Business line of credit
+2 Line of credit | Credit line | Revolving credit | Revolver | Credit facility
+2 Home equity loan | Home equity | HELOC | Home equity line of credit | Equity loan | Redraw | Redraw facility | Equity release
+2 Bridging loan | Bridging finance | Bridge loan
+2 Construction loan | Building loan
+2 Investment loan | Investment property loan | Margin loan | Margin lending | Margin | Buying on margin
+2 Reverse mortgage | Home reversion | Lifetime mortgage
+3+ Interest only loan / Interest-only / Interest only / Principal and interest / P&I | Variable rate loan / Fixed rate loan / Fixed rate / Variable rate | Split loan | Offset account
+3+ Low doc loan / Low doc / No doc loan | Liar loan | NINJA loan / Ninja loan | Subprime / Subprime mortgage / Subprime loan | Non-conforming loan
+2 Guarantor loan | Guarantor | Family guarantee | Co-signed loan | Cosigner loan
+2 Secured loan | Unsecured loan | Secured | Unsecured
+2 Debt consolidation | Consolidation loan | Debt consolidation loan | Refinance | Refinancing
+2 Microloan | Microcredit | Microfinance | Micro loan | Kiva loan
+2 Pawn loan | Pawnshop loan | Pawn | Pawnbroker | Pawning | Hock
+2 Title loan | Car title loan | Logbook loan
+3+~ Loan shark / Loan sharking | Shylock | Moneylender | Usury | Juice loan | Vig | Vigorish :: Illegal lending is still lending. The deep has met the collectors.
+3+~ Bond / Bonds / Government bond / Corporate bond | Debenture / Debentures | Treasury bond / Treasury bill / T-bill | Gilt / Gilts | Junk bond :: A loan to a government or company. The deep accepts the IOU.
+3+ Syndicated loan | Leveraged loan | Term loan | Bullet loan | Balloon loan / Balloon payment | Mezzanine / Mezzanine finance / Mezzanine debt | Bridge financing | Venture debt | Revenue-based financing
+3+ Invoice finance / Invoice factoring / Factoring / Debt factoring / Invoice discounting | Trade finance | Letter of credit | Supply chain finance
+3+ Asset finance | Equipment finance / Equipment loan | Chattel mortgage | Lease / Finance lease / Novated lease / Operating lease / Leasing
+2 Peer-to-peer lending | Peer to peer | P2P lending | P2P | Crowdlending | Crowdfunding loan
+2~ Bank loan | Loan | IOU | Promissory note | Credit :: The deep would like the type, but a loan is a loan.
+2 Green loan | Green mortgage | Solar loan | Sustainability-linked loan | Social loan
+3+ Islamic finance | Murabaha | Ijara | Musharakah / Musharaka | Mudarabah | Sukuk | Islamic mortgage | Halal mortgage
+3+ Government loan | Sovereign debt / Sovereign loan | IMF loan | Bailout / Bailout loan | World Bank loan | Concessional loan | Soft loan | Development loan
+3+ Interbank loan | Overnight loan | Repo | Repurchase agreement | Reverse repo | Discount window | Call money
+3+ Medical loan | Dental loan | Wedding loan | Holiday loan | Travel loan | Boat loan | Caravan loan | Green car loan | Renovation loan | Personal line of credit
+3+ Tax refund loan / Refund anticipation loan | Salary advance / Wage advance / Earned wage access | Beforepay | MyPayNow
+3+ Store credit | In-store credit | Interest free / Interest-free / Interest free finance | Gem Visa | Harvey Norman interest free
+2 Family loan | Bank of Mum and Dad | Bank of mum and dad | Loan from a friend | Intra-family loan
+3+ Shared equity / Shared equity loan | Help to Buy | Home Guarantee Scheme | First home loan / First Home Guarantee | Rent to buy
+3+ Tick / On tick | On the slate | On tab / Running a tab / Tab | Chalk it up | On account | Book debt | On the never-never / Never-never / Never never
+3+ Option ARM / ARM | Adjustable rate mortgage | Teaser loan | Negative amortisation / Negative amortization | Pick-a-pay
+3 Lombard loan | Lombard credit | Lombard | Securities-based loan | Pledged asset line
+3+ Collateralised debt obligation | CDO | Mortgage-backed security | MBS | Securitisation / Securitization | CLO | Collateralised loan obligation
+3+~ Rotating savings and credit association | ROSCA | Susu | Tanda | Hui | Chit fund | Kye | Stokvel | Arisan | Paluwagan | Hagbad | Pardner | Partner hand | Sou-sou :: A circle of neighbours who each pay in and take the pot in turn, from Ghana's susu to Korea's kye.
+6 Respondentia | Respondentia loan :: A loan on a ship's cargo, not the ship, repaid only if the goods arrived safely. Merchants of the old trade routes swore by it.
+6 Vivum vadium | Live pledge | Vif gage | Vifgage :: The old "live pledge": the lender worked the land until its yield paid the debt. A mortgage, French for "dead pledge", earned the lender nothing.
+x Interest | Debt | Repayment | Deposit | Bank | Lender | Borrower | Interest rate | Credit score | Collateral | Default :: Part of borrowing, but which kind of loan?
