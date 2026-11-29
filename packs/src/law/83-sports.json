@@ -1,0 +1,6353 @@
+{
+ "id": "law-sports",
+ "text": "Name a sport.",
+ "category": "sport",
+ "flavor": "We invented games so we could lose without dying. The deep plays the older version.",
+ "rules": "Any sport, game or physical contest that people compete in, from the Olympic ones to pub, playground and village sports. Single events and styles within a sport count as that sport.",
+ "answers": [
+  {
+   "answer": "Football",
+   "aliases": [
+    "Soccer",
+    "Association football",
+    "Fooball",
+    "Women's football"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rugby",
+   "aliases": [
+    "Rugby league",
+    "Rugby union",
+    "League",
+    "Union",
+    "NRL",
+    "Rugger",
+    "Footy",
+    "Rugby football",
+    "Sevens",
+    "Rugby 7s",
+    "Rugby union football",
+    "Rugby league football"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "AFL",
+   "aliases": [
+    "Aussie rules",
+    "Australian rules football",
+    "Australian rules",
+    "Aussie rules football",
+    "Australian football",
+    "Auskick",
+    "AFLW",
+    "VFL",
+    "Aerial ping-pong",
+    "AFL football"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Golf",
+   "aliases": [
+    "Golfing",
+    "Gofl"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hockey",
+   "aliases": [
+    "Field hockey",
+    "Hocky"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cricket",
+   "aliases": [
+    "T20 cricket",
+    "Twenty20",
+    "Test cricket",
+    "T20",
+    "Beach cricket",
+    "Backyard cricket",
+    "Street cricket",
+    "Indoor cricket",
+    "Kwik cricket",
+    "The Hundred",
+    "Gully cricket",
+    "Tape-ball cricket",
+    "Tennis-ball cricket",
+    "Garden cricket",
+    "Village cricket",
+    "Club cricket",
+    "One-day cricket",
+    "ODI",
+    "Limited-overs cricket",
+    "First-class cricket",
+    "T10",
+    "Six-a-side cricket",
+    "Cricket sixes",
+    "Blind cricket",
+    "Wheelchair cricket",
+    "Women's cricket",
+    "Kanga cricket",
+    "Last Man Stands",
+    "Single-wicket cricket",
+    "Crikit",
+    "Twenty twenty",
+    "Test match",
+    "One dayer",
+    "Milo cricket",
+    "Continuous cricket",
+    "County cricket",
+    "Tapeball"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tennis",
+   "aliases": [
+    "Lawn tennis",
+    "Short tennis",
+    "Wheelchair tennis",
+    "Mini tennis",
+    "Cardio tennis",
+    "Tennice",
+    "Sphairistike"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Basketball",
+   "tier": 1
+  },
+  {
+   "answer": "Swimming",
+   "aliases": [
+    "Aquatics",
+    "Swim",
+    "Olympic swimming",
+    "Competitive swimming",
+    "Freestyle swimming",
+    "Masters swimming",
+    "Pool swimming"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Netball",
+   "aliases": [
+    "Ntball",
+    "Etball"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Baseball",
+   "aliases": [
+    "Hardball",
+    "Tee-ball",
+    "T-ball",
+    "Little League",
+    "Little League baseball",
+    "Beisbol",
+    "Yakyu"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Horse racing",
+   "aliases": [
+    "Racing",
+    "The races",
+    "Thoroughbred racing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Motor racing",
+   "aliases": [
+    "Car racing",
+    "Motorsport",
+    "Auto racing",
+    "Racing cars"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Formula One",
+   "aliases": [
+    "F1"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Darts",
+   "aliases": [
+    "Dart"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snooker",
+   "tier": 2
+  },
+  {
+   "answer": "Pool",
+   "aliases": [
+    "Billiards",
+    "Eight-ball",
+    "Nine-ball",
+    "Billiard",
+    "Cue sports",
+    "Eight-ball pool",
+    "Nine-ball pool",
+    "Poal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tenpin bowling",
+   "aliases": [
+    "Bowling",
+    "Tenpin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lawn bowls",
+   "aliases": [
+    "Bowls",
+    "Lawn bowling",
+    "Barefoot bowls"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Athletics",
+   "aliases": [
+    "Running",
+    "Jogging",
+    "Track and field",
+    "Track",
+    "Little Athletics",
+    "Sprinting"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Skateboarding",
+   "aliases": [
+    "Skateboard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wrestling",
+   "aliases": [
+    "Greco-Roman wrestling",
+    "Freestyle wrestling"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gymnastics",
+   "aliases": [
+    "Artistic gymnastics"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cycling",
+   "aliases": [
+    "Bike riding",
+    "Bike racing",
+    "Road cycling",
+    "Track cycling"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boxing",
+   "aliases": [
+    "Pugilism",
+    "Olympic boxing",
+    "Bare-knuckle boxing",
+    "Bare-knuckle",
+    "Fisticuffs",
+    "Prizefighting",
+    "Western boxing",
+    "English boxing",
+    "Fist fighting"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Diving",
+   "aliases": [
+    "Springboard diving",
+    "Platform diving",
+    "Synchronised diving",
+    "Synchronized diving",
+    "High diving",
+    "Plain high diving",
+    "Fancy diving",
+    "Springboard",
+    "Highboard diving",
+    "Competitive diving"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rowing",
+   "aliases": [
+    "Sculling",
+    "Crew",
+    "Olympic rowing",
+    "Sweep rowing",
+    "Competitive rowing",
+    "Single sculls",
+    "Double sculls"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sailing",
+   "aliases": [
+    "Yachting",
+    "Yacht racing",
+    "Dinghy sailing",
+    "Sailboat racing",
+    "Sail racing",
+    "Yacht sailing",
+    "Saiing",
+    "Fleet racing",
+    "Dinghy racing",
+    "Skiff sailing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Judo",
+   "aliases": [
+    "Kodokan judo",
+    "Kodokan",
+    "Kosen judo",
+    "Olympic judo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Table tennis",
+   "aliases": [
+    "Ping pong",
+    "Whiff-whaff",
+    "Hardbat",
+    "Para table tennis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Badminton",
+   "aliases": [
+    "Air badminton",
+    "Para badminton"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Volleyball",
+   "aliases": [
+    "Indoor volleyball"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Water polo",
+   "tier": 2
+  },
+  {
+   "answer": "Surfing",
+   "aliases": [
+    "Surf",
+    "Surfboarding",
+    "Longboard surfing",
+    "Wave surfing",
+    "Boardriding"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Canoeing",
+   "aliases": [
+    "Canoe",
+    "Canoe sprint",
+    "Canoe slalom",
+    "Canoe kayak",
+    "Kayak cross",
+    "Extreme slalom",
+    "Whitewater slalom",
+    "Paddling",
+    "Canadian canoeing",
+    "Whitewater canoeing",
+    "Slalom canoeing",
+    "Kayak slalom",
+    "Slalom kayaking",
+    "Sprint canoeing",
+    "Flatwater racing",
+    "Sprint kayaking",
+    "Kayak sprint",
+    "Flatwater canoeing",
+    "Extreme canoe slalom"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Taekwondo",
+   "aliases": [
+    "TKD",
+    "ITF Taekwondo",
+    "WT Taekwondo",
+    "Olympic taekwondo",
+    "Tae kwan do",
+    "Taikwondo",
+    "Teakwondo",
+    "Reakwondo",
+    "Tai quan do",
+    "Rhee Taekwondo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Handball",
+   "aliases": [
+    "Team handball",
+    "Field handball",
+    "Olympic handball",
+    "European handball"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Softball",
+   "aliases": [
+    "Fastpitch softball",
+    "Slow-pitch softball",
+    "16-inch softball",
+    "Wheelchair softball",
+    "Modified-pitch softball"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Karate",
+   "aliases": [
+    "Karate-do",
+    "Okinawan karate",
+    "Okinawa-te",
+    "Japanese karate",
+    "Sport karate",
+    "Karatay"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Figure skating",
+   "aliases": [
+    "Singles skating",
+    "Free skating",
+    "Free skate"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ice hockey",
+   "aliases": [
+    "Hockey on ice"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dodgeball",
+   "aliases": [
+    "Völkerball",
+    "Prisonball"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "American football",
+   "aliases": [
+    "Gridiron football",
+    "US football",
+    "College football",
+    "Pro football",
+    "NFL football",
+    "High school football"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kayaking",
+   "aliases": [
+    "Kayak",
+    "Whitewater kayaking",
+    "River kayaking"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Skiing",
+   "aliases": [
+    "Ski",
+    "Snow skiing",
+    "Dry slope skiing",
+    "Indoor skiing",
+    "Skier"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snowboarding",
+   "aliases": [
+    "Snowboard",
+    "Boarding",
+    "Freestyle snowboarding",
+    "Alpine snowboarding"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ice skating",
+   "aliases": [
+    "Skating"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Curling",
+   "aliases": [
+    "Mixed doubles curling"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Squash",
+   "aliases": [
+    "Squash rackets",
+    "Squash racquets",
+    "Hardball squash",
+    "Doubles squash",
+    "Skwosh"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kung fu",
+   "aliases": [
+    "Gung fu",
+    "Shaolin kung fu",
+    "Shaolin",
+    "Chinese boxing",
+    "Gongfu",
+    "Chinese martial arts",
+    "Kuoshu",
+    "Guoshu",
+    "Quanfa",
+    "Chuan fa",
+    "Kempo kung fu",
+    "Kung fu wushu",
+    "Shaolin Temple boxing",
+    "Kung foo",
+    "Kong foo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Touch football",
+   "tier": 3
+  },
+  {
+   "answer": "Rugby sevens",
+   "tier": 3
+  },
+  {
+   "answer": "Oztag",
+   "tier": 3
+  },
+  {
+   "answer": "Mini golf",
+   "tier": 3
+  },
+  {
+   "answer": "Disc golf",
+   "tier": 3
+  },
+  {
+   "answer": "Harness racing",
+   "tier": 3
+  },
+  {
+   "answer": "Steeplechase",
+   "tier": 3
+  },
+  {
+   "answer": "V8 Supercars",
+   "tier": 3
+  },
+  {
+   "answer": "NASCAR",
+   "tier": 3
+  },
+  {
+   "answer": "IndyCar",
+   "tier": 3
+  },
+  {
+   "answer": "Rallying",
+   "tier": 3
+  },
+  {
+   "answer": "Drag racing",
+   "tier": 3
+  },
+  {
+   "answer": "Go-karting",
+   "tier": 3
+  },
+  {
+   "answer": "Speedway",
+   "tier": 3
+  },
+  {
+   "answer": "Drifting",
+   "tier": 3
+  },
+  {
+   "answer": "Motocross",
+   "tier": 3
+  },
+  {
+   "answer": "MotoGP",
+   "tier": 3
+  },
+  {
+   "answer": "Motorcycle racing",
+   "tier": 3
+  },
+  {
+   "answer": "Superbikes",
+   "tier": 3
+  },
+  {
+   "answer": "BMX",
+   "tier": 3
+  },
+  {
+   "answer": "Monster trucks",
+   "tier": 3
+  },
+  {
+   "answer": "Demolition derby",
+   "tier": 3
+  },
+  {
+   "answer": "Bocce",
+   "tier": 3
+  },
+  {
+   "answer": "Boules",
+   "tier": 3
+  },
+  {
+   "answer": "Pétanque",
+   "tier": 3
+  },
+  {
+   "answer": "Skittles",
+   "tier": 3
+  },
+  {
+   "answer": "Candlepin",
+   "tier": 3
+  },
+  {
+   "answer": "Duckpin",
+   "tier": 3
+  },
+  {
+   "answer": "Marathon",
+   "tier": 3
+  },
+  {
+   "answer": "Cross country",
+   "tier": 3
+  },
+  {
+   "answer": "Fun run",
+   "tier": 3
+  },
+  {
+   "answer": "Parkrun",
+   "tier": 3
+  },
+  {
+   "answer": "Ultramarathon",
+   "tier": 3
+  },
+  {
+   "answer": "Trail running",
+   "tier": 3
+  },
+  {
+   "answer": "Racewalking",
+   "tier": 3
+  },
+  {
+   "answer": "Hurdles",
+   "tier": 3
+  },
+  {
+   "answer": "Relay",
+   "tier": 3
+  },
+  {
+   "answer": "Long jump",
+   "tier": 3
+  },
+  {
+   "answer": "High jump",
+   "tier": 3
+  },
+  {
+   "answer": "Javelin",
+   "tier": 3
+  },
+  {
+   "answer": "Shot put",
+   "tier": 3
+  },
+  {
+   "answer": "Discus",
+   "tier": 3
+  },
+  {
+   "answer": "Pole vault",
+   "tier": 3
+  },
+  {
+   "answer": "Triple jump",
+   "tier": 3
+  },
+  {
+   "answer": "Hammer throw",
+   "tier": 3
+  },
+  {
+   "answer": "Decathlon",
+   "tier": 3
+  },
+  {
+   "answer": "Heptathlon",
+   "tier": 3
+  },
+  {
+   "answer": "Orienteering",
+   "tier": 3
+  },
+  {
+   "answer": "Rogaining",
+   "tier": 3
+  },
+  {
+   "answer": "Roller skating",
+   "tier": 3
+  },
+  {
+   "answer": "Rollerblading",
+   "tier": 3
+  },
+  {
+   "answer": "Inline skating",
+   "tier": 3
+  },
+  {
+   "answer": "Roller derby",
+   "tier": 3
+  },
+  {
+   "answer": "Scootering",
+   "tier": 3
+  },
+  {
+   "answer": "Chess",
+   "tier": 3
+  },
+  {
+   "answer": "Checkers",
+   "tier": 3
+  },
+  {
+   "answer": "Draughts",
+   "tier": 3
+  },
+  {
+   "answer": "Poker",
+   "tier": 3
+  },
+  {
+   "answer": "Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "Esports",
+   "tier": 3
+  },
+  {
+   "answer": "Gaming",
+   "tier": 3
+  },
+  {
+   "answer": "Video games",
+   "tier": 3
+  },
+  {
+   "answer": "Competitive gaming",
+   "tier": 3
+  },
+  {
+   "answer": "Backgammon",
+   "tier": 3
+  },
+  {
+   "answer": "Go",
+   "tier": 3
+  },
+  {
+   "answer": "Mahjong",
+   "tier": 3
+  },
+  {
+   "answer": "Scrabble",
+   "tier": 3
+  },
+  {
+   "answer": "Monopoly",
+   "tier": 3
+  },
+  {
+   "answer": "Rubik's cube",
+   "tier": 3
+  },
+  {
+   "answer": "Speedcubing",
+   "tier": 3
+  },
+  {
+   "answer": "Cheerleading",
+   "tier": 3
+  },
+  {
+   "answer": "Dance",
+   "tier": 3
+  },
+  {
+   "answer": "Dancing",
+   "tier": 3
+  },
+  {
+   "answer": "Ballet",
+   "tier": 3
+  },
+  {
+   "answer": "Dancesport",
+   "tier": 3
+  },
+  {
+   "answer": "Ballroom dancing",
+   "tier": 3
+  },
+  {
+   "answer": "Breakdancing",
+   "tier": 3
+  },
+  {
+   "answer": "Breaking",
+   "tier": 3
+  },
+  {
+   "answer": "Calisthenics",
+   "tier": 3
+  },
+  {
+   "answer": "Aerobics",
+   "tier": 3
+  },
+  {
+   "answer": "Pole dancing",
+   "tier": 3
+  },
+  {
+   "answer": "Pole",
+   "tier": 3
+  },
+  {
+   "answer": "Zumba",
+   "tier": 3
+  },
+  {
+   "answer": "Baton twirling",
+   "tier": 3
+  },
+  {
+   "answer": "Marching",
+   "tier": 3
+  },
+  {
+   "answer": "Pro wrestling",
+   "tier": 3
+  },
+  {
+   "answer": "Sumo",
+   "tier": 3
+  },
+  {
+   "answer": "Arm wrestling",
+   "tier": 3
+  },
+  {
+   "answer": "Ultimate frisbee",
+   "aliases": [
+    "Ultimate",
+    "Frisbee",
+    "Ultimate disc"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lacrosse",
+   "aliases": [
+    "Lax",
+    "Lacrosse sixes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Polo",
+   "tier": 3
+  },
+  {
+   "answer": "Polocrosse",
+   "tier": 3
+  },
+  {
+   "answer": "Horse riding",
+   "tier": 3
+  },
+  {
+   "answer": "Equestrian",
+   "tier": 3
+  },
+  {
+   "answer": "Dressage",
+   "tier": 3
+  },
+  {
+   "answer": "Showjumping",
+   "tier": 3
+  },
+  {
+   "answer": "Eventing",
+   "tier": 3
+  },
+  {
+   "answer": "Rodeo",
+   "tier": 3
+  },
+  {
+   "answer": "Bull riding",
+   "tier": 3
+  },
+  {
+   "answer": "Campdrafting",
+   "tier": 3
+  },
+  {
+   "answer": "Gymkhana",
+   "tier": 3
+  },
+  {
+   "answer": "Pony club",
+   "tier": 3
+  },
+  {
+   "answer": "Barrel racing",
+   "tier": 3
+  },
+  {
+   "answer": "Vaulting",
+   "tier": 3
+  },
+  {
+   "answer": "Endurance riding",
+   "tier": 3
+  },
+  {
+   "answer": "Riding",
+   "tier": 3
+  },
+  {
+   "answer": "Rock climbing",
+   "tier": 3
+  },
+  {
+   "answer": "Climbing",
+   "tier": 3
+  },
+  {
+   "answer": "Bouldering",
+   "tier": 3
+  },
+  {
+   "answer": "Mountaineering",
+   "tier": 3
+  },
+  {
+   "answer": "Abseiling",
+   "tier": 3
+  },
+  {
+   "answer": "Sport climbing",
+   "tier": 3
+  },
+  {
+   "answer": "Mountain climbing",
+   "tier": 3
+  },
+  {
+   "answer": "Ice climbing",
+   "tier": 3
+  },
+  {
+   "answer": "Canyoning",
+   "tier": 3
+  },
+  {
+   "answer": "Caving",
+   "tier": 3
+  },
+  {
+   "answer": "Hiking",
+   "tier": 3
+  },
+  {
+   "answer": "Bushwalking",
+   "tier": 3
+  },
+  {
+   "answer": "Parkour",
+   "tier": 3
+  },
+  {
+   "answer": "Free running",
+   "tier": 3
+  },
+  {
+   "answer": "Ninja Warrior",
+   "tier": 3
+  },
+  {
+   "answer": "Obstacle racing",
+   "tier": 3
+  },
+  {
+   "answer": "Tough Mudder",
+   "tier": 3
+  },
+  {
+   "answer": "Trampolining",
+   "tier": 3
+  },
+  {
+   "answer": "Rhythmic gymnastics",
+   "tier": 3
+  },
+  {
+   "answer": "Tumbling",
+   "tier": 3
+  },
+  {
+   "answer": "Acrobatics",
+   "tier": 3
+  },
+  {
+   "answer": "Weightlifting",
+   "tier": 3
+  },
+  {
+   "answer": "Powerlifting",
+   "tier": 3
+  },
+  {
+   "answer": "Bodybuilding",
+   "tier": 3
+  },
+  {
+   "answer": "CrossFit",
+   "tier": 3
+  },
+  {
+   "answer": "Strongman",
+   "tier": 3
+  },
+  {
+   "answer": "Tug of war",
+   "tier": 3
+  },
+  {
+   "answer": "Caber toss",
+   "tier": 3
+  },
+  {
+   "answer": "Highland games",
+   "tier": 3
+  },
+  {
+   "answer": "Woodchopping",
+   "tier": 3
+  },
+  {
+   "answer": "Axe throwing",
+   "tier": 3
+  },
+  {
+   "answer": "Lumberjack",
+   "tier": 3
+  },
+  {
+   "answer": "Archery",
+   "tier": 3
+  },
+  {
+   "answer": "Shooting",
+   "tier": 3
+  },
+  {
+   "answer": "Clay pigeon shooting",
+   "tier": 3
+  },
+  {
+   "answer": "Target shooting",
+   "tier": 3
+  },
+  {
+   "answer": "Skeet",
+   "tier": 3
+  },
+  {
+   "answer": "Trap shooting",
+   "tier": 3
+  },
+  {
+   "answer": "Hunting",
+   "tier": 3
+  },
+  {
+   "answer": "Fishing",
+   "tier": 3
+  },
+  {
+   "answer": "Angling",
+   "tier": 3
+  },
+  {
+   "answer": "Fly fishing",
+   "tier": 3
+  },
+  {
+   "answer": "Paintball",
+   "tier": 3
+  },
+  {
+   "answer": "Laser tag",
+   "tier": 3
+  },
+  {
+   "answer": "Airsoft",
+   "tier": 3
+  },
+  {
+   "answer": "Fencing",
+   "tier": 3
+  },
+  {
+   "answer": "Jousting",
+   "tier": 3
+  },
+  {
+   "answer": "Falconry",
+   "tier": 3
+  },
+  {
+   "answer": "Knife throwing",
+   "tier": 3
+  },
+  {
+   "answer": "Greyhound racing",
+   "tier": 3
+  },
+  {
+   "answer": "Dog racing",
+   "tier": 3
+  },
+  {
+   "answer": "Pigeon racing",
+   "tier": 3
+  },
+  {
+   "answer": "Camel racing",
+   "tier": 3
+  },
+  {
+   "answer": "Sheepdog trials",
+   "tier": 3
+  },
+  {
+   "answer": "Dog agility",
+   "tier": 3
+  },
+  {
+   "answer": "Dog show",
+   "tier": 3
+  },
+  {
+   "answer": "Sled dog racing",
+   "tier": 3
+  },
+  {
+   "answer": "Cockfighting",
+   "tier": 3
+  },
+  {
+   "answer": "Bullfighting",
+   "tier": 3
+  },
+  {
+   "answer": "Cane toad racing",
+   "tier": 3
+  },
+  {
+   "answer": "Crab racing",
+   "tier": 3
+  },
+  {
+   "answer": "Snail racing",
+   "tier": 3
+  },
+  {
+   "answer": "Ferret legging",
+   "tier": 3
+  },
+  {
+   "answer": "Triathlon",
+   "tier": 3
+  },
+  {
+   "answer": "Ironman",
+   "tier": 3
+  },
+  {
+   "answer": "Duathlon",
+   "tier": 3
+  },
+  {
+   "answer": "Aquathlon",
+   "tier": 3
+  },
+  {
+   "answer": "Modern pentathlon",
+   "tier": 3
+  },
+  {
+   "answer": "Pentathlon",
+   "tier": 3
+  },
+  {
+   "answer": "Adventure racing",
+   "tier": 3
+  },
+  {
+   "answer": "Surf lifesaving",
+   "tier": 3
+  },
+  {
+   "answer": "Nippers",
+   "tier": 3
+  },
+  {
+   "answer": "Ironman surf",
+   "tier": 3
+  },
+  {
+   "answer": "Mountain biking",
+   "tier": 3
+  },
+  {
+   "answer": "BMX racing",
+   "tier": 3
+  },
+  {
+   "answer": "Cyclocross",
+   "tier": 3
+  },
+  {
+   "answer": "Unicycling",
+   "tier": 3
+  },
+  {
+   "answer": "Hang gliding",
+   "tier": 3
+  },
+  {
+   "answer": "Skydiving",
+   "tier": 3
+  },
+  {
+   "answer": "Parachuting",
+   "tier": 3
+  },
+  {
+   "answer": "Paragliding",
+   "tier": 3
+  },
+  {
+   "answer": "Gliding",
+   "tier": 3
+  },
+  {
+   "answer": "Bungee jumping",
+   "tier": 3
+  },
+  {
+   "answer": "Base jumping",
+   "tier": 3
+  },
+  {
+   "answer": "Wingsuit flying",
+   "tier": 3
+  },
+  {
+   "answer": "Air racing",
+   "tier": 3
+  },
+  {
+   "answer": "Ballooning",
+   "tier": 3
+  },
+  {
+   "answer": "Hot air ballooning",
+   "tier": 3
+  },
+  {
+   "answer": "Drone racing",
+   "tier": 3
+  },
+  {
+   "answer": "Kite flying",
+   "tier": 3
+  },
+  {
+   "answer": "Aerobatics",
+   "tier": 3
+  },
+  {
+   "answer": "Gaelic football",
+   "tier": 3
+  },
+  {
+   "answer": "Hurling",
+   "tier": 3
+  },
+  {
+   "answer": "Camogie",
+   "tier": 3
+  },
+  {
+   "answer": "Shinty",
+   "tier": 3
+  },
+  {
+   "answer": "Kabaddi",
+   "tier": 3
+  },
+  {
+   "answer": "Sepak takraw",
+   "tier": 3
+  },
+  {
+   "answer": "Pelota",
+   "tier": 3
+  },
+  {
+   "answer": "Jai alai",
+   "tier": 3
+  },
+  {
+   "answer": "Kho kho",
+   "tier": 3
+  },
+  {
+   "answer": "Buzkashi",
+   "tier": 3
+  },
+  {
+   "answer": "Pesäpallo",
+   "tier": 3
+  },
+  {
+   "answer": "Bandy",
+   "tier": 3
+  },
+  {
+   "answer": "Korfball",
+   "tier": 3
+  },
+  {
+   "answer": "Rounders",
+   "tier": 3
+  },
+  {
+   "answer": "British bulldog",
+   "tier": 3
+  },
+  {
+   "answer": "Capture the flag",
+   "tier": 3
+  },
+  {
+   "answer": "Tag",
+   "tier": 3
+  },
+  {
+   "answer": "Tip",
+   "tier": 3
+  },
+  {
+   "answer": "Hide and seek",
+   "tier": 3
+  },
+  {
+   "answer": "Hopscotch",
+   "tier": 3
+  },
+  {
+   "answer": "Marbles",
+   "tier": 3
+  },
+  {
+   "answer": "Conkers",
+   "tier": 3
+  },
+  {
+   "answer": "Elastics",
+   "tier": 3
+  },
+  {
+   "answer": "Skipping",
+   "tier": 3
+  },
+  {
+   "answer": "Jump rope",
+   "tier": 3
+  },
+  {
+   "answer": "Double Dutch",
+   "tier": 3
+  },
+  {
+   "answer": "Hula hooping",
+   "tier": 3
+  },
+  {
+   "answer": "Sack race",
+   "tier": 3
+  },
+  {
+   "answer": "Egg and spoon race",
+   "tier": 3
+  },
+  {
+   "answer": "Three-legged race",
+   "tier": 3
+  },
+  {
+   "answer": "Wheelbarrow race",
+   "tier": 3
+  },
+  {
+   "answer": "Quidditch",
+   "tier": 3
+  },
+  {
+   "answer": "Quadball",
+   "tier": 3
+  },
+  {
+   "answer": "Chess boxing",
+   "tier": 3
+  },
+  {
+   "answer": "Cheese rolling",
+   "tier": 3
+  },
+  {
+   "answer": "Wife carrying",
+   "tier": 3
+  },
+  {
+   "answer": "Bog snorkelling",
+   "tier": 3
+  },
+  {
+   "answer": "Toe wrestling",
+   "tier": 3
+  },
+  {
+   "answer": "Extreme ironing",
+   "tier": 3
+  },
+  {
+   "answer": "Competitive eating",
+   "tier": 3
+  },
+  {
+   "answer": "Thong throwing",
+   "tier": 3
+  },
+  {
+   "answer": "Tuna tossing",
+   "tier": 3
+  },
+  {
+   "answer": "Dwarf tossing",
+   "tier": 3
+  },
+  {
+   "answer": "Gumboot throwing",
+   "tier": 3
+  },
+  {
+   "answer": "Welly wanging",
+   "tier": 3
+  },
+  {
+   "answer": "Cow pat throwing",
+   "tier": 3
+  },
+  {
+   "answer": "Sheep shearing",
+   "tier": 3
+  },
+  {
+   "answer": "Shearing",
+   "tier": 3
+  },
+  {
+   "answer": "Egg throwing",
+   "tier": 3
+  },
+  {
+   "answer": "Shin kicking",
+   "tier": 3
+  },
+  {
+   "answer": "Pillow fighting",
+   "tier": 3
+  },
+  {
+   "answer": "Tiddlywinks",
+   "tier": 3
+  },
+  {
+   "answer": "Rock paper scissors",
+   "tier": 3
+  },
+  {
+   "answer": "Thumb war",
+   "tier": 3
+  },
+  {
+   "answer": "Yoga",
+   "tier": 3
+  },
+  {
+   "answer": "Pilates",
+   "tier": 3
+  },
+  {
+   "answer": "Tai chi",
+   "tier": 3
+  },
+  {
+   "answer": "Swimming carnival",
+   "tier": 3
+  },
+  {
+   "answer": "Sports day",
+   "tier": 3
+  },
+  {
+   "answer": "Beach volleyball",
+   "aliases": [
+    "Beach volley"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Trampoline",
+   "tier": 3
+  },
+  {
+   "answer": "Artistic swimming",
+   "aliases": [
+    "Synchronised swimming",
+    "Synchronized swimming",
+    "Synchro",
+    "Water ballet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "3x3 basketball",
+   "aliases": [
+    "3x3",
+    "Three-on-three basketball",
+    "Three-by-three basketball"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pickleball",
+   "tier": 3
+  },
+  {
+   "answer": "Racquetball",
+   "aliases": [
+    "Racketball",
+    "Squash 57"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "GAA football",
+   "tier": 3
+  },
+  {
+   "answer": "Ladies' Gaelic football",
+   "tier": 3
+  },
+  {
+   "answer": "Gaelic",
+   "tier": 3
+  },
+  {
+   "answer": "Ladies' football",
+   "tier": 3
+  },
+  {
+   "answer": "Kickball",
+   "aliases": [
+    "Soccer baseball",
+    "Kikball",
+    "Kicball"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Flag football",
+   "tier": 3
+  },
+  {
+   "answer": "Wheelchair basketball",
+   "tier": 3
+  },
+  {
+   "answer": "Table football",
+   "aliases": [
+    "Foosball",
+    "Table-top football",
+    "Fussball"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Canadian football",
+   "tier": 3
+  },
+  {
+   "answer": "Five-a-side football",
+   "aliases": [
+    "Small-sided football",
+    "6-a-side football",
+    "7-a-side football"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Walking football",
+   "tier": 3
+  },
+  {
+   "answer": "Indoor football",
+   "tier": 3
+  },
+  {
+   "answer": "Beach football",
+   "tier": 3
+  },
+  {
+   "answer": "Wiffle ball",
+   "aliases": [
+    "Whiffle ball"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stickball",
+   "tier": 3
+  },
+  {
+   "answer": "Tetherball",
+   "tier": 3
+  },
+  {
+   "answer": "Paddleball",
+   "tier": 3
+  },
+  {
+   "answer": "Goalball",
+   "aliases": [
+    "Golball",
+    "Golaball"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Floorball",
+   "tier": 3
+  },
+  {
+   "answer": "Broomball",
+   "tier": 3
+  },
+  {
+   "answer": "Spikeball",
+   "tier": 3
+  },
+  {
+   "answer": "Sitting volleyball",
+   "aliases": [
+    "Seated volleyball"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Beach handball",
+   "tier": 3
+  },
+  {
+   "answer": "Streetball",
+   "aliases": [
+    "Street basketball"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bocce ball",
+   "aliases": [
+    "Bocci ball"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Swingball",
+   "aliases": [
+    "Totem tennis",
+    "Totem pole tennis",
+    "Tether tennis",
+    "Zim zam",
+    "Zimm zamm"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Windsurfing",
+   "aliases": [
+    "Boardsailing",
+    "Sailboarding",
+    "Windfoiling",
+    "Wave sailing",
+    "Windsurf"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kitesurfing",
+   "aliases": [
+    "Kiteboarding",
+    "Kite foiling",
+    "Kiting",
+    "Kitesurf",
+    "Kiteboard"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Water skiing",
+   "aliases": [
+    "Slalom waterskiing",
+    "Trick skiing",
+    "Water ski",
+    "Water ski jumping",
+    "Slalom",
+    "Special slalom",
+    "Slalom skiing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rafting",
+   "aliases": [
+    "White-water rafting",
+    "River rafting"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Scuba diving",
+   "aliases": [
+    "Scuba",
+    "Sub-aqua",
+    "Sub aqua diving",
+    "Drift diving",
+    "Deep-sea diving",
+    "Sport diving",
+    "Recreational diving"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Paddleboarding",
+   "aliases": [
+    "Stand-up paddleboarding",
+    "SUP",
+    "Stand-up paddle",
+    "Stand-up paddling",
+    "Paddleboard racing",
+    "Board paddling",
+    "SUP yoga"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bodyboarding",
+   "aliases": [
+    "Boogie boarding",
+    "Bodyboard"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wakeboarding",
+   "aliases": [
+    "Cable wakeboarding",
+    "Skurfing",
+    "Wakeboard"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jet skiing",
+   "aliases": [
+    "Jet ski",
+    "Jet ski racing",
+    "Personal watercraft racing",
+    "Aquabike",
+    "Aquabike racing",
+    "Waverunning"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Parasailing",
+   "aliases": [
+    "Parascending",
+    "Parakiting",
+    "Parasail"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Snorkelling",
+   "aliases": [
+    "Snorkeling",
+    "Snorkel",
+    "Skin diving"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Freediving",
+   "aliases": [
+    "Apnoea",
+    "Apnea",
+    "Breath-hold diving",
+    "Freedive"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cliff diving",
+   "tier": 3
+  },
+  {
+   "answer": "Open water swimming",
+   "aliases": [
+    "Marathon swimming",
+    "Long-distance swimming",
+    "Ocean swimming",
+    "Endurance swimming",
+    "Open water"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wild swimming",
+   "aliases": [
+    "Outdoor swimming",
+    "Sea swimming",
+    "River swimming",
+    "Lake swimming"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dragon boat racing",
+   "aliases": [
+    "Dragon boating",
+    "Dragon boat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Powerboat racing",
+   "aliases": [
+    "Powerboating",
+    "Motorboat racing",
+    "Speedboat racing",
+    "F1 powerboat",
+    "Formula 1 powerboat",
+    "Offshore powerboat racing",
+    "Electric boat racing",
+    "Motorboating",
+    "Powerboat",
+    "Motorboat",
+    "Water motorsports"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coasteering",
+   "tier": 3
+  },
+  {
+   "answer": "Spearfishing",
+   "aliases": [
+    "Underwater fishing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lifesaving",
+   "aliases": [
+    "Lifesaving sport",
+    "Pool lifesaving",
+    "Lifeguarding",
+    "Surf swimming",
+    "Surf ironman"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Underwater hockey",
+   "aliases": [
+    "Octopush",
+    "UWH"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sea kayaking",
+   "aliases": [
+    "Sea kayak"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Canoe polo",
+   "aliases": [
+    "Kayak polo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Outrigger canoeing",
+   "aliases": [
+    "Outrigger canoe racing",
+    "Outrigger",
+    "Va'a",
+    "Waka ama"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Punting",
+   "aliases": [
+    "Punt racing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kneeboarding",
+   "aliases": [
+    "Kneeboard"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Skimboarding",
+   "tier": 3
+  },
+  {
+   "answer": "Bodysurfing",
+   "tier": 3
+  },
+  {
+   "answer": "Big wave surfing",
+   "tier": 3
+  },
+  {
+   "answer": "Wingfoiling",
+   "aliases": [
+    "Winging",
+    "Wing foil",
+    "Wing surfing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wakesurfing",
+   "tier": 3
+  },
+  {
+   "answer": "Tubing",
+   "aliases": [
+    "Water tubing",
+    "River tubing",
+    "Towable tubing",
+    "Inner tubing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sea fishing",
+   "aliases": [
+    "Sea angling",
+    "Deep-sea fishing",
+    "Big-game fishing",
+    "Surfcasting",
+    "Surf fishing",
+    "Rock fishing",
+    "Beach fishing",
+    "Shore fishing",
+    "Boat fishing",
+    "Marlin fishing",
+    "Tuna fishing",
+    "Saltwater fishing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cliff jumping",
+   "aliases": [
+    "Tombstoning",
+    "Bridge jumping",
+    "Pier jumping"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gorge walking",
+   "aliases": [
+    "Ghyll scrambling",
+    "Gorge scrambling",
+    "River trekking"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cave diving",
+   "aliases": [
+    "Cavern diving",
+    "Cenote diving"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ice swimming",
+   "aliases": [
+    "Winter swimming",
+    "Cold water swimming",
+    "Cold water dipping",
+    "Sea dipping",
+    "Ice mile",
+    "Polar plunge",
+    "Polar bear swim",
+    "Polar bear plunge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Channel swimming",
+   "aliases": [
+    "Swimming the Channel",
+    "English Channel swimming"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Offshore sailing",
+   "aliases": [
+    "Ocean racing",
+    "Ocean sailing",
+    "Round-the-world sailing",
+    "Offshore yacht racing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Catamaran sailing",
+   "aliases": [
+    "Catamaran racing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Boating",
+   "aliases": [
+    "Boat racing",
+    "Narrowboating",
+    "Canal boating"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Speed skating",
+   "aliases": [
+    "Long track speed skating",
+    "Long track",
+    "Ice speed skating"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bobsleigh",
+   "aliases": [
+    "Bobsled",
+    "Bobsledding",
+    "Bobsleighing",
+    "Bob",
+    "Two-man bobsleigh",
+    "Four-man bobsleigh",
+    "Monobob"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Luge",
+   "aliases": [
+    "Luging"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Skeleton",
+   "aliases": [
+    "Skeleton racing",
+    "Skeleton sled"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ski jumping",
+   "aliases": [
+    "Ski jump"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cross-country skiing",
+   "aliases": [
+    "XC skiing",
+    "Langlauf",
+    "Skate skiing",
+    "Classic skiing",
+    "Ski skating",
+    "Skiathlon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Biathlon",
+   "aliases": [
+    "Winter biathlon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alpine skiing",
+   "aliases": [
+    "Downhill skiing",
+    "Ski racing",
+    "Alpine ski racing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sledging",
+   "aliases": [
+    "Sledding",
+    "Sledge",
+    "Sled",
+    "Sledge racing",
+    "Sled racing",
+    "Sleighing",
+    "Sleigh riding",
+    "Sleigh"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Downhill",
+   "aliases": [
+    "Downhill racing",
+    "Downhill ski racing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Giant slalom",
+   "aliases": [
+    "GS"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Super-G",
+   "aliases": [
+    "Super giant slalom"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Freestyle skiing",
+   "aliases": [
+    "Freeskiing",
+    "Freestyle ski"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Moguls",
+   "aliases": [
+    "Mogul skiing",
+    "Dual moguls"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ski cross",
+   "aliases": [
+    "Skier cross"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Snowboard cross",
+   "aliases": [
+    "Boardercross",
+    "SBX"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Halfpipe",
+   "aliases": [
+    "Ski halfpipe",
+    "Snowboard halfpipe",
+    "Superpipe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nordic combined",
+   "tier": 3
+  },
+  {
+   "answer": "Short track speed skating",
+   "aliases": [
+    "Short track",
+    "Short track skating"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ice dancing",
+   "aliases": [
+    "Ice dance"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tobogganing",
+   "aliases": [
+    "Toboggan",
+    "Toboggan racing",
+    "Cresta Run",
+    "Cresta"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dog sledding",
+   "aliases": [
+    "Dog sled racing",
+    "Mushing",
+    "Husky sledding",
+    "Dog sled"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Para ice hockey",
+   "aliases": [
+    "Sledge hockey",
+    "Sled hockey",
+    "Ice sledge hockey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Slopestyle",
+   "aliases": [
+    "Ski slopestyle",
+    "Snowboard slopestyle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Big air",
+   "aliases": [
+    "Ski big air",
+    "Snowboard big air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aerials",
+   "aliases": [
+    "Aerial skiing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alpine combined",
+   "aliases": [
+    "Combined",
+    "Super combined",
+    "Team combined",
+    "Alpine super combined"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pairs skating",
+   "aliases": [
+    "Pair skating",
+    "Pairs figure skating",
+    "Pairs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wheelchair curling",
+   "tier": 3
+  },
+  {
+   "answer": "Para alpine skiing",
+   "aliases": [
+    "Sit-skiing",
+    "Paralympic skiing",
+    "Adaptive skiing",
+    "Blind skiing",
+    "Para skiing",
+    "Sit-ski"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Telemark skiing",
+   "aliases": [
+    "Telemark",
+    "Telemarking"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Freeride skiing",
+   "aliases": [
+    "Freeriding",
+    "Off-piste skiing",
+    "Freeride",
+    "Off-piste"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ski touring",
+   "aliases": [
+    "Backcountry skiing",
+    "Randonnée",
+    "Alpine touring",
+    "Skinning"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ski mountaineering",
+   "aliases": [
+    "Skimo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Heli-skiing",
+   "aliases": [
+    "Helicopter skiing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nordic skiing",
+   "tier": 3
+  },
+  {
+   "answer": "Snowshoeing",
+   "aliases": [
+    "Snowshoe running",
+    "Snowshoe racing",
+    "Snowshoe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Snowmobiling",
+   "aliases": [
+    "Snowmobile racing",
+    "Snocross",
+    "Snowcross",
+    "Skidooing",
+    "Snowmobile",
+    "Skidoo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ice fishing",
+   "tier": 3
+  },
+  {
+   "answer": "Ice yachting",
+   "aliases": [
+    "Iceboating",
+    "Ice sailing",
+    "Ice yacht racing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Padel",
+   "aliases": [
+    "Padel tennis",
+    "Paddle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Beach tennis",
+   "tier": 3
+  },
+  {
+   "answer": "Jujutsu",
+   "aliases": [
+    "Jiu-jitsu",
+    "Ju-jitsu",
+    "Japanese jujutsu",
+    "Yawara",
+    "Japanese jiu-jitsu",
+    "Traditional jujutsu",
+    "Jitsu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brazilian jiu-jitsu",
+   "aliases": [
+    "BJJ",
+    "Brazilian jujitsu",
+    "Gracie jiu-jitsu",
+    "Brazilian jujutsu",
+    "Gracie jujitsu",
+    "Gracie",
+    "No-gi jiu-jitsu",
+    "No-gi",
+    "Sport jiu-jitsu",
+    "Jits",
+    "Jitz"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kickboxing",
+   "aliases": [
+    "Dutch kickboxing",
+    "American kickboxing",
+    "Japanese kickboxing",
+    "Full contact karate",
+    "Full contact",
+    "K-1",
+    "K1 kickboxing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Muay Thai",
+   "aliases": [
+    "Thai boxing",
+    "Muay",
+    "Thai kickboxing",
+    "Muay Thai boxing",
+    "Thai box",
+    "Muay ty",
+    "Moy tai",
+    "Moy thai",
+    "Mai tai",
+    "Mui tai",
+    "Mui thai",
+    "Muay tie",
+    "Mu thai",
+    "Moi thai",
+    "Muy tai"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aikido",
+   "aliases": [
+    "Aikikai",
+    "Yoshinkan",
+    "Yoshinkan aikido",
+    "Tomiki aikido",
+    "Shodokan aikido",
+    "Ki aikido",
+    "Ikido"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Krav Maga",
+   "aliases": [
+    "Krav"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mixed martial arts",
+   "aliases": [
+    "MMA",
+    "Cage fighting",
+    "Vale tudo",
+    "UFC",
+    "Ultimate fighting",
+    "Mixed martial art",
+    "Mixed fighting",
+    "Pancrase",
+    "MMA fighting",
+    "Cage fight"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Capoeira",
+   "aliases": [
+    "Capoeira Angola",
+    "Capoeira Regional",
+    "Capoeira Contemporânea",
+    "Capwera",
+    "Kapoera",
+    "Capuera",
+    "Cappuera",
+    "Kapuera"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kendo",
+   "aliases": [
+    "Japanese fencing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wing Chun",
+   "aliases": [
+    "Wing Tsun",
+    "Ving Tsun",
+    "Wing Chun kung fu",
+    "Wing Chun Kuen",
+    "Weng Chun",
+    "Yongchun",
+    "Wing Chung"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ninjutsu",
+   "aliases": [
+    "Ninjitsu",
+    "Taijutsu",
+    "Bujinkan",
+    "Ninpo",
+    "Ninjutsu Bujinkan",
+    "Genbukan",
+    "Jinenkan",
+    "To-Shin Do"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jeet Kune Do",
+   "aliases": [
+    "JKD",
+    "Jun Fan",
+    "Jun Fan Gung Fu",
+    "Jeet Kun Do",
+    "Jeet Kwon Do",
+    "Bruce Lee's Jeet Kune Do"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wushu",
+   "aliases": [
+    "Modern wushu",
+    "Wushu taolu",
+    "Taolu",
+    "Sport wushu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tang Soo Do",
+   "aliases": [
+    "Tangsudo",
+    "Moo Duk Kwan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Croquet",
+   "tier": 4
+  },
+  {
+   "answer": "Basque pelota",
+   "aliases": [
+    "Cesta punta",
+    "Pelota vasca",
+    "Pala",
+    "Paleta",
+    "Xare",
+    "Fronton",
+    "Pala corta",
+    "Paleta fronton"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Arena football",
+   "tier": 4
+  },
+  {
+   "answer": "International rules football",
+   "tier": 4
+  },
+  {
+   "answer": "Street football",
+   "tier": 4
+  },
+  {
+   "answer": "Freestyle football",
+   "tier": 4
+  },
+  {
+   "answer": "Blind football",
+   "tier": 4
+  },
+  {
+   "answer": "Bubble football",
+   "aliases": [
+    "Bubble ball",
+    "Zorb football"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pinball",
+   "aliases": [
+    "Competitive pinball"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gaga ball",
+   "aliases": [
+    "Gaga ball pit"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Punchball",
+   "aliases": [
+    "Puchball",
+    "Punhball"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Stoolball",
+   "tier": 4
+  },
+  {
+   "answer": "Baseball5",
+   "aliases": [
+    "Baseball five"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Finnish baseball",
+   "tier": 4
+  },
+  {
+   "answer": "American handball",
+   "aliases": [
+    "Wall handball",
+    "One-wall handball",
+    "Wallball"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gaelic handball",
+   "aliases": [
+    "Irish handball"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Snow volleyball",
+   "tier": 4
+  },
+  {
+   "answer": "Wallyball",
+   "tier": 4
+  },
+  {
+   "answer": "Slamball",
+   "tier": 4
+  },
+  {
+   "answer": "Walking netball",
+   "tier": 4
+  },
+  {
+   "answer": "Ball hockey",
+   "tier": 4
+  },
+  {
+   "answer": "Fistball",
+   "aliases": [
+    "Faustball"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tchoukball",
+   "tier": 4
+  },
+  {
+   "answer": "Teqball",
+   "tier": 4
+  },
+  {
+   "answer": "Kin-Ball",
+   "aliases": [
+    "Omnikin ball"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Murderball",
+   "tier": 4
+  },
+  {
+   "answer": "Horseball",
+   "tier": 4
+  },
+  {
+   "answer": "Finswimming",
+   "aliases": [
+    "Monofin swimming"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Underwater rugby",
+   "aliases": [
+    "UWR"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Swimrun",
+   "tier": 4
+  },
+  {
+   "answer": "Barefoot skiing",
+   "aliases": [
+    "Barefoot waterskiing",
+    "Barefooting"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tow-in surfing",
+   "aliases": [
+    "Tow surfing"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Foiling",
+   "aliases": [
+    "Hydrofoiling",
+    "Foil surfing",
+    "Foilboarding",
+    "Surf foiling",
+    "Hydrofoil surfing",
+    "Pumpfoiling",
+    "Hydrofoil"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Flyboarding",
+   "aliases": [
+    "Flyboard",
+    "Water jetpacking",
+    "Jetpacking",
+    "Jetpack"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Wakeskating",
+   "tier": 4
+  },
+  {
+   "answer": "Banana boating",
+   "aliases": [
+    "Banana boat",
+    "Banana boat riding"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "River surfing",
+   "aliases": [
+    "Standing wave surfing"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Surf skiing",
+   "aliases": [
+    "Surfski",
+    "Surfski paddling",
+    "Canoe ocean racing",
+    "Ocean ski racing"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Freestyle kayaking",
+   "aliases": [
+    "Playboating",
+    "Rodeo kayaking",
+    "Canoe freestyle",
+    "Freestyle canoeing"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Canoe marathon",
+   "aliases": [
+    "Marathon canoeing",
+    "Marathon kayaking"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Coastal rowing",
+   "aliases": [
+    "Beach sprint rowing"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ocean rowing",
+   "tier": 4
+  },
+  {
+   "answer": "Gig racing",
+   "aliases": [
+    "Pilot gig racing",
+    "Gig rowing",
+    "Cornish pilot gig racing"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Raft racing",
+   "tier": 4
+  },
+  {
+   "answer": "Packrafting",
+   "tier": 4
+  },
+  {
+   "answer": "Hydrospeed",
+   "aliases": [
+    "Riverboarding",
+    "White-water sledging",
+    "Body rafting"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Match racing",
+   "tier": 4
+  },
+  {
+   "answer": "Hydroplane racing",
+   "aliases": [
+    "Hydroplane",
+    "Unlimited hydroplane racing",
+    "Hydroplaning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kayak fishing",
+   "tier": 4
+  },
+  {
+   "answer": "Wreck diving",
+   "tier": 4
+  },
+  {
+   "answer": "Water jousting",
+   "aliases": [
+    "Nautical jousting",
+    "Joute nautique",
+    "Boat jousting"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Log rolling",
+   "aliases": [
+    "Birling"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Water aerobics",
+   "aliases": [
+    "Aqua aerobics",
+    "Aquafit",
+    "Aqua fitness",
+    "Aqua Zumba",
+    "Aquarobics"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Para swimming",
+   "aliases": [
+    "Paralympic swimming"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Wildwater canoeing",
+   "aliases": [
+    "Wildwater racing",
+    "Downriver racing",
+    "Wildwater kayaking"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Stone skimming",
+   "aliases": [
+    "Stone skipping",
+    "Skimming stones",
+    "Rock skipping",
+    "Ducks and drakes",
+    "Skimming"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Indoor surfing",
+   "aliases": [
+    "Flowriding",
+    "Flowboarding"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Snake boat racing",
+   "aliases": [
+    "Snake boat race",
+    "Vallam kali"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Parallel slalom",
+   "aliases": [
+    "Parallel giant slalom",
+    "PGS"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ringette",
+   "tier": 4
+  },
+  {
+   "answer": "Pond hockey",
+   "aliases": [
+    "Shinny"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ice stock sport",
+   "aliases": [
+    "Ice stock",
+    "Eisstockschießen",
+    "Eisstock",
+    "Bavarian curling",
+    "Stock sport"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Synchronised skating",
+   "aliases": [
+    "Synchronized skating",
+    "Precision skating"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Marathon skating",
+   "aliases": [
+    "Elfstedentocht",
+    "Natural ice skating",
+    "Long-distance skating"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ice cross downhill",
+   "aliases": [
+    "Crashed Ice",
+    "Red Bull Crashed Ice",
+    "Ice cross"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Speed skiing",
+   "aliases": [
+    "Flying kilometre"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ski flying",
+   "tier": 4
+  },
+  {
+   "answer": "Ski ballet",
+   "aliases": [
+    "Acroski",
+    "Ski acro",
+    "Acro skiing"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Snowkiting",
+   "aliases": [
+    "Kite skiing",
+    "Ski kiting",
+    "Snowkite"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Snow tubing",
+   "aliases": [
+    "Snow rafting"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Splitboarding",
+   "tier": 4
+  },
+  {
+   "answer": "Mono-skiing",
+   "aliases": [
+    "Monoski"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Para Nordic skiing",
+   "aliases": [
+    "Para cross-country skiing",
+    "Paralympic cross-country skiing"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Para snowboard",
+   "aliases": [
+    "Para snowboarding",
+    "Adaptive snowboarding"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ice speedway",
+   "aliases": [
+    "Ice speedway racing",
+    "Ice motorcycle racing",
+    "Speedway on ice"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ice racing",
+   "aliases": [
+    "Ice driving",
+    "Ice car racing",
+    "Ice karting"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Snow polo",
+   "tier": 4
+  },
+  {
+   "answer": "Yukigassen",
+   "aliases": [
+    "Snowball fighting",
+    "Snowball fight",
+    "Competitive snowball fighting",
+    "Snowball fights"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Real tennis",
+   "aliases": [
+    "Jeu de paume",
+    "Court tennis",
+    "Royal tennis",
+    "Courte paume"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Paddle tennis",
+   "aliases": [
+    "Pop tennis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "French cricket",
+   "tier": 4
+  },
+  {
+   "answer": "Hapkido",
+   "aliases": [
+    "Combat hapkido"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sambo",
+   "aliases": [
+    "Combat sambo",
+    "Sombo",
+    "Sport sambo",
+    "Freestyle sambo",
+    "Self-defence without weapons"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Savate",
+   "aliases": [
+    "French boxing",
+    "Boxe française",
+    "French kickboxing",
+    "Savate boxe française"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Eskrima",
+   "aliases": [
+    "Escrima",
+    "Arnis",
+    "Kali",
+    "Filipino martial arts",
+    "Arnis de mano",
+    "Modern Arnis",
+    "FMA"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Silat",
+   "aliases": [
+    "Pencak silat",
+    "Bersilat",
+    "Silat Melayu",
+    "Seni silat",
+    "Penchak silat",
+    "Pencak",
+    "Indonesian silat",
+    "Malay silat"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Systema",
+   "aliases": [
+    "Russian Systema",
+    "Russian martial art",
+    "Systema Ryabko"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kenpo",
+   "aliases": [
+    "Kempo",
+    "American Kenpo",
+    "Kenpo karate",
+    "Kempo karate",
+    "Ed Parker's Kenpo",
+    "Ed Parker Kenpo",
+    "Chinese Kenpo",
+    "Shaolin Kempo"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Shotokan",
+   "aliases": [
+    "Shotokan karate",
+    "Shotokan-ryu"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kyokushin",
+   "aliases": [
+    "Kyokushinkai",
+    "Kyokushin karate",
+    "Shinkyokushin",
+    "Kyokushin kaikan"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kenjutsu",
+   "aliases": [
+    "Kenjitsu",
+    "Japanese swordsmanship",
+    "Samurai swordsmanship",
+    "Samurai sword fighting"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Iaido",
+   "aliases": [
+    "Iaijutsu",
+    "Battojutsu",
+    "Iai",
+    "Battodo",
+    "Iaijitsu",
+    "Japanese sword drawing"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kyudo",
+   "aliases": [
+    "Kyujutsu",
+    "Japanese archery"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Drunken boxing",
+   "aliases": [
+    "Drunken fist",
+    "Zui quan",
+    "Drunken kung fu",
+    "Drunken style",
+    "Drunken fist kung fu",
+    "Drunken master style"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Goju-ryu",
+   "aliases": [
+    "Goju karate",
+    "Goju",
+    "Goju-ryu karate"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Wado-ryu",
+   "aliases": [
+    "Wado karate",
+    "Wado",
+    "Wado-ryu karate",
+    "Wadokai"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hwa Rang Do",
+   "tier": 4
+  },
+  {
+   "answer": "Kuk Sool Won",
+   "aliases": [
+    "Kuk Sool"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kumdo",
+   "aliases": [
+    "Geomdo",
+    "Korean kendo",
+    "Gumdo"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Vovinam",
+   "aliases": [
+    "Viet Vo Dao",
+    "Vovinam Viet Vo Dao",
+    "Vietnamese martial arts"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Shuai jiao",
+   "aliases": [
+    "Chinese wrestling",
+    "Shuai chiao",
+    "Shuai jiao wrestling"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Stick fighting",
+   "aliases": [
+    "Baton fighting"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Muay Boran",
+   "aliases": [
+    "Ancient Muay Thai",
+    "Muay Thai Boran"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Shorin-ryu",
+   "aliases": [
+    "Shorin ryu karate"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "White Crane",
+   "aliases": [
+    "White Crane kung fu",
+    "Fujian White Crane",
+    "Bai He Quan",
+    "Pak Hok",
+    "White Crane style",
+    "Crane style"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Eagle Claw",
+   "aliases": [
+    "Eagle Claw kung fu",
+    "Ying Zhao Quan",
+    "Eagle claw style",
+    "Eagle fist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Monkey kung fu",
+   "aliases": [
+    "Monkey style",
+    "Monkey fist",
+    "Hou Quan",
+    "Tai Sheng Pek Kwar",
+    "Monkey boxing"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Long Fist",
+   "aliases": [
+    "Changquan",
+    "Long Fist kung fu",
+    "Cheung kuen"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Northern Shaolin",
+   "aliases": [
+    "Bei Shaolin",
+    "Bak Siu Lum",
+    "Northern Shaolin kung fu"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Panantukan",
+   "aliases": [
+    "Suntukan",
+    "Filipino boxing",
+    "Dirty boxing"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Canne de combat",
+   "aliases": [
+    "Canne",
+    "French cane fighting",
+    "La canne",
+    "Canne de défense"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kyusho-jitsu",
+   "aliases": [
+    "Kyusho jutsu",
+    "Kyusho",
+    "Pressure point fighting",
+    "Pressure points"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Shootfighting",
+   "aliases": [
+    "Shoot wrestling",
+    "Shooto",
+    "Shootboxing"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kudo",
+   "aliases": [
+    "Daido Juku",
+    "Kudo Daido Juku"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kapap",
+   "aliases": [
+    "Krav Panim el Panim",
+    "Face-to-face combat"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mongolian wrestling",
+   "aliases": [
+    "Bökh",
+    "Mongol bökh"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cornish wrestling",
+   "aliases": [
+    "Wrasslin",
+    "Cornish wrasslin"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Singlestick",
+   "aliases": [
+    "Singlestick fencing",
+    "Cudgel play",
+    "Cudgels"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Quarterstaff",
+   "aliases": [
+    "Quarterstaff fighting",
+    "Staff fighting"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Knife fighting",
+   "aliases": [
+    "Knife combat",
+    "Knife fighting system"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "MCMAP",
+   "aliases": [
+    "Marine Corps Martial Arts Program",
+    "Marine Corps martial arts"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Uechi-ryu",
+   "aliases": [
+    "Uechi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Isshin-ryu",
+   "tier": 4
+  },
+  {
+   "answer": "Jukendo",
+   "aliases": [
+    "Bayonet fighting",
+    "Bayonet fencing",
+    "Jukenjutsu"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Shurikenjutsu",
+   "aliases": [
+    "Shuriken throwing",
+    "Shuriken"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kusarigamajutsu",
+   "aliases": [
+    "Kusarigama"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Wudang",
+   "aliases": [
+    "Wudangquan",
+    "Wudang kung fu",
+    "Wudang boxing",
+    "Internal martial arts",
+    "Neijia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lung Ying",
+   "aliases": [
+    "Dragon style",
+    "Dragon kung fu",
+    "Long Xing Quan",
+    "Southern Dragon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tiger claw",
+   "aliases": [
+    "Tiger style",
+    "Tiger kung fu",
+    "Fu Jow Pai",
+    "Hu Quan",
+    "Black Tiger"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Snake kung fu",
+   "aliases": [
+    "Snake style",
+    "She Quan",
+    "Snake fist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Five Animals",
+   "aliases": [
+    "Five Animals kung fu",
+    "Shaolin Five Animals",
+    "Ng Ying Kungfu",
+    "Wu Xing Quan"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "10th Planet Jiu-Jitsu",
+   "aliases": [
+    "10th Planet",
+    "Tenth Planet Jiu-Jitsu",
+    "10th Planet jujitsu"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rackets",
+   "aliases": [
+    "Racquets",
+    "Hard rackets"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Roque",
+   "tier": 5
+  },
+  {
+   "answer": "Sprint football",
+   "tier": 5
+  },
+  {
+   "answer": "Six-man football",
+   "tier": 5
+  },
+  {
+   "answer": "Eight-man football",
+   "tier": 5
+  },
+  {
+   "answer": "Amputee football",
+   "tier": 5
+  },
+  {
+   "answer": "Powerchair football",
+   "aliases": [
+    "Wheelchair football"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "CP football",
+   "aliases": [
+    "Cerebral palsy football"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mob football",
+   "aliases": [
+    "Medieval football",
+    "Folk football",
+    "Shrovetide football",
+    "Royal Shrovetide Football"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Florentine football",
+   "aliases": [
+    "Calcio storico",
+    "Calcio fiorentino",
+    "Historic football",
+    "Calcio Storico Fiorentino"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Harrow football",
+   "tier": 5
+  },
+  {
+   "answer": "Winchester College football",
+   "aliases": [
+    "Winchester football"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Football tennis",
+   "tier": 5
+  },
+  {
+   "answer": "Mesoamerican ball game",
+   "aliases": [
+    "Ulama",
+    "Aztec ball game",
+    "Maya ball game",
+    "Mayan ball game",
+    "Pok-ta-pok"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Skee-Ball",
+   "tier": 5
+  },
+  {
+   "answer": "Blackball",
+   "aliases": [
+    "Blackball pool"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ten-ball",
+   "aliases": [
+    "Ten-ball pool"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wheelchair handball",
+   "tier": 5
+  },
+  {
+   "answer": "Water volleyball",
+   "aliases": [
+    "Pool volleyball"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Newcomb ball",
+   "tier": 5
+  },
+  {
+   "answer": "Water basketball",
+   "tier": 5
+  },
+  {
+   "answer": "Unicycle basketball",
+   "tier": 5
+  },
+  {
+   "answer": "Fast5 netball",
+   "tier": 5
+  },
+  {
+   "answer": "Ringball",
+   "tier": 5
+  },
+  {
+   "answer": "Cestoball",
+   "tier": 5
+  },
+  {
+   "answer": "Benchball",
+   "tier": 5
+  },
+  {
+   "answer": "Vintage base ball",
+   "tier": 5
+  },
+  {
+   "answer": "Beep baseball",
+   "aliases": [
+    "Beep ball"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Torball",
+   "tier": 5
+  },
+  {
+   "answer": "Rinkball",
+   "tier": 5
+  },
+  {
+   "answer": "Rollball",
+   "tier": 5
+  },
+  {
+   "answer": "Throwball",
+   "tier": 5
+  },
+  {
+   "answer": "Bossaball",
+   "tier": 5
+  },
+  {
+   "answer": "Cycle ball",
+   "aliases": [
+    "Radball"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gateball",
+   "tier": 5
+  },
+  {
+   "answer": "Woodball",
+   "tier": 5
+  },
+  {
+   "answer": "Pushball",
+   "tier": 5
+  },
+  {
+   "answer": "Speedball",
+   "aliases": [
+    "Egyptian speedball"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Halfball",
+   "tier": 5
+  },
+  {
+   "answer": "Snookball",
+   "tier": 5
+  },
+  {
+   "answer": "Stoopball",
+   "tier": 5
+  },
+  {
+   "answer": "Corkball",
+   "tier": 5
+  },
+  {
+   "answer": "Prellball",
+   "tier": 5
+  },
+  {
+   "answer": "Cage ball",
+   "tier": 5
+  },
+  {
+   "answer": "Underwater football",
+   "tier": 5
+  },
+  {
+   "answer": "Swamp football",
+   "tier": 5
+  },
+  {
+   "answer": "Seven-ball",
+   "tier": 5
+  },
+  {
+   "answer": "Six-ball",
+   "tier": 5
+  },
+  {
+   "answer": "Heyball",
+   "aliases": [
+    "Chinese eight-ball"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Powderpuff football",
+   "tier": 5
+  },
+  {
+   "answer": "Trap-ball",
+   "tier": 5
+  },
+  {
+   "answer": "Camp-ball",
+   "tier": 5
+  },
+  {
+   "answer": "Mini-basketball",
+   "tier": 5
+  },
+  {
+   "answer": "Donkey basketball",
+   "tier": 5
+  },
+  {
+   "answer": "Walking basketball",
+   "tier": 5
+  },
+  {
+   "answer": "Nine-man volleyball",
+   "tier": 5
+  },
+  {
+   "answer": "Nine-man football",
+   "tier": 5
+  },
+  {
+   "answer": "Danish longball",
+   "aliases": [
+    "Longball",
+    "Langbold"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Beach korfball",
+   "tier": 5
+  },
+  {
+   "answer": "Deaf football",
+   "tier": 5
+  },
+  {
+   "answer": "Ballon au poing",
+   "tier": 5
+  },
+  {
+   "answer": "Hooverball",
+   "tier": 5
+  },
+  {
+   "answer": "Ball badminton",
+   "tier": 5
+  },
+  {
+   "answer": "Underwater orienteering",
+   "tier": 5
+  },
+  {
+   "answer": "Underwater target shooting",
+   "tier": 5
+  },
+  {
+   "answer": "Underwater photography",
+   "tier": 5
+  },
+  {
+   "answer": "Mermaiding",
+   "aliases": [
+    "Mermaid swimming"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Inner tube water polo",
+   "aliases": [
+    "Tube water polo"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "eFoiling",
+   "aliases": [
+    "Efoil"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Prone paddleboarding",
+   "aliases": [
+    "Prone paddling"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Waveski surfing",
+   "aliases": [
+    "Waveski"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bellyboarding",
+   "tier": 5
+  },
+  {
+   "answer": "Tidal bore surfing",
+   "aliases": [
+    "Bore surfing",
+    "Bore riding"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Surf kayaking",
+   "aliases": [
+    "Kayak surfing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Squirt boating",
+   "tier": 5
+  },
+  {
+   "answer": "Creeking",
+   "tier": 5
+  },
+  {
+   "answer": "Coracle racing",
+   "aliases": [
+    "Coracle",
+    "Coracling"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bathtub racing",
+   "aliases": [
+    "Tub racing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gondola racing",
+   "tier": 5
+  },
+  {
+   "answer": "Pumpkin regatta",
+   "aliases": [
+    "Pumpkin boat racing",
+    "Giant pumpkin regatta"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cardboard boat racing",
+   "aliases": [
+    "Cardboard boat race"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Keelboat racing",
+   "aliases": [
+    "Keelboat sailing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Model yachting",
+   "aliases": [
+    "Radio sailing",
+    "Model yacht racing",
+    "Model boat racing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Canoe sailing",
+   "tier": 5
+  },
+  {
+   "answer": "Drag boat racing",
+   "tier": 5
+  },
+  {
+   "answer": "Jet boat racing",
+   "aliases": [
+    "Jet sprint",
+    "Jetsprinting",
+    "Jet sprint boat racing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cable skiing",
+   "aliases": [
+    "Cable waterskiing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Show skiing",
+   "aliases": [
+    "Water ski show"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Surf boat racing",
+   "aliases": [
+    "Surfboat rowing",
+    "Surf boats"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "IRB racing",
+   "aliases": [
+    "Inflatable rescue boat racing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Noodling",
+   "aliases": [
+    "Hand fishing",
+    "Catfish noodling",
+    "Trout tickling",
+    "Fish tickling"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bowfishing",
+   "tier": 5
+  },
+  {
+   "answer": "Crabbing",
+   "aliases": [
+    "Crab fishing",
+    "Gillying"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ice diving",
+   "aliases": [
+    "Under-ice diving"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Technical diving",
+   "aliases": [
+    "Tech diving"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Snuba",
+   "tier": 5
+  },
+  {
+   "answer": "Aqua jogging",
+   "aliases": [
+    "Deep water running",
+    "Water running",
+    "Aqua running"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Poohsticks",
+   "tier": 5
+  },
+  {
+   "answer": "Hovercraft racing",
+   "tier": 5
+  },
+  {
+   "answer": "Water zorbing",
+   "aliases": [
+    "Aqua zorbing",
+    "Water walking ball"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "River bugging",
+   "tier": 5
+  },
+  {
+   "answer": "Swamp soccer",
+   "tier": 5
+  },
+  {
+   "answer": "Ice canoeing",
+   "aliases": [
+    "Ice canoe racing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Paracanoe",
+   "aliases": [
+    "Paracanoeing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Raft building",
+   "tier": 5
+  },
+  {
+   "answer": "Dock diving",
+   "aliases": [
+    "Dock jumping",
+    "DockDogs"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dog surfing",
+   "tier": 5
+  },
+  {
+   "answer": "Submarine racing",
+   "aliases": [
+    "Human-powered submarine racing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aquaplaning",
+   "aliases": [
+    "Aquaplane riding"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Underwater ice hockey",
+   "tier": 5
+  },
+  {
+   "answer": "Fixed-seat rowing",
+   "tier": 5
+  },
+  {
+   "answer": "Skiffing",
+   "aliases": [
+    "Skiff racing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Speed sailing",
+   "tier": 5
+  },
+  {
+   "answer": "Water ski racing",
+   "tier": 5
+  },
+  {
+   "answer": "Para rowing",
+   "aliases": [
+    "Adaptive rowing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pond skimming",
+   "aliases": [
+    "Pond skim",
+    "Slush cup"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Watercross",
+   "aliases": [
+    "Snowmobile watercross",
+    "Snowmobile skipping"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jet surfing",
+   "aliases": [
+    "JetSurf",
+    "Motorised surfing",
+    "Motorized surfing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Plunging",
+   "aliases": [
+    "Plunge for distance",
+    "Plunge"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dødsing",
+   "aliases": [
+    "Death diving",
+    "Døds"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Manu jumping",
+   "aliases": [
+    "Manu",
+    "Manu diving"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Splashdiving",
+   "aliases": [
+    "Arschbombe"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Currach racing",
+   "aliases": [
+    "Curragh racing",
+    "Naomhóg racing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zapcat racing",
+   "aliases": [
+    "Zapcat"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Biathle",
+   "tier": 5
+  },
+  {
+   "answer": "Team racing",
+   "tier": 5
+  },
+  {
+   "answer": "Aqua cycling",
+   "aliases": [
+    "Aqua spinning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fierljeppen",
+   "aliases": [
+    "Canal vaulting",
+    "Canal jumping",
+    "Ditch vaulting",
+    "Polsstokverspringen"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rink bandy",
+   "tier": 5
+  },
+  {
+   "answer": "Tour skating",
+   "aliases": [
+    "Nordic skating",
+    "Wild ice skating"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Barrel jumping",
+   "tier": 5
+  },
+  {
+   "answer": "Para biathlon",
+   "tier": 5
+  },
+  {
+   "answer": "Ski orienteering",
+   "tier": 5
+  },
+  {
+   "answer": "Skibobbing",
+   "aliases": [
+    "Skibob",
+    "Snowbike racing",
+    "Ski bike",
+    "Snowbike",
+    "Ski biking"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Snowskating",
+   "aliases": [
+    "Snowskate"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Snowblading",
+   "aliases": [
+    "Snowblades",
+    "Skiboarding",
+    "Skiblading"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cat skiing",
+   "aliases": [
+    "Snowcat skiing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Winter triathlon",
+   "tier": 5
+  },
+  {
+   "answer": "Winter pentathlon",
+   "tier": 5
+  },
+  {
+   "answer": "Snow golf",
+   "aliases": [
+    "Ice golf"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cricket on ice",
+   "aliases": [
+    "Ice cricket",
+    "Snow cricket"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Snow rugby",
+   "tier": 5
+  },
+  {
+   "answer": "Snow football",
+   "aliases": [
+    "Snow soccer"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fat biking",
+   "aliases": [
+    "Fat bike racing",
+    "Snow biking",
+    "Snow cycling"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Speed riding",
+   "aliases": [
+    "Speed flying"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kicksledding",
+   "aliases": [
+    "Kicksled racing",
+    "Kick sled"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Horse racing on snow",
+   "aliases": [
+    "White Turf",
+    "Snow horse racing",
+    "Ice horse racing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Reindeer racing",
+   "aliases": [
+    "Reindeer sled racing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Natural track luge",
+   "aliases": [
+    "Natural luge"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Snow kayaking",
+   "tier": 5
+  },
+  {
+   "answer": "Shovel racing",
+   "aliases": [
+    "Snow shovel racing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Airboarding",
+   "aliases": [
+    "Airboard"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ski archery",
+   "tier": 5
+  },
+  {
+   "answer": "Skate sailing",
+   "aliases": [
+    "Ice skate sailing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Theatre on ice",
+   "aliases": [
+    "Theater on ice",
+    "Ballet on ice"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Special figures",
+   "tier": 5
+  },
+  {
+   "answer": "Compulsory figures",
+   "aliases": [
+    "School figures"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Snow snake",
+   "tier": 5
+  },
+  {
+   "answer": "Horn sledge racing",
+   "aliases": [
+    "Hornschlitten",
+    "Hornschlitten racing",
+    "Horn sledding"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Banked slalom",
+   "tier": 5
+  },
+  {
+   "answer": "Crokicurl",
+   "tier": 5
+  },
+  {
+   "answer": "Military patrol",
+   "tier": 5
+  },
+  {
+   "answer": "Skijoring",
+   "aliases": [
+    "Skikjöring"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Platform tennis",
+   "aliases": [
+    "Platform paddle",
+    "Platform paddle tennis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Soft tennis",
+   "tier": 5
+  },
+  {
+   "answer": "Crossminton",
+   "aliases": [
+    "Speed badminton",
+    "Speedminton",
+    "Blackminton"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Frontenis",
+   "tier": 5
+  },
+  {
+   "answer": "Matkot",
+   "aliases": [
+    "Matka",
+    "Beach paddleball",
+    "Beach bats",
+    "Smashball",
+    "Kadima",
+    "Beach paddle",
+    "Beach bat and ball"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Brännboll",
+   "aliases": [
+    "Burnball",
+    "Brennball"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Palant",
+   "tier": 5
+  },
+  {
+   "answer": "Tamburello",
+   "tier": 5
+  },
+  {
+   "answer": "Battledore and shuttlecock",
+   "aliases": [
+    "Battledore"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hanetsuki",
+   "aliases": [
+    "Hagoita"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Frescobol",
+   "tier": 5
+  },
+  {
+   "answer": "Racketlon",
+   "tier": 5
+  },
+  {
+   "answer": "Welsh baseball",
+   "aliases": [
+    "British baseball"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vigoro",
+   "tier": 5
+  },
+  {
+   "answer": "Plaquita",
+   "tier": 5
+  },
+  {
+   "answer": "Bets",
+   "aliases": [
+    "Taco",
+    "Bete",
+    "Bete-ombro",
+    "Brazilian cricket"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vitilla",
+   "tier": 5
+  },
+  {
+   "answer": "Over-the-line",
+   "aliases": [
+    "OTL"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bat and trap",
+   "tier": 5
+  },
+  {
+   "answer": "Town ball",
+   "aliases": [
+    "Massachusetts game"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Old cat",
+   "aliases": [
+    "One old cat",
+    "One o' cat"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Schlagball",
+   "tier": 5
+  },
+  {
+   "answer": "Trobriand cricket",
+   "tier": 5
+  },
+  {
+   "answer": "Squash tennis",
+   "tier": 5
+  },
+  {
+   "answer": "Touchtennis",
+   "tier": 5
+  },
+  {
+   "answer": "Sphairee",
+   "tier": 5
+  },
+  {
+   "answer": "Stické",
+   "aliases": [
+    "Stické tennis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Longue paume",
+   "tier": 5
+  },
+  {
+   "answer": "Teqpong",
+   "tier": 5
+  },
+  {
+   "answer": "Road tennis",
+   "tier": 5
+  },
+  {
+   "answer": "Qianball",
+   "tier": 5
+  },
+  {
+   "answer": "Lapta",
+   "aliases": [
+    "Russian lapta",
+    "Russian baseball"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kilikiti",
+   "aliases": [
+    "Kirikiti",
+    "Samoan cricket"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Oină",
+   "aliases": [
+    "Romanian baseball"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kalaripayattu",
+   "aliases": [
+    "Kalari",
+    "Kalarippayattu",
+    "Kalaripayat",
+    "Kalaripayit"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hung Gar",
+   "aliases": [
+    "Hung Ga",
+    "Hung Kuen",
+    "Hung Gar kung fu",
+    "Hung Gar Kuen",
+    "Hong Jia Quan",
+    "Hung Kuen kung fu",
+    "Tiger crane"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Baguazhang",
+   "aliases": [
+    "Bagua",
+    "Pa kua chang",
+    "Pakua",
+    "Baguazhang kung fu"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Xingyiquan",
+   "aliases": [
+    "Xingyi",
+    "Hsing-i",
+    "Hsing-i chuan",
+    "Hsing yi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lethwei",
+   "aliases": [
+    "Burmese boxing",
+    "Burmese bareknuckle boxing",
+    "Lethwei yay",
+    "Myanmar boxing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Glima",
+   "aliases": [
+    "Icelandic wrestling"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pankration",
+   "aliases": [
+    "Pancration",
+    "Pankratium",
+    "Pancratium"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Taekkyon",
+   "aliases": [
+    "Taekkyeon",
+    "Taekyon",
+    "Taekyun"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ssireum",
+   "aliases": [
+    "Korean wrestling",
+    "Ssirum",
+    "Shirum"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kushti",
+   "aliases": [
+    "Pehlwani",
+    "Kusti",
+    "Pehlwani wrestling",
+    "Indian wrestling",
+    "Pahalwani"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gatka",
+   "aliases": [
+    "Sikh martial art"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Silambam",
+   "aliases": [
+    "Silambattam"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sanda",
+   "aliases": [
+    "Sanshou",
+    "Chinese kickboxing",
+    "Sanda boxing",
+    "Chinese boxing sanda"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shorinji Kempo",
+   "aliases": [
+    "Shorinji"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Luta Livre",
+   "aliases": [
+    "Luta Livre Esportiva",
+    "Brazilian luta livre"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Choy Li Fut",
+   "aliases": [
+    "Choy Lay Fut",
+    "Cai Li Fo",
+    "Choi Lei Fat",
+    "Choy Lee Fut"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Praying mantis",
+   "aliases": [
+    "Praying mantis kung fu",
+    "Mantis kung fu",
+    "Tanglangquan",
+    "Northern Praying Mantis",
+    "Southern Praying Mantis",
+    "Mantis style",
+    "Mantis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Krabi krabong",
+   "aliases": [
+    "Krabi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bojutsu",
+   "aliases": [
+    "Bo staff",
+    "Bojitsu"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kobudo",
+   "aliases": [
+    "Ryukyu kobudo",
+    "Okinawan kobudo",
+    "Kobujutsu",
+    "Okinawan weapons"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Naginatajutsu",
+   "aliases": [
+    "Naginata",
+    "Naginatado",
+    "Atarashii naginata"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yabusame",
+   "aliases": [
+    "Japanese horseback archery"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jogo do pau",
+   "aliases": [
+    "Portuguese stick fighting"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bataireacht",
+   "aliases": [
+    "Irish stick fighting",
+    "Shillelagh",
+    "Shillelagh fighting",
+    "Shillelagh law"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Oil wrestling",
+   "aliases": [
+    "Yagli gures",
+    "Kirkpinar",
+    "Turkish oil wrestling",
+    "Turkish wrestling"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bajiquan",
+   "aliases": [
+    "Bajiquan kung fu"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jodo",
+   "aliases": [
+    "Jojutsu",
+    "Shindo Muso-ryu",
+    "Shintō Musō-ryū"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sojutsu",
+   "aliases": [
+    "Japanese spear fighting",
+    "Spear fighting"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Daito-ryu",
+   "aliases": [
+    "Daito-ryu Aiki-jujutsu",
+    "Aikijujutsu",
+    "Aikijutsu"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shito-ryu",
+   "aliases": [
+    "Shito karate",
+    "Shito-ryu karate"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Schwingen",
+   "aliases": [
+    "Swiss wrestling",
+    "Hosenlupf"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kun Khmer",
+   "aliases": [
+    "Pradal serey",
+    "Khmer boxing",
+    "Cambodian boxing",
+    "Kbach kun khmer"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kurash",
+   "aliases": [
+    "Uzbek wrestling",
+    "Kurash wrestling"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bando",
+   "aliases": [
+    "Burmese bando",
+    "Thaing",
+    "Burmese martial arts"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kuntao",
+   "aliases": [
+    "Kuntau"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Defendu",
+   "aliases": [
+    "Fairbairn system",
+    "Gutter fighting",
+    "WWII combatives"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Varzesh-e Pahlavani",
+   "aliases": [
+    "Pahlavani",
+    "Zurkhaneh",
+    "Zoorkhaneh",
+    "Koshti Pahlevani",
+    "Persian wrestling",
+    "Varzesh-e Bastani"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Laamb",
+   "aliases": [
+    "Senegalese wrestling",
+    "Lutte sénégalaise",
+    "Laamb wrestling"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dambe",
+   "aliases": [
+    "Hausa boxing",
+    "Dambe boxing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nguni stick fighting",
+   "aliases": [
+    "Zulu stick fighting",
+    "Xhosa stick fighting",
+    "Ukuqakula",
+    "Izinduku"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tahtib",
+   "aliases": [
+    "Egyptian stick fighting",
+    "Tahteeb"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lua",
+   "aliases": [
+    "Kapu Kuialua",
+    "Hawaiian lua",
+    "Kuialua"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chun Kuk Do",
+   "aliases": [
+    "Chuck Norris System",
+    "Chun Kuk Do karate"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Small circle jujitsu",
+   "aliases": [
+    "Small circle jujutsu"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Soo Bahk Do",
+   "aliases": [
+    "Subakdo",
+    "Soo Bahk Do Moo Duk Kwan"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Haidong Gumdo",
+   "aliases": [
+    "Haedong Kumdo",
+    "Haidong Kumdo",
+    "Haedong Geomdo"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tegumi",
+   "aliases": [
+    "Okinawan wrestling"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Togakure-ryu",
+   "aliases": [
+    "Togakure ryu ninjutsu"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kalis Ilustrisimo",
+   "aliases": [
+    "Ilustrisimo"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Doce Pares",
+   "aliases": [
+    "Doce Pares eskrima"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pekiti-Tirsia Kali",
+   "aliases": [
+    "Pekiti Tirsia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Balintawak",
+   "aliases": [
+    "Balintawak eskrima",
+    "Balintawak arnis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sikaran",
+   "aliases": [
+    "Filipino kicking"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dumog",
+   "aliases": [
+    "Filipino wrestling"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yaw-Yan",
+   "aliases": [
+    "Sayaw ng Kamatayan"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kombatan",
+   "aliases": [
+    "Arnis Kombatan"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Muay Chaiya",
+   "aliases": [
+    "Chaiya"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Muay Lao",
+   "aliases": [
+    "Lao boxing",
+    "Laotian boxing",
+    "Lao kickboxing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Banshay",
+   "aliases": [
+    "Burmese weapons fighting"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Naban",
+   "aliases": [
+    "Burmese wrestling"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tomoi",
+   "aliases": [
+    "Malaysian boxing",
+    "Muay Kelantan",
+    "Tomoi Kelantan"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Merpati Putih",
+   "aliases": [
+    "White Dove"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Perisai Diri",
+   "tier": 5
+  },
+  {
+   "answer": "Tarung Derajat",
+   "tier": 5
+  },
+  {
+   "answer": "Silek",
+   "aliases": [
+    "Silek Minangkabau",
+    "Silek Minang",
+    "Silat Minangkabau"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cimande",
+   "aliases": [
+    "Pencak silat Cimande"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Thang-Ta",
+   "aliases": [
+    "Huyen Langlon",
+    "Huyen Lallong"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mardani khel",
+   "aliases": [
+    "Mardani",
+    "Maratha martial art"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Varma kalai",
+   "aliases": [
+    "Varma ati",
+    "Varmam"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Adimurai",
+   "aliases": [
+    "Adithada"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kuttu varisai",
+   "tier": 5
+  },
+  {
+   "answer": "Malla-yuddha",
+   "aliases": [
+    "Malla-yudham"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Musti-yuddha",
+   "aliases": [
+    "Mushti yuddha",
+    "Indian boxing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lathi khela",
+   "aliases": [
+    "Lathi khel",
+    "Lathi",
+    "Lathi fighting",
+    "Bengali stick fighting"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pari-khanda",
+   "tier": 5
+  },
+  {
+   "answer": "Mukna",
+   "aliases": [
+    "Manipuri wrestling",
+    "Mukna kangjei"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Inbuan wrestling",
+   "aliases": [
+    "Inbuan",
+    "Mizo wrestling"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sqay",
+   "aliases": [
+    "Kashmiri sword fighting"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vajra-mushti",
+   "aliases": [
+    "Vajra-musti"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Angampora",
+   "aliases": [
+    "Angam",
+    "Sri Lankan martial art"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cheena di",
+   "aliases": [
+    "Cheena adi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chidaoba",
+   "aliases": [
+    "Georgian wrestling"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Khridoli",
+   "aliases": [
+    "Georgian martial art"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kokh",
+   "aliases": [
+    "Armenian wrestling"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Buza",
+   "aliases": [
+    "Russian buza",
+    "Buza fighting"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Russian fist fighting",
+   "aliases": [
+    "Kulachny boy",
+    "Kulachniy boy",
+    "Stenka na stenku",
+    "Wall-on-wall fighting",
+    "Russian boxing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Combat Hopak",
+   "aliases": [
+    "Boyovyi hopak"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gouren",
+   "aliases": [
+    "Breton wrestling",
+    "Lutte bretonne"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cumberland and Westmorland wrestling",
+   "aliases": [
+    "Cumberland wrestling",
+    "Westmorland wrestling",
+    "Cumbrian wrestling"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Backhold wrestling",
+   "aliases": [
+    "Scottish backhold",
+    "Backhold"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ranggeln",
+   "aliases": [
+    "Alpine wrestling"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ringen",
+   "aliases": [
+    "Kampfringen",
+    "German wrestling",
+    "Medieval wrestling"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lucha canaria",
+   "aliases": [
+    "Canarian wrestling",
+    "Lucha canaria wrestling"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Juego del palo",
+   "aliases": [
+    "Juego del palo canario",
+    "Canarian stick fighting",
+    "Palo canario"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lucha leonesa",
+   "aliases": [
+    "Leonese wrestling",
+    "Aluche"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Destreza",
+   "aliases": [
+    "La Verdadera Destreza",
+    "Spanish fencing",
+    "Verdadera Destreza"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chausson",
+   "aliases": [
+    "Chausson marseillais"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Collar-and-elbow wrestling",
+   "aliases": [
+    "Collar and elbow",
+    "Irish wrestling",
+    "Coraíocht"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Okichitaw",
+   "aliases": [
+    "Plains Cree martial art"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Huka-huka",
+   "aliases": [
+    "Xingu wrestling"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Luta Marajoara",
+   "aliases": [
+    "Marajoara wrestling"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Maculelê",
+   "tier": 5
+  },
+  {
+   "answer": "Engolo",
+   "aliases": [
+    "N'golo",
+    "Zebra dance",
+    "Angolan engolo"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Musangwe",
+   "aliases": [
+    "Venda bare-knuckle fighting",
+    "Musangwe fighting"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Donga",
+   "aliases": [
+    "Saginay",
+    "Ethiopian stick fighting",
+    "Surma stick fighting"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Moraingy",
+   "aliases": [
+    "Malagasy boxing",
+    "Morengy",
+    "Moraingy boxing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Evala",
+   "aliases": [
+    "Togolese wrestling",
+    "Evala wrestling"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nuba wrestling",
+   "aliases": [
+    "Sudanese wrestling"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mau rākau",
+   "aliases": [
+    "Māori weapon art",
+    "Taiaha fighting",
+    "Taiaha"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "52 Blocks",
+   "aliases": [
+    "Fifty-two Blocks",
+    "Jailhouse rock",
+    "Jailhouse boxing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Keysi Fighting Method",
+   "aliases": [
+    "Keysi",
+    "KFM",
+    "Keysi method"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Danzan-ryu",
+   "aliases": [
+    "Danzan ryu jujitsu",
+    "Kodenkan"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Seidokaikan",
+   "tier": 5
+  },
+  {
+   "answer": "Ashihara karate",
+   "aliases": [
+    "Ashihara"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Enshin karate",
+   "aliases": [
+    "Enshin"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shidokan",
+   "aliases": [
+    "Shidokan karate"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shukokai",
+   "aliases": [
+    "Shukokai karate"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shotokai",
+   "aliases": [
+    "Shotokai karate"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chito-ryu",
+   "tier": 5
+  },
+  {
+   "answer": "Ryuei-ryu",
+   "tier": 5
+  },
+  {
+   "answer": "Matsubayashi-ryu",
+   "aliases": [
+    "Matsubayashi Shorin-ryu"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Motobu-ryu",
+   "aliases": [
+    "Motobu Udundi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shuri-te",
+   "tier": 5
+  },
+  {
+   "answer": "Naha-te",
+   "tier": 5
+  },
+  {
+   "answer": "Tomari-te",
+   "tier": 5
+  },
+  {
+   "answer": "Nippon Kempo",
+   "aliases": [
+    "Nippon Kenpo"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shintaido",
+   "tier": 5
+  },
+  {
+   "answer": "Taido",
+   "tier": 5
+  },
+  {
+   "answer": "Tankendo",
+   "tier": 5
+  },
+  {
+   "answer": "Hojojutsu",
+   "aliases": [
+    "Hobaku-jutsu"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tessenjutsu",
+   "aliases": [
+    "Tessen",
+    "War fan fighting"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jittejutsu",
+   "aliases": [
+    "Juttejutsu",
+    "Jitte",
+    "Jutte"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Taiho-jutsu",
+   "tier": 5
+  },
+  {
+   "answer": "Bajutsu",
+   "aliases": [
+    "Japanese horsemanship"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Suijutsu",
+   "aliases": [
+    "Samurai swimming",
+    "Nihon eiho"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Katori Shinto-ryu",
+   "aliases": [
+    "Tenshin Shōden Katori Shintō-ryū"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kashima Shinto-ryu",
+   "aliases": [
+    "Kashima Shinryu"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yagyu Shinkage-ryu",
+   "aliases": [
+    "Yagyu ryu",
+    "Shinkage-ryu"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Niten Ichi-ryu",
+   "aliases": [
+    "Nito-ryu",
+    "Nitō Ichi-ryū",
+    "Musashi's school",
+    "Two Heavens school"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Itto-ryu",
+   "aliases": [
+    "Ono-ha Itto-ryu"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Muso Jikiden Eishin-ryu",
+   "aliases": [
+    "Eishin-ryu",
+    "MJER"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Muso Shinden-ryu",
+   "tier": 5
+  },
+  {
+   "answer": "Toyama-ryu",
+   "tier": 5
+  },
+  {
+   "answer": "Shinkendo",
+   "tier": 5
+  },
+  {
+   "answer": "Takenouchi-ryu",
+   "tier": 5
+  },
+  {
+   "answer": "Tenjin Shinyo-ryu",
+   "tier": 5
+  },
+  {
+   "answer": "Kito-ryu",
+   "tier": 5
+  },
+  {
+   "answer": "Hakko-ryu",
+   "tier": 5
+  },
+  {
+   "answer": "Hontai Yoshin-ryu",
+   "tier": 5
+  },
+  {
+   "answer": "Koga-ryu",
+   "aliases": [
+    "Koga ninjutsu",
+    "Koka-ryu"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Iga-ryu",
+   "aliases": [
+    "Iga ninjutsu"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bak Mei",
+   "aliases": [
+    "Pak Mei",
+    "Bai Mei",
+    "White Eyebrow"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Leopard style",
+   "aliases": [
+    "Leopard kung fu",
+    "Bao Quan"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nanquan",
+   "aliases": [
+    "Southern Fist",
+    "Southern kung fu",
+    "Southern Shaolin"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Liuhebafa",
+   "aliases": [
+    "Water Boxing",
+    "Six Harmonies Eight Methods"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yiquan",
+   "aliases": [
+    "Dachengquan",
+    "I Chuan"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tongbeiquan",
+   "aliases": [
+    "Tongbei",
+    "Tung pei"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chuojiao",
+   "aliases": [
+    "Poking feet"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mizongquan",
+   "aliases": [
+    "Mizong",
+    "Lost Track Fist",
+    "Mizongyi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Piguazhang",
+   "aliases": [
+    "Pigua",
+    "Pi Kua Chang"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ditangquan",
+   "aliases": [
+    "Ground tumbling boxing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fanziquan",
+   "aliases": [
+    "Fanzi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jow Ga",
+   "aliases": [
+    "Jow Gar",
+    "Zhou Jia",
+    "Jow family kung fu"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ngo Cho Kun",
+   "aliases": [
+    "Five Ancestors",
+    "Wuzuquan",
+    "Ngo Cho Kun kung fu"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mok Gar",
+   "aliases": [
+    "Mok Ga",
+    "Mo Jia Quan"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lau Gar",
+   "aliases": [
+    "Lau Ga",
+    "Liu Jia Quan"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hakka kuen",
+   "aliases": [
+    "Hakka kung fu",
+    "Hakka boxing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chinese swordsmanship",
+   "aliases": [
+    "Jian fencing",
+    "Jianshu",
+    "Chinese sword fighting",
+    "Dao fencing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hanmudo",
+   "tier": 5
+  },
+  {
+   "answer": "Gungdo",
+   "aliases": [
+    "Korean archery",
+    "Gukgung"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kyuk Too Ki",
+   "aliases": [
+    "Korean kickboxing",
+    "Gyeoktugi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Subak",
+   "aliases": [
+    "Subakhui"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Choi Kwang Do",
+   "aliases": [
+    "Choi Kwang Do martial art"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gongkwon Yusul",
+   "aliases": [
+    "Gongkwon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yongmudo",
+   "tier": 5
+  },
+  {
+   "answer": "Teukgong Moosul",
+   "aliases": [
+    "Teukgong Musul",
+    "Tukong Moosul"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hankido",
+   "tier": 5
+  },
+  {
+   "answer": "Chung Do Kwan",
+   "tier": 5
+  },
+  {
+   "answer": "Gyokushin-ryu",
+   "tier": 5
+  },
+  {
+   "answer": "Kokondo",
+   "tier": 5
+  },
+  {
+   "answer": "Kosho-ryu Kenpo",
+   "aliases": [
+    "Kosho-ryu",
+    "Kosho ryu kempo"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yoseikan Budo",
+   "aliases": [
+    "Yoseikan"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ryukyu Kempo",
+   "aliases": [
+    "Ryukyu kenpo"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pygmachia",
+   "aliases": [
+    "Pygme",
+    "Ancient Greek boxing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gladiatorial combat",
+   "aliases": [
+    "Gladiator fighting",
+    "Gladiatorial fighting"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Coreeda",
+   "aliases": [
+    "Coreeda wrestling"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zen Do Kai",
+   "aliases": [
+    "ZDK"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Go-Kan-Ryu",
+   "aliases": [
+    "GKR",
+    "GKR Karate",
+    "Go Kan Ryu karate"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bartitsu",
+   "aliases": [
+    "Baritsu"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bokator",
+   "aliases": [
+    "Kun Lbokator",
+    "Labokator",
+    "Lbokator",
+    "Kun Bokator"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kajukenbo",
+   "tier": 5
+  },
+  {
+   "answer": "Eton wall game",
+   "aliases": [
+    "Wall game"
+   ],
+   "tier": 6,
+   "lore": "Played along one brick wall at Eton College. In the big St Andrew's Day match, nobody scored a goal between 1909 and today."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Sport",
+   "aliases": [
+    "Sports",
+    "Game",
+    "Games",
+    "Ball",
+    "Team sport",
+    "PE",
+    "Phys ed",
+    "Exercise",
+    "Fitness",
+    "Olympics",
+    "Commonwealth Games",
+    "Athlete"
+   ],
+   "reason": "Which sport? The deep wants a name."
+  },
+  {
+   "answer": "Ronaldo",
+   "aliases": [
+    "Messi",
+    "Michael Jordan",
+    "LeBron",
+    "Federer",
+    "Serena",
+    "Bradman",
+    "Tiger Woods",
+    "Usain Bolt",
+    "Collingwood",
+    "Manchester United",
+    "Lakers",
+    "All Blacks",
+    "Wallabies",
+    "Matildas",
+    "Socceroos",
+    "Broncos"
+   ],
+   "reason": "A player or a team, not a sport."
+  },
+  {
+   "answer": "Bat",
+   "aliases": [
+    "Racquet",
+    "Racket",
+    "Goal",
+    "Net",
+    "Referee",
+    "Umpire",
+    "Stadium",
+    "Oval",
+    "Pitch",
+    "Court",
+    "Trophy",
+    "Medal",
+    "World Cup",
+    "Grand final",
+    "Super Bowl",
+    "Wimbledon",
+    "Ashes",
+    "Melbourne Cup",
+    "Tour de France"
+   ],
+   "reason": "Part of a sport, or a contest in one, not the sport itself."
+  },
+  {
+   "answer": "Sleeping",
+   "aliases": [
+    "Eating",
+    "Napping",
+    "Netflix",
+    "Shopping",
+    "Drinking",
+    "Sitting"
+   ],
+   "reason": "A fine pastime. The deep is not convinced it is a sport."
+  }
+ ],
+ "section": "Culture"
+}

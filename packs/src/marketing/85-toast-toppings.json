@@ -1,0 +1,1191 @@
+{
+ "id": "marketing-toast-toppings",
+ "text": "Name something people spread on toast.",
+ "category": "food",
+ "flavor": "Scraped thin over something burnt. The knife goes back in the jar. Something else comes out.",
+ "rules": "Anything commonly spread or smeared on toast or bread, sweet or savoury. Brand names are fine. Things laid on top in pieces, like a fried egg, don't count.",
+ "answers": [
+  {
+   "answer": "Butter",
+   "aliases": [
+    "Butta",
+    "Salted butter",
+    "Unsalted butter",
+    "Real butter",
+    "Garlic butter",
+    "Buter",
+    "Western Star",
+    "Lurpak",
+    "Cultured butter",
+    "Ghee",
+    "Dripping",
+    "Lard"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Vegemite",
+   "aliases": [
+    "Vegimite",
+    "Vegamite",
+    "Veggiemite",
+    "Vegemight",
+    "Vegemite and butter",
+    "Vegemite and cheese",
+    "Our Mate",
+    "Mightymite",
+    "AussieMite",
+    "Ozemite"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Jam",
+   "aliases": [
+    "Jelly",
+    "Strawberry jam",
+    "Raspberry jam",
+    "Apricot jam",
+    "Plum jam",
+    "Blackberry jam",
+    "Fig jam",
+    "Jams",
+    "Preserves",
+    "Conserve",
+    "Fruit spread",
+    "Blackcurrant jam",
+    "Cherry jam",
+    "IXL",
+    "Cottee's",
+    "Bonne Maman",
+    "Mixed berry jam",
+    "Grape jelly",
+    "Quince jam",
+    "Rosella jam"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Peanut butter",
+   "aliases": [
+    "Peanut paste",
+    "Crunchy peanut butter",
+    "Smooth peanut butter",
+    "PB",
+    "Kraft peanut butter",
+    "Bega peanut butter",
+    "Penut butter",
+    "Skippy",
+    "Sanitarium",
+    "Nut butter",
+    "Almond butter",
+    "Cashew butter",
+    "ABC spread",
+    "Peanut butter and jam",
+    "Peanut butter and jelly"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Honey",
+   "aliases": [
+    "Hunny",
+    "Manuka honey",
+    "Honeycomb",
+    "Creamed honey",
+    "Capilano",
+    "Leatherwood honey",
+    "Raw honey"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Nutella",
+   "aliases": [
+    "Hazelnut spread",
+    "Chocolate spread",
+    "Choc spread",
+    "Nutela",
+    "Nutellar",
+    "Chocolate hazelnut spread",
+    "Biscoff",
+    "Biscoff spread",
+    "Cookie butter",
+    "Speculoos",
+    "Gianduja",
+    "Milo spread"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Margarine",
+   "aliases": [
+    "Marg",
+    "Marge",
+    "Flora",
+    "Nuttelex",
+    "Meadow Lea",
+    "Olive Grove",
+    "Olive oil spread",
+    "Spread",
+    "Dairy spread",
+    "I Can't Believe It's Not Butter",
+    "Stork",
+    "Oleo",
+    "Table spread",
+    "Devondale"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marmalade",
+   "aliases": [
+    "Orange marmalade",
+    "Marmelade",
+    "Lime marmalade",
+    "Seville marmalade",
+    "Marmalaid",
+    "Three-fruit marmalade",
+    "Ginger marmalade",
+    "Lemon marmalade"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Avocado",
+   "aliases": [
+    "Avo",
+    "Smashed avo",
+    "Smashed avocado",
+    "Guacamole",
+    "Guac",
+    "Avacado",
+    "Avocardo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marmite",
+   "aliases": [
+    "Marmight",
+    "NZ Marmite",
+    "Yeast extract",
+    "Yeast spread"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cream cheese",
+   "aliases": [
+    "Philadelphia",
+    "Philly",
+    "Philadelphia cream cheese",
+    "Cheese spread",
+    "Creme cheese",
+    "Laughing Cow",
+    "Dairylea",
+    "Kraft cheese spread",
+    "Cheez Whiz",
+    "Primula",
+    "Cottage cheese",
+    "Ricotta",
+    "Labneh",
+    "Quark",
+    "Boursin",
+    "Mascarpone",
+    "Goat's cheese",
+    "Soft cheese"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lemon curd",
+   "aliases": [
+    "Lemon butter",
+    "Passionfruit butter",
+    "Passionfruit curd",
+    "Lime curd",
+    "Lemon spread",
+    "Curd"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Promite",
+   "aliases": [
+    "Bovril",
+    "Cenovis",
+    "Marmite XO"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Golden syrup",
+   "aliases": [
+    "Treacle",
+    "Maple syrup",
+    "Syrup",
+    "Cocky's joy",
+    "Molasses",
+    "Black treacle",
+    "Agave",
+    "Rice malt syrup",
+    "Date syrup",
+    "Silan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cinnamon sugar",
+   "aliases": [
+    "Cinnamon",
+    "Sugar",
+    "Cinnamon and sugar",
+    "Butter and sugar",
+    "Brown sugar",
+    "Hundreds and thousands",
+    "Sprinkles",
+    "Fairy bread",
+    "Hagelslag",
+    "Milo",
+    "Icing sugar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hummus",
+   "aliases": [
+    "Hommus",
+    "Houmous",
+    "Humus",
+    "Hummous",
+    "Baba ganoush",
+    "Baba ghanoush",
+    "Tzatziki",
+    "Taramasalata",
+    "Tarama",
+    "Dip",
+    "Beetroot dip",
+    "French onion dip",
+    "Tapenade",
+    "Olive tapenade",
+    "Pesto",
+    "Basil pesto",
+    "Tahini",
+    "Muhammara"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pâté",
+   "aliases": [
+    "Liver pâté",
+    "Chicken liver pâté",
+    "Liverwurst",
+    "Rillettes",
+    "Foie gras",
+    "Potted meat",
+    "Meat paste",
+    "Fish paste",
+    "Peck's paste",
+    "Anchovette",
+    "Devon paste",
+    "Salmon paste",
+    "Gentleman's Relish",
+    "Potted shrimp",
+    "Terrine",
+    "Leberwurst",
+    "Teewurst"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tomato sauce",
+   "aliases": [
+    "Ketchup",
+    "Tomato paste",
+    "Tomato relish",
+    "Relish",
+    "Chutney",
+    "Tomato chutney",
+    "Mango chutney",
+    "Pickle",
+    "Branston pickle",
+    "Branston",
+    "Piccalilli",
+    "Onion jam",
+    "Onion marmalade",
+    "Chilli jam",
+    "BBQ sauce",
+    "Sauce",
+    "Brown sauce",
+    "HP Sauce",
+    "Mustard",
+    "Dijon",
+    "Hot English mustard",
+    "Mayonnaise",
+    "Mayo",
+    "Aioli",
+    "Kewpie",
+    "Salad cream",
+    "Hot sauce",
+    "Sriracha",
+    "Sweet chilli sauce",
+    "Pizza sauce",
+    "Bruschetta",
+    "Salsa",
+    "Worcestershire sauce"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Garlic",
+   "aliases": [
+    "Garlic bread",
+    "Rubbed garlic",
+    "Roasted garlic",
+    "Olive oil",
+    "Oil",
+    "Extra virgin olive oil",
+    "Tomato",
+    "Crushed tomato",
+    "Pan con tomate",
+    "Rubbed tomato",
+    "Balsamic"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dulce de leche",
+   "tier": 4
+  },
+  {
+   "answer": "Condensed milk",
+   "tier": 4
+  },
+  {
+   "answer": "Caramel",
+   "tier": 4
+  },
+  {
+   "answer": "Caramel spread",
+   "tier": 4
+  },
+  {
+   "answer": "Kaya",
+   "tier": 4
+  },
+  {
+   "answer": "Coconut jam",
+   "tier": 4
+  },
+  {
+   "answer": "Coconut butter",
+   "tier": 4
+  },
+  {
+   "answer": "Coconut oil",
+   "tier": 4
+  },
+  {
+   "answer": "Pandan kaya",
+   "tier": 4
+  },
+  {
+   "answer": "Ube jam",
+   "tier": 4
+  },
+  {
+   "answer": "Ube halaya",
+   "tier": 4
+  },
+  {
+   "answer": "Red bean paste",
+   "tier": 4
+  },
+  {
+   "answer": "Anko",
+   "tier": 4
+  },
+  {
+   "answer": "Sesame paste",
+   "tier": 4
+  },
+  {
+   "answer": "Black sesame paste",
+   "tier": 4
+  },
+  {
+   "answer": "Halva spread",
+   "tier": 4
+  },
+  {
+   "answer": "Chestnut spread",
+   "tier": 4
+  },
+  {
+   "answer": "Crème de marrons",
+   "tier": 4
+  },
+  {
+   "answer": "Apple butter",
+   "tier": 4
+  },
+  {
+   "answer": "Apple sauce",
+   "tier": 4
+  },
+  {
+   "answer": "Apple jelly",
+   "tier": 4
+  },
+  {
+   "answer": "Membrillo",
+   "tier": 4
+  },
+  {
+   "answer": "Quince paste",
+   "tier": 4
+  },
+  {
+   "answer": "Guava paste",
+   "tier": 4
+  },
+  {
+   "answer": "Guava jelly",
+   "tier": 4
+  },
+  {
+   "answer": "Pear butter",
+   "tier": 4
+  },
+  {
+   "answer": "Plum butter",
+   "tier": 4
+  },
+  {
+   "answer": "Powidl",
+   "tier": 4
+  },
+  {
+   "answer": "Lekvar",
+   "tier": 4
+  },
+  {
+   "answer": "Pumpkin butter",
+   "tier": 4
+  },
+  {
+   "answer": "Rosehip jam",
+   "tier": 4
+  },
+  {
+   "answer": "Rose petal jam",
+   "tier": 4
+  },
+  {
+   "answer": "Lingonberry jam",
+   "tier": 4
+  },
+  {
+   "answer": "Cloudberry jam",
+   "tier": 4
+  },
+  {
+   "answer": "Bilberry jam",
+   "tier": 4
+  },
+  {
+   "answer": "Gooseberry jam",
+   "tier": 4
+  },
+  {
+   "answer": "Rhubarb jam",
+   "tier": 4
+  },
+  {
+   "answer": "Mulberry jam",
+   "tier": 4
+  },
+  {
+   "answer": "Boysenberry jam",
+   "tier": 4
+  },
+  {
+   "answer": "Loganberry jam",
+   "tier": 4
+  },
+  {
+   "answer": "Damson jam",
+   "tier": 4
+  },
+  {
+   "answer": "Greengage jam",
+   "tier": 4
+  },
+  {
+   "answer": "Peach jam",
+   "tier": 4
+  },
+  {
+   "answer": "Pineapple jam",
+   "tier": 4
+  },
+  {
+   "answer": "Mango jam",
+   "tier": 4
+  },
+  {
+   "answer": "Melon and lemon jam",
+   "tier": 4
+  },
+  {
+   "answer": "Tomato jam",
+   "tier": 4
+  },
+  {
+   "answer": "Cumquat marmalade",
+   "tier": 4
+  },
+  {
+   "answer": "Kumquat marmalade",
+   "tier": 4
+  },
+  {
+   "answer": "Grapefruit marmalade",
+   "tier": 4
+  },
+  {
+   "answer": "Blood orange marmalade",
+   "tier": 4
+  },
+  {
+   "answer": "Marmalade with whisky",
+   "tier": 4
+  },
+  {
+   "answer": "Sunflower butter",
+   "tier": 4
+  },
+  {
+   "answer": "Sunflower seed butter",
+   "tier": 4
+  },
+  {
+   "answer": "Pistachio cream",
+   "tier": 4
+  },
+  {
+   "answer": "Pistachio spread",
+   "tier": 4
+  },
+  {
+   "answer": "Pistachio butter",
+   "tier": 4
+  },
+  {
+   "answer": "Macadamia butter",
+   "tier": 4
+  },
+  {
+   "answer": "Hazelnut butter",
+   "tier": 4
+  },
+  {
+   "answer": "Walnut butter",
+   "tier": 4
+  },
+  {
+   "answer": "Pecan butter",
+   "tier": 4
+  },
+  {
+   "answer": "Seed butter",
+   "tier": 4
+  },
+  {
+   "answer": "Marshmallow fluff",
+   "tier": 4
+  },
+  {
+   "answer": "Fluff",
+   "tier": 4
+  },
+  {
+   "answer": "Marshmallow creme",
+   "tier": 4
+  },
+  {
+   "answer": "Fluffernutter",
+   "tier": 4
+  },
+  {
+   "answer": "Chocolate",
+   "tier": 4
+  },
+  {
+   "answer": "Melted chocolate",
+   "tier": 4
+  },
+  {
+   "answer": "Chocolate butter",
+   "tier": 4
+  },
+  {
+   "answer": "Sweetened condensed milk",
+   "tier": 4
+  },
+  {
+   "answer": "Clotted cream",
+   "tier": 4
+  },
+  {
+   "answer": "Cream",
+   "tier": 4
+  },
+  {
+   "answer": "Whipped cream",
+   "tier": 4
+  },
+  {
+   "answer": "Crème fraîche",
+   "tier": 4
+  },
+  {
+   "answer": "Sour cream",
+   "tier": 4
+  },
+  {
+   "answer": "Yoghurt",
+   "tier": 4
+  },
+  {
+   "answer": "Custard",
+   "tier": 4
+  },
+  {
+   "answer": "Ice cream",
+   "tier": 4
+  },
+  {
+   "answer": "Schmaltz",
+   "tier": 4
+  },
+  {
+   "answer": "Chicken fat",
+   "tier": 4
+  },
+  {
+   "answer": "Griebenschmalz",
+   "tier": 4
+  },
+  {
+   "answer": "Smalec",
+   "tier": 4
+  },
+  {
+   "answer": "Bacon fat",
+   "tier": 4
+  },
+  {
+   "answer": "Bacon grease",
+   "tier": 4
+  },
+  {
+   "answer": "Duck fat",
+   "tier": 4
+  },
+  {
+   "answer": "Goose fat",
+   "tier": 4
+  },
+  {
+   "answer": "Bone marrow",
+   "tier": 4
+  },
+  {
+   "answer": "Marrow",
+   "tier": 4
+  },
+  {
+   "answer": "Beef dripping",
+   "tier": 4
+  },
+  {
+   "answer": "Mucky fat",
+   "tier": 4
+  },
+  {
+   "answer": "Suet",
+   "tier": 4
+  },
+  {
+   "answer": "Tallow",
+   "tier": 4
+  },
+  {
+   "answer": "Anchovy butter",
+   "tier": 4
+  },
+  {
+   "answer": "Anchovy paste",
+   "tier": 4
+  },
+  {
+   "answer": "Anchovies",
+   "tier": 4
+  },
+  {
+   "answer": "Sardines",
+   "tier": 4
+  },
+  {
+   "answer": "Mashed sardines",
+   "tier": 4
+  },
+  {
+   "answer": "Tuna",
+   "tier": 4
+  },
+  {
+   "answer": "Tuna mayo",
+   "tier": 4
+  },
+  {
+   "answer": "Tuna salad",
+   "tier": 4
+  },
+  {
+   "answer": "Egg salad",
+   "tier": 4
+  },
+  {
+   "answer": "Egg mayo",
+   "tier": 4
+  },
+  {
+   "answer": "Egg mayonnaise",
+   "tier": 4
+  },
+  {
+   "answer": "Mashed egg",
+   "tier": 4
+  },
+  {
+   "answer": "Curried egg",
+   "tier": 4
+  },
+  {
+   "answer": "Chicken salad",
+   "tier": 4
+  },
+  {
+   "answer": "Crab paste",
+   "tier": 4
+  },
+  {
+   "answer": "Smoked salmon pâté",
+   "tier": 4
+  },
+  {
+   "answer": "Mackerel pâté",
+   "tier": 4
+  },
+  {
+   "answer": "Cod roe",
+   "tier": 4
+  },
+  {
+   "answer": "Kalles Kaviar",
+   "tier": 4
+  },
+  {
+   "answer": "Kalles",
+   "tier": 4
+  },
+  {
+   "answer": "Caviar",
+   "tier": 4
+  },
+  {
+   "answer": "Taramosalata",
+   "tier": 4
+  },
+  {
+   "answer": "Ikra",
+   "tier": 4
+  },
+  {
+   "answer": "Lumpfish roe",
+   "tier": 4
+  },
+  {
+   "answer": "Mentaiko",
+   "tier": 4
+  },
+  {
+   "answer": "Sea urchin",
+   "tier": 4
+  },
+  {
+   "answer": "Uni",
+   "tier": 4
+  },
+  {
+   "answer": "Nduja",
+   "tier": 4
+  },
+  {
+   "answer": "Sobrasada",
+   "tier": 4
+  },
+  {
+   "answer": "Sobrassada",
+   "tier": 4
+  },
+  {
+   "answer": "Mett",
+   "tier": 4
+  },
+  {
+   "answer": "Steak tartare",
+   "tier": 4
+  },
+  {
+   "answer": "Corned beef",
+   "tier": 4
+  },
+  {
+   "answer": "Spam",
+   "tier": 4
+  },
+  {
+   "answer": "Mince",
+   "tier": 4
+  },
+  {
+   "answer": "Savoury mince",
+   "tier": 4
+  },
+  {
+   "answer": "Baked beans",
+   "tier": 4
+  },
+  {
+   "answer": "Mashed beans",
+   "tier": 4
+  },
+  {
+   "answer": "Refried beans",
+   "tier": 4
+  },
+  {
+   "answer": "Mashed banana",
+   "tier": 4
+  },
+  {
+   "answer": "Banana",
+   "tier": 4
+  },
+  {
+   "answer": "Mashed peas",
+   "tier": 4
+  },
+  {
+   "answer": "Mushy peas",
+   "tier": 4
+  },
+  {
+   "answer": "Pea smash",
+   "tier": 4
+  },
+  {
+   "answer": "Mashed potato",
+   "tier": 4
+  },
+  {
+   "answer": "Mashed pumpkin",
+   "tier": 4
+  },
+  {
+   "answer": "Mashed sweet potato",
+   "tier": 4
+  },
+  {
+   "answer": "Cheese",
+   "tier": 4
+  },
+  {
+   "answer": "Melted cheese",
+   "tier": 4
+  },
+  {
+   "answer": "Welsh rarebit",
+   "tier": 4
+  },
+  {
+   "answer": "Rarebit",
+   "tier": 4
+  },
+  {
+   "answer": "Cheese sauce",
+   "tier": 4
+  },
+  {
+   "answer": "Blue cheese",
+   "tier": 4
+  },
+  {
+   "answer": "Brie",
+   "tier": 4
+  },
+  {
+   "answer": "Camembert",
+   "tier": 4
+  },
+  {
+   "answer": "Feta",
+   "tier": 4
+  },
+  {
+   "answer": "Whipped feta",
+   "tier": 4
+  },
+  {
+   "answer": "Stracchino",
+   "tier": 4
+  },
+  {
+   "answer": "Burrata",
+   "tier": 4
+  },
+  {
+   "answer": "Obatzda",
+   "tier": 4
+  },
+  {
+   "answer": "Liptauer",
+   "tier": 4
+  },
+  {
+   "answer": "Cervelle de canut",
+   "tier": 4
+  },
+  {
+   "answer": "Pimento cheese",
+   "tier": 4
+  },
+  {
+   "answer": "Beer cheese",
+   "tier": 4
+  },
+  {
+   "answer": "Kaymak",
+   "tier": 4
+  },
+  {
+   "answer": "Ajvar",
+   "tier": 4
+  },
+  {
+   "answer": "Lutenitsa",
+   "tier": 4
+  },
+  {
+   "answer": "Zacusca",
+   "tier": 4
+  },
+  {
+   "answer": "Kopanisti",
+   "tier": 4
+  },
+  {
+   "answer": "Skordalia",
+   "tier": 4
+  },
+  {
+   "answer": "Fava",
+   "tier": 4
+  },
+  {
+   "answer": "Bean dip",
+   "tier": 4
+  },
+  {
+   "answer": "White bean dip",
+   "tier": 4
+  },
+  {
+   "answer": "Miso",
+   "tier": 4
+  },
+  {
+   "answer": "Miso butter",
+   "tier": 4
+  },
+  {
+   "answer": "Natto",
+   "tier": 4
+  },
+  {
+   "answer": "Kimchi",
+   "tier": 4
+  },
+  {
+   "answer": "Sambal",
+   "tier": 4
+  },
+  {
+   "answer": "Chilli paste",
+   "tier": 4
+  },
+  {
+   "answer": "Chilli oil",
+   "tier": 4
+  },
+  {
+   "answer": "Chili crisp",
+   "tier": 4
+  },
+  {
+   "answer": "Harissa",
+   "tier": 4
+  },
+  {
+   "answer": "Zhoug",
+   "tier": 4
+  },
+  {
+   "answer": "Chimichurri",
+   "tier": 4
+  },
+  {
+   "answer": "Horseradish",
+   "tier": 4
+  },
+  {
+   "answer": "Wasabi",
+   "tier": 4
+  },
+  {
+   "answer": "Curry paste",
+   "tier": 4
+  },
+  {
+   "answer": "Vegemite and avocado",
+   "tier": 4
+  },
+  {
+   "answer": "Truffle butter",
+   "tier": 4
+  },
+  {
+   "answer": "Herb butter",
+   "tier": 4
+  },
+  {
+   "answer": "Compound butter",
+   "tier": 4
+  },
+  {
+   "answer": "Brown butter",
+   "tier": 4
+  },
+  {
+   "answer": "Honey butter",
+   "tier": 4
+  },
+  {
+   "answer": "Maple butter",
+   "tier": 4
+  },
+  {
+   "answer": "Whipped butter",
+   "tier": 4
+  },
+  {
+   "answer": "Cinnamon butter",
+   "tier": 4
+  },
+  {
+   "answer": "Brandy butter",
+   "tier": 4
+  },
+  {
+   "answer": "Rum butter",
+   "tier": 4
+  },
+  {
+   "answer": "Nutritional yeast",
+   "tier": 4
+  },
+  {
+   "answer": "Toothpaste",
+   "tier": 4
+  },
+  {
+   "answer": "Gentleman's Relish paste",
+   "aliases": [
+    "Patum Peperium"
+   ],
+   "tier": 6,
+   "lore": "A spiced anchovy butter sold since 1828. The recipe is a secret said to be known to one person at a time."
+  },
+  {
+   "answer": "Sirop de Liège",
+   "aliases": [
+    "Liège syrup",
+    "Apple-pear syrup",
+    "Appelstroop"
+   ],
+   "tier": 6,
+   "lore": "A black-brown Belgian spread made by boiling apples and pears down for hours until almost nothing is left."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Topping",
+   "aliases": [
+    "Toast",
+    "Bread",
+    "Something",
+    "Anything",
+    "Food"
+   ],
+   "reason": "Which one? The deep wants a name."
+  },
+  {
+   "answer": "Egg",
+   "aliases": [
+    "Fried egg",
+    "Poached egg",
+    "Bacon",
+    "Ham",
+    "Sausage",
+    "Sliced tomato",
+    "Sliced cheese",
+    "Smoked salmon",
+    "Scrambled eggs",
+    "Mushrooms"
+   ],
+   "reason": "That sits on toast in pieces. The deep wants something you can spread."
+  },
+  {
+   "answer": "Knife",
+   "aliases": [
+    "Butter knife",
+    "Plate",
+    "Toaster"
+   ],
+   "reason": "Not for eating."
+  }
+ ],
+ "decoys": [
+  "Bitter",
+  "Batter",
+  "Jab",
+  "Money",
+  "Homey"
+ ],
+ "section": "Brands"
+}

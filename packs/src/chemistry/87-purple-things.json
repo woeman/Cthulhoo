@@ -1,0 +1,762 @@
+{
+ "id": "chemistry-purple-things",
+ "text": "Name something that is usually purple.",
+ "category": "misc",
+ "flavor": "Sea urchins and bruised twilight over the swell. Further down, purple is just another black.",
+ "rules": "Anything that is purple, violet or lilac, or mostly so, as people usually picture it.",
+ "answers": [
+  {
+   "answer": "Grapes",
+   "aliases": [
+    "Grape",
+    "Purple grapes",
+    "Red grapes",
+    "Graps"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Eggplant",
+   "aliases": [
+    "Eggplants",
+    "Aubergine",
+    "Aubergines"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Plum",
+   "aliases": [
+    "Plums",
+    "Purple plum",
+    "Prune",
+    "Prunes"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lavender",
+   "aliases": [
+    "Lavendar",
+    "Lavander",
+    "Lavender flowers"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Barney",
+   "aliases": [
+    "Barney the Dinosaur",
+    "Barny"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Violet",
+   "aliases": [
+    "Violets",
+    "Purple flower",
+    "Purple flowers",
+    "African violet",
+    "Pansy",
+    "Pansies"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Jacaranda",
+   "aliases": [
+    "Jacarandas",
+    "Jacaranda tree",
+    "Jakaranda",
+    "Jacaranda flowers"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Beetroot",
+   "aliases": [
+    "Beet",
+    "Beets",
+    "Beetroot juice"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Blackberry",
+   "aliases": [
+    "Blackberries",
+    "Mulberry",
+    "Mulberries",
+    "Blueberries",
+    "Boysenberry",
+    "Boysenberries"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cadbury",
+   "aliases": [
+    "Cadbury chocolate",
+    "Cadbury wrapper",
+    "Dairy Milk",
+    "Cadbury Dairy Milk",
+    "Freddo wrapper"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Purple cabbage",
+   "aliases": [
+    "Red cabbage",
+    "Red onion",
+    "Red onions",
+    "Purple onion",
+    "Purple carrot",
+    "Purple sweet potato",
+    "Purple potato",
+    "Radicchio",
+    "Purple cauliflower",
+    "Purple kale"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Passionfruit",
+   "aliases": [
+    "Fig",
+    "Figs",
+    "Acai",
+    "Acai bowl",
+    "Dragon fruit skin",
+    "Mangosteen",
+    "Purple corn"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grape juice",
+   "aliases": [
+    "Ribena",
+    "Blackcurrant juice",
+    "Grape Fanta",
+    "Purple Fanta",
+    "Grape soda",
+    "Grape drink",
+    "Red wine",
+    "Wine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grape jelly",
+   "aliases": [
+    "Purple jelly",
+    "Grape lollies",
+    "Purple Skittles",
+    "Purple Smarties",
+    "Purple M&M",
+    "Violet Crumble",
+    "Purple lollipop",
+    "Grape Hubba Bubba"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ube",
+   "aliases": [
+    "Ube ice cream",
+    "Taro",
+    "Taro bubble tea",
+    "Taro ice cream",
+    "Purple yam"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Amethyst",
+   "aliases": [
+    "Amethysts",
+    "Purple gem",
+    "Purple crystal",
+    "Tanzanite",
+    "Lepidolite"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bruise",
+   "aliases": [
+    "Bruises",
+    "Black and blue",
+    "Bruised knee"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sea urchin",
+   "aliases": [
+    "Purple sea urchin",
+    "Octopus",
+    "Jellyfish",
+    "Purple jellyfish",
+    "Sea slug",
+    "Nudibranch",
+    "Starfish",
+    "Purple starfish",
+    "Coral"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Purple swamphen",
+   "aliases": [
+    "Swamphen",
+    "Pukeko",
+    "Purple martin",
+    "Violet-backed starling",
+    "Purple sunbird",
+    "Peacock feathers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Butterfly",
+   "aliases": [
+    "Purple butterfly",
+    "Purple emperor",
+    "Moth"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lilac",
+   "aliases": [
+    "Lilacs",
+    "Wisteria",
+    "Iris",
+    "Irises",
+    "Orchid",
+    "Orchids",
+    "Petunia",
+    "Lupin",
+    "Hyacinth",
+    "Bougainvillea",
+    "Crocus",
+    "Heather",
+    "Thistle",
+    "Allium",
+    "Clematis",
+    "Hydrangea",
+    "Sweet pea",
+    "Morning glory",
+    "Fuchsia",
+    "Aster",
+    "Lilly pilly",
+    "Salvia",
+    "Verbena",
+    "Foxglove",
+    "Sage flowers",
+    "Rosemary flowers",
+    "Bluebell",
+    "Periwinkle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thanos",
+   "tier": 2
+  },
+  {
+   "answer": "Grimace",
+   "tier": 2
+  },
+  {
+   "answer": "Ursula",
+   "tier": 2
+  },
+  {
+   "answer": "Tinky Winky",
+   "tier": 2
+  },
+  {
+   "answer": "Twilight Sparkle",
+   "tier": 2
+  },
+  {
+   "answer": "Rarity",
+   "tier": 2
+  },
+  {
+   "answer": "Purple Minion",
+   "tier": 2,
+   "aliases": [
+    "Evil minion"
+   ]
+  },
+  {
+   "answer": "Gengar",
+   "tier": 2
+  },
+  {
+   "answer": "Mewtwo",
+   "tier": 2
+  },
+  {
+   "answer": "The Joker",
+   "tier": 2,
+   "aliases": [
+    "Joker's suit"
+   ]
+  },
+  {
+   "answer": "Spyro",
+   "tier": 2
+  },
+  {
+   "answer": "Violet Beauregarde",
+   "tier": 2
+  },
+  {
+   "answer": "Prince",
+   "tier": 2,
+   "aliases": [
+    "Purple Rain"
+   ]
+  },
+  {
+   "answer": "Rapunzel's dress",
+   "tier": 2,
+   "aliases": [
+    "Rapunzel"
+   ]
+  },
+  {
+   "answer": "Sofia the First",
+   "tier": 2,
+   "aliases": [
+    "Sofia"
+   ]
+  },
+  {
+   "answer": "Lumpy Space Princess",
+   "tier": 2
+  },
+  {
+   "answer": "Purple Wiggle",
+   "aliases": [
+    "Jeff",
+    "Jeff Wiggle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Unicorn",
+   "aliases": [
+    "Unicorns",
+    "Purple unicorn",
+    "Dragon",
+    "Purple dragon",
+    "Purple people eater",
+    "Monster"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wizard",
+   "aliases": [
+    "Wizard's hat",
+    "Wizard robe",
+    "Witch",
+    "Fairy",
+    "Fairy wings",
+    "Magic wand",
+    "Crystal ball",
+    "Genie lamp"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crown",
+   "aliases": [
+    "Royal robe",
+    "King's robe",
+    "Queen's robe",
+    "Robe",
+    "Cape",
+    "Velvet cape",
+    "Royalty"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sunset",
+   "aliases": [
+    "Twilight",
+    "Dusk",
+    "Purple sky",
+    "Night sky",
+    "Storm sky",
+    "Northern lights",
+    "Aurora"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Galaxy",
+   "aliases": [
+    "Nebula",
+    "Space",
+    "Uranus",
+    "Neptune"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Highlighter",
+   "aliases": [
+    "Purple highlighter",
+    "Purple pen",
+    "Purple texta",
+    "Purple crayon",
+    "Purple pencil",
+    "Purple paint",
+    "Purple glitter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hair",
+   "aliases": [
+    "Purple hair",
+    "Dyed hair",
+    "Purple hair dye",
+    "Hair dye",
+    "Purple lipstick",
+    "Eyeshadow",
+    "Purple eyeshadow",
+    "Nail polish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Balloon",
+   "aliases": [
+    "Purple balloon",
+    "Ribbon",
+    "Bow",
+    "Bag",
+    "Backpack",
+    "Umbrella",
+    "Purple umbrella"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Melbourne Storm",
+   "tier": 2,
+   "aliases": [
+    "Storm"
+   ]
+  },
+  {
+   "answer": "Fremantle Dockers",
+   "tier": 2,
+   "aliases": [
+    "Fremantle",
+    "Freo"
+   ]
+  },
+  {
+   "answer": "Sacramento Kings",
+   "tier": 2
+  },
+  {
+   "answer": "LA Lakers",
+   "tier": 2,
+   "aliases": [
+    "Lakers"
+   ]
+  },
+  {
+   "answer": "Baltimore Ravens",
+   "tier": 2
+  },
+  {
+   "answer": "Minnesota Vikings",
+   "tier": 2
+  },
+  {
+   "answer": "Grape ice cream",
+   "aliases": [
+    "Purple ice block",
+    "Purple slushie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bubble bath",
+   "aliases": [
+    "Bath bomb",
+    "Purple soap",
+    "Lavender soap",
+    "Lavender oil"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Purple Heart",
+   "aliases": [
+    "Heart emoji",
+    "Purple heart emoji"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ekans",
+   "tier": 2
+  },
+  {
+   "answer": "Arbok",
+   "tier": 2
+  },
+  {
+   "answer": "Koffing",
+   "tier": 2
+  },
+  {
+   "answer": "Rattata",
+   "tier": 2
+  },
+  {
+   "answer": "Muk",
+   "tier": 2
+  },
+  {
+   "answer": "Grimer",
+   "tier": 2
+  },
+  {
+   "answer": "Ditto",
+   "tier": 2
+  },
+  {
+   "answer": "Nidoking",
+   "tier": 2
+  },
+  {
+   "answer": "Venonat",
+   "tier": 2
+  },
+  {
+   "answer": "Espeon",
+   "tier": 2
+  },
+  {
+   "answer": "Gastly",
+   "tier": 2
+  },
+  {
+   "answer": "Haunter",
+   "tier": 2
+  },
+  {
+   "answer": "Twitch",
+   "tier": 2
+  },
+  {
+   "answer": "Yahoo",
+   "tier": 2
+  },
+  {
+   "answer": "Hulu",
+   "tier": 2
+  },
+  {
+   "answer": "Taco Bell",
+   "tier": 2
+  },
+  {
+   "answer": "Wine stain",
+   "aliases": [
+    "Grape stain",
+    "Beetroot stain",
+    "Blueberry stain",
+    "Stain"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ube halaya",
+   "tier": 3
+  },
+  {
+   "answer": "Purple rice",
+   "tier": 3,
+   "aliases": [
+    "Black rice"
+   ]
+  },
+  {
+   "answer": "Purple sticky rice",
+   "tier": 3
+  },
+  {
+   "answer": "Blue pea tea",
+   "tier": 3,
+   "aliases": [
+    "Butterfly pea tea"
+   ]
+  },
+  {
+   "answer": "Blackcurrant jam",
+   "tier": 3
+  },
+  {
+   "answer": "Elderberry",
+   "tier": 3,
+   "aliases": [
+    "Elderberries"
+   ]
+  },
+  {
+   "answer": "Damson",
+   "tier": 3
+  },
+  {
+   "answer": "Sloe",
+   "tier": 3
+  },
+  {
+   "answer": "Jaboticaba",
+   "tier": 3
+  },
+  {
+   "answer": "Lilly pilly berries",
+   "tier": 3,
+   "aliases": [
+    "Lillypilly fruit"
+   ]
+  },
+  {
+   "answer": "Purple congo potato",
+   "tier": 3
+  },
+  {
+   "answer": "Tyrian purple",
+   "tier": 3,
+   "aliases": [
+    "Royal purple"
+   ]
+  },
+  {
+   "answer": "Murex",
+   "tier": 3,
+   "aliases": [
+    "Murex snail",
+    "Bolinus brandaris"
+   ]
+  },
+  {
+   "answer": "Purple sea star",
+   "tier": 3,
+   "aliases": [
+    "Ochre sea star"
+   ]
+  },
+  {
+   "answer": "Purple sea snail",
+   "tier": 3,
+   "aliases": [
+    "Janthina",
+    "Violet snail"
+   ]
+  },
+  {
+   "answer": "Purple frog",
+   "tier": 3
+  },
+  {
+   "answer": "Purple-crowned lorikeet",
+   "tier": 3
+  },
+  {
+   "answer": "Purple-crowned fairy-wren",
+   "tier": 3
+  },
+  {
+   "answer": "Varied lorikeet",
+   "tier": 3
+  },
+  {
+   "answer": "Violet sabrewing",
+   "tier": 3
+  },
+  {
+   "answer": "Fluorite",
+   "tier": 3
+  },
+  {
+   "answer": "Purple fluorite",
+   "tier": 3
+  },
+  {
+   "answer": "Charoite",
+   "tier": 3
+  },
+  {
+   "answer": "Sugilite",
+   "tier": 3
+  },
+  {
+   "answer": "Kunzite",
+   "tier": 3
+  },
+  {
+   "answer": "Purple jade",
+   "tier": 3
+  },
+  {
+   "answer": "UV light",
+   "tier": 3,
+   "aliases": [
+    "Ultraviolet light",
+    "Black light"
+   ]
+  },
+  {
+   "answer": "Plasma ball",
+   "tier": 3
+  },
+  {
+   "answer": "Neon sign",
+   "tier": 3
+  },
+  {
+   "answer": "Glow stick",
+   "tier": 3
+  },
+  {
+   "answer": "Mauveine",
+   "aliases": [
+    "Mauve dye",
+    "Perkin's mauve"
+   ],
+   "tier": 6,
+   "lore": "The first man-made dye, found by accident in 1856 by William Perkin, aged 18, while trying to make a malaria medicine."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Pink",
+   "aliases": [
+    "Blue",
+    "Red",
+    "Colour",
+    "Purple"
+   ],
+   "reason": "Name a thing that is purple, not a colour."
+  }
+ ],
+ "section": "Starters"
+}

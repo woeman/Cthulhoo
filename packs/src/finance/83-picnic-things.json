@@ -1,0 +1,853 @@
+{
+ "id": "finance-picnic-things",
+ "text": "Name something you would take on a picnic.",
+ "category": "misc",
+ "flavor": "A rug on the grass by the shore, ants in single file, and the tide watching from a distance.",
+ "rules": "Anything you would pack for a picnic or find at one, including the foods, by its everyday name.",
+ "answers": [
+  {
+   "answer": "Picnic rug",
+   "aliases": [
+    "Rug",
+    "Blanket",
+    "Picnic blanket",
+    "Mat",
+    "Picnic mat",
+    "Tarp"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Picnic basket",
+   "aliases": [
+    "Basket",
+    "Hamper",
+    "Picnic hamper",
+    "Bascket",
+    "Wicker basket"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sandwiches",
+   "aliases": [
+    "Sandwich",
+    "Sandwhich",
+    "Sangas",
+    "Sanga",
+    "Sarnies",
+    "Sarnie",
+    "Sanger",
+    "Sandwitch",
+    "Rolls",
+    "Wraps"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Esky",
+   "aliases": [
+    "Cooler",
+    "Ice box",
+    "Chilly bin",
+    "Cooler bag",
+    "Cool box",
+    "Eskie"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fruit",
+   "aliases": [
+    "Fruits",
+    "Fruit salad",
+    "Froot"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Drinks",
+   "aliases": [
+    "Drink",
+    "Water",
+    "Water bottle",
+    "Juice",
+    "Cordial",
+    "Soft drink",
+    "Lemonade",
+    "Poppers",
+    "Juice boxes"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Chips",
+   "aliases": [
+    "Crisps",
+    "Potato chips",
+    "Twisties",
+    "Cheezels",
+    "Smiths",
+    "Corn chips",
+    "CCs"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cake",
+   "aliases": [
+    "Cakes",
+    "Cupcakes",
+    "Cupcake",
+    "Muffins",
+    "Muffin",
+    "Slice",
+    "Brownies",
+    "Banana bread"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Biscuits",
+   "aliases": [
+    "Biscuit",
+    "Cookies",
+    "Cookie",
+    "Bikkies",
+    "Bickies",
+    "Tim Tams",
+    "Anzac biscuits"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Plates",
+   "aliases": [
+    "Plate",
+    "Paper plates",
+    "Cups",
+    "Paper cups",
+    "Plastic cups",
+    "Cutlery",
+    "Knives and forks",
+    "Napkins",
+    "Serviettes"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Strawberries",
+   "tier": 2,
+   "aliases": [
+    "Strawberry"
+   ]
+  },
+  {
+   "answer": "Grapes",
+   "tier": 2
+  },
+  {
+   "answer": "Watermelon",
+   "tier": 2
+  },
+  {
+   "answer": "Apples",
+   "tier": 2,
+   "aliases": [
+    "Apple"
+   ]
+  },
+  {
+   "answer": "Bananas",
+   "tier": 2,
+   "aliases": [
+    "Banana"
+   ]
+  },
+  {
+   "answer": "Oranges",
+   "tier": 2,
+   "aliases": [
+    "Orange"
+   ]
+  },
+  {
+   "answer": "Mandarins",
+   "tier": 2,
+   "aliases": [
+    "Mandarin"
+   ]
+  },
+  {
+   "answer": "Cherries",
+   "tier": 2
+  },
+  {
+   "answer": "Melon",
+   "tier": 2,
+   "aliases": [
+    "Rockmelon",
+    "Honeydew"
+   ]
+  },
+  {
+   "answer": "Pineapple",
+   "tier": 2
+  },
+  {
+   "answer": "Mango",
+   "tier": 2,
+   "aliases": [
+    "Mangoes"
+   ]
+  },
+  {
+   "answer": "Blueberries",
+   "tier": 2
+  },
+  {
+   "answer": "Cheese",
+   "aliases": [
+    "Cheese platter",
+    "Cheese and crackers",
+    "Crackers",
+    "Jatz",
+    "Cruskits",
+    "Rice crackers",
+    "Grazing platter",
+    "Platter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dip",
+   "aliases": [
+    "Dips",
+    "Hummus",
+    "French onion dip",
+    "Guacamole",
+    "Salsa",
+    "Tzatziki",
+    "Carrot sticks",
+    "Celery sticks",
+    "Veggie sticks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sausage rolls",
+   "aliases": [
+    "Sausage roll",
+    "Party pies",
+    "Pies",
+    "Pasties",
+    "Quiche",
+    "Mini quiches",
+    "Spring rolls"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cold chicken",
+   "aliases": [
+    "Chicken",
+    "Roast chicken",
+    "Chicken drumsticks",
+    "Drumsticks",
+    "Chicken wings",
+    "Nuggets"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Salad",
+   "aliases": [
+    "Pasta salad",
+    "Potato salad",
+    "Coleslaw",
+    "Green salad",
+    "Rice salad",
+    "Garden salad"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ham",
+   "aliases": [
+    "Salami",
+    "Cold meats",
+    "Prosciutto",
+    "Devon",
+    "Boiled eggs",
+    "Hard-boiled eggs",
+    "Egg sandwiches",
+    "Curried eggs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bread",
+   "aliases": [
+    "Baguette",
+    "French stick",
+    "Bread rolls",
+    "Damper",
+    "Scones",
+    "Scones with jam and cream"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lamingtons",
+   "aliases": [
+    "Lamington",
+    "Fairy bread",
+    "Pavlova",
+    "Pav",
+    "Tart",
+    "Jelly",
+    "Jelly cups",
+    "Trifle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lollies",
+   "aliases": [
+    "Lolly",
+    "Chocolate",
+    "Chocolates",
+    "Snacks",
+    "Muesli bars",
+    "Muesli bar",
+    "Popcorn"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thermos",
+   "aliases": [
+    "Flask",
+    "Tea",
+    "Coffee",
+    "Hot chocolate",
+    "Thermos of tea",
+    "Cuppa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wine",
+   "aliases": [
+    "Champagne",
+    "Bubbly",
+    "Beer",
+    "Cider"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Barbecue",
+   "aliases": [
+    "BBQ",
+    "Barbie",
+    "Sausages",
+    "Snags",
+    "Sausage sizzle",
+    "Burgers",
+    "Hamburgers",
+    "Steak",
+    "Tongs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ice",
+   "aliases": [
+    "Ice packs",
+    "Ice pack",
+    "Ice bricks",
+    "Ice blocks",
+    "Icy poles",
+    "Ice cream"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ball",
+   "aliases": [
+    "Footy",
+    "Football",
+    "Soccer ball",
+    "Frisbee",
+    "Cricket set",
+    "Bat and ball",
+    "Beach cricket",
+    "Bocce",
+    "Kite",
+    "Quoits",
+    "Totem tennis",
+    "Badminton"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cards",
+   "tier": 2,
+   "aliases": [
+    "Deck of cards",
+    "Playing cards"
+   ]
+  },
+  {
+   "answer": "Board game",
+   "tier": 2,
+   "aliases": [
+    "Board games"
+   ]
+  },
+  {
+   "answer": "Uno",
+   "tier": 2
+  },
+  {
+   "answer": "Book",
+   "tier": 2,
+   "aliases": [
+    "Books"
+   ]
+  },
+  {
+   "answer": "Magazine",
+   "tier": 2
+  },
+  {
+   "answer": "Sunscreen",
+   "aliases": [
+    "Sunblock",
+    "Suncream",
+    "Hat",
+    "Sunhat",
+    "Sunglasses",
+    "Sunnies",
+    "Umbrella",
+    "Sun umbrella",
+    "Shade",
+    "Gazebo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Insect repellent",
+   "aliases": [
+    "Bug spray",
+    "Aerogard",
+    "Rid",
+    "Mozzie spray",
+    "Fly spray",
+    "Repellent"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ants",
+   "aliases": [
+    "Ant",
+    "Flies",
+    "Fly",
+    "Bees",
+    "Bee",
+    "Wasps",
+    "Mosquitoes",
+    "Mozzies",
+    "Seagulls",
+    "Magpies",
+    "Ibis",
+    "Bin chickens"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chairs",
+   "aliases": [
+    "Chair",
+    "Camp chairs",
+    "Camping chairs",
+    "Folding chairs",
+    "Picnic table",
+    "Table",
+    "Park bench"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bin bag",
+   "aliases": [
+    "Rubbish bag",
+    "Garbage bag",
+    "Bin",
+    "Rubbish bin",
+    "Trash bag"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wet wipes",
+   "aliases": [
+    "Wipes",
+    "Baby wipes",
+    "Tissues",
+    "Paper towel",
+    "Hand sanitiser",
+    "Hand sanitizer",
+    "Tea towel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bottle opener",
+   "aliases": [
+    "Corkscrew",
+    "Can opener",
+    "Cheese knife",
+    "Chopping board",
+    "Knife",
+    "Sharp knife"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Speaker",
+   "aliases": [
+    "Music",
+    "Radio",
+    "Bluetooth speaker",
+    "Guitar",
+    "Ukulele"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Phone",
+   "aliases": [
+    "Camera",
+    "Photos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Friends",
+   "aliases": [
+    "Family",
+    "Dog",
+    "Pets",
+    "Teddy bear",
+    "Teddy",
+    "Teddy bears' picnic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Park",
+   "aliases": [
+    "Grass",
+    "Tree",
+    "Shade tree",
+    "Beach",
+    "Lake",
+    "River",
+    "Garden"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tomato sauce",
+   "aliases": [
+    "Sauce",
+    "Ketchup",
+    "Mustard",
+    "Mayo",
+    "Mayonnaise",
+    "Butter",
+    "Vegemite",
+    "Jam"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pikelets",
+   "aliases": [
+    "Pancakes",
+    "Crumpets",
+    "Scrolls",
+    "Cinnamon scrolls",
+    "Croissants"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sushi",
+   "aliases": [
+    "Sushi rolls",
+    "Rice paper rolls",
+    "Dumplings",
+    "Onigiri",
+    "Samosas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nuts",
+   "aliases": [
+    "Trail mix",
+    "Scroggin",
+    "Dried fruit",
+    "Sultanas",
+    "Raisins",
+    "Almonds",
+    "Peanuts"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yoghurt",
+   "aliases": [
+    "Yogurt",
+    "Yoghurt tubes",
+    "Cheese sticks",
+    "Cheese strings",
+    "Babybel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jug",
+   "aliases": [
+    "Lemonade jug",
+    "Drink bottle",
+    "Pitcher"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cooler bags",
+   "aliases": [
+    "Backpack",
+    "Bag",
+    "Picnic backpack",
+    "Tote bag"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pizza",
+   "aliases": [
+    "Cold pizza",
+    "Pizza slices"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pie",
+   "aliases": [
+    "Apple pie",
+    "Fruit pie",
+    "Meat pie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pickles",
+   "aliases": [
+    "Gherkins",
+    "Olives",
+    "Pickled onions",
+    "Antipasto"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scotch eggs",
+   "tier": 3
+  },
+  {
+   "answer": "Pork pie",
+   "tier": 3
+  },
+  {
+   "answer": "Ploughman's lunch",
+   "tier": 3
+  },
+  {
+   "answer": "Cucumber sandwiches",
+   "tier": 3
+  },
+  {
+   "answer": "Egg and cress sandwiches",
+   "tier": 3
+  },
+  {
+   "answer": "Coronation chicken",
+   "tier": 3
+  },
+  {
+   "answer": "Bánh mì",
+   "tier": 3
+  },
+  {
+   "answer": "Kimbap",
+   "tier": 3,
+   "aliases": [
+    "Gimbap"
+   ]
+  },
+  {
+   "answer": "Pan bagnat",
+   "tier": 3
+  },
+  {
+   "answer": "Empanadas",
+   "tier": 3
+  },
+  {
+   "answer": "Arancini",
+   "tier": 3
+  },
+  {
+   "answer": "Falafel",
+   "tier": 3
+  },
+  {
+   "answer": "Dolmades",
+   "tier": 3,
+   "aliases": [
+    "Dolmas"
+   ]
+  },
+  {
+   "answer": "Spanakopita",
+   "tier": 3
+  },
+  {
+   "answer": "Quiche Lorraine",
+   "tier": 3
+  },
+  {
+   "answer": "Frittata",
+   "tier": 3
+  },
+  {
+   "answer": "Tortilla española",
+   "tier": 3,
+   "aliases": [
+    "Spanish omelette"
+   ]
+  },
+  {
+   "answer": "Terrine",
+   "tier": 3
+  },
+  {
+   "answer": "Pâté",
+   "tier": 3
+  },
+  {
+   "answer": "Gingerbeer",
+   "tier": 3
+  },
+  {
+   "answer": "Iced tea",
+   "tier": 3
+  },
+  {
+   "answer": "Pimm's",
+   "tier": 3
+  },
+  {
+   "answer": "Sparkling apple juice",
+   "tier": 3
+  },
+  {
+   "answer": "Elderflower cordial",
+   "tier": 3
+  },
+  {
+   "answer": "Gingham",
+   "tier": 3,
+   "aliases": [
+    "Checked tablecloth",
+    "Tablecloth"
+   ]
+  },
+  {
+   "answer": "Candles",
+   "tier": 3
+  },
+  {
+   "answer": "Citronella candle",
+   "tier": 3,
+   "aliases": [
+    "Citronella"
+   ]
+  },
+  {
+   "answer": "Fairy lights",
+   "tier": 3
+  },
+  {
+   "answer": "Bunting",
+   "tier": 3
+  },
+  {
+   "answer": "Croquet",
+   "tier": 3,
+   "aliases": [
+    "Croquet set"
+   ]
+  },
+  {
+   "answer": "Egg and spoon race",
+   "tier": 3
+  },
+  {
+   "answer": "Sack race",
+   "tier": 3
+  },
+  {
+   "answer": "Three-legged race",
+   "tier": 3
+  },
+  {
+   "answer": "Tug of war",
+   "tier": 3
+  },
+  {
+   "answer": "Yogi Bear",
+   "tier": 3,
+   "aliases": [
+    "Pic-a-nic basket"
+   ]
+  },
+  {
+   "answer": "Boo-Boo",
+   "tier": 3
+  },
+  {
+   "answer": "Furoshiki",
+   "tier": 6,
+   "lore": "A square Japanese cloth knotted around a lunch box or bottles to carry them. Untie it at the picnic and it can be your placemat."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Picnic",
+   "aliases": [
+    "Picnics",
+    "Outing",
+    "Day out"
+   ],
+   "reason": "That is the outing itself. What do you take?"
+  }
+ ],
+ "section": "Money in culture"
+}

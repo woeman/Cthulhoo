@@ -1,0 +1,731 @@
+{
+ "id": "accounting-things-with-buttons",
+ "text": "Name something that has buttons.",
+ "category": "misc",
+ "flavor": "Press one and something hums to life. Some buttons down here are best left alone.",
+ "rules": "Anything that has buttons to press, or buttons to do up, by its everyday name.",
+ "answers": [
+  {
+   "answer": "Phone",
+   "aliases": [
+    "Phones",
+    "Mobile",
+    "Mobile phone",
+    "Cell phone",
+    "Telephone",
+    "Smartphone",
+    "iPhone",
+    "Fone"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Remote",
+   "aliases": [
+    "Remote control",
+    "TV remote",
+    "Controller",
+    "Clicker",
+    "Remote controll"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Keyboard",
+   "aliases": [
+    "Keyboards",
+    "Computer keyboard",
+    "Keybord"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Shirt",
+   "aliases": [
+    "Shirts",
+    "Button-up shirt",
+    "School shirt",
+    "Polo shirt",
+    "Shurt"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lift",
+   "aliases": [
+    "Elevator",
+    "Lifts",
+    "Elevators",
+    "Elevater"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Calculator",
+   "aliases": [
+    "Calculators",
+    "Calcuator",
+    "Calulator",
+    "Calculater"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Game controller",
+   "aliases": [
+    "Gamepad",
+    "PlayStation controller",
+    "Xbox controller",
+    "Switch controller",
+    "Joy-Con",
+    "Joystick",
+    "Video game controller"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Coat",
+   "aliases": [
+    "Coats",
+    "Jacket",
+    "Jackets",
+    "Cardigan",
+    "Cardi",
+    "Blazer",
+    "School blazer",
+    "Raincoat"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Microwave",
+   "aliases": [
+    "Microwaves",
+    "Microwave oven",
+    "Mikrowave"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Doorbell",
+   "aliases": [
+    "Doorbells",
+    "Buzzer",
+    "Intercom"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Computer",
+   "aliases": [
+    "Laptop",
+    "Computer mouse",
+    "Mouse",
+    "Mice",
+    "PC"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "TV",
+   "aliases": [
+    "Television",
+    "Telly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Video game",
+   "aliases": [
+    "Gameboy",
+    "Nintendo Switch",
+    "Nintendo DS",
+    "Arcade machine",
+    "Arcade game",
+    "Pinball machine",
+    "PlayStation",
+    "Xbox"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Washing machine",
+   "aliases": [
+    "Washer",
+    "Dryer",
+    "Clothes dryer",
+    "Dishwasher"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oven",
+   "aliases": [
+    "Stove",
+    "Cooktop",
+    "Air fryer",
+    "Toaster",
+    "Kettle",
+    "Blender",
+    "Food processor",
+    "Coffee machine",
+    "Rice cooker",
+    "Thermomix",
+    "Bread maker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "ATM",
+   "aliases": [
+    "Cash machine",
+    "Bank machine",
+    "Eftpos machine",
+    "Eftpos",
+    "Card machine",
+    "Payment terminal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vending machine",
+   "aliases": [
+    "Vending machines",
+    "Drink machine",
+    "Snack machine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Car",
+   "aliases": [
+    "Cars",
+    "Car radio",
+    "Dashboard",
+    "Car keys",
+    "Key fob",
+    "Car key",
+    "Car stereo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Radio",
+   "aliases": [
+    "Stereo",
+    "Speaker",
+    "Bluetooth speaker",
+    "CD player",
+    "Record player",
+    "iPod",
+    "MP3 player",
+    "Walkman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Camera",
+   "aliases": [
+    "Cameras",
+    "Digital camera",
+    "Camera phone"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Watch",
+   "aliases": [
+    "Watches",
+    "Wristwatch",
+    "Digital watch",
+    "Stopwatch",
+    "Smart watch",
+    "Fitbit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alarm clock",
+   "aliases": [
+    "Clock",
+    "Alarm",
+    "Clock radio"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pedestrian crossing",
+   "aliases": [
+    "Crossing button",
+    "Traffic light button",
+    "Walk button",
+    "Pedestrian button",
+    "Beg button"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jeans",
+   "aliases": [
+    "Pants",
+    "Trousers",
+    "Shorts",
+    "Overalls",
+    "Dungarees",
+    "Skirt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dress",
+   "aliases": [
+    "Dresses",
+    "Pyjamas",
+    "Pajamas",
+    "PJs",
+    "Onesie",
+    "Baby clothes",
+    "Uniform",
+    "Cardigans"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Teddy bear",
+   "aliases": [
+    "Teddy",
+    "Teddy bear eyes",
+    "Toy",
+    "Toys",
+    "Soft toy",
+    "Talking toy",
+    "Toy car remote",
+    "Remote control car",
+    "RC car"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Piano",
+   "aliases": [
+    "Keyboard piano",
+    "Accordion",
+    "Trumpet",
+    "Trumpet valves",
+    "Saxophone",
+    "Clarinet",
+    "Flute",
+    "Synthesiser",
+    "Synthesizer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fire alarm",
+   "aliases": [
+    "Alarm button",
+    "Emergency button",
+    "Panic button",
+    "Big red button",
+    "Stop button",
+    "Emergency stop"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toilet",
+   "aliases": [
+    "Toilet flush",
+    "Flush button",
+    "Dual flush"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Light switch",
+   "aliases": [
+    "Switch",
+    "Switches",
+    "Power point",
+    "Power switch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Printer",
+   "aliases": [
+    "Photocopier",
+    "Copier",
+    "Scanner",
+    "Fax machine",
+    "Fax"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hair dryer",
+   "aliases": [
+    "Shaver",
+    "Electric toothbrush",
+    "Electric razor",
+    "Straightener",
+    "Hair straightener"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vacuum cleaner",
+   "aliases": [
+    "Vacuum",
+    "Robot vacuum",
+    "Roomba",
+    "Hoover"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fan",
+   "aliases": [
+    "Ceiling fan",
+    "Air conditioner",
+    "Air con",
+    "Heater",
+    "Thermostat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bus",
+   "aliases": [
+    "Bus stop button",
+    "Stop button on the bus",
+    "Train",
+    "Tram",
+    "Train doors"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Garage door opener",
+   "aliases": [
+    "Garage remote",
+    "Gate remote",
+    "Gate opener"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Treadmill",
+   "aliases": [
+    "Exercise bike",
+    "Rowing machine",
+    "Gym machine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Torch",
+   "aliases": [
+    "Flashlight",
+    "Head torch",
+    "Lamp",
+    "Night light"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pen",
+   "aliases": [
+    "Clicky pen",
+    "Retractable pen",
+    "Click pen",
+    "Biro",
+    "Mechanical pencil",
+    "Pencil"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tablet",
+   "aliases": [
+    "iPad",
+    "Kindle",
+    "E-reader",
+    "Nintendo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cash register",
+   "aliases": [
+    "Till",
+    "Checkout",
+    "Self-checkout",
+    "Register"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pinball",
+   "aliases": [
+    "Claw machine",
+    "Crane game",
+    "Arcade"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jukebox",
+   "tier": 2
+  },
+  {
+   "answer": "Cockpit",
+   "aliases": [
+    "Plane cockpit",
+    "Spaceship controls",
+    "Control panel",
+    "Control room",
+    "Control board"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cushion",
+   "aliases": [
+    "Couch cushions",
+    "Sofa",
+    "Couch",
+    "Chesterfield",
+    "Button-back chair",
+    "Pillow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Doctor's jacket",
+   "aliases": [
+    "Lab coat",
+    "Chef's jacket",
+    "Police uniform",
+    "Soldier's uniform",
+    "Army jacket"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gingerbread man",
+   "aliases": [
+    "Gingerbread men",
+    "Snowman",
+    "Snowmen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toy phone",
+   "aliases": [
+    "Toy cash register",
+    "Toy laptop",
+    "Baby toy",
+    "Busy board",
+    "Sound book"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Button jar",
+   "aliases": [
+    "Button tin",
+    "Sewing kit",
+    "Sewing box",
+    "Sewing machine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Buzz Lightyear",
+   "aliases": [
+    "Toy robot",
+    "Robot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Drum machine",
+   "aliases": [
+    "DJ deck",
+    "Mixing desk",
+    "Sound desk",
+    "Launchpad"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Typewriter",
+   "tier": 3
+  },
+  {
+   "answer": "Telegraph key",
+   "tier": 3,
+   "aliases": [
+    "Morse key"
+   ]
+  },
+  {
+   "answer": "Bingo machine",
+   "tier": 3
+  },
+  {
+   "answer": "Coraline",
+   "tier": 3,
+   "aliases": [
+    "Button eyes"
+   ]
+  },
+  {
+   "answer": "Paddington",
+   "tier": 3,
+   "aliases": [
+    "Duffle coat",
+    "Duffel coat"
+   ]
+  },
+  {
+   "answer": "Pea coat",
+   "tier": 3
+  },
+  {
+   "answer": "Trench coat",
+   "tier": 3
+  },
+  {
+   "answer": "Self-destruct button",
+   "tier": 3
+  },
+  {
+   "answer": "Ejector seat",
+   "tier": 3,
+   "aliases": [
+    "Eject button"
+   ]
+  },
+  {
+   "answer": "Button mushroom",
+   "tier": 3,
+   "aliases": [
+    "Button mushrooms"
+   ]
+  },
+  {
+   "answer": "Button quail",
+   "tier": 3
+  },
+  {
+   "answer": "Belly button",
+   "tier": 3
+  },
+  {
+   "answer": "Cute as a button",
+   "tier": 3
+  },
+  {
+   "answer": "Spacebar",
+   "tier": 3
+  },
+  {
+   "answer": "Enter key",
+   "tier": 3
+  },
+  {
+   "answer": "Numpad",
+   "tier": 3
+  },
+  {
+   "answer": "Arrow keys",
+   "tier": 3
+  },
+  {
+   "answer": "Mixing console",
+   "tier": 3
+  },
+  {
+   "answer": "Theremin",
+   "tier": 3
+  },
+  {
+   "answer": "Bayan",
+   "tier": 3,
+   "aliases": [
+    "Button accordion"
+   ]
+  },
+  {
+   "answer": "Concertina",
+   "tier": 3
+  },
+  {
+   "answer": "Ventilator",
+   "tier": 3
+  },
+  {
+   "answer": "Defibrillator",
+   "tier": 3,
+   "aliases": [
+    "Defib"
+   ]
+  },
+  {
+   "answer": "Hospital bed controls",
+   "tier": 3
+  },
+  {
+   "answer": "Nurse call button",
+   "tier": 3
+  },
+  {
+   "answer": "Kiosk",
+   "tier": 3,
+   "aliases": [
+    "Touch screen kiosk"
+   ]
+  },
+  {
+   "answer": "Ticket machine",
+   "tier": 3
+  },
+  {
+   "answer": "Parking meter",
+   "tier": 3
+  },
+  {
+   "answer": "Parking machine",
+   "tier": 3
+  },
+  {
+   "answer": "Metcard machine",
+   "tier": 3,
+   "aliases": [
+    "Opal machine",
+    "Myki machine"
+   ]
+  },
+  {
+   "answer": "Bandoneon",
+   "tier": 6,
+   "lore": "A squeezebox with buttons on both ends, the voice of Argentine tango. It was first made in Germany for church music."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Zip",
+   "aliases": [
+    "Zipper",
+    "Velcro",
+    "Laces",
+    "Shoelaces"
+   ],
+   "reason": "That does up another way, with no buttons."
+  }
+ ],
+ "section": "Starters"
+}

@@ -1,0 +1,1044 @@
+{
+ "id": "finance-holiday-things",
+ "text": "Name something to do with going on holiday.",
+ "category": "misc",
+ "flavor": "Bags packed, a long drive to the coast, and a cabin by the water. Nobody mentions what lives in the bay.",
+ "rules": "Anything you pack, use, see or do when you go away on a holiday or trip, by its everyday name.",
+ "answers": [
+  {
+   "answer": "Suitcase",
+   "aliases": [
+    "Suitcases",
+    "Luggage",
+    "Bags",
+    "Bag",
+    "Lugage",
+    "Backpack",
+    "Bags packed",
+    "Packing"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Plane",
+   "aliases": [
+    "Aeroplane",
+    "Airplane",
+    "Flight",
+    "Flying",
+    "Plain",
+    "Aeroplain",
+    "Jet"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hotel",
+   "aliases": [
+    "Hotels",
+    "Motel",
+    "Resort",
+    "Hotel room",
+    "Hostel",
+    "Airbnb",
+    "B&B",
+    "Bed and breakfast",
+    "Apartment",
+    "Holiday house",
+    "Holiday home",
+    "Cabin"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Beach",
+   "aliases": [
+    "Beaches",
+    "Seaside",
+    "Beech"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Passport",
+   "aliases": [
+    "Passports",
+    "Pasport",
+    "Visa"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Camera",
+   "aliases": [
+    "Photos",
+    "Photo",
+    "Pictures",
+    "Taking photos",
+    "Selfie",
+    "Selfies",
+    "Holiday snaps"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Swimming",
+   "aliases": [
+    "Swim",
+    "Pool",
+    "Swimming pool",
+    "Resort pool",
+    "Hotel pool"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Road trip",
+   "aliases": [
+    "Car trip",
+    "Long drive",
+    "Driving",
+    "Drive",
+    "Car",
+    "Car ride",
+    "Are we there yet"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Airport",
+   "aliases": [
+    "Airports",
+    "Terminal"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Camping",
+   "aliases": [
+    "Camp",
+    "Tent",
+    "Tents",
+    "Caravan",
+    "Campervan",
+    "Caravan park",
+    "Campsite"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sunscreen",
+   "aliases": [
+    "Sunblock",
+    "Sun cream",
+    "Hat",
+    "Sunglasses",
+    "Sunnies",
+    "Swimmers",
+    "Bathers",
+    "Togs",
+    "Thongs",
+    "Flip-flops",
+    "Sandals"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tickets",
+   "aliases": [
+    "Ticket",
+    "Boarding pass",
+    "Plane tickets",
+    "Train tickets",
+    "Booking",
+    "Bookings",
+    "Itinerary",
+    "Travel insurance"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Map",
+   "aliases": [
+    "Maps",
+    "GPS",
+    "Sat nav",
+    "Google Maps",
+    "Guidebook",
+    "Tour guide",
+    "Travel guide",
+    "Compass"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Souvenirs",
+   "aliases": [
+    "Souvenir",
+    "Gift shop",
+    "Fridge magnet",
+    "Magnets",
+    "Postcard",
+    "Postcards",
+    "Snow globe",
+    "T-shirt",
+    "Keyring",
+    "Presents"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sightseeing",
+   "aliases": [
+    "Tour",
+    "Tours",
+    "Bus tour",
+    "Tour bus",
+    "Walking tour",
+    "Landmarks",
+    "Museum",
+    "Museums",
+    "Art gallery",
+    "Monuments",
+    "Famous places"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Train",
+   "aliases": [
+    "Trains",
+    "Bus",
+    "Buses",
+    "Coach",
+    "Ferry",
+    "Ferries",
+    "Boat",
+    "Taxi",
+    "Uber",
+    "Hire car",
+    "Rental car",
+    "Tram",
+    "Subway",
+    "Metro",
+    "Underground",
+    "Tube"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Theme park",
+   "tier": 2,
+   "aliases": [
+    "Theme parks"
+   ]
+  },
+  {
+   "answer": "Disneyland",
+   "tier": 2,
+   "aliases": [
+    "Disney World",
+    "Disneyland Paris"
+   ]
+  },
+  {
+   "answer": "Dreamworld",
+   "tier": 2
+  },
+  {
+   "answer": "Movie World",
+   "tier": 2
+  },
+  {
+   "answer": "Sea World",
+   "tier": 2
+  },
+  {
+   "answer": "Wet 'n' Wild",
+   "tier": 2
+  },
+  {
+   "answer": "Universal Studios",
+   "tier": 2
+  },
+  {
+   "answer": "Legoland",
+   "tier": 2
+  },
+  {
+   "answer": "Luna Park",
+   "tier": 2
+  },
+  {
+   "answer": "Water park",
+   "tier": 2
+  },
+  {
+   "answer": "Zoo",
+   "aliases": [
+    "Zoos",
+    "Aquarium",
+    "Wildlife park",
+    "Safari",
+    "Animal park",
+    "Koala sanctuary"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Restaurant",
+   "aliases": [
+    "Restaurants",
+    "Eating out",
+    "Room service",
+    "Buffet",
+    "Breakfast buffet",
+    "Takeaway",
+    "Fish and chips",
+    "Ice cream",
+    "Gelato",
+    "Street food",
+    "Local food"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shopping",
+   "aliases": [
+    "Shops",
+    "Markets",
+    "Market",
+    "Night markets",
+    "Duty free",
+    "Outlet shopping"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Relaxing",
+   "aliases": [
+    "Relax",
+    "Rest",
+    "Sleeping in",
+    "Sleep in",
+    "Lazy days",
+    "Reading",
+    "Book",
+    "Books",
+    "Holiday reading",
+    "Sun lounger",
+    "Banana lounge",
+    "Hammock"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mountains",
+   "aliases": [
+    "Mountain",
+    "Snow",
+    "Skiing",
+    "Ski trip",
+    "Snowboarding",
+    "Snow trip",
+    "Ski resort",
+    "Hiking",
+    "Bushwalking",
+    "Bushwalk",
+    "Walking",
+    "Trekking"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Island",
+   "tier": 2,
+   "aliases": [
+    "Islands",
+    "Tropical island"
+   ]
+  },
+  {
+   "answer": "Bali",
+   "tier": 2
+  },
+  {
+   "answer": "Fiji",
+   "tier": 2
+  },
+  {
+   "answer": "Hawaii",
+   "tier": 2
+  },
+  {
+   "answer": "Gold Coast",
+   "tier": 2
+  },
+  {
+   "answer": "Sunshine Coast",
+   "tier": 2
+  },
+  {
+   "answer": "Byron Bay",
+   "tier": 2
+  },
+  {
+   "answer": "Cairns",
+   "tier": 2
+  },
+  {
+   "answer": "Great Barrier Reef",
+   "tier": 2
+  },
+  {
+   "answer": "Tasmania",
+   "tier": 2
+  },
+  {
+   "answer": "New Zealand",
+   "tier": 2
+  },
+  {
+   "answer": "Queenstown",
+   "tier": 2
+  },
+  {
+   "answer": "Uluru",
+   "tier": 2
+  },
+  {
+   "answer": "Phuket",
+   "tier": 2
+  },
+  {
+   "answer": "Thailand",
+   "tier": 2
+  },
+  {
+   "answer": "Paris",
+   "tier": 2,
+   "aliases": [
+    "Eiffel Tower"
+   ]
+  },
+  {
+   "answer": "London",
+   "tier": 2,
+   "aliases": [
+    "Big Ben"
+   ]
+  },
+  {
+   "answer": "New York",
+   "tier": 2,
+   "aliases": [
+    "Statue of Liberty"
+   ]
+  },
+  {
+   "answer": "Rome",
+   "tier": 2,
+   "aliases": [
+    "Colosseum"
+   ]
+  },
+  {
+   "answer": "Tokyo",
+   "tier": 2,
+   "aliases": [
+    "Japan"
+   ]
+  },
+  {
+   "answer": "Italy",
+   "tier": 2
+  },
+  {
+   "answer": "Spain",
+   "tier": 2
+  },
+  {
+   "answer": "Greece",
+   "tier": 2
+  },
+  {
+   "answer": "Europe",
+   "tier": 2
+  },
+  {
+   "answer": "America",
+   "tier": 2,
+   "aliases": [
+    "USA"
+   ]
+  },
+  {
+   "answer": "Singapore",
+   "tier": 2
+  },
+  {
+   "answer": "Hong Kong",
+   "tier": 2
+  },
+  {
+   "answer": "Vietnam",
+   "tier": 2
+  },
+  {
+   "answer": "Snorkelling",
+   "aliases": [
+    "Snorkeling",
+    "Snorkel",
+    "Scuba diving",
+    "Diving",
+    "Surfing",
+    "Kayaking",
+    "Fishing",
+    "Boat trip",
+    "Jet skiing",
+    "Parasailing",
+    "Banana boat",
+    "Paddleboarding"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Holiday clothes",
+   "aliases": [
+    "Clothes",
+    "Pyjamas",
+    "Toiletries",
+    "Toothbrush",
+    "Toothpaste",
+    "Wash bag",
+    "Toiletry bag",
+    "Shampoo",
+    "Medicine",
+    "First aid kit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Phone",
+   "aliases": [
+    "Phone charger",
+    "Charger",
+    "Power adapter",
+    "Adapter",
+    "Travel adapter",
+    "Headphones",
+    "iPad",
+    "Tablet",
+    "Laptop",
+    "Power bank"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Money",
+   "aliases": [
+    "Cash",
+    "Spending money",
+    "Foreign money",
+    "Currency",
+    "Credit card",
+    "Travel card",
+    "Wallet",
+    "Money belt",
+    "Exchange rate"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snacks",
+   "aliases": [
+    "Snacks for the car",
+    "Road trip snacks",
+    "Lollies",
+    "Chips",
+    "Water bottle",
+    "Drink bottle",
+    "Esky",
+    "Cooler",
+    "Picnic",
+    "Picnics"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Neck pillow",
+   "aliases": [
+    "Travel pillow",
+    "Pillow",
+    "Blanket",
+    "Eye mask",
+    "Ear plugs",
+    "Jet lag",
+    "Plane food",
+    "In-flight movies",
+    "Movies on the plane"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Holiday",
+   "aliases": [
+    "Holidays",
+    "Vacation",
+    "Vacay",
+    "Getaway",
+    "Trip",
+    "Trips",
+    "Travel",
+    "Travelling",
+    "Traveling",
+    "Journey",
+    "Adventure",
+    "Staycation",
+    "Weekend away",
+    "Break"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "School holidays",
+   "aliases": [
+    "Summer holidays",
+    "Christmas holidays",
+    "Easter holidays",
+    "Winter holidays",
+    "Long weekend",
+    "Public holiday",
+    "Annual leave",
+    "Day off"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Family",
+   "aliases": [
+    "Family holiday",
+    "Grandparents",
+    "Visiting family",
+    "Visiting relatives",
+    "Cousins",
+    "Friends",
+    "Holiday friends"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Video call",
+   "aliases": [
+    "Calling home",
+    "Travel diary",
+    "Holiday diary",
+    "Journal",
+    "Scrapbook",
+    "Photo album"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sunburn",
+   "aliases": [
+    "Sunburnt",
+    "Tan",
+    "Suntan",
+    "Tan lines",
+    "Mozzie bites",
+    "Mosquito bites",
+    "Car sick",
+    "Car sickness",
+    "Sea sick",
+    "Travel sick"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Queue",
+   "aliases": [
+    "Queues",
+    "Line",
+    "Lines",
+    "Waiting",
+    "Delays",
+    "Delayed flight",
+    "Security",
+    "Customs",
+    "Immigration",
+    "Passport control",
+    "Check-in",
+    "Baggage claim"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pool party",
+   "aliases": [
+    "Waterslide",
+    "Kids club",
+    "Holiday program",
+    "Mini golf",
+    "Putt putt",
+    "Bowling",
+    "Arcade",
+    "Go-karts"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sunset",
+   "aliases": [
+    "Sunrise",
+    "View",
+    "Views",
+    "Ocean view",
+    "Balcony",
+    "Sea view",
+    "Beach view"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Language",
+   "aliases": [
+    "Foreign language",
+    "Phrase book",
+    "Learning words",
+    "Translator",
+    "Translation app"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cruise",
+   "aliases": [
+    "Cruises",
+    "Cruise ship",
+    "Ship",
+    "Cabin on a ship",
+    "Deck",
+    "Ports",
+    "Shore excursion"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lake",
+   "aliases": [
+    "River",
+    "Waterfall",
+    "Rainforest",
+    "Forest",
+    "National park",
+    "Desert",
+    "Outback",
+    "Countryside",
+    "Farm stay"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Luggage tag",
+   "aliases": [
+    "Bag tag",
+    "Name tag",
+    "Travel wallet",
+    "Passport holder",
+    "Packing list",
+    "List",
+    "Checklist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grand Tour",
+   "tier": 3
+  },
+  {
+   "answer": "Gap year",
+   "tier": 3
+  },
+  {
+   "answer": "Backpacking",
+   "tier": 3
+  },
+  {
+   "answer": "Interrailing",
+   "tier": 3,
+   "aliases": [
+    "Eurail pass"
+   ]
+  },
+  {
+   "answer": "Round-the-world ticket",
+   "tier": 3
+  },
+  {
+   "answer": "Working holiday",
+   "tier": 3
+  },
+  {
+   "answer": "Schoolies",
+   "tier": 3
+  },
+  {
+   "answer": "Honeymoon",
+   "tier": 3
+  },
+  {
+   "answer": "Babymoon",
+   "tier": 3
+  },
+  {
+   "answer": "Glamping",
+   "tier": 3
+  },
+  {
+   "answer": "Houseboat",
+   "tier": 3
+  },
+  {
+   "answer": "Home exchange",
+   "tier": 3,
+   "aliases": [
+    "House swap"
+   ]
+  },
+  {
+   "answer": "Machu Picchu",
+   "tier": 3
+  },
+  {
+   "answer": "Angkor Wat",
+   "tier": 3
+  },
+  {
+   "answer": "Petra",
+   "tier": 3
+  },
+  {
+   "answer": "Great Wall",
+   "tier": 3,
+   "aliases": [
+    "Great Wall of China"
+   ]
+  },
+  {
+   "answer": "Pyramids",
+   "tier": 3,
+   "aliases": [
+    "Pyramids of Giza"
+   ]
+  },
+  {
+   "answer": "Taj Mahal",
+   "tier": 3
+  },
+  {
+   "answer": "Santorini",
+   "tier": 3
+  },
+  {
+   "answer": "Venice",
+   "tier": 3
+  },
+  {
+   "answer": "Gondola",
+   "tier": 3
+  },
+  {
+   "answer": "Niagara Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Grand Canyon",
+   "tier": 3
+  },
+  {
+   "answer": "Yellowstone",
+   "tier": 3
+  },
+  {
+   "answer": "Banff",
+   "tier": 3
+  },
+  {
+   "answer": "Iceland",
+   "tier": 3
+  },
+  {
+   "answer": "Northern Lights",
+   "tier": 3
+  },
+  {
+   "answer": "Lapland",
+   "tier": 3
+  },
+  {
+   "answer": "Kyoto",
+   "tier": 3
+  },
+  {
+   "answer": "Bora Bora",
+   "tier": 3
+  },
+  {
+   "answer": "Maldives",
+   "tier": 3
+  },
+  {
+   "answer": "Duty-free allowance",
+   "tier": 3
+  },
+  {
+   "answer": "Departure tax",
+   "tier": 3
+  },
+  {
+   "answer": "Visa on arrival",
+   "tier": 3
+  },
+  {
+   "answer": "Vaccinations",
+   "tier": 3,
+   "aliases": [
+    "Travel vaccines"
+   ]
+  },
+  {
+   "answer": "Malaria tablets",
+   "tier": 3
+  },
+  {
+   "answer": "Currency converter",
+   "tier": 3
+  },
+  {
+   "answer": "Tipping",
+   "tier": 3
+  },
+  {
+   "answer": "VAT refund",
+   "tier": 3,
+   "aliases": [
+    "Tax refund"
+   ]
+  },
+  {
+   "answer": "Tuk-tuk",
+   "tier": 3
+  },
+  {
+   "answer": "Rickshaw",
+   "tier": 3
+  },
+  {
+   "answer": "Gondola ride",
+   "tier": 3
+  },
+  {
+   "answer": "Cable car",
+   "tier": 3
+  },
+  {
+   "answer": "Funicular",
+   "tier": 3
+  },
+  {
+   "answer": "Hot air balloon",
+   "tier": 3,
+   "aliases": [
+    "Hot-air balloon ride"
+   ]
+  },
+  {
+   "answer": "Hop-on hop-off bus",
+   "tier": 3,
+   "aliases": [
+    "Hop on hop off"
+   ]
+  },
+  {
+   "answer": "Open-top bus",
+   "tier": 3
+  },
+  {
+   "answer": "Camel ride",
+   "tier": 3
+  },
+  {
+   "answer": "Hotel keycard",
+   "tier": 3,
+   "aliases": [
+    "Key card"
+   ]
+  },
+  {
+   "answer": "Do not disturb sign",
+   "tier": 3
+  },
+  {
+   "answer": "Minibar",
+   "tier": 3
+  },
+  {
+   "answer": "Turndown service",
+   "tier": 3,
+   "aliases": [
+    "Towel animals",
+    "Towel swan"
+   ]
+  },
+  {
+   "answer": "Little shampoos",
+   "tier": 3,
+   "aliases": [
+    "Mini toiletries"
+   ]
+  },
+  {
+   "answer": "Concierge",
+   "tier": 3
+  },
+  {
+   "answer": "Bellhop",
+   "tier": 3,
+   "aliases": [
+    "Porter"
+   ]
+  },
+  {
+   "answer": "Hotel lobby",
+   "tier": 3,
+   "aliases": [
+    "Lobby"
+   ]
+  },
+  {
+   "answer": "Check-out",
+   "tier": 3,
+   "aliases": [
+    "Late check-out"
+   ]
+  },
+  {
+   "answer": "Wanderlust",
+   "tier": 6,
+   "lore": "A German loanword for a strong wish to travel and see the world. English borrowed it in the early 1900s."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Homework",
+   "aliases": [
+    "Office",
+    "Chores",
+    "Spelling test"
+   ],
+   "reason": "That is not much of a holiday."
+  }
+ ],
+ "section": "Money in culture"
+}

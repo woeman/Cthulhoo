@@ -1,0 +1,486 @@
+{
+ "id": "ethics-halloween-things",
+ "text": "Name something you think of at Halloween.",
+ "category": "myth",
+ "flavor": "Pumpkins grinning on every step. The deep keeps Halloween all year round.",
+ "rules": "Anything linked with Halloween: costumes, monsters, sweets, decorations or customs, by its everyday name.",
+ "answers": [
+  {
+   "answer": "Pumpkin",
+   "aliases": [
+    "Pumpkins",
+    "Jack-o'-lantern",
+    "Carved pumpkin",
+    "Punkin"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ghost",
+   "aliases": [
+    "Ghosts",
+    "Spook",
+    "Spooks",
+    "Ghoul",
+    "Phantom"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Witch",
+   "aliases": [
+    "Witches",
+    "Witch's hat",
+    "Witches hat",
+    "Broomstick",
+    "Broom",
+    "Cauldron"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Trick or treat",
+   "aliases": [
+    "Trick or treating",
+    "Treat",
+    "Trick"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lollies",
+   "aliases": [
+    "Candy",
+    "Sweets",
+    "Lolly",
+    "Chocolate",
+    "Lollipops",
+    "Candy corn",
+    "Toffee apple",
+    "Caramel apple"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Costume",
+   "aliases": [
+    "Costumes",
+    "Dress up",
+    "Dressing up",
+    "Fancy dress"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Skeleton",
+   "aliases": [
+    "Skeletons",
+    "Skull",
+    "Skulls",
+    "Bones"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Vampire",
+   "aliases": [
+    "Vampires",
+    "Dracula",
+    "Fangs"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bat",
+   "aliases": [
+    "Bats"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Black cat",
+   "aliases": [
+    "Cat",
+    "Cats"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Spider",
+   "aliases": [
+    "Spiders",
+    "Spider web",
+    "Cobweb",
+    "Cobwebs",
+    "Web"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zombie",
+   "aliases": [
+    "Zombies",
+    "The walking dead"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mummy",
+   "aliases": [
+    "Mummies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Werewolf",
+   "aliases": [
+    "Werewolves",
+    "Wolf",
+    "Howling"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Frankenstein",
+   "aliases": [
+    "Frankenstein's monster",
+    "Monster",
+    "Monsters"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mask",
+   "aliases": [
+    "Masks",
+    "Face paint",
+    "Makeup"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Graveyard",
+   "aliases": [
+    "Cemetery",
+    "Grave",
+    "Graves",
+    "Gravestone",
+    "Tombstone",
+    "Headstone",
+    "Coffin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Haunted house",
+   "aliases": [
+    "Haunted houses",
+    "Ghost house",
+    "Haunted mansion"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Moon",
+   "aliases": [
+    "Full moon",
+    "Night",
+    "Darkness",
+    "Dark"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Owl",
+   "aliases": [
+    "Owls",
+    "Crow",
+    "Crows",
+    "Raven",
+    "Ravens"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scarecrow",
+   "aliases": [
+    "Scarecrows"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Candle",
+   "aliases": [
+    "Candles",
+    "Candlelight"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Orange and black",
+   "aliases": [
+    "Orange",
+    "Black"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Devil",
+   "aliases": [
+    "Devils",
+    "Demon",
+    "Pitchfork",
+    "Horns"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alien",
+   "aliases": [
+    "Aliens",
+    "Clown",
+    "Clowns",
+    "Creepy clown",
+    "Pennywise",
+    "Michael Myers",
+    "Freddy Krueger",
+    "Jason",
+    "Scream mask",
+    "Ghostface",
+    "Chucky"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Horror film",
+   "aliases": [
+    "Horror movie",
+    "Scary movie",
+    "Scary movies",
+    "Hocus Pocus",
+    "Halloween film",
+    "The Nightmare Before Christmas",
+    "Beetlejuice",
+    "Casper",
+    "Addams Family",
+    "Wednesday"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bobbing for apples",
+   "aliases": [
+    "Apple bobbing",
+    "Toffee apples"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pumpkin carving",
+   "aliases": [
+    "Carving pumpkins",
+    "Pumpkin patch",
+    "Pumpkin pie",
+    "Pumpkin spice"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Party",
+   "aliases": [
+    "Halloween party",
+    "Costume party"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bag",
+   "aliases": [
+    "Lolly bag",
+    "Treat bag",
+    "Pillowcase",
+    "Bucket",
+    "Candy bucket"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fake blood",
+   "aliases": [
+    "Blood",
+    "Gore",
+    "Eyeball",
+    "Eyeballs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cauldron of goo",
+   "aliases": [
+    "Slime",
+    "Potion",
+    "Potions",
+    "Spell",
+    "Spells"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wizard",
+   "aliases": [
+    "Wizards",
+    "Warlock",
+    "Magic wand",
+    "Wand"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Goblin",
+   "aliases": [
+    "Goblins",
+    "Troll",
+    "Gremlin",
+    "Imp"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grim Reaper",
+   "aliases": [
+    "Death",
+    "Scythe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Superhero costume",
+   "aliases": [
+    "Princess costume",
+    "Pirate",
+    "Pirates"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fog",
+   "aliases": [
+    "Mist",
+    "Smoke machine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scream",
+   "aliases": [
+    "Screaming",
+    "Fright",
+    "Scary",
+    "Spooky",
+    "Creepy",
+    "Boo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "31 October",
+   "aliases": [
+    "October",
+    "October 31",
+    "All Hallows' Eve",
+    "Hallowe'en",
+    "Samhain"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Day of the Dead",
+   "aliases": [
+    "Dia de los Muertos",
+    "Sugar skull",
+    "All Saints' Day",
+    "All Souls' Day"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Banshee",
+   "aliases": [
+    "Wraith",
+    "Poltergeist",
+    "Will-o'-the-wisp"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ouija board",
+   "aliases": [
+    "Ouija",
+    "Séance",
+    "Tarot cards",
+    "Crystal ball"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Toilet paper",
+   "aliases": [
+    "TP",
+    "Egging",
+    "Eggs",
+    "Prank",
+    "Pranks"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Turnip lantern",
+   "aliases": [
+    "Turnip",
+    "Swede lantern"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Soul cakes",
+   "aliases": [
+    "Souling",
+    "Guising"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Monster Mash",
+   "aliases": [
+    "Thriller",
+    "Ghostbusters song"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Headless Horseman",
+   "aliases": [
+    "Sleepy Hollow",
+    "Ichabod Crane"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stingy Jack",
+   "tier": 6,
+   "lore": "In an Irish tale, Jack tricked the Devil and was left to wander with a coal in a carved turnip, the first jack-o'-lantern."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Holiday",
+   "aliases": [
+    "Celebration",
+    "Fun",
+    "Night out"
+   ],
+   "reason": "The night itself. What do you think of?"
+  }
+ ],
+ "section": "Foundations"
+}

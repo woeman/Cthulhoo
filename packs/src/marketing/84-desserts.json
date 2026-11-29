@@ -1,0 +1,2584 @@
+{
+ "id": "marketing-desserts",
+ "text": "Name a dessert.",
+ "category": "food",
+ "flavor": "The last thing set on the table, after the plates are taken. Some meals end sweetly. Some end.",
+ "rules": "Any pudding, sweet dish or dessert served after a meal, by its everyday name. Sweets and lollies on their own don't count.",
+ "answers": [
+  {
+   "answer": "Ice cream",
+   "aliases": [
+    "Gelato",
+    "Soft serve",
+    "Sundae",
+    "Ice cream sundae",
+    "Banana split"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pavlova",
+   "aliases": [
+    "Pav",
+    "Pavalova",
+    "Pavlova cake"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cake",
+   "aliases": [
+    "Chocolate cake",
+    "Sponge cake",
+    "Sponge",
+    "Chocolate",
+    "Chocolate sponge",
+    "Chocolate gateau",
+    "Gâteau au chocolat",
+    "Chocolate layer cake",
+    "Double chocolate cake",
+    "Chocolate sponge cake",
+    "Chocolate gateau cake",
+    "Gâteau au chocolat cake",
+    "Choc cake",
+    "Plain sponge",
+    "Bizcocho",
+    "Pan di Spagna",
+    "Pão de ló",
+    "Plain sponge cake",
+    "Bizcocho cake",
+    "Pan di Spagna cake",
+    "Pão de ló cake",
+    "Passionfruit sponge"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cheesecake",
+   "aliases": [
+    "Baked cheesecake",
+    "New York cheesecake",
+    "Lemon cheesecake",
+    "Strawberry cheesecake",
+    "Chocolate cheesecake",
+    "Tarta de queso",
+    "Tarta de queso cake",
+    "New York-style cheesecake",
+    "NY cheesecake"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Apple pie",
+   "aliases": [
+    "Apple crumble",
+    "Crumble",
+    "Apple strudel",
+    "Strudel",
+    "Pie"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Brownie",
+   "aliases": [
+    "Brownies",
+    "Chocolate brownie",
+    "Fudge brownie"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pudding",
+   "aliases": [
+    "Puddings",
+    "Pud"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Trifle",
+   "aliases": [
+    "Trifles"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tiramisu",
+   "aliases": [
+    "Tiramisu cake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sticky date pudding",
+   "aliases": [
+    "Sticky toffee pudding",
+    "Sticky date",
+    "Sticky toffee",
+    "STP",
+    "Sticky toffee cake",
+    "Toffee cake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jelly",
+   "aliases": [
+    "Jello"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Custard",
+   "aliases": [
+    "Egg custard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mousse",
+   "aliases": [
+    "Chocolate mousse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crème brûlée",
+   "aliases": [
+    "Burnt cream"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lamington",
+   "aliases": [
+    "Lamingtons",
+    "Lamington cake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pancakes",
+   "aliases": [
+    "Pancake",
+    "Crepe",
+    "Crepes",
+    "Crepe Suzette",
+    "Pikelet",
+    "Pikelets"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Waffle",
+   "aliases": [
+    "Waffles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fruit salad",
+   "aliases": [
+    "Fruit",
+    "Fruitcake",
+    "Rich fruit cake",
+    "Light fruit cake",
+    "Rich cake",
+    "Boiled fruit cake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sorbet",
+   "aliases": [
+    "Sherbet",
+    "Granita"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Doughnut",
+   "aliases": [
+    "Donut",
+    "Doughnuts",
+    "Donuts"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cupcake",
+   "aliases": [
+    "Cupcakes",
+    "Fairy cake",
+    "Muffin",
+    "Bun",
+    "Iced fairy cake",
+    "Patty cake",
+    "Blueberry muffin",
+    "Chocolate muffin",
+    "Double chocolate muffin",
+    "Chocolate chip muffin",
+    "American muffin",
+    "Banana muffin",
+    "Choc chip muffin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Banoffee pie",
+   "aliases": [
+    "Banoffee",
+    "Banoffi pie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lemon tart",
+   "aliases": [
+    "Tart",
+    "Treacle tart",
+    "Custard tart",
+    "Egg tart",
+    "Portuguese tart",
+    "Pastel de nata"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Key lime pie",
+   "aliases": [
+    "Lemon meringue pie",
+    "Pumpkin pie",
+    "Pecan pie",
+    "Cherry pie",
+    "Blueberry pie",
+    "Mud pie",
+    "Mississippi mud pie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bread and butter pudding",
+   "aliases": [
+    "Bread pudding",
+    "Rice pudding",
+    "Sago",
+    "Tapioca",
+    "Semolina"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Profiteroles",
+   "aliases": [
+    "Profiterole",
+    "Cream puff",
+    "Cream puffs",
+    "Eclair",
+    "Eclairs",
+    "Croquembouche",
+    "Pièce montée",
+    "Croquembouche cake",
+    "Pièce montée cake",
+    "Croquembush"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Baklava",
+   "tier": 2
+  },
+  {
+   "answer": "Churros",
+   "aliases": [
+    "Churro"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Panna cotta",
+   "tier": 2
+  },
+  {
+   "answer": "Black Forest cake",
+   "aliases": [
+    "Black Forest gateau",
+    "Gateau",
+    "Black Forest",
+    "Black Forest torte",
+    "Schwarzwälder Kirschtorte",
+    "Black Forest gateaux",
+    "Black Forest gateau cake",
+    "Black Forest gateaux cake",
+    "Black Forest pastry"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peach Melba",
+   "aliases": [
+    "Pears Belle Hélène",
+    "Poached pears"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eton mess",
+   "tier": 2
+  },
+  {
+   "answer": "Arctic roll",
+   "aliases": [
+    "Swiss roll",
+    "Roulade",
+    "Jam roll",
+    "Chocolate roll",
+    "Roll cake",
+    "Jelly roll",
+    "Brazo de gitano",
+    "Roulade cake",
+    "Brazo de gitano cake",
+    "Sponge roll"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Self-saucing pudding",
+   "aliases": [
+    "Chocolate pudding",
+    "Lava cake",
+    "Chocolate fondant",
+    "Molten chocolate cake",
+    "Fondant",
+    "Molten lava cake",
+    "Chocolate lava cake",
+    "Moelleux au chocolat",
+    "Fondant au chocolat",
+    "Chocolate fondant cake",
+    "Fondant cake",
+    "Moelleux au chocolat cake",
+    "Fondant au chocolat cake",
+    "Chocolate self-saucing pudding"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spotted dick",
+   "aliases": [
+    "Jam roly-poly",
+    "Roly poly",
+    "Christmas pudding",
+    "Plum pudding",
+    "Figgy pudding"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bombe Alaska",
+   "aliases": [
+    "Baked Alaska"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cannoli",
+   "tier": 2
+  },
+  {
+   "answer": "Affogato",
+   "tier": 2
+  },
+  {
+   "answer": "Milkshake",
+   "aliases": [
+    "Thickshake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mochi",
+   "aliases": [
+    "Daifuku"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gulab jamun",
+   "aliases": [
+    "Kulfi",
+    "Kheer",
+    "Rasgulla",
+    "Jalebi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Flan",
+   "aliases": [
+    "Crème caramel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Clafoutis",
+   "tier": 3
+  },
+  {
+   "answer": "Tarte Tatin",
+   "aliases": [
+    "Tatin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Soufflé",
+   "tier": 3
+  },
+  {
+   "answer": "Zabaglione",
+   "aliases": [
+    "Sabayon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Semifreddo",
+   "tier": 3
+  },
+  {
+   "answer": "Cobbler",
+   "aliases": [
+    "Peach cobbler"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Knickerbocker glory",
+   "tier": 3
+  },
+  {
+   "answer": "Syllabub",
+   "aliases": [
+    "Posset",
+    "Fool",
+    "Gooseberry fool"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Summer pudding",
+   "tier": 3
+  },
+  {
+   "answer": "Ice cream cake",
+   "aliases": [
+    "Viennetta"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Halo-halo",
+   "tier": 3
+  },
+  {
+   "answer": "Tres leches",
+   "aliases": [
+    "Tres leches cake",
+    "Pastel de tres leches",
+    "Torta de tres leches",
+    "Three milk cake",
+    "Pastel de tres leches cake",
+    "Torta de tres leches cake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pastry",
+   "aliases": [
+    "Danish",
+    "Danish pastry",
+    "Croissant",
+    "Mille-feuille",
+    "Vanilla slice",
+    "Custard slice",
+    "Snot block"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shortcake",
+   "aliases": [
+    "Strawberry shortcake",
+    "Strawberries and cream"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cookie",
+   "aliases": [
+    "Cookies",
+    "Biscuit",
+    "Biscuits",
+    "Anzac biscuit",
+    "Anzac biscuits",
+    "Tim Tam",
+    "Tim Tams"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brandy snap",
+   "aliases": [
+    "Brandy snaps"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Macaron",
+   "aliases": [
+    "Macarons",
+    "Macaroon",
+    "Meringue",
+    "Meringues"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sachertorte",
+   "aliases": [
+    "Linzer torte",
+    "Dobos torte",
+    "Sacher cake",
+    "Sacher",
+    "Torta Sacher",
+    "Torta Sacher cake",
+    "Linzer",
+    "Linzer cake",
+    "Dobos",
+    "Dobostorta",
+    "Dobosh",
+    "Dobos cake",
+    "Dobostorta cake",
+    "Dobosh cake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kaiserschmarrn",
+   "tier": 4
+  },
+  {
+   "answer": "Cranachan",
+   "tier": 4
+  },
+  {
+   "answer": "Galaktoboureko",
+   "tier": 4
+  },
+  {
+   "answer": "Bingsu",
+   "aliases": [
+    "Patbingsu"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mango sticky rice",
+   "tier": 4
+  },
+  {
+   "answer": "Brigadeiro",
+   "aliases": [
+    "Brigadeiros"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kunafa",
+   "aliases": [
+    "Knafeh",
+    "Kanafeh"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Malva pudding",
+   "tier": 4
+  },
+  {
+   "answer": "Pouding chômeur",
+   "tier": 4
+  },
+  {
+   "answer": "Spekkoek",
+   "tier": 4,
+   "aliases": [
+    "Lapis legit",
+    "Kek lapis",
+    "Thousand layer cake",
+    "Lapis cake",
+    "Lapis legit cake",
+    "Spekkoek cake",
+    "Kek lapis cake"
+   ]
+  },
+  {
+   "answer": "Blancmange",
+   "tier": 6,
+   "lore": "In medieval kitchens a 'white dish' of shredded chicken, rice and almond milk. Only later did it lose the chicken and become a sweet pudding."
+  },
+  {
+   "answer": "Fairy bread",
+   "tier": 4
+  },
+  {
+   "answer": "Victoria sponge",
+   "tier": 4,
+   "aliases": [
+    "Victoria sandwich",
+    "Victoria sponge sandwich",
+    "Victoria cake",
+    "Sponge sandwich",
+    "Victoria",
+    "Victoria sponge cake",
+    "Victoria sandwich cake",
+    "Victoria sponge sandwich cake",
+    "Sponge sandwich cake",
+    "Vicky sponge",
+    "Vic sponge",
+    "Jam sponge"
+   ]
+  },
+  {
+   "answer": "Carrot cake",
+   "tier": 4,
+   "aliases": [
+    "Carrot"
+   ]
+  },
+  {
+   "answer": "Red velvet",
+   "tier": 4,
+   "aliases": [
+    "Red velvet cake"
+   ]
+  },
+  {
+   "answer": "Lemon drizzle",
+   "tier": 4,
+   "aliases": [
+    "Lemon drizzle cake",
+    "Lemon",
+    "Lemon cake",
+    "Lemon sponge",
+    "Lemon loaf",
+    "Lemon sponge cake",
+    "Drizzle cake"
+   ]
+  },
+  {
+   "answer": "Battenberg",
+   "tier": 4,
+   "aliases": [
+    "Battenburg",
+    "Church window cake",
+    "Battenberg cake",
+    "Battenburg cake"
+   ]
+  },
+  {
+   "answer": "Birthday cake",
+   "tier": 4
+  },
+  {
+   "answer": "Coffee cake",
+   "tier": 4,
+   "aliases": [
+    "Coffee",
+    "Crumb cake",
+    "Sour cream coffee cake"
+   ]
+  },
+  {
+   "answer": "Coffee and walnut cake",
+   "tier": 4,
+   "aliases": [
+    "Coffee and walnut",
+    "Coffee walnut cake"
+   ]
+  },
+  {
+   "answer": "Madeira cake",
+   "tier": 4,
+   "aliases": [
+    "Madeira",
+    "Madeira sponge",
+    "Madeira sponge cake"
+   ]
+  },
+  {
+   "answer": "Dundee cake",
+   "tier": 4,
+   "aliases": [
+    "Dundee"
+   ]
+  },
+  {
+   "answer": "Simnel cake",
+   "tier": 4,
+   "aliases": [
+    "Simnel"
+   ]
+  },
+  {
+   "answer": "Christmas cake",
+   "tier": 4,
+   "aliases": [
+    "Xmas cake",
+    "Christmas fruit cake"
+   ]
+  },
+  {
+   "answer": "Wedding cake",
+   "tier": 4
+  },
+  {
+   "answer": "Eccles cake",
+   "tier": 4,
+   "aliases": [
+    "Eccles"
+   ]
+  },
+  {
+   "answer": "Jaffa Cake",
+   "tier": 4,
+   "aliases": [
+    "Jaffa",
+    "Jaffa cake biscuit"
+   ]
+  },
+  {
+   "answer": "Rock cake",
+   "tier": 4,
+   "aliases": [
+    "Rock bun"
+   ]
+  },
+  {
+   "answer": "Angel food cake",
+   "tier": 4,
+   "aliases": [
+    "Angel food"
+   ]
+  },
+  {
+   "answer": "Devil's food cake",
+   "tier": 4,
+   "aliases": [
+    "Devil's food",
+    "Devil cake"
+   ]
+  },
+  {
+   "answer": "Pound cake",
+   "tier": 4,
+   "aliases": [
+    "Quatre-quarts",
+    "Lemon pound cake",
+    "Quatre-quarts cake"
+   ]
+  },
+  {
+   "answer": "Marble cake",
+   "tier": 4,
+   "aliases": [
+    "Marble",
+    "Marmorkuchen"
+   ]
+  },
+  {
+   "answer": "Bundt cake",
+   "tier": 4,
+   "aliases": [
+    "Bundt"
+   ]
+  },
+  {
+   "answer": "Pineapple upside-down cake",
+   "tier": 4,
+   "aliases": [
+    "Pineapple upside down",
+    "Pineapple cake upside down"
+   ]
+  },
+  {
+   "answer": "Banana bread",
+   "tier": 4,
+   "aliases": [
+    "Banana loaf",
+    "Banana cake"
+   ]
+  },
+  {
+   "answer": "Gingerbread",
+   "tier": 4,
+   "aliases": [
+    "Ginger",
+    "Ginger cake",
+    "Sticky gingerbread",
+    "Ginger loaf",
+    "Ginger sponge",
+    "Ginger sponge cake",
+    "Gingerbread cake",
+    "Gingerbread loaf"
+   ]
+  },
+  {
+   "answer": "Yule log",
+   "tier": 4,
+   "aliases": [
+    "Bûche de Noël",
+    "Chocolate log",
+    "Christmas log",
+    "Bûche de Noël cake"
+   ]
+  },
+  {
+   "answer": "Chocolate fudge cake",
+   "tier": 4,
+   "aliases": [
+    "Fudge cake",
+    "Chocolate fudge"
+   ]
+  },
+  {
+   "answer": "Vanilla cake",
+   "tier": 4,
+   "aliases": [
+    "Vanilla sponge",
+    "Vanilla sponge cake",
+    "Vanilla layer cake"
+   ]
+  },
+  {
+   "answer": "Butterfly cake",
+   "tier": 4,
+   "aliases": [
+    "Butterfly bun"
+   ]
+  },
+  {
+   "answer": "Parkin",
+   "tier": 4,
+   "aliases": [
+    "Yorkshire parkin",
+    "Lancashire parkin",
+    "Parkin cake",
+    "Yorkshire parkin cake",
+    "Lancashire parkin cake"
+   ]
+  },
+  {
+   "answer": "Welsh cake",
+   "tier": 4,
+   "aliases": [
+    "Picau ar y maen",
+    "Pice ar y maen",
+    "Bakestone cake",
+    "Picau ar y maen cake",
+    "Pice ar y maen cake"
+   ]
+  },
+  {
+   "answer": "Teacake",
+   "tier": 4,
+   "aliases": [
+    "Tunnock's teacake"
+   ]
+  },
+  {
+   "answer": "Jamaica ginger cake",
+   "tier": 4,
+   "aliases": [
+    "Jamaica ginger",
+    "Jamaican ginger cake"
+   ]
+  },
+  {
+   "answer": "Cherry cake",
+   "tier": 4,
+   "aliases": [
+    "Cherry",
+    "Cherry Madeira",
+    "Cherry and almond cake",
+    "Glacé cherry cake",
+    "Cherry Madeira cake"
+   ]
+  },
+  {
+   "answer": "Apple cake",
+   "tier": 4,
+   "aliases": [
+    "Apple",
+    "Dorset apple cake",
+    "Somerset apple cake",
+    "Devon apple cake",
+    "Irish apple cake",
+    "Apfelkuchen",
+    "Apple sponge",
+    "Apple sponge cake"
+   ]
+  },
+  {
+   "answer": "Chocolate biscuit cake",
+   "tier": 4,
+   "aliases": [
+    "Tiffin",
+    "Fridge cake",
+    "Chocolate fridge cake",
+    "Chocolate refrigerator cake",
+    "Tiffin cake",
+    "Hedgehog slice"
+   ]
+  },
+  {
+   "answer": "Mud cake",
+   "tier": 4,
+   "aliases": [
+    "Mississippi mud cake",
+    "Chocolate mud cake",
+    "Choc mud cake",
+    "White chocolate mud cake",
+    "White choc mud cake",
+    "Caramel mud cake"
+   ]
+  },
+  {
+   "answer": "Angel cake",
+   "tier": 4,
+   "aliases": [
+    "Angel slices",
+    "Angel slice",
+    "Angel layer cake",
+    "Angel slices cake",
+    "Angel slice cake"
+   ]
+  },
+  {
+   "answer": "French Fancy",
+   "tier": 4,
+   "aliases": [
+    "French Fancies",
+    "Fondant fancy",
+    "Fondant fancies"
+   ]
+  },
+  {
+   "answer": "Scone",
+   "tier": 4,
+   "aliases": [
+    "Fruit scone",
+    "Cream scone"
+   ]
+  },
+  {
+   "answer": "Mini roll",
+   "tier": 4,
+   "aliases": [
+    "Cadbury mini roll"
+   ]
+  },
+  {
+   "answer": "Caterpillar cake",
+   "tier": 4,
+   "aliases": [
+    "Colin the Caterpillar",
+    "Colin",
+    "Cuthbert the Caterpillar",
+    "Cuthbert",
+    "Colin the Caterpillar cake",
+    "Colin cake",
+    "Cuthbert the Caterpillar cake",
+    "Cuthbert cake"
+   ]
+  },
+  {
+   "answer": "German chocolate cake",
+   "tier": 4,
+   "aliases": [
+    "German chocolate"
+   ]
+  },
+  {
+   "answer": "Boston cream pie",
+   "tier": 4,
+   "aliases": [
+    "Boston cream",
+    "Boston cream cake"
+   ]
+  },
+  {
+   "answer": "King cake",
+   "tier": 4,
+   "aliases": [
+    "Galette des rois",
+    "King's cake",
+    "Gâteau des rois",
+    "Galette des rois cake",
+    "Gâteau des rois cake"
+   ]
+  },
+  {
+   "answer": "Funnel cake",
+   "tier": 4
+  },
+  {
+   "answer": "Twinkie",
+   "tier": 4,
+   "aliases": [
+    "Twinkies"
+   ]
+  },
+  {
+   "answer": "Rainbow cake",
+   "tier": 4
+  },
+  {
+   "answer": "Rum cake",
+   "tier": 4
+  },
+  {
+   "answer": "Rum baba",
+   "tier": 4,
+   "aliases": [
+    "Baba au rhum",
+    "Baba"
+   ]
+  },
+  {
+   "answer": "Chiffon cake",
+   "tier": 4,
+   "aliases": [
+    "Chiffon"
+   ]
+  },
+  {
+   "answer": "Génoise",
+   "tier": 4,
+   "aliases": [
+    "Genoise sponge",
+    "Genoese sponge",
+    "Genoese cake",
+    "Génoise cake",
+    "Genoise sponge cake",
+    "Genoese sponge cake"
+   ]
+  },
+  {
+   "answer": "Opera cake",
+   "tier": 4,
+   "aliases": [
+    "Opéra",
+    "Gâteau opéra",
+    "Opera gateau",
+    "Gâteau opéra cake",
+    "Opera gateau cake"
+   ]
+  },
+  {
+   "answer": "Madeleine",
+   "tier": 4,
+   "aliases": [
+    "Madeleine cake"
+   ]
+  },
+  {
+   "answer": "Gugelhupf",
+   "tier": 4,
+   "aliases": [
+    "Kugelhopf",
+    "Kouglof",
+    "Guglhupf",
+    "Gugelhopf",
+    "Kugelhupf",
+    "Gugelhupf cake",
+    "Kugelhopf cake",
+    "Kouglof cake",
+    "Guglhupf cake",
+    "Gugelhopf cake",
+    "Kugelhupf cake"
+   ]
+  },
+  {
+   "answer": "Panettone",
+   "tier": 4,
+   "aliases": [
+    "Panetone",
+    "Panettone cake",
+    "Panetone cake"
+   ]
+  },
+  {
+   "answer": "Mooncake",
+   "tier": 4,
+   "aliases": [
+    "Yuebing",
+    "Yuebing cake"
+   ]
+  },
+  {
+   "answer": "Honey cake",
+   "tier": 4,
+   "aliases": [
+    "Honey",
+    "Lekach",
+    "Honey sponge",
+    "Lekach cake",
+    "Honey sponge cake"
+   ]
+  },
+  {
+   "answer": "Yellow cake",
+   "tier": 4
+  },
+  {
+   "answer": "Lemon meringue cake",
+   "tier": 4
+  },
+  {
+   "answer": "Upside-down cake",
+   "tier": 4
+  },
+  {
+   "answer": "Pineapple cake",
+   "tier": 4,
+   "aliases": [
+    "Pineapple pastry"
+   ]
+  },
+  {
+   "answer": "Strawberry cake",
+   "tier": 4,
+   "aliases": [
+    "Strawberry sponge",
+    "Strawberry gateau",
+    "Strawberry cream cake",
+    "Strawberry sponge cake",
+    "Strawberry gateau cake"
+   ]
+  },
+  {
+   "answer": "Butterscotch cake",
+   "tier": 4
+  },
+  {
+   "answer": "Funfetti cake",
+   "tier": 4,
+   "aliases": [
+    "Funfetti",
+    "Confetti cake",
+    "Sprinkle cake"
+   ]
+  },
+  {
+   "answer": "Cornflake cake",
+   "tier": 4,
+   "aliases": [
+    "Chocolate cornflake cake"
+   ]
+  },
+  {
+   "answer": "Rice Krispie cake",
+   "tier": 4,
+   "aliases": [
+    "Chocolate crispy cake",
+    "Crispy cake",
+    "Krispie cake",
+    "Chocolate crackle",
+    "Crackles",
+    "Rice Bubble cake",
+    "Rice Krispie treat"
+   ]
+  },
+  {
+   "answer": "Mug cake",
+   "tier": 4,
+   "aliases": [
+    "Microwave mug cake"
+   ]
+  },
+  {
+   "answer": "Banbury cake",
+   "tier": 5,
+   "aliases": [
+    "Banbury"
+   ]
+  },
+  {
+   "answer": "Chorley cake",
+   "tier": 5,
+   "aliases": [
+    "Chorley"
+   ]
+  },
+  {
+   "answer": "Lardy cake",
+   "tier": 5,
+   "aliases": [
+    "Lardy bread",
+    "Lardy"
+   ]
+  },
+  {
+   "answer": "Malt loaf",
+   "tier": 5,
+   "aliases": [
+    "Soreen",
+    "Malt bread",
+    "Soreen cake"
+   ]
+  },
+  {
+   "answer": "Tea loaf",
+   "tier": 5,
+   "aliases": [
+    "Tea bread",
+    "Fruit loaf",
+    "Yorkshire tea loaf"
+   ]
+  },
+  {
+   "answer": "Bara brith",
+   "tier": 5,
+   "aliases": [
+    "Bara brith cake"
+   ]
+  },
+  {
+   "answer": "Genoa cake",
+   "tier": 5,
+   "aliases": [
+    "Genoa"
+   ]
+  },
+  {
+   "answer": "Seed cake",
+   "tier": 5,
+   "aliases": [
+    "Caraway cake",
+    "Caraway seed cake"
+   ]
+  },
+  {
+   "answer": "Coconut cake",
+   "tier": 5,
+   "aliases": [
+    "Coconut",
+    "Coconut sponge",
+    "Coconut sponge cake"
+   ]
+  },
+  {
+   "answer": "Orange cake",
+   "tier": 5,
+   "aliases": [
+    "Orange",
+    "Orange and almond cake",
+    "Orange polenta cake",
+    "Orange drizzle",
+    "Orange sponge",
+    "Orange drizzle cake",
+    "Orange sponge cake"
+   ]
+  },
+  {
+   "answer": "Date and walnut loaf",
+   "tier": 5,
+   "aliases": [
+    "Date loaf",
+    "Date and walnut cake",
+    "Date cake"
+   ]
+  },
+  {
+   "answer": "Flourless chocolate cake",
+   "tier": 5,
+   "aliases": [
+    "Flourless cake"
+   ]
+  },
+  {
+   "answer": "Blondie",
+   "tier": 5
+  },
+  {
+   "answer": "Rocky road",
+   "tier": 5
+  },
+  {
+   "answer": "Cake pop",
+   "tier": 5
+  },
+  {
+   "answer": "Petit four",
+   "tier": 5,
+   "aliases": [
+    "Petits fours",
+    "Petit fours"
+   ]
+  },
+  {
+   "answer": "Drip cake",
+   "tier": 5
+  },
+  {
+   "answer": "Bento cake",
+   "tier": 5,
+   "aliases": [
+    "Lunchbox cake"
+   ]
+  },
+  {
+   "answer": "Polenta cake",
+   "tier": 5,
+   "aliases": [
+    "Lemon polenta cake",
+    "Cornmeal cake"
+   ]
+  },
+  {
+   "answer": "Olive oil cake",
+   "tier": 5
+  },
+  {
+   "answer": "Almond cake",
+   "tier": 5,
+   "aliases": [
+    "Almond",
+    "Torta di mandorle",
+    "Almond sponge",
+    "Torta di mandorle cake",
+    "Almond sponge cake"
+   ]
+  },
+  {
+   "answer": "Guinness cake",
+   "tier": 5,
+   "aliases": [
+    "Chocolate Guinness cake",
+    "Stout cake"
+   ]
+  },
+  {
+   "answer": "Spice cake",
+   "tier": 5
+  },
+  {
+   "answer": "Butter cake",
+   "tier": 5
+  },
+  {
+   "answer": "White cake",
+   "tier": 5
+  },
+  {
+   "answer": "Poppy seed cake",
+   "tier": 5,
+   "aliases": [
+    "Makowiec",
+    "Mohnkuchen",
+    "Lemon poppy seed cake",
+    "Makowiec cake",
+    "Orange and poppy seed cake",
+    "Orange poppy seed cake"
+   ]
+  },
+  {
+   "answer": "Hummingbird cake",
+   "tier": 5
+  },
+  {
+   "answer": "Texas sheet cake",
+   "tier": 5,
+   "aliases": [
+    "Sheet cake"
+   ]
+  },
+  {
+   "answer": "Icebox cake",
+   "tier": 5,
+   "aliases": [
+    "Refrigerator cake"
+   ]
+  },
+  {
+   "answer": "Whoopie pie",
+   "tier": 5
+  },
+  {
+   "answer": "Black cake",
+   "tier": 5,
+   "aliases": [
+    "Caribbean black cake",
+    "Great cake"
+   ]
+  },
+  {
+   "answer": "Basque cheesecake",
+   "tier": 5,
+   "aliases": [
+    "Burnt Basque cheesecake",
+    "Burnt cheesecake",
+    "La Viña cheesecake"
+   ]
+  },
+  {
+   "answer": "Japanese cheesecake",
+   "tier": 5,
+   "aliases": [
+    "Cotton cheesecake",
+    "Jiggly cheesecake",
+    "Soufflé cheesecake"
+   ]
+  },
+  {
+   "answer": "Castella",
+   "tier": 5,
+   "aliases": [
+    "Kasutera",
+    "Castella cake",
+    "Kasutera cake"
+   ]
+  },
+  {
+   "answer": "Pandan cake",
+   "tier": 5,
+   "aliases": [
+    "Pandan chiffon",
+    "Pandan chiffon cake"
+   ]
+  },
+  {
+   "answer": "Plum cake",
+   "tier": 5,
+   "aliases": [
+    "Kerala plum cake"
+   ]
+  },
+  {
+   "answer": "Basbousa",
+   "tier": 5,
+   "aliases": [
+    "Namoura",
+    "Semolina cake",
+    "Basbousa cake",
+    "Namoura cake"
+   ]
+  },
+  {
+   "answer": "Medovik",
+   "tier": 5,
+   "aliases": [
+    "Medovnik",
+    "Russian honey cake",
+    "Medovik cake",
+    "Medovnik cake"
+   ]
+  },
+  {
+   "answer": "Napoleon",
+   "tier": 5,
+   "aliases": [
+    "Napoleonka",
+    "Napoleon cake",
+    "Napoleonka cake"
+   ]
+  },
+  {
+   "answer": "Babka",
+   "tier": 5,
+   "aliases": [
+    "Chocolate babka",
+    "Babka cake",
+    "Chocolate babka cake"
+   ]
+  },
+  {
+   "answer": "Stollen",
+   "tier": 5,
+   "aliases": [
+    "Christstollen",
+    "Dresdner Stollen",
+    "Stollen cake",
+    "Christstollen cake",
+    "Dresdner Stollen cake"
+   ]
+  },
+  {
+   "answer": "Pandoro",
+   "tier": 5,
+   "aliases": [
+    "Pandoro cake"
+   ]
+  },
+  {
+   "answer": "Panforte",
+   "tier": 5,
+   "aliases": [
+    "Panforte cake"
+   ]
+  },
+  {
+   "answer": "Cassata",
+   "tier": 5,
+   "aliases": [
+    "Cassata siciliana",
+    "Cassata cake",
+    "Cassata siciliana cake"
+   ]
+  },
+  {
+   "answer": "Torta caprese",
+   "tier": 5,
+   "aliases": [
+    "Caprese cake",
+    "Torta caprese cake"
+   ]
+  },
+  {
+   "answer": "Tarta de Santiago",
+   "tier": 5,
+   "aliases": [
+    "Santiago cake",
+    "Torta de Santiago",
+    "Tarta de Santiago cake",
+    "Torta de Santiago cake"
+   ]
+  },
+  {
+   "answer": "Roscón de Reyes",
+   "tier": 5,
+   "aliases": [
+    "Roscón",
+    "Rosca de reyes",
+    "Roscón de Reyes cake",
+    "Roscón cake",
+    "Rosca de reyes cake"
+   ]
+  },
+  {
+   "answer": "Fraisier",
+   "tier": 5,
+   "aliases": [
+    "Fraisier cake"
+   ]
+  },
+  {
+   "answer": "Charlotte",
+   "tier": 5,
+   "aliases": [
+    "Charlotte russe",
+    "Charlotte royale",
+    "Charlotte cake",
+    "Charlotte russe cake",
+    "Charlotte royale cake"
+   ]
+  },
+  {
+   "answer": "Dacquoise",
+   "tier": 5,
+   "aliases": [
+    "Dacquoise cake"
+   ]
+  },
+  {
+   "answer": "Financier",
+   "tier": 5,
+   "aliases": [
+    "Friand",
+    "Financier cake",
+    "Friand cake"
+   ]
+  },
+  {
+   "answer": "Gâteau Saint-Honoré",
+   "tier": 5,
+   "aliases": [
+    "Saint-Honoré",
+    "St Honoré cake",
+    "Gâteau Saint-Honoré cake"
+   ]
+  },
+  {
+   "answer": "Savarin",
+   "tier": 5,
+   "aliases": [
+    "Savarin cake"
+   ]
+  },
+  {
+   "answer": "Frankfurter Kranz",
+   "tier": 5,
+   "aliases": [
+    "Frankfurt crown cake",
+    "Frankfurter Kranz cake"
+   ]
+  },
+  {
+   "answer": "Bienenstich",
+   "tier": 5,
+   "aliases": [
+    "Bee sting cake",
+    "Bee sting",
+    "Bienenstich cake"
+   ]
+  },
+  {
+   "answer": "Streuselkuchen",
+   "tier": 5,
+   "aliases": [
+    "Streusel cake"
+   ]
+  },
+  {
+   "answer": "Baumkuchen",
+   "tier": 5,
+   "aliases": [
+    "Tree cake",
+    "Spit cake"
+   ]
+  },
+  {
+   "answer": "Esterházy torte",
+   "tier": 5,
+   "aliases": [
+    "Esterházy",
+    "Esterhazy cake"
+   ]
+  },
+  {
+   "answer": "Kürtőskalács",
+   "tier": 5,
+   "aliases": [
+    "Chimney cake",
+    "Trdelník",
+    "Kürtős",
+    "Kürtőskalács cake",
+    "Trdelník cake",
+    "Kürtős cake"
+   ]
+  },
+  {
+   "answer": "Kladdkaka",
+   "tier": 5,
+   "aliases": [
+    "Swedish sticky chocolate cake",
+    "Sticky chocolate cake"
+   ]
+  },
+  {
+   "answer": "Prinsesstårta",
+   "tier": 5,
+   "aliases": [
+    "Princess cake"
+   ]
+  },
+  {
+   "answer": "Kransekake",
+   "tier": 5,
+   "aliases": [
+    "Kransekage",
+    "Wreath cake"
+   ]
+  },
+  {
+   "answer": "Caramel cake",
+   "tier": 5,
+   "aliases": [
+    "Southern caramel cake",
+    "Salted caramel cake"
+   ]
+  },
+  {
+   "answer": "Walnut cake",
+   "tier": 5
+  },
+  {
+   "answer": "Cassava cake",
+   "tier": 5
+  },
+  {
+   "answer": "Pudding cake",
+   "tier": 5,
+   "aliases": [
+    "Lemon pudding cake"
+   ]
+  },
+  {
+   "answer": "Barmbrack",
+   "tier": 5,
+   "aliases": [
+    "Bairín breac",
+    "Brack",
+    "Tea brack",
+    "Barmbrack cake",
+    "Bairín breac cake",
+    "Brack cake",
+    "Tea brack cake"
+   ]
+  },
+  {
+   "answer": "Zebra cake",
+   "tier": 5,
+   "aliases": [
+    "Zebra Cakes"
+   ]
+  },
+  {
+   "answer": "Mille crêpe cake",
+   "tier": 5,
+   "aliases": [
+    "Mille crêpe",
+    "Mille crêpes",
+    "Crêpe cake",
+    "Mille crêpes cake"
+   ]
+  },
+  {
+   "answer": "Persian love cake",
+   "tier": 5
+  },
+  {
+   "answer": "Nian gao",
+   "tier": 5,
+   "aliases": [
+    "Nian gao cake"
+   ]
+  },
+  {
+   "answer": "Kuchen",
+   "tier": 5
+  },
+  {
+   "answer": "Pumpkin bread",
+   "tier": 5,
+   "aliases": [
+    "Pumpkin cake",
+    "Pumpkin loaf"
+   ]
+  },
+  {
+   "answer": "Syrup sponge",
+   "tier": 5,
+   "aliases": [
+    "Treacle sponge",
+    "Golden syrup sponge",
+    "Syrup sponge pudding",
+    "Treacle sponge pudding",
+    "Steamed syrup sponge"
+   ]
+  },
+  {
+   "answer": "Fat rascal",
+   "tier": 5
+  },
+  {
+   "answer": "Twelfth cake",
+   "tier": 5,
+   "aliases": [
+    "Twelfth Night cake"
+   ]
+  },
+  {
+   "answer": "Groom's cake",
+   "tier": 5
+  },
+  {
+   "answer": "Courgette cake",
+   "tier": 5,
+   "aliases": [
+    "Zucchini cake",
+    "Zucchini bread"
+   ]
+  },
+  {
+   "answer": "Beetroot cake",
+   "tier": 5,
+   "aliases": [
+    "Chocolate beetroot cake",
+    "Beet cake"
+   ]
+  },
+  {
+   "answer": "Naked cake",
+   "tier": 5
+  },
+  {
+   "answer": "Lambeth cake",
+   "tier": 5,
+   "aliases": [
+    "Lambeth method cake"
+   ]
+  },
+  {
+   "answer": "Mirror glaze cake",
+   "tier": 5,
+   "aliases": [
+    "Mirror cake"
+   ]
+  },
+  {
+   "answer": "Coca-Cola cake",
+   "tier": 5,
+   "aliases": [
+    "Coke cake"
+   ]
+  },
+  {
+   "answer": "Gooey butter cake",
+   "tier": 5
+  },
+  {
+   "answer": "Hot milk cake",
+   "tier": 5
+  },
+  {
+   "answer": "Lady Baltimore cake",
+   "tier": 5
+  },
+  {
+   "answer": "Lane cake",
+   "tier": 5,
+   "aliases": [
+    "Prize cake"
+   ]
+  },
+  {
+   "answer": "Italian cream cake",
+   "tier": 5
+  },
+  {
+   "answer": "Smith Island cake",
+   "tier": 5
+  },
+  {
+   "answer": "Doberge cake",
+   "tier": 5
+  },
+  {
+   "answer": "Dump cake",
+   "tier": 5
+  },
+  {
+   "answer": "Poke cake",
+   "tier": 5,
+   "aliases": [
+    "Jell-O poke cake"
+   ]
+  },
+  {
+   "answer": "Ding Dong",
+   "tier": 5,
+   "aliases": [
+    "King Don",
+    "King Don cake"
+   ]
+  },
+  {
+   "answer": "Ho Ho",
+   "tier": 5
+  },
+  {
+   "answer": "Chocoflan",
+   "tier": 5,
+   "aliases": [
+    "Impossible cake",
+    "Pastel imposible",
+    "Chocoflan cake",
+    "Pastel imposible cake"
+   ]
+  },
+  {
+   "answer": "Pionono",
+   "tier": 5,
+   "aliases": [
+    "Pionono cake"
+   ]
+  },
+  {
+   "answer": "Chocotorta",
+   "tier": 5,
+   "aliases": [
+    "Chocotorta cake"
+   ]
+  },
+  {
+   "answer": "Bolo de rolo",
+   "tier": 5,
+   "aliases": [
+    "Bolo de rolo cake"
+   ]
+  },
+  {
+   "answer": "Bolo rei",
+   "tier": 5,
+   "aliases": [
+    "Bolo rei cake"
+   ]
+  },
+  {
+   "answer": "Bulla cake",
+   "tier": 5,
+   "aliases": [
+    "Bulla"
+   ]
+  },
+  {
+   "answer": "Queen cake",
+   "tier": 5
+  },
+  {
+   "answer": "Gâteau Basque",
+   "tier": 5,
+   "aliases": [
+    "Basque cake",
+    "Gâteau Basque cake"
+   ]
+  },
+  {
+   "answer": "Gâteau Breton",
+   "tier": 5,
+   "aliases": [
+    "Breton cake",
+    "Gâteau Breton cake"
+   ]
+  },
+  {
+   "answer": "Gâteau nantais",
+   "tier": 5,
+   "aliases": [
+    "Gâteau nantais cake"
+   ]
+  },
+  {
+   "answer": "Gâteau de Savoie",
+   "tier": 5,
+   "aliases": [
+    "Biscuit de Savoie",
+    "Savoy cake",
+    "Gâteau de Savoie cake",
+    "Biscuit de Savoie cake"
+   ]
+  },
+  {
+   "answer": "Marjolaine",
+   "tier": 5,
+   "aliases": [
+    "Marjolaine cake"
+   ]
+  },
+  {
+   "answer": "Pithiviers",
+   "tier": 5,
+   "aliases": [
+    "Pithivier",
+    "Pithiviers cake",
+    "Pithivier cake"
+   ]
+  },
+  {
+   "answer": "Canelé",
+   "tier": 5,
+   "aliases": [
+    "Cannelé",
+    "Canelé cake",
+    "Cannelé cake"
+   ]
+  },
+  {
+   "answer": "Kouign-amann",
+   "tier": 5,
+   "aliases": [
+    "Kouign-amann cake"
+   ]
+  },
+  {
+   "answer": "Far Breton",
+   "tier": 5,
+   "aliases": [
+    "Far Breton cake"
+   ]
+  },
+  {
+   "answer": "Colomba",
+   "tier": 5,
+   "aliases": [
+    "Colomba pasquale",
+    "Easter dove cake",
+    "Colomba cake",
+    "Colomba pasquale cake"
+   ]
+  },
+  {
+   "answer": "Castagnaccio",
+   "tier": 5,
+   "aliases": [
+    "Chestnut cake",
+    "Castagnaccio cake"
+   ]
+  },
+  {
+   "answer": "Zuccotto",
+   "tier": 5,
+   "aliases": [
+    "Zuccotto cake"
+   ]
+  },
+  {
+   "answer": "Ciambella",
+   "tier": 5,
+   "aliases": [
+    "Ciambellone",
+    "Ciambella cake",
+    "Ciambellone cake"
+   ]
+  },
+  {
+   "answer": "Sbrisolona",
+   "tier": 5,
+   "aliases": [
+    "Torta sbrisolona",
+    "Sbrisolina",
+    "Sbrisolona cake",
+    "Torta sbrisolona cake",
+    "Sbrisolina cake"
+   ]
+  },
+  {
+   "answer": "Torta paradiso",
+   "tier": 5,
+   "aliases": [
+    "Torta paradiso cake"
+   ]
+  },
+  {
+   "answer": "Pastiera",
+   "tier": 5,
+   "aliases": [
+    "Pastiera napoletana",
+    "Pastiera cake",
+    "Pastiera napoletana cake"
+   ]
+  },
+  {
+   "answer": "Käsekuchen",
+   "tier": 5,
+   "aliases": [
+    "Quarkkuchen",
+    "German cheesecake"
+   ]
+  },
+  {
+   "answer": "Donauwelle",
+   "tier": 5,
+   "aliases": [
+    "Danube wave cake",
+    "Danube wave",
+    "Donauwelle cake"
+   ]
+  },
+  {
+   "answer": "Zwetschgenkuchen",
+   "tier": 5,
+   "aliases": [
+    "Pflaumenkuchen",
+    "Zwetschgendatschi",
+    "Plum kuchen",
+    "Zwetschgendatschi cake"
+   ]
+  },
+  {
+   "answer": "Kalter Hund",
+   "tier": 5,
+   "aliases": [
+    "Cold dog cake",
+    "Kalter Hund cake"
+   ]
+  },
+  {
+   "answer": "Lebkuchen",
+   "tier": 5
+  },
+  {
+   "answer": "Rüeblitorte",
+   "tier": 5,
+   "aliases": [
+    "Rüblitorte",
+    "Swiss carrot cake"
+   ]
+  },
+  {
+   "answer": "Zuger Kirschtorte",
+   "tier": 5,
+   "aliases": [
+    "Zug cherry cake"
+   ]
+  },
+  {
+   "answer": "Engadiner Nusstorte",
+   "tier": 5,
+   "aliases": [
+    "Bündner Nusstorte",
+    "Nusstorte"
+   ]
+  },
+  {
+   "answer": "Rigó Jancsi",
+   "tier": 5,
+   "aliases": [
+    "Rigó Jancsi cake"
+   ]
+  },
+  {
+   "answer": "Šakotis",
+   "tier": 5,
+   "aliases": [
+    "Sękacz",
+    "Šakotis cake",
+    "Sękacz cake"
+   ]
+  },
+  {
+   "answer": "Sernik",
+   "tier": 5,
+   "aliases": [
+    "Polish cheesecake",
+    "Sernik cake"
+   ]
+  },
+  {
+   "answer": "Piernik",
+   "tier": 5,
+   "aliases": [
+    "Polish gingerbread"
+   ]
+  },
+  {
+   "answer": "Kyiv cake",
+   "tier": 5,
+   "aliases": [
+    "Kiev cake",
+    "Kievsky tort",
+    "Kievsky tort cake"
+   ]
+  },
+  {
+   "answer": "Prague cake",
+   "tier": 5,
+   "aliases": [
+    "Praga cake",
+    "Torte Praga"
+   ]
+  },
+  {
+   "answer": "Vasilopita",
+   "tier": 5,
+   "aliases": [
+    "Vasilopita cake"
+   ]
+  },
+  {
+   "answer": "Karidopita",
+   "tier": 5,
+   "aliases": [
+    "Greek walnut cake",
+    "Karidopita cake"
+   ]
+  },
+  {
+   "answer": "Revani",
+   "tier": 5,
+   "aliases": [
+    "Ravani",
+    "Revani cake",
+    "Ravani cake"
+   ]
+  },
+  {
+   "answer": "Sfouf",
+   "tier": 5,
+   "aliases": [
+    "Sfouf cake"
+   ]
+  },
+  {
+   "answer": "Love cake",
+   "tier": 5,
+   "aliases": [
+    "Sri Lankan love cake"
+   ]
+  },
+  {
+   "answer": "Bebinca",
+   "tier": 5,
+   "aliases": [
+    "Bebinka",
+    "Bibik",
+    "Bebinca cake",
+    "Bebinka cake",
+    "Bibik cake"
+   ]
+  },
+  {
+   "answer": "Mawa cake",
+   "tier": 5
+  },
+  {
+   "answer": "Ube cake",
+   "tier": 5,
+   "aliases": [
+    "Ube chiffon",
+    "Ube chiffon cake"
+   ]
+  },
+  {
+   "answer": "Mamon",
+   "tier": 5,
+   "aliases": [
+    "Mamon cake"
+   ]
+  },
+  {
+   "answer": "Sans rival",
+   "tier": 5,
+   "aliases": [
+    "Sans rival cake"
+   ]
+  },
+  {
+   "answer": "Brazo de Mercedes",
+   "tier": 5,
+   "aliases": [
+    "Brazo de Mercedes cake"
+   ]
+  },
+  {
+   "answer": "Bibingka",
+   "tier": 5,
+   "aliases": [
+    "Bibingka cake"
+   ]
+  },
+  {
+   "answer": "Ma lai go",
+   "tier": 5,
+   "aliases": [
+    "Malay cake",
+    "Ma lai gao",
+    "Ma lai go cake",
+    "Ma lai gao cake"
+   ]
+  },
+  {
+   "answer": "Wife cake",
+   "tier": 5,
+   "aliases": [
+    "Sweetheart cake",
+    "Lou po beng",
+    "Lou po beng cake"
+   ]
+  },
+  {
+   "answer": "Verdens beste",
+   "tier": 5,
+   "aliases": [
+    "Verdens beste kake",
+    "World's best cake",
+    "Kvæfjordkake",
+    "Kvaefjord cake",
+    "Verdens beste cake"
+   ]
+  },
+  {
+   "answer": "Bløtkake",
+   "tier": 5
+  },
+  {
+   "answer": "Drømmekage",
+   "tier": 5,
+   "aliases": [
+    "Dream cake"
+   ]
+  },
+  {
+   "answer": "Brunsviger",
+   "tier": 5,
+   "aliases": [
+    "Brunsviger cake"
+   ]
+  },
+  {
+   "answer": "Runeberg torte",
+   "tier": 5,
+   "aliases": [
+    "Runeberg cake",
+    "Runebergintorttu",
+    "Runebergstårta",
+    "Runebergintorttu cake"
+   ]
+  },
+  {
+   "answer": "Tosca cake",
+   "tier": 5,
+   "aliases": [
+    "Toscakaka",
+    "Toscakake"
+   ]
+  },
+  {
+   "answer": "Sno Balls",
+   "tier": 5,
+   "aliases": [
+    "Sno Ball",
+    "Sno Balls cake",
+    "Sno Ball cake"
+   ]
+  },
+  {
+   "answer": "Suzy Q",
+   "tier": 5,
+   "aliases": [
+    "Suzy Q cake"
+   ]
+  },
+  {
+   "answer": "Devil Dogs",
+   "tier": 5,
+   "aliases": [
+    "Devil Dogs cake"
+   ]
+  },
+  {
+   "answer": "Yodels",
+   "tier": 5,
+   "aliases": [
+    "Yodels cake"
+   ]
+  },
+  {
+   "answer": "Ring Dings",
+   "tier": 5
+  },
+  {
+   "answer": "Zingers",
+   "tier": 5,
+   "aliases": [
+    "Zingers cake"
+   ]
+  },
+  {
+   "answer": "Butterscotch Krimpets",
+   "tier": 5,
+   "aliases": [
+    "Krimpets",
+    "Butterscotch Krimpets cake",
+    "Krimpets cake"
+   ]
+  },
+  {
+   "answer": "Jos Louis",
+   "tier": 5,
+   "aliases": [
+    "Jos Louis cake"
+   ]
+  },
+  {
+   "answer": "May West",
+   "tier": 5,
+   "aliases": [
+    "May West cake"
+   ]
+  },
+  {
+   "answer": "Tottenham cake",
+   "tier": 5
+  },
+  {
+   "answer": "Guava cake",
+   "tier": 5
+  },
+  {
+   "answer": "Black bun",
+   "tier": 5
+  },
+  {
+   "answer": "Lumberjack cake",
+   "tier": 5
+  },
+  {
+   "answer": "Jelly cake",
+   "tier": 5
+  },
+  {
+   "answer": "Wacky cake",
+   "tier": 5,
+   "aliases": [
+    "Crazy cake",
+    "Depression cake"
+   ]
+  },
+  {
+   "answer": "Kentucky butter cake",
+   "tier": 5
+  },
+  {
+   "answer": "Chantilly cake",
+   "tier": 5
+  },
+  {
+   "answer": "Haupia cake",
+   "tier": 5
+  },
+  {
+   "answer": "Toto",
+   "tier": 5,
+   "aliases": [
+    "Toto cake"
+   ]
+  },
+  {
+   "answer": "Bolo de fubá",
+   "tier": 5,
+   "aliases": [
+    "Bolo de fubá cake"
+   ]
+  },
+  {
+   "answer": "Bolo de mel",
+   "tier": 5,
+   "aliases": [
+    "Bolo de mel cake"
+   ]
+  },
+  {
+   "answer": "Torta Rogel",
+   "tier": 5,
+   "aliases": [
+    "Torta Rogel cake"
+   ]
+  },
+  {
+   "answer": "Chajá",
+   "tier": 5,
+   "aliases": [
+    "Chajá cake"
+   ]
+  },
+  {
+   "answer": "Spettekaka",
+   "tier": 5
+  },
+  {
+   "answer": "Suksessterte",
+   "tier": 5,
+   "aliases": [
+    "Suksessterte cake"
+   ]
+  },
+  {
+   "answer": "Othello cake",
+   "tier": 5
+  },
+  {
+   "answer": "Lagkage",
+   "tier": 5
+  },
+  {
+   "answer": "Vínarterta",
+   "tier": 5,
+   "aliases": [
+    "Vínarterta cake"
+   ]
+  },
+  {
+   "answer": "Portokalopita",
+   "tier": 5,
+   "aliases": [
+    "Portokalopita cake"
+   ]
+  },
+  {
+   "answer": "Bolu",
+   "tier": 5,
+   "aliases": [
+    "Bolu cake"
+   ]
+  },
+  {
+   "answer": "Bánh bò",
+   "tier": 5,
+   "aliases": [
+    "Bánh bò cake"
+   ]
+  },
+  {
+   "answer": "Smash cake",
+   "tier": 5
+  },
+  {
+   "answer": "Number cake",
+   "tier": 5
+  },
+  {
+   "answer": "Unicorn cake",
+   "tier": 5
+  },
+  {
+   "answer": "Gender reveal cake",
+   "tier": 5
+  },
+  {
+   "answer": "Piñata cake",
+   "tier": 5
+  },
+  {
+   "answer": "Prinzregententorte",
+   "tier": 5,
+   "aliases": [
+    "Prince Regent torte",
+    "Prince Regent cake"
+   ]
+  },
+  {
+   "answer": "Ptichye moloko",
+   "tier": 5,
+   "aliases": [
+    "Bird's milk cake",
+    "Ptichye moloko cake"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Lollies",
+   "aliases": [
+    "Lolly",
+    "Candy",
+    "Sweets",
+    "Jelly beans"
+   ],
+   "reason": "A sweet, not a dessert. The deep wants a pudding."
+  },
+  {
+   "answer": "Dessert",
+   "aliases": [
+    "Desserts",
+    "Sweets course",
+    "Afters"
+   ],
+   "reason": "Which one? The deep wants a name."
+  }
+ ],
+ "section": "Brands"
+}

@@ -1,0 +1,771 @@
+{
+ "id": "geography-rainy-day-things",
+ "text": "Name something to do with a rainy day.",
+ "category": "nature",
+ "flavor": "Rain on the roof and on the sea. To us down here it is only a soft drumming far above.",
+ "rules": "Anything you wear, use, see or do on a rainy day, by its everyday name.",
+ "answers": [
+  {
+   "answer": "Umbrella",
+   "aliases": [
+    "Umbrellas",
+    "Brolly",
+    "Brollies",
+    "Umbrela",
+    "Umbrelle",
+    "Umberella"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Raincoat",
+   "aliases": [
+    "Raincoats",
+    "Rain jacket",
+    "Poncho",
+    "Rain poncho",
+    "Spray jacket",
+    "Mac",
+    "Mackintosh"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gumboots",
+   "aliases": [
+    "Rain boots",
+    "Wellies",
+    "Wellingtons",
+    "Wellington boots",
+    "Galoshes",
+    "Gummies"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Puddle",
+   "aliases": [
+    "Puddles",
+    "Puddel",
+    "Jumping in puddles",
+    "Puddle jumping",
+    "Splashing"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rain",
+   "aliases": [
+    "Raindrops",
+    "Raining",
+    "Rainfall",
+    "Drizzle",
+    "Showers",
+    "Downpour",
+    "Rainstorm"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Clouds",
+   "aliases": [
+    "Cloud",
+    "Cloudy",
+    "Grey sky",
+    "Gray sky",
+    "Dark clouds",
+    "Rain clouds",
+    "Storm clouds",
+    "Overcast"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Thunder",
+   "aliases": [
+    "Thunderstorm",
+    "Storm",
+    "Storms",
+    "Thunderclap",
+    "Lightning",
+    "Lightening"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rainbow",
+   "aliases": [
+    "Rainbows",
+    "Rainbo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mud",
+   "aliases": [
+    "Muddy",
+    "Mud puddle",
+    "Muddy boots",
+    "Mud pie",
+    "Mud pies"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Wet",
+   "aliases": [
+    "Getting wet",
+    "Soaked",
+    "Soggy",
+    "Wet clothes",
+    "Wet hair",
+    "Drenched",
+    "Sopping wet"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Movie",
+   "aliases": [
+    "Movies",
+    "Watch a movie",
+    "Movie day",
+    "TV",
+    "Television",
+    "Netflix",
+    "Cartoons",
+    "Watch TV"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Board games",
+   "aliases": [
+    "Board game",
+    "Games",
+    "Monopoly",
+    "Cards",
+    "Card games",
+    "Uno",
+    "Puzzles",
+    "Puzzle",
+    "Jigsaw",
+    "Jigsaw puzzle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Video games",
+   "aliases": [
+    "Computer games",
+    "Gaming",
+    "Minecraft",
+    "PlayStation",
+    "Xbox",
+    "Nintendo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Reading",
+   "aliases": [
+    "Read a book",
+    "Book",
+    "Books",
+    "Comics"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Drawing",
+   "aliases": [
+    "Colouring",
+    "Coloring",
+    "Colouring in",
+    "Painting",
+    "Craft",
+    "Crafts",
+    "Art",
+    "Play-Doh",
+    "Playdough"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blanket fort",
+   "aliases": [
+    "Fort",
+    "Cubby",
+    "Cubby house",
+    "Pillow fort",
+    "Indoor cubby"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hot chocolate",
+   "aliases": [
+    "Hot choc",
+    "Milo",
+    "Soup",
+    "Tea",
+    "Cup of tea",
+    "Cuppa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Baking",
+   "aliases": [
+    "Bake",
+    "Cooking",
+    "Cookies",
+    "Cake",
+    "Pancakes",
+    "Scones"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nap",
+   "aliases": [
+    "Napping",
+    "Sleeping in",
+    "Sleep in",
+    "Stay in bed",
+    "Snuggle",
+    "Doona day"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blanket",
+   "aliases": [
+    "Doona",
+    "Couch",
+    "Cuddles",
+    "Slippers",
+    "Ugg boots",
+    "Uggs",
+    "Trackies",
+    "Onesie",
+    "Jumper",
+    "Hoodie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Window",
+   "aliases": [
+    "Watching the rain",
+    "Raindrops on the window",
+    "Window pane",
+    "Foggy window",
+    "Fogged-up windows"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wind",
+   "aliases": [
+    "Windy",
+    "Gale",
+    "Gust",
+    "Gusts",
+    "Blowing",
+    "Cyclone",
+    "Hurricane"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flood",
+   "aliases": [
+    "Floods",
+    "Flooding",
+    "Flash flood",
+    "Flooded road",
+    "Overflowing gutter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gutter",
+   "aliases": [
+    "Gutters",
+    "Drain",
+    "Drains",
+    "Downpipe",
+    "Stormwater drain"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hail",
+   "aliases": [
+    "Hailstones",
+    "Hailstone",
+    "Sleet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Worms",
+   "aliases": [
+    "Worm",
+    "Earthworms",
+    "Earthworm"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snails",
+   "aliases": [
+    "Snail",
+    "Slugs",
+    "Slug"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Frogs",
+   "aliases": [
+    "Frog",
+    "Croaking",
+    "Frogs croaking"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ducks",
+   "aliases": [
+    "Duck",
+    "Ducklings"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wet dog",
+   "aliases": [
+    "Dog",
+    "Smelly wet dog",
+    "Muddy paws"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Indoor play",
+   "aliases": [
+    "Inside",
+    "Stay inside",
+    "Staying inside",
+    "Stay home",
+    "Indoor games",
+    "Hide and seek"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wet weather timetable",
+   "aliases": [
+    "Wet day",
+    "Wet weather",
+    "Indoor recess",
+    "Indoor lunch",
+    "Wet day timetable",
+    "Wet play"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rain gauge",
+   "aliases": [
+    "Weather forecast",
+    "Forecast",
+    "Weather report",
+    "Weather app"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Windscreen wipers",
+   "aliases": [
+    "Wipers",
+    "Windshield wipers",
+    "Car wipers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rain on the roof",
+   "aliases": [
+    "Tin roof",
+    "Pitter patter",
+    "Drumming",
+    "Sound of rain"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fog",
+   "aliases": [
+    "Foggy",
+    "Mist",
+    "Misty"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grey",
+   "aliases": [
+    "Gray",
+    "Gloomy",
+    "Dull",
+    "Dreary",
+    "Cold",
+    "Chilly",
+    "Damp"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Leaking roof",
+   "aliases": [
+    "Leak",
+    "Bucket",
+    "Drip",
+    "Dripping"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Towel",
+   "aliases": [
+    "Towels",
+    "Drying off",
+    "Hair dryer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clothes horse",
+   "aliases": [
+    "Wet washing",
+    "Washing inside",
+    "Dryer",
+    "Clothes dryer",
+    "Tumble dryer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paddle boat",
+   "aliases": [
+    "Paper boat",
+    "Paper boats",
+    "Boat",
+    "Sailing paper boats"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Car",
+   "aliases": [
+    "Drive",
+    "Car ride",
+    "Bus",
+    "Taxi",
+    "Pick-up",
+    "Getting picked up"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shopping centre",
+   "aliases": [
+    "Shopping mall",
+    "Mall",
+    "Museum",
+    "Library",
+    "Cinema",
+    "Indoor play centre",
+    "Bowling",
+    "Aquarium"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Smell of rain",
+   "aliases": [
+    "Wet grass",
+    "Fresh smell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Plants",
+   "aliases": [
+    "Garden",
+    "Flowers growing",
+    "Green grass",
+    "Water tank",
+    "Rainwater tank",
+    "Tank"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sad",
+   "aliases": [
+    "Bored",
+    "Boredom",
+    "Grumpy",
+    "Cosy",
+    "Cozy",
+    "Snug"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Singing in the Rain",
+   "aliases": [
+    "Rain Rain Go Away",
+    "It's Raining It's Pouring",
+    "Incy Wincy Spider",
+    "Itsy Bitsy Spider"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Puddle splash",
+   "aliases": [
+    "Splash",
+    "Splashes",
+    "Spray from cars",
+    "Car splash"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Raincoat hood",
+   "aliases": [
+    "Hood",
+    "Hat",
+    "Rain hat",
+    "Sou'wester"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Plastic bag",
+   "aliases": [
+    "Rain cover",
+    "Pram cover",
+    "Shopping bag over head",
+    "Bin bag"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Candles",
+   "aliases": [
+    "Blackout",
+    "Power cut",
+    "Power outage",
+    "Torch",
+    "Torches"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fireplace",
+   "aliases": [
+    "Fire",
+    "Heater",
+    "Wood heater",
+    "Log fire",
+    "Cosy fire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Petrichor",
+   "tier": 3
+  },
+  {
+   "answer": "Monsoon",
+   "tier": 3
+  },
+  {
+   "answer": "Squall",
+   "tier": 3
+  },
+  {
+   "answer": "Cloudburst",
+   "tier": 3
+  },
+  {
+   "answer": "Deluge",
+   "tier": 3
+  },
+  {
+   "answer": "Sun shower",
+   "tier": 3
+  },
+  {
+   "answer": "Fox's wedding",
+   "tier": 3,
+   "aliases": [
+    "Monkey's wedding"
+   ]
+  },
+  {
+   "answer": "Barometer",
+   "tier": 3
+  },
+  {
+   "answer": "Rain radar",
+   "tier": 3,
+   "aliases": [
+    "Radar"
+   ]
+  },
+  {
+   "answer": "Bureau of Meteorology",
+   "tier": 3,
+   "aliases": [
+    "BOM",
+    "Weather bureau"
+   ]
+  },
+  {
+   "answer": "Pluviometer",
+   "tier": 3,
+   "aliases": [
+    "Udometer"
+   ]
+  },
+  {
+   "answer": "Cumulonimbus",
+   "tier": 3,
+   "aliases": [
+    "Cumulonimbus clouds"
+   ]
+  },
+  {
+   "answer": "Nimbostratus",
+   "tier": 3,
+   "aliases": [
+    "Nimbus clouds"
+   ]
+  },
+  {
+   "answer": "Double rainbow",
+   "tier": 3
+  },
+  {
+   "answer": "Moonbow",
+   "tier": 3,
+   "aliases": [
+    "Lunar rainbow"
+   ]
+  },
+  {
+   "answer": "Mushrooms",
+   "tier": 3,
+   "aliases": [
+    "Toadstools"
+   ]
+  },
+  {
+   "answer": "Moss",
+   "tier": 3
+  },
+  {
+   "answer": "Fungi",
+   "tier": 3
+  },
+  {
+   "answer": "Fairy rings",
+   "tier": 3,
+   "aliases": [
+    "Fairy ring"
+   ]
+  },
+  {
+   "answer": "Overflowing creek",
+   "tier": 3
+  },
+  {
+   "answer": "Waterfall",
+   "tier": 3
+  },
+  {
+   "answer": "Charades",
+   "tier": 3
+  },
+  {
+   "answer": "Dress-ups",
+   "tier": 3
+  },
+  {
+   "answer": "Lego",
+   "tier": 3,
+   "aliases": [
+    "Legos"
+   ]
+  },
+  {
+   "answer": "Marble run",
+   "tier": 3
+  },
+  {
+   "answer": "Baking bread",
+   "tier": 3
+  },
+  {
+   "answer": "Mud fight",
+   "aliases": [
+    "Mud fights"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Umbrella stand",
+   "tier": 3
+  },
+  {
+   "answer": "Boot tray",
+   "tier": 3
+  },
+  {
+   "answer": "Coat hooks",
+   "tier": 3,
+   "aliases": [
+    "Coat hook"
+   ]
+  },
+  {
+   "answer": "Paper umbrella",
+   "aliases": [
+    "Oil-paper umbrella",
+    "Wagasa"
+   ],
+   "tier": 6,
+   "lore": "Hand-painted umbrellas made from bamboo and paper coated in oil so the rain runs off. Japan and China have made them for centuries."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Sunscreen",
+   "aliases": [
+    "Sunglasses",
+    "Sunnies",
+    "Sunbaking",
+    "Sunbathing"
+   ],
+   "reason": "That is for a sunny day."
+  }
+ ],
+ "section": "World"
+}

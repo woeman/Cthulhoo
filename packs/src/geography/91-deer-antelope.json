@@ -1,0 +1,915 @@
+{
+ "id": "geography-deer-antelope",
+ "text": "Name a kind of deer or antelope.",
+ "category": "nature",
+ "flavor": "Antlers, horns and long legs built for running. The deep has seen a few swim, but never for long.",
+ "rules": "Any species of deer, antelope, gazelle or their close kin, by common name.",
+ "answers": [
+  {
+   "answer": "Reindeer",
+   "aliases": [
+    "Caribou",
+    "Rain deer",
+    "Barren-ground caribou",
+    "Woodland caribou"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Red deer",
+   "aliases": [
+    "Red stag",
+    "Scottish red deer",
+    "Monarch of the Glen"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Moose",
+   "aliases": [
+    "Elk",
+    "Eurasian elk",
+    "Alces"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gazelle",
+   "aliases": [
+    "Gazelles",
+    "Thomson's gazelle",
+    "Grant's gazelle",
+    "Thomson gazelle",
+    "Tommy",
+    "Tommies",
+    "Grant gazelle",
+    "Dorcas gazelle",
+    "Goitered gazelle",
+    "Mongolian gazelle",
+    "Dama gazelle",
+    "Mountain gazelle",
+    "Speke's gazelle",
+    "Red-fronted gazelle",
+    "Soemmerring's gazelle",
+    "Rhim gazelle",
+    "Slender-horned gazelle",
+    "Cuvier's gazelle"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Impala",
+   "aliases": [
+    "Black-faced impala"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fallow deer",
+   "aliases": [
+    "Fallow",
+    "Fallow buck",
+    "Fallow doe",
+    "White fallow deer"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Roe deer",
+   "aliases": [
+    "Roe",
+    "Roebuck",
+    "Siberian roe deer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wapiti",
+   "aliases": [
+    "American elk",
+    "Rocky Mountain elk",
+    "Roosevelt elk",
+    "Tule elk",
+    "Manitoban elk"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "White-tailed deer",
+   "aliases": [
+    "Whitetail",
+    "Virginia deer",
+    "Key deer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mule deer",
+   "aliases": [
+    "Black-tailed deer",
+    "Blacktail",
+    "Sitka deer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sika deer",
+   "aliases": [
+    "Sika",
+    "Japanese deer",
+    "Spotted sika"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Muntjac",
+   "aliases": [
+    "Barking deer",
+    "Muntjak",
+    "Reeves's muntjac",
+    "Indian muntjac"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chital",
+   "aliases": [
+    "Spotted deer",
+    "Axis deer",
+    "Cheetal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sambar",
+   "aliases": [
+    "Sambar deer",
+    "Sambhar",
+    "Sambur"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rusa deer",
+   "aliases": [
+    "Rusa",
+    "Javan rusa",
+    "Timor deer",
+    "Sunda sambar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hog deer",
+   "aliases": [
+    "Indian hog deer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Water deer",
+   "aliases": [
+    "Chinese water deer",
+    "Vampire deer",
+    "Korean water deer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Musk deer",
+   "aliases": [
+    "Siberian musk deer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Père David's deer",
+   "aliases": [
+    "Milu",
+    "David's deer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pudu",
+   "aliases": [
+    "Southern pudu",
+    "Northern pudu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wildebeest",
+   "aliases": [
+    "Gnu",
+    "Blue wildebeest",
+    "Black wildebeest",
+    "White-tailed gnu",
+    "Brindled gnu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Springbok",
+   "aliases": [
+    "Springbuck"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oryx",
+   "aliases": [
+    "Gemsbok",
+    "Arabian oryx",
+    "Scimitar oryx",
+    "Gemsbuck",
+    "Beisa oryx",
+    "Fringe-eared oryx",
+    "White oryx"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kudu",
+   "aliases": [
+    "Greater kudu",
+    "Lesser kudu",
+    "Koodoo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eland",
+   "aliases": [
+    "Common eland",
+    "Giant eland",
+    "Cape eland",
+    "Lord Derby eland"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pronghorn",
+   "aliases": [
+    "Pronghorn antelope",
+    "American antelope",
+    "Prongbuck"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "The pronghorn is not a true antelope, but everyone calls it one. The deep does too."
+    }
+   ]
+  },
+  {
+   "answer": "Gerenuk",
+   "aliases": [
+    "Giraffe gazelle",
+    "Waller's gazelle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dik-dik",
+   "aliases": [
+    "Kirk's dik-dik",
+    "Günther's dik-dik"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Duiker",
+   "aliases": [
+    "Common duiker",
+    "Blue duiker",
+    "Red duiker",
+    "Grey duiker",
+    "Bush duiker",
+    "Zebra duiker",
+    "Yellow-backed duiker",
+    "Bay duiker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bongo",
+   "aliases": [
+    "Mountain bongo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nyala",
+   "aliases": [
+    "Mountain nyala",
+    "Lowland nyala"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sable antelope",
+   "aliases": [
+    "Sable",
+    "Giant sable",
+    "Palanca negra"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Roan antelope",
+   "aliases": [
+    "Roan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hartebeest",
+   "aliases": [
+    "Topi",
+    "Red hartebeest",
+    "Lichtenstein's hartebeest",
+    "Coke's hartebeest",
+    "Kongoni",
+    "Tsessebe",
+    "Sassaby",
+    "Bontebok",
+    "Blesbok",
+    "Hirola",
+    "Hunter's antelope",
+    "Tiang"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Addax",
+   "aliases": [
+    "White antelope",
+    "Screwhorn antelope"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saiga",
+   "tier": 3
+  },
+  {
+   "answer": "Chamois",
+   "aliases": [
+    "Pyrenean chamois",
+    "Izard",
+    "Apennine chamois"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ibex",
+   "aliases": [
+    "Alpine ibex",
+    "Nubian ibex",
+    "Siberian ibex",
+    "Spanish ibex",
+    "Iberian ibex",
+    "Walia ibex",
+    "Steinbock"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A wild goat rather than an antelope, but it leaps like one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Blackbuck",
+   "aliases": [
+    "Indian antelope"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nilgai",
+   "aliases": [
+    "Blue bull",
+    "Nilgau",
+    "Neelgai"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chinkara",
+   "aliases": [
+    "Indian gazelle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Klipspringer",
+   "tier": 3
+  },
+  {
+   "answer": "Steenbok",
+   "aliases": [
+    "Steinbok",
+    "Steenbuck"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Waterbuck",
+   "aliases": [
+    "Defassa waterbuck",
+    "Ellipsen waterbuck"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Reedbuck",
+   "aliases": [
+    "Mountain reedbuck",
+    "Bohor reedbuck",
+    "Southern reedbuck"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bushbuck",
+   "aliases": [
+    "Harnessed antelope",
+    "Imbabala"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sitatunga",
+   "aliases": [
+    "Marshbuck"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lechwe",
+   "aliases": [
+    "Red lechwe",
+    "Kafue lechwe",
+    "Nile lechwe",
+    "Mrs Gray's lechwe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Puku",
+   "tier": 3
+  },
+  {
+   "answer": "Kob",
+   "aliases": [
+    "Uganda kob",
+    "White-eared kob"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Okapi",
+   "aliases": [
+    "Forest giraffe"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A giraffe's cousin, not an antelope, though it looks a bit like one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Chevrotain",
+   "aliases": [
+    "Mouse deer",
+    "Lesser mouse-deer",
+    "Greater mouse-deer",
+    "Kanchil",
+    "Water chevrotain",
+    "Indian spotted chevrotain"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brocket deer",
+   "aliases": [
+    "Red brocket",
+    "Grey brocket",
+    "Gray brocket",
+    "Little red brocket"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Marsh deer",
+   "aliases": [
+    "Pampas deer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Huemul",
+   "aliases": [
+    "Taruca",
+    "South Andean deer",
+    "North Andean deer",
+    "Andean deer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Barasingha",
+   "aliases": [
+    "Swamp deer",
+    "Barasinga"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thamin",
+   "aliases": [
+    "Eld's deer",
+    "Brow-antlered deer",
+    "Sangai",
+    "Dancing deer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tufted deer",
+   "tier": 3
+  },
+  {
+   "answer": "Takin",
+   "aliases": [
+    "Golden takin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tibetan antelope",
+   "aliases": [
+    "Chiru"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Goral",
+   "aliases": [
+    "Serow",
+    "Himalayan goral",
+    "Long-tailed goral",
+    "Japanese serow",
+    "Sumatran serow",
+    "Mainland serow"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mountain goat",
+   "aliases": [
+    "Rocky Mountain goat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rudolph",
+   "tier": 3,
+   "aliases": [
+    "Rudolph the Red-Nosed Reindeer",
+    "Rudolf"
+   ],
+   "lenient": [
+    {
+     "line": "A famous deer by name. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Bambi",
+   "tier": 3,
+   "aliases": [
+    "Faline",
+    "Ronno",
+    "The Great Prince",
+    "Great Prince of the Forest"
+   ],
+   "lenient": [
+    {
+     "line": "A famous deer by name. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Irish elk",
+   "aliases": [
+    "Giant deer",
+    "Megaloceros"
+   ],
+   "tier": 6,
+   "lore": "An Ice Age deer with antlers up to 3.6 m across, the largest of any deer. It died out about 7,700 years ago, in Siberia."
+  },
+  {
+   "answer": "Four-horned antelope",
+   "tier": 3,
+   "aliases": [
+    "Chousingha"
+   ]
+  },
+  {
+   "answer": "Grysbok",
+   "tier": 3,
+   "aliases": [
+    "Cape grysbok",
+    "Sharpe's grysbok"
+   ]
+  },
+  {
+   "answer": "Oribi",
+   "tier": 3
+  },
+  {
+   "answer": "Suni",
+   "tier": 3
+  },
+  {
+   "answer": "Royal antelope",
+   "tier": 3
+  },
+  {
+   "answer": "Pygmy antelope",
+   "tier": 3,
+   "aliases": [
+    "Bates's pygmy antelope"
+   ]
+  },
+  {
+   "answer": "Beira",
+   "tier": 3
+  },
+  {
+   "answer": "Dibatag",
+   "tier": 3
+  },
+  {
+   "answer": "Rhebok",
+   "tier": 3,
+   "aliases": [
+    "Grey rhebok",
+    "Vaal rhebok"
+   ]
+  },
+  {
+   "answer": "Tibetan gazelle",
+   "tier": 3,
+   "aliases": [
+    "Goa"
+   ]
+  },
+  {
+   "answer": "Przewalski's gazelle",
+   "tier": 3
+  },
+  {
+   "answer": "Philippine deer",
+   "tier": 3,
+   "aliases": [
+    "Visayan spotted deer",
+    "Calamian deer",
+    "Bawean deer",
+    "Kuhl's deer"
+   ]
+  },
+  {
+   "answer": "Thorold's deer",
+   "tier": 3,
+   "aliases": [
+    "White-lipped deer"
+   ]
+  },
+  {
+   "answer": "Schomburgk's deer",
+   "tier": 3
+  },
+  {
+   "answer": "Barbary stag",
+   "tier": 3,
+   "aliases": [
+    "Atlas deer"
+   ]
+  },
+  {
+   "answer": "Corsican red deer",
+   "tier": 3
+  },
+  {
+   "answer": "Bactrian deer",
+   "tier": 3,
+   "aliases": [
+    "Bukhara deer",
+    "Yarkand deer"
+   ]
+  },
+  {
+   "answer": "Hangul",
+   "tier": 3,
+   "aliases": [
+    "Kashmir stag"
+   ]
+  },
+  {
+   "answer": "Shou",
+   "tier": 3,
+   "aliases": [
+    "Tibetan red deer"
+   ]
+  },
+  {
+   "answer": "Maral",
+   "tier": 3,
+   "aliases": [
+    "Caspian red deer"
+   ]
+  },
+  {
+   "answer": "Altai wapiti",
+   "tier": 3,
+   "aliases": [
+    "Siberian wapiti",
+    "Izubra",
+    "Manchurian wapiti"
+   ]
+  },
+  {
+   "answer": "Formosan sika",
+   "tier": 3
+  },
+  {
+   "answer": "Persian fallow deer",
+   "tier": 3,
+   "aliases": [
+    "Mesopotamian fallow deer"
+   ]
+  },
+  {
+   "answer": "Chilean pudu",
+   "tier": 3
+  },
+  {
+   "answer": "Guemal",
+   "tier": 3
+  },
+  {
+   "answer": "Taruka",
+   "tier": 3
+  },
+  {
+   "answer": "Bubal hartebeest",
+   "tier": 3
+  },
+  {
+   "answer": "Dasher",
+   "tier": 3,
+   "aliases": [
+    "Dancer",
+    "Prancer",
+    "Vixen",
+    "Comet",
+    "Cupid",
+    "Donner",
+    "Donder",
+    "Blitzen",
+    "Santa's reindeer"
+   ],
+   "lenient": [
+    {
+     "line": "A famous deer of story, not a kind. The deep counts it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Sven",
+   "tier": 3,
+   "aliases": [
+    "Sven from Frozen"
+   ],
+   "lenient": [
+    {
+     "line": "A famous deer of story, not a kind. The deep counts it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Bucky",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A famous deer of story, not a kind. The deep counts it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Pronk",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A famous deer of story, not a kind. The deep counts it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Bambi's mother",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A famous deer of story, not a kind. The deep counts it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Markhor",
+   "tier": 3,
+   "aliases": [
+    "Tahr",
+    "Himalayan tahr",
+    "Nilgiri tahr",
+    "Arabian tahr",
+    "Bharal",
+    "Blue sheep",
+    "Aoudad",
+    "Barbary sheep",
+    "Muskox"
+   ],
+   "lenient": [
+    {
+     "line": "A wild goat or sheep that gets called an antelope. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Antelope jackrabbit",
+   "tier": 3,
+   "aliases": [
+    "Jackalope"
+   ],
+   "lenient": [
+    {
+     "line": "An antelope in name only. The deep allows it, ears and all."
+    }
+   ]
+  },
+  {
+   "answer": "Megaloceros giganteus",
+   "tier": 3,
+   "aliases": [
+    "Great elk"
+   ],
+   "lenient": [
+    {
+     "line": "A giant deer of the Ice Age. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Bluebuck",
+   "aliases": [
+    "Blue antelope"
+   ],
+   "tier": 3,
+   "lore": "Hunted out of South Africa by about 1800, the first large African mammal lost in historic times."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Deer",
+   "aliases": [
+    "Antelope",
+    "Doe",
+    "Stag",
+    "Buck",
+    "Fawn",
+    "Hind",
+    "Antler",
+    "Antlers",
+    "Venison"
+   ],
+   "reason": "Which kind? The deep wants a name."
+  },
+  {
+   "answer": "Kangaroo",
+   "aliases": [
+    "Goat",
+    "Sheep",
+    "Horse",
+    "Giraffe",
+    "Camel",
+    "Llama"
+   ],
+   "reason": "A grazer, but not a deer or antelope."
+  }
+ ],
+ "section": "World"
+}

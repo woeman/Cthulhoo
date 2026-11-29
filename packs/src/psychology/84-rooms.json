@@ -1,0 +1,763 @@
+{
+ "id": "psychology-rooms",
+ "text": "Name a room in a house.",
+ "category": "misc",
+ "flavor": "Count the rooms from outside, then again from inside. Houses near the water rarely agree.",
+ "rules": "Any room or enclosed space of a house or home, grand or humble, by its British, Australian or American name. Pieces of furniture and whole buildings don't count.",
+ "answers": [
+  {
+   "answer": "Kitchen",
+   "aliases": [
+    "Kitchenette",
+    "Kitchin",
+    "Kichen",
+    "Galley",
+    "Kitchen diner",
+    "Cookhouse"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bedroom",
+   "aliases": [
+    "Master bedroom",
+    "Main bedroom",
+    "Spare bedroom",
+    "Guest bedroom",
+    "Bedrooms",
+    "Kids' room",
+    "Child's room",
+    "Guest room",
+    "Spare room",
+    "Boudoir",
+    "Bedchamber",
+    "Chamber",
+    "Master",
+    "Box room",
+    "Sleepout",
+    "Dorm",
+    "My room"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bathroom",
+   "aliases": [
+    "Bath",
+    "Washroom",
+    "Shower room",
+    "Wet room",
+    "Main bathroom",
+    "Family bathroom",
+    "Bathrom",
+    "Shower"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lounge",
+   "aliases": [
+    "Lounge room",
+    "Living room",
+    "Sitting room",
+    "Front room",
+    "Family room",
+    "Drawing room",
+    "Parlour",
+    "Parlor",
+    "Den",
+    "Rumpus room",
+    "Rumpus",
+    "TV room",
+    "Reception room",
+    "Great room",
+    "Salon",
+    "Snug",
+    "Living area",
+    "Lounge-dining"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Toilet",
+   "aliases": [
+    "Loo",
+    "Dunny",
+    "WC",
+    "Lavatory",
+    "Water closet",
+    "Restroom",
+    "Powder room",
+    "Cloakroom",
+    "Half bath",
+    "Bog",
+    "Lav",
+    "Privy",
+    "Outhouse",
+    "Thunderbox",
+    "John",
+    "Khazi",
+    "Toilets",
+    "Little room",
+    "Smallest room",
+    "Crapper",
+    "Cloaks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dining room",
+   "aliases": [
+    "Dining",
+    "Dinning room",
+    "Dining area",
+    "Dining hall",
+    "Breakfast room",
+    "Meals area",
+    "Meals",
+    "Eat-in kitchen",
+    "Dinette"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Laundry",
+   "aliases": [
+    "Laundry room",
+    "Utility room",
+    "Utility",
+    "Washhouse",
+    "Laundrette",
+    "Mud room",
+    "Boot room",
+    "Drying room",
+    "Linen room"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Garage",
+   "aliases": [
+    "Carport",
+    "Garidge",
+    "Double garage",
+    "Shed",
+    "Garden shed",
+    "Workshop",
+    "Tool shed",
+    "Man cave",
+    "She shed",
+    "Woodshed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Attic",
+   "aliases": [
+    "Loft",
+    "Atic",
+    "Garret",
+    "Roof space",
+    "Attic room",
+    "Roof cavity",
+    "Loft room"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Basement",
+   "aliases": [
+    "Cellar",
+    "Wine cellar",
+    "Basment",
+    "Root cellar",
+    "Undercroft",
+    "Crypt",
+    "Dungeon",
+    "Bunker",
+    "Panic room",
+    "Safe room",
+    "Under the house",
+    "Vault",
+    "Storm cellar",
+    "Coal cellar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Study",
+   "aliases": [
+    "Office",
+    "Home office",
+    "Library",
+    "Reading room",
+    "Studio",
+    "Computer room",
+    "Study nook",
+    "Workroom",
+    "Sewing room",
+    "Craft room",
+    "Art studio",
+    "Music room"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hallway",
+   "aliases": [
+    "Hall",
+    "Entrance hall",
+    "Corridor",
+    "Passage",
+    "Passageway",
+    "Entry",
+    "Entryway",
+    "Foyer",
+    "Vestibule",
+    "Lobby",
+    "Entrance",
+    "Landing",
+    "Stairwell",
+    "Stairs",
+    "Staircase",
+    "Atrium",
+    "Breezeway",
+    "Porch",
+    "Front porch",
+    "Entry hall"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pantry",
+   "aliases": [
+    "Larder",
+    "Walk-in pantry",
+    "Butler's pantry",
+    "Scullery",
+    "Buttery",
+    "Stillroom",
+    "Storeroom",
+    "Storage room",
+    "Cupboard",
+    "Linen cupboard",
+    "Broom cupboard",
+    "Closet",
+    "Under the stairs",
+    "Cupboard under the stairs",
+    "Linen closet",
+    "Airing cupboard",
+    "Cool room",
+    "Pantries"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ensuite",
+   "aliases": [
+    "Ensuite bathroom",
+    "On suite",
+    "Master bath"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nursery",
+   "aliases": [
+    "Baby's room",
+    "Playroom",
+    "Games room",
+    "Toy room",
+    "Billiard room",
+    "Billiards room",
+    "Pool room",
+    "Rec room",
+    "Recreation room",
+    "Theatre room",
+    "Home theatre",
+    "Home cinema",
+    "Media room",
+    "Cinema room",
+    "Home gym",
+    "Gym",
+    "Bar",
+    "Activity room"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Walk-in wardrobe",
+   "aliases": [
+    "Walk-in robe",
+    "Dressing room",
+    "Wardrobe",
+    "Walk-in closet",
+    "WIR",
+    "Robe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sunroom",
+   "aliases": [
+    "Conservatory",
+    "Verandah",
+    "Veranda",
+    "Balcony",
+    "Patio",
+    "Deck",
+    "Alfresco",
+    "Solarium",
+    "Orangery",
+    "Florida room",
+    "Lanai",
+    "Pergola",
+    "Terrace",
+    "Courtyard",
+    "Enclosed verandah",
+    "Back porch",
+    "Garden room",
+    "Greenhouse",
+    "Winter garden",
+    "Loggia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ballroom",
+   "tier": 4
+  },
+  {
+   "answer": "Great hall",
+   "tier": 4
+  },
+  {
+   "answer": "Gallery",
+   "tier": 4
+  },
+  {
+   "answer": "Long gallery",
+   "tier": 4
+  },
+  {
+   "answer": "Chapel",
+   "tier": 4
+  },
+  {
+   "answer": "Armoury",
+   "tier": 4
+  },
+  {
+   "answer": "Smoking room",
+   "tier": 4
+  },
+  {
+   "answer": "Morning room",
+   "tier": 4
+  },
+  {
+   "answer": "Servants' quarters",
+   "tier": 4
+  },
+  {
+   "answer": "Servants' hall",
+   "tier": 4
+  },
+  {
+   "answer": "Butler's room",
+   "tier": 4
+  },
+  {
+   "answer": "Maid's room",
+   "tier": 4
+  },
+  {
+   "answer": "Granny flat",
+   "tier": 4
+  },
+  {
+   "answer": "Guest suite",
+   "tier": 4
+  },
+  {
+   "answer": "Bedsit",
+   "tier": 4
+  },
+  {
+   "answer": "Studio apartment",
+   "tier": 4
+  },
+  {
+   "answer": "Annex",
+   "tier": 4
+  },
+  {
+   "answer": "Annexe",
+   "tier": 4
+  },
+  {
+   "answer": "Tower",
+   "tier": 4
+  },
+  {
+   "answer": "Turret",
+   "tier": 4
+  },
+  {
+   "answer": "Throne room",
+   "tier": 4
+  },
+  {
+   "answer": "Banquet hall",
+   "tier": 4
+  },
+  {
+   "answer": "Banqueting hall",
+   "tier": 4
+  },
+  {
+   "answer": "Trophy room",
+   "tier": 4
+  },
+  {
+   "answer": "Gun room",
+   "tier": 4
+  },
+  {
+   "answer": "Map room",
+   "tier": 4
+  },
+  {
+   "answer": "Observatory",
+   "tier": 4
+  },
+  {
+   "answer": "Sauna",
+   "tier": 4
+  },
+  {
+   "answer": "Steam room",
+   "tier": 4
+  },
+  {
+   "answer": "Spa",
+   "tier": 4
+  },
+  {
+   "answer": "Pool house",
+   "tier": 4
+  },
+  {
+   "answer": "Indoor pool",
+   "tier": 4
+  },
+  {
+   "answer": "Bowling alley",
+   "tier": 4
+  },
+  {
+   "answer": "Wine room",
+   "tier": 4
+  },
+  {
+   "answer": "Cigar room",
+   "tier": 4
+  },
+  {
+   "answer": "Tasting room",
+   "tier": 4
+  },
+  {
+   "answer": "Darkroom",
+   "tier": 4
+  },
+  {
+   "answer": "Server room",
+   "tier": 4
+  },
+  {
+   "answer": "Plant room",
+   "tier": 4
+  },
+  {
+   "answer": "Boiler room",
+   "tier": 4
+  },
+  {
+   "answer": "Furnace room",
+   "tier": 4
+  },
+  {
+   "answer": "Meter room",
+   "tier": 4
+  },
+  {
+   "answer": "Cistern",
+   "tier": 4
+  },
+  {
+   "answer": "Icehouse",
+   "tier": 4
+  },
+  {
+   "answer": "Dairy",
+   "tier": 4
+  },
+  {
+   "answer": "Bakehouse",
+   "tier": 4
+  },
+  {
+   "answer": "Brewhouse",
+   "tier": 4
+  },
+  {
+   "answer": "Gatehouse",
+   "tier": 4
+  },
+  {
+   "answer": "Stable",
+   "tier": 4
+  },
+  {
+   "answer": "Stables",
+   "tier": 4
+  },
+  {
+   "answer": "Tack room",
+   "tier": 4
+  },
+  {
+   "answer": "Kennel",
+   "tier": 4
+  },
+  {
+   "answer": "Aviary",
+   "tier": 4
+  },
+  {
+   "answer": "Nook",
+   "tier": 4
+  },
+  {
+   "answer": "Breakfast nook",
+   "tier": 4
+  },
+  {
+   "answer": "Alcove",
+   "tier": 4
+  },
+  {
+   "answer": "Inglenook",
+   "tier": 4
+  },
+  {
+   "answer": "Cubby",
+   "tier": 4
+  },
+  {
+   "answer": "Cubby house",
+   "tier": 4
+  },
+  {
+   "answer": "Treehouse",
+   "tier": 4
+  },
+  {
+   "answer": "Secret room",
+   "tier": 4
+  },
+  {
+   "answer": "Secret passage",
+   "tier": 4
+  },
+  {
+   "answer": "Priest hole",
+   "tier": 4
+  },
+  {
+   "answer": "Oubliette",
+   "tier": 4
+  },
+  {
+   "answer": "Tatami room",
+   "tier": 4
+  },
+  {
+   "answer": "Washitsu",
+   "tier": 4
+  },
+  {
+   "answer": "Genkan",
+   "tier": 4
+  },
+  {
+   "answer": "Hammam",
+   "tier": 4
+  },
+  {
+   "answer": "Majlis",
+   "tier": 4
+  },
+  {
+   "answer": "Zenana",
+   "tier": 4
+  },
+  {
+   "answer": "Harem",
+   "tier": 4
+  },
+  {
+   "answer": "Solar",
+   "tier": 4
+  },
+  {
+   "answer": "Minstrels' gallery",
+   "tier": 4
+  },
+  {
+   "answer": "Withdrawing room",
+   "tier": 4
+  },
+  {
+   "answer": "Antechamber",
+   "tier": 4
+  },
+  {
+   "answer": "Anteroom",
+   "tier": 4
+  },
+  {
+   "answer": "Oratory",
+   "tier": 4
+  },
+  {
+   "answer": "Shrine room",
+   "tier": 4
+  },
+  {
+   "answer": "Prayer room",
+   "tier": 4
+  },
+  {
+   "answer": "Pooja room",
+   "tier": 4
+  },
+  {
+   "answer": "Puja room",
+   "tier": 4
+  },
+  {
+   "answer": "Meditation room",
+   "tier": 4
+  },
+  {
+   "answer": "Yoga room",
+   "tier": 4
+  },
+  {
+   "answer": "Conversation pit",
+   "aliases": [
+    "Sunken lounge"
+   ],
+   "tier": 6,
+   "lore": "A sunken, cushion-lined square in the floor, the height of 1960s style. Many were later filled in after guests kept falling into them."
+  },
+  {
+   "answer": "Garderobe",
+   "tier": 6,
+   "lore": "A medieval castle toilet: a small room jutting from the wall with a hole over the moat. Clothes were hung in it, as the smell kept moths away."
+  },
+  {
+   "answer": "Widow's walk",
+   "aliases": [
+    "Widow's watch"
+   ],
+   "tier": 6,
+   "lore": "A railed rooftop room on old seaport houses. Sailors' wives were said to pace there, watching for ships that did not return."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Room",
+   "aliases": [
+    "Rooms",
+    "House",
+    "Home",
+    "Upstairs",
+    "Downstairs",
+    "Inside",
+    "Indoors",
+    "Floor",
+    "Storey"
+   ],
+   "reason": "Which room? The deep wants a name."
+  },
+  {
+   "answer": "Bed",
+   "aliases": [
+    "Sofa",
+    "Couch",
+    "Table",
+    "Chair",
+    "Fridge",
+    "Oven",
+    "Sink",
+    "Bathtub",
+    "TV",
+    "Desk",
+    "Stove",
+    "Fireplace",
+    "Window",
+    "Door",
+    "Roof",
+    "Wall",
+    "Ceiling",
+    "Chimney"
+   ],
+   "reason": "Something in a room, or part of the house, not a room."
+  },
+  {
+   "answer": "Garden",
+   "aliases": [
+    "Backyard",
+    "Front yard",
+    "Yard",
+    "Driveway",
+    "Lawn",
+    "Pool",
+    "Swimming pool"
+   ],
+   "reason": "Outside the house altogether."
+  },
+  {
+   "answer": "Classroom",
+   "aliases": [
+    "Courtroom",
+    "Boardroom",
+    "Waiting room",
+    "Staffroom",
+    "Hospital",
+    "Church",
+    "Shop",
+    "School",
+    "Changing room",
+    "Locker room",
+    "Operating theatre",
+    "Mushroom",
+    "Elbow room",
+    "Headroom"
+   ],
+   "reason": "Not in a house. The deep hopes."
+  }
+ ],
+ "decoys": [
+  "Bedroll",
+  "Kitten",
+  "Launch",
+  "Stud",
+  "Hull",
+  "Mall"
+ ],
+ "section": "Starters"
+}

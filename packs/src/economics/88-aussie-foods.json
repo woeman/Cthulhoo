@@ -1,0 +1,824 @@
+{
+ "id": "economics-aussie-foods",
+ "text": "Name a classic Aussie food.",
+ "category": "food",
+ "flavor": "A snag in bread, a pie at the footy and Vegemite on toast. Even the deep has a sausage sizzle out the front.",
+ "rules": "Any food or dish thought of as typically Australian, including brands, bakery classics, takeaway and old favourites.",
+ "answers": [
+  {
+   "answer": "Vegemite",
+   "aliases": [
+    "Vegemite on toast",
+    "Vegemite sandwich",
+    "Vegemite toast",
+    "Vegimite"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Meat pie",
+   "aliases": [
+    "Pie",
+    "Aussie meat pie",
+    "Pie with sauce",
+    "Party pie",
+    "Party pies",
+    "Four'n Twenty"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pavlova",
+   "aliases": [
+    "Pav",
+    "Pavlovas"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lamington",
+   "aliases": [
+    "Lamingtons"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tim Tam",
+   "aliases": [
+    "Tim Tams"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fairy bread",
+   "tier": 1
+  },
+  {
+   "answer": "Sausage sizzle",
+   "aliases": [
+    "Sausage in bread",
+    "Snag",
+    "Snags",
+    "Democracy sausage",
+    "Bunnings sausage",
+    "Sausage sanga"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Anzac biscuits",
+   "aliases": [
+    "Anzac biscuit",
+    "Anzac bikkies",
+    "Anzac cookies"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sausage roll",
+   "aliases": [
+    "Sausage rolls"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Barbecue",
+   "aliases": [
+    "BBQ",
+    "Barbie",
+    "Shrimp on the barbie",
+    "Prawns on the barbie"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Chiko roll",
+   "aliases": [
+    "Chiko",
+    "Chiko rolls"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dim sim",
+   "aliases": [
+    "Dim sims",
+    "Dimmies",
+    "Steamed dim sim",
+    "Fried dim sim"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chicken parmigiana",
+   "aliases": [
+    "Parma",
+    "Parmi",
+    "Parmy",
+    "Chicken parma",
+    "Chicken parmi",
+    "Chicken parmy",
+    "Parmigiana"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pie floater",
+   "aliases": [
+    "Floater"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Potato cake",
+   "aliases": [
+    "Potato scallop",
+    "Scallop",
+    "Potato fritter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chicken salt",
+   "tier": 2,
+   "aliases": [
+    "Chips with chicken salt"
+   ]
+  },
+  {
+   "answer": "Hot chips",
+   "tier": 2,
+   "aliases": [
+    "Chips"
+   ]
+  },
+  {
+   "answer": "Fish and chips",
+   "aliases": [
+    "Fish n chips",
+    "Flake and chips"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Damper",
+   "aliases": [
+    "Bush damper",
+    "Billy damper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Golden Gaytime",
+   "aliases": [
+    "Gaytime"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paddle Pop",
+   "aliases": [
+    "Paddle pops"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Weet-Bix",
+   "tier": 2
+  },
+  {
+   "answer": "Milo",
+   "aliases": [
+    "Milo on ice cream"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Caramello Koala",
+   "aliases": [
+    "Caramello koalas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Freddo",
+   "aliases": [
+    "Freddo Frog",
+    "Freddo frogs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Iced VoVo",
+   "aliases": [
+    "Iced Vovos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Arnott's Shapes",
+   "aliases": [
+    "Shapes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cheezels",
+   "tier": 2
+  },
+  {
+   "answer": "Twisties",
+   "tier": 2
+  },
+  {
+   "answer": "Burger Rings",
+   "tier": 3
+  },
+  {
+   "answer": "Musk sticks",
+   "aliases": [
+    "Musk stick"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Violet Crumble",
+   "tier": 3
+  },
+  {
+   "answer": "Cherry Ripe",
+   "tier": 2
+  },
+  {
+   "answer": "Chocolate crackles",
+   "aliases": [
+    "Chocolate crackle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Honey joys",
+   "aliases": [
+    "Honey joy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vanilla slice",
+   "aliases": [
+    "Snot block",
+    "Custard slice"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Caramel slice",
+   "tier": 2
+  },
+  {
+   "answer": "Hedgehog slice",
+   "tier": 3
+  },
+  {
+   "answer": "Neenish tart",
+   "aliases": [
+    "Neenish tarts"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kingston",
+   "tier": 2,
+   "aliases": [
+    "Kingston biscuits"
+   ]
+  },
+  {
+   "answer": "Monte Carlo",
+   "tier": 2,
+   "aliases": [
+    "Monte Carlos"
+   ]
+  },
+  {
+   "answer": "Scotch Finger",
+   "tier": 2
+  },
+  {
+   "answer": "Pikelets",
+   "aliases": [
+    "Pikelet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kangaroo",
+   "aliases": [
+    "Kangaroo steak",
+    "Kangaroo meat",
+    "Roo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Barramundi",
+   "aliases": [
+    "Barra"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Prawns",
+   "aliases": [
+    "Prawn cocktail",
+    "King prawns"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Moreton Bay bugs",
+   "aliases": [
+    "Balmain bugs",
+    "Bugs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Avocado toast",
+   "aliases": [
+    "Smashed avo",
+    "Smashed avocado",
+    "Avo toast"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flat white",
+   "tier": 2
+  },
+  {
+   "answer": "Bush tucker",
+   "aliases": [
+    "Bush food"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Witchetty grub",
+   "tier": 3
+  },
+  {
+   "answer": "Quandong",
+   "tier": 3
+  },
+  {
+   "answer": "Finger lime",
+   "tier": 3
+  },
+  {
+   "answer": "Lemon myrtle",
+   "tier": 3
+  },
+  {
+   "answer": "Wattleseed",
+   "tier": 3
+  },
+  {
+   "answer": "Macadamia",
+   "aliases": [
+    "Macadamia nuts",
+    "Macadamias"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cob loaf",
+   "aliases": [
+    "Cob loaf dip",
+    "Spinach cob"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hamburger with the lot",
+   "aliases": [
+    "Aussie burger",
+    "Burger with the lot",
+    "Burger with beetroot",
+    "Beetroot on a burger"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mango",
+   "aliases": [
+    "Mangoes",
+    "Bowen mango"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tomato sauce",
+   "aliases": [
+    "Dead horse",
+    "Sauce"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Splice",
+   "tier": 2
+  },
+  {
+   "answer": "Icy pole",
+   "tier": 2,
+   "aliases": [
+    "Lemonade icy pole"
+   ]
+  },
+  {
+   "answer": "Zooper Dooper",
+   "tier": 2,
+   "aliases": [
+    "Zooper doopers"
+   ]
+  },
+  {
+   "answer": "Bubble O' Bill",
+   "tier": 3
+  },
+  {
+   "answer": "Weis bar",
+   "aliases": [
+    "Weis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Golden Rough",
+   "tier": 3
+  },
+  {
+   "answer": "Polly Waffle",
+   "tier": 3
+  },
+  {
+   "answer": "Picnic",
+   "tier": 3
+  },
+  {
+   "answer": "Clinkers",
+   "tier": 3
+  },
+  {
+   "answer": "Minties",
+   "tier": 3
+  },
+  {
+   "answer": "Fantales",
+   "tier": 3
+  },
+  {
+   "answer": "Jaffas",
+   "tier": 3
+  },
+  {
+   "answer": "Redskins",
+   "tier": 3
+  },
+  {
+   "answer": "Milk Bottles",
+   "tier": 3
+  },
+  {
+   "answer": "Snakes",
+   "tier": 3,
+   "aliases": [
+    "Allen's snakes"
+   ]
+  },
+  {
+   "answer": "Lemon squash",
+   "tier": 3
+  },
+  {
+   "answer": "Sunny boy",
+   "tier": 3
+  },
+  {
+   "answer": "Wagon Wheel",
+   "aliases": [
+    "Wagon wheels"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mint Slice",
+   "tier": 3
+  },
+  {
+   "answer": "Tim Tam slam",
+   "tier": 3
+  },
+  {
+   "answer": "Arrowroot biscuits",
+   "aliases": [
+    "Milk Arrowroot"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jatz",
+   "tier": 3
+  },
+  {
+   "answer": "Sao",
+   "aliases": [
+    "Saos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cruskits",
+   "tier": 3
+  },
+  {
+   "answer": "Vita-Weat",
+   "tier": 3
+  },
+  {
+   "answer": "Tasty cheese",
+   "aliases": [
+    "Cheer cheese",
+    "Cheddar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Devon",
+   "aliases": [
+    "Fritz",
+    "Polony",
+    "Luncheon meat",
+    "Strasburg",
+    "Stras"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spaghetti on toast",
+   "aliases": [
+    "Spaghetti jaffle",
+    "Baked beans on toast"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jaffle",
+   "aliases": [
+    "Toastie",
+    "Toasted sandwich"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rissoles",
+   "aliases": [
+    "Rissole"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chops",
+   "aliases": [
+    "Lamb chops",
+    "Chops and three veg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Meat and three veg",
+   "tier": 3
+  },
+  {
+   "answer": "Roast lamb",
+   "aliases": [
+    "Lamb roast",
+    "Leg of lamb"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Corned beef",
+   "aliases": [
+    "Corned silverside",
+    "Silverside"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Curried sausages",
+   "aliases": [
+    "Curried snags"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Apricot chicken",
+   "tier": 3
+  },
+  {
+   "answer": "Tuna mornay",
+   "tier": 3
+  },
+  {
+   "answer": "Steak sandwich",
+   "aliases": [
+    "Steak sanga"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bacon and egg roll",
+   "aliases": [
+    "Egg and bacon roll"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Halal snack pack",
+   "aliases": [
+    "HSP",
+    "Snack pack"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hot jam doughnut",
+   "aliases": [
+    "Jam doughnuts"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cinnamon donuts",
+   "tier": 3
+  },
+  {
+   "answer": "Dagwood dog",
+   "aliases": [
+    "Pluto pup",
+    "Dippy dog"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fairy floss",
+   "tier": 3
+  },
+  {
+   "answer": "Chocolate freckles",
+   "aliases": [
+    "Freckles"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hundreds and thousands",
+   "tier": 4
+  },
+  {
+   "answer": "Rocky road",
+   "tier": 3
+  },
+  {
+   "answer": "Coconut ice",
+   "tier": 3
+  },
+  {
+   "answer": "Frog cake",
+   "aliases": [
+    "Frog cakes"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kitchener bun",
+   "tier": 4
+  },
+  {
+   "answer": "Finger bun",
+   "aliases": [
+    "Finger buns"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Iced bun",
+   "tier": 4
+  },
+  {
+   "answer": "Cheese and Vegemite scroll",
+   "aliases": [
+    "Cheesymite scroll",
+    "Cheesymite"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pumpkin scones",
+   "tier": 3
+  },
+  {
+   "answer": "Date loaf",
+   "aliases": [
+    "Date scones"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Banana bread",
+   "tier": 3
+  },
+  {
+   "answer": "Lemon delicious",
+   "aliases": [
+    "Lemon delicious pudding"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sticky date pudding",
+   "tier": 3
+  },
+  {
+   "answer": "Golden syrup dumplings",
+   "aliases": [
+    "Golden syrup dumpling"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Self-saucing pudding",
+   "aliases": [
+    "Chocolate self-saucing pudding"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rosella jam",
+   "tier": 4
+  },
+  {
+   "answer": "Billy tea",
+   "tier": 4
+  },
+  {
+   "answer": "Pumpkin soup",
+   "tier": 4
+  },
+  {
+   "answer": "Pea and ham soup",
+   "tier": 4
+  },
+  {
+   "answer": "Choc top",
+   "tier": 4
+  },
+  {
+   "answer": "Peach Melba",
+   "tier": 6,
+   "lore": "Peaches, raspberry sauce and ice cream, created in London by the chef Auguste Escoffier in honour of the Australian soprano Nellie Melba."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Food",
+   "aliases": [
+    "Tucker",
+    "Aussie food"
+   ],
+   "reason": "Which Aussie food? The deep wants a name."
+  },
+  {
+   "answer": "Beer",
+   "aliases": [
+    "VB",
+    "XXXX",
+    "Goon",
+    "Wine"
+   ],
+   "reason": "A drink, not a food. Which Aussie food?"
+  },
+  {
+   "answer": "Pizza",
+   "aliases": [
+    "Tacos",
+    "Sushi",
+    "Pad thai"
+   ],
+   "reason": "Loved here, but from somewhere else. Which Aussie food?"
+  }
+ ],
+ "section": "Business"
+}

@@ -1,0 +1,810 @@
+{
+ "id": "law-park-things",
+ "text": "Name something you would find at a park.",
+ "category": "misc",
+ "flavor": "Swings creak in the wind after dark, and the duck pond is deeper than it looks.",
+ "rules": "Anything you might see, use or play on at a park or playground, by its everyday name.",
+ "answers": [
+  {
+   "answer": "Swing",
+   "aliases": [
+    "Swings",
+    "Swingset",
+    "Tyre swing",
+    "Tire swing"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Slide",
+   "aliases": [
+    "Slides",
+    "Slippery dip",
+    "Slippery slide",
+    "Slipery dip",
+    "Big slide",
+    "Twisty slide"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Seesaw",
+   "aliases": [
+    "Teeter-totter",
+    "Seasaw"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tree",
+   "aliases": [
+    "Trees",
+    "Gum tree",
+    "Big tree",
+    "Tree to climb"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Grass",
+   "aliases": [
+    "Lawn",
+    "Field",
+    "Oval",
+    "Gras"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bench",
+   "aliases": [
+    "Benches",
+    "Park bench",
+    "Seat",
+    "Seats"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Playground",
+   "aliases": [
+    "Play equipment",
+    "Jungle gym",
+    "Climbing frame",
+    "Fort",
+    "Play fort"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Monkey bars",
+   "aliases": [
+    "Monkey bar"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dog",
+   "aliases": [
+    "Dogs",
+    "Puppy",
+    "Dog walker",
+    "Dog park"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ducks",
+   "aliases": [
+    "Duck",
+    "Duck pond",
+    "Ducklings"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pond",
+   "aliases": [
+    "Lake",
+    "Fountain",
+    "Water fountain",
+    "Drinking fountain",
+    "Bubbler",
+    "Bubblers",
+    "Creek",
+    "Stream"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flowers",
+   "aliases": [
+    "Flower",
+    "Flower bed",
+    "Garden",
+    "Gardens",
+    "Roses",
+    "Rose garden"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Picnic",
+   "aliases": [
+    "Picnic table",
+    "Picnic rug",
+    "Picnic area",
+    "Picnic tables"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Barbecue",
+   "aliases": [
+    "BBQ",
+    "Barbie",
+    "Electric barbecue",
+    "Free barbecue",
+    "Sausage sizzle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bin",
+   "aliases": [
+    "Bins",
+    "Rubbish bin",
+    "Trash can",
+    "Garbage bin",
+    "Recycling bin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toilets",
+   "aliases": [
+    "Toilet",
+    "Loos",
+    "Dunny",
+    "Public toilet",
+    "Bathroom",
+    "Restroom",
+    "Toilet block"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Path",
+   "aliases": [
+    "Paths",
+    "Footpath",
+    "Walking track",
+    "Track",
+    "Bike path",
+    "Bike track",
+    "Walkway"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bike",
+   "aliases": [
+    "Bikes",
+    "Bicycle",
+    "Scooter",
+    "Scooters",
+    "Skateboard",
+    "Rollerblades",
+    "Roller skates",
+    "Trike",
+    "Balance bike"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Skate park",
+   "aliases": [
+    "Skate bowl",
+    "Half pipe",
+    "Ramp",
+    "Ramps"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Basketball court",
+   "aliases": [
+    "Basketball hoop",
+    "Basketball ring",
+    "Tennis court",
+    "Tennis courts",
+    "Netball court",
+    "Soccer goals",
+    "Goals",
+    "Goal posts",
+    "Cricket nets"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ball",
+   "aliases": [
+    "Footy",
+    "Football",
+    "Soccer ball",
+    "Frisbee",
+    "Kite",
+    "Kites",
+    "Cricket bat",
+    "Tennis ball"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sandpit",
+   "aliases": [
+    "Sandbox",
+    "Sand",
+    "Bark chips",
+    "Wood chips",
+    "Tanbark",
+    "Soft fall"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Merry-go-round",
+   "aliases": [
+    "Roundabout",
+    "Spinner",
+    "Spinning thing",
+    "Carousel",
+    "Spinny thing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flying fox",
+   "aliases": [
+    "Zip line"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Climbing wall",
+   "aliases": [
+    "Rock wall",
+    "Climbing rope",
+    "Rope",
+    "Ropes",
+    "Spider web",
+    "Rope web",
+    "Climbing net",
+    "Net"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Birds",
+   "aliases": [
+    "Bird",
+    "Magpie",
+    "Magpies",
+    "Pigeons",
+    "Pigeon",
+    "Seagulls",
+    "Ibis",
+    "Bin chicken",
+    "Cockatoo",
+    "Cockatoos",
+    "Galahs",
+    "Crows",
+    "Ravens",
+    "Kookaburra",
+    "Lorikeets",
+    "Swans",
+    "Geese",
+    "Goose"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Possum",
+   "aliases": [
+    "Possums",
+    "Squirrel",
+    "Squirrels",
+    "Rabbit",
+    "Rabbits",
+    "Bats",
+    "Flying foxes",
+    "Fruit bats"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Insects",
+   "aliases": [
+    "Bugs",
+    "Ants",
+    "Bees",
+    "Butterflies",
+    "Ladybirds",
+    "Ladybugs",
+    "Spiders",
+    "Worms",
+    "Snails"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kids",
+   "aliases": [
+    "Children",
+    "Families",
+    "Mums and dads",
+    "Parents",
+    "Grandparents",
+    "Babies",
+    "Prams",
+    "Pram",
+    "Stroller"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "People",
+   "aliases": [
+    "Joggers",
+    "Jogger",
+    "Runners",
+    "Walkers",
+    "People exercising",
+    "Picnickers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gym equipment",
+   "aliases": [
+    "Outdoor gym",
+    "Exercise equipment",
+    "Chin-up bar",
+    "Pull-up bar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Statue",
+   "aliases": [
+    "Statues",
+    "Monument",
+    "Memorial",
+    "War memorial",
+    "Sculpture"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sign",
+   "aliases": [
+    "Signs",
+    "Park sign",
+    "No dogs sign",
+    "Map"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ice cream van",
+   "aliases": [
+    "Ice cream truck",
+    "Mr Whippy",
+    "Food truck",
+    "Kiosk",
+    "Cafe",
+    "Coffee cart"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gazebo",
+   "aliases": [
+    "Rotunda",
+    "Shelter",
+    "Pergola",
+    "Bandstand",
+    "Shade sail",
+    "Shade"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Leaves",
+   "aliases": [
+    "Leaf",
+    "Sticks",
+    "Stick",
+    "Pine cones",
+    "Acorns",
+    "Gumnuts",
+    "Rocks",
+    "Pebbles",
+    "Mud",
+    "Puddles",
+    "Puddle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bridge",
+   "aliases": [
+    "Footbridge",
+    "Little bridge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lights",
+   "aliases": [
+    "Light pole",
+    "Lamp post",
+    "Street light"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fence",
+   "aliases": [
+    "Gate",
+    "Fences",
+    "Gates"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Car park",
+   "aliases": [
+    "Parking lot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hill",
+   "aliases": [
+    "Hills",
+    "Grassy hill",
+    "Mound"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tap",
+   "aliases": [
+    "Taps",
+    "Water tap",
+    "Hose",
+    "Sprinklers",
+    "Sprinkler",
+    "Splash pad",
+    "Water play",
+    "Spray park"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cubby",
+   "aliases": [
+    "Cubby house",
+    "Treehouse",
+    "Tunnel",
+    "Tunnels",
+    "Tube"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rocking horse",
+   "aliases": [
+    "Spring rider",
+    "Spring horse",
+    "Rocker",
+    "Bouncy animal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hopscotch",
+   "aliases": [
+    "Four square",
+    "Handball court",
+    "Chalk",
+    "Chalk drawings"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bubbles",
+   "aliases": [
+    "Bubble wand",
+    "Bubble blower"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sport",
+   "aliases": [
+    "Sports",
+    "Soccer game",
+    "Footy match",
+    "Cricket match",
+    "Training",
+    "Park run"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mower",
+   "aliases": [
+    "Lawn mower",
+    "Ride-on mower",
+    "Gardener",
+    "Gardeners",
+    "Council workers",
+    "Ranger",
+    "Park ranger"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hedge",
+   "aliases": [
+    "Hedges",
+    "Bushes",
+    "Bush",
+    "Shrubs",
+    "Maze",
+    "Hedge maze"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Totem tennis",
+   "aliases": [
+    "Swingball",
+    "Tetherball"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bocce court",
+   "tier": 3,
+   "aliases": [
+    "Petanque",
+    "Boules"
+   ]
+  },
+  {
+   "answer": "Lawn bowls",
+   "tier": 3,
+   "aliases": [
+    "Bowling green"
+   ]
+  },
+  {
+   "answer": "Croquet lawn",
+   "tier": 3
+  },
+  {
+   "answer": "Hammock",
+   "tier": 3,
+   "aliases": [
+    "Hammocks"
+   ]
+  },
+  {
+   "answer": "Liberty swing",
+   "tier": 3
+  },
+  {
+   "answer": "Basket swing",
+   "tier": 3,
+   "aliases": [
+    "Nest swing",
+    "Birds nest swing"
+   ]
+  },
+  {
+   "answer": "Pendulum swing",
+   "tier": 3
+  },
+  {
+   "answer": "Sundial",
+   "tier": 3
+  },
+  {
+   "answer": "Clock tower",
+   "tier": 3
+  },
+  {
+   "answer": "Outdoor movie",
+   "tier": 3,
+   "aliases": [
+    "Movies in the park"
+   ]
+  },
+  {
+   "answer": "Community garden",
+   "tier": 3
+  },
+  {
+   "answer": "Veggie patch",
+   "tier": 3
+  },
+  {
+   "answer": "Herb garden",
+   "tier": 3
+  },
+  {
+   "answer": "Rose arbour",
+   "tier": 3,
+   "aliases": [
+    "Arbour"
+   ]
+  },
+  {
+   "answer": "Orchid house",
+   "tier": 3,
+   "aliases": [
+    "Glasshouse",
+    "Conservatory"
+   ]
+  },
+  {
+   "answer": "Water dragon",
+   "tier": 3,
+   "aliases": [
+    "Water dragons"
+   ]
+  },
+  {
+   "answer": "Eastern water dragon",
+   "tier": 3
+  },
+  {
+   "answer": "Blue tongue lizard",
+   "tier": 3,
+   "aliases": [
+    "Bluetongue"
+   ]
+  },
+  {
+   "answer": "Turtles",
+   "tier": 3,
+   "aliases": [
+    "Turtle"
+   ]
+  },
+  {
+   "answer": "Eels",
+   "tier": 3,
+   "aliases": [
+    "Eel"
+   ]
+  },
+  {
+   "answer": "Native bees",
+   "tier": 3,
+   "aliases": [
+    "Bee hotel"
+   ]
+  },
+  {
+   "answer": "Bird bath",
+   "tier": 3
+  },
+  {
+   "answer": "Nest box",
+   "tier": 3,
+   "aliases": [
+    "Bird box"
+   ]
+  },
+  {
+   "answer": "Bird feeder",
+   "tier": 3
+  },
+  {
+   "answer": "Fig tree",
+   "tier": 3,
+   "aliases": [
+    "Moreton Bay fig"
+   ]
+  },
+  {
+   "answer": "Jacaranda",
+   "tier": 3,
+   "aliases": [
+    "Jacarandas"
+   ]
+  },
+  {
+   "answer": "Palm tree",
+   "tier": 3,
+   "aliases": [
+    "Palm trees"
+   ]
+  },
+  {
+   "answer": "Weeping willow",
+   "tier": 3,
+   "aliases": [
+    "Willow"
+   ]
+  },
+  {
+   "answer": "Oak tree",
+   "tier": 3,
+   "aliases": [
+    "Oak"
+   ]
+  },
+  {
+   "answer": "Pine tree",
+   "tier": 3,
+   "aliases": [
+    "Pines"
+   ]
+  },
+  {
+   "answer": "Dog water bowl",
+   "tier": 3,
+   "aliases": [
+    "Dog bowl"
+   ]
+  },
+  {
+   "answer": "Poo bags",
+   "tier": 3,
+   "aliases": [
+    "Dog poo bags"
+   ]
+  },
+  {
+   "answer": "Off-leash area",
+   "tier": 3
+  },
+  {
+   "answer": "Fitness bootcamp",
+   "tier": 3,
+   "aliases": [
+    "Bootcamp"
+   ]
+  },
+  {
+   "answer": "Tai chi",
+   "tier": 3
+  },
+  {
+   "answer": "Yoga class",
+   "tier": 3
+  },
+  {
+   "answer": "Ha-ha",
+   "tier": 6,
+   "lore": "A sunken wall and ditch at the edge of old English parks that keeps cattle out without blocking the view. Said to be named for the surprised laugh."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Beach",
+   "aliases": [
+    "Pool",
+    "School",
+    "Shops"
+   ],
+   "reason": "That is a different place. Name something at a park."
+  }
+ ],
+ "section": "Culture"
+}

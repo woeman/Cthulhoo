@@ -1,0 +1,1145 @@
+{
+ "id": "marketing-australian-musicians",
+ "text": "Name an Australian singer, musician or band.",
+ "category": "culture",
+ "flavor": "From pub stages to the world's charts. Some songs carry all the way out past the reef.",
+ "rules": "Any singer, musician or band from Australia, or who made their name here, past or present.",
+ "answers": [
+  {
+   "answer": "Kylie Minogue",
+   "aliases": [
+    "Kylie",
+    "Kylie Minouge"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "AC/DC",
+   "tier": 1
+  },
+  {
+   "answer": "INXS",
+   "tier": 1
+  },
+  {
+   "answer": "John Farnham",
+   "aliases": [
+    "Farnsy",
+    "Farnham"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Jimmy Barnes",
+   "aliases": [
+    "Barnesy"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Midnight Oil",
+   "aliases": [
+    "The Oils"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cold Chisel",
+   "aliases": [
+    "Chisel"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sia",
+   "tier": 1
+  },
+  {
+   "answer": "Keith Urban",
+   "tier": 1
+  },
+  {
+   "answer": "Delta Goodrem",
+   "aliases": [
+    "Delta"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Savage Garden",
+   "tier": 1
+  },
+  {
+   "answer": "Men at Work",
+   "tier": 1
+  },
+  {
+   "answer": "Crowded House",
+   "tier": 1
+  },
+  {
+   "answer": "Dannii Minogue",
+   "aliases": [
+    "Dannii",
+    "Danni Minogue"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Olivia Newton-John",
+   "aliases": [
+    "ONJ",
+    "Livvy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Bee Gees",
+   "tier": 2
+  },
+  {
+   "answer": "Paul Kelly",
+   "tier": 2
+  },
+  {
+   "answer": "Tina Arena",
+   "tier": 2
+  },
+  {
+   "answer": "Guy Sebastian",
+   "tier": 2
+  },
+  {
+   "answer": "Jessica Mauboy",
+   "tier": 2
+  },
+  {
+   "answer": "Missy Higgins",
+   "tier": 2
+  },
+  {
+   "answer": "Vance Joy",
+   "tier": 2
+  },
+  {
+   "answer": "Tones and I",
+   "tier": 2
+  },
+  {
+   "answer": "5 Seconds of Summer",
+   "aliases": [
+    "5SOS"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Kid Laroi",
+   "tier": 2
+  },
+  {
+   "answer": "Troye Sivan",
+   "tier": 2
+  },
+  {
+   "answer": "Tame Impala",
+   "aliases": [
+    "Kevin Parker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gotye",
+   "tier": 2
+  },
+  {
+   "answer": "Iggy Azalea",
+   "tier": 2
+  },
+  {
+   "answer": "Courtney Barnett",
+   "tier": 2
+  },
+  {
+   "answer": "Silverchair",
+   "aliases": [
+    "Daniel Johns"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Powderfinger",
+   "aliases": [
+    "Bernard Fanning"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hilltop Hoods",
+   "tier": 2
+  },
+  {
+   "answer": "The Wiggles",
+   "tier": 2
+  },
+  {
+   "answer": "Slim Dusty",
+   "tier": 2
+  },
+  {
+   "answer": "John Williamson",
+   "tier": 2
+  },
+  {
+   "answer": "Lee Kernaghan",
+   "tier": 2
+  },
+  {
+   "answer": "Kasey Chambers",
+   "tier": 2
+  },
+  {
+   "answer": "Shannon Noll",
+   "aliases": [
+    "Nollsy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Human Nature",
+   "tier": 2
+  },
+  {
+   "answer": "Peter Allen",
+   "tier": 2
+  },
+  {
+   "answer": "Natalie Imbruglia",
+   "tier": 2
+  },
+  {
+   "answer": "Ricki-Lee Coulter",
+   "aliases": [
+    "Ricki-Lee"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vanessa Amorosi",
+   "tier": 2
+  },
+  {
+   "answer": "Daryl Braithwaite",
+   "aliases": [
+    "Daz"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Icehouse",
+   "aliases": [
+    "Iva Davies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hunters & Collectors",
+   "tier": 2
+  },
+  {
+   "answer": "The Angels",
+   "tier": 2
+  },
+  {
+   "answer": "Rose Tattoo",
+   "tier": 2
+  },
+  {
+   "answer": "Divinyls",
+   "aliases": [
+    "Chrissy Amphlett"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Little River Band",
+   "aliases": [
+    "LRB"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Air Supply",
+   "tier": 2
+  },
+  {
+   "answer": "Skyhooks",
+   "tier": 2
+  },
+  {
+   "answer": "The Easybeats",
+   "tier": 2
+  },
+  {
+   "answer": "The Seekers",
+   "aliases": [
+    "Judith Durham"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Daddy Cool",
+   "tier": 2
+  },
+  {
+   "answer": "Mental As Anything",
+   "tier": 2
+  },
+  {
+   "answer": "Hoodoo Gurus",
+   "tier": 2
+  },
+  {
+   "answer": "Australian Crawl",
+   "aliases": [
+    "James Reyne"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Noiseworks",
+   "tier": 2
+  },
+  {
+   "answer": "Wolfmother",
+   "tier": 2
+  },
+  {
+   "answer": "Jet",
+   "tier": 2
+  },
+  {
+   "answer": "The Living End",
+   "tier": 3
+  },
+  {
+   "answer": "Spiderbait",
+   "tier": 3
+  },
+  {
+   "answer": "Grinspoon",
+   "tier": 3
+  },
+  {
+   "answer": "Eskimo Joe",
+   "tier": 3
+  },
+  {
+   "answer": "The Veronicas",
+   "tier": 3
+  },
+  {
+   "answer": "Bliss n Eso",
+   "tier": 3
+  },
+  {
+   "answer": "Yothu Yindi",
+   "tier": 3
+  },
+  {
+   "answer": "Archie Roach",
+   "tier": 3
+  },
+  {
+   "answer": "Geoffrey Gurrumul Yunupingu",
+   "aliases": [
+    "Gurrumul"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Christine Anu",
+   "tier": 3
+  },
+  {
+   "answer": "Baker Boy",
+   "tier": 3
+  },
+  {
+   "answer": "Dan Sultan",
+   "tier": 3
+  },
+  {
+   "answer": "Thelma Plum",
+   "tier": 3
+  },
+  {
+   "answer": "King Gizzard & the Lizard Wizard",
+   "aliases": [
+    "King Gizzard"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Flume",
+   "tier": 3
+  },
+  {
+   "answer": "Rüfüs Du Sol",
+   "aliases": [
+    "Rufus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Empire of the Sun",
+   "tier": 3
+  },
+  {
+   "answer": "The Presets",
+   "tier": 3
+  },
+  {
+   "answer": "Cut Copy",
+   "tier": 3
+  },
+  {
+   "answer": "Sneaky Sound System",
+   "tier": 3
+  },
+  {
+   "answer": "Pendulum",
+   "tier": 3
+  },
+  {
+   "answer": "Peking Duk",
+   "tier": 3
+  },
+  {
+   "answer": "Hiatus Kaiyote",
+   "tier": 3
+  },
+  {
+   "answer": "Angus & Julia Stone",
+   "tier": 3
+  },
+  {
+   "answer": "Matt Corby",
+   "tier": 3
+  },
+  {
+   "answer": "Xavier Rudd",
+   "tier": 3
+  },
+  {
+   "answer": "John Butler",
+   "aliases": [
+    "John Butler Trio"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ball Park Music",
+   "tier": 3
+  },
+  {
+   "answer": "Lime Cordiale",
+   "tier": 3
+  },
+  {
+   "answer": "Ocean Alley",
+   "tier": 3
+  },
+  {
+   "answer": "Gang of Youths",
+   "tier": 3
+  },
+  {
+   "answer": "Amyl and the Sniffers",
+   "tier": 3
+  },
+  {
+   "answer": "The Rubens",
+   "tier": 3
+  },
+  {
+   "answer": "G Flip",
+   "tier": 3
+  },
+  {
+   "answer": "Budjerah",
+   "tier": 3
+  },
+  {
+   "answer": "Amy Shark",
+   "tier": 3
+  },
+  {
+   "answer": "Dean Lewis",
+   "tier": 3
+  },
+  {
+   "answer": "Conrad Sewell",
+   "tier": 3
+  },
+  {
+   "answer": "Cody Simpson",
+   "tier": 3
+  },
+  {
+   "answer": "Jason Donovan",
+   "tier": 3
+  },
+  {
+   "answer": "Rick Springfield",
+   "tier": 3
+  },
+  {
+   "answer": "Helen Reddy",
+   "tier": 3
+  },
+  {
+   "answer": "Johnny O'Keefe",
+   "aliases": [
+    "J.O.K."
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Normie Rowe",
+   "tier": 4
+  },
+  {
+   "answer": "Little Pattie",
+   "tier": 4
+  },
+  {
+   "answer": "Col Joye",
+   "tier": 4
+  },
+  {
+   "answer": "Nick Cave",
+   "aliases": [
+    "Nick Cave and the Bad Seeds"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Church",
+   "tier": 3
+  },
+  {
+   "answer": "The Go-Betweens",
+   "tier": 3
+  },
+  {
+   "answer": "The Saints",
+   "tier": 3
+  },
+  {
+   "answer": "Radio Birdman",
+   "tier": 3
+  },
+  {
+   "answer": "The Triffids",
+   "tier": 3
+  },
+  {
+   "answer": "Wendy Matthews",
+   "tier": 3
+  },
+  {
+   "answer": "Kate Ceberano",
+   "tier": 3
+  },
+  {
+   "answer": "Renée Geyer",
+   "tier": 3
+  },
+  {
+   "answer": "Marcia Hines",
+   "tier": 3
+  },
+  {
+   "answer": "Deborah Conway",
+   "tier": 3
+  },
+  {
+   "answer": "Mark Seymour",
+   "tier": 3
+  },
+  {
+   "answer": "Diesel",
+   "aliases": [
+    "Johnny Diesel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ian Moss",
+   "aliases": [
+    "Mossy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Don Walker",
+   "tier": 3
+  },
+  {
+   "answer": "Richard Clapton",
+   "tier": 4
+  },
+  {
+   "answer": "Brian Cadd",
+   "tier": 3
+  },
+  {
+   "answer": "Stevie Wright",
+   "tier": 4
+  },
+  {
+   "answer": "Russell Morris",
+   "tier": 3
+  },
+  {
+   "answer": "Ross Wilson",
+   "tier": 3
+  },
+  {
+   "answer": "Glenn Shorrock",
+   "tier": 3
+  },
+  {
+   "answer": "Mondo Rock",
+   "tier": 3
+  },
+  {
+   "answer": "Dragon",
+   "aliases": [
+    "Marc Hunter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sherbet",
+   "tier": 3
+  },
+  {
+   "answer": "Ted Mulry Gang",
+   "aliases": [
+    "Ted Mulry"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cheetah",
+   "tier": 3
+  },
+  {
+   "answer": "Kamahl",
+   "tier": 3
+  },
+  {
+   "answer": "Smoky Dawson",
+   "tier": 4
+  },
+  {
+   "answer": "Tex Morton",
+   "tier": 4
+  },
+  {
+   "answer": "Chad Morgan",
+   "tier": 4
+  },
+  {
+   "answer": "Troy Cassar-Daley",
+   "tier": 3
+  },
+  {
+   "answer": "Adam Brand",
+   "tier": 3
+  },
+  {
+   "answer": "Beccy Cole",
+   "tier": 3
+  },
+  {
+   "answer": "Gina Jeffreys",
+   "tier": 3
+  },
+  {
+   "answer": "James Blundell",
+   "tier": 3
+  },
+  {
+   "answer": "Morgan Evans",
+   "tier": 3
+  },
+  {
+   "answer": "Casey Barnes",
+   "tier": 3
+  },
+  {
+   "answer": "Dami Im",
+   "tier": 3
+  },
+  {
+   "answer": "Isaiah Firebrace",
+   "tier": 3
+  },
+  {
+   "answer": "Kate Miller-Heidke",
+   "tier": 3
+  },
+  {
+   "answer": "Montaigne",
+   "tier": 3
+  },
+  {
+   "answer": "Voyager",
+   "tier": 3
+  },
+  {
+   "answer": "Paulini",
+   "tier": 3
+  },
+  {
+   "answer": "Anthony Callea",
+   "tier": 3
+  },
+  {
+   "answer": "Damien Leith",
+   "tier": 3
+  },
+  {
+   "answer": "Stan Walker",
+   "tier": 3
+  },
+  {
+   "answer": "Casey Donovan",
+   "tier": 3
+  },
+  {
+   "answer": "Wes Carr",
+   "tier": 3
+  },
+  {
+   "answer": "Reece Mastin",
+   "tier": 3
+  },
+  {
+   "answer": "Samantha Jade",
+   "tier": 3
+  },
+  {
+   "answer": "Taylor Henderson",
+   "tier": 3
+  },
+  {
+   "answer": "Jack Vidgen",
+   "tier": 3
+  },
+  {
+   "answer": "Sheppard",
+   "tier": 3
+  },
+  {
+   "answer": "Thirsty Merc",
+   "tier": 3
+  },
+  {
+   "answer": "Short Stack",
+   "tier": 3
+  },
+  {
+   "answer": "Taxiride",
+   "tier": 3
+  },
+  {
+   "answer": "Killing Heidi",
+   "aliases": [
+    "Ella Hooper"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bachelor Girl",
+   "tier": 3
+  },
+  {
+   "answer": "Leonardo's Bride",
+   "tier": 4
+  },
+  {
+   "answer": "Merril Bainbridge",
+   "tier": 4
+  },
+  {
+   "answer": "Alex Lloyd",
+   "tier": 3
+  },
+  {
+   "answer": "Josh Pyke",
+   "tier": 3
+  },
+  {
+   "answer": "Pete Murray",
+   "tier": 3
+  },
+  {
+   "answer": "Ben Lee",
+   "tier": 3
+  },
+  {
+   "answer": "Kate Alexa",
+   "tier": 4
+  },
+  {
+   "answer": "Holly Valance",
+   "tier": 3
+  },
+  {
+   "answer": "Bardot",
+   "tier": 3
+  },
+  {
+   "answer": "Scandal'us",
+   "tier": 3
+  },
+  {
+   "answer": "Young Divas",
+   "tier": 3
+  },
+  {
+   "answer": "CDB",
+   "tier": 3
+  },
+  {
+   "answer": "Justice Crew",
+   "tier": 3
+  },
+  {
+   "answer": "Selwyn",
+   "tier": 4
+  },
+  {
+   "answer": "Peter Andre",
+   "tier": 3
+  },
+  {
+   "answer": "Daniel Merriweather",
+   "tier": 3
+  },
+  {
+   "answer": "Paul Mac",
+   "tier": 3
+  },
+  {
+   "answer": "Rogue Traders",
+   "tier": 3
+  },
+  {
+   "answer": "TISM",
+   "tier": 3
+  },
+  {
+   "answer": "Regurgitator",
+   "tier": 3
+  },
+  {
+   "answer": "Custard",
+   "tier": 3
+  },
+  {
+   "answer": "You Am I",
+   "aliases": [
+    "Tim Rogers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Something for Kate",
+   "tier": 3
+  },
+  {
+   "answer": "The Whitlams",
+   "aliases": [
+    "Tim Freedman"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Cruel Sea",
+   "aliases": [
+    "Tex Perkins"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Magic Dirt",
+   "tier": 3
+  },
+  {
+   "answer": "Screaming Jets",
+   "tier": 3
+  },
+  {
+   "answer": "Boom Crash Opera",
+   "tier": 3
+  },
+  {
+   "answer": "The Superjesus",
+   "tier": 3
+  },
+  {
+   "answer": "Frenzal Rhomb",
+   "tier": 3
+  },
+  {
+   "answer": "Bodyjar",
+   "tier": 3
+  },
+  {
+   "answer": "Airbourne",
+   "tier": 3
+  },
+  {
+   "answer": "Parkway Drive",
+   "tier": 3
+  },
+  {
+   "answer": "Karnivool",
+   "tier": 3
+  },
+  {
+   "answer": "The Amity Affliction",
+   "tier": 3
+  },
+  {
+   "answer": "DMA's",
+   "tier": 3
+  },
+  {
+   "answer": "Violent Soho",
+   "tier": 3
+  },
+  {
+   "answer": "Dune Rats",
+   "tier": 3
+  },
+  {
+   "answer": "The Chats",
+   "tier": 3
+  },
+  {
+   "answer": "Spacey Jane",
+   "tier": 3
+  },
+  {
+   "answer": "Julia Jacklin",
+   "tier": 3
+  },
+  {
+   "answer": "Stella Donnelly",
+   "tier": 3
+  },
+  {
+   "answer": "Alex Cameron",
+   "tier": 4
+  },
+  {
+   "answer": "Mallrat",
+   "tier": 3
+  },
+  {
+   "answer": "Genesis Owusu",
+   "tier": 3
+  },
+  {
+   "answer": "Sampa the Great",
+   "tier": 3
+  },
+  {
+   "answer": "Ruel",
+   "tier": 3
+  },
+  {
+   "answer": "Mo'Ju",
+   "tier": 3
+  },
+  {
+   "answer": "Miiesha",
+   "tier": 4
+  },
+  {
+   "answer": "Kerser",
+   "tier": 3
+  },
+  {
+   "answer": "Illy",
+   "tier": 3
+  },
+  {
+   "answer": "Briggs",
+   "tier": 3
+  },
+  {
+   "answer": "360",
+   "tier": 3
+  },
+  {
+   "answer": "Seth Sentry",
+   "tier": 3
+  },
+  {
+   "answer": "Thundamentals",
+   "tier": 3
+  },
+  {
+   "answer": "ONEFOUR",
+   "tier": 3
+  },
+  {
+   "answer": "Dope Lemon",
+   "tier": 3
+  },
+  {
+   "answer": "Lisa Mitchell",
+   "tier": 3
+  },
+  {
+   "answer": "Sarah Blasko",
+   "tier": 3
+  },
+  {
+   "answer": "Clare Bowditch",
+   "tier": 3
+  },
+  {
+   "answer": "Emma Louise",
+   "tier": 4
+  },
+  {
+   "answer": "Washington",
+   "aliases": [
+    "Megan Washington"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Elly-May Barnes",
+   "tier": 3
+  },
+  {
+   "answer": "Tim Minchin",
+   "tier": 3
+  },
+  {
+   "answer": "Keith Potger",
+   "tier": 4
+  },
+  {
+   "answer": "Slava Grigoryan",
+   "tier": 4
+  },
+  {
+   "answer": "Tommy Emmanuel",
+   "tier": 3
+  },
+  {
+   "answer": "Percy Grainger",
+   "tier": 3
+  },
+  {
+   "answer": "Peter Sculthorpe",
+   "tier": 3
+  },
+  {
+   "answer": "Joan Sutherland",
+   "aliases": [
+    "Dame Joan Sutherland"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nellie Melba",
+   "aliases": [
+    "Dame Nellie Melba",
+    "Melba"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yvonne Kenny",
+   "tier": 4
+  },
+  {
+   "answer": "Richard Tognetti",
+   "tier": 3
+  },
+  {
+   "answer": "James Morrison",
+   "tier": 3
+  },
+  {
+   "answer": "Don Burrows",
+   "tier": 4
+  },
+  {
+   "answer": "Vince Jones",
+   "tier": 4
+  },
+  {
+   "answer": "Ngaiire",
+   "tier": 4
+  },
+  {
+   "answer": "Wendy Saddington",
+   "tier": 4
+  },
+  {
+   "answer": "Jade MacRae",
+   "tier": 4
+  },
+  {
+   "answer": "Billy Thorpe",
+   "aliases": [
+    "Billy Thorpe and the Aztecs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jack O'Hagan",
+   "tier": 6,
+   "lore": "A Melbourne songwriter who wrote Along the Road to Gundagai in 1922. It became the theme of the radio serial Dad and Dave."
+  },
+  {
+   "answer": "Peter Dawson",
+   "tier": 6,
+   "lore": "An Adelaide-born bass-baritone who made about 3,500 recordings in the first half of the 1900s, among the most of any singer of his time."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Musician",
+   "aliases": [
+    "Singer",
+    "Band",
+    "Rock star",
+    "Didgeridoo"
+   ],
+   "reason": "Who? The deep wants a name."
+  },
+  {
+   "answer": "Taylor Swift",
+   "aliases": [
+    "Ed Sheeran",
+    "Adele",
+    "Lorde",
+    "Bon Jovi"
+   ],
+   "reason": "Not Australian. The deep checks passports."
+  }
+ ],
+ "section": "Brands"
+}

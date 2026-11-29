@@ -1,0 +1,1292 @@
+{
+ "id": "history-magic-things",
+ "text": "Name something to do with magic.",
+ "category": "myth",
+ "flavor": "Sailors swore the sea was full of spells. Some of the stories were true, and they sank with the ships.",
+ "rules": "Anything to do with magic, from magic tricks and magicians to wizards, spells and magical creatures in stories.",
+ "answers": [
+  {
+   "answer": "Wand",
+   "aliases": [
+    "Wands",
+    "Magic wand",
+    "Want",
+    "Wannd"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Wizard",
+   "aliases": [
+    "Wizards",
+    "Wizzard",
+    "Sorcerer",
+    "Sorcerers",
+    "Warlock",
+    "Mage"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Witch",
+   "aliases": [
+    "Witches",
+    "Wich",
+    "Good witch",
+    "Wicked witch"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Spell",
+   "aliases": [
+    "Spells",
+    "Magic spell",
+    "Casting spells",
+    "Curse",
+    "Curses",
+    "Hex",
+    "Charm",
+    "Charms",
+    "Enchantment"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Magician",
+   "aliases": [
+    "Magicians",
+    "Magishan",
+    "Magic show",
+    "Illusionist",
+    "Conjuror",
+    "Conjurer"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rabbit in a hat",
+   "aliases": [
+    "Rabbit out of a hat",
+    "Top hat",
+    "Magician's hat",
+    "Bunny in a hat",
+    "Rabbit",
+    "Hat"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Abracadabra",
+   "aliases": [
+    "Abrakadabra",
+    "Hocus pocus",
+    "Alakazam",
+    "Presto",
+    "Ta-da",
+    "Bibbidi-bobbidi-boo",
+    "Magic words"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Harry Potter",
+   "aliases": [
+    "Harry",
+    "Hogwarts",
+    "Hermione",
+    "Ron",
+    "Ron Weasley",
+    "Hermione Granger"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fairy",
+   "aliases": [
+    "Fairies",
+    "Fairy godmother",
+    "Tooth fairy",
+    "Tinker Bell",
+    "Pixie",
+    "Pixies",
+    "Fairy dust",
+    "Pixie dust"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Unicorn",
+   "aliases": [
+    "Unicorns",
+    "Unicorn horn",
+    "Unicorne"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Potion",
+   "aliases": [
+    "Potions",
+    "Magic potion",
+    "Love potion",
+    "Cauldron",
+    "Cauldrons",
+    "Brew",
+    "Bubbling cauldron"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Broomstick",
+   "aliases": [
+    "Broom",
+    "Brooms",
+    "Flying broomstick",
+    "Flying broom",
+    "Nimbus 2000",
+    "Firebolt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crystal ball",
+   "aliases": [
+    "Crystal balls",
+    "Fortune teller",
+    "Fortune telling",
+    "Tarot cards",
+    "Tarot",
+    "Palm reading",
+    "Tea leaves"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Card trick",
+   "aliases": [
+    "Card tricks",
+    "Magic trick",
+    "Magic tricks",
+    "Trick",
+    "Tricks",
+    "Pick a card",
+    "Deck of cards",
+    "Cards"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Disappearing",
+   "aliases": [
+    "Vanishing",
+    "Disappear",
+    "Vanish",
+    "Invisibility",
+    "Invisible",
+    "Invisibility cloak",
+    "Cloak of invisibility",
+    "Cloak",
+    "Cape",
+    "Magician's cape"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sawing a person in half",
+   "aliases": [
+    "Sawing in half",
+    "Saw in half",
+    "Levitation",
+    "Levitating",
+    "Floating",
+    "Escape act",
+    "Escape trick",
+    "Straitjacket",
+    "Handcuffs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coin trick",
+   "aliases": [
+    "Coin behind the ear",
+    "Coin from ear",
+    "Scarves trick",
+    "Endless scarves",
+    "Silk scarves",
+    "Linking rings",
+    "Cups and balls",
+    "Mind reading",
+    "Mentalism"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Merlin",
+   "tier": 2
+  },
+  {
+   "answer": "Gandalf",
+   "tier": 2
+  },
+  {
+   "answer": "Dumbledore",
+   "tier": 2,
+   "aliases": [
+    "Albus Dumbledore"
+   ]
+  },
+  {
+   "answer": "Voldemort",
+   "tier": 2
+  },
+  {
+   "answer": "Saruman",
+   "tier": 2
+  },
+  {
+   "answer": "Doctor Strange",
+   "tier": 2,
+   "aliases": [
+    "Dr Strange"
+   ]
+  },
+  {
+   "answer": "Sorcerer's Apprentice",
+   "tier": 2,
+   "aliases": [
+    "Mickey in Fantasia"
+   ]
+  },
+  {
+   "answer": "Jafar",
+   "tier": 2
+  },
+  {
+   "answer": "Maleficent",
+   "tier": 2
+  },
+  {
+   "answer": "Ursula",
+   "tier": 2
+  },
+  {
+   "answer": "Elsa",
+   "tier": 2
+  },
+  {
+   "answer": "Mary Poppins",
+   "tier": 2
+  },
+  {
+   "answer": "Glinda",
+   "tier": 2
+  },
+  {
+   "answer": "Wicked Witch of the West",
+   "tier": 2
+  },
+  {
+   "answer": "Elphaba",
+   "tier": 2
+  },
+  {
+   "answer": "Sabrina",
+   "tier": 2
+  },
+  {
+   "answer": "Willy Wonka",
+   "tier": 2
+  },
+  {
+   "answer": "Mad Madam Mim",
+   "tier": 2
+  },
+  {
+   "answer": "Zatanna",
+   "tier": 2
+  },
+  {
+   "answer": "Scarlet Witch",
+   "tier": 2,
+   "aliases": [
+    "Wanda"
+   ]
+  },
+  {
+   "answer": "Houdini",
+   "tier": 2,
+   "aliases": [
+    "Harry Houdini"
+   ]
+  },
+  {
+   "answer": "David Copperfield",
+   "tier": 2
+  },
+  {
+   "answer": "David Blaine",
+   "tier": 2
+  },
+  {
+   "answer": "Penn and Teller",
+   "tier": 2
+  },
+  {
+   "answer": "Criss Angel",
+   "tier": 2
+  },
+  {
+   "answer": "Dynamo",
+   "tier": 2
+  },
+  {
+   "answer": "Lance Burton",
+   "tier": 2
+  },
+  {
+   "answer": "Siegfried and Roy",
+   "tier": 2
+  },
+  {
+   "answer": "Derren Brown",
+   "tier": 2
+  },
+  {
+   "answer": "Paul Daniels",
+   "tier": 2
+  },
+  {
+   "answer": "Shin Lim",
+   "tier": 2
+  },
+  {
+   "answer": "Genie",
+   "tier": 2,
+   "aliases": [
+    "Genies",
+    "Aladdin"
+   ]
+  },
+  {
+   "answer": "Magic lamp",
+   "tier": 2,
+   "aliases": [
+    "Lamp",
+    "Genie lamp"
+   ]
+  },
+  {
+   "answer": "Three wishes",
+   "tier": 2,
+   "aliases": [
+    "Wish",
+    "Wishes"
+   ]
+  },
+  {
+   "answer": "Wishing well",
+   "tier": 2
+  },
+  {
+   "answer": "Wishbone",
+   "tier": 2
+  },
+  {
+   "answer": "Shooting star",
+   "tier": 2
+  },
+  {
+   "answer": "Birthday wish",
+   "tier": 2,
+   "aliases": [
+    "Make a wish"
+   ]
+  },
+  {
+   "answer": "Dragon",
+   "tier": 2,
+   "aliases": [
+    "Dragons"
+   ]
+  },
+  {
+   "answer": "Phoenix",
+   "tier": 2,
+   "aliases": [
+    "Phoenixes"
+   ]
+  },
+  {
+   "answer": "Griffin",
+   "tier": 2,
+   "aliases": [
+    "Gryphon"
+   ]
+  },
+  {
+   "answer": "Pegasus",
+   "tier": 2
+  },
+  {
+   "answer": "Mermaid",
+   "tier": 2,
+   "aliases": [
+    "Mermaids"
+   ]
+  },
+  {
+   "answer": "Centaur",
+   "tier": 2,
+   "aliases": [
+    "Centaurs"
+   ]
+  },
+  {
+   "answer": "Troll",
+   "tier": 2,
+   "aliases": [
+    "Trolls"
+   ]
+  },
+  {
+   "answer": "Goblin",
+   "tier": 2,
+   "aliases": [
+    "Goblins"
+   ]
+  },
+  {
+   "answer": "Elf",
+   "tier": 2,
+   "aliases": [
+    "Elves"
+   ]
+  },
+  {
+   "answer": "Dwarf",
+   "tier": 2,
+   "aliases": [
+    "Dwarves"
+   ]
+  },
+  {
+   "answer": "Gnome",
+   "tier": 2,
+   "aliases": [
+    "Gnomes"
+   ]
+  },
+  {
+   "answer": "Leprechaun",
+   "tier": 2,
+   "aliases": [
+    "Leprechauns"
+   ]
+  },
+  {
+   "answer": "Ogre",
+   "tier": 2
+  },
+  {
+   "answer": "Giant",
+   "tier": 2,
+   "aliases": [
+    "Giants"
+   ]
+  },
+  {
+   "answer": "Sprite",
+   "tier": 2
+  },
+  {
+   "answer": "Kraken",
+   "tier": 2
+  },
+  {
+   "answer": "Hippogriff",
+   "tier": 2
+  },
+  {
+   "answer": "Basilisk",
+   "tier": 2
+  },
+  {
+   "answer": "Cerberus",
+   "tier": 2,
+   "aliases": [
+    "Fluffy"
+   ]
+  },
+  {
+   "answer": "Black cat",
+   "aliases": [
+    "Cat",
+    "Toad",
+    "Toads",
+    "Frog",
+    "Frogs",
+    "Owl",
+    "Owls",
+    "Raven",
+    "Ravens",
+    "Bat",
+    "Bats",
+    "Familiar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Magic carpet",
+   "tier": 2,
+   "aliases": [
+    "Flying carpet"
+   ]
+  },
+  {
+   "answer": "Magic mirror",
+   "tier": 2,
+   "aliases": [
+    "Mirror mirror"
+   ]
+  },
+  {
+   "answer": "Magic beans",
+   "tier": 2,
+   "aliases": [
+    "Beanstalk"
+   ]
+  },
+  {
+   "answer": "Magic ring",
+   "tier": 2,
+   "aliases": [
+    "The One Ring"
+   ]
+  },
+  {
+   "answer": "Glass slipper",
+   "tier": 2
+  },
+  {
+   "answer": "Pumpkin coach",
+   "tier": 2
+  },
+  {
+   "answer": "Golden goose",
+   "tier": 2,
+   "aliases": [
+    "Golden egg"
+   ]
+  },
+  {
+   "answer": "Excalibur",
+   "tier": 2,
+   "aliases": [
+    "Magic sword",
+    "Sword in the stone"
+   ]
+  },
+  {
+   "answer": "Spellbook",
+   "aliases": [
+    "Book of spells",
+    "Magic book",
+    "Scroll",
+    "Scrolls",
+    "Grimoire",
+    "Book of Shadows"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Witch's hat",
+   "aliases": [
+    "Witch hat",
+    "Pointy hat",
+    "Wizard's hat",
+    "Wizard hat",
+    "Robes",
+    "Wizard robes",
+    "Wizard robe",
+    "Beard",
+    "Long beard",
+    "Star",
+    "Stars",
+    "Moon",
+    "Crescent moon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pumpkin",
+   "aliases": [
+    "Pumpkins",
+    "Halloween",
+    "Jack-o'-lantern",
+    "Ghost",
+    "Ghosts",
+    "Skeleton",
+    "Spooky",
+    "Zombie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crystal",
+   "aliases": [
+    "Crystals",
+    "Gem",
+    "Gems",
+    "Gemstone",
+    "Amulet",
+    "Talisman",
+    "Lucky charm",
+    "Four-leaf clover",
+    "Horseshoe",
+    "Rabbit's foot",
+    "Dreamcatcher"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sparkles",
+   "aliases": [
+    "Glitter",
+    "Magic dust",
+    "Stardust",
+    "Rainbow",
+    "Rainbows",
+    "Smoke",
+    "Puff of smoke",
+    "Poof",
+    "Sparks",
+    "Lightning",
+    "Flash",
+    "Glow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fairy tale",
+   "aliases": [
+    "Fairy tales",
+    "Once upon a time",
+    "Happily ever after",
+    "Enchanted castle",
+    "Castle",
+    "Enchanted forest",
+    "Forest",
+    "Gingerbread house",
+    "Tower"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Frog prince",
+   "tier": 2,
+   "aliases": [
+    "Kiss the frog"
+   ]
+  },
+  {
+   "answer": "Sleeping Beauty",
+   "tier": 2
+  },
+  {
+   "answer": "Snow White",
+   "tier": 2
+  },
+  {
+   "answer": "Cinderella",
+   "tier": 2
+  },
+  {
+   "answer": "Beauty and the Beast",
+   "tier": 2,
+   "aliases": [
+    "Beast"
+   ]
+  },
+  {
+   "answer": "Frozen",
+   "tier": 2
+  },
+  {
+   "answer": "Shrek",
+   "tier": 2
+  },
+  {
+   "answer": "Tangled",
+   "tier": 2
+  },
+  {
+   "answer": "The Little Mermaid",
+   "tier": 2
+  },
+  {
+   "answer": "The Wizard of Oz",
+   "tier": 2,
+   "aliases": [
+    "Oz"
+   ]
+  },
+  {
+   "answer": "Narnia",
+   "tier": 2,
+   "aliases": [
+    "Wardrobe",
+    "Aslan"
+   ]
+  },
+  {
+   "answer": "Neverland",
+   "tier": 2,
+   "aliases": [
+    "Peter Pan"
+   ]
+  },
+  {
+   "answer": "Alice in Wonderland",
+   "tier": 2,
+   "aliases": [
+    "Wonderland",
+    "Alice"
+   ]
+  },
+  {
+   "answer": "Quidditch",
+   "tier": 2
+  },
+  {
+   "answer": "Golden Snitch",
+   "tier": 2,
+   "aliases": [
+    "Snitch"
+   ]
+  },
+  {
+   "answer": "Sorting Hat",
+   "tier": 2
+  },
+  {
+   "answer": "Platform 9 3/4",
+   "tier": 2,
+   "aliases": [
+    "Platform nine and three quarters"
+   ]
+  },
+  {
+   "answer": "Diagon Alley",
+   "tier": 2
+  },
+  {
+   "answer": "Hagrid",
+   "tier": 2
+  },
+  {
+   "answer": "Snape",
+   "tier": 2
+  },
+  {
+   "answer": "Draco Malfoy",
+   "tier": 2,
+   "aliases": [
+    "Draco"
+   ]
+  },
+  {
+   "answer": "Dobby",
+   "tier": 2
+  },
+  {
+   "answer": "Hedwig",
+   "tier": 2
+  },
+  {
+   "answer": "Expelliarmus",
+   "tier": 2
+  },
+  {
+   "answer": "Wingardium Leviosa",
+   "tier": 2
+  },
+  {
+   "answer": "Lumos",
+   "tier": 2
+  },
+  {
+   "answer": "Expecto Patronum",
+   "tier": 2,
+   "aliases": [
+    "Patronus"
+   ]
+  },
+  {
+   "answer": "Muggle",
+   "tier": 2,
+   "aliases": [
+    "Muggles"
+   ]
+  },
+  {
+   "answer": "Horcrux",
+   "tier": 2
+  },
+  {
+   "answer": "Elder wand",
+   "tier": 2
+  },
+  {
+   "answer": "Philosopher's stone",
+   "tier": 2,
+   "aliases": [
+    "Sorcerer's stone"
+   ]
+  },
+  {
+   "answer": "Magic school",
+   "aliases": [
+    "Wizard school",
+    "Hogwarts School",
+    "Magic lessons",
+    "Apprentice",
+    "Magic kit",
+    "Magic set"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rabbit's ears",
+   "aliases": [
+    "Bunny",
+    "White rabbit",
+    "Dove",
+    "Doves",
+    "Doves from a sleeve",
+    "Flowers from a wand",
+    "Bouquet from a wand"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stage",
+   "aliases": [
+    "Curtain",
+    "Audience",
+    "Volunteer",
+    "Assistant",
+    "Magician's assistant",
+    "Box",
+    "Magic box",
+    "Mystery box",
+    "Trapdoor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mirror",
+   "aliases": [
+    "Mirrors",
+    "Smoke and mirrors",
+    "Trick mirror",
+    "Optical illusion",
+    "Illusion",
+    "Illusions",
+    "Hypnosis",
+    "Hypnotist",
+    "Hypnotise",
+    "Hypnotize"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Witchcraft",
+   "aliases": [
+    "Wizardry",
+    "Sorcery",
+    "Magic",
+    "Spells and charms",
+    "Dark magic",
+    "Black magic",
+    "White magic",
+    "Good magic",
+    "Mystic",
+    "Mystical",
+    "Supernatural",
+    "Superpowers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Transform",
+   "aliases": [
+    "Transformation",
+    "Shapeshifter",
+    "Turning into a frog",
+    "Turn into a frog",
+    "Turn to stone",
+    "Pumpkin into a coach",
+    "Mice into horses",
+    "Frog into a prince"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bewitched",
+   "tier": 2
+  },
+  {
+   "answer": "Charmed",
+   "tier": 2
+  },
+  {
+   "answer": "Sabrina the Teenage Witch",
+   "tier": 2
+  },
+  {
+   "answer": "Wizards of Waverly Place",
+   "tier": 2
+  },
+  {
+   "answer": "The Worst Witch",
+   "tier": 2,
+   "aliases": [
+    "Mildred Hubble"
+   ]
+  },
+  {
+   "answer": "Winnie the Witch",
+   "tier": 2
+  },
+  {
+   "answer": "Room on the Broom",
+   "tier": 2
+  },
+  {
+   "answer": "Meg and Mog",
+   "tier": 2
+  },
+  {
+   "answer": "Matilda",
+   "tier": 2
+  },
+  {
+   "answer": "Fantastic Beasts",
+   "tier": 2,
+   "aliases": [
+    "Newt Scamander"
+   ]
+  },
+  {
+   "answer": "Magic 8 ball",
+   "aliases": [
+    "Eight ball",
+    "Fortune cookie",
+    "Horoscope",
+    "Star sign",
+    "Astrology"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alchemy",
+   "tier": 3,
+   "aliases": [
+    "Alchemist"
+   ]
+  },
+  {
+   "answer": "Elixir of life",
+   "tier": 3
+  },
+  {
+   "answer": "Rune",
+   "tier": 3,
+   "aliases": [
+    "Runes"
+   ]
+  },
+  {
+   "answer": "Sigil",
+   "tier": 3
+  },
+  {
+   "answer": "Pentacle",
+   "tier": 3
+  },
+  {
+   "answer": "Mandrake",
+   "tier": 3,
+   "aliases": [
+    "Mandrakes",
+    "Mandrake root"
+   ]
+  },
+  {
+   "answer": "Eye of newt",
+   "tier": 3
+  },
+  {
+   "answer": "Toe of frog",
+   "tier": 3
+  },
+  {
+   "answer": "Wolfsbane",
+   "tier": 3
+  },
+  {
+   "answer": "Belladonna",
+   "tier": 3
+  },
+  {
+   "answer": "Moonstone",
+   "tier": 3
+  },
+  {
+   "answer": "Morgan le Fay",
+   "tier": 3
+  },
+  {
+   "answer": "Circe",
+   "tier": 3
+  },
+  {
+   "answer": "Medea",
+   "tier": 3
+  },
+  {
+   "answer": "Baba Yaga",
+   "tier": 3
+  },
+  {
+   "answer": "Hecate",
+   "tier": 3
+  },
+  {
+   "answer": "Prospero",
+   "tier": 3
+  },
+  {
+   "answer": "Rincewind",
+   "tier": 3
+  },
+  {
+   "answer": "Granny Weatherwax",
+   "tier": 3
+  },
+  {
+   "answer": "Howl",
+   "tier": 3,
+   "aliases": [
+    "Howl's Moving Castle"
+   ]
+  },
+  {
+   "answer": "Kiki",
+   "tier": 3,
+   "aliases": [
+    "Kiki's Delivery Service"
+   ]
+  },
+  {
+   "answer": "Ged",
+   "tier": 3,
+   "aliases": [
+    "Sparrowhawk"
+   ]
+  },
+  {
+   "answer": "Elminster",
+   "tier": 3
+  },
+  {
+   "answer": "Raistlin",
+   "tier": 3
+  },
+  {
+   "answer": "Kvothe",
+   "tier": 3
+  },
+  {
+   "answer": "Tim the Enchanter",
+   "tier": 3
+  },
+  {
+   "answer": "Mister Mxyzptlk",
+   "tier": 3
+  },
+  {
+   "answer": "Rumpelstiltskin",
+   "tier": 3
+  },
+  {
+   "answer": "Mrs Pepperpot",
+   "tier": 3
+  },
+  {
+   "answer": "Zig Zag Girl",
+   "tier": 3
+  },
+  {
+   "answer": "Metamorphosis",
+   "tier": 3
+  },
+  {
+   "answer": "Bullet catch",
+   "tier": 3
+  },
+  {
+   "answer": "Indian rope trick",
+   "tier": 3
+  },
+  {
+   "answer": "Floating lady",
+   "tier": 3,
+   "aliases": [
+    "Asrah levitation"
+   ]
+  },
+  {
+   "answer": "Water Torture Cell",
+   "tier": 3
+  },
+  {
+   "answer": "Disappearing Statue of Liberty",
+   "tier": 3
+  },
+  {
+   "answer": "Walking through the Great Wall",
+   "tier": 3
+  },
+  {
+   "answer": "Three-card monte",
+   "tier": 3,
+   "aliases": [
+    "Find the lady"
+   ]
+  },
+  {
+   "answer": "Ambitious card",
+   "tier": 3
+  },
+  {
+   "answer": "Thimble rig",
+   "tier": 3,
+   "aliases": [
+    "Shell game"
+   ]
+  },
+  {
+   "answer": "Sleight of hand",
+   "tier": 3
+  },
+  {
+   "answer": "Misdirection",
+   "tier": 3
+  },
+  {
+   "answer": "Palming",
+   "tier": 3
+  },
+  {
+   "answer": "Force",
+   "tier": 3,
+   "aliases": [
+    "Card force"
+   ]
+  },
+  {
+   "answer": "Rising card",
+   "tier": 3
+  },
+  {
+   "answer": "Robert-Houdin",
+   "tier": 3,
+   "aliases": [
+    "Jean Eugène Robert-Houdin"
+   ]
+  },
+  {
+   "answer": "Harry Blackstone",
+   "tier": 3
+  },
+  {
+   "answer": "Howard Thurston",
+   "tier": 3
+  },
+  {
+   "answer": "Dai Vernon",
+   "tier": 3
+  },
+  {
+   "answer": "Chung Ling Soo",
+   "tier": 3
+  },
+  {
+   "answer": "Jasper Maskelyne",
+   "tier": 3
+  },
+  {
+   "answer": "Doug Henning",
+   "tier": 3
+  },
+  {
+   "answer": "The Amazing Randi",
+   "tier": 3,
+   "aliases": [
+    "James Randi"
+   ]
+  },
+  {
+   "answer": "Teller",
+   "tier": 3
+  },
+  {
+   "answer": "Ricky Jay",
+   "tier": 3
+  },
+  {
+   "answer": "Juan Tamariz",
+   "tier": 3
+  },
+  {
+   "answer": "Tommy Cooper",
+   "tier": 3
+  },
+  {
+   "answer": "The Great Lafayette",
+   "tier": 3
+  },
+  {
+   "answer": "Dorothy Dietrich",
+   "tier": 3
+  },
+  {
+   "answer": "Adelaide Herrmann",
+   "tier": 3
+  },
+  {
+   "answer": "Magic Circle",
+   "tier": 3
+  },
+  {
+   "answer": "Pepper's ghost",
+   "tier": 6,
+   "lore": "An old stage trick from the 1860s that uses angled glass to make a see-through ghost appear on stage. Theme park rides still use it today."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Homework",
+   "aliases": [
+    "Maths test",
+    "Vegetables",
+    "Bedtime"
+   ],
+   "reason": "Sadly, there is nothing magic about that."
+  }
+ ],
+ "section": "World"
+}

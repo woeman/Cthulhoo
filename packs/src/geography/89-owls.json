@@ -1,0 +1,804 @@
+{
+ "id": "geography-owls",
+ "text": "Name a kind of owl.",
+ "category": "nature",
+ "flavor": "Silent wings, a turning head and two great eyes in the dark. Who, it asks. Who goes down there?",
+ "rules": "Any owl species or well-known kind of owl, by its common name.",
+ "answers": [
+  {
+   "answer": "Barn owl",
+   "aliases": [
+    "Barn owls",
+    "Common barn owl",
+    "Western barn owl",
+    "Eastern barn owl"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Snowy owl",
+   "aliases": [
+    "Snow owl",
+    "Snowy owls"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Great horned owl",
+   "aliases": [
+    "Tiger owl",
+    "Hoot owl",
+    "Great horned",
+    "Horned owl",
+    "Horned owls"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tawny owl",
+   "aliases": [
+    "Brown owl",
+    "Tawny owls"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Barking owl",
+   "aliases": [
+    "Barking owls"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Powerful owl",
+   "aliases": [
+    "Powerful owls"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Boobook",
+   "aliases": [
+    "Southern boobook",
+    "Boobook owl",
+    "Mopoke",
+    "Mopoke owl"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Morepork",
+   "aliases": [
+    "Ruru",
+    "New Zealand morepork"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Burrowing owl",
+   "aliases": [
+    "Burrowing owls"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Eagle owl",
+   "aliases": [
+    "Eurasian eagle-owl"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Long-eared owl",
+   "tier": 2
+  },
+  {
+   "answer": "Short-eared owl",
+   "tier": 2
+  },
+  {
+   "answer": "Little owl",
+   "tier": 2
+  },
+  {
+   "answer": "Elf owl",
+   "tier": 2
+  },
+  {
+   "answer": "Screech owl",
+   "aliases": [
+    "Eastern screech owl",
+    "Western screech owl",
+    "Screech owls"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Barred owl",
+   "aliases": [
+    "Barred owls"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spotted owl",
+   "aliases": [
+    "Northern spotted owl",
+    "Mexican spotted owl"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Great grey owl",
+   "aliases": [
+    "Great gray owl",
+    "Lapland owl"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Masked owl",
+   "aliases": [
+    "Australian masked owl",
+    "Tasmanian masked owl"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sooty owl",
+   "aliases": [
+    "Greater sooty owl",
+    "Lesser sooty owl"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grass owl",
+   "aliases": [
+    "Eastern grass owl",
+    "Australasian grass owl",
+    "African grass owl"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rufous owl",
+   "tier": 2
+  },
+  {
+   "answer": "Scops owl",
+   "aliases": [
+    "Eurasian scops owl"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pygmy owl",
+   "aliases": [
+    "Eurasian pygmy owl",
+    "Northern pygmy owl",
+    "Ferruginous pygmy owl"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fish owl",
+   "aliases": [
+    "Blakiston's fish owl",
+    "Brown fish owl",
+    "Fishing owl"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spectacled owl",
+   "tier": 2
+  },
+  {
+   "answer": "Saw-whet owl",
+   "aliases": [
+    "Northern saw-whet owl"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boreal owl",
+   "aliases": [
+    "Tengmalm's owl"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hawk owl",
+   "aliases": [
+    "Northern hawk owl"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ural owl",
+   "tier": 2
+  },
+  {
+   "answer": "Hume's owl",
+   "aliases": [
+    "Desert owl",
+    "Desert tawny owl"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ashy-faced owl",
+   "tier": 2
+  },
+  {
+   "answer": "Christmas Island hawk-owl",
+   "aliases": [
+    "Christmas Island boobook"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Norfolk Island boobook",
+   "aliases": [
+    "Norfolk boobook",
+    "Norfolk Island owl"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lord Howe boobook",
+   "aliases": [
+    "Lord Howe owl"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Papuan boobook",
+   "aliases": [
+    "Papuan hawk-owl"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rufous fishing owl",
+   "tier": 4
+  },
+  {
+   "answer": "Pel's fishing owl",
+   "tier": 4
+  },
+  {
+   "answer": "Buffy fish owl",
+   "aliases": [
+    "Malay fish owl"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tawny fish owl",
+   "tier": 4
+  },
+  {
+   "answer": "Verreaux's eagle-owl",
+   "aliases": [
+    "Giant eagle-owl",
+    "Milky eagle-owl",
+    "Verreaux eagle owl"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Spotted eagle-owl",
+   "tier": 4
+  },
+  {
+   "answer": "Cape eagle-owl",
+   "tier": 4
+  },
+  {
+   "answer": "Barred eagle-owl",
+   "aliases": [
+    "Malay eagle-owl"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Philippine eagle-owl",
+   "tier": 4
+  },
+  {
+   "answer": "Indian eagle-owl",
+   "aliases": [
+    "Rock eagle-owl",
+    "Bengal eagle-owl"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pharaoh eagle-owl",
+   "tier": 4
+  },
+  {
+   "answer": "Shelley's eagle-owl",
+   "tier": 4
+  },
+  {
+   "answer": "Fraser's eagle-owl",
+   "aliases": [
+    "Akun eagle-owl"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dusky eagle-owl",
+   "tier": 4
+  },
+  {
+   "answer": "Spot-bellied eagle-owl",
+   "aliases": [
+    "Forest eagle-owl"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Magellanic horned owl",
+   "aliases": [
+    "Lesser horned owl"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Striped owl",
+   "tier": 4
+  },
+  {
+   "answer": "Stygian owl",
+   "tier": 4
+  },
+  {
+   "answer": "Crested owl",
+   "tier": 4
+  },
+  {
+   "answer": "Mottled owl",
+   "tier": 4
+  },
+  {
+   "answer": "Black-and-white owl",
+   "tier": 4
+  },
+  {
+   "answer": "Rusty-barred owl",
+   "tier": 4
+  },
+  {
+   "answer": "Chaco owl",
+   "tier": 4
+  },
+  {
+   "answer": "Rufous-legged owl",
+   "tier": 4
+  },
+  {
+   "answer": "Brown wood owl",
+   "aliases": [
+    "Wood owl"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Spotted wood owl",
+   "tier": 4
+  },
+  {
+   "answer": "Mottled wood owl",
+   "tier": 4
+  },
+  {
+   "answer": "African wood owl",
+   "tier": 4
+  },
+  {
+   "answer": "Himalayan owl",
+   "aliases": [
+    "Himalayan wood owl"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sichuan wood owl",
+   "tier": 4
+  },
+  {
+   "answer": "Maned owl",
+   "tier": 4
+  },
+  {
+   "answer": "Band-bellied owl",
+   "tier": 4
+  },
+  {
+   "answer": "Tawny-browed owl",
+   "tier": 4
+  },
+  {
+   "answer": "Marsh owl",
+   "tier": 4
+  },
+  {
+   "answer": "Abyssinian owl",
+   "aliases": [
+    "African long-eared owl"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Madagascar owl",
+   "aliases": [
+    "Madagascar long-eared owl"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Madagascar red owl",
+   "tier": 4
+  },
+  {
+   "answer": "Oriental bay owl",
+   "aliases": [
+    "Bay owl"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Congo bay owl",
+   "tier": 4
+  },
+  {
+   "answer": "Golden masked owl",
+   "tier": 4
+  },
+  {
+   "answer": "Minahasa masked owl",
+   "tier": 4
+  },
+  {
+   "answer": "Manus masked owl",
+   "tier": 4
+  },
+  {
+   "answer": "Taliabu masked owl",
+   "tier": 4
+  },
+  {
+   "answer": "Moluccan masked owl",
+   "tier": 4
+  },
+  {
+   "answer": "Flammulated owl",
+   "aliases": [
+    "Flammulated screech owl"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Whiskered screech owl",
+   "tier": 4
+  },
+  {
+   "answer": "Tropical screech owl",
+   "tier": 4
+  },
+  {
+   "answer": "Puerto Rican screech owl",
+   "aliases": [
+    "Puerto Rican owl",
+    "Múcaro"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bare-legged owl",
+   "aliases": [
+    "Cuban screech owl"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Oriental scops owl",
+   "tier": 4
+  },
+  {
+   "answer": "Collared scops owl",
+   "tier": 4
+  },
+  {
+   "answer": "Indian scops owl",
+   "tier": 4
+  },
+  {
+   "answer": "Sunda scops owl",
+   "tier": 4
+  },
+  {
+   "answer": "Mountain scops owl",
+   "tier": 4
+  },
+  {
+   "answer": "Rajah scops owl",
+   "tier": 4
+  },
+  {
+   "answer": "Moluccan scops owl",
+   "tier": 4
+  },
+  {
+   "answer": "Rinjani scops owl",
+   "tier": 4
+  },
+  {
+   "answer": "Seychelles scops owl",
+   "tier": 4
+  },
+  {
+   "answer": "Sokoke scops owl",
+   "tier": 4
+  },
+  {
+   "answer": "Pallid scops owl",
+   "aliases": [
+    "Striated scops owl"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Arabian scops owl",
+   "tier": 4
+  },
+  {
+   "answer": "African scops owl",
+   "tier": 4
+  },
+  {
+   "answer": "Anjouan scops owl",
+   "tier": 4
+  },
+  {
+   "answer": "Mayotte scops owl",
+   "tier": 4
+  },
+  {
+   "answer": "Torotoroka scops owl",
+   "aliases": [
+    "Madagascar scops owl"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Palau owl",
+   "tier": 4
+  },
+  {
+   "answer": "White-faced owl",
+   "aliases": [
+    "Northern white-faced owl",
+    "Southern white-faced owl",
+    "White-faced scops owl"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Giant scops owl",
+   "aliases": [
+    "Mindanao eagle-owl"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jungle owlet",
+   "tier": 4
+  },
+  {
+   "answer": "Spotted owlet",
+   "tier": 4
+  },
+  {
+   "answer": "Collared owlet",
+   "tier": 4
+  },
+  {
+   "answer": "Asian barred owlet",
+   "tier": 4
+  },
+  {
+   "answer": "Pearl-spotted owlet",
+   "tier": 4
+  },
+  {
+   "answer": "Red-chested owlet",
+   "tier": 4
+  },
+  {
+   "answer": "African barred owlet",
+   "tier": 4
+  },
+  {
+   "answer": "Chestnut owlet",
+   "tier": 4
+  },
+  {
+   "answer": "Albertine owlet",
+   "tier": 4
+  },
+  {
+   "answer": "Long-whiskered owlet",
+   "tier": 4
+  },
+  {
+   "answer": "Least pygmy owl",
+   "tier": 4
+  },
+  {
+   "answer": "Andean pygmy owl",
+   "tier": 4
+  },
+  {
+   "answer": "Cuban pygmy owl",
+   "tier": 4
+  },
+  {
+   "answer": "Austral pygmy owl",
+   "tier": 4
+  },
+  {
+   "answer": "Tamaulipas pygmy owl",
+   "tier": 4
+  },
+  {
+   "answer": "Cloud-forest pygmy owl",
+   "tier": 4
+  },
+  {
+   "answer": "Buff-fronted owl",
+   "tier": 4
+  },
+  {
+   "answer": "Unspotted saw-whet owl",
+   "tier": 4
+  },
+  {
+   "answer": "Chocolate boobook",
+   "tier": 4
+  },
+  {
+   "answer": "Brown hawk-owl",
+   "aliases": [
+    "Brown boobook"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sumba boobook",
+   "tier": 4
+  },
+  {
+   "answer": "Sulawesi masked owl",
+   "tier": 4
+  },
+  {
+   "answer": "Jamaican owl",
+   "tier": 4
+  },
+  {
+   "answer": "Fearful owl",
+   "tier": 4
+  },
+  {
+   "answer": "Ochre-bellied hawk-owl",
+   "aliases": [
+    "Ochre-bellied boobook"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Little Sumba hawk-owl",
+   "tier": 4
+  },
+  {
+   "answer": "Philippine hawk-owl",
+   "aliases": [
+    "Luzon boobook"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Andaman hawk-owl",
+   "tier": 4
+  },
+  {
+   "answer": "Mindoro boobook",
+   "tier": 4
+  },
+  {
+   "answer": "Solomons boobook",
+   "aliases": [
+    "Solomon hawk-owl"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Socotra scops owl",
+   "tier": 4
+  },
+  {
+   "answer": "Pemba scops owl",
+   "tier": 4
+  },
+  {
+   "answer": "Siau scops owl",
+   "tier": 4
+  },
+  {
+   "answer": "Grand Comoro scops owl",
+   "aliases": [
+    "Karthala scops owl"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sao Tome scops owl",
+   "tier": 4
+  },
+  {
+   "answer": "Laughing owl",
+   "aliases": [
+    "Whēkau"
+   ],
+   "tier": 6,
+   "lore": "A New Zealand owl last confirmed in 1914, named for a loud call that sounded like mad laughter in the night."
+  },
+  {
+   "answer": "Forest owlet",
+   "tier": 6,
+   "lore": "An Indian owl thought lost for 113 years, until it was found again in 1997 in the forests of Maharashtra."
+  },
+  {
+   "answer": "Hedwig",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Harry Potter's owl, a snowy one. The deep lets her deliver this."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Owl",
+   "aliases": [
+    "Owls",
+    "Bird of prey",
+    "Night bird"
+   ],
+   "reason": "Which owl? The deep wants a kind."
+  },
+  {
+   "answer": "Tawny frogmouth",
+   "aliases": [
+    "Frogmouth",
+    "Frogmouths"
+   ],
+   "reason": "Often called an owl, but a frogmouth is a different bird. Which owl?"
+  },
+  {
+   "answer": "Nightjar",
+   "aliases": [
+    "Potoo",
+    "Oilbird"
+   ],
+   "reason": "A night bird, but not an owl. Which owl?"
+  }
+ ],
+ "section": "World"
+}

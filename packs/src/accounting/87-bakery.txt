@@ -1,0 +1,40 @@
+id: accounting-bakery
+text: Name something you can buy at a bakery.
+flavor: The baker on the drowned wharf still rises at three. The ovens are cold. The bread is very, very wet.
+rules: Anything commonly sold at an Australian bakery or bread shop.
+section: Starters
+---
+1 Bread | Loaf of bread | White bread | Wholemeal bread | Sourdough | Multigrain | Rye bread
+1 Pie | Meat pie | Pies | Mince pie | Party pies | Chicken pie | Steak pie
+1 Sausage roll | Sausage rolls
+1 Bread rolls | Rolls | Buns | Dinner rolls | Bagels
+1 Cake | Cakes | Cupcakes | Birthday cake | Sponge cake | Mud cake | Carrot cake
+1 Donuts | Doughnuts | Donut | Jam donut | Cinnamon donut
+2 Croissant | Croissants | Ham and cheese croissant | Almond croissant
+2 Vanilla slice | Snot block | Custard slice :: The vanilla slice, pastry with a thick layer of custard, is nicknamed the "snot block" in parts of Australia.
+2 Lamington | Lamingtons
+2 Finger bun | Iced bun | Iced finger bun | Coconut bun
+2 Hot cross buns | Hot cross bun
+2 Scrolls | Cinnamon scroll | Pizza scroll | Cheese and bacon scroll | Fruit scroll
+2 Muffins | Muffin | Banana bread | Fruit loaf | Raisin toast
+2 Pasties | Pastie | Pasty | Cornish pasty
+2 Danish | Danishes | Pastries | Apple turnover | Turnover
+2 Cookies | Biscuits | Anzac biscuits | Gingerbread | Shortbread
+2 Brownies | Slice | Caramel slice | Hedgehog slice
+2 Tarts | Custard tart | Lemon tart | Portuguese tart | Egg tart | Fruit tart
+2 Cheesecake | Cream cakes | Eclairs | Cream puffs | Profiteroles
+2 Baguette | French stick | Ciabatta | Focaccia | Turkish bread
+2 Scones | Scone | Pumpkin scones
+2 Sandwiches | Rolls with fillings | Salad roll
+2 Pizza | Pizza slices | Garlic bread
+2 Pretzels | Twists | Cheese twists | Cheese and bacon rolls
+2 Coffee | Milk | Iced coffee | Drinks
+2 Quiche | Spinach and feta roll | Vegetable pastie
+2 Apple pie | Apple strudel | Strudel
+2 Macarons | Meringues | Pavlova
+2 Wedding cake | Custom cakes | Celebration cakes
+3 Neenish tart :: The neenish tart, with its half-pink, half-brown icing, is an Australian bakery classic whose name nobody can explain for sure.
+3 Pie floater :: A pie floater is a meat pie floating in thick pea soup, sold from Adelaide pie carts for more than a century.
+3 Berliner | Bienenstich | Bee sting cake | Boston bun
+6 Kitchener bun :: The Kitchener bun, a cream-and-jam-filled sweet bun from South Australia, was named after Lord Kitchener during World War I.
+x Flour | Oven | Baker | Yeast :: That makes bakery food. Name something on sale.

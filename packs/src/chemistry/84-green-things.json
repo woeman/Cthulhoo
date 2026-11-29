@@ -1,0 +1,1063 @@
+{
+ "id": "chemistry-green-things",
+ "text": "Name something that is usually green.",
+ "category": "nature",
+ "flavor": "Weed on the rocks and a light far off in the murk. Some greens down here should not glow.",
+ "rules": "Anything that is green, or mostly green, as people usually picture it.",
+ "answers": [
+  {
+   "answer": "Grass",
+   "aliases": [
+    "Lawn",
+    "Gras",
+    "Grasses"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Leaf",
+   "aliases": [
+    "Leaves",
+    "Leafs",
+    "Green leaves"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tree",
+   "aliases": [
+    "Trees",
+    "Gum tree",
+    "Pine tree",
+    "Christmas tree",
+    "Xmas tree"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Frog",
+   "aliases": [
+    "Frogs",
+    "Tree frog",
+    "Green tree frog",
+    "Toad"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Broccoli",
+   "aliases": [
+    "Brocolli",
+    "Brocoli",
+    "Brocolly",
+    "Brocccoli"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Peas",
+   "aliases": [
+    "Pea",
+    "Green peas",
+    "Peez"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Apple",
+   "aliases": [
+    "Green apple",
+    "Granny Smith",
+    "Apples"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lettuce",
+   "aliases": [
+    "Letuce",
+    "Lettice",
+    "Salad"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cucumber",
+   "aliases": [
+    "Cucumbers",
+    "Cucumba",
+    "Cucumbre",
+    "Cuke",
+    "Lebanese cucumber"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Traffic light",
+   "aliases": [
+    "Green light",
+    "Go light"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lime",
+   "aliases": [
+    "Limes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kiwi fruit",
+   "aliases": [
+    "Kiwi",
+    "Kiwis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Avocado",
+   "aliases": [
+    "Avo",
+    "Avocados",
+    "Avacado",
+    "Guacamole",
+    "Guac"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grapes",
+   "tier": 2,
+   "aliases": [
+    "Green grapes"
+   ]
+  },
+  {
+   "answer": "Pear",
+   "tier": 2,
+   "aliases": [
+    "Pears"
+   ]
+  },
+  {
+   "answer": "Honeydew",
+   "tier": 2,
+   "aliases": [
+    "Honeydew melon"
+   ]
+  },
+  {
+   "answer": "Watermelon skin",
+   "tier": 2
+  },
+  {
+   "answer": "Beans",
+   "tier": 2,
+   "aliases": [
+    "Green beans"
+   ]
+  },
+  {
+   "answer": "Spinach",
+   "tier": 2
+  },
+  {
+   "answer": "Cabbage",
+   "tier": 2
+  },
+  {
+   "answer": "Celery",
+   "tier": 2,
+   "aliases": [
+    "Celary"
+   ]
+  },
+  {
+   "answer": "Zucchini",
+   "tier": 2,
+   "aliases": [
+    "Courgette"
+   ]
+  },
+  {
+   "answer": "Brussels sprouts",
+   "tier": 2,
+   "aliases": [
+    "Brussel sprouts"
+   ]
+  },
+  {
+   "answer": "Asparagus",
+   "tier": 2
+  },
+  {
+   "answer": "Kale",
+   "tier": 2
+  },
+  {
+   "answer": "Capsicum",
+   "tier": 2,
+   "aliases": [
+    "Green capsicum",
+    "Green pepper"
+   ]
+  },
+  {
+   "answer": "Snow peas",
+   "tier": 2
+  },
+  {
+   "answer": "Sugar snap peas",
+   "tier": 2
+  },
+  {
+   "answer": "Herbs",
+   "tier": 2
+  },
+  {
+   "answer": "Parsley",
+   "tier": 2
+  },
+  {
+   "answer": "Mint",
+   "tier": 2
+  },
+  {
+   "answer": "Basil",
+   "tier": 2
+  },
+  {
+   "answer": "Coriander",
+   "tier": 2,
+   "aliases": [
+    "Cilantro"
+   ]
+  },
+  {
+   "answer": "Rosemary",
+   "tier": 2
+  },
+  {
+   "answer": "Shrek",
+   "aliases": [
+    "Shreck",
+    "Fiona"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hulk",
+   "aliases": [
+    "Incredible Hulk"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kermit",
+   "tier": 2,
+   "aliases": [
+    "Kermit the Frog"
+   ]
+  },
+  {
+   "answer": "Grinch",
+   "tier": 2
+  },
+  {
+   "answer": "Yoda",
+   "tier": 2
+  },
+  {
+   "answer": "Oscar the Grouch",
+   "tier": 2
+  },
+  {
+   "answer": "Mike Wazowski",
+   "tier": 2
+  },
+  {
+   "answer": "Luigi",
+   "tier": 2
+  },
+  {
+   "answer": "Yoshi",
+   "tier": 2
+  },
+  {
+   "answer": "Ninja Turtles",
+   "tier": 2,
+   "aliases": [
+    "Teenage Mutant Ninja Turtles",
+    "TMNT"
+   ]
+  },
+  {
+   "answer": "Peter Pan",
+   "tier": 2
+  },
+  {
+   "answer": "Tinker Bell",
+   "tier": 2
+  },
+  {
+   "answer": "Elphaba",
+   "tier": 2
+  },
+  {
+   "answer": "Wicked Witch",
+   "tier": 2
+  },
+  {
+   "answer": "Alien",
+   "aliases": [
+    "Aliens",
+    "Martian",
+    "Little green men"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dinosaur",
+   "aliases": [
+    "Dinosaurs",
+    "T-rex",
+    "Stegosaurus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crocodile",
+   "aliases": [
+    "Croc",
+    "Crocodiles",
+    "Alligator",
+    "Gator"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lizard",
+   "aliases": [
+    "Lizards",
+    "Gecko",
+    "Chameleon",
+    "Iguana"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Turtle",
+   "aliases": [
+    "Turtles",
+    "Tortoise",
+    "Sea turtle",
+    "Green turtle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snake",
+   "aliases": [
+    "Green snake",
+    "Tree snake",
+    "Green python"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grasshopper",
+   "tier": 2
+  },
+  {
+   "answer": "Praying mantis",
+   "tier": 2,
+   "aliases": [
+    "Mantis"
+   ]
+  },
+  {
+   "answer": "Caterpillar",
+   "tier": 2
+  },
+  {
+   "answer": "Katydid",
+   "tier": 2
+  },
+  {
+   "answer": "Parrot",
+   "tier": 2,
+   "aliases": [
+    "Parrots"
+   ]
+  },
+  {
+   "answer": "Budgie",
+   "tier": 2,
+   "aliases": [
+    "Green budgie"
+   ]
+  },
+  {
+   "answer": "Lorikeet",
+   "tier": 2,
+   "aliases": [
+    "Rainbow lorikeet"
+   ]
+  },
+  {
+   "answer": "King parrot",
+   "tier": 2
+  },
+  {
+   "answer": "Cactus",
+   "aliases": [
+    "Cacti",
+    "Cactuses",
+    "Succulent"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Moss",
+   "aliases": [
+    "Mossy rock",
+    "Lichen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Seaweed",
+   "aliases": [
+    "Algae",
+    "Pond scum",
+    "Kelp"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clover",
+   "aliases": [
+    "Four-leaf clover",
+    "Shamrock",
+    "Lucky clover"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fern",
+   "aliases": [
+    "Ferns",
+    "Tree fern"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Plants",
+   "aliases": [
+    "Plant",
+    "Pot plant",
+    "House plant",
+    "Weeds",
+    "Bush",
+    "Bushes",
+    "Hedge",
+    "Shrub"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Forest",
+   "aliases": [
+    "Rainforest",
+    "Jungle",
+    "Woods"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hills",
+   "aliases": [
+    "Hill",
+    "Fields",
+    "Paddock",
+    "Meadow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Emerald",
+   "aliases": [
+    "Emeralds",
+    "Jade"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Money",
+   "aliases": [
+    "Dollar bill",
+    "US dollar",
+    "Greenback",
+    "Hundred dollar note",
+    "$100 note"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Recycling bin",
+   "aliases": [
+    "Green bin",
+    "Garden waste bin",
+    "Wheelie bin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Exit sign",
+   "aliases": [
+    "Emergency exit sign",
+    "Green exit sign"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snot",
+   "tier": 2,
+   "aliases": [
+    "Boogers",
+    "Bogey",
+    "Bogeys"
+   ]
+  },
+  {
+   "answer": "Slime",
+   "tier": 2
+  },
+  {
+   "answer": "Goo",
+   "tier": 2
+  },
+  {
+   "answer": "Mould",
+   "aliases": [
+    "Mold",
+    "Mouldy bread"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pickle",
+   "aliases": [
+    "Pickles",
+    "Gherkin",
+    "Gherkins",
+    "Dill pickle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Olive",
+   "aliases": [
+    "Olives",
+    "Green olives"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pistachio",
+   "aliases": [
+    "Pistachios",
+    "Pistachio ice cream",
+    "Mint choc chip"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Green tea",
+   "aliases": [
+    "Matcha"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pesto",
+   "tier": 2
+  },
+  {
+   "answer": "Mushy peas",
+   "tier": 2
+  },
+  {
+   "answer": "Pea soup",
+   "tier": 2
+  },
+  {
+   "answer": "Green smoothie",
+   "tier": 2
+  },
+  {
+   "answer": "Spinach dip",
+   "tier": 2
+  },
+  {
+   "answer": "Jelly",
+   "aliases": [
+    "Lime jelly",
+    "Green jelly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lollies",
+   "tier": 2,
+   "aliases": [
+    "Green frog",
+    "Green snakes"
+   ]
+  },
+  {
+   "answer": "Green M&M",
+   "tier": 2
+  },
+  {
+   "answer": "Green apple lolly",
+   "tier": 2
+  },
+  {
+   "answer": "Lime Splice",
+   "tier": 2
+  },
+  {
+   "answer": "Green ice block",
+   "tier": 2
+  },
+  {
+   "answer": "Cricket pitch",
+   "aliases": [
+    "Golf course",
+    "Footy oval",
+    "Oval",
+    "Soccer field",
+    "Football field",
+    "Sports field",
+    "Pitch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pool table",
+   "aliases": [
+    "Snooker table",
+    "Billiard table"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chalkboard",
+   "aliases": [
+    "Blackboard",
+    "Greenboard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Army uniform",
+   "aliases": [
+    "Camouflage",
+    "Camo",
+    "Army tank",
+    "Army truck"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Statue of Liberty",
+   "tier": 2
+  },
+  {
+   "answer": "Ireland",
+   "tier": 2,
+   "aliases": [
+    "Irish flag"
+   ]
+  },
+  {
+   "answer": "St Patrick's Day",
+   "tier": 2,
+   "aliases": [
+    "Leprechaun"
+   ]
+  },
+  {
+   "answer": "Brazil flag",
+   "tier": 2
+  },
+  {
+   "answer": "Saudi flag",
+   "tier": 2
+  },
+  {
+   "answer": "Nigeria flag",
+   "tier": 2
+  },
+  {
+   "answer": "Green and gold",
+   "tier": 2,
+   "aliases": [
+    "Australian colours",
+    "Wallabies",
+    "Socceroos"
+   ]
+  },
+  {
+   "answer": "Matildas",
+   "tier": 2
+  },
+  {
+   "answer": "Highlighter",
+   "tier": 2,
+   "aliases": [
+    "Green highlighter"
+   ]
+  },
+  {
+   "answer": "Green crayon",
+   "tier": 2
+  },
+  {
+   "answer": "Green pen",
+   "tier": 2
+  },
+  {
+   "answer": "Green texta",
+   "tier": 2,
+   "aliases": [
+    "Green marker"
+   ]
+  },
+  {
+   "answer": "Tennis ball",
+   "aliases": [
+    "Tennis balls",
+    "Lime green tennis ball"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Envy",
+   "aliases": [
+    "Green with envy",
+    "Jealousy",
+    "Seasick",
+    "Feeling sick"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ogre",
+   "tier": 2
+  },
+  {
+   "answer": "Witch's skin",
+   "aliases": [
+    "Witch",
+    "Witch face"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zombie",
+   "aliases": [
+    "Zombies",
+    "Frankenstein",
+    "Frankenstein's monster"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dragon",
+   "aliases": [
+    "Dragons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Green beetle",
+   "aliases": [
+    "Christmas beetle",
+    "Beetle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bottle",
+   "aliases": [
+    "Glass bottle",
+    "Beer bottle",
+    "Wine bottle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peppermint",
+   "aliases": [
+    "Mint leaves",
+    "Spearmint"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bamboo",
+   "aliases": [
+    "Bamboo shoots"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ivy",
+   "aliases": [
+    "Vines",
+    "Vine",
+    "Poison ivy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Celery juice",
+   "aliases": [
+    "Wheatgrass",
+    "Spirulina",
+    "Chlorella"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Edamame",
+   "tier": 3
+  },
+  {
+   "answer": "Okra",
+   "tier": 3
+  },
+  {
+   "answer": "Bok choy",
+   "tier": 3,
+   "aliases": [
+    "Pak choy"
+   ]
+  },
+  {
+   "answer": "Rocket",
+   "tier": 3,
+   "aliases": [
+    "Arugula"
+   ]
+  },
+  {
+   "answer": "Leek",
+   "tier": 3,
+   "aliases": [
+    "Leeks"
+   ]
+  },
+  {
+   "answer": "Spring onion",
+   "tier": 3,
+   "aliases": [
+    "Shallots"
+   ]
+  },
+  {
+   "answer": "Artichoke",
+   "tier": 3,
+   "aliases": [
+    "Artichokes"
+   ]
+  },
+  {
+   "answer": "Fennel",
+   "tier": 3
+  },
+  {
+   "answer": "Wasabi",
+   "tier": 3
+  },
+  {
+   "answer": "Feijoa",
+   "tier": 3
+  },
+  {
+   "answer": "Custard apple",
+   "tier": 3
+  },
+  {
+   "answer": "Green tomato",
+   "tier": 3
+  },
+  {
+   "answer": "Green mango",
+   "tier": 3
+  },
+  {
+   "answer": "Gooseberry",
+   "tier": 3,
+   "aliases": [
+    "Gooseberries"
+   ]
+  },
+  {
+   "answer": "Greengage",
+   "tier": 3
+  },
+  {
+   "answer": "Jackfruit",
+   "tier": 3
+  },
+  {
+   "answer": "Emerald City",
+   "tier": 3,
+   "aliases": [
+    "Oz"
+   ]
+  },
+  {
+   "answer": "Green Lantern",
+   "tier": 3
+  },
+  {
+   "answer": "Gamora",
+   "tier": 3
+  },
+  {
+   "answer": "Groot",
+   "tier": 3
+  },
+  {
+   "answer": "Slimer",
+   "tier": 3
+  },
+  {
+   "answer": "Plankton",
+   "tier": 3
+  },
+  {
+   "answer": "Kevin the caterpillar",
+   "tier": 3
+  },
+  {
+   "answer": "Green tree python",
+   "tier": 3
+  },
+  {
+   "answer": "Green mamba",
+   "tier": 3
+  },
+  {
+   "answer": "Green anole",
+   "tier": 3
+  },
+  {
+   "answer": "Green iguana",
+   "tier": 3
+  },
+  {
+   "answer": "Malachite",
+   "tier": 3
+  },
+  {
+   "answer": "Peridot",
+   "tier": 3
+  },
+  {
+   "answer": "Olivine",
+   "tier": 3
+  },
+  {
+   "answer": "Copper roof",
+   "tier": 3,
+   "aliases": [
+    "Verdigris"
+   ]
+  },
+  {
+   "answer": "Northern Lights",
+   "tier": 3,
+   "aliases": [
+    "Aurora"
+   ]
+  },
+  {
+   "answer": "Glow stick",
+   "tier": 3,
+   "aliases": [
+    "Glowsticks"
+   ]
+  },
+  {
+   "answer": "Glow in the dark stars",
+   "tier": 3
+  },
+  {
+   "answer": "Kakapo",
+   "tier": 3
+  },
+  {
+   "answer": "Quetzal",
+   "tier": 3
+  },
+  {
+   "answer": "Green rosella",
+   "tier": 3
+  },
+  {
+   "answer": "Eclectus parrot",
+   "tier": 3
+  },
+  {
+   "answer": "Mallard head",
+   "aliases": [
+    "Mallard"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hospital scrubs",
+   "aliases": [
+    "Scrubs",
+    "Surgeon's scrubs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Green room",
+   "tier": 3
+  },
+  {
+   "answer": "Green screen",
+   "tier": 3
+  },
+  {
+   "answer": "Circuit board",
+   "tier": 3
+  },
+  {
+   "answer": "Chlorophyll",
+   "tier": 6,
+   "lore": "The pigment that makes plants green. It soaks up red and blue light for photosynthesis and bounces the green back to your eyes."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Blue",
+   "aliases": [
+    "Yellow",
+    "Colour",
+    "Green",
+    "Teal"
+   ],
+   "reason": "Name a thing that is green, not a colour."
+  }
+ ],
+ "section": "Starters"
+}

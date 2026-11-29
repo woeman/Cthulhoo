@@ -1,0 +1,965 @@
+{
+ "id": "anatomy-tiny-things",
+ "text": "Name something that is tiny.",
+ "category": "nature",
+ "flavor": "Plankton drift past the porthole like dust in a sunbeam. Down here even the tiny things have teeth.",
+ "rules": "Anything very small, as people usually picture it: tiny animals, objects, foods or bits of things.",
+ "answers": [
+  {
+   "answer": "Ant",
+   "aliases": [
+    "Ants",
+    "Antz",
+    "Baby ant"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mouse",
+   "aliases": [
+    "Mice",
+    "Baby mouse",
+    "Mousey",
+    "Field mouse"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bug",
+   "aliases": [
+    "Bugs",
+    "Insect",
+    "Insects",
+    "Beetle",
+    "Little bug"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ladybird",
+   "aliases": [
+    "Ladybug",
+    "Ladybirds",
+    "Ladybugs"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Germ",
+   "aliases": [
+    "Germs",
+    "Bacteria",
+    "Bacterium",
+    "Virus",
+    "Viruses",
+    "Microbe",
+    "Microbes"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Atom",
+   "aliases": [
+    "Atoms",
+    "Molecule",
+    "Molecules",
+    "Electron",
+    "Electrons",
+    "Proton",
+    "Neutron"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Grain of sand",
+   "aliases": [
+    "Sand",
+    "Sand grain",
+    "Speck of sand"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Seed",
+   "aliases": [
+    "Seeds",
+    "Poppy seed",
+    "Poppy seeds",
+    "Mustard seed",
+    "Sesame seed",
+    "Sesame seeds",
+    "Pip",
+    "Pips"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Flea",
+   "aliases": [
+    "Fleas",
+    "Nit",
+    "Nits",
+    "Head lice",
+    "Louse",
+    "Lice",
+    "Mite",
+    "Mites",
+    "Dust mite",
+    "Dust mites"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Baby",
+   "aliases": [
+    "Babies",
+    "Newborn",
+    "Newborn baby",
+    "Tiny baby"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dust",
+   "aliases": [
+    "Speck of dust",
+    "Speck",
+    "Specks",
+    "Crumb",
+    "Crumbs",
+    "Dust bunny"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pin",
+   "aliases": [
+    "Pins",
+    "Pinhead",
+    "Needle",
+    "Needles",
+    "Safety pin",
+    "Drawing pin",
+    "Thumbtack"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Button",
+   "aliases": [
+    "Buttons",
+    "Bead",
+    "Beads",
+    "Sequin",
+    "Sequins",
+    "Glitter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aphid",
+   "aliases": [
+    "Aphids",
+    "Gnat",
+    "Gnats",
+    "Midge",
+    "Midges",
+    "Fruit fly",
+    "Fruit flies",
+    "Mosquito",
+    "Mozzie",
+    "Mosquitoes",
+    "Sandfly",
+    "Sandflies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spider",
+   "aliases": [
+    "Spiders",
+    "Baby spider",
+    "Spiderling",
+    "Tick",
+    "Ticks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snail",
+   "aliases": [
+    "Snails",
+    "Baby snail",
+    "Slug",
+    "Worm",
+    "Worms",
+    "Earthworm",
+    "Inchworm",
+    "Caterpillar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hummingbird",
+   "aliases": [
+    "Hummingbirds",
+    "Bee hummingbird",
+    "Wren",
+    "Fairy wren",
+    "Finch",
+    "Sparrow",
+    "Pardalote",
+    "Thornbill",
+    "Silvereye",
+    "Robin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hamster",
+   "aliases": [
+    "Hamsters",
+    "Gerbil",
+    "Guinea pig",
+    "Rat",
+    "Shrew",
+    "Pygmy shrew",
+    "Mole",
+    "Bat",
+    "Little bat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chick",
+   "aliases": [
+    "Chicks",
+    "Duckling",
+    "Ducklings",
+    "Kitten",
+    "Kittens",
+    "Puppy",
+    "Puppies",
+    "Bunny",
+    "Baby rabbit",
+    "Joey",
+    "Joeys",
+    "Baby kangaroo",
+    "Baby animals"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Frog",
+   "aliases": [
+    "Frogs",
+    "Tadpole",
+    "Tadpoles",
+    "Baby frog",
+    "Froglet",
+    "Tree frog"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Goldfish",
+   "aliases": [
+    "Guppy",
+    "Guppies",
+    "Tiny fish",
+    "Minnow",
+    "Minnows",
+    "Neon tetra",
+    "Tetra",
+    "Seahorse",
+    "Seahorses",
+    "Pygmy seahorse",
+    "Shrimp",
+    "Krill",
+    "Plankton",
+    "Sea monkey",
+    "Sea monkeys",
+    "Brine shrimp"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gecko",
+   "aliases": [
+    "Geckos",
+    "Baby lizard",
+    "Skink",
+    "Skinks",
+    "Chameleon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bee",
+   "aliases": [
+    "Bees",
+    "Honey bee",
+    "Native bee",
+    "Wasp",
+    "Fly",
+    "Flies",
+    "Butterfly",
+    "Moth"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lego",
+   "aliases": [
+    "Lego piece",
+    "Lego brick",
+    "Tiny Lego",
+    "Lego minifigure",
+    "Minifigure",
+    "Minifig",
+    "Polly Pocket",
+    "Shopkins",
+    "Toy soldier",
+    "Toy soldiers",
+    "Marble",
+    "Marbles",
+    "Dollhouse",
+    "Doll's house",
+    "Dollhouse furniture",
+    "Matchbox car"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sprinkles",
+   "aliases": [
+    "Hundreds and thousands",
+    "Fairy bread sprinkles",
+    "Salt",
+    "Salt crystal",
+    "Sugar",
+    "Grain of sugar",
+    "Grain of rice",
+    "Rice",
+    "Pepper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pea",
+   "aliases": [
+    "Peas",
+    "Lentil",
+    "Lentils",
+    "Blueberry",
+    "Blueberries",
+    "Grape",
+    "Grapes",
+    "Raisin",
+    "Raisins",
+    "Currant",
+    "Currants",
+    "Cherry tomato",
+    "Baby carrot",
+    "Corn kernel",
+    "Popcorn kernel",
+    "Tic Tac",
+    "Tic Tacs",
+    "Mini M&Ms",
+    "Smarties",
+    "Nerds",
+    "Jelly beans",
+    "Mini eggs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Freckle",
+   "aliases": [
+    "Freckles",
+    "Pimple",
+    "Splinter",
+    "Eyelash",
+    "Eyelashes",
+    "Hair",
+    "Toenail",
+    "Baby tooth",
+    "Baby teeth",
+    "Pinky finger",
+    "Little finger",
+    "Pinkie",
+    "Little toe",
+    "Baby toe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cell",
+   "aliases": [
+    "Cells",
+    "Blood cell",
+    "Red blood cell",
+    "White blood cell",
+    "Skin cell",
+    "Egg cell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snowflake",
+   "aliases": [
+    "Snowflakes",
+    "Raindrop",
+    "Raindrops",
+    "Dew drop",
+    "Droplet",
+    "Bubble",
+    "Bubbles",
+    "Spark",
+    "Sparks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Far away star",
+   "aliases": [
+    "Distant star",
+    "Star in the sky"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battery",
+   "aliases": [
+    "Batteries",
+    "Button battery",
+    "Watch battery",
+    "Microchip",
+    "Computer chip",
+    "SIM card",
+    "Memory card",
+    "Micro SD card",
+    "USB stick",
+    "Earbud",
+    "Earbuds",
+    "Hearing aid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Screw",
+   "aliases": [
+    "Screws",
+    "Nail",
+    "Nails",
+    "Nut",
+    "Bolt",
+    "Washer",
+    "Paperclip",
+    "Staple",
+    "Staples",
+    "Tack",
+    "Rubber band",
+    "Hair pin",
+    "Bobby pin",
+    "Hair clip"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Earring",
+   "aliases": [
+    "Earrings",
+    "Stud",
+    "Stud earring",
+    "Ring",
+    "Diamond",
+    "Gem",
+    "Pearl",
+    "Charm",
+    "Charm bracelet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coin",
+   "aliases": [
+    "Coins",
+    "Five cent coin",
+    "5c coin",
+    "Five cent piece",
+    "Penny",
+    "Cent",
+    "Dime"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stamp",
+   "aliases": [
+    "Stamps",
+    "Sticker",
+    "Stickers",
+    "Confetti",
+    "Hole punch dot",
+    "Full stop",
+    "Dot",
+    "Dots",
+    "Pixel",
+    "Pixels",
+    "Letter i dot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Key",
+   "aliases": [
+    "Keys",
+    "Tiny key",
+    "Padlock key",
+    "Lock",
+    "Diary lock"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pebble",
+   "aliases": [
+    "Pebbles",
+    "Stone",
+    "Small stone",
+    "Gravel",
+    "Rock",
+    "Little rock"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tinker Bell",
+   "tier": 2
+  },
+  {
+   "answer": "Thumbelina",
+   "tier": 2
+  },
+  {
+   "answer": "Tom Thumb",
+   "tier": 2
+  },
+  {
+   "answer": "The Borrowers",
+   "tier": 2,
+   "aliases": [
+    "Arrietty"
+   ]
+  },
+  {
+   "answer": "Lilliputians",
+   "tier": 2
+  },
+  {
+   "answer": "Ant-Man",
+   "tier": 2
+  },
+  {
+   "answer": "Stuart Little",
+   "tier": 2
+  },
+  {
+   "answer": "Remy",
+   "tier": 2
+  },
+  {
+   "answer": "Jerry",
+   "tier": 2,
+   "aliases": [
+    "Jerry the mouse"
+   ]
+  },
+  {
+   "answer": "Mickey Mouse",
+   "tier": 2
+  },
+  {
+   "answer": "Minions",
+   "tier": 2
+  },
+  {
+   "answer": "Smurfs",
+   "tier": 2,
+   "aliases": [
+    "Smurf"
+   ]
+  },
+  {
+   "answer": "Fairy",
+   "tier": 2,
+   "aliases": [
+    "Fairies",
+    "Pixie",
+    "Pixies"
+   ]
+  },
+  {
+   "answer": "Elf",
+   "tier": 2,
+   "aliases": [
+    "Elves"
+   ]
+  },
+  {
+   "answer": "Leprechaun",
+   "tier": 2
+  },
+  {
+   "answer": "Gnome",
+   "tier": 2,
+   "aliases": [
+    "Garden gnome"
+   ]
+  },
+  {
+   "answer": "Tooth Fairy",
+   "tier": 2
+  },
+  {
+   "answer": "Bonsai",
+   "aliases": [
+    "Bonsai tree",
+    "Moss",
+    "Clover",
+    "Daisy",
+    "Tiny flower",
+    "Forget-me-not",
+    "Bud",
+    "Buds",
+    "Sprout",
+    "Sprouts",
+    "Seedling",
+    "Seedlings",
+    "Leaf",
+    "Acorn",
+    "Pollen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chihuahua",
+   "aliases": [
+    "Chihuahuas",
+    "Pomeranian",
+    "Teacup dog",
+    "Teacup pig",
+    "Miniature horse",
+    "Mini horse",
+    "Pygmy goat",
+    "Pygmy hippo",
+    "Dwarf rabbit",
+    "Mini pony",
+    "Shetland pony",
+    "Yorkie",
+    "Toy poodle",
+    "Pug"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marmoset",
+   "aliases": [
+    "Pygmy marmoset",
+    "Tarsier",
+    "Mouse lemur",
+    "Sugar glider",
+    "Pygmy possum",
+    "Feathertail glider",
+    "Honey possum",
+    "Dunnart",
+    "Planigale",
+    "Bilby"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Teaspoon",
+   "aliases": [
+    "Thimble",
+    "Doll's teacup",
+    "Tiny cup",
+    "Shot glass",
+    "Egg cup"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mini",
+   "aliases": [
+    "Miniature",
+    "Miniatures",
+    "Model",
+    "Model train",
+    "Model car",
+    "Model plane",
+    "Model ship",
+    "Ship in a bottle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Amoeba",
+   "tier": 3
+  },
+  {
+   "answer": "Paramecium",
+   "tier": 3
+  },
+  {
+   "answer": "Tardigrade",
+   "tier": 3,
+   "aliases": [
+    "Tardigrades",
+    "Water bear"
+   ]
+  },
+  {
+   "answer": "Rotifer",
+   "tier": 3
+  },
+  {
+   "answer": "Diatom",
+   "tier": 3,
+   "aliases": [
+    "Diatoms"
+   ]
+  },
+  {
+   "answer": "Algae",
+   "tier": 3
+  },
+  {
+   "answer": "Yeast",
+   "tier": 3
+  },
+  {
+   "answer": "Phytoplankton",
+   "tier": 3
+  },
+  {
+   "answer": "Copepod",
+   "tier": 3,
+   "aliases": [
+    "Copepods"
+   ]
+  },
+  {
+   "answer": "Daphnia",
+   "tier": 3,
+   "aliases": [
+    "Water flea"
+   ]
+  },
+  {
+   "answer": "Quark",
+   "tier": 3,
+   "aliases": [
+    "Quarks"
+   ]
+  },
+  {
+   "answer": "Neutrino",
+   "tier": 3,
+   "aliases": [
+    "Neutrinos"
+   ]
+  },
+  {
+   "answer": "Photon",
+   "tier": 3,
+   "aliases": [
+    "Photons"
+   ]
+  },
+  {
+   "answer": "Higgs boson",
+   "tier": 3,
+   "aliases": [
+    "Higgs"
+   ]
+  },
+  {
+   "answer": "Nucleus",
+   "tier": 3
+  },
+  {
+   "answer": "Gluon",
+   "tier": 3
+  },
+  {
+   "answer": "Paedophryne amauensis",
+   "tier": 3,
+   "aliases": [
+    "Paedophryne"
+   ]
+  },
+  {
+   "answer": "Brookesia nana",
+   "tier": 3,
+   "aliases": [
+    "Nano-chameleon"
+   ]
+  },
+  {
+   "answer": "Etruscan shrew",
+   "tier": 3
+  },
+  {
+   "answer": "Bumblebee bat",
+   "tier": 3,
+   "aliases": [
+    "Kitti's hog-nosed bat"
+   ]
+  },
+  {
+   "answer": "Barbados threadsnake",
+   "tier": 3,
+   "aliases": [
+    "Thread snake"
+   ]
+  },
+  {
+   "answer": "Dwarf goby",
+   "tier": 3,
+   "aliases": [
+    "Pygmy goby"
+   ]
+  },
+  {
+   "answer": "Speckled padloper",
+   "tier": 3
+  },
+  {
+   "answer": "Vervain hummingbird",
+   "tier": 3
+  },
+  {
+   "answer": "Wolffia",
+   "tier": 3,
+   "aliases": [
+    "Duckweed",
+    "Watermeal"
+   ]
+  },
+  {
+   "answer": "Orchid seed",
+   "tier": 3
+  },
+  {
+   "answer": "Dust seeds",
+   "tier": 3
+  },
+  {
+   "answer": "Moss spores",
+   "tier": 3,
+   "aliases": [
+    "Spores"
+   ]
+  },
+  {
+   "answer": "Lichen",
+   "tier": 3
+  },
+  {
+   "answer": "Mould spores",
+   "tier": 3
+  },
+  {
+   "answer": "Nanobot",
+   "tier": 3,
+   "aliases": [
+    "Nanobots"
+   ]
+  },
+  {
+   "answer": "Nanoparticle",
+   "tier": 3
+  },
+  {
+   "answer": "Transistor",
+   "tier": 3
+  },
+  {
+   "answer": "Microdot",
+   "tier": 3
+  },
+  {
+   "answer": "The Whos",
+   "tier": 3,
+   "aliases": [
+    "Whoville"
+   ]
+  },
+  {
+   "answer": "Mrs Pepperpot",
+   "tier": 3
+  },
+  {
+   "answer": "Mrs. Brisby",
+   "tier": 3
+  },
+  {
+   "answer": "Reepicheep",
+   "tier": 3
+  },
+  {
+   "answer": "Despereaux",
+   "tier": 3
+  },
+  {
+   "answer": "Fievel",
+   "tier": 3,
+   "aliases": [
+    "Fievel Mousekewitz"
+   ]
+  },
+  {
+   "answer": "Mr Jeremy Fisher",
+   "tier": 3
+  },
+  {
+   "answer": "Hobbit",
+   "tier": 3,
+   "aliases": [
+    "Hobbits"
+   ]
+  },
+  {
+   "answer": "Sprite",
+   "tier": 3,
+   "aliases": [
+    "Sprites"
+   ]
+  },
+  {
+   "answer": "Fairyfly",
+   "aliases": [
+    "Fairyflies"
+   ],
+   "tier": 6,
+   "lore": "Among the smallest insects on Earth. Some kinds of these feathery-winged wasps are smaller than a single-celled amoeba."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Elephant",
+   "aliases": [
+    "Whale",
+    "Giraffe",
+    "Mountain",
+    "Bus",
+    "Dinosaur",
+    "Skyscraper"
+   ],
+   "reason": "That is big. Name something tiny."
+  }
+ ],
+ "section": "Starters"
+}

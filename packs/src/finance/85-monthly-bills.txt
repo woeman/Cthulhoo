@@ -1,0 +1,48 @@
+id: finance-monthly-bills
+text: Name a bill or payment people often pay every month.
+flavor: Every month the envelope comes, damp and smelling of brine. Every month you pay it. Nobody knows who sends it.
+rules: Any regular bill, repayment or living cost that people commonly pay monthly (or on a similar regular cycle).
+section: Personal finance
+---
+1 Rent | Rent payment | Rental payments
+1 Mortgage | Home loan | Mortgage repayment | Home loan repayment | Mortgage payments
+1 Phone bill | Mobile phone bill | Mobile plan | Phone plan | Mobile | Phone
+1 Internet | Internet bill | Wi-Fi | WiFi | Broadband | NBN | NBN plan | Home internet
+1 Electricity | Electricity bill | Power bill | Power | Energy bill | Energy
+1 Netflix | Streaming | Streaming service | Streaming subscription | Stan | Disney+ | Disney Plus | Binge | Kayo | Foxtel | Pay TV | Amazon Prime | Prime Video | Paramount+ | YouTube Premium | Netflix subscription
+2 Gas | Gas bill
+2 Water | Water bill | Water rates
+2 Car loan | Car repayment | Car finance | Car payment | Car repayments
+2 Insurance | Car insurance | Home insurance | Contents insurance | Health insurance | Private health insurance | Life insurance | Pet insurance | Income protection | Travel insurance
+2 Gym membership | Gym | Gym fees | Fitness membership
+2 Credit card | Credit card bill | Credit card repayment | Credit card payment | Credit card statement
+2 Spotify | Music streaming | Apple Music | Music subscription
+2 Personal loan | Loan repayment | Loan repayments | Loan | Student loan
+2 Groceries | Food | Shopping | Supermarket
+2 Petrol | Fuel | Transport | Public transport | Opal card | Myki | Go card | Tolls | Toll | E-tag | Linkt
+2 Childcare | Child care | Daycare | Day care | Before and after school care | OSHC
+2 School fees | Tuition | Tuition fees | Uni fees
+2 Phone repayments | Phone instalments | Phone contract | Handset repayments
+3 Subscription | Subscriptions | Apps | App subscription | Cloud storage | iCloud | Google One | Software subscription | Microsoft 365 | Xbox Game Pass | PlayStation Plus
+3 Buy now pay later | Afterpay | Zip | Zip Pay | Klarna | Humm | BNPL | Afterpay instalment
+3 Savings | Savings transfer | Pay yourself first | Super contribution | Superannuation | Super
+3 Donation | Charity | Charity donation | Sponsor a child | Child sponsorship | World Vision
+3 Council rates | Rates | Strata | Strata levies | Body corporate | Body corporate fees
+3 Newspaper subscription | Magazine subscription | News subscription | Newspaper | Magazine
+3 Meal kit | HelloFresh | Marley Spoon | Meal delivery | Meal subscription
+3 Music lessons | Swimming lessons | Lessons | Tutoring | Sports fees | Club fees | Membership fees | Membership
+3 Bank fees | Account keeping fee | Account fee | Monthly account fee
+3 Rent-to-own | Rental | Appliance rental | Furniture rental | Lease | Car lease
+4 Pocket money | Allowance
+4 Storage unit | Self storage | Storage
+4 Child support
+4 Pet costs | Pet food | Vet | Vet bills | Pet plan
+4 Lay-by | Layby | Lay by
+4 Ambulance cover | Ambulance subscription | Ambulance membership
+4 Roadside assistance | NRMA | RACV | RACQ | RAA | RAC | RACT | AANT
+4 Cleaner | Gardener | Lawn mowing | Pool service | House cleaning
+4 Car registration | Rego | Registration
+5 Tithe | Church offering | Offering | Zakat
+5 Salary packaging
+6 Novated lease :: An Australian car lease paid from your pre-tax salary, with your employer passing the payments straight to the leasing company.
+x Tax return | Tax refund :: Usually done once a year, not every month.

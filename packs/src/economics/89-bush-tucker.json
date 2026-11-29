@@ -1,0 +1,694 @@
+{
+ "id": "economics-bush-tucker",
+ "text": "Name a bush tucker food.",
+ "category": "food",
+ "flavor": "Gathered from desert, rainforest and shore for more than sixty thousand years. The old knowledge runs deep.",
+ "rules": "Any native Australian plant or animal traditionally eaten by Aboriginal and Torres Strait Islander peoples, or now sold as an Australian native food.",
+ "answers": [
+  {
+   "answer": "Witchetty grub",
+   "aliases": [
+    "Witchetty grubs",
+    "Witchety grub",
+    "Wichetty grub",
+    "Grubs"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kangaroo",
+   "aliases": [
+    "Roo",
+    "Kangaroo meat",
+    "Kangaroo tail",
+    "Kangaroo steak"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Macadamia",
+   "aliases": [
+    "Macadamia nut",
+    "Macadamias",
+    "Queensland nut",
+    "Bush nut"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Emu",
+   "aliases": [
+    "Emu meat",
+    "Emu eggs",
+    "Emu egg"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Quandong",
+   "aliases": [
+    "Native peach",
+    "Desert quandong",
+    "Quandongs"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Finger lime",
+   "aliases": [
+    "Finger limes",
+    "Caviar lime"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Wattleseed",
+   "aliases": [
+    "Acacia seed",
+    "Wattle seeds"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lilly pilly",
+   "aliases": [
+    "Lilli pilli",
+    "Riberry"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kakadu plum",
+   "aliases": [
+    "Gubinge",
+    "Billygoat plum",
+    "Murunga"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bush tomato",
+   "aliases": [
+    "Kutjera",
+    "Desert raisin",
+    "Akudjura"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lemon myrtle",
+   "tier": 2
+  },
+  {
+   "answer": "Davidson's plum",
+   "aliases": [
+    "Davidson plum",
+    "Ooray"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bunya nut",
+   "aliases": [
+    "Bunya",
+    "Bunya pine nut",
+    "Bunya nuts"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Honey ant",
+   "aliases": [
+    "Honeypot ant",
+    "Honey ants"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bogong moth",
+   "aliases": [
+    "Bogong moths"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Goanna",
+   "aliases": [
+    "Perentie",
+    "Sand goanna"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crocodile",
+   "aliases": [
+    "Saltwater crocodile",
+    "Croc meat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dugong",
+   "tier": 2
+  },
+  {
+   "answer": "Turtle",
+   "aliases": [
+    "Green turtle",
+    "Turtle eggs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yam",
+   "aliases": [
+    "Bush yam",
+    "Pencil yam",
+    "Long yam"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Warrigal greens",
+   "aliases": [
+    "Warrigal spinach",
+    "Native spinach",
+    "New Zealand spinach"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saltbush",
+   "aliases": [
+    "Old man saltbush"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pigface",
+   "aliases": [
+    "Karkalla"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Muntries",
+   "aliases": [
+    "Muntrie",
+    "Emu apple"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pepperberry",
+   "aliases": [
+    "Mountain pepper",
+    "Tasmanian pepperberry",
+    "Native pepper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aniseed myrtle",
+   "tier": 2
+  },
+  {
+   "answer": "Desert lime",
+   "aliases": [
+    "Native lime"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yabby",
+   "aliases": [
+    "Yabbies",
+    "Crayfish",
+    "Marron"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mud crab",
+   "aliases": [
+    "Crab"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Barramundi",
+   "aliases": [
+    "Barra"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oysters",
+   "aliases": [
+    "Rock oysters",
+    "Oyster"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mussels",
+   "aliases": [
+    "Pipis",
+    "Pippies",
+    "Cockles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Possum",
+   "aliases": [
+    "Brushtail possum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Echidna",
+   "aliases": [
+    "Porcupine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wallaby",
+   "tier": 2
+  },
+  {
+   "answer": "Magpie goose",
+   "tier": 2
+  },
+  {
+   "answer": "Sugarbag",
+   "aliases": [
+    "Native bee honey",
+    "Stingless bee honey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bush banana",
+   "aliases": [
+    "Silky pear"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wild orange",
+   "aliases": [
+    "Bush orange",
+    "Native orange"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Native raspberry",
+   "tier": 2
+  },
+  {
+   "answer": "Lemon aspen",
+   "tier": 2
+  },
+  {
+   "answer": "Native ginger",
+   "tier": 2
+  },
+  {
+   "answer": "Native mint",
+   "aliases": [
+    "River mint"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Strawberry gum",
+   "tier": 2
+  },
+  {
+   "answer": "Cinnamon myrtle",
+   "tier": 2
+  },
+  {
+   "answer": "Mulga seed",
+   "aliases": [
+    "Mulga"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Murnong",
+   "aliases": [
+    "Yam daisy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bulrush",
+   "aliases": [
+    "Cumbungi",
+    "Typha"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Water lily",
+   "aliases": [
+    "Waterlily seeds"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cycad nuts",
+   "aliases": [
+    "Zamia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pandanus nut",
+   "aliases": [
+    "Pandanus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cheeky yam",
+   "tier": 3
+  },
+  {
+   "answer": "Bush coconut",
+   "aliases": [
+    "Bloodwood apple"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bush plum",
+   "aliases": [
+    "Wild plum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Conkerberry",
+   "tier": 3
+  },
+  {
+   "answer": "Bush passionfruit",
+   "tier": 3
+  },
+  {
+   "answer": "Native currant",
+   "tier": 3
+  },
+  {
+   "answer": "Native cherry",
+   "aliases": [
+    "Cherry ballart"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Midyim",
+   "aliases": [
+    "Midgen berry"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Appleberry",
+   "tier": 3
+  },
+  {
+   "answer": "Burdekin plum",
+   "tier": 3
+  },
+  {
+   "answer": "Black apple",
+   "tier": 3
+  },
+  {
+   "answer": "Illawarra plum",
+   "aliases": [
+    "Plum pine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lady apple",
+   "aliases": [
+    "Red bush apple"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cluster fig",
+   "aliases": [
+    "Sandpaper fig",
+    "Native fig",
+    "Rock fig"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kurrajong seeds",
+   "aliases": [
+    "Kurrajong"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Boab nut",
+   "aliases": [
+    "Boab",
+    "Baobab"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Red bopple nut",
+   "tier": 3
+  },
+  {
+   "answer": "Candlenut",
+   "tier": 3
+  },
+  {
+   "answer": "Native millet",
+   "aliases": [
+    "Panicum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spinifex seed",
+   "tier": 3
+  },
+  {
+   "answer": "Native tamarind",
+   "tier": 3
+  },
+  {
+   "answer": "Sea parsley",
+   "tier": 3
+  },
+  {
+   "answer": "Sea celery",
+   "tier": 3
+  },
+  {
+   "answer": "Samphire",
+   "aliases": [
+    "Beaded samphire"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Native thyme",
+   "tier": 3
+  },
+  {
+   "answer": "Native basil",
+   "tier": 3
+  },
+  {
+   "answer": "Wild onion",
+   "tier": 3
+  },
+  {
+   "answer": "Bush onion",
+   "aliases": [
+    "Yalka"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ruby saltbush",
+   "tier": 4
+  },
+  {
+   "answer": "Native cranberry",
+   "tier": 4
+  },
+  {
+   "answer": "Seablite",
+   "tier": 4
+  },
+  {
+   "answer": "Bush cucumber",
+   "tier": 4
+  },
+  {
+   "answer": "Native rosella",
+   "aliases": [
+    "Wild rosella"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Blue quandong",
+   "tier": 4
+  },
+  {
+   "answer": "Native gooseberry",
+   "tier": 4
+  },
+  {
+   "answer": "Moreton Bay bug",
+   "aliases": [
+    "Balmain bug"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mangrove snail",
+   "aliases": [
+    "Mud whelk",
+    "Longbum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mangrove worm",
+   "aliases": [
+    "Shipworm"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Freshwater mussel",
+   "tier": 4
+  },
+  {
+   "answer": "Catfish",
+   "aliases": [
+    "Eel-tailed catfish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Murray cod",
+   "tier": 4
+  },
+  {
+   "answer": "Short-finned eel",
+   "aliases": [
+    "Eel"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bush turkey",
+   "aliases": [
+    "Brush turkey",
+    "Australian bustard"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mutton bird",
+   "aliases": [
+    "Short-tailed shearwater"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Duck",
+   "aliases": [
+    "Black duck"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Snake",
+   "aliases": [
+    "Carpet python"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Blue-tongue lizard",
+   "tier": 4
+  },
+  {
+   "answer": "Green ants",
+   "aliases": [
+    "Green ant",
+    "Weaver ant"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lerp",
+   "aliases": [
+    "Manna"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bardi grub",
+   "tier": 4
+  },
+  {
+   "answer": "Nardoo",
+   "tier": 6,
+   "lore": "A water fern whose spore cases were ground into flour. Burke and Wills ate it in 1861, but without the right preparation it gave them little goodness."
+  },
+  {
+   "answer": "Damper",
+   "aliases": [
+    "Billy tea"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Settler bush cooking more than native tucker, but around a campfire the deep lets it pass."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Food",
+   "aliases": [
+    "Bush food",
+    "Tucker"
+   ],
+   "reason": "Which bush tucker? The deep wants a native food."
+  },
+  {
+   "answer": "Rabbit",
+   "aliases": [
+    "Camel",
+    "Wild pig",
+    "Buffalo",
+    "Cane toad"
+   ],
+   "reason": "Not native to Australia. Which bush tucker?"
+  }
+ ],
+ "section": "Business"
+}

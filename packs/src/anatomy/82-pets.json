@@ -1,0 +1,7794 @@
+{
+ "id": "anatomy-pets",
+ "text": "Name an animal people keep as a pet.",
+ "category": "nature",
+ "flavor": "We bring small animals indoors and give them names. They watch the corner of the room, and we don't ask.",
+ "rules": "Any animal that people commonly keep as a pet or companion somewhere in the world, by its everyday name. Breeds count as the animal.",
+ "answers": [
+  {
+   "answer": "Dog",
+   "aliases": [
+    "Dogs",
+    "Puppy",
+    "Pup",
+    "Doggy",
+    "Doggo",
+    "Pooch",
+    "Hound",
+    "Mutt",
+    "Canine",
+    "Labrador",
+    "Poodle",
+    "Pug",
+    "Bulldog",
+    "Terrier",
+    "Spaniel",
+    "Golden Retriever",
+    "German Shepherd",
+    "Cavoodle",
+    "Greyhound",
+    "Dachshund",
+    "Chihuahua",
+    "Beagle",
+    "Staffy",
+    "Kelpie",
+    "Border Collie",
+    "Mongrel",
+    "Bitzer",
+    "Woofer",
+    "Doge",
+    "Puppy dog",
+    "Labradoodle",
+    "Husky",
+    "Labrador Retriever",
+    "Lab",
+    "Yellow Lab",
+    "Black Lab",
+    "Chocolate Lab",
+    "Yellow Labrador",
+    "Black Labrador",
+    "Chocolate Labrador",
+    "Fox red Labrador",
+    "Golden Lab",
+    "Golden Labrador",
+    "Labrador dog",
+    "Labby",
+    "English Labrador",
+    "American Labrador",
+    "Labrador Retriever dog",
+    "Yellow Lab dog",
+    "Black Lab dog",
+    "Chocolate Lab dog",
+    "Yellow Labrador dog",
+    "Black Labrador dog",
+    "Chocolate Labrador dog",
+    "Fox red Labrador dog",
+    "Golden Lab dog",
+    "Golden Labrador dog",
+    "Labby dog",
+    "English Labrador dog",
+    "American Labrador dog",
+    "Labrador cross",
+    "Labrador x",
+    "Labrador mix",
+    "Lab cross",
+    "Lab x",
+    "Lab mix",
+    "Alsatian",
+    "German Shepherd Dog",
+    "GSD",
+    "Deutscher Schäferhund",
+    "Schäferhund",
+    "Berger Allemand",
+    "Pastor Alemán",
+    "German Shepard",
+    "German Sheperd",
+    "Long-haired German Shepherd",
+    "Black German Shepherd",
+    "Alsatian dog",
+    "Deutscher Schäferhund dog",
+    "Schäferhund dog",
+    "Berger Allemand dog",
+    "Pastor Alemán dog",
+    "German Shepard dog",
+    "German Sheperd dog",
+    "Long-haired German Shepherd dog",
+    "Black German Shepherd dog",
+    "German Shepherd cross",
+    "German Shepherd x",
+    "German Shepherd mix",
+    "Shepherd cross",
+    "Shepherd x",
+    "Shepherd mix",
+    "Golden",
+    "Goldie",
+    "English Cream Golden Retriever",
+    "Golden retreiver",
+    "Golden Retriever dog",
+    "Golden dog",
+    "Goldie dog",
+    "English Cream Golden Retriever dog",
+    "Golden retreiver dog",
+    "Golden Retriever cross",
+    "Golden Retriever x",
+    "Golden Retriever mix",
+    "Standard Poodle",
+    "Toy Poodle",
+    "Miniature Poodle",
+    "Mini Poodle",
+    "Teacup Poodle",
+    "Medium Poodle",
+    "Caniche",
+    "Pudel",
+    "French Poodle",
+    "Moyen Poodle",
+    "Poodle dog",
+    "Standard Poodle dog",
+    "Toy Poodle dog",
+    "Miniature Poodle dog",
+    "Mini Poodle dog",
+    "Teacup Poodle dog",
+    "Medium Poodle dog",
+    "Caniche dog",
+    "Pudel dog",
+    "French Poodle dog",
+    "Moyen Poodle dog",
+    "Poodle cross",
+    "Poodle x",
+    "Poodle mix",
+    "English Bulldog",
+    "British Bulldog",
+    "Bulldogge",
+    "Bolldog",
+    "Bullldog",
+    "Bullddog",
+    "Billdog",
+    "Chiwawa",
+    "Chiwowa",
+    "Teacup Chihuahua",
+    "Long-haired Chihuahua",
+    "Apple head Chihuahua",
+    "Chi",
+    "Chihuahua dog",
+    "Chiwawa dog",
+    "Chiwowa dog",
+    "Teacup Chihuahua dog",
+    "Long-haired Chihuahua dog",
+    "Apple head Chihuahua dog",
+    "Chiuaua",
+    "Chihuaha",
+    "Chiuahua",
+    "Chihuahua cross",
+    "Chihuahua x",
+    "Chihuahua mix",
+    "Beagle dog",
+    "Beagle cross",
+    "Beagle x",
+    "Beagle mix",
+    "Mops",
+    "Carlin",
+    "Pug dog",
+    "Mops dog",
+    "Carlin dog",
+    "Pug cross",
+    "Pug x",
+    "Pug mix",
+    "Sausage dog",
+    "Wiener dog",
+    "Doxie",
+    "Miniature Dachshund",
+    "Daschund",
+    "Dachsund",
+    "Teckel",
+    "Dackel",
+    "Mini Dachshund",
+    "Wire-haired Dachshund",
+    "Long-haired Dachshund",
+    "Badger dog",
+    "Dashund",
+    "Daxie",
+    "Dachshund dog",
+    "Doxie dog",
+    "Miniature Dachshund dog",
+    "Daschund dog",
+    "Dachsund dog",
+    "Teckel dog",
+    "Dackel dog",
+    "Mini Dachshund dog",
+    "Wire-haired Dachshund dog",
+    "Long-haired Dachshund dog",
+    "Dashund dog",
+    "Daxie dog",
+    "Sausage",
+    "Dachshund cross",
+    "Dachshund x",
+    "Dachshund mix",
+    "Siberian Husky",
+    "Siberian",
+    "Sibe",
+    "Siberian Huskie",
+    "Siberian Husky dog",
+    "Husky dog",
+    "Siberian dog",
+    "Sibe dog",
+    "Siberian Huskie dog",
+    "Huskie",
+    "Huskey",
+    "Husky cross",
+    "Husky x",
+    "Husky mix",
+    "Border Collie dog",
+    "Border collie cross",
+    "Border collie x",
+    "Border collie mix",
+    "Collie cross",
+    "Collie x",
+    "Collie mix",
+    "Short haired border collie",
+    "English Greyhound",
+    "Racing Greyhound",
+    "Greyhound dog",
+    "English Greyhound dog",
+    "Racing Greyhound dog",
+    "Greyhound cross",
+    "Greyhound x",
+    "Greyhound mix",
+    "Labradoodle dog",
+    "Labrapoo",
+    "Doodle",
+    "Labrapoo dog",
+    "Doodle dog",
+    "Staffordshire Bull Terrier",
+    "Staffie",
+    "Staff",
+    "Stafford",
+    "English Staffordshire Bull Terrier",
+    "Staffordshire Bull Terrier dog",
+    "Staffy dog",
+    "Staffie dog",
+    "Staff dog",
+    "Stafford dog",
+    "English Staffordshire Bull Terrier dog",
+    "English staffy",
+    "English staffie",
+    "Staffy cross",
+    "Staffy x",
+    "Staffy mix",
+    "Staffie cross",
+    "Staffie x",
+    "Staffie mix",
+    "Staffordshire",
+    "Shiba Inu",
+    "Shiba",
+    "Shiba Inu dog",
+    "Shiba dog",
+    "Cavapoo",
+    "Cavadoodle",
+    "Cavoodle dog",
+    "Cavapoo dog",
+    "Cavadoodle dog",
+    "Australian Kelpie",
+    "Working Kelpie",
+    "Show Kelpie",
+    "Kelpie dog",
+    "Australian Kelpie dog",
+    "Working Kelpie dog",
+    "Show Kelpie dog",
+    "Kelpie cross",
+    "Kelpie x",
+    "Kelpie mix"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cat",
+   "aliases": [
+    "Cats",
+    "Kitten",
+    "Kitty",
+    "Pussy cat",
+    "Puss",
+    "Moggy",
+    "Moggie",
+    "Feline",
+    "Tabby",
+    "Siamese",
+    "Persian",
+    "Ragdoll",
+    "Kitty cat",
+    "Tomcat",
+    "Maine Coon",
+    "Burmese",
+    "Kat",
+    "Meow",
+    "Cets",
+    "Meezer",
+    "Siamese cat",
+    "Modern Siamese",
+    "Siamese Shorthair",
+    "Seal Point Siamese",
+    "Blue Point Siamese",
+    "Siamese kitten",
+    "Siamese cross",
+    "Siamese x",
+    "Siamese mix",
+    "Persian cat",
+    "Persian Longhair",
+    "Doll-face Persian",
+    "Peke-face Persian",
+    "Traditional Persian",
+    "Shirazi",
+    "Iranian cat",
+    "Persian Longhaired",
+    "Chinchilla",
+    "Chinchilla Persian",
+    "Chinchilla Longhair",
+    "Silver Persian",
+    "Teacup Persian",
+    "Peke-face",
+    "Peke-faced Persian",
+    "Flat face cat",
+    "Flat-faced cat",
+    "Squishy face",
+    "Persian kitten",
+    "Persian cross",
+    "Persian x",
+    "Persian mix",
+    "Maine Coon cat",
+    "Coon cat",
+    "American Longhair",
+    "Maine Shag",
+    "Maine Coon Polydactyl",
+    "Maine cat",
+    "Maine",
+    "Mainie",
+    "Coonie",
+    "Coon",
+    "Giant Maine Coon",
+    "Maine Coon kitten",
+    "Maine Coon cross",
+    "Maine Coon x",
+    "Maine Coon mix",
+    "Ragdoll cat",
+    "Raggie",
+    "Blue Ragdoll",
+    "Ragdoll kitten",
+    "Ragdoll cross",
+    "Ragdoll x",
+    "Ragdoll mix",
+    "Burmese cat",
+    "American Burmese",
+    "Contemporary Burmese",
+    "Burmese kitten",
+    "Burmese cross",
+    "Burmese x",
+    "Burmese mix"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fish",
+   "aliases": [
+    "Goldfish",
+    "Fishes",
+    "Tropical fish",
+    "Betta",
+    "Siamese fighting fish",
+    "Fighting fish",
+    "Guppy",
+    "Guppies",
+    "Koi",
+    "Tetra",
+    "Neon tetra",
+    "Angelfish",
+    "Clownfish",
+    "Molly",
+    "Platy",
+    "Cichlid",
+    "Oscar",
+    "Pet fish",
+    "Aquarium fish"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rabbit",
+   "aliases": [
+    "Rabbits",
+    "Bunny",
+    "Bunnies",
+    "Bunny rabbit",
+    "Lop",
+    "Mini lop",
+    "Dwarf rabbit",
+    "Rabit",
+    "Bun"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hamster",
+   "aliases": [
+    "Hamsters",
+    "Hampster",
+    "Syrian hamster",
+    "Dwarf hamster"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Guinea pig",
+   "aliases": [
+    "Guinea pigs",
+    "Cavy",
+    "Guinea",
+    "Ginny pig",
+    "Piggie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bird",
+   "aliases": [
+    "Budgie",
+    "Budgerigar",
+    "Budgies",
+    "Parakeet",
+    "Budgy",
+    "Birds",
+    "Pet bird"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Parrot",
+   "aliases": [
+    "Parrots",
+    "Cockatoo",
+    "Cockatiel",
+    "Galah",
+    "Macaw",
+    "Lorikeet",
+    "African grey",
+    "Lovebird",
+    "Lovebirds",
+    "Conure",
+    "Corella",
+    "Rosella",
+    "Amazon parrot",
+    "Polly",
+    "Quarrion",
+    "Eclectus",
+    "Cocky"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Horse",
+   "aliases": [
+    "Pony",
+    "Horses",
+    "Ponies",
+    "Shetland pony",
+    "Miniature horse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mouse",
+   "aliases": [
+    "Mice",
+    "Pet mouse",
+    "Fancy mouse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Turtle",
+   "aliases": [
+    "Tortoise",
+    "Turtles",
+    "Terrapin",
+    "Tortoises",
+    "Long-necked turtle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snake",
+   "aliases": [
+    "Python",
+    "Snakes",
+    "Carpet python",
+    "Corn snake",
+    "Boa",
+    "Boa constrictor",
+    "Ball python",
+    "Children's python",
+    "Royal python"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rat",
+   "aliases": [
+    "Rats",
+    "Pet rat",
+    "Fancy rat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lizard",
+   "aliases": [
+    "Bearded dragon",
+    "Gecko",
+    "Blue-tongue",
+    "Blue tongue lizard",
+    "Iguana",
+    "Chameleon",
+    "Skink",
+    "Leopard gecko",
+    "Beardie",
+    "Monitor",
+    "Lizards",
+    "Dragon",
+    "Water dragon",
+    "Reptile"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ferret",
+   "aliases": [
+    "Ferrets",
+    "Polecat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gerbil",
+   "aliases": [
+    "Gerbils",
+    "Jird"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Canary",
+   "aliases": [
+    "Canaries",
+    "Finch",
+    "Zebra finch",
+    "Finches"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chicken",
+   "aliases": [
+    "Chook",
+    "Hen",
+    "Chickens",
+    "Chooks",
+    "Backyard chickens",
+    "Bantam",
+    "Rooster"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Frog",
+   "aliases": [
+    "Frogs",
+    "Tree frog",
+    "Green tree frog",
+    "Tadpole",
+    "Tadpoles",
+    "Toad",
+    "Axolotl",
+    "Salamander",
+    "Newt",
+    "Mexican walking fish",
+    "Walking fish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spider",
+   "aliases": [
+    "Tarantula",
+    "Tarantulas",
+    "Bird-eating spider"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hermit crab",
+   "aliases": [
+    "Hermit crabs",
+    "Crab",
+    "Crazy crab"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chinchillas",
+   "tier": 3
+  },
+  {
+   "answer": "Goat",
+   "aliases": [
+    "Pygmy goat",
+    "Miniature goat"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pig",
+   "aliases": [
+    "Miniature pig",
+    "Pot-bellied pig",
+    "Micro pig",
+    "Teacup pig",
+    "Mini pig",
+    "Piglet"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Duck",
+   "aliases": [
+    "Ducks",
+    "Duckling",
+    "Goose"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Stick insect",
+   "aliases": [
+    "Stick insects",
+    "Phasmid",
+    "Spiny leaf insect",
+    "Praying mantis",
+    "Mantis",
+    "Leaf insect"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hedgehog",
+   "aliases": [
+    "Hedgehogs",
+    "Pygmy hedgehog",
+    "African pygmy hedgehog"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sheep",
+   "aliases": [
+    "Lamb",
+    "Pet lamb",
+    "Poddy lamb"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Donkey",
+   "aliases": [
+    "Miniature donkey",
+    "Mule"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pigeon",
+   "aliases": [
+    "Dove",
+    "Doves",
+    "Homing pigeon",
+    "Racing pigeon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sea monkeys",
+   "aliases": [
+    "Brine shrimp",
+    "Sea monkey",
+    "Triops",
+    "Shrimp",
+    "Cherry shrimp"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Snail",
+   "aliases": [
+    "Giant African land snail",
+    "Garden snail",
+    "Snails",
+    "Mystery snail"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ant",
+   "aliases": [
+    "Ants",
+    "Ant farm"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Alpaca",
+   "aliases": [
+    "Llama"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Yabby",
+   "aliases": [
+    "Yabbies",
+    "Crayfish",
+    "Marron"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cow",
+   "aliases": [
+    "Calf",
+    "Pet cow",
+    "Miniature cow"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rock",
+   "aliases": [
+    "Pet rock"
+   ],
+   "tier": 4,
+   "lore": "Sold in 1975 in a cardboard box with air holes and a training manual. Its inventor became a millionaire in six months."
+  },
+  {
+   "answer": "Sugar glider",
+   "aliases": [
+    "Sugar gliders",
+    "Glider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Degu",
+   "tier": 5
+  },
+  {
+   "answer": "Monkey",
+   "aliases": [
+    "Capuchin",
+    "Marmoset",
+    "Chimpanzee",
+    "Chimp"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Scorpion",
+   "aliases": [
+    "Emperor scorpion"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cockroach",
+   "aliases": [
+    "Hissing cockroach",
+    "Madagascar hissing cockroach",
+    "Giant burrowing cockroach",
+    "Cockroaches"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Millipede",
+   "aliases": [
+    "Giant millipede",
+    "Centipede"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Skunk",
+   "tier": 5
+  },
+  {
+   "answer": "Raccoon",
+   "tier": 5
+  },
+  {
+   "answer": "Fox",
+   "aliases": [
+    "Fennec fox",
+    "Fennec"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wallaby",
+   "aliases": [
+    "Kangaroo",
+    "Joey",
+    "Possum",
+    "Quoll",
+    "Dingo",
+    "Australian Dingo",
+    "Warrigal",
+    "Dingo dog",
+    "Australian Dingo dog",
+    "Warrigal dog"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Owl",
+   "aliases": [
+    "Hawk",
+    "Falcon",
+    "Eagle"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Peacock",
+   "aliases": [
+    "Peafowl",
+    "Quail",
+    "Turkey",
+    "Emu"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Silkworm",
+   "tier": 5
+  },
+  {
+   "answer": "Silkworms",
+   "tier": 5
+  },
+  {
+   "answer": "Caterpillar",
+   "tier": 5
+  },
+  {
+   "answer": "Butterfly",
+   "tier": 5
+  },
+  {
+   "answer": "Bee",
+   "tier": 5
+  },
+  {
+   "answer": "Bees",
+   "tier": 5
+  },
+  {
+   "answer": "Cricket",
+   "tier": 5
+  },
+  {
+   "answer": "Worm",
+   "tier": 5
+  },
+  {
+   "answer": "Worms",
+   "tier": 5
+  },
+  {
+   "answer": "Mealworm",
+   "tier": 5
+  },
+  {
+   "answer": "Squirrel",
+   "aliases": [
+    "Chipmunk",
+    "Prairie dog",
+    "Flying squirrel"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Capybara",
+   "tier": 5
+  },
+  {
+   "answer": "Tiger",
+   "tier": 5
+  },
+  {
+   "answer": "Lion",
+   "tier": 5
+  },
+  {
+   "answer": "Big cat",
+   "tier": 5
+  },
+  {
+   "answer": "Cheetah",
+   "tier": 5
+  },
+  {
+   "answer": "Serval",
+   "tier": 5
+  },
+  {
+   "answer": "Ocelot",
+   "tier": 5
+  },
+  {
+   "answer": "Caracal",
+   "tier": 5
+  },
+  {
+   "answer": "Wolf",
+   "aliases": [
+    "Wolfdog",
+    "Czechoslovakian Wolfdog",
+    "Czech Wolfdog",
+    "Czechoslovakian Vlčák",
+    "Vlcak",
+    "Ceskoslovensky Vlcak",
+    "Czechoslovakian Vlčák dog",
+    "Vlcak dog",
+    "Ceskoslovensky Vlcak dog"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Crocodile",
+   "aliases": [
+    "Alligator",
+    "Caiman"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Octopus",
+   "tier": 5
+  },
+  {
+   "answer": "Seahorse",
+   "tier": 5
+  },
+  {
+   "answer": "Jellyfish",
+   "tier": 5
+  },
+  {
+   "answer": "Starfish",
+   "tier": 5
+  },
+  {
+   "answer": "Eel",
+   "tier": 5
+  },
+  {
+   "answer": "Stingray",
+   "tier": 5
+  },
+  {
+   "answer": "Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Dormouse",
+   "aliases": [
+    "Vole",
+    "Lemming",
+    "Jerboa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kinkajou",
+   "tier": 5
+  },
+  {
+   "answer": "Coati",
+   "tier": 5
+  },
+  {
+   "answer": "Sloth",
+   "tier": 5
+  },
+  {
+   "answer": "Otter",
+   "tier": 5
+  },
+  {
+   "answer": "Mink",
+   "tier": 5
+  },
+  {
+   "answer": "Mongoose",
+   "tier": 5
+  },
+  {
+   "answer": "Meerkat",
+   "tier": 5
+  },
+  {
+   "answer": "Tenrec",
+   "tier": 5
+  },
+  {
+   "answer": "Bushbaby",
+   "tier": 5
+  },
+  {
+   "answer": "Bat",
+   "aliases": [
+    "Fruit bat"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Elephant",
+   "tier": 5
+  },
+  {
+   "answer": "Camel",
+   "tier": 5
+  },
+  {
+   "answer": "Reindeer",
+   "tier": 5
+  },
+  {
+   "answer": "Yak",
+   "tier": 5
+  },
+  {
+   "answer": "Deer",
+   "tier": 5
+  },
+  {
+   "answer": "Fawn",
+   "tier": 5
+  },
+  {
+   "answer": "Bear",
+   "tier": 5
+  },
+  {
+   "answer": "Zebra",
+   "tier": 5
+  },
+  {
+   "answer": "Tamagotchi",
+   "tier": 5
+  },
+  {
+   "answer": "Virtual pet",
+   "tier": 5
+  },
+  {
+   "answer": "Furby",
+   "tier": 5
+  },
+  {
+   "answer": "Robot dog",
+   "tier": 5
+  },
+  {
+   "answer": "Chia Pet",
+   "tier": 5
+  },
+  {
+   "answer": "Neopet",
+   "tier": 5
+  },
+  {
+   "answer": "Nintendog",
+   "tier": 5
+  },
+  {
+   "answer": "Mongoose lemur",
+   "aliases": [
+    "Lemur",
+    "Ring-tailed lemur"
+   ],
+   "tier": 6,
+   "lore": "Thought to be the commonest illegal pet in Madagascar: tens of thousands are kept in homes and hotels, though it is forbidden."
+  },
+  {
+   "answer": "Wombat",
+   "aliases": [
+    "Rossetti's wombat"
+   ],
+   "tier": 6,
+   "lore": "The painter Rossetti kept a wombat called Top, which slept in the dining table's centrepiece and ate a guest's straw hat."
+  },
+  {
+   "answer": "Rottweiler",
+   "tier": 4,
+   "aliases": [
+    "Rottie",
+    "Rotweiler",
+    "Rottweiller",
+    "Rott",
+    "Rottweiler dog",
+    "Rottie dog",
+    "Rotweiler dog",
+    "Rottweiller dog",
+    "Rott dog",
+    "Tott",
+    "Rottweiler cross",
+    "Rottweiler x",
+    "Rottweiler mix",
+    "Rottie cross",
+    "Rottie x",
+    "Rottie mix"
+   ]
+  },
+  {
+   "answer": "Boxer",
+   "tier": 4,
+   "aliases": [
+    "Boxer dog",
+    "Boxer cross",
+    "Boxer x",
+    "Boxer mix"
+   ]
+  },
+  {
+   "answer": "Dalmatian",
+   "tier": 4,
+   "aliases": [
+    "Dalmation",
+    "Dalmatian dog",
+    "Carriage dog",
+    "Firehouse dog",
+    "Dalmation dog"
+   ]
+  },
+  {
+   "answer": "Great Dane",
+   "tier": 4,
+   "aliases": [
+    "Deutsche Dogge",
+    "Dane",
+    "German Mastiff",
+    "Dogue Allemand",
+    "Boarhound",
+    "German Boarhound",
+    "Apollo of dogs",
+    "Great Dane dog",
+    "Dane dog",
+    "German Mastiff dog",
+    "Boarhound dog",
+    "German Boarhound dog",
+    "Great Dane cross",
+    "Great Dane x",
+    "Great Dane mix"
+   ]
+  },
+  {
+   "answer": "Yorkshire Terrier",
+   "tier": 4,
+   "aliases": [
+    "Yorkie",
+    "Yorky",
+    "Yorkshire",
+    "Teacup Yorkie",
+    "Yorkshire Terrier dog",
+    "Yorkie dog",
+    "Yorky dog",
+    "Yorkshire dog",
+    "Teacup Yorkie dog"
+   ]
+  },
+  {
+   "answer": "Jack Russell Terrier",
+   "tier": 4,
+   "aliases": [
+    "Jack Russell",
+    "Russell Terrier",
+    "Jack Russell Terrier dog",
+    "Jack Russell dog",
+    "Russell Terrier dog",
+    "JRT",
+    "Jack Russell cross",
+    "Jack Russell x",
+    "Jack Russell mix"
+   ]
+  },
+  {
+   "answer": "Cocker Spaniel",
+   "tier": 4,
+   "aliases": [
+    "English Cocker Spaniel",
+    "American Cocker Spaniel",
+    "Cocker",
+    "Cocker Spaniel dog",
+    "English Cocker Spaniel dog",
+    "American Cocker Spaniel dog",
+    "Cocker dog"
+   ]
+  },
+  {
+   "answer": "Pomeranian",
+   "tier": 4,
+   "aliases": [
+    "Pom",
+    "Pomeranian Spitz",
+    "Zwergspitz",
+    "Dwarf Spitz",
+    "Toy German Spitz",
+    "Pomeranian dog",
+    "Pomeranian Spitz dog",
+    "Zwergspitz dog",
+    "Dwarf Spitz dog",
+    "Toy German Spitz dog",
+    "Pom Pom",
+    "Toy Pom"
+   ]
+  },
+  {
+   "answer": "Shih Tzu",
+   "tier": 4,
+   "aliases": [
+    "Shitzu",
+    "Shitsu",
+    "Shitzhu",
+    "Imperial Shih Tzu",
+    "Shih Tzu dog",
+    "Shitzu dog",
+    "Shitsu dog",
+    "Shitzhu dog",
+    "Imperial Shih Tzu dog",
+    "Shih tzu cross",
+    "Shih tzu x",
+    "Shih tzu mix"
+   ]
+  },
+  {
+   "answer": "French Bulldog",
+   "tier": 4,
+   "aliases": [
+    "Frenchie",
+    "Bouledogue Français",
+    "Frenchy",
+    "Frenchie dog",
+    "Frenchy dog"
+   ]
+  },
+  {
+   "answer": "Dobermann",
+   "tier": 4,
+   "aliases": [
+    "Doberman",
+    "Doberman Pinscher",
+    "Dobie",
+    "Dobe",
+    "Dobermann Pinscher",
+    "Doberman dog",
+    "Dobermann dog",
+    "Doberman Pinscher dog",
+    "Dobie dog",
+    "Dobe dog",
+    "Dobermann Pinscher dog"
+   ]
+  },
+  {
+   "answer": "Pembroke Welsh Corgi",
+   "tier": 4,
+   "aliases": [
+    "Corgi",
+    "Welsh Corgi",
+    "Pembroke Corgi",
+    "Pembroke",
+    "Pembroke Welsh Corgi dog",
+    "Corgi dog",
+    "Welsh Corgi dog",
+    "Pembroke Corgi dog",
+    "Pembroke dog",
+    "Queen's corgi"
+   ]
+  },
+  {
+   "answer": "Cockapoo",
+   "tier": 4,
+   "aliases": [
+    "Cockerpoo",
+    "Spoodle",
+    "Cocker Poodle",
+    "Cockadoodle",
+    "Cockapoo dog",
+    "Cockerpoo dog",
+    "Spoodle dog",
+    "Cocker Poodle dog",
+    "Cockadoodle dog"
+   ]
+  },
+  {
+   "answer": "Saint Bernard",
+   "tier": 4,
+   "aliases": [
+    "St Bernard",
+    "St. Bernard dog",
+    "Bernhardiner",
+    "Bernhardiner dog"
+   ]
+  },
+  {
+   "answer": "Rough Collie",
+   "tier": 4,
+   "aliases": [
+    "Collie",
+    "Scottish Collie",
+    "Long-haired Collie",
+    "Lassie Collie",
+    "Rough Collie dog",
+    "Collie dog",
+    "Scottish Collie dog",
+    "Long-haired Collie dog",
+    "Lassie Collie dog",
+    "Colie"
+   ]
+  },
+  {
+   "answer": "American Pit Bull Terrier",
+   "tier": 4,
+   "aliases": [
+    "Pit Bull",
+    "Pittie",
+    "Pitty",
+    "Pit",
+    "American Pit Bull",
+    "Pit Bull Terrier",
+    "Pitbull dog",
+    "American Pit Bull Terrier dog",
+    "Pittie dog",
+    "Pitty dog",
+    "American Pit Bull dog",
+    "Pit Bull Terrier dog"
+   ]
+  },
+  {
+   "answer": "Schnauzer",
+   "tier": 4,
+   "aliases": [
+    "Miniature Schnauzer",
+    "Giant Schnauzer",
+    "Standard Schnauzer",
+    "Mini Schnauzer",
+    "Riesenschnauzer",
+    "Zwergschnauzer",
+    "Mittelschnauzer",
+    "Schnauzer dog",
+    "Miniature Schnauzer dog",
+    "Giant Schnauzer dog",
+    "Standard Schnauzer dog",
+    "Mini Schnauzer dog",
+    "Riesenschnauzer dog",
+    "Zwergschnauzer dog",
+    "Mittelschnauzer dog",
+    "Snauzer",
+    "Shnauzer",
+    "Schnauser"
+   ]
+  },
+  {
+   "answer": "Maltese",
+   "tier": 4,
+   "aliases": [
+    "Maltese dog",
+    "Maltese terrier",
+    "Maltese cross",
+    "Maltese x",
+    "Maltese mix"
+   ]
+  },
+  {
+   "answer": "Whippet",
+   "tier": 4,
+   "aliases": [
+    "Snap dog",
+    "Poor man's racehorse",
+    "Whippet dog",
+    "Poor man's racehorse dog"
+   ]
+  },
+  {
+   "answer": "Chow Chow",
+   "tier": 4,
+   "aliases": [
+    "Chow",
+    "Chinese Chow",
+    "Songshi Quan",
+    "Chow Chow dog",
+    "Chow dog",
+    "Chinese Chow dog",
+    "Songshi Quan dog"
+   ]
+  },
+  {
+   "answer": "Akita",
+   "tier": 4,
+   "aliases": [
+    "Akita Inu",
+    "American Akita",
+    "Japanese Akita",
+    "Great Japanese Dog",
+    "Akita Ken",
+    "Akita dog",
+    "Akita Inu dog",
+    "American Akita dog",
+    "Japanese Akita dog",
+    "Akita Ken dog"
+   ]
+  },
+  {
+   "answer": "Basset Hound",
+   "tier": 4,
+   "aliases": [
+    "Basset",
+    "Basset Hund",
+    "Basset Hound dog",
+    "Basset dog",
+    "Basset Hund dog"
+   ]
+  },
+  {
+   "answer": "Bloodhound",
+   "tier": 4,
+   "aliases": [
+    "St Hubert Hound",
+    "Chien de Saint-Hubert",
+    "Bloodhound dog",
+    "St Hubert Hound dog",
+    "Chien de Saint-Hubert dog"
+   ]
+  },
+  {
+   "answer": "English Springer Spaniel",
+   "tier": 4,
+   "aliases": [
+    "Springer Spaniel",
+    "Springer",
+    "English Springer Spaniel dog",
+    "Springer Spaniel dog",
+    "Springer dog"
+   ]
+  },
+  {
+   "answer": "Bichon Frise",
+   "tier": 4,
+   "aliases": [
+    "Bichon",
+    "Bichon Frise dog",
+    "Bichon dog"
+   ]
+  },
+  {
+   "answer": "Shar Pei",
+   "tier": 4,
+   "aliases": [
+    "Chinese Shar-Pei",
+    "Chinese Fighting Dog",
+    "Shar Pei dog",
+    "Chinese Shar-Pei dog"
+   ]
+  },
+  {
+   "answer": "Basenji",
+   "tier": 4,
+   "aliases": [
+    "Congo Dog",
+    "Congo Terrier",
+    "Barkless dog",
+    "Basenji dog",
+    "Congo Terrier dog"
+   ]
+  },
+  {
+   "answer": "Cavalier King Charles Spaniel",
+   "tier": 4,
+   "aliases": [
+    "Cavalier",
+    "Cav",
+    "King Charles Cavalier",
+    "Cavalier King Charles",
+    "CKCS",
+    "Cavalier King Charles Spaniel dog",
+    "Cavalier dog",
+    "King Charles Cavalier dog",
+    "Cavalier King Charles dog",
+    "CKCS dog",
+    "King Charles",
+    "Cavvy"
+   ]
+  },
+  {
+   "answer": "Weimaraner",
+   "tier": 4,
+   "aliases": [
+    "Weim",
+    "Grey Ghost",
+    "Weimaraner Vorstehhund",
+    "Weimeraner",
+    "Long-haired Weimaraner",
+    "Weimaraner dog",
+    "Weim dog",
+    "Grey Ghost dog",
+    "Weimaraner Vorstehhund dog",
+    "Weimeraner dog",
+    "Long-haired Weimaraner dog"
+   ]
+  },
+  {
+   "answer": "Vizsla",
+   "tier": 4,
+   "aliases": [
+    "Hungarian Vizsla",
+    "Magyar Vizsla",
+    "Hungarian Pointer",
+    "Vizla",
+    "Vizsla dog",
+    "Hungarian Vizsla dog",
+    "Magyar Vizsla dog",
+    "Hungarian Pointer dog",
+    "Vizla dog"
+   ]
+  },
+  {
+   "answer": "Samoyed",
+   "tier": 4,
+   "aliases": [
+    "Samoyed dog",
+    "Sammy",
+    "Sammie"
+   ]
+  },
+  {
+   "answer": "Alaskan Malamute",
+   "tier": 4,
+   "aliases": [
+    "Malamute",
+    "Alaskan Malamute dog",
+    "Malamute dog"
+   ]
+  },
+  {
+   "answer": "Bernese Mountain Dog",
+   "tier": 4,
+   "aliases": [
+    "Bernese",
+    "Berner",
+    "Berner Sennenhund",
+    "Bernese Mountain",
+    "Berner Sennen",
+    "Bernese dog",
+    "Berner dog",
+    "Berner Sennenhund dog",
+    "Berner Sennen dog"
+   ]
+  },
+  {
+   "answer": "Newfoundland",
+   "tier": 4,
+   "aliases": [
+    "Newfie",
+    "Newfoundland dog",
+    "Newf",
+    "Newfie dog",
+    "Newf dog"
+   ]
+  },
+  {
+   "answer": "Irish Wolfhound",
+   "tier": 4,
+   "aliases": [
+    "Wolfhound",
+    "Cú Faoil",
+    "Irish Wolf Dog",
+    "Irish Wolfhound dog",
+    "Wolfhound dog",
+    "Cú Faoil dog",
+    "Wolfhound cross",
+    "Wolfhound x",
+    "Wolfhound mix"
+   ]
+  },
+  {
+   "answer": "Afghan Hound",
+   "tier": 4,
+   "aliases": [
+    "Afghan",
+    "Tazi",
+    "Baluchi Hound",
+    "Bakhmull",
+    "Kuchi Hound",
+    "Afghan Hound dog",
+    "Afghan dog",
+    "Tazi dog",
+    "Baluchi Hound dog",
+    "Bakhmull dog",
+    "Kuchi Hound dog"
+   ]
+  },
+  {
+   "answer": "Lhasa Apso",
+   "tier": 4,
+   "aliases": [
+    "Lhasa",
+    "Apso",
+    "Lhasa Apso dog",
+    "Lhasa dog",
+    "Apso dog"
+   ]
+  },
+  {
+   "answer": "Pekingese",
+   "tier": 4,
+   "aliases": [
+    "Peke",
+    "Pekinese",
+    "Lion dog of Peking",
+    "Pekingese dog",
+    "Peke dog",
+    "Pekinese dog"
+   ]
+  },
+  {
+   "answer": "Papillon",
+   "tier": 4,
+   "aliases": [
+    "Papillon dog"
+   ]
+  },
+  {
+   "answer": "West Highland White Terrier",
+   "tier": 4,
+   "aliases": [
+    "Westie",
+    "West Highland Terrier",
+    "West Highland",
+    "Westy",
+    "Poltalloch Terrier",
+    "Roseneath Terrier",
+    "West Highland White Terrier dog",
+    "Westie dog",
+    "West Highland Terrier dog",
+    "West Highland dog",
+    "Westy dog",
+    "Poltalloch Terrier dog",
+    "Roseneath Terrier dog"
+   ]
+  },
+  {
+   "answer": "Scottish Terrier",
+   "tier": 4,
+   "aliases": [
+    "Scottie",
+    "Scotty",
+    "Aberdeen Terrier",
+    "Scottish Terrier dog",
+    "Scottie dog",
+    "Scotty dog",
+    "Aberdeen Terrier dog"
+   ]
+  },
+  {
+   "answer": "Bull Terrier",
+   "tier": 4,
+   "aliases": [
+    "English Bull Terrier",
+    "Bull Terrier dog",
+    "English Bull Terrier dog",
+    "Bull terrier cross",
+    "Bull terrier x",
+    "Bull terrier mix"
+   ]
+  },
+  {
+   "answer": "Airedale Terrier",
+   "tier": 4,
+   "aliases": [
+    "Airedale",
+    "Airedale Terrier dog",
+    "Airedale dog"
+   ]
+  },
+  {
+   "answer": "Border Terrier",
+   "tier": 4,
+   "aliases": [
+    "Border Terrier dog"
+   ]
+  },
+  {
+   "answer": "Old English Sheepdog",
+   "tier": 4,
+   "aliases": [
+    "Bobtail",
+    "Bobtail dog",
+    "Dulux dog"
+   ]
+  },
+  {
+   "answer": "Shetland Sheepdog",
+   "tier": 4,
+   "aliases": [
+    "Sheltie",
+    "Shetland Collie",
+    "Miniature Collie",
+    "Sheltie dog",
+    "Shetland Collie dog",
+    "Miniature Collie dog"
+   ]
+  },
+  {
+   "answer": "Australian Shepherd",
+   "tier": 4,
+   "aliases": [
+    "Aussie",
+    "Aussie Shepherd",
+    "Australian Shepard",
+    "Australian Shepherd dog",
+    "Aussie dog",
+    "Aussie Shepherd dog",
+    "Australian Shepard dog"
+   ]
+  },
+  {
+   "answer": "Mastiff",
+   "tier": 4,
+   "aliases": [
+    "English Mastiff",
+    "Mastiff dog",
+    "English Mastiff dog",
+    "Mastiff cross",
+    "Mastiff x",
+    "Mastiff mix"
+   ]
+  },
+  {
+   "answer": "Bullmastiff",
+   "tier": 4,
+   "aliases": [
+    "Bullmastiff dog"
+   ]
+  },
+  {
+   "answer": "Cane Corso",
+   "tier": 4,
+   "aliases": [
+    "Italian Mastiff",
+    "Corso",
+    "Cane Corso Italiano",
+    "Cane Corso dog",
+    "Italian Mastiff dog",
+    "Corso dog",
+    "Cane Corso Italiano dog"
+   ]
+  },
+  {
+   "answer": "Rhodesian Ridgeback",
+   "tier": 4,
+   "aliases": [
+    "Ridgeback",
+    "African Lion Hound",
+    "African Lion Dog",
+    "Rhodesian Ridgeback dog",
+    "Ridgeback dog",
+    "African Lion Hound dog",
+    "Ridgie",
+    "Rhodesian"
+   ]
+  },
+  {
+   "answer": "Boston Terrier",
+   "tier": 4,
+   "aliases": [
+    "Boston Terrier dog"
+   ]
+  },
+  {
+   "answer": "Miniature Pinscher",
+   "tier": 4,
+   "aliases": [
+    "Min Pin",
+    "Zwergpinscher",
+    "Mini Pinscher",
+    "Miniature Pinscher dog",
+    "Min Pin dog",
+    "Zwergpinscher dog",
+    "Mini Pinscher dog"
+   ]
+  },
+  {
+   "answer": "Havanese",
+   "tier": 4,
+   "aliases": [
+    "Bichon Havanais",
+    "Havana Silk Dog",
+    "Havanese dog",
+    "Bichon Havanais dog"
+   ]
+  },
+  {
+   "answer": "Dogue de Bordeaux",
+   "tier": 4,
+   "aliases": [
+    "French Mastiff",
+    "French Mastiff dog",
+    "Dogue",
+    "Bordeaux"
+   ]
+  },
+  {
+   "answer": "Great Pyrenees",
+   "tier": 4,
+   "aliases": [
+    "Pyrenean Mountain Dog",
+    "Pyrenean",
+    "Pyr",
+    "Chien de Montagne des Pyrénées",
+    "Patou",
+    "Great Pyrenees dog",
+    "Pyrenean dog",
+    "Chien de Montagne des Pyrénées dog",
+    "Patou dog"
+   ]
+  },
+  {
+   "answer": "Pointer",
+   "tier": 4,
+   "aliases": [
+    "English Pointer",
+    "Pointer dog",
+    "English Pointer dog"
+   ]
+  },
+  {
+   "answer": "Irish Setter",
+   "tier": 4,
+   "aliases": [
+    "Red Setter",
+    "Irish Red Setter",
+    "Irish Setter dog",
+    "Red Setter dog",
+    "Irish Red Setter dog"
+   ]
+  },
+  {
+   "answer": "English Setter",
+   "tier": 4,
+   "aliases": [
+    "English Setter dog"
+   ]
+  },
+  {
+   "answer": "Saluki",
+   "tier": 4,
+   "aliases": [
+    "Persian Greyhound",
+    "Arabian Greyhound",
+    "Gazelle Hound",
+    "Royal Dog of Egypt",
+    "Saluki dog",
+    "Persian Greyhound dog",
+    "Arabian Greyhound dog",
+    "Gazelle Hound dog"
+   ]
+  },
+  {
+   "answer": "Borzoi",
+   "tier": 4,
+   "aliases": [
+    "Russian Wolfhound",
+    "Russian Hunting Sighthound",
+    "Barzoi",
+    "Borzoi dog",
+    "Russian Wolfhound dog",
+    "Russian Hunting Sighthound dog",
+    "Barzoi dog"
+   ]
+  },
+  {
+   "answer": "Italian Greyhound",
+   "tier": 4,
+   "aliases": [
+    "Iggy",
+    "Piccolo Levriero Italiano",
+    "Italian Greyhound dog",
+    "Iggy dog",
+    "Piccolo Levriero Italiano dog"
+   ]
+  },
+  {
+   "answer": "Leonberger",
+   "tier": 4,
+   "aliases": [
+    "Leonberger dog"
+   ]
+  },
+  {
+   "answer": "Keeshond",
+   "tier": 4,
+   "aliases": [
+    "Wolfspitz",
+    "Dutch Barge Dog",
+    "Keeshond dog",
+    "Wolfspitz dog"
+   ]
+  },
+  {
+   "answer": "Goldendoodle",
+   "tier": 4,
+   "aliases": [
+    "Groodle",
+    "Goldenpoo",
+    "Golden Poodle",
+    "Goldendoodle dog",
+    "Groodle dog",
+    "Goldenpoo dog",
+    "Golden Poodle dog"
+   ]
+  },
+  {
+   "answer": "Puggle",
+   "tier": 4,
+   "aliases": [
+    "Pug Beagle",
+    "Puggle dog",
+    "Pug Beagle dog"
+   ]
+  },
+  {
+   "answer": "Maltipoo",
+   "tier": 4,
+   "aliases": [
+    "Moodle",
+    "Maltepoo",
+    "Maltapoo",
+    "Maltese Poodle",
+    "Maltipoo dog",
+    "Moodle dog",
+    "Maltepoo dog",
+    "Maltapoo dog",
+    "Maltese Poodle dog"
+   ]
+  },
+  {
+   "answer": "Australian Cattle Dog",
+   "tier": 4,
+   "aliases": [
+    "Blue Heeler",
+    "Heeler",
+    "Red Heeler",
+    "Queensland Heeler",
+    "Cattle dog",
+    "Queensland Blue Heeler",
+    "Blue heeler dog",
+    "Heeler dog",
+    "Red Heeler dog",
+    "Queensland Heeler dog",
+    "Queensland Blue Heeler dog",
+    "Bluey",
+    "Cattle dog cross",
+    "Cattle dog x",
+    "Cattle dog mix",
+    "Blue heeler cross",
+    "Blue heeler x",
+    "Blue heeler mix",
+    "Red heeler cross",
+    "Red heeler x",
+    "Red heeler mix",
+    "Heeler cross",
+    "Heeler x",
+    "Heeler mix"
+   ]
+  },
+  {
+   "answer": "Belgian Malinois",
+   "tier": 4,
+   "aliases": [
+    "Malinois",
+    "Mal",
+    "Belgian Shepherd Malinois",
+    "Mechelaar",
+    "Belgian Malinois dog",
+    "Malinois dog",
+    "Belgian Shepherd Malinois dog",
+    "Mechelaar dog"
+   ]
+  },
+  {
+   "answer": "German Shorthaired Pointer",
+   "tier": 4,
+   "aliases": [
+    "GSP",
+    "Deutsch Kurzhaar",
+    "Kurzhaar",
+    "German Shorthaired Pointer dog",
+    "Deutsch Kurzhaar dog",
+    "Kurzhaar dog"
+   ]
+  },
+  {
+   "answer": "Bearded Collie",
+   "tier": 4,
+   "aliases": [
+    "Bearded Collie dog"
+   ]
+  },
+  {
+   "answer": "Komondor",
+   "tier": 4,
+   "aliases": [
+    "Hungarian Sheepdog",
+    "Mop dog",
+    "Komondor dog"
+   ]
+  },
+  {
+   "answer": "Xoloitzcuintli",
+   "tier": 4,
+   "aliases": [
+    "Xolo",
+    "Mexican Hairless",
+    "Xoloitzcuintle",
+    "Mexican Hairless Dog",
+    "Xolos",
+    "Xoloitzquintle",
+    "Xoloitzcuintle dog",
+    "Xoloitzcuintli dog",
+    "Xolo dog",
+    "Xolos dog",
+    "Xoloitzquintle dog"
+   ]
+  },
+  {
+   "answer": "Chinese Crested",
+   "tier": 4,
+   "aliases": [
+    "Chinese Crested Dog"
+   ]
+  },
+  {
+   "answer": "Cairn Terrier",
+   "tier": 4,
+   "aliases": [
+    "Cairn Terrier dog"
+   ]
+  },
+  {
+   "answer": "Fox Terrier",
+   "tier": 4,
+   "aliases": [
+    "Wire Fox Terrier",
+    "Smooth Fox Terrier",
+    "Wire-haired Fox Terrier",
+    "Wire Fox",
+    "Smooth Fox",
+    "Fox Terrier dog",
+    "Wire Fox Terrier dog",
+    "Smooth Fox Terrier dog",
+    "Wire-haired Fox Terrier dog",
+    "Wire Fox dog",
+    "Smooth Fox dog",
+    "Foxie",
+    "Foxy",
+    "Foxies",
+    "Foxie cross",
+    "Foxie x",
+    "Foxie mix",
+    "Fox terrier cross",
+    "Fox terrier x",
+    "Fox terrier mix"
+   ]
+  },
+  {
+   "answer": "American Staffordshire Terrier",
+   "tier": 4,
+   "aliases": [
+    "AmStaff",
+    "Staffordshire Terrier",
+    "American Staffordshire Terrier dog",
+    "AmStaff dog",
+    "Staffordshire Terrier dog"
+   ]
+  },
+  {
+   "answer": "Patterdale Terrier",
+   "tier": 4,
+   "aliases": [
+    "Patterdale",
+    "Black Fell Terrier",
+    "Patterdale Terrier dog",
+    "Patterdale dog",
+    "Black Fell Terrier dog"
+   ]
+  },
+  {
+   "answer": "Lurcher",
+   "tier": 4,
+   "aliases": [
+    "Lurcher dog"
+   ]
+  },
+  {
+   "answer": "American Bulldog",
+   "tier": 4
+  },
+  {
+   "answer": "American Bully",
+   "tier": 4,
+   "aliases": [
+    "XL Bully",
+    "Bully XL",
+    "Bully",
+    "Pocket Bully",
+    "Bully dog",
+    "American Bully dog",
+    "XL Bully dog",
+    "Bully XL dog",
+    "Pocket Bully dog"
+   ]
+  },
+  {
+   "answer": "Belgian Shepherd",
+   "tier": 4,
+   "aliases": [
+    "Belgian Shepherd Dog",
+    "Chien de Berger Belge",
+    "Belgian Sheepdog",
+    "Chien de Berger Belge dog"
+   ]
+  },
+  {
+   "answer": "Yorkipoo",
+   "tier": 4,
+   "aliases": [
+    "Yorkiepoo",
+    "Yorkapoo",
+    "Yorkipoo dog",
+    "Yorkiepoo dog",
+    "Yorkapoo dog"
+   ]
+  },
+  {
+   "answer": "Shih-poo",
+   "tier": 4,
+   "aliases": [
+    "Shoodle",
+    "Shih-poo dog",
+    "Shoodle dog"
+   ]
+  },
+  {
+   "answer": "Aussiedoodle",
+   "tier": 4,
+   "aliases": [
+    "Aussiepoo",
+    "Aussiedoodle dog",
+    "Aussiepoo dog"
+   ]
+  },
+  {
+   "answer": "Chiweenie",
+   "tier": 4,
+   "aliases": [
+    "Chiweenie dog"
+   ]
+  },
+  {
+   "answer": "Pomchi",
+   "tier": 4,
+   "aliases": [
+    "Pomchi dog"
+   ]
+  },
+  {
+   "answer": "Zuchon",
+   "tier": 4,
+   "aliases": [
+    "Shichon",
+    "Teddy Bear Dog",
+    "Teddy Bear",
+    "Zuchon dog",
+    "Shichon dog"
+   ]
+  },
+  {
+   "answer": "Puli",
+   "tier": 5,
+   "aliases": [
+    "Pulik",
+    "Puli dog",
+    "Pulik dog"
+   ]
+  },
+  {
+   "answer": "Bedlington Terrier",
+   "tier": 5,
+   "aliases": [
+    "Bedlington Terrier dog",
+    "Bedlington"
+   ]
+  },
+  {
+   "answer": "Dandie Dinmont Terrier",
+   "tier": 5,
+   "aliases": [
+    "Dandie Dinmont Terrier dog",
+    "Dandie Dinmont",
+    "Dandie"
+   ]
+  },
+  {
+   "answer": "Sealyham Terrier",
+   "tier": 5,
+   "aliases": [
+    "Sealyham Terrier dog",
+    "Sealyham"
+   ]
+  },
+  {
+   "answer": "Lakeland Terrier",
+   "tier": 5,
+   "aliases": [
+    "Lakeland Terrier dog",
+    "Lakeland"
+   ]
+  },
+  {
+   "answer": "Welsh Terrier",
+   "tier": 5,
+   "aliases": [
+    "Welsh Terrier dog"
+   ]
+  },
+  {
+   "answer": "Kerry Blue Terrier",
+   "tier": 5,
+   "aliases": [
+    "Kerry Blue",
+    "Irish Blue Terrier",
+    "Kerry Blue Terrier dog",
+    "Kerry Blue dog",
+    "Irish Blue Terrier dog"
+   ]
+  },
+  {
+   "answer": "Soft-coated Wheaten Terrier",
+   "tier": 5,
+   "aliases": [
+    "Wheaten Terrier",
+    "Wheaten",
+    "Irish Soft-coated Wheaten Terrier",
+    "Wheatie",
+    "Soft-coated Wheaten Terrier dog",
+    "Wheaten Terrier dog",
+    "Wheaten dog",
+    "Irish Soft-coated Wheaten Terrier dog",
+    "Wheatie dog"
+   ]
+  },
+  {
+   "answer": "Norfolk Terrier",
+   "tier": 5,
+   "aliases": [
+    "Norfolk Terrier dog",
+    "Norfolk"
+   ]
+  },
+  {
+   "answer": "Norwich Terrier",
+   "tier": 5,
+   "aliases": [
+    "Norwich Terrier dog",
+    "Norwich"
+   ]
+  },
+  {
+   "answer": "Skye Terrier",
+   "tier": 5,
+   "aliases": [
+    "Skye Terrier dog"
+   ]
+  },
+  {
+   "answer": "Manchester Terrier",
+   "tier": 5,
+   "aliases": [
+    "Toy Manchester Terrier",
+    "English Black and Tan",
+    "Manchester Terrier dog",
+    "Toy Manchester Terrier dog",
+    "English Black and Tan dog"
+   ]
+  },
+  {
+   "answer": "Parson Russell Terrier",
+   "tier": 5,
+   "aliases": [
+    "Parson Russell Terrier dog",
+    "Parson Russell",
+    "Parson Jack Russell"
+   ]
+  },
+  {
+   "answer": "Rat Terrier",
+   "tier": 5,
+   "aliases": [
+    "Rat Terrier dog"
+   ]
+  },
+  {
+   "answer": "Affenpinscher",
+   "tier": 5,
+   "aliases": [
+    "Affenpinscher dog"
+   ]
+  },
+  {
+   "answer": "Brussels Griffon",
+   "tier": 5,
+   "aliases": [
+    "Griffon Bruxellois",
+    "Griffon",
+    "Belgian Griffon",
+    "Griffon Belge",
+    "Petit Brabançon",
+    "Brabançon",
+    "Brussels Griffon dog",
+    "Griffon Bruxellois dog",
+    "Griffon dog",
+    "Belgian Griffon dog",
+    "Griffon Belge dog",
+    "Petit Brabançon dog",
+    "Brabançon dog"
+   ]
+  },
+  {
+   "answer": "Japanese Chin",
+   "tier": 5,
+   "aliases": [
+    "Chin",
+    "Japanese Spaniel",
+    "Japanese Chin dog",
+    "Chin dog",
+    "Japanese Spaniel dog"
+   ]
+  },
+  {
+   "answer": "Tibetan Spaniel",
+   "tier": 5,
+   "aliases": [
+    "Tibetan Spaniel dog"
+   ]
+  },
+  {
+   "answer": "Tibetan Terrier",
+   "tier": 5,
+   "aliases": [
+    "Tibetan Terrier dog"
+   ]
+  },
+  {
+   "answer": "Tibetan Mastiff",
+   "tier": 5,
+   "aliases": [
+    "Do Khyi",
+    "Tibetan Mastif",
+    "Tibetan Mastiff dog",
+    "Do Khyi dog",
+    "Tibetan Mastif dog"
+   ]
+  },
+  {
+   "answer": "Anatolian Shepherd",
+   "tier": 5,
+   "aliases": [
+    "Anatolian Shepherd Dog",
+    "Coban Kopegi",
+    "Coban Kopegi dog"
+   ]
+  },
+  {
+   "answer": "Kangal",
+   "tier": 5,
+   "aliases": [
+    "Kangal Shepherd",
+    "Kangal Shepherd Dog",
+    "Kangal Dog",
+    "Turkish Kangal",
+    "Turkish Kangal dog"
+   ]
+  },
+  {
+   "answer": "Caucasian Shepherd",
+   "tier": 5,
+   "aliases": [
+    "Caucasian Ovcharka",
+    "Caucasian Shepherd Dog",
+    "Kavkazskaya Ovcharka",
+    "Caucasian Ovcharka dog",
+    "Kavkazskaya Ovcharka dog"
+   ]
+  },
+  {
+   "answer": "Neapolitan Mastiff",
+   "tier": 5,
+   "aliases": [
+    "Mastino Napoletano",
+    "Mastino",
+    "Neo",
+    "Neapolitan Mastiff dog",
+    "Mastino Napoletano dog",
+    "Mastino dog"
+   ]
+  },
+  {
+   "answer": "Presa Canario",
+   "tier": 5,
+   "aliases": [
+    "Dogo Canario",
+    "Canary Mastiff",
+    "Perro de Presa Canario",
+    "Canario",
+    "Presa",
+    "Presa Canario dog",
+    "Canary Mastiff dog",
+    "Perro de Presa Canario dog",
+    "Canario dog",
+    "Presa dog"
+   ]
+  },
+  {
+   "answer": "Boerboel",
+   "tier": 5,
+   "aliases": [
+    "Boerboel dog"
+   ]
+  },
+  {
+   "answer": "Fila Brasileiro",
+   "tier": 5,
+   "aliases": [
+    "Brazilian Mastiff",
+    "Fila",
+    "Fila Brasileiro dog",
+    "Brazilian Mastiff dog",
+    "Fila dog"
+   ]
+  },
+  {
+   "answer": "Tosa",
+   "tier": 5,
+   "aliases": [
+    "Tosa Inu",
+    "Tosa Ken",
+    "Japanese Mastiff",
+    "Tosa dog",
+    "Tosa Inu dog",
+    "Tosa Ken dog",
+    "Japanese Mastiff dog",
+    "Japanese Tosa"
+   ]
+  },
+  {
+   "answer": "Dogo Argentino",
+   "tier": 5,
+   "aliases": [
+    "Dogo",
+    "Argentine Mastiff",
+    "Argentinian Mastiff",
+    "Argentine Mastiff dog",
+    "Argentinian Mastiff dog"
+   ]
+  },
+  {
+   "answer": "Bouvier des Flandres",
+   "tier": 5,
+   "aliases": [
+    "Bouvier",
+    "Bouvier des Flandres dog",
+    "Bouvier dog"
+   ]
+  },
+  {
+   "answer": "Briard",
+   "tier": 5,
+   "aliases": [
+    "Briard dog"
+   ]
+  },
+  {
+   "answer": "Beauceron",
+   "tier": 5,
+   "aliases": [
+    "Beauceron dog"
+   ]
+  },
+  {
+   "answer": "Portuguese Water Dog",
+   "tier": 5,
+   "aliases": [
+    "Cão de Água",
+    "Portie",
+    "Cão de Água dog",
+    "Portie dog"
+   ]
+  },
+  {
+   "answer": "Spanish Water Dog",
+   "tier": 5,
+   "aliases": [
+    "Perro de Agua Español",
+    "Perro de Agua",
+    "Perro de Agua Español dog",
+    "Perro de Agua dog"
+   ]
+  },
+  {
+   "answer": "Lagotto Romagnolo",
+   "tier": 5,
+   "aliases": [
+    "Lagotto",
+    "Romagna Water Dog",
+    "Truffle dog",
+    "Lagotto Romagnolo dog",
+    "Lagotto dog"
+   ]
+  },
+  {
+   "answer": "Flat-coated Retriever",
+   "tier": 5,
+   "aliases": [
+    "Flat-coated Retriever dog",
+    "Flat coat",
+    "Flattie"
+   ]
+  },
+  {
+   "answer": "Chesapeake Bay Retriever",
+   "tier": 5,
+   "aliases": [
+    "Chesapeake Bay Retriever dog"
+   ]
+  },
+  {
+   "answer": "Nova Scotia Duck Tolling Retriever",
+   "tier": 5,
+   "aliases": [
+    "Toller",
+    "Duck Tolling Retriever",
+    "Duck Toller",
+    "Nova Scotia Retriever",
+    "Tolling Retriever",
+    "Nova Scotia Duck Tolling Retriever dog",
+    "Toller dog",
+    "Duck Tolling Retriever dog",
+    "Duck Toller dog",
+    "Nova Scotia Retriever dog",
+    "Tolling Retriever dog"
+   ]
+  },
+  {
+   "answer": "Curly-coated Retriever",
+   "tier": 5,
+   "aliases": [
+    "Curly-coated Retriever dog"
+   ]
+  },
+  {
+   "answer": "Clumber Spaniel",
+   "tier": 5,
+   "aliases": [
+    "Clumber Spaniel dog",
+    "Clumber"
+   ]
+  },
+  {
+   "answer": "Sussex Spaniel",
+   "tier": 5,
+   "aliases": [
+    "Sussex Spaniel dog"
+   ]
+  },
+  {
+   "answer": "Field Spaniel",
+   "tier": 5,
+   "aliases": [
+    "Field Spaniel dog"
+   ]
+  },
+  {
+   "answer": "Welsh Springer Spaniel",
+   "tier": 5,
+   "aliases": [
+    "Welsh Springer Spaniel dog",
+    "Welsh Springer"
+   ]
+  },
+  {
+   "answer": "Brittany",
+   "tier": 5,
+   "aliases": [
+    "Brittany Spaniel",
+    "Épagneul Breton",
+    "Breton Spaniel",
+    "American Brittany",
+    "Brittany dog",
+    "Brittany Spaniel dog",
+    "Épagneul Breton dog",
+    "Breton Spaniel dog",
+    "American Brittany dog"
+   ]
+  },
+  {
+   "answer": "German Wirehaired Pointer",
+   "tier": 5,
+   "aliases": [
+    "Deutsch Drahthaar",
+    "Drahthaar",
+    "GWP",
+    "German Wirehaired Pointer dog",
+    "Deutsch Drahthaar dog",
+    "Drahthaar dog"
+   ]
+  },
+  {
+   "answer": "Spinone Italiano",
+   "tier": 5,
+   "aliases": [
+    "Spinone",
+    "Italian Spinone",
+    "Italian Griffon",
+    "Spinoni",
+    "Spinone Italiano dog",
+    "Spinone dog",
+    "Italian Spinone dog",
+    "Italian Griffon dog",
+    "Spinoni dog"
+   ]
+  },
+  {
+   "answer": "Bracco Italiano",
+   "tier": 5,
+   "aliases": [
+    "Bracco",
+    "Italian Pointer",
+    "Italian Pointing Dog",
+    "Bracco Italiano dog",
+    "Bracco dog",
+    "Italian Pointer dog"
+   ]
+  },
+  {
+   "answer": "Pharaoh Hound",
+   "tier": 5,
+   "aliases": [
+    "Kelb tal-Fenek",
+    "Pharaoh Hound dog",
+    "Kelb tal-Fenek dog"
+   ]
+  },
+  {
+   "answer": "Ibizan Hound",
+   "tier": 5,
+   "aliases": [
+    "Podenco Ibicenco",
+    "Podenco",
+    "Ca Eivissenc",
+    "Ibizan Hound dog",
+    "Podenco Ibicenco dog",
+    "Podenco dog",
+    "Ca Eivissenc dog"
+   ]
+  },
+  {
+   "answer": "Scottish Deerhound",
+   "tier": 5,
+   "aliases": [
+    "Deerhound",
+    "Scotch Deerhound",
+    "Scottish Deerhound dog",
+    "Deerhound dog",
+    "Scotch Deerhound dog"
+   ]
+  },
+  {
+   "answer": "Otterhound",
+   "tier": 5,
+   "aliases": [
+    "Otterhound dog"
+   ]
+  },
+  {
+   "answer": "Harrier",
+   "tier": 5,
+   "aliases": [
+    "Harrier dog"
+   ]
+  },
+  {
+   "answer": "Foxhound",
+   "tier": 5,
+   "aliases": [
+    "English Foxhound",
+    "American Foxhound",
+    "Virginia Hound",
+    "Foxhound dog",
+    "English Foxhound dog",
+    "American Foxhound dog",
+    "Virginia Hound dog"
+   ]
+  },
+  {
+   "answer": "Coonhound",
+   "tier": 5,
+   "aliases": [
+    "Black and Tan Coonhound",
+    "Black and Tan",
+    "Black and Tan Hound",
+    "Coon dog",
+    "Coonhound dog",
+    "Black and Tan Coonhound dog",
+    "Black and Tan dog",
+    "Black and Tan Hound dog"
+   ]
+  },
+  {
+   "answer": "Petit Basset Griffon Vendéen",
+   "tier": 5,
+   "aliases": [
+    "PBGV",
+    "Petit Basset",
+    "Petit Basset Griffon",
+    "Petit Basset Griffon Vendéen dog",
+    "PBGV dog",
+    "Petit Basset dog",
+    "Petit Basset Griffon dog"
+   ]
+  },
+  {
+   "answer": "Norwegian Elkhound",
+   "tier": 5,
+   "aliases": [
+    "Elkhound",
+    "Norsk Elghund",
+    "Grey Elkhound",
+    "Norwegian Elkhound dog",
+    "Elkhound dog",
+    "Norsk Elghund dog",
+    "Grey Elkhound dog"
+   ]
+  },
+  {
+   "answer": "Finnish Spitz",
+   "tier": 5,
+   "aliases": [
+    "Finnish Spitz dog"
+   ]
+  },
+  {
+   "answer": "Swedish Vallhund",
+   "tier": 5,
+   "aliases": [
+    "Vallhund",
+    "Västgötaspets",
+    "Swedish Cow Dog",
+    "Swedish Vallhund dog",
+    "Vallhund dog",
+    "Västgötaspets dog"
+   ]
+  },
+  {
+   "answer": "Cardigan Welsh Corgi",
+   "tier": 5,
+   "aliases": [
+    "Cardigan Corgi",
+    "Cardigan Welsh Corgi dog",
+    "Cardigan Corgi dog"
+   ]
+  },
+  {
+   "answer": "Jindo",
+   "tier": 5,
+   "aliases": [
+    "Korean Jindo",
+    "Jindo Dog",
+    "Jindo-gae",
+    "Korean Jindo dog",
+    "Jindo-gae dog"
+   ]
+  },
+  {
+   "answer": "American Eskimo Dog",
+   "tier": 5,
+   "aliases": [
+    "Eskie"
+   ]
+  },
+  {
+   "answer": "Schipperke",
+   "tier": 5,
+   "aliases": [
+    "Schipperke dog"
+   ]
+  },
+  {
+   "answer": "Greater Swiss Mountain Dog",
+   "tier": 5,
+   "aliases": [
+    "Swissy",
+    "Swiss Mountain Dog",
+    "Grosser Schweizer Sennenhund",
+    "Great Swiss Mountain Dog",
+    "Swissy dog",
+    "Grosser Schweizer Sennenhund dog"
+   ]
+  },
+  {
+   "answer": "Entlebucher Mountain Dog",
+   "tier": 5,
+   "aliases": [
+    "Entlebucher",
+    "Entlebucher Sennenhund",
+    "Entle",
+    "Entlebucher dog",
+    "Entlebucher Sennenhund dog",
+    "Entle dog"
+   ]
+  },
+  {
+   "answer": "Kuvasz",
+   "tier": 5,
+   "aliases": [
+    "Hungarian Kuvasz",
+    "Kuvasz dog",
+    "Hungarian Kuvasz dog"
+   ]
+  },
+  {
+   "answer": "Catahoula Leopard Dog",
+   "tier": 5,
+   "aliases": [
+    "Catahoula"
+   ]
+  },
+  {
+   "answer": "Black Russian Terrier",
+   "tier": 5,
+   "aliases": [
+    "Black Russian Terrier dog"
+   ]
+  },
+  {
+   "answer": "Coton de Tuléar",
+   "tier": 5,
+   "aliases": [
+    "Coton",
+    "Coton de Tuléar dog",
+    "Coton dog"
+   ]
+  },
+  {
+   "answer": "Bolognese",
+   "tier": 5,
+   "aliases": [
+    "Bichon Bolognese",
+    "Bolo",
+    "Bolognese dog",
+    "Bichon Bolognese dog",
+    "Bolo dog"
+   ]
+  },
+  {
+   "answer": "Löwchen",
+   "tier": 5,
+   "aliases": [
+    "Löwchen dog"
+   ]
+  },
+  {
+   "answer": "Saarloos Wolfdog",
+   "tier": 5,
+   "aliases": [
+    "Saarloos"
+   ]
+  },
+  {
+   "answer": "Alaskan Klee Kai",
+   "tier": 5,
+   "aliases": [
+    "Klee Kai",
+    "Miniature Husky",
+    "Mini Husky",
+    "Alaskan Klee Kai dog",
+    "Klee Kai dog",
+    "Miniature Husky dog",
+    "Mini Husky dog"
+   ]
+  },
+  {
+   "answer": "Australian Terrier",
+   "tier": 5,
+   "aliases": [
+    "Aussie Terrier",
+    "Australian Terrier dog",
+    "Aussie Terrier dog"
+   ]
+  },
+  {
+   "answer": "Silky Terrier",
+   "tier": 5,
+   "aliases": [
+    "Australian Silky Terrier",
+    "Sydney Silky",
+    "Silky Terrier dog",
+    "Australian Silky Terrier dog",
+    "Sydney Silky dog",
+    "Silky",
+    "Silkie"
+   ]
+  },
+  {
+   "answer": "Toy Fox Terrier",
+   "tier": 5,
+   "aliases": [
+    "Toy Fox Terrier dog"
+   ]
+  },
+  {
+   "answer": "Chinook",
+   "tier": 5,
+   "aliases": [
+    "Chinook dog"
+   ]
+  },
+  {
+   "answer": "Eurasier",
+   "tier": 5,
+   "aliases": [
+    "Eurasier dog"
+   ]
+  },
+  {
+   "answer": "Hovawart",
+   "tier": 5,
+   "aliases": [
+    "Hovawart dog"
+   ]
+  },
+  {
+   "answer": "Polish Lowland Sheepdog",
+   "tier": 5,
+   "aliases": [
+    "PON",
+    "Polski Owczarek Nizinny",
+    "Nizinny",
+    "Polski Owczarek Nizinny dog",
+    "Nizinny dog"
+   ]
+  },
+  {
+   "answer": "Bergamasco",
+   "tier": 5,
+   "aliases": [
+    "Bergamasco dog"
+   ]
+  },
+  {
+   "answer": "Pyrenean Mastiff",
+   "tier": 5,
+   "aliases": [
+    "Mastín del Pirineo",
+    "Pyrenean Mastiff dog",
+    "Mastín del Pirineo dog"
+   ]
+  },
+  {
+   "answer": "Estrela Mountain Dog",
+   "tier": 5,
+   "aliases": [
+    "Cão da Serra da Estrela",
+    "Estrela",
+    "Cão da Serra da Estrela dog",
+    "Estrela dog"
+   ]
+  },
+  {
+   "answer": "Plott Hound",
+   "tier": 5,
+   "aliases": [
+    "Plott Hound dog"
+   ]
+  },
+  {
+   "answer": "Bluetick Coonhound",
+   "tier": 5,
+   "aliases": [
+    "Bluetick",
+    "Bluetick Hound",
+    "Bluetick Coonhound dog",
+    "Bluetick dog",
+    "Bluetick Hound dog"
+   ]
+  },
+  {
+   "answer": "Redbone Coonhound",
+   "tier": 5,
+   "aliases": [
+    "Redbone Coonhound dog",
+    "Redbone"
+   ]
+  },
+  {
+   "answer": "Treeing Walker Coonhound",
+   "tier": 5,
+   "aliases": [
+    "Walker Hound",
+    "Treeing Walker",
+    "Treeing Walker Coonhound dog",
+    "Walker Hound dog",
+    "Treeing Walker dog"
+   ]
+  },
+  {
+   "answer": "Sprocker",
+   "tier": 5,
+   "aliases": [
+    "Sprocker Spaniel",
+    "Sprocker dog",
+    "Sprocker Spaniel dog"
+   ]
+  },
+  {
+   "answer": "Jackapoo",
+   "tier": 5,
+   "aliases": [
+    "Jackadoodle",
+    "Jackpoo",
+    "Jackapoo dog",
+    "Jackadoodle dog",
+    "Jackpoo dog"
+   ]
+  },
+  {
+   "answer": "Schnoodle",
+   "tier": 5,
+   "aliases": [
+    "Schnauzerpoo",
+    "Schnauzer Poodle",
+    "Schnoodle dog",
+    "Schnauzerpoo dog",
+    "Schnauzer Poodle dog"
+   ]
+  },
+  {
+   "answer": "German Spitz",
+   "tier": 5,
+   "aliases": [
+    "Deutscher Spitz",
+    "Klein Spitz",
+    "Mittelspitz",
+    "Grossspitz",
+    "German Spitz dog",
+    "Deutscher Spitz dog",
+    "Klein Spitz dog",
+    "Mittelspitz dog",
+    "Grossspitz dog"
+   ]
+  },
+  {
+   "answer": "German Pinscher",
+   "tier": 5,
+   "aliases": [
+    "Deutscher Pinscher",
+    "Standard Pinscher",
+    "German Pinscher dog",
+    "Deutscher Pinscher dog",
+    "Standard Pinscher dog"
+   ]
+  },
+  {
+   "answer": "Pomsky",
+   "tier": 5,
+   "aliases": [
+    "Pomeranian Husky",
+    "Husky Pomeranian",
+    "Pomsky dog",
+    "Pomeranian Husky dog",
+    "Husky Pomeranian dog"
+   ]
+  },
+  {
+   "answer": "Bernedoodle",
+   "tier": 5,
+   "aliases": [
+    "Bernese Poodle",
+    "Bernepoo",
+    "Bernedoodle dog",
+    "Bernese Poodle dog",
+    "Bernepoo dog"
+   ]
+  },
+  {
+   "answer": "Cavachon",
+   "tier": 5,
+   "aliases": [
+    "Cavalier Bichon",
+    "Cavachon dog",
+    "Cavalier Bichon dog"
+   ]
+  },
+  {
+   "answer": "Irish Terrier",
+   "tier": 5,
+   "aliases": [
+    "Irish Terrier dog"
+   ]
+  },
+  {
+   "answer": "Morkie",
+   "tier": 5,
+   "aliases": [
+    "Yorktese",
+    "Morkie dog",
+    "Yorktese dog"
+   ]
+  },
+  {
+   "answer": "Maremma Sheepdog",
+   "tier": 5,
+   "aliases": [
+    "Maremma",
+    "Maremmano-Abruzzese",
+    "Pastore Maremmano",
+    "Abruzzese Sheepdog",
+    "Mastino Abruzzese",
+    "Maremma dog",
+    "Maremmano-Abruzzese dog",
+    "Pastore Maremmano dog",
+    "Mastino Abruzzese dog"
+   ]
+  },
+  {
+   "answer": "Huntaway",
+   "tier": 5,
+   "aliases": [
+    "New Zealand Huntaway",
+    "Huntaway dog",
+    "New Zealand Huntaway dog"
+   ]
+  },
+  {
+   "answer": "Sheepadoodle",
+   "tier": 5,
+   "aliases": [
+    "Sheepdoodle",
+    "Sheepadoodle dog",
+    "Sheepdoodle dog"
+   ]
+  },
+  {
+   "answer": "King Charles Spaniel",
+   "tier": 5,
+   "aliases": [
+    "English Toy Spaniel",
+    "King Charles Spaniel dog",
+    "English Toy Spaniel dog"
+   ]
+  },
+  {
+   "answer": "Smooth Collie",
+   "tier": 5,
+   "aliases": [
+    "Smooth-coated Collie",
+    "Smooth Collie dog",
+    "Smooth-coated Collie dog"
+   ]
+  },
+  {
+   "answer": "White Swiss Shepherd",
+   "tier": 5,
+   "aliases": [
+    "Berger Blanc Suisse",
+    "White Shepherd",
+    "White German Shepherd",
+    "American White Shepherd",
+    "Swiss White Shepherd",
+    "White Swiss Shepherd dog",
+    "Berger Blanc Suisse dog",
+    "White Shepherd dog",
+    "White German Shepherd dog",
+    "American White Shepherd dog",
+    "Swiss White Shepherd dog",
+    "Swiss Shepherd"
+   ]
+  },
+  {
+   "answer": "Miniature American Shepherd",
+   "tier": 5,
+   "aliases": [
+    "Mini Aussie",
+    "Miniature Australian Shepherd",
+    "Mini Australian Shepherd",
+    "Miniature American Shepherd dog",
+    "Mini Aussie dog",
+    "Miniature Australian Shepherd dog",
+    "Mini Australian Shepherd dog"
+   ]
+  },
+  {
+   "answer": "Central Asian Shepherd",
+   "tier": 5,
+   "aliases": [
+    "Alabai",
+    "Central Asian Ovcharka",
+    "Central Asian Shepherd Dog",
+    "Turkmen Alabai",
+    "Alabai dog",
+    "Central Asian Ovcharka dog",
+    "Turkmen Alabai dog"
+   ]
+  },
+  {
+   "answer": "Akbash",
+   "tier": 5,
+   "aliases": [
+    "Akbash Dog"
+   ]
+  },
+  {
+   "answer": "Landseer",
+   "tier": 5,
+   "aliases": [
+    "Landseer Newfoundland",
+    "Landseer dog",
+    "Landseer Newfoundland dog"
+   ]
+  },
+  {
+   "answer": "Shiloh Shepherd",
+   "tier": 5,
+   "aliases": [
+    "Shiloh Shepherd dog"
+   ]
+  },
+  {
+   "answer": "English Shepherd",
+   "tier": 5,
+   "aliases": [
+    "English Shepherd dog"
+   ]
+  },
+  {
+   "answer": "Welsh Sheepdog",
+   "tier": 5,
+   "aliases": [
+    "Welsh Collie",
+    "Welsh Collie dog"
+   ]
+  },
+  {
+   "answer": "Scotch Collie",
+   "tier": 5,
+   "aliases": [
+    "Old-Time Scotch Collie",
+    "Scotch Collie dog",
+    "Old-Time Scotch Collie dog"
+   ]
+  },
+  {
+   "answer": "Black Mouth Cur",
+   "tier": 5,
+   "aliases": [
+    "Southern Cur",
+    "Black Mouth Cur dog",
+    "Southern Cur dog"
+   ]
+  },
+  {
+   "answer": "McNab",
+   "tier": 5,
+   "aliases": [
+    "McNab Shepherd",
+    "McNab Collie",
+    "McNab dog",
+    "McNab Shepherd dog",
+    "McNab Collie dog"
+   ]
+  },
+  {
+   "answer": "Miniature Bull Terrier",
+   "tier": 5,
+   "aliases": [
+    "Mini Bull Terrier",
+    "Miniature Bull Terrier dog",
+    "Mini Bull Terrier dog"
+   ]
+  },
+  {
+   "answer": "Olde English Bulldogge",
+   "tier": 5,
+   "aliases": [
+    "Olde English Bulldog",
+    "OEB"
+   ]
+  },
+  {
+   "answer": "Alapaha Blue Blood Bulldog",
+   "tier": 5,
+   "aliases": [
+    "Alapaha Bulldog",
+    "Alapaha",
+    "Alapaha dog"
+   ]
+  },
+  {
+   "answer": "Australian Bulldog",
+   "tier": 5,
+   "aliases": [
+    "Aussie Bulldog"
+   ]
+  },
+  {
+   "answer": "Continental Bulldog",
+   "tier": 5,
+   "aliases": [
+    "Conti",
+    "Conti dog"
+   ]
+  },
+  {
+   "answer": "American Mastiff",
+   "tier": 5,
+   "aliases": [
+    "American Mastiff dog"
+   ]
+  },
+  {
+   "answer": "Broholmer",
+   "tier": 5,
+   "aliases": [
+    "Danish Mastiff",
+    "Broholmer dog",
+    "Danish Mastiff dog"
+   ]
+  },
+  {
+   "answer": "Exotic Bully",
+   "tier": 5,
+   "aliases": [
+    "Exotic Bully dog"
+   ]
+  },
+  {
+   "answer": "Bull Arab",
+   "tier": 5,
+   "aliases": [
+    "Australian Pig Dog",
+    "Bull Arab dog",
+    "Bull Arab cross",
+    "Bull Arab x",
+    "Bull Arab mix"
+   ]
+  },
+  {
+   "answer": "Dogue Brasileiro",
+   "tier": 5,
+   "aliases": [
+    "Brazilian Dogue"
+   ]
+  },
+  {
+   "answer": "American Hairless Terrier",
+   "tier": 5,
+   "aliases": [
+    "American Hairless Terrier dog"
+   ]
+  },
+  {
+   "answer": "Brazilian Terrier",
+   "tier": 5,
+   "aliases": [
+    "Terrier Brasileiro",
+    "Fox Paulistinha",
+    "Brazilian Terrier dog",
+    "Terrier Brasileiro dog",
+    "Fox Paulistinha dog"
+   ]
+  },
+  {
+   "answer": "Teddy Roosevelt Terrier",
+   "tier": 5,
+   "aliases": [
+    "Teddy Roosevelt Terrier dog"
+   ]
+  },
+  {
+   "answer": "Fell Terrier",
+   "tier": 5,
+   "aliases": [
+    "Fell Terrier dog"
+   ]
+  },
+  {
+   "answer": "Japanese Terrier",
+   "tier": 5,
+   "aliases": [
+    "Nihon Teria",
+    "Japanese Terrier dog",
+    "Nihon Teria dog"
+   ]
+  },
+  {
+   "answer": "Chilean Terrier",
+   "tier": 5,
+   "aliases": [
+    "Chilean Fox Terrier",
+    "Ratonero",
+    "Chilean Terrier dog",
+    "Chilean Fox Terrier dog",
+    "Ratonero dog"
+   ]
+  },
+  {
+   "answer": "Ratonero Bodeguero Andaluz",
+   "tier": 5,
+   "aliases": [
+    "Andalusian Ratter",
+    "Bodeguero",
+    "Ratonero Bodeguero Andaluz dog",
+    "Andalusian Ratter dog",
+    "Bodeguero dog"
+   ]
+  },
+  {
+   "answer": "Feist",
+   "tier": 5,
+   "aliases": [
+    "Mountain Feist",
+    "Treeing Feist",
+    "Feist dog",
+    "Mountain Feist dog",
+    "Treeing Feist dog"
+   ]
+  },
+  {
+   "answer": "Greenland Dog",
+   "tier": 5,
+   "aliases": [
+    "Greenland Husky",
+    "Grønlandshund",
+    "Greenlandic sled dog",
+    "Greenland Husky dog",
+    "Grønlandshund dog"
+   ]
+  },
+  {
+   "answer": "Canadian Eskimo Dog",
+   "tier": 5,
+   "aliases": [
+    "Canadian Inuit Dog",
+    "Qimmiq",
+    "Inuit Sled Dog",
+    "Canadian Husky",
+    "Inuit Dog",
+    "Qimmiq dog",
+    "Canadian Husky dog"
+   ]
+  },
+  {
+   "answer": "Alaskan Husky",
+   "tier": 5,
+   "aliases": [
+    "Alaskan Husky dog"
+   ]
+  },
+  {
+   "answer": "New Guinea Singing Dog",
+   "tier": 5,
+   "aliases": [
+    "Singing Dog",
+    "New Guinea Dingo",
+    "New Guinea Dingo dog"
+   ]
+  },
+  {
+   "answer": "Sakhalin Husky",
+   "tier": 5,
+   "aliases": [
+    "Karafuto Ken",
+    "Sakhalin Husky dog",
+    "Karafuto Ken dog"
+   ]
+  },
+  {
+   "answer": "Yakutian Laika",
+   "tier": 5,
+   "aliases": [
+    "Yakutian Laika dog"
+   ]
+  },
+  {
+   "answer": "West Siberian Laika",
+   "tier": 5,
+   "aliases": [
+    "Laika",
+    "Zapadno-Sibirskaïa Laïka",
+    "West Siberian Laika dog",
+    "Laika dog",
+    "Zapadno-Sibirskaïa Laïka dog"
+   ]
+  },
+  {
+   "answer": "English Coonhound",
+   "tier": 5,
+   "aliases": [
+    "American English Coonhound",
+    "Redtick Coonhound",
+    "English Coonhound dog",
+    "American English Coonhound dog",
+    "Redtick Coonhound dog"
+   ]
+  },
+  {
+   "answer": "Treeing Tennessee Brindle",
+   "tier": 5,
+   "aliases": [
+    "Treeing Tennessee Brindle dog"
+   ]
+  },
+  {
+   "answer": "Blue Lacy",
+   "tier": 5,
+   "aliases": [
+    "Lacy Dog",
+    "Texas Blue Lacy",
+    "Blue Lacy dog",
+    "Texas Blue Lacy dog"
+   ]
+  },
+  {
+   "answer": "Kerry Beagle",
+   "tier": 5,
+   "aliases": [
+    "Kerry Beagle dog"
+   ]
+  },
+  {
+   "answer": "Beagle-Harrier",
+   "tier": 5,
+   "aliases": [
+    "Beagle-Harrier dog"
+   ]
+  },
+  {
+   "answer": "Grand Bleu de Gascogne",
+   "tier": 5,
+   "aliases": [
+    "Grand Bleu de Gascogne dog"
+   ]
+  },
+  {
+   "answer": "Drever",
+   "tier": 5,
+   "aliases": [
+    "Drever dog"
+   ]
+  },
+  {
+   "answer": "Hamiltonstövare",
+   "tier": 5,
+   "aliases": [
+    "Hamilton Hound",
+    "Hamiltonstövare dog",
+    "Hamilton Hound dog"
+   ]
+  },
+  {
+   "answer": "American Leopard Hound",
+   "tier": 5,
+   "aliases": [
+    "Leopard Cur",
+    "American Leopard Hound dog",
+    "Leopard Cur dog"
+   ]
+  },
+  {
+   "answer": "Westphalian Dachsbracke",
+   "tier": 5,
+   "aliases": [
+    "Dachsbracke",
+    "Westphalian Dachsbracke dog",
+    "Dachsbracke dog"
+   ]
+  },
+  {
+   "answer": "Alpine Dachsbracke",
+   "tier": 5,
+   "aliases": [
+    "Alpenländische Dachsbracke",
+    "Alpine Dachsbracke dog",
+    "Alpenländische Dachsbracke dog"
+   ]
+  },
+  {
+   "answer": "Staghound",
+   "tier": 5,
+   "aliases": [
+    "American Staghound",
+    "Staghound dog",
+    "American Staghound dog"
+   ]
+  },
+  {
+   "answer": "Wirehaired Vizsla",
+   "tier": 5,
+   "aliases": [
+    "Drótszőrű Magyar Vizsla",
+    "Hungarian Wirehaired Vizsla",
+    "Wirehaired Vizsla dog",
+    "Drótszőrű Magyar Vizsla dog",
+    "Hungarian Wirehaired Vizsla dog"
+   ]
+  },
+  {
+   "answer": "German Longhaired Pointer",
+   "tier": 5,
+   "aliases": [
+    "Deutsch Langhaar",
+    "German Longhaired Pointer dog",
+    "Deutsch Langhaar dog"
+   ]
+  },
+  {
+   "answer": "Llewellin Setter",
+   "tier": 5,
+   "aliases": [
+    "Llewellyn Setter",
+    "Llewellin Setter dog",
+    "Llewellyn Setter dog"
+   ]
+  },
+  {
+   "answer": "Cesky Fousek",
+   "tier": 5,
+   "aliases": [
+    "Bohemian Wirehaired Pointing Griffon",
+    "Cesky Fousek dog",
+    "Bohemian Wirehaired Pointing Griffon dog"
+   ]
+  },
+  {
+   "answer": "Braque Français",
+   "tier": 5,
+   "aliases": [
+    "French Pointer",
+    "Braque Français dog",
+    "French Pointer dog"
+   ]
+  },
+  {
+   "answer": "French Spaniel",
+   "tier": 5,
+   "aliases": [
+    "Épagneul Français",
+    "French Spaniel dog",
+    "Épagneul Français dog"
+   ]
+  },
+  {
+   "answer": "German Spaniel",
+   "tier": 5,
+   "aliases": [
+    "Deutscher Wachtelhund",
+    "Wachtelhund",
+    "German Spaniel dog",
+    "Deutscher Wachtelhund dog",
+    "Wachtelhund dog"
+   ]
+  },
+  {
+   "answer": "Russian Spaniel",
+   "tier": 5,
+   "aliases": [
+    "Russian Spaniel dog"
+   ]
+  },
+  {
+   "answer": "Springador",
+   "tier": 5,
+   "aliases": [
+    "Labradinger",
+    "Springerdor",
+    "Springador dog",
+    "Labradinger dog",
+    "Springerdor dog"
+   ]
+  },
+  {
+   "answer": "Silken Windhound",
+   "tier": 5,
+   "aliases": [
+    "Silken Windhound dog"
+   ]
+  },
+  {
+   "answer": "Polish Greyhound",
+   "tier": 5,
+   "aliases": [
+    "Chart Polski",
+    "Polish Greyhound dog",
+    "Chart Polski dog"
+   ]
+  },
+  {
+   "answer": "Hungarian Greyhound",
+   "tier": 5,
+   "aliases": [
+    "Magyar Agár",
+    "Hungarian Greyhound dog",
+    "Magyar Agár dog"
+   ]
+  },
+  {
+   "answer": "Longdog",
+   "tier": 5
+  },
+  {
+   "answer": "Kangaroo Dog",
+   "tier": 5,
+   "aliases": [
+    "Australian Kangaroo Dog",
+    "Roo dog"
+   ]
+  },
+  {
+   "answer": "Peekapoo",
+   "tier": 5,
+   "aliases": [
+    "Peke-a-poo",
+    "Peekapoo dog",
+    "Peke-a-poo dog"
+   ]
+  },
+  {
+   "answer": "Poochon",
+   "tier": 5,
+   "aliases": [
+    "Bichon-poo",
+    "Bichpoo",
+    "Poochon dog",
+    "Bichon-poo dog",
+    "Bichpoo dog"
+   ]
+  },
+  {
+   "answer": "Chorkie",
+   "tier": 5,
+   "aliases": [
+    "Chorkie dog"
+   ]
+  },
+  {
+   "answer": "Goldador",
+   "tier": 5,
+   "aliases": [
+    "Goldador dog"
+   ]
+  },
+  {
+   "answer": "Dorgi",
+   "tier": 5,
+   "aliases": [
+    "Dorgis",
+    "Dorgi dog",
+    "Dorgis dog"
+   ]
+  },
+  {
+   "answer": "Jug",
+   "tier": 5,
+   "aliases": [
+    "Jack Russell Pug",
+    "Jack Russell Pug dog"
+   ]
+  },
+  {
+   "answer": "Chug",
+   "tier": 5,
+   "aliases": [
+    "Chihuahua Pug",
+    "Chug dog",
+    "Chihuahua Pug dog"
+   ]
+  },
+  {
+   "answer": "Shorkie",
+   "tier": 5,
+   "aliases": [
+    "Shorkie Tzu",
+    "Shorkie dog",
+    "Shorkie Tzu dog"
+   ]
+  },
+  {
+   "answer": "Cavapoochon",
+   "tier": 5,
+   "aliases": [
+    "Cavapoochon dog"
+   ]
+  },
+  {
+   "answer": "Borador",
+   "tier": 5,
+   "aliases": [
+    "Borador dog"
+   ]
+  },
+  {
+   "answer": "Gerberian Shepsky",
+   "tier": 5,
+   "aliases": [
+    "Shepsky",
+    "Gerberian Shepsky dog",
+    "Shepsky dog"
+   ]
+  },
+  {
+   "answer": "Whoodle",
+   "tier": 5,
+   "aliases": [
+    "Sweet Wheat",
+    "Wheatendoodle",
+    "Wheatenpoo",
+    "Whoodle dog",
+    "Sweet Wheat dog",
+    "Wheatendoodle dog",
+    "Wheatenpoo dog"
+   ]
+  },
+  {
+   "answer": "Irish Doodle",
+   "tier": 5,
+   "aliases": [
+    "Irish Setter Doodle",
+    "Irish Doodle dog",
+    "Irish Setter Doodle dog"
+   ]
+  },
+  {
+   "answer": "Saint Berdoodle",
+   "tier": 5,
+   "aliases": [
+    "St Berdoodle",
+    "Saint Berdoodle dog",
+    "St Berdoodle dog"
+   ]
+  },
+  {
+   "answer": "Newfypoo",
+   "tier": 5,
+   "aliases": [
+    "Newfiedoodle",
+    "Newfoundland Poodle",
+    "Newfypoo dog",
+    "Newfiedoodle dog",
+    "Newfoundland Poodle dog"
+   ]
+  },
+  {
+   "answer": "Mal-shi",
+   "tier": 5,
+   "aliases": [
+    "Malti-Tzu",
+    "Mal-shi dog",
+    "Malti-Tzu dog",
+    "Maltese shih tzu",
+    "Maltese x shih tzu",
+    "Maltese cross shih tzu",
+    "Maltese shih tzu cross",
+    "Shih tzu maltese",
+    "Shih tzu x maltese",
+    "Maltese shitzu"
+   ]
+  },
+  {
+   "answer": "Cockalier",
+   "tier": 5,
+   "aliases": [
+    "Cockalier dog"
+   ]
+  },
+  {
+   "answer": "Corgipoo",
+   "tier": 5,
+   "aliases": [
+    "Corgidoodle",
+    "Corgipoo dog",
+    "Corgidoodle dog"
+   ]
+  },
+  {
+   "answer": "Westiepoo",
+   "tier": 5,
+   "aliases": [
+    "Wee-poo",
+    "Westipoo",
+    "Westiepoo dog",
+    "Wee-poo dog",
+    "Westipoo dog"
+   ]
+  },
+  {
+   "answer": "Pugapoo",
+   "tier": 5,
+   "aliases": [
+    "Pugoodle",
+    "Pugapoo dog",
+    "Pugoodle dog"
+   ]
+  },
+  {
+   "answer": "Bassetoodle",
+   "tier": 5,
+   "aliases": [
+    "Bassetdoodle",
+    "Bassetoodle dog",
+    "Bassetdoodle dog"
+   ]
+  },
+  {
+   "answer": "Beaglier",
+   "tier": 5,
+   "aliases": [
+    "Beaglier dog"
+   ]
+  },
+  {
+   "answer": "Bullmatian",
+   "tier": 5,
+   "aliases": [
+    "Bullmatian dog"
+   ]
+  },
+  {
+   "answer": "Labsky",
+   "tier": 5,
+   "aliases": [
+    "Huskador",
+    "Labsky dog",
+    "Huskador dog"
+   ]
+  },
+  {
+   "answer": "Pitsky",
+   "tier": 5,
+   "aliases": [
+    "Pitsky dog"
+   ]
+  },
+  {
+   "answer": "Goberian",
+   "tier": 5,
+   "aliases": [
+    "Goberian dog"
+   ]
+  },
+  {
+   "answer": "Frug",
+   "tier": 5,
+   "aliases": [
+    "French Pug",
+    "Frug dog",
+    "French Pug dog"
+   ]
+  },
+  {
+   "answer": "Bocker",
+   "tier": 5,
+   "aliases": [
+    "Bocker dog"
+   ]
+  },
+  {
+   "answer": "Rottle",
+   "tier": 5,
+   "aliases": [
+    "Rottiepoo",
+    "Rottipoo",
+    "Rottle dog",
+    "Rottiepoo dog",
+    "Rottipoo dog"
+   ]
+  },
+  {
+   "answer": "Doxiepoo",
+   "tier": 5,
+   "aliases": [
+    "Doxiedoodle",
+    "Doodle Dachshund",
+    "Doxiepoo dog",
+    "Doxiedoodle dog",
+    "Doodle Dachshund dog"
+   ]
+  },
+  {
+   "answer": "Jack-Chi",
+   "tier": 5,
+   "aliases": [
+    "Jackhuahua",
+    "Jack-Chi dog",
+    "Jackhuahua dog"
+   ]
+  },
+  {
+   "answer": "Chipoo",
+   "tier": 5,
+   "aliases": [
+    "Poochi",
+    "Chipoo dog",
+    "Poochi dog"
+   ]
+  },
+  {
+   "answer": "Pomapoo",
+   "tier": 5,
+   "aliases": [
+    "Pomeranian Poodle",
+    "Pomapoo dog",
+    "Pomeranian Poodle dog"
+   ]
+  },
+  {
+   "answer": "Havapoo",
+   "tier": 5,
+   "aliases": [
+    "Poovanese",
+    "Havadoodle",
+    "Havapoo dog",
+    "Poovanese dog",
+    "Havadoodle dog"
+   ]
+  },
+  {
+   "answer": "Australian Labradoodle",
+   "tier": 5,
+   "aliases": [
+    "Aussie Labradoodle",
+    "Cobberdog",
+    "Australian Cobberdog",
+    "Australian Labradoodle dog",
+    "Aussie Labradoodle dog"
+   ]
+  },
+  {
+   "answer": "Double Doodle",
+   "tier": 5,
+   "aliases": [
+    "North American Retriever",
+    "Double Doodle dog",
+    "North American Retriever dog"
+   ]
+  },
+  {
+   "answer": "Golden Cocker Retriever",
+   "tier": 5,
+   "aliases": [
+    "Dakota Sport Retriever",
+    "Comfort Retriever",
+    "Golden Cocker Retriever dog",
+    "Dakota Sport Retriever dog",
+    "Comfort Retriever dog"
+   ]
+  },
+  {
+   "answer": "Miniature Fox Terrier",
+   "tier": 5,
+   "aliases": [
+    "Mini foxie",
+    "Mini Fox Terrier",
+    "Mini foxy",
+    "Miniature foxie"
+   ]
+  },
+  {
+   "answer": "Azawakh",
+   "tier": 5,
+   "aliases": [
+    "Azawakh dog"
+   ]
+  },
+  {
+   "answer": "Sloughi",
+   "tier": 5,
+   "aliases": [
+    "Sloughi Moghrebi",
+    "Arabian Sloughi",
+    "Sloughi dog",
+    "Sloughi Moghrebi dog",
+    "Arabian Sloughi dog"
+   ]
+  },
+  {
+   "answer": "Finnish Lapphund",
+   "tier": 5,
+   "aliases": [
+    "Lapphund",
+    "Suomenlapinkoira",
+    "Lapinkoira",
+    "Finnish Lapphund dog",
+    "Lapphund dog",
+    "Suomenlapinkoira dog",
+    "Lapinkoira dog"
+   ]
+  },
+  {
+   "answer": "Icelandic Sheepdog",
+   "tier": 5
+  },
+  {
+   "answer": "Lapponian Herder",
+   "tier": 5,
+   "aliases": [
+    "Lapponian Reindeer Dog",
+    "Lapinporokoira",
+    "Lapponian Herder dog",
+    "Lapinporokoira dog"
+   ]
+  },
+  {
+   "answer": "Karelian Bear Dog",
+   "tier": 5,
+   "aliases": [
+    "Karjalankarhukoira",
+    "Karelian",
+    "Karjalankarhukoira dog",
+    "Karelian dog"
+   ]
+  },
+  {
+   "answer": "Kai Ken",
+   "tier": 5,
+   "aliases": [
+    "Kai Inu",
+    "Tora Inu",
+    "Tiger Dog",
+    "Kai Ken dog",
+    "Kai Inu dog",
+    "Tora Inu dog"
+   ]
+  },
+  {
+   "answer": "Kishu Ken",
+   "tier": 5,
+   "aliases": [
+    "Kishu",
+    "Kishu Inu",
+    "Kishu Ken dog",
+    "Kishu dog",
+    "Kishu Inu dog"
+   ]
+  },
+  {
+   "answer": "Shikoku",
+   "tier": 5,
+   "aliases": [
+    "Shikoku Inu",
+    "Shikoku Ken",
+    "Kochi Ken",
+    "Shikoku dog",
+    "Shikoku Inu dog",
+    "Shikoku Ken dog",
+    "Kochi Ken dog"
+   ]
+  },
+  {
+   "answer": "Hokkaido",
+   "tier": 5,
+   "aliases": [
+    "Hokkaido Inu",
+    "Hokkaido Ken",
+    "Ainu dog",
+    "Ainu Ken",
+    "Hokkaido dog",
+    "Hokkaido Inu dog",
+    "Hokkaido Ken dog",
+    "Ainu Ken dog"
+   ]
+  },
+  {
+   "answer": "Volpino Italiano",
+   "tier": 5,
+   "aliases": [
+    "Volpino",
+    "Florentine Spitz",
+    "Volpino Italiano dog",
+    "Volpino dog",
+    "Florentine Spitz dog"
+   ]
+  },
+  {
+   "answer": "Japanese Spitz",
+   "tier": 5,
+   "aliases": [
+    "Japanese Spitz dog"
+   ]
+  },
+  {
+   "answer": "Appenzeller Sennenhund",
+   "tier": 5,
+   "aliases": [
+    "Appenzell Mountain Dog",
+    "Appenzeller Mountain Dog",
+    "Appenzeller Sennenhund dog"
+   ]
+  },
+  {
+   "answer": "Spanish Mastiff",
+   "tier": 5,
+   "aliases": [
+    "Mastín Español",
+    "Spanish Mastiff dog",
+    "Mastín Español dog"
+   ]
+  },
+  {
+   "answer": "Mudi",
+   "tier": 5,
+   "aliases": [
+    "Mudi dog"
+   ]
+  },
+  {
+   "answer": "Pumi",
+   "tier": 5,
+   "aliases": [
+    "Pumi dog"
+   ]
+  },
+  {
+   "answer": "Croatian Sheepdog",
+   "tier": 5
+  },
+  {
+   "answer": "Mountain Cur",
+   "tier": 5,
+   "aliases": [
+    "Mountain Cur dog"
+   ]
+  },
+  {
+   "answer": "Carolina Dog",
+   "tier": 5
+  },
+  {
+   "answer": "Peruvian Inca Orchid",
+   "tier": 5,
+   "aliases": [
+    "Peruvian Hairless Dog",
+    "Perro sin pelo del Perú",
+    "Peruvian Hairless",
+    "Inca Orchid",
+    "Peruvian Inca Orchid dog",
+    "Perro sin pelo del Perú dog",
+    "Inca Orchid dog"
+   ]
+  },
+  {
+   "answer": "Thai Ridgeback",
+   "tier": 5,
+   "aliases": [
+    "Mah Thai",
+    "Thai Ridgeback Dog",
+    "Mah Thai dog"
+   ]
+  },
+  {
+   "answer": "Phu Quoc Ridgeback",
+   "tier": 5,
+   "aliases": [
+    "Phu Quoc",
+    "Phu Quoc Ridgeback dog",
+    "Phu Quoc dog"
+   ]
+  },
+  {
+   "answer": "Russian Toy",
+   "tier": 5,
+   "aliases": [
+    "Russian Toy dog"
+   ]
+  },
+  {
+   "answer": "Biewer Terrier",
+   "tier": 5,
+   "aliases": [
+    "Biewer Terrier dog"
+   ]
+  },
+  {
+   "answer": "Glen of Imaal Terrier",
+   "tier": 5,
+   "aliases": [
+    "Glen of Imaal Terrier dog",
+    "Glen of Imaal"
+   ]
+  },
+  {
+   "answer": "Cesky Terrier",
+   "tier": 5,
+   "aliases": [
+    "Bohemian Terrier",
+    "Český teriér",
+    "Cesky Terrier dog",
+    "Bohemian Terrier dog",
+    "Český teriér dog",
+    "Cesky"
+   ]
+  },
+  {
+   "answer": "Jagdterrier",
+   "tier": 5,
+   "aliases": [
+    "German Hunting Terrier",
+    "Deutscher Jagdterrier",
+    "Jagdterrier dog",
+    "German Hunting Terrier dog",
+    "Deutscher Jagdterrier dog"
+   ]
+  },
+  {
+   "answer": "Kooikerhondje",
+   "tier": 5,
+   "aliases": [
+    "Kooiker",
+    "Kooiker Hound",
+    "Dutch Decoy Dog",
+    "Kooikerhund",
+    "Kooikerhondje dog",
+    "Kooiker dog",
+    "Kooiker Hound dog",
+    "Kooikerhund dog"
+   ]
+  },
+  {
+   "answer": "Stabyhoun",
+   "tier": 5,
+   "aliases": [
+    "Stabij",
+    "Frisian Pointing Dog",
+    "Stabyhoun dog",
+    "Stabij dog"
+   ]
+  },
+  {
+   "answer": "Drentse Patrijshond",
+   "tier": 5,
+   "aliases": [
+    "Drentsche Patrijshond",
+    "Dutch Partridge Dog",
+    "Drent",
+    "Drentse Patrijshond dog",
+    "Drentsche Patrijshond dog",
+    "Drent dog"
+   ]
+  },
+  {
+   "answer": "Wetterhoun",
+   "tier": 5,
+   "aliases": [
+    "Frisian Water Dog",
+    "Wetterhoun dog"
+   ]
+  },
+  {
+   "answer": "Kromfohrländer",
+   "tier": 5,
+   "aliases": [
+    "Kromfohrländer dog"
+   ]
+  },
+  {
+   "answer": "Pudelpointer",
+   "tier": 5,
+   "aliases": [
+    "Pudelpointer dog"
+   ]
+  },
+  {
+   "answer": "Large Münsterländer",
+   "tier": 5,
+   "aliases": [
+    "Grosser Münsterländer",
+    "Munsterlander",
+    "Large Münsterländer dog",
+    "Grosser Münsterländer dog",
+    "Munsterlander dog"
+   ]
+  },
+  {
+   "answer": "Small Münsterländer",
+   "tier": 5,
+   "aliases": [
+    "Small Münsterländer dog"
+   ]
+  },
+  {
+   "answer": "Bavarian Mountain Hound",
+   "tier": 5,
+   "aliases": [
+    "Bayerischer Gebirgsschweisshund",
+    "Bavarian Mountain Hound dog",
+    "Bayerischer Gebirgsschweisshund dog"
+   ]
+  },
+  {
+   "answer": "Hanoverian Scenthound",
+   "tier": 5,
+   "aliases": [
+    "Hannoverscher Schweisshund",
+    "Hanoverian Hound",
+    "Hanover Hound",
+    "Hanoverian Scenthound dog",
+    "Hannoverscher Schweisshund dog",
+    "Hanoverian Hound dog",
+    "Hanover Hound dog"
+   ]
+  },
+  {
+   "answer": "Tatra Shepherd",
+   "tier": 5,
+   "aliases": [
+    "Polish Tatra Sheepdog",
+    "Owczarek Podhalański",
+    "Tatra Sheepdog",
+    "Tatra Shepherd dog",
+    "Owczarek Podhalański dog"
+   ]
+  },
+  {
+   "answer": "Karakachan",
+   "tier": 5,
+   "aliases": [
+    "Bulgarian Shepherd",
+    "Karakachan Dog",
+    "Bulgarian Shepherd dog"
+   ]
+  },
+  {
+   "answer": "Chippiparai",
+   "tier": 5,
+   "aliases": [
+    "Chippiparai dog"
+   ]
+  },
+  {
+   "answer": "Rajapalayam",
+   "tier": 5,
+   "aliases": [
+    "Rajapalayam dog"
+   ]
+  },
+  {
+   "answer": "Mudhol Hound",
+   "tier": 5,
+   "aliases": [
+    "Mudhol",
+    "Caravan Hound",
+    "Pashmi",
+    "Mudhol Hound dog",
+    "Mudhol dog",
+    "Caravan Hound dog",
+    "Pashmi dog"
+   ]
+  },
+  {
+   "answer": "Indian Pariah",
+   "tier": 5,
+   "aliases": [
+    "Desi dog",
+    "Indian Pariah Dog",
+    "Indie dog",
+    "INDog",
+    "Pye-dog",
+    "Pariah dog",
+    "Pariah"
+   ]
+  },
+  {
+   "answer": "Telomian",
+   "tier": 5,
+   "aliases": [
+    "Telomian Dog"
+   ]
+  },
+  {
+   "answer": "Canaan Dog",
+   "tier": 5,
+   "aliases": [
+    "Kelev Kanani",
+    "Israeli Canaan Dog",
+    "Kelev Kanani dog"
+   ]
+  },
+  {
+   "answer": "Africanis",
+   "tier": 5,
+   "aliases": [
+    "African village dog",
+    "Africanis dog"
+   ]
+  },
+  {
+   "answer": "Koolie",
+   "tier": 5,
+   "aliases": [
+    "Koolie dog",
+    "Australian Koolie",
+    "German Koolie",
+    "German Coolie",
+    "Coolie",
+    "Koolie cross",
+    "Koolie x",
+    "Koolie mix"
+   ]
+  },
+  {
+   "answer": "Tenterfield Terrier",
+   "tier": 5,
+   "aliases": [
+    "Tenterfield Terrier dog"
+   ]
+  },
+  {
+   "answer": "Australian Stumpy Tail Cattle Dog",
+   "tier": 5,
+   "aliases": [
+    "Stumpy tail cattle dog",
+    "Stumpy",
+    "Stumpy tail",
+    "Stumpy tail heeler"
+   ]
+  },
+  {
+   "answer": "Grand Basset Griffon Vendéen",
+   "tier": 5,
+   "aliases": [
+    "Grand Basset Griffon",
+    "GBGV",
+    "Grand Basset Griffon Vendéen dog",
+    "Grand Basset Griffon dog",
+    "GBGV dog"
+   ]
+  },
+  {
+   "answer": "Basset Fauve de Bretagne",
+   "tier": 5,
+   "aliases": [
+    "Basset Fauve de Bretagne dog"
+   ]
+  },
+  {
+   "answer": "Wirehaired Pointing Griffon",
+   "tier": 5,
+   "aliases": [
+    "Korthals Griffon",
+    "Griffon Korthals",
+    "Wirehaired Pointing Griffon dog",
+    "Korthals Griffon dog",
+    "Griffon Korthals dog"
+   ]
+  },
+  {
+   "answer": "Barbet",
+   "tier": 5,
+   "aliases": [
+    "French Water Dog",
+    "Barbet dog"
+   ]
+  },
+  {
+   "answer": "Braque du Bourbonnais",
+   "tier": 5,
+   "aliases": [
+    "Braque du Bourbonnais dog"
+   ]
+  },
+  {
+   "answer": "Picardy Spaniel",
+   "tier": 5,
+   "aliases": [
+    "Picardy Spaniel dog"
+   ]
+  },
+  {
+   "answer": "Small Swiss Hound",
+   "tier": 5,
+   "aliases": [
+    "Small Swiss Hound dog"
+   ]
+  },
+  {
+   "answer": "Segugio Italiano",
+   "tier": 5,
+   "aliases": [
+    "Segugio",
+    "Italian Hound",
+    "Segugio Italiano dog",
+    "Segugio dog",
+    "Italian Hound dog"
+   ]
+  },
+  {
+   "answer": "Cirneco dell'Etna",
+   "tier": 5,
+   "aliases": [
+    "Cirneco",
+    "Sicilian Greyhound",
+    "Cirneco dell'Etna dog",
+    "Cirneco dog",
+    "Sicilian Greyhound dog"
+   ]
+  },
+  {
+   "answer": "Portuguese Podengo",
+   "tier": 5,
+   "aliases": [
+    "Podengo",
+    "Podengo Português",
+    "Portuguese Podengo dog",
+    "Podengo dog",
+    "Podengo Português dog"
+   ]
+  },
+  {
+   "answer": "Majorca Shepherd",
+   "tier": 5,
+   "aliases": [
+    "Ca de Bestiar",
+    "Perro de Pastor Mallorquín",
+    "Majorca Shepherd dog",
+    "Ca de Bestiar dog",
+    "Perro de Pastor Mallorquín dog"
+   ]
+  },
+  {
+   "answer": "Catalan Sheepdog",
+   "tier": 5,
+   "aliases": [
+    "Gos d'Atura Català",
+    "Gos d'Atura",
+    "Gos d'Atura Català dog",
+    "Gos d'Atura dog"
+   ]
+  },
+  {
+   "answer": "Pyrenean Shepherd",
+   "tier": 5,
+   "aliases": [
+    "Berger des Pyrénées",
+    "Petit Berger",
+    "Pyrenean Shepherd dog",
+    "Berger des Pyrénées dog",
+    "Petit Berger dog"
+   ]
+  },
+  {
+   "answer": "Berger Picard",
+   "tier": 5,
+   "aliases": [
+    "Picardy Shepherd",
+    "Picardy Sheepdog",
+    "Berger Picard dog",
+    "Picardy Shepherd dog"
+   ]
+  },
+  {
+   "answer": "Dutch Shepherd",
+   "tier": 5,
+   "aliases": [
+    "Hollandse Herder",
+    "Dutch Herder",
+    "Dutch Shepherd dog",
+    "Hollandse Herder dog",
+    "Dutch Herder dog"
+   ]
+  },
+  {
+   "answer": "Belgian Tervuren",
+   "tier": 5,
+   "aliases": [
+    "Tervuren",
+    "Tervueren",
+    "Belgian Tervuren dog",
+    "Tervuren dog",
+    "Tervueren dog"
+   ]
+  },
+  {
+   "answer": "Belgian Groenendael",
+   "tier": 5,
+   "aliases": [
+    "Groenendael",
+    "Belgian Groenendael dog",
+    "Groenendael dog"
+   ]
+  },
+  {
+   "answer": "Belgian Laekenois",
+   "tier": 5,
+   "aliases": [
+    "Laekenois",
+    "Belgian Laekenois dog",
+    "Laekenois dog"
+   ]
+  },
+  {
+   "answer": "Lancashire Heeler",
+   "tier": 5,
+   "aliases": [
+    "Lancashire Heeler dog"
+   ]
+  },
+  {
+   "answer": "Norwegian Buhund",
+   "tier": 5,
+   "aliases": [
+    "Buhund",
+    "Norsk Buhund",
+    "Norwegian Buhund dog",
+    "Buhund dog",
+    "Norsk Buhund dog"
+   ]
+  },
+  {
+   "answer": "Gordon Setter",
+   "tier": 5,
+   "aliases": [
+    "Black and Tan Setter",
+    "Gordon Setter dog",
+    "Black and Tan Setter dog"
+   ]
+  },
+  {
+   "answer": "Irish Red and White Setter",
+   "tier": 5,
+   "aliases": [
+    "Irish Red and White Setter dog"
+   ]
+  },
+  {
+   "answer": "Irish Water Spaniel",
+   "tier": 5,
+   "aliases": [
+    "Whiptail",
+    "Shannon Spaniel",
+    "Rat-tail Spaniel",
+    "Irish Water Spaniel dog",
+    "Whiptail dog",
+    "Shannon Spaniel dog",
+    "Rat-tail Spaniel dog"
+   ]
+  },
+  {
+   "answer": "Boykin Spaniel",
+   "tier": 5,
+   "aliases": [
+    "Boykin Spaniel dog"
+   ]
+  },
+  {
+   "answer": "American Water Spaniel",
+   "tier": 5,
+   "aliases": [
+    "American Water Spaniel dog"
+   ]
+  },
+  {
+   "answer": "English Toy Terrier",
+   "tier": 5,
+   "aliases": [
+    "English Toy Terrier dog"
+   ]
+  },
+  {
+   "answer": "Sporting Lucas Terrier",
+   "tier": 5,
+   "aliases": [
+    "Sporting Lucas Terrier dog"
+   ]
+  },
+  {
+   "answer": "Plummer Terrier",
+   "tier": 5,
+   "aliases": [
+    "Plummer Terrier dog"
+   ]
+  },
+  {
+   "answer": "Lucas Terrier",
+   "tier": 5,
+   "aliases": [
+    "Lucas Terrier dog"
+   ]
+  },
+  {
+   "answer": "Danish-Swedish Farmdog",
+   "tier": 5,
+   "aliases": [
+    "Dansk-Svensk Gårdshund",
+    "Dansk-Svensk Gårdshund dog"
+   ]
+  },
+  {
+   "answer": "Chinese Chongqing Dog",
+   "tier": 5
+  },
+  {
+   "answer": "Xiasi Dog",
+   "tier": 5
+  },
+  {
+   "answer": "Bully Kutta",
+   "tier": 5,
+   "aliases": [
+    "Indian Mastiff",
+    "Pakistani Mastiff",
+    "Pakistani Bully",
+    "Sindhi Mastiff",
+    "Bully Kutta dog",
+    "Indian Mastiff dog",
+    "Pakistani Mastiff dog",
+    "Pakistani Bully dog",
+    "Sindhi Mastiff dog"
+   ]
+  },
+  {
+   "answer": "Gull Dong",
+   "tier": 5,
+   "aliases": [
+    "Gull Dong dog"
+   ]
+  },
+  {
+   "answer": "Alano Español",
+   "tier": 5,
+   "aliases": [
+    "Alano Español dog"
+   ]
+  },
+  {
+   "answer": "Ca de Bou",
+   "tier": 5,
+   "aliases": [
+    "Majorca Mastiff",
+    "Perro de Presa Mallorquin",
+    "Ca de Bou dog",
+    "Majorca Mastiff dog",
+    "Perro de Presa Mallorquin dog"
+   ]
+  },
+  {
+   "answer": "Sarplaninac",
+   "tier": 5,
+   "aliases": [
+    "Sarplaninac dog"
+   ]
+  },
+  {
+   "answer": "Tornjak",
+   "tier": 5,
+   "aliases": [
+    "Tornjak dog"
+   ]
+  },
+  {
+   "answer": "Bosnian Coarse-haired Hound",
+   "tier": 5,
+   "aliases": [
+    "Bosnian Hound",
+    "Barak",
+    "Bosnian Coarse-haired Hound dog",
+    "Bosnian Hound dog",
+    "Barak dog"
+   ]
+  },
+  {
+   "answer": "Istrian Shorthaired Hound",
+   "tier": 5,
+   "aliases": [
+    "Istrian Shorthaired Hound dog"
+   ]
+  },
+  {
+   "answer": "Posavac Hound",
+   "tier": 5,
+   "aliases": [
+    "Posavac Hound dog"
+   ]
+  },
+  {
+   "answer": "Kintamani",
+   "tier": 5,
+   "aliases": [
+    "Kintamani Dog",
+    "Bali Mountain Dog"
+   ]
+  },
+  {
+   "answer": "Taiwan Dog",
+   "tier": 5,
+   "aliases": [
+    "Formosan Mountain Dog",
+    "Formosan",
+    "Taiwanese Dog",
+    "Taiwanese Mountain Dog",
+    "Formosan dog"
+   ]
+  },
+  {
+   "answer": "Korean Sapsali",
+   "tier": 5,
+   "aliases": [
+    "Sapsaree",
+    "Sapsal",
+    "Sapsal dog",
+    "Korean Sapsali dog",
+    "Sapsaree dog"
+   ]
+  },
+  {
+   "answer": "Pungsan",
+   "tier": 5,
+   "aliases": [
+    "Pungsan dog"
+   ]
+  },
+  {
+   "answer": "Tibetan Kyi Apso",
+   "tier": 5,
+   "aliases": [
+    "Tibetan Kyi Apso dog"
+   ]
+  },
+  {
+   "answer": "Talbot",
+   "tier": 5,
+   "aliases": [
+    "Talbot dog"
+   ]
+  },
+  {
+   "answer": "St. John's Water Dog",
+   "tier": 5,
+   "aliases": [
+    "St John's Dog",
+    "Lesser Newfoundland",
+    "Lesser Newfoundland dog"
+   ]
+  },
+  {
+   "answer": "Old English Bulldog",
+   "tier": 5
+  },
+  {
+   "answer": "Molossus",
+   "tier": 5,
+   "aliases": [
+    "Molossian",
+    "Molossian hound",
+    "Molossus dog",
+    "Molossian dog",
+    "Molossian hound dog"
+   ]
+  },
+  {
+   "answer": "Tahltan Bear Dog",
+   "tier": 5
+  },
+  {
+   "answer": "Salish Wool Dog",
+   "tier": 5,
+   "aliases": [
+    "Woolly dog"
+   ]
+  },
+  {
+   "answer": "Hare Indian Dog",
+   "tier": 5
+  },
+  {
+   "answer": "Galgo Español",
+   "tier": 5,
+   "aliases": [
+    "Galgo",
+    "Spanish Greyhound",
+    "Galgo Español dog",
+    "Galgo dog",
+    "Spanish Greyhound dog"
+   ]
+  },
+  {
+   "answer": "King Shepherd",
+   "tier": 5,
+   "aliases": [
+    "King Shepherd dog"
+   ]
+  },
+  {
+   "answer": "Swedish Lapphund",
+   "tier": 5,
+   "aliases": [
+    "Swedish Lapphund dog"
+   ]
+  },
+  {
+   "answer": "Bohemian Shepherd",
+   "tier": 5,
+   "aliases": [
+    "Chodský pes",
+    "Bohemian Shepherd dog",
+    "Chodský pes dog"
+   ]
+  },
+  {
+   "answer": "Schapendoes",
+   "tier": 5,
+   "aliases": [
+    "Dutch Sheepdog",
+    "Schapendoes dog"
+   ]
+  },
+  {
+   "answer": "Portuguese Sheepdog",
+   "tier": 5,
+   "aliases": [
+    "Cão da Serra de Aires",
+    "Cão da Serra de Aires dog"
+   ]
+  },
+  {
+   "answer": "Romanian Mioritic Shepherd",
+   "tier": 5,
+   "aliases": [
+    "Mioritic",
+    "Ciobănesc Mioritic",
+    "Romanian Mioritic Shepherd dog",
+    "Mioritic dog",
+    "Ciobănesc Mioritic dog"
+   ]
+  },
+  {
+   "answer": "Romanian Carpathian Shepherd",
+   "tier": 5,
+   "aliases": [
+    "Carpathian Shepherd",
+    "Romanian Carpathian Shepherd dog",
+    "Carpathian Shepherd dog"
+   ]
+  },
+  {
+   "answer": "Bucovina Shepherd",
+   "tier": 5,
+   "aliases": [
+    "Romanian Bucovina Shepherd",
+    "Bucovina Shepherd dog",
+    "Romanian Bucovina Shepherd dog"
+   ]
+  },
+  {
+   "answer": "Slovak Cuvac",
+   "tier": 5,
+   "aliases": [
+    "Slovenský čuvač",
+    "Slovak Chuvach",
+    "Slovak Cuvac dog",
+    "Slovenský čuvač dog",
+    "Slovak Chuvach dog"
+   ]
+  },
+  {
+   "answer": "South Russian Ovcharka",
+   "tier": 5,
+   "aliases": [
+    "South Russian Shepherd",
+    "Yuzhak",
+    "South Russian Ovcharka dog",
+    "South Russian Shepherd dog",
+    "Yuzhak dog"
+   ]
+  },
+  {
+   "answer": "Bouvier des Ardennes",
+   "tier": 5,
+   "aliases": [
+    "Ardennes Cattle Dog",
+    "Bouvier des Ardennes dog"
+   ]
+  },
+  {
+   "answer": "Garafian Shepherd",
+   "tier": 5,
+   "aliases": [
+    "Pastor Garafiano",
+    "Garafian Shepherd dog",
+    "Pastor Garafiano dog"
+   ]
+  },
+  {
+   "answer": "Old German Shepherd",
+   "tier": 5,
+   "aliases": [
+    "Altdeutscher Schäferhund",
+    "Old German Herding Dog",
+    "Old German Shepherd dog",
+    "Altdeutscher Schäferhund dog"
+   ]
+  },
+  {
+   "answer": "Karst Shepherd",
+   "tier": 5,
+   "aliases": [
+    "Kraški ovčar",
+    "Istrian Shepherd",
+    "Karst Shepherd dog",
+    "Kraški ovčar dog",
+    "Istrian Shepherd dog"
+   ]
+  },
+  {
+   "answer": "Rafeiro do Alentejo",
+   "tier": 5,
+   "aliases": [
+    "Alentejo Mastiff",
+    "Rafeiro do Alentejo dog",
+    "Alentejo Mastiff dog"
+   ]
+  },
+  {
+   "answer": "Cão de Castro Laboreiro",
+   "tier": 5,
+   "aliases": [
+    "Castro Laboreiro Dog",
+    "Portuguese Cattle Dog",
+    "Cão de Castro Laboreiro dog"
+   ]
+  },
+  {
+   "answer": "Cão Fila de São Miguel",
+   "tier": 5,
+   "aliases": [
+    "Azores Cattle Dog",
+    "Cão Fila de São Miguel dog"
+   ]
+  },
+  {
+   "answer": "Aidi",
+   "tier": 5,
+   "aliases": [
+    "Atlas Mountain Dog",
+    "Chien de l'Atlas",
+    "Aidi dog",
+    "Chien de l'Atlas dog"
+   ]
+  },
+  {
+   "answer": "Aksaray Malaklisi",
+   "tier": 5,
+   "aliases": [
+    "Malakli",
+    "Aksaray Malaklisi dog",
+    "Malakli dog"
+   ]
+  },
+  {
+   "answer": "Moscow Watchdog",
+   "tier": 5,
+   "aliases": [
+    "Moskovskaya Storozhevaya",
+    "Moskovskaya Storozhevaya dog"
+   ]
+  },
+  {
+   "answer": "Buryat-Mongolian Wolfhound",
+   "tier": 5,
+   "aliases": [
+    "Banhar",
+    "Bankhar",
+    "Mongolian Bankhar",
+    "Buryat-Mongolian Wolfhound dog",
+    "Banhar dog",
+    "Bankhar dog",
+    "Mongolian Bankhar dog"
+   ]
+  },
+  {
+   "answer": "Himalayan Sheepdog",
+   "tier": 5,
+   "aliases": [
+    "Bhotia",
+    "Bhutia",
+    "Bhotia dog",
+    "Bhutia dog"
+   ]
+  },
+  {
+   "answer": "Gaddi Kutta",
+   "tier": 5,
+   "aliases": [
+    "Gaddi dog",
+    "Gaddi Kutta dog"
+   ]
+  },
+  {
+   "answer": "Cumberland Sheepdog",
+   "tier": 5
+  },
+  {
+   "answer": "Barbado da Terceira",
+   "tier": 5,
+   "aliases": [
+    "Barbado da Terceira dog"
+   ]
+  },
+  {
+   "answer": "Armant",
+   "tier": 5,
+   "aliases": [
+    "Egyptian Sheepdog",
+    "Armant dog"
+   ]
+  },
+  {
+   "answer": "Kars Dog",
+   "tier": 5,
+   "aliases": [
+    "Kars Shepherd",
+    "Kars Shepherd dog"
+   ]
+  },
+  {
+   "answer": "Georgian Shepherd",
+   "tier": 5,
+   "aliases": [
+    "Nagazi",
+    "Georgian Shepherd dog",
+    "Nagazi dog"
+   ]
+  },
+  {
+   "answer": "Gampr",
+   "tier": 5,
+   "aliases": [
+    "Armenian Gampr",
+    "Gampr dog",
+    "Armenian Gampr dog"
+   ]
+  },
+  {
+   "answer": "Greek Shepherd",
+   "tier": 5,
+   "aliases": [
+    "Greek Sheepdog",
+    "Greek Shepherd dog"
+   ]
+  },
+  {
+   "answer": "Carea Leonés",
+   "tier": 5,
+   "aliases": [
+    "Carea Leonés dog"
+   ]
+  },
+  {
+   "answer": "Pastor Vasco",
+   "tier": 5,
+   "aliases": [
+    "Basque Shepherd",
+    "Euskal Artzain Txakurra",
+    "Pastor Vasco dog",
+    "Basque Shepherd dog",
+    "Euskal Artzain Txakurra dog"
+   ]
+  },
+  {
+   "answer": "Can de Palleiro",
+   "tier": 5,
+   "aliases": [
+    "Can de Palleiro dog"
+   ]
+  },
+  {
+   "answer": "Mucuchies",
+   "tier": 5,
+   "aliases": [
+    "Venezuelan Mastiff",
+    "Mucuchies dog",
+    "Venezuelan Mastiff dog"
+   ]
+  },
+  {
+   "answer": "Ovejero Magallánico",
+   "tier": 5,
+   "aliases": [
+    "Magellan Sheepdog",
+    "Ovejero Magallánico dog"
+   ]
+  },
+  {
+   "answer": "New Zealand Heading Dog",
+   "tier": 5,
+   "aliases": [
+    "Heading Dog"
+   ]
+  },
+  {
+   "answer": "Austrian Pinscher",
+   "tier": 5,
+   "aliases": [
+    "Österreichischer Pinscher",
+    "Austrian Pinscher dog",
+    "Österreichischer Pinscher dog"
+   ]
+  },
+  {
+   "answer": "Dutch Smoushond",
+   "tier": 5,
+   "aliases": [
+    "Hollandse Smoushond",
+    "Smoushond",
+    "Dutch Smoushond dog",
+    "Hollandse Smoushond dog",
+    "Smoushond dog"
+   ]
+  },
+  {
+   "answer": "Alpine Mastiff",
+   "tier": 5,
+   "aliases": [
+    "Alpine Mastiff dog"
+   ]
+  },
+  {
+   "answer": "Bullenbeisser",
+   "tier": 5,
+   "aliases": [
+    "German Bulldog",
+    "Bärenbeisser",
+    "Bullenbeisser dog",
+    "Bärenbeisser dog"
+   ]
+  },
+  {
+   "answer": "Cordoba Fighting Dog",
+   "tier": 5,
+   "aliases": [
+    "Perro de Pelea Cordobés",
+    "Perro de Pelea Cordobés dog"
+   ]
+  },
+  {
+   "answer": "Cuban Mastiff",
+   "tier": 5,
+   "aliases": [
+    "Dogo Cubano",
+    "Cuban Mastiff dog"
+   ]
+  },
+  {
+   "answer": "Belgian Mastiff",
+   "tier": 5,
+   "aliases": [
+    "Matin Belge",
+    "Belgian Mastiff dog",
+    "Matin Belge dog"
+   ]
+  },
+  {
+   "answer": "Toy Bulldog",
+   "tier": 5
+  },
+  {
+   "answer": "Blue Paul Terrier",
+   "tier": 5,
+   "aliases": [
+    "Blue Paul",
+    "Blue Paul Terrier dog",
+    "Blue Paul dog"
+   ]
+  },
+  {
+   "answer": "Bull and Terrier",
+   "tier": 5,
+   "aliases": [
+    "Bull and Terrier dog"
+   ]
+  },
+  {
+   "answer": "Valley Bulldog",
+   "tier": 5
+  },
+  {
+   "answer": "Victorian Bulldog",
+   "tier": 5
+  },
+  {
+   "answer": "Banter Bulldogge",
+   "tier": 5
+  },
+  {
+   "answer": "Korean Mastiff",
+   "tier": 5,
+   "aliases": [
+    "Dosa Mastiff",
+    "Mee-Kyun Dosa",
+    "Korean Mastiff dog",
+    "Dosa Mastiff dog",
+    "Mee-Kyun Dosa dog"
+   ]
+  },
+  {
+   "answer": "Sardinian Shepherd",
+   "tier": 5,
+   "aliases": [
+    "Fonni's Dog",
+    "Cane Fonnese",
+    "Pastore Fonnese",
+    "Sardinian Shepherd dog",
+    "Cane Fonnese dog",
+    "Pastore Fonnese dog"
+   ]
+  },
+  {
+   "answer": "Cane di Mannara",
+   "tier": 5,
+   "aliases": [
+    "Sicilian Mastiff",
+    "Cane di Mannara dog",
+    "Sicilian Mastiff dog"
+   ]
+  },
+  {
+   "answer": "Sarabi Dog",
+   "tier": 5,
+   "aliases": [
+    "Persian Mastiff",
+    "Sarabi Mastiff",
+    "Persian Mastiff dog",
+    "Sarabi Mastiff dog"
+   ]
+  },
+  {
+   "answer": "Kuchi",
+   "tier": 5,
+   "aliases": [
+    "Afghan Shepherd",
+    "Kuchi Dog",
+    "Afghan Shepherd dog"
+   ]
+  },
+  {
+   "answer": "Tobet",
+   "tier": 5,
+   "aliases": [
+    "Kazakh Tobet",
+    "Tobet dog",
+    "Kazakh Tobet dog"
+   ]
+  },
+  {
+   "answer": "English White Terrier",
+   "tier": 5,
+   "aliases": [
+    "White English Terrier",
+    "Old English White Terrier",
+    "English White Terrier dog",
+    "White English Terrier dog",
+    "Old English White Terrier dog"
+   ]
+  },
+  {
+   "answer": "Black and Tan Terrier",
+   "tier": 5,
+   "aliases": [
+    "Old English Black and Tan Terrier",
+    "Black and Tan Terrier dog",
+    "Old English Black and Tan Terrier dog"
+   ]
+  },
+  {
+   "answer": "Paisley Terrier",
+   "tier": 5,
+   "aliases": [
+    "Paisley Terrier dog"
+   ]
+  },
+  {
+   "answer": "Clydesdale Terrier",
+   "tier": 5,
+   "aliases": [
+    "Clydesdale Terrier dog"
+   ]
+  },
+  {
+   "answer": "Valencian Terrier",
+   "tier": 5,
+   "aliases": [
+    "Gos Rater Valencià",
+    "Ratonero Valenciano",
+    "Valencian Terrier dog",
+    "Gos Rater Valencià dog",
+    "Ratonero Valenciano dog"
+   ]
+  },
+  {
+   "answer": "Ratonero Mallorquín",
+   "tier": 5,
+   "aliases": [
+    "Ca Rater Mallorquí",
+    "Ratonero Mallorquín dog",
+    "Ca Rater Mallorquí dog"
+   ]
+  },
+  {
+   "answer": "Russian Tsvetnaya Bolonka",
+   "tier": 5,
+   "aliases": [
+    "Bolonka",
+    "Tsvetnaya Bolonka",
+    "Russian Bolonka",
+    "Russian Tsvetnaya Bolonka dog",
+    "Bolonka dog",
+    "Tsvetnaya Bolonka dog",
+    "Russian Bolonka dog"
+   ]
+  },
+  {
+   "answer": "Prague Ratter",
+   "tier": 5,
+   "aliases": [
+    "Pražský krysařík",
+    "Prague Ratter dog",
+    "Pražský krysařík dog"
+   ]
+  },
+  {
+   "answer": "Phalène",
+   "tier": 5,
+   "aliases": [
+    "Drop-eared Papillon",
+    "Phalène dog",
+    "Drop-eared Papillon dog"
+   ]
+  },
+  {
+   "answer": "East Siberian Laika",
+   "tier": 5,
+   "aliases": [
+    "East Siberian Laika dog"
+   ]
+  },
+  {
+   "answer": "Russo-European Laika",
+   "tier": 5,
+   "aliases": [
+    "Russian-European Laika",
+    "Karelo-Finnish Laika",
+    "Russo-European Laika dog",
+    "Russian-European Laika dog",
+    "Karelo-Finnish Laika dog"
+   ]
+  },
+  {
+   "answer": "Jämthund",
+   "tier": 5,
+   "aliases": [
+    "Swedish Elkhound",
+    "Jämthund dog",
+    "Swedish Elkhound dog"
+   ]
+  },
+  {
+   "answer": "Norrbottenspets",
+   "tier": 5,
+   "aliases": [
+    "Norrbotten Spitz",
+    "Nordic Spitz",
+    "Norrbottenspets dog",
+    "Norrbotten Spitz dog",
+    "Nordic Spitz dog"
+   ]
+  },
+  {
+   "answer": "Hälleforshund",
+   "tier": 5,
+   "aliases": [
+    "Hälleforshund dog"
+   ]
+  },
+  {
+   "answer": "Black Norwegian Elkhound",
+   "tier": 5,
+   "aliases": [
+    "Norsk Elghund Sort",
+    "Black Norwegian Elkhound dog",
+    "Norsk Elghund Sort dog"
+   ]
+  },
+  {
+   "answer": "Chukotka Sled Dog",
+   "tier": 5,
+   "aliases": [
+    "Chukotka Husky",
+    "Chukotka Husky dog"
+   ]
+  },
+  {
+   "answer": "Mackenzie River Husky",
+   "tier": 5,
+   "aliases": [
+    "Mackenzie River Husky dog"
+   ]
+  },
+  {
+   "answer": "Seppala Siberian Sleddog",
+   "tier": 5,
+   "aliases": [
+    "Seppala",
+    "Seppala dog"
+   ]
+  },
+  {
+   "answer": "Nenets Herding Laika",
+   "tier": 5,
+   "aliases": [
+    "Reindeer Herding Laika",
+    "Olenegonka",
+    "Nenets Herding Laika dog",
+    "Reindeer Herding Laika dog",
+    "Olenegonka dog"
+   ]
+  },
+  {
+   "answer": "Canary Islands Podenco",
+   "tier": 5,
+   "aliases": [
+    "Podenco Canario",
+    "Canarian Warren Hound",
+    "Canary Islands Podenco dog",
+    "Podenco Canario dog",
+    "Canarian Warren Hound dog"
+   ]
+  },
+  {
+   "answer": "Andalusian Hound",
+   "tier": 5,
+   "aliases": [
+    "Podenco Andaluz",
+    "Andalusian Hound dog",
+    "Podenco Andaluz dog"
+   ]
+  },
+  {
+   "answer": "Thai Bangkaew",
+   "tier": 5,
+   "aliases": [
+    "Bangkaew",
+    "Thai Bangkaew Dog",
+    "Bangkaew dog"
+   ]
+  },
+  {
+   "answer": "Kurī",
+   "tier": 5,
+   "aliases": [
+    "Polynesian dog",
+    "Maori dog",
+    "Kurī dog"
+   ]
+  },
+  {
+   "answer": "Hawaiian Poi Dog",
+   "tier": 5,
+   "aliases": [
+    "Poi Dog",
+    "ʻĪlio",
+    "ʻĪlio dog"
+   ]
+  },
+  {
+   "answer": "Techichi",
+   "tier": 5,
+   "aliases": [
+    "Techichi dog"
+   ]
+  },
+  {
+   "answer": "Tesem",
+   "tier": 5,
+   "aliases": [
+    "Tesem dog"
+   ]
+  },
+  {
+   "answer": "Fuegian Dog",
+   "tier": 5,
+   "aliases": [
+    "Patagonian fox-dog"
+   ]
+  },
+  {
+   "answer": "Argentine Polar Dog",
+   "tier": 5,
+   "aliases": [
+    "Perro Polar Argentino",
+    "Perro Polar Argentino dog"
+   ]
+  },
+  {
+   "answer": "Abyssinian Sand Terrier",
+   "tier": 5,
+   "aliases": [
+    "African Hairless Dog",
+    "Abyssinian Sand Terrier dog"
+   ]
+  },
+  {
+   "answer": "Argentine Pila",
+   "tier": 5,
+   "aliases": [
+    "Pila Dog",
+    "Argentine Pila dog"
+   ]
+  },
+  {
+   "answer": "Ecuadorian Hairless Dog",
+   "tier": 5,
+   "aliases": [
+    "Perro sin pelo del Ecuador",
+    "Perro sin pelo del Ecuador dog"
+   ]
+  },
+  {
+   "answer": "Ryukyu Inu",
+   "tier": 5,
+   "aliases": [
+    "Ryukyu",
+    "Ryukyu Inu dog",
+    "Ryukyu dog"
+   ]
+  },
+  {
+   "answer": "Kawakami Inu",
+   "tier": 5,
+   "aliases": [
+    "Kawakami",
+    "Kawakami Inu dog",
+    "Kawakami dog"
+   ]
+  },
+  {
+   "answer": "Mikawa Inu",
+   "tier": 5,
+   "aliases": [
+    "Mikawa",
+    "Mikawa Inu dog",
+    "Mikawa dog"
+   ]
+  },
+  {
+   "answer": "Vietnamese H'mong Dog",
+   "tier": 5,
+   "aliases": [
+    "H'mong Dog"
+   ]
+  },
+  {
+   "answer": "Bakharwal Dog",
+   "tier": 5,
+   "aliases": [
+    "Bakarwal",
+    "Gujjar Watchdog",
+    "Bakarwal dog"
+   ]
+  },
+  {
+   "answer": "Kombai",
+   "tier": 5,
+   "aliases": [
+    "Kombai Dog",
+    "Combai",
+    "Combai dog"
+   ]
+  },
+  {
+   "answer": "Kanni",
+   "tier": 5,
+   "aliases": [
+    "Kanni Dog"
+   ]
+  },
+  {
+   "answer": "Labrador Husky",
+   "tier": 5,
+   "aliases": [
+    "Labrador Husky dog"
+   ]
+  },
+  {
+   "answer": "Pandikona",
+   "tier": 5,
+   "aliases": [
+    "Pandikona dog"
+   ]
+  },
+  {
+   "answer": "Jonangi",
+   "tier": 5,
+   "aliases": [
+    "Jonangi dog"
+   ]
+  },
+  {
+   "answer": "Rampur Greyhound",
+   "tier": 5,
+   "aliases": [
+    "Rampur Hound",
+    "Rampur Greyhound dog",
+    "Rampur Hound dog"
+   ]
+  },
+  {
+   "answer": "Indian Spitz",
+   "tier": 5,
+   "aliases": [
+    "Indian Spitz dog"
+   ]
+  },
+  {
+   "answer": "Basset Artésien Normand",
+   "tier": 5,
+   "aliases": [
+    "Basset Artésien Normand dog"
+   ]
+  },
+  {
+   "answer": "Basset Bleu de Gascogne",
+   "tier": 5,
+   "aliases": [
+    "Basset Bleu de Gascogne dog"
+   ]
+  },
+  {
+   "answer": "Petit Bleu de Gascogne",
+   "tier": 5,
+   "aliases": [
+    "Petit Bleu de Gascogne dog"
+   ]
+  },
+  {
+   "answer": "Griffon Bleu de Gascogne",
+   "tier": 5,
+   "aliases": [
+    "Griffon Bleu de Gascogne dog"
+   ]
+  },
+  {
+   "answer": "Briquet Griffon Vendéen",
+   "tier": 5,
+   "aliases": [
+    "Briquet Griffon Vendéen dog"
+   ]
+  },
+  {
+   "answer": "Grand Griffon Vendéen",
+   "tier": 5,
+   "aliases": [
+    "Grand Griffon Vendéen dog"
+   ]
+  },
+  {
+   "answer": "Gascon Saintongeois",
+   "tier": 5,
+   "aliases": [
+    "Gascon Saintongeois dog"
+   ]
+  },
+  {
+   "answer": "Ariégeois",
+   "tier": 5,
+   "aliases": [
+    "Ariégeois dog"
+   ]
+  },
+  {
+   "answer": "Poitevin",
+   "tier": 5,
+   "aliases": [
+    "Poitevin dog"
+   ]
+  },
+  {
+   "answer": "Billy",
+   "tier": 5,
+   "aliases": [
+    "Billy dog"
+   ]
+  },
+  {
+   "answer": "Français Tricolore",
+   "tier": 5,
+   "aliases": [
+    "Français Tricolore dog"
+   ]
+  },
+  {
+   "answer": "Français Blanc et Noir",
+   "tier": 5,
+   "aliases": [
+    "Français Blanc et Noir dog"
+   ]
+  },
+  {
+   "answer": "Français Blanc et Orange",
+   "tier": 5,
+   "aliases": [
+    "Français Blanc et Orange dog"
+   ]
+  },
+  {
+   "answer": "Grand Anglo-Français Tricolore",
+   "tier": 5,
+   "aliases": [
+    "Grand Anglo-Français Tricolore dog"
+   ]
+  },
+  {
+   "answer": "Anglo-Français de Petite Vénerie",
+   "tier": 5,
+   "aliases": [
+    "Anglo-Français de Petite Vénerie dog"
+   ]
+  },
+  {
+   "answer": "Porcelaine",
+   "tier": 5,
+   "aliases": [
+    "Porcelaine dog"
+   ]
+  },
+  {
+   "answer": "Chien d'Artois",
+   "tier": 5,
+   "aliases": [
+    "Artois Hound",
+    "Chien d'Artois dog",
+    "Artois Hound dog"
+   ]
+  },
+  {
+   "answer": "Griffon Fauve de Bretagne",
+   "tier": 5,
+   "aliases": [
+    "Griffon Fauve de Bretagne dog"
+   ]
+  },
+  {
+   "answer": "Griffon Nivernais",
+   "tier": 5,
+   "aliases": [
+    "Griffon Nivernais dog"
+   ]
+  },
+  {
+   "answer": "German Hound",
+   "tier": 5,
+   "aliases": [
+    "Deutsche Bracke",
+    "German Hound dog",
+    "Deutsche Bracke dog"
+   ]
+  },
+  {
+   "answer": "Austrian Black and Tan Hound",
+   "tier": 5,
+   "aliases": [
+    "Brandlbracke",
+    "Vieräugl",
+    "Austrian Black and Tan Hound dog",
+    "Brandlbracke dog",
+    "Vieräugl dog"
+   ]
+  },
+  {
+   "answer": "Styrian Coarse-haired Hound",
+   "tier": 5,
+   "aliases": [
+    "Peintinger Bracke",
+    "Styrian Coarse-haired Hound dog",
+    "Peintinger Bracke dog"
+   ]
+  },
+  {
+   "answer": "Tyrolean Hound",
+   "tier": 5,
+   "aliases": [
+    "Tiroler Bracke",
+    "Tyrolean Hound dog",
+    "Tiroler Bracke dog"
+   ]
+  },
+  {
+   "answer": "Swiss Hound",
+   "tier": 5,
+   "aliases": [
+    "Schweizer Laufhund",
+    "Bernese Hound",
+    "Jura Hound",
+    "Lucerne Hound",
+    "Schwyz Hound",
+    "Swiss Hound dog",
+    "Schweizer Laufhund dog",
+    "Bernese Hound dog",
+    "Jura Hound dog",
+    "Lucerne Hound dog",
+    "Schwyz Hound dog"
+   ]
+  },
+  {
+   "answer": "Schillerstövare",
+   "tier": 5,
+   "aliases": [
+    "Schiller Hound",
+    "Schillerstövare dog",
+    "Schiller Hound dog"
+   ]
+  },
+  {
+   "answer": "Smålandsstövare",
+   "tier": 5,
+   "aliases": [
+    "Småland Hound",
+    "Smålandsstövare dog",
+    "Småland Hound dog"
+   ]
+  },
+  {
+   "answer": "Finnish Hound",
+   "tier": 5,
+   "aliases": [
+    "Suomenajokoira",
+    "Finnish Hound dog",
+    "Suomenajokoira dog"
+   ]
+  },
+  {
+   "answer": "Dunker",
+   "tier": 5,
+   "aliases": [
+    "Norwegian Hound",
+    "Dunker dog",
+    "Norwegian Hound dog"
+   ]
+  },
+  {
+   "answer": "Haldenstøver",
+   "tier": 5,
+   "aliases": [
+    "Halden Hound",
+    "Haldenstøver dog",
+    "Halden Hound dog"
+   ]
+  },
+  {
+   "answer": "Hygenhund",
+   "tier": 5,
+   "aliases": [
+    "Hygen Hound",
+    "Hygenhund dog",
+    "Hygen Hound dog"
+   ]
+  },
+  {
+   "answer": "Estonian Hound",
+   "tier": 5,
+   "aliases": [
+    "Estonian Hound dog"
+   ]
+  },
+  {
+   "answer": "Russian Hound",
+   "tier": 5,
+   "aliases": [
+    "Russkaya Gonchaya",
+    "Russian Hound dog",
+    "Russkaya Gonchaya dog"
+   ]
+  },
+  {
+   "answer": "Russian Harlequin Hound",
+   "tier": 5,
+   "aliases": [
+    "Russian Harlequin Hound dog"
+   ]
+  },
+  {
+   "answer": "Polish Hound",
+   "tier": 5,
+   "aliases": [
+    "Ogar Polski",
+    "Polish Hound dog",
+    "Ogar Polski dog"
+   ]
+  },
+  {
+   "answer": "Polish Hunting Dog",
+   "tier": 5,
+   "aliases": [
+    "Gończy Polski",
+    "Gończy Polski dog"
+   ]
+  },
+  {
+   "answer": "Slovakian Hound",
+   "tier": 5,
+   "aliases": [
+    "Slovenský kopov",
+    "Slovakian Hound dog",
+    "Slovenský kopov dog"
+   ]
+  },
+  {
+   "answer": "Transylvanian Hound",
+   "tier": 5,
+   "aliases": [
+    "Erdélyi Kopó",
+    "Hungarian Hound",
+    "Transylvanian Hound dog",
+    "Erdélyi Kopó dog",
+    "Hungarian Hound dog"
+   ]
+  },
+  {
+   "answer": "Serbian Hound",
+   "tier": 5,
+   "aliases": [
+    "Balkan Hound",
+    "Serbian Hound dog",
+    "Balkan Hound dog"
+   ]
+  },
+  {
+   "answer": "Serbian Tricolour Hound",
+   "tier": 5,
+   "aliases": [
+    "Serbian Tricolour Hound dog"
+   ]
+  },
+  {
+   "answer": "Montenegrin Mountain Hound",
+   "tier": 5,
+   "aliases": [
+    "Montenegrin Mountain Hound dog"
+   ]
+  },
+  {
+   "answer": "Istrian Coarse-haired Hound",
+   "tier": 5,
+   "aliases": [
+    "Istrian Coarse-haired Hound dog"
+   ]
+  },
+  {
+   "answer": "Segugio Maremmano",
+   "tier": 5,
+   "aliases": [
+    "Segugio Maremmano dog"
+   ]
+  },
+  {
+   "answer": "Hellenic Hound",
+   "tier": 5,
+   "aliases": [
+    "Greek Harehound",
+    "Hellenic Hound dog",
+    "Greek Harehound dog"
+   ]
+  },
+  {
+   "answer": "Spanish Hound",
+   "tier": 5,
+   "aliases": [
+    "Sabueso Español",
+    "Spanish Hound dog",
+    "Sabueso Español dog"
+   ]
+  },
+  {
+   "answer": "Lithuanian Hound",
+   "tier": 5,
+   "aliases": [
+    "Lithuanian Hound dog"
+   ]
+  },
+  {
+   "answer": "Latvian Hound",
+   "tier": 5,
+   "aliases": [
+    "Latvian Hound dog"
+   ]
+  },
+  {
+   "answer": "Southern Hound",
+   "tier": 5,
+   "aliases": [
+    "Southern Hound dog"
+   ]
+  },
+  {
+   "answer": "North Country Beagle",
+   "tier": 5,
+   "aliases": [
+    "North Country Beagle dog"
+   ]
+  },
+  {
+   "answer": "Sabueso Fino Colombiano",
+   "tier": 5,
+   "aliases": [
+    "Sabueso Fino Colombiano dog"
+   ]
+  },
+  {
+   "answer": "Majestic Tree Hound",
+   "tier": 5,
+   "aliases": [
+    "Majestic Tree Hound dog"
+   ]
+  },
+  {
+   "answer": "Trigg Hound",
+   "tier": 5,
+   "aliases": [
+    "Trigg Hound dog"
+   ]
+  },
+  {
+   "answer": "Penn-Marydel",
+   "tier": 5,
+   "aliases": [
+    "Penn Marydel Foxhound",
+    "Penn-Marydel dog",
+    "Penn Marydel Foxhound dog"
+   ]
+  },
+  {
+   "answer": "German Roughhaired Pointer",
+   "tier": 5,
+   "aliases": [
+    "Deutsch Stichelhaar",
+    "Stichelhaar",
+    "German Roughhaired Pointer dog",
+    "Deutsch Stichelhaar dog",
+    "Stichelhaar dog"
+   ]
+  },
+  {
+   "answer": "Slovakian Wirehaired Pointer",
+   "tier": 5,
+   "aliases": [
+    "Slovak Rough-haired Pointer",
+    "Slovakian Wirehaired Pointer dog",
+    "Slovak Rough-haired Pointer dog"
+   ]
+  },
+  {
+   "answer": "Old Danish Pointer",
+   "tier": 5,
+   "aliases": [
+    "Gammel Dansk Hønsehund",
+    "Old Danish Pointer dog",
+    "Gammel Dansk Hønsehund dog"
+   ]
+  },
+  {
+   "answer": "Braque d'Auvergne",
+   "tier": 5,
+   "aliases": [
+    "Auvergne Pointer",
+    "Braque d'Auvergne dog",
+    "Auvergne Pointer dog"
+   ]
+  },
+  {
+   "answer": "Braque de l'Ariège",
+   "tier": 5,
+   "aliases": [
+    "Ariège Pointer",
+    "Braque de l'Ariège dog",
+    "Ariège Pointer dog"
+   ]
+  },
+  {
+   "answer": "Braque Saint-Germain",
+   "tier": 5,
+   "aliases": [
+    "Saint Germain Pointer",
+    "Braque Saint-Germain dog",
+    "Saint Germain Pointer dog"
+   ]
+  },
+  {
+   "answer": "Braque Dupuy",
+   "tier": 5,
+   "aliases": [
+    "Braque Dupuy dog"
+   ]
+  },
+  {
+   "answer": "Blue Picardy Spaniel",
+   "tier": 5,
+   "aliases": [
+    "Épagneul Bleu de Picardie",
+    "Blue Picardy Spaniel dog",
+    "Épagneul Bleu de Picardie dog"
+   ]
+  },
+  {
+   "answer": "Pont-Audemer Spaniel",
+   "tier": 5,
+   "aliases": [
+    "Épagneul de Pont-Audemer",
+    "Pont-Audemer Spaniel dog",
+    "Épagneul de Pont-Audemer dog"
+   ]
+  },
+  {
+   "answer": "Épagneul de Saint-Usuge",
+   "tier": 5,
+   "aliases": [
+    "Saint-Usuge Spaniel",
+    "Épagneul de Saint-Usuge dog",
+    "Saint-Usuge Spaniel dog"
+   ]
+  },
+  {
+   "answer": "Portuguese Pointer",
+   "tier": 5,
+   "aliases": [
+    "Perdigueiro Português",
+    "Portuguese Pointer dog",
+    "Perdigueiro Português dog"
+   ]
+  },
+  {
+   "answer": "Burgos Pointer",
+   "tier": 5,
+   "aliases": [
+    "Perdiguero de Burgos",
+    "Spanish Pointer",
+    "Burgos Pointer dog",
+    "Perdiguero de Burgos dog",
+    "Spanish Pointer dog"
+   ]
+  },
+  {
+   "answer": "Pachón Navarro",
+   "tier": 5,
+   "aliases": [
+    "Navarro Pointer",
+    "Old Spanish Pointer",
+    "Pachón Navarro dog",
+    "Navarro Pointer dog",
+    "Old Spanish Pointer dog"
+   ]
+  },
+  {
+   "answer": "Catalburun",
+   "tier": 5,
+   "aliases": [
+    "Turkish Pointer",
+    "Catalburun dog",
+    "Turkish Pointer dog"
+   ]
+  },
+  {
+   "answer": "Cantabrian Water Dog",
+   "tier": 5,
+   "aliases": [
+    "Perro de Agua Cantábrico",
+    "Perro de Agua Cantábrico dog"
+   ]
+  },
+  {
+   "answer": "Moscow Water Dog",
+   "tier": 5
+  },
+  {
+   "answer": "English Water Spaniel",
+   "tier": 5,
+   "aliases": [
+    "English Water Spaniel dog"
+   ]
+  },
+  {
+   "answer": "Tweed Water Spaniel",
+   "tier": 5,
+   "aliases": [
+    "Tweed Water Spaniel dog"
+   ]
+  },
+  {
+   "answer": "Norfolk Spaniel",
+   "tier": 5,
+   "aliases": [
+    "Norfolk Spaniel dog"
+   ]
+  },
+  {
+   "answer": "Alpine Spaniel",
+   "tier": 5,
+   "aliases": [
+    "Alpine Spaniel dog"
+   ]
+  },
+  {
+   "answer": "Dalbo Dog",
+   "tier": 5,
+   "aliases": [
+    "Dalbohund",
+    "Dalbohund dog"
+   ]
+  },
+  {
+   "answer": "Taigan",
+   "tier": 5,
+   "aliases": [
+    "Kyrgyz Taigan",
+    "Taigan dog",
+    "Kyrgyz Taigan dog"
+   ]
+  },
+  {
+   "answer": "Tazy",
+   "tier": 5,
+   "aliases": [
+    "Kazakh Tazy",
+    "Central Asian Greyhound",
+    "Tasy",
+    "Tazy dog",
+    "Kazakh Tazy dog",
+    "Central Asian Greyhound dog",
+    "Tasy dog"
+   ]
+  },
+  {
+   "answer": "Hortaya Borzaya",
+   "tier": 5,
+   "aliases": [
+    "Hortaya",
+    "Chortai",
+    "Hortaya Borzaya dog",
+    "Hortaya dog",
+    "Chortai dog"
+   ]
+  },
+  {
+   "answer": "Banjara Greyhound",
+   "tier": 5,
+   "aliases": [
+    "Banjara Greyhound dog"
+   ]
+  },
+  {
+   "answer": "South Russian Steppe Hound",
+   "tier": 5,
+   "aliases": [
+    "Stepnaya Borzaya",
+    "South Russian Steppe Hound dog",
+    "Stepnaya Borzaya dog"
+   ]
+  },
+  {
+   "answer": "Toy Trawler Spaniel",
+   "tier": 5,
+   "aliases": [
+    "Toy Trawler Spaniel dog"
+   ]
+  },
+  {
+   "answer": "Smithfield",
+   "tier": 5,
+   "aliases": [
+    "Smithfield Collie",
+    "Smithfield dog",
+    "Smithfield Collie dog"
+   ]
+  },
+  {
+   "answer": "Rastreador Brasileiro",
+   "tier": 5,
+   "aliases": [
+    "Brazilian Tracker",
+    "Rastreador Brasileiro dog",
+    "Brazilian Tracker dog"
+   ]
+  },
+  {
+   "answer": "Chien-gris",
+   "tier": 5,
+   "aliases": [
+    "Grey Royal Hound",
+    "Chien-gris dog",
+    "Grey Royal Hound dog"
+   ]
+  },
+  {
+   "answer": "Marquesan Dog",
+   "tier": 5
+  },
+  {
+   "answer": "Nootka Dog",
+   "tier": 5
+  },
+  {
+   "answer": "Dogo Guatemalteco",
+   "tier": 5,
+   "aliases": [
+    "Guatemalan Dogo"
+   ]
+  },
+  {
+   "answer": "Bulldog Campeiro",
+   "tier": 5,
+   "aliases": [
+    "Campeiro Bulldog"
+   ]
+  },
+  {
+   "answer": "Cão de Gado Transmontano",
+   "tier": 5,
+   "aliases": [
+    "Transmontano Mastiff",
+    "Cão de Gado Transmontano dog",
+    "Transmontano Mastiff dog"
+   ]
+  },
+  {
+   "answer": "Bordoodle",
+   "tier": 5,
+   "aliases": [
+    "Borderdoodle",
+    "Border collie poodle"
+   ]
+  },
+  {
+   "answer": "Pugalier",
+   "tier": 5,
+   "aliases": [
+    "Pug cavalier"
+   ]
+  },
+  {
+   "answer": "Murray River Retriever",
+   "tier": 5,
+   "aliases": [
+    "Murray River Curly Coated Retriever",
+    "Murray River Curly",
+    "Murray Curly",
+    "Murray River Duck Dog"
+   ]
+  },
+  {
+   "answer": "Northern Inuit Dog",
+   "tier": 5,
+   "aliases": [
+    "Northern Inuit"
+   ]
+  },
+  {
+   "answer": "Tamaskan",
+   "tier": 5,
+   "aliases": [
+    "Tamaskan Dog"
+   ]
+  },
+  {
+   "answer": "Utonagan",
+   "tier": 5
+  },
+  {
+   "answer": "Texas Heeler",
+   "tier": 5
+  },
+  {
+   "answer": "Jackabee",
+   "tier": 5
+  },
+  {
+   "answer": "Bugg",
+   "tier": 5
+  },
+  {
+   "answer": "Sprollie",
+   "tier": 5
+  },
+  {
+   "answer": "Cojack",
+   "tier": 5
+  },
+  {
+   "answer": "Pyredoodle",
+   "tier": 5
+  },
+  {
+   "answer": "Huskita",
+   "tier": 5
+  },
+  {
+   "answer": "Horgi",
+   "tier": 5
+  },
+  {
+   "answer": "Borgi",
+   "tier": 5
+  },
+  {
+   "answer": "Auggie",
+   "tier": 5
+  },
+  {
+   "answer": "Boxador",
+   "tier": 5
+  },
+  {
+   "answer": "Maltichon",
+   "tier": 5
+  },
+  {
+   "answer": "Norwegian Lundehund",
+   "tier": 5,
+   "aliases": [
+    "Lundehund",
+    "Puffin dog",
+    "Norwegian Lundehund dog",
+    "Lundehund dog"
+   ]
+  },
+  {
+   "answer": "Turnspit Dog",
+   "tier": 5,
+   "aliases": [
+    "Turnspit",
+    "Kitchen dog",
+    "Vernepator Cur",
+    "Vernepator",
+    "Vernepator Cur dog",
+    "Vernepator dog"
+   ]
+  },
+  {
+   "answer": "Bengal",
+   "tier": 4,
+   "aliases": [
+    "Bengal cat",
+    "Cashmere Bengal",
+    "Bengal Longhair",
+    "Snow Bengal",
+    "Bengal kitten",
+    "Bengal cross",
+    "Bengal x",
+    "Bengal mix"
+   ]
+  },
+  {
+   "answer": "Sphynx",
+   "tier": 4,
+   "aliases": [
+    "Sphinx",
+    "Hairless cat",
+    "Canadian Hairless",
+    "Sphynx cat",
+    "Hairless",
+    "Sphynx hairless",
+    "Naked cat",
+    "Bald cat",
+    "Sphynx kitten",
+    "Sphynx cross",
+    "Sphynx x",
+    "Sphynx mix"
+   ]
+  },
+  {
+   "answer": "British Shorthair",
+   "tier": 4,
+   "aliases": [
+    "British Blue",
+    "British Shorthair cat",
+    "BSH",
+    "British",
+    "British cat",
+    "Blue British Shorthair",
+    "British Shorthair Blue",
+    "British Shorthair kitten",
+    "British Shorthair cross",
+    "British Shorthair x",
+    "British Shorthair mix"
+   ]
+  },
+  {
+   "answer": "Russian Blue",
+   "tier": 4,
+   "aliases": [
+    "Archangel Blue",
+    "Russian Blue cat",
+    "Russian Shorthair",
+    "Archangel Cat",
+    "Foreign Blue",
+    "Russian",
+    "Blue Russian",
+    "Russian Blue kitten",
+    "Russian Blue cross",
+    "Russian Blue x",
+    "Russian Blue mix"
+   ]
+  },
+  {
+   "answer": "Scottish Fold",
+   "tier": 4,
+   "aliases": [
+    "Scottish Fold cat",
+    "Fold",
+    "Highland Fold",
+    "Scottish Fold Longhair",
+    "Coupari",
+    "Lop-eared cat",
+    "Scottish",
+    "Scottish Fold kitten",
+    "Scottish Fold cross",
+    "Scottish Fold x",
+    "Scottish Fold mix"
+   ]
+  },
+  {
+   "answer": "Abyssinian",
+   "tier": 4,
+   "aliases": [
+    "Abyssinian cat",
+    "Aby",
+    "Abyssinian kitten",
+    "Abyssinian cross",
+    "Abyssinian x",
+    "Abyssinian mix"
+   ]
+  },
+  {
+   "answer": "Birman",
+   "tier": 4,
+   "aliases": [
+    "Birman cat",
+    "Sacred Cat of Burma",
+    "Sacred Birman",
+    "Birman kitten",
+    "Birman cross",
+    "Birman x",
+    "Birman mix"
+   ]
+  },
+  {
+   "answer": "Norwegian Forest Cat",
+   "tier": 4,
+   "aliases": [
+    "Wegie",
+    "Norwegian Forest",
+    "Forest cat",
+    "Norsk skogkatt",
+    "Skogkatt",
+    "Norwegian",
+    "Norwegian Skogkatt",
+    "Norwegian Forest kitten",
+    "Norwegian Forest cross",
+    "Norwegian Forest x",
+    "Norwegian Forest mix"
+   ]
+  },
+  {
+   "answer": "Siberian Forest Cat",
+   "tier": 4,
+   "aliases": [
+    "Siberian cat",
+    "Siberian Longhair",
+    "Siberian kitten",
+    "Siberian cross",
+    "Siberian x",
+    "Siberian mix"
+   ]
+  },
+  {
+   "answer": "Exotic Shorthair",
+   "tier": 4,
+   "aliases": [
+    "Exotic",
+    "Exotic Shorthair cat",
+    "Shorthaired Persian",
+    "Exotic Persian",
+    "Exotic Shorthair kitten",
+    "Exotic Shorthair cross",
+    "Exotic Shorthair x",
+    "Exotic Shorthair mix"
+   ]
+  },
+  {
+   "answer": "Devon Rex",
+   "tier": 4,
+   "aliases": [
+    "Devon Rex cat",
+    "Rex",
+    "Rex cat",
+    "Poodle cat",
+    "Devon",
+    "Devon Rex kitten",
+    "Devon Rex cross",
+    "Devon Rex x",
+    "Devon Rex mix"
+   ]
+  },
+  {
+   "answer": "Cornish Rex",
+   "tier": 4,
+   "aliases": [
+    "Cornish Rex cat",
+    "Cornish",
+    "Cornish Rex kitten",
+    "Cornish Rex cross",
+    "Cornish Rex x",
+    "Cornish Rex mix"
+   ]
+  },
+  {
+   "answer": "Savannah",
+   "tier": 4,
+   "aliases": [
+    "Savannah cat",
+    "Ashera",
+    "Savanna cat",
+    "Savannah F1",
+    "F1 Savannah",
+    "Savannah kitten",
+    "Savannah cross",
+    "Savannah x",
+    "Savannah mix"
+   ]
+  },
+  {
+   "answer": "Manx",
+   "tier": 4,
+   "aliases": [
+    "Manx cat",
+    "Rumpy",
+    "Isle of Man cat",
+    "Tailless",
+    "Tailless cat",
+    "No tail",
+    "Short tail",
+    "Manx kitten",
+    "Manx cross",
+    "Manx x",
+    "Manx mix"
+   ]
+  },
+  {
+   "answer": "Himalayan",
+   "tier": 4,
+   "aliases": [
+    "Himmie",
+    "Colourpoint Persian",
+    "Colorpoint Persian",
+    "Himalayan cat",
+    "Colourpoint",
+    "Colorpoint",
+    "Colourpoint Longhair",
+    "Himmy",
+    "Himalayan Persian",
+    "Himalayan kitten",
+    "Himalayan cross",
+    "Himalayan x",
+    "Himalayan mix"
+   ]
+  },
+  {
+   "answer": "American Shorthair",
+   "tier": 4,
+   "aliases": [
+    "American Shorthair cat",
+    "American",
+    "American Shorthair kitten",
+    "American Shorthair cross",
+    "American Shorthair x",
+    "American Shorthair mix"
+   ]
+  },
+  {
+   "answer": "Oriental Shorthair",
+   "tier": 4,
+   "aliases": [
+    "Oriental",
+    "Oriental Shorthair cat",
+    "Foreign White",
+    "Foreign Shorthair",
+    "Oriental Foreign White",
+    "Oriental Bicolour",
+    "Oriental Bicolor",
+    "Oriental Shorthair kitten",
+    "Oriental Shorthair cross",
+    "Oriental Shorthair x",
+    "Oriental Shorthair mix"
+   ]
+  },
+  {
+   "answer": "Turkish Van",
+   "tier": 4,
+   "aliases": [
+    "Van cat",
+    "Turkish Van cat",
+    "Swimming cat",
+    "Turkish swimming cat",
+    "Van",
+    "Turkish Van kitten",
+    "Turkish Van cross",
+    "Turkish Van x",
+    "Turkish Van mix"
+   ]
+  },
+  {
+   "answer": "Turkish Angora",
+   "tier": 4,
+   "aliases": [
+    "Angora",
+    "Ankara cat",
+    "Turkish Angora cat",
+    "Ankara kedisi",
+    "Turkish",
+    "Turkish Angora kitten",
+    "Turkish Angora cross",
+    "Turkish Angora x",
+    "Turkish Angora mix"
+   ]
+  },
+  {
+   "answer": "Bombay",
+   "tier": 4,
+   "aliases": [
+    "Bombay cat",
+    "Black Bombay",
+    "Australian Bombay"
+   ]
+  },
+  {
+   "answer": "Egyptian Mau",
+   "tier": 4,
+   "aliases": [
+    "Mau",
+    "Egyptian Mau cat"
+   ]
+  },
+  {
+   "answer": "Ragamuffin",
+   "tier": 4,
+   "aliases": [
+    "Ragamuffin cat"
+   ]
+  },
+  {
+   "answer": "Somali",
+   "tier": 4,
+   "aliases": [
+    "Somali cat"
+   ]
+  },
+  {
+   "answer": "Balinese",
+   "tier": 4,
+   "aliases": [
+    "Balinese cat",
+    "Longhaired Siamese"
+   ]
+  },
+  {
+   "answer": "Tonkinese",
+   "tier": 4,
+   "aliases": [
+    "Tonkinese cat",
+    "Tonk",
+    "Golden Siamese"
+   ]
+  },
+  {
+   "answer": "Ocicat",
+   "tier": 4,
+   "aliases": [
+    "Ocicat cat"
+   ]
+  },
+  {
+   "answer": "Chartreux",
+   "tier": 4,
+   "aliases": [
+    "Chartreux cat",
+    "Carthusian cat"
+   ]
+  },
+  {
+   "answer": "Singapura",
+   "tier": 4,
+   "aliases": [
+    "Singapura cat",
+    "Drain cat",
+    "Singapore cat"
+   ]
+  },
+  {
+   "answer": "Korat",
+   "tier": 4,
+   "aliases": [
+    "Korat cat",
+    "Si-Sawat",
+    "Thai Lilac",
+    "Malet"
+   ]
+  },
+  {
+   "answer": "Japanese Bobtail",
+   "tier": 4,
+   "aliases": [
+    "Japanese Bobtail cat",
+    "Bobtail cat"
+   ]
+  },
+  {
+   "answer": "American Curl",
+   "tier": 4,
+   "aliases": [
+    "American Curl cat",
+    "Curl",
+    "Curl cat"
+   ]
+  },
+  {
+   "answer": "Selkirk Rex",
+   "tier": 4,
+   "aliases": [
+    "Selkirk Rex cat",
+    "Selkirk"
+   ]
+  },
+  {
+   "answer": "LaPerm",
+   "tier": 4,
+   "aliases": [
+    "LaPerm cat"
+   ]
+  },
+  {
+   "answer": "Munchkin",
+   "tier": 4,
+   "aliases": [
+    "Munchkin cat",
+    "Munchkin Longhair",
+    "Sausage cat",
+    "Dwarf cat"
+   ]
+  },
+  {
+   "answer": "Havana Brown",
+   "tier": 4,
+   "aliases": [
+    "Havana Brown cat",
+    "Havana"
+   ]
+  },
+  {
+   "answer": "Snowshoe",
+   "tier": 4,
+   "aliases": [
+    "Snowshoe cat",
+    "Snowshoe Siamese"
+   ]
+  },
+  {
+   "answer": "Burmilla",
+   "tier": 4,
+   "aliases": [
+    "Burmilla cat",
+    "Asian Shaded"
+   ]
+  },
+  {
+   "answer": "Nebelung",
+   "tier": 4,
+   "aliases": [
+    "Nebelung cat"
+   ]
+  },
+  {
+   "answer": "Toyger",
+   "tier": 4,
+   "aliases": [
+    "Toyger cat"
+   ]
+  },
+  {
+   "answer": "Chausie",
+   "tier": 4,
+   "aliases": [
+    "Chausie cat"
+   ]
+  },
+  {
+   "answer": "Pixie-bob",
+   "tier": 4,
+   "aliases": [
+    "Pixie-bob cat"
+   ]
+  },
+  {
+   "answer": "American Bobtail",
+   "tier": 4,
+   "aliases": [
+    "American Bobtail cat"
+   ]
+  },
+  {
+   "answer": "Kurilian Bobtail",
+   "tier": 4,
+   "aliases": [
+    "Kurilian Bobtail cat",
+    "Kuril Bobtail",
+    "Kuril Islands Bobtail",
+    "Kurilean Bobtail"
+   ]
+  },
+  {
+   "answer": "Peterbald",
+   "tier": 4,
+   "aliases": [
+    "Petersburg Sphynx",
+    "Peterbald cat"
+   ]
+  },
+  {
+   "answer": "Donskoy",
+   "tier": 4,
+   "aliases": [
+    "Don Sphynx",
+    "Donskoy cat",
+    "Don Hairless",
+    "Russian Hairless"
+   ]
+  },
+  {
+   "answer": "British Longhair",
+   "tier": 4,
+   "aliases": [
+    "British Longhair cat"
+   ]
+  },
+  {
+   "answer": "Cymric",
+   "tier": 5,
+   "aliases": [
+    "Cymric cat",
+    "Longhaired Manx",
+    "Manx Longhair"
+   ]
+  },
+  {
+   "answer": "Javanese",
+   "tier": 5,
+   "aliases": [
+    "Javanese cat"
+   ]
+  },
+  {
+   "answer": "Colorpoint Shorthair",
+   "tier": 5,
+   "aliases": [
+    "Colourpoint Shorthair",
+    "Colorpoint Shorthair cat"
+   ]
+  },
+  {
+   "answer": "Oriental Longhair",
+   "tier": 5,
+   "aliases": [
+    "Oriental Longhair cat"
+   ]
+  },
+  {
+   "answer": "Serengeti",
+   "tier": 5,
+   "aliases": [
+    "Serengeti cat"
+   ]
+  },
+  {
+   "answer": "Highlander",
+   "tier": 5,
+   "aliases": [
+    "Highlander cat",
+    "Highland Lynx"
+   ]
+  },
+  {
+   "answer": "Minskin",
+   "tier": 5,
+   "aliases": [
+    "Minskin cat"
+   ]
+  },
+  {
+   "answer": "Bambino",
+   "tier": 5,
+   "aliases": [
+    "Bambino cat"
+   ]
+  },
+  {
+   "answer": "Dwelf",
+   "tier": 5,
+   "aliases": [
+    "Dwelf cat"
+   ]
+  },
+  {
+   "answer": "Ukrainian Levkoy",
+   "tier": 5,
+   "aliases": [
+    "Levkoy",
+    "Ukrainian Levkoy cat"
+   ]
+  },
+  {
+   "answer": "Australian Mist",
+   "tier": 5,
+   "aliases": [
+    "Australian Mist cat",
+    "Spotted Mist",
+    "Aussie Mist",
+    "Australian",
+    "Mist"
+   ]
+  },
+  {
+   "answer": "Asian",
+   "tier": 5,
+   "aliases": [
+    "Asian cat",
+    "Asian Smoke",
+    "Asian Tabby",
+    "Asian Self",
+    "Asian Shorthair"
+   ]
+  },
+  {
+   "answer": "Tiffanie",
+   "tier": 5,
+   "aliases": [
+    "Tiffanie cat",
+    "Asian Semi-longhair",
+    "Asian Longhair",
+    "Burmilla Longhair"
+   ]
+  },
+  {
+   "answer": "European Shorthair",
+   "tier": 5,
+   "aliases": [
+    "Celtic Shorthair",
+    "European Shorthair cat"
+   ]
+  },
+  {
+   "answer": "Exotic Longhair",
+   "tier": 5,
+   "aliases": [
+    "Exotic Longhair cat"
+   ]
+  },
+  {
+   "answer": "Scottish Straight",
+   "tier": 5,
+   "aliases": [
+    "Scottish Straight cat",
+    "Highland Straight",
+    "Scottish Straight Longhair"
+   ]
+  },
+  {
+   "answer": "Neva Masquerade",
+   "tier": 5,
+   "aliases": [
+    "Neva Masquerade cat",
+    "Neva"
+   ]
+  },
+  {
+   "answer": "American Wirehair",
+   "tier": 5,
+   "aliases": [
+    "American Wirehair cat",
+    "Wirehair"
+   ]
+  },
+  {
+   "answer": "Minuet",
+   "tier": 5,
+   "aliases": [
+    "Napoleon",
+    "Minuet cat"
+   ]
+  },
+  {
+   "answer": "German Rex",
+   "tier": 5,
+   "aliases": [
+    "German Rex cat"
+   ]
+  },
+  {
+   "answer": "Chantilly-Tiffany",
+   "tier": 5,
+   "aliases": [
+    "Chantilly-Tiffany cat",
+    "Chantilly",
+    "Tiffany",
+    "Foreign Longhair"
+   ]
+  },
+  {
+   "answer": "Cheetoh",
+   "tier": 5,
+   "aliases": [
+    "Cheetoh cat"
+   ]
+  },
+  {
+   "answer": "Thai",
+   "tier": 5,
+   "aliases": [
+    "Wichienmaat",
+    "Old-style Siamese",
+    "Thai cat",
+    "Traditional Siamese",
+    "Applehead Siamese",
+    "Classic Siamese"
+   ]
+  },
+  {
+   "answer": "European Burmese",
+   "tier": 5,
+   "aliases": [
+    "Burmese (European)"
+   ]
+  },
+  {
+   "answer": "Arabian Mau",
+   "tier": 5,
+   "aliases": [
+    "Arabian Mau cat"
+   ]
+  },
+  {
+   "answer": "Aegean",
+   "tier": 5,
+   "aliases": [
+    "Aegean cat"
+   ]
+  },
+  {
+   "answer": "Cyprus",
+   "tier": 5,
+   "aliases": [
+    "Cyprus cat",
+    "Aphrodite Giant",
+    "Aphrodite",
+    "Aphrodite's Giant"
+   ]
+  },
+  {
+   "answer": "Brazilian Shorthair",
+   "tier": 5,
+   "aliases": [
+    "Brazilian Shorthair cat"
+   ]
+  },
+  {
+   "answer": "Ural Rex",
+   "tier": 5,
+   "aliases": [
+    "Ural Rex cat"
+   ]
+  },
+  {
+   "answer": "Sokoke",
+   "tier": 5,
+   "aliases": [
+    "Sokoke cat",
+    "Sokoke Forest Cat",
+    "Khadzonzos"
+   ]
+  },
+  {
+   "answer": "Ojos Azules",
+   "tier": 5,
+   "aliases": [
+    "Ojos Azules cat"
+   ]
+  },
+  {
+   "answer": "Mekong Bobtail",
+   "tier": 5,
+   "aliases": [
+    "Mekong Bobtail cat",
+    "Thai Bobtail"
+   ]
+  },
+  {
+   "answer": "York Chocolate",
+   "tier": 5,
+   "aliases": [
+    "York Chocolate cat"
+   ]
+  },
+  {
+   "answer": "Bohemian Rex",
+   "tier": 5,
+   "aliases": [
+    "Bohemian Rex cat"
+   ]
+  },
+  {
+   "answer": "Tennessee Rex",
+   "tier": 5,
+   "aliases": [
+    "Tennessee Rex cat"
+   ]
+  },
+  {
+   "answer": "Kinkalow",
+   "tier": 5,
+   "aliases": [
+    "Kinkalow cat"
+   ]
+  },
+  {
+   "answer": "Lambkin",
+   "tier": 5,
+   "aliases": [
+    "Lambkin cat"
+   ]
+  },
+  {
+   "answer": "Skookum",
+   "tier": 5,
+   "aliases": [
+    "Skookum cat"
+   ]
+  },
+  {
+   "answer": "Safari",
+   "tier": 5,
+   "aliases": [
+    "Safari cat"
+   ]
+  },
+  {
+   "answer": "Mandalay",
+   "tier": 5,
+   "aliases": [
+    "Mandalay cat"
+   ]
+  },
+  {
+   "answer": "Raas",
+   "tier": 5,
+   "aliases": [
+    "Raas cat"
+   ]
+  },
+  {
+   "answer": "Toybob",
+   "tier": 5,
+   "aliases": [
+    "Toybob cat",
+    "Toy Bobtail",
+    "Skif-Toy-Bob"
+   ]
+  },
+  {
+   "answer": "Suphalak",
+   "tier": 5,
+   "aliases": [
+    "Suphalak cat"
+   ]
+  },
+  {
+   "answer": "Sam Sawet",
+   "tier": 5,
+   "aliases": [
+    "Sam Sawet cat"
+   ]
+  },
+  {
+   "answer": "Foldex",
+   "tier": 5,
+   "aliases": [
+    "Foldex cat",
+    "Exotic Fold"
+   ]
+  },
+  {
+   "answer": "Kanaani",
+   "tier": 5,
+   "aliases": [
+    "Kanaani cat"
+   ]
+  },
+  {
+   "answer": "Anatolian",
+   "tier": 5,
+   "aliases": [
+    "Anatolian cat",
+    "Turkish Shorthair",
+    "Anatolian Shorthair"
+   ]
+  },
+  {
+   "answer": "Ussuri",
+   "tier": 5,
+   "aliases": [
+    "Ussuri cat"
+   ]
+  },
+  {
+   "answer": "Seychellois",
+   "tier": 5,
+   "aliases": [
+    "Seychellois cat"
+   ]
+  },
+  {
+   "answer": "Dragon Li",
+   "tier": 5,
+   "aliases": [
+    "Chinese Li Hua",
+    "Li Hua",
+    "Li Hua Mao"
+   ]
+  },
+  {
+   "answer": "Karelian Bobtail",
+   "tier": 5
+  },
+  {
+   "answer": "Turkish Vankedisi",
+   "tier": 5,
+   "aliases": [
+    "Vankedisi"
+   ]
+  },
+  {
+   "answer": "Ceylon",
+   "tier": 5,
+   "aliases": [
+    "Ceylon cat",
+    "Ceylonese cat"
+   ]
+  },
+  {
+   "answer": "California Spangled",
+   "tier": 5,
+   "aliases": [
+    "California Spangled Cat",
+    "Spangled cat"
+   ]
+  },
+  {
+   "answer": "Oregon Rex",
+   "tier": 5
+  },
+  {
+   "answer": "Mojave Spotted",
+   "tier": 5
+  },
+  {
+   "answer": "Desert Lynx",
+   "tier": 5
+  },
+  {
+   "answer": "Alpine Lynx",
+   "tier": 5
+  },
+  {
+   "answer": "American Keuda",
+   "tier": 5
+  },
+  {
+   "answer": "American Polydactyl",
+   "tier": 5,
+   "aliases": [
+    "Polydactyl",
+    "Polydactyl cat",
+    "Hemingway cat"
+   ]
+  },
+  {
+   "answer": "Russian White",
+   "tier": 5,
+   "aliases": [
+    "Russian Black",
+    "Russian Tabby"
+   ]
+  },
+  {
+   "answer": "Caracat",
+   "tier": 5
+  },
+  {
+   "answer": "Elf",
+   "tier": 5,
+   "aliases": [
+    "Elf cat"
+   ]
+  },
+  {
+   "answer": "Genetta",
+   "tier": 5
+  },
+  {
+   "answer": "American Ringtail",
+   "tier": 5,
+   "aliases": [
+    "Ringtail Sing-a-Ling"
+   ]
+  },
+  {
+   "answer": "Bahraini Dilmun",
+   "tier": 5,
+   "aliases": [
+    "Dilmun cat",
+    "Dilmun"
+   ]
+  },
+  {
+   "answer": "Kucing Malaysia",
+   "tier": 5
+  },
+  {
+   "answer": "Jungle Curl",
+   "tier": 5
+  },
+  {
+   "answer": "Mohave Bob",
+   "tier": 5,
+   "aliases": [
+    "Mojave Bob"
+   ]
+  },
+  {
+   "answer": "Pantherette",
+   "tier": 5
+  },
+  {
+   "answer": "Australian Tiffanie",
+   "tier": 5
+  },
+  {
+   "answer": "Classicat",
+   "tier": 5
+  },
+  {
+   "answer": "Clippercat",
+   "tier": 5
+  },
+  {
+   "answer": "Lykoi",
+   "tier": 5,
+   "aliases": [
+    "Werewolf cat",
+    "Lykoi cat",
+    "Wolf cat"
+   ]
+  },
+  {
+   "answer": "Khao Manee",
+   "tier": 5,
+   "aliases": [
+    "Khao Plort",
+    "Diamond Eye",
+    "Khao Manee cat"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Pet",
+   "aliases": [
+    "Pets",
+    "Animal",
+    "Animals",
+    "Mammal",
+    "Creature"
+   ],
+   "reason": "Which animal? The deep wants a name."
+  },
+  {
+   "answer": "Dinosaur",
+   "aliases": [
+    "Unicorn",
+    "Pokemon",
+    "Pikachu",
+    "Gremlin",
+    "Mogwai"
+   ],
+   "reason": "Not from any pet shop on the surface."
+  },
+  {
+   "answer": "Brother",
+   "aliases": [
+    "Sister",
+    "Husband",
+    "Wife",
+    "Boyfriend",
+    "Child",
+    "Kids",
+    "Baby",
+    "Human",
+    "Teacher's pet"
+   ],
+   "reason": "Funny, but no."
+  },
+  {
+   "answer": "Whale",
+   "aliases": [
+    "Blue whale",
+    "Giraffe",
+    "Hippo",
+    "Rhino",
+    "Great white shark",
+    "Gorilla",
+    "Polar bear",
+    "Penguin",
+    "Koala",
+    "Platypus"
+   ],
+   "reason": "Nobody keeps one of those at home. Not for long."
+  }
+ ],
+ "decoys": [
+  "Dot",
+  "Cot",
+  "Fist",
+  "Bid",
+  "Hose",
+  "Moose",
+  "Rate"
+ ],
+ "section": "Starters"
+}

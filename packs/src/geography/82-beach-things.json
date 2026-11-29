@@ -1,0 +1,573 @@
+{
+ "id": "geography-beach-things",
+ "text": "Name something you might take to or find at the beach.",
+ "category": "misc",
+ "flavor": "Sand, salt and a towel on fire from the sun. The tide brings in stranger things than these.",
+ "rules": "Anything you would pack for the beach, or see on the sand or in the shallows, by its everyday name.",
+ "answers": [
+  {
+   "answer": "Towel",
+   "aliases": [
+    "Beach towel",
+    "Towels",
+    "Towl"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sunscreen",
+   "aliases": [
+    "Sunblock",
+    "Suncream",
+    "Sunscream",
+    "Sunnies cream",
+    "SPF",
+    "Zinc",
+    "Sun lotion"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sunglasses",
+   "aliases": [
+    "Sunnies",
+    "Shades"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hat",
+   "aliases": [
+    "Sunhat",
+    "Bucket hat",
+    "Cap",
+    "Straw hat"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Umbrella",
+   "aliases": [
+    "Beach umbrella",
+    "Brolly",
+    "Parasol",
+    "Shade tent",
+    "Beach tent",
+    "Cabana"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bucket",
+   "aliases": [
+    "Spade",
+    "Bucket and spade",
+    "Shovel",
+    "Pail"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Swimmers",
+   "aliases": [
+    "Swimsuit",
+    "Bathers",
+    "Togs",
+    "Cozzie",
+    "Cossie",
+    "Bikini",
+    "Boardies",
+    "Board shorts",
+    "Budgie smugglers",
+    "Speedos",
+    "Swimming costume",
+    "Trunks",
+    "Rashie",
+    "Rash vest"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Thongs",
+   "aliases": [
+    "Flip-flops",
+    "Jandals",
+    "Sandals",
+    "Slides",
+    "Slippers"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sand",
+   "aliases": [
+    "Sandcastle",
+    "Sandcastles"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Shells",
+   "aliases": [
+    "Shell",
+    "Seashell",
+    "Seashells"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Surfboard",
+   "aliases": [
+    "Board",
+    "Boogie board",
+    "Bodyboard",
+    "Paddleboard",
+    "SUP",
+    "Skimboard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Esky",
+   "aliases": [
+    "Cooler",
+    "Cool box",
+    "Chilly bin",
+    "Cooler box",
+    "Ice box"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Picnic",
+   "aliases": [
+    "Picnic basket",
+    "Sandwiches",
+    "Snacks",
+    "Lunch",
+    "Fruit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Water bottle",
+   "aliases": [
+    "Water",
+    "Drink",
+    "Drinks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ice cream",
+   "aliases": [
+    "Icy pole",
+    "Ice block",
+    "Ice lolly",
+    "Gelato",
+    "Paddle pop",
+    "Mr Whippy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chips",
+   "aliases": [
+    "Hot chips",
+    "Fish and chips",
+    "Seagulls eating chips"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Seagull",
+   "aliases": [
+    "Seagulls",
+    "Gull",
+    "Gulls"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crab",
+   "aliases": [
+    "Crabs",
+    "Hermit crab",
+    "Soldier crab"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Seaweed",
+   "aliases": [
+    "Kelp"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jellyfish",
+   "aliases": [
+    "Bluebottle",
+    "Bluebottles",
+    "Stinger",
+    "Stingers",
+    "Blubber"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Waves",
+   "aliases": [
+    "Wave",
+    "Surf",
+    "Tide",
+    "Ocean",
+    "Sea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rock pool",
+   "aliases": [
+    "Rock pools",
+    "Rocks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lifeguard",
+   "aliases": [
+    "Lifesaver",
+    "Lifesavers",
+    "Surf lifesaver",
+    "Clubbies",
+    "Lifeguard tower"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flags",
+   "aliases": [
+    "Red and yellow flags",
+    "Between the flags",
+    "Flag"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Beach ball",
+   "aliases": [
+    "Ball",
+    "Footy",
+    "Frisbee",
+    "Cricket set",
+    "Beach cricket",
+    "Bat and ball",
+    "Paddle bat",
+    "Paddle ball",
+    "Volleyball"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kite",
+   "aliases": [
+    "Kites"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Goggles",
+   "aliases": [
+    "Snorkel",
+    "Mask",
+    "Snorkel and mask",
+    "Flippers",
+    "Fins"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Floatie",
+   "aliases": [
+    "Floaties",
+    "Inflatable",
+    "Pool noodle",
+    "Lilo",
+    "Inflatable ring",
+    "Swim ring",
+    "Rubber ring",
+    "Air mattress",
+    "Pool toy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Book",
+   "aliases": [
+    "Magazine",
+    "Novel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Speaker",
+   "aliases": [
+    "Music",
+    "Radio"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Phone",
+   "aliases": [
+    "Camera"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chair",
+   "aliases": [
+    "Beach chair",
+    "Deck chair",
+    "Sun lounger",
+    "Banana lounge",
+    "Lounger"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mat",
+   "aliases": [
+    "Beach mat",
+    "Blanket",
+    "Rug",
+    "Picnic rug"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wetsuit",
+   "aliases": [
+    "Steamer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boat",
+   "aliases": [
+    "Kayak",
+    "Canoe",
+    "Jet ski",
+    "Surf ski"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fishing rod",
+   "aliases": [
+    "Rod",
+    "Fishing line",
+    "Bait",
+    "Esky full of fish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pier",
+   "aliases": [
+    "Jetty",
+    "Wharf",
+    "Boardwalk"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lighthouse",
+   "tier": 2
+  },
+  {
+   "answer": "Sandfly",
+   "aliases": [
+    "Sand flies",
+    "March flies",
+    "Flies",
+    "Mozzies",
+    "Mosquitoes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Starfish",
+   "aliases": [
+    "Sea star",
+    "Sea urchin",
+    "Urchin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dolphin",
+   "aliases": [
+    "Dolphins",
+    "Whale",
+    "Whales",
+    "Seal",
+    "Seals",
+    "Penguin",
+    "Penguins"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shark",
+   "aliases": [
+    "Sharks",
+    "Shark net",
+    "Shark alarm"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Driftwood",
+   "aliases": [
+    "Stick",
+    "Sticks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pebble",
+   "aliases": [
+    "Pebbles",
+    "Stones",
+    "Rock",
+    "Sea glass"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bag",
+   "aliases": [
+    "Beach bag",
+    "Tote"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kiosk",
+   "aliases": [
+    "Kiosk at the beach",
+    "Surf club",
+    "Change rooms",
+    "Showers",
+    "Shower"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sarong",
+   "aliases": [
+    "Kaftan",
+    "Cover-up"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sand dunes",
+   "aliases": [
+    "Dunes",
+    "Dune"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Metal detector",
+   "tier": 2
+  },
+  {
+   "answer": "Message in a bottle",
+   "aliases": [
+    "Bottle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shark egg",
+   "aliases": [
+    "Mermaid's purse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cuttlebone",
+   "aliases": [
+    "Cuttlefish bone"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sand dollar",
+   "aliases": [
+    "Pipi",
+    "Pipis",
+    "Cockles",
+    "Mussels"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sea cucumber",
+   "aliases": [
+    "Anemone",
+    "Sea anemone"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ute on the sand",
+   "aliases": [
+    "Four-wheel drive",
+    "4WD"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pelican",
+   "aliases": [
+    "Pelicans",
+    "Plover",
+    "Oystercatcher"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sandcastle moat",
+   "aliases": [
+    "Moat",
+    "Sand sculpture"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ambergris",
+   "tier": 6,
+   "lore": "Whale-made, waxy and smelly, it washes up on beaches and is worth a fortune to perfume makers."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Beach",
+   "aliases": [
+    "Holiday",
+    "Summer",
+    "Sun",
+    "Sunny",
+    "Hot",
+    "Fun"
+   ],
+   "reason": "The place or the weather. What do you bring?"
+  }
+ ],
+ "section": "World"
+}
