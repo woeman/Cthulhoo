@@ -5168,18 +5168,18 @@
       ],
       "traps": [
         {"answer": "Pirate", "reason": "Every answer here is a pirate. Name one of them."},
-        {"answer": "Jack Sparrow", "aliases": ["Captain Jack Sparrow", "Hector Barbossa", "Barbossa", "Will Turner", "Elizabeth Swann", "Long John Silver", "Captain Flint", "Billy Bones", "Ben Gunn", "Jim Hawkins", "Captain Hook", "James Hook", "Hook", "Smee", "Mr Smee", "Captain Pugwash", "Pugwash", "Dread Pirate Roberts", "Captain Blood", "Peter Blood", "Monkey D. Luffy", "Luffy", "Gol D. Roger", "Captain Feathersword", "Guybrush Threepwood", "LeChuck", "Sandokan", "Pirate King", "Edward Kenway", "Captain Crook", "Pirate Jenny", "One-Eyed Willy", "Captain Barbossa", "Captain Hector Barbossa", "Captain Teague", "Teague", "Captain Silver", "Captain Long John Silver", "Silver", "Long John", "Flint", "Captain Kenway", "Captain Edward Kenway", "Kenway", "Captain Swann", "Captain Sparrow", "Sparrow", "Captain Salazar", "Armando Salazar", "Salazar", "Captain James Hook", "Captain Billy Bones", "Captain Luffy", "Captain Will Turner"], "reason": "A pirate of books, films or cartoons, not of history."},
+        {"answer": "Jack Sparrow", "aliases": ["Captain Jack Sparrow", "Hector Barbossa", "Barbossa", "Will Turner", "Elizabeth Swann", "Long John Silver", "Captain Flint", "Billy Bones", "Ben Gunn", "Jim Hawkins", "Captain Hook", "James Hook", "Hook", "Smee", "Mr Smee", "Captain Pugwash", "Pugwash", "Dread Pirate Roberts", "Captain Blood", "Peter Blood", "Monkey D. Luffy", "Luffy", "Gol D. Roger", "Captain Feathersword", "Guybrush Threepwood", "LeChuck", "Sandokan", "Pirate King", "Edward Kenway", "Captain Crook", "Pirate Jenny", "One-Eyed Willy", "Captain Barbossa", "Captain Hector Barbossa", "Captain Teague", "Teague", "Captain Silver", "Captain Long John Silver", "Silver", "Long John", "Flint", "Captain Kenway", "Captain Edward Kenway", "Kenway", "Captain Swann", "Captain Sparrow", "Sparrow", "Captain Salazar", "Armando Salazar", "Salazar", "Captain James Hook", "Captain Billy Bones", "Captain Luffy", "Captain Will Turner", "Pirate Pete", "Pegleg Pete"], "reason": "A pirate of books, films or cartoons, not of history."},
         {"answer": "Red Rackham", "reason": "A pirate from Tintin. The real Rackham was known as Calico Jack."},
         {"answer": "Davy Jones", "aliases": ["Davy Jones' Locker", "Captain Davy Jones"], "reason": "The sailors' devil of the deep, not a real pirate."},
         {"answer": "Johnny Depp", "aliases": ["Orlando Bloom", "Keira Knightley", "Geoffrey Rush", "Errol Flynn"], "reason": "An actor who played a pirate, not a real one."},
         {"answer": "Peter Pan", "reason": "A boy who fought pirates, not one himself."},
-        {"answer": "Pirates of the Caribbean", "aliases": ["Pirates of Penzance", "Treasure Island", "Black Sails", "Our Flag Means Death", "One Piece", "The Goonies"], "reason": "A story, not a pirate."},
+        {"answer": "Pirates of the Caribbean", "aliases": ["Pirates of Penzance", "Treasure Island", "Black Sails", "Our Flag Means Death", "One Piece", "The Goonies", "Mutiny on the Bounty"], "reason": "A story, not a pirate."},
         {"answer": "Robert Maynard", "aliases": ["Maynard", "Lieutenant Maynard"], "reason": "The naval officer who killed Blackbeard: a pirate hunter, not a pirate."},
-        {"answer": "Horatio Nelson", "aliases": ["Nelson", "Admiral Nelson", "Lord Nelson", "Captain Cook", "James Cook", "Christopher Columbus", "Columbus", "Ferdinand Magellan", "Magellan", "Erik the Red", "Leif Erikson"], "reason": "A navy man or an explorer, not a pirate."},
+        {"answer": "Horatio Nelson", "aliases": ["Nelson", "Admiral Nelson", "Lord Nelson", "Captain Cook", "James Cook", "Christopher Columbus", "Columbus", "Ferdinand Magellan", "Magellan", "Erik the Red", "Leif Erikson", "Abel Tasman", "Matthew Flinders", "William Bligh", "Captain Bligh", "Arthur Phillip", "Captain Arthur Phillip"], "reason": "A navy man or an explorer, not a pirate."},
         {"answer": "Captain Phillips", "aliases": ["Richard Phillips"], "reason": "The captain the pirates seized, not a pirate."},
         {"answer": "Julius Caesar", "aliases": ["Caesar"], "reason": "Taken by pirates as a young man, not one himself. He did come back for them."},
         {"answer": "Hernando de Soto", "aliases": ["Hernán Cortés", "Cortés", "Francisco Pizarro", "Pizarro"], "reason": "A conquistador, not a pirate."},
-        {"answer": "Billy the Kid", "aliases": ["Robin Hood", "Dick Turpin", "Ned Kelly", "Jesse James", "Bonnie and Clyde"], "reason": "An outlaw, but on land, not at sea."},
+        {"answer": "Billy the Kid", "aliases": ["Robin Hood", "Dick Turpin", "Ned Kelly", "Jesse James", "Bonnie and Clyde", "Captain Thunderbolt", "Ben Hall", "Captain Moonlite", "Frank Gardiner"], "reason": "An outlaw, but on land, not at sea."},
         {"answer": "José Gaspar", "aliases": ["Gasparilla"], "reason": "A Florida legend, toasted at Tampa's Gasparilla festival, with no proof he ever lived."},
         {"answer": "Jacquotte Delahaye", "aliases": ["Jacquotte"], "reason": "A Caribbean legend. No record shows she was real."},
         {"answer": "Alfhild", "aliases": ["Awilda", "Alwilda"], "reason": "A princess of Norse legend."},
@@ -5195,7 +5195,10 @@
         {"answer": "Pirate Bay", "aliases": ["Pirate Party"], "reason": "Named after pirates, but with no ship and no sea."},
         {"answer": "Bluebeard", "aliases": ["Captain Bluebeard", "Barbe Bleue"], "reason": "A wife-killer of French folk tale, not a pirate."},
         {"answer": "Sinbad", "aliases": ["Sinbad the Sailor", "Sindbad"], "reason": "A sailor of the Arabian Nights, and not a pirate."},
-        {"answer": "Robinson Crusoe", "aliases": ["Crusoe"], "reason": "A castaway of fiction, not a pirate."}
+        {"answer": "Robinson Crusoe", "aliases": ["Crusoe"], "reason": "A castaway of fiction, not a pirate."},
+        {"answer": "Queen Anne's Revenge", "aliases": ["Whydah", "Whydah Gally", "Adventure Galley", "Royal Fortune", "Golden Hind", "Golden Hinde", "Flying Dutchman"], "reason": "A ship, not a pirate."},
+        {"answer": "Fletcher Christian", "reason": "Led the mutiny on the Bounty, then hid on Pitcairn. A mutineer, not a pirate."},
+        {"answer": "Captain Haddock", "aliases": ["Captain Birdseye", "Captain Barnacles", "Captain Ahab", "Popeye"], "reason": "A sea captain of fiction, and no pirate even there."}
       ]
     },
     {
@@ -5282,7 +5285,7 @@
         {"answer": "Lê Đức Thọ", "tier": 4, "lore": "The only person ever to decline the Peace Prize."},
         {"answer": "Norman Borlaug", "aliases": ["Borlaug"], "tier": 4},
         {"answer": "René Cassin", "aliases": ["Cassin"], "tier": 4},
-        {"answer": "Albert Lutuli", "aliases": ["Luthuli", "Albert Luthuli", "Lutuli", "Chief Albert Luthuli"], "tier": 4},
+        {"answer": "Albert Lutuli", "aliases": ["Luthuli", "Albert Luthuli", "Lutuli", "Chief Albert Luthuli", "Chief Luthuli", "Chief Lutuli"], "tier": 4},
         {"answer": "Philip Noel-Baker", "aliases": ["Noel-Baker"], "tier": 4},
         {"answer": "Ralph Bunche", "aliases": ["Bunche"], "tier": 4},
         {"answer": "Cordell Hull", "aliases": ["Hull"], "tier": 4},
@@ -5348,7 +5351,7 @@
       ],
       "traps": [
         {"answer": "Mahatma Gandhi", "aliases": ["Gandhi", "Mohandas Gandhi", "Mahatma", "Mohandas Karamchand Gandhi", "Ghandi", "Mahatma Ghandi", "Bapu"], "reason": "Never a winner: an omission the Nobel Committee has since publicly regretted."},
-        {"answer": "Greta Thunberg", "aliases": ["Thunberg", "Donald Trump", "Trump", "Volodymyr Zelenskyy", "Zelenskyy", "Zelensky", "Eleanor Roosevelt", "Greta"], "reason": "Nominated, but never a winner."},
+        {"answer": "Greta Thunberg", "aliases": ["Thunberg", "Donald Trump", "Trump", "Volodymyr Zelenskyy", "Zelenskyy", "Zelensky", "Eleanor Roosevelt", "Greta", "Julian Assange", "Assange", "Edward Snowden", "Snowden"], "reason": "Nominated, but never a winner."},
         {"answer": "Franklin D. Roosevelt", "aliases": ["FDR", "Franklin Roosevelt", "Franklin Delano Roosevelt"], "reason": "Not Franklin. The Roosevelt who won was Theodore."},
         {"answer": "Neville Chamberlain", "reason": "Not Neville, though the family did win one."},
         {"answer": "Gunnar Myrdal", "reason": "His Nobel was for economics. His wife's was the peace prize."},
@@ -5358,7 +5361,7 @@
         {"answer": "Marie Curie", "aliases": ["Curie"], "reason": "She won two Nobel Prizes, for Physics and Chemistry, but not for peace."},
         {"answer": "Albert Einstein", "aliases": ["Einstein"], "reason": "His Nobel was for Physics."},
         {"answer": "Alfred Nobel", "aliases": ["Nobel"], "reason": "He founded the prizes, but never won one."},
-        {"answer": "Bono", "aliases": ["Bob Geldof", "Geldof", "John Lennon", "Princess Diana", "Diana", "Pope Francis", "Pope John Paul II", "Václav Havel", "Havel", "Oskar Schindler", "Raoul Wallenberg", "Ronald Reagan", "Tony Blair", "Bill Clinton", "George Mitchell", "Gerry Adams", "Steve Biko", "Clinton", "Blair", "Reagan", "Biko", "Schindler", "Wallenberg", "Lennon", "John Paul II", "Pope John Paul", "Pope Benedict XVI", "Pope Leo XIV", "Angela Merkel", "Merkel", "Alexei Navalny", "Navalny", "Ban Ki-moon", "Rosa Parks", "Florence Nightingale"], "reason": "Never a winner of the Peace Prize."},
+        {"answer": "Bono", "aliases": ["Bob Geldof", "Geldof", "John Lennon", "Princess Diana", "Diana", "Pope Francis", "Pope John Paul II", "Václav Havel", "Havel", "Oskar Schindler", "Raoul Wallenberg", "Ronald Reagan", "Tony Blair", "Bill Clinton", "George Mitchell", "Gerry Adams", "Steve Biko", "Clinton", "Blair", "Reagan", "Biko", "Schindler", "Wallenberg", "Lennon", "John Paul II", "Pope John Paul", "Pope Benedict XVI", "Pope Leo XIV", "Angela Merkel", "Merkel", "Alexei Navalny", "Navalny", "Ban Ki-moon", "Rosa Parks", "Florence Nightingale", "Fred Hollows", "Jacinda Ardern", "Ardern", "Steve Irwin", "Kevin Rudd", "Bob Hawke", "Gough Whitlam", "Malcolm Fraser", "Elon Musk"], "reason": "Never a winner of the Peace Prize."},
         {"answer": "World Health Organization", "aliases": ["WHO", "World Health Organisation", "Greenpeace", "Oxfam", "NATO", "Save the Children", "UNRWA", "International Criminal Court", "UNESCO", "WWF", "League of Nations", "World Bank"], "reason": "Never a winner of the Peace Prize."},
         {"answer": "Rabindranath Tagore", "aliases": ["Tagore"], "reason": "His Nobel was for Literature, in 1913."},
         {"answer": "Aleksandr Solzhenitsyn", "aliases": ["Solzhenitsyn", "Alexander Solzhenitsyn"], "reason": "His Nobel was for Literature, in 1970."}

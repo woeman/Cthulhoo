@@ -6,7 +6,7 @@ Rules: Any god, spirit, demon or creature from the myths and folklore of the Sla
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (145 answers)
+## Accepted now (148 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -16,8 +16,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Perun — Piorun | Peroun
 - Koschei the Deathless — Koschei | Koshchei | Kashchei | Kościej | Kostej | Koschey | Kashchey | Koshchey the Immortal | Koschei the Immortal | Koschei Bessmertny | Kaschei | Koschei the Undying | Kashchei the Undying
 - Domovoi — Domovoy | Domovik | Domowik | Dedushka Domovoi | Dedushka | House spirit
-- Rusalka — Rusalki | Rusalky | Mermaid
-- Leshy — Leshii | Leshiy | Lesovik | Leszy | Lesnik | Leshi | Borovoi | Forest spirit | Lisovyk | Lisovik
+- Rusalka — Rusalki | Rusalky | Mermaid | Water nymph
+- Leshy — Leshii | Leshiy | Lesovik | Leszy | Lesnik | Leshi | Borovoi | Forest spirit | Lisovyk | Lisovik | Leshey
 - Firebird — Zhar-ptitsa | Žar-ptica | Ptak Ohnivák
 - Veles — Volos | Weles | Velez | Veless | Wołos
 - Upir — Upyr | Upiór | Upiro | Wampir | Vampir | Vampire | Vampyr | Upierz
@@ -49,7 +49,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kupala — Kupalo | Ivan Kupala | Kupala Night | Ivan Kupala Day | Kupalle
 - Khors — Hors | Chors | Khorsu
 - Simargl — Semargl | Simargl the winged dog
-- Zorya — Zora | Zorza | Zorya Utrennyaya | Zorya Vechernyaya | Zorya Polunochnaya | Zory | Zoryas
+- Zorya — Zora | Zorza | Zorya Utrennyaya | Zorya Vechernyaya | Zorya Polunochnaya | Zory | Zoryas | Zarya | Zaria
 - Bannik — Bayannik | Baennik | Bath spirit
 - Ovinnik
 - Dvorovoi — Dvorovoy | Dvorovik | Yard spirit
@@ -57,9 +57,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Poludnitsa — Lady Midday | Południca | Polednice | Pschipolnitza
 - Alkonost — Alconost
 - Sirin — Siren bird
-- Gamayun — Gamaiun
+- Gamayun — Gamaiun | Gamayun bird
 - Strzyga — Striga | Strzygoń | Shtriga
-- Likho — One-Eyed Likho | Licho | Likho Odnoglazoye | Liho
+- Likho — One-Eyed Likho | Licho | Likho Odnoglazoye | Liho | Likho One-Eyed
 - Chort — Chert | Čert | Czart | Chyort | Devil | Diabeł | Đavo | Dyavol | Črt
 - Bies — Bes | Biesy
 - Mavka — Navka | Nyavka | Niavka | Mavky | Mavki
@@ -71,7 +71,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 4: obscure (39)
 
-- Rozhanitsy — Rozhenitsy | Rodzanice | Sudice | Sudženice | Narecnice | Rojenitsi | Orisnitsi | Urisnitsi | Narechnitsi
+- Rozhanitsy — Rozhenitsy | Rodzanice | Sudice | Sudženice | Narecnice | Rojenitsi | Orisnitsi | Urisnitsi | Narechnitsi | Sudičky
 - Kostroma
 - Dodola — Dodole | Perperuna | Peperuda
 - Radegast — Radogost | Redigast | Radhošť
@@ -88,7 +88,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Psoglav
 - Ala — Hala | Ale
 - Samodiva — Samovila | Samodivi | Samovili
-- Topielec — Utopiec | Utopce | Topielce
+- Topielec — Utopiec | Utopce | Topielce | Utopenec
 - Skrzat — Skřítek | Skrat | Skrzatek
 - Boginka — Boginki
 - Drekavac
@@ -111,7 +111,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Grey Wolf — Gray Wolf | Sery Volk | Seryi Volk
 - Maslenitsa — Lady Maslenitsa | Maslyana
 
-### Tier 5: expert (54)
+### Tier 5: expert (57)
 
 - Rugievit — Rugiaevit | Ruevit
 - Porevit
@@ -167,13 +167,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dzidzilelya — Dziedzilia | Dzidzileyla
 - Lel — Lelya | Lelia | Polel | Lel and Polel
 - Dziady — Forefathers
+- Aždaja — Azhdaya | Aždaha
+- Polkan
+- Kitovras
 
 ### Tier 6: rare jackpots (2)
 
 - Kurinyy Bog — Kurinyi Bog | Kuriny Bog | Chicken god
 - Zduhać — Zduhach | Stuhać | Vjedogonja
 
-## Refused on purpose (15)
+## Refused on purpose (18)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -189,6 +192,9 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Jack Frost — "English, not Slavic. The Slavs have a frost spirit of their own."
 - Leshen — "The Witcher games' version of an old Slavic forest spirit."
 - Geralt of Rivia | Geralt | Witcher | Yennefer — "A monster hunter from the Witcher books and games, not folklore."
-- Buyan | Kitezh | Iriy | Vyraj | Lukomorye | Prav | Bald Mountain | Thrice-Nine Kingdom — "A place, not a figure."
+- Buyan | Kitezh | Iriy | Vyraj | Lukomorye | Prav | Bald Mountain | Thrice-Nine Kingdom | Nav | Yav — "A place, not a figure."
 - Alatyr | Alatyr stone | Raskovnik | Zbruch Idol | Sword-Kladenets | Fern flower | Koschei's needle — "An object, not a figure."
 - Vrykolakas | Vrykolakes — "Greek folklore, though the Greeks borrowed the word from their Slavic neighbours."
+- Drowner | Drowners | Botchling | Noonwraith | Nightwraith | Godling | Foglet | Water hag | Grave hag — "A monster of the Witcher games, built from older Slavic tales but named for the games."
+- Babushka — "Russian for granny, and English for a headscarf. Not a spirit."
+- Matryoshka | Matryoshka doll | Russian doll | Nesting doll | Babushka doll — "A nesting doll, not a spirit, whatever is hiding in the smallest one."

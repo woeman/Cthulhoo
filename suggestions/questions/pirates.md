@@ -189,23 +189,23 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pier Gerlofs Donia — Grutte Pier | Greate Pier | Big Pier | Pier Gerlofs | Captain Pier Gerlofs Donia | Captain Donia | Captain Grutte Pier | Captain Greate Pier | Captain Big Pier | Captain Pier Gerlofs
 - Hippolyte Bouchard — Hipólito Bouchard | Bouchard | Captain Hippolyte Bouchard | Captain Bouchard | Captain Hipólito Bouchard
 
-## Refused on purpose (29)
+## Refused on purpose (32)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Pirate — "Every answer here is a pirate. Name one of them."
-- Jack Sparrow | Captain Jack Sparrow | Hector Barbossa | Barbossa | Will Turner | Elizabeth Swann | Long John Silver | Captain Flint | Billy Bones | Ben Gunn | Jim Hawkins | Captain Hook | James Hook | Hook | Smee | Mr Smee | Captain Pugwash | Pugwash | Dread Pirate Roberts | Captain Blood | Peter Blood | Monkey D. Luffy | Luffy | Gol D. Roger | Captain Feathersword | Guybrush Threepwood | LeChuck | Sandokan | Pirate King | Edward Kenway | Captain Crook | Pirate Jenny | One-Eyed Willy | Captain Barbossa | Captain Hector Barbossa | Captain Teague | Teague | Captain Silver | Captain Long John Silver | Silver | Long John | Flint | Captain Kenway | Captain Edward Kenway | Kenway | Captain Swann | Captain Sparrow | Sparrow | Captain Salazar | Armando Salazar | Salazar | Captain James Hook | Captain Billy Bones | Captain Luffy | Captain Will Turner — "A pirate of books, films or cartoons, not of history."
+- Jack Sparrow | Captain Jack Sparrow | Hector Barbossa | Barbossa | Will Turner | Elizabeth Swann | Long John Silver | Captain Flint | Billy Bones | Ben Gunn | Jim Hawkins | Captain Hook | James Hook | Hook | Smee | Mr Smee | Captain Pugwash | Pugwash | Dread Pirate Roberts | Captain Blood | Peter Blood | Monkey D. Luffy | Luffy | Gol D. Roger | Captain Feathersword | Guybrush Threepwood | LeChuck | Sandokan | Pirate King | Edward Kenway | Captain Crook | Pirate Jenny | One-Eyed Willy | Captain Barbossa | Captain Hector Barbossa | Captain Teague | Teague | Captain Silver | Captain Long John Silver | Silver | Long John | Flint | Captain Kenway | Captain Edward Kenway | Kenway | Captain Swann | Captain Sparrow | Sparrow | Captain Salazar | Armando Salazar | Salazar | Captain James Hook | Captain Billy Bones | Captain Luffy | Captain Will Turner | Pirate Pete | Pegleg Pete — "A pirate of books, films or cartoons, not of history."
 - Red Rackham — "A pirate from Tintin. The real Rackham was known as Calico Jack."
 - Davy Jones | Davy Jones' Locker | Captain Davy Jones — "The sailors' devil of the deep, not a real pirate."
 - Johnny Depp | Orlando Bloom | Keira Knightley | Geoffrey Rush | Errol Flynn — "An actor who played a pirate, not a real one."
 - Peter Pan — "A boy who fought pirates, not one himself."
-- Pirates of the Caribbean | Pirates of Penzance | Treasure Island | Black Sails | Our Flag Means Death | One Piece | The Goonies — "A story, not a pirate."
+- Pirates of the Caribbean | Pirates of Penzance | Treasure Island | Black Sails | Our Flag Means Death | One Piece | The Goonies | Mutiny on the Bounty — "A story, not a pirate."
 - Robert Maynard | Maynard | Lieutenant Maynard — "The naval officer who killed Blackbeard: a pirate hunter, not a pirate."
-- Horatio Nelson | Nelson | Admiral Nelson | Lord Nelson | Captain Cook | James Cook | Christopher Columbus | Columbus | Ferdinand Magellan | Magellan | Erik the Red | Leif Erikson — "A navy man or an explorer, not a pirate."
+- Horatio Nelson | Nelson | Admiral Nelson | Lord Nelson | Captain Cook | James Cook | Christopher Columbus | Columbus | Ferdinand Magellan | Magellan | Erik the Red | Leif Erikson | Abel Tasman | Matthew Flinders | William Bligh | Captain Bligh | Arthur Phillip | Captain Arthur Phillip — "A navy man or an explorer, not a pirate."
 - Captain Phillips | Richard Phillips — "The captain the pirates seized, not a pirate."
 - Julius Caesar | Caesar — "Taken by pirates as a young man, not one himself. He did come back for them."
 - Hernando de Soto | Hernán Cortés | Cortés | Francisco Pizarro | Pizarro — "A conquistador, not a pirate."
-- Billy the Kid | Robin Hood | Dick Turpin | Ned Kelly | Jesse James | Bonnie and Clyde — "An outlaw, but on land, not at sea."
+- Billy the Kid | Robin Hood | Dick Turpin | Ned Kelly | Jesse James | Bonnie and Clyde | Captain Thunderbolt | Ben Hall | Captain Moonlite | Frank Gardiner — "An outlaw, but on land, not at sea."
 - José Gaspar | Gasparilla — "A Florida legend, toasted at Tampa's Gasparilla festival, with no proof he ever lived."
 - Jacquotte Delahaye | Jacquotte — "A Caribbean legend. No record shows she was real."
 - Alfhild | Awilda | Alwilda — "A princess of Norse legend."
@@ -222,3 +222,6 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Bluebeard | Captain Bluebeard | Barbe Bleue — "A wife-killer of French folk tale, not a pirate."
 - Sinbad | Sinbad the Sailor | Sindbad — "A sailor of the Arabian Nights, and not a pirate."
 - Robinson Crusoe | Crusoe — "A castaway of fiction, not a pirate."
+- Queen Anne's Revenge | Whydah | Whydah Gally | Adventure Galley | Royal Fortune | Golden Hind | Golden Hinde | Flying Dutchman — "A ship, not a pirate."
+- Fletcher Christian — "Led the mutiny on the Bounty, then hid on Pitcairn. A mutineer, not a pirate."
+- Captain Haddock | Captain Birdseye | Captain Barnacles | Captain Ahab | Popeye — "A sea captain of fiction, and no pirate even there."

@@ -12,7 +12,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 1: what most people say (5)
 
-- United States — USA | US | United States of America | America | The States | Estados Unidos
+- United States — USA | US | United States of America | America | The States | Estados Unidos | Murica
 - Canada
 - Mexico — Méjico | United Mexican States | Estados Unidos Mexicanos
 - Brazil — Brasil | Federative Republic of Brazil
@@ -20,7 +20,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 2: common (12)
 
-- Chile
+- Chile — Chilli
 - Peru
 - Colombia — Columbia | Republic of Colombia
 - Cuba
@@ -40,8 +40,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Nicaragua
 - El Salvador — Salvador
 - Haiti — Ayiti | Saint-Domingue
-- Dominican Republic — DR | Dominican | República Dominicana
-- Bahamas — Commonwealth of the Bahamas
+- Dominican Republic — DR | Dominican | República Dominicana | Dominican Rep | Dom Rep
+- Bahamas — Commonwealth of the Bahamas | Bahama Islands
 - Barbados
 - Trinidad and Tobago — Trinidad | Tobago | T&T
 - Belize — British Honduras
@@ -63,7 +63,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Saint Kitts and Nevis — St Kitts and Nevis | Saint Kitts | St Kitts | Saint Christopher and Nevis | St Christopher and Nevis | Nevis
 - Saint Vincent and the Grenadines — St Vincent and the Grenadines | Saint Vincent | St Vincent | SVG
 
-## Refused on purpose (47)
+## Refused on purpose (53)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -111,4 +111,10 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Confederate States | Confederacy | Confederate States of America | CSA — "Gone since 1865."
 - Amazon | Amazonia | Amazon Rainforest — "A river and a rainforest, shared by several countries."
 - District of Columbia | Washington DC | DC — "The US capital district, not a country."
+- California | Florida | New York | New York State | Louisiana | Arizona | Nevada | Colorado | Oregon | Washington State | North Carolina | South Carolina | Virginia | Kentucky | Tennessee | Michigan | Illinois | Montana — "A US state, not a country of its own."
+- New Mexico — "A US state. Without the New, it's the country next door."
+- Mexico City | Buenos Aires | Lima | Bogota | Havana | Santiago | Caracas | Quito | Montevideo | Asunción | La Paz | Kingston | Ottawa | Rio | Rio de Janeiro | São Paulo | Toronto | Vancouver | Montreal | Los Angeles | New York City — "A city. Name the country it's in."
+- Spain | Portugal — "It once ruled much of the Americas, but it's in Europe."
+- Iceland — "It straddles the American and Eurasian plates, but it counts as Europe."
+- Inca Empire | Inca | Incas | Aztec Empire | Aztecs | Aztec | Maya | Mayans | Maya civilisation | Olmecs — "An empire long gone, not a country today."
 - Refused without a reason (near misses of real answers): Guinea | Manama | Juba

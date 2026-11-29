@@ -661,7 +661,9 @@
     "Luthuli",
     "Albert Luthuli",
     "Lutuli",
-    "Chief Albert Luthuli"
+    "Chief Albert Luthuli",
+    "Chief Luthuli",
+    "Chief Lutuli"
    ],
    "tier": 4
   },
@@ -1204,7 +1206,11 @@
     "Zelenskyy",
     "Zelensky",
     "Eleanor Roosevelt",
-    "Greta"
+    "Greta",
+    "Julian Assange",
+    "Assange",
+    "Edward Snowden",
+    "Snowden"
    ],
    "reason": "Nominated, but never a winner."
   },
@@ -1298,7 +1304,16 @@
     "Navalny",
     "Ban Ki-moon",
     "Rosa Parks",
-    "Florence Nightingale"
+    "Florence Nightingale",
+    "Fred Hollows",
+    "Jacinda Ardern",
+    "Ardern",
+    "Steve Irwin",
+    "Kevin Rudd",
+    "Bob Hawke",
+    "Gough Whitlam",
+    "Malcolm Fraser",
+    "Elon Musk"
    ],
    "reason": "Never a winner of the Peace Prize."
   },

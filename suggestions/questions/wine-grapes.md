@@ -6,7 +6,7 @@ Rules: Any grape variety used to make wine, under any of its names. Wine regions
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (368 answers)
+## Accepted now (370 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -15,7 +15,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Chardonnay — Chard | Chardy | Chardonnay grape | Chard grape | Chardy grape | Morillon
 - Merlot — Merlot grape
 - Cabernet Sauvignon — Cab Sauv | Cab Sav | Cabernet Sauv | Cab | Cab Sauvignon | Cabernet Sauvignon grape | Cab Sauv grape | Cab Sav grape | Cabernet Sauv grape | Cab Sauvignon grape | Cabernet | Cabernet grape
-- Sauvignon Blanc — Sauv Blanc | Sav Blanc | Savvy B | Fumé Blanc | Blanc Fumé | Sauvignon Blanc grape | Sauv Blanc grape | Sav Blanc grape | Savvy B grape | Fumé Blanc grape | Blanc Fumé grape | Sauvignon | Sauv | Savvy
+- Sauvignon Blanc — Sauv Blanc | Sav Blanc | Savvy B | Fumé Blanc | Blanc Fumé | Sauvignon Blanc grape | Sauv Blanc grape | Sav Blanc grape | Savvy B grape | Fumé Blanc grape | Blanc Fumé grape | Sauvignon | Sauv | Savvy | Sav | Sav B
 - Pinot Noir — Pinot Nero | Spätburgunder | Blauburgunder | Pinot Noir grape | Pinot Nero grape | Spätburgunder grape | Blauburgunder grape | Pinot | Pinot grape
 - Pinot Gris — Pinot Grigio | Grauburgunder | Ruländer | Grigio | Szürkebarát | Pinot Gris grape | Pinot Grigio grape | Grauburgunder grape | Ruländer grape | Grigio grape | Szürkebarát grape | Pinot G | PG
 - Syrah — Shiraz | Sirah | Syrah grape | Shiraz grape | Sirah grape
@@ -28,15 +28,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Chenin Blanc — Chenin | Steen | Pineau de la Loire | Chenin Blanc grape | Chenin grape | Steen grape | Pineau de la Loire grape
 - Grenache — Garnacha | Garnatxa | Cannonau | Grenache Noir | Garnacha Tinta | Grenache grape | Garnacha grape | Garnatxa grape | Cannonau grape | Grenache Noir grape | Garnacha Tinta grape | Lledoner Pelut
 - Tempranillo — Tinta Roriz | Aragonez | Tinto Fino | Cencibel | Tinta del País | Tinto del País | Ull de Llebre | Tinto de Toro | Tempranillo grape | Tinta Roriz grape | Aragonez grape | Tinto Fino grape | Cencibel grape | Tinta del País grape | Tinto del País grape | Ull de Llebre grape | Tinto de Toro grape
-- Sangiovese — Brunello | Morellino | Prugnolo Gentile | Nielluccio | Sangiovese Grosso | Sangioveto | Sangiovese grape | Brunello grape | Morellino grape | Prugnolo Gentile grape | Nielluccio grape | Sangiovese Grosso grape | Sangioveto grape
+- Sangiovese — Brunello | Morellino | Prugnolo Gentile | Nielluccio | Sangiovese Grosso | Sangioveto | Sangiovese grape | Brunello grape | Morellino grape | Prugnolo Gentile grape | Nielluccio grape | Sangiovese Grosso grape | Sangioveto grape | Sangio
 - Nebbiolo — Spanna | Chiavennasca | Nebbiolo grape | Spanna grape | Chiavennasca grape
 - Cabernet Franc — Cab Franc | Bouchet | Breton | Cabernet Franc grape | Cab Franc grape | Bouchet grape | Breton grape
 - Gewürztraminer — Gewürz | Traminer | Traminer Aromatico | Tramini | Gewürztraminer grape | Gewürz grape | Traminer grape | Traminer Aromatico grape | Tramini grape
 - Viognier — Viognier grape
 - Pinotage — Pinotage grape
 - Gamay — Gamay Noir | Gamay grape | Gamay Noir grape
-- Muscat — Moscato | Moscatel | Muskat | Muskateller | Gelber Muskateller | Muscat Blanc | Muscat Blanc à Petits Grains | Muscat of Alexandria | Muscat d'Alexandrie | Zibibbo | Hanepoot | Moscato Bianco | Muscat de Frontignan | Muscadel | Sárgamuskotály | Moscato d'Asti | Orange Muscat | Black Muscat | Moscatel de Setúbal | Muscat grape | Moscato grape | Moscatel grape | Muskat grape | Muskateller grape | Gelber Muskateller grape | Muscat Blanc grape | Muscat Blanc à Petits Grains grape | Muscat of Alexandria grape | Muscat d'Alexandrie grape | Zibibbo grape | Hanepoot grape | Moscato Bianco grape | Muscat de Frontignan grape | Muscadel grape | Sárgamuskotály grape | Moscato d'Asti grape | Orange Muscat grape | Black Muscat grape | Moscatel de Setúbal grape | Moscatel de Alejandría | Moscato Giallo | Goldmuskateller | Rosenmuskateller | Moscato Rosa | Brown Muscat | Muscat Hamburg | Muscat of Hamburg
-- Sémillon — Sémillon grape
+- Muscat — Moscato | Moscatel | Muskat | Muskateller | Gelber Muskateller | Muscat Blanc | Muscat Blanc à Petits Grains | Muscat of Alexandria | Muscat d'Alexandrie | Zibibbo | Hanepoot | Moscato Bianco | Muscat de Frontignan | Muscadel | Sárgamuskotály | Moscato d'Asti | Orange Muscat | Black Muscat | Moscatel de Setúbal | Muscat grape | Moscato grape | Moscatel grape | Muskat grape | Muskateller grape | Gelber Muskateller grape | Muscat Blanc grape | Muscat Blanc à Petits Grains grape | Muscat of Alexandria grape | Muscat d'Alexandrie grape | Zibibbo grape | Hanepoot grape | Moscato Bianco grape | Muscat de Frontignan grape | Muscadel grape | Sárgamuskotály grape | Moscato d'Asti grape | Orange Muscat grape | Black Muscat grape | Moscatel de Setúbal grape | Moscatel de Alejandría | Moscato Giallo | Goldmuskateller | Rosenmuskateller | Moscato Rosa | Brown Muscat | Muscat Hamburg | Muscat of Hamburg | Frontignac | Frontignan | Muscat à Petits Grains | Rutherglen Muscat | Lexia | Muscat Gordo Blanco | Gordo Blanco | Gordo
+- Sémillon — Sémillon grape | Hunter Semillon | Hunter Valley Semillon | Hunter River Riesling
 - Grüner Veltliner — Grüner | Veltliner | GV | Grüner Veltliner grape | Grüner grape | Veltliner grape | Groovy
 - Albariño — Alvarinho | Albariño grape | Alvarinho grape
 - Carménère — Grande Vidure | Cabernet Gernischt | Carménère grape | Grande Vidure grape | Cabernet Gernischt grape
@@ -84,7 +84,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Xarel·lo — Pansa Blanca | Xarel·lo grape | Pansa Blanca grape
 - Parellada — Parellada grape
 - Palomino — Listán | Palomino Fino | Listán Blanco | Palomino grape | Listán grape | Palomino Fino grape | Listán Blanco grape
-- Pedro Ximénez — PX | Pedro Jiménez | Pedro Ximénez grape | Pedro Jiménez grape
+- Pedro Ximénez — PX | Pedro Jiménez | Pedro Ximénez grape | Pedro Jiménez grape | Pedro
 - Godello — Gouveio | Godello grape | Gouveio grape
 - Mencía — Jaen | Mencía grape | Jaen grape
 - Bobal — Bobal grape
@@ -196,7 +196,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Delaware — Delaware grape
 - Brachetto — Brachetto grape
 
-### Tier 5: expert (192)
+### Tier 5: expert (194)
 
 - Rondinella — Rondinella grape
 - Molinara — Molinara grape
@@ -390,6 +390,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Optima — Optima grape
 - Würzer — Würzer grape
 - Blauer Wildbacher — Wildbacher | Blauer Wildbacher grape | Wildbacher grape
+- Doradillo
+- Crouchen — Clare Riesling | Cape Riesling | Paarl Riesling
 
 ### Tier 6: rare jackpots (2)
 
@@ -404,10 +406,10 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Tokaji | Tokaj — "A Hungarian wine and its region, not a grape."
 - White Zinfandel | White Zin | Blush Zinfandel — "A rosé style, not a grape. Drop the first word."
 - Champagne | Cava | Crémant | Franciacorta | Sekt | Asti | Asti Spumante | Spumante | Cap Classique — "A region and a wine, not a grape."
-- Rioja | Ribera del Duero | Priorat | Rueda | Rías Baixas | Jerez | Toro | Jumilla | Penedès | Navarra | Bordeaux | Burgundy | Bourgogne | Beaujolais | Chablis | Sancerre | Pouilly-Fumé | Pouilly-Fuissé | Vouvray | Rhône | Côtes du Rhône | Châteauneuf-du-Pape | Côte-Rôtie | Condrieu | Gigondas | Médoc | Saint-Émilion | Pomerol | Margaux | Pauillac | Graves | Cahors | Bandol | Tavel | Provence | Alsace | Languedoc | Loire | Jura | Savoie | Mosel | Rheingau | Pfalz | Wachau | Chianti | Chianti Classico | Barolo | Barbaresco | Brunello di Montalcino | Montalcino | Valpolicella | Amarone | Soave | Frascati | Orvieto | Gavi | Etna | Douro | Dão | Alentejo | Vinho Verde | Napa | Napa Valley | Sonoma | Barossa | Barossa Valley | Marlborough | Hawke's Bay | Coonawarra | Hunter Valley | Margaret River | Mendoza | Stellenbosch | Vino Nobile di Montepulciano — "A region, not a grape."
-- Rosé | Rosé wine | Blush | Rosado | Red wine | White wine | Red | White | Orange wine | Sparkling wine | Dessert wine | Fortified wine | Ice wine | Eiswein | Table wine | House wine | Claret | Hock | Sack | Retsina | Vin Santo | Plonk | Natural wine | Organic wine | Beaujolais Nouveau | Late harvest | Spätlese | Auslese | Kabinett | Trockenbeerenauslese | Grand cru — "A style, not a grape."
+- Rioja | Ribera del Duero | Priorat | Rueda | Rías Baixas | Jerez | Toro | Jumilla | Penedès | Navarra | Bordeaux | Burgundy | Bourgogne | Beaujolais | Chablis | Sancerre | Pouilly-Fumé | Pouilly-Fuissé | Vouvray | Rhône | Côtes du Rhône | Châteauneuf-du-Pape | Côte-Rôtie | Condrieu | Gigondas | Médoc | Saint-Émilion | Pomerol | Margaux | Pauillac | Graves | Cahors | Bandol | Tavel | Provence | Alsace | Languedoc | Loire | Jura | Savoie | Mosel | Rheingau | Pfalz | Wachau | Chianti | Chianti Classico | Barolo | Barbaresco | Brunello di Montalcino | Montalcino | Valpolicella | Amarone | Soave | Frascati | Orvieto | Gavi | Etna | Douro | Dão | Alentejo | Vinho Verde | Napa | Napa Valley | Sonoma | Barossa | Barossa Valley | Marlborough | Hawke's Bay | Coonawarra | Hunter Valley | Margaret River | Mendoza | Stellenbosch | Vino Nobile di Montepulciano | Sauternes | Sauterne | Central Otago | McLaren Vale | Yarra Valley | Clare Valley | Eden Valley | Mudgee | Rutherglen | King Valley | Tamar Valley — "A region, not a grape."
+- Rosé | Rosé wine | Blush | Rosado | Red wine | White wine | Red | White | Orange wine | Sparkling wine | Dessert wine | Fortified wine | Ice wine | Eiswein | Table wine | House wine | Claret | Hock | Sack | Retsina | Vin Santo | Plonk | Natural wine | Organic wine | Beaujolais Nouveau | Late harvest | Spätlese | Auslese | Kabinett | Trockenbeerenauslese | Grand cru | Sparkling | Bubbles | Bubbly | Fizz | Goon | Goon bag | Cask wine | Bag of goon | Box wine — "A style, not a grape."
 - Port | Sherry | Madeira | Marsala | Manzanilla | Amontillado | Oloroso | Vermouth | Sangria | Mulled wine | Glühwein | Commandaria — "A style of wine, not a grape."
-- GSM | Meritage | Bordeaux blend | Super Tuscan | Red blend | Field blend | Gemischter Satz | Cuvée | Blend | Bull's Blood | Egri Bikavér — "A blend of grapes, not one."
+- GSM | Meritage | Bordeaux blend | Super Tuscan | Red blend | Field blend | Gemischter Satz | Cuvée | Blend | Bull's Blood | Egri Bikavér | Cab Merlot | Cabernet Merlot | Cab Sav Merlot | Shiraz Viognier | Shiraz Cabernet | Cabernet Shiraz | SBS | SSB | Sem Sav | Sem Sauv | Semillon Sauvignon Blanc | Sauvignon Blanc Semillon — "A blend of grapes, not one."
 - Red Globe | Crimson Seedless | Flame Seedless | Cotton Candy | Autumn Royal | Moon Drops — "A table grape, not one for wine."
 - Elderberry | Elderflower | Damson | Blackberry | Plum | Rhubarb | Dandelion | Parsnip | Gooseberry | Cherry | Apple | Pear | Honey | Rice | Plum wine | Fruit wine | Mead — "Country wines use it, but it isn't a grape."
-- Yellow Tail | Blossom Hill | Echo Falls | Barefoot | Jacob's Creek | Hardys | Casillero del Diablo | Oyster Bay | Cloudy Bay | Kumala | Lindeman's | Blue Nun | Mateus | Black Tower | Lambrini | Buckfast | Two Buck Chuck | Penfolds | Grange | Opus One | Sassicaia | Château Lafite | Pétrus | Dom Pérignon | Moët | Moët & Chandon | Veuve Clicquot | Krug | Bollinger | Cristal | Manischewitz | MD 20/20 | Mad Dog | Thunderbird | Wolf Blass | Campo Viejo | 19 Crimes | Apothic | Kendall-Jackson | Robert Mondavi | Beringer — "A brand, not a grape."
+- Yellow Tail | Blossom Hill | Echo Falls | Barefoot | Jacob's Creek | Hardys | Casillero del Diablo | Oyster Bay | Cloudy Bay | Kumala | Lindeman's | Blue Nun | Mateus | Black Tower | Lambrini | Buckfast | Two Buck Chuck | Penfolds | Grange | Opus One | Sassicaia | Château Lafite | Pétrus | Dom Pérignon | Moët | Moët & Chandon | Veuve Clicquot | Krug | Bollinger | Cristal | Manischewitz | MD 20/20 | Mad Dog | Thunderbird | Wolf Blass | Campo Viejo | 19 Crimes | Apothic | Kendall-Jackson | Robert Mondavi | Beringer | Penfolds Grange | Brown Brothers | Banrock Station | Coolabah | Passion Pop | Fruity Lexia | McGuigan | De Bortoli | Yalumba | Henschke | Hill of Grace | Wynns | Rosemount | Tyrrell's | Kim Crawford | Villa Maria | Stoneleigh | Brancott Estate | Grant Burge | Peter Lehmann | Rawson's Retreat | Seppelt — "A brand, not a grape."

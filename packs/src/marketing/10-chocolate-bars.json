@@ -315,7 +315,8 @@
     "Freddo the Frog bar",
     "Freddo Caramel bar",
     "Cadbury Freddo",
-    "Chocolate Frog"
+    "Chocolate Frog",
+    "Caramel Freddo"
    ],
    "tier": 2,
    "lore": "A frog because, the story goes, a mouse was thought likely to put customers off.",
@@ -1035,7 +1036,8 @@
     "Caramello bar",
     "Caramello Koala bar",
     "Cadbury Caramello",
-    "Hershey's Caramello"
+    "Hershey's Caramello",
+    "Caramelo"
    ],
    "tier": 4
   },
@@ -1084,7 +1086,8 @@
    "aliases": [
     "Whittaker's bar",
     "Whittaker's chocolate",
-    "Whittaker's bar chocolate"
+    "Whittaker's bar chocolate",
+    "Whittaker's Creamy Milk"
    ],
    "tier": 4
   },
@@ -1381,6 +1384,44 @@
     "Thorntons bar chocolate"
    ],
    "tier": 4
+  },
+  {
+   "answer": "Mint Pattie",
+   "aliases": [
+    "Mint Patties",
+    "Mint Patty",
+    "Nestlé Mint Pattie"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Marble",
+   "aliases": [
+    "Cadbury Marble",
+    "Dairy Milk Marble"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bubbly",
+   "aliases": [
+    "Cadbury Bubbly",
+    "Dairy Milk Bubbly"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rocky Road",
+   "aliases": [
+    "Rocky Road bar",
+    "Cadbury Rocky Road"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Marshmallow and chocolate in a slab, sold as a bar by more than one maker. The deep is being lenient."
+    }
+   ]
   },
   {
    "answer": "Idaho Spud",
@@ -2092,7 +2133,8 @@
   {
    "answer": "Peanut Slab",
    "aliases": [
-    "Peanut Slab bar"
+    "Peanut Slab bar",
+    "Whittaker's Peanut Slab"
    ],
    "tier": 5
   },
@@ -2235,6 +2277,21 @@
    "tier": 5
   },
   {
+   "answer": "Rocklea Road",
+   "aliases": [
+    "Darrell Lea Rocklea Road",
+    "Rocklea Road bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Furry Friends",
+   "aliases": [
+    "Cadbury Furry Friends"
+   ],
+   "tier": 5
+  },
+  {
    "answer": "Reggie! Bar",
    "aliases": [
     "Reggie"
@@ -2277,7 +2334,9 @@
     "Rowntree's",
     "Mondelez",
     "Ferrero",
-    "Mars Wrigley"
+    "Mars Wrigley",
+    "Darrell Lea",
+    "Haigh's"
    ],
    "reason": "A maker, not a bar. Which of its bars?"
   },
@@ -2311,7 +2370,9 @@
     "Astros",
     "Twirl Bites",
     "Galaxy Minstrels",
-    "Pineapple Lumps"
+    "Pineapple Lumps",
+    "Clinkers",
+    "Crunchie Rocks"
    ],
    "reason": "A bag of chocolates, not a bar."
   },
@@ -2441,7 +2502,11 @@
     "Klondike",
     "Viennetta",
     "Solero",
-    "Golden Gaytime"
+    "Golden Gaytime",
+    "Choc Wedge",
+    "Paddle Pop",
+    "Bubble O'Bill",
+    "Monaco Bar"
    ],
    "reason": "An ice cream, however much chocolate is on it."
   },
@@ -2496,6 +2561,9 @@
   },
   {
    "answer": "Knoppers",
+   "aliases": [
+    "Hanuta"
+   ],
    "reason": "A filled wafer with no chocolate coating, not a bar."
   }
  ],
