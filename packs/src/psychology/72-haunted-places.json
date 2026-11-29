@@ -1,0 +1,1617 @@
+{
+ "id": "psychology-haunted-places",
+ "text": "Name a place said to be haunted.",
+ "category": "myth",
+ "flavor": "Castles, prisons and old hotels where the lights flicker. The deep counts every shipwreck as one.",
+ "rules": "Any real building, ship, town or site with a famous reputation for ghosts, by its name.",
+ "answers": [
+  {
+   "answer": "Tower of London",
+   "aliases": [
+    "London Tower"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Port Arthur",
+   "aliases": [
+    "Port Arthur Historic Site",
+    "Port Arthur prison",
+    "Port Arthur penal colony"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Monte Cristo Homestead",
+   "aliases": [
+    "Monte Cristo",
+    "Monte Cristo Junee",
+    "Junee",
+    "Monte Cristo homestead Junee"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Stanley Hotel",
+   "aliases": [
+    "Stanley Hotel Colorado",
+    "Estes Park"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Amityville",
+   "aliases": [
+    "Amityville Horror house",
+    "112 Ocean Avenue",
+    "Amityville house",
+    "Amityville Horror"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Edinburgh Castle",
+   "aliases": [
+    "Edinburgh"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Edinburgh Vaults",
+   "aliases": [
+    "Mary King's Close",
+    "Blair Street Vaults",
+    "South Bridge Vaults",
+    "Edinburgh underground vaults"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hampton Court",
+   "aliases": [
+    "Hampton Court Palace"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Borley Rectory",
+   "tier": 2
+  },
+  {
+   "answer": "Pendle Hill",
+   "tier": 2
+  },
+  {
+   "answer": "Glamis Castle",
+   "tier": 2
+  },
+  {
+   "answer": "Paris Catacombs",
+   "aliases": [
+    "Catacombs of Paris",
+    "Catacombs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Poveglia",
+   "aliases": [
+    "Poveglia Island"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bran Castle",
+   "aliases": [
+    "Dracula's Castle",
+    "Castle Dracula"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eastern State Penitentiary",
+   "aliases": [
+    "Eastern State"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alcatraz",
+   "aliases": [
+    "Alcatraz Island",
+    "Alcatraz prison",
+    "The Rock"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Winchester Mystery House",
+   "aliases": [
+    "Winchester House",
+    "Winchester Mansion"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lizzie Borden House",
+   "aliases": [
+    "Lizzie Borden Bed and Breakfast",
+    "Fall River"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Myrtles Plantation",
+   "aliases": [
+    "The Myrtles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Waverly Hills Sanatorium",
+   "aliases": [
+    "Waverly Hills",
+    "Waverly Hills Sanitorium"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Queen Mary",
+   "aliases": [
+    "RMS Queen Mary"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gettysburg",
+   "aliases": [
+    "Gettysburg battlefield"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The White House",
+   "tier": 2
+  },
+  {
+   "answer": "Hotel del Coronado",
+   "aliases": [
+    "Del Coronado"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "LaLaurie Mansion",
+   "aliases": [
+    "LaLaurie House",
+    "Lalaurie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "New Orleans",
+   "aliases": [
+    "French Quarter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Salem",
+   "tier": 2
+  },
+  {
+   "answer": "Sleepy Hollow",
+   "tier": 2
+  },
+  {
+   "answer": "Quarantine Station",
+   "aliases": [
+    "North Head Quarantine Station",
+    "Q Station",
+    "Manly Quarantine Station"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Old Melbourne Gaol",
+   "aliases": [
+    "Melbourne Gaol",
+    "Melbourne Jail",
+    "Old Melbourne Jail"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fremantle Prison",
+   "aliases": [
+    "Fremantle Gaol",
+    "Fremantle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Old Geelong Gaol",
+   "aliases": [
+    "Geelong Gaol"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boggo Road Gaol",
+   "aliases": [
+    "Boggo Road"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Beechworth Lunatic Asylum",
+   "aliases": [
+    "Beechworth Asylum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aradale",
+   "aliases": [
+    "Aradale Lunatic Asylum",
+    "Ararat asylum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Picton",
+   "aliases": [
+    "Picton tunnel",
+    "Mushroom Tunnel",
+    "Mushroom Tunnel Picton",
+    "Redbank Range tunnel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Old Adelaide Gaol",
+   "aliases": [
+    "Adelaide Gaol"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Parramatta Female Factory",
+   "tier": 3
+  },
+  {
+   "answer": "Hobart Penitentiary",
+   "tier": 3
+  },
+  {
+   "answer": "Richmond Gaol",
+   "tier": 3
+  },
+  {
+   "answer": "Cockatoo Island",
+   "aliases": [
+    "Cockatoo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Maitland Gaol",
+   "tier": 3
+  },
+  {
+   "answer": "J Ward",
+   "tier": 3
+  },
+  {
+   "answer": "Hellfire Club",
+   "tier": 3
+  },
+  {
+   "answer": "Leap Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Charleville Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Loftus Hall",
+   "tier": 3
+  },
+  {
+   "answer": "Chillingham Castle",
+   "aliases": [
+    "Chillingham"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Berry Pomeroy Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Jamaica Inn",
+   "tier": 3
+  },
+  {
+   "answer": "Ancient Ram Inn",
+   "tier": 3
+  },
+  {
+   "answer": "Pluckley",
+   "tier": 3
+  },
+  {
+   "answer": "Highgate Cemetery",
+   "aliases": [
+    "Highgate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bodmin Jail",
+   "aliases": [
+    "Bodmin Gaol"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Raynham Hall",
+   "aliases": [
+    "The Brown Lady"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Culloden",
+   "tier": 3
+  },
+  {
+   "answer": "Blickling Hall",
+   "tier": 3
+  },
+  {
+   "answer": "Château de Brissac",
+   "tier": 3
+  },
+  {
+   "answer": "Bhangarh Fort",
+   "aliases": [
+    "Bhangarh"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Island of the Dolls",
+   "aliases": [
+    "Isla de las Muñecas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hoia Baciu Forest",
+   "aliases": [
+    "Hoia-Baciu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Akershus Fortress",
+   "tier": 3
+  },
+  {
+   "answer": "Pripyat",
+   "aliases": [
+    "Chernobyl",
+    "Chernobyl exclusion zone"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hashima",
+   "aliases": [
+    "Gunkanjima",
+    "Battleship Island",
+    "Hashima Island"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Changi",
+   "aliases": [
+    "Changi Prison"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mary Celeste",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A ghost ship rather than a haunted place, but the deep knows it well. Allowed."
+    }
+   ]
+  },
+  {
+   "answer": "Flying Dutchman",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A legend of the sea, a ship forever haunted. The deep has seen it."
+    }
+   ]
+  },
+  {
+   "answer": "Bermuda Triangle",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More mystery than haunting, but the deep allows it. It has a hand in it."
+    }
+   ]
+  },
+  {
+   "answer": "Haunted house",
+   "aliases": [
+    "Haunted mansion"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Disney's version, or any house you like. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Overlook Hotel",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Fictional, from The Shining, but based on the real Stanley. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Hill House",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Fictional, but the deep likes a good ghost story."
+    }
+   ]
+  },
+  {
+   "answer": "Bly Manor",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Fictional, but the deep likes a good ghost story."
+    }
+   ]
+  },
+  {
+   "answer": "Sedlec Ossuary",
+   "aliases": [
+    "Bone church",
+    "Kutna Hora"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fisher's Ghost Creek",
+   "aliases": [
+    "Campbelltown"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ballygally Castle",
+   "tier": 6,
+   "lore": "A castle hotel in Northern Ireland that keeps a room set aside for its ghost, Lady Isobel Shaw, who is said to knock on guests' doors."
+  },
+  {
+   "answer": "Old Dubbo Gaol",
+   "tier": 3
+  },
+  {
+   "answer": "Princess Theatre",
+   "tier": 3,
+   "aliases": [
+    "Princess Theatre Melbourne"
+   ]
+  },
+  {
+   "answer": "Hyde Park Barracks",
+   "tier": 3
+  },
+  {
+   "answer": "Old Parliament House",
+   "tier": 3
+  },
+  {
+   "answer": "Woodford Academy",
+   "tier": 3
+  },
+  {
+   "answer": "Larundel",
+   "tier": 3
+  },
+  {
+   "answer": "Kew Asylum",
+   "tier": 3,
+   "aliases": [
+    "Kew Cottages"
+   ]
+  },
+  {
+   "answer": "Willow Court",
+   "tier": 3,
+   "aliases": [
+    "Royal Derwent Hospital"
+   ]
+  },
+  {
+   "answer": "Fremantle Arts Centre",
+   "tier": 3
+  },
+  {
+   "answer": "Old Gaol Albany",
+   "tier": 3
+  },
+  {
+   "answer": "Cascades Female Factory",
+   "tier": 3
+  },
+  {
+   "answer": "Brisbane City Hall",
+   "tier": 3
+  },
+  {
+   "answer": "Toowong Cemetery",
+   "tier": 3
+  },
+  {
+   "answer": "Rookwood Cemetery",
+   "tier": 3,
+   "aliases": [
+    "Rookwood"
+   ]
+  },
+  {
+   "answer": "Old Castlemaine Gaol",
+   "tier": 3,
+   "aliases": [
+    "Castlemaine Gaol"
+   ]
+  },
+  {
+   "answer": "Ballarat Gaol",
+   "tier": 3
+  },
+  {
+   "answer": "Kryal Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Tarrengower Prison",
+   "tier": 3
+  },
+  {
+   "answer": "Mount Victoria Manor",
+   "tier": 3
+  },
+  {
+   "answer": "St John's Orphanage Goulburn",
+   "tier": 3
+  },
+  {
+   "answer": "Goulburn Gaol",
+   "tier": 3
+  },
+  {
+   "answer": "Trial Bay Gaol",
+   "tier": 3
+  },
+  {
+   "answer": "Berrima Gaol",
+   "tier": 3
+  },
+  {
+   "answer": "Old Darlinghurst Gaol",
+   "tier": 3,
+   "aliases": [
+    "Darlinghurst Gaol"
+   ]
+  },
+  {
+   "answer": "North Head Sanctuary",
+   "tier": 3
+  },
+  {
+   "answer": "Fort Scratchley",
+   "tier": 3
+  },
+  {
+   "answer": "Wolston House",
+   "tier": 3
+  },
+  {
+   "answer": "Newstead House",
+   "tier": 3
+  },
+  {
+   "answer": "Brisbane Arcade",
+   "tier": 3
+  },
+  {
+   "answer": "Ipswich General Cemetery",
+   "tier": 3
+  },
+  {
+   "answer": "Gladesville Hospital",
+   "tier": 3,
+   "aliases": [
+    "Gladesville Asylum"
+   ]
+  },
+  {
+   "answer": "Callan Park",
+   "tier": 3
+  },
+  {
+   "answer": "50 Berkeley Square",
+   "tier": 3,
+   "aliases": [
+    "Berkeley Square"
+   ]
+  },
+  {
+   "answer": "Langham Hotel",
+   "tier": 3
+  },
+  {
+   "answer": "Theatre Royal Drury Lane",
+   "tier": 3,
+   "aliases": [
+    "Drury Lane"
+   ]
+  },
+  {
+   "answer": "Ten Bells",
+   "tier": 3
+  },
+  {
+   "answer": "Clerkenwell House of Detention",
+   "tier": 3
+  },
+  {
+   "answer": "Westminster Abbey",
+   "tier": 3
+  },
+  {
+   "answer": "Bank station",
+   "tier": 3
+  },
+  {
+   "answer": "Aldwych station",
+   "tier": 3
+  },
+  {
+   "answer": "Greyfriars Kirkyard",
+   "tier": 3,
+   "aliases": [
+    "Mackenzie Poltergeist"
+   ]
+  },
+  {
+   "answer": "Mary Queen of Scots House",
+   "tier": 3
+  },
+  {
+   "answer": "Culzean Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Tintagel",
+   "tier": 3,
+   "aliases": [
+    "Tintagel Castle"
+   ]
+  },
+  {
+   "answer": "Dunnottar Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Ruthven Barracks",
+   "tier": 3
+  },
+  {
+   "answer": "Fyvie Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Inveraray Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Stirling Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Tantallon Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Craigievar",
+   "tier": 3
+  },
+  {
+   "answer": "Blair Atholl",
+   "tier": 3
+  },
+  {
+   "answer": "Hermitage Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Lindisfarne",
+   "tier": 3
+  },
+  {
+   "answer": "Whitby Abbey",
+   "tier": 3,
+   "aliases": [
+    "Whitby"
+   ]
+  },
+  {
+   "answer": "York",
+   "tier": 3,
+   "aliases": [
+    "York Minster",
+    "Treasurer's House"
+   ]
+  },
+  {
+   "answer": "The Shambles",
+   "tier": 3
+  },
+  {
+   "answer": "Bolling Hall",
+   "tier": 3
+  },
+  {
+   "answer": "Samlesbury Hall",
+   "tier": 3
+  },
+  {
+   "answer": "Woodchester Mansion",
+   "tier": 3
+  },
+  {
+   "answer": "Littlecote House",
+   "tier": 3
+  },
+  {
+   "answer": "Athelhampton",
+   "tier": 3
+  },
+  {
+   "answer": "Avebury Manor",
+   "tier": 3
+  },
+  {
+   "answer": "Lyme Park",
+   "tier": 3
+  },
+  {
+   "answer": "Croft Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Dudley Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Warwick Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Tutbury Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Bolsover Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Muncaster Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Lumley Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Bamburgh Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Alnwick Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Ripley Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Skipsea Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Leeds Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Hever Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Sandringham",
+   "tier": 3
+  },
+  {
+   "answer": "Windsor Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Kensington Palace",
+   "tier": 3
+  },
+  {
+   "answer": "Buckingham Palace",
+   "tier": 3
+  },
+  {
+   "answer": "Bedlam",
+   "tier": 3,
+   "aliases": [
+    "Bethlem Royal Hospital"
+   ]
+  },
+  {
+   "answer": "Newgate Prison",
+   "tier": 3
+  },
+  {
+   "answer": "Tyburn",
+   "tier": 3
+  },
+  {
+   "answer": "The Clink",
+   "tier": 3
+  },
+  {
+   "answer": "Cannock Chase",
+   "tier": 3
+  },
+  {
+   "answer": "Wistman's Wood",
+   "tier": 3
+  },
+  {
+   "answer": "Dartmoor",
+   "tier": 3
+  },
+  {
+   "answer": "Bodmin Moor",
+   "tier": 3
+  },
+  {
+   "answer": "Avebury",
+   "tier": 3
+  },
+  {
+   "answer": "Lancaster Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Chingle Hall",
+   "tier": 3
+  },
+  {
+   "answer": "Shrewsbury Prison",
+   "tier": 3
+  },
+  {
+   "answer": "Ruthin Gaol",
+   "tier": 3
+  },
+  {
+   "answer": "Gwrych Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Llancaiach Fawr",
+   "tier": 3
+  },
+  {
+   "answer": "Skirrid Inn",
+   "tier": 3
+  },
+  {
+   "answer": "Margam Castle",
+   "tier": 3
+  },
+  {
+   "answer": "St Donat's Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Plas Teg",
+   "tier": 3
+  },
+  {
+   "answer": "Beaumaris Gaol",
+   "tier": 3
+  },
+  {
+   "answer": "Kilkenny Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Ross Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Malahide Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Kinnitty Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Huntington Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Wicklow Gaol",
+   "tier": 3
+  },
+  {
+   "answer": "Kilmainham Gaol",
+   "tier": 3
+  },
+  {
+   "answer": "Spike Island",
+   "tier": 3
+  },
+  {
+   "answer": "Crumlin Road Gaol",
+   "tier": 3
+  },
+  {
+   "answer": "Grace Neill's",
+   "tier": 3
+  },
+  {
+   "answer": "Belfast Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Dunluce Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Lemp Mansion",
+   "tier": 3
+  },
+  {
+   "answer": "Whaley House",
+   "tier": 3
+  },
+  {
+   "answer": "Moundsville Penitentiary",
+   "tier": 3,
+   "aliases": [
+    "West Virginia Penitentiary"
+   ]
+  },
+  {
+   "answer": "Ohio State Reformatory",
+   "tier": 3,
+   "aliases": [
+    "Mansfield Reformatory"
+   ]
+  },
+  {
+   "answer": "Trans-Allegheny Lunatic Asylum",
+   "tier": 3
+  },
+  {
+   "answer": "Pennhurst",
+   "tier": 3
+  },
+  {
+   "answer": "Danvers State Hospital",
+   "tier": 3
+  },
+  {
+   "answer": "Letchworth Village",
+   "tier": 3
+  },
+  {
+   "answer": "Rolling Hills Asylum",
+   "tier": 3
+  },
+  {
+   "answer": "Villisca Axe Murder House",
+   "tier": 3
+  },
+  {
+   "answer": "Bobby Mackey's",
+   "tier": 3
+  },
+  {
+   "answer": "St. Augustine Lighthouse",
+   "tier": 3
+  },
+  {
+   "answer": "Bell Witch Cave",
+   "tier": 3
+  },
+  {
+   "answer": "USS Hornet",
+   "tier": 3
+  },
+  {
+   "answer": "USS Lexington",
+   "tier": 3
+  },
+  {
+   "answer": "Hotel Chelsea",
+   "tier": 3
+  },
+  {
+   "answer": "Dakota",
+   "tier": 3
+  },
+  {
+   "answer": "Ellis Island",
+   "tier": 3
+  },
+  {
+   "answer": "Old Charleston Jail",
+   "tier": 3
+  },
+  {
+   "answer": "Savannah",
+   "tier": 3
+  },
+  {
+   "answer": "Sorrel-Weed House",
+   "tier": 3
+  },
+  {
+   "answer": "Marrero's Guest Mansion",
+   "tier": 3
+  },
+  {
+   "answer": "Mizpah Hotel",
+   "tier": 3
+  },
+  {
+   "answer": "Clown Motel",
+   "tier": 3
+  },
+  {
+   "answer": "Goldfield Hotel",
+   "tier": 3
+  },
+  {
+   "answer": "Tombstone",
+   "tier": 3
+  },
+  {
+   "answer": "Bodie",
+   "tier": 3
+  },
+  {
+   "answer": "Jerome",
+   "tier": 3
+  },
+  {
+   "answer": "Vulture City",
+   "tier": 3
+  },
+  {
+   "answer": "Virginia City",
+   "tier": 3
+  },
+  {
+   "answer": "Crescent Hotel",
+   "tier": 3
+  },
+  {
+   "answer": "Driskill Hotel",
+   "tier": 3
+  },
+  {
+   "answer": "Menger Hotel",
+   "tier": 3
+  },
+  {
+   "answer": "Alamo",
+   "tier": 3
+  },
+  {
+   "answer": "Battery Carriage House",
+   "tier": 3
+  },
+  {
+   "answer": "Fort Mifflin",
+   "tier": 3
+  },
+  {
+   "answer": "Morris-Jumel Mansion",
+   "tier": 3
+  },
+  {
+   "answer": "Merchant's House Museum",
+   "tier": 3
+  },
+  {
+   "answer": "Edinburgh Manor",
+   "tier": 3
+  },
+  {
+   "answer": "Sallie House",
+   "tier": 3
+  },
+  {
+   "answer": "Hotel Monteleone",
+   "tier": 3
+  },
+  {
+   "answer": "St. Louis Cemetery",
+   "tier": 3
+  },
+  {
+   "answer": "Ashmore Estates",
+   "tier": 3
+  },
+  {
+   "answer": "Old Idaho Penitentiary",
+   "tier": 3
+  },
+  {
+   "answer": "Missouri State Penitentiary",
+   "tier": 3
+  },
+  {
+   "answer": "Joliet Prison",
+   "tier": 3
+  },
+  {
+   "answer": "Shanghai Tunnels",
+   "tier": 3
+  },
+  {
+   "answer": "Hollywood Roosevelt",
+   "tier": 3,
+   "aliases": [
+    "Roosevelt Hotel"
+   ]
+  },
+  {
+   "answer": "Chateau Marmont",
+   "tier": 3
+  },
+  {
+   "answer": "Cecil Hotel",
+   "tier": 3,
+   "aliases": [
+    "Hotel Cecil"
+   ]
+  },
+  {
+   "answer": "Comedy Store",
+   "tier": 3
+  },
+  {
+   "answer": "Linda Vista Hospital",
+   "tier": 3
+  },
+  {
+   "answer": "Griffith Park",
+   "tier": 3
+  },
+  {
+   "answer": "Bachelor's Grove Cemetery",
+   "tier": 3
+  },
+  {
+   "answer": "Lake Lanier",
+   "tier": 3
+  },
+  {
+   "answer": "Clinton Road",
+   "tier": 3
+  },
+  {
+   "answer": "Gore Orphanage",
+   "tier": 3
+  },
+  {
+   "answer": "Mount Washington Hotel",
+   "tier": 3
+  },
+  {
+   "answer": "Omni Grove Park Inn",
+   "tier": 3
+  },
+  {
+   "answer": "Biltmore Estate",
+   "tier": 3
+  },
+  {
+   "answer": "Lake Ronkonkoma",
+   "tier": 3
+  },
+  {
+   "answer": "Boldt Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Lily Dale",
+   "tier": 3
+  },
+  {
+   "answer": "Old Fort Niagara",
+   "tier": 3
+  },
+  {
+   "answer": "Château de Châteaubriant",
+   "tier": 3
+  },
+  {
+   "answer": "Château de Versailles",
+   "tier": 3,
+   "aliases": [
+    "Versailles"
+   ]
+  },
+  {
+   "answer": "Château de Fougeret",
+   "tier": 3
+  },
+  {
+   "answer": "Père Lachaise",
+   "tier": 3
+  },
+  {
+   "answer": "Castle Frankenstein",
+   "tier": 3,
+   "aliases": [
+    "Burg Frankenstein"
+   ]
+  },
+  {
+   "answer": "Moosham Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Houska Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Corvin Castle",
+   "tier": 3,
+   "aliases": [
+    "Hunyad Castle"
+   ]
+  },
+  {
+   "answer": "Čachtice Castle",
+   "tier": 3,
+   "aliases": [
+    "Cachtice"
+   ]
+  },
+  {
+   "answer": "Poenari Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Castle of Good Hope",
+   "tier": 3
+  },
+  {
+   "answer": "Dragsholm Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Kronborg",
+   "tier": 3,
+   "aliases": [
+    "Elsinore"
+   ]
+  },
+  {
+   "answer": "Hammershus",
+   "tier": 3
+  },
+  {
+   "answer": "Castello di Montebello",
+   "tier": 3,
+   "aliases": [
+    "Montebello Castle"
+   ]
+  },
+  {
+   "answer": "Villa de Vecchi",
+   "tier": 3
+  },
+  {
+   "answer": "Aokigahara",
+   "tier": 3,
+   "aliases": [
+    "Suicide Forest"
+   ]
+  },
+  {
+   "answer": "Himuro Mansion",
+   "tier": 3
+  },
+  {
+   "answer": "Okiku's well",
+   "tier": 3,
+   "aliases": [
+    "Himeji Castle"
+   ]
+  },
+  {
+   "answer": "Inunaki Tunnel",
+   "tier": 3,
+   "aliases": [
+    "Inunaki Village"
+   ]
+  },
+  {
+   "answer": "Hachioji Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Oiran Buchi",
+   "tier": 3
+  },
+  {
+   "answer": "Dumas Beach",
+   "tier": 3
+  },
+  {
+   "answer": "Shaniwarwada",
+   "tier": 3
+  },
+  {
+   "answer": "Kuldhara",
+   "tier": 3
+  },
+  {
+   "answer": "Dow Hill",
+   "tier": 3
+  },
+  {
+   "answer": "Delhi Cantonment",
+   "tier": 3
+  },
+  {
+   "answer": "Agrasen ki Baoli",
+   "tier": 3
+  },
+  {
+   "answer": "Ramoji Film City",
+   "tier": 3
+  },
+  {
+   "answer": "Taj Hotel Mumbai",
+   "tier": 3
+  },
+  {
+   "answer": "Malcha Mahal",
+   "tier": 3
+  },
+  {
+   "answer": "Lambi Dehar Mines",
+   "tier": 3
+  },
+  {
+   "answer": "Gonjiam Psychiatric Hospital",
+   "tier": 3,
+   "aliases": [
+    "Gonjiam"
+   ]
+  },
+  {
+   "answer": "Taiwan Minxiong Haunted House",
+   "tier": 3,
+   "aliases": [
+    "Minxiong"
+   ]
+  },
+  {
+   "answer": "Chaoyangmen 81",
+   "tier": 3,
+   "aliases": [
+    "Chaoyangmen Inner Street 81"
+   ]
+  },
+  {
+   "answer": "Tat Tak School",
+   "tier": 3
+  },
+  {
+   "answer": "Kowloon Walled City",
+   "tier": 3
+  },
+  {
+   "answer": "Fort Siloso",
+   "tier": 3
+  },
+  {
+   "answer": "Old Changi Hospital",
+   "tier": 3
+  },
+  {
+   "answer": "Bukit Brown",
+   "tier": 3
+  },
+  {
+   "answer": "Pulau Ubin",
+   "tier": 3
+  },
+  {
+   "answer": "Clark Air Base",
+   "tier": 3
+  },
+  {
+   "answer": "Diplomat Hotel Baguio",
+   "tier": 3
+  },
+  {
+   "answer": "Balete Drive",
+   "tier": 3
+  },
+  {
+   "answer": "Lawang Sewu",
+   "tier": 3
+  },
+  {
+   "answer": "Highland Towers",
+   "tier": 3
+  },
+  {
+   "answer": "Larnach Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Fyffe House",
+   "tier": 3
+  },
+  {
+   "answer": "Old St Paul's",
+   "tier": 3
+  },
+  {
+   "answer": "Waitomo Caves Hotel",
+   "tier": 3
+  },
+  {
+   "answer": "Lyttelton Gaol",
+   "tier": 3
+  },
+  {
+   "answer": "Spencer on Byron",
+   "tier": 3
+  },
+  {
+   "answer": "Seacliff Asylum",
+   "tier": 3
+  },
+  {
+   "answer": "Dunedin Prison",
+   "tier": 3
+  },
+  {
+   "answer": "Titanic",
+   "tier": 3,
+   "aliases": [
+    "RMS Titanic"
+   ],
+   "lenient": [
+    {
+     "line": "A ghost ship more than a haunted place, but sailors still whisper about it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "USS Arizona",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A ghost ship more than a haunted place, but sailors still whisper about it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "SS Ourang Medan",
+   "tier": 3,
+   "aliases": [
+    "Ourang Medan"
+   ],
+   "lenient": [
+    {
+     "line": "A ghost ship more than a haunted place, but sailors still whisper about it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Carroll A Deering",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A ghost ship more than a haunted place, but sailors still whisper about it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Lady Lovibond",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A ghost ship more than a haunted place, but sailors still whisper about it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Octavius",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A ghost ship more than a haunted place, but sailors still whisper about it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Baychimo",
+   "tier": 3,
+   "aliases": [
+    "SS Baychimo"
+   ],
+   "lenient": [
+    {
+     "line": "A ghost ship more than a haunted place, but sailors still whisper about it. The deep allows it."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Graveyard",
+   "aliases": [
+    "Cemetery",
+    "Castle",
+    "Prison",
+    "Asylum",
+    "Hospital",
+    "Church",
+    "Forest",
+    "House"
+   ],
+   "reason": "Which place? The deep wants a name."
+  }
+ ],
+ "section": "Starters"
+}

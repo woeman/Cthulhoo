@@ -1,0 +1,1028 @@
+{
+ "id": "economics-beef-cuts",
+ "text": "Name a cut of beef or steak.",
+ "category": "food",
+ "flavor": "Sizzling on the barbecue, rare or well done. The deep likes its meat very, very rare.",
+ "rules": "Any cut of beef or style of steak, by its butcher's or common name.",
+ "answers": [
+  {
+   "answer": "Rump",
+   "aliases": [
+    "Rump steak",
+    "Rump roast",
+    "Top sirloin"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Scotch fillet",
+   "aliases": [
+    "Ribeye",
+    "Scotch",
+    "Scotch filet",
+    "Rib fillet",
+    "Entrecôte",
+    "Spencer steak",
+    "Beauty steak"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sirloin",
+   "aliases": [
+    "Porterhouse",
+    "Striploin",
+    "New York strip",
+    "Strip steak",
+    "NY strip",
+    "Kansas City strip",
+    "Contre-filet",
+    "Faux-filet",
+    "Top loin"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "T-bone",
+   "tier": 1
+  },
+  {
+   "answer": "Eye fillet",
+   "aliases": [
+    "Fillet",
+    "Tenderloin",
+    "Filet mignon",
+    "Fillet steak",
+    "Eye filet",
+    "Filet",
+    "Tournedos",
+    "Medallions",
+    "Fillet mignon",
+    "Filet mignonette"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mince",
+   "aliases": [
+    "Mincemeat",
+    "Ground beef",
+    "Beef mince",
+    "Minced beef",
+    "Hamburger mince",
+    "Lean mince",
+    "Premium mince",
+    "Hamburger meat"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Brisket",
+   "aliases": [
+    "Point brisket",
+    "Flat brisket",
+    "Brisket point",
+    "Brisket flat",
+    "Deckle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chuck",
+   "aliases": [
+    "Chuck steak",
+    "Blade",
+    "Blade steak",
+    "Chuck roast",
+    "Chuck eye",
+    "Chuck eye roll",
+    "Chuck tender",
+    "Blade roast",
+    "Top blade",
+    "Chuck flap",
+    "Mock tender"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Topside",
+   "aliases": [
+    "Topside roast",
+    "Top round",
+    "Inside round",
+    "London broil"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Silverside",
+   "aliases": [
+    "Corned beef",
+    "Bottom round",
+    "Outside flat",
+    "Salt beef"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Round",
+   "aliases": [
+    "Round steak"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oyster blade",
+   "aliases": [
+    "Flat iron",
+    "Flat iron steak",
+    "Butler's steak"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Skirt",
+   "aliases": [
+    "Skirt steak",
+    "Inside skirt",
+    "Outside skirt",
+    "Thin skirt",
+    "Arrachera",
+    "Fajita steak"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flank",
+   "aliases": [
+    "Flank steak",
+    "Bavette d'aloyau"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hanger",
+   "aliases": [
+    "Hanger steak",
+    "Butcher's steak",
+    "Onglet",
+    "Hanging tender",
+    "Hangar steak"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tri-tip",
+   "aliases": [
+    "Triangle steak",
+    "Santa Maria steak",
+    "Bottom sirloin",
+    "Tri-tip roast"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Short ribs",
+   "aliases": [
+    "Short rib",
+    "Beef ribs",
+    "Ribs",
+    "Flanken",
+    "Flanken ribs",
+    "Galbi",
+    "Kalbi",
+    "Asado ribs",
+    "Plate ribs",
+    "Dino ribs",
+    "Back ribs",
+    "Chuck ribs",
+    "Spare ribs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tomahawk",
+   "aliases": [
+    "Tomahawk steak",
+    "Cowboy steak",
+    "Tomahawk ribeye",
+    "Axe handle steak",
+    "Bone-in ribeye",
+    "Cowboy ribeye"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Prime rib",
+   "aliases": [
+    "Rib roast",
+    "Standing rib roast",
+    "Standing rib",
+    "Rib of beef",
+    "Fore rib",
+    "Wing rib",
+    "Roast beef",
+    "Sunday roast"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Osso buco",
+   "aliases": [
+    "Osso bucco",
+    "Shin",
+    "Shank",
+    "Gravy beef",
+    "Fore shank",
+    "Hind shank",
+    "Shin of beef",
+    "Gravy meat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oxtail",
+   "aliases": [
+    "Beef tail"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cheek",
+   "aliases": [
+    "Beef cheek",
+    "Beef cheeks",
+    "Ox cheek"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Picanha",
+   "aliases": [
+    "Rump cap",
+    "Coulotte",
+    "Top sirloin cap",
+    "Sirloin cap",
+    "Culotte",
+    "Picana"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tongue",
+   "aliases": [
+    "Ox tongue",
+    "Lengua"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bavette",
+   "aliases": [
+    "Flap meat",
+    "Sirloin flap"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Denver steak",
+   "aliases": [
+    "Denver cut"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spider steak",
+   "tier": 2
+  },
+  {
+   "answer": "Cube roll",
+   "aliases": [
+    "Rib roll"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Knuckle",
+   "tier": 2
+  },
+  {
+   "answer": "Eye round",
+   "aliases": [
+    "Eye of round",
+    "Eye of the round",
+    "Round roast"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Point end",
+   "aliases": [
+    "Navel end",
+    "Brisket point end",
+    "Navel end brisket"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chateaubriand",
+   "tier": 3
+  },
+  {
+   "answer": "Wagyu",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A breed of cattle, not a cut, but it ends up on the plate. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Kobe",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Beef from a place, not a cut. The deep lets it sizzle in."
+    }
+   ]
+  },
+  {
+   "answer": "Liver",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Offal rather than a cut, but the butcher sells it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Kidney",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Offal rather than a cut, but the butcher sells it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Tripe",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Offal rather than a cut, but the butcher sells it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Heart",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Offal rather than a cut, but the butcher sells it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Offal",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Offal rather than a cut, but the butcher sells it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Bone marrow",
+   "aliases": [
+    "Marrow bones"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Club steak",
+   "aliases": [
+    "Delmonico"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Minute steak",
+   "tier": 3
+  },
+  {
+   "answer": "Schnitzel",
+   "aliases": [
+    "Beef schnitzel"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A way of cooking rather than a cut. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Jerky",
+   "aliases": [
+    "Biltong"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Dried beef rather than a cut. The deep chews it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Pastrami",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Cured beef rather than a cut. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Spinalis",
+   "aliases": [
+    "Ribeye cap",
+    "Spinalis dorsi",
+    "Rib cap"
+   ],
+   "tier": 6,
+   "lore": "The curved outer muscle of the ribeye, called the best bite on the steer by many butchers. One cow gives only a few small strips of it."
+  },
+  {
+   "answer": "Kansas City steak",
+   "tier": 3
+  },
+  {
+   "answer": "Wing steak",
+   "tier": 3
+  },
+  {
+   "answer": "Shell steak",
+   "tier": 3
+  },
+  {
+   "answer": "Ambassador steak",
+   "tier": 3
+  },
+  {
+   "answer": "Sirloin tip",
+   "tier": 3,
+   "aliases": [
+    "Knuckle tip",
+    "Round tip"
+   ]
+  },
+  {
+   "answer": "Ball tip",
+   "tier": 3
+  },
+  {
+   "answer": "Thick flank",
+   "tier": 3
+  },
+  {
+   "answer": "Thin flank",
+   "tier": 3
+  },
+  {
+   "answer": "Petite tender",
+   "tier": 3,
+   "aliases": [
+    "Teres major",
+    "Shoulder tender"
+   ]
+  },
+  {
+   "answer": "Ranch steak",
+   "tier": 3
+  },
+  {
+   "answer": "Shoulder clod",
+   "tier": 3,
+   "aliases": [
+    "Clod"
+   ]
+  },
+  {
+   "answer": "Chuck clod",
+   "tier": 3
+  },
+  {
+   "answer": "Shoulder steak",
+   "tier": 3
+  },
+  {
+   "answer": "Brick",
+   "tier": 3
+  },
+  {
+   "answer": "Bolar blade",
+   "tier": 3,
+   "aliases": [
+    "Bolar roast"
+   ]
+  },
+  {
+   "answer": "7-bone roast",
+   "tier": 3,
+   "aliases": [
+    "Seven-bone steak"
+   ]
+  },
+  {
+   "answer": "Under blade",
+   "tier": 3,
+   "aliases": [
+    "Chuck roll"
+   ]
+  },
+  {
+   "answer": "Neck",
+   "tier": 3,
+   "aliases": [
+    "Beef neck",
+    "Neck chops"
+   ]
+  },
+  {
+   "answer": "Las Vegas strip",
+   "tier": 3
+  },
+  {
+   "answer": "Sierra steak",
+   "tier": 3
+  },
+  {
+   "answer": "Rib finger",
+   "tier": 3,
+   "aliases": [
+    "Finger meat",
+    "Intercostals",
+    "Rib fingers"
+   ]
+  },
+  {
+   "answer": "Rib tips",
+   "tier": 3
+  },
+  {
+   "answer": "Plate",
+   "tier": 3,
+   "aliases": [
+    "Short plate",
+    "Navel"
+   ]
+  },
+  {
+   "answer": "Beef belly",
+   "tier": 3,
+   "aliases": [
+    "Navel plate"
+   ]
+  },
+  {
+   "answer": "Sirloin butt",
+   "tier": 3
+  },
+  {
+   "answer": "Top butt",
+   "tier": 3
+  },
+  {
+   "answer": "Bottom butt",
+   "tier": 3
+  },
+  {
+   "answer": "Rump tail",
+   "tier": 3
+  },
+  {
+   "answer": "Heel",
+   "tier": 3,
+   "aliases": [
+    "Heel muscle",
+    "Heel of round"
+   ]
+  },
+  {
+   "answer": "Silverside eye",
+   "tier": 3,
+   "aliases": [
+    "Eye of silverside"
+   ]
+  },
+  {
+   "answer": "Outside round",
+   "tier": 3
+  },
+  {
+   "answer": "Rump eye",
+   "tier": 3
+  },
+  {
+   "answer": "Stir-fry strips",
+   "tier": 3,
+   "aliases": [
+    "Stir fry beef"
+   ]
+  },
+  {
+   "answer": "Diced beef",
+   "tier": 3,
+   "aliases": [
+    "Stewing steak",
+    "Stewing beef",
+    "Casserole steak"
+   ]
+  },
+  {
+   "answer": "Braising steak",
+   "tier": 3
+  },
+  {
+   "answer": "Kabob",
+   "tier": 3,
+   "aliases": [
+    "Kebab meat",
+    "Beef kebabs"
+   ]
+  },
+  {
+   "answer": "Rolled rib",
+   "tier": 3,
+   "aliases": [
+    "Rolled rib roast"
+   ]
+  },
+  {
+   "answer": "Rolled brisket",
+   "tier": 3
+  },
+  {
+   "answer": "Dry-aged",
+   "tier": 3,
+   "aliases": [
+    "Dry aged beef",
+    "Dry-aged ribeye"
+   ]
+  },
+  {
+   "answer": "Sweetbreads",
+   "tier": 3,
+   "aliases": [
+    "Sweetbread"
+   ],
+   "lenient": [
+    {
+     "line": "Offal, odds and ends rather than a cut, but the butcher sells it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Tripe honeycomb",
+   "tier": 3,
+   "aliases": [
+    "Honeycomb tripe"
+   ],
+   "lenient": [
+    {
+     "line": "Offal, odds and ends rather than a cut, but the butcher sells it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Beef tendon",
+   "tier": 3,
+   "aliases": [
+    "Tendon"
+   ],
+   "lenient": [
+    {
+     "line": "Offal, odds and ends rather than a cut, but the butcher sells it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Ox heart",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Offal, odds and ends rather than a cut, but the butcher sells it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Ox liver",
+   "tier": 3,
+   "aliases": [
+    "Calf's liver",
+    "Calves liver"
+   ],
+   "lenient": [
+    {
+     "line": "Offal, odds and ends rather than a cut, but the butcher sells it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Ox kidney",
+   "tier": 3,
+   "aliases": [
+    "Steak and kidney"
+   ],
+   "lenient": [
+    {
+     "line": "Offal, odds and ends rather than a cut, but the butcher sells it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Beef suet",
+   "tier": 3,
+   "aliases": [
+    "Suet"
+   ],
+   "lenient": [
+    {
+     "line": "Offal, odds and ends rather than a cut, but the butcher sells it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Tallow",
+   "tier": 3,
+   "aliases": [
+    "Beef tallow",
+    "Dripping",
+    "Beef dripping"
+   ],
+   "lenient": [
+    {
+     "line": "Offal, odds and ends rather than a cut, but the butcher sells it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Beef bones",
+   "tier": 3,
+   "aliases": [
+    "Soup bones",
+    "Knuckle bones"
+   ],
+   "lenient": [
+    {
+     "line": "Offal, odds and ends rather than a cut, but the butcher sells it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Marrow",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Offal, odds and ends rather than a cut, but the butcher sells it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Brain",
+   "tier": 3,
+   "aliases": [
+    "Brains",
+    "Beef brain"
+   ],
+   "lenient": [
+    {
+     "line": "Offal, odds and ends rather than a cut, but the butcher sells it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Testicles",
+   "tier": 3,
+   "aliases": [
+    "Rocky Mountain oysters",
+    "Prairie oysters"
+   ],
+   "lenient": [
+    {
+     "line": "Offal, odds and ends rather than a cut, but the butcher sells it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Angus",
+   "tier": 3,
+   "aliases": [
+    "Black Angus",
+    "Angus beef"
+   ],
+   "lenient": [
+    {
+     "line": "A breed or a label, not a cut, but it ends up on the plate. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Hereford",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A breed or a label, not a cut, but it ends up on the plate. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Shorthorn",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A breed or a label, not a cut, but it ends up on the plate. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Brahman",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A breed or a label, not a cut, but it ends up on the plate. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Murray Grey",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A breed or a label, not a cut, but it ends up on the plate. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Charolais",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A breed or a label, not a cut, but it ends up on the plate. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Limousin",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A breed or a label, not a cut, but it ends up on the plate. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Simmental",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A breed or a label, not a cut, but it ends up on the plate. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Galloway",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A breed or a label, not a cut, but it ends up on the plate. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Highland",
+   "tier": 3,
+   "aliases": [
+    "Highland cattle"
+   ],
+   "lenient": [
+    {
+     "line": "A breed or a label, not a cut, but it ends up on the plate. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Longhorn",
+   "tier": 3,
+   "aliases": [
+    "Texas Longhorn"
+   ],
+   "lenient": [
+    {
+     "line": "A breed or a label, not a cut, but it ends up on the plate. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Chianina",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A breed or a label, not a cut, but it ends up on the plate. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Piedmontese",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A breed or a label, not a cut, but it ends up on the plate. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Hanwoo",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A breed or a label, not a cut, but it ends up on the plate. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Matsusaka beef",
+   "tier": 3,
+   "aliases": [
+    "Matsusaka"
+   ],
+   "lenient": [
+    {
+     "line": "A breed or a label, not a cut, but it ends up on the plate. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Omi beef",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A breed or a label, not a cut, but it ends up on the plate. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Mishima",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A breed or a label, not a cut, but it ends up on the plate. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Rubia Gallega",
+   "tier": 3,
+   "aliases": [
+    "Galician beef"
+   ],
+   "lenient": [
+    {
+     "line": "A breed or a label, not a cut, but it ends up on the plate. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Pot roast",
+   "aliases": [
+    "Pot roast beef"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Steak tartare",
+   "aliases": [
+    "Beef tartare",
+    "Tartare"
+   ],
+   "tier": 3
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Beef",
+   "aliases": [
+    "Meat",
+    "Cow",
+    "Bull",
+    "Burger",
+    "Sausage",
+    "Pork",
+    "Lamb",
+    "Chicken"
+   ],
+   "reason": "Which cut? The deep wants a name."
+  }
+ ],
+ "section": "Business"
+}

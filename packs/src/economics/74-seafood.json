@@ -1,0 +1,1767 @@
+{
+ "id": "economics-seafood",
+ "text": "Name a seafood you can eat.",
+ "category": "food",
+ "flavor": "Pulled from the deep and served with lemon. The deep has noticed, and it is keeping a list.",
+ "rules": "Any fish, shellfish or other sea creature eaten as food, or a seafood dish, by its name.",
+ "answers": [
+  {
+   "answer": "Prawns",
+   "aliases": [
+    "Prawn",
+    "Shrimp",
+    "King prawns",
+    "Tiger prawns",
+    "Prawn cocktail prawns",
+    "Banana prawns",
+    "School prawns",
+    "Endeavour prawns",
+    "Red spot king prawns",
+    "Garlic prawns",
+    "Shrimps",
+    "Shrimp cocktail"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Salmon",
+   "aliases": [
+    "Atlantic salmon",
+    "Smoked salmon",
+    "Tasmanian salmon",
+    "Salmon fillet",
+    "Sockeye",
+    "Sockeye salmon",
+    "Coho",
+    "Chinook",
+    "King salmon",
+    "Pink salmon",
+    "Lox",
+    "Gravlax",
+    "Gravadlax"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Oysters",
+   "aliases": [
+    "Oyster",
+    "Sydney rock oyster",
+    "Pacific oyster",
+    "Oysters Kilpatrick",
+    "Oysters Rockefeller",
+    "Angasi oyster",
+    "Native oyster",
+    "Natural oysters"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tuna",
+   "aliases": [
+    "Tuna steak",
+    "Yellowfin",
+    "Bluefin",
+    "Tinned tuna",
+    "Canned tuna",
+    "Albacore",
+    "Skipjack",
+    "Southern bluefin",
+    "Ahi",
+    "Ahi tuna",
+    "Tuna mornay",
+    "Tuna bake",
+    "Tuna casserole",
+    "Tuna salad",
+    "Tuna sandwich",
+    "Tuna melt"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Barramundi",
+   "aliases": [
+    "Barra",
+    "Barramundy",
+    "Barrumundi"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Crab",
+   "aliases": [
+    "Crabs",
+    "Mud crab",
+    "Blue swimmer crab",
+    "Spanner crab",
+    "King crab",
+    "Soft shell crab",
+    "Snow crab",
+    "Dungeness crab",
+    "Alaskan king crab",
+    "Blue crab",
+    "Stone crab",
+    "Coral crab",
+    "Crab legs",
+    "Crab claws",
+    "Crab meat",
+    "Mud crabs"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lobster",
+   "aliases": [
+    "Rock lobster",
+    "Crayfish",
+    "Cray",
+    "Southern rock lobster",
+    "Western rock lobster",
+    "Tasmanian lobster",
+    "Maine lobster",
+    "Lobster tail",
+    "Crayfish tail"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Calamari",
+   "aliases": [
+    "Squid",
+    "Salt and pepper squid",
+    "Calamari rings",
+    "Squid rings",
+    "Fried calamari"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fish and chips",
+   "aliases": [
+    "Fish n chips",
+    "Fish and chip"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mussels",
+   "aliases": [
+    "Mussel",
+    "Blue mussels",
+    "Black mussels",
+    "Green-lipped mussels",
+    "Moules",
+    "Moules frites"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scallops",
+   "aliases": [
+    "Scallop",
+    "Saucer scallops",
+    "Coquilles Saint-Jacques",
+    "Scallop pie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Octopus",
+   "aliases": [
+    "Baby octopus",
+    "Grilled octopus",
+    "Pulpo",
+    "Tako"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snapper",
+   "aliases": [
+    "Red snapper",
+    "Pink snapper",
+    "Squire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flathead",
+   "aliases": [
+    "Dusky flathead",
+    "Tiger flathead",
+    "Flatty"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Whiting",
+   "aliases": [
+    "King George whiting",
+    "Sand whiting"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bream",
+   "aliases": [
+    "Black bream",
+    "Yellowfin bream",
+    "Sea bream"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cod",
+   "aliases": [
+    "Atlantic cod",
+    "Cod fillet",
+    "Salt cod",
+    "Bacalao",
+    "Baccala"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Haddock",
+   "aliases": [
+    "Smoked haddock",
+    "Finnan haddie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hake",
+   "aliases": [
+    "Hoki",
+    "Merluza",
+    "Blue grenadier"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flake",
+   "aliases": [
+    "Gummy shark",
+    "Flake and chips"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Moreton Bay bugs",
+   "aliases": [
+    "Balmain bugs",
+    "Bugs",
+    "Slipper lobster",
+    "Bay bugs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yabbies",
+   "aliases": [
+    "Yabby",
+    "Marron",
+    "Redclaw",
+    "Yabbie",
+    "Redclaw crayfish"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A freshwater crustacean, but the deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Clams",
+   "tier": 2,
+   "aliases": [
+    "Clam",
+    "Vongole",
+    "Littleneck",
+    "Vongole clams"
+   ]
+  },
+  {
+   "answer": "Pipis",
+   "tier": 2,
+   "aliases": [
+    "Pipi",
+    "Vongole pipis"
+   ]
+  },
+  {
+   "answer": "Cockles",
+   "tier": 2,
+   "aliases": [
+    "Cockle"
+   ]
+  },
+  {
+   "answer": "Abalone",
+   "aliases": [
+    "Paua",
+    "Abalone steak"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sea urchin",
+   "aliases": [
+    "Uni",
+    "Sea urchins",
+    "Kina"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Caviar",
+   "aliases": [
+    "Roe",
+    "Fish roe",
+    "Salmon roe",
+    "Beluga caviar",
+    "Sturgeon roe",
+    "Salmon caviar",
+    "Ikura",
+    "Tobiko",
+    "Masago",
+    "Taramasalata",
+    "Bottarga"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sardines",
+   "aliases": [
+    "Sardine",
+    "Pilchards",
+    "Pilchard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Anchovies",
+   "aliases": [
+    "Anchovy",
+    "Anchovy fillets",
+    "Boquerones"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mackerel",
+   "tier": 2
+  },
+  {
+   "answer": "Kingfish",
+   "tier": 2,
+   "aliases": [
+    "Hiramasa",
+    "Yellowtail",
+    "Amberjack",
+    "Hamachi"
+   ]
+  },
+  {
+   "answer": "Yellowtail kingfish",
+   "tier": 2
+  },
+  {
+   "answer": "Spanish mackerel",
+   "tier": 2
+  },
+  {
+   "answer": "Swordfish",
+   "aliases": [
+    "Broadbill"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mahi-mahi",
+   "aliases": [
+    "Dolphinfish",
+    "Dorado"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trout",
+   "aliases": [
+    "Ocean trout",
+    "Rainbow trout"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Mostly from rivers and farms, but ocean trout counts. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Halibut",
+   "tier": 2,
+   "aliases": [
+    "Brill",
+    "Lemon sole",
+    "Dab"
+   ]
+  },
+  {
+   "answer": "Flounder",
+   "tier": 2
+  },
+  {
+   "answer": "Sole",
+   "tier": 2
+  },
+  {
+   "answer": "Plaice",
+   "tier": 2
+  },
+  {
+   "answer": "Dover sole",
+   "tier": 2
+  },
+  {
+   "answer": "Turbot",
+   "tier": 2
+  },
+  {
+   "answer": "John Dory",
+   "aliases": [
+    "Dory",
+    "St Peter's fish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coral trout",
+   "aliases": [
+    "Coral cod"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Murray cod",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A river fish, not a sea fish. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Mullet",
+   "tier": 2
+  },
+  {
+   "answer": "Tailor",
+   "tier": 3
+  },
+  {
+   "answer": "Leatherjacket",
+   "tier": 3
+  },
+  {
+   "answer": "Gurnard",
+   "aliases": [
+    "Red gurnard"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blue-eye trevalla",
+   "aliases": [
+    "Blue eye",
+    "Trevalla",
+    "Butterfish",
+    "Warehou",
+    "Blue warehou"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ling",
+   "aliases": [
+    "Pink ling"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Orange roughy",
+   "aliases": [
+    "Deep sea perch"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Patagonian toothfish",
+   "aliases": [
+    "Toothfish",
+    "Chilean sea bass"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Herring",
+   "tier": 3,
+   "aliases": [
+    "Red herring",
+    "Bloater",
+    "Buckling"
+   ]
+  },
+  {
+   "answer": "Kipper",
+   "tier": 3,
+   "aliases": [
+    "Kippers"
+   ]
+  },
+  {
+   "answer": "Rollmops",
+   "tier": 3,
+   "aliases": [
+    "Pickled herring",
+    "Matjes"
+   ]
+  },
+  {
+   "answer": "Eel",
+   "aliases": [
+    "Eels",
+    "Unagi",
+    "Smoked eel",
+    "Jellied eels",
+    "Eel pie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sea bass",
+   "aliases": [
+    "Barramundi cod",
+    "Grouper",
+    "Coral grouper",
+    "Estuary cod",
+    "Branzino",
+    "Barramundi fillet",
+    "Asian sea bass",
+    "Lavraki"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pollock",
+   "aliases": [
+    "Pollack",
+    "Coley",
+    "Alaska pollock",
+    "Saithe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tilapia",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Mostly farmed freshwater fish. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Basa",
+   "tier": 3,
+   "aliases": [
+    "Basa fillet",
+    "Pangasius",
+    "Swai"
+   ],
+   "lenient": [
+    {
+     "line": "Mostly farmed freshwater fish. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Catfish",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Mostly farmed freshwater fish. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Seaweed",
+   "tier": 3,
+   "aliases": [
+    "Nori sheets",
+    "Laver",
+    "Laverbread",
+    "Dulse",
+    "Kombu",
+    "Hijiki",
+    "Sea grapes",
+    "Samphire",
+    "Sea asparagus",
+    "Sea vegetables"
+   ],
+   "lenient": [
+    {
+     "line": "A plant of the sea rather than a creature. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Nori",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A plant of the sea rather than a creature. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Kelp",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A plant of the sea rather than a creature. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Wakame",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A plant of the sea rather than a creature. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Sea cucumber",
+   "aliases": [
+    "Bêche-de-mer",
+    "Trepang",
+    "Sea cucumbers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cuttlefish",
+   "aliases": [
+    "Sepia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Langoustine",
+   "aliases": [
+    "Scampi",
+    "Dublin Bay prawn",
+    "Langoustines",
+    "Norway lobster"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Crawfish",
+   "aliases": [
+    "Crawdad",
+    "Crawfish boil",
+    "Crayfish boil",
+    "Crab boil",
+    "Seafood boil",
+    "Low country boil"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Periwinkles",
+   "tier": 3,
+   "aliases": [
+    "Winkles",
+    "Sea snails",
+    "Periwinkle",
+    "Turban shell"
+   ]
+  },
+  {
+   "answer": "Whelks",
+   "tier": 3,
+   "aliases": [
+    "Whelk"
+   ]
+  },
+  {
+   "answer": "Jellyfish",
+   "tier": 3
+  },
+  {
+   "answer": "Sushi",
+   "tier": 3
+  },
+  {
+   "answer": "Sashimi",
+   "tier": 3
+  },
+  {
+   "answer": "Ceviche",
+   "tier": 3,
+   "aliases": [
+    "Cebiche",
+    "Kokoda",
+    "Ika mata",
+    "Kinilaw"
+   ]
+  },
+  {
+   "answer": "Paella",
+   "tier": 3
+  },
+  {
+   "answer": "Bouillabaisse",
+   "tier": 3,
+   "aliases": [
+    "Cioppino",
+    "Zarzuela"
+   ]
+  },
+  {
+   "answer": "Chowder",
+   "tier": 3
+  },
+  {
+   "answer": "Clam chowder",
+   "tier": 3,
+   "aliases": [
+    "New England clam chowder",
+    "Manhattan clam chowder"
+   ]
+  },
+  {
+   "answer": "Fish pie",
+   "tier": 3,
+   "aliases": [
+    "Fisherman's pie",
+    "Cullen skink",
+    "Kedgeree"
+   ]
+  },
+  {
+   "answer": "Fish fingers",
+   "tier": 3,
+   "aliases": [
+    "Fish sticks",
+    "Fish finger sandwich"
+   ]
+  },
+  {
+   "answer": "Fish cakes",
+   "tier": 3,
+   "aliases": [
+    "Thai fish cakes",
+    "Tod man pla"
+   ]
+  },
+  {
+   "answer": "Prawn cocktail",
+   "tier": 3,
+   "aliases": [
+    "Marie Rose"
+   ]
+  },
+  {
+   "answer": "Seafood marinara",
+   "tier": 3,
+   "aliases": [
+    "Spaghetti marinara",
+    "Spaghetti alle vongole",
+    "Spaghetti vongole",
+    "Linguine alle vongole"
+   ]
+  },
+  {
+   "answer": "Lobster thermidor",
+   "tier": 3,
+   "aliases": [
+    "Lobster bisque",
+    "Bisque",
+    "Lobster Newberg"
+   ]
+  },
+  {
+   "answer": "Shark",
+   "aliases": [
+    "Shark fin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stingray",
+   "aliases": [
+    "Skate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Barracuda",
+   "tier": 3
+  },
+  {
+   "answer": "Wahoo",
+   "tier": 3
+  },
+  {
+   "answer": "Cobia",
+   "tier": 3,
+   "aliases": [
+    "Black kingfish"
+   ]
+  },
+  {
+   "answer": "Monkfish",
+   "tier": 3
+  },
+  {
+   "answer": "Krill",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Mostly eaten by whales, and as oil by people. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Surströmming",
+   "tier": 6,
+   "lore": "Swedish fermented herring, sold in tins that bulge as the fish keeps fermenting. Many say to open it outdoors, or underwater."
+  },
+  {
+   "answer": "Whale",
+   "tier": 4,
+   "aliases": [
+    "Whale meat"
+   ],
+   "lenient": [
+    {
+     "line": "Eaten in a few places, and not without argument. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Seal",
+   "tier": 4,
+   "aliases": [
+    "Seal meat"
+   ],
+   "lenient": [
+    {
+     "line": "Eaten in a few places, and not without argument. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Turtle",
+   "tier": 4,
+   "aliases": [
+    "Turtle soup"
+   ],
+   "lenient": [
+    {
+     "line": "Eaten in a few places, and not without argument. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Dolphin",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "If you mean the dolphinfish, the mahi-mahi, the deep agrees."
+    }
+   ]
+  },
+  {
+   "answer": "Fish fillet",
+   "tier": 2,
+   "aliases": [
+    "Fish fillets",
+    "Battered fish",
+    "Beer-battered fish",
+    "Grilled fish",
+    "Crumbed fish",
+    "Fish supper"
+   ]
+  },
+  {
+   "answer": "Fish tacos",
+   "tier": 2,
+   "aliases": [
+    "Fish taco"
+   ]
+  },
+  {
+   "answer": "Prawn toast",
+   "tier": 2,
+   "aliases": [
+    "Sesame prawn toast"
+   ]
+  },
+  {
+   "answer": "Salt and pepper calamari",
+   "tier": 2,
+   "aliases": [
+    "Salt and pepper prawns"
+   ]
+  },
+  {
+   "answer": "Fisherman's basket",
+   "tier": 2,
+   "aliases": [
+    "Seafood basket",
+    "Seafood platter",
+    "Fruits de mer"
+   ]
+  },
+  {
+   "answer": "Surf and turf",
+   "tier": 2,
+   "aliases": [
+    "Reef and beef"
+   ]
+  },
+  {
+   "answer": "Fish soup",
+   "tier": 2
+  },
+  {
+   "answer": "Fish curry",
+   "tier": 2
+  },
+  {
+   "answer": "Prawn curry",
+   "tier": 2
+  },
+  {
+   "answer": "Garlic butter prawns",
+   "tier": 2
+  },
+  {
+   "answer": "Crab cakes",
+   "tier": 2,
+   "aliases": [
+    "Crab cake"
+   ]
+  },
+  {
+   "answer": "Lobster roll",
+   "tier": 2,
+   "aliases": [
+    "Lobster rolls"
+   ]
+  },
+  {
+   "answer": "Crab sticks",
+   "tier": 2,
+   "aliases": [
+    "Seafood sticks",
+    "Surimi",
+    "Kanikama"
+   ]
+  },
+  {
+   "answer": "Tempura prawns",
+   "tier": 2,
+   "aliases": [
+    "Prawn tempura",
+    "Ebi",
+    "Ebi fry"
+   ]
+  },
+  {
+   "answer": "Dim sum prawns",
+   "tier": 2,
+   "aliases": [
+    "Har gow",
+    "Har gau",
+    "Prawn dumplings"
+   ]
+  },
+  {
+   "answer": "Oyster sauce",
+   "tier": 2
+  },
+  {
+   "answer": "Mulloway",
+   "tier": 3,
+   "aliases": [
+    "Jewfish",
+    "Jewie"
+   ]
+  },
+  {
+   "answer": "Trevally",
+   "tier": 3,
+   "aliases": [
+    "Silver trevally",
+    "Giant trevally",
+    "GT"
+   ]
+  },
+  {
+   "answer": "Conch",
+   "tier": 3,
+   "aliases": [
+    "Conch fritters"
+   ]
+  },
+  {
+   "answer": "Jellyfish salad",
+   "tier": 3
+  },
+  {
+   "answer": "Razor clams",
+   "tier": 3,
+   "aliases": [
+    "Razor clam",
+    "Razor shells"
+   ]
+  },
+  {
+   "answer": "Geoduck",
+   "tier": 3,
+   "aliases": [
+    "Geoduck clam"
+   ]
+  },
+  {
+   "answer": "Quahog",
+   "tier": 3
+  },
+  {
+   "answer": "Cherrystone clams",
+   "tier": 3
+  },
+  {
+   "answer": "Littleneck clams",
+   "tier": 3
+  },
+  {
+   "answer": "Surf clam",
+   "tier": 3
+  },
+  {
+   "answer": "Tuatua",
+   "tier": 3
+  },
+  {
+   "answer": "Toheroa",
+   "tier": 3
+  },
+  {
+   "answer": "Cockle pie",
+   "tier": 3
+  },
+  {
+   "answer": "Mud crab curry",
+   "tier": 3
+  },
+  {
+   "answer": "Chilli crab",
+   "tier": 3,
+   "aliases": [
+    "Chili crab",
+    "Singapore chilli crab"
+   ]
+  },
+  {
+   "answer": "Black pepper crab",
+   "tier": 3
+  },
+  {
+   "answer": "Sushi roll",
+   "tier": 3,
+   "aliases": [
+    "Maki",
+    "Nigiri",
+    "Sashimi platter",
+    "California roll",
+    "Hand roll",
+    "Temaki",
+    "Poke",
+    "Poke bowl",
+    "Chirashi"
+   ]
+  },
+  {
+   "answer": "Gumbo",
+   "tier": 3,
+   "aliases": [
+    "Seafood gumbo",
+    "Jambalaya",
+    "Étouffée",
+    "Shrimp and grits",
+    "Po' boy"
+   ]
+  },
+  {
+   "answer": "Fish stew",
+   "tier": 3,
+   "aliases": [
+    "Caldeirada",
+    "Moqueca",
+    "Fish head curry",
+    "Laksa",
+    "Prawn laksa",
+    "Tom yum",
+    "Tom yum goong",
+    "Sinigang"
+   ]
+  },
+  {
+   "answer": "Paella marinera",
+   "tier": 3,
+   "aliases": [
+    "Arroz negro",
+    "Black rice"
+   ]
+  },
+  {
+   "answer": "Fritto misto",
+   "tier": 3,
+   "aliases": [
+    "Frittura di pesce"
+   ]
+  },
+  {
+   "answer": "Scampi and chips",
+   "tier": 3,
+   "aliases": [
+    "Wholetail scampi"
+   ]
+  },
+  {
+   "answer": "Whitebait",
+   "tier": 3,
+   "aliases": [
+    "Whitebait fritters",
+    "Whitebait fritter"
+   ]
+  },
+  {
+   "answer": "Smoked mackerel",
+   "tier": 3,
+   "aliases": [
+    "Mackerel pâté",
+    "Smoked trout",
+    "Smoked salmon bagel"
+   ]
+  },
+  {
+   "answer": "Salmon patties",
+   "tier": 3,
+   "aliases": [
+    "Salmon rissoles",
+    "Salmon cakes"
+   ]
+  },
+  {
+   "answer": "Fish burger",
+   "tier": 3,
+   "aliases": [
+    "Filet-O-Fish"
+   ]
+  },
+  {
+   "answer": "Fish katsu",
+   "tier": 3
+  },
+  {
+   "answer": "Fish head soup",
+   "tier": 3
+  },
+  {
+   "answer": "Crab rangoon",
+   "tier": 3
+  },
+  {
+   "answer": "Prawn crackers",
+   "tier": 3,
+   "aliases": [
+    "Krupuk",
+    "Kerupuk"
+   ]
+  },
+  {
+   "answer": "Fish sauce",
+   "tier": 3,
+   "aliases": [
+    "Nuoc mam",
+    "Garum"
+   ]
+  },
+  {
+   "answer": "Anchovy paste",
+   "tier": 3,
+   "aliases": [
+    "Gentleman's Relish"
+   ]
+  },
+  {
+   "answer": "Dried shrimp",
+   "tier": 3
+  },
+  {
+   "answer": "Bonito flakes",
+   "tier": 3,
+   "aliases": [
+    "Katsuobushi",
+    "Dashi"
+   ]
+  },
+  {
+   "answer": "Fish balls",
+   "tier": 3,
+   "aliases": [
+    "Fish ball"
+   ]
+  },
+  {
+   "answer": "Gefilte fish",
+   "tier": 3
+  },
+  {
+   "answer": "Lutefisk",
+   "tier": 3,
+   "aliases": [
+    "Lutfisk"
+   ]
+  },
+  {
+   "answer": "Hákarl",
+   "tier": 3,
+   "aliases": [
+    "Fermented shark"
+   ]
+  },
+  {
+   "answer": "Rakfisk",
+   "tier": 3
+  },
+  {
+   "answer": "Pickled fish",
+   "tier": 3,
+   "aliases": [
+    "Soused herring"
+   ]
+  },
+  {
+   "answer": "Fish roe dip",
+   "tier": 3,
+   "aliases": [
+    "Tarama"
+   ]
+  },
+  {
+   "answer": "Sea trout",
+   "tier": 3,
+   "aliases": [
+    "Brown trout",
+    "Steelhead",
+    "Arctic char",
+    "Char"
+   ]
+  },
+  {
+   "answer": "Red mullet",
+   "tier": 3,
+   "aliases": [
+    "Sea mullet",
+    "Yellow-eye mullet",
+    "Mullet roe"
+   ]
+  },
+  {
+   "answer": "Garfish",
+   "tier": 3,
+   "aliases": [
+    "Gar",
+    "Ballyhoo"
+   ]
+  },
+  {
+   "answer": "Snook",
+   "tier": 3
+  },
+  {
+   "answer": "Sweetlip",
+   "tier": 3,
+   "aliases": [
+    "Painted sweetlip"
+   ]
+  },
+  {
+   "answer": "Emperor",
+   "tier": 3,
+   "aliases": [
+    "Red emperor",
+    "Spangled emperor"
+   ]
+  },
+  {
+   "answer": "Nannygai",
+   "tier": 3,
+   "aliases": [
+    "Redfish"
+   ]
+  },
+  {
+   "answer": "Bonito",
+   "tier": 3
+  },
+  {
+   "answer": "Mackerel tuna",
+   "tier": 3
+  },
+  {
+   "answer": "Dhufish",
+   "tier": 3,
+   "aliases": [
+    "West Australian dhufish",
+    "Dhuie"
+   ]
+  },
+  {
+   "answer": "Pearl perch",
+   "tier": 3
+  },
+  {
+   "answer": "Baldchin groper",
+   "tier": 3,
+   "aliases": [
+    "Groper",
+    "Blue groper"
+   ]
+  },
+  {
+   "answer": "Hapuka",
+   "tier": 3,
+   "aliases": [
+    "Hapuku"
+   ]
+  },
+  {
+   "answer": "Tarakihi",
+   "tier": 3,
+   "aliases": [
+    "Terakihi"
+   ]
+  },
+  {
+   "answer": "Blue cod",
+   "tier": 3
+  },
+  {
+   "answer": "Kahawai",
+   "tier": 3
+  },
+  {
+   "answer": "Silver dory",
+   "tier": 3,
+   "aliases": [
+    "Mirror dory",
+    "King dory"
+   ]
+  },
+  {
+   "answer": "Barracouta",
+   "tier": 3,
+   "aliases": [
+    "Couta"
+   ]
+  },
+  {
+   "answer": "Gemfish",
+   "tier": 3,
+   "aliases": [
+    "Hake gemfish"
+   ]
+  },
+  {
+   "answer": "Morwong",
+   "tier": 3,
+   "aliases": [
+    "Jackass morwong",
+    "Rubberlip"
+   ]
+  },
+  {
+   "answer": "Luderick",
+   "tier": 3,
+   "aliases": [
+    "Blackfish"
+   ]
+  },
+  {
+   "answer": "Drummer",
+   "tier": 3
+  },
+  {
+   "answer": "Skate wings",
+   "tier": 3,
+   "aliases": [
+    "Skate wing",
+    "Ray",
+    "Ray wings"
+   ]
+  },
+  {
+   "answer": "Shark meat",
+   "tier": 3
+  },
+  {
+   "answer": "Mako shark",
+   "tier": 3,
+   "aliases": [
+    "Mako"
+   ]
+  },
+  {
+   "answer": "School shark",
+   "tier": 3
+  },
+  {
+   "answer": "Dogfish",
+   "tier": 3,
+   "aliases": [
+    "Rock salmon",
+    "Huss",
+    "Rock eel"
+   ]
+  },
+  {
+   "answer": "Monkfish tail",
+   "tier": 3,
+   "aliases": [
+    "Anglerfish"
+   ]
+  },
+  {
+   "answer": "Sturgeon",
+   "tier": 3
+  },
+  {
+   "answer": "Carp",
+   "tier": 3
+  },
+  {
+   "answer": "Perch",
+   "tier": 3,
+   "aliases": [
+    "Redfin",
+    "Golden perch",
+    "Yellowbelly",
+    "Silver perch"
+   ]
+  },
+  {
+   "answer": "Pike",
+   "tier": 3
+  },
+  {
+   "answer": "Walleye",
+   "tier": 3,
+   "aliases": [
+    "Zander",
+    "Pike-perch"
+   ]
+  },
+  {
+   "answer": "Bass",
+   "tier": 3,
+   "aliases": [
+    "Australian bass",
+    "Striped bass"
+   ]
+  },
+  {
+   "answer": "Tilefish",
+   "tier": 3
+  },
+  {
+   "answer": "Pompano",
+   "tier": 3,
+   "aliases": [
+    "Butterfish pomfret",
+    "Pomfret",
+    "Silver pomfret"
+   ]
+  },
+  {
+   "answer": "Milkfish",
+   "tier": 3,
+   "aliases": [
+    "Bangus"
+   ]
+  },
+  {
+   "answer": "Hilsa",
+   "tier": 3,
+   "aliases": [
+    "Ilish"
+   ]
+  },
+  {
+   "answer": "Rohu",
+   "tier": 3
+  },
+  {
+   "answer": "Pollack fillet",
+   "tier": 3
+  },
+  {
+   "answer": "Blue whiting",
+   "tier": 3
+  },
+  {
+   "answer": "Sprats",
+   "tier": 3,
+   "aliases": [
+    "Sprat",
+    "Brisling"
+   ]
+  },
+  {
+   "answer": "Whitefish",
+   "tier": 3
+  },
+  {
+   "answer": "Smelt",
+   "tier": 3,
+   "aliases": [
+    "Smelts",
+    "Capelin"
+   ]
+  },
+  {
+   "answer": "Lingcod",
+   "tier": 3
+  },
+  {
+   "answer": "Rockfish",
+   "tier": 3
+  },
+  {
+   "answer": "Opah",
+   "tier": 3,
+   "aliases": [
+    "Moonfish"
+   ]
+  },
+  {
+   "answer": "Escolar",
+   "tier": 3,
+   "aliases": [
+    "Butterfish escolar"
+   ]
+  },
+  {
+   "answer": "Wrasse",
+   "tier": 3,
+   "aliases": [
+    "Parrotfish"
+   ]
+  },
+  {
+   "answer": "Triggerfish",
+   "tier": 3
+  },
+  {
+   "answer": "Blue swimmers",
+   "tier": 3,
+   "aliases": [
+    "Blue swimmer"
+   ]
+  },
+  {
+   "answer": "Sand crab",
+   "tier": 3
+  },
+  {
+   "answer": "Kona crab",
+   "tier": 3
+  },
+  {
+   "answer": "Yabby tails",
+   "tier": 3
+  },
+  {
+   "answer": "Prawn cutlets",
+   "tier": 3,
+   "aliases": [
+    "Prawn cutlet"
+   ]
+  },
+  {
+   "answer": "Calamari steak",
+   "tier": 3
+  },
+  {
+   "answer": "Squid ink",
+   "tier": 3,
+   "aliases": [
+    "Squid ink pasta"
+   ]
+  },
+  {
+   "answer": "Baby squid",
+   "tier": 3,
+   "aliases": [
+    "Chipirones"
+   ]
+  },
+  {
+   "answer": "Octopus salad",
+   "tier": 3,
+   "aliases": [
+    "Octopus legs"
+   ]
+  },
+  {
+   "answer": "Takoyaki",
+   "tier": 3
+  },
+  {
+   "answer": "Ikayaki",
+   "tier": 3,
+   "aliases": [
+    "Grilled squid"
+   ]
+  },
+  {
+   "answer": "Unagi don",
+   "tier": 3,
+   "aliases": [
+    "Unadon",
+    "Kabayaki"
+   ]
+  },
+  {
+   "answer": "Uni sushi",
+   "tier": 3
+  },
+  {
+   "answer": "Scallop roe",
+   "tier": 3
+  },
+  {
+   "answer": "Oyster omelette",
+   "tier": 3,
+   "aliases": [
+    "Oyster omelet",
+    "O-a-chian"
+   ]
+  },
+  {
+   "answer": "Oyster po' boy",
+   "tier": 3
+  },
+  {
+   "answer": "Angels on horseback",
+   "tier": 3,
+   "aliases": [
+    "Devils on horseback"
+   ]
+  },
+  {
+   "answer": "Fish oil",
+   "tier": 4,
+   "aliases": [
+    "Cod liver oil"
+   ],
+   "lenient": [
+    {
+     "line": "More pill than plate. The deep swallows it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Frog legs",
+   "tier": 4,
+   "aliases": [
+    "Frogs' legs"
+   ],
+   "lenient": [
+    {
+     "line": "From a pond rather than the sea, but the deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Crocodile",
+   "tier": 4,
+   "aliases": [
+    "Croc",
+    "Alligator"
+   ],
+   "lenient": [
+    {
+     "line": "From the swamp, but some menus file it here. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Seafood extender",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Seafood in name, at least. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Imitation crab",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Seafood in name, at least. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Fish paste",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Seafood in name, at least. Counted."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Fish",
+   "aliases": [
+    "Seafood",
+    "Shellfish",
+    "Sea",
+    "Ocean",
+    "Chips",
+    "Lemon",
+    "Tartare sauce"
+   ],
+   "reason": "Which one? The deep wants a name."
+  },
+  {
+   "answer": "Mermaid",
+   "reason": "A sea creature of legend, and not on any menu the deep knows."
+  }
+ ],
+ "section": "Business"
+}

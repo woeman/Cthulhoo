@@ -1,0 +1,1478 @@
+{
+ "id": "geography-stadiums",
+ "text": "Name a famous sports stadium or ground.",
+ "category": "sport",
+ "flavor": "Roaring crowds under floodlights. The deep has its own amphitheatre, but nobody comes to the games.",
+ "rules": "Any stadium, ground, arena or sporting venue, past or present, by its name or common nickname.",
+ "answers": [
+  {
+   "answer": "MCG",
+   "aliases": [
+    "Melbourne Cricket Ground",
+    "The G",
+    "Melb Cricket Ground"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "SCG",
+   "aliases": [
+    "Sydney Cricket Ground"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Wembley",
+   "aliases": [
+    "Wembley Stadium",
+    "New Wembley",
+    "Old Wembley",
+    "Empire Stadium"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Old Trafford",
+   "aliases": [
+    "Theatre of Dreams"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Gabba",
+   "aliases": [
+    "Brisbane Cricket Ground",
+    "Woolloongabba"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lord's",
+   "aliases": [
+    "Lord's Cricket Ground",
+    "Home of Cricket"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Adelaide Oval",
+   "tier": 2
+  },
+  {
+   "answer": "Optus Stadium",
+   "aliases": [
+    "Perth Stadium"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marvel Stadium",
+   "aliases": [
+    "Docklands",
+    "Etihad Stadium",
+    "Telstra Dome",
+    "Colonial Stadium"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Accor Stadium",
+   "aliases": [
+    "Stadium Australia",
+    "ANZ Stadium",
+    "Homebush",
+    "Telstra Stadium",
+    "Olympic Stadium Sydney",
+    "Sydney Olympic Stadium"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Suncorp Stadium",
+   "aliases": [
+    "Lang Park",
+    "Brisbane Stadium"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Allianz Stadium",
+   "aliases": [
+    "Sydney Football Stadium",
+    "SFS",
+    "Aussie Stadium"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "AAMI Park",
+   "aliases": [
+    "Melbourne Rectangular Stadium"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rod Laver Arena",
+   "tier": 2
+  },
+  {
+   "answer": "Bellerive Oval",
+   "aliases": [
+    "Blundstone Arena"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "WACA",
+   "tier": 2
+  },
+  {
+   "answer": "Kardinia Park",
+   "aliases": [
+    "GMHBA Stadium",
+    "Simonds Stadium",
+    "Skilled Stadium",
+    "The Cattery"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brookvale Oval",
+   "aliases": [
+    "4 Pines Park"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eden Park",
+   "tier": 2
+  },
+  {
+   "answer": "Camp Nou",
+   "aliases": [
+    "Nou Camp",
+    "Spotify Camp Nou",
+    "Estadi Camp Nou"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Santiago Bernabéu",
+   "aliases": [
+    "Bernabeu",
+    "Estadio Santiago Bernabéu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Anfield",
+   "aliases": [
+    "Anfield Road"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stamford Bridge",
+   "aliases": [
+    "The Bridge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Emirates Stadium",
+   "aliases": [
+    "The Emirates"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Highbury",
+   "tier": 2
+  },
+  {
+   "answer": "Etihad",
+   "aliases": [
+    "City of Manchester Stadium",
+    "Eastlands",
+    "Etihad Stadium Manchester"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tottenham Hotspur Stadium",
+   "aliases": [
+    "White Hart Lane",
+    "Spurs stadium",
+    "New White Hart Lane"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "St James' Park",
+   "tier": 2
+  },
+  {
+   "answer": "Goodison Park",
+   "tier": 2
+  },
+  {
+   "answer": "Villa Park",
+   "tier": 2
+  },
+  {
+   "answer": "Celtic Park",
+   "aliases": [
+    "Parkhead",
+    "Paradise"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ibrox",
+   "aliases": [
+    "Ibrox Park"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hampden Park",
+   "tier": 2
+  },
+  {
+   "answer": "Murrayfield",
+   "tier": 2
+  },
+  {
+   "answer": "Twickenham",
+   "aliases": [
+    "Twickers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Millennium Stadium",
+   "aliases": [
+    "Principality Stadium",
+    "Cardiff Millennium Stadium"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Croke Park",
+   "tier": 3
+  },
+  {
+   "answer": "Aviva Stadium",
+   "aliases": [
+    "Lansdowne Road"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stade de France",
+   "tier": 3
+  },
+  {
+   "answer": "Parc des Princes",
+   "tier": 3
+  },
+  {
+   "answer": "San Siro",
+   "aliases": [
+    "Giuseppe Meazza",
+    "Stadio San Siro"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Allianz Arena",
+   "tier": 3
+  },
+  {
+   "answer": "Signal Iduna Park",
+   "aliases": [
+    "Westfalenstadion"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Johan Cruyff Arena",
+   "aliases": [
+    "Amsterdam Arena"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Maracanã",
+   "aliases": [
+    "Estadio do Maracana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Estadio Azteca",
+   "aliases": [
+    "Azteca",
+    "Estadio Banorte"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "La Bombonera",
+   "aliases": [
+    "Bombonera"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Monumental",
+   "aliases": [
+    "El Monumental"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yankee Stadium",
+   "aliases": [
+    "The House That Ruth Built"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fenway Park",
+   "aliases": [
+    "Fenway"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wrigley Field",
+   "aliases": [
+    "Wrigley"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dodger Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Madison Square Garden",
+   "aliases": [
+    "MSG"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lambeau Field",
+   "tier": 3
+  },
+  {
+   "answer": "AT&T Stadium",
+   "aliases": [
+    "Cowboys Stadium",
+    "Jerry World"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "SoFi Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Rose Bowl",
+   "tier": 3
+  },
+  {
+   "answer": "Soldier Field",
+   "tier": 3
+  },
+  {
+   "answer": "MetLife Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Arrowhead Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Superdome",
+   "aliases": [
+    "Caesars Superdome",
+    "Louisiana Superdome",
+    "Mercedes-Benz Superdome"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Staples Center",
+   "aliases": [
+    "Crypto.com Arena",
+    "Staples"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Augusta National",
+   "aliases": [
+    "Augusta"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "St Andrews",
+   "aliases": [
+    "Old Course"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "St Andrew's Stadium",
+   "aliases": [
+    "St Andrew's Birmingham",
+    "Birmingham City stadium"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wimbledon",
+   "aliases": [
+    "All England Club",
+    "Centre Court",
+    "All England Lawn Tennis Club",
+    "SW19"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Roland Garros",
+   "aliases": [
+    "Stade Roland Garros"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Arthur Ashe Stadium",
+   "aliases": [
+    "Flushing Meadows"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Melbourne Park",
+   "tier": 3
+  },
+  {
+   "answer": "Flemington",
+   "aliases": [
+    "Flemington Racecourse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Randwick",
+   "aliases": [
+    "Royal Randwick"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bathurst",
+   "aliases": [
+    "Mount Panorama",
+    "Mount Panorama Circuit"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Albert Park",
+   "aliases": [
+    "Albert Park Circuit"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Silverstone",
+   "aliases": [
+    "Silverstone Circuit"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Monza",
+   "aliases": [
+    "Autodromo Nazionale Monza"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Monaco",
+   "aliases": [
+    "Circuit de Monaco"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spa",
+   "aliases": [
+    "Spa-Francorchamps"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Suzuka",
+   "tier": 3
+  },
+  {
+   "answer": "Indianapolis Motor Speedway",
+   "aliases": [
+    "Indy",
+    "The Brickyard"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Daytona",
+   "aliases": [
+    "Daytona International Speedway"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eden Gardens",
+   "tier": 3
+  },
+  {
+   "answer": "Narendra Modi Stadium",
+   "aliases": [
+    "Motera"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wankhede",
+   "aliases": [
+    "Wankhede Stadium"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Oval",
+   "aliases": [
+    "Kennington Oval",
+    "Kia Oval",
+    "Foster's Oval"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Headingley",
+   "tier": 3
+  },
+  {
+   "answer": "Trent Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "Edgbaston",
+   "tier": 3
+  },
+  {
+   "answer": "Old Trafford Cricket Ground",
+   "tier": 3
+  },
+  {
+   "answer": "Newlands",
+   "aliases": [
+    "Newlands Cricket Ground"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wanderers",
+   "aliases": [
+    "Bullring"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Basin Reserve",
+   "tier": 3
+  },
+  {
+   "answer": "Hagley Oval",
+   "tier": 3
+  },
+  {
+   "answer": "Lancaster Park",
+   "tier": 4
+  },
+  {
+   "answer": "Ellis Park",
+   "tier": 4
+  },
+  {
+   "answer": "Loftus Versfeld",
+   "tier": 4
+  },
+  {
+   "answer": "Bird's Nest",
+   "aliases": [
+    "Beijing National Stadium"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Colosseum",
+   "aliases": [
+    "Flavian Amphitheatre"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Circus Maximus",
+   "tier": 4
+  },
+  {
+   "answer": "Tokyo Dome",
+   "tier": 4
+  },
+  {
+   "answer": "Lusail Stadium",
+   "tier": 4
+  },
+  {
+   "answer": "Waverley Park",
+   "aliases": [
+    "VFL Park"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Princes Park",
+   "aliases": [
+    "Ikon Park"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Victoria Park",
+   "tier": 4
+  },
+  {
+   "answer": "Moorabbin",
+   "tier": 4
+  },
+  {
+   "answer": "Arden Street",
+   "tier": 4
+  },
+  {
+   "answer": "Windy Hill",
+   "tier": 4
+  },
+  {
+   "answer": "Punt Road",
+   "aliases": [
+    "Punt Road Oval"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Junction Oval",
+   "tier": 4
+  },
+  {
+   "answer": "Leichhardt Oval",
+   "tier": 4
+  },
+  {
+   "answer": "Henson Park",
+   "tier": 4
+  },
+  {
+   "answer": "Belmore Oval",
+   "tier": 4
+  },
+  {
+   "answer": "Penrith Stadium",
+   "aliases": [
+    "BlueBet Stadium",
+    "Penrith Park"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Shark Park",
+   "aliases": [
+    "PointsBet Stadium",
+    "Endeavour Field",
+    "Sharks Stadium"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "McDonald Jones Stadium",
+   "aliases": [
+    "Newcastle International Sports Centre"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cbus Super Stadium",
+   "aliases": [
+    "Robina"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Manuka Oval",
+   "tier": 4
+  },
+  {
+   "answer": "Canberra Stadium",
+   "aliases": [
+    "GIO Stadium"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Panathenaic Stadium",
+   "aliases": [
+    "Panathinaiko"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rungrado 1st of May Stadium",
+   "aliases": [
+    "Rungrado",
+    "May Day Stadium"
+   ],
+   "tier": 6,
+   "lore": "Pyongyang's great stadium, said to hold 114,000, built in 1989 to look like a magnolia. It hosts North Korea's mass games."
+  },
+  {
+   "answer": "Metricon Stadium",
+   "tier": 3,
+   "aliases": [
+    "Carrara",
+    "People First Stadium"
+   ]
+  },
+  {
+   "answer": "Riverway Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Queensland Country Bank Stadium",
+   "tier": 3,
+   "aliases": [
+    "North Queensland Stadium"
+   ]
+  },
+  {
+   "answer": "1300SMILES Stadium",
+   "tier": 3,
+   "aliases": [
+    "Willows"
+   ]
+  },
+  {
+   "answer": "Barlow Park",
+   "tier": 3
+  },
+  {
+   "answer": "Browne Park",
+   "tier": 3
+  },
+  {
+   "answer": "Stadium Mackay",
+   "tier": 3
+  },
+  {
+   "answer": "Sunshine Coast Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Coffs Harbour Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "WIN Stadium",
+   "tier": 3,
+   "aliases": [
+    "Wollongong Showground"
+   ]
+  },
+  {
+   "answer": "WIN Entertainment Centre",
+   "tier": 3
+  },
+  {
+   "answer": "Campbelltown Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "CommBank Stadium",
+   "tier": 3,
+   "aliases": [
+    "Western Sydney Stadium",
+    "Bankwest Stadium",
+    "Parramatta Stadium"
+   ]
+  },
+  {
+   "answer": "Giants Stadium",
+   "tier": 3,
+   "aliases": [
+    "Engie Stadium",
+    "Sydney Showground Stadium"
+   ]
+  },
+  {
+   "answer": "Kogarah Oval",
+   "tier": 3,
+   "aliases": [
+    "Jubilee Oval"
+   ]
+  },
+  {
+   "answer": "North Sydney Oval",
+   "tier": 3
+  },
+  {
+   "answer": "Concord Oval",
+   "tier": 3
+  },
+  {
+   "answer": "Hindmarsh",
+   "tier": 3,
+   "aliases": [
+    "Coopers Stadium"
+   ]
+  },
+  {
+   "answer": "Football Park",
+   "tier": 3,
+   "aliases": [
+    "AAMI Stadium",
+    "West Lakes"
+   ]
+  },
+  {
+   "answer": "Norwood Oval",
+   "tier": 3
+  },
+  {
+   "answer": "Alberton Oval",
+   "tier": 3
+  },
+  {
+   "answer": "Thebarton Oval",
+   "tier": 3
+  },
+  {
+   "answer": "Subiaco Oval",
+   "tier": 3,
+   "aliases": [
+    "Subiaco",
+    "Patersons Stadium"
+   ]
+  },
+  {
+   "answer": "HBF Park",
+   "tier": 3,
+   "aliases": [
+    "Perth Oval",
+    "nib Stadium"
+   ]
+  },
+  {
+   "answer": "Fremantle Oval",
+   "tier": 3
+  },
+  {
+   "answer": "Leederville Oval",
+   "tier": 3
+  },
+  {
+   "answer": "York Park",
+   "tier": 3,
+   "aliases": [
+    "UTAS Stadium",
+    "University of Tasmania Stadium"
+   ]
+  },
+  {
+   "answer": "North Hobart Oval",
+   "tier": 3
+  },
+  {
+   "answer": "Marrara Oval",
+   "tier": 3,
+   "aliases": [
+    "TIO Stadium"
+   ]
+  },
+  {
+   "answer": "Traeger Park",
+   "tier": 3
+  },
+  {
+   "answer": "Cazalys Stadium",
+   "tier": 3,
+   "aliases": [
+    "Cazaly's"
+   ]
+  },
+  {
+   "answer": "Mars Stadium",
+   "tier": 3,
+   "aliases": [
+    "Eureka Stadium"
+   ]
+  },
+  {
+   "answer": "Western Oval",
+   "tier": 3,
+   "aliases": [
+    "Whitten Oval"
+   ]
+  },
+  {
+   "answer": "Lakeside Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Kooyong",
+   "tier": 3
+  },
+  {
+   "answer": "Melbourne Arena",
+   "tier": 3,
+   "aliases": [
+    "John Cain Arena",
+    "Hisense Arena"
+   ]
+  },
+  {
+   "answer": "Margaret Court Arena",
+   "tier": 3
+  },
+  {
+   "answer": "Ken Rosewall Arena",
+   "tier": 3
+  },
+  {
+   "answer": "Pat Rafter Arena",
+   "tier": 3
+  },
+  {
+   "answer": "Memorial Drive",
+   "tier": 3
+  },
+  {
+   "answer": "Sandown",
+   "tier": 3
+  },
+  {
+   "answer": "Moonee Valley",
+   "tier": 3
+  },
+  {
+   "answer": "Caulfield",
+   "tier": 3
+  },
+  {
+   "answer": "Rosehill",
+   "tier": 3
+  },
+  {
+   "answer": "Eagle Farm",
+   "tier": 3
+  },
+  {
+   "answer": "Morphettville",
+   "tier": 3
+  },
+  {
+   "answer": "Phillip Island",
+   "tier": 3
+  },
+  {
+   "answer": "Hidden Valley",
+   "tier": 3
+  },
+  {
+   "answer": "Symmons Plains",
+   "tier": 3
+  },
+  {
+   "answer": "The Bend",
+   "tier": 3
+  },
+  {
+   "answer": "Sydney Motorsport Park",
+   "tier": 3,
+   "aliases": [
+    "Eastern Creek"
+   ]
+  },
+  {
+   "answer": "Wakefield Park",
+   "tier": 3
+  },
+  {
+   "answer": "Queensland Raceway",
+   "tier": 3
+  },
+  {
+   "answer": "Barbagallo",
+   "tier": 3
+  },
+  {
+   "answer": "Winton",
+   "tier": 3
+  },
+  {
+   "answer": "Brisbane Entertainment Centre",
+   "tier": 3
+  },
+  {
+   "answer": "Qudos Bank Arena",
+   "tier": 3
+  },
+  {
+   "answer": "RAC Arena",
+   "tier": 3
+  },
+  {
+   "answer": "Adelaide Entertainment Centre",
+   "tier": 3
+  },
+  {
+   "answer": "Sydney Olympic Park Aquatic Centre",
+   "tier": 3
+  },
+  {
+   "answer": "Melbourne Sports and Aquatic Centre",
+   "tier": 3
+  },
+  {
+   "answer": "Dunc Gray Velodrome",
+   "tier": 3
+  },
+  {
+   "answer": "Sydney International Regatta Centre",
+   "tier": 3,
+   "aliases": [
+    "Penrith Lakes"
+   ]
+  },
+  {
+   "answer": "Elland Road",
+   "tier": 3
+  },
+  {
+   "answer": "Hillsborough",
+   "tier": 3
+  },
+  {
+   "answer": "Molineux",
+   "tier": 3
+  },
+  {
+   "answer": "The Hawthorns",
+   "tier": 3
+  },
+  {
+   "answer": "Bramall Lane",
+   "tier": 3
+  },
+  {
+   "answer": "Ewood Park",
+   "tier": 3
+  },
+  {
+   "answer": "Turf Moor",
+   "tier": 3
+  },
+  {
+   "answer": "Deepdale",
+   "tier": 3
+  },
+  {
+   "answer": "Craven Cottage",
+   "tier": 3
+  },
+  {
+   "answer": "Selhurst Park",
+   "tier": 3
+  },
+  {
+   "answer": "Loftus Road",
+   "tier": 3
+  },
+  {
+   "answer": "The Den",
+   "tier": 3
+  },
+  {
+   "answer": "The Valley",
+   "tier": 3
+  },
+  {
+   "answer": "Upton Park",
+   "tier": 3,
+   "aliases": [
+    "Boleyn Ground"
+   ]
+  },
+  {
+   "answer": "London Stadium",
+   "tier": 3,
+   "aliases": [
+    "Olympic Stadium London"
+   ]
+  },
+  {
+   "answer": "Portman Road",
+   "tier": 3
+  },
+  {
+   "answer": "Carrow Road",
+   "tier": 3
+  },
+  {
+   "answer": "City Ground",
+   "tier": 3
+  },
+  {
+   "answer": "Pride Park",
+   "tier": 3
+  },
+  {
+   "answer": "King Power Stadium",
+   "tier": 3,
+   "aliases": [
+    "Filbert Street"
+   ]
+  },
+  {
+   "answer": "Vicarage Road",
+   "tier": 3
+  },
+  {
+   "answer": "Stadium of Light",
+   "tier": 3
+  },
+  {
+   "answer": "Roker Park",
+   "tier": 3
+  },
+  {
+   "answer": "Riverside Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Ayresome Park",
+   "tier": 3
+  },
+  {
+   "answer": "St Mary's",
+   "tier": 3
+  },
+  {
+   "answer": "The Dell",
+   "tier": 3
+  },
+  {
+   "answer": "Fratton Park",
+   "tier": 3
+  },
+  {
+   "answer": "Ashton Gate",
+   "tier": 3
+  },
+  {
+   "answer": "Home Park",
+   "tier": 3
+  },
+  {
+   "answer": "Dean Court",
+   "tier": 3,
+   "aliases": [
+    "Vitality Stadium"
+   ]
+  },
+  {
+   "answer": "Amex Stadium",
+   "tier": 3,
+   "aliases": [
+    "Falmer"
+   ]
+  },
+  {
+   "answer": "Goldstone Ground",
+   "tier": 3
+  },
+  {
+   "answer": "Kenilworth Road",
+   "tier": 3
+  },
+  {
+   "answer": "Brentford Community Stadium",
+   "tier": 3,
+   "aliases": [
+    "Gtech Community Stadium",
+    "Griffin Park"
+   ]
+  },
+  {
+   "answer": "Meadow Lane",
+   "tier": 3
+  },
+  {
+   "answer": "Maine Road",
+   "tier": 3
+  },
+  {
+   "answer": "Tynecastle",
+   "tier": 3
+  },
+  {
+   "answer": "Easter Road",
+   "tier": 3
+  },
+  {
+   "answer": "Pittodrie",
+   "tier": 3
+  },
+  {
+   "answer": "Tannadice",
+   "tier": 3
+  },
+  {
+   "answer": "Dens Park",
+   "tier": 3
+  },
+  {
+   "answer": "Rugby Park",
+   "tier": 3
+  },
+  {
+   "answer": "Fir Park",
+   "tier": 3
+  },
+  {
+   "answer": "Windsor Park",
+   "tier": 3
+  },
+  {
+   "answer": "Racecourse Ground",
+   "tier": 3
+  },
+  {
+   "answer": "Cardiff Arms Park",
+   "tier": 3,
+   "aliases": [
+    "Arms Park"
+   ]
+  },
+  {
+   "answer": "Liberty Stadium",
+   "tier": 3,
+   "aliases": [
+    "Swansea.com Stadium"
+   ]
+  },
+  {
+   "answer": "Vetch Field",
+   "tier": 3
+  },
+  {
+   "answer": "Kingsholm",
+   "tier": 3
+  },
+  {
+   "answer": "Welford Road",
+   "tier": 3
+  },
+  {
+   "answer": "Franklin's Gardens",
+   "tier": 3
+  },
+  {
+   "answer": "The Rec",
+   "tier": 3
+  },
+  {
+   "answer": "Sandy Park",
+   "tier": 3
+  },
+  {
+   "answer": "Thomond Park",
+   "tier": 3
+  },
+  {
+   "answer": "Ravenhill",
+   "tier": 3,
+   "aliases": [
+    "Kingspan Stadium"
+   ]
+  },
+  {
+   "answer": "RDS Arena",
+   "tier": 3
+  },
+  {
+   "answer": "Dalymount Park",
+   "tier": 3
+  },
+  {
+   "answer": "Tolka Park",
+   "tier": 3
+  },
+  {
+   "answer": "Semple Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Aintree",
+   "tier": 3
+  },
+  {
+   "answer": "Ascot Racecourse",
+   "tier": 3
+  },
+  {
+   "answer": "Epsom",
+   "tier": 3,
+   "aliases": [
+    "Epsom Downs"
+   ]
+  },
+  {
+   "answer": "Cheltenham Racecourse",
+   "tier": 3
+  },
+  {
+   "answer": "Goodwood",
+   "tier": 3
+  },
+  {
+   "answer": "Newmarket",
+   "tier": 3
+  },
+  {
+   "answer": "Brands Hatch",
+   "tier": 3
+  },
+  {
+   "answer": "Donington Park",
+   "tier": 3
+  },
+  {
+   "answer": "Crucible",
+   "tier": 3,
+   "aliases": [
+    "Crucible Theatre"
+   ]
+  },
+  {
+   "answer": "Alexandra Palace",
+   "tier": 3,
+   "aliases": [
+    "Ally Pally"
+   ]
+  },
+  {
+   "answer": "O2 Arena",
+   "tier": 3
+  },
+  {
+   "answer": "Wembley Arena",
+   "tier": 3
+  },
+  {
+   "answer": "Sophia Gardens",
+   "tier": 3
+  },
+  {
+   "answer": "Rose Bowl Southampton",
+   "tier": 3,
+   "aliases": [
+    "Ageas Bowl",
+    "Utilita Bowl"
+   ]
+  },
+  {
+   "answer": "Riverside Ground Chester-le-Street",
+   "tier": 3
+  },
+  {
+   "answer": "Carnoustie",
+   "tier": 3
+  },
+  {
+   "answer": "Royal Birkdale",
+   "tier": 3
+  },
+  {
+   "answer": "Royal Troon",
+   "tier": 3
+  },
+  {
+   "answer": "Muirfield",
+   "tier": 3
+  },
+  {
+   "answer": "Royal St George's",
+   "tier": 3
+  },
+  {
+   "answer": "Royal Lytham",
+   "tier": 3
+  },
+  {
+   "answer": "Gleneagles",
+   "tier": 3
+  },
+  {
+   "answer": "Celtic Manor",
+   "tier": 3
+  },
+  {
+   "answer": "The Belfry",
+   "tier": 3
+  },
+  {
+   "answer": "Wentworth",
+   "tier": 3
+  },
+  {
+   "answer": "Los Angeles Memorial Coliseum",
+   "tier": 3,
+   "aliases": [
+    "LA Coliseum",
+    "Memorial Coliseum"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Stadium",
+   "aliases": [
+    "Ground",
+    "Arena",
+    "Field",
+    "Pitch",
+    "Court",
+    "Track"
+   ],
+   "reason": "Which one? The deep wants a name."
+  }
+ ],
+ "section": "World"
+}

@@ -1,0 +1,1555 @@
+{
+ "id": "accounting-famous-computers",
+ "text": "Name a famous computer, real or fictional.",
+ "category": "science",
+ "flavor": "Room-sized brains, beige boxes and voices that won't open the pod bay doors. The deep runs on older hardware.",
+ "rules": "Any famous computer, computer model or AI from history, fiction or film, by its name.",
+ "answers": [
+  {
+   "answer": "HAL 9000",
+   "aliases": [
+    "HAL"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Apple Macintosh",
+   "aliases": [
+    "Macintosh",
+    "Mac",
+    "Apple Mac",
+    "Macintosh 128K",
+    "Original Macintosh",
+    "Mac Classic"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "iMac",
+   "aliases": [
+    "iMac G3",
+    "Bondi Blue iMac"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "ENIAC",
+   "tier": 1
+  },
+  {
+   "answer": "Deep Blue",
+   "aliases": [
+    "IBM Deep Blue"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Commodore 64",
+   "aliases": [
+    "C64",
+    "Commodore"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "ZX Spectrum",
+   "aliases": [
+    "Spectrum",
+    "Sinclair Spectrum",
+    "Speccy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Apple II",
+   "aliases": [
+    "Apple I",
+    "Apple IIe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "IBM PC",
+   "aliases": [
+    "IBM Personal Computer",
+    "IBM 5150",
+    "IBM PC XT",
+    "IBM PC AT"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Colossus",
+   "tier": 2
+  },
+  {
+   "answer": "Enigma machine",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A cipher machine rather than a computer, but the deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Enigma",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A cipher machine rather than a computer, but the deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Bombe",
+   "aliases": [
+    "Turing's Bombe",
+    "Christopher"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Watson",
+   "aliases": [
+    "IBM Watson"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "AlphaGo",
+   "aliases": [
+    "AlphaZero",
+    "DeepMind"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Skynet",
+   "tier": 2
+  },
+  {
+   "answer": "Deep Thought",
+   "tier": 2
+  },
+  {
+   "answer": "Mother",
+   "aliases": [
+    "MU-TH-UR 6000"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "JARVIS",
+   "aliases": [
+    "FRIDAY"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Siri",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A digital assistant, not quite a computer. The deep listens anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Alexa",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A digital assistant, not quite a computer. The deep listens anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Cortana",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A digital assistant, not quite a computer. The deep listens anyway."
+    }
+   ]
+  },
+  {
+   "answer": "ChatGPT",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An AI program rather than a machine. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Claude",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An AI program rather than a machine. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Gemini",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An AI program rather than a machine. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "MacBook",
+   "aliases": [
+    "MacBook Air",
+    "MacBook Pro",
+    "PowerBook",
+    "iBook"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Amiga",
+   "aliases": [
+    "Commodore Amiga"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Atari ST",
+   "aliases": [
+    "Atari 800",
+    "Atari",
+    "Atari 400"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "BBC Micro",
+   "aliases": [
+    "BBC Microcomputer",
+    "Acorn BBC Micro"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Raspberry Pi",
+   "aliases": [
+    "RasPi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cray-1",
+   "aliases": [
+    "Cray",
+    "Cray-2",
+    "Cray supercomputer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "UNIVAC",
+   "aliases": [
+    "UNIVAC I"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Analytical Engine",
+   "aliases": [
+    "Difference Engine",
+    "Babbage's engine",
+    "Babbage's Analytical Engine",
+    "Babbage Difference Engine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Antikythera mechanism",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An ancient Greek gear machine for the heavens, perhaps the first computer. The deep found it in a shipwreck."
+    }
+   ]
+  },
+  {
+   "answer": "Antikythera",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An ancient Greek gear machine for the heavens, perhaps the first computer. The deep found it in a shipwreck."
+    }
+   ]
+  },
+  {
+   "answer": "Z3",
+   "aliases": [
+    "Zuse Z3"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Manchester Baby",
+   "aliases": [
+    "Baby",
+    "SSEM"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "EDSAC",
+   "tier": 2
+  },
+  {
+   "answer": "CSIRAC",
+   "tier": 2
+  },
+  {
+   "answer": "Apollo Guidance Computer",
+   "aliases": [
+    "AGC",
+    "Apollo computer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lisa",
+   "aliases": [
+    "Apple Lisa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "NeXT",
+   "aliases": [
+    "NeXTcube"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Osborne 1",
+   "tier": 3
+  },
+  {
+   "answer": "TRS-80",
+   "aliases": [
+    "Tandy",
+    "Trash-80"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Microbee",
+   "tier": 3
+  },
+  {
+   "answer": "Dick Smith VZ200",
+   "aliases": [
+    "VZ200"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Amstrad CPC",
+   "aliases": [
+    "Amstrad"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "MSX",
+   "tier": 3
+  },
+  {
+   "answer": "ThinkPad",
+   "aliases": [
+    "IBM ThinkPad",
+    "Lenovo ThinkPad"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chromebook",
+   "tier": 3
+  },
+  {
+   "answer": "Surface",
+   "aliases": [
+    "Microsoft Surface"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dell",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A maker rather than one computer. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Compaq",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A maker rather than one computer. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "HP",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A maker rather than one computer. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Fugaku",
+   "tier": 3
+  },
+  {
+   "answer": "Frontier",
+   "tier": 3
+  },
+  {
+   "answer": "Summit",
+   "tier": 3
+  },
+  {
+   "answer": "El Capitan",
+   "tier": 3
+  },
+  {
+   "answer": "Joshua",
+   "aliases": [
+    "WOPR",
+    "War Operation Plan Response"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "KITT",
+   "aliases": [
+    "Knight Industries Two Thousand"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Holly",
+   "tier": 3
+  },
+  {
+   "answer": "Zen",
+   "aliases": [
+    "Orac"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ultron",
+   "tier": 3
+  },
+  {
+   "answer": "Samaritan",
+   "tier": 3
+  },
+  {
+   "answer": "Wintermute",
+   "tier": 3
+  },
+  {
+   "answer": "Multivac",
+   "tier": 3
+  },
+  {
+   "answer": "Marvin",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The Paranoid Android, more robot than computer. The deep, too, is depressed."
+    }
+   ]
+  },
+  {
+   "answer": "Master Control Program",
+   "aliases": [
+    "MCP",
+    "Master Control"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "GLaDOS",
+   "tier": 3
+  },
+  {
+   "answer": "SHODAN",
+   "tier": 3
+  },
+  {
+   "answer": "Cerebro",
+   "tier": 3
+  },
+  {
+   "answer": "Brainiac",
+   "tier": 3
+  },
+  {
+   "answer": "VIKI",
+   "tier": 3
+  },
+  {
+   "answer": "Ava",
+   "tier": 3
+  },
+  {
+   "answer": "Samantha",
+   "tier": 3
+  },
+  {
+   "answer": "TARS",
+   "aliases": [
+    "CASE"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ziggy",
+   "tier": 3
+  },
+  {
+   "answer": "Max Headroom",
+   "tier": 3
+  },
+  {
+   "answer": "Gerty",
+   "tier": 3
+  },
+  {
+   "answer": "Mechanical Turk",
+   "aliases": [
+    "The Turk"
+   ],
+   "tier": 6,
+   "lore": "A chess-playing machine that toured Europe from 1770, beating Napoleon. A human chess master was hiding inside it."
+  },
+  {
+   "answer": "Commodore VIC-20",
+   "tier": 3,
+   "aliases": [
+    "VIC-20"
+   ]
+  },
+  {
+   "answer": "Commodore PET",
+   "tier": 3,
+   "aliases": [
+    "PET"
+   ]
+  },
+  {
+   "answer": "ZX81",
+   "tier": 3,
+   "aliases": [
+    "Sinclair ZX81"
+   ]
+  },
+  {
+   "answer": "ZX80",
+   "tier": 3
+  },
+  {
+   "answer": "Manchester Mark 1",
+   "tier": 3
+  },
+  {
+   "answer": "Ferranti Mark 1",
+   "tier": 3
+  },
+  {
+   "answer": "AlphaFold",
+   "tier": 3
+  },
+  {
+   "answer": "Acorn Archimedes",
+   "tier": 3,
+   "aliases": [
+    "Archimedes"
+   ]
+  },
+  {
+   "answer": "Acorn Electron",
+   "tier": 3
+  },
+  {
+   "answer": "Dragon 32",
+   "tier": 3
+  },
+  {
+   "answer": "Oric-1",
+   "tier": 3,
+   "aliases": [
+    "Oric"
+   ]
+  },
+  {
+   "answer": "Jupiter Ace",
+   "tier": 3
+  },
+  {
+   "answer": "Sinclair QL",
+   "tier": 3
+  },
+  {
+   "answer": "Amstrad PCW",
+   "tier": 3
+  },
+  {
+   "answer": "Sharp MZ-80K",
+   "tier": 3
+  },
+  {
+   "answer": "Tandy Color Computer",
+   "tier": 3,
+   "aliases": [
+    "CoCo"
+   ]
+  },
+  {
+   "answer": "TI-99/4A",
+   "tier": 3
+  },
+  {
+   "answer": "Coleco Adam",
+   "tier": 3
+  },
+  {
+   "answer": "Apple III",
+   "tier": 3
+  },
+  {
+   "answer": "Apple IIGS",
+   "tier": 3
+  },
+  {
+   "answer": "Macintosh SE",
+   "tier": 3
+  },
+  {
+   "answer": "Macintosh II",
+   "tier": 3
+  },
+  {
+   "answer": "Macintosh Portable",
+   "tier": 3
+  },
+  {
+   "answer": "Power Mac",
+   "tier": 3,
+   "aliases": [
+    "Power Macintosh"
+   ]
+  },
+  {
+   "answer": "Power Mac G4 Cube",
+   "tier": 3,
+   "aliases": [
+    "G4 Cube"
+   ]
+  },
+  {
+   "answer": "Mac Pro",
+   "tier": 3
+  },
+  {
+   "answer": "Mac mini",
+   "tier": 3
+  },
+  {
+   "answer": "Mac Studio",
+   "tier": 3
+  },
+  {
+   "answer": "eMac",
+   "tier": 3
+  },
+  {
+   "answer": "iPad",
+   "tier": 3
+  },
+  {
+   "answer": "Apple Newton",
+   "tier": 3,
+   "aliases": [
+    "Newton",
+    "MessagePad"
+   ]
+  },
+  {
+   "answer": "PalmPilot",
+   "tier": 3
+  },
+  {
+   "answer": "Psion",
+   "tier": 3
+  },
+  {
+   "answer": "Altair 8800",
+   "tier": 3,
+   "aliases": [
+    "Altair"
+   ]
+  },
+  {
+   "answer": "IMSAI 8080",
+   "tier": 3
+  },
+  {
+   "answer": "Kenbak-1",
+   "tier": 3
+  },
+  {
+   "answer": "Xerox Alto",
+   "tier": 3,
+   "aliases": [
+    "Alto"
+   ]
+  },
+  {
+   "answer": "Xerox Star",
+   "tier": 3
+  },
+  {
+   "answer": "PDP-1",
+   "tier": 3
+  },
+  {
+   "answer": "PDP-8",
+   "tier": 3
+  },
+  {
+   "answer": "PDP-11",
+   "tier": 3
+  },
+  {
+   "answer": "VAX",
+   "tier": 3
+  },
+  {
+   "answer": "IBM System/360",
+   "tier": 3,
+   "aliases": [
+    "System/360"
+   ]
+  },
+  {
+   "answer": "IBM 701",
+   "tier": 3
+  },
+  {
+   "answer": "IBM 704",
+   "tier": 3
+  },
+  {
+   "answer": "IBM 1401",
+   "tier": 3
+  },
+  {
+   "answer": "Harvard Mark I",
+   "tier": 3,
+   "aliases": [
+    "ASCC"
+   ]
+  },
+  {
+   "answer": "Atanasoff-Berry Computer",
+   "tier": 3,
+   "aliases": [
+    "ABC"
+   ]
+  },
+  {
+   "answer": "EDVAC",
+   "tier": 3
+  },
+  {
+   "answer": "LEO",
+   "tier": 3,
+   "aliases": [
+    "LEO I",
+    "Lyons Electronic Office"
+   ]
+  },
+  {
+   "answer": "Pilot ACE",
+   "tier": 3
+  },
+  {
+   "answer": "Whirlwind",
+   "tier": 3
+  },
+  {
+   "answer": "SAGE",
+   "tier": 3
+  },
+  {
+   "answer": "ILLIAC",
+   "tier": 3
+  },
+  {
+   "answer": "MANIAC",
+   "tier": 3
+  },
+  {
+   "answer": "JOHNNIAC",
+   "tier": 3
+  },
+  {
+   "answer": "Ferranti Atlas",
+   "tier": 3,
+   "aliases": [
+    "Atlas"
+   ]
+  },
+  {
+   "answer": "CDC 6600",
+   "tier": 3
+  },
+  {
+   "answer": "Cray X-MP",
+   "tier": 3
+  },
+  {
+   "answer": "Connection Machine",
+   "tier": 3
+  },
+  {
+   "answer": "Blue Gene",
+   "tier": 3,
+   "aliases": [
+    "IBM Blue Gene"
+   ]
+  },
+  {
+   "answer": "Roadrunner",
+   "tier": 3
+  },
+  {
+   "answer": "Tianhe-2",
+   "tier": 3,
+   "aliases": [
+    "Tianhe"
+   ]
+  },
+  {
+   "answer": "Sunway TaihuLight",
+   "tier": 3
+  },
+  {
+   "answer": "Earth Simulator",
+   "tier": 3
+  },
+  {
+   "answer": "K computer",
+   "tier": 3
+  },
+  {
+   "answer": "Aurora",
+   "tier": 3
+  },
+  {
+   "answer": "Osborne Executive",
+   "tier": 3
+  },
+  {
+   "answer": "Compaq Portable",
+   "tier": 3
+  },
+  {
+   "answer": "Kaypro",
+   "tier": 3
+  },
+  {
+   "answer": "Commodore 128",
+   "tier": 3
+  },
+  {
+   "answer": "Commodore Plus/4",
+   "tier": 3
+  },
+  {
+   "answer": "Commodore 16",
+   "tier": 3
+  },
+  {
+   "answer": "Amiga 500",
+   "tier": 3
+  },
+  {
+   "answer": "Amiga 1200",
+   "tier": 3
+  },
+  {
+   "answer": "Atari Falcon",
+   "tier": 3
+  },
+  {
+   "answer": "NeXTstation",
+   "tier": 3
+  },
+  {
+   "answer": "SGI Indy",
+   "tier": 3,
+   "aliases": [
+    "Silicon Graphics"
+   ]
+  },
+  {
+   "answer": "SPARCstation",
+   "tier": 3,
+   "aliases": [
+    "Sun SPARCstation"
+   ]
+  },
+  {
+   "answer": "IBM PS/2",
+   "tier": 3
+  },
+  {
+   "answer": "PCjr",
+   "tier": 3,
+   "aliases": [
+    "IBM PCjr"
+   ]
+  },
+  {
+   "answer": "Tandy 1000",
+   "tier": 3
+  },
+  {
+   "answer": "Gateway 2000",
+   "tier": 3
+  },
+  {
+   "answer": "Dell XPS",
+   "tier": 3
+  },
+  {
+   "answer": "Alienware",
+   "tier": 3
+  },
+  {
+   "answer": "HP Pavilion",
+   "tier": 3
+  },
+  {
+   "answer": "VAIO",
+   "tier": 3,
+   "aliases": [
+    "Sony VAIO"
+   ]
+  },
+  {
+   "answer": "Toshiba Satellite",
+   "tier": 3
+  },
+  {
+   "answer": "Eee PC",
+   "tier": 3,
+   "aliases": [
+    "ASUS Eee PC"
+   ]
+  },
+  {
+   "answer": "OLPC",
+   "tier": 3,
+   "aliases": [
+    "XO laptop",
+    "One Laptop per Child"
+   ]
+  },
+  {
+   "answer": "Surface Pro",
+   "tier": 3
+  },
+  {
+   "answer": "EDSAC 2",
+   "tier": 3
+  },
+  {
+   "answer": "WREDAC",
+   "tier": 3
+  },
+  {
+   "answer": "SILLIAC",
+   "tier": 3
+  },
+  {
+   "answer": "UTECOM",
+   "tier": 3
+  },
+  {
+   "answer": "Dick Smith Wizard",
+   "tier": 3
+  },
+  {
+   "answer": "System 80",
+   "tier": 3
+  },
+  {
+   "answer": "Exidy Sorcerer",
+   "tier": 3
+  },
+  {
+   "answer": "Amstrad 1512",
+   "tier": 3
+  },
+  {
+   "answer": "Sega SC-3000",
+   "tier": 3
+  },
+  {
+   "answer": "MSX2",
+   "tier": 3
+  },
+  {
+   "answer": "NEC PC-8801",
+   "tier": 3,
+   "aliases": [
+    "PC-88"
+   ]
+  },
+  {
+   "answer": "NEC PC-98",
+   "tier": 3,
+   "aliases": [
+    "PC-98"
+   ]
+  },
+  {
+   "answer": "Sharp X68000",
+   "tier": 3
+  },
+  {
+   "answer": "FM Towns",
+   "tier": 3
+  },
+  {
+   "answer": "Elektronika BK",
+   "tier": 3,
+   "aliases": [
+    "BK-0010"
+   ]
+  },
+  {
+   "answer": "Agat",
+   "tier": 3
+  },
+  {
+   "answer": "Pravetz",
+   "tier": 3
+  },
+  {
+   "answer": "Colossus Mark 2",
+   "tier": 3
+  },
+  {
+   "answer": "Lorenz cipher",
+   "tier": 3,
+   "aliases": [
+    "Lorenz SZ42",
+    "Tunny"
+   ]
+  },
+  {
+   "answer": "Zuse Z1",
+   "tier": 3,
+   "aliases": [
+    "Z1"
+   ]
+  },
+  {
+   "answer": "Zuse Z4",
+   "tier": 3,
+   "aliases": [
+    "Z4"
+   ]
+  },
+  {
+   "answer": "Perceptron",
+   "tier": 3,
+   "aliases": [
+    "Mark I Perceptron"
+   ]
+  },
+  {
+   "answer": "ELIZA",
+   "tier": 3
+  },
+  {
+   "answer": "SHRDLU",
+   "tier": 3
+  },
+  {
+   "answer": "Dendral",
+   "tier": 3
+  },
+  {
+   "answer": "MYCIN",
+   "tier": 3
+  },
+  {
+   "answer": "Shakey",
+   "tier": 3,
+   "aliases": [
+    "Shakey the Robot"
+   ]
+  },
+  {
+   "answer": "Chinook",
+   "tier": 3
+  },
+  {
+   "answer": "Logic Theorist",
+   "tier": 3
+  },
+  {
+   "answer": "Stockfish",
+   "tier": 3
+  },
+  {
+   "answer": "Leela Chess Zero",
+   "tier": 3
+  },
+  {
+   "answer": "AlphaStar",
+   "tier": 3
+  },
+  {
+   "answer": "Libratus",
+   "tier": 3
+  },
+  {
+   "answer": "Pluribus",
+   "tier": 3
+  },
+  {
+   "answer": "Deep Crack",
+   "tier": 3
+  },
+  {
+   "answer": "Pascaline",
+   "tier": 3
+  },
+  {
+   "answer": "Stepped Reckoner",
+   "tier": 3
+  },
+  {
+   "answer": "Curta",
+   "tier": 3
+  },
+  {
+   "answer": "Hollerith tabulator",
+   "tier": 3,
+   "aliases": [
+    "Hollerith machine"
+   ]
+  },
+  {
+   "answer": "Tay",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An AI program rather than a machine. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Sydney",
+   "tier": 3,
+   "aliases": [
+    "Bing Sydney"
+   ],
+   "lenient": [
+    {
+     "line": "An AI program rather than a machine. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Bard",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An AI program rather than a machine. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Copilot",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An AI program rather than a machine. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Grok",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An AI program rather than a machine. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Llama",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An AI program rather than a machine. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "DALL-E",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An AI program rather than a machine. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "GPT-4",
+   "tier": 3,
+   "aliases": [
+    "GPT-3",
+    "GPT"
+   ],
+   "lenient": [
+    {
+     "line": "An AI program rather than a machine. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Midjourney",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An AI program rather than a machine. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "The Earth computer",
+   "tier": 3
+  },
+  {
+   "answer": "Colossus Forbin",
+   "tier": 3,
+   "aliases": [
+    "Colossus: The Forbin Project"
+   ]
+  },
+  {
+   "answer": "Guardian",
+   "tier": 3
+  },
+  {
+   "answer": "Alpha 60",
+   "tier": 3
+  },
+  {
+   "answer": "Proteus",
+   "tier": 3
+  },
+  {
+   "answer": "Edgar",
+   "tier": 3
+  },
+  {
+   "answer": "LCARS",
+   "tier": 3,
+   "aliases": [
+    "Star Trek computer"
+   ]
+  },
+  {
+   "answer": "The Machine",
+   "tier": 3
+  },
+  {
+   "answer": "Red Queen",
+   "tier": 3
+  },
+  {
+   "answer": "AM",
+   "tier": 3,
+   "aliases": [
+    "Allied Mastercomputer"
+   ]
+  },
+  {
+   "answer": "Mike",
+   "tier": 3,
+   "aliases": [
+    "Mycroft Holmes"
+   ]
+  },
+  {
+   "answer": "Neuromancer",
+   "tier": 3
+  },
+  {
+   "answer": "The Matrix",
+   "tier": 3
+  },
+  {
+   "answer": "The Architect",
+   "tier": 3
+  },
+  {
+   "answer": "Agent Smith",
+   "tier": 3
+  },
+  {
+   "answer": "AIDA",
+   "tier": 3
+  },
+  {
+   "answer": "EDI",
+   "tier": 3
+  },
+  {
+   "answer": "343 Guilty Spark",
+   "tier": 3
+  },
+  {
+   "answer": "Friend Computer",
+   "tier": 3
+  },
+  {
+   "answer": "Eddie",
+   "tier": 3
+  },
+  {
+   "answer": "Hactar",
+   "tier": 3
+  },
+  {
+   "answer": "Pip-Boy",
+   "tier": 3
+  },
+  {
+   "answer": "ZORAC",
+   "tier": 3
+  },
+  {
+   "answer": "Dr Know",
+   "tier": 3
+  },
+  {
+   "answer": "Gideon",
+   "tier": 3
+  },
+  {
+   "answer": "Karen",
+   "tier": 3
+  },
+  {
+   "answer": "Culture Minds",
+   "tier": 3
+  },
+  {
+   "answer": "SID 6.7",
+   "tier": 3
+  },
+  {
+   "answer": "TRON",
+   "tier": 3
+  },
+  {
+   "answer": "CLU",
+   "tier": 3
+  },
+  {
+   "answer": "Sark",
+   "tier": 3
+  },
+  {
+   "answer": "SAL 9000",
+   "tier": 3
+  },
+  {
+   "answer": "Auto",
+   "tier": 3
+  },
+  {
+   "answer": "Data",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A robot or android more than a computer, but there's a mind in the machine. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Ash",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A robot or android more than a computer, but there's a mind in the machine. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Bishop",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A robot or android more than a computer, but there's a mind in the machine. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "David",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A robot or android more than a computer, but there's a mind in the machine. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "EVE",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A robot or android more than a computer, but there's a mind in the machine. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "WALL-E",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A robot or android more than a computer, but there's a mind in the machine. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Baymax",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A robot or android more than a computer, but there's a mind in the machine. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Bender",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A robot or android more than a computer, but there's a mind in the machine. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Robby the Robot",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A robot or android more than a computer, but there's a mind in the machine. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "R2-D2",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A robot or android more than a computer, but there's a mind in the machine. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "C-3PO",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A robot or android more than a computer, but there's a mind in the machine. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "K-9",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A robot or android more than a computer, but there's a mind in the machine. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Twiki",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A robot or android more than a computer, but there's a mind in the machine. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Vision",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A robot or android more than a computer, but there's a mind in the machine. The deep lets it in."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Computer",
+   "aliases": [
+    "PC",
+    "Laptop",
+    "Desktop",
+    "Tablet",
+    "Phone",
+    "Smartphone",
+    "Robot",
+    "Calculator",
+    "AI"
+   ],
+   "reason": "Which computer? The deep wants a name."
+  },
+  {
+   "answer": "Windows",
+   "aliases": [
+    "Linux",
+    "macOS",
+    "Google",
+    "Microsoft",
+    "Apple",
+    "Intel",
+    "Nvidia"
+   ],
+   "reason": "A software or company name, not a computer."
+  }
+ ],
+ "section": "Starters"
+}

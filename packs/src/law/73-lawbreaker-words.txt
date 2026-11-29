@@ -1,0 +1,40 @@
+id: law-lawbreaker-words
+text: Give a word for someone who breaks the law.
+flavor: Some say wreckers lit false lights on the cliffs to lure ships onto rocks. The deep has a word for them.
+rules: Any word, old or new, for a criminal or a particular kind of lawbreaker.
+section: Starters
+---
+1 Criminal | Criminals | Crim | Crims
+1 Thief | Thieves | Robber | Burglar | Stealer
+1 Crook | Crooks | Baddie | Bad guy | Villain
+1 Outlaw | Bandit | Bushranger
+1 Pirate | Pirates | Buccaneer | Privateer
+1 Murderer | Killer | Assassin
+2 Shoplifter | Pickpocket | Bag snatcher | Cat burglar
+2 Smuggler | Bootlegger | Gunrunner | Drug dealer | Trafficker
+2 Fraudster | Con man | Con artist | Scammer | Swindler | Conman | Grifter
+2 Vandal | Graffiti artist | Tagger
+2 Hacker | Cybercriminal | Scam caller
+2 Gangster | Mobster | Mafia | Gang member | Thug | Hoodlum | Hooligan
+2 Offender | Lawbreaker | Wrongdoer | Culprit | Perpetrator | Perp | Suspect
+2 Convict | Inmate | Prisoner | Jailbird | Lag | Old lag
+2 Felon :: In the US a felony is a serious crime, like burglary; a felon is someone convicted of one.
+2 Kidnapper | Hijacker | Carjacker
+2 Poacher | Rustler | Cattle rustler | Horse thief
+2 Forger | Counterfeiter | Faker
+2 Arsonist | Firebug
+2 Trespasser | Squatter
+2 Delinquent | Juvenile delinquent | Hoon | Lout | Ratbag
+2 Speeder | Drink driver | Dangerous driver | Hoon driver
+2 Fence | Receiver of stolen goods
+2 Highwayman | Highwaymen
+2 Embezzler | Tax dodger | Tax evader | Money launderer
+2 Getaway driver | Accomplice | Accessory | Lookout
+2 Racketeer | Extortionist | Blackmailer | Loan shark
+2 Wrecker | Wreckers :: Wreckers were said to lure ships onto rocks with false lights, though historians find few proven cases.
+2 Fugitive | Escapee | Runaway | Absconder
+3 Cutpurse :: A cutpurse cut the strings of purses that hung from people's belts, back before pockets were common.
+3 Recidivist | Repeat offender :: A recidivist is someone who keeps reoffending; the word comes from the Latin for "falling back".
+3 Larcenist | Malefactor | Miscreant | Scofflaw
+6 Footpad :: A footpad was a robber who worked on foot, unlike a highwayman, who robbed travellers from horseback.
+x Police | Judge | Lawyer | Detective | Jail :: They deal with lawbreakers. Name a word for one.

@@ -1,0 +1,788 @@
+{
+ "id": "accounting-barbecue-foods",
+ "text": "Name something you'd cook or eat at a barbecue.",
+ "category": "food",
+ "flavor": "Tongs in one hand, a drink in the other, smoke in your eyes. Something sizzles that nobody brought.",
+ "rules": "Anything commonly cooked on the barbecue or served alongside at an Aussie barbie or a barbecue anywhere.",
+ "answers": [
+  {
+   "answer": "Sausages",
+   "aliases": [
+    "Sausage",
+    "Snags",
+    "Snag",
+    "Bangers",
+    "Beef sausages",
+    "Pork sausages",
+    "Snaggers"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Steak",
+   "aliases": [
+    "Steaks",
+    "Rump steak",
+    "Scotch fillet",
+    "T-bone",
+    "Porterhouse",
+    "Sirloin",
+    "Rib eye"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Burgers",
+   "aliases": [
+    "Burger",
+    "Hamburger",
+    "Burger patties",
+    "Patties",
+    "Hamburger patties",
+    "Rissoles"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Chops",
+   "aliases": [
+    "Lamb chops",
+    "Lamb cutlets",
+    "Pork chops",
+    "Chop",
+    "Cutlets"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Onions",
+   "aliases": [
+    "Fried onions",
+    "Onion",
+    "Caramelised onions"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Prawns",
+   "aliases": [
+    "Prawn",
+    "Shrimp",
+    "King prawns",
+    "Shrimp on the barbie",
+    "Prawns on the barbie"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Chicken",
+   "aliases": [
+    "Chicken wings",
+    "Chicken thighs",
+    "Chicken drumsticks",
+    "Wings",
+    "Drumsticks",
+    "Chicken breast"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kebabs",
+   "aliases": [
+    "Skewers",
+    "Kebab",
+    "Shish kebab",
+    "Chicken skewers",
+    "Beef skewers",
+    "Shashlik"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bread",
+   "aliases": [
+    "White bread",
+    "Sliced bread",
+    "Bread roll",
+    "Bread rolls",
+    "Buns",
+    "Hot dog buns"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Corn on the cob",
+   "aliases": [
+    "Corn",
+    "Sweet corn",
+    "Grilled corn"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ribs",
+   "aliases": [
+    "Spare ribs",
+    "Pork ribs",
+    "Beef ribs",
+    "Baby back ribs",
+    "Short ribs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brisket",
+   "aliases": [
+    "Smoked brisket"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pulled pork",
+   "tier": 2
+  },
+  {
+   "answer": "Hot dogs",
+   "aliases": [
+    "Hot dog",
+    "Frankfurts",
+    "Franks",
+    "Wieners"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lamb",
+   "aliases": [
+    "Lamb leg",
+    "Butterflied lamb",
+    "Lamb shoulder"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pork belly",
+   "aliases": [
+    "Pork",
+    "Pork steaks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bacon",
+   "tier": 2
+  },
+  {
+   "answer": "Eggs",
+   "aliases": [
+    "Fried eggs",
+    "Egg"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fish",
+   "tier": 2,
+   "aliases": [
+    "Fish fillets",
+    "Whole fish"
+   ]
+  },
+  {
+   "answer": "Snapper",
+   "tier": 2
+  },
+  {
+   "answer": "Barramundi",
+   "tier": 2
+  },
+  {
+   "answer": "Salmon",
+   "tier": 2
+  },
+  {
+   "answer": "Calamari",
+   "aliases": [
+    "Squid",
+    "Octopus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Scallops",
+   "tier": 3
+  },
+  {
+   "answer": "Lobster",
+   "aliases": [
+    "Crayfish",
+    "Rock lobster",
+    "Bugs",
+    "Moreton Bay bugs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oysters",
+   "aliases": [
+    "Grilled oysters"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Haloumi",
+   "aliases": [
+    "Halloumi",
+    "Grilled halloumi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mushrooms",
+   "aliases": [
+    "Mushroom",
+    "Field mushrooms",
+    "Portobello"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Capsicum",
+   "aliases": [
+    "Peppers",
+    "Bell peppers",
+    "Grilled capsicum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zucchini",
+   "aliases": [
+    "Courgette",
+    "Grilled zucchini"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eggplant",
+   "aliases": [
+    "Aubergine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Potatoes",
+   "aliases": [
+    "Baked potatoes",
+    "Jacket potatoes",
+    "Potatoes in foil",
+    "Foil potatoes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sweet potato",
+   "aliases": [
+    "Kumara"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pumpkin",
+   "tier": 3
+  },
+  {
+   "answer": "Asparagus",
+   "tier": 3
+  },
+  {
+   "answer": "Tomatoes",
+   "aliases": [
+    "Grilled tomatoes",
+    "Tomato"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pineapple",
+   "aliases": [
+    "Grilled pineapple"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Banana",
+   "aliases": [
+    "Barbecued bananas",
+    "Banana boats"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Marshmallows",
+   "aliases": [
+    "Toasted marshmallows",
+    "S'mores"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Garlic bread",
+   "tier": 2
+  },
+  {
+   "answer": "Damper",
+   "tier": 3
+  },
+  {
+   "answer": "Salad",
+   "tier": 2,
+   "aliases": [
+    "Garden salad",
+    "Green salad"
+   ]
+  },
+  {
+   "answer": "Potato salad",
+   "tier": 2
+  },
+  {
+   "answer": "Coleslaw",
+   "tier": 2
+  },
+  {
+   "answer": "Pasta salad",
+   "tier": 2
+  },
+  {
+   "answer": "Tomato sauce",
+   "tier": 2,
+   "aliases": [
+    "Sauce",
+    "Ketchup"
+   ]
+  },
+  {
+   "answer": "Barbecue sauce",
+   "tier": 2,
+   "aliases": [
+    "BBQ sauce"
+   ]
+  },
+  {
+   "answer": "Mustard",
+   "tier": 2
+  },
+  {
+   "answer": "Beetroot",
+   "aliases": [
+    "Tinned beetroot"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cheese",
+   "aliases": [
+    "Cheese slices"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kangaroo",
+   "aliases": [
+    "Kangaroo steak",
+    "Kangaroo sausages",
+    "Roo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Satay",
+   "aliases": [
+    "Satay sticks",
+    "Chicken satay"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lamb koftas",
+   "aliases": [
+    "Kofta",
+    "Koftas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chorizo",
+   "tier": 3
+  },
+  {
+   "answer": "Veggie burgers",
+   "aliases": [
+    "Vegetarian sausages",
+    "Veggie sausages",
+    "Veggie patties",
+    "Plant-based sausages"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tofu",
+   "aliases": [
+    "Tofu skewers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chips",
+   "aliases": [
+    "Potato chips",
+    "Crisps"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dip",
+   "aliases": [
+    "Chips and dip",
+    "French onion dip"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pavlova",
+   "aliases": [
+    "Pav"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Watermelon",
+   "tier": 2
+  },
+  {
+   "answer": "Ice cream",
+   "tier": 2
+  },
+  {
+   "answer": "Tri-tip",
+   "tier": 3
+  },
+  {
+   "answer": "Picanha",
+   "tier": 3
+  },
+  {
+   "answer": "Flank steak",
+   "aliases": [
+    "Skirt steak",
+    "Hanger steak"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tomahawk steak",
+   "aliases": [
+    "Tomahawk"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wagyu",
+   "tier": 3
+  },
+  {
+   "answer": "Beef cheeks",
+   "tier": 3
+  },
+  {
+   "answer": "Burnt ends",
+   "tier": 3
+  },
+  {
+   "answer": "Kransky",
+   "tier": 3,
+   "aliases": [
+    "Kranskies"
+   ]
+  },
+  {
+   "answer": "Bratwurst",
+   "tier": 3,
+   "aliases": [
+    "Brats"
+   ]
+  },
+  {
+   "answer": "Cevapi",
+   "tier": 3,
+   "aliases": [
+    "Cevapcici"
+   ]
+  },
+  {
+   "answer": "Merguez",
+   "tier": 3
+  },
+  {
+   "answer": "Boerewors",
+   "tier": 3
+  },
+  {
+   "answer": "Jerk chicken",
+   "tier": 3
+  },
+  {
+   "answer": "Peri peri chicken",
+   "aliases": [
+    "Piri piri chicken"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tandoori chicken",
+   "tier": 3
+  },
+  {
+   "answer": "Yakitori",
+   "tier": 3
+  },
+  {
+   "answer": "Korean barbecue",
+   "tier": 3
+  },
+  {
+   "answer": "Bulgogi",
+   "tier": 3
+  },
+  {
+   "answer": "Galbi",
+   "tier": 3
+  },
+  {
+   "answer": "Samgyeopsal",
+   "tier": 3
+  },
+  {
+   "answer": "Souvlaki",
+   "aliases": [
+    "Souvlakia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Asado",
+   "tier": 3
+  },
+  {
+   "answer": "Churrasco",
+   "tier": 3
+  },
+  {
+   "answer": "Braai",
+   "tier": 3
+  },
+  {
+   "answer": "Suya",
+   "tier": 3
+  },
+  {
+   "answer": "Lamb on the spit",
+   "aliases": [
+    "Spit roast",
+    "Spit-roasted lamb",
+    "Rotisserie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Whole pig",
+   "aliases": [
+    "Spit-roasted pig",
+    "Hog roast",
+    "Lechon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Venison",
+   "aliases": [
+    "Venison sausages"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Crocodile",
+   "aliases": [
+    "Croc skewers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Duck",
+   "aliases": [
+    "Duck breast"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Quail",
+   "tier": 3
+  },
+  {
+   "answer": "Salmon steaks",
+   "aliases": [
+    "Salmon fillets"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tuna steaks",
+   "tier": 3
+  },
+  {
+   "answer": "Swordfish",
+   "tier": 3
+  },
+  {
+   "answer": "Trout",
+   "tier": 3
+  },
+  {
+   "answer": "Sardines",
+   "tier": 3
+  },
+  {
+   "answer": "Mussels",
+   "tier": 3
+  },
+  {
+   "answer": "Pipis",
+   "tier": 4
+  },
+  {
+   "answer": "Abalone",
+   "tier": 4
+  },
+  {
+   "answer": "Cuttlefish",
+   "tier": 4
+  },
+  {
+   "answer": "Fish in foil",
+   "aliases": [
+    "Fish parcels"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Corn ribs",
+   "tier": 4
+  },
+  {
+   "answer": "Cauliflower steaks",
+   "tier": 4
+  },
+  {
+   "answer": "Broccolini",
+   "tier": 4
+  },
+  {
+   "answer": "Leeks",
+   "tier": 4
+  },
+  {
+   "answer": "Fennel",
+   "tier": 4
+  },
+  {
+   "answer": "Pita",
+   "aliases": [
+    "Flatbread",
+    "Naan",
+    "Lavash"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tortillas",
+   "aliases": [
+    "Tacos"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pizza",
+   "aliases": [
+    "Barbecue pizza"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Quesadillas",
+   "tier": 4
+  },
+  {
+   "answer": "Toasties",
+   "aliases": [
+    "Jaffles"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bacon and egg rolls",
+   "aliases": [
+    "Egg and bacon roll"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Peaches",
+   "aliases": [
+    "Grilled peaches"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mango",
+   "tier": 4
+  },
+  {
+   "answer": "Chimichurri",
+   "tier": 4
+  },
+  {
+   "answer": "Tzatziki",
+   "tier": 4
+  },
+  {
+   "answer": "Pinchos morunos",
+   "tier": 6,
+   "lore": "Spiced meat skewers from Andalusia with Moorish roots, marinated in cumin, paprika and coriander."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Barbecue",
+   "aliases": [
+    "BBQ",
+    "Barbie",
+    "Grill",
+    "Tongs",
+    "Charcoal",
+    "Hotplate"
+   ],
+   "reason": "Which food? The deep wants something for the plate."
+  },
+  {
+   "answer": "Beer",
+   "aliases": [
+    "Wine",
+    "Soft drink",
+    "Cordial"
+   ],
+   "reason": "A drink, not a food. Which food?"
+  }
+ ],
+ "section": "Starters"
+}

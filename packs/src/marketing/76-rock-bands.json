@@ -1,0 +1,1594 @@
+{
+ "id": "marketing-rock-bands",
+ "text": "Name a rock band.",
+ "category": "culture",
+ "flavor": "Amps to eleven, the drummer counts it in. The roar from the trench is not feedback.",
+ "rules": "Any rock band of any style (classic, punk, metal, grunge, indie, pub rock), from any country, by its band name.",
+ "answers": [
+  {
+   "answer": "The Beatles",
+   "aliases": [
+    "The Beetles"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Queen",
+   "tier": 1
+  },
+  {
+   "answer": "AC/DC",
+   "tier": 1
+  },
+  {
+   "answer": "The Rolling Stones",
+   "aliases": [
+    "The Stones"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Led Zeppelin",
+   "aliases": [
+    "Led Zepplin",
+    "Led Zep",
+    "Zeppelin"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Nirvana",
+   "tier": 1
+  },
+  {
+   "answer": "Pink Floyd",
+   "aliases": [
+    "Floyd"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "U2",
+   "tier": 1
+  },
+  {
+   "answer": "INXS",
+   "tier": 1
+  },
+  {
+   "answer": "Coldplay",
+   "tier": 1
+  },
+  {
+   "answer": "Midnight Oil",
+   "aliases": [
+    "The Oils"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cold Chisel",
+   "aliases": [
+    "Chisel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Foo Fighters",
+   "aliases": [
+    "Foos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Guns N' Roses",
+   "aliases": [
+    "Guns and Roses",
+    "GNR"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Metallica",
+   "tier": 2
+  },
+  {
+   "answer": "The Who",
+   "tier": 2
+  },
+  {
+   "answer": "Red Hot Chili Peppers",
+   "aliases": [
+    "Chili Peppers",
+    "RHCP",
+    "Red Hot Chilli Peppers",
+    "Chilli Peppers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pearl Jam",
+   "tier": 2
+  },
+  {
+   "answer": "Green Day",
+   "tier": 2
+  },
+  {
+   "answer": "Oasis",
+   "tier": 2
+  },
+  {
+   "answer": "Radiohead",
+   "tier": 2
+  },
+  {
+   "answer": "The Killers",
+   "tier": 2
+  },
+  {
+   "answer": "Arctic Monkeys",
+   "tier": 2
+  },
+  {
+   "answer": "Fleetwood Mac",
+   "tier": 2
+  },
+  {
+   "answer": "The Doors",
+   "tier": 2
+  },
+  {
+   "answer": "Aerosmith",
+   "tier": 2
+  },
+  {
+   "answer": "Bon Jovi",
+   "tier": 2
+  },
+  {
+   "answer": "Kiss",
+   "tier": 2
+  },
+  {
+   "answer": "Black Sabbath",
+   "aliases": [
+    "Sabbath"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Iron Maiden",
+   "tier": 2
+  },
+  {
+   "answer": "Def Leppard",
+   "tier": 2
+  },
+  {
+   "answer": "Van Halen",
+   "tier": 2
+  },
+  {
+   "answer": "Eagles",
+   "tier": 2
+  },
+  {
+   "answer": "Deep Purple",
+   "tier": 2
+  },
+  {
+   "answer": "The Clash",
+   "tier": 2
+  },
+  {
+   "answer": "Sex Pistols",
+   "tier": 2
+  },
+  {
+   "answer": "Ramones",
+   "tier": 2
+  },
+  {
+   "answer": "The Police",
+   "tier": 2
+  },
+  {
+   "answer": "Dire Straits",
+   "tier": 2
+  },
+  {
+   "answer": "Genesis",
+   "tier": 2
+  },
+  {
+   "answer": "The Cure",
+   "tier": 2
+  },
+  {
+   "answer": "The Smiths",
+   "tier": 2
+  },
+  {
+   "answer": "R.E.M.",
+   "tier": 2
+  },
+  {
+   "answer": "Muse",
+   "tier": 2
+  },
+  {
+   "answer": "Blur",
+   "tier": 2
+  },
+  {
+   "answer": "Linkin Park",
+   "tier": 2
+  },
+  {
+   "answer": "Imagine Dragons",
+   "tier": 2
+  },
+  {
+   "answer": "Kings of Leon",
+   "tier": 2
+  },
+  {
+   "answer": "The White Stripes",
+   "tier": 2
+  },
+  {
+   "answer": "The Strokes",
+   "tier": 2
+  },
+  {
+   "answer": "Silverchair",
+   "tier": 2
+  },
+  {
+   "answer": "Powderfinger",
+   "tier": 2
+  },
+  {
+   "answer": "Crowded House",
+   "tier": 2
+  },
+  {
+   "answer": "Men at Work",
+   "tier": 2
+  },
+  {
+   "answer": "Hunters & Collectors",
+   "tier": 2
+  },
+  {
+   "answer": "The Angels",
+   "aliases": [
+    "The Angels from Angel City",
+    "Angel City"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rose Tattoo",
+   "tier": 2
+  },
+  {
+   "answer": "Australian Crawl",
+   "tier": 2
+  },
+  {
+   "answer": "Wolfmother",
+   "tier": 2
+  },
+  {
+   "answer": "Jet",
+   "tier": 2
+  },
+  {
+   "answer": "The Living End",
+   "tier": 2
+  },
+  {
+   "answer": "Spiderbait",
+   "tier": 2
+  },
+  {
+   "answer": "You Am I",
+   "tier": 2
+  },
+  {
+   "answer": "The Church",
+   "tier": 2
+  },
+  {
+   "answer": "Tame Impala",
+   "tier": 2
+  },
+  {
+   "answer": "King Gizzard & the Lizard Wizard",
+   "aliases": [
+    "King Gizzard",
+    "King Gizz"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Skyhooks",
+   "tier": 2
+  },
+  {
+   "answer": "The Easybeats",
+   "tier": 2
+  },
+  {
+   "answer": "Daddy Cool",
+   "tier": 2
+  },
+  {
+   "answer": "Mental As Anything",
+   "tier": 2
+  },
+  {
+   "answer": "Hoodoo Gurus",
+   "tier": 2
+  },
+  {
+   "answer": "Noiseworks",
+   "tier": 2
+  },
+  {
+   "answer": "Icehouse",
+   "tier": 2
+  },
+  {
+   "answer": "Divinyls",
+   "tier": 2
+  },
+  {
+   "answer": "Boom Crash Opera",
+   "tier": 2
+  },
+  {
+   "answer": "The Screaming Jets",
+   "tier": 2
+  },
+  {
+   "answer": "Grinspoon",
+   "tier": 2
+  },
+  {
+   "answer": "Something for Kate",
+   "tier": 2
+  },
+  {
+   "answer": "Regurgitator",
+   "tier": 2
+  },
+  {
+   "answer": "Eskimo Joe",
+   "tier": 2
+  },
+  {
+   "answer": "The Vines",
+   "tier": 3
+  },
+  {
+   "answer": "Airbourne",
+   "tier": 3
+  },
+  {
+   "answer": "Rush",
+   "tier": 3
+  },
+  {
+   "answer": "The Kinks",
+   "tier": 3
+  },
+  {
+   "answer": "The Beach Boys",
+   "tier": 3
+  },
+  {
+   "answer": "Creedence Clearwater Revival",
+   "aliases": [
+    "CCR",
+    "Creedence"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lynyrd Skynyrd",
+   "aliases": [
+    "Lynyrd Skynard",
+    "Leonard Skynyrd"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "ZZ Top",
+   "tier": 3
+  },
+  {
+   "answer": "Journey",
+   "tier": 3
+  },
+  {
+   "answer": "Boston",
+   "tier": 3
+  },
+  {
+   "answer": "Toto",
+   "tier": 3
+  },
+  {
+   "answer": "Foreigner",
+   "tier": 3
+  },
+  {
+   "answer": "Styx",
+   "tier": 3
+  },
+  {
+   "answer": "Status Quo",
+   "tier": 3
+  },
+  {
+   "answer": "Thin Lizzy",
+   "tier": 3
+  },
+  {
+   "answer": "Motörhead",
+   "tier": 3
+  },
+  {
+   "answer": "Judas Priest",
+   "tier": 3
+  },
+  {
+   "answer": "Slayer",
+   "tier": 3
+  },
+  {
+   "answer": "Megadeth",
+   "tier": 3
+  },
+  {
+   "answer": "Pantera",
+   "tier": 3
+  },
+  {
+   "answer": "Soundgarden",
+   "tier": 3
+  },
+  {
+   "answer": "Alice in Chains",
+   "tier": 3
+  },
+  {
+   "answer": "Stone Temple Pilots",
+   "aliases": [
+    "STP"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Smashing Pumpkins",
+   "tier": 3
+  },
+  {
+   "answer": "Rage Against the Machine",
+   "aliases": [
+    "RATM"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "System of a Down",
+   "aliases": [
+    "SOAD"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blink-182",
+   "tier": 3
+  },
+  {
+   "answer": "The Offspring",
+   "tier": 3
+  },
+  {
+   "answer": "Weezer",
+   "tier": 3
+  },
+  {
+   "answer": "Fall Out Boy",
+   "tier": 3
+  },
+  {
+   "answer": "Paramore",
+   "tier": 3
+  },
+  {
+   "answer": "My Chemical Romance",
+   "aliases": [
+    "MCR"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Evanescence",
+   "tier": 3
+  },
+  {
+   "answer": "Nickelback",
+   "tier": 3
+  },
+  {
+   "answer": "Creed",
+   "tier": 3
+  },
+  {
+   "answer": "3 Doors Down",
+   "aliases": [
+    "Three Doors Down"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bush",
+   "tier": 3
+  },
+  {
+   "answer": "Pixies",
+   "tier": 3
+  },
+  {
+   "answer": "Sonic Youth",
+   "tier": 3
+  },
+  {
+   "answer": "Talking Heads",
+   "tier": 3
+  },
+  {
+   "answer": "Joy Division",
+   "tier": 3
+  },
+  {
+   "answer": "New Order",
+   "tier": 3
+  },
+  {
+   "answer": "The Stone Roses",
+   "tier": 3
+  },
+  {
+   "answer": "Pulp",
+   "tier": 3
+  },
+  {
+   "answer": "Suede",
+   "tier": 3
+  },
+  {
+   "answer": "Franz Ferdinand",
+   "tier": 3
+  },
+  {
+   "answer": "Kasabian",
+   "tier": 3
+  },
+  {
+   "answer": "The Libertines",
+   "tier": 3
+  },
+  {
+   "answer": "Arcade Fire",
+   "tier": 3
+  },
+  {
+   "answer": "The Black Keys",
+   "tier": 3
+  },
+  {
+   "answer": "Queens of the Stone Age",
+   "aliases": [
+    "QOTSA"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tool",
+   "tier": 3
+  },
+  {
+   "answer": "Slipknot",
+   "tier": 3
+  },
+  {
+   "answer": "Korn",
+   "tier": 3
+  },
+  {
+   "answer": "Limp Bizkit",
+   "tier": 3
+  },
+  {
+   "answer": "Deftones",
+   "tier": 3
+  },
+  {
+   "answer": "Rammstein",
+   "tier": 3
+  },
+  {
+   "answer": "Scorpions",
+   "tier": 3
+  },
+  {
+   "answer": "Europe",
+   "tier": 3
+  },
+  {
+   "answer": "Jefferson Airplane",
+   "aliases": [
+    "Jefferson Starship",
+    "Starship"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Grateful Dead",
+   "tier": 3
+  },
+  {
+   "answer": "The Velvet Underground",
+   "tier": 3
+  },
+  {
+   "answer": "Cream",
+   "tier": 3
+  },
+  {
+   "answer": "The Yardbirds",
+   "tier": 3
+  },
+  {
+   "answer": "The Animals",
+   "tier": 3
+  },
+  {
+   "answer": "Yes",
+   "tier": 3
+  },
+  {
+   "answer": "Jethro Tull",
+   "tier": 3
+  },
+  {
+   "answer": "King Crimson",
+   "tier": 3
+  },
+  {
+   "answer": "Supertramp",
+   "tier": 3
+  },
+  {
+   "answer": "Electric Light Orchestra",
+   "aliases": [
+    "ELO"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Steely Dan",
+   "tier": 3
+  },
+  {
+   "answer": "Heart",
+   "tier": 3
+  },
+  {
+   "answer": "The Pretenders",
+   "tier": 3
+  },
+  {
+   "answer": "Blondie",
+   "tier": 3
+  },
+  {
+   "answer": "Duran Duran",
+   "tier": 3
+  },
+  {
+   "answer": "Simple Minds",
+   "tier": 3
+  },
+  {
+   "answer": "Tears for Fears",
+   "tier": 3
+  },
+  {
+   "answer": "Mötley Crüe",
+   "tier": 3
+  },
+  {
+   "answer": "Twisted Sister",
+   "tier": 3
+  },
+  {
+   "answer": "Poison",
+   "tier": 3
+  },
+  {
+   "answer": "Whitesnake",
+   "tier": 3
+  },
+  {
+   "answer": "Bad Company",
+   "tier": 3
+  },
+  {
+   "answer": "Free",
+   "tier": 3
+  },
+  {
+   "answer": "The Hives",
+   "tier": 3
+  },
+  {
+   "answer": "Nine Inch Nails",
+   "aliases": [
+    "NIN"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Placebo",
+   "tier": 3
+  },
+  {
+   "answer": "Manic Street Preachers",
+   "aliases": [
+    "Manics"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stereophonics",
+   "tier": 3
+  },
+  {
+   "answer": "Snow Patrol",
+   "tier": 3
+  },
+  {
+   "answer": "Keane",
+   "tier": 3
+  },
+  {
+   "answer": "The Verve",
+   "tier": 3
+  },
+  {
+   "answer": "Travis",
+   "tier": 3
+  },
+  {
+   "answer": "Elbow",
+   "tier": 3
+  },
+  {
+   "answer": "Biffy Clyro",
+   "tier": 3
+  },
+  {
+   "answer": "Royal Blood",
+   "tier": 3
+  },
+  {
+   "answer": "Foals",
+   "tier": 3
+  },
+  {
+   "answer": "The 1975",
+   "tier": 3
+  },
+  {
+   "answer": "Måneskin",
+   "tier": 3
+  },
+  {
+   "answer": "Ghost",
+   "tier": 3
+  },
+  {
+   "answer": "Greta Van Fleet",
+   "tier": 3
+  },
+  {
+   "answer": "The Saints",
+   "tier": 3
+  },
+  {
+   "answer": "Radio Birdman",
+   "tier": 3
+  },
+  {
+   "answer": "The Go-Betweens",
+   "tier": 3
+  },
+  {
+   "answer": "The Triffids",
+   "tier": 3
+  },
+  {
+   "answer": "The Birthday Party",
+   "tier": 3
+  },
+  {
+   "answer": "Nick Cave and the Bad Seeds",
+   "aliases": [
+    "The Bad Seeds"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Celibate Rifles",
+   "tier": 4
+  },
+  {
+   "answer": "Hard-Ons",
+   "tier": 4
+  },
+  {
+   "answer": "The Cosmic Psychos",
+   "tier": 4
+  },
+  {
+   "answer": "Magic Dirt",
+   "tier": 4
+  },
+  {
+   "answer": "The Superjesus",
+   "tier": 3
+  },
+  {
+   "answer": "Custard",
+   "tier": 3
+  },
+  {
+   "answer": "Ratcat",
+   "tier": 4
+  },
+  {
+   "answer": "The Hummingbirds",
+   "tier": 4
+  },
+  {
+   "answer": "The Clouds",
+   "tier": 4
+  },
+  {
+   "answer": "The Cruel Sea",
+   "tier": 3
+  },
+  {
+   "answer": "The Whitlams",
+   "tier": 3
+  },
+  {
+   "answer": "Things of Stone and Wood",
+   "tier": 3
+  },
+  {
+   "answer": "Weddings Parties Anything",
+   "tier": 3
+  },
+  {
+   "answer": "The Sunnyboys",
+   "tier": 3
+  },
+  {
+   "answer": "The Models",
+   "tier": 3
+  },
+  {
+   "answer": "Mondo Rock",
+   "tier": 3
+  },
+  {
+   "answer": "The Choirboys",
+   "tier": 3
+  },
+  {
+   "answer": "Dragon",
+   "tier": 3
+  },
+  {
+   "answer": "Sherbet",
+   "tier": 3
+  },
+  {
+   "answer": "Masters Apprentices",
+   "tier": 3
+  },
+  {
+   "answer": "The Atlantics",
+   "tier": 4
+  },
+  {
+   "answer": "Buffalo",
+   "tier": 4
+  },
+  {
+   "answer": "Coloured Balls",
+   "tier": 4
+  },
+  {
+   "answer": "Billy Thorpe and the Aztecs",
+   "aliases": [
+    "The Aztecs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Dingoes",
+   "tier": 4
+  },
+  {
+   "answer": "Jo Jo Zep and the Falcons",
+   "tier": 4
+  },
+  {
+   "answer": "The Sports",
+   "tier": 3
+  },
+  {
+   "answer": "Machinations",
+   "tier": 4
+  },
+  {
+   "answer": "Ganggajang",
+   "tier": 3
+  },
+  {
+   "answer": "The Johnnys",
+   "tier": 4
+  },
+  {
+   "answer": "Painters and Dockers",
+   "tier": 4
+  },
+  {
+   "answer": "The Scientists",
+   "tier": 4
+  },
+  {
+   "answer": "Died Pretty",
+   "tier": 4
+  },
+  {
+   "answer": "The Lime Spiders",
+   "tier": 4
+  },
+  {
+   "answer": "Gyroscope",
+   "tier": 3
+  },
+  {
+   "answer": "Kisschasy",
+   "tier": 3
+  },
+  {
+   "answer": "Children Collide",
+   "tier": 4
+  },
+  {
+   "answer": "Violent Soho",
+   "tier": 3
+  },
+  {
+   "answer": "DMA's",
+   "tier": 3
+  },
+  {
+   "answer": "Ocean Alley",
+   "tier": 3
+  },
+  {
+   "answer": "Lime Cordiale",
+   "tier": 3
+  },
+  {
+   "answer": "The Rubens",
+   "tier": 3
+  },
+  {
+   "answer": "Gang of Youths",
+   "tier": 3
+  },
+  {
+   "answer": "Middle Kids",
+   "tier": 3
+  },
+  {
+   "answer": "Amyl and the Sniffers",
+   "tier": 3
+  },
+  {
+   "answer": "The Chats",
+   "tier": 3
+  },
+  {
+   "answer": "Dune Rats",
+   "tier": 3
+  },
+  {
+   "answer": "Bodyjar",
+   "tier": 3
+  },
+  {
+   "answer": "Frenzal Rhomb",
+   "tier": 3
+  },
+  {
+   "answer": "Parkway Drive",
+   "tier": 3
+  },
+  {
+   "answer": "Northlane",
+   "tier": 3
+  },
+  {
+   "answer": "The Amity Affliction",
+   "tier": 3
+  },
+  {
+   "answer": "Karnivool",
+   "tier": 3
+  },
+  {
+   "answer": "Dead Letter Circus",
+   "tier": 3
+  },
+  {
+   "answer": "Cog",
+   "tier": 4
+  },
+  {
+   "answer": "Tumbleweed",
+   "tier": 3
+  },
+  {
+   "answer": "The Mark of Cain",
+   "tier": 4
+  },
+  {
+   "answer": "Jebediah",
+   "tier": 3
+  },
+  {
+   "answer": "Pond",
+   "tier": 3
+  },
+  {
+   "answer": "The Temper Trap",
+   "tier": 3
+  },
+  {
+   "answer": "Birds of Tokyo",
+   "tier": 3
+  },
+  {
+   "answer": "Thirsty Merc",
+   "tier": 3
+  },
+  {
+   "answer": "Hoobastank",
+   "tier": 3
+  },
+  {
+   "answer": "Incubus",
+   "tier": 3
+  },
+  {
+   "answer": "Audioslave",
+   "tier": 3
+  },
+  {
+   "answer": "Velvet Revolver",
+   "tier": 3
+  },
+  {
+   "answer": "Mudhoney",
+   "tier": 3
+  },
+  {
+   "answer": "Melvins",
+   "tier": 3
+  },
+  {
+   "answer": "Screaming Trees",
+   "tier": 3
+  },
+  {
+   "answer": "Hole",
+   "tier": 3
+  },
+  {
+   "answer": "L7",
+   "tier": 3
+  },
+  {
+   "answer": "Bikini Kill",
+   "tier": 3
+  },
+  {
+   "answer": "Sleater-Kinney",
+   "tier": 3
+  },
+  {
+   "answer": "The Runaways",
+   "tier": 3
+  },
+  {
+   "answer": "Joan Jett and the Blackhearts",
+   "aliases": [
+    "The Blackhearts"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Stooges",
+   "aliases": [
+    "Iggy and the Stooges"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "MC5",
+   "tier": 3
+  },
+  {
+   "answer": "New York Dolls",
+   "tier": 3
+  },
+  {
+   "answer": "Television",
+   "tier": 3
+  },
+  {
+   "answer": "Patti Smith Group",
+   "tier": 3
+  },
+  {
+   "answer": "The Damned",
+   "tier": 3
+  },
+  {
+   "answer": "Buzzcocks",
+   "tier": 3
+  },
+  {
+   "answer": "The Jam",
+   "tier": 3
+  },
+  {
+   "answer": "Stiff Little Fingers",
+   "tier": 3
+  },
+  {
+   "answer": "The Undertones",
+   "tier": 3
+  },
+  {
+   "answer": "Siouxsie and the Banshees",
+   "aliases": [
+    "The Banshees"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bauhaus",
+   "tier": 3
+  },
+  {
+   "answer": "The Sisters of Mercy",
+   "tier": 3
+  },
+  {
+   "answer": "The Jesus and Mary Chain",
+   "tier": 3
+  },
+  {
+   "answer": "My Bloody Valentine",
+   "tier": 3
+  },
+  {
+   "answer": "Ride",
+   "tier": 3
+  },
+  {
+   "answer": "Slowdive",
+   "tier": 3
+  },
+  {
+   "answer": "The Replacements",
+   "tier": 3
+  },
+  {
+   "answer": "Hüsker Dü",
+   "tier": 3
+  },
+  {
+   "answer": "Dinosaur Jr",
+   "tier": 3
+  },
+  {
+   "answer": "Black Flag",
+   "tier": 3
+  },
+  {
+   "answer": "Dead Kennedys",
+   "tier": 3
+  },
+  {
+   "answer": "Bad Religion",
+   "tier": 3
+  },
+  {
+   "answer": "Minor Threat",
+   "tier": 4
+  },
+  {
+   "answer": "Fugazi",
+   "tier": 3
+  },
+  {
+   "answer": "Rancid",
+   "tier": 3
+  },
+  {
+   "answer": "NOFX",
+   "tier": 3
+  },
+  {
+   "answer": "Pennywise",
+   "tier": 3
+  },
+  {
+   "answer": "Sum 41",
+   "tier": 3
+  },
+  {
+   "answer": "Good Charlotte",
+   "tier": 3
+  },
+  {
+   "answer": "Simple Plan",
+   "tier": 3
+  },
+  {
+   "answer": "Yellowcard",
+   "tier": 3
+  },
+  {
+   "answer": "Jimmy Eat World",
+   "tier": 3
+  },
+  {
+   "answer": "Brand New",
+   "tier": 3
+  },
+  {
+   "answer": "Taking Back Sunday",
+   "tier": 3
+  },
+  {
+   "answer": "Thirty Seconds to Mars",
+   "tier": 3
+  },
+  {
+   "answer": "Panic! at the Disco",
+   "tier": 3
+  },
+  {
+   "answer": "The All-American Rejects",
+   "tier": 3
+  },
+  {
+   "answer": "Interpol",
+   "tier": 3
+  },
+  {
+   "answer": "Yeah Yeah Yeahs",
+   "tier": 3
+  },
+  {
+   "answer": "The National",
+   "tier": 3
+  },
+  {
+   "answer": "Vampire Weekend",
+   "tier": 3
+  },
+  {
+   "answer": "Modest Mouse",
+   "tier": 3
+  },
+  {
+   "answer": "The Shins",
+   "tier": 3
+  },
+  {
+   "answer": "Death Cab for Cutie",
+   "tier": 3
+  },
+  {
+   "answer": "Wilco",
+   "tier": 3
+  },
+  {
+   "answer": "The War on Drugs",
+   "tier": 3
+  },
+  {
+   "answer": "Cage the Elephant",
+   "tier": 3
+  },
+  {
+   "answer": "Bring Me the Horizon",
+   "aliases": [
+    "BMTH"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Avenged Sevenfold",
+   "tier": 3
+  },
+  {
+   "answer": "Mastodon",
+   "tier": 3
+  },
+  {
+   "answer": "Opeth",
+   "tier": 3
+  },
+  {
+   "answer": "Gojira",
+   "tier": 3
+  },
+  {
+   "answer": "Sepultura",
+   "tier": 3
+  },
+  {
+   "answer": "Anthrax",
+   "tier": 3
+  },
+  {
+   "answer": "Testament",
+   "tier": 3
+  },
+  {
+   "answer": "Dio",
+   "tier": 3
+  },
+  {
+   "answer": "Rainbow",
+   "tier": 3
+  },
+  {
+   "answer": "Uriah Heep",
+   "tier": 4
+  },
+  {
+   "answer": "Hawkwind",
+   "tier": 4
+  },
+  {
+   "answer": "Blue Öyster Cult",
+   "tier": 3
+  },
+  {
+   "answer": "Cheap Trick",
+   "tier": 3
+  },
+  {
+   "answer": "The Cars",
+   "tier": 3
+  },
+  {
+   "answer": "Kansas",
+   "tier": 3
+  },
+  {
+   "answer": "REO Speedwagon",
+   "tier": 3
+  },
+  {
+   "answer": "Survivor",
+   "tier": 3
+  },
+  {
+   "answer": "Big Country",
+   "tier": 3
+  },
+  {
+   "answer": "The Waterboys",
+   "tier": 3
+  },
+  {
+   "answer": "Echo & the Bunnymen",
+   "tier": 3
+  },
+  {
+   "answer": "The Stranglers",
+   "tier": 3
+  },
+  {
+   "answer": "XTC",
+   "tier": 3
+  },
+  {
+   "answer": "Wire",
+   "tier": 4
+  },
+  {
+   "answer": "The Fall",
+   "tier": 4
+  },
+  {
+   "answer": "Gang of Four",
+   "tier": 4
+  },
+  {
+   "answer": "The Byrds",
+   "tier": 3
+  },
+  {
+   "answer": "Buffalo Springfield",
+   "tier": 3
+  },
+  {
+   "answer": "Crosby, Stills, Nash & Young",
+   "aliases": [
+    "CSNY",
+    "Crosby Stills and Nash"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Little Feat",
+   "tier": 3
+  },
+  {
+   "answer": "The Allman Brothers Band",
+   "aliases": [
+    "Allman Brothers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Zombies",
+   "tier": 3
+  },
+  {
+   "answer": "The Hollies",
+   "tier": 3
+  },
+  {
+   "answer": "The Small Faces",
+   "aliases": [
+    "The Faces"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Procol Harum",
+   "tier": 3
+  },
+  {
+   "answer": "The Moody Blues",
+   "tier": 3
+  },
+  {
+   "answer": "Traffic",
+   "tier": 3
+  },
+  {
+   "answer": "Emerson, Lake & Palmer",
+   "aliases": [
+    "ELP"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wishbone Ash",
+   "tier": 4
+  },
+  {
+   "answer": "Golden Earring",
+   "tier": 3
+  },
+  {
+   "answer": "Focus",
+   "tier": 4
+  },
+  {
+   "answer": "Can",
+   "tier": 4
+  },
+  {
+   "answer": "Alice Cooper",
+   "tier": 3
+  },
+  {
+   "answer": "T. Rex",
+   "tier": 3
+  },
+  {
+   "answer": "Roxy Music",
+   "tier": 3
+  },
+  {
+   "answer": "Mott the Hoople",
+   "tier": 4
+  },
+  {
+   "answer": "Slade",
+   "tier": 3
+  },
+  {
+   "answer": "Sweet",
+   "tier": 3
+  },
+  {
+   "answer": "Wings",
+   "tier": 3
+  },
+  {
+   "answer": "The Missing Links",
+   "tier": 6,
+   "lore": "A Sydney band of the mid-1960s whose wild, distorted records are now hailed as early proto-punk, years before the genre had a name."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Rock",
+   "aliases": [
+    "Rock and roll",
+    "Band",
+    "Heavy metal",
+    "Punk",
+    "Grunge"
+   ],
+   "reason": "Which band? The deep wants a name."
+  },
+  {
+   "answer": "Bruce Springsteen",
+   "aliases": [
+    "Jimmy Barnes",
+    "John Farnham",
+    "David Bowie",
+    "Elvis Presley",
+    "Elvis"
+   ],
+   "reason": "A solo singer, not a band."
+  },
+  {
+   "answer": "One Direction",
+   "aliases": [
+    "Backstreet Boys",
+    "Spice Girls",
+    "ABBA"
+   ],
+   "reason": "A pop group, not a rock band."
+  }
+ ],
+ "section": "Brands"
+}

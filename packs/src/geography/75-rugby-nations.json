@@ -1,0 +1,1036 @@
+{
+ "id": "geography-rugby-nations",
+ "text": "Name a country that plays international rugby union.",
+ "category": "sport",
+ "flavor": "Scrums, lineouts and anthems sung through tears. The deep has watched a few rucks tumble overboard.",
+ "rules": "Any country or national union with a men's or women's rugby union Test side, by its name or its team's nickname.",
+ "answers": [
+  {
+   "answer": "New Zealand",
+   "aliases": [
+    "NZ",
+    "All Blacks",
+    "Black Ferns",
+    "Aotearoa",
+    "Kiwis",
+    "New Zeland",
+    "Blacks",
+    "Maori All Blacks",
+    "NZ Maori",
+    "All Blacks Sevens"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Australia",
+   "aliases": [
+    "Wallabies",
+    "Wallaroos",
+    "Aussies",
+    "Aus",
+    "Oz",
+    "Straya",
+    "Wallabies Sevens",
+    "Aussie Sevens"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "South Africa",
+   "aliases": [
+    "Springboks",
+    "Boks",
+    "Bokke",
+    "Springbokke",
+    "RSA",
+    "SA",
+    "Bok"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "England",
+   "aliases": [
+    "Red Roses",
+    "English"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Wales",
+   "aliases": [
+    "Cymru",
+    "Welsh",
+    "Dragons"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ireland",
+   "aliases": [
+    "Irish",
+    "Eire"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Scotland",
+   "aliases": [
+    "Scots",
+    "Scottish",
+    "Alba"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "France",
+   "aliases": [
+    "Les Bleus",
+    "Les Tricolores",
+    "French",
+    "Les Bleues"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Argentina",
+   "aliases": [
+    "Los Pumas",
+    "Pumas",
+    "Las Pumas",
+    "Jaguares",
+    "Los Jaguares"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Italy",
+   "aliases": [
+    "Azzurri",
+    "Italia",
+    "Italian",
+    "Le Azzurre"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fiji",
+   "aliases": [
+    "Flying Fijians",
+    "Fijians",
+    "Fijiana",
+    "Fiji Drua"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Samoa",
+   "aliases": [
+    "Manu Samoa",
+    "Western Samoa",
+    "Manu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tonga",
+   "aliases": [
+    "Ikale Tahi",
+    "Sea Eagles",
+    "Tongans"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Japan",
+   "aliases": [
+    "Brave Blossoms",
+    "Sakura",
+    "Cherry Blossoms",
+    "Nippon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Georgia",
+   "aliases": [
+    "Lelos",
+    "Sakartvelo",
+    "Georgian"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Uruguay",
+   "aliases": [
+    "Los Teros"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Romania",
+   "aliases": [
+    "The Oaks",
+    "Stejarii",
+    "Stejarii Romaniei"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Canada",
+   "aliases": [
+    "Canucks",
+    "Canadian"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "United States",
+   "aliases": [
+    "USA",
+    "US Eagles",
+    "America",
+    "US",
+    "United States of America",
+    "Eagles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Portugal",
+   "aliases": [
+    "Os Lobos",
+    "Lobos",
+    "Portuguese"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Namibia",
+   "aliases": [
+    "Welwitschias"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chile",
+   "aliases": [
+    "Los Cóndores"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spain",
+   "aliases": [
+    "Los Leones",
+    "España",
+    "Leones",
+    "Spanish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Russia",
+   "aliases": [
+    "The Bears",
+    "Medvedi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hong Kong",
+   "aliases": [
+    "Hong Kong China"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kenya",
+   "aliases": [
+    "Simbas",
+    "Kenya Sevens",
+    "Shujaa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zimbabwe",
+   "aliases": [
+    "Sables"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Germany",
+   "aliases": [
+    "Deutschland"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Netherlands",
+   "aliases": [
+    "Holland",
+    "Dutch",
+    "Oranje",
+    "Orange"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Belgium",
+   "aliases": [
+    "Black Devils"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Papua New Guinea",
+   "aliases": [
+    "PNG"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cook Islands",
+   "tier": 3
+  },
+  {
+   "answer": "Niue",
+   "tier": 3
+  },
+  {
+   "answer": "Tahiti",
+   "tier": 3
+  },
+  {
+   "answer": "American Samoa",
+   "tier": 3
+  },
+  {
+   "answer": "Solomon Islands",
+   "tier": 3
+  },
+  {
+   "answer": "Vanuatu",
+   "tier": 3
+  },
+  {
+   "answer": "New Caledonia",
+   "tier": 3
+  },
+  {
+   "answer": "South Korea",
+   "tier": 3,
+   "aliases": [
+    "Korea"
+   ]
+  },
+  {
+   "answer": "Sri Lanka",
+   "tier": 3
+  },
+  {
+   "answer": "Malaysia",
+   "tier": 3
+  },
+  {
+   "answer": "Singapore",
+   "tier": 3
+  },
+  {
+   "answer": "Philippines",
+   "tier": 3
+  },
+  {
+   "answer": "Kazakhstan",
+   "tier": 3
+  },
+  {
+   "answer": "China",
+   "tier": 3
+  },
+  {
+   "answer": "Taiwan",
+   "tier": 3,
+   "aliases": [
+    "Chinese Taipei"
+   ]
+  },
+  {
+   "answer": "Thailand",
+   "tier": 3
+  },
+  {
+   "answer": "India",
+   "tier": 3
+  },
+  {
+   "answer": "UAE",
+   "tier": 3,
+   "aliases": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "answer": "Brazil",
+   "tier": 3,
+   "aliases": [
+    "Tupis"
+   ]
+  },
+  {
+   "answer": "Paraguay",
+   "tier": 3
+  },
+  {
+   "answer": "Colombia",
+   "tier": 3
+  },
+  {
+   "answer": "Mexico",
+   "tier": 3
+  },
+  {
+   "answer": "Jamaica",
+   "tier": 3
+  },
+  {
+   "answer": "Trinidad and Tobago",
+   "tier": 3
+  },
+  {
+   "answer": "Cayman Islands",
+   "tier": 3
+  },
+  {
+   "answer": "Bermuda",
+   "tier": 3
+  },
+  {
+   "answer": "Guyana",
+   "tier": 3
+  },
+  {
+   "answer": "Ivory Coast",
+   "tier": 3,
+   "aliases": [
+    "Côte d'Ivoire"
+   ]
+  },
+  {
+   "answer": "Morocco",
+   "tier": 3
+  },
+  {
+   "answer": "Tunisia",
+   "tier": 3
+  },
+  {
+   "answer": "Madagascar",
+   "tier": 3
+  },
+  {
+   "answer": "Senegal",
+   "tier": 3
+  },
+  {
+   "answer": "Uganda",
+   "tier": 3
+  },
+  {
+   "answer": "Zambia",
+   "tier": 3
+  },
+  {
+   "answer": "Nigeria",
+   "tier": 3
+  },
+  {
+   "answer": "Algeria",
+   "tier": 3
+  },
+  {
+   "answer": "Ghana",
+   "tier": 3,
+   "aliases": [
+    "Ghana Eagles"
+   ]
+  },
+  {
+   "answer": "Botswana",
+   "tier": 3
+  },
+  {
+   "answer": "Poland",
+   "tier": 3
+  },
+  {
+   "answer": "Switzerland",
+   "tier": 3
+  },
+  {
+   "answer": "Sweden",
+   "tier": 3
+  },
+  {
+   "answer": "Czechia",
+   "tier": 3,
+   "aliases": [
+    "Czech Republic"
+   ]
+  },
+  {
+   "answer": "Ukraine",
+   "tier": 3
+  },
+  {
+   "answer": "Lithuania",
+   "tier": 3
+  },
+  {
+   "answer": "Latvia",
+   "tier": 3
+  },
+  {
+   "answer": "Croatia",
+   "tier": 3
+  },
+  {
+   "answer": "Serbia",
+   "tier": 3
+  },
+  {
+   "answer": "Malta",
+   "tier": 3
+  },
+  {
+   "answer": "Moldova",
+   "tier": 3
+  },
+  {
+   "answer": "Israel",
+   "tier": 3
+  },
+  {
+   "answer": "Denmark",
+   "tier": 3
+  },
+  {
+   "answer": "Norway",
+   "tier": 3
+  },
+  {
+   "answer": "Finland",
+   "tier": 3
+  },
+  {
+   "answer": "Hungary",
+   "tier": 3
+  },
+  {
+   "answer": "Austria",
+   "tier": 3
+  },
+  {
+   "answer": "Luxembourg",
+   "tier": 3
+  },
+  {
+   "answer": "Andorra",
+   "tier": 3
+  },
+  {
+   "answer": "Slovenia",
+   "tier": 3
+  },
+  {
+   "answer": "Bulgaria",
+   "tier": 3
+  },
+  {
+   "answer": "British and Irish Lions",
+   "tier": 3,
+   "aliases": [
+    "Lions"
+   ],
+   "lenient": [
+    {
+     "line": "A touring side of four nations, not one country. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Barbarians",
+   "aliases": [
+    "Baa-Baas"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An invitational club, not a country. The deep lets it run on anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Great Britain",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Britain plays rugby sevens at the Olympics. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Monaco",
+   "tier": 6,
+   "lore": "Monaco's national rugby team has played in Europe's lower divisions and in sevens. The deep finds a team of a principality charming."
+  },
+  {
+   "answer": "Guam",
+   "tier": 6,
+   "lore": "The tiny Pacific island has had its own rugby union, with a Test side that has played in Asian tournaments. The deep counts every islander."
+  },
+  {
+   "answer": "Egypt",
+   "tier": 3
+  },
+  {
+   "answer": "Mauritius",
+   "tier": 3
+  },
+  {
+   "answer": "Rwanda",
+   "tier": 3
+  },
+  {
+   "answer": "Burundi",
+   "tier": 3
+  },
+  {
+   "answer": "Cameroon",
+   "tier": 3
+  },
+  {
+   "answer": "Burkina Faso",
+   "tier": 3
+  },
+  {
+   "answer": "Mali",
+   "tier": 3
+  },
+  {
+   "answer": "Benin",
+   "tier": 3
+  },
+  {
+   "answer": "Eswatini",
+   "tier": 3,
+   "aliases": [
+    "Swaziland"
+   ]
+  },
+  {
+   "answer": "Lesotho",
+   "tier": 3
+  },
+  {
+   "answer": "Malawi",
+   "tier": 3
+  },
+  {
+   "answer": "Tanzania",
+   "tier": 3
+  },
+  {
+   "answer": "Mozambique",
+   "tier": 3
+  },
+  {
+   "answer": "Angola",
+   "tier": 3
+  },
+  {
+   "answer": "Congo",
+   "tier": 3,
+   "aliases": [
+    "DR Congo",
+    "Democratic Republic of the Congo"
+   ]
+  },
+  {
+   "answer": "Guinea",
+   "tier": 3
+  },
+  {
+   "answer": "Sierra Leone",
+   "tier": 3
+  },
+  {
+   "answer": "Iran",
+   "tier": 3
+  },
+  {
+   "answer": "Jordan",
+   "tier": 3
+  },
+  {
+   "answer": "Lebanon",
+   "tier": 3
+  },
+  {
+   "answer": "Syria",
+   "tier": 3
+  },
+  {
+   "answer": "Qatar",
+   "tier": 3
+  },
+  {
+   "answer": "Saudi Arabia",
+   "tier": 3
+  },
+  {
+   "answer": "Pakistan",
+   "tier": 3
+  },
+  {
+   "answer": "Bangladesh",
+   "tier": 3
+  },
+  {
+   "answer": "Nepal",
+   "tier": 3
+  },
+  {
+   "answer": "Afghanistan",
+   "tier": 3
+  },
+  {
+   "answer": "Uzbekistan",
+   "tier": 3
+  },
+  {
+   "answer": "Kyrgyzstan",
+   "tier": 3
+  },
+  {
+   "answer": "Tajikistan",
+   "tier": 3
+  },
+  {
+   "answer": "Mongolia",
+   "tier": 3
+  },
+  {
+   "answer": "Indonesia",
+   "tier": 3
+  },
+  {
+   "answer": "Brunei",
+   "tier": 3
+  },
+  {
+   "answer": "Laos",
+   "tier": 3
+  },
+  {
+   "answer": "Cambodia",
+   "tier": 3
+  },
+  {
+   "answer": "Vietnam",
+   "tier": 3
+  },
+  {
+   "answer": "Macau",
+   "tier": 3
+  },
+  {
+   "answer": "Tuvalu",
+   "tier": 3
+  },
+  {
+   "answer": "Nauru",
+   "tier": 3
+  },
+  {
+   "answer": "Venezuela",
+   "tier": 3
+  },
+  {
+   "answer": "Peru",
+   "tier": 3
+  },
+  {
+   "answer": "Ecuador",
+   "tier": 3
+  },
+  {
+   "answer": "Bolivia",
+   "tier": 3
+  },
+  {
+   "answer": "Costa Rica",
+   "tier": 3
+  },
+  {
+   "answer": "El Salvador",
+   "tier": 3
+  },
+  {
+   "answer": "Guatemala",
+   "tier": 3
+  },
+  {
+   "answer": "Honduras",
+   "tier": 3
+  },
+  {
+   "answer": "Nicaragua",
+   "tier": 3
+  },
+  {
+   "answer": "Panama",
+   "tier": 3
+  },
+  {
+   "answer": "Cuba",
+   "tier": 3
+  },
+  {
+   "answer": "Dominican Republic",
+   "tier": 3
+  },
+  {
+   "answer": "Haiti",
+   "tier": 3
+  },
+  {
+   "answer": "Puerto Rico",
+   "tier": 3
+  },
+  {
+   "answer": "Barbados",
+   "tier": 3
+  },
+  {
+   "answer": "Bahamas",
+   "tier": 3
+  },
+  {
+   "answer": "St Lucia",
+   "tier": 3
+  },
+  {
+   "answer": "St Vincent and the Grenadines",
+   "tier": 3
+  },
+  {
+   "answer": "British Virgin Islands",
+   "tier": 3
+  },
+  {
+   "answer": "US Virgin Islands",
+   "tier": 3
+  },
+  {
+   "answer": "Curaçao",
+   "tier": 3
+  },
+  {
+   "answer": "Suriname",
+   "tier": 3
+  },
+  {
+   "answer": "Belize",
+   "tier": 3
+  },
+  {
+   "answer": "Estonia",
+   "tier": 3
+  },
+  {
+   "answer": "Slovakia",
+   "tier": 3
+  },
+  {
+   "answer": "Bosnia and Herzegovina",
+   "tier": 3,
+   "aliases": [
+    "Bosnia"
+   ]
+  },
+  {
+   "answer": "Montenegro",
+   "tier": 3
+  },
+  {
+   "answer": "North Macedonia",
+   "tier": 3,
+   "aliases": [
+    "Macedonia"
+   ]
+  },
+  {
+   "answer": "Greece",
+   "tier": 3
+  },
+  {
+   "answer": "Cyprus",
+   "tier": 3
+  },
+  {
+   "answer": "Turkey",
+   "tier": 3,
+   "aliases": [
+    "Türkiye"
+   ]
+  },
+  {
+   "answer": "Armenia",
+   "tier": 3
+  },
+  {
+   "answer": "Belarus",
+   "tier": 3
+  },
+  {
+   "answer": "Liechtenstein",
+   "tier": 3
+  },
+  {
+   "answer": "Gibraltar",
+   "tier": 3
+  },
+  {
+   "answer": "Isle of Man",
+   "tier": 3
+  },
+  {
+   "answer": "Jersey",
+   "tier": 3
+  },
+  {
+   "answer": "Guernsey",
+   "tier": 3
+  },
+  {
+   "answer": "Great Britain Sevens",
+   "tier": 3,
+   "aliases": [
+    "GB Sevens",
+    "Team GB"
+   ],
+   "lenient": [
+    {
+     "line": "A side made of nations, a second string or an invitation team rather than one country. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Pacific Islanders",
+   "tier": 3,
+   "aliases": [
+    "Pasifika"
+   ],
+   "lenient": [
+    {
+     "line": "A side made of nations, a second string or an invitation team rather than one country. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "South Sea Islanders",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A side made of nations, a second string or an invitation team rather than one country. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Pacific Nations",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A side made of nations, a second string or an invitation team rather than one country. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Barbarians FC",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A side made of nations, a second string or an invitation team rather than one country. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Emerging Wallabies",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A side made of nations, a second string or an invitation team rather than one country. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Junior All Blacks",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A side made of nations, a second string or an invitation team rather than one country. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Australia A",
+   "tier": 3,
+   "aliases": [
+    "England Saxons"
+   ],
+   "lenient": [
+    {
+     "line": "A side made of nations, a second string or an invitation team rather than one country. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "World XV",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A side made of nations, a second string or an invitation team rather than one country. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Classic All Blacks",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A side made of nations, a second string or an invitation team rather than one country. The deep counts it."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Rugby",
+   "aliases": [
+    "Rugby league",
+    "Union",
+    "League",
+    "Six Nations",
+    "World Cup",
+    "Tri Nations",
+    "Rugby Championship",
+    "Super Rugby"
+   ],
+   "reason": "A competition, not a country. Who plays in it?"
+  }
+ ],
+ "section": "World"
+}

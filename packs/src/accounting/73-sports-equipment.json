@@ -1,0 +1,1072 @@
+{
+ "id": "accounting-sports-equipment",
+ "text": "Name a piece of sports equipment.",
+ "category": "sport",
+ "flavor": "Bats, balls and a whistle on a string. The deep has a shed full of things lost over the fence.",
+ "rules": "Any ball, bat, racquet, protective gear or other item used to play or train for a sport.",
+ "answers": [
+  {
+   "answer": "Ball",
+   "tier": 1
+  },
+  {
+   "answer": "Football",
+   "tier": 1,
+   "aliases": [
+    "Soccer ball"
+   ]
+  },
+  {
+   "answer": "Basketball",
+   "tier": 1
+  },
+  {
+   "answer": "Tennis ball",
+   "tier": 1
+  },
+  {
+   "answer": "Cricket ball",
+   "tier": 1
+  },
+  {
+   "answer": "Netball",
+   "tier": 1
+  },
+  {
+   "answer": "Rugby ball",
+   "tier": 1,
+   "aliases": [
+    "Footy"
+   ]
+  },
+  {
+   "answer": "Volleyball",
+   "tier": 1
+  },
+  {
+   "answer": "Golf ball",
+   "tier": 1
+  },
+  {
+   "answer": "Baseball",
+   "tier": 1
+  },
+  {
+   "answer": "Softball",
+   "tier": 1
+  },
+  {
+   "answer": "Beach ball",
+   "tier": 1
+  },
+  {
+   "answer": "Bat",
+   "aliases": [
+    "Cricket bat",
+    "Baseball bat",
+    "Softball bat"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Racquet",
+   "aliases": [
+    "Racket",
+    "Tennis racquet",
+    "Squash racquet",
+    "Badminton racquet",
+    "Tennis racket"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Golf club",
+   "tier": 1,
+   "aliases": [
+    "Golf clubs",
+    "Club"
+   ]
+  },
+  {
+   "answer": "Driver",
+   "tier": 1
+  },
+  {
+   "answer": "Putter",
+   "tier": 1
+  },
+  {
+   "answer": "Iron",
+   "tier": 1
+  },
+  {
+   "answer": "Wedge",
+   "tier": 1
+  },
+  {
+   "answer": "Helmet",
+   "aliases": [
+    "Bike helmet",
+    "Cricket helmet",
+    "Football helmet"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Net",
+   "aliases": [
+    "Nets",
+    "Goal net",
+    "Tennis net"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Goal",
+   "aliases": [
+    "Goals",
+    "Goalposts",
+    "Hoop",
+    "Basketball hoop",
+    "Ring"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Skateboard",
+   "aliases": [
+    "Board"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bicycle",
+   "aliases": [
+    "Bike",
+    "Push bike",
+    "Racing bike",
+    "BMX",
+    "Mountain bike"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Whistle",
+   "aliases": [
+    "Referee's whistle"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hockey stick",
+   "aliases": [
+    "Stick",
+    "Ice hockey stick"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Puck",
+   "aliases": [
+    "Hockey puck"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shuttlecock",
+   "aliases": [
+    "Birdie",
+    "Shuttle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stumps",
+   "tier": 2
+  },
+  {
+   "answer": "Bails",
+   "tier": 2
+  },
+  {
+   "answer": "Wicket",
+   "tier": 2
+  },
+  {
+   "answer": "Wickets",
+   "tier": 2
+  },
+  {
+   "answer": "Pads",
+   "tier": 2,
+   "aliases": [
+    "Cricket pads",
+    "Leg guards"
+   ]
+  },
+  {
+   "answer": "Shin pads",
+   "tier": 2,
+   "aliases": [
+    "Shin guards"
+   ]
+  },
+  {
+   "answer": "Knee pads",
+   "tier": 2
+  },
+  {
+   "answer": "Elbow pads",
+   "tier": 2
+  },
+  {
+   "answer": "Gloves",
+   "tier": 2,
+   "aliases": [
+    "Batting gloves"
+   ]
+  },
+  {
+   "answer": "Boxing gloves",
+   "tier": 2
+  },
+  {
+   "answer": "Keeping gloves",
+   "tier": 2,
+   "aliases": [
+    "Wicketkeeping gloves"
+   ]
+  },
+  {
+   "answer": "Goalkeeper gloves",
+   "tier": 2
+  },
+  {
+   "answer": "Golf glove",
+   "tier": 2
+  },
+  {
+   "answer": "Mitt",
+   "aliases": [
+    "Baseball glove",
+    "Catcher's mitt",
+    "Baseball mitt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mouthguard",
+   "aliases": [
+    "Gum shield"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boots",
+   "tier": 2,
+   "aliases": [
+    "Football boots",
+    "Footy boots",
+    "Soccer boots",
+    "Cleats"
+   ]
+  },
+  {
+   "answer": "Studs",
+   "tier": 2
+  },
+  {
+   "answer": "Spikes",
+   "tier": 2,
+   "aliases": [
+    "Running spikes"
+   ]
+  },
+  {
+   "answer": "Sneakers",
+   "aliases": [
+    "Runners",
+    "Trainers",
+    "Running shoes",
+    "Tennis shoes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Goggles",
+   "tier": 2,
+   "aliases": [
+    "Swimming goggles"
+   ]
+  },
+  {
+   "answer": "Swim cap",
+   "tier": 2,
+   "aliases": [
+    "Swimming cap"
+   ]
+  },
+  {
+   "answer": "Surfboard",
+   "tier": 2
+  },
+  {
+   "answer": "Boogie board",
+   "tier": 2
+  },
+  {
+   "answer": "Bodyboard",
+   "tier": 2
+  },
+  {
+   "answer": "Paddleboard",
+   "tier": 2
+  },
+  {
+   "answer": "Kickboard",
+   "tier": 2
+  },
+  {
+   "answer": "Skis",
+   "tier": 2,
+   "aliases": [
+    "Ski"
+   ]
+  },
+  {
+   "answer": "Ski poles",
+   "tier": 2,
+   "aliases": [
+    "Poles"
+   ]
+  },
+  {
+   "answer": "Snowboard",
+   "tier": 2
+  },
+  {
+   "answer": "Ski boots",
+   "tier": 2
+  },
+  {
+   "answer": "Ice skates",
+   "tier": 2,
+   "aliases": [
+    "Skates"
+   ]
+  },
+  {
+   "answer": "Roller skates",
+   "tier": 2
+  },
+  {
+   "answer": "Rollerblades",
+   "tier": 2,
+   "aliases": [
+    "Inline skates"
+   ]
+  },
+  {
+   "answer": "Oar",
+   "tier": 2,
+   "aliases": [
+    "Oars",
+    "Scull"
+   ]
+  },
+  {
+   "answer": "Paddle",
+   "tier": 2,
+   "aliases": [
+    "Paddles"
+   ]
+  },
+  {
+   "answer": "Kayak",
+   "tier": 2
+  },
+  {
+   "answer": "Canoe",
+   "tier": 2
+  },
+  {
+   "answer": "Rowing boat",
+   "tier": 2
+  },
+  {
+   "answer": "Bow",
+   "tier": 2,
+   "aliases": [
+    "Bow and arrow"
+   ]
+  },
+  {
+   "answer": "Arrow",
+   "tier": 2,
+   "aliases": [
+    "Arrows"
+   ]
+  },
+  {
+   "answer": "Target",
+   "tier": 2
+  },
+  {
+   "answer": "Quiver",
+   "tier": 2
+  },
+  {
+   "answer": "Sword",
+   "tier": 2
+  },
+  {
+   "answer": "Foil",
+   "tier": 2
+  },
+  {
+   "answer": "Épée",
+   "tier": 2
+  },
+  {
+   "answer": "Sabre",
+   "tier": 2
+  },
+  {
+   "answer": "Fencing mask",
+   "tier": 2
+  },
+  {
+   "answer": "Javelin",
+   "tier": 2
+  },
+  {
+   "answer": "Discus",
+   "tier": 2
+  },
+  {
+   "answer": "Shot put",
+   "tier": 2,
+   "aliases": [
+    "Shot"
+   ]
+  },
+  {
+   "answer": "Hammer",
+   "tier": 2
+  },
+  {
+   "answer": "Vault pole",
+   "tier": 2,
+   "aliases": [
+    "Pole"
+   ]
+  },
+  {
+   "answer": "Hurdles",
+   "tier": 2,
+   "aliases": [
+    "Hurdle"
+   ]
+  },
+  {
+   "answer": "Starting blocks",
+   "tier": 2
+  },
+  {
+   "answer": "Baton",
+   "tier": 2,
+   "aliases": [
+    "Relay baton"
+   ]
+  },
+  {
+   "answer": "Dumbbell",
+   "tier": 2,
+   "aliases": [
+    "Dumbbells"
+   ]
+  },
+  {
+   "answer": "Barbell",
+   "tier": 2
+  },
+  {
+   "answer": "Weights",
+   "tier": 2,
+   "aliases": [
+    "Weight plates"
+   ]
+  },
+  {
+   "answer": "Kettlebell",
+   "tier": 2
+  },
+  {
+   "answer": "Weight bench",
+   "tier": 2,
+   "aliases": [
+    "Bench"
+   ]
+  },
+  {
+   "answer": "Treadmill",
+   "tier": 2
+  },
+  {
+   "answer": "Exercise bike",
+   "tier": 2
+  },
+  {
+   "answer": "Rowing machine",
+   "tier": 2
+  },
+  {
+   "answer": "Cross trainer",
+   "tier": 2
+  },
+  {
+   "answer": "Stepper",
+   "tier": 2
+  },
+  {
+   "answer": "Skipping rope",
+   "aliases": [
+    "Jump rope",
+    "Rope"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yoga mat",
+   "tier": 2
+  },
+  {
+   "answer": "Mat",
+   "tier": 2
+  },
+  {
+   "answer": "Gym mat",
+   "tier": 2
+  },
+  {
+   "answer": "Crash mat",
+   "tier": 2
+  },
+  {
+   "answer": "Trampoline",
+   "tier": 2
+  },
+  {
+   "answer": "Medicine ball",
+   "tier": 2
+  },
+  {
+   "answer": "Swiss ball",
+   "tier": 2,
+   "aliases": [
+    "Exercise ball",
+    "Gym ball"
+   ]
+  },
+  {
+   "answer": "Punching bag",
+   "tier": 2,
+   "aliases": [
+    "Boxing bag",
+    "Punch bag",
+    "Heavy bag"
+   ]
+  },
+  {
+   "answer": "Speed ball",
+   "tier": 2
+  },
+  {
+   "answer": "Tee",
+   "aliases": [
+    "Golf tee",
+    "Kicking tee"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cones",
+   "aliases": [
+    "Witches hats",
+    "Marker cones"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bib",
+   "tier": 2
+  },
+  {
+   "answer": "Bibs",
+   "tier": 2
+  },
+  {
+   "answer": "Pinnie",
+   "tier": 2
+  },
+  {
+   "answer": "Training bib",
+   "tier": 2
+  },
+  {
+   "answer": "Stopwatch",
+   "aliases": [
+    "Timer",
+    "Scoreboard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Golf bag",
+   "tier": 2
+  },
+  {
+   "answer": "Golf buggy",
+   "tier": 2,
+   "aliases": [
+    "Golf cart"
+   ]
+  },
+  {
+   "answer": "Darts",
+   "aliases": [
+    "Dartboard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cue",
+   "tier": 2,
+   "aliases": [
+    "Pool cue",
+    "Snooker cue"
+   ]
+  },
+  {
+   "answer": "Pool table",
+   "tier": 2,
+   "aliases": [
+    "Snooker table"
+   ]
+  },
+  {
+   "answer": "Billiard balls",
+   "tier": 2
+  },
+  {
+   "answer": "Bowling ball",
+   "tier": 2
+  },
+  {
+   "answer": "Bowling pins",
+   "tier": 2,
+   "aliases": [
+    "Skittles",
+    "Ten pins",
+    "Pins"
+   ]
+  },
+  {
+   "answer": "Lawn bowls",
+   "tier": 2
+  },
+  {
+   "answer": "Bowls",
+   "tier": 2
+  },
+  {
+   "answer": "Jack",
+   "tier": 2
+  },
+  {
+   "answer": "Kitty",
+   "tier": 2
+  },
+  {
+   "answer": "Croquet mallet",
+   "tier": 2,
+   "aliases": [
+    "Mallet"
+   ]
+  },
+  {
+   "answer": "Hoops",
+   "tier": 2
+  },
+  {
+   "answer": "Frisbee",
+   "aliases": [
+    "Disc"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saddle",
+   "tier": 2
+  },
+  {
+   "answer": "Stirrups",
+   "tier": 2
+  },
+  {
+   "answer": "Reins",
+   "tier": 2
+  },
+  {
+   "answer": "Bridle",
+   "tier": 2
+  },
+  {
+   "answer": "Horseshoe",
+   "tier": 2
+  },
+  {
+   "answer": "Riding crop",
+   "tier": 2,
+   "aliases": [
+    "Whip"
+   ]
+  },
+  {
+   "answer": "Wetsuit",
+   "tier": 2
+  },
+  {
+   "answer": "Rash vest",
+   "tier": 2
+  },
+  {
+   "answer": "Fins",
+   "tier": 2,
+   "aliases": [
+    "Flippers"
+   ]
+  },
+  {
+   "answer": "Snorkel",
+   "tier": 2
+  },
+  {
+   "answer": "Scuba tank",
+   "tier": 2,
+   "aliases": [
+    "Air tank"
+   ]
+  },
+  {
+   "answer": "Harness",
+   "tier": 2
+  },
+  {
+   "answer": "Carabiner",
+   "tier": 2
+  },
+  {
+   "answer": "Climbing rope",
+   "tier": 2
+  },
+  {
+   "answer": "Chalk bag",
+   "tier": 2
+  },
+  {
+   "answer": "Climbing shoes",
+   "tier": 2
+  },
+  {
+   "answer": "Belay device",
+   "tier": 2
+  },
+  {
+   "answer": "Parachute",
+   "aliases": [
+    "Hang glider",
+    "Paraglider"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Uniform",
+   "aliases": [
+    "Jersey",
+    "Guernsey",
+    "Kit",
+    "Footy jumper",
+    "Tracksuit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Box",
+   "aliases": [
+    "Protector",
+    "Abdominal guard",
+    "Cup"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Knee brace",
+   "tier": 2
+  },
+  {
+   "answer": "Strapping tape",
+   "tier": 2,
+   "aliases": [
+    "Sports tape"
+   ]
+  },
+  {
+   "answer": "Ankle brace",
+   "tier": 2
+  },
+  {
+   "answer": "Sweatband",
+   "aliases": [
+    "Headband",
+    "Wristband"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Water bottle",
+   "aliases": [
+    "Drink bottle",
+    "Sports drink"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ping pong paddle",
+   "tier": 2,
+   "aliases": [
+    "Table tennis bat",
+    "Ping pong bat"
+   ]
+  },
+  {
+   "answer": "Ping pong ball",
+   "tier": 2,
+   "aliases": [
+    "Table tennis ball"
+   ]
+  },
+  {
+   "answer": "Lacrosse stick",
+   "tier": 2
+  },
+  {
+   "answer": "Hurley",
+   "tier": 2
+  },
+  {
+   "answer": "Sliotar",
+   "tier": 2
+  },
+  {
+   "answer": "Shinty stick",
+   "tier": 2
+  },
+  {
+   "answer": "Polo mallet",
+   "tier": 2
+  },
+  {
+   "answer": "Curling stone",
+   "tier": 2,
+   "aliases": [
+    "Stone"
+   ]
+  },
+  {
+   "answer": "Curling broom",
+   "tier": 2,
+   "aliases": [
+    "Broom"
+   ]
+  },
+  {
+   "answer": "Sled",
+   "tier": 2,
+   "aliases": [
+    "Sledge",
+    "Toboggan"
+   ]
+  },
+  {
+   "answer": "Bobsleigh",
+   "tier": 2
+  },
+  {
+   "answer": "Luge",
+   "tier": 2
+  },
+  {
+   "answer": "Bowling machine",
+   "aliases": [
+    "Pitching machine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Life jacket",
+   "aliases": [
+    "Life vest",
+    "Buoyancy aid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gymnastics rings",
+   "tier": 2,
+   "aliases": [
+    "Rings"
+   ]
+  },
+  {
+   "answer": "Parallel bars",
+   "tier": 2
+  },
+  {
+   "answer": "Pommel horse",
+   "tier": 2
+  },
+  {
+   "answer": "Balance beam",
+   "tier": 2,
+   "aliases": [
+    "Beam"
+   ]
+  },
+  {
+   "answer": "Vault",
+   "tier": 2
+  },
+  {
+   "answer": "Springboard",
+   "tier": 2
+  },
+  {
+   "answer": "Uneven bars",
+   "tier": 2
+  },
+  {
+   "answer": "High bar",
+   "tier": 2
+  },
+  {
+   "answer": "Boxing ring",
+   "aliases": [
+    "Ropes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scooter",
+   "aliases": [
+    "Unicycle",
+    "Pogo stick"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Overgrip",
+   "tier": 3,
+   "aliases": [
+    "Grip"
+   ]
+  },
+  {
+   "answer": "Strings",
+   "tier": 3,
+   "aliases": [
+    "Racquet strings"
+   ]
+  },
+  {
+   "answer": "Sight screen",
+   "aliases": [
+    "Bowling crease",
+    "Roller"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tackle bag",
+   "aliases": [
+    "Tackle pad",
+    "Scrum machine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Speed ladder",
+   "tier": 3,
+   "aliases": [
+    "Agility ladder"
+   ]
+  },
+  {
+   "answer": "Resistance band",
+   "tier": 3
+  },
+  {
+   "answer": "Foam roller",
+   "tier": 3
+  },
+  {
+   "answer": "Bat grip",
+   "aliases": [
+    "Bat oil",
+    "Linseed oil"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ski wax",
+   "aliases": [
+    "Surf wax",
+    "Board wax"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Starting pistol",
+   "tier": 3
+  },
+  {
+   "answer": "Chalk",
+   "tier": 3
+  },
+  {
+   "answer": "Hoop and stick",
+   "aliases": [
+    "Hoop rolling"
+   ],
+   "tier": 6,
+   "lore": "Children raced wooden hoops along streets with a stick for centuries, and it was once an Olympic-style school sport."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Sport",
+   "aliases": [
+    "Sports",
+    "Game",
+    "Equipment",
+    "Gear",
+    "Training",
+    "Exercise",
+    "Gym",
+    "Team"
+   ],
+   "reason": "Which item? The deep wants a thing."
+  }
+ ],
+ "section": "Starters"
+}

@@ -1,0 +1,1064 @@
+{
+ "id": "languages-dystopian-novels",
+ "text": "Name a dystopian novel.",
+ "category": "culture",
+ "flavor": "Futures where the lights went out and someone kept watching. The deep has read them all, twice.",
+ "rules": "Any novel or novella set in a grim, oppressive or collapsed society, by its title.",
+ "answers": [
+  {
+   "answer": "Nineteen Eighty-Four",
+   "aliases": [
+    "Big Brother",
+    "Orwell's 1984",
+    "Ninteen Eighty Four"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Brave New World",
+   "aliases": [
+    "Brave New Word"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Handmaid's Tale",
+   "aliases": [
+    "The Handmaiden's Tale"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fahrenheit 451",
+   "aliases": [
+    "Farenheit 451",
+    "Fahrenheit",
+    "Farenheit"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Hunger Games",
+   "tier": 1
+  },
+  {
+   "answer": "Catching Fire",
+   "tier": 1
+  },
+  {
+   "answer": "Mockingjay",
+   "tier": 1
+  },
+  {
+   "answer": "The Ballad of Songbirds and Snakes",
+   "tier": 1
+  },
+  {
+   "answer": "Sunrise on the Reaping",
+   "tier": 1
+  },
+  {
+   "answer": "Animal Farm",
+   "tier": 1,
+   "lenient": [
+    {
+     "line": "More fable than future, but its farm is as grim as any. The deep lets the pigs in."
+    }
+   ]
+  },
+  {
+   "answer": "Lord of the Flies",
+   "tier": 1,
+   "lenient": [
+    {
+     "line": "An island, not a future, but civilisation falls apart all the same. The deep accepts it."
+    }
+   ]
+  },
+  {
+   "answer": "The Road",
+   "tier": 2
+  },
+  {
+   "answer": "Divergent",
+   "aliases": [
+    "Insurgent",
+    "Allegiant",
+    "Divergent series",
+    "Four"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Giver",
+   "tier": 2
+  },
+  {
+   "answer": "The Maze Runner",
+   "aliases": [
+    "The Scorch Trials",
+    "The Death Cure",
+    "The Kill Order",
+    "The Fever Code"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "A Clockwork Orange",
+   "tier": 2
+  },
+  {
+   "answer": "Never Let Me Go",
+   "tier": 2
+  },
+  {
+   "answer": "The Testaments",
+   "tier": 2
+  },
+  {
+   "answer": "Do Androids Dream of Electric Sheep?",
+   "aliases": [
+    "Blade Runner",
+    "Electric Sheep"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Time Machine",
+   "tier": 2
+  },
+  {
+   "answer": "The Children of Men",
+   "aliases": [
+    "Children of Man"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Station Eleven",
+   "tier": 2
+  },
+  {
+   "answer": "Oryx and Crake",
+   "aliases": [
+    "The Year of the Flood",
+    "MaddAddam"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Uglies",
+   "aliases": [
+    "Pretties",
+    "Specials",
+    "Extras"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ready Player One",
+   "aliases": [
+    "Ready Player Two"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle Royale",
+   "tier": 2
+  },
+  {
+   "answer": "The Running Man",
+   "aliases": [
+    "The Long Walk"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Stand",
+   "tier": 2
+  },
+  {
+   "answer": "I Am Legend",
+   "tier": 2
+  },
+  {
+   "answer": "Snow Crash",
+   "tier": 2
+  },
+  {
+   "answer": "Neuromancer",
+   "tier": 2
+  },
+  {
+   "answer": "The Man in the High Castle",
+   "aliases": [
+    "High Castle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "It Can't Happen Here",
+   "tier": 2
+  },
+  {
+   "answer": "The Iron Heel",
+   "tier": 2
+  },
+  {
+   "answer": "Atlas Shrugged",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A dystopia of a kind, depending on whom you ask. The deep keeps out of the argument."
+    }
+   ]
+  },
+  {
+   "answer": "Logan's Run",
+   "tier": 2
+  },
+  {
+   "answer": "Make Room! Make Room!",
+   "aliases": [
+    "Soylent Green",
+    "Make Room"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Drowned World",
+   "tier": 2
+  },
+  {
+   "answer": "The Day of the Triffids",
+   "aliases": [
+    "The Chrysalids",
+    "Triffids"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "On the Beach",
+   "tier": 3
+  },
+  {
+   "answer": "Tomorrow, When the War Began",
+   "aliases": [
+    "Tomorrow series",
+    "The Dead of the Night",
+    "The Third Day, the Frost",
+    "Darkness, Be My Friend",
+    "Burning for Revenge",
+    "The Night Is for Hunting",
+    "The Other Side of Dawn"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Power",
+   "tier": 3
+  },
+  {
+   "answer": "Parable of the Sower",
+   "aliases": [
+    "Parable of the Talents"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Water Knife",
+   "aliases": [
+    "The Windup Girl",
+    "Ship Breaker"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Red Rising",
+   "aliases": [
+    "Golden Son",
+    "Morning Star",
+    "Iron Gold",
+    "Dark Age",
+    "Light Bringer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Matched",
+   "aliases": [
+    "Crossed",
+    "Reached"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Delirium",
+   "aliases": [
+    "Pandemonium",
+    "Requiem"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Selection",
+   "aliases": [
+    "The Elite",
+    "The One",
+    "The Heir",
+    "The Crown"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Legend",
+   "aliases": [
+    "Prodigy",
+    "Champion"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Scythe",
+   "aliases": [
+    "Thunderhead",
+    "The Toll"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shatter Me",
+   "tier": 3
+  },
+  {
+   "answer": "Red Queen",
+   "aliases": [
+    "Glass Sword",
+    "King's Cage",
+    "War Storm"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The 100",
+   "aliases": [
+    "The Hundred"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wool",
+   "aliases": [
+    "Silo",
+    "Shift",
+    "Dust",
+    "Silo series"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Earth Abides",
+   "tier": 3
+  },
+  {
+   "answer": "A Canticle for Leibowitz",
+   "tier": 3
+  },
+  {
+   "answer": "Riddley Walker",
+   "tier": 3
+  },
+  {
+   "answer": "The Dispossessed",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Ursula Le Guin called it an ambiguous utopia. The deep calls it close enough."
+    }
+   ]
+  },
+  {
+   "answer": "Herland",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A utopia, the dystopia's hopeful twin. The deep lets it in, grudgingly."
+    }
+   ]
+  },
+  {
+   "answer": "Utopia",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A utopia, the dystopia's hopeful twin. The deep lets it in, grudgingly."
+    }
+   ]
+  },
+  {
+   "answer": "Gulliver's Travels",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Satire before dystopia had a name. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "The Trial",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Kafka's nightmare court counts. The deep was never told the charge either."
+    }
+   ]
+  },
+  {
+   "answer": "Darkness at Noon",
+   "tier": 3
+  },
+  {
+   "answer": "Swastika Night",
+   "tier": 3
+  },
+  {
+   "answer": "Player Piano",
+   "tier": 3
+  },
+  {
+   "answer": "Cat's Cradle",
+   "tier": 3
+  },
+  {
+   "answer": "Slaughterhouse-Five",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More war than dystopia, so it goes. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Harrison Bergeron",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A short story, not a novel, but the deep has no need to be equal about it."
+    }
+   ]
+  },
+  {
+   "answer": "The Machine Stops",
+   "tier": 3
+  },
+  {
+   "answer": "Klara and the Sun",
+   "tier": 3
+  },
+  {
+   "answer": "The Circle",
+   "aliases": [
+    "The Every"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Feed",
+   "tier": 3
+  },
+  {
+   "answer": "Little Brother",
+   "aliases": [
+    "Homeland"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Super Sad True Love Story",
+   "tier": 3
+  },
+  {
+   "answer": "The Ministry for the Future",
+   "tier": 3
+  },
+  {
+   "answer": "Severance",
+   "tier": 3
+  },
+  {
+   "answer": "The Memory Police",
+   "tier": 3
+  },
+  {
+   "answer": "Vox",
+   "tier": 3
+  },
+  {
+   "answer": "Red Clocks",
+   "tier": 3
+  },
+  {
+   "answer": "The Grace Year",
+   "tier": 3
+  },
+  {
+   "answer": "Gold Fame Citrus",
+   "tier": 3
+  },
+  {
+   "answer": "The Natural Way of Things",
+   "tier": 3
+  },
+  {
+   "answer": "The Swan Book",
+   "tier": 3
+  },
+  {
+   "answer": "Carpentaria",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Alexis Wright's Gulf country epic, more myth than dystopia. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Erewhon",
+   "tier": 3
+  },
+  {
+   "answer": "News from Nowhere",
+   "tier": 3
+  },
+  {
+   "answer": "Looking Backward",
+   "tier": 3
+  },
+  {
+   "answer": "The Sleeper Awakes",
+   "tier": 3,
+   "aliases": [
+    "When the Sleeper Wakes"
+   ]
+  },
+  {
+   "answer": "A Modern Utopia",
+   "tier": 3
+  },
+  {
+   "answer": "The Purple Cloud",
+   "tier": 3
+  },
+  {
+   "answer": "The Last Man",
+   "tier": 3
+  },
+  {
+   "answer": "The Scarlet Plague",
+   "tier": 3
+  },
+  {
+   "answer": "Caesar's Column",
+   "tier": 3
+  },
+  {
+   "answer": "The Republic of the Future",
+   "tier": 3
+  },
+  {
+   "answer": "Anthem",
+   "tier": 3
+  },
+  {
+   "answer": "The Space Merchants",
+   "tier": 3
+  },
+  {
+   "answer": "The Sheep Look Up",
+   "tier": 3
+  },
+  {
+   "answer": "Stand on Zanzibar",
+   "tier": 3
+  },
+  {
+   "answer": "The Shockwave Rider",
+   "tier": 3
+  },
+  {
+   "answer": "Ubik",
+   "tier": 3
+  },
+  {
+   "answer": "The Penultimate Truth",
+   "tier": 3
+  },
+  {
+   "answer": "Flow My Tears, the Policeman Said",
+   "tier": 3
+  },
+  {
+   "answer": "A Scanner Darkly",
+   "tier": 3
+  },
+  {
+   "answer": "The Lathe of Heaven",
+   "tier": 3
+  },
+  {
+   "answer": "This Perfect Day",
+   "tier": 3
+  },
+  {
+   "answer": "Native Tongue",
+   "tier": 3
+  },
+  {
+   "answer": "The Female Man",
+   "tier": 3
+  },
+  {
+   "answer": "Woman on the Edge of Time",
+   "tier": 3
+  },
+  {
+   "answer": "When She Woke",
+   "tier": 3
+  },
+  {
+   "answer": "Unwind",
+   "tier": 3
+  },
+  {
+   "answer": "Article 5",
+   "tier": 3
+  },
+  {
+   "answer": "The Declaration",
+   "tier": 3
+  },
+  {
+   "answer": "Hunger",
+   "tier": 3
+  },
+  {
+   "answer": "Noughts and Crosses",
+   "tier": 3
+  },
+  {
+   "answer": "The Knife of Never Letting Go",
+   "tier": 3
+  },
+  {
+   "answer": "Chaos Walking",
+   "tier": 3
+  },
+  {
+   "answer": "Wither",
+   "tier": 3
+  },
+  {
+   "answer": "Ashfall",
+   "tier": 3
+  },
+  {
+   "answer": "Life As We Knew It",
+   "tier": 3
+  },
+  {
+   "answer": "We",
+   "tier": 6,
+   "lore": "Yevgeny Zamyatin wrote We in 1920s Russia, a glass city where citizens are numbers. It was banned at home and inspired Orwell's 1984."
+  },
+  {
+   "answer": "Kallocain",
+   "tier": 6,
+   "lore": "Karin Boye's 1940 Swedish novel of a truth drug that makes thought itself a crime. Boye died the year after it appeared."
+  },
+  {
+   "answer": "Cloud Atlas",
+   "tier": 3
+  },
+  {
+   "answer": "The Water Cure",
+   "tier": 3
+  },
+  {
+   "answer": "Gather the Daughters",
+   "tier": 3
+  },
+  {
+   "answer": "Blindness",
+   "tier": 3,
+   "aliases": [
+    "Seeing"
+   ]
+  },
+  {
+   "answer": "The Wall",
+   "tier": 3,
+   "aliases": [
+    "Die Wand"
+   ]
+  },
+  {
+   "answer": "The Drowned Cities",
+   "tier": 3
+  },
+  {
+   "answer": "Zone One",
+   "tier": 3
+  },
+  {
+   "answer": "The Passage",
+   "tier": 3,
+   "aliases": [
+    "The Twelve",
+    "The City of Mirrors"
+   ]
+  },
+  {
+   "answer": "World War Z",
+   "tier": 3
+  },
+  {
+   "answer": "Swan Song",
+   "tier": 3
+  },
+  {
+   "answer": "The Postman",
+   "tier": 3
+  },
+  {
+   "answer": "Alas, Babylon",
+   "tier": 3
+  },
+  {
+   "answer": "Lucifer's Hammer",
+   "tier": 3
+  },
+  {
+   "answer": "A Boy and His Dog",
+   "tier": 3
+  },
+  {
+   "answer": "Z for Zachariah",
+   "tier": 3
+  },
+  {
+   "answer": "The Death of Grass",
+   "tier": 3,
+   "aliases": [
+    "No Blade of Grass"
+   ]
+  },
+  {
+   "answer": "Wanderers",
+   "tier": 3
+  },
+  {
+   "answer": "The Girl with All the Gifts",
+   "tier": 3
+  },
+  {
+   "answer": "Bird Box",
+   "tier": 3
+  },
+  {
+   "answer": "Metro 2033",
+   "tier": 3,
+   "aliases": [
+    "Metro 2034"
+   ]
+  },
+  {
+   "answer": "Roadside Picnic",
+   "tier": 3
+  },
+  {
+   "answer": "The Slynx",
+   "tier": 3
+  },
+  {
+   "answer": "Day of the Oprichnik",
+   "tier": 3
+  },
+  {
+   "answer": "Moscow 2042",
+   "tier": 3
+  },
+  {
+   "answer": "Blue Lard",
+   "tier": 3
+  },
+  {
+   "answer": "The Yawning Heights",
+   "tier": 3
+  },
+  {
+   "answer": "The Foundation Pit",
+   "tier": 3
+  },
+  {
+   "answer": "Chevengur",
+   "tier": 3
+  },
+  {
+   "answer": "Invitation to a Beheading",
+   "tier": 3
+  },
+  {
+   "answer": "Bend Sinister",
+   "tier": 3
+  },
+  {
+   "answer": "The Wanting Seed",
+   "tier": 3
+  },
+  {
+   "answer": "1985",
+   "tier": 3
+  },
+  {
+   "answer": "Xenogenesis",
+   "tier": 3,
+   "aliases": [
+    "Dawn",
+    "Lilith's Brood"
+   ]
+  },
+  {
+   "answer": "Dhalgren",
+   "tier": 3
+  },
+  {
+   "answer": "The Stars My Destination",
+   "tier": 3,
+   "aliases": [
+    "Tiger! Tiger!"
+   ]
+  },
+  {
+   "answer": "The Demolished Man",
+   "tier": 3
+  },
+  {
+   "answer": "The Futurological Congress",
+   "tier": 3
+  },
+  {
+   "answer": "Ape and Essence",
+   "tier": 3
+  },
+  {
+   "answer": "Lord of the World",
+   "tier": 3
+  },
+  {
+   "answer": "Meccania",
+   "tier": 3
+  },
+  {
+   "answer": "Limbo",
+   "tier": 3
+  },
+  {
+   "answer": "Facial Justice",
+   "tier": 3
+  },
+  {
+   "answer": "The Child Garden",
+   "tier": 3
+  },
+  {
+   "answer": "Brother in the Land",
+   "tier": 3
+  },
+  {
+   "answer": "Children of the Dust",
+   "tier": 3
+  },
+  {
+   "answer": "Taronga",
+   "tier": 3
+  },
+  {
+   "answer": "Obernewtyn",
+   "tier": 3
+  },
+  {
+   "answer": "The Rain Never Came",
+   "tier": 3
+  },
+  {
+   "answer": "Gone",
+   "tier": 3
+  },
+  {
+   "answer": "The Darkest Minds",
+   "tier": 3
+  },
+  {
+   "answer": "Partials",
+   "tier": 3
+  },
+  {
+   "answer": "Cinder",
+   "tier": 3,
+   "aliases": [
+    "The Lunar Chronicles"
+   ]
+  },
+  {
+   "answer": "The Fifth Wave",
+   "tier": 3,
+   "aliases": [
+    "The 5th Wave"
+   ]
+  },
+  {
+   "answer": "Ashes",
+   "tier": 3
+  },
+  {
+   "answer": "Monument 14",
+   "tier": 3
+  },
+  {
+   "answer": "The Testing",
+   "tier": 3
+  },
+  {
+   "answer": "Proxy",
+   "tier": 3
+  },
+  {
+   "answer": "Birthmarked",
+   "tier": 3
+  },
+  {
+   "answer": "Crewel",
+   "tier": 3
+  },
+  {
+   "answer": "Starters",
+   "tier": 3
+  },
+  {
+   "answer": "The Program",
+   "tier": 3
+  },
+  {
+   "answer": "The Diabolic",
+   "tier": 3
+  },
+  {
+   "answer": "The Rule of One",
+   "tier": 3
+  },
+  {
+   "answer": "The Farm",
+   "tier": 3
+  },
+  {
+   "answer": "Sea of Rust",
+   "tier": 3
+  },
+  {
+   "answer": "Infomocracy",
+   "tier": 3
+  },
+  {
+   "answer": "Count Zero",
+   "tier": 3
+  },
+  {
+   "answer": "Mona Lisa Overdrive",
+   "tier": 3
+  },
+  {
+   "answer": "Altered Carbon",
+   "tier": 3
+  },
+  {
+   "answer": "The Diamond Age",
+   "tier": 3
+  },
+  {
+   "answer": "Walkaway",
+   "tier": 3
+  },
+  {
+   "answer": "Jennifer Government",
+   "tier": 3
+  },
+  {
+   "answer": "Hullmetal Girls",
+   "tier": 3
+  },
+  {
+   "answer": "Dread Nation",
+   "tier": 3
+  },
+  {
+   "answer": "The Marrow Thieves",
+   "tier": 3
+  },
+  {
+   "answer": "Moon of the Crusted Snow",
+   "tier": 3
+  },
+  {
+   "answer": "American War",
+   "tier": 3
+  },
+  {
+   "answer": "The Age of Miracles",
+   "tier": 3
+  },
+  {
+   "answer": "Leila",
+   "tier": 3
+  },
+  {
+   "answer": "Tender Is the Flesh",
+   "tier": 3
+  },
+  {
+   "answer": "The Employees",
+   "tier": 3
+  },
+  {
+   "answer": "Prophet Song",
+   "tier": 3
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Novel",
+   "aliases": [
+    "Book",
+    "Dystopia",
+    "Dystopian",
+    "Sci-fi",
+    "Science fiction",
+    "YA",
+    "Young adult",
+    "Fiction",
+    "Apocalypse"
+   ],
+   "reason": "Which book? The deep wants a title."
+  },
+  {
+   "answer": "The Lord of the Rings",
+   "aliases": [
+    "Harry Potter",
+    "Dracula",
+    "The Hobbit",
+    "Pride and Prejudice"
+   ],
+   "reason": "A grim book in places, but not a dystopia."
+  }
+ ],
+ "section": "Word play"
+}

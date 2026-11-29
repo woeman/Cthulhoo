@@ -1,0 +1,1577 @@
+{
+ "id": "law-famous-robots",
+ "text": "Name a famous robot or android.",
+ "category": "misc",
+ "flavor": "Cold hands, a patient voice, and no need to breathe. The deep has use for such servants.",
+ "rules": "Any named robot, android, cyborg or AI with a body, from film, TV, books, games or real life.",
+ "answers": [
+  {
+   "answer": "R2-D2",
+   "aliases": [
+    "R2",
+    "Artoo",
+    "Artoo-Detoo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "C-3PO",
+   "aliases": [
+    "3PO",
+    "Threepio",
+    "See-Threepio",
+    "C3P0"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "WALL-E",
+   "tier": 1
+  },
+  {
+   "answer": "Terminator",
+   "aliases": [
+    "T-800",
+    "T-1000",
+    "Arnie",
+    "Model 101",
+    "T-X",
+    "Arnie Terminator"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Optimus Prime",
+   "aliases": [
+    "Optimus",
+    "Optimus Prime Transformer",
+    "Orion Pax"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bender",
+   "aliases": [
+    "Bender Rodriguez",
+    "Bender Bending Rodriguez"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Robocop",
+   "aliases": [
+    "Alex Murphy"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Data",
+   "aliases": [
+    "Lieutenant Commander Data",
+    "Commander Data"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bumblebee",
+   "tier": 2
+  },
+  {
+   "answer": "Megatron",
+   "tier": 2
+  },
+  {
+   "answer": "BB-8",
+   "tier": 2
+  },
+  {
+   "answer": "K-2SO",
+   "aliases": [
+    "K2",
+    "Kay-Tuesso"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "HAL 9000",
+   "aliases": [
+    "HAL"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Baymax",
+   "tier": 2
+  },
+  {
+   "answer": "Johnny 5",
+   "aliases": [
+    "Johnny Five",
+    "Number 5",
+    "No 5",
+    "Short Circuit robot",
+    "Number Five"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Robby the Robot",
+   "aliases": [
+    "Robby",
+    "Robbie the Robot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marvin",
+   "aliases": [
+    "Marvin the Paranoid Android",
+    "Paranoid Android"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dalek",
+   "aliases": [
+    "Daleks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Davros",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Not a robot, technically. But he lives in a tank of metal and hate, so the deep lets it slide."
+    }
+   ]
+  },
+  {
+   "answer": "K9",
+   "tier": 2
+  },
+  {
+   "answer": "Cybermen",
+   "aliases": [
+    "Cyberman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rosie",
+   "aliases": [
+    "Rosie the Robot",
+    "Rosey",
+    "Rosie the Robot Maid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Iron Giant",
+   "tier": 2
+  },
+  {
+   "answer": "Sonny",
+   "tier": 2
+  },
+  {
+   "answer": "Ava",
+   "aliases": [
+    "Ex Machina"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Maria",
+   "aliases": [
+    "False Maria",
+    "Maschinenmensch",
+    "Machine Man",
+    "Metropolis robot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gort",
+   "aliases": [
+    "Klaatu barada nikto"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "David",
+   "aliases": [
+    "David 8",
+    "Walter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ash",
+   "tier": 2
+  },
+  {
+   "answer": "Bishop",
+   "tier": 2
+  },
+  {
+   "answer": "Roy Batty",
+   "aliases": [
+    "Batty",
+    "Replicant",
+    "Replicants"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rachael",
+   "tier": 3,
+   "aliases": [
+    "Rachel"
+   ]
+  },
+  {
+   "answer": "Pris",
+   "tier": 3
+  },
+  {
+   "answer": "Leon",
+   "tier": 3
+  },
+  {
+   "answer": "Ultron",
+   "tier": 2
+  },
+  {
+   "answer": "Vision",
+   "tier": 2
+  },
+  {
+   "answer": "Mechagodzilla",
+   "tier": 2
+  },
+  {
+   "answer": "Astro Boy",
+   "aliases": [
+    "Mighty Atom",
+    "Tetsuwan Atom",
+    "Atom Boy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Doraemon",
+   "tier": 2
+  },
+  {
+   "answer": "Mega Man",
+   "aliases": [
+    "Rockman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "GLaDOS",
+   "tier": 2
+  },
+  {
+   "answer": "Claptrap",
+   "aliases": [
+    "CL4P-TP"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "EVE",
+   "tier": 2
+  },
+  {
+   "answer": "Asimo",
+   "tier": 2
+  },
+  {
+   "answer": "Sophia",
+   "aliases": [
+    "Sophia the robot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Atlas",
+   "tier": 2
+  },
+  {
+   "answer": "Spot",
+   "tier": 2,
+   "aliases": [
+    "Spot the robot dog",
+    "Boston Dynamics Spot"
+   ]
+  },
+  {
+   "answer": "BigDog",
+   "tier": 2
+  },
+  {
+   "answer": "Roomba",
+   "aliases": [
+    "Robot vacuum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mars rover",
+   "aliases": [
+    "Curiosity",
+    "Perseverance",
+    "Opportunity",
+    "Spirit",
+    "Sojourner",
+    "Lunokhod",
+    "Rover",
+    "Curiosity rover",
+    "Perseverance rover",
+    "Spirit rover",
+    "Opportunity rover"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aibo",
+   "aliases": [
+    "Sony Aibo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Twiki",
+   "aliases": [
+    "Dr Theopolis",
+    "Tweaky"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Robot",
+   "aliases": [
+    "Robot B-9",
+    "B-9",
+    "Danger Will Robinson",
+    "Lost in Space robot"
+   ],
+   "tier": 2,
+   "lore": "The robot from Lost in Space, who was only ever called Robot."
+  },
+  {
+   "answer": "Kryten",
+   "aliases": [
+    "Kryten 2X4B-523P"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Metal Mickey",
+   "tier": 2
+  },
+  {
+   "answer": "Tik-Tok",
+   "tier": 2
+  },
+  {
+   "answer": "Tin Man",
+   "aliases": [
+    "Tin Woodman",
+    "Tin Woodsman"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A man enchanted into tin is not quite a robot. The deep lets him clank in anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Cylon",
+   "aliases": [
+    "Cylons",
+    "Centurion",
+    "Number Six"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Borg",
+   "aliases": [
+    "Borg Queen",
+    "Locutus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Seven of Nine",
+   "tier": 3
+  },
+  {
+   "answer": "Vicki",
+   "aliases": [
+    "Small Wonder",
+    "VICI"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cyborg",
+   "aliases": [
+    "Victor Stone",
+    "Cyborg Teen Titans"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brainiac",
+   "tier": 2
+  },
+  {
+   "answer": "Sentinel",
+   "aliases": [
+    "Sentinels"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mazinger Z",
+   "aliases": [
+    "Mazinger"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gundam",
+   "aliases": [
+    "RX-78-2",
+    "Mobile Suit Gundam"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Voltron",
+   "tier": 2
+  },
+  {
+   "answer": "Grimlock",
+   "tier": 3
+  },
+  {
+   "answer": "Soundwave",
+   "tier": 3
+  },
+  {
+   "answer": "Starscream",
+   "tier": 3
+  },
+  {
+   "answer": "Jazz",
+   "tier": 3
+  },
+  {
+   "answer": "Ironhide",
+   "tier": 3
+  },
+  {
+   "answer": "Ratchet",
+   "tier": 3
+  },
+  {
+   "answer": "Shockwave",
+   "tier": 3
+  },
+  {
+   "answer": "Arcee",
+   "tier": 3
+  },
+  {
+   "answer": "Jetfire",
+   "tier": 3,
+   "aliases": [
+    "Skyfire"
+   ]
+  },
+  {
+   "answer": "Wheeljack",
+   "tier": 3
+  },
+  {
+   "answer": "Hot Rod",
+   "tier": 3,
+   "aliases": [
+    "Rodimus"
+   ]
+  },
+  {
+   "answer": "Rodimus Prime",
+   "tier": 3
+  },
+  {
+   "answer": "Unicron",
+   "tier": 3
+  },
+  {
+   "answer": "Mr Roboto",
+   "aliases": [
+    "Mister Roboto",
+    "Domo arigato",
+    "Domo arigato Mr Roboto"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Robotboy",
+   "tier": 3
+  },
+  {
+   "answer": "Robot Jones",
+   "tier": 3
+  },
+  {
+   "answer": "Gigolo Joe",
+   "tier": 3
+  },
+  {
+   "answer": "Teddy",
+   "tier": 3
+  },
+  {
+   "answer": "Dolores",
+   "tier": 3
+  },
+  {
+   "answer": "Maeve",
+   "tier": 3
+  },
+  {
+   "answer": "Bernard",
+   "tier": 3
+  },
+  {
+   "answer": "M3GAN",
+   "aliases": [
+    "Megan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chappie",
+   "tier": 2
+  },
+  {
+   "answer": "Kyoko",
+   "tier": 3
+  },
+  {
+   "answer": "TARS",
+   "tier": 3
+  },
+  {
+   "answer": "CASE",
+   "tier": 3
+  },
+  {
+   "answer": "Mother",
+   "aliases": [
+    "MU-TH-UR 6000",
+    "Muthur"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Huey",
+   "aliases": [
+    "Dewey",
+    "Louie",
+    "Huey Dewey and Louie"
+   ],
+   "tier": 3,
+   "lore": "The little gardening drones of Silent Running (1972), not the ducks."
+  },
+  {
+   "answer": "Robot Devil",
+   "tier": 3
+  },
+  {
+   "answer": "Calculon",
+   "tier": 3
+  },
+  {
+   "answer": "Hedonismbot",
+   "tier": 3
+  },
+  {
+   "answer": "Roberto",
+   "tier": 3
+  },
+  {
+   "answer": "Kwanzaabot",
+   "tier": 3
+  },
+  {
+   "answer": "URL",
+   "tier": 3
+  },
+  {
+   "answer": "Robot Santa",
+   "tier": 3
+  },
+  {
+   "answer": "L3-37",
+   "tier": 3
+  },
+  {
+   "answer": "IG-88",
+   "tier": 3
+  },
+  {
+   "answer": "IG-11",
+   "tier": 3
+  },
+  {
+   "answer": "4-LOM",
+   "tier": 3
+  },
+  {
+   "answer": "Chopper",
+   "tier": 3,
+   "aliases": [
+    "C1-10P"
+   ]
+  },
+  {
+   "answer": "AP-5",
+   "tier": 3
+  },
+  {
+   "answer": "D-O",
+   "tier": 3
+  },
+  {
+   "answer": "Huyang",
+   "tier": 3
+  },
+  {
+   "answer": "BD-1",
+   "tier": 3
+  },
+  {
+   "answer": "Droideka",
+   "tier": 3
+  },
+  {
+   "answer": "Battle droid",
+   "tier": 3,
+   "aliases": [
+    "Super battle droid",
+    "B1 battle droid"
+   ]
+  },
+  {
+   "answer": "General Grievous",
+   "tier": 3,
+   "aliases": [
+    "Grievous"
+   ]
+  },
+  {
+   "answer": "Darth Vader",
+   "aliases": [
+    "Vader"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "More machine now than man, said Obi-Wan. The deep is being generous."
+    }
+   ]
+  },
+  {
+   "answer": "EDI",
+   "tier": 3
+  },
+  {
+   "answer": "Legion",
+   "tier": 3
+  },
+  {
+   "answer": "Geth",
+   "tier": 3
+  },
+  {
+   "answer": "Atom",
+   "tier": 3
+  },
+  {
+   "answer": "Zeus",
+   "tier": 3
+  },
+  {
+   "answer": "Noisy Boy",
+   "tier": 3
+  },
+  {
+   "answer": "Ambush",
+   "tier": 3
+  },
+  {
+   "answer": "Midas",
+   "tier": 3
+  },
+  {
+   "answer": "Tesla Optimus",
+   "aliases": [
+    "Tesla Bot",
+    "Optimus humanoid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Elektro",
+   "tier": 3
+  },
+  {
+   "answer": "Sparko",
+   "tier": 3
+  },
+  {
+   "answer": "Shakey",
+   "aliases": [
+    "Shakey the robot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Unimate",
+   "tier": 2
+  },
+  {
+   "answer": "Deep Blue",
+   "tier": 2,
+   "aliases": [
+    "IBM Deep Blue"
+   ],
+   "lenient": [
+    {
+     "line": "A thinking machine with no body to speak of. The deep lets it in on a technicality."
+    }
+   ]
+  },
+  {
+   "answer": "Watson",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A thinking machine with no body to speak of. The deep lets it in on a technicality."
+    }
+   ]
+  },
+  {
+   "answer": "AlphaGo",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A thinking machine with no body to speak of. The deep lets it in on a technicality."
+    }
+   ]
+  },
+  {
+   "answer": "Sir Killalot",
+   "tier": 3
+  },
+  {
+   "answer": "Matilda",
+   "tier": 3
+  },
+  {
+   "answer": "Sgt Bash",
+   "tier": 3
+  },
+  {
+   "answer": "Mr Psycho",
+   "tier": 3
+  },
+  {
+   "answer": "Shunt",
+   "tier": 3
+  },
+  {
+   "answer": "Dead Metal",
+   "tier": 3
+  },
+  {
+   "answer": "Chaos 2",
+   "tier": 3
+  },
+  {
+   "answer": "Razer",
+   "tier": 3
+  },
+  {
+   "answer": "Hypno-Disc",
+   "tier": 3
+  },
+  {
+   "answer": "Maximilian",
+   "tier": 3,
+   "aliases": [
+    "Max"
+   ]
+  },
+  {
+   "answer": "V.I.N.CENT",
+   "tier": 3
+  },
+  {
+   "answer": "Old B.O.B.",
+   "tier": 3
+  },
+  {
+   "answer": "Box",
+   "tier": 3
+  },
+  {
+   "answer": "Bubo",
+   "tier": 3
+  },
+  {
+   "answer": "Muffit",
+   "tier": 3
+  },
+  {
+   "answer": "Robot Monster",
+   "tier": 3,
+   "aliases": [
+    "Ro-Man"
+   ]
+  },
+  {
+   "answer": "Tobor",
+   "tier": 3,
+   "aliases": [
+    "Tobor the Great"
+   ]
+  },
+  {
+   "answer": "Hector",
+   "tier": 3
+  },
+  {
+   "answer": "Jinx",
+   "tier": 3
+  },
+  {
+   "answer": "Ultron-5",
+   "tier": 3
+  },
+  {
+   "answer": "ED-209",
+   "tier": 3
+  },
+  {
+   "answer": "Eric Stanton",
+   "tier": 3
+  },
+  {
+   "answer": "Skynet",
+   "tier": 3
+  },
+  {
+   "answer": "T-850",
+   "tier": 3
+  },
+  {
+   "answer": "T-3000",
+   "tier": 3
+  },
+  {
+   "answer": "Marcus Wright",
+   "tier": 3
+  },
+  {
+   "answer": "Rev-9",
+   "tier": 3
+  },
+  {
+   "answer": "Sarah",
+   "tier": 3
+  },
+  {
+   "answer": "Cameron",
+   "tier": 3
+  },
+  {
+   "answer": "Robot Ninja",
+   "tier": 3
+  },
+  {
+   "answer": "Robotman",
+   "tier": 3
+  },
+  {
+   "answer": "Robotica",
+   "tier": 3
+  },
+  {
+   "answer": "Gigantor",
+   "tier": 3,
+   "aliases": [
+    "Tetsujin 28"
+   ]
+  },
+  {
+   "answer": "Getter Robo",
+   "tier": 3
+  },
+  {
+   "answer": "Eva",
+   "tier": 3,
+   "aliases": [
+    "Evangelion",
+    "Unit-01",
+    "Eva Unit-01",
+    "EVA-01"
+   ]
+  },
+  {
+   "answer": "Mobile Police Patlabor",
+   "tier": 3,
+   "aliases": [
+    "Patlabor"
+   ]
+  },
+  {
+   "answer": "Major Kusanagi",
+   "tier": 3,
+   "aliases": [
+    "Motoko Kusanagi"
+   ]
+  },
+  {
+   "answer": "Tachikoma",
+   "tier": 3
+  },
+  {
+   "answer": "Arale",
+   "tier": 3,
+   "aliases": [
+    "Arale Norimaki"
+   ]
+  },
+  {
+   "answer": "Android 18",
+   "tier": 3
+  },
+  {
+   "answer": "Android 17",
+   "tier": 3
+  },
+  {
+   "answer": "Android 16",
+   "tier": 3
+  },
+  {
+   "answer": "Cell",
+   "tier": 3
+  },
+  {
+   "answer": "Senor Robot",
+   "tier": 3
+  },
+  {
+   "answer": "Gizmoduck",
+   "tier": 3
+  },
+  {
+   "answer": "Cogsworth",
+   "tier": 3
+  },
+  {
+   "answer": "Pandora",
+   "tier": 3
+  },
+  {
+   "answer": "Golem",
+   "tier": 3
+  },
+  {
+   "answer": "Golden maidens",
+   "tier": 3
+  },
+  {
+   "answer": "Al-Jazari's automata",
+   "tier": 3
+  },
+  {
+   "answer": "Leonardo's robot",
+   "tier": 3,
+   "aliases": [
+    "Leonardo's knight",
+    "Mechanical knight"
+   ]
+  },
+  {
+   "answer": "The Turk",
+   "tier": 3,
+   "aliases": [
+    "Mechanical Turk"
+   ]
+  },
+  {
+   "answer": "Digesting Duck",
+   "tier": 3,
+   "aliases": [
+    "Canard Digérateur"
+   ]
+  },
+  {
+   "answer": "Jaquet-Droz automata",
+   "tier": 3,
+   "aliases": [
+    "The Writer"
+   ]
+  },
+  {
+   "answer": "Eric the robot",
+   "tier": 3
+  },
+  {
+   "answer": "Gakutensoku",
+   "tier": 3
+  },
+  {
+   "answer": "Televox",
+   "tier": 3,
+   "aliases": [
+    "Herbert Televox"
+   ]
+  },
+  {
+   "answer": "Alpha the robot",
+   "tier": 3
+  },
+  {
+   "answer": "Robotic arm",
+   "tier": 3
+  },
+  {
+   "answer": "Canadarm",
+   "tier": 3,
+   "aliases": [
+    "Canadarm2"
+   ]
+  },
+  {
+   "answer": "Dextre",
+   "tier": 3
+  },
+  {
+   "answer": "Robonaut",
+   "tier": 3
+  },
+  {
+   "answer": "Valkyrie",
+   "tier": 3
+  },
+  {
+   "answer": "Kirobo",
+   "tier": 3
+  },
+  {
+   "answer": "Pepper",
+   "tier": 3
+  },
+  {
+   "answer": "Nao",
+   "tier": 3
+  },
+  {
+   "answer": "Ameca",
+   "tier": 3
+  },
+  {
+   "answer": "Geminoid",
+   "tier": 3
+  },
+  {
+   "answer": "Erica",
+   "tier": 3
+  },
+  {
+   "answer": "Kismet",
+   "tier": 3
+  },
+  {
+   "answer": "Cog",
+   "tier": 3
+  },
+  {
+   "answer": "Stanley",
+   "tier": 3
+  },
+  {
+   "answer": "Cheetah",
+   "tier": 3
+  },
+  {
+   "answer": "Handle",
+   "tier": 3
+  },
+  {
+   "answer": "Digit",
+   "tier": 3
+  },
+  {
+   "answer": "Figure 01",
+   "tier": 3,
+   "aliases": [
+    "Figure 02"
+   ]
+  },
+  {
+   "answer": "Unitree",
+   "tier": 3
+  },
+  {
+   "answer": "Ingenuity",
+   "tier": 3
+  },
+  {
+   "answer": "Philae",
+   "tier": 3
+  },
+  {
+   "answer": "Rosalind Franklin rover",
+   "tier": 3
+  },
+  {
+   "answer": "Yutu",
+   "tier": 3
+  },
+  {
+   "answer": "Zhurong",
+   "tier": 3
+  },
+  {
+   "answer": "Talos",
+   "tier": 6,
+   "lore": "The bronze giant of Crete in Greek myth, made by Hephaestus to hurl stones at ships. One vein of ichor ran from neck to ankle, sealed by a single nail."
+  },
+  {
+   "answer": "Rossum's Universal Robots",
+   "aliases": [
+    "R.U.R.",
+    "Rossum",
+    "Rossum's robots",
+    "Radius",
+    "Helena"
+   ],
+   "tier": 6,
+   "lore": "The word \"robot\" first appeared in Karel Čapek's 1920 play R.U.R., from Czech \"robota\", forced labour. His robots rise up and wipe out humanity."
+  },
+  {
+   "answer": "Bulkhead",
+   "tier": 4
+  },
+  {
+   "answer": "Ultra Magnus",
+   "tier": 4
+  },
+  {
+   "answer": "Galvatron",
+   "tier": 4
+  },
+  {
+   "answer": "Devastator",
+   "tier": 4
+  },
+  {
+   "answer": "Sideswipe",
+   "tier": 4
+  },
+  {
+   "answer": "Sunstreaker",
+   "tier": 4
+  },
+  {
+   "answer": "Prowl",
+   "tier": 4
+  },
+  {
+   "answer": "Blaster",
+   "tier": 4
+  },
+  {
+   "answer": "Cliffjumper",
+   "tier": 4
+  },
+  {
+   "answer": "Mirage",
+   "tier": 4
+  },
+  {
+   "answer": "Hound",
+   "tier": 4
+  },
+  {
+   "answer": "Perceptor",
+   "tier": 4
+  },
+  {
+   "answer": "Omega Supreme",
+   "tier": 4
+  },
+  {
+   "answer": "Metroplex",
+   "tier": 4
+  },
+  {
+   "answer": "Dinobots",
+   "tier": 4
+  },
+  {
+   "answer": "Swoop",
+   "tier": 4
+  },
+  {
+   "answer": "Slag",
+   "tier": 4
+  },
+  {
+   "answer": "Sludge",
+   "tier": 4
+  },
+  {
+   "answer": "Snarl",
+   "tier": 4
+  },
+  {
+   "answer": "Optimus Primal",
+   "tier": 4
+  },
+  {
+   "answer": "Rhinox",
+   "tier": 4
+  },
+  {
+   "answer": "Decepticon",
+   "tier": 4,
+   "aliases": [
+    "Decepticons"
+   ]
+  },
+  {
+   "answer": "Autobot",
+   "tier": 4,
+   "aliases": [
+    "Autobots"
+   ]
+  },
+  {
+   "answer": "Zords",
+   "tier": 4,
+   "aliases": [
+    "Megazord"
+   ]
+  },
+  {
+   "answer": "Alpha 5",
+   "tier": 4
+  },
+  {
+   "answer": "Voltes V",
+   "tier": 4
+  },
+  {
+   "answer": "Gurren Lagann",
+   "tier": 4
+  },
+  {
+   "answer": "Metal Sonic",
+   "tier": 4
+  },
+  {
+   "answer": "E-123 Omega",
+   "tier": 4
+  },
+  {
+   "answer": "Mettaton",
+   "tier": 4
+  },
+  {
+   "answer": "P-Body",
+   "tier": 4
+  },
+  {
+   "answer": "Wheatley",
+   "tier": 4
+  },
+  {
+   "answer": "HK-47",
+   "tier": 4
+  },
+  {
+   "answer": "2-1B",
+   "tier": 4
+  },
+  {
+   "answer": "Gonk droid",
+   "tier": 4,
+   "aliases": [
+    "GNK droid",
+    "Gonk"
+   ]
+  },
+  {
+   "answer": "Mouse droid",
+   "tier": 4
+  },
+  {
+   "answer": "Probe droid",
+   "tier": 4
+  },
+  {
+   "answer": "R5-D4",
+   "tier": 4
+  },
+  {
+   "answer": "Cylon Centurion",
+   "tier": 4
+  },
+  {
+   "answer": "Lore",
+   "tier": 4
+  },
+  {
+   "answer": "B-4",
+   "tier": 4
+  },
+  {
+   "answer": "Talkie Toaster",
+   "tier": 4
+  },
+  {
+   "answer": "Hymie",
+   "tier": 4
+  },
+  {
+   "answer": "XJ-9",
+   "tier": 4,
+   "aliases": [
+    "Jenny Wakeman",
+    "My Life as a Teenage Robot"
+   ]
+  },
+  {
+   "answer": "Clank",
+   "tier": 4
+  },
+  {
+   "answer": "Mr Handy",
+   "tier": 4,
+   "aliases": [
+    "Codsworth"
+   ]
+  },
+  {
+   "answer": "Liberty Prime",
+   "tier": 4
+  },
+  {
+   "answer": "Protectron",
+   "tier": 4
+  },
+  {
+   "answer": "Assaultron",
+   "tier": 4
+  },
+  {
+   "answer": "Nick Valentine",
+   "tier": 4
+  },
+  {
+   "answer": "2B",
+   "tier": 4,
+   "aliases": [
+    "YoRHa 2B"
+   ]
+  },
+  {
+   "answer": "9S",
+   "tier": 4
+  },
+  {
+   "answer": "Rodney Copperbottom",
+   "tier": 4
+  },
+  {
+   "answer": "Fender",
+   "tier": 4
+  },
+  {
+   "answer": "Bigweld",
+   "tier": 4
+  },
+  {
+   "answer": "Dum-E",
+   "tier": 4
+  },
+  {
+   "answer": "JARVIS",
+   "tier": 4
+  },
+  {
+   "answer": "FRIDAY",
+   "tier": 4
+  },
+  {
+   "answer": "Iron Legion",
+   "tier": 4
+  },
+  {
+   "answer": "Jaeger",
+   "tier": 4,
+   "aliases": [
+    "Gipsy Danger"
+   ]
+  },
+  {
+   "answer": "Striker Eureka",
+   "tier": 4
+  },
+  {
+   "answer": "Cherno Alpha",
+   "tier": 4
+  },
+  {
+   "answer": "Sergeant Bash",
+   "tier": 4
+  },
+  {
+   "answer": "Refbot",
+   "tier": 4
+  },
+  {
+   "answer": "Paro",
+   "tier": 4
+  },
+  {
+   "answer": "Furby",
+   "tier": 4
+  },
+  {
+   "answer": "Robosapien",
+   "tier": 4
+  },
+  {
+   "answer": "Big Trak",
+   "tier": 4
+  },
+  {
+   "answer": "Omnibot",
+   "tier": 4
+  },
+  {
+   "answer": "Da Vinci surgical robot",
+   "tier": 4,
+   "aliases": [
+    "Da Vinci"
+   ]
+  },
+  {
+   "answer": "Grey Walter's tortoise",
+   "tier": 4,
+   "aliases": [
+    "Elsie"
+   ]
+  },
+  {
+   "answer": "Karakuri",
+   "tier": 4
+  },
+  {
+   "answer": "Maillardet's automaton",
+   "tier": 4
+  },
+  {
+   "answer": "Coppelia",
+   "tier": 4
+  },
+  {
+   "answer": "Olimpia",
+   "tier": 4
+  },
+  {
+   "answer": "The Steam Man of the Prairies",
+   "tier": 4
+  },
+  {
+   "answer": "Adam Link",
+   "tier": 4
+  },
+  {
+   "answer": "R. Daneel Olivaw",
+   "tier": 4,
+   "aliases": [
+    "Daneel Olivaw"
+   ]
+  },
+  {
+   "answer": "R. Giskard",
+   "tier": 4
+  },
+  {
+   "answer": "Andrew Martin",
+   "tier": 4,
+   "aliases": [
+    "Bicentennial Man"
+   ]
+  },
+  {
+   "answer": "Speedy",
+   "tier": 4
+  },
+  {
+   "answer": "Cutie",
+   "tier": 4,
+   "aliases": [
+    "QT-1"
+   ]
+  },
+  {
+   "answer": "Klara",
+   "tier": 4
+  },
+  {
+   "answer": "Murderbot",
+   "tier": 4
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Robots",
+   "aliases": [
+    "Android",
+    "Droid",
+    "Droids",
+    "Cyborg robot",
+    "AI",
+    "Machine",
+    "Computer",
+    "Bot",
+    "Chatbot",
+    "Siri",
+    "Alexa",
+    "ChatGPT",
+    "Clippy"
+   ],
+   "reason": "Which one? The deep wants a robot with a name."
+  }
+ ],
+ "section": "Culture"
+}

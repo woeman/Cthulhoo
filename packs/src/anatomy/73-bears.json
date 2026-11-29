@@ -1,0 +1,892 @@
+{
+ "id": "anatomy-bears",
+ "text": "Name a bear, real or fictional.",
+ "category": "nature",
+ "flavor": "Claws, honey and a long winter sleep. The deep has its own long sleep, and wakes much later.",
+ "rules": "Any species of bear, or any famous bear from stories, film, TV or real life, by name.",
+ "answers": [
+  {
+   "answer": "Polar bear",
+   "aliases": [
+    "Polar bears",
+    "Ice bear",
+    "Nanuk",
+    "Nanook",
+    "Sea bear",
+    "Ursus maritimus",
+    "We Bare Bears"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Grizzly bear",
+   "aliases": [
+    "Grizzly",
+    "Grizzlies",
+    "Grizzley",
+    "Silvertip",
+    "North American brown bear"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Brown bear",
+   "aliases": [
+    "Brown bears",
+    "Kodiak bear",
+    "Kodiak",
+    "Alaskan brown bear",
+    "European brown bear",
+    "Ursus arctos"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Panda",
+   "aliases": [
+    "Giant panda",
+    "Panda bear"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Black bear",
+   "aliases": [
+    "American black bear",
+    "Black bears",
+    "Cinnamon bear",
+    "Glacier bear",
+    "Blue bear",
+    "Florida black bear",
+    "Louisiana black bear"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Winnie the Pooh",
+   "aliases": [
+    "Pooh",
+    "Pooh Bear",
+    "Winnie",
+    "Edward Bear"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Paddington",
+   "aliases": [
+    "Paddington Bear",
+    "Paddington Brown"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Teddy bear",
+   "aliases": [
+    "Teddy",
+    "Teddy bears",
+    "Teddies",
+    "Teddy Ruxpin"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sun bear",
+   "aliases": [
+    "Malayan sun bear",
+    "Dog bear"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sloth bear",
+   "tier": 2
+  },
+  {
+   "answer": "Spectacled bear",
+   "aliases": [
+    "Andean bear"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Asian black bear",
+   "aliases": [
+    "Moon bear",
+    "Himalayan black bear",
+    "Tibetan black bear",
+    "Formosan black bear",
+    "Japanese black bear"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Red panda",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Not a bear at all, despite the name. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Koala",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A marsupial, not a bear, whatever the tourists say. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Koala bear",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A marsupial, not a bear, whatever the tourists say. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Baloo",
+   "tier": 2
+  },
+  {
+   "answer": "Yogi Bear",
+   "aliases": [
+    "Yogi",
+    "Yogi the bear"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boo-Boo",
+   "tier": 2
+  },
+  {
+   "answer": "Fozzie Bear",
+   "aliases": [
+    "Fozzie",
+    "Fozzy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rupert Bear",
+   "aliases": [
+    "Rupert"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Smokey Bear",
+   "aliases": [
+    "Smokey the Bear",
+    "Smokey",
+    "Smokie the Bear"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Care Bears",
+   "tier": 2
+  },
+  {
+   "answer": "Tenderheart Bear",
+   "tier": 2
+  },
+  {
+   "answer": "Grumpy Bear",
+   "tier": 2
+  },
+  {
+   "answer": "Funshine Bear",
+   "tier": 2
+  },
+  {
+   "answer": "Bungle",
+   "tier": 2
+  },
+  {
+   "answer": "Big Ted",
+   "tier": 2
+  },
+  {
+   "answer": "Little Ted",
+   "tier": 2
+  },
+  {
+   "answer": "Humphrey B. Bear",
+   "tier": 2,
+   "aliases": [
+    "Humphrey"
+   ]
+  },
+  {
+   "answer": "Lotso",
+   "aliases": [
+    "Lots-o'-Huggin' Bear"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ted",
+   "tier": 2
+  },
+  {
+   "answer": "Kung Fu Panda",
+   "aliases": [
+    "Po"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bear Grylls",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A man named Bear, not a bear. The deep accepts the joke."
+    }
+   ]
+  },
+  {
+   "answer": "Short-faced bear",
+   "tier": 2
+  },
+  {
+   "answer": "Atlas bear",
+   "tier": 2
+  },
+  {
+   "answer": "Syrian brown bear",
+   "tier": 2
+  },
+  {
+   "answer": "Gobi bear",
+   "tier": 2
+  },
+  {
+   "answer": "Marsican bear",
+   "tier": 2
+  },
+  {
+   "answer": "Eurasian brown bear",
+   "tier": 2
+  },
+  {
+   "answer": "Spirit bear",
+   "aliases": [
+    "Kermode bear"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brother Bear",
+   "tier": 2
+  },
+  {
+   "answer": "Kenai",
+   "tier": 2
+  },
+  {
+   "answer": "Koda",
+   "tier": 2
+  },
+  {
+   "answer": "Goldilocks and the Three Bears",
+   "tier": 2,
+   "aliases": [
+    "Three Bears"
+   ]
+  },
+  {
+   "answer": "Papa Bear",
+   "tier": 2
+  },
+  {
+   "answer": "Mama Bear",
+   "tier": 2
+  },
+  {
+   "answer": "Baby Bear",
+   "tier": 2
+  },
+  {
+   "answer": "Iorek Byrnison",
+   "aliases": [
+    "Iorek"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sooty",
+   "tier": 3
+  },
+  {
+   "answer": "Masha and the Bear",
+   "tier": 3
+  },
+  {
+   "answer": "Ewok",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Bear-like, at least. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Freddy Fazbear",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An animatronic bear from Five Nights at Freddy's. The deep sleeps with one eye open."
+    }
+   ]
+  },
+  {
+   "answer": "Pudsey",
+   "aliases": [
+    "Pudsey Bear",
+    "Children in Need bear"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gummy bears",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A lolly, not a bear. The deep has a sweet tooth."
+    }
+   ]
+  },
+  {
+   "answer": "Gummi bears",
+   "tier": 3,
+   "aliases": [
+    "Adventures of the Gummi Bears",
+    "Gruffi"
+   ],
+   "lenient": [
+    {
+     "line": "A lolly, not a bear. The deep has a sweet tooth."
+    }
+   ]
+  },
+  {
+   "answer": "Ursa Major",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The bear in the stars. The deep looks up at it too."
+    }
+   ]
+  },
+  {
+   "answer": "Great Bear",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The bear in the stars. The deep looks up at it too."
+    }
+   ]
+  },
+  {
+   "answer": "Ursa Minor",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The bear in the stars. The deep looks up at it too."
+    }
+   ]
+  },
+  {
+   "answer": "Little Bear",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The bear in the stars. The deep looks up at it too."
+    }
+   ]
+  },
+  {
+   "answer": "Gentle Ben",
+   "tier": 3
+  },
+  {
+   "answer": "Corduroy",
+   "tier": 3
+  },
+  {
+   "answer": "Barney Bear",
+   "tier": 3
+  },
+  {
+   "answer": "Grizzly 399",
+   "tier": 3
+  },
+  {
+   "answer": "Knut",
+   "tier": 3
+  },
+  {
+   "answer": "Wojtek",
+   "aliases": [
+    "Wojtek the bear"
+   ],
+   "tier": 6,
+   "lore": "A Syrian brown bear adopted by Polish soldiers in World War II. Enlisted as a private, he carried shells at the Battle of Monte Cassino."
+  },
+  {
+   "answer": "Bear in the Big Blue House",
+   "tier": 3
+  },
+  {
+   "answer": "Grizzy",
+   "tier": 3,
+   "aliases": [
+    "Grizzy and the Lemmings"
+   ]
+  },
+  {
+   "answer": "Bernard Bear",
+   "tier": 3
+  },
+  {
+   "answer": "Little Brown Bear",
+   "tier": 3
+  },
+  {
+   "answer": "Hamm's bear",
+   "tier": 3
+  },
+  {
+   "answer": "Huggy Bear",
+   "tier": 3
+  },
+  {
+   "answer": "Kumamon",
+   "tier": 3
+  },
+  {
+   "answer": "Rilakkuma",
+   "tier": 3,
+   "aliases": [
+    "Korilakkuma"
+   ]
+  },
+  {
+   "answer": "Monokuma",
+   "tier": 3
+  },
+  {
+   "answer": "Kumajirou",
+   "tier": 3,
+   "aliases": [
+    "Kumajiro"
+   ]
+  },
+  {
+   "answer": "Grizz",
+   "tier": 3
+  },
+  {
+   "answer": "Mor'du",
+   "tier": 3
+  },
+  {
+   "answer": "Misha",
+   "tier": 3,
+   "aliases": [
+    "Misha the Bear",
+    "Moscow Olympic bear"
+   ]
+  },
+  {
+   "answer": "Barnaby Bear",
+   "tier": 3
+  },
+  {
+   "answer": "Tai Lung",
+   "tier": 3
+  },
+  {
+   "answer": "Master Shifu",
+   "tier": 3
+  },
+  {
+   "answer": "Li Shan",
+   "tier": 3
+  },
+  {
+   "answer": "Mei Mei",
+   "tier": 3
+  },
+  {
+   "answer": "Little John the bear",
+   "tier": 3
+  },
+  {
+   "answer": "Fred Bear",
+   "tier": 3
+  },
+  {
+   "answer": "Golden Freddy",
+   "tier": 3
+  },
+  {
+   "answer": "Berenstain Bears",
+   "tier": 3,
+   "aliases": [
+    "Berenstein Bears",
+    "Berenstain Bear",
+    "Sister Bear"
+   ]
+  },
+  {
+   "answer": "Cheer Bear",
+   "tier": 3
+  },
+  {
+   "answer": "Share Bear",
+   "tier": 3
+  },
+  {
+   "answer": "Bedtime Bear",
+   "tier": 3
+  },
+  {
+   "answer": "Birthday Bear",
+   "tier": 3
+  },
+  {
+   "answer": "Friend Bear",
+   "tier": 3
+  },
+  {
+   "answer": "Good Luck Bear",
+   "tier": 3
+  },
+  {
+   "answer": "Love-a-Lot Bear",
+   "tier": 3
+  },
+  {
+   "answer": "Wish Bear",
+   "tier": 3
+  },
+  {
+   "answer": "Champ Bear",
+   "tier": 3
+  },
+  {
+   "answer": "Harmony Bear",
+   "tier": 3
+  },
+  {
+   "answer": "Mr Bean's teddy",
+   "tier": 3,
+   "aliases": [
+    "Teddy from Mr Bean"
+   ]
+  },
+  {
+   "answer": "Fuzzy Wuzzy",
+   "tier": 3
+  },
+  {
+   "answer": "Aloysius",
+   "tier": 3
+  },
+  {
+   "answer": "Cindy Bear",
+   "tier": 3
+  },
+  {
+   "answer": "Hair Bear",
+   "tier": 3,
+   "aliases": [
+    "Hair Bear Bunch"
+   ]
+  },
+  {
+   "answer": "SuperTed",
+   "tier": 3
+  },
+  {
+   "answer": "Teddy Edward",
+   "tier": 3
+  },
+  {
+   "answer": "Old Bear",
+   "tier": 3
+  },
+  {
+   "answer": "Jeremy Bear",
+   "tier": 3
+  },
+  {
+   "answer": "Cocaine Bear",
+   "tier": 3
+  },
+  {
+   "answer": "Grizzly Adams",
+   "tier": 3
+  },
+  {
+   "answer": "Bart the Bear",
+   "tier": 3
+  },
+  {
+   "answer": "Brutus the bear",
+   "tier": 3
+  },
+  {
+   "answer": "Old Ephraim",
+   "tier": 3
+  },
+  {
+   "answer": "Old Mose",
+   "tier": 3
+  },
+  {
+   "answer": "Winnipeg",
+   "tier": 3,
+   "aliases": [
+    "Winnie the black bear"
+   ]
+  },
+  {
+   "answer": "Bruno the bear",
+   "tier": 3,
+   "aliases": [
+    "JJ1",
+    "Problem bear Bruno"
+   ]
+  },
+  {
+   "answer": "Bear 47",
+   "tier": 3
+  },
+  {
+   "answer": "Otis the bear",
+   "tier": 3,
+   "aliases": [
+    "Fat Bear Week"
+   ]
+  },
+  {
+   "answer": "Hank the Tank",
+   "tier": 3
+  },
+  {
+   "answer": "Coca-Cola polar bear",
+   "tier": 3,
+   "aliases": [
+    "Coca-Cola polar bears",
+    "Coke polar bear"
+   ]
+  },
+  {
+   "answer": "Snuggle bear",
+   "tier": 3
+  },
+  {
+   "answer": "Haribo Goldbear",
+   "tier": 3,
+   "aliases": [
+    "Goldbears"
+   ]
+  },
+  {
+   "answer": "Bundaberg bear",
+   "tier": 3,
+   "aliases": [
+    "Bundy bear"
+   ]
+  },
+  {
+   "answer": "Knut the polar bear",
+   "tier": 3
+  },
+  {
+   "answer": "Steiff bear",
+   "tier": 3,
+   "aliases": [
+    "Steiff"
+   ]
+  },
+  {
+   "answer": "Build-A-Bear",
+   "tier": 3
+  },
+  {
+   "answer": "Cave bear",
+   "tier": 3,
+   "aliases": [
+    "Ursus spelaeus"
+   ]
+  },
+  {
+   "answer": "Giant short-faced bear",
+   "tier": 3,
+   "aliases": [
+    "Arctodus"
+   ]
+  },
+  {
+   "answer": "Florida spectacled bear",
+   "tier": 3
+  },
+  {
+   "answer": "Etruscan bear",
+   "tier": 3
+  },
+  {
+   "answer": "Mexican grizzly",
+   "tier": 3,
+   "aliases": [
+    "Mexican grizzly bear"
+   ]
+  },
+  {
+   "answer": "California grizzly",
+   "tier": 3,
+   "aliases": [
+    "California golden bear"
+   ]
+  },
+  {
+   "answer": "Kamchatka brown bear",
+   "tier": 3
+  },
+  {
+   "answer": "Ussuri brown bear",
+   "tier": 3
+  },
+  {
+   "answer": "Himalayan brown bear",
+   "tier": 3,
+   "aliases": [
+    "Himalayan red bear"
+   ]
+  },
+  {
+   "answer": "Tibetan blue bear",
+   "tier": 3
+  },
+  {
+   "answer": "Cantabrian brown bear",
+   "tier": 3
+  },
+  {
+   "answer": "Pizzly",
+   "tier": 3,
+   "aliases": [
+    "Grolar bear",
+    "Pizzly bear",
+    "Grolar"
+   ]
+  },
+  {
+   "answer": "Qinling panda",
+   "tier": 3,
+   "aliases": [
+    "Brown panda"
+   ]
+  },
+  {
+   "answer": "Agriotherium",
+   "tier": 3
+  },
+  {
+   "answer": "Arctotherium",
+   "tier": 3
+  },
+  {
+   "answer": "Chicago Bears",
+   "tier": 3,
+   "aliases": [
+    "Da Bears"
+   ],
+   "lenient": [
+    {
+     "line": "A team named after the bear. The deep counts the mascot."
+    }
+   ]
+  },
+  {
+   "answer": "Memphis Grizzlies",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A team named after the bear. The deep counts the mascot."
+    }
+   ]
+  },
+  {
+   "answer": "Boston Bruins",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A team named after the bear. The deep counts the mascot."
+    }
+   ]
+  },
+  {
+   "answer": "North Sydney Bears",
+   "tier": 3,
+   "aliases": [
+    "Norths Bears"
+   ],
+   "lenient": [
+    {
+     "line": "A team named after the bear. The deep counts the mascot."
+    }
+   ]
+  },
+  {
+   "answer": "Baylor Bears",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A team named after the bear. The deep counts the mascot."
+    }
+   ]
+  },
+  {
+   "answer": "Cal Golden Bears",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A team named after the bear. The deep counts the mascot."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Bear",
+   "aliases": [
+    "Bears",
+    "Cub",
+    "Cubs",
+    "Honey",
+    "Hibernation"
+   ],
+   "reason": "Which bear? The deep wants a name or kind."
+  },
+  {
+   "answer": "Wolverine",
+   "aliases": [
+    "Racoon",
+    "Raccoon",
+    "Wombat",
+    "Badger"
+   ],
+   "reason": "Bear-ish, but not a bear."
+  }
+ ],
+ "section": "Starters"
+}

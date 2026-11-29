@@ -1,0 +1,736 @@
+{
+ "id": "geography-south-american-animals",
+ "text": "Name an animal that lives in South America.",
+ "category": "nature",
+ "flavor": "The Amazon, the Andes and the long Patagonian wind. Down the great river, the water turns black and deep.",
+ "rules": "Any animal native to South America and living there in the wild, by its everyday name.",
+ "answers": [
+  {
+   "answer": "Jaguar",
+   "aliases": [
+    "Jaguars"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Llama",
+   "aliases": [
+    "Llamas",
+    "Lama"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sloth",
+   "aliases": [
+    "Sloths",
+    "Three-toed sloth",
+    "Two-toed sloth"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Toucan",
+   "aliases": [
+    "Toucans"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Piranha",
+   "aliases": [
+    "Piranhas"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Anaconda",
+   "aliases": [
+    "Green anaconda",
+    "Anacondas"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Alpaca",
+   "aliases": [
+    "Alpacas"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Capybara",
+   "aliases": [
+    "Capybaras"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Macaw",
+   "aliases": [
+    "Scarlet macaw",
+    "Macaws",
+    "Blue-and-gold macaw",
+    "Hyacinth macaw"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Monkey",
+   "aliases": [
+    "Monkeys"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Spider monkey",
+   "tier": 2
+  },
+  {
+   "answer": "Howler monkey",
+   "aliases": [
+    "Howler"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Capuchin",
+   "aliases": [
+    "Capuchin monkey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Squirrel monkey",
+   "tier": 2
+  },
+  {
+   "answer": "Marmoset",
+   "aliases": [
+    "Pygmy marmoset"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tamarin",
+   "aliases": [
+    "Golden lion tamarin",
+    "Emperor tamarin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Armadillo",
+   "aliases": [
+    "Giant armadillo",
+    "Armadillos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Anteater",
+   "aliases": [
+    "Giant anteater",
+    "Tamandua"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tapir",
+   "aliases": [
+    "South American tapir",
+    "Brazilian tapir"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Condor",
+   "aliases": [
+    "Andean condor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Penguin",
+   "aliases": [
+    "Magellanic penguin",
+    "Humboldt penguin",
+    "Galápagos penguin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Galápagos tortoise",
+   "aliases": [
+    "Giant tortoise"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marine iguana",
+   "aliases": [
+    "Iguana",
+    "Green iguana"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Caiman",
+   "aliases": [
+    "Black caiman",
+    "Spectacled caiman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Electric eel",
+   "tier": 2
+  },
+  {
+   "answer": "Poison dart frog",
+   "aliases": [
+    "Poison frog",
+    "Dart frog",
+    "Golden poison frog"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vicuña",
+   "tier": 2
+  },
+  {
+   "answer": "Guanaco",
+   "tier": 2
+  },
+  {
+   "answer": "Chinchilla",
+   "tier": 2
+  },
+  {
+   "answer": "Guinea pig",
+   "aliases": [
+    "Cavy",
+    "Cuy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pink river dolphin",
+   "aliases": [
+    "Amazon river dolphin",
+    "River dolphin",
+    "Boto"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Giant otter",
+   "aliases": [
+    "Giant river otter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ocelot",
+   "tier": 2
+  },
+  {
+   "answer": "Puma",
+   "aliases": [
+    "Cougar",
+    "Mountain lion"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rhea",
+   "aliases": [
+    "Greater rhea",
+    "Darwin's rhea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flamingo",
+   "aliases": [
+    "Andean flamingo",
+    "Chilean flamingo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hummingbird",
+   "aliases": [
+    "Hummingbirds"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blue-footed booby",
+   "aliases": [
+    "Booby"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sea lion",
+   "aliases": [
+    "South American sea lion",
+    "Galápagos sea lion"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boa constrictor",
+   "aliases": [
+    "Boa",
+    "Emerald tree boa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tarantula",
+   "aliases": [
+    "Goliath birdeater"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blue morpho",
+   "aliases": [
+    "Morpho butterfly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spectacled bear",
+   "aliases": [
+    "Andean bear"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Maned wolf",
+   "tier": 3
+  },
+  {
+   "answer": "Bush dog",
+   "tier": 3
+  },
+  {
+   "answer": "Coati",
+   "aliases": [
+    "Coatimundi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kinkajou",
+   "tier": 3
+  },
+  {
+   "answer": "Olingo",
+   "aliases": [
+    "Olinguito"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Peccary",
+   "aliases": [
+    "White-lipped peccary"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Agouti",
+   "tier": 3
+  },
+  {
+   "answer": "Paca",
+   "tier": 3
+  },
+  {
+   "answer": "Mara",
+   "aliases": [
+    "Patagonian mara"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Viscacha",
+   "tier": 3
+  },
+  {
+   "answer": "Degu",
+   "tier": 3
+  },
+  {
+   "answer": "Tuco-tuco",
+   "tier": 3
+  },
+  {
+   "answer": "Margay",
+   "tier": 3
+  },
+  {
+   "answer": "Oncilla",
+   "tier": 3
+  },
+  {
+   "answer": "Jaguarundi",
+   "tier": 3
+  },
+  {
+   "answer": "Geoffroy's cat",
+   "tier": 3
+  },
+  {
+   "answer": "Andean mountain cat",
+   "tier": 3
+  },
+  {
+   "answer": "Culpeo",
+   "aliases": [
+    "Andean fox"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pampas deer",
+   "tier": 3
+  },
+  {
+   "answer": "Marsh deer",
+   "tier": 3
+  },
+  {
+   "answer": "Huemul",
+   "aliases": [
+    "South Andean deer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pudu",
+   "tier": 3
+  },
+  {
+   "answer": "Saki",
+   "aliases": [
+    "Saki monkey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Uakari",
+   "aliases": [
+    "Bald uakari"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Titi monkey",
+   "tier": 3
+  },
+  {
+   "answer": "Night monkey",
+   "aliases": [
+    "Owl monkey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Woolly monkey",
+   "tier": 3
+  },
+  {
+   "answer": "Muriqui",
+   "tier": 3
+  },
+  {
+   "answer": "Opossum",
+   "aliases": [
+    "Common opossum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Harpy eagle",
+   "tier": 3
+  },
+  {
+   "answer": "Hoatzin",
+   "aliases": [
+    "Stinkbird"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cock-of-the-rock",
+   "tier": 3
+  },
+  {
+   "answer": "Oilbird",
+   "tier": 3
+  },
+  {
+   "answer": "Potoo",
+   "tier": 3
+  },
+  {
+   "answer": "Quetzal",
+   "tier": 3
+  },
+  {
+   "answer": "Darwin's finches",
+   "aliases": [
+    "Darwin's finch"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Flightless cormorant",
+   "tier": 3
+  },
+  {
+   "answer": "Waved albatross",
+   "tier": 3
+  },
+  {
+   "answer": "Frigatebird",
+   "tier": 3
+  },
+  {
+   "answer": "Swallow-tailed gull",
+   "tier": 3
+  },
+  {
+   "answer": "Inca tern",
+   "tier": 3
+  },
+  {
+   "answer": "Steamer duck",
+   "tier": 3
+  },
+  {
+   "answer": "Torrent duck",
+   "tier": 3
+  },
+  {
+   "answer": "Sword-billed hummingbird",
+   "tier": 3
+  },
+  {
+   "answer": "Seriema",
+   "tier": 3
+  },
+  {
+   "answer": "Screamer",
+   "aliases": [
+    "Southern screamer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jabiru",
+   "tier": 3
+  },
+  {
+   "answer": "Scarlet ibis",
+   "tier": 3
+  },
+  {
+   "answer": "Golden conure",
+   "tier": 3
+  },
+  {
+   "answer": "Spix's macaw",
+   "tier": 3
+  },
+  {
+   "answer": "Land iguana",
+   "aliases": [
+    "Galápagos land iguana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lava lizard",
+   "tier": 4
+  },
+  {
+   "answer": "Matamata",
+   "tier": 4
+  },
+  {
+   "answer": "Arrau turtle",
+   "tier": 4
+  },
+  {
+   "answer": "Yellow-footed tortoise",
+   "tier": 4
+  },
+  {
+   "answer": "Bushmaster",
+   "tier": 4
+  },
+  {
+   "answer": "Fer-de-lance",
+   "tier": 4
+  },
+  {
+   "answer": "Golden lancehead",
+   "tier": 4
+  },
+  {
+   "answer": "Arapaima",
+   "aliases": [
+    "Pirarucu"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Arowana",
+   "tier": 4
+  },
+  {
+   "answer": "Candiru",
+   "tier": 4
+  },
+  {
+   "answer": "Pacu",
+   "tier": 4
+  },
+  {
+   "answer": "Tambaqui",
+   "tier": 4
+  },
+  {
+   "answer": "Discus",
+   "tier": 4
+  },
+  {
+   "answer": "Neon tetra",
+   "aliases": [
+    "Tetra"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Glass frog",
+   "tier": 4
+  },
+  {
+   "answer": "Titicaca water frog",
+   "tier": 4
+  },
+  {
+   "answer": "Surinam toad",
+   "tier": 4
+  },
+  {
+   "answer": "Cane toad",
+   "tier": 4
+  },
+  {
+   "answer": "Leafcutter ant",
+   "tier": 4
+  },
+  {
+   "answer": "Bullet ant",
+   "tier": 4
+  },
+  {
+   "answer": "Army ant",
+   "tier": 4
+  },
+  {
+   "answer": "Glasswing butterfly",
+   "tier": 4
+  },
+  {
+   "answer": "Owl butterfly",
+   "tier": 4
+  },
+  {
+   "answer": "Lantern bug",
+   "aliases": [
+    "Peanut-head bug"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pink fairy armadillo",
+   "tier": 4
+  },
+  {
+   "answer": "Three-banded armadillo",
+   "tier": 4
+  },
+  {
+   "answer": "Silky anteater",
+   "tier": 4
+  },
+  {
+   "answer": "Amazonian manatee",
+   "tier": 4
+  },
+  {
+   "answer": "Patagonian toothfish",
+   "tier": 4
+  },
+  {
+   "answer": "Southern right whale",
+   "tier": 4
+  },
+  {
+   "answer": "Elephant seal",
+   "aliases": [
+    "Southern elephant seal"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fur seal",
+   "aliases": [
+    "Galápagos fur seal"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hairy armadillo",
+   "tier": 4
+  },
+  {
+   "answer": "Monito del monte",
+   "tier": 6,
+   "lore": "A tiny marsupial of the Chilean forests, more closely related to Australian marsupials than to the opossums of the Americas."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Animal",
+   "aliases": [
+    "Wildlife",
+    "Rainforest animal"
+   ],
+   "reason": "Which South American animal? The deep wants a name."
+  },
+  {
+   "answer": "Lion",
+   "aliases": [
+    "Tiger",
+    "Elephant",
+    "Giraffe",
+    "Kangaroo",
+    "Koala",
+    "Panda",
+    "Zebra"
+   ],
+   "reason": "That one does not live wild in South America. Which animal?"
+  }
+ ],
+ "section": "World"
+}

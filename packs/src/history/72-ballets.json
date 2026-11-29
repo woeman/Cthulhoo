@@ -1,0 +1,634 @@
+{
+ "id": "history-ballets",
+ "text": "Name a ballet.",
+ "category": "culture",
+ "flavor": "Pointe shoes, a swan on a dark lake, a curse broken at dawn. Down here the dancers never tire.",
+ "rules": "Any ballet, classical or modern, by its title. Ballet scores count too.",
+ "answers": [
+  {
+   "answer": "Swan Lake",
+   "aliases": [
+    "Swan Lake ballet"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Nutcracker",
+   "aliases": [
+    "The Nutcracker Suite"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sleeping Beauty",
+   "aliases": [
+    "The Sleeping Princess"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Giselle",
+   "tier": 1
+  },
+  {
+   "answer": "Romeo and Juliet",
+   "tier": 1
+  },
+  {
+   "answer": "Cinderella",
+   "tier": 1
+  },
+  {
+   "answer": "Don Quixote",
+   "tier": 2
+  },
+  {
+   "answer": "Coppélia",
+   "tier": 2
+  },
+  {
+   "answer": "La Bayadère",
+   "tier": 2
+  },
+  {
+   "answer": "The Firebird",
+   "tier": 2
+  },
+  {
+   "answer": "The Rite of Spring",
+   "aliases": [
+    "Le Sacre du printemps"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Petrushka",
+   "aliases": [
+    "Petrouchka"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "La Sylphide",
+   "tier": 2
+  },
+  {
+   "answer": "Les Sylphides",
+   "aliases": [
+    "Chopiniana"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Le Corsaire",
+   "tier": 2
+  },
+  {
+   "answer": "La Fille mal gardée",
+   "tier": 2
+  },
+  {
+   "answer": "Spartacus",
+   "tier": 2
+  },
+  {
+   "answer": "Raymonda",
+   "tier": 2
+  },
+  {
+   "answer": "Paquita",
+   "tier": 2
+  },
+  {
+   "answer": "Manon",
+   "tier": 2
+  },
+  {
+   "answer": "Onegin",
+   "tier": 2
+  },
+  {
+   "answer": "Mayerling",
+   "tier": 2
+  },
+  {
+   "answer": "Carmen",
+   "tier": 2
+  },
+  {
+   "answer": "Peter and the Wolf",
+   "tier": 2
+  },
+  {
+   "answer": "Alice's Adventures in Wonderland",
+   "aliases": [
+    "Alice in Wonderland"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Winter's Tale",
+   "tier": 2
+  },
+  {
+   "answer": "Anastasia",
+   "tier": 2
+  },
+  {
+   "answer": "Boléro",
+   "tier": 2
+  },
+  {
+   "answer": "Daphnis et Chloé",
+   "aliases": [
+    "Daphnis and Chloe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Afternoon of a Faun",
+   "aliases": [
+    "L'après-midi d'un faune",
+    "Prelude to the Afternoon of a Faun"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jewels",
+   "tier": 2
+  },
+  {
+   "answer": "Apollo",
+   "tier": 2
+  },
+  {
+   "answer": "Agon",
+   "tier": 2
+  },
+  {
+   "answer": "Serenade",
+   "tier": 2
+  },
+  {
+   "answer": "Symphony in C",
+   "tier": 2
+  },
+  {
+   "answer": "Theme and Variations",
+   "tier": 2
+  },
+  {
+   "answer": "A Midsummer Night's Dream",
+   "tier": 2
+  },
+  {
+   "answer": "The Dream",
+   "tier": 2
+  },
+  {
+   "answer": "Rodeo",
+   "tier": 2
+  },
+  {
+   "answer": "Appalachian Spring",
+   "tier": 2
+  },
+  {
+   "answer": "Billy the Kid",
+   "tier": 2
+  },
+  {
+   "answer": "Fancy Free",
+   "tier": 3
+  },
+  {
+   "answer": "The Red Shoes",
+   "tier": 3
+  },
+  {
+   "answer": "Spring Waters",
+   "tier": 4
+  },
+  {
+   "answer": "Les Noces",
+   "tier": 3
+  },
+  {
+   "answer": "Pulcinella",
+   "tier": 3
+  },
+  {
+   "answer": "Le Spectre de la Rose",
+   "aliases": [
+    "The Spectre of the Rose",
+    "Spectre de la Rose"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Schéhérazade",
+   "tier": 3
+  },
+  {
+   "answer": "Le Train Bleu",
+   "tier": 4
+  },
+  {
+   "answer": "Parade",
+   "tier": 3
+  },
+  {
+   "answer": "Les Biches",
+   "tier": 4
+  },
+  {
+   "answer": "The Prodigal Son",
+   "tier": 3
+  },
+  {
+   "answer": "The Green Table",
+   "tier": 3
+  },
+  {
+   "answer": "Pineapple Poll",
+   "tier": 4
+  },
+  {
+   "answer": "Façade",
+   "tier": 3
+  },
+  {
+   "answer": "Les Patineurs",
+   "tier": 4
+  },
+  {
+   "answer": "The Two Pigeons",
+   "tier": 3
+  },
+  {
+   "answer": "Enigma Variations",
+   "tier": 3
+  },
+  {
+   "answer": "Elite Syncopations",
+   "tier": 3
+  },
+  {
+   "answer": "Song of the Earth",
+   "aliases": [
+    "Das Lied von der Erde"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gloria",
+   "tier": 3
+  },
+  {
+   "answer": "Requiem",
+   "tier": 3
+  },
+  {
+   "answer": "Marguerite and Armand",
+   "tier": 3
+  },
+  {
+   "answer": "Ondine",
+   "tier": 3
+  },
+  {
+   "answer": "Sylvia",
+   "tier": 3
+  },
+  {
+   "answer": "Les Rendezvous",
+   "tier": 4
+  },
+  {
+   "answer": "Checkmate",
+   "tier": 4
+  },
+  {
+   "answer": "Job",
+   "tier": 4
+  },
+  {
+   "answer": "The Rake's Progress",
+   "tier": 3
+  },
+  {
+   "answer": "Le Jeune Homme et la Mort",
+   "tier": 4
+  },
+  {
+   "answer": "The Taming of the Shrew",
+   "tier": 3
+  },
+  {
+   "answer": "Lady of the Camellias",
+   "tier": 3
+  },
+  {
+   "answer": "Tales of Beatrix Potter",
+   "tier": 3
+  },
+  {
+   "answer": "Woolf Works",
+   "tier": 3
+  },
+  {
+   "answer": "Like Water for Chocolate",
+   "tier": 3
+  },
+  {
+   "answer": "Frankenstein",
+   "tier": 3
+  },
+  {
+   "answer": "Jane Eyre",
+   "tier": 3
+  },
+  {
+   "answer": "Dracula",
+   "tier": 3
+  },
+  {
+   "answer": "Hamlet",
+   "tier": 3
+  },
+  {
+   "answer": "Othello",
+   "tier": 3
+  },
+  {
+   "answer": "The Little Mermaid",
+   "tier": 3
+  },
+  {
+   "answer": "The Snow Maiden",
+   "tier": 3
+  },
+  {
+   "answer": "The Stone Flower",
+   "tier": 3
+  },
+  {
+   "answer": "The Golden Age",
+   "tier": 4
+  },
+  {
+   "answer": "The Bolt",
+   "tier": 4
+  },
+  {
+   "answer": "The Flames of Paris",
+   "tier": 3
+  },
+  {
+   "answer": "The Fountain of Bakhchisarai",
+   "tier": 4
+  },
+  {
+   "answer": "Laurencia",
+   "tier": 4
+  },
+  {
+   "answer": "Esmeralda",
+   "aliases": [
+    "La Esmeralda"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Le Papillon",
+   "tier": 4
+  },
+  {
+   "answer": "Napoli",
+   "tier": 3
+  },
+  {
+   "answer": "A Folk Tale",
+   "tier": 4
+  },
+  {
+   "answer": "The Pharaoh's Daughter",
+   "tier": 4
+  },
+  {
+   "answer": "The Talisman",
+   "tier": 4
+  },
+  {
+   "answer": "The Little Humpbacked Horse",
+   "tier": 4
+  },
+  {
+   "answer": "Harlequinade",
+   "tier": 4
+  },
+  {
+   "answer": "The Seasons",
+   "tier": 4
+  },
+  {
+   "answer": "Pas de Quatre",
+   "tier": 4
+  },
+  {
+   "answer": "Graduation Ball",
+   "tier": 4
+  },
+  {
+   "answer": "Gaîté Parisienne",
+   "tier": 4
+  },
+  {
+   "answer": "Le Beau Danube",
+   "tier": 4
+  },
+  {
+   "answer": "The Lady and the Fool",
+   "tier": 4
+  },
+  {
+   "answer": "Corroboree",
+   "tier": 4
+  },
+  {
+   "answer": "The Display",
+   "tier": 4
+  },
+  {
+   "answer": "Sun Music",
+   "tier": 4
+  },
+  {
+   "answer": "Rites",
+   "tier": 4
+  },
+  {
+   "answer": "Ochres",
+   "tier": 4
+  },
+  {
+   "answer": "Bennelong",
+   "tier": 3
+  },
+  {
+   "answer": "Mathinna",
+   "tier": 3
+  },
+  {
+   "answer": "The Merry Widow",
+   "tier": 3
+  },
+  {
+   "answer": "Don Juan",
+   "tier": 3
+  },
+  {
+   "answer": "Orpheus",
+   "tier": 3
+  },
+  {
+   "answer": "Les Mariés de la tour Eiffel",
+   "tier": 4
+  },
+  {
+   "answer": "Creation of the World",
+   "aliases": [
+    "La Création du monde"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jeux",
+   "tier": 4
+  },
+  {
+   "answer": "The Miraculous Mandarin",
+   "tier": 3
+  },
+  {
+   "answer": "The Wooden Prince",
+   "tier": 4
+  },
+  {
+   "answer": "Raymonda Variations",
+   "tier": 4
+  },
+  {
+   "answer": "In the Upper Room",
+   "tier": 3
+  },
+  {
+   "answer": "Push Comes to Shove",
+   "tier": 4
+  },
+  {
+   "answer": "Revelations",
+   "tier": 3
+  },
+  {
+   "answer": "Episodes",
+   "tier": 4
+  },
+  {
+   "answer": "Who Cares?",
+   "tier": 4
+  },
+  {
+   "answer": "Dances at a Gathering",
+   "tier": 3
+  },
+  {
+   "answer": "The Concert",
+   "tier": 3
+  },
+  {
+   "answer": "Glass Pieces",
+   "tier": 4
+  },
+  {
+   "answer": "In the Night",
+   "tier": 4
+  },
+  {
+   "answer": "Other Dances",
+   "tier": 4
+  },
+  {
+   "answer": "Chroma",
+   "tier": 4
+  },
+  {
+   "answer": "Infra",
+   "tier": 4
+  },
+  {
+   "answer": "Within the Golden Hour",
+   "tier": 4
+  },
+  {
+   "answer": "Artifact",
+   "tier": 4
+  },
+  {
+   "answer": "In the Middle, Somewhat Elevated",
+   "tier": 3
+  },
+  {
+   "answer": "Petite Mort",
+   "tier": 3
+  },
+  {
+   "answer": "Symphony of Psalms",
+   "tier": 4
+  },
+  {
+   "answer": "Bella Figura",
+   "tier": 3
+  },
+  {
+   "answer": "Ballet Comique de la Reine",
+   "tier": 6,
+   "lore": "Staged at the French court in 1581 for a royal wedding, it lasted over five hours and is often called the first ballet."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Ballet",
+   "aliases": [
+    "Dance",
+    "Tutu",
+    "Pointe",
+    "Pas de deux",
+    "Pirouette"
+   ],
+   "reason": "Which ballet? The deep wants a title."
+  },
+  {
+   "answer": "Billy Elliot",
+   "aliases": [
+    "West Side Story",
+    "Cats",
+    "Black Swan",
+    "Step Up"
+   ],
+   "reason": "A film or a musical, not a ballet."
+  },
+  {
+   "answer": "Tchaikovsky",
+   "aliases": [
+    "Stravinsky",
+    "Prokofiev",
+    "Nureyev",
+    "Margot Fonteyn",
+    "Anna Pavlova"
+   ],
+   "reason": "A composer or dancer. Which ballet?"
+  }
+ ],
+ "section": "World"
+}

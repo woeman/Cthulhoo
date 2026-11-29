@@ -1,0 +1,1409 @@
+{
+ "id": "economics-soft-drink-brands",
+ "text": "Name a soft drink brand.",
+ "category": "food",
+ "flavor": "Fizz, sugar and secret recipes. The deep has a whole layer of bottle caps on its floor.",
+ "rules": "Any brand of soft drink, soda or fizzy drink, from anywhere, by its name.",
+ "answers": [
+  {
+   "answer": "Coca-Cola",
+   "aliases": [
+    "Coke",
+    "Diet Coke",
+    "Coke Zero",
+    "Coke No Sugar",
+    "Coca Cola Zero",
+    "Coke Zero Sugar",
+    "Coca-Cola Zero Sugar",
+    "Coke Classic",
+    "Classic Coke",
+    "Cherry Coca-Cola"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pepsi",
+   "aliases": [
+    "Pepsi Max",
+    "Diet Pepsi",
+    "Pepsi Cola",
+    "Pepsi Max Zero",
+    "Pepsi Zero Sugar",
+    "Pepsi Max No Sugar"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sprite",
+   "aliases": [
+    "Sprite Zero",
+    "Sprite No Sugar"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fanta",
+   "aliases": [
+    "Fanta Orange",
+    "Fanta Grape",
+    "Fanta Lemon",
+    "Fanta Pineapple",
+    "Fanta Zero",
+    "Fanta Raspberry"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Solo",
+   "aliases": [
+    "Lemon Solo",
+    "Solo Original",
+    "Solo Zero",
+    "Solo Lemon"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lift",
+   "aliases": [
+    "Lift Lemon",
+    "Lift Plus"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Schweppes",
+   "aliases": [
+    "Schweppes lemonade",
+    "Schwepps",
+    "Schweppes Agrum",
+    "Schweppes tonic",
+    "Schweppes Indian Tonic",
+    "Schweppes Dry Ginger Ale",
+    "Schweppes Lemon Lime & Bitters"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kirks",
+   "aliases": [
+    "Kirks Pasito",
+    "Kirks Lemonade",
+    "Kirks Lemon Squash",
+    "Kirks Ginger Beer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bundaberg",
+   "aliases": [
+    "Bundaberg ginger beer",
+    "Bundy",
+    "Bundaberg Brewed Drinks",
+    "Bundaberg Lemon Lime & Bitters",
+    "Bundaberg Root Beer",
+    "Bundaberg Pink Grapefruit",
+    "Bundaberg Blood Orange",
+    "Bundaberg Guava",
+    "Bundaberg Passionfruit",
+    "Bundaberg Sarsaparilla"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dr Pepper",
+   "aliases": [
+    "Dr Pepper Zero",
+    "Dr. Pepper Cherry"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mountain Dew",
+   "aliases": [
+    "Mtn Dew",
+    "Mountain Dew Code Red",
+    "Code Red",
+    "Baja Blast",
+    "Mountain Dew Baja Blast",
+    "Mtn Dew Kickstart"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "7 Up",
+   "aliases": [
+    "Seven Up",
+    "Diet 7 Up"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Red Bull",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An energy drink, but fizzy enough for the deep."
+    }
+   ]
+  },
+  {
+   "answer": "Monster",
+   "aliases": [
+    "Monster Energy"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An energy drink, but the deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "V",
+   "aliases": [
+    "V Energy",
+    "V Sugarfree",
+    "V Blue",
+    "Green V"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An energy drink. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Sunkist",
+   "aliases": [
+    "Sunkist Orange",
+    "Sunkist Zero"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kirks Creaming Soda",
+   "aliases": [
+    "Creaming soda",
+    "Cream soda",
+    "Creamy soda"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Passiona",
+   "aliases": [
+    "Passiona Passionfruit",
+    "Schweppes Passiona"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Portello",
+   "aliases": [
+    "Kirks Portello",
+    "Schweppes Portello"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sarsaparilla",
+   "aliases": [
+    "Sars",
+    "Sarsparilla",
+    "Sasparilla",
+    "Sasparella",
+    "Bundaberg Sars"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tango",
+   "aliases": [
+    "Tango Orange",
+    "Apple Tango"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Irn-Bru",
+   "aliases": [
+    "Iron Brew",
+    "Irn Bru Xtra",
+    "Barr's"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vimto",
+   "aliases": [
+    "Vimto Remix"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lucozade",
+   "aliases": [
+    "Lucozade Energy",
+    "Lucozade Sport"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ribena",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "More cordial than fizz, mostly. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Tizer",
+   "tier": 2
+  },
+  {
+   "answer": "Dandelion and Burdock",
+   "tier": 2
+  },
+  {
+   "answer": "Canada Dry",
+   "aliases": [
+    "Canada Dry Ginger Ale",
+    "Canada Dry Dry Ginger Ale"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "A&W",
+   "aliases": [
+    "A&W Root Beer",
+    "Root beer",
+    "A&W Cream Soda"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Barq's",
+   "tier": 2
+  },
+  {
+   "answer": "Mug Root Beer",
+   "aliases": [
+    "Mug"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crush",
+   "aliases": [
+    "Orange Crush"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fresca",
+   "tier": 2
+  },
+  {
+   "answer": "Sierra Mist",
+   "aliases": [
+    "Starry",
+    "Mist Twst"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Squirt",
+   "tier": 3
+  },
+  {
+   "answer": "Jarritos",
+   "tier": 3
+  },
+  {
+   "answer": "Inca Kola",
+   "aliases": [
+    "Inka Cola"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Guaraná Antarctica",
+   "aliases": [
+    "Guarana",
+    "Antarctica"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kinnie",
+   "tier": 3
+  },
+  {
+   "answer": "Almdudler",
+   "tier": 3
+  },
+  {
+   "answer": "Fritz-Kola",
+   "tier": 3
+  },
+  {
+   "answer": "Afri-Cola",
+   "aliases": [
+    "Club-Mate",
+    "Mate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ramune",
+   "aliases": [
+    "Ramune soda",
+    "Marble soda"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Calpis",
+   "aliases": [
+    "Calpico",
+    "Calpis Soda"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pocari Sweat",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A sports drink rather than a soda, but the deep is thirsty."
+    }
+   ]
+  },
+  {
+   "answer": "Yakult",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not fizzy at all, but the deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Thums Up",
+   "aliases": [
+    "Thumbs Up"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Limca",
+   "tier": 3
+  },
+  {
+   "answer": "Mirinda",
+   "tier": 3
+  },
+  {
+   "answer": "Orangina",
+   "tier": 3
+  },
+  {
+   "answer": "San Pellegrino",
+   "aliases": [
+    "Aranciata",
+    "S.Pellegrino",
+    "San Pellegrino Limonata",
+    "San Pellegrino Aranciata",
+    "Sanpellegrino Blood Orange",
+    "Aranciata Rossa",
+    "Limonata"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tab",
+   "tier": 3
+  },
+  {
+   "answer": "Kia-Ora",
+   "tier": 3
+  },
+  {
+   "answer": "L&P",
+   "aliases": [
+    "Lemon & Paeroa",
+    "World famous in New Zealand"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Big Red",
+   "tier": 3
+  },
+  {
+   "answer": "Faygo",
+   "tier": 3
+  },
+  {
+   "answer": "Cheerwine",
+   "tier": 3
+  },
+  {
+   "answer": "Vernors",
+   "tier": 3
+  },
+  {
+   "answer": "Moxie",
+   "tier": 3
+  },
+  {
+   "answer": "RC Cola",
+   "aliases": [
+    "Royal Crown Cola",
+    "Royal Crown"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jolt Cola",
+   "aliases": [
+    "Jolt"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shasta",
+   "tier": 3
+  },
+  {
+   "answer": "Sunny D",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A juice drink rather than a soda. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Capri-Sun",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A juice pouch, not fizzy. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Gatorade",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A sports drink. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Powerade",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A sports drink. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Mother",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An energy drink. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Lipton Ice Tea",
+   "tier": 3,
+   "aliases": [
+    "Lipton"
+   ],
+   "lenient": [
+    {
+     "line": "An iced tea, not a soda. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Nestea",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An iced tea, not a soda. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Fuze Tea",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An iced tea, not a soda. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Vanilla Coke",
+   "tier": 3,
+   "aliases": [
+    "Coca-Cola Vanilla"
+   ]
+  },
+  {
+   "answer": "Cherry Coke",
+   "tier": 3
+  },
+  {
+   "answer": "Coca-Cola Blak",
+   "aliases": [
+    "Coke Blak"
+   ],
+   "tier": 6,
+   "lore": "A coffee-flavoured Coca-Cola sold from 2006 to 2008. It sold so badly it vanished within two years."
+  },
+  {
+   "answer": "Coke Life",
+   "tier": 2
+  },
+  {
+   "answer": "Coca-Cola Raspberry",
+   "tier": 2,
+   "aliases": [
+    "Raspberry Coke"
+   ]
+  },
+  {
+   "answer": "Coke Vanilla",
+   "tier": 2
+  },
+  {
+   "answer": "Coca-Cola Lemon",
+   "tier": 2,
+   "aliases": [
+    "Lemon Coke",
+    "Diet Coke with Lemon"
+   ]
+  },
+  {
+   "answer": "Coca-Cola Lime",
+   "tier": 2,
+   "aliases": [
+    "Lime Coke"
+   ]
+  },
+  {
+   "answer": "Coca-Cola Cherry",
+   "tier": 2,
+   "aliases": [
+    "Cherry Coke Zero"
+   ]
+  },
+  {
+   "answer": "Coke Energy",
+   "tier": 2
+  },
+  {
+   "answer": "Diet Coke Caffeine Free",
+   "tier": 2,
+   "aliases": [
+    "Caffeine Free Coke"
+   ]
+  },
+  {
+   "answer": "Coca-Cola Starlight",
+   "tier": 2
+  },
+  {
+   "answer": "Coca-Cola Spiced",
+   "tier": 2
+  },
+  {
+   "answer": "Pepsi Wild Cherry",
+   "tier": 2,
+   "aliases": [
+    "Wild Cherry Pepsi"
+   ]
+  },
+  {
+   "answer": "Pepsi Blue",
+   "tier": 2
+  },
+  {
+   "answer": "Pepsi Twist",
+   "tier": 2
+  },
+  {
+   "answer": "Pepsi Lime",
+   "tier": 2
+  },
+  {
+   "answer": "Pepsi Vanilla",
+   "tier": 2
+  },
+  {
+   "answer": "Pepsi Raw",
+   "tier": 2
+  },
+  {
+   "answer": "Pepsi Next",
+   "tier": 2
+  },
+  {
+   "answer": "Kirin Lemon",
+   "tier": 3
+  },
+  {
+   "answer": "Mitsuya Cider",
+   "tier": 3,
+   "aliases": [
+    "Mitsuya"
+   ]
+  },
+  {
+   "answer": "CC Lemon",
+   "tier": 3
+  },
+  {
+   "answer": "Qoo",
+   "tier": 3
+  },
+  {
+   "answer": "Oronamin C",
+   "tier": 3
+  },
+  {
+   "answer": "Lipovitan D",
+   "tier": 3
+  },
+  {
+   "answer": "Pocari",
+   "tier": 3
+  },
+  {
+   "answer": "Aquarius",
+   "tier": 3
+  },
+  {
+   "answer": "Chilsung Cider",
+   "tier": 3,
+   "aliases": [
+    "Chilsung"
+   ]
+  },
+  {
+   "answer": "Milkis",
+   "tier": 3
+  },
+  {
+   "answer": "Bacchus",
+   "tier": 3
+  },
+  {
+   "answer": "Vita 500",
+   "tier": 3
+  },
+  {
+   "answer": "Sarsi",
+   "tier": 3
+  },
+  {
+   "answer": "Vitasoy",
+   "tier": 3
+  },
+  {
+   "answer": "Yeo's",
+   "tier": 3,
+   "aliases": [
+    "Yeo's Chrysanthemum"
+   ]
+  },
+  {
+   "answer": "Pokka",
+   "tier": 3
+  },
+  {
+   "answer": "F&N",
+   "tier": 3,
+   "aliases": [
+    "Fraser and Neave",
+    "F&N Orange",
+    "F&N Sarsi"
+   ]
+  },
+  {
+   "answer": "100Plus",
+   "tier": 3
+  },
+  {
+   "answer": "Kickapoo",
+   "tier": 3,
+   "aliases": [
+    "Kickapoo Joy Juice"
+   ]
+  },
+  {
+   "answer": "Royal Tru",
+   "tier": 3,
+   "aliases": [
+    "Royal Tru Orange"
+   ]
+  },
+  {
+   "answer": "Sting energy",
+   "tier": 3
+  },
+  {
+   "answer": "Kingfisher soda",
+   "tier": 3
+  },
+  {
+   "answer": "Campa Cola",
+   "tier": 3,
+   "aliases": [
+    "Campa"
+   ]
+  },
+  {
+   "answer": "Gold Spot",
+   "tier": 3
+  },
+  {
+   "answer": "Duke's",
+   "tier": 3
+  },
+  {
+   "answer": "Mangola",
+   "tier": 3
+  },
+  {
+   "answer": "Frooti",
+   "tier": 3
+  },
+  {
+   "answer": "Maaza",
+   "tier": 3
+  },
+  {
+   "answer": "Appy Fizz",
+   "tier": 3,
+   "aliases": [
+    "Appy"
+   ]
+  },
+  {
+   "answer": "Rasna",
+   "tier": 3
+  },
+  {
+   "answer": "Paper Boat",
+   "tier": 3
+  },
+  {
+   "answer": "Bovonto",
+   "tier": 3
+  },
+  {
+   "answer": "Citra",
+   "tier": 3
+  },
+  {
+   "answer": "Fever-Tree",
+   "tier": 3
+  },
+  {
+   "answer": "Capi",
+   "tier": 3
+  },
+  {
+   "answer": "Strangelove",
+   "tier": 3
+  },
+  {
+   "answer": "East Imperial",
+   "tier": 3
+  },
+  {
+   "answer": "Phoenix Organics",
+   "tier": 3,
+   "aliases": [
+    "Phoenix"
+   ]
+  },
+  {
+   "answer": "Karma Cola",
+   "tier": 3,
+   "aliases": [
+    "Karma"
+   ]
+  },
+  {
+   "answer": "Gusto",
+   "tier": 3
+  },
+  {
+   "answer": "Remedy",
+   "tier": 3,
+   "aliases": [
+    "Remedy Kombucha",
+    "Remedy Sodaly"
+   ]
+  },
+  {
+   "answer": "Mojo Kombucha",
+   "tier": 3
+  },
+  {
+   "answer": "Lo Bros",
+   "tier": 3
+  },
+  {
+   "answer": "Nexba",
+   "tier": 3
+  },
+  {
+   "answer": "Bickford's",
+   "tier": 3
+  },
+  {
+   "answer": "Coles Cola",
+   "tier": 3,
+   "aliases": [
+    "Coles soft drink"
+   ]
+  },
+  {
+   "answer": "Woolworths cola",
+   "tier": 3,
+   "aliases": [
+    "Woolies cola"
+   ]
+  },
+  {
+   "answer": "Black & Gold",
+   "tier": 3,
+   "aliases": [
+    "No Frills",
+    "Home Brand"
+   ]
+  },
+  {
+   "answer": "Aldi cola",
+   "tier": 3,
+   "aliases": [
+    "Aldi soft drink",
+    "Cola-Lite"
+   ]
+  },
+  {
+   "answer": "Pub Squash",
+   "tier": 3,
+   "aliases": [
+    "Pub Squash Lemon"
+   ]
+  },
+  {
+   "answer": "Charlie's",
+   "tier": 3
+  },
+  {
+   "answer": "Kiwi Cola",
+   "tier": 3
+  },
+  {
+   "answer": "Foxton Fizz",
+   "tier": 3,
+   "aliases": [
+    "Foxton"
+   ]
+  },
+  {
+   "answer": "Wakefield",
+   "tier": 3
+  },
+  {
+   "answer": "Frucor",
+   "tier": 3
+  },
+  {
+   "answer": "E2",
+   "tier": 3
+  },
+  {
+   "answer": "Monster Ultra",
+   "tier": 3,
+   "aliases": [
+    "Monster Zero",
+    "Monster Energy Ultra",
+    "Java Monster",
+    "Monster Juice",
+    "Mango Loco",
+    "Pipeline Punch"
+   ]
+  },
+  {
+   "answer": "Red Bull Sugarfree",
+   "tier": 3,
+   "aliases": [
+    "Red Bull Zero"
+   ]
+  },
+  {
+   "answer": "Rockstar",
+   "tier": 3,
+   "aliases": [
+    "Rockstar Energy"
+   ]
+  },
+  {
+   "answer": "Prime",
+   "tier": 3,
+   "aliases": [
+    "Prime Hydration",
+    "Prime Energy",
+    "Logan Paul drink",
+    "KSI drink"
+   ]
+  },
+  {
+   "answer": "Celsius",
+   "tier": 3
+  },
+  {
+   "answer": "Bang",
+   "tier": 3,
+   "aliases": [
+    "Bang Energy"
+   ]
+  },
+  {
+   "answer": "Reign",
+   "tier": 3,
+   "aliases": [
+    "Reign Energy"
+   ]
+  },
+  {
+   "answer": "Ghost energy",
+   "tier": 3
+  },
+  {
+   "answer": "Alani Nu",
+   "tier": 3
+  },
+  {
+   "answer": "C4",
+   "tier": 3,
+   "aliases": [
+    "C4 Energy"
+   ]
+  },
+  {
+   "answer": "Gatorade Zero",
+   "tier": 3,
+   "aliases": [
+    "G Active"
+   ]
+  },
+  {
+   "answer": "Powerade Zero",
+   "tier": 3,
+   "aliases": [
+    "Powerade Ion4"
+   ]
+  },
+  {
+   "answer": "Relentless",
+   "tier": 3
+  },
+  {
+   "answer": "Burn",
+   "tier": 3,
+   "aliases": [
+    "Burn energy"
+   ]
+  },
+  {
+   "answer": "Full Throttle",
+   "tier": 3
+  },
+  {
+   "answer": "NOS",
+   "tier": 3,
+   "aliases": [
+    "NOS Energy"
+   ]
+  },
+  {
+   "answer": "Boost energy",
+   "tier": 3
+  },
+  {
+   "answer": "Kratingdaeng",
+   "tier": 3
+  },
+  {
+   "answer": "Carabao",
+   "tier": 3,
+   "aliases": [
+    "Carabao Energy"
+   ]
+  },
+  {
+   "answer": "Sting",
+   "tier": 3
+  },
+  {
+   "answer": "Hell",
+   "tier": 3,
+   "aliases": [
+    "Hell Energy"
+   ]
+  },
+  {
+   "answer": "Surge",
+   "tier": 3
+  },
+  {
+   "answer": "OK Soda",
+   "tier": 3
+  },
+  {
+   "answer": "Josta",
+   "tier": 3
+  },
+  {
+   "answer": "Crystal Clear",
+   "tier": 3
+  },
+  {
+   "answer": "Clearly Canadian",
+   "tier": 3
+  },
+  {
+   "answer": "Slice",
+   "tier": 3,
+   "aliases": [
+    "Slice soda"
+   ]
+  },
+  {
+   "answer": "Mello Yello",
+   "tier": 3
+  },
+  {
+   "answer": "Pibb",
+   "tier": 3,
+   "aliases": [
+    "Mr. Pibb",
+    "Pibb Xtra"
+   ]
+  },
+  {
+   "answer": "Red Flash",
+   "tier": 3
+  },
+  {
+   "answer": "Fruitopia",
+   "tier": 3
+  },
+  {
+   "answer": "Sun Drop",
+   "tier": 3
+  },
+  {
+   "answer": "Diet Rite",
+   "tier": 3
+  },
+  {
+   "answer": "Mr Fizz",
+   "tier": 3
+  },
+  {
+   "answer": "Tristram's",
+   "tier": 3
+  },
+  {
+   "answer": "Marchants",
+   "tier": 3
+  },
+  {
+   "answer": "Woodroofe",
+   "tier": 3,
+   "aliases": [
+    "Woodroofe Lemonade"
+   ]
+  },
+  {
+   "answer": "Tarax",
+   "tier": 3,
+   "aliases": [
+    "Tarax Lemonade"
+   ]
+  },
+  {
+   "answer": "Cottee's Cola",
+   "tier": 3
+  },
+  {
+   "answer": "Fyna Foods",
+   "tier": 3
+  },
+  {
+   "answer": "Saxby's",
+   "tier": 3,
+   "aliases": [
+    "Saxby's Ginger Beer"
+   ]
+  },
+  {
+   "answer": "Mynor",
+   "tier": 3,
+   "aliases": [
+    "Mynor lemonade"
+   ]
+  },
+  {
+   "answer": "Hoadley",
+   "tier": 3
+  },
+  {
+   "answer": "Loy's",
+   "tier": 3
+  },
+  {
+   "answer": "Shelley's",
+   "tier": 3,
+   "aliases": [
+    "Shelley's Lemonade",
+    "Shelleys Creaming Soda"
+   ]
+  },
+  {
+   "answer": "Cottee's Coola",
+   "tier": 3,
+   "aliases": [
+    "Coola"
+   ]
+  },
+  {
+   "answer": "Leed's",
+   "tier": 3
+  },
+  {
+   "answer": "Duraduce",
+   "tier": 3,
+   "aliases": [
+    "Spur"
+   ]
+  },
+  {
+   "answer": "Spur Cola",
+   "tier": 3
+  },
+  {
+   "answer": "Hires Root Beer",
+   "tier": 3,
+   "aliases": [
+    "Hires"
+   ]
+  },
+  {
+   "answer": "Dad's Root Beer",
+   "tier": 3,
+   "aliases": [
+    "Dads"
+   ]
+  },
+  {
+   "answer": "IBC Root Beer",
+   "tier": 3,
+   "aliases": [
+    "IBC"
+   ]
+  },
+  {
+   "answer": "Stewart's",
+   "tier": 3
+  },
+  {
+   "answer": "Boylan",
+   "tier": 3,
+   "aliases": [
+    "Boylan Bottling"
+   ]
+  },
+  {
+   "answer": "Jones Soda",
+   "tier": 3,
+   "aliases": [
+    "Jones"
+   ]
+  },
+  {
+   "answer": "Reed's",
+   "tier": 3,
+   "aliases": [
+    "Reed's Ginger Beer"
+   ]
+  },
+  {
+   "answer": "Bubly",
+   "tier": 3
+  },
+  {
+   "answer": "LaCroix",
+   "tier": 3
+  },
+  {
+   "answer": "Polar",
+   "tier": 3,
+   "aliases": [
+    "Polar Seltzer"
+   ]
+  },
+  {
+   "answer": "Waterloo",
+   "tier": 3
+  },
+  {
+   "answer": "Spindrift",
+   "tier": 3
+  },
+  {
+   "answer": "Topo Chico",
+   "tier": 3
+  },
+  {
+   "answer": "Olipop",
+   "tier": 3
+  },
+  {
+   "answer": "Poppi",
+   "tier": 3
+  },
+  {
+   "answer": "Culture Pop",
+   "tier": 3
+  },
+  {
+   "answer": "Zevia",
+   "tier": 3
+  },
+  {
+   "answer": "Hint",
+   "tier": 3
+  },
+  {
+   "answer": "Mount Franklin water",
+   "tier": 3,
+   "aliases": [
+    "Evian",
+    "Fiji Water",
+    "Voss",
+    "Smartwater",
+    "Dasani",
+    "Aquafina",
+    "Pump water"
+   ],
+   "lenient": [
+    {
+     "line": "Water, not soft drink. The deep counts it, flatly."
+    }
+   ]
+  },
+  {
+   "answer": "Milo",
+   "tier": 3,
+   "aliases": [
+    "Nesquik",
+    "Up&Go",
+    "Big M",
+    "Oak",
+    "Moove",
+    "Breaka",
+    "Farmers Union Iced Coffee",
+    "Dare",
+    "Dare Iced Coffee",
+    "Masters"
+   ],
+   "lenient": [
+    {
+     "line": "A milk drink, not fizzy. The deep counts it, chilled."
+    }
+   ]
+  },
+  {
+   "answer": "Kombucha",
+   "tier": 3,
+   "aliases": [
+    "Kombucha soda",
+    "Water kefir",
+    "Kvass",
+    "Root beer kvass"
+   ],
+   "lenient": [
+    {
+     "line": "Fermented and fizzy. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Butterbeer",
+   "tier": 3,
+   "aliases": [
+    "Nuka-Cola",
+    "Slurm",
+    "Duff",
+    "Buzz Cola",
+    "Pawtucket Patriot",
+    "Fizzy Lifting Drink",
+    "Bawls"
+   ],
+   "lenient": [
+    {
+     "line": "A soft drink of fiction. The deep counts the fizz."
+    }
+   ]
+  },
+  {
+   "answer": "New Coke",
+   "tier": 2,
+   "lore": "The 1985 recipe change, pulled after 79 days of outrage."
+  },
+  {
+   "answer": "Crystal Pepsi",
+   "tier": 2,
+   "lore": "A clear cola, sold from 1992 to 1994 and briefly brought back since."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Soft drink",
+   "aliases": [
+    "Soda",
+    "Pop",
+    "Fizzy drink",
+    "Lemonade",
+    "Cola",
+    "Cordial",
+    "Water",
+    "Juice",
+    "Milk",
+    "Beer"
+   ],
+   "reason": "Which brand? The deep wants a name."
+  }
+ ],
+ "section": "Business"
+}

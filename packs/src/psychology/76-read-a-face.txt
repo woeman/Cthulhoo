@@ -1,0 +1,38 @@
+id: psychology-read-a-face
+text: Name something you can often tell from someone's face.
+flavor: The faces at the window are pale and still. You can tell a great deal from them. Mostly that they're hungry.
+rules: Any feeling, state or fact people can often read from a face or facial expression.
+section: Emotion and motivation
+---
+1 Happy | Happiness | Joy | If they're happy
+1 Sad | Sadness | Upset | If they're sad | Crying
+1 Angry | Anger | Mad | Cross | Annoyed | Grumpy
+1 Scared | Fear | Frightened | Afraid
+1 Surprised | Surprise | Shock | Shocked
+1 Tired | Tiredness | Sleepy | Exhausted
+2 Disgust | Disgusted | Grossed out
+2 Bored | Boredom | Uninterested
+2 Lying | If they're lying | Guilty | Guilt
+2 Confused | Confusion | Puzzled
+2 Nervous | Anxious | Worried | Stressed | Worry | Stress
+2 Sick | Unwell | Pale | Feeling sick | In pain | Pain | Hurt
+2 Age | How old they are | Old | Young
+2 Embarrassed | Embarrassment | Blushing | Shy
+2 In love | Crush | If they like you | Interested | Attraction
+2 Excited | Excitement | Eager
+2 Proud | Pride | Smug | Confident
+2 Concentrating | Thinking | Focused | Deep in thought
+2 Jealous | Jealousy | Envy
+2 Calm | Relaxed | Content | Peaceful | Mood | Feelings | Emotions | How they feel | Their mood
+2 Hungry | Thirsty
+2 Contempt | Disrespect | Sneering :: Psychologists list contempt as a basic emotion; its sign is a one-sided raised lip.
+2 Fake smile | Pretending | Faking it | Polite smile
+2 Sunburnt | Cold | Hot | Sweaty
+2 Grief | Heartbroken | Hurt feelings
+2 Amused | Finding it funny | Trying not to laugh
+2 Disappointed | Disappointment | Let down
+2 Sarcastic | Sarcasm | Eye roll | Rolling eyes
+3 Microexpressions | Micro-expressions :: Microexpressions, flashes of feeling lasting a fraction of a second, were first described in 1966; psychologist Paul Ekman made them famous.
+3 Basic emotions | Six basic emotions :: Paul Ekman found six expressions recognised across cultures: happiness, sadness, anger, fear, surprise and disgust.
+6 Facial Action Coding System | FACS :: Ekman and Wallace Friesen's 1978 Facial Action Coding System breaks every expression into numbered muscle movements, like AU12 for a smile.
+x Name | Address | Phone number | Birthday :: The face can't tell you that.

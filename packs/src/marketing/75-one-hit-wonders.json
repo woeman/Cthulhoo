@@ -1,0 +1,774 @@
+{
+ "id": "marketing-one-hit-wonders",
+ "text": "Name a one-hit wonder, either the act or its hit song.",
+ "category": "culture",
+ "flavor": "One song, everywhere, all summer. Then the tide went out and never came back for them.",
+ "rules": "Any act best known for a single big hit in Australia, the UK or the US, or that hit song itself.",
+ "answers": [
+  {
+   "answer": "Los del Río",
+   "aliases": [
+    "Macarena"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Psy",
+   "aliases": [
+    "Gangnam Style"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gotye",
+   "aliases": [
+    "Somebody That I Used to Know"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Vanilla Ice",
+   "aliases": [
+    "Ice Ice Baby"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Carl Douglas",
+   "aliases": [
+    "Kung Fu Fighting"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Baha Men",
+   "aliases": [
+    "Who Let the Dogs Out"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Las Ketchup",
+   "aliases": [
+    "The Ketchup Song",
+    "Asereje"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lou Bega",
+   "aliases": [
+    "Mambo No. 5",
+    "Mambo Number 5"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Eiffel 65",
+   "aliases": [
+    "Blue (Da Ba Dee)",
+    "Da Ba Dee"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Chumbawamba",
+   "aliases": [
+    "Tubthumping",
+    "I Get Knocked Down"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dexys Midnight Runners",
+   "aliases": [
+    "Come On Eileen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "A-ha",
+   "aliases": [
+    "Aha",
+    "Take On Me"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toni Basil",
+   "aliases": [
+    "Mickey",
+    "Hey Mickey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Soft Cell",
+   "aliases": [
+    "Tainted Love"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Joe Dolce",
+   "aliases": [
+    "Shaddap You Face",
+    "Shaddup You Face"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Billy Ray Cyrus",
+   "aliases": [
+    "Achy Breaky Heart"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bobby McFerrin",
+   "aliases": [
+    "Don't Worry, Be Happy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nena",
+   "aliases": [
+    "99 Luftballons",
+    "99 Red Balloons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Men Without Hats",
+   "aliases": [
+    "The Safety Dance"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Haddaway",
+   "aliases": [
+    "What Is Love"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crazy Frog",
+   "aliases": [
+    "Axel F"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Knack",
+   "aliases": [
+    "My Sharona"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vanessa Carlton",
+   "aliases": [
+    "A Thousand Miles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Daniel Powter",
+   "aliases": [
+    "Bad Day"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gnarls Barkley",
+   "aliases": [
+    "Crazy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "New Radicals",
+   "aliases": [
+    "You Get What You Give"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ylvis",
+   "aliases": [
+    "The Fox",
+    "What Does the Fox Say"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rednex",
+   "aliases": [
+    "Cotton Eye Joe",
+    "Cotton Eyed Joe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "OMC",
+   "aliases": [
+    "How Bizarre"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tones and I",
+   "aliases": [
+    "Dance Monkey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "4 Non Blondes",
+   "aliases": [
+    "Four Non Blondes",
+    "What's Up"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wheatus",
+   "aliases": [
+    "Teenage Dirtbag"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Semisonic",
+   "aliases": [
+    "Closing Time"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Norman Greenbaum",
+   "aliases": [
+    "Spirit in the Sky"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mungo Jerry",
+   "aliases": [
+    "In the Summertime"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kajagoogoo",
+   "aliases": [
+    "Too Shy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Musical Youth",
+   "aliases": [
+    "Pass the Dutchie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Buggles",
+   "aliases": [
+    "Video Killed the Radio Star"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Babylon Zoo",
+   "aliases": [
+    "Spaceman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chesney Hawkes",
+   "aliases": [
+    "The One and Only"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scatman John",
+   "aliases": [
+    "Scatman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "O-Zone",
+   "aliases": [
+    "Dragostea Din Tei",
+    "Numa Numa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kaoma",
+   "aliases": [
+    "Lambada"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "House of Pain",
+   "aliases": [
+    "Jump Around"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Partners in Kryme",
+   "aliases": [
+    "Turtle Power"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mr Blobby",
+   "tier": 2
+  },
+  {
+   "answer": "Fountains of Wayne",
+   "aliases": [
+    "Stacy's Mom"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Deep Blue Something",
+   "aliases": [
+    "Breakfast at Tiffany's"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sixpence None the Richer",
+   "aliases": [
+    "Kiss Me"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Owl City",
+   "aliases": [
+    "Fireflies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bobby Pickett",
+   "aliases": [
+    "Bobby Boris Pickett",
+    "Monster Mash"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Real Life",
+   "aliases": [
+    "Send Me an Angel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bachelor Girl",
+   "aliases": [
+    "Buses and Trains"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thomas Dolby",
+   "aliases": [
+    "She Blinded Me with Science"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Falco",
+   "aliases": [
+    "Rock Me Amadeus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "M",
+   "aliases": [
+    "Pop Muzik"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Vapors",
+   "aliases": [
+    "Turning Japanese"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Timbuk 3",
+   "aliases": [
+    "The Future's So Bright, I Gotta Wear Shades",
+    "The Future's So Bright"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lipps Inc",
+   "aliases": [
+    "Funkytown"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mark Morrison",
+   "aliases": [
+    "Return of the Mack"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mr. Oizo",
+   "aliases": [
+    "Flat Beat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Taco",
+   "aliases": [
+    "Puttin' on the Ritz",
+    "Putting on the Ritz"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alannah Myles",
+   "aliases": [
+    "Black Velvet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lisa Loeb",
+   "aliases": [
+    "Stay (I Missed You)",
+    "Stay"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Edwyn Collins",
+   "aliases": [
+    "A Girl Like You"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Desireless",
+   "aliases": [
+    "Voyage, Voyage"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mr. Big",
+   "aliases": [
+    "To Be with You"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rockwell",
+   "aliases": [
+    "Somebody's Watching Me"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Trio",
+   "aliases": [
+    "Da Da Da"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Plastic Bertrand",
+   "aliases": [
+    "Ça plane pour moi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Daddy DJ",
+   "tier": 3
+  },
+  {
+   "answer": "Crazy Town",
+   "aliases": [
+    "Butterfly"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Baltimora",
+   "aliases": [
+    "Tarzan Boy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mr. President",
+   "aliases": [
+    "Coco Jamboo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ini Kamoze",
+   "aliases": [
+    "Here Comes the Hotstepper"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Snow",
+   "aliases": [
+    "Informer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tag Team",
+   "aliases": [
+    "Whoomp! There It Is"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Toploader",
+   "aliases": [
+    "Dancing in the Moonlight"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Steam",
+   "aliases": [
+    "Na Na Hey Hey Kiss Him Goodbye"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Archies",
+   "aliases": [
+    "Sugar, Sugar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ram Jam",
+   "aliases": [
+    "Black Betty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Scott McKenzie",
+   "aliases": [
+    "San Francisco"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Singing Nun",
+   "aliases": [
+    "Dominique"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kyu Sakamoto",
+   "aliases": [
+    "Sukiyaki"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rupert Holmes",
+   "aliases": [
+    "Escape",
+    "The Piña Colada Song"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Walter Murphy",
+   "aliases": [
+    "A Fifth of Beethoven"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sheb Wooley",
+   "aliases": [
+    "The Purple People Eater"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tommy Tutone",
+   "aliases": [
+    "867-5309/Jenny",
+    "867-5309",
+    "Jenny"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bobby Hebb",
+   "aliases": [
+    "Sunny"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dead or Alive",
+   "aliases": [
+    "You Spin Me Round"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Harold Faltermeyer",
+   "tier": 3
+  },
+  {
+   "answer": "Mouth & MacNeal",
+   "aliases": [
+    "How Do You Do"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Romantics",
+   "aliases": [
+    "What I Like About You"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cutting Crew",
+   "aliases": [
+    "(I Just) Died in Your Arms"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nu Shooz",
+   "aliases": [
+    "I Can't Wait"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spacehog",
+   "aliases": [
+    "In the Meantime"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fastball",
+   "aliases": [
+    "The Way"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eagle-Eye Cherry",
+   "aliases": [
+    "Save Tonight"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Baauer",
+   "aliases": [
+    "Harlem Shake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Silentó",
+   "aliases": [
+    "Watch Me (Whip/Nae Nae)",
+    "Whip Nae Nae"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Peter Schilling",
+   "aliases": [
+    "Major Tom (Coming Home)",
+    "Major Tom"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Charlene",
+   "aliases": [
+    "I've Never Been to Me"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hot Butter",
+   "aliases": [
+    "Popcorn"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zager and Evans",
+   "aliases": [
+    "In the Year 2525"
+   ],
+   "tier": 6,
+   "lore": "Their song topped the US charts for six weeks in 1969, and the duo never had another single in the Billboard Hot 100."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "One hit wonder",
+   "aliases": [
+    "Hit",
+    "Song",
+    "Number one"
+   ],
+   "reason": "Which act? The deep wants a name or a song."
+  },
+  {
+   "answer": "The Beatles",
+   "aliases": [
+    "Madonna",
+    "ABBA",
+    "Kylie Minogue",
+    "Elton John",
+    "Queen",
+    "Michael Jackson"
+   ],
+   "reason": "They had hit after hit, not just one."
+  }
+ ],
+ "section": "Brands"
+}

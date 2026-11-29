@@ -1,0 +1,757 @@
+{
+ "id": "psychology-film-directors",
+ "text": "Name a famous film director.",
+ "category": "culture",
+ "flavor": "Lights, camera, action, and cut. Somewhere below, a director is still waiting for the perfect take.",
+ "rules": "Any director of feature films, past or present, from any country, by name.",
+ "answers": [
+  {
+   "answer": "Steven Spielberg",
+   "aliases": [
+    "Spielberg"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Alfred Hitchcock",
+   "aliases": [
+    "Hitchcock"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Quentin Tarantino",
+   "aliases": [
+    "Tarantino"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Christopher Nolan",
+   "aliases": [
+    "Nolan"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "James Cameron",
+   "tier": 1
+  },
+  {
+   "answer": "Martin Scorsese",
+   "aliases": [
+    "Scorsese"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Peter Jackson",
+   "tier": 1
+  },
+  {
+   "answer": "Baz Luhrmann",
+   "aliases": [
+    "Baz"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "George Lucas",
+   "tier": 1
+  },
+  {
+   "answer": "Tim Burton",
+   "tier": 1
+  },
+  {
+   "answer": "Stanley Kubrick",
+   "aliases": [
+    "Kubrick"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Francis Ford Coppola",
+   "aliases": [
+    "Coppola"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ridley Scott",
+   "tier": 2
+  },
+  {
+   "answer": "Sofia Coppola",
+   "tier": 2
+  },
+  {
+   "answer": "Greta Gerwig",
+   "tier": 2
+  },
+  {
+   "answer": "Wes Anderson",
+   "tier": 2
+  },
+  {
+   "answer": "David Fincher",
+   "tier": 2
+  },
+  {
+   "answer": "Denis Villeneuve",
+   "tier": 2
+  },
+  {
+   "answer": "Guillermo del Toro",
+   "tier": 2
+  },
+  {
+   "answer": "Jordan Peele",
+   "tier": 2
+  },
+  {
+   "answer": "Taika Waititi",
+   "tier": 2
+  },
+  {
+   "answer": "George Miller",
+   "tier": 2
+  },
+  {
+   "answer": "Peter Weir",
+   "tier": 2
+  },
+  {
+   "answer": "Jane Campion",
+   "tier": 2
+  },
+  {
+   "answer": "Bong Joon-ho",
+   "tier": 2
+  },
+  {
+   "answer": "Hayao Miyazaki",
+   "aliases": [
+    "Miyazaki"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Akira Kurosawa",
+   "aliases": [
+    "Kurosawa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Orson Welles",
+   "tier": 2
+  },
+  {
+   "answer": "Charlie Chaplin",
+   "tier": 2
+  },
+  {
+   "answer": "Ron Howard",
+   "tier": 2
+  },
+  {
+   "answer": "Clint Eastwood",
+   "tier": 2
+  },
+  {
+   "answer": "Kathryn Bigelow",
+   "tier": 2
+  },
+  {
+   "answer": "Spike Lee",
+   "tier": 2
+  },
+  {
+   "answer": "Michael Bay",
+   "tier": 3
+  },
+  {
+   "answer": "J. J. Abrams",
+   "tier": 2
+  },
+  {
+   "answer": "Ang Lee",
+   "tier": 2
+  },
+  {
+   "answer": "Danny Boyle",
+   "tier": 2
+  },
+  {
+   "answer": "Guy Ritchie",
+   "tier": 3
+  },
+  {
+   "answer": "Sam Raimi",
+   "tier": 3
+  },
+  {
+   "answer": "Zack Snyder",
+   "tier": 3
+  },
+  {
+   "answer": "The Coen brothers",
+   "aliases": [
+    "Joel Coen",
+    "Ethan Coen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Robert Zemeckis",
+   "tier": 3
+  },
+  {
+   "answer": "Phillip Noyce",
+   "tier": 2
+  },
+  {
+   "answer": "Gillian Armstrong",
+   "tier": 2
+  },
+  {
+   "answer": "Fred Schepisi",
+   "tier": 3
+  },
+  {
+   "answer": "Bruce Beresford",
+   "tier": 3
+  },
+  {
+   "answer": "P. J. Hogan",
+   "tier": 3
+  },
+  {
+   "answer": "Rob Sitch",
+   "tier": 3
+  },
+  {
+   "answer": "Warwick Thornton",
+   "tier": 3
+  },
+  {
+   "answer": "Rachel Perkins",
+   "tier": 3
+  },
+  {
+   "answer": "Ivan Sen",
+   "tier": 3
+  },
+  {
+   "answer": "Rolf de Heer",
+   "tier": 3
+  },
+  {
+   "answer": "David Michôd",
+   "tier": 3
+  },
+  {
+   "answer": "Justin Kurzel",
+   "tier": 3
+  },
+  {
+   "answer": "Jennifer Kent",
+   "tier": 3
+  },
+  {
+   "answer": "Danny and Michael Philippou",
+   "aliases": [
+    "Philippou brothers",
+    "Danny Philippou",
+    "Michael Philippou"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "James Wan",
+   "tier": 3
+  },
+  {
+   "answer": "Leigh Whannell",
+   "tier": 3
+  },
+  {
+   "answer": "Kriv Stenders",
+   "tier": 4
+  },
+  {
+   "answer": "Ted Kotcheff",
+   "tier": 3
+  },
+  {
+   "answer": "Scott Hicks",
+   "tier": 3
+  },
+  {
+   "answer": "John Hillcoat",
+   "tier": 3
+  },
+  {
+   "answer": "Cate Shortland",
+   "tier": 4
+  },
+  {
+   "answer": "Shannon Murphy",
+   "tier": 4
+  },
+  {
+   "answer": "Garth Davis",
+   "tier": 3
+  },
+  {
+   "answer": "Ray Lawrence",
+   "tier": 4
+  },
+  {
+   "answer": "Paul Cox",
+   "tier": 4
+  },
+  {
+   "answer": "Stephan Elliott",
+   "tier": 3
+  },
+  {
+   "answer": "Stephen Johnson",
+   "tier": 4
+  },
+  {
+   "answer": "Wayne Blair",
+   "tier": 4
+  },
+  {
+   "answer": "Ken G. Hall",
+   "tier": 4
+  },
+  {
+   "answer": "Charles Chauvel",
+   "tier": 4
+  },
+  {
+   "answer": "Billy Wilder",
+   "tier": 3
+  },
+  {
+   "answer": "John Ford",
+   "tier": 3
+  },
+  {
+   "answer": "Howard Hawks",
+   "tier": 3
+  },
+  {
+   "answer": "Frank Capra",
+   "tier": 3
+  },
+  {
+   "answer": "Fritz Lang",
+   "tier": 3
+  },
+  {
+   "answer": "F. W. Murnau",
+   "tier": 4
+  },
+  {
+   "answer": "Sergei Eisenstein",
+   "tier": 3
+  },
+  {
+   "answer": "D. W. Griffith",
+   "tier": 4
+  },
+  {
+   "answer": "Ingmar Bergman",
+   "tier": 3
+  },
+  {
+   "answer": "Federico Fellini",
+   "aliases": [
+    "Fellini"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Michelangelo Antonioni",
+   "tier": 4
+  },
+  {
+   "answer": "Luchino Visconti",
+   "tier": 4
+  },
+  {
+   "answer": "Vittorio De Sica",
+   "tier": 3
+  },
+  {
+   "answer": "Roberto Rossellini",
+   "tier": 3
+  },
+  {
+   "answer": "Sergio Leone",
+   "tier": 3
+  },
+  {
+   "answer": "Bernardo Bertolucci",
+   "tier": 3
+  },
+  {
+   "answer": "Pier Paolo Pasolini",
+   "tier": 4
+  },
+  {
+   "answer": "Jean-Luc Godard",
+   "aliases": [
+    "Godard"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "François Truffaut",
+   "aliases": [
+    "Truffaut"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Agnès Varda",
+   "tier": 3
+  },
+  {
+   "answer": "Jean Renoir",
+   "tier": 3
+  },
+  {
+   "answer": "Luis Buñuel",
+   "tier": 3
+  },
+  {
+   "answer": "Pedro Almodóvar",
+   "tier": 3
+  },
+  {
+   "answer": "Andrei Tarkovsky",
+   "tier": 3
+  },
+  {
+   "answer": "Satyajit Ray",
+   "tier": 3
+  },
+  {
+   "answer": "Yasujirō Ozu",
+   "aliases": [
+    "Ozu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wong Kar-wai",
+   "tier": 3
+  },
+  {
+   "answer": "Zhang Yimou",
+   "tier": 3
+  },
+  {
+   "answer": "Park Chan-wook",
+   "tier": 3
+  },
+  {
+   "answer": "Hirokazu Kore-eda",
+   "tier": 3
+  },
+  {
+   "answer": "Krzysztof Kieślowski",
+   "tier": 3
+  },
+  {
+   "answer": "Werner Herzog",
+   "tier": 3
+  },
+  {
+   "answer": "Wim Wenders",
+   "tier": 3
+  },
+  {
+   "answer": "Rainer Werner Fassbinder",
+   "tier": 4
+  },
+  {
+   "answer": "Michael Haneke",
+   "tier": 3
+  },
+  {
+   "answer": "Lars von Trier",
+   "tier": 3
+  },
+  {
+   "answer": "David Lean",
+   "tier": 3
+  },
+  {
+   "answer": "Carol Reed",
+   "tier": 4
+  },
+  {
+   "answer": "Powell and Pressburger",
+   "aliases": [
+    "Michael Powell",
+    "Emeric Pressburger"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ken Loach",
+   "tier": 3
+  },
+  {
+   "answer": "Mike Leigh",
+   "tier": 3
+  },
+  {
+   "answer": "Terry Gilliam",
+   "tier": 3
+  },
+  {
+   "answer": "Steve McQueen",
+   "tier": 3
+  },
+  {
+   "answer": "Sam Mendes",
+   "tier": 3
+  },
+  {
+   "answer": "Edgar Wright",
+   "tier": 3
+  },
+  {
+   "answer": "Richard Curtis",
+   "tier": 3
+  },
+  {
+   "answer": "Paul Thomas Anderson",
+   "tier": 3
+  },
+  {
+   "answer": "Wes Craven",
+   "tier": 3
+  },
+  {
+   "answer": "John Carpenter",
+   "tier": 3
+  },
+  {
+   "answer": "David Cronenberg",
+   "tier": 3
+  },
+  {
+   "answer": "David Lynch",
+   "tier": 3
+  },
+  {
+   "answer": "Brian De Palma",
+   "tier": 3
+  },
+  {
+   "answer": "Oliver Stone",
+   "tier": 3
+  },
+  {
+   "answer": "Sidney Lumet",
+   "tier": 3
+  },
+  {
+   "answer": "Mike Nichols",
+   "tier": 3
+  },
+  {
+   "answer": "Robert Altman",
+   "tier": 3
+  },
+  {
+   "answer": "John Cassavetes",
+   "tier": 4
+  },
+  {
+   "answer": "Terrence Malick",
+   "tier": 3
+  },
+  {
+   "answer": "Tony Scott",
+   "tier": 3
+  },
+  {
+   "answer": "John Hughes",
+   "tier": 3
+  },
+  {
+   "answer": "Rob Reiner",
+   "tier": 3
+  },
+  {
+   "answer": "Nora Ephron",
+   "tier": 3
+  },
+  {
+   "answer": "Penny Marshall",
+   "tier": 3
+  },
+  {
+   "answer": "Chris Columbus",
+   "tier": 3
+  },
+  {
+   "answer": "John Lasseter",
+   "tier": 3
+  },
+  {
+   "answer": "Brad Bird",
+   "tier": 3
+  },
+  {
+   "answer": "Pete Docter",
+   "tier": 3
+  },
+  {
+   "answer": "Richard Linklater",
+   "tier": 3
+  },
+  {
+   "answer": "Spike Jonze",
+   "tier": 3
+  },
+  {
+   "answer": "Michel Gondry",
+   "tier": 3
+  },
+  {
+   "answer": "Darren Aronofsky",
+   "tier": 3
+  },
+  {
+   "answer": "Alfonso Cuarón",
+   "tier": 3
+  },
+  {
+   "answer": "Alejandro González Iñárritu",
+   "aliases": [
+    "Inarritu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chloé Zhao",
+   "tier": 3
+  },
+  {
+   "answer": "Ava DuVernay",
+   "tier": 3
+  },
+  {
+   "answer": "Barry Jenkins",
+   "tier": 3
+  },
+  {
+   "answer": "Ryan Coogler",
+   "tier": 3
+  },
+  {
+   "answer": "Damien Chazelle",
+   "tier": 3
+  },
+  {
+   "answer": "Ari Aster",
+   "tier": 3
+  },
+  {
+   "answer": "Robert Eggers",
+   "tier": 3
+  },
+  {
+   "answer": "Yorgos Lanthimos",
+   "tier": 3
+  },
+  {
+   "answer": "Céline Sciamma",
+   "tier": 3
+  },
+  {
+   "answer": "Patty Jenkins",
+   "tier": 3
+  },
+  {
+   "answer": "Jon Favreau",
+   "tier": 3
+  },
+  {
+   "answer": "Russo brothers",
+   "aliases": [
+    "Anthony Russo",
+    "Joe Russo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "James Gunn",
+   "tier": 3
+  },
+  {
+   "answer": "Matthew Vaughn",
+   "tier": 3
+  },
+  {
+   "answer": "Luc Besson",
+   "tier": 3
+  },
+  {
+   "answer": "Jean-Pierre Jeunet",
+   "tier": 3
+  },
+  {
+   "answer": "Kenneth Branagh",
+   "tier": 3
+  },
+  {
+   "answer": "Ben Affleck",
+   "tier": 3
+  },
+  {
+   "answer": "Bradley Cooper",
+   "tier": 3
+  },
+  {
+   "answer": "Alice Guy-Blaché",
+   "aliases": [
+    "Alice Guy"
+   ],
+   "tier": 6,
+   "lore": "A Frenchwoman who directed La Fée aux Choux in 1896, among the first fiction films. She later ran her own studio in New Jersey."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Director",
+   "aliases": [
+    "Film director",
+    "Producer",
+    "Hollywood"
+   ],
+   "reason": "Who? The deep wants a name."
+  },
+  {
+   "answer": "Tom Cruise",
+   "aliases": [
+    "Leonardo DiCaprio",
+    "Meryl Streep",
+    "Nicole Kidman",
+    "Hugh Jackman"
+   ],
+   "reason": "An actor, not a director."
+  }
+ ],
+ "section": "Starters"
+}

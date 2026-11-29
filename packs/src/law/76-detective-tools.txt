@@ -1,0 +1,41 @@
+id: law-detective-tools
+text: Name something a detective uses to solve a crime.
+flavor: The detective followed the wet footprints from the harbour to the door. Then from the door back into the sea.
+rules: Any tool, method, clue or skill detectives or crime investigators use, in real life or fiction.
+section: Courts
+---
+1 Magnifying glass | Magnifier | Lens
+1 Fingerprints | Fingerprint | Fingerprint powder | Dusting for prints | Prints
+1 Notebook | Notes | Notepad | Taking notes | Pen
+1 Clues | Clue | Evidence | Looking for clues
+1 DNA | DNA testing | Blood | Hair | Saliva
+1 CCTV | Security cameras | Cameras | Footage | Video
+2 Questioning | Interviews | Interrogation | Asking questions | Questioning suspects
+2 Witnesses | Witness statements | Eyewitness
+2 Phone records | Mobile phone | Phone data | Texts | Emails | Computer
+2 Footprints | Shoe prints | Tyre tracks | Tracks
+2 Photographs | Photos | Camera | Crime scene photos
+2 Brain | Logic | Thinking | Deduction | Reasoning | Intelligence | Common sense
+2 Gloves | Evidence bags | Bags | Tweezers | Swabs
+2 Crime scene tape | Police tape | Cordon
+2 Torch | Flashlight | UV light | Black light | Luminol
+2 Police dog | Sniffer dog | Tracker dog | Bloodhound
+2 Lab | Forensics | Forensic science | Forensic lab | Autopsy | Post-mortem
+2 Mugshots | Photo line-up | Line-up | Identikit | Sketch artist | Facial composite
+2 Database | Police records | Criminal records | Files | Case files
+2 Pipe | Deerstalker | Trench coat | Hat
+2 Disguise | Undercover | Stakeout | Surveillance | Following suspects | Tailing
+2 Alibi | Checking alibis | Motive | Timeline
+2 Informant | Tip-off | Tip-offs | Crime Stoppers | Snitch
+2 Handwriting | Handwriting analysis | Ransom note
+2 Ballistics | Bullets | Gun testing | Cartridges
+2 Lie detector | Polygraph
+2 Map | Pins and string | Evidence board | Murder board
+2 GPS | Tracking device | Car tracker | Number plate cameras
+2 Fibres | Fibre | Hair samples | Soil samples | Pollen
+2 Teeth | Dental records | Bite marks
+2 Insects | Maggots | Forensic entomology :: Forensic entomologists can estimate time of death from the age of insects found on a body.
+3 Locard's principle | Every contact leaves a trace | Locard | Edmond Locard :: French scientist Edmond Locard said every contact leaves a trace; he opened one of the first police crime labs, in Lyon in 1910.
+3 Mind palace :: Sherlock Holmes's "mind palace" in the BBC series comes from an ancient memory trick, the method of loci.
+6 Bertillonage | Bertillon system | Body measurements | Bertillon | Alphonse Bertillon | Anthropometry :: In the 1880s Alphonse Bertillon identified criminals by measuring their heads, arms and ears; fingerprints soon replaced his system.
+x Crime | Criminal | Murder | Victim :: Name a tool or method.

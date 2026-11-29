@@ -1,0 +1,1409 @@
+{
+ "id": "psychology-comedians",
+ "text": "Name a famous comedian.",
+ "category": "culture",
+ "flavor": "A spotlight, a microphone and a long pause. Even the abyss has perfect timing.",
+ "rules": "Any stand-up, sketch or comic performer best known for comedy, past or present, by name or famous stage name.",
+ "answers": [
+  {
+   "answer": "Rowan Atkinson",
+   "aliases": [
+    "Mr Bean",
+    "Atkinson"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Robin Williams",
+   "tier": 1
+  },
+  {
+   "answer": "Jim Carrey",
+   "aliases": [
+    "Jim Carey"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Charlie Chaplin",
+   "aliases": [
+    "Chaplin"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hamish Blake",
+   "aliases": [
+    "Hamish"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kevin Hart",
+   "tier": 1
+  },
+  {
+   "answer": "Jerry Seinfeld",
+   "aliases": [
+    "Seinfeld"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Adam Sandler",
+   "aliases": [
+    "Sandler"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Celeste Barber",
+   "tier": 1
+  },
+  {
+   "answer": "Ricky Gervais",
+   "aliases": [
+    "Gervais"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Eddie Murphy",
+   "tier": 1
+  },
+  {
+   "answer": "Steve Martin",
+   "tier": 2
+  },
+  {
+   "answer": "Will Ferrell",
+   "aliases": [
+    "Will Ferrel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mel Brooks",
+   "tier": 2
+  },
+  {
+   "answer": "Billy Connolly",
+   "aliases": [
+    "The Big Yin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "John Cleese",
+   "aliases": [
+    "Cleese"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Michael McIntyre",
+   "tier": 2
+  },
+  {
+   "answer": "Peter Kay",
+   "tier": 2
+  },
+  {
+   "answer": "Eddie Izzard",
+   "tier": 2
+  },
+  {
+   "answer": "Lee Evans",
+   "tier": 2
+  },
+  {
+   "answer": "Jimmy Carr",
+   "tier": 2
+  },
+  {
+   "answer": "Tim Minchin",
+   "aliases": [
+    "Minchin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hannah Gadsby",
+   "tier": 2
+  },
+  {
+   "answer": "Wil Anderson",
+   "tier": 2
+  },
+  {
+   "answer": "Carl Barron",
+   "tier": 2
+  },
+  {
+   "answer": "Dave Hughes",
+   "aliases": [
+    "Hughesy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shaun Micallef",
+   "aliases": [
+    "Micallef"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paul Hogan",
+   "aliases": [
+    "Hoges"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Barry Humphries",
+   "aliases": [
+    "Dame Edna",
+    "Dame Edna Everage",
+    "Sir Les Patterson"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Magda Szubanski",
+   "aliases": [
+    "Magda",
+    "Sharon Strzelecki"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jane Turner",
+   "tier": 2
+  },
+  {
+   "answer": "Gina Riley",
+   "tier": 2
+  },
+  {
+   "answer": "Chris Lilley",
+   "tier": 2
+  },
+  {
+   "answer": "Ronny Chieng",
+   "tier": 2
+  },
+  {
+   "answer": "Nazeem Hussain",
+   "tier": 2
+  },
+  {
+   "answer": "Judith Lucy",
+   "tier": 2
+  },
+  {
+   "answer": "Denise Scott",
+   "tier": 2
+  },
+  {
+   "answer": "Kitty Flanagan",
+   "tier": 2
+  },
+  {
+   "answer": "Tom Gleeson",
+   "aliases": [
+    "Gleeso"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Adam Hills",
+   "tier": 2
+  },
+  {
+   "answer": "Jimmy Rees",
+   "tier": 2
+  },
+  {
+   "answer": "Rove McManus",
+   "aliases": [
+    "Rove"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Andy Lee",
+   "tier": 2
+  },
+  {
+   "answer": "Lano and Woodley",
+   "aliases": [
+    "Colin Lane",
+    "Frank Woodley"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Roy and HG",
+   "aliases": [
+    "Rampaging Roy Slaven",
+    "HG Nelson"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Chaser",
+   "aliases": [
+    "Chas Licciardello",
+    "Craig Reucassel",
+    "Julian Morrow",
+    "Andrew Hansen",
+    "Chris Taylor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Joan Rivers",
+   "tier": 2
+  },
+  {
+   "answer": "Lucille Ball",
+   "tier": 2
+  },
+  {
+   "answer": "Ellen DeGeneres",
+   "aliases": [
+    "Ellen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tina Fey",
+   "tier": 2
+  },
+  {
+   "answer": "Amy Poehler",
+   "tier": 2
+  },
+  {
+   "answer": "Melissa McCarthy",
+   "tier": 2
+  },
+  {
+   "answer": "Amy Schumer",
+   "tier": 2
+  },
+  {
+   "answer": "Ali Wong",
+   "tier": 2
+  },
+  {
+   "answer": "Sarah Silverman",
+   "tier": 2
+  },
+  {
+   "answer": "Whoopi Goldberg",
+   "tier": 2
+  },
+  {
+   "answer": "Dave Chappelle",
+   "aliases": [
+    "Chappelle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chris Rock",
+   "tier": 2
+  },
+  {
+   "answer": "Richard Pryor",
+   "tier": 2
+  },
+  {
+   "answer": "George Carlin",
+   "aliases": [
+    "Carlin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bob Hope",
+   "tier": 2
+  },
+  {
+   "answer": "Groucho Marx",
+   "aliases": [
+    "The Marx Brothers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Laurel and Hardy",
+   "aliases": [
+    "Stan Laurel",
+    "Oliver Hardy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Buster Keaton",
+   "aliases": [
+    "Keaton"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Abbott and Costello",
+   "tier": 2
+  },
+  {
+   "answer": "The Three Stooges",
+   "tier": 2
+  },
+  {
+   "answer": "Monty Python",
+   "aliases": [
+    "Monty Python's Flying Circus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Michael Palin",
+   "tier": 2
+  },
+  {
+   "answer": "Eric Idle",
+   "tier": 2
+  },
+  {
+   "answer": "Terry Jones",
+   "tier": 2
+  },
+  {
+   "answer": "Graham Chapman",
+   "tier": 2
+  },
+  {
+   "answer": "Terry Gilliam",
+   "tier": 2
+  },
+  {
+   "answer": "Steve Coogan",
+   "aliases": [
+    "Alan Partridge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sacha Baron Cohen",
+   "aliases": [
+    "Borat",
+    "Ali G"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Matt Lucas",
+   "tier": 2
+  },
+  {
+   "answer": "David Walliams",
+   "tier": 2
+  },
+  {
+   "answer": "Sarah Millican",
+   "tier": 2
+  },
+  {
+   "answer": "Miranda Hart",
+   "tier": 2
+  },
+  {
+   "answer": "Jennifer Saunders",
+   "tier": 2
+  },
+  {
+   "answer": "Dawn French",
+   "tier": 2
+  },
+  {
+   "answer": "French and Saunders",
+   "tier": 2
+  },
+  {
+   "answer": "Victoria Wood",
+   "tier": 3
+  },
+  {
+   "answer": "Lenny Henry",
+   "tier": 3
+  },
+  {
+   "answer": "Benny Hill",
+   "tier": 3
+  },
+  {
+   "answer": "Tommy Cooper",
+   "tier": 3
+  },
+  {
+   "answer": "Morecambe and Wise",
+   "aliases": [
+    "Eric Morecambe",
+    "Ernie Wise"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Two Ronnies",
+   "aliases": [
+    "Ronnie Barker",
+    "Ronnie Corbett"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spike Milligan",
+   "tier": 3
+  },
+  {
+   "answer": "Peter Sellers",
+   "tier": 3
+  },
+  {
+   "answer": "Dudley Moore",
+   "tier": 3
+  },
+  {
+   "answer": "Peter Cook",
+   "tier": 3
+  },
+  {
+   "answer": "Frankie Boyle",
+   "tier": 3
+  },
+  {
+   "answer": "Kevin Bridges",
+   "tier": 3
+  },
+  {
+   "answer": "Romesh Ranganathan",
+   "tier": 3
+  },
+  {
+   "answer": "Jack Whitehall",
+   "tier": 3
+  },
+  {
+   "answer": "James Acaster",
+   "tier": 3
+  },
+  {
+   "answer": "Greg Davies",
+   "tier": 3
+  },
+  {
+   "answer": "Alex Horne",
+   "tier": 3
+  },
+  {
+   "answer": "Bill Bailey",
+   "tier": 3
+  },
+  {
+   "answer": "Ross Noble",
+   "tier": 3
+  },
+  {
+   "answer": "Dylan Moran",
+   "tier": 3
+  },
+  {
+   "answer": "Dara Ó Briain",
+   "tier": 3
+  },
+  {
+   "answer": "Ed Byrne",
+   "tier": 3
+  },
+  {
+   "answer": "Tommy Tiernan",
+   "tier": 3
+  },
+  {
+   "answer": "Graham Norton",
+   "tier": 3
+  },
+  {
+   "answer": "Stephen Fry",
+   "tier": 3
+  },
+  {
+   "answer": "Hugh Laurie",
+   "tier": 3
+  },
+  {
+   "answer": "David Mitchell",
+   "tier": 3
+  },
+  {
+   "answer": "Robert Webb",
+   "tier": 3
+  },
+  {
+   "answer": "Lee Mack",
+   "tier": 3
+  },
+  {
+   "answer": "Rob Brydon",
+   "tier": 3
+  },
+  {
+   "answer": "Jo Brand",
+   "tier": 3
+  },
+  {
+   "answer": "Joe Lycett",
+   "tier": 3
+  },
+  {
+   "answer": "Russell Howard",
+   "tier": 3
+  },
+  {
+   "answer": "John Oliver",
+   "tier": 3
+  },
+  {
+   "answer": "Trevor Noah",
+   "tier": 3
+  },
+  {
+   "answer": "Stephen Colbert",
+   "tier": 3
+  },
+  {
+   "answer": "Jon Stewart",
+   "tier": 3
+  },
+  {
+   "answer": "Jimmy Fallon",
+   "tier": 3
+  },
+  {
+   "answer": "Jimmy Kimmel",
+   "tier": 3
+  },
+  {
+   "answer": "Conan O'Brien",
+   "aliases": [
+    "Conan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "David Letterman",
+   "tier": 3
+  },
+  {
+   "answer": "Jay Leno",
+   "tier": 3
+  },
+  {
+   "answer": "Johnny Carson",
+   "tier": 3
+  },
+  {
+   "answer": "Steve Carell",
+   "tier": 3
+  },
+  {
+   "answer": "Seth Rogen",
+   "tier": 3
+  },
+  {
+   "answer": "Jonah Hill",
+   "tier": 3
+  },
+  {
+   "answer": "Chris Farley",
+   "tier": 3
+  },
+  {
+   "answer": "John Belushi",
+   "tier": 3
+  },
+  {
+   "answer": "Dan Aykroyd",
+   "tier": 3
+  },
+  {
+   "answer": "Bill Murray",
+   "tier": 3
+  },
+  {
+   "answer": "Chevy Chase",
+   "tier": 3
+  },
+  {
+   "answer": "Gilda Radner",
+   "tier": 3
+  },
+  {
+   "answer": "Mike Myers",
+   "tier": 3
+  },
+  {
+   "answer": "Dana Carvey",
+   "tier": 3
+  },
+  {
+   "answer": "Andy Samberg",
+   "tier": 3
+  },
+  {
+   "answer": "Kristen Wiig",
+   "tier": 3
+  },
+  {
+   "answer": "Maya Rudolph",
+   "tier": 3
+  },
+  {
+   "answer": "Kate McKinnon",
+   "tier": 3
+  },
+  {
+   "answer": "Pete Davidson",
+   "tier": 3
+  },
+  {
+   "answer": "John Mulaney",
+   "tier": 3
+  },
+  {
+   "answer": "Bo Burnham",
+   "tier": 3
+  },
+  {
+   "answer": "Hasan Minhaj",
+   "tier": 3
+  },
+  {
+   "answer": "Jim Gaffigan",
+   "tier": 3
+  },
+  {
+   "answer": "Brian Regan",
+   "tier": 3
+  },
+  {
+   "answer": "Bill Burr",
+   "tier": 3
+  },
+  {
+   "answer": "Gabriel Iglesias",
+   "aliases": [
+    "Fluffy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jeff Foxworthy",
+   "tier": 3
+  },
+  {
+   "answer": "Larry the Cable Guy",
+   "tier": 3
+  },
+  {
+   "answer": "Ray Romano",
+   "tier": 3
+  },
+  {
+   "answer": "Tim Allen",
+   "tier": 3
+  },
+  {
+   "answer": "Jerry Lewis",
+   "tier": 3
+  },
+  {
+   "answer": "Dean Martin",
+   "tier": 3
+  },
+  {
+   "answer": "Danny Kaye",
+   "tier": 3
+  },
+  {
+   "answer": "Jack Benny",
+   "tier": 3
+  },
+  {
+   "answer": "George Burns",
+   "tier": 3
+  },
+  {
+   "answer": "Gracie Allen",
+   "tier": 3
+  },
+  {
+   "answer": "Phyllis Diller",
+   "tier": 3
+  },
+  {
+   "answer": "Carol Burnett",
+   "tier": 3
+  },
+  {
+   "answer": "Lily Tomlin",
+   "tier": 3
+  },
+  {
+   "answer": "Gilbert Gottfried",
+   "tier": 3
+  },
+  {
+   "answer": "Rodney Dangerfield",
+   "tier": 3
+  },
+  {
+   "answer": "Don Rickles",
+   "tier": 3
+  },
+  {
+   "answer": "Steven Wright",
+   "tier": 3
+  },
+  {
+   "answer": "Mitch Hedberg",
+   "tier": 3
+  },
+  {
+   "answer": "Norm Macdonald",
+   "tier": 3
+  },
+  {
+   "answer": "Andy Kaufman",
+   "tier": 3
+  },
+  {
+   "answer": "Jim Jefferies",
+   "tier": 3
+  },
+  {
+   "answer": "Rhys Darby",
+   "tier": 3
+  },
+  {
+   "answer": "Flight of the Conchords",
+   "aliases": [
+    "Jemaine Clement",
+    "Bret McKenzie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Taika Waititi",
+   "tier": 3
+  },
+  {
+   "answer": "Graham Kennedy",
+   "tier": 3
+  },
+  {
+   "answer": "Paul Fenech",
+   "tier": 3
+  },
+  {
+   "answer": "Austen Tayshus",
+   "tier": 3
+  },
+  {
+   "answer": "Rod Quantock",
+   "tier": 3
+  },
+  {
+   "answer": "Steve Vizard",
+   "tier": 3
+  },
+  {
+   "answer": "Glynn Nicholas",
+   "tier": 3
+  },
+  {
+   "answer": "Jean Kittson",
+   "tier": 3
+  },
+  {
+   "answer": "Mary Coustas",
+   "aliases": [
+    "Effie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nick Giannopoulos",
+   "tier": 3
+  },
+  {
+   "answer": "George Kapiniaris",
+   "tier": 3
+  },
+  {
+   "answer": "Elliot Goblet",
+   "tier": 3
+  },
+  {
+   "answer": "Anh Do",
+   "tier": 3
+  },
+  {
+   "answer": "Hung Le",
+   "tier": 3
+  },
+  {
+   "answer": "Merrick Watts",
+   "tier": 3
+  },
+  {
+   "answer": "Tommy Little",
+   "tier": 3
+  },
+  {
+   "answer": "Joel Creasey",
+   "tier": 3
+  },
+  {
+   "answer": "Josh Thomas",
+   "tier": 3
+  },
+  {
+   "answer": "Ray O'Leary",
+   "tier": 3
+  },
+  {
+   "answer": "Sam Simmons",
+   "tier": 3
+  },
+  {
+   "answer": "Sam Campbell",
+   "tier": 3
+  },
+  {
+   "answer": "Becky Lucas",
+   "tier": 3
+  },
+  {
+   "answer": "Urzila Carlson",
+   "tier": 3
+  },
+  {
+   "answer": "Fiona O'Loughlin",
+   "tier": 3
+  },
+  {
+   "answer": "Akmal Saleh",
+   "tier": 3
+  },
+  {
+   "answer": "Arj Barker",
+   "tier": 3
+  },
+  {
+   "answer": "Peter Helliar",
+   "tier": 3
+  },
+  {
+   "answer": "Charlie Pickering",
+   "tier": 3
+  },
+  {
+   "answer": "Mick Molloy",
+   "tier": 3
+  },
+  {
+   "answer": "Tony Martin",
+   "tier": 3
+  },
+  {
+   "answer": "Santo Cilauro",
+   "tier": 3
+  },
+  {
+   "answer": "Tom Gleisner",
+   "tier": 3
+  },
+  {
+   "answer": "Rob Sitch",
+   "tier": 3
+  },
+  {
+   "answer": "Jane Kennedy",
+   "tier": 3
+  },
+  {
+   "answer": "Glenn Robbins",
+   "tier": 3
+  },
+  {
+   "answer": "Bob Franklin",
+   "tier": 3
+  },
+  {
+   "answer": "Lehmo",
+   "aliases": [
+    "Anthony Lehmann"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dave O'Neil",
+   "tier": 3
+  },
+  {
+   "answer": "Greg Fleet",
+   "tier": 3
+  },
+  {
+   "answer": "Corinne Grant",
+   "tier": 3
+  },
+  {
+   "answer": "Mikey Robins",
+   "tier": 3
+  },
+  {
+   "answer": "Julia Morris",
+   "tier": 3
+  },
+  {
+   "answer": "Heath Franklin",
+   "aliases": [
+    "Chopper"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Matt Okine",
+   "tier": 3
+  },
+  {
+   "answer": "Aaron Chen",
+   "tier": 3
+  },
+  {
+   "answer": "Zoë Coombs Marr",
+   "tier": 3
+  },
+  {
+   "answer": "Luke McGregor",
+   "tier": 3
+  },
+  {
+   "answer": "Rhys Nicholson",
+   "tier": 3
+  },
+  {
+   "answer": "Nath Valvo",
+   "tier": 3
+  },
+  {
+   "answer": "Alan Brough",
+   "tier": 3
+  },
+  {
+   "answer": "Kevin Kropinyeri",
+   "tier": 3
+  },
+  {
+   "answer": "Steph Tisdell",
+   "tier": 3
+  },
+  {
+   "answer": "Andrew Denton",
+   "tier": 3
+  },
+  {
+   "answer": "Garry McDonald",
+   "aliases": [
+    "Norman Gunston"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Max Gillies",
+   "tier": 3
+  },
+  {
+   "answer": "Wendy Harmer",
+   "tier": 3
+  },
+  {
+   "answer": "Mark Mitchell",
+   "aliases": [
+    "Con the Fruiterer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Norman Wisdom",
+   "tier": 3
+  },
+  {
+   "answer": "Les Dawson",
+   "tier": 3
+  },
+  {
+   "answer": "Ken Dodd",
+   "tier": 3
+  },
+  {
+   "answer": "Frankie Howerd",
+   "tier": 3
+  },
+  {
+   "answer": "Kenneth Williams",
+   "tier": 3
+  },
+  {
+   "answer": "Sid James",
+   "tier": 3
+  },
+  {
+   "answer": "Max Wall",
+   "tier": 3
+  },
+  {
+   "answer": "Arthur Askey",
+   "tier": 3
+  },
+  {
+   "answer": "Tony Hancock",
+   "tier": 3
+  },
+  {
+   "answer": "Harry Hill",
+   "tier": 3
+  },
+  {
+   "answer": "Vic Reeves",
+   "aliases": [
+    "Bob Mortimer",
+    "Reeves and Mortimer",
+    "Vic and Bob"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Paul Merton",
+   "tier": 3
+  },
+  {
+   "answer": "Jack Dee",
+   "tier": 3
+  },
+  {
+   "answer": "Sean Lock",
+   "tier": 3
+  },
+  {
+   "answer": "Stewart Lee",
+   "tier": 3
+  },
+  {
+   "answer": "Richard Herring",
+   "tier": 3
+  },
+  {
+   "answer": "Mark Watson",
+   "tier": 3
+  },
+  {
+   "answer": "Josh Widdicombe",
+   "tier": 3
+  },
+  {
+   "answer": "Rob Beckett",
+   "tier": 3
+  },
+  {
+   "answer": "Micky Flanagan",
+   "tier": 3
+  },
+  {
+   "answer": "Sara Pascoe",
+   "tier": 3
+  },
+  {
+   "answer": "Katherine Ryan",
+   "tier": 3
+  },
+  {
+   "answer": "Aisling Bea",
+   "tier": 3
+  },
+  {
+   "answer": "Nish Kumar",
+   "tier": 3
+  },
+  {
+   "answer": "Ed Gamble",
+   "tier": 3
+  },
+  {
+   "answer": "Mo Gilligan",
+   "tier": 3
+  },
+  {
+   "answer": "Bridget Christie",
+   "tier": 3
+  },
+  {
+   "answer": "Joe Pasquale",
+   "tier": 3
+  },
+  {
+   "answer": "Tim Vine",
+   "tier": 3
+  },
+  {
+   "answer": "Milton Jones",
+   "tier": 3
+  },
+  {
+   "answer": "Harry Enfield",
+   "tier": 3
+  },
+  {
+   "answer": "Paul Whitehouse",
+   "tier": 3
+  },
+  {
+   "answer": "Catherine Tate",
+   "tier": 3
+  },
+  {
+   "answer": "Jasper Carrott",
+   "tier": 3
+  },
+  {
+   "answer": "Billy Crystal",
+   "tier": 3
+  },
+  {
+   "answer": "Martin Short",
+   "tier": 3
+  },
+  {
+   "answer": "John Candy",
+   "tier": 3
+  },
+  {
+   "answer": "Eugene Levy",
+   "tier": 3
+  },
+  {
+   "answer": "Catherine O'Hara",
+   "tier": 3
+  },
+  {
+   "answer": "Dan Levy",
+   "tier": 3
+  },
+  {
+   "answer": "Phil Hartman",
+   "tier": 3
+  },
+  {
+   "answer": "Jack Black",
+   "tier": 3
+  },
+  {
+   "answer": "Ben Stiller",
+   "tier": 3
+  },
+  {
+   "answer": "Zach Galifianakis",
+   "tier": 3
+  },
+  {
+   "answer": "Aziz Ansari",
+   "tier": 3
+  },
+  {
+   "answer": "Hannibal Buress",
+   "tier": 3
+  },
+  {
+   "answer": "Wanda Sykes",
+   "tier": 3
+  },
+  {
+   "answer": "Margaret Cho",
+   "tier": 3
+  },
+  {
+   "answer": "Tig Notaro",
+   "tier": 3
+  },
+  {
+   "answer": "Maria Bamford",
+   "tier": 3
+  },
+  {
+   "answer": "Nate Bargatze",
+   "tier": 3
+  },
+  {
+   "answer": "Taylor Tomlinson",
+   "tier": 3
+  },
+  {
+   "answer": "Matt Rife",
+   "tier": 3
+  },
+  {
+   "answer": "Iliza Shlesinger",
+   "tier": 3
+  },
+  {
+   "answer": "Patton Oswalt",
+   "tier": 3
+  },
+  {
+   "answer": "Marc Maron",
+   "tier": 3
+  },
+  {
+   "answer": "Paul Reiser",
+   "tier": 3
+  },
+  {
+   "answer": "Ron White",
+   "tier": 3
+  },
+  {
+   "answer": "Bob Newhart",
+   "tier": 3
+  },
+  {
+   "answer": "Lenny Bruce",
+   "tier": 3
+  },
+  {
+   "answer": "Mort Sahl",
+   "tier": 3
+  },
+  {
+   "answer": "Moms Mabley",
+   "tier": 3
+  },
+  {
+   "answer": "Redd Foxx",
+   "tier": 3
+  },
+  {
+   "answer": "Flip Wilson",
+   "tier": 3
+  },
+  {
+   "answer": "Sid Caesar",
+   "tier": 3
+  },
+  {
+   "answer": "Milton Berle",
+   "tier": 3
+  },
+  {
+   "answer": "Red Skelton",
+   "tier": 3
+  },
+  {
+   "answer": "Harold Lloyd",
+   "tier": 3
+  },
+  {
+   "answer": "W. C. Fields",
+   "tier": 3
+  },
+  {
+   "answer": "Mae West",
+   "tier": 3
+  },
+  {
+   "answer": "Jacques Tati",
+   "tier": 3
+  },
+  {
+   "answer": "Louis de Funès",
+   "tier": 3
+  },
+  {
+   "answer": "Fernandel",
+   "tier": 3
+  },
+  {
+   "answer": "Totò",
+   "tier": 3
+  },
+  {
+   "answer": "Roberto Benigni",
+   "tier": 3
+  },
+  {
+   "answer": "Cantinflas",
+   "tier": 3
+  },
+  {
+   "answer": "Chespirito",
+   "tier": 3
+  },
+  {
+   "answer": "Rowan and Martin",
+   "tier": 3
+  },
+  {
+   "answer": "Key and Peele",
+   "aliases": [
+    "Keegan-Michael Key",
+    "Jordan Peele"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nick Kroll",
+   "tier": 3
+  },
+  {
+   "answer": "John Bishop",
+   "tier": 3
+  },
+  {
+   "answer": "Joseph Grimaldi",
+   "tier": 6,
+   "lore": "An English clown of the early 1800s who made the face-painted clown famous. Clowns are still nicknamed Joeys after him."
+  },
+  {
+   "answer": "Dan Leno",
+   "tier": 6,
+   "lore": "A star of the London music halls in the 1890s, once called the funniest man on earth. He played the pantomime dame at Drury Lane for years."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Comedian",
+   "aliases": [
+    "Comic",
+    "Clown",
+    "Comedy",
+    "Stand-up",
+    "Jester"
+   ],
+   "reason": "Which comedian? The deep wants a name."
+  }
+ ],
+ "section": "Starters"
+}

@@ -1,0 +1,36 @@
+id: law-shopper-rights
+text: Name a right you have when you buy something in Australia.
+flavor: The merchant swore the lantern would never go out. It died the night the ship sank. Nobody got a refund.
+rules: Any consumer right or protection shoppers have under Australian law, in everyday words.
+section: Contracts
+---
+1 Refund | Get a refund | Money back | Get your money back | Right to a refund
+1 Repair | Get it fixed | Get it repaired | Free repair
+1 Replacement | Swap it | Exchange | Get a new one | Replace it
+1 Warranty | Guarantee | Consumer guarantee | Consumer guarantees | Manufacturer's warranty
+1 Receipt | Get a receipt | Proof of purchase | Tax invoice
+1 Safe products | Safety | Product safety | Products must be safe
+2 Honest advertising | No false advertising | No misleading ads | Truthful ads | Not being lied to
+2 Fit for purpose | Does what it should | Works properly | Acceptable quality | Good quality
+2 Matches the description | As described | Matches the picture | Matches the sample
+2 Displayed price | Pay the shelf price | Price on the label | Lowest marked price | Fair price | Correct price | Price
+2 Cooling-off period | Cool-off period | Change your mind | Cancel the contract :: Some sales, like door-to-door deals, come with a cooling-off period of at least 10 business days.
+2 Complain | Make a complaint | Fair Trading | Consumer Affairs | ACCC | Ombudsman
+2 Privacy | Data privacy | Keep your details private
+2 Unsolicited goods | No paying for things you didn't order
+2 Chargeback | Credit card chargeback | Dispute the charge
+2 Recalls | Product recall | Recalled products
+2 Fair contracts | No unfair terms | Unfair contract terms
+2 Spare parts | Repair facilities
+2 Clear prices | Total price | No hidden fees | No drip pricing
+2 Lay-by rights | Cancel a lay-by | Lay-by | Layby
+2 Tribunal | Small claims | NCAT | VCAT | Take them to court
+2 Title | Clear title | Owning what you bought
+2 No pressure selling | No harassment | No bullying sales
+2 Information | Labels | Ingredients | Country of origin labels | Allergen labels
+2 Express warranties | Promises the seller makes
+2 Unit pricing | Price per kilo :: Big Australian supermarkets must show unit prices, like the price per 100 grams, so you can compare sizes.
+2 Scams | Protection from scams
+3 Major failure :: Under consumer law, if a product has a "major failure" you can choose a refund or a replacement, not just a repair.
+6 Australian Consumer Law | ACL | Consumer law :: The Australian Consumer Law, which sets out these rights nationally, took effect on 1 January 2011.
+x Store credit only | No refunds | Change of mind refund :: Shops can say "no refunds for change of mind", but never "no refunds" if a product is faulty.

@@ -1,0 +1,1102 @@
+{
+ "id": "history-vampires",
+ "text": "Name a famous vampire, or a vampire-like creature.",
+ "category": "myth",
+ "flavor": "Fangs, capes and a dislike of garlic. The deep, which never sees the sun, understands them completely.",
+ "rules": "Any vampire from fiction, film, TV or folklore, or a blood-drinking creature of legend, by name.",
+ "answers": [
+  {
+   "answer": "Dracula",
+   "aliases": [
+    "Count Dracula",
+    "Vlad Dracula",
+    "Drac",
+    "Count Dracul",
+    "Drakula",
+    "Bram Stoker's Dracula",
+    "Dracula Untold"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Edward Cullen",
+   "aliases": [
+    "Edward",
+    "Edward Anthony Masen Cullen"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Nosferatu",
+   "aliases": [
+    "Count Orlok",
+    "Orlok",
+    "Count Orloc",
+    "Graf Orlok"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Count von Count",
+   "aliases": [
+    "The Count",
+    "Count Count",
+    "Sesame Street Count",
+    "The Count from Sesame Street"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lestat",
+   "aliases": [
+    "Lestat de Lioncourt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Louis",
+   "aliases": [
+    "Louis de Pointe du Lac"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Claudia",
+   "tier": 2
+  },
+  {
+   "answer": "Bella Swan",
+   "aliases": [
+    "Bella Cullen",
+    "Bella"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alice Cullen",
+   "tier": 2
+  },
+  {
+   "answer": "Jasper Hale",
+   "tier": 2
+  },
+  {
+   "answer": "Rosalie Hale",
+   "tier": 2
+  },
+  {
+   "answer": "Emmett Cullen",
+   "tier": 2
+  },
+  {
+   "answer": "Carlisle Cullen",
+   "tier": 2
+  },
+  {
+   "answer": "Esme Cullen",
+   "tier": 2
+  },
+  {
+   "answer": "The Cullens",
+   "tier": 2
+  },
+  {
+   "answer": "Spike",
+   "aliases": [
+    "William the Bloody"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Angel",
+   "aliases": [
+    "Angelus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Drusilla",
+   "tier": 2
+  },
+  {
+   "answer": "Darla",
+   "tier": 2
+  },
+  {
+   "answer": "Damon Salvatore",
+   "tier": 2
+  },
+  {
+   "answer": "Stefan Salvatore",
+   "tier": 2
+  },
+  {
+   "answer": "Katherine Pierce",
+   "tier": 2
+  },
+  {
+   "answer": "Klaus Mikaelson",
+   "tier": 2,
+   "aliases": [
+    "Niklaus",
+    "Niklaus Mikaelson"
+   ]
+  },
+  {
+   "answer": "Eric Northman",
+   "tier": 2
+  },
+  {
+   "answer": "Bill Compton",
+   "tier": 2
+  },
+  {
+   "answer": "Blade",
+   "aliases": [
+    "Eric Brooks",
+    "Blade the Vampire Hunter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Selene",
+   "tier": 2
+  },
+  {
+   "answer": "Carmilla",
+   "aliases": [
+    "Carmilla Karnstein",
+    "Mircalla"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lord Ruthven",
+   "aliases": [
+    "Ruthven",
+    "The Vampyre"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Varney the Vampire",
+   "aliases": [
+    "Varney",
+    "Sir Francis Varney"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Barnabas Collins",
+   "aliases": [
+    "Barnabas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Count Duckula",
+   "aliases": [
+    "Duckula"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Count Chocula",
+   "tier": 2
+  },
+  {
+   "answer": "Vlad the Impaler",
+   "aliases": [
+    "Vlad Tepes",
+    "Vlad III"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "The real prince behind Dracula's name, not a vampire himself. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Elizabeth Báthory",
+   "aliases": [
+    "Blood Countess"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A real countess said to have bathed in blood, not a vampire. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Mavis",
+   "aliases": [
+    "Mavis Dracula"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Morbius",
+   "aliases": [
+    "Michael Morbius",
+    "Morbius the Living Vampire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vampirella",
+   "tier": 2
+  },
+  {
+   "answer": "Akasha",
+   "tier": 2
+  },
+  {
+   "answer": "Armand",
+   "tier": 2
+  },
+  {
+   "answer": "Marius",
+   "tier": 2
+  },
+  {
+   "answer": "Kurt Barlow",
+   "aliases": [
+    "Barlow"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eli",
+   "tier": 3,
+   "aliases": [
+    "Let the Right One In"
+   ]
+  },
+  {
+   "answer": "Laszlo",
+   "tier": 3
+  },
+  {
+   "answer": "Nadja",
+   "tier": 3
+  },
+  {
+   "answer": "Nandor",
+   "tier": 3
+  },
+  {
+   "answer": "Colin Robinson",
+   "tier": 3
+  },
+  {
+   "answer": "Guillermo",
+   "tier": 3
+  },
+  {
+   "answer": "Viago",
+   "tier": 3
+  },
+  {
+   "answer": "Vladislav",
+   "tier": 3
+  },
+  {
+   "answer": "Deacon",
+   "tier": 3
+  },
+  {
+   "answer": "Petyr",
+   "tier": 3
+  },
+  {
+   "answer": "David",
+   "tier": 3,
+   "aliases": [
+    "The Lost Boys"
+   ]
+  },
+  {
+   "answer": "Jerry Dandrige",
+   "tier": 3,
+   "aliases": [
+    "Fright Night",
+    "Jerry Dandridge"
+   ]
+  },
+  {
+   "answer": "Santanico Pandemonium",
+   "tier": 3
+  },
+  {
+   "answer": "Alucard",
+   "aliases": [
+    "Adrian Tepes",
+    "Arucard"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Seras Victoria",
+   "aliases": [
+    "Seras"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bunnicula",
+   "tier": 3
+  },
+  {
+   "answer": "Strigoi",
+   "aliases": [
+    "Strigoi mort",
+    "Strigoi viu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Upir",
+   "aliases": [
+    "Upyr",
+    "Upiór"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Moroi",
+   "tier": 3
+  },
+  {
+   "answer": "Nachzehrer",
+   "tier": 3
+  },
+  {
+   "answer": "Chupacabra",
+   "aliases": [
+    "Goat sucker"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jiangshi",
+   "aliases": [
+    "Hopping vampire",
+    "Chinese hopping vampire",
+    "Kyonshi",
+    "Goeng si"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aswang",
+   "aliases": [
+    "Asuang"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Manananggal",
+   "aliases": [
+    "Mananangal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Penanggalan",
+   "aliases": [
+    "Penanggal",
+    "Krasue"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pontianak",
+   "aliases": [
+    "Kuntilanak",
+    "Langsuir",
+    "Langsuyar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rakshasa",
+   "tier": 3
+  },
+  {
+   "answer": "Vetala",
+   "aliases": [
+    "Betaal",
+    "Vetal",
+    "Baital"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lamia",
+   "aliases": [
+    "Lamiae"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Empusa",
+   "tier": 3
+  },
+  {
+   "answer": "Lilith",
+   "tier": 3
+  },
+  {
+   "answer": "Asanbosam",
+   "tier": 3
+  },
+  {
+   "answer": "Adze",
+   "tier": 3
+  },
+  {
+   "answer": "Impundulu",
+   "tier": 3
+  },
+  {
+   "answer": "Yara-ma-yha-who",
+   "tier": 3
+  },
+  {
+   "answer": "Mosquito",
+   "aliases": [
+    "Mosquitoes"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The real blood-drinker. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Vampire bat",
+   "aliases": [
+    "Vampire bats"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A real blood-drinker. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Leech",
+   "aliases": [
+    "Leeches"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A real blood-drinker. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Vampire squid",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Neither a vampire nor a squid, but the deep's own creature. Allowed."
+    }
+   ]
+  },
+  {
+   "answer": "Arnold Paole",
+   "tier": 6,
+   "lore": "A Serbian soldier said to have risen from the grave in the 1720s. Austrian officials dug him up, and their report made the word vampire famous across Europe."
+  },
+  {
+   "answer": "Count Magnus",
+   "tier": 3
+  },
+  {
+   "answer": "Kol Mikaelson",
+   "tier": 3
+  },
+  {
+   "answer": "Elijah Mikaelson",
+   "tier": 3
+  },
+  {
+   "answer": "Rebekah Mikaelson",
+   "tier": 3
+  },
+  {
+   "answer": "Caroline Forbes",
+   "tier": 3
+  },
+  {
+   "answer": "Enzo",
+   "tier": 3
+  },
+  {
+   "answer": "Pearl",
+   "tier": 3
+  },
+  {
+   "answer": "Lexi",
+   "tier": 3
+  },
+  {
+   "answer": "Silas",
+   "tier": 3
+  },
+  {
+   "answer": "Marcel Gerard",
+   "tier": 3
+  },
+  {
+   "answer": "Tyler Lockwood",
+   "tier": 3
+  },
+  {
+   "answer": "Jessica Hamby",
+   "tier": 3
+  },
+  {
+   "answer": "Pam Swynford De Beaufort",
+   "tier": 3,
+   "aliases": [
+    "Pam"
+   ]
+  },
+  {
+   "answer": "Godric",
+   "tier": 3
+  },
+  {
+   "answer": "Russell Edgington",
+   "tier": 3
+  },
+  {
+   "answer": "Viktor",
+   "tier": 3
+  },
+  {
+   "answer": "Marcus Corvinus",
+   "tier": 3
+  },
+  {
+   "answer": "Amelia",
+   "tier": 3
+  },
+  {
+   "answer": "Kraven",
+   "tier": 3
+  },
+  {
+   "answer": "Michael Corvin",
+   "tier": 3
+  },
+  {
+   "answer": "Aro",
+   "tier": 3
+  },
+  {
+   "answer": "Caius",
+   "tier": 3
+  },
+  {
+   "answer": "Marcus",
+   "tier": 3
+  },
+  {
+   "answer": "Jane",
+   "tier": 3
+  },
+  {
+   "answer": "Alec",
+   "tier": 3
+  },
+  {
+   "answer": "Victoria",
+   "tier": 3
+  },
+  {
+   "answer": "James",
+   "tier": 3
+  },
+  {
+   "answer": "Laurent",
+   "tier": 3
+  },
+  {
+   "answer": "Riley",
+   "tier": 3
+  },
+  {
+   "answer": "Renesmee",
+   "tier": 3,
+   "aliases": [
+    "Renesmee Cullen"
+   ]
+  },
+  {
+   "answer": "Bree Tanner",
+   "tier": 3
+  },
+  {
+   "answer": "Volturi",
+   "tier": 3
+  },
+  {
+   "answer": "Deacon Frost",
+   "tier": 3
+  },
+  {
+   "answer": "Dragonetti",
+   "tier": 3
+  },
+  {
+   "answer": "Nyssa",
+   "tier": 3
+  },
+  {
+   "answer": "Reinhardt",
+   "tier": 3
+  },
+  {
+   "answer": "Jared Nomak",
+   "tier": 3,
+   "aliases": [
+    "Nomak"
+   ]
+  },
+  {
+   "answer": "Danica Talos",
+   "tier": 3
+  },
+  {
+   "answer": "Drake",
+   "tier": 3
+  },
+  {
+   "answer": "Harmony Kendall",
+   "tier": 3,
+   "aliases": [
+    "Harmony"
+   ]
+  },
+  {
+   "answer": "The Master",
+   "tier": 3
+  },
+  {
+   "answer": "The Anointed One",
+   "tier": 3
+  },
+  {
+   "answer": "Mr Trick",
+   "tier": 3
+  },
+  {
+   "answer": "Mitchell",
+   "tier": 3
+  },
+  {
+   "answer": "Hal Yorke",
+   "tier": 3
+  },
+  {
+   "answer": "Herrick",
+   "tier": 3
+  },
+  {
+   "answer": "Aidan Waite",
+   "tier": 3
+  },
+  {
+   "answer": "Saya",
+   "tier": 3
+  },
+  {
+   "answer": "Kain",
+   "tier": 3
+  },
+  {
+   "answer": "Raziel",
+   "tier": 3
+  },
+  {
+   "answer": "Vampire Hunter D",
+   "tier": 3
+  },
+  {
+   "answer": "Shinobu Oshino",
+   "tier": 3,
+   "aliases": [
+    "Shinobu"
+   ]
+  },
+  {
+   "answer": "Kiss-Shot Acerola-Orion Heart-Under-Blade",
+   "tier": 3
+  },
+  {
+   "answer": "Kaname Kuran",
+   "tier": 3
+  },
+  {
+   "answer": "Zero Kiryu",
+   "tier": 3
+  },
+  {
+   "answer": "Krul Tepes",
+   "tier": 3
+  },
+  {
+   "answer": "Mikaela Hyakuya",
+   "tier": 3
+  },
+  {
+   "answer": "Dio Brando",
+   "tier": 3,
+   "aliases": [
+    "Dio"
+   ]
+  },
+  {
+   "answer": "Remilia Scarlet",
+   "tier": 3
+  },
+  {
+   "answer": "Flandre Scarlet",
+   "tier": 3
+  },
+  {
+   "answer": "Moka Akashiya",
+   "tier": 3
+  },
+  {
+   "answer": "Karin Maaka",
+   "tier": 3
+  },
+  {
+   "answer": "Grandpa Munster",
+   "tier": 3
+  },
+  {
+   "answer": "Lily Munster",
+   "tier": 3
+  },
+  {
+   "answer": "Vampira",
+   "tier": 3
+  },
+  {
+   "answer": "Lady Dimitrescu",
+   "tier": 3,
+   "aliases": [
+    "Alcina Dimitrescu"
+   ]
+  },
+  {
+   "answer": "Marceline",
+   "tier": 3,
+   "aliases": [
+    "Marceline the Vampire Queen"
+   ]
+  },
+  {
+   "answer": "Draculaura",
+   "tier": 3
+  },
+  {
+   "answer": "Vampirina",
+   "tier": 3
+  },
+  {
+   "answer": "Evil Ed",
+   "tier": 3
+  },
+  {
+   "answer": "Max",
+   "tier": 3
+  },
+  {
+   "answer": "Star",
+   "tier": 3
+  },
+  {
+   "answer": "Marko",
+   "tier": 3
+  },
+  {
+   "answer": "Paul",
+   "tier": 3
+  },
+  {
+   "answer": "Dwayne",
+   "tier": 3
+  },
+  {
+   "answer": "Mae",
+   "tier": 3
+  },
+  {
+   "answer": "Severen",
+   "tier": 3
+  },
+  {
+   "answer": "Jesse Hooker",
+   "tier": 3
+  },
+  {
+   "answer": "Diamondback",
+   "tier": 3
+  },
+  {
+   "answer": "Lothos",
+   "tier": 3
+  },
+  {
+   "answer": "Miriam Blaylock",
+   "tier": 3
+  },
+  {
+   "answer": "John Blaylock",
+   "tier": 3
+  },
+  {
+   "answer": "Sarah Roberts",
+   "tier": 3
+  },
+  {
+   "answer": "Abby",
+   "tier": 3
+  },
+  {
+   "answer": "Baobhan sith",
+   "tier": 3
+  },
+  {
+   "answer": "Dearg-due",
+   "tier": 3
+  },
+  {
+   "answer": "Lilitu",
+   "tier": 3
+  },
+  {
+   "answer": "Estries",
+   "tier": 3
+  },
+  {
+   "answer": "Strix",
+   "tier": 3,
+   "aliases": [
+    "Striga"
+   ]
+  },
+  {
+   "answer": "Vrykolakas",
+   "tier": 3
+  },
+  {
+   "answer": "Kudlak",
+   "tier": 3
+  },
+  {
+   "answer": "Mullo",
+   "tier": 3
+  },
+  {
+   "answer": "Dhampir",
+   "tier": 3,
+   "aliases": [
+    "Dhampyr"
+   ]
+  },
+  {
+   "answer": "Ekimmu",
+   "tier": 3
+  },
+  {
+   "answer": "Tlahuelpuchi",
+   "tier": 3
+  },
+  {
+   "answer": "Soucouyant",
+   "tier": 3,
+   "aliases": [
+    "Soucriant"
+   ]
+  },
+  {
+   "answer": "Loogaroo",
+   "tier": 3
+  },
+  {
+   "answer": "Obayifo",
+   "tier": 3
+  },
+  {
+   "answer": "Camazotz",
+   "tier": 3
+  },
+  {
+   "answer": "Pishacha",
+   "tier": 3
+  },
+  {
+   "answer": "Brahmarakshasa",
+   "tier": 3
+  },
+  {
+   "answer": "Mandurugo",
+   "tier": 3
+  },
+  {
+   "answer": "Draugr",
+   "tier": 3
+  },
+  {
+   "answer": "Abhartach",
+   "tier": 3
+  },
+  {
+   "answer": "Leanan sidhe",
+   "tier": 3
+  },
+  {
+   "answer": "Nukekubi",
+   "tier": 3
+  },
+  {
+   "answer": "Ramanga",
+   "tier": 3
+  },
+  {
+   "answer": "Peuchen",
+   "tier": 3
+  },
+  {
+   "answer": "Bruxa",
+   "tier": 3
+  },
+  {
+   "answer": "Civateteo",
+   "tier": 3
+  },
+  {
+   "answer": "Vlad Dracul",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Real people tied to vampire panic or vampire nicknames, not true vampires. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Peter Plogojowitz",
+   "tier": 3,
+   "aliases": [
+    "Petar Blagojević"
+   ],
+   "lenient": [
+    {
+     "line": "Real people tied to vampire panic or vampire nicknames, not true vampires. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Mercy Brown",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Real people tied to vampire panic or vampire nicknames, not true vampires. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Highgate Vampire",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Real people tied to vampire panic or vampire nicknames, not true vampires. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Fritz Haarmann",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Real people tied to vampire panic or vampire nicknames, not true vampires. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Peter Kürten",
+   "tier": 3,
+   "aliases": [
+    "Vampire of Düsseldorf"
+   ],
+   "lenient": [
+    {
+     "line": "Real people tied to vampire panic or vampire nicknames, not true vampires. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Richard Chase",
+   "tier": 3,
+   "aliases": [
+    "Vampire of Sacramento"
+   ],
+   "lenient": [
+    {
+     "line": "Real people tied to vampire panic or vampire nicknames, not true vampires. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Sacramento Vampire",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Real people tied to vampire panic or vampire nicknames, not true vampires. The deep allows it."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Vampire",
+   "aliases": [
+    "Vampires",
+    "Fangs",
+    "Blood",
+    "Coffin",
+    "Garlic",
+    "Stake",
+    "Werewolf",
+    "Zombie",
+    "Ghost"
+   ],
+   "reason": "Which one? The deep wants a name."
+  },
+  {
+   "answer": "Van Helsing",
+   "aliases": [
+    "Abraham Van Helsing",
+    "Buffy",
+    "Buffy Summers",
+    "Jonathan Harker",
+    "Mina Harker",
+    "Renfield"
+   ],
+   "reason": "A hunter or victim of vampires, not a vampire."
+  }
+ ],
+ "section": "World"
+}

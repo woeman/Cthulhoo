@@ -1,0 +1,1187 @@
+{
+ "id": "languages-jane-austen",
+ "text": "Name a novel or character by Jane Austen.",
+ "category": "culture",
+ "flavor": "A ball, a proposal, ten thousand a year. Even beneath the waves, a single man must want a wife.",
+ "rules": "Any novel or unfinished work by Jane Austen, or any of her characters, by title or name.",
+ "answers": [
+  {
+   "answer": "Pride and Prejudice",
+   "aliases": [
+    "Pride and Predjudice",
+    "Pride and Prejudise",
+    "P&P"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Emma",
+   "tier": 1
+  },
+  {
+   "answer": "Sense and Sensibility",
+   "aliases": [
+    "Sense and Sensability"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mr Darcy",
+   "aliases": [
+    "Darcy",
+    "Fitzwilliam Darcy",
+    "Mr Fitzwilliam Darcy"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Elizabeth Bennet",
+   "aliases": [
+    "Lizzy Bennet",
+    "Lizzie Bennet",
+    "Elizabeth",
+    "Lizzy",
+    "Eliza Bennet",
+    "Lizzie",
+    "Elizabeth Darcy"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Persuasion",
+   "tier": 1
+  },
+  {
+   "answer": "Mansfield Park",
+   "tier": 1
+  },
+  {
+   "answer": "Northanger Abbey",
+   "tier": 2
+  },
+  {
+   "answer": "Emma Woodhouse",
+   "aliases": [
+    "Woodhouse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mr Knightley",
+   "aliases": [
+    "Knightley",
+    "George Knightley"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jane Bennet",
+   "aliases": [
+    "Jane"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mr Bingley",
+   "aliases": [
+    "Bingley",
+    "Charles Bingley"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mr Wickham",
+   "aliases": [
+    "Wickham",
+    "George Wickham"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mr Collins",
+   "aliases": [
+    "Collins",
+    "William Collins"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lady Catherine de Bourgh",
+   "aliases": [
+    "Lady Catherine",
+    "De Bourgh",
+    "Anne de Bourgh",
+    "Lady Catherine De Burgh",
+    "Catherine de Bourgh"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mrs Bennet",
+   "aliases": [
+    "Mr Bennet",
+    "The Bennets",
+    "Bennet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lydia Bennet",
+   "aliases": [
+    "Lydia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kitty Bennet",
+   "aliases": [
+    "Kitty",
+    "Catherine Bennet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mary Bennet",
+   "aliases": [
+    "Mary"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Charlotte Lucas",
+   "aliases": [
+    "Charlotte Collins",
+    "Charlotte"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Caroline Bingley",
+   "aliases": [
+    "Miss Bingley"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Georgiana Darcy",
+   "aliases": [
+    "Georgiana"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Elinor Dashwood",
+   "aliases": [
+    "Elinor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marianne Dashwood",
+   "aliases": [
+    "Marianne"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Colonel Brandon",
+   "aliases": [
+    "Brandon",
+    "Christopher Brandon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Edward Ferrars",
+   "aliases": [
+    "Ferrars"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "John Willoughby",
+   "aliases": [
+    "Willoughby",
+    "Mr Willoughby"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lucy Steele",
+   "tier": 2
+  },
+  {
+   "answer": "Mrs Dashwood",
+   "tier": 2,
+   "aliases": [
+    "Fanny Dashwood",
+    "John Dashwood",
+    "Margaret Dashwood",
+    "Mrs Jennings",
+    "Sir John Middleton"
+   ]
+  },
+  {
+   "answer": "Robert Ferrars",
+   "tier": 2
+  },
+  {
+   "answer": "Anne Elliot",
+   "aliases": [
+    "Anne"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Captain Wentworth",
+   "aliases": [
+    "Wentworth",
+    "Frederick Wentworth"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sir Walter Elliot",
+   "tier": 2,
+   "aliases": [
+    "Elizabeth Elliot"
+   ]
+  },
+  {
+   "answer": "Mary Musgrove",
+   "tier": 2,
+   "aliases": [
+    "Louisa Musgrove",
+    "Henrietta Musgrove",
+    "Charles Musgrove"
+   ]
+  },
+  {
+   "answer": "Lady Russell",
+   "tier": 2
+  },
+  {
+   "answer": "Mr Elliot",
+   "tier": 2,
+   "aliases": [
+    "William Elliot"
+   ]
+  },
+  {
+   "answer": "Admiral Croft",
+   "tier": 2,
+   "aliases": [
+    "Mrs Croft",
+    "Sophia Croft"
+   ]
+  },
+  {
+   "answer": "Captain Benwick",
+   "tier": 2,
+   "aliases": [
+    "Captain Harville"
+   ]
+  },
+  {
+   "answer": "Mrs Clay",
+   "tier": 2,
+   "aliases": [
+    "Mrs Smith"
+   ]
+  },
+  {
+   "answer": "Fanny Price",
+   "aliases": [
+    "Fanny"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Edmund Bertram",
+   "aliases": [
+    "Edmund"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Henry Crawford",
+   "aliases": [
+    "Mary Crawford",
+    "The Crawfords"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sir Thomas Bertram",
+   "aliases": [
+    "Lady Bertram",
+    "Tom Bertram",
+    "Maria Bertram",
+    "Julia Bertram",
+    "Mrs Norris",
+    "Mr Rushworth",
+    "William Price",
+    "Mr Yates"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Catherine Morland",
+   "aliases": [
+    "Catherine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Henry Tilney",
+   "tier": 2,
+   "aliases": [
+    "Tilney"
+   ]
+  },
+  {
+   "answer": "Eleanor Tilney",
+   "tier": 2
+  },
+  {
+   "answer": "General Tilney",
+   "tier": 2
+  },
+  {
+   "answer": "Frederick Tilney",
+   "tier": 2,
+   "aliases": [
+    "Captain Tilney"
+   ]
+  },
+  {
+   "answer": "Isabella Thorpe",
+   "tier": 2
+  },
+  {
+   "answer": "John Thorpe",
+   "tier": 2
+  },
+  {
+   "answer": "Mrs Allen",
+   "tier": 2
+  },
+  {
+   "answer": "Mr Allen",
+   "tier": 2
+  },
+  {
+   "answer": "Harriet Smith",
+   "aliases": [
+    "Harriet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Frank Churchill",
+   "aliases": [
+    "Churchill"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jane Fairfax",
+   "tier": 3
+  },
+  {
+   "answer": "Miss Bates",
+   "tier": 3
+  },
+  {
+   "answer": "Mrs Elton",
+   "tier": 3,
+   "aliases": [
+    "Mr Elton",
+    "Augusta Elton",
+    "Philip Elton"
+   ]
+  },
+  {
+   "answer": "Mr Woodhouse",
+   "tier": 3,
+   "aliases": [
+    "Henry Woodhouse"
+   ]
+  },
+  {
+   "answer": "Mrs Weston",
+   "tier": 3,
+   "aliases": [
+    "Mr Weston",
+    "Anne Taylor"
+   ]
+  },
+  {
+   "answer": "Miss Taylor",
+   "tier": 3
+  },
+  {
+   "answer": "Robert Martin",
+   "tier": 3
+  },
+  {
+   "answer": "Isabella Knightley",
+   "tier": 3,
+   "aliases": [
+    "John Knightley"
+   ]
+  },
+  {
+   "answer": "Colonel Fitzwilliam",
+   "tier": 3
+  },
+  {
+   "answer": "Mrs Gardiner",
+   "tier": 3,
+   "aliases": [
+    "Mr Gardiner",
+    "Edward Gardiner"
+   ]
+  },
+  {
+   "answer": "Sir William Lucas",
+   "tier": 3
+  },
+  {
+   "answer": "Mrs Phillips",
+   "tier": 3,
+   "aliases": [
+    "Mrs Hurst",
+    "Mr Hurst",
+    "Mrs Reynolds",
+    "Louisa Hurst"
+   ]
+  },
+  {
+   "answer": "Sanditon",
+   "aliases": [
+    "Charlotte Heywood",
+    "Sidney Parker",
+    "Lady Denham"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lady Susan",
+   "aliases": [
+    "Lady Susan Vernon",
+    "The Watsons",
+    "Emma Watson"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Love and Freindship",
+   "aliases": [
+    "Love and Friendship",
+    "Juvenilia",
+    "The History of England"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Clueless",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Austen, in a new bonnet. The deep is charmed enough to let it in."
+    }
+   ]
+  },
+  {
+   "answer": "Cher Horowitz",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Austen, in a new bonnet. The deep is charmed enough to let it in."
+    }
+   ]
+  },
+  {
+   "answer": "Bridget Jones",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Austen, in a new bonnet. The deep is charmed enough to let it in."
+    }
+   ]
+  },
+  {
+   "answer": "Bridget Jones's Diary",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Austen, in a new bonnet. The deep is charmed enough to let it in."
+    }
+   ]
+  },
+  {
+   "answer": "Mark Darcy",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Austen, in a new bonnet. The deep is charmed enough to let it in."
+    }
+   ]
+  },
+  {
+   "answer": "Pride and Prejudice and Zombies",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Austen, in a new bonnet. The deep is charmed enough to let it in."
+    }
+   ]
+  },
+  {
+   "answer": "Death Comes to Pemberley",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Austen, in a new bonnet. The deep is charmed enough to let it in."
+    }
+   ]
+  },
+  {
+   "answer": "Longbourn",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Austen, in a new bonnet. The deep is charmed enough to let it in."
+    }
+   ]
+  },
+  {
+   "answer": "Austenland",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Austen, in a new bonnet. The deep is charmed enough to let it in."
+    }
+   ]
+  },
+  {
+   "answer": "Lost in Austen",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Austen, in a new bonnet. The deep is charmed enough to let it in."
+    }
+   ]
+  },
+  {
+   "answer": "Bride and Prejudice",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Austen, in a new bonnet. The deep is charmed enough to let it in."
+    }
+   ]
+  },
+  {
+   "answer": "Pemberley",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A house or place, not a person. The deep strolls in all the same."
+    }
+   ]
+  },
+  {
+   "answer": "Netherfield",
+   "tier": 3,
+   "aliases": [
+    "Netherfield Park"
+   ],
+   "lenient": [
+    {
+     "line": "A house or place, not a person. The deep strolls in all the same."
+    }
+   ]
+  },
+  {
+   "answer": "Rosings",
+   "tier": 3,
+   "aliases": [
+    "Rosings Park"
+   ],
+   "lenient": [
+    {
+     "line": "A house or place, not a person. The deep strolls in all the same."
+    }
+   ]
+  },
+  {
+   "answer": "Hartfield",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A house or place, not a person. The deep strolls in all the same."
+    }
+   ]
+  },
+  {
+   "answer": "Highbury",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A house or place, not a person. The deep strolls in all the same."
+    }
+   ]
+  },
+  {
+   "answer": "Donwell Abbey",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A house or place, not a person. The deep strolls in all the same."
+    }
+   ]
+  },
+  {
+   "answer": "Kellynch Hall",
+   "tier": 3,
+   "aliases": [
+    "Kellynch"
+   ],
+   "lenient": [
+    {
+     "line": "A house or place, not a person. The deep strolls in all the same."
+    }
+   ]
+  },
+  {
+   "answer": "Uppercross",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A house or place, not a person. The deep strolls in all the same."
+    }
+   ]
+  },
+  {
+   "answer": "Lyme Regis",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A house or place, not a person. The deep strolls in all the same."
+    }
+   ]
+  },
+  {
+   "answer": "Lyme",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A house or place, not a person. The deep strolls in all the same."
+    }
+   ]
+  },
+  {
+   "answer": "Bath",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A house or place, not a person. The deep strolls in all the same."
+    }
+   ]
+  },
+  {
+   "answer": "Barton Cottage",
+   "tier": 3,
+   "aliases": [
+    "Barton Park"
+   ],
+   "lenient": [
+    {
+     "line": "A house or place, not a person. The deep strolls in all the same."
+    }
+   ]
+  },
+  {
+   "answer": "Norland",
+   "tier": 3,
+   "aliases": [
+    "Norland Park"
+   ],
+   "lenient": [
+    {
+     "line": "A house or place, not a person. The deep strolls in all the same."
+    }
+   ]
+  },
+  {
+   "answer": "Cleveland",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A house or place, not a person. The deep strolls in all the same."
+    }
+   ]
+  },
+  {
+   "answer": "Delaford",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A house or place, not a person. The deep strolls in all the same."
+    }
+   ]
+  },
+  {
+   "answer": "Mansfield",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A house or place, not a person. The deep strolls in all the same."
+    }
+   ]
+  },
+  {
+   "answer": "Sotherton",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A house or place, not a person. The deep strolls in all the same."
+    }
+   ]
+  },
+  {
+   "answer": "Northanger",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A house or place, not a person. The deep strolls in all the same."
+    }
+   ]
+  },
+  {
+   "answer": "Meryton",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A house or place, not a person. The deep strolls in all the same."
+    }
+   ]
+  },
+  {
+   "answer": "Lambton",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A house or place, not a person. The deep strolls in all the same."
+    }
+   ]
+  },
+  {
+   "answer": "Colin Firth",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An actor, not a character. The deep has seen the lake scene too."
+    }
+   ]
+  },
+  {
+   "answer": "Keira Knightley",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An actor, not a character. The deep has seen the lake scene too."
+    }
+   ]
+  },
+  {
+   "answer": "Matthew Macfadyen",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An actor, not a character. The deep has seen the lake scene too."
+    }
+   ]
+  },
+  {
+   "answer": "Jennifer Ehle",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An actor, not a character. The deep has seen the lake scene too."
+    }
+   ]
+  },
+  {
+   "answer": "Emma Thompson",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An actor, not a character. The deep has seen the lake scene too."
+    }
+   ]
+  },
+  {
+   "answer": "Kate Winslet",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An actor, not a character. The deep has seen the lake scene too."
+    }
+   ]
+  },
+  {
+   "answer": "Gwyneth Paltrow",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An actor, not a character. The deep has seen the lake scene too."
+    }
+   ]
+  },
+  {
+   "answer": "Anya Taylor-Joy",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An actor, not a character. The deep has seen the lake scene too."
+    }
+   ]
+  },
+  {
+   "answer": "Mrs Grant",
+   "tier": 3
+  },
+  {
+   "answer": "Dr Grant",
+   "tier": 3
+  },
+  {
+   "answer": "Lady Middleton",
+   "tier": 3
+  },
+  {
+   "answer": "Anne Steele",
+   "tier": 3
+  },
+  {
+   "answer": "Nancy Steele",
+   "tier": 3
+  },
+  {
+   "answer": "Mrs Ferrars",
+   "tier": 3
+  },
+  {
+   "answer": "Mr Palmer",
+   "tier": 3
+  },
+  {
+   "answer": "Charlotte Palmer",
+   "tier": 3,
+   "aliases": [
+    "Mrs Palmer"
+   ]
+  },
+  {
+   "answer": "Thomas Palmer",
+   "tier": 3
+  },
+  {
+   "answer": "Miss Grey",
+   "tier": 3
+  },
+  {
+   "answer": "Mrs Smith of Allenham",
+   "tier": 3
+  },
+  {
+   "answer": "Eliza Williams",
+   "tier": 3
+  },
+  {
+   "answer": "James Morland",
+   "tier": 3
+  },
+  {
+   "answer": "Mrs Thorpe",
+   "tier": 3
+  },
+  {
+   "answer": "Mr Shepherd",
+   "tier": 3
+  },
+  {
+   "answer": "Dr Shirley",
+   "tier": 3
+  },
+  {
+   "answer": "Lady Dalrymple",
+   "tier": 3
+  },
+  {
+   "answer": "Miss Carteret",
+   "tier": 3
+  },
+  {
+   "answer": "Captain Wallis",
+   "tier": 3
+  },
+  {
+   "answer": "Mr Perry",
+   "tier": 3
+  },
+  {
+   "answer": "Mrs Goddard",
+   "tier": 3
+  },
+  {
+   "answer": "Mrs Cole",
+   "tier": 3
+  },
+  {
+   "answer": "Mr Cole",
+   "tier": 3
+  },
+  {
+   "answer": "Mrs Churchill",
+   "tier": 3
+  },
+  {
+   "answer": "Mr Dixon",
+   "tier": 3
+  },
+  {
+   "answer": "Colonel Campbell",
+   "tier": 3
+  },
+  {
+   "answer": "Mr Cox",
+   "tier": 3
+  },
+  {
+   "answer": "Mrs Bates",
+   "tier": 3
+  },
+  {
+   "answer": "Pug",
+   "tier": 6,
+   "lore": "Lady Bertram's lapdog in Mansfield Park. Fanny is once asked to take care that Pug does not get into the flower beds."
+  },
+  {
+   "answer": "Nurse Rooke",
+   "aliases": [
+    "Mrs Rooke"
+   ],
+   "tier": 6,
+   "lore": "The nurse in Persuasion who carries gossip between the sickrooms of Bath. Through her, Mrs Smith learns the truth about Mr Elliot."
+  },
+  {
+   "answer": "Henry Dashwood",
+   "tier": 4
+  },
+  {
+   "answer": "Mr Phillips",
+   "tier": 4
+  },
+  {
+   "answer": "Maria Lucas",
+   "tier": 4
+  },
+  {
+   "answer": "Colonel Forster",
+   "tier": 4
+  },
+  {
+   "answer": "Mrs Forster",
+   "tier": 4
+  },
+  {
+   "answer": "Mr Denny",
+   "tier": 4,
+   "aliases": [
+    "Denny"
+   ]
+  },
+  {
+   "answer": "Susan Price",
+   "tier": 4
+  },
+  {
+   "answer": "Mrs Rushworth",
+   "tier": 4
+  },
+  {
+   "answer": "Tom Parker",
+   "tier": 4
+  },
+  {
+   "answer": "Miss Lambe",
+   "tier": 4,
+   "aliases": [
+    "Georgiana Lambe"
+   ]
+  },
+  {
+   "answer": "Frederica Vernon",
+   "tier": 4
+  },
+  {
+   "answer": "Reginald De Courcy",
+   "tier": 4
+  },
+  {
+   "answer": "Volume the First",
+   "tier": 4
+  },
+  {
+   "answer": "Plan of a Novel",
+   "tier": 4
+  },
+  {
+   "answer": "Sir Charles Grandison",
+   "tier": 4
+  },
+  {
+   "answer": "Lesley Castle",
+   "tier": 4
+  },
+  {
+   "answer": "Catharine, or the Bower",
+   "tier": 4,
+   "aliases": [
+    "Catharine"
+   ]
+  },
+  {
+   "answer": "Elinor and Marianne",
+   "tier": 4
+  },
+  {
+   "answer": "First Impressions",
+   "tier": 4
+  },
+  {
+   "answer": "Susan",
+   "tier": 4
+  },
+  {
+   "answer": "The Elliots",
+   "tier": 4
+  },
+  {
+   "answer": "Hunsford",
+   "tier": 4
+  },
+  {
+   "answer": "Randalls",
+   "tier": 4
+  },
+  {
+   "answer": "Box Hill",
+   "tier": 4
+  },
+  {
+   "answer": "Combe Magna",
+   "tier": 4
+  },
+  {
+   "answer": "Camden Place",
+   "tier": 4
+  },
+  {
+   "answer": "Portsmouth",
+   "tier": 4
+  },
+  {
+   "answer": "Thornton Lacey",
+   "tier": 4
+  },
+  {
+   "answer": "Fullerton",
+   "tier": 4
+  },
+  {
+   "answer": "Woodston",
+   "tier": 4
+  },
+  {
+   "answer": "Steventon",
+   "tier": 4
+  },
+  {
+   "answer": "Chawton",
+   "tier": 4
+  },
+  {
+   "answer": "Becoming Jane",
+   "tier": 4
+  },
+  {
+   "answer": "Fire Island",
+   "tier": 4
+  },
+  {
+   "answer": "Mr Darcy's wet shirt",
+   "tier": 4,
+   "aliases": [
+    "Wet shirt"
+   ]
+  },
+  {
+   "answer": "Romola Garai",
+   "tier": 4
+  },
+  {
+   "answer": "Dakota Johnson",
+   "tier": 4
+  },
+  {
+   "answer": "Sally Hawkins",
+   "tier": 4
+  },
+  {
+   "answer": "Alan Rickman",
+   "tier": 4
+  },
+  {
+   "answer": "Hugh Grant",
+   "tier": 4
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Book",
+   "aliases": [
+    "Novel",
+    "Regency",
+    "Ball",
+    "Proposal",
+    "Romance",
+    "Bonnet",
+    "Austen",
+    "Jane Austen"
+   ],
+   "reason": "Which book or character? The deep wants a name."
+  },
+  {
+   "answer": "Jane Eyre",
+   "aliases": [
+    "Mr Rochester",
+    "Rochester",
+    "Heathcliff",
+    "Catherine Earnshaw",
+    "Wuthering Heights",
+    "Middlemarch",
+    "Little Women",
+    "Jo March",
+    "Bridgerton",
+    "Daphne Bridgerton"
+   ],
+   "reason": "A fine heroine, but not one of Austen's."
+  }
+ ],
+ "section": "Word play"
+}

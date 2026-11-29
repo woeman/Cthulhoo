@@ -1,0 +1,994 @@
+{
+ "id": "chemistry-coral-reef-animals",
+ "text": "Name an animal that lives on a coral reef.",
+ "category": "nature",
+ "flavor": "Colour on colour in the warm shallows, like a city of light. Past the drop-off, the colour stops.",
+ "rules": "Any animal found living on or around coral reefs, by its everyday name.",
+ "answers": [
+  {
+   "answer": "Clownfish",
+   "aliases": [
+    "Anemonefish",
+    "Nemo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Turtle",
+   "aliases": [
+    "Sea turtle",
+    "Turtles",
+    "Green turtle",
+    "Hawksbill turtle",
+    "Hawksbill",
+    "Loggerhead",
+    "Loggerhead turtle"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Shark",
+   "aliases": [
+    "Sharks",
+    "Reef shark",
+    "Whitetip reef shark",
+    "Blacktip reef shark",
+    "Grey reef shark"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Octopus",
+   "aliases": [
+    "Octopuses",
+    "Octopi",
+    "Blue-ringed octopus"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Starfish",
+   "aliases": [
+    "Sea star",
+    "Sea stars",
+    "Starfishes"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Coral",
+   "aliases": [
+    "Corals",
+    "Coral polyp",
+    "Polyp"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Stingray",
+   "aliases": [
+    "Stingrays",
+    "Ray",
+    "Rays",
+    "Manta ray",
+    "Manta"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Parrotfish",
+   "tier": 1
+  },
+  {
+   "answer": "Dory",
+   "aliases": [
+    "Blue tang",
+    "Regal tang",
+    "Palette surgeonfish",
+    "Tang"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Crab",
+   "aliases": [
+    "Crabs"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sea urchin",
+   "aliases": [
+    "Urchin",
+    "Urchins"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sea cucumber",
+   "aliases": [
+    "Sea cucumbers",
+    "Bêche-de-mer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sea anemone",
+   "aliases": [
+    "Anemone",
+    "Anemones"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jellyfish",
+   "aliases": [
+    "Jelly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eel",
+   "aliases": [
+    "Moray eel",
+    "Moray",
+    "Eels",
+    "Garden eel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lionfish",
+   "aliases": [
+    "Firefish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pufferfish",
+   "aliases": [
+    "Puffer",
+    "Blowfish",
+    "Toadfish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Butterflyfish",
+   "tier": 2
+  },
+  {
+   "answer": "Angelfish",
+   "aliases": [
+    "Emperor angelfish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grouper",
+   "aliases": [
+    "Groper",
+    "Giant grouper",
+    "Queensland groper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wrasse",
+   "aliases": [
+    "Humphead wrasse",
+    "Maori wrasse",
+    "Napoleon wrasse",
+    "Cleaner wrasse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Damselfish",
+   "aliases": [
+    "Damsel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Surgeonfish",
+   "tier": 2
+  },
+  {
+   "answer": "Triggerfish",
+   "aliases": [
+    "Picasso triggerfish",
+    "Humuhumunukunukuāpuaʻa",
+    "Humuhumu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boxfish",
+   "aliases": [
+    "Cowfish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Seahorse",
+   "aliases": [
+    "Seahorses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sea dragon",
+   "aliases": [
+    "Leafy sea dragon",
+    "Weedy sea dragon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pipefish",
+   "tier": 2
+  },
+  {
+   "answer": "Stonefish",
+   "tier": 2
+  },
+  {
+   "answer": "Scorpionfish",
+   "tier": 2
+  },
+  {
+   "answer": "Barracuda",
+   "aliases": [
+    "Barracudas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trevally",
+   "aliases": [
+    "Giant trevally",
+    "GT"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snapper",
+   "aliases": [
+    "Red emperor",
+    "Emperor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coral trout",
+   "tier": 2
+  },
+  {
+   "answer": "Cod",
+   "aliases": [
+    "Potato cod",
+    "Rock cod"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Goby",
+   "aliases": [
+    "Gobies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blenny",
+   "aliases": [
+    "Blennies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cardinalfish",
+   "tier": 2
+  },
+  {
+   "answer": "Squirrelfish",
+   "aliases": [
+    "Soldierfish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Moorish idol",
+   "tier": 2
+  },
+  {
+   "answer": "Rabbitfish",
+   "aliases": [
+    "Spinefoot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Unicornfish",
+   "tier": 2
+  },
+  {
+   "answer": "Batfish",
+   "tier": 2
+  },
+  {
+   "answer": "Sweetlips",
+   "tier": 2
+  },
+  {
+   "answer": "Fusilier",
+   "tier": 2
+  },
+  {
+   "answer": "Anthias",
+   "aliases": [
+    "Fairy basslet",
+    "Basslet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mandarinfish",
+   "aliases": [
+    "Mandarin dragonet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Frogfish",
+   "aliases": [
+    "Anglerfish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Remora",
+   "aliases": [
+    "Sucker fish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dugong",
+   "aliases": [
+    "Dugongs",
+    "Sea cow"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dolphin",
+   "aliases": [
+    "Dolphins"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Whale shark",
+   "tier": 3
+  },
+  {
+   "answer": "Nurse shark",
+   "aliases": [
+    "Tawny nurse shark"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hammerhead",
+   "aliases": [
+    "Hammerhead shark"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tiger shark",
+   "tier": 3
+  },
+  {
+   "answer": "Wobbegong",
+   "aliases": [
+    "Carpet shark"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Epaulette shark",
+   "aliases": [
+    "Walking shark"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zebra shark",
+   "aliases": [
+    "Leopard shark"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eagle ray",
+   "aliases": [
+    "Spotted eagle ray"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shovelnose ray",
+   "aliases": [
+    "Guitarfish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Squid",
+   "aliases": [
+    "Reef squid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cuttlefish",
+   "aliases": [
+    "Cuttlefishes",
+    "Flamboyant cuttlefish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nautilus",
+   "aliases": [
+    "Chambered nautilus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Giant clam",
+   "aliases": [
+    "Clam",
+    "Clams"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oyster",
+   "aliases": [
+    "Oysters",
+    "Pearl oyster"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nudibranch",
+   "aliases": [
+    "Sea slug",
+    "Sea slugs",
+    "Nudibranchs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sea snake",
+   "aliases": [
+    "Sea snakes",
+    "Sea krait"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lobster",
+   "aliases": [
+    "Crayfish",
+    "Painted crayfish",
+    "Rock lobster",
+    "Spiny lobster"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shrimp",
+   "aliases": [
+    "Prawn",
+    "Cleaner shrimp",
+    "Mantis shrimp",
+    "Pistol shrimp",
+    "Banded coral shrimp"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hermit crab",
+   "tier": 3
+  },
+  {
+   "answer": "Sponge",
+   "aliases": [
+    "Sponges",
+    "Sea sponge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Crown-of-thorns starfish",
+   "aliases": [
+    "Crown-of-thorns",
+    "COTS"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Feather star",
+   "aliases": [
+    "Crinoid",
+    "Sea lily"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brittle star",
+   "tier": 3
+  },
+  {
+   "answer": "Sea fan",
+   "aliases": [
+    "Gorgonian",
+    "Soft coral"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brain coral",
+   "aliases": [
+    "Staghorn coral",
+    "Plate coral",
+    "Mushroom coral",
+    "Fire coral"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Christmas tree worm",
+   "aliases": [
+    "Feather duster worm",
+    "Fan worm",
+    "Tubeworm"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Flatworm",
+   "aliases": [
+    "Marine flatworm"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cone snail",
+   "aliases": [
+    "Cone shell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cowrie",
+   "aliases": [
+    "Cowries",
+    "Tiger cowrie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Triton",
+   "aliases": [
+    "Giant triton",
+    "Triton's trumpet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Conch",
+   "aliases": [
+    "Spider conch"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Box jellyfish",
+   "aliases": [
+    "Irukandji",
+    "Sea wasp"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bluebottle",
+   "aliases": [
+    "Portuguese man o' war",
+    "Man o' war"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blue chromis",
+   "aliases": [
+    "Chromis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sergeant major",
+   "tier": 4
+  },
+  {
+   "answer": "Hawkfish",
+   "tier": 4
+  },
+  {
+   "answer": "Dottyback",
+   "tier": 4
+  },
+  {
+   "answer": "Jawfish",
+   "tier": 4
+  },
+  {
+   "answer": "Filefish",
+   "aliases": [
+    "Leatherjacket"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Porcupinefish",
+   "tier": 4
+  },
+  {
+   "answer": "Trumpetfish",
+   "tier": 4
+  },
+  {
+   "answer": "Cornetfish",
+   "tier": 4
+  },
+  {
+   "answer": "Flutemouth",
+   "tier": 4
+  },
+  {
+   "answer": "Ghost pipefish",
+   "tier": 4
+  },
+  {
+   "answer": "Pygmy seahorse",
+   "tier": 4
+  },
+  {
+   "answer": "Lizardfish",
+   "tier": 4
+  },
+  {
+   "answer": "Hogfish",
+   "tier": 4
+  },
+  {
+   "answer": "Tuskfish",
+   "aliases": [
+    "Harlequin tuskfish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bannerfish",
+   "tier": 4
+  },
+  {
+   "answer": "Coral beauty",
+   "tier": 4
+  },
+  {
+   "answer": "Flame angelfish",
+   "tier": 4
+  },
+  {
+   "answer": "Regal angelfish",
+   "tier": 4
+  },
+  {
+   "answer": "Yellow tang",
+   "tier": 4
+  },
+  {
+   "answer": "Powder blue tang",
+   "tier": 4
+  },
+  {
+   "answer": "Moon wrasse",
+   "tier": 4
+  },
+  {
+   "answer": "Bird wrasse",
+   "tier": 4
+  },
+  {
+   "answer": "Bluestreak cleaner wrasse",
+   "tier": 4
+  },
+  {
+   "answer": "Tilefish",
+   "tier": 4
+  },
+  {
+   "answer": "Snake eel",
+   "tier": 4
+  },
+  {
+   "answer": "Ribbon eel",
+   "tier": 4
+  },
+  {
+   "answer": "Leaf scorpionfish",
+   "tier": 4
+  },
+  {
+   "answer": "Ghost crab",
+   "tier": 4
+  },
+  {
+   "answer": "Decorator crab",
+   "tier": 4
+  },
+  {
+   "answer": "Porcelain crab",
+   "tier": 4
+  },
+  {
+   "answer": "Boxer crab",
+   "aliases": [
+    "Pom-pom crab"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Coral crab",
+   "tier": 4
+  },
+  {
+   "answer": "Slipper lobster",
+   "aliases": [
+    "Bug",
+    "Moreton Bay bug",
+    "Balmain bug"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Harlequin shrimp",
+   "tier": 4
+  },
+  {
+   "answer": "Peacock mantis shrimp",
+   "tier": 4
+  },
+  {
+   "answer": "Sea spider",
+   "tier": 4
+  },
+  {
+   "answer": "Sea squirt",
+   "aliases": [
+    "Tunicate",
+    "Ascidian"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bryozoan",
+   "aliases": [
+    "Moss animal"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Zoanthid",
+   "tier": 4
+  },
+  {
+   "answer": "Sea pen",
+   "tier": 4
+  },
+  {
+   "answer": "Spanish dancer",
+   "tier": 4
+  },
+  {
+   "answer": "Sea hare",
+   "tier": 4
+  },
+  {
+   "answer": "Chiton",
+   "tier": 4
+  },
+  {
+   "answer": "Abalone",
+   "tier": 4
+  },
+  {
+   "answer": "Fireworm",
+   "aliases": [
+    "Bristle worm"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mimic octopus",
+   "tier": 4
+  },
+  {
+   "answer": "Coconut octopus",
+   "aliases": [
+    "Veined octopus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bumphead parrotfish",
+   "aliases": [
+    "Humphead parrotfish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Barramundi cod",
+   "aliases": [
+    "Panther grouper",
+    "Humpback grouper"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Yellowfin goatfish",
+   "aliases": [
+    "Goatfish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sharksucker",
+   "tier": 4
+  },
+  {
+   "answer": "Silvertip shark",
+   "tier": 4
+  },
+  {
+   "answer": "Bull shark",
+   "tier": 4
+  },
+  {
+   "answer": "Lemon shark",
+   "tier": 4
+  },
+  {
+   "answer": "Caribbean reef shark",
+   "tier": 4
+  },
+  {
+   "answer": "Bamboo shark",
+   "tier": 4
+  },
+  {
+   "answer": "Spotted wobbegong",
+   "aliases": [
+    "Tasselled wobbegong"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Blue-spotted stingray",
+   "aliases": [
+    "Bluespotted ribbontail ray"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cowtail stingray",
+   "tier": 4
+  },
+  {
+   "answer": "Torpedo ray",
+   "aliases": [
+    "Electric ray",
+    "Numbfish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Reef manta",
+   "tier": 4
+  },
+  {
+   "answer": "Olive sea snake",
+   "tier": 4
+  },
+  {
+   "answer": "Banded sea krait",
+   "tier": 4
+  },
+  {
+   "answer": "Spinner dolphin",
+   "tier": 4
+  },
+  {
+   "answer": "Humpback whale",
+   "aliases": [
+    "Dwarf minke whale",
+    "Minke"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Reef heron",
+   "aliases": [
+    "Eastern reef egret"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Wunderpus",
+   "aliases": [
+    "Wunderpus photogenicus"
+   ],
+   "tier": 6,
+   "lore": "A striped reef octopus of the Indo-Pacific, formally described only in 2006. Each one has its own pattern of white spots."
+  },
+  {
+   "answer": "Bobbit worm",
+   "tier": 6,
+   "lore": "A bristle worm that hides in the sand and snaps up passing fish with scissor-like jaws. It can grow to around three metres."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Fish",
+   "aliases": [
+    "Sea creature",
+    "Animal",
+    "Reef",
+    "Great Barrier Reef"
+   ],
+   "reason": "Which reef animal? The deep wants a name."
+  },
+  {
+   "answer": "Seaweed",
+   "aliases": [
+    "Kelp",
+    "Algae",
+    "Seagrass"
+   ],
+   "reason": "A plant or alga, not an animal. Which reef animal?"
+  },
+  {
+   "answer": "Polar bear",
+   "aliases": [
+    "Penguin",
+    "Walrus"
+   ],
+   "reason": "Cold-water creatures, not reef dwellers. Which reef animal?"
+  },
+  {
+   "answer": "Mermaid",
+   "aliases": [
+    "Kraken",
+    "Ariel",
+    "Sebastian"
+   ],
+   "reason": "From stories, not the reef. Which real reef animal?"
+  }
+ ],
+ "section": "Starters"
+}

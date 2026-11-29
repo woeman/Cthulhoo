@@ -1,0 +1,711 @@
+{
+ "id": "chemistry-berries",
+ "text": "Name a kind of berry.",
+ "category": "food",
+ "flavor": "Small, dark and juicy, picked from a bramble at dusk. Not every berry in the woods is safe to eat.",
+ "rules": "Any fruit commonly called a berry, wild or farmed, including native Australian berries. Botanical berries like grapes and tomatoes count too.",
+ "answers": [
+  {
+   "answer": "Strawberry",
+   "aliases": [
+    "Strawberries",
+    "Strawbery",
+    "Strawberrys"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Blueberry",
+   "aliases": [
+    "Blueberries",
+    "Bluberry",
+    "Blueberrys"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Raspberry",
+   "aliases": [
+    "Raspberries",
+    "Rasberry",
+    "Rasberries",
+    "Razzberry"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Blackberry",
+   "aliases": [
+    "Blackberries",
+    "Bramble",
+    "Brambles",
+    "Blackbery"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cranberry",
+   "aliases": [
+    "Cranberries"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gooseberry",
+   "aliases": [
+    "Gooseberries",
+    "Goosberry"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mulberry",
+   "aliases": [
+    "Mulberries"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Boysenberry",
+   "aliases": [
+    "Boysenberries"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Goji berry",
+   "aliases": [
+    "Goji",
+    "Goji berries",
+    "Wolfberry"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Blackcurrant",
+   "aliases": [
+    "Blackcurrants",
+    "Cassis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Redcurrant",
+   "aliases": [
+    "Redcurrants"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Whitecurrant",
+   "tier": 2
+  },
+  {
+   "answer": "Elderberry",
+   "aliases": [
+    "Elderberries",
+    "Elder"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Acai",
+   "aliases": [
+    "Acai berry"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Loganberry",
+   "aliases": [
+    "Loganberries"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lingonberry",
+   "aliases": [
+    "Lingonberries",
+    "Cowberry"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Huckleberry",
+   "aliases": [
+    "Huckleberries"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cloudberry",
+   "aliases": [
+    "Cloudberries",
+    "Bakeapple"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bilberry",
+   "aliases": [
+    "Bilberries",
+    "Whortleberry",
+    "Blaeberry"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dewberry",
+   "aliases": [
+    "Dewberries"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marionberry",
+   "tier": 2
+  },
+  {
+   "answer": "Tayberry",
+   "tier": 2
+  },
+  {
+   "answer": "Youngberry",
+   "tier": 2
+  },
+  {
+   "answer": "Silvanberry",
+   "tier": 2
+  },
+  {
+   "answer": "Olallieberry",
+   "tier": 2
+  },
+  {
+   "answer": "Jostaberry",
+   "tier": 2
+  },
+  {
+   "answer": "Barberry",
+   "aliases": [
+    "Barberries",
+    "Zereshk"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Juniper berry",
+   "aliases": [
+    "Juniper",
+    "Juniper berries"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sea buckthorn",
+   "aliases": [
+    "Seaberry"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chokeberry",
+   "aliases": [
+    "Aronia",
+    "Aronia berry"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chokecherry",
+   "tier": 2
+  },
+  {
+   "answer": "Salmonberry",
+   "tier": 2
+  },
+  {
+   "answer": "Thimbleberry",
+   "tier": 2
+  },
+  {
+   "answer": "Wineberry",
+   "aliases": [
+    "Japanese wineberry"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Serviceberry",
+   "aliases": [
+    "Saskatoon berry",
+    "Saskatoon",
+    "Juneberry"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rowan berry",
+   "aliases": [
+    "Rowan",
+    "Mountain ash berry"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hawthorn berry",
+   "aliases": [
+    "Haw",
+    "Haws"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Golden berry",
+   "aliases": [
+    "Cape gooseberry",
+    "Physalis",
+    "Inca berry"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lilly pilly",
+   "aliases": [
+    "Lilli pilli",
+    "Riberry"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Muntries",
+   "aliases": [
+    "Muntrie",
+    "Emu apple"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Midyim",
+   "aliases": [
+    "Midgen berry"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Native raspberry",
+   "aliases": [
+    "Rose-leaf bramble"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grape",
+   "aliases": [
+    "Grapes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tomato",
+   "aliases": [
+    "Tomatoes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Banana",
+   "aliases": [
+    "Bananas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kiwifruit",
+   "aliases": [
+    "Kiwi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pepperberry",
+   "aliases": [
+    "Mountain pepper",
+    "Tasmanian pepperberry"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Snowberry",
+   "tier": 3
+  },
+  {
+   "answer": "Holly berry",
+   "aliases": [
+    "Holly"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mistletoe berry",
+   "tier": 3
+  },
+  {
+   "answer": "Coffee berry",
+   "aliases": [
+    "Coffee cherry"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Miracle berry",
+   "aliases": [
+    "Miracle fruit"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Maqui berry",
+   "aliases": [
+    "Maqui"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Honeyberry",
+   "aliases": [
+    "Haskap",
+    "Blue honeysuckle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pink peppercorn",
+   "aliases": [
+    "Pink pepper"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Allspice berry",
+   "aliases": [
+    "Allspice"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bearberry",
+   "aliases": [
+    "Kinnikinnick"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Crowberry",
+   "tier": 3
+  },
+  {
+   "answer": "Partridgeberry",
+   "aliases": [
+    "Twinberry"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wintergreen berry",
+   "aliases": [
+    "Teaberry",
+    "Checkerberry"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Baneberry",
+   "tier": 3
+  },
+  {
+   "answer": "Deadly nightshade",
+   "aliases": [
+    "Belladonna"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ivy berry",
+   "tier": 3
+  },
+  {
+   "answer": "Pokeberry",
+   "aliases": [
+    "Pokeweed"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sloe",
+   "aliases": [
+    "Sloes",
+    "Blackthorn"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Currant",
+   "aliases": [
+    "Currants"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bush tomato",
+   "aliases": [
+    "Kutjera",
+    "Desert raisin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kiwiberry",
+   "aliases": [
+    "Hardy kiwi",
+    "Baby kiwi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cudrang",
+   "aliases": [
+    "Che fruit",
+    "Chinese mulberry"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lowbush blueberry",
+   "aliases": [
+    "Wild blueberry"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Highbush blueberry",
+   "tier": 4
+  },
+  {
+   "answer": "Rabbiteye blueberry",
+   "tier": 4
+  },
+  {
+   "answer": "Bog bilberry",
+   "tier": 4
+  },
+  {
+   "answer": "Arctic bramble",
+   "aliases": [
+    "Nagoonberry",
+    "Arctic raspberry"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Stone bramble",
+   "tier": 4
+  },
+  {
+   "answer": "Black raspberry",
+   "aliases": [
+    "Blackcap"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Purple raspberry",
+   "tier": 4
+  },
+  {
+   "answer": "Golden raspberry",
+   "aliases": [
+    "Yellow raspberry"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Alpine strawberry",
+   "aliases": [
+    "Wild strawberry",
+    "Fraise des bois",
+    "Woodland strawberry"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Musk strawberry",
+   "aliases": [
+    "Hautbois strawberry"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Beach strawberry",
+   "tier": 4
+  },
+  {
+   "answer": "Mock strawberry",
+   "tier": 4
+  },
+  {
+   "answer": "Salal",
+   "aliases": [
+    "Salal berry"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Oregon grape",
+   "tier": 4
+  },
+  {
+   "answer": "Buffaloberry",
+   "tier": 4
+  },
+  {
+   "answer": "Silverberry",
+   "tier": 4
+  },
+  {
+   "answer": "Goumi",
+   "tier": 4
+  },
+  {
+   "answer": "Autumn olive",
+   "tier": 4
+  },
+  {
+   "answer": "Schisandra",
+   "aliases": [
+    "Magnolia berry",
+    "Five-flavour berry"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jabuticaba",
+   "tier": 4
+  },
+  {
+   "answer": "Camu camu",
+   "tier": 4
+  },
+  {
+   "answer": "Pitanga",
+   "aliases": [
+    "Surinam cherry"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Grumichama",
+   "tier": 4
+  },
+  {
+   "answer": "Ugni",
+   "aliases": [
+    "Chilean guava",
+    "Tazziberry"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Murta",
+   "tier": 4
+  },
+  {
+   "answer": "Kangaroo apple",
+   "tier": 4
+  },
+  {
+   "answer": "Ruby saltbush",
+   "tier": 4
+  },
+  {
+   "answer": "Native mulberry",
+   "tier": 4
+  },
+  {
+   "answer": "Blue flax-lily berry",
+   "aliases": [
+    "Dianella"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Atherton raspberry",
+   "tier": 4
+  },
+  {
+   "answer": "Appleberry",
+   "tier": 4
+  },
+  {
+   "answer": "Native cranberry",
+   "aliases": [
+    "Astroloma"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Wild gooseberry",
+   "tier": 4
+  },
+  {
+   "answer": "Indian gooseberry",
+   "aliases": [
+    "Amla"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Otaheite gooseberry",
+   "tier": 4
+  },
+  {
+   "answer": "Karonda",
+   "tier": 4
+  },
+  {
+   "answer": "Calafate",
+   "tier": 6,
+   "lore": "A Patagonian barberry with dark blue fruit. Local legend says anyone who eats one is sure to come back to Patagonia."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Berry",
+   "aliases": [
+    "Berries",
+    "Fruit",
+    "Forest fruits",
+    "Mixed berries"
+   ],
+   "reason": "Which berry? The deep wants a kind."
+  },
+  {
+   "answer": "Cherry",
+   "aliases": [
+    "Cherries",
+    "Plum",
+    "Peach"
+   ],
+   "reason": "A fruit, but not usually called a berry. Which berry?"
+  },
+  {
+   "answer": "Halle Berry",
+   "aliases": [
+    "Chuck Berry",
+    "Mary Berry"
+   ],
+   "reason": "A famous Berry, not a fruit. Which berry?"
+  }
+ ],
+ "section": "Starters"
+}

@@ -1,0 +1,668 @@
+{
+ "id": "geography-wonders-of-the-world",
+ "text": "Name a wonder of the world.",
+ "category": "history",
+ "flavor": "Seven of them, then seven more, and then the arguing began. Some wonders were never found again.",
+ "rules": "Anything on a well-known Seven Wonders list: ancient, new, natural, medieval, modern, industrial or underwater, or a New Seven Wonders finalist.",
+ "answers": [
+  {
+   "answer": "Great Pyramid of Giza",
+   "aliases": [
+    "Pyramids",
+    "Pyramids of Giza",
+    "Great Pyramid",
+    "Giza",
+    "Pyramid of Khufu",
+    "Pyramids of Egypt",
+    "Giza Pyramids"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Great Wall of China",
+   "aliases": [
+    "Great Wall"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Taj Mahal",
+   "aliases": [
+    "Taj",
+    "Taj Mahel"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Colosseum",
+   "aliases": [
+    "Coliseum",
+    "Roman Colosseum",
+    "Colloseum",
+    "Colosseo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Machu Picchu",
+   "aliases": [
+    "Machu Pichu",
+    "Machu Piccu"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Petra",
+   "tier": 1
+  },
+  {
+   "answer": "Christ the Redeemer",
+   "aliases": [
+    "Cristo Redentor",
+    "Christ the Redeemer statue",
+    "Jesus statue in Rio"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Chichén Itzá",
+   "aliases": [
+    "Chichen Itsa"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hanging Gardens of Babylon",
+   "aliases": [
+    "Hanging Gardens",
+    "Gardens of Babylon"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Colossus of Rhodes",
+   "aliases": [
+    "Colossus"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lighthouse of Alexandria",
+   "aliases": [
+    "Pharos",
+    "Pharos of Alexandria",
+    "Alexandria lighthouse"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Grand Canyon",
+   "tier": 1
+  },
+  {
+   "answer": "Great Barrier Reef",
+   "aliases": [
+    "The Reef",
+    "GBR"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Temple of Artemis",
+   "aliases": [
+    "Temple of Artemis at Ephesus",
+    "Artemision",
+    "Temple of Diana"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Statue of Zeus at Olympia",
+   "aliases": [
+    "Statue of Zeus",
+    "Zeus at Olympia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mausoleum at Halicarnassus",
+   "aliases": [
+    "Mausoleum of Halicarnassus",
+    "Tomb of Mausolus",
+    "Mausoleum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Victoria Falls",
+   "aliases": [
+    "Mosi-oa-Tunya",
+    "Vic Falls"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mount Everest",
+   "aliases": [
+    "Everest"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aurora",
+   "aliases": [
+    "Northern Lights",
+    "Aurora Borealis",
+    "Southern Lights",
+    "Aurora Australis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Harbour of Rio de Janeiro",
+   "aliases": [
+    "Rio Harbour",
+    "Guanabara Bay",
+    "Rio de Janeiro harbour"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Parícutin",
+   "tier": 2
+  },
+  {
+   "answer": "Amazon",
+   "aliases": [
+    "Amazon Rainforest",
+    "Amazon River"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Iguazu Falls",
+   "aliases": [
+    "Iguaçu Falls",
+    "Iguassu Falls",
+    "Iguazu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ha Long Bay",
+   "tier": 2
+  },
+  {
+   "answer": "Jeju Island",
+   "aliases": [
+    "Jeju"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Komodo",
+   "aliases": [
+    "Komodo National Park",
+    "Komodo Island"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Puerto Princesa Underground River",
+   "aliases": [
+    "Puerto Princesa",
+    "Underground River"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Table Mountain",
+   "tier": 2
+  },
+  {
+   "answer": "Stonehenge",
+   "tier": 2
+  },
+  {
+   "answer": "Leaning Tower of Pisa",
+   "aliases": [
+    "Tower of Pisa",
+    "Pisa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hagia Sophia",
+   "aliases": [
+    "Aya Sofya",
+    "Saint Sophia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eiffel Tower",
+   "aliases": [
+    "Tour Eiffel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Statue of Liberty",
+   "aliases": [
+    "Lady Liberty"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sydney Opera House",
+   "aliases": [
+    "Opera House"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Acropolis",
+   "aliases": [
+    "Parthenon",
+    "Acropolis of Athens"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Angkor Wat",
+   "aliases": [
+    "Angkor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alhambra",
+   "tier": 2
+  },
+  {
+   "answer": "Panama Canal",
+   "tier": 2
+  },
+  {
+   "answer": "Golden Gate Bridge",
+   "aliases": [
+    "Golden Gate"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Empire State Building",
+   "aliases": [
+    "Empire State"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Channel Tunnel",
+   "aliases": [
+    "Chunnel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "CN Tower",
+   "tier": 2
+  },
+  {
+   "answer": "Hoover Dam",
+   "tier": 2
+  },
+  {
+   "answer": "Brooklyn Bridge",
+   "tier": 2
+  },
+  {
+   "answer": "Kremlin",
+   "aliases": [
+    "Moscow Kremlin",
+    "Red Square"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint Basil's Cathedral",
+   "aliases": [
+    "St Basil's",
+    "St Basils Cathedral"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Neuschwanstein",
+   "aliases": [
+    "Neuschwanstein Castle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kiyomizu-dera",
+   "aliases": [
+    "Kiyomizu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Timbuktu",
+   "aliases": [
+    "Djinguereber Mosque",
+    "Sankore"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Itaipu Dam",
+   "aliases": [
+    "Itaipu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Delta Works",
+   "aliases": [
+    "Zuiderzee Works",
+    "North Sea Protection Works"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bell Rock Lighthouse",
+   "aliases": [
+    "Bell Rock",
+    "Inchcape"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "SS Great Eastern",
+   "aliases": [
+    "Great Eastern"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "London sewers",
+   "aliases": [
+    "London sewerage system",
+    "Bazalgette sewers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "First Transcontinental Railroad",
+   "aliases": [
+    "Transcontinental Railroad",
+    "Pacific Railroad"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Belize Barrier Reef",
+   "aliases": [
+    "Belize Barrier Reef System",
+    "Mesoamerican Reef"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Palau",
+   "aliases": [
+    "Rock Islands",
+    "Palau reefs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lake Baikal",
+   "aliases": [
+    "Baikal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Galápagos Islands",
+   "aliases": [
+    "Galapagos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Northern Red Sea",
+   "aliases": [
+    "Red Sea",
+    "Red Sea reefs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Deep-sea vents",
+   "aliases": [
+    "Hydrothermal vents",
+    "Black smokers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Easter Island",
+   "aliases": [
+    "Rapa Nui",
+    "Moai"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Uluru",
+   "aliases": [
+    "Ayers Rock"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dead Sea",
+   "tier": 3
+  },
+  {
+   "answer": "Sundarbans",
+   "tier": 3
+  },
+  {
+   "answer": "Bay of Fundy",
+   "tier": 3
+  },
+  {
+   "answer": "Matterhorn",
+   "tier": 3
+  },
+  {
+   "answer": "Mount Kilimanjaro",
+   "aliases": [
+    "Kilimanjaro"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Maldives",
+   "tier": 3
+  },
+  {
+   "answer": "Black Forest",
+   "tier": 3
+  },
+  {
+   "answer": "Jeita Grotto",
+   "aliases": [
+    "Jeita"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Milford Sound",
+   "aliases": [
+    "Piopiotahi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Masurian Lakes",
+   "aliases": [
+    "Masuria"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yushan",
+   "aliases": [
+    "Jade Mountain"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cliffs of Moher",
+   "tier": 3
+  },
+  {
+   "answer": "Angel Falls",
+   "aliases": [
+    "Kerepakupai Merú"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Abu Simbel",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Often called a wonder, though missing from the famous lists. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Teotihuacan",
+   "tier": 3,
+   "aliases": [
+    "Pyramids of Teotihuacan"
+   ],
+   "lenient": [
+    {
+     "line": "Often called a wonder, though missing from the famous lists. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Tikal",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Often called a wonder, though missing from the famous lists. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Great Zimbabwe",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Often called a wonder, though missing from the famous lists. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Bagan",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Often called a wonder, though missing from the famous lists. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Borobudur",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Often called a wonder, though missing from the famous lists. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Mont-Saint-Michel",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Often called a wonder, though missing from the famous lists. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Ishtar Gate",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Often called a wonder, though missing from the famous lists. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Mud volcanoes of Azerbaijan",
+   "aliases": [
+    "Mud volcanoes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "El Yunque",
+   "tier": 3
+  },
+  {
+   "answer": "Walls of Babylon",
+   "aliases": [
+    "Babylon walls"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Catacombs of Kom El Shoqafa",
+   "aliases": [
+    "Kom el Shoqafa",
+    "Kom El Shuqafa"
+   ],
+   "tier": 6,
+   "lore": "A Roman-era tomb complex cut into rock in Alexandria, on medieval wonders lists. It was found in 1900 when a donkey fell through into it."
+  },
+  {
+   "answer": "Porcelain Tower of Nanjing",
+   "aliases": [
+    "Porcelain Tower",
+    "Nanjing Porcelain Tower"
+   ],
+   "tier": 6,
+   "lore": "A white-tiled pagoda of the Ming dynasty, counted among the medieval wonders. It was destroyed in 1856 during the Taiping Rebellion."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Wonder",
+   "aliases": [
+    "Seven Wonders",
+    "World wonder",
+    "Monument",
+    "Landmark"
+   ],
+   "reason": "Which wonder? The deep wants a name."
+  },
+  {
+   "answer": "Atlantis",
+   "aliases": [
+    "El Dorado",
+    "Shangri-La",
+    "Tower of Babel"
+   ],
+   "reason": "A place from legend, never on a wonders list."
+  }
+ ],
+ "section": "World"
+}

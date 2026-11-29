@@ -1,0 +1,545 @@
+{
+ "id": "languages-fictional-bears",
+ "text": "Name a famous fictional bear.",
+ "category": "culture",
+ "flavor": "Something big and furry sleeps in a cave below the trench. Nobody has checked if it likes honey.",
+ "rules": "Any named bear from books, films, TV, toys, games, comics, mascots or adverts. Teddy bears and pandas count.",
+ "answers": [
+  {
+   "answer": "Winnie the Pooh",
+   "aliases": [
+    "Pooh",
+    "Pooh Bear",
+    "Winnie",
+    "Winnie Pooh",
+    "Winnie the Poo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Paddington",
+   "aliases": [
+    "Paddington Bear",
+    "Padington",
+    "Paddington Brown"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Yogi Bear",
+   "aliases": [
+    "Yogi",
+    "Yogie Bear"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Baloo",
+   "aliases": [
+    "Baloo the Bear",
+    "Balloo",
+    "Balu"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fozzie Bear",
+   "aliases": [
+    "Fozzie",
+    "Fozzy Bear",
+    "Fozzy"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Care Bears",
+   "aliases": [
+    "Care Bear"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Humphrey B. Bear",
+   "aliases": [
+    "Humphrey Bear",
+    "Humphrey"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rupert Bear",
+   "aliases": [
+    "Rupert"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Smokey Bear",
+   "aliases": [
+    "Smokey the Bear",
+    "Smokey",
+    "Smoky Bear"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Boo-Boo",
+   "aliases": [
+    "Boo Boo Bear"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Little John",
+   "tier": 2
+  },
+  {
+   "answer": "Teddy Ruxpin",
+   "aliases": [
+    "Ruxpin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Big Ted",
+   "tier": 2
+  },
+  {
+   "answer": "Little Ted",
+   "tier": 2
+  },
+  {
+   "answer": "Lots-o'-Huggin' Bear",
+   "aliases": [
+    "Lotso",
+    "Lotso Bear"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ted",
+   "aliases": [
+    "Ted the bear"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kenai",
+   "tier": 2
+  },
+  {
+   "answer": "Koda",
+   "tier": 2
+  },
+  {
+   "answer": "Little Bear",
+   "tier": 2
+  },
+  {
+   "answer": "Corduroy",
+   "tier": 2
+  },
+  {
+   "answer": "Papa Bear",
+   "tier": 2,
+   "aliases": [
+    "Daddy Bear",
+    "Father Bear"
+   ]
+  },
+  {
+   "answer": "Mama Bear",
+   "tier": 2,
+   "aliases": [
+    "Mummy Bear",
+    "Mommy Bear",
+    "Mother Bear"
+   ]
+  },
+  {
+   "answer": "Baby Bear",
+   "tier": 2,
+   "aliases": [
+    "Little Wee Bear"
+   ]
+  },
+  {
+   "answer": "The Berenstain Bears",
+   "aliases": [
+    "Berenstein Bears",
+    "Brother Bear and Sister Bear"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Po",
+   "aliases": [
+    "Kung Fu Panda",
+    "Po the panda"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Iorek Byrnison",
+   "aliases": [
+    "Iorek",
+    "Iorek Byrnisson",
+    "Lorek"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sooty",
+   "tier": 2
+  },
+  {
+   "answer": "Bungle",
+   "tier": 2
+  },
+  {
+   "answer": "Gentle Ben",
+   "tier": 2
+  },
+  {
+   "answer": "Grizzly",
+   "tier": 2,
+   "aliases": [
+    "Grizz"
+   ]
+  },
+  {
+   "answer": "Panda",
+   "tier": 2,
+   "aliases": [
+    "Panpan"
+   ]
+  },
+  {
+   "answer": "Ice Bear",
+   "tier": 2
+  },
+  {
+   "answer": "Bear in the Big Blue House",
+   "tier": 2
+  },
+  {
+   "answer": "Pudsey",
+   "aliases": [
+    "Pudsey Bear"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mishka",
+   "aliases": [
+    "Masha's bear",
+    "The Bear from Masha and the Bear"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gummi Bears",
+   "aliases": [
+    "Gummi Bear",
+    "Gummy Bears",
+    "Adventures of the Gummi Bears"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "SuperTed",
+   "tier": 2
+  },
+  {
+   "answer": "Barney Bear",
+   "tier": 2
+  },
+  {
+   "answer": "Fuzzy Wuzzy",
+   "tier": 2
+  },
+  {
+   "answer": "Bernard",
+   "aliases": [
+    "Bernard Bear"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tenderheart Bear",
+   "tier": 2
+  },
+  {
+   "answer": "Funshine Bear",
+   "tier": 2
+  },
+  {
+   "answer": "Grumpy Bear",
+   "tier": 2
+  },
+  {
+   "answer": "Cheer Bear",
+   "tier": 2
+  },
+  {
+   "answer": "Bedtime Bear",
+   "tier": 2
+  },
+  {
+   "answer": "Share Bear",
+   "tier": 2
+  },
+  {
+   "answer": "Coca-Cola polar bear",
+   "aliases": [
+    "Coca-Cola polar bears",
+    "Coke bear",
+    "Coke polar bear"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Love-a-Lot Bear",
+   "tier": 3
+  },
+  {
+   "answer": "Wish Bear",
+   "tier": 3
+  },
+  {
+   "answer": "Good Luck Bear",
+   "tier": 3
+  },
+  {
+   "answer": "Birthday Bear",
+   "tier": 3
+  },
+  {
+   "answer": "Friend Bear",
+   "tier": 3
+  },
+  {
+   "answer": "Champ Bear",
+   "tier": 3
+  },
+  {
+   "answer": "Harmony Bear",
+   "tier": 3
+  },
+  {
+   "answer": "Cindy Bear",
+   "tier": 3
+  },
+  {
+   "answer": "Mor'du",
+   "tier": 3
+  },
+  {
+   "answer": "Hair Bear",
+   "tier": 3
+  },
+  {
+   "answer": "Bubi Bear",
+   "tier": 3
+  },
+  {
+   "answer": "Square Bear",
+   "tier": 3
+  },
+  {
+   "answer": "Sugar Bear",
+   "tier": 3
+  },
+  {
+   "answer": "Snuggle",
+   "aliases": [
+    "Snuggle Bear"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aunt Lucy",
+   "tier": 3
+  },
+  {
+   "answer": "Uncle Pastuzo",
+   "aliases": [
+    "Pastuzo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rilakkuma",
+   "aliases": [
+    "Korilakkuma"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kumamon",
+   "tier": 3
+  },
+  {
+   "answer": "Old Bear",
+   "tier": 3
+  },
+  {
+   "answer": "Barnaby Bear",
+   "tier": 3
+  },
+  {
+   "answer": "Brer Bear",
+   "tier": 3
+  },
+  {
+   "answer": "Lulu",
+   "tier": 3,
+   "aliases": [
+    "Lulu the teddy"
+   ]
+  },
+  {
+   "answer": "Amy",
+   "tier": 3,
+   "aliases": [
+    "Amy the teddy"
+   ]
+  },
+  {
+   "answer": "Morgan",
+   "tier": 3,
+   "aliases": [
+    "Morgan the teddy"
+   ]
+  },
+  {
+   "answer": "The Teddies",
+   "aliases": [
+    "Bananas in Pyjamas teddies"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Teddiursa",
+   "tier": 3
+  },
+  {
+   "answer": "Ursaring",
+   "tier": 3
+  },
+  {
+   "answer": "Ursaluna",
+   "tier": 3
+  },
+  {
+   "answer": "Cubchoo",
+   "tier": 3
+  },
+  {
+   "answer": "Beartic",
+   "tier": 3
+  },
+  {
+   "answer": "Pancham",
+   "tier": 3
+  },
+  {
+   "answer": "Pangoro",
+   "tier": 3
+  },
+  {
+   "answer": "Bewear",
+   "tier": 3
+  },
+  {
+   "answer": "Stufful",
+   "tier": 3
+  },
+  {
+   "answer": "Bamse",
+   "tier": 3
+  },
+  {
+   "answer": "Misha",
+   "aliases": [
+    "Misha the Olympic bear"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Big Al",
+   "tier": 3
+  },
+  {
+   "answer": "The Country Bears",
+   "aliases": [
+    "Country Bear Jamboree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bruin",
+   "aliases": [
+    "Bruin the Bear"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Colargol",
+   "tier": 4
+  },
+  {
+   "answer": "Rasmus Klump",
+   "tier": 4
+  },
+  {
+   "answer": "Aloysius",
+   "tier": 6,
+   "lore": "Sebastian Flyte's teddy bear in Evelyn Waugh's 1945 novel Brideshead Revisited. He carries it everywhere at Oxford."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Bear",
+   "aliases": [
+    "Teddy bear",
+    "Teddy",
+    "Polar bear",
+    "Grizzly bear",
+    "Brown bear"
+   ],
+   "reason": "Which bear? The deep wants a name."
+  },
+  {
+   "answer": "Bear Grylls",
+   "aliases": [
+    "Grylls"
+   ],
+   "reason": "A survival expert, not a bear."
+  },
+  {
+   "answer": "Barney",
+   "aliases": [
+    "Barney the Dinosaur"
+   ],
+   "reason": "A purple dinosaur, not a bear."
+  },
+  {
+   "answer": "Goldilocks",
+   "reason": "She visited the bears' house, but she is no bear. Name one of them."
+  },
+  {
+   "answer": "Ranger Smith",
+   "reason": "Yogi's park ranger, not a bear."
+  },
+  {
+   "answer": "Koala",
+   "aliases": [
+    "Koala bear",
+    "Blinky Bill"
+   ],
+   "reason": "A koala is a marsupial, not a bear, whatever the nickname says."
+  }
+ ],
+ "section": "Word play"
+}

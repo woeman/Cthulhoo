@@ -1,0 +1,38 @@
+id: finance-coin-operated
+text: Name a machine that takes coins.
+flavor: Drop a coin into the old machine on the pier. Something whirs. Something below wakes up.
+rules: Any machine that people pay with coins, today or in the past.
+section: Money
+---
+1 Vending machine | Vending machines | Drink machine | Snack machine | Chip machine
+1 Parking meter | Parking meters | Parking machine | Ticket machine :: The first parking meter was installed in Oklahoma City in 1935.
+1 Arcade game | Arcade machine | Arcade games | Pinball | Pinball machine | Claw machine | Crane game | Arcade | Arcades | Arcade machines
+1 Washing machine | Laundromat | Dryer | Coin laundry | Washers
+1 Gumball machine | Lolly machine | Candy machine | Capsule toy machine
+1 Pokie | Pokies | Poker machine | Slot machine | Slots | One-armed bandit
+2 Payphone | Pay phone | Phone box | Phone booth | Public phone
+2 Jukebox | Juke box
+2 Shopping trolley | Trolley | Trolleys :: Some supermarket trolleys lock unless you put in a coin, which you get back when you return it.
+2 Car wash | Coin car wash | Vacuum | Car vacuum | Air pump | Tyre pump
+2 Coffee machine | Hot drinks machine
+2 Kiddie ride | Coin-operated ride | Rocking horse ride | Mechanical horse
+2 Toilet | Pay toilet | Public toilet | Shower | Coin shower | Campground shower
+2 Photo booth | Passport photo machine
+2 Locker | Lockers | Luggage locker | Coin locker
+2 Binoculars | Tourist binoculars | Coin binoculars | Viewer | Telescope
+2 Coin counter | Coinstar | Coin exchange machine | Change machine
+2 Penny press | Penny squasher | Coin press :: Souvenir penny presses squash a coin flat with a picture of the place you visited.
+2 Massage chair | Massage chairs
+2 BBQ | Barbecue | Coin barbecue | Electric barbecue
+2 Bus ticket machine | Train ticket machine | Tram ticket machine
+2 Fortune teller machine | Zoltar | Fortune telling machine | Fortune teller
+2 Ice machine | Water machine | Water vending
+2 Electricity meter | Gas meter | Coin meter :: Some old houses had coin meters: you put coins in to keep the gas or power on.
+2 Air hockey | Foosball | Table soccer | Pool table
+2 Strength tester | Punching machine | Boxing machine
+2 Stamp machine | Postage machine
+2 Condom machine | Tampon machine
+2 Pachinko :: Pachinko is a Japanese machine game a bit like vertical pinball, played with small steel balls.
+3 Coin-op | Coin-operated
+6 Mutoscope :: Early 1900s mutoscopes showed a short "movie" of flip cards when you put in a coin and turned the crank.
+x Coins | Money | ATM | Piggy bank | Money box :: That doesn't take coins as payment. Name a machine that does.

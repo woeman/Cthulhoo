@@ -1,0 +1,37 @@
+id: ethics-show-gratitude
+text: Name a way to show someone you are grateful.
+flavor: The diver who pulled you out never asked for thanks. He is still down there. You could write.
+rules: Any way of thanking someone or showing them you appreciate what they did.
+section: Character
+---
+1 Say thank you | Thank you | Thank them | Thanks | Saying thanks
+1 Write a card | Thank-you card | Thank you card | Card | Write a note | Thank-you note | Letter | Write a letter
+1 Give a gift | Gift | Present | Buy them something | Flowers | Chocolates
+1 Hug them | Hug | Hugs | High five | Handshake | Shake their hand
+1 Help them back | Return the favour | Do something for them | Pay them back
+1 Smile | Smiling
+2 Cook for them | Bake for them | Make them a meal | Cake | Cookies | Baking
+2 Tell them what it meant | Tell them how much it helped | Compliment them | Praise them | Compliment | Compliments
+2 Buy them a coffee | Shout them | Shout them lunch | Take them out | Buy them a drink
+2 Spend time with them | Visit them | Call them | Hang out
+2 Pay it forward | Help someone else :: "Pay it forward" means repaying a kindness by doing a good deed for someone else.
+2 Post about them | Social media shout-out | Shout-out | Tag them | Public thanks
+2 Leave a review | Good review | Five stars | Rating | Review | Reviews
+2 Tip | Tipping | Leave a tip
+2 Make them something | Draw a picture | Homemade gift | Handmade card | Craft | Make something | Make them a gift
+2 Listen to them | Be there for them | Support them | Listen | Listening
+2 Do their chores | Help out | Wash the dishes | Clean up | Chores | Help with chores
+2 Remember it | Never forget | Remember their birthday
+2 Nominate them | Award | Give them an award | Write a reference
+2 Applause | Clap | Standing ovation | Cheer
+2 Pray for them | Prayer | Grace | Say grace
+2 Text them | Message them | Email them | Send a message | Text | Send a text
+2 Give them a day off | Treat them | Spa day | Massage
+2 Gratitude journal | Write it down | Journal
+2 Name something after them | Dedication | Dedicate a book
+2 Donate in their name | Donation
+2 Be a good friend | Loyalty | Kindness
+3 Thank-you speech | Toast | Speech
+3 Bow | Namaste | Wai
+6 Gratitude visit | Gratitude letter :: In a 2005 study, Martin Seligman had people write and deliver a thank-you letter in person; they felt happier for about a month.
+x Nothing | Ignore them | Forget about it :: That's not showing gratitude.

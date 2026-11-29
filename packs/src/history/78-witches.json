@@ -1,0 +1,980 @@
+{
+ "id": "history-witches",
+ "text": "Name a famous witch, real or fictional.",
+ "category": "myth",
+ "flavor": "Cauldrons, broomsticks and the occasional gingerbread house. The deep has always admired a good sea-witch.",
+ "rules": "Any witch, sorceress or enchantress from folklore, fiction, film, TV or history, by name.",
+ "answers": [
+  {
+   "answer": "Wicked Witch of the West",
+   "aliases": [
+    "Wicked Witch",
+    "Elphaba",
+    "Wicked witch of west",
+    "Elphaba Thropp"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hermione Granger",
+   "aliases": [
+    "Hermione",
+    "Hermoine",
+    "Hermione Granger-Weasley",
+    "Hermoine Granger"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Glinda",
+   "aliases": [
+    "Glinda the Good Witch",
+    "Good Witch of the North",
+    "Galinda",
+    "Galinda Upland"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ursula",
+   "aliases": [
+    "Ursula the sea witch",
+    "The Sea Witch"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sabrina",
+   "aliases": [
+    "Sabrina Spellman",
+    "Sabrina the Teenage Witch",
+    "Sabrina Spelman"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Baba Yaga",
+   "aliases": [
+    "Baba Jaga"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Morgan le Fay",
+   "aliases": [
+    "Morgan le Fey",
+    "Morgana"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Circe",
+   "aliases": [
+    "Kirke"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Medea",
+   "tier": 2
+  },
+  {
+   "answer": "Hecate",
+   "aliases": [
+    "Hekate",
+    "Hecat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Maleficent",
+   "aliases": [
+    "Malificent",
+    "Maleficient"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The White Witch",
+   "aliases": [
+    "Jadis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Witch of Endor",
+   "tier": 2
+  },
+  {
+   "answer": "The Sanderson Sisters",
+   "aliases": [
+    "Winifred Sanderson",
+    "Sarah Sanderson",
+    "Mary Sanderson",
+    "Hocus Pocus",
+    "Winnie Sanderson"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wanda Maximoff",
+   "aliases": [
+    "Scarlet Witch",
+    "Wanda"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Willow Rosenberg",
+   "aliases": [
+    "Willow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Samantha Stephens",
+   "tier": 2,
+   "aliases": [
+    "Samantha"
+   ]
+  },
+  {
+   "answer": "Endora",
+   "tier": 2
+  },
+  {
+   "answer": "Tabitha",
+   "tier": 2,
+   "aliases": [
+    "Tabitha Stephens"
+   ]
+  },
+  {
+   "answer": "Prue Halliwell",
+   "tier": 2
+  },
+  {
+   "answer": "Piper Halliwell",
+   "tier": 2
+  },
+  {
+   "answer": "Phoebe Halliwell",
+   "tier": 2
+  },
+  {
+   "answer": "Paige Matthews",
+   "tier": 2
+  },
+  {
+   "answer": "The Halliwells",
+   "tier": 2,
+   "aliases": [
+    "Charmed"
+   ]
+  },
+  {
+   "answer": "Mildred Hubble",
+   "aliases": [
+    "The Worst Witch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Granny Weatherwax",
+   "tier": 2
+  },
+  {
+   "answer": "Nanny Ogg",
+   "tier": 2,
+   "aliases": [
+    "Gytha Ogg"
+   ]
+  },
+  {
+   "answer": "Magrat Garlick",
+   "tier": 2
+  },
+  {
+   "answer": "Tiffany Aching",
+   "tier": 2
+  },
+  {
+   "answer": "Minerva McGonagall",
+   "aliases": [
+    "McGonagall",
+    "Professor McGonagall"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bellatrix Lestrange",
+   "aliases": [
+    "Bellatrix"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Luna Lovegood",
+   "tier": 2
+  },
+  {
+   "answer": "Ginny Weasley",
+   "tier": 2
+  },
+  {
+   "answer": "Molly Weasley",
+   "tier": 2
+  },
+  {
+   "answer": "Nymphadora Tonks",
+   "tier": 2,
+   "aliases": [
+    "Tonks"
+   ]
+  },
+  {
+   "answer": "Kiki",
+   "aliases": [
+    "Kiki's Delivery Service"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grotbags",
+   "tier": 2
+  },
+  {
+   "answer": "Meg",
+   "aliases": [
+    "Meg and Mog"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Winnie the Witch",
+   "aliases": [
+    "Winnie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Grand High Witch",
+   "tier": 2
+  },
+  {
+   "answer": "Yubaba",
+   "aliases": [
+    "Zeniba"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Witch of the Waste",
+   "tier": 2
+  },
+  {
+   "answer": "Mother Gothel",
+   "tier": 2
+  },
+  {
+   "answer": "Madam Mim",
+   "tier": 3
+  },
+  {
+   "answer": "Hansel and Gretel witch",
+   "aliases": [
+    "Gingerbread house witch",
+    "The witch in Hansel and Gretel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Three Witches",
+   "tier": 3,
+   "aliases": [
+    "Weird Sisters",
+    "Three witches of Macbeth"
+   ]
+  },
+  {
+   "answer": "Sycorax",
+   "tier": 3
+  },
+  {
+   "answer": "Tituba",
+   "tier": 3
+  },
+  {
+   "answer": "Bridget Bishop",
+   "tier": 3
+  },
+  {
+   "answer": "Salem witches",
+   "tier": 3,
+   "aliases": [
+    "Salem witch trials",
+    "Salem"
+   ]
+  },
+  {
+   "answer": "Pendle witches",
+   "tier": 3,
+   "aliases": [
+    "Pendle"
+   ]
+  },
+  {
+   "answer": "Alice Nutter",
+   "tier": 3
+  },
+  {
+   "answer": "Demdike",
+   "tier": 3
+  },
+  {
+   "answer": "Agnes Sampson",
+   "tier": 3,
+   "aliases": [
+    "North Berwick witches"
+   ]
+  },
+  {
+   "answer": "Isobel Gowdie",
+   "tier": 3
+  },
+  {
+   "answer": "Mother Shipton",
+   "tier": 3
+  },
+  {
+   "answer": "Matthew Hopkins",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The Witchfinder General, hunter not witch. The deep allows it, grudgingly."
+    }
+   ]
+  },
+  {
+   "answer": "Moll Dyer",
+   "tier": 3
+  },
+  {
+   "answer": "Bell Witch",
+   "tier": 3
+  },
+  {
+   "answer": "Marie Laveau",
+   "tier": 3
+  },
+  {
+   "answer": "Morgause",
+   "tier": 3
+  },
+  {
+   "answer": "Nimue",
+   "tier": 3,
+   "aliases": [
+    "Lady of the Lake",
+    "Vivien"
+   ]
+  },
+  {
+   "answer": "Melisandre",
+   "tier": 3
+  },
+  {
+   "answer": "Yennefer",
+   "tier": 3,
+   "aliases": [
+    "Yennefer of Vengerberg"
+   ]
+  },
+  {
+   "answer": "Triss Merigold",
+   "tier": 3
+  },
+  {
+   "answer": "Agatha Harkness",
+   "aliases": [
+    "Agatha"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nancy Downs",
+   "aliases": [
+    "The Craft"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mary Poppins",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More nanny than witch, but plenty of magic. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Galadriel",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An elf-queen called a witch by those who fear her. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Nanny McPhee",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A magic nanny rather than a witch. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Morticia Addams",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Witchy if not a witch. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Tia Dalma",
+   "aliases": [
+    "Calypso"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lilith",
+   "tier": 3
+  },
+  {
+   "answer": "La Befana",
+   "aliases": [
+    "Befana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grýla",
+   "tier": 3
+  },
+  {
+   "answer": "Yuki-onna",
+   "tier": 3
+  },
+  {
+   "answer": "Morrigan",
+   "tier": 3
+  },
+  {
+   "answer": "Agnes Waterhouse",
+   "tier": 6,
+   "lore": "The first woman hanged for witchcraft in England, in 1566. Her cat was said to be named Satan."
+  },
+  {
+   "answer": "Agnes Nitt",
+   "tier": 4
+  },
+  {
+   "answer": "Witch Hazel",
+   "tier": 4
+  },
+  {
+   "answer": "Broom-Hilda",
+   "tier": 4
+  },
+  {
+   "answer": "Witchiepoo",
+   "tier": 4
+  },
+  {
+   "answer": "Aunt Clara",
+   "tier": 4
+  },
+  {
+   "answer": "Hilda Spellman",
+   "tier": 4,
+   "aliases": [
+    "Aunt Hilda"
+   ]
+  },
+  {
+   "answer": "Zelda Spellman",
+   "tier": 4,
+   "aliases": [
+    "Aunt Zelda"
+   ]
+  },
+  {
+   "answer": "Bonnie Bennett",
+   "tier": 4
+  },
+  {
+   "answer": "Freya Mikaelson",
+   "tier": 4
+  },
+  {
+   "answer": "Davina Claire",
+   "tier": 4
+  },
+  {
+   "answer": "Cordelia Goode",
+   "tier": 4
+  },
+  {
+   "answer": "Fiona Goode",
+   "tier": 4
+  },
+  {
+   "answer": "Madison Montgomery",
+   "tier": 4
+  },
+  {
+   "answer": "Myrtle Snow",
+   "tier": 4
+  },
+  {
+   "answer": "Misty Day",
+   "tier": 4
+  },
+  {
+   "answer": "Zoe Benson",
+   "tier": 4
+  },
+  {
+   "answer": "Queenie",
+   "tier": 4
+  },
+  {
+   "answer": "Tara Maclay",
+   "tier": 4
+  },
+  {
+   "answer": "Amy Madison",
+   "tier": 4
+  },
+  {
+   "answer": "Jenny Calendar",
+   "tier": 4
+  },
+  {
+   "answer": "Gillian Owens",
+   "tier": 4,
+   "aliases": [
+    "Sally Owens",
+    "The Owens sisters"
+   ]
+  },
+  {
+   "answer": "Ethel Hallow",
+   "tier": 4
+  },
+  {
+   "answer": "Miss Cackle",
+   "tier": 4
+  },
+  {
+   "answer": "Miss Hardbroom",
+   "tier": 4,
+   "aliases": [
+    "Hardbroom"
+   ]
+  },
+  {
+   "answer": "Maud Spellbody",
+   "tier": 4
+  },
+  {
+   "answer": "Enid Nightshade",
+   "tier": 4
+  },
+  {
+   "answer": "Professor Sprout",
+   "tier": 4,
+   "aliases": [
+    "Pomona Sprout"
+   ]
+  },
+  {
+   "answer": "Professor Trelawney",
+   "tier": 4,
+   "aliases": [
+    "Sybill Trelawney"
+   ]
+  },
+  {
+   "answer": "Dolores Umbridge",
+   "tier": 4,
+   "aliases": [
+    "Umbridge"
+   ]
+  },
+  {
+   "answer": "Rowena Ravenclaw",
+   "tier": 4
+  },
+  {
+   "answer": "Helga Hufflepuff",
+   "tier": 4
+  },
+  {
+   "answer": "Madame Pomfrey",
+   "tier": 4
+  },
+  {
+   "answer": "Merope Gaunt",
+   "tier": 4
+  },
+  {
+   "answer": "Queenie Goldstein",
+   "tier": 4
+  },
+  {
+   "answer": "Tina Goldstein",
+   "tier": 4,
+   "aliases": [
+    "Porpentina Goldstein"
+   ]
+  },
+  {
+   "answer": "Amora",
+   "tier": 4,
+   "aliases": [
+    "Amora the Enchantress"
+   ]
+  },
+  {
+   "answer": "Zatanna",
+   "tier": 4
+  },
+  {
+   "answer": "Madame Xanadu",
+   "tier": 4
+  },
+  {
+   "answer": "Nimueh",
+   "tier": 4
+  },
+  {
+   "answer": "Flemeth",
+   "tier": 4
+  },
+  {
+   "answer": "Rita Repulsa",
+   "tier": 4
+  },
+  {
+   "answer": "Wicked Queen",
+   "tier": 4,
+   "aliases": [
+    "Evil Queen",
+    "The Queen",
+    "Grimhilde"
+   ]
+  },
+  {
+   "answer": "Regina Mills",
+   "tier": 4
+  },
+  {
+   "answer": "Zelena",
+   "tier": 4
+  },
+  {
+   "answer": "Queen Narissa",
+   "tier": 4
+  },
+  {
+   "answer": "Madame Medusa",
+   "tier": 4
+  },
+  {
+   "answer": "Mombi",
+   "tier": 4
+  },
+  {
+   "answer": "Hagatha",
+   "tier": 4
+  },
+  {
+   "answer": "Duessa",
+   "tier": 4
+  },
+  {
+   "answer": "Acrasia",
+   "tier": 4
+  },
+  {
+   "answer": "Alcina",
+   "tier": 4
+  },
+  {
+   "answer": "Armida",
+   "tier": 4
+  },
+  {
+   "answer": "Kundry",
+   "tier": 4
+  },
+  {
+   "answer": "Kikimora",
+   "tier": 4
+  },
+  {
+   "answer": "Black Annis",
+   "tier": 4
+  },
+  {
+   "answer": "Gentle Annie",
+   "tier": 4
+  },
+  {
+   "answer": "Mother Holle",
+   "tier": 4,
+   "aliases": [
+    "Frau Holle"
+   ]
+  },
+  {
+   "answer": "Perchta",
+   "tier": 4
+  },
+  {
+   "answer": "Hag of Beara",
+   "tier": 4,
+   "aliases": [
+    "Cailleach"
+   ]
+  },
+  {
+   "answer": "Jenny Greenteeth",
+   "tier": 4
+  },
+  {
+   "answer": "Peg Powler",
+   "tier": 4
+  },
+  {
+   "answer": "Nelly Longarms",
+   "tier": 4
+  },
+  {
+   "answer": "Yama-uba",
+   "tier": 4
+  },
+  {
+   "answer": "Witch of Wookey Hole",
+   "tier": 4
+  },
+  {
+   "answer": "Mother Demdike",
+   "tier": 4,
+   "aliases": [
+    "Elizabeth Southerns"
+   ]
+  },
+  {
+   "answer": "Old Chattox",
+   "tier": 4,
+   "aliases": [
+    "Anne Whittle"
+   ]
+  },
+  {
+   "answer": "Jennet Device",
+   "tier": 4
+  },
+  {
+   "answer": "Alizon Device",
+   "tier": 4
+  },
+  {
+   "answer": "Janet Horne",
+   "tier": 4
+  },
+  {
+   "answer": "Margaret Jones",
+   "tier": 4
+  },
+  {
+   "answer": "Rebecca Nurse",
+   "tier": 4
+  },
+  {
+   "answer": "Sarah Good",
+   "tier": 4
+  },
+  {
+   "answer": "Sarah Osborne",
+   "tier": 4
+  },
+  {
+   "answer": "Grace Sherwood",
+   "tier": 4
+  },
+  {
+   "answer": "Lisbet Nypan",
+   "tier": 4
+  },
+  {
+   "answer": "Anna Göldi",
+   "tier": 4
+  },
+  {
+   "answer": "Walpurga Hausmannin",
+   "tier": 4
+  },
+  {
+   "answer": "Merga Bien",
+   "tier": 4
+  },
+  {
+   "answer": "Ursula Kemp",
+   "tier": 4
+  },
+  {
+   "answer": "Elizabeth Sawyer",
+   "tier": 4
+  },
+  {
+   "answer": "Mother Samuel",
+   "tier": 4,
+   "aliases": [
+    "Alice Samuel"
+   ]
+  },
+  {
+   "answer": "Joan Prentice",
+   "tier": 4
+  },
+  {
+   "answer": "Helen Duncan",
+   "tier": 4
+  },
+  {
+   "answer": "Dorothy Clutterbuck",
+   "tier": 4
+  },
+  {
+   "answer": "Doreen Valiente",
+   "tier": 4
+  },
+  {
+   "answer": "Sybil Leek",
+   "tier": 4
+  },
+  {
+   "answer": "Starhawk",
+   "tier": 4
+  },
+  {
+   "answer": "Laurie Cabot",
+   "tier": 4
+  },
+  {
+   "answer": "Rosaleen Norton",
+   "tier": 4,
+   "aliases": [
+    "The Witch of Kings Cross"
+   ]
+  },
+  {
+   "answer": "Aradia",
+   "tier": 4
+  },
+  {
+   "answer": "Freyja",
+   "tier": 4,
+   "aliases": [
+    "Freya"
+   ]
+  },
+  {
+   "answer": "Gullveig",
+   "tier": 4
+  },
+  {
+   "answer": "Heiðr",
+   "tier": 4
+  },
+  {
+   "answer": "Völva",
+   "tier": 4
+  },
+  {
+   "answer": "Seiðkona",
+   "tier": 4
+  },
+  {
+   "answer": "Witch of Wenham",
+   "tier": 4
+  },
+  {
+   "answer": "Bridget Cleary",
+   "tier": 4
+  },
+  {
+   "answer": "Biddy Early",
+   "tier": 4
+  },
+  {
+   "answer": "Alice Kyteler",
+   "tier": 4,
+   "aliases": [
+    "Dame Alice Kyteler"
+   ]
+  },
+  {
+   "answer": "Petronella de Meath",
+   "tier": 4
+  },
+  {
+   "answer": "Geillis Duncan",
+   "tier": 4
+  },
+  {
+   "answer": "Euphame MacCalzean",
+   "tier": 4
+  },
+  {
+   "answer": "Wicked Witch of the East",
+   "tier": 4
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Witch",
+   "aliases": [
+    "Witches",
+    "Wizard",
+    "Warlock",
+    "Magic",
+    "Spell",
+    "Broomstick",
+    "Cauldron",
+    "Coven"
+   ],
+   "reason": "Which witch? The deep wants a name."
+  },
+  {
+   "answer": "Gandalf",
+   "aliases": [
+    "Merlin",
+    "Harry Potter",
+    "Dumbledore",
+    "Voldemort",
+    "Doctor Strange"
+   ],
+   "reason": "A wizard, not a witch."
+  }
+ ],
+ "section": "World"
+}

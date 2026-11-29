@@ -1,0 +1,896 @@
+{
+ "id": "chemistry-citrus-fruits",
+ "text": "Name a citrus fruit.",
+ "category": "food",
+ "flavor": "Sharp, bright and sour, the cure for scurvy on a long voyage. Some sailors never got one.",
+ "rules": "Any citrus fruit or citrus variety, including hybrids, native Australian citrus and named varieties of orange, lemon and mandarin.",
+ "answers": [
+  {
+   "answer": "Orange",
+   "aliases": [
+    "Oranges",
+    "Navel orange",
+    "Navel",
+    "Navels",
+    "Valencia orange",
+    "Valencia"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lemon",
+   "aliases": [
+    "Lemons"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lime",
+   "aliases": [
+    "Limes",
+    "Tahitian lime",
+    "Persian lime"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mandarin",
+   "aliases": [
+    "Mandarins",
+    "Mandarine",
+    "Manderin",
+    "Mandrin"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Grapefruit",
+   "aliases": [
+    "Grapefruits",
+    "Pink grapefruit",
+    "Ruby grapefruit",
+    "Ruby red grapefruit"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tangerine",
+   "aliases": [
+    "Tangerines"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Clementine",
+   "aliases": [
+    "Clementines"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kumquat",
+   "aliases": [
+    "Cumquat",
+    "Kumquats",
+    "Cumquats"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Blood orange",
+   "aliases": [
+    "Blood oranges",
+    "Moro",
+    "Tarocco",
+    "Sanguinello"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Finger lime",
+   "aliases": [
+    "Finger limes",
+    "Caviar lime",
+    "Citrus caviar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pomelo",
+   "aliases": [
+    "Pummelo",
+    "Pomello",
+    "Shaddock",
+    "Pomelos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yuzu",
+   "tier": 2
+  },
+  {
+   "answer": "Key lime",
+   "aliases": [
+    "Mexican lime",
+    "West Indian lime",
+    "Key limes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kaffir lime",
+   "aliases": [
+    "Makrut lime",
+    "Makrut",
+    "Lime leaves",
+    "Limau purut"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Meyer lemon",
+   "aliases": [
+    "Meyer lemons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bergamot",
+   "aliases": [
+    "Bergamot orange"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Citron",
+   "aliases": [
+    "Etrog",
+    "Cedrat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Buddha's hand",
+   "aliases": [
+    "Fingered citron",
+    "Buddha hand"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Satsuma",
+   "aliases": [
+    "Satsuma mandarin",
+    "Satsumas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tangelo",
+   "aliases": [
+    "Tangelos",
+    "Minneola",
+    "Minneola tangelo",
+    "Honeybell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ugli fruit",
+   "aliases": [
+    "Ugli",
+    "Uniq fruit",
+    "Jamaican tangelo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Seville orange",
+   "aliases": [
+    "Bitter orange",
+    "Sour orange",
+    "Marmalade orange"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cara cara",
+   "aliases": [
+    "Cara cara orange",
+    "Cara cara navel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Imperial mandarin",
+   "aliases": [
+    "Imperial"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Murcott",
+   "aliases": [
+    "Honey murcott",
+    "Murcott mandarin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Afourer",
+   "aliases": [
+    "Afourer mandarin",
+    "Nadorcott"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sumo",
+   "aliases": [
+    "Sumo citrus",
+    "Dekopon",
+    "Shiranui",
+    "Hallabong"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Calamansi",
+   "aliases": [
+    "Calamondin",
+    "Kalamansi",
+    "Philippine lime"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Desert lime",
+   "aliases": [
+    "Australian desert lime"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lemonade",
+   "aliases": [
+    "Lemonade fruit",
+    "Lemonade lemon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rangpur",
+   "aliases": [
+    "Rangpur lime",
+    "Mandarin lime"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Limequat",
+   "tier": 2
+  },
+  {
+   "answer": "Orangequat",
+   "tier": 2
+  },
+  {
+   "answer": "Mandarinquat",
+   "tier": 2
+  },
+  {
+   "answer": "Sweet lime",
+   "aliases": [
+    "Sweet lemon",
+    "Mosambi",
+    "Limetta"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eureka lemon",
+   "aliases": [
+    "Eureka"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lisbon lemon",
+   "aliases": [
+    "Lisbon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ponderosa lemon",
+   "tier": 2
+  },
+  {
+   "answer": "Sudachi",
+   "tier": 2
+  },
+  {
+   "answer": "Kabosu",
+   "tier": 2
+  },
+  {
+   "answer": "Jabara",
+   "tier": 2
+  },
+  {
+   "answer": "Iyokan",
+   "tier": 2
+  },
+  {
+   "answer": "Hassaku",
+   "tier": 2
+  },
+  {
+   "answer": "Amanatsu",
+   "aliases": [
+    "Natsumikan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ponkan",
+   "tier": 3
+  },
+  {
+   "answer": "Kinnow",
+   "tier": 3
+  },
+  {
+   "answer": "Oroblanco",
+   "aliases": [
+    "Sweetie",
+    "Sweetie grapefruit"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hamlin",
+   "aliases": [
+    "Hamlin orange"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jaffa orange",
+   "aliases": [
+    "Jaffa",
+    "Shamouti"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pineapple orange",
+   "tier": 3
+  },
+  {
+   "answer": "Lane Late",
+   "aliases": [
+    "Lane Late navel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Washington navel",
+   "tier": 3
+  },
+  {
+   "answer": "Ellendale",
+   "aliases": [
+    "Ellendale mandarin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Emperor mandarin",
+   "aliases": [
+    "Emperor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Daisy mandarin",
+   "tier": 3
+  },
+  {
+   "answer": "Fremont mandarin",
+   "tier": 3
+  },
+  {
+   "answer": "Mandora",
+   "aliases": [
+    "Mandora mandarin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tango mandarin",
+   "tier": 3
+  },
+  {
+   "answer": "Pixie mandarin",
+   "tier": 3
+  },
+  {
+   "answer": "Fairchild mandarin",
+   "tier": 3
+  },
+  {
+   "answer": "Ortanique",
+   "tier": 3
+  },
+  {
+   "answer": "Temple orange",
+   "aliases": [
+    "Temple"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Star Ruby",
+   "aliases": [
+    "Star Ruby grapefruit"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Marsh grapefruit",
+   "aliases": [
+    "Marsh"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rio Red",
+   "aliases": [
+    "Rio Red grapefruit"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thompson pink",
+   "tier": 3
+  },
+  {
+   "answer": "Chinotto",
+   "aliases": [
+    "Myrtle-leaved orange"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Australian round lime",
+   "aliases": [
+    "Round lime"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sunrise lime",
+   "tier": 3
+  },
+  {
+   "answer": "Blood lime",
+   "tier": 3
+  },
+  {
+   "answer": "Rough lemon",
+   "aliases": [
+    "Bush lemon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Volkamer lemon",
+   "aliases": [
+    "Volkameriana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Trifoliate orange",
+   "aliases": [
+    "Poncirus",
+    "Hardy orange",
+    "Japanese bitter orange"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Citrange",
+   "tier": 3
+  },
+  {
+   "answer": "Citrumelo",
+   "tier": 3
+  },
+  {
+   "answer": "Kumquat Nagami",
+   "aliases": [
+    "Nagami"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Marumi kumquat",
+   "aliases": [
+    "Marumi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Meiwa kumquat",
+   "aliases": [
+    "Meiwa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Palestine sweet lime",
+   "tier": 3
+  },
+  {
+   "answer": "Bearss lime",
+   "tier": 3
+  },
+  {
+   "answer": "Mountain citron",
+   "tier": 4
+  },
+  {
+   "answer": "Ichang papeda",
+   "aliases": [
+    "Ichang lemon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Papeda",
+   "tier": 4
+  },
+  {
+   "answer": "Khasi papeda",
+   "tier": 4
+  },
+  {
+   "answer": "Yuko",
+   "tier": 4
+  },
+  {
+   "answer": "Hyuganatsu",
+   "tier": 4
+  },
+  {
+   "answer": "Kiyomi",
+   "tier": 4
+  },
+  {
+   "answer": "Setoka",
+   "tier": 4
+  },
+  {
+   "answer": "Harumi",
+   "tier": 4
+  },
+  {
+   "answer": "Shikuwasa",
+   "aliases": [
+    "Shiikuwasa",
+    "Hirami lemon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tachibana orange",
+   "aliases": [
+    "Tachibana"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kishu mandarin",
+   "aliases": [
+    "Kishu"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cleopatra mandarin",
+   "tier": 4
+  },
+  {
+   "answer": "Sunki",
+   "tier": 4
+  },
+  {
+   "answer": "Corsican citron",
+   "tier": 4
+  },
+  {
+   "answer": "Diamante citron",
+   "tier": 4
+  },
+  {
+   "answer": "Florentine citron",
+   "tier": 4
+  },
+  {
+   "answer": "Femminello lemon",
+   "aliases": [
+    "Femminello"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Verna lemon",
+   "aliases": [
+    "Verna"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Primofiori",
+   "tier": 4
+  },
+  {
+   "answer": "Sorrento lemon",
+   "aliases": [
+    "Amalfi lemon",
+    "Sfusato"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Interdonato lemon",
+   "tier": 4
+  },
+  {
+   "answer": "Villafranca lemon",
+   "tier": 4
+  },
+  {
+   "answer": "Genoa lemon",
+   "tier": 4
+  },
+  {
+   "answer": "Pink lemonade lemon",
+   "aliases": [
+    "Variegated pink lemon",
+    "Pink variegated Eureka"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bonnie Brae navel",
+   "tier": 4
+  },
+  {
+   "answer": "Navelina",
+   "tier": 4
+  },
+  {
+   "answer": "Powell navel",
+   "tier": 4
+  },
+  {
+   "answer": "Chislett navel",
+   "tier": 4
+  },
+  {
+   "answer": "Leng navel",
+   "tier": 4
+  },
+  {
+   "answer": "Atwood navel",
+   "tier": 4
+  },
+  {
+   "answer": "Salustiana",
+   "tier": 4
+  },
+  {
+   "answer": "Delta Valencia",
+   "tier": 4
+  },
+  {
+   "answer": "Midknight Valencia",
+   "tier": 4
+  },
+  {
+   "answer": "Pera orange",
+   "tier": 4
+  },
+  {
+   "answer": "Gold Nugget mandarin",
+   "tier": 4
+  },
+  {
+   "answer": "Kara mandarin",
+   "tier": 4
+  },
+  {
+   "answer": "Dancy tangerine",
+   "tier": 4
+  },
+  {
+   "answer": "Sunburst tangerine",
+   "tier": 4
+  },
+  {
+   "answer": "Honey tangerine",
+   "tier": 4
+  },
+  {
+   "answer": "Encore mandarin",
+   "tier": 4
+  },
+  {
+   "answer": "Wilking mandarin",
+   "tier": 4
+  },
+  {
+   "answer": "Clemenule",
+   "aliases": [
+    "Nules clementine"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fina clementine",
+   "tier": 4
+  },
+  {
+   "answer": "Marisol clementine",
+   "tier": 4
+  },
+  {
+   "answer": "Hernandina clementine",
+   "tier": 4
+  },
+  {
+   "answer": "Owari satsuma",
+   "aliases": [
+    "Owari"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Okitsu satsuma",
+   "tier": 4
+  },
+  {
+   "answer": "Miho satsuma",
+   "tier": 4
+  },
+  {
+   "answer": "Page orange",
+   "tier": 4
+  },
+  {
+   "answer": "Nova mandarin",
+   "tier": 4
+  },
+  {
+   "answer": "Orlando tangelo",
+   "tier": 4
+  },
+  {
+   "answer": "Seminole tangelo",
+   "tier": 4
+  },
+  {
+   "answer": "Wekiwa",
+   "aliases": [
+    "Lavender gem"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kusaie lime",
+   "tier": 4
+  },
+  {
+   "answer": "Kumquat Fukushu",
+   "aliases": [
+    "Fukushu"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hong Kong kumquat",
+   "tier": 4
+  },
+  {
+   "answer": "Limequat Eustis",
+   "aliases": [
+    "Eustis limequat"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lakeland limequat",
+   "tier": 4
+  },
+  {
+   "answer": "Tavares limequat",
+   "tier": 4
+  },
+  {
+   "answer": "Citrangequat",
+   "tier": 4
+  },
+  {
+   "answer": "Sinton citrangequat",
+   "tier": 4
+  },
+  {
+   "answer": "Yuzuquat",
+   "tier": 4
+  },
+  {
+   "answer": "Procimequat",
+   "tier": 4
+  },
+  {
+   "answer": "Microcitrus",
+   "tier": 4
+  },
+  {
+   "answer": "Mount White lime",
+   "tier": 4
+  },
+  {
+   "answer": "Russell River lime",
+   "tier": 4
+  },
+  {
+   "answer": "Brown River finger lime",
+   "tier": 4
+  },
+  {
+   "answer": "New Guinea wild lime",
+   "tier": 4
+  },
+  {
+   "answer": "Faustrime",
+   "tier": 6,
+   "lore": "A rare hybrid that crosses an Australian finger lime with a kumquat and a calamondin."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Citrus",
+   "aliases": [
+    "Fruit",
+    "Citrus fruit"
+   ],
+   "reason": "Which citrus fruit? The deep wants a kind."
+  },
+  {
+   "answer": "Lemon myrtle",
+   "aliases": [
+    "Lemongrass",
+    "Lemon balm",
+    "Lemon verbena"
+   ],
+   "reason": "A lemony herb, not a citrus fruit. Which citrus?"
+  },
+  {
+   "answer": "Passionfruit",
+   "aliases": [
+    "Kiwi",
+    "Kiwifruit",
+    "Pineapple",
+    "Mango",
+    "Gooseberry"
+   ],
+   "reason": "A tangy fruit, but not a citrus. Which citrus?"
+  }
+ ],
+ "section": "Starters"
+}

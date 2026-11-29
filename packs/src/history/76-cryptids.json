@@ -1,0 +1,1154 @@
+{
+ "id": "history-cryptids",
+ "text": "Name a cryptid: a creature some people swear is real.",
+ "category": "myth",
+ "flavor": "Blurry photos, big footprints, a shape in the lake. The deep knows which ones are real. It isn't telling.",
+ "rules": "Any creature from folklore or modern sightings whose existence is claimed but unproven, by name.",
+ "answers": [
+  {
+   "answer": "Loch Ness Monster",
+   "aliases": [
+    "Nessie",
+    "Loch Ness",
+    "Lock Ness Monster",
+    "Loch Ness Monstor",
+    "Nessy",
+    "Nessie the Loch Ness Monster"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bigfoot",
+   "aliases": [
+    "Sasquatch",
+    "Sasquatsch",
+    "Sasquach",
+    "Saskwatch",
+    "Squatch"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Yeti",
+   "aliases": [
+    "Abominable Snowman",
+    "Yetis",
+    "Abominable Snowmen",
+    "Migoi",
+    "Meh-teh"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Chupacabra",
+   "aliases": [
+    "Chupacabras",
+    "El Chupacabra",
+    "Chupacabre",
+    "Chupakabra",
+    "Goat sucker"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Yowie",
+   "aliases": [
+    "Yowies",
+    "Yowie man",
+    "Yahoo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bunyip",
+   "aliases": [
+    "Bunyips"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mothman",
+   "aliases": [
+    "Mothman of Point Pleasant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jersey Devil",
+   "aliases": [
+    "Leeds Devil"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Drop bear",
+   "aliases": [
+    "Drop bears"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Every Australian swears they are real, mostly to tourists. The deep plays along."
+    }
+   ]
+  },
+  {
+   "answer": "Thylacine",
+   "aliases": [
+    "Tasmanian tiger"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Gone since 1936, though people still swear they see one. The deep hopes they are right."
+    }
+   ]
+  },
+  {
+   "answer": "Kraken",
+   "aliases": [
+    "Krakken"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Megalodon",
+   "aliases": [
+    "Meg"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Long extinct, but some say it still swims. The deep keeps its own counsel."
+    }
+   ]
+  },
+  {
+   "answer": "Ogopogo",
+   "aliases": [
+    "Naitaka"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Champ",
+   "aliases": [
+    "Champy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mokele-mbembe",
+   "tier": 2
+  },
+  {
+   "answer": "Skunk ape",
+   "tier": 2
+  },
+  {
+   "answer": "Wendigo",
+   "aliases": [
+    "Windigo",
+    "Wendago",
+    "Wetiko"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Beast of Bodmin",
+   "aliases": [
+    "Beast of Bodmin Moor",
+    "Beast of Exmoor",
+    "Big cat",
+    "Bodmin beast"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flatwoods monster",
+   "tier": 2
+  },
+  {
+   "answer": "Dover Demon",
+   "tier": 2
+  },
+  {
+   "answer": "Thunderbird",
+   "aliases": [
+    "Thunderbirds"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jackalope",
+   "aliases": [
+    "Jackalopes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grafton monkey man",
+   "tier": 2
+  },
+  {
+   "answer": "Hodag",
+   "tier": 2
+  },
+  {
+   "answer": "Lizard Man",
+   "aliases": [
+    "Lizard Man of Scape Ore Swamp"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Beast of Gévaudan",
+   "tier": 2
+  },
+  {
+   "answer": "Orang pendek",
+   "tier": 2
+  },
+  {
+   "answer": "Almas",
+   "aliases": [
+    "Almasty",
+    "Almasti"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yeren",
+   "tier": 2
+  },
+  {
+   "answer": "Mongolian death worm",
+   "aliases": [
+    "Death worm",
+    "Olgoi-khorkhoi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kappa",
+   "aliases": [
+    "Kappas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tsuchinoko",
+   "tier": 3
+  },
+  {
+   "answer": "Mapinguari",
+   "aliases": [
+    "Mapinguary",
+    "Mapinguari beast"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ningen",
+   "tier": 3
+  },
+  {
+   "answer": "Globster",
+   "aliases": [
+    "Globsters"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Montauk Monster",
+   "tier": 3
+  },
+  {
+   "answer": "Owlman",
+   "tier": 3
+  },
+  {
+   "answer": "Spring-heeled Jack",
+   "tier": 3
+  },
+  {
+   "answer": "Fresno nightcrawler",
+   "aliases": [
+    "Nightcrawlers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bear Lake monster",
+   "tier": 3
+  },
+  {
+   "answer": "Altamaha-ha",
+   "aliases": [
+    "Altamaha",
+    "Altie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Emela-ntouka",
+   "tier": 3
+  },
+  {
+   "answer": "Kongamato",
+   "tier": 3
+  },
+  {
+   "answer": "Ropen",
+   "tier": 3
+  },
+  {
+   "answer": "Sea serpent",
+   "aliases": [
+    "Sea serpents"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mermaid",
+   "aliases": [
+    "Mermaids"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hairy man",
+   "aliases": [
+    "Hairy Man of the Blue Mountains"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Min Min light",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A mysterious light rather than a creature, but the outback swears by it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Queensland tiger",
+   "aliases": [
+    "Yarri"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gippsland phantom cat",
+   "aliases": [
+    "Phantom panther"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tantanoola tiger",
+   "tier": 3
+  },
+  {
+   "answer": "Muldjewangk",
+   "tier": 3
+  },
+  {
+   "answer": "Moehau monster",
+   "aliases": [
+    "Moehau"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Waitoreke",
+   "tier": 3
+  },
+  {
+   "answer": "Taniwha",
+   "tier": 3
+  },
+  {
+   "answer": "Ahool",
+   "tier": 3
+  },
+  {
+   "answer": "Batsquatch",
+   "tier": 3
+  },
+  {
+   "answer": "Dogman",
+   "aliases": [
+    "Michigan Dogman"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pope Lick Monster",
+   "tier": 3
+  },
+  {
+   "answer": "Goatman",
+   "tier": 3
+  },
+  {
+   "answer": "Bunny Man",
+   "tier": 4
+  },
+  {
+   "answer": "Snallygaster",
+   "tier": 4
+  },
+  {
+   "answer": "Wampus cat",
+   "tier": 4
+  },
+  {
+   "answer": "Ozark Howler",
+   "tier": 4
+  },
+  {
+   "answer": "Slender Man",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Born online in 2009, not in folklore, but plenty claim to have seen him. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Grey aliens",
+   "aliases": [
+    "Greys"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "More visitor than cryptid. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Morgawr",
+   "tier": 4
+  },
+  {
+   "answer": "Nahuelito",
+   "tier": 4
+  },
+  {
+   "answer": "Selma",
+   "aliases": [
+    "Seljordsorm"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Storsjöodjuret",
+   "aliases": [
+    "Storsie",
+    "Storsjö monster"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lagarfljót Worm",
+   "tier": 4
+  },
+  {
+   "answer": "Issie",
+   "tier": 4
+  },
+  {
+   "answer": "Kasai rex",
+   "tier": 4
+  },
+  {
+   "answer": "Bukit Timah monkey man",
+   "aliases": [
+    "Monkey man"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gloucester sea serpent",
+   "tier": 6,
+   "lore": "In 1817 hundreds of people in Gloucester, Massachusetts, reported a long serpent in their harbour. A Boston society of naturalists even gave it a Latin name."
+  },
+  {
+   "answer": "Alien big cats",
+   "tier": 2,
+   "aliases": [
+    "Alien big cat",
+    "Phantom cats",
+    "British big cats"
+   ]
+  },
+  {
+   "answer": "Black panther sightings",
+   "tier": 2,
+   "aliases": [
+    "Black panther"
+   ]
+  },
+  {
+   "answer": "Penrith panther",
+   "tier": 2,
+   "aliases": [
+    "Blue Mountains panther",
+    "Lithgow panther",
+    "Blue Mountains big cat"
+   ]
+  },
+  {
+   "answer": "Beast of Buchan",
+   "tier": 2
+  },
+  {
+   "answer": "Grampians puma",
+   "tier": 2
+  },
+  {
+   "answer": "Junjudee",
+   "tier": 3
+  },
+  {
+   "answer": "Quinkan",
+   "tier": 3,
+   "aliases": [
+    "Quinkins",
+    "Quinkans"
+   ]
+  },
+  {
+   "answer": "Yara-ma-yha-who",
+   "tier": 3
+  },
+  {
+   "answer": "Mihirung",
+   "tier": 3
+  },
+  {
+   "answer": "Burrunjor",
+   "tier": 3
+  },
+  {
+   "answer": "Kaptar",
+   "tier": 3
+  },
+  {
+   "answer": "Chuchunya",
+   "tier": 3
+  },
+  {
+   "answer": "Barmanou",
+   "tier": 3
+  },
+  {
+   "answer": "Mande barung",
+   "tier": 3
+  },
+  {
+   "answer": "Ebu gogo",
+   "tier": 3
+  },
+  {
+   "answer": "Hibagon",
+   "tier": 3
+  },
+  {
+   "answer": "Mono grande",
+   "tier": 3
+  },
+  {
+   "answer": "De Loys' ape",
+   "tier": 3
+  },
+  {
+   "answer": "Nandi bear",
+   "tier": 3,
+   "aliases": [
+    "Chemosit"
+   ]
+  },
+  {
+   "answer": "Agogwe",
+   "tier": 3
+  },
+  {
+   "answer": "Kikiyaon",
+   "tier": 3
+  },
+  {
+   "answer": "Grootslang",
+   "tier": 3
+  },
+  {
+   "answer": "Ninki nanka",
+   "tier": 3
+  },
+  {
+   "answer": "Inkanyamba",
+   "tier": 3
+  },
+  {
+   "answer": "Mngwa",
+   "tier": 3
+  },
+  {
+   "answer": "Champ of Lake Champlain",
+   "tier": 3,
+   "aliases": [
+    "Lake Champlain monster"
+   ]
+  },
+  {
+   "answer": "Caddy",
+   "tier": 3,
+   "aliases": [
+    "Cadborosaurus"
+   ]
+  },
+  {
+   "answer": "Memphre",
+   "tier": 3
+  },
+  {
+   "answer": "Manipogo",
+   "tier": 3
+  },
+  {
+   "answer": "Igopogo",
+   "tier": 3
+  },
+  {
+   "answer": "Chessie",
+   "tier": 3
+  },
+  {
+   "answer": "White River Monster",
+   "tier": 3,
+   "aliases": [
+    "Whitey"
+   ]
+  },
+  {
+   "answer": "Flathead Lake monster",
+   "tier": 3
+  },
+  {
+   "answer": "Lake Tahoe monster",
+   "tier": 3,
+   "aliases": [
+    "Tahoe Tessie",
+    "Tessie"
+   ]
+  },
+  {
+   "answer": "Lariosauro",
+   "tier": 3
+  },
+  {
+   "answer": "Nahuelito monster",
+   "tier": 3
+  },
+  {
+   "answer": "Mokele",
+   "tier": 3
+  },
+  {
+   "answer": "Lake Van monster",
+   "tier": 3,
+   "aliases": [
+    "Van Gölü Canavarı"
+   ]
+  },
+  {
+   "answer": "Lake Tianchi monster",
+   "tier": 3
+  },
+  {
+   "answer": "Lake Kussharo",
+   "tier": 3,
+   "aliases": [
+    "Kussie"
+   ]
+  },
+  {
+   "answer": "Issie of Lake Ikeda",
+   "tier": 3
+  },
+  {
+   "answer": "Mishipeshu",
+   "tier": 3
+  },
+  {
+   "answer": "Megalodon shark",
+   "tier": 3
+  },
+  {
+   "answer": "Giant squid",
+   "tier": 3
+  },
+  {
+   "answer": "Colossal squid",
+   "tier": 3
+  },
+  {
+   "answer": "Sea monk",
+   "tier": 3
+  },
+  {
+   "answer": "Bishop fish",
+   "tier": 3
+  },
+  {
+   "answer": "Sea monster",
+   "tier": 3,
+   "aliases": [
+    "Sea monsters"
+   ]
+  },
+  {
+   "answer": "Leviathan",
+   "tier": 3
+  },
+  {
+   "answer": "Lusca",
+   "tier": 3
+  },
+  {
+   "answer": "Trunko",
+   "tier": 3
+  },
+  {
+   "answer": "Zuiyo-maru carcass",
+   "tier": 3,
+   "aliases": [
+    "Zuiyo Maru"
+   ]
+  },
+  {
+   "answer": "Steller's sea ape",
+   "tier": 3
+  },
+  {
+   "answer": "St Augustine monster",
+   "tier": 3
+  },
+  {
+   "answer": "Montauk monster carcass",
+   "tier": 3
+  },
+  {
+   "answer": "Cardiff Giant",
+   "tier": 3
+  },
+  {
+   "answer": "Chupacabra Texas",
+   "tier": 3
+  },
+  {
+   "answer": "Texas blue dog",
+   "tier": 3
+  },
+  {
+   "answer": "Ozark Howler beast",
+   "tier": 3
+  },
+  {
+   "answer": "Beast of Bray Road",
+   "tier": 3,
+   "aliases": [
+    "Bray Road beast"
+   ]
+  },
+  {
+   "answer": "Rake",
+   "tier": 3
+  },
+  {
+   "answer": "Skinwalker",
+   "tier": 3,
+   "aliases": [
+    "Skinwalkers"
+   ]
+  },
+  {
+   "answer": "Shadow people",
+   "tier": 3,
+   "aliases": [
+    "Shadow person"
+   ]
+  },
+  {
+   "answer": "Fouke Monster",
+   "tier": 3,
+   "aliases": [
+    "Boggy Creek monster"
+   ]
+  },
+  {
+   "answer": "Momo",
+   "tier": 3,
+   "aliases": [
+    "Missouri Monster"
+   ]
+  },
+  {
+   "answer": "Loveland Frog",
+   "tier": 3,
+   "aliases": [
+    "Loveland Frogman",
+    "Frogman"
+   ]
+  },
+  {
+   "answer": "Van Meter visitor",
+   "tier": 3
+  },
+  {
+   "answer": "Enfield monster",
+   "tier": 3
+  },
+  {
+   "answer": "Flatwoods",
+   "tier": 3,
+   "aliases": [
+    "Braxton County monster"
+   ]
+  },
+  {
+   "answer": "Hopkinsville goblins",
+   "tier": 3,
+   "aliases": [
+    "Kelly–Hopkinsville goblins"
+   ]
+  },
+  {
+   "answer": "Mothman Prophecies",
+   "tier": 3
+  },
+  {
+   "answer": "Indrid Cold",
+   "tier": 3
+  },
+  {
+   "answer": "Sheepsquatch",
+   "tier": 3
+  },
+  {
+   "answer": "White Thing",
+   "tier": 3
+  },
+  {
+   "answer": "Snipe",
+   "tier": 3,
+   "aliases": [
+    "Snipe hunt"
+   ]
+  },
+  {
+   "answer": "Tatzelwurm",
+   "tier": 3,
+   "aliases": [
+    "Tatzelwurms",
+    "Stollenwurm"
+   ]
+  },
+  {
+   "answer": "Wolpertinger",
+   "tier": 3,
+   "aliases": [
+    "Wolperdinger",
+    "Rasselbock",
+    "Skvader"
+   ]
+  },
+  {
+   "answer": "Beast of Gevaudan wolf",
+   "tier": 3
+  },
+  {
+   "answer": "Black Shuck",
+   "tier": 3,
+   "aliases": [
+    "Shuck"
+   ]
+  },
+  {
+   "answer": "Big Grey Man",
+   "tier": 3,
+   "aliases": [
+    "Am Fear Liath Mòr",
+    "Ferlas Mor"
+   ]
+  },
+  {
+   "answer": "Owlman of Mawnan",
+   "tier": 3
+  },
+  {
+   "answer": "Surrey puma",
+   "tier": 3
+  },
+  {
+   "answer": "Fen tiger",
+   "tier": 3
+  },
+  {
+   "answer": "Beast of Dartmoor",
+   "tier": 3
+  },
+  {
+   "answer": "Shug Monkey",
+   "tier": 3
+  },
+  {
+   "answer": "Morag",
+   "tier": 3
+  },
+  {
+   "answer": "Nessiteras rhombopteryx",
+   "tier": 3
+  },
+  {
+   "answer": "Ahool bat",
+   "tier": 3
+  },
+  {
+   "answer": "Kongamato bird",
+   "tier": 3
+  },
+  {
+   "answer": "Ropen pterosaur",
+   "tier": 3
+  },
+  {
+   "answer": "Minhocão",
+   "tier": 3
+  },
+  {
+   "answer": "Lagarfljótsormurinn",
+   "tier": 3
+  },
+  {
+   "answer": "Selma the sea serpent",
+   "tier": 3
+  },
+  {
+   "answer": "Emela-ntouka beast",
+   "tier": 3
+  },
+  {
+   "answer": "J'ba Fofi",
+   "tier": 3,
+   "aliases": [
+    "Giant spider"
+   ]
+  },
+  {
+   "answer": "Mngwa cat",
+   "tier": 3
+  },
+  {
+   "answer": "Lake Worth monster",
+   "tier": 3
+  },
+  {
+   "answer": "Pukwudgie",
+   "tier": 3,
+   "aliases": [
+    "Pukwudgies"
+   ]
+  },
+  {
+   "answer": "Wampus",
+   "tier": 3
+  },
+  {
+   "answer": "Dingonek",
+   "tier": 3
+  },
+  {
+   "answer": "Buru",
+   "tier": 3
+  },
+  {
+   "answer": "Yeren wildman",
+   "tier": 3,
+   "aliases": [
+    "Wildman"
+   ]
+  },
+  {
+   "answer": "Yeti crab",
+   "tier": 3
+  },
+  {
+   "answer": "Tasmanian wolf",
+   "aliases": [
+    "Tassie tiger"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Gone since 1936, though people still swear they see one. The deep hopes they are right."
+    }
+   ]
+  },
+  {
+   "answer": "Merman",
+   "aliases": [
+    "Mermen",
+    "Sirens"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More myth than sighting, but sailors swore by them. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Gremlin",
+   "aliases": [
+    "Gremlins"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Airmen blamed them for broken engines. The deep has seen worse in the engine room."
+    }
+   ]
+  },
+  {
+   "answer": "Reptilians",
+   "aliases": [
+    "Lizard people"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A conspiracy rather than a cryptid. The deep allows it, warily."
+    }
+   ]
+  },
+  {
+   "answer": "Coelacanth",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Thought extinct, then caught alive in 1938. A cryptid that came true. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Okapi",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Once doubted, now in zoos. The deep counts a cryptid that turned out real."
+    }
+   ]
+  },
+  {
+   "answer": "Giant panda",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Once doubted, now in zoos. The deep counts a cryptid that turned out real."
+    }
+   ]
+  },
+  {
+   "answer": "Komodo dragon",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Once doubted, now in zoos. The deep counts a cryptid that turned out real."
+    }
+   ]
+  },
+  {
+   "answer": "Platypus",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Once doubted, now in zoos. The deep counts a cryptid that turned out real."
+    }
+   ]
+  },
+  {
+   "answer": "Bloop",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A sound from the deep Pacific, likely an icequake. The deep says nothing. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Siren Head",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Born online, not in the woods. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Pyramid Head",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Born online, not in the woods. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Backrooms",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Born online, not in the woods. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Wild haggis",
+   "aliases": [
+    "Haggis"
+   ],
+   "tier": 3,
+   "lore": "A Highland joke animal, said to have legs shorter on one side for running round hills."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Monster",
+   "aliases": [
+    "Creature",
+    "Beast",
+    "Ghost",
+    "Alien",
+    "UFO",
+    "Dinosaur"
+   ],
+   "reason": "Which one? The deep wants a name."
+  },
+  {
+   "answer": "Griffin",
+   "aliases": [
+    "Pegasus",
+    "Phoenix",
+    "Centaur",
+    "Minotaur",
+    "Medusa"
+   ],
+   "reason": "A creature of myth, but hardly anyone swears it is real today."
+  }
+ ],
+ "section": "World"
+}

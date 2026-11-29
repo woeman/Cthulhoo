@@ -1,0 +1,1486 @@
+{
+ "id": "anatomy-rodents",
+ "text": "Name a rodent.",
+ "category": "nature",
+ "flavor": "Gnawers, nibblers and things in the walls. The deep is fond of the ones that drowned with the ships.",
+ "rules": "Any rodent, wild or kept as a pet, by its common name.",
+ "answers": [
+  {
+   "answer": "Mouse",
+   "aliases": [
+    "Mice",
+    "House mouse"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rat",
+   "aliases": [
+    "Rats",
+    "Brown rat",
+    "Black rat"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Squirrel",
+   "aliases": [
+    "Squirrels",
+    "Red squirrel",
+    "Grey squirrel"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hamster",
+   "aliases": [
+    "Hamsters",
+    "Syrian hamster",
+    "Dwarf hamster"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Guinea pig",
+   "aliases": [
+    "Guinea pigs",
+    "Cavy"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Beaver",
+   "aliases": [
+    "Beavers"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gerbil",
+   "aliases": [
+    "Gerbils"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chipmunk",
+   "aliases": [
+    "Chipmunks",
+    "Alvin",
+    "Alvin and the Chipmunks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Porcupine",
+   "aliases": [
+    "Porcupines"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Capybara",
+   "aliases": [
+    "Capybaras"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chinchilla",
+   "aliases": [
+    "Chinchillas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dormouse",
+   "aliases": [
+    "Dormice",
+    "Hazel dormouse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vole",
+   "aliases": [
+    "Voles",
+    "Water vole"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lemming",
+   "aliases": [
+    "Lemmings"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marmot",
+   "aliases": [
+    "Marmots"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Groundhog",
+   "aliases": [
+    "Woodchuck"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Prairie dog",
+   "aliases": [
+    "Prairie dogs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gopher",
+   "aliases": [
+    "Pocket gopher"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Muskrat",
+   "tier": 2
+  },
+  {
+   "answer": "Naked mole-rat",
+   "aliases": [
+    "Mole rat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jerboa",
+   "tier": 2
+  },
+  {
+   "answer": "Degu",
+   "tier": 2
+  },
+  {
+   "answer": "Coypu",
+   "aliases": [
+    "Nutria"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Agouti",
+   "tier": 2
+  },
+  {
+   "answer": "Paca",
+   "tier": 2
+  },
+  {
+   "answer": "Mara",
+   "aliases": [
+    "Patagonian mara"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flying squirrel",
+   "tier": 2
+  },
+  {
+   "answer": "Water rat",
+   "aliases": [
+    "Rakali"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hopping mouse",
+   "aliases": [
+    "Spinifex hopping mouse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kangaroo rat",
+   "tier": 2
+  },
+  {
+   "answer": "Pack rat",
+   "aliases": [
+    "Woodrat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hutia",
+   "tier": 2
+  },
+  {
+   "answer": "Viscacha",
+   "tier": 3
+  },
+  {
+   "answer": "Tuco-tuco",
+   "tier": 3
+  },
+  {
+   "answer": "Gundi",
+   "tier": 3
+  },
+  {
+   "answer": "Springhare",
+   "tier": 3
+  },
+  {
+   "answer": "Cane rat",
+   "aliases": [
+    "Grasscutter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bandicoot rat",
+   "tier": 3
+  },
+  {
+   "answer": "Giant pouched rat",
+   "aliases": [
+    "Gambian pouched rat",
+    "Hero rat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pika",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A cousin of rabbits, not a rodent, though it looks like one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Rabbit",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A lagomorph, not a rodent, but often mistaken. The deep is generous."
+    }
+   ]
+  },
+  {
+   "answer": "Hare",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A lagomorph, not a rodent, but often mistaken. The deep is generous."
+    }
+   ]
+  },
+  {
+   "answer": "Shrew",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An insect-eater, not a rodent, but the deep will not argue with something so small."
+    }
+   ]
+  },
+  {
+   "answer": "Mole",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not a rodent, but it lives underground like one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Hedgehog",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not a rodent at all, but the deep is fond of it."
+    }
+   ]
+  },
+  {
+   "answer": "Ground squirrel",
+   "aliases": [
+    "Gopher squirrel",
+    "Souslik"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bush rat",
+   "aliases": [
+    "Swamp rat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stick-nest rat",
+   "aliases": [
+    "Greater stick-nest rat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Plains mouse",
+   "aliases": [
+    "Plains rat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Smoky mouse",
+   "aliases": [
+    "Pebble-mound mouse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mosaic-tailed rat",
+   "aliases": [
+    "Melomys"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fawn hopping mouse",
+   "aliases": [
+    "Dusky hopping mouse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Broad-toothed rat",
+   "tier": 3
+  },
+  {
+   "answer": "Black-footed tree-rat",
+   "aliases": [
+    "Tree rat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Giant white-tailed rat",
+   "tier": 3
+  },
+  {
+   "answer": "Harvest mouse",
+   "tier": 3
+  },
+  {
+   "answer": "Deer mouse",
+   "tier": 3
+  },
+  {
+   "answer": "Field mouse",
+   "aliases": [
+    "Wood mouse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spiny mouse",
+   "tier": 3
+  },
+  {
+   "answer": "Fat-tailed gerbil",
+   "aliases": [
+    "Duprasi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sugar glider",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A marsupial, not a rodent, though it glides like a flying squirrel. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Bramble Cay melomys",
+   "tier": 6,
+   "lore": "A small rat of one Torres Strait islet, declared extinct in 2019, the first mammal lost to rising seas. The deep took it."
+  },
+  {
+   "answer": "Fancy rat",
+   "tier": 2,
+   "aliases": [
+    "Pet rat",
+    "Norway rat",
+    "Sewer rat",
+    "Roof rat",
+    "Ship rat"
+   ]
+  },
+  {
+   "answer": "Fancy mouse",
+   "tier": 2,
+   "aliases": [
+    "Pet mouse",
+    "White mouse",
+    "Lab mouse",
+    "Laboratory mouse"
+   ]
+  },
+  {
+   "answer": "Roborovski hamster",
+   "tier": 2,
+   "aliases": [
+    "Robo hamster",
+    "Roborovski"
+   ]
+  },
+  {
+   "answer": "Campbell's hamster",
+   "tier": 2,
+   "aliases": [
+    "Russian dwarf hamster",
+    "Winter white hamster",
+    "Djungarian hamster"
+   ]
+  },
+  {
+   "answer": "Chinese hamster",
+   "tier": 2
+  },
+  {
+   "answer": "Teddy bear hamster",
+   "tier": 2,
+   "aliases": [
+    "Golden hamster"
+   ]
+  },
+  {
+   "answer": "European hamster",
+   "tier": 3,
+   "aliases": [
+    "Common hamster"
+   ]
+  },
+  {
+   "answer": "Mongolian gerbil",
+   "tier": 3,
+   "aliases": [
+    "Pet gerbil"
+   ]
+  },
+  {
+   "answer": "Fat-tailed jird",
+   "tier": 3,
+   "aliases": [
+    "Jird"
+   ]
+  },
+  {
+   "answer": "Sand rat",
+   "tier": 3,
+   "aliases": [
+    "Fat sand rat"
+   ]
+  },
+  {
+   "answer": "Gerbil mouse",
+   "tier": 3
+  },
+  {
+   "answer": "Pygmy jerboa",
+   "tier": 3,
+   "aliases": [
+    "Long-eared jerboa"
+   ]
+  },
+  {
+   "answer": "Garden dormouse",
+   "tier": 3
+  },
+  {
+   "answer": "Edible dormouse",
+   "tier": 3,
+   "aliases": [
+    "Fat dormouse",
+    "Glis glis"
+   ]
+  },
+  {
+   "answer": "African dormouse",
+   "tier": 3
+  },
+  {
+   "answer": "Bank vole",
+   "tier": 3
+  },
+  {
+   "answer": "Field vole",
+   "tier": 3,
+   "aliases": [
+    "Short-tailed vole"
+   ]
+  },
+  {
+   "answer": "Meadow vole",
+   "tier": 3
+  },
+  {
+   "answer": "Prairie vole",
+   "tier": 3
+  },
+  {
+   "answer": "Red-backed vole",
+   "tier": 3
+  },
+  {
+   "answer": "Norway lemming",
+   "tier": 3
+  },
+  {
+   "answer": "Collared lemming",
+   "tier": 3
+  },
+  {
+   "answer": "Brown lemming",
+   "tier": 3
+  },
+  {
+   "answer": "Alpine marmot",
+   "tier": 3
+  },
+  {
+   "answer": "Hoary marmot",
+   "tier": 3
+  },
+  {
+   "answer": "Yellow-bellied marmot",
+   "tier": 3
+  },
+  {
+   "answer": "Olympic marmot",
+   "tier": 3
+  },
+  {
+   "answer": "Black-tailed prairie dog",
+   "tier": 3
+  },
+  {
+   "answer": "Thirteen-lined ground squirrel",
+   "tier": 3
+  },
+  {
+   "answer": "Arctic ground squirrel",
+   "tier": 3
+  },
+  {
+   "answer": "California ground squirrel",
+   "tier": 3
+  },
+  {
+   "answer": "Rock squirrel",
+   "tier": 3
+  },
+  {
+   "answer": "Fox squirrel",
+   "tier": 3
+  },
+  {
+   "answer": "Eastern grey squirrel",
+   "tier": 3
+  },
+  {
+   "answer": "Black squirrel",
+   "tier": 3
+  },
+  {
+   "answer": "Albino squirrel",
+   "tier": 3
+  },
+  {
+   "answer": "Abert's squirrel",
+   "tier": 3,
+   "aliases": [
+    "Tassel-eared squirrel"
+   ]
+  },
+  {
+   "answer": "Douglas squirrel",
+   "tier": 3,
+   "aliases": [
+    "Chickaree"
+   ]
+  },
+  {
+   "answer": "Pine squirrel",
+   "tier": 3,
+   "aliases": [
+    "American red squirrel"
+   ]
+  },
+  {
+   "answer": "Indian giant squirrel",
+   "tier": 3,
+   "aliases": [
+    "Malabar giant squirrel",
+    "Giant squirrel"
+   ]
+  },
+  {
+   "answer": "Prevost's squirrel",
+   "tier": 3
+  },
+  {
+   "answer": "Pygmy squirrel",
+   "tier": 3,
+   "aliases": [
+    "African pygmy squirrel"
+   ]
+  },
+  {
+   "answer": "Palm squirrel",
+   "tier": 3,
+   "aliases": [
+    "Indian palm squirrel"
+   ]
+  },
+  {
+   "answer": "Sugar squirrel",
+   "tier": 3
+  },
+  {
+   "answer": "Southern flying squirrel",
+   "tier": 3
+  },
+  {
+   "answer": "Northern flying squirrel",
+   "tier": 3
+  },
+  {
+   "answer": "Giant flying squirrel",
+   "tier": 3
+  },
+  {
+   "answer": "Siberian flying squirrel",
+   "tier": 3
+  },
+  {
+   "answer": "Scaly-tailed squirrel",
+   "tier": 3,
+   "aliases": [
+    "Anomalure"
+   ]
+  },
+  {
+   "answer": "Cape ground squirrel",
+   "tier": 3
+  },
+  {
+   "answer": "Siberian chipmunk",
+   "tier": 3
+  },
+  {
+   "answer": "Eastern chipmunk",
+   "tier": 3
+  },
+  {
+   "answer": "Least chipmunk",
+   "tier": 3
+  },
+  {
+   "answer": "North American beaver",
+   "tier": 3,
+   "aliases": [
+    "American beaver"
+   ]
+  },
+  {
+   "answer": "Eurasian beaver",
+   "tier": 3,
+   "aliases": [
+    "European beaver"
+   ]
+  },
+  {
+   "answer": "Mountain beaver",
+   "tier": 3,
+   "aliases": [
+    "Aplodontia",
+    "Sewellel"
+   ]
+  },
+  {
+   "answer": "North American porcupine",
+   "tier": 3,
+   "aliases": [
+    "Tree porcupine"
+   ]
+  },
+  {
+   "answer": "Crested porcupine",
+   "tier": 3,
+   "aliases": [
+    "African porcupine"
+   ]
+  },
+  {
+   "answer": "Indian crested porcupine",
+   "tier": 3
+  },
+  {
+   "answer": "Brush-tailed porcupine",
+   "tier": 3
+  },
+  {
+   "answer": "Prehensile-tailed porcupine",
+   "tier": 3
+  },
+  {
+   "answer": "Long-tailed chinchilla",
+   "tier": 3
+  },
+  {
+   "answer": "Short-tailed chinchilla",
+   "tier": 3
+  },
+  {
+   "answer": "Plains viscacha",
+   "tier": 3
+  },
+  {
+   "answer": "Mountain viscacha",
+   "tier": 3
+  },
+  {
+   "answer": "Rock cavy",
+   "tier": 3,
+   "aliases": [
+    "Moco"
+   ]
+  },
+  {
+   "answer": "Yellow-toothed cavy",
+   "tier": 3
+  },
+  {
+   "answer": "Patagonian cavy",
+   "tier": 3
+  },
+  {
+   "answer": "Acouchi",
+   "tier": 3,
+   "aliases": [
+    "Acouchy"
+   ]
+  },
+  {
+   "answer": "Pacarana",
+   "tier": 3
+  },
+  {
+   "answer": "Dassie rat",
+   "tier": 3
+  },
+  {
+   "answer": "Blesmol",
+   "tier": 3
+  },
+  {
+   "answer": "Damaraland mole-rat",
+   "tier": 3
+  },
+  {
+   "answer": "Zokor",
+   "tier": 3
+  },
+  {
+   "answer": "Bamboo rat",
+   "tier": 3
+  },
+  {
+   "answer": "Blind mole-rat",
+   "tier": 3
+  },
+  {
+   "answer": "Spalax",
+   "tier": 3
+  },
+  {
+   "answer": "Pocket mouse",
+   "tier": 3
+  },
+  {
+   "answer": "Kangaroo mouse",
+   "tier": 3
+  },
+  {
+   "answer": "Grasshopper mouse",
+   "tier": 3
+  },
+  {
+   "answer": "Cotton rat",
+   "tier": 3
+  },
+  {
+   "answer": "Rice rat",
+   "tier": 3
+  },
+  {
+   "answer": "Marsh rice rat",
+   "tier": 3
+  },
+  {
+   "answer": "Water mouse",
+   "tier": 3
+  },
+  {
+   "answer": "Round-tailed muskrat",
+   "tier": 3
+  },
+  {
+   "answer": "Polynesian rat",
+   "tier": 3,
+   "aliases": [
+    "Pacific rat",
+    "Kiore"
+   ]
+  },
+  {
+   "answer": "Rattus rattus",
+   "tier": 3
+  },
+  {
+   "answer": "Rattus norvegicus",
+   "tier": 3
+  },
+  {
+   "answer": "Mus musculus",
+   "tier": 3
+  },
+  {
+   "answer": "Lesser bandicoot rat",
+   "tier": 3
+  },
+  {
+   "answer": "Greater bandicoot rat",
+   "tier": 3
+  },
+  {
+   "answer": "Multimammate mouse",
+   "tier": 3,
+   "aliases": [
+    "Natal multimammate mouse",
+    "Mastomys"
+   ]
+  },
+  {
+   "answer": "Striped grass mouse",
+   "tier": 3,
+   "aliases": [
+    "Zebra mouse"
+   ]
+  },
+  {
+   "answer": "Four-striped grass mouse",
+   "tier": 3
+  },
+  {
+   "answer": "Pygmy mouse",
+   "tier": 3,
+   "aliases": [
+    "African pygmy mouse"
+   ]
+  },
+  {
+   "answer": "Yellow-necked mouse",
+   "tier": 3
+  },
+  {
+   "answer": "Striped field mouse",
+   "tier": 3
+  },
+  {
+   "answer": "Climbing mouse",
+   "tier": 3
+  },
+  {
+   "answer": "Fat mouse",
+   "tier": 3
+  },
+  {
+   "answer": "Pouched mouse",
+   "tier": 3
+  },
+  {
+   "answer": "Crested rat",
+   "tier": 3,
+   "aliases": [
+    "Maned rat"
+   ]
+  },
+  {
+   "answer": "Giant rat",
+   "tier": 3
+  },
+  {
+   "answer": "Cloud rat",
+   "tier": 3,
+   "aliases": [
+    "Giant cloud rat"
+   ]
+  },
+  {
+   "answer": "Vlei rat",
+   "tier": 3
+  },
+  {
+   "answer": "Sundevall's jird",
+   "tier": 3
+  },
+  {
+   "answer": "Lesser cane rat",
+   "tier": 3
+  },
+  {
+   "answer": "Australian swamp rat",
+   "tier": 3
+  },
+  {
+   "answer": "Long-haired rat",
+   "tier": 3,
+   "aliases": [
+    "Plague rat"
+   ]
+  },
+  {
+   "answer": "Mitchell's hopping mouse",
+   "tier": 3
+  },
+  {
+   "answer": "Central rock rat",
+   "tier": 3,
+   "aliases": [
+    "Rock rat"
+   ]
+  },
+  {
+   "answer": "Ash-grey mouse",
+   "tier": 3
+  },
+  {
+   "answer": "Western pebble-mound mouse",
+   "tier": 3
+  },
+  {
+   "answer": "Delicate mouse",
+   "tier": 3
+  },
+  {
+   "answer": "Sandy inland mouse",
+   "tier": 3
+  },
+  {
+   "answer": "New Holland mouse",
+   "tier": 3
+  },
+  {
+   "answer": "Heath mouse",
+   "tier": 3
+  },
+  {
+   "answer": "Silky mouse",
+   "tier": 3
+  },
+  {
+   "answer": "False water rat",
+   "tier": 3
+  },
+  {
+   "answer": "Prehensile-tailed rat",
+   "tier": 3
+  },
+  {
+   "answer": "Tree mouse",
+   "tier": 3
+  },
+  {
+   "answer": "Golden-backed tree-rat",
+   "tier": 3
+  },
+  {
+   "answer": "Rabbit-rat",
+   "tier": 3
+  },
+  {
+   "answer": "Lord Howe Island rat",
+   "tier": 3
+  },
+  {
+   "answer": "Christmas Island rat",
+   "tier": 3,
+   "aliases": [
+    "Maclear's rat"
+   ]
+  },
+  {
+   "answer": "Bulldog rat",
+   "tier": 3
+  },
+  {
+   "answer": "Hispaniolan hutia",
+   "tier": 4
+  },
+  {
+   "answer": "Desmarest's hutia",
+   "tier": 4,
+   "aliases": [
+    "Cuban hutia"
+   ]
+  },
+  {
+   "answer": "Bahamian hutia",
+   "tier": 4
+  },
+  {
+   "answer": "Woolly flying squirrel",
+   "tier": 4
+  },
+  {
+   "answer": "Kashmir flying squirrel",
+   "tier": 4
+  },
+  {
+   "answer": "Laotian rock rat",
+   "tier": 4,
+   "aliases": [
+    "Kha-nyou"
+   ]
+  },
+  {
+   "answer": "Philippine forest rat",
+   "tier": 4
+  },
+  {
+   "answer": "Ryukyu spiny rat",
+   "tier": 4
+  },
+  {
+   "answer": "Spiny rat",
+   "tier": 4
+  },
+  {
+   "answer": "Spiny pocket mouse",
+   "tier": 4
+  },
+  {
+   "answer": "Tree squirrel",
+   "tier": 4
+  },
+  {
+   "answer": "Whistle pig",
+   "tier": 4
+  },
+  {
+   "answer": "Rockchuck",
+   "tier": 4
+  },
+  {
+   "answer": "Potgut",
+   "tier": 4,
+   "aliases": [
+    "Uinta ground squirrel"
+   ]
+  },
+  {
+   "answer": "Hairy-footed gerbil",
+   "tier": 4
+  },
+  {
+   "answer": "Merriam's kangaroo rat",
+   "tier": 4
+  },
+  {
+   "answer": "Giant kangaroo rat",
+   "tier": 4
+  },
+  {
+   "answer": "Banner-tailed kangaroo rat",
+   "tier": 4
+  },
+  {
+   "answer": "Desert pocket mouse",
+   "tier": 4
+  },
+  {
+   "answer": "Plains pocket gopher",
+   "tier": 4
+  },
+  {
+   "answer": "Botta's pocket gopher",
+   "tier": 4
+  },
+  {
+   "answer": "Northern pocket gopher",
+   "tier": 4
+  },
+  {
+   "answer": "Silky pocket mouse",
+   "tier": 4
+  },
+  {
+   "answer": "Harvest rat",
+   "tier": 4
+  },
+  {
+   "answer": "White-footed mouse",
+   "tier": 4
+  },
+  {
+   "answer": "Cactus mouse",
+   "tier": 4
+  },
+  {
+   "answer": "Canyon mouse",
+   "tier": 4
+  },
+  {
+   "answer": "Golden mouse",
+   "tier": 4
+  },
+  {
+   "answer": "Brush mouse",
+   "tier": 4
+  },
+  {
+   "answer": "Florida mouse",
+   "tier": 4
+  },
+  {
+   "answer": "Oldfield mouse",
+   "tier": 4,
+   "aliases": [
+    "Beach mouse"
+   ]
+  },
+  {
+   "answer": "Mickey Mouse",
+   "tier": 2,
+   "aliases": [
+    "Minnie Mouse"
+   ],
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Jerry",
+   "tier": 2,
+   "aliases": [
+    "Jerry Mouse"
+   ],
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Stuart Little",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Remy",
+   "tier": 2,
+   "aliases": [
+    "Ratatouille"
+   ],
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Splinter",
+   "tier": 2,
+   "aliases": [
+    "Master Splinter"
+   ],
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Pikachu",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Scabbers",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Chip",
+   "tier": 2,
+   "aliases": [
+    "Dale",
+    "Chip and Dale",
+    "Chip 'n' Dale"
+   ],
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Rocky",
+   "tier": 2,
+   "aliases": [
+    "Rocky the Flying Squirrel"
+   ],
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Scrat",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Speedy Gonzales",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Fievel",
+   "tier": 2,
+   "aliases": [
+    "Fievel Mousekewitz"
+   ],
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Roquefort",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Reepicheep",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Despereaux",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Templeton",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Mrs Frisby",
+   "tier": 2,
+   "aliases": [
+    "Mrs Brisby"
+   ],
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Hamtaro",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Rizzo",
+   "tier": 2,
+   "aliases": [
+    "Rizzo the Rat"
+   ],
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Ratty",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Gus",
+   "tier": 2,
+   "aliases": [
+    "Jaq"
+   ],
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Basil of Baker Street",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Danger Mouse",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Pinky",
+   "tier": 2,
+   "aliases": [
+    "The Brain",
+    "Pinky and the Brain"
+   ],
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Rhino the hamster",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Squirrel Girl",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Sandy Cheeks",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Punxsutawney Phil",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Rodent",
+   "aliases": [
+    "Rodents",
+    "Vermin",
+    "Pest",
+    "Pet",
+    "Critter"
+   ],
+   "reason": "Which rodent? The deep wants a name."
+  },
+  {
+   "answer": "Possum",
+   "aliases": [
+    "Ferret",
+    "Weasel",
+    "Stoat",
+    "Bat",
+    "Mongoose",
+    "Meerkat",
+    "Wombat"
+   ],
+   "reason": "Small and furry, but not a rodent."
+  }
+ ],
+ "section": "Starters"
+}

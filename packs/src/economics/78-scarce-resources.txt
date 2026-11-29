@@ -1,0 +1,39 @@
+id: economics-scarce-resources
+text: Name something that could run out if we use too much of it.
+flavor: The fish ran out first. Then the light. Then the air. The deep has plenty of nothing left.
+rules: Any resource, natural or everyday, that is limited and could run short if overused.
+section: Microeconomics
+---
+1 Water | Fresh water | Clean water | Drinking water | Groundwater
+1 Oil | Petrol | Fuel | Gas | Natural gas | Fossil fuels | Diesel
+1 Trees | Forests | Wood | Timber | Rainforest
+1 Coal
+1 Fish | Fish stocks | Seafood | Tuna | Cod
+1 Money | Cash | Savings
+2 Food | Crops | Farmland | Soil | Topsoil
+2 Electricity | Power | Energy
+2 Time | Hours in a day
+2 Land | Space | Housing | Houses
+2 Metals | Copper | Gold | Silver | Lithium | Cobalt | Rare earths | Iron ore | Minerals
+2 Sand :: Builders use so much sand for concrete that some countries have rules on dredging; desert sand is too smooth to use.
+2 Phosphorus | Phosphate | Fertiliser
+2 Clean air | Air | Oxygen
+2 Animals | Wildlife | Endangered species | Bees | Koalas
+2 Ice | Glaciers | Snow
+2 Internet data | Data | Phone battery | Battery
+2 Toilet paper :: In March 2020 Australians stripped supermarket shelves of toilet paper, and shops limited how many packs each person could buy.
+2 Hospital beds | Doctors | Nurses
+2 Medicine | Antibiotics | Vaccines :: Overusing antibiotics lets germs become resistant, so the drugs that work can run out.
+2 Patience | Energy | Sleep
+2 Hot water | Hot water in the shower
+2 Parking | Car parks | Parking spaces
+2 Uranium
+2 Coffee | Chocolate | Cocoa | Bananas
+2 Groundwater | Great Artesian Basin | Aquifer
+2 Coral | Reefs | Great Barrier Reef
+2 Peat | Bogs
+2 IP addresses | IPv4 :: The old internet address system, IPv4, had about 4.3 billion addresses; the last big blocks were handed out in 2011.
+3 Tragedy of the commons :: Ecologist Garrett Hardin wrote in 1968 that shared resources, like open grazing land, get overused because each user gains by taking more.
+3 Peak oil
+6 Helium :: Helium is so light it escapes Earth's atmosphere into space; the world has had several helium shortages, hitting party balloons and MRI scanners.
+x Sun | Sunlight | Wind | Tides :: That won't run out any time soon.

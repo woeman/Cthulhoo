@@ -1,0 +1,2228 @@
+{
+ "id": "geography-european-football-clubs",
+ "text": "Name a European football club outside England.",
+ "category": "sport",
+ "flavor": "Ultras, anthems and centuries-old rivalries. The deep remembers when footballs were made of pig's bladder.",
+ "rules": "Any football (soccer) club from a European country other than England, by its name or common short name.",
+ "answers": [
+  {
+   "answer": "Real Madrid",
+   "aliases": [
+    "Real",
+    "Real Madrid CF",
+    "Los Blancos",
+    "Real Madird"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Barcelona",
+   "aliases": [
+    "Barca",
+    "FC Barcelona",
+    "Barcellona",
+    "Blaugrana",
+    "Barcalona",
+    "Barca FC"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bayern Munich",
+   "aliases": [
+    "Bayern",
+    "Bayern München",
+    "FC Bayern",
+    "Bayern Muenchen",
+    "FC Bayern Munich",
+    "FC Bayern München",
+    "Bayern Munchin",
+    "Bayern Munique"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Juventus",
+   "aliases": [
+    "Juve",
+    "Juventus FC",
+    "Juventus Turin",
+    "La Vecchia Signora",
+    "Juventis"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "AC Milan",
+   "aliases": [
+    "Milan",
+    "Milan AC",
+    "Rossoneri"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Paris Saint-Germain",
+   "aliases": [
+    "PSG",
+    "Paris SG",
+    "Paris St Germain",
+    "Paris"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Inter Milan",
+   "aliases": [
+    "Inter",
+    "Internazionale",
+    "Inter Milano",
+    "FC Internazionale",
+    "Internazionale Milano",
+    "Nerazzurri"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Celtic",
+   "aliases": [
+    "Celtic FC",
+    "Glasgow Celtic",
+    "The Bhoys",
+    "Celtic Glasgow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rangers",
+   "aliases": [
+    "Glasgow Rangers",
+    "Rangers FC",
+    "The Gers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ajax",
+   "aliases": [
+    "Ajax Amsterdam",
+    "AFC Ajax"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Borussia Dortmund",
+   "aliases": [
+    "Dortmund",
+    "BVB",
+    "Borussia Dortmund FC"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Atlético Madrid",
+   "aliases": [
+    "Atletico",
+    "Atleti"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Benfica",
+   "aliases": [
+    "SL Benfica",
+    "Sport Lisboa e Benfica",
+    "Benfica Lisbon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Porto",
+   "aliases": [
+    "FC Porto"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sporting",
+   "aliases": [
+    "Sporting CP",
+    "Sporting Lisbon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Napoli",
+   "tier": 2
+  },
+  {
+   "answer": "Roma",
+   "aliases": [
+    "AS Roma"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lazio",
+   "tier": 2
+  },
+  {
+   "answer": "Fiorentina",
+   "tier": 2
+  },
+  {
+   "answer": "Atalanta",
+   "tier": 2
+  },
+  {
+   "answer": "Sevilla",
+   "tier": 2
+  },
+  {
+   "answer": "Valencia",
+   "tier": 2
+  },
+  {
+   "answer": "Villarreal",
+   "tier": 2
+  },
+  {
+   "answer": "Real Sociedad",
+   "tier": 2
+  },
+  {
+   "answer": "Athletic Bilbao",
+   "aliases": [
+    "Athletic Club",
+    "Bilbao"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Real Betis",
+   "aliases": [
+    "Betis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bayer Leverkusen",
+   "aliases": [
+    "Leverkusen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "RB Leipzig",
+   "aliases": [
+    "Leipzig"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Schalke",
+   "aliases": [
+    "Schalke 04"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Borussia Mönchengladbach",
+   "aliases": [
+    "Gladbach"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eintracht Frankfurt",
+   "aliases": [
+    "Frankfurt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Werder Bremen",
+   "aliases": [
+    "Bremen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hamburg",
+   "aliases": [
+    "Hamburger SV",
+    "HSV"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "VfB Stuttgart",
+   "aliases": [
+    "Stuttgart"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wolfsburg",
+   "tier": 2
+  },
+  {
+   "answer": "Marseille",
+   "aliases": [
+    "Olympique de Marseille",
+    "OM"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lyon",
+   "aliases": [
+    "Olympique Lyonnais",
+    "OL"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Monaco",
+   "aliases": [
+    "AS Monaco"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lille",
+   "tier": 3
+  },
+  {
+   "answer": "Nice",
+   "aliases": [
+    "OGC Nice"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "PSV",
+   "aliases": [
+    "PSV Eindhoven"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Feyenoord",
+   "tier": 3
+  },
+  {
+   "answer": "AZ Alkmaar",
+   "aliases": [
+    "AZ"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anderlecht",
+   "tier": 3
+  },
+  {
+   "answer": "Club Brugge",
+   "aliases": [
+    "Brugge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Galatasaray",
+   "tier": 3
+  },
+  {
+   "answer": "Fenerbahçe",
+   "tier": 3
+  },
+  {
+   "answer": "Beşiktaş",
+   "tier": 3
+  },
+  {
+   "answer": "Olympiacos",
+   "aliases": [
+    "Olympiakos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Panathinaikos",
+   "tier": 3
+  },
+  {
+   "answer": "AEK Athens",
+   "tier": 3
+  },
+  {
+   "answer": "Red Star Belgrade",
+   "aliases": [
+    "Crvena Zvezda",
+    "Red Star"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Partizan",
+   "aliases": [
+    "Partizan Belgrade"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dinamo Zagreb",
+   "tier": 3
+  },
+  {
+   "answer": "Hajduk Split",
+   "tier": 3
+  },
+  {
+   "answer": "Dynamo Kyiv",
+   "aliases": [
+    "Dynamo Kiev"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shakhtar Donetsk",
+   "aliases": [
+    "Shakhtar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spartak Moscow",
+   "tier": 3
+  },
+  {
+   "answer": "CSKA Moscow",
+   "tier": 3
+  },
+  {
+   "answer": "Zenit",
+   "tier": 3,
+   "aliases": [
+    "Zenit St Petersburg"
+   ]
+  },
+  {
+   "answer": "Lokomotiv Moscow",
+   "tier": 3
+  },
+  {
+   "answer": "Steaua Bucharest",
+   "aliases": [
+    "FCSB"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ferencváros",
+   "tier": 3
+  },
+  {
+   "answer": "Sparta Prague",
+   "aliases": [
+    "Slavia Prague",
+    "Slavia Praha"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Legia Warsaw",
+   "tier": 3
+  },
+  {
+   "answer": "Red Bull Salzburg",
+   "aliases": [
+    "Salzburg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rapid Vienna",
+   "aliases": [
+    "Austria Vienna",
+    "Austria Wien"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Basel",
+   "tier": 3
+  },
+  {
+   "answer": "Young Boys",
+   "tier": 3
+  },
+  {
+   "answer": "FC Zürich",
+   "tier": 3
+  },
+  {
+   "answer": "Grasshoppers",
+   "tier": 3
+  },
+  {
+   "answer": "Copenhagen",
+   "tier": 3,
+   "aliases": [
+    "FC Copenhagen"
+   ]
+  },
+  {
+   "answer": "Brøndby",
+   "tier": 3
+  },
+  {
+   "answer": "Malmö",
+   "tier": 3
+  },
+  {
+   "answer": "AIK",
+   "tier": 3
+  },
+  {
+   "answer": "IFK Göteborg",
+   "tier": 3
+  },
+  {
+   "answer": "Rosenborg",
+   "tier": 3
+  },
+  {
+   "answer": "Molde",
+   "tier": 3
+  },
+  {
+   "answer": "Bodø/Glimt",
+   "tier": 3
+  },
+  {
+   "answer": "HJK Helsinki",
+   "tier": 3
+  },
+  {
+   "answer": "Hearts",
+   "tier": 3
+  },
+  {
+   "answer": "Hibernian",
+   "tier": 3,
+   "aliases": [
+    "Hibs"
+   ]
+  },
+  {
+   "answer": "Aberdeen",
+   "tier": 3
+  },
+  {
+   "answer": "Dundee United",
+   "tier": 3
+  },
+  {
+   "answer": "Dundee",
+   "tier": 3
+  },
+  {
+   "answer": "Wrexham",
+   "tier": 3
+  },
+  {
+   "answer": "Cardiff City",
+   "tier": 3
+  },
+  {
+   "answer": "Swansea City",
+   "tier": 3
+  },
+  {
+   "answer": "Linfield",
+   "aliases": [
+    "Glentoran"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shamrock Rovers",
+   "tier": 3
+  },
+  {
+   "answer": "Bohemians",
+   "tier": 3
+  },
+  {
+   "answer": "Shelbourne",
+   "tier": 3
+  },
+  {
+   "answer": "Sampdoria",
+   "tier": 3
+  },
+  {
+   "answer": "Genoa",
+   "tier": 3
+  },
+  {
+   "answer": "Torino",
+   "tier": 3
+  },
+  {
+   "answer": "Bologna",
+   "tier": 3
+  },
+  {
+   "answer": "Udinese",
+   "tier": 3
+  },
+  {
+   "answer": "Parma",
+   "tier": 3
+  },
+  {
+   "answer": "Cagliari",
+   "tier": 3
+  },
+  {
+   "answer": "Deportivo La Coruña",
+   "tier": 3,
+   "aliases": [
+    "Deportivo"
+   ]
+  },
+  {
+   "answer": "Celta Vigo",
+   "tier": 3
+  },
+  {
+   "answer": "Espanyol",
+   "tier": 3
+  },
+  {
+   "answer": "Málaga",
+   "tier": 3
+  },
+  {
+   "answer": "Getafe",
+   "tier": 3
+  },
+  {
+   "answer": "Saint-Étienne",
+   "tier": 3
+  },
+  {
+   "answer": "Bordeaux",
+   "tier": 3
+  },
+  {
+   "answer": "Nantes",
+   "tier": 3
+  },
+  {
+   "answer": "Lens",
+   "tier": 3
+  },
+  {
+   "answer": "Rennes",
+   "tier": 3
+  },
+  {
+   "answer": "Union Berlin",
+   "tier": 4
+  },
+  {
+   "answer": "Hertha Berlin",
+   "tier": 4,
+   "aliases": [
+    "Hertha"
+   ]
+  },
+  {
+   "answer": "Freiburg",
+   "tier": 4
+  },
+  {
+   "answer": "Mainz",
+   "tier": 4
+  },
+  {
+   "answer": "Köln",
+   "tier": 4,
+   "aliases": [
+    "Cologne"
+   ]
+  },
+  {
+   "answer": "St. Pauli",
+   "tier": 4
+  },
+  {
+   "answer": "Real Zaragoza",
+   "tier": 4
+  },
+  {
+   "answer": "Rayo Vallecano",
+   "tier": 4
+  },
+  {
+   "answer": "Osasuna",
+   "tier": 4
+  },
+  {
+   "answer": "Girona",
+   "tier": 4
+  },
+  {
+   "answer": "Las Palmas",
+   "tier": 4
+  },
+  {
+   "answer": "Mallorca",
+   "tier": 4
+  },
+  {
+   "answer": "Braga",
+   "aliases": [
+    "Vitória de Guimarães"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Twente",
+   "tier": 4
+  },
+  {
+   "answer": "Utrecht",
+   "tier": 4
+  },
+  {
+   "answer": "Vitesse",
+   "tier": 4
+  },
+  {
+   "answer": "Standard Liège",
+   "tier": 4
+  },
+  {
+   "answer": "Genk",
+   "tier": 4
+  },
+  {
+   "answer": "Gent",
+   "tier": 4
+  },
+  {
+   "answer": "Trabzonspor",
+   "tier": 4
+  },
+  {
+   "answer": "Maccabi Tel Aviv",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "An Israeli club that plays in Europe. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Maccabi Haifa",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "An Israeli club that plays in Europe. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "FC Sheriff",
+   "aliases": [
+    "Sheriff Tiraspol"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ludogorets",
+   "tier": 4
+  },
+  {
+   "answer": "Qarabağ",
+   "tier": 4
+  },
+  {
+   "answer": "Dukla Prague",
+   "tier": 6,
+   "lore": "The Czechoslovak army's club, made famous for British fans by a 1986 Half Man Half Biscuit song about wanting its away kit for Christmas."
+  },
+  {
+   "answer": "Rapid Bucharest",
+   "tier": 4,
+   "aliases": [
+    "Rapid București"
+   ]
+  },
+  {
+   "answer": "Dinamo Bucharest",
+   "tier": 4,
+   "aliases": [
+    "Dinamo București"
+   ]
+  },
+  {
+   "answer": "CFR Cluj",
+   "tier": 4
+  },
+  {
+   "answer": "Universitatea Craiova",
+   "tier": 4
+  },
+  {
+   "answer": "Viktoria Plzeň",
+   "tier": 4,
+   "aliases": [
+    "Plzen"
+   ]
+  },
+  {
+   "answer": "Baník Ostrava",
+   "tier": 4
+  },
+  {
+   "answer": "Slovan Bratislava",
+   "tier": 4
+  },
+  {
+   "answer": "Spartak Trnava",
+   "tier": 4
+  },
+  {
+   "answer": "Wisła Kraków",
+   "tier": 4
+  },
+  {
+   "answer": "Lech Poznań",
+   "tier": 4
+  },
+  {
+   "answer": "Górnik Zabrze",
+   "tier": 4
+  },
+  {
+   "answer": "Raków Częstochowa",
+   "tier": 4,
+   "aliases": [
+    "Rakow"
+   ]
+  },
+  {
+   "answer": "Ruch Chorzów",
+   "tier": 4
+  },
+  {
+   "answer": "Widzew Łódź",
+   "tier": 4
+  },
+  {
+   "answer": "Újpest",
+   "tier": 4
+  },
+  {
+   "answer": "Honvéd",
+   "tier": 4,
+   "aliases": [
+    "Budapest Honvéd"
+   ]
+  },
+  {
+   "answer": "MTK Budapest",
+   "tier": 4
+  },
+  {
+   "answer": "Videoton",
+   "tier": 4,
+   "aliases": [
+    "Fehérvár"
+   ]
+  },
+  {
+   "answer": "Debrecen",
+   "tier": 4
+  },
+  {
+   "answer": "Sturm Graz",
+   "tier": 4
+  },
+  {
+   "answer": "LASK",
+   "tier": 4
+  },
+  {
+   "answer": "Wacker Innsbruck",
+   "tier": 4
+  },
+  {
+   "answer": "Vojvodina",
+   "tier": 4
+  },
+  {
+   "answer": "Olimpija Ljubljana",
+   "tier": 4
+  },
+  {
+   "answer": "Maribor",
+   "tier": 4
+  },
+  {
+   "answer": "Rijeka",
+   "tier": 4
+  },
+  {
+   "answer": "Osijek",
+   "tier": 4
+  },
+  {
+   "answer": "Željezničar",
+   "tier": 4
+  },
+  {
+   "answer": "Sarajevo",
+   "tier": 4,
+   "aliases": [
+    "FK Sarajevo"
+   ]
+  },
+  {
+   "answer": "Zrinjski Mostar",
+   "tier": 4
+  },
+  {
+   "answer": "Budućnost",
+   "tier": 4
+  },
+  {
+   "answer": "Vardar",
+   "tier": 4,
+   "aliases": [
+    "Vardar Skopje"
+   ]
+  },
+  {
+   "answer": "Shkëndija",
+   "tier": 4
+  },
+  {
+   "answer": "Partizani Tirana",
+   "tier": 4
+  },
+  {
+   "answer": "Levski Sofia",
+   "tier": 4
+  },
+  {
+   "answer": "CSKA Sofia",
+   "tier": 4
+  },
+  {
+   "answer": "Botev Plovdiv",
+   "tier": 4
+  },
+  {
+   "answer": "Lokomotiv Plovdiv",
+   "tier": 4
+  },
+  {
+   "answer": "APOEL",
+   "tier": 4
+  },
+  {
+   "answer": "Omonia",
+   "tier": 4,
+   "aliases": [
+    "Omonia Nicosia"
+   ]
+  },
+  {
+   "answer": "Anorthosis",
+   "tier": 4
+  },
+  {
+   "answer": "AEL Limassol",
+   "tier": 4,
+   "aliases": [
+    "Apollon Limassol"
+   ]
+  },
+  {
+   "answer": "PAOK",
+   "tier": 4
+  },
+  {
+   "answer": "Aris",
+   "tier": 4,
+   "aliases": [
+    "Aris Thessaloniki"
+   ]
+  },
+  {
+   "answer": "Asteras Tripolis",
+   "tier": 4
+  },
+  {
+   "answer": "OFI Crete",
+   "tier": 4
+  },
+  {
+   "answer": "Göztepe",
+   "tier": 4
+  },
+  {
+   "answer": "Bursaspor",
+   "tier": 4
+  },
+  {
+   "answer": "Başakşehir",
+   "tier": 4,
+   "aliases": [
+    "Istanbul Basaksehir"
+   ]
+  },
+  {
+   "answer": "Sivasspor",
+   "tier": 4
+  },
+  {
+   "answer": "Kayserispor",
+   "tier": 4
+  },
+  {
+   "answer": "Konyaspor",
+   "tier": 4
+  },
+  {
+   "answer": "Antalyaspor",
+   "tier": 4
+  },
+  {
+   "answer": "Dinamo Tbilisi",
+   "tier": 4
+  },
+  {
+   "answer": "Torpedo Kutaisi",
+   "tier": 4
+  },
+  {
+   "answer": "Pyunik",
+   "tier": 4
+  },
+  {
+   "answer": "Ararat Yerevan",
+   "tier": 4
+  },
+  {
+   "answer": "Neftçi",
+   "tier": 4,
+   "aliases": [
+    "Neftchi Baku"
+   ]
+  },
+  {
+   "answer": "Astana",
+   "tier": 4,
+   "aliases": [
+    "FC Astana"
+   ]
+  },
+  {
+   "answer": "Kairat",
+   "tier": 4
+  },
+  {
+   "answer": "BATE Borisov",
+   "tier": 4,
+   "aliases": [
+    "BATE"
+   ]
+  },
+  {
+   "answer": "Dinamo Minsk",
+   "tier": 4
+  },
+  {
+   "answer": "Dnipro",
+   "tier": 4
+  },
+  {
+   "answer": "Metalist Kharkiv",
+   "tier": 4
+  },
+  {
+   "answer": "Zorya Luhansk",
+   "tier": 4
+  },
+  {
+   "answer": "Chornomorets Odesa",
+   "tier": 4,
+   "aliases": [
+    "Chornomorets"
+   ]
+  },
+  {
+   "answer": "Karpaty Lviv",
+   "tier": 4
+  },
+  {
+   "answer": "Vorskla",
+   "tier": 4
+  },
+  {
+   "answer": "Rubin Kazan",
+   "tier": 4
+  },
+  {
+   "answer": "Krasnodar",
+   "tier": 4
+  },
+  {
+   "answer": "Dynamo Moscow",
+   "tier": 4
+  },
+  {
+   "answer": "Torpedo Moscow",
+   "tier": 4
+  },
+  {
+   "answer": "Rostov",
+   "tier": 4
+  },
+  {
+   "answer": "Zimbru Chișinău",
+   "tier": 4,
+   "aliases": [
+    "Zimbru"
+   ]
+  },
+  {
+   "answer": "Žalgiris",
+   "tier": 4
+  },
+  {
+   "answer": "FK Ventspils",
+   "tier": 4
+  },
+  {
+   "answer": "Skonto Riga",
+   "tier": 4
+  },
+  {
+   "answer": "Riga FC",
+   "tier": 4
+  },
+  {
+   "answer": "Flora Tallinn",
+   "tier": 4,
+   "aliases": [
+    "Flora"
+   ]
+  },
+  {
+   "answer": "Levadia Tallinn",
+   "tier": 4
+  },
+  {
+   "answer": "KuPS",
+   "tier": 4
+  },
+  {
+   "answer": "Inter Turku",
+   "tier": 4
+  },
+  {
+   "answer": "FC Honka",
+   "tier": 4
+  },
+  {
+   "answer": "Djurgården",
+   "tier": 4
+  },
+  {
+   "answer": "Hammarby",
+   "tier": 4
+  },
+  {
+   "answer": "Häcken",
+   "tier": 4,
+   "aliases": [
+    "BK Häcken"
+   ]
+  },
+  {
+   "answer": "Elfsborg",
+   "tier": 4
+  },
+  {
+   "answer": "Helsingborg",
+   "tier": 4
+  },
+  {
+   "answer": "Norrköping",
+   "tier": 4,
+   "aliases": [
+    "IFK Norrköping"
+   ]
+  },
+  {
+   "answer": "Brann",
+   "tier": 4
+  },
+  {
+   "answer": "Viking",
+   "tier": 4,
+   "aliases": [
+    "Viking Stavanger"
+   ]
+  },
+  {
+   "answer": "Vålerenga",
+   "tier": 4
+  },
+  {
+   "answer": "Lillestrøm",
+   "tier": 4
+  },
+  {
+   "answer": "Tromsø",
+   "tier": 4
+  },
+  {
+   "answer": "Strømsgodset",
+   "tier": 4
+  },
+  {
+   "answer": "FC Midtjylland",
+   "tier": 4,
+   "aliases": [
+    "Midtjylland"
+   ]
+  },
+  {
+   "answer": "Aarhus",
+   "tier": 4,
+   "aliases": [
+    "AGF"
+   ]
+  },
+  {
+   "answer": "AaB",
+   "tier": 4,
+   "aliases": [
+    "Aalborg"
+   ]
+  },
+  {
+   "answer": "OB",
+   "tier": 4,
+   "aliases": [
+    "Odense"
+   ]
+  },
+  {
+   "answer": "Nordsjælland",
+   "tier": 4
+  },
+  {
+   "answer": "Silkeborg",
+   "tier": 4
+  },
+  {
+   "answer": "Randers",
+   "tier": 4
+  },
+  {
+   "answer": "KR Reykjavík",
+   "tier": 4,
+   "aliases": [
+    "KR"
+   ]
+  },
+  {
+   "answer": "Valur",
+   "tier": 4
+  },
+  {
+   "answer": "FH",
+   "tier": 4,
+   "aliases": [
+    "Hafnarfjörður"
+   ]
+  },
+  {
+   "answer": "Breiðablik",
+   "tier": 4
+  },
+  {
+   "answer": "Víkingur",
+   "tier": 4,
+   "aliases": [
+    "Vikingur Reykjavik"
+   ]
+  },
+  {
+   "answer": "HB Tórshavn",
+   "tier": 4
+  },
+  {
+   "answer": "KÍ Klaksvík",
+   "tier": 4
+  },
+  {
+   "answer": "Cliftonville",
+   "tier": 4
+  },
+  {
+   "answer": "Crusaders",
+   "tier": 4
+  },
+  {
+   "answer": "Larne",
+   "tier": 4
+  },
+  {
+   "answer": "Coleraine",
+   "tier": 4
+  },
+  {
+   "answer": "Derry City",
+   "tier": 4
+  },
+  {
+   "answer": "St Patrick's Athletic",
+   "tier": 4,
+   "aliases": [
+    "St Pats"
+   ]
+  },
+  {
+   "answer": "Dundalk",
+   "tier": 4
+  },
+  {
+   "answer": "Cork City",
+   "tier": 4
+  },
+  {
+   "answer": "Sligo Rovers",
+   "tier": 4
+  },
+  {
+   "answer": "The New Saints",
+   "tier": 4,
+   "aliases": [
+    "TNS"
+   ]
+  },
+  {
+   "answer": "Bala Town",
+   "tier": 4
+  },
+  {
+   "answer": "Connah's Quay Nomads",
+   "tier": 4
+  },
+  {
+   "answer": "Newport County",
+   "tier": 4
+  },
+  {
+   "answer": "Barry Town",
+   "tier": 4
+  },
+  {
+   "answer": "Merthyr Town",
+   "tier": 4
+  },
+  {
+   "answer": "Kilmarnock",
+   "tier": 4
+  },
+  {
+   "answer": "Motherwell",
+   "tier": 4
+  },
+  {
+   "answer": "St Mirren",
+   "tier": 4
+  },
+  {
+   "answer": "St Johnstone",
+   "tier": 4
+  },
+  {
+   "answer": "Ross County",
+   "tier": 4
+  },
+  {
+   "answer": "Livingston",
+   "tier": 4
+  },
+  {
+   "answer": "Partick Thistle",
+   "tier": 4
+  },
+  {
+   "answer": "Queen's Park",
+   "tier": 4
+  },
+  {
+   "answer": "Falkirk",
+   "tier": 4
+  },
+  {
+   "answer": "Inverness Caledonian Thistle",
+   "tier": 4,
+   "aliases": [
+    "Inverness CT"
+   ]
+  },
+  {
+   "answer": "Raith Rovers",
+   "tier": 4
+  },
+  {
+   "answer": "Dunfermline",
+   "tier": 4
+  },
+  {
+   "answer": "Greenock Morton",
+   "tier": 4,
+   "aliases": [
+    "Morton"
+   ]
+  },
+  {
+   "answer": "Ayr United",
+   "tier": 4
+  },
+  {
+   "answer": "Hamilton Academical",
+   "tier": 4
+  },
+  {
+   "answer": "Airdrieonians",
+   "tier": 4
+  },
+  {
+   "answer": "Clyde",
+   "tier": 4
+  },
+  {
+   "answer": "Queen of the South",
+   "tier": 4
+  },
+  {
+   "answer": "Stenhousemuir",
+   "tier": 4
+  },
+  {
+   "answer": "Cowdenbeath",
+   "tier": 4
+  },
+  {
+   "answer": "Forfar Athletic",
+   "tier": 4
+  },
+  {
+   "answer": "Arbroath",
+   "tier": 4
+  },
+  {
+   "answer": "Montrose",
+   "tier": 4
+  },
+  {
+   "answer": "Elgin City",
+   "tier": 4
+  },
+  {
+   "answer": "Brechin City",
+   "tier": 4
+  },
+  {
+   "answer": "Peterhead",
+   "tier": 4
+  },
+  {
+   "answer": "East Fife",
+   "tier": 4
+  },
+  {
+   "answer": "Alloa Athletic",
+   "tier": 4
+  },
+  {
+   "answer": "Stirling Albion",
+   "tier": 4
+  },
+  {
+   "answer": "Albion Rovers",
+   "tier": 4
+  },
+  {
+   "answer": "Berwick Rangers",
+   "tier": 4
+  },
+  {
+   "answer": "Gretna",
+   "tier": 4
+  },
+  {
+   "answer": "F91 Dudelange",
+   "tier": 4
+  },
+  {
+   "answer": "Valletta FC",
+   "tier": 4
+  },
+  {
+   "answer": "Hibernians FC",
+   "tier": 4
+  },
+  {
+   "answer": "Hamrun Spartans",
+   "tier": 4
+  },
+  {
+   "answer": "Lincoln Red Imps",
+   "tier": 4
+  },
+  {
+   "answer": "Sant Julià",
+   "tier": 4
+  },
+  {
+   "answer": "FC Santa Coloma",
+   "tier": 4
+  },
+  {
+   "answer": "Tre Penne",
+   "tier": 4
+  },
+  {
+   "answer": "Vaduz",
+   "tier": 4,
+   "aliases": [
+    "FC Vaduz"
+   ]
+  },
+  {
+   "answer": "Lorient",
+   "tier": 4
+  },
+  {
+   "answer": "Montpellier",
+   "tier": 4
+  },
+  {
+   "answer": "Toulouse",
+   "tier": 4
+  },
+  {
+   "answer": "Strasbourg",
+   "tier": 4
+  },
+  {
+   "answer": "Metz",
+   "tier": 4
+  },
+  {
+   "answer": "Nancy",
+   "tier": 4
+  },
+  {
+   "answer": "Auxerre",
+   "tier": 4
+  },
+  {
+   "answer": "Sochaux",
+   "tier": 4
+  },
+  {
+   "answer": "Guingamp",
+   "tier": 4
+  },
+  {
+   "answer": "Caen",
+   "tier": 4
+  },
+  {
+   "answer": "Bastia",
+   "tier": 4
+  },
+  {
+   "answer": "Ajaccio",
+   "tier": 4
+  },
+  {
+   "answer": "Reims",
+   "tier": 4,
+   "aliases": [
+    "Stade de Reims"
+   ]
+  },
+  {
+   "answer": "Brest",
+   "tier": 4,
+   "aliases": [
+    "Stade Brestois"
+   ]
+  },
+  {
+   "answer": "Angers",
+   "tier": 4
+  },
+  {
+   "answer": "Troyes",
+   "tier": 4
+  },
+  {
+   "answer": "Red Star FC",
+   "tier": 4,
+   "aliases": [
+    "Red Star Paris"
+   ]
+  },
+  {
+   "answer": "Paris FC",
+   "tier": 4
+  },
+  {
+   "answer": "Nîmes",
+   "tier": 4
+  },
+  {
+   "answer": "Grenoble",
+   "tier": 4
+  },
+  {
+   "answer": "Valenciennes",
+   "tier": 4
+  },
+  {
+   "answer": "Sedan",
+   "tier": 4
+  },
+  {
+   "answer": "1860 Munich",
+   "tier": 4,
+   "aliases": [
+    "TSV 1860"
+   ]
+  },
+  {
+   "answer": "Nuremberg",
+   "tier": 4,
+   "aliases": [
+    "Nürnberg",
+    "FC Nürnberg"
+   ]
+  },
+  {
+   "answer": "Kaiserslautern",
+   "tier": 4
+  },
+  {
+   "answer": "Hannover 96",
+   "tier": 4,
+   "aliases": [
+    "Hannover"
+   ]
+  },
+  {
+   "answer": "Fortuna Düsseldorf",
+   "tier": 4
+  },
+  {
+   "answer": "Bochum",
+   "tier": 4,
+   "aliases": [
+    "VfL Bochum"
+   ]
+  },
+  {
+   "answer": "Hoffenheim",
+   "tier": 4
+  },
+  {
+   "answer": "Augsburg",
+   "tier": 4
+  },
+  {
+   "answer": "Darmstadt",
+   "tier": 4
+  },
+  {
+   "answer": "Heidenheim",
+   "tier": 4
+  },
+  {
+   "answer": "Paderborn",
+   "tier": 4
+  },
+  {
+   "answer": "Karlsruhe",
+   "tier": 4,
+   "aliases": [
+    "Karlsruher SC"
+   ]
+  },
+  {
+   "answer": "Dynamo Dresden",
+   "tier": 4
+  },
+  {
+   "answer": "Hansa Rostock",
+   "tier": 4
+  },
+  {
+   "answer": "Arminia Bielefeld",
+   "tier": 4
+  },
+  {
+   "answer": "Eintracht Braunschweig",
+   "tier": 4
+  },
+  {
+   "answer": "MSV Duisburg",
+   "tier": 4
+  },
+  {
+   "answer": "Energie Cottbus",
+   "tier": 4
+  },
+  {
+   "answer": "Carl Zeiss Jena",
+   "tier": 4
+  },
+  {
+   "answer": "1. FC Magdeburg",
+   "tier": 4,
+   "aliases": [
+    "Magdeburg"
+   ]
+  },
+  {
+   "answer": "Alemannia Aachen",
+   "tier": 4
+  },
+  {
+   "answer": "Rot-Weiss Essen",
+   "tier": 4
+  },
+  {
+   "answer": "Holstein Kiel",
+   "tier": 4
+  },
+  {
+   "answer": "Greuther Fürth",
+   "tier": 4
+  },
+  {
+   "answer": "Jahn Regensburg",
+   "tier": 4
+  },
+  {
+   "answer": "Sandhausen",
+   "tier": 4
+  },
+  {
+   "answer": "Wehen Wiesbaden",
+   "tier": 4
+  },
+  {
+   "answer": "Hellas Verona",
+   "tier": 4,
+   "aliases": [
+    "Verona"
+   ]
+  },
+  {
+   "answer": "Chievo",
+   "tier": 4
+  },
+  {
+   "answer": "Empoli",
+   "tier": 4
+  },
+  {
+   "answer": "Sassuolo",
+   "tier": 4
+  },
+  {
+   "answer": "Lecce",
+   "tier": 4
+  },
+  {
+   "answer": "Salernitana",
+   "tier": 4
+  },
+  {
+   "answer": "Spezia",
+   "tier": 4
+  },
+  {
+   "answer": "Palermo",
+   "tier": 4
+  },
+  {
+   "answer": "Bari",
+   "tier": 4
+  },
+  {
+   "answer": "Brescia",
+   "tier": 4
+  },
+  {
+   "answer": "Venezia",
+   "tier": 4
+  },
+  {
+   "answer": "Como",
+   "tier": 4
+  },
+  {
+   "answer": "Monza",
+   "tier": 4
+  },
+  {
+   "answer": "Cremonese",
+   "tier": 4
+  },
+  {
+   "answer": "Frosinone",
+   "tier": 4
+  },
+  {
+   "answer": "Pescara",
+   "tier": 4
+  },
+  {
+   "answer": "Perugia",
+   "tier": 4
+  },
+  {
+   "answer": "Ternana",
+   "tier": 4
+  },
+  {
+   "answer": "Reggina",
+   "tier": 4
+  },
+  {
+   "answer": "Catania",
+   "tier": 4
+  },
+  {
+   "answer": "Livorno",
+   "tier": 4
+  },
+  {
+   "answer": "Siena",
+   "tier": 4
+  },
+  {
+   "answer": "Vicenza",
+   "tier": 4
+  },
+  {
+   "answer": "Padova",
+   "tier": 4
+  },
+  {
+   "answer": "Triestina",
+   "tier": 4
+  },
+  {
+   "answer": "Pro Vercelli",
+   "tier": 4
+  },
+  {
+   "answer": "Ascoli",
+   "tier": 4
+  },
+  {
+   "answer": "Real Valladolid",
+   "tier": 4
+  },
+  {
+   "answer": "Alavés",
+   "tier": 4
+  },
+  {
+   "answer": "Levante",
+   "tier": 4
+  },
+  {
+   "answer": "Elche",
+   "tier": 4
+  },
+  {
+   "answer": "Cádiz",
+   "tier": 4
+  },
+  {
+   "answer": "Granada",
+   "tier": 4
+  },
+  {
+   "answer": "Almería",
+   "tier": 4
+  },
+  {
+   "answer": "Leganés",
+   "tier": 4
+  },
+  {
+   "answer": "Eibar",
+   "tier": 4
+  },
+  {
+   "answer": "Huesca",
+   "tier": 4
+  },
+  {
+   "answer": "Tenerife",
+   "tier": 4
+  },
+  {
+   "answer": "Sporting Gijón",
+   "tier": 4
+  },
+  {
+   "answer": "Real Oviedo",
+   "tier": 4
+  },
+  {
+   "answer": "Racing Santander",
+   "tier": 4
+  },
+  {
+   "answer": "Real Murcia",
+   "tier": 4
+  },
+  {
+   "answer": "Hércules",
+   "tier": 4
+  },
+  {
+   "answer": "Córdoba",
+   "tier": 4
+  },
+  {
+   "answer": "Recreativo Huelva",
+   "tier": 4,
+   "aliases": [
+    "Recreativo"
+   ]
+  },
+  {
+   "answer": "Numancia",
+   "tier": 4
+  },
+  {
+   "answer": "Mirandés",
+   "tier": 4
+  },
+  {
+   "answer": "Burgos",
+   "tier": 4
+  },
+  {
+   "answer": "Albacete",
+   "tier": 4
+  },
+  {
+   "answer": "Xerez",
+   "tier": 4
+  },
+  {
+   "answer": "Tarragona",
+   "tier": 4,
+   "aliases": [
+    "Nàstic"
+   ]
+  },
+  {
+   "answer": "Vitória Guimarães",
+   "tier": 4
+  },
+  {
+   "answer": "Vitória Setúbal",
+   "tier": 4
+  },
+  {
+   "answer": "Boavista",
+   "tier": 4
+  },
+  {
+   "answer": "Belenenses",
+   "tier": 4
+  },
+  {
+   "answer": "Marítimo",
+   "tier": 4
+  },
+  {
+   "answer": "Nacional",
+   "tier": 4,
+   "aliases": [
+    "CD Nacional"
+   ]
+  },
+  {
+   "answer": "Rio Ave",
+   "tier": 4
+  },
+  {
+   "answer": "Gil Vicente",
+   "tier": 4
+  },
+  {
+   "answer": "Famalicão",
+   "tier": 4
+  },
+  {
+   "answer": "Moreirense",
+   "tier": 4
+  },
+  {
+   "answer": "Estoril",
+   "tier": 4
+  },
+  {
+   "answer": "Arouca",
+   "tier": 4
+  },
+  {
+   "answer": "Casa Pia",
+   "tier": 4
+  },
+  {
+   "answer": "Académica",
+   "tier": 4
+  },
+  {
+   "answer": "Estrela da Amadora",
+   "tier": 4
+  },
+  {
+   "answer": "Farense",
+   "tier": 4
+  },
+  {
+   "answer": "Portimonense",
+   "tier": 4
+  },
+  {
+   "answer": "Chaves",
+   "tier": 4
+  },
+  {
+   "answer": "Heerenveen",
+   "tier": 4
+  },
+  {
+   "answer": "Groningen",
+   "tier": 4
+  },
+  {
+   "answer": "NEC",
+   "tier": 4,
+   "aliases": [
+    "NEC Nijmegen"
+   ]
+  },
+  {
+   "answer": "Sparta Rotterdam",
+   "tier": 4
+  },
+  {
+   "answer": "Willem II",
+   "tier": 4
+  },
+  {
+   "answer": "Roda JC",
+   "tier": 4
+  },
+  {
+   "answer": "NAC Breda",
+   "tier": 4
+  },
+  {
+   "answer": "Heracles",
+   "tier": 4
+  },
+  {
+   "answer": "Go Ahead Eagles",
+   "tier": 4
+  },
+  {
+   "answer": "Fortuna Sittard",
+   "tier": 4
+  },
+  {
+   "answer": "PEC Zwolle",
+   "tier": 4
+  },
+  {
+   "answer": "Excelsior",
+   "tier": 4
+  },
+  {
+   "answer": "ADO Den Haag",
+   "tier": 4
+  },
+  {
+   "answer": "Cambuur",
+   "tier": 4
+  },
+  {
+   "answer": "De Graafschap",
+   "tier": 4
+  },
+  {
+   "answer": "FC Den Bosch",
+   "tier": 4
+  },
+  {
+   "answer": "Mechelen",
+   "tier": 4,
+   "aliases": [
+    "KV Mechelen"
+   ]
+  },
+  {
+   "answer": "Royal Antwerp",
+   "tier": 4,
+   "aliases": [
+    "Antwerp"
+   ]
+  },
+  {
+   "answer": "Union Saint-Gilloise",
+   "tier": 4,
+   "aliases": [
+    "Union SG"
+   ]
+  },
+  {
+   "answer": "Cercle Brugge",
+   "tier": 4
+  },
+  {
+   "answer": "Charleroi",
+   "tier": 4
+  },
+  {
+   "answer": "Westerlo",
+   "tier": 4
+  },
+  {
+   "answer": "Oostende",
+   "tier": 4
+  },
+  {
+   "answer": "Beveren",
+   "tier": 4
+  },
+  {
+   "answer": "Lokeren",
+   "tier": 4
+  },
+  {
+   "answer": "Lierse",
+   "tier": 4
+  },
+  {
+   "answer": "Zulte Waregem",
+   "tier": 4
+  },
+  {
+   "answer": "St. Gallen",
+   "tier": 4
+  },
+  {
+   "answer": "Lugano",
+   "tier": 4
+  },
+  {
+   "answer": "Lausanne",
+   "tier": 4
+  },
+  {
+   "answer": "Servette",
+   "tier": 4
+  },
+  {
+   "answer": "Sion",
+   "tier": 4
+  },
+  {
+   "answer": "Luzern",
+   "tier": 4,
+   "aliases": [
+    "Lucerne"
+   ]
+  },
+  {
+   "answer": "Thun",
+   "tier": 4
+  },
+  {
+   "answer": "Winterthur",
+   "tier": 4
+  },
+  {
+   "answer": "Neuchâtel Xamax",
+   "tier": 4,
+   "aliases": [
+    "Xamax"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Manchester United",
+   "aliases": [
+    "Man United",
+    "Liverpool",
+    "Arsenal",
+    "Chelsea",
+    "Manchester City",
+    "Tottenham",
+    "Spurs",
+    "Newcastle",
+    "Everton",
+    "Aston Villa",
+    "West Ham"
+   ],
+   "reason": "An English club. The deep asked for one from anywhere else in Europe."
+  },
+  {
+   "answer": "Football",
+   "aliases": [
+    "Soccer",
+    "Club",
+    "Team",
+    "Champions League",
+    "Europa League",
+    "Serie A",
+    "La Liga",
+    "Bundesliga"
+   ],
+   "reason": "A league or the game. Which club?"
+  }
+ ],
+ "section": "World"
+}

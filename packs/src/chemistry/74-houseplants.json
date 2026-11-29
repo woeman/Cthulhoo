@@ -1,0 +1,1434 @@
+{
+ "id": "chemistry-houseplants",
+ "text": "Name a houseplant.",
+ "category": "nature",
+ "flavor": "A pot on the sill, a little water, a little light. Some things grow fine in the dark, if you let them.",
+ "rules": "Any plant commonly grown indoors in a pot, by its common name or the genus name sold in shops.",
+ "answers": [
+  {
+   "answer": "Monstera",
+   "aliases": [
+    "Swiss cheese plant",
+    "Monstera deliciosa",
+    "Fruit salad plant",
+    "Split-leaf philodendron",
+    "Monstrera"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Peace lily",
+   "aliases": [
+    "Spathiphyllum",
+    "Peace lilly",
+    "Spath"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Snake plant",
+   "aliases": [
+    "Mother-in-law's tongue",
+    "Sansevieria",
+    "Dracaena trifasciata"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fiddle leaf fig",
+   "aliases": [
+    "Fiddle leaf",
+    "Ficus lyrata"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pothos",
+   "aliases": [
+    "Devil's ivy",
+    "Golden pothos",
+    "Epipremnum",
+    "Money plant"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Aloe vera",
+   "aliases": [
+    "Aloe",
+    "Aloes"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Spider plant",
+   "aliases": [
+    "Chlorophytum",
+    "Spider plants",
+    "Ribbon plant"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cactus",
+   "aliases": [
+    "Cacti",
+    "Cactuses"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Succulent",
+   "aliases": [
+    "Succulents"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Orchid",
+   "aliases": [
+    "Orchids",
+    "Moth orchid",
+    "Phalaenopsis",
+    "Phal"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rubber plant",
+   "aliases": [
+    "Rubber tree",
+    "Ficus elastica",
+    "Rubber fig"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fern",
+   "aliases": [
+    "Ferns",
+    "Boston fern",
+    "Maidenhair fern",
+    "Maidenhair",
+    "Bird's nest fern",
+    "Staghorn fern",
+    "Elkhorn"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Philodendron",
+   "aliases": [
+    "Heartleaf philodendron",
+    "Philodendrons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "ZZ plant",
+   "aliases": [
+    "Zanzibar gem",
+    "Zamioculcas",
+    "Zee zee plant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jade plant",
+   "aliases": [
+    "Jade",
+    "Crassula",
+    "Friendship tree",
+    "Lucky plant",
+    "Dollar plant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Money tree",
+   "aliases": [
+    "Pachira",
+    "Guiana chestnut",
+    "Money tree plant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bonsai",
+   "tier": 2
+  },
+  {
+   "answer": "Ivy",
+   "aliases": [
+    "English ivy",
+    "Hedera"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peperomia",
+   "aliases": [
+    "Radiator plant",
+    "Baby rubber plant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Calathea",
+   "aliases": [
+    "Prayer plant",
+    "Maranta",
+    "Rattlesnake plant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dracaena",
+   "aliases": [
+    "Corn plant",
+    "Dragon tree",
+    "Song of India",
+    "Dracaena marginata"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lucky bamboo",
+   "aliases": [
+    "Bamboo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yucca",
+   "aliases": [
+    "Yuccas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Palm",
+   "aliases": [
+    "Palms",
+    "Kentia palm",
+    "Kentia",
+    "Parlour palm",
+    "Parlor palm",
+    "Areca palm",
+    "Golden cane palm",
+    "Majesty palm",
+    "Lady palm"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bird of paradise",
+   "aliases": [
+    "Strelitzia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "African violet",
+   "aliases": [
+    "African violets",
+    "Saintpaulia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Begonia",
+   "aliases": [
+    "Begonias",
+    "Rex begonia",
+    "Polka dot begonia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Anthurium",
+   "aliases": [
+    "Flamingo flower",
+    "Flamingo lily",
+    "Laceleaf"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bromeliad",
+   "aliases": [
+    "Bromeliads",
+    "Guzmania",
+    "Pineapple plant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Air plant",
+   "aliases": [
+    "Air plants",
+    "Tillandsia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Venus flytrap",
+   "aliases": [
+    "Flytrap"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pitcher plant",
+   "aliases": [
+    "Nepenthes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sundew",
+   "aliases": [
+    "Drosera"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "String of pearls",
+   "aliases": [
+    "String of beads"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "String of hearts",
+   "aliases": [
+    "Rosary vine",
+    "Chain of hearts"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hoya",
+   "aliases": [
+    "Wax plant",
+    "Wax flower"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tradescantia",
+   "aliases": [
+    "Wandering Jew",
+    "Inch plant",
+    "Wandering dude",
+    "Spiderwort",
+    "Tradescantia zebrina",
+    "Zebrina"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chinese evergreen",
+   "aliases": [
+    "Aglaonema"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dieffenbachia",
+   "aliases": [
+    "Dumb cane"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Croton",
+   "aliases": [
+    "Codiaeum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Umbrella tree",
+   "aliases": [
+    "Schefflera",
+    "Umbrella plant",
+    "Dwarf umbrella tree"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Weeping fig",
+   "aliases": [
+    "Ficus benjamina",
+    "Ficus",
+    "Benjamin fig"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cast iron plant",
+   "aliases": [
+    "Aspidistra"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Arrowhead plant",
+   "aliases": [
+    "Syngonium",
+    "Arrowhead vine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alocasia",
+   "aliases": [
+    "Elephant ear",
+    "Elephant's ear",
+    "Elephant ears"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pilea",
+   "aliases": [
+    "Chinese money plant",
+    "Pancake plant",
+    "UFO plant",
+    "Pilea peperomioides"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fittonia",
+   "aliases": [
+    "Nerve plant",
+    "Mosaic plant"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Polka dot plant",
+   "aliases": [
+    "Hypoestes",
+    "Freckle face"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coleus",
+   "tier": 3
+  },
+  {
+   "answer": "Poinsettia",
+   "tier": 3
+  },
+  {
+   "answer": "Christmas cactus",
+   "aliases": [
+    "Thanksgiving cactus",
+    "Zygocactus",
+    "Schlumbergera"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kalanchoe",
+   "aliases": [
+    "Flaming Katy",
+    "Mother of thousands",
+    "Mother of millions"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Echeveria",
+   "tier": 3
+  },
+  {
+   "answer": "Haworthia",
+   "aliases": [
+    "Zebra cactus",
+    "Zebra haworthia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Moon cactus",
+   "tier": 3
+  },
+  {
+   "answer": "Bunny ears cactus",
+   "aliases": [
+    "Bunny ear cactus",
+    "Prickly pear",
+    "Opuntia",
+    "Opuntia microdasys"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hens and chicks",
+   "aliases": [
+    "Sempervivum",
+    "Houseleek"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Living stones",
+   "aliases": [
+    "Lithops",
+    "Living stone"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Burro's tail",
+   "aliases": [
+    "Donkey's tail",
+    "Sedum morganianum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cyclamen",
+   "tier": 3
+  },
+  {
+   "answer": "Gardenia",
+   "tier": 3
+  },
+  {
+   "answer": "Jasmine",
+   "aliases": [
+    "Pink jasmine",
+    "Star jasmine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Geranium",
+   "aliases": [
+    "Pelargonium",
+    "Geraniums"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hyacinth",
+   "tier": 3
+  },
+  {
+   "answer": "Amaryllis",
+   "tier": 3,
+   "aliases": [
+    "Hippeastrum"
+   ]
+  },
+  {
+   "answer": "Basil",
+   "tier": 3
+  },
+  {
+   "answer": "Mint",
+   "tier": 3
+  },
+  {
+   "answer": "Parsley",
+   "tier": 3
+  },
+  {
+   "answer": "Chives",
+   "tier": 3
+  },
+  {
+   "answer": "Herbs",
+   "aliases": [
+    "Herb",
+    "Herb garden"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Herbs on the windowsill. The deep lets the kitchen garden in."
+    }
+   ]
+  },
+  {
+   "answer": "Mistletoe cactus",
+   "aliases": [
+    "Rhipsalis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Monstera adansonii",
+   "aliases": [
+    "Swiss cheese vine",
+    "Monkey mask",
+    "Adansonii"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rhaphidophora",
+   "aliases": [
+    "Mini monstera",
+    "Rhaphidophora tetrasperma"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Scindapsus",
+   "aliases": [
+    "Satin pothos",
+    "Silver pothos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bamboo palm",
+   "tier": 3
+  },
+  {
+   "answer": "Norfolk Island pine",
+   "aliases": [
+    "Norfolk pine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Asparagus fern",
+   "tier": 3
+  },
+  {
+   "answer": "Grape ivy",
+   "aliases": [
+    "Kangaroo vine",
+    "Cissus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mimosa",
+   "aliases": [
+    "Sensitive plant",
+    "Touch-me-not"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shamrock plant",
+   "aliases": [
+    "Oxalis",
+    "False shamrock",
+    "Purple shamrock"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ponytail palm",
+   "aliases": [
+    "Elephant's foot",
+    "Beaucarnea"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cordyline",
+   "aliases": [
+    "Ti plant",
+    "Hawaiian ti"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stromanthe",
+   "aliases": [
+    "Triostar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ctenanthe",
+   "tier": 3
+  },
+  {
+   "answer": "Purple waffle plant",
+   "aliases": [
+    "Waffle plant"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aluminium plant",
+   "aliases": [
+    "Aluminum plant",
+    "Watermelon pilea"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Watermelon peperomia",
+   "tier": 3
+  },
+  {
+   "answer": "Jade pothos",
+   "tier": 3
+  },
+  {
+   "answer": "Neon pothos",
+   "tier": 3
+  },
+  {
+   "answer": "Marble Queen",
+   "tier": 3
+  },
+  {
+   "answer": "Manjula",
+   "tier": 3
+  },
+  {
+   "answer": "Swedish ivy",
+   "aliases": [
+    "Plectranthus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gloxinia",
+   "tier": 3
+  },
+  {
+   "answer": "Streptocarpus",
+   "aliases": [
+    "Cape primrose"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Clivia",
+   "aliases": [
+    "Kaffir lily",
+    "Bush lily"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lipstick plant",
+   "aliases": [
+    "Aeschynanthus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Goldfish plant",
+   "aliases": [
+    "Columnea"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zebra plant",
+   "aliases": [
+    "Aphelandra"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ming aralia",
+   "aliases": [
+    "Polyscias"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "False aralia",
+   "tier": 4
+  },
+  {
+   "answer": "Fatsia",
+   "aliases": [
+    "Japanese aralia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fatshedera",
+   "aliases": [
+    "Tree ivy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Spineless yucca",
+   "tier": 4
+  },
+  {
+   "answer": "Sago palm",
+   "aliases": [
+    "Cycad",
+    "Cycas"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cardboard palm",
+   "aliases": [
+    "Zamia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fishtail palm",
+   "tier": 4
+  },
+  {
+   "answer": "Bismarck palm",
+   "tier": 4
+  },
+  {
+   "answer": "Bottle palm",
+   "tier": 4
+  },
+  {
+   "answer": "Pygmy date palm",
+   "tier": 4
+  },
+  {
+   "answer": "Snake plant cylindrica",
+   "aliases": [
+    "Cylindrical snake plant",
+    "African spear"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bird's nest snake plant",
+   "aliases": [
+    "Hahnii"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Philodendron Birkin",
+   "aliases": [
+    "Birkin"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Philodendron Brasil",
+   "aliases": [
+    "Brasil"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pink Princess philodendron",
+   "tier": 4
+  },
+  {
+   "answer": "Philodendron gloriosum",
+   "aliases": [
+    "Gloriosum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Philodendron selloum",
+   "tier": 4,
+   "aliases": [
+    "Tree philodendron"
+   ]
+  },
+  {
+   "answer": "Xanadu",
+   "tier": 4
+  },
+  {
+   "answer": "Monstera Thai Constellation",
+   "aliases": [
+    "Thai Constellation"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Variegated monstera",
+   "aliases": [
+    "Monstera albo",
+    "Albo"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Anthurium clarinervium",
+   "aliases": [
+    "Clarinervium"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Anthurium crystallinum",
+   "tier": 4
+  },
+  {
+   "answer": "Alocasia Polly",
+   "aliases": [
+    "African mask plant"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Alocasia zebrina",
+   "tier": 4
+  },
+  {
+   "answer": "Alocasia Dragon Scale",
+   "aliases": [
+    "Dragon scale"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Calathea orbifolia",
+   "aliases": [
+    "Orbifolia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Calathea medallion",
+   "tier": 4
+  },
+  {
+   "answer": "Calathea White Fusion",
+   "tier": 4
+  },
+  {
+   "answer": "Maranta leuconeura",
+   "aliases": [
+    "Red prayer plant",
+    "Herringbone plant"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ficus Audrey",
+   "aliases": [
+    "Ficus benghalensis",
+    "Banyan"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ficus Tineke",
+   "aliases": [
+    "Tineke"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ficus ginseng",
+   "aliases": [
+    "Ginseng ficus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Creeping fig",
+   "aliases": [
+    "Ficus pumila"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dracaena Janet Craig",
+   "aliases": [
+    "Janet Craig"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dracaena fragrans",
+   "aliases": [
+    "Mass cane"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dracaena reflexa",
+   "tier": 4
+  },
+  {
+   "answer": "Hoya kerrii",
+   "aliases": [
+    "Sweetheart plant",
+    "Hoya heart",
+    "Valentine hoya"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hoya carnosa",
+   "aliases": [
+    "Hindu rope",
+    "Krimson Queen",
+    "Krimson Princess"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "String of bananas",
+   "tier": 4
+  },
+  {
+   "answer": "String of turtles",
+   "aliases": [
+    "Peperomia prostrata"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "String of dolphins",
+   "tier": 4
+  },
+  {
+   "answer": "Fishbone cactus",
+   "aliases": [
+    "Zig-zag cactus",
+    "Ric rac cactus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ruby necklace",
+   "tier": 4
+  },
+  {
+   "answer": "Aeonium",
+   "tier": 4
+  },
+  {
+   "answer": "Agave",
+   "tier": 4
+  },
+  {
+   "answer": "Gasteria",
+   "aliases": [
+    "Ox tongue"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Panda plant",
+   "aliases": [
+    "Kalanchoe tomentosa"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Paddle plant",
+   "aliases": [
+    "Flapjacks"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pencil cactus",
+   "aliases": [
+    "Firestick",
+    "Sticks on fire",
+    "Euphorbia tirucalli"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Crown of thorns",
+   "aliases": [
+    "Euphorbia milii"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "African milk tree",
+   "aliases": [
+    "Euphorbia trigona"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bunny succulent",
+   "aliases": [
+    "Monilaria"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bishop's cap",
+   "aliases": [
+    "Astrophytum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Old man cactus",
+   "tier": 4
+  },
+  {
+   "answer": "Golden barrel cactus",
+   "aliases": [
+    "Barrel cactus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Star cactus",
+   "aliases": [
+    "Sea urchin cactus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pincushion cactus",
+   "aliases": [
+    "Mammillaria"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rat tail cactus",
+   "tier": 4
+  },
+  {
+   "answer": "Easter cactus",
+   "tier": 4
+  },
+  {
+   "answer": "Dancing bones cactus",
+   "aliases": [
+    "Hatiora"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rabbit's foot fern",
+   "aliases": [
+    "Hare's foot fern",
+    "Davallia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kangaroo paw fern",
+   "tier": 4
+  },
+  {
+   "answer": "Blue star fern",
+   "tier": 4
+  },
+  {
+   "answer": "Crocodile fern",
+   "tier": 4
+  },
+  {
+   "answer": "Button fern",
+   "tier": 4
+  },
+  {
+   "answer": "Silver lace fern",
+   "aliases": [
+    "Pteris"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Asparagus plumosus",
+   "aliases": [
+    "Lace fern"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Selaginella",
+   "aliases": [
+    "Spikemoss",
+    "Resurrection plant"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Moss",
+   "tier": 4
+  },
+  {
+   "answer": "Butterwort",
+   "aliases": [
+    "Pinguicula"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cobra lily",
+   "aliases": [
+    "Darlingtonia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bladderwort",
+   "tier": 4
+  },
+  {
+   "answer": "Dancing lady orchid",
+   "aliases": [
+    "Oncidium"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dendrobium",
+   "tier": 4
+  },
+  {
+   "answer": "Cymbidium",
+   "aliases": [
+    "Boat orchid"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Vanda",
+   "tier": 4
+  },
+  {
+   "answer": "Cattleya",
+   "tier": 4
+  },
+  {
+   "answer": "Slipper orchid",
+   "aliases": [
+    "Paphiopedilum",
+    "Lady slipper orchid"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jewel orchid",
+   "aliases": [
+    "Ludisia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Episcia",
+   "aliases": [
+    "Flame violet"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nematanthus",
+   "aliases": [
+    "Guppy plant"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Peperomia Hope",
+   "tier": 4
+  },
+  {
+   "answer": "Peperomia caperata",
+   "aliases": [
+    "Emerald ripple"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Peperomia rosso",
+   "tier": 4
+  },
+  {
+   "answer": "Bat flower",
+   "aliases": [
+    "Tacca"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Peacock plant",
+   "tier": 4
+  },
+  {
+   "answer": "Wax begonia",
+   "tier": 4
+  },
+  {
+   "answer": "Angel wing begonia",
+   "tier": 4
+  },
+  {
+   "answer": "Iron cross begonia",
+   "tier": 4
+  },
+  {
+   "answer": "Medinilla",
+   "tier": 4
+  },
+  {
+   "answer": "Caladium",
+   "aliases": [
+    "Angel wings"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Persian shield",
+   "aliases": [
+    "Strobilanthes"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Purple heart",
+   "aliases": [
+    "Tradescantia pallida"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Moses in the cradle",
+   "aliases": [
+    "Oyster plant",
+    "Tradescantia spathacea",
+    "Boat lily"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Callisia",
+   "aliases": [
+    "Turtle vine",
+    "Chain plant"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Baby's tears",
+   "aliases": [
+    "Soleirolia",
+    "Mind-your-own-business"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ivy geranium",
+   "tier": 4
+  },
+  {
+   "answer": "Mother fern",
+   "tier": 4
+  },
+  {
+   "answer": "Dwarf banana",
+   "aliases": [
+    "Banana plant"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Coffee plant",
+   "aliases": [
+    "Coffea"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lemon tree",
+   "aliases": [
+    "Meyer lemon",
+    "Dwarf lemon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Olive tree",
+   "aliases": [
+    "Olive"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Avocado plant",
+   "aliases": [
+    "Avocado"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hibiscus",
+   "tier": 4
+  },
+  {
+   "answer": "Lavender",
+   "tier": 4
+  },
+  {
+   "answer": "Rosemary",
+   "tier": 4
+  },
+  {
+   "answer": "Peppermint",
+   "tier": 4
+  },
+  {
+   "answer": "Wollemi pine",
+   "tier": 6,
+   "lore": "A tree known only from fossils until 1994, when a ranger found a grove in a gorge near Sydney. Nurseries now sell it in pots."
+  },
+  {
+   "answer": "Marimo",
+   "aliases": [
+    "Moss ball",
+    "Marimo moss ball"
+   ],
+   "tier": 6,
+   "lore": "Velvety balls of green alga that roll along lake beds in Japan and Iceland. People keep them in jars of water."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Plant",
+   "aliases": [
+    "Pot plant",
+    "Flower",
+    "Tree",
+    "Weed"
+   ],
+   "reason": "Which houseplant? The deep wants a kind."
+  },
+  {
+   "answer": "Gum tree",
+   "aliases": [
+    "Eucalyptus",
+    "Oak",
+    "Jacaranda",
+    "Wattle",
+    "Pine tree"
+   ],
+   "reason": "That one belongs outside, not in a pot by the window. Which houseplant?"
+  },
+  {
+   "answer": "Audrey II",
+   "aliases": [
+    "Groot",
+    "Triffid"
+   ],
+   "reason": "A plant from the screen. Which real houseplant?"
+  }
+ ],
+ "section": "Starters"
+}

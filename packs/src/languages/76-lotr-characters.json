@@ -1,0 +1,997 @@
+{
+ "id": "languages-lotr-characters",
+ "text": "Name a character from The Lord of the Rings or The Hobbit.",
+ "category": "culture",
+ "flavor": "One ring, nine walkers, and a very long walk. The deep has the ring now, at the bottom of the river.",
+ "rules": "Any person, creature or named being from Tolkien's The Hobbit, The Lord of the Rings or their films, by name.",
+ "answers": [
+  {
+   "answer": "Frodo",
+   "aliases": [
+    "Frodo Baggins",
+    "Mr Frodo",
+    "Frodo Bagins",
+    "Frodo Baggings"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gandalf",
+   "aliases": [
+    "Gandalf the Grey",
+    "Gandalf the White",
+    "Mithrandir",
+    "Gandolf",
+    "Grey Pilgrim",
+    "Olórin",
+    "Gandalph"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bilbo",
+   "aliases": [
+    "Bilbo Baggins",
+    "Bilbo Bagins",
+    "Mr Baggins"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Aragorn",
+   "aliases": [
+    "Strider",
+    "Elessar",
+    "King Elessar",
+    "Aragorn son of Arathorn",
+    "Estel",
+    "Aragon",
+    "Arragorn"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Legolas",
+   "aliases": [
+    "Legolas Greenleaf",
+    "Leggolas",
+    "Legalos"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gimli",
+   "tier": 1
+  },
+  {
+   "answer": "Gollum",
+   "aliases": [
+    "Sméagol",
+    "Golum"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sam",
+   "aliases": [
+    "Samwise",
+    "Samwise Gamgee",
+    "Sam Gamgee",
+    "Samwise the Brave",
+    "Samwise Gamjee"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sauron",
+   "aliases": [
+    "The Dark Lord",
+    "Eye of Sauron",
+    "The Eye",
+    "Dark Lord Sauron",
+    "Annatar",
+    "The Necromancer",
+    "Sauron the Deceiver",
+    "Gorthaur"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Merry",
+   "aliases": [
+    "Meriadoc Brandybuck",
+    "Meriadoc",
+    "Merry Brandybuck"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pippin",
+   "aliases": [
+    "Peregrin Took",
+    "Peregrin",
+    "Pippin Took"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boromir",
+   "tier": 2
+  },
+  {
+   "answer": "Faramir",
+   "tier": 2
+  },
+  {
+   "answer": "Saruman",
+   "aliases": [
+    "Saruman the White",
+    "Sharkey",
+    "Curunír",
+    "Saruman of Many Colours"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Galadriel",
+   "aliases": [
+    "Lady Galadriel",
+    "Lady of Lothlórien",
+    "Lady of Lorien"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Arwen",
+   "aliases": [
+    "Arwen Undómiel",
+    "Evenstar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Elrond",
+   "tier": 2
+  },
+  {
+   "answer": "Éowyn",
+   "aliases": [
+    "Shieldmaiden of Rohan",
+    "Lady Eowyn"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Éomer",
+   "tier": 2
+  },
+  {
+   "answer": "Théoden",
+   "aliases": [
+    "King Théoden"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Smaug",
+   "tier": 2
+  },
+  {
+   "answer": "Thorin",
+   "aliases": [
+    "Thorin Oakenshield",
+    "Oakenshield"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Treebeard",
+   "aliases": [
+    "Fangorn"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gríma Wormtongue",
+   "aliases": [
+    "Wormtongue",
+    "Grima"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Denethor",
+   "tier": 2
+  },
+  {
+   "answer": "The Witch-king",
+   "aliases": [
+    "Witch-king of Angmar",
+    "Lord of the Nazgûl"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nazgûl",
+   "aliases": [
+    "Ringwraiths",
+    "Black Riders"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tom Bombadil",
+   "aliases": [
+    "Bombadil",
+    "Iarwain Ben-adar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Radagast",
+   "aliases": [
+    "Radagast the Brown"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bard",
+   "aliases": [
+    "Bard the Bowman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shelob",
+   "tier": 2
+  },
+  {
+   "answer": "Balrog",
+   "aliases": [
+    "Durin's Bane",
+    "Balrog of Moria"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Beorn",
+   "tier": 2
+  },
+  {
+   "answer": "Thranduil",
+   "tier": 2
+  },
+  {
+   "answer": "Kíli",
+   "aliases": [
+    "Fíli"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Balin",
+   "aliases": [
+    "Dwalin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bofur",
+   "aliases": [
+    "Bifur",
+    "Bombur"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dori",
+   "aliases": [
+    "Nori",
+    "Ori"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Óin",
+   "aliases": [
+    "Glóin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Azog",
+   "aliases": [
+    "Azog the Defiler"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tauriel",
+   "tier": 2
+  },
+  {
+   "answer": "Lurtz",
+   "aliases": [
+    "Uglúk",
+    "Grishnákh",
+    "Gothmog",
+    "Shagrat",
+    "Gorbag"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Great Goblin",
+   "aliases": [
+    "Goblin King"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rosie Cotton",
+   "aliases": [
+    "Rosie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Haldir",
+   "tier": 2
+  },
+  {
+   "answer": "Celeborn",
+   "tier": 2
+  },
+  {
+   "answer": "Gamling",
+   "aliases": [
+    "Háma"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Glorfindel",
+   "tier": 3
+  },
+  {
+   "answer": "Barliman Butterbur",
+   "aliases": [
+    "Butterbur"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lobelia Sackville-Baggins",
+   "aliases": [
+    "Lobelia",
+    "Otho Sackville-Baggins"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Farmer Maggot",
+   "aliases": [
+    "Maggot"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gaffer",
+   "aliases": [
+    "Hamfast Gamgee"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shadowfax",
+   "tier": 3
+  },
+  {
+   "answer": "Bill the Pony",
+   "aliases": [
+    "Bill"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gwaihir",
+   "aliases": [
+    "Windlord",
+    "The Eagles",
+    "Great Eagles"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Quickbeam",
+   "aliases": [
+    "Bregalad"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Goldberry",
+   "tier": 3
+  },
+  {
+   "answer": "Old Man Willow",
+   "tier": 3
+  },
+  {
+   "answer": "Barrow-wight",
+   "aliases": [
+    "Barrow-wights"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thráin",
+   "aliases": [
+    "Thrór",
+    "Dáin",
+    "Dain Ironfoot"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Elendil",
+   "tier": 3
+  },
+  {
+   "answer": "Isildur",
+   "tier": 3
+  },
+  {
+   "answer": "Gil-galad",
+   "tier": 3
+  },
+  {
+   "answer": "Círdan",
+   "tier": 3
+  },
+  {
+   "answer": "Imrahil",
+   "aliases": [
+    "Prince Imrahil"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Beregond",
+   "aliases": [
+    "Bergil"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ioreth",
+   "tier": 3
+  },
+  {
+   "answer": "Mouth of Sauron",
+   "tier": 3
+  },
+  {
+   "answer": "Déagol",
+   "tier": 3
+  },
+  {
+   "answer": "Fredegar Bolger",
+   "aliases": [
+    "Fatty Bolger"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ted Sandyman",
+   "tier": 3
+  },
+  {
+   "answer": "Bill Ferny",
+   "tier": 3
+  },
+  {
+   "answer": "Erestor",
+   "aliases": [
+    "Elladan",
+    "Elrohir"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grimbold",
+   "aliases": [
+    "Erkenbrand",
+    "Elfhelm"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Halbarad",
+   "tier": 3
+  },
+  {
+   "answer": "Ghân-buri-Ghân",
+   "tier": 3
+  },
+  {
+   "answer": "Bert",
+   "aliases": [
+    "William",
+    "Tom",
+    "The trolls",
+    "Stone trolls"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Roäc",
+   "tier": 3
+  },
+  {
+   "answer": "The Master of Lake-town",
+   "aliases": [
+    "Alfrid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bolg",
+   "tier": 3
+  },
+  {
+   "answer": "Morgoth",
+   "aliases": [
+    "Melkor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eru",
+   "aliases": [
+    "Ilúvatar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fatty Lumpkin",
+   "tier": 6,
+   "lore": "Tom Bombadil's fat pony in The Fellowship of the Ring, who rounds up the hobbits' runaway ponies. He never made it into the films."
+  },
+  {
+   "answer": "Durin",
+   "tier": 4,
+   "aliases": [
+    "Durin the Deathless"
+   ]
+  },
+  {
+   "answer": "Khamûl",
+   "tier": 4
+  },
+  {
+   "answer": "Damrod",
+   "tier": 4
+  },
+  {
+   "answer": "Mablung",
+   "tier": 4
+  },
+  {
+   "answer": "Madril",
+   "tier": 4
+  },
+  {
+   "answer": "Hirgon",
+   "tier": 4
+  },
+  {
+   "answer": "Celebrimbor",
+   "tier": 4
+  },
+  {
+   "answer": "Lindir",
+   "tier": 4
+  },
+  {
+   "answer": "Figwit",
+   "tier": 4
+  },
+  {
+   "answer": "Anárion",
+   "tier": 4
+  },
+  {
+   "answer": "Arathorn",
+   "tier": 4
+  },
+  {
+   "answer": "Gilraen",
+   "tier": 4
+  },
+  {
+   "answer": "Thengel",
+   "tier": 4
+  },
+  {
+   "answer": "Théodred",
+   "tier": 4
+  },
+  {
+   "answer": "Eorl",
+   "tier": 4,
+   "aliases": [
+    "Eorl the Young"
+   ]
+  },
+  {
+   "answer": "Helm Hammerhand",
+   "tier": 4
+  },
+  {
+   "answer": "Fréaláf",
+   "tier": 4
+  },
+  {
+   "answer": "Brego",
+   "tier": 4
+  },
+  {
+   "answer": "Snowmane",
+   "tier": 4
+  },
+  {
+   "answer": "Hasufel",
+   "tier": 4
+  },
+  {
+   "answer": "Arod",
+   "tier": 4
+  },
+  {
+   "answer": "Windfola",
+   "tier": 4
+  },
+  {
+   "answer": "Roheryn",
+   "tier": 4
+  },
+  {
+   "answer": "Asfaloth",
+   "tier": 4
+  },
+  {
+   "answer": "Folco Boffin",
+   "tier": 4
+  },
+  {
+   "answer": "Lotho Sackville-Baggins",
+   "tier": 4,
+   "aliases": [
+    "Lotho"
+   ]
+  },
+  {
+   "answer": "Bell Gamgee",
+   "tier": 4
+  },
+  {
+   "answer": "Elanor Gamgee",
+   "tier": 4
+  },
+  {
+   "answer": "Mrs Maggot",
+   "tier": 4
+  },
+  {
+   "answer": "Old Took",
+   "tier": 4,
+   "aliases": [
+    "Gerontius Took"
+   ]
+  },
+  {
+   "answer": "Belladonna Took",
+   "tier": 4
+  },
+  {
+   "answer": "Bungo Baggins",
+   "tier": 4
+  },
+  {
+   "answer": "Drogo Baggins",
+   "tier": 4
+  },
+  {
+   "answer": "Primula Brandybuck",
+   "tier": 4
+  },
+  {
+   "answer": "Hob Hayward",
+   "tier": 4
+  },
+  {
+   "answer": "Will Whitfoot",
+   "tier": 4
+  },
+  {
+   "answer": "Gorhendad Oldbuck",
+   "tier": 4
+  },
+  {
+   "answer": "Bullroarer Took",
+   "tier": 4
+  },
+  {
+   "answer": "Odo Proudfoot",
+   "tier": 4,
+   "aliases": [
+    "Proudfoot"
+   ]
+  },
+  {
+   "answer": "Everard Proudfoot",
+   "tier": 4
+  },
+  {
+   "answer": "Harry Goatleaf",
+   "tier": 4
+  },
+  {
+   "answer": "Old Noakes",
+   "tier": 4
+  },
+  {
+   "answer": "Daddy Twofoot",
+   "tier": 4
+  },
+  {
+   "answer": "Robin Smallburrow",
+   "tier": 4
+  },
+  {
+   "answer": "Tom Cotton",
+   "tier": 4
+  },
+  {
+   "answer": "Landroval",
+   "tier": 4
+  },
+  {
+   "answer": "Meneldor",
+   "tier": 4
+  },
+  {
+   "answer": "Carc",
+   "tier": 4
+  },
+  {
+   "answer": "Thorondor",
+   "tier": 4
+  },
+  {
+   "answer": "William the troll",
+   "tier": 4
+  },
+  {
+   "answer": "Tom the troll",
+   "tier": 4
+  },
+  {
+   "answer": "Bain",
+   "tier": 4
+  },
+  {
+   "answer": "Sigrid",
+   "tier": 4
+  },
+  {
+   "answer": "Tilda",
+   "tier": 4
+  },
+  {
+   "answer": "Galion",
+   "tier": 4
+  },
+  {
+   "answer": "Lúthien",
+   "tier": 4
+  },
+  {
+   "answer": "Beren",
+   "tier": 4
+  },
+  {
+   "answer": "Ungoliant",
+   "tier": 4
+  },
+  {
+   "answer": "Glaurung",
+   "tier": 4
+  },
+  {
+   "answer": "Ancalagon",
+   "tier": 4
+  },
+  {
+   "answer": "Carcharoth",
+   "tier": 4
+  },
+  {
+   "answer": "Huan",
+   "tier": 4
+  },
+  {
+   "answer": "Túrin",
+   "tier": 4,
+   "aliases": [
+    "Turin Turambar"
+   ]
+  },
+  {
+   "answer": "Fëanor",
+   "tier": 4
+  },
+  {
+   "answer": "Fingolfin",
+   "tier": 4
+  },
+  {
+   "answer": "Finrod",
+   "tier": 4
+  },
+  {
+   "answer": "Elwing",
+   "tier": 4
+  },
+  {
+   "answer": "Eärendil",
+   "tier": 4
+  },
+  {
+   "answer": "Idril",
+   "tier": 4
+  },
+  {
+   "answer": "Tuor",
+   "tier": 4
+  },
+  {
+   "answer": "Maeglin",
+   "tier": 4
+  },
+  {
+   "answer": "Thingol",
+   "tier": 4
+  },
+  {
+   "answer": "Melian",
+   "tier": 4
+  },
+  {
+   "answer": "Manwë",
+   "tier": 4
+  },
+  {
+   "answer": "Varda",
+   "tier": 4,
+   "aliases": [
+    "Elbereth"
+   ]
+  },
+  {
+   "answer": "Ulmo",
+   "tier": 4
+  },
+  {
+   "answer": "Aulë",
+   "tier": 4
+  },
+  {
+   "answer": "Yavanna",
+   "tier": 4
+  },
+  {
+   "answer": "Oromë",
+   "tier": 4
+  },
+  {
+   "answer": "Mandos",
+   "tier": 4
+  },
+  {
+   "answer": "Tulkas",
+   "tier": 4
+  },
+  {
+   "answer": "Nienna",
+   "tier": 4
+  },
+  {
+   "answer": "Ar-Pharazôn",
+   "tier": 4
+  },
+  {
+   "answer": "Elros",
+   "tier": 4
+  },
+  {
+   "answer": "Fimbrethil",
+   "tier": 4
+  },
+  {
+   "answer": "Skinbark",
+   "tier": 4,
+   "aliases": [
+    "Fladrif"
+   ]
+  },
+  {
+   "answer": "Leaflock",
+   "tier": 4,
+   "aliases": [
+    "Finglas"
+   ]
+  },
+  {
+   "answer": "Watcher in the Water",
+   "tier": 4
+  },
+  {
+   "answer": "King of the Dead",
+   "tier": 4
+  },
+  {
+   "answer": "Fundin",
+   "tier": 4
+  },
+  {
+   "answer": "Éothain",
+   "tier": 4
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Hobbit",
+   "aliases": [
+    "Hobbits",
+    "Elf",
+    "Elves",
+    "Dwarf",
+    "Dwarves",
+    "Wizard",
+    "Orc",
+    "Orcs",
+    "Uruk-hai",
+    "Ent",
+    "Ents",
+    "Troll",
+    "Ring",
+    "The One Ring"
+   ],
+   "reason": "A kind of creature or a thing, not a named character."
+  },
+  {
+   "answer": "Tolkien",
+   "aliases": [
+    "J.R.R. Tolkien",
+    "Peter Jackson",
+    "Elijah Wood",
+    "Ian McKellen",
+    "Viggo Mortensen"
+   ],
+   "reason": "A writer, director or actor, not a character. Who did they make?"
+  },
+  {
+   "answer": "Dumbledore",
+   "aliases": [
+    "Harry Potter",
+    "Merlin",
+    "Aslan",
+    "Voldemort"
+   ],
+   "reason": "A fine wizard or beast, but from another story."
+  }
+ ],
+ "section": "Word play"
+}
