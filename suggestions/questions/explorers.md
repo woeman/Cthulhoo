@@ -6,7 +6,7 @@ Rules: Any real explorer of land, sea, ice, sky or space, from any age. Astronau
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (425 answers)
+## Accepted now (474 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -14,7 +14,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Christopher Columbus — Columbus | Cristoforo Colombo | Cristóbal Colón | Colon | Chris Columbus
 - Marco Polo — Polo
-- James Cook — Cook | Captain Cook | Captain James Cook | Capt Cook | Cpt Cook
+- James Cook — Cook | Captain Cook | Captain James Cook | Capt Cook | Cpt Cook | Lieutenant Cook | Lieutenant James Cook | Lt Cook | Lt James Cook
 - Ferdinand Magellan — Magellan | Fernão de Magalhães | Fernando de Magallanes
 - Vasco da Gama — da Gama | Gama
 - Francis Drake — Drake | Sir Francis Drake
@@ -22,7 +22,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Roald Amundsen — Amundsen
 - Ernest Shackleton — Shackleton | Sir Ernest Shackleton
 - Robert Falcon Scott — Scott | Captain Scott | Scott of the Antarctic | Robert Scott | Captain Robert Scott | Captain Robert Falcon Scott | Capt Scott
-- Edmund Hillary — Hillary | Sir Edmund Hillary | Ed Hillary | Sir Ed Hillary | Sir Edmund Percival Hillary
+- Edmund Hillary — Hillary | Sir Edmund Hillary | Ed Hillary | Sir Ed Hillary | Sir Edmund Percival Hillary | Sir Ed | Sir Edmund
 - Neil Armstrong — Armstrong
 
 ### Tier 2: common (35)
@@ -46,7 +46,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Meriwether Lewis — Lewis | Lewis and Clark
 - William Clark — Clark
 - Sacagawea — Sacajawea | Sakakawea
-- Robert O'Hara Burke — Burke | Burke and Wills | Robert Burke | Bruke
+- Robert O'Hara Burke — Burke | Burke and Wills | Robert Burke | Bruke | Burke Wills
 - Robert Peary — Peary
 - Fridtjof Nansen — Nansen
 - John Franklin — Franklin | Sir John Franklin
@@ -63,7 +63,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jacques Cousteau — Cousteau | Jacques-Yves Cousteau
 - Bear Grylls — Grylls | Edward Grylls
 
-### Tier 3: known to fans (55)
+### Tier 3: known to fans (58)
 
 - Sebastian Cabot
 - Pedro Álvares Cabral — Cabral
@@ -93,7 +93,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Alexander von Humboldt — Humboldt
 - Percy Fawcett — Fawcett | Colonel Fawcett
 - Hiram Bingham — Bingham
-- William John Wills — Wills
+- William John Wills — Wills | Wills and Burke
 - Charles Darwin — Darwin
 - Joseph Banks — Banks | Sir Joseph Banks
 - Matthew Henson — Henson
@@ -120,11 +120,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Michael Palin — Palin
 - David Attenborough — Attenborough | Sir David Attenborough
 - Wright brothers — Orville Wright | Wilbur Wright | Wright | Orville and Wilbur Wright | Wilbur and Orville Wright
+- Arthur Phillip — Governor Phillip | Governor Arthur Phillip | Captain Arthur Phillip | Admiral Arthur Phillip
+- Steve Irwin — The Crocodile Hunter
+- Kupe
 
-### Tier 4: obscure (121)
+### Tier 4: obscure (133)
 
 - Louis Antoine de Bougainville — Bougainville
-- Jean-François de La Pérouse — La Pérouse
+- Jean-François de La Pérouse — La Pérouse | Jean-François de Galaup
 - William Baffin — Baffin
 - John Davis — Davis
 - Thomas Cavendish — Cavendish
@@ -171,13 +174,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ludwig Leichhardt — Leichhardt
 - Charles Sturt — Sturt
 - Edward John Eyre — Eyre
-- Hamilton Hume — Hume
+- Hamilton Hume — Hume | Hume and Hovell
 - Gregory Blaxland — Blaxland | Blaxland, Lawson and Wentworth
-- George Bass — Bass
+- George Bass — Bass | Bass and Flinders
 - Alfred Russel Wallace — Wallace
 - Frederick Cook — Dr Frederick Cook
 - John Ross — Sir John Ross
-- William Edward Parry — Parry | William Parry
+- William Edward Parry — Parry | William Parry | Edward Parry | Sir Edward Parry | Sir William Edward Parry
 - Robert McClure — McClure
 - John Rae — Rae
 - Salomon August Andrée — Andrée
@@ -244,8 +247,20 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Robin Knox-Johnston — Knox-Johnston | Sir Robin Knox-Johnston
 - Ellen MacArthur — MacArthur | Dame Ellen MacArthur | Ellen McArthur
 - Antonio Pigafetta — Pigafetta
+- John King
+- Allan Cunningham — Alan Cunningham
+- Peter Warburton — Peter Egerton Warburton | Warburton
+- William Gosse — William Christie Gosse | Gosse
+- George Grey — Sir George Grey | Grey
+- Phillip Parker King — Philip Parker King
+- Phillip Law — Phil Law
+- John Batman — Batman
+- Lachlan Macquarie — Governor Macquarie | Macquarie
+- Charles Heaphy — Heaphy
+- Julius von Haast — Julius Haast | Haast
+- Voyager — Voyager 1 | Voyager 2 | Voyager probes | Voyager probe
 
-### Tier 5: expert (199)
+### Tier 5: expert (233)
 
 - Humphrey Gilbert — Gilbert
 - Jacob Roggeveen — Roggeveen
@@ -322,7 +337,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - William Lawson — Lawson
 - William Wentworth — William Charles Wentworth | Wentworth
 - John Oxley — Oxley
-- Thomas Mitchell
+- Thomas Mitchell — Major Mitchell | Major Thomas Mitchell | Sir Thomas Mitchell
 - Augustus Gregory — Gregory
 - Ernest Giles — Giles
 - John Forrest — Forrest
@@ -401,7 +416,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Peter Blake — Sir Peter Blake
 - Tim Severin — Severin
 - Benedict Allen
-- Hubert Wilkins — Sir Hubert Wilkins | George Hubert Wilkins
+- Hubert Wilkins — Sir Hubert Wilkins | George Hubert Wilkins | Sir Hubert
 - Jean-François Pilâtre de Rozier — Pilâtre de Rozier | de Rozier
 - Otto Lilienthal — Lilienthal
 - Bessie Coleman
@@ -446,6 +461,40 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pierre Gaultier de La Vérendrye — La Vérendrye
 - Herbert Ponting — Ponting
 - Will Steger
+- Jackey Jackey — Galmarra | Galmahra
+- Angus McMillan — Angus MacMillan
+- John Lort Stokes — Stokes
+- Owen Stanley — Captain Owen Stanley
+- Francis Cadell — Cadell
+- John Ainsworth Horrocks — Horrocks
+- Alfred Howitt — Alfred William Howitt | Howitt
+- Benjamin Herschel Babbage — Herschel Babbage | Babbage
+- Belgrave Ninnis — Ninnis
+- Xavier Mertz — Mertz
+- John King Davis
+- Ernest Joyce
+- Andy Thomas — Andrew Thomas
+- Paul Scully-Power
+- Kay Cottee
+- Dick Smith
+- Andrew McAuley
+- Tim Jarvis
+- Toi — Toi-te-huatahi | Toi kai rākau
+- Hui Te Rangiora — Ui-te-Rangiora
+- Thomas Brunner — Brunner
+- William Colenso — Colenso
+- Arthur Dudley Dobson — Arthur Dobson
+- Quintin McKinnon — McKinnon
+- Donald Sutherland
+- Ingólfr Arnarson — Ingólfur Arnarson | Ingolf Arnarson
+- Naddodd — Naddoddr | Naddoður
+- Flóki Vilgerðarson — Hrafna-Flóki | Raven-Floki
+- Jorge de Meneses
+- Juan de Fuca — Ioannis Fokas
+- Frank Kingdon-Ward — Kingdon-Ward
+- Curiosity — Curiosity rover
+- Perseverance — Perseverance rover
+- Opportunity — Opportunity rover | Oppy
 
 ### Tier 6: rare jackpots (3)
 
@@ -453,7 +502,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hanno the Navigator — Hanno
 - Ewart Grogan — Grogan
 
-## Refused on purpose (14)
+## Refused on purpose (12)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -468,6 +517,4 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Laika | Ham the Chimp — "An animal sent into space, without being asked."
 - Elon Musk | Musk — "He builds rockets, but has never flown on one."
 - Jeff Bezos | Bezos | William Shatner | Shatner | Katy Perry — "A passenger on a ten-minute hop to the edge of space, not an explorer."
-- Steve Irwin — "A zookeeper and wildlife presenter, rather than an explorer."
 - Benjamin Franklin — "A founding father, not an explorer. A Sir John of that name is another matter."
-- Kupe — "The great navigator of Māori tradition, remembered in legend rather than record."

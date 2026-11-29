@@ -12,15 +12,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 1: what most people say (10)
 
-- Ferrari — Scuderia Ferrari | Scuderia Ferrari HP | Ferrari F1 | Ferrari F1 Team | Prancing Horse | Scuderia
-- McLaren — McLaren F1 Team | McLaren Racing | McLaren Mastercard | Marlboro McLaren | Bruce McLaren Motor Racing | Team McLaren | McLaren Ford | McLaren Cosworth | McLaren BRM | McLaren TAG | McLaren TAG Porsche | McLaren Porsche | McLaren Honda | McLaren Peugeot | McLaren Mercedes | McLaren Renault
+- Ferrari — Scuderia Ferrari | Scuderia Ferrari HP | Ferrari F1 | Ferrari F1 Team | Prancing Horse | Scuderia | Enzo Ferrari
+- McLaren — McLaren F1 Team | McLaren Racing | McLaren Mastercard | Marlboro McLaren | Bruce McLaren Motor Racing | Team McLaren | McLaren Ford | McLaren Cosworth | McLaren BRM | McLaren TAG | McLaren TAG Porsche | McLaren Porsche | McLaren Honda | McLaren Peugeot | McLaren Mercedes | McLaren Renault | West McLaren | West McLaren Mercedes | Vodafone McLaren | Vodafone McLaren Mercedes | Papaya | Bruce McLaren
 - Mercedes — Mercedes-AMG | Mercedes AMG Petronas | Mercedes-AMG Petronas F1 Team | Mercedes-Benz | Mercedes GP | Mercedes F1 | Merc | Silver Arrows | AMG | Daimler-Benz
-- Red Bull Racing — Red Bull | RBR | Oracle Red Bull Racing | Red Bull F1 | Red Bull Racing Honda RBPT | Red Bull Racing Cosworth | Red Bull Racing Ferrari | Red Bull Racing Renault | Red Bull Racing TAG Heuer | Red Bull Racing Honda | Red Bull Racing Ford | Red Bull Racing RBPT | Red Bull Cosworth | Red Bull Ferrari | Red Bull Renault | Red Bull TAG Heuer | Red Bull Honda | Red Bull Ford | Red Bull RBPT
-- Williams — Williams Racing | Williams F1 | Williams Grand Prix Engineering | Atlassian Williams | Williams F1 Team | Rothmans Williams | Canon Williams | BMW Williams | Frank Williams | Williams Ford | Williams Cosworth | Williams Honda | Williams Judd | Williams Renault | Williams Mecachrome | Williams Supertec | Williams BMW | Williams Toyota | Williams Mercedes
+- Red Bull Racing — Red Bull | RBR | Oracle Red Bull Racing | Red Bull F1 | Red Bull Racing Honda RBPT | Red Bull Racing Cosworth | Red Bull Racing Ferrari | Red Bull Racing Renault | Red Bull Racing TAG Heuer | Red Bull Racing Honda | Red Bull Racing Ford | Red Bull Racing RBPT | Red Bull Cosworth | Red Bull Ferrari | Red Bull Renault | Red Bull TAG Heuer | Red Bull Honda | Red Bull Ford | Red Bull RBPT | Oracle Red Bull
+- Williams — Williams Racing | Williams F1 | Williams Grand Prix Engineering | Atlassian Williams | Williams F1 Team | Rothmans Williams | Canon Williams | BMW Williams | Frank Williams | Williams Ford | Williams Cosworth | Williams Honda | Williams Judd | Williams Renault | Williams Mecachrome | Williams Supertec | Williams BMW | Williams Toyota | Williams Mercedes | Atlassian Williams Racing | Atlassian
 - Aston Martin — Aston Martin Aramco | Aston Martin F1 | Aston Martin F1 Team | Aston Martin Cognizant | AMR | Aston | Aston Martin Mercedes | Aston Martin Honda
 - Alpine — Alpine F1 | Alpine F1 Team | BWT Alpine | Alpine Renault | Alpine Mercedes
-- Haas — Haas F1 | Haas F1 Team | TGR Haas | TGR Haas F1 Team | MoneyGram Haas | Uralkali Haas | Team Haas | Haas Ferrari
-- Lotus — Team Lotus | Lotus Cars | John Player Team Lotus | JPS Lotus | Gold Leaf Team Lotus | Camel Team Lotus | Classic Team Lotus | Lotus Climax | Lotus Coventry Climax | Lotus Ford | Lotus Cosworth | Lotus BRM | Lotus Renault | Lotus Honda | Lotus Judd | Lotus Lamborghini | Lotus Mugen | Lotus Mugen-Honda
+- Haas — Haas F1 | Haas F1 Team | TGR Haas | TGR Haas F1 Team | MoneyGram Haas | Uralkali Haas | Team Haas | Haas Ferrari | Gene Haas
+- Lotus — Team Lotus | Lotus Cars | John Player Team Lotus | JPS Lotus | Gold Leaf Team Lotus | Camel Team Lotus | Classic Team Lotus | Lotus Climax | Lotus Coventry Climax | Lotus Ford | Lotus Cosworth | Lotus BRM | Lotus Renault | Lotus Honda | Lotus Judd | Lotus Lamborghini | Lotus Mugen | Lotus Mugen-Honda | Colin Chapman
 - Renault — Renault F1 | Renault F1 Team | Renault Sport | Renault Sport F1 | Equipe Renault Elf | Mild Seven Renault | ING Renault | Lotus Renault GP
 
 ### Tier 2: common (18)
@@ -28,11 +28,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Racing Bulls — RB | RB F1 Team | Visa Cash App RB | VCARB | Visa Cash App Racing Bulls | Racing Bull | Racing Bulls Honda | Racing Bulls Honda RBPT | Racing Bulls Ford | Racing Bulls RBPT
 - Audi — Audi F1 | Audi F1 Team | Audi Revolut | Audi Revolut F1 Team | Audi Sauber
 - Cadillac — Cadillac F1 | Cadillac F1 Team | Cadillac Formula 1 Team | Cadillac Formula One Team | TWG Cadillac | Andretti Cadillac | General Motors | GM | Cadillac Ferrari
-- Sauber — Kick Sauber | Stake F1 Team | Stake F1 | Stake | Stake Kick Sauber | Sauber F1 Team | Sauber Petronas | Red Bull Sauber | Sauber Mercedes | Sauber Ilmor | Sauber Ford | Sauber Ferrari
-- Jordan — Jordan Grand Prix | Jordan GP | Benson & Hedges Jordan | Jordan Ford | Jordan Yamaha | Jordan Hart | Jordan Peugeot | Jordan Mugen-Honda | Jordan Mugen | Jordan Honda | Jordan Toyota
-- Brabham — Brabham Racing Organisation | Motor Racing Developments | MRD | Parmalat Brabham | Brabham Climax | Brabham Repco | Brabham Ford | Brabham Cosworth | Brabham Alfa Romeo | Brabham BMW | Brabham Judd | Brabham Yamaha
+- Sauber — Kick Sauber | Stake F1 Team | Stake F1 | Stake | Stake Kick Sauber | Sauber F1 Team | Sauber Petronas | Red Bull Sauber | Sauber Mercedes | Sauber Ilmor | Sauber Ford | Sauber Ferrari | Stake Sauber | Peter Sauber
+- Jordan — Jordan Grand Prix | Jordan GP | Benson & Hedges Jordan | Jordan Ford | Jordan Yamaha | Jordan Hart | Jordan Peugeot | Jordan Mugen-Honda | Jordan Mugen | Jordan Honda | Jordan Toyota | Eddie Jordan
+- Brabham — Brabham Racing Organisation | Motor Racing Developments | MRD | Parmalat Brabham | Brabham Climax | Brabham Repco | Brabham Ford | Brabham Cosworth | Brabham Alfa Romeo | Brabham BMW | Brabham Judd | Brabham Yamaha | Repco Brabham | Jack Brabham | Sir Jack Brabham
 - Benetton — Benetton Formula | Mild Seven Benetton | Benneton | Benetton Ford | Benetton BMW | Benetton Renault | Benetton Playlife
-- Tyrrell — Tyrrell Racing | Elf Team Tyrrell | Tyrell | Tyrrell Ford | Tyrrell Cosworth | Tyrrell Renault | Tyrrell Honda | Tyrrell Ilmor | Tyrrell Yamaha
+- Tyrrell — Tyrrell Racing | Elf Team Tyrrell | Tyrell | Tyrrell Ford | Tyrrell Cosworth | Tyrrell Renault | Tyrrell Honda | Tyrrell Ilmor | Tyrrell Yamaha | Ken Tyrrell
 - Toyota — Toyota Racing | Toyota F1 | Panasonic Toyota
 - Honda — Honda Racing | Honda Racing F1 | Honda F1
 - Minardi — Minardi Team | European Minardi | PS Minardi | Minardi Ford | Minardi Cosworth | Minardi Ferrari | Minardi Lamborghini | Minardi Hart | Minardi Fondmetal | Minardi European | Minardi Asiatech | Minardi Motori Moderni
@@ -40,7 +40,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - AlphaTauri — Scuderia AlphaTauri | AlphaTauri Honda
 - Alfa Romeo — Alfa Romeo Racing | Alfa Romeo Racing Orlen | Alfa Romeo F1 Team | Alfa Romeo Sauber | Alfa | Alfa Corse | Alfa Romeo Ferrari
 - Force India — Sahara Force India | Force India F1 | Sahara Force India F1 Team | Force India Ferrari | Force India Mercedes
-- Brawn GP — Brawn | Brawn GP Mercedes | Brawn Mercedes
+- Brawn GP — Brawn | Brawn GP Mercedes | Brawn Mercedes | Ross Brawn
 - BMW Sauber — BMW | BMW Sauber F1 Team
 - Maserati — Officine Alfieri Maserati
 
@@ -56,14 +56,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Super Aguri — Super Aguri F1 | Super Aguri Honda
 - Spyker — Spyker F1 | Spyker MF1 | Etihad Aldar Spyker | Spyker Ferrari
 - BAR — British American Racing | Lucky Strike BAR | BAR Supertec | BAR Honda
-- Prost — Prost Grand Prix | Prost GP | Prost Mugen-Honda | Prost Peugeot | Prost Acer
+- Prost — Prost Grand Prix | Prost GP | Prost Mugen-Honda | Prost Peugeot | Prost Acer | Alain Prost
 - Arrows — Footwork | Footwork Arrows | Arrows Grand Prix | Danka Arrows | Orange Arrows | Arrows Ford | Arrows BMW | Arrows Megatron | Arrows Porsche | Arrows Mugen | Arrows Hart | Arrows Yamaha | Arrows Supertec | Arrows Asiatech
 - March — March Engineering | STP March | March Ford | March Cosworth | March Judd | March Ilmor | March Alfa Romeo
 - BRM — British Racing Motors | Owen Racing Organisation | Yardley BRM | Marlboro BRM
 - Cooper — Cooper Car Company | Cooper Climax | Cooper Bristol | Cooper Maserati | Cooper BRM
 - Vanwall — Vandervell
 - Ligier — Equipe Ligier | Talbot Ligier | Gitanes Ligier | Ligier Matra | Ligier Ford | Ligier Renault | Ligier Megatron | Ligier Judd | Ligier Lamborghini | Ligier Mugen-Honda
-- Stewart — Stewart Grand Prix | Stewart GP | Stewart Ford
+- Stewart — Stewart Grand Prix | Stewart GP | Stewart Ford | Jackie Stewart | Sir Jackie Stewart
 - Jaguar — Jaguar Racing | Jaguar Cosworth
 - Toleman — Toleman Hart
 - Hesketh — Hesketh Racing
@@ -76,8 +76,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Shadow — Shadow Racing Cars | UOP Shadow
 - Wolf — Walter Wolf Racing | Wolf Racing
 - Penske — Penske Racing | Team Penske
-- Fittipaldi — Copersucar | Copersucar Fittipaldi | Fittipaldi Automotive
-- Surtees — Team Surtees
+- Fittipaldi — Copersucar | Copersucar Fittipaldi | Fittipaldi Automotive | Emerson Fittipaldi | Wilson Fittipaldi
+- Surtees — Team Surtees | John Surtees
 
 ### Tier 4: obscure (37)
 
@@ -98,7 +98,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lambo — Modena Team | Lamborghini | Modena Lambo | Lambo Modena
 - Venturi — Venturi Larrousse
 - Ensign — Team Ensign
-- Eagle — Anglo American Racers | All American Racers | AAR | Eagle Weslake | Eagle Climax
+- Eagle — Anglo American Racers | All American Racers | AAR | Eagle Weslake | Eagle Climax | Dan Gurney
 - Theodore — Theodore Racing
 - Spirit — Spirit Racing
 - RAM — RAM Racing
@@ -116,7 +116,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - BRP — British Racing Partnership
 - Ferguson — Ferguson Research | Ferguson Research Ltd
 - De Tomaso
-- Hill — Embassy Hill | Embassy Racing | Graham Hill Racing
+- Hill — Embassy Hill | Embassy Racing | Graham Hill Racing | Graham Hill
 - Maki
 
 ### Tier 5: expert (97)
@@ -154,7 +154,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Connew
 - Token
 - Trojan
-- Amon — Chris Amon Racing
+- Amon — Chris Amon Racing | Chris Amon
 - Lyncar
 - Kojima
 - Boro
@@ -224,7 +224,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Life — Life Racing Engines
 - Andrea Moda — Andrea Moda Formula
 
-## Refused on purpose (14)
+## Refused on purpose (15)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -241,4 +241,5 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Chaparral — "An American racing legend, but it never raced in Formula One."
 - Volkswagen | Bentley | Nissan | Hyundai | Koenigsegg | Chevrolet — "A carmaker that has never raced a Formula One car of its own."
 - FIA | FOM | Formula One Management | Liberty Media | FOCA — "The sport's rulers, not a team."
-- Schumacher | Michael Schumacher | Senna | Ayrton Senna | Hamilton | Lewis Hamilton | Verstappen | Max Verstappen | Lauda | Vettel | Alonso | Hunt | Mansell | Fangio | Moss | Raikkonen | Button | Rosberg | Piquet | Hakkinen | Norris | Leclerc | Piastri | Russell | Antonelli | Clark | Villeneuve | Coulthard | Barrichello | Massa | Webber | Ricciardo | Perez | Sainz | Bottas | Mario Andretti — "A driver, not a team."
+- Schumacher | Michael Schumacher | Senna | Ayrton Senna | Hamilton | Lewis Hamilton | Verstappen | Max Verstappen | Lauda | Vettel | Alonso | Hunt | Mansell | Fangio | Moss | Raikkonen | Button | Rosberg | Piquet | Hakkinen | Norris | Leclerc | Piastri | Russell | Antonelli | Clark | Villeneuve | Coulthard | Barrichello | Massa | Webber | Ricciardo | Perez | Sainz | Bottas | Mario Andretti | Oscar Piastri | Daniel Ricciardo | Mark Webber | Alan Jones | Jack Doohan | Liam Lawson | Denny Hulme | Fernando Alonso | Sebastian Vettel | Kimi Raikkonen | Lando Norris | Charles Leclerc | George Russell | Kimi Antonelli | Andrea Kimi Antonelli | Isack Hadjar | Gabriel Bortoleto | Oliver Bearman | Ollie Bearman | Valtteri Bottas | Sergio Perez | Checo Perez | Yuki Tsunoda | Pierre Gasly | Esteban Ocon | Nico Hulkenberg | Carlos Sainz | Alex Albon | Alexander Albon | Lance Stroll | Franco Colapinto | Arvid Lindblad | Nico Rosberg | Keke Rosberg | Jenson Button | Damon Hill | Nigel Mansell | James Hunt | Niki Lauda | Jim Clark | Juan Manuel Fangio | Stirling Moss | Mika Hakkinen | Nelson Piquet | Jacques Villeneuve | Gilles Villeneuve | David Coulthard | Rubens Barrichello | Felipe Massa | Jody Scheckter | Alberto Ascari | Peter Brock — "A driver, not a team."
+- Triple Eight | Triple Eight Race Engineering | Red Bull Ampol Racing | Dick Johnson Racing | DJR | Shell V-Power Racing | Walkinshaw Andretti United | Erebus Motorsport | Erebus | Tickford Racing | Tickford | Brad Jones Racing | Holden Racing Team | Grove Racing | Kelly Racing | Team 18 | Supercars — "That's Supercars, not Formula One. Bathurst is a long way from Monza."

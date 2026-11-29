@@ -2051,6 +2051,34 @@
    "lore": "Suppressed the Jesuits in 1773. They were restored in 1814."
   },
   {
+   "answer": "Pope Shenouda III",
+   "aliases": [
+    "Shenouda III",
+    "Shenouda",
+    "Pope Shenouda"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Pope of Alexandria from 1971 to 2012, head of the Coptic Church rather than bishop of Rome, but a pope all the same."
+    }
+   ]
+  },
+  {
+   "answer": "Tawadros II",
+   "aliases": [
+    "Pope Tawadros II",
+    "Tawadros",
+    "Pope Tawadros"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Pope of Alexandria since 2012, head of the Coptic Church rather than bishop of Rome, but a pope all the same."
+    }
+   ]
+  },
+  {
    "answer": "Evaristus",
    "aliases": [
     "Evaristus I",
@@ -2575,6 +2603,20 @@
    "tier": 5
   },
   {
+   "answer": "Kyrillos VI",
+   "aliases": [
+    "Pope Kyrillos VI",
+    "Cyril VI",
+    "Pope Cyril VI"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "Pope of Alexandria from 1959 to 1971, head of the Coptic Church rather than bishop of Rome, but a pope all the same."
+    }
+   ]
+  },
+  {
    "answer": "Hormisdas",
    "aliases": [
     "Hormisdas I",
@@ -2788,8 +2830,6 @@
     "Pope Damasus III",
     "Anastasius V",
     "Pope Anastasius V",
-    "Innocent XIV",
-    "Pope Innocent XIV",
     "Boniface X",
     "Pope Boniface X",
     "Celestine VI",
@@ -3047,7 +3087,12 @@
     "Newman",
     "Reginald Pole",
     "Cardinal Pole",
-    "Cardinal Manning"
+    "Cardinal Manning",
+    "George Pell",
+    "Cardinal Pell",
+    "Cardinal George Pell",
+    "Cardinal Moran",
+    "Cardinal Gilroy"
    ],
    "reason": "A cardinal, but never pope."
   },
@@ -3057,19 +3102,6 @@
     "Luther"
    ],
    "reason": "The great rebel against Rome, never its bishop."
-  },
-  {
-   "answer": "Pope Shenouda III",
-   "aliases": [
-    "Shenouda III",
-    "Shenouda",
-    "Pope Shenouda",
-    "Tawadros II",
-    "Pope Tawadros II",
-    "Tawadros",
-    "Pope Tawadros"
-   ],
-   "reason": "A pope of the Coptic Church of Alexandria. The deep wants a bishop of Rome."
   },
   {
    "answer": "Jesus",
@@ -3109,6 +3141,42 @@
     "Saint Marinus"
    ],
    "reason": "No pope of that name was made a saint."
+  },
+  {
+   "answer": "Pope",
+   "aliases": [
+    "Holy Father",
+    "Supreme Pontiff",
+    "Bishop of Rome",
+    "Vicar of Christ",
+    "Pontifex",
+    "Pontifex Maximus",
+    "Il Papa",
+    "His Holiness"
+   ],
+   "reason": "Which one? There have been 267 so far. Name him."
+  },
+  {
+   "answer": "Mary MacKillop",
+   "aliases": [
+    "Saint Mary MacKillop",
+    "St Mary MacKillop",
+    "Mary of the Cross",
+    "Saint Mary of the Cross",
+    "St Mary of the Cross",
+    "Mary MacKillop of the Cross"
+   ],
+   "reason": "Australia's first saint, canonised in 2010, but never a pope."
+  },
+  {
+   "answer": "Innocent XIV",
+   "aliases": [
+    "Pope Innocent XIV",
+    "Cardinal Benitez",
+    "Vincent Benitez",
+    "Cardinal Vincent Benitez"
+   ],
+   "reason": "The fictional pope at the end of Conclave, the 2024 film. No real pope has taken that number yet."
   }
  ],
  "decoys": [

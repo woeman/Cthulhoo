@@ -6,7 +6,7 @@ Rules: Any god, hero or creature from the myths and folklore of Ireland, Scotlan
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (459 answers)
+## Accepted now (481 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -14,7 +14,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Cú Chulainn — Cuchulain | Cuchullain | Cuhullin | Setanta | Cuchullin | Hound of Ulster | Cuchulan | Hound of Culann | Culann's Hound
 - Fionn mac Cumhaill — Finn McCool | Finn MacCool | Fionn mac Cumhail | Finn mac Cumhaill | Fionn | Finn | Fingal | Demne | Fin McCoul | Finn McCumhail | Fionn MacCool | Finn McCoul
-- Leprechaun — Leipreachán | Lepracaun | Leprachaun | Lepreachaun | Luchorpán | Lurikeen
+- Leprechaun — Leipreachán | Lepracaun | Leprachaun | Lepreachaun | Luchorpán | Lurikeen | Lepricorn | Leprecorn
 - Banshee — Bean sí | Bean sídhe | Banshie | Bean sìth
 - Selkie — Silkie | Selchie | Selky | Roane | Roan | Seal folk | Seklie | Selkie folk | Seal woman | Seal wife | Seal people | Selkie wife
 - Kelpie — Water horse
@@ -22,15 +22,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Myrddin — Merlin | Myrddin Wyllt | Merlin Ambrosius | Myrddin Emrys | Emrys | Ambrosius | Merlinus
 - Arthur — King Arthur | Arthur Pendragon
 
-### Tier 2: common (22)
+### Tier 2: common (24)
 
 - Dagda — Daghda | Eochaid Ollathair | Ruad Rofhessa
 - Morrígan — Morrigu | Morrighan | Morigan | Morrgan
 - Lugh — Lug | Lugh Lámhfhada | Lugh of the Long Arm | Lugus | Lugh Lamhfada | Samildánach | Lugh Samildánach | Ildánach
-- Brigid — Brigit | Brighid | Bríd | Brig | Bride | Bridget
+- Brigid — Brigit | Brighid | Bríd | Brig | Bride | Bridget | Saint Brigid | St Brigid | St Bridget | Saint Bridget | St Bride | Saint Bride | Mary of the Gael
 - Danu — Anu | Ana | Danand | Danann
 - Oisín — Ossian | Osheen
-- Medb — Maeve | Queen Maeve | Medb of Connacht | Meadhbh | Méabh | Maev | Queen Mab
+- Medb — Maeve | Queen Maeve | Medb of Connacht | Meadhbh | Méabh | Maev | Queen Mab | Mab
 - Balor — Balor of the Evil Eye | Balar | Balor of the Baleful Eye | Balor of the Piercing Eye
 - Manannán mac Lir — Manannan | Mananan | Mac Lir
 - Cernunnos — Kernunnos | Horned God
@@ -46,8 +46,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Children of Lir — Children of Ler | Clann Lir | Swans of Lir
 - Mermaid — Merman | Mermen | Merfolk
 - Unicorn
+- Saint Patrick — St Patrick | Patrick
+- Lancelot — Sir Lancelot | Lancelot du Lac | Launcelot | Lancelot of the Lake
 
-### Tier 3: known to fans (67)
+### Tier 3: known to fans (69)
 
 - Aengus — Angus | Óengus | Aonghus | Angus Óg | Aengus Óg | Mac Óc | Mac ind Óg | Aengus Mac Óg
 - Ogma — Ogmios | Oghma
@@ -116,8 +118,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Uthr Pendragon — Uther Pendragon | Uther | Uthr Bendragon | Pendragon
 - Morgan le Fay — Morgana | Morgen | Morgan | Morgaine | Morgan la Fée | Morgan le Fey | Fata Morgana
 - Fianna — Fenians | Fenian | Fianna Éireann
+- Galahad — Sir Galahad
+- Nimue — Viviane | Vivien | Vivienne | Niniane
 
-### Tier 4: obscure (114)
+### Tier 4: obscure (123)
 
 - Miach
 - Airmed
@@ -182,7 +186,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Finfolk — Finman | Finwife
 - Big Grey Man — Am Fear Liath Mòr | Fear Liath | Grey Man of Ben Macdhui
 - Glaistig — Green Lady
-- Cù-sìth — Cù sídhe | Cú sí
+- Cù-sìth — Cù sídhe | Cú sí | Fairy hound | Fairy dog
 - Queen of Elfland — Elf Queen | Queen of the Fairies | Fairy Queen | Queen of Elphame | Queen of Elfhame
 - Seelie Court — Seelie
 - Unseelie Court — Unseelie
@@ -217,7 +221,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Coventina
 - Andraste — Andrasta
 - Cormoran — Cormelian
-- Gogmagog — Goemagot | Gog and Magog | Magog
+- Gogmagog — Goemagot | Gog and Magog | Magog | Gog
 - Jack the Giant Killer — Jack the Giant Slayer
 - Knockers — Knocker | Tommyknockers
 - Spriggans — Spriggan
@@ -228,13 +232,22 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Igraine — Ygraine | Igerna | Ygerna | Ygerne | Igrayne | Eigr
 - Red Branch — Red Branch Knights | Knights of the Red Branch | Craobh Rua
 - Máel Dúin — Maeldune
-- Sons of Tuireann — Children of Tuireann | Clann Tuireann | Brian mac Tuireann | Iuchar | Iucharba
+- Sons of Tuireann — Children of Tuireann | Clann Tuireann | Brian mac Tuireann | Iuchar | Iucharba | Brian
 - Ollphéist — Oilliphéist | Olliphéist | Ollphiast
 - Gancanagh — Gean-cánach | Ganconer | Love-talker
 - Bogle — Bogill | Boggle | Bogles
 - Sawney Bean — Alexander Bean | Sawney Beane
+- Saint Brendan — St Brendan | Brendan the Navigator | Brendan | Saint Brendan the Navigator
+- Elaine of Astolat — Elaine | Lady of Shalott | Fair Maid of Astolat
+- Fisher King — Pelles | King Pelles | Wounded King
+- Pellinore — King Pellinore | Sir Pellinore
+- Bors — Sir Bors | Bors de Ganis
+- Gareth — Sir Gareth | Beaumains
+- Ector — Sir Ector
+- Morgause — Morgawse | Morcades
+- Green Knight — Bertilak | Bertilak de Hautdesert | Sir Bertilak
 
-### Tier 5: expert (244)
+### Tier 5: expert (253)
 
 - Credne — Creidhne
 - Luchta — Luchtaine
@@ -336,7 +349,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ceffyl Dŵr
 - Coblynau
 - Bwbach
-- Ellyllon
+- Ellyllon — Ellyll
 - Nantosuelta
 - Rosmerta
 - Belisama
@@ -480,6 +493,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Antenociticus
 - Veteres — Vitiris | Hvitiris
 - Genii Cucullati — Hooded spirits
+- Goleuddydd
+- Líadan — Líadain
+- Spunkie — Spunkies
+- Urien — Urien Rheged | Urien of Rheged | King Urien
+- Questing Beast — Beast Glatisant | Glatisant
+- Lionel — Sir Lionel
+- Lamorak — Sir Lamorak | Lamorak de Galis
+- Gaheris — Sir Gaheris
+- Agravaine — Sir Agravaine
 
 ### Tier 6: rare jackpots (3)
 
@@ -487,20 +509,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cirein-cròin
 - Rhitta Gawr — Rhita Gawr | Rhitta | Ritho
 
-## Refused on purpose (25)
+## Refused on purpose (20)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Saint Patrick | St Patrick | Patrick — "A real saint, though one legend has him swapping tales with Oisín."
-- Saint Columba | St Columba | Saint David | St David | Dewi Sant | Saint Andrew | St Andrew | Saint Brendan | St Brendan | Brendan the Navigator | Saint Piran | St Piran | Saint Dwynwen | St Dwynwen | Saint Kevin | St Kevin | Saint George | St George | Saint Mungo | St Mungo — "A saint, not a figure of the old myths."
-- Saint Brigid | St Brigid | St Bridget | Saint Bridget | St Bride | Saint Bride | Mary of the Gael — "The saint, not the goddess, though both are remembered on 1 February."
+- Saint Columba | St Columba | Saint David | St David | Dewi Sant | Saint Andrew | St Andrew | Saint Piran | St Piran | Saint Dwynwen | St Dwynwen | Saint Kevin | St Kevin | Saint George | St George | Saint Mungo | St Mungo — "A saint, not a figure of the old myths."
 - Boudica | Boudicca | Boadicea — "A real queen of the Iceni, not a figure of myth."
 - Brian Boru | William Wallace | Robert the Bruce | Macbeth | Owain Glyndŵr | Owen Glendower | Rob Roy | Caratacus | Calgacus | Grace O'Malley | Granuaile | Bonnie Prince Charlie | Llywelyn the Great | Llywelyn ap Gruffudd | Vercingetorix | Ambiorix | Cartimandua | Cassivellaunus | Llywelyn | Kenneth MacAlpin — "A real figure of history, not of myth."
 - Herne the Hunter | Herne — "English folklore, from Windsor Great Park, not Celtic myth."
 - Green Man | Jack in the Green — "A carved face in medieval churches. The link to Celtic gods is a modern idea."
 - Robin Hood | Robin Goodfellow | Maid Marian | Black Shuck | Black Annis | Lambton Worm | Boggart | Hobgoblin | Hob | Jenny Greenteeth | Peg Powler | Barghest | Wayland Smith | Tom Thumb — "English legend, not Celtic myth."
 - Oberon | Titania — "From Shakespeare's fairyland, not Celtic myth."
-- Lancelot | Sir Lancelot | Lancelot du Lac | Galahad | Sir Galahad | Nimue | Viviane | Vivien | Elaine | Elaine of Astolat | Lady of Shalott | Fisher King | Pellinore | King Pellinore | Questing Beast | Bors | Lionel | Lamorak | Gaheris | Agravaine | Gareth | Ector | Sir Ector | Sir Bors | Sir Lionel | Sir Lamorak | Sir Gaheris | Sir Agravaine | Sir Gareth — "Arthur's tales are Welsh at root, but this one was added later, by French writers or by Malory."
 - Merida — "Disney's Scottish princess, from Brave."
 - Druid | Druids | Druidess — "Real priests of the old Celts. Name one from the tales."
 - Giant — "Too general. The tales are full of them; name one."
@@ -510,8 +529,6 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Tír na nÓg | Avalon | Annwn | Annwfn | Hy-Brasil | Emain Macha | Tara | Giant's Causeway | Fingal's Cave | Otherworld | Mag Mell | Ys | City of Ys | Lyonesse | Cantre'r Gwaelod | Brigadoon | Newgrange — "A place, not a figure."
 - Lia Fáil | Stone of Destiny | Stone of Scone | Gáe Bulg | Gae Bolga | Spear of Lugh | Sword of Nuada | Claíomh Solais | Fragarach | Cauldron of the Dagda | Dagda's cauldron | Excalibur | Caledfwlch | Holy Grail | Blarney Stone | Fairy Flag — "An object, not a figure."
 - Wild Haggis | Haggis — "A joke told to tourists. The haggis is a pudding."
-- Morgause | Morgawse | Morcades — "Arthur's sister as the French and English romances tell it; the Welsh tales don't know her by that name."
-- Green Knight | Bertilak | Bertilak de Hautdesert | Sir Bertilak — "From an English poem of the 1300s, though his beheading game first turns up in an Irish tale."
 - Asterix | Obelix | Getafix | Panoramix | Vitalstatistix | Dogmatix | Idefix — "A Gaul from the comics, not the old tales."
 - Mabinogion | Mabinogi | Four Branches | Táin Bó Cúailnge | Cattle Raid of Cooley | Book of Invasions | Lebor Gabála Érenn | Ulster Cycle | Fenian Cycle — "A book of tales, not a figure. Name someone in it."
 - Dracula | Count Dracula — "Bram Stoker's count lived in Transylvania, though Stoker himself was a Dubliner."

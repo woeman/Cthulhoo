@@ -6,22 +6,23 @@ Rules: Overall winners of the men's Tour since 1903, and of the women's Tour in 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (86 answers)
+## Accepted now (88 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
-### Tier 1: what most people say (10)
+### Tier 1: what most people say (11)
 
 - Eddy Merckx — The Cannibal | Eddie Merckx | Merx | Merckx
 - Bernard Hinault — The Badger | Le Blaireau | Hinault
 - Miguel Induráin — Big Mig | Miguelón | Indurain
 - Chris Froome — Froomey | Froomedog | Christopher Froome | Froome
-- Bradley Wiggins — Wiggo | Sir Bradley Wiggins | Brad Wiggins | Wiggins
+- Bradley Wiggins — Wiggo | Sir Bradley Wiggins | Brad Wiggins | Wiggins | Sir Bradley | Sir Brad | Sir Wiggo
 - Geraint Thomas — G | Thomas
 - Tadej Pogačar — Pogi | Pogachar | Pogačar
 - Jonas Vingegaard — Vingegard | Jonas Vingegård | Vingegaard
 - Greg LeMond — Le Mond
 - Alberto Contador — El Pistolero | Pistolero | Contador
+- Lance Armstrong — Armstrong
 
 ### Tier 2: common (20)
 
@@ -66,7 +67,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Marianne Martin — Martin
 - Leontien van Moorsel — Leontien Zijlaard-van Moorsel | Moorsel | van Moorsel
 
-### Tier 4: obscure (27)
+### Tier 4: obscure (28)
 
 - Roger Pingeon — Pingeon
 - Lucien Aimar — Aimar
@@ -95,6 +96,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Edita Pučinskaitė — Pučinskaitė
 - Catherine Marsal — Marsal
 - Valentina Polkhanova — Polkhanova
+- Floyd Landis — Landis
 
 ### Tier 5: expert (11)
 
@@ -114,13 +116,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Millie Robinson
 
-## Refused on purpose (30)
+## Refused on purpose (45)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Eddy | Bernard | Miguel | Chris | Bradley | Geraint | Tadej | Jonas | Greg | Alberto | Jacques | Marco | Cadel | Vincenzo | Egan | Laurent | Jan | Fausto | Gino | Stephen | Bjarne | Andy | Pedro | Joop | Louison | Demi | Annemiek | Pauline | Kasia | Jeannie | Federico | Charly | Lucien | Luis | Felice | Carlos | Oscar | Hugo | Ferdi | Maurice | Nicole | Emma | Marianne | Leontien | Roger | Henri | Philippe | Firmin | Ottavio | Nicolas | Antonin | Romain | Sylvère | Georges | Octave | Maria | Joane | Fabiana | Edita | Millie — "First names won't do here. The deep wants a surname."
-- Lance Armstrong | Armstrong | Lance — "Stripped of all seven of his wins, from 1999 to 2005."
-- Floyd Landis | Landis | Floyd — "Stripped of his 2006 win after a failed drug test."
+- Eddy | Bernard | Miguel | Chris | Bradley | Geraint | Tadej | Jonas | Greg | Alberto | Jacques | Marco | Cadel | Vincenzo | Egan | Laurent | Jan | Fausto | Gino | Stephen | Bjarne | Andy | Pedro | Joop | Louison | Demi | Annemiek | Pauline | Kasia | Jeannie | Federico | Charly | Lucien | Luis | Felice | Carlos | Oscar | Hugo | Ferdi | Maurice | Nicole | Emma | Marianne | Leontien | Roger | Henri | Philippe | Firmin | Ottavio | Nicolas | Antonin | Romain | Sylvère | Georges | Octave | Maria | Joane | Fabiana | Edita | Millie | Lance | Floyd — "First names won't do here. The deep wants a surname."
 - Raymond Poulidor | Poulidor | Poupou — "Eight times on the podium, never once the winner."
 - Mark Cavendish | Cavendish | Cav — "A record 35 stage wins, but never the overall title."
 - Peter Sagan | Sagan — "Seven green jerseys, but never the yellow one at the end."
@@ -148,3 +148,20 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Lizzie Deignan | Deignan | Lizzie Armitstead | Armitstead | Anna van der Breggen | Van der Breggen | Chloe Hosking | Hosking — "She won La Course, a race held at the Tour, not the Tour itself."
 - Brian Robinson — "A British pioneer who won stages, but never the overall title."
 - Robinson — "Brian Robinson won stages but never the Tour. Give a first name too."
+- Robbie McEwen | McEwen — "Three green jerseys and twelve stage wins, but never the yellow jersey in Paris."
+- Stuart O'Grady | O'Grady — "Wore the yellow jersey in 1998 and 2001, but never won the Tour."
+- Phil Anderson — "The first Australian, and the first rider from outside Europe, in the yellow jersey, in 1981. Never the winner."
+- Simon Gerrans — "Won a stage and wore yellow in 2013, but never won the Tour."
+- Michael Rogers — "Three world time-trial titles, but never the Tour."
+- Bradley McGee — "Won the 2003 prologue and wore yellow, but never won the Tour."
+- Baden Cooke — "Won the green jersey in 2003, but never the yellow one."
+- Ben O'Connor — "Fourth in 2021, but he hasn't won it."
+- Jai Hindley | Hindley — "Won the 2022 Giro d'Italia and wore yellow for a day in 2023, but never won the Tour."
+- Michael Matthews — "Won the green jersey in 2017, but never the yellow one."
+- Caleb Ewan — "A sprinter with five Tour stage wins, but never the overall title."
+- Grace Brown — "Olympic time-trial champion in 2024, but never the winner of the Tour de France Femmes."
+- Amanda Spratt — "Twice a medallist at the world championships, but never the Tour winner."
+- Kathy Watt — "Olympic road race champion in 1992, but never the Tour winner."
+- Julian Dean — "A great lead-out man for others, never the Tour winner himself."
+- Team Sky | Sky | Ineos | Ineos Grenadiers | US Postal | US Postal Service | Jumbo-Visma | Visma | Visma Lease a Bike | UAE Team Emirates | Astana | Banesto | Festina | Telekom | T-Mobile | Discovery Channel | Saxo Bank | Movistar | Jayco AlUla | Orica | GreenEDGE | Mitchelton-Scott | Lidl-Trek | Quick-Step | Soudal Quick-Step | EF Education — "A team, not a rider. Name who wore yellow into Paris."
+- Yellow jersey | Maillot jaune — "The prize, not a winner. Name who wore it into Paris."

@@ -31,7 +31,11 @@
     "Captain Cook",
     "Captain James Cook",
     "Capt Cook",
-    "Cpt Cook"
+    "Cpt Cook",
+    "Lieutenant Cook",
+    "Lieutenant James Cook",
+    "Lt Cook",
+    "Lt James Cook"
    ],
    "tier": 1
   },
@@ -108,7 +112,9 @@
     "Sir Edmund Hillary",
     "Ed Hillary",
     "Sir Ed Hillary",
-    "Sir Edmund Percival Hillary"
+    "Sir Edmund Percival Hillary",
+    "Sir Ed",
+    "Sir Edmund"
    ],
    "tier": 1,
    "lore": "First to the top of Everest with Tenzing Norgay in 1953. Five years later he drove a tractor to the South Pole."
@@ -289,7 +295,8 @@
     "Burke",
     "Burke and Wills",
     "Robert Burke",
-    "Bruke"
+    "Bruke",
+    "Burke Wills"
    ],
    "tier": 2
   },
@@ -631,7 +638,8 @@
   {
    "answer": "William John Wills",
    "aliases": [
-    "Wills"
+    "Wills",
+    "Wills and Burke"
    ],
    "tier": 3
   },
@@ -835,6 +843,38 @@
    "tier": 3
   },
   {
+   "answer": "Arthur Phillip",
+   "aliases": [
+    "Governor Phillip",
+    "Governor Arthur Phillip",
+    "Captain Arthur Phillip",
+    "Admiral Arthur Phillip"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A governor first, but he did go out and find the Hawkesbury River in 1789. The deep counts him."
+    }
+   ]
+  },
+  {
+   "answer": "Steve Irwin",
+   "aliases": [
+    "The Crocodile Hunter"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A wildlife man more than an explorer, but nobody went further into croc country. Crikey. The deep counts him."
+    }
+   ]
+  },
+  {
+   "answer": "Kupe",
+   "tier": 3,
+   "lore": "In Māori tradition he chased a giant octopus across the ocean and found Aotearoa, the land of the long white cloud."
+  },
+  {
    "answer": "Louis Antoine de Bougainville",
    "aliases": [
     "Bougainville"
@@ -844,7 +884,8 @@
   {
    "answer": "Jean-François de La Pérouse",
    "aliases": [
-    "La Pérouse"
+    "La Pérouse",
+    "Jean-François de Galaup"
    ],
    "tier": 4
   },
@@ -1177,7 +1218,8 @@
   {
    "answer": "Hamilton Hume",
    "aliases": [
-    "Hume"
+    "Hume",
+    "Hume and Hovell"
    ],
    "tier": 4
   },
@@ -1192,7 +1234,8 @@
   {
    "answer": "George Bass",
    "aliases": [
-    "Bass"
+    "Bass",
+    "Bass and Flinders"
    ],
    "tier": 4
   },
@@ -1222,7 +1265,10 @@
    "answer": "William Edward Parry",
    "aliases": [
     "Parry",
-    "William Parry"
+    "William Parry",
+    "Edward Parry",
+    "Sir Edward Parry",
+    "Sir William Edward Parry"
    ],
    "tier": 4
   },
@@ -1701,6 +1747,114 @@
    ],
    "tier": 4,
    "lore": "One of the 18 men who made it home from Magellan's voyage in 1522. His journal is the main record of it."
+  },
+  {
+   "answer": "John King",
+   "tier": 4,
+   "lore": "The only one of the four who reached the Gulf with Burke and Wills to survive, kept alive by the Yandruwandha people."
+  },
+  {
+   "answer": "Allan Cunningham",
+   "aliases": [
+    "Alan Cunningham"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Peter Warburton",
+   "aliases": [
+    "Peter Egerton Warburton",
+    "Warburton"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "William Gosse",
+   "aliases": [
+    "William Christie Gosse",
+    "Gosse"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "George Grey",
+   "aliases": [
+    "Sir George Grey",
+    "Grey"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Phillip Parker King",
+   "aliases": [
+    "Philip Parker King"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Phillip Law",
+   "aliases": [
+    "Phil Law"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "John Batman",
+   "aliases": [
+    "Batman"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Batman"
+     ],
+     "line": "Melbourne's founder sailed into Port Phillip in 1835. The deep assumes you meant him, not the one in the cape."
+    }
+   ]
+  },
+  {
+   "answer": "Lachlan Macquarie",
+   "aliases": [
+    "Governor Macquarie",
+    "Macquarie"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A governor who sent explorers out, though he crossed the Blue Mountains himself in 1815. The deep counts him."
+    }
+   ]
+  },
+  {
+   "answer": "Charles Heaphy",
+   "aliases": [
+    "Heaphy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Julius von Haast",
+   "aliases": [
+    "Julius Haast",
+    "Haast"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Voyager",
+   "aliases": [
+    "Voyager 1",
+    "Voyager 2",
+    "Voyager probes",
+    "Voyager probe"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A probe, not a person, but no explorer has gone further, out past the Sun's wind and still going. The deep counts it."
+    }
+   ]
   },
   {
    "answer": "Humphrey Gilbert",
@@ -2205,6 +2359,11 @@
   },
   {
    "answer": "Thomas Mitchell",
+   "aliases": [
+    "Major Mitchell",
+    "Major Thomas Mitchell",
+    "Sir Thomas Mitchell"
+   ],
    "tier": 5
   },
   {
@@ -2724,7 +2883,8 @@
    "answer": "Hubert Wilkins",
    "aliases": [
     "Sir Hubert Wilkins",
-    "George Hubert Wilkins"
+    "George Hubert Wilkins",
+    "Sir Hubert"
    ],
    "tier": 5
   },
@@ -2976,6 +3136,242 @@
    "tier": 5
   },
   {
+   "answer": "Jackey Jackey",
+   "aliases": [
+    "Galmarra",
+    "Galmahra"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Angus McMillan",
+   "aliases": [
+    "Angus MacMillan"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "John Lort Stokes",
+   "aliases": [
+    "Stokes"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Owen Stanley",
+   "aliases": [
+    "Captain Owen Stanley"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Francis Cadell",
+   "aliases": [
+    "Cadell"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "John Ainsworth Horrocks",
+   "aliases": [
+    "Horrocks"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Alfred Howitt",
+   "aliases": [
+    "Alfred William Howitt",
+    "Howitt"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Benjamin Herschel Babbage",
+   "aliases": [
+    "Herschel Babbage",
+    "Babbage"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Belgrave Ninnis",
+   "aliases": [
+    "Ninnis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Xavier Mertz",
+   "aliases": [
+    "Mertz"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "John King Davis",
+   "tier": 5
+  },
+  {
+   "answer": "Ernest Joyce",
+   "tier": 5
+  },
+  {
+   "answer": "Andy Thomas",
+   "aliases": [
+    "Andrew Thomas"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Paul Scully-Power",
+   "tier": 5
+  },
+  {
+   "answer": "Kay Cottee",
+   "tier": 5,
+   "lore": "In 1988 she became the first woman to sail alone and non-stop around the world, in 189 days."
+  },
+  {
+   "answer": "Dick Smith",
+   "tier": 5,
+   "lore": "In 1983 he finished the first solo helicopter flight around the world."
+  },
+  {
+   "answer": "Andrew McAuley",
+   "tier": 5
+  },
+  {
+   "answer": "Tim Jarvis",
+   "tier": 5
+  },
+  {
+   "answer": "Toi",
+   "aliases": [
+    "Toi-te-huatahi",
+    "Toi kai rākau"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hui Te Rangiora",
+   "aliases": [
+    "Ui-te-Rangiora"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Thomas Brunner",
+   "aliases": [
+    "Brunner"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "William Colenso",
+   "aliases": [
+    "Colenso"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Arthur Dudley Dobson",
+   "aliases": [
+    "Arthur Dobson"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Quintin McKinnon",
+   "aliases": [
+    "McKinnon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Donald Sutherland",
+   "tier": 5
+  },
+  {
+   "answer": "Ingólfr Arnarson",
+   "aliases": [
+    "Ingólfur Arnarson",
+    "Ingolf Arnarson"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Naddodd",
+   "aliases": [
+    "Naddoddr",
+    "Naddoður"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Flóki Vilgerðarson",
+   "aliases": [
+    "Hrafna-Flóki",
+    "Raven-Floki"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jorge de Meneses",
+   "tier": 5
+  },
+  {
+   "answer": "Juan de Fuca",
+   "aliases": [
+    "Ioannis Fokas"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Frank Kingdon-Ward",
+   "aliases": [
+    "Kingdon-Ward"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Curiosity",
+   "aliases": [
+    "Curiosity rover"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A rover, not a person, but it has been exploring Mars since 2012. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Perseverance",
+   "aliases": [
+    "Perseverance rover"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A rover, not a person, but it has been exploring Mars since 2021. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Opportunity",
+   "aliases": [
+    "Opportunity rover",
+    "Oppy"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A rover meant to last 90 days on Mars that kept going for fourteen years. The deep counts it."
+    }
+   ]
+  },
+  {
    "answer": "Jeanne Baret",
    "aliases": [
     "Jeanne Barret",
@@ -3110,16 +3506,8 @@
    "reason": "A passenger on a ten-minute hop to the edge of space, not an explorer."
   },
   {
-   "answer": "Steve Irwin",
-   "reason": "A zookeeper and wildlife presenter, rather than an explorer."
-  },
-  {
    "answer": "Benjamin Franklin",
    "reason": "A founding father, not an explorer. A Sir John of that name is another matter."
-  },
-  {
-   "answer": "Kupe",
-   "reason": "The great navigator of Māori tradition, remembered in legend rather than record."
   }
  ],
  "section": "World history",

@@ -6,21 +6,21 @@ Rules: Any acid by its chemical, everyday or old name, or its formula: mineral o
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (370 answers)
+## Accepted now (374 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (7)
 
 - Hydrochloric acid — HCl | Hydrogen chloride | Muriatic acid | Spirit of salt | Spirits of salt | Stomach acid | Gastric acid | Muratic acid | Hydrochloric | Muriatic | Muratic | Brick acid | Pool acid | Marine acid | Marine acid air | Acidum salis | Salt acid
-- Sulfuric acid — Sulphuric acid | H2SO4 | Oil of vitriol | Vitriol | Battery acid | Dihydrogen sulfate | Dihydrogen sulphate | Sulfuric | Sulphuric
+- Sulfuric acid — Sulphuric acid | H2SO4 | Oil of vitriol | Vitriol | Battery acid | Dihydrogen sulfate | Dihydrogen sulphate | Sulfuric | Sulphuric | Car battery acid
 - Nitric acid — HNO3 | Aqua fortis | Spirit of nitre | Spirit of niter | Nitric
 - Citric acid — Sour salt | E330 | Citric | Citrus acid | C6H8O7 | Citrate
 - Acetic acid — Ethanoic acid | CH3COOH | Glacial acetic acid | E260 | Acetic | Ethanoic | Glacial acetic | C2H4O2 | CH3CO2H | Spirit of vinegar
 - Lactic acid — Milk acid | E270 | Lactic | C3H6O3 | Lactate
 - Deoxyribonucleic acid — DNA | Desoxyribonucleic acid | Mitochondrial DNA | mtDNA | cDNA | Complementary DNA | Deoxyribonucleic | Desoxyribonucleic
 
-### Tier 2: common (18)
+### Tier 2: common (20)
 
 - Ascorbic acid — Vitamin C | Asorbic acid | L-ascorbic acid | E300 | Ascorbic | Asorbic | L-ascorbic | C6H8O6
 - Hydrofluoric acid — HF | Hydrogen fluoride | Hydrofluoric
@@ -40,8 +40,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hyaluronic acid — Hyaluronan | Hyaluronic
 - Ribonucleic acid — RNA | Messenger RNA | mRNA | Transfer RNA | tRNA | Ribosomal RNA | rRNA | Messenger ribonucleic acid | Ribonucleic | Messenger ribonucleic
 - Carbolic acid — Phenol | Hydroxybenzene | Carbolic | C6H5OH
+- Vinegar — Malt vinegar | Cider vinegar | Balsamic vinegar | White vinegar
+- Lemon juice
 
-### Tier 3: known to fans (41)
+### Tier 3: known to fans (42)
 
 - Hydrobromic acid — HBr | Hydrogen bromide | Hydrobromic
 - Hydroiodic acid — Hydriodic acid | HI | Hydrogen iodide | Hydroiodic | Hydriodic
@@ -84,6 +86,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lysine
 - Arginine
 - Taurine — Aminoethanesulfonic acid | 2-Aminoethanesulfonic acid | Aminoethanesulphonic acid | 2-Aminoethanesulphonic acid | Aminoethanesulfonic | 2-Aminoethanesulfonic | Aminoethanesulphonic | 2-Aminoethanesulphonic
+- Lime juice
 
 ### Tier 4: obscure (77)
 
@@ -165,7 +168,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - L-DOPA — Levodopa | DOPA
 - Hydroxybutyric acid — Hydroxybutyric
 
-### Tier 5: expert (224)
+### Tier 5: expert (225)
 
 - Chlorous acid — HClO2 | Chlorous
 - Bromic acid — Bromic | HBrO3
@@ -391,6 +394,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lactobionic acid — Lactobionic
 - Methylmalonic acid — Methylmalonic
 - Creatine
+- Sinapic acid — Sinapinic acid
 
 ### Tier 6: rare jackpots (3)
 
@@ -409,14 +413,12 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Strong acid | Weak acid | Superacid | Mineral acid | Inorganic acid | Organic acid | Carboxylic acid | Oxoacid | Oxyacid | Hydracid | Lewis acid | Brønsted acid | Arrhenius acid | Hydroxy acid | Alpha hydroxy acid | AHA | Beta hydroxy acid | BHA | Keto acid | Bile acid | Dicarboxylic acid | Peracid | Conjugate acid | Polyprotic acid | Diprotic acid — "A kind of acid, not a particular one. Name one."
 - Vitamin B — "A family of vitamins, and only some are acids. Give its number."
 - LSD | Lysergic acid diethylamide — "Called acid on the street, but the drug itself is not an acid."
-- Acid house | Acid jazz | Acid rock | Acid techno | Acid trance — "A style of dance music, not a chemical."
+- Acid house | Acid jazz | Acid rock | Acid techno | Acid trance | Acid house music — "A style of dance music, not a chemical."
 - Acid drop — "A sour boiled sweet, not a chemical."
 - Acid rain — "Rain turned acidic by pollution, not an acid itself."
 - Acid test — "The old test for gold, which used nitric acid. Name the acid itself."
 - Acid reflux | Heartburn — "Stomach acid rising into the gullet. Name the acid itself."
-- Vinegar | Malt vinegar | Cider vinegar | Balsamic vinegar | White vinegar — "Mostly water with some acetic acid in it. Name the acid itself."
-- Lemon juice | Lemon | Orange juice | Grapefruit juice — "Sour from citric acid, but a juice isn't an acid. Name the acid in it."
-- Lime | Lime juice — "Neither lime is an acid: the fruit is sour with citric acid, and the mineral is an alkali."
+- Lime — "Neither lime is an acid: the fruit is sour with citric acid, and the mineral is an alkali."
 - Coca-Cola | Coke | Cola | Pepsi — "Gets its bite from phosphoric acid, but a drink isn't an acid."
 - Sodium hydroxide | Caustic soda | Lye | NaOH | Potassium hydroxide | Caustic potash | KOH | Calcium hydroxide | Slaked lime | Quicklime | Ammonia | Bleach | Baking soda | Bicarbonate of soda | Sodium bicarbonate | Bicarb | Milk of magnesia | Alkali | Base — "An alkali, the opposite of an acid."
 - Sodium chloride | Salt | Table salt | NaCl | Monosodium glutamate | MSG | Epsom salt | Saltpetre | Saltpeter | Potassium nitrate — "A salt, not an acid."
@@ -435,3 +437,5 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Litmus | Litmus paper | Indicator — "A dye that shows an acid is there, not an acid itself."
 - Xenomorph blood | Alien blood — "Fiction: the acid blood of the creature in Alien."
 - Branched-chain amino acids | BCAA | BCAAs — "Three amino acids sold together, not one acid. Name one of them."
+- Orange juice | Grapefruit juice — "Sour with citric acid, but a breakfast drink rather than an acid. Name the acid in it."
+- Lemon — "A fruit, sour with citric acid but not an acid itself. Its juice would just about count."

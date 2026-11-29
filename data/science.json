@@ -8717,7 +8717,7 @@
       "rules": "Any acid by its chemical, everyday or old name, or its formula: mineral or organic, strong or weak, including amino, fatty and nucleic acids. Salts, bases and sour foods don't count.",
       "answers": [
         {"answer": "Hydrochloric acid", "aliases": ["HCl", "Hydrogen chloride", "Muriatic acid", "Spirit of salt", "Spirits of salt", "Stomach acid", "Gastric acid", "Muratic acid", "Hydrochloric", "Muriatic", "Muratic", "Brick acid", "Pool acid", "Marine acid", "Marine acid air", "Acidum salis", "Salt acid"], "tier": 1, "lore": "Your stomach makes it. The stomach lining is replaced every few days, partly so it isn't digested too."},
-        {"answer": "Sulfuric acid", "aliases": ["Sulphuric acid", "H2SO4", "Oil of vitriol", "Vitriol", "Battery acid", "Dihydrogen sulfate", "Dihydrogen sulphate", "Sulfuric", "Sulphuric"], "tier": 1, "lore": "Made in greater amounts than any other chemical. Its output was once a measure of a nation's industrial might."},
+        {"answer": "Sulfuric acid", "aliases": ["Sulphuric acid", "H2SO4", "Oil of vitriol", "Vitriol", "Battery acid", "Dihydrogen sulfate", "Dihydrogen sulphate", "Sulfuric", "Sulphuric", "Car battery acid"], "tier": 1, "lore": "Made in greater amounts than any other chemical. Its output was once a measure of a nation's industrial might."},
         {"answer": "Nitric acid", "aliases": ["HNO3", "Aqua fortis", "Spirit of nitre", "Spirit of niter", "Nitric"], "tier": 1, "lore": "Alchemists called it aqua fortis, strong water, and used it to part silver from gold."},
         {"answer": "Citric acid", "aliases": ["Sour salt", "E330", "Citric", "Citrus acid", "C6H8O7", "Citrate"], "tier": 1, "lore": "Most of the world's supply is made by a black mould, Aspergillus niger, fed on sugar."},
         {"answer": "Acetic acid", "aliases": ["Ethanoic acid", "CH3COOH", "Glacial acetic acid", "E260", "Acetic", "Ethanoic", "Glacial acetic", "C2H4O2", "CH3CO2H", "Spirit of vinegar"], "tier": 1, "lore": "Pure acetic acid freezes at about 17°C, so a chilly laboratory turns it to ice: hence glacial acetic acid."},
@@ -8741,6 +8741,8 @@
         {"answer": "Hyaluronic acid", "aliases": ["Hyaluronan", "Hyaluronic"], "tier": 2},
         {"answer": "Ribonucleic acid", "aliases": ["RNA", "Messenger RNA", "mRNA", "Transfer RNA", "tRNA", "Ribosomal RNA", "rRNA", "Messenger ribonucleic acid", "Ribonucleic", "Messenger ribonucleic"], "tier": 2},
         {"answer": "Carbolic acid", "aliases": ["Phenol", "Hydroxybenzene", "Carbolic", "C6H5OH"], "tier": 2, "lore": "Joseph Lister used it to keep surgical wounds free of germs from 1865, founding antiseptic surgery."},
+        {"answer": "Vinegar", "aliases": ["Malt vinegar", "Cider vinegar", "Balsamic vinegar", "White vinegar"], "tier": 2, "lenient": [{"line": "Chemically it's watery acetic acid, but every cook and every school volcano calls it an acid. The deep does too."}]},
+        {"answer": "Lemon juice", "tier": 2, "lenient": [{"line": "Mostly water and citric acid, but cooks call it an acid and so does the deep."}]},
         {"answer": "Hydrobromic acid", "aliases": ["HBr", "Hydrogen bromide", "Hydrobromic"], "tier": 3},
         {"answer": "Hydroiodic acid", "aliases": ["Hydriodic acid", "HI", "Hydrogen iodide", "Hydroiodic", "Hydriodic"], "tier": 3},
         {"answer": "Perchloric acid", "aliases": ["HClO4", "Perchloric"], "tier": 3},
@@ -8782,6 +8784,7 @@
         {"answer": "Lysine", "tier": 3, "lore": "In Jurassic Park the dinosaurs were engineered to need it in their food, so they would die if they escaped."},
         {"answer": "Arginine", "tier": 3},
         {"answer": "Taurine", "aliases": ["Aminoethanesulfonic acid", "2-Aminoethanesulfonic acid", "Aminoethanesulphonic acid", "2-Aminoethanesulphonic acid", "Aminoethanesulfonic", "2-Aminoethanesulfonic", "Aminoethanesulphonic", "2-Aminoethanesulphonic"], "tier": 3, "lore": "Named after the ox, Taurus, because it was first found in ox bile, in 1827."},
+        {"answer": "Lime juice", "tier": 3, "lenient": [{"line": "Citric acid in a squeeze, and the acid that cooks a ceviche. The deep counts it."}]},
         {"answer": "Chloric acid", "aliases": ["HClO3", "Chloric"], "tier": 4},
         {"answer": "Periodic acid", "aliases": ["Periodic", "HIO4", "H5IO6", "Orthoperiodic acid", "Metaperiodic acid"], "tier": 4, "lore": "Said per-iodic: an acid of iodine, with nothing to do with the periodic table."},
         {"answer": "Phosphorous acid", "aliases": ["Phosphonic acid", "H3PO3", "Phosphonic"], "tier": 4},
@@ -9083,6 +9086,7 @@
         {"answer": "Lactobionic acid", "aliases": ["Lactobionic"], "tier": 5},
         {"answer": "Methylmalonic acid", "aliases": ["Methylmalonic"], "tier": 5},
         {"answer": "Creatine", "tier": 5},
+        {"answer": "Sinapic acid", "aliases": ["Sinapinic acid"], "tier": 5},
         {"answer": "Xenic acid", "aliases": ["Xenic"], "tier": 6, "lore": "An acid of xenon, a noble gas long thought too aloof to react with anything at all."},
         {"answer": "Carborane acid", "aliases": ["Carborane superacid"], "tier": 6, "lore": "A million times stronger than pure sulfuric acid, yet so gentle it can be kept in a glass bottle."},
         {"answer": "Angelic acid", "tier": 6, "lore": "Named after the herb angelica, which legend says an archangel revealed as a cure for the plague."}
@@ -9095,14 +9099,12 @@
         {"answer": "Strong acid", "aliases": ["Weak acid", "Superacid", "Mineral acid", "Inorganic acid", "Organic acid", "Carboxylic acid", "Oxoacid", "Oxyacid", "Hydracid", "Lewis acid", "Brønsted acid", "Arrhenius acid", "Hydroxy acid", "Alpha hydroxy acid", "AHA", "Beta hydroxy acid", "BHA", "Keto acid", "Bile acid", "Dicarboxylic acid", "Peracid", "Conjugate acid", "Polyprotic acid", "Diprotic acid"], "reason": "A kind of acid, not a particular one. Name one."},
         {"answer": "Vitamin B", "reason": "A family of vitamins, and only some are acids. Give its number."},
         {"answer": "LSD", "aliases": ["Lysergic acid diethylamide"], "reason": "Called acid on the street, but the drug itself is not an acid."},
-        {"answer": "Acid house", "aliases": ["Acid jazz", "Acid rock", "Acid techno", "Acid trance"], "reason": "A style of dance music, not a chemical."},
+        {"answer": "Acid house", "aliases": ["Acid jazz", "Acid rock", "Acid techno", "Acid trance", "Acid house music"], "reason": "A style of dance music, not a chemical."},
         {"answer": "Acid drop", "reason": "A sour boiled sweet, not a chemical."},
         {"answer": "Acid rain", "reason": "Rain turned acidic by pollution, not an acid itself."},
         {"answer": "Acid test", "reason": "The old test for gold, which used nitric acid. Name the acid itself."},
         {"answer": "Acid reflux", "aliases": ["Heartburn"], "reason": "Stomach acid rising into the gullet. Name the acid itself."},
-        {"answer": "Vinegar", "aliases": ["Malt vinegar", "Cider vinegar", "Balsamic vinegar", "White vinegar"], "reason": "Mostly water with some acetic acid in it. Name the acid itself."},
-        {"answer": "Lemon juice", "aliases": ["Lemon", "Orange juice", "Grapefruit juice"], "reason": "Sour from citric acid, but a juice isn't an acid. Name the acid in it."},
-        {"answer": "Lime", "aliases": ["Lime juice"], "reason": "Neither lime is an acid: the fruit is sour with citric acid, and the mineral is an alkali."},
+        {"answer": "Lime", "reason": "Neither lime is an acid: the fruit is sour with citric acid, and the mineral is an alkali."},
         {"answer": "Coca-Cola", "aliases": ["Coke", "Cola", "Pepsi"], "reason": "Gets its bite from phosphoric acid, but a drink isn't an acid."},
         {"answer": "Sodium hydroxide", "aliases": ["Caustic soda", "Lye", "NaOH", "Potassium hydroxide", "Caustic potash", "KOH", "Calcium hydroxide", "Slaked lime", "Quicklime", "Ammonia", "Bleach", "Baking soda", "Bicarbonate of soda", "Sodium bicarbonate", "Bicarb", "Milk of magnesia", "Alkali", "Base"], "reason": "An alkali, the opposite of an acid."},
         {"answer": "Sodium chloride", "aliases": ["Salt", "Table salt", "NaCl", "Monosodium glutamate", "MSG", "Epsom salt", "Saltpetre", "Saltpeter", "Potassium nitrate"], "reason": "A salt, not an acid."},
@@ -9120,7 +9122,9 @@
         {"answer": "Thiamine", "aliases": ["Thiamin", "Vitamin B1", "Riboflavin", "Vitamin B2", "Vitamin B6", "Pyridoxine", "Vitamin B12", "Cobalamin", "Vitamin A", "Retinol", "Vitamin D", "Vitamin E", "Vitamin K", "Niacinamide", "Nicotinamide"], "reason": "A vitamin, but not an acid."},
         {"answer": "Litmus", "aliases": ["Litmus paper", "Indicator"], "reason": "A dye that shows an acid is there, not an acid itself."},
         {"answer": "Xenomorph blood", "aliases": ["Alien blood"], "reason": "Fiction: the acid blood of the creature in Alien."},
-        {"answer": "Branched-chain amino acids", "aliases": ["BCAA", "BCAAs"], "reason": "Three amino acids sold together, not one acid. Name one of them."}
+        {"answer": "Branched-chain amino acids", "aliases": ["BCAA", "BCAAs"], "reason": "Three amino acids sold together, not one acid. Name one of them."},
+        {"answer": "Orange juice", "aliases": ["Grapefruit juice"], "reason": "Sour with citric acid, but a breakfast drink rather than an acid. Name the acid in it."},
+        {"answer": "Lemon", "reason": "A fruit, sour with citric acid but not an acid itself. Its juice would just about count."}
       ]
     },
     {

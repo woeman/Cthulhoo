@@ -45,7 +45,8 @@
    "aliases": [
     "Selvedge denim",
     "Selvage denim",
-    "Raw denim"
+    "Raw denim",
+    "Stretch denim"
    ],
    "tier": 1,
    "lore": "Named, it is generally thought, after serge de Nîmes, a twill from the French town of Nîmes."
@@ -127,7 +128,8 @@
   {
    "answer": "Felt",
    "aliases": [
-    "Wool felt"
+    "Wool felt",
+    "Felted wool"
    ],
    "tier": 2
   },
@@ -544,7 +546,18 @@
   },
   {
    "answer": "Oilskin",
-   "tier": 3
+   "aliases": [
+    "Driza-Bone"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Driza-Bone"
+     ],
+     "line": "A brand of stockman's coat, not a cloth, but it's oilskin through and through. The deep counts it."
+    }
+   ]
   },
   {
    "answer": "Oilcloth",
@@ -560,6 +573,9 @@
   },
   {
    "answer": "Cloth of gold",
+   "aliases": [
+    "Gold cloth"
+   ],
    "tier": 4
   },
   {
@@ -678,9 +694,20 @@
    "aliases": [
     "Brushed cotton",
     "Winceyette",
-    "Wincey"
+    "Wincey",
+    "Flanno",
+    "Flannie"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Flanno",
+      "Flannie"
+     ],
+     "line": "That's the shirt, not the cloth, but every flanno ever sewn is flannelette. The deep counts it."
+    }
+   ]
   },
   {
    "answer": "Moleskin",
@@ -823,7 +850,8 @@
     "Tapa cloth",
     "Kapa",
     "Ngatu",
-    "Masi"
+    "Masi",
+    "Siapo"
    ],
    "tier": 4
   },
@@ -931,6 +959,19 @@
    "answer": "Waxed cotton",
    "aliases": [
     "Waxed canvas"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cordura",
+   "tier": 4
+  },
+  {
+   "answer": "Possum merino",
+   "aliases": [
+    "Possum wool",
+    "Merino possum",
+    "Possumdown"
    ],
    "tier": 4
   },
@@ -1203,7 +1244,8 @@
   {
    "answer": "Devoré",
    "aliases": [
-    "Burnout velvet"
+    "Burnout velvet",
+    "Burnout"
    ],
    "tier": 5
   },
@@ -1261,6 +1303,12 @@
   },
   {
    "answer": "Nettle cloth",
+   "aliases": [
+    "Nettle",
+    "Nettle fibre",
+    "Nettle fiber",
+    "Nettle fabric"
+   ],
    "tier": 5
   },
   {
@@ -1334,6 +1382,9 @@
   },
   {
    "answer": "Cupro",
+   "aliases": [
+    "Bemberg"
+   ],
    "tier": 5
   },
   {
@@ -1346,6 +1397,9 @@
   },
   {
    "answer": "Polypropylene",
+   "aliases": [
+    "Olefin"
+   ],
    "tier": 5
   },
   {
@@ -1524,6 +1578,44 @@
    ]
   },
   {
+   "answer": "Sendal",
+   "aliases": [
+    "Cendal"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Beaver cloth",
+   "tier": 5
+  },
+  {
+   "answer": "Petersham",
+   "aliases": [
+    "Petersham ribbon",
+    "Petersham cloth"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Crépon",
+   "tier": 5
+  },
+  {
+   "answer": "Batting",
+   "aliases": [
+    "Wadding",
+    "Quilt batting",
+    "Cotton batting",
+    "Quilt wadding"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "Quilt stuffing more than cloth, but it comes off a roll like one. The deep counts it."
+    }
+   ]
+  },
+  {
    "answer": "Sea silk",
    "aliases": [
     "Byssus",
@@ -1564,7 +1656,8 @@
     "Mink",
     "Sable",
     "Ermine",
-    "Rabbit fur"
+    "Rabbit fur",
+    "Possum fur"
    ],
    "reason": "A pelt, not a fabric. The faux kind counts."
   },
