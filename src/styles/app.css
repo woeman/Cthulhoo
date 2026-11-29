@@ -2359,8 +2359,26 @@ a.btn {
 
   /* After the day's dive: the log and the practice dive sit side by side. */
   .title-screen .title-actions {
-    grid-template-columns: auto auto;
-    justify-content: center;
+    grid-template-columns: 1fr 1fr;
+    width: min(100%, 46rem);
+  }
+
+  .title-screen .title-actions > .btn.primary {
+    justify-self: end;
+  }
+
+  .title-screen .title-actions > .btn:not(.primary) {
+    justify-self: start;
+  }
+
+  .title-screen .title-actions > .btn:only-of-type {
+    justify-self: center;
+  }
+
+  /* the four ways down, two by two */
+  .title-screen .title-modes {
+    width: 100%;
+    grid-template-columns: 1fr 1fr;
   }
 
   .title-screen .title-actions > * {
