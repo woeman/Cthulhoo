@@ -1,0 +1,56 @@
+id: ethics-punishments
+text: Name a penalty or punishment a court or school might give.
+flavor: Every wrong is punished in the end. Some punishments just take a few thousand years to arrive.
+rules: Any sentence, penalty or consequence that courts, schools, workplaces or sports bodies commonly hand out, now or in the past.
+section: Justice
+---
+1 Prison | Jail | Gaol | Imprisonment | Jail time | Prison sentence | Custodial sentence | Locked up | Sentence
+1 Fine | Fines | Monetary fine | Penalty | Infringement notice | Ticket | Speeding fine | Parking fine
+1 Detention | After-school detention | Lunchtime detention | Lunch detention | Recess detention
+1 Suspension | Suspended | Being suspended | School suspension | Suspension from school
+1 Expulsion | Expelled | Being expelled | Exclusion | Excluded
+2 Community service | Community work | Community service order | Community correction order | CCO | Unpaid community work
+2 Probation | Parole | Good behaviour bond | Good behavior bond | Bond | Supervision | Supervised release
+2 House arrest | Home detention | Ankle bracelet | Electronic monitoring | Curfew
+2 Suspended sentence | Suspended jail sentence
+2 Death penalty | Capital punishment | Execution | Hanging | Lethal injection | Electric chair | Firing squad | Guillotine | Gas chamber
+2 Life imprisonment | Life sentence | Life in prison | Life without parole | Life
+2 Licence suspension | Losing your licence | Licence disqualification | Disqualified from driving | Demerit points | Losing points | Driving ban
+2 Warning | Caution | Police caution | Official warning | Formal warning | Written warning | Verbal warning | Reprimand
+2 Being grounded | Grounded | Grounding | Time out | Timeout | No screen time | Losing privileges | No dessert | Sent to your room
+2 Lines | Writing lines | Writing lines on the board
+2 Picking up rubbish | Yard duty | Cleaning duty | Emu parade :: An emu parade is when a whole class or school walks in a line picking up litter. It is an Australian school favourite.
+2 Sin bin | Yellow card | Red card | Sent off | Free kick | Suspension in sport | Ban from sport | Tribunal suspension | Weeks off | Match ban
+2 Fired | Sacked | Dismissal | Termination | Being sacked | Losing your job | Demotion | Pay cut
+2 Compensation | Restitution | Paying damages | Damages | Paying back | Reparation | Compensation order
+2 Deportation | Deported | Visa cancellation | Exile | Banishment | Transportation
+2 Corporal punishment | Caning | The cane | Strap | Smacking | Spanking | Whipping | Flogging | Lashes | Birching | Paddling :: Caning in NSW government schools was banned in 1987. It is still a court punishment in Singapore.
+2 Confiscation | Confiscating phones | Having your phone taken | Seizure of assets | Proceeds of crime | Forfeiture
+2 Ban | Banned | Banning order | Lifetime ban | Stadium ban
+2 Disqualification | Disqualified | DQ | Stripped of medals | Stripped of titles
+2 Restraining order | AVO | Apprehended violence order | Intervention order | DVO | Protection order | Restraining orders
+2 Sacking from a team | Dropped | Being benched | Benched | Dropped from the team
+2 Struck off | Deregistration | Disbarred | Disbarment | Losing your licence to practise
+2 Juvenile detention | Juvie | Youth detention | Borstal | Reform school | Remand centre
+2 Apology | Saying sorry | Letter of apology | Writing an apology
+2 Restorative justice | Victim-offender conference | Youth justice conference | Circle sentencing :: Circle sentencing lets Aboriginal Elders sit with the magistrate to help decide penalties for some offenders.
+2 Rehabilitation | Rehab | Drug court | Treatment order | Counselling
+2 Solitary confinement | Solitary | The hole | Isolation
+2 Penal colony | Transportation to Australia | Being transported :: From 1788 to 1868, Britain transported about 162,000 convicts to Australia, some for stealing bread or handkerchiefs.
+2 Stocks | Pillory | Ducking stool | Public shaming
+2 Hard labour | Hard labor | Chain gang | Labour camp
+2 Behaviour contract | Behavior contract | Report card | On report | Daily report
+2 Standing in the corner | Corner | Sitting outside the classroom | Sent outside | Sent to the principal | Principal's office
+2 Losing a scholarship | Academic probation | Failing | Zero | Getting a zero
+3 Tarring and feathering | Tar and feathers
+3 Sentence to the galleys | Galley slave | Galleys
+3 Excommunication | Shunning | Ostracism :: In ancient Athens, citizens could vote to exile a person for ten years by scratching their name on bits of pottery called ostraka.
+3 Outlawry | Outlawed
+3 Attainder | Bill of attainder
+3 Stripped of a knighthood | Stripped of honours | Losing an Order of Australia | Honours revoked
+3 Points deduction | Points deducted | Salary cap breach penalty | Draft penalty :: In 2010 the Melbourne Storm were stripped of two premierships for breaching the NRL salary cap.
+4 Dunce cap | Dunce's cap | Dunce hat
+4 Keelhauling | Walking the plank | Marooning
+5 Treadmill | Penal treadmill | Treadwheel :: Victorian-era prisoners walked a giant treadwheel for hours as punishment. Some powered mills, others did nothing at all.
+6 Damnatio memoriae :: Romans sometimes punished disgraced emperors after death by erasing their names and faces from monuments. The practice is called damnatio memoriae.
+x Prize | Medal | Pay rise | Holiday | Getting a reward | Rewards :: That's the opposite of a punishment.

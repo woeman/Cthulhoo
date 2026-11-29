@@ -1,0 +1,54 @@
+id: economics-reasons-prices-rise
+text: Name a reason the price of something might go up.
+flavor: Prices rise like the tide. Unlike the tide, they rarely go back out.
+rules: Any cause that can push a price up, from supply and demand to tax, weather or war.
+section: Microeconomics
+---
+1 Demand | High demand | More demand | Increased demand | Popularity | Popular | Everyone wants it | Rising demand | Demand increase
+1 Shortage | Shortages | Scarcity | Scarce | Low supply | Less supply | Supply shortage | Short supply | Limited supply | Supply | Not enough | Running out | Sold out
+1 Inflation | Rising inflation | Cost of living
+1 Tax | Taxes | Higher taxes | GST | Tax increase | Excise | New tax | Tax rise
+1 Costs | Higher costs | Rising costs | Production costs | Cost of production | Costs going up | Input costs | Manufacturing costs
+1 Greed | Corporate greed | Price gouging | Profit | Profits | Greedflation | Profiteering | Price gouging by supermarkets
+2 Wages | Higher wages | Wage rises | Labour costs | Minimum wage increase | Pay rises | Staff costs | Rising wages | Wage growth
+2 Weather | Drought | Floods | Flood | Bushfires | Storms | Cyclones | Frost | Bad weather | Natural disaster | Natural disasters | Climate | Bad harvest | Poor harvest | Crop failure | El Niño | La Niña | Climate change | Climate
+2 War | Wars | Conflict | Ukraine war | Invasion of Ukraine | War in Ukraine | Sanctions | Embargo | Blockade
+2 Tariffs | Tariff | Import tax | Import duties | Trade war | Customs duties | Trade barriers | Quotas
+2 Fuel prices | Petrol prices | Oil prices | Energy prices | Electricity prices | Higher fuel costs | Transport costs | Shipping costs | Freight costs | Delivery costs | Electricity | Power prices | Gas prices
+2 Supply chain problems | Supply chain | Supply chain issues | Supply chain disruptions | Shipping delays | Port strikes | Logistics problems
+2 Weak dollar | Falling dollar | Exchange rate | Low Australian dollar | Currency falls | Depreciation | Weak currency | Currency
+2 Monopoly | Lack of competition | No competition | Cartel | Price fixing | Collusion | Duopoly | Market power
+2 Interest rates | Higher interest rates | Rate rises | Interest rate rises | Borrowing costs
+2 Pandemic | COVID | Covid | COVID-19 | Lockdowns | Disease | Bird flu | Plague | Outbreak
+2 Rent | Higher rent | Rising rent | Rents | Lease costs
+2 Insurance | Higher insurance | Insurance premiums | Insurance costs
+2 Raw materials | Raw material costs | Commodity prices | Materials | Ingredients | Price of ingredients | Steel prices | Cocoa prices
+2 Regulations | Red tape | Regulation | Government rules | Compliance costs | Licensing | Licences
+2 Brand | Branding | Brand name | Marketing | Advertising | Designer | Luxury | Hype | Status | Prestige | Exclusivity | Limited edition | Rare | Rarity | Collectable
+2 Quality | Better quality | Improvements | New features | New model | Upgrades | Premium | Organic
+2 Population growth | More people | Immigration | Population
+2 Hoarding | Panic buying | Stockpiling | Speculation | Speculators | Investors | Scalpers | Scalping | Resellers
+2 Subsidies removed | End of subsidies | Removal of subsidies | Subsidy cuts
+2 Season | Seasonal | Out of season | Christmas | Holidays | School holidays | Peak season | Peak time | Peak hour | Public holiday surcharge | Surge pricing | Dynamic pricing | Weekend
+2 Location | Tourist area | Airport prices | Remote area | Transport to remote areas | Cost of transport to the bush
+2 Shrinkflation | Smaller packets | Smaller sizes
+2 Money printing | Printing money | Quantitative easing | More money | Too much money | Money supply | Stimulus | Government spending | Cash handouts
+2 Expectations | Inflation expectations | Fear | Uncertainty | Rumours | News | Speculation in markets
+2 Strikes | Industrial action | Worker shortage | Labour shortage | Staff shortage | Skills shortage | Not enough workers
+3 Disasters at factories | Factory fire | Plant closure | Shutdown | Mine closure | Factory closure
+3 Sanctions on Russia | OPEC | OPEC cuts | Oil production cuts | Production cuts
+3 Pests | Disease in crops | Locusts | Fruit fly | Swine fever | Foot and mouth | Varroa mite
+3 Patents | Intellectual property | Copyright | Trademark | Licensing fees
+3 Cost-push inflation | Demand-pull inflation | Cost push | Demand pull | Wage-price spiral | Imported inflation
+3 Price discrimination | Price anchoring | Psychological pricing | Price skimming | Premium pricing
+3 Lower productivity | Productivity | Inefficiency
+3 Rising land values | Land prices | Property prices | Housing prices
+3 Tax on carbon | Carbon price | Carbon tax | Emissions costs | Environmental rules | Green levies
+3 Veblen effect | Snob effect | Bandwagon effect :: Some luxury goods sell better when they cost more: the price itself is the attraction. Thorstein Veblen named it in 1899.
+4 Lettuce floods | Lettuce shortage | Banana cyclone | Cyclone Larry | Cyclone Yasi :: Cyclone Larry wiped out most of Australia's banana crop in 2006. Prices rose to about $15 a kilo.
+4 Suez Canal blockage | Ever Given | Red Sea attacks | Houthi attacks :: The Ever Given jammed the Suez Canal for six days in March 2021, holding up about 12 per cent of world trade.
+5 Debasement | Coin clipping | Currency debasement :: Roman emperors kept cutting the silver in the denarius, until by the 270s AD it was barely 5 per cent silver, and prices soared.
+6 Tulip mania | Tulipmania :: In 1637 a single Dutch tulip bulb could sell for more than ten times a craftsman's yearly wage, before the market collapsed in weeks.
+2 Import costs | Imports | Expensive imports | Cost of imports | Shipping imports
+2 Trend | Trends | Trendy | Fad | Fads | Fashion | Going viral | TikTok trend
+x Price | Prices | Money | Because :: Because why? Name a cause.

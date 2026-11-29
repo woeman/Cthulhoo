@@ -1,0 +1,54 @@
+id: finance-tax-deductions
+text: Name something Australians can often claim as a tax deduction.
+flavor: The tax office takes its share. The deep takes the rest. Keep your receipts, diver.
+rules: Any expense commonly claimed as a deduction on an Australian tax return, for work, investments or donations.
+section: Tax
+---
+1 Work expenses | Work-related expenses | Work related expenses | Work costs
+1 Donations | Donation | Charity donations | Charitable donations | Gifts to charity | Donations to charity
+1 Uniform | Uniforms | Work uniform | Work clothes | Protective clothing | Safety boots | Steel caps | Hi-vis | Hi vis | Work boots | PPE | Protective gear
+1 Car expenses | Car | Car costs | Work car | Vehicle expenses | Fuel | Petrol | Kilometres | Cents per kilometre | Logbook | Travel for work | Work travel | Travel
+1 Working from home | Work from home | WFH | Home office | Home office expenses | Fixed rate method | Electricity | Internet | Phone | Mobile phone | Phone bill | Internet bill
+2 Tools | Tools of trade | Tools of the trade | Equipment | Work equipment | Laptop | Computer | Tablet | Software | Printer
+2 Tax agent fees | Accountant fees | Tax agent | Cost of managing tax affairs | Accountant | Tax return fee | Tax preparation
+2 Self-education | Self education | Study | Course fees | Courses | Training | Textbooks | Conferences | Seminars | Professional development | Education
+2 Union fees | Union dues | Union | Professional memberships | Membership fees | Association fees | Subscriptions | Registration fees | Licences
+2 Income protection | Income protection insurance | Income protection premiums
+2 Investment property costs | Rental property | Rental expenses | Negative gearing | Interest on investment loan | Loan interest | Interest | Property management fees | Landlord insurance | Council rates | Repairs | Strata fees | Body corporate
+2 Depreciation | Decline in value | Depreciating assets | Capital works | Capital allowances
+2 Personal super contributions | Super contributions | Superannuation contributions | Concessional contributions | Super
+2 Sun protection | Sunscreen | Sunglasses | Sun hat | Hats
+2 Overtime meals | Overtime meal allowance | Meals | Travel meals | Accommodation | Work accommodation | Flights | Business travel | Airfares
+2 Books | Journals | Magazines | Trade journals | Newspapers
+2 Investment expenses | Share investment | Interest on share loans | Margin loan interest | Investment advice | Financial advice fees | Dividends costs | Brokerage
+2 Business expenses | Business costs | Stock | Rent | Wages | Advertising | Marketing | Business insurance | Office rent | Stationery
+2 Protective equipment | Face masks | Gloves | Safety glasses | Hearing protection
+2 Laundry | Laundry of uniforms | Dry cleaning | Uniform cleaning
+2 Bags | Briefcase | Work bag | Laptop bag
+2 Parking | Tolls | Road tolls | Parking fees | Taxi | Uber | Rideshare
+2 Seminars and workshops | Workshops | Industry events
+2 Cost of a working dog | Working dog | Guard dog | Sniffer dog
+2 Calculators | Diaries | Stationery for work
+2 Musical instruments | Instruments | Costumes | Props
+2 Gym | Gym membership | Fitness | Personal trainer :: Only for people whose job needs top fitness, such as some police, military or sportspeople. Even then, the rules are strict.
+3 Political donations | Donations to political parties | Gifts to political parties :: Gifts to registered political parties are deductible up to $1,500 a year.
+3 Cost of a gift deductible recipient | DGR | Deductible gift recipient
+3 Seminar travel | Conference travel
+3 Election expenses | Election campaign costs
+3 First aid course | First aid | First aid training | CPR course
+3 Mobile apps | Work apps | Software subscriptions | Cloud storage | Dropbox | Microsoft 365 | Adobe
+3 Bad debts | Bad debt | Bad debt write-off
+3 Cost of borrowing | Borrowing costs | Loan establishment fees | Mortgage registration
+3 Capital losses | Capital loss | Losses | Tax losses | Carried-forward losses
+3 Insurance | Professional indemnity | Public liability | Workers compensation insurance
+3 Instant asset write-off | Asset write-off :: Small businesses have been able to write off assets under a dollar limit in one go, rather than over years. The limit has changed many times.
+3 Phone calls | Phone rental | Data
+3 Pest control | Gardening | Cleaning | Smoke alarm | Smoke alarm servicing | Land tax
+3 Personal protective equipment | Sanitiser | Hand sanitiser
+4 Bank fees | Account keeping fees | Bank charges
+4 Overseas travel | Overseas conferences | Study tours
+4 Animal costs | Animal care | Pet costs for a guard dog | Animal feed | Livestock costs | Vet bills for working animals
+5 Zone tax offset | Zone offset | Remote area offset :: Not a deduction but an offset. People living in remote zones like the outback and islands get a little tax back.
+5 Prepaid interest | Prepayments | Prepaid expenses
+6 Uniform shoes | Black shoes for compulsory uniform | Compulsory uniform :: Plain black shoes usually aren't deductible, but shoes in a registered or compulsory uniform can be.
+x Groceries | Food | Clothes | Ordinary clothes | Haircut | Makeup | Childcare | School fees | Commuting | Fines | Speeding fines | Private health insurance :: Private and everyday costs aren't deductible. The tax office does not accept "I needed it to survive the week".

@@ -1,0 +1,46 @@
+id: economics-moving-goods
+text: Name a way goods are moved from place to place.
+flavor: Every container that falls overboard sinks to us eventually. We have never sent one back.
+rules: Any vehicle, vessel, method or service used to carry goods or freight, today or in history.
+section: Trade
+---
+1 Truck | Trucks | Lorry | Lorries | Semi-trailer | Semi | Semitrailer | Road train | Trucking | Road freight | Prime mover | B-double
+1 Ship | Ships | Shipping | Container ship | Cargo ship | Freighter | Boat | Boats | Sea freight | By sea | Ocean freight
+1 Train | Trains | Freight train | Rail | Railway | Rail freight | Goods train
+1 Plane | Planes | Aeroplane | Airplane | Air freight | Cargo plane | Air cargo | By air | Airmail
+1 Van | Vans | Delivery van | Ute | Car | Cars | Courier van
+1 Post | Mail | Australia Post | Postal service | Parcel post | Postman | Postie | Parcels
+2 Courier | Couriers | Delivery driver | Delivery | Home delivery | Express delivery | Parcel delivery | DHL | FedEx | UPS | StarTrack | TNT | Toll | Aramex | Sendle
+2 Drone | Drones | Drone delivery
+2 Pipeline | Pipelines | Oil pipeline | Gas pipeline | Pipe
+2 Bicycle | Bike | Cargo bike | Bike courier | E-bike | Scooter | Motorbike | Motorcycle
+2 Horse and cart | Horse | Horses | Cart | Wagon | Wagons | Bullock dray | Bullock team | Bullocks | Oxen | Ox cart | Dray | Stagecoach | Cobb and Co | Pack horse | Packhorse | Donkey | Mule | Mules
+2 Camel | Camels | Camel train | Caravan | Camel caravan :: Afghan cameleers and their camel trains carried goods across inland Australia from the 1860s until trucks took over in the 1930s. The Ghan train is named for them.
+2 Barge | Barges | River boat | Paddle steamer | Riverboat | Canal boat | Narrowboat | Ferry | Ferries | Tugboat | Tug
+2 Tanker | Oil tanker | Supertanker | LNG carrier | Bulk carrier | Ore carrier | Roll-on roll-off | Ro-ro | Car carrier
+2 Shipping container | Containers | Containerisation | Container | Intermodal | Shipping containers :: Malcom McLean's first container ship sailed from New Jersey to Houston in 1956. Loading costs fell by more than 90 per cent.
+2 Forklift | Forklifts | Pallet jack | Pallets | Crane | Cranes | Conveyor belt | Conveyor | Trolley | Hand truck | Dolly | Wheelbarrow
+2 Walking | On foot | Carrying | By hand | Porters | Porter | Sherpas | Backpack
+2 Food delivery | Uber Eats | DoorDash | Menulog | Deliveroo | Delivery apps
+2 Freight forwarder | Freight forwarding | Logistics | Supply chain | Warehousing | Distribution centre | Warehouse
+2 Helicopter | Helicopters | Airship | Zeppelin | Blimp | Hot air balloon
+2 Sled | Sledge | Dog sled | Sleigh | Reindeer | Santa
+2 Rocket | Rockets | Spacecraft | Cargo spacecraft | Space freight
+2 Dhow | Junk | Sailing ship | Clipper | Tall ship | Galleon | Schooner | Sailboat | Sail | Wool clipper | Tea clipper
+2 Cable car | Ropeway | Aerial ropeway | Flying fox | Zip line | Funicular
+3 Hyperloop | Tube | Pneumatic tube | Pneumatic tubes | Pneumatic post
+3 Elephant | Elephants | Yak | Yaks | Llama | Llamas | Alpaca | Water buffalo | Dogs
+3 Carrier pigeon | Homing pigeon | Pigeon post | Pigeons
+3 Raft | Rafts | Log driving | Floating logs | Timber floating
+3 Autonomous trucks | Self-driving trucks | Robots | Delivery robots | Robot delivery | Autonomous vehicles
+3 Rickshaw | Tuk-tuk | Tuk tuk | Cycle rickshaw
+3 Hovercraft | Amphibious vehicle
+3 Ice road | Ice roads | Ice road trucking
+3 Silk Road | Spice route | Trade routes | Sea routes | Shipping lanes | Panama Canal | Suez Canal
+3 Mail order | Catalogue shopping | Online shopping | E-commerce
+3 Slurry pipeline | Conveyor system | Overland conveyor
+4 Dabbawalas | Dabbawala | Tiffin carriers :: Mumbai's dabbawalas carry about 200,000 home-cooked lunches to offices each day by train, bike and on foot, famous for almost never losing one.
+4 Mail plane | Mail run | Outback mail run | Birdsville mail run
+4 Smuggling | Smugglers | Mule smuggling
+6 Pony Express :: It carried mail across the American West in about ten days in 1860 and 1861, until the telegraph put it out of business after 18 months.
+x Money | Trade | Import | Export | Imports | Exports :: That's why goods move. Name how.

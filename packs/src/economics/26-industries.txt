@@ -1,0 +1,55 @@
+id: economics-industries
+text: Name an industry or sector of the economy.
+flavor: Every industry on the surface has a twin down here. Ours makes only one product, and it is very patient.
+rules: Any industry, sector or line of business, broad or narrow: farming, mining, tourism and so on.
+section: Microeconomics
+---
+1 Mining | Mining industry | Resources | Resources sector | Minerals
+1 Farming | Agriculture | Agricultural | Agribusiness | Primary industry | Primary industries | Primary sector | Farming industry | Wine | Wine industry | Winemaking | Viticulture
+1 Tourism | Tourism industry | Travel | Travel industry
+1 Education | Education sector | Schools | Universities | International education
+1 Health | Health care | Healthcare | Health sector | Medical | Medicine | Hospitals | Aged care | Disability services | Care sector
+1 Manufacturing | Factories | Manufacturing industry | Secondary industry | Secondary sector | Industry
+1 Retail | Retail industry | Retailing | Shops | Shopping
+1 Construction | Building | Building industry | Construction industry | Property development | Housing construction
+1 Finance | Financial services | Banking | Banks | Insurance | Finance sector | Superannuation | Funds management
+2 Technology | Tech | Tech industry | IT | Information technology | Software | Tech sector | Computing | Telecommunications | Telecoms | Telco
+2 Fishing | Fisheries | Aquaculture | Fish farming | Seafood industry
+2 Forestry | Logging | Timber industry | Timber
+2 Energy | Energy sector | Oil and gas | Oil | Gas | Electricity | Utilities | Power | Renewable energy | Renewables | Solar industry | Coal
+2 Transport | Transport and logistics | Logistics | Shipping | Freight | Trucking | Aviation | Airlines | Rail | Postal | Warehousing
+2 Entertainment | Media | Film | Film industry | Music industry | Television | TV | Arts | Creative industries | Gaming | Video games | Publishing | News | Music
+2 Sport | Sport industry | Sports | Fitness | Racing | Horse racing | Gambling | Gaming industry | Betting | Casinos
+2 Food | Food industry | Food processing | Food and beverage | Beverages | Drinks | Wine industry | Brewing | Dairy | Dairy industry | Meat industry | Beef industry | Wool industry | Wool | Sheep industry | Sugar industry | Cattle
+2 Fashion | Fashion industry | Clothing | Textiles | Textile industry | Apparel
+2 Automotive | Car industry | Car manufacturing | Motor industry | Auto industry | Car making
+2 Defence | Defense | Defence industry | Arms industry | Military industry | Weapons | Shipbuilding
+2 Real estate | Property | Property industry | Real estate industry
+2 Professional services | Consulting | Accounting | Law | Legal services | Legal industry | Engineering | Architecture | Advertising | Marketing | Public relations | PR | Legal
+2 Public sector | Government | Public service | Public administration
+2 Pharmaceuticals | Pharmaceutical industry | Biotechnology | Biotech | Medical research | Pharma | Life sciences
+2 Services | Service sector | Services sector | Tertiary industry | Tertiary sector | Quaternary sector | Quaternary industry
+2 Space | Space industry | Aerospace | Aerospace industry
+2 Chemicals | Chemical industry | Plastics | Petrochemicals | Fertilisers
+2 Steel | Steel industry | Steelmaking | Metals | Aluminium industry | Smelting
+2 Beauty | Beauty industry | Cosmetics | Hairdressing | Personal care
+2 Cleaning | Cleaning industry | Security industry | Security | Waste | Waste management | Recycling industry
+2 Childcare | Child care | Early childhood education
+2 Charity | Charities | Not-for-profit | Non-profit | Third sector | NGOs | Community services
+2 Hospitality | Hospitality industry | Restaurants | Cafes | Pubs | Hotels | Accommodation | Catering
+2 Horticulture | Fruit growing | Vegetables | Viticulture | Wine growing | Nurseries | Flowers | Cut flowers | Cotton | Cotton industry | Grains | Wheat
+3 Gig economy | Platform economy | Ride share | Food delivery | Delivery
+3 Cannabis industry | Medicinal cannabis | Tobacco industry | Tobacco | Alcohol industry
+3 Funeral industry | Death care | Funeral services
+3 Pet industry | Pets | Veterinary | Pet care
+3 Wedding industry | Events | Event industry | Conferences
+3 Cybersecurity | Cyber security | Artificial intelligence | AI | Data centres | Cloud computing | Semiconductors | Chips | Crypto | Cryptocurrency | Fintech
+3 Quarrying | Oil refining | Refining | Desalination
+3 Tertiary education | Vocational training | VET | TAFE
+3 Pearling | Pearl industry | Pearls :: Broome's pearling boom of the 1880s to 1910s, worked by Japanese, Malay and Aboriginal divers, once supplied most of the world's mother-of-pearl.
+3 Whaling | Sealing :: Australia's last whaling station, at Albany in Western Australia, closed in 1978. It is now a museum.
+4 Cottage industry | Cottage industries | Handicrafts | Crafts
+4 Shipbreaking | Ship breaking
+5 Opal mining | Sapphire mining | Gem mining | Fossicking
+6 Sandalwood industry | Sandalwood :: Western Australia's sandalwood trade to China began in the 1840s and was for a time one of the colony's biggest exports.
+x Economy | Business | Jobs | Work | Company :: Name a particular industry.

@@ -1,0 +1,45 @@
+id: finance-bank-accounts
+text: Name a type of bank account.
+flavor: The bank offers an account with no fees, no interest, and no way out.
+rules: Any kind of account a bank, credit union or building society offers to customers.
+section: Banking
+---
+1 Savings account | Savings | Saver | Savings acc
+1 Everyday account | Transaction account | Cheque account | Checking account | Current account | Spending account | Everyday | Debit account
+1 Term deposit | Fixed deposit | Time deposit | TD | Certificate of deposit | CD
+1 Joint account | Joint | Shared account | Couples account
+2 Online savings | High interest savings | High-interest savings | Online saver | Bonus saver | Bonus savings | Netsaver | NetBank Saver | GoalSaver | Goal saver | Reward saver | Notice saver | Notice account
+2 Business account | Business transaction account | Business savings | Company account | Corporate account
+2 Kids account | Children's account | Youth account | Student account | Junior account | Kids savings | Dollarmites | Youth saver | Teen account | School banking
+2 Credit card account | Credit card | Credit account | Credit line | Line of credit
+2 Home loan | Mortgage | Mortgage account | Home loan account | Loan account | Personal loan | Car loan | Loan
+2 Offset account | Offset | Mortgage offset | 100% offset :: Money in an offset account is subtracted from the home loan balance before interest is worked out, so savings quietly cut the interest bill.
+2 Redraw | Redraw facility
+2 Trust account | Trust | Trustee account | Solicitor's trust account | Estate account
+2 Retirement account | Super account | Superannuation account | Retirement savings account | RSA | IRA | 401k | 401(k) | Super
+2 Foreign currency account | Multi-currency account | Travel account | Travel money account | Currency account | Travel card
+2 First home saver | First Home Super Saver | FHSS | First home account | Home saver | First home savings account | Lifetime ISA | LISA
+2 Christmas club | Christmas account | Christmas savings | Holiday savings
+2 Premium account | Private banking | Platinum account | Wealth account
+2 Investment account | Brokerage account | Share trading account | Trading account | Cash management account | CMA | Margin account | Cash account
+2 Pensioner account | Seniors account | Pension account | Retiree account
+2 Islamic account | Sharia account | Halal account | Islamic savings
+2 Self managed super fund account | SMSF account | SMSF
+2 Escrow account | Escrow
+2 Deceased estate account
+2 Bank account | Basic account | Basic bank account | No-fee account | Fee-free account
+6 Farm management deposit | FMD | Farm deposit :: Farm Management Deposits let Australian farmers set aside income in good years, tax-deferred, to draw on in drought.
+3 Club account | Community account | Not-for-profit account | Charity account | Sports club account | Incorporated association account
+3 Nostro | Vostro | Nostro account | Vostro account | Correspondent account
+3 Sweep account | Sweep
+3 Overdraft | Overdraft account
+3 Numbered account | Swiss account | Swiss bank account | Anonymous account | Offshore account
+3 Money market account | Money market
+3 Rental bond account | Bond account
+3 ISA | Individual Savings Account | Cash ISA | Stocks and shares ISA | Roth IRA | Roth
+3 Health savings account | HSA
+3 Registered account | TFSA | RRSP
+4 Passbook account | Passbook savings | Bank book account
+4 Dormant account | Unclaimed money | Inactive account
+5 Postal savings | Post office savings | Commonwealth Savings Bank | Post office account :: For decades Australians opened savings accounts at the post office through the Commonwealth Savings Bank.
+x Netflix account | Email account | Instagram account | Facebook account :: Not a bank account. Unless you're paying for everyone's Netflix again.
