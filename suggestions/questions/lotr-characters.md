@@ -6,47 +6,47 @@ Rules: Any person, creature or named being from Tolkien's The Hobbit, The Lord o
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (83 answers)
+## Accepted now (174 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (9)
 
-- Frodo — Frodo Baggins
-- Gandalf — Gandalf the Grey | Gandalf the White | Mithrandir
-- Bilbo — Bilbo Baggins
-- Aragorn — Strider | Elessar | King Elessar
-- Legolas — Legolas Greenleaf
+- Frodo — Frodo Baggins | Mr Frodo | Frodo Bagins | Frodo Baggings
+- Gandalf — Gandalf the Grey | Gandalf the White | Mithrandir | Gandolf | Grey Pilgrim | Olórin | Gandalph
+- Bilbo — Bilbo Baggins | Bilbo Bagins | Mr Baggins
+- Aragorn — Strider | Elessar | King Elessar | Aragorn son of Arathorn | Estel | Aragon | Arragorn
+- Legolas — Legolas Greenleaf | Leggolas | Legalos
 - Gimli
-- Gollum — Sméagol
-- Sam — Samwise | Samwise Gamgee | Sam Gamgee
-- Sauron — The Dark Lord | Eye of Sauron | The Eye
+- Gollum — Sméagol | Golum
+- Sam — Samwise | Samwise Gamgee | Sam Gamgee | Samwise the Brave | Samwise Gamjee
+- Sauron — The Dark Lord | Eye of Sauron | The Eye | Dark Lord Sauron | Annatar | The Necromancer | Sauron the Deceiver | Gorthaur
 
 ### Tier 2: common (38)
 
-- Merry — Meriadoc Brandybuck | Meriadoc
-- Pippin — Peregrin Took | Peregrin
+- Merry — Meriadoc Brandybuck | Meriadoc | Merry Brandybuck
+- Pippin — Peregrin Took | Peregrin | Pippin Took
 - Boromir
 - Faramir
-- Saruman — Saruman the White
-- Galadriel
-- Arwen — Arwen Undómiel
+- Saruman — Saruman the White | Sharkey | Curunír | Saruman of Many Colours
+- Galadriel — Lady Galadriel | Lady of Lothlórien | Lady of Lorien
+- Arwen — Arwen Undómiel | Evenstar
 - Elrond
-- Éowyn
+- Éowyn — Shieldmaiden of Rohan | Lady Eowyn
 - Éomer
 - Théoden — King Théoden
 - Smaug
-- Thorin — Thorin Oakenshield
+- Thorin — Thorin Oakenshield | Oakenshield
 - Treebeard — Fangorn
 - Gríma Wormtongue — Wormtongue | Grima
 - Denethor
 - The Witch-king — Witch-king of Angmar | Lord of the Nazgûl
 - Nazgûl — Ringwraiths | Black Riders
-- Tom Bombadil — Bombadil
+- Tom Bombadil — Bombadil | Iarwain Ben-adar
 - Radagast — Radagast the Brown
 - Bard — Bard the Bowman
 - Shelob
-- Balrog — Durin's Bane
+- Balrog — Durin's Bane | Balrog of Moria
 - Beorn
 - Thranduil
 - Kíli — Fíli
@@ -100,6 +100,100 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bolg
 - Morgoth — Melkor
 - Eru — Ilúvatar
+
+### Tier 4: obscure (91)
+
+- Durin — Durin the Deathless
+- Khamûl
+- Damrod
+- Mablung
+- Madril
+- Hirgon
+- Celebrimbor
+- Lindir
+- Figwit
+- Anárion
+- Arathorn
+- Gilraen
+- Thengel
+- Théodred
+- Eorl — Eorl the Young
+- Helm Hammerhand
+- Fréaláf
+- Brego
+- Snowmane
+- Hasufel
+- Arod
+- Windfola
+- Roheryn
+- Asfaloth
+- Folco Boffin
+- Lotho Sackville-Baggins — Lotho
+- Bell Gamgee
+- Elanor Gamgee
+- Mrs Maggot
+- Old Took — Gerontius Took
+- Belladonna Took
+- Bungo Baggins
+- Drogo Baggins
+- Primula Brandybuck
+- Hob Hayward
+- Will Whitfoot
+- Gorhendad Oldbuck
+- Bullroarer Took
+- Odo Proudfoot — Proudfoot
+- Everard Proudfoot
+- Harry Goatleaf
+- Old Noakes
+- Daddy Twofoot
+- Robin Smallburrow
+- Tom Cotton
+- Landroval
+- Meneldor
+- Carc
+- Thorondor
+- William the troll
+- Tom the troll
+- Bain
+- Sigrid
+- Tilda
+- Galion
+- Lúthien
+- Beren
+- Ungoliant
+- Glaurung
+- Ancalagon
+- Carcharoth
+- Huan
+- Túrin — Turin Turambar
+- Fëanor
+- Fingolfin
+- Finrod
+- Elwing
+- Eärendil
+- Idril
+- Tuor
+- Maeglin
+- Thingol
+- Melian
+- Manwë
+- Varda — Elbereth
+- Ulmo
+- Aulë
+- Yavanna
+- Oromë
+- Mandos
+- Tulkas
+- Nienna
+- Ar-Pharazôn
+- Elros
+- Fimbrethil
+- Skinbark — Fladrif
+- Leaflock — Finglas
+- Watcher in the Water
+- King of the Dead
+- Fundin
+- Éothain
 
 ### Tier 6: rare jackpots (1)
 

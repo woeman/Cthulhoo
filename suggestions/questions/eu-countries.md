@@ -12,49 +12,49 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 1: what most people say (4)
 
-- France — République française
-- Germany — Deutschland
-- Italy — Italia
-- Spain — España
+- France — République française | French Republic
+- Germany — Deutschland | Federal Republic of Germany | FRG | Bundesrepublik Deutschland | BRD
+- Italy — Italia | Italian Republic | Repubblica Italiana
+- Spain — España | Kingdom of Spain | Reino de España
 
 ### Tier 2: common (9)
 
-- Netherlands — Holland | Nederland
-- Belgium
-- Portugal
-- Greece — Hellas
-- Ireland — Republic of Ireland | Eire
-- Austria — Österreich
-- Sweden — Sverige
-- Poland — Polska
-- Denmark — Danmark
+- Netherlands — Holland | Nederland | Kingdom of the Netherlands
+- Belgium — Belgique | België | Belgien | Kingdom of Belgium
+- Portugal — Portuguese Republic | República Portuguesa
+- Greece — Hellas | Hellenic Republic | Ellada
+- Ireland — Republic of Ireland | Eire | Rep of Ireland | ROI | Irish Republic
+- Austria — Österreich | Republic of Austria
+- Sweden — Sverige | Kingdom of Sweden
+- Poland — Polska | Republic of Poland | Rzeczpospolita Polska
+- Denmark — Danmark | Kingdom of Denmark
 
 ### Tier 3: known to fans (7)
 
-- Finland — Suomi
-- Czechia — Czech Republic | Czech | Czechoslovakia
+- Finland — Suomi | Republic of Finland
+- Czechia — Czech Republic | Czech | Czechoslovakia | Česko | Česká republika
 - Hungary — Magyarország
-- Romania — Rumania
-- Bulgaria
-- Croatia — Hrvatska
+- Romania — Rumania | Roumania
+- Bulgaria — Bulgariya | Republic of Bulgaria | Balgariya
+- Croatia — Hrvatska | Republic of Croatia
 - United Kingdom — UK | Britain | Great Britain | England | Scotland | Wales | Northern Ireland
 
 ### Tier 4: obscure (6)
 
-- Slovakia
-- Slovenia
-- Lithuania
-- Latvia
-- Estonia
-- Luxembourg — Luxemburg
+- Slovakia — Slovak Republic | Slovensko
+- Slovenia — Slovenija | Republic of Slovenia
+- Lithuania — Lietuva | Republic of Lithuania
+- Latvia — Latvija | Republic of Latvia
+- Estonia — Eesti | Republic of Estonia
+- Luxembourg — Luxemburg | Grand Duchy of Luxembourg | Lëtzebuerg | Luxemburgo
 
 ### Tier 5: expert (1)
 
-- Cyprus
+- Cyprus — Republic of Cyprus | Kypros | Kıbrıs
 
 ### Tier 6: rare jackpots (1)
 
-- Malta
+- Malta — Republic of Malta | Repubblika ta' Malta
 
 ## Refused on purpose (2)
 

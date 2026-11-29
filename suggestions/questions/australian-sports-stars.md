@@ -6,29 +6,29 @@ Rules: Any Australian sportsman or sportswoman, past or present, from any sport,
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (231 answers)
+## Accepted now (447 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (6)
 
-- Don Bradman — Bradman | Sir Donald Bradman | The Don
-- Cathy Freeman — Freeman
-- Ian Thorpe — Thorpe | Thorpedo
-- Shane Warne — Warne | Warnie
-- Ash Barty — Ashleigh Barty | Barty
-- Sam Kerr — Kerr
+- Don Bradman — Bradman | Sir Donald Bradman | The Don | Donald Bradman | Don Bradmen
+- Cathy Freeman — Freeman | Catherine Freeman | Kathy Freeman
+- Ian Thorpe — Thorpe | Thorpedo | Thorpey
+- Shane Warne — Warne | Warnie | Warney | Shane Warn
+- Ash Barty — Ashleigh Barty | Barty | Ashley Barty
+- Sam Kerr — Kerr | Samantha Kerr
 
 ### Tier 2: common (28)
 
 - Dawn Fraser
 - Ricky Ponting — Ponting | Punter
-- Steve Waugh — Mark Waugh | Waugh
+- Steve Waugh — Mark Waugh | Waugh | Tugga
 - Adam Gilchrist — Gilchrist | Gilly
-- Glenn McGrath — McGrath
-- Dennis Lillee — Lillee
+- Glenn McGrath — McGrath | Glen McGrath
+- Dennis Lillee — Lillee | Dennis Lilly
 - Steve Smith — Smudge
-- Pat Cummins — Cummins
+- Pat Cummins — Cummins | Patrick Cummins
 - Ellyse Perry — Perry
 - Allan Border — Border
 - Richie Benaud — Benaud
@@ -37,23 +37,23 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mitchell Starc
 - Josh Hazlewood
 - Nathan Lyon
-- Michael Clarke
+- Michael Clarke — Pup
 - Mitchell Johnson
 - Justin Langer
-- Matthew Hayden
-- Brett Lee
+- Matthew Hayden — Haydos
+- Brett Lee — Binga
 - Usman Khawaja
 - Travis Head
 - Marnus Labuschagne
-- Rod Laver — Laver
+- Rod Laver — Laver | The Rocket
 - Evonne Goolagong — Evonne Goolagong Cawley | Goolagong
 - Margaret Court — Court
 - Pat Rafter — Rafter
 
 ### Tier 3: known to fans (99)
 
-- Lleyton Hewitt — Hewitt
-- Nick Kyrgios — Kyrgios
+- Lleyton Hewitt — Hewitt | Lleyton Hewit | Leyton Hewitt
+- Nick Kyrgios — Kyrgios | Nick Kyrgois | Kyrgious
 - Ken Rosewall
 - Roy Emerson
 - John Newcombe
@@ -108,7 +108,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Peter Norman
 - Nina Kennedy
 - Nicola Olyslagers
-- Steven Bradbury — Bradbury
+- Steven Bradbury — Bradbury | Steve Bradbury
 - Torah Bright
 - Lydia Lassila
 - Alisa Camplin
@@ -147,12 +147,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jonathan Brown
 - Luke Hodge
 - Scott Pendlebury
-- Marcus Bontempelli
+- Marcus Bontempelli — Bont
 - Nick Riewoldt
 - Daisy Pearce
 - Erin Phillips
 
-### Tier 4: obscure (97)
+### Tier 4: obscure (313)
 
 - Wally Lewis — The King
 - Andrew Johns — Joey
@@ -251,6 +251,222 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Beth Mooney
 - Karen Rolton
 - Walter Lindrum — Eddie Charlton | Neil Robertson
+- Troy Bayliss
+- Jack Miller
+- Garry McCoy
+- Chris Vermeulen
+- Glenn Maxwell — Maxi
+- Jason Gillespie — Dizzy
+- Mark Taylor — Tubby
+- Damien Martyn
+- Michael Bevan
+- Andrew Symonds
+- Mike Hussey — Mr Cricket
+- Simon Katich
+- Stuart MacGill
+- Dean Jones
+- David Boon
+- Kim Hughes
+- Bob Simpson
+- Neil Harvey
+- Bill Lawry
+- Alan Davidson
+- Ray Lindwall
+- Bill O'Reilly
+- Clarrie Grimmett
+- Lisa Sthalekar
+- Cathryn Fitzpatrick
+- Annabel Sutherland
+- Phoebe Litchfield
+- Tahlia McGrath
+- Ash Gardner — Ashleigh Gardner
+- Megan Schutt
+- Mark Philippoussis — Scud
+- Pat Cash
+- Todd Woodbridge
+- Mark Woodforde
+- John Fitzgerald
+- Jelena Dokic
+- Daria Saville — Daria Gavrilova
+- Ajla Tomljanović
+- Jordan Thompson
+- Thanasi Kokkinakis
+- Alexei Popyrin
+- Frank Sedgman
+- Lew Hoad
+- Neale Fraser
+- Fred Stolle
+- Wendy Turnbull
+- Stephanie Rice
+- Jodie Henry
+- Petria Thomas
+- Duncan Armstrong
+- Jon Sieben
+- Mack Horton
+- Elijah Winnington
+- Cam McEvoy
+- Lani Pallister
+- Matt Welsh
+- Geoff Huegill
+- Brooke Hanson
+- Shelley Taylor-Smith
+- Chloe McCardel
+- Michael Diamond
+- Russell Mark
+- Suzy Balogh
+- Matthew Cowdrey
+- Jacqueline Freney
+- Ryan Bayley
+- Shane Kelly
+- Brad McGee
+- Stuart O'Grady
+- Phil Anderson
+- Simon Gerrans
+- Richie Porte
+- Michael Matthews
+- Jai Hindley
+- Ben O'Connor
+- Rohan Dennis
+- Grace Brown
+- Amanda Spratt
+- Kaarle McCulloch
+- Matthew Glaetzer
+- Caroline Buchanan
+- Logan Martin
+- Saya Sakakibara
+- Kai Sakakibara
+- Keegan Palmer
+- Arisa Trew
+- Lisa Curry
+- Grant Kenny
+- Trevor Hendy
+- Ky Hurst
+- Shannon Eckstein
+- Noemie Fox
+- Ken Wallace
+- Kerri Pottharst
+- Natalie Cook
+- Taliqua Clancy
+- Lauren Mitchell
+- Cassie Sharpe
+- Maddison Keeney
+- Charlotte Caslick
+- Ellia Green
+- Emma Tonegato
+- Sharni Williams
+- Maddison Levi
+- Lachie Neale
+- Max Gawn
+- Nick Daicos
+- Patrick Cripps
+- Jeremy Cameron
+- Charlie Curnow
+- Toby Greene
+- Tom Hawkins
+- Joel Selwood
+- Cyril Rioli
+- Nic Naitanui
+- Jack Riewoldt
+- Matthew Pavlich
+- Michael Tuck
+- Royce Hart
+- John Coleman
+- Peter Hudson
+- Gordon Coventry
+- Malcolm Blight
+- Shane Crawford
+- Simon Black
+- Tayla Harris
+- Ebony Marinoff
+- Jasmine Garner
+- Payne Haas
+- Kalyn Ponga
+- Tom Trbojevic — Turbo
+- Andrew Ettingshausen
+- Ricky Stuart
+- Allan Langer — Alfie
+- Gorden Tallis
+- Shane Webcke
+- Petero Civoniceva
+- Paul Gallen
+- Steve Menzies
+- Tommy Raudonikis
+- Johnny Raper
+- Bob Fulton
+- Graeme Langlands
+- Peter Sterling
+- Wendell Sailor
+- Lote Tuqiri
+- Ali Brigginshaw
+- Isabelle Kelly
+- Millie Boyle
+- Tim Horan
+- Jason Little
+- Phil Kearns
+- George Smith
+- Will Genia
+- Quade Cooper
+- Kurtley Beale
+- Adam Ashley-Cooper
+- Nathan Sharpe
+- Joe Roff
+- Matt Burke
+- Kyah Simon
+- Lisa De Vanna
+- Cheryl Salisbury
+- Clare Polkinghorne
+- Hayley Raso
+- Steph Catley
+- Kyra Cooney-Cross
+- Cortnee Vine
+- Alanna Kennedy
+- Mark Bresciano
+- Brett Emerton
+- John Aloisi
+- Archie Thompson
+- Mathew Leckie
+- Craig Johnston
+- Liam Hendriks
+- Grant Balfour
+- Penny Taylor
+- Michele Timms
+- Liz Cambage
+- Ezi Magbegor
+- Matthew Dellavedova — Delly
+- Dante Exum
+- Jock Landale
+- Dyson Daniels
+- Laura Geitz
+- Caitlin Bassett
+- Gretel Bueta
+- Liz Watson
+- Ric Charlesworth
+- Jamie Dwyer
+- Rechelle Hawkes
+- Alyson Annan
+- Jane Saville
+- Jared Tallent
+- Kerry Saxby-Junna
+- Lisa Ondieki — Lisa Martin
+- Craig Mottram
+- Stewart McSweyn
+- Peter Bol
+- Jessica Hull
+- Nova Peris
+- Patrick Johnson
+- Rohan Browning
+- Torrie Lewis
+- Matt Shirvington
+- Tamsyn Lewis
+- Debbie Flintoff-King
+- Glynis Nunn
+- Mitchell Watt
+- Jai Taurima
+- Tatiana Grigorieva
+- Dani Stevens — Dani Samuels
+- Kelsey-Lee Barber
+- Mackenzie Little
+- Warren Potent
 
 ### Tier 6: rare jackpots (1)
 

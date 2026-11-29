@@ -5,16 +5,16 @@ flavor: Every age prays to someone for money. The deep has been offered more coi
 rules: Any god, goddess, spirit, saint or legendary figure linked to wealth, luck, money, trade or fortune, from any culture.
 ---
 1 Plutus | Ploutos
-1 Fortuna | Lady Luck | Lady Fortune
+1 Fortuna | Lady Luck | Lady Fortune | Dame Fortune
 1 Mammon
-1 Lakshmi | Laxmi | Lakshmi Devi
+1 Lakshmi | Laxmi | Lakshmi Devi | Mahalakshmi | Lakshmee
 1~ Midas | King Midas :: A king cursed with the golden touch rather than a god, but fortune's poster boy. The deep counts it.
 2 Tyche
-2 Mercury
+2 Mercury | Mercurius
 2 Hermes
-2 Ganesha | Ganesh | Ganapati
-2 Kubera | Kuber
-2 Caishen | Cai Shen | Tsai Shen
+2 Ganesha | Ganesh | Ganapati | Ganpati | Vinayaka | Ganesa
+2 Kubera | Kuber | Kuvera | Vaishravana
+2 Caishen | Cai Shen | Tsai Shen | Tsai Shen Yeh | Choy Sun | God of Wealth | Chinese god of wealth | Zhao Gongming
 2 Daikokuten | Daikoku
 2 Ebisu
 2 Benzaiten | Benten
@@ -24,7 +24,7 @@ rules: Any god, goddess, spirit, saint or legendary figure linked to wealth, luc
 2 Hotei | Budai | Laughing Buddha
 2 Bishamonten | Bishamon
 2 Inari
-2~ Maneki-neko | Lucky cat | Beckoning cat :: A charm rather than a god, but it beckons the money in. The deep waves back.
+2~ Maneki-neko | Lucky cat | Beckoning cat | Waving cat | Fortune cat :: A charm rather than a god, but it beckons the money in. The deep waves back.
 2~ Leprechaun | Leprechauns :: A fairy with a pot of gold rather than a god. The deep chases rainbows too.
 2 Njord | Njörðr
 2 Freyr | Frey
@@ -44,11 +44,11 @@ rules: Any god, goddess, spirit, saint or legendary figure linked to wealth, luc
 3~ Pluto | Hades :: Lord of the underworld, where the gold and gems lie buried. The deep counts it.
 3~ Saint Matthew | St Matthew :: The tax collector who became an apostle, now patron saint of bankers. The deep allows it.
 3+~ Saint Nicholas / St Nicholas | Santa Claus / Santa :: Patron of pawnbrokers, with his three gold balls, and a giver of gifts. The deep allows it.
-3 Jambhala | Dzambhala
+3 Jambhala | Dzambhala | Zambala
 3 Vasudhara
-3 Pi Xiu | Pixiu
-3 Fu Lu Shou | Sanxing | Three Stars
-3 Money toad | Jin Chan | Three-legged toad
+3 Pi Xiu | Pixiu | Pi Yao
+3 Fu Lu Shou | Sanxing | Three Stars | Fu Lu Shou Sanxing | Three Star Gods
+3 Money toad | Jin Chan | Three-legged toad | Chan Chu | Lucky toad
 3 Mazu
 3 Tudi Gong | Earth god
 3~ Dokkaebi :: Korean goblins who shower gold on the good and mischief on the greedy. The deep allows them.
@@ -64,3 +64,5 @@ rules: Any god, goddess, spirit, saint or legendary figure linked to wealth, luc
 3 Bonus Eventus
 6 Juno Moneta | Moneta :: A title of Juno whose temple in ancient Rome held the mint. Her name gave us both the word money and the word mint.
 x God | Goddess | Money | Gold | Luck | Wealth | Rich | Fortune | Genie :: Which one? The deep wants a name.
+# Widened 29 Nov 2026
+4+ Ōkuninushi / Okuninushi | Kichijōten / Kichijoten | Ashtalakshmi | Dhana Lakshmi | Annapurna | Tirupati Balaji / Venkateswara / Balaji | Wenchang | Lu Xing | Fu Xing | Shou Xing | Huang Daxian / Wong Tai Sin | Fors Fortuna | Manannán mac Lir / Manannan | Rosmerta | Ek Chuah / Ek Chua | El Tío / El Tio / Tio | Exu / Eshu / Elegua / Eleggua / Legba / Papa Legba | Yemaya / Yemoja | Aje Shaluga | Al-Razzaq | Khidr / Al-Khidr | Gajalakshmi | Santoshi Mata | Shankha Nidhi | Padma Nidhi | Manibhadra | Ofuku / Okame | Saint Cajetan / San Cayetano | Saint Homobonus | Santa Muerte | Jesús Malverde / Malverde | Maximón / San Simón

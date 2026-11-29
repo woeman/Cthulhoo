@@ -6,81 +6,311 @@ Rules: Any television series made in Australia, from any era or genre, by its ti
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (152 answers)
+## Accepted now (384 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (8)
 
-- Neighbours
-- Home and Away
-- Bluey
-- Kath & Kim
-- MasterChef Australia — MasterChef
-- The Block
-- Play School
-- The Wiggles
+- Neighbours — Neighbors | Neighbours TV show | Neighbors TV
+- Home and Away — Home n Away | H&A
+- Bluey — Bluey Heeler | Bluey cartoon
+- Kath & Kim — Kath n Kim | Kath & Kim Australia
+- MasterChef Australia — MasterChef | Junior MasterChef | Junior MasterChef Australia | MasterChef Junior Australia | Celebrity MasterChef | MasterChef All Stars
+- The Block — The Block Australia | The Block Glasshouse
+- Play School — Play School Australia
+- The Wiggles — Wiggles TV | Ready Steady Wiggle | Wiggle Time
 
-### Tier 2: common (35)
+### Tier 2: common (265)
 
-- Skippy — Skippy the Bush Kangaroo
-- Prisoner — Prisoner Cell Block H
+- Skippy — Skippy the Bush Kangaroo | Skippy the bush kangeroo | The Adventures of Skippy
+- Prisoner — Prisoner Cell Block H | Cell Block H
 - A Country Practice
 - The Sullivans
 - Blue Heelers
 - Water Rats
-- McLeod's Daughters
+- McLeod's Daughters — McCleod's Daughters | McLeod Daughters
 - Packed to the Rafters
 - Offspring
-- Underbelly
-- Wentworth
+- Underbelly — Underbelly: Razor | Underbelly: A Tale of Two Cities | Underbelly: The Golden Mile | Underbelly: Badness | Underbelly: Squizzy | Underbelly: Vanishing Act | Underbelly Files
+- Wentworth — Wentworth Prison
 - Rake
 - The Secret Life of Us
 - Round the Twist
 - H2O: Just Add Water — H2O
-- Hey Hey It's Saturday — Hey Hey
-- Australian Survivor — Survivor
-- Married at First Sight — MAFS
-- The Bachelor — The Bachelorette | Bachelor in Paradise
+- Hey Hey It's Saturday — Hey Hey | Hey Hey it is Saturday
+- Australian Survivor — Survivor | Survivor Australia | Australian Survivor: All Stars
+- Married at First Sight — MAFS | Married at First Sight Australia | Married at 1st Sight | MAFS Australia
+- The Bachelor — The Bachelorette | Bachelor in Paradise | The Bachelor Australia | The Bachelorette Australia
 - My Kitchen Rules — MKR
 - Gogglebox — Gogglebox Australia
 - Hard Quiz
 - Have You Been Paying Attention? — HYBPA
-- The Chaser's War on Everything — The Chaser
-- Gruen — Gruen Transfer
+- The Chaser's War on Everything — The Chaser | CNNNN | The Chaser Decides | The Hamster Wheel
+- Gruen — Gruen Transfer | Gruen Planet | Gruen Nation
 - Mother and Son
 - Upper Middle Bogan
 - Utopia
 - Frontline
 - Summer Heights High
-- Housos
-- Fat Pizza
-- Mr Inbetween
+- Housos — Housos vs Authority
+- Fat Pizza — Fat Pizza vs Housos
+- Mr Inbetween — Mister Inbetween
 - Mystery Road
-- Jack Irish
+- Jack Irish — Jack Irish: Bad Debts
+- Fireflies
+- Grass Roots
+- Kath & Kimderella
+- Lowdown
+- The Librarians
+- Review with Myles Barlow
+- The Moodys
+- Very Small Business
+- Black Comedy
+- Get Krack!n
+- Get Krackin
+- The Hollowmen
+- Hamish & Andy's Gap Year
+- Hamish & Andy
+- True Story with Hamish & Andy — True Story
+- Hughesy We Have a Problem
+- Taskmaster Australia
+- Taskmaster AU
+- The Cheap Seats
+- Celebrity Name Game
+- Talkin' 'Bout Your Generation
+- Weekend Sunrise
+- Today Extra
+- Selling Houses Australia
+- Location Location Location Australia
+- House Rules
+- The Renovators
+- Room for Improvement
+- Hot Auctions
+- Bargain Hunt Australia
+- Gardening Australia
+- Behind the News — BTN
+- Foreign Correspondent
+- You Can't Ask That
+- Old People's Home for 4 Year Olds — Old People's Home for 4 Year Olds Australia
+- Ask the Doctor
+- Back Roads
+- Muster Dogs
+- War on Waste
+- Fight for Planet A
+- Australian Ninja Warrior — Ninja Warrior Australia
+- The Voice Australia
+- Australian Idol
+- Australia's Got Talent
+- X Factor Australia
+- Young Talent Time — YTT
+- The Masked Singer Australia
+- Dancing with the Stars Australia
+- Big Brother Australia
+- I'm a Celebrity... Get Me Out of Here! Australia
+- The Amazing Race Australia
+- The Biggest Loser Australia
+- The Farmer Wants a Wife
+- First Dates Australia
+- Lego Masters Australia
+- Instant Hotel
+- Beauty and the Geek Australia
+- The Mole Australia
+- SAS Australia
+- Alone Australia
+- The Traitors Australia
+- Love Island Australia
+- Seven Year Switch
+- Ready Steady Cook
+- Plate of Origin
+- Snackmasters
+- Zumbo's Just Desserts
+- Iron Chef Australia
+- Poh's Kitchen
+- The Cook and the Chef
+- Bert's Family Feud
+- Deal or No Deal Australia
+- The Price is Right Australia
+- Million Dollar Minute
+- The Rich List — The Rich List Australia
+- 1 vs 100
+- Letters and Numbers
+- Mastermind Australia
+- The Einstein Factor
+- Hard Quiz Kids
+- Australian Gladiators
+- The Great Australian Spelling Bee
+- The Great Australian Bake Off
+- Hotel Hotel
+- Bondi Vet
+- Bondi Ink
+- Highway Patrol
+- Nightmare Neighbour Next Door
+- Gold Coast Medical
+- Kings Cross ER
+- Embarrassing Bodies Down Under
+- Coastwatch
+- Bondi Rescue Bali
+- Outback Truckers
+- Outback Wrangler
+- Aussie Gold Hunters
+- The Real Housewives of Melbourne
+- The Real Housewives of Sydney
+- Cloudstreet
+- The Dismissal
+- The Man from Snowy River — Snowy River: The McGregor Saga
+- A Town Like Alice
+- The Shiralee
+- Power Without Glory
+- Against the Wind
+- The Last Bastion
+- The Petrov Affair
+- Division 4
+- Matlock Police
+- Cop Shop
+- Carson's Law
+- The Restless Years
+- Class of '74
+- Chopper Squad
+- Hampton Court
+- G.P.
+- Murder Call
+- Young Lions
+- Small Claims
+- Rescue Special Ops
+- East West 101
+- The Straits
+- Crownies
+- Janet King
+- House Husbands
+- Winners & Losers
+- Love Child
+- A Place to Call Home
+- Party Tricks
+- The Time of Our Lives
+- Hyde & Seek
+- Doctor Doctor
+- 800 Words
+- Five Bedrooms
+- Picnic at Hanging Rock
+- Stateless
+- The Unusual Suspects
+- Pine Gap
+- Mystery Road: Origin
+- Savage River
+- Significant Others
+- Ten Pound Poms
+- Erotic Stories
+- High Country
+- Thou Shalt Not Steal
+- Fake Gods
+- The Narrow Road to the Deep North
+- Ladies in Black
+- Return to Paradise
+- The Lost Flowers of Alice Hart
+- Last King of the Cross
+- Underbelly: The Hard Line
+- The Gloaming
+- Operation Buffalo
+- Why Are You Like This
+- Ms Represented
+- Shaun Micallef's On the Couch
+- Hungry Ghosts
+- Nowhere Boys
+- Mustangs FC
+- Little Lunch
+- The Day My Butt Went Psycho
+- MaveriX
+- Thalu
+- Bluey's Big Play
+- Kangaroo Beach
+- Beep and Mort
+- 100% Wolf — 100% Wolf: Legend of the Moonstone
+- Dorothy the Dinosaur
+- Giggle and Hoot
+- Hoopla Doopla
+- Mister Maker
+- Lah-Lah's Big Live Band
+- Emma!
+- The Hooley Dooleys
+- Here's Humphrey — Humphrey B. Bear
+- Fat Cat and Friends
+- Simon Townsend's Wonder World — Wonder World
+- The Curiosity Show
+- C/o The Bartons
+- The Henderson Kids
+- Pugwall
+- The Genie from Down Under
+- Spellbinder
+- Ocean Girl
+- The Girl from Tomorrow
+- Escape from Jupiter
+- Mirror, Mirror
+- Silversun
+- Worst Best Friends
+- Blue Water High
+- The Saddle Club
+- Wicked Science
+- The Elephant Princess
+- Lockie Leonard
+- Dead Gorgeous
+- The Sleepover Club
+- Mako: Island of Secrets — Mako Mermaids
+- Lightning Point
+- The Bureau of Magical Things
+- Grace Beside Me
+- Are You Tougher Than Your Ancestors
+- Living Black
+- Who Do You Think You Are? Australia
+- Go Back to Where You Came From
+- First Contact
+- Struggle Street
+- The Checkout
+- Hungry Beast
+- Good Game Spawn Point
+- The Big Breakfast
+- Countdown Revolution
+- In Melbourne Tonight — IMT
+- The Don Lane Show
+- The Graham Kennedy Show — Graham Kennedy's Coast to Coast
+- The Mike Walsh Show
+- Midday — Midday with Ray Martin
+- The Ernie Sigley Show
+- Tonight Live with Steve Vizard — Tonight Live
+- The Glass House
+- Spontaneous Combustion
+- The Sunday Footy Show
+- The Front Bar
+- Marngrook — The Marngrook Footy Show
+- The Back Page
+- Offsiders
+- Before the Game
+- Sports Tonight
+- Wide World of Sports — Wide World of Sport
+- Saturday Night Footy
 
-### Tier 3: known to fans (69)
+### Tier 3: known to fans (71)
 
-- Halifax f.p.
+- Halifax f.p. — Halifax | Halifax: Retribution
 - Total Control
 - Heartbreak High
 - Puberty Blues
 - Love My Way
 - Seachange
 - Romper Room
-- Hi-5
-- Bananas in Pyjamas — Bananas in Pajamas
+- Hi-5 — Hi Five
+- Bananas in Pyjamas — Bananas in Pajamas | B1 and B2
 - Sale of the Century
 - Wheel of Fortune
 - Family Feud
-- Millionaire Hot Seat — Who Wants to Be a Millionaire
-- The Chase Australia — The Chase
-- Better Homes and Gardens
+- Millionaire Hot Seat — Who Wants to Be a Millionaire | Hot Seat | Who Wants to Be a Millionaire Australia
+- The Chase Australia — The Chase | The Chase Aus
+- Better Homes and Gardens — BHG
 - Backyard Blitz
 - Getaway
 - Burke's Backyard
-- The Footy Show
-- A Current Affair
+- The Footy Show — The AFL Footy Show | The NRL Footy Show
+- A Current Affair — ACA
 - 60 Minutes
 - Four Corners
 - Australian Story
@@ -96,18 +326,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Comedy Company
 - Fast Forward
 - Full Frontal
-- The Late Show
-- Good News Week
+- The Late Show — The Late Show (Australia) | D-Generation
+- Good News Week — GNW
 - Spicks and Specks
 - Rockwiz
 - Countdown
-- The Micallef Programme — Mad as Hell | Shaun Micallef's Mad as Hell
+- The Micallef Programme — Mad as Hell | Shaun Micallef's Mad as Hell | The Micallef Program | Micallef
 - Wanted Down Under
 - Border Security
-- RPA
+- RPA — Royal Prince Alfred
 - Bondi Rescue
-- The Doctor Blake Mysteries — Doctor Blake
-- Miss Fisher's Murder Mysteries — Miss Fisher
+- The Doctor Blake Mysteries — Doctor Blake | Dr Blake | Dr Blake Mysteries
+- Miss Fisher's Murder Mysteries — Miss Fisher | Miss Fisher's Modern Murder Mysteries
 - City Homicide
 - Stingers
 - Police Rescue
@@ -118,7 +348,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bodyline
 - Brides of Christ
 - Kings in Grass Castles
-- Number 96
+- Number 96 — Number Ninety-Six
 - The Young Doctors
 - Sons and Daughters
 - E Street
@@ -126,10 +356,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Glenview High
 - Ship to Shore
 - Lift Off
-- Mortified
+- Mortified — Mortified (TV series)
 - Dance Academy
-- Blinky Bill
+- Blinky Bill — The Adventures of Blinky Bill | Blinky Bill's Extraordinary Excursion
 - Dot and the Kangaroo
+- Rage
+- Video Hits
 
 ### Tier 4: obscure (39)
 
@@ -138,12 +370,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Johnson and Friends
 - Totally Wild
 - Agro's Cartoon Connection — Agro
-- Cheez TV
+- Cheez TV — Cheez
 - Saturday Disney
-- Rove — Rove Live
-- Thank God You're Here
+- Rove — Rove Live | Rove McManus
+- Thank God You're Here — TGYH
 - Ja'mie: Private School Girl — Ja'mie
-- We Can Be Heroes
+- We Can Be Heroes — We Can Be Heroes: Finding the Australian of the Year
 - Angry Boys
 - Please Like Me
 - Rosehaven
@@ -167,8 +399,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bump
 - Diary of an Uber Driver
 - Deadloch
-- Boy Swallows Universe
-- Apple Cider Vinegar
+- Boy Swallows Universe — Boy Swallows the Universe
+- Apple Cider Vinegar — Apple Cider Vinegar (TV)
 - The Twelve
 - Population 11
 - Territory
