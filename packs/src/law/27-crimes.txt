@@ -1,0 +1,75 @@
+id: law-crimes
+text: Name a crime.
+flavor: There's only one crime down here: coming back up. Nobody has ever been charged.
+rules: Any criminal offence, serious or minor, by its legal or everyday name.
+section: Wrongs
+---
+1 Murder | Homicide | Killing
+1 Theft | Stealing | Larceny | Shoplifting | Shop theft
+1 Robbery | Armed robbery | Mugging | Bank robbery | Hold-up
+1 Burglary | Break and enter | Breaking and entering | Home invasion | Break-in
+1 Assault | Bashing | Battery | Grievous bodily harm | GBH | Actual bodily harm
+1 Fraud | Scam | Scamming | Embezzlement | Identity theft
+1 Arson | Setting fires | Lighting fires
+1 Kidnapping | Abduction
+1 Drug dealing | Drug trafficking | Drug possession | Drugs | Selling drugs
+1 Vandalism | Graffiti | Property damage | Criminal damage | Malicious damage
+2 Manslaughter
+2 Car theft | Stealing a car | Joyriding | Carjacking | Motor vehicle theft
+2 Speeding | Drink driving | Dangerous driving | Culpable driving
+2 Tax evasion
+2 Money laundering
+2 Bribery | Corruption | Bribing a public official
+2 Perjury | Lying under oath | Lying in court
+2 Forgery | Counterfeiting | Uttering
+2 Blackmail | Extortion
+2 Stalking
+2 Trespass | Trespassing
+2 Insider trading :: Insider trading is buying or selling shares using secret company information the market doesn't have.
+2 Hacking | Cybercrime | Computer hacking | Unauthorised access
+2 Smuggling | People smuggling | Contraband
+2 Treason :: Treason, betraying your own country, is the oldest serious crime in English law, dating to a 1351 statute.
+2 Espionage | Spying
+2 Terrorism
+2 Piracy
+2 Poaching | Illegal fishing | Wildlife trafficking
+2 Receiving stolen goods | Handling stolen goods | Fencing
+2 Contempt of court
+2 Hit and run
+2 Stealing from work | Employee theft | Theft from employer
+2 Trafficking | Human trafficking
+2 Cheating at gambling | Match fixing
+2 Animal cruelty
+2 Domestic violence | Family violence
+2 Harassment | Cyberbullying | Intimidation
+2 Affray | Riot | Brawling | Public fighting :: Affray is fighting in public so violently that a reasonable bystander would fear for their safety.
+2 Offensive behaviour | Offensive language | Disorderly conduct | Public nuisance
+2 Resisting arrest
+2 Obstructing police | Hindering police
+2 Escaping custody | Prison escape | Jailbreak
+2 Perverting the course of justice :: Perverting the course of justice covers lies, false evidence or anything else meant to wreck a fair trial.
+2 Wire fraud | Credit card fraud | Cheque fraud
+2 Fare evasion
+2 Littering | Illegal dumping
+2 Possessing a weapon | Carrying a knife | Unlicensed firearm
+2 Graffiti tagging
+2 Defamation :: Defamation is mostly a civil wrong in Australia, not a crime, though criminal defamation laws do exist.
+2 Breaking a court order | Breaching an AVO
+2 Elder abuse
+2 Price fixing | Cartel conduct :: Cartel conduct, like secret price fixing between rivals, can bring jail time in Australia since 2009.
+2 Wage theft :: Victoria made deliberate wage theft a crime in 2021. It became a federal crime from 1 January 2025.
+2 Jaywalking
+3 Sedition
+3 Bigamy :: Bigamy, marrying while already married, is a crime in Australia carrying up to five years in jail.
+3 Misprision of felony
+3 Conspiracy | Conspiracy to commit
+3 Accessory | Being an accessory | Aiding and abetting
+3 Larceny by trick
+3 Barratry
+3 Mutiny
+3 Simony
+3 Witchcraft :: The last person jailed under Britain's Witchcraft Act 1735 was the medium Helen Duncan, in 1944.
+3 Outlawry
+4 Embracery :: Embracery is the old crime of trying to bribe or sway a juror.
+4 Champerty | Maintenance :: Champerty was paying for someone else's lawsuit in return for a share of the winnings. Most Australian states have abolished it as a crime.
+6 Scolding | Common scold :: Being a "common scold", a woman who quarrelled in public, was a crime in England until 1967.

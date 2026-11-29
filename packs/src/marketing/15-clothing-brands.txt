@@ -1,0 +1,157 @@
+id: marketing-clothing-brands
+text: Name a clothing or fashion brand.
+flavor: Every season the fashions change. On the sea floor, the drowned wear what they wore last.
+rules: Any clothing, fashion or shoe label, high street or high end.
+section: Brands
+---
+1 Nike
+1 Adidas
+1 Zara
+1 H&M | H and M | Hennes & Mauritz
+1 Gucci
+1 Cotton On
+1 Levi's | Levis | Levi Strauss
+2 Uniqlo
+2 Gap
+2 Calvin Klein | CK
+2 Tommy Hilfiger | Tommy
+2 Ralph Lauren | Polo Ralph Lauren | Polo
+2 Lacoste
+2 Prada
+2 Louis Vuitton | LV
+2 Chanel
+2 Dior | Christian Dior
+2 Versace
+2 Armani | Giorgio Armani | Emporio Armani
+2 Burberry
+2 Hermès | Hermes
+2 Balenciaga
+2 Givenchy
+2 Saint Laurent | Yves Saint Laurent | YSL
+2 Dolce & Gabbana | Dolce and Gabbana | D&G
+2 Fendi
+2 Valentino
+2 Off-White | Off White
+2 Supreme
+2 Stüssy | Stussy
+2 Champion
+2 Converse
+2 Vans
+2 Dr. Martens | Dr Martens | Doc Martens | Docs
+2 R.M. Williams | RM Williams :: R.M. Williams started making boots in the 1930s in outback South Australia, helped by a bushman called Dollar Mick.
+2 Country Road
+2 Witchery
+2 Seed | Seed Heritage
+2 Sportsgirl
+2 Sportscraft
+2 Just Jeans
+2 Jay Jays
+2 Peter Alexander
+2 Bonds :: Bonds began in Sydney in 1915. Its Chesty singlet became one of Australia's best-known pieces of clothing.
+2 Kmart
+2 Target
+2 Big W
+2 Myer
+2 David Jones
+2 Rip Curl
+2 Billabong
+2 Quiksilver
+2 Mambo
+2 Ksubi
+2 Zimmermann
+2 Camilla
+2 Aje
+2 Scanlan Theodore
+2 Akubra :: Akubra hats are made from rabbit fur felt in Kempsey, New South Wales.
+2 UGG | Ugg | Uggs | Ugg boots
+2 Blundstone | Blunnies | Blundstones
+2 Crocs
+2 Birkenstock | Birkenstocks
+2 Havaianas
+2 Mossimo
+2 Forever New
+2 Glassons
+2 Decjuba
+2 Princess Polly
+2 Showpo
+2 Universal Store
+2 Glue Store
+2 Hype | Hype DC
+2 Shein
+2 Primark
+2 Topshop
+2 ASOS | Asos
+2 Mango
+2 Bershka
+2 Pull&Bear | Pull and Bear
+2 Abercrombie & Fitch | Abercrombie | A&F
+2 Hollister
+2 American Eagle
+2 Old Navy
+2 Banana Republic
+2 Diesel
+2 Guess
+2 Wrangler
+2 Lee
+2 Fred Perry
+2 Ben Sherman
+2 Superdry
+2 The North Face | North Face
+2 Patagonia
+2 Carhartt
+2 Dickies
+2 Timberland
+2 Moncler
+2 Canada Goose
+2 Stone Island
+2 Hugo Boss | Boss
+2 Michael Kors
+2 Coach
+2 Kate Spade
+2 Marc Jacobs
+2 Alexander McQueen | McQueen
+2 Vivienne Westwood | Westwood
+2 Stella McCartney
+2 Miu Miu
+2 Bottega Veneta | Bottega
+2 Lululemon
+2 Gymshark
+2 Lorna Jane
+2 Peter Jackson
+2 Tarocash
+2 Rodd & Gunn | Rodd and Gunn
+2 Gazman
+2 Politix
+2 Saba
+2 Trenery
+2 Jeanswest
+2 Rivers
+2 Millers
+2 Katies
+2 Noni B
+2 Best & Less | Best and Less
+2 Lowes
+2 Cue
+2 Veronika Maine
+2 Oroton
+2 Mimco
+2 Jag
+2 Esprit
+2 Benetton | United Colors of Benetton
+2 Fila
+2 Kappa
+3 Bally | Ferragamo | Salvatore Ferragamo | Tod's | Loro Piana | Brunello Cucinelli
+3 Comme des Garçons | Comme des Garcons | CDG
+3 Issey Miyake | Yohji Yamamoto
+3 Bape | A Bathing Ape
+3 Jil Sander | Acne Studios | Maison Margiela | Margiela
+3 Ted Baker | Paul Smith | Reiss | Jigsaw | Whistles
+3 Lee Mathews | Dion Lee | Romance Was Born | Sass & Bide | Sass and Bide
+3 Speedo
+3 Jantzen
+3 Hard Yakka | KingGee | King Gee | Stubbies :: Stubbies shorts, launched in 1972, became the uniform of the Aussie bloke in summer.
+4 Fletcher Jones :: Fletcher Jones made trousers in Warrnambool for decades and was known for sharing ownership with its staff.
+4 Pelaco
+5 Prue Acton | Jenny Bannister | Trent Nathan | Carla Zampatti :: Carla Zampatti, who arrived from Italy as a girl, built one of Australia's best-known fashion houses from 1965.
+6 Worth | House of Worth | Charles Frederick Worth :: Charles Frederick Worth, an Englishman in Paris, is called the father of haute couture. From 1858 he put his name on the clothes he designed.
+x Coles | Woolworths | Bunnings | Officeworks :: That shop sells plenty, but it isn't a clothing brand.

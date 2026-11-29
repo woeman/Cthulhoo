@@ -1,0 +1,53 @@
+id: accounting-revenue-sources
+text: Name a way a business earns money.
+flavor: Money flows in, money flows out. Some businesses earn it from the living. Some, from the drowned.
+rules: Any common source of revenue or income for a business.
+section: Starters
+---
+1 Sales | Selling products | Selling goods | Sales revenue | Product sales | Selling things | Retail sales
+1 Services | Selling services | Service fees | Fees | Consulting | Labour | Charging for services
+1 Subscriptions | Subscription | Monthly fees | Memberships | Membership fees | Recurring revenue
+1 Advertising | Ads | Ad revenue | Selling ads | Advertising revenue | Sponsored posts
+1 Rent | Rental income | Renting out property | Leasing | Lease income | Hire | Equipment hire
+2 Interest | Interest income | Bank interest | Lending money | Loans
+2 Commission | Commissions | Brokerage | Finder's fee | Referral fees | Affiliate fees | Affiliate marketing
+2 Royalties | Licensing | Licence fees | Licensing fees | Patent royalties | Franchise fees | Franchising
+2 Dividends | Investment income | Investments | Shares
+2 Sponsorship | Sponsorships | Sponsors | Naming rights
+2 Donations | Grants | Government grants | Funding | Fundraising | Crowdfunding
+2 Ticket sales | Tickets | Admission | Entry fees | Door charge | Cover charge
+2 Delivery fees | Shipping fees | Booking fees | Service charges | Surcharges | Convenience fees
+2 In-app purchases | Microtransactions | Loot boxes | Downloads | App sales
+2 Selling data | Data sales
+2 Tips | Tipping | Gratuities
+2 Late fees | Fines | Penalties | Overdue fees
+2 Gift cards | Vouchers | Gift vouchers
+2 Selling assets | Asset sales | Selling equipment | Selling property | Capital gains | Gain on sale
+2 Tuition | Course fees | Training fees | Workshops
+2 Consulting fees | Advisory fees | Retainers | Retainer
+2 Parking fees | Parking
+2 Tolls | Road tolls
+2 Transaction fees | Card fees | Merchant fees | Payment fees
+2 Warranties | Extended warranties | Insurance | Insurance premiums | Premiums
+2 Freemium | Premium upgrades | Upgrades
+2 Commission on sales | Marketplace fees | Platform fees | Listing fees
+2 Events | Event hosting | Functions | Catering
+2 Merchandise | Merch | Merch sales
+2 Repairs | Maintenance | Servicing
+2 Installation | Setup fees
+2 Exports | Selling overseas
+2 Wholesale | Selling to shops | Distribution
+2 Recycling | Scrap | Selling scrap
+2 Government contracts | Tenders | Contracts
+2 Ad-supported | Paywall | Pay-per-view | Pay per view
+2 Rebates | Cashback | Tax refunds | Tax incentives | Subsidies
+3 Breakage :: Breakage is money from gift cards and vouchers that are never used. Businesses get to keep it.
+6 Float income | Float | Interest on customer money :: Some businesses, like insurers, earn interest on money they hold before paying claims. Warren Buffett built Berkshire Hathaway on this "float".
+3 Spread | Bid-ask spread | Currency spread | Exchange fees | FX margin
+3 Carbon credits | Selling carbon credits
+3 Transfer fees | Player sales
+3 Landing fees | Port charges | Airport fees
+3 Mining | Selling minerals | Selling crops | Farming
+4 Seigniorage :: Seigniorage is the profit a government makes from making money: a coin costs less to mint than it is worth.
+5 Bottle deposits | Container refunds
+x Stealing | Theft | Fraud | Robbery :: That's a way to earn a prison sentence, not revenue.

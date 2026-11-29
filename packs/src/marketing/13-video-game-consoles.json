@@ -1,0 +1,1470 @@
+{
+ "id": "marketing-video-game-consoles",
+ "text": "Name a video game console.",
+ "category": "misc",
+ "flavor": "Little boxes glow in dark bedrooms, and go on whispering long after the lights are out.",
+ "rules": "Home consoles and handhelds, past or present. Computers and phones don't count.",
+ "answers": [
+  {
+   "answer": "PlayStation 5",
+   "aliases": [
+    "PS5",
+    "PS5 Pro",
+    "PS5 Slim",
+    "PS5 Digital Edition",
+    "PlayStation 5 Pro",
+    "PlayStation 5 Slim",
+    "Sony PlayStation 5",
+    "PlayStation Five",
+    "Sony PS5"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "PlayStation 4",
+   "aliases": [
+    "PS4",
+    "PS4 Pro",
+    "PS4 Slim",
+    "PlayStation 4 Pro",
+    "Sony PlayStation 4",
+    "PlayStation Four",
+    "Sony PS4",
+    "PlayStation Pro"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "PlayStation",
+   "aliases": [
+    "PS1",
+    "PSX",
+    "PSone",
+    "PlayStation 1",
+    "Sony PlayStation",
+    "PS",
+    "Sony PlayStation 1",
+    "Original PlayStation",
+    "PlayStation One",
+    "Sony PS1"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Nintendo Switch",
+   "aliases": [
+    "Switch",
+    "Switch Lite",
+    "Switch OLED",
+    "Nintendo Switch Lite",
+    "Nintendo Switch OLED",
+    "Switch OLED Model",
+    "Nintendo Switch OLED Model",
+    "NX",
+    "Switch Nintendo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Xbox",
+   "aliases": [
+    "Original Xbox",
+    "Microsoft Xbox",
+    "Xbox Classic",
+    "OG Xbox",
+    "Xbox original",
+    "First Xbox"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Xbox 360",
+   "aliases": [
+    "X360",
+    "360",
+    "Xbox 360 S",
+    "Xbox 360 E",
+    "Xbox 360 Slim",
+    "Microsoft Xbox 360",
+    "Xbox Three Sixty",
+    "Xbox 360 Elite",
+    "Xbox 360 Arcade",
+    "Xbox 360 Pro"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Wii",
+   "aliases": [
+    "Nintendo Wii",
+    "Revolution",
+    "Wii Mini",
+    "Nintendo Revolution",
+    "Wii Family Edition",
+    "Wee"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Game Boy",
+   "aliases": [
+    "Game Boy Pocket",
+    "DMG",
+    "Original Game Boy",
+    "Game Boy Classic",
+    "Nintendo Game Boy",
+    "Game Boy Light",
+    "Game Boy original"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "PlayStation 2",
+   "aliases": [
+    "PS2",
+    "PS2 Slim",
+    "Sony PlayStation 2",
+    "PS2 Fat",
+    "PlayStation Two",
+    "PlayStation 2 Slim",
+    "Sony PS2"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "PlayStation 3",
+   "aliases": [
+    "PS3",
+    "PS3 Slim",
+    "Sony PlayStation 3",
+    "PS3 Super Slim",
+    "PlayStation Three",
+    "Sony PS3"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Xbox One",
+   "aliases": [
+    "Xbone",
+    "Xbox One X",
+    "Xbox One S",
+    "XB1",
+    "Microsoft Xbox One",
+    "Xbox One S All-Digital"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Xbox Series X",
+   "aliases": [
+    "Xbox Series S",
+    "Series X",
+    "Series S",
+    "Xbox Series",
+    "Xbox Series X|S",
+    "Xbox Series X and S",
+    "XSX",
+    "Microsoft Xbox Series X"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nintendo Switch 2",
+   "aliases": [
+    "Switch 2",
+    "Switch Two",
+    "Nintendo Switch Two"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wii U",
+   "aliases": [
+    "Nintendo Wii U"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "GameCube",
+   "aliases": [
+    "Nintendo GameCube",
+    "GCN",
+    "NGC",
+    "Panasonic Q"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nintendo 64",
+   "aliases": [
+    "N64",
+    "Ultra 64",
+    "Nintendo Ultra 64",
+    "Nintendo sixtyfour"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "SNES",
+   "aliases": [
+    "Super Nintendo",
+    "Super Nintendo Entertainment System",
+    "Super NES",
+    "Super Famicom",
+    "SFC"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "NES",
+   "aliases": [
+    "Nintendo Entertainment System",
+    "Famicom",
+    "Family Computer",
+    "Nintendo Famicom",
+    "Original Nintendo",
+    "AV Famicom",
+    "Twin Famicom",
+    "Nintendo original"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Game Boy Advance",
+   "aliases": [
+    "GBA",
+    "Game Boy Advance SP",
+    "Game Boy Micro",
+    "GBA SP",
+    "Nintendo Game Boy Advance",
+    "GBA Micro"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nintendo DS",
+   "aliases": [
+    "DS",
+    "DS Lite",
+    "DSi",
+    "Nintendo DSi",
+    "Nintendo DS Lite",
+    "NDS",
+    "DSi XL",
+    "Nintendo DSi XL",
+    "DS Phat",
+    "Original DS"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nintendo 3DS",
+   "aliases": [
+    "3DS",
+    "2DS",
+    "Nintendo 2DS",
+    "New Nintendo 3DS",
+    "3DS XL",
+    "Nintendo 3DS XL",
+    "New 3DS",
+    "New 3DS XL",
+    "2DS XL",
+    "New 2DS XL",
+    "New Nintendo 3DS XL",
+    "New Nintendo 2DS XL",
+    "Nintendo 2DS XL"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "PSP",
+   "aliases": [
+    "PlayStation Portable",
+    "PSP Go",
+    "PSP Street",
+    "PSP-1000",
+    "PSP-2000",
+    "PSP-3000",
+    "Sony PSP"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mega Drive",
+   "aliases": [
+    "Sega Mega Drive",
+    "Genesis",
+    "Sega Genesis",
+    "Genesis Nomad",
+    "Sega Genesis Model 2",
+    "Mega Drive 2",
+    "Mega Drive II",
+    "Mega Drive 3",
+    "Sega Mega Drive 2",
+    "Genesis 2",
+    "Genesis 3",
+    "Sega Genesis 2"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dreamcast",
+   "aliases": [
+    "Sega Dreamcast"
+   ],
+   "tier": 2,
+   "lore": "The last console Sega built to rival Sony and Nintendo. Production ended in 2001, and Sega turned to making games for its rivals."
+  },
+  {
+   "answer": "Atari 2600",
+   "aliases": [
+    "Atari VCS",
+    "VCS",
+    "Atari",
+    "2600",
+    "Atari 2600 Jr",
+    "Heavy Sixer",
+    "Atari Video Computer System",
+    "Sears Video Arcade",
+    "Atari CX2600"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Steam Deck",
+   "aliases": [
+    "Steam Deck OLED",
+    "Steam Deck LCD",
+    "Valve Steam Deck"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A computer in a console's clothing, and computers do not count. The deep has decided not to notice. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "PlayStation Vita",
+   "aliases": [
+    "PS Vita",
+    "Vita",
+    "PS Vita Slim",
+    "Vita Slim",
+    "Sony Vita",
+    "PSV",
+    "Vite"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Game Boy Color",
+   "aliases": [
+    "GBC",
+    "Game Boy Colour",
+    "Nintendo Game Boy Color"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Master System",
+   "aliases": [
+    "Sega Master System",
+    "Sega Mark III",
+    "Mark III",
+    "SMS",
+    "Master System II",
+    "Sega Master System II"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sega Saturn",
+   "aliases": [
+    "Saturn",
+    "V-Saturn",
+    "Hi-Saturn"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Game Gear",
+   "aliases": [
+    "Sega Game Gear"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Atari Jaguar",
+   "aliases": [
+    "Jaguar",
+    "Jag"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Neo Geo",
+   "aliases": [
+    "Neo Geo AES",
+    "Neo Geo Advanced Entertainment System",
+    "SNK Neo Geo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Magnavox Odyssey",
+   "aliases": [
+    "Odyssey",
+    "Odyssey 100",
+    "Brown Box"
+   ],
+   "tier": 3,
+   "lore": "The first home video game console, from 1972. It had no sound, and players stuck overlays on the TV screen."
+  },
+  {
+   "answer": "Virtual Boy",
+   "aliases": [
+    "Nintendo Virtual Boy",
+    "VUE"
+   ],
+   "tier": 4,
+   "lore": "Nintendo's red-on-black 3D console of 1995, one of its biggest flops."
+  },
+  {
+   "answer": "Game & Watch",
+   "aliases": [
+    "Nintendo Game & Watch",
+    "Game & Watch Super Mario Bros.",
+    "Game and Watch Zelda"
+   ],
+   "tier": 4,
+   "lore": "Nintendo's 1980 pocket games, inspired, it is said, by a bored commuter fiddling with a calculator."
+  },
+  {
+   "answer": "Sega CD",
+   "aliases": [
+    "Mega-CD",
+    "Sega Mega-CD"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sega 32X",
+   "aliases": [
+    "32X",
+    "Super 32X",
+    "Genesis 32X",
+    "Mega Drive 32X",
+    "Mega 32X"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Atari 5200",
+   "aliases": [
+    "5200",
+    "Atari 5200 SuperSystem"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Atari 7800",
+   "aliases": [
+    "7800",
+    "Atari 7800 ProSystem",
+    "ProSystem"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Atari Lynx",
+   "aliases": [
+    "Lynx",
+    "Lynx II",
+    "Atari Lynx II"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Intellivision",
+   "aliases": [
+    "Mattel Intellivision",
+    "Intellivision II",
+    "INTV"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "ColecoVision",
+   "aliases": [
+    "Coleco"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "TurboGrafx-16",
+   "aliases": [
+    "TurboGrafx",
+    "PC Engine",
+    "TG-16",
+    "PC Engine CoreGrafx",
+    "CoreGrafx"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "3DO",
+   "aliases": [
+    "3DO Interactive Multiplayer",
+    "Panasonic 3DO",
+    "Panasonic FZ-1",
+    "Goldstar 3DO",
+    "Panasonic 3DO FZ-1"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "CD-i",
+   "aliases": [
+    "Philips CD-i",
+    "Compact Disc Interactive",
+    "Philips CD-i 210"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "N-Gage",
+   "aliases": [
+    "Nokia N-Gage",
+    "N-Gage QD",
+    "Nokia N-Gage QD"
+   ],
+   "tier": 4,
+   "lore": "Nokia's 2003 phone and console in one, mocked as the taco for its shape."
+  },
+  {
+   "answer": "Ouya",
+   "tier": 4
+  },
+  {
+   "answer": "Stadia",
+   "aliases": [
+    "Google Stadia"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A streaming service Google switched off in 2023. The controller was the console, apparently. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Meta Quest",
+   "aliases": [
+    "Oculus Quest",
+    "Quest",
+    "Meta Quest 2",
+    "Meta Quest 3",
+    "Meta Quest 3S",
+    "Quest 2",
+    "Quest 3",
+    "Quest 3S",
+    "Oculus Quest 2",
+    "Meta Quest Pro",
+    "Quest Pro",
+    "Oculus",
+    "Oculus Go"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A headset you strap to your face. A console, if your face is the television. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "ROG Ally",
+   "aliases": [
+    "Asus ROG Ally",
+    "ROG Xbox Ally",
+    "Xbox Ally",
+    "ROG Ally X",
+    "Asus ROG Ally X"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A computer in a console's clothing, and computers do not count. The deep has decided not to notice. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "PlayStation Portal",
+   "aliases": [
+    "PS Portal"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "It plays nothing by itself: it streams from a PlayStation in the next room. Counted, remotely."
+    }
+   ]
+  },
+  {
+   "answer": "Steam Machine",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A gaming computer shaped like a console and sold as one. The deep accepts the disguise. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Nvidia Shield",
+   "aliases": [
+    "Shield TV",
+    "Nvidia Shield TV",
+    "Shield Portable",
+    "Nvidia Shield Portable",
+    "Shield"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "An Android box that plays games and mostly streams television. The deep is being kind. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Lenovo Legion Go",
+   "aliases": [
+    "Legion Go",
+    "Legion Go S"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A computer in a console's clothing, and computers do not count. The deep has decided not to notice. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Vectrex",
+   "tier": 5,
+   "lore": "A 1982 console with its own built-in screen, drawing in glowing vector lines."
+  },
+  {
+   "answer": "Channel F",
+   "aliases": [
+    "Fairchild Channel F"
+   ],
+   "tier": 5,
+   "lore": "Fairchild's 1976 console, the first to play games from swappable cartridges."
+  },
+  {
+   "answer": "Neo Geo Pocket",
+   "aliases": [
+    "Neo Geo Pocket Color",
+    "NGPC",
+    "Neo Geo Pocket Colour"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Amiga CD32",
+   "aliases": [
+    "CD32"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SG-1000",
+   "aliases": [
+    "Sega SG-1000"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sega Nomad",
+   "aliases": [
+    "Nomad"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sega Pico",
+   "aliases": [
+    "Pico",
+    "Kids Computer Pico"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "WonderSwan",
+   "aliases": [
+    "WonderSwan Color",
+    "SwanCrystal"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Game.com",
+   "aliases": [
+    "Tiger Game.com"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Famicom Disk System",
+   "tier": 5
+  },
+  {
+   "answer": "Playdate",
+   "tier": 5,
+   "lore": "A little yellow handheld from Panic, played partly with a crank."
+  },
+  {
+   "answer": "Evercade",
+   "aliases": [
+    "Evercade VS",
+    "Evercade EXP"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Analogue Pocket",
+   "tier": 5
+  },
+  {
+   "answer": "Home Pong",
+   "aliases": [
+    "Pong"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Coleco Telstar",
+   "aliases": [
+    "Telstar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bally Astrocade",
+   "tier": 5
+  },
+  {
+   "answer": "Amstrad GX4000",
+   "tier": 5
+  },
+  {
+   "answer": "Pokémon Mini",
+   "tier": 5
+  },
+  {
+   "answer": "Odyssey 2",
+   "aliases": [
+    "Magnavox Odyssey 2",
+    "Videopac",
+    "Philips Videopac"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Color TV-Game",
+   "tier": 5
+  },
+  {
+   "answer": "Microvision",
+   "aliases": [
+    "Milton Bradley Microvision",
+    "MB Microvision"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Neo Geo CD",
+   "tier": 5
+  },
+  {
+   "answer": "TurboExpress",
+   "tier": 5
+  },
+  {
+   "answer": "NES Classic",
+   "aliases": [
+    "NES Mini",
+    "NES Classic Edition",
+    "Famicom Mini",
+    "Nintendo Classic Mini"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SNES Classic",
+   "aliases": [
+    "SNES Mini",
+    "Super NES Classic"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mega Drive Mini",
+   "aliases": [
+    "Genesis Mini",
+    "Sega Mega Drive Mini"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "PlayStation Classic",
+   "tier": 5
+  },
+  {
+   "answer": "64DD",
+   "aliases": [
+    "Nintendo 64DD",
+    "N64DD",
+    "64 Disk Drive"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Satellaview",
+   "tier": 5
+  },
+  {
+   "answer": "iQue Player",
+   "aliases": [
+    "iQue"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "PlayStation TV",
+   "aliases": [
+    "PS TV",
+    "Vita TV",
+    "PlayStation Vita TV"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Atari XEGS",
+   "aliases": [
+    "XE Game System",
+    "Atari XE Game System",
+    "XEGS"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Atari Jaguar CD",
+   "aliases": [
+    "Jaguar CD"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Atari 2600+",
+   "tier": 5
+  },
+  {
+   "answer": "Atari Flashback",
+   "aliases": [
+    "Atari Flashback 2"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "PC-FX",
+   "aliases": [
+    "NEC PC-FX"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SuperGrafx",
+   "aliases": [
+    "PC Engine SuperGrafx"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "TurboDuo",
+   "aliases": [
+    "PC Engine Duo"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "TurboGrafx-CD",
+   "aliases": [
+    "PC Engine CD-ROM²",
+    "PC Engine CD"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "PC Engine Mini",
+   "aliases": [
+    "TurboGrafx-16 Mini",
+    "PC Engine CoreGrafx Mini"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Neo Geo X",
+   "tier": 5
+  },
+  {
+   "answer": "Neo Geo Mini",
+   "tier": 5
+  },
+  {
+   "answer": "Atari VCS 2021",
+   "aliases": [
+    "New Atari VCS"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Playdia",
+   "aliases": [
+    "Bandai Playdia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mattel HyperScan",
+   "aliases": [
+    "HyperScan"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Coleco Gemini",
+   "tier": 5
+  },
+  {
+   "answer": "Emerson Arcadia 2001",
+   "aliases": [
+    "Arcadia 2001"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Entex Adventure Vision",
+   "aliases": [
+    "Adventure Vision"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cassette Vision",
+   "aliases": [
+    "Epoch Cassette Vision"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Super Cassette Vision",
+   "aliases": [
+    "Epoch Super Cassette Vision"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Casio Loopy",
+   "aliases": [
+    "Loopy"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Casio PV-1000",
+   "aliases": [
+    "PV-1000"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tiger R-Zone",
+   "aliases": [
+    "R-Zone"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "GP32",
+   "aliases": [
+    "GamePark 32"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "GP2X",
+   "aliases": [
+    "GamePark GP2X",
+    "GP2X Wiz"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pandora",
+   "aliases": [
+    "OpenPandora",
+    "Pyra"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tapwave Zodiac",
+   "tier": 5
+  },
+  {
+   "answer": "GameStick",
+   "aliases": [
+    "PlayJam GameStick"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "MSI Claw",
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A computer in a console's clothing, and computers do not count. The deep has decided not to notice. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Ayaneo",
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A computer in a console's clothing, and computers do not count. The deep has decided not to notice. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "GPD Win",
+   "aliases": [
+    "GPD"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A computer in a console's clothing, and computers do not count. The deep has decided not to notice. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Miyoo Mini",
+   "aliases": [
+    "Miyoo"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Retroid Pocket",
+   "aliases": [
+    "Retroid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Anbernic",
+   "aliases": [
+    "Anbernic RG35XX",
+    "RG35XX"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Polymega",
+   "tier": 5
+  },
+  {
+   "answer": "Analogue Super Nt",
+   "aliases": [
+    "Super Nt"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Analogue Duo",
+   "tier": 5
+  },
+  {
+   "answer": "Analogue 3D",
+   "tier": 5
+  },
+  {
+   "answer": "RetroN 5",
+   "aliases": [
+    "Hyperkin RetroN",
+    "RetroN"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nex Playground",
+   "tier": 5
+  },
+  {
+   "answer": "Logitech G Cloud",
+   "aliases": [
+    "G Cloud"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A handheld for streaming games from somewhere else. A console at long distance. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Razer Edge",
+   "tier": 5
+  },
+  {
+   "answer": "Zeebo",
+   "tier": 5
+  },
+  {
+   "answer": "V.Smile",
+   "aliases": [
+    "VTech V.Smile"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Leapster",
+   "aliases": [
+    "LeapFrog Leapster"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "RCA Studio II",
+   "aliases": [
+    "Studio II"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "APF MP1000",
+   "aliases": [
+    "APF M1000"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Interton VC 4000",
+   "aliases": [
+    "VC 4000"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pioneer LaserActive",
+   "aliases": [
+    "LaserActive"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Super A'Can",
+   "aliases": [
+    "Funtech Super A'Can"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Memorex VIS",
+   "aliases": [
+    "Tandy VIS"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "FM Towns Marty",
+   "aliases": [
+    "FM Towns"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Advanced Pico Beena",
+   "aliases": [
+    "Beena"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sega Mega Jet",
+   "aliases": [
+    "Mega Jet"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sega Multi-Mega",
+   "aliases": [
+    "Multi-Mega",
+    "Sega CDX",
+    "CDX"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Game Gear Micro",
+   "tier": 5
+  },
+  {
+   "answer": "Dendy",
+   "tier": 5
+  },
+  {
+   "answer": "Capcom Home Arcade",
+   "tier": 5
+  },
+  {
+   "answer": "Nuon",
+   "tier": 5
+  },
+  {
+   "answer": "Sega Genesis Mini 2",
+   "aliases": [
+    "Mega Drive Mini 2"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Watara Supervision",
+   "aliases": [
+    "Supervision",
+    "QuickShot Supervision"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mega Duck",
+   "aliases": [
+    "Cougar Boy"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gamate",
+   "aliases": [
+    "Bit Corporation Gamate"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "LeapFrog Didj",
+   "aliases": [
+    "Didj"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "XaviXPORT",
+   "aliases": [
+    "Xavix"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Action Max",
+   "tier": 5
+  },
+  {
+   "answer": "RDI Halcyon",
+   "aliases": [
+    "Halcyon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pippin",
+   "aliases": [
+    "Apple Pippin",
+    "Bandai Pippin",
+    "Pippin Atmark"
+   ],
+   "tier": 6,
+   "lore": "Apple's 1996 games console, made with Bandai. It sold only about 42,000."
+  },
+  {
+   "answer": "Gizmondo",
+   "tier": 6,
+   "lore": "A 2005 handheld that sold poorly. One of its executives later wrecked a Ferrari Enzo in Malibu at a reported 162 mph."
+  },
+  {
+   "answer": "PocketStation",
+   "tier": 6,
+   "lore": "A memory card with its own little screen, sold only in Japan for the first PlayStation."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Nintendo",
+   "aliases": [
+    "Sony",
+    "Microsoft",
+    "Sega",
+    "Valve",
+    "Bandai",
+    "Nokia",
+    "Magnavox"
+   ],
+   "reason": "A maker, not a console. Name the machine."
+  },
+  {
+   "answer": "Commodore 64",
+   "aliases": [
+    "C64",
+    "ZX Spectrum",
+    "Spectrum",
+    "Amiga",
+    "BBC Micro",
+    "Amstrad CPC",
+    "MSX",
+    "Apple II",
+    "Atari ST",
+    "Amiga 500",
+    "Amiga 1200",
+    "Commodore Amiga",
+    "Amstrad",
+    "Atari 800",
+    "Acorn Electron",
+    "ZX81",
+    "VIC-20",
+    "Commodore 128",
+    "TRS-80",
+    "Apple IIe",
+    "Sinclair Spectrum"
+   ],
+   "reason": "A home computer, not a console."
+  },
+  {
+   "answer": "PC",
+   "aliases": [
+    "Gaming PC",
+    "Computer",
+    "Mac",
+    "Laptop",
+    "iPad",
+    "iPhone",
+    "Smartphone",
+    "Phone",
+    "Android",
+    "Raspberry Pi",
+    "Chromebook",
+    "Windows PC",
+    "Gaming laptop",
+    "Mobile",
+    "Mobile phone",
+    "Tablet"
+   ],
+   "reason": "A computer, not a console."
+  },
+  {
+   "answer": "Arcade machine",
+   "aliases": [
+    "Arcade",
+    "Arcade cabinet",
+    "Pinball",
+    "Pinball machine"
+   ],
+   "reason": "An arcade cabinet, not a console."
+  },
+  {
+   "answer": "Tamagotchi",
+   "reason": "A digital pet, not a games console."
+  },
+  {
+   "answer": "PlayStation 6",
+   "aliases": [
+    "PS6"
+   ],
+   "reason": "Not out yet."
+  },
+  {
+   "answer": "Xbox 720",
+   "reason": "A rumoured name. It launched as the Xbox One."
+  },
+  {
+   "answer": "Nintendo PlayStation",
+   "aliases": [
+    "SNES CD",
+    "Super NES CD-ROM",
+    "Super Nintendo CD"
+   ],
+   "reason": "A Sony and Nintendo prototype that never launched. A surviving unit sold for $360,000 in 2020."
+  },
+  {
+   "answer": "Tetris",
+   "aliases": [
+    "Mario",
+    "Sonic",
+    "Zelda",
+    "Pokemon",
+    "Minecraft",
+    "Fortnite",
+    "Pac-Man"
+   ],
+   "reason": "A game, not a console."
+  },
+  {
+   "answer": "Steam",
+   "aliases": [
+    "Steam store"
+   ],
+   "reason": "A games shop and launcher. Its handheld, the Steam Deck, would count."
+  },
+  {
+   "answer": "Kinect",
+   "aliases": [
+    "Xbox Kinect",
+    "PlayStation Move",
+    "PlayStation VR",
+    "PSVR",
+    "PSVR2",
+    "PlayStation VR2",
+    "Oculus Rift",
+    "HTC Vive",
+    "Vive",
+    "Valve Index",
+    "EyeToy",
+    "Wii Fit",
+    "Wii Balance Board",
+    "Power Glove",
+    "Game Genie"
+   ],
+   "reason": "An accessory. It needs a console or a computer behind it."
+  },
+  {
+   "answer": "Game Pass",
+   "aliases": [
+    "Xbox Game Pass",
+    "xCloud",
+    "Xbox Cloud Gaming",
+    "GeForce Now",
+    "Amazon Luna",
+    "Luna",
+    "PlayStation Plus",
+    "PS Plus",
+    "Xbox Live",
+    "Nintendo Switch Online",
+    "Apple Arcade"
+   ],
+   "reason": "A service, not a machine."
+  }
+ ],
+ "section": "Brands"
+}

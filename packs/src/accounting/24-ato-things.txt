@@ -1,0 +1,70 @@
+id: accounting-ato-things
+text: Name a form, number or system you deal with at the Australian Taxation Office.
+flavor: The tax office remembers everyone. Even the drowned still get a letter every July.
+rules: Any form, number, return, scheme or online system commonly used with the ATO.
+section: Recording
+---
+1 Tax return | Income tax return | Return | Annual tax return | Individual tax return
+1 Tax file number | TFN
+1 ABN | Australian Business Number
+1 myGov | MyGov | My Gov
+1 myTax | MyTax | My Tax
+1 GST | Goods and services tax
+2 BAS | Business activity statement | Activity statement
+2 PAYG | PAYG withholding | PAYG instalments | Pay as you go
+2 Income statement | Payment summary | Group certificate :: Workers once got a paper "group certificate" from their boss each year. Now it's an income statement in myGov.
+2 Single Touch Payroll | STP :: Since 2019 most employers report pay and super to the ATO each payday through Single Touch Payroll.
+2 Notice of assessment | Assessment
+2 Tax refund | Refund
+2 Tax debt | Tax bill | Payment plan
+2 Superannuation | Super | Super guarantee | SG | Super Guarantee Charge | SGC
+2 TFN declaration | Tax file number declaration
+2 Medicare levy | Medicare levy surcharge | MLS
+2 HECS | HELP | HECS-HELP | HELP debt | Study loan
+2 Capital gains tax | CGT
+2 Fringe benefits tax | FBT | FBT return
+2 Company tax return | Company tax
+2 Trust tax return | Partnership tax return
+2 Instant asset write-off
+2 Deductions | Tax deductions | Work-related expenses
+2 Tax agent | Registered tax agent | Accountant | Tax Practitioners Board | TPB
+2 ATO app | ATO online | Online services | Online services for business
+2 Superannuation guarantee | Choice of fund | Super stapling | Stapled super fund
+2 Lost super | Unclaimed super | Consolidating super | Super consolidation
+2 Audit | ATO audit | Tax audit | Review
+2 Objection | Tax objection | Dispute
+2 Private ruling | Ruling | Tax ruling | Public ruling
+2 Penalty | Penalties | Late lodgment penalty | Failure to lodge | Interest charge | General interest charge | GIC
+2 PAYG summary | Payment summaries
+2 TPAR | Taxable payments annual report
+2 Voluntary disclosure
+2 Small business | Small business income tax offset | Small business concessions
+2 Tax offset | Offsets | Low income tax offset | LITO | LMITO | Seniors offset | SAPTO
+2 Private health insurance statement | Rebate | Private health rebate
+2 Division 7A | Div 7A
+2 R&D tax incentive | R&D tax offset
+2 WET | Wine equalisation tax | LCT | Luxury car tax
+2 Fuel tax credits
+2 ABN lookup | ABR | Australian Business Register
+2 AUSkey | myGovID | myID | Digital identity :: AUSkey, the ATO's old login for businesses, was retired in 2020 and replaced by myGovID, now called myID.
+2 Lodgment | Lodge | Lodging | Lodgement | Lodgment date | 31 October :: Individuals doing their own return must usually lodge by 31 October. A tax agent can get you more time.
+2 Prefill | Pre-fill | Pre-filling report
+2 Logbook | Car logbook | Cents per kilometre
+2 Working from home | WFH fixed rate | Fixed rate method
+2 Receipts | Record keeping | myDeductions
+2 Tax time | EOFY | End of financial year | 30 June | 1 July
+2 Tax tables | Withholding tables | Tax brackets | Marginal tax rates | Tax rates
+2 Taxable income | Assessable income
+2 Self-assessment
+2 Foreign income | Foreign tax credit
+2 Payday Super
+3 Commissioner of Taxation | Tax Commissioner :: The Commissioner of Taxation runs the ATO. The office has existed since 1910, when federal land tax began.
+3 Jobkeeper | JobKeeper | Cash flow boost :: JobKeeper, run partly through the ATO in 2020 and 2021, paid employers to keep staff on during COVID.
+3 Tax Avoidance Taskforce | Part IVA | General anti-avoidance rule
+3 DPN | Director penalty notice
+3 Tax clearance certificate | Foreign resident clearance
+3 Running balance account | ICA | Integrated client account
+4 Tax pack | TaxPack | e-tax | etax :: For years Australians filled in a paper TaxPack. E-tax came online in 1999, then myTax replaced it.
+5 Section 8-1 | Taxation Administration Act | ITAA 1997 | ITAA 1936 | Income Tax Assessment Act
+6 Prescribed payment system | PPS :: Before GST, the Prescribed Payments System made some businesses withhold tax from payments to contractors. It ended in 2000.
+x Centrelink | Medicare | Services Australia :: That's another government office, not the tax office.

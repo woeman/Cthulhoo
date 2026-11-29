@@ -1,0 +1,48 @@
+id: marketing-packaging-info
+text: Name something printed on food packaging.
+flavor: The label lists every ingredient. Except one. There is always one they don't print.
+rules: Any label, logo, mark or piece of information commonly found on a food or drink package in Australia.
+section: Brands
+---
+1 Ingredients | Ingredient list | Ingredients list
+1 Barcode | Bar code | UPC | EAN
+1 Use by date | Use-by date | Use by | Best before | Best before date | Expiry date | Expiry | Best-before
+1 Brand | Brand name | Logo | Company name | Name
+1 Price | Price tag | RRP | Unit price
+2 Nutrition information | Nutrition panel | Nutritional information | Nutrition facts | Nutrition information panel | NIP | Calories | Kilojoules | kJ | Energy | Fat | Sugar | Protein | Salt | Sodium | Carbohydrates | Carbs | Saturated fat
+2 Health Star Rating | Health stars | Star rating :: The Health Star Rating gives packaged food half a star to five stars. It began in Australia and New Zealand in 2014.
+2 Allergy warning | Allergens | Allergen warning | May contain traces of nuts | Contains nuts | Gluten free | Contains gluten | Dairy free | Nut free | Allergy information
+2 Weight | Net weight | Volume | Net contents | Grams | Millilitres | Quantity | Size
+2 Country of origin | Made in Australia | Product of Australia | Australian made | Country of origin label | Kangaroo logo :: Australian food labels show a gold kangaroo in a triangle and a bar showing how much of the food is Australian.
+2 Serving size | Servings per pack | Servings
+2 Storage instructions | Keep refrigerated | Refrigerate after opening | Store in a cool dry place | Keep frozen
+2 Cooking instructions | Directions | Instructions | Preparation | Microwave instructions | Heating instructions
+2 Recycling symbol | Recycling information | Australasian Recycling Label | ARL | Recycle | Recyclable | REDcycle | Recycling logo
+2 Halal | Halal symbol | Kosher | Kosher symbol
+2 Vegan | Vegetarian | Vegan symbol | Plant-based | Suitable for vegetarians
+2 Organic | Certified organic | Organic logo | Free range | Cage free | RSPCA Approved | Fairtrade | Fair trade | Rainforest Alliance | MSC | Dolphin safe
+2 Company address | Address | Manufacturer | Made by | Distributed by | Contact details | Phone number | Customer care | Website | URL
+2 Batch number | Lot number | Batch code
+2 Picture | Photo | Serving suggestion | Image
+2 Slogan | Tagline | Claims | No added sugar | Low fat | Reduced fat | Lite | Light | High in fibre | Wholegrain | Natural | 99% fat free | Fat free | Sugar free | Keto | Low carb | Superfood | No artificial colours | No preservatives | No MSG
+2 Flavour | Variety | Flavour name
+2 QR code | Scan me
+2 Competition | Promotion | Win | Free prize inside | Prize | Limited edition | New | New look | Bonus
+2 Additive numbers | Food additives | E numbers | Preservatives | Colours | Flavours | Artificial flavours | Emulsifiers
+2 Warning | Warnings | Choking hazard | Pregnancy warning | Alcohol warning | Caffeine warning | Not suitable for children | Keep out of reach of children | Contains caffeine
+2 Percentage daily intake | Daily intake | % DI | %DI | Daily value
+2 Standard drinks | Alcohol content | ABV | Alcohol by volume
+2 Trademark symbol | TM | Registered trademark | ® | ©
+2 Australian Made logo | Australian Made Australian Owned
+2 Heart Foundation tick | Heart Foundation | Tick :: The Heart Foundation Tick appeared on Australian packs from 1989 until it was retired in 2015.
+2 Open here | Tear here | Peel here | Easy open | Resealable | Open this end
+2 Use within | Once opened use within | Consume within
+2 Packed on date | Packed on | Baked on | Baked for
+2 Grade | Size grade | Egg size | Fat content | Full cream | Skim | Light milk
+2 Coeliac Australia logo | Crossed grain | Crossed grain symbol | Coeliac symbol
+3 Tidyman | Do the right thing | Do the Right Thing :: The little Tidyman figure, putting rubbish in a bin, has asked Australians since the 1970s to "do the right thing".
+3 Cooking time | Cooking temperature | Oven temperature
+3 Container deposit | 10c refund | 10c refund at collection depots :: Drink containers show "10c refund at collection depots" in most states, a line SA has printed since 1977.
+3 Bonus offer | Cents off | Save | Was price
+5 Microwave safe | Dishwasher safe | Ovenable | BPA free | Freezer safe
+6 Cochineal | Carmine | Colour 120 :: Colour 120, carmine, is made from crushed cochineal insects. It's why some pink yoghurts and lollies aren't vegetarian.

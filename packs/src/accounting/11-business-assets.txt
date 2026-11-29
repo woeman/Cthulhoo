@@ -1,0 +1,46 @@
+id: accounting-business-assets
+text: Name something a business might own as an asset.
+flavor: Every business owns something. The deepest one owns everything that sinks.
+rules: Anything a business commonly owns or controls that has value: physical, financial or intangible.
+section: The ledger
+---
+1 Cash | Money | Cash at bank | Bank account | Petty cash | Cash register | Money in the bank | Cash in the bank | Bank balance
+1 Building | Buildings | Property | Office | Factory | Warehouse | Shop | Premises | Real estate | Land
+1 Equipment | Machinery | Machines | Plant and equipment | Plant | Tools
+1 Vehicles | Vehicle | Car | Cars | Truck | Trucks | Van | Vans | Ute | Company car | Fleet | Forklift
+1 Inventory | Stock | Goods | Products | Raw materials | Finished goods | Work in progress
+1 Computers | Computer | Laptops | IT equipment | Computer equipment | Servers
+2 Furniture | Office furniture | Desks | Chairs | Fixtures and fittings | Furniture and fittings | Shelving
+2 Accounts receivable | Debtors | Receivables | Trade debtors | Money owed by customers
+2 Investments | Shares | Shares in other companies | Bonds | Term deposits
+2 Patents | Patent | Intellectual property | IP | Trademarks | Trademark | Copyright | Copyrights
+2 Goodwill :: Goodwill is the extra a buyer pays for a business above the value of its separate assets, for its name, customers and reputation.
+2 Brand | Brand name | Logo | Reputation
+2 Software | Licences | Licenses | Software licences | Apps | Website | Domain name | Domain names
+2 Prepaid expenses | Prepayments | Prepaid rent | Prepaid insurance
+2 Phones | Mobile phones | Tablets | Printers | Office equipment
+2 Customer list | Customer lists | Customer database | Data | Mailing list
+2 Leasehold improvements | Fit-out | Fitout | Shop fit-out | Renovations
+2 Livestock | Cattle | Sheep | Crops | Animals | Biological assets
+2 Mining rights | Mineral rights | Water rights | Fishing licences | Quotas | Spectrum licences
+2 Aircraft | Planes | Ships | Boats | Trains | Rolling stock
+2 Franchise | Franchise rights | Franchise agreement
+2 Loans to others | Loan receivable | Notes receivable
+2 Deposits | Security deposit | Bond | Rental bond
+2 Artwork | Art | Antiques
+2 Recipes | Trade secrets | Secret recipe | Formula | Know-how
+2 Contracts | Leases | Right-of-use assets | Right of use asset
+2 Tax refund | GST refund | GST receivable | Tax credits | Deferred tax asset
+2 Crypto | Bitcoin | Cryptocurrency | Gold | Bullion
+3 Film rights | Music rights | Broadcasting rights | Royalties
+3 Player contracts | Player registrations :: Football clubs in some countries record players' transfer fees as intangible assets on their balance sheets.
+3 Research and development | R&D | Development costs | Capitalised development costs
+3 Subsidiaries | Subsidiary | Joint venture | Associates
+3 Mobile apps | Source code
+3 Carbon credits | Emission permits | ACCUs
+3 Moulds | Dies | Patterns | Tooling
+4 Dog | Guard dog | Shop cat | Office dog
+4 Racehorse | Racehorses | Stallion
+5 Naming rights | Stadium naming rights
+6 Airport landing slots | Landing slots | Slots :: Take-off and landing slots at crowded airports like Heathrow are so valuable that pairs have sold for tens of millions of dollars.
+x Employees | Staff | Workers | People :: Staff are a business's greatest asset, the saying goes, but accountants don't record them on the balance sheet.

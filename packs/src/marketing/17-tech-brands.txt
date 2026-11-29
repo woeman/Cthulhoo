@@ -1,0 +1,151 @@
+id: marketing-tech-brands
+text: Name a technology or electronics brand.
+flavor: The screens glow brightest in the dark. Something down here has learned to tap on them.
+rules: Any brand of computers, phones, gadgets, electronics, software or tech services.
+section: Brands
+---
+1 Apple | iPhone | iPad | Mac | MacBook
+1 Samsung | Samsung Galaxy | Galaxy
+1 Microsoft | Windows | Xbox | Surface
+1 Google | Pixel | Android
+1 Sony | PlayStation
+1 Dell
+2 HP | Hewlett-Packard | Hewlett Packard
+2 Lenovo | ThinkPad
+2 Asus | ASUS
+2 Acer
+2 LG
+2 Panasonic
+2 Toshiba
+2 Philips
+2 Huawei
+2 Xiaomi
+2 Oppo | OPPO
+2 Vivo
+2 OnePlus
+2 Motorola
+2 Nokia
+2 BlackBerry | Blackberry
+2 Nintendo
+2 Intel
+2 AMD
+2 Nvidia | NVIDIA
+2 Qualcomm
+2 IBM
+2 Cisco
+2 Canon
+2 Nikon | Nikn | Nikkon
+2 Fujifilm | Fuji
+2 GoPro
+2 DJI
+2 Bose
+2 JBL
+2 Beats | Beats by Dre
+2 Sennheiser
+2 Bang & Olufsen | B&O | Bang and Olufsen
+2 Sonos
+2 Garmin
+2 Fitbit
+2 Logitech
+2 Razer
+2 Corsair
+2 Alienware
+2 MSI
+2 Western Digital | WD
+2 Seagate
+2 SanDisk
+2 Kingston
+2 Epson
+2 Brother
+2 Xerox
+2 Kodak
+2 Polaroid
+2 Hisense
+2 TCL
+2 Sharp
+2 Hitachi
+2 Pioneer
+2 Kenwood
+2 Yamaha
+2 Casio
+2 Dyson
+2 Breville
+2 Amazon | Alexa | Kindle | Echo | AWS
+2 Meta | Facebook | Oculus | Quest
+2 Tesla
+2 Netflix
+2 Spotify
+2 Uber
+2 Atlassian | Jira :: Atlassian, maker of Jira and Trello, was founded in Sydney in 2002 by two uni mates using a credit card.
+2 Canva
+2 Telstra
+2 Optus
+2 Vodafone
+2 JB Hi-Fi | JB Hi Fi | JB :: JB Hi-Fi began as one shop in Keilor East, Melbourne, in 1974, founded by John Barbuto. JB is him.
+2 Harvey Norman
+2 The Good Guys
+2 Dick Smith
+2 Officeworks
+2 Bing Lee
+2 Kogan
+2 Oracle
+2 Adobe | Photoshop
+2 Salesforce
+2 SAP
+2 Zoom
+2 Slack
+2 OpenAI | ChatGPT
+2 Anthropic | Claude
+2 Twitter | X
+2 Snapchat | Snap
+2 TikTok | ByteDance
+2 Instagram
+2 YouTube
+2 WhatsApp
+2 Yahoo
+2 eBay
+2 PayPal
+2 Ring
+2 Nest
+2 Roku
+2 Chromecast
+2 Arlo
+2 Belkin
+2 Anker
+2 TP-Link | TP Link
+2 Netgear
+2 Linksys
+2 Raspberry Pi
+2 Arduino
+2 Commodore | Amiga
+2 Atari
+2 Sega
+2 Compaq
+2 Gateway
+2 Palm
+2 Sinclair | ZX Spectrum
+2 Texas Instruments | TI
+2 Siemens
+2 Bosch
+2 Ericsson | Sony Ericsson
+2 HTC
+2 ZTE
+2 Realme
+2 Honor
+2 Alcatel
+3 Cochlear :: Cochlear, from Sydney, makes the bionic ear invented by Graeme Clark at the University of Melbourne. The first implant was in 1978.
+3 Rode | RØDE :: RØDE microphones are made in Sydney and used by podcasters and film crews worldwide.
+3 Blackmagic | Blackmagic Design :: Blackmagic Design, from Melbourne, makes cameras and the DaVinci Resolve editing software used in Hollywood.
+3 Aussie Broadband | iiNet | TPG | Dodo | Belong | Boost
+3 Kambrook | Sunbeam
+3 Audio-Technica | Shure | Marshall
+3 Wacom | Elgato | SteelSeries | HyperX
+3 Leica | Hasselblad | Olympus | Pentax | Ricoh
+3 Teenage Engineering | Nothing Phone | Fairphone
+3 Psion | Acorn | BBC Micro
+3 Wang | DEC | Digital Equipment Corporation | Sun Microsystems | Silicon Graphics | SGI
+4 Microbee :: The Microbee was an Australian home computer from 1982, built in Gosford and used in many schools.
+4 Dick Smith Electronics | Tandy | Radio Shack | RadioShack
+5 Osborne :: The Osborne 1, from 1981, was the first commercially successful portable computer. It weighed nearly 11 kg.
+6 CSIRAC :: CSIRAC, built in Sydney in 1949, was one of the world's first stored-program computers and is said to be the first to play music. It is now in Melbourne Museum.
+x Coca-Cola | McDonald's | Nike :: A famous brand, but not a tech one.

@@ -1,0 +1,85 @@
+id: law-agencies
+text: Name an Australian government agency, regulator or watchdog.
+flavor: An agency regulates the deep. Its inspectors go down every year. Its reports are written in salt.
+rules: Any Commonwealth or state agency, regulator, commission or watchdog, by its full name or its initials.
+section: Structures
+---
+1 ATO | Australian Taxation Office | Tax Office | The tax office
+1 Centrelink | Services Australia
+1 Medicare
+1 Australian Federal Police | AFP
+1 ACCC | Australian Competition and Consumer Commission :: The ACCC enforces competition and consumer law. It's who you complain to about a dodgy refund.
+1 ASIC | Australian Securities and Investments Commission :: ASIC regulates companies, financial advisers and markets, and keeps the register of every Australian company.
+1 Reserve Bank of Australia | RBA | Reserve Bank
+1 ABC | Australian Broadcasting Corporation | SBS
+1 Australian Electoral Commission | AEC | Electoral commission
+1 ASIO | Australian Security Intelligence Organisation
+1 Australia Post
+2 APRA | Australian Prudential Regulation Authority :: APRA watches over banks, insurers and super funds, making sure they can pay out what they owe.
+2 Fair Work Commission | FWC | Fair Work Ombudsman | FWO | Fair Work
+2 Australian Border Force | ABF | Border Force | Customs | Home Affairs | Department of Home Affairs
+2 Bureau of Meteorology | BoM | BOM | The weather bureau
+2 CSIRO
+2 ABS | Australian Bureau of Statistics
+2 AUSTRAC :: AUSTRAC tracks dirty money. It fined Westpac $1.3 billion in 2020 over 23 million breaches of anti-money-laundering law.
+2 ACMA | Australian Communications and Media Authority
+2 eSafety Commissioner | eSafety | eSafety Commission
+2 OAIC | Office of the Australian Information Commissioner | Privacy Commissioner | Information Commissioner
+2 Ombudsman | Commonwealth Ombudsman
+2 Australian Human Rights Commission | AHRC | Human Rights Commission
+2 TGA | Therapeutic Goods Administration :: The TGA approves medicines and medical devices before they can be sold in Australia.
+2 FSANZ | Food Standards Australia New Zealand | Food Standards
+2 AFCA | Australian Financial Complaints Authority
+2 Productivity Commission
+2 ANAO | Australian National Audit Office | Auditor-General
+2 National Anti-Corruption Commission | NACC :: The National Anti-Corruption Commission began work on 1 July 2023, investigating federal public officials.
+2 ICAC | Independent Commission Against Corruption | IBAC | CCC | Crime and Corruption Commission
+2 NDIS | National Disability Insurance Agency | NDIA
+2 Australian Defence Force | ADF | Department of Defence | Defence
+2 DFAT | Department of Foreign Affairs and Trade
+2 Treasury | The Treasury | Department of the Treasury
+2 Austrade
+2 Australian Criminal Intelligence Commission | ACIC | Crime Commission
+2 ASD | Australian Signals Directorate
+2 ASIS | Australian Secret Intelligence Service
+2 Safe Work Australia | WorkSafe | SafeWork NSW | WorkCover
+2 Australian Energy Regulator | AER | AEMO | Australian Energy Market Operator
+2 IP Australia :: IP Australia runs the registers for patents, trade marks, designs and plant breeder's rights.
+2 Clean Energy Regulator | Climate Change Authority
+2 Great Barrier Reef Marine Park Authority | GBRMPA
+2 Parks Australia | National Parks and Wildlife Service | NPWS
+2 Australian Antarctic Division
+2 CASA | Civil Aviation Safety Authority
+2 ATSB | Australian Transport Safety Bureau
+2 AMSA | Australian Maritime Safety Authority
+2 Airservices Australia
+2 ARPANSA | Australian Radiation Protection and Nuclear Safety Agency
+2 Geoscience Australia
+2 TEQSA | ASQA
+2 Tourism Australia
+2 Screen Australia | Australia Council | Creative Australia
+2 Australian Classification Board | Classification Board
+2 ACNC | Australian Charities and Not-for-profits Commission
+2 Australian Sports Commission | ASC | Sport Integrity Australia | ASADA
+2 Inspector-General of Taxation | Tax Ombudsman
+2 Australian Law Reform Commission | ALRC
+2 Australian Public Service Commission | APSC
+2 NBN Co | NBN
+2 Snowy Hydro
+2 Australian War Memorial | National Archives of Australia | National Library of Australia
+2 Transport for NSW | VicRoads | Service NSW | Service Victoria
+2 Australian Institute of Sport | AIS
+2 Australian Bureau of Agricultural and Resource Economics | ABARES
+2 Department of Agriculture | Biosecurity
+2 Australian Fisheries Management Authority | AFMA
+3 Australian Accounting Standards Board | AASB | AUASB
+3 Takeovers Panel :: The Takeovers Panel, not a court, settles fights during company takeovers. It's made up of business people and lawyers.
+3 Foreign Investment Review Board | FIRB
+3 Australian Office of Financial Management | AOFM
+3 Payments System Board
+3 Inspector-General of Intelligence and Security | IGIS
+3 Office of National Intelligence | ONI
+4 Australian Hearing | Hearing Australia
+6 Australian Competition Tribunal :: The Australian Competition Tribunal reviews ACCC decisions on mergers, and is chaired by a Federal Court judge.
+x ASX | Australian Securities Exchange :: The ASX is a listed company that runs the stock exchange, not a government agency. ASIC is its regulator.
+x Federal Reserve | The Fed | IRS | FBI | CIA | MI5 | MI6 :: That's an agency from another country.

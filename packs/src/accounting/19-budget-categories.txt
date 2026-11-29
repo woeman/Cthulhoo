@@ -1,0 +1,53 @@
+id: accounting-budget-categories
+text: Name something people include in a household budget.
+flavor: Every coin must be accounted for. The deep keeps a budget too, measured in souls.
+rules: Any common category of spending or saving in a personal or family budget.
+section: Starters
+---
+1 Rent | Mortgage | Housing | Home loan | Mortgage repayments | Rent or mortgage
+1 Food | Groceries | Shopping | Supermarket | Grocery shopping | Weekly shop
+1 Electricity | Power | Gas | Energy | Utilities | Power bill | Electricity bill | Gas bill | Bills | Household bills | Utility bills
+1 Phone | Mobile | Phone bill | Mobile phone | Internet | NBN | Wi-Fi | Phone and internet
+1 Petrol | Fuel | Transport | Car | Public transport | Opal | Myki | Go card | Train fares | Bus fares | Travel
+1 Savings | Saving | Emergency fund | Rainy day fund | Savings account
+2 Insurance | Car insurance | Home insurance | Contents insurance | Health insurance | Private health | Life insurance | Pet insurance | Travel insurance
+2 Water | Water bill | Water rates
+2 Council rates | Rates | Strata | Strata levies | Body corporate
+2 Entertainment | Going out | Movies | Concerts | Fun | Fun money | Eating out | Restaurants | Takeaway | Dining out | Nights out | Drinks | Alcohol | Pub
+2 Streaming | Subscriptions | Netflix | Spotify | Stan | Disney+ | Gym | Gym membership | Memberships
+2 Clothes | Clothing | Shoes
+2 Childcare | Daycare | School fees | Schooling | Education | Kids' activities | Kids sport | Uniforms | School supplies | Tuition | Uni fees | HECS
+2 Medical | Health | Doctor | Dentist | Medicine | Pharmacy | Chemist | Prescriptions | Glasses | Physio
+2 Debts | Debt repayments | Credit card | Credit card payments | Loan repayments | Car loan | Personal loan | Afterpay | Buy now pay later
+2 Pets | Pet food | Vet | Vet bills | Dog food | Cat food
+2 Holidays | Holiday | Holiday fund | Vacation
+2 Gifts | Presents | Birthdays | Christmas | Christmas presents | Weddings
+2 Car costs | Rego | Registration | Car rego | Car servicing | Repairs | Tyres | Maintenance | Tolls | Parking
+2 Personal care | Haircuts | Hairdresser | Barber | Toiletries | Makeup | Beauty | Skincare
+2 Household items | Cleaning products | Home maintenance | Furniture | Appliances
+2 Charity | Donations | Giving
+2 Superannuation | Super | Retirement | Retirement savings
+2 Investments | Shares | ETFs | Investing
+2 Coffee | Takeaway coffee | Lattes | Smashed avo
+2 Pocket money | Allowance | Kids' pocket money
+2 Gardening | Garden | Lawn mowing
+2 Hobbies | Sport | Golf | Fishing | Crafts
+2 Books | Magazines | Newspapers
+2 Tax | Income tax | Tax bill
+2 Bank fees | Fees | Account fees
+2 Miscellaneous | Misc | Other | Sundries | Unexpected costs | Buffer
+2 Child support | Family support | Supporting parents | Remittances | Sending money home
+2 Lunches | Work lunches | School lunches | Snacks
+2 Smoking | Cigarettes | Vaping | Gambling | Lotto | Betting
+2 Rideshare | Uber | Taxis | Taxi | Scooter hire
+2 Home deposit | House deposit | Saving for a house
+2 Software | Apps | Cloud storage | iCloud
+2 Funeral fund | Funeral insurance | Wedding fund
+3 Sinking fund :: A sinking fund is money put aside bit by bit for a known future cost, like car rego or Christmas.
+3 50/30/20 | Needs, wants and savings | Needs wants savings :: The 50/30/20 rule splits income into 50% needs, 30% wants and 20% savings or debt.
+3 Barefoot buckets | Splurge | Smile | Fire extinguisher | Mojo :: Scott Pape's Barefoot Investor splits money into buckets called Daily Expenses, Splurge, Smile and Fire Extinguisher.
+3 Envelope system | Envelopes | Cash envelopes | Jam jar budgeting | Jam jars
+4 Lay-by | Layby
+5 Swear jar
+6 Tithe | Tithing :: A tithe, from the old word for a tenth, was a tenth of a person's income given to the church. Some people still budget for one.
+x Profit | Revenue | Dividends paid :: That belongs in a business budget, not a household one.
