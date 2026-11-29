@@ -4,26 +4,26 @@ category: history
 flavor: They marched into the teeth of the storm and would not turn back. The deep honours the unbowed.
 rules: Anyone famous for campaigning for equal rights, freedom or justice, by full name or surname.
 ---
-1 Martin Luther King | Martin Luther King Jr | MLK | Dr King | King | Martin Luther King Junior | Dr Martin Luther King
+1 Martin Luther King | Martin Luther King Jr | MLK | Dr King | King | Martin Luther King Junior | Dr Martin Luther King | Martin Luther King Jnr | Martin Luthor King | MLK Jr | Rev King | Reverend King | Michael King
 1 Rosa Parks | Parks
-1 Nelson Mandela | Mandela | Madiba
-1 Mahatma Gandhi | Gandhi | Mohandas Gandhi | Mohandas Karamchand Gandhi | Ghandi | Bapu
-1 Malala Yousafzai | Malala | Yousafzai
+1 Nelson Mandela | Mandela | Madiba | Nelson Rolihlahla Mandela | Rolihlahla Mandela | Mandella | Nelson Mandella
+1 Mahatma Gandhi | Gandhi | Mohandas Gandhi | Mohandas Karamchand Gandhi | Ghandi | Bapu | Mahatma | Gandi | Mahatma Ghandi | Mohandas K Gandhi | M K Gandhi
+1 Malala Yousafzai | Malala | Yousafzai | Malala Yousefzai | Malala Yousafzi
 1 Malcolm X | El-Hajj Malik El-Shabazz
-1 Eddie Mabo | Mabo | Koiki Mabo | Eddie Koiki Mabo
+1 Eddie Mabo | Mabo | Koiki Mabo | Eddie Koiki Mabo | Eddie Mabbo
 2 Harriet Tubman | Tubman
-2 Frederick Douglass | Douglass | Frederick Douglas
-2 Emmeline Pankhurst | Pankhurst | Pankhursts
+2 Frederick Douglass | Douglass | Frederick Douglas | Fredrick Douglass | Fredrick Douglas
+2 Emmeline Pankhurst | Pankhurst | Pankhursts | Emmaline Pankhurst | Emily Pankhurst
 2 Susan B Anthony | Susan B. Anthony | Susan Anthony
 2 Sojourner Truth
-2 Desmond Tutu | Tutu | Archbishop Tutu
+2 Desmond Tutu | Tutu | Archbishop Tutu | Bishop Tutu | Bishop Desmond Tutu
 2 Steve Biko | Biko
-2 Aung San Suu Kyi | Suu Kyi
+2 Aung San Suu Kyi | Suu Kyi | Aung San Su Kyi | Suu Kyi Aung San | Daw Aung San Suu Kyi
 2 Harvey Milk | Milk
 2 Charles Perkins | Perkins | Charlie Perkins
 2 Vincent Lingiari | Lingiari
 2 Faith Bandler | Bandler
-2 Oodgeroo Noonuccal | Oodgeroo | Kath Walker
+2 Oodgeroo Noonuccal | Oodgeroo | Kath Walker | Oodgeroo of the tribe Noonuccal
 2 Jessie Street
 2 Vida Goldstein | Goldstein
 2 Neville Bonner | Bonner
@@ -35,7 +35,7 @@ rules: Anyone famous for campaigning for equal rights, freedom or justice, by fu
 2 Medgar Evers | Evers
 2 Jesse Jackson
 2 Coretta Scott King | Coretta King
-2 W E B Du Bois | WEB Du Bois | Du Bois | W.E.B. Du Bois | DuBois
+2 W E B Du Bois | WEB Du Bois | Du Bois | W.E.B. Du Bois | DuBois | William Edward Burghardt Du Bois
 2 Booker T Washington | Booker T. Washington | Booker Washington
 2 Ida B Wells | Ida B. Wells | Ida Wells
 2 Thurgood Marshall
@@ -49,28 +49,28 @@ rules: Anyone famous for campaigning for equal rights, freedom or justice, by fu
 2 Cesar Chavez | César Chávez | Chavez
 2 Gloria Steinem | Steinem
 2 Betty Friedan | Friedan
-2 Ruth Bader Ginsburg | RBG | Ginsburg
+2 Ruth Bader Ginsburg | RBG | Ginsburg | Ruth Ginsburg | Notorious RBG
 2 Elizabeth Cady Stanton | Cady Stanton
 2 Mary Wollstonecraft | Wollstonecraft
 2 Millicent Fawcett | Fawcett
 2 Emily Davison | Emily Wilding Davison
 2 Kate Sheppard | Sheppard
-2 Marsha P Johnson | Marsha P. Johnson | Marsha Johnson
+2 Marsha P Johnson | Marsha P. Johnson | Marsha Johnson | Marsha
 2 William Wilberforce | Wilberforce
 2 Olaudah Equiano | Equiano
 2 Abraham Lincoln | Lincoln
 2 Dalai Lama | The Dalai Lama | Tenzin Gyatso
 2 Andrei Sakharov | Sakharov
-2 Alexei Navalny | Navalny
+2 Alexei Navalny | Navalny | Alexey Navalny | Aleksei Navalny
 2 Lech Walesa | Lech Wałęsa | Walesa
 2 Vaclav Havel | Václav Havel | Havel
 2 Wangari Maathai | Maathai
-2 Greta Thunberg | Greta | Thunberg
+2 Greta Thunberg | Greta | Thunberg | Greta Thunburg
 2 Eleanor Roosevelt
 2 Helen Keller | Keller
 2 Mother Teresa
 2 Oscar Romero | Romero
-2 B R Ambedkar | Ambedkar | Babasaheb Ambedkar | Bhimrao Ambedkar
+2 B R Ambedkar | Ambedkar | Babasaheb Ambedkar | Bhimrao Ambedkar | Dr Ambedkar
 2 Ai Weiwei | Weiwei
 2 Liu Xiaobo | Xiaobo
 2~ Martin Luther | Luther :: The monk, not the preacher. A rebel for conscience, so the deep lets him pass.
@@ -82,7 +82,7 @@ rules: Anyone famous for campaigning for equal rights, freedom or justice, by fu
 2+~ Pemulwuy | Jandamarra | Yagan | Windradyne :: A warrior for his country more than a campaigner. The deep honours him.
 2+~ Emma Watson | Angelina Jolie / Jolie | Bono | Bob Geldof / Geldof | George Clooney / Clooney :: A celebrity with a cause. The deep lets them walk the red carpet.
 3+ Christabel Pankhurst | Sylvia Pankhurst | Ralph Abernathy / Abernathy | Fannie Lou Hamer / Hamer | Ella Baker | Bayard Rustin / Rustin | Huey Newton / Huey P Newton | Bobby Seale / Seale | Fred Hampton | Stokely Carmichael / Carmichael / Kwame Ture | Dolores Huerta / Huerta | Sylvia Rivera | Peter Tatchell / Tatchell | Larry Kramer | Thomas Clarkson | John Brown | Toussaint Louverture / Toussaint L'Ouverture / Louverture | Shirin Ebadi / Ebadi | Narges Mohammadi | Jane Addams / Addams | Bartolomé de las Casas / Bartolome de las Casas / Las Casas | Benazir Bhutto / Bhutto | Kailash Satyarthi / Satyarthi | Rigoberta Menchu / Rigoberta Menchú | Leymah Gbowee / Gbowee | Denis Mukwege / Mukwege | Nadia Murad | Aleksandr Solzhenitsyn / Solzhenitsyn | Oscar Wilde / Wilde | Simón Bolívar / Simon Bolivar
-3+ Pat O'Shane | Gary Foley / Foley | Stan Grant | Megan Davis | Pat Anderson | Thomas Mayo | Mick Dodson | Pat Dodson | Galarrwuy Yunupingu / Yunupingu | Jack Patten | Pearl Gibbs | Mum Shirl / Shirley Smith | Gladys Elphick | Doug Nicholls / Pastor Doug Nicholls | Margaret Tucker | Bill Onus | William Ferguson | Fred Maynard | Tom Calma | June Oscar | Linda Burney
+3+ Pat O'Shane | Gary Foley / Foley | Stan Grant | Megan Davis | Pat Anderson | Thomas Mayo / Thomas Mayor | Mick Dodson | Pat Dodson | Galarrwuy Yunupingu / Yunupingu | Jack Patten | Pearl Gibbs | Mum Shirl / Shirley Smith | Gladys Elphick | Doug Nicholls / Pastor Doug Nicholls / Sir Doug Nicholls | Margaret Tucker | Bill Onus | William Ferguson / Bill Ferguson | Fred Maynard | Tom Calma | June Oscar | Linda Burney
 3+ Dorothy Height | A Philip Randolph / A. Philip Randolph | Whitney Young | Roy Wilkins | James Farmer | Andrew Young | Diane Nash | Julian Bond | Bob Moses | James Meredith | Daisy Bates | Septima Clark | Mary McLeod Bethune / Bethune | Shirley Chisholm / Chisholm | Al Sharpton / Sharpton | Bryan Stevenson | Fred Korematsu / Korematsu | Yuri Kochiyama | Russell Means | Dennis Banks | Leonard Peltier | Wilma Mankiller
 3+ Muriel Matters | Catherine Helen Spence | Mary Lee | Edith Cowan | Rose Scott | Louisa Lawson | Maybanke Anderson | Zelda D'Aprano | Anne Summers | Eva Cox | Elizabeth Broderick / Liz Broderick | Rosie Batty | Grace Tame | Brittany Higgins | Michael Kirby | Julian Burnside | Gillian Triggs | Rodney Croome
 3+ Ken Saro-Wiwa / Saro-Wiwa | Chris Hani | Oliver Tambo / Tambo | Walter Sisulu / Sisulu | Albertina Sisulu | Winnie Mandela / Winnie Madikizela-Mandela | Helen Suzman / Suzman | Ruth First | Joe Slovo | Albert Luthuli / Luthuli | Robert Sobukwe / Sobukwe | Ahmed Kathrada | Patrice Lumumba / Lumumba | Kwame Nkrumah / Nkrumah | Thomas Sankara / Sankara
@@ -90,3 +90,14 @@ rules: Anyone famous for campaigning for equal rights, freedom or justice, by fu
 6 William Cooper | Uncle William Cooper :: In 1938 the Yorta Yorta elder led a walk to the German consulate in Melbourne to protest Kristallnacht, one of very few private protests against it anywhere.
 6 Lucretia Mott | Mott :: A Quaker preacher who co-organised the first women's rights convention at Seneca Falls in 1848 and sheltered people escaping slavery.
 x Activist | Campaigner | Protester | Suffragette | Suffragettes | Abolitionist | Human rights | Civil rights | Feminist | Freedom fighter | Black Lives Matter | BLM :: A cause or a kind of campaigner. Who?
+# Widened 29 Nov 2026
+2+ Harriet Beecher Stowe / Beecher Stowe | Lucy Stone | Alice Paul | Carrie Chapman Catt | Ida Husted Harper | Frances Willard | Amelia Bloomer | Victoria Woodhull | Margaret Sanger | Dorothy Day | Mother Jones / Mary Harris Jones | Emma Goldman | Lucy Parsons | Eugene Debs | Joe Hill | Big Bill Haywood | A J Muste | Paul Robeson / Robeson | Marcus Garvey / Garvey | Langston Hughes | Zora Neale Hurston | Mary Church Terrell | Nannie Helen Burroughs | Madam C J Walker | Pauli Murray | Constance Baker Motley | Charles Hamilton Houston | Ralph Bunche | Ruby Hurley | Jo Ann Robinson | E D Nixon | Fred Shuttlesworth | Hosea Williams | C T Vivian | Joseph Lowery | Wyatt Tee Walker | Viola Liuzzo | James Reeb | Jimmie Lee Jackson | Amelia Boynton | Annie Lee Cooper | Unita Blackwell | Victoria Gray Adams | Joan Trumpauer Mulholland | Bob Zellner | Gloria Richardson | H Rap Brown / Jamal Abdullah al-Amin | Kathleen Cleaver | Eldridge Cleaver | Elaine Brown | Assata Shakur | Audre Lorde | bell hooks / Bell Hooks | Kimberlé Crenshaw / Kimberle Crenshaw | Alicia Garza | Patrisse Cullors | Opal Tometi | DeRay Mckesson | Tamika Mallory | Shaun King | Ben Crump | Jesse Jackson Jr | Martin Luther King III | Bernice King | Yolanda King | Dick Gregory | Harry Belafonte | Nina Simone | Sidney Poitier | Rev James Lawson / James Lawson | Glenn Smiley | Myles Horton
+2+ Archie Roach | Ruby Hunter | Kev Carmody | Aden Ridgeway | Rachel Perkins | Hetti Perkins | Lidia Thorpe | Nova Peris | Pat Turner | June Mills | Jenny Munro | Isabell Coe | Paul Coe | Chicka Dixon | Bobbi Sykes / Roberta Sykes | Dexter Daniels | Billy Craigie | Michael Anderson | Tony Coorey | Gordon Briscoe | Ruby Langford Ginibi | Sally Morgan | Bruce Pascoe | Richard Frankland | Noel Tovey | Mick Gooda | Teela Reid | Tim Goodwin | Dean Parkin | Sol Bellear | Bob Bellear / Robert Bellear | Lyall Munro | Ann Curthoys | Jack Horner | Gladys Nicholls | Joyce Clague
+2+ Henrietta Dugdale | Mary Colton | Elizabeth Webb Nicholls | Bessie Rischbieth | Jessie Rooke | Annie Lowe | Dorothy Tangney | Enid Lyons | Germaine Greer / Greer | Elizabeth Reid | Sara Dowse | Wendy McCarthy | Jocelynne Scutt | Moira Rayner | Clementine Ford | Rosie Batty AO | Saxon Mullins | Chanel Contos | Kate Jenkinson | Natasha Stott Despoja | Christine Forster | Bob Brown | Kerryn Phelps | Alex Greenwich | Magda Szubanski | Benjamin Law | Ronald Wilson | Julian Assange / Assange | Edward Snowden / Snowden | Chelsea Manning / Manning | Daniel Ellsberg / Ellsberg | Anna Politkovskaya / Politkovskaya | Natalia Estemirova | Boris Nemtsov / Nemtsov | Vladimir Kara-Murza | Garry Kasparov | Yulia Navalnaya | Svetlana Tsikhanouskaya / Tsikhanouskaya | Maria Kalesnikava | Ales Bialiatski | Natan Sharansky / Anatoly Shcharansky / Sharansky | Elena Bonner / Yelena Bonner | Yuri Orlov | Vladimir Bukovsky | Andrei Sinyavsky | Jan Palach / Palach | Jan Zajíc | Adam Michnik | Jacek Kuroń / Jacek Kuron | Bronisław Geremek / Bronislaw Geremek | Jerzy Popiełuszko / Jerzy Popieluszko | Anna Walentynowicz | Imre Nagy | Alexander Dubček / Alexander Dubcek / Dubcek | Claus von Stauffenberg / Stauffenberg | Janusz Korczak / Korczak | Elie Wiesel / Wiesel | Simon Wiesenthal / Wiesenthal | Nicholas Winton / Sir Nicholas Winton | Frank Foley | Varian Fry | Aristides de Sousa Mendes / Sousa Mendes | Giorgio Perlasca | Witold Pilecki / Pilecki | Jan Karski / Karski | Hannah Szenes / Hannah Senesh | Hannah Arendt | Eleanor Rathbone | Josephine Butler | Octavia Hill | Elizabeth Fry | Annie Besant | Annie Kenney | Emily Hobhouse | Lady Constance Lytton | Sophia Duleep Singh / Princess Sophia Duleep Singh | Mary Seacole / Seacole | Ignatius Sancho | Ottobah Cugoano | Granville Sharp | James Somerset | John Newton | Hannah More | Elizabeth Heyrick | Mary Prince | Thomas Fowell Buxton | Zachary Macaulay | Daniel O'Connell / O'Connell | Wolfe Tone | Bernadette Devlin / Bernadette McAliskey | John Hume / Hume | Bobby Sands / Sands | Mairead Corrigan / Mairead Maguire | Betty Williams | Peadar O'Donnell | Michael Davitt | Countess Markievicz / Constance Markievicz | Hanna Sheehy-Skeffington | Mary Robinson | Inez McCormack
+2+ Govan Mbeki | Denis Goldberg | Bram Fischer | Beyers Naudé / Beyers Naude | Trevor Huddleston / Father Trevor Huddleston | Allan Boesak | Frank Chikane | Hector Pieterson / Hector Peterson | Tsietsi Mashinini | Solomon Mahlangu | Lilian Ngoyi | Helen Joseph | Rahima Moosa | Sophia Williams-De Bruyn | Dorothy Nyembe | Charlotte Maxeke | Sol Plaatje | John Dube | Pixley ka Isaka Seme | Dulcie September | Neil Aggett | Rick Turner | Steve Tshwete | Mac Maharaj | Kader Asmal | Albie Sachs | Zackie Achmat | Mamphela Ramphele | Thuli Madonsela | Graça Machel / Graca Machel | Samora Machel | Eduardo Mondlane | Amílcar Cabral / Amilcar Cabral | Agostinho Neto | Julius Nyerere / Nyerere | Dedan Kimathi | Kenneth Kaunda / Kaunda | Seretse Khama | Sam Nujoma | Herman Toivo ya Toivo | Joshua Nkomo | Fela Kuti / Fela | Wole Soyinka / Soyinka | Chinua Achebe | Ngũgĩ wa Thiong'o / Ngugi wa Thiongo | Funmilayo Ransome-Kuti | Ellen Johnson Sirleaf | Tawakkol Karman | Malalai Joya | Mukhtar Mai / Mukhtaran Mai | Asma Jahangir | Abdul Sattar Edhi / Edhi | Baba Amte | Medha Patkar | Anna Hazare | Arundhati Roy | Vandana Shiva | Irom Sharmila | Savitribai Phule / Phule | Jyotirao Phule / Jyotiba Phule | Raja Ram Mohan Roy / Ram Mohan Roy | Ishwar Chandra Vidyasagar | Sarojini Naidu | Kasturba Gandhi | Vinoba Bhave | Khan Abdul Ghaffar Khan / Badshah Khan / Frontier Gandhi | Bhagat Singh | Lala Lajpat Rai | Bal Gangadhar Tilak / Tilak | Periyar / E V Ramasamy | Kanshi Ram | Mahasweta Devi | Teesta Setalvad | Sunitha Krishnan | Bezwada Wilson | Ela Bhatt | Aruna Roy | Sampat Pal
+2+ Sun Yat-sen | Qiu Jin | Wei Jingsheng | Fang Lizhi | Chai Ling | Wang Dan | Wuer Kaixi | Tank Man | Liu Xia | Chen Guangcheng | Ilham Tohti | Rahile Dawut | Joshua Wong | Agnes Chow | Nathan Law | Jimmy Lai | Martin Lee | Benny Tai | Ding Zilin | Xu Zhiyong | Gao Zhisheng | Tenzin Delek Rinpoche | Panchen Lama / Gedhun Choekyi Nyima | Lobsang Sangay | Park Won-soon | Ji Seong-ho | Yeonmi Park / Park Yeon-mi | Shin Dong-hyuk | Fusae Ichikawa | Kanno Suga | Corazon Aquino / Cory Aquino | Maria Ressa | Leila de Lima | José Rizal / Jose Rizal / Rizal | Andrés Bonifacio | Gabriela Silang | Thich Nhat Hanh | Thích Quảng Đức / Thich Quang Duc | Pham Doan Trang | Sombath Somphone | Sulak Sivaraksa | Netiwit Chotiphatphaisal | Panusaya Sithijirawattanakul | Min Ko Naing | Ma Thida | Daw Khin Kyi | U Thant | Tan Malaka | Munir Said Thalib / Munir | Kartini / Raden Ajeng Kartini | Pramoedya Ananta Toer | Carlos Belo / Bishop Belo | Rosa Muki Bonaparte
+2+ Antonio de Montesinos | Túpac Amaru II / Tupac Amaru | Túpac Katari | Juana Azurduy | José Martí / Jose Marti | Emiliano Zapata / Zapata | Benito Juárez / Benito Juarez | Subcomandante Marcos | Óscar Arnulfo Romero / Archbishop Romero | Ignacio Ellacuría | Dom Hélder Câmara / Helder Camara | Chico Mendes / Mendes | Dorothy Stang | Marielle Franco | Paulo Freire / Freire | Berta Cáceres / Berta Caceres | Las Madres de la Plaza de Mayo / Mothers of the Plaza de Mayo / Madres de Plaza de Mayo | Estela de Carlotto | Adolfo Pérez Esquivel / Adolfo Perez Esquivel | Victor Jara / Víctor Jara | Violeta Parra | Camila Vallejo | Gabriela Mistral | Eva Perón / Evita / Eva Peron | Oswaldo Payá / Oswaldo Paya | Las Damas de Blanco / Ladies in White | Yoani Sánchez / Yoani Sanchez | Guillermo Fariñas | Leopoldo López / Leopoldo Lopez | María Corina Machado / Maria Corina Machado | Óscar Arias / Oscar Arias | Jean-Bertrand Aristide | Jean-Jacques Dessalines | Sam Sharpe | Nanny of the Maroons / Queen Nanny | Paul Bogle | Walter Rodney | Claudia Jones | Darcus Howe | Olive Morris | Doreen Lawrence / Baroness Lawrence | Benjamin Zephaniah / Zephaniah | Linton Kwesi Johnson | Lord Woolley / Simon Woolley | Gina Miller
+2+ Mary Ann Shadd | Harriet Jacobs | Henry Highland Garnet | David Walker | Nat Turner | Denmark Vesey | Gabriel Prosser | Dred Scott | Henry Box Brown | William Lloyd Garrison / Garrison | Wendell Phillips | Theodore Weld | Angelina Grimké / Angelina Grimke | Sarah Grimké / Sarah Grimke | Levi Coffin | William Still | Thaddeus Stevens | Charles Sumner | Robert Smalls | Mary Ellen Pleasant | Elizabeth Freeman / Mum Bett | Phillis Wheatley | Crispus Attucks | Prince Hall | Richard Allen | Absalom Jones | Paul Cuffe | Martin Delany | Elijah Muhammad | Louis Farrakhan | Betty Shabazz | Mamie Till / Mamie Till-Mobley | Myrlie Evers / Myrlie Evers-Williams | Jim Zwerg | James Peck | Ernest Green | Melba Pattillo Beals | Minnijean Brown | Oliver Brown | Eleanor Holmes Norton | Barbara Jordan | Aurelia Browder | Mary Louise Smith | Irene Morgan | Sarah Keys | Elizabeth Jennings / Elizabeth Jennings Graham | Homer Plessy / Plessy | Marian Anderson | Mahalia Jackson
+3+ Tommie Smith | John Carlos | Peter Norman | Andrew Goodman | Michael Schwerner | James Chaney | Hans Scholl | Nadezhda Tolokonnikova | Maria Alyokhina | Mildred Loving | Richard Loving | Elizabeth Eckford | Linda Brown | Paul Stephenson | Tarana Burke | Bertie Williams | Mandawuy Yunupingu | Jackie Robinson | Arthur Ashe | Billie Jean King | Megan Rapinoe | Marcus Rashford | Nicky Winmar | Michael Long
+3+~ Pussy Riot | Little Rock Nine | Freedom Riders | Gurindji strikers / Wave Hill walk-off | Tent Embassy / Aboriginal Tent Embassy | Suffragettes of the WSPU / WSPU | Black Panthers / Black Panther Party | Me Too / MeToo / Me Too movement | Charter 77 | Solidarity / Solidarność :: A group rather than one campaigner. The deep counts the whole crowd as one.
+3+~ Cathy Freeman | Anne Frank | Stephen Lawrence | Jacinda Ardern | Princess Diana / Diana / Lady Di | Lady Gaga | Oprah Winfrey / Oprah | Ellen DeGeneres / Ellen | Elton John | Freddie Mercury | John Lennon / Lennon | Yoko Ono | Bob Marley / Marley | Joan Baez | Bob Dylan / Dylan | Pete Seeger | Woody Guthrie :: Better known for something else, but they stood up for a cause. The deep allows it.
