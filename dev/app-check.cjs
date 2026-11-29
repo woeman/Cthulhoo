@@ -111,6 +111,18 @@ const answersFor = (text) => {
     }
     if (closed && (await focus()).includes(PKG)) pass('The back button closes the sheet on top and the app stays open.');
     else fail(`The back button did not close the sheet (in front: ${await focus()}).`);
+    // Back again, mid-question: the game asks before the dive is left, and "Keep diving" stays.
+    if (closed) {
+      await toFront();
+      await sh('input keyevent KEYCODE_BACK');
+      const ask = page.locator('.sheet', { hasText: 'Leave the dive?' });
+      if (await until(ask.waitFor({ timeout: 10000 }))) {
+        await tap(ask.getByRole('button', { name: 'Keep diving' }));
+        if (await until(page.waitForSelector('.sheet', { state: 'detached', timeout: 8000 })) && (await page.locator('.prompt-screen').count()))
+          pass('Back during a question asks before leaving the dive, and "Keep diving" carries on.');
+        else fail('"Keep diving" did not return to the question.');
+      } else fail(`Back during a question did not ask before leaving the dive (in front: ${await focus()}).`);
+    }
     // whatever happened, carry on with the dive with nothing on top
     if (await page.locator('.sheet').count()) await page.keyboard.press('Escape').catch(() => {});
     await until(page.waitForSelector('.sheet', { state: 'detached', timeout: 3000 }));

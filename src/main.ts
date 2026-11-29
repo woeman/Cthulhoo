@@ -26,7 +26,7 @@ if (!ARTIFACT && !NATIVE && 'serviceWorker' in navigator && import.meta.env.PROD
   });
 }
 
-// The phone app: styles may tell it apart, and Android's back button closes the sheet on top.
+// The phone app: styles may tell it apart, and Android's back button steps back inside the game.
 if (NATIVE) {
   document.documentElement.dataset.native = PLATFORM;
   // A line for the checks that open the app on a simulator and can only read its console.
@@ -37,6 +37,19 @@ if (NATIVE) {
   }, 500);
   void bridge().then((b) =>
     b.onBack(() => {
+      // Away from the title the game keeps a page of history for Back (src/app.ts, bindBack):
+      // spending it does what the browser's Back does there, sheet first, then the screen,
+      // and a dive or a class asks before it is left.
+      let guarded = false;
+      try {
+        guarded = !!(history.state as { cthGuard?: boolean } | null)?.cthGuard;
+      } catch {
+        /* no history to read */
+      }
+      if (guarded) {
+        history.back();
+        return true;
+      }
       if (!document.querySelector('.sheet, [role="dialog"]')) return false;
       document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true, cancelable: true }));
       return true;
