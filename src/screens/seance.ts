@@ -9,7 +9,7 @@
 //   s.destroy();          // stops every timer and closes the link
 
 import '../styles/seance.css';
-import { parseSign } from '../party/codes';
+import { parseSign, signKind, signShaped } from '../party/codes';
 import { clearSeat, hasRelay, loadSeat, openSeance, peekSeance, RelayError, saveSeat, SeanceLink, type Hello, type LinkHandlers, type LinkStatus, type Seat as SavedSeat } from '../party/online';
 import { addSitter, againPass, candleOut, gutter, holder, newPass, nextCandle, passOn, removeSitter, revivePass, speakPass, startPass, takeLantern, type PassState } from '../party/passplay';
 import { cleanName, publicPrompt } from '../party/room';
@@ -69,10 +69,18 @@ function errorWords(code: ErrorCode, message: string): string {
   return message;
 }
 
-export function seanceScreen(env: SeanceEnv, opts: SeanceOpts, deps: SeanceDeps = {}): { el: HTMLElement; destroy(): void } {
+/** Why what was typed is not a séance's sign: another door's sign, a sign nobody holds, or not a sign at all. */
+function badSeanceSign(raw: string): string {
+  if (signKind(raw) === 'class') return 'That is a class’s sign. Go back and choose the Convocation to join it.';
+  if (signShaped(raw)) return 'No séance is open with that sign. Check it with the medium: it looks like DAGON-7.';
+  return 'That is not a séance’s sign. It looks like DAGON-7: a word and one number.';
+}
+
+export function seanceScreen(env: SeanceEnv, opts: SeanceOpts, deps: SeanceDeps = {}): { el: HTMLElement; destroy(): void; back(): void } {
   installSeanceArt();
   const screen = new SeanceScreen(env, opts, deps);
-  return { el: screen.el, destroy: () => screen.destroy() };
+  // `back`: the phone's own Back button. It never leaves a circle without asking.
+  return { el: screen.el, destroy: () => screen.destroy(), back: () => screen.back(true) };
 }
 
 type Mode = 'entry' | 'online' | 'lantern';
@@ -211,7 +219,7 @@ class SeanceScreen {
       if (!this.relay) return this.entry({ message: NO_RELAY_LINK });
       if (sign && seat && seat.sign === sign) return void this.rejoin(seat);
       if (sign && opts.table) return void this.sitTable(sign);
-      return this.entry({ panel: opts.table ? 'table' : 'join', sign: sign ?? opts.sign, message: sign ? undefined : 'That is not a séance’s sign. It looks like DAGON-7: a word and one number.' });
+      return this.entry({ panel: opts.table ? 'table' : 'join', sign: sign ?? opts.sign, message: sign ? undefined : badSeanceSign(opts.sign ?? '') });
     }
     if (seat) return void this.rejoin(seat);
     const saved = loadPass();
@@ -294,7 +302,7 @@ class SeanceScreen {
   private async join(name: string, raw: string) {
     if (!this.nameOk(name)) return;
     const sign = parseSign(raw, 'seance');
-    if (!sign) return this.entryScene?.error('That is not a séance’s sign. It looks like DAGON-7: a word and one number.', 'sign');
+    if (!sign) return this.entryScene?.error(badSeanceSign(raw), 'sign');
     this.entryScene?.busy(true);
     try {
       const peek = await (this.deps.peek ?? peekSeance)(sign);
@@ -316,7 +324,7 @@ class SeanceScreen {
     const sign = parseSign(raw, 'seance');
     if (!sign) {
       if (!this.entryScene) this.entry({ panel: 'table' });
-      this.entryScene?.error('That is not a séance’s sign. It looks like DAGON-7: a word and one number.', 'sign');
+      this.entryScene?.error(badSeanceSign(raw), 'sign');
       return;
     }
     this.entryScene?.busy(true);
@@ -837,14 +845,17 @@ class SeanceScreen {
     return false;
   }
 
-  private back() {
+  /** `device`: the phone's Back button or swipe, which is easy to do by accident: a seat is never given up by it without asking. */
+  back(device = false) {
+    if (this.dead) return;
+    if (!this.confirmBox.hidden) return this.hideConfirm();
     if (this.mode === 'entry') {
       const e = this.entryScene;
       if (e && e.current !== 'ways') return e.show('ways');
       return this.exit();
     }
     if (this.scene instanceof CallingScene) return this.giveUp();
-    if (this.underway()) return this.askToLeave();
+    if (this.underway() || device) return this.askToLeave();
     this.leaveNow();
   }
 

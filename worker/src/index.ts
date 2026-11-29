@@ -18,23 +18,29 @@
 //   POST /census/:day/read        { id?, prompts: [{ id, answer }] } the counts for a dive's questions
 //                                 (with id, while the day is open, any answer not yet counted is counted)
 //   GET  /census/:day             every question counted that day
+//   POST /disputes                { id, disputes: [{ prompt, input, verdict }] } answers a diver says
+//                                 the deep was wrong to refuse; returns { counted }
+//   GET  /disputes?since=ms       the surveyors' desk: every disputed answer, the most voiced first
 
 import { CENSUS_READ_MAX, cleanCensusAnswer, cleanPromptId } from '../../src/party/census';
 import { makeKey } from '../../src/party/classroom';
+import { DISPUTES_BATCH, cleanDisputeReport, type DisputeReport } from '../../src/party/disputes';
 import { makeSign, parseSign } from '../../src/party/codes';
 import { relayDay, validId } from '../../src/party/cult';
 import { Census } from './census';
 import { Classroom } from './classroom';
 import { Cult, type CultReply } from './cult';
+import { Disputes } from './disputes';
 import { Seance } from './seance';
 
-export { Census, Classroom, Cult, Seance };
+export { Census, Classroom, Cult, Disputes, Seance };
 
 export interface Env {
   SEANCE: DurableObjectNamespace<Seance>;
   CULT: DurableObjectNamespace<Cult>;
   CENSUS: DurableObjectNamespace<Census>;
   CLASSROOM: DurableObjectNamespace<Classroom>;
+  DISPUTES: DurableObjectNamespace<Disputes>;
 }
 
 const CORS = {
@@ -164,6 +170,24 @@ async function census(req: Request, env: Env, parts: string[]): Promise<Response
   return oops('Nothing lives here.', 404);
 }
 
+async function disputes(req: Request, env: Env, parts: string[], url: URL): Promise<Response> {
+  if (parts.length !== 1) return oops('Nothing lives here.', 404);
+  const stub = env.DISPUTES.get(env.DISPUTES.idFromName('desk'));
+  if (req.method === 'GET') {
+    const since = Number(url.searchParams.get('since'));
+    return json(await stub.read(Number.isFinite(since) && since > 0 ? since : 0));
+  }
+  if (req.method !== 'POST') return oops('Use POST to dispute an answer.', 405);
+  const b = await body(req);
+  const reports: DisputeReport[] = [];
+  for (const raw of Array.isArray(b.disputes) ? b.disputes.slice(0, DISPUTES_BATCH) : []) {
+    const r = cleanDisputeReport(raw);
+    if (r) reports.push(r);
+  }
+  if (!validId(b.id) || !reports.length) return oops('The surveyors cannot read that.', 400);
+  return json({ counted: await stub.raise(b.id, reports) });
+}
+
 export default {
   async fetch(req: Request, env: Env): Promise<Response> {
     if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers: CORS });
@@ -175,6 +199,7 @@ export default {
       if (parts[0] === 'class') return await classroom(req, env, parts);
       if (parts[0] === 'cult') return await cult(req, env, parts, url);
       if (parts[0] === 'census') return await census(req, env, parts);
+      if (parts[0] === 'disputes') return await disputes(req, env, parts, url);
       return oops('Nothing lives here.', 404);
     } catch (err) {
       console.error('relay error', err);

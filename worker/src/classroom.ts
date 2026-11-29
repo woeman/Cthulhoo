@@ -42,7 +42,7 @@ import {
   type ClassRoom,
   type ClassSeat,
 } from '../../src/party/classroom';
-import { CLASS_MAX_SEATS, type ClassClientMsg, type ClassErrorCode, type ClassPhase, type ClassServerMsg } from '../../src/party/class-types';
+import { CLASS_MAX_SEATS, type ClassClientMsg, type ClassErrorCode, type ClassPhase, type ClassServerMsg, type ClassView } from '../../src/party/class-types';
 import type { Env } from './index';
 
 /** A sign whose room has been quiet this long may be given to a new class. */
@@ -156,9 +156,13 @@ export class Classroom extends DurableObject<Env> {
 
     if (msg.t === 'host') {
       if (typeof msg.key !== 'string' || msg.key !== room.key) return this.hangUp(ws, 'host', 'That is not the key to this class.');
+      const wasHere = this.hostHere();
       ws.serializeAttachment({ host: true } satisfies Attachment);
       room.touched = now;
-      return this.tell(ws, { t: 'view', view: hostView(room, snapshot(room, now)) });
+      this.tell(ws, { t: 'view', view: hostView(room, snapshot(room, now)) });
+      // The big screen is back: the divers who were told it had gone are told so.
+      if (!wasHere) this.toSeats({ t: 'host', here: true });
+      return;
     }
 
     if (msg.t === 'hello') {
@@ -173,7 +177,7 @@ export class Classroom extends DurableObject<Env> {
       this.touchSeat(res.seat);
       // In a bout of last diver standing, a side that was being waited for gets its whole turn now somebody is back.
       const back = boutBack(room, res.seat.id, now);
-      const view = seatView(room, res.seat.id, snapshot(room, now));
+      const view = this.seatViewNow(room, res.seat.id, snapshot(room, now));
       if (view) this.tell(ws, { t: 'view', view });
       this.toHosts({ t: 'seat', seat: publicSeat(res.seat), ...this.tablesNow() });
       this.bump();
@@ -260,7 +264,7 @@ export class Classroom extends DurableObject<Env> {
         const seat = room.seats.find((s) => s.id === me);
         if (!seat) return;
         this.touchSeat(seat);
-        const view = seatView(room, me, snapshot(room, now));
+        const view = this.seatViewNow(room, me, snapshot(room, now));
         // Every device of this diver's moves with them.
         for (const [other, id] of this.seatSockets()) if (id === me && view) this.tell(other, { t: 'view', view });
         this.toHosts({ t: 'seat', seat: publicSeat(seat), ...this.tablesNow() });
@@ -327,7 +331,13 @@ export class Classroom extends DurableObject<Env> {
   private dropped(ws: WebSocket) {
     const room = this.room;
     const who = ws.deserializeAttachment() as Attachment | null;
-    if (!room || !who || !('id' in who)) return;
+    if (!room || !who) return;
+    if ('host' in who) {
+      // The big screen's line has dropped (closed, asleep, or reloading): the divers are told, unless another screen still hosts.
+      ws.serializeAttachment(null);
+      if (!this.hostHere(ws)) this.toSeats({ t: 'host', here: false });
+      return;
+    }
     const id = who.id;
     ws.serializeAttachment(null);
     for (const [other, otherId] of this.seatSockets()) if (other !== ws && otherId === id) return;
@@ -453,6 +463,27 @@ export class Classroom extends DurableObject<Env> {
     return room?.config.tables ? { tableSeats: tableSeats(room) } : {};
   }
 
+  /** Whether a host's screen holds a line now (`but`: a socket that is on its way out). */
+  private hostHere(but?: WebSocket): boolean {
+    for (const ws of this.ctx.getWebSockets()) {
+      if (ws === but) continue;
+      const a = ws.deserializeAttachment() as Attachment | null;
+      if (a && 'host' in a) return true;
+    }
+    return false;
+  }
+
+  /** A diver's view, saying whether the host's screen is here. */
+  private seatViewNow(room: ClassRoom, id: string, snap: ReturnType<typeof snapshot>, hostHere = this.hostHere()): ClassView | null {
+    const view = seatView(room, id, snap);
+    return view ? { ...view, hostHere } : null;
+  }
+
+  private toSeats(msg: ClassServerMsg) {
+    const text = JSON.stringify(msg);
+    for (const [ws] of this.seatSockets()) this.send(ws, text);
+  }
+
   private toHosts(msg: ClassServerMsg) {
     const text = JSON.stringify(msg);
     for (const ws of this.ctx.getWebSockets()) {
@@ -505,6 +536,7 @@ export class Classroom extends DurableObject<Env> {
     const now = Date.now();
     const snap = snapshot(room, now);
     let host: string | null = null;
+    const hostHere = this.hostHere();
     for (const ws of this.ctx.getWebSockets()) {
       const a = ws.deserializeAttachment() as Attachment | null;
       if (!a) continue;
@@ -512,7 +544,7 @@ export class Classroom extends DurableObject<Env> {
         host ??= JSON.stringify({ t: 'view', view: hostView(room, snap) } satisfies ClassServerMsg);
         this.send(ws, host);
       } else {
-        const view = seatView(room, a.id, snap);
+        const view = this.seatViewNow(room, a.id, snap, hostHere);
         if (view) this.send(ws, JSON.stringify({ t: 'view', view } satisfies ClassServerMsg));
       }
     }

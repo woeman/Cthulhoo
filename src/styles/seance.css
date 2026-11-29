@@ -1293,6 +1293,21 @@
   overflow-wrap: anywhere;
 }
 
+.sc-tl-qr {
+  width: clamp(8rem, 15vw, 14rem);
+  padding: 0.6rem;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 0 0 1px var(--color-rule), 0 0 34px var(--color-glow-faint);
+  line-height: 0;
+}
+
+.sc-tl-qr svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 .sc-tl-wait {
   font-family: var(--font-display);
   font-style: italic;

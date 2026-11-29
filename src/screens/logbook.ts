@@ -176,7 +176,7 @@ export function logbookScreen(data: LogbookData, actions: LogbookActions): HTMLE
             s.name,
             ' ',
             h('span', {}, SIGIL_LEVEL_NAMES[s.level]),
-            h('span', { class: 'visually-hidden' }, s.answered ? `, ${plural(s.answered, 'answer')}` : ', not yet met'),
+            h('span', { class: 'visually-hidden' }, s.given ? `, ${plural(s.given, 'answer')}` : s.answered ? ', no answer yet' : ', not yet met'),
           ),
         ),
       ),
@@ -293,6 +293,8 @@ function showLead(section: HTMLElement, lead: Element | null): void {
     if ((oy === 'auto' || oy === 'scroll') && scroller.scrollHeight > scroller.clientHeight + 1) break;
     scroller = scroller.parentElement;
   }
+  // On a phone the page opens at its top instead: the diver's title and Sigils come first, and the chart is a scroll below.
+  if (!scroller || scroller === section) return;
   const box = (scroller ?? section).getBoundingClientRect();
   const r = lead.getBoundingClientRect();
   const el = scroller ?? section;
@@ -419,7 +421,7 @@ function soundingsBody(data: LogbookData, marks: MilestoneDef[]): HTMLElement[] 
           'span',
           { class: 'lb-topic__name' },
           s.name,
-          h('span', { class: 'lb-topic__n' }, [tally(s.answered, 'answer'), s.rare ? `${fmtMetres(s.rare)} rare` : ''].filter(Boolean).join(' · ')),
+          h('span', { class: 'lb-topic__n' }, [s.given ? tally(s.given, 'answer') : 'no answer yet', s.rare ? `${fmtMetres(s.rare)} rare` : ''].filter(Boolean).join(' · ')),
         ),
         h('span', { class: 'lb-topic__level' }, SIGIL_LEVEL_NAMES[s.level]),
         h('span', { class: 'lb-topic__bar', 'aria-hidden': 'true' }, h('span', { style: `width:${(s.strength * 100).toFixed(1)}%` })),

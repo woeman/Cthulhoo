@@ -4,7 +4,7 @@
 
 import '../styles/topics.css';
 import { h } from './dom';
-import { DAILY_GROUP, OWN_GROUP, choiceCount, cleanChoice, topicsPhrase, type Topic } from '../game/topics';
+import { DAILY_GROUP, OWN_GROUP, choiceCount, cleanChoice, topicLabel, topicsPhrase, type Topic } from '../game/topics';
 
 export interface TopicPicker {
   el: HTMLElement;
@@ -32,7 +32,7 @@ export function choiceLine(choice: string[], topics: Topic[]): string {
   const picked = topics.filter((t) => choice.includes(t.id));
   const n = choiceCount(choice, topics);
   if (!picked.length) return `Anything in the daily deep · ${plural(n, 'question')}`;
-  const names = topicsPhrase(picked.map((t) => t.name));
+  const names = topicsPhrase(picked.map((t) => topicLabel(t, topics)));
   return picked.length > 1 ? `${names} · ${plural(n, 'question')}, dealt evenly between them` : `${names} · ${plural(n, 'question')}`;
 }
 
@@ -91,7 +91,7 @@ export function topicPicker(opts: TopicPickerOpts): TopicPicker {
           changed();
         });
         boxes.set(t.id, box);
-        chips.append(h('label', { class: 'tp-chip', title: t.blurb }, box, h('span', { class: 'tp-name' }, t.name), h('span', { class: 'tp-n', 'aria-label': `${t.count} questions` }, String(t.count))));
+        chips.append(h('label', { class: 'tp-chip', title: t.blurb }, box, h('span', { class: 'tp-name' }, topicLabel(t, topics)), h('span', { class: 'tp-n', 'aria-label': `${t.count} questions` }, String(t.count))));
       }
       const all = h('button', { class: 'tp-group-all', type: 'button', 'data-group': group }, 'All') as HTMLButtonElement;
       all.addEventListener('click', () => {

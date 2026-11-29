@@ -77,9 +77,19 @@ export function isWholeDeep(choice: string[], topics: Topic[]): boolean {
   return picked.length === daily.length && picked.every((t) => t.group === DAILY_GROUP);
 }
 
+/**
+ * A topic's name as a list of topics shows it. A class pack that shares its name
+ * with a daily topic (Geography, History) says which it is, so two tick-boxes
+ * never read the same.
+ */
+export function topicLabel(t: Topic, topics: Topic[]): string {
+  if (!packOfTopic(t.id)) return t.name;
+  return topics.some((x) => x.id !== t.id && !packOfTopic(x.id) && x.name === t.name) ? `${t.name} (class pack)` : t.name;
+}
+
 /** The names a room shows for a choice: none for the plain daily deep. */
 export function choiceNames(choice: string[], topics: Topic[]): string[] {
-  return isWholeDeep(choice, topics) ? [] : chosenTopics(choice, topics).map((t) => t.name);
+  return isWholeDeep(choice, topics) ? [] : chosenTopics(choice, topics).map((t) => topicLabel(t, topics));
 }
 
 /** Topic names as one phrase: "Every topic", "Finance", "Finance and Myth", "Finance, Myth and 2 more". */

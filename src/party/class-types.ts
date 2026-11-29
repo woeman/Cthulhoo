@@ -25,12 +25,14 @@ export const CLASS_MAX_TABLES = 8;
  */
 export type ClassMode = 'classic' | 'blitz' | 'last';
 export const CLASS_MODES: readonly ClassMode[] = ['classic', 'blitz', 'last'];
-/** Seconds a question may burn, by mode (in a bout of last diver standing: seconds a turn): the first is the usual. */
+/** Seconds a question may burn, by mode (in a bout of last diver standing: seconds a turn), shortest first. */
 export const CLASS_SECONDS: Record<ClassMode, readonly number[]> = {
-  classic: [30, 20, 45, 60],
+  classic: [20, 30, 45, 60],
   blitz: [60, 90, 120],
-  last: [15, 10, 20, 30],
+  last: [10, 15, 20, 30],
 };
+/** The usual time of each mode: what a change of mode sets. */
+export const CLASS_USUAL_SECONDS: Record<ClassMode, number> = { classic: 30, blitz: 60, last: 15 };
 export const CLASS_QUESTIONS = [3, 5, 7, 10] as const;
 /** Lanterns each side of a bout begins with: the first is the usual. */
 export const CLASS_LANTERNS = [3, 2, 1] as const;
@@ -277,6 +279,8 @@ export interface ClassView {
   you?: ClassYou;
   /** The host's roll: everyone, in the order they sat down. */
   roll?: ClassSeatPublic[];
+  /** A diver's: whether the host's screen holds a line to the relay. Absent from a relay that does not say. */
+  hostHere?: boolean;
   /** The host's alone, once the answers have surfaced: the question in full, to keep. Absent from a relay older than the ledger. */
   ledger?: ClassLedger;
   /** The relay's clock when this was sent, to set ours by. */
@@ -311,6 +315,8 @@ export type ClassServerMsg =
   | { t: 'count'; seats: number; here: number; answered: number; said: number; tableSeats?: number[] }
   | { t: 'seat'; seat: ClassSeatPublic; tableSeats?: number[] }
   | { t: 'gone'; id: string; tableSeats?: number[] }
+  /** To the divers: the host's screen has dropped its line, or is back. */
+  | { t: 'host'; here: boolean }
   /** Last diver standing: a turn has passed. Everyone is told at once. */
   | { t: 'turn'; last: ClassLastView; seats: number; here: number; answered: number; said: number; now: number }
   /** To a diver: the deep took the answer. `sealed` is everything of theirs sealed so far. */
