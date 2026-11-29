@@ -1,0 +1,1556 @@
+{
+ "id": "geography-capital-cities",
+ "text": "Name a capital city.",
+ "category": "geography",
+ "flavor": "Every country keeps one city for its secrets. The oldest are built on older ones.",
+ "rules": "The capital of any country in the world, including the nations of the United Kingdom and self-governing territories. Where a country has more than one capital, any of them counts.",
+ "answers": [
+  {
+   "answer": "London",
+   "aliases": [
+    "Westminster",
+    "City of London",
+    "Greater London",
+    "Londres",
+    "Londinium",
+    "London City"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Paris",
+   "aliases": [
+    "Lutetia",
+    "Paree",
+    "Paris City"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tokyo",
+   "aliases": [
+    "Edo",
+    "Tokio"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rome",
+   "aliases": [
+    "Roma",
+    "Rome City"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Beijing",
+   "aliases": [
+    "Peking",
+    "Peiping",
+    "Pekin"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Berlin",
+   "aliases": [
+    "Berlin City"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Madrid",
+   "aliases": [
+    "Madrid City"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Moscow",
+   "aliases": [
+    "Moskva",
+    "Moskau",
+    "Moscow City"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lisbon",
+   "aliases": [
+    "Lisboa",
+    "Lisbon City"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dublin",
+   "aliases": [
+    "Baile Átha Cliath",
+    "Dublin City"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Amsterdam",
+   "aliases": [
+    "Mokum",
+    "Amsterdam City"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brussels",
+   "aliases": [
+    "Bruxelles",
+    "Brussel",
+    "City of Brussels",
+    "Brussels-Capital",
+    "Bruxelles-Capitale",
+    "Brussels City"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vienna",
+   "aliases": [
+    "Wien",
+    "Vienne",
+    "Vienna City"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Athens",
+   "aliases": [
+    "Athina",
+    "Athinai",
+    "Athenai",
+    "Athens City"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stockholm",
+   "aliases": [
+    "Stockholm City"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oslo",
+   "aliases": [
+    "Christiania",
+    "Kristiania",
+    "Oslo City"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Copenhagen",
+   "aliases": [
+    "København",
+    "Kopenhagen",
+    "Copenhagen City"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Edinburgh",
+   "aliases": [
+    "Edinborough",
+    "Edinburough",
+    "Dùn Èideann",
+    "Auld Reekie",
+    "Edinburgh City"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kyiv",
+   "aliases": [
+    "Kiev",
+    "Kyyiv",
+    "Kiyv",
+    "Kyiv City"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cardiff",
+   "aliases": [
+    "Caerdydd",
+    "Cardiff City"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bangkok",
+   "aliases": [
+    "Krung Thep",
+    "Krung Thep Maha Nakhon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Seoul",
+   "tier": 2
+  },
+  {
+   "answer": "New Delhi",
+   "aliases": [
+    "Delhi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hanoi",
+   "tier": 2
+  },
+  {
+   "answer": "Manila",
+   "aliases": [
+    "Metro Manila"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jakarta",
+   "aliases": [
+    "Djakarta",
+    "Batavia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kuala Lumpur",
+   "aliases": [
+    "KL"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Singapore",
+   "aliases": [
+    "Singapore City"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kabul",
+   "tier": 2
+  },
+  {
+   "answer": "Tehran",
+   "aliases": [
+    "Teheran"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Baghdad",
+   "aliases": [
+    "Bagdad"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jerusalem",
+   "aliases": [
+    "Yerushalayim"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Prague",
+   "aliases": [
+    "Praha",
+    "Prag",
+    "Prague City"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Warsaw",
+   "aliases": [
+    "Warszawa",
+    "Warschau",
+    "Warsaw City"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Budapest",
+   "aliases": [
+    "Budapest City"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bern",
+   "aliases": [
+    "Berne",
+    "Bern City"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ankara",
+   "aliases": [
+    "Angora",
+    "Ankara City"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Islamabad",
+   "tier": 3
+  },
+  {
+   "answer": "Kathmandu",
+   "aliases": [
+    "Katmandu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pyongyang",
+   "tier": 3
+  },
+  {
+   "answer": "Taipei",
+   "aliases": [
+    "Taibei"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Riyadh",
+   "aliases": [
+    "Riyad",
+    "Ar-Riyad"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Abu Dhabi",
+   "tier": 3
+  },
+  {
+   "answer": "Doha",
+   "tier": 3
+  },
+  {
+   "answer": "Damascus",
+   "aliases": [
+    "Dimashq"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Beirut",
+   "aliases": [
+    "Beyrouth"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dhaka",
+   "aliases": [
+    "Dacca"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Helsinki",
+   "aliases": [
+    "Helsingfors",
+    "Helsinki City"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Reykjavík",
+   "aliases": [
+    "Reykjavík City"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bucharest",
+   "aliases": [
+    "București",
+    "Bucharest City"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Belgrade",
+   "aliases": [
+    "Beograd",
+    "Belgrade City"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sofia",
+   "aliases": [
+    "Sophia",
+    "Sofiya",
+    "Sofia City"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Zagreb",
+   "aliases": [
+    "Agram",
+    "Zagreb City"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Luxembourg",
+   "aliases": [
+    "Luxembourg City",
+    "Luxemburg",
+    "Lëtzebuerg",
+    "Luxembourg-Ville"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Valletta",
+   "aliases": [
+    "La Valletta",
+    "Il-Belt",
+    "Valletta City"
+   ],
+   "tier": 4,
+   "lore": "Built by the Knights of St John after the Great Siege of 1565."
+  },
+  {
+   "answer": "Tallinn",
+   "aliases": [
+    "Reval",
+    "Tallinn City"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Riga",
+   "aliases": [
+    "Riga City"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Vilnius",
+   "aliases": [
+    "Vilna",
+    "Wilno",
+    "Vilnius City"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tbilisi",
+   "aliases": [
+    "Tiflis",
+    "Tbilisi City"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Yerevan",
+   "aliases": [
+    "Erivan",
+    "Yerevan City",
+    "Erevan"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Baku",
+   "aliases": [
+    "Baku City"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Astana",
+   "aliases": [
+    "Nur-Sultan",
+    "Akmola",
+    "Tselinograd",
+    "Akmolinsk",
+    "Astana City",
+    "Aqmola"
+   ],
+   "tier": 4,
+   "lore": "Renamed five times between 1961 and 2022: Tselinograd, Akmola, Astana, Nur-Sultan, then Astana again."
+  },
+  {
+   "answer": "Phnom Penh",
+   "tier": 4
+  },
+  {
+   "answer": "Vientiane",
+   "aliases": [
+    "Viangchan"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Colombo",
+   "tier": 4
+  },
+  {
+   "answer": "Amman",
+   "tier": 4
+  },
+  {
+   "answer": "Kuwait City",
+   "aliases": [
+    "Kuwait"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Muscat",
+   "aliases": [
+    "Masqat"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ulaanbaatar",
+   "aliases": [
+    "Ulan Bator",
+    "Urga"
+   ],
+   "tier": 4,
+   "lore": "The coldest national capital on Earth."
+  },
+  {
+   "answer": "Tashkent",
+   "aliases": [
+    "Toshkent"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Manama",
+   "tier": 4
+  },
+  {
+   "answer": "Malé",
+   "tier": 4
+  },
+  {
+   "answer": "Sanaa",
+   "tier": 4
+  },
+  {
+   "answer": "Bratislava",
+   "aliases": [
+    "Pressburg",
+    "Pozsony",
+    "Bratislava City"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ljubljana",
+   "aliases": [
+    "Laibach",
+    "Ljubljana City"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Minsk",
+   "aliases": [
+    "Minsk City"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sarajevo",
+   "aliases": [
+    "Sarajevo City"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tirana",
+   "aliases": [
+    "Tirana City"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Belfast",
+   "aliases": [
+    "Béal Feirste",
+    "Belfast City"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nicosia",
+   "aliases": [
+    "Lefkosia",
+    "Lefkoşa",
+    "North Nicosia",
+    "Lefkosha",
+    "Nicosia City"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vaduz",
+   "aliases": [
+    "Vaduz City"
+   ],
+   "tier": 5,
+   "lore": "Liechtenstein's prince still lives in the castle above the town."
+  },
+  {
+   "answer": "San Marino",
+   "aliases": [
+    "City of San Marino",
+    "San Marino City",
+    "Città di San Marino"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Andorra la Vella",
+   "aliases": [
+    "Andorra",
+    "Andorra la Vieja",
+    "Andorre-la-Vieille",
+    "Andorra la Vella City"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vatican City",
+   "aliases": [
+    "Vatican",
+    "Città del Vaticano",
+    "Vatican City State",
+    "Holy See"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Monaco",
+   "aliases": [
+    "Monaco-Ville",
+    "Monaco City"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Skopje",
+   "aliases": [
+    "Skoplje",
+    "Skopje City"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chișinău",
+   "aliases": [
+    "Kishinev",
+    "Chișinău City"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pristina",
+   "aliases": [
+    "Prishtina",
+    "Pristina City"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Douglas",
+   "aliases": [
+    "Doolish",
+    "Douglas City"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Saint Helier",
+   "aliases": [
+    "St Helier",
+    "Saint Helier City"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Saint Peter Port",
+   "aliases": [
+    "St Peter Port",
+    "Saint Peter Port City"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mariehamn",
+   "aliases": [
+    "Maarianhamina",
+    "Mariehamn City"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gibraltar",
+   "aliases": [
+    "Gibraltar City"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Saint Anne",
+   "aliases": [
+    "St Anne",
+    "St Anne's",
+    "Saint Anne City"
+   ],
+   "tier": 5,
+   "lore": "The main town of Alderney, a Channel Island with its own parliament, the States of Alderney."
+  },
+  {
+   "answer": "Podgorica",
+   "aliases": [
+    "Titograd",
+    "Podgorica City"
+   ],
+   "tier": 5,
+   "lore": "Called Titograd from 1946 to 1992, after the Yugoslav leader Tito."
+  },
+  {
+   "answer": "Tórshavn",
+   "aliases": [
+    "Tórshavn City"
+   ],
+   "tier": 5,
+   "lore": "Capital of the Faroe Islands, a self-governing nation within the Danish realm. One of the smallest capitals anywhere."
+  },
+  {
+   "answer": "Bishkek",
+   "aliases": [
+    "Frunze",
+    "Pishpek"
+   ],
+   "tier": 5,
+   "lore": "Called Frunze in Soviet times, after a Red Army commander born there."
+  },
+  {
+   "answer": "Dushanbe",
+   "aliases": [
+    "Stalinabad"
+   ],
+   "tier": 5,
+   "lore": "Its name means 'Monday' in Tajik, after the market once held there on that day."
+  },
+  {
+   "answer": "Ashgabat",
+   "aliases": [
+    "Ashkhabad",
+    "Asgabat",
+    "Poltoratsk"
+   ],
+   "tier": 5,
+   "lore": "Holds the world record for the most buildings clad in white marble."
+  },
+  {
+   "answer": "Thimphu",
+   "aliases": [
+    "Thimpu"
+   ],
+   "tier": 5,
+   "lore": "One of the few capitals with no traffic lights. Police direct the traffic by hand."
+  },
+  {
+   "answer": "Bandar Seri Begawan",
+   "aliases": [
+    "Brunei Town"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dili",
+   "tier": 5
+  },
+  {
+   "answer": "Naypyidaw",
+   "aliases": [
+    "Nay Pyi Taw",
+    "Pyinmana"
+   ],
+   "tier": 5,
+   "lore": "Unveiled as the capital in 2005. Its main road has up to 20 lanes and is often almost empty."
+  },
+  {
+   "answer": "Putrajaya",
+   "tier": 5,
+   "lore": "Malaysia's purpose-built seat of government since 1999, though Kuala Lumpur is still the official capital."
+  },
+  {
+   "answer": "Ramallah",
+   "tier": 5,
+   "lore": "The seat of the Palestinian Authority, though Palestine names East Jerusalem as its capital."
+  },
+  {
+   "answer": "East Jerusalem",
+   "aliases": [
+    "Al-Quds"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aden",
+   "tier": 5,
+   "lore": "Declared Yemen's temporary capital in 2015, after rebels seized Sanaa."
+  },
+  {
+   "answer": "The New Capital",
+   "aliases": [
+    "New Administrative Capital",
+    "NAC"
+   ],
+   "tier": 5,
+   "lore": "A purpose-built city east of Cairo. Egypt's ministries began moving in from 2023, and it took this name in 2025."
+  },
+  {
+   "answer": "Sri Jayawardenepura Kotte",
+   "aliases": [
+    "Kotte",
+    "Sri Jayewardenepura Kotte",
+    "Sri Jayawardenepura",
+    "Sri Jayewardenepura"
+   ],
+   "tier": 5,
+   "lore": "Sri Lanka's official capital, where parliament has sat since 1982, though most people would say Colombo."
+  },
+  {
+   "answer": "Canberra",
+   "aliases": [
+    "Canbera",
+    "Canberra ACT"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Washington, D.C.",
+   "aliases": [
+    "Washington",
+    "DC",
+    "District of Columbia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wellington",
+   "aliases": [
+    "Te Whanganui-a-Tara",
+    "Welly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ottawa",
+   "aliases": [
+    "Otawa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cairo",
+   "aliases": [
+    "Al-Qahira",
+    "El Qahira"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mexico City",
+   "aliases": [
+    "Ciudad de México",
+    "CDMX",
+    "Mexico DF"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Buenos Aires",
+   "aliases": [
+    "Baires",
+    "BA"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brasília",
+   "tier": 3
+  },
+  {
+   "answer": "Lima",
+   "tier": 3
+  },
+  {
+   "answer": "Havana",
+   "aliases": [
+    "La Habana",
+    "Habana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nairobi",
+   "tier": 3
+  },
+  {
+   "answer": "Suva",
+   "tier": 3
+  },
+  {
+   "answer": "Port Moresby",
+   "aliases": [
+    "Moresby",
+    "POM"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Santiago",
+   "aliases": [
+    "Santiago de Chile"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bogotá",
+   "aliases": [
+    "Santa Fe de Bogotá"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kingston",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Town",
+   "aliases": [
+    "Kaapstad"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pretoria",
+   "aliases": [
+    "Tshwane"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Addis Ababa",
+   "aliases": [
+    "Addis",
+    "Addis Abeba"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Caracas",
+   "tier": 4
+  },
+  {
+   "answer": "Quito",
+   "tier": 4
+  },
+  {
+   "answer": "La Paz",
+   "tier": 4
+  },
+  {
+   "answer": "Sucre",
+   "tier": 4
+  },
+  {
+   "answer": "Montevideo",
+   "tier": 4
+  },
+  {
+   "answer": "Asunción",
+   "tier": 4
+  },
+  {
+   "answer": "Panama City",
+   "aliases": [
+    "Panamá",
+    "Ciudad de Panamá"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "San José",
+   "tier": 4
+  },
+  {
+   "answer": "Nassau",
+   "tier": 4
+  },
+  {
+   "answer": "Port-au-Prince",
+   "tier": 4
+  },
+  {
+   "answer": "Santo Domingo",
+   "tier": 4
+  },
+  {
+   "answer": "San Juan",
+   "tier": 4
+  },
+  {
+   "answer": "Bloemfontein",
+   "aliases": [
+    "Mangaung"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Abuja",
+   "tier": 4
+  },
+  {
+   "answer": "Accra",
+   "tier": 4
+  },
+  {
+   "answer": "Rabat",
+   "tier": 4
+  },
+  {
+   "answer": "Tunis",
+   "tier": 4
+  },
+  {
+   "answer": "Algiers",
+   "aliases": [
+    "Alger",
+    "Al Jazair"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tripoli",
+   "aliases": [
+    "Tarabulus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Khartoum",
+   "tier": 4
+  },
+  {
+   "answer": "Dakar",
+   "tier": 4
+  },
+  {
+   "answer": "Kampala",
+   "tier": 4
+  },
+  {
+   "answer": "Kigali",
+   "tier": 4
+  },
+  {
+   "answer": "Harare",
+   "aliases": [
+    "Salisbury"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lusaka",
+   "tier": 4
+  },
+  {
+   "answer": "Luanda",
+   "tier": 4
+  },
+  {
+   "answer": "Kinshasa",
+   "aliases": [
+    "Léopoldville"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mogadishu",
+   "aliases": [
+    "Muqdisho"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dar es Salaam",
+   "aliases": [
+    "Dar"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dodoma",
+   "tier": 4
+  },
+  {
+   "answer": "Antananarivo",
+   "aliases": [
+    "Tana",
+    "Tananarive"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Windhoek",
+   "tier": 4
+  },
+  {
+   "answer": "Apia",
+   "tier": 4
+  },
+  {
+   "answer": "Nuku'alofa",
+   "tier": 4
+  },
+  {
+   "answer": "Port Vila",
+   "aliases": [
+    "Vila"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Honiara",
+   "tier": 4
+  },
+  {
+   "answer": "Guatemala City",
+   "aliases": [
+    "Ciudad de Guatemala",
+    "Guatemala"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "San Salvador",
+   "tier": 5
+  },
+  {
+   "answer": "Tegucigalpa",
+   "tier": 5
+  },
+  {
+   "answer": "Managua",
+   "tier": 5
+  },
+  {
+   "answer": "Belmopan",
+   "tier": 5
+  },
+  {
+   "answer": "Georgetown",
+   "tier": 5
+  },
+  {
+   "answer": "Paramaribo",
+   "tier": 5
+  },
+  {
+   "answer": "Port of Spain",
+   "tier": 5
+  },
+  {
+   "answer": "Bridgetown",
+   "tier": 5
+  },
+  {
+   "answer": "Castries",
+   "tier": 5
+  },
+  {
+   "answer": "Kingstown",
+   "tier": 5
+  },
+  {
+   "answer": "St. George's",
+   "tier": 5
+  },
+  {
+   "answer": "Roseau",
+   "tier": 5
+  },
+  {
+   "answer": "Basseterre",
+   "tier": 5
+  },
+  {
+   "answer": "St. John's",
+   "tier": 5
+  },
+  {
+   "answer": "Bamako",
+   "tier": 5
+  },
+  {
+   "answer": "Ouagadougou",
+   "aliases": [
+    "Ouaga",
+    "Wagadugu"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Niamey",
+   "tier": 5
+  },
+  {
+   "answer": "N'Djamena",
+   "aliases": [
+    "Fort-Lamy"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nouakchott",
+   "tier": 5
+  },
+  {
+   "answer": "Conakry",
+   "tier": 5
+  },
+  {
+   "answer": "Freetown",
+   "tier": 5
+  },
+  {
+   "answer": "Monrovia",
+   "tier": 5
+  },
+  {
+   "answer": "Yamoussoukro",
+   "tier": 5
+  },
+  {
+   "answer": "Abidjan",
+   "tier": 5
+  },
+  {
+   "answer": "Lomé",
+   "tier": 5
+  },
+  {
+   "answer": "Porto-Novo",
+   "tier": 5
+  },
+  {
+   "answer": "Cotonou",
+   "tier": 5
+  },
+  {
+   "answer": "Yaoundé",
+   "tier": 5
+  },
+  {
+   "answer": "Libreville",
+   "tier": 5
+  },
+  {
+   "answer": "Brazzaville",
+   "tier": 5
+  },
+  {
+   "answer": "Bangui",
+   "tier": 5
+  },
+  {
+   "answer": "Malabo",
+   "tier": 5
+  },
+  {
+   "answer": "São Tomé",
+   "tier": 5
+  },
+  {
+   "answer": "Praia",
+   "tier": 5
+  },
+  {
+   "answer": "Banjul",
+   "aliases": [
+    "Bathurst"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bissau",
+   "tier": 5
+  },
+  {
+   "answer": "Juba",
+   "tier": 5
+  },
+  {
+   "answer": "Asmara",
+   "tier": 5
+  },
+  {
+   "answer": "Djibouti",
+   "aliases": [
+    "Djibouti City"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bujumbura",
+   "tier": 5
+  },
+  {
+   "answer": "Gitega",
+   "tier": 5
+  },
+  {
+   "answer": "Lilongwe",
+   "tier": 5
+  },
+  {
+   "answer": "Maputo",
+   "aliases": [
+    "Lourenço Marques"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gaborone",
+   "tier": 5
+  },
+  {
+   "answer": "Maseru",
+   "tier": 5
+  },
+  {
+   "answer": "Mbabane",
+   "tier": 5
+  },
+  {
+   "answer": "Lobamba",
+   "tier": 5
+  },
+  {
+   "answer": "Moroni",
+   "tier": 5
+  },
+  {
+   "answer": "Victoria",
+   "tier": 5
+  },
+  {
+   "answer": "Port Louis",
+   "tier": 5
+  },
+  {
+   "answer": "Funafuti",
+   "aliases": [
+    "Fongafale"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tarawa",
+   "aliases": [
+    "South Tarawa",
+    "Bairiki"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Majuro",
+   "tier": 5
+  },
+  {
+   "answer": "Palikir",
+   "tier": 5
+  },
+  {
+   "answer": "Yaren",
+   "tier": 5
+  },
+  {
+   "answer": "Avarua",
+   "tier": 5
+  },
+  {
+   "answer": "Alofi",
+   "tier": 5
+  },
+  {
+   "answer": "Nuuk",
+   "aliases": [
+    "Godthåb"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nouméa",
+   "tier": 5
+  },
+  {
+   "answer": "Papeete",
+   "tier": 5
+  },
+  {
+   "answer": "Hamilton",
+   "tier": 5
+  },
+  {
+   "answer": "Stanley",
+   "aliases": [
+    "Port Stanley"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "El Aaiún",
+   "aliases": [
+    "Laayoune"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hargeisa",
+   "tier": 5
+  },
+  {
+   "answer": "Ngerulmud",
+   "aliases": [
+    "Melekeok"
+   ],
+   "tier": 6,
+   "lore": "Capital of Palau since 2006, with a domed capitol modelled on Washington's and only a few hundred people living nearby."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Capital",
+   "aliases": [
+    "Capital city",
+    "City",
+    "Town",
+    "Country",
+    "Capitol"
+   ],
+   "reason": "Which one? The deep wants a name."
+  },
+  {
+   "answer": "Sydney",
+   "aliases": [
+    "Melbourne",
+    "Brisbane",
+    "Perth",
+    "Adelaide",
+    "Hobart",
+    "Darwin",
+    "Gold Coast"
+   ],
+   "reason": "An Australian city, but the capital of the country is another one, built so these two would stop arguing."
+  },
+  {
+   "answer": "Auckland",
+   "aliases": [
+    "Christchurch",
+    "Queenstown"
+   ],
+   "reason": "New Zealand's capital is further south than the first, further north than the others."
+  },
+  {
+   "answer": "New York",
+   "aliases": [
+    "New York City",
+    "NYC",
+    "Los Angeles",
+    "LA",
+    "Chicago",
+    "San Francisco",
+    "Las Vegas",
+    "Miami",
+    "Boston",
+    "Toronto",
+    "Vancouver",
+    "Montreal",
+    "Rio de Janeiro",
+    "Rio",
+    "São Paulo",
+    "Lagos",
+    "Johannesburg",
+    "Casablanca",
+    "Marrakesh",
+    "Dubai",
+    "Mumbai",
+    "Shanghai",
+    "Hong Kong",
+    "Istanbul",
+    "Barcelona",
+    "Milan",
+    "Venice",
+    "Munich",
+    "Frankfurt",
+    "Zurich",
+    "Geneva",
+    "Glasgow",
+    "Manchester",
+    "Liverpool",
+    "Saint Petersburg",
+    "Kyoto",
+    "Osaka",
+    "Ho Chi Minh City",
+    "Saigon",
+    "Bali",
+    "Phuket",
+    "Honolulu",
+    "Cancun",
+    "Sydney Harbour"
+   ],
+   "reason": "A famous city, but not its country's capital."
+  },
+  {
+   "answer": "Australia",
+   "aliases": [
+    "England",
+    "France",
+    "America",
+    "USA",
+    "Japan",
+    "China",
+    "Italy",
+    "New Zealand",
+    "Germany",
+    "India",
+    "Spain",
+    "Canada"
+   ],
+   "reason": "That's the country. The deep wants its capital."
+  }
+ ],
+ "section": "Starters"
+}

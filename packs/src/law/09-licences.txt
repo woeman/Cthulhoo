@@ -1,0 +1,70 @@
+id: law-licences
+text: Name something you need a licence or permit for.
+category: misc
+flavor: Every door has a key, and every key has a form. Somewhere a clerk is waiting to stamp yours.
+rules: Anything the law in Australia or elsewhere requires a licence, permit, registration or certificate for.
+section: Starters
+---
+1 Driving | Driving a car | Driver's licence | Drivers licence | Car licence | Driver's license | Driving licence | Car | Cars | Learner's permit | Learners permit | L plates | P plates | Learner's licence
+1 Gun | Guns | Firearm | Firearms | Shooting | Firearms licence | Gun licence | Rifle
+1 Fishing | Fishing licence | Recreational fishing
+1 Selling alcohol | Alcohol | Liquor licence | Liquor | Pub | Bar | Bottle shop | Running a pub
+2 Motorbike | Motorcycle | Riding a motorbike | Motorcycle licence
+2 Boat | Boating | Boat licence | Jet ski | Driving a boat
+2 Flying | Pilot | Pilot's licence | Plane | Flying a plane | Drone | Flying a drone
+2 Truck | Driving a truck | Heavy vehicle | Bus | Taxi | Uber | Rideshare
+2 Building | Builder | Building a house | Renovating | Building permit | Development | Planning permission | DA | Development approval
+2 Electrician | Electrical work | Plumber | Plumbing | Gas fitting | Trade licence | Tradie
+2 Doctor | Practising medicine | Medicine | Nurse | Nursing | Dentist | Pharmacist | Medical registration | Prescribing
+2 Lawyer | Practising law | Practising certificate
+2 Teaching | Teacher | Working with children | Working with Children Check | WWCC | Blue card
+2 Hunting | Hunting licence
+2 Gambling | Casino | Running a casino | Bookmaker | Pokies | Lottery | Raffle
+2 Selling tobacco | Tobacco | Cigarettes | Vapes | Vaping
+2 Medicines | Prescription drugs | Prescription | Medicinal cannabis
+2 Food business | Selling food | Restaurant | Cafe | Food truck | Food handling | Food licence
+2 Dog | Owning a dog | Dog registration | Pet registration
+2 Real estate agent | Real estate | Selling houses
+2 Security guard | Security | Bouncer | Crowd control
+2 Marriage | Getting married | Marriage licence | Celebrant
+2 Busking | Street performing | Market stall | Street stall
+2 Parking | Parking permit | Disabled parking
+2 Travel | Passport | Visa | Travelling overseas | Work visa | Working in another country
+3 Broadcasting | Radio station | TV station | Radio | Ham radio | Amateur radio
+3 Forklift | Crane | Heavy machinery | Excavator | High risk work licence | White card
+3 Financial advice | Financial adviser | Australian financial services licence | AFSL | Credit licence | Banking licence | Bank
+3 Selling insurance | Insurance broker
+3 Mining | Mining lease | Exploration licence | Prospecting | Fossicking | Gold panning
+3 Camping | Camping permit | National park permit | Bushwalking permit
+3 Fireworks | Explosives | Blasting
+3 Burning off | Fire permit | Campfire
+3 Water | Water licence | Bore | Drilling a bore
+3 Logging | Clearing land | Cutting down trees | Tree removal
+3 Childcare | Running a childcare centre | Day care
+3 Aged care | Nursing home
+3 Pharmacy | Running a pharmacy
+3 Taxi licence | Taxi plate
+3 Playing music in public | Music licence | APRA licence | Public performance
+3 Copyright | Using a song | Software licence | Licensed software | Patent
+3 Second-hand dealer | Pawnbroker | Scrap metal
+3 Tattooing | Tattoo | Tattoos | Tattoo artist | Body piercing
+3 Hairdressing | Beauty therapy
+3 Massage | Remedial massage
+3 Private investigator
+3 Debt collecting | Debt collector
+3 Charity | Fundraising | Running a raffle
+3 Keeping bees | Beekeeping | Keeping native animals | Wildlife licence | Exotic pets | Snakes
+3 Importing | Exporting | Import permit | Export licence | Customs broker
+3 Radio frequency | Spectrum licence
+3 Satellite | Launching a rocket | Space launch
+4 Nuclear material | Uranium | Radiation | X-ray machine | Radiation licence
+4 Poisons | Pesticides | Chemical licence | Restricted chemicals
+4 Dangerous goods | Transporting dangerous goods
+4 Making alcohol | Distilling | Brewing for sale | Still
+4 Owning a sword | Prohibited weapons | Crossbow | Nunchucks | Knuckle dusters
+4 Exhuming a body | Moving a grave | Cremation permit | Burial
+4 Funeral director | Embalming
+5 Hawker's licence | Hawking | Peddling | Door-to-door selling
+6 Miner's right :: The licence gold diggers had to buy in colonial Victoria. Anger at its cost and the brutal licence hunts led to the Eureka Stockade in 1854.
+x Walking | Breathing | Swimming at the beach | Voting | Eating :: No licence needed for that one, not yet.
+x Licence | License | Permit :: For what? The deep wants a name.

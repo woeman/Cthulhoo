@@ -1,0 +1,81 @@
+id: desserts
+text: Name a dessert.
+category: food
+flavor: The last thing set on the table, after the plates are taken. Some meals end sweetly. Some end.
+rules: Any pudding, sweet dish or dessert served after a meal, by its everyday name. Sweets and lollies on their own don't count.
+pool: cakes
+---
+1 Ice cream | Icecream | Gelato | Ice-cream | Soft serve | Sundae | Ice cream sundae | Banana split
+1 Pavlova | Pav | Pavalova
+1 Cake | Chocolate cake | Sponge cake | Sponge
+1 Cheesecake | Cheese cake | Baked cheesecake | New York cheesecake
+1 Apple pie | Apple crumble | Crumble | Apple strudel | Strudel | Pie
+1 Brownie | Brownies | Chocolate brownie
+1 Pudding | Puddings | Pud
+1 Trifle | Trifles
+2 Tiramisu | Tiramisù
+2 Sticky date pudding | Sticky toffee pudding | Sticky date | Sticky toffee
+2 Jelly | Jello | Jell-O
+2 Custard | Egg custard
+2 Mousse | Chocolate mousse
+2 Crème brûlée | Creme brulee | Burnt cream | Crème brulee
+2 Lamington | Lamingtons
+2 Pancakes | Pancake | Crepe | Crepes | Crêpe | Crêpes | Crepe Suzette | Pikelet | Pikelets
+2 Waffle | Waffles
+2 Fruit salad | Fruit
+2 Sorbet | Sherbet | Granita
+2 Doughnut | Donut | Doughnuts | Donuts
+2 Cupcake | Cupcakes | Fairy cake | Muffin
+2 Banoffee pie | Banoffee | Banoffi pie
+2 Lemon tart | Tart | Treacle tart | Custard tart | Egg tart | Portuguese tart | Pastel de nata
+2 Key lime pie | Lemon meringue pie | Pumpkin pie | Pecan pie | Cherry pie | Blueberry pie | Mud pie | Mississippi mud pie
+2 Bread and butter pudding | Bread pudding | Rice pudding | Sago | Tapioca | Semolina
+2 Profiteroles | Profiterole | Cream puff | Cream puffs | Eclair | Éclair | Eclairs | Croquembouche
+2 Baklava
+2 Churros | Churro
+2 Panna cotta | Pannacotta
+2 Black Forest cake | Black Forest gateau | Gateau
+2 Peach Melba | Pears Belle Hélène | Poached pears
+2 Eton mess
+2 Arctic roll | Swiss roll | Roulade
+2 Self-saucing pudding | Chocolate pudding | Lava cake | Chocolate fondant | Molten chocolate cake | Fondant
+2 Spotted dick | Jam roly-poly | Roly poly | Christmas pudding | Plum pudding | Figgy pudding
+2 Bombe Alaska | Baked Alaska
+2 Cannoli
+2 Affogato
+2 Milkshake | Thickshake
+3 Mochi | Daifuku
+3 Gulab jamun | Kulfi | Kheer | Rasgulla | Jalebi
+3 Flan | Crème caramel | Creme caramel
+3 Clafoutis
+3 Tarte Tatin | Tatin
+3 Soufflé | Souffle
+3 Zabaglione | Sabayon
+3 Semifreddo
+3 Cobbler | Peach cobbler
+3 Knickerbocker glory
+3 Syllabub | Posset | Fool | Gooseberry fool
+3 Summer pudding
+3 Ice cream cake | Viennetta
+3 Halo-halo
+3 Tres leches | Tres leches cake
+3 Pastry | Danish | Danish pastry | Croissant | Mille-feuille | Vanilla slice | Custard slice | Snot block
+3 Shortcake | Strawberry shortcake | Strawberries and cream
+3 Cookie | Cookies | Biscuit | Biscuits | Anzac biscuit | Anzac biscuits | Tim Tam | Tim Tams
+3 Brandy snap | Brandy snaps
+3 Macaron | Macarons | Macaroon | Meringue | Meringues
+4 Sachertorte | Sacher torte | Linzer torte | Dobos torte
+4 Kaiserschmarrn
+4 Cranachan
+4 Galaktoboureko
+4 Bingsu | Patbingsu
+4 Mango sticky rice
+4 Brigadeiro | Brigadeiros
+4 Kunafa | Knafeh | Kanafeh
+4 Malva pudding
+4 Pouding chômeur
+4 Spekkoek
+6 Blancmange :: In medieval kitchens a 'white dish' of shredded chicken, rice and almond milk. Only later did it lose the chicken and become a sweet pudding.
+4 Fairy bread
+x Chocolate | Lollies | Lolly | Candy | Sweets | Jelly beans :: A sweet, not a dessert. The deep wants a pudding.
+x Dessert | Desserts | Sweets course | Afters :: Which one? The deep wants a name.

@@ -1,0 +1,57 @@
+id: accounting-business-costs
+text: Name something a business has to pay for.
+category: misc
+flavor: The lights must be kept on, the rent paid, the ledger fed. Every month it is hungry again.
+rules: Any cost or expense of running a business: people, places, supplies, services, taxes and fees.
+section: Starters
+---
+1 Wages | Salaries | Salary | Pay | Staff | Employees | Workers | Payroll | Labour | Wage
+1 Rent | Rental | Lease | Office rent | Shop rent
+1 Electricity | Power | Power bill | Energy | Electricity bill | Lights
+1 Tax | Taxes | Income tax | Company tax | Tax bill
+2 Stock | Inventory | Goods | Products | Supplies | Raw materials | Materials | Ingredients
+2 Insurance | Public liability insurance | Workers' compensation | Workers comp | WorkCover | Business insurance
+2 Advertising | Marketing | Ads | Promotion | Social media ads
+2 Internet | Phone | Phone bill | Mobile | Wi-Fi | Wifi | Broadband | NBN
+2 Water | Water bill | Gas | Gas bill | Utilities | Bills
+2 Equipment | Machinery | Computers | Tools | Furniture | Vehicles | Cars | Trucks | Fleet
+2 Superannuation | Super | Pension contributions | 401k
+2 GST | VAT | Sales tax | Goods and services tax
+2 Payroll tax | Fringe benefits tax | FBT | Land tax | Council rates | Rates | Property tax | Stamp duty
+2 Software | Subscriptions | Licences | Licenses | Xero | MYOB | Microsoft 365 | Cloud services | Website | Web hosting | Domain name
+2 Accountant | Accounting fees | Bookkeeping | Lawyer | Legal fees | Consultants | Professional fees | Audit fees
+2 Loan repayments | Loans | Debt | Interest | Interest on loans | Bank fees | Merchant fees | Card fees | Fees
+2 Repairs | Maintenance | Repairs and maintenance | Servicing
+2 Cleaning | Cleaners | Security | Waste removal | Rubbish removal | Pest control
+2 Fuel | Petrol | Diesel | Transport | Freight | Shipping | Postage | Delivery | Couriers
+2 Travel | Flights | Accommodation | Business travel | Meals | Entertainment
+2 Training | Staff training | Courses | Uniforms | Protective equipment | PPE
+2 Stationery | Office supplies | Paper | Printing | Ink
+3 Depreciation | Amortisation | Amortization
+3 Bad debts | Doubtful debts | Write-offs
+3 Leave | Annual leave | Sick leave | Long service leave | Parental leave | Holiday pay | Overtime | Penalty rates | Bonuses | Commission
+3 Recruitment | Hiring | Job ads | Redundancy | Severance
+3 Research and development | R&D | Research
+3 Royalties | Franchise fees | Licensing fees
+3 Registration | ASIC fees | Business registration | Permits | Council permits | Registration fees
+3 Storage | Warehouse | Warehousing
+3 Packaging | Boxes | Bags
+3 Donations | Sponsorship | Charity
+3 Fines | Penalties | Parking fines
+3 Memberships | Union fees | Industry association fees | Chamber of commerce
+3 Customer refunds | Refunds | Returns | Warranty claims
+3 Shrinkage | Stock losses | Theft
+3 Directors' fees | Board fees
+3 Audit | Compliance | Regulation
+3 Rent of equipment | Equipment hire | Hire | Leasing
+4 Goodwill impairment | Impairment
+4 Cost of goods sold | COGS | Cost of sales
+4 Overheads | Fixed costs | Variable costs | Operating expenses | Opex | Capital expenditure | Capex
+4 Opportunity cost
+4 Key person insurance | Directors and officers insurance | Cyber insurance | Professional indemnity
+4 Escrow fees | Settlement fees
+4 Trade show | Exhibitions | Conferences
+5 Customs duty | Tariffs | Import duty | Excise
+6 Window tax :: England taxed houses and buildings by their windows from 1696 to 1851. Owners bricked windows up rather than pay, and some can still be seen.
+x Profit | Revenue | Sales | Income | Turnover :: Money coming in, not going out.
+x Costs | Expenses | Expense | Bills to pay :: Which one? The deep wants a name.

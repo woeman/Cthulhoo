@@ -1,0 +1,2456 @@
+{
+ "id": "marketing-chocolate-bars",
+ "text": "Name a chocolate bar.",
+ "category": "food",
+ "flavor": "Foil, paper, a snap in the dark. Some of these vanished from the shelves long ago, and are still mourned.",
+ "rules": "Any named chocolate bar, or bar coated in chocolate, wafer and biscuit bars included, past or present, from anywhere. Boxed chocolates, bags and tubes of sweets, eggs, cereal bars and loose biscuits don't count.",
+ "answers": [
+  {
+   "answer": "Mars",
+   "aliases": [
+    "Mars bar"
+   ],
+   "tier": 1,
+   "lore": "Forrest Mars made the first one in a small factory in Slough in 1932."
+  },
+  {
+   "answer": "Snickers",
+   "aliases": [
+    "Marathon",
+    "Snickers bar",
+    "Marathon bar",
+    "Mars Snickers"
+   ],
+   "tier": 1,
+   "lore": "Sold in Britain as Marathon until 1990. Its name came from the Mars family's favourite horse."
+  },
+  {
+   "answer": "Twix",
+   "aliases": [
+    "Raider",
+    "Twix bar",
+    "Raider bar",
+    "Mars Twix"
+   ],
+   "tier": 1,
+   "lore": "Sold as Raider in much of Europe until 1991."
+  },
+  {
+   "answer": "Kit Kat",
+   "aliases": [
+    "Kit Kat bar",
+    "Nestlé Kit Kat",
+    "Rowntree's Kit Kat",
+    "Hershey's Kit Kat"
+   ],
+   "tier": 1,
+   "lore": "Launched in York in 1935 as Rowntree's Chocolate Crisp."
+  },
+  {
+   "answer": "Dairy Milk",
+   "aliases": [
+    "Cadbury Dairy Milk",
+    "Cadbury",
+    "Cadbury's",
+    "Cadbury's Dairy Milk",
+    "CDM",
+    "Dairy Milk bar",
+    "Cadbury Dairy Milk bar",
+    "Cadbury bar",
+    "Cadbury's bar",
+    "Cadbury's Dairy Milk bar",
+    "Dairy Milk chocolate",
+    "Cadbury Dairy Milk chocolate",
+    "Cadbury chocolate",
+    "Cadbury's chocolate",
+    "Cadbury's Dairy Milk chocolate",
+    "Dairy Milk bar chocolate",
+    "Cadbury Dairy Milk bar chocolate",
+    "Cadbury bar chocolate",
+    "Cadbury's bar chocolate",
+    "Cadbury's Dairy Milk bar chocolate"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Galaxy",
+   "aliases": [
+    "Dove",
+    "Galaxy Smooth Milk",
+    "Galaxy bar",
+    "Dove bar",
+    "Galaxy Smooth Milk bar",
+    "Galaxy chocolate",
+    "Dove chocolate",
+    "Galaxy Smooth Milk chocolate",
+    "Galaxy bar chocolate",
+    "Dove bar chocolate",
+    "Galaxy Smooth Milk bar chocolate",
+    "Mars Galaxy"
+   ],
+   "tier": 1,
+   "lore": "Sold as Dove in the United States, Canada, Mexico and much of continental Europe."
+  },
+  {
+   "answer": "Bounty",
+   "aliases": [
+    "Bounty bar",
+    "Mars Bounty"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Toblerone",
+   "aliases": [
+    "Toblerone bar",
+    "Toblerone chocolate",
+    "Toblerone bar chocolate"
+   ],
+   "tier": 1,
+   "lore": "The Matterhorn vanished from its box in 2023. With some of the making moved to Slovakia, it no longer met the rules for Swiss branding."
+  },
+  {
+   "answer": "Milky Way",
+   "aliases": [
+    "Milky Way bar",
+    "Mars Milky Way"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Wispa",
+   "aliases": [
+    "Wispa bar",
+    "Cadbury Wispa"
+   ],
+   "tier": 1,
+   "lore": "Dropped in 2003, then brought back in 2007 after a campaign on Facebook."
+  },
+  {
+   "answer": "Crunchie",
+   "aliases": [
+    "Crunchy",
+    "Fry's Crunchie",
+    "Crunchie bar",
+    "Crunchy bar",
+    "Fry's Crunchie bar",
+    "Cadbury Crunchie",
+    "Cadbury's Crunchie"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Flake",
+   "aliases": [
+    "Cadbury Flake",
+    "99 Flake",
+    "Flake bar",
+    "Cadbury Flake bar",
+    "99 Flake bar"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Aero",
+   "aliases": [
+    "Areo",
+    "Mint Aero",
+    "Peppermint Aero",
+    "Aero Mint",
+    "Aero bar",
+    "Areo bar",
+    "Mint Aero bar",
+    "Peppermint Aero bar",
+    "Aero Mint bar",
+    "Nestlé Aero",
+    "Rowntree's Aero"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Twirl",
+   "aliases": [
+    "Twirl bar",
+    "Cadbury Twirl"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hershey bar",
+   "aliases": [
+    "Hershey's",
+    "Hershey",
+    "Hershey's Milk Chocolate",
+    "Hershey's bar",
+    "Hershey's Milk Chocolate bar",
+    "Hershey bar chocolate",
+    "Hershey's chocolate",
+    "Hershey chocolate",
+    "Hershey's bar chocolate"
+   ],
+   "tier": 1,
+   "lore": "Milton Hershey built a town for his workers, Hershey, Pennsylvania, where the street lamps are shaped like Kisses."
+  },
+  {
+   "answer": "Yorkie",
+   "aliases": [
+    "Yorkie Raisin and Biscuit",
+    "Yorkie bar",
+    "Yorkie Raisin and Biscuit bar",
+    "Nestlé Yorkie",
+    "Rowntree's Yorkie"
+   ],
+   "tier": 2,
+   "lore": "For years its wrapper said 'It's not for girls'."
+  },
+  {
+   "answer": "Double Decker",
+   "aliases": [
+    "Double Decker bar",
+    "Cadbury Double Decker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boost",
+   "aliases": [
+    "Boost bar",
+    "Cadbury Boost"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Picnic",
+   "aliases": [
+    "Picnic bar",
+    "Cadbury Picnic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lion",
+   "aliases": [
+    "Lion Bar",
+    "Nestlé Lion",
+    "Rowntree's Lion"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toffee Crisp",
+   "aliases": [
+    "Toffee Crisp bar",
+    "Nestlé Toffee Crisp",
+    "Mackintosh's Toffee Crisp"
+   ],
+   "tier": 2,
+   "lore": "In 2025 it lost the right to be called chocolate in Britain, after rising cocoa prices led Nestlé to use more vegetable fat."
+  },
+  {
+   "answer": "Topic",
+   "aliases": [
+    "Topic bar",
+    "Mars Topic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fudge",
+   "aliases": [
+    "Cadbury Fudge",
+    "Finger of fudge",
+    "Fudge bar",
+    "Cadbury Fudge bar",
+    "Finger of fudge bar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Curly Wurly",
+   "aliases": [
+    "Curly Wurly bar",
+    "Cadbury Curly Wurly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Freddo",
+   "aliases": [
+    "Freddo Frog",
+    "Freddo the Frog",
+    "Freddo Caramel",
+    "Freddo bar",
+    "Freddo Frog bar",
+    "Freddo the Frog bar",
+    "Freddo Caramel bar",
+    "Cadbury Freddo",
+    "Chocolate Frog"
+   ],
+   "tier": 2,
+   "lore": "A frog because, the story goes, a mouse was thought likely to put customers off."
+  },
+  {
+   "answer": "Caramel",
+   "aliases": [
+    "Cadbury Caramel",
+    "Dairy Milk Caramel",
+    "Caramel bar",
+    "Cadbury Caramel bar",
+    "Dairy Milk Caramel bar",
+    "Cadbury Dairy Milk Caramel",
+    "Cadbury Dairy Milk Caramel bar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fruit & Nut",
+   "aliases": [
+    "Dairy Milk Fruit & Nut",
+    "Fruit 'n' Nut",
+    "Fruit & Nut bar",
+    "Dairy Milk Fruit & Nut bar",
+    "Fruit 'n' Nut bar",
+    "Cadbury Fruit & Nut",
+    "Cadbury Dairy Milk Fruit & Nut",
+    "Cadbury Dairy Milk Fruit & Nut bar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Whole Nut",
+   "aliases": [
+    "Dairy Milk Whole Nut",
+    "Whole Nut bar",
+    "Dairy Milk Whole Nut bar",
+    "Cadbury Whole Nut",
+    "Cadbury Dairy Milk Whole Nut",
+    "Cadbury Dairy Milk Whole Nut bar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Daim",
+   "aliases": [
+    "Dime",
+    "Daim bar",
+    "Dime bar"
+   ],
+   "tier": 2,
+   "lore": "Sold in Britain as Dime until 2005."
+  },
+  {
+   "answer": "Milkybar",
+   "aliases": [
+    "Nestlé Galak",
+    "Nestlé Galak bar",
+    "Nestlé Milkybar"
+   ],
+   "tier": 2,
+   "lore": "The Milkybar Kid has been selling it on television since 1961."
+  },
+  {
+   "answer": "Starbar",
+   "aliases": [
+    "Wunderbar",
+    "Cadbury Starbar",
+    "Cadbury Wunderbar"
+   ],
+   "tier": 2,
+   "lore": "Sold in Canada and Germany as Wunderbar."
+  },
+  {
+   "answer": "Turkish Delight",
+   "aliases": [
+    "Fry's Turkish Delight",
+    "Turkish Delight bar",
+    "Fry's Turkish Delight bar",
+    "Cadbury Turkish Delight"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fry's Chocolate Cream",
+   "aliases": [
+    "Fry's Cream",
+    "Chocolate Cream",
+    "Fry's Chocolate Creme",
+    "Fry's Chocolate Cream bar",
+    "Fry's Cream bar",
+    "Chocolate Cream bar",
+    "Fry's Chocolate Creme bar",
+    "Fry's"
+   ],
+   "tier": 2,
+   "lore": "First made in 1866, and often called the first mass-produced chocolate bar."
+  },
+  {
+   "answer": "Bournville",
+   "aliases": [
+    "Cadbury Bournville",
+    "Bournville bar",
+    "Cadbury Bournville bar",
+    "Bournville chocolate",
+    "Cadbury Bournville chocolate",
+    "Bournville bar chocolate",
+    "Cadbury Bournville bar chocolate"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Reese's",
+   "aliases": [
+    "Reses",
+    "Reece's",
+    "Reese's Peanut Butter Cups",
+    "Reese's Cups",
+    "Peanut butter cups",
+    "Reese's Peanut Butter Cup",
+    "Reese's bar",
+    "Reses bar",
+    "Reece's bar",
+    "Reese's Peanut Butter Cups bar",
+    "Reese's Cups bar",
+    "Peanut butter cups bar",
+    "Reese's Peanut Butter Cup bar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Butterfinger",
+   "aliases": [
+    "Butterfinger bar",
+    "Nestlé Butterfinger"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "3 Musketeers",
+   "aliases": [
+    "3 Musketeers bar",
+    "Mars 3 Musketeers"
+   ],
+   "tier": 2,
+   "lore": "It once came as three pieces, chocolate, vanilla and strawberry, hence the name."
+  },
+  {
+   "answer": "Baby Ruth",
+   "aliases": [
+    "Baby Ruth bar",
+    "Nestlé Baby Ruth"
+   ],
+   "tier": 2,
+   "lore": "Its maker claimed it was named after President Cleveland's daughter Ruth, not the baseball star."
+  },
+  {
+   "answer": "Almond Joy",
+   "aliases": [
+    "Almond Joy bar",
+    "Hershey's Almond Joy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crunch",
+   "aliases": [
+    "Nestlé Crunch",
+    "Crunch bar",
+    "Nestlé Crunch bar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Milka",
+   "aliases": [
+    "Milka Alpine Milk",
+    "Milka bar",
+    "Milka Alpine Milk bar",
+    "Milka chocolate",
+    "Milka Alpine Milk chocolate",
+    "Milka bar chocolate",
+    "Milka Alpine Milk bar chocolate"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ritter Sport",
+   "aliases": [
+    "Ritter",
+    "Ritter Sport bar",
+    "Ritter bar",
+    "Ritter Sport chocolate",
+    "Ritter chocolate",
+    "Ritter Sport bar chocolate",
+    "Ritter bar chocolate"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kinder Bueno",
+   "aliases": [
+    "Bueno",
+    "Ferrero Kinder Bueno"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lindt",
+   "aliases": [
+    "Lindt Excellence",
+    "Excellence",
+    "Lindt bar",
+    "Lindt Excellence bar",
+    "Excellence bar",
+    "Lindt chocolate",
+    "Lindt Excellence chocolate",
+    "Excellence chocolate",
+    "Lindt bar chocolate",
+    "Lindt Excellence bar chocolate",
+    "Excellence bar chocolate"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Penguin",
+   "aliases": [
+    "McVitie's Penguin",
+    "Penguin bar",
+    "McVitie's Penguin bar"
+   ],
+   "tier": 2,
+   "lore": "Since 2025 its coating has been 'chocolate flavour' in Britain, after McVitie's cut the cocoa."
+  },
+  {
+   "answer": "Tunnock's Caramel Wafer",
+   "aliases": [
+    "Caramel Wafer",
+    "Tunnock's Wafer",
+    "Tunnock's Caramel Wafer bar",
+    "Caramel Wafer bar",
+    "Tunnock's Wafer bar",
+    "Tunnock's"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Time Out",
+   "aliases": [
+    "Time Out bar",
+    "Cadbury Time Out"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chomp",
+   "aliases": [
+    "Chomp bar",
+    "Cadbury Chomp"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Caramac",
+   "aliases": [
+    "Caramac bar",
+    "Nestlé Caramac",
+    "Mackintosh's Caramac"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Galaxy Ripple",
+   "aliases": [
+    "Ripple",
+    "Galaxy Ripple bar",
+    "Ripple bar",
+    "Mars Galaxy Ripple"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Galaxy Caramel",
+   "aliases": [
+    "Galaxy Caramel bar",
+    "Mars Galaxy Caramel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wispa Gold",
+   "aliases": [
+    "Wispa Gold bar",
+    "Cadbury Wispa Gold"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fuse",
+   "aliases": [
+    "Fuse bar",
+    "Cadbury Fuse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kit Kat Chunky",
+   "aliases": [
+    "Big Kat",
+    "Kit Kat Chunky bar",
+    "Big Kat bar",
+    "Nestlé Kit Kat Chunky",
+    "Rowntree's Kit Kat Chunky"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mounds",
+   "aliases": [
+    "Mounds bar",
+    "Hershey's Mounds"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Heath",
+   "aliases": [
+    "Heath Toffee",
+    "Heath bar",
+    "Heath Toffee bar",
+    "Hershey's Heath"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "100 Grand",
+   "aliases": [
+    "$100,000 Bar",
+    "100 Grand bar",
+    "Nestlé 100 Grand"
+   ],
+   "tier": 3,
+   "lore": "First sold as the $100,000 Bar."
+  },
+  {
+   "answer": "Mr. Goodbar",
+   "aliases": [
+    "Mister Goodbar",
+    "Hershey's Mr. Goodbar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oh Henry!",
+   "aliases": [
+    "Oh Henry! bar",
+    "Nestlé Oh Henry!",
+    "Hershey's Oh Henry!"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Whatchamacallit",
+   "aliases": [
+    "Watchamacallit",
+    "Whatchamacallit bar",
+    "Watchamacallit bar",
+    "Hershey's Whatchamacallit"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hershey's Cookies 'n' Creme",
+   "aliases": [
+    "Cookies 'n' Creme",
+    "Cookies and Cream",
+    "Cookies n Cream",
+    "Hershey's Cookies and Cream",
+    "Hershey's Cookies 'n' Creme bar",
+    "Cookies 'n' Creme bar",
+    "Cookies and Cream bar",
+    "Cookies n Cream bar",
+    "Hershey's Cookies and Cream bar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coffee Crisp",
+   "aliases": [
+    "Coffee Crisp bar",
+    "Nestlé Coffee Crisp"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cherry Ripe",
+   "aliases": [
+    "Cherry Ripe bar",
+    "Cadbury Cherry Ripe"
+   ],
+   "tier": 3,
+   "lore": "Australia's oldest chocolate bar, first made in 1924."
+  },
+  {
+   "answer": "5 Star",
+   "aliases": [
+    "Cadbury 5 Star",
+    "5 Star bar",
+    "Cadbury 5 Star bar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kinder Chocolate",
+   "aliases": [
+    "Kinder",
+    "Kinder Riegel",
+    "Kinder Maxi",
+    "Kinder Schokolade",
+    "Kinder Chocolate bar",
+    "Kinder bar",
+    "Kinder Riegel bar",
+    "Kinder Maxi bar",
+    "Kinder Schokolade bar",
+    "Ferrero Kinder Chocolate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Green & Black's",
+   "aliases": [
+    "Green & Black's bar",
+    "Green & Black's chocolate",
+    "Green & Black's bar chocolate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tony's Chocolonely",
+   "aliases": [
+    "Tony's",
+    "Tony's Chocolate",
+    "Tony's Chocolonely bar",
+    "Tony's bar",
+    "Tony's Chocolate bar",
+    "Tony's Chocolonely chocolate",
+    "Tony's Chocolonely bar chocolate",
+    "Tony's bar chocolate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Feastables",
+   "aliases": [
+    "MrBeast bar",
+    "MrBeast chocolate",
+    "Feastables MrBeast",
+    "Feastables bar",
+    "MrBeast chocolate bar",
+    "Feastables MrBeast bar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dubai chocolate",
+   "aliases": [
+    "Dubai chocolate bar",
+    "Can't Get Knafeh of It",
+    "Knafeh chocolate",
+    "Kunafa chocolate",
+    "Pistachio kunafa bar",
+    "Fix chocolate",
+    "Can't Get Knafeh of It bar",
+    "Knafeh chocolate bar",
+    "Kunafa chocolate bar",
+    "Fix chocolate bar",
+    "Dubai bar",
+    "Dubai style chocolate",
+    "Lindt Dubai",
+    "Knafeh bar",
+    "Pistachio knafeh bar"
+   ],
+   "tier": 3,
+   "lore": "A pistachio and knafeh bar from a Dubai chocolatier. One TikTok in December 2023 made it famous worldwide."
+  },
+  {
+   "answer": "Wonka Bar",
+   "aliases": [
+    "Wonka",
+    "Willy Wonka bar",
+    "Wonka chocolate",
+    "Wonka chocolate bar",
+    "Nestlé Wonka Bar"
+   ],
+   "tier": 3,
+   "lore": "Roald Dahl tested new Cadbury bars as a schoolboy at Repton. Wonka bars were later sold for real."
+  },
+  {
+   "answer": "Terry's Chocolate Orange",
+   "aliases": [
+    "Chocolate Orange",
+    "Terry's",
+    "Terry's Chocolate Orange bar",
+    "Chocolate Orange bar",
+    "Terry's bar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Club",
+   "aliases": [
+    "Jacob's Club",
+    "Orange Club",
+    "Mint Club",
+    "Fruit Club",
+    "Club bar",
+    "Jacob's Club bar",
+    "Orange Club bar",
+    "Mint Club bar",
+    "Fruit Club bar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blue Riband",
+   "aliases": [
+    "Blue Riband bar",
+    "Nestlé Blue Riband"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Krackel",
+   "aliases": [
+    "Hershey's Krackel",
+    "Krackel bar",
+    "Hershey's Krackel bar"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Zero",
+   "aliases": [
+    "Zero bar",
+    "Hershey's Zero"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Skor",
+   "aliases": [
+    "Skor bar",
+    "Hershey's Skor"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Take 5",
+   "aliases": [
+    "Reese's Take 5",
+    "Take 5 bar",
+    "Reese's Take 5 bar",
+    "Hershey's Take 5"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Symphony",
+   "aliases": [
+    "Hershey's Symphony",
+    "Symphony bar",
+    "Hershey's Symphony bar"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Charleston Chew",
+   "aliases": [
+    "Charleston Chew bar"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Chunky",
+   "aliases": [
+    "Chunky bar",
+    "Nestlé Chunky"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Clark Bar",
+   "aliases": [
+    "Clark"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Special Dark",
+   "aliases": [
+    "Hershey's Special Dark",
+    "Special Dark bar",
+    "Hershey's Special Dark bar"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "York Peppermint Pattie",
+   "aliases": [
+    "York Peppermint Patty",
+    "Peppermint Pattie",
+    "Peppermint Patty",
+    "York Peppermint Pattie bar",
+    "York Peppermint Patty bar",
+    "Peppermint Pattie bar",
+    "Peppermint Patty bar",
+    "Hershey's York Peppermint Pattie"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ghirardelli",
+   "aliases": [
+    "Ghirardelli bar",
+    "Ghirardelli chocolate",
+    "Ghirardelli bar chocolate"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Milky Way Midnight",
+   "aliases": [
+    "Forever Yours",
+    "Milky Way Dark",
+    "Milky Way Midnight Dark",
+    "Milky Way Midnight bar",
+    "Forever Yours bar",
+    "Milky Way Dark bar",
+    "Milky Way Midnight Dark bar",
+    "Mars Milky Way Midnight"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fifth Avenue",
+   "aliases": [
+    "5th Avenue",
+    "Fifth Avenue bar",
+    "5th Avenue bar",
+    "Hershey's Fifth Avenue"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Crispy Crunch",
+   "aliases": [
+    "Crispy Crunch bar",
+    "Cadbury Crispy Crunch"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mr. Big",
+   "aliases": [
+    "Mister Big",
+    "Mr. Big bar",
+    "Mister Big bar",
+    "Cadbury Mr. Big"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Caramilk",
+   "aliases": [
+    "Caramilk bar",
+    "Cadbury Caramilk"
+   ],
+   "tier": 4,
+   "lore": "For decades Canadian adverts teased the 'Caramilk secret': how the caramel gets inside."
+  },
+  {
+   "answer": "Big Turk",
+   "aliases": [
+    "Big Turk bar",
+    "Nestlé Big Turk"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Violet Crumble",
+   "aliases": [
+    "Violet Crumble bar",
+    "Nestlé Violet Crumble"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Caramello",
+   "aliases": [
+    "Caramello Koala",
+    "Caramello bar",
+    "Caramello Koala bar",
+    "Cadbury Caramello",
+    "Hershey's Caramello"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Polly Waffle",
+   "aliases": [
+    "Polly Waffle bar",
+    "Nestlé Polly Waffle"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Chokito",
+   "aliases": [
+    "Chokito bar",
+    "Nestlé Chokito"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Moro",
+   "aliases": [
+    "Moro bar",
+    "Cadbury Moro"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Peppermint Crisp",
+   "aliases": [
+    "Peppermint Crisp bar",
+    "Nestlé Peppermint Crisp"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Top Deck",
+   "aliases": [
+    "Top Deck bar",
+    "Cadbury Top Deck"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Whittaker's",
+   "aliases": [
+    "Whittaker's bar",
+    "Whittaker's chocolate",
+    "Whittaker's bar chocolate"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lunch Bar",
+   "aliases": [
+    "Cadbury Lunch Bar"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bar-One",
+   "aliases": [
+    "Nestlé Bar-One"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tex",
+   "aliases": [
+    "Nestlé Tex"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Perk",
+   "aliases": [
+    "Perk bar",
+    "Cadbury Perk"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Munch",
+   "aliases": [
+    "Munch bar",
+    "Nestlé Munch"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dairy Milk Silk",
+   "aliases": [
+    "Cadbury Silk",
+    "Dairy Milk Silk bar",
+    "Cadbury Silk bar",
+    "Cadbury Dairy Milk Silk",
+    "Cadbury Dairy Milk Silk bar"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kinder Country",
+   "aliases": [
+    "Kinder Country bar",
+    "Ferrero Kinder Country"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Duplo",
+   "aliases": [
+    "Duplo bar",
+    "Ferrero Duplo"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Côte d'Or",
+   "aliases": [
+    "Côte d'Or Bouchée",
+    "Côte d'Or bar",
+    "Côte d'Or Bouchée bar",
+    "Côte d'Or chocolate",
+    "Côte d'Or Bouchée chocolate",
+    "Côte d'Or bar chocolate",
+    "Côte d'Or Bouchée bar chocolate"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Marabou",
+   "aliases": [
+    "Marabou Mjölkchoklad",
+    "Marabou bar",
+    "Marabou Mjölkchoklad bar",
+    "Marabou chocolate",
+    "Marabou bar chocolate"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kvikk Lunsj",
+   "aliases": [
+    "Kvikk Lunch",
+    "Kvikk Lunsj bar",
+    "Kvikk Lunch bar"
+   ],
+   "tier": 4,
+   "lore": "Norway's wafer bar, eaten on Easter ski trips. It is two years younger than the Kit Kat it resembles."
+  },
+  {
+   "answer": "Lindor",
+   "aliases": [
+    "Lindt Lindor",
+    "Lindor bar",
+    "Lindt Lindor bar"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Maltesers Teasers",
+   "aliases": [
+    "Teasers",
+    "Maltesers bar",
+    "Maltesers Teasers bar",
+    "Teasers bar",
+    "Mars Maltesers Teasers"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Brunch bar",
+   "aliases": [
+    "Cadbury Brunch",
+    "Brunch",
+    "Cadbury Brunch bar"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Texan",
+   "aliases": [
+    "Mackintosh's Texan",
+    "Texan bar",
+    "Mackintosh's Texan bar"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Spira",
+   "aliases": [
+    "Spira bar"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Taz",
+   "tier": 4
+  },
+  {
+   "answer": "Drifter",
+   "aliases": [
+    "Drifter bar",
+    "Nestlé Drifter",
+    "Rowntree's Drifter"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Animal Bar",
+   "aliases": [
+    "Nestlé Animal Bar",
+    "Rowntree's Animal Bar"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Old Jamaica",
+   "aliases": [
+    "Old Jamaica bar",
+    "Cadbury Old Jamaica"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Darkmilk",
+   "aliases": [
+    "Dairy Milk Darkmilk",
+    "Darkmilk bar",
+    "Dairy Milk Darkmilk bar",
+    "Cadbury Darkmilk",
+    "Cadbury Dairy Milk Darkmilk",
+    "Cadbury Dairy Milk Darkmilk bar"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Crispello",
+   "aliases": [
+    "Crispello bar",
+    "Cadbury Crispello"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Marvellous Creations",
+   "aliases": [
+    "Dairy Milk Marvellous Creations",
+    "Marvellous Creations bar",
+    "Dairy Milk Marvellous Creations bar",
+    "Cadbury Marvellous Creations",
+    "Cadbury Dairy Milk Marvellous Creations",
+    "Cadbury Dairy Milk Marvellous Creations bar"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dream",
+   "aliases": [
+    "Cadbury Dream",
+    "Dream bar",
+    "Cadbury Dream bar"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fry's Peppermint Cream",
+   "aliases": [
+    "Peppermint Cream",
+    "Fry's Peppermint Cream bar",
+    "Peppermint Cream bar"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Breakaway",
+   "aliases": [
+    "Breakaway bar",
+    "Nestlé Breakaway"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gold bar",
+   "aliases": [
+    "McVitie's Gold",
+    "Gold",
+    "McVitie's Gold bar"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rocky",
+   "aliases": [
+    "Fox's Rocky",
+    "Rocky bar",
+    "Fox's Rocky bar"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Trio",
+   "aliases": [
+    "Jacob's Trio",
+    "Trio bar",
+    "Jacob's Trio bar"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tunnock's Caramel Log",
+   "aliases": [
+    "Caramel Log",
+    "Tunnock's Log",
+    "Tunnock's Caramel Log bar",
+    "Caramel Log bar",
+    "Tunnock's Log bar"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Chocolate fish",
+   "aliases": [
+    "Chocolate fish bar"
+   ],
+   "tier": 4,
+   "lore": "New Zealand's reward for a job well done: pink or white marshmallow in a coat of chocolate."
+  },
+  {
+   "answer": "Godiva",
+   "aliases": [
+    "Godiva bar",
+    "Godiva chocolate",
+    "Godiva bar chocolate"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Thorntons",
+   "aliases": [
+    "Thorntons bar",
+    "Thorntons chocolate",
+    "Thorntons bar chocolate"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Idaho Spud",
+   "aliases": [
+    "Idaho Spud bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Goo Goo Cluster",
+   "aliases": [
+    "Goo Goo",
+    "Goo Goo Cluster bar",
+    "Goo Goo bar"
+   ],
+   "tier": 5,
+   "lore": "Created in Nashville in 1912, it claims to be America's first 'combination' bar, several sweets in one."
+  },
+  {
+   "answer": "Valomilk",
+   "aliases": [
+    "Valomilk bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cherry Mash",
+   "aliases": [
+    "Cherry Mash bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sky Bar",
+   "tier": 5
+  },
+  {
+   "answer": "Mallo Cup",
+   "aliases": [
+    "Mallo Cup bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Twin Bing",
+   "aliases": [
+    "Twin Bing bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "PB Max",
+   "aliases": [
+    "PB Max bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bar None",
+   "tier": 5
+  },
+  {
+   "answer": "Snickers Almond",
+   "aliases": [
+    "Snickers Almond bar",
+    "Mars Snickers Almond"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Reese's Sticks",
+   "aliases": [
+    "ReeseSticks",
+    "Reese's Sticks bar",
+    "ReeseSticks bar",
+    "Hershey's Reese's Sticks"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Reese's Fast Break",
+   "aliases": [
+    "Fast Break",
+    "Reese's Fast Break bar",
+    "Fast Break bar",
+    "Hershey's Reese's Fast Break"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nutrageous",
+   "aliases": [
+    "Nutrageous bar",
+    "Reese's Nutrageous",
+    "Hershey's Nutrageous"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hershey's Gold",
+   "aliases": [
+    "Hershey's Gold bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eat-More",
+   "aliases": [
+    "Eat-More bar",
+    "Hershey's Eat-More"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jersey Milk",
+   "aliases": [
+    "Jersey Milk bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sweet Marie",
+   "aliases": [
+    "Sweet Marie bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mirage",
+   "aliases": [
+    "Mirage bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Golden Rough",
+   "aliases": [
+    "Golden Rough bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pinky",
+   "aliases": [
+    "Pinky bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Perky Nana",
+   "aliases": [
+    "Perky Nana bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Buzz Bar",
+   "tier": 5
+  },
+  {
+   "answer": "Old Gold",
+   "aliases": [
+    "Old Gold bar",
+    "Cadbury Old Gold"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Golden Crisp",
+   "aliases": [
+    "Dairy Milk Golden Crisp",
+    "Cadbury Golden Crisp",
+    "Golden Crisp bar",
+    "Dairy Milk Golden Crisp bar",
+    "Cadbury Golden Crisp bar",
+    "Cadbury Dairy Milk Golden Crisp",
+    "Cadbury Dairy Milk Golden Crisp bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "PS",
+   "tier": 5
+  },
+  {
+   "answer": "Temptations",
+   "aliases": [
+    "Cadbury Temptations",
+    "Temptations bar",
+    "Cadbury Temptations bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Amul",
+   "aliases": [
+    "Amul bar",
+    "Amul chocolate",
+    "Amul bar chocolate"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yogurette",
+   "aliases": [
+    "Yogurette bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nuts",
+   "aliases": [
+    "Nuts bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Balisto",
+   "aliases": [
+    "Balisto bar",
+    "Mars Balisto"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Freia Melkesjokolade",
+   "aliases": [
+    "Freia",
+    "Freia Milk Chocolate",
+    "Freia Melkesjokolade bar",
+    "Freia bar",
+    "Freia Milk Chocolate bar",
+    "Freia Melkesjokolade chocolate",
+    "Freia chocolate",
+    "Freia Melkesjokolade bar chocolate",
+    "Freia bar chocolate"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Japp",
+   "aliases": [
+    "Japp bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Plopp",
+   "aliases": [
+    "Plopp bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kexchoklad",
+   "aliases": [
+    "Kexchoklad bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fazer Blue",
+   "aliases": [
+    "Fazer",
+    "Karl Fazer",
+    "Fazerin Sininen",
+    "Fazer Blue bar",
+    "Fazer bar",
+    "Karl Fazer bar",
+    "Fazerin Sininen bar",
+    "Fazer Blue chocolate",
+    "Fazer chocolate",
+    "Karl Fazer chocolate",
+    "Fazerin Sininen chocolate",
+    "Fazer Blue bar chocolate",
+    "Fazer bar chocolate",
+    "Karl Fazer bar chocolate",
+    "Fazerin Sininen bar chocolate"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tupla",
+   "aliases": [
+    "Tupla bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Geisha",
+   "aliases": [
+    "Geisha bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Frey",
+   "aliases": [
+    "Frey bar",
+    "Frey chocolate",
+    "Frey bar chocolate"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cailler",
+   "aliases": [
+    "Cailler bar",
+    "Cailler chocolate",
+    "Cailler bar chocolate"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ragusa",
+   "aliases": [
+    "Ragusa bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Branche",
+   "aliases": [
+    "Frey Branche",
+    "Branche bar",
+    "Frey Branche bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Prince Polo",
+   "aliases": [
+    "Prins Póló",
+    "Prince Polo bar",
+    "Prins Póló bar"
+   ],
+   "tier": 5,
+   "lore": "A Polish wafer bar so loved in Iceland, as Prins Póló, that it is almost a national treat."
+  },
+  {
+   "answer": "Alenka",
+   "aliases": [
+    "Alenka bar",
+    "Alenka chocolate",
+    "Alenka bar chocolate"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wedel",
+   "aliases": [
+    "E. Wedel",
+    "Wedel bar",
+    "E. Wedel bar",
+    "Wedel chocolate",
+    "E. Wedel chocolate",
+    "Wedel bar chocolate",
+    "E. Wedel bar chocolate"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Studentská pečeť",
+   "aliases": [
+    "Studentská pečeť bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Túró Rudi",
+   "aliases": [
+    "Túró Rudi bar"
+   ],
+   "tier": 5,
+   "lore": "Hungary's bar of sweetened curd cheese in a cocoa coating, sold from the fridge since 1968."
+  },
+  {
+   "answer": "Meiji",
+   "aliases": [
+    "Meiji Milk Chocolate",
+    "Meiji bar",
+    "Meiji Milk Chocolate bar",
+    "Meiji chocolate",
+    "Meiji bar chocolate"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Black Thunder",
+   "aliases": [
+    "Black Thunder bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ghana",
+   "aliases": [
+    "Lotte Ghana",
+    "Ghana bar",
+    "Lotte Ghana bar",
+    "Ghana chocolate",
+    "Lotte Ghana chocolate",
+    "Ghana bar chocolate",
+    "Lotte Ghana bar chocolate"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Carlos V",
+   "aliases": [
+    "Carlos Quinto",
+    "Carlos V bar",
+    "Carlos Quinto bar",
+    "Nestlé Carlos V"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sublime",
+   "aliases": [
+    "Sublime bar",
+    "Nestlé Sublime"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Prestígio",
+   "aliases": [
+    "Prestígio bar",
+    "Nestlé Prestígio"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Baton",
+   "aliases": [
+    "Garoto Baton",
+    "Baton bar",
+    "Garoto Baton bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Diamante Negro",
+   "aliases": [
+    "Diamante Negro bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jet",
+   "aliases": [
+    "Chocolatina Jet",
+    "Chocolatina Jet bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Savoy",
+   "aliases": [
+    "Savoy bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cri-Cri",
+   "aliases": [
+    "Cri-Cri bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Divine",
+   "aliases": [
+    "Divine bar",
+    "Divine chocolate",
+    "Divine bar chocolate"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Montezuma's",
+   "aliases": [
+    "Montezuma's bar",
+    "Montezuma's chocolate",
+    "Montezuma's bar chocolate"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hotel Chocolat",
+   "aliases": [
+    "Hotel Chocolat bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Moo Free",
+   "aliases": [
+    "Moo Free bar",
+    "Moo Free chocolate",
+    "Moo Free bar chocolate"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aztec",
+   "aliases": [
+    "Aztec bar",
+    "Cadbury Aztec"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Amazin' Raisin",
+   "aliases": [
+    "Amazing Raisin",
+    "Amazin' Raisin bar",
+    "Amazing Raisin bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cabana",
+   "aliases": [
+    "Cabana bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bar Six",
+   "tier": 5
+  },
+  {
+   "answer": "Banjo",
+   "aliases": [
+    "Banjo bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nutty",
+   "aliases": [
+    "Nutty bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mars Delight",
+   "aliases": [
+    "Mars Delight bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Secret",
+   "aliases": [
+    "Secret bar",
+    "Nestlé Secret"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fry's Five Centres",
+   "aliases": [
+    "Five Centres",
+    "Fry's Five Centres bar",
+    "Five Centres bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fry's Orange Cream",
+   "aliases": [
+    "Orange Cream",
+    "Fry's Orange Cream bar",
+    "Orange Cream bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Galler",
+   "aliases": [
+    "Galler bar",
+    "Galler chocolate",
+    "Galler bar chocolate"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Snack",
+   "aliases": [
+    "Cadbury Snack",
+    "Snack bar",
+    "Cadbury Snack bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dairy Milk Oreo",
+   "aliases": [
+    "Cadbury Oreo",
+    "Dairy Milk Oreo bar",
+    "Cadbury Oreo bar",
+    "Cadbury Dairy Milk Oreo",
+    "Cadbury Dairy Milk Oreo bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bandit",
+   "aliases": [
+    "Bandit bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Echo",
+   "aliases": [
+    "Fox's Echo",
+    "Echo bar",
+    "Fox's Echo bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Taxi",
+   "aliases": [
+    "McVitie's Taxi",
+    "Taxi bar",
+    "McVitie's Taxi bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yo-Yo",
+   "aliases": [
+    "McVitie's Yo Yo",
+    "Yo-Yo bar",
+    "McVitie's Yo Yo bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pick Up",
+   "aliases": [
+    "Bahlsen Pick Up",
+    "Pick Up bar",
+    "Bahlsen Pick Up bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Grześki",
+   "aliases": [
+    "Grześki bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Crunky",
+   "aliases": [
+    "Crunky bar",
+    "Lotte Crunky"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chocolove",
+   "aliases": [
+    "Chocolove bar",
+    "Chocolove chocolate",
+    "Chocolove bar chocolate"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Moser Roth",
+   "aliases": [
+    "Moser Roth bar",
+    "Moser Roth chocolate",
+    "Moser Roth bar chocolate"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Schogetten",
+   "aliases": [
+    "Schogetten bar",
+    "Schogetten chocolate",
+    "Schogetten bar chocolate"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wildlife bar",
+   "aliases": [
+    "Cadbury Wildlife bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bertie Beetle",
+   "aliases": [
+    "Bertie Beetle bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Peanut Slab",
+   "aliases": [
+    "Peanut Slab bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Burnt Almond",
+   "aliases": [
+    "Burnt Almond bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Stratos",
+   "aliases": [
+    "Stratos bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pätkis",
+   "aliases": [
+    "Pätkis bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Princessa",
+   "aliases": [
+    "Princessa bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kofila",
+   "aliases": [
+    "Kofila bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Margot",
+   "aliases": [
+    "Margot bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tiffin",
+   "aliases": [
+    "Cadbury Tiffin",
+    "Dairy Milk Tiffin",
+    "Tiffin bar",
+    "Cadbury Tiffin bar",
+    "Dairy Milk Tiffin bar",
+    "Cadbury Dairy Milk Tiffin",
+    "Cadbury Dairy Milk Tiffin bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fry's Five Boys",
+   "aliases": [
+    "Five Boys",
+    "Fry's Five Boys bar",
+    "Five Boys bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Milky Way Crispy Rolls",
+   "aliases": [
+    "Crispy Rolls",
+    "Milky Way Crispy Rolls bar",
+    "Crispy Rolls bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lily's",
+   "aliases": [
+    "Lily's bar",
+    "Lily's chocolate",
+    "Lily's bar chocolate"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hu",
+   "tier": 5
+  },
+  {
+   "answer": "Endangered Species",
+   "aliases": [
+    "Endangered Species bar",
+    "Endangered Species chocolate",
+    "Endangered Species bar chocolate"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Alter Eco",
+   "aliases": [
+    "Alter Eco bar",
+    "Alter Eco chocolate",
+    "Alter Eco bar chocolate"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Theo",
+   "aliases": [
+    "Theo bar",
+    "Theo chocolate",
+    "Theo bar chocolate"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vego",
+   "aliases": [
+    "Vego bar",
+    "Vego chocolate",
+    "Vego bar chocolate"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nomo",
+   "aliases": [
+    "Nomo bar",
+    "Nomo chocolate",
+    "Nomo bar chocolate"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fox's Classic",
+   "aliases": [
+    "Fox's Classic bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Reggie! Bar",
+   "aliases": [
+    "Reggie"
+   ],
+   "tier": 6,
+   "lore": "Reggie Jackson joked New York would name a candy bar after him. When it did, fans threw thousands of them onto the field."
+  },
+  {
+   "answer": "Ration D bar",
+   "aliases": [
+    "Ration D",
+    "D ration",
+    "Field Ration D",
+    "Logan bar",
+    "D ration bar",
+    "Field Ration D bar"
+   ],
+   "tier": 6,
+   "lore": "Hershey's wartime emergency bar, made to taste only 'a little better than a boiled potato' so soldiers wouldn't snack on it."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Chocolate",
+   "aliases": [
+    "Chocolate bar",
+    "Candy bar",
+    "Bar of chocolate",
+    "Milk chocolate",
+    "Dark chocolate",
+    "White chocolate",
+    "Plain chocolate",
+    "Bar"
+   ],
+   "reason": "Which bar?"
+  },
+  {
+   "answer": "Nestlé",
+   "aliases": [
+    "Rowntree's",
+    "Mondelez",
+    "Ferrero",
+    "Mars Wrigley"
+   ],
+   "reason": "A maker, not a bar. Which of its bars?"
+  },
+  {
+   "answer": "Maltesers",
+   "aliases": [
+    "Malteasers",
+    "Minstrels",
+    "Buttons",
+    "Chocolate buttons",
+    "Giant Buttons",
+    "M&M's",
+    "Peanut M&M's",
+    "Revels",
+    "Treets",
+    "Galaxy Counters",
+    "Aero Bubbles",
+    "Magic Stars",
+    "Hershey's Kisses",
+    "Kisses",
+    "Reese's Pieces",
+    "Whoppers",
+    "Milk Duds",
+    "Raisinets",
+    "Goobers",
+    "Junior Mints",
+    "Sno-Caps",
+    "Glosette",
+    "Jaffas",
+    "Fantales",
+    "Astros",
+    "Twirl Bites",
+    "Galaxy Minstrels",
+    "Pineapple Lumps"
+   ],
+   "reason": "A bag of chocolates, not a bar."
+  },
+  {
+   "answer": "Smarties",
+   "aliases": [
+    "Rolo",
+    "Munchies",
+    "Gems"
+   ],
+   "reason": "A tube of chocolates, not a bar."
+  },
+  {
+   "answer": "Creme Egg",
+   "aliases": [
+    "Cadbury Creme Egg",
+    "Kinder Surprise",
+    "Kinder Egg",
+    "Kinder Joy",
+    "Mini Eggs",
+    "Easter egg",
+    "Caramel Egg"
+   ],
+   "reason": "An egg, not a bar."
+  },
+  {
+   "answer": "Quality Street",
+   "aliases": [
+    "Roses",
+    "Celebrations",
+    "Heroes",
+    "Milk Tray",
+    "Ferrero Rocher",
+    "Raffaello",
+    "Mon Chéri",
+    "Merci",
+    "Baci",
+    "Black Magic",
+    "All Gold",
+    "Terry's All Gold",
+    "After Eight",
+    "Matchmakers",
+    "Guylian",
+    "Leonidas",
+    "Toffifee",
+    "Mozartkugel",
+    "Whitman's Sampler",
+    "Russell Stover",
+    "Andes"
+   ],
+   "reason": "A box of chocolates, not a bar."
+  },
+  {
+   "answer": "Walnut Whip",
+   "reason": "A cone-shaped whirl, not a bar."
+  },
+  {
+   "answer": "Opal Fruits",
+   "aliases": [
+    "Starburst"
+   ],
+   "reason": "Chewy fruit sweets, with no chocolate in them by either name."
+  },
+  {
+   "answer": "Skittles",
+   "aliases": [
+    "Spangles",
+    "Fruit Pastilles",
+    "Wine Gums",
+    "Haribo",
+    "Jelly Babies",
+    "Chewits",
+    "Fruit-tella",
+    "Polo",
+    "Refreshers",
+    "Love Hearts",
+    "Drumstick",
+    "Sherbet Fountain",
+    "Tunes",
+    "Fizzers",
+    "Toffo",
+    "Werther's Original",
+    "Jelly Tots",
+    "Fruit Gums",
+    "Toffee",
+    "Fruit salad chews"
+   ],
+   "reason": "Sweets, with no chocolate in them."
+  },
+  {
+   "answer": "PayDay",
+   "aliases": [
+    "Big Hunk",
+    "Abba-Zaba",
+    "Bit-O-Honey",
+    "Chick-O-Stick",
+    "Sugar Daddy",
+    "Turkish Taffy",
+    "Salted Nut Roll",
+    "Zagnut"
+   ],
+   "reason": "Not a scrap of chocolate in it."
+  },
+  {
+   "answer": "Cereal bar",
+   "aliases": [
+    "Granola bar",
+    "Nature Valley",
+    "Nutri-Grain",
+    "Alpen",
+    "Protein bar",
+    "Flapjack",
+    "Clif bar",
+    "Rice Krispies Squares",
+    "Tracker",
+    "Kudos"
+   ],
+   "reason": "A cereal bar, not a chocolate bar."
+  },
+  {
+   "answer": "Magnum",
+   "aliases": [
+    "Choc ice",
+    "Feast",
+    "Cornetto",
+    "Twister",
+    "Klondike",
+    "Viennetta",
+    "Solero",
+    "Golden Gaytime"
+   ],
+   "reason": "An ice cream, however much chocolate is on it."
+  },
+  {
+   "answer": "Nutella",
+   "aliases": [
+    "Chocolate spread"
+   ],
+   "reason": "A spread, not a bar."
+  },
+  {
+   "answer": "Hot chocolate",
+   "aliases": [
+    "Cocoa",
+    "Drinking chocolate",
+    "Ovaltine",
+    "Horlicks"
+   ],
+   "reason": "A drink, not a bar."
+  },
+  {
+   "answer": "Chocolate digestive",
+   "aliases": [
+    "Hobnob",
+    "Oreo",
+    "Jaffa Cake",
+    "Jaffa Cakes",
+    "Bourbon",
+    "Abbey Crunch",
+    "Tim Tam",
+    "Mint Slice",
+    "Toffee Pops",
+    "Pocky",
+    "Alfort",
+    "Viscount",
+    "Wagon Wheel",
+    "Tunnock's Teacake",
+    "Chocolate biscuit",
+    "Cadbury Fingers",
+    "Chocolate fingers",
+    "Chocolate Hobnob",
+    "Teacake"
+   ],
+   "reason": "A biscuit, not a bar."
+  },
+  {
+   "answer": "Tootsie Roll",
+   "aliases": [
+    "Tootsie Rolls"
+   ],
+   "reason": "A chewy sweet, only flavoured with cocoa."
+  },
+  {
+   "answer": "Knoppers",
+   "reason": "A filled wafer with no chocolate coating, not a bar."
+  }
+ ],
+ "section": "Starters"
+}

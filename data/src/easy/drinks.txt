@@ -1,0 +1,59 @@
+id: drinks
+text: Name a drink.
+category: food
+flavor: Down here there is more water than anyone could drink. None of it is for drinking.
+rules: Any drink, hot or cold, with or without alcohol, by its everyday name, its kind or a well-known brand.
+pool: coffee-drinks, teas, cocktails, spirits-liqueurs, beer-styles
+---
+1 Water | Tap water | Mineral water | Sparkling water | Soda water | Bottled water | H2O | Aqua
+1 Milk | Chocolate milk | Flavoured milk | Strawberry milk | Iced chocolate | Hot chocolate | Milo | Cocoa
+1 Coffee | Latte | Cappuccino | Flat white | Espresso | Long black | Iced coffee | Mocha
+1 Tea | Cup of tea | Cuppa | Green tea | Black tea | Iced tea | Chai | Herbal tea
+1 Juice | Orange juice | OJ | Apple juice | Fruit juice | Pineapple juice | Grape juice | Cranberry juice | Tomato juice | Juice box
+1 Coke | Coca-Cola | Coca Cola | Cola | Pepsi | Diet Coke | Coke Zero
+1 Lemonade | Sprite | 7 Up | 7Up | Fanta | Solo | Lift | Soft drink | Soda | Pop | Fizzy drink | Ginger beer | Ginger ale | Root beer | Dr Pepper | Creaming soda | Pasito | Lemon squash | Lemon Lime and Bitters | LLB | Passiona | Kirks | Sarsaparilla soft drink
+1 Beer | Lager | Ale | Pint | Stubby | Schooner | Middy | Pot | Cold one | Brew | Coldie
+1 Wine | Red wine | White wine | Rosé | Rose | Champagne | Prosecco | Sparkling wine | Bubbly | Goon
+2 Smoothie | Smoothies | Milkshake | Thickshake | Frappe | Frappé | Frappuccino
+2 Cordial | Squash | Ribena | Kool-Aid | Tang
+2 Energy drink | Red Bull | Monster | V | Mother | Gatorade | Powerade | Sports drink | Lucozade
+2 Vodka | Gin | Rum | Whisky | Whiskey | Tequila | Brandy | Bourbon | Scotch | Cognac | Spirits | Bundy | Bundaberg Rum
+2 Cocktail | Mojito | Margarita | Martini | Pina colada | Piña colada | Cosmopolitan | Daiquiri | Bloody Mary | Negroni | Espresso martini | Mai tai | Long Island iced tea | Aperol spritz | Spritz
+2 Cider | Apple cider | Pear cider
+2 Kombucha | Kefir
+2 Coconut water
+2 Bubble tea | Boba | Boba tea | Pearl milk tea
+2 Slushie | Slushy | Slurpee | Frozen Coke | Icee
+2 Punch | Fruit punch | Sangria | Mulled wine | Eggnog
+2 Sake | Soju | Baijiu
+2 Port | Sherry | Vermouth | Mead
+3 Lassi | Mango lassi
+3 Horchata
+3 Yerba mate | Mate | Maté
+3 Kvass
+3 Ayran | Doogh
+3 Matcha | Matcha latte
+3 Turmeric latte | Golden milk | Chai latte | Dirty chai
+3 Ovaltine | Horlicks | Bournvita
+3 Irn-Bru | Irn Bru | Inca Kola | Tizer | Vimto | Mountain Dew | Tab | Fresca | Schweppes | Bundaberg
+3 Tonic water | Tonic | Bitters
+3 Absinthe | Ouzo | Sambuca | Grappa | Limoncello | Baileys | Kahlua | Schnapps | Jägermeister | Jagermeister | Pastis | Raki
+3 Kava
+3 Tepache | Agua fresca | Jamaica | Tamarind drink
+3 Sarsaparilla
+3 Buttermilk
+3 Soy milk | Almond milk | Oat milk | Rice milk | Coconut milk
+3 Shandy | Radler
+3 Hot toddy | Irish coffee | Grog
+3 Lemon water | Lime cordial | Rose water | Barley water
+4 Pulque
+4 Chicha
+4 Pocari Sweat | Calpis | Yakult
+4 Sassafras tea | Rooibos | Yerba buena
+4 Salep | Sahlab
+4 Boza
+4 Tej
+6 Kumis | Airag | Koumiss | Kumiss :: Mare's milk left to ferment into a mildly alcoholic drink, made on the steppes of Central Asia for thousands of years.
+x Food | Soup | Ice cream | Jelly :: Food, not a drink.
+x Drink | Drinks | Beverage | Liquid :: Which one? The deep wants a name.
+x Petrol | Oil | Bleach | Ink :: Not something anyone should drink.
