@@ -1,0 +1,95 @@
+id: european-football-clubs
+text: Name a European football club outside England.
+category: sport
+flavor: Ultras, anthems and centuries-old rivalries. The deep remembers when footballs were made of pig's bladder.
+rules: Any football (soccer) club from a European country other than England, by its name or common short name.
+---
+1 Real Madrid | Real
+1 Barcelona | Barca | Barça | FC Barcelona
+1 Bayern Munich | Bayern | Bayern München | FC Bayern
+1 Juventus | Juve
+1 AC Milan | Milan
+1 Paris Saint-Germain | PSG | Paris SG
+2 Inter Milan | Inter | Internazionale
+2 Celtic
+2 Rangers
+2 Ajax
+2 Borussia Dortmund | Dortmund | BVB
+2 Atlético Madrid | Atletico Madrid | Atletico | Atleti
+2 Benfica
+2 Porto | FC Porto
+2 Sporting | Sporting CP | Sporting Lisbon
+2 Napoli
+2 Roma | AS Roma
+2 Lazio
+2 Fiorentina
+2 Atalanta
+2 Sevilla
+2 Valencia
+2 Villarreal
+2 Real Sociedad
+2 Athletic Bilbao | Athletic Club | Bilbao
+2 Real Betis | Betis
+2 Bayer Leverkusen | Leverkusen
+2 RB Leipzig | Leipzig
+2 Schalke | Schalke 04
+2 Borussia Mönchengladbach | Gladbach
+2 Eintracht Frankfurt | Frankfurt
+2 Werder Bremen | Bremen
+2 Hamburg | Hamburger SV | HSV
+2 VfB Stuttgart | Stuttgart
+2 Wolfsburg
+2 Marseille | Olympique de Marseille | OM
+3 Lyon | Olympique Lyonnais | OL
+3 Monaco | AS Monaco
+3 Lille
+3 Nice | OGC Nice
+3 PSV | PSV Eindhoven
+3 Feyenoord
+3 AZ Alkmaar | AZ
+3 Anderlecht
+3 Club Brugge | Brugge
+3 Galatasaray
+3 Fenerbahçe | Fenerbahce
+3 Beşiktaş | Besiktas
+3 Olympiacos | Olympiakos
+3 Panathinaikos
+3 AEK Athens
+3 Red Star Belgrade | Crvena Zvezda | Red Star
+3 Partizan | Partizan Belgrade
+3 Dinamo Zagreb
+3 Hajduk Split
+3 Dynamo Kyiv | Dynamo Kiev
+3 Shakhtar Donetsk | Shakhtar
+3+ Spartak Moscow | CSKA Moscow | Zenit / Zenit St Petersburg | Lokomotiv Moscow
+3 Steaua Bucharest | FCSB
+3 Ferencváros | Ferencvaros
+3 Sparta Prague | Slavia Prague
+3 Legia Warsaw
+3 Red Bull Salzburg | Salzburg
+3 Rapid Vienna | Austria Vienna
+3+ Basel | Young Boys | FC Zürich | Grasshoppers
+3+ Copenhagen / FC Copenhagen | Brøndby
+3+ Malmö / Malmo | AIK | IFK Göteborg
+3+ Rosenborg | Molde | Bodø/Glimt / Bodo Glimt
+3 HJK Helsinki
+3+ Hearts | Hibernian / Hibs | Aberdeen | Dundee United | Dundee
+3+ Wrexham | Cardiff City | Swansea City
+3 Linfield | Glentoran
+3+ Shamrock Rovers | Bohemians | Shelbourne
+3+ Sampdoria | Genoa | Torino | Bologna | Udinese | Parma | Cagliari
+3+ Deportivo La Coruña / Deportivo | Celta Vigo | Espanyol | Málaga / Malaga | Getafe
+3+ Saint-Étienne / Saint Etienne | Bordeaux | Nantes | Lens | Rennes
+4+ Union Berlin | Hertha Berlin / Hertha | Freiburg | Mainz | Köln / Cologne | St. Pauli / St Pauli
+4+ Real Zaragoza | Rayo Vallecano | Osasuna | Girona | Las Palmas | Mallorca
+4 Braga | Vitória de Guimarães
+4+ Twente | Utrecht | Vitesse
+4+ Standard Liège | Genk | Gent
+4 Trabzonspor
+4+~ Maccabi Tel Aviv | Maccabi Haifa :: An Israeli club that plays in Europe. The deep counts it.
+4 FC Sheriff | Sheriff Tiraspol
+4 Ludogorets
+4 Qarabağ | Qarabag
+6 Dukla Prague :: The Czechoslovak army's club, made famous for British fans by a 1986 Half Man Half Biscuit song about wanting its away kit for Christmas.
+x Manchester United | Man United | Liverpool | Arsenal | Chelsea | Manchester City | Tottenham | Spurs | Newcastle | Everton | Aston Villa | West Ham :: An English club. The deep asked for one from anywhere else in Europe.
+x Football | Soccer | Club | Team | Champions League | Europa League | Serie A | La Liga | Bundesliga :: A league or the game. Which club?

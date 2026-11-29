@@ -1,0 +1,866 @@
+# Name a model of car.
+
+Question id: `car-models` · category: misc · source: `data/daily-more.json`
+
+Rules: A model, not just the maker: Corolla, Commodore, Model T. The make may be typed too.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (833 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (15)
+
+- Corolla — Toyota Corolla
+- Commodore — Holden Commodore | VB Commodore | VE Commodore | VF Commodore | VL Commodore | VN Commodore | VT Commodore | VZ Commodore | Commo
+- Falcon — Ford Falcon | XY Falcon | GT Falcon | FG Falcon | BA Falcon | AU Falcon | XR6 | XR8 | Falcon GT
+- Hilux — Toyota Hilux | Hilux ute
+- Ranger — Ford Ranger | Raptor | Ranger Raptor
+- Model T — Ford Model T | Tin Lizzie
+- Mustang — Ford Mustang | Stang
+- Camry — Toyota Camry
+- Beetle — Volkswagen Beetle | VW Beetle
+- Bug
+- Kafer
+- Type 1
+- Super Beetle
+- Vee Dub
+- Mini — Mini Cooper | Austin Mini | Morris Mini | Mini Minor | Cooper S
+
+### Tier 2: common (471)
+
+- Golf — VW Golf | Volkswagen Golf | Golf GTI | GTI | Rabbit
+- Civic — Honda Civic
+- Accord — Honda Accord
+- RAV4 — Toyota RAV4
+- LandCruiser — Toyota LandCruiser | Cruiser
+- Troopy — Troop Carrier
+- Prado — LandCruiser Prado
+- Sahara
+- Model 3 — Tesla Model 3
+- Model S — Tesla Model S
+- Model Y — Tesla Model Y
+- Model X — Tesla Model X | Cybertruck | Roadster | Tesla Roadster
+- Kingswood — Holden Kingswood
+- HQ
+- HQ Holden
+- HZ Holden
+- HJ Holden
+- HX Holden
+- HK Holden
+- HT Holden
+- HG Holden
+- Premier — Holden Premier
+- Belmont
+- Monaro — Holden Monaro
+- HSV
+- Barina — Holden Barina
+- Astra — Holden Astra
+- Cruze — Holden Cruze
+- Captiva — Holden Captiva
+- Colorado — Holden Colorado
+- Rodeo — Holden Rodeo
+- Statesman
+- Caprice
+- Calais
+- Berlina
+- Gemini — Holden Gemini
+- Camira
+- Vectra
+- Jackaroo
+- Territory — Ford Territory
+- Fairlane — Ford Fairlane
+- LTD
+- Ford LTD
+- Laser — Ford Laser
+- Festiva
+- Telstar
+- Cortina — Ford Cortina
+- Escort — Ford Escort
+- Capri — Ford Capri
+- Fiesta — Ford Fiesta
+- Focus — Ford Focus
+- Mondeo — Ford Mondeo
+- Everest — Ford Everest
+- Courier — Ford Courier
+- Kuga
+- Puma
+- Bronco
+- F-150
+- F-Series
+- Thunderbird
+- T-Bird
+- Model A
+- Ka
+- Sierra
+- Granada
+- Anglia
+- Zephyr
+- Taurus
+- Explorer
+- Expedition
+- Transit — Ford Transit
+- Maverick
+- GT40
+- Ford GT
+- Edsel
+- Pinto
+- Galaxie
+- Crown Victoria
+- Probe
+- Fusion
+- Mach-E — Mustang Mach-E
+- Yaris — Toyota Yaris
+- Echo
+- Prius — Toyota Prius
+- Kluger
+- Highlander
+- Tarago
+- HiAce
+- Coaster
+- Celica
+- Supra
+- MR2
+- Corona
+- Crown
+- Cressida
+- Starlet
+- Tercel
+- Aurion
+- Avalon
+- C-HR
+- Fortuner
+- 86
+- GR86
+- Lexus
+- Century
+- Sienna
+- Tacoma
+- Tundra
+- 4Runner
+- FJ Cruiser
+- Kijang
+- Innova
+- Previa
+- Lancer — Mitsubishi Lancer
+- Evo
+- Lancer Evolution
+- Pajero — Mitsubishi Pajero
+- Triton — Mitsubishi Triton
+- Outlander
+- Magna
+- Verada
+- Sigma
+- Colt
+- Galant
+- Starion
+- 3000GT
+- ASX
+- Eclipse
+- Express
+- L300
+- Delica
+- Mirage
+- Navara — Nissan Navara
+- Patrol — Nissan Patrol | GU Patrol | GQ Patrol
+- X-Trail
+- Pulsar
+- Skyline
+- GT-R
+- Godzilla
+- 240Z
+- 300ZX
+- 350Z
+- 370Z
+- Silvia
+- 180SX
+- 200SX
+- Micra
+- Leaf
+- Qashqai
+- Juke
+- Pathfinder
+- Bluebird
+- Sunny
+- Maxima
+- Altima
+- Stagea
+- Cedric
+- Laurel
+- Cube
+- Note
+- Tiida
+- Mazda3
+- MX-5
+- Miata
+- RX-7
+- RX-8
+- Mazda 2 — Mazda 6
+- CX-5
+- CX-3
+- CX-9
+- CX-30
+- BT-50
+- 323
+- 626
+- 929
+- RX-3
+- Capella
+- Familia
+- Tribute
+- Bongo
+- Eunos
+- WRX — Subaru WRX
+- Impreza — Subaru Impreza
+- STI
+- Forester — Subaru Forester
+- Outback — Subaru Outback
+- Liberty
+- Legacy
+- XV
+- Crosstrek
+- Brumby
+- BRZ
+- Levorg
+- Tribeca
+- Jazz — Honda Jazz
+- Fit
+- CR-V
+- HR-V
+- Odyssey
+- Integra
+- Prelude
+- NSX
+- Legend
+- City
+- Insight
+- S2000
+- Pilot
+- Ridgeline
+- Element
+- i30 — Hyundai i30
+- Excel — Hyundai Excel
+- Getz
+- Accent
+- Elantra
+- Sonata
+- Tucson
+- Santa Fe
+- Kona
+- Ioniq — Ioniq 5
+- Veloster
+- Palisade
+- Venue
+- Staria
+- iLoad
+- i20
+- i40
+- Grandeur
+- Polo — VW Polo
+- Passat
+- Jetta
+- Tiguan
+- Touareg
+- Amarok
+- Kombi — Kombi van
+- Combi
+- Transporter
+- Microbus
+- Type 2
+- Splitty — Splitscreen
+- Bay Window
+- Scirocco
+- Corrado
+- Karmann Ghia
+- Thing
+- Up
+- Arteon
+- T-Roc
+- ID.3
+- ID.4
+- ID Buzz
+- Phaeton
+- Caddy
+- Fox
+- Lupo
+- Bora
+- Vento
+- Sharan
+- Touran
+- Multivan
+- Caravelle
+- 911 — Porsche 911
+- Carrera
+- Cayenne
+- Macan
+- Boxster
+- Cayman
+- Panamera
+- Taycan
+- 356
+- 959
+- 918
+- 944
+- 928
+- 924
+- 914
+- Carrera GT
+- Countach — Lamborghini Countach
+- Diablo
+- Murcielago
+- Gallardo
+- Aventador
+- Huracan
+- Urus
+- Miura
+- Revuelto
+- Reventon
+- Veneno
+- Espada
+- Jalpa
+- LM002
+- Testarossa — Ferrari Testarossa
+- F40
+- F50
+- Enzo
+- LaFerrari
+- 458
+- 488
+- F8
+- 812
+- Roma
+- Portofino
+- SF90
+- 296
+- California
+- Dino
+- 250 GTO
+- Daytona
+- 308
+- 328
+- 348
+- 355
+- 360
+- 430
+- F12
+- Purosangue
+- Monza
+- Superfast
+- Herbie
+- General Lee
+- KITT — Knight Rider
+- Batmobile — Tumbler
+- Mystery Machine
+- Ecto-1
+- Lightning McQueen
+- Christine
+- Eleanor
+- Pursuit Special — Interceptor
+- Bumblebee
+- Chitty Chitty Bang Bang — Chitty
+- Genevieve
+- Greased Lightning
+- Mach 5 — Mach Five
+- Bluesmobile
+- Wagon Queen Family Truckster — Truckster
+- DeLorean — DMC-12
+- Range Rover
+- Defender — Land Rover Defender
+- Discovery
+- Freelander
+- Evoque
+- Velar
+- Series I — Series IIa | Series III
+- Corvette — Chevrolet Corvette
+- Vette
+- Stingray
+- Camaro — Chevy Camaro
+- Impala
+- Bel Air
+- Chevelle
+- Nova
+- Malibu
+- El Camino
+- Silverado
+- Tahoe
+- Suburban
+- Corvair
+- Spark
+- Volt
+- Bolt
+- Monte Carlo
+- Blazer
+- Charger — Dodge Charger
+- Challenger
+- Viper
+- Ram — Dodge Ram
+- Durango
+- Dart
+- Caravan — Grand Caravan
+- Avenger
+- Journey
+- Neon
+- Coronet
+- Super Bee
+- Demon
+- Wrangler — Jeep Wrangler
+- Cherokee — Grand Cherokee
+- Compass
+- Renegade
+- Gladiator
+- Wagoneer
+- Willys — Willys Jeep
+- CJ
+- CJ-7
+- Commander
+- Patriot
+- 3 Series
+- BMW 3 Series
+- 5 Series
+- 7 Series
+- 1 Series
+- X5
+- X3
+- X1
+- X6
+- X7
+- M3
+- M5
+- M2
+- M4
+- Z4
+- Z3
+- Z8
+- i3
+- i8
+- iX
+- 2002
+- E30
+- E36
+- E46
+- 320i
+- 325i
+- 330i
+- 318i
+- 520d
+- Isetta
+- C-Class
+- Mercedes C-Class
+- E-Class
+- S-Class
+- A-Class
+- G-Class
+- G-Wagon
+- Gelandewagen
+- SLK
+- SL
+- SLS
+- 300SL
+- Gullwing
+- AMG GT
+- CLA
+- CLS
+- GLA
+- GLC
+- GLE
+- GLS
+- Sprinter
+- Vito
+- Unimog
+- Maybach
+- 190E
+- W123
+- Pagoda
+- EQS
+- Smart — Smart ForTwo
+- A4
+- Audi A4
+- A3
+- A6
+- A8
+- A1
+- A5
+- A7
+- Q5
+- Q7
+- Q3
+- Q8
+- TT
+- R8
+- RS6
+- RS4
+- S4
+- Quattro — Ur-Quattro
+- e-tron
+- 100
+- 80
+- Hummer
+- H1
+- H2
+- H3
+- Humvee
+- Hummer EV
+
+### Tier 3: known to fans (299)
+
+- Torana — Holden Torana | A9X | SLR 5000 | LJ Torana | LH Torana | GTR XU-1
+- FJ Holden
+- FJ
+- FX Holden
+- FX
+- 48-215
+- Humpy Holden
+- EH
+- EH Holden
+- EJ Holden
+- FB Holden
+- EK Holden
+- Swift — Suzuki Swift
+- Jimny — Suzuki Jimny
+- Vitara — Grand Vitara
+- Alto
+- Baleno
+- Ignis
+- Carry
+- Hayabusa
+- Kia Rio — Rio
+- Cerato
+- Picanto
+- Sportage
+- Sorento
+- Carnival
+- Stinger
+- Seltos
+- EV6
+- EV9
+- Soul
+- Optima
+- Niro
+- Stonic
+- Aston Martin DB5 — DB5
+- DB9
+- DB11
+- DB12
+- Vantage
+- Vanquish
+- DBS
+- Lagonda
+- DBX
+- Valkyrie
+- Rapide
+- Virage
+- E-Type
+- Jaguar E-Type
+- XKE
+- XJ
+- XJ6
+- XJS
+- XK
+- XK120
+- XF
+- XE
+- F-Type
+- F-Pace — E-Pace | I-Pace
+- Mark 2
+- Mk2
+- D-Type
+- C-Type
+- XJ220
+- S-Type
+- X-Type
+- Rolls-Royce Phantom — Phantom
+- Silver Ghost — Silver Shadow | Silver Cloud | Silver Spirit
+- Corniche
+- Ghost
+- Wraith
+- Dawn
+- Cullinan
+- Spectre
+- Continental — Bentley Continental | Continental GT | Bentayga
+- Flying Spur
+- Mulsanne
+- Arnage
+- Blower
+- Cadillac Escalade — Escalade
+- Eldorado
+- DeVille
+- Coupe de Ville
+- Fleetwood
+- Seville
+- CTS
+- Lincoln Continental
+- Navigator
+- Town Car
+- Model K
+- 2CV — Citroen 2CV
+- Deux Chevaux
+- DS
+- Citroen DS
+- Goddess
+- Traction Avant
+- H Van
+- Xsara
+- Picasso
+- C4
+- C3
+- Berlingo
+- CX
+- BX
+- SM
+- Mehari
+- Saxo
+- Peugeot 205 — 205
+- 206
+- 207
+- 208
+- 306
+- 307
+- 405
+- 406
+- 407
+- 504
+- 505
+- 3008
+- 5008
+- 2008
+- 403
+- 203
+- 404
+- Partner
+- Boxer
+- Renault Clio — Clio
+- Megane
+- Laguna
+- Twingo
+- Kangoo
+- Espace
+- Scenic
+- Captur
+- Koleos
+- Duster
+- Zoe
+- Alpine
+- A110
+- R5
+- Renault 5 — Renault 4
+- 4L
+- R4
+- Dauphine
+- Fuego
+- Safrane
+- Trafic
+- Master
+- Fiat 500 — 500
+- Cinquecento
+- Panda
+- Uno
+- Punto
+- Multipla
+- Bravo
+- Tipo
+- 124 Spider
+- 126
+- 127
+- 128
+- Croma
+- Ritmo
+- Strada
+- Topolino
+- X1/9
+- Doblo
+- Ducato
+- Volvo 240 — 240
+- 740
+- 940
+- 850
+- XC90
+- XC60
+- XC40
+- V70
+- V40
+- V60
+- V90
+- S60
+- S80
+- S40
+- Amazon
+- P1800
+- PV444
+- 144
+- 164
+- EX30
+- Skoda Octavia — Octavia
+- Superb
+- Fabia
+- Kodiaq
+- Karoq
+- Yeti
+- Felicia
+- Favorit
+- Estelle
+- Enyaq
+- Scala
+- Kamiq
+- Morris Minor
+- Moggie
+- Morris Oxford
+- Austin Seven — Austin Healey
+- Sprite
+- Frogeye
+- Austin Allegro — Allegro | Austin Maxi
+- Maestro
+- Montego
+- Metro — Mini Metro
+- Austin Princess — Princess
+- Marina — Morris Marina
+- Triumph Spitfire — Spitfire | Triumph Herald | Herald
+- TR6
+- TR7
+- Stag
+- Dolomite
+- MGB
+- MG Midget
+- MG TC
+- MGA
+- MGF
+- Sunbeam Tiger — Alpine Sunbeam
+- Hillman Imp — Imp | Hillman Minx | Minx | Hillman Hunter | Hunter
+- Rover P5 — Rover P6 | Rover SD1 | SD1
+- Jensen Interceptor
+- Lotus Elise — Elise
+- Esprit
+- Lotus Seven
+- Caterham 7
+- Elan
+- Europa
+- Exige
+- Evora
+- Emira
+- Reliant Robin — Robin
+- Bond Bug
+- Ford Popular
+- Bugatti Veyron — Veyron
+- Chiron
+- Type 35 — Type 57
+- Royale
+- Divo
+- Bolide
+- Atlantic
+- McLaren F1
+- F1
+- P1
+- 720S
+- 570S
+- Senna
+- MP4-12C — 12C
+- Artura
+- 750S
+- Speedtail
+- Elva
+- Messerschmitt KR200 — Messerschmitt bubble car | KR200
+- Peel P50 — P50
+- Heinkel Kabine
+- Fuldamobil
+- Goggomobil T300
+- Amphicar
+- Tucker 48 — Tucker Torpedo
+- Cord 810
+- Duesenberg Model J — Duesenberg
+- Auburn Speedster
+- Stutz Bearcat
+- Mercer Raceabout
+- Hispano-Suiza H6
+- Isotta Fraschini
+- Pierce-Arrow
+- Packard Twelve
+- Stanley Steamer
+- Oldsmobile Curved Dash
+- Ford Quadricycle
+- Benz Patent-Motorwagen — Patent Motorwagen
+- Daimler Reitwagen
+- Cugnot fardier — Fardier à vapeur
+- AMC Pacer — Pacer
+- AMC Gremlin — Gremlin
+- Chevrolet Vega — Vega
+- Pontiac Aztek — Aztek
+- Pontiac Firebird — Firebird | Trans Am
+- Pontiac GTO — GTO
+- Oldsmobile Cutlass — Cutlass
+- Buick Riviera — Riviera
+- Studebaker Avanti — Avanti
+- Plymouth Barracuda — Barracuda | Cuda
+- Plymouth Road Runner — Road Runner
+- Plymouth Fury — Fury
+- Plymouth Superbird — Superbird
+- DeSoto
+- Nash Metropolitan — Metropolitan
+- Kaiser Darrin
+- Chrysler Airflow — Airflow
+- Chrysler PT Cruiser — PT Cruiser
+- Dodge Coronet
+- Mercury Cougar — Cougar
+- Ford Torino — Torino
+- Shelby Cobra — Cobra | AC Cobra
+- Shelby GT500 — GT500
+
+### Tier 4: obscure (47)
+
+- Saab 900 — 900
+- 9-3
+- 9-5
+- 96
+- 99
+- Sonett
+- Saab 9000 — 9000
+- Trabant — Trabi | Trabant 601
+- Wartburg
+- Lada — Lada Niva | Niva
+- Riva
+- Zhiguli
+- Samara
+- Volga
+- Moskvitch
+- GAZ
+- ZiL
+- Zaporozhets
+- Yugo
+- Dacia — Dacia Logan | Dacia Sandero | Sandero | Logan
+- Polski Fiat
+- Syrena
+- Tatra — Tatra 87
+- Leyland P76 — P76
+- Valiant — Chrysler Valiant | VH Valiant
+- Centura
+- Regal
+- Datsun 1600 — Datsun 120Y | 120Y | Datsun 180B | 180B | Datsun 240Z
+- Bolwell — Bolwell Nagari | Nagari
+- Elfin
+- Purvis Eureka
+- Goggomobil — Goggomobil Dart
+- Lightburn Zeta — Zeta
+- Tarrant
+- Australian Six
+- Hartnett
+- Brabham
+- Koenigsegg
+- Agera
+- Jesko
+- Regera
+- One:1
+- CCX
+- Gemera
+- Pagani Zonda — Zonda
+- Huayra
+- Utopia
+
+### Tier 6: rare jackpots (1)
+
+- Cugnot's fardier — Cugnot
+
+## Refused on purpose (2)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Car | Ute | Sedan | Hatchback | Hatch | SUV | 4WD | Four wheel drive | Wagon | Station wagon | Convertible | Coupe | Van | Truck | Sports car | Limo | Limousine | Taxi — "A kind of car, not a model. Which one?"
+- Toyota | Holden | Ford | Mazda | Honda | Nissan | Mitsubishi | Hyundai | Kia | Subaru | Volkswagen | VW | BMW | Mercedes | Audi | Tesla | Ferrari | Porsche | Lamborghini | Jeep | Chevrolet | Chevy | Jaguar | Volvo | Peugeot | Renault | Fiat | Suzuki — "That is the maker. Which model?"

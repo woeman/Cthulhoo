@@ -1,0 +1,50 @@
+id: tech-companies
+text: Name a tech company.
+category: misc
+flavor: Glass towers full of humming servers, dreaming. Some say the machines already worship something.
+rules: Any company best known for computers, software, phones, chips, the internet or electronics, past or present.
+---
+1 Apple | Apple Inc | Apple Computer | Apple Computers
+1 Google | Alphabet | Google LLC
+1 Microsoft | MS | MSFT | Micro Soft
+1 Amazon | Amazon Web Services | AWS
+1 Meta | Facebook | Meta Platforms | FB
+1 Samsung | Samsung Electronics
+1 Tesla
+2 IBM | International Business Machines | Big Blue
+2 Intel
+2 Nvidia | NVIDIA | Invidia | Nvidea
+2 Sony
+2 Netflix
+2 Atlassian
+2 Canva
+2 Dell | Dell Technologies | Dell Computers
+2 HP | Hewlett-Packard | Hewlett Packard | HPE
+2 Oracle
+2 Twitter | X | X Corp
+2 OpenAI | Open AI | ChatGPT
+2 Anthropic | Claude
+2 Huawei | Hauwei
+2 Xiaomi
+2 Lenovo
+2 Uber
+2 Airbnb | Air BnB | AirBnB
+2 Spotify
+2 Adobe
+2 Cisco | Cisco Systems
+2 AMD | Advanced Micro Devices
+2 Nintendo
+2 Tencent
+2 Alibaba
+2 ByteDance | Byte Dance | TikTok | Tik Tok
+3+ Salesforce | SAP | Qualcomm | Broadcom | TSMC / Taiwan Semiconductor | ASML | Arm / ARM Holdings | Micron | Texas Instruments / TI | Siemens | Philips | Panasonic | Toshiba | Hitachi | Fujitsu | NEC | Sharp | LG / LG Electronics | Nokia | Ericsson | Motorola | BlackBerry / RIM / Research in Motion | Asus | Acer | Logitech | Canon | Nikon | Kodak | Xerox
+3+ Snapchat / Snap | Pinterest | Reddit | LinkedIn | Instagram | WhatsApp | YouTube | Discord | Slack | Zoom | Dropbox | PayPal | Stripe | Square / Block | Shopify | eBay | Yahoo | AOL / America Online | MySpace | Netscape | Mozilla / Firefox | Wikipedia / Wikimedia | Telegram | Signal | Twitch | Roblox | Epic Games | Valve | Steam | Electronic Arts / EA | Activision / Activision Blizzard | Blizzard | Ubisoft | Rockstar | Mojang
+3+ Afterpay | Xero | WiseTech / WiseTech Global | Seek | REA Group / realestate.com.au | Domain | Carsales | Xinja | Airwallex | Zip | SafetyCulture | Culture Amp | Envato | 99designs | Freelancer | Campaign Monitor | Nearmap | Appen | Megaport | NextDC | Cochlear | Computershare | Dick Smith | JB Hi-Fi | Telstra | Optus | TPG | Aussie Broadband | Vocus | iiNet | Kogan | Linktree | Employment Hero | Rokt | Judo | Tyro
+3+ Palantir | Snowflake | Databricks | ServiceNow | Workday | Intuit | Autodesk | VMware | Red Hat | Unity | Twilio | Okta | CrowdStrike | Palo Alto Networks | Fortinet | Cloudflare | Akamai | DigitalOcean | GitHub | GitLab | Atari | Commodore | Sinclair | Amstrad | Acorn | Compaq | Gateway | Packard Bell | Sun Microsystems / Sun | Silicon Graphics / SGI | Digital Equipment / DEC | Wang / Wang Laboratories | Novell | Lotus | WordPerfect | Borland | Fairchild / Fairchild Semiconductor | Bell Labs
+3+ Baidu | JD.com | Meituan | Pinduoduo / PDD | NetEase | DJI | BYD | Oppo | Vivo | OnePlus | Realme | Honor | ZTE | SMIC | Foxconn / Hon Hai | MediaTek | HTC | Rakuten | SoftBank | Line | Kakao | Naver | Coupang | SK Hynix | Infosys | Wipro | TCS / Tata Consultancy | Flipkart | Paytm | Grab | Sea / Shopee | Gojek | Yandex | Kaspersky | Spotify Sweden | Skype | Klarna | Revolut | Wise | N26 | Booking.com | Zalando | Delivery Hero | Rovio | Supercell | King | Arm Cambridge | Raspberry Pi | Dyson | Ocado | Darktrace | DeepMind
+3+ Uber Eats | DoorDash | Lyft | Instacart | Robinhood | Coinbase | Binance | Oculus | Fitbit | GoPro | Garmin | TomTom | Sonos | Bose | Beats | Peloton | Ring | Nest | Tile | Theranos | WeWork | Juicero | Quibi | Vine | Friendster | Bebo | Pets.com | Webvan | Enron Online | Napster | LimeWire | Kazaa | Pirate Bay
+3+ Hugging Face | Mistral | Cohere | Stability AI | Midjourney | xAI | Perplexity | Inflection | Scale AI | Character.AI | Runway | Cerebras | Graphcore | SambaNova | CoreWeave
+4+ Burroughs | Sperry / Sperry Rand | UNIVAC | Remington Rand | Control Data | Cray | Honeywell | Olivetti | ICL | Ferranti | LEO / Lyons Electronic Office | Zuse KG | Osborne | Kaypro | Tandy / RadioShack | Texas Instruments calculators | Psion | Palm | Handspring | General Magic | Be Inc | NeXT | Thinking Machines | Xerox PARC | Shockley Semiconductor
+6 Hewlett-Packard garage | HP Garage | Addison Avenue garage :: In 1939 Bill Hewlett and Dave Packard started out in a Palo Alto garage on Addison Avenue, now called the birthplace of Silicon Valley.
+6 Tabulating Machine Company | Computing-Tabulating-Recording Company | CTR :: Herman Hollerith's punched-card firm tallied the 1890 US census. It merged into CTR, which was renamed IBM in 1924.
+x Tech | Technology | Tech company | Big Tech | Startup | Start-up | Silicon Valley | Computer | Phone | Internet | App | Software | AI | Robot | Social media :: Which company? The deep wants a name on the server farm.

@@ -1,0 +1,26 @@
+id: opec-members
+text: Name a country that is or was in OPEC.
+category: geography
+flavor: Twelve nations and a lot of barrels. The deep remembers when oil was just old sea life.
+rules: Any current or former member of the Organization of the Petroleum Exporting Countries, by country name.
+---
+1 Saudi Arabia | Saudi | KSA | Kingdom of Saudi Arabia
+1 Iran | Islamic Republic of Iran
+1 Iraq
+1 Kuwait
+2 Venezuela
+2 United Arab Emirates | UAE | U.A.E. | Emirates | The Emirates
+2 Nigeria
+2 Libya
+3 Algeria
+3 Qatar
+3 Angola
+4 Ecuador
+4 Indonesia
+5 Gabon
+5 Republic of the Congo | Congo | Congo-Brazzaville | Congo Brazzaville | Republic of Congo
+2~ Persia :: Iran's older name. The deep has been around long enough to use it too.
+3+~ Abu Dhabi | Dubai :: An emirate, not the whole country. Abu Dhabi did join OPEC alone in 1967. The deep counts it.
+6 Equatorial Guinea :: One of Africa's smallest countries, rich from offshore oil found in the 1990s, joined OPEC in 2017.
+x Russia | Mexico | Norway | Kazakhstan | Oman | Bahrain | Brunei | Malaysia | Sudan | South Sudan | Azerbaijan | Brazil | United States | USA | Canada :: A big oil producer, some in OPEC+, but never a full member.
+x OPEC | Oil | Petrol | Barrel | Middle East | Arab :: Which country? The deep wants a name.

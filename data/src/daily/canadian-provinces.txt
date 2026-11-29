@@ -1,0 +1,23 @@
+id: canadian-provinces
+text: Name a Canadian province or territory.
+category: geography
+flavor: Ten provinces, three territories, and a lot of cold water. The deep has a cousin under Hudson Bay.
+rules: Any of Canada's ten provinces or three territories, or a historical one, by name or common short form.
+---
+1 Ontario | ON
+1 Quebec | Québec | QC
+1 British Columbia | BC | B.C.
+2 Alberta
+2 Nova Scotia
+2 Manitoba
+3 Saskatchewan | Sask
+3 New Brunswick
+3 Newfoundland and Labrador | Newfoundland | Labrador | NL
+3 Yukon | Yukon Territory | The Yukon
+4 Prince Edward Island | PEI | P.E.I.
+4 Northwest Territories | NWT | North West Territories
+5 Nunavut
+6 Rupert's Land :: A vast fur-trade territory owned by the Hudson's Bay Company, sold to Canada in 1870. Most of the prairie provinces were carved from it.
+x Toronto | Montreal | Vancouver | Ottawa | Calgary | Edmonton | Winnipeg | Halifax :: A city, not a province. Which province is it in?
+x Alaska | Greenland | Maine | Michigan | Washington :: Close to Canada, but not part of it.
+x Canada | Province | Territory | Maritimes | Prairies :: Which one? The deep wants a name.

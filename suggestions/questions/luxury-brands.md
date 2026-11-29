@@ -1,0 +1,363 @@
+# Name a luxury fashion house.
+
+Question id: `luxury-brands` · category: misc · source: `data/daily-more.json`
+
+Rules: Any high-end fashion, leather goods, jewellery or watch house, by its brand name or its founder's.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (331 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (7)
+
+- Gucci — Guccio Gucci
+- Louis Vuitton — LV | Vuitton | Louis Vitton | Luis Vuitton | Louis Viton
+- Chanel — Coco Chanel | Channel | Gabrielle Chanel
+- Prada — Miu Miu
+- Versace — Gianni Versace | Donatella Versace
+- Dior — Christian Dior | Dior Homme
+- Armani — Giorgio Armani | Emporio Armani | Armani Exchange
+
+### Tier 2: common (33)
+
+- Hermes — Hermes Paris | Ermes | Air-mez
+- Burberry — Burberrys | Burbury | Burberry London
+- Yves Saint Laurent — YSL | Saint Laurent | Saint Laurent Paris | Yves St Laurent
+- Givenchy — Hubert de Givenchy
+- Balenciaga — Cristobal Balenciaga
+- Fendi
+- Dolce & Gabbana — D&G | Dolce Gabbana | Dolce
+- Valentino — Valentino Garavani
+- Cartier
+- Tiffany — Tiffany & Co | Tiffanys
+- Rolex
+- Calvin Klein — CK | Calvin Kline
+- Ralph Lauren — Polo Ralph Lauren | Polo | Ralph Loren
+- Tommy Hilfiger — Hilfiger | Tommy
+- Michael Kors — Kors
+- Coach
+- Kate Spade
+- Marc Jacobs
+- Tom Ford
+- Alexander McQueen — McQueen | Lee McQueen
+- Stella McCartney
+- Vivienne Westwood — Westwood
+- Bottega Veneta — Bottega
+- Celine
+- Loewe
+- Moschino
+- Jimmy Choo — Choo
+- Christian Louboutin — Louboutin | Louboutins
+- Manolo Blahnik — Manolo | Manolos | Blahnik
+- Salvatore Ferragamo — Ferragamo
+- Hugo Boss — Boss
+- Lacoste
+- Zimmermann — Zimmerman
+
+### Tier 3: known to fans (120)
+
+- Diesel
+- Moncler
+- Off-White
+- Palm Angels
+- Supreme
+- Bape
+- A Bathing Ape
+- Stone Island
+- Canada Goose
+- Camilla — Camilla Franks | Camilla and Marc
+- Scanlan Theodore
+- Carla Zampatti — Zampatti
+- Alex Perry
+- Akira — Akira Isogawa
+- Collette Dinnigan — Dinnigan
+- Aje
+- Bec & Bridge
+- Ellery
+- Dion Lee
+- Toni Maticevski — Maticevski
+- Romance Was Born
+- Lisa Ho
+- Peter Morrissey — Morrissey
+- Jenny Kee
+- Ginger & Smart
+- Sass & Bide
+- Willow
+- Leona Edmiston
+- Karen Walker
+- Kate Sylvester
+- Trelise Cooper
+- Ksubi
+- R.M. Williams
+- Oroton
+- Mimco
+- Country Road
+- Witchery
+- Trenery
+- Seed
+- Sportscraft
+- Saba
+- Cue
+- Patek Philippe — Patek
+- Audemars Piguet — AP
+- Omega
+- TAG Heuer
+- Breitling
+- IWC
+- Jaeger-LeCoultre
+- Vacheron Constantin — Vacheron
+- Panerai
+- Hublot
+- Richard Mille
+- Chopard
+- Piaget
+- Breguet
+- Blancpain
+- Longines
+- Tudor
+- A Lange & Sohne — Lange
+- Zenith
+- Ulysse Nardin
+- Rimowa
+- Globe-Trotter
+- Montblanc
+- Dupont — S.T. Dupont
+- Davidoff
+- Dunhill — Alfred Dunhill
+- Swaine Adeney
+- Bentley
+- Rolls-Royce
+- Ferrari
+- Gap
+- Zara
+- H&M — HM
+- Uniqlo
+- Cotton On
+- Sportsgirl
+- Kmart
+- Target
+- Primark
+- Shein
+- Temu
+- Forever 21
+- Jacques Doucet — Doucet
+- Callot Soeurs
+- Jeanne Paquin — Paquin
+- Lucile
+- Lady Duff Gordon
+- Redfern
+- Mariano Fortuny — Fortuny
+- Cristobal
+- Jacques Fath — Fath
+- Jean Patou — Patou
+- Molyneux — Edward Molyneux
+- Coperni
+- Marine Serre
+- Simon Porte Jacquemus
+- Wales Bonner — Grace Wales Bonner
+- Bode
+- Khaite
+- The Row
+- Totême
+- Lemaire
+- Nanushka
+- Peter Do
+- Area
+- Casablanca
+- Amiri
+- Rhude
+- Gallery Dept
+- Ludovic de Saint Sernin
+- Glenn Martens
+- Y/Project
+- Vetements
+- Demna
+- Martine Rose
+- Craig Green
+- Grace Ling
+- Daniel Lee
+
+### Tier 4: obscure (169)
+
+- Balmain — Pierre Balmain
+- Lanvin
+- Jean Paul Gaultier — Gaultier | JPG
+- Kenzo
+- Chloe
+- Sonia Rykiel — Rykiel
+- Courreges
+- Paco Rabanne — Rabanne
+- Nina Ricci — Ricci
+- Pierre Cardin — Cardin
+- Thierry Mugler — Mugler
+- Azzedine Alaia — Alaia
+- Rochas
+- Carven
+- Jacquemus
+- Isabel Marant — Marant
+- Maison Margiela — Margiela | Martin Margiela
+- Schiaparelli — Elsa Schiaparelli
+- Poiret — Paul Poiret
+- Madame Gres — Gres
+- Vionnet — Madeleine Vionnet
+- Jeanne Lanvin
+- Lucien Lelong
+- Missoni
+- Etro
+- Pucci — Emilio Pucci
+- Roberto Cavalli — Cavalli
+- Marni
+- Max Mara
+- Brunello Cucinelli — Cucinelli
+- Loro Piana
+- Zegna — Ermenegildo Zegna
+- Brioni
+- Kiton
+- Tod's
+- Bulgari
+- Bvlgari
+- Bulgary
+- Trussardi
+- Benetton
+- Furla
+- Elie Saab — Saab
+- Zuhair Murad
+- Mulberry
+- Paul Smith
+- Smythson
+- Asprey
+- Garrard
+- Graff
+- Aquascutum
+- Barbour
+- Hardy Amies
+- Ozwald Boateng
+- Turnbull & Asser
+- Gieves & Hawkes
+- Savile Row
+- Jaeger
+- Mary Quant — Quant
+- Biba
+- Ossie Clark
+- Zandra Rhodes
+- Julien Macdonald
+- Matthew Williamson
+- Erdem
+- Roksanda
+- Simone Rocha
+- Christopher Kane
+- Jonathan Anderson — JW Anderson
+- Victoria Beckham
+- Temperley — Temperley London | Alice Temperley | Hardy Amies London
+- Charlotte Olympia
+- Rupert Sanderson
+- Anya Hindmarch — Hindmarch
+- Oscar de la Renta — De la Renta
+- Carolina Herrera — Herrera
+- Vera Wang — Wang | Alexander Wang
+- Diane von Furstenberg — DVF
+- Donna Karan
+- DKNY
+- Halston
+- Bill Blass — Blass
+- Anna Sui — Sui
+- Proenza Schouler
+- Rodarte
+- Thom Browne — Browne
+- Rick Owens — Owens
+- Derek Lam
+- Jason Wu
+- Prabal Gurung
+- Zac Posen — Posen
+- Badgley Mischka
+- Naeem Khan
+- Marchesa
+- Tory Burch — Burch
+- Brandon Maxwell
+- Christian Siriano — Siriano
+- Telfar
+- Pyer Moss
+- Fear of God
+- Rag & Bone
+- Ralph Rucci
+- Isaac Mizrahi — Mizrahi
+- Norma Kamali — Kamali
+- Claire McCardell
+- Mainbocher
+- Charles James
+- Issey Miyake — Miyake
+- Yohji Yamamoto — Yamamoto
+- Comme des Garcons
+- CDG
+- Rei Kawakubo
+- Kenzo Takada
+- Junya Watanabe
+- Sacai
+- Undercover
+- Hanae Mori — Mori
+- Kansai Yamamoto
+- Onitsuka Tiger
+- Jil Sander — Sander
+- Escada
+- Wolford
+- Bogner
+- MCM
+- Goldpfeil
+- Philipp Plein — Plein
+- Karl Lagerfeld — Lagerfeld
+- Acne — Acne Studios
+- Filippa K
+- Ganni
+- Malene Birger
+- Marimekko
+- Dries Van Noten — Van Noten
+- Ann Demeulemeester — Demeulemeester
+- Raf Simons — Simons
+- Walter Van Beirendonck
+- Viktor & Rolf
+- Iris van Herpen
+- Delvaux
+- Van Cleef & Arpels — Van Cleef
+- Harry Winston — Winston
+- Boucheron
+- Chaumet
+- Mikimoto
+- Buccellati
+- Pomellato
+- De Beers
+- Fabergé
+- David Yurman — Yurman
+- Pandora
+- Swarovski
+- Georg Jensen — Jensen
+- Paspaley
+- Hardy Brothers — Hardys
+- Calleija
+- Musson
+- Goyard
+- Moynat
+- Berluti
+- Pierre Hardy
+- Roger Vivier — Vivier
+- Giuseppe Zanotti — Zanotti
+- Aquazzura
+- Sergio Rossi — Rossi | Gianvito Rossi
+- Stuart Weitzman — Weitzman
+- Bally
+- Church's
+- John Lobb — Lobb
+- Edward Green
+- Crockett & Jones
+
+### Tier 6: rare jackpots (2)
+
+- Rose Bertin — Bertin | Marie-Jeanne Bertin
+- House of Worth — Worth | Charles Frederick Worth | Charles Worth
+
+## Refused on purpose (1)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Designer | Fashion | Luxury brand | Clothes | Handbag | Couture | Haute couture | Brand | Label | Boutique | Runway | Paris Fashion Week — "Which house? The deep wants a name on the label."

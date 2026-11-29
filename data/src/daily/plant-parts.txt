@@ -1,0 +1,91 @@
+id: plant-parts
+text: Name a part of a plant.
+category: science
+flavor: Root, shoot and flower, reaching up for a sun it will never see down here. The deep grows kelp instead.
+rules: Any part or structure of a plant or flower, from root to seed.
+---
+1 Leaf | Leaves
+1 Root | Roots
+1 Stem | Stems | Stalk
+1 Flower | Flowers | Bloom | Blossom
+1 Seed | Seeds
+1 Petal | Petals
+2 Fruit
+2 Branch | Branches | Twig | Twigs
+2 Trunk
+2 Bark
+2 Thorn | Thorns | Prickle | Spine | Spines
+2 Bud | Buds
+2 Pollen
+2 Stamen | Stamens
+2 Pistil | Carpel
+2 Stigma
+2 Style
+2 Ovary
+2 Anther | Anthers
+2 Filament
+2 Sepal | Sepals
+2 Nectar | Nectary
+2 Shoot | Shoots
+2 Bulb | Bulbs
+2 Tuber | Tubers
+2 Vein | Veins
+2 Chlorophyll
+2 Chloroplast | Chloroplasts
+2 Stomata | Stoma | Stomates
+2 Xylem
+2 Phloem
+2 Cuticle
+2 Node | Internode
+3 Root hair | Root hairs
+3 Taproot
+3 Rhizome | Rhizomes
+3 Runner | Stolon
+3 Corm
+3 Tendril | Tendrils
+3 Cotyledon | Seed leaf
+3 Embryo
+3 Seed coat | Testa
+3 Endosperm
+3 Ovule
+3 Receptacle
+3 Pedicel | Peduncle
+3 Petiole | Leaf stalk
+3 Blade | Lamina
+3 Midrib
+3 Axil | Axillary bud
+3 Terminal bud
+3 Cambium
+3 Pith
+3 Cortex
+3 Epidermis
+3 Guard cells
+3 Palisade layer | Spongy layer | Mesophyll
+3 Calyx
+3 Corolla
+3 Bract
+3 Spathe | Spadix
+3 Catkin
+3 Cone | Pine cone
+3 Spore | Spores
+3 Frond
+3 Needle | Needles
+3 Sap
+3 Resin
+3 Germ
+3 Husk | Hull | Shell | Pod
+3 Kernel
+3 Pit | Stone
+3 Rind | Peel | Skin
+3 Flesh | Pulp
+3 Core
+3 Heartwood | Sapwood
+3 Tree ring | Growth ring | Rings
+3 Leaf scar | Lenticel
+3 Ligule | Stipule
+3 Aerial root | Prop root | Pneumatophore
+3 Haustorium
+3 Pappus
+3 Burr | Bur
+6 Velamen :: A spongy coat on the roots of many orchids that soaks up rain and dew from the air like blotting paper. It makes the roots look silvery white.
+x Plant | Plants | Tree | Bush | Shrub | Grass | Weed | Garden | Soil | Water | Sunlight :: Which part? The deep wants a name.

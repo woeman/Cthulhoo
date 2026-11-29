@@ -1,0 +1,59 @@
+id: jane-austen
+text: Name a novel or character by Jane Austen.
+category: culture
+flavor: A ball, a proposal, ten thousand a year. Even beneath the waves, a single man must want a wife.
+rules: Any novel or unfinished work by Jane Austen, or any of her characters, by title or name.
+---
+1 Pride and Prejudice | Pride & Prejudice | Pride and Predjudice
+1 Emma
+1 Sense and Sensibility | Sense & Sensibility
+1 Mr Darcy | Darcy | Fitzwilliam Darcy | Mr. Darcy
+1 Elizabeth Bennet | Lizzy Bennet | Lizzie Bennet | Elizabeth | Lizzy | Eliza Bennet
+1 Persuasion
+1 Mansfield Park
+2 Northanger Abbey
+2 Emma Woodhouse | Woodhouse
+2 Mr Knightley | Knightley | George Knightley
+2 Jane Bennet | Jane
+2 Mr Bingley | Bingley | Charles Bingley
+2 Mr Wickham | Wickham | George Wickham
+2 Mr Collins | Collins | William Collins
+2 Lady Catherine de Bourgh | Lady Catherine | De Bourgh | Anne de Bourgh
+2 Mrs Bennet | Mr Bennet | The Bennets | Bennet
+2 Lydia Bennet | Lydia
+2 Kitty Bennet | Kitty | Catherine Bennet
+2 Mary Bennet | Mary
+2 Charlotte Lucas | Charlotte Collins | Charlotte
+2 Caroline Bingley | Miss Bingley
+2 Georgiana Darcy | Georgiana
+2 Elinor Dashwood | Elinor
+2 Marianne Dashwood | Marianne
+2 Colonel Brandon | Brandon
+2 Edward Ferrars | Ferrars
+2 John Willoughby | Willoughby
+2+ Lucy Steele | Mrs Dashwood / Fanny Dashwood / John Dashwood / Margaret Dashwood / Mrs Jennings / Sir John Middleton | Robert Ferrars
+2 Anne Elliot | Anne
+2 Captain Wentworth | Wentworth | Frederick Wentworth
+2+ Sir Walter Elliot / Elizabeth Elliot | Mary Musgrove / Louisa Musgrove / Henrietta Musgrove / Charles Musgrove | Lady Russell | Mr Elliot / William Elliot | Admiral Croft / Mrs Croft | Captain Benwick / Captain Harville | Mrs Clay / Mrs Smith
+2 Fanny Price | Fanny
+2 Edmund Bertram | Edmund
+2 Henry Crawford | Mary Crawford | The Crawfords
+2 Sir Thomas Bertram | Lady Bertram | Tom Bertram | Maria Bertram | Julia Bertram | Mrs Norris | Mr Rushworth | William Price | Mr Yates
+2 Catherine Morland | Catherine
+2 Henry Tilney | Tilney | Eleanor Tilney | General Tilney | Frederick Tilney | Isabella Thorpe | John Thorpe | Mrs Allen | Mr Allen
+3 Harriet Smith | Harriet
+3 Frank Churchill | Churchill
+3+ Jane Fairfax | Miss Bates | Mrs Elton / Mr Elton / Augusta Elton | Mr Woodhouse | Mrs Weston / Mr Weston | Miss Taylor | Robert Martin | Isabella Knightley / John Knightley
+3+ Colonel Fitzwilliam | Mrs Gardiner / Mr Gardiner | Sir William Lucas | Mrs Phillips / Mrs Hurst / Mr Hurst / Mrs Reynolds
+3 Sanditon | Charlotte Heywood | Sidney Parker | Lady Denham
+3 Lady Susan | Lady Susan Vernon | The Watsons | Emma Watson
+3 Love and Freindship | Love and Friendship | Juvenilia | The History of England
+3+~ Clueless | Cher Horowitz | Bridget Jones | Bridget Jones's Diary | Mark Darcy | Pride and Prejudice and Zombies | Death Comes to Pemberley | Longbourn | Austenland | Lost in Austen | Bride and Prejudice :: Austen, in a new bonnet. The deep is charmed enough to let it in.
+3+~ Pemberley | Longbourn | Netherfield | Rosings | Hartfield | Highbury | Donwell Abbey | Kellynch Hall | Uppercross | Lyme Regis | Lyme | Bath | Barton Cottage | Norland | Cleveland | Delaford | Mansfield | Sotherton | Northanger | Meryton | Lambton :: A house or place, not a person. The deep strolls in all the same.
+3+~ Colin Firth | Keira Knightley | Matthew Macfadyen | Jennifer Ehle | Emma Thompson | Kate Winslet | Gwyneth Paltrow | Anya Taylor-Joy :: An actor, not a character. The deep has seen the lake scene too.
+3+ Mrs Grant | Dr Grant | Lady Middleton | Anne Steele | Nancy Steele | Mrs Ferrars | Mr Palmer | Charlotte Palmer | Thomas Palmer | Miss Grey | Mrs Smith of Allenham | Eliza Williams | James Morland | Mrs Thorpe | Mr Shepherd | Dr Shirley | Lady Dalrymple | Miss Carteret | Captain Wallis
+3+ Mr Perry | Mrs Goddard | Mrs Cole | Mr Cole | Mrs Churchill | Mr Dixon | Colonel Campbell | Mr Cox | Mrs Bates
+6 Pug :: Lady Bertram's lapdog in Mansfield Park. Fanny is once asked to take care that Pug does not get into the flower beds.
+6 Nurse Rooke | Mrs Rooke :: The nurse in Persuasion who carries gossip between the sickrooms of Bath. Through her, Mrs Smith learns the truth about Mr Elliot.
+x Book | Novel | Regency | Ball | Proposal | Romance | Bonnet | Austen | Jane Austen :: Which book or character? The deep wants a name.
+x Jane Eyre | Mr Rochester | Rochester | Heathcliff | Catherine Earnshaw | Wuthering Heights | Middlemarch | Little Women | Jo March | Bridgerton | Daphne Bridgerton :: A fine heroine, but not one of Austen's.

@@ -1,0 +1,74 @@
+id: mexican-dishes
+text: Name a Mexican dish or food.
+category: food
+flavor: Tortillas, salsa and a squeeze of lime. The deep has a weakness for fish tacos.
+rules: Any dish, food, drink or snack from Mexican or Tex-Mex cooking, by its name.
+---
+1 Taco | Tacos | Fish taco | Fish tacos
+1 Burrito | Burritos
+1 Nachos
+1 Quesadilla | Quesadillas
+1 Guacamole | Guac
+1 Enchilada | Enchiladas
+2 Fajitas | Fajita
+2 Salsa | Pico de gallo | Salsa verde
+2 Churros | Churro
+2 Tortilla | Tortillas | Corn tortilla
+2 Tamales | Tamale | Tamal
+2 Chilli con carne | Chili con carne | Chilli
+2 Mole | Mole poblano
+2 Tostada | Tostadas
+2 Chimichanga
+2 Refried beans | Frijoles refritos | Frijoles
+2 Taquitos | Flautas
+2 Elote | Mexican street corn | Esquites
+2 Ceviche
+2 Pozole
+2 Carnitas
+2 Al pastor | Tacos al pastor
+2 Barbacoa
+2 Birria | Birria tacos
+2 Chilaquiles
+2 Huevos rancheros
+2 Sopes | Sope
+2 Gorditas | Gordita
+2 Tlayuda
+2 Torta | Tortas
+2 Tortilla chips | Corn chips
+2 Queso | Chile con queso | Queso dip
+2 Chiles rellenos | Chile relleno
+2 Chiles en nogada
+3 Cochinita pibil
+3 Menudo
+3 Sopa de lima
+3 Tortilla soup | Sopa de tortilla
+3 Pan dulce | Concha | Conchas
+3 Tres leches | Tres leches cake
+3 Flan
+3 Arroz con leche
+3 Horchata
+3 Agua fresca
+3+~ Tequila | Margarita | Mezcal | Paloma :: A drink, not a dish. The deep raises a glass.
+3+~ Corona | Michelada :: A drink. The deep allows it.
+3+~ Jalapeño / Jalapeno | Chipotle | Habanero | Poblano :: A chilli rather than a dish. The deep allows it.
+3 Taco salad | Taco bowl
+3 Mexican rice | Arroz rojo
+3 Crema | Sour cream
+3 Huitlacoche | Corn smut
+3 Chapulines | Grasshoppers
+3 Machaca
+3 Molletes
+3 Tinga | Chicken tinga
+3 Picadillo
+3 Cabrito
+3 Aguachile
+3 Camarones | Shrimp cocktail | Cóctel de camarón
+3 Carne asada
+3 Pan de muerto
+3 Champurrado
+3 Atole
+3 Rosca de reyes
+3 Mazapán | Mazapan
+3 Tajín | Tajin
+6 Escamoles :: Ant larvae dug from the roots of agave plants and fried with butter and chilli. The Aztecs ate them, and Mexico City calls them insect caviar.
+x Mexico | Mexican food | Tex-Mex | Beans | Rice | Corn | Avocado | Cheese | Sombrero :: Which dish? The deep wants a name.

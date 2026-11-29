@@ -1,0 +1,87 @@
+id: eponymous-diseases
+text: Name a disease or condition named after a person.
+category: science
+flavor: Doctors who found an illness and lent it their name. The deep would rather not have one named after it.
+rules: Any disease, syndrome or condition named after a person, usually the doctor who described it or a famous patient.
+---
+1 Alzheimer's disease | Alzheimer's | Alzheimers | Alzheimer
+1 Parkinson's disease | Parkinson's | Parkinsons | Parkinson
+1 Down syndrome | Down's syndrome | Downs syndrome | Down
+2 Crohn's disease | Crohn's | Crohns | Crohn
+2 Tourette syndrome | Tourette's | Tourettes | Tourette
+2 Asperger syndrome | Asperger's | Aspergers | Asperger
+2 Huntington's disease | Huntington's | Huntingtons | Huntington's chorea
+2 Hodgkin lymphoma | Hodgkin's | Hodgkin's disease | Hodgkins | Non-Hodgkin lymphoma
+2 Lou Gehrig's disease | Lou Gehrig | Gehrig's disease
+2 Graves' disease | Graves disease | Graves
+2 Addison's disease | Addison's | Addison
+2 Cushing's syndrome | Cushing's | Cushing
+2 Bell's palsy | Bells palsy | Bell's
+2 Raynaud's | Raynaud's disease | Raynaud's syndrome | Raynauds
+2 Hashimoto's | Hashimoto's thyroiditis | Hashimoto
+2 Guillain–Barré syndrome | Guillain-Barre | Guillain Barre
+2 Creutzfeldt–Jakob disease | Creutzfeldt-Jakob | CJD
+2 Ménière's disease | Meniere's | Menieres
+2 Kaposi's sarcoma | Kaposi sarcoma | Kaposi
+2 Burkitt lymphoma | Burkitt's lymphoma
+2 Tay–Sachs disease | Tay-Sachs | Tay Sachs
+2 Bright's disease
+2 Osgood–Schlatter disease | Osgood-Schlatter | Osgood Schlatter
+2 Sjögren's syndrome | Sjogren's | Sjogrens
+2 Paget's disease | Paget's
+2 Dupuytren's contracture | Dupuytren's
+2 Munchausen syndrome | Munchausen | Münchausen | Munchausen by proxy
+2~ Stockholm syndrome :: Named after a city, not a person, and not a disease, but the deep is fond of captives.
+2~ Legionnaires' disease | Legionnaires :: Named after a convention of the American Legion, not one person. The deep allows it.
+2 Klinefelter syndrome | Klinefelter's | Klinefelter
+2 Turner syndrome | Turner's syndrome
+3 Marfan syndrome | Marfan's | Marfan
+3 Ehlers–Danlos syndrome | Ehlers-Danlos | EDS
+3 Wilson's disease | Wilson's
+3 Chagas disease | Chagas
+3~ Lyme disease | Lyme :: Named after a town in Connecticut, not a person. The deep lets it in.
+3~ Ross River fever | Ross River virus :: A river in Queensland, not a person. Close enough for the deep.
+3+~ Hendra virus | Murray Valley encephalitis :: Named after places, not people. The deep allows it.
+3 Korsakoff syndrome | Wernicke–Korsakoff | Wernicke's encephalopathy | Korsakoff's
+3 Bechterew's disease
+3 Behçet's disease | Behcet's
+3 Fanconi anaemia | Fanconi anemia
+3 Gaucher's disease | Gaucher disease
+3 Niemann–Pick disease | Niemann-Pick
+3 Pompe disease
+3 Fabry disease
+3 Rett syndrome
+3 Angelman syndrome
+3 Prader–Willi syndrome | Prader-Willi
+3 Williams syndrome
+3 Edwards syndrome
+3 Patau syndrome
+3 Reye's syndrome | Reye syndrome
+3 Kawasaki disease
+3 Still's disease
+3 Peyronie's disease
+3 Tietze syndrome
+3 Brugada syndrome
+3 Wolff–Parkinson–White syndrome | WPW
+3 Stevens–Johnson syndrome | Stevens-Johnson
+3 Duchenne muscular dystrophy | Duchenne | Becker muscular dystrophy
+3 Hirschsprung's disease
+3 Charcot–Marie–Tooth disease | Charcot-Marie-Tooth | CMT
+3 Barrett's oesophagus | Barrett's esophagus
+3 Whipple's disease
+3 Conn's syndrome
+3 Sheehan's syndrome
+3 Sydenham's chorea
+3 Pott's disease
+3 Buerger's disease
+3 Kienböck's disease
+3 Legg–Calvé–Perthes disease | Perthes disease
+3 Sever's disease
+3 Bowen's disease
+3 Batten disease
+3 Capgras delusion | Capgras syndrome
+3 Cotard's syndrome | Cotard delusion | Walking corpse syndrome
+3 De Clérambault's syndrome | De Clerambault syndrome
+6 Stendhal syndrome :: Named after the French writer Stendhal, who felt faint and dizzy on seeing the art of Florence in 1817. Visitors there still report it.
+x Disease | Syndrome | Illness | Condition | Virus | Cancer | Flu | Cold :: Which one? The deep wants a name.
+x Diabetes | Asthma | Measles | Arthritis | Malaria | Cholera :: A disease, but not named after a person.

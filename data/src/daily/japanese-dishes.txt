@@ -1,0 +1,93 @@
+id: japanese-dishes
+text: Name a Japanese dish or food.
+category: food
+flavor: Raw fish, slurped noodles and something fermented. The deep supplies most of the menu.
+rules: Any dish, food or drink from Japanese cuisine, by its Japanese or English name.
+---
+1 Sushi | Nigiri | Maki | Sushi roll | Hand roll | Temaki
+1 Sashimi
+1 Ramen
+1 Tempura
+1 Teriyaki | Chicken teriyaki
+1 Miso soup | Miso
+1 Edamame
+2 Udon
+2 Soba
+2 Gyoza | Gyōza | Dumplings
+2 Katsu | Tonkatsu | Chicken katsu | Katsu curry | Katsudon
+2 Bento | Bento box
+2 Wasabi
+2 Sake | Saké
+2 Matcha | Green tea
+2 Mochi | Daifuku
+2 Takoyaki
+2 Okonomiyaki
+2 Yakitori
+2 Onigiri | Rice ball
+2 Donburi | Gyudon | Oyakodon | Don
+2 Sukiyaki
+2 Shabu-shabu | Shabu shabu
+2 Teppanyaki
+2 Yakisoba
+2 Karaage | Chicken karaage
+2 Tofu | Agedashi tofu
+2 Natto | Nattō
+2 Nori | Seaweed
+2 Pickled ginger | Gari
+2 Unagi | Eel | Unadon
+2 Wagyu | Kobe beef
+2 Dorayaki
+2 Taiyaki
+2 Dango
+2~ Kit Kat | Japanese Kit Kat :: A chocolate bar, but Japan made it its own with hundreds of flavours. The deep allows it.
+2 Pocky
+3 Japanese curry | Kare raisu | Curry rice
+3 Chawanmushi
+3 Tamagoyaki | Japanese omelette
+3 Omurice
+3 Hayashi rice
+3 Nikujaga
+3 Oden
+3 Kaiseki
+3 Fugu | Pufferfish
+3 Uni | Sea urchin
+3 Ikura | Salmon roe
+3+ Tobiko | Masago
+3 Chirashi | Chirashizushi
+3 Inari | Inarizushi
+3+ Futomaki | California roll | Uramaki
+3 Ponzu
+3 Dashi
+3 Mirin
+3 Soy sauce | Shoyu
+3 Kewpie mayonnaise | Kewpie | Japanese mayonnaise
+3 Furikake
+3 Umeboshi | Pickled plum
+3 Tsukemono | Japanese pickles
+3 Hiyashi chuka
+3 Zaru soba
+3 Tsukemen
+3 Kitsune udon
+3 Champon
+3 Monjayaki
+3+ Kushikatsu / Kushiage
+3 Tonjiru
+3 Sekihan
+3 Ochazuke
+3 Kakigori | Shaved ice
+3 Anpan
+3 Melonpan | Melon pan
+3 Castella
+3 Wagashi
+3 Yokan
+3 Shochu
+3 Umeshu
+3 Ramune
+4+ Hojicha | Genmaicha | Sencha | Gyokuro
+4 Yuzu
+4 Shiso
+4+ Shiitake | Enoki | Shimeji | Maitake
+4 Konnyaku | Shirataki
+6 Funazushi :: The ancestor of sushi, carp packed in rice and left to ferment for a year or more near Lake Biwa. Its smell is said to be unforgettable.
+x Japan | Japanese food | Rice | Noodles | Fish | Chopsticks :: Which dish? The deep wants a name.
+x Pho | Kimchi | Dim sum | Pad Thai | Bibimbap | Spring roll :: A great dish, but from elsewhere in Asia.

@@ -1,0 +1,76 @@
+id: chinese-cities
+text: Name a city in China.
+category: geography
+flavor: Megacities glowing along the great rivers. The deep counts their lights from below.
+rules: Any city in mainland China, Hong Kong or Macau, by its current or older English name.
+---
+1 Beijing | Peking | Peiking
+1 Shanghai
+1 Hong Kong | HK
+2 Shenzhen
+2 Guangzhou | Canton
+2 Wuhan
+2 Chengdu
+2 Xi'an | Xian | Sian
+2 Macau | Macao
+2 Chongqing | Chungking
+2 Tianjin | Tientsin
+2 Nanjing | Nanking
+2 Hangzhou
+3 Suzhou
+3 Harbin
+3 Qingdao | Tsingtao
+3 Dalian
+3 Xiamen | Amoy
+3 Kunming
+3 Guilin
+3 Lhasa
+3 Shenyang | Mukden
+3 Changsha
+3 Zhengzhou
+3 Jinan
+3 Ningbo
+3 Fuzhou
+3 Hefei
+3 Nanning
+3 Urumqi | Ürümqi
+3 Kashgar | Kashi
+3 Dunhuang
+3 Luoyang
+3 Kaifeng
+3 Datong
+3 Pingyao
+3 Lijiang
+3 Dali
+3 Yangshuo
+3 Zhuhai
+3 Dongguan
+3 Foshan
+3 Sanya
+3 Haikou
+3 Shantou | Swatow
+3 Qufu
+3 Changchun
+3 Taiyuan
+3 Shijiazhuang
+3 Lanzhou
+3 Xining
+3 Yinchuan
+3 Hohhot
+3 Guiyang
+3 Nanchang
+3 Wuxi
+3 Yangzhou
+3 Shaoxing
+3 Wenzhou
+3 Yiwu
+3 Zhangjiajie
+3 Chengde
+3 Baotou
+3 Tangshan
+3 Yichang
+3 Jingdezhen
+4+ Anshan | Fushun | Jilin | Daqing | Qiqihar | Mudanjiang | Jiamusi | Baoding | Handan | Zibo | Yantai | Weihai | Linyi | Weifang | Xuzhou | Lianyungang | Nantong | Changzhou | Zhenjiang | Huzhou | Jiaxing | Jinhua | Quanzhou | Zhangzhou | Putian | Ganzhou | Jiujiang | Wuhu | Anqing | Huangshan | Xiangyang | Jingzhou | Yueyang | Hengyang | Zhuzhou | Xiangtan | Shaoshan | Zhanjiang | Huizhou | Jiangmen | Zhongshan | Liuzhou | Beihai | Zunyi | Panzhihua | Mianyang | Leshan | Emeishan | Zigong | Yibin | Luzhou | Nanchong | Xianyang | Baoji | Yan'an / Yanan | Tianshui | Jiayuguan | Golmud | Karamay | Turpan | Hotan | Shigatse | Kaili | Yuxi | Jinghong
+6 Kangbashi | Ordos Kangbashi :: A gleaming new district of Ordos built for a million people in the 2000s. For years it stood almost empty, the most famous of China's ghost cities.
+x China | Tibet | Xinjiang | Guangdong | Sichuan | Yunnan | Inner Mongolia | Manchuria | Yangtze | Great Wall :: A province, region or landmark, not a city.
+x Taipei | Tokyo | Seoul | Singapore | Ulaanbaatar | Pyongyang | Hanoi :: A great city, but not in China.

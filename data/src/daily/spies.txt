@@ -1,0 +1,82 @@
+id: spies
+text: Name a famous spy, real or fictional.
+category: history
+flavor: Whispers in a locked room, a photograph slipped under a door. Some secrets were carried to the bottom.
+rules: Any famous spy, secret agent, double agent or spymaster from history or fiction, by name or code name.
+---
+1 James Bond | Bond | 007 | Double O Seven | Agent 007
+1 Mata Hari | Margaretha Zelle | Margaretha MacLeod
+1 Jason Bourne | Bourne | David Webb
+1 Kim Philby | Philby | Harold Philby
+1 Ethan Hunt | Mission Impossible | Mission: Impossible
+1 Austin Powers | International Man of Mystery
+2 Cambridge Five | Cambridge Spies | Cambridge spy ring | Cambridge Four
+2 Guy Burgess | Burgess
+2 Donald Maclean | Maclean
+2 Anthony Blunt | Blunt
+2 John Cairncross | Cairncross
+2 Klaus Fuchs | Fuchs
+2 Julius Rosenberg | Ethel Rosenberg | Rosenbergs | The Rosenbergs
+2 Aldrich Ames | Ames
+2 Robert Hanssen | Hanssen
+2 Oleg Gordievsky | Gordievsky
+2 Oleg Penkovsky | Penkovsky
+2 Richard Sorge | Sorge
+2 Nancy Wake | Wake | White Mouse | The White Mouse
+2 Violette Szabo | Szabo
+2 Noor Inayat Khan | Inayat Khan | Noor Khan
+2 Virginia Hall | Hall | Limping Lady
+2 Juan Pujol | Garbo | Juan Pujol Garcia | Agent Garbo
+2 Eddie Chapman | Chapman | Agent Zigzag | Zigzag
+2 Dusko Popov | Popov | Tricycle
+2 Sidney Reilly | Reilly | Ace of Spies
+2 Christine Granville | Krystyna Skarbek | Skarbek
+2 Josephine Baker | Baker
+2~ Harry Houdini | Houdini :: Rumoured to have spied for the Secret Service. The deep cannot prove it, and lets him slip his chains.
+2~ Edward Snowden | Snowden :: A whistleblower more than a spy, though some call him both. The deep lets him in.
+2 Anna Chapman
+2 Sergei Skripal | Skripal | Alexander Litvinenko | Litvinenko
+2~ Vladimir Putin | Putin :: He was a KGB officer in Dresden. The deep keeps one eye on him.
+2 Belle Boyd | Rose Greenhow | Rose O'Neal Greenhow | Harriet Tubman
+2+ Nathan Hale / Hale | Benedict Arnold / Arnold | John André / Major André | Culper Ring / Culper | Benjamin Tallmadge
+2 Francis Walsingham | Walsingham | Sir Francis Walsingham
+2 Christopher Marlowe | Marlowe
+2 Daniel Defoe | Defoe
+2 Ian Fleming | Fleming :: He served in naval intelligence before he wrote Bond. The deep shakes his hand.
+2 Roald Dahl | Dahl :: Dahl was a spy in Washington in the war, really. The deep was surprised too.
+2+ Graham Greene / Greene | John le Carré | Le Carre / John le Carre | David Cornwell
+2+ Eli Cohen / Cohen | Wolfgang Lotz / Lotz | Mordechai Vanunu / Vanunu | Jonathan Pollard / Pollard
+2+ Gary Powers / Francis Gary Powers | Rudolf Abel / Abel
+3~ Bridge of Spies | Glienicke Bridge :: A bridge, and a film. Powers and Abel were swapped on it in 1962, so the deep lets it count.
+2+ George Smiley / Smiley | Karla | Bill Haydon / Haydon | Alec Leamas / Leamas | Peter Guillam | Connie Sachs
+2 Harry Palmer | Palmer
+2 Jack Ryan | Ryan
+2 Jack Bauer | Bauer
+2 Sydney Bristow | Bristow
+2 Natasha Romanoff | Black Widow | Natasha Romanova
+2 Nick Fury | Fury
+2 Evelyn Salt | Salt
+2 Eve Polastri | Villanelle | Killing Eve
+2 Philip Jennings | Elizabeth Jennings | The Americans
+2 Carrie Mathison | Carrie | Homeland | Nicholas Brody | Brody
+2 Maxwell Smart | Agent 86 | Get Smart | Agent 99 | 99
+2 Napoleon Solo | Illya Kuryakin | Man from UNCLE | The Man from U.N.C.L.E.
+2 Johnny English | English
+2 Kim | Kimball O'Hara
+2+ Spy vs Spy | Boris | Natasha / Boris and Natasha / Boris Badenov / Natasha Fatale
+2 Sterling Archer | Archer | Lana Kane
+2+~ Carmen Sandiego | Inspector Gadget :: A thief and a bungling agent. The deep allows them a cameo.
+2+ Solid Snake / Snake | Big Boss | Sam Fisher | Agent 47 | Hitman
+2 Alex Rider | Rider | Cherub | James Adams
+2 Harriet the Spy | Harriet
+2 Spy Kids | Carmen Cortez | Juni Cortez
+2+ Mrs Pollifax | Modesty Blaise | Emma Peel | John Steed | Avengers | Simon Templar | The Saint
+2 Jim Phelps | Phelps
+2 Xander Cage | XXX
+2+~ Lord Haw-Haw | Tokyo Rose | Axis Sally :: Propagandists more than spies. The deep holds its nose and lets them in.
+3+ Fritz Duquesne / Duquesne | Duquesne Spy Ring | Arthur Owens / Snow | Wulf Schmidt / Tate | Elyesa Bazna / Cicero | Hans-Thilo Schmidt / Asché | Ruth Werner / Sonya | Theodore Hall / Ted Hall | David Greenglass / Greenglass | Harry Gold | Morris Cohen | Lona Cohen | George Blake / Blake | Melita Norwood / Norwood | Geoffrey Prime | Michael Bettaney | Ryszard Kukliński / Kuklinski | Adolf Tolkachev / Tolkachev | Vasili Mitrokhin / Mitrokhin | Vitaly Yurchenko | Markus Wolf / Wolf | Günter Guillaume / Guillaume
+3+ Vladimir Petrov / Petrov / Petrov Affair | Evdokia Petrov | Wally Clayton / Walter Seddon Clayton | Ian Milner | Jim Hill
+3+ Elizabeth Van Lew / Van Lew | Mary Bowser | James Armistead / James Armistead Lafayette | Hercules Mulligan / Mulligan | Agent 355 | Anna Strong | Robert Townsend | Abraham Woodhull
+6 Agent 355 :: A woman of George Washington's Culper Ring, known only by her number. Her name is lost; some believe she died on a prison ship.
+6 Ninja | Shinobi | Mochizuki Chiyome | Hattori Hanzō | Hattori Hanzo :: Japan's medieval shinobi were spies and saboteurs before legend made them assassins. Mochizuki Chiyome is said to have trained women as agents.
+x Spy | Secret agent | Agent | Double agent | Mole | Sleeper | Sleeper agent | Operative | Undercover cop | Assassin | MI5 | MI6 | CIA | KGB | ASIO | ASIS | FBI :: An agency or a kind of spy. Which one?

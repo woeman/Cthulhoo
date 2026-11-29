@@ -1,0 +1,96 @@
+id: golf-terms
+text: Name a golf term.
+category: sport
+flavor: Birdies, bogeys and a shot into the water hazard. The deep has kept every one that landed in a lake.
+rules: Any word or phrase from golf: scores, shots, gear, the ground it is played on, or golfers' slang.
+---
+1 Birdie
+1 Eagle
+1 Bogey
+1 Par
+1 Hole in one | Ace | Hole-in-one
+1 Fore
+1 Putt | Putting | Putter
+1 Tee | Tee off | Tee shot
+2 Albatross | Double eagle
+2 Condor
+2+ Double bogey | Triple bogey
+2 Green | Putting green
+2 Fairway
+2 Rough
+2 Bunker | Sand trap | Trap
+2 Water hazard | Hazard | Penalty area
+2 Out of bounds | OB
+2 Fringe | Apron
+2 Driving range | Range
+2 Clubhouse | 19th hole | Nineteenth hole
+2 Caddie | Caddy
+2 Handicap
+2 Mulligan
+2 Gimme
+2 Divot
+2 Chip | Chip shot | Chipping
+2 Pitch | Pitch shot
+2 Drive | Driver
+2+ Iron / Irons | Wedge | Sand wedge | Pitching wedge | Lob wedge
+2+ Wood / Woods / Fairway wood | Hybrid / Rescue
+2 Slice
+2 Hook
+2+ Draw | Fade
+2 Shank | Shanks
+2+ Duff | Fat | Thin | Topped
+2 Lie
+2 Address
+2+ Backswing | Downswing | Follow-through | Swing
+3 Grip | Interlocking grip | Overlapping grip
+3 Stance
+3 Dogleg
+3 Links
+3 Flag | Flagstick | Pin
+3 Cup | Hole
+3 Break | Borrow | Read
+3 Yips
+3 Sandbagger
+3+ Stroke play | Match play | Stableford
+3+ Scramble | Ambrose | Best ball | Four-ball | Foursomes
+3 Skins
+3 Cut | Making the cut | Missed cut
+3 Leaderboard
+3 Green jacket
+3 Claret Jug
+3 Ryder Cup
+3 Majors | Major
+3 The Masters | Masters
+3 Open Championship | The Open | British Open
+3+ US Open | PGA Championship
+3+ Tour / PGA Tour | LIV
+3 Scorecard
+3 Up and down
+3 Sand save
+3 Lip out | Lipped out
+3 Tap-in | Tap in
+3 Three-putt | Three putt
+3 Approach | Approach shot
+3 Lay up | Layup
+3 Carry
+3 Backspin | Spin
+3 Pin high
+3 Plugged ball | Fried egg
+3 Ball marker | Pitch mark | Ball mark
+3 Golf cart | Buggy
+3 Tee time
+3 Tee box | Teeing ground
+3+ Front nine | Back nine | Turn
+3 Course | Golf course
+3+ Even | Under par | Over par
+3+ Hacker | Duffer
+3 Worm burner
+3 Snowman
+3 Breakfast ball
+4 Texas wedge
+4+ Big dog / Big stick
+4 Sweet spot
+4 Golf ball | Ball
+4 Golf club | Club | Clubs
+6 Ostrich :: Five under par on a single hole, so rare it may never have been scored. It would mean a hole in one on a par six.
+x Golf | Golfer | Sport | Score :: Which term? The deep wants a word from golf.

@@ -1,0 +1,85 @@
+id: monopoly-squares
+text: Name a square on a Monopoly board.
+category: misc
+flavor: Round and round the board you go, buying streets nobody can afford. Pass Go. Collect your doom.
+rules: Any square from the London, US or Australian board, including corners, stations, utilities, taxes and cards.
+---
+1 Go | GO | Pass Go | Collect 200 | Go square
+1 Jail | Just Visiting | In Jail | Jail Just Visiting | Visiting Jail
+1 Free Parking | Parking
+1 Go to Jail | Go To Jail | Goto Jail
+1 Mayfair
+1 Park Lane
+1 Boardwalk | Board Walk
+1 Chance
+1 Community Chest | Community chest card
+2 Old Kent Road | Old Kent Rd | Kent Road
+2 Whitechapel Road | Whitechapel | Whitechapel Rd
+2 The Angel Islington | Angel Islington | The Angel | Islington | Angel
+2 Euston Road | Euston
+2 Pentonville Road | Pentonville
+2 Pall Mall
+2 Whitehall
+2 Northumberland Avenue | Northumberland Ave | Northumberland
+2 Bow Street | Bow St
+2 Marlborough Street | Marlborough St | Great Marlborough Street
+2 Vine Street | Vine St
+2 Strand | The Strand
+2 Fleet Street | Fleet St
+2 Trafalgar Square | Trafalgar
+2 Leicester Square | Leicester Sq | Leicester
+2 Coventry Street | Coventry St
+2 Piccadilly | Piccadilly Circus
+2 Regent Street | Regent St
+2 Oxford Street | Oxford St
+2 Bond Street | Bond St | New Bond Street
+2 Kings Cross Station | King's Cross | Kings Cross | King's Cross Station | Kings Cross station
+2 Marylebone Station | Marylebone
+2 Fenchurch Street Station | Fenchurch Street | Fenchurch St | Fenchurch
+2 Liverpool Street Station | Liverpool Street | Liverpool St
+2 Electric Company | Electricity Company | Electric Co | Electricity
+2 Water Works | Waterworks | Water Company
+2 Income Tax | Tax
+2 Super Tax | Supertax | Luxury Tax
+2 Mediterranean Avenue | Mediterranean Ave | Mediterranean
+2 Baltic Avenue | Baltic Ave | Baltic
+2 Oriental Avenue | Oriental Ave | Oriental
+2 Vermont Avenue | Vermont Ave | Vermont
+2 Connecticut Avenue | Connecticut Ave | Connecticut
+2 St Charles Place | Saint Charles Place | St Charles
+2 States Avenue | States Ave
+2 Virginia Avenue | Virginia Ave | Virginia
+2 St James Place | Saint James Place | St James | St. James Place
+2 Tennessee Avenue | Tennessee Ave | Tennessee
+2 New York Avenue | New York Ave | New York
+2 Kentucky Avenue | Kentucky Ave | Kentucky
+2 Indiana Avenue | Indiana Ave | Indiana
+2 Illinois Avenue | Illinois Ave | Illinois
+2 Atlantic Avenue | Atlantic Ave | Atlantic
+2 Ventnor Avenue | Ventnor Ave | Ventnor
+2 Pacific Avenue | Pacific Ave | Pacific
+2 North Carolina Avenue | North Carolina Ave | North Carolina
+2 Pennsylvania Avenue | Pennsylvania Ave | Pennsylvania
+2 Park Place
+2 Reading Railroad | Reading Rail Road | Reading
+2 Pennsylvania Railroad | Pennsylvania Rail Road | Penn Railroad
+2 B&O Railroad | B and O Railroad | B&O | B & O Railroad | Baltimore and Ohio | Baltimore and Ohio Railroad
+2 Short Line | Short Line Railroad | Shortline
+2~ Railroad | Railway station | Station | Train station :: Any of the four stations or railroads. Fair enough.
+3 Toorak Road | Toorak | Toorak Rd
+3 Bondi | Bondi Beach
+3 Collins Street | Collins St
+3 Point Piper
+3 Vaucluse
+3 Darling Point
+3 Kings Cross Sydney | Elizabeth Bay
+3 Double Bay
+3 Mosman
+3 Brighton | Brighton Victoria
+3 Peppermint Grove
+3 St Kilda Road | St Kilda Rd
+3 Central Station | Central | Flinders Street Station | Flinders Street | Flinders St Station | Roma Street Station | Roma Street | Southern Cross Station | Spencer Street
+3+ Rose Bay | Bellevue Hill | Pymble | Dalkeith | Glen Osmond | Hamilton | Ascot | Kooyong | Hunters Hill / Hunters Hill Sydney | Vaucluse Road | Rowe Street / George Street / Pitt Street | Martin Place | Macquarie Street | Martin Place Sydney
+3+~ Advance to Go | Bank Error in Your Favour / Bank error | Get Out of Jail Free / Get Out Of Jail Free / Get out of jail / Get out of jail free card :: A card, not a square. The deep lets it pass.
+6 Marvin Gardens | Marven Gardens | Marvins Gardens :: The real Atlantic City place is Marven Gardens, with an e. The 1930s misspelling stuck, and Parker Brothers said sorry in 1995.
+x Monopoly | Board | Property | House | Hotel | Street | Square | Money | Dice | Car | Top hat | Boot | Thimble | Iron | Dog | Battleship | Wheelbarrow :: Part of the game, but which square on the board?

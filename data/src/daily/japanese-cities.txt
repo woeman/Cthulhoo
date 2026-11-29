@@ -1,0 +1,51 @@
+id: japanese-cities
+text: Name a city in Japan.
+category: geography
+flavor: Neon, temples and bullet trains along a restless coast. The deep feels every tremor under these islands.
+rules: Any city in Japan, by its English or Japanese name.
+---
+1 Tokyo | Tōkyō | Edo
+1 Kyoto | Kyōto
+1 Osaka | Ōsaka
+1 Hiroshima
+2 Nagasaki
+2 Yokohama
+2 Sapporo
+2 Kobe | Kōbe
+2 Nagoya
+2 Nara
+2 Fukuoka | Hakata
+3 Sendai
+3 Kawasaki
+3 Okinawa | Naha
+3 Kanazawa
+3 Fukushima
+3 Hakodate
+3 Nikko | Nikkō
+3 Kamakura
+3 Hakone
+3 Himeji
+3 Saitama
+3 Chiba
+3 Kitakyushu
+3 Niigata
+3 Shizuoka
+3 Hamamatsu
+3 Okayama
+3 Kumamoto
+3 Kagoshima
+3 Matsuyama
+3 Takayama
+3 Nagano
+3 Kawaguchi
+3 Kawaguchiko
+3 Beppu
+3 Yokosuka
+3 Ise
+3 Narita
+3 Kure
+4+ Aomori | Akita | Morioka | Yamagata | Mito | Utsunomiya | Maebashi | Takasaki | Kofu | Gifu | Tsu | Otsu | Wakayama | Tottori | Matsue | Yamaguchi | Shimonoseki | Tokushima | Takamatsu | Kochi | Saga | Oita | Miyazaki | Sasebo | Toyama | Fukui | Hachioji | Funabashi | Sakai | Amagasaki | Nishinomiya | Kurashiki | Fukuyama | Toyota | Okazaki | Iwaki | Koriyama | Asahikawa | Obihiro | Kushiro | Otaru | Yokkaichi | Suzuka | Uji | Hiraizumi | Matsumoto | Karuizawa | Atami | Ito
+3+~ Shinjuku | Shibuya | Akihabara | Ginza | Harajuku | Asakusa | Roppongi | Ikebukuro :: A district of Tokyo rather than a city of its own. The deep has been lost in it too.
+6 Hashima | Gunkanjima | Battleship Island :: An island once packed with coal miners, the most crowded place on Earth in 1959. Abandoned in 1974, its concrete husk still stands off Nagasaki.
+x Japan | Honshu | Hokkaido | Kyushu | Shikoku | Mount Fuji | Fuji :: An island or mountain, not a city.
+x Seoul | Busan | Beijing | Shanghai | Taipei | Bangkok :: A fine city, but not in Japan.

@@ -1,0 +1,78 @@
+id: dickens
+text: Name a novel or character by Charles Dickens.
+category: culture
+flavor: Fog on the river, debtors in the prisons, a ghost at the bed curtains. Dickens knew the dark water well.
+rules: Any novel, novella or story by Charles Dickens, or any of his characters, by title or name.
+---
+1 Oliver Twist | Oliver
+1 A Christmas Carol | Christmas Carol
+1 Great Expectations
+1 David Copperfield | Copperfield
+1 A Tale of Two Cities | Tale of Two Cities
+1 Ebenezer Scrooge | Scrooge
+1 Fagin
+2 Bleak House
+2 Hard Times
+2 Little Dorrit | Amy Dorrit | Dorrit
+2 Nicholas Nickleby | Nickleby
+2 The Pickwick Papers | Pickwick Papers | Pickwick | Mr Pickwick | Samuel Pickwick
+2 The Old Curiosity Shop | Old Curiosity Shop | Little Nell | Nell Trent
+2 Our Mutual Friend
+2 Dombey and Son | Dombey | Paul Dombey | Florence Dombey
+2 Martin Chuzzlewit | Chuzzlewit
+2 Barnaby Rudge
+2 The Mystery of Edwin Drood | Edwin Drood | Mystery of Edwin Drood | Drood
+2 Artful Dodger | The Artful Dodger | Dodger | Jack Dawkins
+2 Bill Sikes | Sikes
+2 Nancy
+2 Mr Bumble | Bumble
+2 Pip | Philip Pirrip
+2 Miss Havisham | Havisham
+2 Estella
+2 Magwitch | Abel Magwitch | Provis
+2 Joe Gargery | Joe
+2 Tiny Tim | Tim Cratchit
+2 Bob Cratchit | Cratchit | Cratchits
+2 Jacob Marley | Marley | Marley's Ghost
+2 Ghost of Christmas Past | Ghost of Christmas Present | Ghost of Christmas Yet to Come | Ghost of Christmas Future
+2 Uriah Heep | Heep
+2 Mr Micawber | Micawber | Wilkins Micawber
+2 Betsey Trotwood | Aunt Betsey
+2 Peggotty | Clara Peggotty | Dan Peggotty | Little Em'ly
+2 Steerforth | James Steerforth
+2 Agnes Wickfield | Agnes
+2 Sydney Carton | Carton
+2 Charles Darnay | Darnay
+3 Madame Defarge | Defarge
+3 Lucie Manette | Doctor Manette | Dr Manette
+3 Wackford Squeers | Squeers | Smike
+3 Sam Weller | Weller
+3 Quilp | Daniel Quilp
+3+ Esther Summerson | Lady Dedlock | Jarndyce / Jarndyce and Jarndyce | Mr Tulkinghorn / Tulkinghorn | Krook | Jo | Inspector Bucket | Mr Guppy | Harold Skimpole | Mrs Jellyby
+3+ Mr Gradgrind / Gradgrind / Thomas Gradgrind | Josiah Bounderby / Bounderby | Sissy Jupe | Stephen Blackpool
+3 Mrs Gamp | Sairey Gamp | Pecksniff | Seth Pecksniff
+3+ Mr Brownlow / Brownlow | Noah Claypole | Monks | Mrs Corney | Charley Bates
+3+ Mr Jaggers / Jaggers | Wemmick | Herbert Pocket | Pumblechook | Orlick | Biddy | Mrs Joe
+3+ Mr Murdstone / Murdstone | Dora Spenlow | Mr Dick | Traddles | Barkis | Mr Wickfield
+3 Mr Fezziwig | Fezziwig | Fred | Belle
+3+ Mr Turveydrop | Mr Sleary | Mrs Sparsit | Mr Merdle | Flora Finching | Arthur Clennam | Mr Pocket
+3 Barnaby | Grip | Grip the raven :: Barnaby Rudge's pet raven. Dickens owned a real one, also called Grip, which inspired Poe's poem.
+3+ Silas Wegg | Mr Boffin / Noddy Boffin | Bradley Headstone | Lizzie Hexam / Gaffer Hexam | Eugene Wrayburn | Jenny Wren | Mr Podsnap
+3 John Jasper | Rosa Bud | Neville Landless
+3 Mrs Jarley | Dick Swiveller | Sampson Brass | Sally Brass | Kit Nubbles
+3+ Mr Toots | Major Bagstock | Captain Cuttle | Walter Gay | Edith Granger | Mr Carker
+3+ Mr Tupman | Mr Snodgrass | Mr Winkle | Mr Jingle | Mrs Bardell | Fat Boy / Joe the fat boy
+3+ Vincent Crummles / Crummles | Ralph Nickleby | Newman Noggs | Cheeryble brothers | The Cheerybles | Madeline Bray | Kate Nickleby
+3 Tom Pinch | Mark Tapley | Montague Tigg | Jonas Chuzzlewit
+3 Sketches by Boz | Boz
+3 The Chimes | The Cricket on the Hearth | The Battle of Life | The Haunted Man | Christmas Books
+3 The Signal-Man | The Signalman | Signal-Man :: A ghost story: a railwayman haunted by a figure at the tunnel mouth. Dickens survived a real rail crash a year before.
+3+ A Child's History of England | American Notes | Pictures from Italy | The Uncommercial Traveller | Master Humphrey's Clock | Household Words | All the Year Round
+3+ Mr Dorrit / William Dorrit | Mrs Clennam | Rigaud / Blandois | Tite Barnacle | Circumlocution Office | Mr Meagles | Pet Meagles | Tattycoram | John Chivery | Pancks | Casby | Mrs General | Sparkler | Fanny Dorrit | Tip Dorrit / Tip | Edward Dorrit
+3+ Simon Tappertit | Dolly Varden | Gabriel Varden | Miggs | Lord George Gordon | Dennis the hangman | Sir John Chester | Hugh | Emma Haredale | Joe Willet | Mr Willet
+3+ Mrs Nickleby | Mr Mantalini | Madame Mantalini | Lord Frederick Verisopht | Sir Mulberry Hawk | Mr Lillyvick | Miss La Creevy | John Browdie | Fanny Squeers | Dotheboys Hall
+3+ Mr Venus | Bella Wilfer | John Harmon / John Rokesmith | Riderhood / Rogue Riderhood | Mr Veneering | Mrs Veneering | Lammle | Fledgeby | Riah | Sloppy | Betty Higden | Charley Hexam
+6 Mr F's Aunt :: In Little Dorrit, Flora Finching's late husband's aunt, who sits in silent malice and fires off lines such as "There's milestones on the Dover road!"
+6 The Marchioness :: A starved maid in The Old Curiosity Shop whom Dick Swiveller names the Marchioness, teaches cribbage, and finally marries.
+x Book | Novel | Victorian | Orphan | Workhouse | Ghost | Christmas | London | Dickensian :: Which book or character? The deep wants a name.
+x Sherlock Holmes | Jane Eyre | Heathcliff | Dorian Gray | Frankenstein | Dracula | Mr Darcy | Elizabeth Bennet | Tess | Middlemarch | Wuthering Heights | Vanity Fair :: Victorian, but not by Dickens.

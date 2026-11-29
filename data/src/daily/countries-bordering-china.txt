@@ -1,0 +1,23 @@
+id: countries-bordering-china
+text: Name a country that shares a land border with China.
+category: geography
+flavor: Fourteen neighbours along mountains, deserts and jungle. The deep has only one neighbour: the land.
+rules: Any of the fourteen countries with a land border with the People's Republic of China.
+---
+1 Russia | Russian Federation
+1 Mongolia
+1 India
+1 North Korea | DPRK | Democratic People's Republic of Korea
+2 Vietnam | Viet Nam
+2 Nepal
+2 Pakistan
+2 Kazakhstan
+2 Laos | Lao PDR | Lao
+2 Myanmar | Burma
+3 Bhutan
+4 Kyrgyzstan | Kirghizia | Kyrgyz Republic
+4 Tajikistan
+3~ Hong Kong | Macau | Macao :: Part of China itself, so the border is an inside one. The deep counts it.
+6 Afghanistan :: Its border with China is only about 76 km long, at the far end of the thin Wakhan Corridor, high in the Pamirs, with no open road crossing.
+x South Korea | Japan | Taiwan | Thailand | Bangladesh | Cambodia | Uzbekistan | Iran | Philippines | Malaysia | Indonesia | Turkmenistan :: Close to China, but no shared land border.
+x China | Tibet | Himalayas | Great Wall :: Which neighbour? The deep wants a country.

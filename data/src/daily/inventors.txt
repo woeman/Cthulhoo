@@ -1,0 +1,111 @@
+id: inventors
+text: Name a famous inventor.
+category: history
+flavor: Machines that should never have been built, built by people who could not stop themselves.
+rules: Anyone best known for inventing something, by full name or surname.
+---
+1 Thomas Edison | Edison | Thomas Alva Edison | Tom Edison
+1 Nikola Tesla | Tesla
+1 Alexander Graham Bell | Graham Bell | Bell | Alexander Bell
+1 Leonardo da Vinci | Da Vinci | Leonardo | Leonardo Da Vinci | DaVinci
+1 Wright brothers | Wright | Orville Wright | Wilbur Wright | Wrights | Orville and Wilbur Wright
+1 Benjamin Franklin | Franklin | Ben Franklin
+1 James Watt | Watt
+2 Henry Ford | Ford
+2 Johannes Gutenberg | Gutenberg | Johann Gutenberg
+2 Guglielmo Marconi | Marconi
+2 John Logie Baird | Logie Baird | Baird
+2 Tim Berners-Lee | Berners-Lee | Tim Berners Lee | Berners Lee
+2 Steve Jobs | Jobs | Steve Wozniak | Wozniak | Woz
+2 Archimedes
+2 Galileo | Galileo Galilei
+2 Isaac Newton | Newton
+2 Alfred Nobel | Nobel
+2 Karl Benz | Benz | Carl Benz | Bertha Benz
+2 Gottlieb Daimler | Daimler | Rudolf Diesel | Diesel
+2 George Stephenson | Stephenson | Robert Stephenson
+2 Richard Trevithick | Trevithick
+2 Isambard Kingdom Brunel | Brunel
+2 Samuel Morse | Morse
+2 Eli Whitney | Whitney
+2 Louis Braille | Braille
+2 Louis Pasteur | Pasteur
+2 Alexander Fleming | Fleming
+2 Marie Curie | Curie | Madame Curie
+2 Charles Babbage | Babbage
+2 Ada Lovelace | Lovelace
+2 Alan Turing | Turing
+2 James Dyson | Dyson
+2 Elon Musk | Musk
+2 Bill Gates | Gates
+2 Mark Zuckerberg | Zuckerberg
+2 Hedy Lamarr | Lamarr
+2 Grace Hopper | Hopper
+2 Wilhelm Röntgen | Wilhelm Roentgen | Roentgen | Röntgen | Rontgen
+2 Michael Faraday | Faraday
+2 Alessandro Volta | Volta
+2 Joseph Swan | Swan
+2 Hiram Maxim | Maxim
+2 Samuel Colt | Colt
+2 Richard Gatling | Gatling
+2 Mikhail Kalashnikov | Kalashnikov
+2~ J Robert Oppenheimer | Robert Oppenheimer | Oppenheimer :: More physicist than inventor, but the bomb was his doing. The deep shudders and allows it.
+2+ Lewis Latimer | Garrett Morgan | George Washington Carver / Carver | Madam C J Walker / Madam CJ Walker | Granville Woods | Elijah McCoy / McCoy / The real McCoy
+2 Philo Farnsworth | Farnsworth
+2 Percy Spencer | Spencer
+2 Willis Carrier | Carrier
+2 King Camp Gillette | Gillette
+2 Levi Strauss | Strauss
+2 Charles Goodyear | Goodyear
+2 John Boyd Dunlop | Dunlop
+2 Robert Bosch | Bosch
+2 Elmer Sperry | Sperry
+2 Joseph-Marie Jacquard | Jacquard
+2+ Louis Daguerre / Daguerre | Nicéphore Niépce | Niepce | William Fox Talbot / Fox Talbot | George Eastman / Eastman
+2 Lumière brothers | Lumiere brothers | Lumière | Lumiere | Auguste Lumière | Louis Lumière
+2 Montgolfier brothers | Montgolfier | Montgolfiers
+2 Igor Sikorsky | Sikorsky
+2 Frank Whittle | Whittle
+2 Robert Goddard | Goddard
+2 Wernher von Braun | Von Braun | Wernher Von Braun
+2+ Bi Sheng | Zhang Heng | Shen Kuo | Su Song
+2 Ibn al-Haytham | Alhazen | Abbas ibn Firnas | Ibn Firnas
+2 Heron of Alexandria | Hero of Alexandria | Hero | Heron | Ctesibius
+2 Blaise Pascal | Pascal | Gottfried Leibniz | Leibniz
+2+ Christiaan Huygens / Huygens | Antonie van Leeuwenhoek / Van Leeuwenhoek / Leeuwenhoek | Robert Hooke / Hooke
+2+ Evangelista Torricelli / Torricelli | Daniel Gabriel Fahrenheit / Fahrenheit | Anders Celsius / Celsius
+2 John Harrison | Harrison
+2+ James Hargreaves / Hargreaves | Richard Arkwright / Arkwright | Samuel Crompton / Crompton | Edmund Cartwright / Cartwright | John Kay / Kay | Thomas Newcomen / Newcomen | Abraham Darby / Darby | Henry Bessemer / Bessemer
+2+ Joseph Lister / Lister | Edward Jenner / Jenner | René Laennec / Laennec | Willem Einthoven / Einthoven
+2~ Thomas Crapper | Crapper ::
+2+ Alexander Cumming | John Harington / Harington
+2+ Martin Cooper / Cooper | Steve Sasson | Douglas Engelbart / Engelbart | Jack Kilby / Kilby | Robert Noyce / Noyce | Gordon Moore / Moore | Vint Cerf / Cerf | Bob Kahn | Linus Torvalds / Torvalds | Dennis Ritchie | Ken Thompson
+2+ Shigeru Miyamoto / Miyamoto | Gunpei Yokoi / Yokoi | Akio Morita / Morita | Soichiro Honda | Honda | Kiichiro Toyoda / Toyoda / Sakichi Toyoda | Momofuku Ando / Ando
+2+ Ruth Handler / Handler | Josephine Cochrane / Cochrane | Mary Anderson | Margaret Knight | Stephanie Kwolek / Kwolek | Bette Nesmith Graham | Marion Donovan | Patricia Bath | Ann Tsukamoto | Frances Gabe
+2 Laszlo Biro | László Bíró | Biro | Ladislao Biro
+2 Ole Kirk Christiansen | Christiansen | Godtfred Kirk Christiansen
+2~ Fred Hollows | Hollows :: An eye surgeon rather than an inventor, though his cheap lenses changed millions of lives. The deep sees the point.
+2 David Unaipon | Unaipon
+2 Lawrence Hargrave | Hargrave
+2 John Ridley | Ridley | Hugh Victor McKay | McKay | Sunshine Harvester
+2 Alfred Traeger | Traeger | Pedal radio
+2 Graeme Clark | Clark | Bionic ear | Cochlear implant
+2 David Warren | Warren | Black box | Flight recorder
+2 Lance Hill | Hills Hoist | Hill
+2 Edward Hallstrom | Hallstrom
+2 Ian Frazer | Frazer | Jian Zhou | Zhou | HPV vaccine
+2 Howard Florey | Florey
+2 Mervyn Victor Richardson | Victa | Richardson
+2 John O'Sullivan | O'Sullivan | WiFi | Wi-Fi :: CSIRO's team, with John O'Sullivan, patented a key piece of Wi-Fi. The deep connects.
+2 Ralph Sarich | Sarich | Orbital engine
+2 Arthur James Arnot | Arnot | Electric drill
+2 Henry Sutton | Sutton
+2 Louis Brennan | Brennan
+2 Mark Oliphant | Oliphant
+2 John Hopps | Hopps | Pacemaker
+3+ Hermann Hollerith / Hollerith | John Atanasoff | Konrad Zuse / Zuse | Tommy Flowers | J Presper Eckert | John Mauchly | John von Neumann / von Neumann | Claude Shannon / Shannon | William Shockley / Shockley | John Bardeen / Bardeen | Walter Brattain | Charles Kao | Willard Boyle | George Smith | Rudolf Hell | Paul Nipkow | Karl Ferdinand Braun / Braun | Reginald Fessenden / Fessenden | Lee de Forest / De Forest | Edwin Armstrong | Ernst Alexanderson | Valdemar Poulsen | Emile Berliner / Berliner | Oberlin Smith | Fritz Pfleumer
+3+ Denis Papin / Papin | Thomas Savery / Savery | Nicolas-Joseph Cugnot / Cugnot | John Fitch | Robert Fulton / Fulton | William Murdoch | Humphry Davy / Davy | Joseph Bramah / Bramah | Henry Maudslay / Maudslay | Joseph Whitworth | Elisha Otis / Otis | Walter Hunt | Elias Howe / Howe | Isaac Singer / Singer | Cyrus McCormick / McCormick | John Deere / Deere | Joseph Glidden / Glidden | Christopher Sholes / Sholes | Ottmar Mergenthaler | Linn Boyd Benton | Nathaniel Wyeth | Wallace Carothers / Carothers | Roy Plunkett | Leo Baekeland / Baekeland | Alexander Parkes / Parkes | John Wesley Hyatt | Fritz Haber / Haber | Carl Bosch
+6 Cai Lun :: A court eunuch of the Han dynasty who in 105 AD presented the emperor with paper made of bark, hemp, rags and old fishing nets.
+6 Ismail al-Jazari | Al-Jazari :: A 12th-century engineer from Mesopotamia whose Book of Knowledge of Ingenious Mechanical Devices drew a crankshaft, water clocks and a robot band.
+x Inventor | Scientist | Engineer | Genius | Mad scientist | Invention | Patent :: Who? The deep wants a name on the patent.
+x Doc Brown | Emmett Brown | Q | Wallace | Willy Wonka | Wonka | Tony Stark | Professor Frink | Dr Frankenstein | Victor Frankenstein | Caractacus Potts | Inspector Gadget | Gyro Gearloose :: A fictional tinkerer. The deep wants one who really built something.

@@ -1,0 +1,2111 @@
+# Name a creature that lives in the sea.
+
+Question id: `sea-creatures` · category: nature · source: `data/easy.json`
+
+Rules: Any animal that lives in the sea or the ocean, by its everyday name or its species. Seabirds that only feed there, and creatures of legend, don't count.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (2073 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (7)
+
+- Shark — Sharks | Great white | Great white shark | White shark | Hammerhead | Tiger shark | Bull shark | Shark fish | White pointer | Carcharodon | Carcharodon carcharias | Hammerhead Shark | Sphyrna | Galeocerdo | Galeocerdo cuvier | Zambezi shark | Carcharhinus leucas | White death | Great white pointer | Sphyrnidae | Tiger | Bull | Lake Nicaragua shark | Nicaragua shark | Bullie | River whaler
+- Whale — Whales | Blue whale | Humpback | Humpback whale | Sperm whale | Blue | Sibbald's rorqual | Sulphur-bottom | Sulphur-bottom whale | Balaenoptera musculus | Blue wail | Migaloo | Megaptera novaeangliae | Megaptera | Humphrey | Humpy | Humpie | Cachalot | Moby Dick | Sperm | Physeter macrocephalus | Spermaceti whale | Mocha Dick | Moby | Monstro | Physeter
+- Dolphin — Dolphins | Bottlenose dolphin | Porpoise | Delfin | Delphin | Dolfin | Dholphin | Olphin | Bottle-nosed Dolphin | Common Bottlenose Dolphin | Flipper | Bottlenose | Tursiops truncatus | Tursiops | Fungie | Moko | Monkey Mia dolphin | Port River dolphin | Bunbury dolphin | Porpoises | Porpus | Porpose
+- Octopus — Octopuses | Octopi | Octopusses | Octopodes | Octopod | Devil fish | Pulpo | Polpo | Tako | Octopoda | Occy | Occie | Baby octopus
+- Fish — Fishes
+- Jellyfish — Jellies | Box jellyfish | Bluebottle | Portuguese man o' war | Man o' war | Stinger
+- Crab — Crabs | Hermit crab | Mud crab | Blue swimmer | Carb | True crab | Brachyuran | Kekda | Hermit | Common hermit crab | Pagurus | Pagurus bernhardus | Paguridae | Paguroidea | Mangrove crab | Giant mud crab | Scylla | Scylla serrata | Muddy | Muddie | Muddies | Blue Swimmer Crab | Flower crab | Blue manna crab | Portunus pelagicus | Portunus armatus | Blue manna
+
+### Tier 2: common (28)
+
+- Starfish — Sea star | Sea stars
+- Seal — Seals | Fur seal | Elephant seal | Leopard seal | Southern elephant seal | Northern elephant seal
+- Sea lion — Sea lions
+- Turtle — Sea turtle | Turtles | Green turtle | Leatherback | Loggerhead | Hawksbill
+- Squid — Squids | Giant squid | Calamari | Calamar | Ika | Teuthid | Teuthida | Calamaris | Kalamari | Calamary | Architeuthis | Architeuthis dux
+- Lobster — Lobsters | Crayfish | Rock lobster | Crays | Clawed lobster | True lobster | Homarus | Nephropidae | Nephropid | Crawfish | Crawdad | Crawdaddy | Mudbug | Freshwater crayfish | Freshwater lobster | Écrevisse | Cambarus | Procambarus | Cherax | Orconectes | Faxonius | Spiny Lobster | Sea crayfish | Palinurid | Palinurus | Panulirus | Langosta | Langouste
+- Prawn — Prawns | Shrimp | Shrimps | Ebi | Camarones | Camaron | Caridean | Jumbo shrimp | Jhinga | Jheenga | Chingri | Udang | Gamba | Gambas | Penaeid | Penaeus | Penaeidae
+- Orca — Killer whale | Orcas | Willy | Free Willy | Shamu | Keiko | Tilikum | Orca whale | Orcinus orca | Killer | Old Tom | Lolita | Tokitae | Tahlequah | Luna | Springer | Corky | Killers of Eden | Eden killer whales | Southern resident | Southern resident killer whale | Transient orca | Bigg's killer whale | Type D orca | Ross Sea killer whale
+- Clownfish — Nemo | Anemonefish | Clowfish | Clown anemonefish | Ocellaris | Ocellaris clownfish | False percula | Percula | Percula clownfish | Orange clownfish
+- Stingray — Stingrays | Ray | Manta ray | Manta | Eagle ray | Rays | Giant manta | Oceanic manta | Reef manta | Mobula birostris
+- Seahorse — Seahorses
+- Eel — Eels | Moray | Moray eel | Elver | Glass eel | Eel fish
+- Tuna — Bluefin tuna | Tunny | Maguro | Tuna fish | Toro | Otoro | Atlantic bluefin | Southern bluefin tuna | Bluefin | Thunnus thynnus
+- Salmon — Grilse | Salmon fish | Smoked salmon | Lox | Gravlax | Gravadlax | Sake | Pacific salmon | Parr | Kelt | Alevin
+- Coral — Corals
+- Sea urchin — Urchin | Urchins | Sea egg
+- Oyster — Oysters | Mussel | Mussels | Clam | Clams | Scallop | Scallops | Cockle | Pipi | Pipis
+- Walrus — Walruses
+- Narwhal — Narwhals | Narwhale | Unicorn of the sea | Narwal | Monodon monoceros | Unicorn whale | Monodon
+- Manatee — Dugong | Sea cow
+- Sea anemone — Anemone | Anemones
+- Barracuda — Barracuda fish | Cuda | Great barracuda
+- Swordfish — Marlin | Sailfish | Broadbill | Marlin fish | Xiphias | Xiphias gladius
+- Pufferfish — Blowfish | Toadfish | Puffer | Fugu | Globefish | Balloonfish | Oyster toadfish
+- Sardine — Sardines | Anchovy | Anchovies | Pilchard | Sardine fish | Pacific sardine | Iwashi | Mathi | Chaala | Oil sardine | Indian oil sardine | Anchovie | Anchovy fish | Northern anchovy | Boquerones | Nethili | Kozhuva
+- Cod — Codfish | Atlantic cod | Saltfish | Bacalao | Bacalhau | Baccalà | Stockfish | Klippfisk | Clipfish | Lutefisk | Cabillaud | Morue | Tara
+- Snapper — Squire | Snapper fish | Pink snapper | Tamure | Pagrus auratus
+- Barramundi — Barra | Asian sea bass | Bhetki | Bekti | Giant perch | Barramundi fish
+
+### Tier 3: known to fans (27)
+
+- Sea slug — Nudibranch | Sea hare
+- Sea cucumber — Sea cucumbers | Beche-de-mer
+- Cuttlefish — Cuttle | Sepia | Inkfish | Cuttlebone | Sepiida
+- Nautilus — Nautiluses | Pearly nautilus | Chambered nautilus | Nautilus pompilius | Palau nautilus | Bellybutton nautilus | Crusty nautilus | Allonautilus
+- Krill — Euphausiid | Euphausiacea
+- Plankton — Zooplankton | Copepod | Copepoda | Cyclopoid
+- Sea otter — Otter
+- Sea snake — Sea snakes | Sea krait
+- Sponge — Sponges | Sea sponge
+- Barnacle — Barnacles | Cirripede | Cirripedia
+- Anglerfish — Angler | Anglefish | Deep-sea anglerfish | Deep sea angler | Sea devil | Ceratioid | Fish with a light | Fish with a light on its head | Fish with the light | Fish with a lantern | Finding Nemo anglerfish
+- Sunfish — Ocean sunfish | Mola | Mola mola | Sunny
+- Flounder — Flatfish | Sole | Plaice | Halibut | Turbot | European plaice | Pleuronectes platessa | Common sole | Sole fish | Atlantic halibut | Pacific halibut | Halibut fish | European flounder | Platichthys flesus | Hirame | Karei
+- Mackerel — Herring | Atlantic mackerel | Saba | Mackerel fish | Kipper | Bloater | Atlantic herring | Silver darling | Herring fish | Sild | Red herring | Rollmop | Matjes | Buckling | Pacific herring | Nishin
+- Grouper — Groper | Grouper fish
+- Parrotfish
+- Lionfish — Turkeyfish
+- Stonefish
+- Blue-ringed octopus — Hapalochlaena | Hapalochlaena lunulata | Blue ring | Blue ringed | Blue ring octopus | Blue ringer
+- Whale shark — Rhincodon | Rhincodon typus | Rhincodontidae
+- Beluga — Beluga whale | Beluga Sturgeon | Huso | Great sturgeon | White Whale | Sea Canary | Belukha | Delphinapterus leucas | Hvaldimir | Belooga | Baby beluga
+- Minke whale — Fin whale | Right whale | Southern right whale | Grey whale | Bowhead | Gray Whale | Grey | Gray | Eschrichtius robustus | Minke | Common Minke Whale | Lesser rorqual | Little piked whale | Piked whale | Balaenoptera acutorostrata | Finback | Finback Whale | Fin | Razorback | Common rorqual | Herring whale | Balaenoptera physalus | Eubalaena | Bowhead Whale | Greenland Right Whale | Greenland whale | Arctic whale | Polar whale | Arctic right whale | Balaena mysticetus | Eubalaena australis | Southern right
+- Abalone — Paua
+- Limpet — Limpets | Periwinkle | Whelk | Sea snail | Cowrie | Conch | Snailfish | Striped seasnail | Liparis | Liparid | Mariana snailfish | Hadal snailfish | Pseudoliparis | Bumpy snailfish | Dark snailfish | Sleek snailfish
+- Sea dragon — Leafy sea dragon | Weedy sea dragon
+- Flying fish
+- Moon jelly — Lion's mane jellyfish | Irukandji
+
+### Tier 4: obscure (372)
+
+- Giant isopod — Giant deep-sea isopod | Bathynomus | Bathynomus giganteus | Bathynomus jamesi | Isopod | Giant slater | Giant woodlouse | Giant pill bug | Giant roly poly | Giant sea louse
+- Vampire squid — Vampyroteuthis | Vampire Squid from Hell | Vampyroteuthis infernalis | Vampyromorph
+- Viperfish — Gulper eel | Dragonfish | Fangtooth | Sloane's viperfish | Pacific viperfish | Chauliodus | Fangtooth fish | Common fangtooth | Ogrefish | Anoplogaster | Pelican eel | Pelican gulper | Umbrella-mouth gulper | Gulper | Eurypharynx | Whiptail gulper | Saccopharynx | Scaly dragonfish | Black dragonfish | Barbeled dragonfish | Deep-sea dragonfish | Stomiid
+- Coelacanth — Latimeria | West Indian Ocean coelacanth | Latimeria chalumnae | Gombessa | Living fossil | Old fourlegs | Dinofish
+- Hagfish — Slime eel
+- Oarfish — King of herrings | Giant oarfish | Regalecus | Doomsday fish | Earthquake fish | Messenger from the Sea God's Palace
+- Siphonophore — Hula skirt siphonophore | Erenna
+- Sea pen — Sea pens
+- Sea lily — Feather star | Crinoid | Stalked crinoid
+- Tube worm — Giant tube worm | Riftia | Riftia pachyptila
+- Mantis shrimp — Stomatopod | Stomatopoda | Thumb splitter | Prawn killer | Shako | Squilla | Squilla mantis | Mantis prawn
+- Horseshoe crab
+- Basking shark — Megamouth shark | Goblin shark | Greenland shark | Basking | Cetorhinus | Cetorhinus maximus | Gurry shark | Grey shark | Greenland sleeper | Somniosus microcephalus | Goblin | Mitsukurina | Megamouth | Megachasma | Cetorhinidae | Mitsukurina owstoni | Mitsukurinidae | Greenland | Megachasma pelagios
+- Trout fish
+- Haddock — Finnan haddie | Haddock fish | Arbroath smokie | Smokie
+- Common carp — Carps | Carp fish | Ghost carp | Cyprinus carpio
+- Northern pike — Jack pike | Pike fish
+- Bass — Bass fish
+- Hake — European hake | Cape hake | Hake fish | Merluza | Merlu | Merluzzo
+- Pollock — Pollack | Alaska pollock | Walleye pollock | Atlantic pollock | Pollock fish
+- Sea Bass — European sea bass | Branzino | Loup de mer | Lubina | Spigola | Suzuki
+- Perch — European perch | Perch fish | Redfin | Redfin perch
+- Minnow
+- Guppy — Guppy fish | Guppie | Poecilia reticulata
+- Piranha — Red-bellied piranha | Pirahna | Piranha fish
+- Angelfish — Freshwater angelfish | Marine angelfish | Scalare
+- Koi — Koi carp | Nishikigoi | Koi fish
+- Tilapia — St Peter's fish | Tilapia fish | Nile tilapia | Mozambique tilapia | Red tilapia | Oreochromis
+- Sturgeon — Sturgeon fish
+- Monkfish — Goosefish | Lophius | Lotte | Anko
+- Rainbow Trout — Rainbow | Steelhead | Steelhead trout
+- Electric Eel — Electric knifefish
+- Neon Tetra — Neon | Neon Tetra fish
+- Megalodon — Otodus megalodon | Otodus | Carcharocles | Carcharocles megalodon | Meg
+- Whiting — Whiting fish
+- Coley — Saithe | Coalfish
+- Ling — Common ling
+- Bream — Common bream | Bronze bream | Bream fish
+- Roach
+- Tench
+- Chub
+- Dace
+- Barbel
+- Stickleback — Three-spined stickleback | Tiddler
+- Grayling
+- Char — Charr
+- Arctic Char — Arctic charr | Torgoch
+- Zander — Pikeperch | Sander
+- Wels Catfish — Wels | Sheatfish
+- Channel Catfish — Channel cat | Ictalurus punctatus
+- Brown Trout
+- Sea Trout — Sewin | Peal | Salmon trout | Finnock
+- Brook Trout — Brookie | Brook char | Brook charr | Salvelinus fontinalis
+- Lake Trout — Laker | Mackinaw | Togue
+- Cutthroat Trout — Cutthroat
+- Atlantic Salmon
+- Sockeye Salmon — Sockeye | Red salmon | Blueback
+- Chinook Salmon — Chinook | King salmon | Spring salmon | Tyee
+- Coho Salmon — Coho | Silver salmon
+- Yellowfin Tuna — Yellowfin | Ahi
+- Skipjack Tuna — Skipjack | Katsuo | Aku
+- Albacore — Albacore tuna | Longfin tuna
+- Bonito
+- Sprat — Brisling
+- Whitebait
+- Shad — Allis shad | Twaite shad | American shad
+- Smelt — Sparling | Rainbow smelt
+- Hilsa — Ilish | Hilsa shad | Hilsa fish
+- Pomfret — Silver pomfret | Black pomfret | Paplet | Pomfret fish | Rupchanda | Avoli
+- Rohu — Rui | Rohu carp | Rohu fish
+- Mahseer — Golden mahseer | Mahseer fish
+- Bombay Duck — Bombil | Bummalo | Loitta
+- Pangasius — Basa | Basa fish | Swai | Swai fish | Tra | Iridescent shark | Pangasius fish | Pangas
+- Snakehead — Murrel | Snakehead fish
+- Murray Cod
+- Flathead — Dusky flathead
+- Goliath Grouper
+- Red Snapper — Huachinango
+- Mullet — Grey mullet | Striped mullet | Flathead mullet | Mullet fish | Thick-lipped grey mullet | Thin-lipped grey mullet | Golden grey mullet | Flathead grey mullet
+- Red Mullet — Surmullet | Rouget
+- Gurnard — Red gurnard | Grey gurnard | Tub gurnard | Sea robin
+- Wrasse
+- Blenny — Montagu's blenny
+- Goby — Gobies | Rock goby | Black goby | Common goby | Painted goby
+- Mudskipper
+- John Dory — Dory
+- Dogfish — Rock salmon | Huss | Lesser spotted dogfish | Rock eel | Small-spotted catshark | Lesser-spotted catshark | Scyliorhinus canicula | Dogfish shark
+- Conger Eel — Conger | Anago
+- Lamprey — Lampreys
+- Lungfish
+- Blobfish — Psychrolutes | Smooth-head blobfish
+- Scorpionfish — Rascasse
+- Mahi-mahi — Mahi | Dorado | Dolphinfish | Mahi-mahi fish
+- Butterflyfish
+- Triggerfish
+- Boxfish — Spotted boxfish | Yellow boxfish
+- Surgeonfish
+- Tang
+- Blue Tang — Regal tang | Palette surgeonfish | Hippo tang
+- Remora — Suckerfish | Sharksucker
+- Pipefish — Snake pipefish | Greater pipefish | Worm pipefish
+- Largemouth Bass — Bigmouth bass | Black bass | Bucketmouth | Largemouth | Micropterus salmoides
+- Smallmouth Bass — Smallie | Bronzeback | Smallmouth | Micropterus dolomieu
+- Striped Bass — Striper
+- Bluegill
+- Crappie — Calico bass | Papermouth | White crappie | Black crappie | Sac-a-lait
+- Walleye — Walleyed pike
+- Muskellunge — Musky | Muskie | Maskinonge
+- Gar
+- Alligator Gar
+- Paddlefish — Spoonbill | Polyodon
+- Bluefish — Tailor | Elf
+- Snook — Robalo
+- Tarpon — Tarpon fish
+- Bonefish
+- Amberjack — Greater amberjack | Kampachi | Kanpachi
+- Yellowtail — Yellowtail kingfish | Hamachi | Buri | Japanese amberjack
+- Trevally
+- Kingfish
+- Wahoo — Ono
+- Rockfish
+- Redfish — Norway haddock | Golden redfish
+- Mako Shark — Mako | Isurus
+- Nurse Shark — Ginglymostoma
+- Thresher Shark — Thresher | Alopias
+- Skate — Common skate | Skate wing
+- Electric Ray — Torpedo ray | Numbfish | Torpedo | Atlantic torpedo | Pacific electric ray | Marbled electric ray | Lesser electric ray
+- Sawfish
+- Cichlid — Cichlid fish | African cichlid
+- Tetra — Tetra fish
+- Betta — Siamese fighting fish | Fighting fish | Beta | Beta fish | Betta fish
+- Discus — Discus fish
+- Oscar — Oscar fish
+- Molly — Molly fish | Black molly | Sailfin molly | Dalmatian molly
+- Platy — Platy fish
+- Danio — Danio fish
+- Zebrafish — Zebra danio
+- Barb
+- Gourami — Gourami fish
+- Pleco — Plec | Plecostomus | Sailfin pleco | Suckermouth catfish | Pleco fish
+- Loach
+- Archerfish
+- Arowana — Asian arowana | Silver arowana | Arowana fish | Bonytongue | Osteoglossum
+- Arapaima — Pirarucu | Arapaima fish
+- Pacu
+- Mirror Carp
+- Grass Carp — White amur | Ctenopharyngodon
+- Orange Roughy — Slimehead | Roughy | Red roughy | Deep sea perch
+- Nile Perch — Lake Victoria perch | Lates niloticus
+- Whitefish — Lake whitefish
+- Garfish — Garpike
+- Dover Sole
+- Lemon Sole
+- Sea Bream — Gilt-head bream | Dorade | Dorada | Porgy | Red sea bream | Tai | Gilthead | Gilthead seabream | Blackspot seabream | Red bream | Daurade | Orata | Madai
+- Blue Marlin
+- Lanternfish — Myctophid
+- Bony Fish — Osteichthyes | Osteichthyan
+- Megadon — Megalon | Megladan | Megladone | Megladons | Megaladons
+- Nurse — Ginglymostoma cirratum | Ginglymostomatidae
+- Blue whaler
+- Lemon — Negaprion brevirostris
+- Alopias vulpinus — Common thresher | Fox shark | Alopiidae
+- Sphyrna mokarran
+- Carcharhinus melanopterus — Reef shark | Reef sharks | Reefie
+- Triaenodon obesus — Triaenodon
+- Orectolobidae — Wobbie
+- Squatina — Angel | Squatinidae | Squatina squatina
+- Leopard — Triakis semifasciata | Triakis
+- Zebra — Stegostoma | Stegostoma tigrinum | Stegostoma fasciatum
+- Cigar Shark — Isistius brasiliensis
+- Frilled — Chlamydoselachus anguineus
+- Carcharias — Sand shark | Spotted ragged-tooth shark | Odontaspididae | Grey nurses | Gray nurse | Ragged tooth
+- Squalidae — Dog shark
+- Whitetip shark
+- Carcharhinus falciformis
+- Dusky — Carcharhinus obscurus | Black whaler | Dusky whaler
+- Sandbar — Carcharhinus plumbeus | Brown shark | Thickskin shark
+- Lamna nasus — Lamna
+- Lamna ditropis
+- Hexanchus griseus — Hexanchidae
+- Notorynchus cepedianus — Notorynchus | Broadnose sevengill
+- Heterodontus francisci
+- Heterodontus portusjacksoni — PJ | PJ shark
+- Hemiscyllium ocellatum — Epaulet shark
+- Bamboo — Hemiscylliidae | Longtail carpet shark
+- Orectolobiformes
+- Scyliorhinidae
+- Cephaloscyllium ventriosum — Cephaloscyllium
+- Lantern — Etmopteridae
+- Sleeper — Somniosidae
+- Centrophorus — Centrophorus granulosus | Centrophoridae
+- Pristiophoridae
+- Squalus
+- Mustelus — Mustelus mustelus | Common smooth-hound
+- Galeorhinus galeus — Galeorhinus | Snapper shark | Schoolie
+- Sphyrna tiburo
+- Sphyrna lewini
+- Sphyrna zygaena
+- Eusphyra blochii — Eusphyra
+- Galápagos — Carcharhinus galapagensis
+- Grey Reef — Carcharhinus amblyrhynchos | Blacktail reef shark
+- Caribbean Reef — Carcharhinus perezi
+- Spinner
+- Carcharhinus brachyurus — Bronzy
+- Blue pointer — Bonito shark
+- Isurus paucus
+- Alopias superciliosus — Bigeye thresher shark
+- Alopias pelagicus — Pelagic thresher shark
+- Pseudocarcharias kamoharai — Pseudocarcharias
+- Dalatias licha — Dalatias | Dalatiidae
+- Whaler Shark — Carcharhinidae | Whaler
+- Cretoxyrhina mantelli
+- Hybodont
+- Carcharhinus albimarginatus
+- Heterodontiformes — Heterodontidae
+- Lamnidae — Lamniformes
+- Pilot Whale — Pothead Whale | Pilot | Globicephala | Caaing whale | Ca'ing whale
+- Harbour Porpoise — Harbor Porpoise | Common Porpoise | Phocoena phocoena | Puffing pig | Herring hog | Mereswine
+- Pink River Dolphin — Amazon River Dolphin | Boto | Amazon Dolphin | Pink Dolphin | Inia geoffrensis | Inia | Bouto | Bufeo
+- River Dolphin
+- Sei Whale — Sei | Coalfish whale | Pollack whale | Rudolphi's rorqual | Balaenoptera borealis | Say whale
+- Baleen Whale — Baleen | Mysticete | Mysticeti
+- Toothed Whale — Odontocete | Odontoceti | Toothed
+- Beaked Whale — Ziphiid | Mesoplodon | Mesoplodont whale
+- Cuvier's Beaked Whale — Goose-beaked Whale | Cuvier's whale | Cuvier's | Ziphius cavirostris | Ziphius
+- Bryde's Whale — Tropical Whale | Bryde's | Balaenoptera brydei
+- Pygmy Sperm Whale — Kogia breviceps | Kogia | Pygmy sperm
+- Dwarf Sperm Whale — Kogia sima
+- Spinner Dolphin — Long-snouted spinner dolphin | Stenella longirostris
+- Common Dolphin — Short-beaked Common Dolphin | Long-beaked Common Dolphin | Saddleback dolphin | Delphinus delphis | Delphinus
+- Risso's Dolphin — Grampus | Risso's | Grey grampus | Grampus griseus | Pelorus Jack
+- Dusky Dolphin — Lagenorhynchus obscurus
+- Hector's Dolphin — Hector's | Upokohue | Cephalorhynchus hectori
+- Maui Dolphin — Popoto
+- Irrawaddy Dolphin — Irrawaddy | Orcaella brevirostris | Pesut | Mahakam river dolphin
+- Vaquita — Gulf of California Porpoise | Phocoena sinus | Cochito | Panda of the sea
+- False Killer Whale — Pseudorca | Pseudorca crassidens | False killer
+- Pygmy Killer Whale — Slender blackfish | Feresa
+- Melon-headed Whale — Electra dolphin | Many-toothed blackfish | Little killer whale | Peponocephala
+- Spotted Dolphin
+- Striped Dolphin — Striped | Euphrosyne dolphin | Blue-white dolphin
+- White-sided Dolphin
+- White-beaked Dolphin — Squidhound
+- Commerson's Dolphin — Commerson's | Skunk dolphin | Panda dolphin | Piebald dolphin
+- Dall's Porpoise — Dall's | Phocoenoides dalli
+- Finless Porpoise — Neophocaena | East Asian finless porpoise
+- Baiji — Yangtze River Dolphin | Chinese River Dolphin | Baiji dolphin | Yangtze dolphin | Lipotes | Lipotes vexillifer | Whitefin dolphin | Goddess of the Yangtze
+- Ganges River Dolphin — Susu | South Asian River Dolphin | Ganges dolphin | Shushuk | Gangetic dolphin | Platanista
+- Indus River Dolphin — Indus dolphin | Bhulan | Platanista minor
+- Humpback Dolphin — Hump-backed dolphin | Sousa | Tin Can Bay dolphin
+- Rough-toothed Dolphin — Steno bredanensis
+- Fraser's Dolphin — Fraser's | Sarawak dolphin | Shortsnout dolphin
+- Right Whale Dolphin
+- Pygmy Right Whale — Caperea | Caperea marginata | Pygmy right
+- Omura's Whale — Omura's
+- Rice's Whale — Rice's | Balaenoptera ricei
+- Basilosaurus
+- Ambulocetus
+- Pakicetus
+- North Atlantic Right Whale — Northern Right Whale | Atlantic right whale | Eubalaena glacialis | Black right whale
+- Rorqual
+- Oceanic dolphin — Delphinid | Delphinidae
+- Colossal Squid — Mesonychoteuthis | Mesonychoteuthis hamiltoni | Antarctic cranch squid
+- Giant Pacific Octopus — Enteroctopus | North Pacific Giant Octopus | Giant Octopus | Enteroctopus dofleini | GPO
+- Dumbo Octopus — Dumbo | Grimpoteuthis
+- Mimic Octopus — Thaumoctopus | Thaumoctopus mimicus
+- Humboldt Squid — Jumbo Squid | Red Devil | Dosidicus | Dosidicus gigas | Jumbo flying squid
+- Argonaut — Argonauta | Paper Nautilus | Argonauta argo | Greater argonaut | Knobbed argonaut
+- Emperor nautilus
+- Flamboyant Cuttlefish — Metasepia | Metasepia pfefferi
+- Bobtail Squid — Sepiolid | Dumpling squid
+- Firefly Squid — Sparkling Enope Squid | Hotaru-ika | Watasenia | Watasenia scintillans
+- Common Octopus — Octopus vulgaris
+- Common Cuttlefish — Sepia officinalis | European cuttlefish
+- Glass Squid — Cranchiid | Cranchiid Squid
+- Ammonite — Ammonoid
+- Belemnite — Belemnoid
+- Woodlouse — Woodlice | Slater | Sow bug | Chiggy pig | Cheesy bug | Cheeselog | Oniscidea | Granny grey | Gramersow | Grammersow | Chucky pig | Chisel pig | Wood pig | Wood bug | Butcher boy | Butchy boy | Boat-builder | Hog-louse | Potato bug
+- King Crab — Alaskan king crab | Alaska king crab | Lithodid | Paralithodes
+- Langoustine — Norway lobster | Dublin Bay prawn | Scampi | Cigala | Nephrops | Nephrops norvegicus
+- European Lobster — Common lobster | Homard | Homarus gammarus | Bogavante
+- American Lobster — Maine lobster | Atlantic lobster | Canadian lobster | Northern lobster | Homarus americanus
+- Spider Crab — European spider crab | Spiny spider crab | Maja | Maja squinado | Majid | Majidae
+- Japanese Spider Crab — Giant spider crab | Taka-ashi-gani | Macrocheira | Macrocheira kaempferi
+- Snow Crab — Queen crab | Zuwaigani | Opilio | Chionoecetes opilio
+- Blue Crab — Atlantic blue crab | Chesapeake blue crab | Maryland blue crab | Soft-shell crab | Callinectes | Callinectes sapidus
+- Dungeness Crab — Dungeness | Metacarcinus magister | Cancer magister
+- Brown Crab — Edible crab | Cromer crab | Cancer pagurus
+- Shore Crab — Green crab | European green crab | Common shore crab | Carcinus | Carcinus maenas
+- Fiddler Crab — Fiddler | Uca
+- Coconut Crab — Robber crab | Palm thief | Birgus | Birgus latro
+- Christmas Island Red Crab — Christmas Island crab | Red crab | Gecarcoidea natalis | Christmas crab
+- Pistol Shrimp — Snapping shrimp | Alpheus | Alpheid | Alpheidae
+- Tiger Prawn — Black tiger prawn | Giant tiger prawn | Tiger shrimp | Black tiger shrimp | Sugpo | Bagda chingri | Penaeus monodon
+- King Prawn — King shrimp | Western king prawn | Eastern king prawn | Melicertus
+- Brine Shrimp — Sea monkey | Sea-Monkeys | Artemia | Artemia salina
+- Tadpole Shrimp — Triops | Shield shrimp | Notostracan | Notostraca | Triops cancriformis | Triops longicaudatus | Lepidurus
+- Water Flea — Daphnia | Daphnia magna | Daphnia pulex | Cladoceran | Cladocera
+- Isopoda
+- Pill Woodlouse — Pill bug | Roly-poly | Rolly polly | Rollie pollie | Doodlebug | Armadillo bug | Common pill woodlouse | Armadillidium | Armadillidium vulgare | Roll up bug | Armadillidiidae
+- Sandhopper — Beach hopper | Sand flea | Beach flea | Sea flea | Talitrid | Talitrus | Talitrus saltator | Orchestia
+- Goose Barnacle — Gooseneck barnacle | Percebes | Stalked barnacle | Lepas | Pollicipes | Pollicipes pollicipes
+- Red King Crab — Kamchatka crab | Russian king crab | Tarabagani | Paralithodes camtschaticus
+- Stone Crab — Florida stone crab | Menippe | Menippe mercenaria
+- Ghost Crab — Atlantic ghost crab | Horn-eyed ghost crab | Ocypode
+- Sand Crab — Mole crab | Emerita
+- Velvet Crab — Velvet swimming crab | Devil crab | Necora | Necora puber
+- Chinese Mitten Crab — Mitten crab | Hairy crab | Shanghai hairy crab | Eriocheir | Eriocheir sinensis
+- Sally Lightfoot Crab — Sally Lightfoot | Grapsus | Grapsus grapsus
+- Pea Crab — Oyster crab | Pinnotheres | Pinnotherid
+- Decorator Crab
+- Land Crab — Blue land crab | Gecarcinid | Cardisoma | Cardisoma guanhumi
+- Land Hermit Crab — Caribbean hermit crab | Purple pincher | Coenobita
+- Soldier Crab — Blue soldier crab | Mictyris
+- Squat Lobster — Galatheid | Galathea | Munida | Lobster krill | Langostino | Langostino lobster
+- Slipper Lobster — Shovel-nosed lobster | Flathead lobster | Spanish lobster | Scyllarid | Scyllarides | Bug
+- Moreton Bay Bug — Bay bug | Bay lobster | Thenus | Thenus orientalis | Moreton bug
+- Balmain Bug — Ibacus | Ibacus peronii
+- Blue Lobster
+- Signal Crayfish — American signal crayfish | Pacifastacus | Pacifastacus leniusculus
+- White-clawed Crayfish — Atlantic stream crayfish | Native crayfish | Austropotamobius | Austropotamobius pallipes
+- Red Swamp Crayfish — Louisiana crayfish | Louisiana crawfish | Cajun crawfish | Red swamp crawfish | Procambarus clarkii
+- Marbled Crayfish — Marmorkrebs | Procambarus virginalis
+- Yabby — Yabbie | Common yabby | Cherax destructor
+- Marron — Cherax cainii | Cherax tenuimanus | Hairy marron | Smooth marron
+- Tasmanian Giant Freshwater Crayfish — Giant freshwater crayfish | Tasmanian giant crayfish | Astacopsis | Astacopsis gouldi | Tassie giant crayfish | Tassie giant freshwater crayfish
+- Peacock Mantis Shrimp — Harlequin mantis shrimp | Clown mantis shrimp | Odontodactylus | Odontodactylus scyllarus
+- Cleaner Shrimp — Lysmata
+- Ghost Shrimp — Glass shrimp | Burrowing ghost shrimp | Callianassa | Nipper | Pink nipper | Ghost nipper | Bass yabby | Trypaea | Trypaea australiensis
+- Cherry Shrimp — Red cherry shrimp | Neocaridina | Neocaridina davidi
+- Amano Shrimp — Yamato shrimp | Caridina multidentata
+- Banana Prawn — Fenneropenaeus merguiensis | Penaeus merguiensis
+- Whiteleg Shrimp — Whiteleg prawn | Pacific white shrimp | White shrimp | Vannamei | Litopenaeus vannamei | Penaeus vannamei
+- Brown Shrimp — Common shrimp | Sand shrimp | Morecambe Bay shrimp | Crangon | Crangon crangon
+- Northern Prawn — Northern shrimp | Cold-water prawn | Cold-water shrimp | Greenland prawn | Amaebi | Sweet shrimp | Pandalus borealis
+- Spot Prawn — Spot shrimp | Pandalus platyceros
+- Giant Freshwater Prawn — Giant river prawn | Malaysian prawn | Golda chingri | Macrobrachium | Macrobrachium rosenbergii | Freshwater prawn | River prawn
+- Skeleton Shrimp — Caprellid | Caprella
+- Fairy Shrimp — Anostracan | Anostraca | Streptocephalus | Branchinecta
+- Ostracod — Ostracode | Ostracoda | Seed shrimp | Mussel shrimp
+- Antarctic Krill — Euphausia superba
+- Amphipod — Amphipoda | Scud | Side-swimmer
+- Freshwater Shrimp — Freshwater scud | Gammarus | Gammarus pulex
+- Cyclops
+- Sea Louse — Sea lice | Salmon louse | Salmon lice | Lepeophtheirus | Lepeophtheirus salmonis | Caligus | Louse | Lice
+- Acorn Barnacle — Rock barnacle | Balanus | Semibalanus | Semibalanus balanoides
+- Sea Slater — Wharf roach | Sea roach | Sea cockroach | Rock louse | Rock slater | Ligia | Ligia oceanica
+- Tongue-eating Louse — Tongue-eating isopod | Tongue biter | Cymothoa | Cymothoa exigua
+- Decapod — Decapoda
+- Mr Blobby — Mister Blobby | Blob sculpin | Western blobfish | Mr Blobby the blobfish
+- Silver hatchetfish
+- Fish with a see-through head — See-through head fish | Transparent head fish
+- Sea Pig — Scotoplanes
+- Zombie Worm — Osedax | Bone-eating worm | Bone-eating snot-flower | Boneworm | Bone-eating snot-flower worm
+- Swallower
+- Stoplight fish — Rat-trap fish
+- Deepest fish
+- Abyssal spiderfish
+- Abyssal grenadier — Giant grenadier | Whiptail | Pacific grenadier
+- Roughie
+- Lampris
+- Pompeii Worm — Alvinella
+- Atolla Jellyfish — Atolla | Coronate jellyfish | Alarm jellyfish | Crown jellyfish | Crown jelly
+- Deep-sea Coral — Cold-water coral | Deep-water coral | Lophelia | Gorgonian | Gorgonians | Sea fan
+- Venus's Flower Basket — Venus flower basket | Euplectella
+- Glass Sponge — Hexactinellid
+- Scaly-foot Snail — Scaly-foot gastropod | Volcano snail | Sea pangolin | Chrysomallon
+- Blind shrimp — Hydrothermal vent shrimp
+- Munidopsis
+- Sea Spider — Pycnogonid
+- Headless Chicken Monster — Headless chicken fish | Swimming sea cucumber | Enypniastes | Headless chicken | Pink see-through fantasia
+- Giant Phantom Jelly — Stygiomedusa | Phantom jellyfish
+
+### Tier 5: expert (1638)
+
+- Immortal jellyfish — Turritopsis
+- Brill
+- Dab — Common dab | Limanda limanda
+- Rudd
+- Gudgeon
+- Bleak
+- Ide — Orfe | Golden orfe
+- Ruffe — Pope
+- Burbot — Eelpout | Freshwater cod
+- Pacific Cod
+- Blue Whiting
+- Megrim
+- Fluke — Summer flounder
+- Greenland Halibut — Greenland turbot | Black halibut
+- Tonguefish — Tongue sole
+- Pink Salmon — Humpback salmon
+- Chum Salmon — Chum | Dog salmon | Keta | Keta salmon
+- Golden Trout
+- Bull Trout
+- Dolly Varden
+- Huchen — Danube salmon
+- Taimen — Siberian taimen
+- Cisco — Lake herring | Tullibee
+- Bigeye Tuna — Bigeye | Thunnus obesus
+- Menhaden
+- Alewife
+- Capelin — Shishamo
+- Sand Eel — Sand lance | Launce | Lesser sand eel | Greater sand eel
+- Catla — Katla | Catla fish
+- Spanish Mackerel — Seer fish | Surmai | Narrow-barred Spanish mackerel | Seer | Vanjaram | Neymeen
+- Indian Mackerel — Bangda | Ayala | Ayila
+- King Mackerel
+- Horse Mackerel — Scad | Jack mackerel | Aji | Maasbanker
+- Ribbonfish — Hairtail | Cutlassfish | Belt fish
+- Threadfin — Indian threadfin | Rawas | Indian salmon | Threadfin salmon | King threadfin | Blue threadfin | Paradise threadfin | Mango fish | Topse
+- Walking Catfish — Magur
+- Goonch
+- Mekong Giant Catfish — Giant Mekong catfish
+- Blue Catfish — Blue cat | Ictalurus furcatus
+- Flathead Catfish — Flathead cat | Mudcat | Shovelhead | Yellow cat | Pylodictis olivaris
+- Redtail Catfish
+- Bullhead — Miller's thumb | Bullhead catfish | Brown bullhead | Yellow bullhead | Black bullhead | Horned pout
+- Sculpin — Fathead sculpin
+- Lumpsucker — Lumpfish
+- Weever — Weever fish | Lesser weever | Greater weever
+- Dragonet
+- Mandarinfish — Mandarin dragonet
+- Butterfish — Gunnel
+- Wolffish — Atlantic wolffish | Seawolf | Rock turbot | Anarhichas lupus
+- Wolf Eel
+- Garden Eel
+- Ribbon Eel
+- Japanese Eel — Unagi
+- European Eel
+- American Eel
+- Sea Lamprey
+- Chimaera — Chimera | Ratfish | Ghost shark | Longnose chimaera
+- Australian Lungfish — Queensland lungfish | Neoceratodus | Neoceratodus forsteri
+- Bichir — Dinosaur eel
+- Bowfin — Choupique | Grinnel | Mudfish | Amia calva
+- Longnose Gar
+- Yellow Perch
+- Pickerel — Chain pickerel
+- Sauger
+- White Bass
+- Black Sea Bass
+- Peacock Bass — Tucunaré
+- Pumpkinseed
+- Red Drum — Channel bass | Redfish drum
+- Black Drum
+- Croaker — Corvina | Corbina
+- Drum — Freshwater drum | Gaspergou | Aplodinotus
+- Weakfish
+- Spotted Seatrout — Speckled trout | Speck
+- Totoaba
+- Meagre
+- Mulloway — Kob | Kabeljou | Dusky kob | Argyrosomus japonicus
+- Permit
+- Pompano — Florida pompano
+- Cobia — Lemonfish | Rachycentron
+- Giant Trevally — GT | Ulua
+- Jack — Crevalle jack | Jack crevalle | Crevalle | Caranx hippos
+- Pilot Fish
+- Tilefish
+- Lingcod
+- Sablefish — Black cod
+- Garibaldi
+- Hogfish
+- Sheepshead
+- Red Emperor — Emperor red snapper
+- Coral Trout — Coral grouper | Plectropomus
+- Blue Groper
+- Gummy Shark — Flake | Gummy
+- Australian Salmon — Kahawai
+- Leatherjacket
+- King George Whiting
+- Blue Cod
+- Hoki — Blue grenadier | Blue hake
+- Snoek — Barracouta
+- Opah — Moonfish
+- Patagonian Toothfish — Chilean sea bass | Toothfish | Mero
+- Escolar — Walu
+- Halfbeak
+- Saury — Pacific saury | Sanma
+- Needlefish
+- Flashlight Fish
+- Squirrelfish
+- Hawkfish
+- Goatfish
+- Rabbitfish
+- Unicornfish
+- Moorish Idol
+- Damselfish — Damsel
+- Cowfish — Longhorn cowfish
+- Porcupinefish — Porcupine puffer | Porcupine pufferfish
+- Filefish — Orange-spotted filefish | Harlequin filefish
+- Picasso Triggerfish — Lagoon triggerfish | Huma huma | Blackbar triggerfish | Rhinecanthus aculeatus
+- Emperor Angelfish
+- Yellow Tang
+- Royal Gramma — Fairy basslet | Gramma loreto
+- Cleaner Wrasse
+- Humphead Wrasse — Napoleon wrasse | Maori wrasse
+- Ballan Wrasse
+- Cuckoo Wrasse
+- Giant Grouper — Queensland grouper
+- Nassau Grouper
+- Yellowtail Snapper
+- Grunt
+- Batfish — Deep-sea batfish | Ogcocephalid
+- Red-lipped Batfish
+- Frogfish
+- Stargazer
+- Lizardfish
+- Pygmy Seahorse
+- Trumpetfish
+- Hatchetfish — Marine hatchetfish | Deep-sea hatchetfish | Argyropelecus
+- Barreleye — Spookfish | Barreleye fish | Pacific barreleye | Macropinna
+- Black Swallower — Great swallower | Chiasmodon
+- Grenadier — Rattail | Roundnose grenadier | Macrourid
+- Tripod Fish — Tripod spiderfish | Spiderfish | Bathypterois
+- Cookiecutter Shark — Cookiecutter | Isistius
+- Frilled Shark — Frill shark | Chlamydoselachus
+- Wobbegong — Carpet shark | Wobbegong shark | Wobby | Orectolobus
+- Angel Shark
+- Blacktip Reef Shark — Blacktip reef
+- Whitetip Reef Shark — Whitetip reef
+- Oceanic Whitetip Shark — Oceanic whitetip | Whitetip | Carcharhinus longimanus
+- Sand Tiger Shark — Sand tiger | Grey nurse shark | Ragged-tooth shark | Raggie | Carcharias taurus | Grey nurse
+- Porbeagle — Porbeagle shark
+- Tope — Tope shark | School shark | Soupfin shark | Soupfin
+- Blue Shark — Prionace | Prionace glauca
+- Lemon Shark — Negaprion
+- Leopard Shark
+- Zebra Shark
+- Catshark
+- Spiny Dogfish — Spurdog | Piked dogfish | Squalus acanthias
+- Thornback Ray — Roker | Thornback | Raja clavata
+- Guitarfish
+- Devil Ray — Mobula | Giant devil ray
+- Cownose Ray — Cownose | Rhinoptera
+- Spotted Eagle Ray
+- Corydoras — Cory | Corydoras catfish
+- Clown Loach
+- Kuhli Loach
+- Stone Loach
+- Swordtail
+- Tiger Barb
+- Killifish
+- Mosquitofish — Gambusia | Western mosquitofish | Eastern mosquitofish
+- Rainbowfish
+- Silver Dollar
+- Cardinal Tetra
+- Rasbora
+- Dwarf Gourami
+- Kissing Gourami
+- Paradise Fish
+- Jack Dempsey
+- Flowerhorn
+- Bristlenose Pleco — Bristlenose
+- Elephantnose Fish — Elephantfish | Peters' elephantnose | Mormyrid | Gnathonemus
+- Knifefish — Clown knifefish | Chital | Chitol | Chitala | Clown featherback
+- Bala Shark — Silver shark
+- Candiru — Toothpick fish
+- Tigerfish
+- Goliath Tigerfish
+- Crucian Carp — Crucian
+- Silver Carp
+- Bighead Carp
+- Asian Carp
+- Shubunkin
+- Fantail
+- Oranda
+- Medaka — Japanese rice fish | Ricefish
+- Milkfish — Bangus | Poomeen
+- Shiner — Golden shiner
+- Fathead Minnow
+- Darter
+- Pupfish
+- Sucker — White sucker
+- Cardinalfish
+- Dunkleosteus
+- Helicoprion
+- Four-eyed Fish — Anableps
+- Black Marlin
+- Striped Marlin
+- Spearfish
+- Pikeminnow — Northern pikeminnow
+- Sterlet
+- White Sturgeon
+- Grey Triggerfish — Gray triggerfish | Balistes capriscus
+- Clown Triggerfish — Balistoides conspicillum
+- Cartilaginous Fish — Chondrichthyes | Chondrichthyan
+- Ray-finned Fish — Actinopterygii | Actinopterygian
+- Lobe-finned Fish — Sarcopterygii | Sarcopterygian
+- Jawless Fish — Agnatha | Agnathan | Cyclostome
+- Great Hammerhead — Great Hammerhead Shark
+- Sevengill Shark — Sevengill | Broadnose Sevengill Shark
+- Saw Shark — Pristiophorus
+- Bonnethead Shark — Bonnethead | Bonnet Shark
+- Blacktip Shark — Blacktip | Common blacktip shark | Carcharhinus limbatus
+- Copper Shark — Narrowtooth Shark | Bronze Whaler | Bronzie
+- Shortfin Mako — Shortfin mako shark | Isurus oxyrinchus
+- Pyjama Shark — Pyjama Catshark | Striped Catshark | Pajama Shark
+- Nursehound — Bull huss | Greater spotted dogfish | Large-spotted dogfish | Scyliorhinus stellaris
+- Humpback Anglerfish — Black seadevil | Humpback angler | Melanocetus
+- Black Scabbardfish — Black scabbard | Espada | Aphanopus
+- Alfonsino — Splendid alfonsino | Kinmedai | Beryx
+- Black Bream — Spondyliosoma cantharus
+- Tompot Blenny — Tompot | Parablennius gattorugine
+- Blonde Ray — Raja brachyura
+- Undulate Ray — Raja undulata
+- Flapper Skate — Dipturus intermedius
+- Rock Bass — Ambloplites rupestris
+- White Perch — Morone americana
+- Russian Sturgeon — Osetra | Ossetra | Oscietra | Acipenser gueldenstaedtii
+- Mangrove Snapper — Gray snapper | Grey snapper | Lutjanus griseus
+- Gag Grouper — Gag | Mycteroperca microlepis
+- Little Tunny — False albacore | Albie | Euthynnus alletteratus
+- Giant Sea Bass — Stereolepis gigas
+- Yellowfin Bream — Acanthopagrus australis
+- Mangrove Jack — Lutjanus argentimaculatus
+- Elephant Shark — Australian ghost shark | Plough-nose chimaera | Callorhinchus | Callorhinchus milii
+- Icefish — Crocodile icefish | Channichthyid
+- Stinging Catfish — Singhi | Shingi | Heteropneustes fossilis
+- African Lungfish — Protopterus | Marbled lungfish
+- Indonesian Coelacanth — Latimeria menadoensis | Raja laut
+- Freshwater Stingray — River stingray | Motoro | Polka dot stingray | Potamotrygon
+- Powder Blue Tang — Acanthurus leucosternon
+- Queen Angelfish — Holacanthus ciliaris
+- Giant Moray — Gymnothorax javanicus
+- Humphead Parrotfish — Bumphead parrotfish | Bolbometopon muricatum
+- Spiny Eel — Fire eel | Tyre track eel | Mastacembelid
+- Swamp Eel — Asian swamp eel | Rice eel | Monopterus albus
+- Knightia
+- Pouting — Bib
+- Poor Cod
+- Tusk — Cusk | Torsk | Brosme
+- Rockling — Five-bearded rockling | Three-bearded rockling | Shore rockling
+- Tomcod
+- Witch — Witch sole | Witch flounder | Grey sole | Torbay sole
+- Topknot
+- Hogchoker
+- Winter Flounder
+- Starry Flounder
+- Masu Salmon — Masu | Cherry salmon | Yamame | Oncorhynchus masou
+- Kokanee
+- Marble Trout
+- Apache Trout
+- Gila Trout
+- Ferox Trout — Ferox
+- Lenok
+- Inconnu — Sheefish
+- Vendace
+- Powan
+- Pollan
+- Schelly — Skelly
+- Gwyniad
+- Ayu — Sweetfish
+- Eulachon — Candlefish | Hooligan
+- Mrigal
+- Pearl Spot — Karimeen | Green chromide
+- Ghol
+- Vundu
+- Kapenta
+- Tambaqui — Cachama
+- Golden Dorado
+- Payara — Vampire fish
+- Glass Catfish
+- Upside-down Catfish
+- Banjo Catfish
+- Electric Catfish
+- Madtom
+- Black Ghost Knifefish — Black ghost | Ghost knifefish | Apteronotus
+- Ropefish — Reedfish
+- Leaf Fish
+- Climbing Perch
+- Glassfish
+- Pencilfish
+- Harlequin Rasbora
+- White Cloud Mountain Minnow
+- Cherry Barb
+- Rosy Barb
+- Pearl Gourami
+- Giant Gourami
+- Convict Cichlid
+- Firemouth Cichlid
+- Kribensis — Krib
+- Peacock Cichlid
+- Otocinclus — Oto | Otto | Dwarf sucker
+- Bumblebee Goby
+- Red-tailed Black Shark
+- Rainbow Shark
+- Weather Loach — Weatherfish
+- Spined Loach
+- Bitterling
+- Nase
+- Vimba
+- Asp — Aspius
+- Sunbleak — Moderlieschen
+- Topmouth Gudgeon
+- Black Carp
+- Leather Carp
+- Comet Goldfish — Comet
+- Ryukin
+- Black Moor — Moor goldfish
+- Bubble Eye — Bubble-eye goldfish
+- Shanny
+- Sand Goby
+- Round Goby
+- Sea Scorpion — Father lasher | Bull rout | Long-spined sea scorpion | Short-spined sea scorpion
+- Corkwing — Corkwing wrasse
+- Dentex
+- Bogue
+- Comber
+- Wreckfish — Stone bass | Hapuku
+- Smooth-hound
+- Bamboo Shark — Chiloscyllium
+- Epaulette Shark — Epaulette | Walking shark | Hemiscyllium
+- Port Jackson Shark — Port Jackson
+- Horn Shark — Heterodontus
+- Sixgill Shark — Sixgill | Bluntnose sixgill | Cow shark | Bluntnose sixgill shark | Hexanchus
+- Lantern Shark — Etmopterus
+- Grey Reef Shark — Gray Reef Shark
+- Silky Shark — Silky
+- Blue-spotted Ray — Bluespotted ribbontail ray
+- Shovelnose Ray
+- Wedgefish
+- Butterfly Ray
+- Giant Freshwater Stingray
+- Brook Lamprey
+- River Lamprey
+- Spotted Gar
+- Mooneye
+- Goldeye
+- Buffalo Fish — Bigmouth buffalo
+- Tautog — Blackfish
+- Scup
+- Grunion
+- Opaleye
+- Cabezon
+- Greenling
+- Atka Mackerel — Hokke
+- Chub Mackerel
+- Rainbow Runner
+- Queenfish
+- Lookdown
+- Ladyfish — Ten-pounder
+- Ballyhoo
+- Houndfish
+- Pinecone Fish — Pineapple fish
+- Ponyfish
+- Soldierfish
+- Banggai Cardinalfish
+- Dottyback
+- Jawfish
+- Bannerfish
+- Fusilier
+- Anthias — Lyretail anthias | Sea goldie | Pseudanthias
+- Chromis
+- Sergeant Major
+- Porkfish
+- Spangled Emperor
+- Sooty Grunter
+- Golden Perch — Callop | Yellowbelly | Macquaria ambigua
+- Silver Perch
+- Australian Bass
+- Saratoga — Jardini
+- Dhufish — West Australian dhufish
+- Luderick
+- Morwong
+- Tarakihi
+- Kingklip
+- Oilfish
+- Snake Mackerel
+- Ghost Pipefish
+- Cornetfish
+- Shrimpfish — Razorfish
+- Snipefish
+- Clingfish
+- Plainfin Midshipman — Midshipman
+- Flying Gurnard
+- Lancetfish — Longnose lancetfish | Alepisaurus
+- Bristlemouth — Cyclothone
+- Stoplight Loosejaw — Loosejaw | Malacosteus
+- Whalefish — Flabby whalefish | Red velvet whalefish | Cetomimid
+- Brownsnout Spookfish — Dolichopteryx
+- Leedsichthys
+- Xiphactinus
+- Hyneria
+- Tiktaalik
+- Cladoselache
+- Cephalaspis
+- Eusthenopteron
+- Stethacanthus — Ironing-board shark
+- Mawsonia
+- Placoderm — Placoderms
+- Mummichog
+- Topminnow
+- Dogtooth Tuna — Dogtooth
+- Blackfin Tuna — Blackfin
+- White Marlin
+- Trunkfish
+- Ocean Perch — Atlantic redfish | Rose fish
+- Lake Sturgeon
+- Reef Triggerfish — Rectangular triggerfish | Wedgetail triggerfish | Rhinecanthus rectangulus | Humuhumu
+- Queen Triggerfish — Balistes vetula
+- Titan Triggerfish — Giant triggerfish | Moustache triggerfish | Balistoides viridescens | Mustache triggerfish
+- Niger Triggerfish — Red-toothed triggerfish | Redtooth triggerfish | Odonus niger
+- Undulated Triggerfish — Orange-lined triggerfish | Orangestriped triggerfish | Balistapus undulatus
+- Blue Triggerfish — Yellow-spotted triggerfish | Pseudobalistes fuscus
+- Scamp — Scamp grouper | Mycteroperca phenax
+- Waryfish — Scopelosaurus
+- Teleost — Teleostei
+- Elasmobranch — Elasmobranchii
+- Acanthodian — Spiny shark | Acanthodii
+- Ostracoderm
+- Dusky Shark
+- Sandbar Shark
+- Salmon Shark
+- Swell Shark
+- Sleeper Shark — Somniosus
+- Gulper Shark
+- Scalloped Hammerhead
+- Smooth Hammerhead
+- Winghead Shark — Winghead
+- Galápagos Shark
+- Caribbean Reef Shark
+- Spinner Shark — Carcharhinus brevipinna
+- Longfin Mako — Longfin mako shark
+- Bigeye Thresher
+- Pelagic Thresher
+- Crocodile Shark
+- Kitefin Shark — Kitefin
+- Requiem Shark — Carcharhinus
+- Cretoxyrhina — Ginsu shark
+- Hybodus
+- Silvertip Shark — Silvertip
+- Bullhead Shark
+- Mackerel Shark
+- Puffadder Shyshark
+- Draughtsboard Shark
+- Viper Dogfish — Viper shark
+- Dwarf Lanternshark
+- Pygmy Shark — Euprotomicrus
+- Velvet Belly Lanternshark
+- Prickly Shark
+- Bramble Shark
+- Angular Roughshark
+- Mandarin Dogfish
+- Speartooth Shark
+- Ganges Shark
+- Pondicherry Shark
+- River Shark
+- Northern River Shark
+- Borneo Shark
+- Daggernose Shark
+- Blacknose Shark
+- Atlantic Sharpnose Shark
+- Milk Shark
+- Spadenose Shark
+- Sicklefin Lemon Shark
+- Weasel Shark
+- Hooktooth Shark
+- Snaggletooth Shark
+- Tawny Nurse Shark
+- Blind Shark
+- Necklace Carpetshark
+- Collared Carpetshark
+- Tasselled Wobbegong
+- Ornate Wobbegong
+- Japanese Angelshark
+- Pacific Sleeper Shark
+- Portuguese Dogfish
+- Birdbeak Dogfish
+- Taillight Shark
+- Largetooth Cookiecutter Shark
+- Spined Pygmy Shark
+- Bigeye Sand Tiger
+- Smalltooth Sand Tiger
+- Southern Sawshark
+- Sixgill Sawshark
+- Japanese Sawshark
+- Longnose Sawshark
+- Great Lanternshark
+- Brown-banded Bamboo Shark
+- White-spotted Bamboo Shark
+- Coral Catshark
+- Squalicorax — Crow Shark
+- Xenacanthus — Xenacanth
+- Orthacanthus
+- Ptychodus
+- Houndshark
+- Graceful Shark
+- Lost Shark
+- Pigeye Shark
+- Bignose Shark
+- Night Shark
+- Smalltail Shark
+- Finetooth Shark
+- Whitecheek Shark
+- Creek Whaler
+- Australian Blacktip Shark
+- Hardnose Shark
+- Spot-tail Shark
+- Sliteye Shark
+- Broadfin Shark
+- Whitenose Shark
+- Bigeye Sixgill Shark
+- Sharpnose Sevengill Shark
+- Rough Longnose Dogfish
+- Velvet Dogfish
+- Black Dogfish
+- Smallmouth Velvet Dogfish
+- Ornate Dogfish
+- Shortnose Spurdog
+- Cuban Dogfish
+- Roughskin Dogfish
+- Leafscale Gulper Shark
+- Little Gulper Shark
+- Granular Dogfish
+- Combtooth Dogfish
+- Dwarf Gulper Shark
+- Smooth Lanternshark
+- Blackbelly Lanternshark
+- Splendid Lanternshark
+- Pygmy Ribbontail Catshark
+- Ghost Catshark
+- Lollipop Catshark
+- Shy Shark
+- Bareskin Dogfish
+- Barbeled Houndshark
+- Whiskery Shark
+- Sicklefin Weasel Shark
+- Arabian Carpetshark
+- Indonesian Speckled Carpetshark
+- Hooded Carpetshark
+- Sawback Angelshark
+- Ornate Angelshark
+- Pacific Angelshark
+- Bahamas Sawshark
+- Tropical Sawshark
+- Little Sleeper Shark
+- Southern Sleeper Shark
+- Ninja Lanternshark — Etmopterus benchleyi
+- Pocket Shark — Mollisquama
+- Snipe Eel — Nemichthys
+- Barracudina
+- Slickhead — Alepocephalid
+- Dealfish — Trachipterus
+- Football Fish — Himantolophus
+- Triplewart Seadevil — Cryptopsaras
+- Hairy Angler — Fanfin seadevil | Fanfin angler | Caulophryne
+- Bearded Seadevil — Netdevil | Linophryne
+- Wolftrap Angler — Wolftrap seadevil | Lasiognathus
+- Whipnose Angler — Whipnose | Gigantactis
+- Ghostly Seadevil — Haplophryne
+- Dreamer — Oneirodes
+- Krøyer's Deep Sea Anglerfish — Ceratias | Ceratias holboelli
+- Sabretooth Fish — Sabertooth fish | Evermannella
+- Daggertooth — Anotopterus
+- Telescopefish — Gigantura
+- Snaggletooth — Astronesthes
+- Deep-sea Lizardfish — Bathysaurus
+- Cusk Eel — Abyssal cusk-eel | Abyssobrotula | Ophidiid
+- Sea Toad — Coffinfish | Chaunax
+- Antarctic Toothfish — Dissostichus mawsoni
+- Pacific Blackdragon — Black dragon | Idiacanthus
+- Bigscale — Ridgehead | Melamphaid
+- Cutthroat Eel — Synaphobranchid
+- Deep-sea Spiny Eel — Notacanth | Notacanthid
+- Halosaur
+- Tubeshoulder
+- Pearleye
+- Crestfish — Lophotus
+- Tube-eye — Thread-tail | Stylephorus
+- Lightfish
+- Deep-sea Smelt — Bathylagid
+- Greeneye
+- Oreo Dory — Oreo | Smooth oreo | Black oreo
+- Pelagic Armourhead — Pelagic armorhead
+- Thornyhead — Shortspine thornyhead | Idiot fish | Kichiji
+- Viviparous Eelpout — Zoarces | Zoarcid | Vent eelpout
+- Australasian Narrow-nosed Spookfish — Narrow-nosed spookfish | Harriotta avia
+- Pandora — Common pandora | Pagellus erythrinus
+- Salema — Saupe | Dream fish | Sarpa salpa
+- Boarfish — Capros aper
+- Ray's Bream — Atlantic pomfret | Brama brama
+- Goldsinny — Goldsinny wrasse | Ctenolabrus rupestris
+- Rock Cook — Rock cook wrasse | Centrolabrus exoletus
+- Pogge — Hooknose | Armed bullhead | Agonus cataphractus
+- Scaldfish — Arnoglossus laterna
+- Solenette — Buglossidium luteum
+- Sand Smelt — Atherina presbyter
+- Houting — Coregonus oxyrinchus
+- Spotted Ray — Raja montagui
+- Small-eyed Ray — Painted ray | Raja microocellata
+- Cuckoo Ray — Leucoraja naevus
+- Starry Ray — Starry skate | Thorny skate | Amblyraja radiata
+- Blue Skate — Dipturus batis
+- Silver Bream — White bream | Blicca bjoerkna
+- Norway Pout — Trisopterus esmarkii
+- American Plaice — Long rough dab | Hippoglossoides platessoides
+- Spotted Bass — Kentucky bass | Micropterus punctulatus
+- Warmouth — Lepomis gulosus
+- Redear Sunfish — Shellcracker | Lepomis microlophus
+- Green Sunfish — Lepomis cyanellus
+- Longear Sunfish — Lepomis megalotis
+- Hybrid Striped Bass — Wiper | Sunshine bass | Palmetto bass
+- Yellow Bass — Morone mississippiensis
+- Saugeye
+- Tiger Muskie — Tiger muskellunge
+- Splake
+- Tiger Trout
+- Shovelnose Sturgeon — Sand sturgeon | Scaphirhynchus platorynchus
+- Pallid Sturgeon — Scaphirhynchus albus
+- Green Sturgeon — Acipenser medirostris
+- Atlantic Sturgeon — Acipenser oxyrinchus
+- Starry Sturgeon — Sevruga | Stellate sturgeon | Acipenser stellatus
+- Kaluga — Huso dauricus
+- Chinese Paddlefish — Chinese swordfish | Psephurus
+- Chinese Sturgeon — Acipenser sinensis
+- Quillback — Carpiodes cyprinus
+- River Carpsucker — Carpsucker
+- Redhorse — Redhorse sucker | Moxostoma
+- Stoneroller — Central stoneroller | Campostoma
+- Creek Chub — Semotilus atromaculatus
+- Fallfish — Semotilus corporalis
+- Emerald Shiner — Notropis atherinoides
+- Bluntnose Minnow — Pimephales notatus
+- Banded Killifish — Fundulus diaphanus
+- Spot — Spot croaker | Leiostomus xanthurus
+- Pinfish — Lagodon rhomboides
+- Pigfish — Orthopristis chrysoptera
+- Mutton Snapper — Lutjanus analis
+- Lane Snapper — Lutjanus synagris
+- Vermilion Snapper — Beeliner | Rhomboplites aurorubens
+- Cubera Snapper — Lutjanus cyanopterus
+- Red Grouper — Epinephelus morio
+- Black Grouper — Mycteroperca bonaci
+- Warsaw Grouper — Hyporthodus nigritus
+- Tripletail — Lobotes surinamensis
+- Almaco Jack — Seriola rivoliana
+- Cero — Cero mackerel | Scomberomorus regalis
+- Opakapaka — Crimson jobfish | Pristipomoides filamentosus
+- Onaga — Ruby snapper | Long-tail red snapper | Etelis coruscans
+- Green Jobfish — Uku | Aprion virescens
+- Yelloweye Rockfish — Sebastes ruberrimus
+- Rougheye Rockfish — Sebastes aleutianus
+- Bocaccio — Sebastes paucispinis
+- Vermilion Rockfish — Sebastes miniatus
+- Pacific Ocean Perch — Sebastes alutus
+- California Halibut — Paralichthys californicus
+- Petrale Sole — Petrale
+- Rex Sole
+- English Sole
+- Yellowtail Flounder
+- Windowpane Flounder — Windowpane
+- Arrowtooth Flounder
+- Kelp Bass — Paralabrax clathratus
+- White Seabass — Atractoscion nobilis
+- Surfperch — Pile perch | Embiotocid
+- Halfmoon — Medialuna californiensis
+- California Sheephead — Semicossyphus pulcher
+- Bat Ray — Myliobatis californica
+- Gizzard Shad — Kohada | Konoshiro | Dorosoma
+- Japanese Whiting — Kisu | Sillago japonica
+- Desert Pupfish — Cyprinodon macularius
+- Fringehead — Onespot fringehead | Yellowfin fringehead
+- Irish Lord — Red Irish lord | Hemilepidotus
+- Kelp Greenling — Hexagrammos decagrammus
+- Spotted Ratfish — Hydrolagus colliei
+- Sea Raven — Hemitripterus americanus
+- Tarwhine — Rhabdosargus sarba
+- Jungle Perch — Kuhlia rupestris
+- Sweetlips — Plectorhinchus
+- Nannygai — Centroberyx affinis
+- Trout Cod — Maccullochella macquariensis
+- Macquarie Perch — Macquaria australasica
+- Estuary Perch — Percalates colonorum
+- Eel-tailed Catfish — Tandan | Tandanus tandanus
+- Spangled Perch — Spangled grunter | Leiopotherapon unicolor
+- Barramundi Cod — Humpback grouper | Panther grouper | Cromileptes altivelis
+- Baldchin Groper — Choerodon rubescens
+- Pearl Perch — Glaucosoma scapulare
+- Teraglin
+- Dart — Swallowtail dart | Trachinotus botla
+- Tommy Ruff — Australian herring | Arripis georgianus
+- Blue Mackerel — Slimy mackerel | Scomber australasicus
+- Old Wife — Enoplosus armatus
+- Rig — Spotted estuary smooth-hound | Mustelus lenticulatus
+- Warehou — Blue warehou | Seriolella brama
+- Gemfish — Rexea solandri
+- Red Cod — Pseudophycis bachus
+- Bluenose — Bluenose warehou | Hyperoglyphe antarctica
+- Blue Moki — Moki | Latridopsis ciliaris
+- Inanga — Galaxias maculatus
+- Kokopu — Giant kokopu | Banded kokopu
+- Galaxias — Galaxiid
+- New Zealand Grayling — Upokororo | Prototroctes oxyrhynchus
+- Galjoen — Dichistius capensis
+- Geelbek — Cape salmon
+- Red Roman — Chrysoblephus laticeps
+- Steenbras — White steenbras | Red steenbras
+- Musselcracker — Black musselcracker | White musselcracker | Poenskop
+- Carpenter — Argyrozona argyrozona
+- Stumpnose — White stumpnose | Red stumpnose
+- Garrick — Leervis | Lichia amia
+- Antarctic Silverfish — Pleuragramma
+- Arctic Cod — Polar cod | Boreogadus saida
+- Notothen — Antarctic cod | Nototheniid
+- Handfish — Red handfish | Spotted handfish | Brachionichthyid
+- Ruby Seadragon — Phyllopteryx dewysea
+- Sargassum Fish — Histrio histrio
+- Stingaree — Urolophid
+- Banjo Shark — Fiddler ray | Banjo ray | Trygonorrhina
+- Coffin Ray — Hypnos monopterygius
+- Tengra — Tangra | Mystus
+- Pabda — Ompok pabda
+- Wallago — Boal | Wallago attu
+- Threadfin Bream — Pink perch | Rani | Rani fish | Nemipterus
+- Mojarra — Silver biddy | Gerreid
+- Giant Snakehead — Channa micropeltes
+- Chambo — Oreochromis karongae
+- Mbuna
+- Dagaa — Omena | Mukene | Rastrineobola argentea
+- South American Lungfish — Lepidosiren
+- Whipray — Leopard whipray | Himantura
+- Short-tail Stingray — Smooth stingray | Bathytoshia brevicaudata
+- Southern Stingray — Hypanus americanus
+- Round Stingray — Urobatis halleri
+- Yellow Stingray — Urobatis jamaicensis
+- Smalltooth Sawfish — Pristis pectinata
+- Largetooth Sawfish — Freshwater sawfish | Pristis pristis
+- Green Sawfish — Pristis zijsron
+- Bowmouth Guitarfish — Shark ray | Rhina ancylostoma
+- Munk's Devil Ray — Munk's pygmy devil ray | Mobula munkiana
+- Spinetail Devil Ray — Spinetail mobula | Mobula mobular
+- Barndoor Skate — Dipturus laevis
+- Little Skate — Leucoraja erinacea
+- Winter Skate — Leucoraja ocellata
+- Clearnose Skate — Rostroraja eglanteria
+- Big Skate — Beringraja binoculata
+- Longnose Skate
+- Lionhead Goldfish — Lionhead
+- Ranchu
+- Pearlscale — Pearlscale goldfish
+- Telescope Goldfish — Telescope eye | Panda moor | Demekin
+- Celestial Eye Goldfish — Celestial eye | Stargazer goldfish
+- Veiltail — Veiltail goldfish
+- Wakin
+- Pompom Goldfish — Pompom
+- Maroon Clownfish — Premnas biaculeatus
+- Tomato Clownfish — Amphiprion frenatus
+- Sailfin Tang — Zebrasoma veliferum
+- Achilles Tang — Acanthurus achilles
+- Naso Tang — Orangespine unicornfish
+- Purple Tang — Zebrasoma xanthurum
+- Convict Tang — Manini | Acanthurus triostegus
+- Foxface — Foxface rabbitfish | Siganus vulpinus
+- Fire Goby — Firefish | Fire dartfish | Nemateleotris magnifica
+- Coral Beauty — Centropyge bispinosa
+- Flame Angelfish — Centropyge loricula
+- French Angelfish — Pomacanthus paru
+- Dwarf Angelfish — Pygmy angelfish | Centropyge
+- Regal Angelfish — Royal angelfish | Pygoplites diacanthus
+- Copperband Butterflyfish — Chelmon rostratus
+- Raccoon Butterflyfish — Chaetodon lunula
+- Six-line Wrasse — Pseudocheilinus hexataenia
+- Fairy Wrasse — Cirrhilabrus
+- Pajama Cardinalfish — Pyjama cardinalfish | Polka-dot cardinalfish | Sphaeramia nematoptera
+- Yellow Watchman Goby — Watchman goby | Cryptocentrus cinctus
+- Humbug Damselfish — Humbug | Three-stripe damselfish | Dascyllus aruanus
+- Domino Damselfish — Domino | Dascyllus trimaculatus
+- Blue Devil Damselfish — Blue devil | Chrysiptera cyanea
+- Lawnmower Blenny — Salarias fasciatus
+- Harlequin Tuskfish — Tuskfish | Choerodon fasciatus
+- Snowflake Moray — Echidna nebulosa
+- Zebra Moray — Gymnomuraena zebra
+- Dragon Moray — Enchelycore pardalis
+- Dogface Puffer — Arothron nigropunctatus
+- Pea Puffer — Dwarf puffer | Carinotetraodon travancoricus
+- Figure-eight Puffer — Tetraodon biocellatus
+- Mbu Puffer — Giant freshwater puffer | Tetraodon mbu
+- Yellowhead Jawfish — Opistognathus aurifrons
+- Flame Hawkfish — Neocirrhites armatus
+- Longnose Hawkfish — Oxycirrhites typus
+- Basslet
+- Pearlfish — Carapid | Carapus
+- Potato Cod — Potato grouper | Epinephelus tukula
+- Peacock Grouper — Roi | Cephalopholis argus
+- Spadefish — Atlantic spadefish | Chaetodipterus faber
+- Sweeper — Glassy sweeper | Pempheris
+- Crocodilefish — Cymbacephalus beauforti
+- Leaf Scorpionfish — Paperfish | Taenianotus triacanthus
+- Seamoth — Pegasid
+- Peacock Flounder — Flowery flounder | Bothus mancus
+- German Blue Ram — Ram cichlid | Blue ram | Mikrogeophagus ramirezi
+- Apistogramma — Apisto | Dwarf cichlid
+- Severum — Banded cichlid | Heros severus
+- Green Terror — Andinoacara rivulatus
+- Texas Cichlid — Rio Grande cichlid | Herichthys cyanoguttatus
+- Jewel Cichlid — Hemichromis
+- Frontosa — Cyphotilapia frontosa
+- Electric Yellow Cichlid — Electric yellow | Labidochromis caeruleus
+- Endler's Livebearer — Endler | Endler guppy | Poecilia wingei
+- Siamese Algae Eater — Crossocheilus oblongus
+- Chinese Algae Eater — Gyrinocheilus aymonieri
+- Flying Fox — Epalzeorhynchos kalopterus
+- Hillstream Loach — Sewellia
+- Headstander — Striped headstander | Anostomus
+- Tiger Shovelnose Catfish — Tiger shovelnose | Pseudoplatystoma
+- Piraiba — Brachyplatystoma filamentosum
+- Trahira — Hoplias malabaricus
+- Featherback — Notopterid
+- Giant Barb — Siamese giant carp | Catlocarpio siamensis
+- Panda Cory — Panda corydoras | Corydoras panda
+- Zebra Pleco — Hypancistrus zebra
+- Freshwater Butterflyfish — African butterflyfish | Pantodon
+- Sacabambaspis
+- Edestus
+- Bothriolepis
+- Coccosteus
+- Pterichthyodes
+- Titanichthys
+- Materpiscis
+- Entelognathus
+- Climatius
+- Pteraspis
+- Drepanaspis
+- Arandaspis
+- Hemicyclaspis
+- Birkenia
+- Haikouichthys
+- Myllokunmingia
+- Guiyu
+- Psarolepis
+- Panderichthys
+- Elpistostege
+- Gogonasus
+- Rhizodus
+- Ceratodus
+- Onchopristis
+- Lepidotes
+- Dapedium
+- Gyrodus
+- Pachycormus
+- Aspidorhynchus
+- Saurichthys
+- Leptolepis
+- Bonnerichthys
+- Enchodus
+- Gillicus
+- Priscacara
+- Mioplosus
+- Diplomystus
+- Megapiranha
+- Blackspotted Croaker — Protonibea diacanthus
+- Humuhumunukunukuapuaa
+- Sarcastic Fringehead — Neoclinus blanchardi
+- Devils Hole Pupfish
+- Poroderma africanum
+- Haploblepharus edwardsii
+- Cephaloscyllium isabellum — Draftsboard shark
+- Trigonognathus kabeyai
+- Etmopterus perryi
+- Euprotomicrus bispinatus
+- Etmopterus spinax — Velvet belly
+- Echinorhinus cookei
+- Echinorhinus brucus — Echinorhinus
+- Oxynotus centrina
+- Cirrhigaleus barbifer
+- Glyphis glyphis
+- Glyphis gangeticus
+- Carcharhinus hemiodon
+- Glyphis
+- Glyphis garricki
+- Carcharhinus borneensis
+- Isogomphodon oxyrhynchus — Isogomphodon
+- Carcharhinus acronotus
+- Rhizoprionodon terraenovae
+- Rhizoprionodon acutus
+- Scoliodon laticaudus — Scoliodon
+- Negaprion acutidens
+- Hemigaleidae
+- Chaenogaleus macrostoma
+- Hemipristis elongata — Hemipristis
+- Nebrius ferrugineus — Nebrius | Tawny nurse
+- Brachaelurus waddi
+- Parascyllium variolatum
+- Parascyllium collare
+- Eucrossorhinus dasypogon — Tasseled Wobbegong
+- Orectolobus ornatus
+- Squatina japonica
+- Somniosus pacificus
+- Centroscymnus coelolepis — Portuguese shark
+- Deania calcea
+- Euprotomicroides zantedeschia
+- Isistius plutodus
+- Squaliolus laticaudus
+- Odontaspis noronhai
+- Odontaspis ferox — Odontaspis
+- Pristiophorus nudipinnis — Shortnose sawshark
+- Pliotrema warreni — Pliotrema
+- Pristiophorus japonicus
+- Pristiophorus cirratus — Common sawshark
+- Etmopterus princeps
+- Chiloscyllium punctatum
+- Chiloscyllium plagiosum
+- Atelomycterus marmoratus
+- Rough hound
+- Mustelus antarcticus — Gummie
+- Triakidae
+- Buzzsaw Shark — Helicoprion bessonowi
+- Ground Shark — Carcharhiniformes | Ground sharks
+- Spotted Wobbegong — Orectolobus maculatus
+- Sharpnose Shark — Rhizoprionodon
+- Roughshark — Oxynotidae | Oxynotus
+- False Catshark — Pseudotriakis microdon | Pseudotriakis | Sofa shark
+- Carcharhinus amblyrhynchoides
+- Carcharhinus obsolerus
+- Carcharhinus amboinensis — Java shark
+- Carcharhinus altimus
+- Carcharhinus signatus
+- Carcharhinus porosus
+- Carcharhinus isodon
+- Carcharhinus dussumieri
+- Carcharhinus fitzroyensis
+- Carcharhinus tilstoni
+- Carcharhinus macloti
+- Carcharhinus sorrah
+- Loxodon macrorhinus
+- Lamiopsis temminckii
+- Nasolamia velox
+- Hexanchus nakamurai
+- Heptranchias perlo — Heptranchias
+- Deania histricosa
+- Zameus squamulosus
+- Centroscyllium fabricii
+- Centroscyllium ornatum
+- Squalus megalops
+- Squalus cubensis
+- Centroscymnus owstonii
+- Centrophorus squamosus
+- Centrophorus uyato
+- Centroscyllium granulatum
+- Centroscyllium nigrum
+- Centrophorus atromarginatus
+- Etmopterus pusillus
+- Etmopterus lucifer
+- Etmopterus splendidus
+- Eridacnis radcliffei
+- Cephalurus cephalus
+- Haploblepharus
+- Centroscyllium kamoharai
+- Leptocharias smithii
+- Furgaleus macki
+- Hemigaleus microstoma
+- Chiloscyllium arabicum
+- Hemiscyllium freycineti
+- Hemiscyllium strahani
+- Squatina aculeata
+- Squatina tergocellata
+- Squatina californica
+- Pristiophorus schroederi
+- Pristiophorus delicatus
+- Somniosus rostratus
+- Somniosus antarcticus
+- Smalleye Hammerhead — Sphyrna tudes | Golden hammerhead
+- Whitefin Hammerhead — Sphyrna couardi
+- Carolina Hammerhead — Sphyrna gilberti
+- Scalloped Bonnethead — Sphyrna corona
+- Scoophead Shark — Scoophead | Sphyrna media
+- Blackspot Shark — Carcharhinus sealei
+- Smoothtooth Blacktip Shark — Carcharhinus leiodon
+- Nervous Shark — Carcharhinus cautus
+- Atlantic Weasel Shark — Paragaleus pectoralis
+- Irrawaddy River Shark — Glyphis siamensis
+- Caribbean Sharpnose Shark — Rhizoprionodon porosus
+- Brazilian Sharpnose Shark — Rhizoprionodon lalandii
+- Pacific Sharpnose Shark — Rhizoprionodon longurio
+- Grey Sharpnose Shark — Rhizoprionodon oligolinx | Gray Sharpnose Shark
+- Australian Sharpnose Shark — Rhizoprionodon taylori
+- Starry Smooth-hound — Mustelus asterias
+- Dusky Smooth-hound — Mustelus canis | Smooth dogfish
+- Grey Smooth-hound — Mustelus californicus | Gray Smooth-hound
+- Brown Smooth-hound — Mustelus henlei
+- Spotted Gully Shark — Triakis megalopterus | Sharptooth houndshark
+- Banded Houndshark — Triakis scyllium
+- Leopard Catshark — Poroderma pantherinum
+- Dark Shyshark — Haploblepharus pictus
+- Blackmouth Catshark — Galeus melastomus | Blackmouth dogfish
+- Chain Catshark — Scyliorhinus retifer | Chain dogfish
+- Iceland Catshark — Apristurus laurussonii
+- Filetail Catshark — Parmaturus xaniurus
+- Finback Catshark — Proscylliidae
+- Deepwater Catshark — Pentanchidae
+- Balloon Shark — Cephaloscyllium sufflans
+- Australian Swellshark — Cephaloscyllium laticeps
+- Japanese Swellshark — Cephaloscyllium umbratile
+- Banded Wobbegong — Orectolobus halei | Gulf wobbegong
+- Japanese Wobbegong — Orectolobus japonicus
+- Northern Wobbegong — Orectolobus wardi
+- Cobbler Wobbegong — Sutorectus tentaculatus | Sutorectus
+- Short-tail Nurse Shark — Pseudoginglymostoma brevicaudatum
+- Rusty Carpetshark — Parascyllium ferrugineum
+- Bluegrey Carpetshark — Brachaelurus colcloughi | Colclough's shark
+- Grey Bamboo Shark — Chiloscyllium griseum | Gray Bamboo Shark
+- Slender Bamboo Shark — Chiloscyllium indicum
+- Papuan Epaulette Shark — Hemiscyllium hallstromi
+- Speckled Carpetshark — Hemiscyllium trispeculare
+- Halmahera Epaulette Shark — Hemiscyllium halmahera
+- Southern African Frilled Shark — Chlamydoselachus africana
+- Green Lanternshark — Etmopterus virens
+- Lined Lanternshark — Etmopterus bullisi
+- Southern Lanternshark — Etmopterus granulosus
+- Pacific Spiny Dogfish — Squalus suckleyi
+- Japanese Spurdog — Squalus japonicus
+- Shortspine Spurdog — Squalus mitsukurii
+- Longnose Spurdog — Squalus blainville
+- Sailfin Roughshark — Oxynotus paradoxus
+- Caribbean Roughshark — Oxynotus caribbaeus
+- Prickly Dogfish — Oxynotus bruniensis
+- Japanese Roughshark — Oxynotus japonicus
+- Smalleye Pygmy Shark — Squaliolus aliae
+- Longnose Velvet Dogfish — Centroselachus crepidater
+- Plunket Shark — Plunket's shark | Proscymnodon plunketi | Centroscymnus plunketi
+- Australian Angelshark — Squatina australis
+- Clouded Angelshark — Squatina nebulosa
+- Smoothback Angelshark — Squatina oculata
+- Argentine Angelshark — Squatina argentina
+- Angular Angelshark — Squatina guggenheim
+- Taiwan Angelshark — Squatina formosa
+- Atlantic Angel Shark — Squatina dumeril | Sand devil
+- Crested Bullhead Shark — Heterodontus galeatus | Crested horn shark | Crested Port Jackson shark
+- Zebra Bullhead Shark — Heterodontus zebra | Zebra horn shark
+- Japanese Bullhead Shark — Heterodontus japonicus
+- Galápagos Bullhead Shark — Heterodontus quoyi
+- Mexican Hornshark — Heterodontus mexicanus
+- Whitespotted Bullhead Shark — Heterodontus ramalheira
+- Oman Bullhead Shark — Heterodontus omanensis
+- Scapanorhynchus
+- Cretolamna
+- Parotodus
+- Megalolamna
+- Otodus angustidens — Carcharocles angustidens
+- Otodus chubutensis — Carcharocles chubutensis
+- Cosmopolitodus — Carcharodon hastalis | Isurus hastalis | Broad-toothed mako
+- Hubbell's White Shark — Carcharodon hubbelli
+- Falcatus
+- Akmonistion
+- Ctenacanthus
+- Doliodus
+- Asteracanthus
+- Gollum Shark — Slender smooth-hound | Gollum attenuatus | Gollum
+- African Lanternshark — Etmopterus polli
+- Baird's Beaked Whale — Baird's whale | Baird's | Giant beaked whale | North Pacific bottlenose whale
+- Northern Bottlenose Whale — Bottlenose whale | Hyperoodon ampullatus | Hyperoodon
+- Blainville's Beaked Whale — Dense-beaked Whale | Blainville's whale | Blainville's
+- Gervais' Beaked Whale — Gervais' whale | Gervais' | Antillean beaked whale | Gulf Stream beaked whale
+- Sowerby's Beaked Whale — Sowerby's whale | Sowerby's | North Sea beaked whale
+- Strap-toothed Whale — Layard's beaked whale | Layard's whale | Strap-toothed beaked whale
+- Tucuxi — Sotalia fluviatilis | Grey river dolphin
+- Guiana Dolphin — Costero | Sotalia guianensis
+- Australian Snubfin Dolphin — Snubfin | Snubfin dolphin | Orcaella heinsohni | Snubby
+- Atlantic Humpback Dolphin — Cameroon dolphin | Sousa teuszii
+- Indo-Pacific Humpback Dolphin — Chinese White Dolphin | Sousa chinensis | Hong Kong pink dolphin
+- Chilean Dolphin — Black dolphin
+- Peale's Dolphin — Peale's | Black-chinned dolphin
+- Hourglass Dolphin — Hourglass
+- Clymene Dolphin — Clymene | Short-snouted spinner dolphin | Helmet dolphin
+- Franciscana — La Plata Dolphin | Toninha | Pontoporia
+- Antarctic Minke Whale — Southern minke whale | Balaenoptera bonaerensis | Antarctic minke
+- Atlantic Spotted Dolphin
+- Pantropical Spotted Dolphin
+- Heaviside's Dolphin — Heaviside's | Benguela dolphin
+- Long-finned Pilot Whale — Globicephala melas
+- Short-finned Pilot Whale — Globicephala macrorhynchus
+- North Pacific Right Whale — Pacific right whale | Japanese right whale | Eubalaena japonica
+- Atlantic White-sided Dolphin
+- Pacific White-sided Dolphin
+- Northern Right Whale Dolphin
+- Southern Right Whale Dolphin
+- Indo-Pacific Bottlenose Dolphin — Tursiops aduncus
+- Dorudon
+- Squalodon
+- Wholphin — Wolphin
+- Narluga
+- Pygmy blue whale
+- Dwarf minke whale — Dwarf minke
+- Archaeocete — Archaeoceti
+- Arnoux's Beaked Whale — Arnoux's whale | Arnoux's | Southern four-toothed whale
+- Southern Bottlenose Whale — Antarctic bottlenose whale | Hyperoodon planifrons
+- Longman's Beaked Whale — Longman's whale | Tropical bottlenose whale | Indo-Pacific beaked whale
+- Shepherd's Beaked Whale — Shepherd's whale | Tasman beaked whale | Tasmacetus
+- True's Beaked Whale — True's whale
+- Gray's Beaked Whale — Gray's whale | Scamperdown whale | Southern beaked whale
+- Hector's Beaked Whale — Hector's whale
+- Andrews' Beaked Whale — Andrews' whale | Bowdoin's beaked whale | Splaytooth beaked whale
+- Hubbs' Beaked Whale — Hubbs' whale | Arch-beaked whale
+- Ginkgo-toothed Beaked Whale — Ginkgo-toothed whale | Japanese beaked whale
+- Stejneger's Beaked Whale — Stejneger's whale | Bering Sea beaked whale | Sabre-toothed whale
+- Pygmy Beaked Whale — Peruvian beaked whale | Bandolero beaked whale | Lesser beaked whale
+- Deraniyagala's Beaked Whale — Deraniyagala's whale
+- Perrin's Beaked Whale — Perrin's whale
+- Ramari's Beaked Whale — Ramari's whale
+- Burrunan Dolphin — Tursiops australis
+- Araguaian River Dolphin
+- Bolivian River Dolphin
+- Burmeister's Porpoise — Burmeister's | Black porpoise
+- Spectacled Porpoise
+- Eden's Whale — Eden's | Balaenoptera edeni
+- Rodhocetus
+- Maiacetus
+- Perucetus
+- Cetotherium
+- Odobenocetops
+- Kentriodon
+- Aetiocetus
+- Janjucetus
+- Mammalodon
+- Llanocetus
+- Zygorhiza
+- Remingtonocetus
+- Protocetus
+- Georgiacetus
+- Brygmophyseter
+- Zygophyseter
+- Acrophyseter
+- Indian Ocean humpback dolphin — Sousa plumbea
+- Australian humpback dolphin — Sousa sahulensis
+- Tamanend's bottlenose dolphin — Tursiops erebennus
+- Sato's beaked whale — Berardius minimus | Kurotsuchi
+- Narrow-ridged finless porpoise — Yangtze finless porpoise
+- Indo-Pacific finless porpoise
+- 52-hertz whale — 52 Blue | Loneliest whale | World's loneliest whale
+- Kutchicetus
+- Indocetus
+- Ichthyolestes
+- Nalacetus
+- Himalayacetus
+- Peregocetus
+- Phiomicetus
+- Ankylorhiza
+- Eurhinodelphis
+- Parapontoporia
+- Piscobalaena
+- Herpetocetus
+- Scaldicetus
+- Albicetus
+- Eobalaenoptera
+- Waipatia
+- Simocetus
+- Coronodon
+- Mystacodon
+- Eocetus
+- Chrysocetus
+- Cynthiacetus
+- Saghacetus
+- Semirostrum
+- Spade-toothed Whale — Spade-toothed Beaked Whale | Bahamonde's beaked whale
+- Livyatan — Livyatan melvillei | Leviathan whale
+- Bigfin Squid — Magnapinna | Elbow squid
+- Caribbean Reef Squid — Sepioteuthis sepioidea | Reef squid
+- Market Squid — Opalescent Squid | Doryteuthis opalescens | California market squid
+- Japanese Flying Squid — Todarodes | Todarodes pacificus | Japanese common squid | Flying squid
+- Hawaiian Bobtail Squid — Euprymna scolopes
+- Coconut Octopus — Veined Octopus | Amphioctopus | Amphioctopus marginatus
+- Seven-arm Octopus — Seven-armed Octopus | Haliphron
+- Blanket Octopus — Tremoctopus
+- Wonderpus — Wunderpus photogenicus
+- Larger Pacific Striped Octopus
+- Algae Octopus
+- California Two-spot Octopus — Two-spot octopus | Octopus bimaculoides
+- Day Octopus — Octopus cyanea | Big blue octopus | Cyane's octopus
+- Giant Cuttlefish — Australian Giant Cuttlefish | Sepia apama | Giant Australian cuttlefish
+- Pharaoh Cuttlefish — Sepia pharaonis
+- Pygmy Squid — Idiosepius
+- Stubby Squid — Rossia
+- Strawberry Squid — Cock-eyed Squid | Histioteuthis
+- Jewel Squid
+- Cockatoo Squid
+- Piglet Squid — Banded piglet squid
+- Diamond Squid — Thysanoteuthis | Diamondback squid
+- Glass Octopus — Vitreledonella
+- Flapjack Octopus — Opisthoteuthis | Adorabilis
+- Telescope Octopus — Amphitretus
+- Atlantic Pygmy Octopus
+- Nautilus belauensis
+- Allonautilus scrobiculatus
+- Orthoceras — Orthocone | Orthocerid
+- Cameroceras
+- European Squid — Loligo | Loligo vulgaris | Common squid
+- Arrow Squid — Nototodarus | Sea arrow | Gould's squid | Gould's arrow squid
+- Southern Blue-ringed Octopus
+- Greater Blue-ringed Octopus
+- East Pacific Red Octopus — Red Octopus
+- Southern Keeled Octopus
+- Whiplash Squid — Mastigoteuthis
+- Neon Flying Squid — Ommastrephes
+- Nautiloid — Nautiloids
+- Maori Octopus — Macroctopus
+- Curled Octopus — Horned Octopus | Lesser Octopus | Eledone cirrhosa
+- Coleoid — Coleoidea | Coleoids
+- Cirrate Octopus — Cirrate | Cirrina | Finned octopus
+- Caribbean Reef Octopus — Octopus briareus
+- Bigfin Reef Squid — Sepioteuthis lessoniana | Oval squid | Northern calamari | Northern calamari squid
+- Longfin Inshore Squid — Doryteuthis pealeii | Loligo pealeii
+- Broadclub Cuttlefish — Sepia latimanus
+- Striped Pyjama Squid — Pyjama squid | Sepioloidea lineolata
+- Stauroteuthis
+- Chiroteuthis
+- Promachoteuthis
+- Taonius
+- Galiteuthis
+- Megalocranchia
+- Japetella
+- Bolitaena
+- Cirroteuthis
+- Octopoteuthis
+- Onykia — Moroteuthis
+- Gonatus
+- Lolliguncula
+- Illex
+- Lycoteuthis
+- Pyroteuthis
+- Abralia
+- Enoploteuthis
+- Joubiniteuthis
+- Batoteuthis
+- Cycloteuthis
+- Neoteuthis
+- Brachioteuthis
+- Pholidoteuthis
+- Lepidoteuthis
+- Psychroteuthis
+- Baculites
+- Endoceras — Endocerid
+- Tusoteuthis
+- Ghost Octopus — Casper Octopus
+- Nautilus macromphalus
+- Graneledone — Graneledone boreopacifica
+- Vent Octopus — Vulcanoctopus
+- Black-eyed Squid — Gonatus onyx
+- Pearl Octopus — Muusoctopus robustus
+- Mexican Four-eyed Octopus — Octopus maya
+- Long-armed Octopus — Long-arm octopus | Octopus minor | Nakji
+- Webfoot Octopus — Ocellated octopus | Amphioctopus fangsiao | Iidako
+- Starry Night Octopus — Callistoctopus luteus
+- Ornate Octopus — Callistoctopus ornatus
+- Gloomy Octopus — Common Sydney octopus | Octopus tetricus | Sydney octopus
+- Atlantic White-spotted Octopus — Callistoctopus macropus
+- Musky Octopus — Eledone moschata
+- Mototi Octopus
+- Hairy Octopus
+- Pale Octopus
+- Lesser Pacific Striped Octopus
+- Northern Shortfin Squid — Illex illecebrosus
+- Argentine Shortfin Squid — Illex argentinus
+- Hooked Squid — Onychoteuthis | Clubhook squid
+- Veined Squid — Loligo forbesii
+- Spear Squid — Heterololigo bleekeri
+- Swordtip Squid — Uroteuthis edulis
+- Mitre Squid — Uroteuthis chinensis
+- Patagonian Squid — Doryteuthis gahi
+- Chokka Squid — Chokka | Loligo reynaudii
+- Southern Calamari — Sepioteuthis australis | Southern calamari squid | Southern reef squid | Southern calamary
+- Southern Dumpling Squid — Euprymna tasmanica
+- Dwarf Cuttlefish — Sepia bandensis | Stumpy-spined cuttlefish
+- Golden Cuttlefish — Sepia esculenta
+- Hooded Cuttlefish — Sepia prashadi
+- Elegant Cuttlefish — Sepia elegans
+- Pink Cuttlefish — Sepia orbignyana
+- Paintpot Cuttlefish — Metasepia tullbergi
+- Mourning Cuttlefish — Sepia plangon
+- Reaper Cuttlefish — Sepia mestus
+- White-patch Nautilus — Nautilus stenomphalus
+- Goniatite — Goniatites
+- Ceratite — Ceratites
+- Dactylioceras
+- Hildoceras
+- Asteroceras
+- Promicroceras
+- Parapuzosia
+- Nipponites
+- Scaphites
+- Turrilites
+- Hamites
+- Didymoceras
+- Placenticeras
+- Pachydiscus
+- Perisphinctes
+- Harpoceras
+- Arietites
+- Psiloceras
+- Clymenia
+- Lituites
+- Aturia
+- Michelinoceras
+- Actinoceras
+- Plectronoceras
+- Belemnoteuthis
+- Passaloteuthis
+- Megateuthis
+- Hibolithes
+- Vampyronassa
+- Proteroctopus
+- Pohlsepia
+- Palaeoctopus
+- Keuppia
+- Styletoctopus
+- Syllipsimopodi
+- Plesioteuthis
+- Trachyteuthis
+- Phragmoteuthis
+- Sand Octopus — Southern sand octopus | Octopus kaurna
+- Southern Bottletail Squid — Bottletail squid | Sepiadarium austrinum
+- Hammer Octopus — Octopus australis
+- Football Octopus — Ocythoe tuberculata | Tuberculate pelagic octopus
+- Star-sucker Pygmy Octopus — Octopus wolfi | Star-sucker pygmy
+- Robust Clubhook Squid — Onykia robusta
+- Giant Warty Squid — Kondakovia longimana | Longarm octopus squid
+- Antarctic Flying Squid — Todarodes filippovae
+- Luminous Bay Squid — Uroteuthis noctiluca
+- Ram's Horn Squid — Spirula
+- Dana Octopus Squid — Taningia | Taningia danae
+- Blue King Crab — Paralithodes platypus
+- Golden King Crab — Brown king crab | Lithodes aequispinus
+- Tanner Crab — Bairdi | Chionoecetes | Chionoecetes bairdi
+- Swimming Crab — Portunid | Portunus
+- Porcelain Crab — Porcellanid | Petrolisthes
+- Sponge Crab — Dromiid | Dromia | Dromiidae
+- Boxer Crab — Pom-pom crab | Lybia | Lybia tessellata
+- Box Crab — Shame-faced crab | Calappa | Calappid
+- Arrow Crab — Stenorhynchus
+- Spanner Crab — Frog crab | Red frog crab | Ranina | Ranina ranina
+- Sand Bubbler Crab — Sand bubbler | Scopimera | Dotilla | Bubbler crab
+- Vampire Crab — Geosesarma
+- Rainbow Crab — Cardisoma armatum
+- Halloween Crab — Halloween moon crab | Moon crab | Gecarcinus quadratus
+- Freshwater Crab — River crab | Potamon | Potamonautes
+- Kelp Crab — Pugettia
+- Lady Crab — Calico crab | Ovalipes | Ovalipes ocellatus
+- Jonah Crab — Cancer borealis
+- Rock Crab — Atlantic rock crab | Peekytoe | Peekytoe crab | Red rock crab | Pacific rock crab | Cancer irroratus | Cancer productus
+- Asian Shore Crab — Japanese shore crab | Hemigrapsus sanguineus
+- Pelagic Red Crab — Tuna crab | Pleuroncodes planipes
+- Cancer
+- European Spiny Lobster — Common spiny lobster | Palinurus elephas
+- Argentine Red Shrimp — Argentinian red shrimp | Argentinian prawn | Pleoticus muelleri
+- Painted Spiny Lobster — Painted rock lobster | Panulirus versicolor | Painted crayfish | Painted cray
+- Caribbean Spiny Lobster — Florida lobster | Bahamian lobster | Panulirus argus
+- California Spiny Lobster — Californian spiny lobster | Panulirus interruptus
+- Ornate Rock Lobster — Tropical rock lobster | Ornate spiny lobster | Panulirus ornatus
+- Southern Rock Lobster — Red rock lobster | Tasmanian rock lobster | Jasus | Jasus edwardsii | Tassie lobster | Tassie rock lobster | Tassie cray
+- Western Rock Lobster — Western crayfish | Panulirus cygnus
+- Noble Crayfish — European crayfish | Broad-fingered crayfish | Astacus | Astacus astacus
+- Narrow-clawed Crayfish — Turkish crayfish | Galician crayfish | Danube crayfish | Astacus leptodactylus | Pontastacus leptodactylus
+- Redclaw — Red claw crayfish | Australian redclaw | Cherax quadricarinatus
+- Murray Crayfish — Murray cray | Euastacus armatus | Murray River crayfish
+- Rusty Crayfish — Faxonius rusticus | Orconectes rusticus
+- Electric Blue Crayfish — Blue crayfish | Florida blue crayfish | Procambarus alleni
+- Koura — New Zealand crayfish | Paranephrops
+- Crystal Red Shrimp — Crystal shrimp | Bee shrimp | Caridina cantonensis | Caridina
+- Bamboo Shrimp — Wood shrimp | Atyopsis | Fan shrimp
+- Peppermint Shrimp — Lysmata wurdemanni
+- Blood Red Shrimp — Fire shrimp | Lysmata debelius
+- Coral Banded Shrimp — Banded coral shrimp | Boxer shrimp | Stenopus | Stenopus hispidus
+- Harlequin Shrimp — Hymenocera | Hymenocera picta
+- Skunk Cleaner Shrimp — Skunk shrimp | Lysmata amboinensis
+- Kuruma Prawn — Japanese tiger prawn | Kuruma ebi | Kuruma shrimp | Marsupenaeus japonicus
+- Botan Shrimp — Botan ebi
+- Rock Shrimp — Sicyonia | Sicyonia brevirostris
+- Grass Shrimp — Palaemonetes
+- Common Prawn — Palaemon | Palaemon serratus
+- Pink Shrimp — Pink prawn | Aesop shrimp | Pandalus montagui
+- Mud Shrimp — Upogebia
+- Mysid — Opossum shrimp | Mysis | Mysis shrimp | Mysida
+- Clam Shrimp — Conchostracan | Spinicaudata
+- Sea Firefly — Umi-hotaru | Vargula | Vargula hilgendorfii | Cypridina
+- Calanus — Calanoid | Calanus finmarchicus
+- Anchor Worm — Lernaea
+- Fish Louse — Fish lice | Carp louse | Branchiuran | Argulus | Carp lice
+- Whale Louse — Whale lice | Cyamid | Cyamus | Cyamidae
+- Phronima — Pram bug | Phronima sedentaria
+- Whale Barnacle — Coronula
+- Giant Barnacle — Picoroco | Austromegabalanus psittacus
+- Sacculina — Parasitic barnacle | Rhizocephalan | Rhizocephala | Sacculina carcini
+- Water Louse — Water slater | Hog slater | Aquatic sow bug | Asellus | Asellus aquaticus
+- Gribble — Limnoria
+- Rubber Ducky Isopod — Rubber ducky | Cubaris
+- Branchiopod — Branchiopoda
+- Malacostracan — Malacostraca
+- School Prawn — Metapenaeus macleayi
+- Tasmanian giant crab — Giant crab | Giant Tasmanian crab | Tasmanian king crab | Giant deepwater crab | Australian giant crab | Pseudocarcinus | Pseudocarcinus gigas
+- Brown Tiger Prawn — Brown tiger | Penaeus esculentus
+- Southern King Crab — Centolla | Lithodes santolla
+- Coral Crab — Guard crab | Trapezia
+- Zebra Crab — Zebrida | Zebrida adamsii
+- Purple Shore Crab — Hemigrapsus nudus
+- Masked Crab — Corystes | Corystes cassivelaunus
+- Emerald Crab — Mithraculus | Mithraculus sculptus
+- Thai Micro Crab — Limnopilos naiyanetri
+- Red-clawed Crab — Red claw crab | Perisesarma bidens
+- Eastern Rock Lobster — Green rock lobster | Sagmariasus verreauxi | Packhorse lobster | Packhorse crayfish | Green crayfish
+- Cape Rock Lobster — West Coast rock lobster | Jasus lalandii
+- Mediterranean Slipper Lobster — Scyllarides latus
+- Furry Lobster — Coral lobster | Palinurellus
+- Mud Lobster — Thalassina
+- Blind Lobster — Deep-sea blind lobster | Polychelid
+- Reef Lobster — Enoplometopus
+- Lobsterette — Nephropsis
+- Spiny-cheek Crayfish — Faxonius limosus | Orconectes limosus
+- Virile Crayfish — Northern crayfish | Faxonius virilis
+- Cave Crayfish
+- Spiny Crayfish — Euastacus | Spiny cray
+- Dwarf Crayfish — Mexican dwarf crayfish | Cambarellus
+- Vampire Shrimp — Viper shrimp | African fan shrimp | Atya gabonensis
+- Bumblebee Shrimp — Gnathophyllum
+- Sexy Shrimp — Squat anemone shrimp | Thor amboinensis
+- Emperor Shrimp — Zenopontonia rex | Periclimenes imperator
+- Royal Red Shrimp — Pleoticus robustus
+- Sakura Shrimp — Sakura ebi | Sergia lucens | Lucensosergia lucens
+- Northern Krill — Meganyctiphanes norvegica
+- Gigantocypris
+- Pennella — Pennella balaenoptera | Pennella balaenopterae
+- Supergiant Amphipod — Alicella | Alicella gigantea
+- Hirondellea gigas
+- Corophium — Corophium volutator
+- Turtle Barnacle — Chelonibia
+- Remipede — Remipedia | Speleonectes
+- Cephalocarid — Horseshoe shrimp | Cephalocarida | Hutchinsoniella
+- Tantulocarid — Tantulocarida
+- Mystacocarid — Mystacocarida
+- Leptostracan — Leptostraca | Nebalia
+- Cumacean — Hooded shrimp | Cumacea | Comma shrimp
+- Tanaid — Tanaidacean | Tanaidacea
+- Tongue Worm — Pentastomid | Pentastomida | Linguatula
+- Anomuran — Anomura
+- Harpacticoid — Harpacticoida
+- Common Rough Woodlouse — Rough woodlouse | Porcellio | Porcellio scaber
+- Common Shiny Woodlouse — Shiny woodlouse | Oniscus | Oniscus asellus
+- Common Striped Woodlouse — Striped woodlouse | Philoscia muscorum
+- Rosy Woodlouse — Androniscus dentiger
+- Ant Woodlouse — Platyarthrus hoffmannseggii
+- Dairy Cow Isopod — Porcellio laevis
+- Zebra Isopod — Armadillidium maculatum
+- Antarctic Giant Isopod — Glyptonotus | Glyptonotus antarcticus
+- Bathynomus vaderi
+- Bopyrid — Bopyridae
+- Callichimaera — Callichimaera perplexa
+- Horsehair Crab — Kegani | Erimacrus isenbeckii
+- Atlantic White Shrimp — Gulf white shrimp | Gulf shrimp | Litopenaeus setiferus | Penaeus setiferus
+- Indian White Prawn — Fenneropenaeus indicus | Penaeus indicus
+- Chinese White Shrimp — Fleshy prawn | Fenneropenaeus chinensis | Penaeus chinensis
+- Carabinero — Carabineros | Scarlet prawn | Scarlet shrimp | Aristaeopsis edwardsiana
+- Gamba Roja — Blue and red shrimp | Aristeus antennatus
+- Paste Shrimp — Akiami | Acetes
+- Cave Shrimp — Palaemonias | Troglocaris
+- Vent Shrimp — Eyeless shrimp | Rimicaris | Rimicaris exoculata
+- Anemone Shrimp — Periclimenes | Holthuis's shrimp
+- Camel Shrimp — Dancing shrimp | Hinge-beak shrimp | Rhynchocinetes
+- Zebra Mantis Shrimp — Lysiosquillina | Lysiosquillina maculata
+- Japanese Spiny Lobster — Ise ebi | Panulirus japonicus
+- Calico Crayfish — Faxonius immunis | Orconectes immunis
+- Maxillopod — Maxillopoda
+- Peracarid — Peracarida
+- Gazami Crab — Japanese blue crab | Horse crab | Portunus trituberculatus | Gazami
+- Eocarcinus — Eocarcinus praecursor
+- Gilgie — Gilgies | Cherax quinquecarinatus
+- Koonac — Cherax preissii
+- Endeavour Prawn — Metapenaeus endeavouri
+- Greasyback Prawn — Metapenaeus bennettae
+- Paddle Crab — Ovalipes catharus
+- Lamington Blue Crayfish — Lamington spiny crayfish | Euastacus sulcatus | Blue spiny crayfish
+- Strawberry Hermit Crab — Coenobita perlatus
+- Ecuadorian Hermit Crab — Coenobita compressus
+- Three-spot Swimming Crab — Three-spotted crab | Portunus sanguinolentus
+- Crucifix Crab — Charybdis feriata
+- Deep-sea Red Crab — Chaceon quinquedens
+- Golden Crab — Chaceon fenneri
+- Marsh Crab — Sesarma
+- Spiny Water Flea — Bythotrephes longimanus
+- Tasmanian Mountain Shrimp — Anaspides
+- Pacific Krill — Euphausia pacifica
+- Ice Krill — Crystal krill | Euphausia crystallorophias
+- Gill Louse — Salmincola
+- Hyperiid — Hyperiid amphipod | Hyperiidea
+- Eurythenes gryllus
+- Volcano Barnacle — Tetraclita
+- Star Barnacle — Chthamalus | Chthamalus stellatus | Chthamalus montagui
+- Dulcibella camanchaca
+- Royal red prawn — Royal red | Haliporoides sibogae
+- Kiwa tyleri
+- Eurythenes plasticus
+- Ommatokoita — Ommatokoita elongata | Greenland shark copepod | Shark eye copepod
+- Fanfin — Hairy seadevil
+- Sabretooth
+- Tapetail — Bignose fish
+- Abyssobrotula galatheae — Brotula
+- Scabbardfish
+- Kermadec snailfish — Mariana hadal snailfish
+- Ribbon sawtail fish
+- Endeavour dogfish — Harrisson's dogfish | Harrisson's deepsea dogfish | Southern dogfish | Deepwater dogfish | Deep-sea dogfish
+- Seal shark
+- Helicocranchia
+- Big Red Jelly — Tiburonia | Big red jellyfish | Big red
+- Deepstaria
+- Helmet Jellyfish — Helmet jelly | Periphylla | Santa's hat jellyfish | Santa hat jellyfish
+- Black Coral — Antipatharian
+- Venus Flytrap Anemone — Flytrap anemone
+- Carnivorous Sponge — Chondrocladia | Death-ball sponge
+- Harp Sponge — Chondrocladia lyra
+- Giant Larvacean — Larvacean | Bathochordaeus
+- Predatory Tunicate — Megalodicopia
+- Hydrothermal Vent Crab — Vent crab | Bythograea
+- Chaceon
+- Giant amphipod
+- Giant Sea Spider
+- Giant Ostracod
+- Deep-sea Skate — Bathyraja | Deepwater skate
+- Apristurus — Pentanchid
+- Pyrosome — Sea pickle | Pyrosoma
+- Pink ling — Pink cusk-eel
+- Blue-eye trevalla — Blue-eye | Blue-eye cod | Deep sea trevalla | Blue-eye trevally
+- Langoustines — Deep-sea scampi
+- Arrowtooth eel
+- Unicorn crestfish
+- Red whalefish
+- Imperador
+- Oreo dories — Spiky oreo | Warty oreo
+- Casper
+- Apolemia
+- Giant Siphonophore — Praya | Praya dubia
+- Flying Spaghetti Monster — Bathyphysa
+- Darth Vader Jellyfish — Bathykorus
+- Red Paper Lantern Jellyfish — Benthocodon
+- Firework Jellyfish — Halitrephes
+- Crossota
+- Bamboo Coral
+- Bubblegum Coral — Paragorgia
+- Ping-pong Tree Sponge
+- Brisingid Starfish — Brisingid | Brisingida
+- Acanthephyra
+- Hirondellea — Hadal amphipod
+- Vent Mussel — Bathymodiolus
+- Giant White Clam — Calyptogena | Vent clam
+- Methane Ice Worm — Ice worm | Hesiocaeca
+- Squidworm — Teuthidodrilus
+- Deep-sea Acorn Worm — Acorn worm | Enteropneust
+- Mesoplodon densirostris
+- Hooded Seal — Cystophora cristata
+- Weddell Seal — Leptonychotes weddellii
+- Mesoplodon traversii
+- Indopacetus
+- Sharpnose sevengill
+- Careproctus colliculi
+- Careproctus yanceyi
+- Paraliparis em
+- Darth Vader isopod — Darth Vader sea bug
+- Gonatid
+- Muusoctopus
+- Glowing sucker octopus
+- Grimalditeuthis
+- Bathyteuthis
+- Umbellula — Deep-sea sea pen | Deep sea pen
+- Shortraker Rockfish — Sebastes borealis
+- Blue ling
+- King barracouta
+- Ribaldo — Common mora | Deep-sea cod
+- Cardinal prawn
+- Faceless cusk — Faceless fish | Faceless cusk eel | Typhlonus nasus
+- King dory
+- Mirror dory
+- Hapuka — New Zealand groper
+- Bass groper — Bass grouper | Polyprion
+- Frostfish — Silver scabbardfish | Southern frostfish
+- Bigeye ocean perch
+- Deepwater flathead — Deep-sea flathead
+- Sixgill stingray
+- White-blooded fish — Antarctic icefish
+- Bigscale pomfret
+- Sawtooth eel
+- Bony-eared assfish — Assfish
+- Bloodybelly comb jelly — Blood-belly comb jelly
+- Googly-eyed squid — North Pacific bobtail squid
+- Gummy squirrel
+- Arrow worm — Arrow worms | Chaetognath
+- Beard worm — Beard worms | Pogonophoran
+- Elvis worm — Elvis worms | Scale worm | Scale worms | Glitter worm
+- Gossamer worm — Tomopteris
+- Green bomber worm — Green bomber | Bomber worm | Swima
+- Pigbutt worm — Flying buttocks
+- Pancake urchin — Leather urchin | Tam o' Shanter urchin
+- Precious coral — Red coral | Pink coral
+- Gold coral
+- Cosmic jellyfish — Cosmic jelly
+- Dinner plate jelly — Dinner plate jellyfish | Solmissus
+- Dandelion siphonophore — Dandelion animal
+- Pearlside — Pearlsides
+- Splitfin flashlightfish
+- Jellynose fish — Jellynose | Tadpole fish | Ateleopus
+- Grideye fish — Grideye | Ipnops
+- Stargazers — Giant stargazer
+- Bar cod — Banded rockcod | Bar rockcod
+- Greeneye spurdog — Greeneye dogfish | Green-eyed dogfish
+- Silky jelly — Silky medusa | Colobonema
+- Gibberfish
+- Pricklefish
+- Hammerjaw
+- Bobtail snipe eel — Bobtail eel
+- Snubnosed eel — Snubnose eel | Pugnose eel
+- Duckbill eel — Witch eel
+- Longneck eel
+- Ethereal snailfish
+- Deep-sea sole
+- Armoured searobin — Armored searobin | Armoured gurnard
+- Xenophyophore — Syringammina
+- Sea Daisy — Xyloplax
+
+### Tier 6: rare jackpots (1)
+
+- Yeti crab — Kiwa | Kiwa hirsuta | Kiwa puravida | Yeti lobster | Hoff crab
+
+## Refused on purpose (4)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Kraken | Mermaid | Leviathan | Loch Ness Monster | Nessie | Cthulhu | Sea serpent — "A creature of story. The deep wants one that is real, or at least proven."
+- Penguin | Seagull | Gull | Pelican | Albatross | Puffin — "A bird that feeds in the sea but lives on land and in the air."
+- Goldfish | Trout | Carp | Pike | Catfish | Platypus | Frog | Hippo | Hippopotamus — "That one lives in fresh water."
+- Sea | Ocean | Sea creature | Sea animal | Marine life — "Which one? The deep wants a name."

@@ -1,0 +1,49 @@
+id: cell-parts
+text: Name a part of a cell.
+category: science
+flavor: Tiny rooms in a tiny city, each with a job. The deep's cells are mostly ink.
+rules: Any organelle or structure found inside or around a living cell, plant or animal.
+---
+1 Nucleus | Nuclei
+1 Mitochondria | Mitochondrion | Powerhouse of the cell
+1 Cell membrane | Plasma membrane | Membrane
+1 Cytoplasm
+1 Cell wall
+1 Chloroplast | Chloroplasts
+2 Ribosome | Ribosomes
+2 Vacuole | Vacuoles | Central vacuole
+2 Golgi apparatus | Golgi body | Golgi | Golgi complex
+2 Endoplasmic reticulum | ER | Rough ER | Smooth ER | Rough endoplasmic reticulum | Smooth endoplasmic reticulum
+2 Lysosome | Lysosomes
+2 DNA | Chromosomes | Chromosome | Genes | Chromatin
+2 Nucleolus
+2 Nuclear membrane | Nuclear envelope
+2 Cytoskeleton
+2 Centriole | Centrioles | Centrosome
+2 Flagellum | Flagella
+2 Cilia | Cilium
+2 Vesicle | Vesicles
+3 Peroxisome | Peroxisomes
+3 Cytosol
+3 Microtubules | Microtubule
+3 Microfilaments | Actin filaments
+3 Intermediate filaments
+3 Nuclear pore | Nuclear pores
+3 Plasmodesmata | Plasmodesma
+3 Plastid | Plastids | Chromoplast | Leucoplast | Amyloplast
+3 Thylakoid | Thylakoids | Grana | Stroma
+3 Cristae | Matrix
+3 Pili | Pilus | Fimbriae
+3 Capsule
+3 Plasmid | Plasmids
+3 Nucleoid
+3 Glycocalyx
+3 Microvilli | Microvillus
+3 Endosome | Phagosome | Contractile vacuole
+3 Tonoplast
+3 RNA | mRNA | Messenger RNA
+3 Mesosome
+3 Pseudopod | Pseudopodia
+3 Eyespot | Stigma
+6 Vault | Vaults | Vault organelle :: Barrel-shaped particles found in many cells in 1986 and named for the arched ceilings of cathedrals. What they do is still a mystery.
+x Cell | Cells | Atom | Molecule | Protein | Tissue | Organ | Blood | Bacteria :: Which part of a cell? The deep wants a name.

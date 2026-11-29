@@ -1,0 +1,109 @@
+id: sportswear-brands
+text: Name a sportswear or sports gear brand.
+category: sport
+flavor: Swooshes, stripes and a jumping cat. The deep has a pile of lost runners from every flood.
+rules: Any brand of sportswear, sports shoes or sporting equipment, by its name.
+---
+1 Nike
+1 Adidas
+1 Puma
+1 Under Armour
+1 Reebok
+1 Asics
+1 New Balance
+2 Lululemon
+2 Converse
+2 Vans
+2 Fila
+2 Umbro
+2 Kappa
+2 Le Coq Sportif
+2 Lotto
+2 Diadora
+2 Mizuno
+2 Brooks
+2 Saucony
+2 Hoka | Hoka One One
+2 On | On Running | On Cloud
+2 Skechers
+2 Champion
+2 Ellesse
+2 Lonsdale
+2 Everlast
+2 Slazenger
+2 Wilson
+2 Spalding
+2 Head
+2 Babolat
+2 Yonex
+2 Dunlop
+2 Prince
+2 Callaway
+2 TaylorMade | Taylormade
+2 Titleist
+3 Ping
+3 Gray-Nicolls | Gray Nicolls
+3 Kookaburra
+3 Gunn & Moore | GM
+3 Canterbury | Canterbury of New Zealand
+3 Gilbert
+3 Sherrin
+3 Steeden
+3 Rip Curl
+3 Billabong
+3 Quiksilver
+3 Speedo
+3 Arena
+3 Zoggs
+3 Oakley
+3 Garmin
+3 Fitbit
+3 Patagonia
+3 The North Face | North Face
+3 Columbia
+3 Kathmandu
+3 Salomon
+3 Merrell
+3 Arc'teryx | Arcteryx
+3 Mountain Hardwear
+3 Rossignol
+3 Burton
+3 Volcom
+3 Rawlings
+3 Louisville Slugger
+3 Easton
+3 Bauer
+3 CCM
+3 Gymshark
+3 Alo | Alo Yoga
+3 Sweaty Betty
+3 Castore
+3 ISC
+3 KooGa
+3 Macron
+3 Joma
+3 Hummel
+3 Kelme
+3 Penalty
+3 Mitre
+3 Select
+3 Molten
+3 Mikasa
+3+ Decathlon | Kipsta | Quechua
+3~ Rebel | Rebel Sport :: A shop rather than a brand, but the deep allows it.
+4 Jordan | Air Jordan
+4 Starter
+4 Russell Athletic
+4 Kswiss | K-Swiss
+4 Dunlop Volley | Volley
+4~ Bonds :: More underwear than sportswear, but the deep allows it.
+4 Peak
+4 Anta
+4 Li-Ning | Li Ning
+4 Onitsuka Tiger
+4 Karhu
+4 Inov-8
+4 Altra
+4 Topo
+6 Dassler Brothers | Gebrüder Dassler :: Adi and Rudolf Dassler's shoe firm in 1920s Bavaria. After a bitter feud the brothers split it in two, and the halves became Adidas and Puma.
+x Shoes | Sneakers | Runners | Trainers | Sportswear | Shop | Clothes | Brand :: Which brand? The deep wants a name.

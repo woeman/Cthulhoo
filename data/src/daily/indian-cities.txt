@@ -1,0 +1,61 @@
+id: indian-cities
+text: Name a city in India.
+category: geography
+flavor: Spice markets, temple bells and a billion stories. The deep hears the Ganges arriving, every day.
+rules: Any city in India, by its current or former name.
+---
+1 Mumbai | Bombay
+1 Delhi | New Delhi
+1 Kolkata | Calcutta
+1 Chennai | Madras
+1 Bangalore | Bengaluru
+2 Hyderabad
+2 Agra
+2 Jaipur
+2 Goa | Panaji | Panjim
+2 Varanasi | Benares | Banaras
+2 Pune | Poona
+2 Ahmedabad
+2 Amritsar
+2 Kochi | Cochin
+2 Mysore | Mysuru
+3 Lucknow
+3 Kanpur
+3 Udaipur
+3 Jodhpur
+3 Jaisalmer
+3 Chandigarh
+3 Shimla | Simla
+3 Darjeeling
+3 Rishikesh
+3 Haridwar
+3 Pondicherry | Puducherry
+3 Madurai
+3 Coimbatore
+3 Thiruvananthapuram | Trivandrum
+3 Visakhapatnam | Vizag
+3 Bhopal
+3 Indore
+3 Nagpur
+3 Patna
+3 Surat
+3 Vadodara | Baroda
+3 Srinagar
+3 Leh
+3 Gurgaon | Gurugram
+3 Noida
+3 Guwahati
+3 Bhubaneswar
+3 Mangalore | Mangaluru
+3 Ooty | Ootacamandalam | Udhagamandalam
+3 Allahabad | Prayagraj
+3 Ranchi
+3 Raipur
+3 Dehradun
+3 Mathura | Vrindavan
+3 Bodh Gaya | Gaya
+3 Hampi
+4+ Nashik | Aurangabad / Chhatrapati Sambhajinagar | Rajkot | Ludhiana | Jalandhar | Meerut | Ghaziabad | Faridabad | Jabalpur | Gwalior | Kota | Ajmer | Pushkar | Bikaner | Tirupati | Vijayawada | Guntur | Warangal | Kozhikode / Calicut | Thrissur | Alappuzha / Alleppey | Kollam | Salem | Tiruchirappalli / Trichy | Thanjavur / Tanjore | Kanchipuram | Hubli | Belgaum / Belagavi | Shillong | Gangtok | Imphal | Aizawl | Kohima | Agartala | Itanagar | Port Blair | Jamshedpur | Dhanbad | Cuttack | Puri | Konark | Siliguri | Howrah | Durgapur | Asansol | Jammu | Manali | Dharamshala / McLeod Ganj | Mussoorie | Nainital | Khajuraho | Ujjain | Dwarka | Somnath | Porbandar | Bhuj | Kolhapur | Solapur | Aligarh | Bareilly | Gorakhpur | Ayodhya
+6 Fatehpur Sikri :: Akbar built it as his Mughal capital in the 1570s, then left it about fourteen years later, possibly because the water ran short. It stands almost whole.
+x India | Kerala | Rajasthan | Punjab | Bengal | Kashmir | Tamil Nadu | Gujarat | Maharashtra | Uttar Pradesh | Bihar | Assam | Ganges | Himalayas :: A state, region or river, not a city.
+x Karachi | Lahore | Islamabad | Dhaka | Kathmandu | Colombo :: A great city, but not in India.

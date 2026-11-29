@@ -1,0 +1,384 @@
+# Name something people eat or drink for breakfast.
+
+Question id: `breakfast-foods` · category: food · source: `data/easy.json`
+
+Rules: Any food or drink commonly had at breakfast or brunch somewhere in the world. Brand names of cereals and spreads are fine.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (346 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (5)
+
+- Toast — Toasts | Buttered toast | Tost | Toasted bread | Bread | Raisin toast | Fruit toast | Sourdough | Sourdough toast | Toastie | Bread and butter | Slice of toast | Toaste | Toastee
+- Cereal — Cereals | Breakfast cereal | Cornflakes | Weet-Bix | Weetabix | Coco Pops | Rice Bubbles | Rice Krispies | Nutri-Grain | Cheerios | Special K | Froot Loops | Fruit Loops | Milo cereal | Sultana Bran | Bran flakes | All-Bran | Just Right | Shreddies | Frosties | Frosted Flakes | Lucky Charms | Up&Go | Crunchy Nut | Wheaties | Vita Brits | Weeties | Bowl of cereal | Sereal | Ceral
+- Eggs — Egg | Fried egg | Fried eggs | Scrambled eggs | Scrambled egg | Poached eggs | Poached egg | Boiled egg | Boiled eggs | Soft-boiled egg | Googy egg | Eggs on toast | Dippy eggs | Egg and soldiers | Sunny side up | Googie egg | Eggs and bacon
+- Bacon — Bacon and eggs | Rasher | Rashers | Bacon rashers | Streaky bacon | Back bacon | Bacon and egg | Crispy bacon | Bakon
+- Pancakes — Pancake | Hotcakes | Flapjacks | Pikelets | Pikelet | Crepes | Crepe | Griddle cakes | Pancaks | Blini
+
+### Tier 2: common (12)
+
+- Porridge — Oats | Oatmeal | Porrige | Rolled oats | Overnight oats | Quick oats | Poridge | Uncle Tobys | Gruel | Congee | Jook | Rice porridge | Grits | Semolina
+- Coffee — Cup of coffee | Flat white | Latte | Cappuccino | Espresso | Long black | Cuppa | Instant coffee | Morning coffee | Black coffee | Kopi
+- Orange juice — Juice | OJ | Fruit juice | Apple juice | Fresh juice | Orange joose | Tomato juice | Grapefruit juice | Smoothie | Green smoothie | Breakfast smoothie | Banana smoothie | Protein shake
+- Sausages — Sausage | Snags | Bangers | Chipolatas | Breakfast sausage | Sausage patty | Sausage links | Snag | Black pudding | White pudding | Blood sausage
+- Muesli — Granola | Bircher muesli | Bircher | Toasted muesli | Museli | Meusli | Muesli bar | Granola bar | Breakfast bar
+- Yoghurt — Yogurt | Yoghourt | Greek yoghurt | Fruit yoghurt | Yogurt and fruit | Yoghurt and muesli | Parfait
+- Fruit — Banana | Fruit salad | Berries | Strawberries | Apple | Grapefruit | Orange | Melon | Blueberries | Mango | Kiwifruit | Grapes | Pawpaw | Stewed fruit | Prunes | Rockmelon | Watermelon | Fresh fruit
+- Tea — Cup of tea | English breakfast | English breakfast tea | Earl Grey | Green tea | Chai | Morning tea | Black tea | Herbal tea | Builder's tea
+- Vegemite on toast — Vegemite | Vegemite toast | Marmite | Marmite on toast | Promite | Vegimite
+- Waffles — Waffle | Belgian waffles | Eggo | Waffels
+- Croissant — Croissants | Crossant | Croisant | Pain au chocolat | Chocolate croissant | Almond croissant | Pastry | Pastries | Danish | Danish pastry | Brioche | Cinnamon scroll | Cinnamon roll
+- Milk — Glass of milk | Chocolate milk | Milo | Hot chocolate | Hot Milo | Oat milk | Soy milk | Almond milk | Milkshake | Ovaltine | Cocoa
+
+### Tier 3: known to fans (14)
+
+- Avocado toast — Smashed avo | Avocado on toast | Smashed avocado | Avo on toast | Avo toast | Avocado | Smashed avo on toast | Avo
+- Baked beans — Beans | Beans on toast | Baked beans on toast | Heinz beans
+- Hash browns — Hash brown | Potato gems | Home fries | Potato cakes | Potato scallop | Rosti | Bubble and squeak | Fried potatoes | Tater tots | Hash
+- Bagel — Bagels | Bagel and cream cheese | Lox and bagel | Bagle
+- Omelette — Omelet | Omlette | Omlet | Frittata | Spanish omelette | Egg white omelette | Tortilla española
+- French toast — Eggy bread | French tost | Pain perdu | Gypsy toast
+- Jam on toast — Jam | Jam toast | Marmalade | Marmalade on toast | Honey | Honey on toast | Peanut butter | Peanut butter on toast | Nutella | Nutella on toast | Butter | Margarine | Spread | Lemon curd
+- Crumpets — Crumpet | English muffin | English muffins | Muffin | Muffins | Blueberry muffin | Scone | Scones | Bran muffin
+- Bacon and egg roll — Bacon and egg sandwich | Egg and bacon roll | Bacon sandwich | Bacon butty | Bacon sarnie | Egg McMuffin | McMuffin | Sausage McMuffin | Bacon and egg McMuffin | Breakfast burrito | Breakfast wrap | Breakfast sandwich | Breakfast roll | Bacon roll | Egg sandwich | B&E roll | Brekkie roll | Brekky roll | Breakfast burger | Sausage and egg roll | Ham and cheese croissant | Ham and cheese toastie | Cheese toastie | Jaffle
+- Mushrooms — Mushroom | Fried mushrooms | Grilled mushrooms | Mushrooms on toast
+- Tomato — Grilled tomato | Tomatoes | Fried tomato | Fried tomatoes | Roast tomato
+- Full English — Full English breakfast | Fry-up | Big breakfast | Full breakfast | Big brekkie | Cooked breakfast | Full Irish | Full Scottish | Ulster fry | Big brekky | Full Monty | Mixed grill | Continental breakfast | The works
+- Eggs Benedict — Eggs Benny | Eggs Florentine | Eggs Royale | Egg Benedict | Eggs Benedic
+- Spaghetti on toast — Tinned spaghetti | Spaghetti | Creamed corn | Corn fritters | Zucchini fritters | Fritters | Mince on toast | Savoury mince | Leftovers | Cold pizza | Pizza | Leftover pizza
+
+### Tier 4: obscure (253)
+
+- Shakshuka
+- Huevos rancheros
+- Chilaquiles
+- Breakfast taco
+- Arepa
+- Pupusa
+- Tamale
+- Gallo pinto
+- Feijoada
+- Pão de queijo
+- Medialunas
+- Churros
+- Chocolate con churros
+- Tostada
+- Pan con tomate
+- Tortilla
+- Empanada
+- Mate
+- Yerba mate
+- Kedgeree
+- Kippers
+- Kipper
+- Smoked salmon
+- Lox
+- Smoked haddock
+- Finnan haddie
+- Devilled kidneys
+- Kidneys
+- Liver
+- Lamb's fry
+- Lamb's fry and bacon
+- Steak and eggs
+- Steak
+- Chops
+- Lamb chops
+- Corned beef hash
+- Spam
+- Ham
+- Ham and eggs
+- Gammon
+- Tattie scone
+- Soda bread
+- Boxty
+- Laverbread
+- Oatcakes
+- Haggis
+- Lorne sausage
+- Square sausage
+- Fried bread
+- Fried slice
+- Dripping on toast
+- Bread and dripping
+- Congee with pickles
+- Miso soup
+- Natto
+- Tamago kake gohan
+- Rice
+- Steamed rice
+- Fried rice
+- Nasi lemak
+- Nasi goreng
+- Roti canai
+- Kaya toast
+- Dim sum
+- Yum cha
+- Youtiao
+- Soy milk and youtiao
+- Jianbing
+- Baozi
+- Bao
+- Steamed buns
+- Pho
+- Banh mi
+- Noodles
+- Mi goreng
+- Instant noodles
+- Laksa
+- Idli
+- Dosa
+- Masala dosa
+- Paratha
+- Aloo paratha
+- Poha
+- Upma
+- Puri
+- Chole bhature
+- Roti
+- Chapati
+- Naan
+- Appam
+- Vada
+- Sambar
+- Halwa puri
+- Nihari
+- Kimchi
+- Kimbap
+- Tapsilog
+- Champorado
+- Pandesal
+- Mohinga
+- Kaya
+- Teh tarik
+- Lassi
+- Masala chai
+- Labneh
+- Hummus
+- Ful medames
+- Ful
+- Falafel
+- Manakish
+- Manoushe
+- Za'atar bread
+- Menemen
+- Simit
+- Börek
+- Olives
+- Feta
+- Cheese
+- Cucumber
+- Halloumi
+- Haloumi
+- Pita
+- Flatbread
+- Dates
+- Injera
+- Mandazi
+- Ugali
+- Uji
+- Akara
+- Moi moi
+- Vetkoek
+- Mielie pap
+- Pap
+- Rusks
+- Koeksister
+- Baghrir
+- Msemen
+- Harira
+- Turkish coffee
+- Mint tea
+- Biscuits and gravy
+- Grits and eggs
+- Pop-Tarts
+- Pop Tart
+- Toaster strudel
+- Doughnut
+- Donut
+- Doughnuts
+- Donuts
+- Cinnamon toast
+- Scrapple
+- Country ham
+- Chicken and waffles
+- Breakfast casserole
+- Home fries and eggs
+- Johnnycakes
+- Cornbread
+- Biscuit
+- Bear claw
+- Cruller
+- Coffee cake
+- Banana bread
+- Zucchini bread
+- Toast and jam
+- Maple syrup
+- Syrup
+- Peanut butter and jelly
+- PB&J
+- Cold cuts
+- Salami
+- Rye bread
+- Pumpernickel
+- Knäckebröd
+- Crispbread
+- Ryvita
+- Vita-Weat
+- Cruskits
+- Rice cakes
+- Corn Thins
+- Pickled herring
+- Herring
+- Quark
+- Cottage cheese
+- Cream cheese
+- Brunost
+- Skyr
+- Kefir
+- Buttermilk
+- Müsli
+- Hagelslag
+- Sprinkles on bread
+- Fairy bread
+- Stroopwafel
+- Baguette
+- Tartine
+- Café au lait
+- Bread roll
+- Roll
+- Brötchen
+- Semmel
+- Kaiser roll
+- Pretzel
+- Weisswurst
+- Cornetto
+- Biscotti
+- Biscuits
+- Rusk
+- Zwieback
+- Fette biscottate
+- Acai bowl
+- Smoothie bowl
+- Chia pudding
+- Chia seeds
+- Protein bar
+- Protein pancakes
+- Energy drink
+- Red Bull
+- Coke
+- Diet Coke
+- Water
+- Glass of water
+- Lemon water
+- Kombucha
+- Vitamins
+- Berocca
+- Green juice
+- Celery juice
+- Bulletproof coffee
+- Iced coffee
+- Iced latte
+- Cold brew
+- Matcha
+- Matcha latte
+- Turmeric latte
+- Chai latte
+- Babyccino
+- Tofu scramble
+- Scrambled tofu
+- Sweet potato toast
+- Granola bowl
+- Breakfast bowl
+- Nuts
+- Seeds
+- Almonds
+- LSA
+- Quinoa
+- Buckwheat
+- Gluten-free toast
+- Kale
+- Spinach
+- Sautéed spinach
+- Salad
+- Breakfast salad
+
+### Tier 5: expert (60)
+
+- Champagne
+- Mimosa
+- Bucks fizz
+- Bloody Mary
+- Beer
+- Guinness
+- Wine
+- Whisky
+- Cigarette
+- Coffee and a cigarette
+- Nothing
+- Air
+- Cake
+- Birthday cake
+- Chocolate
+- Ice cream
+- Lollies
+- Chips
+- Crisps
+- Pie
+- Meat pie
+- Sausage roll
+- Burger
+- Hamburger
+- Cheeseburger
+- Chicken nuggets
+- McDonald's
+- Maccas
+- Kebab
+- Curry
+- Soup
+- Pasta
+- Sandwich
+- Vegemite sandwich
+- Cheese sandwich
+- Cheese on toast
+- Cheese and tomato
+- Sardines
+- Sardines on toast
+- Tuna
+- Chicken
+- Fried chicken
+- Roast lamb
+- Kangaroo
+- Witchetty grub
+- Damper
+- Billy tea
+- Bush tucker
+- Anzac biscuit
+- Tim Tam
+- Lamington
+- Hot cross bun
+- Hot cross buns
+- Custard
+- Rice pudding
+- Sago
+- Tapioca
+- Jelly
+- Raw eggs
+- Humble pie
+
+### Tier 6: rare jackpots (2)
+
+- Century egg — Century egg congee | Pidan | Thousand-year egg
+- Surströmming
+
+## Refused on purpose (6)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Breakfast | Brekkie | Brekky | Food | Drink | Meal | Brunch | Something | Anything — "Which food? The deep wants a name."
+- Lunch | Dinner | Supper | Tea time | Dessert — "A different meal."
+- Bowl | Spoon | Plate | Cup | Mug | Toaster | Kettle | Frying pan — "Used at breakfast, but not eaten. Usually."
+- Refused without a reason (near misses of real answers): Toes | Cheese toast | Bagels and

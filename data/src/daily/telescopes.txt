@@ -1,0 +1,85 @@
+id: telescopes
+text: Name a famous telescope or observatory.
+category: science
+flavor: Great glass eyes turned to the sky. The deep has never needed one; it waits for the stars to come down.
+rules: Any notable telescope, space telescope or observatory, by its name.
+---
+1 Hubble | Hubble Space Telescope | HST
+1 James Webb Space Telescope | James Webb | JWST | Webb
+2 Parkes | Parkes radio telescope | The Dish | Murriyang
+2 Siding Spring | Siding Spring Observatory
+2 Arecibo | Arecibo Observatory | Arecibo telescope
+2 Jodrell Bank | Lovell Telescope | Lovell
+2 Mount Palomar | Palomar | Palomar Observatory | Hale Telescope
+2 Mauna Kea | Mauna Kea Observatories | Keck | Keck Observatory | W. M. Keck Observatory
+2 Very Large Telescope | VLT
+2 Very Large Array | VLA
+2 Square Kilometre Array | SKA | Square Kilometer Array
+2 Kepler | Kepler Space Telescope
+2 Chandra | Chandra X-ray Observatory
+2 Spitzer | Spitzer Space Telescope
+2 Royal Observatory Greenwich | Greenwich Observatory | Greenwich
+2 Mount Stromlo | Mount Stromlo Observatory
+2 Sydney Observatory
+2 Mount Wilson | Mount Wilson Observatory | Hooker Telescope
+2 Yerkes Observatory | Yerkes
+2 Lowell Observatory | Lowell
+2 Griffith Observatory | Griffith
+2 Atacama Large Millimeter Array | ALMA
+2 Event Horizon Telescope | EHT
+2 FAST | Five-hundred-metre Aperture Spherical Telescope | Tianyan
+2 Gran Telescopio Canarias | GTC
+2 Extremely Large Telescope | ELT | European Extremely Large Telescope
+2 Vera C. Rubin Observatory | Rubin Observatory | Large Synoptic Survey Telescope | LSST
+2 Giant Magellan Telescope | GMT
+3 Thirty Meter Telescope | TMT
+3 Gaia
+3 TESS | Transiting Exoplanet Survey Satellite
+3 Planck | Planck telescope
+3 Herschel | Herschel Space Observatory
+3 Euclid
+3 Nancy Grace Roman Space Telescope | Roman Space Telescope | Roman
+3 Fermi | Fermi Gamma-ray Space Telescope
+3 Compton | Compton Gamma Ray Observatory
+3 COBE | WMAP
+3 XMM-Newton
+3+~ LIGO | Virgo :: A gravitational-wave detector rather than a telescope. The deep felt the ripples.
+3~ IceCube :: A neutrino detector buried in Antarctic ice, an observatory of a kind. The deep allows it.
+3 Super-Kamiokande | Kamiokande
+3 Murchison Widefield Array | MWA
+3 ASKAP | Australian Square Kilometre Array Pathfinder
+3 Anglo-Australian Telescope | AAT
+3 Australia Telescope Compact Array | ATCA | Narrabri
+3 Tidbinbilla | Canberra Deep Space Communication Complex
+3 Molonglo | Molonglo Observatory
+3 Perth Observatory
+3 Paranal | Paranal Observatory | La Silla | Cerro Tololo
+3 South African Large Telescope | SALT | MeerKAT
+3 Green Bank Telescope | Green Bank
+3 Effelsberg
+3 Leviathan of Parsonstown | Leviathan | Birr Castle
+3 Herschel's 40-foot telescope | Herschel 40-foot
+3 Uraniborg | Tycho Brahe's observatory
+3 Jantar Mantar
+3 Ulugh Beg Observatory | Ulugh Beg
+3 Cheomseongdae
+3~ Stonehenge :: A stone circle aligned with the sun, perhaps the oldest observatory of all. The deep lets it in.
+3 Chankillo
+3 Pic du Midi
+4 Kitt Peak
+4 McDonald Observatory | Hobby–Eberly Telescope
+4 Lick Observatory
+4 Pulkovo Observatory
+4 BTA-6
+4 Subaru | Subaru Telescope
+4 Gemini | Gemini Observatory
+4 Large Binocular Telescope | LBT
+4 Sloan Digital Sky Survey | SDSS
+4 Wide-field Infrared Survey Explorer | WISE | NEOWISE
+4 Hipparcos
+4 CHEOPS
+4 SOHO
+4~ Parker Solar Probe :: A spacecraft that touches the sun rather than a telescope. The deep was impressed.
+4 Allen Telescope Array | ATA | SETI
+6 Big Ear | Big Ear radio telescope | Wow! signal :: In 1977 Ohio's Big Ear radio telescope caught a strong 72-second signal. Astronomer Jerry Ehman circled it and wrote Wow! It never came back.
+x Telescope | Observatory | Space telescope | Radio telescope | Binoculars | Microscope | Lens | Satellite :: Which one? The deep wants a name.

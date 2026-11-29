@@ -1,0 +1,73 @@
+id: seafood
+text: Name a seafood you can eat.
+category: food
+flavor: Pulled from the deep and served with lemon. The deep has noticed, and it is keeping a list.
+rules: Any fish, shellfish or other sea creature eaten as food, or a seafood dish, by its name.
+---
+1 Prawns | Prawn | Shrimp | King prawns | Tiger prawns
+1 Salmon | Atlantic salmon | Smoked salmon
+1 Oysters | Oyster | Sydney rock oyster | Pacific oyster
+1 Tuna | Tuna steak | Yellowfin | Bluefin
+1 Barramundi | Barra
+1 Crab | Crabs | Mud crab | Blue swimmer crab | Spanner crab | King crab
+1 Lobster | Rock lobster | Crayfish | Cray
+1 Calamari | Squid | Salt and pepper squid
+1 Fish and chips
+2 Mussels | Mussel | Blue mussels
+2 Scallops | Scallop
+2 Octopus | Baby octopus
+2 Snapper | Red snapper
+2 Flathead
+2 Whiting | King George whiting
+2 Bream
+2 Cod | Atlantic cod
+2 Haddock
+2 Hake | Hoki
+2 Flake | Gummy shark
+2 Moreton Bay bugs | Balmain bugs | Bugs | Slipper lobster
+2~ Yabbies | Yabby | Marron | Redclaw :: A freshwater crustacean, but the deep allows it.
+2+ Clams / Clam / Vongole | Pipis | Cockles
+2 Abalone | Paua
+2 Sea urchin | Uni
+2 Caviar | Roe | Fish roe | Salmon roe
+2 Sardines | Sardine | Pilchards
+2 Anchovies | Anchovy
+2+ Mackerel | Kingfish | Yellowtail kingfish | Spanish mackerel
+2 Swordfish
+2 Mahi-mahi | Dolphinfish | Dorado
+2~ Trout | Ocean trout | Rainbow trout :: Mostly from rivers and farms, but ocean trout counts. The deep allows it.
+2+ Halibut | Flounder | Sole | Plaice | Dover sole | Turbot
+2 John Dory
+2 Coral trout
+2~ Murray cod :: A river fish, not a sea fish. The deep allows it.
+2 Mullet
+3 Tailor
+3 Leatherjacket
+3 Gurnard
+3 Blue-eye trevalla | Blue eye | Trevalla
+3 Ling
+3 Orange roughy | Deep sea perch
+3 Patagonian toothfish | Toothfish | Chilean sea bass
+3+ Herring | Kipper / Kippers | Rollmops
+3 Eel | Eels | Unagi
+3 Sea bass | Barramundi cod | Grouper
+3 Pollock | Pollack | Coley
+3+~ Tilapia | Basa | Catfish :: Mostly farmed freshwater fish. The deep allows it.
+3+~ Seaweed | Nori | Kelp | Wakame :: A plant of the sea rather than a creature. The deep allows it.
+3 Sea cucumber | Bêche-de-mer | Trepang
+3 Cuttlefish
+3 Langoustine | Scampi | Dublin Bay prawn
+3 Crawfish | Crawdad
+3+ Periwinkles / Winkles / Sea snails | Whelks
+3 Jellyfish
+3+ Sushi | Sashimi | Ceviche | Paella | Bouillabaisse | Chowder | Clam chowder | Fish pie | Fish fingers | Fish cakes | Prawn cocktail | Seafood marinara | Lobster thermidor
+3 Shark | Shark fin
+3 Stingray | Skate
+3+ Barracuda | Wahoo | Cobia
+3 Monkfish
+3~ Krill :: Mostly eaten by whales, and as oil by people. The deep allows it.
+6 Surströmming :: Swedish fermented herring, sold in tins that bulge as the fish keeps fermenting. Many say to open it outdoors, or underwater.
+x Fish | Seafood | Shellfish | Sea | Ocean | Chips | Lemon | Tartare sauce :: Which one? The deep wants a name.
+4+~ Whale / Whale meat | Seal / Seal meat | Turtle / Turtle soup :: Eaten in a few places, and not without argument. The deep counts it.
+4~ Dolphin :: If you mean the dolphinfish, the mahi-mahi, the deep agrees.
+x Mermaid :: A sea creature of legend, and not on any menu the deep knows.

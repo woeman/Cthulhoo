@@ -1,0 +1,1268 @@
+# Name a drink.
+
+Question id: `drinks` · category: food · source: `data/easy.json`
+
+Rules: Any drink, hot or cold, with or without alcohol, by its everyday name, its kind or a well-known brand.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (1231 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (9)
+
+- Water — Tap water | Mineral water | Sparkling water | Soda water | Bottled water | H2O | Aqua
+- Milk — Chocolate milk | Flavoured milk | Strawberry milk | Iced chocolate | Hot chocolate | Milo | Cocoa
+- Coffee — Latte | Cappuccino | Flat white | Espresso | Long black | Iced coffee | Mocha | Expresso | Café solo | Caffè espresso | Shot of espresso | Single espresso | Single shot | Espresso shot | Shot of coffee | Coffee shot | Single shot espresso | Shot | Italian coffee | Caffè latte | Café latte | Oat latte | Oat milk latte | Soy latte | Skinny latte | Soy milk latte | Almond latte | Almond milk latte | Skim latte | Skim milk latte | Coconut latte | Coconut milk latte | Macadamia latte | Macadamia milk latte | Lactose free latte | Full cream latte | Decaf latte | Large latte | Small latte | Regular latte | Medium latte | Strong latte | Weak latte | Double shot latte | Extra hot latte | Hot latte | Takeaway latte | Half strength latte | Latty | Lattay | Latay | Lahtay | Three quarter latte | 3/4 latte | Cappucino | Capuccino | Cappa | Wet cappuccino | Dry cappuccino | Caramel cappuccino | Soy cappuccino | Soy milk cappuccino | Oat cappuccino | Oat milk cappuccino | Almond cappuccino | Almond milk cappuccino | Skim cappuccino | Skim milk cappuccino | Skinny cappuccino | Coconut cappuccino | Coconut milk cappuccino | Macadamia cappuccino | Macadamia milk cappuccino | Lactose free cappuccino | Full cream cappuccino | Decaf cappuccino | Large cappuccino | Small cappuccino | Regular cappuccino | Medium cappuccino | Strong cappuccino | Weak cappuccino | Double shot cappuccino | Extra hot cappuccino | Hot cappuccino | Takeaway cappuccino | Half strength cappuccino | Cap | Soy cap | Skinny cap | Almond cap | Oat cap | Skim cap | Cuppachino | Cuppaccino | Capaccino | Mugaccino | Mugachino | Muggachino | Flattie | Soy flat white | Soy milk flat white | Oat flat white | Oat milk flat white | Almond flat white | Almond milk flat white | Skim flat white | Skim milk flat white | Skinny flat white | Coconut flat white | Coconut milk flat white | Macadamia flat white | Macadamia milk flat white | Lactose free flat white | Full cream flat white | Decaf flat white | Large flat white | Small flat white | Regular flat white | Medium flat white | Strong flat white | Weak flat white | Double shot flat white | Extra hot flat white | Hot flat white | Takeaway flat white | Half strength flat white | Flat | Flatty | Soy flattie | Oat flattie | Café mocha | Caffè mocha | Mochaccino | Mocha latte | Hot mocha | Mocha coffee | Mocha cappuccino | Soy mocha | Oat mocha | Almond mocha | Skim mocha | Skinny mocha | Decaf mocha | Large mocha | Small mocha | Strong mocha | Moka | Choc coffee | Chocolate coffee | Cocoa coffee | Hot chocolate with coffee | Hot chocolate with a shot | Coffee hot chocolate | Mocachino | Mochachino | Mocaccino | Moccachino | Milo coffee | Coffee Milo | Milo with a shot | Ice coffee | Iced | Café glacé | Cold coffee | Farmers Union Iced Coffee | Farmers Union | FUIC | Dare Iced Coffee | Dare | Ice Break | Oak Iced Coffee | Big M Iced Coffee | Barista Bros | Pauls Iced Coffee | Masters Iced Coffee | Norco Iced Coffee | Iced coffee milk | Carton iced coffee | Japanese iced coffee | Tall black
+- Tea — Cup of tea | Cuppa | Green tea | Black tea | Iced tea | Chai | Herbal tea | Green | Chinese green tea | Japanese green tea | Lu cha | Black | Hong cha | Hong cha tea | Kocha | Masala chai | Chai tea | Chai latte | Masala tea | Indian chai | Cutting chai | Dirty chai | Masala chai tea | Chai latte tea | Indian chai tea | Cutting chai tea | Dirty chai tea | Herbal | Herbal infusion | Tisane | Infusion | Herb tea | Herbal infusion tea | Tisane tea | Infusion tea | Ice tea | Lemon iced tea | Peach iced tea
+- Juice — Orange juice | OJ | Apple juice | Fruit juice | Pineapple juice | Grape juice | Cranberry juice | Tomato juice | Juice box
+- Coke — Coca-Cola | Cola | Pepsi | Diet Coke | Coke Zero
+- Lemonade — Sprite | 7 Up | Fanta | Solo | Lift | Soft drink | Soda | Pop | Fizzy drink | Ginger beer | Ginger ale | Root beer | Dr Pepper | Creaming soda | Pasito | Lemon squash | Lemon Lime and Bitters | LLB | Passiona | Kirks | Sarsaparilla soft drink | Lemon lime bitters | Soda lime and bitters | Lime and bitters | Lemon lime and bitters with soda
+- Beer — Lager | Ale | Pint | Stubby | Schooner | Middy | Pot | Cold one | Brew | Coldie | Lager beer
+- Wine — Red wine | White wine | Rosé | Champagne | Prosecco | Sparkling wine | Bubbly | Goon | Rose tea | Rose petal tea | Rosebud tea
+
+### Tier 2: common (13)
+
+- Smoothie — Smoothies | Milkshake | Thickshake | Frappe | Frappuccino | Greek frappé | Café frappé | Nescafé frappé | Frape | Caramel frappé | Frappa | Frappucino | Caramel Frappuccino | Mocha Frappuccino | Java Chip Frappuccino | Frap
+- Cordial — Squash | Ribena | Kool-Aid | Tang
+- Energy drink — Red Bull | Monster | V | Mother | Gatorade | Powerade | Sports drink | Lucozade
+- Vodka — Gin | Rum | Whisky | Whiskey | Tequila | Brandy | Bourbon | Scotch | Cognac | Spirits | Bundy | Bundaberg Rum | Mother's ruin | Ginebra | Ron | Rhum | Uisge beatha | Usquebaugh | Blanco tequila | Reposado | Añejo | Silver tequila | Gold tequila | Tequila blanco | Tequila reposado | Tequila añejo | Blanco | Plata | Joven | Extra añejo | Cristalino | Weinbrand | Napoleon brandy | Bourbon whiskey | Kentucky bourbon | Straight bourbon | Kentucky straight bourbon | Scotch whisky | Scottish whisky | Scotch ale | Wee heavy | Strong Scotch ale | Scotch beer
+- Cocktail — Mojito | Margarita | Martini | Pina colada | Cosmopolitan | Daiquiri | Bloody Mary | Negroni | Espresso martini | Mai tai | Long Island iced tea | Aperol spritz | Spritz | Espresso martini cocktail | Espresso tini | Coffee martini | Mohito | Strawberry mojito | Classic mojito | Moheeto | Mojeeto | Moheto | Mojitos | Passionfruit mojito | Mango mojito | Raspberry mojito | Frozen margarita | Strawberry margarita | Marg | Margs | Spicy margarita | Cadillac margarita | Classic margarita | Margarita on the rocks | Mango margarita | Watermelon margarita | Tequila margarita | Mezcal margarita | Margie | Margy | Margaritas | Chilli margarita | Chili margarita | Coconut margarita | Frozen marg | Dirty martini | Vodka martini | Dry martini | Gin martini | Vodkatini | Gin and French | Wet martini | Perfect martini | Classic martini | Extra dry martini | Shaken not stirred | Bond martini | James Bond martini | Colada | Piña colada cocktail | Pina | Cosmo | Daquiri | Daiquiry | Strawberry daiquiri | Frozen daiquiri | Banana daiquiri | Classic daiquiri | Rum daiquiri | Dakiri | Dackery | Dakery | Daquiry | Mango daiquiri | Bloody Marys | Bloody Marie | Long Island | Long Island Tea | LIIT | Long Island Ice Tea | Long Island Iced Teas | Expresso martini | Vodka espresso | Classic Negroni | Mezcal Negroni | Spritz Veneziano | Venetian spritz | Aperol spritzer
+- Cider — Apple cider | Pear cider
+- Kombucha — Kefir | Booch | Kombucha tea | Booch tea
+- Coconut water
+- Bubble tea — Boba | Boba tea | Pearl milk tea | Tapioca tea | Boba milk tea | Taro milk tea | Taro bubble tea | Brown sugar boba | Brown sugar milk tea | Tiger milk tea
+- Slushie — Slushy | Slurpee | Frozen Coke | Icee
+- Punch — Fruit punch | Sangria | Mulled wine | Eggnog | Sangria blanca | White sangria | Red sangria | Glühwein | Vin chaud | Glögg | Vin brulé | Hot wine | Spiced wine | Rum punch | Bajan rum punch | Jamaican rum punch | Party punch | Punch bowl | Brandy eggnog | Rum eggnog
+- Sake — Soju | Baijiu | Chinese white liquor | Chinese liquor | Shaojiu
+- Port — Sherry | Vermouth | Mead
+
+### Tier 3: known to fans (19)
+
+- Lassi — Mango lassi
+- Horchata
+- Yerba mate — Mate | Chimarrão | Tereré | Yerba mate tea | Mate tea | Chimarrão tea | Tereré tea
+- Kvass — Kvas | Kwas | Bread beer | Kvass beer | Kvas beer | Kwas beer
+- Ayran — Doogh
+- Matcha — Matcha latte | Maccha | Powdered green tea | Matcha tea | Maccha tea | Matcha latte tea
+- Turmeric latte — Golden milk | Dirty chai latte | Chai coffee | Coffee chai | Chai with coffee | Chai with a shot | Chai with espresso
+- Ovaltine — Horlicks | Bournvita
+- Irn-Bru — Inca Kola | Tizer | Vimto | Mountain Dew | Tab | Fresca | Schweppes | Bundaberg
+- Tonic water — Tonic | Bitters | Angostura bitters | Angostura | Aromatic bitters
+- Absinthe — Ouzo | Sambuca | Grappa | Limoncello | Baileys | Kahlua | Schnapps | Jägermeister | Pastis | Raki | Baileys Irish Cream | White sambuca | Black sambuca | Molinari | Absinth | Green Fairy | La Fée Verte | Schnaps | Schnap | Snaps | Lemoncello | Lemon liqueur | Limoncino | Crema di limoncello | Limoncello cream | Jäger | Jaeger | Ricard | Pastis 51 | Lion's milk
+- Kava
+- Tepache — Agua fresca | Jamaica | Tamarind drink
+- Sarsaparilla
+- Buttermilk
+- Soy milk — Almond milk | Oat milk | Rice milk | Coconut milk
+- Shandy — Radler | Panaché | Lager shandy | Beer shandy | Shandygaff
+- Hot toddy — Irish coffee | Grog | Irish | Whiskey coffee | Whisky coffee | Coffee with whiskey | Coffee with whisky | Jameson coffee | Gaelic coffee | Toddy | Hot whisky | Hot whiskey | Whisky toddy | Naval grog | Rum grog
+- Lemon water — Lime cordial | Rose water | Barley water
+
+### Tier 4: obscure (352)
+
+- Pulque
+- Chicha — Chicha de jora | Maize beer | Corn beer | Chicha beer | Chicha de jora beer
+- Pocari Sweat — Calpis | Yakult
+- Sassafras tea — Rooibos | Yerba buena | Redbush | Bush tea | Rooibosch | Rooibos tea | Redbush tea | Rooibosch tea | Red tea
+- Salep — Sahlab
+- Boza
+- Tej
+- Americano — Caffè Americano | Café Americano | American coffee | Hot americano | Black americano
+- Macchiato — Espresso macchiato | Caffè macchiato | Short mac | Short macchiato | Mac | Makiato | Topped up mac
+- Black coffee — Coffee black | Black with one | Black with two | Black with sugar | Black no sugar
+- Filter coffee — Filter | Drip coffee | Brewed coffee | Drip | Batch brew | Batch
+- Instant coffee — Instant | Soluble coffee
+- Cortado
+- Café au lait — Café misto | Caffè misto | Au lait | Misto
+- Turkish coffee — Türk kahvesi | Turkish | Ibrik coffee | Cezve coffee | Serbian coffee | Domaća kafa | Balkan coffee
+- Cold brew — Cold-brew coffee | Cold brewed coffee | Sweet cream cold brew | Vanilla sweet cream cold brew | Cold press | Cold press coffee | Cold foam cold brew
+- Affogato — Affogato al caffè | Afagato | Coffee with ice cream | Ice cream coffee | Espresso with ice cream | Ice cream with espresso | Coffee over ice cream
+- Ristretto — Café serré | Double ristretto
+- Lungo — Caffè lungo | Café allongé | Allongé
+- Doppio — Double espresso | Double shot
+- Piccolo — Piccolo latte
+- Latte macchiato — Vanilla macchiato | Hazelnut macchiato | Iced macchiato
+- White coffee — Coffee with milk | Milky coffee | White | Ipoh white coffee | Coffee with cream | Coffee and cream | Coffee and milk | Coffee with milk and sugar | White with one | White with two | White with sugar | White and one | White and two | Milk and two sugars | Milk and one sugar | Milk and sugar | Milk no sugar | Milk coffee
+- Iced latte — Iced oat latte | Iced vanilla latte
+- Greek coffee — Ellinikos | Cypriot coffee | Greek | Cypriot
+- Vietnamese coffee — Vietnamese iced coffee | Cà phê sữa đá | Cà phê đá | Cà phê phin | Ca phe | Viet coffee | Vietnamese drip coffee | Vietnamese drip | Phin coffee | Vietnamese | Viet
+- Caramel macchiato — Iced caramel macchiato
+- Pumpkin spice latte — PSL | Pumpkin spice | Pumpkin latte
+- Red eye — Shot in the dark
+- Decaf — Decaf coffee | Decaffeinated coffee | Decaffeinated
+- Café con leche — Café com leite
+- Cafetière — French press | Press pot | Plunger coffee | Cafetière coffee | French press coffee | Plunger | Coffee plunger
+- Café crème — Crème | Schümli | Schümlikaffee
+- Pour-over — Hand drip | V60 | Chemex
+- Moka pot coffee — Moka pot | Stovetop espresso | Stovetop coffee | Moka coffee | Caffettiera | Stovetop | Bialetti
+- Nitro cold brew — Nitro coffee | Nitro
+- Dalgona — Dalgona coffee | Whipped coffee | Beaten coffee
+- Bulletproof coffee — Butter coffee | Keto coffee | Bulletproof
+- Carajillo — Café carajillo
+- Arabic coffee — Qahwa | Gahwa | Saudi coffee | Qahwa arabiya | Lebanese coffee | Arabic | Saudi | Lebanese
+- Cuban coffee — Café Cubano | Cafecito | Cuban espresso | Cuban | Cubano
+- Egg coffee — Cà phê trứng | Swedish egg coffee | Vietnamese egg coffee
+- Kaapi — Filter kaapi | South Indian filter coffee | Madras coffee | Mysore filter coffee | Indian filter coffee | Degree coffee | Kumbakonam degree coffee
+- Caffè corretto — Corretto | Espresso corretto | Sambuca coffee | Coffee with sambuca | Grappa coffee | Coffee with grappa
+- Espresso con panna — Con panna | Caffè con panna
+- Vienna coffee — Café Viennois | Viennese coffee | Vienna | Coffee with whipped cream | Whipped cream coffee | Cream coffee | Viennese | Viennois
+- White mocha — White chocolate mocha | White choc mocha
+- Breve — Caffè breve | Breve latte
+- Black eye
+- Dead eye
+- Espresso tonic — Coffee tonic
+- Vanilla latte
+- Caramel latte
+- Iced mocha
+- White Russian
+- Coffee liqueur
+- Iced Americano — Iced long black | Iced black coffee | Iced black
+- Short black
+- Iced cappuccino — Cappuccino freddo
+- Peppermint mocha — Mint mocha
+- Baileys coffee — Baileys and coffee | Irish cream coffee | Baileys latte | Irish cream latte | Coffee with Baileys | Coffee and Baileys | Baileys Irish coffee | Coffee with Irish cream
+- Earl Grey — Earl Gray | Earl Grey tea | Earl Gray tea | Earl Grey Cream | Cream Earl Grey | French Earl Grey | Russian Earl Grey
+- English Breakfast — Breakfast tea | Breakfast blend | English Breakfast tea | Breakfast blend tea
+- Peppermint tea — Peppermint | Mint tea | Mint
+- Camomile — Chamomile | Manzanilla | Camomile tea | Chamomile tea | Manzanilla tea
+- Oolong — Wulong | Oolong tea | Wulong tea
+- White tea — Bai cha
+- Jasmine tea — Jasmine | Jasmine green tea | Jasmine pearls | Dragon pearls | Jasmine dragon pearls | Jasmine pearls tea | Dragon pearls tea | Jasmine dragon pearls tea
+- Darjeeling — Darjeeling first flush | Darjeeling second flush | First flush | Second flush | Darjeeling tea | Darjeeling first flush tea | Darjeeling second flush tea | First flush tea | Second flush tea
+- Assam — Assam black | Assam tea | Assam black tea
+- Lady Grey — Lady Grey tea
+- Lapsang souchong — Lapsang | Souchong | Smoked tea | Zhengshan xiaozhong | Lapsang souchong tea | Lapsang tea | Souchong tea | Zhengshan xiaozhong tea
+- Ceylon — Sri Lankan tea | Ceylon tea
+- Builder's tea — Builder's brew | Builder's | Builder's brew tea
+- Fruit tea — Fruit infusion | Berry tea | Red berry tea | Forest fruits tea | Fruit infusion tea | Strawberry tea | Raspberry tea | Mango tea | Passion fruit tea | Apple and cinnamon | Summer fruits | Cherry tea
+- Lemon tea — Lemon | Tea with lemon | Honey and lemon | Honey lemon tea | Lemon and honey
+- Ginger tea — Ginger
+- Lemon and ginger — Ginger and lemon | Lemon ginger | Lemon and ginger tea | Ginger and lemon tea | Lemon ginger tea
+- Gunpowder — Gunpowder green | Pearl tea | Zhu cha | Gunpowder tea | Gunpowder green tea | Zhu cha tea
+- Sencha — Sencha tea
+- Genmaicha — Popcorn tea | Brown rice tea | Rice tea | Genmaicha tea
+- Pu-erh — Pu'er | Ripe pu-erh | Raw pu-erh | Sheng pu-erh | Shou pu-erh | Pu-erh tea | Pu'er tea | Ripe pu-erh tea | Raw pu-erh tea | Sheng pu-erh tea | Shou pu-erh tea
+- Irish Breakfast — Irish Breakfast tea
+- Milk tea — Tea with milk
+- Hibiscus — Karkadé | Agua de jamaica | Bissap | Rosella | Hibiscus tea | Karkadé tea | Agua de jamaica tea | Bissap tea | Rosella tea | Sorrel | Sorrel tea
+- Rosehip — Rosehip tea
+- Sweet tea — Southern sweet tea
+- Thai tea — Thai iced tea | Cha yen | Thai milk tea | Cha yen tea
+- Moroccan mint — Maghrebi mint tea | Touareg tea | Atay | Moroccan mint tea | Atay tea
+- Nettle — Stinging nettle | Nettle tea | Stinging nettle tea
+- Turkish tea — Çay | Rize tea
+- Peach tea — Peach black tea | Peach green tea
+- Keemun — Qimen | Keemun black | Keemun tea | Qimen tea | Keemun black tea
+- Long Jing — Dragon Well | Lung Ching | Long Jing tea | Dragon Well tea | Lung Ching tea
+- Tieguanyin — Iron Goddess | Iron Goddess of Mercy | Ti Kuan Yin | Tieguanyin tea | Iron Goddess tea | Iron Goddess of Mercy tea | Ti Kuan Yin tea
+- Silver Needle — Bai Hao Yin Zhen | Silver Tip | Silver Needles | Silver Needle tea | Bai Hao Yin Zhen tea | Silver Tip tea | Silver Needles tea
+- White Peony — Bai Mu Dan | Pai Mu Tan | White Peony tea | Bai Mu Dan tea | Pai Mu Tan tea
+- Gyokuro — Gyokuro tea
+- Bancha — Bancha tea
+- Kukicha — Twig tea | Stem tea | Kukicha tea
+- Hojicha — Houjicha | Roasted green tea | Hojicha tea | Houjicha tea
+- Nilgiri — Nilgiri tea
+- Kenyan tea — Kenya tea | Kenyan
+- Yunnan — Dian Hong | Yunnan black | Yunnan gold | Yunnan tea | Dian Hong tea | Yunnan black tea | Yunnan gold tea
+- Formosa oolong — Taiwanese oolong | Formosa | Formosa oolong tea | Taiwanese oolong tea | Formosa tea
+- Milk oolong — Jin Xuan | Milky oolong | Milk oolong tea | Jin Xuan tea | Milky oolong tea
+- Orange pekoe — Pekoe | Broken orange pekoe | Orange pekoe tea | Pekoe tea | Broken orange pekoe tea
+- Russian Caravan — Caravan | Russian Caravan tea | Caravan tea
+- Scottish Breakfast — Scottish Breakfast tea
+- Yellow tea — Huang cha | Huang cha tea
+- Teh tarik — Pulled tea
+- Hong Kong milk tea — Hong Kong-style milk tea | Pantyhose tea | Silk stocking tea
+- Butter tea — Po cha | Yak butter tea | Tibetan tea | Gur gur cha | Po cha tea | Gur gur cha tea
+- Barley tea — Mugicha | Boricha | Roasted barley tea | Mugicha tea | Boricha tea
+- Ginseng tea — Ginseng
+- Chrysanthemum tea — Chrysanthemum
+- Spearmint — Spearmint tea
+- Fennel — Fennel seed tea | Fennel tea
+- Lemongrass — Lemongrass tea
+- Liquorice — Licorice | Liquorice root | Licorice root | Liquorice tea | Licorice tea | Liquorice root tea | Licorice root tea
+- Turmeric — Turmeric tea
+- Lavender — Lavender tea
+- Da Hong Pao — Big Red Robe | Da Hong Pao tea | Big Red Robe tea
+- Afternoon tea — Afternoon blend | Afternoon blend tea
+- Old Fashioned — Bourbon Old Fashioned | Whisky Old Fashioned | Whiskey Old Fashioned | Old Fashion | Rye Old Fashioned
+- Sex on the Beach — Sex on a Beach | Sex on Beach
+- Gin and tonic — G&T | Gin tonic | Gin tonica | Gin and tonic water | GT
+- Pornstar Martini — Passion fruit martini | Pornstar
+- Manhattan — Perfect Manhattan | Dry Manhattan | Rye Manhattan | Bourbon Manhattan
+- Caipirinha — Caipi
+- Tequila Sunrise — Sunrise
+- Moscow Mule — Mule | Vodka mule | Vodka and ginger beer
+- Caucasian
+- Cuba Libre — Rum and Coke | Rum and Cola | Bacardi and Coke | Bacardi Coke | Rum Coke | Rum and Coca-Cola | Cuba Libra | Bundy and Coke | Bundy and cola | Bundy Coke | Bundaberg and Coke | Bundy rum and Coke | Spiced rum and Coke | Kraken and Coke | Captain and Coke | Captain Morgan and Coke | Sailor Jerry and Coke
+- Screwdriver — Vodka orange | Vodka and orange | Vodka and orange juice | Vodka OJ
+- Whisky Sour — Whiskey Sour | Sour | Bourbon sour | Scotch sour
+- Mimosa — Mimosa cocktail | Bottomless mimosa | Champagne and orange juice | Champagne and OJ
+- Bellini — Peach Bellini
+- Pimm's — Pimm's Cup | Pimm's No. 1 | Pimm's No. 1 Cup
+- Buck's Fizz
+- Vodka tonic — Vodka and tonic
+- Jack and Coke — Jack Coke | JD and Coke | Whiskey and Coke | Whisky and Coke | Whiskey Coke | Bourbon and Coke | Bourbon Coke | Jack and Coca-Cola | Scotch and Coke | Jack Daniels and Coke | Jim Beam and Coke | Beam and Coke | Beam and cola | Wild Turkey and Coke | Bourbon and cola | Whiskey and cola | Whisky and cola | Makers and Coke
+- Pisco Sour
+- Amaretto Sour
+- Kir Royale — Kir Royal
+- Kir
+- Sidecar
+- Tom Collins — Collins | Gin Collins
+- Gimlet — Vodka gimlet | Gin Gimlet
+- Sazerac
+- Mint Julep — Julep
+- Zombie — Zombie punch
+- Hurricane — Hurricane cocktail
+- Dark 'n' Stormy — Dark and Stormy | Rum and ginger | Rum and ginger beer | Rum and ginger ale | Rum and dry | Bundy and dry | Bundy and ginger beer
+- Paloma — Tequila and grapefruit | Spicy Paloma
+- Gin Fizz — Fizz
+- French 75
+- Singapore Sling — Sling
+- Harvey Wallbanger
+- Grasshopper
+- Brandy Alexander — Alexander
+- Snowball
+- Champagne cocktail
+- Kamikaze
+- Lemon Drop — Lemon Drop Martini | Lemon drop shot
+- Appletini — Apple martini | Sour apple martini
+- Blue Lagoon
+- Woo Woo
+- Fuzzy Navel
+- Sea Breeze
+- Rob Roy
+- Rusty Nail
+- Boulevardier
+- Aviation
+- Bramble
+- Vesper — Vesper martini
+- Michelada
+- Snakebite — Snakebite and black
+- Jägerbomb — Jägerbomb shot
+- Vodka Red Bull — Vodka and Red Bull | Vodbull
+- Negroni Sbagliato — Sbagliato
+- Tequila slammer — Slammer
+- Screaming orgasm
+- Slippery nipple
+- Midori sour
+- Vodka soda — Vodka and soda | Vodka lime and soda | Vodka lime soda | Vodka soda lime | Vodka lime | Vodka fresh lime | Vodka soda fresh lime | VLS
+- Vodka Coke — Vodka and Coke | Vodka and Coca-Cola | Vodka cola
+- Highball — Whisky highball | Whiskey highball | Japanese highball | Scotch and soda | Whisky and soda | Whiskey and soda | Whisky soda | Scotch soda | Highball cocktail
+- Spritzer — White wine spritzer | Wine spritzer | Wine and soda | Gespritzter
+- Vodka lemonade — Vodka and lemonade | Vodka lemon | Vodka squash | Vodka lemon squash | Vodka lemon lime
+- Rum Runner
+- Campari Spritz — Campari spritzer
+- Gin Sour
+- Brandy Sour
+- Dirty Shirley — Dirty Shirley Temple
+- Garibaldi — Campari and orange | Campari orange | Campari and orange juice
+- Campari Soda — Campari and soda
+- Malibu and pineapple — Malibu pineapple | Malibu and pineapple juice | Rum and pineapple
+- Archers and lemonade — Peach schnapps and lemonade | Archers lemonade
+- Pimm's and lemonade — Pimms lemonade
+- Amaretto — Disaronno | Amaretto di Saronno | Almond liqueur
+- Irish whiskey — Irish whisky
+- Rye whiskey — Rye | Rye whisky | American rye | Straight rye
+- Single malt — Single malt Scotch | Single malt whisky | Malt whisky | Malt
+- Mezcal — Mescal
+- Calvados
+- Pisco
+- Moonshine — Hooch | White lightning | White dog | White whiskey | Unaged whiskey | New make spirit | New make
+- Tia Maria
+- Cointreau
+- Grand Marnier
+- Triple sec — Orange liqueur
+- Southern Comfort — SoCo
+- Malibu — Coconut rum | Coconut liqueur
+- Campari
+- Aperol
+- Sloe gin
+- Advocaat — Advokaat | Warninks | Egg liqueur | Eggnog liqueur | Eierlikör | Verpoorten
+- Peach schnapps — Archers | Peach liqueur | Peachtree
+- Dark rum — Black rum | Brown rum
+- White rum — Light rum | Silver rum | Clear rum
+- Spiced rum
+- Irish cream — Irish cream liqueur | Cream liqueur
+- Fireball — Fireball whisky | Cinnamon whisky
+- Armagnac
+- Cachaça — Pinga
+- Curaçao — Blue Curaçao | Orange curaçao
+- Drambuie
+- Frangelico — Hazelnut liqueur
+- Chartreuse — Green Chartreuse | Yellow Chartreuse
+- Bénédictine — DOM Bénédictine
+- Midori — Melon liqueur
+- Crème de menthe — Mint liqueur
+- Crème de cassis — Cassis | Blackcurrant liqueur
+- London dry gin — London dry | London gin | Dry gin
+- Herbal liqueur — Herb liqueur | Kräuterlikör
+- American whiskey — American whisky
+- Tennessee whiskey — Tennessee whisky
+- Japanese whisky — Japanese whiskey
+- Canadian whisky — Canadian whiskey | Canadian rye
+- Blended whisky — Blended Scotch | Blended malt | Blended whiskey
+- Poitín — Poteen | Potcheen
+- Golden rum — Gold rum | Amber rum
+- Navy rum
+- Overproof rum — Overproof | 151 rum
+- Rhum agricole — Agricole | Agricole rum
+- Old Tom gin — Old Tom
+- Genever — Jenever | Geneva | Dutch gin | Hollands | Oude genever | Jonge genever
+- Rhubarb gin — Flavoured gin | Flavored gin | Strawberry gin | Raspberry gin | Blood orange gin | Orange gin | Lemon gin | Cherry gin | Elderflower gin | Gooseberry gin | Blackberry gin | Rose gin | Parma violet gin | Pineapple gin | Passion fruit gin | Grapefruit gin
+- Applejack
+- Apple brandy — Cider brandy | Somerset cider brandy
+- Kirsch — Kirschwasser | Cherry eau de vie
+- Slivovitz — Slivovice | Śliwowica | Šljivovica | Plum brandy | Slivovica | Zwetschgenwasser | Zwetschgenschnaps | Pflümli
+- Pálinka
+- Rakia — Rakija | Rakiya
+- Eau de vie — Fruit brandy
+- Aguardiente
+- Arak
+- Anisette — Anise liqueur
+- Pernod
+- Akvavit — Aquavit | Linie aquavit
+- Shochu
+- Bison grass vodka — Żubrówka | Bison vodka
+- Flavoured vodka — Flavored vodka | Vanilla vodka | Citrus vodka | Lemon vodka | Cherry vodka | Raspberry vodka | Orange vodka | Strawberry vodka | Apple vodka | Peach vodka | Mango vodka | Coconut vodka | Caramel vodka | Salted caramel vodka | Whipped cream vodka | Chocolate vodka | Coffee vodka | Honey vodka | Blackcurrant vodka | Passion fruit vodka | Watermelon vodka | Cucumber vodka | Grapefruit vodka | Lime vodka | Blueberry vodka | Pineapple vodka
+- Licor de café
+- Amarula
+- Galliano
+- Fernet-Branca — Fernet
+- Amaro — Amaro Nonino | Amaro Lucano
+- Becherovka
+- Chambord
+- Maraschino — Luxardo | Maraschino liqueur
+- Cherry brandy — Cherry liqueur
+- Apricot brandy — Apricot liqueur | Marillenschnaps | Marillenbrand | Barackpálinka
+- Licor 43 — Cuarenta y Tres | Licor Cuarenta y Tres
+- St-Germain — Elderflower liqueur
+- Crème de cacao — Chocolate liqueur
+- Stout — Stout beer
+- IPA — IPA beer | India pale ale | American IPA | English IPA | American IPA beer | English IPA beer
+- Pale ale — American pale ale | APA | English pale ale | Pale
+- Bitter — Bitter ale | English bitter | Bitter beer | English bitter beer | Yorkshire bitter | Northern bitter
+- Pilsner — Pils | Pilsener | Pilsner lager | Bohemian pilsner | Czech pilsner | Czech pale lager | German pilsner | German pils | Italian pilsner | New Zealand pilsner | Pilsner beer | Pils beer | Pilsener beer | Pilsner lager beer | Bohemian pilsner beer | Czech pilsner beer | German pilsner beer | German pils beer | Italian pilsner beer | New Zealand pilsner beer | American pilsner | Světlý ležák | Ležák | Výčepní
+- Porter — London porter | English porter | Porter beer | London porter beer | English porter beer
+- Wheat beer — Wheat | Wheat ale | American wheat | American wheat beer
+- Mild — Mild ale | Dark mild | Light mild | English mild | Mild beer | Dark mild beer | Light mild beer | English mild beer
+- Golden ale — Golden | Summer ale | Golden beer | British golden ale | English golden ale
+- Brown ale — Brown | Nut brown ale | Northern brown ale | Southern brown ale | English brown ale | American brown ale | London brown ale | Brown beer | Nut brown
+- Irish red ale — Red ale | Irish red | Red | Red beer | Irish ale | Irish red beer
+- Amber ale — Amber | American amber ale | American amber | Amber beer | American amber beer
+- Blonde ale — Blonde | Blond ale | Blond | Blond beer | Blonde beer
+- Light lager — Light beer | Lite beer | American light lager | Light lager beer | American light lager beer
+- Hefeweizen — Hefe | Weissbier | Weizen | Weizenbier | Hefeweissbier | Weisse | Weiss | Bavarian wheat beer | German wheat beer | Hefeweizen beer | Hefe beer | Weizen beer | Weisse beer | Weiss beer
+- Witbier — Wit | White beer | Belgian white | Belgian wheat beer | Bière blanche | Blanche | Belgian witbier | Belgian white beer | Blanche beer
+- Dunkel — Munich dunkel | Dunkles | Dunkel lager | Munich dark | Dunkel beer | Munich dunkel beer | Dunkles beer | Dunkel lager beer | Munich dark beer
+- Helles — Munich helles | Hell | Helles lager | Münchner Hell | Helles beer | Munich helles beer | Hell beer | Helles lager beer | Münchner Hell beer
+- Märzen — Maerzen | Märzenbier | March beer | Märzen beer | Maerzen beer
+- Oktoberfest beer — Oktoberfest | Oktoberfestbier | Octoberfest | Oktoberfest lager | Octoberfest beer | Oktoberfest lager beer | Wiesn | Wiesnbier
+- Bock — Bockbier | Bock beer | Dunkles Bock | Dunkler Bock | Bok
+- Kölsch — Koelsch | Kölsch beer | Koelsch beer
+- Saison — Bière de saison | Saison beer
+- Lambic — Lambiek | Lambik | Fruit lambic | Lambic beer | Lambiek beer | Lambik beer | Fruit lambic beer | Pêche | Peach lambic | Blackcurrant lambic
+- Sour beer — Sour ale | Kettle sour | Fruited sour | Smoothie sour | Kettle sour beer | Fruited sour beer | Smoothie sour beer
+- Barley wine — Barley wine ale | English barley wine | American barley wine | Barley wine beer | English barley wine beer | American barley wine beer
+- Imperial stout — Russian imperial stout | RIS | Imperial Russian stout | Double stout | Imperial stout beer | Russian imperial stout beer | Imperial Russian stout beer | Double stout beer
+- Milk stout — Sweet stout | Cream stout | Milk stout beer | Sweet stout beer | Cream stout beer
+- Oatmeal stout — Oat stout | Oatmeal stout beer | Oat stout beer
+- Dry stout — Irish stout | Irish dry stout | Dry stout beer | Irish stout beer | Irish dry stout beer | Nitro stout
+- Double IPA — DIPA | Imperial IPA | IIPA | Double IPA beer | DIPA beer | Imperial IPA beer | IIPA beer
+- New England IPA — NEIPA | Hazy IPA | Hazy | Juicy IPA | East Coast IPA | Vermont IPA | New England IPA beer | NEIPA beer | Hazy IPA beer | Hazy beer | Juicy IPA beer | Vermont IPA beer
+- Best bitter — Best | Special bitter | Special bitter beer
+- Extra special bitter — ESB | Extra special | Strong bitter | Premium bitter | Extra special bitter beer | Extra special beer | Strong bitter beer | Premium bitter beer
+- Fruit beer — Fruit | Fruit lager | Fruit lager beer
+- Dubbel — Double | Belgian dubbel | Belgian double | Dubble | Dubbel beer | Double beer | Belgian dubbel beer | Belgian double beer | Dubble beer | Abbey dubbel | Trappist dubbel
+- Tripel — Belgian tripel | Triple | Belgian triple | Trippel | Tripel beer | Belgian tripel beer | Triple beer | Belgian triple beer | Trippel beer | Abbey tripel | Trappist tripel
+- Quadrupel — Belgian quad | Quadruple | Quadrupel beer | Quad beer | Belgian quad beer | Quadruple beer
+- Belgian blonde — Belgian blond | Belgian blonde ale | Belgian blond ale | Belgian blonde beer | Belgian blond beer
+- Flanders red ale — Flanders red | Flemish red | Flemish red ale | Flemish red-brown | Flanders red beer | Flemish red beer | Flemish red-brown beer
+- Gueuze — Geuze | Gueze | Oude geuze | Gueuze beer | Geuze beer | Gueze beer | Oude geuze beer
+- Kriek — Kriek lambic | Cherry lambic | Cherry beer | Kriekenbier | Kriek beer | Kriek lambic beer | Cherry lambic beer | Oude kriek
+- Gose — Leipziger Gose | Gose beer | Leipziger Gose beer
+- Berliner Weisse — Berliner weiss | Berliner | Berliner Weisse beer | Berliner weiss beer | Berliner beer
+- Rauchbier — Smoked beer | Smoked lager | Rauch | Bamberg smoked beer | Smoked lager beer | Rauch beer | Smoked
+- Schwarzbier — Black lager | Black beer | Schwarz | Black lager beer | Schwarz beer
+- Altbier — Alt | Düsseldorf altbier | Düsseldorfer Alt | Düsseldorfer Alt beer
+- Doppelbock — Double bock | Dopplebock | Doppelbock beer | Double bock beer | Dopplebock beer
+- Weizenbock — Wheat bock | Weizenbock beer | Wheat bock beer
+- Dunkelweizen — Dark wheat beer | Dunkles Weissbier | Dunkelweiss | Dark hefeweizen | Dunkelweizen beer | Dunkelweiss beer | Dark hefeweizen beer
+- Kellerbier — Keller | Zwickelbier | Zwickel | Cellar beer | Ungespundet | Keller beer | Zwickel beer | Ungespundet beer
+- Festbier — Fest beer
+- Vienna lager — Wiener lager | Viennese lager | Vienna lager beer | Vienna beer | Wiener lager beer | Viennese lager beer
+- Pale lager — International pale lager | Premium lager | Euro lager | Continental lager | European lager | Premium lager beer | Euro lager beer | Continental lager beer | European lager beer
+- Dark lager — International dark lager | Dark lager beer | International dark lager beer
+- Amber lager — Red lager | International amber lager | Amber lager beer | Red lager beer | International amber lager beer
+- American lager — American adjunct lager | Adjunct lager | Standard American lager | American pale lager | American lager beer | American adjunct lager beer | Adjunct lager beer | Standard American lager beer
+- Baltic porter — Baltic porter beer
+- Black IPA — Cascadian dark ale | India black ale | American black ale | Black IPA beer
+- West Coast IPA — West Coast
+- Session IPA — Session IPA beer
+- Old ale — Stock ale
+- Strong ale — English strong ale | British strong ale
+- Scottish ale — Scottish | Scottish light | Scottish heavy | Scottish export | Shilling ale | 60 shilling | 70 shilling | 80 shilling | 90 shilling | Heavy | 60 shilling beer | 70 shilling beer | 80 shilling beer | 90 shilling beer
+- Winter warmer — Winter ale | Winter beer | Winter warmer beer
+- Christmas beer — Christmas ale | Bière de Noël | Juleøl | Julöl | Holiday ale | Kerstbier | Weihnachtsbier | Juleøl beer | Julöl beer
+- Cream ale
+- California common — Steam beer | California steam beer | Steam | California common beer
+- Malt liquor — Malt liquor beer
+- Pumpkin ale — Pumpkin beer | Pumpkin spice ale
+- Breakfast stout — Coffee stout beer | Espresso stout beer | Breakfast stout beer | Coffee porter beer
+- Chocolate stout — Chocolate porter | Chocolate stout beer | Chocolate porter beer
+- Oyster stout — Oyster stout beer
+- Ordinary bitter — Ordinary | Session bitter | Session bitter beer
+- Spiced beer — Spice beer | Spiced ale | Herb beer | Herb and spice beer
+
+### Tier 5: expert (837)
+
+- Cortadito
+- Café de olla
+- Café bombón — Café bonbon | Bombón
+- Café con hielo
+- Bicerin
+- Marocchino — Caffè marocchino
+- Einspänner
+- Wiener Melange — Melange
+- Shakerato — Caffè shakerato | Shaken espresso | Iced shaken espresso | Brown sugar oat shaken espresso | Brown sugar oat milk shaken espresso | Iced brown sugar oatmilk shaken espresso
+- Freddo espresso
+- Freddo cappuccino
+- Eiskaffee — Eiscafé | Coffee float | Iced coffee with ice cream | Float
+- Café liégeois — Liégeois
+- Espresso romano — Caffè romano | Romano
+- Galão
+- Bica
+- Cafezinho
+- Noisette — Café noisette
+- Calypso coffee — Jamaican coffee | Tia Maria coffee | Coffee with Tia Maria | Tia Maria and coffee | Calypso
+- Scotch coffee — Highland coffee | Gaelic
+- Spanish coffee
+- Mexican coffee — Mexican
+- Café royale — Coffee royale | Café royal | Royal coffee | Royale
+- Black Russian
+- Yuanyang — Yuenyeung | Kopi cham | Coffee with tea | Coffee tea | Tea coffee | Coffee and tea | Tea with coffee | Coffee milk tea | Coffee bubble tea | Coffee boba
+- Kopi — Kopi susu | Kopi peng | Kopi ais | Kopi tarik
+- Thai iced coffee — Oliang | Thai coffee | Thai ice coffee | Thai | Thai iced
+- Cowboy coffee — Cowboy
+- Percolated coffee — Percolator coffee | Percolator | Perc coffee | Perked coffee | Perc | Perked
+- Gibraltar
+- Magic
+- Half-caf
+- Double-double
+- Chicory coffee — Coffee and chicory | Café au lait with chicory | Chicory
+- Coffee milkshake — Coffee shake | Coffee frappe | Coffee thickshake | Coffee frape
+- Gingerbread latte
+- Spanish latte
+- Hazelnut latte
+- Iced flat white
+- Frozen coffee — Blended coffee | Ice blended | Coffee Coolatta | Coffee smoothie | Coffee slushie | Coffee slushy | Frozen latte
+- Long macchiato — Long mac | Long mac topped up | Topped up long mac | Long macchiato topped up
+- Toffee nut latte
+- Salted caramel latte
+- Bosnian coffee — Bosanska kahva | Bosnian
+- Brandy coffee — Coffee with brandy | Cognac coffee
+- Kahlúa coffee — Coffee with Kahlúa | Kahlua and coffee | Coffee and Kahlua
+- AeroPress — AeroPress coffee
+- Dirty matcha — Dirty matcha latte | Matcha coffee | Coffee matcha | Matcha espresso | Matcha with a shot
+- Tinto — Tintico
+- Coffee milk — Coffee flavoured milk | Coffee flavored milk
+- Iced Capp — Ice Capp
+- Armenian coffee — Soorj | Surj | Armenian
+- B-52
+- Mudslide
+- Barraquito
+- Café del tiempo
+- Leche y leche
+- Café manchado
+- Pingado
+- Meia de leite
+- Garoto
+- Kapuziner
+- Fiaker
+- Verlängerter
+- Kleiner Brauner — Brauner | Großer Brauner
+- Kaisermelange
+- Maria Theresia
+- Franziskaner
+- Rüdesheimer Kaffee — Rüdesheimer coffee | Rüdesheimer
+- Mazagran — Coffee lemonade | Coffee with lemonade
+- Caffè leccese — Caffè in ghiaccio con latte di mandorla
+- Moretta — Moretta fanese
+- Caffè freddo
+- Keoke coffee — Keoke
+- Qishr
+- Buna — Jebena buna | Ethiopian coffee
+- Cascara latte
+- Siphon coffee — Vacuum coffee | Syphon coffee | Siphon
+- Cold drip — Kyoto coffee | Dutch coffee | Kyoto-style cold drip
+- Eggnog latte
+- Mocha frappé
+- Lágrima
+- Café brûlot — Café brûlot diabolique | Brûlot
+- Café lechero
+- Kopi joss — Kopi jos
+- Kopi tubruk
+- Salt coffee — Cà phê muối | Sea salt coffee | Salted coffee
+- Coconut coffee — Cà phê dừa
+- Bạc xỉu
+- Canned coffee — Boss coffee | Suntory Boss | Georgia coffee | Coffee in a can | Can of coffee | Bottled coffee | Ready-to-drink coffee
+- Mırra
+- Kaffeost — Kaffeeost | Coffee cheese | Cheese coffee
+- Cardamom coffee
+- Lavender latte
+- Cinnamon dolce latte
+- Honey latte
+- Koffie verkeerd
+- Triple-triple
+- Café hafuch — Hafuch
+- Caffè ginseng — Ginseng coffee | Caffè al ginseng
+- Asiático — Café asiático
+- Colorado Bulldog
+- Brave Bull
+- Baby Guinness
+- Triple espresso — Triplo | Triple shot | Triple shot espresso
+- Quad espresso — Quad | Quad shot | Quadruple espresso | Quadruple shot | Four shots
+- Pod coffee — Capsule coffee | Coffee from a pod | Pod machine coffee
+- Mushroom coffee — Lion's mane coffee | Reishi coffee | Chaga coffee
+- Protein coffee — Proffee | Coffee with protein powder | Protein iced coffee
+- Liqueur coffee — Coffee with liqueur | Spiked coffee | Boozy coffee | Alcoholic coffee | Coffee with alcohol | Roman coffee | Russian coffee | Monk's coffee | Caribbean coffee | Rum coffee | Coffee with rum | Amaretto coffee | Frangelico coffee | Cointreau coffee | Grand Marnier coffee | Drambuie coffee | Galliano coffee
+- Kahlúa and milk — Kahlua milk | Kahlúa and cream | Tia Maria and milk | Sombrero
+- Coffee stout — Coffee beer | Espresso stout | Coffee porter
+- Pistachio latte
+- Biscoff latte — Lotus Biscoff latte | Cookie butter latte
+- Tiramisu latte
+- Bumble coffee — Bumblebee coffee | Orange juice coffee | Espresso and orange juice | Orange espresso
+- Pharisäer — Pharisee coffee
+- Café touba — Touba coffee | Touba
+- Lemon verbena — Verbena | Lemon verbena tea | Verbena tea
+- Lemon balm — Melissa | Lemon balm tea | Melissa tea
+- Elderflower — Elderflower tea
+- Echinacea — Echinacea tea
+- Dandelion — Dandelion root | Dandelion tea | Dandelion root tea
+- Cinnamon — Cinnamon tea
+- Sage — Sage tea
+- Honeybush — Honeybush tea
+- Tulsi — Holy basil | Tulsi tea | Holy basil tea
+- Valerian — Valerian tea
+- Linden — Lime flower | Lime blossom | Tilleul | Linden flower | Linden tea | Lime flower tea | Lime blossom tea | Tilleul tea | Linden flower tea
+- Yuzu tea — Yuja tea | Yuja-cha | Yuzu | Yuja-cha tea | Citron tea
+- Butterfly pea — Blue tea | Butterfly pea flower | Butterfly pea tea | Butterfly pea flower tea
+- Lotus tea — Lotus | Vietnamese lotus tea | Lotus leaf tea | Lotus flower tea | Trà sen
+- Coca tea — Mate de coca | Coca leaf tea | Mate de coca tea
+- London Fog — Earl Grey latte | London Fog tea | Earl Grey latte tea
+- Kashmiri chai — Noon chai | Pink tea | Sheer chai | Kashmiri chai tea | Noon chai tea | Sheer chai tea
+- Kahwa — Kashmiri kahwa | Kahwa tea | Kashmiri kahwa tea
+- Dark tea — Hei cha
+- Brick tea — Tea brick | Compressed tea
+- Golden Monkey — Golden Monkey tea
+- Bi Luo Chun — Pi Lo Chun | Green Snail Spring | Bi Luo Chun tea | Pi Lo Chun tea | Green Snail Spring tea
+- Huangshan Maofeng — Mao Feng | Huangshan Maofeng tea | Mao Feng tea
+- Shou Mei — Sow Mee | Shou Mei tea | Sow Mee tea
+- Dong Ding — Tung Ting | Dong Ding tea | Tung Ting tea
+- Alishan — High mountain oolong | Alishan tea | High mountain oolong tea
+- Wuyi rock tea — Yancha | Rock tea | Wuyi oolong | Yancha tea | Wuyi oolong tea
+- Phoenix Dan Cong — Dan Cong | Phoenix oolong | Phoenix Dan Cong tea | Dan Cong tea | Phoenix oolong tea
+- Chun Mee — Precious eyebrows | Chun Mee tea | Precious eyebrows tea
+- Nuwara Eliya — Nuwara Eliya tea
+- Shincha — Shincha tea
+- Prince of Wales — Prince of Wales blend | Prince of Wales tea | Prince of Wales blend tea
+- Apple tea — Turkish apple tea
+- Blackcurrant tea — Blackcurrant
+- Raspberry leaf — Raspberry leaf tea
+- Baozhong — Pouchong | Wenshan Baozhong | Baozhong tea | Pouchong tea | Wenshan Baozhong tea
+- Karak chai — Karak | Karak tea | Karak chai tea
+- Doodh patti — Doodh pati | Dudh patti | Doodh patti tea | Doodh pati tea | Dudh patti tea
+- Cheese tea — Cheese foam tea | Milk foam tea
+- Royal milk tea
+- Blooming tea — Flowering tea
+- Liu Bao — Liu Bao tea
+- Fu brick — Fu Zhuan | Fu brick tea | Fu Zhuan tea
+- Tuocha — Tuocha tea
+- Jin Jun Mei — Jin Jun Mei tea
+- Shui Xian — Water Sprite | Shui Hsien | Shui Xian tea | Water Sprite tea | Shui Hsien tea
+- Rou Gui — Rou Gui tea
+- Huangjin Gui — Huangjin Gui tea
+- Tai Ping Hou Kui — Tai Ping Hou Kui tea
+- Lu'an Melon Seed — Lu'an Guapian | Liu An Gua Pian | Lu'an Melon Seed tea | Lu'an Guapian tea | Liu An Gua Pian tea
+- Xinyang Maojian — Xinyang Maojian tea
+- Anji Bai Cha — Anji white | Anji Bai Cha tea | Anji white tea
+- Gong Mei — Gong Mei tea
+- Junshan Yinzhen — Junshan Yinzhen tea
+- Huoshan Huangya — Huoshan Huangya tea
+- Kabusecha — Kabusecha tea
+- Tencha — Tencha tea
+- Konacha — Konacha tea
+- Fukamushi — Fukamushi sencha | Fukamushi tea | Fukamushi sencha tea
+- Tamaryokucha — Tamaryokucha tea
+- Kamairicha — Kamairicha tea
+- Kangra — Kangra tea
+- Sikkim — Temi | Sikkim tea | Temi tea
+- Nepal tea — Nepalese tea | Ilam tea
+- Uva
+- Dimbula — Dimbula tea
+- Georgian tea
+- Corn tea — Oksusu-cha | Oksusu-cha tea
+- Buckwheat tea — Sobacha | Sobacha tea
+- Osmanthus — Osmanthus oolong | Osmanthus tea | Osmanthus oolong tea
+- Moringa — Moringa tea
+- Guayusa — Guayusa tea
+- Yaupon — Yaupon holly | Yaupon tea | Yaupon holly tea
+- Labrador tea
+- Kuding — Kuding cha | Bitter nail tea | Kuding tea | Kuding cha tea
+- Jiaogulan — Jiaogulan tea
+- Passionflower — Passionflower tea
+- St John's wort — St John's wort tea
+- Thyme — Thyme tea
+- Rosemary — Rosemary tea
+- Catnip — Catnip tea
+- Cascara — Coffee cherry tea | Cascara tea
+- Sun tea
+- Pine needle tea
+- Greek mountain tea — Mountain tea | Sideritis | Ironwort | Sideritis tea | Ironwort tea
+- Purple tea — Kenyan purple tea
+- Lishan — Lishan oolong | Lishan tea | Lishan oolong tea
+- Hyson — Young Hyson | Hyson tea | Young Hyson tea
+- Bohea — Bohea tea
+- Congou — Congou tea
+- GABA tea — GABA oolong | Gabaron | GABA oolong tea | Gabaron tea
+- Sun Moon Lake black tea — Sun Moon Lake | Ruby 18 | Hong Yu | Sun Moon Lake tea | Ruby 18 tea | Hong Yu tea
+- Dooars — Dooars tea
+- Monkey-picked oolong — Monkey-picked tea | Monkey picked | Monkey-picked tieguanyin | Monkey-picked oolong tea | Monkey-picked tieguanyin tea
+- Oriental Beauty — Bai Hao | Bai Hao oolong | Dongfang Meiren | Eastern Beauty | Oriental Beauty tea | Bai Hao tea | Bai Hao oolong tea | Dongfang Meiren tea | Eastern Beauty tea
+- John Collins
+- Ramos Gin Fizz — Ramos Fizz | New Orleans Fizz | Ramos
+- Bay Breeze
+- Cape Codder — Vodka cranberry | Vodka and cranberry | Vodka cran | Cape Cod
+- Salty Dog
+- Greyhound
+- Godfather
+- Stinger
+- Last Word
+- Corpse Reviver — Corpse Reviver No. 2 | Corpse Reviver 2
+- Clover Club
+- Hanky Panky
+- Bee's Knees
+- Southside
+- Paper Plane
+- Penicillin
+- Jungle Bird
+- Painkiller
+- Mary Pickford
+- El Presidente — Presidente
+- Hemingway Daiquiri — Papa Doble | Hemingway special
+- Planter's Punch
+- Bahama Mama
+- Blue Hawaii — Blue Hawaiian
+- Scorpion — Scorpion bowl
+- Suffering Bastard
+- Vieux Carré
+- Martinez
+- Blood and Sand
+- Death in the Afternoon
+- Tom and Jerry
+- Pink Lady
+- White Lady
+- Caipiroska — Caipivodka | Caipiroshka | Capriosca | Caprioska
+- Bloody Caesar — Caesar
+- Black Velvet
+- Boilermaker — Depth charge | Beer and a shot
+- Hugo — Hugo Spritz
+- Rossini
+- Tinto de verano
+- Kalimotxo — Calimocho | Kalimocho | Calimotxo
+- Wassail
+- Pink gin
+- French Martini
+- Tommy's Margarita
+- Ranch water — Tequila soda | Tequila lime soda | Tequila lime and soda | Tequila and soda
+- Gibson
+- Hot buttered rum
+- Gin Rickey — Rickey | Lime Rickey with gin | Gin and soda | Gin soda | Gin lime soda | Gin lime and soda
+- Whiskey Smash — Whisky Smash | Bourbon Smash | Smash
+- Gold Rush
+- New York Sour
+- Gin Basil Smash — Basil Smash | Gin Pesto
+- Gin and It — Gin and Italian | Gin It
+- Gin and Juice
+- Bloody Maria
+- El Diablo — Diablo
+- Mexican Mule — Tequila Mule
+- Kentucky Mule — Bourbon Mule | Whiskey Mule | Whisky Mule
+- Irish Mule
+- Lynchburg Lemonade
+- Whisky Mac — Whisky Macdonald | Whiskey Mac
+- Seven and Seven — Seven Seven
+- Rye and ginger — Whisky ginger | Whiskey ginger | Whisky and ginger | Whiskey and ginger | Whisky and ginger ale | Whiskey ginger ale | Rye and ginger ale | Scotch and dry | Bourbon and dry | Whisky and dry | Whiskey and dry | Canadian Club and dry | CC and dry | CC dry | Jameson and dry | Jim Beam and dry | Scotch and ginger | Whiskey and ginger ale
+- Madras
+- Mind Eraser
+- Chocolate Martini — Chocolatini
+- Lychee Martini — Lychee-tini
+- Ti' Punch — Petit Punch
+- Rum Swizzle — Swizzle | Bermuda Rum Swizzle | Rum swizzle Bermuda
+- Goombay Smash
+- Bushwacker — Bushwhacker
+- Jungle Juice — Goon punch
+- Lava Flow
+- Dirty Banana
+- Chilcano — Chilcano de pisco
+- Piscola — Pisco and Coke | Pisco and cola
+- Coquito
+- Mulled cider — Hot spiced cider | Spiced cider | Hot cider
+- Milk Punch — Brandy Milk Punch | Clarified Milk Punch | Bourbon Milk Punch
+- Agua de Valencia
+- Black and Tan — Half and half
+- Flaming Dr Pepper
+- Washington Apple
+- Buttery Nipple
+- Alabama Slammer
+- Irish Slammer — Irish Car Bomb | Irish Bomb
+- Brain Haemorrhage — Brain Hemorrhage | Bloody Brain | Brain Tumour
+- Jelly shots — Jello shots | Jelly shot | Vodka jelly | Vodka jellies | Jello shot
+- Sloe Gin Fizz
+- Fernet and Coke — Fernet con Coca | Fernet Cola | Fernet and Cola | Fernando
+- Soju bomb — Somaek | Somek | Poktanju | Soju beer bomb
+- Sake bomb — Sake bomber
+- Chūhai — Chu-hi | Shochu highball
+- Long Beach Iced Tea — Long Beach
+- John Daly — Spiked Arnold Palmer
+- Navy Grog
+- Fog Cutter
+- Missionary's Downfall
+- Brooklyn
+- Bronx
+- Tuxedo
+- Pegu Club
+- Monkey Gland
+- Bobby Burns
+- Widow's Kiss
+- Sherry Cobbler — Cobbler
+- Brandy Crusta — Crusta
+- Sgroppino
+- Fish House Punch
+- Vampiro
+- Twentieth Century — 20th Century
+- Ward Eight
+- Jack Rose
+- Bijou
+- Alaska
+- Japanese Cocktail
+- Rum Sour
+- Boston Sour
+- Trinidad Sour
+- Pisco Punch
+- Red Snapper
+- Bloody Bull
+- Tequila Sunset
+- Batanga
+- Matador
+- Tequila Mockingbird
+- Rosita
+- Oaxaca Old Fashioned
+- Naked and Famous
+- Siesta
+- Cantarito
+- Charro Negro
+- Yellow Bird
+- Hand Grenade
+- Chi-Chi
+- Three Dots and a Dash
+- Test Pilot
+- Ancient Mariner
+- Pearl Diver
+- Dr. Funk
+- Cobra's Fang
+- Bacardi Cocktail
+- Canchánchara
+- Hotel Nacional
+- Air Mail
+- Queen's Park Swizzle
+- Corn 'n' Oil — Corn and Oil
+- Batida
+- Old Cuban
+- Godmother
+- Russian Spring Punch
+- Breakfast Martini
+- Gin Daisy
+- Gin Sling
+- Silver Fizz
+- Golden Fizz
+- Royal Fizz
+- Casino
+- Army & Navy
+- Paradise
+- Floradora
+- Gin-Gin Mule
+- Charlie Chaplin
+- White Negroni
+- Old Pal
+- Milano-Torino
+- Puccini
+- Tintoretto
+- Bicicletta
+- Mamie Taylor
+- Presbyterian
+- Scotch Mist
+- Algonquin
+- Toronto
+- Blinker
+- Remember the Maine
+- Brown Derby
+- Seelbach
+- Revolver
+- Black Manhattan
+- Affinity
+- Atholl Brose
+- Horse's Neck — Brandy and dry | Brandy and ginger | Brandy and ginger ale
+- Between the Sheets
+- Champs-Élysées
+- Brandy Old Fashioned
+- B&B — Benedictine and brandy | Brandy and Benedictine
+- French Connection
+- Brandy Daisy
+- Golden Cadillac
+- Pink Squirrel
+- Toblerone
+- Prairie Fire
+- Pickleback
+- Duck Fart
+- Sloe Comfortable Screw — Slow Comfortable Screw
+- Negus
+- Sangaree
+- Hippocras — Hypocras
+- Claret Cup
+- Kir Impérial
+- Poinsettia
+- Lager top — Lager tops
+- Lager and lime
+- Red eye beer
+- Chelada
+- Yorsh — Yorsh cocktail | Ersh
+- Bombardino
+- Queimada
+- Rebujito
+- Feuerzangenbowle
+- Lumumba
+- Rompope
+- Ponche crema
+- Flip — Egg flip | Brandy flip | Porto flip
+- Terremoto
+- Cola de mono
+- Canelazo
+- Saketini — Sake martini | Sakitini
+- Tokyo Tea
+- Electric Lemonade
+- Gin and Dubonnet — Dubonnet and gin | Zaza
+- Kentucky Buck
+- Division Bell
+- Benton's Old Fashioned
+- Cable Car
+- Final Ward
+- Greenpoint
+- Red Hook
+- Little Italy
+- Tipperary
+- Earthquake — Tremblement de terre
+- Gloom Lifter
+- Bosom Caresser
+- Corpse Reviver No. 1 — Corpse Reviver 1
+- Fallen Angel
+- Morning Glory Fizz
+- Diamond Fizz
+- Coffee Cocktail
+- El Floridita — Floridita
+- Cuban Manhattan
+- Tequila Sour
+- Chartreuse Swizzle
+- Japanese Slipper
+- Midori Splice — Splice
+- Illusion — Midori Illusion | Illusion shaker | Illusion cocktail
+- Fruit Tingle — Fruit Tingles | Fruit Tingle cocktail
+- QF — Quick F | Quick Fuck
+- Cocksucking Cowboy — CS Cowboy
+- Jam Donut — Jam Doughnut | Jam donut shot
+- Portagaff — Portergaff | Portagaf | Portergaf | Stout and lemonade
+- Diesel — Beer and Coke | Lager and cola
+- Skittle Bomb — Skittle bombs
+- Turbo Shandy
+- Cheeky Vimto
+- Purple Rain
+- Venom
+- Fishbowl — Fishbowl cocktail
+- Vodka Sunrise
+- Vodka Raspberry — Vodka and raspberry | Vodka raspberry lemonade | Vodka lemonade raspberry
+- Vodka Pineapple — Vodka and pineapple
+- Vodka Collins
+- Gin and lemonade — Gin lemonade | Gin squash | Gin and squash | Gin and lemon
+- Malibu and Coke — Malibu Coke | Malibu and cola
+- Southern Comfort and lemonade — SoCo and lemonade | Southern and lemonade | SoCo lemonade | Southern Comfort and Coke | SoCo and Coke
+- Midori and lemonade — Midori lemonade
+- Baileys and milk — Baileys milk
+- Brandy and Coke — Brandy Coke | Brandy and cola | Klippies and Coke | Karate water
+- Picante de la Casa — Picante
+- Limoncello Spritz
+- Malibu Sunset
+- Flirtini
+- Lemon Meringue Martini
+- Watermelon Martini
+- Raspberry Martini
+- Cucumber Martini
+- Tiramisu Martini
+- Kingston Negroni
+- Monte Carlo
+- De La Louisiane — La Louisiane | Cocktail à la Louisiane
+- Scofflaw
+- Eastside
+- Gin Mule — London Mule | Gin and ginger beer
+- Kentucky Maid
+- Irish Maid
+- AMF — Adios | Adios Motherfucker | Adios MF | Blue Motorcycle
+- Orgasm
+- Blow Job — Blow job shot
+- Wet Pussy
+- Cement Mixer
+- Flaming Lamborghini — Lamborghini
+- B-53
+- Melon Ball
+- Jolly Rancher
+- Green Tea Shot — Green tea shots
+- Liquid Cocaine
+- Four Horsemen
+- Three Wise Men
+- Golden Dream
+- Toasted Almond
+- Nutty Irishman
+- Irish Flag
+- Springbokkie
+- Chocolate Cake — Chocolate cake shot
+- Mauresque
+- Monaco
+- Lemon Sour
+- Satan's Whiskers
+- Blue Blazer
+- Grain whisky — Grain whiskey | Single grain
+- Corn whiskey — Corn whisky | Corn liquor
+- Islay whisky — Islay | Islay malt | Islay Scotch
+- Speyside whisky — Speyside | Speyside malt
+- Navy-strength gin — Navy-strength
+- Plymouth gin — Plymouth
+- Damson gin
+- Demerara rum — Demerara
+- Jamaican rum
+- Marc — Marc de Bourgogne | Marc de Champagne | Pomace brandy
+- Poire Williams — Williamine | Pear brandy | Williams pear brandy
+- Metaxa — Metaxa 12
+- Brandy de Jerez — Spanish brandy
+- Orujo — Aguardiente de orujo
+- Tsipouro
+- Chacha
+- Framboise — Raspberry eau de vie | Himbeergeist
+- Horilka
+- Samogon
+- Spirytus — Spirytus rektyfikowany | Rectified spirit
+- Grain alcohol — Grain spirit | Neutral grain spirit | Neutral spirit
+- Awamori
+- Arrack — Batavia arrack | Coconut arrack
+- Sotol
+- Mandarine Napoléon
+- Strega — Liquore Strega
+- Averna
+- Montenegro — Amaro Montenegro
+- Ramazzotti
+- Cynar
+- Unicum — Zwack Unicum | Zwack
+- Underberg
+- Kümmel — Caraway liqueur
+- Krupnik — Honey liqueur
+- Brennivín — Black Death
+- Riga Black Balsam — Black Balsam | Rīgas Melnais Balzams | Riga Balsam
+- Génépi — Génépy
+- Mastiha — Mastic liqueur | Masticha
+- Nocino — Walnut liqueur
+- Crème de mûre — Blackberry liqueur
+- Crème de framboise — Raspberry liqueur
+- Crème de banane — Banana liqueur
+- Crème de violette — Violet liqueur
+- Cherry Heering — Heering
+- Passoã — Passion fruit liqueur
+- Pisang Ambon
+- Ginjinha — Ginja
+- Patxaran — Pacharán
+- Umeshu — Plum liqueur | Plum wine
+- Glayva
+- Irish Mist
+- Goldschläger — Cinnamon schnapps | Cinnamon liqueur
+- Aftershock
+- Sourz — Apple Sourz | Sour apple schnapps
+- RumChata
+- Carolans
+- Sheridan's
+- Ginger liqueur — King's Ginger | Domaine de Canton
+- Peppermint schnapps — Rumple Minze
+- Korn — Kornbrand | Doppelkorn
+- Bathtub gin
+- Gin liqueur
+- Whisky liqueur — Whiskey liqueur | Flavoured whisky | Honey whiskey | Apple whiskey | Peach whiskey
+- Tequila Rose
+- Highland whisky — Highland | Highland malt | Highland Scotch
+- Indian whisky — Indian whiskey
+- Fruit liqueur
+- Fruit schnapps — Apple schnapps | Cherry schnapps | Raspberry schnapps | Banana schnapps | Blackberry schnapps | Strawberry schnapps | Watermelon schnapps | Root beer schnapps
+- Strawberry liqueur — Crème de fraise | Crème de fraise des bois | Fraise
+- Apple liqueur — Green apple liqueur | Manzana verde | Licor de manzana
+- Pear liqueur — Poire liqueur
+- Toffee liqueur — Caramel liqueur | Salted caramel liqueur | Dooley's
+- Rum liqueur — Rum cream | Rum cream liqueur
+- Flavoured rum — Pineapple rum | Banana rum | Mango rum | Cherry rum | Honey rum | Vanilla rum | Raspberry rum | Passion fruit rum
+- American single malt — American single malt whisky
+- Sour mash whiskey — Sour mash
+- Peated whisky — Peated Scotch | Peated malt | Smoky whisky
+- Aged rum — Añejo rum | Rum añejo | Rhum vieux | Vintage rum
+- Cuban rum — Ron cubano
+- Barbados rum — Bajan rum
+- Puerto Rican rum
+- Bols
+- De Kuyper
+- Hpnotiq
+- Alizé
+- Skrewball — Peanut butter whiskey
+- Pineau des Charentes — Pineau
+- Nut liqueur
+- Singani
+- Tsikoudia
+- Zivania
+- Mirabelle
+- Obstler
+- Medronho
+- Single pot still — Pot still whiskey | Single pot still whiskey
+- Wheat whiskey — Wheat whisky
+- Welsh whisky
+- Pepper vodka — Pertsovka | Chilli vodka | Chili vodka
+- Bimber
+- Okowita
+- Clairin
+- Charanda
+- Guaro
+- Raicilla
+- Bacanora
+- Feni — Fenny
+- Mahua
+- Korenwijn
+- Inländerrum — Stroh | Stroh rum
+- Lambanog
+- Kaoliang — Kinmen kaoliang | Sorghum liquor
+- Gammel Dansk
+- Izarra
+- Suze
+- Salers
+- Amer Picon
+- Herbsaint
+- Anís — Anis del Mono | Anís seco
+- Xtabentún
+- Mastika
+- Crème de noyaux — Noyaux
+- Crème de pêche
+- Crème Yvette
+- Parfait Amour
+- Mirto
+- Arancello
+- Bärenjäger
+- Kleiner Feigling
+- Apfelkorn
+- Tuaca
+- Falernum — Velvet Falernum
+- Allspice dram — Pimento dram
+- Peychaud's — Peychaud's bitters
+- Mr Black
+- Godiva liqueur — Godiva
+- Mozart — Mozart chocolate liqueur
+- Yukon Jack
+- Pommeau
+- Ratafia
+- Nalewka
+- Malört — Jeppson's Malört
+- Pelinkovac
+- Țuică
+- Borovička
+- Mampoer
+- Witblits
+- Waragi
+- Akpeteshie
+- Ogogoro
+- Chang'aa
+- Arkhi
+- Butterscotch schnapps — Buttershots
+- Lowland whisky — Lowland | Lowland malt | Lowland Scotch
+- Campbeltown whisky — Campbeltown | Campbeltown malt
+- English whisky — English whiskey
+- Wiśniówka
+- Vanilla liqueur
+- Chestnut liqueur — Crème de châtaigne
+- Pistachio liqueur — Pistachio cream liqueur | Crema di pistacchio
+- Rose liqueur — Rosolio | Crème de rose
+- Lychee liqueur — Litchi liqueur
+- Mango liqueur
+- Pineapple liqueur
+- Blueberry liqueur — Crème de myrtille | Myrtille
+- Cranberry liqueur
+- Grapefruit liqueur — Crème de pamplemousse | Pamplemousse
+- Pomegranate liqueur
+- Brandy liqueur — Cognac liqueur
+- Vodka liqueur
+- Tequila liqueur
+- Taiwanese whisky
+- Australian whisky — Tasmanian whisky
+- Mahón gin — Gin de Mahón | Menorcan gin
+- Steinhäger
+- Armenian brandy — Armenian cognac
+- Cane spirit — Cane liquor | Sugar cane spirit | Caña
+- Blackstrap rum
+- Erguotou
+- Desi daru — Country liquor | Desi sharab | Tharra
+- Urrak
+- Kasippu
+- Habushu — Habu sake | Habu snake liqueur
+- Yuzushu — Yuzu liqueur
+- Lao-Lao
+- Lao khao
+- Rượu đế
+- Mahia — Mahya
+- Boukha
+- Zibib
+- Kitron — Citron liqueur
+- Rakomelo
+- Van der Hum
+- Sodabi
+- Kachasu
+- Starka
+- Goldwasser — Danziger Goldwasser
+- Kümmerling
+- Killepitsch
+- Berliner Luft
+- Enzian — Enzianschnaps
+- Salmiakki — Salmiakki Koskenkorva | Salmari | Salmiakkikossu | Salty liquorice liqueur
+- Lakka — Cloudberry liqueur | Lakkalikööri
+- Minttu
+- Swedish punsch — Punsch | Arrack punsch | Caloric punsch
+- Brännvin
+- Get 27 — Pippermint | Pippermint Get | Get 31
+- Guignolet
+- Amaro del Capo — Vecchio Amaro del Capo | Del Capo
+- Braulio
+- Branca Menta
+- Marie Brizard
+- Rock and rye
+- Licor Beirão — Beirão
+- Damiana
+- Cocuy
+- Floc de Gascogne — Floc
+- Macvin — Macvin du Jura
+- Peach brandy
+- Blackberry brandy
+- Coffee brandy
+- Pox
+- Mezcal de pechuga — Pechuga | Pechuga mezcal
+- Eisbock — Ice bock | Eisbock beer | Ice bock beer
+- Maibock — Helles bock | Heller bock | Pale bock | Maibock beer | Helles bock beer | Heller bock beer
+- Kristallweizen — Kristallweissbier | Kristall | Filtered wheat beer | Kristallweizen beer | Kristall beer
+- Dortmunder Export — Dortmunder | Export | Export lager | German export | Dortmunder Export beer | Dortmunder beer | Export beer | Export lager beer | German export beer | Helles Exportbier
+- Rye beer — Roggenbier | Rye ale | Roggen | Roggen beer
+- Oud bruin — Flanders brown ale | Flanders brown | Old brown | Flemish brown ale | Oud bruin beer | Flanders brown beer | Old brown beer
+- Frambozen — Framboos | Raspberry lambic | Raspberry beer | Framboise beer | Frambozen beer | Framboos beer | Raspberry lambic beer
+- Bière de garde
+- Farmhouse ale — Farmhouse beer | Farmhouse
+- Belgian strong dark ale — Belgian dark strong ale | Belgian strong dark | Belgian dark ale | Belgian strong ale | Belgian strong dark beer | Belgian dark
+- Belgian strong golden ale — Belgian golden strong ale | Belgian golden ale | Belgian strong golden | Belgian strong golden beer
+- Belgian pale ale — Spéciale belge | Belgian ale
+- Belgian IPA — Belgian IPA beer
+- Triple IPA — TIPA | Triple IPA beer | TIPA beer
+- Brut IPA — Brut IPA beer
+- Milkshake IPA — Milkshake IPA beer
+- Rye IPA — Rye India pale ale | Rye IPA beer
+- Red IPA — India red ale | Red IPA beer
+- White IPA — White IPA beer
+- India pale lager — IPL | Hoppy lager | Hoppy lager beer
+- Mexican lager — Mexican-style lager | Mexican pale lager | Mexican lager beer | Mexican-style lager beer
+- American wild ale — Wild ale | Wild beer | Brett beer | Brettanomyces beer
+- Foreign extra stout — Foreign stout | Foreign export stout | Export stout | Foreign extra stout beer | Foreign stout beer | Foreign export stout beer | Export stout beer
+- Pastry stout — Dessert stout | Pastry stout beer | Dessert stout beer
+- American stout — American stout beer
+- Robust porter — American porter | Robust porter beer | American porter beer
+- Brown porter — Brown porter beer
+- Burton ale — Burton | Burton beer
+- Light ale
+- Wheatwine — Wheatwine beer
+- Imperial red ale — Imperial red | Double red ale | Imperial red beer
+- Japanese rice lager — Rice lager | Japanese lager | Japanese rice lager beer | Rice lager beer | Japanese lager beer
+- Table beer — Tafelbier | Bière de table
+- Honey ale — Honey beer
+- Barrel-aged beer — Barrel-aged | Wood-aged beer | Bourbon barrel-aged beer
+- Belgian single — Trappist single | Patersbier | Enkel | Belgian single beer | Trappist single beer | Enkel beer
+- Irish extra stout — Extra stout | Irish extra stout beer | Extra stout beer
+- American strong ale
+- Brown IPA — Brown IPA beer
+- Hazy pale ale — Hazy pale | New England pale ale | NEPA | NEPA beer
+- XPA — Extra pale ale
+- Strong lager — Super lager | Super-strength lager | Strong lager beer | Super lager beer | Super-strength lager beer
+- Cold IPA — Cold IPA beer
+- Sour IPA — Sour IPA beer
+- Smoked porter — Smoke porter | Smoked porter beer | Smoke porter beer
+- Imperial porter — Imperial porter beer
+- Tropical stout — Tropical stout beer
+- Czech dark lager — Tmavé | Tmavý ležák | Czech dark | Czech dark lager beer | Tmavé beer | Tmavý ležák beer | Czech dark beer
+- Czech amber lager — Polotmavé | Polotmavý ležák | Czech amber | Czech amber lager beer | Polotmavé beer | Polotmavý ležák beer | Czech amber beer
+- Pre-Prohibition lager — Classic American pilsner | Pre-Prohibition pilsner | Pre-Pro lager | Pre-Prohibition lager beer | Classic American pilsner beer | Pre-Prohibition pilsner beer | Pre-Pro lager beer
+- Kentucky common — Kentucky common beer
+- Catharina sour — Catharina | Catharina sour beer | Catharina beer
+- Italian grape ale — IGA | Grape ale
+- Australian sparkling ale — Sparkling ale
+- Lichtenhainer — Lichtenhainer beer
+- Grodziskie — Grätzer | Piwo Grodziskie | Grodzisz | Grodziskie beer | Grätzer beer | Piwo Grodziskie beer | Grodzisz beer
+- Gruit — Gruit ale
+- Steinbier — Stone beer
+- Sorghum beer — Umqombothi | Umqombothi beer | Sorghum | Opaque beer | Pito | Burukutu | Dolo | Merissa
+- Faro — Faro beer
+- Grisette — Grisette beer
+- Bière brut — Bière de Champagne | Champagne beer
+- Landbier
+- Sticke Alt — Sticke | Sticke altbier | Sticke Alt beer | Sticke beer
+- Small beer — Small ale
+- Gotlandsdricka — Gotland ale | Gotlandsdricka beer
+- Chilli beer — Chili beer
+- Dry beer — Karakuchi | Karakuchi beer
+- Ice beer — Ice lager | Ice lager beer
+- Wet hop ale — Fresh hop ale | Harvest ale | Green hop beer | Wet hop beer
+- Tella — Talla | Tella beer | Talla beer
+- Rice beer — Handia | Hadia | Apong | Zutho | Handia beer | Hadia beer | Apong beer | Zutho beer
+- Millet beer — Tongba | Chhaang | Chhang | Pombe | Tongba beer | Chhaang beer | Chhang beer | Pombe beer
+- Imperial pilsner — Imperial pils | Imperial lager | Imperial pilsner beer | Imperial pils beer | Imperial lager beer
+- Dinkelbier — Spelt beer
+- Leichtbier
+- Rotbier
+- Dampfbier
+- Bière de Mars
+- Broyhan — Broyhan beer
+- Adambier
+- Mumme — Braunschweiger Mumme | Mumme beer | Braunschweiger Mumme beer
+- Koyt — Kuit | Kuyt | Koyt beer | Kuit beer | Kuyt beer
+- Norwegian farmhouse ale — Kveik | Kveik ale | Kornøl | Maltøl | Stjørdalsøl | Kveik beer | Kornøl beer | Maltøl beer | Stjørdalsøl beer
+- Happoshu — Happoshu beer
+- Banana beer — Urwagwa | Mbege | Urwagwa beer | Mbege beer
+- Braggot — Bragot | Braggot beer | Bragot beer
+- Dorada Pampeana — Dorada Pampeana beer
+- IPA Argenta — IPA Argenta beer
+- Pre-Prohibition porter — Pre-Prohibition porter beer
+- Sahti — Sahti beer
+- Zoigl — Zoiglbier | Zoigl beer
+
+### Tier 6: rare jackpots (1)
+
+- Kumis — Airag | Koumiss | Kumiss
+
+## Refused on purpose (3)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Food | Soup | Ice cream | Jelly — "Food, not a drink."
+- Drink | Drinks | Beverage | Liquid — "Which one? The deep wants a name."
+- Petrol | Oil | Bleach | Ink — "Not something anyone should drink."

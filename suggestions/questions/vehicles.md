@@ -1,0 +1,423 @@
+# Name a type of vehicle.
+
+Question id: `vehicles` · category: misc · source: `data/easy.json`
+
+Rules: Any kind of vehicle for carrying people or goods on land, water, rails or ice, or through the air or space. Makes and models, like a Toyota or a Boeing 747, don't count.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (385 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (7)
+
+- Car — Cars | Automobile | Auto | Motor car | Sedan | Hatchback | Station wagon | Wagon | Coupe | Convertible | Sports car | Saloon | Estate car | Hatch | Motor | Race car | Racing car | Electric car | EV | Hybrid | Kar
+- Bus — Buses | Coach | Minibus | School bus | Double-decker | Double decker bus | Omnibus | Bendy bus | Busses | Shuttle bus | Charabanc | Trolleybus
+- Truck — Lorry | Trucks | Semi | Semi-trailer | Road train | B-double | Pickup | Pickup truck | Dump truck | Tip truck | Tipper | Juggernaut | HGV | Articulated lorry | Big rig | Eighteen-wheeler | Tow truck | Garbage truck | Rubbish truck | Bin lorry | Cement mixer | Cement truck | Tanker truck | Removal van | Monster truck | Flatbed
+- Bike — Bicycle | Pushbike | Bikes | Cycle | Mountain bike | BMX | Treadly | Deadly treadly | Tandem | Road bike | E-bike | Electric bike | Penny-farthing | Tricycle | Trike | Unicycle | Velocipede | Racer | Bycicle | Bicicle
+- Train — Trains | Locomotive | Steam train | Railway | Choo choo | Bullet train | Freight train | Steam engine | Express | Shinkansen | Railcar | Loco | Goods train | Passenger train | Diesel train | Maglev | Monorail | Trane
+- Plane — Aeroplane | Airplane | Aircraft | Jet | Planes | Airliner | Jumbo jet | Jumbo | Jet plane | Passenger plane | Biplane | Seaplane | Floatplane | Fighter jet | Glider | Light aircraft | Private jet | Bomber | Cargo plane | Jetliner | Aeroplain | Propeller plane | Fighter | Crop duster | Warplane
+- Boat — Boats | Ship | Ships | Dinghy | Tinnie | Tinny | Rowboat | Rowing boat | Motorboat | Speedboat | Yacht | Sailboat | Sailing boat | Vessel | Cruise ship | Liner | Ocean liner | Tugboat | Tug | Trawler | Fishing boat | Houseboat | Lifeboat | Cargo ship | Container ship | Tanker | Steamship | Steamer | Paddle steamer | Battleship | Warship | Aircraft carrier | Destroyer | Frigate | Galleon | Longship | Catamaran | Barge | Narrowboat | Punt | Gondola | Junk | Dhow | Clipper | Schooner | Sloop | Cutter | Runabout | Cabin cruiser | Superyacht | Sailing yacht | Megayacht | Motor yacht | Racing yacht | Royal yacht | Steam yacht | Luxury yacht | Gigayacht | Yacht boat | Yot | Yatch | Yaught | Maxi yacht | Maxi | Supermaxi | Sailing ship | Sailing vessel | Sailing dinghy | Sailing craft | Powerboat | Cruise liner | Cruise boat | River cruise ship | Cruise vessel | Rowing dinghy | Dinghy boat | Dingee | Dingie | Dingi | Hobie Cat | Power catamaran | Catamaran boat | Cat | Hobie | Gondola boat | Venetian gondola | Gondoler | Canal barge | River barge | Dumb barge | Hopper barge | Dutch barge | Coal barge | Barge boat | Harbour tug | Harbor tug | Tractor tug | Ocean tug | Salvage tug | Tug ship | Fishing trawler | Beam trawler | Stern trawler | Side trawler | Prawn trawler | Prawn boat | Oil tanker | Chemical tanker | Product tanker | Tanker ship | Crude carrier | Rescue boat | Inshore lifeboat | Lifeboat ship | Canal boat | Carrier | Supercarrier | Flattop | Fleet carrier | Carrier ship | Nuclear carrier | Battlewagon | Guided-missile destroyer | Torpedo boat destroyer | Tin can | Destroyer ship | Guided-missile frigate | Frigate ship | Frigit | Frigget | Spanish galleon | Manila galleon | Treasure galleon | Galleon ship | Gallion | Viking ship | Viking longship | Drakkar | Viking boat | Viking longboat | Dragon ship | Dreki | Drekar | Paddle wheeler | Side-wheeler | Punt boat | Floating home | Fishing vessel | Fishing ship | Container vessel | Box ship | Container boat | Feeder ship | Transatlantic liner | Passenger liner | Motor launch | Launch | Steam launch | Freighter | Cargo vessel | Merchant ship | Merchantman | Merchant vessel | General cargo ship | Cargo boat | Revenue cutter | Coast Guard cutter | Pilot cutter | Chinese junk | Junk boat | Arab dhow | Dhow boat | Dow | Clipper ship | Tea clipper | Baltimore clipper | Extreme clipper | Topsail schooner | Grand Banks schooner | Pilot schooner | Schooner ship | Skooner | Motor cruiser | Half cabin | Half cabin boat | Tinnies | Tinny boat | Tinnie boat | Aluminium dinghy | Aluminium boat
+
+### Tier 2: common (13)
+
+- Motorbike — Motorcycle | Motorbikes | Dirt bike | Trail bike | Hog | Harley | Motocross bike | Superbike | Postie bike | Quad bike | Quad | ATV | Four-wheeler | Sidecar
+- Van — Vans | Minivan | Campervan | Kombi | Combi | Delivery van | People mover | People carrier | Panel van | Transit | Camper | Motorhome | RV | Winnebago | Caravan | Trailer | Horse float | Sandman
+- Ute — Utility | Utes | Utility vehicle | Bakkie | Paddock basher
+- Helicopter — Chopper | Helo | Copter | Whirlybird | Heli | Helecopter | Gyrocopter | Autogyro | Gyroplane | Chinook
+- Tram — Trams | Streetcar | Trolley | Light rail | Cable car | Trolley car | Tramcar | Funicular
+- Taxi — Cab | Taxicab | Taxis | Uber | Rideshare | Limo | Limousine | Black cab | Hansom cab | Minicab | Tuk-tuk | Auto rickshaw | Rickshaw | Pedicab | Jeepney | Songthaew | Maxi taxi | Water taxi
+- Scooter — Scooters | E-scooter | Electric scooter | Vespa | Moped | Mobility scooter | Kick scooter | Push scooter | Razor scooter
+- Ferry — Ferries | Car ferry | Vehicle ferry | Hovercraft | Hydrofoil | Jetboat | River cat | CityCat | Ferryboat | Passenger ferry | Fast ferry | Foot ferry | Ferry ship | Ferrie | Manly ferry | Sydney ferry | Vehicular ferry | Air-cushion vehicle | ACV | Jetfoil | Hydrofoil boat
+- Tractor — Tractors | Harvester | Combine harvester | Header | Combine | Bulldozer | Dozer | Digger | Excavator | Bobcat | Backhoe | Forklift | Crane | Steamroller | Road roller | Front-end loader | Loader | Grader | Cherry picker | Ride-on mower | Lawn mower | Zamboni | Snowplough | Snowplow | Street sweeper | JCB
+- Ambulance — Ambo | Fire engine | Fire truck | Police car | Cop car | Paddy wagon | Divvy van | Squad car | Hearse | Patrol car | Panda car | Black Maria | Booze bus
+- Submarine — Sub | Subs | U-boat | Submersible | Bathyscaphe | Bathysphere | Nuclear submarine | Midget submarine | Nuclear sub | Attack submarine | Ballistic missile submarine | Hunter-killer submarine | Diesel submarine | Diesel-electric submarine | Submarine boat | Unterseeboot | Deep-sea submersible | DSV | Midget sub | Mini-sub | Mini submarine | X-craft | Bathyscaph
+- Rocket — Rocket ship | Spaceship | Spacecraft | Space shuttle | Shuttle | Space rocket | Starship | Capsule | Lunar module | Lander | Rover | Moon buggy | Lunar rover | Mars rover | Satellite | Space probe | Probe | Space station | UFO | Flying saucer
+- Skateboard — Longboard | Roller skates | Rollerblades | Heelys | Hoverboard | Segway | Onewheel | Ripstik | Billy cart | Go-kart | Go-cart | Soapbox | Pedal car
+
+### Tier 3: known to fans (4)
+
+- Four-wheel drive — 4WD | 4x4 | SUV | Jeep | Troopy | Troop carrier | Off-roader | Humvee | Hummer | Buggy | Dune buggy | Beach buggy | Golf cart | Golf buggy | Crossover
+- Canoe — Kayak | Raft | Life raft | Surfboard | Paddleboard | Jet ski | Pedalo | Paddle boat | Dugout | Outrigger | Coracle | Waka | Pirogue | Bodyboard | Boogie board | Windsurfer | Sailboard | Surf ski | Inflatable | Rubber ducky | Zodiac | Float | Lilo | Banana boat | Rowing shell | Scull | Dragon boat | Canadian canoe | Open canoe | Racing canoe | Canoe boat | Kanu | Canu | Canew | Kanoo | Sea kayak | Folding kayak | Sit-on-top kayak | Whitewater kayak | Qajaq | Kayak boat | Kiak | Kyack | Log raft | Bamboo raft | River raft | Whitewater raft | Raft boat | Pedal boat | Personal watercraft | Waverunner | Sea-Doo | Water scooter | PWC | Outrigger canoe | Va'a | Waka ama | Coracle boat | Inflatable boat | Rubber dinghy | Rubber boat | Inflatable dinghy | IRB | Inflatable rescue boat | Rubber duckie | Rubber duck | Blow up boat | Logboat | Dugout canoe | Cayuco | Monoxylon | Piragua | Pirogue boat | Waka taua | Vaka | Racing shell | Shell | Single scull | Sculling boat | Ocean ski | Spec ski
+- Hot air balloon — Balloon | Airship | Blimp | Zeppelin | Dirigible | Hang glider | Paraglider | Parachute | Microlight | Ultralight | Jetpack | Drone | Kite | Wingsuit | Flying carpet | Magic carpet | Broomstick | Sleigh
+- Horse and cart — Cart | Carriage | Stagecoach | Chariot | Horse | Horse and carriage | Horse-drawn carriage | Coach and horses | Sulky | Gig | Trap | Dray | Bullock dray | Wagon train | Covered wagon | Hansom | Brougham | Phaeton | Landau | Surrey | Dogcart | Bullock cart | Ox cart | Donkey cart | Camel | Camel train | Elephant | Howdah | Dog sled | Sled | Sledge | Toboggan | Troika | Litter | Sedan chair | Palanquin | Travois | Wheelbarrow | Barrow | Handcart | Shopping trolley | Pram | Stroller | Pusher | Pushchair | Wheelchair | Gurney | Stretcher | Towboat | Pushboat | Push tug | Pilot gig | Cornish pilot gig | Captain's gig | Pram dinghy
+
+### Tier 4: obscure (170)
+
+- Snowmobile
+- Skidoo
+- Snowcat
+- Skis
+- Snowboard
+- Bobsled
+- Bobsleigh
+- Luge
+- Ice yacht — Iceboat
+- Tank
+- Armoured car
+- Armoured personnel carrier
+- APC
+- Half-track
+- Amphibious vehicle — DUKW | Duck boat | Amphibious car
+- Landing craft — Higgins boat | LCVP
+- Bushmaster
+- Tank transporter
+- Chairlift
+- Ski lift
+- Gondola lift
+- Elevator
+- Lift
+- Escalator
+- Travelator
+- Zip line
+- Flying fox
+- Roller coaster
+- Ghost train
+- Dodgem
+- Dodgem car
+- Bumper car
+- Ferris wheel
+- Handcar
+- Draisine
+- Railbike
+- Mine cart
+- Cable tram
+- Subway
+- Underground
+- Metro
+- Tube
+- Hyperloop
+- Road-rail vehicle
+- Bendy tram
+- Light rail vehicle
+- Steam car
+- Steam wagon
+- Traction engine
+- Showman's engine
+- Steam tractor
+- Velomobile
+- Recumbent
+- Recumbent bike
+- Cargo bike
+- Rickshaw bike
+- Bath chair
+- Rocket sled
+- Rocket car
+- Land yacht
+- Sand yacht
+- Solar car
+- Flying car
+- Hovercar
+- Time machine
+- TARDIS
+- DeLorean
+- Teleporter
+- Bubble car
+- Microcar
+- Three-wheeler
+- Kei car
+- Smart car
+- Limo bus
+- Party bus
+- Food truck
+- Ice cream van
+- Ice cream truck
+- Mr Whippy van
+- Milk float
+- Milk truck
+- Mail van
+- Postie
+- Armoured truck
+- Bookmobile
+- Mobile library
+- Car carrier — Car transporter | Vehicle carrier | PCTC
+- Log truck
+- Cattle truck
+- Stock truck
+- Sheep truck
+- Water truck
+- Fuel tanker
+- Garbo truck
+- Skip truck
+- Concrete truck
+- Mobile crane
+- Snow groomer
+- Icebreaker
+- Dredger — Dredge | Hopper dredger
+- Lightship — Light vessel
+- Tall ship — Square-rigger | Windjammer | Full-rigger
+- Brigantine — Hermaphrodite brig
+- Brig — Brig ship
+- Barque — Bark | Four-masted barque
+- Caravel — Caravela | Caravel ship
+- Carrack — Nao | Carrack ship
+- Cog — Kogge | Hanseatic cog
+- Trireme — Trieres
+- Galley — Roman galley | War galley
+- Ketch
+- Yawl
+- Skiff — Skiff boat | 18 footer | 18-foot skiff | 18ft skiff | Eighteen footer | Eighteen-foot skiff | 16 footer | 16-foot skiff | 12 footer | 12-foot skiff
+- Wherry — Norfolk wherry | Thames wherry
+- Lugger — Chasse-marée | Pearling lugger | Pearl lugger
+- Sampan — Sampan boat
+- Felucca — Feluca | Felucca boat
+- Umiak — Umiaq | Oomiak
+- Reed boat — Balsa raft | Totora boat | Caballito de totora | Papyrus boat
+- Steamboat — Mississippi steamboat
+- Riverboat
+- Showboat
+- Hospital ship
+- Troopship — Troop transport | Transport ship
+- Minesweeper
+- Corvette — Corvette ship | Corvet
+- Cruiser — Heavy cruiser | Light cruiser | Guided-missile cruiser | Missile cruiser | Armoured cruiser | Armored cruiser | Protected cruiser
+- Dreadnought — Super-dreadnought
+- Gunboat — Motor gunboat | River gunboat
+- Torpedo boat — PT boat | Motor torpedo boat
+- Patrol boat
+- Rescue helicopter
+- Air ambulance
+- Flying doctor
+- Water bomber
+- Spy plane
+- Stealth bomber
+- Concorde
+- Supersonic jet
+- Triplane
+- Monoplane
+- Flying boat
+- Ekranoplan — Wing-in-ground craft | WIG craft | Ground-effect vehicle | Caspian Sea Monster
+- Ornithopter
+- Tiltrotor
+- Quadcopter
+- Air taxi
+- Pirate ship — Pirate boat | Pirate galleon
+- Trimaran — Trimaran boat | Tri
+- Ironclad — Ironclad warship
+- Man-of-war — Man o' war | Ship of the line | Line-of-battle ship | First-rate
+- Whaler — Whaleship | Whaling ship | Whale catcher
+- Airboat — Swamp boat | Fan boat
+- Longboat
+- Dory — Dory boat
+- Pontoon boat — Pontoon
+- Supertanker — Oil supertanker | VLCC | ULCC | Very large crude carrier
+- Bulk carrier — Bulker | Bulk freighter
+- RIB — Rigid inflatable boat | Rigid-hulled inflatable boat | RHIB
+- Fireboat
+- Ark
+- Sternwheeler
+- Battlecruiser
+- Ghost ship — Phantom ship | Derelict ship | Derelict
+- Police boat — Police launch
+- Passenger ship — Passenger vessel
+- Pleasure boat — Pleasure craft
+- Tour boat — Sightseeing boat | Excursion boat | Tourist boat
+- Glass-bottom boat — Glass-bottomed boat
+- Flagship
+
+### Tier 5: expert (188)
+
+- Pinnace — Steam pinnace
+- Jolly boat
+- Tender
+- Bumboat
+- Smack — Fishing smack
+- Proa — Prao | Prau | Prahu | Perahu | Flying proa
+- Bireme
+- Fire ship
+- Prison hulk — Hulk | Prison ship
+- Keelboat
+- Flatboat — Broadhorn
+- Scow
+- Lighter
+- Collier — Coal ship | Collier brig
+- Ro-ro ferry — Ro-ro | Roll-on roll-off ferry | Ropax | Roll-on roll-off | Roll on roll off ship
+- Q-ship — Q-boat | Mystery ship
+- Currach — Curragh | Naomhog
+- Drifter — Steam drifter | Herring drifter
+- Seiner — Purse seiner
+- Factory ship — Factory trawler | Fish factory ship
+- Research vessel — Research ship | Oceanographic vessel
+- Lake freighter
+- Swan boat
+- Bark canoe — Birchbark canoe | Nawi
+- Slave ship — Slaver
+- E-boat — S-boat | Schnellboot
+- Liberty ship
+- Barquentine — Barkentine
+- Minelayer
+- Monitor
+- East Indiaman — Indiaman
+- Privateer
+- Vaporetto
+- Tramp steamer — Tramp ship
+- Sloop-of-war
+- Escort carrier — Jeep carrier | Baby flattop | Escort aircraft carrier
+- Helicopter carrier
+- Amphibious assault ship — Assault ship | LHD | LHA
+- Landing ship — LST | Tank landing ship | Landing ship tank
+- Pocket battleship — Panzerschiff
+- Destroyer escort
+- Pre-dreadnought
+- Minehunter — Mine countermeasures vessel
+- Submarine chaser — Sub chaser
+- Missile boat — Fast attack craft | Missile patrol boat
+- Oiler — Fleet oiler | Replenishment oiler | Replenishment ship | Fleet tanker
+- Spy ship — Intelligence ship | Surveillance ship
+- Training ship — Sail training ship | Training vessel
+- Full-rigged ship — Fully rigged ship | Ship-rigged vessel
+- Catboat
+- Whaleboat
+- Jon boat — Johnboat
+- Drift boat — McKenzie drift boat
+- Bass boat
+- Cigarette boat — Go-fast boat | Offshore powerboat
+- Hydroplane — Hydroplane racer | Unlimited hydroplane
+- Party boat — Party barge | Booze cruise boat
+- Bumper boat
+- Water bus — River bus | Sea bus
+- Bateau mouche — Bateaux mouches
+- Mail boat — Royal Mail Ship
+- Packet ship — Packet boat | Packet | Steam packet
+- Pilot boat — Pilot vessel
+- Coaster — Coastal freighter | Coastal trader | Coastal vessel
+- LNG carrier — Gas carrier | LNG tanker | LPG carrier
+- Ore carrier
+- Reefer ship — Reefer | Refrigerated ship
+- Heavy-lift ship — Heavy lift vessel
+- Cable ship — Cable layer | Cable-laying ship
+- Drillship — Drilling ship
+- Supply ship — Supply vessel | Platform supply vessel | Offshore supply vessel
+- Survey ship — Survey vessel | Hydrographic survey ship
+- Chain ferry — Cable ferry | Floating bridge
+- Train ferry — Rail ferry
+- Longliner
+- Crab boat — Crabber
+- Lobster boat
+- Shrimp boat — Shrimper | Shrimp trawler
+- Long-tail boat — Longtail
+- Panga
+- Gulet
+- War canoe
+- Multihull
+- Monohull
+- Treasure ship
+- Mother ship
+- Galway hooker — Hooker
+- Galleass — Galeass | Galeazza
+- Xebec — Chebec | Zebec | Xebeck
+- Knarr — Knorr
+- Birlinn — Lymphad
+- Quinquereme — Quinquireme | Penteres
+- Turtle ship — Geobukseon | Kobukson | Kobukseon
+- Coble
+- Skipjack
+- Sharpie
+- Hoy
+- Polacre — Polacca
+- Bilander
+- Faering
+- Flying Dutchman
+- Baidarka — Bidarka
+- Tartane — Tartana
+- Pink — Pinky | Pinkie
+- Bawley
+- Nobby
+- Thames barge — Thames sailing barge | Spritsail barge | Sailing barge
+- Bugeye
+- Victory ship
+- Narco-submarine — Narco sub | Drug sub
+- Semi-submersible — Semi-submersible ship
+- Convict ship
+- Solar barque — Solar boat | Sun boat | Solar barge
+- Royal barge — State barge
+- Weather ship — Ocean station vessel
+- Repair ship
+- Depot ship — Submarine tender | Destroyer tender
+- Seaplane tender — Seaplane carrier
+- Command ship
+- Ammunition ship
+- Bomb vessel — Bomb ketch
+- Turret ship
+- Littoral combat ship
+- Livestock carrier — Sheep ship | Live export ship
+- Pipe-laying ship — Pipelayer | Pipe-laying vessel
+- Crane vessel — Crane ship | Floating crane
+- Snagboat
+- Whaleback
+- York boat
+- Durham boat
+- Mackinaw boat
+- Bateau — Batteau
+- Gundalow
+- Shallop — Chaloupe
+- Galiot — Galliot
+- Fusta
+- Fluyt — Fluit | Flute
+- Dogger
+- Herring buss — Buss
+- Gillnetter
+- Caique — Kaiki
+- Dahabiya — Dahabeah | Dahabiyeh
+- Jangada
+- Balangay — Balanghai | Butuan boat
+- Vinta
+- Pinisi — Phinisi
+- Bangka — Banca
+- Dhoni
+- Kettuvallam — Kerala houseboat
+- Shikara
+- Yakatabune
+- Atakebune
+- Panokseon
+- Lorcha
+- Baghlah
+- Sambuk
+- Tomol
+- Bullboat
+- Basket boat — Thung chai
+- Quffa — Guffa
+- Dromon
+- Liburna — Liburnian
+- Quadrireme
+- Karve
+- Snekkja
+- Clyde puffer — Puffer
+- Widebeam — Widebeam narrowboat
+- Butty — Butty boat
+- Cockboat
+- Day sailer — Daysailor
+- Lakatoi
+- Traghetto
+- Tjalk
+- Humber keel
+- Motorsailer
+- Pattamar — Patamar | Patimar
+- Corbita — Corbitae
+- Surf boat — Surf lifesaving boat | Surf rescue boat
+- Ski boat — Wakeboard boat | Wake boat | Water ski boat
+- Bowrider
+- Laser — Laser dinghy | ILCA | ILCA dinghy
+- Sabot — Sabot dinghy
+- Optimist — Opti | Optimist dinghy | Oppy | Oppie
+- Couta boat — Barracouta boat
+- Putt-putt — Putt-putt boat
+- Snow
+- Bucentaur — Bucintoro
+- Penteconter — Pentekonter | Penteconteros
+
+### Tier 6: rare jackpots (3)
+
+- KM ekranoplan
+- Dymaxion car — Dymaxion
+- Screw-propelled vehicle — Screw tank | ZIL-2906
+
+## Refused on purpose (13)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Vehicle | Vehicles | Transport | Transportation | Machine | Wheels | Ride | Traffic | Engine — "Which kind? The deep wants a name."
+- Toyota | Ford | Holden | Tesla | BMW | Mercedes | Ferrari | Honda | Mazda | Hyundai | Kia | Volkswagen | VW | Commodore | Falcon | Corolla | HiLux | Mustang | Porsche | Lamborghini | Boeing | Airbus | 747 | A380 | Titanic | Yamaha | Kawasaki | Ducati — "A make, model or one famous vessel. The deep wants a type of vehicle."
+- Road | Highway | Railway line | Station | Airport | Garage | Wheel | Tyre | Steering wheel | Petrol | Driver | Pilot | Driving | Flying | Walking | Feet | Legs | Shanks's pony — "Not a vehicle."
+- Refused without a reason (near misses of real answers): Bat | Bug | Track | Trick | Bake | Pane | Brain | Vat | Fan | Can

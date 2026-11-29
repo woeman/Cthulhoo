@@ -1,0 +1,93 @@
+id: endangered-animals
+text: Name an endangered animal.
+category: nature
+flavor: Creatures on the edge, counted one by one. The deep has taken many already; it would rather not take more.
+rules: Any animal listed as threatened, endangered or critically endangered, worldwide or in Australia, by its common name.
+---
+1 Tiger | Tigers | Bengal tiger | Sumatran tiger | Amur tiger | Siberian tiger
+1 Giant panda | Panda
+1 Orangutan | Orangutans | Bornean orangutan | Sumatran orangutan
+1 Rhino | Rhinoceros | Black rhino | White rhino | Javan rhino | Sumatran rhino | Northern white rhino
+1 Elephant | African elephant | Asian elephant | Elephants
+1 Koala | Koalas
+2 Gorilla | Mountain gorilla | Western gorilla | Eastern gorilla
+2 Snow leopard
+2 Polar bear
+2 Blue whale
+2 Sea turtle | Hawksbill turtle | Green turtle | Leatherback | Loggerhead | Turtle
+2 Chimpanzee | Chimp | Bonobo
+2 Red panda
+2 Pangolin | Pangolins
+2 Vaquita
+2 Amur leopard | Leopard
+2 Cheetah
+2 Tasmanian devil
+2 Bilby | Greater bilby
+2 Cassowary
+2 Numbat
+2 Northern hairy-nosed wombat | Hairy-nosed wombat
+2 Leadbeater's possum | Fairy possum
+2 Kakapo
+2 Axolotl
+2 Sumatran elephant
+2 Red wolf | Ethiopian wolf
+2 African wild dog | Painted dog | Hunting dog
+2 Lion
+2 Grevy's zebra
+2 Okapi
+2 Bactrian camel | Wild camel
+2 Saola
+2 Gharial
+3 Philippine eagle
+3 Whooping crane
+3 California condor | Condor
+3 Kiwi
+3 Hector's dolphin | Maui dolphin
+3 North Atlantic right whale | Right whale
+3 Sei whale | Fin whale
+3 Dugong
+3 Manatee
+3 Hawaiian monk seal | Mediterranean monk seal | Monk seal
+3 Great white shark | Whale shark | Hammerhead | Scalloped hammerhead
+3 Coral | Staghorn coral | Elkhorn coral
+3~ Platypus :: Listed as near threatened, and endangered in South Australia. The deep counts it.
+3 Spotted-tailed quoll | Northern quoll | Quoll
+3 Mountain pygmy possum
+3 Gouldian finch
+3 Regent honeyeater
+3 Orange-bellied parrot
+3 Swift parrot
+3 Night parrot
+3 Western swamp tortoise
+3 Southern corroboree frog | Corroboree frog
+3 Grey nurse shark
+3 Bridled nailtail wallaby | Nailtail wallaby
+3 Gilbert's potoroo
+3 Mahogany glider
+3 Black-flanked rock-wallaby | Yellow-footed rock-wallaby | Rock wallaby
+3 Malleefowl
+3 Carnaby's cockatoo
+3 Eastern bristlebird
+3 Plains-wanderer
+3 Spotted handfish | Handfish | Red handfish
+3 Murray cod
+3 Golden lion tamarin
+3 Hyacinth macaw | Spix's macaw
+3 Iberian lynx
+3 European mink
+3 Hirola
+3 Addax
+3 Kemp's ridley sea turtle
+3 Bornean pygmy elephant
+3 Black-footed ferret
+3 Mexican wolf
+3 Pygmy hippopotamus | Pygmy hippo
+3 Proboscis monkey
+3 Tapanuli orangutan
+3 Yangtze finless porpoise | Finless porpoise
+3 Chinese giant salamander | Giant salamander
+3 Sunda pangolin
+3 Asiatic lion
+6 Lord Howe Island stick insect | Tree lobster :: Thought extinct after rats reached Lord Howe in 1918, a few were found in 2001 on Ball's Pyramid, a sea stack, living under one bush.
+x Dodo | Thylacine | Tasmanian tiger | Woolly mammoth | Mammoth | Passenger pigeon | Dinosaur | Quagga :: Not endangered any more: it is gone for good.
+x Animal | Endangered | Extinct | Species | Wildlife :: Which animal? The deep wants a name.

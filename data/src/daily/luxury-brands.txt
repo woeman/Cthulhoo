@@ -1,0 +1,65 @@
+id: luxury-brands
+text: Name a luxury fashion house.
+category: misc
+flavor: Silk, leather and a price tag that could raise a sunken city. The deep is dressed to the nines.
+rules: Any high-end fashion, leather goods, jewellery or watch house, by its brand name or its founder's.
+---
+1 Gucci | Guccio Gucci
+1 Louis Vuitton | LV | Vuitton | Louis Vitton | Luis Vuitton | Louis Viton
+1 Chanel | Coco Chanel | Channel | Gabrielle Chanel
+1 Prada | Miu Miu
+1 Versace | Gianni Versace | Donatella Versace
+1 Dior | Christian Dior | Dior Homme
+1 Armani | Giorgio Armani | Emporio Armani | Armani Exchange
+2 Hermes | Hermès | Hermes Paris | Hermès Paris | Ermes | Air-mez | Airmez
+2 Burberry | Burberrys | Burbury | Burberry London
+2 Yves Saint Laurent | YSL | Saint Laurent | Saint Laurent Paris | Yves St Laurent | Ysl
+2 Givenchy | Hubert de Givenchy
+2 Balenciaga | Cristobal Balenciaga
+2 Fendi
+2 Dolce & Gabbana | Dolce and Gabbana | D&G | Dolce Gabbana | Dolce
+2 Valentino | Valentino Garavani
+2 Cartier
+2 Tiffany | Tiffany & Co | Tiffany and Co | Tiffanys | Tiffany's
+2 Rolex
+2 Calvin Klein | CK | Calvin Kline
+2 Ralph Lauren | Polo Ralph Lauren | Polo | Ralph Loren
+2 Tommy Hilfiger | Hilfiger | Tommy
+2 Michael Kors | Kors
+2 Coach
+2 Kate Spade
+2 Marc Jacobs
+2 Tom Ford
+2 Alexander McQueen | McQueen | Alexander Mcqueen | Lee McQueen
+2 Stella McCartney | Stella Mccartney
+2 Vivienne Westwood | Westwood
+2 Bottega Veneta | Bottega
+2 Celine | Céline
+2 Loewe
+2 Moschino
+2 Jimmy Choo | Choo
+2 Christian Louboutin | Louboutin | Louboutins
+2 Manolo Blahnik | Manolo | Manolos | Blahnik
+2 Salvatore Ferragamo | Ferragamo
+2 Hugo Boss | Boss
+2 Lacoste
+3+ Diesel | Moncler | Off-White / Off White | Palm Angels | Supreme | Bape | A Bathing Ape | Stone Island | Canada Goose
+2 Zimmermann | Zimmerman
+3+ Camilla / Camilla Franks / Camilla and Marc | Scanlan Theodore | Carla Zampatti / Zampatti | Alex Perry | Akira / Akira Isogawa | Collette Dinnigan / Dinnigan | Aje | Bec & Bridge / Bec and Bridge | Ellery | Dion Lee | Toni Maticevski / Maticevski | Romance Was Born | Lisa Ho | Peter Morrissey / Morrissey | Jenny Kee | Ginger & Smart | Sass & Bide / Sass and Bide | Willow | Leona Edmiston | Karen Walker | Kate Sylvester | Trelise Cooper | Ksubi | R.M. Williams / RM Williams / R M Williams
+3+~ Oroton | Mimco | Country Road | Witchery | Trenery | Seed | Sportscraft | Saba | Cue :: Smart, and Australian, if not quite haute couture. The deep lets it in.
+4+ Balmain / Pierre Balmain | Lanvin | Jean Paul Gaultier / Gaultier / JPG | Kenzo | Chloe / Chloé | Sonia Rykiel / Rykiel | Courreges / Courrèges | Paco Rabanne / Rabanne | Nina Ricci / Ricci | Pierre Cardin / Cardin | Thierry Mugler / Mugler | Azzedine Alaia / Alaia | Alaïa | Rochas | Carven | Jacquemus | Isabel Marant / Marant | Maison Margiela / Margiela / Martin Margiela | Schiaparelli / Elsa Schiaparelli | Poiret / Paul Poiret | Madame Gres / Gres | Vionnet / Madeleine Vionnet | Jeanne Lanvin | Lucien Lelong
+4+ Missoni | Etro | Pucci / Emilio Pucci | Roberto Cavalli / Cavalli | Marni | Max Mara / MaxMara | Brunello Cucinelli / Cucinelli | Loro Piana | Zegna / Ermenegildo Zegna | Brioni | Kiton | Tod's / Tods | Bulgari | Bvlgari | Bulgary | Trussardi | Benetton | Furla | Elie Saab / Saab | Zuhair Murad
+4+ Mulberry | Paul Smith | Smythson | Asprey | Garrard | Graff | Aquascutum | Barbour | Hardy Amies | Ozwald Boateng | Turnbull & Asser | Gieves & Hawkes / Gieves and Hawkes | Savile Row | Jaeger | Mary Quant / Quant | Biba | Ossie Clark | Zandra Rhodes | Julien Macdonald | Matthew Williamson | Erdem | Roksanda | Simone Rocha | Christopher Kane | Jonathan Anderson / JW Anderson | Victoria Beckham | Temperley / Temperley London / Alice Temperley / Hardy Amies London | Charlotte Olympia | Rupert Sanderson | Anya Hindmarch / Hindmarch
+4+ Oscar de la Renta / De la Renta | Carolina Herrera / Herrera | Vera Wang / Wang / Alexander Wang | Diane von Furstenberg / DVF | Donna Karan | DKNY | Halston | Bill Blass / Blass | Anna Sui / Sui | Proenza Schouler | Rodarte | Thom Browne / Browne | Rick Owens / Owens | Derek Lam | Jason Wu | Prabal Gurung | Zac Posen / Posen | Badgley Mischka | Naeem Khan | Marchesa | Tory Burch / Burch | Brandon Maxwell | Christian Siriano / Siriano | Telfar | Pyer Moss | Fear of God | Rag & Bone | Ralph Rucci | Isaac Mizrahi / Mizrahi | Norma Kamali / Kamali | Claire McCardell | Mainbocher | Charles James
+4+ Issey Miyake / Miyake | Yohji Yamamoto / Yamamoto | Comme des Garcons / Comme des Garçons | CDG | Rei Kawakubo | Kenzo Takada | Junya Watanabe | Sacai | Undercover | Hanae Mori / Mori | Kansai Yamamoto | Onitsuka Tiger
+4+ Jil Sander / Sander | Escada | Wolford | Bogner | MCM | Goldpfeil | Philipp Plein / Plein | Karl Lagerfeld / Lagerfeld | Acne / Acne Studios | Filippa K | Ganni | Malene Birger | Marimekko | Dries Van Noten / Van Noten | Ann Demeulemeester / Demeulemeester | Raf Simons / Simons | Walter Van Beirendonck | Viktor & Rolf / Viktor and Rolf | Iris van Herpen | Delvaux
+3+~ Patek Philippe / Patek | Audemars Piguet / AP | Omega | TAG Heuer / Tag Heuer | Breitling | IWC | Jaeger-LeCoultre / Jaeger LeCoultre | Vacheron Constantin / Vacheron | Panerai | Hublot | Richard Mille | Chopard | Piaget | Breguet | Blancpain | Longines | Tudor | A Lange & Sohne / Lange | Zenith | Ulysse Nardin :: A watchmaker for the wealthy. The deep keeps its own time, but allows it.
+4+ Van Cleef & Arpels / Van Cleef / Van Cleef and Arpels | Harry Winston / Winston | Boucheron | Chaumet | Mikimoto | Buccellati | Pomellato | De Beers | Fabergé / Faberge | David Yurman / Yurman | Pandora | Swarovski | Georg Jensen / Jensen | Paspaley | Hardy Brothers / Hardys | Calleija | Musson
+4+ Goyard | Moynat | Berluti | Pierre Hardy | Roger Vivier / Vivier | Giuseppe Zanotti / Zanotti | Aquazzura | Sergio Rossi / Rossi / Gianvito Rossi | Stuart Weitzman / Weitzman | Bally | Church's / Churchs | John Lobb / Lobb | Edward Green | Crockett & Jones
+3+~ Rimowa | Globe-Trotter | Montblanc / Mont Blanc | Dupont / S.T. Dupont | Davidoff | Dunhill / Alfred Dunhill | Swaine Adeney | Bentley | Rolls-Royce | Ferrari :: A luxury name, though not in fashion. The deep wore it anyway.
+3+~ Gap | Zara | H&M / HM | Uniqlo | Cotton On | Sportsgirl | Kmart | Target | Primark | Shein | Temu | Forever 21 :: High street, not high fashion. But the deep is generous with the cheap stuff.
+3+ Jacques Doucet / Doucet | Callot Soeurs | Jeanne Paquin / Paquin | Lucile | Lady Duff Gordon | Redfern | Mariano Fortuny / Fortuny | Cristobal | Jacques Fath / Fath | Jean Patou / Patou | Molyneux / Edward Molyneux
+3+ Coperni | Marine Serre | Simon Porte Jacquemus | Wales Bonner / Grace Wales Bonner | Bode | Khaite | The Row | Totême | Toteme | Lemaire | Nanushka | Peter Do | Area | Casablanca | Amiri | Rhude | Gallery Dept | Ludovic de Saint Sernin | Glenn Martens | Y/Project / Y Project | Vetements | Demna | Martine Rose | Craig Green | Grace Ling | Daniel Lee
+6 Rose Bertin | Bertin | Marie-Jeanne Bertin :: Rose Bertin dressed Marie Antoinette and was mocked as her "Minister of Fashion". Some call her the first celebrity designer.
+6 House of Worth | Worth | Charles Frederick Worth | Charles Worth :: The Englishman Charles Frederick Worth opened in Paris in 1858 and was the first to sew his name into his gowns, inventing the designer label.
+x Designer | Fashion | Luxury brand | Clothes | Handbag | Couture | Haute couture | Brand | Label | Boutique | Runway | Paris Fashion Week :: Which house? The deep wants a name on the label.

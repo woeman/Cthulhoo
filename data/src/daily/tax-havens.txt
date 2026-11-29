@@ -1,0 +1,52 @@
+id: tax-havens
+text: Name a place known as a tax haven.
+category: geography
+flavor: Sunny islands where money goes to hide. The deep knows a thing or two about burying treasure.
+rules: Any country, territory, state or city widely described as a tax haven or offshore financial centre.
+---
+1 Cayman Islands | Caymans | The Caymans | Grand Cayman | Cayman
+1 Switzerland | Swiss | Zurich | Geneva
+1 Panama
+1 Bermuda
+2 Bahamas | The Bahamas | Nassau
+2 British Virgin Islands | BVI | Virgin Islands | Tortola
+2 Luxembourg | Luxemburg
+2 Monaco | Monte Carlo
+2 Jersey
+2 Isle of Man
+2 Ireland | Dublin
+2 Liechtenstein
+2 Singapore
+2 Delaware
+3 Guernsey | Channel Islands
+3 Hong Kong
+3 Netherlands | Holland | Amsterdam
+3 Cyprus
+3 Malta
+3 Andorra
+3 Gibraltar
+3 Dubai | United Arab Emirates | UAE
+3 Mauritius
+3 Vanuatu
+3 Belize
+3 Seychelles
+3 Barbados
+3 Bahrain
+4 Cook Islands
+4 Samoa
+4 Marshall Islands
+4 Nevis | St Kitts and Nevis | Saint Kitts and Nevis
+4 Antigua | Antigua and Barbuda
+4 Anguilla
+4 Turks and Caicos | Turks and Caicos Islands
+4 Curaçao | Curacao
+4 Aruba
+4 Macau | Macao
+4 Labuan
+4 Puerto Rico
+4 San Marino
+4+ Montserrat | St Lucia / Saint Lucia | Grenada | St Vincent / Saint Vincent and the Grenadines | Dominica
+4+ Nevada | Wyoming | South Dakota
+3~ City of London | London :: More financial hub than island hideaway, but its web of offshore territories earns it a place. The deep allows it.
+6 Nauru :: In the 1990s tiny Nauru licensed hundreds of offshore banks, many no more than a mailbox, and was accused of handling billions in Russian money.
+x Tax haven | Offshore | Island | Bank | Swiss bank | Bank account | Shell company :: Which place? The deep wants a name.

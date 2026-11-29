@@ -1,0 +1,105 @@
+id: charities
+text: Name a charity.
+category: misc
+flavor: Coins dropped in a tin rattle all the way down. Somebody, somewhere, is grateful.
+rules: Any well-known charity, aid agency or not-for-profit that raises money for a cause, by name or initials.
+---
+1 Red Cross | Australian Red Cross | British Red Cross | American Red Cross | International Red Cross | ICRC | Red Crescent | Red Cross Red Crescent | The Red Cross | Redcross
+1 Salvation Army | The Salvos | Salvos | Salvo | Sallies | Sally Army | The Salvation Army | Salvation army
+1 UNICEF | Unicef | UN Children's Fund | United Nations Children's Fund
+1 Oxfam | Oxfam International | Oxfam Australia
+1 World Vision | Worldvision
+1 Save the Children | Save The Children Fund
+1 RSPCA | Royal Society for the Prevention of Cruelty to Animals | ASPCA | SPCA
+2 St Vincent de Paul | Vinnies | St Vinnies | Saint Vincent de Paul | Society of St Vincent de Paul | St Vincent de Paul Society | Vincent de Paul
+2 Medecins Sans Frontieres | Doctors Without Borders | MSF | Médecins Sans Frontières | Medecins sans frontieres
+2 Greenpeace
+2 Amnesty International | Amnesty
+2 WWF | World Wildlife Fund | World Wide Fund for Nature | Worldwide Fund for Nature
+2 Cancer Council | Cancer Council Australia | Cancer Research UK | American Cancer Society | Cancer Society
+2 Smith Family | The Smith Family
+2 Movember | Movember Foundation | Mo Bros
+2 Make-A-Wish | Make A Wish | Make-A-Wish Foundation | Make a Wish Foundation | Makeawish
+2 Ronald McDonald House | Ronald McDonald House Charities | RMHC
+2 Barnardos | Barnardo's | Barnardos Australia
+2 Lifeline | Lifeline Australia
+2 beyondblue | Beyond Blue | Beyondblue
+2 Habitat for Humanity
+2 Gates Foundation | Bill and Melinda Gates Foundation | Bill & Melinda Gates Foundation | Gates Foundation
+2 Mission Australia
+3+ Anglicare | Uniting Care / UnitingCare / Uniting | Catholic Care / CatholicCare | Centacare
+2 Guide Dogs | Guide Dogs Australia | Guide Dogs for the Blind | Seeing Eye Dogs
+2 Royal Flying Doctor Service | Flying Doctors | RFDS | Flying Doctor
+2 Starlight Children's Foundation | Starlight Foundation | Starlight
+2 OzHarvest | Oz Harvest
+2 Foodbank | Food Bank | Foodbank Australia
+2 Fred Hollows Foundation | Fred Hollows | The Fred Hollows Foundation
+2 Heart Foundation | National Heart Foundation | British Heart Foundation | American Heart Association
+2 Legacy | Legacy Australia
+2 RSL | Returned and Services League | RSL Australia | RSL Queensland
+2 Plan International | Plan | Foster Parents Plan
+2 Compassion | Compassion International | Compassion Australia
+2 CARE | CARE International | CARE Australia
+2 Kids Helpline | Kids Help Line
+2 McGrath Foundation | McGrath Foundation Pink | The McGrath Foundation
+2 Black Dog Institute | Black Dog
+2 Headspace | headspace
+2 Children in Need | BBC Children in Need
+2 Comic Relief | Red Nose Day | Red Nose Day Australia | Red Nose
+2 Wikimedia | Wikimedia Foundation | Wikipedia
+2 Doctors of the World | Medecins du Monde
+3+ Rotary / Rotary International / Rotary Club | Lions Club / Lions Clubs / Lions Clubs International | Kiwanis
+2 YMCA | Y | The Y | YWCA
+2 Scouts | Scouts Australia | Girl Guides | Guides | Boy Scouts | Girl Scouts
+2 Wesley Mission | Wesley
+2 Cure Cancer | Leukaemia Foundation | Leukemia Foundation | Leukaemia & Lymphoma Society
+3+ Breast Cancer Network / National Breast Cancer Foundation | NBCF | Pink Ribbon | Breast Cancer Care | Susan G Komen / Komen
+2 World Food Programme | WFP | World Food Program
+2 UNHCR | UN Refugee Agency | Australia for UNHCR | UN Refugee
+2 Australian Conservation Foundation | ACF
+3+ Bush Heritage / Bush Heritage Australia | Landcare / Landcare Australia | Clean Up Australia / Clean Up Australia Day
+3+ Surf Life Saving / Surf Life Saving Australia / Surf Lifesavers / Lifesavers | Nippers | RNLI | Royal National Lifeboat Institution / Royal Life Saving
+2 Variety | Variety the Children's Charity | Variety Club
+2 Daniel Morcombe Foundation | Bravehearts | Act for Kids
+3+ Dogs Home / Lost Dogs Home | Battersea / Battersea Dogs Home / Battersea Dogs & Cats Home | Animal Welfare League / AWL | PETA / People for the Ethical Treatment of Animals | Sea Shepherd | Animals Australia | Voiceless | Humane Society | Dogs Trust | Cats Protection
+2 WaterAid | Water Aid | charity: water | Charity Water
+2 Kiva
+2 GiveDirectly | Give Directly | Against Malaria Foundation | AMF | GiveWell | Give Well
+2 Feed the Children | Feeding America | Trussell Trust
+3+ Shelter | Crisis | Homeless Australia | Big Issue / The Big Issue | Orange Sky / Orange Sky Laundry | Vinnies CEO Sleepout | Launch Housing
+2 Alzheimer's Society | Dementia Australia | Alzheimer's Association | Alzheimers Australia
+2 Diabetes Australia | Diabetes UK | JDRF | Breakthrough T1D
+2 Cystic Fibrosis | Cystic Fibrosis Australia | 65 Roses
+2 Macmillan | Macmillan Cancer Support | Marie Curie | Sue Ryder
+3+ Mind | Samaritans | NSPCC | Childline | Mencap | Help for Heroes | Royal British Legion | Poppy Appeal | Age UK / Age Concern
+3+ United Way | Goodwill / Goodwill Industries | Feeding Australia | Second Bite / SecondBite
+2 Live Aid | Band Aid | USA for Africa | Farm Aid
+2 Make Poverty History | Global Citizen | ONE | ONE Campaign
+2 Australian Volunteers | Volunteers | Meals on Wheels | Meals On Wheels Australia
+3+ Camp Quality | Redkite | Canteen / CanTeen | Ronald McDonald Family Room | Sony Foundation | Very Special Kids | Bear Cottage
+3+ Cure Kids | Starship Foundation | Plunket | St John / St John Ambulance / Saint John Ambulance / St Johns Ambulance
+3+ Doctors for the Environment | Australian Marine Conservation Society | AMCS | Taronga Conservation Society | Australian Wildlife Conservancy | WIRES | Wildlife Victoria
+3+ Opportunity International | Tearfund | Caritas / Caritas Australia | Christian Aid | CAFOD | Samaritan's Purse / Samaritans Purse | Operation Christmas Child | Baptist World Aid | ADRA | Anglican Overseas Aid | Act for Peace
+3+ Wellcome Trust / Wellcome | Rockefeller Foundation | Ford Foundation | Open Society Foundations / Open Society | Carnegie / Carnegie Foundation | Nuffield / Nuffield Foundation | Paul Ramsay Foundation / Ramsay Foundation | Ian Potter Foundation | Myer Foundation
+2 Mother Teresa's Missionaries of Charity | Missionaries of Charity
+2 Prostate Cancer Foundation | PCFA | Prostate Cancer UK
+2 R U OK | RUOK | R U OK Day | Are You OK | Are You OK Day
+3+ Stroke Foundation | Kidney Health Australia | Asthma Australia | Arthritis Australia | MS Australia | MS Society | Multiple Sclerosis Society | Epilepsy Action | Vision Australia | Royal Institute for Deaf and Blind Children | RIDBC | Hear for You
+3+ Down Syndrome Australia | Autism Awareness / Autism Spectrum Australia | Aspect | Autism Speaks | Cerebral Palsy Alliance | Scope | Life Without Barriers | Endeavour Foundation | Lifestart
+3+ Clinton Foundation | Obama Foundation | Prince's Trust / Princes Trust | King's Trust | Diana Award | Prince's Foundation | Earthshot / Earthshot Prize
+3+ Indigenous Literacy Foundation | Clontarf Foundation / Clontarf | Australian Indigenous Education Foundation | AIEF | Reconciliation Australia | Indigenous Marathon Foundation
+3+ Bowel Cancer Australia | Melanoma Institute | Ovarian Cancer Australia | Brain Cancer Foundation | Mark Hughes Foundation | Children's Cancer Institute | Kids Cancer Project
+3 Fistula Foundation | Hamlin Fistula | Catherine Hamlin Fistula Foundation | Hamlin Fistula Ethiopia
+3 Smile Train | Operation Smile | Interplast | Mercy Ships
+3+ Room to Read | Pratham | BRAC | Grameen / Grameen Bank / Grameen Foundation
+3+ Wikileaks Foundation | Electronic Frontier Foundation | EFF | Mozilla Foundation | Internet Archive | Free Software Foundation
+3+ The Ocean Cleanup / Ocean Cleanup | Surfrider / Surfrider Foundation | Tangaroa Blue | Take 3 / Take 3 for the Sea | Seabin | 4ocean
+3+ Polio Plus / End Polio | Global Fund | Gavi / GAVI / Gavi the Vaccine Alliance | CEPI
+3+ Kidney Foundation | Steve Waugh Foundation | Shane Warne Foundation | Johnny Warren Foundation | Love Your Sister | Sam's Army
+3+ Aussie Helpers | Rural Aid | Buy a Bale | Drought Angels / Farm Angels | Need for Feed
+3+ Thankyou / Thankyou Group | Who Gives a Crap | Eat My Lunch | Hello Sunday | Hope Street
+6 Coram | Foundling Hospital | Coram's Fields :: Founded in 1739 by sea captain Thomas Coram for London's abandoned babies; Handel gave concerts to fund it. Still working today.
+6 Royal Humane Society | Humane Society of London :: Founded in 1774 to revive the "apparently drowned". It handed out medals for rescues at sea and bought resuscitation kits for the Thames.
+x Charity | A charity | Charities | NGO | Not for profit | Nonprofit | Non-profit | Foundation | Fundraiser | Donation | Op shop | Tax deduction :: Which one? The deep wants a name on the collection tin.
+x United Nations | UN | World Bank | IMF | WHO | World Health Organization | Government | Centrelink | Medicare | NDIS :: A government body or agency, not a charity.
+x GoFundMe | Go Fund Me | Kickstarter | Patreon | Indiegogo | JustGiving | Just Giving | Pozible | Chuffed :: A website for raising money, not a charity itself.

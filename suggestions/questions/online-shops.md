@@ -1,0 +1,372 @@
+# Name an online shopping site or app.
+
+Question id: `online-shops` · category: misc · source: `data/daily-more.json`
+
+Rules: Any website or app where people buy things online, from marketplaces to grocers to fashion sites.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (340 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (7)
+
+- Amazon — Amazon.com | Amazon.com.au | Amazon Prime | Prime | Amazon Australia | Amazn
+- eBay
+- Temu
+- Shein — Sheen
+- Etsy
+- Catch — Catch.com.au | Catch of the Day
+- Facebook Marketplace — Marketplace | FB Marketplace | Meta Marketplace
+
+### Tier 2: common (10)
+
+- Gumtree
+- AliExpress
+- Alibaba — Alibaba.com
+- ASOS
+- The Iconic — TheIconic
+- Kogan — Kogan.com | Dick Smith online
+- Wish — Wish.com
+- Depop
+- Vinted
+- Zalando
+
+### Tier 3: known to fans (242)
+
+- Taobao
+- Tmall
+- JD.com
+- JD
+- Jingdong
+- Pinduoduo
+- PDD
+- Douyin Shop
+- Net-a-Porter
+- NAP
+- Mr Porter
+- Yoox
+- Farfetch
+- Matches — MatchesFashion
+- Mytheresa
+- Ssense
+- End Clothing
+- Revolve
+- Booktopia — Book Depository
+- Abebooks
+- Audible
+- Kindle Store — Kindle
+- Woolworths Online
+- Coles Online
+- Woolies online
+- Coles app
+- Woolworths app
+- Ocado
+- Instacart
+- Amazon Fresh
+- Milkrun
+- Voly
+- Tesco online
+- Sainsbury's online
+- Walmart online — Walmart.com
+- Uber Eats
+- DoorDash
+- Menulog
+- Deliveroo
+- Grubhub
+- Just Eat
+- Postmates
+- Foodpanda
+- Swiggy
+- Zomato
+- Grab Food
+- Seamless
+- Shopify — Shopify store
+- WooCommerce
+- BigCommerce
+- Squarespace
+- Wix
+- Big Cartel
+- Walmart
+- Target — Target.com
+- Best Buy
+- Costco online
+- Kmart online
+- Big W online
+- JB Hi-Fi online
+- Harvey Norman online
+- Officeworks online
+- Bunnings online
+- Myer online
+- David Jones online
+- Argos
+- John Lewis
+- Currys
+- Boots
+- Wayfair
+- Overstock
+- Temple & Webster
+- Brosa
+- Koala — Koala mattress
+- Ikea online
+- Made.com
+- Article
+- Castlery
+- Adairs online
+- Steam
+- Epic Games Store — Epic Games
+- PlayStation Store
+- PS Store
+- Xbox Store
+- Nintendo eShop — eShop
+- GOG
+- Humble Bundle
+- App Store
+- Google Play — Play Store
+- iTunes
+- Cotton On online
+- Glue Store
+- Princess Polly
+- White Fox
+- Hello Molly
+- Showpo
+- Beginning Boutique
+- Meshki
+- Oh Polly
+- Boohoo
+- Pretty Little Thing — PLT
+- Missguided
+- Nasty Gal
+- Fashion Nova
+- Revolve Clothing
+- Lulus
+- Zara online
+- H&M online
+- Uniqlo online
+- Gap online
+- Nordstrom
+- Macy's
+- Bloomingdale's
+- Saks
+- Selfridges
+- Harrods
+- Myer
+- David Jones
+- Adore Beauty
+- Sephora
+- Mecca
+- Ulta
+- Beauty Bay
+- Lookfantastic
+- Cult Beauty
+- Priceline online
+- Chemist Warehouse online — Chemist Warehouse
+- iHerb
+- Vitacost
+- Groupon
+- Scoopon
+- LivingSocial
+- Spreets
+- Ozbargain
+- Cudo
+- LuxuryEscapes
+- Wotif
+- Expedia
+- Booking.com
+- Airbnb
+- Webjet
+- Skyscanner
+- StockX
+- GOAT
+- Grailed
+- The RealReal
+- Vestiaire — Vestiaire Collective
+- Poshmark
+- ThredUp
+- Tradera
+- Carousell
+- OfferUp
+- Letgo
+- Craigslist
+- Kijiji
+- Leboncoin
+- Marktplaats
+- Subito
+- Wallapop
+- Locanto
+- Preloved
+- Carsales — Cars.com
+- Autotrader
+- Domain
+- realestate.com.au
+- Rightmove
+- Zillow
+- Chewy
+- Petbarn online
+- PetCircle — Petco
+- PetSmart — Petstock
+- Budget Pet Products — My Pet Warehouse
+- Dan Murphy's online
+- Vinomofo
+- Naked Wines
+- Wine.com
+- Drizly
+- Liquorland online
+- BWS online
+- Boozebud
+- Laithwaites
+- Cellarmasters
+- Wine Selectors
+- HelloFresh
+- Marley Spoon
+- Dinnerly
+- Youfoodz
+- Lite n' Easy
+- Blue Apron
+- Gousto
+- Hungryroot
+- Factor
+- Soulara
+- My Muscle Chef
+- Afterpay app
+- Klarna app
+- Zip app
+- PayPal Shopping
+- Honey
+- Cashrewards
+- ShopBack
+- Rakuten Cashback
+- Instagram Shop — Instagram
+- TikTok Shop — TikTok
+- Pinterest
+- YouTube Shopping
+- WeChat
+- Douyin
+- Xiaohongshu
+- Red
+- Webvan
+- Pets.com
+- Boo.com
+- Kozmo — Kozmo.com
+- eToys
+- Napster
+- Bid.com
+- Ozsale
+- OO.com.au
+- Deals Direct
+- Grays Online
+- Ezibuy
+- Brands Exclusive
+- Zulily
+- Book Club
+- Columbia House
+- Sears catalogue — Sears catalog | Sears Roebuck
+- Freemans
+- Littlewoods
+- Grattan
+- Kays
+- Avon
+- Tupperware
+- Mail order
+- Open Market
+- QVC
+- HSN
+- Home Shopping Network
+- TVSN
+- Danoz Direct — Danoz | Global Shop Direct
+- Shop TV
+- Demtel
+
+### Tier 4: obscure (79)
+
+- Newegg
+- Mwave
+- Scorptec
+- PC Case Gear
+- PCCG
+- Umart
+- Centre Com
+- B&H
+- B&H Photo
+- Micro Center
+- Dell.com
+- Apple Store — Apple Store app
+- Microsoft Store
+- Samsung Shop
+- Rakuten — Rakuten Ichiba
+- Mercari
+- Yahoo Auctions — Yahoo Shopping
+- Zozotown
+- Coupang
+- Gmarket
+- 11st
+- Naver Shopping
+- Lazada
+- Shopee
+- Tokopedia
+- Bukalapak
+- Flipkart
+- Myntra
+- Meesho
+- Nykaa
+- Snapdeal
+- Tata Cliq
+- Ajio
+- Noon
+- Namshi
+- Jumia
+- Takealot
+- Konga
+- Allegro
+- Ozon
+- Wildberries
+- Avito
+- Mercado Libre
+- Americanas
+- Magalu
+- Bol.com — Bol
+- Coolblue
+- Otto
+- Cdiscount
+- Fnac
+- Vente-privee
+- Veepee
+- Trendyol
+- Hepsiburada
+- Trade Me
+- The Warehouse online
+- Mighty Ape
+- Redbubble
+- Society6
+- Threadless
+- Zazzle
+- Teespring
+- Spreadshirt
+- Printful
+- Vistaprint
+- Moonpig
+- Funky Pigeon
+- Hallmark
+- Shutterfly
+- Snapfish
+- Officeworks print
+- Reverb
+- Discogs
+- Bandcamp
+- Sweetwater
+- Thomann
+- Musicians Friend
+- Guitar Center
+- Music Direct
+
+### Tier 6: rare jackpots (2)
+
+- Minitel — 3615
+- Videotex — Teleshopping | Jane Snowball | Michael Aldrich
+
+## Refused on purpose (1)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Online | Online shopping | Website | Internet | App | The web | Google | Online store | Web shop | Shop | Delivery | Click and collect — "Which site? The deep wants a name in the address bar."
