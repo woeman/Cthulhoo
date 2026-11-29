@@ -1,0 +1,2024 @@
+{
+ "id": "languages-nautical-terms",
+ "text": "Name a nautical word: part of a ship, or sailors' talk.",
+ "category": "language",
+ "flavor": "Port, starboard, and a few words not fit for polite company. The deep speaks fluent sailor.",
+ "rules": "Any word for part of a ship or boat, or any term sailors use, by its name.",
+ "answers": [
+  {
+   "answer": "Port",
+   "aliases": [
+    "Port side",
+    "Larboard"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Starboard",
+   "aliases": [
+    "Starboard side",
+    "Stbd"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bow",
+   "aliases": [
+    "Bows",
+    "Bow of a ship"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Stern",
+   "aliases": [
+    "Sternpost"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Deck",
+   "aliases": [
+    "Main deck",
+    "Upper deck",
+    "Lower deck",
+    "Top deck",
+    "Below deck"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mast",
+   "tier": 1
+  },
+  {
+   "answer": "Anchor",
+   "aliases": [
+    "Drop anchor",
+    "Weigh anchor",
+    "Anchors aweigh"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hull",
+   "tier": 1
+  },
+  {
+   "answer": "Keel",
+   "aliases": [
+    "Even keel",
+    "On an even keel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rudder",
+   "tier": 2
+  },
+  {
+   "answer": "Helm",
+   "aliases": [
+    "Wheel",
+    "Tiller"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sail",
+   "tier": 2,
+   "aliases": [
+    "Sails"
+   ]
+  },
+  {
+   "answer": "Mainsail",
+   "tier": 2
+  },
+  {
+   "answer": "Jib",
+   "tier": 2
+  },
+  {
+   "answer": "Spinnaker",
+   "tier": 2
+  },
+  {
+   "answer": "Galley",
+   "aliases": [
+    "Ship's galley"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cabin",
+   "aliases": [
+    "Berth",
+    "Bunk"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hatch",
+   "tier": 2
+  },
+  {
+   "answer": "Porthole",
+   "aliases": [
+    "Scuttle hole"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crow's nest",
+   "tier": 2
+  },
+  {
+   "answer": "Rigging",
+   "aliases": [
+    "Standing rigging",
+    "Running rigging"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boom",
+   "tier": 2
+  },
+  {
+   "answer": "Bilge",
+   "aliases": [
+    "Bilges"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ahoy",
+   "aliases": [
+    "Ahoy there",
+    "Land ahoy",
+    "Land ho"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aye aye",
+   "aliases": [
+    "Aye",
+    "Aye aye captain",
+    "Aye aye sir"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Avast",
+   "aliases": [
+    "Avast ye"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Knot",
+   "aliases": [
+    "Knots",
+    "Bowline",
+    "Reef knot",
+    "Clove hitch",
+    "Sheet bend",
+    "Figure-eight knot",
+    "Figure of eight"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fathom",
+   "aliases": [
+    "Fathoms"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nautical mile",
+   "tier": 2
+  },
+  {
+   "answer": "Mayday",
+   "aliases": [
+    "Mayday mayday",
+    "SOS"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Man overboard",
+   "tier": 2
+  },
+  {
+   "answer": "Aft",
+   "tier": 2
+  },
+  {
+   "answer": "Fore",
+   "aliases": [
+    "Forward"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Abaft",
+   "tier": 2
+  },
+  {
+   "answer": "Leeward",
+   "aliases": [
+    "Windward",
+    "Lee",
+    "Windward side",
+    "Lee side",
+    "Leeward side",
+    "Weather side"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bulkhead",
+   "tier": 2
+  },
+  {
+   "answer": "Gangplank",
+   "aliases": [
+    "Gangway",
+    "Gangboard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Poop deck",
+   "tier": 2
+  },
+  {
+   "answer": "Forecastle",
+   "aliases": [
+    "Fo'c'sle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Quarterdeck",
+   "tier": 2
+  },
+  {
+   "answer": "Bowsprit",
+   "tier": 2
+  },
+  {
+   "answer": "Figurehead",
+   "tier": 2
+  },
+  {
+   "answer": "Yardarm",
+   "aliases": [
+    "Yard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mizzen",
+   "aliases": [
+    "Mizzenmast"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Foremast",
+   "aliases": [
+    "Mainmast"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Capstan",
+   "aliases": [
+    "Windlass"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Davit",
+   "tier": 3
+  },
+  {
+   "answer": "Bollard",
+   "tier": 3
+  },
+  {
+   "answer": "Cleat",
+   "tier": 3
+  },
+  {
+   "answer": "Halyard",
+   "aliases": [
+    "Sheet",
+    "Line"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bosun",
+   "aliases": [
+    "Boatswain",
+    "Bos'n",
+    "Boatswain's mate",
+    "Bosun's chair"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coxswain",
+   "aliases": [
+    "Cox"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Skipper",
+   "aliases": [
+    "Captain",
+    "Skip",
+    "Cap'n"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "First mate",
+   "aliases": [
+    "Mate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Deckhand",
+   "aliases": [
+    "Swab",
+    "Swabbie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Landlubber",
+   "tier": 3
+  },
+  {
+   "answer": "Shipshape",
+   "tier": 3
+  },
+  {
+   "answer": "Batten down the hatches",
+   "aliases": [
+    "Batten the hatches",
+    "Batten down"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Splice the mainbrace",
+   "tier": 3
+  },
+  {
+   "answer": "Walk the plank",
+   "tier": 3
+  },
+  {
+   "answer": "Shiver me timbers",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More pirate film than real sailor, but the deep cannot resist."
+    }
+   ]
+  },
+  {
+   "answer": "Davy Jones' locker",
+   "aliases": [
+    "Davy Jones's locker",
+    "Davy Jones"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Scuttle",
+   "aliases": [
+    "Scuttlebutt"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bulwark",
+   "tier": 3
+  },
+  {
+   "answer": "Gunwale",
+   "aliases": [
+    "Gunnel",
+    "Gunwhale"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Transom",
+   "tier": 3
+  },
+  {
+   "answer": "Prow",
+   "tier": 3
+  },
+  {
+   "answer": "Stem",
+   "tier": 3
+  },
+  {
+   "answer": "Beam",
+   "tier": 3
+  },
+  {
+   "answer": "Draught",
+   "aliases": [
+    "Draft"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ballast",
+   "tier": 3
+  },
+  {
+   "answer": "Brig",
+   "tier": 3
+  },
+  {
+   "answer": "Hold",
+   "aliases": [
+    "Cargo hold"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Head",
+   "tier": 3
+  },
+  {
+   "answer": "Plimsoll line",
+   "aliases": [
+    "Load line"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sextant",
+   "tier": 3
+  },
+  {
+   "answer": "Compass",
+   "aliases": [
+    "Binnacle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Log",
+   "aliases": [
+    "Logbook"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ensign",
+   "aliases": [
+    "Jolly Roger",
+    "Red Ensign",
+    "Blue Ensign",
+    "White Ensign"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tack",
+   "tier": 3,
+   "aliases": [
+    "Tacking"
+   ]
+  },
+  {
+   "answer": "Jibe",
+   "tier": 3,
+   "aliases": [
+    "Gybe"
+   ]
+  },
+  {
+   "answer": "Heave to",
+   "tier": 3
+  },
+  {
+   "answer": "Leeway",
+   "tier": 3
+  },
+  {
+   "answer": "Keelhaul",
+   "tier": 3
+  },
+  {
+   "answer": "Bilge rat",
+   "tier": 3
+  },
+  {
+   "answer": "Grog",
+   "tier": 3
+  },
+  {
+   "answer": "Hardtack",
+   "tier": 3
+  },
+  {
+   "answer": "Doldrums",
+   "aliases": [
+    "In the doldrums"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dog watch",
+   "aliases": [
+    "Watch",
+    "First watch",
+    "Middle watch",
+    "Morning watch",
+    "Forenoon watch",
+    "Afternoon watch"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bells",
+   "aliases": [
+    "Eight bells",
+    "Ship's bell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Squall",
+   "tier": 3
+  },
+  {
+   "answer": "Swell",
+   "tier": 3
+  },
+  {
+   "answer": "Wake",
+   "tier": 3
+  },
+  {
+   "answer": "Flotsam",
+   "tier": 3
+  },
+  {
+   "answer": "Jetsam",
+   "tier": 3
+  },
+  {
+   "answer": "Lagan",
+   "tier": 3
+  },
+  {
+   "answer": "Derelict",
+   "tier": 3
+  },
+  {
+   "answer": "Mooring",
+   "aliases": [
+    "Moor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dock",
+   "tier": 3,
+   "aliases": [
+    "Dockside",
+    "Marina"
+   ]
+  },
+  {
+   "answer": "Quay",
+   "tier": 3
+  },
+  {
+   "answer": "Wharf",
+   "tier": 3
+  },
+  {
+   "answer": "Pier",
+   "tier": 3
+  },
+  {
+   "answer": "Jetty",
+   "tier": 3
+  },
+  {
+   "answer": "Hawser",
+   "tier": 3
+  },
+  {
+   "answer": "Painter",
+   "tier": 3
+  },
+  {
+   "answer": "Fender",
+   "tier": 3
+  },
+  {
+   "answer": "Outrigger",
+   "tier": 3
+  },
+  {
+   "answer": "Catamaran",
+   "tier": 3
+  },
+  {
+   "answer": "Trimaran",
+   "tier": 3
+  },
+  {
+   "answer": "Dinghy",
+   "aliases": [
+    "Tender"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lifeboat",
+   "tier": 4
+  },
+  {
+   "answer": "Life raft",
+   "tier": 4
+  },
+  {
+   "answer": "Life jacket",
+   "tier": 4
+  },
+  {
+   "answer": "Bight",
+   "tier": 4
+  },
+  {
+   "answer": "Spar",
+   "tier": 4
+  },
+  {
+   "answer": "Gaff",
+   "tier": 4
+  },
+  {
+   "answer": "Shroud",
+   "aliases": [
+    "Shrouds",
+    "Stay",
+    "Stays"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ratlines",
+   "tier": 4
+  },
+  {
+   "answer": "Belaying pin",
+   "tier": 4
+  },
+  {
+   "answer": "Topgallant",
+   "aliases": [
+    "Royal"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Futtock shrouds",
+   "aliases": [
+    "Futtocks"
+   ],
+   "tier": 6,
+   "lore": "Short iron rods or ropes running from the mast up to the edge of the fighting top. Sailors climbing past them hung almost upside down."
+  },
+  {
+   "answer": "Abeam",
+   "tier": 2
+  },
+  {
+   "answer": "Astern",
+   "tier": 2,
+   "aliases": [
+    "Full astern"
+   ]
+  },
+  {
+   "answer": "Ahead",
+   "tier": 2,
+   "aliases": [
+    "Full ahead",
+    "Full steam ahead"
+   ]
+  },
+  {
+   "answer": "Amidships",
+   "tier": 2,
+   "aliases": [
+    "Midships"
+   ]
+  },
+  {
+   "answer": "Athwartships",
+   "tier": 2
+  },
+  {
+   "answer": "Aboard",
+   "tier": 2,
+   "aliases": [
+    "On board"
+   ]
+  },
+  {
+   "answer": "Ashore",
+   "tier": 2
+  },
+  {
+   "answer": "Aloft",
+   "tier": 2
+  },
+  {
+   "answer": "Alongside",
+   "tier": 2
+  },
+  {
+   "answer": "Adrift",
+   "tier": 2
+  },
+  {
+   "answer": "Aground",
+   "tier": 2,
+   "aliases": [
+    "Run aground"
+   ]
+  },
+  {
+   "answer": "Afloat",
+   "tier": 2
+  },
+  {
+   "answer": "Aweigh",
+   "tier": 2
+  },
+  {
+   "answer": "Becalmed",
+   "tier": 2
+  },
+  {
+   "answer": "Capsize",
+   "tier": 2,
+   "aliases": [
+    "Capsized"
+   ]
+  },
+  {
+   "answer": "Founder",
+   "tier": 2,
+   "aliases": [
+    "Foundered"
+   ]
+  },
+  {
+   "answer": "Scuttled",
+   "tier": 2
+  },
+  {
+   "answer": "Shipwreck",
+   "tier": 2,
+   "aliases": [
+    "Wreck"
+   ]
+  },
+  {
+   "answer": "Sea legs",
+   "tier": 2,
+   "aliases": [
+    "Find your sea legs"
+   ]
+  },
+  {
+   "answer": "Seasick",
+   "tier": 2,
+   "aliases": [
+    "Seasickness"
+   ]
+  },
+  {
+   "answer": "Shore leave",
+   "tier": 2
+  },
+  {
+   "answer": "Bell-bottoms",
+   "tier": 2
+  },
+  {
+   "answer": "Pea coat",
+   "tier": 2
+  },
+  {
+   "answer": "Sou'wester",
+   "tier": 2,
+   "aliases": [
+    "Southwester"
+   ]
+  },
+  {
+   "answer": "Oilskins",
+   "tier": 2
+  },
+  {
+   "answer": "Ditty bag",
+   "tier": 2
+  },
+  {
+   "answer": "Hammock",
+   "tier": 2
+  },
+  {
+   "answer": "Mess",
+   "tier": 2,
+   "aliases": [
+    "Mess deck",
+    "Messmate"
+   ]
+  },
+  {
+   "answer": "Wardroom",
+   "tier": 2
+  },
+  {
+   "answer": "Bridge",
+   "tier": 2
+  },
+  {
+   "answer": "Wheelhouse",
+   "tier": 2
+  },
+  {
+   "answer": "Chart room",
+   "tier": 2
+  },
+  {
+   "answer": "Engine room",
+   "tier": 2
+  },
+  {
+   "answer": "Boiler room",
+   "tier": 2
+  },
+  {
+   "answer": "Orlop",
+   "tier": 2,
+   "aliases": [
+    "Orlop deck"
+   ]
+  },
+  {
+   "answer": "Gun deck",
+   "tier": 2
+  },
+  {
+   "answer": "Lido deck",
+   "tier": 2
+  },
+  {
+   "answer": "Sun deck",
+   "tier": 2
+  },
+  {
+   "answer": "Promenade deck",
+   "tier": 2
+  },
+  {
+   "answer": "Poop",
+   "tier": 2
+  },
+  {
+   "answer": "Fantail",
+   "tier": 2
+  },
+  {
+   "answer": "Taffrail",
+   "tier": 2
+  },
+  {
+   "answer": "Rail",
+   "tier": 2,
+   "aliases": [
+    "Railing"
+   ]
+  },
+  {
+   "answer": "Stanchion",
+   "tier": 2
+  },
+  {
+   "answer": "Scupper",
+   "tier": 2,
+   "aliases": [
+    "Scuppers"
+   ]
+  },
+  {
+   "answer": "Hawsehole",
+   "tier": 2,
+   "aliases": [
+    "Hawsepipe"
+   ]
+  },
+  {
+   "answer": "Chain locker",
+   "tier": 2
+  },
+  {
+   "answer": "Anchor chain",
+   "tier": 2,
+   "aliases": [
+    "Cable"
+   ]
+  },
+  {
+   "answer": "Kedge",
+   "tier": 2,
+   "aliases": [
+    "Kedge anchor"
+   ]
+  },
+  {
+   "answer": "Sea anchor",
+   "tier": 2,
+   "aliases": [
+    "Drogue"
+   ]
+  },
+  {
+   "answer": "Mooring line",
+   "tier": 2,
+   "aliases": [
+    "Mooring lines"
+   ]
+  },
+  {
+   "answer": "Warp",
+   "tier": 2
+  },
+  {
+   "answer": "Bitts",
+   "tier": 2
+  },
+  {
+   "answer": "Fairlead",
+   "tier": 2
+  },
+  {
+   "answer": "Winch",
+   "tier": 2
+  },
+  {
+   "answer": "Block and tackle",
+   "tier": 2,
+   "aliases": [
+    "Block",
+    "Tackle"
+   ]
+  },
+  {
+   "answer": "Sheave",
+   "tier": 2
+  },
+  {
+   "answer": "Shackle",
+   "tier": 2
+  },
+  {
+   "answer": "Thimble",
+   "tier": 2
+  },
+  {
+   "answer": "Grommet",
+   "tier": 2
+  },
+  {
+   "answer": "Marlinspike",
+   "tier": 2
+  },
+  {
+   "answer": "Fid",
+   "tier": 2
+  },
+  {
+   "answer": "Monkey's fist",
+   "tier": 2
+  },
+  {
+   "answer": "Lanyard",
+   "tier": 2
+  },
+  {
+   "answer": "Whipping",
+   "tier": 2
+  },
+  {
+   "answer": "Seizing",
+   "tier": 2
+  },
+  {
+   "answer": "Splice",
+   "tier": 2,
+   "aliases": [
+    "Eye splice"
+   ]
+  },
+  {
+   "answer": "Belay",
+   "tier": 2,
+   "aliases": [
+    "Belay that"
+   ]
+  },
+  {
+   "answer": "Make fast",
+   "tier": 2
+  },
+  {
+   "answer": "Cast off",
+   "tier": 2
+  },
+  {
+   "answer": "Hoist",
+   "tier": 2
+  },
+  {
+   "answer": "Haul",
+   "tier": 2,
+   "aliases": [
+    "Heave",
+    "Heave ho"
+   ]
+  },
+  {
+   "answer": "Two six heave",
+   "tier": 2
+  },
+  {
+   "answer": "Trim",
+   "tier": 2,
+   "aliases": [
+    "Trim the sails"
+   ]
+  },
+  {
+   "answer": "Reef",
+   "tier": 2,
+   "aliases": [
+    "Reefing",
+    "Reef the sails"
+   ]
+  },
+  {
+   "answer": "Furl",
+   "tier": 2,
+   "aliases": [
+    "Furled"
+   ]
+  },
+  {
+   "answer": "Luff",
+   "tier": 2,
+   "aliases": [
+    "Luffing"
+   ]
+  },
+  {
+   "answer": "Leech",
+   "tier": 2
+  },
+  {
+   "answer": "Clew",
+   "tier": 2
+  },
+  {
+   "answer": "Batten",
+   "tier": 2
+  },
+  {
+   "answer": "Boom vang",
+   "tier": 2,
+   "aliases": [
+    "Vang"
+   ]
+  },
+  {
+   "answer": "Kicker",
+   "tier": 2
+  },
+  {
+   "answer": "Traveller",
+   "tier": 2
+  },
+  {
+   "answer": "Outhaul",
+   "tier": 2
+  },
+  {
+   "answer": "Downhaul",
+   "tier": 2
+  },
+  {
+   "answer": "Cunningham",
+   "tier": 2
+  },
+  {
+   "answer": "Topping lift",
+   "tier": 2
+  },
+  {
+   "answer": "Backstay",
+   "tier": 2
+  },
+  {
+   "answer": "Forestay",
+   "tier": 2
+  },
+  {
+   "answer": "Headstay",
+   "tier": 2
+  },
+  {
+   "answer": "Jackstay",
+   "tier": 2
+  },
+  {
+   "answer": "Spreaders",
+   "tier": 2
+  },
+  {
+   "answer": "Crosstrees",
+   "tier": 2
+  },
+  {
+   "answer": "Masthead",
+   "tier": 2
+  },
+  {
+   "answer": "Truck",
+   "tier": 2
+  },
+  {
+   "answer": "Topmast",
+   "tier": 2
+  },
+  {
+   "answer": "Jib boom",
+   "tier": 2
+  },
+  {
+   "answer": "Martingale",
+   "tier": 2,
+   "aliases": [
+    "Dolphin striker"
+   ]
+  },
+  {
+   "answer": "Bobstay",
+   "tier": 2
+  },
+  {
+   "answer": "Gaff rig",
+   "tier": 2,
+   "aliases": [
+    "Gaff-rigged"
+   ]
+  },
+  {
+   "answer": "Square rig",
+   "tier": 2,
+   "aliases": [
+    "Square-rigged"
+   ]
+  },
+  {
+   "answer": "Fore-and-aft rig",
+   "tier": 2
+  },
+  {
+   "answer": "Lateen",
+   "tier": 2,
+   "aliases": [
+    "Lateen sail"
+   ]
+  },
+  {
+   "answer": "Genoa",
+   "tier": 2,
+   "aliases": [
+    "Genny"
+   ]
+  },
+  {
+   "answer": "Staysail",
+   "tier": 2
+  },
+  {
+   "answer": "Topsail",
+   "tier": 2
+  },
+  {
+   "answer": "Foresail",
+   "tier": 2
+  },
+  {
+   "answer": "Mainsheet",
+   "tier": 2
+  },
+  {
+   "answer": "Jibsheet",
+   "tier": 2
+  },
+  {
+   "answer": "Gennaker",
+   "tier": 2
+  },
+  {
+   "answer": "Code zero",
+   "tier": 2
+  },
+  {
+   "answer": "Storm jib",
+   "tier": 2
+  },
+  {
+   "answer": "Trysail",
+   "tier": 2
+  },
+  {
+   "answer": "Studding sail",
+   "tier": 2,
+   "aliases": [
+    "Stunsail"
+   ]
+  },
+  {
+   "answer": "Skysail",
+   "tier": 2,
+   "aliases": [
+    "Moonraker"
+   ]
+  },
+  {
+   "answer": "Close-hauled",
+   "tier": 2
+  },
+  {
+   "answer": "Beam reach",
+   "tier": 2,
+   "aliases": [
+    "Broad reach",
+    "Close reach",
+    "Reach"
+   ]
+  },
+  {
+   "answer": "Running",
+   "tier": 2,
+   "aliases": [
+    "Run",
+    "Downwind"
+   ]
+  },
+  {
+   "answer": "Upwind",
+   "tier": 2,
+   "aliases": [
+    "Beat",
+    "Beating"
+   ]
+  },
+  {
+   "answer": "Point of sail",
+   "tier": 2
+  },
+  {
+   "answer": "In irons",
+   "tier": 2
+  },
+  {
+   "answer": "Bear away",
+   "tier": 2,
+   "aliases": [
+    "Bear off"
+   ]
+  },
+  {
+   "answer": "Head up",
+   "tier": 2
+  },
+  {
+   "answer": "Come about",
+   "tier": 2,
+   "aliases": [
+    "Coming about",
+    "Ready about",
+    "Lee-oh",
+    "Lee ho"
+   ]
+  },
+  {
+   "answer": "Gybe-oh",
+   "tier": 2,
+   "aliases": [
+    "Jibe ho"
+   ]
+  },
+  {
+   "answer": "Heel",
+   "tier": 2,
+   "aliases": [
+    "Heeling"
+   ]
+  },
+  {
+   "answer": "Pitch",
+   "tier": 2,
+   "aliases": [
+    "Pitching"
+   ]
+  },
+  {
+   "answer": "Roll",
+   "tier": 2,
+   "aliases": [
+    "Rolling"
+   ]
+  },
+  {
+   "answer": "Yaw",
+   "tier": 2,
+   "aliases": [
+    "Yawing"
+   ]
+  },
+  {
+   "answer": "Broach",
+   "tier": 2,
+   "aliases": [
+    "Broaching"
+   ]
+  },
+  {
+   "answer": "Pitchpole",
+   "tier": 2
+  },
+  {
+   "answer": "Knockdown",
+   "tier": 2
+  },
+  {
+   "answer": "Weather helm",
+   "tier": 2
+  },
+  {
+   "answer": "Lee helm",
+   "tier": 2
+  },
+  {
+   "answer": "Dead reckoning",
+   "tier": 2
+  },
+  {
+   "answer": "Celestial navigation",
+   "tier": 2
+  },
+  {
+   "answer": "Chart",
+   "tier": 2,
+   "aliases": [
+    "Nautical chart",
+    "Sea chart"
+   ]
+  },
+  {
+   "answer": "Chartplotter",
+   "tier": 2
+  },
+  {
+   "answer": "Sonar",
+   "tier": 2
+  },
+  {
+   "answer": "Echo sounder",
+   "tier": 2,
+   "aliases": [
+    "Depth sounder"
+   ]
+  },
+  {
+   "answer": "Lead line",
+   "tier": 2,
+   "aliases": [
+    "Sounding",
+    "Soundings"
+   ]
+  },
+  {
+   "answer": "Mark twain",
+   "tier": 2
+  },
+  {
+   "answer": "By the mark",
+   "tier": 2
+  },
+  {
+   "answer": "Log line",
+   "tier": 2,
+   "aliases": [
+    "Chip log"
+   ]
+  },
+  {
+   "answer": "Chronometer",
+   "tier": 2
+  },
+  {
+   "answer": "Octant",
+   "tier": 2,
+   "aliases": [
+    "Quadrant",
+    "Astrolabe"
+   ]
+  },
+  {
+   "answer": "Lighthouse",
+   "tier": 2
+  },
+  {
+   "answer": "Lightship",
+   "tier": 2
+  },
+  {
+   "answer": "Buoy",
+   "tier": 2,
+   "aliases": [
+    "Buoys"
+   ]
+  },
+  {
+   "answer": "Channel marker",
+   "tier": 2,
+   "aliases": [
+    "Port marker",
+    "Starboard marker"
+   ]
+  },
+  {
+   "answer": "Cardinal mark",
+   "tier": 2
+  },
+  {
+   "answer": "Beacon",
+   "tier": 2
+  },
+  {
+   "answer": "Sea mark",
+   "tier": 2
+  },
+  {
+   "answer": "Foghorn",
+   "tier": 2
+  },
+  {
+   "answer": "Helmsman",
+   "tier": 2,
+   "aliases": [
+    "Wheelman"
+   ]
+  },
+  {
+   "answer": "Lookout",
+   "tier": 2
+  },
+  {
+   "answer": "Navigator",
+   "tier": 2
+  },
+  {
+   "answer": "Purser",
+   "tier": 2
+  },
+  {
+   "answer": "Quartermaster",
+   "tier": 2
+  },
+  {
+   "answer": "Midshipman",
+   "tier": 2,
+   "aliases": [
+    "Middy"
+   ]
+  },
+  {
+   "answer": "Petty officer",
+   "tier": 2
+  },
+  {
+   "answer": "Able seaman",
+   "tier": 2,
+   "aliases": [
+    "AB",
+    "Able-bodied seaman"
+   ]
+  },
+  {
+   "answer": "Ordinary seaman",
+   "tier": 2
+  },
+  {
+   "answer": "Cabin boy",
+   "tier": 2
+  },
+  {
+   "answer": "Powder monkey",
+   "tier": 2
+  },
+  {
+   "answer": "Ship's cook",
+   "tier": 2,
+   "aliases": [
+    "Cookie"
+   ]
+  },
+  {
+   "answer": "Ship's surgeon",
+   "tier": 2,
+   "aliases": [
+    "Sawbones"
+   ]
+  },
+  {
+   "answer": "Shipwright",
+   "tier": 2
+  },
+  {
+   "answer": "Sailmaker",
+   "tier": 2
+  },
+  {
+   "answer": "Stevedore",
+   "tier": 2,
+   "aliases": [
+    "Docker",
+    "Longshoreman"
+   ]
+  },
+  {
+   "answer": "Harbourmaster",
+   "tier": 2
+  },
+  {
+   "answer": "Pilot",
+   "tier": 2,
+   "aliases": [
+    "Harbour pilot"
+   ]
+  },
+  {
+   "answer": "Tug",
+   "tier": 2,
+   "aliases": [
+    "Tugboat"
+   ]
+  },
+  {
+   "answer": "Lighter",
+   "tier": 2
+  },
+  {
+   "answer": "Barge",
+   "tier": 2
+  },
+  {
+   "answer": "Ferry",
+   "tier": 2
+  },
+  {
+   "answer": "Tender boat",
+   "tier": 2
+  },
+  {
+   "answer": "Launch",
+   "tier": 2
+  },
+  {
+   "answer": "Pinnace",
+   "tier": 2
+  },
+  {
+   "answer": "Cutter",
+   "tier": 2
+  },
+  {
+   "answer": "Sloop",
+   "tier": 2
+  },
+  {
+   "answer": "Ketch",
+   "tier": 2
+  },
+  {
+   "answer": "Yawl",
+   "tier": 2
+  },
+  {
+   "answer": "Schooner",
+   "tier": 2
+  },
+  {
+   "answer": "Brigantine",
+   "tier": 2
+  },
+  {
+   "answer": "Barque",
+   "tier": 2,
+   "aliases": [
+    "Bark"
+   ]
+  },
+  {
+   "answer": "Clipper",
+   "tier": 2
+  },
+  {
+   "answer": "Frigate",
+   "tier": 2
+  },
+  {
+   "answer": "Corvette",
+   "tier": 2
+  },
+  {
+   "answer": "Destroyer",
+   "tier": 2
+  },
+  {
+   "answer": "Galleon",
+   "tier": 2
+  },
+  {
+   "answer": "Man-of-war",
+   "tier": 2,
+   "aliases": [
+    "Man o' war"
+   ]
+  },
+  {
+   "answer": "Ship of the line",
+   "tier": 2
+  },
+  {
+   "answer": "Junk",
+   "tier": 2
+  },
+  {
+   "answer": "Dhow",
+   "tier": 2
+  },
+  {
+   "answer": "Felucca",
+   "tier": 2
+  },
+  {
+   "answer": "Coracle",
+   "tier": 2
+  },
+  {
+   "answer": "Punt",
+   "tier": 2
+  },
+  {
+   "answer": "Skiff",
+   "tier": 2
+  },
+  {
+   "answer": "Rowboat",
+   "tier": 2,
+   "aliases": [
+    "Rowing boat"
+   ]
+  },
+  {
+   "answer": "Oar",
+   "tier": 2,
+   "aliases": [
+    "Oars"
+   ]
+  },
+  {
+   "answer": "Rowlock",
+   "tier": 2,
+   "aliases": [
+    "Oarlock"
+   ]
+  },
+  {
+   "answer": "Sculling",
+   "tier": 2,
+   "aliases": [
+    "Scull"
+   ]
+  },
+  {
+   "answer": "Shanghaied",
+   "tier": 2,
+   "aliases": [
+    "Shanghai"
+   ]
+  },
+  {
+   "answer": "Press gang",
+   "tier": 2,
+   "aliases": [
+    "Pressganged"
+   ]
+  },
+  {
+   "answer": "Mutiny",
+   "tier": 2,
+   "aliases": [
+    "Mutineer"
+   ]
+  },
+  {
+   "answer": "Cat o' nine tails",
+   "tier": 2
+  },
+  {
+   "answer": "Flogging round the fleet",
+   "tier": 2
+  },
+  {
+   "answer": "Marooned",
+   "tier": 2,
+   "aliases": [
+    "Maroon"
+   ]
+  },
+  {
+   "answer": "Castaway",
+   "tier": 2
+  },
+  {
+   "answer": "Yo ho ho",
+   "tier": 2
+  },
+  {
+   "answer": "Me hearties",
+   "tier": 2,
+   "aliases": [
+    "Hearties"
+   ]
+  },
+  {
+   "answer": "Matey",
+   "tier": 2,
+   "aliases": [
+    "Me matey"
+   ]
+  },
+  {
+   "answer": "Scallywag",
+   "tier": 2
+  },
+  {
+   "answer": "Scurvy",
+   "tier": 2,
+   "aliases": [
+    "Scurvy dog",
+    "Scurvy knave"
+   ]
+  },
+  {
+   "answer": "Bilge water",
+   "tier": 2
+  },
+  {
+   "answer": "Swab the deck",
+   "tier": 2,
+   "aliases": [
+    "Swab the decks"
+   ]
+  },
+  {
+   "answer": "Hornpipe",
+   "tier": 2,
+   "aliases": [
+    "Sailor's hornpipe"
+   ]
+  },
+  {
+   "answer": "Sea shanty",
+   "tier": 2,
+   "aliases": [
+    "Shanty",
+    "Shanties"
+   ]
+  },
+  {
+   "answer": "Old salt",
+   "tier": 2,
+   "aliases": [
+    "Salt",
+    "Sea dog"
+   ]
+  },
+  {
+   "answer": "Jack tar",
+   "tier": 2,
+   "aliases": [
+    "Tar"
+   ]
+  },
+  {
+   "answer": "Matelot",
+   "tier": 2
+  },
+  {
+   "answer": "Bluejacket",
+   "tier": 2
+  },
+  {
+   "answer": "Limey",
+   "tier": 2
+  },
+  {
+   "answer": "Three sheets to the wind",
+   "tier": 2,
+   "aliases": [
+    "Three sheets in the wind"
+   ]
+  },
+  {
+   "answer": "Loose cannon",
+   "tier": 2
+  },
+  {
+   "answer": "Show your true colours",
+   "tier": 2,
+   "aliases": [
+    "True colours"
+   ]
+  },
+  {
+   "answer": "Nail your colours to the mast",
+   "tier": 2
+  },
+  {
+   "answer": "Taken aback",
+   "tier": 2
+  },
+  {
+   "answer": "Learn the ropes",
+   "tier": 2,
+   "aliases": [
+    "Know the ropes",
+    "Show the ropes"
+   ]
+  },
+  {
+   "answer": "By and large",
+   "tier": 2
+  },
+  {
+   "answer": "Hand over fist",
+   "tier": 2
+  },
+  {
+   "answer": "Toe the line",
+   "tier": 2
+  },
+  {
+   "answer": "Cut of his jib",
+   "tier": 2,
+   "aliases": [
+    "Cut of your jib"
+   ]
+  },
+  {
+   "answer": "Pipe down",
+   "tier": 2
+  },
+  {
+   "answer": "Piping hot",
+   "tier": 2
+  },
+  {
+   "answer": "Between the devil and the deep blue sea",
+   "tier": 2,
+   "aliases": [
+    "Devil to pay"
+   ]
+  },
+  {
+   "answer": "No room to swing a cat",
+   "tier": 2
+  },
+  {
+   "answer": "Above board",
+   "tier": 2
+  },
+  {
+   "answer": "High and dry",
+   "tier": 2
+  },
+  {
+   "answer": "Chock-a-block",
+   "tier": 2
+  },
+  {
+   "answer": "Bitter end",
+   "tier": 2,
+   "aliases": [
+    "To the bitter end"
+   ]
+  },
+  {
+   "answer": "Copper-bottomed",
+   "tier": 2
+  },
+  {
+   "answer": "Freeze the balls off a brass monkey",
+   "tier": 2,
+   "aliases": [
+    "Brass monkey"
+   ]
+  },
+  {
+   "answer": "Plain sailing",
+   "tier": 2,
+   "aliases": [
+    "Smooth sailing"
+   ]
+  },
+  {
+   "answer": "Run a tight ship",
+   "tier": 2,
+   "aliases": [
+    "Tight ship"
+   ]
+  },
+  {
+   "answer": "Shake a leg",
+   "tier": 2
+  },
+  {
+   "answer": "Sling your hook",
+   "tier": 2
+  },
+  {
+   "answer": "Sails close to the wind",
+   "tier": 2,
+   "aliases": [
+    "Sailing close to the wind"
+   ]
+  },
+  {
+   "answer": "Take the wind out of his sails",
+   "tier": 2
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Ship",
+   "aliases": [
+    "Boat",
+    "Sea",
+    "Ocean",
+    "Sailor",
+    "Pirate",
+    "Navy",
+    "Water"
+   ],
+   "reason": "Which word? The deep wants the sailor's term."
+  }
+ ],
+ "section": "Borrowed words"
+}

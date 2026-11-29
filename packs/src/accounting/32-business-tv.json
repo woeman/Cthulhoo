@@ -1,0 +1,1308 @@
+{
+ "id": "accounting-business-tv",
+ "text": "Name a TV show about business, work or money.",
+ "category": "culture",
+ "flavor": "Boardrooms, pitches and quarterly earnings, broadcast into the drowned living rooms of the deep.",
+ "rules": "Any TV series, drama, comedy or reality show set mainly around a business, an office, a workplace or money.",
+ "answers": [
+  {
+   "answer": "Succession",
+   "tier": 1
+  },
+  {
+   "answer": "The Office",
+   "aliases": [
+    "The Office US",
+    "The Office UK",
+    "The Office Australia"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Shark Tank",
+   "aliases": [
+    "Shark Tank US"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Apprentice",
+   "aliases": [
+    "Celebrity Apprentice",
+    "The Apprentice UK",
+    "The Apprentice Australia"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mad Men",
+   "tier": 1
+  },
+  {
+   "answer": "Billions",
+   "tier": 1
+  },
+  {
+   "answer": "Suits",
+   "tier": 1
+  },
+  {
+   "answer": "Dragons' Den",
+   "tier": 2
+  },
+  {
+   "answer": "Industry",
+   "tier": 2
+  },
+  {
+   "answer": "Silicon Valley",
+   "tier": 2
+  },
+  {
+   "answer": "Severance",
+   "tier": 2
+  },
+  {
+   "answer": "Parks and Recreation",
+   "aliases": [
+    "Parks and Rec"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Superstore",
+   "tier": 2
+  },
+  {
+   "answer": "The IT Crowd",
+   "tier": 2
+  },
+  {
+   "answer": "Better Call Saul",
+   "tier": 2
+  },
+  {
+   "answer": "Breaking Bad",
+   "aliases": [
+    "Breakin Bad"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A family business, of a sort. The deep does not ask about the product."
+    }
+   ]
+  },
+  {
+   "answer": "Ozark",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Money laundering counts as finance. The deep checked."
+    }
+   ]
+  },
+  {
+   "answer": "Mr Selfridge",
+   "tier": 2
+  },
+  {
+   "answer": "Dallas",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Oil, cattle and backstabbing. The deep counts the Ewings as a business show."
+    }
+   ]
+  },
+  {
+   "answer": "Dynasty",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Oil, cattle and backstabbing. The deep counts the Ewings as a business show."
+    }
+   ]
+  },
+  {
+   "answer": "Yellowstone",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A ranch is a business. The deep would not argue with a Dutton."
+    }
+   ]
+  },
+  {
+   "answer": "The Bear",
+   "tier": 2
+  },
+  {
+   "answer": "Ted Lasso",
+   "aliases": [
+    "Lasso"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A football club is a business, and Rebecca owns it. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Utopia",
+   "tier": 2
+  },
+  {
+   "answer": "Frontline",
+   "tier": 2
+  },
+  {
+   "answer": "The Hollowmen",
+   "tier": 2
+  },
+  {
+   "answer": "The Games",
+   "tier": 2
+  },
+  {
+   "answer": "Fisk",
+   "tier": 2
+  },
+  {
+   "answer": "Rake",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A lawyer show, which is a business show if you count the bills. The deep lets it slide."
+    }
+   ]
+  },
+  {
+   "answer": "Underbelly",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Organised crime is a business. The deep dares not refuse."
+    }
+   ]
+  },
+  {
+   "answer": "The Block",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Property is money. The deep has a bidding paddle."
+    }
+   ]
+  },
+  {
+   "answer": "Grand Designs",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Property is money. The deep has a bidding paddle."
+    }
+   ]
+  },
+  {
+   "answer": "Selling Houses Australia",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Property is money. The deep has a bidding paddle."
+    }
+   ]
+  },
+  {
+   "answer": "Location Location Location",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Property is money. The deep has a bidding paddle."
+    }
+   ]
+  },
+  {
+   "answer": "Selling Sunset",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Property is money. The deep has a bidding paddle."
+    }
+   ]
+  },
+  {
+   "answer": "Property Brothers",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Property is money. The deep has a bidding paddle."
+    }
+   ]
+  },
+  {
+   "answer": "Gruen",
+   "aliases": [
+    "Gruen Transfer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kitchen Nightmares",
+   "tier": 2,
+   "aliases": [
+    "Ramsay's Kitchen Nightmares",
+    "Gordon Ramsay's Kitchen Nightmares"
+   ]
+  },
+  {
+   "answer": "Hotel Hell",
+   "tier": 2
+  },
+  {
+   "answer": "Bar Rescue",
+   "tier": 2
+  },
+  {
+   "answer": "The Profit",
+   "tier": 2
+  },
+  {
+   "answer": "Undercover Boss",
+   "tier": 2
+  },
+  {
+   "answer": "Restaurant Impossible",
+   "tier": 2
+  },
+  {
+   "answer": "Mary Queen of Shops",
+   "tier": 2
+  },
+  {
+   "answer": "Who Wants to Be a Millionaire",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A game for money more than about it. The deep plays along."
+    }
+   ]
+  },
+  {
+   "answer": "Millionaire",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A game for money more than about it. The deep plays along."
+    }
+   ]
+  },
+  {
+   "answer": "Deal or No Deal",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A game for money more than about it. The deep plays along."
+    }
+   ]
+  },
+  {
+   "answer": "The Price Is Right",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A game for money more than about it. The deep plays along."
+    }
+   ]
+  },
+  {
+   "answer": "Wheel of Fortune",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A game for money more than about it. The deep plays along."
+    }
+   ]
+  },
+  {
+   "answer": "Family Feud",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A game for money more than about it. The deep plays along."
+    }
+   ]
+  },
+  {
+   "answer": "The Chase",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A game for money more than about it. The deep plays along."
+    }
+   ]
+  },
+  {
+   "answer": "Million Dollar Minute",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A game for money more than about it. The deep plays along."
+    }
+   ]
+  },
+  {
+   "answer": "Million Pound Drop",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A game for money more than about it. The deep plays along."
+    }
+   ]
+  },
+  {
+   "answer": "Sale of the Century",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A game for money more than about it. The deep plays along."
+    }
+   ]
+  },
+  {
+   "answer": "Temptation",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A game for money more than about it. The deep plays along."
+    }
+   ]
+  },
+  {
+   "answer": "The Simpsons",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Homer works at a nuclear plant. The deep counts it, barely."
+    }
+   ]
+  },
+  {
+   "answer": "Bob's Burgers",
+   "tier": 2
+  },
+  {
+   "answer": "Brooklyn Nine-Nine",
+   "aliases": [
+    "B99"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A police workplace comedy. The deep lets the Nine-Nine in."
+    }
+   ]
+  },
+  {
+   "answer": "Scrubs",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A hospital is a workplace. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Grey's Anatomy",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A hospital is a workplace. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "ER",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A hospital is a workplace. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "House",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A hospital is a workplace. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "The Pitt",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A hospital is a workplace. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "30 Rock",
+   "tier": 3
+  },
+  {
+   "answer": "Veep",
+   "tier": 3
+  },
+  {
+   "answer": "The West Wing",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Government is a business of sorts. The deep lets the President pass."
+    }
+   ]
+  },
+  {
+   "answer": "Arrested Development",
+   "tier": 3
+  },
+  {
+   "answer": "Schitt's Creek",
+   "aliases": [
+    "Shitt's Creek"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kim's Convenience",
+   "tier": 3
+  },
+  {
+   "answer": "Corner Gas",
+   "tier": 3
+  },
+  {
+   "answer": "Cheers",
+   "tier": 3
+  },
+  {
+   "answer": "Taxi",
+   "tier": 3
+  },
+  {
+   "answer": "Fawlty Towers",
+   "tier": 3
+  },
+  {
+   "answer": "Only Fools and Horses",
+   "aliases": [
+    "Del Boy",
+    "Only Fools"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Are You Being Served",
+   "tier": 3
+  },
+  {
+   "answer": "Open All Hours",
+   "tier": 3
+  },
+  {
+   "answer": "Black Books",
+   "tier": 3
+  },
+  {
+   "answer": "Dinnerladies",
+   "tier": 3
+  },
+  {
+   "answer": "Absolutely Fabulous",
+   "aliases": [
+    "Ab Fab"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Drop the Dead Donkey",
+   "tier": 3
+  },
+  {
+   "answer": "W1A",
+   "aliases": [
+    "Twenty Twelve"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Thick of It",
+   "tier": 3
+  },
+  {
+   "answer": "Yes Minister",
+   "aliases": [
+    "Yes, Prime Minister"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dilbert",
+   "tier": 3
+  },
+  {
+   "answer": "WKRP in Cincinnati",
+   "aliases": [
+    "WKRP"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Newsradio",
+   "tier": 3
+  },
+  {
+   "answer": "Two Broke Girls",
+   "tier": 3
+  },
+  {
+   "answer": "Halt and Catch Fire",
+   "tier": 3
+  },
+  {
+   "answer": "Mythic Quest",
+   "tier": 3
+  },
+  {
+   "answer": "Abbott Elementary",
+   "aliases": [
+    "Abbott"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A school is a workplace. The deep enrols it."
+    }
+   ]
+  },
+  {
+   "answer": "The Morning Show",
+   "tier": 3
+  },
+  {
+   "answer": "Mrs America",
+   "tier": 3
+  },
+  {
+   "answer": "Bad Sisters",
+   "tier": 3
+  },
+  {
+   "answer": "Dragons' Den Australia",
+   "aliases": [
+    "Shark Tank Australia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Dropout",
+   "aliases": [
+    "WeCrashed",
+    "Super Pumped",
+    "Inventing Anna",
+    "The Crowded Room"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Narcos",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A business show about the worst business. The deep accepts it quietly."
+    }
+   ]
+  },
+  {
+   "answer": "The Sopranos",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Waste management. Strictly legitimate. The deep would not suggest otherwise."
+    }
+   ]
+  },
+  {
+   "answer": "Boardwalk Empire",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A crime family is a firm. The deep tips its flat cap."
+    }
+   ]
+  },
+  {
+   "answer": "Peaky Blinders",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A crime family is a firm. The deep tips its flat cap."
+    }
+   ]
+  },
+  {
+   "answer": "Corporate",
+   "aliases": [
+    "Loot",
+    "Dead to Me"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Workin' Moms",
+   "tier": 3
+  },
+  {
+   "answer": "Car SOS",
+   "tier": 3
+  },
+  {
+   "answer": "Wheeler Dealers",
+   "tier": 3
+  },
+  {
+   "answer": "Pawn Stars",
+   "tier": 3
+  },
+  {
+   "answer": "Storage Wars",
+   "tier": 3
+  },
+  {
+   "answer": "American Pickers",
+   "tier": 3
+  },
+  {
+   "answer": "Bargain Hunt",
+   "tier": 3
+  },
+  {
+   "answer": "Antiques Roadshow",
+   "tier": 3
+  },
+  {
+   "answer": "Flog It",
+   "tier": 3
+  },
+  {
+   "answer": "Cash in the Attic",
+   "tier": 3
+  },
+  {
+   "answer": "Million Dollar Listing",
+   "tier": 3
+  },
+  {
+   "answer": "Mad Money",
+   "tier": 3
+  },
+  {
+   "answer": "The Money Programme",
+   "tier": 3
+  },
+  {
+   "answer": "Inside Business",
+   "tier": 3,
+   "aliases": [
+    "Business Sunday",
+    "Lateline Business"
+   ]
+  },
+  {
+   "answer": "The Hour",
+   "tier": 3
+  },
+  {
+   "answer": "Lou Grant",
+   "tier": 3
+  },
+  {
+   "answer": "Murphy Brown",
+   "tier": 3
+  },
+  {
+   "answer": "Designing Women",
+   "tier": 3
+  },
+  {
+   "answer": "Ugly Betty",
+   "tier": 3
+  },
+  {
+   "answer": "Lipstick Jungle",
+   "tier": 3
+  },
+  {
+   "answer": "Pan Am",
+   "tier": 3
+  },
+  {
+   "answer": "The Playboy Club",
+   "tier": 3
+  },
+  {
+   "answer": "Mr Robot",
+   "tier": 3
+  },
+  {
+   "answer": "Devs",
+   "tier": 3
+  },
+  {
+   "answer": "StartUp",
+   "tier": 3
+  },
+  {
+   "answer": "Betas",
+   "tier": 3
+  },
+  {
+   "answer": "Billion Dollar Buyer",
+   "tier": 3
+  },
+  {
+   "answer": "Secret Millionaire",
+   "tier": 3
+  },
+  {
+   "answer": "The Millionaire Matchmaker",
+   "tier": 3
+  },
+  {
+   "answer": "Executive Stress",
+   "tier": 3
+  },
+  {
+   "answer": "The Brittas Empire",
+   "tier": 3
+  },
+  {
+   "answer": "The Rag Trade",
+   "tier": 3
+  },
+  {
+   "answer": "Trevor's World of Sport",
+   "tier": 3
+  },
+  {
+   "answer": "Howards' Way",
+   "tier": 6,
+   "lore": "A BBC Sunday-night drama (1985 to 1990) of boatyards, fashion houses and boardroom feuds on the River Hamble, often called the soap of the Thatcher years."
+  },
+  {
+   "answer": "Workaholics",
+   "tier": 4
+  },
+  {
+   "answer": "Party Down",
+   "tier": 4
+  },
+  {
+   "answer": "Peep Show",
+   "tier": 4
+  },
+  {
+   "answer": "Extras",
+   "tier": 4
+  },
+  {
+   "answer": "The Larry Sanders Show",
+   "tier": 4
+  },
+  {
+   "answer": "Episodes",
+   "tier": 4
+  },
+  {
+   "answer": "Entourage",
+   "tier": 4
+  },
+  {
+   "answer": "Ballers",
+   "tier": 4
+  },
+  {
+   "answer": "House of Lies",
+   "tier": 4
+  },
+  {
+   "answer": "Dopesick",
+   "tier": 4
+  },
+  {
+   "answer": "The Playlist",
+   "tier": 4
+  },
+  {
+   "answer": "Dirty Money",
+   "tier": 4
+  },
+  {
+   "answer": "American Greed",
+   "tier": 4
+  },
+  {
+   "answer": "The Hotel Inspector",
+   "tier": 4
+  },
+  {
+   "answer": "Million Dollar Listing LA",
+   "tier": 4
+  },
+  {
+   "answer": "Flip or Flop",
+   "tier": 4
+  },
+  {
+   "answer": "Fixer Upper",
+   "tier": 4
+  },
+  {
+   "answer": "Below Deck",
+   "tier": 4
+  },
+  {
+   "answer": "Deadliest Catch",
+   "tier": 4
+  },
+  {
+   "answer": "Ice Road Truckers",
+   "tier": 4
+  },
+  {
+   "answer": "Gold Rush",
+   "tier": 4
+  },
+  {
+   "answer": "Outback Truckers",
+   "tier": 4
+  },
+  {
+   "answer": "Outback Opal Hunters",
+   "tier": 4
+  },
+  {
+   "answer": "Aussie Gold Hunters",
+   "tier": 4
+  },
+  {
+   "answer": "Border Security",
+   "tier": 4
+  },
+  {
+   "answer": "Airport",
+   "tier": 4
+  },
+  {
+   "answer": "Airline",
+   "tier": 4
+  },
+  {
+   "answer": "The Good Wife",
+   "tier": 4
+  },
+  {
+   "answer": "The Good Fight",
+   "tier": 4
+  },
+  {
+   "answer": "Boston Legal",
+   "tier": 4
+  },
+  {
+   "answer": "Ally McBeal",
+   "tier": 4
+  },
+  {
+   "answer": "LA Law",
+   "tier": 4
+  },
+  {
+   "answer": "Damages",
+   "tier": 4
+  },
+  {
+   "answer": "Janet King",
+   "tier": 4
+  },
+  {
+   "answer": "Crownies",
+   "tier": 4
+  },
+  {
+   "answer": "All Saints",
+   "tier": 4
+  },
+  {
+   "answer": "Kath & Kim",
+   "tier": 4
+  },
+  {
+   "answer": "Housos",
+   "tier": 4
+  },
+  {
+   "answer": "Upper Middle Bogan",
+   "tier": 4
+  },
+  {
+   "answer": "Colin from Accounts",
+   "tier": 4
+  },
+  {
+   "answer": "The Newsreader",
+   "tier": 4
+  },
+  {
+   "answer": "Fat Tony & Co",
+   "tier": 4
+  },
+  {
+   "answer": "Diary of an Uber Driver",
+   "tier": 4
+  },
+  {
+   "answer": "Aunty Donna's Coffee Café",
+   "tier": 4,
+   "aliases": [
+    "Coffee Cafe"
+   ]
+  },
+  {
+   "answer": "Trailer Park Boys",
+   "tier": 4
+  },
+  {
+   "answer": "Die Höhle der Löwen",
+   "tier": 4
+  },
+  {
+   "answer": "Tigers of Money",
+   "tier": 4
+  },
+  {
+   "answer": "Golden Balls",
+   "tier": 4
+  },
+  {
+   "answer": "Cash Cab",
+   "tier": 4
+  },
+  {
+   "answer": "Rich House, Poor House",
+   "tier": 4
+  },
+  {
+   "answer": "Back to the Floor",
+   "tier": 4
+  },
+  {
+   "answer": "The Checkout",
+   "tier": 4
+  },
+  {
+   "answer": "Money Talks",
+   "tier": 4
+  },
+  {
+   "answer": "Squawk Box",
+   "tier": 4
+  },
+  {
+   "answer": "Fast Money",
+   "tier": 4
+  },
+  {
+   "answer": "Shark Tank India",
+   "tier": 4
+  },
+  {
+   "answer": "Young Apprentice",
+   "tier": 4
+  },
+  {
+   "answer": "Junior Apprentice",
+   "tier": 4
+  },
+  {
+   "answer": "The Apprentice: You're Fired",
+   "tier": 4,
+   "aliases": [
+    "You're Fired"
+   ]
+  },
+  {
+   "answer": "The Paradise",
+   "tier": 4
+  },
+  {
+   "answer": "Upstairs Downstairs",
+   "tier": 4
+  },
+  {
+   "answer": "Downton Abbey",
+   "tier": 4
+  },
+  {
+   "answer": "The Gilded Age",
+   "tier": 4
+  },
+  {
+   "answer": "Falcon Crest",
+   "tier": 4
+  },
+  {
+   "answer": "Knots Landing",
+   "tier": 4
+  },
+  {
+   "answer": "Empire",
+   "tier": 4
+  },
+  {
+   "answer": "Power",
+   "tier": 4
+  },
+  {
+   "answer": "Weeds",
+   "tier": 4
+  },
+  {
+   "answer": "The Wire",
+   "tier": 4
+  },
+  {
+   "answer": "Gomorrah",
+   "tier": 4
+  },
+  {
+   "answer": "McMafia",
+   "tier": 4
+  },
+  {
+   "answer": "Top Boy",
+   "tier": 4
+  },
+  {
+   "answer": "Snowfall",
+   "tier": 4
+  },
+  {
+   "answer": "Griselda",
+   "tier": 4
+  },
+  {
+   "answer": "Money Heist",
+   "tier": 4,
+   "aliases": [
+    "La Casa de Papel"
+   ]
+  },
+  {
+   "answer": "Hustle",
+   "tier": 4
+  },
+  {
+   "answer": "Leverage",
+   "tier": 4
+  },
+  {
+   "answer": "White Collar",
+   "tier": 4
+  },
+  {
+   "answer": "Suits LA",
+   "tier": 4
+  },
+  {
+   "answer": "Pearson",
+   "tier": 4
+  },
+  {
+   "answer": "Franklin & Bash",
+   "tier": 4
+  },
+  {
+   "answer": "Kitchen Confidential",
+   "tier": 4
+  },
+  {
+   "answer": "Archer",
+   "tier": 4
+  },
+  {
+   "answer": "Detroiters",
+   "tier": 4
+  },
+  {
+   "answer": "The Repair Shop",
+   "tier": 4
+  },
+  {
+   "answer": "Dickinson's Real Deal",
+   "tier": 4
+  },
+  {
+   "answer": "Hardcore Pawn",
+   "tier": 4
+  },
+  {
+   "answer": "Storage Hunters",
+   "tier": 4
+  },
+  {
+   "answer": "Auction Hunters",
+   "tier": 4
+  },
+  {
+   "answer": "Barter Kings",
+   "tier": 4
+  },
+  {
+   "answer": "American Restoration",
+   "tier": 4
+  },
+  {
+   "answer": "Counting Cars",
+   "tier": 4
+  },
+  {
+   "answer": "Fast N' Loud",
+   "tier": 4
+  },
+  {
+   "answer": "West Coast Customs",
+   "tier": 4
+  },
+  {
+   "answer": "American Chopper",
+   "tier": 4,
+   "aliases": [
+    "Orange County Choppers"
+   ]
+  },
+  {
+   "answer": "Duck Dynasty",
+   "tier": 4
+  },
+  {
+   "answer": "Cake Boss",
+   "tier": 4
+  },
+  {
+   "answer": "Ace of Cakes",
+   "tier": 4
+  },
+  {
+   "answer": "DC Cupcakes",
+   "tier": 4
+  },
+  {
+   "answer": "Say Yes to the Dress",
+   "tier": 4
+  },
+  {
+   "answer": "Ink Master",
+   "tier": 4
+  },
+  {
+   "answer": "Project Runway",
+   "tier": 4
+  },
+  {
+   "answer": "The Hills",
+   "tier": 4
+  },
+  {
+   "answer": "Emily in Paris",
+   "tier": 4
+  },
+  {
+   "answer": "Younger",
+   "tier": 4
+  },
+  {
+   "answer": "The Bold Type",
+   "tier": 4
+  },
+  {
+   "answer": "Girlboss",
+   "tier": 4
+  },
+  {
+   "answer": "Halston",
+   "tier": 4
+  },
+  {
+   "answer": "The Newsroom",
+   "tier": 4
+  },
+  {
+   "answer": "Sports Night",
+   "tier": 4
+  },
+  {
+   "answer": "Studio 60 on the Sunset Strip",
+   "tier": 4,
+   "aliases": [
+    "Studio 60"
+   ]
+  },
+  {
+   "answer": "The Mary Tyler Moore Show",
+   "tier": 4,
+   "aliases": [
+    "Mary Tyler Moore"
+   ]
+  },
+  {
+   "answer": "Frasier",
+   "tier": 4
+  },
+  {
+   "answer": "Just Shoot Me",
+   "tier": 4
+  },
+  {
+   "answer": "Spin City",
+   "tier": 4
+  },
+  {
+   "answer": "Cybill",
+   "tier": 4
+  }
+ ],
+ "traps": [
+  {
+   "answer": "TV",
+   "aliases": [
+    "TV show",
+    "Show",
+    "Series",
+    "Sitcom",
+    "Reality TV",
+    "Reality show",
+    "Netflix",
+    "Stan",
+    "Binge",
+    "Docuseries"
+   ],
+   "reason": "Which show? The deep wants a title."
+  }
+ ],
+ "section": "The profession"
+}

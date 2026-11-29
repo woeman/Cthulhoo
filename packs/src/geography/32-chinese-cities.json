@@ -1,0 +1,611 @@
+{
+ "id": "geography-chinese-cities",
+ "text": "Name a city in China.",
+ "category": "geography",
+ "flavor": "Megacities glowing along the great rivers. The deep counts their lights from below.",
+ "rules": "Any city in mainland China, Hong Kong or Macau, by its current or older English name.",
+ "answers": [
+  {
+   "answer": "Beijing",
+   "aliases": [
+    "Peking",
+    "Peiking"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Shanghai",
+   "tier": 1
+  },
+  {
+   "answer": "Hong Kong",
+   "aliases": [
+    "HK"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Shenzhen",
+   "tier": 2
+  },
+  {
+   "answer": "Guangzhou",
+   "aliases": [
+    "Canton"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wuhan",
+   "tier": 2
+  },
+  {
+   "answer": "Chengdu",
+   "tier": 2
+  },
+  {
+   "answer": "Xi'an",
+   "aliases": [
+    "Sian"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Macau",
+   "aliases": [
+    "Macao"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chongqing",
+   "aliases": [
+    "Chungking"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tianjin",
+   "aliases": [
+    "Tientsin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nanjing",
+   "aliases": [
+    "Nanking"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hangzhou",
+   "tier": 2
+  },
+  {
+   "answer": "Suzhou",
+   "tier": 3
+  },
+  {
+   "answer": "Harbin",
+   "tier": 3
+  },
+  {
+   "answer": "Qingdao",
+   "aliases": [
+    "Tsingtao"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dalian",
+   "tier": 3
+  },
+  {
+   "answer": "Xiamen",
+   "aliases": [
+    "Amoy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kunming",
+   "tier": 3
+  },
+  {
+   "answer": "Guilin",
+   "tier": 3
+  },
+  {
+   "answer": "Lhasa",
+   "tier": 3
+  },
+  {
+   "answer": "Shenyang",
+   "aliases": [
+    "Mukden"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Changsha",
+   "tier": 3
+  },
+  {
+   "answer": "Zhengzhou",
+   "tier": 3
+  },
+  {
+   "answer": "Jinan",
+   "tier": 3
+  },
+  {
+   "answer": "Ningbo",
+   "tier": 3
+  },
+  {
+   "answer": "Fuzhou",
+   "tier": 3
+  },
+  {
+   "answer": "Hefei",
+   "tier": 3
+  },
+  {
+   "answer": "Nanning",
+   "tier": 3
+  },
+  {
+   "answer": "Urumqi",
+   "tier": 3
+  },
+  {
+   "answer": "Kashgar",
+   "aliases": [
+    "Kashi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dunhuang",
+   "tier": 3
+  },
+  {
+   "answer": "Luoyang",
+   "tier": 3
+  },
+  {
+   "answer": "Kaifeng",
+   "tier": 3
+  },
+  {
+   "answer": "Datong",
+   "tier": 3
+  },
+  {
+   "answer": "Pingyao",
+   "tier": 3
+  },
+  {
+   "answer": "Lijiang",
+   "tier": 3
+  },
+  {
+   "answer": "Dali",
+   "tier": 3
+  },
+  {
+   "answer": "Yangshuo",
+   "tier": 3
+  },
+  {
+   "answer": "Zhuhai",
+   "tier": 3
+  },
+  {
+   "answer": "Dongguan",
+   "tier": 3
+  },
+  {
+   "answer": "Foshan",
+   "tier": 3
+  },
+  {
+   "answer": "Sanya",
+   "tier": 3
+  },
+  {
+   "answer": "Haikou",
+   "tier": 3
+  },
+  {
+   "answer": "Shantou",
+   "aliases": [
+    "Swatow"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Qufu",
+   "tier": 3
+  },
+  {
+   "answer": "Changchun",
+   "tier": 3
+  },
+  {
+   "answer": "Taiyuan",
+   "tier": 3
+  },
+  {
+   "answer": "Shijiazhuang",
+   "tier": 3
+  },
+  {
+   "answer": "Lanzhou",
+   "tier": 3
+  },
+  {
+   "answer": "Xining",
+   "tier": 3
+  },
+  {
+   "answer": "Yinchuan",
+   "tier": 3
+  },
+  {
+   "answer": "Hohhot",
+   "tier": 3
+  },
+  {
+   "answer": "Guiyang",
+   "tier": 3
+  },
+  {
+   "answer": "Nanchang",
+   "tier": 3
+  },
+  {
+   "answer": "Wuxi",
+   "tier": 3
+  },
+  {
+   "answer": "Yangzhou",
+   "tier": 3
+  },
+  {
+   "answer": "Shaoxing",
+   "tier": 3
+  },
+  {
+   "answer": "Wenzhou",
+   "tier": 3
+  },
+  {
+   "answer": "Yiwu",
+   "tier": 3
+  },
+  {
+   "answer": "Zhangjiajie",
+   "tier": 3
+  },
+  {
+   "answer": "Chengde",
+   "tier": 3
+  },
+  {
+   "answer": "Baotou",
+   "tier": 3
+  },
+  {
+   "answer": "Tangshan",
+   "tier": 3
+  },
+  {
+   "answer": "Yichang",
+   "tier": 3
+  },
+  {
+   "answer": "Jingdezhen",
+   "tier": 3
+  },
+  {
+   "answer": "Anshan",
+   "tier": 4
+  },
+  {
+   "answer": "Fushun",
+   "tier": 4
+  },
+  {
+   "answer": "Jilin",
+   "tier": 4
+  },
+  {
+   "answer": "Daqing",
+   "tier": 4
+  },
+  {
+   "answer": "Qiqihar",
+   "tier": 4
+  },
+  {
+   "answer": "Mudanjiang",
+   "tier": 4
+  },
+  {
+   "answer": "Jiamusi",
+   "tier": 4
+  },
+  {
+   "answer": "Baoding",
+   "tier": 4
+  },
+  {
+   "answer": "Handan",
+   "tier": 4
+  },
+  {
+   "answer": "Zibo",
+   "tier": 4
+  },
+  {
+   "answer": "Yantai",
+   "tier": 4
+  },
+  {
+   "answer": "Weihai",
+   "tier": 4
+  },
+  {
+   "answer": "Linyi",
+   "tier": 4
+  },
+  {
+   "answer": "Weifang",
+   "tier": 4
+  },
+  {
+   "answer": "Xuzhou",
+   "tier": 4
+  },
+  {
+   "answer": "Lianyungang",
+   "tier": 4
+  },
+  {
+   "answer": "Nantong",
+   "tier": 4
+  },
+  {
+   "answer": "Changzhou",
+   "tier": 4
+  },
+  {
+   "answer": "Zhenjiang",
+   "tier": 4
+  },
+  {
+   "answer": "Huzhou",
+   "tier": 4
+  },
+  {
+   "answer": "Jiaxing",
+   "tier": 4
+  },
+  {
+   "answer": "Jinhua",
+   "tier": 4
+  },
+  {
+   "answer": "Quanzhou",
+   "tier": 4
+  },
+  {
+   "answer": "Zhangzhou",
+   "tier": 4
+  },
+  {
+   "answer": "Putian",
+   "tier": 4
+  },
+  {
+   "answer": "Ganzhou",
+   "tier": 4
+  },
+  {
+   "answer": "Jiujiang",
+   "tier": 4
+  },
+  {
+   "answer": "Wuhu",
+   "tier": 4
+  },
+  {
+   "answer": "Anqing",
+   "tier": 4
+  },
+  {
+   "answer": "Huangshan",
+   "tier": 4
+  },
+  {
+   "answer": "Xiangyang",
+   "tier": 4
+  },
+  {
+   "answer": "Jingzhou",
+   "tier": 4
+  },
+  {
+   "answer": "Yueyang",
+   "tier": 4
+  },
+  {
+   "answer": "Hengyang",
+   "tier": 4
+  },
+  {
+   "answer": "Zhuzhou",
+   "tier": 4
+  },
+  {
+   "answer": "Xiangtan",
+   "tier": 4
+  },
+  {
+   "answer": "Shaoshan",
+   "tier": 4
+  },
+  {
+   "answer": "Zhanjiang",
+   "tier": 4
+  },
+  {
+   "answer": "Huizhou",
+   "tier": 4
+  },
+  {
+   "answer": "Jiangmen",
+   "tier": 4
+  },
+  {
+   "answer": "Zhongshan",
+   "tier": 4
+  },
+  {
+   "answer": "Liuzhou",
+   "tier": 4
+  },
+  {
+   "answer": "Beihai",
+   "tier": 4
+  },
+  {
+   "answer": "Zunyi",
+   "tier": 4
+  },
+  {
+   "answer": "Panzhihua",
+   "tier": 4
+  },
+  {
+   "answer": "Mianyang",
+   "tier": 4
+  },
+  {
+   "answer": "Leshan",
+   "tier": 4
+  },
+  {
+   "answer": "Emeishan",
+   "tier": 4
+  },
+  {
+   "answer": "Zigong",
+   "tier": 4
+  },
+  {
+   "answer": "Yibin",
+   "tier": 4
+  },
+  {
+   "answer": "Luzhou",
+   "tier": 4
+  },
+  {
+   "answer": "Nanchong",
+   "tier": 4
+  },
+  {
+   "answer": "Xianyang",
+   "tier": 4
+  },
+  {
+   "answer": "Baoji",
+   "tier": 4
+  },
+  {
+   "answer": "Yan'an",
+   "tier": 4
+  },
+  {
+   "answer": "Tianshui",
+   "tier": 4
+  },
+  {
+   "answer": "Jiayuguan",
+   "tier": 4
+  },
+  {
+   "answer": "Golmud",
+   "tier": 4
+  },
+  {
+   "answer": "Karamay",
+   "tier": 4
+  },
+  {
+   "answer": "Turpan",
+   "tier": 4
+  },
+  {
+   "answer": "Hotan",
+   "tier": 4
+  },
+  {
+   "answer": "Shigatse",
+   "tier": 4
+  },
+  {
+   "answer": "Kaili",
+   "tier": 4
+  },
+  {
+   "answer": "Yuxi",
+   "tier": 4
+  },
+  {
+   "answer": "Jinghong",
+   "tier": 4
+  },
+  {
+   "answer": "Kangbashi",
+   "aliases": [
+    "Ordos Kangbashi"
+   ],
+   "tier": 6,
+   "lore": "A gleaming new district of Ordos built for a million people in the 2000s. For years it stood almost empty, the most famous of China's ghost cities."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "China",
+   "aliases": [
+    "Tibet",
+    "Xinjiang",
+    "Guangdong",
+    "Sichuan",
+    "Yunnan",
+    "Inner Mongolia",
+    "Manchuria",
+    "Yangtze",
+    "Great Wall"
+   ],
+   "reason": "A province, region or landmark, not a city."
+  },
+  {
+   "answer": "Taipei",
+   "aliases": [
+    "Tokyo",
+    "Seoul",
+    "Singapore",
+    "Ulaanbaatar",
+    "Pyongyang",
+    "Hanoi"
+   ],
+   "reason": "A great city, but not in China."
+  }
+ ],
+ "section": "World"
+}

@@ -1,0 +1,579 @@
+{
+ "id": "languages-nato-alphabet",
+ "text": "Name a code word from the NATO phonetic alphabet.",
+ "category": "language",
+ "flavor": "Spelled out over a crackling radio, letter by letter, by someone very far away. Or very far down.",
+ "rules": "Any code word of the NATO spelling alphabet, Alfa to Zulu. Words from the wartime alphabet it replaced count too.",
+ "answers": [
+  {
+   "answer": "Alfa",
+   "aliases": [
+    "Alpha"
+   ],
+   "tier": 1,
+   "lore": "Spelled with an F so that speakers of other languages don't say 'alpa'."
+  },
+  {
+   "answer": "Bravo",
+   "tier": 1
+  },
+  {
+   "answer": "Charlie",
+   "aliases": [
+    "Charley",
+    "Charly",
+    "Checkpoint Charlie",
+    "Charlie Company"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Delta",
+   "aliases": [
+    "Delta Force"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Echo",
+   "aliases": [
+    "Eko"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Foxtrot",
+   "tier": 1
+  },
+  {
+   "answer": "Tango",
+   "tier": 1
+  },
+  {
+   "answer": "Zulu",
+   "aliases": [
+    "Zooloo",
+    "Zulu time"
+   ],
+   "tier": 1,
+   "lore": "Also the military name for Greenwich time, since the time zones are lettered and Z is zero."
+  },
+  {
+   "answer": "Golf",
+   "tier": 2
+  },
+  {
+   "answer": "Hotel",
+   "tier": 2
+  },
+  {
+   "answer": "India",
+   "tier": 2
+  },
+  {
+   "answer": "Juliett",
+   "aliases": [
+    "Juliet",
+    "Juliette"
+   ],
+   "tier": 2,
+   "lore": "Spelled with two Ts so that French speakers don't treat the last T as silent."
+  },
+  {
+   "answer": "Kilo",
+   "aliases": [
+    "Keelo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lima",
+   "aliases": [
+    "Leema"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mike",
+   "aliases": [
+    "Mic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oscar",
+   "tier": 2
+  },
+  {
+   "answer": "Papa",
+   "aliases": [
+    "Poppa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Romeo",
+   "tier": 2
+  },
+  {
+   "answer": "Sierra",
+   "aliases": [
+    "Ciera",
+    "Cierra"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Victor",
+   "tier": 2
+  },
+  {
+   "answer": "Whiskey",
+   "aliases": [
+    "Whisky"
+   ],
+   "tier": 2,
+   "lore": "NATO spells it with an E. The Scots would not."
+  },
+  {
+   "answer": "X-ray",
+   "aliases": [
+    "Exray"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yankee",
+   "aliases": [
+    "Yanky",
+    "Yank"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "November",
+   "aliases": [
+    "Novemba"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Quebec",
+   "aliases": [
+    "Kebec",
+    "Kebeck",
+    "Kwebec",
+    "Kaybeck"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Uniform",
+   "tier": 3
+  },
+  {
+   "answer": "Roger",
+   "tier": 4,
+   "lore": "The R of the old Able Baker alphabet, which is why radio operators still say it for 'received'."
+  },
+  {
+   "answer": "Able",
+   "aliases": [
+    "Able Company"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Baker",
+   "aliases": [
+    "Baker Company"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Easy",
+   "aliases": [
+    "Easy Company"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dog",
+   "aliases": [
+    "Dog Company"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fox",
+   "aliases": [
+    "Fox Company"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "George",
+   "tier": 5
+  },
+  {
+   "answer": "How",
+   "tier": 5
+  },
+  {
+   "answer": "Item",
+   "tier": 5
+  },
+  {
+   "answer": "Jig",
+   "tier": 5
+  },
+  {
+   "answer": "King",
+   "tier": 5
+  },
+  {
+   "answer": "Love",
+   "tier": 5
+  },
+  {
+   "answer": "Nan",
+   "tier": 5
+  },
+  {
+   "answer": "Peter",
+   "tier": 5
+  },
+  {
+   "answer": "Queen",
+   "tier": 5
+  },
+  {
+   "answer": "Sugar",
+   "tier": 5
+  },
+  {
+   "answer": "Uncle",
+   "tier": 5
+  },
+  {
+   "answer": "William",
+   "tier": 5
+  },
+  {
+   "answer": "Zebra",
+   "tier": 5
+  },
+  {
+   "answer": "Affirm",
+   "tier": 5
+  },
+  {
+   "answer": "Johnny",
+   "aliases": [
+    "Johnnie"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nab",
+   "tier": 5
+  },
+  {
+   "answer": "Prep",
+   "tier": 5
+  },
+  {
+   "answer": "Interrogatory",
+   "tier": 5
+  },
+  {
+   "answer": "Negat",
+   "tier": 5
+  },
+  {
+   "answer": "Option",
+   "tier": 5
+  },
+  {
+   "answer": "Apple",
+   "aliases": [
+    "Apples"
+   ],
+   "tier": 5,
+   "lore": "A for Apple was the RAF's A in 1942 and 1943. One of the Dambusters' Lancasters was A-Apple."
+  },
+  {
+   "answer": "Ace",
+   "tier": 5,
+   "lore": "The A of the RAF's own alphabet, spoken from 1924 until 1942."
+  },
+  {
+   "answer": "Beer",
+   "tier": 5,
+   "lore": "B for Beer in the RAF's alphabet, until the Allies agreed on Baker in 1943."
+  },
+  {
+   "answer": "Don",
+   "tier": 5
+  },
+  {
+   "answer": "Edward",
+   "tier": 5
+  },
+  {
+   "answer": "Freddie",
+   "aliases": [
+    "Freddy"
+   ],
+   "tier": 5,
+   "lore": "F for Freddie was the Wellington bomber that starred in the 1941 film Target for Tonight."
+  },
+  {
+   "answer": "Harry",
+   "tier": 5
+  },
+  {
+   "answer": "Ink",
+   "aliases": [
+    "In"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jug",
+   "tier": 5
+  },
+  {
+   "answer": "London",
+   "tier": 5
+  },
+  {
+   "answer": "Monkey",
+   "tier": 5
+  },
+  {
+   "answer": "Mother",
+   "tier": 5,
+   "lore": "M for Mother in the RAF's alphabet of 1942. The Dambusters lost M-Mother over the Möhne dam."
+  },
+  {
+   "answer": "Nuts",
+   "tier": 5
+  },
+  {
+   "answer": "Orange",
+   "aliases": [
+    "Oranges"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pip",
+   "tier": 5,
+   "lore": "P in the British Army's signal alphabet of the First World War. 'Pip emma' meant p.m."
+  },
+  {
+   "answer": "Robert",
+   "tier": 5
+  },
+  {
+   "answer": "Toc",
+   "tier": 5,
+   "lore": "T in the British Army's signal alphabet of the First World War. Toc H, the soldiers' club, is Talbot House spelled out."
+  },
+  {
+   "answer": "Tommy",
+   "tier": 5
+  },
+  {
+   "answer": "Vic",
+   "tier": 5
+  },
+  {
+   "answer": "Yorker",
+   "tier": 5
+  },
+  {
+   "answer": "Ack",
+   "aliases": [
+    "Ack-Ack"
+   ],
+   "tier": 5,
+   "lore": "A in the British Army's signal alphabet of the First World War. Anti-aircraft fire was AA, so 'ack-ack'."
+  },
+  {
+   "answer": "Emma",
+   "tier": 5,
+   "lore": "M in the British Army's signal alphabet of the First World War. 'Ack emma' meant a.m."
+  },
+  {
+   "answer": "Esses",
+   "tier": 5
+  },
+  {
+   "answer": "Oboe",
+   "tier": 6,
+   "lore": "The O of the Able Baker alphabet, used by British and American forces until 1956."
+  },
+  {
+   "answer": "Tare",
+   "tier": 6,
+   "lore": "The T of the wartime Able Baker alphabet. In the Bible, tares are the weeds an enemy sows among the wheat."
+  },
+  {
+   "answer": "Yoke",
+   "tier": 6,
+   "lore": "The Y of the wartime Able Baker alphabet, spoken over the radio until NATO's Yankee replaced it in 1956."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Over",
+   "aliases": [
+    "Out",
+    "Over and out",
+    "Mayday",
+    "Wilco",
+    "Copy",
+    "Affirmative",
+    "Negative",
+    "Ten-four",
+    "Pan-pan",
+    "Roger that",
+    "Copy that",
+    "Say again",
+    "Standby",
+    "Break",
+    "Breaker",
+    "Come in",
+    "Sécurité"
+   ],
+   "reason": "Radio talk, not a letter."
+  },
+  {
+   "answer": "Niner",
+   "aliases": [
+    "Fife",
+    "Tree",
+    "Fower",
+    "Wun",
+    "Tousand",
+    "Hundred",
+    "Thousand",
+    "Decimal",
+    "One"
+   ],
+   "reason": "A number as radio operators say it, not a letter."
+  },
+  {
+   "answer": "Lima Charlie",
+   "reason": "Two letters: loud and clear. Just one, please."
+  },
+  {
+   "answer": "Beta",
+   "aliases": [
+    "Gamma",
+    "Epsilon",
+    "Omega",
+    "Sigma",
+    "Theta",
+    "Lambda",
+    "Omicron",
+    "Iota",
+    "Upsilon",
+    "Rho",
+    "Tau",
+    "Phi",
+    "Chi",
+    "Psi",
+    "Eta",
+    "Nu",
+    "Mu",
+    "Xi",
+    "Pi"
+   ],
+   "reason": "Greek, not NATO."
+  },
+  {
+   "answer": "Ball",
+   "aliases": [
+    "Cat",
+    "Boy",
+    "Banana",
+    "Elephant",
+    "Xylophone",
+    "Umbrella",
+    "Yacht",
+    "Zoo"
+   ],
+   "reason": "A child's alphabet, not a radio one."
+  },
+  {
+   "answer": "Adam",
+   "aliases": [
+    "Adam-12",
+    "David",
+    "Frank",
+    "Henry",
+    "Ida",
+    "Lincoln",
+    "Nora",
+    "Ocean",
+    "Sam",
+    "Tom",
+    "Union",
+    "Young"
+   ],
+   "reason": "The police radio alphabet of American television. NATO's is another one."
+  },
+  {
+   "answer": "Zed",
+   "aliases": [
+    "Zee"
+   ],
+   "reason": "That is the letter's own name. Its code word is Zulu."
+  },
+  {
+   "answer": "Whiskey Tango Foxtrot",
+   "aliases": [
+    "WTF",
+    "Tango Foxtrot",
+    "Charlie Foxtrot",
+    "Oscar Mike",
+    "Bravo Zulu",
+    "Alpha Bravo Charlie",
+    "Alfa Bravo Charlie",
+    "Alpha Bravo",
+    "Alfa Bravo",
+    "Alpha Bravo Charlie Delta",
+    "Tango Uniform",
+    "Sierra Hotel",
+    "November Golf",
+    "Charlie Mike",
+    "Whiskey Delta",
+    "Hotel Sierra",
+    "Lima Oscar Lima",
+    "Foxtrot Uniform",
+    "Victor Charlie",
+    "Alfa Romeo",
+    "Alpha Romeo",
+    "Kilo Bravo",
+    "Delta Charlie",
+    "Charlie Alpha",
+    "Juliet Papa",
+    "Tango Charlie",
+    "Bravo Tango",
+    "Whiskey Tango",
+    "Able Baker",
+    "Dog Easy",
+    "Sugar Dog",
+    "How Able",
+    "Romeo and Juliet",
+    "Pip Emma",
+    "Ack Emma"
+   ],
+   "reason": "More than one letter there. The deep takes them one at a time."
+  }
+ ],
+ "section": "Word play"
+}

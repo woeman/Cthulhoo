@@ -1,0 +1,4825 @@
+{
+ "id": "history-lost-cities",
+ "text": "Name an ancient city that now lies in ruins.",
+ "category": "history",
+ "flavor": "Cities sleep under sand, jungle and sea. Not all of them are dead.",
+ "rules": "Any city of the ancient world that now lies in ruins: from before about AD 500 in Europe and around the Mediterranean, before about 1500 elsewhere. A modern town beside the ruins is fine, but cities still alive today and cities of legend don't count.",
+ "answers": [
+  {
+   "answer": "Pompeii",
+   "aliases": [
+    "Pompei",
+    "Pompeji",
+    "Ancient Pompeii",
+    "Ruins of Pompeii",
+    "Ancient Pompei",
+    "Ancient Pompeji"
+   ],
+   "tier": 1,
+   "lore": "Buried by Vesuvius in AD 79, it lay hidden until digging began in earnest in 1748."
+  },
+  {
+   "answer": "Troy",
+   "aliases": [
+    "Ilion",
+    "Ilium",
+    "Troia",
+    "Hisarlik",
+    "Wilusa",
+    "Ancient Troy",
+    "City of Troy",
+    "Ancient Ilion",
+    "Ancient Ilium",
+    "Ancient Troia",
+    "Ancient Hisarlik",
+    "Ancient Wilusa"
+   ],
+   "tier": 1,
+   "lore": "The mound at Hisarlik holds layer upon layer of cities, one built on the ruins of the last."
+  },
+  {
+   "answer": "Machu Picchu",
+   "aliases": [
+    "Ancient Machu Picchu"
+   ],
+   "tier": 1,
+   "lore": "Built in the 15th century, probably for the Inca emperor Pachacuti. Hiram Bingham made it famous in 1911."
+  },
+  {
+   "answer": "Petra",
+   "aliases": [
+    "Raqmu",
+    "Ancient Petra",
+    "Ancient Raqmu"
+   ],
+   "tier": 1,
+   "lore": "The Nabataeans carved its tombs and temples straight into rose-red cliffs."
+  },
+  {
+   "answer": "Babylon",
+   "aliases": [
+    "Babel",
+    "Babil",
+    "Ancient Babylon",
+    "Ancient Babel",
+    "Ancient Babil"
+   ],
+   "tier": 1,
+   "lore": "Saddam Hussein rebuilt part of its palace on the ruins, with his own name stamped on the bricks."
+  },
+  {
+   "answer": "Carthage",
+   "aliases": [
+    "Carthago",
+    "Qart Hadasht",
+    "Ancient Carthage",
+    "Ancient Carthago"
+   ],
+   "tier": 1,
+   "lore": "The story that Rome sowed its fields with salt appears in no ancient source. It is a modern invention."
+  },
+  {
+   "answer": "Angkor",
+   "aliases": [
+    "Angkor Wat",
+    "Angkor Thom",
+    "Yasodharapura",
+    "Ancient Angkor",
+    "Ancient Yasodharapura"
+   ],
+   "tier": 1,
+   "lore": "Perhaps the most extensive city of the pre-industrial world, spread over about 1,000 km² of Cambodia."
+  },
+  {
+   "answer": "Herculaneum",
+   "aliases": [
+    "Ercolano",
+    "Herculanum",
+    "Ancient Herculaneum",
+    "Ancient Ercolano",
+    "Ancient Herculanum"
+   ],
+   "tier": 2,
+   "lore": "Buried deeper than Pompeii, it kept wood, food and even scrolls, which scholars now read with X-rays."
+  },
+  {
+   "answer": "Ephesus",
+   "aliases": [
+    "Ephesos",
+    "Efes",
+    "Ancient Ephesus",
+    "Ancient Ephesos",
+    "Ancient Efes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mohenjo-daro",
+   "aliases": [
+    "Moenjodaro",
+    "Ancient Mohenjo-daro",
+    "Ancient Moenjodaro"
+   ],
+   "tier": 2,
+   "lore": "Its Great Bath, some 4,500 years old, is among the earliest public water tanks known."
+  },
+  {
+   "answer": "Teotihuacan",
+   "aliases": [
+    "Ancient Teotihuacan"
+   ],
+   "tier": 2,
+   "lore": "The Aztecs found it already in ruins and named it: roughly, the place where the gods were made."
+  },
+  {
+   "answer": "Chichen Itza",
+   "aliases": [
+    "Chichen",
+    "Ancient Chichen Itza",
+    "Ancient Chichen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tenochtitlan",
+   "aliases": [
+    "Mexico-Tenochtitlan",
+    "Ancient Tenochtitlan",
+    "Ancient Mexico-Tenochtitlan"
+   ],
+   "tier": 2,
+   "lore": "The Aztec capital stood on an island in Lake Texcoco. The Spanish built Mexico City on top of it."
+  },
+  {
+   "answer": "Palmyra",
+   "aliases": [
+    "Tadmor",
+    "Ancient Palmyra",
+    "Ancient Tadmor"
+   ],
+   "tier": 2,
+   "lore": "A caravan city of the Syrian desert, once ruled by Queen Zenobia, who defied Rome."
+  },
+  {
+   "answer": "Persepolis",
+   "aliases": [
+    "Takht-e Jamshid",
+    "Ancient Persepolis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Knossos",
+   "aliases": [
+    "Knossus",
+    "Cnossus",
+    "Cnossos",
+    "Ancient Knossos",
+    "Ancient Knossus",
+    "Ancient Cnossus",
+    "Ancient Cnossos"
+   ],
+   "tier": 2,
+   "lore": "Arthur Evans rebuilt parts of its palace in concrete, to the dismay of later archaeologists."
+  },
+  {
+   "answer": "Mycenae",
+   "aliases": [
+    "Mykenai",
+    "Mykines",
+    "Mycenea",
+    "Ancient Mycenae",
+    "Ancient Mykenai",
+    "Ancient Mykines",
+    "Ancient Mycenea"
+   ],
+   "tier": 2,
+   "lore": "Schliemann found a gold mask here and, legend says, declared he had gazed on the face of Agamemnon."
+  },
+  {
+   "answer": "Ur",
+   "aliases": [
+    "Ur of the Chaldees",
+    "Ancient Ur"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nineveh",
+   "aliases": [
+    "Nineve",
+    "Ancient Nineveh",
+    "Ancient Nineve"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thebes",
+   "aliases": [
+    "Waset",
+    "Luxor",
+    "Egyptian Thebes",
+    "Thebes in Egypt",
+    "Diospolis Magna",
+    "Ancient Thebes",
+    "Ancient Waset",
+    "Ancient Luxor"
+   ],
+   "tier": 2,
+   "lore": "Homer called it Thebes of the hundred gates."
+  },
+  {
+   "answer": "Memphis",
+   "aliases": [
+    "Men-nefer",
+    "Mit Rahina",
+    "Ancient Memphis",
+    "Ancient Men-nefer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sparta",
+   "aliases": [
+    "Lacedaemon",
+    "Lakedaimon",
+    "Ancient Sparta",
+    "Ancient Lacedaemon",
+    "Ancient Lakedaimon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tikal",
+   "aliases": [
+    "Mutal",
+    "Yax Mutal",
+    "Ancient Tikal",
+    "Ancient Mutal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Great Zimbabwe",
+   "aliases": [
+    "Zimbabwe",
+    "Ancient Great Zimbabwe",
+    "Ancient Zimbabwe"
+   ],
+   "tier": 2,
+   "lore": "The country of Zimbabwe is named after it. The name means houses of stone."
+  },
+  {
+   "answer": "Delphi",
+   "aliases": [
+    "Delphoi",
+    "Pytho",
+    "Ancient Delphi",
+    "Ancient Delphoi",
+    "Ancient Pytho"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Corinth",
+   "aliases": [
+    "Korinthos",
+    "Ancient Corinth",
+    "Ancient Korinthos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jericho",
+   "aliases": [
+    "Tell es-Sultan",
+    "Ancient Jericho"
+   ],
+   "tier": 2,
+   "lore": "Its stone tower, built more than 10,000 years ago, is among the oldest known."
+  },
+  {
+   "answer": "Leptis Magna",
+   "aliases": [
+    "Lepcis Magna",
+    "Leptis",
+    "Ancient Leptis Magna",
+    "Ancient Leptis"
+   ],
+   "tier": 2,
+   "lore": "Birthplace of the emperor Septimius Severus, who showered it with grand buildings."
+  },
+  {
+   "answer": "Uruk",
+   "aliases": [
+    "Erech",
+    "Warka",
+    "Ancient Uruk",
+    "Ancient Erech",
+    "Ancient Warka"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Harappa",
+   "aliases": [
+    "Ancient Harappa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Palenque",
+   "aliases": [
+    "Lakamha",
+    "Ancient Palenque",
+    "Ancient Lakamha"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tulum",
+   "aliases": [
+    "Ancient Tulum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pergamon",
+   "aliases": [
+    "Pergamum",
+    "Ancient Pergamon",
+    "Ancient Pergamum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ostia",
+   "aliases": [
+    "Ostia Antica",
+    "Ancient Ostia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hattusa",
+   "aliases": [
+    "Hattusas",
+    "Hattusha",
+    "Bogazkoy",
+    "Bogazkale",
+    "Ancient Hattusa",
+    "Ancient Hattusas",
+    "Ancient Hattusha",
+    "Ancient Bogazkoy",
+    "Ancient Bogazkale"
+   ],
+   "tier": 3,
+   "lore": "The Hittite capital. Its archives held their copy of a peace treaty with Egypt."
+  },
+  {
+   "answer": "Copán",
+   "aliases": [
+    "Copán Ruinas",
+    "Ancient Copán"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Uxmal",
+   "aliases": [
+    "Ancient Uxmal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Monte Albán",
+   "aliases": [
+    "Ancient Monte Albán"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tiwanaku",
+   "aliases": [
+    "Tiahuanaco",
+    "Tiwanacu",
+    "Puma Punku",
+    "Ancient Tiwanaku",
+    "Ancient Tiahuanaco",
+    "Ancient Tiwanacu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chan Chan",
+   "aliases": [
+    "Ancient Chan Chan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Caral",
+   "aliases": [
+    "Caral-Supe",
+    "Ancient Caral",
+    "Ancient Caral-Supe"
+   ],
+   "tier": 3,
+   "lore": "Nearly 5,000 years old, it is one of the oldest cities in the Americas."
+  },
+  {
+   "answer": "Akrotiri",
+   "aliases": [
+    "Ancient Akrotiri"
+   ],
+   "tier": 3,
+   "lore": "A Bronze Age town on Santorini buried by an eruption, sometimes called the Minoan Pompeii."
+  },
+  {
+   "answer": "Delos",
+   "aliases": [
+    "Ancient Delos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Phaistos",
+   "aliases": [
+    "Phaestus",
+    "Festos",
+    "Ancient Phaistos",
+    "Ancient Phaestus",
+    "Ancient Festos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Paestum",
+   "aliases": [
+    "Poseidonia",
+    "Ancient Paestum",
+    "Ancient Poseidonia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Akragas",
+   "aliases": [
+    "Agrigentum",
+    "Agrigento",
+    "Valley of the Temples",
+    "Ancient Akragas",
+    "Ancient Agrigentum",
+    "Ancient Agrigento"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Volubilis",
+   "aliases": [
+    "Walili",
+    "Ancient Volubilis",
+    "Ancient Walili"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Timgad",
+   "aliases": [
+    "Thamugadi",
+    "Ancient Timgad",
+    "Ancient Thamugadi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cyrene",
+   "aliases": [
+    "Kyrene",
+    "Ancient Cyrene",
+    "Ancient Kyrene"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sabratha",
+   "aliases": [
+    "Sabrata",
+    "Ancient Sabratha",
+    "Ancient Sabrata"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jerash",
+   "aliases": [
+    "Gerasa",
+    "Ancient Jerash",
+    "Ancient Gerasa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Baalbek",
+   "aliases": [
+    "Baalbec",
+    "Heliopolis in Lebanon",
+    "Ancient Baalbek",
+    "Ancient Baalbec",
+    "Heliopolis",
+    "Ancient Heliopolis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hatra",
+   "aliases": [
+    "al-Hadr",
+    "Ancient Hatra",
+    "Ancient al-Hadr"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ctesiphon",
+   "aliases": [
+    "Taq Kasra",
+    "Ancient Ctesiphon"
+   ],
+   "tier": 3,
+   "lore": "Its great brick arch, the Taq Kasra, is among the largest of its kind ever built."
+  },
+  {
+   "answer": "Nimrud",
+   "aliases": [
+    "Kalhu",
+    "Calah",
+    "Ancient Nimrud",
+    "Ancient Kalhu",
+    "Ancient Calah"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Assur",
+   "aliases": [
+    "Ashur",
+    "Asshur",
+    "Ancient Assur",
+    "Ancient Ashur",
+    "Ancient Asshur"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eridu",
+   "aliases": [
+    "Ancient Eridu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nippur",
+   "aliases": [
+    "Ancient Nippur"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mari",
+   "aliases": [
+    "Ancient Mari"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ebla",
+   "aliases": [
+    "Ancient Ebla"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ugarit",
+   "aliases": [
+    "Ras Shamra",
+    "Ancient Ugarit"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Megiddo",
+   "aliases": [
+    "Armageddon",
+    "Tel Megiddo",
+    "Ancient Megiddo",
+    "Ancient Armageddon"
+   ],
+   "tier": 3,
+   "lore": "Its name gave us Armageddon."
+  },
+  {
+   "answer": "Amarna",
+   "aliases": [
+    "Akhetaten",
+    "Tell el-Amarna",
+    "El Amarna",
+    "Ancient Amarna",
+    "Ancient Akhetaten"
+   ],
+   "tier": 3,
+   "lore": "Akhenaten built it from scratch for his sun god. It was abandoned soon after his death."
+  },
+  {
+   "answer": "Abydos",
+   "aliases": [
+    "Ancient Abydos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Meroë",
+   "aliases": [
+    "Ancient Meroë"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aksum",
+   "aliases": [
+    "Axum",
+    "Ancient Aksum",
+    "Ancient Axum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kilwa Kisiwani",
+   "aliases": [
+    "Kilwa",
+    "Ancient Kilwa Kisiwani",
+    "Ancient Kilwa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bagan",
+   "aliases": [
+    "Pagan",
+    "Ancient Bagan",
+    "Ancient Pagan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ayutthaya",
+   "aliases": [
+    "Ayuthaya",
+    "Ayudhya",
+    "Ancient Ayutthaya",
+    "Ancient Ayuthaya",
+    "Ancient Ayudhya"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sukhothai",
+   "aliases": [
+    "Ancient Sukhothai"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Polonnaruwa",
+   "aliases": [
+    "Ancient Polonnaruwa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anuradhapura",
+   "aliases": [
+    "Ancient Anuradhapura"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sigiriya",
+   "aliases": [
+    "Sigiri",
+    "Lion Rock",
+    "Ancient Sigiriya",
+    "Ancient Sigiri"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hampi",
+   "aliases": [
+    "Vijayanagara",
+    "Vijayanagar",
+    "Ancient Hampi",
+    "Ancient Vijayanagara",
+    "Ancient Vijayanagar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lothal",
+   "aliases": [
+    "Ancient Lothal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Taxila",
+   "aliases": [
+    "Takshashila",
+    "Sirkap",
+    "Ancient Taxila",
+    "Ancient Takshashila",
+    "Ancient Sirkap"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Merv",
+   "aliases": [
+    "Marv",
+    "Ancient Merv",
+    "Ancient Marv"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Karakorum",
+   "aliases": [
+    "Kharkhorum",
+    "Ancient Karakorum",
+    "Ancient Kharkhorum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Xanadu",
+   "aliases": [
+    "Shangdu",
+    "Ancient Xanadu",
+    "Ancient Shangdu"
+   ],
+   "tier": 3,
+   "lore": "Kublai Khan's summer capital, made a byword for splendour by Coleridge's poem."
+  },
+  {
+   "answer": "Mesa Verde",
+   "aliases": [
+    "Cliff Palace",
+    "Ancient Mesa Verde"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chaco Canyon",
+   "aliases": [
+    "Chaco",
+    "Pueblo Bonito",
+    "Ancient Chaco Canyon",
+    "Ancient Chaco"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cahokia",
+   "aliases": [
+    "Ancient Cahokia"
+   ],
+   "tier": 3,
+   "lore": "Its great earthwork, Monks Mound, is the largest of its kind in the Americas."
+  },
+  {
+   "answer": "Ciudad Perdida",
+   "aliases": [
+    "Teyuna",
+    "Ancient Ciudad Perdida",
+    "Ancient Teyuna"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Çatalhöyük",
+   "aliases": [
+    "Catal Huyuk",
+    "Ancient Çatalhöyük"
+   ],
+   "tier": 3,
+   "lore": "A Stone Age town with no streets: people walked across the rooftops and climbed in through the roof."
+  },
+  {
+   "answer": "Miletus",
+   "aliases": [
+    "Miletos",
+    "Ancient Miletus",
+    "Ancient Miletos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sardis",
+   "aliases": [
+    "Sardes",
+    "Ancient Sardis",
+    "Ancient Sardes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aphrodisias",
+   "aliases": [
+    "Ancient Aphrodisias"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hierapolis",
+   "aliases": [
+    "Pamukkale",
+    "Ancient Hierapolis",
+    "Ancient Pamukkale"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tiryns",
+   "aliases": [
+    "Ancient Tiryns"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Susa",
+   "aliases": [
+    "Shush",
+    "Ancient Susa",
+    "Ancient Shush"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pasargadae",
+   "aliases": [
+    "Ancient Pasargadae"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Caesarea Maritima",
+   "aliases": [
+    "Caesarea",
+    "Ancient Caesarea Maritima",
+    "Ancient Caesarea"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tula",
+   "aliases": [
+    "Tollan",
+    "Ancient Tula",
+    "Ancient Tollan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Akkad",
+   "aliases": [
+    "Agade",
+    "Ancient Akkad",
+    "Ancient Agade"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tanis",
+   "aliases": [
+    "Djanet",
+    "San el-Hagar",
+    "Ancient Tanis",
+    "Ancient Djanet"
+   ],
+   "tier": 3,
+   "lore": "Pierre Montet found its intact royal tombs in 1939, but the Second World War stole the headlines."
+  },
+  {
+   "answer": "Londinium",
+   "aliases": [
+    "Ancient Londinium"
+   ],
+   "tier": 3,
+   "lore": "Boudica's rebels burned it in AD 60 or 61, and its Roman wall still marks out the City of London."
+  },
+  {
+   "answer": "Tyre",
+   "aliases": [
+    "Ancient Tyre"
+   ],
+   "tier": 3,
+   "lore": "Alexander the Great took the island city in 332 BC by building a causeway to it, which is why Tyre is now joined to the mainland."
+  },
+  {
+   "answer": "Chang'an",
+   "aliases": [
+    "Daxing",
+    "Ancient Chang'an",
+    "Ancient Daxing"
+   ],
+   "tier": 3,
+   "lore": "Capital of the Han and the Tang and eastern end of the Silk Road; under the Tang it may have held a million people."
+  },
+  {
+   "answer": "Skara Brae",
+   "aliases": [
+    "Ancient Skara Brae"
+   ],
+   "tier": 3,
+   "lore": "A Stone Age village in Orkney, older than the Great Pyramid. A great storm stripped the sand off it in 1850."
+  },
+  {
+   "answer": "Byblos",
+   "aliases": [
+    "Jbeil",
+    "Ancient Byblos",
+    "Ancient Jbeil"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Calakmul",
+   "aliases": [
+    "Ancient Calakmul"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Caracol",
+   "aliases": [
+    "Ancient Caracol"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "El Mirador",
+   "aliases": [
+    "Ancient El Mirador"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Yaxchilan",
+   "aliases": [
+    "Ancient Yaxchilan"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bonampak",
+   "aliases": [
+    "Ancient Bonampak"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Coba",
+   "aliases": [
+    "Ancient Coba"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mayapan",
+   "aliases": [
+    "Ancient Mayapan"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Xochicalco",
+   "aliases": [
+    "Ancient Xochicalco"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "El Tajín",
+   "aliases": [
+    "Tajin",
+    "Ancient El Tajín",
+    "Ancient Tajin"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mitla",
+   "aliases": [
+    "Ancient Mitla"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "La Venta",
+   "aliases": [
+    "Ancient La Venta"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kuelap",
+   "aliases": [
+    "Ancient Kuelap"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Choquequirao",
+   "aliases": [
+    "Ancient Choquequirao"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Vilcabamba",
+   "aliases": [
+    "Espiritu Pampa",
+    "Ancient Vilcabamba"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pachacamac",
+   "aliases": [
+    "Ancient Pachacamac"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Avaris",
+   "aliases": [
+    "Tell el-Dab'a",
+    "Ancient Avaris"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pi-Ramesses",
+   "aliases": [
+    "Piramesse",
+    "Per-Ramesses",
+    "Ancient Pi-Ramesses",
+    "Ancient Piramesse",
+    "Ancient Per-Ramesses"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Heliopolis in Egypt",
+   "aliases": [
+    "Iunu",
+    "On",
+    "Egyptian Heliopolis",
+    "Ancient Iunu",
+    "Ancient On"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Elephantine",
+   "aliases": [
+    "Ancient Elephantine"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Heracleion",
+   "aliases": [
+    "Thonis",
+    "Thonis-Heracleion",
+    "Ancient Heracleion",
+    "Ancient Thonis",
+    "Ancient Thonis-Heracleion"
+   ],
+   "tier": 4,
+   "lore": "A great Egyptian port that sank beneath the sea. Divers found it in Aboukir Bay in 2000."
+  },
+  {
+   "answer": "Napata",
+   "aliases": [
+    "Gebel Barkal",
+    "Jebel Barkal",
+    "Ancient Napata"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kerma",
+   "aliases": [
+    "Ancient Kerma"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gedi",
+   "aliases": [
+    "Gede",
+    "Ancient Gedi",
+    "Ancient Gede"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mapungubwe",
+   "aliases": [
+    "Ancient Mapungubwe"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Koumbi Saleh",
+   "aliases": [
+    "Kumbi Saleh",
+    "Ancient Koumbi Saleh"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jenne-jeno",
+   "aliases": [
+    "Djenne-Djenno",
+    "Ancient Jenne-jeno",
+    "Ancient Djenne-Djenno"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kerkouane",
+   "aliases": [
+    "Kerkuane",
+    "Ancient Kerkouane",
+    "Ancient Kerkuane"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Utica",
+   "aliases": [
+    "Ancient Utica"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hippo Regius",
+   "aliases": [
+    "Hippo",
+    "Ancient Hippo Regius",
+    "Ancient Hippo"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tipasa",
+   "aliases": [
+    "Tipaza",
+    "Ancient Tipasa",
+    "Ancient Tipaza"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Djemila",
+   "aliases": [
+    "Cuicul",
+    "Ancient Djemila",
+    "Ancient Cuicul"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Thysdrus",
+   "aliases": [
+    "El Djem",
+    "El Jem",
+    "Ancient Thysdrus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Selinunte",
+   "aliases": [
+    "Selinus",
+    "Ancient Selinunte",
+    "Ancient Selinus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Segesta",
+   "aliases": [
+    "Egesta",
+    "Ancient Segesta",
+    "Ancient Egesta"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pylos",
+   "aliases": [
+    "Palace of Nestor",
+    "Nestor's Palace",
+    "Ancient Pylos"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pella",
+   "aliases": [
+    "Ancient Pella"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Olynthus",
+   "aliases": [
+    "Olynthos",
+    "Ancient Olynthus",
+    "Ancient Olynthos"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Messene",
+   "aliases": [
+    "Ancient Messene"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Aigai",
+   "aliases": [
+    "Vergina",
+    "Aegae",
+    "Ancient Aigai",
+    "Ancient Vergina",
+    "Ancient Aegae"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Philippi",
+   "aliases": [
+    "Ancient Philippi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Epidaurus",
+   "aliases": [
+    "Epidauros",
+    "Epidavros",
+    "Ancient Epidaurus",
+    "Ancient Epidauros",
+    "Ancient Epidavros"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gortyn",
+   "aliases": [
+    "Gortyna",
+    "Ancient Gortyn",
+    "Ancient Gortyna"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cumae",
+   "aliases": [
+    "Kyme",
+    "Ancient Cumae",
+    "Ancient Kyme"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Veii",
+   "aliases": [
+    "Veio",
+    "Ancient Veii",
+    "Ancient Veio"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Aquileia",
+   "aliases": [
+    "Ancient Aquileia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Stabiae",
+   "aliases": [
+    "Ancient Stabiae"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Baiae",
+   "aliases": [
+    "Ancient Baiae"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Italica",
+   "aliases": [
+    "Ancient Italica"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Numantia",
+   "aliases": [
+    "Numancia",
+    "Ancient Numantia",
+    "Ancient Numancia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Emporion",
+   "aliases": [
+    "Empuries",
+    "Ampurias",
+    "Emporiae",
+    "Ancient Emporion",
+    "Ancient Empuries",
+    "Ancient Ampurias",
+    "Ancient Emporiae"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Conímbriga",
+   "aliases": [
+    "Ancient Conímbriga"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Carnuntum",
+   "aliases": [
+    "Ancient Carnuntum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Aquincum",
+   "aliases": [
+    "Ancient Aquincum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Salona",
+   "aliases": [
+    "Salonae",
+    "Solin",
+    "Ancient Salona",
+    "Ancient Salonae",
+    "Ancient Solin"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Butrint",
+   "aliases": [
+    "Buthrotum",
+    "Ancient Butrint",
+    "Ancient Buthrotum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Apollonia",
+   "aliases": [
+    "Ancient Apollonia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sarmizegetusa",
+   "aliases": [
+    "Sarmizegetusa Regia",
+    "Ancient Sarmizegetusa"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Chersonesus",
+   "aliases": [
+    "Chersonesos",
+    "Khersones",
+    "Ancient Chersonesus",
+    "Ancient Chersonesos",
+    "Ancient Khersones"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bibracte",
+   "aliases": [
+    "Ancient Bibracte"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Alesia",
+   "aliases": [
+    "Ancient Alesia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Silchester",
+   "aliases": [
+    "Calleva Atrebatum",
+    "Calleva",
+    "Ancient Silchester",
+    "Ancient Calleva"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Wroxeter",
+   "aliases": [
+    "Viroconium",
+    "Uriconium",
+    "Ancient Wroxeter",
+    "Ancient Viroconium",
+    "Ancient Uriconium"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Verulamium",
+   "aliases": [
+    "Ancient Verulamium"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Priene",
+   "aliases": [
+    "Ancient Priene"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Laodicea",
+   "aliases": [
+    "Ancient Laodicea"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Perge",
+   "aliases": [
+    "Ancient Perge"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Aspendos",
+   "aliases": [
+    "Aspendus",
+    "Ancient Aspendos",
+    "Ancient Aspendus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Termessos",
+   "aliases": [
+    "Ancient Termessos"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Xanthos",
+   "aliases": [
+    "Xanthus",
+    "Ancient Xanthos",
+    "Ancient Xanthus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sagalassos",
+   "aliases": [
+    "Ancient Sagalassos"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gordion",
+   "aliases": [
+    "Gordium",
+    "Ancient Gordion",
+    "Ancient Gordium"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Zeugma",
+   "aliases": [
+    "Ancient Zeugma"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dura-Europos",
+   "aliases": [
+    "Dura",
+    "Ancient Dura-Europos",
+    "Ancient Dura"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Apamea",
+   "aliases": [
+    "Apameia",
+    "Ancient Apamea",
+    "Ancient Apameia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bosra",
+   "aliases": [
+    "Bostra",
+    "Ancient Bosra",
+    "Ancient Bostra"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hazor",
+   "aliases": [
+    "Tel Hazor",
+    "Ancient Hazor"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lachish",
+   "aliases": [
+    "Tel Lachish",
+    "Ancient Lachish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Beit She'an",
+   "aliases": [
+    "Scythopolis",
+    "Bet Shean",
+    "Ancient Beit She'an",
+    "Ancient Scythopolis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Capernaum",
+   "aliases": [
+    "Kfar Nahum",
+    "Ancient Capernaum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hegra",
+   "aliases": [
+    "Mada'in Salih",
+    "Al-Hijr",
+    "Ancient Hegra",
+    "Ancient Al-Hijr"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Marib",
+   "aliases": [
+    "Ancient Marib"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lagash",
+   "aliases": [
+    "Ancient Lagash"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kish",
+   "aliases": [
+    "Ancient Kish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dur-Sharrukin",
+   "aliases": [
+    "Khorsabad",
+    "Ancient Dur-Sharrukin",
+    "Ancient Khorsabad"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Seleucia",
+   "aliases": [
+    "Seleucia on the Tigris",
+    "Ancient Seleucia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Chogha Zanbil",
+   "aliases": [
+    "Dur Untash",
+    "Choga Zanbil",
+    "Ancient Chogha Zanbil"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Shahr-e Sukhteh",
+   "aliases": [
+    "Burnt City",
+    "Shahr-i Sokhta",
+    "Ancient Shahr-e Sukhteh"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ai-Khanoum",
+   "aliases": [
+    "Ai Khanum",
+    "Alexandria on the Oxus",
+    "Ancient Ai-Khanoum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dholavira",
+   "aliases": [
+    "Ancient Dholavira"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Yinxu",
+   "aliases": [
+    "Ruins of Yin",
+    "Ancient Yinxu"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sanxingdui",
+   "aliases": [
+    "Ancient Sanxingdui"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jiaohe",
+   "aliases": [
+    "Ancient Jiaohe"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gaochang",
+   "aliases": [
+    "Khocho",
+    "Qocho",
+    "Ancient Gaochang",
+    "Ancient Khocho",
+    "Ancient Qocho"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Loulan",
+   "aliases": [
+    "Kroraina",
+    "Ancient Loulan",
+    "Ancient Kroraina"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Khara-Khoto",
+   "aliases": [
+    "Ancient Khara-Khoto"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ek Balam",
+   "aliases": [
+    "Ancient Ek Balam"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Quiriguá",
+   "aliases": [
+    "Ancient Quiriguá"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lamanai",
+   "aliases": [
+    "Ancient Lamanai"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Altun Ha",
+   "aliases": [
+    "Ancient Altun Ha"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Xunantunich",
+   "aliases": [
+    "Ancient Xunantunich"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Joya de Cerén",
+   "tier": 4
+  },
+  {
+   "answer": "Tlatelolco",
+   "aliases": [
+    "Ancient Tlatelolco"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Poverty Point",
+   "aliases": [
+    "Ancient Poverty Point"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Naukratis",
+   "aliases": [
+    "Naucratis",
+    "Ancient Naukratis",
+    "Ancient Naucratis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sais",
+   "aliases": [
+    "Ancient Sais"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bubastis",
+   "aliases": [
+    "Ancient Bubastis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Canopus",
+   "aliases": [
+    "Canopos",
+    "Ancient Canopus",
+    "Ancient Canopos"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Deir el-Medina",
+   "aliases": [
+    "Ancient Deir el-Medina"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Argos",
+   "aliases": [
+    "Ancient Argos"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Metapontum",
+   "aliases": [
+    "Metaponto",
+    "Ancient Metapontum",
+    "Ancient Metaponto"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Velia",
+   "aliases": [
+    "Ancient Velia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Olbia",
+   "aliases": [
+    "Ancient Olbia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Augusta Raurica",
+   "aliases": [
+    "Ancient Augusta Raurica"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Glanum",
+   "aliases": [
+    "Ancient Glanum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Salamis",
+   "aliases": [
+    "Ancient Salamis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kourion",
+   "aliases": [
+    "Curium",
+    "Ancient Kourion",
+    "Ancient Curium"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Myra",
+   "aliases": [
+    "Ancient Myra"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Knidos",
+   "aliases": [
+    "Cnidus",
+    "Ancient Knidos",
+    "Ancient Cnidus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Assos",
+   "aliases": [
+    "Ancient Assos"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Karkemish",
+   "aliases": [
+    "Carchemish",
+    "Ancient Karkemish",
+    "Ancient Carchemish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Shiloh",
+   "aliases": [
+    "Ancient Shiloh"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gezer",
+   "aliases": [
+    "Ancient Gezer"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Samaria",
+   "aliases": [
+    "Sebastia",
+    "Ancient Samaria",
+    "Ancient Sebastia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sepphoris",
+   "aliases": [
+    "Tzippori",
+    "Ancient Sepphoris",
+    "Ancient Tzippori"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Qumran",
+   "aliases": [
+    "Ancient Qumran"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Afrasiyab",
+   "aliases": [
+    "Maracanda",
+    "Ancient Afrasiyab",
+    "Ancient Maracanda"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kalibangan",
+   "aliases": [
+    "Ancient Kalibangan"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rakhigarhi",
+   "aliases": [
+    "Ancient Rakhigarhi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mehrgarh",
+   "aliases": [
+    "Ancient Mehrgarh"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Vaishali",
+   "aliases": [
+    "Ancient Vaishali"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kapilavastu",
+   "aliases": [
+    "Ancient Kapilavastu"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Koh Ker",
+   "aliases": [
+    "Ancient Koh Ker"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Erlitou",
+   "aliases": [
+    "Ancient Erlitou"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Liangzhu",
+   "aliases": [
+    "Ancient Liangzhu"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Banpo",
+   "aliases": [
+    "Ancient Banpo"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pataliputra",
+   "aliases": [
+    "Ancient Pataliputra"
+   ],
+   "tier": 4,
+   "lore": "Megasthenes described its wooden wall with 570 towers and 64 gates."
+  },
+  {
+   "answer": "Gath",
+   "aliases": [
+    "Tell es-Safi",
+    "Tel Zafit",
+    "Ancient Gath"
+   ],
+   "tier": 4,
+   "lore": "Goliath's home town in the Bible, now the great mound of Tell es-Safi in Israel."
+  },
+  {
+   "answer": "Samarra",
+   "aliases": [
+    "Samarra Archaeological City",
+    "Surra Man Ra'a",
+    "Ancient Samarra"
+   ],
+   "tier": 4,
+   "lore": "Capital of the Abbasid caliphs from 836 to 892; its spiral minaret still stands."
+  },
+  {
+   "answer": "Dougga",
+   "aliases": [
+    "Thugga",
+    "Ancient Dougga",
+    "Ancient Thugga"
+   ],
+   "tier": 4,
+   "lore": "UNESCO calls it the best-preserved Roman small town in North Africa."
+  },
+  {
+   "answer": "Side",
+   "aliases": [
+    "Ancient Side"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Oxyrhynchus",
+   "aliases": [
+    "el-Bahnasa",
+    "Oxyrhynchos",
+    "Ancient Oxyrhynchus",
+    "Ancient el-Bahnasa",
+    "Ancient Oxyrhynchos"
+   ],
+   "tier": 4,
+   "lore": "Its rubbish heaps have given up hundreds of thousands of scraps of papyrus, including lost plays and gospels."
+  },
+  {
+   "answer": "Harran",
+   "aliases": [
+    "Carrhae",
+    "Ancient Harran",
+    "Ancient Carrhae"
+   ],
+   "tier": 4,
+   "lore": "As Carrhae it saw Crassus and his legions crushed by the Parthians in 53 BC; its beehive-shaped mud houses still stand beside the ruins."
+  },
+  {
+   "answer": "Rajgir",
+   "aliases": [
+    "Rajagriha",
+    "Rajgriha",
+    "Girivraja",
+    "Ancient Rajgir",
+    "Ancient Rajagriha",
+    "Ancient Rajgriha",
+    "Ancient Girivraja"
+   ],
+   "tier": 4,
+   "lore": "The first capital of Magadha, where the Buddha often stayed."
+  },
+  {
+   "answer": "Arg-e Bam",
+   "aliases": [
+    "Bam Citadel",
+    "Bam",
+    "Ancient Arg-e Bam",
+    "Ancient Bam"
+   ],
+   "tier": 4,
+   "lore": "Perhaps the largest adobe building in the world until an earthquake in 2003; it is being rebuilt."
+  },
+  {
+   "answer": "Derinkuyu",
+   "aliases": [
+    "Derinkuyu underground city",
+    "Ancient Derinkuyu"
+   ],
+   "tier": 4,
+   "lore": "An underground city up to 85 m deep in Cappadocia, rediscovered in 1963 when a man knocked through a wall of his house."
+  },
+  {
+   "answer": "Pisac",
+   "aliases": [
+    "Pisaq",
+    "Ancient Pisac",
+    "Ancient Pisaq"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Huacas de Moche",
+   "aliases": [
+    "Huaca del Sol",
+    "Huaca de la Luna",
+    "Huacas del Sol y de la Luna"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Piedras Negras",
+   "aliases": [
+    "Ancient Piedras Negras"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Uaxactun",
+   "aliases": [
+    "Ancient Uaxactun"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Edzná",
+   "aliases": [
+    "Ancient Edzná"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dzibilchaltún",
+   "aliases": [
+    "Ancient Dzibilchaltún"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Toniná",
+   "aliases": [
+    "Ancient Toniná"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Comalcalco",
+   "aliases": [
+    "Ancient Comalcalco"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kabah",
+   "aliases": [
+    "Ancient Kabah"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sayil",
+   "aliases": [
+    "Ancient Sayil"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Labna",
+   "aliases": [
+    "Ancient Labna"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dos Pilas",
+   "aliases": [
+    "Ancient Dos Pilas"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aguateca",
+   "aliases": [
+    "Ancient Aguateca"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ceibal",
+   "aliases": [
+    "Seibal",
+    "Ancient Ceibal",
+    "Ancient Seibal"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Naranjo",
+   "aliases": [
+    "Ancient Naranjo"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yaxha",
+   "aliases": [
+    "Ancient Yaxha"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nakbe",
+   "aliases": [
+    "Ancient Nakbe"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Iximche",
+   "aliases": [
+    "Ancient Iximche"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zaculeu",
+   "aliases": [
+    "Ancient Zaculeu"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mixco Viejo",
+   "aliases": [
+    "Ancient Mixco Viejo"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Q'umarkaj",
+   "aliases": [
+    "Utatlan",
+    "Gumarcaj",
+    "Ancient Q'umarkaj",
+    "Ancient Utatlan",
+    "Ancient Gumarcaj"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kaminaljuyu",
+   "aliases": [
+    "Ancient Kaminaljuyu"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tazumal",
+   "aliases": [
+    "Ancient Tazumal"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cantona",
+   "aliases": [
+    "Ancient Cantona"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tzintzuntzan",
+   "aliases": [
+    "Ancient Tzintzuntzan"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Paquimé",
+   "aliases": [
+    "Casas Grandes",
+    "Ancient Paquimé"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cuicuilco",
+   "aliases": [
+    "Ancient Cuicuilco"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "San Lorenzo Tenochtitlán",
+   "aliases": [
+    "San Lorenzo"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tres Zapotes",
+   "aliases": [
+    "Ancient Tres Zapotes"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lubaantun",
+   "aliases": [
+    "Ancient Lubaantun"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cahal Pech",
+   "aliases": [
+    "Ancient Cahal Pech"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aztalan",
+   "aliases": [
+    "Ancient Aztalan"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Moundville",
+   "aliases": [
+    "Ancient Moundville"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Etowah",
+   "aliases": [
+    "Ancient Etowah"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spiro",
+   "aliases": [
+    "Ancient Spiro"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Casa Grande",
+   "aliases": [
+    "Ancient Casa Grande"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Huánuco Pampa",
+   "aliases": [
+    "Huanuco Viejo",
+    "Ancient Huánuco Pampa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Incallajta",
+   "aliases": [
+    "Ancient Incallajta"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wari",
+   "aliases": [
+    "Huari",
+    "Ancient Wari",
+    "Ancient Huari"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chavín de Huántar",
+   "aliases": [
+    "Chavin",
+    "Ancient Chavin"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sechín",
+   "aliases": [
+    "Cerro Sechin",
+    "Ancient Sechín"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cahuachi",
+   "aliases": [
+    "Ancient Cahuachi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pikillacta",
+   "aliases": [
+    "Ancient Pikillacta"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hierakonpolis",
+   "aliases": [
+    "Nekhen",
+    "Ancient Hierakonpolis",
+    "Ancient Nekhen"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pelusium",
+   "aliases": [
+    "Ancient Pelusium"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Berenice",
+   "aliases": [
+    "Berenike",
+    "Ancient Berenice",
+    "Ancient Berenike"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Musawwarat es-Sufra",
+   "aliases": [
+    "Ancient Musawwarat es-Sufra"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Naqa",
+   "aliases": [
+    "Ancient Naqa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Old Dongola",
+   "tier": 5
+  },
+  {
+   "answer": "Faras",
+   "aliases": [
+    "Ancient Faras"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Soba",
+   "aliases": [
+    "Ancient Soba"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Songo Mnara",
+   "aliases": [
+    "Ancient Songo Mnara"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Khami",
+   "aliases": [
+    "Ancient Khami"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Thulamela",
+   "aliases": [
+    "Ancient Thulamela"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Niani",
+   "aliases": [
+    "Ancient Niani"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Germa",
+   "aliases": [
+    "Garama",
+    "Ancient Germa",
+    "Ancient Garama"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yeha",
+   "aliases": [
+    "Ancient Yeha"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Adulis",
+   "aliases": [
+    "Ancient Adulis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Thuburbo Majus",
+   "aliases": [
+    "Ancient Thuburbo Majus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bulla Regia",
+   "aliases": [
+    "Ancient Bulla Regia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sbeitla",
+   "aliases": [
+    "Sufetula",
+    "Ancient Sbeitla",
+    "Ancient Sufetula"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lixus",
+   "aliases": [
+    "Ancient Lixus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chellah",
+   "aliases": [
+    "Sala Colonia",
+    "Ancient Chellah"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lambaesis",
+   "aliases": [
+    "Ancient Lambaesis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ptolemais",
+   "aliases": [
+    "Ancient Ptolemais"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dion",
+   "aliases": [
+    "Ancient Dion"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Amphipolis",
+   "aliases": [
+    "Ancient Amphipolis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nicopolis",
+   "aliases": [
+    "Ancient Nicopolis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Malia",
+   "aliases": [
+    "Ancient Malia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zakros",
+   "aliases": [
+    "Ancient Zakros"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gournia",
+   "aliases": [
+    "Ancient Gournia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lato",
+   "aliases": [
+    "Ancient Lato"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ancient Thera",
+   "aliases": [
+    "Thera"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kameiros",
+   "aliases": [
+    "Camirus",
+    "Ancient Kameiros",
+    "Ancient Camirus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Megara Hyblaea",
+   "aliases": [
+    "Ancient Megara Hyblaea"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Himera",
+   "aliases": [
+    "Ancient Himera"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Morgantina",
+   "aliases": [
+    "Ancient Morgantina"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Motya",
+   "aliases": [
+    "Mozia",
+    "Ancient Motya",
+    "Ancient Mozia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Locri",
+   "aliases": [
+    "Ancient Locri"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vulci",
+   "aliases": [
+    "Ancient Vulci"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Populonia",
+   "aliases": [
+    "Ancient Populonia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Roselle",
+   "aliases": [
+    "Rusellae",
+    "Ancient Roselle",
+    "Ancient Rusellae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kainua",
+   "aliases": [
+    "Marzabotto",
+    "Ancient Kainua",
+    "Ancient Marzabotto"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spina",
+   "aliases": [
+    "Ancient Spina"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Alba Fucens",
+   "aliases": [
+    "Ancient Alba Fucens"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Norba",
+   "aliases": [
+    "Ancient Norba"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Luni",
+   "aliases": [
+    "Ancient Luni"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Minturnae",
+   "aliases": [
+    "Ancient Minturnae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Portus",
+   "aliases": [
+    "Ancient Portus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Baelo Claudia",
+   "aliases": [
+    "Ancient Baelo Claudia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Segobriga",
+   "aliases": [
+    "Ancient Segobriga"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Clunia",
+   "aliases": [
+    "Ancient Clunia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Viminacium",
+   "aliases": [
+    "Ancient Viminacium"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Stobi",
+   "aliases": [
+    "Ancient Stobi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Heraclea Lyncestis",
+   "aliases": [
+    "Ancient Heraclea Lyncestis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Byllis",
+   "aliases": [
+    "Ancient Byllis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Histria",
+   "aliases": [
+    "Istros",
+    "Ancient Histria",
+    "Ancient Istros"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tanais",
+   "aliases": [
+    "Ancient Tanais"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Phanagoria",
+   "aliases": [
+    "Ancient Phanagoria"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Seuthopolis",
+   "aliases": [
+    "Ancient Seuthopolis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nicopolis ad Istrum",
+   "tier": 5
+  },
+  {
+   "answer": "Aventicum",
+   "aliases": [
+    "Ancient Aventicum"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Colonia Ulpia Traiana",
+   "aliases": [
+    "Xanten",
+    "Ancient Xanten"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gergovia",
+   "aliases": [
+    "Ancient Gergovia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Venta Icenorum",
+   "aliases": [
+    "Caistor St Edmund",
+    "Ancient Venta Icenorum"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Heuneburg",
+   "aliases": [
+    "Ancient Heuneburg"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Manching",
+   "aliases": [
+    "Ancient Manching"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Biskupin",
+   "aliases": [
+    "Ancient Biskupin"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lefkandi",
+   "aliases": [
+    "Ancient Lefkandi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Enkomi",
+   "aliases": [
+    "Ancient Enkomi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Amathus",
+   "aliases": [
+    "Ancient Amathus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Patara",
+   "aliases": [
+    "Ancient Patara"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Olympos",
+   "aliases": [
+    "Ancient Olympos"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Phaselis",
+   "aliases": [
+    "Ancient Phaselis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kaunos",
+   "aliases": [
+    "Caunus",
+    "Ancient Kaunos",
+    "Ancient Caunus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pinara",
+   "aliases": [
+    "Ancient Pinara"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Arykanda",
+   "aliases": [
+    "Ancient Arykanda"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Selge",
+   "aliases": [
+    "Ancient Selge"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Euromos",
+   "aliases": [
+    "Ancient Euromos"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Iasos",
+   "aliases": [
+    "Ancient Iasos"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Magnesia on the Maeander",
+   "tier": 5
+  },
+  {
+   "answer": "Colophon",
+   "aliases": [
+    "Ancient Colophon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Antioch of Pisidia",
+   "tier": 5
+  },
+  {
+   "answer": "Kanesh",
+   "aliases": [
+    "Kultepe",
+    "Ancient Kanesh",
+    "Ancient Kultepe"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Alacahöyük",
+   "aliases": [
+    "Ancient Alacahöyük"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kerkenes",
+   "aliases": [
+    "Ancient Kerkenes"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Arslantepe",
+   "aliases": [
+    "Ancient Arslantepe"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sam'al",
+   "aliases": [
+    "Zincirli",
+    "Ancient Sam'al",
+    "Ancient Zincirli"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tushpa",
+   "aliases": [
+    "Ancient Tushpa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Serjilla",
+   "aliases": [
+    "Dead Cities",
+    "Ancient Serjilla"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Resafa",
+   "aliases": [
+    "Sergiopolis",
+    "Ancient Resafa",
+    "Ancient Sergiopolis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Qatna",
+   "aliases": [
+    "Ancient Qatna"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Emar",
+   "aliases": [
+    "Ancient Emar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tell Brak",
+   "aliases": [
+    "Nagar",
+    "Ancient Tell Brak",
+    "Ancient Nagar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tell Halaf",
+   "aliases": [
+    "Guzana",
+    "Ancient Tell Halaf",
+    "Ancient Guzana"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Amrit",
+   "aliases": [
+    "Ancient Amrit"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ai",
+   "aliases": [
+    "Ancient Ai"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bethsaida",
+   "aliases": [
+    "Ancient Bethsaida"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Magdala",
+   "aliases": [
+    "Ancient Magdala"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gadara",
+   "aliases": [
+    "Umm Qais",
+    "Ancient Gadara"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shabwa",
+   "aliases": [
+    "Ancient Shabwa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Timna",
+   "aliases": [
+    "Ancient Timna"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sumhuram",
+   "aliases": [
+    "Ancient Sumhuram"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Qal'at al-Bahrain",
+   "aliases": [
+    "Ancient Qal'at al-Bahrain"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Girsu",
+   "aliases": [
+    "Telloh",
+    "Ancient Girsu",
+    "Ancient Telloh"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Umma",
+   "aliases": [
+    "Ancient Umma"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Larsa",
+   "aliases": [
+    "Ancient Larsa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Isin",
+   "aliases": [
+    "Ancient Isin"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sippar",
+   "aliases": [
+    "Ancient Sippar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shuruppak",
+   "aliases": [
+    "Ancient Shuruppak"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nuzi",
+   "aliases": [
+    "Ancient Nuzi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tepe Sialk",
+   "aliases": [
+    "Sialk",
+    "Ancient Tepe Sialk",
+    "Ancient Sialk"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bishapur",
+   "aliases": [
+    "Ancient Bishapur"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gur",
+   "aliases": [
+    "Ardashir-Khwarrah",
+    "Ancient Gur",
+    "Ancient Ardashir-Khwarrah"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Takht-e Soleyman",
+   "aliases": [
+    "Ancient Takht-e Soleyman"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hecatompylos",
+   "aliases": [
+    "Ancient Hecatompylos"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nisa",
+   "aliases": [
+    "Ancient Nisa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gonur Tepe",
+   "aliases": [
+    "Ancient Gonur Tepe"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Penjikent",
+   "aliases": [
+    "Panjakent",
+    "Ancient Penjikent",
+    "Ancient Panjakent"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Otrar",
+   "aliases": [
+    "Ancient Otrar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chanhudaro",
+   "aliases": [
+    "Ancient Chanhudaro"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kot Diji",
+   "aliases": [
+    "Ancient Kot Diji"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kaushambi",
+   "aliases": [
+    "Ancient Kaushambi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shravasti",
+   "aliases": [
+    "Ancient Shravasti"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Muziris",
+   "aliases": [
+    "Ancient Muziris"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Arikamedu",
+   "aliases": [
+    "Ancient Arikamedu"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Poompuhar",
+   "aliases": [
+    "Kaveripattinam",
+    "Ancient Poompuhar",
+    "Ancient Kaveripattinam"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mandu",
+   "aliases": [
+    "Ancient Mandu"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Champaner",
+   "aliases": [
+    "Ancient Champaner"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sri Ksetra",
+   "aliases": [
+    "Ancient Sri Ksetra"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sambor Prei Kuk",
+   "tier": 5
+  },
+  {
+   "answer": "Si Satchanalai",
+   "aliases": [
+    "Ancient Si Satchanalai"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Oc Eo",
+   "aliases": [
+    "Ancient Oc Eo"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Trowulan",
+   "aliases": [
+    "Ancient Trowulan"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Niya",
+   "aliases": [
+    "Ancient Niya"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tongwancheng",
+   "aliases": [
+    "Ancient Tongwancheng"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shimao",
+   "aliases": [
+    "Ancient Shimao"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Taosi",
+   "aliases": [
+    "Ancient Taosi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Heijō-kyō",
+   "aliases": [
+    "Nara",
+    "Ancient Heijō-kyō",
+    "Ancient Nara"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Leluh",
+   "aliases": [
+    "Ancient Leluh"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ekron",
+   "aliases": [
+    "Tel Miqne",
+    "Ancient Ekron"
+   ],
+   "tier": 5,
+   "lore": "A Philistine city that in the 7th century BC pressed olive oil on an industrial scale."
+  },
+  {
+   "answer": "Inwa",
+   "aliases": [
+    "Ava",
+    "Ancient Inwa",
+    "Ancient Ava"
+   ],
+   "tier": 5,
+   "lore": "Capital of Burmese kings on and off from 1365 to 1842; Europeans called their kingdom Ava."
+  },
+  {
+   "answer": "Dara",
+   "aliases": [
+    "Anastasiopolis",
+    "Daras",
+    "Ancient Dara",
+    "Ancient Anastasiopolis",
+    "Ancient Daras"
+   ],
+   "tier": 5,
+   "lore": "A Roman frontier fortress city, founded around 505 to face the Persians."
+  },
+  {
+   "answer": "Nora",
+   "aliases": [
+    "Ancient Nora"
+   ],
+   "tier": 5,
+   "lore": "The Nora Stone, found here, is thought to carry the oldest written mention of Sardinia."
+  },
+  {
+   "answer": "Valeriana",
+   "aliases": [
+    "Ancient Valeriana"
+   ],
+   "tier": 5,
+   "lore": "Announced in 2024, this Maya city in Campeche was spotted in lidar data gathered to survey the forest."
+  },
+  {
+   "answer": "Peñico",
+   "aliases": [
+    "Ancient Peñico"
+   ],
+   "tier": 5,
+   "lore": "Unveiled in 2025, this city in Peru's Supe valley was founded about 3,500 years ago."
+  },
+  {
+   "answer": "Upano Valley",
+   "aliases": [
+    "Upano",
+    "Kilamope",
+    "Sangay",
+    "Ancient Upano Valley",
+    "Ancient Upano",
+    "Ancient Kilamope",
+    "Ancient Sangay"
+   ],
+   "tier": 5,
+   "lore": "In 2024 lidar revealed towns, plazas and long straight roads in the Ecuadorian Amazon, begun around 500 BC."
+  },
+  {
+   "answer": "Tugunbulak",
+   "aliases": [
+    "Ancient Tugunbulak"
+   ],
+   "tier": 5,
+   "lore": "A medieval highland city in Uzbekistan's mountains, mapped by drone-borne lidar and announced in 2024."
+  },
+  {
+   "answer": "Keeladi",
+   "aliases": [
+    "Keezhadi",
+    "Keeladi excavation",
+    "Ancient Keeladi",
+    "Ancient Keezhadi"
+   ],
+   "tier": 5,
+   "lore": "A Sangam-age town on the Vaigai river in Tamil Nadu, dug since 2015 and dated by its excavators to about the 6th century BC."
+  },
+  {
+   "answer": "Ocomtún",
+   "aliases": [
+    "Ancient Ocomtún"
+   ],
+   "tier": 5,
+   "lore": "A Maya city found in 2023 in the forests of Campeche; its name means 'stone column'."
+  },
+  {
+   "answer": "al-Natah",
+   "aliases": [
+    "Natah",
+    "Ancient al-Natah",
+    "Ancient Natah"
+   ],
+   "tier": 5,
+   "lore": "A walled town of about 2400 BC in the Khaybar oasis of Arabia, announced in 2024."
+  },
+  {
+   "answer": "Cổ Loa",
+   "aliases": [
+    "Cổ Loa Citadel",
+    "Ancient Cổ Loa"
+   ],
+   "tier": 5,
+   "lore": "Its spiral of earthen walls, built in the 3rd century BC, made it Vietnam's first fortified capital."
+  },
+  {
+   "answer": "Hoa Lư",
+   "aliases": [
+    "Ancient Hoa Lư"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Old Oyo",
+   "aliases": [
+    "Oyo-Ile",
+    "Katunga",
+    "Ancient Oyo-Ile",
+    "Ancient Katunga"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mahasthangarh",
+   "aliases": [
+    "Pundranagara",
+    "Ancient Mahasthangarh",
+    "Ancient Pundranagara"
+   ],
+   "tier": 5,
+   "lore": "Ancient Pundranagara, the oldest known city site in Bangladesh."
+  },
+  {
+   "answer": "Wari-Bateshwar",
+   "aliases": [
+    "Ancient Wari-Bateshwar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gaur",
+   "aliases": [
+    "Gauda",
+    "Lakhnauti",
+    "Ancient Gaur",
+    "Ancient Gauda",
+    "Ancient Lakhnauti"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Halebidu",
+   "aliases": [
+    "Dorasamudra",
+    "Halebid",
+    "Ancient Halebidu",
+    "Ancient Dorasamudra",
+    "Ancient Halebid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gangaikonda Cholapuram",
+   "aliases": [
+    "Ancient Gangaikonda Cholapuram"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nagarjunakonda",
+   "aliases": [
+    "Vijayapuri",
+    "Ancient Nagarjunakonda",
+    "Ancient Vijayapuri"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Banawali",
+   "aliases": [
+    "Ancient Banawali"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sisupalgarh",
+   "aliases": [
+    "Ancient Sisupalgarh"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ahichchhatra",
+   "aliases": [
+    "Ancient Ahichchhatra"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Daulatabad",
+   "aliases": [
+    "Devagiri",
+    "Ancient Daulatabad",
+    "Ancient Devagiri"
+   ],
+   "tier": 5,
+   "lore": "In 1327 Muhammad bin Tughlaq made Delhi's people move here, then let them go back."
+  },
+  {
+   "answer": "Tughlaqabad",
+   "aliases": [
+    "Ancient Tughlaqabad"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Guge",
+   "aliases": [
+    "Tsaparang",
+    "Ancient Guge",
+    "Ancient Tsaparang"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Panlongcheng",
+   "aliases": [
+    "Ancient Panlongcheng"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fujiwara-kyō",
+   "aliases": [
+    "Ancient Fujiwara-kyō"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yoshinogari",
+   "aliases": [
+    "Ancient Yoshinogari"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bujang Valley",
+   "aliases": [
+    "Sungai Batu",
+    "Lembah Bujang",
+    "Ancient Bujang Valley"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Beikthano",
+   "aliases": [
+    "Ancient Beikthano"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Halin",
+   "aliases": [
+    "Halingyi",
+    "Ancient Halin",
+    "Ancient Halingyi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Avdat",
+   "aliases": [
+    "Oboda",
+    "Ovdat",
+    "Ancient Avdat",
+    "Ancient Oboda",
+    "Ancient Ovdat"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Borsippa",
+   "aliases": [
+    "Birs Nimrud",
+    "Ancient Borsippa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Istakhr",
+   "aliases": [
+    "Ancient Istakhr"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Konye-Urgench",
+   "aliases": [
+    "Kunya-Urgench",
+    "Old Urgench",
+    "Gurganj",
+    "Ancient Konye-Urgench",
+    "Ancient Kunya-Urgench",
+    "Ancient Gurganj"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Balasagun",
+   "aliases": [
+    "Burana",
+    "Ancient Balasagun",
+    "Ancient Burana"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ordu-Baliq",
+   "aliases": [
+    "Karabalgasun",
+    "Ancient Ordu-Baliq",
+    "Ancient Karabalgasun"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dedan",
+   "aliases": [
+    "Dadan",
+    "Ancient Dedan",
+    "Ancient Dadan"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Alexandria Troas",
+   "aliases": [
+    "Ancient Alexandria Troas"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Stagira",
+   "aliases": [
+    "Ancient Stagira"
+   ],
+   "tier": 5,
+   "lore": "Aristotle's birthplace."
+  },
+  {
+   "answer": "Eretria",
+   "aliases": [
+    "Ancient Eretria"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mantinea",
+   "aliases": [
+    "Ancient Mantinea"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tegea",
+   "aliases": [
+    "Ancient Tegea"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sicyon",
+   "aliases": [
+    "Sikyon",
+    "Ancient Sicyon",
+    "Ancient Sikyon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Orchomenos",
+   "aliases": [
+    "Orchomenus",
+    "Ancient Orchomenos",
+    "Ancient Orchomenus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pavlopetri",
+   "aliases": [
+    "Ancient Pavlopetri"
+   ],
+   "tier": 5,
+   "lore": "Often called the oldest submerged town known, it lies in a few metres of water off southern Greece."
+  },
+  {
+   "answer": "Perperikon",
+   "aliases": [
+    "Ancient Perperikon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Arkaim",
+   "aliases": [
+    "Ancient Arkaim"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cannae",
+   "aliases": [
+    "Ancient Cannae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Thapsus",
+   "aliases": [
+    "Ancient Thapsus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aizanoi",
+   "aliases": [
+    "Aezani",
+    "Ancient Aizanoi",
+    "Ancient Aezani"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tharros",
+   "aliases": [
+    "Ancient Tharros"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Caerwent",
+   "aliases": [
+    "Venta Silurum",
+    "Ancient Caerwent"
+   ],
+   "tier": 5,
+   "lore": "Its Roman town walls are among the best preserved in northern Europe."
+  },
+  {
+   "answer": "Old Sarum",
+   "aliases": [
+    "Sorviodunum",
+    "Ancient Sorviodunum"
+   ],
+   "tier": 5,
+   "lore": "The first Salisbury, on an Iron Age hill fort, abandoned in the 13th century. Until 1832 its empty hill still sent two MPs to Parliament."
+  },
+  {
+   "answer": "Aztec Ruins",
+   "aliases": [
+    "Ancient Aztec Ruins"
+   ],
+   "tier": 5,
+   "lore": "Nothing to do with the Aztecs: settlers misnamed these Ancestral Puebloan ruins in New Mexico."
+  },
+  {
+   "answer": "Bandelier",
+   "aliases": [
+    "Ancient Bandelier"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wupatki",
+   "aliases": [
+    "Ancient Wupatki"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pecos",
+   "aliases": [
+    "Pecos Pueblo",
+    "Cicuye",
+    "Ancient Pecos",
+    "Ancient Cicuye"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cacaxtla",
+   "aliases": [
+    "Ancient Cacaxtla"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "La Quemada",
+   "aliases": [
+    "Ancient La Quemada"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cempoala",
+   "aliases": [
+    "Zempoala",
+    "Ancient Cempoala",
+    "Ancient Zempoala"
+   ],
+   "tier": 5,
+   "lore": "The Totonac city where Cortés found his first allies in 1519."
+  },
+  {
+   "answer": "Becan",
+   "aliases": [
+    "Ancient Becan"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kohunlich",
+   "aliases": [
+    "Ancient Kohunlich"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dzibanché",
+   "aliases": [
+    "Ancient Dzibanché"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Takalik Abaj",
+   "aliases": [
+    "Ancient Takalik Abaj"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Túcume",
+   "aliases": [
+    "Valley of the Pyramids",
+    "Ancient Túcume"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Samaipata",
+   "aliases": [
+    "El Fuerte de Samaipata",
+    "Ancient Samaipata"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pucará de Tilcara",
+   "aliases": [
+    "Tilcara",
+    "Ancient Tilcara"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Quilmes",
+   "aliases": [
+    "Ruins of Quilmes",
+    "Ancient Quilmes"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ingapirca",
+   "aliases": [
+    "Ancient Ingapirca"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jarlshof",
+   "aliases": [
+    "Ancient Jarlshof"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tashbulak",
+   "aliases": [
+    "Ancient Tashbulak"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sybaris",
+   "aliases": [
+    "Ancient Sybaris"
+   ],
+   "tier": 6,
+   "lore": "So famed for luxury that we still call pleasure-seekers sybarites. Legend says it banned roosters, to protect its sleep."
+  },
+  {
+   "answer": "Ani",
+   "aliases": [
+    "Ancient Ani"
+   ],
+   "tier": 6,
+   "lore": "A medieval capital of Armenia, called the city of a thousand and one churches. Its ruins stand on Turkey's border with Armenia."
+  },
+  {
+   "answer": "Nan Madol",
+   "aliases": [
+    "Ancient Nan Madol"
+   ],
+   "tier": 6,
+   "lore": "Dozens of artificial islets off Pohnpei in the Pacific, built of basalt columns. Legend says two sorcerers made the stones fly there."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Atlantis",
+   "aliases": [
+    "Lost City of Atlantis",
+    "Ancient Atlantis"
+   ],
+   "reason": "A legend, first told by Plato."
+  },
+  {
+   "answer": "El Dorado",
+   "aliases": [
+    "City of Gold",
+    "Ancient El Dorado"
+   ],
+   "reason": "A legend of a gilded king that grew into a city of gold. No one ever found it."
+  },
+  {
+   "answer": "Camelot",
+   "aliases": [
+    "Avalon",
+    "Lyonesse",
+    "Ancient Camelot",
+    "Ancient Avalon",
+    "Ancient Lyonesse"
+   ],
+   "reason": "King Arthur's court belongs to legend."
+  },
+  {
+   "answer": "Ys",
+   "aliases": [
+    "Kitezh",
+    "Vineta",
+    "Lemuria",
+    "Mu",
+    "Hy-Brasil",
+    "Thule",
+    "Shambhala",
+    "Agartha",
+    "Zerzura",
+    "Paititi",
+    "Lost City of Z",
+    "Z",
+    "Kumari Kandam",
+    "Ancient Ys",
+    "Ancient Kitezh",
+    "Ancient Vineta",
+    "Ancient Lemuria",
+    "Ancient Mu",
+    "Ancient Hy-Brasil",
+    "Ancient Thule",
+    "Ancient Shambhala",
+    "Ancient Agartha",
+    "Ancient Zerzura",
+    "Ancient Paititi",
+    "Ancient Kumari Kandam"
+   ],
+   "reason": "A place of legend, never found."
+  },
+  {
+   "answer": "Ubar",
+   "aliases": [
+    "Iram",
+    "Iram of the Pillars",
+    "Ancient Ubar",
+    "Ancient Iram"
+   ],
+   "reason": "A lost city of legend, though a desert site in Oman has been claimed for it."
+  },
+  {
+   "answer": "Ciudad Blanca",
+   "aliases": [
+    "White City",
+    "City of the Monkey God",
+    "Ancient Ciudad Blanca",
+    "Ancient White City"
+   ],
+   "reason": "A legend, though ruins found in the Honduran jungle have been linked to it."
+  },
+  {
+   "answer": "Tartessos",
+   "aliases": [
+    "Tartessus",
+    "Ancient Tartessos",
+    "Ancient Tartessus"
+   ],
+   "reason": "Its people were real, but their city has never been found."
+  },
+  {
+   "answer": "Sodom",
+   "aliases": [
+    "Gomorrah",
+    "Sodom and Gomorrah",
+    "Ancient Sodom",
+    "Ancient Gomorrah"
+   ],
+   "reason": "A city of the Bible whose site has never been firmly identified."
+  },
+  {
+   "answer": "Tower of Babel",
+   "reason": "A tower of legend, though the city it stood in is real."
+  },
+  {
+   "answer": "Dwarka",
+   "aliases": [
+    "Ancient Dwarka"
+   ],
+   "reason": "Still a living city. Its drowned forerunner belongs to legend."
+  },
+  {
+   "answer": "R'lyeh",
+   "aliases": [
+    "Kadath",
+    "Innsmouth",
+    "Arkham",
+    "Nameless City"
+   ],
+   "reason": "From H. P. Lovecraft's stories, not from history."
+  },
+  {
+   "answer": "Sarnath",
+   "aliases": [
+    "Ancient Sarnath"
+   ],
+   "reason": "A real Buddhist holy place in India, and a doomed city in H. P. Lovecraft's stories. Neither is a ruined ancient city."
+  },
+  {
+   "answer": "Minas Tirith",
+   "aliases": [
+    "Gondor",
+    "Asgard",
+    "Rivendell",
+    "Wakanda",
+    "Gotham",
+    "Shangri-La",
+    "King's Landing",
+    "Valyria",
+    "Old Valyria",
+    "Ancient Minas Tirith",
+    "Ancient Gondor",
+    "Ancient Asgard",
+    "Ancient Rivendell",
+    "Ancient Wakanda",
+    "Ancient Gotham",
+    "Ancient Shangri-La",
+    "Ancient King's Landing",
+    "Ancient Valyria",
+    "Ancient Old Valyria"
+   ],
+   "reason": "A city of fiction."
+  },
+  {
+   "answer": "Rome",
+   "aliases": [
+    "Athens",
+    "Jerusalem",
+    "Damascus",
+    "Aleppo",
+    "Alexandria",
+    "Cairo",
+    "Constantinople",
+    "Istanbul",
+    "Byzantium",
+    "Thessaloniki",
+    "Syracuse",
+    "Naples",
+    "Marseille",
+    "Antioch",
+    "Sidon",
+    "Beirut",
+    "Gaza",
+    "Tunis",
+    "Varanasi",
+    "Xi'an",
+    "Beijing",
+    "Luoyang",
+    "Cusco",
+    "Cuzco",
+    "Quito",
+    "Mexico City",
+    "Cholula",
+    "Ollantaytambo",
+    "London",
+    "York",
+    "Bath",
+    "Trier",
+    "Mérida",
+    "Tarragona",
+    "Split",
+    "Plovdiv",
+    "Cologne",
+    "Samarkand",
+    "Bukhara",
+    "Timbuktu",
+    "Djenné",
+    "Sana'a",
+    "Baghdad",
+    "Mosul",
+    "Erbil",
+    "Hamadan",
+    "Ecbatana",
+    "Kyoto",
+    "Gyeongju",
+    "Halicarnassus",
+    "Bodrum",
+    "Smyrna",
+    "Izmir",
+    "Rhodes",
+    "Lalibela",
+    "Basel",
+    "Ancient Rome",
+    "Ancient Athens",
+    "Ancient Alexandria",
+    "Ancient Jerusalem",
+    "Heian-kyō",
+    "Heian",
+    "Ayodhya",
+    "Patna",
+    "Budapest",
+    "Lutetia",
+    "Paris",
+    "Camulodunum",
+    "Colchester",
+    "Eboracum",
+    "Aquae Sulis",
+    "Deva",
+    "Chester",
+    "Kanchipuram",
+    "Madurai",
+    "Ujjain",
+    "Mathura",
+    "Balkh",
+    "Herat",
+    "Ghazni",
+    "Khiva",
+    "Ancient Damascus",
+    "Ancient Aleppo",
+    "Ancient Cairo",
+    "Ancient Constantinople",
+    "Ancient Istanbul",
+    "Ancient Byzantium",
+    "Ancient Thessaloniki",
+    "Ancient Syracuse",
+    "Ancient Naples",
+    "Ancient Marseille",
+    "Ancient Antioch",
+    "Ancient Sidon",
+    "Ancient Beirut",
+    "Ancient Gaza",
+    "Ancient Tunis",
+    "Ancient Varanasi",
+    "Ancient Xi'an",
+    "Ancient Beijing",
+    "Ancient Luoyang",
+    "Ancient Cusco",
+    "Ancient Cuzco",
+    "Ancient Quito",
+    "Ancient Mexico City",
+    "Ancient Cholula",
+    "Ancient Ollantaytambo",
+    "Ancient London",
+    "Ancient York",
+    "Ancient Bath",
+    "Ancient Trier",
+    "Ancient Mérida",
+    "Ancient Tarragona",
+    "Ancient Split",
+    "Ancient Plovdiv",
+    "Ancient Cologne",
+    "Ancient Samarkand",
+    "Ancient Bukhara",
+    "Ancient Timbuktu",
+    "Ancient Djenné",
+    "Ancient Sana'a",
+    "Ancient Baghdad",
+    "Ancient Mosul",
+    "Ancient Erbil",
+    "Ancient Hamadan",
+    "Ancient Ecbatana",
+    "Ancient Kyoto",
+    "Ancient Gyeongju",
+    "Ancient Halicarnassus",
+    "Ancient Bodrum",
+    "Ancient Smyrna",
+    "Ancient Izmir",
+    "Ancient Rhodes",
+    "Ancient Lalibela",
+    "Ancient Basel",
+    "Ancient Heian-kyō",
+    "Ancient Heian",
+    "Ancient Ayodhya",
+    "Ancient Patna",
+    "Ancient Budapest",
+    "Ancient Lutetia",
+    "Ancient Paris",
+    "Ancient Camulodunum",
+    "Ancient Colchester",
+    "Ancient Eboracum",
+    "Ancient Aquae Sulis",
+    "Ancient Deva",
+    "Ancient Chester",
+    "Ancient Kanchipuram",
+    "Ancient Madurai",
+    "Ancient Ujjain",
+    "Ancient Mathura",
+    "Ancient Balkh",
+    "Ancient Herat",
+    "Ancient Ghazni",
+    "Ancient Khiva"
+   ],
+   "reason": "Still a living city, ruins and all."
+  },
+  {
+   "answer": "Stonehenge",
+   "aliases": [
+    "Avebury",
+    "Newgrange",
+    "Carnac",
+    "Gobekli Tepe",
+    "Nazca Lines",
+    "Borobudur",
+    "Prambanan",
+    "Colosseum",
+    "Parthenon",
+    "Acropolis",
+    "Pantheon",
+    "Roman Forum",
+    "Hadrian's Wall",
+    "Great Wall of China",
+    "Great Wall",
+    "Terracotta Army",
+    "Taj Mahal",
+    "Alhambra",
+    "Ajanta",
+    "Ellora",
+    "Sanchi",
+    "Mount Nemrut",
+    "Abu Simbel",
+    "Karnak",
+    "Luxor Temple",
+    "Philae",
+    "Dendera",
+    "Edfu",
+    "Kom Ombo",
+    "Deir el-Bahari",
+    "My Son",
+    "Ta Prohm",
+    "Hadrian's Villa",
+    "Moray",
+    "Sphinx",
+    "Great Sphinx",
+    "Tara",
+    "Hill of Tara",
+    "Ancient Stonehenge",
+    "Ancient Avebury",
+    "Ancient Newgrange",
+    "Ancient Carnac",
+    "Ancient Gobekli Tepe",
+    "Ancient Nazca Lines",
+    "Ancient Borobudur",
+    "Ancient Prambanan",
+    "Ancient Colosseum",
+    "Ancient Parthenon",
+    "Ancient Acropolis",
+    "Ancient Pantheon",
+    "Ancient Roman Forum",
+    "Ancient Hadrian's Wall",
+    "Ancient Great Wall",
+    "Ancient Terracotta Army",
+    "Ancient Taj Mahal",
+    "Ancient Alhambra",
+    "Ancient Ajanta",
+    "Ancient Ellora",
+    "Ancient Sanchi",
+    "Ancient Mount Nemrut",
+    "Ancient Abu Simbel",
+    "Ancient Karnak",
+    "Ancient Luxor Temple",
+    "Ancient Philae",
+    "Ancient Dendera",
+    "Ancient Edfu",
+    "Ancient Kom Ombo",
+    "Ancient Deir el-Bahari",
+    "Ancient My Son",
+    "Ancient Ta Prohm",
+    "Ancient Hadrian's Villa",
+    "Ancient Moray",
+    "Ancient Sphinx",
+    "Ancient Great Sphinx",
+    "Ancient Tara"
+   ],
+   "reason": "A monument or temple, not a city."
+  },
+  {
+   "answer": "Giza",
+   "aliases": [
+    "Pyramids",
+    "Pyramids of Giza",
+    "Ancient Giza",
+    "Ancient Pyramids"
+   ],
+   "reason": "Giza is a busy living city, and its pyramids stand in a burial ground."
+  },
+  {
+   "answer": "Hanging Gardens of Babylon",
+   "aliases": [
+    "Hanging Gardens",
+    "Colossus of Rhodes",
+    "Lighthouse of Alexandria",
+    "Pharos",
+    "Great Pyramid",
+    "Great Pyramid of Giza",
+    "Temple of Artemis",
+    "Statue of Zeus",
+    "Mausoleum of Halicarnassus",
+    "Seven Wonders",
+    "Ancient Hanging Gardens",
+    "Ancient Pharos",
+    "Ancient Great Pyramid",
+    "Ancient Seven Wonders"
+   ],
+   "reason": "A wonder of the ancient world, not a city."
+  },
+  {
+   "answer": "Masada",
+   "aliases": [
+    "Sacsayhuaman",
+    "Vindolanda",
+    "Housesteads",
+    "Maiden Castle",
+    "Herodium",
+    "Krak des Chevaliers",
+    "Ancient Masada",
+    "Ancient Sacsayhuaman",
+    "Ancient Vindolanda",
+    "Ancient Housesteads",
+    "Ancient Maiden Castle",
+    "Ancient Herodium"
+   ],
+   "reason": "A fortress, not a city."
+  },
+  {
+   "answer": "Olympia",
+   "aliases": [
+    "Ancient Olympia"
+   ],
+   "reason": "A sanctuary of the gods and home of the Games, never a city in its own right."
+  },
+  {
+   "answer": "Nalanda",
+   "aliases": [
+    "Vikramashila",
+    "Somapura",
+    "Paharpur",
+    "Odantapuri",
+    "Ancient Nalanda",
+    "Ancient Vikramashila",
+    "Ancient Somapura",
+    "Ancient Paharpur",
+    "Ancient Odantapuri"
+   ],
+   "reason": "A great Buddhist monastery and university, not a city."
+  },
+  {
+   "answer": "L'Anse aux Meadows",
+   "reason": "A Norse camp of a few buildings, not a city."
+  },
+  {
+   "answer": "Easter Island",
+   "aliases": [
+    "Rapa Nui",
+    "Ancient Easter Island",
+    "Ancient Rapa Nui"
+   ],
+   "reason": "An island famous for its statues, not a city."
+  },
+  {
+   "answer": "Pripyat",
+   "aliases": [
+    "Chernobyl",
+    "Kolmanskop",
+    "Hashima",
+    "Battleship Island",
+    "Bodie",
+    "Centralia",
+    "Varosha",
+    "Kayakoy",
+    "Belchite",
+    "Fatehpur Sikri",
+    "Birka",
+    "Hedeby",
+    "Dunwich",
+    "Mystras",
+    "Mistra",
+    "Medina Azahara",
+    "Madinat al-Zahra",
+    "Old Goa",
+    "Ancient Pripyat",
+    "Ancient Chernobyl",
+    "Ancient Kolmanskop",
+    "Ancient Hashima",
+    "Ancient Battleship Island",
+    "Ancient Bodie",
+    "Ancient Centralia",
+    "Ancient Varosha",
+    "Ancient Kayakoy",
+    "Ancient Belchite",
+    "Ancient Fatehpur Sikri",
+    "Ancient Birka",
+    "Ancient Hedeby",
+    "Ancient Dunwich",
+    "Ancient Mystras",
+    "Ancient Mistra",
+    "Ancient Medina Azahara",
+    "Ancient Madinat al-Zahra",
+    "Ancient Old Goa"
+   ],
+   "reason": "Built or abandoned too late to count as ancient here."
+  },
+  {
+   "answer": "Maya",
+   "aliases": [
+    "Mayans",
+    "Inca",
+    "Incas",
+    "Aztec",
+    "Aztecs",
+    "Sumer",
+    "Sumerians",
+    "Mesopotamia",
+    "Indus Valley",
+    "Indus Valley Civilisation",
+    "Assyria",
+    "Babylonia",
+    "Akkadian Empire",
+    "Egypt",
+    "Ancient Egypt",
+    "Ancient Greece",
+    "Etruscans",
+    "Phoenicia",
+    "Persia",
+    "Persian Empire",
+    "Roman Empire",
+    "Nubia",
+    "Kush",
+    "Olmec",
+    "Olmecs",
+    "Minoans",
+    "Mycenaeans",
+    "Hittites",
+    "Khmer Empire",
+    "Mali Empire",
+    "Dilmun",
+    "Nabataeans",
+    "Toltecs",
+    "Zapotecs",
+    "Romans",
+    "Greeks",
+    "Carthaginians",
+    "Egyptians",
+    "Khmer",
+    "Moche",
+    "Chimú",
+    "Ghana",
+    "Ghana Empire",
+    "Mali",
+    "Songhai",
+    "Aksumites",
+    "Bactria",
+    "Kemet",
+    "Ancient Maya",
+    "Ancient Mayans",
+    "Ancient Inca",
+    "Ancient Incas",
+    "Ancient Aztec",
+    "Ancient Aztecs",
+    "Ancient Sumer",
+    "Ancient Sumerians",
+    "Ancient Mesopotamia",
+    "Ancient Indus Valley",
+    "Ancient Assyria",
+    "Ancient Babylonia",
+    "Ancient Etruscans",
+    "Ancient Phoenicia",
+    "Ancient Persia",
+    "Ancient Nubia",
+    "Ancient Kush",
+    "Ancient Olmec",
+    "Ancient Olmecs",
+    "Ancient Minoans",
+    "Ancient Mycenaeans",
+    "Ancient Hittites",
+    "Ancient Dilmun",
+    "Ancient Nabataeans",
+    "Ancient Toltecs",
+    "Ancient Zapotecs",
+    "Ancient Romans",
+    "Ancient Greeks",
+    "Ancient Carthaginians",
+    "Ancient Egyptians",
+    "Ancient Khmer",
+    "Ancient Moche",
+    "Ancient Chimú",
+    "Ancient Ghana",
+    "Ancient Mali",
+    "Ancient Songhai",
+    "Ancient Aksumites",
+    "Ancient Bactria",
+    "Ancient Kemet",
+    "Ancient Africa",
+    "Ancient Asia",
+    "Ancient Europe",
+    "Ancient Mexico",
+    "Ancient Nigeria",
+    "Ancient Spain",
+    "Ancient Italy",
+    "Ancient Russia",
+    "Ancient Syria",
+    "Ancient Turkey",
+    "Ancient Anatolia",
+    "Ancient Cambodia",
+    "Ancient Yemen",
+    "Ancient Libya",
+    "Ancient Tunisia",
+    "Ancient Jordan",
+    "Ancient Thailand",
+    "Ancient Indonesia",
+    "Ancient Afghanistan",
+    "Ancient Pakistan",
+    "Ancient Sri Lanka",
+    "Ancient Bolivia",
+    "Ancient Colombia",
+    "Ancient Guatemala",
+    "Ancient Ireland",
+    "Ancient Scotland",
+    "Ancient America",
+    "Ancient Americas",
+    "Ancient China",
+    "Ancient Japan",
+    "Ancient Korea",
+    "Ancient India",
+    "Ancient Iraq",
+    "Ancient Iran",
+    "Ancient Israel",
+    "Ancient Lebanon",
+    "Ancient Sudan",
+    "Ancient Britain",
+    "Ancient France",
+    "Ancient Germany",
+    "Ancient Gaul",
+    "Ancient Arabia",
+    "Ancient Ethiopia",
+    "Ancient Peru",
+    "Ancient Vietnam"
+   ],
+   "reason": "A civilisation, people or land, not a city. Name one of its cities."
+  },
+  {
+   "answer": "Lost City",
+   "aliases": [
+    "Ancient Lost City",
+    "Ancient City",
+    "Ancient cities",
+    "Ancient Ruins",
+    "Ruins",
+    "Ruined city"
+   ],
+   "reason": "Many cities have been lost. Name one."
+  },
+  {
+   "answer": "Aztlan",
+   "aliases": [
+    "Ancient Aztlan"
+   ],
+   "reason": "The Aztecs' homeland of legend, never found."
+  },
+  {
+   "answer": "Valley of the Kings",
+   "aliases": [
+    "Valley of the Queens",
+    "Saqqara",
+    "Sakkara",
+    "Dahshur",
+    "Sutton Hoo",
+    "Necropolis",
+    "Sipán",
+    "Ancient Saqqara",
+    "Ancient Sakkara",
+    "Ancient Dahshur",
+    "Ancient Sutton Hoo",
+    "Ancient Necropolis",
+    "Ancient Sipán"
+   ],
+   "reason": "A burial ground, not a city."
+  },
+  {
+   "answer": "Dodona",
+   "aliases": [
+    "Didyma",
+    "Branchidae",
+    "Ancient Dodona",
+    "Ancient Didyma",
+    "Ancient Branchidae"
+   ],
+   "reason": "An oracle of the gods, never a city in its own right."
+  },
+  {
+   "answer": "Cibola",
+   "aliases": [
+    "Seven Cities of Gold",
+    "Seven Cities of Cibola",
+    "Quivira",
+    "Ancient Cibola",
+    "Ancient Quivira"
+   ],
+   "reason": "Coronado went looking in 1540 and 1541 and found farming villages, with no gold at all."
+  },
+  {
+   "answer": "Indraprastha",
+   "aliases": [
+    "Indraprasth",
+    "Ancient Indraprastha",
+    "Ancient Indraprasth"
+   ],
+   "reason": "The Pandavas' city in the Mahabharata. Some place it under Delhi's Old Fort, but that is unproven."
+  },
+  {
+   "answer": "Clonmacnoise",
+   "aliases": [
+    "Glendalough",
+    "Lindisfarne",
+    "Iona",
+    "Jarrow",
+    "Skellig Michael",
+    "Ancient Clonmacnoise",
+    "Ancient Glendalough",
+    "Ancient Lindisfarne",
+    "Ancient Iona",
+    "Ancient Jarrow",
+    "Ancient Skellig Michael"
+   ],
+   "reason": "A monastery, not a city."
+  }
+ ],
+ "decoys": [
+  "Suva",
+  "Cuba",
+  "Guyana",
+  "Malta"
+ ],
+ "section": "World"
+}

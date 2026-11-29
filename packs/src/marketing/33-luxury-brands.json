@@ -1,0 +1,2835 @@
+{
+ "id": "marketing-luxury-brands",
+ "text": "Name a luxury fashion house.",
+ "category": "misc",
+ "flavor": "Silk, leather and a price tag that could raise a sunken city. The deep is dressed to the nines.",
+ "rules": "Any high-end fashion, leather goods, jewellery or watch house, by its brand name or its founder's.",
+ "answers": [
+  {
+   "answer": "Gucci",
+   "aliases": [
+    "Guccio Gucci",
+    "Guci",
+    "Gucchi",
+    "House of Gucci"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Louis Vuitton",
+   "aliases": [
+    "LV",
+    "Vuitton",
+    "Louis Vitton",
+    "Luis Vuitton",
+    "Louis Viton",
+    "Louis Vutton",
+    "Louie Vuitton",
+    "Louis Vuiton",
+    "Lewis Vuitton",
+    "Louie V",
+    "LVMH"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Chanel",
+   "aliases": [
+    "Coco Chanel",
+    "Channel",
+    "Gabrielle Chanel",
+    "Chanell",
+    "House of Chanel",
+    "Chanel No 5"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Prada",
+   "aliases": [
+    "Miu Miu",
+    "Pradda",
+    "Prada Milano"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Versace",
+   "aliases": [
+    "Gianni Versace",
+    "Donatella Versace",
+    "Versachi",
+    "Versarche",
+    "Versace Jeans"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dior",
+   "aliases": [
+    "Christian Dior",
+    "Dior Homme",
+    "Christian Diore",
+    "House of Dior",
+    "Miss Dior"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Armani",
+   "aliases": [
+    "Giorgio Armani",
+    "Emporio Armani",
+    "Armani Exchange",
+    "Georgio Armani",
+    "Giorgio Armani Privé",
+    "Armani Privé"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hermes",
+   "aliases": [
+    "Hermes Paris",
+    "Ermes",
+    "Air-mez",
+    "Hermes Birkin",
+    "Birkin",
+    "Birkin bag",
+    "Kelly bag"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Burberry",
+   "aliases": [
+    "Burberrys",
+    "Burbury",
+    "Burberry London",
+    "Burberry check",
+    "Burberry trench"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yves Saint Laurent",
+   "aliases": [
+    "YSL",
+    "Saint Laurent",
+    "Saint Laurent Paris",
+    "Yves St Laurent",
+    "YSL Beauty"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Givenchy",
+   "aliases": [
+    "Hubert de Givenchy",
+    "Givenchey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Balenciaga",
+   "aliases": [
+    "Cristobal Balenciaga",
+    "Balenciagga",
+    "Balenciaga Paris"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fendi",
+   "aliases": [
+    "Fendi Baguette",
+    "Fendy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dolce & Gabbana",
+   "aliases": [
+    "D&G",
+    "Dolce Gabbana",
+    "Dolce",
+    "Dolce n Gabbana",
+    "Dolce and Gabana"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Valentino",
+   "aliases": [
+    "Valentino Garavani",
+    "Valentino Rockstud"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cartier",
+   "aliases": [
+    "Cartier Paris",
+    "Love bracelet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tiffany",
+   "aliases": [
+    "Tiffany & Co",
+    "Tiffanys",
+    "Tiffanys and Co"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rolex",
+   "aliases": [
+    "Rolex watches",
+    "Rollex"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Calvin Klein",
+   "aliases": [
+    "CK",
+    "Calvin Kline",
+    "Calvin Klein Jeans"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ralph Lauren",
+   "aliases": [
+    "Polo Ralph Lauren",
+    "Polo",
+    "Ralph Loren",
+    "Polo by Ralph Lauren"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tommy Hilfiger",
+   "aliases": [
+    "Hilfiger",
+    "Tommy",
+    "Tommy H"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Michael Kors",
+   "aliases": [
+    "Kors",
+    "Micheal Kors",
+    "MK"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coach",
+   "aliases": [
+    "Coach New York"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kate Spade",
+   "aliases": [
+    "Kate Spade New York"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marc Jacobs",
+   "aliases": [
+    "Marc by Marc Jacobs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tom Ford",
+   "aliases": [
+    "TF"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alexander McQueen",
+   "aliases": [
+    "McQueen",
+    "Lee McQueen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stella McCartney",
+   "tier": 2
+  },
+  {
+   "answer": "Vivienne Westwood",
+   "aliases": [
+    "Westwood",
+    "Viv Westwood"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bottega Veneta",
+   "aliases": [
+    "Bottega",
+    "Bottega Venetta"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Celine",
+   "aliases": [
+    "Céline Paris"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Loewe",
+   "aliases": [
+    "Loewe Paris"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Moschino",
+   "aliases": [
+    "Moschino Couture"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jimmy Choo",
+   "aliases": [
+    "Choo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Christian Louboutin",
+   "aliases": [
+    "Louboutin",
+    "Louboutins",
+    "Red bottoms",
+    "Red soles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Manolo Blahnik",
+   "aliases": [
+    "Manolo",
+    "Manolos",
+    "Blahnik"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Salvatore Ferragamo",
+   "aliases": [
+    "Ferragamo",
+    "Ferragamo shoes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hugo Boss",
+   "aliases": [
+    "Boss"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lacoste",
+   "aliases": [
+    "Lacoste crocodile"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Diesel",
+   "tier": 3,
+   "aliases": [
+    "Diesel Jeans"
+   ]
+  },
+  {
+   "answer": "Moncler",
+   "tier": 3,
+   "aliases": [
+    "Moncler jackets"
+   ]
+  },
+  {
+   "answer": "Off-White",
+   "tier": 3,
+   "aliases": [
+    "Virgil Abloh"
+   ]
+  },
+  {
+   "answer": "Palm Angels",
+   "tier": 3
+  },
+  {
+   "answer": "Supreme",
+   "tier": 3
+  },
+  {
+   "answer": "Bape",
+   "tier": 3
+  },
+  {
+   "answer": "A Bathing Ape",
+   "tier": 3
+  },
+  {
+   "answer": "Stone Island",
+   "tier": 3
+  },
+  {
+   "answer": "Canada Goose",
+   "tier": 3,
+   "aliases": [
+    "Canada Goose jackets"
+   ]
+  },
+  {
+   "answer": "Zimmermann",
+   "aliases": [
+    "Zimmerman",
+    "Zimmermann Australia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Camilla",
+   "tier": 3,
+   "aliases": [
+    "Camilla Franks",
+    "Camilla and Marc"
+   ]
+  },
+  {
+   "answer": "Scanlan Theodore",
+   "tier": 3
+  },
+  {
+   "answer": "Carla Zampatti",
+   "tier": 3,
+   "aliases": [
+    "Zampatti"
+   ]
+  },
+  {
+   "answer": "Alex Perry",
+   "tier": 3
+  },
+  {
+   "answer": "Akira",
+   "tier": 3,
+   "aliases": [
+    "Akira Isogawa"
+   ]
+  },
+  {
+   "answer": "Collette Dinnigan",
+   "tier": 3,
+   "aliases": [
+    "Dinnigan"
+   ]
+  },
+  {
+   "answer": "Aje",
+   "tier": 3
+  },
+  {
+   "answer": "Bec & Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "Ellery",
+   "tier": 3
+  },
+  {
+   "answer": "Dion Lee",
+   "tier": 3
+  },
+  {
+   "answer": "Toni Maticevski",
+   "tier": 3,
+   "aliases": [
+    "Maticevski"
+   ]
+  },
+  {
+   "answer": "Romance Was Born",
+   "tier": 3
+  },
+  {
+   "answer": "Lisa Ho",
+   "tier": 3
+  },
+  {
+   "answer": "Peter Morrissey",
+   "tier": 3,
+   "aliases": [
+    "Morrissey"
+   ]
+  },
+  {
+   "answer": "Jenny Kee",
+   "tier": 3
+  },
+  {
+   "answer": "Ginger & Smart",
+   "tier": 3
+  },
+  {
+   "answer": "Sass & Bide",
+   "tier": 3
+  },
+  {
+   "answer": "Willow",
+   "tier": 3
+  },
+  {
+   "answer": "Leona Edmiston",
+   "tier": 3
+  },
+  {
+   "answer": "Karen Walker",
+   "tier": 3
+  },
+  {
+   "answer": "Kate Sylvester",
+   "tier": 3
+  },
+  {
+   "answer": "Trelise Cooper",
+   "tier": 3
+  },
+  {
+   "answer": "Ksubi",
+   "tier": 3
+  },
+  {
+   "answer": "R.M. Williams",
+   "tier": 3
+  },
+  {
+   "answer": "Oroton",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Smart, and Australian, if not quite haute couture. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Mimco",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Smart, and Australian, if not quite haute couture. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Country Road",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Smart, and Australian, if not quite haute couture. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Witchery",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Smart, and Australian, if not quite haute couture. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Trenery",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Smart, and Australian, if not quite haute couture. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Seed",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Smart, and Australian, if not quite haute couture. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Sportscraft",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Smart, and Australian, if not quite haute couture. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Saba",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Smart, and Australian, if not quite haute couture. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Cue",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Smart, and Australian, if not quite haute couture. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Balmain",
+   "tier": 4,
+   "aliases": [
+    "Pierre Balmain"
+   ]
+  },
+  {
+   "answer": "Lanvin",
+   "tier": 4
+  },
+  {
+   "answer": "Jean Paul Gaultier",
+   "tier": 4,
+   "aliases": [
+    "Gaultier",
+    "JPG"
+   ]
+  },
+  {
+   "answer": "Kenzo",
+   "tier": 4
+  },
+  {
+   "answer": "Chloe",
+   "tier": 4
+  },
+  {
+   "answer": "Sonia Rykiel",
+   "tier": 4,
+   "aliases": [
+    "Rykiel"
+   ]
+  },
+  {
+   "answer": "Courreges",
+   "tier": 4
+  },
+  {
+   "answer": "Paco Rabanne",
+   "tier": 4,
+   "aliases": [
+    "Rabanne"
+   ]
+  },
+  {
+   "answer": "Nina Ricci",
+   "tier": 4,
+   "aliases": [
+    "Ricci"
+   ]
+  },
+  {
+   "answer": "Pierre Cardin",
+   "tier": 4,
+   "aliases": [
+    "Cardin"
+   ]
+  },
+  {
+   "answer": "Thierry Mugler",
+   "tier": 4,
+   "aliases": [
+    "Mugler"
+   ]
+  },
+  {
+   "answer": "Azzedine Alaia",
+   "tier": 4,
+   "aliases": [
+    "Alaia"
+   ]
+  },
+  {
+   "answer": "Rochas",
+   "tier": 4
+  },
+  {
+   "answer": "Carven",
+   "tier": 4
+  },
+  {
+   "answer": "Jacquemus",
+   "tier": 4
+  },
+  {
+   "answer": "Isabel Marant",
+   "tier": 4,
+   "aliases": [
+    "Marant"
+   ]
+  },
+  {
+   "answer": "Maison Margiela",
+   "tier": 4,
+   "aliases": [
+    "Margiela",
+    "Martin Margiela"
+   ]
+  },
+  {
+   "answer": "Schiaparelli",
+   "tier": 4,
+   "aliases": [
+    "Elsa Schiaparelli"
+   ]
+  },
+  {
+   "answer": "Poiret",
+   "tier": 4,
+   "aliases": [
+    "Paul Poiret"
+   ]
+  },
+  {
+   "answer": "Madame Gres",
+   "tier": 4,
+   "aliases": [
+    "Gres"
+   ]
+  },
+  {
+   "answer": "Vionnet",
+   "tier": 4,
+   "aliases": [
+    "Madeleine Vionnet"
+   ]
+  },
+  {
+   "answer": "Jeanne Lanvin",
+   "tier": 4
+  },
+  {
+   "answer": "Lucien Lelong",
+   "tier": 4
+  },
+  {
+   "answer": "Missoni",
+   "tier": 4
+  },
+  {
+   "answer": "Etro",
+   "tier": 4
+  },
+  {
+   "answer": "Pucci",
+   "tier": 4,
+   "aliases": [
+    "Emilio Pucci"
+   ]
+  },
+  {
+   "answer": "Roberto Cavalli",
+   "tier": 4,
+   "aliases": [
+    "Cavalli"
+   ]
+  },
+  {
+   "answer": "Marni",
+   "tier": 4
+  },
+  {
+   "answer": "Max Mara",
+   "tier": 4
+  },
+  {
+   "answer": "Brunello Cucinelli",
+   "tier": 4,
+   "aliases": [
+    "Cucinelli"
+   ]
+  },
+  {
+   "answer": "Loro Piana",
+   "tier": 4
+  },
+  {
+   "answer": "Zegna",
+   "tier": 4,
+   "aliases": [
+    "Ermenegildo Zegna"
+   ]
+  },
+  {
+   "answer": "Brioni",
+   "tier": 4
+  },
+  {
+   "answer": "Kiton",
+   "tier": 4
+  },
+  {
+   "answer": "Tod's",
+   "tier": 4
+  },
+  {
+   "answer": "Bulgari",
+   "tier": 4
+  },
+  {
+   "answer": "Bvlgari",
+   "tier": 4
+  },
+  {
+   "answer": "Bulgary",
+   "tier": 4
+  },
+  {
+   "answer": "Trussardi",
+   "tier": 4
+  },
+  {
+   "answer": "Benetton",
+   "tier": 4
+  },
+  {
+   "answer": "Furla",
+   "tier": 4
+  },
+  {
+   "answer": "Elie Saab",
+   "tier": 4,
+   "aliases": [
+    "Saab"
+   ]
+  },
+  {
+   "answer": "Zuhair Murad",
+   "tier": 4
+  },
+  {
+   "answer": "Mulberry",
+   "tier": 4
+  },
+  {
+   "answer": "Paul Smith",
+   "tier": 4
+  },
+  {
+   "answer": "Smythson",
+   "tier": 4
+  },
+  {
+   "answer": "Asprey",
+   "tier": 4
+  },
+  {
+   "answer": "Garrard",
+   "tier": 4
+  },
+  {
+   "answer": "Graff",
+   "tier": 4
+  },
+  {
+   "answer": "Aquascutum",
+   "tier": 4
+  },
+  {
+   "answer": "Barbour",
+   "tier": 4
+  },
+  {
+   "answer": "Hardy Amies",
+   "tier": 4
+  },
+  {
+   "answer": "Ozwald Boateng",
+   "tier": 4
+  },
+  {
+   "answer": "Turnbull & Asser",
+   "tier": 4
+  },
+  {
+   "answer": "Gieves & Hawkes",
+   "tier": 4
+  },
+  {
+   "answer": "Jaeger",
+   "tier": 4
+  },
+  {
+   "answer": "Mary Quant",
+   "tier": 4,
+   "aliases": [
+    "Quant"
+   ]
+  },
+  {
+   "answer": "Biba",
+   "tier": 4
+  },
+  {
+   "answer": "Ossie Clark",
+   "tier": 4
+  },
+  {
+   "answer": "Zandra Rhodes",
+   "tier": 4
+  },
+  {
+   "answer": "Julien Macdonald",
+   "tier": 4
+  },
+  {
+   "answer": "Matthew Williamson",
+   "tier": 4
+  },
+  {
+   "answer": "Erdem",
+   "tier": 4
+  },
+  {
+   "answer": "Roksanda",
+   "tier": 4
+  },
+  {
+   "answer": "Simone Rocha",
+   "tier": 4
+  },
+  {
+   "answer": "Christopher Kane",
+   "tier": 4
+  },
+  {
+   "answer": "Jonathan Anderson",
+   "tier": 4,
+   "aliases": [
+    "JW Anderson"
+   ]
+  },
+  {
+   "answer": "Victoria Beckham",
+   "tier": 4,
+   "aliases": [
+    "VB"
+   ]
+  },
+  {
+   "answer": "Temperley",
+   "tier": 4,
+   "aliases": [
+    "Temperley London",
+    "Alice Temperley",
+    "Hardy Amies London"
+   ]
+  },
+  {
+   "answer": "Charlotte Olympia",
+   "tier": 4
+  },
+  {
+   "answer": "Rupert Sanderson",
+   "tier": 4
+  },
+  {
+   "answer": "Anya Hindmarch",
+   "tier": 4,
+   "aliases": [
+    "Hindmarch"
+   ]
+  },
+  {
+   "answer": "Oscar de la Renta",
+   "tier": 4,
+   "aliases": [
+    "De la Renta"
+   ]
+  },
+  {
+   "answer": "Carolina Herrera",
+   "tier": 4,
+   "aliases": [
+    "Herrera"
+   ]
+  },
+  {
+   "answer": "Vera Wang",
+   "tier": 4,
+   "aliases": [
+    "Alexander Wang",
+    "Wang"
+   ]
+  },
+  {
+   "answer": "Diane von Furstenberg",
+   "tier": 4,
+   "aliases": [
+    "DVF"
+   ]
+  },
+  {
+   "answer": "Donna Karan",
+   "tier": 4
+  },
+  {
+   "answer": "DKNY",
+   "tier": 4
+  },
+  {
+   "answer": "Halston",
+   "tier": 4,
+   "aliases": [
+    "Roy Halston"
+   ]
+  },
+  {
+   "answer": "Bill Blass",
+   "tier": 4,
+   "aliases": [
+    "Blass"
+   ]
+  },
+  {
+   "answer": "Anna Sui",
+   "tier": 4,
+   "aliases": [
+    "Sui"
+   ]
+  },
+  {
+   "answer": "Proenza Schouler",
+   "tier": 4
+  },
+  {
+   "answer": "Rodarte",
+   "tier": 4
+  },
+  {
+   "answer": "Thom Browne",
+   "tier": 4,
+   "aliases": [
+    "Browne"
+   ]
+  },
+  {
+   "answer": "Rick Owens",
+   "tier": 4,
+   "aliases": [
+    "Owens"
+   ]
+  },
+  {
+   "answer": "Derek Lam",
+   "tier": 4
+  },
+  {
+   "answer": "Jason Wu",
+   "tier": 4
+  },
+  {
+   "answer": "Prabal Gurung",
+   "tier": 4
+  },
+  {
+   "answer": "Zac Posen",
+   "tier": 4,
+   "aliases": [
+    "Posen"
+   ]
+  },
+  {
+   "answer": "Badgley Mischka",
+   "tier": 4
+  },
+  {
+   "answer": "Naeem Khan",
+   "tier": 4
+  },
+  {
+   "answer": "Marchesa",
+   "tier": 4
+  },
+  {
+   "answer": "Tory Burch",
+   "tier": 4,
+   "aliases": [
+    "Burch"
+   ]
+  },
+  {
+   "answer": "Brandon Maxwell",
+   "tier": 4
+  },
+  {
+   "answer": "Christian Siriano",
+   "tier": 4,
+   "aliases": [
+    "Siriano"
+   ]
+  },
+  {
+   "answer": "Telfar",
+   "tier": 4
+  },
+  {
+   "answer": "Pyer Moss",
+   "tier": 4
+  },
+  {
+   "answer": "Fear of God",
+   "tier": 4,
+   "aliases": [
+    "Essentials"
+   ]
+  },
+  {
+   "answer": "Rag & Bone",
+   "tier": 4
+  },
+  {
+   "answer": "Ralph Rucci",
+   "tier": 4
+  },
+  {
+   "answer": "Isaac Mizrahi",
+   "tier": 4,
+   "aliases": [
+    "Mizrahi"
+   ]
+  },
+  {
+   "answer": "Norma Kamali",
+   "tier": 4,
+   "aliases": [
+    "Kamali"
+   ]
+  },
+  {
+   "answer": "Claire McCardell",
+   "tier": 4
+  },
+  {
+   "answer": "Mainbocher",
+   "tier": 4
+  },
+  {
+   "answer": "Charles James",
+   "tier": 4
+  },
+  {
+   "answer": "Issey Miyake",
+   "tier": 4,
+   "aliases": [
+    "Miyake",
+    "Pleats Please"
+   ]
+  },
+  {
+   "answer": "Yohji Yamamoto",
+   "tier": 4,
+   "aliases": [
+    "Yamamoto",
+    "Yohji",
+    "Y-3"
+   ]
+  },
+  {
+   "answer": "Comme des Garcons",
+   "tier": 4,
+   "aliases": [
+    "Play CDG"
+   ]
+  },
+  {
+   "answer": "CDG",
+   "tier": 4
+  },
+  {
+   "answer": "Rei Kawakubo",
+   "tier": 4
+  },
+  {
+   "answer": "Kenzo Takada",
+   "tier": 4
+  },
+  {
+   "answer": "Junya Watanabe",
+   "tier": 4
+  },
+  {
+   "answer": "Sacai",
+   "tier": 4
+  },
+  {
+   "answer": "Undercover",
+   "tier": 4
+  },
+  {
+   "answer": "Hanae Mori",
+   "tier": 4,
+   "aliases": [
+    "Mori"
+   ]
+  },
+  {
+   "answer": "Kansai Yamamoto",
+   "tier": 4
+  },
+  {
+   "answer": "Onitsuka Tiger",
+   "tier": 4
+  },
+  {
+   "answer": "Jil Sander",
+   "tier": 4,
+   "aliases": [
+    "Sander"
+   ]
+  },
+  {
+   "answer": "Escada",
+   "tier": 4
+  },
+  {
+   "answer": "Wolford",
+   "tier": 4
+  },
+  {
+   "answer": "Bogner",
+   "tier": 4
+  },
+  {
+   "answer": "MCM",
+   "tier": 4
+  },
+  {
+   "answer": "Goldpfeil",
+   "tier": 4
+  },
+  {
+   "answer": "Philipp Plein",
+   "tier": 4,
+   "aliases": [
+    "Plein"
+   ]
+  },
+  {
+   "answer": "Karl Lagerfeld",
+   "tier": 4,
+   "aliases": [
+    "Lagerfeld"
+   ]
+  },
+  {
+   "answer": "Acne",
+   "tier": 4,
+   "aliases": [
+    "Acne Studios"
+   ]
+  },
+  {
+   "answer": "Filippa K",
+   "tier": 4
+  },
+  {
+   "answer": "Ganni",
+   "tier": 4
+  },
+  {
+   "answer": "Malene Birger",
+   "tier": 4
+  },
+  {
+   "answer": "Marimekko",
+   "tier": 4
+  },
+  {
+   "answer": "Dries Van Noten",
+   "tier": 4,
+   "aliases": [
+    "Van Noten"
+   ]
+  },
+  {
+   "answer": "Ann Demeulemeester",
+   "tier": 4,
+   "aliases": [
+    "Demeulemeester"
+   ]
+  },
+  {
+   "answer": "Raf Simons",
+   "tier": 4,
+   "aliases": [
+    "Simons"
+   ]
+  },
+  {
+   "answer": "Walter Van Beirendonck",
+   "tier": 4
+  },
+  {
+   "answer": "Viktor & Rolf",
+   "tier": 4
+  },
+  {
+   "answer": "Iris van Herpen",
+   "tier": 4
+  },
+  {
+   "answer": "Delvaux",
+   "tier": 4
+  },
+  {
+   "answer": "Patek Philippe",
+   "tier": 3,
+   "aliases": [
+    "Patek"
+   ],
+   "lenient": [
+    {
+     "line": "A watchmaker for the wealthy. The deep keeps its own time, but allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Audemars Piguet",
+   "tier": 3,
+   "aliases": [
+    "AP"
+   ],
+   "lenient": [
+    {
+     "line": "A watchmaker for the wealthy. The deep keeps its own time, but allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Omega",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A watchmaker for the wealthy. The deep keeps its own time, but allows it."
+    }
+   ]
+  },
+  {
+   "answer": "TAG Heuer",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A watchmaker for the wealthy. The deep keeps its own time, but allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Breitling",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A watchmaker for the wealthy. The deep keeps its own time, but allows it."
+    }
+   ]
+  },
+  {
+   "answer": "IWC",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A watchmaker for the wealthy. The deep keeps its own time, but allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Jaeger-LeCoultre",
+   "tier": 3,
+   "aliases": [
+    "JLC"
+   ],
+   "lenient": [
+    {
+     "line": "A watchmaker for the wealthy. The deep keeps its own time, but allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Vacheron Constantin",
+   "tier": 3,
+   "aliases": [
+    "Vacheron"
+   ],
+   "lenient": [
+    {
+     "line": "A watchmaker for the wealthy. The deep keeps its own time, but allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Panerai",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A watchmaker for the wealthy. The deep keeps its own time, but allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Hublot",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A watchmaker for the wealthy. The deep keeps its own time, but allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Richard Mille",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A watchmaker for the wealthy. The deep keeps its own time, but allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Chopard",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A watchmaker for the wealthy. The deep keeps its own time, but allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Piaget",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A watchmaker for the wealthy. The deep keeps its own time, but allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Breguet",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A watchmaker for the wealthy. The deep keeps its own time, but allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Blancpain",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A watchmaker for the wealthy. The deep keeps its own time, but allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Longines",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A watchmaker for the wealthy. The deep keeps its own time, but allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Tudor",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A watchmaker for the wealthy. The deep keeps its own time, but allows it."
+    }
+   ]
+  },
+  {
+   "answer": "A Lange & Sohne",
+   "tier": 3,
+   "aliases": [
+    "Lange"
+   ],
+   "lenient": [
+    {
+     "line": "A watchmaker for the wealthy. The deep keeps its own time, but allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Zenith",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A watchmaker for the wealthy. The deep keeps its own time, but allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Ulysse Nardin",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A watchmaker for the wealthy. The deep keeps its own time, but allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Van Cleef & Arpels",
+   "tier": 4,
+   "aliases": [
+    "Van Cleef",
+    "VCA"
+   ]
+  },
+  {
+   "answer": "Harry Winston",
+   "tier": 4,
+   "aliases": [
+    "Winston"
+   ]
+  },
+  {
+   "answer": "Boucheron",
+   "tier": 4
+  },
+  {
+   "answer": "Chaumet",
+   "tier": 4
+  },
+  {
+   "answer": "Mikimoto",
+   "tier": 4
+  },
+  {
+   "answer": "Buccellati",
+   "tier": 4
+  },
+  {
+   "answer": "Pomellato",
+   "tier": 4
+  },
+  {
+   "answer": "De Beers",
+   "tier": 4
+  },
+  {
+   "answer": "Fabergé",
+   "tier": 4
+  },
+  {
+   "answer": "David Yurman",
+   "tier": 4,
+   "aliases": [
+    "Yurman"
+   ]
+  },
+  {
+   "answer": "Pandora",
+   "tier": 4
+  },
+  {
+   "answer": "Swarovski",
+   "tier": 4
+  },
+  {
+   "answer": "Georg Jensen",
+   "tier": 4,
+   "aliases": [
+    "Jensen"
+   ]
+  },
+  {
+   "answer": "Paspaley",
+   "tier": 4
+  },
+  {
+   "answer": "Hardy Brothers",
+   "tier": 4,
+   "aliases": [
+    "Hardys"
+   ]
+  },
+  {
+   "answer": "Calleija",
+   "tier": 4
+  },
+  {
+   "answer": "Musson",
+   "tier": 4
+  },
+  {
+   "answer": "Goyard",
+   "tier": 4,
+   "aliases": [
+    "Maison Goyard"
+   ]
+  },
+  {
+   "answer": "Moynat",
+   "tier": 4
+  },
+  {
+   "answer": "Berluti",
+   "tier": 4
+  },
+  {
+   "answer": "Pierre Hardy",
+   "tier": 4
+  },
+  {
+   "answer": "Roger Vivier",
+   "tier": 4,
+   "aliases": [
+    "Vivier"
+   ]
+  },
+  {
+   "answer": "Giuseppe Zanotti",
+   "tier": 4,
+   "aliases": [
+    "Zanotti"
+   ]
+  },
+  {
+   "answer": "Aquazzura",
+   "tier": 4
+  },
+  {
+   "answer": "Sergio Rossi",
+   "tier": 4,
+   "aliases": [
+    "Rossi",
+    "Gianvito Rossi"
+   ]
+  },
+  {
+   "answer": "Stuart Weitzman",
+   "tier": 4,
+   "aliases": [
+    "Weitzman"
+   ]
+  },
+  {
+   "answer": "Bally",
+   "tier": 4
+  },
+  {
+   "answer": "Church's",
+   "tier": 4
+  },
+  {
+   "answer": "John Lobb",
+   "tier": 4,
+   "aliases": [
+    "Lobb"
+   ]
+  },
+  {
+   "answer": "Edward Green",
+   "tier": 4
+  },
+  {
+   "answer": "Crockett & Jones",
+   "tier": 4
+  },
+  {
+   "answer": "Rimowa",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A luxury name, though not in fashion. The deep wore it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Globe-Trotter",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A luxury name, though not in fashion. The deep wore it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Montblanc",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A luxury name, though not in fashion. The deep wore it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Dupont",
+   "tier": 3,
+   "aliases": [
+    "S.T. Dupont"
+   ],
+   "lenient": [
+    {
+     "line": "A luxury name, though not in fashion. The deep wore it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Davidoff",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A luxury name, though not in fashion. The deep wore it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Dunhill",
+   "tier": 3,
+   "aliases": [
+    "Alfred Dunhill"
+   ],
+   "lenient": [
+    {
+     "line": "A luxury name, though not in fashion. The deep wore it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Swaine Adeney",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A luxury name, though not in fashion. The deep wore it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Bentley",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A luxury name, though not in fashion. The deep wore it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Rolls-Royce",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A luxury name, though not in fashion. The deep wore it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Ferrari",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A luxury name, though not in fashion. The deep wore it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Gap",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "High street, not high fashion. But the deep is generous with the cheap stuff."
+    }
+   ]
+  },
+  {
+   "answer": "Zara",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "High street, not high fashion. But the deep is generous with the cheap stuff."
+    }
+   ]
+  },
+  {
+   "answer": "H&M",
+   "tier": 3,
+   "aliases": [
+    "HM"
+   ],
+   "lenient": [
+    {
+     "line": "High street, not high fashion. But the deep is generous with the cheap stuff."
+    }
+   ]
+  },
+  {
+   "answer": "Uniqlo",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "High street, not high fashion. But the deep is generous with the cheap stuff."
+    }
+   ]
+  },
+  {
+   "answer": "Cotton On",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "High street, not high fashion. But the deep is generous with the cheap stuff."
+    }
+   ]
+  },
+  {
+   "answer": "Sportsgirl",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "High street, not high fashion. But the deep is generous with the cheap stuff."
+    }
+   ]
+  },
+  {
+   "answer": "Primark",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "High street, not high fashion. But the deep is generous with the cheap stuff."
+    }
+   ]
+  },
+  {
+   "answer": "Shein",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "High street, not high fashion. But the deep is generous with the cheap stuff."
+    }
+   ]
+  },
+  {
+   "answer": "Temu",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "High street, not high fashion. But the deep is generous with the cheap stuff."
+    }
+   ]
+  },
+  {
+   "answer": "Forever 21",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "High street, not high fashion. But the deep is generous with the cheap stuff."
+    }
+   ]
+  },
+  {
+   "answer": "Jacques Doucet",
+   "tier": 3,
+   "aliases": [
+    "Doucet"
+   ]
+  },
+  {
+   "answer": "Callot Soeurs",
+   "tier": 3
+  },
+  {
+   "answer": "Jeanne Paquin",
+   "tier": 3,
+   "aliases": [
+    "Paquin"
+   ]
+  },
+  {
+   "answer": "Lucile",
+   "tier": 3
+  },
+  {
+   "answer": "Lady Duff Gordon",
+   "tier": 3
+  },
+  {
+   "answer": "Redfern",
+   "tier": 3
+  },
+  {
+   "answer": "Mariano Fortuny",
+   "tier": 3,
+   "aliases": [
+    "Fortuny"
+   ]
+  },
+  {
+   "answer": "Cristobal",
+   "tier": 3
+  },
+  {
+   "answer": "Jacques Fath",
+   "tier": 3,
+   "aliases": [
+    "Fath"
+   ]
+  },
+  {
+   "answer": "Jean Patou",
+   "tier": 3,
+   "aliases": [
+    "Patou"
+   ]
+  },
+  {
+   "answer": "Molyneux",
+   "tier": 3,
+   "aliases": [
+    "Edward Molyneux"
+   ]
+  },
+  {
+   "answer": "Coperni",
+   "tier": 3
+  },
+  {
+   "answer": "Marine Serre",
+   "tier": 3
+  },
+  {
+   "answer": "Simon Porte Jacquemus",
+   "tier": 3
+  },
+  {
+   "answer": "Wales Bonner",
+   "tier": 3,
+   "aliases": [
+    "Grace Wales Bonner"
+   ]
+  },
+  {
+   "answer": "Bode",
+   "tier": 3
+  },
+  {
+   "answer": "Khaite",
+   "tier": 3
+  },
+  {
+   "answer": "The Row",
+   "tier": 3
+  },
+  {
+   "answer": "Totême",
+   "tier": 3
+  },
+  {
+   "answer": "Lemaire",
+   "tier": 3
+  },
+  {
+   "answer": "Nanushka",
+   "tier": 3
+  },
+  {
+   "answer": "Peter Do",
+   "tier": 3
+  },
+  {
+   "answer": "Area",
+   "tier": 3
+  },
+  {
+   "answer": "Casablanca",
+   "tier": 3
+  },
+  {
+   "answer": "Amiri",
+   "tier": 3
+  },
+  {
+   "answer": "Rhude",
+   "tier": 3
+  },
+  {
+   "answer": "Gallery Dept",
+   "tier": 3
+  },
+  {
+   "answer": "Ludovic de Saint Sernin",
+   "tier": 3
+  },
+  {
+   "answer": "Glenn Martens",
+   "tier": 3
+  },
+  {
+   "answer": "Y/Project",
+   "tier": 3
+  },
+  {
+   "answer": "Vetements",
+   "tier": 3
+  },
+  {
+   "answer": "Demna",
+   "tier": 3
+  },
+  {
+   "answer": "Martine Rose",
+   "tier": 3
+  },
+  {
+   "answer": "Craig Green",
+   "tier": 3
+  },
+  {
+   "answer": "Grace Ling",
+   "tier": 3
+  },
+  {
+   "answer": "Daniel Lee",
+   "tier": 3
+  },
+  {
+   "answer": "Rose Bertin",
+   "aliases": [
+    "Bertin",
+    "Marie-Jeanne Bertin"
+   ],
+   "tier": 6,
+   "lore": "Rose Bertin dressed Marie Antoinette and was mocked as her \"Minister of Fashion\". Some call her the first celebrity designer."
+  },
+  {
+   "answer": "House of Worth",
+   "aliases": [
+    "Worth",
+    "Charles Frederick Worth",
+    "Charles Worth"
+   ],
+   "tier": 6,
+   "lore": "The Englishman Charles Frederick Worth opened in Paris in 1858 and was the first to sew his name into his gowns, inventing the designer label."
+  },
+  {
+   "answer": "Visvim",
+   "tier": 3
+  },
+  {
+   "answer": "Mame Kurogouchi",
+   "tier": 3
+  },
+  {
+   "answer": "Ambush",
+   "tier": 3
+  },
+  {
+   "answer": "Molly Goddard",
+   "tier": 3
+  },
+  {
+   "answer": "Richard Quinn",
+   "tier": 3
+  },
+  {
+   "answer": "Mary Katrantzou",
+   "tier": 3
+  },
+  {
+   "answer": "Jenny Packham",
+   "tier": 3
+  },
+  {
+   "answer": "Ted Baker",
+   "tier": 3
+  },
+  {
+   "answer": "Karen Millen",
+   "tier": 3
+  },
+  {
+   "answer": "Reiss",
+   "tier": 3
+  },
+  {
+   "answer": "Whistles",
+   "tier": 3
+  },
+  {
+   "answer": "AllSaints",
+   "tier": 3
+  },
+  {
+   "answer": "Belstaff",
+   "tier": 3
+  },
+  {
+   "answer": "Hackett",
+   "tier": 3
+  },
+  {
+   "answer": "Anderson & Sheppard",
+   "tier": 3
+  },
+  {
+   "answer": "Henry Poole",
+   "tier": 3
+  },
+  {
+   "answer": "Charvet",
+   "tier": 3
+  },
+  {
+   "answer": "Norman Hartnell",
+   "tier": 3
+  },
+  {
+   "answer": "Bruce Oldfield",
+   "tier": 3
+  },
+  {
+   "answer": "Jean Muir",
+   "tier": 3
+  },
+  {
+   "answer": "Jasper Conran",
+   "tier": 3
+  },
+  {
+   "answer": "Catherine Walker",
+   "tier": 3
+  },
+  {
+   "answer": "Phoebe Philo",
+   "tier": 3
+  },
+  {
+   "answer": "Ralph & Russo",
+   "tier": 3
+  },
+  {
+   "answer": "Reem Acra",
+   "tier": 3
+  },
+  {
+   "answer": "Georges Hobeika",
+   "tier": 3
+  },
+  {
+   "answer": "Rami Kadi",
+   "tier": 3
+  },
+  {
+   "answer": "Geoffrey Beene",
+   "tier": 3
+  },
+  {
+   "answer": "Anne Klein",
+   "tier": 3
+  },
+  {
+   "answer": "Betsey Johnson",
+   "tier": 3
+  },
+  {
+   "answer": "Altuzarra",
+   "tier": 3
+  },
+  {
+   "answer": "Gabriela Hearst",
+   "tier": 3
+  },
+  {
+   "answer": "Phillip Lim",
+   "tier": 3,
+   "aliases": [
+    "3.1 Phillip Lim"
+   ]
+  },
+  {
+   "answer": "Narciso Rodriguez",
+   "tier": 3
+  },
+  {
+   "answer": "Jeremy Scott",
+   "tier": 3
+  },
+  {
+   "answer": "Chrome Hearts",
+   "tier": 3
+  },
+  {
+   "answer": "Kith",
+   "tier": 3
+  },
+  {
+   "answer": "Aimé Leon Dore",
+   "tier": 3
+  },
+  {
+   "answer": "Hood by Air",
+   "tier": 3
+  },
+  {
+   "answer": "Christopher John Rogers",
+   "tier": 3
+  },
+  {
+   "answer": "LaQuan Smith",
+   "tier": 3
+  },
+  {
+   "answer": "Sergio Hudson",
+   "tier": 3
+  },
+  {
+   "answer": "Willy Chavarria",
+   "tier": 3
+  },
+  {
+   "answer": "Luar",
+   "tier": 3
+  },
+  {
+   "answer": "Collina Strada",
+   "tier": 3
+  },
+  {
+   "answer": "Eckhaus Latta",
+   "tier": 3
+  },
+  {
+   "answer": "Our Legacy",
+   "tier": 3
+  },
+  {
+   "answer": "Joop",
+   "tier": 3
+  },
+  {
+   "answer": "Wolfgang Joop",
+   "tier": 3
+  },
+  {
+   "answer": "Strenesse",
+   "tier": 3
+  },
+  {
+   "answer": "Dsquared2",
+   "tier": 3,
+   "aliases": [
+    "DSquared"
+   ]
+  },
+  {
+   "answer": "Golden Goose",
+   "tier": 3
+  },
+  {
+   "answer": "Ermanno Scervino",
+   "tier": 3
+  },
+  {
+   "answer": "Alberta Ferretti",
+   "tier": 3
+  },
+  {
+   "answer": "Blumarine",
+   "tier": 3
+  },
+  {
+   "answer": "Iceberg",
+   "tier": 3
+  },
+  {
+   "answer": "Byblos",
+   "tier": 3
+  },
+  {
+   "answer": "Fiorucci",
+   "tier": 3
+  },
+  {
+   "answer": "Elio Fiorucci",
+   "tier": 3
+  },
+  {
+   "answer": "Gianfranco Ferré",
+   "tier": 3,
+   "aliases": [
+    "Ferré"
+   ]
+  },
+  {
+   "answer": "Romeo Gigli",
+   "tier": 3
+  },
+  {
+   "answer": "Krizia",
+   "tier": 3
+  },
+  {
+   "answer": "Laura Biagiotti",
+   "tier": 3
+  },
+  {
+   "answer": "Damiani",
+   "tier": 3
+  },
+  {
+   "answer": "Valextra",
+   "tier": 3
+  },
+  {
+   "answer": "Akris",
+   "tier": 3
+  },
+  {
+   "answer": "AMI",
+   "tier": 3,
+   "aliases": [
+    "Ami Paris"
+   ]
+  },
+  {
+   "answer": "Maison Kitsuné",
+   "tier": 3
+  },
+  {
+   "answer": "Sandro",
+   "tier": 3
+  },
+  {
+   "answer": "Maje",
+   "tier": 3
+  },
+  {
+   "answer": "The Kooples",
+   "tier": 3
+  },
+  {
+   "answer": "APC",
+   "tier": 3,
+   "aliases": [
+    "A.P.C."
+   ]
+  },
+  {
+   "answer": "Agnès b",
+   "tier": 3
+  },
+  {
+   "answer": "Zadig & Voltaire",
+   "tier": 3,
+   "aliases": [
+    "Zadig et Voltaire"
+   ]
+  },
+  {
+   "answer": "Guy Laroche",
+   "tier": 3
+  },
+  {
+   "answer": "Ted Lapidus",
+   "tier": 3
+  },
+  {
+   "answer": "Fauré Le Page",
+   "tier": 3
+  },
+  {
+   "answer": "Longchamp",
+   "tier": 3,
+   "aliases": [
+    "Le Pliage"
+   ]
+  },
+  {
+   "answer": "Lancel",
+   "tier": 3
+  },
+  {
+   "answer": "Mauboussin",
+   "tier": 3
+  },
+  {
+   "answer": "Lalique",
+   "tier": 3
+  },
+  {
+   "answer": "Baccarat",
+   "tier": 3
+  },
+  {
+   "answer": "Christofle",
+   "tier": 3
+  },
+  {
+   "answer": "Tasaki",
+   "tier": 3
+  },
+  {
+   "answer": "Sir the Label",
+   "tier": 3,
+   "aliases": [
+    "SIR."
+   ]
+  },
+  {
+   "answer": "Alemais",
+   "tier": 3
+  },
+  {
+   "answer": "Rebecca Vallance",
+   "tier": 3
+  },
+  {
+   "answer": "Nicholas",
+   "tier": 3,
+   "aliases": [
+    "Nicholas the Label"
+   ]
+  },
+  {
+   "answer": "Manning Cartell",
+   "tier": 3
+  },
+  {
+   "answer": "Shona Joy",
+   "tier": 3
+  },
+  {
+   "answer": "Spell",
+   "tier": 3,
+   "aliases": [
+    "Spell & the Gypsy Collective",
+    "Spell and the Gypsy"
+   ]
+  },
+  {
+   "answer": "Faithfull the Brand",
+   "tier": 3,
+   "aliases": [
+    "Faithfull"
+   ]
+  },
+  {
+   "answer": "Matteau",
+   "tier": 3
+  },
+  {
+   "answer": "Bondi Born",
+   "tier": 3
+  },
+  {
+   "answer": "Lee Mathews",
+   "tier": 3
+  },
+  {
+   "answer": "Christopher Esber",
+   "tier": 3,
+   "aliases": [
+    "Esber"
+   ]
+  },
+  {
+   "answer": "Rachel Gilbert",
+   "tier": 3
+  },
+  {
+   "answer": "Thurley",
+   "tier": 3
+  },
+  {
+   "answer": "Leo Lin",
+   "tier": 3
+  },
+  {
+   "answer": "Steven Khalil",
+   "tier": 3
+  },
+  {
+   "answer": "Jason Grech",
+   "tier": 3
+  },
+  {
+   "answer": "J'Aton",
+   "tier": 3
+  },
+  {
+   "answer": "Martin Grant",
+   "tier": 3
+  },
+  {
+   "answer": "Kit Willow",
+   "tier": 3,
+   "aliases": [
+    "Kitx"
+   ]
+  },
+  {
+   "answer": "Josh Goot",
+   "tier": 3
+  },
+  {
+   "answer": "Gail Sorronda",
+   "tier": 3
+  },
+  {
+   "answer": "Gary Bigeni",
+   "tier": 3
+  },
+  {
+   "answer": "Kirrily Johnston",
+   "tier": 3
+  },
+  {
+   "answer": "Jac + Jack",
+   "tier": 3,
+   "aliases": [
+    "Jac and Jack"
+   ]
+  },
+  {
+   "answer": "Bassike",
+   "tier": 3
+  },
+  {
+   "answer": "Venroy",
+   "tier": 3
+  },
+  {
+   "answer": "P. Johnson",
+   "tier": 3
+  },
+  {
+   "answer": "M.J. Bale",
+   "tier": 3
+  },
+  {
+   "answer": "Rodd & Gunn",
+   "tier": 3
+  },
+  {
+   "answer": "Calibre",
+   "tier": 3
+  },
+  {
+   "answer": "Politix",
+   "tier": 3
+  },
+  {
+   "answer": "Henne",
+   "tier": 3
+  },
+  {
+   "answer": "Viktoria & Woods",
+   "tier": 3
+  },
+  {
+   "answer": "Kookai",
+   "tier": 3
+  },
+  {
+   "answer": "Akubra",
+   "tier": 3
+  },
+  {
+   "answer": "Driza-Bone",
+   "tier": 3
+  },
+  {
+   "answer": "UGG Australia",
+   "tier": 3,
+   "aliases": [
+    "Ugg",
+    "UGGs"
+   ]
+  },
+  {
+   "answer": "Deus Ex Machina",
+   "tier": 3,
+   "aliases": [
+    "Deus"
+   ]
+  },
+  {
+   "answer": "Linneys",
+   "tier": 3
+  },
+  {
+   "answer": "Gregory Jewellers",
+   "tier": 3
+  },
+  {
+   "answer": "Natalie Marie",
+   "tier": 3
+  },
+  {
+   "answer": "Sarah & Sebastian",
+   "tier": 3
+  },
+  {
+   "answer": "Meadowlark",
+   "tier": 3
+  },
+  {
+   "answer": "Lucy Folk",
+   "tier": 3
+  },
+  {
+   "answer": "Holly Ryan",
+   "tier": 3
+  },
+  {
+   "answer": "Cult Gaia",
+   "tier": 3
+  },
+  {
+   "answer": "Mango",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not a luxury house. The deep counts it, but checks the label twice."
+    }
+   ]
+  },
+  {
+   "answer": "Topshop",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not a luxury house. The deep counts it, but checks the label twice."
+    }
+   ]
+  },
+  {
+   "answer": "Nike",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not a luxury house. The deep counts it, but checks the label twice."
+    }
+   ]
+  },
+  {
+   "answer": "Adidas",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not a luxury house. The deep counts it, but checks the label twice."
+    }
+   ]
+  },
+  {
+   "answer": "Puma",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not a luxury house. The deep counts it, but checks the label twice."
+    }
+   ]
+  },
+  {
+   "answer": "Converse",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not a luxury house. The deep counts it, but checks the label twice."
+    }
+   ]
+  },
+  {
+   "answer": "Vans",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not a luxury house. The deep counts it, but checks the label twice."
+    }
+   ]
+  },
+  {
+   "answer": "Levi's",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not a luxury house. The deep counts it, but checks the label twice."
+    }
+   ]
+  },
+  {
+   "answer": "Dr Martens",
+   "tier": 3,
+   "aliases": [
+    "Doc Martens",
+    "Docs"
+   ],
+   "lenient": [
+    {
+     "line": "Not a luxury house. The deep counts it, but checks the label twice."
+    }
+   ]
+  },
+  {
+   "answer": "Birkenstock",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not a luxury house. The deep counts it, but checks the label twice."
+    }
+   ]
+  },
+  {
+   "answer": "Crocs",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not a luxury house. The deep counts it, but checks the label twice."
+    }
+   ]
+  },
+  {
+   "answer": "Gucci Gang",
+   "tier": 3,
+   "aliases": [
+    "Lil Pump"
+   ],
+   "lenient": [
+    {
+     "line": "A fashion house of the screen. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Devil Wears Prada",
+   "tier": 3,
+   "aliases": [
+    "Miranda Priestly",
+    "Runway magazine"
+   ],
+   "lenient": [
+    {
+     "line": "A fashion house of the screen. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Phantom Thread",
+   "tier": 3,
+   "aliases": [
+    "House of Woodcock"
+   ],
+   "lenient": [
+    {
+     "line": "A fashion house of the screen. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Zoolander",
+   "tier": 3,
+   "aliases": [
+    "Derek Zoolander",
+    "Mugatu",
+    "Jacobim Mugatu",
+    "Derelicte"
+   ],
+   "lenient": [
+    {
+     "line": "A fashion house of the screen. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Edna Mode",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A fashion house of the screen. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Cruella",
+   "tier": 3,
+   "aliases": [
+    "Cruella de Vil",
+    "House of Baroness"
+   ],
+   "lenient": [
+    {
+     "line": "A fashion house of the screen. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Savile Row",
+   "tier": 4
+  },
+  {
+   "answer": "Kmart",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "High street, not high fashion. But the deep is generous with the cheap stuff."
+    }
+   ]
+  },
+  {
+   "answer": "Target",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "High street, not high fashion. But the deep is generous with the cheap stuff."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Designer",
+   "aliases": [
+    "Fashion",
+    "Luxury brand",
+    "Clothes",
+    "Handbag",
+    "Couture",
+    "Haute couture",
+    "Brand",
+    "Label",
+    "Boutique",
+    "Runway",
+    "Paris Fashion Week"
+   ],
+   "reason": "Which house? The deep wants a name on the label."
+  }
+ ],
+ "section": "Brands"
+}

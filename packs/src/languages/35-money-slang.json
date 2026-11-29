@@ -1,0 +1,1139 @@
+{
+ "id": "languages-money-slang",
+ "text": "Give a slang word for money.",
+ "category": "language",
+ "flavor": "Dough, moolah, a pineapple or two. The deep calls it ballast.",
+ "rules": "Any slang or informal word for money, cash or a particular note or sum, from anywhere English is spoken.",
+ "answers": [
+  {
+   "answer": "Dough",
+   "tier": 1
+  },
+  {
+   "answer": "Cash",
+   "aliases": [
+    "Cold hard cash",
+    "Cold cash",
+    "Hard cash"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bucks",
+   "aliases": [
+    "Buck"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Moolah",
+   "aliases": [
+    "Moola",
+    "Mula"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bread",
+   "aliases": [
+    "Breadsticks"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Quid",
+   "tier": 1
+  },
+  {
+   "answer": "Dosh",
+   "aliases": [
+    "Doshes"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Loot",
+   "tier": 2
+  },
+  {
+   "answer": "Bling",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "More jewellery than cash. The deep accepts the sparkle."
+    }
+   ]
+  },
+  {
+   "answer": "Coin",
+   "aliases": [
+    "Coins",
+    "Coinage",
+    "Bitcoin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wonga",
+   "aliases": [
+    "Wong"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Readies",
+   "tier": 2
+  },
+  {
+   "answer": "Lolly",
+   "tier": 2
+  },
+  {
+   "answer": "Brass",
+   "tier": 2
+  },
+  {
+   "answer": "Folding",
+   "aliases": [
+    "Folding stuff",
+    "Folding money"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Greenbacks",
+   "aliases": [
+    "Greenback"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Benjamins",
+   "aliases": [
+    "Benjamin",
+    "Bens"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grand",
+   "aliases": [
+    "Grands",
+    "G",
+    "Bag of sand"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "K",
+   "aliases": [
+    "Ks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pineapple",
+   "aliases": [
+    "Pineapples"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lobster",
+   "aliases": [
+    "Lobsters",
+    "Red lobster"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Prawn",
+   "aliases": [
+    "Prawns"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blue swimmer",
+   "aliases": [
+    "Blue swimmers",
+    "Blue"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Green",
+   "aliases": [
+    "Greens",
+    "The green stuff"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bacon",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Bring home the bacon. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Cheddar",
+   "aliases": [
+    "Cheese",
+    "Cheez",
+    "Chedda",
+    "Cheddah"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paper",
+   "aliases": [
+    "Paper stacks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scratch",
+   "tier": 2
+  },
+  {
+   "answer": "Simoleons",
+   "aliases": [
+    "Simoleon",
+    "Simoleans",
+    "Simolean"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clams",
+   "aliases": [
+    "Clam",
+    "Clammies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Smackers",
+   "aliases": [
+    "Smackeroos",
+    "Smackaroos",
+    "Smackeroonies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bones",
+   "aliases": [
+    "Bone",
+    "Bonez"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wad",
+   "tier": 3
+  },
+  {
+   "answer": "Stash",
+   "tier": 3
+  },
+  {
+   "answer": "Ackers",
+   "tier": 3
+  },
+  {
+   "answer": "Lucre",
+   "aliases": [
+    "Filthy lucre"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gelt",
+   "tier": 3
+  },
+  {
+   "answer": "Shekels",
+   "aliases": [
+    "Shekel",
+    "Shekelz"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rhino",
+   "aliases": [
+    "Rino"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tin",
+   "aliases": [
+    "Tinnies"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lettuce",
+   "tier": 3
+  },
+  {
+   "answer": "Cabbage",
+   "aliases": [
+    "Cabbages"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bob",
+   "aliases": [
+    "Bob's worth",
+    "Shilling"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fiver",
+   "tier": 3
+  },
+  {
+   "answer": "Tenner",
+   "tier": 3
+  },
+  {
+   "answer": "Twenty",
+   "tier": 3
+  },
+  {
+   "answer": "Fifty",
+   "tier": 3
+  },
+  {
+   "answer": "Hundred",
+   "tier": 3
+  },
+  {
+   "answer": "Pony",
+   "tier": 3
+  },
+  {
+   "answer": "Monkey",
+   "tier": 3
+  },
+  {
+   "answer": "Score",
+   "tier": 3
+  },
+  {
+   "answer": "Ton",
+   "tier": 3
+  },
+  {
+   "answer": "Bag",
+   "tier": 3
+  },
+  {
+   "answer": "Shrapnel",
+   "tier": 3
+  },
+  {
+   "answer": "Bits",
+   "aliases": [
+    "Two bits"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sawbuck",
+   "aliases": [
+    "Fin",
+    "Double sawbuck"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "C-note",
+   "aliases": [
+    "Century"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Large",
+   "aliases": [
+    "Large ones"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Racks",
+   "aliases": [
+    "Rack"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bands",
+   "aliases": [
+    "Band",
+    "Bandz"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Guap",
+   "aliases": [
+    "Gwop"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mazuma",
+   "tier": 3
+  },
+  {
+   "answer": "Boodle",
+   "tier": 3
+  },
+  {
+   "answer": "Pocket money",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An everyday phrase for a kind of money. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Pin money",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An everyday phrase for a kind of money. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Mad money",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An everyday phrase for a kind of money. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Funny money",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An everyday phrase for a kind of money. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Monopoly money",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An everyday phrase for a kind of money. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Peanuts",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "For a little money. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Chicken feed",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "For a little money. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Small change",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "For a little money. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Megabucks",
+   "aliases": [
+    "Big bucks"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cha-ching",
+   "aliases": [
+    "Ka-ching"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "The sound rather than the money. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Brass razoo",
+   "aliases": [
+    "Razoo"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Spondulicks",
+   "aliases": [
+    "Spondulix",
+    "Spondoolies",
+    "Spondoolicks"
+   ],
+   "tier": 6,
+   "lore": "An old American word for money from the 1850s. Nobody is quite sure where it came from, which the deep finds charming."
+  },
+  {
+   "answer": "Dinero",
+   "tier": 2
+  },
+  {
+   "answer": "Dollars and cents",
+   "tier": 2,
+   "aliases": [
+    "Dollaz",
+    "Dollas"
+   ]
+  },
+  {
+   "answer": "Notes and coins",
+   "tier": 2
+  },
+  {
+   "answer": "Bankroll",
+   "tier": 3
+  },
+  {
+   "answer": "Wedge",
+   "tier": 3
+  },
+  {
+   "answer": "Wodge",
+   "tier": 3
+  },
+  {
+   "answer": "Dibs",
+   "tier": 3
+  },
+  {
+   "answer": "Brass farthing",
+   "tier": 3
+  },
+  {
+   "answer": "Bean",
+   "tier": 3,
+   "aliases": [
+    "Beans",
+    "A hill of beans"
+   ]
+  },
+  {
+   "answer": "Plata",
+   "tier": 3
+  },
+  {
+   "answer": "Yen",
+   "tier": 3
+  },
+  {
+   "answer": "Bucks fizz",
+   "tier": 3
+  },
+  {
+   "answer": "Squid",
+   "tier": 3,
+   "aliases": [
+    "Squids"
+   ]
+  },
+  {
+   "answer": "Bar",
+   "tier": 3,
+   "aliases": [
+    "Bars"
+   ]
+  },
+  {
+   "answer": "Nicker",
+   "tier": 3,
+   "aliases": [
+    "Nickers"
+   ]
+  },
+  {
+   "answer": "Sovs",
+   "tier": 3,
+   "aliases": [
+    "Sov"
+   ]
+  },
+  {
+   "answer": "Tanner",
+   "tier": 3
+  },
+  {
+   "answer": "Florin",
+   "tier": 3
+  },
+  {
+   "answer": "Thruppence",
+   "tier": 3
+  },
+  {
+   "answer": "Ha'penny",
+   "tier": 3
+  },
+  {
+   "answer": "Two bob",
+   "tier": 3
+  },
+  {
+   "answer": "Zack",
+   "tier": 3
+  },
+  {
+   "answer": "Deener",
+   "tier": 3,
+   "aliases": [
+    "Deaner"
+   ]
+  },
+  {
+   "answer": "Quid's worth",
+   "tier": 3
+  },
+  {
+   "answer": "Pinkie",
+   "tier": 3,
+   "aliases": [
+    "Pinky"
+   ]
+  },
+  {
+   "answer": "Purple people eater",
+   "tier": 3
+  },
+  {
+   "answer": "Grey nurse",
+   "tier": 3,
+   "aliases": [
+    "Gray nurse"
+   ]
+  },
+  {
+   "answer": "Banana",
+   "tier": 3,
+   "aliases": [
+    "Bananas"
+   ]
+  },
+  {
+   "answer": "Bluey",
+   "tier": 3,
+   "aliases": [
+    "Blueys"
+   ]
+  },
+  {
+   "answer": "Yellow",
+   "tier": 3,
+   "aliases": [
+    "Yellow one"
+   ]
+  },
+  {
+   "answer": "Pavarotti",
+   "tier": 3,
+   "aliases": [
+    "Pavarottis"
+   ]
+  },
+  {
+   "answer": "Ayrton Senna",
+   "tier": 3,
+   "aliases": [
+    "Ayrton",
+    "Tenner Senna"
+   ]
+  },
+  {
+   "answer": "Archer",
+   "tier": 3
+  },
+  {
+   "answer": "Cockle",
+   "tier": 3,
+   "aliases": [
+    "Cock and hen",
+    "Hen"
+   ]
+  },
+  {
+   "answer": "Lady Godiva",
+   "tier": 3,
+   "aliases": [
+    "Godiva"
+   ]
+  },
+  {
+   "answer": "Bullseye",
+   "tier": 3
+  },
+  {
+   "answer": "Long un",
+   "tier": 3
+  },
+  {
+   "answer": "Carpet",
+   "tier": 3
+  },
+  {
+   "answer": "Bottle",
+   "tier": 3
+  },
+  {
+   "answer": "Commodore",
+   "tier": 3
+  },
+  {
+   "answer": "Jacks",
+   "tier": 3,
+   "aliases": [
+    "Jack"
+   ]
+  },
+  {
+   "answer": "Bread and butter",
+   "tier": 3
+  },
+  {
+   "answer": "Bank",
+   "tier": 3
+  },
+  {
+   "answer": "Paper chase",
+   "tier": 3
+  },
+  {
+   "answer": "Funds",
+   "tier": 3
+  },
+  {
+   "answer": "Wampum",
+   "tier": 3
+  },
+  {
+   "answer": "Cowries",
+   "tier": 3,
+   "aliases": [
+    "Cowrie shells"
+   ]
+  },
+  {
+   "answer": "Doubloons",
+   "tier": 3,
+   "aliases": [
+    "Doubloon"
+   ]
+  },
+  {
+   "answer": "Pieces of eight",
+   "tier": 3
+  },
+  {
+   "answer": "Ducats",
+   "tier": 3,
+   "aliases": [
+    "Ducat",
+    "Ducketts",
+    "Duckets"
+   ]
+  },
+  {
+   "answer": "Sovereigns",
+   "tier": 3
+  },
+  {
+   "answer": "Gold",
+   "tier": 3
+  },
+  {
+   "answer": "Moneybags",
+   "tier": 3
+  },
+  {
+   "answer": "Mint",
+   "tier": 3
+  },
+  {
+   "answer": "Packet",
+   "tier": 3
+  },
+  {
+   "answer": "Pretty penny",
+   "tier": 3
+  },
+  {
+   "answer": "Arm and a leg",
+   "tier": 3
+  },
+  {
+   "answer": "Bomb",
+   "tier": 3
+  },
+  {
+   "answer": "Fortune",
+   "tier": 3,
+   "aliases": [
+    "A small fortune"
+   ]
+  },
+  {
+   "answer": "King's ransom",
+   "tier": 3
+  },
+  {
+   "answer": "Pile",
+   "tier": 3
+  },
+  {
+   "answer": "Bundle",
+   "tier": 3
+  },
+  {
+   "answer": "Killing",
+   "tier": 3
+  },
+  {
+   "answer": "Motza",
+   "tier": 3,
+   "aliases": [
+    "Motser",
+    "Motzer"
+   ]
+  },
+  {
+   "answer": "Squillions",
+   "tier": 3,
+   "aliases": [
+    "Squillion",
+    "Zillions",
+    "Gazillions"
+   ]
+  },
+  {
+   "answer": "Cheddar cheese",
+   "tier": 3
+  },
+  {
+   "answer": "Stacks",
+   "tier": 3,
+   "aliases": [
+    "Stack"
+   ]
+  },
+  {
+   "answer": "Racks on racks",
+   "tier": 3
+  },
+  {
+   "answer": "Blue faces",
+   "tier": 3,
+   "aliases": [
+    "Blue strips"
+   ]
+  },
+  {
+   "answer": "Hunnids",
+   "tier": 3,
+   "aliases": [
+    "Hundos",
+    "Hunnies"
+   ]
+  },
+  {
+   "answer": "Big ones",
+   "tier": 3,
+   "aliases": [
+    "Big one"
+   ]
+  },
+  {
+   "answer": "Fetty",
+   "tier": 3,
+   "aliases": [
+    "Fetti"
+   ]
+  },
+  {
+   "answer": "Guala",
+   "tier": 3,
+   "aliases": [
+    "Gwala"
+   ]
+  },
+  {
+   "answer": "Kale",
+   "tier": 3
+  },
+  {
+   "answer": "Cake",
+   "tier": 3
+  },
+  {
+   "answer": "Dead presidents",
+   "tier": 3
+  },
+  {
+   "answer": "Franklins",
+   "tier": 3,
+   "aliases": [
+    "Franklin"
+   ]
+  },
+  {
+   "answer": "Grant",
+   "tier": 3,
+   "aliases": [
+    "Grants"
+   ]
+  },
+  {
+   "answer": "Jacksons",
+   "tier": 3,
+   "aliases": [
+    "Jackson"
+   ]
+  },
+  {
+   "answer": "Lincolns",
+   "tier": 3
+  },
+  {
+   "answer": "Washingtons",
+   "tier": 3
+  },
+  {
+   "answer": "Hamiltons",
+   "tier": 3
+  },
+  {
+   "answer": "Sats",
+   "tier": 3
+  },
+  {
+   "answer": "Ching",
+   "tier": 3,
+   "aliases": [
+    "Chang"
+   ]
+  },
+  {
+   "answer": "Brass monkey",
+   "tier": 3
+  },
+  {
+   "answer": "Lettuce leaves",
+   "tier": 3,
+   "aliases": [
+    "Leaves"
+   ]
+  },
+  {
+   "answer": "Long green",
+   "tier": 3
+  },
+  {
+   "answer": "Greenery",
+   "tier": 3
+  },
+  {
+   "answer": "Ready money",
+   "tier": 3,
+   "aliases": [
+    "Ready cash"
+   ]
+  },
+  {
+   "answer": "Spending money",
+   "tier": 3
+  },
+  {
+   "answer": "Petty cash",
+   "tier": 3
+  },
+  {
+   "answer": "Walking-around money",
+   "tier": 3
+  },
+  {
+   "answer": "Slush fund",
+   "tier": 3
+  },
+  {
+   "answer": "Dough-re-mi",
+   "tier": 3,
+   "aliases": [
+    "Do re mi"
+   ]
+  },
+  {
+   "answer": "Iron",
+   "tier": 3,
+   "aliases": [
+    "Iron horse"
+   ]
+  },
+  {
+   "answer": "Pelf",
+   "tier": 4
+  },
+  {
+   "answer": "Mammon",
+   "tier": 4
+  },
+  {
+   "answer": "Oof",
+   "tier": 4,
+   "aliases": [
+    "Ooftish"
+   ]
+  },
+  {
+   "answer": "Spondulics",
+   "tier": 4
+  },
+  {
+   "answer": "Blunt",
+   "tier": 4
+  },
+  {
+   "answer": "Rivets",
+   "tier": 4
+  },
+  {
+   "answer": "Dust",
+   "tier": 4,
+   "aliases": [
+    "Gold dust"
+   ]
+  },
+  {
+   "answer": "Shiners",
+   "tier": 4,
+   "aliases": [
+    "Shiner"
+   ]
+  },
+  {
+   "answer": "Mazoola",
+   "tier": 4,
+   "aliases": [
+    "Mazooma"
+   ]
+  },
+  {
+   "answer": "Kopecks",
+   "tier": 4
+  },
+  {
+   "answer": "Rand",
+   "tier": 4
+  },
+  {
+   "answer": "Shrapnel coins",
+   "tier": 4,
+   "aliases": [
+    "Loose change",
+    "Change",
+    "Coppers",
+    "Copper",
+    "Silver",
+    "Small coins"
+   ]
+  },
+  {
+   "answer": "Pennies",
+   "tier": 4,
+   "aliases": [
+    "Penny",
+    "Cents"
+   ]
+  },
+  {
+   "answer": "Nickel",
+   "tier": 4,
+   "aliases": [
+    "Nickels",
+    "Dime",
+    "Dimes",
+    "Quarter",
+    "Quarters"
+   ]
+  },
+  {
+   "answer": "Two cents",
+   "tier": 4
+  },
+  {
+   "answer": "Bling bling",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "More jewellery than cash. The deep accepts the sparkle."
+    }
+   ]
+  },
+  {
+   "answer": "Spare change",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Change, really. The deep lets it jingle."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Money",
+   "aliases": [
+    "Currency",
+    "Dollar",
+    "Dollars",
+    "Pound",
+    "Pounds",
+    "Euro",
+    "Note",
+    "Notes"
+   ],
+   "reason": "The proper word, not slang. Give the deep some slang."
+  }
+ ],
+ "section": "Word play"
+}

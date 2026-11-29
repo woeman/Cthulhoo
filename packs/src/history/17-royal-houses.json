@@ -1,0 +1,6833 @@
+{
+ "id": "history-royal-houses",
+ "text": "Name a royal house or dynasty.",
+ "category": "history",
+ "flavor": "Crowns pass down like noses, chins and the odd family curse. Some lines run back further than history.",
+ "rules": "Any royal or imperial house, or any dynasty that ruled a state, from any age or land. Noble families that never reigned don't count, and nor do houses of fiction.",
+ "answers": [
+  {
+   "answer": "Tudor",
+   "aliases": [
+    "House of Tudor",
+    "Tudor dynasty",
+    "Tudor family",
+    "Welsh royal family"
+   ],
+   "tier": 1,
+   "lore": "Its rise began when Owen Tudor, a Welsh courtier, married Henry V's widow, quite possibly in secret.",
+   "lenient": [
+    {
+     "said": [
+      "Welsh royal family"
+     ],
+     "line": "Welsh by descent, English by crown. The deep counts the Tudors."
+    }
+   ]
+  },
+  {
+   "answer": "Windsor",
+   "aliases": [
+    "Mountbatten-Windsor",
+    "British royal family",
+    "House of Windsor",
+    "Windsor dynasty",
+    "Windsor family",
+    "English royal family",
+    "UK royal family",
+    "Royal Family of the United Kingdom"
+   ],
+   "tier": 1,
+   "lore": "Adopted in 1917 in place of Saxe-Coburg and Gotha, which sounded far too German in wartime.",
+   "lenient": [
+    {
+     "said": [
+      "British royal family",
+      "English royal family",
+      "UK royal family",
+      "Royal Family of the United Kingdom"
+     ],
+     "line": "Described, not named. The deep knows which family. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Stuart",
+   "aliases": [
+    "Stewart",
+    "Stuarts",
+    "Stewarts",
+    "House of Stuart",
+    "Stuart dynasty",
+    "Stuart family",
+    "Scottish royal family"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Plantagenet",
+   "aliases": [
+    "Plantagenets",
+    "House of Plantagenet",
+    "Plantagenet dynasty",
+    "Plantagenet family"
+   ],
+   "tier": 1,
+   "lore": "Named, legend says, after the sprig of broom, planta genista, that Geoffrey of Anjou wore in his hat."
+  },
+  {
+   "answer": "Habsburg",
+   "aliases": [
+    "Hapsburg",
+    "Habsburg-Lorraine",
+    "Austrian Habsburgs",
+    "Spanish Habsburgs",
+    "House of Austria",
+    "Austrian imperial family",
+    "House of Habsburg",
+    "Habsburg dynasty",
+    "Habsburg family",
+    "Habsburg Empire",
+    "Austrian royal family",
+    "Philippine dynasty",
+    "Hungarian royal family",
+    "Czech royal family",
+    "Bohemian royal family"
+   ],
+   "tier": 1,
+   "lore": "Generations of marrying cousins left the family with a famously jutting jaw."
+  },
+  {
+   "answer": "Romanov",
+   "aliases": [
+    "Romanoff",
+    "Romanov-Holstein-Gottorp",
+    "Holstein-Gottorp-Romanov",
+    "Russian imperial family",
+    "Russian royal family",
+    "House of Romanov",
+    "Romanov dynasty",
+    "Romanov family"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Russian imperial family",
+      "Russian royal family"
+     ],
+     "line": "Described, not named. The deep knows which family. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Ming",
+   "aliases": [
+    "Southern Ming",
+    "House of Ming",
+    "Ming dynasty",
+    "Ming family",
+    "Zhu dynasty",
+    "House of Zhu",
+    "Zhu family"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "York",
+   "aliases": [
+    "Yorkist",
+    "Yorkists",
+    "House of York",
+    "York dynasty",
+    "York family"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lancaster",
+   "aliases": [
+    "Lancastrian",
+    "Lancastrians",
+    "House of Lancaster",
+    "Lancaster dynasty",
+    "Lancaster family"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hanover",
+   "aliases": [
+    "Hanoverian",
+    "Hanoverians",
+    "Brunswick-Lüneburg",
+    "Brunswick",
+    "House of Hanover",
+    "Hanover dynasty",
+    "Hanover family",
+    "Hanoverian royal family"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Normandy",
+   "aliases": [
+    "Normans",
+    "Norman",
+    "Norman dynasty",
+    "Normandie",
+    "House of Normandy",
+    "Normandy dynasty",
+    "Normandy family"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wessex",
+   "aliases": [
+    "Cerdicings",
+    "Cerdicing",
+    "West Saxon dynasty",
+    "House of Wessex",
+    "Wessex dynasty",
+    "Wessex family"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saxe-Coburg and Gotha",
+   "aliases": [
+    "Saxe-Coburg",
+    "Saxe-Coburg-Gotha",
+    "Coburg",
+    "House of Belgium",
+    "Belgian royal family",
+    "House of Saxe-Coburg and Gotha",
+    "Saxe-Coburg and Gotha dynasty",
+    "Saxe-Coburg and Gotha family",
+    "Bulgarian royal family"
+   ],
+   "tier": 2,
+   "lore": "Its children married into so many thrones that Bismarck, it is said, called Coburg the stud farm of Europe."
+  },
+  {
+   "answer": "Bourbon",
+   "aliases": [
+    "Bourbons",
+    "Bourbon-Two Sicilies",
+    "Bourbon-Anjou",
+    "Spanish royal family",
+    "House of Bourbon",
+    "Bourbon dynasty",
+    "Bourbon family"
+   ],
+   "tier": 2,
+   "lore": "Its Spanish branch still reigns: Felipe VI is a Bourbon.",
+   "lenient": [
+    {
+     "said": [
+      "Spanish royal family"
+     ],
+     "line": "Described, not named. The deep knows which family. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Valois",
+   "aliases": [
+    "Valois-Angoulême",
+    "Valois-Orléans",
+    "House of Valois",
+    "Valois dynasty",
+    "Valois family"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bonaparte",
+   "aliases": [
+    "Bonapartes",
+    "Napoleonic dynasty",
+    "House of Bonaparte",
+    "Bonaparte dynasty",
+    "Bonaparte family",
+    "French imperial family"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Capet",
+   "aliases": [
+    "Capetian",
+    "Capetians",
+    "House of France",
+    "French royal family",
+    "House of Capet",
+    "Capet dynasty",
+    "Capet family"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Carolingian",
+   "aliases": [
+    "Carolingians",
+    "Pippinid",
+    "Pippinids",
+    "Arnulfing",
+    "House of Carolingian",
+    "Carolingian dynasty",
+    "Carolingian family",
+    "Carolingian Empire"
+   ],
+   "tier": 2,
+   "lore": "Named after its Charleses, Carolus in Latin: Charles Martel and his grandson Charlemagne."
+  },
+  {
+   "answer": "Merovingian",
+   "aliases": [
+    "Merovingians",
+    "House of Merovingian",
+    "Merovingian dynasty",
+    "Merovingian family"
+   ],
+   "tier": 2,
+   "lore": "The long-haired kings of the Franks. A rival could be put out of the running by having his hair cut off."
+  },
+  {
+   "answer": "Grimaldi",
+   "aliases": [
+    "Monegasque princely family",
+    "Monaco royal family",
+    "House of Grimaldi",
+    "Grimaldi dynasty",
+    "Grimaldi family",
+    "Monegasque royal family"
+   ],
+   "tier": 2,
+   "lore": "Took Monaco in 1297 when Francesco Grimaldi, it is said, slipped into the fortress disguised as a friar.",
+   "lenient": [
+    {
+     "said": [
+      "Monegasque princely family",
+      "Monaco royal family",
+      "Monegasque royal family"
+     ],
+     "line": "Princes, strictly, not kings. The deep knows the family. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Hohenzollern",
+   "aliases": [
+    "Hohenzollern-Sigmaringen",
+    "German imperial family",
+    "Prussian royal family",
+    "Romanian royal family",
+    "House of Hohenzollern",
+    "Hohenzollern dynasty",
+    "Hohenzollern family"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Medici",
+   "aliases": [
+    "House of Medici",
+    "Medici dynasty",
+    "Medici family"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ptolemaic",
+   "aliases": [
+    "Ptolemies",
+    "Ptolemy",
+    "Lagid",
+    "Lagids",
+    "House of Ptolemy",
+    "Ptolemaic Kingdom",
+    "Ptolemaic period",
+    "Thirty-Third Dynasty",
+    "33rd Dynasty",
+    "House of Ptolemaic",
+    "Ptolemaic dynasty",
+    "Ptolemaic family"
+   ],
+   "tier": 2,
+   "lore": "Greek-speaking rulers of Egypt for nearly three centuries. Cleopatra was the first of them, it is said, to learn Egyptian."
+  },
+  {
+   "answer": "Ottoman",
+   "aliases": [
+    "Ottomans",
+    "House of Osman",
+    "Osmanoğlu",
+    "Osmanli",
+    "House of Ottoman",
+    "Ottoman dynasty",
+    "Ottoman family",
+    "Ottoman Empire",
+    "Ottoman imperial family",
+    "Ottoman royal family"
+   ],
+   "tier": 2,
+   "lore": "Ruled for over six centuries, from around 1299 until 1922."
+  },
+  {
+   "answer": "Saud",
+   "aliases": [
+    "House of Saud",
+    "Al Saud",
+    "Saudi royal family",
+    "Saud dynasty",
+    "Saud family"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mughal",
+   "aliases": [
+    "Moghul",
+    "Mogul",
+    "Mughals",
+    "Moguls",
+    "Timurids of India",
+    "Gurkani",
+    "House of Mughal",
+    "Mughal dynasty",
+    "Mughal family",
+    "Mughal Empire",
+    "Mughal royal family",
+    "Mughal imperial family"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Qing",
+   "aliases": [
+    "Ch'ing",
+    "Manchu dynasty",
+    "Manchu",
+    "Aisin Gioro",
+    "House of Qing",
+    "Qing dynasty",
+    "Qing family"
+   ],
+   "tier": 2,
+   "lore": "China's last imperial house. Its last emperor, Puyi, later worked as a gardener at the Beijing Botanical Garden."
+  },
+  {
+   "answer": "Han",
+   "aliases": [
+    "Western Han",
+    "Eastern Han",
+    "Former Han",
+    "House of Han",
+    "Han dynasty",
+    "Han family"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tang",
+   "aliases": [
+    "House of Tang",
+    "Tang dynasty",
+    "Tang family"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Qin",
+   "aliases": [
+    "Ch'in",
+    "House of Qin",
+    "Qin dynasty",
+    "Qin family"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Song",
+   "aliases": [
+    "Sung",
+    "Northern Song",
+    "Southern Song",
+    "House of Song",
+    "Song dynasty",
+    "Song family"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yuan",
+   "aliases": [
+    "Northern Yuan",
+    "House of Yuan",
+    "Yuan dynasty",
+    "Yuan family",
+    "Mongol dynasty"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Borgia",
+   "aliases": [
+    "Borgias",
+    "House of Borgia",
+    "Borgia family",
+    "Borgia dynasty"
+   ],
+   "tier": 2,
+   "lore": "Two Borgias became pope, and Alexander VI's son Cesare carved out a duchy of his own in the Romagna."
+  },
+  {
+   "answer": "Orange-Nassau",
+   "aliases": [
+    "House of Orange",
+    "Orange",
+    "Dutch royal family",
+    "House of Orange-Nassau",
+    "Orange-Nassau dynasty",
+    "Orange-Nassau family"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bruce",
+   "aliases": [
+    "House of Bruce",
+    "Bruce dynasty",
+    "Bruce family"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Orléans",
+   "aliases": [
+    "Orleanist",
+    "House of Orléans",
+    "Orléans dynasty",
+    "Orléans family"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anjou",
+   "aliases": [
+    "Angevin",
+    "Angevins",
+    "Angevin Empire",
+    "Capetian House of Anjou",
+    "House of Anjou",
+    "Anjou dynasty",
+    "Anjou family"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wittelsbach",
+   "aliases": [
+    "Bavarian royal family",
+    "House of Wittelsbach",
+    "Wittelsbach dynasty",
+    "Wittelsbach family"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hohenstaufen",
+   "aliases": [
+    "Staufer",
+    "Staufen",
+    "House of Hohenstaufen",
+    "Hohenstaufen dynasty",
+    "Hohenstaufen family"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Liechtenstein",
+   "aliases": [
+    "House of Liechtenstein",
+    "Liechtenstein dynasty",
+    "Liechtenstein family",
+    "Liechtenstein royal family",
+    "Liechtenstein princely family"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Árpád",
+   "aliases": [
+    "Árpáds",
+    "Arpadian",
+    "House of Árpád",
+    "Árpád dynasty",
+    "Árpád family"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Piast",
+   "aliases": [
+    "Piasts",
+    "House of Piast",
+    "Piast dynasty",
+    "Piast family"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jagiellon",
+   "aliases": [
+    "Jagiellonian",
+    "Jagiellonians",
+    "House of Jagiellon",
+    "Jagiellon dynasty",
+    "Jagiellon family"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vasa",
+   "aliases": [
+    "Wasa",
+    "House of Vasa",
+    "Vasa dynasty",
+    "Vasa family"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Glücksburg",
+   "aliases": [
+    "Schleswig-Holstein-Sonderburg-Glücksburg",
+    "Danish royal family",
+    "Norwegian royal family",
+    "Greek royal family",
+    "House of Glücksburg",
+    "Glücksburg dynasty",
+    "Glücksburg family",
+    "Monpezat",
+    "House of Monpezat",
+    "Laborde de Monpezat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bernadotte",
+   "aliases": [
+    "Swedish royal family",
+    "House of Bernadotte",
+    "Bernadotte dynasty",
+    "Bernadotte family"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rurik",
+   "aliases": [
+    "Rurikid",
+    "Rurikids",
+    "Rurikovich",
+    "House of Rurik",
+    "Rurik dynasty",
+    "Rurik family"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Braganza",
+   "aliases": [
+    "Bragança",
+    "Orléans-Braganza",
+    "Saxe-Coburg-Braganza",
+    "Portuguese royal family",
+    "Brazilian imperial family",
+    "House of Braganza",
+    "Braganza dynasty",
+    "Braganza family",
+    "Brazilian royal family"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Savoy",
+   "aliases": [
+    "Savoia",
+    "Italian royal family",
+    "House of Savoy",
+    "Savoy dynasty",
+    "Savoy family"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sforza",
+   "aliases": [
+    "House of Sforza",
+    "Sforza dynasty",
+    "Sforza family"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Julio-Claudian",
+   "aliases": [
+    "Julio-Claudians",
+    "House of Julio-Claudian",
+    "Julio-Claudian dynasty",
+    "Julio-Claudian family",
+    "Julian dynasty",
+    "Julii Caesares"
+   ],
+   "tier": 3,
+   "lore": "Rome's first imperial house, from Augustus to Nero. Not one of its emperors was succeeded by a son born to him."
+  },
+  {
+   "answer": "Flavian",
+   "aliases": [
+    "Flavians",
+    "House of Flavian",
+    "Flavian dynasty",
+    "Flavian family"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nerva–Antonine",
+   "aliases": [
+    "Antonine",
+    "Antonines",
+    "Nerva-Antonines",
+    "House of Nerva–Antonine",
+    "Nerva–Antonine dynasty",
+    "Nerva–Antonine family"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Komnenos",
+   "aliases": [
+    "Comnenus",
+    "Komnenoi",
+    "Comneni",
+    "Comnenian",
+    "House of Komnenos",
+    "Komnenos dynasty",
+    "Komnenos family"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Palaiologos",
+   "aliases": [
+    "Palaeologus",
+    "Palaiologoi",
+    "Palaeologi",
+    "Palaeologan",
+    "House of Palaiologos",
+    "Palaiologos dynasty",
+    "Palaiologos family"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Achaemenid",
+   "aliases": [
+    "Achaemenids",
+    "Achaemenian",
+    "House of Achaemenes",
+    "House of Achaemenid",
+    "Achaemenid dynasty",
+    "Achaemenid family",
+    "Achaemenid Empire"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Seleucid",
+   "aliases": [
+    "Seleucids",
+    "House of Seleucus",
+    "House of Seleucid",
+    "Seleucid dynasty",
+    "Seleucid family",
+    "Seleucid Empire"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sasanian",
+   "aliases": [
+    "Sassanid",
+    "Sassanian",
+    "Sasanids",
+    "Sassanids",
+    "House of Sasan",
+    "House of Sasanian",
+    "Sasanian dynasty",
+    "Sasanian family",
+    "Sasanian Empire"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "House of David",
+   "aliases": [
+    "Davidic line",
+    "Davidic dynasty",
+    "Line of David",
+    "Davidic"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Umayyad",
+   "aliases": [
+    "Umayyads",
+    "Omayyad",
+    "Banu Umayya",
+    "House of Umayyad",
+    "Umayyad dynasty",
+    "Umayyad family",
+    "Umayyad Caliphate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Abbasid",
+   "aliases": [
+    "Abbasids",
+    "House of Abbasid",
+    "Abbasid dynasty",
+    "Abbasid family",
+    "Abbasid Caliphate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fatimid",
+   "aliases": [
+    "Fatimids",
+    "House of Fatimid",
+    "Fatimid dynasty",
+    "Fatimid family",
+    "Fatimid Caliphate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ayyubid",
+   "aliases": [
+    "Ayyubids",
+    "House of Ayyubid",
+    "Ayyubid dynasty",
+    "Ayyubid family",
+    "Ayyubid Sultanate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mamluk",
+   "aliases": [
+    "Mamluks",
+    "Bahri",
+    "Burji",
+    "Slave dynasty",
+    "Mameluke",
+    "Mamelukes",
+    "House of Mamluk",
+    "Mamluk dynasty",
+    "Mamluk family",
+    "Mamluk Sultanate",
+    "Ilbari"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Seljuk",
+   "aliases": [
+    "Seljuks",
+    "Seljuq",
+    "House of Seljuk",
+    "Seljuk dynasty",
+    "Seljuk family",
+    "Seljuk Empire"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Safavid",
+   "aliases": [
+    "Safavids",
+    "House of Safavid",
+    "Safavid dynasty",
+    "Safavid family",
+    "Safavid Empire"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Qajar",
+   "aliases": [
+    "Kadjar",
+    "Qajars",
+    "House of Qajar",
+    "Qajar dynasty",
+    "Qajar family"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pahlavi",
+   "aliases": [
+    "House of Pahlavi",
+    "Pahlavi dynasty",
+    "Pahlavi family",
+    "Iranian royal family",
+    "Iranian imperial family",
+    "Persian royal family",
+    "Persian imperial family"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Timurid",
+   "aliases": [
+    "Timurids",
+    "House of Timur",
+    "House of Timurid",
+    "Timurid dynasty",
+    "Timurid family",
+    "Timurid Empire"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hashemite",
+   "aliases": [
+    "Hashemites",
+    "Hashimite",
+    "Jordanian royal family",
+    "House of Hashemite",
+    "Hashemite dynasty",
+    "Hashemite family",
+    "Iraqi royal family"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Muhammad Ali dynasty",
+   "aliases": [
+    "Alawiyya dynasty",
+    "Muhammad Ali",
+    "House of Muhammad Ali",
+    "Egyptian royal family"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alaouite",
+   "aliases": [
+    "Alawite dynasty",
+    "Alaouites",
+    "Filali",
+    "Moroccan royal family",
+    "House of Alaouite",
+    "Alaouite dynasty",
+    "Alaouite family"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Maurya",
+   "aliases": [
+    "Mauryan",
+    "Mauryas",
+    "Mauryan Empire",
+    "House of Maurya",
+    "Maurya dynasty",
+    "Maurya family",
+    "Maurya Empire"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gupta",
+   "aliases": [
+    "Guptas",
+    "House of Gupta",
+    "Gupta dynasty",
+    "Gupta family",
+    "Gupta Empire"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chola",
+   "aliases": [
+    "Cholas",
+    "House of Chola",
+    "Chola dynasty",
+    "Chola family",
+    "Chola Empire"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zhou",
+   "aliases": [
+    "Chou",
+    "Western Zhou",
+    "Eastern Zhou",
+    "House of Zhou",
+    "Zhou dynasty",
+    "Zhou family"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shang",
+   "aliases": [
+    "Yin dynasty",
+    "Shang-Yin",
+    "House of Shang",
+    "Shang dynasty",
+    "Shang family"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sui",
+   "aliases": [
+    "House of Sui",
+    "Sui dynasty",
+    "Sui family"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Xia",
+   "aliases": [
+    "Hsia",
+    "House of Xia",
+    "Xia dynasty",
+    "Xia family"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jin",
+   "aliases": [
+    "Western Jin",
+    "Eastern Jin",
+    "Jurchen Jin",
+    "House of Jin",
+    "Jin dynasty",
+    "Jin family"
+   ],
+   "tier": 3,
+   "lore": "China's two great Jin dynasties lived seven centuries apart and are written with different characters. Either will do."
+  },
+  {
+   "answer": "Joseon",
+   "aliases": [
+    "Chosŏn",
+    "Yi dynasty",
+    "House of Yi",
+    "Jeonju Yi",
+    "Korean Empire",
+    "House of Joseon",
+    "Joseon dynasty",
+    "Joseon family",
+    "Lee dynasty",
+    "House of Lee",
+    "Yi family",
+    "Lee family",
+    "Korean royal family",
+    "Korean imperial family"
+   ],
+   "tier": 3,
+   "lore": "Korea's last dynasty, which ruled for more than five centuries, from 1392."
+  },
+  {
+   "answer": "Goryeo",
+   "aliases": [
+    "Koryo",
+    "House of Goryeo",
+    "Goryeo dynasty",
+    "Goryeo family",
+    "Wang dynasty",
+    "House of Wang",
+    "Wang"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Silla",
+   "aliases": [
+    "House of Silla",
+    "Silla dynasty",
+    "Silla family"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Goguryeo",
+   "aliases": [
+    "Koguryo",
+    "House of Goguryeo",
+    "Goguryeo dynasty",
+    "Goguryeo family"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Imperial House of Japan",
+   "aliases": [
+    "Yamato dynasty",
+    "Yamato",
+    "Japanese imperial family",
+    "Chrysanthemum Throne",
+    "Imperial family of Japan",
+    "Japanese royal family",
+    "Mikado"
+   ],
+   "tier": 3,
+   "lore": "Often called the oldest continuous hereditary monarchy in the world, traditionally dated to 660 BC."
+  },
+  {
+   "answer": "Tokugawa",
+   "aliases": [
+    "Tokugawa shogunate",
+    "Edo shogunate",
+    "House of Tokugawa",
+    "Tokugawa dynasty",
+    "Tokugawa family",
+    "Tokugawa clan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Minamoto",
+   "aliases": [
+    "Kamakura shogunate",
+    "Kamakura",
+    "House of Minamoto",
+    "Minamoto dynasty",
+    "Minamoto family",
+    "Minamoto clan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chakri",
+   "aliases": [
+    "Thai royal family",
+    "House of Chakri",
+    "Chakri dynasty",
+    "Chakri family",
+    "Rama dynasty"
+   ],
+   "tier": 3,
+   "lore": "Thailand's ruling house since 1782. Abroad its kings are known as Rama I, Rama II and so on."
+  },
+  {
+   "answer": "Nguyễn",
+   "aliases": [
+    "House of Nguyễn",
+    "Nguyễn dynasty",
+    "Nguyễn family",
+    "Vietnamese imperial family",
+    "Vietnamese royal family",
+    "Nguyễn lords"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Solomonic",
+   "aliases": [
+    "Solomonids",
+    "Solomonid",
+    "Ethiopian imperial family",
+    "House of Solomonic",
+    "Solomonic dynasty",
+    "Solomonic family",
+    "Ethiopian royal family"
+   ],
+   "tier": 3,
+   "lore": "Ethiopia's emperors claimed descent from King Solomon and the Queen of Sheba."
+  },
+  {
+   "answer": "Inca",
+   "aliases": [
+    "Sapa Inca",
+    "Incas",
+    "House of Inca",
+    "Inca dynasty",
+    "Inca family",
+    "Inca Empire"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "First Dynasty",
+   "aliases": [
+    "1st Dynasty",
+    "Dynasty 1",
+    "First Dynasty of Egypt",
+    "1st Dynasty of Egypt",
+    "First Dynasty of Ancient Egypt",
+    "1st Dynasty of Ancient Egypt",
+    "Egyptian 1st Dynasty",
+    "Egypt's 1st Dynasty",
+    "1st Egyptian Dynasty",
+    "First Egyptian Dynasty",
+    "Thinite dynasty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Second Dynasty",
+   "aliases": [
+    "2nd Dynasty",
+    "Dynasty 2",
+    "Second Dynasty of Egypt",
+    "2nd Dynasty of Egypt",
+    "Second Dynasty of Ancient Egypt",
+    "2nd Dynasty of Ancient Egypt",
+    "Egyptian 2nd Dynasty",
+    "Egypt's 2nd Dynasty",
+    "2nd Egyptian Dynasty",
+    "Second Egyptian Dynasty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Third Dynasty",
+   "aliases": [
+    "3rd Dynasty",
+    "Dynasty 3",
+    "Third Dynasty of Egypt",
+    "3rd Dynasty of Egypt",
+    "Third Dynasty of Ancient Egypt",
+    "3rd Dynasty of Ancient Egypt",
+    "Egyptian 3rd Dynasty",
+    "Egypt's 3rd Dynasty",
+    "3rd Egyptian Dynasty",
+    "Third Egyptian Dynasty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fourth Dynasty",
+   "aliases": [
+    "4th Dynasty",
+    "Dynasty 4",
+    "Fourth Dynasty of Egypt",
+    "4th Dynasty of Egypt",
+    "Fourth Dynasty of Ancient Egypt",
+    "4th Dynasty of Ancient Egypt",
+    "Egyptian 4th Dynasty",
+    "Egypt's 4th Dynasty",
+    "4th Egyptian Dynasty",
+    "Fourth Egyptian Dynasty"
+   ],
+   "tier": 3,
+   "lore": "The great pyramid builders: Sneferu, Khufu, Khafre and Menkaure."
+  },
+  {
+   "answer": "Fifth Dynasty",
+   "aliases": [
+    "5th Dynasty",
+    "Dynasty 5",
+    "Fifth Dynasty of Egypt",
+    "5th Dynasty of Egypt",
+    "Fifth Dynasty of Ancient Egypt",
+    "5th Dynasty of Ancient Egypt",
+    "Egyptian 5th Dynasty",
+    "Egypt's 5th Dynasty",
+    "5th Egyptian Dynasty",
+    "Fifth Egyptian Dynasty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sixth Dynasty",
+   "aliases": [
+    "6th Dynasty",
+    "Dynasty 6",
+    "Sixth Dynasty of Egypt",
+    "6th Dynasty of Egypt",
+    "Sixth Dynasty of Ancient Egypt",
+    "6th Dynasty of Ancient Egypt",
+    "Egyptian 6th Dynasty",
+    "Egypt's 6th Dynasty",
+    "6th Egyptian Dynasty",
+    "Sixth Egyptian Dynasty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Seventh Dynasty",
+   "aliases": [
+    "7th Dynasty",
+    "Dynasty 7",
+    "Seventh Dynasty of Egypt",
+    "7th Dynasty of Egypt",
+    "Seventh Dynasty of Ancient Egypt",
+    "7th Dynasty of Ancient Egypt",
+    "Egyptian 7th Dynasty",
+    "Egypt's 7th Dynasty",
+    "7th Egyptian Dynasty",
+    "Seventh Egyptian Dynasty"
+   ],
+   "tier": 3,
+   "lore": "Manetho credits it with seventy kings in seventy days. Historians suspect it never existed."
+  },
+  {
+   "answer": "Eighth Dynasty",
+   "aliases": [
+    "8th Dynasty",
+    "Dynasty 8",
+    "Eighth Dynasty of Egypt",
+    "8th Dynasty of Egypt",
+    "Eighth Dynasty of Ancient Egypt",
+    "8th Dynasty of Ancient Egypt",
+    "Egyptian 8th Dynasty",
+    "Egypt's 8th Dynasty",
+    "8th Egyptian Dynasty",
+    "Eighth Egyptian Dynasty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ninth Dynasty",
+   "aliases": [
+    "9th Dynasty",
+    "Dynasty 9",
+    "Ninth Dynasty of Egypt",
+    "9th Dynasty of Egypt",
+    "Ninth Dynasty of Ancient Egypt",
+    "9th Dynasty of Ancient Egypt",
+    "Egyptian 9th Dynasty",
+    "Egypt's 9th Dynasty",
+    "9th Egyptian Dynasty",
+    "Ninth Egyptian Dynasty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tenth Dynasty",
+   "aliases": [
+    "10th Dynasty",
+    "Dynasty 10",
+    "Tenth Dynasty of Egypt",
+    "10th Dynasty of Egypt",
+    "Tenth Dynasty of Ancient Egypt",
+    "10th Dynasty of Ancient Egypt",
+    "Egyptian 10th Dynasty",
+    "Egypt's 10th Dynasty",
+    "10th Egyptian Dynasty",
+    "Tenth Egyptian Dynasty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eleventh Dynasty",
+   "aliases": [
+    "11th Dynasty",
+    "Dynasty 11",
+    "Eleventh Dynasty of Egypt",
+    "11th Dynasty of Egypt",
+    "Eleventh Dynasty of Ancient Egypt",
+    "11th Dynasty of Ancient Egypt",
+    "Egyptian 11th Dynasty",
+    "Egypt's 11th Dynasty",
+    "11th Egyptian Dynasty",
+    "Eleventh Egyptian Dynasty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Twelfth Dynasty",
+   "aliases": [
+    "12th Dynasty",
+    "Dynasty 12",
+    "Twelfth Dynasty of Egypt",
+    "12th Dynasty of Egypt",
+    "Twelfth Dynasty of Ancient Egypt",
+    "12th Dynasty of Ancient Egypt",
+    "Egyptian 12th Dynasty",
+    "Egypt's 12th Dynasty",
+    "12th Egyptian Dynasty",
+    "Twelfth Egyptian Dynasty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thirteenth Dynasty",
+   "aliases": [
+    "13th Dynasty",
+    "Dynasty 13",
+    "Thirteenth Dynasty of Egypt",
+    "13th Dynasty of Egypt",
+    "Thirteenth Dynasty of Ancient Egypt",
+    "13th Dynasty of Ancient Egypt",
+    "Egyptian 13th Dynasty",
+    "Egypt's 13th Dynasty",
+    "13th Egyptian Dynasty",
+    "Thirteenth Egyptian Dynasty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fourteenth Dynasty",
+   "aliases": [
+    "14th Dynasty",
+    "Dynasty 14",
+    "Fourteenth Dynasty of Egypt",
+    "14th Dynasty of Egypt",
+    "Fourteenth Dynasty of Ancient Egypt",
+    "14th Dynasty of Ancient Egypt",
+    "Egyptian 14th Dynasty",
+    "Egypt's 14th Dynasty",
+    "14th Egyptian Dynasty",
+    "Fourteenth Egyptian Dynasty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fifteenth Dynasty",
+   "aliases": [
+    "15th Dynasty",
+    "Dynasty 15",
+    "Fifteenth Dynasty of Egypt",
+    "15th Dynasty of Egypt",
+    "Fifteenth Dynasty of Ancient Egypt",
+    "15th Dynasty of Ancient Egypt",
+    "Egyptian 15th Dynasty",
+    "Egypt's 15th Dynasty",
+    "15th Egyptian Dynasty",
+    "Fifteenth Egyptian Dynasty",
+    "Hyksos",
+    "Hyksos dynasty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sixteenth Dynasty",
+   "aliases": [
+    "16th Dynasty",
+    "Dynasty 16",
+    "Sixteenth Dynasty of Egypt",
+    "16th Dynasty of Egypt",
+    "Sixteenth Dynasty of Ancient Egypt",
+    "16th Dynasty of Ancient Egypt",
+    "Egyptian 16th Dynasty",
+    "Egypt's 16th Dynasty",
+    "16th Egyptian Dynasty",
+    "Sixteenth Egyptian Dynasty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Seventeenth Dynasty",
+   "aliases": [
+    "17th Dynasty",
+    "Dynasty 17",
+    "Seventeenth Dynasty of Egypt",
+    "17th Dynasty of Egypt",
+    "Seventeenth Dynasty of Ancient Egypt",
+    "17th Dynasty of Ancient Egypt",
+    "Egyptian 17th Dynasty",
+    "Egypt's 17th Dynasty",
+    "17th Egyptian Dynasty",
+    "Seventeenth Egyptian Dynasty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eighteenth Dynasty",
+   "aliases": [
+    "18th Dynasty",
+    "Dynasty 18",
+    "Eighteenth Dynasty of Egypt",
+    "18th Dynasty of Egypt",
+    "Eighteenth Dynasty of Ancient Egypt",
+    "18th Dynasty of Ancient Egypt",
+    "Egyptian 18th Dynasty",
+    "Egypt's 18th Dynasty",
+    "18th Egyptian Dynasty",
+    "Eighteenth Egyptian Dynasty",
+    "Thutmosid dynasty",
+    "Ahmosid dynasty",
+    "Thutmosid",
+    "Thutmosids"
+   ],
+   "tier": 3,
+   "lore": "Perhaps Egypt's most famous: Hatshepsut, Akhenaten and Tutankhamun all belonged to it."
+  },
+  {
+   "answer": "Nineteenth Dynasty",
+   "aliases": [
+    "19th Dynasty",
+    "Dynasty 19",
+    "Nineteenth Dynasty of Egypt",
+    "19th Dynasty of Egypt",
+    "Nineteenth Dynasty of Ancient Egypt",
+    "19th Dynasty of Ancient Egypt",
+    "Egyptian 19th Dynasty",
+    "Egypt's 19th Dynasty",
+    "19th Egyptian Dynasty",
+    "Nineteenth Egyptian Dynasty",
+    "Ramesside dynasty",
+    "Ramesside",
+    "Ramessides"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Twentieth Dynasty",
+   "aliases": [
+    "20th Dynasty",
+    "Dynasty 20",
+    "Twentieth Dynasty of Egypt",
+    "20th Dynasty of Egypt",
+    "Twentieth Dynasty of Ancient Egypt",
+    "20th Dynasty of Ancient Egypt",
+    "Egyptian 20th Dynasty",
+    "Egypt's 20th Dynasty",
+    "20th Egyptian Dynasty",
+    "Twentieth Egyptian Dynasty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Twenty-First Dynasty",
+   "aliases": [
+    "21st Dynasty",
+    "Dynasty 21",
+    "Twenty-First Dynasty of Egypt",
+    "21st Dynasty of Egypt",
+    "Twenty-First Dynasty of Ancient Egypt",
+    "21st Dynasty of Ancient Egypt",
+    "Egyptian 21st Dynasty",
+    "Egypt's 21st Dynasty",
+    "21st Egyptian Dynasty",
+    "Twenty-First Egyptian Dynasty",
+    "Tanite dynasty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Twenty-Second Dynasty",
+   "aliases": [
+    "22nd Dynasty",
+    "Dynasty 22",
+    "Twenty-Second Dynasty of Egypt",
+    "22nd Dynasty of Egypt",
+    "Twenty-Second Dynasty of Ancient Egypt",
+    "22nd Dynasty of Ancient Egypt",
+    "Egyptian 22nd Dynasty",
+    "Egypt's 22nd Dynasty",
+    "22nd Egyptian Dynasty",
+    "Twenty-Second Egyptian Dynasty",
+    "Libyan dynasty",
+    "Bubastite dynasty",
+    "Bubastite"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Twenty-Third Dynasty",
+   "aliases": [
+    "23rd Dynasty",
+    "Dynasty 23",
+    "Twenty-Third Dynasty of Egypt",
+    "23rd Dynasty of Egypt",
+    "Twenty-Third Dynasty of Ancient Egypt",
+    "23rd Dynasty of Ancient Egypt",
+    "Egyptian 23rd Dynasty",
+    "Egypt's 23rd Dynasty",
+    "23rd Egyptian Dynasty",
+    "Twenty-Third Egyptian Dynasty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Twenty-Fourth Dynasty",
+   "aliases": [
+    "24th Dynasty",
+    "Dynasty 24",
+    "Twenty-Fourth Dynasty of Egypt",
+    "24th Dynasty of Egypt",
+    "Twenty-Fourth Dynasty of Ancient Egypt",
+    "24th Dynasty of Ancient Egypt",
+    "Egyptian 24th Dynasty",
+    "Egypt's 24th Dynasty",
+    "24th Egyptian Dynasty",
+    "Twenty-Fourth Egyptian Dynasty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Twenty-Fifth Dynasty",
+   "aliases": [
+    "25th Dynasty",
+    "Dynasty 25",
+    "Twenty-Fifth Dynasty of Egypt",
+    "25th Dynasty of Egypt",
+    "Twenty-Fifth Dynasty of Ancient Egypt",
+    "25th Dynasty of Ancient Egypt",
+    "Egyptian 25th Dynasty",
+    "Egypt's 25th Dynasty",
+    "25th Egyptian Dynasty",
+    "Twenty-Fifth Egyptian Dynasty",
+    "Kushite dynasty",
+    "Nubian dynasty",
+    "Black Pharaohs",
+    "Kushite",
+    "Nubian pharaohs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Twenty-Sixth Dynasty",
+   "aliases": [
+    "26th Dynasty",
+    "Dynasty 26",
+    "Twenty-Sixth Dynasty of Egypt",
+    "26th Dynasty of Egypt",
+    "Twenty-Sixth Dynasty of Ancient Egypt",
+    "26th Dynasty of Ancient Egypt",
+    "Egyptian 26th Dynasty",
+    "Egypt's 26th Dynasty",
+    "26th Egyptian Dynasty",
+    "Twenty-Sixth Egyptian Dynasty",
+    "Saite dynasty",
+    "Saite"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Twenty-Seventh Dynasty",
+   "aliases": [
+    "27th Dynasty",
+    "Dynasty 27",
+    "Twenty-Seventh Dynasty of Egypt",
+    "27th Dynasty of Egypt",
+    "Twenty-Seventh Dynasty of Ancient Egypt",
+    "27th Dynasty of Ancient Egypt",
+    "Egyptian 27th Dynasty",
+    "Egypt's 27th Dynasty",
+    "27th Egyptian Dynasty",
+    "Twenty-Seventh Egyptian Dynasty",
+    "First Persian dynasty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Twenty-Eighth Dynasty",
+   "aliases": [
+    "28th Dynasty",
+    "Dynasty 28",
+    "Twenty-Eighth Dynasty of Egypt",
+    "28th Dynasty of Egypt",
+    "Twenty-Eighth Dynasty of Ancient Egypt",
+    "28th Dynasty of Ancient Egypt",
+    "Egyptian 28th Dynasty",
+    "Egypt's 28th Dynasty",
+    "28th Egyptian Dynasty",
+    "Twenty-Eighth Egyptian Dynasty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Twenty-Ninth Dynasty",
+   "aliases": [
+    "29th Dynasty",
+    "Dynasty 29",
+    "Twenty-Ninth Dynasty of Egypt",
+    "29th Dynasty of Egypt",
+    "Twenty-Ninth Dynasty of Ancient Egypt",
+    "29th Dynasty of Ancient Egypt",
+    "Egyptian 29th Dynasty",
+    "Egypt's 29th Dynasty",
+    "29th Egyptian Dynasty",
+    "Twenty-Ninth Egyptian Dynasty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thirtieth Dynasty",
+   "aliases": [
+    "30th Dynasty",
+    "Dynasty 30",
+    "Thirtieth Dynasty of Egypt",
+    "30th Dynasty of Egypt",
+    "Thirtieth Dynasty of Ancient Egypt",
+    "30th Dynasty of Ancient Egypt",
+    "Egyptian 30th Dynasty",
+    "Egypt's 30th Dynasty",
+    "30th Egyptian Dynasty",
+    "Thirtieth Egyptian Dynasty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thirty-First Dynasty",
+   "aliases": [
+    "31st Dynasty",
+    "Dynasty 31",
+    "Thirty-First Dynasty of Egypt",
+    "31st Dynasty of Egypt",
+    "Thirty-First Dynasty of Ancient Egypt",
+    "31st Dynasty of Ancient Egypt",
+    "Egyptian 31st Dynasty",
+    "Egypt's 31st Dynasty",
+    "31st Egyptian Dynasty",
+    "Thirty-First Egyptian Dynasty",
+    "Second Persian dynasty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cromwell",
+   "aliases": [
+    "Cromwells",
+    "House of Cromwell",
+    "Cromwell dynasty",
+    "Cromwell family"
+   ],
+   "tier": 3,
+   "lore": "Oliver Cromwell turned down the crown in 1657, yet his son Richard still inherited his rule. 'Tumbledown Dick' lasted less than a year."
+  },
+  {
+   "answer": "Kim dynasty",
+   "aliases": [
+    "Kim family",
+    "Kims",
+    "House of Kim",
+    "Kim Il Sung family",
+    "Paektu bloodline",
+    "Mount Paektu bloodline"
+   ],
+   "tier": 3,
+   "lore": "Three generations have ruled North Korea since 1948: Kim Il Sung, his son Kim Jong Il and his grandson Kim Jong Un."
+  },
+  {
+   "answer": "Godwin",
+   "aliases": [
+    "Godwinsons",
+    "Godwinson",
+    "House of Godwin",
+    "Godwin dynasty",
+    "Godwin family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Blois",
+   "aliases": [
+    "House of Blois",
+    "Blois dynasty",
+    "Blois family",
+    "Champagne",
+    "House of Champagne",
+    "Blois-Champagne"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dunkeld",
+   "aliases": [
+    "Canmore",
+    "House of Dunkeld",
+    "Dunkeld dynasty",
+    "Dunkeld family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Balliol",
+   "aliases": [
+    "House of Balliol",
+    "Balliol dynasty",
+    "Balliol family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lorraine",
+   "aliases": [
+    "House of Lorraine",
+    "Lorraine dynasty",
+    "Lorraine family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Burgundy",
+   "aliases": [
+    "Valois-Burgundy",
+    "Burgundian",
+    "House of Burgundy",
+    "Burgundy dynasty",
+    "Burgundy family",
+    "Afonsine",
+    "Afonsine dynasty",
+    "House of Burgundy-Portugal"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Luxembourg",
+   "aliases": [
+    "House of Luxembourg",
+    "Luxembourg dynasty",
+    "Luxembourg family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nassau",
+   "aliases": [
+    "House of Nassau",
+    "Nassau dynasty",
+    "Nassau family"
+   ],
+   "tier": 4,
+   "lore": "One of its counts, Adolf, was elected King of Germany in 1292, and deposed six years later."
+  },
+  {
+   "answer": "Nassau-Weilburg",
+   "aliases": [
+    "Luxembourg grand ducal family",
+    "House of Nassau-Weilburg",
+    "Nassau-Weilburg dynasty",
+    "Nassau-Weilburg family",
+    "Luxembourg royal family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ottonian",
+   "aliases": [
+    "Ottonians",
+    "Liudolfing",
+    "Liudolfings",
+    "House of Ottonian",
+    "Ottonian dynasty",
+    "Ottonian family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Salian",
+   "aliases": [
+    "Salians",
+    "House of Salian",
+    "Salian dynasty",
+    "Salian family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Welf",
+   "aliases": [
+    "Guelph",
+    "Guelf",
+    "Welfs",
+    "House of Welf",
+    "Welf dynasty",
+    "Welf family",
+    "Welfen"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Wettin",
+   "aliases": [
+    "House of Wettin",
+    "Wettin dynasty",
+    "Wettin family",
+    "Saxon royal family",
+    "Albertine",
+    "Ernestine",
+    "Saxe-Weimar",
+    "Saxe-Weimar-Eisenach",
+    "Saxe-Meiningen",
+    "Saxe-Altenburg"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Oldenburg",
+   "aliases": [
+    "House of Oldenburg",
+    "Oldenburg dynasty",
+    "Oldenburg family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Württemberg",
+   "aliases": [
+    "House of Württemberg",
+    "Württemberg dynasty",
+    "Württemberg family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hesse",
+   "aliases": [
+    "Hesse-Darmstadt",
+    "Hesse-Kassel",
+    "Hesse-Cassel",
+    "House of Hesse",
+    "Hesse dynasty",
+    "Hesse family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mecklenburg",
+   "aliases": [
+    "House of Mecklenburg",
+    "Mecklenburg dynasty",
+    "Mecklenburg family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Babenberg",
+   "aliases": [
+    "House of Babenberg",
+    "Babenberg dynasty",
+    "Babenberg family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Battenberg",
+   "aliases": [
+    "Mountbatten",
+    "House of Battenberg",
+    "Battenberg dynasty",
+    "Battenberg family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Holstein-Gottorp",
+   "aliases": [
+    "House of Holstein-Gottorp",
+    "Holstein-Gottorp dynasty",
+    "Holstein-Gottorp family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Přemyslid",
+   "aliases": [
+    "Přemyslids",
+    "House of Přemyslid",
+    "Přemyslid dynasty",
+    "Přemyslid family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hunyadi",
+   "aliases": [
+    "House of Hunyadi",
+    "Hunyadi dynasty",
+    "Hunyadi family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Báthory",
+   "aliases": [
+    "House of Báthory",
+    "Báthory dynasty",
+    "Báthory family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nemanjić",
+   "aliases": [
+    "House of Nemanjić",
+    "Nemanjić dynasty",
+    "Nemanjić family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Obrenović",
+   "aliases": [
+    "House of Obrenović",
+    "Obrenović dynasty",
+    "Obrenović family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Karađorđević",
+   "aliases": [
+    "Karadjordjevic",
+    "Karageorgevich",
+    "Serbian royal family",
+    "House of Karađorđević",
+    "Karađorđević dynasty",
+    "Karađorđević family",
+    "Yugoslav royal family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Trastámara",
+   "aliases": [
+    "House of Trastámara",
+    "Trastámara dynasty",
+    "Trastámara family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Aviz",
+   "aliases": [
+    "Avis",
+    "House of Aviz",
+    "Aviz dynasty",
+    "Aviz family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Este",
+   "aliases": [
+    "House of Este",
+    "Este dynasty",
+    "Este family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gonzaga",
+   "aliases": [
+    "House of Gonzaga",
+    "Gonzaga dynasty",
+    "Gonzaga family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Visconti",
+   "aliases": [
+    "House of Visconti",
+    "Visconti dynasty",
+    "Visconti family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Farnese",
+   "aliases": [
+    "House of Farnese",
+    "Farnese dynasty",
+    "Farnese family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hauteville",
+   "aliases": [
+    "House of Hauteville",
+    "Hauteville dynasty",
+    "Hauteville family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Severan",
+   "aliases": [
+    "Severans",
+    "House of Severan",
+    "Severan dynasty",
+    "Severan family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Constantinian",
+   "aliases": [
+    "Constantinians",
+    "Neo-Flavian",
+    "House of Constantinian",
+    "Constantinian dynasty",
+    "Constantinian family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Theodosian",
+   "aliases": [
+    "Theodosians",
+    "House of Theodosian",
+    "Theodosian dynasty",
+    "Theodosian family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Justinian dynasty",
+   "aliases": [
+    "Justinianic dynasty"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Macedonian dynasty",
+   "aliases": [
+    "Byzantine Macedonian dynasty"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Arsacid",
+   "aliases": [
+    "Arsacids",
+    "Parthian dynasty",
+    "House of Arsacid",
+    "Arsacid dynasty",
+    "Arsacid family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Antigonid",
+   "aliases": [
+    "Antigonids",
+    "House of Antigonid",
+    "Antigonid dynasty",
+    "Antigonid family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Attalid",
+   "aliases": [
+    "Attalids",
+    "House of Attalid",
+    "Attalid dynasty",
+    "Attalid family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Argead",
+   "aliases": [
+    "Argeads",
+    "Temenid",
+    "Temenids",
+    "Thirty-Second Dynasty",
+    "32nd Dynasty",
+    "House of Argead",
+    "Argead dynasty",
+    "Argead family",
+    "Macedonian",
+    "Macedonians"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hasmonean",
+   "aliases": [
+    "Hasmoneans",
+    "Maccabees",
+    "Maccabean dynasty",
+    "House of Hasmonean",
+    "Hasmonean dynasty",
+    "Hasmonean family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Herodian",
+   "aliases": [
+    "Herodians",
+    "House of Herod",
+    "House of Herodian",
+    "Herodian dynasty",
+    "Herodian family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dynasty 0",
+   "aliases": [
+    "Dynasty Zero",
+    "Zeroth Dynasty",
+    "0th Dynasty"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Afsharid",
+   "aliases": [
+    "Afsharids",
+    "House of Afsharid",
+    "Afsharid dynasty",
+    "Afsharid family",
+    "Afsharid Empire"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Zand",
+   "aliases": [
+    "House of Zand",
+    "Zand dynasty",
+    "Zand family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Samanid",
+   "aliases": [
+    "Samanids",
+    "House of Samanid",
+    "Samanid dynasty",
+    "Samanid family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Buyid",
+   "aliases": [
+    "Buyids",
+    "Buwayhid",
+    "House of Buyid",
+    "Buyid dynasty",
+    "Buyid family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ghaznavid",
+   "aliases": [
+    "Ghaznavids",
+    "House of Ghaznavid",
+    "Ghaznavid dynasty",
+    "Ghaznavid family",
+    "Ghaznavid Empire"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Durrani",
+   "aliases": [
+    "House of Durrani",
+    "Durrani dynasty",
+    "Durrani family",
+    "Durrani Empire",
+    "Abdali",
+    "Sadozai"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Al Thani",
+   "aliases": [
+    "Qatari royal family",
+    "House of Al Thani",
+    "Al Thani dynasty",
+    "Al Thani family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Al Nahyan",
+   "aliases": [
+    "House of Al Nahyan",
+    "Al Nahyan dynasty",
+    "Al Nahyan family",
+    "Abu Dhabi royal family",
+    "Emirati royal family",
+    "UAE royal family",
+    "Emirates royal family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Al Maktoum",
+   "aliases": [
+    "House of Al Maktoum",
+    "Al Maktoum dynasty",
+    "Al Maktoum family",
+    "Dubai royal family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Al Sabah",
+   "aliases": [
+    "Kuwaiti royal family",
+    "House of Al Sabah",
+    "Al Sabah dynasty",
+    "Al Sabah family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Al Khalifa",
+   "aliases": [
+    "Bahraini royal family",
+    "House of Al Khalifa",
+    "Al Khalifa dynasty",
+    "Al Khalifa family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Al Said",
+   "aliases": [
+    "Al Bu Said",
+    "Busaidi",
+    "Omani royal family",
+    "House of Al Said",
+    "Al Said dynasty",
+    "Al Said family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Saadi",
+   "aliases": [
+    "Saadian",
+    "Saadians",
+    "House of Saadi",
+    "Saadi dynasty",
+    "Saadi family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Marinid",
+   "aliases": [
+    "Marinids",
+    "House of Marinid",
+    "Marinid dynasty",
+    "Marinid family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Almoravid",
+   "aliases": [
+    "Almoravids",
+    "House of Almoravid",
+    "Almoravid dynasty",
+    "Almoravid family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Almohad",
+   "aliases": [
+    "Almohads",
+    "House of Almohad",
+    "Almohad dynasty",
+    "Almohad family",
+    "Almohad Caliphate"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nasrid",
+   "aliases": [
+    "Nasrids",
+    "House of Nasrid",
+    "Nasrid dynasty",
+    "Nasrid family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bolkiah",
+   "aliases": [
+    "Bruneian royal family",
+    "House of Bolkiah",
+    "Bolkiah dynasty",
+    "Bolkiah family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Chera",
+   "aliases": [
+    "House of Chera",
+    "Chera dynasty",
+    "Chera family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pandya",
+   "aliases": [
+    "Pandyan",
+    "House of Pandya",
+    "Pandya dynasty",
+    "Pandya family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pallava",
+   "aliases": [
+    "House of Pallava",
+    "Pallava dynasty",
+    "Pallava family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Chalukya",
+   "aliases": [
+    "House of Chalukya",
+    "Chalukya dynasty",
+    "Chalukya family",
+    "Eastern Chalukya",
+    "Western Chalukya",
+    "Badami Chalukya",
+    "Chalukyas of Badami",
+    "Chalukyas of Kalyani",
+    "Chalukyas of Vengi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rashtrakuta",
+   "aliases": [
+    "House of Rashtrakuta",
+    "Rashtrakuta dynasty",
+    "Rashtrakuta family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Satavahana",
+   "aliases": [
+    "House of Satavahana",
+    "Satavahana dynasty",
+    "Satavahana family",
+    "Satavahana Empire",
+    "Andhra dynasty",
+    "Andhras"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kushan",
+   "aliases": [
+    "Kushans",
+    "House of Kushan",
+    "Kushan dynasty",
+    "Kushan family",
+    "Kushan Empire"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nanda",
+   "aliases": [
+    "House of Nanda",
+    "Nanda dynasty",
+    "Nanda family",
+    "Nanda Empire"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pala",
+   "aliases": [
+    "House of Pala",
+    "Pala dynasty",
+    "Pala family",
+    "Pala Empire"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hoysala",
+   "aliases": [
+    "House of Hoysala",
+    "Hoysala dynasty",
+    "Hoysala family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lodi",
+   "aliases": [
+    "Lodhi",
+    "House of Lodi",
+    "Lodi dynasty",
+    "Lodi family",
+    "Lodi Sultanate"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Khalji",
+   "aliases": [
+    "Khilji",
+    "House of Khalji",
+    "Khalji dynasty",
+    "Khalji family",
+    "Khalji Sultanate"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tughlaq",
+   "aliases": [
+    "Tughluq",
+    "House of Tughlaq",
+    "Tughlaq dynasty",
+    "Tughlaq family",
+    "Tughlaq Sultanate"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Suri",
+   "aliases": [
+    "Sur",
+    "Sur Empire",
+    "House of Suri",
+    "Suri dynasty",
+    "Suri family",
+    "Sur dynasty"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bhonsle",
+   "aliases": [
+    "Bhosale",
+    "House of Bhonsle",
+    "Bhonsle dynasty",
+    "Bhonsle family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Wadiyar",
+   "aliases": [
+    "Wodeyar",
+    "House of Wadiyar",
+    "Wadiyar dynasty",
+    "Wadiyar family",
+    "Mysore royal family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sisodia",
+   "aliases": [
+    "House of Sisodia",
+    "Sisodia dynasty",
+    "Sisodia family",
+    "Sisodia clan",
+    "House of Mewar",
+    "Mewar",
+    "Mewar royal family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Asaf Jahi",
+   "aliases": [
+    "Nizams of Hyderabad",
+    "House of Asaf Jahi",
+    "Asaf Jahi dynasty",
+    "Asaf Jahi family",
+    "Nizams",
+    "Nizam",
+    "Hyderabad royal family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Shah dynasty of Nepal",
+   "aliases": [
+    "Shah dynasty",
+    "Nepalese royal family",
+    "Gorkha dynasty"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Wangchuck",
+   "aliases": [
+    "Bhutanese royal family",
+    "House of Wangchuck",
+    "Wangchuck dynasty",
+    "Wangchuck family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Liao",
+   "aliases": [
+    "Khitan",
+    "House of Liao",
+    "Liao dynasty",
+    "Liao family",
+    "Western Liao",
+    "Qara Khitai",
+    "Kara Khitai",
+    "Kara-Khitan"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Northern Wei",
+   "aliases": [
+    "Tuoba Wei",
+    "House of Northern Wei",
+    "Northern Wei dynasty",
+    "Northern Wei family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cao Wei",
+   "aliases": [
+    "Wei",
+    "House of Cao Wei",
+    "Cao Wei dynasty",
+    "Cao Wei family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Baekje",
+   "aliases": [
+    "Paekche",
+    "House of Baekje",
+    "Baekje dynasty",
+    "Baekje family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ashikaga",
+   "aliases": [
+    "Ashikaga shogunate",
+    "Muromachi shogunate",
+    "House of Ashikaga",
+    "Ashikaga dynasty",
+    "Ashikaga family",
+    "Ashikaga clan"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Taira",
+   "aliases": [
+    "Heike",
+    "House of Taira",
+    "Taira dynasty",
+    "Taira family",
+    "Taira clan"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fujiwara",
+   "aliases": [
+    "House of Fujiwara",
+    "Fujiwara dynasty",
+    "Fujiwara family",
+    "Fujiwara clan"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Borjigin",
+   "aliases": [
+    "Genghisid",
+    "Genghisids",
+    "Golden Family",
+    "Chinggisid",
+    "Jochid",
+    "Chagatayid",
+    "Hulaguid",
+    "Ilkhanid",
+    "House of Borjigin",
+    "Borjigin dynasty",
+    "Borjigin family",
+    "Borjigin clan"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lý",
+   "aliases": [
+    "House of Lý",
+    "Lý dynasty",
+    "Lý family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Trần",
+   "aliases": [
+    "House of Trần",
+    "Trần dynasty",
+    "Trần family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lê",
+   "aliases": [
+    "Later Lê",
+    "House of Lê",
+    "Lê dynasty",
+    "Lê family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Konbaung",
+   "aliases": [
+    "Alaungpaya dynasty",
+    "House of Konbaung",
+    "Konbaung dynasty",
+    "Konbaung family",
+    "Burmese royal family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Norodom",
+   "aliases": [
+    "Sisowath",
+    "Cambodian royal family",
+    "House of Norodom",
+    "Norodom dynasty",
+    "Norodom family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tupou",
+   "aliases": [
+    "Tongan royal family",
+    "House of Tupou",
+    "Tupou dynasty",
+    "Tupou family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kamehameha",
+   "aliases": [
+    "House of Kamehameha",
+    "Kamehameha dynasty",
+    "Kamehameha family",
+    "Hawaiian royal family",
+    "Hawaiian monarchy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Keita",
+   "aliases": [
+    "House of Keita",
+    "Keita dynasty",
+    "Keita family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Askia",
+   "aliases": [
+    "Askiya",
+    "House of Askia",
+    "Askia dynasty",
+    "Askia family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dlamini",
+   "aliases": [
+    "Swazi royal family",
+    "House of Dlamini",
+    "Dlamini dynasty",
+    "Dlamini family",
+    "Dlamini clan",
+    "Eswatini royal family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Zulu",
+   "aliases": [
+    "House of Zulu",
+    "Zulu dynasty",
+    "Zulu family",
+    "Zulu royal family"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Assad",
+   "aliases": [
+    "al-Assad",
+    "Assads",
+    "Assad family",
+    "al-Assad family",
+    "House of Assad",
+    "Assad dynasty"
+   ],
+   "tier": 4,
+   "lore": "Father and son ruled Syria for more than half a century, until Bashar al-Assad fled to Moscow in December 2024."
+  },
+  {
+   "answer": "Somoza",
+   "aliases": [
+    "Somozas",
+    "Somoza family",
+    "Somoza dynasty",
+    "House of Somoza"
+   ],
+   "tier": 4,
+   "lore": "A father and his two sons ruled Nicaragua from 1936 until the revolution of 1979."
+  },
+  {
+   "answer": "Duvalier",
+   "aliases": [
+    "Duvaliers",
+    "Duvalier family",
+    "Duvalier dynasty",
+    "House of Duvalier"
+   ],
+   "tier": 4,
+   "lore": "François 'Papa Doc' Duvalier and his son Jean-Claude, 'Baby Doc', ruled Haiti from 1957 until 1986."
+  },
+  {
+   "answer": "Te Wherowhero",
+   "aliases": [
+    "House of Te Wherowhero",
+    "Pōtatau",
+    "Kīngitanga",
+    "Māori King Movement",
+    "Māori royal family",
+    "Māori monarchy",
+    "Te Wherowhero dynasty",
+    "Te Wherowhero family"
+   ],
+   "tier": 4,
+   "lore": "In 2024 Ngā wai hono i te pō became the eighth Māori monarch since the first, her ancestor Pōtatau Te Wherowhero, in 1858."
+  },
+  {
+   "answer": "Peshwa",
+   "aliases": [
+    "Peshwas",
+    "Bhat family",
+    "Peshwa dynasty",
+    "House of Peshwa",
+    "Peshwa family"
+   ],
+   "tier": 4,
+   "lore": "Hereditary chief ministers who ran the Maratha Empire from Shaniwar Wada in Pune."
+  },
+  {
+   "answer": "Malla",
+   "aliases": [
+    "Malla dynasty",
+    "Mallas",
+    "Malla kings",
+    "House of Malla",
+    "Malla family"
+   ],
+   "tier": 4,
+   "lore": "The Durbar Squares of Kathmandu, Patan and Bhaktapur are largely the work of its kings."
+  },
+  {
+   "answer": "Travancore",
+   "aliases": [
+    "Travancore royal family",
+    "Venad",
+    "Venad Swaroopam",
+    "House of Travancore",
+    "Travancore dynasty",
+    "Travancore family"
+   ],
+   "tier": 4,
+   "lore": "In 1741 its king Marthanda Varma beat the Dutch East India Company at the battle of Colachel."
+  },
+  {
+   "answer": "Saffarid",
+   "aliases": [
+    "Saffarids",
+    "House of Saffarid",
+    "Saffarid dynasty",
+    "Saffarid family"
+   ],
+   "tier": 4,
+   "lore": "Named after its founder, Ya'qub ibn al-Layth al-Saffar, 'the coppersmith'."
+  },
+  {
+   "answer": "Zengid",
+   "aliases": [
+    "Zengids",
+    "Zangid",
+    "House of Zengid",
+    "Zengid dynasty",
+    "Zengid family"
+   ],
+   "tier": 4,
+   "lore": "Nur ad-Din, the Zengid ruler of Syria, sent the army that brought Saladin to Egypt."
+  },
+  {
+   "answer": "Ghassanid",
+   "aliases": [
+    "Ghassanids",
+    "House of Ghassanid",
+    "Ghassanid dynasty",
+    "Ghassanid family"
+   ],
+   "tier": 4,
+   "lore": "Arab Christian kings who guarded Byzantium's desert frontier in the 6th century."
+  },
+  {
+   "answer": "Lakhmid",
+   "aliases": [
+    "Lakhmids",
+    "House of Lakhmid",
+    "Lakhmid dynasty",
+    "Lakhmid family"
+   ],
+   "tier": 4,
+   "lore": "Arab kings at al-Hira, on the Euphrates, who guarded the Persian frontier."
+  },
+  {
+   "answer": "O'Neill",
+   "aliases": [
+    "O'Neills",
+    "House of O'Neill",
+    "O'Neill dynasty",
+    "O'Neill family",
+    "Irish royal family"
+   ],
+   "tier": 4,
+   "lore": "Kings of Tír Eoghain in Ulster for centuries; Hugh O'Neill led the Nine Years' War against Elizabeth I."
+  },
+  {
+   "answer": "Robertian",
+   "aliases": [
+    "Robertians",
+    "Robertines",
+    "House of Robertian",
+    "Robertian dynasty",
+    "Robertian family"
+   ],
+   "tier": 4,
+   "lore": "Odo, Count of Paris, became King of the West Franks in 888 after holding Paris against the Vikings."
+  },
+  {
+   "answer": "Sobieski",
+   "aliases": [
+    "Sobieskis",
+    "House of Sobieski",
+    "Sobieski dynasty",
+    "Sobieski family"
+   ],
+   "tier": 4,
+   "lore": "King John III Sobieski led the army that broke the Ottoman siege of Vienna in 1683."
+  },
+  {
+   "answer": "Knýtlinga",
+   "aliases": [
+    "Jelling dynasty",
+    "House of Gorm",
+    "House of Knýtlinga",
+    "Knýtlinga dynasty",
+    "Knýtlinga family",
+    "House of Denmark"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Alpin",
+   "aliases": [
+    "Alpinid",
+    "House of Alpin",
+    "Alpin dynasty",
+    "Alpin family",
+    "MacAlpin",
+    "House of MacAlpin",
+    "MacAlpine"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aberffraw",
+   "aliases": [
+    "House of Gwynedd",
+    "House of Aberffraw",
+    "Aberffraw dynasty",
+    "Aberffraw family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dinefwr",
+   "aliases": [
+    "House of Dinefwr",
+    "Dinefwr dynasty",
+    "Dinefwr family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mathrafal",
+   "aliases": [
+    "House of Mathrafal",
+    "Mathrafal dynasty",
+    "Mathrafal family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Iclingas",
+   "aliases": [
+    "House of Iclingas",
+    "Iclingas dynasty",
+    "Iclingas family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wuffingas",
+   "aliases": [
+    "Wuffings",
+    "House of Wuffingas",
+    "Wuffingas dynasty",
+    "Wuffingas family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Oiscingas",
+   "aliases": [
+    "Oiscings",
+    "House of Oiscingas",
+    "Oiscingas dynasty",
+    "Oiscingas family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Uí Néill",
+   "aliases": [
+    "House of Uí Néill",
+    "Uí Néill dynasty",
+    "Uí Néill family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ó Briain",
+   "aliases": [
+    "O'Brien",
+    "Dál gCais",
+    "House of Ó Briain",
+    "Ó Briain dynasty",
+    "Ó Briain family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ó Conchobhair",
+   "aliases": [
+    "O'Connor",
+    "Ua Conchobair",
+    "House of Ó Conchobhair",
+    "Ó Conchobhair dynasty",
+    "Ó Conchobhair family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eóganachta",
+   "aliases": [
+    "House of Eóganachta",
+    "Eóganachta dynasty",
+    "Eóganachta family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Crovan",
+   "aliases": [
+    "House of Crovan",
+    "Crovan dynasty",
+    "Crovan family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bourbon-Parma",
+   "aliases": [
+    "House of Bourbon-Parma",
+    "Bourbon-Parma dynasty",
+    "Bourbon-Parma family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lusignan",
+   "aliases": [
+    "House of Lusignan",
+    "Lusignan dynasty",
+    "Lusignan family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zähringen",
+   "aliases": [
+    "Baden",
+    "House of Zähringen",
+    "Zähringen dynasty",
+    "Zähringen family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ascania",
+   "aliases": [
+    "House of Ascania",
+    "Ascania dynasty",
+    "Ascania family",
+    "Anhalt",
+    "House of Anhalt",
+    "Anhalt-Zerbst",
+    "Anhalt-Dessau"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Palatinate-Zweibrücken",
+   "aliases": [
+    "House of Palatinate-Zweibrücken",
+    "Palatinate-Zweibrücken dynasty",
+    "Palatinate-Zweibrücken family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zápolya",
+   "aliases": [
+    "Szapolyai",
+    "House of Zápolya",
+    "Zápolya dynasty",
+    "Zápolya family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gediminid",
+   "aliases": [
+    "Gediminids",
+    "House of Gediminid",
+    "Gediminid dynasty",
+    "Gediminid family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yngling",
+   "aliases": [
+    "Ynglings",
+    "House of Yngling",
+    "Yngling dynasty",
+    "Yngling family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fairhair",
+   "aliases": [
+    "Hårfagre",
+    "House of Fairhair",
+    "Fairhair dynasty",
+    "Fairhair family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sverre",
+   "aliases": [
+    "House of Sverre",
+    "Sverre dynasty",
+    "Sverre family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Estridsen",
+   "aliases": [
+    "House of Estridsen",
+    "Estridsen dynasty",
+    "Estridsen family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bjälbo",
+   "aliases": [
+    "Folkung",
+    "Folkungs",
+    "House of Bjälbo",
+    "Bjälbo dynasty",
+    "Bjälbo family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Munsö",
+   "aliases": [
+    "House of Munsö",
+    "Munsö dynasty",
+    "Munsö family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Stenkil",
+   "aliases": [
+    "House of Stenkil",
+    "Stenkil dynasty",
+    "Stenkil family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sverker",
+   "aliases": [
+    "House of Sverker",
+    "Sverker dynasty",
+    "Sverker family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Godunov",
+   "aliases": [
+    "House of Godunov",
+    "Godunov dynasty",
+    "Godunov family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shuysky",
+   "aliases": [
+    "Shuisky",
+    "House of Shuysky",
+    "Shuysky dynasty",
+    "Shuysky family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kotromanić",
+   "aliases": [
+    "House of Kotromanić",
+    "Kotromanić dynasty",
+    "Kotromanić family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Trpimirović",
+   "aliases": [
+    "House of Trpimirović",
+    "Trpimirović dynasty",
+    "Trpimirović family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kastrioti",
+   "aliases": [
+    "Castriota",
+    "House of Kastrioti",
+    "Kastrioti dynasty",
+    "Kastrioti family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Asen",
+   "aliases": [
+    "Asenid",
+    "Asenids",
+    "House of Asen",
+    "Asen dynasty",
+    "Asen family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shishman",
+   "aliases": [
+    "Shishmanids",
+    "House of Shishman",
+    "Shishman dynasty",
+    "Shishman family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dulo",
+   "aliases": [
+    "House of Dulo",
+    "Dulo dynasty",
+    "Dulo family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cometopuli",
+   "aliases": [
+    "Comitopuli",
+    "House of Cometopuli",
+    "Cometopuli dynasty",
+    "Cometopuli family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Basarab",
+   "aliases": [
+    "Bassarab",
+    "House of Basarab",
+    "Basarab dynasty",
+    "Basarab family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Drăculești",
+   "aliases": [
+    "Dracul",
+    "House of Drăculești",
+    "Drăculești dynasty",
+    "Drăculești family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mușat",
+   "aliases": [
+    "Bogdan-Mușat",
+    "House of Mușat",
+    "Mușat dynasty",
+    "Mușat family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zogu",
+   "aliases": [
+    "House of Zogu",
+    "Zogu dynasty",
+    "Zogu family",
+    "Albanian royal family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bagrationi",
+   "aliases": [
+    "Bagration",
+    "Bagratids",
+    "House of Bagrationi",
+    "Bagrationi dynasty",
+    "Bagrationi family"
+   ],
+   "tier": 5,
+   "lore": "Georgia's royal house claimed descent from King David of Israel, and reigned for about a thousand years."
+  },
+  {
+   "answer": "Bagratuni",
+   "aliases": [
+    "House of Bagratuni",
+    "Bagratuni dynasty",
+    "Bagratuni family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Artaxiad",
+   "aliases": [
+    "Artaxiads",
+    "Artashesian",
+    "House of Artaxiad",
+    "Artaxiad dynasty",
+    "Artaxiad family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rubenid",
+   "aliases": [
+    "Rubenids",
+    "Roupenian",
+    "House of Rubenid",
+    "Rubenid dynasty",
+    "Rubenid family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hethumid",
+   "aliases": [
+    "Hethumids",
+    "Hetoumian",
+    "House of Hethumid",
+    "Hethumid dynasty",
+    "Hethumid family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jiménez",
+   "aliases": [
+    "House of Jiménez",
+    "Jiménez dynasty",
+    "Jiménez family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Barcelona",
+   "aliases": [
+    "House of Aragon",
+    "Aragon",
+    "Aragonese",
+    "House of Barcelona",
+    "Barcelona dynasty",
+    "Barcelona family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Della Rovere",
+   "aliases": [
+    "House of Della Rovere",
+    "Della Rovere dynasty",
+    "Della Rovere family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Montefeltro",
+   "aliases": [
+    "House of Montefeltro",
+    "Montefeltro dynasty",
+    "Montefeltro family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Valentinian",
+   "aliases": [
+    "House of Valentinian",
+    "Valentinian dynasty",
+    "Valentinian family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Leonid",
+   "aliases": [
+    "Leonids",
+    "House of Leonid",
+    "Leonid dynasty",
+    "Leonid family",
+    "Thracian dynasty"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Heraclian",
+   "aliases": [
+    "House of Heraclian",
+    "Heraclian dynasty",
+    "Heraclian family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Isaurian",
+   "aliases": [
+    "Syrian dynasty",
+    "House of Isaurian",
+    "Isaurian dynasty",
+    "Isaurian family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Amorian",
+   "aliases": [
+    "Phrygian dynasty",
+    "House of Amorian",
+    "Amorian dynasty",
+    "Amorian family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Doukas",
+   "aliases": [
+    "Ducas",
+    "House of Doukas",
+    "Doukas dynasty",
+    "Doukas family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Angelos",
+   "aliases": [
+    "Angelus",
+    "House of Angelos",
+    "Angelos dynasty",
+    "Angelos family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Laskaris",
+   "aliases": [
+    "Lascaris",
+    "House of Laskaris",
+    "Laskaris dynasty",
+    "Laskaris family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Amali",
+   "aliases": [
+    "Amal",
+    "Amals",
+    "House of Amali",
+    "Amali dynasty",
+    "Amali family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aeacid",
+   "aliases": [
+    "Aeacidae",
+    "Aeacids",
+    "Molossian dynasty",
+    "House of Aeacid",
+    "Aeacid dynasty",
+    "Aeacid family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Agiad",
+   "aliases": [
+    "Agiads",
+    "House of Agiad",
+    "Agiad dynasty",
+    "Agiad family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eurypontid",
+   "aliases": [
+    "Eurypontids",
+    "House of Eurypontid",
+    "Eurypontid dynasty",
+    "Eurypontid family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mermnad",
+   "aliases": [
+    "Mermnads",
+    "House of Mermnad",
+    "Mermnad dynasty",
+    "Mermnad family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mithridatic",
+   "aliases": [
+    "House of Mithridatic",
+    "Mithridatic dynasty",
+    "Mithridatic family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Orontid",
+   "aliases": [
+    "Orontids",
+    "House of Orontid",
+    "Orontid dynasty",
+    "Orontid family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Magonid",
+   "aliases": [
+    "Magonids",
+    "House of Magonid",
+    "Magonid dynasty",
+    "Magonid family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Omride",
+   "aliases": [
+    "Omrides",
+    "House of Omri",
+    "House of Omride",
+    "Omride dynasty",
+    "Omride family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sargonic",
+   "aliases": [
+    "Akkadian dynasty",
+    "House of Sargonic",
+    "Sargonic dynasty",
+    "Sargonic family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Third Dynasty of Ur",
+   "aliases": [
+    "Ur III",
+    "Ur III dynasty"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Amorite",
+   "aliases": [
+    "Amorite dynasty",
+    "First Babylonian dynasty",
+    "First Dynasty of Babylon",
+    "Hammurabi dynasty",
+    "House of Amorite",
+    "Amorite family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kassite",
+   "aliases": [
+    "Kassites",
+    "House of Kassite",
+    "Kassite dynasty",
+    "Kassite family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chaldean",
+   "aliases": [
+    "Neo-Babylonian dynasty",
+    "Chaldeans",
+    "House of Chaldean",
+    "Chaldean dynasty",
+    "Chaldean family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sargonid",
+   "aliases": [
+    "Sargonids",
+    "House of Sargonid",
+    "Sargonid dynasty",
+    "Sargonid family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ghurid",
+   "aliases": [
+    "Ghurids",
+    "House of Ghurid",
+    "Ghurid dynasty",
+    "Ghurid family",
+    "Ghurid Empire"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Khwarazmian",
+   "aliases": [
+    "Anushtegin",
+    "Khwarazmshah",
+    "House of Khwarazmian",
+    "Khwarazmian dynasty",
+    "Khwarazmian family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shaybanid",
+   "aliases": [
+    "Shaybanids",
+    "House of Shaybanid",
+    "Shaybanid dynasty",
+    "Shaybanid family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Barakzai",
+   "aliases": [
+    "House of Barakzai",
+    "Barakzai dynasty",
+    "Barakzai family",
+    "Afghan royal family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Al Qasimi",
+   "aliases": [
+    "Qawasim",
+    "House of Al Qasimi",
+    "Al Qasimi dynasty",
+    "Al Qasimi family",
+    "Sharjah royal family",
+    "Ras al-Khaimah royal family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Al Rashid",
+   "aliases": [
+    "Rashidi",
+    "House of Al Rashid",
+    "Al Rashid dynasty",
+    "Al Rashid family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hamidaddin",
+   "aliases": [
+    "House of Hamidaddin",
+    "Hamidaddin dynasty",
+    "Hamidaddin family",
+    "Yemeni royal family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rasulid",
+   "aliases": [
+    "Rasulids",
+    "House of Rasulid",
+    "Rasulid dynasty",
+    "Rasulid family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wattasid",
+   "aliases": [
+    "Wattasids",
+    "House of Wattasid",
+    "Wattasid dynasty",
+    "Wattasid family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Idrisid",
+   "aliases": [
+    "Idrisids",
+    "House of Idrisid",
+    "Idrisid dynasty",
+    "Idrisid family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hafsid",
+   "aliases": [
+    "Hafsids",
+    "House of Hafsid",
+    "Hafsid dynasty",
+    "Hafsid family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zirid",
+   "aliases": [
+    "Zirids",
+    "House of Zirid",
+    "Zirid dynasty",
+    "Zirid family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aghlabid",
+   "aliases": [
+    "Aghlabids",
+    "House of Aghlabid",
+    "Aghlabid dynasty",
+    "Aghlabid family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tulunid",
+   "aliases": [
+    "Tulunids",
+    "House of Tulunid",
+    "Tulunid dynasty",
+    "Tulunid family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ikhshidid",
+   "aliases": [
+    "Ikhshidids",
+    "House of Ikhshidid",
+    "Ikhshidid dynasty",
+    "Ikhshidid family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hamdanid",
+   "aliases": [
+    "Hamdanids",
+    "House of Hamdanid",
+    "Hamdanid dynasty",
+    "Hamdanid family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Husainid",
+   "aliases": [
+    "Husseinite",
+    "House of Husainid",
+    "Husainid dynasty",
+    "Husainid family",
+    "Tunisian royal family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Karamanli",
+   "aliases": [
+    "Qaramanli",
+    "House of Karamanli",
+    "Karamanli dynasty",
+    "Karamanli family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Senussi",
+   "aliases": [
+    "Sanusi",
+    "House of Senussi",
+    "Senussi dynasty",
+    "Senussi family",
+    "Libyan royal family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Giray",
+   "aliases": [
+    "Girays",
+    "Gerey",
+    "House of Giray",
+    "Giray dynasty",
+    "Giray family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Funj",
+   "aliases": [
+    "House of Funj",
+    "Funj dynasty",
+    "Funj family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sayyid dynasty",
+   "aliases": [
+    "Sayyids"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shunga",
+   "aliases": [
+    "Sunga",
+    "House of Shunga",
+    "Shunga dynasty",
+    "Shunga family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kanva",
+   "aliases": [
+    "House of Kanva",
+    "Kanva dynasty",
+    "Kanva family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Haryanka",
+   "aliases": [
+    "House of Haryanka",
+    "Haryanka dynasty",
+    "Haryanka family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shishunaga",
+   "aliases": [
+    "House of Shishunaga",
+    "Shishunaga dynasty",
+    "Shishunaga family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pushyabhuti",
+   "aliases": [
+    "Vardhana",
+    "House of Pushyabhuti",
+    "Pushyabhuti dynasty",
+    "Pushyabhuti family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sena",
+   "aliases": [
+    "House of Sena",
+    "Sena dynasty",
+    "Sena family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gurjara-Pratihara",
+   "aliases": [
+    "Pratihara",
+    "House of Gurjara-Pratihara",
+    "Gurjara-Pratihara dynasty",
+    "Gurjara-Pratihara family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kakatiya",
+   "aliases": [
+    "House of Kakatiya",
+    "Kakatiya dynasty",
+    "Kakatiya family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Seuna",
+   "aliases": [
+    "Seuna Yadava",
+    "Yadava",
+    "House of Seuna",
+    "Seuna dynasty",
+    "Seuna family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sangama",
+   "aliases": [
+    "House of Sangama",
+    "Sangama dynasty",
+    "Sangama family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tuluva",
+   "aliases": [
+    "House of Tuluva",
+    "Tuluva dynasty",
+    "Tuluva family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bahmani",
+   "aliases": [
+    "House of Bahmani",
+    "Bahmani dynasty",
+    "Bahmani family",
+    "Bahmani Sultanate"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Adil Shahi",
+   "aliases": [
+    "House of Adil Shahi",
+    "Adil Shahi dynasty",
+    "Adil Shahi family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Qutb Shahi",
+   "aliases": [
+    "House of Qutb Shahi",
+    "Qutb Shahi dynasty",
+    "Qutb Shahi family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Scindia",
+   "aliases": [
+    "Shinde",
+    "House of Scindia",
+    "Scindia dynasty",
+    "Scindia family",
+    "Gwalior royal family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Holkar",
+   "aliases": [
+    "House of Holkar",
+    "Holkar dynasty",
+    "Holkar family",
+    "Indore royal family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gaekwad",
+   "aliases": [
+    "Gaekwar",
+    "House of Gaekwad",
+    "Gaekwad dynasty",
+    "Gaekwad family",
+    "Baroda royal family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rathore",
+   "aliases": [
+    "House of Rathore",
+    "Rathore dynasty",
+    "Rathore family",
+    "Rathore clan",
+    "Jodhpur royal family",
+    "Marwar royal family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kachwaha",
+   "aliases": [
+    "House of Kachwaha",
+    "Kachwaha dynasty",
+    "Kachwaha family",
+    "Kachwaha clan",
+    "Jaipur royal family",
+    "Amber royal family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chauhan",
+   "aliases": [
+    "Chahamana",
+    "House of Chauhan",
+    "Chauhan dynasty",
+    "Chauhan family",
+    "Chauhan clan"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chandela",
+   "aliases": [
+    "Chandel",
+    "House of Chandela",
+    "Chandela dynasty",
+    "Chandela family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Paramara",
+   "aliases": [
+    "House of Paramara",
+    "Paramara dynasty",
+    "Paramara family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Solanki",
+   "aliases": [
+    "Chaulukya",
+    "House of Solanki",
+    "Solanki dynasty",
+    "Solanki family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kadamba",
+   "aliases": [
+    "House of Kadamba",
+    "Kadamba dynasty",
+    "Kadamba family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ganga",
+   "aliases": [
+    "Eastern Ganga",
+    "Western Ganga",
+    "House of Ganga",
+    "Ganga dynasty",
+    "Ganga family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vakataka",
+   "aliases": [
+    "House of Vakataka",
+    "Vakataka dynasty",
+    "Vakataka family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ahom",
+   "aliases": [
+    "House of Ahom",
+    "Ahom dynasty",
+    "Ahom family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dogra",
+   "aliases": [
+    "House of Dogra",
+    "Dogra dynasty",
+    "Dogra family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nayak",
+   "aliases": [
+    "Nayaka",
+    "Nayaks",
+    "House of Nayak",
+    "Nayak dynasty",
+    "Nayak family",
+    "Madurai Nayak",
+    "Madurai Nayaks",
+    "Nayaks of Madurai",
+    "Thanjavur Nayak",
+    "Nayaks of Kandy"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rana dynasty",
+   "aliases": [
+    "Ranas",
+    "Rana"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Namgyal",
+   "aliases": [
+    "House of Namgyal",
+    "Namgyal dynasty",
+    "Namgyal family",
+    "Sikkimese royal family",
+    "Chogyal",
+    "Chogyals",
+    "Chogyal dynasty"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Western Xia",
+   "aliases": [
+    "Xi Xia",
+    "Tangut dynasty",
+    "House of Western Xia",
+    "Western Xia dynasty",
+    "Western Xia family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Xin",
+   "aliases": [
+    "House of Xin",
+    "Xin dynasty",
+    "Xin family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shu Han",
+   "aliases": [
+    "Shu",
+    "House of Shu Han",
+    "Shu Han dynasty",
+    "Shu Han family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eastern Wu",
+   "aliases": [
+    "Sun Wu",
+    "House of Eastern Wu",
+    "Eastern Wu dynasty",
+    "Eastern Wu family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Liu Song",
+   "aliases": [
+    "House of Liu Song",
+    "Liu Song dynasty",
+    "Liu Song family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Southern Qi",
+   "aliases": [
+    "House of Southern Qi",
+    "Southern Qi dynasty",
+    "Southern Qi family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Liang",
+   "aliases": [
+    "House of Liang",
+    "Liang dynasty",
+    "Liang family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chen",
+   "aliases": [
+    "House of Chen",
+    "Chen dynasty",
+    "Chen family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Northern Qi",
+   "aliases": [
+    "House of Northern Qi",
+    "Northern Qi dynasty",
+    "Northern Qi family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Northern Zhou",
+   "aliases": [
+    "House of Northern Zhou",
+    "Northern Zhou dynasty",
+    "Northern Zhou family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Later Liang",
+   "aliases": [
+    "House of Later Liang",
+    "Later Liang dynasty",
+    "Later Liang family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Later Tang",
+   "aliases": [
+    "House of Later Tang",
+    "Later Tang dynasty",
+    "Later Tang family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Later Jin",
+   "aliases": [
+    "House of Later Jin",
+    "Later Jin dynasty",
+    "Later Jin family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Later Han",
+   "aliases": [
+    "House of Later Han",
+    "Later Han dynasty",
+    "Later Han family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Later Zhou",
+   "aliases": [
+    "House of Later Zhou",
+    "Later Zhou dynasty",
+    "Later Zhou family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Southern Tang",
+   "aliases": [
+    "House of Southern Tang",
+    "Southern Tang dynasty",
+    "Southern Tang family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wu Zhou",
+   "aliases": [
+    "House of Wu Zhou",
+    "Wu Zhou dynasty",
+    "Wu Zhou family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shun",
+   "aliases": [
+    "House of Shun",
+    "Shun dynasty",
+    "Shun family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Balhae",
+   "aliases": [
+    "Parhae",
+    "House of Balhae",
+    "Balhae dynasty",
+    "Balhae family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hōjō",
+   "aliases": [
+    "House of Hōjō",
+    "Hōjō dynasty",
+    "Hōjō family",
+    "Hōjō clan"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Toyotomi",
+   "aliases": [
+    "House of Toyotomi",
+    "Toyotomi dynasty",
+    "Toyotomi family",
+    "Toyotomi clan"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shō",
+   "aliases": [
+    "Sho dynasty",
+    "House of Shō",
+    "Shō family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yarlung",
+   "aliases": [
+    "House of Yarlung",
+    "Yarlung dynasty",
+    "Yarlung family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tây Sơn",
+   "aliases": [
+    "House of Tây Sơn",
+    "Tây Sơn dynasty",
+    "Tây Sơn family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mạc",
+   "aliases": [
+    "House of Mạc",
+    "Mạc dynasty",
+    "Mạc family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Taungoo",
+   "aliases": [
+    "Toungoo",
+    "House of Taungoo",
+    "Taungoo dynasty",
+    "Taungoo family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pagan dynasty",
+   "aliases": [
+    "Bagan dynasty"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sailendra",
+   "aliases": [
+    "House of Sailendra",
+    "Sailendra dynasty",
+    "Sailendra family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rajasa",
+   "aliases": [
+    "House of Rajasa",
+    "Rajasa dynasty",
+    "Rajasa family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kalākaua",
+   "aliases": [
+    "House of Kalākaua",
+    "Kalākaua dynasty",
+    "Kalākaua family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pōmare",
+   "aliases": [
+    "House of Pōmare",
+    "Pōmare dynasty",
+    "Pōmare family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zagwe",
+   "aliases": [
+    "House of Zagwe",
+    "Zagwe dynasty",
+    "Zagwe family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sonni",
+   "aliases": [
+    "House of Sonni",
+    "Sonni dynasty",
+    "Sonni family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Moshoeshoe",
+   "aliases": [
+    "Moshesh",
+    "Bakoena",
+    "House of Moshoeshoe",
+    "Moshoeshoe dynasty",
+    "Moshoeshoe family",
+    "Lesotho royal family",
+    "Basotho royal family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Khumalo",
+   "aliases": [
+    "House of Khumalo",
+    "Khumalo dynasty",
+    "Khumalo family",
+    "Khumalo clan"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nyiginya",
+   "aliases": [
+    "House of Nyiginya",
+    "Nyiginya dynasty",
+    "Nyiginya family",
+    "Nyiginya clan"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Oyoko",
+   "aliases": [
+    "House of Oyoko",
+    "Oyoko dynasty",
+    "Oyoko family",
+    "Oyoko clan",
+    "Ashanti royal family",
+    "Asante royal family",
+    "Asantehene"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ogiso",
+   "aliases": [
+    "House of Ogiso",
+    "Ogiso dynasty",
+    "Ogiso family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eweka",
+   "aliases": [
+    "House of Eweka",
+    "Eweka dynasty",
+    "Eweka family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Merina",
+   "aliases": [
+    "House of Merina",
+    "Merina dynasty",
+    "Merina family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Iturbide",
+   "aliases": [
+    "House of Iturbide",
+    "Iturbide dynasty",
+    "Iturbide family",
+    "Mexican imperial family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Grey",
+   "aliases": [
+    "House of Grey",
+    "Grey family",
+    "Greys",
+    "Grey dynasty"
+   ],
+   "tier": 5,
+   "lore": "Its one monarch, Lady Jane Grey, was proclaimed queen in July 1553 and is remembered as the Nine Days' Queen."
+  },
+  {
+   "answer": "Chiang",
+   "aliases": [
+    "Chiang family",
+    "Chiang dynasty",
+    "House of Chiang"
+   ],
+   "tier": 5,
+   "lore": "Chiang Kai-shek led the Republic of China until his death in 1975, and his son Chiang Ching-kuo was its president from 1978 to 1988."
+  },
+  {
+   "answer": "Licchavi",
+   "aliases": [
+    "Licchavis",
+    "Lichchhavi",
+    "Licchavi dynasty",
+    "House of Licchavi",
+    "Licchavi family"
+   ],
+   "tier": 5,
+   "lore": "Nepal's first well-recorded kings, who ruled the Kathmandu valley from about AD 400."
+  },
+  {
+   "answer": "Ikshvaku",
+   "aliases": [
+    "Ikshvaku dynasty",
+    "Ikshvakus",
+    "Suryavansha",
+    "Suryavanshi",
+    "Solar dynasty",
+    "Raghuvansha",
+    "House of Ikshvaku",
+    "Ikshvaku family"
+   ],
+   "tier": 5,
+   "lore": "Hindu tradition makes this solar line the house of Rama. A real dynasty of the same name ruled in Andhra in the 3rd century AD."
+  },
+  {
+   "answer": "Kuru",
+   "aliases": [
+    "Kuru dynasty",
+    "Kurus",
+    "Kauravas",
+    "House of Kuru",
+    "Kuru family"
+   ],
+   "tier": 5,
+   "lore": "A real kingdom of the Vedic age; the Mahabharata's war between Kuru cousins is legend."
+  },
+  {
+   "answer": "Saluva",
+   "aliases": [
+    "Saluva dynasty",
+    "House of Saluva",
+    "Saluva family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aravidu",
+   "aliases": [
+    "Aravidu dynasty",
+    "Aravidus",
+    "House of Aravidu",
+    "Aravidu family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nizam Shahi",
+   "aliases": [
+    "Nizam Shahis",
+    "Nizam Shahi dynasty",
+    "Ahmadnagar Sultanate",
+    "House of Nizam Shahi",
+    "Nizam Shahi family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Imad Shahi",
+   "aliases": [
+    "Imad Shahis",
+    "Berar Sultanate",
+    "House of Imad Shahi",
+    "Imad Shahi dynasty",
+    "Imad Shahi family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Barid Shahi",
+   "aliases": [
+    "Barid Shahis",
+    "Bidar Sultanate",
+    "House of Barid Shahi",
+    "Barid Shahi dynasty",
+    "Barid Shahi family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ilyas Shahi",
+   "aliases": [
+    "Ilyas Shahis",
+    "House of Ilyas Shahi",
+    "Ilyas Shahi dynasty",
+    "Ilyas Shahi family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hussain Shahi",
+   "aliases": [
+    "Hussain Shahis",
+    "Husain Shahi",
+    "House of Hussain Shahi",
+    "Hussain Shahi dynasty",
+    "Hussain Shahi family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sharqi",
+   "aliases": [
+    "Sharqis",
+    "Jaunpur Sultanate",
+    "House of Sharqi",
+    "Sharqi dynasty",
+    "Sharqi family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Muzaffarid",
+   "aliases": [
+    "Muzaffarids",
+    "Gujarat Sultanate",
+    "House of Muzaffarid",
+    "Muzaffarid dynasty",
+    "Muzaffarid family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Faruqi",
+   "aliases": [
+    "Faruqis",
+    "Khandesh Sultanate",
+    "House of Faruqi",
+    "Faruqi dynasty",
+    "Faruqi family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Karkota",
+   "aliases": [
+    "Karkota dynasty",
+    "House of Karkota",
+    "Karkota family"
+   ],
+   "tier": 5,
+   "lore": "Its greatest king, Lalitaditya Muktapida, built the sun temple at Martand in Kashmir."
+  },
+  {
+   "answer": "Utpala",
+   "aliases": [
+    "Utpala dynasty",
+    "House of Utpala",
+    "Utpala family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lohara",
+   "aliases": [
+    "Lohara dynasty",
+    "House of Lohara",
+    "Lohara family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shah Mir",
+   "aliases": [
+    "Shah Miri",
+    "Shah Mir dynasty",
+    "House of Shah Mir",
+    "Shah Mir family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kalachuri",
+   "aliases": [
+    "Kalachuris",
+    "Kalachuri dynasty",
+    "Haihaya",
+    "House of Kalachuri",
+    "Kalachuri family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tomara",
+   "aliases": [
+    "Tomar",
+    "Tomaras",
+    "Tomara dynasty",
+    "House of Tomara",
+    "Tomara family"
+   ],
+   "tier": 5,
+   "lore": "Rajput kings who, by tradition, built Delhi's first city, Lal Kot."
+  },
+  {
+   "answer": "Gahadavala",
+   "aliases": [
+    "Gahadavalas",
+    "Gahadavala dynasty",
+    "House of Gahadavala",
+    "Gahadavala family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gajapati",
+   "aliases": [
+    "Gajapatis",
+    "Suryavamsi Gajapati",
+    "Gajapati dynasty",
+    "House of Gajapati",
+    "Gajapati family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Varman",
+   "aliases": [
+    "Varman dynasty",
+    "Varmans of Kamarupa",
+    "House of Varman",
+    "Varman family"
+   ],
+   "tier": 5,
+   "lore": "Kamarupa's first dynasty; King Bhaskaravarman hosted the Chinese pilgrim Xuanzang around 640."
+  },
+  {
+   "answer": "Western Satraps",
+   "aliases": [
+    "Western Kshatrapas",
+    "Kardamaka"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hindu Shahi",
+   "aliases": [
+    "Hindu Shahis",
+    "Kabul Shahi",
+    "Kabul Shahis",
+    "House of Hindu Shahi",
+    "Hindu Shahi dynasty",
+    "Hindu Shahi family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mahameghavahana",
+   "aliases": [
+    "Mahameghavahanas",
+    "Chedi dynasty of Kalinga",
+    "House of Mahameghavahana",
+    "Mahameghavahana dynasty",
+    "Mahameghavahana family"
+   ],
+   "tier": 5,
+   "lore": "Its king Kharavela recorded his reign in the Hathigumpha cave inscription in Odisha."
+  },
+  {
+   "answer": "Perumpadappu",
+   "aliases": [
+    "Cochin royal family",
+    "Perumpadappu Swaroopam",
+    "House of Perumpadappu",
+    "Perumpadappu dynasty",
+    "Perumpadappu family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zamorin",
+   "aliases": [
+    "Zamorins",
+    "Samoothiri",
+    "Zamorins of Calicut",
+    "House of Zamorin",
+    "Zamorin dynasty",
+    "Zamorin family"
+   ],
+   "tier": 5,
+   "lore": "The Zamorin of Calicut received Vasco da Gama in 1498."
+  },
+  {
+   "answer": "Arakkal",
+   "aliases": [
+    "Arakkal royal family",
+    "Arakkal dynasty",
+    "House of Arakkal",
+    "Arakkal family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Manikya",
+   "aliases": [
+    "Manikya dynasty",
+    "Tripura royal family",
+    "House of Manikya",
+    "Manikya family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Koch",
+   "aliases": [
+    "Koch dynasty",
+    "Cooch Behar royal family",
+    "House of Koch",
+    "Koch family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ningthouja",
+   "aliases": [
+    "Ningthouja dynasty",
+    "Manipur royal family",
+    "House of Ningthouja",
+    "Ningthouja family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Phulkian",
+   "aliases": [
+    "Phulkian dynasty",
+    "Patiala royal family",
+    "Patiala",
+    "House of Phulkian",
+    "Phulkian family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jadeja",
+   "aliases": [
+    "Jadejas",
+    "Kutch royal family",
+    "House of Jadeja",
+    "Jadeja dynasty",
+    "Jadeja family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bundela",
+   "aliases": [
+    "Bundelas",
+    "Orchha royal family",
+    "House of Bundela",
+    "Bundela dynasty",
+    "Bundela family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sukerchakia",
+   "aliases": [
+    "Sukerchakia Misl",
+    "House of Sukerchakia",
+    "Sukerchakia dynasty",
+    "Sukerchakia family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Reddy dynasty",
+   "aliases": [
+    "Reddi dynasty",
+    "Reddi kingdom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vijaya dynasty",
+   "aliases": [
+    "House of Vijaya",
+    "Sri Lankan royal family"
+   ],
+   "tier": 5,
+   "lore": "Sri Lanka's chronicle, the Mahavamsa, says Prince Vijaya founded it in 543 BC, a date that belongs to legend."
+  },
+  {
+   "answer": "Lambakanna",
+   "aliases": [
+    "Lambakannas",
+    "House of Lambakanna",
+    "Lambakanna dynasty",
+    "Lambakanna family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aryacakravarti",
+   "aliases": [
+    "Arya Chakravarti",
+    "Jaffna royal family",
+    "House of Aryacakravarti",
+    "Aryacakravarti dynasty",
+    "Aryacakravarti family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tahirid",
+   "aliases": [
+    "Tahirids",
+    "House of Tahirid",
+    "Tahirid dynasty",
+    "Tahirid family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Artuqid",
+   "aliases": [
+    "Artuqids",
+    "Artukid",
+    "House of Artuqid",
+    "Artuqid dynasty",
+    "Artuqid family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Danishmendid",
+   "aliases": [
+    "Danishmends",
+    "Danishmendids",
+    "House of Danishmendid",
+    "Danishmendid dynasty",
+    "Danishmendid family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Karamanid",
+   "aliases": [
+    "Karamanids",
+    "Karaman",
+    "Karamanoğlu",
+    "House of Karamanid",
+    "Karamanid dynasty",
+    "Karamanid family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aq Qoyunlu",
+   "aliases": [
+    "Ak Koyunlu",
+    "White Sheep Turkomans",
+    "White Sheep",
+    "House of Aq Qoyunlu",
+    "Aq Qoyunlu dynasty",
+    "Aq Qoyunlu family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kara Koyunlu",
+   "aliases": [
+    "Qara Qoyunlu",
+    "Black Sheep Turkomans",
+    "Black Sheep",
+    "House of Kara Koyunlu",
+    "Kara Koyunlu dynasty",
+    "Kara Koyunlu family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jalayirid",
+   "aliases": [
+    "Jalayirids",
+    "House of Jalayirid",
+    "Jalayirid dynasty",
+    "Jalayirid family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sulayhid",
+   "aliases": [
+    "Sulayhids",
+    "House of Sulayhid",
+    "Sulayhid dynasty",
+    "Sulayhid family"
+   ],
+   "tier": 5,
+   "lore": "Queen Arwa al-Sulayhi ruled Yemen for decades from her capital at Jibla."
+  },
+  {
+   "answer": "Rustamid",
+   "aliases": [
+    "Rustamids",
+    "House of Rustamid",
+    "Rustamid dynasty",
+    "Rustamid family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hammadid",
+   "aliases": [
+    "Hammadids",
+    "House of Hammadid",
+    "Hammadid dynasty",
+    "Hammadid family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zayyanid",
+   "aliases": [
+    "Zayyanids",
+    "Abdalwadid",
+    "Abdalwadids",
+    "House of Zayyanid",
+    "Zayyanid dynasty",
+    "Zayyanid family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Karakhanid",
+   "aliases": [
+    "Karakhanids",
+    "Qarakhanid",
+    "Qarakhanids",
+    "Ilek Khans",
+    "House of Karakhanid",
+    "Karakhanid dynasty",
+    "Karakhanid family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hotak",
+   "aliases": [
+    "Hotaki",
+    "Hotaks",
+    "Hotak dynasty",
+    "House of Hotak",
+    "Hotak family"
+   ],
+   "tier": 5,
+   "lore": "Mirwais Hotak's family ruled Afghanistan, and for a few years Persia, between 1709 and 1738."
+  },
+  {
+   "answer": "Manghit",
+   "aliases": [
+    "Manghits",
+    "Mangit",
+    "House of Manghit",
+    "Manghit dynasty",
+    "Manghit family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Al Nuaimi",
+   "aliases": [
+    "Ajman royal family",
+    "House of Al Nuaimi",
+    "Al Nuaimi dynasty",
+    "Al Nuaimi family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Al Mualla",
+   "aliases": [
+    "Umm al-Quwain royal family",
+    "House of Al Mualla",
+    "Al Mualla dynasty",
+    "Al Mualla family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Al Sharqi",
+   "aliases": [
+    "Fujairah royal family",
+    "House of Al Sharqi",
+    "Al Sharqi dynasty",
+    "Al Sharqi family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Abbadid",
+   "aliases": [
+    "Abbadids",
+    "House of Abbadid",
+    "Abbadid dynasty",
+    "Abbadid family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Qasimid",
+   "aliases": [
+    "Qasimids",
+    "House of Qasimid",
+    "Qasimid dynasty",
+    "Qasimid family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Keira",
+   "aliases": [
+    "Keira dynasty",
+    "Darfur sultans",
+    "House of Keira",
+    "Keira family"
+   ],
+   "tier": 5,
+   "lore": "Sultans of Darfur from the 17th century until Ali Dinar was killed in 1916."
+  },
+  {
+   "answer": "al-Kanemi",
+   "aliases": [
+    "Kanemi",
+    "Shehus of Borno",
+    "House of al-Kanemi",
+    "al-Kanemi dynasty",
+    "al-Kanemi family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fodio",
+   "aliases": [
+    "Fodiawa",
+    "Dan Fodio",
+    "Sokoto royal family",
+    "House of Fodio",
+    "Fodio dynasty",
+    "Fodio family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Walashma",
+   "aliases": [
+    "Walashma dynasty",
+    "House of Walashma",
+    "Walashma family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Babiito",
+   "aliases": [
+    "Bito",
+    "Babito",
+    "Bunyoro royal family",
+    "House of Babiito",
+    "Babiito dynasty",
+    "Babiito family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rozvi",
+   "aliases": [
+    "Changamire",
+    "Changamire dynasty",
+    "House of Rozvi",
+    "Rozvi dynasty",
+    "Rozvi family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mutapa",
+   "aliases": [
+    "Monomotapa",
+    "Mwenemutapa",
+    "Mutapa dynasty",
+    "House of Mutapa",
+    "Mutapa family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shirazi",
+   "aliases": [
+    "Shirazi dynasty",
+    "Kilwa sultans",
+    "House of Shirazi",
+    "Shirazi family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Western Wei",
+   "aliases": [
+    "House of Western Wei",
+    "Western Wei dynasty",
+    "Western Wei family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eastern Wei",
+   "aliases": [
+    "House of Eastern Wei",
+    "Eastern Wei dynasty",
+    "Eastern Wei family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Former Qin",
+   "aliases": [
+    "House of Former Qin",
+    "Former Qin dynasty",
+    "Former Qin family"
+   ],
+   "tier": 5,
+   "lore": "Its ruler Fu Jian lost a vast army at the battle of the Fei River in 383."
+  },
+  {
+   "answer": "Later Zhao",
+   "aliases": [
+    "House of Later Zhao",
+    "Later Zhao dynasty",
+    "Later Zhao family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Han Zhao",
+   "aliases": [
+    "Former Zhao",
+    "House of Han Zhao",
+    "Han Zhao dynasty",
+    "Han Zhao family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Northern Liang",
+   "aliases": [
+    "House of Northern Liang",
+    "Northern Liang dynasty",
+    "Northern Liang family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Southern Han",
+   "aliases": [
+    "House of Southern Han",
+    "Southern Han dynasty",
+    "Southern Han family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wuyue",
+   "aliases": [
+    "House of Wuyue",
+    "Wuyue dynasty",
+    "Wuyue family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Former Shu",
+   "aliases": [
+    "House of Former Shu",
+    "Former Shu dynasty",
+    "Former Shu family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Later Shu",
+   "aliases": [
+    "House of Later Shu",
+    "Later Shu dynasty",
+    "Later Shu family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Northern Han",
+   "aliases": [
+    "House of Northern Han",
+    "Northern Han dynasty",
+    "Northern Han family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Later Qin",
+   "aliases": [
+    "House of Later Qin",
+    "Later Qin dynasty",
+    "Later Qin family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nanzhao",
+   "aliases": [
+    "Nanchao",
+    "House of Nanzhao",
+    "Nanzhao dynasty",
+    "Nanzhao family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dali",
+   "aliases": [
+    "Kingdom of Dali",
+    "Duan",
+    "Duan family",
+    "House of Duan",
+    "House of Dali",
+    "Dali dynasty",
+    "Dali family"
+   ],
+   "tier": 5,
+   "lore": "Its Duan kings ruled Yunnan until the Mongols conquered it in 1253."
+  },
+  {
+   "answer": "Zheng of Tungning",
+   "aliases": [
+    "Tungning",
+    "Kingdom of Tungning",
+    "Dongning",
+    "Koxinga",
+    "House of Koxinga"
+   ],
+   "tier": 5,
+   "lore": "Koxinga drove the Dutch out of Taiwan in 1662, and his family ruled the island until 1683."
+  },
+  {
+   "answer": "Nanyue",
+   "aliases": [
+    "Nam Việt",
+    "Triệu dynasty",
+    "House of Nanyue",
+    "Nanyue dynasty",
+    "Nanyue family"
+   ],
+   "tier": 5,
+   "lore": "Founded by Zhao Tuo, a Qin general who made himself king in the far south in 204 BC."
+  },
+  {
+   "answer": "Hồ",
+   "aliases": [
+    "Ho dynasty",
+    "House of Hồ",
+    "Hồ family"
+   ],
+   "tier": 5,
+   "lore": "Hồ Quý Ly seized the Vietnamese throne in 1400; a Ming invasion ended his line in 1407."
+  },
+  {
+   "answer": "Ngô",
+   "aliases": [
+    "Ngo dynasty",
+    "House of Ngô",
+    "Ngô family"
+   ],
+   "tier": 5,
+   "lore": "Ngô Quyền beat a Southern Han fleet on the Bạch Đằng river in 938, ending a thousand years of Chinese rule."
+  },
+  {
+   "answer": "Đinh",
+   "aliases": [
+    "Dinh dynasty",
+    "House of Đinh",
+    "Đinh family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Early Lê",
+   "aliases": [
+    "Former Lê",
+    "Early Lê dynasty",
+    "House of Early Lê",
+    "Early Lê family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Trịnh lords",
+   "aliases": [
+    "Trịnh"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gaya",
+   "aliases": [
+    "Gaya confederacy",
+    "Kaya",
+    "Garak",
+    "House of Gaya",
+    "Gaya dynasty",
+    "Gaya family"
+   ],
+   "tier": 5,
+   "lore": "Its legendary founder, Kim Suro, is said to have hatched from a golden egg in AD 42."
+  },
+  {
+   "answer": "Taebong",
+   "aliases": [
+    "Later Goguryeo",
+    "House of Taebong",
+    "Taebong dynasty",
+    "Taebong family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Later Baekje",
+   "aliases": [
+    "Hubaekje",
+    "House of Later Baekje",
+    "Later Baekje dynasty",
+    "Later Baekje family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Soga",
+   "aliases": [
+    "Soga clan",
+    "House of Soga",
+    "Soga dynasty",
+    "Soga family"
+   ],
+   "tier": 5,
+   "lore": "The Soga dominated the Yamato court in the 6th and 7th centuries, until their fall in 645."
+  },
+  {
+   "answer": "Oda",
+   "aliases": [
+    "Oda clan",
+    "House of Oda",
+    "Oda dynasty",
+    "Oda family"
+   ],
+   "tier": 5,
+   "lore": "Oda Nobunaga brought much of Japan under his rule before his death in 1582."
+  },
+  {
+   "answer": "Mangrai",
+   "aliases": [
+    "Mangrai dynasty",
+    "Lanna royal family",
+    "House of Mangrai",
+    "Mangrai family"
+   ],
+   "tier": 5,
+   "lore": "Founded the Lanna kingdom and the city of Chiang Mai in 1296."
+  },
+  {
+   "answer": "Khun Lo",
+   "aliases": [
+    "Khun Lo dynasty",
+    "Lao royal family",
+    "Lan Xang royal family",
+    "House of Khun Lo",
+    "Khun Lo family"
+   ],
+   "tier": 5,
+   "lore": "The kings of Lan Xang, and of Laos until 1975, traced their line to the legendary Khun Lo."
+  },
+  {
+   "answer": "Sanjaya",
+   "aliases": [
+    "Sanjaya dynasty",
+    "House of Sanjaya",
+    "Sanjaya family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hamengkubuwono",
+   "aliases": [
+    "Hamengkubuwana",
+    "Yogyakarta royal family",
+    "House of Hamengkubuwono",
+    "Hamengkubuwono dynasty",
+    "Hamengkubuwono family"
+   ],
+   "tier": 5,
+   "lore": "Yogyakarta's sultans still reign, and by law the sultan is also the province's governor."
+  },
+  {
+   "answer": "Kiram",
+   "aliases": [
+    "House of Kiram",
+    "Sulu sultans",
+    "Sultans of Sulu",
+    "Sulu",
+    "Kiram dynasty",
+    "Kiram family"
+   ],
+   "tier": 5,
+   "lore": "Sultans of Sulu, whose heirs' claim to Sabah is still argued over."
+  },
+  {
+   "answer": "O'Donnell",
+   "aliases": [
+    "O'Donnells",
+    "Ó Domhnaill",
+    "House of O'Donnell",
+    "O'Donnell dynasty",
+    "O'Donnell family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "MacCarthy",
+   "aliases": [
+    "MacCarthys",
+    "Mac Carthaigh",
+    "MacCarthy Mór",
+    "House of MacCarthy",
+    "MacCarthy dynasty",
+    "MacCarthy family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "MacMurrough",
+   "aliases": [
+    "Mac Murchada",
+    "MacMurroughs",
+    "House of MacMurrough",
+    "MacMurrough dynasty",
+    "MacMurrough family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Moray",
+   "aliases": [
+    "House of Moray",
+    "Moray dynasty",
+    "Moray family"
+   ],
+   "tier": 5,
+   "lore": "Macbeth's house, which held the Scottish throne from 1040 to 1058."
+  },
+  {
+   "answer": "MacDonald",
+   "aliases": [
+    "MacDonalds",
+    "Clan Donald",
+    "Lords of the Isles",
+    "Clann Somhairle",
+    "House of MacDonald",
+    "MacDonald dynasty",
+    "MacDonald family"
+   ],
+   "tier": 5,
+   "lore": "As Lords of the Isles they ruled the Hebrides almost as kings until the lordship was forfeited in 1493."
+  },
+  {
+   "answer": "Idings",
+   "aliases": [
+    "Idingas",
+    "House of Ida"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cunedda",
+   "aliases": [
+    "House of Cunedda",
+    "Cunedda dynasty",
+    "Cunedda family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Uí Ímair",
+   "aliases": [
+    "House of Ivar",
+    "Dynasty of Ivar",
+    "House of Uí Ímair",
+    "Uí Ímair dynasty",
+    "Uí Ímair family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bosonid",
+   "aliases": [
+    "Bosonids",
+    "House of Bosonid",
+    "Bosonid dynasty",
+    "Bosonid family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dreux",
+   "aliases": [
+    "House of Dreux",
+    "Dreux dynasty",
+    "Dreux family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Montfort",
+   "aliases": [
+    "House of Montfort",
+    "Montfort of Brittany",
+    "Montfort dynasty",
+    "Montfort family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Évreux",
+   "aliases": [
+    "House of Évreux",
+    "Évreux dynasty",
+    "Évreux family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Foix",
+   "aliases": [
+    "House of Foix",
+    "Foix-Grailly",
+    "Foix dynasty",
+    "Foix family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Albret",
+   "aliases": [
+    "House of Albret",
+    "d'Albret",
+    "Albret dynasty",
+    "Albret family"
+   ],
+   "tier": 5,
+   "lore": "Jeanne d'Albret, Queen of Navarre, was the mother of Henry IV of France."
+  },
+  {
+   "answer": "Ivrea",
+   "aliases": [
+    "Anscarid",
+    "Anscarids",
+    "House of Ivrea",
+    "Ivrea dynasty",
+    "Ivrea family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Courtenay",
+   "aliases": [
+    "House of Courtenay",
+    "Courtenay dynasty",
+    "Courtenay family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Villehardouin",
+   "aliases": [
+    "House of Villehardouin",
+    "Villehardouin dynasty",
+    "Villehardouin family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lekapenos",
+   "aliases": [
+    "Lecapenus",
+    "Lekapenoi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kantakouzenos",
+   "aliases": [
+    "Cantacuzene",
+    "Cantacuzino",
+    "Kantakouzenoi"
+   ],
+   "tier": 5,
+   "lore": "John VI Kantakouzenos seized the Byzantine throne in 1347 and ended his days as a monk."
+  },
+  {
+   "answer": "Dănești",
+   "aliases": [
+    "House of Dănești",
+    "Dănești dynasty",
+    "Dănești family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Movilești",
+   "aliases": [
+    "Movilă",
+    "House of Movilești",
+    "Movilești dynasty",
+    "Movilești family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ghica",
+   "aliases": [
+    "Ghika",
+    "Ghica family",
+    "House of Ghica",
+    "Ghica dynasty"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lazarević",
+   "aliases": [
+    "House of Lazarević",
+    "Lazarević dynasty",
+    "Lazarević family"
+   ],
+   "tier": 5,
+   "lore": "Founded by Prince Lazar, who fell fighting the Ottomans at Kosovo in 1389."
+  },
+  {
+   "answer": "Branković",
+   "aliases": [
+    "House of Branković",
+    "Branković dynasty",
+    "Branković family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Crnojević",
+   "aliases": [
+    "House of Crnojević",
+    "Crnojević dynasty",
+    "Crnojević family"
+   ],
+   "tier": 5,
+   "lore": "Lords of Zeta, who set up one of the first printing presses among the South Slavs, at Cetinje in 1493."
+  },
+  {
+   "answer": "Balšić",
+   "aliases": [
+    "House of Balšić",
+    "Balšić dynasty",
+    "Balšić family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Terter",
+   "aliases": [
+    "Terteri",
+    "Terter dynasty",
+    "House of Terter",
+    "Terter family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Krum",
+   "aliases": [
+    "Krum dynasty",
+    "Krumids",
+    "House of Krum",
+    "Krum family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sratsimir",
+   "aliases": [
+    "Sratsimir dynasty",
+    "House of Sratsimir",
+    "Sratsimir family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rákóczi",
+   "aliases": [
+    "House of Rákóczi",
+    "Rákóczi dynasty",
+    "Rákóczi family"
+   ],
+   "tier": 5,
+   "lore": "Francis II Rákóczi led Hungary's war of independence against the Habsburgs from 1703 to 1711."
+  },
+  {
+   "answer": "Bethlen",
+   "aliases": [
+    "Bethlen family",
+    "House of Bethlen",
+    "Bethlen dynasty"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Poniatowski",
+   "aliases": [
+    "Poniatowskis",
+    "House of Poniatowski",
+    "Poniatowski dynasty",
+    "Poniatowski family"
+   ],
+   "tier": 5,
+   "lore": "Stanisław August Poniatowski was the last king of Poland."
+  },
+  {
+   "answer": "Leszczyński",
+   "aliases": [
+    "House of Leszczyński",
+    "Leszczyński dynasty",
+    "Leszczyński family"
+   ],
+   "tier": 5,
+   "lore": "Stanisław Leszczyński lost the Polish crown twice and ended his days as Duke of Lorraine."
+  },
+  {
+   "answer": "Wiśniowiecki",
+   "aliases": [
+    "House of Wiśniowiecki",
+    "Wiśniowiecki dynasty",
+    "Wiśniowiecki family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Poděbrady",
+   "aliases": [
+    "House of Poděbrady",
+    "Poděbrady dynasty",
+    "Poděbrady family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wied",
+   "aliases": [
+    "House of Wied",
+    "Wied-Neuwied",
+    "Wied dynasty",
+    "Wied family"
+   ],
+   "tier": 5,
+   "lore": "William of Wied reigned as Prince of Albania for six months in 1914."
+  },
+  {
+   "answer": "Griffins",
+   "aliases": [
+    "House of Pomerania",
+    "Griffin dynasty",
+    "Gryfici"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Supplinburg",
+   "aliases": [
+    "Süpplingenburg",
+    "Supplinburger",
+    "House of Supplinburg",
+    "Supplinburg dynasty",
+    "Supplinburg family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Conradine",
+   "aliases": [
+    "Conradines",
+    "House of Conradine",
+    "Conradine dynasty",
+    "Conradine family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Billung",
+   "aliases": [
+    "Billungs",
+    "House of Billung",
+    "Billung dynasty",
+    "Billung family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lippe",
+   "aliases": [
+    "House of Lippe",
+    "Lippe dynasty",
+    "Lippe family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Schaumburg-Lippe",
+   "aliases": [
+    "House of Schaumburg-Lippe",
+    "Schaumburg-Lippe dynasty",
+    "Schaumburg-Lippe family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Reuss",
+   "aliases": [
+    "House of Reuss"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Schwarzburg",
+   "aliases": [
+    "House of Schwarzburg",
+    "Schwarzburg dynasty",
+    "Schwarzburg family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Waldeck",
+   "aliases": [
+    "Waldeck-Pyrmont",
+    "House of Waldeck",
+    "Waldeck dynasty",
+    "Waldeck family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "House of Eric",
+   "aliases": [
+    "Eric dynasty",
+    "Erikska ätten"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bonde",
+   "aliases": [
+    "Bonde family",
+    "House of Bonde",
+    "Bonde dynasty"
+   ],
+   "tier": 5,
+   "lore": "Karl Knutsson Bonde was elected King of Sweden three times."
+  },
+  {
+   "answer": "Sture",
+   "aliases": [
+    "Stures",
+    "Sture family",
+    "House of Sture",
+    "Sture dynasty"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hardrada",
+   "aliases": [
+    "Hardrada dynasty",
+    "House of Hardrada",
+    "Hardrada family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Malatesta",
+   "aliases": [
+    "Malatestas",
+    "House of Malatesta",
+    "Malatesta dynasty",
+    "Malatesta family"
+   ],
+   "tier": 5,
+   "lore": "In 1462 Pope Pius II, it is said, 'canonised' Sigismondo Malatesta into hell, the only man ever so honoured."
+  },
+  {
+   "answer": "Della Scala",
+   "aliases": [
+    "Scaliger",
+    "Scaligeri",
+    "Scaligers",
+    "House of Della Scala",
+    "Della Scala dynasty",
+    "Della Scala family"
+   ],
+   "tier": 5,
+   "lore": "Lords of Verona; the exiled Dante found refuge with Cangrande della Scala."
+  },
+  {
+   "answer": "Carrara",
+   "aliases": [
+    "Carraresi",
+    "Da Carrara",
+    "House of Carrara",
+    "Carrara dynasty",
+    "Carrara family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bentivoglio",
+   "aliases": [
+    "House of Bentivoglio",
+    "Bentivoglio dynasty",
+    "Bentivoglio family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aleramici",
+   "aliases": [
+    "House of Aleramici",
+    "Aleramici dynasty",
+    "Aleramici family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gordian",
+   "aliases": [
+    "Gordian dynasty",
+    "Gordians",
+    "House of Gordian",
+    "Gordian family"
+   ],
+   "tier": 5,
+   "lore": "Gordian I and II reigned for about three weeks in 238; the grandson, Gordian III, lasted until 244."
+  },
+  {
+   "answer": "Peisistratid",
+   "aliases": [
+    "Peisistratids",
+    "Pisistratids",
+    "House of Peisistratid",
+    "Peisistratid dynasty",
+    "Peisistratid family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cypselid",
+   "aliases": [
+    "Cypselids",
+    "House of Cypselid",
+    "Cypselid dynasty",
+    "Cypselid family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Deinomenid",
+   "aliases": [
+    "Deinomenids",
+    "House of Deinomenid",
+    "Deinomenid dynasty",
+    "Deinomenid family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Battiad",
+   "aliases": [
+    "Battiads",
+    "House of Battiad",
+    "Battiad dynasty",
+    "Battiad family"
+   ],
+   "tier": 5,
+   "lore": "Kings of Cyrene for eight generations. Herodotus says Battus, the founder, had a stammer."
+  },
+  {
+   "answer": "Spartocid",
+   "aliases": [
+    "Spartocids",
+    "House of Spartocid",
+    "Spartocid dynasty",
+    "Spartocid family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sealand dynasty",
+   "aliases": [
+    "First Sealand dynasty"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "House of Saul",
+   "aliases": [
+    "Saulide",
+    "Saul dynasty"
+   ],
+   "tier": 5,
+   "lore": "In the Bible, Israel's first royal house, which lost the throne to David's."
+  },
+  {
+   "answer": "Jehu",
+   "aliases": [
+    "House of Jehu",
+    "Jehuite",
+    "Jehu dynasty",
+    "Jehu family"
+   ],
+   "tier": 5,
+   "lore": "The Black Obelisk of Shalmaneser III shows Jehu, or his envoy, bowing to the Assyrian king."
+  },
+  {
+   "answer": "Artsruni",
+   "aliases": [
+    "Artsrunids",
+    "House of Artsruni",
+    "Artsruni dynasty",
+    "Artsruni family"
+   ],
+   "tier": 5,
+   "lore": "Kings of Vaspurakan, who built the church on Akdamar island in Lake Van."
+  },
+  {
+   "answer": "Pharnavazid",
+   "aliases": [
+    "Pharnavazids",
+    "House of Pharnavazid",
+    "Pharnavazid dynasty",
+    "Pharnavazid family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chosroid",
+   "aliases": [
+    "Chosroids",
+    "House of Chosroid",
+    "Chosroid dynasty",
+    "Chosroid family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Abgarid",
+   "aliases": [
+    "Abgarids",
+    "House of Abgarid",
+    "Abgarid dynasty",
+    "Abgarid family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ganwa",
+   "aliases": [
+    "Baganwa",
+    "House of Ganwa",
+    "Ganwa dynasty",
+    "Ganwa family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aliyev",
+   "aliases": [
+    "Aliyevs",
+    "Aliyev family",
+    "Aliyev dynasty",
+    "Aliev"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gnassingbé",
+   "aliases": [
+    "Gnassingbé family",
+    "Gnassingbé dynasty",
+    "Eyadéma"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Déby",
+   "aliases": [
+    "Déby family",
+    "Déby dynasty",
+    "Déby Itno"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Berdimuhamedow",
+   "aliases": [
+    "Berdimuhamedov",
+    "Berdymukhamedov",
+    "Berdimuhamedow family"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hun family",
+   "aliases": [
+    "Hun dynasty",
+    "Hun Sen family",
+    "Hun Sen dynasty"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bongo",
+   "aliases": [
+    "Bongos",
+    "Bongo family",
+    "Bongo dynasty",
+    "Bongo Ondimba"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Castro",
+   "aliases": [
+    "Castros",
+    "Castro family",
+    "Castro brothers",
+    "Castro dynasty"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Petrović-Njegoš",
+   "aliases": [
+    "House of Petrović-Njegoš",
+    "Petrović-Njegoš dynasty",
+    "Petrović-Njegoš family"
+   ],
+   "tier": 6,
+   "lore": "Montenegro's prince-bishops could not marry, so for generations power passed from uncle to nephew."
+  },
+  {
+   "answer": "Sayfawa",
+   "aliases": [
+    "Sayfuwa",
+    "Sefuwa",
+    "House of Sayfawa",
+    "Sayfawa dynasty",
+    "Sayfawa family"
+   ],
+   "tier": 6,
+   "lore": "Ruled Kanem and then Bornu, around Lake Chad, for more than seven centuries, until 1846."
+  },
+  {
+   "answer": "Kaanul",
+   "aliases": [
+    "Snake dynasty",
+    "Snake Kingdom",
+    "House of Kaanul",
+    "Kaanul dynasty",
+    "Kaanul family"
+   ],
+   "tier": 6,
+   "lore": "The Snake Kingdom of the Maya, whose kings dominated much of the lowlands from Calakmul in the 600s."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "House Stark",
+   "aliases": [
+    "Lannister",
+    "House Lannister",
+    "Targaryen",
+    "House Targaryen",
+    "Baratheon",
+    "Tyrell",
+    "Martell",
+    "Greyjoy",
+    "Tully",
+    "Arryn",
+    "Bolton",
+    "Frey",
+    "Velaryon",
+    "Hightower",
+    "House of the Dragon",
+    "Atreides",
+    "House Atreides",
+    "Harkonnen",
+    "Corrino",
+    "Gryffindor",
+    "Slytherin",
+    "Hufflepuff",
+    "Ravenclaw",
+    "Carrington",
+    "Ewing",
+    "Roy family",
+    "Crawley",
+    "Bridgerton",
+    "Corleone",
+    "Skywalker",
+    "Elendil",
+    "Aragorn",
+    "House of Usher",
+    "Usher",
+    "House of Cards",
+    "House of Anubis",
+    "House of Lies",
+    "Addams Family"
+   ],
+   "reason": "A house of fiction, not of history."
+  },
+  {
+   "answer": "Kennedy",
+   "aliases": [
+    "Kennedys",
+    "Kennedy family",
+    "Rothschild",
+    "Rothschilds",
+    "Rothschild family",
+    "Bush family",
+    "Nehru–Gandhi family",
+    "Gandhi family",
+    "Rockefeller",
+    "Rockefellers",
+    "Vanderbilt",
+    "Kardashian",
+    "Kardashians",
+    "Murdoch",
+    "Trump family",
+    "Gucci",
+    "House of Gucci",
+    "Agnelli",
+    "Getty",
+    "Clinton family",
+    "Adams family",
+    "Kennedy dynasty",
+    "Bush dynasty",
+    "Trump dynasty",
+    "Clinton dynasty",
+    "Jackson family",
+    "Nehru",
+    "Gandhi",
+    "Nehru-Gandhi dynasty",
+    "Bhutto",
+    "Bhutto family",
+    "Sharif family",
+    "Marcos family"
+   ],
+   "reason": "A political or business family. It never ruled a state by right of birth."
+  },
+  {
+   "answer": "Shah of Iran",
+   "aliases": [
+    "Shah of Persia",
+    "Shahs of Iran",
+    "Caesar",
+    "Tsar",
+    "Czar",
+    "Kaiser",
+    "Sultan",
+    "Emperor",
+    "Caliph",
+    "Shogun",
+    "Maharaja",
+    "Pharaoh",
+    "King",
+    "Queen",
+    "Shah",
+    "Khan",
+    "Great Khan",
+    "Emir",
+    "Raja",
+    "Rajah",
+    "Rama",
+    "Nawab",
+    "Negus",
+    "Tlatoani",
+    "Khedive",
+    "Doge",
+    "Mansa",
+    "Kabaka"
+   ],
+   "reason": "A title, not a house. Name the family that held it."
+  },
+  {
+   "answer": "Egyptian dynasty",
+   "aliases": [
+    "Dynasty of Egypt",
+    "Egyptian",
+    "Ancient Egyptian dynasty",
+    "Pharaonic dynasty"
+   ],
+   "reason": "Egypt had more than thirty. Name one of them."
+  },
+  {
+   "answer": "Chinese dynasty",
+   "aliases": [
+    "Chinese",
+    "Chinese imperial family",
+    "Dynasty of China",
+    "Chinese royal family"
+   ],
+   "reason": "China had dozens. Name one of them."
+  },
+  {
+   "answer": "Royal family",
+   "aliases": [
+    "Royals",
+    "Royal house",
+    "Royal dynasty",
+    "Imperial family",
+    "Monarchy",
+    "Indian royal family"
+   ],
+   "reason": "There are rather a lot of those. Name one of the families."
+  },
+  {
+   "answer": "Rashidun",
+   "aliases": [
+    "Rashidun Caliphate",
+    "Rashidun caliphs"
+   ],
+   "reason": "Four caliphs who did not inherit the role, so not a dynasty."
+  },
+  {
+   "answer": "Old Kingdom",
+   "aliases": [
+    "Middle Kingdom",
+    "New Kingdom",
+    "Late Period",
+    "Intermediate Period",
+    "First Intermediate Period",
+    "Second Intermediate Period",
+    "Third Intermediate Period",
+    "Early Dynastic Period",
+    "Predynastic",
+    "Amarna Period"
+   ],
+   "reason": "An age of Egyptian history, not a dynasty."
+  },
+  {
+   "answer": "Five Dynasties",
+   "aliases": [
+    "Five Dynasties and Ten Kingdoms",
+    "Ten Kingdoms",
+    "Three Kingdoms",
+    "Warring States",
+    "Northern and Southern dynasties",
+    "Southern dynasties",
+    "Northern dynasties",
+    "Sixteen Kingdoms",
+    "Spring and Autumn",
+    "Spring and Autumn period"
+   ],
+   "reason": "An age of several dynasties, not one. Name one of them."
+  },
+  {
+   "answer": "Anglo-Saxons",
+   "aliases": [
+    "Saxons",
+    "Vikings",
+    "Franks",
+    "Mongols",
+    "Aztecs",
+    "Mayans",
+    "Huns",
+    "Goths",
+    "Celts",
+    "Rajputs",
+    "Marathas",
+    "Tatars",
+    "Moors",
+    "Greeks",
+    "Persians",
+    "Hittites",
+    "Babylonians",
+    "Assyrians"
+   ],
+   "reason": "A people, not a royal house."
+  },
+  {
+   "answer": "Holy Roman Empire",
+   "aliases": [
+    "Roman Empire",
+    "Byzantine Empire",
+    "Byzantine",
+    "Byzantines",
+    "British Empire",
+    "Russian Empire",
+    "Persian Empire",
+    "Mongol Empire",
+    "Aztec Empire",
+    "Austria-Hungary",
+    "Austro-Hungarian Empire",
+    "Delhi Sultanate",
+    "Vijayanagara",
+    "Vijayanagara Empire",
+    "Maratha Empire",
+    "Songhai Empire",
+    "Kingdom of Kush",
+    "Ancient Egypt",
+    "Sikh Empire",
+    "Deccan Sultanates",
+    "Ilkhanate",
+    "Golden Horde",
+    "Chagatai Khanate"
+   ],
+   "reason": "A realm, not a house. The families that ruled it would count."
+  },
+  {
+   "answer": "Wars of the Roses",
+   "aliases": [
+    "War of the Roses",
+    "Cousins' War"
+   ],
+   "reason": "A war between two houses, not a house itself."
+  },
+  {
+   "answer": "Spencer",
+   "aliases": [
+    "Spencers",
+    "Spencer family",
+    "Middleton",
+    "Middletons",
+    "Bowes-Lyon",
+    "Markle",
+    "Boleyn",
+    "Boleyns",
+    "Seymour",
+    "Seymours",
+    "Parr",
+    "Teck"
+   ],
+   "reason": "A family that married into royalty but never reigned."
+  },
+  {
+   "answer": "Dracula",
+   "aliases": [
+    "Count Dracula",
+    "Vlad the Impaler",
+    "Vlad Dracula"
+   ],
+   "reason": "One prince of Wallachia, and a count in a novel. His family would count, under its own name."
+  },
+  {
+   "answer": "Henry VIII",
+   "aliases": [
+    "Elizabeth I",
+    "Elizabeth II",
+    "Queen Victoria",
+    "Victoria",
+    "Charles III",
+    "Napoleon",
+    "Charlemagne",
+    "Alexander the Great",
+    "Cleopatra",
+    "Genghis Khan",
+    "Louis XIV",
+    "Peter the Great",
+    "Tutankhamun",
+    "Ramesses II",
+    "Akbar",
+    "Ashoka",
+    "Kublai Khan",
+    "Lady Jane Grey",
+    "Montezuma",
+    "Moctezuma",
+    "Macbeth",
+    "Meiji",
+    "Meiji dynasty",
+    "Ranjit Singh"
+   ],
+   "reason": "A monarch, not a house. Their family name would count."
+  },
+  {
+   "answer": "House of Lords",
+   "aliases": [
+    "House of Commons",
+    "Houses of Parliament",
+    "House of Representatives",
+    "House of Keys"
+   ],
+   "reason": "A chamber of Parliament, not a royal house."
+  },
+  {
+   "answer": "House of Wisdom",
+   "aliases": [
+    "Bayt al-Hikma"
+   ],
+   "reason": "A great library of medieval Baghdad, not a royal house."
+  },
+  {
+   "answer": "House of Fraser",
+   "aliases": [
+    "House of Chanel",
+    "House of Dior",
+    "House of Fun",
+    "House of Blues",
+    "House of Hearts"
+   ],
+   "reason": "Not that kind of house."
+  },
+  {
+   "answer": "Protectorate",
+   "aliases": [
+    "Commonwealth of England",
+    "Interregnum"
+   ],
+   "reason": "A regime, not a house. The family that ran it would count."
+  },
+  {
+   "answer": "Malaysian royal family",
+   "aliases": [
+    "Malay royal family"
+   ],
+   "reason": "Malaysia's king is chosen in turn from nine royal houses, so no one family is Malaysia's."
+  },
+  {
+   "answer": "Pendragon",
+   "aliases": [
+    "House of Pendragon",
+    "Pendragons",
+    "Uther Pendragon"
+   ],
+   "reason": "King Arthur's family belongs to legend."
+  },
+  {
+   "answer": "House of Atreus",
+   "aliases": [
+    "Atreus",
+    "Atreidae"
+   ],
+   "reason": "A cursed house of Greek myth, not of history."
+  },
+  {
+   "answer": "Tetrarchy",
+   "aliases": [
+    "Tetrarchs"
+   ],
+   "reason": "Four co-emperors picked for the job, not one family."
+  },
+  {
+   "answer": "Neville",
+   "aliases": [
+    "Nevilles",
+    "Percy",
+    "Percys",
+    "Howard",
+    "Howards",
+    "Beaufort",
+    "Beauforts",
+    "Douglas",
+    "Douglases",
+    "Campbell",
+    "Campbells",
+    "Mortimer",
+    "Mortimers",
+    "Cecil",
+    "Cecils"
+   ],
+   "reason": "A great noble family, but one that never reigned."
+  }
+ ],
+ "decoys": [
+  "Duck Dynasty"
+ ],
+ "section": "World"
+}

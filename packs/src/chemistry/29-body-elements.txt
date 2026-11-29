@@ -1,0 +1,58 @@
+id: chemistry-body-elements
+text: Name a chemical element found in the human body.
+flavor: You are made of the same elements as the sea. The sea has noticed.
+rules: Any element present in the human body in a natural, measurable amount, by its name or symbol.
+section: Periodic table
+---
+1 Oxygen | O :: Oxygen makes up about 65% of your body's mass, mostly in water.
+1 Carbon | C
+1 Hydrogen | H
+1 Nitrogen | N
+1 Calcium | Ca :: Nearly all the body's calcium, about a kilogram of it, is in the bones and teeth.
+1 Iron | Fe :: The body holds only about 4 grams of iron, enough for a small nail, mostly in red blood cells.
+2 Phosphorus | P
+2 Potassium | K
+2 Sodium | Na
+2 Sulfur | Sulphur | S
+2 Chlorine | Cl
+2 Magnesium | Mg
+2 Zinc | Zn
+2 Copper | Cu
+2 Iodine | I
+2 Fluorine | F
+2 Selenium | Se
+2 Manganese | Mn
+2 Cobalt | Co :: Cobalt sits at the heart of vitamin B12. Without it, the body can't make red blood cells properly.
+2 Chromium | Cr
+2 Molybdenum | Mo
+2 Silicon | Si
+2 Boron | B
+2 Lithium | Li
+2 Strontium | Sr
+2 Lead | Pb
+2 Aluminium | Aluminum | Al
+2 Cadmium | Cd
+2 Nickel | Ni
+2 Bromine | Br
+2 Rubidium | Rb
+2 Barium | Ba
+2 Arsenic | As
+2 Vanadium | V
+2 Tin | Sn
+2 Mercury | Hg
+2 Gold | Au :: The average adult body contains about 0.2 milligrams of gold, mostly in the blood.
+2 Silver | Ag
+2 Titanium | Ti
+2 Caesium | Cesium | Cs
+2 Uranium | U
+2 Germanium | Ge
+2 Antimony | Sb
+2 Zirconium | Zr
+2 Tellurium | Te
+2 Thorium | Th
+2 Beryllium | Be
+3 Polonium | Po :: A smoker's lungs hold tiny amounts of radioactive polonium-210, which tobacco plants absorb from fertiliser.
+3 Potassium-40 | Radioactive potassium :: Your body is slightly radioactive: about 4,000 potassium-40 atoms decay in you every second.
+4 Carbon-14 | Radiocarbon
+6 Radon | Rn :: Radon, a radioactive gas from rocks and soil, is breathed in by everyone and is found in trace amounts in the body.
+x Helium | Neon | Argon :: Noble gases don't do much in the body. You breathe them in and out, but they're not part of you.

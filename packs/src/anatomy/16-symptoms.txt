@@ -1,0 +1,64 @@
+id: anatomy-symptoms
+text: Name a symptom of being sick.
+flavor: The ship's doctor wrote down every symptom. On the last page he wrote only: "It is singing now."
+rules: Any sign or symptom of illness that a person might feel or a doctor might notice.
+section: Starters
+---
+1 Fever | Temperature | High temperature | Hot | Running a temperature | Pyrexia
+1 Cough | Coughing | Dry cough | Wet cough | Chesty cough
+1 Sneezing | Sneeze | Sneezes
+1 Runny nose | Blocked nose | Stuffy nose | Snotty nose | Snot | Congestion | Nasal congestion
+1 Sore throat | Scratchy throat
+1 Headache | Head ache | Migraine
+1 Vomiting | Throwing up | Being sick | Spewing | Chucking up | Vomit | Puking
+1 Nausea | Feeling sick | Queasy | Nauseous
+1 Diarrhoea | Diarrhea | The runs | Runny poo
+1 Tiredness | Fatigue | Tired | Exhaustion | Lethargy | Sleepy
+1 Rash | Spots | Hives | Itchy skin
+1 Stomach ache | Tummy ache | Belly ache | Stomach pain | Abdominal pain | Cramps
+2 Chills | Shivering | Shivers | Cold sweats
+2 Sweating | Night sweats | Sweats
+2 Dizziness | Dizzy | Lightheaded | Vertigo | Faintness
+2 Aches | Body aches | Muscle aches | Aching | Sore muscles | Joint pain
+2 Loss of appetite | Not hungry | No appetite
+2 Loss of taste | Loss of smell | Can't smell | Can't taste
+2 Shortness of breath | Breathlessness | Can't breathe | Short of breath | Wheezing | Wheeze
+2 Chest pain | Tight chest | Chest tightness
+2 Swelling | Swollen | Inflammation | Swollen glands | Lumps
+2 Itching | Itchy | Itchiness | Itchy eyes | Watery eyes | Red eyes
+2 Pale | Pale skin | Paleness | Pallor | Going white
+2 Fainting | Passing out | Blacking out | Fainted
+2 Constipation | Bloating | Wind | Farting | Gas | Burping
+2 Earache | Sore ear | Ear pain
+2 Toothache
+2 Blurred vision | Blurry vision | Seeing double | Double vision
+2 Confusion | Brain fog | Foggy | Delirium
+2 Weight loss | Losing weight | Weight gain
+2 Thirst | Dehydration | Dry mouth | Very thirsty
+2 Heart palpitations | Palpitations | Racing heart | Fast heartbeat
+2 Numbness | Pins and needles | Tingling
+2 Bleeding | Blood | Coughing up blood | Bruising easily
+2 Jaundice | Yellow skin | Yellow eyes
+2 Insomnia | Can't sleep | Trouble sleeping
+2 Hoarse voice | Losing your voice | Lost voice | Croaky voice
+2 Mouth ulcers | Ulcers | Cold sore | Cold sores
+2 Peeing a lot | Frequent urination | Burning when you pee
+2 Shaking | Trembling | Tremors | Tremor
+2 Seizure | Fits | Convulsions | Fitting
+2 Stiff neck
+2 Sensitivity to light | Photophobia
+2 Ringing in the ears | Tinnitus
+2 Hiccups | Hiccoughs
+2 Pain | Sore | Soreness | Ache
+2 Blue lips | Cyanosis
+2 Mood swings | Irritability | Grumpy | Cranky
+3 Malaise :: Malaise, from Old French for "ill ease", is a doctor's word for a general feeling of being unwell.
+3 Rigors
+3 Clubbing | Finger clubbing
+3 Petechiae
+3 Oedema | Edema
+3 Haemoptysis | Hemoptysis
+3 Tachycardia | Bradycardia
+3 Dysphagia | Trouble swallowing
+4 Koplik spots :: Koplik spots, tiny white specks inside the cheeks, show up a day or two before the measles rash.
+6 Strawberry tongue :: A red, bumpy "strawberry tongue" is a classic sign of scarlet fever and of Kawasaki disease.

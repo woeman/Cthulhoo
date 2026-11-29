@@ -1,0 +1,68 @@
+id: economics-farm-products
+text: Name something farmed or grown in Australia.
+flavor: The farms on the edge of the coast grow strange crops in salty soil. Nobody eats them. Nobody needs to.
+rules: Any crop, animal or product produced on Australian farms, orchards, stations or fisheries.
+section: Australia
+---
+1 Wheat :: Wheat is Australia's biggest crop. Most of it is exported, much of it to Asia.
+1 Sheep | Wool | Lamb | Mutton
+1 Cattle | Beef | Cows
+1 Milk | Dairy | Dairy cows | Cheese | Butter
+1 Sugarcane | Sugar | Sugar cane
+1 Bananas | Banana
+1 Apples | Apple
+1 Grapes | Wine | Wine grapes
+1 Oranges | Citrus | Mandarins | Lemons
+1 Chickens | Chicken | Eggs | Poultry
+2 Cotton
+2 Barley :: Much of Australia's barley goes into beer, in Australia and overseas.
+2 Canola
+2 Rice
+2 Oats
+2 Sorghum | Corn | Maize
+2 Potatoes | Potato | Spuds
+2 Tomatoes | Lettuce | Carrots | Broccoli | Vegetables
+2 Avocados | Avocado
+2 Mangoes | Mango
+2 Macadamias | Macadamia nuts | Almonds | Nuts
+2 Pineapples | Pineapple
+2 Strawberries | Blueberries | Berries
+2 Cherries | Peaches | Plums | Apricots | Stone fruit
+2 Pears
+2 Pigs | Pork | Ham | Bacon
+2 Goats | Goat meat
+2 Alpacas | Alpaca wool
+2 Horses
+2 Kangaroo meat | Kangaroos
+2 Emus | Emu oil
+2 Crocodiles | Crocodile farms
+2 Prawns | Oysters | Salmon | Barramundi | Fish farms | Aquaculture | Abalone | Lobster | Crayfish | Rock lobster
+2 Honey | Bees
+2 Lupins | Chickpeas | Lentils | Pulses | Field peas
+2 Hay | Lucerne
+2 Timber | Pine plantations | Forestry
+2 Olives | Olive oil
+2 Pumpkins | Watermelons | Melons
+2 Truffles :: Western Australia's Manjimup region is one of the world's biggest producers of black truffles.
+2 Tea tree | Tea tree oil
+2 Flowers | Cut flowers | Waratahs
+2 Coffee
+2 Tea
+2 Hemp | Medicinal cannabis
+2 Saffron
+2 Pearls | Pearl farming :: Broome's South Sea pearl farms grow some of the largest pearls in the world.
+2 Lavender
+2 Hops
+2 Ginger | Bundaberg ginger
+2 Tobacco
+2 Deer | Venison
+2 Ducks
+2 Turkeys
+2 Camels :: Australia has the world's largest herd of wild camels, hundreds of thousands, descended from pack animals brought for the outback.
+3 Wagyu
+3 Merino :: Merino sheep, bred for fine wool, were the foundation of Australia's early wealth, which "rode on the sheep's back".
+3 Quandong | Finger limes | Bush tucker | Native foods | Wattleseed | Lemon myrtle
+3 Kakadu plum
+3 Jojoba
+4 Poppies | Opium poppies :: Tasmania grows a large share of the world's legal opium poppies, for painkillers like morphine.
+6 Ostriches :: Ostriches were farmed in South Australia from the 1880s for their feathers, until the fashion for plumes collapsed.

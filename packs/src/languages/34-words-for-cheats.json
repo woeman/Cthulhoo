@@ -1,0 +1,476 @@
+{
+ "id": "languages-words-for-cheats",
+ "text": "Give a word for a cheat, swindler or liar.",
+ "category": "language",
+ "flavor": "Rogues, rascals and fly-by-nights. The deep has met them all, usually after a ship sank for the insurance.",
+ "rules": "Any noun for someone who cheats, cons, swindles, lies or steals by trickery, including slang.",
+ "answers": [
+  {
+   "answer": "Cheat",
+   "aliases": [
+    "Cheater"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Liar",
+   "tier": 1
+  },
+  {
+   "answer": "Con artist",
+   "aliases": [
+    "Con man",
+    "Con woman"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fraud",
+   "aliases": [
+    "Fraudster"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Scammer",
+   "aliases": [
+    "Scam artist"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Swindler",
+   "tier": 1
+  },
+  {
+   "answer": "Crook",
+   "tier": 1
+  },
+  {
+   "answer": "Rogue",
+   "tier": 2
+  },
+  {
+   "answer": "Scoundrel",
+   "tier": 2
+  },
+  {
+   "answer": "Charlatan",
+   "tier": 2
+  },
+  {
+   "answer": "Shyster",
+   "tier": 2
+  },
+  {
+   "answer": "Trickster",
+   "tier": 2
+  },
+  {
+   "answer": "Hustler",
+   "tier": 2
+  },
+  {
+   "answer": "Grifter",
+   "tier": 2
+  },
+  {
+   "answer": "Snake oil salesman",
+   "aliases": [
+    "Snake oil seller"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Huckster",
+   "tier": 2
+  },
+  {
+   "answer": "Quack",
+   "tier": 2
+  },
+  {
+   "answer": "Impostor",
+   "aliases": [
+    "Imposter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Phoney",
+   "aliases": [
+    "Phony",
+    "Fake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rascal",
+   "tier": 2
+  },
+  {
+   "answer": "Villain",
+   "tier": 2
+  },
+  {
+   "answer": "Knave",
+   "tier": 2
+  },
+  {
+   "answer": "Cad",
+   "aliases": [
+    "Bounder"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rat",
+   "aliases": [
+    "Dirty rat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snake",
+   "aliases": [
+    "Snake in the grass"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Weasel",
+   "tier": 2
+  },
+  {
+   "answer": "Shark",
+   "tier": 2
+  },
+  {
+   "answer": "Loan shark",
+   "tier": 2
+  },
+  {
+   "answer": "Card shark",
+   "tier": 2,
+   "aliases": [
+    "Card sharp"
+   ]
+  },
+  {
+   "answer": "Pool shark",
+   "tier": 2
+  },
+  {
+   "answer": "Sharper",
+   "tier": 2
+  },
+  {
+   "answer": "Spiv",
+   "tier": 2
+  },
+  {
+   "answer": "Wide boy",
+   "tier": 2
+  },
+  {
+   "answer": "Wheeler-dealer",
+   "tier": 2
+  },
+  {
+   "answer": "Dodgy brothers",
+   "tier": 2,
+   "aliases": [
+    "Dodgy"
+   ]
+  },
+  {
+   "answer": "Shonky",
+   "tier": 2,
+   "aliases": [
+    "Shonk"
+   ]
+  },
+  {
+   "answer": "Bludger",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "More a lazy freeloader than a cheat. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Bushranger",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An outlaw rather than a trickster. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Fly-by-night",
+   "tier": 2
+  },
+  {
+   "answer": "Cozener",
+   "aliases": [
+    "Cozen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bunco artist",
+   "aliases": [
+    "Bunko"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Flim-flam man",
+   "aliases": [
+    "Flimflammer",
+    "Flim flam"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Confidence trickster",
+   "aliases": [
+    "Confidence man"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pickpocket",
+   "tier": 3
+  },
+  {
+   "answer": "Thief",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A thief rather than a trickster. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Robber",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A thief rather than a trickster. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Burglar",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A thief rather than a trickster. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Embezzler",
+   "tier": 3
+  },
+  {
+   "answer": "Forger",
+   "tier": 3
+  },
+  {
+   "answer": "Counterfeiter",
+   "tier": 3
+  },
+  {
+   "answer": "Pirate",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A sea-going crook. The deep, of all things, counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Two-timer",
+   "tier": 3
+  },
+  {
+   "answer": "Love rat",
+   "tier": 3
+  },
+  {
+   "answer": "Philanderer",
+   "tier": 3
+  },
+  {
+   "answer": "Double-crosser",
+   "tier": 3
+  },
+  {
+   "answer": "Backstabber",
+   "tier": 3
+  },
+  {
+   "answer": "Traitor",
+   "tier": 3
+  },
+  {
+   "answer": "Turncoat",
+   "tier": 3
+  },
+  {
+   "answer": "Fibber",
+   "tier": 3
+  },
+  {
+   "answer": "Storyteller",
+   "tier": 3
+  },
+  {
+   "answer": "Pinocchio",
+   "tier": 3
+  },
+  {
+   "answer": "Bullshitter",
+   "aliases": [
+    "BS artist",
+    "Bull artist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blagger",
+   "tier": 3
+  },
+  {
+   "answer": "Chancer",
+   "tier": 3
+  },
+  {
+   "answer": "Wrong'un",
+   "tier": 3
+  },
+  {
+   "answer": "Wally",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More a fool than a cheat. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Ponzi schemer",
+   "aliases": [
+    "Ponzi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Racketeer",
+   "tier": 3
+  },
+  {
+   "answer": "Extortionist",
+   "tier": 3
+  },
+  {
+   "answer": "Blackmailer",
+   "tier": 3
+  },
+  {
+   "answer": "Dissembler",
+   "tier": 3
+  },
+  {
+   "answer": "Prevaricator",
+   "tier": 3
+  },
+  {
+   "answer": "Perjurer",
+   "tier": 3
+  },
+  {
+   "answer": "Hypocrite",
+   "tier": 3
+  },
+  {
+   "answer": "Hoaxer",
+   "aliases": [
+    "Prankster"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Faker",
+   "tier": 3
+  },
+  {
+   "answer": "Pretender",
+   "tier": 3
+  },
+  {
+   "answer": "Catfish",
+   "tier": 3
+  },
+  {
+   "answer": "Fox",
+   "tier": 3
+  },
+  {
+   "answer": "Sly fox",
+   "tier": 3
+  },
+  {
+   "answer": "Old fox",
+   "tier": 3
+  },
+  {
+   "answer": "Jackal",
+   "tier": 3
+  },
+  {
+   "answer": "Wolf in sheep's clothing",
+   "tier": 3
+  },
+  {
+   "answer": "Judas",
+   "tier": 3
+  },
+  {
+   "answer": "Machiavelli",
+   "aliases": [
+    "Machiavellian"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Artful Dodger",
+   "tier": 4
+  },
+  {
+   "answer": "Mountebank",
+   "tier": 6,
+   "lore": "From the Italian for one who climbs on a bench: a quack who sold fake cures from a platform in the market square, often with jugglers to draw a crowd."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Lie",
+   "aliases": [
+    "Lies",
+    "Fib",
+    "Cheating",
+    "Scam",
+    "Con",
+    "Fraudulent",
+    "Dishonest"
+   ],
+   "reason": "A word for the deed, not the person. Who does it?"
+  }
+ ],
+ "section": "Word play"
+}

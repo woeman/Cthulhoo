@@ -1,0 +1,1296 @@
+{
+ "id": "finance-loan-types",
+ "text": "Name a type of loan or credit.",
+ "category": "misc",
+ "flavor": "Borrowed time, borrowed money, borrowed breath. The deep always collects, with interest.",
+ "rules": "Any kind of borrowing, from mortgages to payday loans, by its usual name.",
+ "answers": [
+  {
+   "answer": "Mortgage",
+   "aliases": [
+    "Home loan",
+    "Housing loan",
+    "Mortgages",
+    "House loan",
+    "Home mortgage",
+    "Mortage",
+    "Morgage",
+    "Fixed-rate mortgage",
+    "Variable-rate mortgage",
+    "Owner-occupier loan"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Car loan",
+   "tier": 1,
+   "aliases": [
+    "Auto finance",
+    "Motor finance"
+   ]
+  },
+  {
+   "answer": "Auto loan",
+   "tier": 1
+  },
+  {
+   "answer": "Car finance",
+   "tier": 1
+  },
+  {
+   "answer": "Vehicle loan",
+   "tier": 1
+  },
+  {
+   "answer": "Motor loan",
+   "tier": 1
+  },
+  {
+   "answer": "Car lease",
+   "tier": 1
+  },
+  {
+   "answer": "Personal loan",
+   "aliases": [
+    "Personal loans",
+    "Unsecured personal loan"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Credit card",
+   "aliases": [
+    "Credit cards",
+    "Credit card debt",
+    "Store card",
+    "Charge card"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Student loan",
+   "tier": 1,
+   "aliases": [
+    "College loan",
+    "VET Student Loan"
+   ]
+  },
+  {
+   "answer": "HECS",
+   "tier": 1
+  },
+  {
+   "answer": "HELP",
+   "tier": 1,
+   "aliases": [
+    "HECS-HELP",
+    "HECS debt",
+    "HELP debt"
+   ]
+  },
+  {
+   "answer": "Student debt",
+   "tier": 1
+  },
+  {
+   "answer": "Uni loan",
+   "tier": 1
+  },
+  {
+   "answer": "FEE-HELP",
+   "tier": 1
+  },
+  {
+   "answer": "Student loans",
+   "tier": 1
+  },
+  {
+   "answer": "Overdraft",
+   "aliases": [
+    "Bank overdraft",
+    "Overdraft facility"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Payday loan",
+   "tier": 1,
+   "aliases": [
+    "Payday",
+    "Payday lender",
+    "SACC"
+   ]
+  },
+  {
+   "answer": "Cash advance",
+   "tier": 1
+  },
+  {
+   "answer": "Short term loan",
+   "tier": 1
+  },
+  {
+   "answer": "Small amount credit contract",
+   "tier": 1
+  },
+  {
+   "answer": "Buy now pay later",
+   "tier": 3,
+   "aliases": [
+    "Zip Pay",
+    "Klarna",
+    "Humm"
+   ]
+  },
+  {
+   "answer": "BNPL",
+   "tier": 3
+  },
+  {
+   "answer": "Afterpay",
+   "tier": 3
+  },
+  {
+   "answer": "Zip",
+   "tier": 3
+  },
+  {
+   "answer": "Lay-by",
+   "tier": 3,
+   "aliases": [
+    "Laybuy"
+   ]
+  },
+  {
+   "answer": "Instalment plan",
+   "tier": 3,
+   "aliases": [
+    "Installment plan"
+   ]
+  },
+  {
+   "answer": "Hire purchase",
+   "tier": 3,
+   "aliases": [
+    "HP"
+   ]
+  },
+  {
+   "answer": "Rent to own",
+   "tier": 3
+  },
+  {
+   "answer": "Business loan",
+   "aliases": [
+    "Commercial loan",
+    "Small business loan",
+    "Business line of credit",
+    "SBA loan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Line of credit",
+   "aliases": [
+    "Credit line",
+    "Revolving credit",
+    "Revolver",
+    "Credit facility",
+    "Revolving line of credit",
+    "Revolving credit facility"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Home equity loan",
+   "aliases": [
+    "Home equity",
+    "HELOC",
+    "Home equity line of credit",
+    "Equity loan",
+    "Redraw",
+    "Redraw facility",
+    "Equity release",
+    "Second mortgage"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bridging loan",
+   "aliases": [
+    "Bridging finance",
+    "Bridge loan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Construction loan",
+   "aliases": [
+    "Building loan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Investment loan",
+   "aliases": [
+    "Investment property loan",
+    "Margin loan",
+    "Margin lending",
+    "Margin",
+    "Buying on margin",
+    "Margin account"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Reverse mortgage",
+   "aliases": [
+    "Home reversion",
+    "Lifetime mortgage"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Interest only loan",
+   "tier": 3,
+   "aliases": [
+    "Interest-only",
+    "Principal and interest",
+    "P&I",
+    "Interest-only mortgage"
+   ]
+  },
+  {
+   "answer": "Variable rate loan",
+   "tier": 3,
+   "aliases": [
+    "Fixed rate loan",
+    "Fixed rate",
+    "Variable rate"
+   ]
+  },
+  {
+   "answer": "Split loan",
+   "tier": 3
+  },
+  {
+   "answer": "Offset account",
+   "tier": 3
+  },
+  {
+   "answer": "Low doc loan",
+   "tier": 3,
+   "aliases": [
+    "Low doc",
+    "No doc loan"
+   ]
+  },
+  {
+   "answer": "Liar loan",
+   "tier": 3
+  },
+  {
+   "answer": "NINJA loan",
+   "tier": 3
+  },
+  {
+   "answer": "Subprime",
+   "tier": 3,
+   "aliases": [
+    "Subprime mortgage",
+    "Subprime loan"
+   ]
+  },
+  {
+   "answer": "Non-conforming loan",
+   "tier": 3
+  },
+  {
+   "answer": "Guarantor loan",
+   "aliases": [
+    "Guarantor",
+    "Family guarantee",
+    "Co-signed loan",
+    "Cosigner loan",
+    "Guarantor home loan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Secured loan",
+   "aliases": [
+    "Unsecured loan",
+    "Secured",
+    "Unsecured"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Debt consolidation",
+   "aliases": [
+    "Consolidation loan",
+    "Debt consolidation loan",
+    "Refinance",
+    "Refinancing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Microloan",
+   "aliases": [
+    "Microcredit",
+    "Microfinance",
+    "Kiva loan",
+    "Grameen loan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pawn loan",
+   "aliases": [
+    "Pawnshop loan",
+    "Pawn",
+    "Pawnbroker",
+    "Pawning",
+    "Hock"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Title loan",
+   "aliases": [
+    "Car title loan",
+    "Logbook loan",
+    "Title pawn"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Loan shark",
+   "tier": 3,
+   "aliases": [
+    "Loan sharking"
+   ],
+   "lenient": [
+    {
+     "line": "Illegal lending is still lending. The deep has met the collectors."
+    }
+   ]
+  },
+  {
+   "answer": "Shylock",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Illegal lending is still lending. The deep has met the collectors."
+    }
+   ]
+  },
+  {
+   "answer": "Moneylender",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Illegal lending is still lending. The deep has met the collectors."
+    }
+   ]
+  },
+  {
+   "answer": "Usury",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Illegal lending is still lending. The deep has met the collectors."
+    }
+   ]
+  },
+  {
+   "answer": "Juice loan",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Illegal lending is still lending. The deep has met the collectors."
+    }
+   ]
+  },
+  {
+   "answer": "Vig",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Illegal lending is still lending. The deep has met the collectors."
+    }
+   ]
+  },
+  {
+   "answer": "Vigorish",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Illegal lending is still lending. The deep has met the collectors."
+    }
+   ]
+  },
+  {
+   "answer": "Bond",
+   "tier": 3,
+   "aliases": [
+    "Bonds",
+    "Government bond",
+    "Corporate bond"
+   ],
+   "lenient": [
+    {
+     "line": "A loan to a government or company. The deep accepts the IOU."
+    }
+   ]
+  },
+  {
+   "answer": "Debenture",
+   "tier": 3,
+   "aliases": [
+    "Debentures"
+   ],
+   "lenient": [
+    {
+     "line": "A loan to a government or company. The deep accepts the IOU."
+    }
+   ]
+  },
+  {
+   "answer": "Treasury bond",
+   "tier": 3,
+   "aliases": [
+    "Treasury bill",
+    "T-bill"
+   ],
+   "lenient": [
+    {
+     "line": "A loan to a government or company. The deep accepts the IOU."
+    }
+   ]
+  },
+  {
+   "answer": "Gilt",
+   "tier": 3,
+   "aliases": [
+    "Gilts"
+   ],
+   "lenient": [
+    {
+     "line": "A loan to a government or company. The deep accepts the IOU."
+    }
+   ]
+  },
+  {
+   "answer": "Junk bond",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A loan to a government or company. The deep accepts the IOU."
+    }
+   ]
+  },
+  {
+   "answer": "Syndicated loan",
+   "tier": 3
+  },
+  {
+   "answer": "Leveraged loan",
+   "tier": 3
+  },
+  {
+   "answer": "Term loan",
+   "tier": 3
+  },
+  {
+   "answer": "Bullet loan",
+   "tier": 3
+  },
+  {
+   "answer": "Balloon loan",
+   "tier": 3,
+   "aliases": [
+    "Balloon payment"
+   ]
+  },
+  {
+   "answer": "Mezzanine",
+   "tier": 3,
+   "aliases": [
+    "Mezzanine finance",
+    "Mezzanine debt"
+   ]
+  },
+  {
+   "answer": "Bridge financing",
+   "tier": 3
+  },
+  {
+   "answer": "Venture debt",
+   "tier": 3
+  },
+  {
+   "answer": "Revenue-based financing",
+   "tier": 3
+  },
+  {
+   "answer": "Invoice finance",
+   "tier": 3,
+   "aliases": [
+    "Invoice factoring",
+    "Factoring",
+    "Debt factoring",
+    "Invoice discounting"
+   ]
+  },
+  {
+   "answer": "Trade finance",
+   "tier": 3
+  },
+  {
+   "answer": "Letter of credit",
+   "tier": 3
+  },
+  {
+   "answer": "Supply chain finance",
+   "tier": 3
+  },
+  {
+   "answer": "Asset finance",
+   "tier": 3
+  },
+  {
+   "answer": "Equipment finance",
+   "tier": 3,
+   "aliases": [
+    "Equipment loan"
+   ]
+  },
+  {
+   "answer": "Chattel mortgage",
+   "tier": 3
+  },
+  {
+   "answer": "Lease",
+   "tier": 3,
+   "aliases": [
+    "Finance lease",
+    "Novated lease",
+    "Operating lease",
+    "Leasing"
+   ]
+  },
+  {
+   "answer": "Peer-to-peer lending",
+   "aliases": [
+    "Peer to peer",
+    "P2P lending",
+    "P2P",
+    "Crowdlending",
+    "Crowdfunding loan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bank loan",
+   "aliases": [
+    "Loan",
+    "IOU",
+    "Promissory note",
+    "Credit"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "The deep would like the type, but a loan is a loan."
+    }
+   ]
+  },
+  {
+   "answer": "Green loan",
+   "aliases": [
+    "Green mortgage",
+    "Solar loan",
+    "Sustainability-linked loan",
+    "Social loan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Islamic finance",
+   "tier": 3
+  },
+  {
+   "answer": "Murabaha",
+   "tier": 3
+  },
+  {
+   "answer": "Ijara",
+   "tier": 3
+  },
+  {
+   "answer": "Musharakah",
+   "tier": 3,
+   "aliases": [
+    "Musharaka"
+   ]
+  },
+  {
+   "answer": "Mudarabah",
+   "tier": 3
+  },
+  {
+   "answer": "Sukuk",
+   "tier": 3
+  },
+  {
+   "answer": "Islamic mortgage",
+   "tier": 3
+  },
+  {
+   "answer": "Halal mortgage",
+   "tier": 3
+  },
+  {
+   "answer": "Government loan",
+   "tier": 3
+  },
+  {
+   "answer": "Sovereign debt",
+   "tier": 3,
+   "aliases": [
+    "Sovereign loan"
+   ]
+  },
+  {
+   "answer": "IMF loan",
+   "tier": 3,
+   "aliases": [
+    "IMF bailout"
+   ]
+  },
+  {
+   "answer": "Bailout",
+   "tier": 3,
+   "aliases": [
+    "Bailout loan"
+   ]
+  },
+  {
+   "answer": "World Bank loan",
+   "tier": 3
+  },
+  {
+   "answer": "Concessional loan",
+   "tier": 3
+  },
+  {
+   "answer": "Soft loan",
+   "tier": 3
+  },
+  {
+   "answer": "Development loan",
+   "tier": 3
+  },
+  {
+   "answer": "Interbank loan",
+   "tier": 3
+  },
+  {
+   "answer": "Overnight loan",
+   "tier": 3,
+   "aliases": [
+    "Interbank lending"
+   ]
+  },
+  {
+   "answer": "Repo",
+   "tier": 3
+  },
+  {
+   "answer": "Repurchase agreement",
+   "tier": 3
+  },
+  {
+   "answer": "Reverse repo",
+   "tier": 3
+  },
+  {
+   "answer": "Discount window",
+   "tier": 3
+  },
+  {
+   "answer": "Call money",
+   "tier": 3
+  },
+  {
+   "answer": "Medical loan",
+   "tier": 3
+  },
+  {
+   "answer": "Dental loan",
+   "tier": 3
+  },
+  {
+   "answer": "Wedding loan",
+   "tier": 3
+  },
+  {
+   "answer": "Holiday loan",
+   "tier": 3
+  },
+  {
+   "answer": "Travel loan",
+   "tier": 3
+  },
+  {
+   "answer": "Boat loan",
+   "tier": 3
+  },
+  {
+   "answer": "Caravan loan",
+   "tier": 3
+  },
+  {
+   "answer": "Green car loan",
+   "tier": 3
+  },
+  {
+   "answer": "Renovation loan",
+   "tier": 3
+  },
+  {
+   "answer": "Personal line of credit",
+   "tier": 3
+  },
+  {
+   "answer": "Tax refund loan",
+   "tier": 3,
+   "aliases": [
+    "Refund anticipation loan"
+   ]
+  },
+  {
+   "answer": "Salary advance",
+   "tier": 3,
+   "aliases": [
+    "Wage advance",
+    "Earned wage access"
+   ]
+  },
+  {
+   "answer": "Beforepay",
+   "tier": 3
+  },
+  {
+   "answer": "MyPayNow",
+   "tier": 3
+  },
+  {
+   "answer": "Store credit",
+   "tier": 3
+  },
+  {
+   "answer": "In-store credit",
+   "tier": 3
+  },
+  {
+   "answer": "Interest free",
+   "tier": 3,
+   "aliases": [
+    "Interest free finance"
+   ]
+  },
+  {
+   "answer": "Gem Visa",
+   "tier": 3
+  },
+  {
+   "answer": "Harvey Norman interest free",
+   "tier": 3
+  },
+  {
+   "answer": "Family loan",
+   "aliases": [
+    "Bank of Mum and Dad",
+    "Loan from a friend",
+    "Intra-family loan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shared equity",
+   "tier": 3,
+   "aliases": [
+    "Shared equity loan"
+   ]
+  },
+  {
+   "answer": "Help to Buy",
+   "tier": 3
+  },
+  {
+   "answer": "Home Guarantee Scheme",
+   "tier": 3
+  },
+  {
+   "answer": "First home loan",
+   "tier": 3,
+   "aliases": [
+    "First Home Guarantee"
+   ]
+  },
+  {
+   "answer": "Rent to buy",
+   "tier": 3
+  },
+  {
+   "answer": "Tick",
+   "tier": 3,
+   "aliases": [
+    "On tick"
+   ]
+  },
+  {
+   "answer": "On the slate",
+   "tier": 3
+  },
+  {
+   "answer": "On tab",
+   "tier": 3,
+   "aliases": [
+    "Running a tab",
+    "Tab"
+   ]
+  },
+  {
+   "answer": "Chalk it up",
+   "tier": 3
+  },
+  {
+   "answer": "On account",
+   "tier": 3
+  },
+  {
+   "answer": "Book debt",
+   "tier": 3
+  },
+  {
+   "answer": "On the never-never",
+   "tier": 3,
+   "aliases": [
+    "Never-never"
+   ]
+  },
+  {
+   "answer": "Option ARM",
+   "tier": 3,
+   "aliases": [
+    "ARM"
+   ]
+  },
+  {
+   "answer": "Adjustable rate mortgage",
+   "tier": 3
+  },
+  {
+   "answer": "Teaser loan",
+   "tier": 3
+  },
+  {
+   "answer": "Negative amortisation",
+   "tier": 3,
+   "aliases": [
+    "Negative amortization"
+   ]
+  },
+  {
+   "answer": "Pick-a-pay",
+   "tier": 3
+  },
+  {
+   "answer": "Lombard loan",
+   "aliases": [
+    "Lombard credit",
+    "Lombard",
+    "Securities-based loan",
+    "Pledged asset line"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Collateralised debt obligation",
+   "tier": 3
+  },
+  {
+   "answer": "CDO",
+   "tier": 3
+  },
+  {
+   "answer": "Mortgage-backed security",
+   "tier": 3
+  },
+  {
+   "answer": "MBS",
+   "tier": 3
+  },
+  {
+   "answer": "Securitisation",
+   "tier": 3,
+   "aliases": [
+    "Securitization"
+   ]
+  },
+  {
+   "answer": "CLO",
+   "tier": 3
+  },
+  {
+   "answer": "Collateralised loan obligation",
+   "tier": 3
+  },
+  {
+   "answer": "Rotating savings and credit association",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A circle of neighbours who each pay in and take the pot in turn, from Ghana's susu to Korea's kye."
+    }
+   ]
+  },
+  {
+   "answer": "ROSCA",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A circle of neighbours who each pay in and take the pot in turn, from Ghana's susu to Korea's kye."
+    }
+   ]
+  },
+  {
+   "answer": "Susu",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A circle of neighbours who each pay in and take the pot in turn, from Ghana's susu to Korea's kye."
+    }
+   ]
+  },
+  {
+   "answer": "Tanda",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A circle of neighbours who each pay in and take the pot in turn, from Ghana's susu to Korea's kye."
+    }
+   ]
+  },
+  {
+   "answer": "Hui",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A circle of neighbours who each pay in and take the pot in turn, from Ghana's susu to Korea's kye."
+    }
+   ]
+  },
+  {
+   "answer": "Chit fund",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A circle of neighbours who each pay in and take the pot in turn, from Ghana's susu to Korea's kye."
+    }
+   ]
+  },
+  {
+   "answer": "Kye",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A circle of neighbours who each pay in and take the pot in turn, from Ghana's susu to Korea's kye."
+    }
+   ]
+  },
+  {
+   "answer": "Stokvel",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A circle of neighbours who each pay in and take the pot in turn, from Ghana's susu to Korea's kye."
+    }
+   ]
+  },
+  {
+   "answer": "Arisan",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A circle of neighbours who each pay in and take the pot in turn, from Ghana's susu to Korea's kye."
+    }
+   ]
+  },
+  {
+   "answer": "Paluwagan",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A circle of neighbours who each pay in and take the pot in turn, from Ghana's susu to Korea's kye."
+    }
+   ]
+  },
+  {
+   "answer": "Hagbad",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A circle of neighbours who each pay in and take the pot in turn, from Ghana's susu to Korea's kye."
+    }
+   ]
+  },
+  {
+   "answer": "Pardner",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A circle of neighbours who each pay in and take the pot in turn, from Ghana's susu to Korea's kye."
+    }
+   ]
+  },
+  {
+   "answer": "Partner hand",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A circle of neighbours who each pay in and take the pot in turn, from Ghana's susu to Korea's kye."
+    }
+   ]
+  },
+  {
+   "answer": "Sou-sou",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A circle of neighbours who each pay in and take the pot in turn, from Ghana's susu to Korea's kye."
+    }
+   ]
+  },
+  {
+   "answer": "Respondentia",
+   "aliases": [
+    "Respondentia loan"
+   ],
+   "tier": 6,
+   "lore": "A loan on a ship's cargo, not the ship, repaid only if the goods arrived safely. Merchants of the old trade routes swore by it."
+  },
+  {
+   "answer": "Vivum vadium",
+   "aliases": [
+    "Live pledge",
+    "Vif gage"
+   ],
+   "tier": 6,
+   "lore": "The old \"live pledge\": the lender worked the land until its yield paid the debt. A mortgage, French for \"dead pledge\", earned the lender nothing."
+  },
+  {
+   "answer": "Leveraged buyout loan",
+   "tier": 4,
+   "aliases": [
+    "LBO"
+   ]
+  },
+  {
+   "answer": "Debtor finance",
+   "tier": 4
+  },
+  {
+   "answer": "Amortising loan",
+   "tier": 4,
+   "aliases": [
+    "Amortizing loan"
+   ]
+  },
+  {
+   "answer": "Low-deposit loan",
+   "tier": 4,
+   "aliases": [
+    "Low deposit home loan"
+   ]
+  },
+  {
+   "answer": "100% mortgage",
+   "tier": 4
+  },
+  {
+   "answer": "Jumbo loan",
+   "tier": 4
+  },
+  {
+   "answer": "FHA loan",
+   "tier": 4
+  },
+  {
+   "answer": "VA loan",
+   "tier": 4
+  },
+  {
+   "answer": "USDA loan",
+   "tier": 4
+  },
+  {
+   "answer": "Alt-A",
+   "tier": 4
+  },
+  {
+   "answer": "Shared appreciation mortgage",
+   "tier": 4
+  },
+  {
+   "answer": "Vacant land loan",
+   "tier": 4
+  },
+  {
+   "answer": "No interest loan",
+   "tier": 4,
+   "aliases": [
+    "NILS",
+    "No Interest Loan Scheme"
+   ]
+  },
+  {
+   "answer": "Centrelink advance",
+   "tier": 4,
+   "aliases": [
+    "Advance payment"
+   ]
+  },
+  {
+   "answer": "Life insurance loan",
+   "tier": 4,
+   "aliases": [
+    "Policy loan"
+   ]
+  },
+  {
+   "answer": "401(k) loan",
+   "tier": 4
+  },
+  {
+   "answer": "SMSF loan",
+   "tier": 4,
+   "aliases": [
+    "Limited recourse borrowing"
+   ]
+  },
+  {
+   "answer": "Hard money loan",
+   "tier": 4
+  },
+  {
+   "answer": "Private money loan",
+   "tier": 4
+  },
+  {
+   "answer": "Qard hasan",
+   "tier": 4
+  },
+  {
+   "answer": "Call loan",
+   "tier": 4
+  },
+  {
+   "answer": "Demand loan",
+   "tier": 4
+  },
+  {
+   "answer": "Stock loan",
+   "tier": 4,
+   "aliases": [
+    "Securities lending"
+   ]
+  },
+  {
+   "answer": "Vendor finance",
+   "tier": 4
+  },
+  {
+   "answer": "Seller financing",
+   "tier": 4
+  },
+  {
+   "answer": "Owner finance",
+   "tier": 4
+  },
+  {
+   "answer": "Credit union loan",
+   "tier": 4
+  },
+  {
+   "answer": "Building society mortgage",
+   "tier": 4
+  },
+  {
+   "answer": "Secured credit card",
+   "tier": 4
+  },
+  {
+   "answer": "On the cuff",
+   "tier": 4
+  },
+  {
+   "answer": "Put it on the slate",
+   "tier": 4,
+   "aliases": [
+    "Slate"
+   ]
+  },
+  {
+   "answer": "Layaway",
+   "tier": 4
+  },
+  {
+   "answer": "Parent PLUS loan",
+   "tier": 4
+  },
+  {
+   "answer": "Perkins loan",
+   "tier": 4
+  },
+  {
+   "answer": "Stafford loan",
+   "tier": 4
+  },
+  {
+   "answer": "Income-contingent loan",
+   "tier": 4
+  },
+  {
+   "answer": "Gold loan",
+   "tier": 4
+  },
+  {
+   "answer": "Zero-interest loan",
+   "tier": 4
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Interest",
+   "aliases": [
+    "Debt",
+    "Repayment",
+    "Deposit",
+    "Bank",
+    "Lender",
+    "Borrower",
+    "Interest rate",
+    "Credit score",
+    "Collateral",
+    "Default"
+   ],
+   "reason": "Part of borrowing, but which kind of loan?"
+  }
+ ],
+ "section": "Banking"
+}

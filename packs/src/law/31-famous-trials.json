@@ -1,0 +1,2686 @@
+{
+ "id": "law-famous-trials",
+ "text": "Name a famous trial.",
+ "category": "history",
+ "flavor": "The gavel falls like a wave on stone. Some verdicts the deep still argues about at night.",
+ "rules": "Any famous real trial or court case, by its usual name or the name of the accused.",
+ "answers": [
+  {
+   "answer": "Nuremberg Trials",
+   "aliases": [
+    "Nuremberg",
+    "Nuremberg trial",
+    "Nuremburg",
+    "Nuremberg Trials 1945",
+    "Nurnberg trials",
+    "Nuremberg tribunal",
+    "International Military Tribunal",
+    "Nazi war crimes trials",
+    "Nazi trials"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Salem Witch Trials",
+   "aliases": [
+    "Salem",
+    "Salem witch trial",
+    "Witch trials",
+    "Salem trials",
+    "Salem witch-hunt",
+    "The Crucible trials",
+    "Witch trials of Salem"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "O J Simpson",
+   "tier": 1,
+   "aliases": [
+    "The People v. O.J. Simpson",
+    "People v Simpson",
+    "Juice"
+   ]
+  },
+  {
+   "answer": "OJ",
+   "tier": 1
+  },
+  {
+   "answer": "Simpson",
+   "tier": 1
+  },
+  {
+   "answer": "Trial of the Century",
+   "tier": 1,
+   "aliases": [
+    "OJ trial"
+   ]
+  },
+  {
+   "answer": "Socrates",
+   "aliases": [
+    "Trial of Socrates",
+    "Death of Socrates"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Jesus",
+   "tier": 1,
+   "aliases": [
+    "Trial of Jesus",
+    "Jesus Christ"
+   ]
+  },
+  {
+   "answer": "Pontius Pilate",
+   "tier": 1,
+   "aliases": [
+    "Pilate"
+   ]
+  },
+  {
+   "answer": "Christ",
+   "tier": 1
+  },
+  {
+   "answer": "Lindy Chamberlain",
+   "aliases": [
+    "Chamberlain",
+    "Dingo trial",
+    "Azaria Chamberlain",
+    "A dingo took my baby",
+    "Dingo's got my baby",
+    "Michael Chamberlain",
+    "Azaria",
+    "Dingo baby"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ned Kelly",
+   "aliases": [
+    "Kelly",
+    "Ned Kelly trial",
+    "Edward Kelly"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Galileo",
+   "aliases": [
+    "Trial of Galileo",
+    "Galileo Galilei",
+    "Galileo affair"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scopes Trial",
+   "aliases": [
+    "Scopes",
+    "Monkey Trial",
+    "Scopes Monkey Trial",
+    "John Scopes",
+    "Tennessee v Scopes",
+    "State v Scopes",
+    "Inherit the Wind"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Joan of Arc",
+   "aliases": [
+    "Trial of Joan of Arc",
+    "Jeanne d'Arc",
+    "Saint Joan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oscar Wilde",
+   "aliases": [
+    "Wilde",
+    "Trial of Oscar Wilde",
+    "Queensberry trial",
+    "Gross indecency"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dreyfus",
+   "aliases": [
+    "Dreyfus affair",
+    "Alfred Dreyfus",
+    "J'accuse",
+    "Captain Dreyfus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brown v Board of Education",
+   "aliases": [
+    "Brown v. Board",
+    "Brown versus Board of Education",
+    "Brown v Board of Ed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Roe v Wade",
+   "aliases": [
+    "Roe versus Wade",
+    "Roe",
+    "Roe vs Wade",
+    "Roe v. Wade case"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mabo",
+   "aliases": [
+    "Mabo v Queensland",
+    "Mabo case",
+    "Mabo decision",
+    "Eddie Mabo",
+    "Mabo v Queensland No 2",
+    "Mabo No. 2"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eichmann",
+   "aliases": [
+    "Adolf Eichmann",
+    "Eichmann trial",
+    "Eichmann in Jerusalem"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rivonia Trial",
+   "aliases": [
+    "Rivonia",
+    "Nelson Mandela trial",
+    "Mandela",
+    "Treason Trial"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Charles I",
+   "aliases": [
+    "Trial of Charles I",
+    "King Charles I",
+    "Trial of King Charles I",
+    "Regicide"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Louis XVI",
+   "aliases": [
+    "Trial of Louis XVI",
+    "Marie Antoinette",
+    "Trial of Marie Antoinette",
+    "Trial of Louis Capet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sacco and Vanzetti",
+   "aliases": [
+    "Sacco",
+    "Vanzetti"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rosenbergs",
+   "aliases": [
+    "Rosenberg trial",
+    "Julius and Ethel Rosenberg",
+    "Ethel Rosenberg",
+    "Julius Rosenberg",
+    "Rosenberg case",
+    "Atom spies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chicago Seven",
+   "aliases": [
+    "Chicago Eight",
+    "Trial of the Chicago 7",
+    "Trial of the Chicago Seven"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lady Chatterley",
+   "aliases": [
+    "Lady Chatterley trial",
+    "Lady Chatterley's Lover",
+    "R v Penguin Books",
+    "Penguin Books trial"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Michael Jackson",
+   "aliases": [
+    "Michael Jackson trial",
+    "Conrad Murray",
+    "People v Jackson"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Johnny Depp",
+   "aliases": [
+    "Depp v Heard",
+    "Amber Heard",
+    "Depp Heard trial",
+    "Depp vs Heard",
+    "Heard trial"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ted Bundy",
+   "aliases": [
+    "Bundy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Charles Manson",
+   "aliases": [
+    "Manson",
+    "Manson Family",
+    "Tate murders",
+    "Tate–LaBianca"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saddam Hussein",
+   "aliases": [
+    "Saddam",
+    "Trial of Saddam Hussein",
+    "Iraqi Special Tribunal",
+    "Al-Dujail trial"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Slobodan Milošević",
+   "tier": 3
+  },
+  {
+   "answer": "Milosevic",
+   "tier": 3
+  },
+  {
+   "answer": "Ratko Mladić",
+   "tier": 3
+  },
+  {
+   "answer": "Mladic",
+   "tier": 3
+  },
+  {
+   "answer": "Radovan Karadžić",
+   "tier": 3
+  },
+  {
+   "answer": "Karadzic",
+   "tier": 3
+  },
+  {
+   "answer": "Hague tribunal",
+   "tier": 3
+  },
+  {
+   "answer": "ICTY",
+   "tier": 3
+  },
+  {
+   "answer": "Tokyo Trials",
+   "aliases": [
+    "Tokyo Trial",
+    "International Military Tribunal for the Far East",
+    "Tojo",
+    "Tokyo war crimes trials",
+    "Tokyo tribunal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Harvey Weinstein",
+   "aliases": [
+    "Weinstein"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bill Cosby",
+   "aliases": [
+    "Cosby"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Derek Chauvin",
+   "aliases": [
+    "Chauvin",
+    "George Floyd trial"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Elizabeth Holmes",
+   "aliases": [
+    "Holmes",
+    "Theranos trial"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sam Bankman-Fried",
+   "aliases": [
+    "SBF",
+    "Bankman-Fried",
+    "FTX trial"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bernie Madoff",
+   "aliases": [
+    "Madoff",
+    "Madoff scandal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Enron",
+   "aliases": [
+    "Enron trial",
+    "Ken Lay",
+    "Jeffrey Skilling",
+    "Skilling",
+    "Enron scandal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Martha Stewart",
+   "aliases": [
+    "Stewart",
+    "ImClone"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Al Capone",
+   "aliases": [
+    "Capone",
+    "Capone tax trial",
+    "Scarface"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Donald Trump",
+   "aliases": [
+    "Trump",
+    "Trump trial",
+    "Hush money trial",
+    "Trump impeachment",
+    "Impeachment",
+    "Trump hush money",
+    "Stormy Daniels",
+    "People v Trump"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bill Clinton",
+   "aliases": [
+    "Clinton impeachment",
+    "Monica Lewinsky",
+    "Lewinsky",
+    "Lewinsky scandal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nixon",
+   "aliases": [
+    "Watergate",
+    "Watergate trials",
+    "United States v Nixon",
+    "Nixon impeachment",
+    "Watergate scandal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "George Pell",
+   "aliases": [
+    "Pell",
+    "Cardinal Pell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ben Roberts-Smith",
+   "aliases": [
+    "Roberts-Smith",
+    "BRS",
+    "Roberts-Smith defamation"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bruce Lehrmann",
+   "aliases": [
+    "Lehrmann",
+    "Brittany Higgins",
+    "Lehrmann defamation",
+    "Lehrmann v Network Ten",
+    "Higgins trial"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ivan Milat",
+   "aliases": [
+    "Milat",
+    "Backpacker murders",
+    "Belanglo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snowtown",
+   "aliases": [
+    "Snowtown murders",
+    "John Bunting",
+    "Bodies in barrels",
+    "Bodies in the barrels"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Martin Bryant",
+   "aliases": [
+    "Port Arthur",
+    "Port Arthur massacre"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kathleen Folbigg",
+   "aliases": [
+    "Folbigg",
+    "Folbigg inquiry",
+    "Folbigg pardon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Schapelle Corby",
+   "aliases": [
+    "Corby",
+    "Bali Nine",
+    "Andrew Chan",
+    "Myuran Sukumaran"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Joe Cinque",
+   "tier": 3
+  },
+  {
+   "answer": "Anu Singh",
+   "tier": 3
+  },
+  {
+   "answer": "Erin Patterson",
+   "tier": 3,
+   "aliases": [
+    "Patterson",
+    "Mushroom cook",
+    "Death cap mushroom trial",
+    "Beef Wellington trial"
+   ]
+  },
+  {
+   "answer": "Mushroom trial",
+   "tier": 3,
+   "aliases": [
+    "Mushroom murders",
+    "Leongatha mushroom"
+   ]
+  },
+  {
+   "answer": "Chris Dawson",
+   "aliases": [
+    "Dawson",
+    "Teacher's Pet",
+    "Lynette Dawson"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Carl Williams",
+   "tier": 3,
+   "aliases": [
+    "Williams"
+   ]
+  },
+  {
+   "answer": "Underbelly",
+   "tier": 3
+  },
+  {
+   "answer": "Tony Mokbel",
+   "tier": 3,
+   "aliases": [
+    "Mokbel"
+   ]
+  },
+  {
+   "answer": "Lawyer X",
+   "tier": 3
+  },
+  {
+   "answer": "Nicola Gobbo",
+   "tier": 3,
+   "aliases": [
+    "Gobbo"
+   ]
+  },
+  {
+   "answer": "Alan Bond",
+   "tier": 3,
+   "aliases": [
+    "Bond"
+   ]
+  },
+  {
+   "answer": "Christopher Skase",
+   "tier": 3,
+   "aliases": [
+    "Skase"
+   ]
+  },
+  {
+   "answer": "Rodney Adler",
+   "tier": 3,
+   "aliases": [
+    "Adler"
+   ]
+  },
+  {
+   "answer": "HIH",
+   "tier": 3
+  },
+  {
+   "answer": "Breaker Morant",
+   "aliases": [
+    "Morant",
+    "Harry Morant",
+    "Breaker Morant court martial"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Amanda Knox",
+   "aliases": [
+    "Knox",
+    "Meredith Kercher"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oscar Pistorius",
+   "aliases": [
+    "Pistorius",
+    "Blade Runner trial",
+    "Reeva Steenkamp"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ghislaine Maxwell",
+   "aliases": [
+    "Maxwell",
+    "Jeffrey Epstein",
+    "Epstein",
+    "Epstein case"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Julian Assange",
+   "aliases": [
+    "Assange",
+    "Assange extradition",
+    "WikiLeaks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chelsea Manning",
+   "aliases": [
+    "Manning",
+    "Bradley Manning",
+    "Manning court martial"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lizzie Borden",
+   "aliases": [
+    "Borden",
+    "Borden murders",
+    "Lizzie Borden took an axe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dr Crippen",
+   "aliases": [
+    "Crippen",
+    "Hawley Crippen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jack the Ripper",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Never caught, so never tried. The deep lets it through on reputation."
+    }
+   ]
+  },
+  {
+   "answer": "Guy Fawkes",
+   "aliases": [
+    "Fawkes",
+    "Gunpowder Plot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thomas More",
+   "aliases": [
+    "Sir Thomas More",
+    "Anne Boleyn",
+    "Boleyn"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mary Queen of Scots",
+   "aliases": [
+    "Mary Stuart"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "William Wallace",
+   "aliases": [
+    "Wallace"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Captain Kidd",
+   "aliases": [
+    "William Kidd",
+    "Kidd"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bounty mutineers",
+   "aliases": [
+    "Bounty court martial",
+    "Mutiny on the Bounty"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lord Haw-Haw",
+   "aliases": [
+    "William Joyce",
+    "Joyce",
+    "Haw Haw"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ruth Ellis",
+   "aliases": [
+    "Ellis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Derek Bentley",
+   "aliases": [
+    "Bentley",
+    "Let him have it"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Profumo",
+   "aliases": [
+    "Profumo affair",
+    "Stephen Ward",
+    "Christine Keeler",
+    "Keeler"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jeremy Thorpe",
+   "aliases": [
+    "Thorpe",
+    "Thorpe affair"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Birmingham Six",
+   "aliases": [
+    "Guildford Four",
+    "Maguire Seven",
+    "Bloody Sunday inquiry"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lockerbie",
+   "aliases": [
+    "Lockerbie trial",
+    "Megrahi",
+    "Abdelbaset al-Megrahi",
+    "Lockerbie bombing trial"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rubin Carter",
+   "aliases": [
+    "Hurricane",
+    "Rubin Hurricane Carter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scottsboro Boys",
+   "aliases": [
+    "Scottsboro"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Leopold and Loeb",
+   "aliases": [
+    "Leopold",
+    "Loeb"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lindbergh kidnapping",
+   "aliases": [
+    "Bruno Hauptmann",
+    "Hauptmann",
+    "Lindbergh",
+    "Lindbergh baby"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gideon v Wainwright",
+   "tier": 3
+  },
+  {
+   "answer": "Miranda v Arizona",
+   "tier": 3,
+   "aliases": [
+    "Miranda"
+   ]
+  },
+  {
+   "answer": "Marbury v Madison",
+   "tier": 3
+  },
+  {
+   "answer": "Dred Scott",
+   "tier": 3,
+   "aliases": [
+    "Dred Scott v Sandford"
+   ]
+  },
+  {
+   "answer": "Plessy v Ferguson",
+   "tier": 3
+  },
+  {
+   "answer": "Loving v Virginia",
+   "tier": 3
+  },
+  {
+   "answer": "Obergefell v Hodges",
+   "tier": 3,
+   "aliases": [
+    "Obergefell"
+   ]
+  },
+  {
+   "answer": "Citizens United",
+   "tier": 3
+  },
+  {
+   "answer": "Bush v Gore",
+   "tier": 3
+  },
+  {
+   "answer": "Dobbs",
+   "tier": 3,
+   "aliases": [
+    "Dobbs v Jackson"
+   ]
+  },
+  {
+   "answer": "Donoghue v Stevenson",
+   "tier": 3
+  },
+  {
+   "answer": "Snail in the bottle",
+   "tier": 3,
+   "aliases": [
+    "Paisley snail"
+   ]
+  },
+  {
+   "answer": "Carlill v Carbolic Smoke Ball",
+   "tier": 3,
+   "aliases": [
+    "Carbolic Smoke Ball"
+   ]
+  },
+  {
+   "answer": "R v Dudley and Stephens",
+   "tier": 3,
+   "aliases": [
+    "Dudley and Stephens"
+   ]
+  },
+  {
+   "answer": "Mignonette",
+   "tier": 3
+  },
+  {
+   "answer": "Somerset v Stewart",
+   "tier": 3,
+   "aliases": [
+    "Somerset case"
+   ]
+  },
+  {
+   "answer": "Wik",
+   "tier": 3,
+   "aliases": [
+    "Wik decision",
+    "Wik Peoples v Queensland"
+   ]
+  },
+  {
+   "answer": "Tasmanian Dam Case",
+   "tier": 3,
+   "aliases": [
+    "Engineers Case",
+    "Communist Party case"
+   ]
+  },
+  {
+   "answer": "Lange v ABC",
+   "tier": 3
+  },
+  {
+   "answer": "Cole v Whitfield",
+   "tier": 3
+  },
+  {
+   "answer": "Cubillo",
+   "tier": 3
+  },
+  {
+   "answer": "Bropho",
+   "tier": 3
+  },
+  {
+   "answer": "Trial of the Templars",
+   "tier": 3,
+   "aliases": [
+    "Knights Templar",
+    "Templar trials",
+    "Jacques de Molay"
+   ]
+  },
+  {
+   "answer": "Jan Hus",
+   "tier": 3,
+   "aliases": [
+    "Hus"
+   ]
+  },
+  {
+   "answer": "Giordano Bruno",
+   "tier": 3,
+   "aliases": [
+    "Bruno"
+   ]
+  },
+  {
+   "answer": "Thomas Cranmer",
+   "tier": 3,
+   "aliases": [
+    "Cranmer"
+   ]
+  },
+  {
+   "answer": "Walter Raleigh",
+   "tier": 3,
+   "aliases": [
+    "Sir Walter Raleigh"
+   ]
+  },
+  {
+   "answer": "Earl of Essex",
+   "tier": 3
+  },
+  {
+   "answer": "Earl of Strafford",
+   "tier": 3,
+   "aliases": [
+    "Strafford"
+   ]
+  },
+  {
+   "answer": "Warren Hastings",
+   "tier": 3,
+   "aliases": [
+    "Hastings",
+    "Hastings impeachment"
+   ]
+  },
+  {
+   "answer": "Queen Caroline",
+   "tier": 3,
+   "aliases": [
+    "Caroline of Brunswick"
+   ]
+  },
+  {
+   "answer": "Titus Oates",
+   "tier": 3
+  },
+  {
+   "answer": "Seven Bishops",
+   "tier": 3
+  },
+  {
+   "answer": "John Peter Zenger",
+   "tier": 3,
+   "aliases": [
+    "Zenger"
+   ]
+  },
+  {
+   "answer": "Aaron Burr",
+   "tier": 3,
+   "aliases": [
+    "Burr"
+   ]
+  },
+  {
+   "answer": "Lincoln conspirators",
+   "tier": 3,
+   "aliases": [
+    "Mary Surratt",
+    "Booth conspirators"
+   ]
+  },
+  {
+   "answer": "Andrew Johnson impeachment",
+   "tier": 3
+  },
+  {
+   "answer": "Mata Hari",
+   "tier": 3
+  },
+  {
+   "answer": "Roger Casement",
+   "tier": 3,
+   "aliases": [
+    "Casement"
+   ]
+  },
+  {
+   "answer": "Nikolai Bukharin",
+   "tier": 3,
+   "aliases": [
+    "Bukharin"
+   ]
+  },
+  {
+   "answer": "Moscow Trials",
+   "tier": 3,
+   "aliases": [
+    "Show trials",
+    "Great Purge trials",
+    "Stalin show trials"
+   ]
+  },
+  {
+   "answer": "Slánský trial",
+   "tier": 3
+  },
+  {
+   "answer": "Rajk trial",
+   "tier": 3
+  },
+  {
+   "answer": "Gang of Four",
+   "tier": 3
+  },
+  {
+   "answer": "Jiang Qing",
+   "tier": 3
+  },
+  {
+   "answer": "Gilles de Rais",
+   "tier": 3
+  },
+  {
+   "answer": "Elizabeth Báthory",
+   "tier": 3,
+   "aliases": [
+    "Bathory"
+   ]
+  },
+  {
+   "answer": "Pendle witches",
+   "tier": 3,
+   "aliases": [
+    "Pendle witch trials"
+   ]
+  },
+  {
+   "answer": "North Berwick witch trials",
+   "tier": 3,
+   "aliases": [
+    "Berwick witches"
+   ]
+  },
+  {
+   "answer": "Würzburg witch trials",
+   "tier": 3
+  },
+  {
+   "answer": "Matthew Hopkins",
+   "tier": 3
+  },
+  {
+   "answer": "Cagliostro",
+   "tier": 3
+  },
+  {
+   "answer": "Affair of the Poisons",
+   "tier": 3,
+   "aliases": [
+    "La Voisin"
+   ]
+  },
+  {
+   "answer": "Affair of the Necklace",
+   "tier": 3
+  },
+  {
+   "answer": "Madame Lafarge",
+   "tier": 3
+  },
+  {
+   "answer": "Madeleine Smith",
+   "tier": 3
+  },
+  {
+   "answer": "Florence Maybrick",
+   "tier": 3
+  },
+  {
+   "answer": "Adelaide Bartlett",
+   "tier": 3
+  },
+  {
+   "answer": "Frederick Bailey Deeming",
+   "tier": 3,
+   "aliases": [
+    "Deeming"
+   ]
+  },
+  {
+   "answer": "Squizzy Taylor",
+   "tier": 3
+  },
+  {
+   "answer": "Thorne kidnapping",
+   "tier": 3,
+   "aliases": [
+    "Graeme Thorne"
+   ]
+  },
+  {
+   "answer": "Tamam Shud",
+   "tier": 3,
+   "aliases": [
+    "Somerton Man"
+   ]
+  },
+  {
+   "answer": "Pyjama Girl",
+   "tier": 3
+  },
+  {
+   "answer": "Mr Cruel",
+   "tier": 3
+  },
+  {
+   "answer": "Truro murders",
+   "tier": 3
+  },
+  {
+   "answer": "Beaumont children",
+   "tier": 3
+  },
+  {
+   "answer": "Shark Arm case",
+   "aliases": [
+    "Shark Arm",
+    "Shark Arm murder"
+   ],
+   "tier": 6,
+   "lore": "In 1935 a tiger shark at Coogee Aquarium vomited a man's tattooed arm. The murder trial that followed collapsed: an arm alone, the court held, was not a body."
+  },
+  {
+   "answer": "Rupert Max Stuart",
+   "aliases": [
+    "Max Stuart",
+    "Stuart case"
+   ],
+   "tier": 6,
+   "lore": "An Arrernte man sentenced to hang in 1959 on a disputed confession in English he barely spoke. The outcry saved his life and he later chaired the Central Land Council."
+  },
+  {
+   "answer": "Hurricane Carter",
+   "tier": 3
+  },
+  {
+   "answer": "Kyle Rittenhouse",
+   "tier": 3,
+   "aliases": [
+    "Rittenhouse"
+   ]
+  },
+  {
+   "answer": "Casey Anthony",
+   "tier": 3,
+   "aliases": [
+    "Casey Anthony trial"
+   ]
+  },
+  {
+   "answer": "Scott Peterson",
+   "tier": 3,
+   "aliases": [
+    "Peterson"
+   ]
+  },
+  {
+   "answer": "Jodi Arias",
+   "tier": 3,
+   "aliases": [
+    "Arias"
+   ]
+  },
+  {
+   "answer": "Phil Spector",
+   "tier": 3,
+   "aliases": [
+    "Spector"
+   ]
+  },
+  {
+   "answer": "Robert Blake",
+   "tier": 3
+  },
+  {
+   "answer": "Menendez brothers",
+   "tier": 3,
+   "aliases": [
+    "Menendez",
+    "Lyle and Erik Menendez"
+   ]
+  },
+  {
+   "answer": "Rodney King",
+   "tier": 3,
+   "aliases": [
+    "Rodney King trial",
+    "LAPD officers"
+   ]
+  },
+  {
+   "answer": "Trayvon Martin",
+   "tier": 3,
+   "aliases": [
+    "George Zimmerman",
+    "Zimmerman"
+   ]
+  },
+  {
+   "answer": "Alex Murdaugh",
+   "tier": 3,
+   "aliases": [
+    "Murdaugh"
+   ]
+  },
+  {
+   "answer": "Karen Read",
+   "tier": 3
+  },
+  {
+   "answer": "Diddy",
+   "tier": 3,
+   "aliases": [
+    "Sean Combs",
+    "P Diddy",
+    "Puff Daddy",
+    "Combs trial"
+   ]
+  },
+  {
+   "answer": "R Kelly",
+   "tier": 3
+  },
+  {
+   "answer": "Bryan Kohberger",
+   "tier": 3,
+   "aliases": [
+    "Kohberger",
+    "Idaho murders"
+   ]
+  },
+  {
+   "answer": "Luigi Mangione",
+   "tier": 3,
+   "aliases": [
+    "Mangione"
+   ]
+  },
+  {
+   "answer": "Gypsy Rose",
+   "tier": 3,
+   "aliases": [
+    "Gypsy Rose Blanchard"
+   ]
+  },
+  {
+   "answer": "Steven Avery",
+   "tier": 3,
+   "aliases": [
+    "Avery",
+    "Making a Murderer",
+    "Brendan Dassey"
+   ]
+  },
+  {
+   "answer": "Adnan Syed",
+   "tier": 3,
+   "aliases": [
+    "Serial",
+    "Hae Min Lee"
+   ]
+  },
+  {
+   "answer": "West Memphis Three",
+   "tier": 3,
+   "aliases": [
+    "Paradise Lost"
+   ]
+  },
+  {
+   "answer": "Central Park Five",
+   "tier": 3,
+   "aliases": [
+    "Exonerated Five"
+   ]
+  },
+  {
+   "answer": "Jeffrey Dahmer",
+   "tier": 3,
+   "aliases": [
+    "Dahmer"
+   ]
+  },
+  {
+   "answer": "John Wayne Gacy",
+   "tier": 3,
+   "aliases": [
+    "Gacy"
+   ]
+  },
+  {
+   "answer": "Son of Sam",
+   "tier": 3,
+   "aliases": [
+    "David Berkowitz"
+   ]
+  },
+  {
+   "answer": "Zodiac",
+   "tier": 3
+  },
+  {
+   "answer": "Unabomber",
+   "tier": 3,
+   "aliases": [
+    "Ted Kaczynski",
+    "Kaczynski"
+   ]
+  },
+  {
+   "answer": "Timothy McVeigh",
+   "tier": 3,
+   "aliases": [
+    "McVeigh",
+    "Oklahoma City bombing"
+   ]
+  },
+  {
+   "answer": "Tsarnaev",
+   "tier": 3,
+   "aliases": [
+    "Boston Marathon bombing",
+    "Dzhokhar Tsarnaev"
+   ]
+  },
+  {
+   "answer": "Zacarias Moussaoui",
+   "tier": 3,
+   "aliases": [
+    "Moussaoui"
+   ]
+  },
+  {
+   "answer": "Khalid Sheikh Mohammed",
+   "tier": 3,
+   "aliases": [
+    "KSM",
+    "Guantanamo trials",
+    "9/11 trials"
+   ]
+  },
+  {
+   "answer": "Anders Breivik",
+   "tier": 3,
+   "aliases": [
+    "Breivik"
+   ]
+  },
+  {
+   "answer": "Brenton Tarrant",
+   "tier": 3,
+   "aliases": [
+    "Tarrant",
+    "Christchurch"
+   ]
+  },
+  {
+   "answer": "Dominique Pelicot",
+   "tier": 3,
+   "aliases": [
+    "Pelicot",
+    "Gisèle Pelicot",
+    "Mazan trial"
+   ]
+  },
+  {
+   "answer": "Gerry Adams",
+   "tier": 3
+  },
+  {
+   "answer": "Nelson Mandela Treason Trial",
+   "tier": 3
+  },
+  {
+   "answer": "Steve Biko inquest",
+   "tier": 3
+  },
+  {
+   "answer": "Gandhi trial",
+   "tier": 3,
+   "aliases": [
+    "Great Trial of 1922",
+    "Mahatma Gandhi"
+   ]
+  },
+  {
+   "answer": "Bhagat Singh",
+   "tier": 3,
+   "aliases": [
+    "Lahore Conspiracy Case"
+   ]
+  },
+  {
+   "answer": "Nathuram Godse",
+   "tier": 3,
+   "aliases": [
+    "Godse"
+   ]
+  },
+  {
+   "answer": "Red Fort trials",
+   "tier": 3,
+   "aliases": [
+    "INA trials"
+   ]
+  },
+  {
+   "answer": "Alfred Dreyfus court martial",
+   "tier": 3
+  },
+  {
+   "answer": "Émile Zola trial",
+   "tier": 3,
+   "aliases": [
+    "Zola"
+   ]
+  },
+  {
+   "answer": "Captain Alfred",
+   "tier": 3
+  },
+  {
+   "answer": "Jesus before Pilate",
+   "tier": 3,
+   "aliases": [
+    "Sanhedrin"
+   ]
+  },
+  {
+   "answer": "Paul before Agrippa",
+   "tier": 3
+  },
+  {
+   "answer": "Thomas Becket",
+   "tier": 3
+  },
+  {
+   "answer": "Martin Luther",
+   "tier": 3,
+   "aliases": [
+    "Diet of Worms"
+   ]
+  },
+  {
+   "answer": "William Tyndale",
+   "tier": 3,
+   "aliases": [
+    "Tyndale"
+   ]
+  },
+  {
+   "answer": "Basque witch trials",
+   "tier": 3
+  },
+  {
+   "answer": "Spanish Inquisition",
+   "tier": 3,
+   "aliases": [
+    "Inquisition",
+    "Auto-da-fé"
+   ]
+  },
+  {
+   "answer": "Archbishop Laud",
+   "tier": 3
+  },
+  {
+   "answer": "Captain Bligh",
+   "tier": 3
+  },
+  {
+   "answer": "John Brown",
+   "tier": 3,
+   "aliases": [
+    "Harpers Ferry"
+   ]
+  },
+  {
+   "answer": "Lizzie Borden case",
+   "tier": 3
+  },
+  {
+   "answer": "Ceaușescu",
+   "tier": 3,
+   "aliases": [
+    "Ceaușescu trial",
+    "Nicolae Ceaușescu"
+   ]
+  },
+  {
+   "answer": "Pinochet",
+   "tier": 3,
+   "aliases": [
+    "Pinochet case"
+   ]
+  },
+  {
+   "answer": "Fujimori",
+   "tier": 3,
+   "aliases": [
+    "Alberto Fujimori"
+   ]
+  },
+  {
+   "answer": "Charles Taylor",
+   "tier": 3,
+   "aliases": [
+    "Taylor"
+   ]
+  },
+  {
+   "answer": "Hissène Habré",
+   "tier": 3,
+   "aliases": [
+    "Habre"
+   ]
+  },
+  {
+   "answer": "Khmer Rouge Tribunal",
+   "tier": 3,
+   "aliases": [
+    "Khmer Rouge trials",
+    "Duch",
+    "Kang Kek Iew"
+   ]
+  },
+  {
+   "answer": "Rwanda tribunal",
+   "tier": 3,
+   "aliases": [
+    "ICTR",
+    "Akayesu"
+   ]
+  },
+  {
+   "answer": "Ríos Montt",
+   "tier": 3
+  },
+  {
+   "answer": "Mubarak trial",
+   "tier": 3,
+   "aliases": [
+    "Hosni Mubarak"
+   ]
+  },
+  {
+   "answer": "Gaddafi",
+   "tier": 3,
+   "aliases": [
+    "Saif al-Islam"
+   ]
+  },
+  {
+   "answer": "Yoon Suk Yeol",
+   "tier": 3
+  },
+  {
+   "answer": "Park Geun-hye",
+   "tier": 3
+  },
+  {
+   "answer": "Lula",
+   "tier": 3,
+   "aliases": [
+    "Lula trial",
+    "Lava Jato",
+    "Car Wash",
+    "Operation Car Wash"
+   ]
+  },
+  {
+   "answer": "Bolsonaro",
+   "tier": 3,
+   "aliases": [
+    "Jair Bolsonaro trial"
+   ]
+  },
+  {
+   "answer": "Berlusconi",
+   "tier": 3,
+   "aliases": [
+    "Bunga bunga"
+   ]
+  },
+  {
+   "answer": "Sarkozy",
+   "tier": 3,
+   "aliases": [
+    "Nicolas Sarkozy"
+   ]
+  },
+  {
+   "answer": "Netanyahu",
+   "tier": 3,
+   "aliases": [
+    "Netanyahu trial"
+   ]
+  },
+  {
+   "answer": "Imran Khan",
+   "tier": 3
+  },
+  {
+   "answer": "Alexei Navalny",
+   "tier": 3,
+   "aliases": [
+    "Navalny"
+   ]
+  },
+  {
+   "answer": "Pussy Riot",
+   "tier": 3
+  },
+  {
+   "answer": "Khodorkovsky",
+   "tier": 3,
+   "aliases": [
+    "Mikhail Khodorkovsky"
+   ]
+  },
+  {
+   "answer": "Ai Weiwei",
+   "tier": 3
+  },
+  {
+   "answer": "Jimmy Lai",
+   "tier": 3
+  },
+  {
+   "answer": "Hong Kong 47",
+   "tier": 3
+  },
+  {
+   "answer": "Aung San Suu Kyi",
+   "tier": 3,
+   "aliases": [
+    "Suu Kyi"
+   ]
+  },
+  {
+   "answer": "Anwar Ibrahim",
+   "tier": 3,
+   "aliases": [
+    "Anwar sodomy trial"
+   ]
+  },
+  {
+   "answer": "Ninoy Aquino",
+   "tier": 3
+  },
+  {
+   "answer": "Marcos",
+   "tier": 3
+  },
+  {
+   "answer": "Lee Kuan Yew",
+   "tier": 3
+  },
+  {
+   "answer": "Lindy Chamberlain royal commission",
+   "tier": 3,
+   "aliases": [
+    "Morling inquiry"
+   ]
+  },
+  {
+   "answer": "Bradley Murdoch",
+   "tier": 3,
+   "aliases": [
+    "Peter Falconio",
+    "Falconio"
+   ]
+  },
+  {
+   "answer": "Joanne Lees",
+   "tier": 3
+  },
+  {
+   "answer": "Keli Lane",
+   "tier": 3,
+   "aliases": [
+    "Lane"
+   ]
+  },
+  {
+   "answer": "Rovana Sefton",
+   "tier": 3
+  },
+  {
+   "answer": "Gordon Wood",
+   "tier": 3,
+   "aliases": [
+    "Caroline Byrne"
+   ]
+  },
+  {
+   "answer": "Robert Xie",
+   "tier": 3,
+   "aliases": [
+    "Lin family"
+   ]
+  },
+  {
+   "answer": "Simon Gittany",
+   "tier": 3
+  },
+  {
+   "answer": "Daniel Morcombe",
+   "tier": 3,
+   "aliases": [
+    "Brett Cowan",
+    "Cowan"
+   ]
+  },
+  {
+   "answer": "Jill Meagher",
+   "tier": 3,
+   "aliases": [
+    "Adrian Bayley"
+   ]
+  },
+  {
+   "answer": "Gerard Baden-Clay",
+   "tier": 3,
+   "aliases": [
+    "Baden-Clay",
+    "Allison Baden-Clay"
+   ]
+  },
+  {
+   "answer": "Rolf Harris",
+   "tier": 3
+  },
+  {
+   "answer": "Robert Hughes",
+   "tier": 3
+  },
+  {
+   "answer": "Graham Ashton",
+   "tier": 3
+  },
+  {
+   "answer": "Alan Jones",
+   "tier": 3
+  },
+  {
+   "answer": "Geoffrey Rush",
+   "tier": 3,
+   "aliases": [
+    "Rush v Nationwide"
+   ]
+  },
+  {
+   "answer": "Rebel Wilson",
+   "tier": 3,
+   "aliases": [
+    "Wilson v Bauer"
+   ]
+  },
+  {
+   "answer": "Barnaby Joyce",
+   "tier": 3
+  },
+  {
+   "answer": "Craig Thomson",
+   "tier": 3
+  },
+  {
+   "answer": "Eddie Obeid",
+   "tier": 3,
+   "aliases": [
+    "Obeid"
+   ]
+  },
+  {
+   "answer": "Ian Macdonald",
+   "tier": 3
+  },
+  {
+   "answer": "Gladys Berejiklian",
+   "tier": 3,
+   "aliases": [
+    "ICAC"
+   ]
+  },
+  {
+   "answer": "Christian Porter",
+   "tier": 3
+  },
+  {
+   "answer": "Peter Dutton",
+   "tier": 3
+  },
+  {
+   "answer": "Kerry Packer",
+   "tier": 3
+  },
+  {
+   "answer": "Lionel Murphy",
+   "tier": 3
+  },
+  {
+   "answer": "Juni Morosi",
+   "tier": 3
+  },
+  {
+   "answer": "Dismissal",
+   "tier": 3
+  },
+  {
+   "answer": "Hilton bombing",
+   "tier": 3,
+   "aliases": [
+    "Hilton Hotel bombing"
+   ]
+  },
+  {
+   "answer": "Granny killer",
+   "tier": 3,
+   "aliases": [
+    "John Glover"
+   ]
+  },
+  {
+   "answer": "Moorhouse",
+   "tier": 3
+  },
+  {
+   "answer": "Leigh Leigh",
+   "tier": 3
+  },
+  {
+   "answer": "Anita Cobby",
+   "tier": 3,
+   "aliases": [
+    "Cobby murder"
+   ]
+  },
+  {
+   "answer": "Azaria inquest",
+   "tier": 3
+  },
+  {
+   "answer": "Truscott",
+   "tier": 3,
+   "aliases": [
+    "Steven Truscott"
+   ]
+  },
+  {
+   "answer": "David Milgaard",
+   "tier": 3
+  },
+  {
+   "answer": "Guy Paul Morin",
+   "tier": 3
+  },
+  {
+   "answer": "Donald Marshall",
+   "tier": 3
+  },
+  {
+   "answer": "Robert Pickton",
+   "tier": 3,
+   "aliases": [
+    "Pickton"
+   ]
+  },
+  {
+   "answer": "Paul Bernardo",
+   "tier": 3,
+   "aliases": [
+    "Bernardo",
+    "Karla Homolka",
+    "Homolka"
+   ]
+  },
+  {
+   "answer": "Arthur Allan Thomas",
+   "tier": 3
+  },
+  {
+   "answer": "Teina Pora",
+   "tier": 3
+  },
+  {
+   "answer": "David Bain",
+   "tier": 3,
+   "aliases": [
+    "Bain",
+    "Bain family"
+   ]
+  },
+  {
+   "answer": "Mark Lundy",
+   "tier": 3,
+   "aliases": [
+    "Lundy"
+   ]
+  },
+  {
+   "answer": "Scott Watson",
+   "tier": 3,
+   "aliases": [
+    "Watson"
+   ]
+  },
+  {
+   "answer": "Peter Ellis",
+   "tier": 3,
+   "aliases": [
+    "Christchurch Civic Creche"
+   ]
+  },
+  {
+   "answer": "Rainbow Warrior trial",
+   "tier": 3,
+   "aliases": [
+    "Rainbow Warrior bombing"
+   ]
+  },
+  {
+   "answer": "Parker–Hulme",
+   "tier": 3,
+   "aliases": [
+    "Heavenly Creatures",
+    "Juliet Hulme",
+    "Anne Perry"
+   ]
+  },
+  {
+   "answer": "Minnie Dean",
+   "tier": 3
+  },
+  {
+   "answer": "Ewen Macdonald",
+   "tier": 3
+  },
+  {
+   "answer": "Grace Millane",
+   "tier": 3,
+   "aliases": [
+    "Millane"
+   ]
+  },
+  {
+   "answer": "Mark Lundy retrial",
+   "tier": 3
+  },
+  {
+   "answer": "Shipman",
+   "tier": 3,
+   "aliases": [
+    "Harold Shipman",
+    "Dr Death"
+   ]
+  },
+  {
+   "answer": "Fred West",
+   "tier": 3,
+   "aliases": [
+    "Rose West",
+    "Wests",
+    "Cromwell Street"
+   ]
+  },
+  {
+   "answer": "Moors murders",
+   "tier": 3,
+   "aliases": [
+    "Ian Brady",
+    "Myra Hindley",
+    "Brady and Hindley"
+   ]
+  },
+  {
+   "answer": "Yorkshire Ripper",
+   "tier": 3,
+   "aliases": [
+    "Peter Sutcliffe",
+    "Sutcliffe"
+   ]
+  },
+  {
+   "answer": "Kray twins",
+   "tier": 3,
+   "aliases": [
+    "Krays",
+    "Ronnie Kray",
+    "Reggie Kray"
+   ]
+  },
+  {
+   "answer": "Great Train Robbery",
+   "tier": 3,
+   "aliases": [
+    "Train robbers",
+    "Ronnie Biggs"
+   ]
+  },
+  {
+   "answer": "Lucy Letby",
+   "tier": 3,
+   "aliases": [
+    "Letby"
+   ]
+  },
+  {
+   "answer": "Stephen Lawrence",
+   "tier": 3,
+   "aliases": [
+    "Lawrence trial",
+    "Gary Dobson",
+    "David Norris"
+   ]
+  },
+  {
+   "answer": "Jamie Bulger",
+   "tier": 3,
+   "aliases": [
+    "James Bulger",
+    "Bulger trial",
+    "Venables",
+    "Thompson and Venables"
+   ]
+  },
+  {
+   "answer": "Soham",
+   "tier": 3,
+   "aliases": [
+    "Ian Huntley"
+   ]
+  },
+  {
+   "answer": "Jeremy Bamber",
+   "tier": 3,
+   "aliases": [
+    "White House Farm"
+   ]
+  },
+  {
+   "answer": "Barry George",
+   "tier": 3,
+   "aliases": [
+    "Jill Dando"
+   ]
+  },
+  {
+   "answer": "Sally Clark",
+   "tier": 3
+  },
+  {
+   "answer": "Angela Cannings",
+   "tier": 3
+  },
+  {
+   "answer": "Colin Pitchfork",
+   "tier": 3
+  },
+  {
+   "answer": "Craig and Bentley",
+   "tier": 3
+  },
+  {
+   "answer": "Christie",
+   "tier": 3,
+   "aliases": [
+    "John Christie",
+    "Timothy Evans",
+    "10 Rillington Place"
+   ]
+  },
+  {
+   "answer": "Hanratty",
+   "tier": 3,
+   "aliases": [
+    "James Hanratty",
+    "A6 murder"
+   ]
+  },
+  {
+   "answer": "Oz trial",
+   "tier": 3,
+   "aliases": [
+    "Oz obscenity trial"
+   ]
+  },
+  {
+   "answer": "Spycatcher",
+   "tier": 3,
+   "aliases": [
+    "Peter Wright"
+   ]
+  },
+  {
+   "answer": "McLibel",
+   "tier": 3,
+   "aliases": [
+    "McDonald's v Steel"
+   ]
+  },
+  {
+   "answer": "Jonathan Aitken",
+   "tier": 3,
+   "aliases": [
+    "Aitken"
+   ]
+  },
+  {
+   "answer": "Jeffrey Archer",
+   "tier": 3,
+   "aliases": [
+    "Archer"
+   ]
+  },
+  {
+   "answer": "Rebekah Brooks",
+   "tier": 3,
+   "aliases": [
+    "Andy Coulson",
+    "Phone hacking trial"
+   ]
+  },
+  {
+   "answer": "Max Clifford",
+   "tier": 3
+  },
+  {
+   "answer": "Harry and Meghan",
+   "tier": 3
+  },
+  {
+   "answer": "Prince Harry",
+   "tier": 3,
+   "aliases": [
+    "Prince Harry v Mirror"
+   ]
+  },
+  {
+   "answer": "Vardy",
+   "tier": 3,
+   "aliases": [
+    "Coleen Rooney",
+    "Wagatha Christie",
+    "Rebekah Vardy"
+   ]
+  },
+  {
+   "answer": "Chicago Black Sox",
+   "tier": 3,
+   "aliases": [
+    "Black Sox scandal",
+    "Shoeless Joe Jackson"
+   ]
+  },
+  {
+   "answer": "Mumia Abu-Jamal",
+   "tier": 3,
+   "aliases": [
+    "Mumia"
+   ]
+  },
+  {
+   "answer": "Leonard Peltier",
+   "tier": 3,
+   "aliases": [
+    "Peltier"
+   ]
+  },
+  {
+   "answer": "Angela Davis",
+   "tier": 3
+  },
+  {
+   "answer": "Huey Newton",
+   "tier": 3
+  },
+  {
+   "answer": "Bobby Seale",
+   "tier": 3
+  },
+  {
+   "answer": "Patty Hearst",
+   "tier": 3,
+   "aliases": [
+    "Hearst"
+   ]
+  },
+  {
+   "answer": "Claus von Bülow",
+   "tier": 3,
+   "aliases": [
+    "Von Bulow"
+   ]
+  },
+  {
+   "answer": "Jean Harris",
+   "tier": 3
+  },
+  {
+   "answer": "Lorena Bobbitt",
+   "tier": 3,
+   "aliases": [
+    "Bobbitt"
+   ]
+  },
+  {
+   "answer": "Marv Albert",
+   "tier": 3
+  },
+  {
+   "answer": "Michael Vick",
+   "tier": 3
+  },
+  {
+   "answer": "Mike Tyson",
+   "tier": 3,
+   "aliases": [
+    "Tyson trial"
+   ]
+  },
+  {
+   "answer": "Kobe Bryant case",
+   "tier": 3
+  },
+  {
+   "answer": "Aaron Hernandez",
+   "tier": 3,
+   "aliases": [
+    "Hernandez"
+   ]
+  },
+  {
+   "answer": "Ray Rice",
+   "tier": 3
+  },
+  {
+   "answer": "Pete Rose",
+   "tier": 3
+  },
+  {
+   "answer": "Barry Bonds",
+   "tier": 3
+  },
+  {
+   "answer": "Roger Clemens",
+   "tier": 3
+  },
+  {
+   "answer": "Lance Armstrong",
+   "tier": 3
+  },
+  {
+   "answer": "Tonya Harding",
+   "tier": 3,
+   "aliases": [
+    "Harding"
+   ]
+  },
+  {
+   "answer": "Nancy Kerrigan",
+   "tier": 3
+  },
+  {
+   "answer": "Jussie Smollett",
+   "tier": 3,
+   "aliases": [
+    "Smollett"
+   ]
+  },
+  {
+   "answer": "Winona Ryder",
+   "tier": 3
+  },
+  {
+   "answer": "Paris Hilton",
+   "tier": 3
+  },
+  {
+   "answer": "Lindsay Lohan",
+   "tier": 3
+  },
+  {
+   "answer": "Britney Spears conservatorship",
+   "tier": 3,
+   "aliases": [
+    "Free Britney"
+   ]
+  },
+  {
+   "answer": "Gwyneth Paltrow",
+   "tier": 3,
+   "aliases": [
+    "Paltrow ski trial",
+    "Ski trial"
+   ]
+  },
+  {
+   "answer": "Alec Baldwin",
+   "tier": 3,
+   "aliases": [
+    "Rust trial",
+    "Rust shooting"
+   ]
+  },
+  {
+   "answer": "Johnny Depp v The Sun",
+   "tier": 3,
+   "aliases": [
+    "Depp v News Group"
+   ]
+  },
+  {
+   "answer": "Blake Lively",
+   "tier": 3,
+   "aliases": [
+    "Justin Baldoni"
+   ]
+  },
+  {
+   "answer": "Taylor Swift groping trial",
+   "tier": 3,
+   "aliases": [
+    "Taylor Swift"
+   ]
+  },
+  {
+   "answer": "Ed Sheeran",
+   "tier": 3,
+   "aliases": [
+    "Thinking Out Loud trial"
+   ]
+  },
+  {
+   "answer": "Led Zeppelin",
+   "tier": 3,
+   "aliases": [
+    "Stairway to Heaven trial"
+   ]
+  },
+  {
+   "answer": "Blurred Lines",
+   "tier": 3,
+   "aliases": [
+    "Robin Thicke",
+    "Pharrell"
+   ]
+  },
+  {
+   "answer": "George Harrison",
+   "tier": 3,
+   "aliases": [
+    "My Sweet Lord",
+    "He's So Fine"
+   ]
+  },
+  {
+   "answer": "Men at Work",
+   "tier": 3,
+   "aliases": [
+    "Kookaburra",
+    "Down Under case"
+   ]
+  },
+  {
+   "answer": "Napster",
+   "tier": 3
+  },
+  {
+   "answer": "Sony v Universal",
+   "tier": 3,
+   "aliases": [
+    "Betamax case"
+   ]
+  },
+  {
+   "answer": "Apple v Samsung",
+   "tier": 3
+  },
+  {
+   "answer": "Google antitrust",
+   "tier": 3,
+   "aliases": [
+    "United States v Google"
+   ]
+  },
+  {
+   "answer": "Microsoft antitrust",
+   "tier": 3,
+   "aliases": [
+    "United States v Microsoft"
+   ]
+  },
+  {
+   "answer": "Standard Oil",
+   "tier": 3,
+   "aliases": [
+    "Standard Oil case"
+   ]
+  },
+  {
+   "answer": "AT&T breakup",
+   "tier": 3
+  },
+  {
+   "answer": "Epic v Apple",
+   "tier": 3
+  },
+  {
+   "answer": "Oracle v Google",
+   "tier": 3
+  },
+  {
+   "answer": "Big Tobacco",
+   "tier": 3,
+   "aliases": [
+    "Tobacco trials",
+    "Cipollone"
+   ]
+  },
+  {
+   "answer": "Erin Brockovich",
+   "tier": 3,
+   "aliases": [
+    "Hinkley",
+    "PG&E"
+   ]
+  },
+  {
+   "answer": "McDonald's coffee case",
+   "tier": 3,
+   "aliases": [
+    "Hot coffee",
+    "Liebeck v McDonald's",
+    "Stella Liebeck"
+   ]
+  },
+  {
+   "answer": "Love Canal case",
+   "tier": 3
+  },
+  {
+   "answer": "Exxon Valdez",
+   "tier": 3
+  },
+  {
+   "answer": "Deepwater Horizon",
+   "tier": 3,
+   "aliases": [
+    "BP oil spill trial"
+   ]
+  },
+  {
+   "answer": "Purdue Pharma",
+   "tier": 3,
+   "aliases": [
+    "Sackler",
+    "Sacklers",
+    "OxyContin"
+   ]
+  },
+  {
+   "answer": "Johnson & Johnson talc",
+   "tier": 3,
+   "aliases": [
+    "Talc trial"
+   ]
+  },
+  {
+   "answer": "Bayer Roundup",
+   "tier": 3,
+   "aliases": [
+    "Roundup",
+    "Monsanto"
+   ]
+  },
+  {
+   "answer": "Thalidomide",
+   "tier": 3,
+   "aliases": [
+    "Thalidomide case"
+   ]
+  },
+  {
+   "answer": "Hardie",
+   "tier": 3,
+   "aliases": [
+    "James Hardie"
+   ]
+  },
+  {
+   "answer": "Robodebt",
+   "tier": 3,
+   "aliases": [
+    "Robodebt royal commission"
+   ]
+  },
+  {
+   "answer": "Hayne royal commission",
+   "tier": 3,
+   "aliases": [
+    "Banking royal commission"
+   ]
+  },
+  {
+   "answer": "Juukan Gorge",
+   "tier": 3
+  },
+  {
+   "answer": "Grenfell inquiry",
+   "tier": 3,
+   "aliases": [
+    "Grenfell"
+   ]
+  },
+  {
+   "answer": "Hillsborough inquest",
+   "tier": 3,
+   "aliases": [
+    "Hillsborough",
+    "Hillsborough inquests"
+   ]
+  },
+  {
+   "answer": "Post Office scandal",
+   "tier": 3,
+   "aliases": [
+    "Post Office Horizon",
+    "Horizon",
+    "Bates v Post Office",
+    "Mr Bates"
+   ]
+  },
+  {
+   "answer": "Infected blood inquiry",
+   "tier": 3
+  },
+  {
+   "answer": "Bloody Sunday",
+   "tier": 3
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Trial",
+   "aliases": [
+    "Court case",
+    "Case",
+    "Court",
+    "Lawsuit",
+    "Murder",
+    "Murder trial",
+    "Jury",
+    "Judge",
+    "Verdict",
+    "Inquest",
+    "Royal commission",
+    "Tribunal"
+   ],
+   "reason": "Which trial? The deep wants the name of the case or the accused."
+  },
+  {
+   "answer": "Law and Order",
+   "aliases": [
+    "Perry Mason",
+    "To Kill a Mockingbird",
+    "Atticus Finch",
+    "Tom Robinson",
+    "A Few Good Men",
+    "12 Angry Men",
+    "Twelve Angry Men",
+    "Rumpole",
+    "Suits",
+    "My Cousin Vinny",
+    "Legally Blonde"
+   ],
+   "reason": "A trial from fiction. The deep wants one that really happened."
+  }
+ ],
+ "section": "Case law"
+}

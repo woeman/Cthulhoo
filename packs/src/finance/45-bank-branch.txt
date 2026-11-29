@@ -1,0 +1,47 @@
+id: finance-bank-branch
+text: Name something you would find inside a bank branch.
+flavor: The branch is still open on the seabed. The teller smiles. She has been smiling for ninety years.
+rules: Any person, object or service you might find inside a bank branch, today or in the past.
+section: Banking
+---
+1 Teller | Tellers | Bank teller | Cashier
+1 ATM | Cash machine | Hole in the wall | Automatic teller machine
+1 Money | Cash | Notes | Coins
+1 Queue | Line | Line of people | Rope barrier | Queue barrier
+1 Vault | Safe | Strongroom
+1 Security guard | Guard | Security
+1 Customers | People | Clients
+1 Counter | Desk | Desks | Service counter
+2 Manager | Bank manager | Branch manager
+2 Pens on chains | Pen on a chain | Chained pen | Pen | Pens
+2 Deposit slips | Withdrawal slips | Forms | Slips | Paperwork
+2 Security camera | CCTV | Cameras
+2 Glass screen | Glass | Bulletproof glass | Screen
+2 Brochures | Pamphlets | Leaflets | Flyers
+2 Chairs | Seats | Waiting area
+2 Coin counting machine | Coin machine | Coin counter | Coinstar
+2 Deposit machine | Smart ATM | Cash deposit machine
+2 Loan officer | Lending specialist | Home loan specialist | Mortgage broker
+2 Financial planner | Financial adviser | Adviser
+2 Interest rate board | Rate board | Interest rates
+2 Ticket machine | Number ticket | Take a number
+2 Computers | Computer | Tablet | iPad
+2 Alarm | Panic button | Duress alarm
+2 Safety deposit boxes | Safe deposit boxes | Deposit boxes | Lockboxes
+2 Coin bags | Coin rolls | Money bags
+2 Note counter | Money counter | Cash counter
+2 Posters | Signs | Ads | Advertising
+2 Clock
+2 Water cooler | Water
+2 Plants | Pot plant
+2 Lollies | Lollipops | Dog bowl | Dog treats
+2 Card reader | EFTPOS machine
+2 Stamp | Stamps | Rubber stamp
+3 Time lock :: Many bank vaults have time locks that will not open, even with the code, until a set hour.
+3 Bank robber | Robber | Robbers
+3 Foreign currency | Foreign cash | Travel money
+3 Passbook | Bank book | Passbooks
+3 Cheque books | Cheques
+3 Dye pack | Dye packs
+4 Pneumatic tube | Pneumatic tubes | Tube system
+6 Night safe | Night deposit | Night chute :: A night safe is a chute in the bank's outside wall where shops dropped the day's takings after closing time.

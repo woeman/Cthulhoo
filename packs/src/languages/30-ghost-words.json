@@ -1,0 +1,1096 @@
+{
+ "id": "languages-ghost-words",
+ "text": "Name a word for a ghost or spirit.",
+ "category": "language",
+ "flavor": "Something is standing behind you. No, don't look. Just tell us what to call it.",
+ "rules": "Any word for a ghost or a spirit of the dead, English or borrowed from any language. Demons, gods, fairies and the walking undead don't count.",
+ "answers": [
+  {
+   "answer": "Ghost",
+   "aliases": [
+    "Ghostie",
+    "Ghosty",
+    "Goast",
+    "Ghaist"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Spirit",
+   "aliases": [
+    "Evil spirit",
+    "Restless spirit",
+    "Departed spirit",
+    "Sprit",
+    "Wandering spirit"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Phantom",
+   "aliases": [
+    "Fantom"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Spectre",
+   "aliases": [
+    "Specter"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Spook",
+   "aliases": [
+    "Spookie"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Poltergeist",
+   "tier": 1,
+   "lore": "German for 'noisy ghost'. They are blamed for flying crockery rather than wailing."
+  },
+  {
+   "answer": "Apparition",
+   "tier": 1
+  },
+  {
+   "answer": "Wraith",
+   "aliases": [
+    "Wreath",
+    "Ringwraith",
+    "Nazgûl"
+   ],
+   "tier": 1,
+   "lore": "First recorded in Scots in the 1500s. It can also mean the ghostly double of someone still living.",
+   "lenient": [
+    {
+     "said": [
+      "Wreath"
+     ],
+     "line": "A wreath goes on the door. The deep heard wraith. Counted."
+    },
+    {
+     "said": [
+      "Ringwraith",
+      "Nazgûl"
+     ],
+     "line": "Tolkien's kind of wraith, but a wraith all the same. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Banshee",
+   "aliases": [
+    "Bean sí",
+    "Bean sidhe"
+   ],
+   "tier": 2,
+   "lore": "From Irish bean sí, 'woman of the fairy mound'. Her wail is said to foretell a death in the family."
+  },
+  {
+   "answer": "Shade",
+   "tier": 2,
+   "lore": "The dead of the Greek underworld were shades, thin as smoke."
+  },
+  {
+   "answer": "Revenant",
+   "tier": 2,
+   "lore": "French for 'one who comes back'."
+  },
+  {
+   "answer": "Soul",
+   "aliases": [
+    "Departed soul"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Phantasm",
+   "aliases": [
+    "Phantasma",
+    "Fantasm"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Entity",
+   "tier": 2
+  },
+  {
+   "answer": "Lost soul",
+   "aliases": [
+    "Restless soul",
+    "Tormented soul",
+    "Wandering soul"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Doppelgänger",
+   "aliases": [
+    "Doppleganger",
+    "Double"
+   ],
+   "tier": 2,
+   "lore": "German for 'double-goer'. Meeting your own is said to be an omen of death.",
+   "lenient": [
+    {
+     "said": [
+      "Double"
+     ],
+     "line": "That's what doppelgänger means: a double-goer. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Will-o'-the-wisp",
+   "aliases": [
+    "Jack-o'-lantern",
+    "Ignis fatuus",
+    "Wisp",
+    "Hinkypunk",
+    "Friar's lantern",
+    "Will-o'-wisp",
+    "Spunkie",
+    "Feu follet"
+   ],
+   "tier": 2,
+   "lore": "Marsh lights said to lure travellers astray. Gas from rotting plants is the likely culprit.",
+   "lenient": [
+    {
+     "said": [
+      "Jack-o'-lantern"
+     ],
+     "line": "Usually a pumpkin these days. It was a ghost light long before it was carved. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Headless horseman",
+   "aliases": [
+    "Headless rider",
+    "Headless Horseman of Sleepy Hollow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dybbuk",
+   "aliases": [
+    "Dibbuk",
+    "Dybbuck"
+   ],
+   "tier": 3,
+   "lore": "In Jewish folklore, the restless soul of a dead person that clings to one of the living."
+  },
+  {
+   "answer": "Yūrei",
+   "tier": 3,
+   "lore": "Japanese ghosts are traditionally dressed in white burial robes, with long loose hair and no feet."
+  },
+  {
+   "answer": "Bhoot",
+   "aliases": [
+    "Bhut",
+    "Bhuta",
+    "Bhoota",
+    "Bhoot pret"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hungry ghost",
+   "aliases": [
+    "Egui"
+   ],
+   "tier": 3,
+   "lore": "In Buddhist belief, the greedy dead, with tiny mouths and vast bellies. China feeds them at a festival each summer."
+  },
+  {
+   "answer": "Wight",
+   "aliases": [
+    "Barrow-wight"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Presence",
+   "tier": 3
+  },
+  {
+   "answer": "Haunt",
+   "tier": 3
+  },
+  {
+   "answer": "Visitant",
+   "tier": 3
+  },
+  {
+   "answer": "White lady",
+   "aliases": [
+    "Woman in white",
+    "Lady in white",
+    "Dame blanche",
+    "Ladi Wen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grey lady",
+   "aliases": [
+    "Gray lady"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Black dog",
+   "aliases": [
+    "Spectral hound",
+    "Ghost dog",
+    "Phantom dog",
+    "Hellhound"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Hellhound"
+     ],
+     "line": "A hellhound is a demon's dog, strictly. The phantom black dog gets you through. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Fetch",
+   "tier": 3,
+   "lore": "In Irish lore, the double of a living person. Seen in the morning it means long life; at night, death."
+  },
+  {
+   "answer": "Eidolon",
+   "tier": 3
+  },
+  {
+   "answer": "Shadow person",
+   "aliases": [
+    "Shadow people",
+    "Shadow figure",
+    "Shadow",
+    "Shadow man",
+    "Hat Man"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Hat Man"
+     ],
+     "line": "One famous shadow person, by reputation. The deep counts all of them through him."
+    }
+   ]
+  },
+  {
+   "answer": "Geist",
+   "tier": 3
+  },
+  {
+   "answer": "Duppy",
+   "aliases": [
+    "Duppie"
+   ],
+   "tier": 3,
+   "lore": "A Caribbean ghost. Bob Marley sang of a 'Duppy Conqueror'."
+  },
+  {
+   "answer": "Haint",
+   "tier": 3,
+   "lore": "Southern US for a ghost. Porch ceilings are painted 'haint blue', said to keep them away."
+  },
+  {
+   "answer": "Manifestation",
+   "tier": 3
+  },
+  {
+   "answer": "Onryō",
+   "tier": 4,
+   "lore": "A vengeful Japanese ghost, like the long-haired girl who crawls out of the well in Ring."
+  },
+  {
+   "answer": "Obake",
+   "aliases": [
+    "Bakemono"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gui",
+   "aliases": [
+    "Kuei",
+    "Gwai"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gwisin",
+   "tier": 4
+  },
+  {
+   "answer": "Phi",
+   "tier": 4
+  },
+  {
+   "answer": "Multo",
+   "tier": 4
+  },
+  {
+   "answer": "Pontianak",
+   "aliases": [
+    "Kuntilanak",
+    "Matianak"
+   ],
+   "tier": 4,
+   "lore": "A Malay ghost of a woman who died in childbirth. The city of Pontianak, in Borneo, is said to be named after her."
+  },
+  {
+   "answer": "Pocong",
+   "aliases": [
+    "Pochong"
+   ],
+   "tier": 4,
+   "lore": "An Indonesian ghost still bound in its burial shroud, so it has to hop."
+  },
+  {
+   "answer": "Hantu",
+   "tier": 4
+  },
+  {
+   "answer": "Churel",
+   "aliases": [
+    "Chudail",
+    "Chudel",
+    "Churail"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Preta",
+   "tier": 4
+  },
+  {
+   "answer": "Vetala",
+   "aliases": [
+    "Betal",
+    "Baital",
+    "Vetal"
+   ],
+   "tier": 4,
+   "lore": "A spirit that haunts corpses. In an old Indian tale, one tells King Vikramaditya 25 riddling stories."
+  },
+  {
+   "answer": "Dullahan",
+   "aliases": [
+    "Gan ceann"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Boggart",
+   "tier": 4
+  },
+  {
+   "answer": "Bogle",
+   "tier": 4
+  },
+  {
+   "answer": "Bogey",
+   "aliases": [
+    "Bogy",
+    "Bogie"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Barghest",
+   "aliases": [
+    "Barguest",
+    "Bargest"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Black Shuck",
+   "aliases": [
+    "Shuck",
+    "Old Shuck"
+   ],
+   "tier": 4,
+   "lore": "East Anglia's spectral hound, said to have burst into a church at Bungay during a storm in 1577."
+  },
+  {
+   "answer": "Corpse candle",
+   "aliases": [
+    "Canwyll corff",
+    "Corpse light"
+   ],
+   "tier": 4,
+   "lore": "Welsh canwyll corff: a light said to float along the route of a funeral yet to come."
+  },
+  {
+   "answer": "Ghost light",
+   "aliases": [
+    "Spook light",
+    "Spook lights"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jumbie",
+   "aliases": [
+    "Jumby",
+    "Jumbee"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Night marchers",
+   "aliases": [
+    "Huaka'i pō"
+   ],
+   "tier": 4,
+   "lore": "Hawaiian ghost warriors who march by night. Folklore says to lie face down if they pass."
+  },
+  {
+   "answer": "Manes",
+   "aliases": [
+    "Di Manes"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ka",
+   "tier": 4
+  },
+  {
+   "answer": "Rusalka",
+   "aliases": [
+    "Rusalki"
+   ],
+   "tier": 4,
+   "lore": "In Slavic lore, the spirit of a drowned young woman, haunting rivers and lakes."
+  },
+  {
+   "answer": "Fantasma",
+   "tier": 4
+  },
+  {
+   "answer": "Sprite",
+   "tier": 4
+  },
+  {
+   "answer": "Kēhua",
+   "tier": 4,
+   "lore": "The Māori word for a ghost."
+  },
+  {
+   "answer": "Spirit guide",
+   "tier": 4
+  },
+  {
+   "answer": "Ancestral spirit",
+   "aliases": [
+    "Ancestor spirit"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Funayūrei",
+   "tier": 5
+  },
+  {
+   "answer": "Ubume",
+   "tier": 5
+  },
+  {
+   "answer": "Gaki",
+   "tier": 5
+  },
+  {
+   "answer": "Ikiryō",
+   "tier": 5
+  },
+  {
+   "answer": "Shiryō",
+   "tier": 5
+  },
+  {
+   "answer": "Zashiki-warashi",
+   "tier": 5
+  },
+  {
+   "answer": "Hitodama",
+   "tier": 5
+  },
+  {
+   "answer": "Krasue",
+   "tier": 5
+  },
+  {
+   "answer": "Nang Tani",
+   "aliases": [
+    "Nang Thani"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Toyol",
+   "aliases": [
+    "Tuyul"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Langsuir",
+   "aliases": [
+    "Langsuyar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Petni",
+   "tier": 5
+  },
+  {
+   "answer": "Shakchunni",
+   "aliases": [
+    "Shankchunni"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ibbur",
+   "tier": 5
+  },
+  {
+   "answer": "Gespenst",
+   "tier": 5
+  },
+  {
+   "answer": "Fantôme",
+   "tier": 5
+  },
+  {
+   "answer": "Myling",
+   "aliases": [
+    "Utburd",
+    "Utbord"
+   ],
+   "tier": 5,
+   "lore": "In Scandinavian lore, the ghost of an unbaptised child, who may beg to be carried to a churchyard."
+  },
+  {
+   "answer": "Gjenganger",
+   "aliases": [
+    "Gengångare",
+    "Genganger"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vardøger",
+   "aliases": [
+    "Vardogr"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kummitus",
+   "tier": 5
+  },
+  {
+   "answer": "Wili",
+   "aliases": [
+    "Willi",
+    "Wilis",
+    "Willis"
+   ],
+   "tier": 5,
+   "lore": "Ghosts of brides who died before their weddings. In the ballet Giselle, they dance men to death."
+  },
+  {
+   "answer": "Padfoot",
+   "tier": 5
+  },
+  {
+   "answer": "Gwrach-y-rhibyn",
+   "tier": 5
+  },
+  {
+   "answer": "Cŵn Annwn",
+   "aliases": [
+    "Cwn Annwfn"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Moddey Dhoo",
+   "aliases": [
+    "Mauthe Doog"
+   ],
+   "tier": 5,
+   "lore": "The ghostly black dog of Peel Castle on the Isle of Man."
+  },
+  {
+   "answer": "Chindi",
+   "tier": 5
+  },
+  {
+   "answer": "Mzimu",
+   "tier": 5
+  },
+  {
+   "answer": "Larvae",
+   "aliases": [
+    "Larva"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Umbra",
+   "tier": 5
+  },
+  {
+   "answer": "Ba",
+   "tier": 5
+  },
+  {
+   "answer": "Akh",
+   "tier": 5
+  },
+  {
+   "answer": "Orb",
+   "tier": 5
+  },
+  {
+   "answer": "Sluagh",
+   "aliases": [
+    "Slua",
+    "Sluagh sídhe"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bean nighe",
+   "aliases": [
+    "Washer at the ford"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Church grim",
+   "aliases": [
+    "Kirk grim"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Skriker",
+   "aliases": [
+    "Shriker"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cadejo",
+   "tier": 5
+  },
+  {
+   "answer": "Taibhse",
+   "aliases": [
+    "Taidhbhse",
+    "Tannasg",
+    "Taish"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ysbryd",
+   "tier": 5
+  },
+  {
+   "answer": "Aitu",
+   "tier": 5
+  },
+  {
+   "answer": "Douen",
+   "tier": 5
+  },
+  {
+   "answer": "Min Min light",
+   "aliases": [
+    "Min Min"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Goryō",
+   "tier": 5
+  },
+  {
+   "answer": "Brahmarakshasa",
+   "aliases": [
+    "Brahmarakshas",
+    "Brahmadaitya"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fylgja",
+   "tier": 5
+  },
+  {
+   "answer": "Alma en pena",
+   "aliases": [
+    "Ánima en pena"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Psyche",
+   "tier": 5
+  },
+  {
+   "answer": "Discarnate",
+   "aliases": [
+    "Discarnate entity",
+    "Discarnate spirit"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sundel bolong",
+   "tier": 5
+  },
+  {
+   "answer": "Phi Pop",
+   "tier": 5
+  },
+  {
+   "answer": "Ruh",
+   "aliases": [
+    "Rooh"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spettro",
+   "tier": 5
+  },
+  {
+   "answer": "Aparecido",
+   "tier": 5
+  },
+  {
+   "answer": "Spöke",
+   "tier": 5
+  },
+  {
+   "answer": "Spøkelse",
+   "tier": 5
+  },
+  {
+   "answer": "Duch",
+   "tier": 5
+  },
+  {
+   "answer": "Prizrak",
+   "tier": 5
+  },
+  {
+   "answer": "Privideniye",
+   "aliases": [
+    "Prividenie"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cyhyraeth",
+   "tier": 5
+  },
+  {
+   "answer": "Wairua",
+   "tier": 5
+  },
+  {
+   "answer": "Mokuy",
+   "tier": 5
+  },
+  {
+   "answer": "Gytrash",
+   "aliases": [
+    "Guytrash"
+   ],
+   "tier": 6,
+   "lore": "A spectral horse or dog of northern England. Jane Eyre half expects to meet one on a lonely lane."
+  },
+  {
+   "answer": "Ankou",
+   "tier": 6,
+   "lore": "Breton lore says the last person to die in a parish each year becomes its Ankou, gathering the dead for the year to come."
+  },
+  {
+   "answer": "Lemures",
+   "aliases": [
+    "Lemur"
+   ],
+   "tier": 6,
+   "lore": "The restless dead of ancient Rome. Linnaeus named the wide-eyed primates after them."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Demon",
+   "aliases": [
+    "Devil",
+    "Incubus",
+    "Succubus",
+    "Fiend",
+    "Evil",
+    "Satan",
+    "Lucifer"
+   ],
+   "reason": "An evil spirit, but never anyone's ghost."
+  },
+  {
+   "answer": "Genie",
+   "aliases": [
+    "Jinn",
+    "Djinn",
+    "Djinni",
+    "Jinni",
+    "Ifrit",
+    "Efreet",
+    "Marid",
+    "Qareen",
+    "Qarin"
+   ],
+   "reason": "A spirit of smokeless fire in Arabian lore, never a person's ghost."
+  },
+  {
+   "answer": "Angel",
+   "aliases": [
+    "Guardian angel",
+    "Archangel",
+    "Cherub",
+    "Seraph"
+   ],
+   "reason": "In Christian teaching, angels were never people, so not ghosts."
+  },
+  {
+   "answer": "Holy Ghost",
+   "aliases": [
+    "Holy Spirit"
+   ],
+   "reason": "A person of the Christian Trinity, not a ghost."
+  },
+  {
+   "answer": "Fairy",
+   "aliases": [
+    "Faerie",
+    "Elf",
+    "Pixie",
+    "Brownie",
+    "Leprechaun",
+    "Goblin",
+    "Hobgoblin",
+    "Imp",
+    "Gnome",
+    "Puck",
+    "Nymph",
+    "Dryad",
+    "Kelpie",
+    "Bwbach",
+    "Púca"
+   ],
+   "reason": "One of the fair folk, not a ghost."
+  },
+  {
+   "answer": "God",
+   "aliases": [
+    "Deity",
+    "Goddess"
+   ],
+   "reason": "A deity, not a ghost."
+  },
+  {
+   "answer": "Zombie",
+   "aliases": [
+    "Zombi",
+    "Vampire",
+    "Mummy",
+    "Draugr",
+    "Draugar",
+    "Lich",
+    "Jiangshi",
+    "Strigoi",
+    "Undead",
+    "Werewolf"
+   ],
+   "reason": "Undead, but with a body. Ghosts travel light."
+  },
+  {
+   "answer": "Ghoul",
+   "aliases": [
+    "Ghouls"
+   ],
+   "reason": "A corpse-eating fiend from Arabian folklore, not a ghost."
+  },
+  {
+   "answer": "Skeleton",
+   "aliases": [
+    "Skull",
+    "Corpse"
+   ],
+   "reason": "Bones, not a ghost."
+  },
+  {
+   "answer": "Grim Reaper",
+   "aliases": [
+    "Death",
+    "Reaper",
+    "Angel of Death",
+    "Shinigami"
+   ],
+   "reason": "Death himself, not the ghost of anyone."
+  },
+  {
+   "answer": "Witch",
+   "aliases": [
+    "Warlock",
+    "Wizard",
+    "Necromancer",
+    "Skinwalker"
+   ],
+   "reason": "Very much alive, usually."
+  },
+  {
+   "answer": "Ectoplasm",
+   "aliases": [
+    "Slime"
+   ],
+   "reason": "The goo a ghost is said to leave behind, not the ghost itself."
+  },
+  {
+   "answer": "Medium",
+   "aliases": [
+    "Seance",
+    "Ouija",
+    "Ouija board",
+    "Psychic",
+    "Spiritualist",
+    "Exorcist"
+   ],
+   "reason": "How the living try to reach ghosts, not a ghost."
+  },
+  {
+   "answer": "Casper",
+   "aliases": [
+    "Slimer",
+    "Moaning Myrtle",
+    "Nearly Headless Nick",
+    "Bloody Mary",
+    "Jacob Marley",
+    "Marley",
+    "Canterville Ghost",
+    "La Llorona",
+    "Blinky",
+    "Hamlet's father",
+    "Banquo",
+    "Sadako",
+    "Samara",
+    "Kayako",
+    "Beetlejuice",
+    "Bell Witch",
+    "Ghost of Christmas Past",
+    "Weeping Woman",
+    "Pinky",
+    "Inky",
+    "Clyde"
+   ],
+   "reason": "A ghost with a name of its own. Name a word for the kind."
+  },
+  {
+   "answer": "Yōkai",
+   "reason": "Japan's monsters and spirits in general. Most were never alive."
+  },
+  {
+   "answer": "Bogeyman",
+   "aliases": [
+    "Boogeyman",
+    "Boogieman",
+    "Bogyman"
+   ],
+   "reason": "A monster to frighten children, not a ghost."
+  },
+  {
+   "answer": "Familiar",
+   "reason": "A witch's helper, often an animal, not a ghost."
+  },
+  {
+   "answer": "Wendigo",
+   "aliases": [
+    "Windigo"
+   ],
+   "reason": "A man-eating monster of Algonquian lore, not a ghost."
+  },
+  {
+   "answer": "Golem",
+   "reason": "A figure of clay brought to life, never a spirit."
+  },
+  {
+   "answer": "Boo",
+   "reason": "What a ghost says, not what it is."
+  },
+  {
+   "answer": "Tokoloshe",
+   "aliases": [
+    "Tikoloshe",
+    "Tokolosh"
+   ],
+   "reason": "A mischievous little creature of Zulu lore, not a ghost."
+  },
+  {
+   "answer": "Ghost ship",
+   "aliases": [
+    "Phantom ship",
+    "Flying Dutchman"
+   ],
+   "reason": "A haunted vessel. Name what haunts it."
+  },
+  {
+   "answer": "Kitsune",
+   "reason": "A fox spirit of Japanese lore, never a person's ghost."
+  },
+  {
+   "answer": "Haunting",
+   "reason": "What a ghost does, not what it is."
+  },
+  {
+   "answer": "Dementor",
+   "reason": "A Harry Potter creature that feeds on happiness. Never alive, so never a ghost."
+  },
+  {
+   "answer": "Bunyip",
+   "reason": "A monster said to lurk in billabongs, not a ghost."
+  },
+  {
+   "answer": "Yowie",
+   "reason": "Australia's answer to Bigfoot. Hairy, not haunted."
+  },
+  {
+   "answer": "Ghostface",
+   "reason": "The masked killer of the Scream films, and very much alive."
+  }
+ ],
+ "section": "Word play"
+}

@@ -1,0 +1,421 @@
+{
+ "id": "languages-rhymes-with-deep",
+ "text": "Name a word that rhymes with deep.",
+ "category": "language",
+ "flavor": "Deep. Sleep. Keep. The words all end the same way down here.",
+ "rules": "Any real English word that rhymes with deep. Phrases don't count, and spelling must be exact.",
+ "exact": true,
+ "answers": [
+  {
+   "answer": "Sleep",
+   "tier": 1
+  },
+  {
+   "answer": "Keep",
+   "tier": 1
+  },
+  {
+   "answer": "Sheep",
+   "tier": 1
+  },
+  {
+   "answer": "Weep",
+   "tier": 1
+  },
+  {
+   "answer": "Creep",
+   "tier": 1
+  },
+  {
+   "answer": "Cheap",
+   "tier": 1
+  },
+  {
+   "answer": "Leap",
+   "tier": 1
+  },
+  {
+   "answer": "Heap",
+   "tier": 1
+  },
+  {
+   "answer": "Jeep",
+   "tier": 1
+  },
+  {
+   "answer": "Beep",
+   "tier": 1
+  },
+  {
+   "answer": "Steep",
+   "tier": 1
+  },
+  {
+   "answer": "Sweep",
+   "tier": 1
+  },
+  {
+   "answer": "Peep",
+   "tier": 1
+  },
+  {
+   "answer": "Reap",
+   "tier": 2
+  },
+  {
+   "answer": "Seep",
+   "tier": 2
+  },
+  {
+   "answer": "Bleep",
+   "tier": 2
+  },
+  {
+   "answer": "Cheep",
+   "tier": 2
+  },
+  {
+   "answer": "Asleep",
+   "tier": 2
+  },
+  {
+   "answer": "Upkeep",
+   "tier": 2
+  },
+  {
+   "answer": "Neap",
+   "tier": 3,
+   "lore": "A neap tide is the gentlest of the month, when the Sun and Moon pull at right angles."
+  },
+  {
+   "answer": "Veep",
+   "tier": 3,
+   "lore": "American slang for a vice president, made popular by Alben Barkley, whose grandson coined it."
+  },
+  {
+   "answer": "Barkeep",
+   "tier": 3
+  },
+  {
+   "answer": "Oversleep",
+   "tier": 3
+  },
+  {
+   "answer": "Bo-Peep",
+   "aliases": [
+    "Little Bo-Peep"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Scrapheap",
+   "tier": 3
+  },
+  {
+   "answer": "Gatekeep",
+   "tier": 4
+  },
+  {
+   "answer": "Upsweep",
+   "tier": 4
+  },
+  {
+   "answer": "Overleap",
+   "tier": 4
+  },
+  {
+   "answer": "Neep",
+   "tier": 4
+  },
+  {
+   "answer": "Shopkeep",
+   "tier": 4
+  },
+  {
+   "answer": "Slagheap",
+   "tier": 4
+  },
+  {
+   "answer": "Dirt-cheap",
+   "tier": 4
+  },
+  {
+   "answer": "Housekeep",
+   "tier": 5
+  },
+  {
+   "answer": "Outleap",
+   "tier": 5
+  },
+  {
+   "answer": "Sneap",
+   "tier": 5,
+   "lore": "An old word for a snub or a rebuke. Shakespeare's Falstaff uses it."
+  },
+  {
+   "answer": "Outsleep",
+   "tier": 5
+  },
+  {
+   "answer": "Dustheap",
+   "tier": 5
+  },
+  {
+   "answer": "Storekeep",
+   "tier": 5
+  },
+  {
+   "answer": "Bookkeep",
+   "tier": 5
+  },
+  {
+   "answer": "Goalkeep",
+   "tier": 5
+  },
+  {
+   "answer": "Timekeep",
+   "tier": 5
+  },
+  {
+   "answer": "Wicketkeep",
+   "tier": 5
+  },
+  {
+   "answer": "Peacekeep",
+   "tier": 5
+  },
+  {
+   "answer": "Innkeep",
+   "tier": 5
+  },
+  {
+   "answer": "Dungheap",
+   "tier": 5
+  },
+  {
+   "answer": "Muckheap",
+   "tier": 5
+  },
+  {
+   "answer": "Minesweep",
+   "tier": 5
+  },
+  {
+   "answer": "Tweep",
+   "tier": 5
+  },
+  {
+   "answer": "Geep",
+   "tier": 5,
+   "lore": "A goat crossed with a sheep. Rare, real, and named with very little effort."
+  },
+  {
+   "answer": "Upleap",
+   "tier": 5
+  },
+  {
+   "answer": "Outweep",
+   "tier": 5
+  },
+  {
+   "answer": "Outcreep",
+   "tier": 5
+  },
+  {
+   "answer": "Unheap",
+   "tier": 5
+  },
+  {
+   "answer": "Outkeep",
+   "tier": 5
+  },
+  {
+   "answer": "Overkeep",
+   "tier": 5
+  },
+  {
+   "answer": "Safekeep",
+   "tier": 5
+  },
+  {
+   "answer": "Aheap",
+   "tier": 5
+  },
+  {
+   "answer": "Estrepe",
+   "tier": 5,
+   "lore": "A word from old law: to strip land bare, felling its trees and wasting its soil."
+  },
+  {
+   "answer": "Ensweep",
+   "tier": 5,
+   "lore": "A poet's word: to sweep over."
+  },
+  {
+   "answer": "Wheep",
+   "tier": 5,
+   "lore": "A Scots word: to give a thin, sharp whistle."
+  },
+  {
+   "answer": "Leep",
+   "tier": 5,
+   "lore": "An old Scots word: to scald, or to bring just to the boil."
+  },
+  {
+   "answer": "Clepe",
+   "aliases": [
+    "Cleep"
+   ],
+   "tier": 6,
+   "lore": "An old word meaning 'to call by name'. Its past tense survives in 'yclept'."
+  },
+  {
+   "answer": "Threap",
+   "aliases": [
+    "Threep"
+   ],
+   "tier": 6,
+   "lore": "A northern English and Scots word meaning to argue, or to insist on something."
+  },
+  {
+   "answer": "Beweep",
+   "tier": 6,
+   "lore": "Shakespeare's, from Sonnet 29: 'I all alone beweep my outcast state.'"
+  },
+  {
+   "answer": "Cassareep",
+   "tier": 6,
+   "lore": "A thick black syrup boiled down from cassava juice, and the soul of a Guyanese pepperpot."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Deep",
+   "aliases": [
+    "Deeper",
+    "Deepest",
+    "Deeply",
+    "Knee-deep",
+    "Skin-deep",
+    "Ankle-deep",
+    "Waist-deep",
+    "Deep-sea",
+    "Deeps"
+   ],
+   "reason": "That's the word itself. Nice try."
+  },
+  {
+   "answer": "Black sheep",
+   "aliases": [
+    "Lost sheep"
+   ],
+   "reason": "Just sheep, in a darker coat."
+  },
+  {
+   "answer": "Chimney sweep",
+   "aliases": [
+    "Clean sweep"
+   ],
+   "reason": "Just sweep, with soot on."
+  },
+  {
+   "answer": "Sheet",
+   "aliases": [
+    "Seat",
+    "Sleet",
+    "Street",
+    "Sweet",
+    "Week",
+    "Weak",
+    "Seek",
+    "Peak",
+    "Keen",
+    "Seen",
+    "Dream",
+    "Steam",
+    "Team",
+    "Seem",
+    "Leak",
+    "Cheek",
+    "Heat",
+    "Jeer",
+    "Deer",
+    "Beat",
+    "Feet",
+    "Keel",
+    "Peel"
+   ],
+   "reason": "A near rhyme. The deep wants a true one."
+  },
+  {
+   "answer": "Ship",
+   "aliases": [
+    "Dip",
+    "Drip",
+    "Kip",
+    "Sip",
+    "Tip",
+    "Slip"
+   ],
+   "reason": "A different vowel."
+  },
+  {
+   "answer": "Sleeps",
+   "aliases": [
+    "Keeps",
+    "Weeps",
+    "Creeps",
+    "Peeps",
+    "Beeps",
+    "Jeeps",
+    "Leaps",
+    "Heaps",
+    "Reaps",
+    "Seeps",
+    "Sweeps",
+    "Steeps",
+    "Bleeps",
+    "Cheeps",
+    "Sheeps",
+    "Veeps",
+    "Neeps",
+    "Geeps"
+   ],
+   "reason": "That ends in -eeps, so it rhymes with deeps, not deep."
+  },
+  {
+   "answer": "Quantum leap",
+   "aliases": [
+    "Giant leap",
+    "Beauty sleep",
+    "Deep sleep",
+    "Light sleep",
+    "Go to sleep",
+    "Fall asleep",
+    "Junk heap",
+    "Compost heap",
+    "Rubbish heap",
+    "Trash heap",
+    "Ant heap",
+    "Ash heap",
+    "Counting sheep",
+    "Road sweep",
+    "Mission creep",
+    "Peep peep",
+    "Beep beep",
+    "Cheep cheep"
+   ],
+   "reason": "A phrase. Its last word alone would count."
+  },
+  {
+   "answer": "Streep",
+   "aliases": [
+    "Meryl Streep",
+    "Heep",
+    "Uriah Heep"
+   ],
+   "reason": "A name, not a word. The deep keeps a dictionary, not a phone book."
+  }
+ ],
+ "section": "Word play"
+}

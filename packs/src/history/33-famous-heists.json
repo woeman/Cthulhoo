@@ -1,0 +1,1389 @@
+{
+ "id": "history-famous-heists",
+ "text": "Name a famous robbery or heist.",
+ "category": "history",
+ "flavor": "Vaults cracked, trains stopped, paintings lifted from the wall. Not all the loot was ever found.",
+ "rules": "Any real robbery, heist or theft famous enough to have a name, by its name, its target or its thief.",
+ "answers": [
+  {
+   "answer": "Great Train Robbery",
+   "aliases": [
+    "Ronnie Biggs",
+    "Biggs",
+    "Bruce Reynolds",
+    "Cheddington",
+    "Bridego Bridge",
+    "Great Train Robbery 1963",
+    "1963 train robbery",
+    "Glasgow to London mail train",
+    "Royal Mail train robbery",
+    "Buster Edwards",
+    "Ronald Biggs"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mona Lisa",
+   "aliases": [
+    "Mona Lisa theft",
+    "Theft of the Mona Lisa",
+    "Vincenzo Peruggia",
+    "Peruggia",
+    "Louvre 1911",
+    "Stealing the Mona Lisa",
+    "La Gioconda"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Louvre",
+   "aliases": [
+    "Louvre heist",
+    "Louvre jewel heist",
+    "Louvre robbery",
+    "Crown jewels Louvre",
+    "Napoleon jewels",
+    "Louvre jewellery heist",
+    "Louvre jewelry heist",
+    "Louvre 2025",
+    "Louvre crown jewels",
+    "French crown jewels",
+    "Galerie d'Apollon",
+    "Apollo Gallery"
+   ],
+   "tier": 1,
+   "lore": "In October 2025 thieves used a furniture lift to reach the Galerie d'Apollon and took French crown jewels in under eight minutes."
+  },
+  {
+   "answer": "Brink's-Mat",
+   "aliases": [
+    "Brink's Mat robbery",
+    "Heathrow gold",
+    "Brink's-Mat gold"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hatton Garden",
+   "aliases": [
+    "Hatton Garden heist",
+    "Hatton Garden robbery",
+    "Hatton Garden job",
+    "Diamond wheezers",
+    "Hatton Garden safe deposit",
+    "Hatton Garden burglary"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Antwerp diamond heist",
+   "aliases": [
+    "Antwerp Diamond Centre",
+    "Antwerp",
+    "Leonardo Notarbartolo",
+    "Notarbartolo",
+    "School of Turin",
+    "Heist of the century",
+    "Antwerp World Diamond Centre"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Isabella Stewart Gardner",
+   "aliases": [
+    "Gardner Museum",
+    "Gardner Museum heist",
+    "Isabella Stewart Gardner Museum",
+    "Gardner heist",
+    "Isabella Stewart Gardener",
+    "Gardner museum theft",
+    "Boston museum heist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lufthansa heist",
+   "aliases": [
+    "Lufthansa",
+    "JFK Lufthansa heist",
+    "Jimmy Burke",
+    "Goodfellas heist",
+    "Lufthansa heist 1978"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brink's robbery",
+   "aliases": [
+    "Great Brink's Robbery",
+    "Boston Brinks",
+    "Brink's 1950"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "D B Cooper",
+   "aliases": [
+    "Dan Cooper",
+    "Dee Bee Cooper",
+    "DB Cooper hijacking"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Northern Bank robbery",
+   "aliases": [
+    "Northern Bank",
+    "Belfast bank robbery"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Securitas",
+   "aliases": [
+    "Securitas depot robbery",
+    "Tonbridge",
+    "Securitas robbery"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Banco Central",
+   "aliases": [
+    "Fortaleza",
+    "Banco Central heist",
+    "Fortaleza tunnel",
+    "Banco Central burglary",
+    "Brazil bank tunnel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Baker Street robbery",
+   "aliases": [
+    "Baker Street",
+    "Walkie-talkie robbery",
+    "Lloyds Baker Street",
+    "Baker Street job"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Knightsbridge",
+   "aliases": [
+    "Knightsbridge Security Deposit",
+    "Valerio Viccei",
+    "Viccei",
+    "Knightsbridge Safe Deposit robbery"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Millennium Dome",
+   "aliases": [
+    "Dome raid",
+    "Millennium Star raid",
+    "Millennium Dome raid",
+    "Dome heist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Scream",
+   "aliases": [
+    "Scream theft",
+    "Munch Museum",
+    "Munch",
+    "Edvard Munch theft"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dresden",
+   "aliases": [
+    "Green Vault",
+    "Grünes Gewölbe",
+    "Dresden Green Vault",
+    "Green Vault heist",
+    "Gruenes Gewoelbe",
+    "Remmo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Big Maple Leaf",
+   "aliases": [
+    "Bode Museum",
+    "Gold coin theft",
+    "Maple Leaf coin",
+    "Big Maple Leaf theft",
+    "Giant gold coin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bank of Iraq",
+   "aliases": [
+    "Central Bank of Iraq",
+    "Saddam Hussein bank",
+    "Qusay Hussein"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bangladesh Bank",
+   "aliases": [
+    "Bangladesh Bank heist",
+    "Bangladesh Bank robbery",
+    "Lazarus Group",
+    "SWIFT heist",
+    "Bank of Bangladesh",
+    "Bangladesh central bank heist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pink Panthers",
+   "aliases": [
+    "Pink Panther gang",
+    "Harry Winston robbery",
+    "Harry Winston heist",
+    "Pink Panther thieves",
+    "Pink Panther diamond"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kim Kardashian Paris",
+   "aliases": [
+    "Kardashian robbery",
+    "Kim Kardashian robbery",
+    "Granddad gang",
+    "Grandpa robbers",
+    "Kardashian Paris robbery"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dunbar Armored",
+   "aliases": [
+    "Dunbar robbery",
+    "Dunbar Armored robbery",
+    "Allen Pace"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stockholm",
+   "aliases": [
+    "Norrmalmstorg",
+    "Norrmalmstorg robbery",
+    "Stockholm syndrome",
+    "Kreditbanken",
+    "Norrmalmstorg bank robbery"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ned Kelly",
+   "aliases": [
+    "Kelly Gang",
+    "Jerilderie",
+    "Euroa",
+    "Glenrowan",
+    "Ned Kelly gang",
+    "Jerilderie bank",
+    "Euroa bank"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eugowra",
+   "aliases": [
+    "Eugowra Rocks",
+    "Eugowra gold escort",
+    "Gold escort robbery",
+    "Frank Gardiner",
+    "Gardiner",
+    "Ben Hall",
+    "Ben Hall gang"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Great Bookie Robbery",
+   "aliases": [
+    "Bookie Robbery",
+    "Victoria Club",
+    "Melbourne bookie robbery",
+    "Ray Chuck Bennett",
+    "Bennett"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mint Swindle",
+   "aliases": [
+    "Perth Mint Swindle",
+    "Perth Mint",
+    "Mickelberg",
+    "Mickelberg brothers",
+    "Great Perth Mint Swindle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sydney Mint",
+   "aliases": [
+    "Mint robbery",
+    "Sydney Mint 1964",
+    "Bombay Mint",
+    "Shrimp Wilson"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bank of America",
+   "aliases": [
+    "Stopwatch Gang",
+    "Bank of America robbery"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jesse James",
+   "aliases": [
+    "James-Younger Gang",
+    "James Gang",
+    "Northfield",
+    "Northfield Raid",
+    "Gads Hill",
+    "Frank James",
+    "Younger brothers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Butch Cassidy",
+   "aliases": [
+    "Sundance Kid",
+    "Wild Bunch",
+    "Hole-in-the-Wall Gang",
+    "Butch and Sundance",
+    "Butch Cassidy and the Sundance Kid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bonnie and Clyde",
+   "aliases": [
+    "Barrow Gang",
+    "Clyde Barrow",
+    "Bonnie Parker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "John Dillinger",
+   "aliases": [
+    "Dillinger",
+    "Dillinger Gang",
+    "Baby Face Nelson",
+    "Dillinger bank robberies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Willie Sutton",
+   "aliases": [
+    "Sutton",
+    "Slick Willie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Patty Hearst",
+   "aliases": [
+    "Hearst",
+    "SLA",
+    "Symbionese Liberation Army",
+    "Hibernia Bank"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ocean's Eleven",
+   "tier": 2,
+   "aliases": [
+    "Danny Ocean"
+   ],
+   "lenient": [
+    {
+     "line": "A heist from the screen, not real life. The deep enjoyed the film anyway."
+    }
+   ]
+  },
+  {
+   "answer": "The Italian Job",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A heist from the screen, not real life. The deep enjoyed the film anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Money Heist",
+   "tier": 2,
+   "aliases": [
+    "La Casa de Papel"
+   ],
+   "lenient": [
+    {
+     "line": "A heist from the screen, not real life. The deep enjoyed the film anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Heat",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A heist from the screen, not real life. The deep enjoyed the film anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Point Break",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A heist from the screen, not real life. The deep enjoyed the film anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Crown Jewels",
+   "aliases": [
+    "Colonel Blood",
+    "Thomas Blood",
+    "Blood's raid",
+    "Tower of London 1671",
+    "Theft of the Crown Jewels",
+    "Crown jewels 1671"
+   ],
+   "tier": 2,
+   "lore": "In 1671 Colonel Thomas Blood tried to steal the Crown Jewels, flattening the crown with a mallet. Charles II pardoned him."
+  },
+  {
+   "answer": "Stone of Scone",
+   "aliases": [
+    "Stone of Destiny",
+    "Westminster Abbey 1950",
+    "Ian Hamilton",
+    "Stone of Destiny theft",
+    "Stone of Scone theft"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Elgin Marbles",
+   "tier": 2,
+   "aliases": [
+    "Parthenon Marbles",
+    "Lord Elgin"
+   ],
+   "lenient": [
+    {
+     "line": "Some would call it the biggest heist of all. The deep keeps out of the argument."
+    }
+   ]
+  },
+  {
+   "answer": "Benin Bronzes",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Some would call it the biggest heist of all. The deep keeps out of the argument."
+    }
+   ]
+  },
+  {
+   "answer": "Nazi gold",
+   "tier": 2,
+   "aliases": [
+    "Merkers"
+   ],
+   "lenient": [
+    {
+     "line": "Wartime looting on a grand scale. The deep accepts the plunder."
+    }
+   ]
+  },
+  {
+   "answer": "Amber Room",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Wartime looting on a grand scale. The deep accepts the plunder."
+    }
+   ]
+  },
+  {
+   "answer": "Monuments Men",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Wartime looting on a grand scale. The deep accepts the plunder."
+    }
+   ]
+  },
+  {
+   "answer": "Charlie Chaplin",
+   "aliases": [
+    "Chaplin's coffin",
+    "Chaplin coffin theft",
+    "Body of Charlie Chaplin",
+    "Chaplin body theft"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lincoln's body",
+   "aliases": [
+    "Lincoln tomb",
+    "Abraham Lincoln body theft"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spaghetti House",
+   "aliases": [
+    "Spaghetti House siege"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Graff",
+   "aliases": [
+    "Graff diamonds",
+    "Graff Mayfair"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cartier robbery",
+   "aliases": [
+    "Cartier Cannes",
+    "Carlton Hotel",
+    "Carlton Cannes",
+    "Cannes heist",
+    "Carlton jewel heist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Christie's",
+   "aliases": [
+    "Rembrandt theft",
+    "Dulwich Picture Gallery",
+    "Jacob de Gheyn III",
+    "Takeaway Rembrandt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Van Gogh Museum",
+   "aliases": [
+    "Van Gogh theft",
+    "Singer Laren",
+    "Parsonage Garden",
+    "Poppy Flowers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kunsthal",
+   "aliases": [
+    "Rotterdam Kunsthal",
+    "Kunsthal heist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Musée d'Art Moderne",
+   "aliases": [
+    "Paris Museum of Modern Art",
+    "Spider-Man",
+    "Vjeran Tomic",
+    "Tomic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cellini Salt Cellar",
+   "aliases": [
+    "Saliera",
+    "Kunsthistorisches",
+    "Saliera theft"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stardust",
+   "aliases": [
+    "Stardust skim",
+    "Casino skimming",
+    "Bellagio robbery",
+    "Bellagio",
+    "Biker Bandit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Golden Buddha",
+   "aliases": [
+    "Yamashita gold",
+    "Yamashita",
+    "Roxas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Carbanak",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A heist by keyboard rather than crowbar. The deep counts the stolen billions."
+    }
+   ]
+  },
+  {
+   "answer": "Cobalt",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A heist by keyboard rather than crowbar. The deep counts the stolen billions."
+    }
+   ]
+  },
+  {
+   "answer": "Cyber heist",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A heist by keyboard rather than crowbar. The deep counts the stolen billions."
+    }
+   ]
+  },
+  {
+   "answer": "Bybit",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A heist by keyboard rather than crowbar. The deep counts the stolen billions."
+    }
+   ]
+  },
+  {
+   "answer": "Bybit hack",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A heist by keyboard rather than crowbar. The deep counts the stolen billions."
+    }
+   ]
+  },
+  {
+   "answer": "Mt Gox",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A heist by keyboard rather than crowbar. The deep counts the stolen billions."
+    }
+   ]
+  },
+  {
+   "answer": "Coincheck",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A heist by keyboard rather than crowbar. The deep counts the stolen billions."
+    }
+   ]
+  },
+  {
+   "answer": "Ronin",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A heist by keyboard rather than crowbar. The deep counts the stolen billions."
+    }
+   ]
+  },
+  {
+   "answer": "Ronin hack",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A heist by keyboard rather than crowbar. The deep counts the stolen billions."
+    }
+   ]
+  },
+  {
+   "answer": "Poly Network",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A heist by keyboard rather than crowbar. The deep counts the stolen billions."
+    }
+   ]
+  },
+  {
+   "answer": "Wannacry",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A heist by keyboard rather than crowbar. The deep counts the stolen billions."
+    }
+   ]
+  },
+  {
+   "answer": "Bank of France",
+   "aliases": [
+    "Crédit Lyonnais",
+    "Société Générale",
+    "Nice sewer heist",
+    "Albert Spaggiari",
+    "Spaggiari",
+    "Société Générale Nice",
+    "Hole in the wall Nice",
+    "Nice bank heist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Banco do Brasil",
+   "aliases": [
+    "Banco Central Brazil",
+    "Fortaleza bank"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pierre Loutrel",
+   "tier": 3,
+   "aliases": [
+    "Pierrot le Fou"
+   ]
+  },
+  {
+   "answer": "Adam Worth",
+   "tier": 3,
+   "aliases": [
+    "Napoleon of Crime"
+   ]
+  },
+  {
+   "answer": "Duchess of Devonshire portrait",
+   "tier": 3,
+   "aliases": [
+    "Gainsborough Duchess",
+    "Gainsborough's Duchess"
+   ]
+  },
+  {
+   "answer": "Bank of Montreal",
+   "tier": 3
+  },
+  {
+   "answer": "Brinks Pittsburg",
+   "tier": 3
+  },
+  {
+   "answer": "Rondout",
+   "tier": 3
+  },
+  {
+   "answer": "Rondout train robbery",
+   "tier": 3
+  },
+  {
+   "answer": "Newton Boys",
+   "tier": 3
+  },
+  {
+   "answer": "Newton brothers",
+   "tier": 3
+  },
+  {
+   "answer": "Reno Gang",
+   "tier": 3
+  },
+  {
+   "answer": "Reno brothers",
+   "tier": 3
+  },
+  {
+   "answer": "Seymour train robbery",
+   "tier": 3
+  },
+  {
+   "answer": "William Pierce",
+   "tier": 3
+  },
+  {
+   "answer": "Plymouth Mail robbery",
+   "tier": 3
+  },
+  {
+   "answer": "Graff Bond Street",
+   "tier": 3
+  },
+  {
+   "answer": "Royal Mail Heathrow",
+   "tier": 3
+  },
+  {
+   "answer": "Shoreham",
+   "tier": 3
+  },
+  {
+   "answer": "Chris Cooper",
+   "tier": 3
+  },
+  {
+   "answer": "Kenneth Noye",
+   "tier": 3
+  },
+  {
+   "answer": "Noye",
+   "tier": 3
+  },
+  {
+   "answer": "Micky McAvoy",
+   "tier": 3
+  },
+  {
+   "answer": "McAvoy",
+   "tier": 3
+  },
+  {
+   "answer": "Brian Robinson",
+   "tier": 3
+  },
+  {
+   "answer": "Tiger kidnapping",
+   "tier": 3
+  },
+  {
+   "answer": "Tiger robbery",
+   "tier": 3
+  },
+  {
+   "answer": "Great Gold Robbery",
+   "aliases": [
+    "Great Gold Robbery of 1855",
+    "Edward Agar",
+    "Great Gold Robbery 1855"
+   ],
+   "tier": 6,
+   "lore": "In 1855 Edward Agar and friends copied the keys to the London to Folkestone train's safes and swapped 90 kg of gold for lead shot. Nobody noticed for days."
+  },
+  {
+   "answer": "Banco Central Burglary in Fortaleza",
+   "tier": 2
+  },
+  {
+   "answer": "Antwerp Diamond heist 2003",
+   "tier": 2
+  },
+  {
+   "answer": "Brussels Airport diamond heist",
+   "tier": 2,
+   "aliases": [
+    "Brussels airport heist"
+   ]
+  },
+  {
+   "answer": "Schiphol diamond heist",
+   "tier": 2,
+   "aliases": [
+    "Schiphol heist"
+   ]
+  },
+  {
+   "answer": "Zurich airport heist",
+   "tier": 2,
+   "aliases": [
+    "Zürich airport"
+   ]
+  },
+  {
+   "answer": "Brinks Rotterdam",
+   "tier": 2
+  },
+  {
+   "answer": "United California Bank",
+   "tier": 2,
+   "aliases": [
+    "United California Bank burglary"
+   ]
+  },
+  {
+   "answer": "Laguna Niguel",
+   "tier": 2
+  },
+  {
+   "answer": "Wells Fargo depot robbery",
+   "tier": 2,
+   "aliases": [
+    "Wells Fargo robbery"
+   ]
+  },
+  {
+   "answer": "Los Macheteros",
+   "tier": 2
+  },
+  {
+   "answer": "Loomis Fargo",
+   "tier": 2,
+   "aliases": [
+    "Loomis Fargo robbery",
+    "Loomis Fargo heist"
+   ]
+  },
+  {
+   "answer": "David Ghantt",
+   "tier": 2
+  },
+  {
+   "answer": "Plymouth mail truck robbery",
+   "tier": 2
+  },
+  {
+   "answer": "Sentry Armored Car",
+   "tier": 2
+  },
+  {
+   "answer": "Banco Rio",
+   "tier": 2,
+   "aliases": [
+    "Acassuso"
+   ]
+  },
+  {
+   "answer": "Acassuso bank robbery",
+   "tier": 2
+  },
+  {
+   "answer": "Bank of Tokyo",
+   "tier": 2
+  },
+  {
+   "answer": "300 million yen robbery",
+   "tier": 2,
+   "aliases": [
+    "300 Million Yen"
+   ]
+  },
+  {
+   "answer": "Fuchu robbery",
+   "tier": 2
+  },
+  {
+   "answer": "Agha Khan jewels",
+   "tier": 2
+  },
+  {
+   "answer": "Marquess of Bath",
+   "tier": 2
+  },
+  {
+   "answer": "Ashmolean",
+   "tier": 2
+  },
+  {
+   "answer": "Whitworth gallery",
+   "tier": 2
+  },
+  {
+   "answer": "Chester Beatty",
+   "tier": 2
+  },
+  {
+   "answer": "Russborough House",
+   "tier": 2
+  },
+  {
+   "answer": "Martin Cahill",
+   "tier": 2,
+   "aliases": [
+    "The General"
+   ]
+  },
+  {
+   "answer": "Gerry Hutch",
+   "tier": 2
+  },
+  {
+   "answer": "Bank of Scotland robbery",
+   "tier": 2
+  },
+  {
+   "answer": "Clydesdale Bank",
+   "tier": 2
+  },
+  {
+   "answer": "Graff Wimbledon",
+   "tier": 2
+  },
+  {
+   "answer": "Harrods robbery",
+   "tier": 2,
+   "aliases": [
+    "Harrods heist"
+   ]
+  },
+  {
+   "answer": "Tiffany heist",
+   "tier": 2
+  },
+  {
+   "answer": "Bulgari heist",
+   "tier": 2
+  },
+  {
+   "answer": "Florentine Diamond",
+   "tier": 2
+  },
+  {
+   "answer": "Dresden Green Diamond",
+   "tier": 2
+  },
+  {
+   "answer": "Irish Crown Jewels",
+   "tier": 2,
+   "aliases": [
+    "Irish crown jewels theft"
+   ]
+  },
+  {
+   "answer": "Theft of the Irish Crown Jewels",
+   "tier": 2
+  },
+  {
+   "answer": "Bührle",
+   "tier": 2,
+   "aliases": [
+    "Bührle Collection"
+   ]
+  },
+  {
+   "answer": "E.G. Bührle heist",
+   "tier": 2
+  },
+  {
+   "answer": "Zurich art heist",
+   "tier": 2
+  },
+  {
+   "answer": "Kunsthal Rotterdam heist",
+   "tier": 2
+  },
+  {
+   "answer": "Caravaggio Nativity",
+   "tier": 2,
+   "aliases": [
+    "Nativity with St Francis and St Lawrence"
+   ]
+  },
+  {
+   "answer": "Palermo Caravaggio",
+   "tier": 2
+  },
+  {
+   "answer": "Ghent Altarpiece",
+   "tier": 2,
+   "aliases": [
+    "Just Judges"
+   ]
+  },
+  {
+   "answer": "Leonardo da Vinci theft",
+   "tier": 2,
+   "aliases": [
+    "Madonna of the Yarnwinder"
+   ]
+  },
+  {
+   "answer": "Drumlanrig Castle",
+   "tier": 2
+  },
+  {
+   "answer": "Musée Marmottan",
+   "tier": 2,
+   "aliases": [
+    "Marmottan"
+   ]
+  },
+  {
+   "answer": "Impression, Sunrise",
+   "tier": 2
+  },
+  {
+   "answer": "Vienna salt cellar",
+   "tier": 2
+  },
+  {
+   "answer": "Green Vault theft",
+   "tier": 2
+  },
+  {
+   "answer": "Dresden jewel heist",
+   "tier": 2
+  },
+  {
+   "answer": "Ma Barker",
+   "tier": 2,
+   "aliases": [
+    "Barker gang",
+    "Barker-Karpis gang"
+   ]
+  },
+  {
+   "answer": "Pretty Boy Floyd",
+   "tier": 2
+  },
+  {
+   "answer": "Machine Gun Kelly",
+   "tier": 2
+  },
+  {
+   "answer": "Black Bart",
+   "tier": 2,
+   "aliases": [
+    "Charles Boles"
+   ]
+  },
+  {
+   "answer": "Dalton Gang",
+   "tier": 2,
+   "aliases": [
+    "Daltons",
+    "Coffeyville raid",
+    "Coffeyville"
+   ]
+  },
+  {
+   "answer": "Doolin-Dalton Gang",
+   "tier": 2
+  },
+  {
+   "answer": "Sam Bass",
+   "tier": 2
+  },
+  {
+   "answer": "Captain Thunderbolt",
+   "tier": 2,
+   "aliases": [
+    "Thunderbolt"
+   ]
+  },
+  {
+   "answer": "Captain Moonlite",
+   "tier": 2,
+   "aliases": [
+    "Moonlite"
+   ]
+  },
+  {
+   "answer": "Mad Dan Morgan",
+   "tier": 2,
+   "aliases": [
+    "Dan Morgan"
+   ]
+  },
+  {
+   "answer": "Bold Jack Donahue",
+   "tier": 2
+  },
+  {
+   "answer": "Martin Cash",
+   "tier": 2
+  },
+  {
+   "answer": "McIvor escort",
+   "tier": 2,
+   "aliases": [
+    "McIvor gold escort"
+   ]
+  },
+  {
+   "answer": "Ezra Norton",
+   "tier": 2
+  },
+  {
+   "answer": "Bankstown",
+   "tier": 2
+  },
+  {
+   "answer": "Sydney Brinks",
+   "tier": 2
+  },
+  {
+   "answer": "Armaguard",
+   "tier": 2,
+   "aliases": [
+    "Armaguard robbery"
+   ]
+  },
+  {
+   "answer": "Crown Casino heist",
+   "tier": 2,
+   "aliases": [
+    "Crown casino"
+   ]
+  },
+  {
+   "answer": "Lloyds Bank Baker Street",
+   "tier": 2
+  },
+  {
+   "answer": "Great Mail Robbery",
+   "tier": 2
+  },
+  {
+   "answer": "Harry Winston Paris",
+   "tier": 2
+  },
+  {
+   "answer": "Stone of Destiny 1950",
+   "tier": 2
+  },
+  {
+   "answer": "Bitfinex hack",
+   "tier": 2,
+   "aliases": [
+    "Bitfinex"
+   ]
+  },
+  {
+   "answer": "Axie Infinity",
+   "tier": 2
+  },
+  {
+   "answer": "Wormhole hack",
+   "tier": 2,
+   "aliases": [
+    "Wormhole"
+   ]
+  },
+  {
+   "answer": "Nomad hack",
+   "tier": 2
+  },
+  {
+   "answer": "Euler Finance",
+   "tier": 2
+  },
+  {
+   "answer": "DAO hack",
+   "tier": 2,
+   "aliases": [
+    "The DAO"
+   ]
+  },
+  {
+   "answer": "Brian Reader",
+   "tier": 2
+  },
+  {
+   "answer": "Central Bank of Iraq 2003",
+   "tier": 2
+  },
+  {
+   "answer": "Iraq museum",
+   "tier": 2,
+   "aliases": [
+    "National Museum of Iraq",
+    "Baghdad museum looting"
+   ]
+  },
+  {
+   "answer": "Pierre Hotel",
+   "tier": 2,
+   "aliases": [
+    "Pierre Hotel robbery"
+   ]
+  },
+  {
+   "answer": "Hotel Pierre",
+   "tier": 2
+  },
+  {
+   "answer": "Boston Brinks 1950",
+   "tier": 2
+  },
+  {
+   "answer": "Brink's 1981",
+   "tier": 2,
+   "aliases": [
+    "Brink's Nanuet",
+    "Nanuet"
+   ]
+  },
+  {
+   "answer": "Weather Underground",
+   "tier": 2
+  },
+  {
+   "answer": "United States Mint",
+   "tier": 2,
+   "aliases": [
+    "US Mint"
+   ]
+  },
+  {
+   "answer": "Denver Mint",
+   "tier": 2,
+   "aliases": [
+    "Denver Mint robbery"
+   ]
+  },
+  {
+   "answer": "Banco Central do Brasil",
+   "tier": 2
+  },
+  {
+   "answer": "Northwest Orient",
+   "tier": 2
+  },
+  {
+   "answer": "Flight 305",
+   "tier": 2
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Robbery",
+   "aliases": [
+    "Heist",
+    "Theft",
+    "Burglary",
+    "Bank robbery",
+    "Bank job",
+    "Stick-up",
+    "Hold-up",
+    "Raid",
+    "Smash and grab",
+    "Kidnapping",
+    "Fraud",
+    "Scam",
+    "Ponzi scheme"
+   ],
+   "reason": "Which one? The deep wants the heist by name."
+  }
+ ],
+ "section": "World"
+}

@@ -1,0 +1,1565 @@
+{
+ "id": "geography-greek-islands",
+ "text": "Name a Greek island.",
+ "category": "geography",
+ "flavor": "Thousands of them lie on the wine-dark sea, and the old gods still walk on some.",
+ "rules": "Any island that is part of Greece today, inhabited or not, by its English, Greek or old Italian name. Groups of islands, peninsulas and islands found only in myth don't count.",
+ "answers": [
+  {
+   "answer": "Crete",
+   "aliases": [
+    "Kriti",
+    "Krete",
+    "Creta",
+    "Candia",
+    "Kandia",
+    "Crete Island",
+    "Kreta"
+   ],
+   "tier": 1,
+   "lore": "Home of the Minoans, and in myth of the labyrinth where King Minos kept the Minotaur."
+  },
+  {
+   "answer": "Rhodes",
+   "aliases": [
+    "Rodos",
+    "Rhodos",
+    "Rodi",
+    "Rhodes Island",
+    "Roads",
+    "Rhoads"
+   ],
+   "tier": 1,
+   "lore": "Its Colossus, one of the Seven Wonders, stood for only about 54 years before an earthquake brought it down."
+  },
+  {
+   "answer": "Corfu",
+   "aliases": [
+    "Kerkyra",
+    "Kerkira",
+    "Corcyra",
+    "Corfu Island",
+    "Corfoo",
+    "Korfoo",
+    "Corfou"
+   ],
+   "tier": 1,
+   "lore": "Prince Philip was born here in 1921, at the villa of Mon Repos."
+  },
+  {
+   "answer": "Santorini",
+   "aliases": [
+    "Thira",
+    "Thera",
+    "Santorin",
+    "Santorini Island"
+   ],
+   "tier": 1,
+   "lore": "Its great bay is a flooded volcanic caldera, reshaped by a vast eruption in the Bronze Age."
+  },
+  {
+   "answer": "Mykonos",
+   "aliases": [
+    "Mikonos",
+    "Myconos",
+    "Micone",
+    "Micono",
+    "Mykonos Island"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kos",
+   "aliases": [
+    "Cos",
+    "Stanchio",
+    "Coo",
+    "Lango",
+    "Kos Island"
+   ],
+   "tier": 1,
+   "lore": "Birthplace of Hippocrates, the father of medicine."
+  },
+  {
+   "answer": "Zakynthos",
+   "aliases": [
+    "Zante",
+    "Zakinthos",
+    "Zacynthus",
+    "Zakynthos Island"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kefalonia",
+   "aliases": [
+    "Cephalonia",
+    "Kefallonia",
+    "Kefallinia",
+    "Cefalonia",
+    "Kefalonia Island"
+   ],
+   "tier": 2,
+   "lore": "The setting of the novel Captain Corelli's Mandolin."
+  },
+  {
+   "answer": "Ithaca",
+   "aliases": [
+    "Ithaki",
+    "Ithaka",
+    "Ithaca Island",
+    "Thiaki"
+   ],
+   "tier": 2,
+   "openSecret": true,
+   "lore": "Home of Odysseus in Homer's Odyssey, though some scholars argue that Homer's Ithaca was another island."
+  },
+  {
+   "answer": "Lesbos",
+   "aliases": [
+    "Lesvos",
+    "Mytilene",
+    "Mytilini",
+    "Mitilini",
+    "Metelino",
+    "Lesbos Island"
+   ],
+   "tier": 2,
+   "lore": "Home of the poet Sappho, whose island gave English the word lesbian."
+  },
+  {
+   "answer": "Naxos",
+   "aliases": [
+    "Nasso",
+    "Nixia",
+    "Naxos Island"
+   ],
+   "tier": 2,
+   "lore": "In myth, Theseus left Ariadne asleep on its shore, and the god Dionysus found her there."
+  },
+  {
+   "answer": "Paros",
+   "aliases": [
+    "Paros Island"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Skiathos",
+   "aliases": [
+    "Sciatho",
+    "Skiathos Island"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Skopelos",
+   "aliases": [
+    "Scopelo",
+    "Skopelos Island"
+   ],
+   "tier": 2,
+   "lore": "It stood in for the made-up island of Mamma Mia!, filmed here in 2007."
+  },
+  {
+   "answer": "Hydra",
+   "aliases": [
+    "Ydra",
+    "Idra",
+    "Hydra Island"
+   ],
+   "tier": 2,
+   "lore": "Private cars are banned, so donkeys and mules still do much of the carrying."
+  },
+  {
+   "answer": "Aegina",
+   "aliases": [
+    "Aigina",
+    "Egina",
+    "Aegina Island"
+   ],
+   "tier": 2,
+   "lore": "In the 1820s it was the headquarters of the temporary government of the newborn Greek state."
+  },
+  {
+   "answer": "Patmos",
+   "aliases": [
+    "Patino",
+    "Patmos Island"
+   ],
+   "tier": 2,
+   "lore": "Where John is said to have written the Book of Revelation, in a cave above the harbour."
+  },
+  {
+   "answer": "Samos",
+   "aliases": [
+    "Samos Island"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chios",
+   "aliases": [
+    "Hios",
+    "Khios",
+    "Scio",
+    "Chio",
+    "Chios Island"
+   ],
+   "tier": 2,
+   "lore": "One of several places that claim to be the birthplace of Homer."
+  },
+  {
+   "answer": "Milos",
+   "aliases": [
+    "Melos",
+    "Milo",
+    "Milos Island"
+   ],
+   "tier": 2,
+   "lore": "A farmer dug up the Venus de Milo here in 1820."
+  },
+  {
+   "answer": "Ios",
+   "aliases": [
+    "Nios",
+    "Nio",
+    "Ios Island"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lefkada",
+   "aliases": [
+    "Lefkas",
+    "Leucas",
+    "Leukas",
+    "Santa Maura",
+    "Lefkada Island"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Euboea",
+   "aliases": [
+    "Evia",
+    "Evvia",
+    "Euboia",
+    "Evvoia",
+    "Negroponte",
+    "Euboea Island"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Delos",
+   "aliases": [
+    "Dilos",
+    "Delos Island"
+   ],
+   "tier": 3,
+   "lore": "By ancient decree, no one was allowed to be born or to die there."
+  },
+  {
+   "answer": "Karpathos",
+   "aliases": [
+    "Scarpanto",
+    "Karpathos Island"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kalymnos",
+   "aliases": [
+    "Kalimnos",
+    "Calino",
+    "Calimno",
+    "Kalymnos Island"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Leros",
+   "aliases": [
+    "Leros Island"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Symi",
+   "aliases": [
+    "Simi",
+    "Symi Island"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Syros",
+   "aliases": [
+    "Siros",
+    "Syra",
+    "Syros Island"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tinos",
+   "aliases": [
+    "Tenos",
+    "Tine",
+    "Tinos Island"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Andros",
+   "aliases": [
+    "Andros Island"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sifnos",
+   "aliases": [
+    "Siphnos",
+    "Sifanto",
+    "Sifnos Island"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Amorgos",
+   "aliases": [
+    "Amorgos Island"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Paxos",
+   "aliases": [
+    "Paxoi",
+    "Paxi",
+    "Paxos Island"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kythira",
+   "aliases": [
+    "Kythera",
+    "Kithira",
+    "Cythera",
+    "Cerigo",
+    "Kythira Island",
+    "Tsirigo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Poros",
+   "aliases": [
+    "Kalaureia",
+    "Kalavria",
+    "Calauria",
+    "Sferia",
+    "Poros Island"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spetses",
+   "aliases": [
+    "Spetsai",
+    "Spezia",
+    "Spezzia",
+    "Spetses Island"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Salamis",
+   "aliases": [
+    "Salamina",
+    "Koulouri",
+    "Salamis Island"
+   ],
+   "tier": 3,
+   "lore": "In 480 BC the Greek fleet crushed the Persians in the narrow waters beside it."
+  },
+  {
+   "answer": "Lemnos",
+   "aliases": [
+    "Limnos",
+    "Stalimene",
+    "Lemnos Island"
+   ],
+   "tier": 3,
+   "lore": "In myth, Hephaestus landed here when Zeus hurled him from Olympus."
+  },
+  {
+   "answer": "Samothrace",
+   "aliases": [
+    "Samothraki",
+    "Samotracia",
+    "Samothrace Island"
+   ],
+   "tier": 3,
+   "lore": "The Winged Victory of Samothrace, now in the Louvre, was found here in 1863."
+  },
+  {
+   "answer": "Thasos",
+   "aliases": [
+    "Thassos",
+    "Taso",
+    "Thasos Island"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ikaria",
+   "aliases": [
+    "Icaria",
+    "Nikaria",
+    "Nicaria",
+    "Ikaria Island"
+   ],
+   "tier": 3,
+   "lore": "Said to be named after Icarus, who in myth fell into the sea nearby. Its people are famous for living to great ages."
+  },
+  {
+   "answer": "Alonissos",
+   "aliases": [
+    "Alonnisos",
+    "Alonisos",
+    "Alonnissos",
+    "Alonissos Island"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Skyros",
+   "aliases": [
+    "Skiros",
+    "Scyros",
+    "Sciro",
+    "Skyros Island"
+   ],
+   "tier": 3,
+   "lore": "The poet Rupert Brooke is buried here in an olive grove. He died on a ship offshore in 1915."
+  },
+  {
+   "answer": "Tilos",
+   "aliases": [
+    "Telos",
+    "Piscopi",
+    "Tilos Island"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nisyros",
+   "aliases": [
+    "Nisiros",
+    "Nisiro",
+    "Nisyros Island"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Astypalaia",
+   "aliases": [
+    "Astypalea",
+    "Astipalea",
+    "Astipalaia",
+    "Stampalia",
+    "Astypalaia Island"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kasos",
+   "aliases": [
+    "Kassos",
+    "Caso",
+    "Kasos Island"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Halki",
+   "aliases": [
+    "Chalki",
+    "Khalki",
+    "Calchi",
+    "Halki Island",
+    "Chalce"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kastellorizo",
+   "aliases": [
+    "Megisti",
+    "Castellorizo",
+    "Kastelorizo",
+    "Castelrosso",
+    "Kastellorizo Island",
+    "Kazzie",
+    "Cazzie",
+    "Castelorizo"
+   ],
+   "tier": 4,
+   "lore": "The easternmost inhabited island of Greece, barely 2 km from the Turkish coast."
+  },
+  {
+   "answer": "Lipsi",
+   "aliases": [
+    "Leipsoi",
+    "Lipsoi",
+    "Lisso",
+    "Lipsi Island"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Serifos",
+   "aliases": [
+    "Seriphos",
+    "Serfanto",
+    "Serfino",
+    "Serifos Island"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kea",
+   "aliases": [
+    "Keos",
+    "Tzia",
+    "Zea",
+    "Zia",
+    "Kea Island"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kythnos",
+   "aliases": [
+    "Kithnos",
+    "Thermia",
+    "Kythnos Island"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Folegandros",
+   "aliases": [
+    "Pholegandros",
+    "Policandro",
+    "Folegandros Island"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sikinos",
+   "aliases": [
+    "Sikinos Island"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Antiparos",
+   "aliases": [
+    "Antiparos Island"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Anafi",
+   "aliases": [
+    "Anaphe",
+    "Namfio",
+    "Nanfio",
+    "Anafi Island"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kimolos",
+   "aliases": [
+    "Argentiera",
+    "Kimolos Island"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Koufonisia",
+   "aliases": [
+    "Koufonisi",
+    "Koufonissia",
+    "Ano Koufonisi",
+    "Kato Koufonisi",
+    "Koufonisia Island"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Schinoussa",
+   "aliases": [
+    "Schoinoussa",
+    "Schinousa",
+    "Schinoussa Island"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Iraklia",
+   "aliases": [
+    "Irakleia",
+    "Iraklia Island"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Donoussa",
+   "aliases": [
+    "Donousa",
+    "Donoussa Island"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Thirasia",
+   "aliases": [
+    "Therasia",
+    "Thirasia Island"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nea Kameni",
+   "aliases": [
+    "Kameni",
+    "Nea Kameni Island"
+   ],
+   "tier": 4,
+   "lore": "A young volcano in Santorini's bay, built by eruptions that began in 1707."
+  },
+  {
+   "answer": "Antipaxos",
+   "aliases": [
+    "Antipaxoi",
+    "Antipaxi",
+    "Antipaxos Island"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Meganisi",
+   "aliases": [
+    "Meganisi Island"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Skorpios",
+   "aliases": [
+    "Skorpios Island"
+   ],
+   "tier": 4,
+   "lore": "Aristotle Onassis's private island, where he married Jacqueline Kennedy in 1968."
+  },
+  {
+   "answer": "Pontikonisi",
+   "aliases": [
+    "Mouse Island",
+    "Pontikonisi Island"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Agistri",
+   "aliases": [
+    "Angistri",
+    "Agistri Island"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Psara",
+   "aliases": [
+    "Psara Island"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Oinousses",
+   "aliases": [
+    "Inousses",
+    "Oinouses",
+    "Oinoussai",
+    "Oinousses Island"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fournoi",
+   "aliases": [
+    "Fourni",
+    "Fournoi Korseon",
+    "Fournoi Island"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Spinalonga",
+   "aliases": [
+    "Kalydon",
+    "Spinalonga Island"
+   ],
+   "tier": 4,
+   "lore": "A leper colony until 1957, one of the last in Europe."
+  },
+  {
+   "answer": "Elafonisos",
+   "aliases": [
+    "Elafonissos",
+    "Elafonisos Island"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Elafonisi",
+   "aliases": [
+    "Elafonissi",
+    "Elafonisi Island"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gramvousa",
+   "aliases": [
+    "Gramvoussa",
+    "Gramvousa Island"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Chrysi",
+   "aliases": [
+    "Chrissi",
+    "Gaidouronisi",
+    "Chrysi Island"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ammouliani",
+   "aliases": [
+    "Amouliani",
+    "Ammouliani Island"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Monemvasia",
+   "aliases": [
+    "Malvasia",
+    "Monemvasia Island"
+   ],
+   "tier": 4,
+   "lore": "A rock island tied to the mainland by a causeway. Its name means 'single entrance'."
+  },
+  {
+   "answer": "Telendos",
+   "aliases": [
+    "Telendos Island"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pserimos",
+   "aliases": [
+    "Pserimos Island"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Agathonisi",
+   "aliases": [
+    "Agathonissi",
+    "Agathonisi Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Arki",
+   "aliases": [
+    "Arkoi",
+    "Arki Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Marathi",
+   "aliases": [
+    "Marathi Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gyali",
+   "aliases": [
+    "Giali",
+    "Gyali Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Saria",
+   "aliases": [
+    "Saria Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kinaros",
+   "aliases": [
+    "Kinaros Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Levitha",
+   "aliases": [
+    "Levitha Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Farmakonisi",
+   "aliases": [
+    "Pharmakonisi",
+    "Pharmacusa",
+    "Farmakonisi Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ro",
+   "aliases": [
+    "Rho",
+    "Ro Island"
+   ],
+   "tier": 5,
+   "lore": "For decades its only resident, the Lady of Ro, raised the Greek flag there every day until her death in 1982."
+  },
+  {
+   "answer": "Polyaigos",
+   "aliases": [
+    "Polyegos",
+    "Polyaegos",
+    "Polyaigos Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gyaros",
+   "aliases": [
+    "Giaros",
+    "Gyaros Island"
+   ],
+   "tier": 5,
+   "lore": "Political prisoners were exiled here, most recently under the junta, until 1974."
+  },
+  {
+   "answer": "Rineia",
+   "aliases": [
+    "Rhenea",
+    "Rheneia",
+    "Rinia",
+    "Rineia Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Despotiko",
+   "aliases": [
+    "Despotiko Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Keros",
+   "aliases": [
+    "Keros Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Antimilos",
+   "aliases": [
+    "Antimilos Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Palea Kameni",
+   "aliases": [
+    "Palaia Kameni",
+    "Palea Kameni Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Makronisos",
+   "aliases": [
+    "Makronissos",
+    "Makronisi",
+    "Makronisos Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Psyttaleia",
+   "aliases": [
+    "Psyttalia",
+    "Psyttaleia Island"
+   ],
+   "tier": 5,
+   "lore": "At the Battle of Salamis in 480 BC, the Persian troops who had landed here were killed to a man."
+  },
+  {
+   "answer": "Dokos",
+   "aliases": [
+    "Dokos Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spetsopoula",
+   "aliases": [
+    "Spetsopoula Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kalamos",
+   "aliases": [
+    "Kalamos Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kastos",
+   "aliases": [
+    "Kastos Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ereikoussa",
+   "aliases": [
+    "Erikousa",
+    "Erikoussa",
+    "Ereikoussa Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Othonoi",
+   "aliases": [
+    "Othoni",
+    "Othonoi Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mathraki",
+   "aliases": [
+    "Mathraki Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vido",
+   "aliases": [
+    "Vido Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Marathonisi",
+   "aliases": [
+    "Turtle Island",
+    "Marathonisi Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Strofades",
+   "aliases": [
+    "Strophades",
+    "Strofades Island"
+   ],
+   "tier": 5,
+   "lore": "In Virgil's Aeneid, the Harpies make their home here."
+  },
+  {
+   "answer": "Sapientza",
+   "aliases": [
+    "Sapientza Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sfaktiria",
+   "aliases": [
+    "Sphacteria",
+    "Sphakteria",
+    "Sfaktiria Island"
+   ],
+   "tier": 5,
+   "lore": "In 425 BC Athens trapped a Spartan force here and took the survivors prisoner, to the shock of all Greece."
+  },
+  {
+   "answer": "Dia",
+   "aliases": [
+    "Dia Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Agios Efstratios",
+   "aliases": [
+    "Agios Evstratios",
+    "Ai Stratis",
+    "Saint Eustratius",
+    "Agios Efstratios Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Thymaina",
+   "aliases": [
+    "Thymaina Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kyra Panagia",
+   "aliases": [
+    "Pelagonisi",
+    "Kyra Panagia Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gioura",
+   "aliases": [
+    "Giaoura",
+    "Youra",
+    "Gioura Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Peristera",
+   "aliases": [
+    "Peristera Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Skantzoura",
+   "aliases": [
+    "Skantzoura Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Piperi",
+   "aliases": [
+    "Piperi Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Trizonia",
+   "aliases": [
+    "Trizonia Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Palaio Trikeri",
+   "aliases": [
+    "Trikeri",
+    "Palaio Trikeri Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Diaporos",
+   "aliases": [
+    "Diaporos Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aitoliko",
+   "aliases": [
+    "Aitoliko Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aspronisi",
+   "aliases": [
+    "Aspronisi Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Antipsara",
+   "aliases": [
+    "Antipsara Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Oxeia",
+   "aliases": [
+    "Oxia",
+    "Oxeia Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pseira",
+   "aliases": [
+    "Pseira Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kranai",
+   "aliases": [
+    "Cranae",
+    "Kranai Island"
+   ],
+   "tier": 5,
+   "lore": "Legend says Paris and Helen spent their first night together here, as they fled to Troy."
+  },
+  {
+   "answer": "Gavdopoula",
+   "aliases": [
+    "Gavdopoula Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Patroklos",
+   "aliases": [
+    "Patroklos Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fleves",
+   "aliases": [
+    "Fleves Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Strongyli",
+   "aliases": [
+    "Strongyli Megistis",
+    "Ypsili"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Alimia",
+   "tier": 5
+  },
+  {
+   "answer": "Tsougria",
+   "tier": 5
+  },
+  {
+   "answer": "Psathoura",
+   "tier": 5
+  },
+  {
+   "answer": "Skyropoula",
+   "tier": 5
+  },
+  {
+   "answer": "Atokos",
+   "tier": 5
+  },
+  {
+   "answer": "Arkoudi",
+   "tier": 5
+  },
+  {
+   "answer": "Madouri",
+   "tier": 5
+  },
+  {
+   "answer": "Petalas",
+   "tier": 5
+  },
+  {
+   "answer": "Schiza",
+   "tier": 5
+  },
+  {
+   "answer": "Moni",
+   "aliases": [
+    "Moni Aiginas"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Paximadia",
+   "tier": 5
+  },
+  {
+   "answer": "Souda",
+   "tier": 5
+  },
+  {
+   "answer": "Mochlos",
+   "tier": 5
+  },
+  {
+   "answer": "Bourtzi",
+   "tier": 5
+  },
+  {
+   "answer": "Ioannina Island",
+   "aliases": [
+    "Nisi Ioanninon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Agios Achilleios",
+   "tier": 5
+  },
+  {
+   "answer": "Gavdos",
+   "aliases": [
+    "Gavdhos",
+    "Gaudos",
+    "Gotzo",
+    "Gavdos Island"
+   ],
+   "tier": 6,
+   "lore": "The southernmost island of Greece and of all Europe. Only 142 people lived there at the 2021 census."
+  },
+  {
+   "answer": "Antikythera",
+   "aliases": [
+    "Antikythira",
+    "Antikithira",
+    "Cerigotto",
+    "Antikythera Island"
+   ],
+   "tier": 6,
+   "lore": "Sponge divers found an ancient wreck off its shore in 1900. In it lay the Antikythera mechanism, a geared calculator over 2,000 years old."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Cyprus",
+   "aliases": [
+    "Ayia Napa",
+    "Limassol",
+    "Larnaca"
+   ],
+   "reason": "An island country of its own, though most of its people speak Greek."
+  },
+  {
+   "answer": "Malta",
+   "aliases": [
+    "Gozo",
+    "Comino"
+   ],
+   "reason": "Maltese, not Greek."
+  },
+  {
+   "answer": "Sicily",
+   "aliases": [
+    "Sicilia"
+   ],
+   "reason": "Italian, though Greeks settled it in ancient times."
+  },
+  {
+   "answer": "Sardinia",
+   "aliases": [
+    "Sardegna",
+    "Capri",
+    "Ischia",
+    "Elba",
+    "Stromboli",
+    "Lampedusa",
+    "Lipari",
+    "Pantelleria"
+   ],
+   "reason": "Italian, not Greek."
+  },
+  {
+   "answer": "Corsica",
+   "aliases": [
+    "Corse"
+   ],
+   "reason": "French, not Greek."
+  },
+  {
+   "answer": "Majorca",
+   "aliases": [
+    "Mallorca",
+    "Minorca",
+    "Menorca",
+    "Ibiza",
+    "Formentera",
+    "Tenerife",
+    "Lanzarote",
+    "Gran Canaria"
+   ],
+   "reason": "Spanish, not Greek."
+  },
+  {
+   "answer": "Imbros",
+   "aliases": [
+    "Imvros",
+    "Gökçeada"
+   ],
+   "reason": "Imbros has been Turkish since 1923, and is now called Gökçeada."
+  },
+  {
+   "answer": "Tenedos",
+   "aliases": [
+    "Bozcaada"
+   ],
+   "reason": "Tenedos has been Turkish since 1923, and is now called Bozcaada."
+  },
+  {
+   "answer": "Prinkipo",
+   "aliases": [
+    "Büyükada",
+    "Princes' Islands"
+   ],
+   "reason": "The Princes' Islands, off Istanbul, are Turkish."
+  },
+  {
+   "answer": "Peloponnese",
+   "aliases": [
+    "Peloponnesus",
+    "Peloponnisos",
+    "Morea"
+   ],
+   "reason": "A peninsula. The Corinth Canal cut it off in 1893, but it isn't counted as an island."
+  },
+  {
+   "answer": "Mount Athos",
+   "aliases": [
+    "Athos",
+    "Agion Oros",
+    "Holy Mountain"
+   ],
+   "reason": "A peninsula of monasteries, not an island."
+  },
+  {
+   "answer": "Halkidiki",
+   "aliases": [
+    "Chalkidiki",
+    "Chalcidice",
+    "Kassandra",
+    "Sithonia",
+    "Pelion",
+    "Mani",
+    "Attica"
+   ],
+   "reason": "A peninsula of the mainland, not an island."
+  },
+  {
+   "answer": "Kavos",
+   "aliases": [
+    "Malia",
+    "Oia",
+    "Faliraki",
+    "Chania",
+    "Rethymno",
+    "Hersonissos",
+    "Elounda",
+    "Laganas",
+    "Rhodes Town",
+    "Corfu Town",
+    "Kos Town",
+    "Mykonos Town",
+    "Zakynthos Town",
+    "Agios Nikolaos",
+    "Argostoli",
+    "Paleokastritsa",
+    "Kardamena",
+    "Sidari",
+    "Kassiopi",
+    "Parikia"
+   ],
+   "reason": "A town on a Greek island, not an island of its own."
+  },
+  {
+   "answer": "Heraklion",
+   "aliases": [
+    "Iraklio",
+    "Iraklion",
+    "Heraklio"
+   ],
+   "reason": "The biggest city on Crete, not an island of its own."
+  },
+  {
+   "answer": "Atlantis",
+   "reason": "A legend told by Plato. Some say the eruption of Santorini inspired it."
+  },
+  {
+   "answer": "Ogygia",
+   "reason": "Calypso's island in the Odyssey. No one knows where it was."
+  },
+  {
+   "answer": "Aeaea",
+   "reason": "Circe's island in the Odyssey. No one knows where it was."
+  },
+  {
+   "answer": "Scheria",
+   "reason": "The Phaeacians' island in the Odyssey. Some think it was Corfu."
+  },
+  {
+   "answer": "Kalokairi",
+   "aliases": [
+    "Mamma Mia island",
+    "Mamma Mia"
+   ],
+   "reason": "Made up for Mamma Mia! The film was shot on Skopelos and Skiathos."
+  },
+  {
+   "answer": "Cyclades",
+   "aliases": [
+    "Dodecanese",
+    "Ionian Islands",
+    "Sporades",
+    "Northern Sporades",
+    "Saronic Islands",
+    "Argo-Saronic Islands",
+    "Aegean Islands",
+    "North Aegean Islands",
+    "Small Cyclades",
+    "Lesser Cyclades",
+    "Heptanese",
+    "Diapontia Islands",
+    "Greek Islands"
+   ],
+   "reason": "A group of islands. Name one of them."
+  },
+  {
+   "answer": "Rhode Island",
+   "reason": "A US state, though its name may have come from a Greek island."
+  },
+  {
+   "answer": "Easter Island",
+   "aliases": [
+    "Rapa Nui"
+   ],
+   "reason": "Chilean, far out in the Pacific."
+  },
+  {
+   "answer": "Aegean Sea",
+   "aliases": [
+    "Ionian Sea",
+    "Libyan Sea",
+    "Cretan Sea"
+   ],
+   "reason": "A sea, not an island."
+  },
+  {
+   "answer": "Athens",
+   "aliases": [
+    "Thessaloniki",
+    "Nafplio",
+    "Meteora",
+    "Olympus",
+    "Mount Olympus",
+    "Delphi",
+    "Corinth",
+    "Olympia",
+    "Mycenae",
+    "Piraeus",
+    "Kalamata",
+    "Thermopylae",
+    "Epidaurus",
+    "Macedonia",
+    "Thessaly"
+   ],
+   "reason": "On the mainland. The deep wants an island."
+  },
+  {
+   "answer": "Navagio",
+   "aliases": [
+    "Navagio Beach",
+    "Shipwreck Beach",
+    "Shipwreck Cove",
+    "Myrtos Beach",
+    "Paradise Beach",
+    "Super Paradise",
+    "Porto Katsiki",
+    "Sarakiniko",
+    "Samaria Gorge"
+   ],
+   "reason": "A famous sight on a Greek island, not an island of its own."
+  },
+  {
+   "answer": "Hawaii",
+   "aliases": [
+    "Tasmania",
+    "Maldives",
+    "Bora Bora",
+    "Tahiti",
+    "Phuket",
+    "Jamaica",
+    "Iceland",
+    "Manhattan"
+   ],
+   "reason": "An island, but a long way from Greece."
+  },
+  {
+   "answer": "Themyscira",
+   "aliases": [
+    "Paradise Island"
+   ],
+   "reason": "Fiction: the island of Wonder Woman and her Amazons."
+  }
+ ],
+ "decoys": [
+  "Paris",
+  "Samoa",
+  "Syria",
+  "Regina",
+  "Vigo",
+  "Argentina",
+  "Malaysia",
+  "Catalonia",
+  "Korea",
+  "Kangaroo Island",
+  "Kish Island",
+  "Amelia Island",
+  "Bear Island",
+  "Devon Island",
+  "Chiloé Island",
+  "Marajó Island"
+ ],
+ "section": "World"
+}

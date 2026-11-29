@@ -1,0 +1,329 @@
+{
+ "id": "languages-languages-of-india",
+ "text": "Name a language spoken in India.",
+ "category": "language",
+ "flavor": "Twenty-two official languages and hundreds more. The deep hears them all on the monsoon winds.",
+ "rules": "Any language with many speakers in India, official or not, by its usual English name.",
+ "answers": [
+  {
+   "answer": "Hindi",
+   "tier": 1
+  },
+  {
+   "answer": "English",
+   "tier": 1
+  },
+  {
+   "answer": "Bengali",
+   "aliases": [
+    "Bangla"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tamil",
+   "tier": 1
+  },
+  {
+   "answer": "Urdu",
+   "tier": 1
+  },
+  {
+   "answer": "Punjabi",
+   "aliases": [
+    "Panjabi"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Telugu",
+   "tier": 2
+  },
+  {
+   "answer": "Marathi",
+   "tier": 2
+  },
+  {
+   "answer": "Gujarati",
+   "tier": 2
+  },
+  {
+   "answer": "Kannada",
+   "tier": 2
+  },
+  {
+   "answer": "Malayalam",
+   "tier": 2
+  },
+  {
+   "answer": "Sanskrit",
+   "tier": 2
+  },
+  {
+   "answer": "Odia",
+   "aliases": [
+    "Oriya"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Assamese",
+   "tier": 2
+  },
+  {
+   "answer": "Kashmiri",
+   "tier": 2
+  },
+  {
+   "answer": "Konkani",
+   "tier": 2
+  },
+  {
+   "answer": "Nepali",
+   "tier": 2
+  },
+  {
+   "answer": "Sindhi",
+   "tier": 2
+  },
+  {
+   "answer": "Manipuri",
+   "aliases": [
+    "Meitei"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Maithili",
+   "tier": 2
+  },
+  {
+   "answer": "Bodo",
+   "tier": 3
+  },
+  {
+   "answer": "Dogri",
+   "tier": 3
+  },
+  {
+   "answer": "Santali",
+   "tier": 3
+  },
+  {
+   "answer": "Bhojpuri",
+   "tier": 3
+  },
+  {
+   "answer": "Rajasthani",
+   "aliases": [
+    "Marwari"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tulu",
+   "tier": 3
+  },
+  {
+   "answer": "Kodava",
+   "tier": 3
+  },
+  {
+   "answer": "Garhwali",
+   "aliases": [
+    "Kumaoni"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Awadhi",
+   "tier": 3
+  },
+  {
+   "answer": "Magahi",
+   "tier": 3
+  },
+  {
+   "answer": "Chhattisgarhi",
+   "tier": 3
+  },
+  {
+   "answer": "Haryanvi",
+   "tier": 3
+  },
+  {
+   "answer": "Bundeli",
+   "tier": 3
+  },
+  {
+   "answer": "Gondi",
+   "tier": 3
+  },
+  {
+   "answer": "Khasi",
+   "tier": 3
+  },
+  {
+   "answer": "Garo",
+   "tier": 3
+  },
+  {
+   "answer": "Mizo",
+   "tier": 3
+  },
+  {
+   "answer": "Nagamese",
+   "tier": 3
+  },
+  {
+   "answer": "Ladakhi",
+   "tier": 3
+  },
+  {
+   "answer": "Tibetan",
+   "tier": 3
+  },
+  {
+   "answer": "Lepcha",
+   "tier": 3
+  },
+  {
+   "answer": "Sikkimese",
+   "aliases": [
+    "Bhutia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kokborok",
+   "tier": 3
+  },
+  {
+   "answer": "Bhili",
+   "aliases": [
+    "Bhil"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ho",
+   "tier": 3
+  },
+  {
+   "answer": "Mundari",
+   "tier": 3
+  },
+  {
+   "answer": "Kurukh",
+   "tier": 4
+  },
+  {
+   "answer": "Sora",
+   "tier": 4
+  },
+  {
+   "answer": "Toda",
+   "tier": 4
+  },
+  {
+   "answer": "Badaga",
+   "tier": 4
+  },
+  {
+   "answer": "Pali",
+   "tier": 4
+  },
+  {
+   "answer": "Prakrit",
+   "tier": 4
+  },
+  {
+   "answer": "Hindustani",
+   "tier": 4
+  },
+  {
+   "answer": "Hinglish",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A mix of Hindi and English, spoken everywhere. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Portuguese",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Still spoken by a few in Goa. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "French",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Still heard in Puducherry. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Persian",
+   "aliases": [
+    "Farsi"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Once the court language of the Mughals. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Arabic",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Used in religious life by many. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Sinhala",
+   "aliases": [
+    "Sinhalese"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Mostly in Sri Lanka, next door. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Indian Sign Language",
+   "tier": 4
+  },
+  {
+   "answer": "Great Andamanese",
+   "aliases": [
+    "Jeru"
+   ],
+   "tier": 6,
+   "lore": "Once the tongues of the Great Andamanese people, they now have only a handful of speakers. One language, Bo, died with its last speaker in 2010."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Indian",
+   "aliases": [
+    "Indian language",
+    "Dravidian",
+    "Indo-Aryan"
+   ],
+   "reason": "Which language? The deep wants a name."
+  }
+ ],
+ "section": "World languages"
+}

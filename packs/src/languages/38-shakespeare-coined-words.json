@@ -1,0 +1,1506 @@
+{
+ "id": "languages-shakespeare-coined-words",
+ "text": "Name a word or phrase that Shakespeare coined or made famous.",
+ "category": "language",
+ "flavor": "The bard gave us bedroom, swagger and a wild-goose chase. The deep gave him a shipwreck or two.",
+ "rules": "Any word or phrase first recorded in, or made famous by, Shakespeare's plays and poems.",
+ "answers": [
+  {
+   "answer": "To be or not to be",
+   "aliases": [
+    "To be or not to be that is the question",
+    "That is the question"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Break the ice",
+   "aliases": [
+    "Breaking the ice",
+    "Broke the ice",
+    "Ice breaker"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Wild-goose chase",
+   "tier": 1
+  },
+  {
+   "answer": "All that glitters is not gold",
+   "aliases": [
+    "All that glisters is not gold",
+    "All that glitters isn't gold",
+    "Not all that glitters is gold",
+    "All that glistens is not gold"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Green-eyed monster",
+   "aliases": [
+    "Green with envy",
+    "Jealousy is the green-eyed monster"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bedroom",
+   "tier": 2
+  },
+  {
+   "answer": "Swagger",
+   "aliases": [
+    "Swaggering"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lonely",
+   "aliases": [
+    "Loneliness"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eyeball",
+   "tier": 2
+  },
+  {
+   "answer": "Fashionable",
+   "tier": 2
+  },
+  {
+   "answer": "Gossip",
+   "aliases": [
+    "Gossiping"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Assassination",
+   "aliases": [
+    "Assassinate"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bandit",
+   "tier": 2
+  },
+  {
+   "answer": "Puking",
+   "aliases": [
+    "Puke"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zany",
+   "tier": 2
+  },
+  {
+   "answer": "Laughable",
+   "tier": 2
+  },
+  {
+   "answer": "Majestic",
+   "tier": 2
+  },
+  {
+   "answer": "Obscene",
+   "tier": 2
+  },
+  {
+   "answer": "Gloomy",
+   "tier": 2
+  },
+  {
+   "answer": "Hint",
+   "tier": 2
+  },
+  {
+   "answer": "Dauntless",
+   "tier": 2
+  },
+  {
+   "answer": "Domineering",
+   "tier": 2
+  },
+  {
+   "answer": "Excitement",
+   "tier": 2
+  },
+  {
+   "answer": "Fancy-free",
+   "tier": 2
+  },
+  {
+   "answer": "Lacklustre",
+   "aliases": [
+    "Lackluster"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Leapfrog",
+   "tier": 2
+  },
+  {
+   "answer": "Moonbeam",
+   "tier": 2
+  },
+  {
+   "answer": "Multitudinous",
+   "tier": 2
+  },
+  {
+   "answer": "Outbreak",
+   "tier": 2
+  },
+  {
+   "answer": "Premeditated",
+   "tier": 2
+  },
+  {
+   "answer": "Radiance",
+   "tier": 2
+  },
+  {
+   "answer": "Bloodstained",
+   "tier": 2
+  },
+  {
+   "answer": "Countless",
+   "tier": 2
+  },
+  {
+   "answer": "Critic",
+   "tier": 2
+  },
+  {
+   "answer": "Dishearten",
+   "aliases": [
+    "Disheartened",
+    "Disheartening"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Elbow",
+   "tier": 3
+  },
+  {
+   "answer": "Generous",
+   "tier": 3
+  },
+  {
+   "answer": "Hobnob",
+   "aliases": [
+    "Hobnobbing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Inaudible",
+   "tier": 3
+  },
+  {
+   "answer": "Madcap",
+   "tier": 3
+  },
+  {
+   "answer": "Mimic",
+   "tier": 3
+  },
+  {
+   "answer": "Negotiate",
+   "tier": 3
+  },
+  {
+   "answer": "Rant",
+   "tier": 3
+  },
+  {
+   "answer": "Scuffle",
+   "tier": 3
+  },
+  {
+   "answer": "Skim milk",
+   "aliases": [
+    "Skimmed milk"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Torture",
+   "tier": 3
+  },
+  {
+   "answer": "Uncomfortable",
+   "tier": 3
+  },
+  {
+   "answer": "Unreal",
+   "tier": 3
+  },
+  {
+   "answer": "Worthless",
+   "tier": 3
+  },
+  {
+   "answer": "Addiction",
+   "tier": 3
+  },
+  {
+   "answer": "Arch-villain",
+   "tier": 3
+  },
+  {
+   "answer": "Champion",
+   "tier": 3
+  },
+  {
+   "answer": "Cold-blooded",
+   "tier": 3
+  },
+  {
+   "answer": "Bated breath",
+   "aliases": [
+    "With bated breath",
+    "Baited breath"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Heart of gold",
+   "tier": 3
+  },
+  {
+   "answer": "Fair play",
+   "tier": 3
+  },
+  {
+   "answer": "Foul play",
+   "tier": 3
+  },
+  {
+   "answer": "Good riddance",
+   "tier": 3
+  },
+  {
+   "answer": "In a pickle",
+   "aliases": [
+    "Pickle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Set your teeth on edge",
+   "tier": 3
+  },
+  {
+   "answer": "Too much of a good thing",
+   "tier": 3
+  },
+  {
+   "answer": "Love is blind",
+   "tier": 3
+  },
+  {
+   "answer": "Wear your heart on your sleeve",
+   "aliases": [
+    "Heart on your sleeve",
+    "Heart on my sleeve",
+    "Wear my heart upon my sleeve"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vanish into thin air",
+   "aliases": [
+    "Into thin air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dead as a doornail",
+   "tier": 3
+  },
+  {
+   "answer": "Kill with kindness",
+   "aliases": [
+    "Kill them with kindness",
+    "Killing with kindness"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Laughing stock",
+   "tier": 3
+  },
+  {
+   "answer": "One fell swoop",
+   "aliases": [
+    "In one fell swoop"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brave new world",
+   "aliases": [
+    "O brave new world"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Forever and a day",
+   "tier": 3
+  },
+  {
+   "answer": "Neither here nor there",
+   "tier": 3
+  },
+  {
+   "answer": "Off with his head",
+   "aliases": [
+    "Off with her head",
+    "Off with their heads"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Knock knock! Who's there?",
+   "aliases": [
+    "Knock knock"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The world's your oyster",
+   "aliases": [
+    "The world is your oyster",
+    "The world is mine oyster"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sorry sight",
+   "tier": 3
+  },
+  {
+   "answer": "Seen better days",
+   "aliases": [
+    "Have seen better days",
+    "We have seen better days"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lie low",
+   "tier": 3
+  },
+  {
+   "answer": "Elbow room",
+   "tier": 3
+  },
+  {
+   "answer": "Fight fire with fire",
+   "aliases": [
+    "Fight fire"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eaten out of house and home",
+   "aliases": [
+    "Eat out of house and home",
+    "Out of house and home"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fair is foul",
+   "aliases": [
+    "Fair is foul and foul is fair"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Something wicked this way comes",
+   "aliases": [
+    "By the pricking of my thumbs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Star-crossed lovers",
+   "aliases": [
+    "Star-crossed",
+    "A pair of star-crossed lovers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "What's in a name",
+   "tier": 3
+  },
+  {
+   "answer": "A rose by any other name",
+   "aliases": [
+    "A rose by any other name would smell as sweet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Parting is such sweet sorrow",
+   "aliases": [
+    "Sweet sorrow"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Et tu, Brute",
+   "aliases": [
+    "Et tu Brutus",
+    "And you, Brutus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Beware the Ides of March",
+   "aliases": [
+    "Ides of March"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Friends, Romans, countrymen",
+   "aliases": [
+    "Lend me your ears"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Now is the winter of our discontent",
+   "aliases": [
+    "Winter of discontent",
+    "The winter of our discontent"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "A horse, a horse, my kingdom for a horse",
+   "aliases": [
+    "My kingdom for a horse"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Double, double toil and trouble",
+   "aliases": [
+    "Toil and trouble",
+    "Hubble bubble toil and trouble"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Out, damned spot",
+   "tier": 4
+  },
+  {
+   "answer": "Exit, pursued by a bear",
+   "tier": 4
+  },
+  {
+   "answer": "The lady doth protest too much",
+   "aliases": [
+    "The lady doth protest too much, methinks",
+    "Methinks the lady doth protest too much",
+    "Doth protest too much",
+    "Protest too much"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Brevity is the soul of wit",
+   "tier": 4
+  },
+  {
+   "answer": "Method in the madness",
+   "aliases": [
+    "Method in my madness",
+    "Method to the madness",
+    "Method to my madness",
+    "There's method in it"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Something is rotten in the state of Denmark",
+   "aliases": [
+    "Something's rotten in Denmark",
+    "Rotten in the state of Denmark"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Alas, poor Yorick",
+   "aliases": [
+    "I knew him well",
+    "Alas poor Yorick I knew him well"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Full fathom five",
+   "tier": 4
+  },
+  {
+   "answer": "Sea change",
+   "tier": 4
+  },
+  {
+   "answer": "Such stuff as dreams are made on",
+   "aliases": [
+    "Such stuff as dreams are made of",
+    "The stuff dreams are made of"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Salad days",
+   "tier": 4
+  },
+  {
+   "answer": "The be-all and the end-all",
+   "aliases": [
+    "Be-all and end-all"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Primrose path",
+   "tier": 4
+  },
+  {
+   "answer": "Pomp and circumstance",
+   "tier": 4
+  },
+  {
+   "answer": "Milk of human kindness",
+   "tier": 4
+  },
+  {
+   "answer": "Cruel to be kind",
+   "tier": 4
+  },
+  {
+   "answer": "Honorificabilitudinitatibus",
+   "tier": 6,
+   "lore": "The longest word in Shakespeare, said by Costard in Love's Labour's Lost. It means the state of being able to achieve honours."
+  },
+  {
+   "answer": "Amazement",
+   "tier": 2
+  },
+  {
+   "answer": "Bedazzled",
+   "tier": 2,
+   "aliases": [
+    "Bedazzle"
+   ]
+  },
+  {
+   "answer": "Belongings",
+   "tier": 2
+  },
+  {
+   "answer": "Cater",
+   "tier": 2,
+   "aliases": [
+    "Caterwaul"
+   ]
+  },
+  {
+   "answer": "Compromise",
+   "tier": 2
+  },
+  {
+   "answer": "Courtship",
+   "tier": 2
+  },
+  {
+   "answer": "Dewdrop",
+   "tier": 2
+  },
+  {
+   "answer": "Dexterously",
+   "tier": 2
+  },
+  {
+   "answer": "Downstairs",
+   "tier": 2
+  },
+  {
+   "answer": "Employer",
+   "tier": 2
+  },
+  {
+   "answer": "Engagements",
+   "tier": 2
+  },
+  {
+   "answer": "Enrapt",
+   "tier": 2
+  },
+  {
+   "answer": "Epileptic",
+   "tier": 2
+  },
+  {
+   "answer": "Equivocal",
+   "tier": 2
+  },
+  {
+   "answer": "Eventful",
+   "tier": 2
+  },
+  {
+   "answer": "Exposure",
+   "tier": 2
+  },
+  {
+   "answer": "Fitful",
+   "tier": 2
+  },
+  {
+   "answer": "Flawed",
+   "tier": 2
+  },
+  {
+   "answer": "Frugal",
+   "tier": 2
+  },
+  {
+   "answer": "Gnarled",
+   "tier": 2
+  },
+  {
+   "answer": "Grovel",
+   "tier": 2
+  },
+  {
+   "answer": "Gust",
+   "tier": 2
+  },
+  {
+   "answer": "Hot-blooded",
+   "tier": 2
+  },
+  {
+   "answer": "Hunchbacked",
+   "tier": 2
+  },
+  {
+   "answer": "Impartial",
+   "tier": 2
+  },
+  {
+   "answer": "Inauspicious",
+   "tier": 2
+  },
+  {
+   "answer": "Indistinguishable",
+   "tier": 2
+  },
+  {
+   "answer": "Invulnerable",
+   "tier": 2
+  },
+  {
+   "answer": "Jaded",
+   "tier": 2
+  },
+  {
+   "answer": "Label",
+   "tier": 2
+  },
+  {
+   "answer": "Luggage",
+   "tier": 2
+  },
+  {
+   "answer": "Manager",
+   "tier": 2
+  },
+  {
+   "answer": "Marketable",
+   "tier": 2
+  },
+  {
+   "answer": "Misplaced",
+   "tier": 2
+  },
+  {
+   "answer": "Mountaineer",
+   "tier": 2
+  },
+  {
+   "answer": "Noiseless",
+   "tier": 2
+  },
+  {
+   "answer": "Obsequiously",
+   "tier": 2
+  },
+  {
+   "answer": "Olympian",
+   "tier": 2
+  },
+  {
+   "answer": "Pageantry",
+   "tier": 2
+  },
+  {
+   "answer": "Pedant",
+   "tier": 2
+  },
+  {
+   "answer": "Perusal",
+   "tier": 2
+  },
+  {
+   "answer": "Reclusive",
+   "tier": 2
+  },
+  {
+   "answer": "Refractory",
+   "tier": 2
+  },
+  {
+   "answer": "Remorseless",
+   "tier": 2
+  },
+  {
+   "answer": "Rumination",
+   "tier": 2
+  },
+  {
+   "answer": "Sanctimonious",
+   "tier": 2
+  },
+  {
+   "answer": "Savagery",
+   "tier": 2
+  },
+  {
+   "answer": "Secure",
+   "tier": 2
+  },
+  {
+   "answer": "Shooting star",
+   "tier": 2
+  },
+  {
+   "answer": "Submerge",
+   "tier": 2
+  },
+  {
+   "answer": "Summit",
+   "tier": 2
+  },
+  {
+   "answer": "Suspicious",
+   "tier": 2
+  },
+  {
+   "answer": "Tranquil",
+   "tier": 2
+  },
+  {
+   "answer": "Undress",
+   "tier": 2
+  },
+  {
+   "answer": "Unearthly",
+   "tier": 2
+  },
+  {
+   "answer": "Unmitigated",
+   "tier": 2
+  },
+  {
+   "answer": "Varied",
+   "tier": 2
+  },
+  {
+   "answer": "Watchdog",
+   "tier": 2
+  },
+  {
+   "answer": "Well-read",
+   "tier": 2
+  },
+  {
+   "answer": "Advertising",
+   "tier": 2
+  },
+  {
+   "answer": "Anchovy",
+   "tier": 2
+  },
+  {
+   "answer": "Antipodes",
+   "tier": 2
+  },
+  {
+   "answer": "Apostrophe",
+   "tier": 2
+  },
+  {
+   "answer": "Auspicious",
+   "tier": 2
+  },
+  {
+   "answer": "Barefaced",
+   "tier": 2
+  },
+  {
+   "answer": "Birthplace",
+   "tier": 2
+  },
+  {
+   "answer": "Blanket",
+   "tier": 2
+  },
+  {
+   "answer": "Bloodsucking",
+   "tier": 2,
+   "aliases": [
+    "Bloodsucker"
+   ]
+  },
+  {
+   "answer": "Bump",
+   "tier": 2
+  },
+  {
+   "answer": "Buzzer",
+   "tier": 2
+  },
+  {
+   "answer": "Circumstantial",
+   "tier": 2
+  },
+  {
+   "answer": "Coldhearted",
+   "tier": 2
+  },
+  {
+   "answer": "Consign",
+   "tier": 2
+  },
+  {
+   "answer": "Deafening",
+   "tier": 2
+  },
+  {
+   "answer": "Distasteful",
+   "tier": 2
+  },
+  {
+   "answer": "Dwindle",
+   "tier": 2
+  },
+  {
+   "answer": "Eyesore",
+   "tier": 2
+  },
+  {
+   "answer": "Fairyland",
+   "tier": 2
+  },
+  {
+   "answer": "Fixture",
+   "tier": 2
+  },
+  {
+   "answer": "Foppish",
+   "tier": 2
+  },
+  {
+   "answer": "Frugality",
+   "tier": 2
+  },
+  {
+   "answer": "Gallantry",
+   "tier": 2
+  },
+  {
+   "answer": "Go-between",
+   "tier": 2
+  },
+  {
+   "answer": "Hereditary",
+   "tier": 2
+  },
+  {
+   "answer": "Honey-tongued",
+   "tier": 2
+  },
+  {
+   "answer": "Hurry",
+   "tier": 2
+  },
+  {
+   "answer": "Ill-tempered",
+   "tier": 2
+  },
+  {
+   "answer": "Impede",
+   "tier": 2
+  },
+  {
+   "answer": "Kickshaws",
+   "tier": 2
+  },
+  {
+   "answer": "Lackey",
+   "tier": 2
+  },
+  {
+   "answer": "Lustrous",
+   "tier": 2
+  },
+  {
+   "answer": "Malignancy",
+   "tier": 2
+  },
+  {
+   "answer": "Metamorphize",
+   "tier": 2
+  },
+  {
+   "answer": "Mewling",
+   "tier": 2
+  },
+  {
+   "answer": "Nervy",
+   "tier": 2
+  },
+  {
+   "answer": "New-fangled",
+   "tier": 2
+  },
+  {
+   "answer": "Overgrowth",
+   "tier": 2
+  },
+  {
+   "answer": "Pedantical",
+   "tier": 2
+  },
+  {
+   "answer": "Pell-mell",
+   "tier": 2
+  },
+  {
+   "answer": "Rancorous",
+   "tier": 2
+  },
+  {
+   "answer": "Rival",
+   "tier": 2
+  },
+  {
+   "answer": "Sacrificial",
+   "tier": 2
+  },
+  {
+   "answer": "Schoolboy",
+   "tier": 2
+  },
+  {
+   "answer": "Slugabed",
+   "tier": 2
+  },
+  {
+   "answer": "Soft-hearted",
+   "tier": 2
+  },
+  {
+   "answer": "Spectacled",
+   "tier": 2
+  },
+  {
+   "answer": "Spongy",
+   "tier": 2
+  },
+  {
+   "answer": "Tardiness",
+   "tier": 2
+  },
+  {
+   "answer": "Time-honoured",
+   "tier": 2,
+   "aliases": [
+    "Time-honored"
+   ]
+  },
+  {
+   "answer": "Traditional",
+   "tier": 2
+  },
+  {
+   "answer": "Unaware",
+   "tier": 2
+  },
+  {
+   "answer": "Unchanging",
+   "tier": 2
+  },
+  {
+   "answer": "Unhelpful",
+   "tier": 2
+  },
+  {
+   "answer": "Unpolluted",
+   "tier": 2
+  },
+  {
+   "answer": "Unsolicited",
+   "tier": 2
+  },
+  {
+   "answer": "Vaulting",
+   "tier": 2
+  },
+  {
+   "answer": "Wormhole",
+   "tier": 2
+  },
+  {
+   "answer": "A foregone conclusion",
+   "tier": 2
+  },
+  {
+   "answer": "All's well that ends well",
+   "tier": 2
+  },
+  {
+   "answer": "As good luck would have it",
+   "tier": 2
+  },
+  {
+   "answer": "As merry as the day is long",
+   "tier": 2
+  },
+  {
+   "answer": "Bag and baggage",
+   "tier": 2
+  },
+  {
+   "answer": "Beast with two backs",
+   "tier": 2
+  },
+  {
+   "answer": "Budge an inch",
+   "tier": 2,
+   "aliases": [
+    "Not budge an inch"
+   ]
+  },
+  {
+   "answer": "Dog will have its day",
+   "tier": 2,
+   "aliases": [
+    "Every dog will have his day",
+    "Every dog has its day"
+   ]
+  },
+  {
+   "answer": "Flesh and blood",
+   "tier": 2
+  },
+  {
+   "answer": "Full circle",
+   "tier": 2,
+   "aliases": [
+    "Come full circle",
+    "The wheel is come full circle"
+   ]
+  },
+  {
+   "answer": "Give the devil his due",
+   "tier": 2
+  },
+  {
+   "answer": "Heart's content",
+   "tier": 2,
+   "aliases": [
+    "To your heart's content"
+   ]
+  },
+  {
+   "answer": "Hoist with his own petard",
+   "tier": 2,
+   "aliases": [
+    "Hoist by his own petard",
+    "Hoisted by your own petard"
+   ]
+  },
+  {
+   "answer": "Household words",
+   "tier": 2,
+   "aliases": [
+    "Household word"
+   ]
+  },
+  {
+   "answer": "It's Greek to me",
+   "tier": 2,
+   "aliases": [
+    "It was Greek to me",
+    "Greek to me"
+   ]
+  },
+  {
+   "answer": "Knit brow",
+   "tier": 2,
+   "aliases": [
+    "Knitted brow"
+   ]
+  },
+  {
+   "answer": "Live long day",
+   "tier": 2
+  },
+  {
+   "answer": "Make your hair stand on end",
+   "tier": 2,
+   "aliases": [
+    "Hair stand on end"
+   ]
+  },
+  {
+   "answer": "Mum's the word",
+   "tier": 2
+  },
+  {
+   "answer": "Naked truth",
+   "tier": 2
+  },
+  {
+   "answer": "Not slept one wink",
+   "tier": 2,
+   "aliases": [
+    "Not a wink",
+    "Not sleep a wink"
+   ]
+  },
+  {
+   "answer": "Pound of flesh",
+   "tier": 2
+  },
+  {
+   "answer": "Play fast and loose",
+   "tier": 2,
+   "aliases": [
+    "Fast and loose"
+   ]
+  },
+  {
+   "answer": "Short shrift",
+   "tier": 2
+  },
+  {
+   "answer": "Strange bedfellows",
+   "tier": 2,
+   "aliases": [
+    "Misery acquaints a man with strange bedfellows"
+   ]
+  },
+  {
+   "answer": "Swift as a shadow",
+   "tier": 2
+  },
+  {
+   "answer": "The game is afoot",
+   "tier": 2
+  },
+  {
+   "answer": "The course of true love never did run smooth",
+   "tier": 2,
+   "aliases": [
+    "Course of true love"
+   ]
+  },
+  {
+   "answer": "The crack of doom",
+   "tier": 2
+  },
+  {
+   "answer": "The devil can cite scripture",
+   "tier": 2
+  },
+  {
+   "answer": "The more fool you",
+   "tier": 2
+  },
+  {
+   "answer": "The short and the long of it",
+   "tier": 2,
+   "aliases": [
+    "Long and the short of it"
+   ]
+  },
+  {
+   "answer": "There's the rub",
+   "tier": 2,
+   "aliases": [
+    "Ay, there's the rub"
+   ]
+  },
+  {
+   "answer": "Tower of strength",
+   "tier": 2
+  },
+  {
+   "answer": "Truth will out",
+   "tier": 2
+  },
+  {
+   "answer": "We few, we happy few",
+   "tier": 2,
+   "aliases": [
+    "Band of brothers",
+    "We band of brothers"
+   ]
+  },
+  {
+   "answer": "What the dickens",
+   "tier": 2
+  },
+  {
+   "answer": "Wish is father to the thought",
+   "tier": 2
+  },
+  {
+   "answer": "Woe is me",
+   "tier": 2
+  },
+  {
+   "answer": "Your own flesh and blood",
+   "tier": 2
+  },
+  {
+   "answer": "Neither a borrower nor a lender be",
+   "tier": 2
+  },
+  {
+   "answer": "This above all: to thine own self be true",
+   "tier": 2,
+   "aliases": [
+    "To thine own self be true"
+   ]
+  },
+  {
+   "answer": "Frailty, thy name is woman",
+   "tier": 2
+  },
+  {
+   "answer": "Get thee to a nunnery",
+   "tier": 2
+  },
+  {
+   "answer": "Good night, sweet prince",
+   "tier": 2
+  },
+  {
+   "answer": "The rest is silence",
+   "tier": 2
+  },
+  {
+   "answer": "Though this be madness",
+   "tier": 2
+  },
+  {
+   "answer": "There are more things in heaven and earth",
+   "tier": 2
+  },
+  {
+   "answer": "To sleep, perchance to dream",
+   "tier": 2,
+   "aliases": [
+    "Perchance to dream"
+   ]
+  },
+  {
+   "answer": "Shuffle off this mortal coil",
+   "tier": 2,
+   "aliases": [
+    "Mortal coil"
+   ]
+  },
+  {
+   "answer": "Slings and arrows",
+   "tier": 2,
+   "aliases": [
+    "The slings and arrows of outrageous fortune"
+   ]
+  },
+  {
+   "answer": "The undiscovered country",
+   "tier": 2
+  },
+  {
+   "answer": "Words, words, words",
+   "tier": 2
+  },
+  {
+   "answer": "Once more unto the breach",
+   "tier": 2,
+   "aliases": [
+    "Once more unto the breach, dear friends"
+   ]
+  },
+  {
+   "answer": "Cry havoc",
+   "tier": 2,
+   "aliases": [
+    "Cry havoc and let slip the dogs of war",
+    "Dogs of war"
+   ]
+  },
+  {
+   "answer": "The fault, dear Brutus",
+   "tier": 2,
+   "aliases": [
+    "The fault is not in our stars"
+   ]
+  },
+  {
+   "answer": "Cowards die many times before their deaths",
+   "tier": 2
+  },
+  {
+   "answer": "Lord, what fools these mortals be",
+   "tier": 2,
+   "aliases": [
+    "What fools these mortals be"
+   ]
+  },
+  {
+   "answer": "If music be the food of love",
+   "tier": 2,
+   "aliases": [
+    "If music be the food of love, play on"
+   ]
+  },
+  {
+   "answer": "Some are born great",
+   "tier": 2,
+   "aliases": [
+    "Some are born great, some achieve greatness"
+   ]
+  },
+  {
+   "answer": "All the world's a stage",
+   "tier": 2
+  },
+  {
+   "answer": "Shall I compare thee to a summer's day",
+   "tier": 2,
+   "aliases": [
+    "Shall I compare thee"
+   ]
+  },
+  {
+   "answer": "Romeo, Romeo, wherefore art thou Romeo",
+   "tier": 2,
+   "aliases": [
+    "Wherefore art thou Romeo"
+   ]
+  },
+  {
+   "answer": "But soft, what light",
+   "tier": 2
+  },
+  {
+   "answer": "Is this a dagger which I see before me",
+   "tier": 2,
+   "aliases": [
+    "Is this a dagger"
+   ]
+  },
+  {
+   "answer": "Tomorrow and tomorrow and tomorrow",
+   "tier": 2
+  },
+  {
+   "answer": "Out, out, brief candle",
+   "tier": 2,
+   "aliases": [
+    "Brief candle"
+   ]
+  },
+  {
+   "answer": "Sound and fury",
+   "tier": 2,
+   "aliases": [
+    "Full of sound and fury",
+    "Signifying nothing"
+   ]
+  },
+  {
+   "answer": "Uneasy lies the head that wears a crown",
+   "tier": 2
+  },
+  {
+   "answer": "The better part of valour is discretion",
+   "tier": 2,
+   "aliases": [
+    "Discretion is the better part of valour"
+   ]
+  },
+  {
+   "answer": "The quality of mercy",
+   "tier": 2,
+   "aliases": [
+    "The quality of mercy is not strained"
+   ]
+  },
+  {
+   "answer": "If you prick us, do we not bleed",
+   "tier": 2
+  },
+  {
+   "answer": "Hell is empty and all the devils are here",
+   "tier": 2
+  },
+  {
+   "answer": "Apparel oft proclaims the man",
+   "aliases": [
+    "Clothes make the man"
+   ],
+   "tier": 3
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Shakespeare",
+   "aliases": [
+    "Hamlet",
+    "Macbeth",
+    "Romeo",
+    "Juliet",
+    "Play",
+    "Sonnet",
+    "Bard"
+   ],
+   "reason": "A play, a person or the bard himself. Which word or phrase?"
+  }
+ ],
+ "section": "Borrowed words"
+}

@@ -1,0 +1,68 @@
+id: anatomy-hospital-things
+text: Name something you would find in a hospital.
+flavor: The hospital at the bottom of the trench still has its lights on. The waiting room is full. Nobody is called.
+rules: Any room, equipment, person, vehicle or thing found in or around a hospital.
+section: Starters
+---
+1 Bed | Beds | Hospital bed
+1 Doctor | Doctors | Surgeon | Nurse | Nurses | Staff
+1 Wheelchair | Wheelchairs
+1 Stretcher | Gurney | Trolley
+1 Ambulance | Ambulances | Ambos | Paramedics
+1 Needles | Syringes | Syringe | Needle | Injections
+1 Stethoscope
+1 Medicine | Medicines | Pills | Tablets | Drugs | Medication
+1 Patients | Patient | Sick people
+1 Emergency department | Emergency | ED | Emergency room | ER | A&E | Casualty
+1 Operating theatre | Operating room | Theatre | Surgery | OR
+1 X-ray | X-ray machine | X-rays
+2 Drip | IV | IV drip | Intravenous drip | IV pole | Cannula | Saline bag
+2 Heart monitor | Monitor | ECG machine | Beeping machines | Machines
+2 Defibrillator | Defib | AED | Paddles
+2 Hospital gown | Gowns | Gown | Scrubs
+2 MRI | MRI machine | CT scanner | CT | CAT scanner | Ultrasound | Scanner
+2 Waiting room | Reception | Front desk | Triage
+2 Pharmacy | Hospital pharmacy | Pharmacist
+2 ICU | Intensive care | Intensive care unit | NICU
+2 Maternity ward | Labour ward | Birth suite | Babies | Newborns | Nursery
+2 Ward | Wards | Children's ward | Wards and rooms
+2 Cafeteria | Cafe | Kiosk | Canteen | Vending machine | Vending machines | Hospital food
+2 Gift shop | Flowers | Balloons | Get well cards
+2 Visitors | Visiting hours
+2 Masks | Face masks | Surgical masks | Gloves | Hand sanitiser | Hand gel
+2 Bedpan | Bedpans | Commode | Catheter
+2 Crutches | Walking frame | Walker | Zimmer frame
+2 Oxygen | Oxygen tank | Oxygen mask | Ventilator | Breathing machine
+2 Bandages | Plaster cast | Cast | Casts | Slings
+2 Helipad | Helicopter | Rescue helicopter
+2 Car park | Parking | Parking fees :: Hospital car park fees are a sore point in Australia. Some states have made parking free for nurses and long-stay patients.
+2 Lifts | Elevators | Corridors | Long corridors
+2 Call button | Buzzer | Nurse call button
+2 Charts | Medical charts | Patient notes | Clipboard | Medical records | Files
+2 Morgue | Mortuary
+2 Blood bank | Blood bags | Blood
+2 Laboratory | Lab | Pathology
+2 Chapel | Chaplain | Prayer room
+2 Cleaners | Orderlies | Wardsperson | Porters
+2 Wristband | Hospital band | ID bracelet | Name band
+2 Thermometer | Blood pressure cuff | Blood pressure monitor | Sphygmomanometer
+2 Scalpel | Forceps | Clamps | Surgical instruments | Sutures | Stitches
+2 Curtains | Privacy curtain
+2 Incubator | Humidicrib :: "Humidicrib" is the Australian word for a newborn's incubator.
+2 Dialysis machine | Dialysis
+2 Physiotherapy | Physio | Rehab | Gym
+2 Clowns | Clown Doctors | Therapy dogs :: The Humour Foundation's Clown Doctors have visited sick children in Australian hospitals since 1997.
+2 Television | TV
+2 Sharps bin | Sharps container | Yellow bin
+2 Hand basin | Sink | Hand-washing station
+2 Eye chart
+2 Security guard | Security
+2 Sick bags | Vomit bags | Kidney dish
+2 Hospital food tray | Jelly | Tea trolley
+3 Iron lung :: Iron lungs, airtight tanks that breathed for polio patients, filled Australian hospital wards in the 1950s epidemics.
+3 Linear accelerator | Linac | Radiotherapy
+3 Hyperbaric chamber :: Hyperbaric chambers treat divers with the bends by pushing nitrogen back into solution under high pressure.
+3 Negative pressure room | Isolation room
+3 Autoclave | Steriliser | CSSD
+4 Pneumatic tube | Pneumatic tube system :: Many hospitals still fire blood samples between floors in pneumatic tubes, sucked along by air.
+6 Lister's carbolic spray | Carbolic spray :: Joseph Lister's carbolic acid spray misted operating theatres to kill germs in the 1870s, an early step in antiseptic surgery.

@@ -1,0 +1,2960 @@
+{
+ "id": "geography-waterfalls",
+ "text": "Name a famous waterfall.",
+ "category": "geography",
+ "flavor": "Rivers that throw themselves off cliffs. Every drop of it ends up with the deep in the end.",
+ "rules": "Any named waterfall or falls in the world.",
+ "answers": [
+  {
+   "answer": "Niagara Falls",
+   "aliases": [
+    "Niagara",
+    "Horseshoe Falls",
+    "Niagra Falls",
+    "Niagra",
+    "American Falls",
+    "Canadian Falls"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Victoria Falls",
+   "aliases": [
+    "Mosi-oa-Tunya",
+    "Vic Falls",
+    "The Smoke that Thunders"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Angel Falls",
+   "aliases": [
+    "Kerepakupai Merú",
+    "Salto Ángel",
+    "Angel's Falls",
+    "Parakupá Vená"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Iguazu Falls",
+   "aliases": [
+    "Iguaçu Falls",
+    "Iguazu",
+    "Iguassu Falls",
+    "Iguassu",
+    "Cataratas del Iguazú",
+    "Foz do Iguaçu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yosemite Falls",
+   "tier": 2
+  },
+  {
+   "answer": "Jim Jim Falls",
+   "aliases": [
+    "Jim Jim"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wallaman Falls",
+   "tier": 2
+  },
+  {
+   "answer": "Wentworth Falls",
+   "tier": 2
+  },
+  {
+   "answer": "Russell Falls",
+   "tier": 2
+  },
+  {
+   "answer": "Twin Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Florence Falls",
+   "tier": 2
+  },
+  {
+   "answer": "Wangi Falls",
+   "tier": 2
+  },
+  {
+   "answer": "Mitchell Falls",
+   "aliases": [
+    "Punamii-Unpuu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ellenborough Falls",
+   "tier": 3
+  },
+  {
+   "answer": "MacKenzie Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Steavenson Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Gullfoss",
+   "aliases": [
+    "Golden Falls",
+    "Gulfoss"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Skógafoss",
+   "tier": 2
+  },
+  {
+   "answer": "Seljalandsfoss",
+   "tier": 2
+  },
+  {
+   "answer": "Dettifoss",
+   "tier": 2
+  },
+  {
+   "answer": "Godafoss",
+   "tier": 3
+  },
+  {
+   "answer": "Rhine Falls",
+   "tier": 2
+  },
+  {
+   "answer": "Plitvice Falls",
+   "aliases": [
+    "Plitvice Lakes",
+    "Plitvice",
+    "Veliki Slap",
+    "Plitvička jezera"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Krka",
+   "aliases": [
+    "Skradinski Buk"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kaieteur Falls",
+   "tier": 2
+  },
+  {
+   "answer": "Gocta Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Tugela Falls",
+   "tier": 2
+  },
+  {
+   "answer": "Sutherland Falls",
+   "aliases": [
+    "Sutherland"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Huka Falls",
+   "aliases": [
+    "Huka"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bridal Veil Falls",
+   "aliases": [
+    "Bridalveil Fall",
+    "Bridal Veil",
+    "Bridal Falls"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Havasu Falls",
+   "tier": 2
+  },
+  {
+   "answer": "Multnomah Falls",
+   "tier": 2
+  },
+  {
+   "answer": "Shoshone Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Dunn's River Falls",
+   "aliases": [
+    "Dunn's River"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kegon Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Nachi Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Detian Falls",
+   "aliases": [
+    "Ban Gioc Falls",
+    "Ban Gioc–Detian Falls"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hukou Waterfall",
+   "tier": 3
+  },
+  {
+   "answer": "Jog Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Dudhsagar Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Khone Falls",
+   "aliases": [
+    "Khone Phapheng"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kuang Si Falls",
+   "aliases": [
+    "Kuang Si",
+    "Tat Kuang Si"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Erawan Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Murchison Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Blue Nile Falls",
+   "aliases": [
+    "Tis Issat",
+    "Tis Abay"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ouzoud Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Reichenbach Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Trümmelbach Falls",
+   "aliases": [
+    "Trummelbach"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Staubbach Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Kjosfossen",
+   "tier": 3
+  },
+  {
+   "answer": "Vøringsfossen",
+   "tier": 3
+  },
+  {
+   "answer": "Seven Sisters",
+   "aliases": [
+    "De Syv Søstrene",
+    "Seven Sisters Falls",
+    "Syv søstre"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aysgarth Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Swallow Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Pistyll Rhaeadr",
+   "tier": 3
+  },
+  {
+   "answer": "Steall Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Torc Waterfall",
+   "tier": 3
+  },
+  {
+   "answer": "Powerscourt Waterfall",
+   "tier": 3
+  },
+  {
+   "answer": "Montmorency Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Takakkaw Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Della Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Ruby Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Burney Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Akaka Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Wailua Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Hopetoun Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Purling Brook Falls",
+   "tier": 2
+  },
+  {
+   "answer": "Curtis Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Millaa Millaa Falls",
+   "tier": 2
+  },
+  {
+   "answer": "Josephine Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Barron Falls",
+   "tier": 2
+  },
+  {
+   "answer": "Fitzroy Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Minnamurra Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Belmore Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Somersby Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Ebor Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Dangar Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Apsley Falls",
+   "tier": 3
+  },
+  {
+   "answer": "King George Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Horizontal Falls",
+   "tier": 2
+  },
+  {
+   "answer": "Edith Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Trentham Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Denmark Strait cataract",
+   "aliases": [
+    "Denmark Strait"
+   ],
+   "tier": 6,
+   "lore": "The biggest waterfall on Earth is under the sea, where cold water off Greenland pours about 3.5 km down beneath the warmer Atlantic. The deep's own."
+  },
+  {
+   "answer": "Ramnefjellsfossen",
+   "tier": 3
+  },
+  {
+   "answer": "Mongefossen",
+   "tier": 3
+  },
+  {
+   "answer": "Tyssestrengene",
+   "tier": 3
+  },
+  {
+   "answer": "Langfossen",
+   "tier": 3
+  },
+  {
+   "answer": "Låtefossen",
+   "tier": 3
+  },
+  {
+   "answer": "Steinsdalsfossen",
+   "tier": 3
+  },
+  {
+   "answer": "Skjervsfossen",
+   "tier": 3
+  },
+  {
+   "answer": "Brudesløret",
+   "tier": 3
+  },
+  {
+   "answer": "Svartifoss",
+   "tier": 3
+  },
+  {
+   "answer": "Háifoss",
+   "tier": 3
+  },
+  {
+   "answer": "Hraunfossar",
+   "tier": 3
+  },
+  {
+   "answer": "Barnafoss",
+   "tier": 3
+  },
+  {
+   "answer": "Dynjandi",
+   "tier": 3
+  },
+  {
+   "answer": "Glymur",
+   "tier": 3
+  },
+  {
+   "answer": "Öxarárfoss",
+   "tier": 3
+  },
+  {
+   "answer": "Kirkjufellsfoss",
+   "tier": 3
+  },
+  {
+   "answer": "Hengifoss",
+   "tier": 3
+  },
+  {
+   "answer": "Aldeyjarfoss",
+   "tier": 3
+  },
+  {
+   "answer": "Hafragilsfoss",
+   "tier": 3
+  },
+  {
+   "answer": "Bruarfoss",
+   "tier": 3
+  },
+  {
+   "answer": "Gljúfrabúi",
+   "tier": 3
+  },
+  {
+   "answer": "Kvernufoss",
+   "tier": 3
+  },
+  {
+   "answer": "Fagrifoss",
+   "tier": 3
+  },
+  {
+   "answer": "Krimml Waterfalls",
+   "tier": 3,
+   "aliases": [
+    "Krimml Falls",
+    "Krimmler Wasserfälle"
+   ]
+  },
+  {
+   "answer": "Gollinger Wasserfall",
+   "tier": 3,
+   "aliases": [
+    "Golling Falls"
+   ]
+  },
+  {
+   "answer": "Triberg Falls",
+   "tier": 3,
+   "aliases": [
+    "Triberg Waterfalls"
+   ]
+  },
+  {
+   "answer": "Gavarnie Falls",
+   "tier": 3,
+   "aliases": [
+    "Cirque de Gavarnie"
+   ]
+  },
+  {
+   "answer": "Cascade du Hérisson",
+   "tier": 3,
+   "aliases": [
+    "Hérisson"
+   ]
+  },
+  {
+   "answer": "Cascata delle Marmore",
+   "tier": 3,
+   "aliases": [
+    "Marmore Falls"
+   ]
+  },
+  {
+   "answer": "Cascate del Mulino",
+   "tier": 3,
+   "aliases": [
+    "Saturnia"
+   ]
+  },
+  {
+   "answer": "Serio Falls",
+   "tier": 3,
+   "aliases": [
+    "Cascate del Serio"
+   ]
+  },
+  {
+   "answer": "Toce Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Giessbach Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Mürrenbachfall",
+   "tier": 3
+  },
+  {
+   "answer": "Engstligen Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Schleierfall",
+   "tier": 3
+  },
+  {
+   "answer": "Sgwd yr Eira",
+   "tier": 3
+  },
+  {
+   "answer": "Sgwd Henrhyd",
+   "tier": 3,
+   "aliases": [
+    "Henrhyd Falls"
+   ]
+  },
+  {
+   "answer": "Aber Falls",
+   "tier": 3,
+   "aliases": [
+    "Rhaeadr Fawr"
+   ]
+  },
+  {
+   "answer": "Devil's Bridge Falls",
+   "tier": 3,
+   "aliases": [
+    "Mynach Falls"
+   ]
+  },
+  {
+   "answer": "High Force",
+   "tier": 3
+  },
+  {
+   "answer": "Low Force",
+   "tier": 3
+  },
+  {
+   "answer": "Cauldron Snout",
+   "tier": 3
+  },
+  {
+   "answer": "Hardraw Force",
+   "tier": 3
+  },
+  {
+   "answer": "Thornton Force",
+   "tier": 3
+  },
+  {
+   "answer": "Janet's Foss",
+   "tier": 3
+  },
+  {
+   "answer": "Gordale Scar",
+   "tier": 3
+  },
+  {
+   "answer": "Lodore Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Aira Force",
+   "tier": 3
+  },
+  {
+   "answer": "Stock Ghyll Force",
+   "tier": 3
+  },
+  {
+   "answer": "Scale Force",
+   "tier": 3
+  },
+  {
+   "answer": "Falls of Clyde",
+   "tier": 3,
+   "aliases": [
+    "Cora Linn"
+   ]
+  },
+  {
+   "answer": "Falls of Foyers",
+   "tier": 3,
+   "aliases": [
+    "Foyers"
+   ]
+  },
+  {
+   "answer": "Falls of Measach",
+   "tier": 3,
+   "aliases": [
+    "Corrieshalloch"
+   ]
+  },
+  {
+   "answer": "Eas a' Chual Aluinn",
+   "tier": 3
+  },
+  {
+   "answer": "Falls of Shin",
+   "tier": 3
+  },
+  {
+   "answer": "Grey Mare's Tail",
+   "tier": 3
+  },
+  {
+   "answer": "Mealt Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Glenariff",
+   "tier": 3
+  },
+  {
+   "answer": "Assaranca",
+   "tier": 3
+  },
+  {
+   "answer": "Glencar Waterfall",
+   "tier": 3
+  },
+  {
+   "answer": "Ess-na-Larach",
+   "tier": 3
+  },
+  {
+   "answer": "Gleno",
+   "tier": 3
+  },
+  {
+   "answer": "Augrabies Falls",
+   "tier": 3,
+   "aliases": [
+    "Augrabies"
+   ]
+  },
+  {
+   "answer": "Howick Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Mac Mac Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Lisbon Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Berlin Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Lone Creek Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Chamarel Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Tamarind Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Ruacana Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Epupa Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Kalambo Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Chishimba Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Kalandula Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Lumangwe Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Ngonye Falls",
+   "tier": 3,
+   "aliases": [
+    "Sioma Falls"
+   ]
+  },
+  {
+   "answer": "Mutarazi Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Thomson's Falls",
+   "tier": 3,
+   "aliases": [
+    "Thomson Falls"
+   ]
+  },
+  {
+   "answer": "Karuru Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Sezibwa Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Sipi Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Wli Waterfalls",
+   "tier": 3,
+   "aliases": [
+    "Wli Falls"
+   ]
+  },
+  {
+   "answer": "Kintampo Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Boali Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Lofoi Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Inga Falls",
+   "tier": 3,
+   "aliases": [
+    "Inga Rapids"
+   ]
+  },
+  {
+   "answer": "Livingstone Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Stanley Falls",
+   "tier": 3,
+   "aliases": [
+    "Boyoma Falls"
+   ]
+  },
+  {
+   "answer": "Bujagali Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Owen Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Ripon Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Rusumo Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Sakaleona Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Akchour",
+   "tier": 3,
+   "aliases": [
+    "Akchour waterfalls"
+   ]
+  },
+  {
+   "answer": "Banias",
+   "tier": 3,
+   "aliases": [
+    "Banias Falls"
+   ]
+  },
+  {
+   "answer": "Jezzine",
+   "tier": 3,
+   "aliases": [
+    "Jezzine Falls"
+   ]
+  },
+  {
+   "answer": "David's Waterfall",
+   "tier": 3,
+   "aliases": [
+    "Ein Gedi"
+   ]
+  },
+  {
+   "answer": "Gali Ali Beg",
+   "tier": 3,
+   "aliases": [
+    "Gali Ali Beg Waterfall"
+   ]
+  },
+  {
+   "answer": "Bekhal",
+   "tier": 3
+  },
+  {
+   "answer": "Salto La Llovizna",
+   "tier": 3
+  },
+  {
+   "answer": "Salto Kukenán",
+   "tier": 3,
+   "aliases": [
+    "Kukenan"
+   ]
+  },
+  {
+   "answer": "Salto Yutajé",
+   "tier": 3
+  },
+  {
+   "answer": "Salto Pará",
+   "tier": 3
+  },
+  {
+   "answer": "Salto Sapo",
+   "tier": 3
+  },
+  {
+   "answer": "Salto Hacha",
+   "tier": 3
+  },
+  {
+   "answer": "Salto del Laja",
+   "tier": 3,
+   "aliases": [
+    "Laja Falls"
+   ]
+  },
+  {
+   "answer": "Salto del Huilo Huilo",
+   "tier": 3,
+   "aliases": [
+    "Huilo Huilo"
+   ]
+  },
+  {
+   "answer": "Salto Grande",
+   "tier": 3
+  },
+  {
+   "answer": "Salto del Petrohué",
+   "tier": 3,
+   "aliases": [
+    "Petrohue"
+   ]
+  },
+  {
+   "answer": "Salto Monday",
+   "tier": 3
+  },
+  {
+   "answer": "Salto del Guairá",
+   "tier": 3,
+   "aliases": [
+    "Guairá Falls",
+    "Sete Quedas"
+   ]
+  },
+  {
+   "answer": "Salto Cristal",
+   "tier": 3
+  },
+  {
+   "answer": "Yumbilla Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Las Tres Hermanas",
+   "tier": 3,
+   "aliases": [
+    "Tres Hermanas"
+   ]
+  },
+  {
+   "answer": "Cataratas de Ahuashiyacu",
+   "tier": 3
+  },
+  {
+   "answer": "San Rafael Falls",
+   "tier": 3,
+   "aliases": [
+    "Cascada San Rafael"
+   ]
+  },
+  {
+   "answer": "Pailón del Diablo",
+   "tier": 3
+  },
+  {
+   "answer": "Peguche",
+   "tier": 3
+  },
+  {
+   "answer": "La Chorrera",
+   "tier": 3
+  },
+  {
+   "answer": "Salto del Tequendama",
+   "tier": 3,
+   "aliases": [
+    "Tequendama Falls"
+   ]
+  },
+  {
+   "answer": "Caño Cristales",
+   "tier": 3
+  },
+  {
+   "answer": "Salto de Bordones",
+   "tier": 3
+  },
+  {
+   "answer": "Cascada de Basaseachi",
+   "tier": 3,
+   "aliases": [
+    "Basaseachic Falls"
+   ]
+  },
+  {
+   "answer": "Piedra Volada",
+   "tier": 3
+  },
+  {
+   "answer": "Cascada de Tamul",
+   "tier": 3,
+   "aliases": [
+    "Tamul"
+   ]
+  },
+  {
+   "answer": "Agua Azul",
+   "tier": 3,
+   "aliases": [
+    "Cascadas de Agua Azul"
+   ]
+  },
+  {
+   "answer": "Misol-Ha",
+   "tier": 3
+  },
+  {
+   "answer": "El Chiflón",
+   "tier": 3
+  },
+  {
+   "answer": "Hierve el Agua",
+   "tier": 3
+  },
+  {
+   "answer": "Cola de Caballo",
+   "tier": 3
+  },
+  {
+   "answer": "Cascada de Cola de Caballo",
+   "tier": 3
+  },
+  {
+   "answer": "La Fortuna Waterfall",
+   "tier": 3,
+   "aliases": [
+    "La Fortuna"
+   ]
+  },
+  {
+   "answer": "Río Celeste",
+   "tier": 3
+  },
+  {
+   "answer": "Nauyaca Falls",
+   "tier": 3
+  },
+  {
+   "answer": "La Paz Waterfall",
+   "tier": 3
+  },
+  {
+   "answer": "Big Rock Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Thousand Foot Falls",
+   "tier": 3,
+   "aliases": [
+    "Hidden Valley Falls"
+   ]
+  },
+  {
+   "answer": "Semuc Champey",
+   "tier": 3
+  },
+  {
+   "answer": "El Salto de Chilascó",
+   "tier": 3
+  },
+  {
+   "answer": "Pulhapanzak",
+   "tier": 3
+  },
+  {
+   "answer": "Reach Falls",
+   "tier": 3,
+   "aliases": [
+    "Reach"
+   ]
+  },
+  {
+   "answer": "YS Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Mayfield Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Somerset Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Trafalgar Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Middleham Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Sari Sari",
+   "tier": 3
+  },
+  {
+   "answer": "Annandale Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Concord Falls",
+   "tier": 3
+  },
+  {
+   "answer": "La Mina Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Salto de Jimenoa",
+   "tier": 3,
+   "aliases": [
+    "Jimenoa"
+   ]
+  },
+  {
+   "answer": "El Limón",
+   "tier": 3,
+   "aliases": [
+    "Salto El Limón"
+   ]
+  },
+  {
+   "answer": "27 Waterfalls of Damajagua",
+   "tier": 3,
+   "aliases": [
+    "Damajagua"
+   ]
+  },
+  {
+   "answer": "Orinduik Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Yellowstone Falls",
+   "tier": 3,
+   "aliases": [
+    "Lower Yellowstone Falls"
+   ]
+  },
+  {
+   "answer": "Tower Fall",
+   "tier": 3
+  },
+  {
+   "answer": "Gibbon Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Kepler Cascades",
+   "tier": 3
+  },
+  {
+   "answer": "Fairy Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Mesa Falls",
+   "tier": 3,
+   "aliases": [
+    "Upper Mesa Falls"
+   ]
+  },
+  {
+   "answer": "Palouse Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Snoqualmie Falls",
+   "tier": 3,
+   "aliases": [
+    "Snoqualmie"
+   ]
+  },
+  {
+   "answer": "Wallace Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Sol Duc Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Marymere Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Comet Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Myrtle Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Christine Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Narada Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Latourell Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Horsetail Falls",
+   "tier": 3,
+   "aliases": [
+    "Horsetail Fall"
+   ]
+  },
+  {
+   "answer": "Wahkeena Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Punch Bowl Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Silver Falls",
+   "tier": 3,
+   "aliases": [
+    "South Falls"
+   ]
+  },
+  {
+   "answer": "Toketee Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Watson Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Sahalie Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Koosah Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Proxy Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Tumalo Falls",
+   "tier": 3
+  },
+  {
+   "answer": "McWay Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Vernal Fall",
+   "tier": 3,
+   "aliases": [
+    "Vernal Falls"
+   ]
+  },
+  {
+   "answer": "Nevada Fall",
+   "tier": 3,
+   "aliases": [
+    "Nevada Falls"
+   ]
+  },
+  {
+   "answer": "Ribbon Fall",
+   "tier": 3,
+   "aliases": [
+    "Ribbon Falls"
+   ]
+  },
+  {
+   "answer": "Chilnualna Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Wapama Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Rainbow Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Mooney Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Beaver Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Navajo Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Fifty Foot Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Calf Creek Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Grotto Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Laurel Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Fall Creek Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Cumberland Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Yahoo Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Amicalola Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Tallulah Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Anna Ruby Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Looking Glass Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Whitewater Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Linville Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Crabtree Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Dry Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Cullasaja Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Blackwater Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Sandstone Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Great Falls",
+   "tier": 3,
+   "aliases": [
+    "Great Falls of the Potomac"
+   ]
+  },
+  {
+   "answer": "Paterson Great Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Bushkill Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Kaaterskill Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Taughannock Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Watkins Glen falls",
+   "tier": 3
+  },
+  {
+   "answer": "Letchworth falls",
+   "tier": 3,
+   "aliases": [
+    "Middle Falls"
+   ]
+  },
+  {
+   "answer": "High Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Cohoes Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Tahquamenon Falls",
+   "tier": 3,
+   "aliases": [
+    "Tahquamenon"
+   ]
+  },
+  {
+   "answer": "Munising Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Miners Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Bond Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Minnehaha Falls",
+   "tier": 3,
+   "aliases": [
+    "Minnehaha"
+   ]
+  },
+  {
+   "answer": "Gooseberry Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Big Manitou Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Brandywine Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Cascade Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Cedar Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Burgess Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Elk River Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Falling Water Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Hickory Nut Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Mingo Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Waianuenue",
+   "tier": 3
+  },
+  {
+   "answer": "Waimoku Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Manoa Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Hanakapiai Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Opaekaa Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Waipo'o Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Hi'ilawe",
+   "tier": 3,
+   "aliases": [
+    "Hiilawe Falls"
+   ]
+  },
+  {
+   "answer": "Kahiwa Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Papalaua Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Sacred Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Manchewe Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Kakadu Twin Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Gunlom Falls",
+   "tier": 3,
+   "aliases": [
+    "Gunlom"
+   ]
+  },
+  {
+   "answer": "Motor Car Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Tolmer Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Sandy Creek Falls",
+   "tier": 3,
+   "aliases": [
+    "Tjaynera Falls"
+   ]
+  },
+  {
+   "answer": "Cascades Litchfield",
+   "tier": 3,
+   "aliases": [
+    "Buley Rockhole"
+   ]
+  },
+  {
+   "answer": "Joffre Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Fortescue Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Bell Gorge",
+   "tier": 3,
+   "aliases": [
+    "Bell Gorge Falls"
+   ]
+  },
+  {
+   "answer": "Manning Gorge Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Serpentine Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Lesmurdie Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Beedelup Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Hamersley Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Mena Creek Falls",
+   "tier": 3,
+   "aliases": [
+    "Paronella Park"
+   ]
+  },
+  {
+   "answer": "Zillie Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Elinjaa Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Mungalli Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Malanda Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Dinner Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Tchupala Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Nandroya Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Crystal Cascades",
+   "tier": 3
+  },
+  {
+   "answer": "Stoney Creek Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Davies Creek Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Emerald Creek Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Kondalilla Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Gardners Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Buderim Falls",
+   "tier": 3,
+   "aliases": [
+    "Serenity Falls"
+   ]
+  },
+  {
+   "answer": "Mapleton Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Gheerulla Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Natural Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "Coomera Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Elabana Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Queen Mary Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Daggs Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Cedar Creek Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Jourama Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Murray Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Blencoe Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Wollomombi Falls",
+   "tier": 3,
+   "aliases": [
+    "Wollomombi"
+   ]
+  },
+  {
+   "answer": "Tia Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Rawson Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Minyon Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Protesters Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Killen Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Crystal Shower Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Carrington Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Katoomba Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Leura Cascades",
+   "tier": 3,
+   "aliases": [
+    "Leura Falls"
+   ]
+  },
+  {
+   "answer": "Govetts Leap",
+   "tier": 3
+  },
+  {
+   "answer": "Empress Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Gordon Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Kanangra Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Erskine Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Triplet Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Beauchamp Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Sabine Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Lilydale Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Turpins Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Masons Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Keppel Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Stevensons Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Agnes Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Lal Lal Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Silverband Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Broken Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Waterfall Gully",
+   "tier": 3,
+   "aliases": [
+    "First Falls"
+   ]
+  },
+  {
+   "answer": "Morialta Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Hindmarsh Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Ingalalla Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Liffey Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Dip Falls",
+   "tier": 3
+  },
+  {
+   "answer": "St Columba Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Guide Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Nelson Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Hogarth Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Lady Barron Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Mathinna Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Ralph Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Meander Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Snug Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Strickland Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Waireinga",
+   "tier": 3
+  },
+  {
+   "answer": "Purakaunui Falls",
+   "tier": 3
+  },
+  {
+   "answer": "McLean Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Matai Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Thunder Creek Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Fantail Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Roaring Billy Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Stirling Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Lady Bowen Falls",
+   "tier": 3,
+   "aliases": [
+    "Bowen Falls"
+   ]
+  },
+  {
+   "answer": "Browne Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Humboldt Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Marokopa Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Wairere Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Okere Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Tutea Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Mangawhero Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Tawhai Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Taranaki Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Dawson Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Bells Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Wainui Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Whangarei Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Haruru Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Waianiwaniwa",
+   "tier": 3
+  },
+  {
+   "answer": "Kitekite Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Karekare Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Hunua Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Omanawa Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Kaiate Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Tarawera Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Waipunga Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Mangatini Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Devil's Punchbowl Falls",
+   "tier": 3,
+   "aliases": [
+    "Devils Punchbowl"
+   ]
+  },
+  {
+   "answer": "Mokoroa Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Fukuroda Falls",
+   "tier": 3,
+   "aliases": [
+    "Fukuroda"
+   ]
+  },
+  {
+   "answer": "Shiraito Falls",
+   "tier": 3,
+   "aliases": [
+    "Shiraito"
+   ]
+  },
+  {
+   "answer": "Shomyo Falls",
+   "tier": 3,
+   "aliases": [
+    "Shomyo"
+   ]
+  },
+  {
+   "answer": "Hannoki Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Ryuzu Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Yudaki Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Kirifuri Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Sounkyo Falls",
+   "tier": 3,
+   "aliases": [
+    "Ryusei Falls",
+    "Ginga Falls"
+   ]
+  },
+  {
+   "answer": "Oshinkoshin Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Furepe Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Amida Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Fukiware Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Yoro Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Minoo Falls",
+   "tier": 3,
+   "aliases": [
+    "Minoh Falls"
+   ]
+  },
+  {
+   "answer": "Nunobiki Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Akame 48 Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Mitaki Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Sanbon Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Taishaku Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Jeongbang Falls",
+   "tier": 3,
+   "aliases": [
+    "Jeongbang"
+   ]
+  },
+  {
+   "answer": "Cheonjiyeon Falls",
+   "tier": 3,
+   "aliases": [
+    "Cheonjiyeon"
+   ]
+  },
+  {
+   "answer": "Cheonjeyeon Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Guryong Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Biryong Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Shifen Waterfall",
+   "tier": 3,
+   "aliases": [
+    "Shifen"
+   ]
+  },
+  {
+   "answer": "Huangguoshu Falls",
+   "tier": 3,
+   "aliases": [
+    "Huangguoshu"
+   ]
+  },
+  {
+   "answer": "Nuorilang Falls",
+   "tier": 3,
+   "aliases": [
+    "Nuorilang"
+   ]
+  },
+  {
+   "answer": "Pearl Shoal Waterfall",
+   "tier": 3,
+   "aliases": [
+    "Pearl Shoal"
+   ]
+  },
+  {
+   "answer": "Shuzheng Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Diaoshuilou",
+   "tier": 3
+  },
+  {
+   "answer": "Jiulong Falls",
+   "tier": 3,
+   "aliases": [
+    "Nine Dragons Falls"
+   ]
+  },
+  {
+   "answer": "Pongour Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Datanla Falls",
+   "tier": 3,
+   "aliases": [
+    "Datanla"
+   ]
+  },
+  {
+   "answer": "Elephant Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Prenn Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Dray Nur",
+   "tier": 3
+  },
+  {
+   "answer": "Dray Sap",
+   "tier": 3
+  },
+  {
+   "answer": "Thac Bac",
+   "tier": 3,
+   "aliases": [
+    "Silver Waterfall"
+   ]
+  },
+  {
+   "answer": "Tad Fane",
+   "tier": 3
+  },
+  {
+   "answer": "Tad Lo",
+   "tier": 3
+  },
+  {
+   "answer": "Tad Yuang",
+   "tier": 3
+  },
+  {
+   "answer": "Li Phi Falls",
+   "tier": 3,
+   "aliases": [
+    "Somphamit"
+   ]
+  },
+  {
+   "answer": "Kbal Chhay",
+   "tier": 3
+  },
+  {
+   "answer": "Popokvil",
+   "tier": 3
+  },
+  {
+   "answer": "Bou Sra Falls",
+   "tier": 3,
+   "aliases": [
+    "Bousra"
+   ]
+  },
+  {
+   "answer": "Huai Mae Khamin",
+   "tier": 3
+  },
+  {
+   "answer": "Thi Lo Su",
+   "tier": 3,
+   "aliases": [
+    "Thee Lor Sue"
+   ]
+  },
+  {
+   "answer": "Mae Ya Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Wachirathan Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Mae Klang",
+   "tier": 3
+  },
+  {
+   "answer": "Sirithan",
+   "tier": 3
+  },
+  {
+   "answer": "Haew Narok",
+   "tier": 3
+  },
+  {
+   "answer": "Haew Suwat",
+   "tier": 3
+  },
+  {
+   "answer": "Namtok Phlio",
+   "tier": 3
+  },
+  {
+   "answer": "Sai Yok Yai",
+   "tier": 3,
+   "aliases": [
+    "Sai Yok"
+   ]
+  },
+  {
+   "answer": "Pala-U",
+   "tier": 3
+  },
+  {
+   "answer": "Ton Sai Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Bang Pae Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Than Mayom",
+   "tier": 3
+  },
+  {
+   "answer": "Chiang Mai Sticky Waterfall",
+   "tier": 3,
+   "aliases": [
+    "Sticky Waterfall",
+    "Bua Tong"
+   ]
+  },
+  {
+   "answer": "Anisakan Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Dat Taw Gyaint",
+   "tier": 3
+  },
+  {
+   "answer": "Pwe Kauk",
+   "tier": 3
+  },
+  {
+   "answer": "Gokteik",
+   "tier": 3
+  },
+  {
+   "answer": "Tegenungan Waterfall",
+   "tier": 3,
+   "aliases": [
+    "Tegenungan"
+   ]
+  },
+  {
+   "answer": "Gitgit Waterfall",
+   "tier": 3,
+   "aliases": [
+    "Gitgit"
+   ]
+  },
+  {
+   "answer": "Sekumpul Waterfall",
+   "tier": 3,
+   "aliases": [
+    "Sekumpul"
+   ]
+  },
+  {
+   "answer": "Tukad Cepung",
+   "tier": 3
+  },
+  {
+   "answer": "Tibumana",
+   "tier": 3
+  },
+  {
+   "answer": "Kanto Lampo",
+   "tier": 3
+  },
+  {
+   "answer": "Nungnung",
+   "tier": 3
+  },
+  {
+   "answer": "Banyumala",
+   "tier": 3
+  },
+  {
+   "answer": "Munduk Waterfall",
+   "tier": 3,
+   "aliases": [
+    "Munduk"
+   ]
+  },
+  {
+   "answer": "Leke Leke",
+   "tier": 3
+  },
+  {
+   "answer": "Aling-Aling",
+   "tier": 3
+  },
+  {
+   "answer": "Tiu Kelep",
+   "tier": 3,
+   "aliases": [
+    "Sendang Gile"
+   ]
+  },
+  {
+   "answer": "Tumpak Sewu",
+   "tier": 3,
+   "aliases": [
+    "Tumpak Sewu Waterfall"
+   ]
+  },
+  {
+   "answer": "Coban Rondo",
+   "tier": 3
+  },
+  {
+   "answer": "Madakaripura",
+   "tier": 3
+  },
+  {
+   "answer": "Sipiso-piso",
+   "tier": 3
+  },
+  {
+   "answer": "Curug Cikaso",
+   "tier": 3
+  },
+  {
+   "answer": "Curug Leuwi Hejo",
+   "tier": 3
+  },
+  {
+   "answer": "Moramo",
+   "tier": 3
+  },
+  {
+   "answer": "Sri Gethuk",
+   "tier": 3
+  },
+  {
+   "answer": "Kawasan Falls",
+   "tier": 3,
+   "aliases": [
+    "Kawasan"
+   ]
+  },
+  {
+   "answer": "Tinago Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Maria Cristina Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Pagsanjan Falls",
+   "tier": 3,
+   "aliases": [
+    "Pagsanjan"
+   ]
+  },
+  {
+   "answer": "Tappiya Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Bomod-ok Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Asik-Asik Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Tinuy-an Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Hinulugang Taktak",
+   "tier": 3
+  },
+  {
+   "answer": "Dodiongan",
+   "tier": 3
+  },
+  {
+   "answer": "Aliwagwag",
+   "tier": 3
+  },
+  {
+   "answer": "Lata Iskandar",
+   "tier": 3
+  },
+  {
+   "answer": "Sekayu",
+   "tier": 3
+  },
+  {
+   "answer": "Chiling",
+   "tier": 3
+  },
+  {
+   "answer": "Sungai Pisang",
+   "tier": 3
+  },
+  {
+   "answer": "Temurun",
+   "tier": 3
+  },
+  {
+   "answer": "Mahua",
+   "tier": 3
+  },
+  {
+   "answer": "Jerangkang",
+   "tier": 3
+  },
+  {
+   "answer": "Kanching",
+   "tier": 3
+  },
+  {
+   "answer": "Athirappilly Falls",
+   "tier": 3,
+   "aliases": [
+    "Athirapally",
+    "Athirappilly"
+   ]
+  },
+  {
+   "answer": "Shivanasamudra Falls",
+   "tier": 3,
+   "aliases": [
+    "Shivanasamudra"
+   ]
+  },
+  {
+   "answer": "Hogenakkal Falls",
+   "tier": 3,
+   "aliases": [
+    "Hogenakkal"
+   ]
+  },
+  {
+   "answer": "Courtallam",
+   "tier": 3,
+   "aliases": [
+    "Kutralam"
+   ]
+  },
+  {
+   "answer": "Nohkalikai Falls",
+   "tier": 3,
+   "aliases": [
+    "Nohkalikai"
+   ]
+  },
+  {
+   "answer": "Nohsngithiang",
+   "tier": 3,
+   "aliases": [
+    "Seven Sisters Falls (Meghalaya)"
+   ]
+  },
+  {
+   "answer": "Kynrem Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Langshiang",
+   "tier": 3
+  },
+  {
+   "answer": "Bishop Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Dainthlen",
+   "tier": 3
+  },
+  {
+   "answer": "Wei Sawdong",
+   "tier": 3
+  },
+  {
+   "answer": "Vantawng Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Nuranang",
+   "tier": 3,
+   "aliases": [
+    "Jang Falls"
+   ]
+  },
+  {
+   "answer": "Bhagsu",
+   "tier": 3
+  },
+  {
+   "answer": "Jogini",
+   "tier": 3
+  },
+  {
+   "answer": "Rahala",
+   "tier": 3
+  },
+  {
+   "answer": "Vasudhara",
+   "tier": 3
+  },
+  {
+   "answer": "Kempty Falls",
+   "tier": 3,
+   "aliases": [
+    "Kempty"
+   ]
+  },
+  {
+   "answer": "Jharipani",
+   "tier": 3
+  },
+  {
+   "answer": "Hundru Falls",
+   "tier": 3,
+   "aliases": [
+    "Hundru"
+   ]
+  },
+  {
+   "answer": "Dassam Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Jonha",
+   "tier": 3
+  },
+  {
+   "answer": "Lodh Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Chitrakote Falls",
+   "tier": 3,
+   "aliases": [
+    "Chitrakote"
+   ]
+  },
+  {
+   "answer": "Tirathgarh",
+   "tier": 3
+  },
+  {
+   "answer": "Bee Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Duduma",
+   "tier": 3
+  },
+  {
+   "answer": "Khandadhar",
+   "tier": 3
+  },
+  {
+   "answer": "Barehipani",
+   "tier": 3
+  },
+  {
+   "answer": "Kune Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Thoseghar",
+   "tier": 3
+  },
+  {
+   "answer": "Lingmala",
+   "tier": 3
+  },
+  {
+   "answer": "Vajrai",
+   "tier": 3
+  },
+  {
+   "answer": "Bhivpuri",
+   "tier": 3
+  },
+  {
+   "answer": "Dabhosa",
+   "tier": 3
+  },
+  {
+   "answer": "Kunchikal Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Barkana",
+   "tier": 3
+  },
+  {
+   "answer": "Unchalli",
+   "tier": 3
+  },
+  {
+   "answer": "Magod",
+   "tier": 3
+  },
+  {
+   "answer": "Sathodi",
+   "tier": 3
+  },
+  {
+   "answer": "Abbey Falls",
+   "tier": 3,
+   "aliases": [
+    "Abbi Falls"
+   ]
+  },
+  {
+   "answer": "Iruppu",
+   "tier": 3
+  },
+  {
+   "answer": "Mallalli",
+   "tier": 3
+  },
+  {
+   "answer": "Hebbe",
+   "tier": 3
+  },
+  {
+   "answer": "Kalhatti",
+   "tier": 3
+  },
+  {
+   "answer": "Catherine Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Meenmutty",
+   "tier": 3
+  },
+  {
+   "answer": "Soochipara",
+   "tier": 3
+  },
+  {
+   "answer": "Thommankuthu",
+   "tier": 3
+  },
+  {
+   "answer": "Palaruvi",
+   "tier": 3
+  },
+  {
+   "answer": "Vazhachal",
+   "tier": 3
+  },
+  {
+   "answer": "Kumbakkarai",
+   "tier": 3
+  },
+  {
+   "answer": "Kiliyur",
+   "tier": 3
+  },
+  {
+   "answer": "Pykara",
+   "tier": 3
+  },
+  {
+   "answer": "Thalaiyar",
+   "tier": 3
+  },
+  {
+   "answer": "Bambarakanda",
+   "tier": 3,
+   "aliases": [
+    "Bambarakanda Falls"
+   ]
+  },
+  {
+   "answer": "Diyaluma Falls",
+   "tier": 3,
+   "aliases": [
+    "Diyaluma"
+   ]
+  },
+  {
+   "answer": "Ravana Falls",
+   "tier": 3,
+   "aliases": [
+    "Ravana Ella"
+   ]
+  },
+  {
+   "answer": "Dunhinda Falls",
+   "tier": 3,
+   "aliases": [
+    "Dunhinda"
+   ]
+  },
+  {
+   "answer": "St Clair's Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Devon Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Baker's Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Laxapana",
+   "tier": 3
+  },
+  {
+   "answer": "Bopath Ella",
+   "tier": 3
+  },
+  {
+   "answer": "Aberdeen Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Ramboda Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Devi's Falls",
+   "tier": 3,
+   "aliases": [
+    "Davis Falls",
+    "Patale Chhango"
+   ]
+  },
+  {
+   "answer": "Hyatung Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Rupse Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Jhor",
+   "tier": 3
+  },
+  {
+   "answer": "Kakani",
+   "tier": 3
+  },
+  {
+   "answer": "Chhahare",
+   "tier": 3
+  },
+  {
+   "answer": "Narayanthan",
+   "tier": 3
+  },
+  {
+   "answer": "Montezuma Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Mossman Gorge",
+   "tier": 3
+  },
+  {
+   "answer": "Bhedaghat",
+   "aliases": [
+    "Dhuandhar Falls",
+    "Dhuandhar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Na Mueang Waterfall",
+   "aliases": [
+    "Hin Lat"
+   ],
+   "tier": 3
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Waterfall",
+   "aliases": [
+    "Falls",
+    "Cascade",
+    "Rapids",
+    "River",
+    "Cataract"
+   ],
+   "reason": "Which falls? The deep wants a name."
+  },
+  {
+   "answer": "Amazon",
+   "aliases": [
+    "Nile",
+    "Zambezi",
+    "Lake Victoria",
+    "Grand Canyon"
+   ],
+   "reason": "A river, lake or landmark, not a waterfall."
+  }
+ ],
+ "section": "World"
+}

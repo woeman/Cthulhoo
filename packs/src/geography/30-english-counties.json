@@ -1,0 +1,1244 @@
+{
+ "id": "geography-english-counties",
+ "text": "Name a county of England.",
+ "category": "geography",
+ "flavor": "Shires older than the Conquest, and others that lasted barely a decade. The land remembers them all.",
+ "rules": "Any county of England, past or present: ceremonial, historic, metropolitan or abolished, however long ago. Welsh, Scottish and Irish counties don't count, nor do unitary council areas, nor towns that were once counties of themselves, unless they still are.",
+ "answers": [
+  {
+   "answer": "Kent",
+   "aliases": [
+    "County of Kent"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Yorkshire",
+   "aliases": [
+    "Yorks",
+    "County of York",
+    "God's Own County",
+    "County of Yorkshire"
+   ],
+   "tier": 1,
+   "lore": "The largest historic county, so big it was split into three ridings, from an old Norse word for 'thirds'."
+  },
+  {
+   "answer": "Essex",
+   "aliases": [
+    "County of Essex"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Surrey",
+   "aliases": [
+    "County of Surrey"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Devon",
+   "aliases": [
+    "Devonshire",
+    "County of Devon"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cornwall",
+   "aliases": [
+    "Kernow",
+    "County of Cornwall"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Norfolk",
+   "aliases": [
+    "County of Norfolk"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Suffolk",
+   "aliases": [
+    "County of Suffolk"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lancashire",
+   "aliases": [
+    "Lancs",
+    "County Palatine of Lancaster",
+    "County of Lancashire"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hampshire",
+   "aliases": [
+    "Hants",
+    "County of Southampton",
+    "Southamptonshire",
+    "County of Hampshire"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sussex",
+   "aliases": [
+    "County of Sussex"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Somerset",
+   "aliases": [
+    "Somersetshire",
+    "County of Somerset"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dorset",
+   "aliases": [
+    "Dorsetshire",
+    "County of Dorset"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Berkshire",
+   "aliases": [
+    "Berks",
+    "Royal County of Berkshire",
+    "County of Berkshire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oxfordshire",
+   "aliases": [
+    "Oxon",
+    "County of Oxfordshire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cambridgeshire",
+   "aliases": [
+    "Cambs",
+    "County of Cambridgeshire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hertfordshire",
+   "aliases": [
+    "Herts",
+    "County of Hertfordshire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Buckinghamshire",
+   "aliases": [
+    "Bucks",
+    "County of Buckinghamshire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wiltshire",
+   "aliases": [
+    "Wilts",
+    "County of Wiltshire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gloucestershire",
+   "aliases": [
+    "Glos",
+    "Gloucs",
+    "County of Gloucestershire",
+    "Glostershire",
+    "Gloucestshire",
+    "Glosters"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cheshire",
+   "aliases": [
+    "County Palatine of Chester",
+    "County of Cheshire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Derbyshire",
+   "aliases": [
+    "Derbys",
+    "County of Derbyshire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nottinghamshire",
+   "aliases": [
+    "Notts",
+    "County of Nottinghamshire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lincolnshire",
+   "aliases": [
+    "Lincs",
+    "County of Lincolnshire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Leicestershire",
+   "aliases": [
+    "Leics",
+    "County of Leicestershire",
+    "Lestershire",
+    "Lestershire county",
+    "Leicestershire county"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Warwickshire",
+   "aliases": [
+    "Warks",
+    "Warwicks",
+    "County of Warwickshire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Staffordshire",
+   "aliases": [
+    "Staffs",
+    "County of Staffordshire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shropshire",
+   "aliases": [
+    "Salop",
+    "Shrops",
+    "County of Shropshire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Worcestershire",
+   "aliases": [
+    "Worcs",
+    "County of Worcestershire",
+    "Wustershire",
+    "Woostershire",
+    "Worstershire",
+    "Worchestershire",
+    "Worcestshire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Northumberland",
+   "aliases": [
+    "Northd",
+    "Northumb",
+    "County of Northumberland"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Durham",
+   "aliases": [
+    "County Durham",
+    "Co Durham",
+    "County Palatine of Durham",
+    "County of Durham"
+   ],
+   "tier": 2,
+   "lore": "Once ruled by prince-bishops, who held powers almost like a king's."
+  },
+  {
+   "answer": "Cumbria",
+   "aliases": [
+    "County of Cumbria"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Greater Manchester",
+   "aliases": [
+    "Gtr Manchester",
+    "County of Greater Manchester"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Merseyside",
+   "aliases": [
+    "County of Merseyside"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "West Midlands",
+   "aliases": [
+    "County of West Midlands"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Middlesex",
+   "aliases": [
+    "Middx",
+    "County of Middlesex"
+   ],
+   "tier": 2,
+   "lore": "Abolished in 1965 and swallowed almost whole by Greater London, yet it still fields a county cricket team."
+  },
+  {
+   "answer": "West Yorkshire",
+   "aliases": [
+    "W Yorkshire",
+    "West Yorks",
+    "County of West Yorkshire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "North Yorkshire",
+   "aliases": [
+    "N Yorkshire",
+    "North Yorks",
+    "County of North Yorkshire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "South Yorkshire",
+   "aliases": [
+    "S Yorkshire",
+    "South Yorks",
+    "County of South Yorkshire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Greater London",
+   "aliases": [
+    "London",
+    "County of Greater London"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "East Sussex",
+   "aliases": [
+    "E Sussex",
+    "County of East Sussex"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "West Sussex",
+   "aliases": [
+    "W Sussex",
+    "County of West Sussex"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bedfordshire",
+   "aliases": [
+    "Beds",
+    "County of Bedfordshire"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Northamptonshire",
+   "aliases": [
+    "Northants",
+    "County of Northamptonshire"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Herefordshire",
+   "aliases": [
+    "Herefs",
+    "County of Herefordshire"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rutland",
+   "aliases": [
+    "Rutlandshire",
+    "County of Rutland"
+   ],
+   "tier": 3,
+   "lore": "England's smallest historic county. It was abolished in 1974 and restored in 1997."
+  },
+  {
+   "answer": "Isle of Wight",
+   "aliases": [
+    "IOW",
+    "Wight",
+    "Vectis"
+   ],
+   "tier": 3,
+   "lore": "The only English county that is entirely an island."
+  },
+  {
+   "answer": "Tyne and Wear",
+   "tier": 3
+  },
+  {
+   "answer": "Cumberland",
+   "aliases": [
+    "County of Cumberland"
+   ],
+   "tier": 3,
+   "lore": "Merged into Cumbria in 1974, then revived in 2023 as the name of a new council."
+  },
+  {
+   "answer": "Westmorland",
+   "aliases": [
+    "Westmoreland",
+    "County of Westmorland"
+   ],
+   "tier": 3,
+   "lore": "Merged into Cumbria in 1974, though its name lives on in a council created in 2023."
+  },
+  {
+   "answer": "Avon",
+   "aliases": [
+    "County of Avon"
+   ],
+   "tier": 3,
+   "lore": "Lived from 1974 to 1996, named after the river that runs through Bristol and Bath."
+  },
+  {
+   "answer": "Humberside",
+   "aliases": [
+    "County of Humberside"
+   ],
+   "tier": 3,
+   "lore": "Created in 1974 to straddle the Humber estuary, and abolished in 1996."
+  },
+  {
+   "answer": "Cleveland",
+   "aliases": [
+    "County of Cleveland"
+   ],
+   "tier": 3,
+   "lore": "Created in 1974 around Teesside, and abolished in 1996."
+  },
+  {
+   "answer": "East Riding of Yorkshire",
+   "aliases": [
+    "East Riding",
+    "East Yorkshire",
+    "East Yorks"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "City of London",
+   "aliases": [
+    "Square Mile"
+   ],
+   "tier": 4,
+   "lore": "The smallest ceremonial county in England, not much more than a square mile."
+  },
+  {
+   "answer": "Bristol",
+   "aliases": [
+    "City of Bristol",
+    "County of Bristol"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Huntingdonshire",
+   "aliases": [
+    "Hunts",
+    "County of Huntingdonshire"
+   ],
+   "tier": 4,
+   "lore": "Merged away in stages in 1965 and 1974, it survives as a district of Cambridgeshire."
+  },
+  {
+   "answer": "Hereford and Worcester",
+   "tier": 4,
+   "lore": "Made in 1974 by joining two old counties, and pulled apart again in 1998."
+  },
+  {
+   "answer": "North Riding of Yorkshire",
+   "aliases": [
+    "North Riding"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "West Riding of Yorkshire",
+   "aliases": [
+    "West Riding"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "County of London",
+   "aliases": [
+    "London County"
+   ],
+   "tier": 4,
+   "lore": "Created in 1889, and swallowed by Greater London in 1965."
+  },
+  {
+   "answer": "Isle of Ely",
+   "tier": 5,
+   "lore": "An island in the Fens until they were drained, and a county from 1889 to 1965."
+  },
+  {
+   "answer": "Soke of Peterborough",
+   "aliases": [
+    "Peterborough Soke"
+   ],
+   "tier": 5,
+   "lore": "A county of its own from 1889 to 1965, centred on Peterborough."
+  },
+  {
+   "answer": "Cambridgeshire and Isle of Ely",
+   "tier": 5
+  },
+  {
+   "answer": "Huntingdon and Peterborough",
+   "tier": 5
+  },
+  {
+   "answer": "East Suffolk",
+   "aliases": [
+    "County of East Suffolk"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "West Suffolk",
+   "aliases": [
+    "County of West Suffolk"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kesteven",
+   "aliases": [
+    "Parts of Kesteven",
+    "County of Kesteven"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lindsey",
+   "aliases": [
+    "Parts of Lindsey",
+    "County of Lindsey"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Monmouthshire",
+   "aliases": [
+    "County of Monmouthshire"
+   ],
+   "tier": 5,
+   "lore": "For centuries its courts sat on an English circuit, and many laws and maps treated it as English. Only in 1974 was it settled as Welsh."
+  },
+  {
+   "answer": "Holland",
+   "aliases": [
+    "Parts of Holland"
+   ],
+   "tier": 6,
+   "lore": "Not the Netherlands: the fenland corner of Lincolnshire, a county in its own right from 1889 to 1974."
+  },
+  {
+   "answer": "Hexhamshire",
+   "aliases": [
+    "Liberty of Hexhamshire",
+    "County of Hexhamshire"
+   ],
+   "tier": 6,
+   "lore": "A county palatine ruled by the Archbishops of York, until an Act of 1572 folded it into Northumberland."
+  },
+  {
+   "answer": "Winchcombeshire",
+   "aliases": [
+    "Winchcombshire",
+    "County of Winchcombeshire"
+   ],
+   "tier": 6,
+   "lore": "An Anglo-Saxon county around Winchcombe, merged into Gloucestershire in the early 11th century, probably by Cnut."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Glamorgan",
+   "aliases": [
+    "Pembrokeshire",
+    "Carmarthenshire",
+    "Cardiganshire",
+    "Ceredigion",
+    "Brecknockshire",
+    "Breconshire",
+    "Radnorshire",
+    "Montgomeryshire",
+    "Merionethshire",
+    "Merioneth",
+    "Caernarfonshire",
+    "Caernarvonshire",
+    "Carnarvonshire",
+    "Denbighshire",
+    "Flintshire",
+    "Anglesey",
+    "Ynys Môn",
+    "Powys",
+    "Gwynedd",
+    "Dyfed",
+    "Clwyd",
+    "Gwent",
+    "Mid Glamorgan",
+    "South Glamorgan",
+    "West Glamorgan",
+    "Vale of Glamorgan",
+    "Conwy",
+    "Wrexham",
+    "Bridgend",
+    "Caerphilly",
+    "Torfaen",
+    "Blaenau Gwent",
+    "Rhondda Cynon Taf",
+    "Neath Port Talbot"
+   ],
+   "reason": "A county of Wales, not England."
+  },
+  {
+   "answer": "Fife",
+   "aliases": [
+    "Aberdeenshire",
+    "Angus",
+    "Forfarshire",
+    "Argyll",
+    "Argyllshire",
+    "Ayrshire",
+    "Banffshire",
+    "Bute",
+    "Buteshire",
+    "Caithness",
+    "Clackmannanshire",
+    "Dumfriesshire",
+    "Dunbartonshire",
+    "Dumbartonshire",
+    "East Lothian",
+    "Haddingtonshire",
+    "Inverness-shire",
+    "Kincardineshire",
+    "Kinross-shire",
+    "Kirkcudbrightshire",
+    "Lanarkshire",
+    "Midlothian",
+    "Edinburghshire",
+    "Moray",
+    "Elginshire",
+    "Nairnshire",
+    "Orkney",
+    "Peeblesshire",
+    "Perthshire",
+    "Renfrewshire",
+    "Ross and Cromarty",
+    "Ross-shire",
+    "Cromartyshire",
+    "Roxburghshire",
+    "Selkirkshire",
+    "Shetland",
+    "Stirlingshire",
+    "Sutherland",
+    "West Lothian",
+    "Linlithgowshire",
+    "Wigtownshire",
+    "Lothian",
+    "Strathclyde",
+    "Grampian",
+    "Tayside",
+    "Scottish Borders",
+    "Dumfries and Galloway",
+    "Galloway",
+    "Western Isles"
+   ],
+   "reason": "A county of Scotland, not England."
+  },
+  {
+   "answer": "Berwickshire",
+   "reason": "Scottish, though the town of Berwick itself ended up in England."
+  },
+  {
+   "answer": "Antrim",
+   "aliases": [
+    "County Antrim",
+    "Co Antrim",
+    "Armagh",
+    "Down",
+    "Fermanagh",
+    "Londonderry",
+    "Derry",
+    "Tyrone",
+    "County Armagh",
+    "Co Armagh",
+    "County Down",
+    "Co Down",
+    "County Fermanagh",
+    "Co Fermanagh",
+    "County Londonderry",
+    "Co Londonderry",
+    "County Derry",
+    "Co Derry",
+    "County Tyrone",
+    "Co Tyrone"
+   ],
+   "reason": "A county of Northern Ireland, not England."
+  },
+  {
+   "answer": "Cork",
+   "aliases": [
+    "County Cork",
+    "Co Cork",
+    "Kerry",
+    "Dublin",
+    "Galway",
+    "Mayo",
+    "Donegal",
+    "Limerick",
+    "Clare",
+    "Tipperary",
+    "Waterford",
+    "Wexford",
+    "Wicklow",
+    "Kildare",
+    "Meath",
+    "Louth",
+    "Kilkenny",
+    "Carlow",
+    "Laois",
+    "Offaly",
+    "Westmeath",
+    "Longford",
+    "Roscommon",
+    "Sligo",
+    "Leitrim",
+    "Cavan",
+    "Monaghan",
+    "County Kerry",
+    "Co Kerry",
+    "County Dublin",
+    "Co Dublin",
+    "County Galway",
+    "Co Galway",
+    "County Mayo",
+    "Co Mayo",
+    "County Donegal",
+    "Co Donegal",
+    "County Limerick",
+    "Co Limerick",
+    "County Clare",
+    "Co Clare",
+    "County Tipperary",
+    "Co Tipperary",
+    "County Waterford",
+    "Co Waterford",
+    "County Wexford",
+    "Co Wexford",
+    "County Wicklow",
+    "Co Wicklow",
+    "County Kildare",
+    "Co Kildare",
+    "County Meath",
+    "Co Meath",
+    "County Louth",
+    "Co Louth",
+    "County Kilkenny",
+    "Co Kilkenny",
+    "County Carlow",
+    "Co Carlow",
+    "County Laois",
+    "Co Laois",
+    "County Offaly",
+    "Co Offaly",
+    "County Westmeath",
+    "Co Westmeath",
+    "County Longford",
+    "Co Longford",
+    "County Roscommon",
+    "Co Roscommon",
+    "County Sligo",
+    "Co Sligo",
+    "County Leitrim",
+    "Co Leitrim",
+    "County Cavan",
+    "Co Cavan",
+    "County Monaghan",
+    "Co Monaghan"
+   ],
+   "reason": "A county of Ireland, not England."
+  },
+  {
+   "answer": "Isle of Man",
+   "reason": "A Crown dependency with its own parliament, not part of England."
+  },
+  {
+   "answer": "Jersey",
+   "aliases": [
+    "Guernsey",
+    "Channel Islands",
+    "Alderney",
+    "Sark"
+   ],
+   "reason": "A Crown dependency, not part of England."
+  },
+  {
+   "answer": "Isles of Scilly",
+   "aliases": [
+    "Scilly",
+    "Scilly Isles"
+   ],
+   "reason": "Part of Cornwall, though the islands run their own council."
+  },
+  {
+   "answer": "Cotswolds",
+   "aliases": [
+    "Cotswold Hills"
+   ],
+   "reason": "Hills spread across several counties, not a county."
+  },
+  {
+   "answer": "Lake District",
+   "aliases": [
+    "The Lakes",
+    "Lakeland"
+   ],
+   "reason": "A national park, in Cumbria."
+  },
+  {
+   "answer": "Peak District",
+   "aliases": [
+    "The Peaks"
+   ],
+   "reason": "A national park, mostly in Derbyshire."
+  },
+  {
+   "answer": "Home Counties",
+   "reason": "A nickname for the counties around London. Name one of them."
+  },
+  {
+   "answer": "West Country",
+   "aliases": [
+    "East Anglia",
+    "Midlands",
+    "East Midlands",
+    "North East",
+    "North West",
+    "South East",
+    "South West",
+    "Black Country",
+    "The Fens",
+    "Fenland",
+    "Thames Valley",
+    "The North"
+   ],
+   "reason": "A region, not a county."
+  },
+  {
+   "answer": "Wessex",
+   "reason": "An Anglo-Saxon kingdom, and the setting of Thomas Hardy's novels, but never a county."
+  },
+  {
+   "answer": "Mercia",
+   "aliases": [
+    "Kingdom of Mercia"
+   ],
+   "reason": "An Anglo-Saxon kingdom of the Midlands, far bigger than any county."
+  },
+  {
+   "answer": "Danelaw",
+   "reason": "The part of England under Danish law in Viking times, not a county."
+  },
+  {
+   "answer": "Craven",
+   "reason": "An old district of North Yorkshire, abolished in 2023, not a county."
+  },
+  {
+   "answer": "Holderness",
+   "reason": "A flat stretch of the Yorkshire coast, not a county."
+  },
+  {
+   "answer": "Cinque Ports",
+   "reason": "A league of old Channel ports with ancient privileges, not a county."
+  },
+  {
+   "answer": "Inner London",
+   "aliases": [
+    "Outer London",
+    "Central London"
+   ],
+   "reason": "Part of Greater London, not a county of its own."
+  },
+  {
+   "answer": "Berwick-upon-Tweed",
+   "aliases": [
+    "Berwick"
+   ],
+   "reason": "A town that changed hands between England and Scotland many times. It is in Northumberland now."
+  },
+  {
+   "answer": "Lichfield",
+   "aliases": [
+    "Poole",
+    "Hullshire",
+    "County of the City of York"
+   ],
+   "reason": "A town or city that was once a county of itself, but isn't a county now."
+  },
+  {
+   "answer": "Northumbria",
+   "reason": "An Anglo-Saxon kingdom and today a region. The county is Northumberland."
+  },
+  {
+   "answer": "Wirral",
+   "reason": "A peninsula, split between Merseyside and Cheshire."
+  },
+  {
+   "answer": "Furness",
+   "reason": "A peninsula and district, once part of Lancashire and now in Cumbria."
+  },
+  {
+   "answer": "Teesside",
+   "reason": "An area of towns along the Tees. The county created for it in 1974 is gone now."
+  },
+  {
+   "answer": "Tyneside",
+   "aliases": [
+    "Wearside"
+   ],
+   "reason": "A conurbation, not a county. Its county is named after two rivers."
+  },
+  {
+   "answer": "Hallamshire",
+   "reason": "An old name for the country around Sheffield, but never a county."
+  },
+  {
+   "answer": "Richmondshire",
+   "reason": "A district of North Yorkshire. It has the -shire, but it was never a county."
+  },
+  {
+   "answer": "Midsomer",
+   "reason": "Fictional, which is a relief, given the murder rate."
+  },
+  {
+   "answer": "Barsetshire",
+   "reason": "Anthony Trollope's invention. Its cathedral town is fictional too."
+  },
+  {
+   "answer": "Borsetshire",
+   "reason": "Home of The Archers, and entirely fictional."
+  },
+  {
+   "answer": "Loamshire",
+   "reason": "A stand-in county for novelists, found on no map."
+  },
+  {
+   "answer": "South Riding",
+   "reason": "Winifred Holtby's fictional riding of Yorkshire."
+  },
+  {
+   "answer": "The Shire",
+   "aliases": [
+    "Hobbiton"
+   ],
+   "reason": "Tolkien's. The hobbits are not taking visitors."
+  },
+  {
+   "answer": "Oxford",
+   "aliases": [
+    "Cambridge",
+    "Bedford",
+    "Hertford",
+    "Buckingham",
+    "Northampton",
+    "Nottingham",
+    "Leicester",
+    "Derby",
+    "Lincoln",
+    "Warwick",
+    "Stafford",
+    "Worcester",
+    "Hereford",
+    "Gloucester",
+    "Huntingdon",
+    "Lancaster",
+    "Chester",
+    "York",
+    "Shrewsbury",
+    "Monmouth"
+   ],
+   "reason": "That's a town or city, not a county, though a county takes its name from it."
+  },
+  {
+   "answer": "Manchester",
+   "aliases": [
+    "Salford",
+    "Bolton",
+    "Wigan",
+    "Stockport"
+   ],
+   "reason": "A city or town. Its metropolitan county is Greater Manchester."
+  },
+  {
+   "answer": "Liverpool",
+   "reason": "A city in Merseyside."
+  },
+  {
+   "answer": "Birmingham",
+   "aliases": [
+    "Coventry",
+    "Wolverhampton"
+   ],
+   "reason": "A city in the West Midlands."
+  },
+  {
+   "answer": "Leeds",
+   "aliases": [
+    "Bradford",
+    "Wakefield",
+    "Huddersfield"
+   ],
+   "reason": "A city or town in West Yorkshire."
+  },
+  {
+   "answer": "Sheffield",
+   "aliases": [
+    "Doncaster",
+    "Rotherham",
+    "Barnsley"
+   ],
+   "reason": "A city or town in South Yorkshire."
+  },
+  {
+   "answer": "Newcastle",
+   "aliases": [
+    "Newcastle upon Tyne",
+    "Sunderland",
+    "Gateshead"
+   ],
+   "reason": "A city or town. Its metropolitan county is named after two rivers."
+  },
+  {
+   "answer": "Hull",
+   "aliases": [
+    "Kingston upon Hull"
+   ],
+   "reason": "A city in Yorkshire."
+  },
+  {
+   "answer": "Brighton",
+   "reason": "A city in Sussex."
+  },
+  {
+   "answer": "Portsmouth",
+   "aliases": [
+    "Southampton",
+    "Winchester"
+   ],
+   "reason": "A city in Hampshire."
+  },
+  {
+   "answer": "Plymouth",
+   "aliases": [
+    "Exeter"
+   ],
+   "reason": "A city in Devon."
+  },
+  {
+   "answer": "Norwich",
+   "reason": "A city in Norfolk."
+  },
+  {
+   "answer": "Ipswich",
+   "reason": "A town in Suffolk."
+  },
+  {
+   "answer": "Canterbury",
+   "aliases": [
+    "Maidstone",
+    "Dover",
+    "Margate",
+    "Folkestone"
+   ],
+   "reason": "A city or town in Kent."
+  },
+  {
+   "answer": "Bath",
+   "reason": "A city in Somerset."
+  },
+  {
+   "answer": "Ely",
+   "reason": "A cathedral city. Its isle was a county once, though; try the full name."
+  },
+  {
+   "answer": "Peterborough",
+   "reason": "A city. Its soke was a county once, though; try the full name."
+  },
+  {
+   "answer": "North Somerset",
+   "aliases": [
+    "South Gloucestershire",
+    "Bath and North East Somerset",
+    "BANES",
+    "West Berkshire",
+    "Central Bedfordshire",
+    "Cheshire East",
+    "Cheshire West and Chester",
+    "North Lincolnshire",
+    "North East Lincolnshire",
+    "North Northamptonshire",
+    "West Northamptonshire",
+    "Westmorland and Furness",
+    "Redcar and Cleveland",
+    "Telford and Wrekin",
+    "Blackburn with Darwen",
+    "Windsor and Maidenhead",
+    "Bracknell Forest",
+    "Brighton and Hove",
+    "Medway",
+    "Thurrock",
+    "Halton",
+    "Torbay",
+    "Milton Keynes",
+    "Swindon",
+    "Luton",
+    "Southend-on-Sea",
+    "Wokingham",
+    "Slough",
+    "Reading",
+    "Stockton-on-Tees",
+    "Hartlepool",
+    "Darlington",
+    "Middlesbrough",
+    "Warrington",
+    "Bournemouth, Christchurch and Poole",
+    "West Surrey",
+    "East Surrey"
+   ],
+   "reason": "A unitary council area, not a county. Try the county it sits in."
+  },
+  {
+   "answer": "England",
+   "reason": "That's the whole country. Name one of its counties."
+  },
+  {
+   "answer": "Wales",
+   "aliases": [
+    "Scotland",
+    "Ireland",
+    "Northern Ireland",
+    "Britain",
+    "Great Britain",
+    "UK",
+    "United Kingdom"
+   ],
+   "reason": "A country, not an English county."
+  },
+  {
+   "answer": "Norfolk Island",
+   "reason": "An Australian territory in the Pacific, named after a Duchess of Norfolk. The county is plain Norfolk."
+  },
+  {
+   "answer": "New South Wales",
+   "aliases": [
+    "NSW"
+   ],
+   "reason": "An Australian state. Cook named it after Wales, not after any English county."
+  },
+  {
+   "answer": "Sutherland Shire",
+   "reason": "Sydney's own Shire, and a long way from England."
+  },
+  {
+   "answer": "New Hampshire",
+   "aliases": [
+    "New York"
+   ],
+   "reason": "An American state with a name borrowed from England. The deep wants the original."
+  },
+  {
+   "answer": "Windsor",
+   "reason": "A town in Berkshire, castle and all."
+  },
+  {
+   "answer": "Blackpool",
+   "aliases": [
+    "Preston",
+    "Blackburn",
+    "Burnley"
+   ],
+   "reason": "A town in Lancashire."
+  },
+  {
+   "answer": "Stonehenge",
+   "reason": "A stone circle in Wiltshire, not a county."
+  },
+  {
+   "answer": "Edinburgh",
+   "aliases": [
+    "Glasgow",
+    "Cardiff",
+    "Swansea",
+    "Belfast",
+    "Aberdeen",
+    "Dundee",
+    "Inverness"
+   ],
+   "reason": "A city, and not an English one."
+  },
+  {
+   "answer": "Isle of Skye",
+   "aliases": [
+    "Skye",
+    "Hebrides",
+    "Outer Hebrides"
+   ],
+   "reason": "A Scottish island, not an English county."
+  },
+  {
+   "answer": "Sherwood Forest",
+   "aliases": [
+    "Sherwood"
+   ],
+   "reason": "A forest in Nottinghamshire, outlaws included. Not a county."
+  }
+ ],
+ "section": "World"
+}

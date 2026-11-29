@@ -1,0 +1,315 @@
+{
+ "id": "ethics-unethical-experiments",
+ "text": "Name an experiment or study now seen as unethical.",
+ "category": "science",
+ "flavor": "Science that forgot the people in it. These are why consent and ethics boards exist today.",
+ "rules": "Any real experiment, study or research programme widely condemned for how it treated its subjects, by its common name.",
+ "answers": [
+  {
+   "answer": "Stanford prison experiment",
+   "aliases": [
+    "Stanford experiment",
+    "Zimbardo experiment",
+    "Zimbardo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Milgram experiment",
+   "aliases": [
+    "Milgram",
+    "Milgram obedience experiment",
+    "Obedience experiment",
+    "Shock experiment"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tuskegee syphilis study",
+   "aliases": [
+    "Tuskegee",
+    "Tuskegee experiment",
+    "Tuskegee study"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Little Albert experiment",
+   "aliases": [
+    "Little Albert",
+    "Little Albert study",
+    "Watson"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nazi human experiments",
+   "aliases": [
+    "Nazi experiments",
+    "Mengele",
+    "Josef Mengele",
+    "Auschwitz experiments",
+    "Dachau experiments"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Unit 731",
+   "tier": 2
+  },
+  {
+   "answer": "MKUltra",
+   "aliases": [
+    "Project MKUltra"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Harlow's monkey experiments",
+   "aliases": [
+    "Harlow",
+    "Harry Harlow",
+    "Pit of despair",
+    "Rhesus monkey experiments",
+    "Wire mother"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Monster Study",
+   "tier": 2
+  },
+  {
+   "answer": "Henrietta Lacks",
+   "aliases": [
+    "HeLa",
+    "HeLa cells"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "David Reimer",
+   "aliases": [
+    "John Money",
+    "John/Joan case"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Guatemala syphilis experiments",
+   "aliases": [
+    "Guatemala syphilis study",
+    "Guatemala experiments"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Facebook emotional contagion study",
+   "aliases": [
+    "Facebook experiment",
+    "Facebook mood experiment"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Third Wave",
+   "aliases": [
+    "Third Wave experiment"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Robbers Cave experiment",
+   "aliases": [
+    "Robbers Cave"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Willowbrook hepatitis study",
+   "aliases": [
+    "Willowbrook",
+    "Willowbrook State School"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chelmsford Private Hospital",
+   "aliases": [
+    "Chelmsford",
+    "Deep sleep therapy",
+    "Harry Bailey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Maralinga",
+   "aliases": [
+    "Maralinga tests",
+    "British nuclear tests",
+    "Emu Field"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Project 4.1",
+   "aliases": [
+    "Marshall Islands radiation study",
+    "Bikini Atoll"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Plutonium injections",
+   "aliases": [
+    "Plutonium files",
+    "Human radiation experiments"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Operation Sea-Spray",
+   "aliases": [
+    "Sea-Spray"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Holmesburg prison experiments",
+   "aliases": [
+    "Holmesburg",
+    "Albert Kligman"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aversion Project",
+   "tier": 3
+  },
+  {
+   "answer": "Tearoom Trade",
+   "aliases": [
+    "Laud Humphreys"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Northwick Park drug trial",
+   "aliases": [
+    "TGN1412",
+    "Elephant Man trial"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jesse Gelsinger",
+   "aliases": [
+    "Gelsinger",
+    "Gene therapy trial"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cincinnati radiation experiments",
+   "tier": 3
+  },
+  {
+   "answer": "Sloan-Kettering cancer injections",
+   "aliases": [
+    "Chester Southam",
+    "Jewish Chronic Disease Hospital"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Midnight Climax",
+   "aliases": [
+    "Operation Midnight Climax"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Project Bluebird",
+   "aliases": [
+    "Project Artichoke"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Porton Down",
+   "aliases": [
+    "Porton Down experiments",
+    "Ronald Maddison"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Edgewood Arsenal",
+   "aliases": [
+    "Edgewood experiments"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Project SHAD",
+   "aliases": [
+    "Project 112"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Montreal experiments",
+   "aliases": [
+    "Ewen Cameron",
+    "Allan Memorial Institute"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Doctors' Trial",
+   "aliases": [
+    "Nuremberg Code"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The trial of the Nazi doctors, and the consent code that came from it. Not a study, but it belongs here."
+    }
+   ]
+  },
+  {
+   "answer": "Vipeholm experiments",
+   "aliases": [
+    "Vipeholm"
+   ],
+   "tier": 6,
+   "lore": "At Vipeholm hospital in Sweden in the late 1940s, patients with disabilities were fed piles of sweets, without consent, to see what sugar did to teeth."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Experiment",
+   "aliases": [
+    "Study",
+    "Research",
+    "Science",
+    "Test",
+    "Trial",
+    "Lab",
+    "Laboratory",
+    "Clinical trial",
+    "Animal testing"
+   ],
+   "reason": "Which experiment or study? The deep wants a name."
+  },
+  {
+   "answer": "Schrödinger's cat",
+   "aliases": [
+    "Double-slit experiment",
+    "Marshmallow test"
+   ],
+   "reason": "A famous experiment, but not mainly remembered as unethical."
+  }
+ ],
+ "section": "Research ethics"
+}

@@ -1,0 +1,1108 @@
+{
+ "id": "anatomy-venomous-australian-animals",
+ "text": "Name a venomous Australian animal.",
+ "category": "nature",
+ "flavor": "Fangs, stings and spines in every bush and rock pool. The deep is flattered by the competition.",
+ "rules": "Any venomous animal found in Australia or its waters, land or sea, by its common or scientific name.",
+ "answers": [
+  {
+   "answer": "Redback spider",
+   "aliases": [
+    "Redback",
+    "Redbacks",
+    "Latrodectus hasselti"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Funnel-web spider",
+   "aliases": [
+    "Funnel web",
+    "Sydney funnel-web",
+    "Sydney funnel-web spider",
+    "Northern tree funnel-web",
+    "Blue Mountains funnel-web",
+    "Atrax robustus",
+    "Atrax"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Box jellyfish",
+   "aliases": [
+    "Box jelly",
+    "Sea wasp",
+    "Chironex",
+    "Box jellies",
+    "Box jellyfishes",
+    "Chironex fleckeri",
+    "Marine stinger"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Inland taipan",
+   "aliases": [
+    "Taipan",
+    "Fierce snake",
+    "Coastal taipan",
+    "Western taipan",
+    "Small-scaled snake",
+    "Oxyuranus",
+    "Taipan snake"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Eastern brown snake",
+   "aliases": [
+    "Brown snake",
+    "Eastern brown",
+    "Common brown snake",
+    "Pseudonaja textilis",
+    "Pseudonaja"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Blue-ringed octopus",
+   "aliases": [
+    "Blue-ring",
+    "Blue-ringed octopuses",
+    "Blue ring octopus",
+    "Blue-ringed octopi",
+    "Hapalochlaena"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stonefish",
+   "aliases": [
+    "Reef stonefish",
+    "Estuarine stonefish",
+    "Synanceia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Irukandji",
+   "aliases": [
+    "Irukandji jellyfish",
+    "Irukandji jellyfishes",
+    "Irukandji stinger",
+    "Carukia barnesi",
+    "Carukia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Platypus",
+   "aliases": [
+    "Platypuses",
+    "Duck-billed platypus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tiger snake",
+   "aliases": [
+    "Mainland tiger snake",
+    "Black tiger snake",
+    "Notechis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Death adder",
+   "aliases": [
+    "Common death adder",
+    "Northern death adder",
+    "Desert death adder",
+    "Acanthophis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Red-bellied black snake",
+   "aliases": [
+    "Red belly black snake",
+    "Red-bellied black",
+    "Red-belly",
+    "Pseudechis porphyriacus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mulga snake",
+   "aliases": [
+    "King brown",
+    "King brown snake",
+    "Pseudechis australis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Copperhead",
+   "aliases": [
+    "Lowland copperhead",
+    "Copperhead snake",
+    "Highland copperhead",
+    "Pygmy copperhead",
+    "Austrelaps"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bluebottle",
+   "aliases": [
+    "Portuguese man o' war",
+    "Portuguese man-of-war",
+    "Man o' war",
+    "Man-of-war",
+    "Physalia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cone snail",
+   "aliases": [
+    "Cone shell",
+    "Geographer cone",
+    "Textile cone",
+    "Conus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sea snake",
+   "aliases": [
+    "Sea snakes",
+    "Olive sea snake",
+    "Beaked sea snake",
+    "Yellow-bellied sea snake",
+    "Sea krait",
+    "Stokes' sea snake",
+    "Turtle-headed sea snake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stingray",
+   "aliases": [
+    "Stingrays",
+    "Ray",
+    "Smooth stingray",
+    "Eagle ray",
+    "Bull ray",
+    "Fiddler ray",
+    "Stingaree"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bull ant",
+   "aliases": [
+    "Bull ants",
+    "Jack jumper",
+    "Jack jumper ant",
+    "Inchman",
+    "Bulldog ant",
+    "Jumper ant",
+    "Hopper ant",
+    "Green-head ant",
+    "Green-headed ant",
+    "Myrmecia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scorpion",
+   "aliases": [
+    "Scorpions",
+    "Desert scorpion",
+    "Marbled scorpion",
+    "Black rock scorpion",
+    "Wood scorpion"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Centipede",
+   "aliases": [
+    "Centipedes",
+    "Giant centipede",
+    "Giant desert centipede",
+    "Banded centipede",
+    "Scolopendra"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "White-tailed spider",
+   "aliases": [
+    "White tail spider",
+    "White-tail",
+    "Lampona"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mouse spider",
+   "aliases": [
+    "Red-headed mouse spider",
+    "Eastern mouse spider",
+    "Missulena"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Huntsman",
+   "aliases": [
+    "Huntsman spider",
+    "Giant huntsman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wolf spider",
+   "tier": 2
+  },
+  {
+   "answer": "Bees",
+   "aliases": [
+    "Honey bee",
+    "European honey bee",
+    "Native bee",
+    "Blue-banded bee",
+    "Carpenter bee",
+    "Bumblebee"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paper wasp",
+   "aliases": [
+    "Wasps",
+    "European wasp",
+    "Hornet",
+    "Mud dauber",
+    "Mud wasp",
+    "Spider wasp",
+    "Cicada killer",
+    "Thynnid wasp",
+    "Flower wasp"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gympie-Gympie",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A stinging tree, not an animal, but its sting is legendary. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Lionfish",
+   "aliases": [
+    "Firefish",
+    "Red lionfish",
+    "Zebrafish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scorpionfish",
+   "aliases": [
+    "Butterfly cod"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Crown-of-thorns starfish",
+   "aliases": [
+    "Crown of thorns",
+    "COTS"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fire coral",
+   "aliases": [
+    "Stinging coral"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stinging hydroid",
+   "aliases": [
+    "Hydroids",
+    "Fern hydroid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rough-scaled snake",
+   "aliases": [
+    "Clarence River snake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Small-eyed snake",
+   "tier": 3
+  },
+  {
+   "answer": "Black whip snake",
+   "aliases": [
+    "Whip snake",
+    "Yellow-faced whip snake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Western brown snake",
+   "aliases": [
+    "Gwardar",
+    "Gwardar snake",
+    "Western brown"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dugite",
+   "tier": 3
+  },
+  {
+   "answer": "Speckled brown snake",
+   "tier": 3
+  },
+  {
+   "answer": "Broad-headed snake",
+   "tier": 3
+  },
+  {
+   "answer": "Stephens' banded snake",
+   "tier": 3
+  },
+  {
+   "answer": "Pale-headed snake",
+   "tier": 3
+  },
+  {
+   "answer": "Bandy-bandy",
+   "tier": 3
+  },
+  {
+   "answer": "Ringed brown snake",
+   "tier": 3
+  },
+  {
+   "answer": "Spotted black snake",
+   "aliases": [
+    "Blue-bellied black snake",
+    "Blue-bellied black"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Collett's snake",
+   "tier": 3
+  },
+  {
+   "answer": "Brown widow",
+   "tier": 3
+  },
+  {
+   "answer": "Trapdoor spider",
+   "tier": 3
+  },
+  {
+   "answer": "Saddleback caterpillar",
+   "aliases": [
+    "Itchy grub",
+    "Processionary caterpillar",
+    "Bag-shelter moth",
+    "Processionary moth"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Stinging hairs rather than true venom. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Slender stingray",
+   "tier": 3
+  },
+  {
+   "answer": "Catfish",
+   "aliases": [
+    "Striped catfish",
+    "Estuary catfish",
+    "Eeltail catfish",
+    "Freshwater catfish",
+    "Fork-tailed catfish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stinging fish",
+   "aliases": [
+    "Bullrout",
+    "Fortescue",
+    "Bullrout fish",
+    "Waspfish",
+    "Rabbitfish",
+    "Spinefoot",
+    "Old wife",
+    "Flathead",
+    "Red rock cod",
+    "Rock cod",
+    "Eastern fortescue",
+    "Freshwater stonefish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sea anemone",
+   "aliases": [
+    "Anemones",
+    "Hell's fire anemone"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tick",
+   "aliases": [
+    "Paralysis tick",
+    "Ticks",
+    "Scrub tick",
+    "Ixodes holocyclus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Golden orb weaver",
+   "aliases": [
+    "Golden silk orb-weaver"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "St Andrew's Cross spider",
+   "aliases": [
+    "St Andrew's Cross"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Daddy long legs",
+   "aliases": [
+    "Daddy long-legs spider"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jumping spider",
+   "aliases": [
+    "Peacock spider"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Black house spider",
+   "aliases": [
+    "Black house",
+    "Window spider"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Garden orb weaver",
+   "aliases": [
+    "Orb weaver",
+    "Orb-weaving spider",
+    "Orb spider"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Morbakka",
+   "aliases": [
+    "Morbakka jellyfish",
+    "Moreton Bay stinger",
+    "Fire jelly"
+   ],
+   "tier": 6,
+   "lore": "A large Irukandji-type jellyfish of Queensland waters, its sting can cause the same agonising Irukandji syndrome. Locals call it the fire jelly."
+  },
+  {
+   "answer": "Brown tree snake",
+   "tier": 3
+  },
+  {
+   "answer": "Mangrove snake",
+   "tier": 3
+  },
+  {
+   "answer": "Keelback",
+   "tier": 3
+  },
+  {
+   "answer": "Red-naped snake",
+   "tier": 3
+  },
+  {
+   "answer": "Yellow-naped snake",
+   "tier": 3
+  },
+  {
+   "answer": "Golden-crowned snake",
+   "tier": 3
+  },
+  {
+   "answer": "Dwyer's snake",
+   "tier": 3
+  },
+  {
+   "answer": "Ornamental snake",
+   "tier": 3
+  },
+  {
+   "answer": "Curl snake",
+   "tier": 3,
+   "aliases": [
+    "Myall snake"
+   ]
+  },
+  {
+   "answer": "De Vis' banded snake",
+   "tier": 3
+  },
+  {
+   "answer": "Marsh snake",
+   "tier": 3
+  },
+  {
+   "answer": "White-lipped snake",
+   "tier": 3
+  },
+  {
+   "answer": "Crowned snake",
+   "tier": 3
+  },
+  {
+   "answer": "Grey snake",
+   "tier": 3
+  },
+  {
+   "answer": "Masters' snake",
+   "tier": 3
+  },
+  {
+   "answer": "Hooded snake",
+   "tier": 3
+  },
+  {
+   "answer": "Little whip snake",
+   "tier": 3
+  },
+  {
+   "answer": "Mitchell's short-tailed snake",
+   "tier": 3
+  },
+  {
+   "answer": "Coral snake",
+   "tier": 3,
+   "aliases": [
+    "Australian coral snake"
+   ]
+  },
+  {
+   "answer": "Desert banded snake",
+   "tier": 3
+  },
+  {
+   "answer": "Moon snake",
+   "tier": 3
+  },
+  {
+   "answer": "Dunmall's snake",
+   "tier": 3
+  },
+  {
+   "answer": "Horned sea snake",
+   "tier": 3
+  },
+  {
+   "answer": "Spine-bellied sea snake",
+   "tier": 3
+  },
+  {
+   "answer": "Dubois' sea snake",
+   "tier": 3
+  },
+  {
+   "answer": "Elegant sea snake",
+   "tier": 3
+  },
+  {
+   "answer": "Olive-headed sea snake",
+   "tier": 3
+  },
+  {
+   "answer": "Peninsula brown snake",
+   "tier": 3
+  },
+  {
+   "answer": "Ingram's brown snake",
+   "tier": 3
+  },
+  {
+   "answer": "Strap-snouted brown snake",
+   "tier": 3
+  },
+  {
+   "answer": "Northern brown snake",
+   "tier": 3
+  },
+  {
+   "answer": "Dusky brown snake",
+   "tier": 3
+  },
+  {
+   "answer": "Pygmy mulga snake",
+   "tier": 3
+  },
+  {
+   "answer": "Butler's mulga snake",
+   "tier": 3
+  },
+  {
+   "answer": "Papuan black snake",
+   "tier": 3
+  },
+  {
+   "answer": "Eastern small-eyed snake",
+   "tier": 3
+  },
+  {
+   "answer": "Desert spadenose",
+   "tier": 3,
+   "aliases": [
+    "Ringed snake"
+   ]
+  },
+  {
+   "answer": "Black-headed snake",
+   "tier": 3
+  },
+  {
+   "answer": "Southern dwarf crowned snake",
+   "tier": 3
+  },
+  {
+   "answer": "Brown-headed snake",
+   "tier": 3
+  },
+  {
+   "answer": "Shovel-nosed snake",
+   "tier": 3
+  },
+  {
+   "answer": "Jan's banded snake",
+   "tier": 3
+  },
+  {
+   "answer": "Half-girdled snake",
+   "tier": 3
+  },
+  {
+   "answer": "Narrow-banded snake",
+   "tier": 3
+  },
+  {
+   "answer": "Rosen's snake",
+   "tier": 3
+  },
+  {
+   "answer": "Southern shovel-nosed snake",
+   "tier": 3
+  },
+  {
+   "answer": "Little spotted snake",
+   "tier": 3
+  },
+  {
+   "answer": "Black-striped snake",
+   "tier": 3
+  },
+  {
+   "answer": "Black-naped snake",
+   "tier": 3
+  },
+  {
+   "answer": "Northern tree funnel-web spider",
+   "tier": 3
+  },
+  {
+   "answer": "Southern tree funnel-web spider",
+   "tier": 3
+  },
+  {
+   "answer": "Darling Downs funnel-web",
+   "tier": 3
+  },
+  {
+   "answer": "Port Macquarie funnel-web",
+   "tier": 3
+  },
+  {
+   "answer": "Toowoomba funnel-web",
+   "tier": 3
+  },
+  {
+   "answer": "Victorian funnel-web",
+   "tier": 3
+  },
+  {
+   "answer": "Wishbone spider",
+   "tier": 3
+  },
+  {
+   "answer": "Black wishbone spider",
+   "tier": 3
+  },
+  {
+   "answer": "Whistling spider",
+   "tier": 3,
+   "aliases": [
+    "Barking spider",
+    "Bird-eating spider",
+    "Queensland whistling tarantula",
+    "Australian tarantula"
+   ]
+  },
+  {
+   "answer": "Sac spider",
+   "tier": 3,
+   "aliases": [
+    "Yellow sac spider"
+   ]
+  },
+  {
+   "answer": "Slender sac spider",
+   "tier": 3
+  },
+  {
+   "answer": "Grey house spider",
+   "tier": 3
+  },
+  {
+   "answer": "Badge huntsman",
+   "tier": 3
+  },
+  {
+   "answer": "Net-casting spider",
+   "tier": 3,
+   "aliases": [
+    "Ogre-faced spider"
+   ]
+  },
+  {
+   "answer": "Spitting spider",
+   "tier": 3
+  },
+  {
+   "answer": "Six-eyed sand spider",
+   "tier": 3
+  },
+  {
+   "answer": "Bird-dropping spider",
+   "tier": 3
+  },
+  {
+   "answer": "Christmas spider",
+   "tier": 3
+  },
+  {
+   "answer": "Spiny orb-weaver",
+   "tier": 3
+  },
+  {
+   "answer": "Leaf-curling spider",
+   "tier": 3
+  },
+  {
+   "answer": "Tree-stump spider",
+   "tier": 3
+  },
+  {
+   "answer": "Ant-mimicking spider",
+   "tier": 3
+  },
+  {
+   "answer": "Flower spider",
+   "tier": 3,
+   "aliases": [
+    "Crab spider"
+   ]
+  },
+  {
+   "answer": "Lynx spider",
+   "tier": 3
+  },
+  {
+   "answer": "Lace-web spider",
+   "tier": 3
+  },
+  {
+   "answer": "Velvet spider",
+   "tier": 3
+  },
+  {
+   "answer": "Comb-footed spider",
+   "tier": 3
+  },
+  {
+   "answer": "Hairy stinger",
+   "tier": 3,
+   "aliases": [
+    "Lion's mane jellyfish",
+    "Lion's mane"
+   ]
+  },
+  {
+   "answer": "Jimble",
+   "tier": 3
+  },
+  {
+   "answer": "Mauve stinger",
+   "tier": 3
+  },
+  {
+   "answer": "Snottie",
+   "tier": 3,
+   "aliases": [
+    "Snotty"
+   ]
+  },
+  {
+   "answer": "Sea nettle",
+   "tier": 3
+  },
+  {
+   "answer": "Upside-down jellyfish",
+   "tier": 3
+  },
+  {
+   "answer": "Fire jellyfish",
+   "tier": 3
+  },
+  {
+   "answer": "Stinging jellyfish",
+   "tier": 3
+  },
+  {
+   "answer": "Barnes' jellyfish",
+   "tier": 3
+  },
+  {
+   "answer": "Malo kingi",
+   "tier": 3,
+   "aliases": [
+    "Malo"
+   ]
+  },
+  {
+   "answer": "Flecker's box jellyfish",
+   "tier": 3
+  },
+  {
+   "answer": "Chiropsella",
+   "tier": 3
+  },
+  {
+   "answer": "Stinging sponge",
+   "tier": 3
+  },
+  {
+   "answer": "Fire sponge",
+   "tier": 3
+  },
+  {
+   "answer": "Bristle worm",
+   "tier": 3,
+   "aliases": [
+    "Fireworm"
+   ]
+  },
+  {
+   "answer": "Sea urchin",
+   "tier": 3,
+   "aliases": [
+    "Sea urchins",
+    "Flower urchin",
+    "Fire urchin",
+    "Diadema"
+   ]
+  },
+  {
+   "answer": "Geographic cone",
+   "tier": 3,
+   "aliases": [
+    "Geography cone"
+   ]
+  },
+  {
+   "answer": "Marbled cone",
+   "tier": 3
+  },
+  {
+   "answer": "Tulip cone",
+   "tier": 3
+  },
+  {
+   "answer": "Blue-lined octopus",
+   "tier": 3,
+   "aliases": [
+    "Southern blue-ringed octopus",
+    "Greater blue-ringed octopus"
+   ]
+  },
+  {
+   "answer": "Stargazer",
+   "tier": 3
+  },
+  {
+   "answer": "Stinging catfish",
+   "tier": 3
+  },
+  {
+   "answer": "Coral catfish",
+   "tier": 3,
+   "aliases": [
+    "Striped eel catfish"
+   ]
+  },
+  {
+   "answer": "Velvetfish",
+   "tier": 3
+  },
+  {
+   "answer": "Soldierfish",
+   "tier": 3
+  },
+  {
+   "answer": "Goblinfish",
+   "tier": 3
+  },
+  {
+   "answer": "Devil scorpionfish",
+   "tier": 3
+  },
+  {
+   "answer": "Zebra lionfish",
+   "tier": 3
+  },
+  {
+   "answer": "Bearded ghoul",
+   "tier": 3,
+   "aliases": [
+    "Ghoulfish"
+   ]
+  },
+  {
+   "answer": "Fire ant",
+   "tier": 3,
+   "aliases": [
+    "Red imported fire ant",
+    "Fire ants"
+   ]
+  },
+  {
+   "answer": "Green ant",
+   "tier": 3,
+   "aliases": [
+    "Green tree ant",
+    "Weaver ant"
+   ]
+  },
+  {
+   "answer": "Inch ant",
+   "tier": 3
+  },
+  {
+   "answer": "Assassin bug",
+   "tier": 3,
+   "aliases": [
+    "Assassin bugs"
+   ]
+  },
+  {
+   "answer": "Water bug",
+   "tier": 3,
+   "aliases": [
+    "Giant water bug",
+    "Toe-biter"
+   ]
+  },
+  {
+   "answer": "Stinging caterpillar",
+   "tier": 3,
+   "aliases": [
+    "Cup moth caterpillar",
+    "Cup moth",
+    "Spitfire caterpillar"
+   ]
+  },
+  {
+   "answer": "Bag moth",
+   "tier": 3
+  },
+  {
+   "answer": "Indo-Pacific man o' war",
+   "tier": 3
+  },
+  {
+   "answer": "Glaucus",
+   "tier": 3,
+   "aliases": [
+    "Blue dragon",
+    "Blue sea dragon",
+    "Blue glaucus"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Snake",
+   "aliases": [
+    "Snakes",
+    "Spider",
+    "Spiders",
+    "Jellyfish",
+    "Fish",
+    "Insect",
+    "Bug"
+   ],
+   "reason": "Which one? The deep wants a name."
+  },
+  {
+   "answer": "Saltwater crocodile",
+   "aliases": [
+    "Crocodile",
+    "Croc",
+    "Shark",
+    "Great white",
+    "Cassowary",
+    "Dropbear"
+   ],
+   "reason": "Deadly, but not venomous."
+  }
+ ],
+ "section": "Medicine"
+}

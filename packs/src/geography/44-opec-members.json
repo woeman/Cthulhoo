@@ -1,0 +1,222 @@
+{
+ "id": "geography-opec-members",
+ "text": "Name a country that is or was in OPEC.",
+ "category": "geography",
+ "flavor": "Twelve nations and a lot of barrels. The deep remembers when oil was just old sea life.",
+ "rules": "Any current or former member of the Organization of the Petroleum Exporting Countries, by country name.",
+ "answers": [
+  {
+   "answer": "Saudi Arabia",
+   "aliases": [
+    "Saudi",
+    "KSA",
+    "Kingdom of Saudi Arabia",
+    "Saudia Arabia",
+    "The Kingdom"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Iran",
+   "aliases": [
+    "Islamic Republic of Iran",
+    "Islamic Republic"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Iraq",
+   "aliases": [
+    "Republic of Iraq"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kuwait",
+   "aliases": [
+    "State of Kuwait",
+    "Quwait"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Venezuela",
+   "aliases": [
+    "Venezuala",
+    "Venezeula",
+    "Bolivarian Republic of Venezuela"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "United Arab Emirates",
+   "aliases": [
+    "UAE",
+    "Emirates",
+    "Arab Emirates"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nigeria",
+   "aliases": [
+    "Federal Republic of Nigeria"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Libya",
+   "aliases": [
+    "Lybia",
+    "Libia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Algeria",
+   "aliases": [
+    "Algiers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Qatar",
+   "aliases": [
+    "Quatar",
+    "Katar",
+    "Qatr"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Angola",
+   "aliases": [
+    "Republic of Angola"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ecuador",
+   "aliases": [
+    "Equador",
+    "Ecquador"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Indonesia",
+   "aliases": [
+    "Indonasia",
+    "Republic of Indonesia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gabon",
+   "aliases": [
+    "Gabonese Republic"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Republic of the Congo",
+   "aliases": [
+    "Congo",
+    "Congo-Brazzaville",
+    "Republic of Congo",
+    "Congo Republic",
+    "Congo-Brazaville",
+    "Brazzaville"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Persia",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Iran's older name. The deep has been around long enough to use it too."
+    }
+   ]
+  },
+  {
+   "answer": "Abu Dhabi",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An emirate, not the whole country. Abu Dhabi did join OPEC alone in 1967. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Dubai",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An emirate, not the whole country. Abu Dhabi did join OPEC alone in 1967. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Equatorial Guinea",
+   "aliases": [
+    "Equitorial Guinea",
+    "Eq Guinea"
+   ],
+   "tier": 6,
+   "lore": "One of Africa's smallest countries, rich from offshore oil found in the 1990s, joined OPEC in 2017."
+  },
+  {
+   "answer": "Mesopotamia",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Iraq's land of old. The deep remembers the rivers."
+    }
+   ]
+  },
+  {
+   "answer": "Arabia",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Saudi Arabia, near enough. The deep allows it."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Russia",
+   "aliases": [
+    "Mexico",
+    "Norway",
+    "Kazakhstan",
+    "Oman",
+    "Bahrain",
+    "Brunei",
+    "Malaysia",
+    "Sudan",
+    "South Sudan",
+    "Azerbaijan",
+    "Brazil",
+    "United States",
+    "USA",
+    "Canada"
+   ],
+   "reason": "A big oil producer, some in OPEC+, but never a full member."
+  },
+  {
+   "answer": "OPEC",
+   "aliases": [
+    "Oil",
+    "Petrol",
+    "Barrel",
+    "Middle East",
+    "Arab"
+   ],
+   "reason": "Which country? The deep wants a name."
+  }
+ ],
+ "section": "World"
+}

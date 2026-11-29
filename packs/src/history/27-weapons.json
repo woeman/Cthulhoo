@@ -1,0 +1,2661 @@
+{
+ "id": "history-weapons",
+ "text": "Name a weapon from before the age of gunpowder.",
+ "category": "misc",
+ "flavor": "Before the smoke and the thunder there was only edge, point and string. The deep keeps all of them.",
+ "rules": "Any weapon worked by muscle, string or counterweight, from any land, even a sword still worn after guns arrived. Firearms, cannon, bombs and bayonets don't count.",
+ "answers": [
+  {
+   "answer": "Sword",
+   "aliases": [
+    "Swords",
+    "Sword and shield"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bow",
+   "aliases": [
+    "Bow and arrow",
+    "Bow and arrows",
+    "Arrow",
+    "Arrows",
+    "Bows and arrows",
+    "Warbow",
+    "Compound bow",
+    "Arrowhead",
+    "Arrowheads",
+    "Poison arrow",
+    "Poisoned arrow",
+    "Broadhead"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Arrow",
+      "Arrows",
+      "Arrowhead",
+      "Arrowheads",
+      "Poison arrow",
+      "Poisoned arrow",
+      "Broadhead"
+     ],
+     "line": "An arrow on its own is a pointed stick. The deep has handed you the bow it needs. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Spear",
+   "aliases": [
+    "Spears",
+    "Throwing spear",
+    "Stabbing spear",
+    "Aboriginal spear",
+    "Fishing spear",
+    "Barbed spear",
+    "Gidgee",
+    "Spearhead",
+    "Spear point"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Axe",
+   "aliases": [
+    "Ax",
+    "Battle-axe",
+    "Battle ax",
+    "War axe",
+    "Hand axe",
+    "Stone axe",
+    "Axes",
+    "Great axe",
+    "Executioner's axe",
+    "Headsman's axe",
+    "Broad axe"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Crossbow",
+   "aliases": [
+    "Quarrel",
+    "Crossbow bolt",
+    "Bolt",
+    "Crossbow bolts",
+    "Chinese crossbow",
+    "Windlass crossbow",
+    "Hand crossbow"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Quarrel",
+      "Bolt"
+     ],
+     "line": "That is what it fires, not the weapon. The deep counts the crossbow."
+    }
+   ]
+  },
+  {
+   "answer": "Longbow",
+   "aliases": [
+    "English longbow",
+    "Welsh longbow",
+    "Yew bow"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Catapult",
+   "aliases": [
+    "Catapults",
+    "Torsion catapult",
+    "Siege catapult"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Trebuchet",
+   "aliases": [
+    "Trebucket",
+    "Counterweight trebuchet",
+    "Warwolf",
+    "Trebushay",
+    "Trebuchay"
+   ],
+   "tier": 1,
+   "lore": "Edward I's giant Warwolf so frightened Stirling Castle in 1304 that it offered to surrender. He refused until he had tried it out."
+  },
+  {
+   "answer": "Dagger",
+   "tier": 1
+  },
+  {
+   "answer": "Mace",
+   "aliases": [
+    "Flanged mace",
+    "Spiked mace"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Club",
+   "aliases": [
+    "War club",
+    "Bludgeon",
+    "Clubs",
+    "Fijian war club",
+    "Throwing club",
+    "Wooden club"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Katana",
+   "aliases": [
+    "Katan",
+    "Samurai sword",
+    "Japanese sword"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Knife",
+   "aliases": [
+    "Knives",
+    "Bowie knife",
+    "Hunting knife",
+    "Combat knife",
+    "Fighting knife",
+    "Flint knife",
+    "Stone knife",
+    "Obsidian knife",
+    "Obsidian blade"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lance",
+   "aliases": [
+    "Jousting lance",
+    "Couched lance",
+    "Lancea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pike",
+   "tier": 2
+  },
+  {
+   "answer": "Halberd",
+   "aliases": [
+    "Halbert",
+    "Halberds"
+   ],
+   "tier": 2,
+   "lore": "Still carried by the Pope's Swiss Guard, more than five centuries after they first marched into the Vatican."
+  },
+  {
+   "answer": "Javelin",
+   "tier": 2
+  },
+  {
+   "answer": "Trident",
+   "tier": 2
+  },
+  {
+   "answer": "Flail",
+   "aliases": [
+    "Ball and chain",
+    "Military flail",
+    "Mace and chain",
+    "Chain mace",
+    "Threshing flail",
+    "War flail"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Morning star",
+   "aliases": [
+    "Morgenstern",
+    "Holy water sprinkler",
+    "Spiked club"
+   ],
+   "tier": 2,
+   "lore": "A spiked club that soldiers wryly nicknamed the holy water sprinkler.",
+   "lenient": [
+    {
+     "said": [
+      "Holy water sprinkler"
+     ],
+     "line": "A spiked club, nicknamed after the church tool it looked like. Medieval humour. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "War hammer",
+   "aliases": [
+    "Hammer",
+    "Battle hammer",
+    "Horseman's hammer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battering ram",
+   "aliases": [
+    "Ram",
+    "Siege ram"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ballista",
+   "tier": 2
+  },
+  {
+   "answer": "Sling",
+   "aliases": [
+    "Shepherd's sling"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scimitar",
+   "tier": 2
+  },
+  {
+   "answer": "Rapier",
+   "tier": 2
+  },
+  {
+   "answer": "Sabre",
+   "aliases": [
+    "Saber",
+    "Cavalry sabre",
+    "Cavalry saber"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cutlass",
+   "aliases": [
+    "Cutlas",
+    "Pirate sword"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Broadsword",
+   "tier": 2
+  },
+  {
+   "answer": "Longsword",
+   "tier": 2
+  },
+  {
+   "answer": "Claymore",
+   "aliases": [
+    "Claidheamh mòr",
+    "Scottish sword",
+    "Highland sword"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gladius",
+   "aliases": [
+    "Roman sword"
+   ],
+   "tier": 2,
+   "lore": "The short sword of Rome's legions. It named the gladiators, and the gladiolus, the little sword of the flower bed."
+  },
+  {
+   "answer": "Tomahawk",
+   "aliases": [
+    "Tommyhawk",
+    "Stone tomahawk",
+    "Native American axe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boomerang",
+   "aliases": [
+    "Kylie",
+    "Throwing stick",
+    "Hunting boomerang",
+    "Killer boomerang",
+    "Non-returning boomerang",
+    "Returning boomerang",
+    "War boomerang",
+    "Hunting stick"
+   ],
+   "tier": 2,
+   "lore": "The returning kind was mostly for sport. The heavy hunting boomerang, the kylie, was made not to come back.",
+   "lenient": [
+    {
+     "said": [
+      "Kylie"
+     ],
+     "line": "A Noongar word for it, and also a pop star. The deep assumes the stick. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Shuriken",
+   "aliases": [
+    "Throwing star",
+    "Ninja star",
+    "Throwing stars"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nunchaku",
+   "aliases": [
+    "Nunchucks",
+    "Nunchuks",
+    "Nunchuku",
+    "Numchucks",
+    "Nunchucku"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Quarterstaff",
+   "aliases": [
+    "Staff",
+    "Staves",
+    "Fighting staff"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Slingshot",
+   "aliases": [
+    "Shanghai"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Shanghai"
+     ],
+     "line": "Australian for a slingshot, not a city. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Greatsword",
+   "aliases": [
+    "Two-handed sword"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zweihänder",
+   "aliases": [
+    "Doppelhänder"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bastard sword",
+   "aliases": [
+    "Hand-and-a-half sword"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Short sword",
+   "tier": 3
+  },
+  {
+   "answer": "Falchion",
+   "tier": 3
+  },
+  {
+   "answer": "Arming sword",
+   "aliases": [
+    "Knightly sword",
+    "Knight's sword"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Machete",
+   "tier": 3
+  },
+  {
+   "answer": "Glaive",
+   "tier": 3
+  },
+  {
+   "answer": "Scythe",
+   "tier": 3
+  },
+  {
+   "answer": "Hatchet",
+   "tier": 3
+  },
+  {
+   "answer": "Throwing axe",
+   "aliases": [
+    "Throwing hatchet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Throwing knife",
+   "tier": 3
+  },
+  {
+   "answer": "Dirk",
+   "aliases": [
+    "Scottish dagger"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stiletto",
+   "tier": 3
+  },
+  {
+   "answer": "Kukri",
+   "aliases": [
+    "Khukuri",
+    "Khukri",
+    "Gurkha knife",
+    "Kukri knife"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kris",
+   "aliases": [
+    "Keris",
+    "Kriss",
+    "Kris dagger",
+    "Malay dagger"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Katar",
+   "aliases": [
+    "Punch dagger",
+    "Push dagger"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wakizashi",
+   "tier": 3
+  },
+  {
+   "answer": "Tantō",
+   "tier": 3
+  },
+  {
+   "answer": "Naginata",
+   "tier": 3
+  },
+  {
+   "answer": "Yari",
+   "aliases": [
+    "Japanese spear"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sai",
+   "tier": 3
+  },
+  {
+   "answer": "Tonfa",
+   "tier": 3
+  },
+  {
+   "answer": "Kama",
+   "tier": 3
+  },
+  {
+   "answer": "Kunai",
+   "tier": 3
+  },
+  {
+   "answer": "Bō",
+   "aliases": [
+    "Bo staff"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spatha",
+   "tier": 3
+  },
+  {
+   "answer": "Pilum",
+   "aliases": [
+    "Roman spear",
+    "Roman javelin"
+   ],
+   "tier": 3,
+   "lore": "A Roman javelin with a long, thin iron shank that is said to have bent on impact, so it couldn't be thrown back."
+  },
+  {
+   "answer": "Khopesh",
+   "aliases": [
+    "Sickle sword",
+    "Egyptian sword"
+   ],
+   "tier": 3,
+   "lore": "The sickle-shaped sword of ancient Egypt. Tutankhamun was buried with two, one large and one small."
+  },
+  {
+   "answer": "Assegai",
+   "aliases": [
+    "Assagai",
+    "Zulu spear"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blowgun",
+   "aliases": [
+    "Blowpipe",
+    "Blow dart",
+    "Sumpit",
+    "Fukiya",
+    "Sumpitan",
+    "Pea shooter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dart",
+   "aliases": [
+    "Throwing dart",
+    "Poison dart",
+    "Poisoned dart"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bolas",
+   "aliases": [
+    "Boleadoras"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Harpoon",
+   "tier": 3
+  },
+  {
+   "answer": "Atlatl",
+   "aliases": [
+    "Spear-thrower",
+    "Woomera",
+    "Woomerah",
+    "Amentum",
+    "Miru",
+    "Amirre"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chakram",
+   "aliases": [
+    "Chakra",
+    "Chakkar"
+   ],
+   "tier": 3,
+   "lore": "A steel throwing ring with a sharpened edge. Sikh warriors wore them stacked on their tall turbans."
+  },
+  {
+   "answer": "Mangonel",
+   "tier": 3
+  },
+  {
+   "answer": "Onager",
+   "tier": 3
+  },
+  {
+   "answer": "Siege tower",
+   "aliases": [
+    "Belfry",
+    "Helepolis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Greek fire",
+   "aliases": [
+    "Sea fire",
+    "Liquid fire",
+    "Byzantine fire",
+    "Wildfire",
+    "Siphon",
+    "Cheirosiphon"
+   ],
+   "tier": 3,
+   "lore": "A Byzantine liquid fire that burned even on water. Its recipe was guarded so closely that it is lost to this day.",
+   "lenient": [
+    {
+     "said": [
+      "Wildfire"
+     ],
+     "line": "Wildfire is from Game of Thrones. The deep counts the real Byzantine stuff."
+    }
+   ]
+  },
+  {
+   "answer": "Caltrops",
+   "aliases": [
+    "Caltrop",
+    "Makibishi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chariot",
+   "aliases": [
+    "War chariot"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Whip",
+   "aliases": [
+    "Bullwhip",
+    "Scourge",
+    "Cat o' nine tails",
+    "Stockwhip",
+    "Flagellum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Knuckleduster",
+   "aliases": [
+    "Brass knuckles",
+    "Knuckles",
+    "Brass knucks"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cudgel",
+   "tier": 3
+  },
+  {
+   "answer": "Shillelagh",
+   "aliases": [
+    "Shillelah",
+    "Shillaly"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Maul",
+   "aliases": [
+    "Mallet",
+    "Sledgehammer"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Mallet"
+     ],
+     "line": "A mallet is for tent pegs. The deep has upgraded it to a war maul. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Composite bow",
+   "aliases": [
+    "Composite"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Recurve bow",
+   "aliases": [
+    "Recurve"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shortbow",
+   "tier": 3
+  },
+  {
+   "answer": "Repeating crossbow",
+   "aliases": [
+    "Chu-ko-nu",
+    "Zhuge crossbow",
+    "Zhuge nu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Épée",
+   "tier": 3
+  },
+  {
+   "answer": "Fire arrow",
+   "aliases": [
+    "Flaming arrow",
+    "Burning arrow",
+    "Fire arrows",
+    "Flaming arrows"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Estoc",
+   "aliases": [
+    "Tuck"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Messer",
+   "aliases": [
+    "Langes Messer",
+    "Grosses Messer"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Backsword",
+   "tier": 4
+  },
+  {
+   "answer": "Flamberge",
+   "aliases": [
+    "Flame-bladed sword",
+    "Flame blade"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Basket-hilted sword",
+   "aliases": [
+    "Basket hilt",
+    "Basket-hilt sword"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Smallsword",
+   "aliases": [
+    "Court sword"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Executioner's sword",
+   "aliases": [
+    "Headsman's sword"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Viking sword",
+   "aliases": [
+    "Ulfberht"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Seax",
+   "aliases": [
+    "Sax",
+    "Scramasax",
+    "Saex"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Francisca",
+   "aliases": [
+    "Frankish axe"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bearded axe",
+   "tier": 4
+  },
+  {
+   "answer": "Dane axe",
+   "aliases": [
+    "Viking axe",
+    "Danish axe"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Labrys",
+   "aliases": [
+    "Double-headed axe",
+    "Double axe",
+    "Bipennis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pollaxe",
+   "aliases": [
+    "Poleaxe",
+    "Poleax"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bardiche",
+   "aliases": [
+    "Berdysh"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bill",
+   "aliases": [
+    "Billhook",
+    "English bill",
+    "Bill-guisarme"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Guisarme",
+   "tier": 4
+  },
+  {
+   "answer": "Partisan",
+   "tier": 4
+  },
+  {
+   "answer": "Boar spear",
+   "tier": 4
+  },
+  {
+   "answer": "Winged spear",
+   "tier": 4
+  },
+  {
+   "answer": "War scythe",
+   "aliases": [
+    "Scythe-spear"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sarissa",
+   "aliases": [
+    "Sarisa",
+    "Macedonian pike",
+    "Macedonian spear"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Xiphos",
+   "aliases": [
+    "Greek sword"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kopis",
+   "tier": 4
+  },
+  {
+   "answer": "Falcata",
+   "tier": 4
+  },
+  {
+   "answer": "Falx",
+   "tier": 4
+  },
+  {
+   "answer": "Sica",
+   "tier": 4
+  },
+  {
+   "answer": "Pugio",
+   "tier": 4
+  },
+  {
+   "answer": "Cestus",
+   "aliases": [
+    "Caestus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Poniard",
+   "tier": 4
+  },
+  {
+   "answer": "Rondel dagger",
+   "aliases": [
+    "Rondel"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Misericorde",
+   "tier": 4
+  },
+  {
+   "answer": "Main-gauche",
+   "aliases": [
+    "Parrying dagger",
+    "Left-hand dagger"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sgian-dubh",
+   "aliases": [
+    "Skean dhu",
+    "Skene dhu",
+    "Sgian",
+    "Skean"
+   ],
+   "tier": 4,
+   "lore": "The little black knife tucked into the top of the sock with Highland dress."
+  },
+  {
+   "answer": "Jambiya",
+   "aliases": [
+    "Janbiya"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Khanjar",
+   "tier": 4
+  },
+  {
+   "answer": "Shamshir",
+   "aliases": [
+    "Persian sword"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kilij",
+   "aliases": [
+    "Kilic",
+    "Turkish sabre",
+    "Turkish sword"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Yatagan",
+   "aliases": [
+    "Yataghan"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Talwar",
+   "aliases": [
+    "Tulwar",
+    "Indian sword"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Khanda",
+   "tier": 4
+  },
+  {
+   "answer": "Urumi",
+   "tier": 4,
+   "lore": "A sword from Kerala with a blade of springy steel, flexible enough to be worn coiled round the waist like a belt."
+  },
+  {
+   "answer": "Bagh nakh",
+   "aliases": [
+    "Wagh nakh",
+    "Tiger claws",
+    "Bagh naka"
+   ],
+   "tier": 4,
+   "lore": "Steel claws hidden in the fist. The Maratha leader Shivaji is said to have killed the general Afzal Khan with one in 1659."
+  },
+  {
+   "answer": "Gada",
+   "tier": 4
+  },
+  {
+   "answer": "Nodachi",
+   "aliases": [
+    "Ōdachi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tachi",
+   "tier": 4
+  },
+  {
+   "answer": "Kusarigama",
+   "tier": 4
+  },
+  {
+   "answer": "Kanabō",
+   "tier": 4
+  },
+  {
+   "answer": "Jitte",
+   "aliases": [
+    "Jutte"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tessen",
+   "aliases": [
+    "War fan",
+    "Iron fan"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Yumi",
+   "aliases": [
+    "Daikyū",
+    "Japanese bow"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jian",
+   "aliases": [
+    "Chinese sword",
+    "Chinese straight sword"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dao",
+   "aliases": [
+    "Chinese sabre",
+    "Broadsword dao"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Guan dao",
+   "aliases": [
+    "Kwan dao",
+    "Yanyuedao",
+    "Green Dragon Crescent Blade"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hook sword",
+   "aliases": [
+    "Hook swords",
+    "Tiger hook swords",
+    "Shuang gou",
+    "Tiger hook"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Butterfly sword",
+   "aliases": [
+    "Butterfly swords",
+    "Hudiedao",
+    "Butterfly knife",
+    "Butterfly knives"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Meteor hammer",
+   "aliases": [
+    "Meteor ball"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rope dart",
+   "aliases": [
+    "Shengbiao"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Chain whip",
+   "aliases": [
+    "Nine-section whip",
+    "Jiujiebian"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Three-section staff",
+   "aliases": [
+    "Sanjiegun"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Karambit",
+   "aliases": [
+    "Kerambit"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Parang",
+   "aliases": [
+    "Golok"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bolo",
+   "aliases": [
+    "Bolo knife"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Macuahuitl",
+   "aliases": [
+    "Maquahuitl",
+    "Macana",
+    "Aztec sword",
+    "Aztec club",
+    "Obsidian sword",
+    "Obsidian club"
+   ],
+   "tier": 4,
+   "lore": "An Aztec war club edged with obsidian blades. Spanish soldiers claimed one could take off a horse's head."
+  },
+  {
+   "answer": "Iklwa",
+   "aliases": [
+    "Ikwla"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Knobkerrie",
+   "aliases": [
+    "Knobkierie",
+    "Knobkerry",
+    "Knopkierie",
+    "Iwisa"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Arbalest",
+   "aliases": [
+    "Arbalist",
+    "Arblast",
+    "Arbalète"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Horse bow",
+   "aliases": [
+    "Mongol bow",
+    "Mongolian bow",
+    "Scythian bow",
+    "Turkish bow"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Staff sling",
+   "aliases": [
+    "Fustibalus",
+    "Stave sling"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Scorpion",
+   "aliases": [
+    "Scorpio"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "War pick",
+   "aliases": [
+    "Horseman's pick",
+    "Military pick"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Garrotte",
+   "aliases": [
+    "Garrote",
+    "Garotte"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Truncheon",
+   "aliases": [
+    "Baton",
+    "Billy club",
+    "Nightstick",
+    "Cosh",
+    "Blackjack",
+    "Sap"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "War elephant",
+   "aliases": [
+    "Elephant",
+    "Elephants"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Scythed chariot",
+   "tier": 4
+  },
+  {
+   "answer": "Boiling oil",
+   "aliases": [
+    "Hot oil",
+    "Boiling water",
+    "Hot sand",
+    "Boiling pitch",
+    "Hot pitch",
+    "Molten lead",
+    "Boiling tar"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sickle",
+   "aliases": [
+    "Reaping hook"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pitchfork",
+   "aliases": [
+    "Hayfork"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sword cane",
+   "aliases": [
+    "Swordstick",
+    "Shikomizue"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lathi",
+   "aliases": [
+    "Lathee"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pickaxe",
+   "aliases": [
+    "Pickax"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fencing foil",
+   "aliases": [
+    "Foils"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bokken",
+   "aliases": [
+    "Bokuto",
+    "Wooden sword"
+   ],
+   "tier": 4,
+   "lore": "A Japanese wooden sword. Legend says Miyamoto Musashi killed Sasaki Kojirō in 1612 with one he had carved from an oar."
+  },
+  {
+   "answer": "Trishula",
+   "aliases": [
+    "Trishul",
+    "Trisula"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "War horse",
+   "aliases": [
+    "Destrier",
+    "Charger",
+    "Horse",
+    "Horses"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Spontoon",
+   "aliases": [
+    "Half-pike"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ranseur",
+   "tier": 5
+  },
+  {
+   "answer": "Voulge",
+   "tier": 5
+  },
+  {
+   "answer": "Lucerne hammer",
+   "aliases": [
+    "Lucerne"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bec de corbin",
+   "aliases": [
+    "Crow's beak"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fauchard",
+   "tier": 5
+  },
+  {
+   "answer": "Military fork",
+   "aliases": [
+    "War fork"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Corseque",
+   "tier": 5
+  },
+  {
+   "answer": "Lochaber axe",
+   "aliases": [
+    "Lochaber"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bohemian earspoon",
+   "aliases": [
+    "Ear spoon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ahlspiess",
+   "tier": 5
+  },
+  {
+   "answer": "Spetum",
+   "tier": 5
+  },
+  {
+   "answer": "Kontos",
+   "aliases": [
+    "Contus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Xyston",
+   "tier": 5
+  },
+  {
+   "answer": "Dory",
+   "aliases": [
+    "Doru",
+    "Hoplite spear",
+    "Spartan spear",
+    "Greek spear"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hasta",
+   "tier": 5
+  },
+  {
+   "answer": "Angon",
+   "tier": 5
+  },
+  {
+   "answer": "Plumbata",
+   "aliases": [
+    "Martiobarbulus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Harpe",
+   "tier": 5
+  },
+  {
+   "answer": "Rhomphaia",
+   "tier": 5
+  },
+  {
+   "answer": "Akinakes",
+   "aliases": [
+    "Acinaces"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sagaris",
+   "tier": 5
+  },
+  {
+   "answer": "Baselard",
+   "tier": 5
+  },
+  {
+   "answer": "Bollock dagger",
+   "aliases": [
+    "Ballock dagger",
+    "Kidney dagger"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cinquedea",
+   "tier": 5
+  },
+  {
+   "answer": "Ear dagger",
+   "tier": 5
+  },
+  {
+   "answer": "Kindjal",
+   "aliases": [
+    "Qama"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shashka",
+   "tier": 5
+  },
+  {
+   "answer": "Karabela",
+   "tier": 5
+  },
+  {
+   "answer": "Schiavona",
+   "tier": 5
+  },
+  {
+   "answer": "Katzbalger",
+   "tier": 5
+  },
+  {
+   "answer": "Kirpan",
+   "tier": 5
+  },
+  {
+   "answer": "Pata",
+   "tier": 5
+  },
+  {
+   "answer": "Haladie",
+   "tier": 5
+  },
+  {
+   "answer": "Aruval",
+   "tier": 5
+  },
+  {
+   "answer": "Tabar",
+   "tier": 5
+  },
+  {
+   "answer": "Bhuj",
+   "tier": 5
+  },
+  {
+   "answer": "Shotel",
+   "tier": 5
+  },
+  {
+   "answer": "Takoba",
+   "tier": 5
+  },
+  {
+   "answer": "Kaskara",
+   "tier": 5
+  },
+  {
+   "answer": "Flyssa",
+   "tier": 5
+  },
+  {
+   "answer": "Nimcha",
+   "tier": 5
+  },
+  {
+   "answer": "Kpinga",
+   "tier": 5
+  },
+  {
+   "answer": "Nzappa zap",
+   "tier": 5
+  },
+  {
+   "answer": "Kampilan",
+   "tier": 5
+  },
+  {
+   "answer": "Barong",
+   "tier": 5
+  },
+  {
+   "answer": "Eskrima sticks",
+   "aliases": [
+    "Escrima sticks",
+    "Arnis sticks",
+    "Kali sticks",
+    "Fighting sticks",
+    "Eskrima",
+    "Arnis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ji",
+   "tier": 5
+  },
+  {
+   "answer": "Qiang",
+   "tier": 5
+  },
+  {
+   "answer": "Dagger-axe",
+   "aliases": [
+    "Ge"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Emei piercers",
+   "aliases": [
+    "Emeici",
+    "Emei daggers"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wind and fire wheels",
+   "tier": 5
+  },
+  {
+   "answer": "Monk's spade",
+   "aliases": [
+    "Yueyachan"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dadao",
+   "tier": 5
+  },
+  {
+   "answer": "Miao dao",
+   "tier": 5
+  },
+  {
+   "answer": "Zhanmadao",
+   "tier": 5
+  },
+  {
+   "answer": "Woldo",
+   "tier": 5
+  },
+  {
+   "answer": "Kodachi",
+   "tier": 5
+  },
+  {
+   "answer": "Kaiken",
+   "tier": 5
+  },
+  {
+   "answer": "Nagamaki",
+   "tier": 5
+  },
+  {
+   "answer": "Bisentō",
+   "tier": 5
+  },
+  {
+   "answer": "Zanbatō",
+   "tier": 5
+  },
+  {
+   "answer": "Tetsubō",
+   "tier": 5
+  },
+  {
+   "answer": "Manriki-gusari",
+   "aliases": [
+    "Kusari-fundo",
+    "Weighted chain",
+    "Manriki"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kyoketsu-shoge",
+   "tier": 5
+  },
+  {
+   "answer": "Sodegarami",
+   "tier": 5
+  },
+  {
+   "answer": "Sasumata",
+   "tier": 5
+  },
+  {
+   "answer": "Shuko",
+   "tier": 5
+  },
+  {
+   "answer": "Jō",
+   "aliases": [
+    "Jo staff"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hanbō",
+   "tier": 5
+  },
+  {
+   "answer": "Tepoztopilli",
+   "tier": 5
+  },
+  {
+   "answer": "Taiaha",
+   "tier": 5
+  },
+  {
+   "answer": "Mere",
+   "aliases": [
+    "Mere pounamu",
+    "Patu pounamu",
+    "Maori club"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Patu",
+   "tier": 5
+  },
+  {
+   "answer": "Nulla nulla",
+   "aliases": [
+    "Nullah nullah",
+    "Nulla",
+    "Aboriginal club"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Waddy",
+   "tier": 5
+  },
+  {
+   "answer": "Shark-tooth sword",
+   "aliases": [
+    "Shark's tooth sword"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gastraphetes",
+   "aliases": [
+    "Belly bow"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Self bow",
+   "tier": 5
+  },
+  {
+   "answer": "Springald",
+   "aliases": [
+    "Espringal"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Polybolos",
+   "tier": 5
+  },
+  {
+   "answer": "Oxybeles",
+   "tier": 5
+  },
+  {
+   "answer": "Couillard",
+   "tier": 5
+  },
+  {
+   "answer": "Net",
+   "aliases": [
+    "Gladiator's net",
+    "Retiarius net"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fire ship",
+   "tier": 5
+  },
+  {
+   "answer": "Valaška",
+   "aliases": [
+    "Shepherd's axe"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fokos",
+   "tier": 5
+  },
+  {
+   "answer": "Uchigatana",
+   "tier": 5
+  },
+  {
+   "answer": "Ninjatō",
+   "aliases": [
+    "Ninja sword",
+    "Ninjaken"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sjambok",
+   "tier": 5
+  },
+  {
+   "answer": "Knout",
+   "tier": 5
+  },
+  {
+   "answer": "Nagaika",
+   "aliases": [
+    "Nagaika whip"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Atgeir",
+   "tier": 5
+  },
+  {
+   "answer": "Bodkin",
+   "tier": 5,
+   "lore": "A slim dagger, and also a narrow arrowhead made to pierce mail. Hamlet's 'bare bodkin', in 'To be, or not to be', is the dagger."
+  },
+  {
+   "answer": "Hurlbat",
+   "tier": 5
+  },
+  {
+   "answer": "Welsh hook",
+   "tier": 5
+  },
+  {
+   "answer": "Tsukubō",
+   "tier": 5
+  },
+  {
+   "answer": "Pesh-kabz",
+   "tier": 5
+  },
+  {
+   "answer": "Bichuwa",
+   "aliases": [
+    "Bichwa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kard",
+   "tier": 5
+  },
+  {
+   "answer": "Firangi",
+   "aliases": [
+    "Phirangi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kora",
+   "tier": 5
+  },
+  {
+   "answer": "Krabi",
+   "tier": 5
+  },
+  {
+   "answer": "Dha",
+   "tier": 5
+  },
+  {
+   "answer": "Spadroon",
+   "tier": 5
+  },
+  {
+   "answer": "Pallasch",
+   "aliases": [
+    "Palash"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dussack",
+   "aliases": [
+    "Tesak"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Montante",
+   "tier": 5
+  },
+  {
+   "answer": "Koncerz",
+   "tier": 5
+  },
+  {
+   "answer": "Machaira",
+   "aliases": [
+    "Makhaira"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Klewang",
+   "tier": 5
+  },
+  {
+   "answer": "Mandau",
+   "tier": 5
+  },
+  {
+   "answer": "Badik",
+   "tier": 5
+  },
+  {
+   "answer": "Rencong",
+   "tier": 5
+  },
+  {
+   "answer": "Tombak",
+   "tier": 5
+  },
+  {
+   "answer": "Kujang",
+   "tier": 5
+  },
+  {
+   "answer": "Sovnya",
+   "tier": 5
+  },
+  {
+   "answer": "Bulava",
+   "tier": 5
+  },
+  {
+   "answer": "Pernach",
+   "aliases": [
+    "Shestopyor"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kisten",
+   "tier": 5
+  },
+  {
+   "answer": "Brandistock",
+   "tier": 5
+  },
+  {
+   "answer": "Pudao",
+   "aliases": [
+    "Podao"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hunga munga",
+   "aliases": [
+    "Mambele"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ngulu",
+   "tier": 5
+  },
+  {
+   "answer": "Seme",
+   "aliases": [
+    "Simi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rungu",
+   "tier": 5
+  },
+  {
+   "answer": "Totokia",
+   "tier": 5
+  },
+  {
+   "answer": "Ula",
+   "tier": 5
+  },
+  {
+   "answer": "Wahaika",
+   "tier": 5
+  },
+  {
+   "answer": "Kotiate",
+   "tier": 5
+  },
+  {
+   "answer": "Tewhatewha",
+   "tier": 5
+  },
+  {
+   "answer": "Leangle",
+   "tier": 5
+  },
+  {
+   "answer": "Framea",
+   "tier": 5
+  },
+  {
+   "answer": "Verutum",
+   "tier": 5
+  },
+  {
+   "answer": "Spiculum",
+   "tier": 5
+  },
+  {
+   "answer": "Soliferrum",
+   "tier": 5
+  },
+  {
+   "answer": "Falarica",
+   "tier": 5
+  },
+  {
+   "answer": "Arcuballista",
+   "tier": 5
+  },
+  {
+   "answer": "Cheiroballistra",
+   "aliases": [
+    "Manuballista"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Carroballista",
+   "tier": 5
+  },
+  {
+   "answer": "Stonebow",
+   "aliases": [
+    "Pellet bow",
+    "Pellet crossbow"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Traction trebuchet",
+   "aliases": [
+    "Perrier"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lil-lil",
+   "tier": 5
+  },
+  {
+   "answer": "Kodj",
+   "aliases": [
+    "Kodja"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Death spear",
+   "tier": 5
+  },
+  {
+   "answer": "Gabagaba",
+   "tier": 5
+  },
+  {
+   "answer": "Bowai",
+   "tier": 5
+  },
+  {
+   "answer": "Sali",
+   "tier": 5
+  },
+  {
+   "answer": "Culacula",
+   "tier": 5
+  },
+  {
+   "answer": "Nifo oti",
+   "tier": 5
+  },
+  {
+   "answer": "Pouwhenua",
+   "tier": 5
+  },
+  {
+   "answer": "Hoeroa",
+   "tier": 5
+  },
+  {
+   "answer": "Maripi",
+   "tier": 5
+  },
+  {
+   "answer": "Pahoa",
+   "tier": 5
+  },
+  {
+   "answer": "Newa",
+   "tier": 5
+  },
+  {
+   "answer": "Ihe",
+   "tier": 5
+  },
+  {
+   "answer": "Pololu",
+   "tier": 5
+  },
+  {
+   "answer": "Lasso",
+   "aliases": [
+    "Lariat"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Firebrand",
+   "aliases": [
+    "Torch",
+    "Burning torch",
+    "Flaming torch"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fire pot",
+   "aliases": [
+    "Fire pots"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gunstock club",
+   "tier": 5
+  },
+  {
+   "answer": "War dog",
+   "aliases": [
+    "War dogs",
+    "Attack dog"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "War pig",
+   "aliases": [
+    "War pigs",
+    "Incendiary pigs",
+    "Flaming pigs"
+   ],
+   "tier": 5,
+   "lore": "Megara is said to have routed Macedonian war elephants in 266 BC with squealing pigs, doused in pitch and set alight."
+  },
+  {
+   "answer": "Beehives",
+   "aliases": [
+    "Beehive",
+    "Bees"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Quicklime",
+   "tier": 5
+  },
+  {
+   "answer": "Hoe",
+   "tier": 5
+  },
+  {
+   "answer": "Shovel",
+   "aliases": [
+    "Spade"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mattock",
+   "tier": 5
+  },
+  {
+   "answer": "Oar",
+   "aliases": [
+    "Eku"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shinai",
+   "tier": 5
+  },
+  {
+   "answer": "Ono",
+   "aliases": [
+    "Masakari"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chokuto",
+   "tier": 5
+  },
+  {
+   "answer": "Tsurugi",
+   "tier": 5
+  },
+  {
+   "answer": "Hwando",
+   "tier": 5
+  },
+  {
+   "answer": "Geom",
+   "aliases": [
+    "Korean sword"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dangpa",
+   "tier": 5
+  },
+  {
+   "answer": "Pyeongon",
+   "tier": 5
+  },
+  {
+   "answer": "Deer horn knives",
+   "aliases": [
+    "Deer horn knife"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Liuyedao",
+   "tier": 5
+  },
+  {
+   "answer": "Changdao",
+   "tier": 5
+  },
+  {
+   "answer": "Vel",
+   "tier": 5
+  },
+  {
+   "answer": "Ram dao",
+   "tier": 5
+  },
+  {
+   "answer": "Trumbash",
+   "tier": 5
+  },
+  {
+   "answer": "Lohar",
+   "tier": 5
+  },
+  {
+   "answer": "Dolabra",
+   "tier": 5
+  },
+  {
+   "answer": "Kestros",
+   "aliases": [
+    "Cestrosphendone"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Corvus",
+   "aliases": [
+    "Boarding bridge"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Naval ram",
+   "aliases": [
+    "Ship's ram",
+    "Rostrum"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Siege ladder",
+   "aliases": [
+    "Scaling ladder",
+    "Ladder"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tekko-kagi",
+   "tier": 5
+  },
+  {
+   "answer": "Neko-te",
+   "tier": 5
+  },
+  {
+   "answer": "Tekko",
+   "tier": 5
+  },
+  {
+   "answer": "Surujin",
+   "tier": 5
+  },
+  {
+   "answer": "Swordbreaker",
+   "tier": 5
+  },
+  {
+   "answer": "Burning mirrors",
+   "aliases": [
+    "Burning mirror",
+    "Archimedes' heat ray",
+    "Heat ray",
+    "Burning glass",
+    "Archimedes' mirror"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lithobolos",
+   "tier": 5
+  },
+  {
+   "answer": "Jereed",
+   "aliases": [
+    "Djerid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Side sword",
+   "tier": 5
+  },
+  {
+   "answer": "Saif",
+   "tier": 5
+  },
+  {
+   "answer": "Pulwar",
+   "tier": 5
+  },
+  {
+   "answer": "Panabas",
+   "tier": 5
+  },
+  {
+   "answer": "Kalis",
+   "tier": 5
+  },
+  {
+   "answer": "Parashu",
+   "tier": 5
+  },
+  {
+   "answer": "Sparth axe",
+   "tier": 5
+  },
+  {
+   "answer": "Goedendag",
+   "aliases": [
+    "Godendag",
+    "Godendac",
+    "Goedendach"
+   ],
+   "tier": 6,
+   "lore": "A Flemish club with a steel spike. Its name means 'good day', and Flemish townsmen used it to rout French knights at Courtrai in 1302."
+  },
+  {
+   "answer": "Leiomano",
+   "aliases": [
+    "Shark-tooth club"
+   ],
+   "tier": 6,
+   "lore": "A Hawaiian weapon of polished wood, its edge set all round with a row of sharks' teeth."
+  },
+  {
+   "answer": "Claw of Archimedes",
+   "aliases": [
+    "Archimedes' claw",
+    "Ship shaker"
+   ],
+   "tier": 6,
+   "lore": "A great crane at Syracuse, said to have hooked Roman ships by the prow, hauled them out of the water and dropped them."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Gun",
+   "aliases": [
+    "Guns",
+    "Firearm",
+    "Firearms",
+    "Musket",
+    "Arquebus",
+    "Harquebus",
+    "Matchlock",
+    "Wheellock",
+    "Flintlock",
+    "Blunderbuss",
+    "Pistol",
+    "Rifle",
+    "Revolver",
+    "Shotgun",
+    "Machine gun",
+    "Hand cannon",
+    "Handgonne",
+    "Musketoon",
+    "Carbine",
+    "AK-47",
+    "Sniper rifle",
+    "Sniper",
+    "Uzi",
+    "Handgun",
+    "Bullet",
+    "Bullets"
+   ],
+   "reason": "Gunpowder's own child, and the end of the age the deep asked for."
+  },
+  {
+   "answer": "Cannon",
+   "aliases": [
+    "Cannons",
+    "Bombard",
+    "Culverin",
+    "Mortar",
+    "Falconet",
+    "Swivel gun",
+    "Artillery",
+    "Mons Meg"
+   ],
+   "reason": "It fires with gunpowder, so it belongs to the age of guns."
+  },
+  {
+   "answer": "Fire lance",
+   "reason": "A Chinese gunpowder weapon: the ancestor of every gun."
+  },
+  {
+   "answer": "Rocket",
+   "aliases": [
+    "Hwacha",
+    "Rocket arrow",
+    "Fire rocket"
+   ],
+   "reason": "The first rockets ran on gunpowder."
+  },
+  {
+   "answer": "Bomb",
+   "aliases": [
+    "Grenade",
+    "Hand grenade",
+    "Petard",
+    "Gunpowder",
+    "Black powder",
+    "Dynamite",
+    "TNT",
+    "Landmine",
+    "Mine"
+   ],
+   "reason": "It runs on gunpowder, or worse."
+  },
+  {
+   "answer": "Bayonet",
+   "reason": "Made to fix on the end of a musket, so it can't come before gunpowder."
+  },
+  {
+   "answer": "Lightsaber",
+   "aliases": [
+    "Phaser",
+    "Blaster",
+    "Ray gun",
+    "Laser",
+    "Laser gun"
+   ],
+   "reason": "A weapon of the far future, or a long time ago in a galaxy far away."
+  },
+  {
+   "answer": "Taser",
+   "aliases": [
+    "Stun gun",
+    "Pepper spray",
+    "Mace spray",
+    "Drone",
+    "Missile",
+    "Nuclear bomb",
+    "Atom bomb",
+    "Flamethrower",
+    "Switchblade",
+    "Flick knife",
+    "Baseball bat",
+    "Bazooka",
+    "Nuclear weapon",
+    "Atomic bomb",
+    "Torpedo",
+    "Submarine",
+    "Fighter jet",
+    "Chainsaw",
+    "Molotov cocktail",
+    "Molotov",
+    "Napalm",
+    "Balisong",
+    "Cricket bat",
+    "Golf club",
+    "Hockey stick"
+   ],
+   "reason": "Far too modern."
+  },
+  {
+   "answer": "Excalibur",
+   "aliases": [
+    "Mjolnir",
+    "Andúril",
+    "Narsil",
+    "Glamdring",
+    "Gungnir",
+    "Kusanagi",
+    "Durendal",
+    "Joyeuse",
+    "Gáe Bulg",
+    "Gae Bolg",
+    "Sword in the stone",
+    "Master Sword",
+    "Zulfiqar",
+    "Sudarshan Chakra",
+    "Gandiva",
+    "Brahmastra",
+    "Vajra",
+    "Pinaka",
+    "Thor's hammer",
+    "Trojan Horse",
+    "Wooden horse",
+    "Taming Sari"
+   ],
+   "reason": "A particular legendary weapon. Name the kind of weapon."
+  },
+  {
+   "answer": "Shield",
+   "aliases": [
+    "Shields",
+    "Buckler",
+    "Targe",
+    "Scutum",
+    "Aspis",
+    "Pavise",
+    "Kite shield",
+    "Armour",
+    "Armor",
+    "Helmet",
+    "Chainmail",
+    "Plate armour",
+    "Gauntlet",
+    "Parrying shield",
+    "Hielaman",
+    "Heilaman"
+   ],
+   "reason": "Armour, not a weapon, though plenty of shields were swung at people."
+  },
+  {
+   "answer": "Rock",
+   "aliases": [
+    "Rocks",
+    "Stone",
+    "Stones",
+    "Brick",
+    "Stick",
+    "Sticks",
+    "Sticks and stones"
+   ],
+   "reason": "Sticks and stones are a start, but the deep wants a weapon made for the job."
+  },
+  {
+   "answer": "Fists",
+   "aliases": [
+    "Fist",
+    "Bare hands",
+    "Teeth",
+    "Bare fists",
+    "Bare knuckles",
+    "Punch",
+    "Headbutt",
+    "Martial arts"
+   ],
+   "reason": "Bare hands are not a weapon. Not officially."
+  },
+  {
+   "answer": "Weapon",
+   "aliases": [
+    "Weapons",
+    "Blade",
+    "Blades",
+    "Polearm",
+    "Polearms",
+    "Pole weapon",
+    "Siege engine",
+    "Siege weapon",
+    "Siege engines",
+    "Missile weapon",
+    "Projectile",
+    "Edged weapon",
+    "Bladed weapon"
+   ],
+   "reason": "Which weapon? The deep wants a name."
+  },
+  {
+   "answer": "Magic wand",
+   "reason": "Magic, not a weapon. Probably."
+  },
+  {
+   "answer": "Poison",
+   "aliases": [
+    "Hemlock",
+    "Arsenic"
+   ],
+   "reason": "Deadly, but it needs something to carry it. Name what delivered it."
+  },
+  {
+   "answer": "Didgeridoo",
+   "aliases": [
+    "Didge",
+    "Bullroarer",
+    "Clapsticks"
+   ],
+   "reason": "An instrument, not a weapon, however it is played."
+  },
+  {
+   "answer": "Pen",
+   "reason": "Mightier than the sword, they say. The deep still wants the sword."
+  }
+ ],
+ "section": "World"
+}

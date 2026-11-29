@@ -1,0 +1,61 @@
+id: law-law-enforcement
+text: Name a police force or law enforcement agency.
+flavor: Every agency has a file on the trench. Every file is stamped "do not investigate".
+rules: Any police force, law enforcement or investigative agency, in Australia or anywhere in the world.
+section: Courts
+---
+1 Police | The police | Cops
+1 AFP | Australian Federal Police | Federal police
+1 NSW Police | New South Wales Police | NSW Police Force
+1 Victoria Police | Vic Police
+1 Queensland Police | QPS | Queensland Police Service
+1 FBI | Federal Bureau of Investigation
+2 WA Police | Western Australia Police
+2 SA Police | SAPOL | South Australia Police
+2 Tasmania Police | Tas Police
+2 NT Police | Northern Territory Police
+2 ACT Policing
+2 Australian Border Force | Border Force | ABF | Customs
+2 ASIO :: ASIO, set up in 1949, is Australia's domestic security intelligence agency.
+2 ASIS
+2 ACIC | Australian Criminal Intelligence Commission | Crime Commission
+2 ICAC | Independent Commission Against Corruption | NACC | National Anti-Corruption Commission | IBAC | CCC
+2 Highway patrol | Traffic police
+2 Detectives | CIB
+2 Riot police | Public order
+2 Tactical Response Group | TRG | Special Operations Group | SOG | SWAT | Tactical Operations Unit
+2 Water police | Marine police
+2 Dog squad | Police dogs | K9
+2 Mounted police
+2 Interpol :: Interpol does not arrest people; it helps police forces in 196 member countries share information.
+2 Europol
+2 Scotland Yard | Metropolitan Police | Met Police | The Met
+2 CIA
+2 DEA | ATF | US Marshals | Secret Service | ICE
+2 NYPD | LAPD
+2 RCMP | Mounties | Royal Canadian Mounted Police
+2 Garda | Gardaí | Garda Síochána
+2 Gendarmerie | Carabinieri | Guardia Civil
+2 Polizei | Bundespolizei
+2 NZ Police | New Zealand Police
+2 Sheriff | Sheriffs | Sheriff's office
+2 Rangers | Park rangers | Fisheries officers | Wildlife officers
+2 Parking inspectors | Council rangers | Parking police
+2 Transit officers | Transport police | Protective services officers | PSOs
+2 Military police | MPs
+2 Coast guard | Coastguard
+2 ATO | Tax office
+2 ASIC | ACCC
+2 AUSTRAC
+2 Fair Work Inspectors | Fair Work Ombudsman
+2 Security guards
+2 Crime Stoppers
+2 Prison guards | Corrective services | Corrections officers
+2 Bow Street Runners :: The Bow Street Runners, set up in London around 1749, are often called Britain's first professional police force.
+2 KGB | FSB | Stasi | MI5 | MI6 | Mossad
+2 Texas Rangers
+3 Native Police | Native Mounted Police :: Queensland's Native Mounted Police, set up in 1848, were used in violent frontier killings of Aboriginal people.
+3 Rum Corps | New South Wales Corps
+3 Night Watch | Watchmen
+3 Pinkertons | Pinkerton National Detective Agency
+6 Thames River Police :: London's Thames River Police, set up in 1798, is thought to be the oldest police force still running in the world.

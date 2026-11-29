@@ -1,0 +1,126 @@
+{
+ "id": "geography-countries-bordering-china",
+ "text": "Name a country that shares a land border with China.",
+ "category": "geography",
+ "flavor": "Fourteen neighbours along mountains, deserts and jungle. The deep has only one neighbour: the land.",
+ "rules": "Any of the fourteen countries with a land border with the People's Republic of China.",
+ "answers": [
+  {
+   "answer": "Russia",
+   "aliases": [
+    "Russian Federation"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mongolia",
+   "tier": 1
+  },
+  {
+   "answer": "India",
+   "tier": 1
+  },
+  {
+   "answer": "North Korea",
+   "aliases": [
+    "DPRK",
+    "Democratic People's Republic of Korea"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Vietnam",
+   "tier": 2
+  },
+  {
+   "answer": "Nepal",
+   "tier": 2
+  },
+  {
+   "answer": "Pakistan",
+   "tier": 2
+  },
+  {
+   "answer": "Kazakhstan",
+   "tier": 2
+  },
+  {
+   "answer": "Laos",
+   "aliases": [
+    "Lao PDR",
+    "Lao"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Myanmar",
+   "aliases": [
+    "Burma"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bhutan",
+   "tier": 3
+  },
+  {
+   "answer": "Kyrgyzstan",
+   "aliases": [
+    "Kirghizia",
+    "Kyrgyz Republic"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tajikistan",
+   "tier": 4
+  },
+  {
+   "answer": "Hong Kong",
+   "aliases": [
+    "Macau",
+    "Macao"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Part of China itself, so the border is an inside one. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Afghanistan",
+   "tier": 6,
+   "lore": "Its border with China is only about 76 km long, at the far end of the thin Wakhan Corridor, high in the Pamirs, with no open road crossing."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "South Korea",
+   "aliases": [
+    "Japan",
+    "Taiwan",
+    "Thailand",
+    "Bangladesh",
+    "Cambodia",
+    "Uzbekistan",
+    "Iran",
+    "Philippines",
+    "Malaysia",
+    "Indonesia",
+    "Turkmenistan"
+   ],
+   "reason": "Close to China, but no shared land border."
+  },
+  {
+   "answer": "China",
+   "aliases": [
+    "Tibet",
+    "Himalayas",
+    "Great Wall"
+   ],
+   "reason": "Which neighbour? The deep wants a country."
+  }
+ ],
+ "section": "World"
+}

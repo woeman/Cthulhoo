@@ -1,0 +1,77 @@
+id: anatomy-medicines
+text: Name a medicine, by its brand name or what's in it.
+flavor: The apothecary's drawer is labelled in a language that died with him. One bottle is warm to the touch.
+rules: Any medicine, drug or remedy used to treat illness, by its generic name, brand name or type.
+section: Medicine
+---
+1 Paracetamol | Panadol | Acetaminophen | Tylenol | Panamax | Dymadon
+1 Ibuprofen | Nurofen | Advil | Brufen
+1 Aspirin | Disprin | Cartia | Acetylsalicylic acid
+1 Antibiotics | Antibiotic
+1 Penicillin :: Alexander Fleming found penicillin in 1928, and Australian Howard Florey turned it into a working medicine in 1940s Oxford.
+1 Cough medicine | Cough syrup | Cough mixture | Cough lollies | Throat lozenges | Strepsils | Butter-Menthol
+1 Antihistamines | Antihistamine | Zyrtec | Claratyne | Telfast | Phenergan | Loratadine | Cetirizine | Hay fever tablets
+1 Insulin
+1 Vaccine | Vaccines | Vaccination | Flu shot | Jab | Immunisation
+1 Ventolin | Puffer | Salbutamol | Asthma puffer | Inhaler
+2 Amoxicillin | Amoxil
+2 Codeine | Panadeine | Nurofen Plus
+2 Morphine
+2 Antidepressants | Prozac | Zoloft | Lexapro | Fluoxetine | Sertraline | SSRIs | SSRI
+2 Ritalin | Methylphenidate | Concerta | Vyvanse | Dexamphetamine
+2 Valium | Diazepam | Xanax | Alprazolam | Benzodiazepines
+2 Statins | Lipitor | Atorvastatin | Crestor | Rosuvastatin
+2 Metformin | Diabex
+2 Warfarin | Coumadin | Blood thinners | Blood thinner
+2 Antacids | Gaviscon | Mylanta | Quick-Eze | Rennie | Tums
+2 Nexium | Omeprazole | Losec | Pantoprazole | Somac
+2 Imodium | Loperamide | Gastro-Stop
+2 Laxatives | Laxative | Movicol | Coloxyl | Metamucil | Senokot
+2 Gastrolyte | Hydralyte | Electrolytes
+2 Steroids | Prednisone | Prednisolone | Cortisone | Hydrocortisone | Corticosteroids
+2 Antiseptic | Dettol | Betadine | Savlon
+2 Decongestant | Sudafed | Codral | Demazin | Nasal spray | Drixine | Otrivin
+2 Paw Paw ointment | Lucas' Papaw Ointment | Papaw ointment | Pawpaw cream :: Lucas' Papaw Ointment, in its red tube, has been made in Brisbane since 1906.
+2 Vicks | Vicks VapoRub | VapoRub
+2 Betnovate | Hydrocortisone cream | Cortisone cream
+2 Bonjela | Teething gel
+2 Anti-nausea | Ondansetron | Zofran | Maxolon | Stemetil | Travacalm | Kwells
+2 Melatonin
+2 EpiPen | Adrenaline | Epinephrine
+2 Naloxone | Narcan
+2 Antivenom | Antivenene :: Australia's Commonwealth Serum Laboratories made the world's first tiger snake antivenom in 1930.
+2 Vitamins | Multivitamin | Vitamin C | Vitamin D | Iron tablets | Fish oil
+2 The pill | Contraceptive pill | Birth control pill
+2 Chemotherapy | Chemo
+2 Viagra | Sildenafil
+2 Tamiflu | Antivirals | Antiviral
+2 Ozempic | Semaglutide | Wegovy | Mounjaro
+2 Losartan | Blood pressure tablets | Perindopril | Amlodipine | ACE inhibitors | Beta blockers | Metoprolol
+2 Levothyroxine | Thyroxine | Oroxine | Eutroxsig
+2 Lithium
+2 Gabapentin | Lyrica | Pregabalin
+2 Tramadol | Endone | Oxycodone | OxyContin | Fentanyl
+2 Antifungal | Canesten | Clotrimazole | Lamisil
+2 Eye drops | Chloramphenicol | Chlorsig
+2 Ear drops | Sofradex
+2 Doxycycline | Keflex | Cephalexin | Augmentin
+2 Saline spray | Saline
+2 Anaesthetic | Anesthetic | Local anaesthetic | Lignocaine | Lidocaine | General anaesthetic | Propofol
+2 Nicotine patches | Nicorette | Nicotine gum
+2 Quinine :: Quinine, from the bark of the South American cinchona tree, was the first effective treatment for malaria.
+2 Digoxin | Digitalis | Foxglove :: Digitalis, from the foxglove, has been used for heart failure since William Withering's study in 1785.
+2 Heparin
+2 Methotrexate
+2 Hayfever nasal spray | Rhinocort | Beconase | Nasonex
+2 Ivermectin
+2 Calamine lotion | Calamine
+2 Arnica | Tiger Balm | Deep Heat | Voltaren | Dencorub
+2 Throat spray | Cepacol
+3 Botox | Botulinum toxin
+3 Pethidine
+3 Ergotamine
+3 Atropine
+3 Clozapine
+3 Thalidomide :: Thalidomide, sold for morning sickness, caused birth defects in thousands of babies. Sydney doctor William McBride raised the alarm in 1961.
+4 Laudanum :: Laudanum, opium dissolved in alcohol, was the Victorian era's everyday painkiller, sold freely by chemists.
+6 Theriac | Mithridate :: Theriac, a mixture of up to 70 ingredients including viper flesh, was sold as a cure-all from ancient Rome to the 1700s.

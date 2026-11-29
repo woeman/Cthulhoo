@@ -1,0 +1,63 @@
+id: anatomy-body-measurements
+text: Name something a doctor or nurse might measure about your body.
+flavor: The doctor measures your height, weight and pulse. Then she measures how long you can stay down.
+rules: Any measurement, reading or count taken of the human body.
+section: Medicine
+---
+1 Height
+1 Weight
+1 Temperature | Body temperature | Fever
+1 Blood pressure | BP
+1 Heart rate | Pulse | Heartbeat
+1 BMI | Body mass index
+2 Breathing rate | Respiratory rate | Breaths per minute
+2 Oxygen | Oxygen saturation | Oxygen levels | Sats | SpO2
+2 Blood sugar | Blood glucose | Glucose | Sugar levels
+2 Cholesterol
+2 Waist | Waist size | Waist circumference
+2 Head circumference | Head size :: Babies' head size is measured to check their brain is growing normally.
+2 Eyesight | Vision | Eye test
+2 Hearing | Hearing test
+2 Lung capacity | Lung function | Spirometry | Peak flow
+2 Bone density
+2 Body fat | Body fat percentage
+2 Iron | Iron levels | Haemoglobin | Hemoglobin
+2 Blood count | White blood cells | Red blood cells | Platelets
+2 Kidney function | Creatinine | eGFR
+2 Liver function
+2 Heart rhythm | ECG | Electrocardiogram
+2 Brain waves | EEG
+2 Reflexes
+2 Blood alcohol | Blood alcohol concentration | BAC
+2 Hormone levels | Thyroid levels
+2 Vitamin D | Vitamin levels | B12
+2 Eye pressure
+2 Arm span
+2 Shoe size | Foot size
+2 Length | Baby length
+2 Grip strength
+2 Flexibility | Sit and reach
+2 Pain | Pain score | Pain scale
+2 Bone age
+2 Muscle mass
+2 Urine | Urine test
+2 Blood type | Blood group
+2 Glasgow Coma Scale | GCS
+2 Apgar score :: The Apgar score rates a newborn's health one and five minutes after birth.
+2 Fitness | VO2 max | Beep test
+2 Pupils | Pupil size
+2 Skin folds | Skinfold
+2 Hip-to-waist ratio | Waist-to-hip ratio
+2 Tooth decay | Gum pockets
+2 Sleep | Sleep study
+2 Mole size | Skin check
+2 Pregnancy | Fundal height
+2 Ketones
+2 PSA
+2 HbA1c :: HbA1c shows your average blood sugar over the past two or three months.
+3 Capillary refill | Capillary refill time
+3 Anion gap
+3 INR | Clotting time
+3 Pulse oximetry
+3 Ankle-brachial index
+6 Two-point discrimination :: This test finds how far apart two touches must be to feel like two. Fingertips need a few millimetres; the back needs centimetres.
