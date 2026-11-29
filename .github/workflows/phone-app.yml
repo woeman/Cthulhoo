@@ -148,11 +148,19 @@ jobs:
           arch: x86_64
           target: google_apis
           profile: pixel_6
+          # The game's moving deep is drawn without a graphics card here (swiftshader), which is
+          # heavy: give the emulator all four of the runner's processors and more memory.
+          cores: 4
+          ram-size: 4096M
+          heap-size: 512M
           disable-animations: false
-          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -no-snapshot-save
           script: |
+            mkdir -p app-check
+            adb logcat -c || true
+            nohup adb logcat -v time > app-check/logcat.txt 2>&1 &
             adb install -r out/cthulhoo-test.apk
-            node dev/app-check.cjs app-check
+            node dev/app-check.cjs app-check || (echo "---- what the phone logged last ----"; grep -E -i "FATAL|crash|lowmemory|killing|ANR|cthulhoo|chromium|webview" app-check/logcat.txt | tail -n 80; exit 1)
       - uses: actions/upload-artifact@v4
         if: always()
         with:

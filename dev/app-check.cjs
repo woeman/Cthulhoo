@@ -153,14 +153,15 @@ const answersFor = (text) => {
     await shot('05-dive-failed');
     fail(`The dive stopped after ${said.length} answers: ${e.message}`);
   }
+  if (page.isClosed()) fail('The game\'s page closed during the dive (the app or its WebView stopped).');
   const from = await page.evaluate(() => {
     const names = performance.getEntriesByType('resource').map((r) => r.name).filter((n) => n.includes('/bank/'));
     return { site: names.filter((n) => !n.startsWith(location.origin)).length, own: names.filter((n) => n.startsWith(location.origin)).length };
-  });
+  }).catch(() => ({ site: '?', own: '?' }));
   info(`Answer lists asked of the website: ${from.site}; read from the app's own copy: ${from.own}.`);
 
   // ---- the phone's own share sheet
-  if (await page.locator('.results-screen').count()) {
+  if (!page.isClosed() && (await page.locator('.results-screen').count().catch(() => 0))) {
     await toFront();
     await tap(page.locator('.results-screen button', { hasText: /^Share$/ }).first());
     let front = '';
@@ -182,7 +183,7 @@ const answersFor = (text) => {
   const summary = `## The Android app, played once on an emulator\n\n${lines.join('\n')}\n`;
   fs.writeFileSync(`${OUT}/summary.md`, summary);
   if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, summary);
-  await device.close();
+  await device.close().catch(() => {});
   process.exit(failed ? 1 : 0);
 })().catch((e) => {
   console.error(e);
