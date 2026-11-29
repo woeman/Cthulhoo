@@ -1,0 +1,49 @@
+id: beef-cuts
+text: Name a cut of beef or steak.
+category: food
+flavor: Sizzling on the barbecue, rare or well done. The deep likes its meat very, very rare.
+rules: Any cut of beef or style of steak, by its butcher's or common name.
+---
+1 Rump | Rump steak
+1 Scotch fillet | Ribeye | Rib eye | Rib-eye | Scotch
+1 Sirloin | Porterhouse | Striploin | New York strip | Strip steak
+1 T-bone | T bone | Tbone
+1 Eye fillet | Fillet | Tenderloin | Filet mignon | Fillet steak
+1 Mince | Mincemeat | Ground beef | Beef mince
+2 Brisket
+2 Chuck | Chuck steak | Blade | Blade steak
+2 Topside
+2 Silverside | Corned beef
+2 Round | Round steak
+2 Oyster blade | Flat iron | Flat iron steak
+2 Skirt | Skirt steak
+2 Flank | Flank steak
+2 Hanger | Hanger steak | Butcher's steak
+2 Tri-tip | Tri tip
+2 Short ribs | Short rib | Beef ribs | Ribs
+2 Tomahawk | Tomahawk steak | Cowboy steak
+2 Prime rib | Rib roast | Standing rib roast
+2 Osso buco | Osso bucco | Shin | Shank | Gravy beef
+2 Oxtail | Ox tail
+2 Cheek | Beef cheek | Beef cheeks
+2 Picanha | Rump cap | Coulotte
+2 Tongue | Ox tongue
+2 Bavette
+2 Denver steak
+2 Spider steak
+2 Cube roll
+2 Knuckle
+2 Eye round | Eye of round
+3 Point end | Navel end
+3~ Chateaubriand :: A dish cut from the thickest part of the fillet. The deep counts it.
+3~ Wagyu :: A breed of cattle, not a cut, but it ends up on the plate. The deep allows it.
+3~ Kobe :: Beef from a place, not a cut. The deep lets it sizzle in.
+3+~ Liver | Kidney | Tripe | Heart | Offal :: Offal rather than a cut, but the butcher sells it. The deep allows it.
+3 Bone marrow | Marrow bones
+3 Club steak | Delmonico
+3 Minute steak
+3~ Schnitzel | Beef schnitzel :: A way of cooking rather than a cut. The deep allows it.
+3~ Jerky :: Dried beef rather than a cut. The deep chews it anyway.
+3~ Pastrami :: Cured beef rather than a cut. The deep allows it.
+6 Spinalis | Ribeye cap | Spinalis dorsi :: The curved outer muscle of the ribeye, called the best bite on the steer by many butchers. One cow gives only a few small strips of it.
+x Beef | Meat | Cow | Bull | Burger | Sausage | Pork | Lamb | Chicken :: Which cut? The deep wants a name.

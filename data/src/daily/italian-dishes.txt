@@ -1,0 +1,83 @@
+id: italian-dishes
+text: Name an Italian dish or food.
+category: food
+flavor: Nonna's sauce, simmering since dawn. The deep's own recipe uses squid ink, naturally.
+rules: Any dish, food, drink or dessert from Italian cooking, by its Italian or English name.
+---
+1 Pizza | Margherita | Pizza margherita
+1 Spaghetti bolognese | Spag bol | Bolognese | Ragù | Ragu
+1 Lasagne | Lasagna
+1 Risotto
+1 Tiramisu | Tiramisù
+1 Gelato
+1 Carbonara | Spaghetti carbonara
+2 Ravioli
+2 Gnocchi
+2 Pesto | Pesto Genovese
+2 Bruschetta
+2 Minestrone
+2 Calzone
+2 Panini | Panino
+2 Focaccia
+2 Ciabatta
+2 Prosciutto | Parma ham
+2 Salami | Salame
+2+ Mozzarella / Buffalo mozzarella | Burrata
+2 Parmesan | Parmigiano-Reggiano | Parmigiano
+2+ Mascarpone | Ricotta | Pecorino | Gorgonzola | Provolone
+2 Arancini
+2 Osso buco | Ossobuco
+2 Veal parmigiana | Parmigiana | Chicken parmigiana | Parma | Parmy | Eggplant parmigiana | Melanzane alla parmigiana
+2 Cannoli
+2 Panna cotta
+2 Biscotti
+2 Panettone
+2 Affogato
+2+ Espresso | Cappuccino | Latte | Macchiato
+2 Polenta
+2 Antipasto | Antipasti
+2 Caprese | Insalata caprese | Caprese salad
+2~ Fettuccine alfredo | Alfredo :: More American than Italian these days, though it began in Rome. The deep allows it.
+2 Amatriciana | Bucatini all'amatriciana
+2 Cacio e pepe
+2 Aglio e olio | Spaghetti aglio e olio
+3 Puttanesca
+3 Arrabbiata | Penne all'arrabbiata
+3 Vongole | Spaghetti alle vongole
+3 Marinara
+3 Pasta e fagioli | Pasta fazool
+3 Tortellini | Tortelloni
+3 Cannelloni
+3 Saltimbocca
+3 Vitello tonnato
+3 Carpaccio
+3 Bistecca alla fiorentina | Florentine steak
+3 Porchetta
+3 Cotoletta | Cotoletta alla milanese
+3 Pollo alla cacciatora | Cacciatore | Chicken cacciatore
+3 Ribollita
+3 Panzanella
+3 Frittata
+3 Supplì | Suppli
+3 Grissini
+3 Piadina
+3~ Stromboli :: An Italian-American roll. The deep allows it.
+3~ Meatballs | Polpette | Spaghetti and meatballs :: Spaghetti with meatballs is more Italian-American, but polpette are Italian. The deep allows it.
+3 Zabaglione | Zabaione
+3 Semifreddo
+3 Sfogliatella | Sfogliatelle
+3 Zeppole
+3 Granita
+3 Cassata
+3 Torrone | Nougat
+3 Amaretti
+3 Pandoro
+3 Bomboloni
+3 Limoncello
+3+~ Prosecco | Chianti | Barolo | Aperol spritz | Negroni | Campari :: A drink rather than a dish. The deep raises a glass.
+3+ Spaghetti | Penne | Fusilli | Linguine | Farfalle | Rigatoni | Tagliatelle | Orecchiette
+3+ Bresaola | Mortadella | Pancetta | Guanciale | Nduja / 'Nduja | Coppa / Capicola
+3 Balsamic vinegar | Balsamic
+3 Olive oil
+6 Casu marzu :: A Sardinian sheep's cheese left for flies to lay eggs in, then eaten with the live maggots still wriggling. It is banned from sale under EU food law.
+x Italy | Italian | Italian food | Cheese | Bread | Wine | Sauce | Tomato :: Which dish? The deep wants a name.
