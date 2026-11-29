@@ -39,6 +39,20 @@ const answersFor = (text) => {
   const sh = async (cmd) => (await device.shell(cmd)).toString();
   const shot = (name) => device.screenshot({ path: `${OUT}/${name}.png` }).catch(() => {});
   const focus = async () => flat((await sh('dumpsys window')).match(/mCurrentFocus=.*/)?.[0] ?? '');
+  // A freshly booted emulator sometimes puts an "Application Not Responding" box for its
+  // own launcher in front, which then swallows the back key. Hide such boxes, and before
+  // any key press make sure the app itself is in front.
+  await sh('settings put global hide_error_dialogs 1').catch(() => {});
+  const toFront = async () => {
+    for (let i = 0; i < 10; i++) {
+      if ((await focus()).includes(PKG)) return true;
+      await sh('am broadcast -a android.intent.action.CLOSE_SYSTEM_DIALOGS').catch(() => {});
+      await sh('input keyevent KEYCODE_ENTER').catch(() => {}); // presses "Wait" on a not-responding box
+      await sh(`am start -n ${PKG}/.MainActivity`).catch(() => {});
+      await sleep(1500);
+    }
+    return (await focus()).includes(PKG);
+  };
   info(`Android ${flat(await sh('getprop ro.build.version.release'))} (${device.model()}), WebView ${flat((await sh('dumpsys webviewupdate')).match(/Current WebView package[^\n]*/)?.[0] ?? 'unknown')}`);
 
   await sh(`am start -n ${PKG}/.MainActivity`);
@@ -74,9 +88,17 @@ const answersFor = (text) => {
     else fail('Settings does not offer vibration.');
     if (await page.locator('.sheet label.setting', { hasText: 'Daily reminder' }).count()) pass('Settings offers the daily reminder, off until asked for.');
     else fail('Settings does not offer the daily reminder.');
-    await sh('input keyevent KEYCODE_BACK');
-    if (await until(page.waitForSelector('.sheet', { state: 'detached', timeout: 8000 })) && (await focus()).includes(PKG)) pass('The back button closes the sheet on top and the app stays open.');
+    let closed = false;
+    for (let attempt = 0; attempt < 2 && !closed; attempt++) {
+      if (!(await toFront())) info(`Something else is in front of the app: ${await focus()}.`);
+      await sh('input keyevent KEYCODE_BACK');
+      closed = await until(page.waitForSelector('.sheet', { state: 'detached', timeout: 8000 }));
+    }
+    if (closed && (await focus()).includes(PKG)) pass('The back button closes the sheet on top and the app stays open.');
     else fail(`The back button did not close the sheet (in front: ${await focus()}).`);
+    // whatever happened, carry on with the dive with nothing on top
+    if (await page.locator('.sheet').count()) await page.keyboard.press('Escape').catch(() => {});
+    await until(page.waitForSelector('.sheet', { state: 'detached', timeout: 3000 }));
   };
 
   // ---- a whole dive, unsaved and uncounted (?fresh), so the census never hears of it
@@ -124,6 +146,7 @@ const answersFor = (text) => {
 
   // ---- the phone's own share sheet
   if (await page.locator('.results-screen').count()) {
+    await toFront();
     await page.locator('.results-screen button', { hasText: /^Share$/ }).first().click();
     let front = '';
     for (let i = 0; i < 20 && !/Chooser|Resolver|Sharesheet|intentresolver/i.test(front); i++) {
