@@ -3,9 +3,12 @@
 // speaking), refusals in the daily's voice, and the circle's marks lighting one
 // by one as each sitter seals. On the table, the hands light round the glass.
 
+import { lenientRemark } from '../../game/lenient';
 import { filedUnder } from '../../game/packs';
 import { pickLine } from '../../game/theme';
+import type { Leniency } from '../../game/types';
 import { h, risingWords } from '../../ui/dom';
+import { lenientNode } from '../../ui/lenient';
 import type { CandlePrompt, Verdict } from '../../party/types';
 import { handSvg } from './art';
 import { addTry, answerForm, CandleRow, CircleLine, SeanceTable, sitterStyle, tableSeats, type FormParts } from './parts';
@@ -22,7 +25,8 @@ export interface CandleData {
   /** The circle, to light as they seal; null when one device is passed round. */
   seats: Seat[] | null;
   sealed: string[];
-  yours: { answer: string } | null;
+  /** This sitter's sealed answer; `lenient` when the deep took a borderline one. */
+  yours: { answer: string; lenient?: Leniency } | null;
   tries: string[];
   /** Pass the lantern: whose turn it is. */
   holder?: { name: string; mark: number };
@@ -115,7 +119,7 @@ export class CandleScene extends Scene {
     this.bindKeyboard();
     this.stops.push(() => this.clock.stop());
     if (data.yours) {
-      this.seal(data.yours.answer, false);
+      this.seal(data.yours.answer, false, data.yours.lenient);
       this.focus = q;
     } else {
       this.focus = this.parts.input;
@@ -181,23 +185,26 @@ export class CandleScene extends Scene {
   }
 
   /** Sealed: the answer stays hidden from the others until the candle is out. */
-  seal(answer: string, say = true) {
+  seal(answer: string, say = true, lenient?: Leniency) {
     if (this.sealedAs) return;
     this.release();
     this.sealedAs = answer;
     const mark = this.data.seats?.find((s) => s.you)?.mark ?? this.data.holder?.mark ?? 0;
+    // A borderline answer the deep let through: this sitter is told so, on their own screen.
+    const stretch = lenient ? lenientRemark(this.env.theme.lenient.lines, lenient, this.data.prompt.id) : null;
     const panel = h(
       'div',
-      { class: 'sc-sealed', role: 'status', style: sitterStyle(mark) },
+      { class: `sc-sealed${stretch ? ' has-lenient' : ''}`, role: 'status', style: sitterStyle(mark) },
       h('span', { class: 'sc-sealed-hand', html: handSvg() }),
       h('p', { class: 'sc-sealed-line' }, 'Sealed: ', h('q', {}, answer), '.'),
+      stretch ? lenientNode('p', 'sc-sealed-lenient', stretch) : null,
       h('p', { class: 'sc-sealed-sub' }, this.clock.isOut ? 'The candle is out. The answers are surfacing.' : 'It stays sealed until the candle is out.'),
     );
     this.parts.input.blur();
     this.slot.replaceChildren(panel);
     this.parts.feedback.textContent = '';
     if (say) {
-      this.env.announce(`Sealed: ${answer}. It stays sealed until the candle is out.`);
+      this.env.announce(`Sealed: ${answer}. ${stretch ? `${stretch.text} ` : ''}It stays sealed until the candle is out.`);
       this.env.sound?.click?.();
       this.env.buzz?.(20);
     }
@@ -213,7 +220,7 @@ export class CandleScene extends Scene {
       if (names.length) this.env.announce(`${names.map((s) => s.name).join(' and ')} ${names.length === 1 ? 'has' : 'have'} sealed.`);
     }
     for (const t of data.tries) addTry(this.parts.tries, t);
-    if (data.yours) this.seal(data.yours.answer);
+    if (data.yours) this.seal(data.yours.answer, true, data.yours.lenient);
   }
 
   private second(secs: number) {

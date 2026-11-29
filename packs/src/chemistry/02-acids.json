@@ -128,7 +128,15 @@
     "C6H8O6"
    ],
    "tier": 2,
-   "lore": "Its name means 'against scurvy', the disease that a lack of it causes."
+   "lore": "Its name means 'against scurvy', the disease that a lack of it causes.",
+   "lenient": [
+    {
+     "said": [
+      "Vitamin C"
+     ],
+     "line": "The vitamin and the acid are the same thing. The deep is pleased with you. Counted."
+    }
+   ]
   },
   {
    "answer": "Hydrofluoric acid",
@@ -242,7 +250,15 @@
     "C9H8O4"
    ],
    "tier": 2,
-   "lore": "Bayer began selling it as Aspirin in 1899."
+   "lore": "Bayer began selling it as Aspirin in 1899.",
+   "lenient": [
+    {
+     "said": [
+      "Aspirin"
+     ],
+     "line": "That is the tablet. The acid inside it counts."
+    }
+   ]
   },
   {
    "answer": "Oxalic acid",

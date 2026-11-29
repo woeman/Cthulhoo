@@ -117,7 +117,15 @@
     "Empire of Rome",
     "Rome Empire"
    ],
-   "tier": 1
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Rome"
+     ],
+     "line": "Rome is still there. It has traffic and tourists. The empire is the bit that ended. Counted."
+    }
+   ]
   },
   {
    "answer": "Austria-Hungary",
@@ -187,7 +195,15 @@
     "Ancient Persian Empire",
     "Empire of Persia"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Persia"
+     ],
+     "line": "Persia only changed its name, in 1935. The empire is what ended, and you are getting credit for it. Counted."
+    }
+   ]
   },
   {
    "answer": "Mongol Empire",
@@ -334,7 +350,15 @@
     "Hawaiian monarchy"
    ],
    "tier": 2,
-   "lore": "Overthrown in 1893 by American-backed businessmen, then annexed by the US in 1898."
+   "lore": "Overthrown in 1893 by American-backed businessmen, then annexed by the US in 1898.",
+   "lenient": [
+    {
+     "said": [
+      "Hawaii"
+     ],
+     "line": "Hawaii is still there. It is a US state with excellent beaches. The kingdom is what ended. Counted."
+    }
+   ]
   },
   {
    "answer": "Republic of Texas",
@@ -346,7 +370,15 @@
     "Independent Texas"
    ],
    "tier": 2,
-   "lore": "An independent country from 1836 to 1845, with its own navy and envoys abroad."
+   "lore": "An independent country from 1836 to 1845, with its own navy and envoys abroad.",
+   "lenient": [
+    {
+     "said": [
+      "Texas"
+     ],
+     "line": "Texas still exists and will tell you so at length. The republic lasted nine years. Counted."
+    }
+   ]
   },
   {
    "answer": "Confederate States",
@@ -1231,7 +1263,15 @@
    "aliases": [
     "Great Britain"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Great Britain"
+     ],
+     "line": "Great Britain is an island, still very much afloat. The kingdom by that name ended in 1801. Counted."
+    }
+   ]
   },
   {
    "answer": "Irish Free State",
@@ -1774,7 +1814,15 @@
    "aliases": [
     "Newfoundland"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Newfoundland"
+     ],
+     "line": "Newfoundland is still there, in Canada. The dominion is what ended. Close enough. Counted."
+    }
+   ]
   },
   {
    "answer": "Majapahit",
@@ -1916,7 +1964,15 @@
     "Imperial Korea",
     "Corea"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Korea"
+     ],
+     "line": "Korea is still on the map, twice. You wanted the empire that ended in 1910. The deep assumes so. Counted."
+    }
+   ]
   },
   {
    "answer": "Joseon",
@@ -5495,7 +5551,12 @@
     "Hutt River Principality"
    ],
    "tier": 5,
-   "lore": "A wheat farm in Western Australia that seceded in 1970 and gave up in 2020, owing tax."
+   "lore": "A wheat farm in Western Australia that seceded in 1970 and gave up in 2020, owing tax.",
+   "lenient": [
+    {
+     "line": "A farm in Western Australia that declared itself a country. No government agreed. The deep, oddly, does. Counted."
+    }
+   ]
   },
   {
    "answer": "Colony of New South Wales",
@@ -5504,7 +5565,16 @@
     "NSW"
    ],
    "tier": 5,
-   "lore": "One of the six colonies that federated into Australia on 1 January 1901."
+   "lore": "One of the six colonies that federated into Australia on 1 January 1901.",
+   "lenient": [
+    {
+     "said": [
+      "New South Wales",
+      "NSW"
+     ],
+     "line": "{said} is still on the map, as a state. The colony before 1901 is what ended. Counted. Just."
+    }
+   ]
   },
   {
    "answer": "Colony of Victoria",
@@ -5512,7 +5582,15 @@
     "Victoria"
    ],
    "tier": 5,
-   "lore": "One of the six colonies that federated into Australia on 1 January 1901."
+   "lore": "One of the six colonies that federated into Australia on 1 January 1901.",
+   "lenient": [
+    {
+     "said": [
+      "Victoria"
+     ],
+     "line": "{said} is still on the map, as a state. The colony before 1901 is what ended. Counted. Just."
+    }
+   ]
   },
   {
    "answer": "Colony of Queensland",
@@ -5520,7 +5598,15 @@
     "Queensland"
    ],
    "tier": 5,
-   "lore": "One of the six colonies that federated into Australia on 1 January 1901."
+   "lore": "One of the six colonies that federated into Australia on 1 January 1901.",
+   "lenient": [
+    {
+     "said": [
+      "Queensland"
+     ],
+     "line": "{said} is still on the map, as a state. The colony before 1901 is what ended. Counted. Just."
+    }
+   ]
   },
   {
    "answer": "Colony of South Australia",
@@ -5529,7 +5615,15 @@
     "Province of South Australia"
    ],
    "tier": 5,
-   "lore": "One of the six colonies that federated into Australia on 1 January 1901."
+   "lore": "One of the six colonies that federated into Australia on 1 January 1901.",
+   "lenient": [
+    {
+     "said": [
+      "South Australia"
+     ],
+     "line": "{said} is still on the map, as a state. The colony before 1901 is what ended. Counted. Just."
+    }
+   ]
   },
   {
    "answer": "Colony of Western Australia",
@@ -5539,7 +5633,15 @@
     "Swan River"
    ],
    "tier": 5,
-   "lore": "One of the six colonies that federated into Australia on 1 January 1901."
+   "lore": "One of the six colonies that federated into Australia on 1 January 1901.",
+   "lenient": [
+    {
+     "said": [
+      "Western Australia"
+     ],
+     "line": "{said} is still on the map, as a state. The colony before 1901 is what ended. Counted. Just."
+    }
+   ]
   },
   {
    "answer": "Van Diemen's Land",
@@ -5550,7 +5652,15 @@
     "Van Diemen"
    ],
    "tier": 5,
-   "lore": "A colony of its own from 1825, renamed Tasmania in 1856, and a state of Australia since 1901."
+   "lore": "A colony of its own from 1825, renamed Tasmania in 1856, and a state of Australia since 1901.",
+   "lenient": [
+    {
+     "said": [
+      "Tasmania"
+     ],
+     "line": "Tasmania is alive and well. The colony under its old name is what ended. Counted."
+    }
+   ]
   },
   {
    "answer": "Colony of New Zealand",
@@ -5605,7 +5715,17 @@
     "Honourable East India Company"
    ],
    "tier": 5,
-   "lore": "A company that ran a subcontinent, with its own army, until the Crown took over in 1858."
+   "lore": "A company that ran a subcontinent, with its own army, until the Crown took over in 1858.",
+   "lenient": [
+    {
+     "said": [
+      "East India Company",
+      "British East India Company",
+      "Honourable East India Company"
+     ],
+     "line": "A company, not a country, though it had an army. The deep sees how you got confused. Counted."
+    }
+   ]
   },
   {
    "answer": "Central African Empire",

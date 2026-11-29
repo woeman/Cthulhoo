@@ -28,7 +28,17 @@
     "Carbon 12",
     "Radiocarbon"
    ],
-   "tier": 1
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Carbon 14",
+      "Carbon 12",
+      "Radiocarbon"
+     ],
+     "line": "An isotope: the element with a neutron count. The deep rounds off. Counted."
+    }
+   ]
   },
   {
    "answer": "Gold",
@@ -89,7 +99,15 @@
     "Plumbum",
     "Led"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Led"
+     ],
+     "line": "Lead, spelt how it sounds. A famous band did that on purpose. You probably did not. Counted."
+    }
+   ]
   },
   {
    "answer": "Neon",
@@ -108,7 +126,18 @@
     "Enriched uranium",
     "Depleted uranium"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Uranium 235",
+      "Uranium 238",
+      "U-235",
+      "U-238"
+     ],
+     "line": "An isotope: the element with a neutron count. The deep rounds off. Counted."
+    }
+   ]
   },
   {
    "answer": "Mercury",
@@ -133,7 +162,15 @@
    "aliases": [
     "Plutonium 239"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Plutonium 239"
+     ],
+     "line": "An isotope: the element with a neutron count. The deep rounds off. Counted."
+    }
+   ]
   },
   {
    "answer": "Aluminium",
@@ -307,7 +344,15 @@
    "aliases": [
     "Chrome"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Chrome"
+     ],
+     "line": "That is the bumper plating. The element is chromium. Counted, shinily."
+    }
+   ]
   },
   {
    "answer": "Manganese",

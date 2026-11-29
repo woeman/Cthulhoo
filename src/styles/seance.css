@@ -1604,6 +1604,31 @@
   color: var(--color-ink-muted);
 }
 
+/* A borderline answer the deep let through: a wry aside to the one who gave it, the spelling set in ink. */
+.sc-sealed.has-lenient {
+  grid-template-areas: 'hand line' 'hand lenient' 'hand sub';
+  row-gap: 2px;
+}
+
+.sc-sealed-lenient {
+  grid-area: lenient;
+  font-size: var(--step--1);
+  font-style: italic;
+  color: var(--color-ink-muted);
+  text-wrap: pretty;
+  overflow-wrap: anywhere;
+}
+
+:is(.sc-sealed-lenient, .cv-lenient) .spelt {
+  font-style: normal;
+  color: var(--color-ink);
+}
+
+.sc-lantern-wink {
+  font-style: italic;
+  color: var(--color-ink-muted);
+}
+
 .sc-note {
   color: var(--color-ink-muted);
 }

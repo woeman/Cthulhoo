@@ -607,6 +607,65 @@ describe('a convocation: the ledger the host keeps', () => {
   });
 });
 
+describe('a convocation: a borderline answer', () => {
+  const MOBY = { said: 'Moby Dick', line: 'One whale in particular. The deep waves it through.' };
+  const whales: PromptDef = {
+    id: 'whales',
+    text: 'Name a whale.',
+    category: 'nature',
+    answers: [
+      { answer: 'Sperm Whale', aliases: ['Cachalot', 'Moby Dick'], tier: 1, lenient: [{ said: ['Moby Dick'], line: MOBY.line }] },
+      { answer: 'Narwhal', tier: 2, lenient: true },
+      { answer: 'Blue Whale', tier: 1 },
+    ],
+  };
+  const of = (mode: 'classic' | 'blitz' | 'last', n = 3) => {
+    const room = classOf(n);
+    expect(configureClass(room, { mode, seconds: { classic: 30, blitz: 60, last: 15 }[mode], tables: 0, questions: 3 }, T0).ok).toBe(true);
+    expect(ask(room, whales, DEPTHS, T0)).toEqual({ ok: true });
+    return room;
+  };
+  /** Everything any device but the diver's own is ever sent: the host's view and ledger, and another diver's view. */
+  const shown = (room: ClassRoom, at: number, other: number) => {
+    const snap = snapshot(room, at);
+    return JSON.stringify([hostView(room, snap), ledgerOf(room), seatView(room, dev(other), snap)]);
+  };
+
+  it('is sealed like any other, and the diver who gave it is told the deep was lenient', () => {
+    const room = of('classic');
+    const at = room.litAt + 1;
+    expect(heard(room, 1, 'moby dik', at)).toEqual({ kind: 'sealed', input: 'moby dik', answer: 'Sperm Whale', sealed: 1, lenient: MOBY });
+    expect(heard(room, 2, 'Cachalot', at)).toEqual({ kind: 'sealed', input: 'Cachalot', answer: 'Sperm Whale', sealed: 1 });
+    expect(heard(room, 3, 'narwhals', at)).toEqual({ kind: 'sealed', input: 'narwhals', answer: 'Narwhal', sealed: 1, lenient: { said: 'Narwhal' } });
+    expect(shown(room, at, 2)).not.toContain('lenient');
+    reveal(room, at + 5);
+    // It counts in full: a shared answer is never split in a class, and a lone one sinks half as deep again.
+    expect(room.seats.map((s) => s.gain)).toEqual([100, 100, 380]);
+    expect(shown(room, at + 5, 2)).not.toContain('lenient');
+    expect(JSON.stringify(seatView(room, dev(1), snapshot(room, at + 5)))).not.toContain('lenient');
+  });
+
+  it('is told in a blitz with each answer it fits', () => {
+    const room = of('blitz');
+    const at = room.litAt + 1;
+    expect(heard(room, 1, 'Blue whale', at)).toEqual({ kind: 'sealed', input: 'Blue whale', answer: 'Blue Whale', sealed: 1 });
+    expect(heard(room, 1, 'Moby Dick', at)).toEqual({ kind: 'sealed', input: 'Moby Dick', answer: 'Sperm Whale', sealed: 2, lenient: MOBY });
+    // Their own answer again is said so, with no word on leniency.
+    expect(heard(room, 1, 'cachalot', at)).toEqual({ kind: 'refused', text: 'cachalot', verdict: 'said', reason: 'You have already given Sperm Whale.' });
+    expect(shown(room, at, 2)).not.toContain('lenient');
+  });
+
+  it('is told in a bout of last diver standing, where a name named again still costs a lantern', () => {
+    const room = of('last', 2);
+    const bout = room.last!;
+    const first = bout.order[bout.turn] === dev(1) ? 1 : 2;
+    const second = first === 1 ? 2 : 1;
+    expect(say(room, dev(first), 'Moby Dick', bout.turnLit + 1)).toMatchObject({ ok: true, heard: { kind: 'sealed', answer: 'Sperm Whale', lenient: MOBY }, turn: 'next' });
+    expect(say(room, dev(second), 'moby dick', room.last!.turnLit + 1)).toMatchObject({ ok: true, heard: { kind: 'refused', verdict: 'burnt' } });
+    expect(shown(room, room.last!.turnLit + 2, second)).not.toContain('lenient');
+  });
+});
+
 describe('a convocation: ending and sitting again', () => {
   it('ends on the host’s word, surfacing a question still burning', () => {
     const room = classOf(2);

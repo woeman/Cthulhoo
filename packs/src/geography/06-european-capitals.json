@@ -15,7 +15,15 @@
     "Londinium",
     "London City"
    ],
-   "tier": 1
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Westminster"
+     ],
+     "line": "Westminster is the bit with the parliament. London is the rest of the sprawl. Counted."
+    }
+   ]
   },
   {
    "answer": "Paris",

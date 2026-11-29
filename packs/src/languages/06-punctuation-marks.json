@@ -51,7 +51,16 @@
     "Exclamation sign"
    ],
    "tier": 1,
-   "lore": "Many typewriters had no key for it. Typists struck a full stop, backspaced and typed an apostrophe over it."
+   "lore": "Many typewriters had no key for it. Typists struck a full stop, backspaced and typed an apostrophe over it.",
+   "lenient": [
+    {
+     "said": [
+      "Screamer",
+      "Shriek"
+     ],
+     "line": "A printer's nickname, and not a polite one. The deep is not shouting about it. Counted."
+    }
+   ]
   },
   {
    "answer": "Apostrophe",
@@ -124,7 +133,17 @@
     "Low-9 quotation mark",
     "German quotes"
    ],
-   "tier": 1
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "66 and 99",
+      "66 99",
+      "66s and 99s"
+     ],
+     "line": "That is how a primary teacher draws them. The deep went to that school too. Counted."
+    }
+   ]
   },
   {
    "answer": "Hyphen",
@@ -273,7 +292,16 @@
     "Noughts and crosses"
    ],
    "tier": 2,
-   "lore": "Engineers at Bell Labs called it the octothorpe in the 1960s, perhaps as a joke."
+   "lore": "Engineers at Bell Labs called it the octothorpe in the 1960s, perhaps as a joke.",
+   "lenient": [
+    {
+     "said": [
+      "Tic-tac-toe",
+      "Noughts and crosses"
+     ],
+     "line": "That is a game you play on one. The mark itself is a hash. Counted."
+    }
+   ]
   },
   {
    "answer": "At sign",
@@ -294,7 +322,17 @@
     "Email symbol"
    ],
    "tier": 2,
-   "lore": "Italians call it the snail, Danes the elephant's trunk, and the Dutch the little monkey's tail."
+   "lore": "Italians call it the snail, Danes the elephant's trunk, and the Dutch the little monkey's tail.",
+   "lenient": [
+    {
+     "said": [
+      "Snail",
+      "Monkey tail",
+      "Strudel"
+     ],
+     "line": "A nickname from another language, where the @ looks like a {said}. Charming. Counted."
+    }
+   ]
   },
   {
    "answer": "Bullet",
@@ -381,7 +419,16 @@
     "Reversed P"
    ],
    "tier": 3,
-   "lore": "Scribes left a gap for one at each new paragraph, to be painted in red later. When nobody did, the gap became the indent. So the story goes."
+   "lore": "Scribes left a gap for one at each new paragraph, to be painted in red later. When nobody did, the gap became the indent. So the story goes.",
+   "lenient": [
+    {
+     "said": [
+      "Backwards P",
+      "Reversed P"
+     ],
+     "line": "A description of the shape, and an accurate one. The mark has a name, which is pilcrow. Counted."
+    }
+   ]
   },
   {
    "answer": "Dagger",
@@ -413,7 +460,16 @@
     "Up arrow",
     "Insert mark"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Up arrow",
+      "Hat"
+     ],
+     "line": "That is what it looks like. The mark is a caret. Counted."
+    }
+   ]
   },
   {
    "answer": "Tilde",
@@ -423,7 +479,17 @@
     "Squiggly line",
     "Wavy line"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Squiggle",
+      "Squiggly line",
+      "Wavy line"
+     ],
+     "line": "A description, not a name. The deep knows the squiggle you mean. Counted."
+    }
+   ]
   },
   {
    "answer": "Vertical bar",

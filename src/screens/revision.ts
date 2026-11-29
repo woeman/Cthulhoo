@@ -16,6 +16,7 @@ import '../styles/revision.css';
 import { matchAnswer } from '../game/matcher';
 import { REVISION_CANDLES, agoWords, closeSitting, depthNamed, floorOf, missedByTier, packProgress, revisionOrder, type RevisionBook, type RevisionRecord, type SittingResult } from '../game/revision';
 import { FLOOR_DEPTH, baseDepth } from '../game/scoring';
+import { lenientFor, lenientRemark } from '../game/lenient';
 import { slipRemark } from '../game/slips';
 import { forgetRevision, loadNumber, loadRevision, saveNumber, saveRevision } from '../game/storage';
 import { pickLine, zoneFor } from '../game/theme';
@@ -24,6 +25,7 @@ import type { PromptDef, ThemeCopy } from '../game/types';
 import { icon } from '../ui/art';
 import { disputeBlock } from '../ui/disputes';
 import { fmtMetres, h } from '../ui/dom';
+import { lenientNode } from '../ui/lenient';
 import { installSeanceArt } from './seance/art';
 import { questionBlock, riseMs } from './seance/candle';
 import { CandleRow, addTry, answerForm, keepFocus, tierName, type FormParts } from './seance/parts';
@@ -450,12 +452,16 @@ class AskScene extends Scene {
         this.paint(true);
         const gain = this.depth - was;
         const name = tierName(theme, a.tier);
-        const remark = res.fuzzy ? slipRemark(theme.slips.lines, a.answer, this.prompt.id, text) : null;
+        // A borderline answer is told how lenient the deep is being; that stands in for the word on a spelling slip.
+        const lenient = lenientFor(a, res.via);
+        const stretch = lenient ? lenientRemark(theme.lenient.lines, lenient, this.prompt.id) : null;
+        const remark = res.fuzzy && !stretch ? slipRemark(theme.slips.lines, a.answer, this.prompt.id, text) : null;
         const touched = !wasFloor && this.floor > 0 && this.depth >= this.floor;
         fb.append(h('span', { class: 'rv-took', style: `--tier-color: var(--color-tier-${a.tier})` }, `${name}: “${a.answer}”.`), gain > 0 ? h('span', { class: 'rv-gain' }, ` +${metres(gain)}.`) : '');
+        if (stretch) fb.append(' ', lenientNode('span', 'rv-slip rv-lenient', stretch));
         if (remark) fb.append(' ', h('span', { class: 'rv-slip' }, remark.before, h('span', { class: 'spelt' }, remark.answer), remark.after));
         if (touched) fb.append(' ', h('span', { class: 'rv-touched' }, 'You have touched the floor of this question.'));
-        this.env.announce([`${name}. ${a.answer}.`, remark?.text ?? '', `${fmtMetres(this.depth)} metres.`, touched ? 'You have touched the floor of this question.' : ''].filter(Boolean).join(' '));
+        this.env.announce([`${name}. ${a.answer}.`, stretch?.text ?? remark?.text ?? '', `${fmtMetres(this.depth)} metres.`, touched ? 'You have touched the floor of this question.' : ''].filter(Boolean).join(' '));
         this.env.sound?.accept?.(a.tier);
         this.env.buzz?.(touched ? [30, 50, 90] : 20);
       }

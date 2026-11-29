@@ -282,7 +282,15 @@
     "President Billy Clinton",
     "President WJC"
    ],
-   "tier": 1
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Slick Willie"
+     ],
+     "line": "{said}: a nickname, and not a kind one. The deep knows who wore it. Counted."
+    }
+   ]
   },
   {
    "answer": "Theodore Roosevelt",
@@ -334,7 +342,16 @@
     "President RMN",
     "President Tricky Dicky"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Tricky Dick",
+      "Tricky Dicky"
+     ],
+     "line": "{said}: a nickname, and not a kind one. The deep knows who wore it. Counted."
+    }
+   ]
   },
   {
    "answer": "Jimmy Carter",
@@ -372,7 +389,15 @@
     "President Duke of Braintree",
     "President John Adams Sr."
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "His Rotundity"
+     ],
+     "line": "{said}: a nickname, and not a kind one. The deep knows who wore it. Counted."
+    }
+   ]
   },
   {
    "answer": "George H. W. Bush",
@@ -742,7 +767,15 @@
     "President Uncle Jumbo"
    ],
    "tier": 3,
-   "lore": "The first president to serve two terms that weren't back to back. Trump became the second in 2025."
+   "lore": "The first president to serve two terms that weren't back to back. Trump became the second in 2025.",
+   "lenient": [
+    {
+     "said": [
+      "Uncle Jumbo"
+     ],
+     "line": "{said}: a nickname, and not a kind one. The deep knows who wore it. Counted."
+    }
+   ]
   },
   {
    "answer": "Warren G. Harding",
@@ -844,7 +877,15 @@
     "President Old Buck",
     "President Ten-Cent Jimmy"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Ten-Cent Jimmy"
+     ],
+     "line": "{said}: a nickname, and not a kind one. The deep knows who wore it. Counted."
+    }
+   ]
   },
   {
    "answer": "Zachary Taylor",
@@ -880,7 +921,15 @@
     "President Tyler Too"
    ],
    "tier": 4,
-   "lore": "Born in 1790, yet one of his grandsons lived until 2025."
+   "lore": "Born in 1790, yet one of his grandsons lived until 2025.",
+   "lenient": [
+    {
+     "said": [
+      "His Accidency"
+     ],
+     "line": "{said}: a nickname, and not a kind one. The deep knows who wore it. Counted."
+    }
+   ]
   },
   {
    "answer": "James A. Garfield",
@@ -920,7 +969,15 @@
     "President Rud Hayes"
    ],
    "tier": 5,
-   "lore": "Won the disputed election of 1876 by a single electoral vote."
+   "lore": "Won the disputed election of 1876 by a single electoral vote.",
+   "lenient": [
+    {
+     "said": [
+      "His Fraudulency"
+     ],
+     "line": "{said}: a nickname, and not a kind one. The deep knows who wore it. Counted."
+    }
+   ]
   },
   {
    "answer": "Benjamin Harrison",
@@ -938,7 +995,15 @@
     "President Kid Gloves Harrison"
    ],
    "tier": 5,
-   "lore": "Grandson of William Henry Harrison, and the first president with electric light in the White House."
+   "lore": "Grandson of William Henry Harrison, and the first president with electric light in the White House.",
+   "lenient": [
+    {
+     "said": [
+      "Human Iceberg"
+     ],
+     "line": "{said}: a nickname, and not a kind one. The deep knows who wore it. Counted."
+    }
+   ]
   },
   {
    "answer": "Chester A. Arthur",

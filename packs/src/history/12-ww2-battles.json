@@ -162,7 +162,15 @@
     "Battle of Arnhem 1944"
    ],
    "tier": 2,
-   "lore": "A gamble to end the war by Christmas 1944 by seizing Dutch bridges. The last, at Arnhem, proved a bridge too far."
+   "lore": "A gamble to end the war by Christmas 1944 by seizing Dutch bridges. The last, at Arnhem, proved a bridge too far.",
+   "lenient": [
+    {
+     "said": [
+      "A Bridge Too Far"
+     ],
+     "line": "That is the film about it. The deep counts the operation."
+    }
+   ]
   },
   {
    "answer": "Siege of Leningrad",

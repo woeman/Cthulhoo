@@ -526,7 +526,15 @@
     "Mazama"
    ],
    "tier": 3,
-   "lore": "Its collapse about 7,700 years ago left the basin that now holds Crater Lake."
+   "lore": "Its collapse about 7,700 years ago left the basin that now holds Crater Lake.",
+   "lenient": [
+    {
+     "said": [
+      "Crater Lake"
+     ],
+     "line": "That is the lake that filled the hole the volcano left behind. The deep counts the volcano."
+    }
+   ]
   },
   {
    "answer": "Haleakalā",
@@ -576,7 +584,12 @@
     "Taupō",
     "Taupō Volcano"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A lake, but one sitting in a supervolcano's crater. The deep counts the volcano under the water."
+    }
+   ]
   },
   {
    "answer": "Ngorongoro",
@@ -1680,7 +1693,15 @@
     "Kavachi Volcano"
    ],
    "tier": 5,
-   "lore": "An undersea volcano where sharks were found living inside the crater, which earned it the name Sharkcano."
+   "lore": "An undersea volcano where sharks were found living inside the crater, which earned it the name Sharkcano.",
+   "lenient": [
+    {
+     "said": [
+      "Sharkcano"
+     ],
+     "line": "A nickname, earned when sharks were found living inside it. True, and horrifying. Counted."
+    }
+   ]
   },
   {
    "answer": "Mount Gambier",

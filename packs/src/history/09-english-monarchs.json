@@ -17,7 +17,16 @@
     "Old Coppernose"
    ],
    "tier": 1,
-   "lore": "Six wives: divorced, beheaded, died, divorced, beheaded, survived."
+   "lore": "Six wives: divorced, beheaded, died, divorced, beheaded, survived.",
+   "lenient": [
+    {
+     "said": [
+      "Henry",
+      "King Henry"
+     ],
+     "line": "There was more than one {said}. You did not say which. The deep chose for you and is not taking questions. Counted."
+    }
+   ]
   },
   {
    "answer": "Elizabeth I",
@@ -59,7 +68,49 @@
     "HM The Queen"
    ],
    "tier": 1,
-   "lore": "Reigned for 70 years, longer than any other British monarch."
+   "lore": "Reigned for 70 years, longer than any other British monarch.",
+   "lenient": [
+    {
+     "said": [
+      "The Queen",
+      "Her Majesty",
+      "Her Majesty the Queen",
+      "HM The Queen"
+     ],
+     "line": "There have been several. Everybody knows which one you mean, which is the only reason this works. Counted."
+    },
+    {
+     "said": [
+      "Liz",
+      "Lizzie",
+      "Lizzy",
+      "Queen Liz",
+      "Queen Lizzie",
+      "Liz II"
+     ],
+     "line": "Seventy years on the throne and you call her that. The deep bows on your behalf. Counted."
+    },
+    {
+     "said": [
+      "Lilibet"
+     ],
+     "line": "That is what her family called her. The deep was not aware you were family. Counted."
+    },
+    {
+     "said": [
+      "QE2",
+      "QEII"
+     ],
+     "line": "That is an ocean liner. The deep assumes you meant the monarch the ship was named after. Counted."
+    },
+    {
+     "said": [
+      "Elizabeth",
+      "Queen Elizabeth"
+     ],
+     "line": "There was more than one {said}. You did not say which. The deep chose for you and is not taking questions. Counted."
+    }
+   ]
   },
   {
    "answer": "Victoria",
@@ -77,7 +128,23 @@
     "Victoria Regina"
    ],
    "tier": 1,
-   "lore": "Reigned for 63 years. Her descendants filled so many of Europe's thrones that she was called its grandmother."
+   "lore": "Reigned for 63 years. Her descendants filled so many of Europe's thrones that she was called its grandmother.",
+   "lenient": [
+    {
+     "said": [
+      "Queen Vic"
+     ],
+     "line": "That is a market in Melbourne, or a pub on television. The deep assumes the woman they are named after. Counted."
+    },
+    {
+     "said": [
+      "Vicky",
+      "Vic",
+      "Queen Vicky"
+     ],
+     "line": "First-name terms with the Empress of India. She would not be amused. The deep is, slightly. Counted."
+    }
+   ]
   },
   {
    "answer": "Charles III",
@@ -97,7 +164,44 @@
     "His Majesty the King",
     "HM The King"
    ],
-   "tier": 1
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "The King",
+      "Current king",
+      "His Majesty",
+      "His Majesty the King",
+      "HM The King"
+     ],
+     "line": "Dozens of people have been the King. The deep assumes the one on the new coins. Counted."
+    },
+    {
+     "said": [
+      "Chuck",
+      "King Chuck"
+     ],
+     "line": "The deep would not call him that to his face. You, apparently, would. Counted."
+    },
+    {
+     "said": [
+      "Prince Charles"
+     ],
+     "line": "He held that title for seventy years. He has since been promoted, which you missed. Counted."
+    },
+    {
+     "said": [
+      "King Charles"
+     ],
+     "line": "King Charles is also a breed of spaniel. The deep assumes you meant the one with the crown. Counted."
+    },
+    {
+     "said": [
+      "Charles"
+     ],
+     "line": "There was more than one {said}. You did not say which. The deep chose for you and is not taking questions. Counted."
+    }
+   ]
   },
   {
    "answer": "William the Conqueror",
@@ -114,7 +218,16 @@
     "William",
     "King William"
    ],
-   "tier": 1
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "William",
+      "King William"
+     ],
+     "line": "There was more than one {said}. You did not say which. The deep chose for you and is not taking questions. Counted."
+    }
+   ]
   },
   {
    "answer": "Richard III",
@@ -130,7 +243,16 @@
     "Richard Crookback"
    ],
    "tier": 2,
-   "lore": "His skeleton turned up under a car park in Leicester in 2012."
+   "lore": "His skeleton turned up under a car park in Leicester in 2012.",
+   "lenient": [
+    {
+     "said": [
+      "Richard",
+      "King Richard"
+     ],
+     "line": "There was more than one {said}. You did not say which. The deep chose for you and is not taking questions. Counted."
+    }
+   ]
   },
   {
    "answer": "George III",
@@ -143,7 +265,16 @@
     "George",
     "King George"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "George",
+      "King George"
+     ],
+     "line": "There was more than one {said}. You did not say which. The deep chose for you and is not taking questions. Counted."
+    }
+   ]
   },
   {
    "answer": "Charles I",
@@ -219,7 +350,22 @@
     "King Edward"
    ],
    "tier": 2,
-   "lore": "Abdicated in 1936, after less than a year, to marry Wallis Simpson."
+   "lore": "Abdicated in 1936, after less than a year, to marry Wallis Simpson.",
+   "lenient": [
+    {
+     "said": [
+      "Duke of Windsor"
+     ],
+     "line": "That was the consolation prize for quitting. He was King for 326 days first, so it counts."
+    },
+    {
+     "said": [
+      "Edward",
+      "King Edward"
+     ],
+     "line": "There was more than one {said}. You did not say which. The deep chose for you and is not taking questions. Counted."
+    }
+   ]
   },
   {
    "answer": "George VI",
@@ -230,7 +376,15 @@
     "Bertie",
     "Albert Frederick Arthur George"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Bertie"
+     ],
+     "line": "Two kings were called Bertie at home. The deep gave you the one from the film. Counted."
+    }
+   ]
   },
   {
    "answer": "Mary I",
@@ -244,7 +398,16 @@
     "Mary",
     "Queen Mary"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Mary",
+      "Queen Mary"
+     ],
+     "line": "There was more than one {said}. You did not say which. The deep chose for you and is not taking questions. Counted."
+    }
+   ]
   },
   {
    "answer": "Alfred the Great",
@@ -582,7 +745,16 @@
     "King Harold Godwinson"
    ],
    "tier": 3,
-   "lore": "Killed at the Battle of Hastings in 1066, by tradition with an arrow in the eye."
+   "lore": "Killed at the Battle of Hastings in 1066, by tradition with an arrow in the eye.",
+   "lenient": [
+    {
+     "said": [
+      "Harold",
+      "King Harold"
+     ],
+     "line": "There was more than one {said}. You did not say which. The deep chose for you and is not taking questions. Counted."
+    }
+   ]
   },
   {
    "answer": "Cnut",

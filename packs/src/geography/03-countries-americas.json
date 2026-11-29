@@ -15,7 +15,15 @@
     "The States",
     "Estados Unidos"
    ],
-   "tier": 1
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "America"
+     ],
+     "line": "America is two whole continents and you named all of it. The deep has narrowed it down to one country. Counted."
+    }
+   ]
   },
   {
    "answer": "Canada",

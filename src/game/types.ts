@@ -3,6 +3,20 @@
 
 export type Tier = 0 | 1 | 2 | 3 | 4 | 5 | 6; // 0 = Refused / drowned (no answer)
 
+/** Spellings of an answer that count, but only just: the deep takes them and says so. */
+export interface LenientGroup {
+  /** The spellings it covers, as the bank writes them (the answer's name or aliases). Left out: every spelling. */
+  said?: string[];
+  /** A remark of its own, which may show the spelling at {said}. Left out: one of the game's general remarks. */
+  line?: string;
+}
+
+/** A borderline answer as it was taken: the spelling that was meant, as the bank writes it, and its own remark when it has one. */
+export interface Leniency {
+  said: string;
+  line?: string;
+}
+
 export interface AnswerDef {
   answer: string;
   aliases?: string[];
@@ -11,6 +25,11 @@ export interface AnswerDef {
   lore?: string;
   /** The answer people think is clever but everyone says. Still scores its tier. */
   openSecret?: boolean;
+  /**
+   * A borderline answer, accepted in full with a wry word about how lenient the deep is being:
+   * `true` when every spelling of it is a stretch, or the groups of spellings that are.
+   */
+  lenient?: true | LenientGroup[];
 }
 
 export interface TrapDef {
@@ -112,6 +131,8 @@ export interface ThemeCopy {
   howToPlay: string[];
   /** Remarks for an answer taken despite a spelling slip; each shows the right spelling where {answer} stands. */
   slips: { lines: string[] };
+  /** Remarks for a borderline answer the deep takes anyway; each may show the spelling where {said} stands. */
+  lenient: { lines: string[] };
   cultRanks: CultRank[];
   career: CareerCopy;
   bestiary: CreatureDef[];

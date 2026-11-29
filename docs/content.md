@@ -130,12 +130,80 @@ file is picked up without any code change.
 | `tier`       | yes | 1 to 6, from the table above. |
 | `lore`       | no  | A true, odd fact shown when someone gives this answer. 170 characters at most. Every tier 6 answer has one. |
 | `openSecret` | no  | `true` marks a tier 1 or 2 answer as an Open Secret. |
+| `lenient`    | no  | Marks the answer, or some of its spellings, as a stretch that still counts. The game says so with a dry line. See "Lenient answers" below. |
 
 **Trap fields**: `answer`, optional `aliases`, and `reason` (one short line the
 player sees, such as "A model, not a make of car.").
 
 A list field may also be a single string; it is read as a list of one. The
 game never splits a string into letters.
+
+### Lenient answers: a stretch that still counts
+
+Some answers are generous. "Salt" for a rock, "Moby Dick" for a creature of
+the deep sea, "Calamari" for a cephalopod: a strict quizmaster would say no.
+The bank says yes, because a player who knows what they meant is never
+refused, and `lenient` lets the game admit as much with a dry line. The answer
+scores in full, at its tier, like any other. Only the line differs.
+
+`lenient` goes on an answer, in one of two shapes. The short one:
+
+```json
+{ "answer": "Glacier ice", "aliases": ["Ice", "Glacier"], "tier": 5, "lenient": true }
+```
+
+`true` means every spelling of the answer is a stretch, and the game picks a
+line from its own pool. The long one is a list of groups:
+
+```json
+{ "answer": "Rock salt", "aliases": ["Halite", "Salt", "Table salt"], "tier": 2,
+  "lenient": [
+    { "said": ["Salt"], "line": "Rock salt, the deep assumes, and not the shaker on the table. Counted." },
+    { "said": ["Table salt"] }
+  ] }
+```
+
+| Group field | What it does |
+| ----------- | ------------ |
+| `said` | The spellings this group is for: the answer's name or any of its aliases. Leave it out and the group covers every spelling, so such a group must come last. |
+| `line` | The line to show, 160 characters at most. `{said}` stands for the bank's spelling that matched. Leave it out and the game picks from its pool. |
+
+How the game reads it:
+
+- The first group that fits the matched spelling wins. A spelling in no group
+  is not lenient: "Halite" above gets no line.
+- A flagged spelling also covers the same words written another way (a plural,
+  a numeral, St for Saint). A different spelling needs its own entry: list
+  "Kalamari" beside "Calamari".
+- A typo of a flagged spelling gets the lenient line, with the bank's spelling
+  at `{said}`, and no spelling remark.
+- The line shows under the answer on the device of whoever typed it: a daily
+  or practice dive, a revision dive, a séance seat, a class seat. It never
+  shows on a class's big screen, in results, or when one phone is passed
+  round.
+- Class packs that reuse a daily question carry its flags unchanged.
+
+`lenient` is not for traps or decoys (a refusal has its reason), not for
+`exact` prompts (there every spelling is its own answer) and not for riddles.
+The validator refuses all three.
+
+**Writing a line**
+
+1. **Say it is a stretch, and that it counts.** The brief is snarky: point
+   out, sarcastically, that we are being lenient. Many lines end "Counted." so
+   nobody thinks they were refused.
+2. **Let it stand alone.** In a séance or a class no lore is shown beside it.
+   In a dive the lore follows it, so do not repeat the lore. Where the lore
+   already explains the stretch, the answer may need no flag.
+3. **Tease the answer, never the player**, and check the facts in a joke the
+   way you check lore.
+4. **No quote marks around `{said}`.** The game sets it in ink.
+5. **Flag what a strict quizmaster would refuse, not what is merely obscure.**
+   A deep cut is its own reward.
+6. **Keep it kind.** Answers that touch a living dispute, a faith or a people
+   are accepted quietly, with no line: Palestine, Kosovo, religious headwear,
+   the "-phobias" that name a prejudice. A renamed product gets a plain line
+   about the renaming and nothing more.
 
 ## How a typed answer is judged
 
@@ -344,6 +412,7 @@ changed without touching code.
 | `share` | The share text. `template` must contain `{day}`, `{depth}`, `{emoji}` and `{landmark}`; `missEmoji` marks a prompt with no answer. |
 | `howToPlay` | The short rules shown to new players. |
 | `slips` | Optional. `lines` for the wry remark after an answer accepted despite a spelling slip ("Chedar" for Cheddar). Each line must contain `{answer}`, where the right spelling goes, and must never suggest the answer was wrong. Lines without `{answer}` are ignored, and without any the game uses its own 29 (in `src/game/slips.ts`). |
+| `lenient` | Optional. `lines` for a lenient answer that has no line of its own. If given, they replace the game's own pool (in `src/game/lenient.ts`) whole. A line may contain `{said}`. |
 
 The game also reads an optional `career` section for the Logbook and bestiary
 wording. Until one is added here, the game uses its own placeholder copy.
@@ -462,6 +531,10 @@ misjudge answers:
 - two answers, or an answer and a trap, share a spelling once tidied or folded
   (the game couldn't tell them apart);
 - a listed spelling doesn't match back to its own answer;
+- a `lenient` mark is wrong: it sits on a trap, a riddle or an `exact` prompt;
+  a `said` spelling is not one of the answer's own, appears twice, or does not
+  match back to that answer; a group for every spelling is not the last; or a
+  line is over 160 characters or holds braces other than `{said}`;
 - a real-but-wrong country or city from the lexicons would be typo-corrected
   into a right answer (add it as a decoy or trap);
 - theme.json's tiers, zones or landmarks don't add up.
