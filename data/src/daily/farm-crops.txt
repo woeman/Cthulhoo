@@ -1,0 +1,91 @@
+id: farm-crops
+text: Name a crop grown on farms.
+category: nature
+flavor: Fields of gold and green that feed the world. The deep grows only one crop, and it is not for eating.
+rules: Any plant grown as a farm crop for food, fibre, fuel or trade.
+---
+1 Wheat
+1 Rice
+1 Corn | Maize | Sweetcorn | Sweet corn
+1 Potatoes | Potato | Spuds
+1 Barley
+2 Soybeans | Soy | Soya | Soybean | Soya beans
+2 Sugar cane | Sugarcane | Cane
+2 Cotton
+2 Oats
+2 Canola | Rapeseed | Oilseed rape
+2 Sorghum
+2 Coffee
+2 Tea
+2 Cocoa | Cacao
+2 Tobacco
+2 Sugar beet | Beet | Beetroot
+2 Tomatoes | Tomato
+2 Grapes | Grapevines | Vines
+2 Apples | Apple
+2 Bananas | Banana
+2 Oranges | Citrus
+2 Carrots | Carrot
+2 Onions | Onion
+2 Peanuts | Groundnuts
+2 Sunflowers | Sunflower
+2 Rye
+2 Lettuce
+2 Cabbage
+2 Pumpkin | Pumpkins
+2 Avocados | Avocado
+2 Almonds | Macadamias | Nuts
+2 Olives | Olive
+2 Chickpeas | Lentils | Peas | Beans | Pulses | Lupins
+2 Hay | Lucerne | Alfalfa | Pasture
+2 Hemp | Cannabis
+2 Flax | Linseed
+3 Millet
+3 Quinoa
+3 Buckwheat
+3 Triticale
+3 Cassava | Tapioca | Manioc | Yuca
+3 Sweet potato | Sweet potatoes | Kumara | Yam | Yams
+3 Taro
+3 Palm oil | Oil palm
+3 Coconuts | Coconut
+3 Rubber
+3 Jute
+3 Sisal
+3 Hops
+3 Saffron
+3 Vanilla
+3 Pepper | Black pepper
+3 Chillies | Chilli | Capsicum
+3 Garlic
+3 Ginger
+3 Turmeric
+3 Mustard
+3 Sesame
+3 Safflower
+3 Pineapples | Pineapple
+3 Mangoes | Mango
+3 Strawberries | Berries | Blueberries
+3 Cherries | Plums | Peaches | Apricots | Stone fruit
+3 Pears
+3 Watermelon | Melons | Rockmelon
+3 Broccoli | Cauliflower
+3 Spinach
+3 Celery
+3 Cucumbers | Cucumber
+3 Asparagus
+3~ Mushrooms :: A fungus, not a plant, but farmed all the same. The deep counts it.
+3+~ Tulips | Flowers :: Grown for beauty, not food. The deep accepts the bouquet.
+3 Lavender
+3+~ Christmas trees | Pine | Timber | Eucalyptus :: A tree crop. The deep lets it in.
+3+~ Seaweed | Kelp :: Farmed in the sea. The deep is proud of this one.
+3 Agave
+3 Stevia
+3 Kenaf
+3 Teff
+3 Spelt | Emmer | Einkorn
+3 Fonio
+3 Durum | Durum wheat
+6 Indigo :: A plant farmed for its deep blue dye. In 1700s South Carolina it was second only to rice as an export, grown by enslaved people.
+x Crop | Crops | Farm | Field | Grain | Cereal | Vegetable | Fruit | Food | Plant | Harvest :: Which crop? The deep wants a name.
+x Cattle | Cows | Sheep | Pigs | Chickens | Wool | Milk | Eggs :: From a farm, but an animal or what it gives, not a crop.

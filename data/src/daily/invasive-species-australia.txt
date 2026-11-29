@@ -1,0 +1,88 @@
+id: invasive-species-australia
+text: Name a pest or invasive species in Australia.
+category: nature
+flavor: Brought over on purpose or by accident, and now they will not leave. The deep knows uninvited guests.
+rules: Any introduced animal, plant, insect or disease that has become a pest in Australia.
+---
+1 Cane toad | Cane toads | Toad | Toads
+1 Rabbit | Rabbits | European rabbit | Bunnies
+1 Fox | Foxes | Red fox
+1 Feral cat | Cats | Cat | Feral cats
+2 Camel | Camels | Feral camels | Dromedary
+2 Carp | European carp | Common carp
+2 Feral pig | Pigs | Wild boar | Feral pigs | Pig | Boar
+2 Goat | Goats | Feral goats
+2 Deer | Feral deer | Fallow deer | Red deer | Sambar | Chital
+2 Horse | Brumbies | Brumby | Wild horses | Feral horses
+2 Donkey | Donkeys | Feral donkeys
+2 Water buffalo | Buffalo | Feral buffalo
+2 Indian myna | Common myna | Myna | Mynah | Indian mynah
+2 Starling | Starlings | Common starling
+2 House mouse | Mice | Mouse | Mouse plague
+2 Rats | Rat | Black rat | Brown rat
+2 Prickly pear
+2 Lantana
+2 Blackberry | Blackberries
+2 Fire ants | Red imported fire ant | Fire ant
+2 European wasp | Wasps | Wasp
+2 Varroa mite | Varroa | Varroa destructor
+2~ Dingo :: Arrived thousands of years ago and is now a native of sorts. The deep allows it, carefully.
+2 Willow | Willows
+2 Gorse
+2 Paterson's curse | Salvation Jane
+2 Serrated tussock
+2 Rubber vine
+2 Mimosa pigra | Giant sensitive plant
+2 Gamba grass
+3 Bitou bush
+3 Boneseed
+3 Salvinia
+3 Water hyacinth
+3 Alligator weed
+3 Parthenium | Parthenium weed
+3 Mesquite
+3 Prickly acacia
+3 Chilean needle grass
+3 Buffel grass
+3 Asparagus fern
+3 Broom | Scotch broom
+3~ Crown of thorns starfish :: A native, but it explodes in plague numbers on the Reef. The deep counts it.
+3 Northern Pacific seastar | Pacific seastar
+3 Asian green mussel
+3 European green crab | European shore crab
+3 Mosquitofish | Gambusia | Plague minnow
+3 Tilapia
+3 Redfin | Redfin perch | European perch
+3~ Brown trout | Rainbow trout | Trout :: Stocked for anglers, but they eat native fish. The deep counts them.
+3 Asian house gecko | House gecko
+3 Red-eared slider | Slider turtle
+3 Spotted dove | Rock dove | Pigeons | Feral pigeon
+3 House sparrow | Sparrows | Sparrow
+3 Blackbird | Common blackbird
+6 Song thrush :: Released in Melbourne in the 1850s by acclimatisation societies keen to hear English birdsong. It still sings in a few gardens there.
+3 Red-whiskered bulbul | Bulbul
+3 Mallard
+3 Banded snails | Snails | Garden snail
+3 Yellow crazy ant | Crazy ants
+3 Argentine ant
+3 Electric ant | Little fire ant
+3 Asian honey bee
+3 Bumblebee | Bumble bee
+3 Fruit fly | Queensland fruit fly | Mediterranean fruit fly | Medfly
+4 Fall armyworm
+4 Myrtle rust
+4 Phytophthora | Dieback | Root rot
+4 Chytrid fungus | Chytrid
+4 Foot-and-mouth disease | Foot and mouth
+4~ Blue-green algae :: A native bloom, but a menace. The deep allows it.
+4 Cats claw creeper
+4 Madeira vine
+4 Bridal creeper
+4 Blackberry nightshade
+4 Camphor laurel
+4 Privet
+4 Pampas grass
+4 Olive | Wild olive
+4 Pine | Wilding pines | Radiata pine
+x Pest | Pests | Weed | Weeds | Feral | Invasive species | Vermin | Bugs :: Which one? The deep wants a name.
+x Kangaroo | Koala | Possum | Wombat | Emu | Platypus | Magpie | Ibis | Bin chicken :: A native, however much it annoys you. Not an invader.

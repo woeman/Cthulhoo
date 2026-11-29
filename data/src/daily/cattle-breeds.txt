@@ -1,0 +1,84 @@
+id: cattle-breeds
+text: Name a breed of cattle.
+category: nature
+flavor: Horns, humps and a lot of grass. The deep has only sea cows, and they do not answer to a whistle.
+rules: Any breed of domestic cattle, beef or dairy, by its name.
+---
+1 Angus | Aberdeen Angus | Black Angus | Red Angus
+1 Hereford | Herefords
+1 Holstein | Friesian | Holstein Friesian | Holstein-Friesian
+1 Jersey | Jerseys
+1 Wagyu | Kobe | Kobe beef
+2 Brahman | Brahmin
+2 Highland | Highland cattle | Scottish Highland | Hairy coo
+2 Charolais
+2 Limousin
+2 Shorthorn | Durham
+2 Simmental | Fleckvieh
+2 Guernsey
+2 Texas Longhorn | Longhorn | Longhorns
+2 Murray Grey | Murray Gray
+2 Droughtmaster
+2 Santa Gertrudis
+2 Brangus
+2 Belted Galloway | Galloway | Beltie
+2 Dexter
+2 Ayrshire
+2 Brown Swiss | Braunvieh
+2 Illawarra | Illawarra Shorthorn
+2 Belgian Blue
+2 Zebu
+2 Devon | Red Devon | Ruby Red
+2 Speckle Park
+3 Red Poll
+3 Sussex
+3 South Devon
+3 Lincoln Red
+3 Welsh Black
+3 Kerry
+3 Chianina
+3 Piedmontese | Piemontese
+3 Marchigiana
+3 Romagnola
+3 Maine-Anjou | Maine Anjou
+3 Salers
+3 Aubrac
+3 Blonde d'Aquitaine
+3 Normande | Normandy
+3 Montbéliarde | Montbeliarde
+3 Tarentaise
+3 Gelbvieh
+3 Pinzgauer
+3 Tuli
+3 Africander | Afrikaner
+3 Ankole-Watusi | Ankole | Watusi
+3 Boran
+3 Nguni
+3 Gir | Gyr
+3 Sahiwal
+3 Red Sindhi
+3 Nelore | Nellore
+3 Ongole
+3 Kankrej
+3 Belmont Red
+3 Australian Lowline | Lowline
+3 Australian Milking Zebu
+3 Mashona
+3 Senepol
+3 Beefmaster
+3 Florida Cracker
+3 Randall
+3 Holstein Red | Red Holstein
+3 Swedish Red | Norwegian Red
+3 Danish Red
+3 Hungarian Grey | Hungarian Steppe
+3 Podolica
+3 White Park
+6 Chillingham | Chillingham cattle :: A wild white herd shut in a Northumberland park for some 700 years. Never tamed or crossbred, they are so inbred they are almost clones.
+3 Vaynol
+3 Kuri
+3~ Yak :: A cousin of cattle, kept like cattle in the Himalayas. The deep lets it graze.
+3~ Water buffalo | Buffalo :: A cousin of cattle, kept like cattle in much of Asia. The deep allows it.
+3~ Beefalo :: Part bison, part cow. The deep lets it in.
+x Cow | Cows | Cattle | Bull | Steer | Heifer | Calf | Ox | Dairy | Beef :: Which breed? The deep wants a name.
+x Bison | American bison | Wisent :: A wild cousin, not a breed of domestic cattle.
