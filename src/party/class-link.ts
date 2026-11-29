@@ -67,6 +67,7 @@ const PING_MS = 25_000;
 /** The small news the relay sends between pages, folded into the view a device already holds. */
 export function foldClassNews(view: ClassView, msg: Exclude<ClassServerMsg, { t: 'view' | 'heard' | 'refused' | 'error' }>): ClassView {
   if (msg.t === 'count') return { ...view, seats: msg.seats, here: msg.here, answered: msg.answered, said: msg.said, ...(msg.tableSeats ? { tableSeats: msg.tableSeats } : {}) };
+  if (msg.t === 'host') return { ...view, hostHere: msg.here };
   if (msg.t === 'turn') return { ...view, last: msg.last, deadline: msg.last.turnEnds, seats: msg.seats, here: msg.here, answered: msg.answered, said: msg.said, now: msg.now };
   const tables = msg.tableSeats ? { tableSeats: msg.tableSeats } : {};
   const roll = view.roll ?? [];
@@ -162,11 +163,12 @@ export class ClassLink implements ClassLinkLike {
           this.on.view(msg.view, 'full');
           return;
         case 'count':
+        case 'host':
         case 'seat':
         case 'gone':
           if (!this.view) return;
           this.view = foldClassNews(this.view, msg);
-          this.on.view(this.view, msg.t === 'count' ? 'count' : 'roll');
+          this.on.view(this.view, msg.t === 'count' || msg.t === 'host' ? 'count' : 'roll');
           return;
         case 'turn':
           if (!this.view) return;

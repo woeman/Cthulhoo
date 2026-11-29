@@ -21,6 +21,8 @@ export interface Sigil {
   name: string;
   /** Questions met in this topic in daily dives. */
   answered: number;
+  /** Of those, the ones an answer was given to (the rest ran out of air). */
+  given: number;
   /** Forbidden and Unspeakable answers in it. */
   rare: number;
   /** 0 to 1. */
@@ -36,14 +38,15 @@ export const levelFor = (strength: number): SigilLevel =>
  * the one it was saved with, or failing that the topic its prompt has now.
  */
 export function computeSigils(days: Record<number, DayRecord>, promptById: (id: string) => Pick<PromptDef, 'category'> | undefined, theme: ThemeCopy): Sigil[] {
-  const sums = new Map<string, { n: number; metres: number; rare: number }>();
+  const sums = new Map<string, { n: number; given: number; metres: number; rare: number }>();
   for (const rec of Object.values(days)) {
     if (!rec || rec.practice) continue;
     for (const a of rec.answers) {
       const topic = a.category ?? promptById(a.promptId)?.category;
       if (!topic) continue;
-      const s = sums.get(topic) ?? { n: 0, metres: 0, rare: 0 };
+      const s = sums.get(topic) ?? { n: 0, given: 0, metres: 0, rare: 0 };
       s.n += 1;
+      if (a.tier) s.given += 1;
       s.metres += a.tier ? baseDepth(theme, a.tier) : 0;
       if (a.tier >= 5) s.rare += 1;
       sums.set(topic, s);
@@ -51,9 +54,9 @@ export function computeSigils(days: Record<number, DayRecord>, promptById: (id: 
   }
   const deepest = Math.max(1, ...theme.tiers.map((t) => t.depth));
   return Object.entries(theme.categories).map(([topic, c]) => {
-    const s = sums.get(topic) ?? { n: 0, metres: 0, rare: 0 };
+    const s = sums.get(topic) ?? { n: 0, given: 0, metres: 0, rare: 0 };
     const strength = Math.min(1, (s.metres + PRIOR_ANSWERS * PRIOR_DEPTH) / (s.n + PRIOR_ANSWERS) / deepest);
-    return { topic, name: c.name, answered: s.n, rare: s.rare, strength, level: levelFor(strength) };
+    return { topic, name: c.name, answered: s.n, given: s.given, rare: s.rare, strength, level: levelFor(strength) };
   });
 }
 

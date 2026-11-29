@@ -24,6 +24,10 @@ class_name = "Census"
 name = "CLASSROOM"
 class_name = "Classroom"
 
+[[durable_objects.bindings]]
+name = "DISPUTES"
+class_name = "Disputes"
+
 [[migrations]]
 tag = "v1"
 new_sqlite_classes = ["Seance", "Cult"]
@@ -35,6 +39,10 @@ new_sqlite_classes = ["Census"]
 [[migrations]]
 tag = "v3"
 new_sqlite_classes = ["Classroom"]
+
+[[migrations]]
+tag = "v4"
+new_sqlite_classes = ["Disputes"]
 
 [observability]
 enabled = true

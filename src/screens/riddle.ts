@@ -335,7 +335,8 @@ export function riddleScreen(data: RiddleScreenData, actions: RiddleActions): HT
     tomeHead(folio),
     verse,
     h('hr', { class: 'cth-tome__rule' }),
-    tomeFoot(foot, catchwordFor(riddle.page.title, riddle), true),
+    // No catchword on the riddle in play: beside "Three breaths left" a lone "Of" reads as a slip. The Codex's pages keep theirs.
+    tomeFoot(foot, undefined, true),
   );
   const solvedTome = () =>
     tomePage(attempt.page ?? riddle.page, {

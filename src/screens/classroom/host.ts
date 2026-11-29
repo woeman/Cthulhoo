@@ -5,7 +5,7 @@
 import { ownTopics } from '../../game/ownsets';
 import { DAILY_GROUP, choiceNames, ownOfTopic, type Topic } from '../../game/topics';
 import { filedUnder } from '../../game/packs';
-import { CLASS_LANTERNS, CLASS_MAX_SEATS, CLASS_MODES, CLASS_QUESTIONS, CLASS_SECONDS, CLASS_TABLES, LAST_MAX_ALONE, type ClassConfig, type ClassMode, type ClassSeatPublic, type ClassView } from '../../party/class-types';
+import { CLASS_LANTERNS, CLASS_MAX_SEATS, CLASS_MODES, CLASS_QUESTIONS, CLASS_SECONDS, CLASS_TABLES, CLASS_USUAL_SECONDS, LAST_MAX_ALONE, type ClassConfig, type ClassMode, type ClassSeatPublic, type ClassView } from '../../party/class-types';
 import { signSpoken } from '../../party/codes';
 import { fmtMetres, h } from '../../ui/dom';
 import { qrSvg } from '../../ui/qr';
@@ -103,8 +103,9 @@ export class HostLobbyScene extends Scene {
       this.click();
       const cur = this.view.config;
       const mode = patch.mode ?? cur.mode;
-      // A blitz burns longer than a classic question, and a turn far shorter: changing the mode takes its usual time.
-      const seconds = patch.seconds ?? (CLASS_SECONDS[mode].includes(cur.seconds) ? cur.seconds : CLASS_SECONDS[mode][0]);
+      // A blitz burns longer than a classic question, and a turn far shorter: changing the mode takes its usual time,
+      // even when the old time is also on the new mode's list (30 seconds is a question's usual, and a slow turn).
+      const seconds = patch.seconds ?? (mode !== cur.mode || !CLASS_SECONDS[mode].includes(cur.seconds) ? CLASS_USUAL_SECONDS[mode] : cur.seconds);
       const lanterns = patch.lanterns ?? cur.lanterns;
       const next: HostChoices = { mode, seconds, tables: patch.tables ?? cur.tables, questions: patch.questions ?? cur.questions, ...(lanterns ? { lanterns } : {}) };
       this.view = { ...this.view, config: { ...cur, ...next } };

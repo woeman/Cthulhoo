@@ -40,10 +40,10 @@ export interface RevisionOpts {
   onExit(): void;
 }
 
-export function revisionScreen(env: SeanceEnv, opts: RevisionOpts): { el: HTMLElement; destroy(): void } {
+export function revisionScreen(env: SeanceEnv, opts: RevisionOpts): { el: HTMLElement; destroy(): void; back(): void } {
   installSeanceArt();
   const screen = new RevisionScreen(env, opts);
-  return { el: screen.el, destroy: () => screen.destroy() };
+  return { el: screen.el, destroy: () => screen.destroy(), back: () => screen.back() };
 }
 
 /** A class pack, as a topic, with its own id. */
@@ -171,6 +171,14 @@ interface PackActions {
   forget(): void;
 }
 
+/** The address that opens a revision dive on one pack. */
+export function packLink(pack: string, href = location.href): string {
+  const url = new URL(href);
+  url.search = `?revise=${encodeURIComponent(pack)}`;
+  url.hash = '';
+  return url.toString();
+}
+
 class PackScene extends Scene {
   readonly key: string;
 
@@ -222,6 +230,21 @@ class PackScene extends Scene {
       return h('li', {}, btn);
     });
 
+    // The link a teacher gives a class ("revise finance before Friday"): it opens this pack straight away.
+    const link = packLink(pack.pack);
+    const linkNote = h('p', { class: 'rv-dim rv-share-note', role: 'status' });
+    const share = h('button', { class: 'btn ghost rv-share', type: 'button' }, 'Copy a link to this pack') as HTMLButtonElement;
+    share.addEventListener('click', async () => {
+      this.click();
+      try {
+        await navigator.clipboard.writeText(link);
+        linkNote.replaceChildren('Copied. Anyone who opens the link lands on this pack: ', h('span', { class: 'rv-share-link' }, link));
+      } catch {
+        linkNote.replaceChildren('This browser would not copy it. The link to this pack is: ', h('span', { class: 'rv-share-link' }, link));
+      }
+      this.env.announce(linkNote.textContent ?? '');
+    });
+
     let armed = 0;
     const forget = h('button', { class: 'btn ghost rv-forget', type: 'button' }, 'Forget how deep I have been in this pack') as HTMLButtonElement;
     forget.addEventListener('click', () => {
@@ -250,7 +273,8 @@ class PackScene extends Scene {
         h('p', { class: 'rv-dim' }, [pack.title ? pack.name : '', plural(prompts.length, 'question'), asOf ? `lists as they stood on ${asOf}` : ''].filter(Boolean).join(' · ')),
         h('div', { class: 'rv-progress' }, gauge(prog.share, 1, { cls: 'is-wide' }), h('p', { class: 'rv-progress-line' }, progressLine(prog, today))),
         h('fieldset', { class: 'sc-choices rv-candles' }, h('legend', { class: 'sc-choices-k' }, 'A candle on each question'), candles),
-        h('div', { class: 'rv-actions' }, begin),
+        h('div', { class: 'rv-actions' }, begin, share),
+        linkNote,
         open.length ? null : h('p', { class: 'rv-dim' }, 'Every question of this pack is in today’s dive. Make the dive first, then come back.'),
       ),
       h('section', { class: 'plate rv-plate', 'aria-label': 'The questions' }, h('h3', { class: 'rv-k' }, 'Or sit one question'), h('ol', { class: 'rv-qs' }, ...rows), prog.revised ? forget : null),
@@ -737,7 +761,8 @@ class RevisionScreen {
     this.barNote.textContent = note;
   }
 
-  private back() {
+  back() {
+    if (this.dead) return;
     if (this.scene instanceof AskScene || this.scene instanceof MissedScene || this.scene instanceof EndScene) {
       this.keepUnfinished();
       return void this.showPack();
@@ -788,7 +813,10 @@ class RevisionScreen {
       }
       this.packs = packs;
     }
-    const wanted = straightTo ? this.packs.find((p) => p.pack === straightTo) : undefined;
+    // A link may name the pack by its short name ("ethics") or by the name on its cover ("business-ethics").
+    const slug = (t: string) => t.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    const want = straightTo ? slug(straightTo) : '';
+    const wanted = want ? (this.packs.find((p) => p.pack === want) ?? this.packs.find((p) => slug(p.name) === want || slug(p.title ?? '') === want)) : undefined;
     if (wanted) return void this.openPack(wanted);
     this.show(new ShelfScene(this.ctx, this.packs, loadRevision(), (p) => void this.openPack(p)));
   }
