@@ -38,10 +38,16 @@ hard: anatomy-nerves, anatomy-hormones
 easy: chemistry-chemical-elements, chemistry-gases, chemistry-lab-equipment
 hard: chemistry-organic-families, chemistry-element-symbols, chemistry-chemists
 easy: economics-taxes, economics-euro-countries, economics-dollar-countries, economics-australian-exports
+easy: economics-household-costs, economics-government-services
+hard: economics-market-failures, economics-models-laws, economics-australian-reforms
 hard: economics-nobel-laureates, economics-schools-systems, economics-biases, economics-treasurers
 easy: ethics-virtues-vices, ethics-stakeholders, ethics-human-rights
+easy: ethics-green-habits, ethics-workers-rights
+hard: ethics-royal-commissions
 hard: ethics-theories, ethics-whistleblowers, ethics-white-collar-criminals, ethics-regulators, ethics-thought-experiments
 easy: finance-banks, finance-cryptocurrencies, finance-asx-companies, finance-nasdaq-companies, finance-commodities
+easy: finance-saving-goals
+hard: finance-financial-risks, finance-dow-jones
 hard: finance-ratios, finance-models, finance-nasdaq-tickers, finance-statement-items
 easy: geography-countries-europe, geography-countries-americas, geography-australian-towns, geography-rivers
 hard: geography-australian-rivers

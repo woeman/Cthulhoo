@@ -1,0 +1,72 @@
+id: economics-government-services
+text: Name something the government pays for or provides.
+flavor: The tide pays for the lamps along the shore. Nobody remembers voting for the tide.
+rules: Any service, payment, building or institution that is paid for mainly by government, in Australia or anywhere: federal, state or local.
+section: Government
+---
+1 Schools | Public schools | Education | Public education | State schools | Teachers | Schooling
+1 Hospitals | Public hospitals | Health care | Healthcare | Health | Public health | Medicare | Doctors | Nurses | Health system
+1 Roads | Highways | Freeways | Motorways | Road maintenance | Streets | Bridges | Footpaths
+1 Police | Police force | Policing | Law enforcement | Cops
+1 Defence | Defense | Army | Military | Navy | Air force | ADF | Australian Defence Force | Armed forces | Soldiers
+1 Fire brigade | Firefighters | Fire service | Fire department | Fire and rescue | Firemen | Rural Fire Service | RFS | CFA | Country Fire Authority
+1 Public transport | Trains | Buses | Trams | Ferries | Railways | Light rail | Metro | Rail | Transport
+1 Welfare | Centrelink | Social security | Dole | Unemployment benefits | JobSeeker | Newstart | Benefits | Welfare payments | Social welfare | Income support
+1 Pension | Age pension | Old age pension | Pensions | Aged pension
+2 Ambulance | Ambulances | Paramedics | Ambulance service | Emergency services | 000 | Triple zero
+2 Libraries | Library | Public libraries | Public library | Local library
+2 Parks | National parks | Public parks | Playgrounds | Gardens | Botanic gardens | Reserves | Ovals | Sports fields | Sporting fields | Parks and gardens | Beaches | Beach | Foreshores | Bike paths | Walking tracks
+2 Rubbish collection | Garbage collection | Bins | Waste collection | Rubbish | Garbage | Recycling | Tip | Waste management | Bin collection | Street sweeping | Street cleaning
+2 Water supply | Water | Sewerage | Sewage | Sewers | Drains | Stormwater | Dams | Clean water | Water treatment
+2 Courts | Justice system | Judges | Legal aid | Courthouse | Prisons | Jails | Gaols | Corrections | Prison | Jail | Legal system | Court system | Prosecutors | DPP | Corts
+2 Universities | Public universities | Higher education | TAFE | Uni | University | Vocational education | Free TAFE
+2 Medicare rebate | Bulk billing | PBS | Pharmaceutical Benefits Scheme | Subsidised medicine | Medicine subsidies | Vaccines | Vaccination | Immunisation
+2 NDIS | National Disability Insurance Scheme | Disability support | Disability pension | Disability Support Pension | DSP | Disability services | Carer payment | Carer's allowance
+2 Family payments | Family Tax Benefit | Baby bonus | Paid parental leave | Parental leave pay | Child care subsidy | Childcare subsidy | Child Care Subsidy | Childcare | Child benefit
+2 Public housing | Social housing | Housing commission | Council housing | Housing | Rent assistance | Homelessness services | Housing Commission | Commonwealth Rent Assistance
+2 Street lights | Streetlights | Street lighting | Traffic lights | Signs | Road signs
+2 Airports | Ports | Harbours | Infrastructure | Dams and bridges | Public works
+2 Border protection | Border Force | Customs | Immigration | Australian Border Force | Coast guard | Passports | Visas
+2 Public broadcasting | ABC | SBS | Public television | Australian Broadcasting Corporation | BBC | PBS | Public radio
+2 Museums | Galleries | Art galleries | National Gallery | Arts funding | The arts | Arts | Culture | Theatres | Opera House
+2 Postal service | Australia Post | Post office | Mail | Post | Postal services
+2 Swimming pools | Public pools | Community centres | Sports centres | Leisure centres | Aquatic centres | Town halls | Halls | Community halls | Pools | Swimming pool | Public swimming pools
+2 Public toilets | Toilets | Bathrooms
+2 Scholarships | Student loans | HECS | HELP | Youth Allowance | Austudy | Abstudy | Student payments
+2 Research | Science | CSIRO | Scientific research | Medical research | Research grants | ARC | NHMRC
+2 Disaster relief | Emergency relief | Bushfire relief | Flood relief | SES | State Emergency Service | Disaster recovery | Emergency management
+2 Subsidies | Grants | Government grants | Farm subsidies | Industry assistance | Rebates | Solar rebates | Energy rebates | Business grants | Small business grants
+2 Stimulus | Stimulus payments | JobKeeper | Cash handouts | Economic stimulus | Bailouts | Stimulus cheques
+2 Foreign aid | Overseas aid | Aid | Development aid | International aid | AusAID
+2 Elections | Electoral commission | AEC | Voting | Polling booths | Australian Electoral Commission
+3 Weather forecasts | Bureau of Meteorology | BOM | Weather bureau | Weather service | Weather | Weather forecasting | Weather warnings
+3 Statistics | Census | ABS | Australian Bureau of Statistics
+3 Embassies | Consulates | Diplomats | Foreign affairs | DFAT | Diplomacy
+3 Veterans' affairs | DVA | War pensions | Veterans' benefits | Veterans | Gold card
+3 Aged care | Nursing homes | Home care | Aged care homes | My Aged Care | Retirement homes
+3 Mental health services | Headspace | Mental health | Medicare Mental Health
+3 Lifeguards | Surf lifesavers | Beach patrols | Lifesaving
+3 Child protection | Foster care | DOCS | Child services | Family services | Social workers
+3 Translation services | Interpreters | TIS National
+3 Food safety | Food inspections | Health inspectors | Restaurant inspections
+3 Spies | Intelligence | ASIO | ASIS | Security services | Intelligence agencies | National security
+3 Space agency | NASA | Australian Space Agency | Space program | Space exploration
+3 Free school meals | School lunches | School meals | Breakfast programs | Food stamps | SNAP
+3 Free dental | Public dental | School dental | Dental clinics | Dental | Dental care | Dentists | Public dentists
+3 Coroner | Coroners | Morgue | Forensics
+3 Land titles | Land registry | Property registry | Births deaths and marriages | Birth certificates | Registry
+3 Funerals | Pauper's funeral | Public funeral | State funeral | State funerals
+3 Telecommunications | NBN | National Broadband Network | Internet | Broadband
+3 Electricity grid | Power stations | Snowy Hydro | Electricity | Energy | Power grid
+3 Tourism | Tourism Australia | Tourism promotion
+3 Sport funding | Sports funding | Australian Institute of Sport | AIS | Olympic team | Sports grants | Sport | Sports | Sporting facilities
+4 Lighthouses | Lighthouse | Navigation lights :: Australia's lighthouses are kept by a federal agency, AMSA, which charges passing ships a levy to pay for them.
+4 Animal control | Dog catcher | Pound | Rangers | Park rangers | Council rangers
+4 Quarantine | Biosecurity | Biosecurity checks | Pest eradication | Sniffer dogs
+4 Mint | Coins | Currency | Banknotes | Money printing | Royal Australian Mint | Reserve Bank | Central bank | Money
+4 Archives | National Archives | Records | State records
+4 Antarctic stations | Antarctic Division | Antarctic research | Antarctica
+5 Hansard | Parliament | Parliament House | Parliamentary services
+6 Rabbit-proof fence | Rabbit proof fence | Dingo fence | Dog fence | State barrier fence :: Western Australia began its state barrier fences in 1901 to keep rabbits out of farmland. More than 1,000 km of them are still kept up by the state.
+x Taxes | Tax | GST | Income tax :: That's how they pay for it. Name something they spend it on.
+x Government | Politicians | Parliament members | Politics :: Name something they pay for, not the payer.

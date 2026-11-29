@@ -1,0 +1,108 @@
+id: economics-models-laws
+text: Name an economic model, law, curve, theorem or effect.
+flavor: Every curve in the textbook bends towards the same point, and that point is at the bottom of the sea.
+rules: Any named model, diagram, law, curve, theorem, principle or paradox from economics. A whole school of thought is a different question.
+section: Ideas
+---
+1 Supply and demand | Law of supply and demand | Supply curve | Demand curve | Law of demand | Law of supply | Supply | Demand | Supply and demand curve | Supply and demand model
+1 Opportunity cost | Opportunity costs
+1 Production possibility frontier | PPF | Production possibilities frontier | Production possibility curve | PPC | Production possibilities curve | Transformation curve
+1 Law of diminishing returns | Diminishing returns | Diminishing marginal returns | Law of diminishing marginal returns | Diminishing marginal utility | Law of diminishing marginal utility | Marginal utility
+1 Comparative advantage | Law of comparative advantage | Theory of comparative advantage | Absolute advantage
+2 Phillips curve | Phillips Curve | Expectations-augmented Phillips curve
+2 Laffer curve | The Laffer curve :: Arthur Laffer is said to have drawn it on a napkin in 1974: past some rate, higher taxes bring in less revenue.
+2 Lorenz curve | Gini coefficient | Gini index | Gini
+2 Circular flow model | Circular flow of income | Circular flow | Circular flow diagram | Five sector model | Two sector model
+2 Multiplier | Multiplier effect | Keynesian multiplier | Fiscal multiplier | Money multiplier | Investment multiplier
+2 Invisible hand | The invisible hand
+2 Elasticity | Price elasticity of demand | PED | Price elasticity | Income elasticity | Cross elasticity | Elasticity of demand | Price elasticity of supply | PES | Cross-price elasticity
+2 Economies of scale | Economy of scale | Diseconomies of scale | Returns to scale | Economies of scope
+2 AD-AS model | Aggregate demand and supply | Aggregate demand | Aggregate supply | ADAS | AD/AS | AD AS model | AD-AS
+2 Nash equilibrium | Game theory | Prisoner's dilemma | Prisoners dilemma | Prisoner's Dilemma
+2 Tragedy of the commons
+2 Pareto efficiency | Pareto optimality | Pareto optimal | Pareto improvement | Pareto principle | Pareto efficient | 80/20 rule | 80-20 rule
+2 Say's law | Says law | Say's Law
+2 Gresham's law | Greshams law :: Bad money drives out good: when two coins are worth the same by law, people hoard the one with more metal in it and spend the other.
+2 Equilibrium | Market equilibrium | Equilibrium price | General equilibrium | Partial equilibrium
+2 Consumer surplus | Producer surplus | Deadweight loss | Economic surplus
+2 Indifference curve | Indifference curves | Budget line | Budget constraint | Isoquant | Isocost
+2 Quantity theory of money | MV = PT | MV=PT | Equation of exchange | Fisher equation | Quantity theory | MV=PY
+2 Okun's law | Okuns law
+2 Kuznets curve | Environmental Kuznets curve | Kuznets Curve
+3 IS-LM model | IS-LM | ISLM | IS LM | Hicks-Hansen model | IS/LM
+3 Solow model | Solow growth model | Solow-Swan model | Neoclassical growth model | Solow-Swan
+3 Harrod-Domar model | Harrod Domar model | Harrod-Domar
+3 Heckscher-Ohlin model | Heckscher-Ohlin | H-O model | Heckscher-Ohlin theorem | Factor proportions theory
+3 Coase theorem | Coase Theorem
+3 Arrow's impossibility theorem | Arrow's theorem | Impossibility theorem | Arrows impossibility theorem
+3 Mundell-Fleming model | Mundell-Fleming | Impossible trinity | Trilemma | Monetary trilemma | Unholy trinity
+3 Taylor rule | Taylor Rule
+3 Paradox of thrift | Paradox of saving
+3 Baumol's cost disease | Cost disease | Baumol effect | Baumol's disease
+3 Jevons paradox | Jevons effect | Rebound effect
+3 Giffen good | Giffen paradox | Giffen goods
+3 Veblen good | Veblen effect | Veblen goods | Conspicuous consumption
+3 Engel's law | Engel curve | Engels law | Engel's Law
+3 Goodhart's law | Goodharts law :: When a measure becomes a target, it ceases to be a good measure. Charles Goodhart said it of monetary targets in 1975.
+3 Beveridge curve
+3 Keynesian cross | Keynesian Cross | 45-degree line | Keynesian model
+3 J-curve | J curve | J-curve effect
+3 Marshall-Lerner condition | Marshall Lerner condition | Marshall-Lerner
+3 Ricardian equivalence | Barro-Ricardo equivalence
+3 Cobb-Douglas production function | Cobb-Douglas | Cobb Douglas | Production function
+3 Edgeworth box | Edgeworth Box
+3 Purchasing power parity | PPP | Big Mac index | Law of one price
+3 Interest rate parity | Covered interest parity | Uncovered interest parity
+3 Rule of 70 | Rule of 72
+3 Hotelling's law | Hotelling's rule | Hotelling model | Principle of minimum differentiation | Hotelling
+3 Lucas critique | Rational expectations | Adaptive expectations
+3 Permanent income hypothesis | Life-cycle hypothesis | Life cycle hypothesis | Absolute income hypothesis
+3 Kinked demand curve | Kinked demand curve model
+3 Cobweb model | Cobweb theorem | Cobweb theory
+3 Principle of comparative cost | Ricardian model | Ricardo model
+3 Accelerator | Accelerator principle | Accelerator effect | Accelerator theory
+3 Liquidity preference | Liquidity trap | Liquidity preference theory
+3 NAIRU | Natural rate of unemployment | Non-accelerating inflation rate of unemployment | Natural rate hypothesis
+3 Malthusian trap | Malthusian theory | Malthusian catastrophe | Malthus | Malthusian
+3 Labour theory of value | Labor theory of value | Theory of value
+3 Tobin's q | Tobin's Q | Q ratio
+3 Black-Scholes model | Black-Scholes | Efficient market hypothesis | EMH
+3 Kaldor-Hicks efficiency | Kaldor-Hicks
+3 Wagner's law | Law of increasing state spending
+3 Pigouvian tax | Pigovian tax | Pigou tax | Pigou effect
+3 Rybczynski theorem | Stolper-Samuelson theorem | Stolper-Samuelson
+3 Overshooting model | Dornbusch overshooting | Exchange rate overshooting
+4 Balassa-Samuelson effect | Balassa-Samuelson | Penn effect
+4 Prebisch-Singer hypothesis | Prebisch-Singer thesis | Prebisch-Singer
+4 Lewis model | Dual sector model | Lewis dual sector model
+4 Tinbergen rule | Tinbergen's rule
+4 Fisher effect | International Fisher effect
+4 Modigliani-Miller theorem | Modigliani-Miller | MM theorem
+4 Gibrat's law | Zipf's law | Pareto distribution
+4 Lindahl equilibrium | Samuelson condition
+4 Revealed preference | Theory of revealed preference
+4 Second-best theory | Theory of the second best | Second best
+4 Hysteresis
+4 Leontief paradox | Leontief's paradox | Input-output model | Leontief model :: Wassily Leontief found in 1953 that the capital-rich United States exported goods that used more labour than its imports did.
+4 Triffin dilemma | Triffin paradox
+4 Thirlwall's law
+4 Easterlin paradox
+4 Okun's gap | Output gap
+4 Peltzman effect | Risk compensation
+4 Lerner index | Herfindahl index | HHI | Herfindahl-Hirschman index
+5 Kalecki's profit equation | Kalecki profit equation
+5 Sonnenschein-Mantel-Debreu theorem | SMD theorem | Arrow-Debreu model | Arrow-Debreu
+5 Hubbert curve | Hubbert peak | Peak oil
+5 Kaldor's facts | Kaldor facts | Stylised facts
+6 MONIAC | Phillips machine | Phillips hydraulic computer | Moniac :: Bill Phillips, the New Zealander behind the Phillips curve, built a hydraulic model of the British economy in 1949, with coloured water as money.
+2 Marginal cost | Marginal revenue | MR = MC | MC = MR | MR=MC | Profit maximisation | Profit maximization | Marginal analysis | Marginal benefit
+2 Perfect competition | Monopolistic competition | Market structures | Market structure | Pure competition | Spectrum of competition
+3 Diamond-water paradox | Diamond water paradox | Paradox of value | Water-diamond paradox
+3 Broken window fallacy | Parable of the broken window | Broken windows fallacy
+3 Rostow's stages of growth | Rostow | Stages of growth | Stages of economic growth | Rostow model | Take-off
+3 Dependency theory | Core-periphery model | World-systems theory | Centre-periphery model
+3 Rational choice theory | Expected utility | Expected utility theory | Utility theory | Utility maximisation | Utility maximization | Homo economicus | Rational economic man
+3 Prospect theory | Loss aversion | Endowment effect | Nudge theory | Nudge
+3 Sunk cost | Sunk cost fallacy | Sunk costs | Concorde fallacy
+4 Dutch disease | Resource curse | Paradox of plenty
+x Keynesianism | Monetarism | Capitalism | Socialism | Communism | Marxism :: That's a school of thought or a system, which is a different question. Name a model or law.

@@ -1,0 +1,69 @@
+id: finance-financial-risks
+text: Name a type of financial or business risk.
+flavor: The deep has priced every risk but one. That one it keeps off the balance sheet, sleeping.
+rules: Any kind of risk that finance, banking, insurance or risk management names and measures.
+section: Analysis
+---
+1 Market risk | Systematic risk | Undiversifiable risk | Non-diversifiable risk | Market | Beta | Market crash | Crash risk | Stock market risk
+1 Credit risk | Default risk | Credit | Default | Risk of default | Counterparty credit risk
+1 Interest rate risk | Rate risk | Interest risk | Interest rates
+1 Inflation risk | Purchasing power risk | Inflation
+1 Liquidity risk | Funding liquidity risk | Market liquidity risk | Liquidity | Cash flow risk
+1 Currency risk | Exchange rate risk | Foreign exchange risk | FX risk | Forex risk | Currency
+2 Operational risk | Operations risk | Op risk | Process risk | People risk | Human error
+2 Political risk | Sovereign risk | Country risk | Geopolitical risk | Regulatory risk | Legislative risk | Policy risk | Government risk | War risk
+2 Systemic risk | Contagion | Contagion risk | Domino effect | Too big to fail
+2 Counterparty risk | Counterparty | Settlement risk | Herstatt risk | Delivery risk :: Settlement risk is also called Herstatt risk, after a German bank shut in 1974 between taking in Deutschmarks and paying out dollars.
+2 Unsystematic risk | Specific risk | Idiosyncratic risk | Diversifiable risk | Company risk | Business risk | Firm-specific risk | Company-specific risk
+2 Reputational risk | Reputation risk | Brand risk | Headline risk | Reputation | Bad publicity | Bad press
+2 Legal risk | Litigation risk | Compliance risk | Conduct risk | Litigation | Lawsuits | Being sued
+2 Concentration risk | Concentration | Lack of diversification | Single stock risk
+2 Volatility | Volatility risk | Price risk | Equity risk | Share price risk | Equity price risk
+2 Commodity risk | Commodity price risk | Oil price risk
+2 Cyber risk | Cybersecurity risk | Cyber attack | Hacking | Fraud risk | Fraud | Data breach | IT risk | Technology risk | Tech risk
+2 Reinvestment risk
+2 Longevity risk | Mortality risk | Outliving your savings | Sequencing risk | Sequence of returns risk | Sequence risk | Outliving savings | Running out of money
+2 Climate risk | Climate change risk | Physical risk | Transition risk | Environmental risk | ESG risk | Stranded assets | Carbon risk
+2 Model risk | Model error
+2 Tail risk | Black swan | Black swan risk | Fat tails | Fat tail risk | Catastrophe risk | Disaster risk | Natural disaster | Pandemic risk | War | Pandemic | Pandemics | Terrorism | Terrorism risk
+2 Moral hazard
+2 Leverage risk | Gearing risk | Financial risk | Debt risk | Solvency risk | Insolvency risk | Bankruptcy risk | Bankruptcy | Insolvency | Going bust | Going broke
+2 Key person risk | Key man risk | Key-person risk
+2 Strategic risk | Competition risk | Competitive risk | Disruption risk | Obsolescence risk | Competition | Disruption | Competitors | New competitors
+2 Supply chain risk | Supplier risk | Third party risk | Third-party risk | Outsourcing risk | Vendor risk
+2 Event risk | Jump risk | Gap risk | Overnight risk | Weekend risk
+3 Basis risk
+3 Prepayment risk | Call risk | Early repayment risk | Extension risk
+3 Spread risk | Credit spread risk
+3 Refinancing risk | Rollover risk | Roll-over risk | Refinance risk
+3 Duration risk | Convexity risk | Yield curve risk | Curve risk
+3 Downgrade risk | Rating risk | Migration risk | Credit migration risk
+3 Translation risk | Transaction risk | Economic exposure | Accounting exposure | Translation exposure | Transaction exposure
+3 Underwriting risk | Insurance risk | Reserve risk | Premium risk
+3 Wrong-way risk | Wrong way risk
+3 Correlation risk | Dispersion risk
+3 Valuation risk | Mark-to-market risk | Mark to market risk
+3 Execution risk | Slippage | Trading risk
+3 Agency risk | Principal-agent risk | Management risk | Governance risk
+3 Custody risk | Custodian risk | Platform risk | Exchange risk
+3 Transfer risk | Convertibility risk | Capital controls | Expropriation risk | Nationalisation risk | Confiscation risk
+3 Adverse selection
+3 Asset-liability mismatch | Asset liability mismatch | Maturity mismatch | ALM risk | Mismatch risk | Duration mismatch
+3 Run risk | Bank run | Deposit run | Run on the bank
+3 Pin risk | Assignment risk | Gamma risk | Vega risk | Delta risk | Theta | Greeks
+3 Horizon risk | Time risk | Timing risk | Market timing risk
+3 Inventory risk | Stock risk | Obsolescence
+3 Project risk | Construction risk | Completion risk | Cost overrun
+3 Credit card risk | Consumer credit risk | Retail credit risk
+3 Behavioural risk | Behavioral risk | Emotional investing | Investor behaviour risk
+3 Shortfall risk | Downside risk | Value at risk | VaR | Expected shortfall | CVaR
+3 Interest rate gap | Repricing risk | Gap analysis | Net interest income risk | NII risk
+4 Herding risk | Crowding risk | Crowded trade | Crowded trade risk
+4 Peso problem :: When prices reflect a disaster that hasn't happened yet: named for Mexican interest rates that stayed high for years before the 1976 peso devaluation.
+4 Knightian uncertainty | Uncertainty | Ambiguity | Unknown unknowns :: Frank Knight split risk, which can be measured, from uncertainty, which cannot, in 1921.
+4 Step-in risk | Step in risk | Shadow banking risk
+4 Dilution risk | Dilution
+4 Key-rate risk | Key rate duration
+6 Lapse risk | Persistency risk :: Insurers' word for the risk that customers stop paying premiums and walk away from their policies sooner than the actuaries expected.
+2 Recession risk | Economic risk | Economic downturn | Recession | Business cycle risk | Macroeconomic risk | Macro risk | Downturn risk
+x Risk | Danger | Loss | Losses :: Name the kind of risk.

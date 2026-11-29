@@ -1,0 +1,61 @@
+id: ethics-discrimination
+text: Name a form of discrimination, or a trait people are protected from being discriminated against for.
+flavor: The deep does not care who you are. It is the only thing down here that can say so honestly.
+rules: Any kind of prejudice or unfair treatment (racism, ageism and so on), or any attribute that anti-discrimination law protects, in Australia or elsewhere.
+section: Fairness
+---
+1 Racism | Racial discrimination | Race | Racist | Race discrimination | Ethnicity | Ethnic discrimination | Ethnic origin | Colour | Skin colour | Color | National origin | Nationality | Ethnic background
+1 Sexism | Sex discrimination | Sex | Gender | Gender discrimination | Sexist | Misogyny | Discrimination against women | Gender bias
+1 Ageism | Age discrimination | Age | Ageist | Age bias | Youth | Being young | Being old | Old age
+1 Disability | Disability discrimination | Ableism | Ableist | Disablism | Impairment
+1 Religion | Religious discrimination | Religious belief | Faith | Belief | Antisemitism | Anti-Semitism | Islamophobia | Sectarianism | Atheism | Atheist | Agnostic | No religion | Lack of religion
+1 Homophobia | Sexual orientation | Sexuality | Homophobic | Sexual orientation discrimination | Heterosexism | Biphobia | Being gay | LGBT discrimination | LGBTQ discrimination | LGBT | LGBTQ | LGBTQ+ | LGBTIQ | LGBTIQ+ | Queerphobia | Anti-gay
+2 Transphobia | Gender identity | Transgender | Trans discrimination | Gender identity discrimination | Intersex status | Intersex | Trans | Gender diverse | Non-binary
+2 Pregnancy | Pregnancy discrimination | Potential pregnancy | Breastfeeding | Maternity discrimination
+2 Marital status | Relationship status | Marital or relationship status | Being married | Being single | De facto
+2 Family responsibilities | Carer responsibilities | Carer's responsibilities | Family status | Being a parent | Parental status | Carer status | Carer | Carers | Parent | Parents | Parenthood | Maternity | Motherhood penalty
+2 Xenophobia | Anti-immigrant | Immigration status | Being an immigrant | Migrant status | Visa status | Refugee status | Nativism | Refugee | Refugees | Migrants | Asylum seekers
+2 Classism | Class discrimination | Social class | Socioeconomic status | Socio-economic status | Poverty | Being poor | Wealth | Social origin
+2 Sexual harassment | Harassment | Workplace harassment | Bullying | Victimisation | Victimization | Hostile workplace | Hostile work environment | Hostile environment
+2 Political opinion | Political belief | Political beliefs | Politics | Political affiliation | Political views
+2 Pay gap | Gender pay gap | Unequal pay | Wage discrimination | Equal pay
+2 Glass ceiling | Glass cliff | Sticky floor | Bamboo ceiling | Concrete ceiling
+2 Indirect discrimination | Direct discrimination | Systemic discrimination | Institutional racism | Structural racism | Systemic racism | Institutional discrimination | Structural discrimination
+2 Appearance | Lookism | Physical appearance | Looks | Weight | Fatphobia | Weight discrimination | Sizeism | Height | Heightism | Beauty bias | Body shaming | Tattoos | Piercings | Fat shaming | Fat-shaming | Weightism
+2 Language | Accent | Accent discrimination | Linguistic discrimination | Linguicism | Language discrimination
+2 Mental illness | Mental health | Mental health discrimination | Psychiatric disability | Sanism | Neurodiversity | Autism | ADHD | Dyslexia | Learning disability
+2 Criminal record | Irrelevant criminal record | Prior convictions | Spent convictions
+2 Colourism | Colorism | Shadeism
+2 Union membership | Trade union activity | Industrial activity | Trade union membership | Being in a union
+2 Segregation | Apartheid | Jim Crow | Redlining | White Australia policy | Exclusion
+2 Stereotyping | Stereotypes | Prejudice | Bigotry | Bias | Unconscious bias | Implicit bias | Profiling | Racial profiling
+3 Sexual orientation and gender identity | SOGI
+3 HIV status | Medical record | Medical history | Genetic information | Genetic discrimination | Health status | Illness | HIV | HIV/AIDS | AIDS | Disease | Genetic | Genetics
+3 Caste | Casteism | Caste discrimination
+3 Misandry | Discrimination against men | Reverse discrimination | Reverse sexism | Reverse racism | Sexism against men
+3 Nepotism | Cronyism | Favouritism | Favoritism | Old boys' club | Old boys network | Old boys' network | Jobs for the boys
+3 Tokenism | Token hire | Tokenisation
+3 Microaggression | Microaggressions | Micro-aggressions | Micro aggressions
+3 Victimisation for complaining | Retaliation | Adverse action | Reprisal
+3 Associate | Discrimination by association | Associative discrimination | Association with someone | Association
+3 Sex characteristics | Sex characteristics discrimination
+3 Ageism against the young | Youth discrimination | Adultism | Juvenile rates
+3 Anti-Aboriginal racism | Racism against Aboriginal people | Anti-Indigenous racism | Indigenous discrimination | Aboriginality | Indigenous | Indigenous status | Aboriginal | First Nations
+3 Ethno-religious origin | Ethno-religious | Descent | Ancestry
+3 Postcode discrimination | Address | Postcode | Where you live | Residence
+3 Domestic violence status | Family violence victim status | Being a victim of domestic violence | Domestic violence | Family violence
+3 Lawful sexual activity | Lawful sexual activity discrimination | Sex work | Sex worker status
+3 Hair discrimination | Hairstyle | Natural hair | CROWN Act | Hair
+3 Antiziganism | Anti-Roma | Anti-Romani sentiment | Romaphobia
+3 Anti-Asian racism | Sinophobia | Yellow peril
+3 Anti-Black racism | Anti-blackness
+3 Pay secrecy | Pay secrecy clauses
+4 Statistical discrimination | Taste-based discrimination :: Economists' split: taste-based is plain prejudice, statistical is judging a person by a group's average. Gary Becker wrote the first in 1957.
+4 Status discrimination | Imputed characteristic | Characteristic imputed
+4 Algorithmic bias | AI bias | Algorithmic discrimination | Machine bias | Automated discrimination
+4 Ableism in design | Inaccessibility | Lack of access | Disabled access
+4 Accent ceiling | Linguistic profiling
+5 Lavender scare | Lavender Scare :: In the 1950s the US government purged thousands of gay men and lesbians from its staff as "security risks".
+6 Marriage bar | The marriage bar :: Until 1966 a woman in the Australian Public Service had to resign her permanent job when she married.
+3 Privilege | White privilege | Male privilege | Unearned privilege | Intersectionality
+x Discrimination | Prejudice against people :: Yes, but which kind?
