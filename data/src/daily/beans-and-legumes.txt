@@ -1,0 +1,115 @@
+id: beans-and-legumes
+text: Name a kind of bean or legume.
+category: food
+flavor: Dried in a jar, soaked overnight, swelling in the dark. Jack's beanstalk grew up. Ours grow down.
+rules: Any bean, pea, lentil, pulse or other edible legume, by its common name.
+---
+1 Baked beans | Baked bean | Heinz beans
+1 Green beans | Green bean | String beans | French beans | Runner beans | Runner bean | Snap beans | Stringless beans
+1 Kidney beans | Kidney bean | Red kidney beans | Red kidney bean
+1 Chickpeas | Chickpea | Garbanzo | Garbanzo beans | Chick peas | Chana | Ceci
+1 Lentils | Lentil | Red lentils | Brown lentils | Green lentils | Masoor dal
+1 Peas | Pea | Green peas | Garden peas | Frozen peas | Peas in a pod
+1 Soybeans | Soy beans | Soybean | Soya beans | Soy bean | Soya
+1 Peanut | Peanuts | Groundnut | Goober | Monkey nut
+1 Broad beans | Broad bean | Fava beans | Fava bean | Faba beans | Faba bean
+1 Black beans | Black bean | Black turtle beans | Turtle beans | Frijoles negros
+2 Lima beans | Lima bean | Butter beans | Butter bean | Butterbeans
+2 Cannellini beans | Cannellini | White beans | White kidney beans
+2 Borlotti beans | Borlotti | Cranberry beans | Roman beans
+2 Pinto beans | Pinto bean | Pinto
+2 Navy beans | Haricot beans | Haricot | Navy bean | Pea beans
+2 Edamame | Edamame beans
+2 Mung beans | Mung bean | Moong | Moong dal | Green gram | Bean sprouts | Beansprouts
+2 Adzuki beans | Azuki beans | Aduki beans | Red beans | Red bean
+2 Snow peas | Snow pea | Mangetout | Mange tout
+2 Sugar snap peas | Sugar snaps | Snap peas | Sugar snap
+2 Split peas | Split pea | Yellow split peas | Green split peas
+2 Black-eyed peas | Black eyed peas | Black-eyed beans | Cowpeas | Cowpea | Blackeye peas
+2 Puy lentils | French lentils | Lentilles du Puy | Puy
+2 Beluga lentils | Black lentils
+2 Urad dal | Black gram | Urad | Urad beans
+2 Toor dal | Pigeon peas | Pigeon pea | Arhar dal | Gungo peas | Gandules
+2 Chana dal | Bengal gram | Split chickpeas
+2 Lupins | Lupin | Lupini beans | Lupin beans | Lupini
+2 Great Northern beans | Great northern
+2 Flageolet beans | Flageolet
+2 Gigantes | Giant beans | Gigandes | Elephant beans
+2 Yardlong beans | Snake beans | Long beans | Asparagus beans | Chinese long beans
+2 Wax beans | Yellow beans
+2 Alfalfa | Alfalfa sprouts | Lucerne
+2 Carob | Carob beans | Locust bean
+2 Tamarind
+2 Refried beans | Frijoles refritos
+2 Mushy peas
+2 Jack beans | Jack bean
+2 Sword beans | Sword bean
+2 Winged beans | Winged bean | Goa bean
+2 Hyacinth beans | Lablab | Lablab beans | Dolichos
+2 Velvet beans | Velvet bean | Mucuna
+2 Moth beans | Moth bean | Matki
+2 Horse gram | Kulthi
+2 Rice beans | Rice bean
+3 Bambara groundnut | Bambara beans
+3 Tepary beans | Tepary
+3 Scarlet runner beans | Scarlet runner
+3 Christmas lima | Chestnut lima
+3 Anasazi beans | Anasazi
+3 Appaloosa beans
+3 Jacob's cattle beans | Jacobs cattle
+3 Calypso beans | Orca beans | Yin yang beans
+3 Mayocoba beans | Peruvian beans | Canary beans
+3 Romano beans | Italian flat beans | Flat beans
+3 Purple beans | Purple podded beans
+3 Dragon tongue beans
+3 Haricots verts
+3 Field peas | Dun peas
+3 Grass pea | Chickling pea | Khesari
+3 Marrowfat peas | Marrowfat
+3 Pea shoots | Pea tendrils
+3 Fenugreek | Methi
+3 Guar | Cluster beans | Guar beans
+3 Wattleseed | Wattle seed
+3 Mesquite | Mesquite beans
+3 Liquorice root | Licorice
+3 Brown beans | Ful beans | Egyptian brown beans
+3 Rajma
+3 Kala chana | Black chickpeas | Desi chickpeas
+3 Kabuli chana
+3 Castelluccio lentils
+4 Tarwi | Andean lupin | Chocho
+4 Yam bean | Jicama | Jícama
+4 Ahipa
+4 African yam bean
+4 Kersting's groundnut
+4 Marama bean
+4 African locust bean | Dawadawa | Iru
+4 Petai | Stink bean | Sataw | Parkia speciosa
+4 Ice cream bean | Inga
+4 Seim | Indian flat beans | Avarekalu
+4 Beach pea
+4 Butterfly pea | Blue pea | Clitoria
+4 Fagioli di Sorana
+4 Tarbais beans | Tarbais
+4 Lingot beans | Lingots
+4 Coco de Paimpol
+4 Judion beans | Judión | Judiones
+4 Fabes | Faba asturiana
+4 Garrofó
+4 Corona beans
+4 Ayocote beans | Ayocote
+4 Rattlesnake beans
+4 Good Mother Stallard
+4 Hutterite soup beans
+4 Vaquero beans
+4 Eye of the goat beans | Ojo de cabra
+4 Marfax beans
+4 Soldier beans
+4 Yellow eye beans
+4 Tongues of fire beans
+6 Djenkol bean | Jengkol :: A pungent Southeast Asian bean. Eating too many can cause djenkolism, a kidney problem caused by crystals of djenkolic acid.
+2+~ Jelly beans / Jellybeans | Coffee beans / Coffee bean | Cocoa beans / Cacao beans | Vanilla beans / Vanilla bean :: Called beans, though not legumes. The deep lets them in.
+3+~ Tofu / Bean curd | Tempeh | Hummus | Dal / Dhal / Daal | Falafel :: Made from legumes, if not quite a bean itself. The deep lets it in.
+x Bean | Beans | Legume | Legumes | Pulse | Pulses :: Which bean or legume? The deep wants a kind.
+x Mr Bean | Beanie | Bean bag | Beanstalk :: Not a bean you can eat. Which bean?
+x Almond | Cashew | Walnut | Brazil nut | Pine nut :: A nut, but not a legume. Which bean or legume?

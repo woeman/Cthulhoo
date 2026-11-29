@@ -1,0 +1,209 @@
+id: houseplants
+text: Name a houseplant.
+category: nature
+flavor: A pot on the sill, a little water, a little light. Some things grow fine in the dark, if you let them.
+rules: Any plant commonly grown indoors in a pot, by its common name or the genus name sold in shops.
+---
+1 Monstera | Swiss cheese plant | Monstera deliciosa | Fruit salad plant | Split-leaf philodendron | Monstrera
+1 Peace lily | Spathiphyllum | Peace lilly | Spath
+1 Snake plant | Mother-in-law's tongue | Mother in law's tongue | Sansevieria | Dracaena trifasciata | Mother in laws tongue
+1 Fiddle leaf fig | Fiddle-leaf fig | Fiddle leaf | Ficus lyrata | Fiddleleaf fig
+1 Pothos | Devil's ivy | Devils ivy | Golden pothos | Epipremnum | Money plant
+1 Aloe vera | Aloe | Aloes
+1 Spider plant | Chlorophytum | Spider plants | Ribbon plant
+1 Cactus | Cacti | Cactuses
+1 Succulent | Succulents
+1 Orchid | Orchids | Moth orchid | Phalaenopsis | Phal
+2 Rubber plant | Rubber tree | Ficus elastica | Rubber fig
+2 Fern | Ferns | Boston fern | Maidenhair fern | Maidenhair | Bird's nest fern | Birds nest fern | Staghorn fern | Elkhorn
+2 Philodendron | Heartleaf philodendron | Philodendrons
+2 ZZ plant | Zanzibar gem | Zamioculcas | Zee zee plant
+2 Jade plant | Jade | Crassula | Friendship tree | Lucky plant | Dollar plant
+2 Money tree | Pachira | Guiana chestnut | Money tree plant
+2 Bonsai
+2 Ivy | English ivy | Hedera
+2 Peperomia | Radiator plant | Baby rubber plant
+2 Calathea | Prayer plant | Maranta | Rattlesnake plant
+2 Dracaena | Corn plant | Dragon tree | Song of India | Dracaena marginata
+2 Lucky bamboo | Bamboo
+2 Yucca | Yuccas
+2 Palm | Palms | Kentia palm | Kentia | Parlour palm | Parlor palm | Areca palm | Golden cane palm | Majesty palm | Lady palm
+2 Bird of paradise | Strelitzia | Bird-of-paradise
+2 African violet | African violets | Saintpaulia
+2 Begonia | Begonias | Rex begonia | Polka dot begonia
+2 Anthurium | Flamingo flower | Flamingo lily | Laceleaf
+2 Bromeliad | Bromeliads | Guzmania | Pineapple plant
+2 Air plant | Air plants | Tillandsia
+2 Venus flytrap | Venus fly trap | Flytrap | Fly trap
+2 Pitcher plant | Nepenthes
+2 Sundew | Drosera
+2 String of pearls | String-of-pearls | String of beads
+2 String of hearts | Rosary vine | Chain of hearts
+2 Hoya | Wax plant | Wax flower
+2 Tradescantia | Wandering Jew | Inch plant | Wandering dude | Spiderwort | Tradescantia zebrina | Zebrina
+2 Chinese evergreen | Aglaonema
+2 Dieffenbachia | Dumb cane
+2 Croton | Codiaeum
+2 Umbrella tree | Schefflera | Umbrella plant | Dwarf umbrella tree
+2 Weeping fig | Ficus benjamina | Ficus | Benjamin fig
+2 Cast iron plant | Aspidistra
+2 Arrowhead plant | Syngonium | Arrowhead vine
+2 Alocasia | Elephant ear | Elephant's ear | Elephant ears
+3 Pilea | Chinese money plant | Pancake plant | UFO plant | Pilea peperomioides
+3 Fittonia | Nerve plant | Mosaic plant
+3 Polka dot plant | Hypoestes | Freckle face
+3 Coleus
+3 Poinsettia
+3 Christmas cactus | Thanksgiving cactus | Zygocactus | Schlumbergera
+3 Kalanchoe | Flaming Katy | Mother of thousands | Mother of millions
+3 Echeveria
+3 Haworthia | Zebra cactus | Zebra haworthia
+3 Moon cactus
+3 Bunny ears cactus | Bunny ear cactus | Prickly pear | Opuntia | Opuntia microdasys
+3 Hens and chicks | Sempervivum | Houseleek
+3 Living stones | Lithops | Living stone
+3 Burro's tail | Donkey's tail | Burros tail | Donkeys tail | Sedum morganianum
+3 Cyclamen
+3 Gardenia
+3 Jasmine | Pink jasmine | Star jasmine
+3 Geranium | Pelargonium | Geraniums
+3+ Hyacinth | Amaryllis / Hippeastrum
+3+ Basil | Mint | Parsley | Chives
+2~ Herbs | Herb | Herb garden :: Herbs on the windowsill. The deep lets the kitchen garden in.
+3 Mistletoe cactus | Rhipsalis
+3 Monstera adansonii | Swiss cheese vine | Monkey mask | Adansonii
+3 Rhaphidophora | Mini monstera | Rhaphidophora tetrasperma
+3 Scindapsus | Satin pothos | Silver pothos
+3 Bamboo palm
+3 Norfolk Island pine | Norfolk pine
+3 Asparagus fern
+3 Grape ivy | Kangaroo vine | Cissus
+3 Mimosa | Sensitive plant | Touch-me-not
+3 Shamrock plant | Oxalis | False shamrock | Purple shamrock
+3 Ponytail palm | Elephant's foot | Beaucarnea
+3 Cordyline | Ti plant | Hawaiian ti
+3 Stromanthe | Triostar
+3 Ctenanthe
+3 Purple waffle plant | Waffle plant
+3 Aluminium plant | Aluminum plant | Watermelon pilea
+3 Watermelon peperomia
+3+ Jade pothos | Neon pothos | Marble Queen | Manjula
+3 Swedish ivy | Plectranthus
+3 Gloxinia
+3 Streptocarpus | Cape primrose
+3 Clivia | Kaffir lily | Bush lily
+3 Lipstick plant | Aeschynanthus
+3 Goldfish plant | Columnea
+3 Zebra plant | Aphelandra
+4 Ming aralia | Polyscias
+4 False aralia
+4 Fatsia | Japanese aralia
+4 Fatshedera | Tree ivy
+4 Spineless yucca
+4 Sago palm | Cycad | Cycas
+4 Cardboard palm | Zamia
+4 Fishtail palm
+4 Bismarck palm
+4 Bottle palm
+4 Pygmy date palm
+4 Snake plant cylindrica | Cylindrical snake plant | African spear
+4 Bird's nest snake plant | Hahnii
+4 Philodendron Birkin | Birkin
+4 Philodendron Brasil | Brasil
+4 Pink Princess philodendron
+4 Philodendron gloriosum | Gloriosum
+4+ Philodendron selloum / Tree philodendron | Xanadu
+4 Monstera Thai Constellation | Thai Constellation
+4 Variegated monstera | Monstera albo | Albo
+4 Anthurium clarinervium | Clarinervium
+4 Anthurium crystallinum
+4 Alocasia Polly | African mask plant
+4 Alocasia zebrina
+4 Alocasia Dragon Scale | Dragon scale
+4 Calathea orbifolia | Orbifolia
+4 Calathea medallion
+4 Calathea White Fusion
+4 Maranta leuconeura | Red prayer plant | Herringbone plant
+4 Ficus Audrey | Ficus benghalensis | Banyan
+4 Ficus Tineke | Tineke
+4 Ficus ginseng | Ginseng ficus
+4 Creeping fig | Ficus pumila
+4 Dracaena Janet Craig | Janet Craig
+4 Dracaena fragrans | Mass cane
+4 Dracaena reflexa
+4 Hoya kerrii | Sweetheart plant | Hoya heart | Valentine hoya
+4 Hoya carnosa | Hindu rope | Krimson Queen | Krimson Princess
+4 String of bananas
+4 String of turtles | Peperomia prostrata
+4 String of dolphins
+4 Fishbone cactus | Zig-zag cactus | Ric rac cactus
+4 Ruby necklace
+4 Aeonium
+4 Agave
+4 Gasteria | Ox tongue
+4 Panda plant | Kalanchoe tomentosa
+4 Paddle plant | Flapjacks
+4 Pencil cactus | Firestick | Sticks on fire | Euphorbia tirucalli
+4 Crown of thorns | Euphorbia milii
+4 African milk tree | Euphorbia trigona
+4 Bunny succulent | Monilaria
+4 Bishop's cap | Astrophytum
+4 Old man cactus
+4 Golden barrel cactus | Barrel cactus
+4 Star cactus | Sea urchin cactus
+4 Pincushion cactus | Mammillaria
+4 Rat tail cactus
+4 Easter cactus
+4 Dancing bones cactus | Hatiora
+4 Rabbit's foot fern | Hare's foot fern | Davallia
+4 Kangaroo paw fern
+4 Blue star fern
+4 Crocodile fern
+4 Button fern
+4 Silver lace fern | Pteris
+4 Asparagus plumosus | Lace fern
+4 Selaginella | Spikemoss | Resurrection plant
+4 Moss
+4 Butterwort | Pinguicula
+4 Cobra lily | Darlingtonia
+4 Bladderwort
+4 Dancing lady orchid | Oncidium
+4 Dendrobium
+4 Cymbidium | Boat orchid
+4 Vanda
+4 Cattleya
+4 Slipper orchid | Paphiopedilum | Lady slipper orchid
+4 Jewel orchid | Ludisia
+4 Episcia | Flame violet
+4 Nematanthus | Guppy plant
+4 Peperomia Hope
+4 Peperomia caperata | Emerald ripple
+4 Peperomia rosso
+4 Bat flower | Tacca
+4 Peacock plant
+4 Wax begonia
+4 Angel wing begonia
+4 Iron cross begonia
+4 Medinilla
+4 Caladium | Angel wings
+4 Persian shield | Strobilanthes
+4 Purple heart | Tradescantia pallida
+4 Moses in the cradle | Oyster plant | Tradescantia spathacea | Boat lily
+4 Callisia | Turtle vine | Chain plant
+4 Baby's tears | Soleirolia | Mind-your-own-business
+4 Ivy geranium
+4 Mother fern
+4 Dwarf banana | Banana plant
+4 Coffee plant | Coffea
+4 Lemon tree | Meyer lemon | Dwarf lemon
+4 Olive tree | Olive
+4 Avocado plant | Avocado
+4 Hibiscus
+4 Lavender
+4 Rosemary
+4 Peppermint
+6 Wollemi pine :: A tree known only from fossils until 1994, when a ranger found a grove in a gorge near Sydney. Nurseries now sell it in pots.
+6 Marimo | Moss ball | Marimo moss ball :: Velvety balls of green alga that roll along lake beds in Japan and Iceland. People keep them in jars of water.
+x Plant | Pot plant | Flower | Tree | Weed :: Which houseplant? The deep wants a kind.
+x Gum tree | Eucalyptus | Oak | Jacaranda | Wattle | Pine tree :: That one belongs outside, not in a pot by the window. Which houseplant?
+x Audrey II | Groot | Triffid :: A plant from the screen. Which real houseplant?

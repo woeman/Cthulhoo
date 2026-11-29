@@ -1,0 +1,213 @@
+id: middle-eastern-dishes
+text: Name a Middle Eastern dish.
+category: food
+flavor: Charcoal smoke, warm flatbread and a table crowded with small plates. The deep has a long table too.
+rules: Any dish from Middle Eastern cooking, including Lebanese, Turkish, Persian, Israeli, Arab and North African-style favourites eaten across the region.
+---
+1 Hummus | Houmous | Hommus | Humus | Hummous | Homous | Hommos
+1 Falafel | Felafel | Falafels | Falafal | Filafil
+1 Kebab | Kebabs | Kabab | Kebap | Kabob | Shish kebab | Shish kabob
+1 Shawarma | Shwarma | Shawerma | Chicken shawarma | Schawarma
+1 Tabouli | Tabbouleh | Tabouleh | Taboule | Tabbouli | Tabouli salad
+1 Baba ganoush | Baba ghanoush | Baba ghanouj | Baba ganouj | Babaganoush | Eggplant dip | Mutabbal | Moutabal
+1 Baklava | Baklawa | Baclava
+1 Doner kebab | Döner kebab | Doner | Döner | Donner kebab | Donner | Gyros kebab
+1 Halloumi | Haloumi | Hallumi | Grilled halloumi
+1 Pita | Pita bread | Pitta | Flatbread | Lebanese bread | Khubz
+2 Fattoush | Fatoush | Fattoush salad
+2 Kofta | Kofte | Köfte | Kufta | Kafta | Kofta kebab
+2 Labneh | Labne | Labaneh | Strained yoghurt
+2 Shakshuka | Shakshouka | Chakchouka
+2 Kibbeh | Kibbe | Kebbeh | Kubba | Kubbeh | Içli köfte
+2 Manakish | Manoushe | Manakeesh | Za'atar bread | Zaatar pizza | Manoushé | Mana'eesh
+2 Za'atar | Zaatar | Zatar
+2 Lahmacun | Lahmajoun | Turkish pizza | Lahm bi ajeen
+2 Pide | Turkish pide
+2 Gözleme | Gozleme | Gözlemes
+2 Dolma | Dolmas | Warak enab | Warak dawali | Stuffed vine leaves | Yaprak sarma | Sarma
+2 Mujadara | Mujaddara | Mejadra | Lentils and rice
+2 Fatteh | Fattet hummus | Fatta
+2 Ful medames | Foul mudammas | Ful | Foul | Fava bean stew
+2 Mansaf
+2 Kabsa | Kabsah | Machboos | Majboos
+2 Mandi | Mandi rice
+2 Maqluba | Maqloubeh | Upside-down rice | Makloubeh
+2 Musakhan | Msakhan
+2 Shish tawook | Shish taouk | Shish tawouk | Chicken tawook | Tawook
+2 Muhammara | Red pepper dip
+2 Toum | Garlic sauce | Lebanese garlic sauce
+2 Tahini | Tahina | Tarator
+2 Sfiha | Sfeeha | Lebanese meat pies | Fatayer | Spinach pies
+2 Kanafeh | Knafeh | Kunafa | Kunafeh | Künefe | Kunefe | Knafe
+2 Ma'amoul | Maamoul | Mamoul
+2 Halva | Halwa | Helva | Halawa
+2 Turkish delight | Lokum | Rahat lokum | Loukoum
+2 Basbousa | Namoura | Harissa cake | Revani
+2 Muhallebi | Mahalabia | Muhallabia | Milk pudding
+2 Om Ali | Umm Ali
+2 Qatayef | Atayef
+2 Luqaimat | Lokma | Awameh | Zalabia
+2 Kaak | Ka'ak | Simit
+2 Iskender kebab | Iskender | Iskender kebap
+3 Adana kebab | Adana kebap | Adana
+3 Urfa kebab
+3 Şiş kebap | Sis kebap
+3 Testi kebab | Pottery kebab
+3 Beyti kebab | Beyti
+3 Kokoreç | Kokorec
+3 Mercimek çorbası | Lentil soup | Turkish lentil soup | Shorbat adas
+3 Manti | Mantı | Turkish dumplings
+3 Börek | Borek | Burek | Su böreği | Sigara böreği | Cigar borek
+3 Imam bayildi | İmam bayıldı | Imam bayeldi
+3 Karnıyarık | Karniyarik
+3 Menemen
+3 Çılbır | Cilbir | Turkish eggs
+3 Pilav | Pilaf | Bulgur pilaf | Rice pilaf
+3 Freekeh | Frikeh
+3 Tahdig | Tah-dig | Crispy rice
+3 Chelo kebab | Chelow kabab | Kabab koobideh | Koobideh | Kubideh
+3 Joojeh kabab | Jujeh kabab | Saffron chicken kebab
+3 Ghormeh sabzi | Ghormeh sabzi stew | Herb stew
+3 Fesenjan | Fesenjoon | Fesenjan stew | Pomegranate walnut stew
+3 Gheimeh | Khoresh gheimeh | Gheymeh
+3 Khoresh | Khoresht | Persian stew
+3 Ash reshteh | Aash reshteh | Noodle soup
+3 Kuku sabzi | Kookoo sabzi | Herb frittata
+3 Zereshk polo | Barberry rice
+3 Baghali polo | Dill and broad bean rice
+3 Shirazi salad
+3 Mast-o-khiar | Yoghurt and cucumber dip | Cacik
+3 Sabich
+3 Jachnun
+3 Malawach
+3 Bourekas | Burekas
+3 Israeli salad | Salat katzutz
+3 Matbucha
+3 Amba
+3 Zhug | Skhug | Schug | Zhoug
+3 Jerusalem mixed grill | Me'orav Yerushalmi
+3 Chraime | Hraime
+3 Bamia | Bamya | Okra stew
+3 Molokhia | Mulukhiyah | Mloukhieh | Jute mallow stew
+3 Koshari | Kushari | Koshary
+3 Ta'ameya | Taameya | Egyptian falafel
+3 Hawawshi
+3 Feteer | Fiteer
+3 Tagine | Tajine | Tajin
+3 Couscous | Cous cous | Kuskus
+3 Harira
+3 Pastilla | Bastilla | B'stilla
+3 Merguez | Merguez sausage
+3 Harissa | Harissa paste
+3 Sumac chicken | Musakhan chicken
+3 Lamb ouzi | Ouzi | Quzi | Ghuzi
+3 Kousa mahshi | Stuffed zucchini | Mahshi | Kousa
+3 Mahshi malfouf | Cabbage rolls | Stuffed cabbage
+3 Shish barak
+3 Mesakaa | Musaqa'a | Egyptian moussaka
+3 Sujuk | Sucuk | Soujouk
+3 Basturma | Pastırma | Pastirma
+3 Arayes | Arais
+3 Hummus kawarma | Hummus with lamb
+3 Batata harra | Spicy potatoes
+4 Ijeh | Eggah
+4 Shorbet freekeh | Freekeh soup
+4 Fattet makdous | Makdous | Stuffed baby eggplant
+4 Shanklish | Shankleesh
+4 Akkawi | Nabulsi cheese
+4 Jibneh | White cheese
+4 Kishk | Kashk
+4 Kashk-e bademjan
+4 Mirza ghasemi | Mirza ghassemi
+4 Halim bademjan
+4 Dizi | Abgoosht
+4 Kalam polo
+4 Albaloo polo | Sour cherry rice
+4 Sabzi polo | Herb rice | Sabzi polo mahi
+4 Tahchin | Tah-chin
+4 Kateh
+4 Sholeh zard | Saffron rice pudding
+4 Faloodeh | Paludeh
+4 Bastani | Persian ice cream | Bastani sonnati
+4 Gaz | Persian nougat
+4 Sohan
+4 Zulbia | Bamieh
+4 Nan-e barbari | Barbari bread
+4 Sangak
+4 Lavash
+4 Taftoon
+4 Izmir köfte | Izmir kofte
+4 Hünkar beğendi | Hunkar begendi | Sultan's delight
+4 Ali Nazik
+4 Tantuni
+4 Çiğ köfte | Cig kofte
+4 Mercimek köftesi | Lentil balls
+4 Kumpir | Turkish baked potato
+4 Balık ekmek | Balik ekmek | Fish sandwich
+4 Midye dolma | Stuffed mussels
+4 Hamsi | Hamsi tava | Fried anchovies
+4 Islim kebab
+4 Tavuk göğsü | Tavuk gogsu | Chicken breast pudding
+4 Aşure | Ashure | Noah's pudding
+4 Sütlaç | Sutlac | Rice pudding
+4 Kazandibi
+4 Güllaç | Gullac
+4 Tulumba
+4 Kadayıf | Kadayif | Tel kadayıf
+4 Şöbiyet | Sobiyet
+4 Mutabbaq | Murtabak
+4 Harees | Harissa porridge
+4 Thareed | Tharid
+4 Saloona
+4 Margoog
+4 Jareesh
+4 Madfoon | Madghout
+4 Mutabbal shamandar | Beetroot dip
+4 Yalanji | Yalangi
+4 Kibbeh nayyeh | Raw kibbeh | Kibbe nayeh
+4 Kibbeh bil sanieh | Baked kibbeh
+4 Kubba halab
+4 Kubba hamuth | Kubbeh soup
+4 Tepsi baytinjan
+4 Tashreeb
+4 Pacha | Kale pache | Kaleh pacheh
+4 Samboosa | Sambusak | Sambousek
+4 Kebab halabi | Aleppo kebab
+4 Kebab karaz | Cherry kebab
+4 Fattet djaj | Chicken fatteh
+4 Shakriyeh | Laban immo
+4 Fasolia | White bean stew
+4 Riz bi sha'iriyeh | Vermicelli rice
+4 Kafta bil sanieh
+4 Samkeh harra | Spicy fish
+4 Sayadieh | Sayyadiyeh
+4 Rummaniyeh
+4 Kubbet raheb
+4 Sfouf | Turmeric cake
+4 Meghli | Moghli
+4 Halawet el jibn
+4 Mafroukeh
+4 Osmalieh
+4 Karabij
+4 Barazek
+4 Ghraybeh | Ghoriba
+4 Sesame bars | Simsimiyeh
+4 Rugelach
+4 Sufganiyot | Sufganiyah
+4 Hamantaschen
+4 Challah
+4 Bamba
+4 Ptitim | Israeli couscous | Pearl couscous
+4 Shamburak
+4 Lachuch | Lahoh
+4 Saluf
+4 Hilbeh | Fenugreek relish
+4 Rfissa
+4 Mechoui
+4 Seffa
+4 Zaalouk
+4 Taktouka
+6 Masgouf :: Often called Iraq's national dish: a carp split open and grilled upright around a wood fire, a tradition on the banks of the Tigris.
+x Middle Eastern food | Food | Rice | Olive oil :: Which Middle Eastern dish? The deep wants a name.
+x Butter chicken | Tikka masala :: From further east, in South Asia. Which Middle Eastern dish?
+x Paella | Pizza | Lasagne :: From another kitchen by the sea. Which Middle Eastern dish?
