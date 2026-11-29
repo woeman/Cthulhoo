@@ -6,39 +6,39 @@ Rules: Any well-known charity, aid agency or not-for-profit that raises money fo
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (234 answers)
+## Accepted now (598 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (7)
 
-- Red Cross — Australian Red Cross | British Red Cross | American Red Cross | International Red Cross | ICRC | Red Crescent | Red Cross Red Crescent
-- Salvation Army — The Salvos | Salvo | Sallies | Sally Army
-- UNICEF — UN Children's Fund | United Nations Children's Fund
-- Oxfam — Oxfam International | Oxfam Australia
-- World Vision
-- Save the Children — Save The Children Fund
-- RSPCA — Royal Society for the Prevention of Cruelty to Animals | ASPCA | SPCA
+- Red Cross — Australian Red Cross | British Red Cross | American Red Cross | International Red Cross | ICRC | Red Crescent | Red Cross Red Crescent | Australian Red Cross Lifeblood | Lifeblood | Red Cross Blood Service
+- Salvation Army — The Salvos | Salvo | Sallies | Sally Army | Red Shield Appeal | Salvation Army Red Shield Appeal | Salvos Stores
+- UNICEF — UN Children's Fund | United Nations Children's Fund | UNICEF Australia | UNICEF UK | UNICEF USA
+- Oxfam — Oxfam International | Oxfam Australia | Oxfam Trailwalker | Oxfam UK | Oxfam America
+- World Vision — 40 Hour Famine | World Vision 40 Hour Famine | World Vision Australia
+- Save the Children — Save The Children Fund | Save the Children Australia | Save the Children UK | Save the Children USA
+- RSPCA — Royal Society for the Prevention of Cruelty to Animals | ASPCA | SPCA | RSPCA Australia
 
 ### Tier 2: common (59)
 
 - St Vincent de Paul — Vinnies | St Vinnies | Society of St Vincent de Paul | St Vincent de Paul Society | Vincent de Paul
-- Medecins Sans Frontieres — Doctors Without Borders | MSF
+- Medecins Sans Frontieres — Doctors Without Borders | MSF | MSF Australia | Médecins Sans Frontières Australia | Doctors Without Borders USA
 - Greenpeace
 - Amnesty International — Amnesty
 - WWF — World Wildlife Fund | World Wide Fund for Nature
-- Cancer Council — Cancer Council Australia | Cancer Research UK | American Cancer Society | Cancer Society
+- Cancer Council — Cancer Council Australia | Cancer Research UK | American Cancer Society | Cancer Society | Cancer Research
 - Smith Family
-- Movember — Movember Foundation | Mo Bros
-- Make-A-Wish — Make-A-Wish Foundation
-- Ronald McDonald House — Ronald McDonald House Charities | RMHC
-- Barnardos — Barnardos Australia
-- Lifeline — Lifeline Australia
-- beyondblue
-- Habitat for Humanity
-- Gates Foundation — Bill and Melinda Gates Foundation
+- Movember — Movember Foundation | Mo Bros | Movember Australia
+- Make-A-Wish — Make-A-Wish Foundation | Make-A-Wish Australia | Make-A-Wish UK | Make-A-Wish America
+- Ronald McDonald House — Ronald McDonald House Charities | RMHC | Ronald McDonald House Australia
+- Barnardos — Barnardos Australia | Barnardo's UK
+- Lifeline — Lifeline Australia | Lifeline NZ
+- beyondblue — Beyond Blue Support Service
+- Habitat for Humanity — Habitat for Humanity Australia
+- Gates Foundation — Bill and Melinda Gates Foundation | Bill Gates Foundation | Melinda Gates Foundation
 - Mission Australia
-- Guide Dogs — Guide Dogs Australia | Guide Dogs for the Blind | Seeing Eye Dogs
+- Guide Dogs — Guide Dogs Australia | Guide Dogs for the Blind | Seeing Eye Dogs | Guide Dogs UK | Guide Dogs for the Blind Association | The Seeing Eye
 - Royal Flying Doctor Service — Flying Doctors | RFDS | Flying Doctor
 - Starlight Children's Foundation — Starlight Foundation | Starlight
 - OzHarvest
@@ -47,16 +47,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Heart Foundation — National Heart Foundation | British Heart Foundation | American Heart Association
 - Legacy — Legacy Australia
 - RSL — Returned and Services League | RSL Australia | RSL Queensland
-- Plan International — Plan | Foster Parents Plan
+- Plan International — Plan | Foster Parents Plan | Plan International UK
 - Compassion — Compassion International | Compassion Australia
 - CARE — CARE International | CARE Australia
 - Kids Helpline
 - McGrath Foundation — McGrath Foundation Pink
 - Black Dog Institute — Black Dog
-- Headspace
+- Headspace — Headspace Australia
 - Children in Need — BBC Children in Need
-- Comic Relief — Red Nose Day | Red Nose Day Australia | Red Nose
-- Wikimedia — Wikimedia Foundation | Wikipedia
+- Comic Relief — Red Nose Day | Red Nose Day Australia | Red Nose | Comic Relief USA | Red Nose Day USA
+- Wikimedia — Wikimedia Foundation | Wikipedia | Wikimedia Australia
 - Doctors of the World — Medecins du Monde
 - YMCA — Y | YWCA
 - Scouts — Scouts Australia | Girl Guides | Guides | Boy Scouts | Girl Scouts
@@ -67,9 +67,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Australian Conservation Foundation — ACF
 - Variety — Variety the Children's Charity | Variety Club
 - Daniel Morcombe Foundation — Bravehearts | Act for Kids
-- WaterAid — charity: water
+- WaterAid — charity: water | WaterAid Australia
 - Kiva
-- GiveDirectly — Against Malaria Foundation | AMF | GiveWell
+- GiveDirectly — Against Malaria Foundation | AMF | GiveWell | GiveDirectly Africa
 - Feed the Children — Feeding America | Trussell Trust
 - Alzheimer's Society — Dementia Australia | Alzheimer's Association | Alzheimers Australia
 - Diabetes Australia — Diabetes UK | JDRF | Breakthrough T1D
@@ -82,7 +82,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Prostate Cancer Foundation — PCFA | Prostate Cancer UK
 - R U OK — R U OK Day | Are You OK | Are You OK Day
 
-### Tier 3: known to fans (166)
+### Tier 3: known to fans (530)
 
 - Anglicare
 - Uniting Care — Uniting
@@ -250,6 +250,370 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Eat My Lunch
 - Hello Sunday
 - Hope Street
+- St Jude — St Jude Children's Research Hospital | St Jude's
+- Shriners — Shriners Hospitals for Children
+- March of Dimes
+- Muscular Dystrophy Association — MDA | Jerry Lewis Telethon
+- Special Olympics
+- Paralympics Australia
+- Wounded Warrior Project
+- Tunnel to Towers
+- Toys for Tots
+- Big Brothers Big Sisters
+- Boys and Girls Club — Boys & Girls Clubs of America
+- Habitat ReStore — ReStore
+- Direct Relief
+- Americares
+- International Rescue Committee — IRC
+- Mercy Corps
+- Islamic Relief — Islamic Relief Worldwide
+- Human Appeal
+- Muslim Aid
+- Penny Appeal
+- World Jewish Relief
+- American Jewish Joint Distribution Committee — JDC
+- Hillel
+- Jewish Care
+- Khalsa Aid
+- Sewa International
+- Akshaya Patra
+- Smile Foundation
+- CRY — Child Rights and You
+- HelpAge — HelpAge International
+- Age Concern NZ
+- Heifer International — Heifer
+- ActionAid
+- Concern Worldwide — Concern
+- Trócaire
+- GOAL
+- Sightsavers
+- Leprosy Mission
+- Water.org
+- Tearfund UK
+- World Relief
+- Food for the Hungry
+- Children International
+- ChildFund — ChildFund Australia | Christian Children's Fund
+- SOS Children's Villages — SOS Kinderdorf
+- Hope and Homes for Children
+- Lumos
+- War Child
+- Girl Effect
+- Camfed
+- Malala Fund
+- Breast Cancer Now
+- Teenage Cancer Trust
+- Children with Cancer UK
+- Great Ormond Street Hospital Charity — GOSH Charity | Great Ormond Street
+- Sick Kids Foundation — SickKids
+- Starship
+- Sydney Children's Hospitals Foundation — Gold Telethon
+- Royal Children's Hospital Good Friday Appeal — Good Friday Appeal
+- Telethon — Channel 7 Telethon
+- Humpty Dumpty Foundation
+- Kids Cancer Care
+- Leukaemia Foundation's World's Greatest Shave — World's Greatest Shave | Greatest Shave
+- Relay for Life
+- Daffodil Day
+- Pink Ribbon Day
+- Biggest Morning Tea — Australia's Biggest Morning Tea
+- Jeans for Genes — Jeans for Genes Day | Children's Medical Research Institute
+- Dry July
+- Ocsober — Hello Sunday Morning
+- FebFast
+- Steptember
+- Ride to Conquer Cancer
+- Mother's Day Classic
+- Big Freeze — FightMND
+- MND Association — MND Australia
+- Parkinson's UK — Parkinson's Australia | Michael J Fox Foundation
+- Brain Tumour Charity
+- British Lung Foundation — Asthma + Lung UK
+- Lung Foundation Australia
+- Heart Research UK
+- Heart Research Australia
+- Kidney Research UK
+- National Kidney Foundation
+- Diabetes Victoria
+- SANE — SANE Australia
+- Orygen
+- Batyr
+- ReachOut
+- Gidget Foundation
+- PANDA
+- Butterfly Foundation
+- Black Dog Ride
+- Men's Shed — Men's Sheds | Australian Men's Shed Association
+- Soldier On
+- Mates4Mates
+- Legacy Badge Day
+- Poppy Day
+- Help for Heroes UK
+- SSAFA
+- Combat Stress
+- Invictus Games Foundation — Invictus Games
+- FareShare
+- Feeding Britain
+- City Harvest
+- Food Lifeline
+- Second Harvest
+- Food for Life
+- Hare Krishna Food for Life
+- Salvation Army Christmas Appeal
+- Vinnies Winter Appeal
+- Wesley Mission Christmas
+- Exodus Foundation
+- Rough Edges
+- St Mungo's
+- Centrepoint
+- Depaul
+- Simon Community
+- Focus Ireland
+- Coalition for the Homeless
+- Covenant House
+- Youth Off The Streets — Father Chris Riley
+- Kids Under Cover
+- Hutt Street Centre
+- Sacred Heart Mission
+- Ozanam House
+- Dogs' Refuge Home
+- Canine Companions
+- Assistance Dogs Australia
+- Hearing Dogs for Deaf People
+- Blue Cross
+- PDSA
+- RSPB — Royal Society for the Protection of Birds
+- Wildlife Trusts
+- National Trust
+- National Trust Australia
+- English Heritage
+- Woodland Trust
+- Born Free — Born Free Foundation
+- IFAW — International Fund for Animal Welfare
+- WSPA — World Animal Protection
+- Four Paws
+- Humane Society International
+- Best Friends Animal Society
+- Petsmart Charities
+- Jane Goodall Institute
+- Dian Fossey Gorilla Fund
+- Orangutan Foundation — Borneo Orangutan Survival
+- Save the Elephants
+- David Sheldrick Wildlife Trust — Sheldrick Trust
+- Wildlife Conservation Society — WCS
+- Conservation International
+- The Nature Conservancy
+- Sierra Club
+- Rainforest Alliance
+- Rainforest Trust
+- Friends of the Earth
+- 350.org — 350
+- Earthjustice
+- Environmental Defense Fund — EDF
+- Ocean Conservancy
+- Oceana
+- Marine Conservation Society
+- Great Barrier Reef Foundation — Reef Foundation
+- Australian Koala Foundation — Koala Foundation
+- Koala Hospital — Port Macquarie Koala Hospital
+- Australia Zoo Wildlife Warriors — Wildlife Warriors
+- Steve Irwin Wildlife Warriors
+- Bob Brown Foundation
+- Greening Australia
+- Planet Ark
+- Trees for Life
+- Conservation Volunteers Australia
+- Australian Wildlife Society
+- Bat Conservation International
+- Partners in Health — PIH
+- Sight For All
+- Orbis — Orbis International
+- Lions Eye Institute
+- Seva — Seva Foundation
+- CBM — Christian Blind Mission
+- Carter Center
+- Elton John AIDS Foundation
+- Terrence Higgins Trust
+- amfAR
+- Bobby Moore Fund
+- Smith Family Learning for Life
+- Alannah & Madeline Foundation
+- Dolly's Dream
+- Beyond 13 — Raise Foundation
+- Life Education — Healthy Harold | Life Education Australia
+- Books in Homes
+- Dymocks Children's Charities
+- Story Dogs
+- Big Picture
+- Action for Children
+- Children's Society
+- Kids Company
+- Place2Be
+- YoungMinds
+- National Children's Home
+- Kinship Carers
+- Berry Street
+- MacKillop Family Services — MacKillop
+- Anglicare Victoria
+- Apex — Apex Club | Apex Australia
+- Zonta — Zonta International
+- Soroptimist — Soroptimist International
+- Quota
+- Country Women's Association — CWA
+- Freemasons — Masonic Charities
+- Knights of Columbus
+- Elks — Elks Lodge
+- Round Table
+- Jaycees — JCI
+- Inner Wheel
+- Ladies' Auxiliary
+- Red Hat Society
+- Probus
+- Chan Zuckerberg Initiative — CZI
+- Bezos Earth Fund
+- Bloomberg Philanthropies
+- Michael and Susan Dell Foundation — Dell Foundation
+- Howard Hughes Medical Institute — HHMI
+- Hewlett Foundation — William and Flora Hewlett Foundation
+- MacArthur Foundation — MacArthur
+- Packard Foundation
+- Mellon Foundation
+- Kellogg Foundation — W K Kellogg Foundation
+- Walton Family Foundation
+- Lilly Endowment
+- Robert Wood Johnson Foundation
+- Clinton Global Initiative
+- Minderoo — Minderoo Foundation
+- Forrest Foundation
+- Pratt Foundation
+- Lowy Institute — Lowy Foundation
+- Tim Fairfax Family Foundation
+- Vincent Fairfax Foundation
+- Sidney Myer Fund
+- Snow Foundation
+- Atlassian Foundation
+- Canva Foundation
+- Google.org
+- Salesforce Foundation
+- Open Philanthropy
+- Gatsby Foundation — Gatsby Charitable Foundation
+- Garfield Weston Foundation
+- Leverhulme Trust
+- Joseph Rowntree Foundation
+- Esmée Fairbairn — Esmee Fairbairn Foundation
+- Paul Hamlyn Foundation
+- Aga Khan Foundation — Aga Khan Development Network
+- Tata Trusts — Tata Trust
+- Azim Premji Foundation
+- Infosys Foundation
+- Novo Nordisk Foundation
+- Bosch Foundation — Robert Bosch Stiftung
+- Bertelsmann Stiftung
+- Fondation de France
+- Nippon Foundation
+- Li Ka Shing Foundation
+- Jack Ma Foundation
+- Mo Ibrahim Foundation
+- Tony Elumelu Foundation
+- Dangote Foundation
+- Mastercard Foundation
+- Ikea Foundation
+- Laudes Foundation
+- Children's Investment Fund Foundation — CIFF
+- Skoll Foundation
+- Omidyar Network
+- Rockefeller Brothers Fund
+- Kresge Foundation
+- Effective Altruism — Giving What We Can
+- Malaria Consortium
+- Helen Keller International — Helen Keller Intl
+- New Incentives
+- Deworm the World — Evidence Action
+- Schistosomiasis Control Initiative — SCI Foundation | Unlimit Health
+- Nothing But Nets
+- Malaria No More
+- One Acre Fund
+- Village Enterprise
+- Living Goods
+- Last Mile Health
+- Possible Health
+- Watsi
+- Zipline
+- StrongMinds
+- Project Healthy Children
+- Iodine Global Network
+- GAIN — Global Alliance for Improved Nutrition
+- The Life You Can Save
+- Shelter Scotland
+- Homeless Link
+- Emmaus
+- Tiny Homes Foundation
+- Street Smart
+- Two Good — Two Good Co
+- Youth Projects
+- Ronald McDonald House NZ
+- KidsCan — KidsCan NZ
+- Women's Refuge
+- White Ribbon — White Ribbon Australia
+- Our Watch
+- 1800RESPECT
+- Safe Steps
+- Domestic Violence NSW
+- Refuge UK
+- Women's Aid
+- Rape Crisis
+- Samaritans Ireland
+- Pieta House — Pieta
+- Rethink Mental Illness
+- Mental Health Foundation
+- Campaign Against Living Miserably — CALM
+- Andy's Man Club
+- NAMI — National Alliance on Mental Illness
+- Trevor Project
+- Stonewall
+- Minus18
+- Twenty10
+- It Gets Better — It Gets Better Project
+- GLAAD
+- Human Rights Campaign — HRC
+- ACLU — American Civil Liberties Union
+- Southern Poverty Law Center — SPLC
+- NAACP
+- Human Rights Watch — HRW
+- Liberty — Liberty UK
+- Refugee Council
+- Asylum Seeker Resource Centre — ASRC
+- Refugee Action
+- International Medical Corps
+- Project HOPE
+- Team Rubicon
+- Rapid Relief Team
+- Disaster Relief Australia
+- Lions Disaster Relief
+- ShelterBox
+- Global Giving
+- Charity Navigator
+- Sport Relief
+- Soccer Aid
+- Children in Need Pudsey — Pudsey Bear
+- Text Santa
+- Stand Up to Cancer — SU2C
+- Race for Life
+- Moonwalk — Walk the Walk
+- Ice Bucket Challenge — ALS Association | ALS
+- Live 8
+- Band Aid 30
+- We Are the World
+- Hope for Haiti — Hope for Haiti Now
+- Fire Fight Australia
+- Bushfire Appeal — Red Cross Bushfire Appeal
+- WIRES Bushfire Appeal
+- Aussie Ark
+- Starlight Express Room
+- Clown Doctors — Humour Foundation
+- Theodora — Giggle Doctors
+- Teach For All — Teach for America | Teach For Australia
+- Australian Doctors International
 
 ### Tier 6: rare jackpots (2)
 

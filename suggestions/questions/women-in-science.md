@@ -6,64 +6,268 @@ Rules: Any woman known for her work in science, medicine, maths or engineering, 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (82 answers)
+## Accepted now (327 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (2)
 
-- Marie Curie — Curie | Madame Curie | Marie Skłodowska-Curie
-- Ada Lovelace — Lovelace | Augusta Ada King
+- Marie Curie — Curie | Madame Curie | Marie Skłodowska-Curie | Marie Currie | Maria Skłodowska | Marie Sklodowska | Mme Curie | Marie Curry
+- Ada Lovelace — Lovelace | Augusta Ada King | Ada Byron | Countess of Lovelace | Ada King | Lady Lovelace
 
-### Tier 2: common (30)
+### Tier 2: common (234)
 
-- Rosalind Franklin — Franklin
-- Jane Goodall — Goodall
-- Florence Nightingale — Nightingale
-- Katherine Johnson
-- Grace Hopper — Admiral Grace Hopper
-- Hedy Lamarr — Lamarr
-- Rachel Carson — Carson
+- Rosalind Franklin — Franklin | Rosalind Frankin | Rosaline Franklin
+- Jane Goodall — Goodall | Dame Jane Goodall | Jane Goodal
+- Florence Nightingale — Nightingale | Lady with the Lamp | Florence Nightengale
+- Katherine Johnson — Katherine Johnston | Katharine Johnson | Katherine Goble
+- Grace Hopper — Admiral Grace Hopper | Grace Murray Hopper | Amazing Grace | Rear Admiral Grace Hopper
+- Hedy Lamarr — Lamarr | Hedy Lamar | Hedwig Kiesler
+- Rachel Carson — Carson | Rachael Carson
 - Mary Anning — Anning
-- Lise Meitner — Meitner
-- Emmy Noether — Noether
-- Dorothy Hodgkin — Dorothy Crowfoot Hodgkin
+- Lise Meitner — Meitner | Lisa Meitner
+- Emmy Noether — Noether | Emmy Nöther | Amalie Noether
+- Dorothy Hodgkin — Dorothy Crowfoot Hodgkin | Hodgkin
 - Barbara McClintock — McClintock
 - Jennifer Doudna — Doudna
-- Valentina Tereshkova — Tereshkova
-- Sally Ride — Ride
+- Valentina Tereshkova — Tereshkova | Valentina Tereshkova cosmonaut
+- Sally Ride — Ride | Sally Kristen Ride
 - Mae Jemison — Jemison
-- Dian Fossey — Fossey
+- Dian Fossey — Fossey | Diane Fossey
 - Henrietta Swan Leavitt — Henrietta Leavitt | Leavitt
-- Caroline Herschel
+- Caroline Herschel — Caroline Hershel
 - Cecilia Payne — Cecilia Payne-Gaposchkin
 - Vera Rubin — Rubin
 - Jocelyn Bell Burnell — Jocelyn Bell
-- Chien-Shiung Wu — C. S. Wu
-- Gertrude Elion — Elion
+- Chien-Shiung Wu — C. S. Wu | Wu Chien-Shiung | Madame Wu
+- Gertrude Elion — Elion | Trudy Elion | Gertrude B. Elion
 - Tu Youyou
-- Elizabeth Blackburn — Blackburn
-- Fiona Wood
-- Katalin Karikó — Kariko
+- Elizabeth Blackburn — Blackburn | Liz Blackburn
+- Fiona Wood — Dr Fiona Wood | Spray-on skin
+- Katalin Karikó — Kariko | Kati Kariko
 - Emmanuelle Charpentier — Charpentier
 - Donna Strickland — Strickland
+- Margaret Mead
+- Jane Cooke Wright
+- Elizabeth Fulhame
+- Margaret Burbidge
+- Beatrice Tinsley
+- Vera Gede
+- Jane Marcet
+- Marie-Anne Paulze Lavoisier — Marie-Anne Lavoisier
+- Anna Atkins
+- Marianne North
+- Maria Sibylla Merian — Merian
+- Mary Leakey
+- Lynn Margulis
+- Esther Lederberg
+- Rosalyn Yalow — Rosalyn Sussman Yalow
+- May-Britt Moser
+- Ada Yonath
+- Carol Greider
+- Linda Buck
+- Christiane Nüsslein-Volhard
+- Frances Arnold
+- Anne L'Huillier — Anne L'Huiller
+- Claudia Goldin
+- Elinor Ostrom
+- Esther Duflo
+- Wangari Maathai
+- Jane Lubchenco
+- Sylvia Earle
+- Eugenie Clark — Shark Lady
+- Biruté Galdikas
+- Cynthia Moss
+- Joy Adamson
+- Louise Leakey
+- Meave Leakey
+- Ruth Benedict
+- Marie Stopes
+- Sophia Jex-Blake
+- Constance Stone
+- Lilian Cooper
+- Dame Jean Macnamara — Jean Macnamara
+- Elizabeth Kenny — Sister Kenny
+- Isobel Bennett
+- Georgina Sweet
+- Ida Brown
+- Dorothy Hill
+- Pauline Ladiges
+- Nancy Millis
+- Marilyn Renfree
+- Emma Johnston
+- Tanya Monro
+- Lisa Harvey-Smith
+- Veena Sahajwalla
+- Cathy Foley
+- Amanda Barnard
+- Jenny Graves — Jennifer Graves
+- Ingrid Scheffer
+- Ruth Bishop
+- Frances Separovic
+- Nancy Grace Roman
+- Jill Tarter
+- Carolyn Porco
+- Carolyn Shoemaker
+- Annie Easley
+- Christine Darden
+- Mary Golda Ross
+- Valerie Thomas
+- Radia Perlman
+- Frances Allen — Fran Allen
+- Barbara Liskov
+- Adele Goldberg
+- Shafi Goldwasser
+- Jean Bartik — Betty Jean Jennings
+- Kathleen Booth
+- Mary Kenneth Keller
+- Karen Spärck Jones
+- Evelyn Boyd Granville
+- Joan Feynman
+- Hertha Ayrton
+- Madam C. J. Walker
+- Aglaonice
+- Trotula — Trota of Salerno
+- Merit-Ptah
+- Tapputi
+- En Hedu'anna
+- Maria the Jewess — Mary the Jewess
+- Theano
+- Fatima al-Fihri
+- Laura Bassi
+- Maria Winkelmann
+- Elena Cornaro Piscopia
+- Mary Agnes Chase
+- Florence Bascom
+- Alice Hamilton
+- Florence Sabin
+- Mary Putnam Jacobi
+- Rebecca Lee Crumpler
+- Mary Edwards Walker
+- Antonia Novello
+- Helen Taussig
+- Leta Hollingworth
+- Mamie Phipps Clark
+- Mary Whiton Calkins
+- Margaret Floy Washburn
+- Karen Horney
+- Anna Freud
+- Melanie Klein
+- Mary Ainsworth
+- Elisabeth Kübler-Ross
+- Virginia Johnson
+- Jane Wright
+- Antonia Maury
+- Annie Maunder
+- Margaret Lindsay Huggins
+- Agnes Clerke
+- Mary Proctor
+- Maria Cunitz
+- Elisabeth Hevelius
+- Hu Hesheng
+- Xie Xide
+- Tessy Thomas
+- Asima Chatterjee
+- Janaki Ammal — E. K. Janaki Ammal
+- Anandibai Joshi
+- Kamala Sohonie
+- Gagandeep Kang
+- Shakuntala Devi
+- Ritu Karidhal
+- Rana el Kaliouby
+- Samira Moussa
+- Hannah Fry
+- Sara Seager
+- Maggie Aderin-Pocock
+- Alice Roberts
+- Jo Dunkley
+- Sabine Hossenfelder
+- Lisa Randall
+- Janna Levin
+- Katie Bouman — Katherine Bouman
+- Tabetha Boyajian — Tabby's star
+- Natalie Batalha
+- Heidi Hammel
+- Margaret Geller
+- Sandra Faber
+- Wendy Freedman
+- Frances Kelsey
+- Dorothy Horstmann
+- Isabel Morgan
+- Pearl Kendrick
+- Grace Eldering
+- June Almeida
+- Sarah Gilbert — Dame Sarah Gilbert
+- Kizzmekia Corbett
+- Özlem Türeci
+- Carolyn Bertozzi
+- Marie Maynard Daly
+- Marguerite Perey
+- Harriet Brooks
+- Ida Noddack
+- Clara Immerwahr
+- Agnes Pockels
+- Edith Humphrey
+- Martha Chase
+- Mary-Claire King
+- Janet Rowley
+- Elizabeth Stern
+- Rachel Fuller Brown
+- Elizabeth Lee Hazen
+- Mary Sherman Morgan
+- Yvonne Brill
+- Edith Flanigen
+- Ellen Swallow Richards
+- Emily Roebling
+- Beatrice Shilling
+- Henrietta Vansittart
+- Sarah Guppy
+- Elsie Eaves
+- Kate Gleason
+- Olive Dennis
+- Mária Telkes
+- Dorothy Garrod
+- Gertrude Caton-Thompson
+- Kathleen Kenyon
+- Zelia Nuttall
+- Joy Buolamwini
+- Timnit Gebru
+- Daphne Koller
+- Cynthia Breazeal
+- Ayanna Howard
+- Regina Barzilay
+- Kathleen Antonelli
+- Ruth Teitelbaum
+- Marlyn Meltzer
+- Frances Spence
+- Betty Holberton
+- Lynn Conway
+- Sophie Wilson
+- Mary Lee Woods
+- Stephanie Shirley — Dame Stephanie Shirley
+- Wendy Hall
+- Sue Black
+- Virginia Henderson
+- Florence Wald
+- Cicely Saunders
+- Mary Breckinridge# Widened 29 Nov 2026
 
-### Tier 3: known to fans (49)
+### Tier 3: known to fans (90)
 
 - Andrea Ghez — Ghez
-- Maryam Mirzakhani — Mirzakhani
+- Maryam Mirzakhani — Mirzakhani | Maryam Mirzakani
 - Hypatia
 - Sophie Germain — Germain
 - Mary Somerville — Somerville
-- Irène Joliot-Curie
-- Gerty Cori — Cori
-- Rita Levi-Montalcini
+- Irène Joliot-Curie — Irene Curie
+- Gerty Cori — Cori | Gerty Theresa Cori
+- Rita Levi-Montalcini — Levi-Montalcini
 - Françoise Barré-Sinoussi — Barre-Sinoussi
-- Margaret Hamilton
-- Dorothy Vaughan
+- Margaret Hamilton — Margaret Hamilton NASA
+- Dorothy Vaughan — Dorothy Vaughn
 - Mary Jackson
 - Elizabeth Garrett Anderson
-- Elizabeth Blackwell
+- Elizabeth Blackwell — Dr Elizabeth Blackwell
 - Mary Seacole — Seacole
 - Nettie Stevens
 - Annie Jump Cannon
@@ -78,7 +282,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Peggy Whitson
 - Eileen Collins
 - Shirley Ann Jackson
-- Temple Grandin — Grandin
+- Temple Grandin — Grandin | Mary Temple Grandin
 - Gladys West
 - Rosalind Picard
 - Fei-Fei Li
@@ -90,15 +294,56 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Patricia Bath
 - Virginia Apgar — Apgar score
 - Hildegard of Bingen
-- Émilie du Châtelet
+- Émilie du Châtelet — Du Chatelet
 - Maria Gaetana Agnesi — Agnesi
-- Sofia Kovalevskaya — Kovalevskaya
+- Sofia Kovalevskaya — Kovalevskaya | Sofya Kovalevskaya | Sonya Kovalevsky
 - Mary Cartwright
 - Karen Uhlenbeck
 - Hattie Alexander
 - Alice Ball
 - Lillian Gilbreth
 - Edith Clarke
+- Hilde Mangold
+- Kalpana Chawla
+- Sunita Williams
+- Christina Koch
+- Jessica Meir
+- Kathryn Sullivan
+- Shannon Lucid
+- Judith Resnik
+- Helen Sharman
+- Samantha Cristoforetti
+- Chiaki Mukai
+- Svetlana Savitskaya
+- Stephanie Wilson
+- Tracy Caldwell Dyson
+- Anne McClain
+- Jessica Watkins
+- Kayla Barron
+- Wang Yaping
+- Liu Yang
+- Mary Anderson
+- Margaret Knight
+- Josephine Cochrane
+- Marion Donovan
+- Bette Nesmith Graham
+- Beulah Louise Henry
+- Martha Coston
+- Tabitha Babbitt
+- Sarah Boone
+- Edith Cavell
+- Clara Barton
+- Dorothea Dix
+- Clara Maass
+- Lillian Wald
+- Linda Richards
+- Mary Eliza Mahoney
+- Lucy Osburn
+- Vivian Bullwinkel
+- Helen Caldicott
+- Ruth Sanger
+- Tessa Wheeler
+- Emily Calandrelli
 
 ### Tier 6: rare jackpots (1)
 

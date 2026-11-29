@@ -6,15 +6,15 @@ Rules: Any chain of supermarkets or grocery stores, past or present, anywhere in
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (297 answers)
+## Accepted now (357 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (12)
 
-- Woolworths — Woolies | Woolworths Supermarkets | Woollies | Woolworth | Woolworths Metro | Countdown
+- Woolworths — Woolies | Woolworths Supermarkets | Woollies | Woolworth | Woolworths Metro | Countdown | Woolys | Wollies | Woolwoths | Woolworths NZ
 - Coles — Coles Supermarkets | Coles Express | Coles Local | Coles Myer | G J Coles
-- Aldi — Aldi Sud | Aldi Nord
+- Aldi — Aldi Sud | Aldi Nord | Hofer
 - IGA
 - Independent Grocers — Independent Grocers of Australia
 - Supa IGA — IGA Xpress
@@ -28,7 +28,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 ### Tier 2: common (21)
 
 - Sainsbury's — Sainsbury | J Sainsbury
-- Lidl
+- Lidl — Liddle
 - Harris Farm — Harris Farm Markets | Harris Farms
 - Foodworks
 - Drakes — Drakes Supermarkets | Drakes Supermarket
@@ -160,7 +160,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Eagle Food Centers
 - Kash n' Karry
 
-### Tier 4: obscure (154)
+### Tier 4: obscure (214)
 
 - Kroger
 - Ralphs
@@ -316,6 +316,66 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Centra
 - Musgrave
 - Tesco Ireland
+- Biedronka
+- Żabka
+- Lewiatan
+- Dino
+- Billa
+- Interspar Austria
+- ICA
+- Willys
+- Hemköp
+- Rimi
+- Maxima
+- Prisma
+- K-Citymarket — K-Market | K-Supermarket
+- S-Market
+- Rema 1000
+- Bunnpris
+- Meny
+- Føtex
+- Bilka
+- Pingo Doce
+- Continente
+- Sklavenitis
+- AB Vassilopoulos
+- BIM
+- A101
+- ŞOK — Sok Market
+- Magnit
+- Pyaterochka
+- Perekrestok
+- Mega Image
+- Profi
+- Lidl Ireland
+- Soriana
+- Chedraui
+- Bodega Aurrera
+- OXXO
+- Pão de Açúcar
+- Assaí
+- Atacadão
+- Coto
+- Disco
+- Líder
+- Unimarc
+- Tottus
+- Plaza Vea
+- Wong
+- Hema — Freshippo
+- Yonghui
+- RT-Mart
+- CR Vanguard
+- Star Bazaar
+- Naivas
+- Quickmart
+- Choppies
+- Othaim — Abdullah Al Othaim
+- Union Coop
+- Fresh Choice
+- Super Value
+- NQR — Not Quite Right
+- Cheaper Buy Miles
 
 ### Tier 6: rare jackpots (2)
 

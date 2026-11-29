@@ -13,27 +13,49 @@
     "Amazon Prime",
     "Prime",
     "Amazon Australia",
-    "Amazn"
+    "Amazn",
+    "Amazon.co.uk",
+    "Amazon UK",
+    "Amazon.de",
+    "Amazon app",
+    "Amazon Marketplace",
+    "Amazone",
+    "Amazom"
    ],
    "tier": 1
   },
   {
    "answer": "eBay",
+   "aliases": [
+    "eBay.com.au",
+    "eBay Australia",
+    "Ebay app"
+   ],
    "tier": 1
   },
   {
    "answer": "Temu",
+   "aliases": [
+    "Temu app",
+    "Temmu"
+   ],
    "tier": 1
   },
   {
    "answer": "Shein",
    "aliases": [
-    "Sheen"
+    "Sheen",
+    "Shien",
+    "Shein app"
    ],
    "tier": 1
   },
   {
    "answer": "Etsy",
+   "aliases": [
+    "Etsy.com",
+    "Etsey"
+   ],
    "tier": 1
   },
   {
@@ -49,7 +71,9 @@
    "aliases": [
     "Marketplace",
     "FB Marketplace",
-    "Meta Marketplace"
+    "Meta Marketplace",
+    "Facebook",
+    "FB"
    ],
    "tier": 1
   },
@@ -59,6 +83,9 @@
   },
   {
    "answer": "AliExpress",
+   "aliases": [
+    "Aliexpres"
+   ],
    "tier": 2
   },
   {
@@ -102,6 +129,9 @@
   },
   {
    "answer": "ASOS",
+   "aliases": [
+    "As Seen On Screen"
+   ],
    "tier": 2
   },
   {
@@ -115,7 +145,8 @@
    "answer": "Kogan",
    "aliases": [
     "Kogan.com",
-    "Dick Smith online"
+    "Dick Smith online",
+    "Kogan Australia"
    ],
    "tier": 2
   },
@@ -213,15 +244,24 @@
   },
   {
    "answer": "Woolies online",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Woolies"
+   ]
   },
   {
    "answer": "Coles app",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Coles"
+   ]
   },
   {
    "answer": "Woolworths app",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Woolworths"
+   ]
   },
   {
    "answer": "Ocado",
@@ -245,11 +285,17 @@
   },
   {
    "answer": "Tesco online",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Tesco"
+   ]
   },
   {
    "answer": "Sainsbury's online",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Sainsbury's"
+   ]
   },
   {
    "answer": "Walmart online",
@@ -440,31 +486,52 @@
   },
   {
    "answer": "Costco online",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Costco"
+   ]
   },
   {
    "answer": "Kmart online",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Kmart"
+   ]
   },
   {
    "answer": "Big W online",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Big W"
+   ]
   },
   {
    "answer": "JB Hi-Fi online",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "JB Hi-Fi"
+   ]
   },
   {
    "answer": "Harvey Norman online",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Harvey Norman"
+   ]
   },
   {
    "answer": "Officeworks online",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Officeworks"
+   ]
   },
   {
    "answer": "Bunnings online",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Bunnings"
+   ]
   },
   {
    "answer": "Myer online",
@@ -515,7 +582,10 @@
   },
   {
    "answer": "Ikea online",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Ikea"
+   ]
   },
   {
    "answer": "Made.com",
@@ -531,7 +601,10 @@
   },
   {
    "answer": "Adairs online",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Adairs"
+   ]
   },
   {
    "answer": "Newegg",
@@ -875,7 +948,10 @@
   },
   {
    "answer": "The Warehouse online",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "The Warehouse"
+   ]
   },
   {
    "answer": "Mighty Ape",
@@ -883,7 +959,10 @@
   },
   {
    "answer": "Cotton On online",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Cotton On"
+   ]
   },
   {
    "answer": "Glue Store",
@@ -950,19 +1029,31 @@
   },
   {
    "answer": "Zara online",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Zara"
+   ]
   },
   {
    "answer": "H&M online",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "H&M"
+   ]
   },
   {
    "answer": "Uniqlo online",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Uniqlo"
+   ]
   },
   {
    "answer": "Gap online",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Gap"
+   ]
   },
   {
    "answer": "Nordstrom",
@@ -1026,7 +1117,10 @@
   },
   {
    "answer": "Priceline online",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Priceline"
+   ]
   },
   {
    "answer": "Chemist Warehouse online",
@@ -1485,7 +1579,10 @@
   },
   {
    "answer": "Petbarn online",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Petbarn"
+   ]
   },
   {
    "answer": "PetCircle",
@@ -1510,7 +1607,10 @@
   },
   {
    "answer": "Dan Murphy's online",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Dan Murphy's"
+   ]
   },
   {
    "answer": "Vinomofo",
@@ -1530,11 +1630,17 @@
   },
   {
    "answer": "Liquorland online",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Liquorland"
+   ]
   },
   {
    "answer": "BWS online",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "BWS"
+   ]
   },
   {
    "answer": "Boozebud",
@@ -1599,6 +1705,9 @@
   {
    "answer": "Afterpay app",
    "tier": 3,
+   "aliases": [
+    "Afterpay"
+   ],
    "lenient": [
     {
      "line": "A shopping app built on paying or saving. The deep lets it through."
@@ -1608,6 +1717,9 @@
   {
    "answer": "Klarna app",
    "tier": 3,
+   "aliases": [
+    "Klarna"
+   ],
    "lenient": [
     {
      "line": "A shopping app built on paying or saving. The deep lets it through."
@@ -1617,6 +1729,9 @@
   {
    "answer": "Zip app",
    "tier": 3,
+   "aliases": [
+    "Zip"
+   ],
    "lenient": [
     {
      "line": "A shopping app built on paying or saving. The deep lets it through."
@@ -1992,6 +2107,1282 @@
    ],
    "tier": 6,
    "lore": "In 1984 Jane Snowball, 72, ordered margarine, eggs and cornflakes from Tesco in Gateshead using Michael Aldrich's TV and phone-line system: an early online shop."
+  },
+  {
+   "answer": "Mercado Livre",
+   "tier": 3
+  },
+  {
+   "answer": "Daraz",
+   "tier": 3
+  },
+  {
+   "answer": "Jiji",
+   "tier": 3
+  },
+  {
+   "answer": "Kilimall",
+   "tier": 3
+  },
+  {
+   "answer": "Bidorbuy",
+   "tier": 3
+  },
+  {
+   "answer": "Superbalist",
+   "tier": 3
+  },
+  {
+   "answer": "Zando",
+   "tier": 3
+  },
+  {
+   "answer": "Souq",
+   "tier": 3,
+   "aliases": [
+    "Souq.com"
+   ]
+  },
+  {
+   "answer": "Ounass",
+   "tier": 3
+  },
+  {
+   "answer": "Sivvi",
+   "tier": 3
+  },
+  {
+   "answer": "Talabat",
+   "tier": 3
+  },
+  {
+   "answer": "Careem",
+   "tier": 3
+  },
+  {
+   "answer": "Getir",
+   "tier": 3
+  },
+  {
+   "answer": "Gorillas",
+   "tier": 3
+  },
+  {
+   "answer": "Flink",
+   "tier": 3
+  },
+  {
+   "answer": "Jokr",
+   "tier": 3
+  },
+  {
+   "answer": "Zepto",
+   "tier": 3
+  },
+  {
+   "answer": "Blinkit",
+   "tier": 3,
+   "aliases": [
+    "Grofers"
+   ]
+  },
+  {
+   "answer": "BigBasket",
+   "tier": 3
+  },
+  {
+   "answer": "Swiggy Instamart",
+   "tier": 3,
+   "aliases": [
+    "Instamart"
+   ]
+  },
+  {
+   "answer": "JioMart",
+   "tier": 3
+  },
+  {
+   "answer": "Paytm Mall",
+   "tier": 3,
+   "aliases": [
+    "Paytm"
+   ]
+  },
+  {
+   "answer": "Reliance Digital",
+   "tier": 3
+  },
+  {
+   "answer": "Croma",
+   "tier": 3
+  },
+  {
+   "answer": "Purplle",
+   "tier": 3
+  },
+  {
+   "answer": "FirstCry",
+   "tier": 3
+  },
+  {
+   "answer": "Lenskart",
+   "tier": 3
+  },
+  {
+   "answer": "Pepperfry",
+   "tier": 3
+  },
+  {
+   "answer": "Urban Ladder",
+   "tier": 3
+  },
+  {
+   "answer": "Nykaa Fashion",
+   "tier": 3
+  },
+  {
+   "answer": "Shopclues",
+   "tier": 3
+  },
+  {
+   "answer": "Club Factory",
+   "tier": 3
+  },
+  {
+   "answer": "Vipshop",
+   "tier": 3
+  },
+  {
+   "answer": "Suning",
+   "tier": 3
+  },
+  {
+   "answer": "Dangdang",
+   "tier": 3
+  },
+  {
+   "answer": "Xianyu",
+   "tier": 3
+  },
+  {
+   "answer": "Meituan",
+   "tier": 3
+  },
+  {
+   "answer": "Ele.me",
+   "tier": 3
+  },
+  {
+   "answer": "Kakao Shopping",
+   "tier": 3
+  },
+  {
+   "answer": "Musinsa",
+   "tier": 3
+  },
+  {
+   "answer": "SSG",
+   "tier": 3
+  },
+  {
+   "answer": "Lotte On",
+   "tier": 3,
+   "aliases": [
+    "Lotte"
+   ]
+  },
+  {
+   "answer": "Qoo10",
+   "tier": 3
+  },
+  {
+   "answer": "Zalora",
+   "tier": 3
+  },
+  {
+   "answer": "Tiki",
+   "tier": 3
+  },
+  {
+   "answer": "Sendo",
+   "tier": 3
+  },
+  {
+   "answer": "Yahoo! Japan",
+   "tier": 3
+  },
+  {
+   "answer": "Amazon.in",
+   "tier": 3,
+   "aliases": [
+    "Amazon India"
+   ]
+  },
+  {
+   "answer": "Joom",
+   "tier": 3
+  },
+  {
+   "answer": "DHgate",
+   "tier": 3
+  },
+  {
+   "answer": "Banggood",
+   "tier": 3
+  },
+  {
+   "answer": "Gearbest",
+   "tier": 3
+  },
+  {
+   "answer": "LightInTheBox",
+   "tier": 3
+  },
+  {
+   "answer": "Cettire",
+   "tier": 3
+  },
+  {
+   "answer": "MyDeal",
+   "tier": 3
+  },
+  {
+   "answer": "Bing Lee",
+   "tier": 3
+  },
+  {
+   "answer": "The Good Guys",
+   "tier": 3
+  },
+  {
+   "answer": "Appliances Online",
+   "tier": 3
+  },
+  {
+   "answer": "Dymocks",
+   "tier": 3,
+   "aliases": [
+    "Dymocks online"
+   ]
+  },
+  {
+   "answer": "QBD",
+   "tier": 3,
+   "aliases": [
+    "QBD Books"
+   ]
+  },
+  {
+   "answer": "Angus & Robertson",
+   "tier": 3
+  },
+  {
+   "answer": "Readings",
+   "tier": 3
+  },
+  {
+   "answer": "Waterstones",
+   "tier": 3
+  },
+  {
+   "answer": "Barnes & Noble",
+   "tier": 3
+  },
+  {
+   "answer": "Blackwell's",
+   "tier": 3
+  },
+  {
+   "answer": "Foyles",
+   "tier": 3
+  },
+  {
+   "answer": "Bookshop.org",
+   "tier": 3
+  },
+  {
+   "answer": "Wordery",
+   "tier": 3
+  },
+  {
+   "answer": "Better World Books",
+   "tier": 3
+  },
+  {
+   "answer": "ThriftBooks",
+   "tier": 3
+  },
+  {
+   "answer": "Powell's",
+   "tier": 3
+  },
+  {
+   "answer": "Chegg",
+   "tier": 3
+  },
+  {
+   "answer": "Scribd",
+   "tier": 3
+  },
+  {
+   "answer": "Kobo",
+   "tier": 3,
+   "aliases": [
+    "Rakuten Kobo"
+   ]
+  },
+  {
+   "answer": "Apple Books",
+   "tier": 3
+  },
+  {
+   "answer": "Google Play Books",
+   "tier": 3
+  },
+  {
+   "answer": "Priceline Pharmacy",
+   "tier": 3
+  },
+  {
+   "answer": "Amcal",
+   "tier": 3
+  },
+  {
+   "answer": "TerryWhite Chemmart",
+   "tier": 3,
+   "aliases": [
+    "Terry White"
+   ]
+  },
+  {
+   "answer": "Pharmacy Online",
+   "tier": 3
+  },
+  {
+   "answer": "Pharmacy4Less",
+   "tier": 3
+  },
+  {
+   "answer": "Mr Vitamins",
+   "tier": 3
+  },
+  {
+   "answer": "Myprotein",
+   "tier": 3
+  },
+  {
+   "answer": "Gymshark online",
+   "tier": 3
+  },
+  {
+   "answer": "Lululemon online",
+   "tier": 3
+  },
+  {
+   "answer": "Nike app",
+   "tier": 3,
+   "aliases": [
+    "Nike online",
+    "Nike.com"
+   ]
+  },
+  {
+   "answer": "Adidas online",
+   "tier": 3,
+   "aliases": [
+    "Adidas app"
+   ]
+  },
+  {
+   "answer": "JD Sports online",
+   "tier": 3
+  },
+  {
+   "answer": "Foot Locker online",
+   "tier": 3
+  },
+  {
+   "answer": "Platypus online",
+   "tier": 3
+  },
+  {
+   "answer": "Hype DC online",
+   "tier": 3
+  },
+  {
+   "answer": "Rebel online",
+   "tier": 3,
+   "aliases": [
+    "Rebel Sport online"
+   ]
+  },
+  {
+   "answer": "Anaconda online",
+   "tier": 3
+  },
+  {
+   "answer": "BCF",
+   "tier": 3
+  },
+  {
+   "answer": "Kathmandu online",
+   "tier": 3
+  },
+  {
+   "answer": "Macpac online",
+   "tier": 3
+  },
+  {
+   "answer": "Wild Earth",
+   "tier": 3
+  },
+  {
+   "answer": "Snowys",
+   "tier": 3
+  },
+  {
+   "answer": "Paddy Pallin online",
+   "tier": 3
+  },
+  {
+   "answer": "Supercheap Auto",
+   "tier": 3
+  },
+  {
+   "answer": "Repco",
+   "tier": 3
+  },
+  {
+   "answer": "Autobarn",
+   "tier": 3
+  },
+  {
+   "answer": "Sparesbox",
+   "tier": 3
+  },
+  {
+   "answer": "Bike Exchange",
+   "tier": 3
+  },
+  {
+   "answer": "Wiggle",
+   "tier": 3
+  },
+  {
+   "answer": "Chain Reaction Cycles",
+   "tier": 3
+  },
+  {
+   "answer": "Pushys",
+   "tier": 3
+  },
+  {
+   "answer": "99 Bikes",
+   "tier": 3
+  },
+  {
+   "answer": "Torpedo7",
+   "tier": 3
+  },
+  {
+   "answer": "Rapha online",
+   "tier": 3
+  },
+  {
+   "answer": "Mountain Warehouse",
+   "tier": 3
+  },
+  {
+   "answer": "Decathlon online",
+   "tier": 3,
+   "aliases": [
+    "Decathlon"
+   ]
+  },
+  {
+   "answer": "Sportsgirl",
+   "tier": 3
+  },
+  {
+   "answer": "Sportscraft",
+   "tier": 3
+  },
+  {
+   "answer": "Country Road",
+   "tier": 3
+  },
+  {
+   "answer": "Witchery",
+   "tier": 3
+  },
+  {
+   "answer": "Seed",
+   "tier": 3,
+   "aliases": [
+    "Seed Heritage"
+   ]
+  },
+  {
+   "answer": "Mimco",
+   "tier": 3
+  },
+  {
+   "answer": "Trenery",
+   "tier": 3
+  },
+  {
+   "answer": "Politix",
+   "tier": 3
+  },
+  {
+   "answer": "Cue",
+   "tier": 3
+  },
+  {
+   "answer": "Forever New",
+   "tier": 3
+  },
+  {
+   "answer": "Portmans",
+   "tier": 3
+  },
+  {
+   "answer": "Dotti",
+   "tier": 3
+  },
+  {
+   "answer": "Jay Jays",
+   "tier": 3
+  },
+  {
+   "answer": "Ally Fashion",
+   "tier": 3
+  },
+  {
+   "answer": "Valley Girl",
+   "tier": 3
+  },
+  {
+   "answer": "Supré",
+   "tier": 3
+  },
+  {
+   "answer": "Factorie",
+   "tier": 3
+  },
+  {
+   "answer": "Universal Store",
+   "tier": 3
+  },
+  {
+   "answer": "Peter Alexander",
+   "tier": 3
+  },
+  {
+   "answer": "Bras N Things",
+   "tier": 3
+  },
+  {
+   "answer": "Honey Birdette",
+   "tier": 3
+  },
+  {
+   "answer": "Lorna Jane",
+   "tier": 3
+  },
+  {
+   "answer": "Showroom",
+   "tier": 3
+  },
+  {
+   "answer": "Marcs",
+   "tier": 3
+  },
+  {
+   "answer": "General Pants",
+   "tier": 3
+  },
+  {
+   "answer": "Culture Kings",
+   "tier": 3
+  },
+  {
+   "answer": "Stylerunner",
+   "tier": 3
+  },
+  {
+   "answer": "Fashion Bunker",
+   "tier": 3
+  },
+  {
+   "answer": "Strandbags",
+   "tier": 3
+  },
+  {
+   "answer": "Sunglass Hut",
+   "tier": 3
+  },
+  {
+   "answer": "Specsavers",
+   "tier": 3
+  },
+  {
+   "answer": "Bonds online",
+   "tier": 3
+  },
+  {
+   "answer": "Rivers",
+   "tier": 3,
+   "aliases": [
+    "Rivers online"
+   ]
+  },
+  {
+   "answer": "Katies",
+   "tier": 3
+  },
+  {
+   "answer": "Millers",
+   "tier": 3
+  },
+  {
+   "answer": "Noni B",
+   "tier": 3
+  },
+  {
+   "answer": "Autograph",
+   "tier": 3
+  },
+  {
+   "answer": "City Chic",
+   "tier": 3
+  },
+  {
+   "answer": "Birdsnest",
+   "tier": 3,
+   "aliases": [
+    "Birdsnest online"
+   ]
+  },
+  {
+   "answer": "Best & Less",
+   "tier": 3
+  },
+  {
+   "answer": "Spotlight",
+   "tier": 3
+  },
+  {
+   "answer": "Lincraft",
+   "tier": 3
+  },
+  {
+   "answer": "Typo",
+   "tier": 3
+  },
+  {
+   "answer": "Smiggle",
+   "tier": 3
+  },
+  {
+   "answer": "Kikki.K",
+   "tier": 3
+  },
+  {
+   "answer": "Daiso",
+   "tier": 3
+  },
+  {
+   "answer": "Miniso",
+   "tier": 3
+  },
+  {
+   "answer": "Mr Toys",
+   "tier": 3
+  },
+  {
+   "answer": "Toyworld",
+   "tier": 3
+  },
+  {
+   "answer": "Toys R Us",
+   "tier": 3
+  },
+  {
+   "answer": "Smyths",
+   "tier": 3
+  },
+  {
+   "answer": "Hamleys",
+   "tier": 3
+  },
+  {
+   "answer": "The Entertainer",
+   "tier": 3
+  },
+  {
+   "answer": "Lego",
+   "tier": 3,
+   "aliases": [
+    "Lego shop",
+    "LEGO.com"
+   ]
+  },
+  {
+   "answer": "EB Games",
+   "tier": 3,
+   "aliases": [
+    "EB"
+   ]
+  },
+  {
+   "answer": "Gamestop",
+   "tier": 3
+  },
+  {
+   "answer": "CEX",
+   "tier": 3
+  },
+  {
+   "answer": "Cash Converters",
+   "tier": 3,
+   "aliases": [
+    "Cash Converters online"
+   ]
+  },
+  {
+   "answer": "Vinnies online",
+   "tier": 3,
+   "aliases": [
+    "Vinnies"
+   ]
+  },
+  {
+   "answer": "Salvos online",
+   "tier": 3,
+   "aliases": [
+    "Salvos Stores"
+   ]
+  },
+  {
+   "answer": "Red Cross shop",
+   "tier": 3
+  },
+  {
+   "answer": "Oxfam online",
+   "tier": 3,
+   "aliases": [
+    "Oxfam shop"
+   ]
+  },
+  {
+   "answer": "Lifeline shop",
+   "tier": 3
+  },
+  {
+   "answer": "Amazon Prime Now",
+   "tier": 3,
+   "aliases": [
+    "Prime Now"
+   ]
+  },
+  {
+   "answer": "Amazon Pantry",
+   "tier": 3
+  },
+  {
+   "answer": "Harris Farm",
+   "tier": 3,
+   "aliases": [
+    "Harris Farm Markets",
+    "Harris Farm online"
+   ]
+  },
+  {
+   "answer": "IGA",
+   "tier": 3,
+   "aliases": [
+    "IGA online"
+   ]
+  },
+  {
+   "answer": "Aldi",
+   "tier": 3,
+   "aliases": [
+    "Aldi online"
+   ]
+  },
+  {
+   "answer": "Lidl",
+   "tier": 3,
+   "aliases": [
+    "Lidl online"
+   ]
+  },
+  {
+   "answer": "Foodland",
+   "tier": 3
+  },
+  {
+   "answer": "Drakes",
+   "tier": 3
+  },
+  {
+   "answer": "Romeo's",
+   "tier": 3
+  },
+  {
+   "answer": "Spudshed",
+   "tier": 3
+  },
+  {
+   "answer": "Asda",
+   "tier": 3,
+   "aliases": [
+    "Asda online"
+   ]
+  },
+  {
+   "answer": "Morrisons",
+   "tier": 3,
+   "aliases": [
+    "Morrisons online"
+   ]
+  },
+  {
+   "answer": "Waitrose",
+   "tier": 3,
+   "aliases": [
+    "Waitrose online"
+   ]
+  },
+  {
+   "answer": "Iceland",
+   "tier": 3,
+   "aliases": [
+    "Iceland online"
+   ]
+  },
+  {
+   "answer": "Co-op",
+   "tier": 3,
+   "aliases": [
+    "Co-op online"
+   ]
+  },
+  {
+   "answer": "M&S",
+   "tier": 3,
+   "aliases": [
+    "Marks & Spencer"
+   ]
+  },
+  {
+   "answer": "Kroger",
+   "tier": 3
+  },
+  {
+   "answer": "Safeway",
+   "tier": 3
+  },
+  {
+   "answer": "Albertsons",
+   "tier": 3
+  },
+  {
+   "answer": "Whole Foods",
+   "tier": 3,
+   "aliases": [
+    "Whole Foods Market"
+   ]
+  },
+  {
+   "answer": "Trader Joe's",
+   "tier": 3
+  },
+  {
+   "answer": "Publix",
+   "tier": 3
+  },
+  {
+   "answer": "H-E-B",
+   "tier": 3
+  },
+  {
+   "answer": "Wegmans",
+   "tier": 3
+  },
+  {
+   "answer": "Walgreens",
+   "tier": 3
+  },
+  {
+   "answer": "CVS",
+   "tier": 3
+  },
+  {
+   "answer": "Rite Aid",
+   "tier": 3
+  },
+  {
+   "answer": "Sam's Club",
+   "tier": 3
+  },
+  {
+   "answer": "BJ's",
+   "tier": 3
+  },
+  {
+   "answer": "Meijer",
+   "tier": 3
+  },
+  {
+   "answer": "Countdown",
+   "tier": 3,
+   "aliases": [
+    "Woolworths NZ"
+   ]
+  },
+  {
+   "answer": "New World",
+   "tier": 3,
+   "aliases": [
+    "New World NZ"
+   ]
+  },
+  {
+   "answer": "Pak'nSave",
+   "tier": 3
+  },
+  {
+   "answer": "FreshChoice",
+   "tier": 3
+  },
+  {
+   "answer": "Farro",
+   "tier": 3
+  },
+  {
+   "answer": "Supie",
+   "tier": 3
+  },
+  {
+   "answer": "Lumi",
+   "tier": 3
+  },
+  {
+   "answer": "Carrefour",
+   "tier": 3
+  },
+  {
+   "answer": "Auchan",
+   "tier": 3
+  },
+  {
+   "answer": "Leclerc",
+   "tier": 3
+  },
+  {
+   "answer": "Intermarché",
+   "tier": 3
+  },
+  {
+   "answer": "Monoprix",
+   "tier": 3
+  },
+  {
+   "answer": "Edeka",
+   "tier": 3
+  },
+  {
+   "answer": "Rewe",
+   "tier": 3
+  },
+  {
+   "answer": "Kaufland",
+   "tier": 3
+  },
+  {
+   "answer": "Mercadona",
+   "tier": 3
+  },
+  {
+   "answer": "Albert Heijn",
+   "tier": 3
+  },
+  {
+   "answer": "Jumbo",
+   "tier": 3
+  },
+  {
+   "answer": "Esselunga",
+   "tier": 3
+  },
+  {
+   "answer": "Migros",
+   "tier": 3
+  },
+  {
+   "answer": "Hemköp",
+   "tier": 3
+  },
+  {
+   "answer": "ICA",
+   "tier": 3
+  },
+  {
+   "answer": "Netto",
+   "tier": 3
+  },
+  {
+   "answer": "Rema 1000",
+   "tier": 3
+  },
+  {
+   "answer": "Biedronka",
+   "tier": 3
+  },
+  {
+   "answer": "Żabka",
+   "tier": 3
+  },
+  {
+   "answer": "Spar",
+   "tier": 3
+  },
+  {
+   "answer": "Hema",
+   "tier": 3,
+   "aliases": [
+    "Hema Fresh",
+    "Freshippo"
+   ]
+  },
+  {
+   "answer": "Grab Mart",
+   "tier": 3
+  },
+  {
+   "answer": "Gojek",
+   "tier": 3,
+   "aliases": [
+    "GoMart"
+   ]
+  },
+  {
+   "answer": "Shopee Food",
+   "tier": 3
+  },
+  {
+   "answer": "Tesco Lotus",
+   "tier": 3,
+   "aliases": [
+    "Lotus's"
+   ]
+  },
+  {
+   "answer": "FairPrice",
+   "tier": 3,
+   "aliases": [
+    "NTUC FairPrice"
+   ]
+  },
+  {
+   "answer": "RedMart",
+   "tier": 3
+  },
+  {
+   "answer": "Cold Storage",
+   "tier": 3
+  },
+  {
+   "answer": "Giant",
+   "tier": 3
+  },
+  {
+   "answer": "AEON",
+   "tier": 3
+  },
+  {
+   "answer": "Seiyu",
+   "tier": 3
+  },
+  {
+   "answer": "Ito-Yokado",
+   "tier": 3
+  },
+  {
+   "answer": "Coupang Eats",
+   "tier": 3
+  },
+  {
+   "answer": "Baemin",
+   "tier": 3,
+   "aliases": [
+    "Baedal Minjok"
+   ]
+  },
+  {
+   "answer": "Carsguide",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not quite a shop, but money changes hands there. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Drive.com.au",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not quite a shop, but money changes hands there. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Patreon",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not quite a shop, but money changes hands there. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Ko-fi",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not quite a shop, but money changes hands there. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Eventbrite",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not quite a shop, but money changes hands there. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Ticketek",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not quite a shop, but money changes hands there. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Ticketmaster",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not quite a shop, but money changes hands there. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Moshtix",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not quite a shop, but money changes hands there. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Oztix",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not quite a shop, but money changes hands there. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "StubHub",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not quite a shop, but money changes hands there. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Viagogo",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not quite a shop, but money changes hands there. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Airtasker",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not quite a shop, but money changes hands there. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Fiverr",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not quite a shop, but money changes hands there. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Upwork",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not quite a shop, but money changes hands there. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Freelancer",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not quite a shop, but money changes hands there. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Hey You",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not quite a shop, but money changes hands there. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Mr Yum",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not quite a shop, but money changes hands there. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Me&u",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not quite a shop, but money changes hands there. The deep counts it."
+    }
+   ]
   }
  ],
  "traps": [

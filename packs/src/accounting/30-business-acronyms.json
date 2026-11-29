@@ -8,21 +8,26 @@
   {
    "answer": "CEO",
    "aliases": [
-    "Chief Executive Officer"
+    "Chief Executive Officer",
+    "Chief exec",
+    "Chief executive"
    ],
    "tier": 1
   },
   {
    "answer": "ASAP",
    "aliases": [
-    "As soon as possible"
+    "As soon as possible",
+    "As soon as possible please"
    ],
    "tier": 1
   },
   {
    "answer": "HR",
    "aliases": [
-    "Human resources"
+    "Human resources",
+    "Human Resources department",
+    "People and culture"
    ],
    "tier": 1
   },
@@ -115,7 +120,9 @@
   {
    "answer": "IPO",
    "aliases": [
-    "Initial public offering"
+    "Initial public offering",
+    "Float",
+    "Initial public offer"
    ],
    "tier": 2
   },
@@ -189,7 +196,8 @@
   {
    "answer": "EOD",
    "aliases": [
-    "End of day"
+    "End of day",
+    "End of business"
    ],
    "tier": 2
   },
@@ -203,7 +211,9 @@
   {
    "answer": "OOO",
    "aliases": [
-    "Out of office"
+    "Out of office",
+    "OOTO",
+    "Out of the office"
    ],
    "tier": 2
   },
@@ -231,12 +241,17 @@
   {
    "answer": "ETA",
    "aliases": [
-    "Estimated time of arrival"
+    "Estimated time of arrival",
+    "Expected time of arrival"
    ],
    "tier": 2
   },
   {
    "answer": "RSVP",
+   "aliases": [
+    "Répondez s'il vous plaît",
+    "Please reply"
+   ],
    "tier": 2
   },
   {
@@ -270,16 +285,26 @@
   {
    "answer": "P&L",
    "aliases": [
-    "Profit and loss"
+    "Profit and loss",
+    "Profit and loss statement",
+    "PnL"
    ],
    "tier": 3
   },
   {
    "answer": "EBITDA",
+   "aliases": [
+    "Earnings before interest, taxes, depreciation and amortisation",
+    "Earnings before interest tax depreciation and amortization"
+   ],
    "tier": 3
   },
   {
    "answer": "EBIT",
+   "aliases": [
+    "Earnings before interest and tax",
+    "Earnings before interest and taxes"
+   ],
    "tier": 3
   },
   {
@@ -313,12 +338,17 @@
   },
   {
    "answer": "CAGR",
+   "aliases": [
+    "Compound annual growth rate"
+   ],
    "tier": 3
   },
   {
    "answer": "YoY",
    "aliases": [
-    "Year on year"
+    "Year on year",
+    "Y/Y",
+    "Year over year"
    ],
    "tier": 3
   },
@@ -338,6 +368,9 @@
   },
   {
    "answer": "MTD",
+   "aliases": [
+    "Month to date"
+   ],
    "tier": 3
   },
   {
@@ -366,14 +399,16 @@
   {
    "answer": "SWOT",
    "aliases": [
-    "SWOT analysis"
+    "SWOT analysis",
+    "Strengths weaknesses opportunities threats"
    ],
    "tier": 3
   },
   {
    "answer": "SMART",
    "aliases": [
-    "SMART goals"
+    "SMART goals",
+    "Specific measurable achievable relevant time-bound"
    ],
    "tier": 3
   },
@@ -418,7 +453,11 @@
    "answer": "SME",
    "aliases": [
     "SMEs",
-    "Small and medium enterprises"
+    "Small and medium enterprises",
+    "Small to medium enterprise",
+    "Small and medium-sized enterprises",
+    "SMB",
+    "Small and medium business"
    ],
    "tier": 3
   },
@@ -552,12 +591,16 @@
   },
   {
    "answer": "MBA",
+   "aliases": [
+    "Master of Business Administration"
+   ],
    "tier": 3
   },
   {
    "answer": "WFH",
    "aliases": [
-    "Work from home"
+    "Work from home",
+    "Working from home"
    ],
    "tier": 3
   },
@@ -585,7 +628,9 @@
   {
    "answer": "FMCG",
    "aliases": [
-    "Fast-moving consumer goods"
+    "Fast-moving consumer goods",
+    "CPG",
+    "Consumer packaged goods"
    ],
    "tier": 3
   },
@@ -606,7 +651,8 @@
   {
    "answer": "VC",
    "aliases": [
-    "Venture capital"
+    "Venture capital",
+    "Venture capitalist"
    ],
    "tier": 3
   },
@@ -764,7 +810,8 @@
   {
    "answer": "RRP",
    "aliases": [
-    "Recommended retail price"
+    "Recommended retail price",
+    "Recommended retail"
    ],
    "tier": 4
   },
@@ -777,6 +824,9 @@
   },
   {
    "answer": "EFTPOS",
+   "aliases": [
+    "Electronic funds transfer at point of sale"
+   ],
    "tier": 4
   },
   {
@@ -819,6 +869,1752 @@
    "answer": "Quango",
    "tier": 6,
    "lore": "A quasi-autonomous non-governmental organisation: a body paid for by government but run at arm's length. The word was coined in the 1960s."
+  },
+  {
+   "answer": "CIO",
+   "tier": 3,
+   "aliases": [
+    "Chief Information Officer"
+   ]
+  },
+  {
+   "answer": "CISO",
+   "tier": 3,
+   "aliases": [
+    "Chief Information Security Officer"
+   ]
+  },
+  {
+   "answer": "CPO",
+   "tier": 3,
+   "aliases": [
+    "Chief Product Officer",
+    "Chief People Officer"
+   ]
+  },
+  {
+   "answer": "CRO",
+   "tier": 3,
+   "aliases": [
+    "Chief Revenue Officer",
+    "Chief Risk Officer"
+   ]
+  },
+  {
+   "answer": "CHRO",
+   "tier": 3,
+   "aliases": [
+    "Chief Human Resources Officer"
+   ]
+  },
+  {
+   "answer": "CCO",
+   "tier": 3,
+   "aliases": [
+    "Chief Commercial Officer",
+    "Chief Customer Officer"
+   ]
+  },
+  {
+   "answer": "CDO",
+   "tier": 3,
+   "aliases": [
+    "Chief Data Officer",
+    "Chief Digital Officer"
+   ]
+  },
+  {
+   "answer": "CAO",
+   "tier": 3
+  },
+  {
+   "answer": "CSO",
+   "tier": 3,
+   "aliases": [
+    "Chief Strategy Officer"
+   ]
+  },
+  {
+   "answer": "CXO",
+   "tier": 3,
+   "aliases": [
+    "C-suite",
+    "C-level"
+   ]
+  },
+  {
+   "answer": "GM",
+   "tier": 3,
+   "aliases": [
+    "General manager",
+    "Gross margin"
+   ]
+  },
+  {
+   "answer": "MD",
+   "tier": 3,
+   "aliases": [
+    "Managing director"
+   ]
+  },
+  {
+   "answer": "VP",
+   "tier": 3,
+   "aliases": [
+    "Vice president"
+   ]
+  },
+  {
+   "answer": "SVP",
+   "tier": 3,
+   "aliases": [
+    "EVP"
+   ]
+  },
+  {
+   "answer": "PA",
+   "tier": 3,
+   "aliases": [
+    "Personal assistant"
+   ]
+  },
+  {
+   "answer": "EA",
+   "tier": 3,
+   "aliases": [
+    "Executive assistant"
+   ]
+  },
+  {
+   "answer": "PM",
+   "tier": 3,
+   "aliases": [
+    "Project manager",
+    "Product manager"
+   ]
+  },
+  {
+   "answer": "BA",
+   "tier": 3,
+   "aliases": [
+    "Business analyst"
+   ]
+  },
+  {
+   "answer": "QA",
+   "tier": 3,
+   "aliases": [
+    "Quality assurance",
+    "Q and A"
+   ]
+  },
+  {
+   "answer": "QC",
+   "tier": 3,
+   "aliases": [
+    "Quality control"
+   ]
+  },
+  {
+   "answer": "PMO",
+   "tier": 3,
+   "aliases": [
+    "Project management office"
+   ]
+  },
+  {
+   "answer": "OD",
+   "tier": 3,
+   "aliases": [
+    "Organisational development"
+   ]
+  },
+  {
+   "answer": "L&D",
+   "tier": 3,
+   "aliases": [
+    "Learning and development"
+   ]
+  },
+  {
+   "answer": "IR",
+   "tier": 3,
+   "aliases": [
+    "Investor relations",
+    "Industrial relations"
+   ]
+  },
+  {
+   "answer": "IP",
+   "tier": 3,
+   "aliases": [
+    "Intellectual property"
+   ]
+  },
+  {
+   "answer": "T&C",
+   "tier": 3,
+   "aliases": [
+    "T&Cs",
+    "Terms and conditions"
+   ]
+  },
+  {
+   "answer": "ToS",
+   "tier": 3,
+   "aliases": [
+    "Terms of service"
+   ]
+  },
+  {
+   "answer": "EULA",
+   "tier": 3
+  },
+  {
+   "answer": "GDPR",
+   "tier": 3
+  },
+  {
+   "answer": "SOX",
+   "tier": 3,
+   "aliases": [
+    "Sarbanes-Oxley"
+   ]
+  },
+  {
+   "answer": "FCA",
+   "tier": 3
+  },
+  {
+   "answer": "SEC",
+   "tier": 3
+  },
+  {
+   "answer": "ACMA",
+   "tier": 3
+  },
+  {
+   "answer": "APRA",
+   "tier": 3
+  },
+  {
+   "answer": "AUSTRAC",
+   "tier": 3
+  },
+  {
+   "answer": "FWC",
+   "tier": 3,
+   "aliases": [
+    "Fair Work Commission"
+   ]
+  },
+  {
+   "answer": "EEO",
+   "tier": 3,
+   "aliases": [
+    "Equal employment opportunity"
+   ]
+  },
+  {
+   "answer": "DEI",
+   "tier": 3,
+   "aliases": [
+    "D&I",
+    "Diversity, equity and inclusion"
+   ]
+  },
+  {
+   "answer": "EAP",
+   "tier": 3,
+   "aliases": [
+    "Employee assistance program"
+   ]
+  },
+  {
+   "answer": "EBA",
+   "tier": 3,
+   "aliases": [
+    "Enterprise bargaining agreement"
+   ]
+  },
+  {
+   "answer": "KRA",
+   "tier": 3,
+   "aliases": [
+    "Key result area"
+   ]
+  },
+  {
+   "answer": "JD",
+   "tier": 3,
+   "aliases": [
+    "Job description"
+   ]
+  },
+  {
+   "answer": "CV",
+   "tier": 3,
+   "aliases": [
+    "Curriculum vitae"
+   ]
+  },
+  {
+   "answer": "ATS",
+   "tier": 3,
+   "aliases": [
+    "Applicant tracking system"
+   ]
+  },
+  {
+   "answer": "OTE",
+   "tier": 3,
+   "aliases": [
+    "On-target earnings"
+   ]
+  },
+  {
+   "answer": "FTE",
+   "tier": 3,
+   "aliases": [
+    "Full-time equivalent"
+   ]
+  },
+  {
+   "answer": "PT",
+   "tier": 3,
+   "aliases": [
+    "Part-time"
+   ]
+  },
+  {
+   "answer": "FT",
+   "tier": 3,
+   "aliases": [
+    "Full-time"
+   ]
+  },
+  {
+   "answer": "TOIL",
+   "tier": 3,
+   "aliases": [
+    "Time off in lieu"
+   ]
+  },
+  {
+   "answer": "AL",
+   "tier": 3,
+   "aliases": [
+    "Annual leave"
+   ]
+  },
+  {
+   "answer": "LSL",
+   "tier": 3,
+   "aliases": [
+    "Long service leave"
+   ]
+  },
+  {
+   "answer": "SL",
+   "tier": 3,
+   "aliases": [
+    "Sick leave"
+   ]
+  },
+  {
+   "answer": "PPL",
+   "tier": 3,
+   "aliases": [
+    "Paid parental leave"
+   ]
+  },
+  {
+   "answer": "RDO",
+   "tier": 3,
+   "aliases": [
+    "Rostered day off"
+   ]
+  },
+  {
+   "answer": "Super",
+   "tier": 3,
+   "aliases": [
+    "Superannuation"
+   ]
+  },
+  {
+   "answer": "SG",
+   "tier": 3,
+   "aliases": [
+    "Superannuation guarantee"
+   ]
+  },
+  {
+   "answer": "401(k)",
+   "tier": 3
+  },
+  {
+   "answer": "IRA",
+   "tier": 3
+  },
+  {
+   "answer": "ESOP",
+   "tier": 3,
+   "aliases": [
+    "Employee share ownership plan"
+   ]
+  },
+  {
+   "answer": "RSU",
+   "tier": 3,
+   "aliases": [
+    "RSUs",
+    "Restricted stock units"
+   ]
+  },
+  {
+   "answer": "LTI",
+   "tier": 3,
+   "aliases": [
+    "Long-term incentive"
+   ]
+  },
+  {
+   "answer": "STI",
+   "tier": 3,
+   "aliases": [
+    "Short-term incentive"
+   ]
+  },
+  {
+   "answer": "BAU",
+   "tier": 3,
+   "aliases": [
+    "Business as usual"
+   ]
+  },
+  {
+   "answer": "EOW",
+   "tier": 3,
+   "aliases": [
+    "End of week"
+   ]
+  },
+  {
+   "answer": "EOM",
+   "tier": 3,
+   "aliases": [
+    "End of month"
+   ]
+  },
+  {
+   "answer": "EOQ",
+   "tier": 3,
+   "aliases": [
+    "End of quarter"
+   ]
+  },
+  {
+   "answer": "EOY",
+   "tier": 3,
+   "aliases": [
+    "End of year"
+   ]
+  },
+  {
+   "answer": "ICYMI",
+   "tier": 3,
+   "aliases": [
+    "In case you missed it"
+   ]
+  },
+  {
+   "answer": "AFAIK",
+   "tier": 3,
+   "aliases": [
+    "As far as I know"
+   ]
+  },
+  {
+   "answer": "IMO",
+   "tier": 3,
+   "aliases": [
+    "IMHO",
+    "In my opinion"
+   ]
+  },
+  {
+   "answer": "FWIW",
+   "tier": 3,
+   "aliases": [
+    "For what it's worth"
+   ]
+  },
+  {
+   "answer": "NB",
+   "tier": 3,
+   "aliases": [
+    "Nota bene"
+   ]
+  },
+  {
+   "answer": "PS",
+   "tier": 3,
+   "aliases": [
+    "Postscript"
+   ]
+  },
+  {
+   "answer": "CC",
+   "tier": 3,
+   "aliases": [
+    "Carbon copy"
+   ]
+  },
+  {
+   "answer": "BCC",
+   "tier": 3,
+   "aliases": [
+    "Blind carbon copy"
+   ]
+  },
+  {
+   "answer": "FW",
+   "tier": 3,
+   "aliases": [
+    "FWD",
+    "Forward"
+   ]
+  },
+  {
+   "answer": "RE",
+   "tier": 3,
+   "aliases": [
+    "Regarding"
+   ]
+  },
+  {
+   "answer": "Attn",
+   "tier": 3,
+   "aliases": [
+    "Attention"
+   ]
+  },
+  {
+   "answer": "TBD",
+   "tier": 3,
+   "aliases": [
+    "To be determined"
+   ]
+  },
+  {
+   "answer": "TBH",
+   "tier": 3
+  },
+  {
+   "answer": "N/A",
+   "tier": 3,
+   "aliases": [
+    "Not applicable"
+   ]
+  },
+  {
+   "answer": "NRN",
+   "tier": 3,
+   "aliases": [
+    "No reply needed"
+   ]
+  },
+  {
+   "answer": "NNTR",
+   "tier": 3,
+   "aliases": [
+    "No need to reply"
+   ]
+  },
+  {
+   "answer": "WFO",
+   "tier": 3,
+   "aliases": [
+    "Work from office"
+   ]
+  },
+  {
+   "answer": "RTO",
+   "tier": 3,
+   "aliases": [
+    "Return to office"
+   ]
+  },
+  {
+   "answer": "PIP",
+   "tier": 3,
+   "aliases": [
+    "Performance improvement plan"
+   ]
+  },
+  {
+   "answer": "1:1",
+   "tier": 3,
+   "aliases": [
+    "One-on-one"
+   ]
+  },
+  {
+   "answer": "QBR",
+   "tier": 3,
+   "aliases": [
+    "Quarterly business review"
+   ]
+  },
+  {
+   "answer": "AOP",
+   "tier": 3,
+   "aliases": [
+    "Annual operating plan"
+   ]
+  },
+  {
+   "answer": "MOM",
+   "tier": 3,
+   "aliases": [
+    "Minutes of meeting"
+   ]
+  },
+  {
+   "answer": "DM",
+   "tier": 3,
+   "aliases": [
+    "Direct message"
+   ]
+  },
+  {
+   "answer": "IM",
+   "tier": 3,
+   "aliases": [
+    "Instant message"
+   ]
+  },
+  {
+   "answer": "VPN",
+   "tier": 3
+  },
+  {
+   "answer": "VoIP",
+   "tier": 3
+  },
+  {
+   "answer": "HRIS",
+   "tier": 3
+  },
+  {
+   "answer": "LMS",
+   "tier": 3,
+   "aliases": [
+    "Learning management system"
+   ]
+  },
+  {
+   "answer": "POC",
+   "tier": 3,
+   "aliases": [
+    "Proof of concept",
+    "Point of contact"
+   ]
+  },
+  {
+   "answer": "SOW",
+   "tier": 3,
+   "aliases": [
+    "Statement of work"
+   ]
+  },
+  {
+   "answer": "MSA",
+   "tier": 3,
+   "aliases": [
+    "Master service agreement"
+   ]
+  },
+  {
+   "answer": "LOI",
+   "tier": 3,
+   "aliases": [
+    "Letter of intent"
+   ]
+  },
+  {
+   "answer": "HOA",
+   "tier": 3,
+   "aliases": [
+    "Heads of agreement"
+   ]
+  },
+  {
+   "answer": "RFI",
+   "tier": 3,
+   "aliases": [
+    "Request for information"
+   ]
+  },
+  {
+   "answer": "EOI",
+   "tier": 3,
+   "aliases": [
+    "Expression of interest"
+   ]
+  },
+  {
+   "answer": "BAFO",
+   "tier": 3,
+   "aliases": [
+    "Best and final offer"
+   ]
+  },
+  {
+   "answer": "T&M",
+   "tier": 3,
+   "aliases": [
+    "Time and materials"
+   ]
+  },
+  {
+   "answer": "FOB",
+   "tier": 3,
+   "aliases": [
+    "Free on board"
+   ]
+  },
+  {
+   "answer": "CIF",
+   "tier": 3,
+   "aliases": [
+    "Cost insurance and freight"
+   ]
+  },
+  {
+   "answer": "DDP",
+   "tier": 3,
+   "aliases": [
+    "Delivered duty paid"
+   ]
+  },
+  {
+   "answer": "EXW",
+   "tier": 3,
+   "aliases": [
+    "Ex works"
+   ]
+  },
+  {
+   "answer": "Incoterms",
+   "tier": 3
+  },
+  {
+   "answer": "3PL",
+   "tier": 3,
+   "aliases": [
+    "Third-party logistics"
+   ]
+  },
+  {
+   "answer": "JIT",
+   "tier": 3,
+   "aliases": [
+    "Just in time"
+   ]
+  },
+  {
+   "answer": "MRP",
+   "tier": 3,
+   "aliases": [
+    "Material requirements planning"
+   ]
+  },
+  {
+   "answer": "MOQ",
+   "tier": 3,
+   "aliases": [
+    "Minimum order quantity"
+   ]
+  },
+  {
+   "answer": "RMA",
+   "tier": 3,
+   "aliases": [
+    "Return merchandise authorisation"
+   ]
+  },
+  {
+   "answer": "WMS",
+   "tier": 3,
+   "aliases": [
+    "Warehouse management system"
+   ]
+  },
+  {
+   "answer": "EDI",
+   "tier": 3,
+   "aliases": [
+    "Electronic data interchange"
+   ]
+  },
+  {
+   "answer": "GTIN",
+   "tier": 3
+  },
+  {
+   "answer": "UPC",
+   "tier": 3,
+   "aliases": [
+    "Universal Product Code"
+   ]
+  },
+  {
+   "answer": "EAN",
+   "tier": 3,
+   "aliases": [
+    "Barcode"
+   ]
+  },
+  {
+   "answer": "RFID",
+   "tier": 3
+  },
+  {
+   "answer": "OEM",
+   "tier": 3,
+   "aliases": [
+    "Original equipment manufacturer"
+   ]
+  },
+  {
+   "answer": "ODM",
+   "tier": 3
+  },
+  {
+   "answer": "VAR",
+   "tier": 3,
+   "aliases": [
+    "Value-added reseller"
+   ]
+  },
+  {
+   "answer": "DTC",
+   "tier": 3,
+   "aliases": [
+    "D2C",
+    "Direct to consumer"
+   ]
+  },
+  {
+   "answer": "C2C",
+   "tier": 3,
+   "aliases": [
+    "Consumer to consumer"
+   ]
+  },
+  {
+   "answer": "B2G",
+   "tier": 3,
+   "aliases": [
+    "Business to government"
+   ]
+  },
+  {
+   "answer": "G2B",
+   "tier": 3
+  },
+  {
+   "answer": "P2P",
+   "tier": 3,
+   "aliases": [
+    "Peer to peer"
+   ]
+  },
+  {
+   "answer": "O2O",
+   "tier": 3
+  },
+  {
+   "answer": "GP",
+   "tier": 3,
+   "aliases": [
+    "Gross profit"
+   ]
+  },
+  {
+   "answer": "NP",
+   "tier": 3,
+   "aliases": [
+    "Net profit"
+   ]
+  },
+  {
+   "answer": "NOI",
+   "tier": 3
+  },
+  {
+   "answer": "OPEX",
+   "tier": 3,
+   "aliases": [
+    "Operating expenditure",
+    "Operating expenses"
+   ]
+  },
+  {
+   "answer": "CAPEX",
+   "tier": 3,
+   "aliases": [
+    "Capital expenditure"
+   ]
+  },
+  {
+   "answer": "D&A",
+   "tier": 3,
+   "aliases": [
+    "Depreciation and amortisation"
+   ]
+  },
+  {
+   "answer": "SG&A",
+   "tier": 3,
+   "aliases": [
+    "Selling, general and administrative"
+   ]
+  },
+  {
+   "answer": "WACC",
+   "tier": 3,
+   "aliases": [
+    "Weighted average cost of capital"
+   ]
+  },
+  {
+   "answer": "ROE",
+   "tier": 3,
+   "aliases": [
+    "Return on equity"
+   ]
+  },
+  {
+   "answer": "ROA",
+   "tier": 3,
+   "aliases": [
+    "Return on assets"
+   ]
+  },
+  {
+   "answer": "ROCE",
+   "tier": 3,
+   "aliases": [
+    "Return on capital employed"
+   ]
+  },
+  {
+   "answer": "ROIC",
+   "tier": 3,
+   "aliases": [
+    "Return on invested capital"
+   ]
+  },
+  {
+   "answer": "ROS",
+   "tier": 3,
+   "aliases": [
+    "Return on sales"
+   ]
+  },
+  {
+   "answer": "EVA",
+   "tier": 3,
+   "aliases": [
+    "Economic value added"
+   ]
+  },
+  {
+   "answer": "FCF",
+   "tier": 3,
+   "aliases": [
+    "Free cash flow"
+   ]
+  },
+  {
+   "answer": "DCF",
+   "tier": 3,
+   "aliases": [
+    "Discounted cash flow"
+   ]
+  },
+  {
+   "answer": "EV",
+   "tier": 3,
+   "aliases": [
+    "Enterprise value"
+   ]
+  },
+  {
+   "answer": "EV/EBITDA",
+   "tier": 3
+  },
+  {
+   "answer": "P/B",
+   "tier": 3,
+   "aliases": [
+    "Price to book"
+   ]
+  },
+  {
+   "answer": "PEG",
+   "tier": 3,
+   "aliases": [
+    "PEG ratio"
+   ]
+  },
+  {
+   "answer": "DPS",
+   "tier": 3,
+   "aliases": [
+    "Dividends per share"
+   ]
+  },
+  {
+   "answer": "DRP",
+   "tier": 3,
+   "aliases": [
+    "Dividend reinvestment plan"
+   ]
+  },
+  {
+   "answer": "NAV",
+   "tier": 3,
+   "aliases": [
+    "Net asset value"
+   ]
+  },
+  {
+   "answer": "NTA",
+   "tier": 3,
+   "aliases": [
+    "Net tangible assets"
+   ]
+  },
+  {
+   "answer": "MOIC",
+   "tier": 3
+  },
+  {
+   "answer": "TSR",
+   "tier": 3,
+   "aliases": [
+    "Total shareholder return"
+   ]
+  },
+  {
+   "answer": "LTM",
+   "tier": 3,
+   "aliases": [
+    "TTM",
+    "Trailing twelve months"
+   ]
+  },
+  {
+   "answer": "H1",
+   "tier": 3,
+   "aliases": [
+    "H2",
+    "First half",
+    "Second half"
+   ]
+  },
+  {
+   "answer": "1H",
+   "tier": 3,
+   "aliases": [
+    "2H"
+   ]
+  },
+  {
+   "answer": "FY24",
+   "tier": 3,
+   "aliases": [
+    "FY25"
+   ]
+  },
+  {
+   "answer": "CY",
+   "tier": 3,
+   "aliases": [
+    "Calendar year"
+   ]
+  },
+  {
+   "answer": "PCP",
+   "tier": 3,
+   "aliases": [
+    "Prior corresponding period"
+   ]
+  },
+  {
+   "answer": "BPS",
+   "tier": 3,
+   "aliases": [
+    "Basis points"
+   ]
+  },
+  {
+   "answer": "LIBOR",
+   "tier": 3
+  },
+  {
+   "answer": "BBSW",
+   "tier": 3
+  },
+  {
+   "answer": "SOFR",
+   "tier": 3
+  },
+  {
+   "answer": "FX",
+   "tier": 3,
+   "aliases": [
+    "Forex",
+    "Foreign exchange"
+   ]
+  },
+  {
+   "answer": "ETF",
+   "tier": 3,
+   "aliases": [
+    "Exchange-traded fund"
+   ]
+  },
+  {
+   "answer": "REIT",
+   "tier": 3,
+   "aliases": [
+    "Real estate investment trust"
+   ]
+  },
+  {
+   "answer": "LIC",
+   "tier": 3,
+   "aliases": [
+    "Listed investment company"
+   ]
+  },
+  {
+   "answer": "ASX 200",
+   "tier": 3
+  },
+  {
+   "answer": "S&P 500",
+   "tier": 3,
+   "aliases": [
+    "S&P"
+   ]
+  },
+  {
+   "answer": "NYSE",
+   "tier": 3
+  },
+  {
+   "answer": "NASDAQ",
+   "tier": 3
+  },
+  {
+   "answer": "FTSE",
+   "tier": 3,
+   "aliases": [
+    "FTSE 100"
+   ]
+  },
+  {
+   "answer": "DJIA",
+   "tier": 3,
+   "aliases": [
+    "Dow Jones",
+    "The Dow"
+   ]
+  },
+  {
+   "answer": "LSE",
+   "tier": 3
+  },
+  {
+   "answer": "NZX",
+   "tier": 3
+  },
+  {
+   "answer": "HKEX",
+   "tier": 3
+  },
+  {
+   "answer": "SGX",
+   "tier": 3
+  },
+  {
+   "answer": "TSX",
+   "tier": 3
+  },
+  {
+   "answer": "OTC",
+   "tier": 3,
+   "aliases": [
+    "Over the counter"
+   ]
+  },
+  {
+   "answer": "HFT",
+   "tier": 3,
+   "aliases": [
+    "High-frequency trading"
+   ]
+  },
+  {
+   "answer": "SRI",
+   "tier": 3,
+   "aliases": [
+    "Socially responsible investing"
+   ]
+  },
+  {
+   "answer": "SPAC",
+   "tier": 3
+  },
+  {
+   "answer": "SPV",
+   "tier": 3,
+   "aliases": [
+    "Special purpose vehicle"
+   ]
+  },
+  {
+   "answer": "LLC",
+   "tier": 3,
+   "aliases": [
+    "Limited liability company"
+   ]
+  },
+  {
+   "answer": "LLP",
+   "tier": 3,
+   "aliases": [
+    "Limited liability partnership"
+   ]
+  },
+  {
+   "answer": "PLC",
+   "tier": 3,
+   "aliases": [
+    "Public limited company"
+   ]
+  },
+  {
+   "answer": "GmbH",
+   "tier": 3
+  },
+  {
+   "answer": "AG",
+   "tier": 3
+  },
+  {
+   "answer": "SA",
+   "tier": 3
+  },
+  {
+   "answer": "BV",
+   "tier": 3
+  },
+  {
+   "answer": "NV",
+   "tier": 3
+  },
+  {
+   "answer": "AB",
+   "tier": 3
+  },
+  {
+   "answer": "Oy",
+   "tier": 3
+  },
+  {
+   "answer": "KK",
+   "tier": 3,
+   "aliases": [
+    "Kabushiki kaisha"
+   ]
+  },
+  {
+   "answer": "Pte Ltd",
+   "tier": 3,
+   "aliases": [
+    "Pte"
+   ]
+  },
+  {
+   "answer": "Sdn Bhd",
+   "tier": 3
+  },
+  {
+   "answer": "Corp",
+   "tier": 3,
+   "aliases": [
+    "Corporation"
+   ]
+  },
+  {
+   "answer": "Co",
+   "tier": 3,
+   "aliases": [
+    "Company"
+   ]
+  },
+  {
+   "answer": "Bros",
+   "tier": 3,
+   "aliases": [
+    "Brothers"
+   ]
+  },
+  {
+   "answer": "NL",
+   "tier": 3,
+   "aliases": [
+    "No liability"
+   ]
+  },
+  {
+   "answer": "ARBN",
+   "tier": 3
+  },
+  {
+   "answer": "IAS",
+   "tier": 3
+  },
+  {
+   "answer": "AASB",
+   "tier": 3
+  },
+  {
+   "answer": "FASB",
+   "tier": 3
+  },
+  {
+   "answer": "IFRS 16",
+   "tier": 3
+  },
+  {
+   "answer": "XBRL",
+   "tier": 3
+  },
+  {
+   "answer": "CPA Australia",
+   "tier": 3
+  },
+  {
+   "answer": "ACCA",
+   "tier": 3,
+   "aliases": [
+    "CIMA"
+   ]
+  },
+  {
+   "answer": "CFA",
+   "tier": 3,
+   "aliases": [
+    "Chartered Financial Analyst"
+   ]
+  },
+  {
+   "answer": "CA ANZ",
+   "tier": 3
+  },
+  {
+   "answer": "FRM",
+   "tier": 3
+  },
+  {
+   "answer": "CFP",
+   "tier": 3,
+   "aliases": [
+    "Certified Financial Planner"
+   ]
+  },
+  {
+   "answer": "AFSL",
+   "tier": 3,
+   "aliases": [
+    "Australian Financial Services Licence"
+   ]
+  },
+  {
+   "answer": "PDS",
+   "tier": 3,
+   "aliases": [
+    "Product disclosure statement"
+   ]
+  },
+  {
+   "answer": "FSG",
+   "tier": 3
+  },
+  {
+   "answer": "SOA",
+   "tier": 3,
+   "aliases": [
+    "Statement of advice"
+   ]
+  },
+  {
+   "answer": "ABR",
+   "tier": 3,
+   "aliases": [
+    "Australian Business Register"
+   ]
+  },
+  {
+   "answer": "BSB",
+   "tier": 3
+  },
+  {
+   "answer": "IBAN",
+   "tier": 3
+  },
+  {
+   "answer": "SWIFT",
+   "tier": 3,
+   "aliases": [
+    "SWIFT code",
+    "BIC"
+   ]
+  },
+  {
+   "answer": "ACH",
+   "tier": 3
+  },
+  {
+   "answer": "EFT",
+   "tier": 3,
+   "aliases": [
+    "Electronic funds transfer"
+   ]
+  },
+  {
+   "answer": "BPAY",
+   "tier": 3
+  },
+  {
+   "answer": "NPP",
+   "tier": 3,
+   "aliases": [
+    "PayID",
+    "Osko"
+   ]
+  },
+  {
+   "answer": "OMG",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not strictly business, but it lives in every office inbox. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "BRB",
+   "tier": 3,
+   "aliases": [
+    "Be right back"
+   ],
+   "lenient": [
+    {
+     "line": "Not strictly business, but it lives in every office inbox. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "TTYL",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not strictly business, but it lives in every office inbox. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "IDK",
+   "tier": 3,
+   "aliases": [
+    "I don't know"
+   ],
+   "lenient": [
+    {
+     "line": "Not strictly business, but it lives in every office inbox. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "SMH",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not strictly business, but it lives in every office inbox. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "IRL",
+   "tier": 3,
+   "aliases": [
+    "In real life"
+   ],
+   "lenient": [
+    {
+     "line": "Not strictly business, but it lives in every office inbox. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "YOLO",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not strictly business, but it lives in every office inbox. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "TGIF",
+   "tier": 3,
+   "aliases": [
+    "Thank God it's Friday"
+   ],
+   "lenient": [
+    {
+     "line": "Not strictly business, but it lives in every office inbox. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "AFK",
+   "tier": 3,
+   "aliases": [
+    "Away from keyboard"
+   ],
+   "lenient": [
+    {
+     "line": "Not strictly business, but it lives in every office inbox. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "NSFW",
+   "tier": 3,
+   "aliases": [
+    "Not safe for work"
+   ],
+   "lenient": [
+    {
+     "line": "Not strictly business, but it lives in every office inbox. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "OOTD",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not strictly business, but it lives in every office inbox. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "AKA",
+   "tier": 3,
+   "aliases": [
+    "Also known as"
+   ],
+   "lenient": [
+    {
+     "line": "Not strictly business, but it lives in every office inbox. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "ETC",
+   "tier": 3,
+   "aliases": [
+    "Et cetera"
+   ],
+   "lenient": [
+    {
+     "line": "Not strictly business, but it lives in every office inbox. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "IE",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not strictly business, but it lives in every office inbox. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "EG",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not strictly business, but it lives in every office inbox. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "VIP",
+   "tier": 3,
+   "aliases": [
+    "Very important person"
+   ],
+   "lenient": [
+    {
+     "line": "Not strictly business, but it lives in every office inbox. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "PhD",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not strictly business, but it lives in every office inbox. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "DOB",
+   "tier": 3,
+   "aliases": [
+    "Date of birth"
+   ],
+   "lenient": [
+    {
+     "line": "Not strictly business, but it lives in every office inbox. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "ID",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not strictly business, but it lives in every office inbox. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "PIN",
+   "tier": 3,
+   "aliases": [
+    "PIN number"
+   ],
+   "lenient": [
+    {
+     "line": "Not strictly business, but it lives in every office inbox. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "ATM",
+   "tier": 3,
+   "aliases": [
+    "ATM machine"
+   ],
+   "lenient": [
+    {
+     "line": "Not strictly business, but it lives in every office inbox. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "FAQ",
+   "tier": 3,
+   "aliases": [
+    "FAQs",
+    "Frequently asked questions"
+   ],
+   "lenient": [
+    {
+     "line": "Not strictly business, but it lives in every office inbox. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "AI",
+   "tier": 3,
+   "aliases": [
+    "Artificial intelligence"
+   ],
+   "lenient": [
+    {
+     "line": "Not strictly business, but it lives in every office inbox. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "API",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not strictly business, but it lives in every office inbox. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "URL",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not strictly business, but it lives in every office inbox. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "IoT",
+   "tier": 3,
+   "aliases": [
+    "Internet of things"
+   ],
+   "lenient": [
+    {
+     "line": "Not strictly business, but it lives in every office inbox. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "UX",
+   "tier": 3,
+   "aliases": [
+    "User experience"
+   ],
+   "lenient": [
+    {
+     "line": "Not strictly business, but it lives in every office inbox. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "UI",
+   "tier": 3,
+   "aliases": [
+    "User interface"
+   ],
+   "lenient": [
+    {
+     "line": "Not strictly business, but it lives in every office inbox. The deep allows it."
+    }
+   ]
   }
  ],
  "traps": [

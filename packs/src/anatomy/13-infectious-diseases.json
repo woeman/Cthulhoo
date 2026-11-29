@@ -40,7 +40,9 @@
     "Seasonal flu",
     "Flu A",
     "Flu B",
-    "H3N2"
+    "H3N2",
+    "Influenza A",
+    "Influenza B"
    ],
    "tier": 1,
    "lore": "From the Italian for 'influence': it was once blamed on the stars.",
@@ -65,7 +67,12 @@
     "Long Covid",
     "Covid-19 virus",
     "Omicron",
-    "Delta variant"
+    "Delta variant",
+    "Covid pneumonia",
+    "Rona",
+    "Da rona",
+    "Delta",
+    "Omicron variant"
    ],
    "tier": 1,
    "lore": "Declared a pandemic by the World Health Organization on 11 March 2020.",
@@ -73,9 +80,18 @@
     {
      "said": [
       "Omicron",
-      "Delta variant"
+      "Delta variant",
+      "Delta",
+      "Omicron variant"
      ],
      "line": "{said} is one variant, not the disease. The deep counts COVID-19."
+    },
+    {
+     "said": [
+      "Rona",
+      "Da rona"
+     ],
+     "line": "The Australian for COVID-19. Counted."
     }
    ]
   },
@@ -102,7 +118,9 @@
     "Marsh fever",
     "Paludism",
     "Roman fever",
-    "Plasmodium"
+    "Plasmodium",
+    "Malaria fever",
+    "Blackwater fever"
    ],
    "tier": 1,
    "lore": "From the Italian for 'bad air', once blamed on the mists over marshes.",
@@ -123,10 +141,19 @@
     "Phthisis",
     "White plague",
     "Great white plague",
-    "Pulmonary tuberculosis"
+    "Pulmonary tuberculosis",
+    "Mycobacterium tuberculosis"
    ],
    "tier": 1,
-   "lore": "Called consumption for the way it wasted its victims away."
+   "lore": "Called consumption for the way it wasted its victims away.",
+   "lenient": [
+    {
+     "said": [
+      "Mycobacterium tuberculosis"
+     ],
+     "line": "That is the bacterium, not the disease. The deep counts the tuberculosis it causes."
+    }
+   ]
   },
   {
    "answer": "HIV/AIDS",
@@ -171,7 +198,8 @@
     "Sylvatic plague",
     "Pestis",
     "Yersinia",
-    "Bubonic"
+    "Bubonic",
+    "Black plague"
    ],
    "tier": 1,
    "lenient": [
@@ -186,8 +214,19 @@
   },
   {
    "answer": "Cholera",
+   "aliases": [
+    "Vibrio cholerae"
+   ],
    "tier": 1,
-   "lore": "In 1854 John Snow traced a London outbreak to one water pump in Soho, and had its handle removed."
+   "lore": "In 1854 John Snow traced a London outbreak to one water pump in Soho, and had its handle removed.",
+   "lenient": [
+    {
+     "said": [
+      "Vibrio cholerae"
+     ],
+     "line": "That is the bacterium, not the disease. The deep counts the cholera it causes."
+    }
+   ]
   },
   {
    "answer": "Smallpox",
@@ -321,6 +360,9 @@
   },
   {
    "answer": "Chlamydia",
+   "aliases": [
+    "Koala chlamydia"
+   ],
    "tier": 2
   },
   {
@@ -389,7 +431,10 @@
    "aliases": [
     "Dengue fever",
     "Dengue virus",
-    "Breakbone fever"
+    "Breakbone fever",
+    "Dengue haemorrhagic fever",
+    "Dengue hemorrhagic fever",
+    "Dandy fever"
    ],
    "tier": 2,
    "lore": "Nicknamed breakbone fever, for the pain in the joints."
@@ -435,7 +480,8 @@
     "Winter vomiting bug",
     "Winter vomiting disease",
     "Norwalk virus",
-    "Noro"
+    "Noro",
+    "Vomiting bug"
    ],
    "tier": 2
   },
@@ -457,7 +503,8 @@
     "Infectious mononucleosis",
     "Kissing disease",
     "Epstein-Barr virus",
-    "EBV"
+    "EBV",
+    "Glandular"
    ],
    "tier": 2
   },
@@ -470,16 +517,27 @@
     "Group A streptococcus",
     "Streptococcus",
     "Streptococcal infection",
-    "Strethroat"
+    "Strethroat",
+    "Strep A",
+    "Strep A infection"
    ],
    "tier": 2
   },
   {
    "answer": "Anthrax",
    "aliases": [
-    "Woolsorters' disease"
+    "Woolsorters' disease",
+    "Bacillus anthracis"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Bacillus anthracis"
+     ],
+     "line": "That is the bacterium, not the disease. The deep counts the anthrax it causes."
+    }
+   ]
   },
   {
    "answer": "Dysentery",
@@ -522,7 +580,9 @@
    "aliases": [
     "1918 flu",
     "Spanish influenza",
-    "Spanish Lady"
+    "Spanish Lady",
+    "Spanish Flu pandemic",
+    "1918 flu pandemic"
    ],
    "tier": 2,
    "lore": "Called Spanish because neutral Spain's newspapers reported it freely while wartime censors elsewhere did not."
@@ -599,12 +659,16 @@
     "Gastro",
     "Stomach bug",
     "Stomach flu",
-    "Tummy bug"
+    "Tummy bug",
+    "Gastro bug"
    ],
    "tier": 3
   },
   {
    "answer": "Impetigo",
+   "aliases": [
+    "School sores"
+   ],
    "tier": 3
   },
   {
@@ -700,7 +764,8 @@
     "Tinea",
     "Tinea corporis",
     "Tinea capitis",
-    "Scalp ringworm"
+    "Scalp ringworm",
+    "Ringworm infection"
    ],
    "tier": 3
   },
@@ -798,9 +863,18 @@
    "aliases": [
     "Bilharzia",
     "Bilharziasis",
-    "Snail fever"
+    "Snail fever",
+    "Schistosoma"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Schistosoma"
+     ],
+     "line": "That is the worm, not the disease. The deep counts the schistosomiasis it causes."
+    }
+   ]
   },
   {
    "answer": "River blindness",
@@ -830,9 +904,18 @@
    "answer": "Leptospirosis",
    "aliases": [
     "Weil's disease",
-    "Lepto"
+    "Lepto",
+    "Leptospira"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Leptospira"
+     ],
+     "line": "That is the bacterium, not the disease. The deep counts the leptospirosis it causes."
+    }
+   ]
   },
   {
    "answer": "Lassa fever",
@@ -968,7 +1051,9 @@
     "Staphylococcus",
     "Staph",
     "Staphylococcal infection",
-    "Staphylococcus aureus"
+    "Staphylococcus aureus",
+    "Golden staph",
+    "Golden staph infection"
    ],
    "tier": 3
   },
@@ -1086,9 +1171,18 @@
    "aliases": [
     "Malta fever",
     "Undulant fever",
-    "Bang's disease"
+    "Bang's disease",
+    "Brucella"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Brucella"
+     ],
+     "line": "That is the bacterium, not the disease. The deep counts the brucellosis it causes."
+    }
+   ]
   },
   {
    "answer": "Q fever",
@@ -1162,7 +1256,8 @@
    "answer": "Necrotising fasciitis",
    "aliases": [
     "Necrotizing fasciitis",
-    "Flesh-eating disease"
+    "Flesh-eating disease",
+    "Flesh-eating bacteria"
    ],
    "tier": 4
   },
@@ -1196,7 +1291,8 @@
   {
    "answer": "Cryptosporidiosis",
    "aliases": [
-    "Cryptosporidium"
+    "Cryptosporidium",
+    "Crypto"
    ],
    "tier": 4
   },
@@ -1366,7 +1462,8 @@
     "Traveler's diarrhea",
     "Traveller's diarrhea",
     "Delhi belly",
-    "Montezuma's revenge"
+    "Montezuma's revenge",
+    "Bali belly"
    ],
    "tier": 4
   },
@@ -1522,6 +1619,10 @@
   },
   {
    "answer": "Melioidosis",
+   "aliases": [
+    "Melioidosis fever",
+    "Whitmore's disease"
+   ],
    "tier": 5
   },
   {
@@ -1578,6 +1679,11 @@
   },
   {
    "answer": "Buruli ulcer",
+   "aliases": [
+    "Bairnsdale ulcer",
+    "Daintree ulcer",
+    "Mossman ulcer"
+   ],
    "tier": 5
   },
   {
@@ -1680,6 +1786,10 @@
   },
   {
    "answer": "Mayaro fever",
+   "aliases": [
+    "Mayaro virus",
+    "Mayaro"
+   ],
    "tier": 5
   },
   {
@@ -1821,6 +1931,10 @@
   },
   {
    "answer": "Babesiosis",
+   "aliases": [
+    "Tick fever",
+    "Cattle tick fever"
+   ],
    "tier": 5
   },
   {
@@ -1845,7 +1959,18 @@
   },
   {
    "answer": "Strongyloidiasis",
-   "tier": 5
+   "aliases": [
+    "Strongyloides"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "said": [
+      "Strongyloides"
+     ],
+     "line": "That is the worm, not the disease. The deep counts the strongyloidiasis it causes."
+    }
+   ]
   },
   {
    "answer": "Toxocariasis",
@@ -1985,7 +2110,9 @@
     "Rabbit calicivirus",
     "RHD",
     "RHDV2",
-    "Viral haemorrhagic disease"
+    "Viral haemorrhagic disease",
+    "Calicivirus",
+    "RHDV"
    ],
    "tier": 5
   },
@@ -2036,7 +2163,8 @@
    "answer": "Tobacco mosaic disease",
    "aliases": [
     "Tobacco mosaic virus",
-    "Tobacco mosaic"
+    "Tobacco mosaic",
+    "Mosaic virus"
    ],
    "tier": 5
   },
@@ -2384,6 +2512,54 @@
    "tier": 5
   },
   {
+   "answer": "Barmah Forest virus",
+   "aliases": [
+    "Barmah Forest",
+    "Barmah Forest fever"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Psittacine beak and feather disease",
+   "aliases": [
+    "Beak and feather disease",
+    "PBFD"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Myrtle rust",
+   "aliases": [
+    "Austropuccinia psidii",
+    "Guava rust"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Phytophthora dieback",
+   "aliases": [
+    "Dieback",
+    "Jarrah dieback",
+    "Phytophthora cinnamomi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Queensland tick typhus",
+   "aliases": [
+    "Tick typhus",
+    "Rickettsia australis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Usutu virus",
+   "aliases": [
+    "Usutu"
+   ],
+   "tier": 5
+  },
+  {
    "answer": "Devil facial tumour disease",
    "aliases": [
     "Devil facial tumor disease",
@@ -2422,7 +2598,11 @@
     "Bacterial infection",
     "Viral infection",
     "Parasitic infection",
-    "Yeast"
+    "Yeast",
+    "Haemorrhagic fever",
+    "Hemorrhagic fever",
+    "Viral haemorrhagic fever",
+    "Viral hemorrhagic fever"
    ],
    "reason": "That covers a whole group of diseases. Name one."
   },
@@ -2478,7 +2658,8 @@
     "Sneezing",
     "Runny nose",
     "Headache",
-    "Sore throat"
+    "Sore throat",
+    "Sneeze"
    ],
    "reason": "A symptom of many infections, not a disease in itself."
   },
@@ -2639,6 +2820,9 @@
   },
   {
    "answer": "Rheumatic fever",
+   "aliases": [
+    "Rheumatic heart disease"
+   ],
    "reason": "A reaction that can follow strep throat, not an infection itself."
   },
   {
@@ -2761,6 +2945,25 @@
     "Plague of Cyprian"
    ],
    "reason": "An ancient epidemic, not a disease. Its germ is still argued over."
+  },
+  {
+   "answer": "Cabin fever",
+   "aliases": [
+    "Bieber fever",
+    "Saturday Night Fever",
+    "Spring fever"
+   ],
+   "reason": "Catching, perhaps, but not a disease."
+  },
+  {
+   "answer": "Alpha-gal syndrome",
+   "aliases": [
+    "Mammalian meat allergy",
+    "Tick-induced meat allergy",
+    "Red meat allergy",
+    "Meat allergy"
+   ],
+   "reason": "Not an infection: a tick bite leaves the body allergic to red meat."
   }
  ],
  "section": "Medicine"

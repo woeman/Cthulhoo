@@ -7,13 +7,24 @@
  "answers": [
   {
    "answer": "Achilles",
+   "aliases": [
+    "Achillies",
+    "Achilleus",
+    "Akhilleus",
+    "Achiles",
+    "Pelides",
+    "Son of Peleus"
+   ],
    "tier": 1
   },
   {
    "answer": "Helen of Troy",
    "aliases": [
     "Helen",
-    "Helen of Sparta"
+    "Helen of Sparta",
+    "Helena",
+    "Helen of Argos",
+    "The face that launched a thousand ships"
    ],
    "tier": 1
   },
@@ -21,42 +32,73 @@
    "answer": "Trojan Horse",
    "aliases": [
     "Wooden horse",
-    "The horse"
+    "The horse",
+    "Wooden Horse of Troy",
+    "Horse of Troy",
+    "Gift horse"
    ],
    "tier": 1
   },
   {
    "answer": "Paris",
+   "aliases": [
+    "Alexander",
+    "Alexandros",
+    "Prince Paris",
+    "Paris of Troy"
+   ],
    "tier": 1
   },
   {
    "answer": "Hector",
+   "aliases": [
+    "Hektor",
+    "Prince Hector",
+    "Hector of Troy"
+   ],
    "tier": 1
   },
   {
    "answer": "Odysseus",
    "aliases": [
-    "Ulysses"
+    "Ulysses",
+    "Odyseus",
+    "Odysseas",
+    "Ulisses"
    ],
    "tier": 1
   },
   {
    "answer": "Agamemnon",
+   "aliases": [
+    "King Agamemnon",
+    "Agamenon"
+   ],
    "tier": 2
   },
   {
    "answer": "Menelaus",
+   "aliases": [
+    "Menelaos",
+    "King Menelaus"
+   ],
    "tier": 2
   },
   {
    "answer": "Priam",
    "aliases": [
-    "King Priam"
+    "King Priam",
+    "Priamos",
+    "Priam of Troy"
    ],
    "tier": 2
   },
   {
    "answer": "Patroclus",
+   "aliases": [
+    "Patroklos",
+    "Patrocles"
+   ],
    "tier": 2
   },
   {
@@ -64,24 +106,47 @@
    "aliases": [
     "Ajax the Great",
     "Telamonian Ajax",
-    "Ajax the Lesser"
+    "Ajax the Lesser",
+    "Aias",
+    "Ajax Telamon",
+    "Locrian Ajax",
+    "Ajax the Less",
+    "Ajax son of Oileus",
+    "Oilean Ajax"
    ],
    "tier": 2
   },
   {
    "answer": "Cassandra",
+   "aliases": [
+    "Kassandra",
+    "Alexandra"
+   ],
    "tier": 2
   },
   {
    "answer": "Aeneas",
+   "aliases": [
+    "Aineias",
+    "Enea",
+    "Aenaeas"
+   ],
    "tier": 2
   },
   {
    "answer": "Andromache",
+   "aliases": [
+    "Andromakhe"
+   ],
    "tier": 2
   },
   {
    "answer": "Hecuba",
+   "aliases": [
+    "Hekabe",
+    "Hecabe",
+    "Queen Hecuba"
+   ],
    "tier": 2
   },
   {
@@ -94,10 +159,18 @@
   },
   {
    "answer": "Iphigenia",
+   "aliases": [
+    "Iphigeneia",
+    "Iphigenie"
+   ],
    "tier": 2
   },
   {
    "answer": "Clytemnestra",
+   "aliases": [
+    "Clytaemnestra",
+    "Klytaimnestra"
+   ],
    "tier": 2
   },
   {
@@ -128,16 +201,25 @@
   {
    "answer": "Neoptolemus",
    "aliases": [
-    "Pyrrhus"
+    "Pyrrhus",
+    "Neoptolemos"
    ],
    "tier": 2
   },
   {
    "answer": "Philoctetes",
+   "aliases": [
+    "Philoktetes",
+    "Bow of Heracles",
+    "Bow of Philoctetes"
+   ],
    "tier": 2
   },
   {
    "answer": "Laocoön",
+   "aliases": [
+    "Laokoon"
+   ],
    "tier": 2
   },
   {
@@ -159,7 +241,9 @@
   {
    "answer": "Penthesilea",
    "aliases": [
-    "Amazons"
+    "Amazons",
+    "Penthesileia",
+    "Amazon queen"
    ],
    "tier": 2
   },
@@ -219,7 +303,9 @@
    "answer": "Eris",
    "aliases": [
     "Apple of Discord",
-    "Golden apple"
+    "Golden apple",
+    "Strife",
+    "Golden Apple of Discord"
    ],
    "tier": 3
   },
@@ -232,48 +318,79 @@
   },
   {
    "answer": "Zeus",
+   "aliases": [
+    "Jupiter",
+    "Jove"
+   ],
    "tier": 3
   },
   {
    "answer": "Hera",
+   "aliases": [
+    "Juno"
+   ],
    "tier": 3
   },
   {
    "answer": "Athena",
    "aliases": [
     "Athene",
-    "Pallas Athena"
+    "Pallas Athena",
+    "Minerva"
    ],
    "tier": 3
   },
   {
    "answer": "Aphrodite",
+   "aliases": [
+    "Venus"
+   ],
    "tier": 3
   },
   {
    "answer": "Apollo",
+   "aliases": [
+    "Phoebus",
+    "Phoebus Apollo"
+   ],
    "tier": 3
   },
   {
    "answer": "Ares",
+   "aliases": [
+    "Mars"
+   ],
    "tier": 3
   },
   {
    "answer": "Poseidon",
+   "aliases": [
+    "Neptune"
+   ],
    "tier": 3
   },
   {
    "answer": "Hermes",
+   "aliases": [
+    "Mercury"
+   ],
    "tier": 3
   },
   {
    "answer": "Artemis",
+   "aliases": [
+    "Diana"
+   ],
    "tier": 3
   },
   {
    "answer": "Hephaestus",
    "aliases": [
-    "Shield of Achilles"
+    "Shield of Achilles",
+    "Hephaistos",
+    "Vulcan",
+    "Armour of Achilles",
+    "Armor of Achilles"
    ],
    "tier": 3
   },
@@ -285,7 +402,12 @@
    "answer": "Troy",
    "aliases": [
     "Ilium",
-    "Ilion"
+    "Ilion",
+    "Troia",
+    "Troja",
+    "Walls of Troy",
+    "Ilios",
+    "City of Troy"
    ],
    "tier": 3
   },
@@ -304,7 +426,9 @@
   {
    "answer": "Scamander",
    "aliases": [
-    "Xanthus"
+    "Xanthus",
+    "Skamandros",
+    "River Scamander"
    ],
    "tier": 3
   },
@@ -314,6 +438,9 @@
   },
   {
    "answer": "Palladium",
+   "aliases": [
+    "Palladion"
+   ],
    "tier": 3
   },
   {
@@ -364,6 +491,719 @@
    "answer": "Thersites",
    "tier": 6,
    "lore": "The ugliest man at Troy, who mocked the kings. Odysseus beat him with a sceptre, and Achilles later killed him for mocking his grief."
+  },
+  {
+   "answer": "Cycnus",
+   "tier": 3,
+   "aliases": [
+    "Kyknos"
+   ]
+  },
+  {
+   "answer": "Rhesus",
+   "tier": 3,
+   "aliases": [
+    "Rhesos"
+   ]
+  },
+  {
+   "answer": "Dolon",
+   "tier": 3
+  },
+  {
+   "answer": "Euphorbus",
+   "tier": 3
+  },
+  {
+   "answer": "Hippolochus",
+   "tier": 3
+  },
+  {
+   "answer": "Pandarus' bow",
+   "tier": 3
+  },
+  {
+   "answer": "Polydamas",
+   "tier": 3,
+   "aliases": [
+    "Pulydamas"
+   ]
+  },
+  {
+   "answer": "Paris' arrow",
+   "tier": 3
+  },
+  {
+   "answer": "Agenor",
+   "tier": 3
+  },
+  {
+   "answer": "Iphidamas",
+   "tier": 3
+  },
+  {
+   "answer": "Coön",
+   "tier": 3
+  },
+  {
+   "answer": "Polites",
+   "tier": 3
+  },
+  {
+   "answer": "Lycaon",
+   "tier": 3
+  },
+  {
+   "answer": "Asteropaios",
+   "tier": 3,
+   "aliases": [
+    "Asteropaeus"
+   ]
+  },
+  {
+   "answer": "Mentor",
+   "tier": 3
+  },
+  {
+   "answer": "Mentes",
+   "tier": 3
+  },
+  {
+   "answer": "Phoenix",
+   "tier": 3
+  },
+  {
+   "answer": "Eudorus",
+   "tier": 3
+  },
+  {
+   "answer": "Alcimus",
+   "tier": 3
+  },
+  {
+   "answer": "Machaon",
+   "tier": 3
+  },
+  {
+   "answer": "Podalirius",
+   "tier": 3
+  },
+  {
+   "answer": "Thrasymedes",
+   "tier": 3
+  },
+  {
+   "answer": "Meriones",
+   "tier": 3
+  },
+  {
+   "answer": "Menestheus",
+   "tier": 3
+  },
+  {
+   "answer": "Eurypylus",
+   "tier": 3
+  },
+  {
+   "answer": "Tlepolemus",
+   "tier": 3
+  },
+  {
+   "answer": "Nireus",
+   "tier": 3
+  },
+  {
+   "answer": "Protesilaus",
+   "tier": 3,
+   "aliases": [
+    "Protesilaos"
+   ]
+  },
+  {
+   "answer": "Laodamia",
+   "tier": 3
+  },
+  {
+   "answer": "Oenone",
+   "tier": 3
+  },
+  {
+   "answer": "Corythus",
+   "tier": 3
+  },
+  {
+   "answer": "Aesacus",
+   "tier": 3
+  },
+  {
+   "answer": "Anchises",
+   "tier": 3
+  },
+  {
+   "answer": "Ascanius",
+   "tier": 3,
+   "aliases": [
+    "Iulus"
+   ]
+  },
+  {
+   "answer": "Creusa",
+   "tier": 3
+  },
+  {
+   "answer": "Laodice",
+   "tier": 3
+  },
+  {
+   "answer": "Polydorus",
+   "tier": 3
+  },
+  {
+   "answer": "Polymestor",
+   "tier": 3
+  },
+  {
+   "answer": "Chryses",
+   "tier": 3
+  },
+  {
+   "answer": "Briseus",
+   "tier": 3
+  },
+  {
+   "answer": "Mynes",
+   "tier": 3
+  },
+  {
+   "answer": "Lyrnessus",
+   "tier": 3
+  },
+  {
+   "answer": "Tenedos",
+   "tier": 3
+  },
+  {
+   "answer": "Tenes",
+   "tier": 3
+  },
+  {
+   "answer": "Telephus",
+   "tier": 3
+  },
+  {
+   "answer": "Mysia",
+   "tier": 3
+  },
+  {
+   "answer": "Iphis",
+   "tier": 3
+  },
+  {
+   "answer": "Diomede of Lesbos",
+   "tier": 3
+  },
+  {
+   "answer": "Hesione",
+   "tier": 3
+  },
+  {
+   "answer": "Laomedon",
+   "tier": 3
+  },
+  {
+   "answer": "Tithonus",
+   "tier": 3
+  },
+  {
+   "answer": "Eos",
+   "tier": 3
+  },
+  {
+   "answer": "Ganymede",
+   "tier": 3
+  },
+  {
+   "answer": "Tros",
+   "tier": 3
+  },
+  {
+   "answer": "Ilus",
+   "tier": 3
+  },
+  {
+   "answer": "Dardanus",
+   "tier": 3,
+   "aliases": [
+    "Dardanians",
+    "Dardania"
+   ]
+  },
+  {
+   "answer": "Teucrians",
+   "tier": 3
+  },
+  {
+   "answer": "Mount Ida",
+   "tier": 3,
+   "aliases": [
+    "Ida"
+   ]
+  },
+  {
+   "answer": "Simois",
+   "tier": 3
+  },
+  {
+   "answer": "Hellespont",
+   "tier": 3
+  },
+  {
+   "answer": "Achaeans",
+   "tier": 3,
+   "aliases": [
+    "Achaians"
+   ]
+  },
+  {
+   "answer": "Danaans",
+   "tier": 3,
+   "aliases": [
+    "Danaoi"
+   ]
+  },
+  {
+   "answer": "Argives",
+   "tier": 3
+  },
+  {
+   "answer": "Hellenes",
+   "tier": 3
+  },
+  {
+   "answer": "Phrygians",
+   "tier": 3,
+   "aliases": [
+    "Phrygia"
+   ]
+  },
+  {
+   "answer": "Lycians",
+   "tier": 3,
+   "aliases": [
+    "Lycia"
+   ]
+  },
+  {
+   "answer": "Thracians",
+   "tier": 3
+  },
+  {
+   "answer": "Paeonians",
+   "tier": 3
+  },
+  {
+   "answer": "Ethiopians",
+   "tier": 3
+  },
+  {
+   "answer": "Leda",
+   "tier": 3
+  },
+  {
+   "answer": "Tyndareus",
+   "tier": 3
+  },
+  {
+   "answer": "Castor and Pollux",
+   "tier": 3,
+   "aliases": [
+    "Castor",
+    "Pollux",
+    "Dioscuri"
+   ]
+  },
+  {
+   "answer": "Hermione",
+   "tier": 3
+  },
+  {
+   "answer": "Orestes",
+   "tier": 3
+  },
+  {
+   "answer": "Electra",
+   "tier": 3
+  },
+  {
+   "answer": "Iphianassa",
+   "tier": 3
+  },
+  {
+   "answer": "Chrysothemis",
+   "tier": 3
+  },
+  {
+   "answer": "Aegisthus",
+   "tier": 3
+  },
+  {
+   "answer": "Atreus",
+   "tier": 3
+  },
+  {
+   "answer": "House of Atreus",
+   "tier": 3,
+   "aliases": [
+    "Atreides",
+    "Atreidae"
+   ]
+  },
+  {
+   "answer": "Thyestes",
+   "tier": 3
+  },
+  {
+   "answer": "Pelops",
+   "tier": 3
+  },
+  {
+   "answer": "Tantalus",
+   "tier": 3
+  },
+  {
+   "answer": "Oath of Tyndareus",
+   "tier": 3
+  },
+  {
+   "answer": "Thetis' wedding",
+   "tier": 3,
+   "aliases": [
+    "Wedding of Peleus and Thetis"
+   ]
+  },
+  {
+   "answer": "Chiron",
+   "tier": 3
+  },
+  {
+   "answer": "Lycomedes",
+   "tier": 3
+  },
+  {
+   "answer": "Deidamia",
+   "tier": 3
+  },
+  {
+   "answer": "Scyros",
+   "tier": 3,
+   "aliases": [
+    "Skyros"
+   ]
+  },
+  {
+   "answer": "Achilles in drag",
+   "tier": 3,
+   "aliases": [
+    "Achilles on Skyros"
+   ]
+  },
+  {
+   "answer": "River Styx",
+   "tier": 3,
+   "aliases": [
+    "Styx"
+   ]
+  },
+  {
+   "answer": "Arms of Achilles",
+   "tier": 3,
+   "aliases": [
+    "Judgement of Arms"
+   ]
+  },
+  {
+   "answer": "Shield of Ajax",
+   "tier": 3
+  },
+  {
+   "answer": "Trojan wall",
+   "tier": 3,
+   "aliases": [
+    "Walls of Ilium"
+   ]
+  },
+  {
+   "answer": "Scaean Gates",
+   "tier": 3,
+   "aliases": [
+    "Scaean Gate"
+   ]
+  },
+  {
+   "answer": "Skaian Gates",
+   "tier": 3
+  },
+  {
+   "answer": "Pergamos",
+   "tier": 3,
+   "aliases": [
+    "Pergamon citadel"
+   ]
+  },
+  {
+   "answer": "Temple of Athena",
+   "tier": 3
+  },
+  {
+   "answer": "Altar of Zeus",
+   "tier": 3
+  },
+  {
+   "answer": "Funeral of Hector",
+   "tier": 3,
+   "aliases": [
+    "Hector's funeral"
+   ]
+  },
+  {
+   "answer": "Funeral games",
+   "tier": 3,
+   "aliases": [
+    "Funeral games of Patroclus"
+   ]
+  },
+  {
+   "answer": "Embassy to Achilles",
+   "tier": 3
+  },
+  {
+   "answer": "Wrath of Achilles",
+   "tier": 3,
+   "aliases": [
+    "Rage of Achilles"
+   ]
+  },
+  {
+   "answer": "Ransom of Hector",
+   "tier": 3
+  },
+  {
+   "answer": "Fall of Troy",
+   "tier": 3,
+   "aliases": [
+    "Sack of Troy",
+    "Ilioupersis"
+   ]
+  },
+  {
+   "answer": "Rape of Cassandra",
+   "tier": 3
+  },
+  {
+   "answer": "Death of Achilles",
+   "tier": 3
+  },
+  {
+   "answer": "Death of Hector",
+   "tier": 3
+  },
+  {
+   "answer": "Death of Patroclus",
+   "tier": 3
+  },
+  {
+   "answer": "Sacrifice of Iphigenia",
+   "tier": 3
+  },
+  {
+   "answer": "Ten-year war",
+   "tier": 3
+  },
+  {
+   "answer": "Epic Cycle",
+   "tier": 3
+  },
+  {
+   "answer": "Cypria",
+   "tier": 3
+  },
+  {
+   "answer": "Aethiopis",
+   "tier": 3
+  },
+  {
+   "answer": "Little Iliad",
+   "tier": 3
+  },
+  {
+   "answer": "Nostoi",
+   "tier": 3
+  },
+  {
+   "answer": "Telegony",
+   "tier": 3
+  },
+  {
+   "answer": "Aeneid",
+   "tier": 3
+  },
+  {
+   "answer": "Trojan Women",
+   "tier": 3
+  },
+  {
+   "answer": "Troilus and Cressida",
+   "tier": 3,
+   "aliases": [
+    "Cressida",
+    "Criseyde"
+   ]
+  },
+  {
+   "answer": "Aegis",
+   "tier": 3
+  },
+  {
+   "answer": "Zeus's scales",
+   "tier": 3,
+   "aliases": [
+    "Golden scales"
+   ]
+  },
+  {
+   "answer": "Arrows of Apollo",
+   "tier": 3,
+   "aliases": [
+    "Plague arrows"
+   ]
+  },
+  {
+   "answer": "Plague of Apollo",
+   "tier": 3
+  },
+  {
+   "answer": "Xanthus and Balius",
+   "tier": 3,
+   "aliases": [
+    "Balius",
+    "Xanthus the horse"
+   ]
+  },
+  {
+   "answer": "Pedasus",
+   "tier": 3
+  },
+  {
+   "answer": "Horses of Rhesus",
+   "tier": 3
+  },
+  {
+   "answer": "Spear of Achilles",
+   "tier": 3,
+   "aliases": [
+    "Pelian spear",
+    "Pelian ash spear"
+   ]
+  },
+  {
+   "answer": "Boar's tusk helmet",
+   "tier": 3
+  },
+  {
+   "answer": "Nestor's cup",
+   "tier": 3,
+   "aliases": [
+    "Cup of Nestor"
+   ]
+  },
+  {
+   "answer": "Sceptre of Agamemnon",
+   "tier": 3
+  },
+  {
+   "answer": "Apple inscribed To the Fairest",
+   "tier": 3,
+   "aliases": [
+    "To the fairest",
+    "Kallisti"
+   ]
+  },
+  {
+   "answer": "Mount Olympus",
+   "tier": 3,
+   "aliases": [
+    "Olympus"
+   ]
+  },
+  {
+   "answer": "White Island",
+   "tier": 3,
+   "aliases": [
+    "Leuke"
+   ]
+  },
+  {
+   "answer": "Lemnos",
+   "tier": 3
+  },
+  {
+   "answer": "Lesbos",
+   "tier": 3
+  },
+  {
+   "answer": "Thebe",
+   "tier": 3
+  },
+  {
+   "answer": "Phthia",
+   "tier": 3
+  },
+  {
+   "answer": "Ithaca",
+   "tier": 3
+  },
+  {
+   "answer": "Pylos",
+   "tier": 3
+  },
+  {
+   "answer": "Argos",
+   "tier": 3
+  },
+  {
+   "answer": "Salamis",
+   "tier": 3
+  },
+  {
+   "answer": "Crete",
+   "tier": 3
+  },
+  {
+   "answer": "Locris",
+   "tier": 3
+  },
+  {
+   "answer": "Euboea",
+   "tier": 3
+  },
+  {
+   "answer": "Thessaly",
+   "tier": 3
+  },
+  {
+   "answer": "Boeotia",
+   "tier": 3
+  },
+  {
+   "answer": "Arcadia",
+   "tier": 3
+  },
+  {
+   "answer": "Catalogue of Ships",
+   "aliases": [
+    "Catalog of Ships"
+   ],
+   "tier": 3
   }
  ],
  "traps": [

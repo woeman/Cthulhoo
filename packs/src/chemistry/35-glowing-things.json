@@ -10,14 +10,18 @@
    "aliases": [
     "Fireflies",
     "Lightning bug",
-    "Lightning bugs"
+    "Lightning bugs",
+    "Firefly beetle",
+    "Lampyridae"
    ],
    "tier": 1
   },
   {
    "answer": "Glow-worm",
    "aliases": [
-    "Glowworms"
+    "Glowworms",
+    "NZ glowworm",
+    "Arachnocampa"
    ],
    "tier": 1
   },
@@ -25,7 +29,9 @@
    "answer": "Glow stick",
    "aliases": [
     "Glow sticks",
-    "Light stick"
+    "Light stick",
+    "Chemical light",
+    "Cyalume"
    ],
    "tier": 1
   },
@@ -34,7 +40,9 @@
    "aliases": [
     "Star",
     "Glow-in-the-dark stars",
-    "Glow stars"
+    "Glow stars",
+    "Ceiling stars",
+    "Plastic stars"
    ],
    "tier": 1
   },
@@ -50,7 +58,9 @@
   {
    "answer": "Anglerfish",
    "aliases": [
-    "Angler"
+    "Angler",
+    "Anglerfishes",
+    "Deep sea anglerfish"
    ],
    "tier": 2
   },
@@ -59,7 +69,11 @@
    "aliases": [
     "Jelly",
     "Comb jelly",
-    "Ctenophore"
+    "Ctenophore",
+    "Jellyfishes",
+    "Crystal jelly",
+    "Aequorea",
+    "Comb jellies"
    ],
    "tier": 2
   },
@@ -70,7 +84,12 @@
     "Dinoflagellates",
     "Sea sparkle",
     "Noctiluca",
-    "Bioluminescence"
+    "Bioluminescence",
+    "Glowing plankton",
+    "Phytoplankton",
+    "Glowing waves",
+    "Blue tears",
+    "Glowing algae"
    ],
    "tier": 2
   },
@@ -78,10 +97,18 @@
    "answer": "Glowing mushrooms",
    "aliases": [
     "Ghost fungus",
+    "Fungi",
+    "Fungus",
     "Ghost mushroom",
     "Foxfire",
     "Bioluminescent fungi",
-    "Mushrooms"
+    "Mushrooms",
+    "Glowing fungi",
+    "Glowing fungus",
+    "Honey fungus",
+    "Jack-o'-lantern mushroom",
+    "Bitter oyster",
+    "Mycena"
    ],
    "tier": 2
   },
@@ -91,40 +118,66 @@
     "Watch hands",
     "Watch",
     "Clock face",
-    "Luminous dial"
+    "Luminous dial",
+    "Luminous watch hands",
+    "Watch face"
    ],
    "tier": 2
   },
   {
    "answer": "Phosphorus",
+   "aliases": [
+    "Phosphorous",
+    "White phosphorus",
+    "Phosphor",
+    "Phosphorescence"
+   ],
    "tier": 2
   },
   {
    "answer": "Radium",
+   "aliases": [
+    "Radium paint",
+    "Radium dial",
+    "Radium girls"
+   ],
    "tier": 2
   },
   {
    "answer": "Tritium",
+   "aliases": [
+    "Tritium sights",
+    "Tritium keychain",
+    "Tritium vial",
+    "Gaseous tritium light source"
+   ],
    "tier": 2
   },
   {
    "answer": "Uranium glass",
    "aliases": [
-    "Vaseline glass"
+    "Vaseline glass",
+    "Uranium",
+    "Vaseline glassware",
+    "Canary glass"
    ],
    "tier": 2
   },
   {
    "answer": "Scorpions",
    "aliases": [
-    "Scorpion"
+    "Scorpion",
+    "Scorpions under UV"
    ],
    "tier": 2
   },
   {
    "answer": "Lava",
    "aliases": [
-    "Magma"
+    "Magma",
+    "Volcano",
+    "Molten lava",
+    "Molten rock"
    ],
    "tier": 2
   },
@@ -132,7 +185,8 @@
    "answer": "Embers",
    "aliases": [
     "Coals",
-    "Hot coals"
+    "Hot coals",
+    "Glowing embers"
    ],
    "tier": 2
   },
@@ -148,7 +202,8 @@
   {
    "answer": "Exit sign",
    "aliases": [
-    "Exit signs"
+    "Exit signs",
+    "Emergency exit sign"
    ],
    "tier": 2
   },
@@ -163,7 +218,12 @@
    "answer": "Glow paint",
    "aliases": [
     "Luminous paint",
-    "Glow-in-the-dark paint"
+    "Glow-in-the-dark paint",
+    "Glow-in-the-dark",
+    "Strontium aluminate",
+    "Zinc sulfide",
+    "Zinc sulphide",
+    "Luminous ink"
    ],
    "tier": 2
   },
@@ -171,7 +231,11 @@
    "answer": "Highlighter",
    "aliases": [
     "Highlighters",
-    "Fluorescent"
+    "Fluorescent",
+    "Highlighter pen",
+    "Fluorescent paint",
+    "Fluorescent ink",
+    "Neon highlighter"
    ],
    "tier": 2
   },
@@ -179,7 +243,15 @@
    "answer": "Phone",
    "aliases": [
     "Phone screen",
-    "Screen"
+    "Screen",
+    "TV",
+    "Television",
+    "Mobile phone",
+    "Smartphone",
+    "iPhone",
+    "Cell phone",
+    "TV screen",
+    "Computer screen"
    ],
    "tier": 2
   },
@@ -190,14 +262,21 @@
   {
    "answer": "Candle",
    "aliases": [
-    "Candles"
+    "Candles",
+    "Candlelight",
+    "Candle flame",
+    "Tealight"
    ],
    "tier": 2
   },
   {
    "answer": "Torch",
    "aliases": [
-    "Flashlight"
+    "Flashlight",
+    "Lamp",
+    "Head torch",
+    "Headlamp",
+    "Lantern"
    ],
    "tier": 2
   },
@@ -205,7 +284,9 @@
    "answer": "Neon",
    "aliases": [
     "Neon sign",
-    "Neon light"
+    "Neon light",
+    "Neon tube",
+    "Neon gas"
    ],
    "tier": 2
   },
@@ -215,18 +296,24 @@
     "Northern lights",
     "Southern lights",
     "Aurora australis",
-    "Aurora borealis"
+    "Aurora borealis",
+    "Aurorae"
    ],
    "tier": 2
   },
   {
    "answer": "Lightning",
+   "aliases": [
+    "Lightning bolt",
+    "Ball lightning"
+   ],
    "tier": 2
   },
   {
    "answer": "Comets",
    "aliases": [
-    "Comet"
+    "Comet",
+    "Comet tail"
    ],
    "tier": 2
   },
@@ -253,7 +340,11 @@
    "aliases": [
     "Ignis fatuus",
     "Marsh gas",
-    "Min Min light"
+    "Min Min light",
+    "Wisp",
+    "Ghost lights",
+    "Spook lights",
+    "Marfa lights"
    ],
    "tier": 2
   },
@@ -262,18 +353,26 @@
    "aliases": [
     "Vampire squid",
     "Firefly squid",
-    "Hawaiian bobtail squid"
+    "Hawaiian bobtail squid",
+    "Bobtail squid",
+    "Glowing squid"
    ],
    "tier": 2
   },
   {
    "answer": "Lanternfish",
+   "aliases": [
+    "Myctophid",
+    "Lanternfishes"
+   ],
    "tier": 3
   },
   {
    "answer": "Dragonfish",
    "aliases": [
-    "Black dragonfish"
+    "Black dragonfish",
+    "Stoplight loosejaw",
+    "Loosejaw"
    ],
    "tier": 3
   },
@@ -281,28 +380,45 @@
    "answer": "Deep sea fish",
    "aliases": [
     "Viperfish",
-    "Hatchetfish"
+    "Hatchetfish",
+    "Deep sea creatures",
+    "Flashlight fish",
+    "Barreleye"
    ],
    "tier": 3
   },
   {
    "answer": "Krill",
+   "aliases": [
+    "Euphausiids"
+   ],
    "tier": 3
   },
   {
    "answer": "Sharks",
    "aliases": [
     "Lantern shark",
-    "Cookiecutter shark"
+    "Cookiecutter shark",
+    "Glowing shark",
+    "Kitefin shark",
+    "Swell shark",
+    "Velvet belly"
    ],
    "tier": 3
   },
   {
    "answer": "Click beetle",
+   "aliases": [
+    "Headlight beetle",
+    "Cucujo"
+   ],
    "tier": 3
   },
   {
    "answer": "Millipede",
+   "aliases": [
+    "Motyxia"
+   ],
    "tier": 3
   },
   {
@@ -314,12 +430,18 @@
   },
   {
    "answer": "Coral",
+   "aliases": [
+    "Fluorescent coral"
+   ],
    "tier": 3
   },
   {
    "answer": "Ostracods",
    "aliases": [
-    "Sea fireflies"
+    "Sea fireflies",
+    "Sea firefly",
+    "Umihotaru",
+    "Vargula"
    ],
    "tier": 3
   },
@@ -327,30 +449,43 @@
    "answer": "Glowing tonic water",
    "aliases": [
     "Tonic water",
-    "Quinine"
+    "Quinine",
+    "Gin and tonic"
    ],
    "tier": 3
   },
   {
    "answer": "Teeth under UV light",
    "aliases": [
-    "Teeth"
+    "Teeth",
+    "White teeth"
    ],
    "tier": 3
   },
   {
    "answer": "Glofish",
+   "aliases": [
+    "Glowing fish",
+    "Glow fish",
+    "GFP fish"
+   ],
    "tier": 3
   },
   {
    "answer": "Cherenkov radiation",
    "aliases": [
-    "Nuclear reactor"
+    "Nuclear reactor",
+    "Cerenkov radiation",
+    "Reactor",
+    "Spent fuel"
    ],
    "tier": 3
   },
   {
    "answer": "Luminol",
+   "aliases": [
+    "Blood under luminol"
+   ],
    "tier": 3
   },
   {
@@ -358,7 +493,16 @@
    "aliases": [
     "Glow toys",
     "Glow bracelet",
-    "Glow necklace"
+    "Glow necklace",
+    "Glow ball",
+    "Glow-in-the-dark stickers",
+    "Glow stickers",
+    "Glow-in-the-dark skeleton",
+    "Glow-in-the-dark t-shirt",
+    "Glow in the dark shoes",
+    "Glow-in-the-dark frisbee",
+    "Glow-in-the-dark yo-yo",
+    "Glow golf balls"
    ],
    "tier": 3
   },
@@ -367,13 +511,23 @@
    "aliases": [
     "Fluorite",
     "Willemite",
-    "Calcite"
+    "Calcite",
+    "Fluorescent minerals",
+    "Glowing rocks",
+    "Autunite",
+    "Scheelite",
+    "Hackmanite"
    ],
    "tier": 3
   },
   {
    "answer": "Platypus",
    "tier": 3,
+   "aliases": [
+    "Platypuses",
+    "Flying squirrels",
+    "Springhare"
+   ],
    "lenient": [
     {
      "line": "Their fur glows under UV light, not in pure dark. The deep was surprised too."
@@ -393,7 +547,10 @@
    "answer": "Waitomo Caves",
    "aliases": [
     "Glowworm caves",
-    "Waitomo"
+    "Waitomo",
+    "Waitomo Glowworm Caves",
+    "Glowworm Grotto",
+    "Te Anau caves"
    ],
    "tier": 3
   },
@@ -401,7 +558,11 @@
    "answer": "Mosquito Bay",
    "aliases": [
     "Bioluminescent bay",
-    "Vaadhoo"
+    "Vaadhoo",
+    "Glowing beach",
+    "Bioluminescent beach",
+    "Luminous Lagoon",
+    "Jervis Bay"
    ],
    "tier": 3
   },
@@ -409,7 +570,10 @@
    "answer": "Fire",
    "aliases": [
     "Flame",
-    "Campfire"
+    "Campfire",
+    "Bonfire",
+    "Fireplace",
+    "Fire pit"
    ],
    "tier": 3
   },
@@ -417,7 +581,10 @@
    "answer": "Light bulb",
    "aliases": [
     "Bulb",
-    "LED"
+    "LED",
+    "Fairy lights",
+    "Christmas lights",
+    "Lighthouse"
    ],
    "tier": 3
   },
@@ -428,6 +595,433 @@
    ],
    "tier": 6,
    "lore": "A beetle larva of South America with green lights along its sides and a red headlamp, the only known creature to make red light on land."
+  },
+  {
+   "answer": "Green fluorescent protein",
+   "tier": 3,
+   "aliases": [
+    "GFP"
+   ]
+  },
+  {
+   "answer": "Luciferin",
+   "tier": 3
+  },
+  {
+   "answer": "Luciferase",
+   "tier": 3
+  },
+  {
+   "answer": "Aequorin",
+   "tier": 3
+  },
+  {
+   "answer": "Firefly luciferase",
+   "tier": 3
+  },
+  {
+   "answer": "Glowing bacteria",
+   "tier": 3,
+   "aliases": [
+    "Bioluminescent bacteria",
+    "Vibrio fischeri",
+    "Aliivibrio"
+   ]
+  },
+  {
+   "answer": "Photobacterium",
+   "tier": 3
+  },
+  {
+   "answer": "Glowing snail",
+   "tier": 3,
+   "aliases": [
+    "Glowing snails",
+    "Quantula"
+   ]
+  },
+  {
+   "answer": "Fireworm",
+   "tier": 3
+  },
+  {
+   "answer": "Pyrosome",
+   "tier": 3,
+   "aliases": [
+    "Pyrosomes",
+    "Sea pickle",
+    "Fire body"
+   ]
+  },
+  {
+   "answer": "Siphonophore",
+   "tier": 3,
+   "aliases": [
+    "Siphonophores"
+   ]
+  },
+  {
+   "answer": "Sea pansy",
+   "tier": 3
+  },
+  {
+   "answer": "Cockroaches",
+   "tier": 3,
+   "aliases": [
+    "Glowing cockroach",
+    "Lucihormetica"
+   ]
+  },
+  {
+   "answer": "Rotting wood",
+   "tier": 3,
+   "aliases": [
+    "Rotten wood",
+    "Glowing wood"
+   ]
+  },
+  {
+   "answer": "Airglow",
+   "tier": 3
+  },
+  {
+   "answer": "Zodiacal light",
+   "tier": 3
+  },
+  {
+   "answer": "Gegenschein",
+   "tier": 3
+  },
+  {
+   "answer": "St Elmo's fire",
+   "tier": 3
+  },
+  {
+   "answer": "Jack-o'-lantern",
+   "tier": 3,
+   "aliases": [
+    "Pumpkin lantern",
+    "Carved pumpkin"
+   ]
+  },
+  {
+   "answer": "Lantern man",
+   "tier": 3
+  },
+  {
+   "answer": "Hitodama",
+   "tier": 3
+  },
+  {
+   "answer": "Kitsunebi",
+   "tier": 3
+  },
+  {
+   "answer": "Brown Mountain lights",
+   "tier": 3
+  },
+  {
+   "answer": "Hessdalen lights",
+   "tier": 3
+  },
+  {
+   "answer": "Naga fireballs",
+   "tier": 3
+  },
+  {
+   "answer": "Neon paint",
+   "tier": 3
+  },
+  {
+   "answer": "Glow tape",
+   "tier": 3
+  },
+  {
+   "answer": "Glow in the dark tape",
+   "tier": 3
+  },
+  {
+   "answer": "Emergency lighting",
+   "tier": 3
+  },
+  {
+   "answer": "Flare",
+   "tier": 3,
+   "aliases": [
+    "Flares",
+    "Distress flare"
+   ]
+  },
+  {
+   "answer": "Sparklers",
+   "tier": 3,
+   "aliases": [
+    "Sparkler"
+   ]
+  },
+  {
+   "answer": "Fireworks",
+   "tier": 3
+  },
+  {
+   "answer": "Lava lamp",
+   "tier": 3
+  },
+  {
+   "answer": "Plasma ball",
+   "tier": 3,
+   "aliases": [
+    "Plasma globe"
+   ]
+  },
+  {
+   "answer": "Fluorescent tube",
+   "tier": 3,
+   "aliases": [
+    "Fluorescent light",
+    "Fluoro"
+   ]
+  },
+  {
+   "answer": "LEDs",
+   "tier": 3
+  },
+  {
+   "answer": "Laser",
+   "tier": 3,
+   "aliases": [
+    "Lasers"
+   ]
+  },
+  {
+   "answer": "Black light",
+   "tier": 3,
+   "aliases": [
+    "UV light"
+   ]
+  },
+  {
+   "answer": "Molten metal",
+   "tier": 3,
+   "aliases": [
+    "Molten iron",
+    "Red-hot iron",
+    "Glowing metal",
+    "Forge"
+   ]
+  },
+  {
+   "answer": "Furnace",
+   "tier": 3,
+   "aliases": [
+    "Kiln"
+   ]
+  },
+  {
+   "answer": "Toaster",
+   "tier": 3
+  },
+  {
+   "answer": "Electric stove",
+   "tier": 3,
+   "aliases": [
+    "Hot plate"
+   ]
+  },
+  {
+   "answer": "Bar heater",
+   "tier": 3,
+   "aliases": [
+    "Radiant heater"
+   ]
+  },
+  {
+   "answer": "Cigarette",
+   "tier": 3,
+   "aliases": [
+    "Cigar"
+   ]
+  },
+  {
+   "answer": "Incense",
+   "tier": 3
+  },
+  {
+   "answer": "Barbecue",
+   "tier": 3,
+   "aliases": [
+    "BBQ"
+   ]
+  },
+  {
+   "answer": "Oil lamp",
+   "tier": 3,
+   "aliases": [
+    "Kerosene lamp"
+   ]
+  },
+  {
+   "answer": "Gas lamp",
+   "tier": 3
+  },
+  {
+   "answer": "Bunsen burner",
+   "tier": 3
+  },
+  {
+   "answer": "Magnesium",
+   "tier": 3
+  },
+  {
+   "answer": "Sodium lamp",
+   "tier": 3,
+   "aliases": [
+    "Sodium lights"
+   ]
+  },
+  {
+   "answer": "Lightsaber",
+   "tier": 3
+  },
+  {
+   "answer": "Rudolph's nose",
+   "tier": 3,
+   "aliases": [
+    "Rudolph"
+   ]
+  },
+  {
+   "answer": "Tinker Bell",
+   "tier": 3
+  },
+  {
+   "answer": "Arc reactor",
+   "tier": 3
+  },
+  {
+   "answer": "Microwave clock",
+   "tier": 3,
+   "aliases": [
+    "Digital clock"
+   ]
+  },
+  {
+   "answer": "Standby light",
+   "tier": 3
+  },
+  {
+   "answer": "Milky Way",
+   "tier": 3
+  },
+  {
+   "answer": "Shooting stars",
+   "tier": 3,
+   "aliases": [
+    "Shooting star",
+    "Meteors"
+   ]
+  },
+  {
+   "answer": "Nebula",
+   "tier": 3,
+   "aliases": [
+    "Nebulae"
+   ]
+  },
+  {
+   "answer": "Galaxies",
+   "tier": 3,
+   "aliases": [
+    "Galaxy"
+   ]
+  },
+  {
+   "answer": "Noctilucent clouds",
+   "tier": 3
+  },
+  {
+   "answer": "Milky seas",
+   "tier": 3
+  },
+  {
+   "answer": "Glowing frog",
+   "tier": 3
+  },
+  {
+   "answer": "Firefly petunia",
+   "tier": 3
+  },
+  {
+   "answer": "Brittle star",
+   "tier": 3
+  },
+  {
+   "answer": "Fungus gnat",
+   "tier": 3
+  },
+  {
+   "answer": "Atolla jellyfish",
+   "tier": 3
+  },
+  {
+   "answer": "Bristlemouth",
+   "tier": 3
+  },
+  {
+   "answer": "Glow-in-the-dark nail polish",
+   "tier": 3
+  },
+  {
+   "answer": "UV tattoo",
+   "tier": 3,
+   "aliases": [
+    "Glow tattoo"
+   ]
+  },
+  {
+   "answer": "Wint-O-Green Life Savers",
+   "tier": 3,
+   "aliases": [
+    "Wintergreen Life Savers"
+   ]
+  },
+  {
+   "answer": "Fluorescence",
+   "tier": 3
+  },
+  {
+   "answer": "Luminescence",
+   "tier": 3,
+   "aliases": [
+    "Bioluminescent"
+   ]
+  },
+  {
+   "answer": "Chemiluminescence",
+   "tier": 3
+  },
+  {
+   "answer": "Phosphorescent",
+   "tier": 3
+  },
+  {
+   "answer": "Radioactive waste",
+   "tier": 3
+  },
+  {
+   "answer": "Plutonium",
+   "tier": 3
+  },
+  {
+   "answer": "Spirit orbs",
+   "tier": 3,
+   "aliases": [
+    "Orbs"
+   ]
+  },
+  {
+   "answer": "Ectoplasm",
+   "tier": 3
   }
  ],
  "traps": [

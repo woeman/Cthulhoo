@@ -9,47 +9,84 @@
    "answer": "Money",
    "aliases": [
     "Money Pink Floyd",
-    "Pink Floyd Money"
+    "Pink Floyd Money",
+    "Money by Pink Floyd",
+    "Money Cardi B",
+    "LISA Money"
    ],
    "tier": 1
   },
   {
    "answer": "Money, Money, Money",
    "aliases": [
-    "Money Money Money ABBA"
+    "Money Money Money ABBA",
+    "Money Money Money by ABBA",
+    "Money money money money"
    ],
    "tier": 1
   },
   {
    "answer": "Price Tag",
+   "aliases": [
+    "Price Tag Jessie J",
+    "It's not about the money"
+   ],
    "tier": 1
   },
   {
    "answer": "Can't Buy Me Love",
+   "aliases": [
+    "Can't Buy Me Love Beatles"
+   ],
    "tier": 1
   },
   {
    "answer": "Material Girl",
+   "aliases": [
+    "Material World",
+    "Living in a material world"
+   ],
    "tier": 1
   },
   {
    "answer": "Gold Digger",
+   "aliases": [
+    "Gold Digga",
+    "Gold Digger Kanye"
+   ],
    "tier": 1
   },
   {
    "answer": "Billionaire",
+   "aliases": [
+    "Billionare",
+    "I wanna be a billionaire",
+    "Billionaire Travie McCoy"
+   ],
    "tier": 1
   },
   {
    "answer": "Money for Nothing",
+   "aliases": [
+    "Money for Nothing Dire Straits",
+    "Money for nothing and chicks for free",
+    "Money for nothin"
+   ],
    "tier": 2
   },
   {
    "answer": "Bills, Bills, Bills",
+   "aliases": [
+    "Bills Bills Bills Destiny's Child"
+   ],
    "tier": 2
   },
   {
    "answer": "Rich Girl",
+   "aliases": [
+    "Rich Girl Hall and Oates",
+    "Rich Girl Gwen Stefani"
+   ],
    "tier": 2
   },
   {
@@ -71,19 +108,24 @@
   {
    "answer": "Mo Money Mo Problems",
    "aliases": [
-    "More Money More Problems"
+    "More Money More Problems",
+    "Mo Money Mo Problemz"
    ],
    "tier": 2
   },
   {
    "answer": "C.R.E.A.M.",
    "aliases": [
-    "Cash Rules Everything Around Me"
+    "Cash Rules Everything Around Me",
+    "Cream Wu-Tang"
    ],
    "tier": 2
   },
   {
    "answer": "Taxman",
+   "aliases": [
+    "Taxman Beatles"
+   ],
    "tier": 2
   },
   {
@@ -99,6 +141,10 @@
   },
   {
    "answer": "If I Were a Rich Man",
+   "aliases": [
+    "If I was a rich man",
+    "Ya ba dibba dibba dum"
+   ],
    "tier": 2
   },
   {
@@ -122,6 +168,9 @@
   },
   {
    "answer": "Sixteen Tons",
+   "aliases": [
+    "Another day older and deeper in debt"
+   ],
    "tier": 2
   },
   {
@@ -150,16 +199,23 @@
   },
   {
    "answer": "Royals",
+   "aliases": [
+    "We'll never be royals"
+   ],
    "tier": 2
   },
   {
    "answer": "Thrift Shop",
+   "aliases": [
+    "Thrift Shop Macklemore"
+   ],
    "tier": 2
   },
   {
    "answer": "7 Rings",
    "aliases": [
-    "Seven Rings"
+    "Seven Rings",
+    "7 rings Ariana"
    ],
    "tier": 2
   },
@@ -169,10 +225,16 @@
   },
   {
    "answer": "Money Trees",
+   "aliases": [
+    "Money Trees Kendrick"
+   ],
    "tier": 2
   },
   {
    "answer": "Bodak Yellow",
+   "aliases": [
+    "Bodak"
+   ],
    "tier": 2
   },
   {
@@ -201,7 +263,9 @@
   {
    "answer": "9 to 5",
    "aliases": [
-    "Nine to Five"
+    "Nine to Five",
+    "Nine to Five Dolly Parton",
+    "9 to 5 Dolly"
    ],
    "tier": 2
   },
@@ -211,6 +275,9 @@
   },
   {
    "answer": "She Works Hard for the Money",
+   "aliases": [
+    "She Works Hard for Her Money"
+   ],
    "tier": 2
   },
   {
@@ -263,6 +330,9 @@
   },
   {
    "answer": "We're in the Money",
+   "aliases": [
+    "We're in the money, we're in the money"
+   ],
    "tier": 3
   },
   {
@@ -278,10 +348,16 @@
   },
   {
    "answer": "Money Honey",
+   "aliases": [
+    "Money Honey Lady Gaga"
+   ],
    "tier": 2
   },
   {
    "answer": "Easy Money",
+   "aliases": [
+    "Easy Money Billy Joel"
+   ],
    "tier": 3
   },
   {
@@ -353,6 +429,9 @@
   },
   {
    "answer": "Money Changes Everything",
+   "aliases": [
+    "Money Changes Everything Cyndi Lauper"
+   ],
    "tier": 3
   },
   {
@@ -365,6 +444,10 @@
   },
   {
    "answer": "All About the Benjamins",
+   "aliases": [
+    "It's All About the Benjamins",
+    "Benjamins"
+   ],
    "tier": 3
   },
   {
@@ -373,6 +456,9 @@
   },
   {
    "answer": "Bling Bling",
+   "aliases": [
+    "Bling Bling Lil Wayne"
+   ],
    "tier": 3
   },
   {
@@ -389,6 +475,9 @@
   },
   {
    "answer": "Wall Street Shuffle",
+   "aliases": [
+    "Wall Street Shuffle 10cc"
+   ],
    "tier": 3
   },
   {
@@ -419,6 +508,274 @@
    ],
    "tier": 6,
    "lore": "Stephen Foster's 1854 plea for the poor. Its writer died in a New York charity ward ten years later with 38 cents in his pocket."
+  },
+  {
+   "answer": "Money on My Mind",
+   "tier": 2
+  },
+  {
+   "answer": "Money in the Bank",
+   "tier": 2
+  },
+  {
+   "answer": "Money Longer",
+   "tier": 2
+  },
+  {
+   "answer": "Money Power Glory",
+   "tier": 2
+  },
+  {
+   "answer": "Money Ain't a Thang",
+   "tier": 2
+  },
+  {
+   "answer": "Money Over Everything",
+   "tier": 2
+  },
+  {
+   "answer": "Money to Blow",
+   "tier": 2
+  },
+  {
+   "answer": "Money in the Grave",
+   "tier": 2
+  },
+  {
+   "answer": "Money Don't Matter 2 Night",
+   "tier": 2
+  },
+  {
+   "answer": "Money's Too Tight to Mention",
+   "tier": 2
+  },
+  {
+   "answer": "Money Go Round",
+   "tier": 2
+  },
+  {
+   "answer": "Money Jungle",
+   "tier": 2
+  },
+  {
+   "answer": "Moneygrabber",
+   "tier": 2
+  },
+  {
+   "answer": "Make It Rain",
+   "tier": 2
+  },
+  {
+   "answer": "Cash Money",
+   "tier": 2
+  },
+  {
+   "answer": "Cash Flow",
+   "tier": 2
+  },
+  {
+   "answer": "Paper Planes",
+   "tier": 2
+  },
+  {
+   "answer": "Paid the Cost to Be the Boss",
+   "tier": 2
+  },
+  {
+   "answer": "Pay Up",
+   "tier": 2
+  },
+  {
+   "answer": "Broke Boi",
+   "tier": 2
+  },
+  {
+   "answer": "Broke",
+   "tier": 2
+  },
+  {
+   "answer": "Flat Broke",
+   "tier": 2
+  },
+  {
+   "answer": "Rich and Famous",
+   "tier": 2
+  },
+  {
+   "answer": "Rich Spirit",
+   "tier": 2
+  },
+  {
+   "answer": "Richest Man in Babylon",
+   "tier": 2
+  },
+  {
+   "answer": "Billion Dollar Baby",
+   "tier": 2
+  },
+  {
+   "answer": "Millionaire",
+   "tier": 2
+  },
+  {
+   "answer": "Who Wants to Be a Millionaire?",
+   "tier": 2
+  },
+  {
+   "answer": "Million Dollar Bill",
+   "tier": 2
+  },
+  {
+   "answer": "Five Dollar Bill",
+   "tier": 2
+  },
+  {
+   "answer": "Dollar Bill",
+   "tier": 2
+  },
+  {
+   "answer": "Dollars and Cents",
+   "tier": 2
+  },
+  {
+   "answer": "Two Cents",
+   "tier": 2
+  },
+  {
+   "answer": "Pennies",
+   "tier": 2
+  },
+  {
+   "answer": "Silver Dollar",
+   "tier": 2
+  },
+  {
+   "answer": "Gold Rush",
+   "tier": 2
+  },
+  {
+   "answer": "Gold Teeth",
+   "tier": 2
+  },
+  {
+   "answer": "Diamonds from Sierra Leone",
+   "tier": 2
+  },
+  {
+   "answer": "Diamonds and Pearls",
+   "tier": 2
+  },
+  {
+   "answer": "Poor Little Rich Girl",
+   "tier": 2
+  },
+  {
+   "answer": "Cha-Ching",
+   "tier": 2
+  },
+  {
+   "answer": "Ching Ching",
+   "tier": 2
+  },
+  {
+   "answer": "Hustlin'",
+   "tier": 2
+  },
+  {
+   "answer": "Get Rich Quick",
+   "tier": 2
+  },
+  {
+   "answer": "Mula",
+   "tier": 2
+  },
+  {
+   "answer": "Moolah",
+   "tier": 2
+  },
+  {
+   "answer": "Bankroll",
+   "tier": 2,
+   "aliases": [
+    "Bankroll Fresh"
+   ]
+  },
+  {
+   "answer": "Racks",
+   "tier": 2,
+   "aliases": [
+    "Racks on Racks"
+   ]
+  },
+  {
+   "answer": "Bandz a Make Her Dance",
+   "tier": 2
+  },
+  {
+   "answer": "Stacks",
+   "tier": 2
+  },
+  {
+   "answer": "Rich Forever",
+   "tier": 2
+  },
+  {
+   "answer": "Super Rich Kids",
+   "tier": 2
+  },
+  {
+   "answer": "Pay Me What You Owe Me",
+   "tier": 2
+  },
+  {
+   "answer": "Takin' Care of Business",
+   "tier": 2,
+   "aliases": [
+    "Taking Care of Business"
+   ]
+  },
+  {
+   "answer": "Big Money",
+   "tier": 2
+  },
+  {
+   "answer": "I Need a Dollar",
+   "tier": 2
+  },
+  {
+   "answer": "Spend My Money",
+   "tier": 2
+  },
+  {
+   "answer": "Loan Shark",
+   "tier": 2
+  },
+  {
+   "answer": "Workin' Man Blues",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "About work more than money, but the pay packet is the point. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Five O'Clock World",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "About work more than money, but the pay packet is the point. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Car Wash",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "About work more than money, but the pay packet is the point. The deep allows it."
+    }
+   ]
   }
  ],
  "traps": [

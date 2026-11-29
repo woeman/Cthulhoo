@@ -10,7 +10,10 @@
    "aliases": [
     "Caymans",
     "Grand Cayman",
-    "Cayman"
+    "Cayman",
+    "Caymen Islands",
+    "Caiman Islands",
+    "Georgetown Cayman"
    ],
    "tier": 1
   },
@@ -19,22 +22,46 @@
    "aliases": [
     "Swiss",
     "Zurich",
-    "Geneva"
+    "Geneva",
+    "Swiss bank accounts",
+    "Genève",
+    "Lugano",
+    "Zug",
+    "Swiss Confederation"
    ],
    "tier": 1
   },
   {
    "answer": "Panama",
+   "aliases": [
+    "Panama City",
+    "Republic of Panama",
+    "Panama Papers",
+    "Offshore trust",
+    "Shell corporation",
+    "Numbered account",
+    "Brass plate company",
+    "Letterbox company",
+    "Paradise Papers",
+    "Pandora Papers",
+    "Swiss Leaks",
+    "Offshore Leaks"
+   ],
    "tier": 1
   },
   {
    "answer": "Bermuda",
+   "aliases": [
+    "Hamilton Bermuda"
+   ],
    "tier": 1
   },
   {
    "answer": "Bahamas",
    "aliases": [
-    "Nassau"
+    "Nassau",
+    "Bahama Islands",
+    "Commonwealth of the Bahamas"
    ],
    "tier": 2
   },
@@ -43,134 +70,223 @@
    "aliases": [
     "BVI",
     "Virgin Islands",
-    "Tortola"
+    "Tortola",
+    "BVIs",
+    "British Virgin Isles",
+    "Road Town"
    ],
    "tier": 2
   },
   {
    "answer": "Luxembourg",
    "aliases": [
-    "Luxemburg"
+    "Luxemburg",
+    "Luxembourg City",
+    "Grand Duchy of Luxembourg",
+    "LuxLeaks"
    ],
    "tier": 2
   },
   {
    "answer": "Monaco",
    "aliases": [
-    "Monte Carlo"
+    "Monte Carlo",
+    "Principality of Monaco"
    ],
    "tier": 2
   },
   {
    "answer": "Jersey",
+   "aliases": [
+    "Bailiwick of Jersey",
+    "St Helier"
+   ],
    "tier": 2
   },
   {
    "answer": "Isle of Man",
+   "aliases": [
+    "Douglas Isle of Man",
+    "Manx"
+   ],
    "tier": 2
   },
   {
    "answer": "Ireland",
    "aliases": [
-    "Dublin"
+    "Dublin",
+    "Republic of Ireland",
+    "Éire",
+    "Double Irish",
+    "Double Irish with a Dutch Sandwich"
    ],
    "tier": 2
   },
   {
    "answer": "Liechtenstein",
+   "aliases": [
+    "Lichtenstein",
+    "Vaduz"
+   ],
    "tier": 2
   },
   {
    "answer": "Singapore",
+   "aliases": [
+    "Singapura"
+   ],
    "tier": 2
   },
   {
    "answer": "Delaware",
+   "aliases": [
+    "Wilmington",
+    "Delaware company",
+    "1209 North Orange Street"
+   ],
    "tier": 2
   },
   {
    "answer": "Guernsey",
    "aliases": [
+    "Bailiwick of Guernsey",
+    "St Peter Port",
+    "Sark",
+    "Alderney",
     "Channel Islands"
    ],
    "tier": 3
   },
   {
    "answer": "Hong Kong",
+   "aliases": [
+    "HK"
+   ],
    "tier": 3
   },
   {
    "answer": "Netherlands",
    "aliases": [
     "Holland",
-    "Amsterdam"
+    "Amsterdam",
+    "Dutch sandwich",
+    "Dutch"
    ],
    "tier": 3
   },
   {
    "answer": "Cyprus",
+   "aliases": [
+    "Limassol",
+    "Nicosia",
+    "Republic of Cyprus",
+    "Northern Cyprus"
+   ],
    "tier": 3
   },
   {
    "answer": "Malta",
+   "aliases": [
+    "Valletta"
+   ],
    "tier": 3
   },
   {
    "answer": "Andorra",
+   "aliases": [
+    "Andorra la Vella"
+   ],
    "tier": 3
   },
   {
    "answer": "Gibraltar",
+   "aliases": [
+    "Gib",
+    "The Rock"
+   ],
    "tier": 3
   },
   {
    "answer": "Dubai",
    "aliases": [
     "United Arab Emirates",
-    "UAE"
+    "UAE",
+    "Emirates",
+    "Abu Dhabi",
+    "Ras Al Khaimah",
+    "Jebel Ali",
+    "DIFC"
    ],
    "tier": 3
   },
   {
    "answer": "Mauritius",
+   "aliases": [
+    "Port Louis"
+   ],
    "tier": 3
   },
   {
    "answer": "Vanuatu",
+   "aliases": [
+    "Port Vila"
+   ],
    "tier": 3
   },
   {
    "answer": "Belize",
+   "aliases": [
+    "Belize City"
+   ],
    "tier": 3
   },
   {
    "answer": "Seychelles",
+   "aliases": [
+    "Victoria Seychelles"
+   ],
    "tier": 3
   },
   {
    "answer": "Barbados",
+   "aliases": [
+    "Bridgetown"
+   ],
    "tier": 3
   },
   {
    "answer": "Bahrain",
+   "aliases": [
+    "Manama"
+   ],
    "tier": 3
   },
   {
    "answer": "Cook Islands",
+   "aliases": [
+    "Rarotonga"
+   ],
    "tier": 4
   },
   {
    "answer": "Samoa",
+   "aliases": [
+    "Apia"
+   ],
    "tier": 4
   },
   {
    "answer": "Marshall Islands",
+   "aliases": [
+    "Majuro"
+   ],
    "tier": 4
   },
   {
    "answer": "Nevis",
    "aliases": [
-    "St Kitts and Nevis"
+    "St Kitts and Nevis",
+    "St Kitts"
    ],
    "tier": 4
   },
@@ -183,36 +299,56 @@
   },
   {
    "answer": "Anguilla",
+   "aliases": [
+    "The Valley"
+   ],
    "tier": 4
   },
   {
    "answer": "Turks and Caicos",
    "aliases": [
-    "Turks and Caicos Islands"
+    "Turks and Caicos Islands",
+    "TCI",
+    "Providenciales"
    ],
    "tier": 4
   },
   {
    "answer": "Curaçao",
+   "aliases": [
+    "Netherlands Antilles",
+    "Dutch Antilles",
+    "Willemstad"
+   ],
    "tier": 4
   },
   {
    "answer": "Aruba",
+   "aliases": [
+    "Oranjestad"
+   ],
    "tier": 4
   },
   {
    "answer": "Macau",
    "aliases": [
-    "Macao"
+    "Macao",
+    "Macao SAR"
    ],
    "tier": 4
   },
   {
    "answer": "Labuan",
+   "aliases": [
+    "Labuan IBFC"
+   ],
    "tier": 4
   },
   {
    "answer": "Puerto Rico",
+   "aliases": [
+    "San Juan"
+   ],
    "tier": 4
   },
   {
@@ -235,7 +371,9 @@
    "answer": "St Vincent",
    "tier": 4,
    "aliases": [
-    "Saint Vincent and the Grenadines"
+    "Saint Vincent and the Grenadines",
+    "St Vincent and the Grenadines",
+    "SVG"
    ]
   },
   {
@@ -244,20 +382,36 @@
   },
   {
    "answer": "Nevada",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Reno",
+    "Las Vegas"
+   ]
   },
   {
    "answer": "Wyoming",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Cheyenne"
+   ]
   },
   {
    "answer": "South Dakota",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Sioux Falls"
+   ]
   },
   {
    "answer": "City of London",
    "aliases": [
-    "London"
+    "London",
+    "Square Mile",
+    "United Kingdom",
+    "UK",
+    "Britain",
+    "Great Britain",
+    "England"
    ],
    "tier": 3,
    "lenient": [
@@ -270,6 +424,234 @@
    "answer": "Nauru",
    "tier": 6,
    "lore": "In the 1990s tiny Nauru licensed hundreds of offshore banks, many no more than a mailbox, and was accused of handling billions in Russian money."
+  },
+  {
+   "answer": "Atlantis",
+   "tier": 3,
+   "aliases": [
+    "El Dorado",
+    "Narnia",
+    "Neverland",
+    "Mordor",
+    "Gringotts",
+    "Scrooge McDuck's money bin",
+    "Money bin",
+    "Fort Knox"
+   ],
+   "lenient": [
+    {
+     "line": "A place of story. The deep counts any vault that hides gold."
+    }
+   ]
+  },
+  {
+   "answer": "US Virgin Islands",
+   "tier": 3,
+   "aliases": [
+    "USVI",
+    "St Thomas",
+    "St Croix"
+   ]
+  },
+  {
+   "answer": "American Samoa",
+   "tier": 3
+  },
+  {
+   "answer": "Guam",
+   "tier": 3
+  },
+  {
+   "answer": "Palau",
+   "tier": 3
+  },
+  {
+   "answer": "Niue",
+   "tier": 3
+  },
+  {
+   "answer": "Liberia",
+   "tier": 3
+  },
+  {
+   "answer": "Brunei",
+   "tier": 3,
+   "aliases": [
+    "Brunei Darussalam"
+   ]
+  },
+  {
+   "answer": "Qatar",
+   "tier": 3,
+   "aliases": [
+    "Doha"
+   ]
+  },
+  {
+   "answer": "Lebanon",
+   "tier": 3,
+   "aliases": [
+    "Beirut"
+   ]
+  },
+  {
+   "answer": "Costa Rica",
+   "tier": 3
+  },
+  {
+   "answer": "Uruguay",
+   "tier": 3,
+   "aliases": [
+    "Punta del Este"
+   ]
+  },
+  {
+   "answer": "Jamaica",
+   "tier": 3
+  },
+  {
+   "answer": "Trinidad and Tobago",
+   "tier": 3,
+   "aliases": [
+    "Trinidad"
+   ]
+  },
+  {
+   "answer": "St Barts",
+   "tier": 3,
+   "aliases": [
+    "Saint Barthélemy",
+    "St Barths",
+    "Gustavia"
+   ]
+  },
+  {
+   "answer": "Sint Maarten",
+   "tier": 3,
+   "aliases": [
+    "St Maarten",
+    "Saint Martin"
+   ]
+  },
+  {
+   "answer": "Bonaire",
+   "tier": 3
+  },
+  {
+   "answer": "Madeira",
+   "tier": 3,
+   "aliases": [
+    "Madeira Free Trade Zone"
+   ]
+  },
+  {
+   "answer": "Campione d'Italia",
+   "tier": 3,
+   "aliases": [
+    "Campione"
+   ]
+  },
+  {
+   "answer": "Livigno",
+   "tier": 3
+  },
+  {
+   "answer": "Vatican",
+   "tier": 3,
+   "aliases": [
+    "Vatican City",
+    "Vatican Bank"
+   ]
+  },
+  {
+   "answer": "Norfolk Island",
+   "tier": 3
+  },
+  {
+   "answer": "Hungary",
+   "tier": 3
+  },
+  {
+   "answer": "Belgium",
+   "tier": 3
+  },
+  {
+   "answer": "Portugal",
+   "tier": 3
+  },
+  {
+   "answer": "Puerto Rico Act 60",
+   "tier": 3,
+   "aliases": [
+    "Act 60"
+   ]
+  },
+  {
+   "answer": "Florida",
+   "tier": 3,
+   "aliases": [
+    "Miami"
+   ]
+  },
+  {
+   "answer": "New Hampshire",
+   "tier": 3
+  },
+  {
+   "answer": "Tennessee",
+   "tier": 3
+  },
+  {
+   "answer": "Texas",
+   "tier": 3
+  },
+  {
+   "answer": "Montenegro",
+   "tier": 3
+  },
+  {
+   "answer": "Fiji",
+   "tier": 3
+  },
+  {
+   "answer": "Tonga",
+   "tier": 3
+  },
+  {
+   "answer": "Kiribati",
+   "tier": 3
+  },
+  {
+   "answer": "Tuvalu",
+   "tier": 3
+  },
+  {
+   "answer": "Dominican Republic",
+   "tier": 3
+  },
+  {
+   "answer": "Oman",
+   "tier": 3
+  },
+  {
+   "answer": "Kuwait",
+   "tier": 3
+  },
+  {
+   "answer": "Saudi Arabia",
+   "tier": 3
+  },
+  {
+   "answer": "Herm",
+   "tier": 3
+  },
+  {
+   "answer": "Jebel Ali Free Zone",
+   "tier": 3
+  },
+  {
+   "answer": "Hainan",
+   "tier": 3
   }
  ],
  "traps": [

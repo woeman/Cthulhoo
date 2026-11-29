@@ -6,23 +6,23 @@ Rules: Any disease caused by a germ, in people, animals or plants, under any nam
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (325 answers)
+## Accepted now (331 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (12)
 
 - Common cold — Cold | Head cold | Rhinovirus | Colds | Upper respiratory tract infection | URTI | URI
-- Influenza — Flu | Flu virus | Grippe | La grippe | Asian flu | Hong Kong flu | Russian flu | Seasonal flu | Flu A | Flu B | H3N2
-- COVID-19 — Covid | Coronavirus | SARS-CoV-2 | Corona | Long Covid | Covid-19 virus | Omicron | Delta variant
+- Influenza — Flu | Flu virus | Grippe | La grippe | Asian flu | Hong Kong flu | Russian flu | Seasonal flu | Flu A | Flu B | H3N2 | Influenza A | Influenza B
+- COVID-19 — Covid | Coronavirus | SARS-CoV-2 | Corona | Long Covid | Covid-19 virus | Omicron | Delta variant | Covid pneumonia | Rona | Da rona | Delta | Omicron variant
 - Chickenpox — Varicella
 - Measles — Rubeola
-- Malaria — Ague | Marsh fever | Paludism | Roman fever | Plasmodium
-- Tuberculosis — TB | Consumption | Phthisis | White plague | Great white plague | Pulmonary tuberculosis
+- Malaria — Ague | Marsh fever | Paludism | Roman fever | Plasmodium | Malaria fever | Blackwater fever
+- Tuberculosis — TB | Consumption | Phthisis | White plague | Great white plague | Pulmonary tuberculosis | Mycobacterium tuberculosis
 - HIV/AIDS — HIV | AIDS | HIV virus | Human immunodeficiency virus | Acquired immunodeficiency syndrome | Acquired immune deficiency syndrome | AIDS virus
 - Ebola — Ebola virus | Ebola virus disease | Ebola haemorrhagic fever | Ebola hemorrhagic fever | EVD
-- Plague — Black Death | Bubonic plague | Pneumonic plague | Septicaemic plague | Septicemic plague | Great Plague | Plague of Justinian | Yersinia pestis | Great Plague of London | Plague of London | Justinian plague | Justinianic plague | Sylvatic plague | Pestis | Yersinia | Bubonic
-- Cholera
+- Plague — Black Death | Bubonic plague | Pneumonic plague | Septicaemic plague | Septicemic plague | Great Plague | Plague of Justinian | Yersinia pestis | Great Plague of London | Plague of London | Justinian plague | Justinianic plague | Sylvatic plague | Pestis | Yersinia | Bubonic | Black plague
+- Cholera — Vibrio cholerae
 - Smallpox — Variola | Speckled monster | Alastrim | Variola minor | Variola major | Pox
 
 ### Tier 2: common (38)
@@ -40,28 +40,28 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Shingles — Herpes zoster | Zoster
 - Syphilis — Great pox | French pox | French disease | Lues | Morbus gallicus | Syph
 - Gonorrhoea — Gonorrhea | Clap | Gleet
-- Chlamydia
+- Chlamydia — Koala chlamydia
 - Meningitis — Bacterial meningitis | Viral meningitis
 - Pneumonia — Walking pneumonia | Double pneumonia | Pneumococcal disease | Lung infection | Pneumococcus | Pneumococcal pneumonia | Streptococcus pneumoniae | Mycoplasma pneumonia | Mycoplasma pneumoniae
 - Scarlet fever — Scarlatina
 - Typhoid — Typhoid fever | Enteric fever
 - Typhus — Epidemic typhus | Gaol fever | Jail fever | Ship fever | Camp fever | Spotted fever | Murine typhus | Endemic typhus
 - Yellow fever — Yellow jack | Bronze John | Black vomit
-- Dengue — Dengue fever | Dengue virus | Breakbone fever
+- Dengue — Dengue fever | Dengue virus | Breakbone fever | Dengue haemorrhagic fever | Dengue hemorrhagic fever | Dandy fever
 - Zika — Zika virus | Zika fever
 - Lyme disease — Lyme | Lyme borreliosis | Borreliosis
 - Salmonellosis — Salmonella | Salmonella poisoning
 - E. coli infection — E. coli | Escherichia coli
-- Norovirus — Winter vomiting bug | Winter vomiting disease | Norwalk virus | Noro
+- Norovirus — Winter vomiting bug | Winter vomiting disease | Norwalk virus | Noro | Vomiting bug
 - Mpox — Monkeypox | Clade I mpox | Clade Ib mpox
-- Glandular fever — Mono | Mononucleosis | Infectious mononucleosis | Kissing disease | Epstein-Barr virus | EBV
-- Strep throat — Streptococcal pharyngitis | Strep | Group A strep | Group A streptococcus | Streptococcus | Streptococcal infection | Strethroat
-- Anthrax — Woolsorters' disease
+- Glandular fever — Mono | Mononucleosis | Infectious mononucleosis | Kissing disease | Epstein-Barr virus | EBV | Glandular
+- Strep throat — Streptococcal pharyngitis | Strep | Group A strep | Group A streptococcus | Streptococcus | Streptococcal infection | Strethroat | Strep A | Strep A infection
+- Anthrax — Woolsorters' disease | Bacillus anthracis
 - Dysentery — Bloody flux | Flux | Bacillary dysentery
 - Food poisoning
 - Bird flu — Avian flu | Avian influenza | H5N1 | Fowl plague | Bird plague | H7N9 | H5N8 | HPAI | Highly pathogenic avian influenza
 - Swine flu — H1N1 | Pig flu
-- Spanish flu — 1918 flu | Spanish influenza | Spanish Lady
+- Spanish flu — 1918 flu | Spanish influenza | Spanish Lady | Spanish Flu pandemic | 1918 flu pandemic
 - SARS — Severe acute respiratory syndrome | SARS-CoV | SARS coronavirus
 - Foot-and-mouth disease — Foot and mouth | FMD | Hoof-and-mouth disease
 - Mad cow disease — Mad cow | BSE | Bovine spongiform encephalopathy
@@ -74,8 +74,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tonsillitis — Tonsilitis
 - Bronchitis
 - Conjunctivitis — Pink eye
-- Gastroenteritis — Gastro | Stomach bug | Stomach flu | Tummy bug
-- Impetigo
+- Gastroenteritis — Gastro | Stomach bug | Stomach flu | Tummy bug | Gastro bug
+- Impetigo — School sores
 - Cellulitis
 - Sepsis — Septicaemia | Septicemia | Blood poisoning | Septic shock
 - MRSA — Methicillin-resistant Staphylococcus aureus | Meticillin-resistant Staphylococcus aureus
@@ -87,7 +87,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rotavirus — Rota
 - Hand, foot and mouth disease — Hand foot and mouth | HFMD | Coxsackievirus | Coxsackie
 - Athlete's foot — Tinea pedis
-- Ringworm — Tinea | Tinea corporis | Tinea capitis | Scalp ringworm
+- Ringworm — Tinea | Tinea corporis | Tinea capitis | Scalp ringworm | Ringworm infection
 - Thrush — Candidiasis | Yeast infection | Candida | Oral thrush | Vaginal thrush | Vaginal candidiasis | Vaginal yeast infection
 - Scabies — Seven-year itch
 - Head lice — Lice | Nits | Pediculosis | Body lice | Pubic lice | Crabs
@@ -97,11 +97,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sleeping sickness — African trypanosomiasis | Trypanosomiasis | Trypanosome | Trypanosoma | Trypanosomes | African sleeping sickness
 - Chagas disease — Chagas | American trypanosomiasis
 - Leishmaniasis — Kala-azar | Black fever | Oriental sore
-- Schistosomiasis — Bilharzia | Bilharziasis | Snail fever
+- Schistosomiasis — Bilharzia | Bilharziasis | Snail fever | Schistosoma
 - River blindness — Onchocerciasis
 - Elephantiasis — Lymphatic filariasis | Filariasis
 - Guinea worm disease — Guinea worm | Dracunculiasis
-- Leptospirosis — Weil's disease | Lepto
+- Leptospirosis — Weil's disease | Lepto | Leptospira
 - Lassa fever — Lassa | Lassa virus
 - Marburg virus disease — Marburg | Marburg fever | Marburg virus
 - Hantavirus — Hantavirus pulmonary syndrome
@@ -119,7 +119,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Urinary tract infection — UTI | Cystitis | Bladder infection | Water infection
 - Tapeworm infection — Tapeworm | Taeniasis
 - Worms — Intestinal worms | Helminthiasis | Worm infection
-- Staph infection — Staphylococcus | Staph | Staphylococcal infection | Staphylococcus aureus
+- Staph infection — Staphylococcus | Staph | Staphylococcal infection | Staphylococcus aureus | Golden staph | Golden staph infection
 
 ### Tier 4: obscure (64)
 
@@ -139,7 +139,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fungal nail infection — Onychomycosis | Nail fungus
 - Jock itch — Tinea cruris
 - Aspergillosis — Aspergillus
-- Brucellosis — Malta fever | Undulant fever | Bang's disease
+- Brucellosis — Malta fever | Undulant fever | Bang's disease | Brucella
 - Q fever
 - Tularaemia — Tularemia | Rabbit fever
 - Psittacosis — Parrot fever | Ornithosis
@@ -149,12 +149,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Paratyphoid
 - Shigellosis — Shigella
 - Meningococcal disease — Meningococcal septicaemia | Meningococcal septicemia | Meningococcus | Meningococcal meningitis | MenB | MenC | Neisseria meningitidis
-- Necrotising fasciitis — Necrotizing fasciitis | Flesh-eating disease
+- Necrotising fasciitis — Necrotizing fasciitis | Flesh-eating disease | Flesh-eating bacteria
 - Toxic shock syndrome — TSS | Toxic shock
 - Yaws — Framboesia
 - Trachoma
 - Giardiasis — Giardia | Beaver fever
-- Cryptosporidiosis — Cryptosporidium
+- Cryptosporidiosis — Cryptosporidium | Crypto
 - Amoebic dysentery — Amoebiasis | Amebiasis | Amebic dysentery
 - Hookworm — Hookworm disease | Ancylostomiasis
 - Roundworm — Ascariasis
@@ -178,7 +178,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Powdery mildew — Mildew
 - Cowpox
 - Puerperal fever — Childbed fever | Puerperal sepsis
-- Traveller's diarrhoea — Traveler's diarrhea | Traveller's diarrhea | Delhi belly | Montezuma's revenge
+- Traveller's diarrhoea — Traveler's diarrhea | Traveller's diarrhea | Delhi belly | Montezuma's revenge | Bali belly
 - Eye infection — Eye infections | Keratitis
 - Wound infection — Infected wound | Surgical site infection
 - Invasive group A strep — iGAS | Invasive group A streptococcal disease
@@ -188,7 +188,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cat flu — Feline flu | Feline calicivirus | Feline herpesvirus
 - Squirrelpox — Squirrelpox virus
 
-### Tier 5: expert (157)
+### Tier 5: expert (163)
 
 - Sweating sickness — English sweat | English sweating sickness | Sudor anglicus
 - Scrofula — King's evil
@@ -204,7 +204,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Nocardiosis
 - Whipple's disease
 - Glanders
-- Melioidosis
+- Melioidosis — Melioidosis fever | Whitmore's disease
 - Scrub typhus
 - Relapsing fever
 - Rat-bite fever
@@ -216,7 +216,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Chancroid
 - Lymphogranuloma venereum
 - Donovanosis — Granuloma inguinale
-- Buruli ulcer
+- Buruli ulcer — Bairnsdale ulcer | Daintree ulcer | Mossman ulcer
 - Pinta
 - Bejel
 - Swimmer's ear — Otitis externa
@@ -233,7 +233,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Omsk haemorrhagic fever — Omsk hemorrhagic fever
 - Oropouche fever — Oropouche
 - Ross River fever — Ross River virus
-- Mayaro fever
+- Mayaro fever — Mayaro virus | Mayaro
 - Murray Valley encephalitis
 - Eastern equine encephalitis — Triple E | EEE
 - Western equine encephalitis
@@ -258,11 +258,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Chromoblastomycosis
 - Tinea versicolor — Pityriasis versicolor
 - Primary amoebic meningoencephalitis — Naegleria | Naegleria fowleri | Brain-eating amoeba | PAM
-- Babesiosis
+- Babesiosis — Tick fever | Cattle tick fever
 - Cysticercosis
 - Hydatid disease — Echinococcosis | Hydatid | Hydatid cyst
 - Whipworm — Trichuriasis
-- Strongyloidiasis
+- Strongyloidiasis — Strongyloides
 - Toxocariasis — Toxocara
 - Loiasis — Eye worm | Loa loa
 - Myiasis — Screwworm | New World screwworm
@@ -285,14 +285,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sheep pox
 - Marek's disease — Marek's
 - Feline infectious peritonitis — FIP
-- Rabbit haemorrhagic disease — Rabbit hemorrhagic disease | Rabbit calicivirus | RHD | RHDV2 | Viral haemorrhagic disease
+- Rabbit haemorrhagic disease — Rabbit hemorrhagic disease | Rabbit calicivirus | RHD | RHDV2 | Viral haemorrhagic disease | Calicivirus | RHDV
 - American foulbrood — Foulbrood
 - Chestnut blight
 - Panama disease — Fusarium wilt | Fusarium
 - Citrus greening — Huanglongbing
 - Wheat rust — Stem rust | Rust | Rust fungus
 - Coffee rust — Coffee leaf rust | Hemileia vastatrix
-- Tobacco mosaic disease — Tobacco mosaic virus | Tobacco mosaic
+- Tobacco mosaic disease — Tobacco mosaic virus | Tobacco mosaic | Mosaic virus
 - Black spot
 - Downy mildew
 - Clubroot
@@ -347,22 +347,28 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Potato wart
 - Ring rot
 - Corn smut — Huitlacoche | Smut
+- Barmah Forest virus — Barmah Forest | Barmah Forest fever
+- Psittacine beak and feather disease — Beak and feather disease | PBFD
+- Myrtle rust — Austropuccinia psidii | Guava rust
+- Phytophthora dieback — Dieback | Jarrah dieback | Phytophthora cinnamomi
+- Queensland tick typhus — Tick typhus | Rickettsia australis
+- Usutu virus — Usutu
 
 ### Tier 6: rare jackpots (2)
 
 - Devil facial tumour disease — Devil facial tumor disease | DFTD | Devil facial tumour | Devil facial tumor | Tasmanian devil facial tumour disease | Tasmanian devil disease
 - Cocoliztli
 
-## Refused on purpose (41)
+## Refused on purpose (43)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Virus | Bacteria | Bacterium | Germ | Germs | Fungus | Parasite | Prion | Infection | Disease | Pathogen | Microbe | Bug | Fungal infection | Bacterial infection | Viral infection | Parasitic infection | Yeast — "That covers a whole group of diseases. Name one."
+- Virus | Bacteria | Bacterium | Germ | Germs | Fungus | Parasite | Prion | Infection | Disease | Pathogen | Microbe | Bug | Fungal infection | Bacterial infection | Viral infection | Parasitic infection | Yeast | Haemorrhagic fever | Hemorrhagic fever | Viral haemorrhagic fever | Viral hemorrhagic fever — "That covers a whole group of diseases. Name one."
 - Mosquito | Mosquitoes | Tick | Flea | Rat | Tsetse fly | Tsetse | Tick bite | Deer tick — "It carries diseases. It isn't one."
 - Pandemic | Epidemic | Outbreak | Endemic — "A spread of disease, not a disease. Name what spread."
 - Sexually transmitted infection | STI | STD | VD | Venereal disease | Sexually transmitted disease — "A whole group of diseases. Name one."
 - Fever | High temperature | Temperature — "A symptom, not a disease in itself. Many diseases are named for it: name one."
-- Cough | Rash | Diarrhoea | Diarrhea | Vomiting | Sneezing | Runny nose | Headache | Sore throat — "A symptom of many infections, not a disease in itself."
+- Cough | Rash | Diarrhoea | Diarrhea | Vomiting | Sneezing | Runny nose | Headache | Sore throat | Sneeze — "A symptom of many infections, not a disease in itself."
 - Disease X — "A placeholder the World Health Organization uses for a pandemic not yet known."
 - Typhoid Mary | Mary Mallon — "A cook who carried typhoid without falling ill. A person, not a disease."
 - Cancer | Leukaemia | Leukemia | Tumour | Tumor | Lymphoma | Melanoma — "Not catching: it's your own cells gone wrong."
@@ -380,7 +386,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Dropsy | Oedema | Edema — "An old name for swelling with fluid, not an infection."
 - Apoplexy — "An old name for a stroke, not an infection."
 - Appendicitis — "A blocked, inflamed appendix. Germs join in later, but they don't start it."
-- Rheumatic fever — "A reaction that can follow strep throat, not an infection itself."
+- Rheumatic fever | Rheumatic heart disease — "A reaction that can follow strep throat, not an infection itself."
 - Trench foot | Frostbite — "Damage from cold and wet, not a germ."
 - Milk sickness — "Poisoning from the milk of cows that ate white snakeroot. It killed Abraham Lincoln's mother."
 - Ergotism — "Poisoning from eating infected rye, not an infection of the eater."
@@ -398,3 +404,5 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Mouth ulcer | Mouth ulcers | Canker sore | Aphthous ulcer — "Not catching. Cold sores, from a virus, are a different thing."
 - Cervical cancer — "Nearly always started by a virus, but the cancer itself isn't caught. Name the virus."
 - Plague of Athens | Antonine plague | Plague of Cyprian — "An ancient epidemic, not a disease. Its germ is still argued over."
+- Cabin fever | Bieber fever | Saturday Night Fever | Spring fever — "Catching, perhaps, but not a disease."
+- Alpha-gal syndrome | Mammalian meat allergy | Tick-induced meat allergy | Red meat allergy | Meat allergy — "Not an infection: a tick bite leaves the body allergic to red meat."

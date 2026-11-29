@@ -6,7 +6,7 @@ Rules: Any brand or kind of breakfast cereal, by its name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (53 answers)
+## Accepted now (102 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -14,9 +14,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Weet-Bix — Weetabix
 - Corn Flakes — Kellogg's Corn Flakes
-- Coco Pops — Cocoa Pops | Coco Puffs | Cocoa Puffs
+- Coco Pops — Cocoa Pops | Coco Puffs | Cocoa Puffs | Choco Krispies | Coco Rice
 - Nutri-Grain
-- Rice Bubbles — Rice Krispies
+- Rice Bubbles — Rice Krispies | Rice Crispies
 - Froot Loops — Fruit Loops
 - Cheerios
 
@@ -28,16 +28,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Frosties — Frosted Flakes
 - Crunchy Nut — Crunchy Nut Corn Flakes
 - All-Bran
-- Muesli — Bircher muesli | Toasted muesli
-- Porridge — Oats | Oatmeal | Rolled oats | Uncle Tobys Oats | Quick Oats
+- Muesli — Bircher muesli | Toasted muesli | Bircher | Swiss muesli
+- Porridge — Oats | Oatmeal | Rolled oats | Uncle Tobys Oats | Quick Oats | Instant oats | Overnight oats | Steel-cut oats | Quaker Oats
 - Granola
 - Mini-Wheats — Frosted Mini-Wheats
-- Shredded Wheat
-- Honey Smacks — Honey Puffs
-- Sugar Puffs
+- Shredded Wheat — Uncle Tobys Shredded Wheat
+- Honey Smacks — Honey Puffs | Sugar Smacks | Smacks
+- Sugar Puffs — Honey Monster Puffs
 - Golden Nuggets
 - Lucky Charms
-- Cinnamon Toast Crunch — Cini Minis
+- Cinnamon Toast Crunch — Cini Minis | Cinnamon Grahams | Curiously Cinnamon
 - Cap'n Crunch — Captain Crunch
 - Trix
 - Golden Grahams
@@ -59,7 +59,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Corn Pops
 - Bran Flakes
-- Chex — Rice Chex | Corn Chex
+- Chex — Rice Chex | Corn Chex | Wheat Chex
 - Kix
 - Grape-Nuts
 - Puffed Wheat
@@ -70,6 +70,58 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sustain
 - Uncle Tobys Fruity Bites — Fruity Bites
 - Honey Nut Cheerios
+
+### Tier 4: obscure (49)
+
+- Wheaties
+- Total
+- Life cereal — Life
+- Quaker Life
+- Honey Bunches of Oats
+- Cocoa Krispies
+- Fruit 'n Fibre — Fruit and Fibre
+- Weetos
+- Coco Shreddies — Frosted Shreddies
+- Lion cereal
+- Nesquik cereal
+- Optivita
+- Oat Bran
+- Kellogg's Special K Red Berries — Special K Red Berries
+- Uncle Tobys Oat Brits — Oat Brits
+- Weet-Bix Bites — Weet-Bix Blends
+- Bran Buds
+- Kellogg's Guardian — Guardian
+- Reese's Puffs — Reese's Cereal
+- Oreo O's
+- Quisp
+- Kaboom
+- Peanut Butter Crunch
+- Crunch Berries
+- Cap'n Crunch's Crunch Berries
+- Honeycomb
+- Cracklin' Oat Bran
+- Fiber One
+- Kashi
+- Post Toasties
+- Alpha-Bits — Alphabets
+- Waffle Crisp
+- Product 19
+- Smart Start
+- Mueslix
+- Basic 4
+- Barbara's Puffins — Puffins
+- Nature's Path
+- Malt-O-Meal
+- Weet-Bix Hi-Bran
+- Carman's Granola Clusters
+- Freedom Foods
+- Ready Brek Chocolate
+- Weeties
+- Puffed Corn
+- Puffed quinoa
+- Cream of Rice
+- Grits
+- Wheat germ
 
 ### Tier 6: rare jackpots (1)
 

@@ -6,68 +6,70 @@ Rules: Any notable basketball player, past or present, from the NBA, WNBA, NBL o
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (105 answers)
+## Accepted now (393 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (5)
 
-- Michael Jordan — Jordan | MJ | Air Jordan
-- LeBron James — LeBron | King James
-- Kobe Bryant — Kobe | Black Mamba
-- Shaquille O'Neal — Shaq | Shaquille
-- Stephen Curry — Steph Curry | Curry
+- Michael Jordan — Jordan | MJ | Air Jordan | His Airness | Micheal Jordan | Michael Jeffrey Jordan
+- LeBron James — LeBron | King James | Bron | LBJ | The King | The Chosen One
+- Kobe Bryant — Kobe | Black Mamba | Bryant | Mamba
+- Shaquille O'Neal — Shaq | Shaquille | O'Neal | Shaq O'Neal | Diesel | Superman
+- Stephen Curry — Steph Curry | Curry | Steph | Chef Curry | Wardell Curry
 
 ### Tier 2: common (34)
 
-- Magic Johnson — Magic | Earvin Johnson
-- Larry Bird — Bird
-- Kareem Abdul-Jabbar — Kareem | Lew Alcindor
-- Wilt Chamberlain — Wilt | Chamberlain
+- Magic Johnson — Magic | Earvin Johnson | Earvin Magic Johnson
+- Larry Bird — Bird | Larry Legend
+- Kareem Abdul-Jabbar — Kareem | Lew Alcindor | Abdul-Jabbar | Kareem Abdul-Jabar
+- Wilt Chamberlain — Wilt | Chamberlain | Wilt the Stilt | The Big Dipper
 - Bill Russell — Russell
-- Tim Duncan — Duncan
-- Kevin Durant — Durant | KD
-- Giannis Antetokounmpo — Giannis | Greek Freak
-- Nikola Jokić — Jokic | Joker
-- Luka Dončić — Luka | Doncic
+- Tim Duncan — Duncan | The Big Fundamental
+- Kevin Durant — Durant | KD | Slim Reaper | Easy Money Sniper
+- Giannis Antetokounmpo — Giannis | Greek Freak | Antetokounmpo | Yannis
+- Nikola Jokić — Jokic | Joker | Nikola Yokich
+- Luka Dončić — Luka | Doncic | Luka Magic
 - Dennis Rodman — Rodman | The Worm
 - Scottie Pippen — Pippen
-- Allen Iverson — Iverson | AI | The Answer
-- Dirk Nowitzki — Dirk
-- Hakeem Olajuwon — Hakeem | The Dream
+- Allen Iverson — Iverson | AI | The Answer | Bubba Chuck
+- Dirk Nowitzki — Dirk | Nowitzki | Nowitski
+- Hakeem Olajuwon — Hakeem | The Dream | Hakeem the Dream | Olajuwon | Akeem Olajuwon
 - Patrick Ewing — Ewing
 - Charles Barkley — Barkley | Sir Charles
-- Karl Malone — The Mailman
+- Karl Malone — The Mailman | Malone
 - John Stockton — Stockton
-- Kevin Garnett — KG
-- Dwyane Wade — Wade
-- Yao Ming — Yao
-- Victor Wembanyama — Wembanyama | Wemby
+- Kevin Garnett — KG | Garnett | The Big Ticket
+- Dwyane Wade — Wade | Dwayne Wade | D-Wade | Flash
+- Yao Ming — Yao | Ming
+- Victor Wembanyama — Wembanyama | Wemby | Victor Wembenyama | Wembenyama
 - James Harden — Harden
-- Kawhi Leonard — Kawhi
+- Kawhi Leonard — Kawhi | The Klaw
 - Jayson Tatum — Tatum
 - Joel Embiid — Embiid
-- Anthony Davis
-- Kyrie Irving — Kyrie
-- Damian Lillard — Dame
-- Ja Morant
+- Anthony Davis — AD | The Brow
+- Kyrie Irving — Kyrie | Uncle Drew
+- Damian Lillard — Dame | Lillard | Dame Time
+- Ja Morant — Morant
 - Russell Westbrook — Westbrook
-- Chris Paul — CP3
-- Klay Thompson — Klay
+- Chris Paul — CP3 | The Point God
+- Klay Thompson — Klay | Thompson
 
-### Tier 3: known to fans (54)
+### Tier 3: known to fans (205)
 
 - Draymond Green — Draymond
 - Carmelo Anthony — Melo
-- Vince Carter — Tracy McGrady | T-Mac
+- Vince Carter — Vinsanity | Air Canada
+- Tracy McGrady — T-Mac | McGrady
 - Paul Pierce
 - Ray Allen
 - Reggie Miller
 - Steve Nash — Nash
 - Jason Kidd — Kidd
-- Pau Gasol — Marc Gasol | Gasol
+- Pau Gasol — Gasol
+- Marc Gasol
 - Tony Parker
-- Manu Ginóbili
+- Manu Ginóbili — Ginobili | Manu
 - Jerry West
 - Elgin Baylor
 - Oscar Robertson — Big O
@@ -78,15 +80,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pete Maravich — Pistol Pete
 - Isiah Thomas
 - Grant Hill
-- Penny Hardaway
-- Muggsy Bogues
-- Spud Webb
-- Gheorghe Mureșan
+- Penny Hardaway — Anfernee Hardaway | Penny
+- Muggsy Bogues — Muggsy | Tyrone Bogues
+- Spud Webb — Anthony Webb
+- Gheorghe Mureșan — Gheorge Muresan | Muresan
 - Derrick Rose
 - Blake Griffin
-- Dwight Howard
+- Dwight Howard — Superman Dwight
 - Chris Bosh
-- Shai Gilgeous-Alexander — SGA | Anthony Edwards | Ant
+- Shai Gilgeous-Alexander — SGA | Shai | Gilgeous-Alexander
+- Anthony Edwards — Ant | Ant-Man
 - Zion Williamson — Zion
 - Caitlin Clark
 - A'ja Wilson
@@ -102,17 +105,165 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Andrew Bogut — Bogut
 - Ben Simmons — Simmons
 - Luc Longley — Longley
-- Joe Ingles — Ingles
-- Josh Giddey — Giddey
-- Andrew Gaze — Gaze
+- Joe Ingles — Ingles | Jingles
+- Josh Giddey — Giddey | Gidds
+- Andrew Gaze — Gaze | Gazey
 - Matthew Dellavedova — Delly
 - Dyson Daniels
 - Jock Landale
 - Josh Green
 - Dante Exum
 - Thon Maker
+- Bill Walton — Walton
+- Kevin McHale — McHale
+- Robert Parish — The Chief
+- Dominique Wilkins — Nique | The Human Highlight Film
+- Clyde Drexler — Clyde the Glide | Drexler
+- James Worthy — Big Game James | Worthy
+- Alonzo Mourning — Zo
+- Dikembe Mutombo — Mutombo | Deke
+- David Robinson — The Admiral
+- Gary Payton — The Glove | Payton
+- Shawn Kemp — The Reign Man | Kemp
+- Chris Mullin — Mullin
+- Kevin Love
+- Paul George — PG13
+- Jimmy Butler — Jimmy Buckets
+- Devin Booker — Book
+- Donovan Mitchell — Spida
+- Trae Young — Ice Trae
+- Jalen Brunson — Brunson
+- Tyrese Haliburton — Haliburton
+- Jaylen Brown — JB
+- Bam Adebayo — Bam
+- Domantas Sabonis — Sabonis
+- Arvydas Sabonis
+- Karl-Anthony Towns — KAT
+- Zach LaVine — LaVine
+- DeMar DeRozan — DeRozan
+- Bradley Beal — Beal
+- Rudy Gobert — Gobert
+- Lauri Markkanen
+- Paolo Banchero — Banchero
+- Chet Holmgren — Chet
+- Cade Cunningham
+- LaMelo Ball — Melo Ball
+- Lonzo Ball — Lonzo
+- Jamal Murray
+- Kristaps Porziņģis — Porzingis | The Unicorn
+- Pascal Siakam — Siakam
+- Cooper Flagg — Flagg
+- Bronny James — Bronny
+- Kyle Lowry — Lowry
+- DeMarcus Cousins — Boogie
+- Rajon Rondo — Rondo
+- Andre Iguodala — Iguodala
+- Kevin Martin
+- Gilbert Arenas — Agent Zero
+- Amar'e Stoudemire — STAT
+- Lamar Odom — Odom
+- Jerry Sloan
+- Dennis Johnson
+- Bob Pettit
+- John Havlicek — Hondo | Havlicek
+- Wes Unseld
+- Willis Reed
+- Walt Frazier — Clyde Frazier
+- Earl Monroe — Earl the Pearl
+- Nate Archibald — Tiny Archibald
+- Rick Barry
+- Elvin Hayes — The Big E
+- George Gervin — The Iceman
+- Michael Cooper
+- Kurt Rambis
+- Dave Bing
+- Bill Laimbeer — Laimbeer
+- Joe Dumars — Dumars
+- Detlef Schrempf
+- Drazen Petrovic — Petrovic
+- Toni Kukoc — Kukoc
+- Vlade Divac — Divac
+- Peja Stojakovic — Peja
+- Jeremy Lin — Linsanity
+- Rasheed Wallace — Sheed
+- Ben Wallace — Big Ben
+- Chauncey Billups — Mr Big Shot
+- Richard Hamilton — Rip Hamilton
+- Tayshaun Prince
+- Robert Horry — Big Shot Bob
+- Steve Kerr — Kerr
+- Derek Fisher
+- Metta World Peace — Ron Artest
+- Kemba Walker
+- Zach Randolph — Z-Bo
+- Tony Allen
+- Mike Conley
+- Marc Jackson
+- Brandon Roy
+- Greg Oden
+- Kevin Johnson
+- Tim Hardaway
+- Mitch Richmond
+- Glen Rice
+- Sam Cassell
+- Baron Davis
+- Steve Francis — Stevie Franchise
+- Shawn Marion — The Matrix
+- Larry Johnson — Grandmama
+- Latrell Sprewell — Spree
+- Jamal Mashburn
+- Antawn Jamison
+- Michael Redd
+- Joe Johnson — Iso Joe
+- Becky Hammon
+- Cynthia Cooper
+- Tamika Catchings
+- Lauren Betts
+- Angel Reese — Bayou Barbie
+- Paige Bueckers — Paige
+- Sabrina Ionescu — Ionescu
+- Brittney Griner — BG | Griner
+- Elena Delle Donne
+- Nneka Ogwumike
+- Skylar Diggins
+- Cheryl Miller
+- Nancy Lieberman
+- Dawn Staley
+- Tina Charles
+- Jewell Loyd
+- Arike Ogunbowale
+- Napheesa Collier
+- Kelsey Plum
+- Chelsea Gray
+- Alyssa Thomas
+- Ezi Magbegor
+- Jade Melbourne
+- Rachel Jarry
+- Penny Taylor
+- Michele Timms — Michelle Timms
+- Erin Phillips
+- Kristi Harrower
+- Belinda Snell
+- Jenna O'Hea
+- Sami Whitcomb
+- Steph Talbot
+- Alanna Smith
+- Kristy Wallace
+- Matisse Thybulle — Thybulle
+- Jack White
+- Duop Reath
+- Xavier Cooks
+- Mitch Creek
+- Nick Kay
+- Aron Baynes — Baynes
+- David Andersen
+- Nathan Jawai
+- Chris Goulding
+- Bryce Cotton
+- Kevin Lisch
+- Tyler Johnson
 
-### Tier 4: obscure (11)
+### Tier 4: obscure (127)
 
 - Liz Cambage — Cambage
 - Steven Adams — Adams
@@ -125,6 +276,146 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Harlem Globetrotters
 - Meadowlark Lemon
 - Curly Neal
+- Lindsay Gaze
+- Brian Goorjian — Goorj
+- Ricky Grace
+- Cal Bruton — The Black Pearl
+- Darryl McDonald
+- Larry Sengstock
+- Andrew Vlahov
+- Ray Borner
+- Tony Ronaldson
+- Sam Mackinnon
+- Brad Newley
+- CJ Bruton
+- Damian Martin
+- Mark Worthington
+- Daniel Johnson
+- Terrance Ferguson
+- RJ Hampton
+- Ousmane Dieng
+- Alexandre Sarr
+- Rocco Zikarsky
+- Calvin Murphy
+- Spencer Haywood
+- Connie Hawkins — The Hawk
+- Bob McAdoo — McAdoo
+- Artis Gilmore
+- Dan Issel
+- Adrian Dantley
+- Alex English
+- Bernard King
+- Mark Price
+- Kevin Porter
+- Dave Cowens
+- Jo Jo White
+- Hal Greer
+- Sam Jones
+- KC Jones
+- Tom Heinsohn
+- Dolph Schayes
+- Bob Lanier
+- Nate Thurmond
+- Jerry Lucas
+- Paul Arizin
+- Oscar Schmidt — Holy Hand
+- Šarūnas Marčiulionis
+- Arvydas Macijauskas
+- Theo Papaloukas
+- Vassilis Spanoulis — Spanoulis
+- Juan Carlos Navarro — La Bomba
+- Ricky Rubio — Rubio
+- Sergio Llull
+- Luis Scola — Scola
+- Andrés Nocioni
+- Carlos Delfino
+- Hedo Türkoğlu
+- Mehmet Okur
+- Nikola Vučević — Vucevic
+- Bogdan Bogdanović
+- Goran Dragić
+- Boris Diaw
+- Nicolas Batum
+- Evan Fournier
+- Andrei Kirilenko — AK-47
+- Yi Jianlian
+- Wang Zhizhi
+- Rui Hachimura — Hachimura
+- Yuki Togashi
+- Hamed Haddadi
+- Sun Yue
+- Bol Bol
+- Tacko Fall
+- Shawn Bradley
+- Mark Eaton
+- Rik Smits — The Dunking Dutchman
+- Boban Marjanović — Boban
+- Jalen Williams
+- Jalen Green
+- Jalen Duren
+- Jalen Johnson
+- Scottie Barnes
+- Evan Mobley — Mobley
+- Franz Wagner
+- Desmond Bane
+- Alperen Şengün — Sengun
+- De'Aaron Fox — Fox
+- Darius Garland
+- Tyrese Maxey — Maxey
+- Jaren Jackson Jr — JJJ
+- Brandon Ingram
+- Fred VanVleet
+- OG Anunoby
+- Mikal Bridges
+- Josh Hart
+- Julius Randle
+- Jrue Holiday — Jrue
+- Khris Middleton
+- Brook Lopez
+- Myles Turner
+- Dejounte Murray
+- CJ McCollum
+- Austin Reaves — AR-15
+- D'Angelo Russell
+- Andrew Wiggins — Wiggins
+- Jordan Poole
+- Tobias Harris
+- Nate Robinson — KryptoNate
+- Earl Boykins
+- Space Jam
+- Monstars
+- Air Bud
+- Teen Wolf
+- Jimmy Chitwood
+- Jesus Shuttlesworth
+- Billy Hoyle
+- Sidney Deane
+- Jeffrey Jordan
+- Marcus Jordan
+
+### Tier 5: expert (21)
+
+- Lou Hudson
+- Jack Twyman
+- Bob Kurland
+- Hank Luisetti
+- Ann Meyers — Ann Meyers Drysdale
+- Nera White
+- Ora Mae Washington
+- Lusia Harris
+- Uljana Semjonova
+- Anne Donovan
+- Margo Dydek
+- Ken Watson
+- Werner Linde
+- Eddie Palubinskas
+- Ian Watson
+- Mike Ah Mat
+- Phil Smyth
+- Damien Ryan
+- Scott Fisher
+- Lanard Copeland
+- Ray Gordon
 
 ### Tier 6: rare jackpots (1)
 

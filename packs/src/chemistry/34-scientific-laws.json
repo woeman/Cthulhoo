@@ -13,7 +13,15 @@
     "Newton's first law",
     "Newton's second law",
     "Newton's third law",
-    "F=ma"
+    "F=ma",
+    "Newton's laws of physics",
+    "Law of inertia",
+    "Inertia",
+    "Action and reaction",
+    "Newton's 3rd law",
+    "Newton's 1st law",
+    "Newton's 2nd law",
+    "Every action has an equal and opposite reaction"
    ],
    "tier": 1
   },
@@ -23,7 +31,12 @@
     "Law of gravity",
     "Law of universal gravitation",
     "Gravitation",
-    "Newton's law of gravity"
+    "Newton's law of gravity",
+    "Theory of gravity",
+    "Gravitational theory",
+    "Universal gravitation",
+    "Newton's law of universal gravitation",
+    "Newtonian gravity"
    ],
    "tier": 1
   },
@@ -33,7 +46,13 @@
     "Relativity",
     "General relativity",
     "Special relativity",
-    "E=mc2"
+    "E=mc2",
+    "Einstein's theory of relativity",
+    "Theory of general relativity",
+    "Theory of special relativity",
+    "Mass-energy equivalence",
+    "Galilean relativity",
+    "Galilean invariance"
    ],
    "tier": 1
   },
@@ -43,14 +62,20 @@
     "Theory of evolution",
     "Natural selection",
     "Survival of the fittest",
-    "Darwinism"
+    "Darwinism",
+    "Theory of natural selection",
+    "Darwin's theory",
+    "Darwin's theory of evolution",
+    "Evolutionary theory",
+    "Evolution by natural selection"
    ],
    "tier": 1
   },
   {
    "answer": "Big Bang",
    "aliases": [
-    "Big Bang theory"
+    "Big Bang theory",
+    "Big Bang model"
    ],
    "tier": 2
   },
@@ -87,7 +112,11 @@
     "First law of thermodynamics",
     "Second law of thermodynamics",
     "Entropy",
-    "Conservation of energy"
+    "Conservation of energy",
+    "Zeroth law of thermodynamics",
+    "Third law of thermodynamics",
+    "Law of conservation of energy",
+    "Law of entropy"
    ],
    "tier": 2
   },
@@ -118,7 +147,8 @@
    "answer": "Heisenberg's uncertainty principle",
    "aliases": [
     "Uncertainty principle",
-    "Heisenberg"
+    "Heisenberg",
+    "Heisenberg uncertainty principle"
    ],
    "tier": 2
   },
@@ -126,21 +156,31 @@
    "answer": "Quantum theory",
    "aliases": [
     "Quantum mechanics",
-    "Quantum physics"
+    "Quantum physics",
+    "Quantum field theory",
+    "Quantum electrodynamics",
+    "QED",
+    "Quantum chromodynamics",
+    "QCD",
+    "Quantum entanglement",
+    "Entanglement"
    ],
    "tier": 2
   },
   {
    "answer": "Plate tectonics",
    "aliases": [
-    "Continental drift"
+    "Continental drift",
+    "Theory of plate tectonics",
+    "Seafloor spreading"
    ],
    "tier": 2
   },
   {
    "answer": "Germ theory",
    "aliases": [
-    "Germ theory of disease"
+    "Germ theory of disease",
+    "Pasteur's germ theory"
    ],
    "tier": 2
   },
@@ -155,18 +195,28 @@
   {
    "answer": "Conservation of mass",
    "aliases": [
-    "Law of conservation of mass"
+    "Law of conservation of mass",
+    "Lavoisier's law",
+    "Law of conservation of matter",
+    "Conservation of matter"
    ],
    "tier": 2
   },
   {
    "answer": "Conservation of momentum",
+   "aliases": [
+    "Law of conservation of momentum",
+    "Conservation of angular momentum"
+   ],
    "tier": 2
   },
   {
    "answer": "Doppler effect",
    "aliases": [
-    "Doppler"
+    "Doppler",
+    "Doppler shift",
+    "Redshift",
+    "Blueshift"
    ],
    "tier": 2
   },
@@ -194,7 +244,9 @@
    "answer": "Avogadro's law",
    "aliases": [
     "Avogadro's number",
-    "Avogadro"
+    "Avogadro",
+    "Avogadro's hypothesis",
+    "Avogadro constant"
    ],
    "tier": 2
   },
@@ -203,7 +255,11 @@
    "aliases": [
     "Mendelian inheritance",
     "Law of segregation",
-    "Law of independent assortment"
+    "Law of independent assortment",
+    "Laws of inheritance",
+    "Mendel's laws of inheritance",
+    "Law of dominance",
+    "Mendelian genetics"
    ],
    "tier": 2
   },
@@ -217,7 +273,9 @@
   {
    "answer": "Pauli exclusion principle",
    "aliases": [
-    "Exclusion principle"
+    "Exclusion principle",
+    "Pauli principle",
+    "Pauli's exclusion principle"
    ],
    "tier": 2
   },
@@ -304,14 +362,18 @@
   {
    "answer": "Planck's law",
    "aliases": [
-    "Planck constant"
+    "Planck constant",
+    "Planck's constant",
+    "Planck's quantum theory",
+    "Quantum hypothesis"
    ],
    "tier": 3
   },
   {
    "answer": "Hund's rule",
    "aliases": [
-    "Aufbau principle"
+    "Aufbau principle",
+    "Pauli and Hund"
    ],
    "tier": 3
   },
@@ -321,6 +383,11 @@
   },
   {
    "answer": "Kirchhoff's laws",
+   "aliases": [
+    "Kirchhoff's current law",
+    "Kirchhoff's voltage law",
+    "Kirchoff's laws"
+   ],
    "tier": 3
   },
   {
@@ -337,6 +404,9 @@
   },
   {
    "answer": "Fick's law",
+   "aliases": [
+    "Fick's law of diffusion"
+   ],
    "tier": 3
   },
   {
@@ -358,7 +428,8 @@
    "answer": "Steno's laws",
    "aliases": [
     "Law of superposition",
-    "Superposition"
+    "Superposition",
+    "Principle of superposition"
    ],
    "tier": 3
   },
@@ -418,7 +489,8 @@
    "answer": "Copernican principle",
    "aliases": [
     "Heliocentrism",
-    "Heliocentric theory"
+    "Heliocentric theory",
+    "Copernican model"
    ],
    "tier": 3
   },
@@ -514,6 +586,1160 @@
    ],
    "tier": 6,
    "lore": "No discovery is named after whoever found it first. Stephen Stigler said the idea was really Robert Merton's, proving it."
+  },
+  {
+   "answer": "Law of conservation of charge",
+   "tier": 2,
+   "aliases": [
+    "Conservation of charge"
+   ]
+  },
+  {
+   "answer": "Law of definite proportions",
+   "tier": 2,
+   "aliases": [
+    "Proust's law",
+    "Law of constant composition"
+   ]
+  },
+  {
+   "answer": "Law of multiple proportions",
+   "tier": 2
+  },
+  {
+   "answer": "Law of reciprocal proportions",
+   "tier": 2
+  },
+  {
+   "answer": "Periodic law",
+   "tier": 2,
+   "aliases": [
+    "Mendeleev's periodic law",
+    "Periodic table"
+   ]
+  },
+  {
+   "answer": "Octet rule",
+   "tier": 2
+  },
+  {
+   "answer": "Markovnikov's rule",
+   "tier": 2,
+   "aliases": [
+    "Markovnikov rule"
+   ]
+  },
+  {
+   "answer": "Zaitsev's rule",
+   "tier": 2
+  },
+  {
+   "answer": "Hückel's rule",
+   "tier": 2
+  },
+  {
+   "answer": "Hess's law",
+   "tier": 2
+  },
+  {
+   "answer": "Law of mass action",
+   "tier": 2
+  },
+  {
+   "answer": "Arrhenius theory",
+   "tier": 2,
+   "aliases": [
+    "Arrhenius acid theory",
+    "Arrhenius equation"
+   ]
+  },
+  {
+   "answer": "Brønsted–Lowry theory",
+   "tier": 2,
+   "aliases": [
+    "Bronsted-Lowry"
+   ]
+  },
+  {
+   "answer": "Lewis acid theory",
+   "tier": 2,
+   "aliases": [
+    "Lewis theory"
+   ]
+  },
+  {
+   "answer": "Collision theory",
+   "tier": 2
+  },
+  {
+   "answer": "Kinetic theory",
+   "tier": 2,
+   "aliases": [
+    "Kinetic molecular theory",
+    "Kinetic theory of gases"
+   ]
+  },
+  {
+   "answer": "VSEPR theory",
+   "tier": 2,
+   "aliases": [
+    "VSEPR"
+   ]
+  },
+  {
+   "answer": "Valence bond theory",
+   "tier": 2
+  },
+  {
+   "answer": "Molecular orbital theory",
+   "tier": 2
+  },
+  {
+   "answer": "Crystal field theory",
+   "tier": 2
+  },
+  {
+   "answer": "Ideal gas law",
+   "tier": 2,
+   "aliases": [
+    "PV=nRT",
+    "Ideal gas equation"
+   ]
+  },
+  {
+   "answer": "Combined gas law",
+   "tier": 2
+  },
+  {
+   "answer": "Amontons' law",
+   "tier": 2
+  },
+  {
+   "answer": "Dalton's law of partial pressures",
+   "tier": 2
+  },
+  {
+   "answer": "Faraday's laws of electrolysis",
+   "tier": 2
+  },
+  {
+   "answer": "Nernst equation",
+   "tier": 2
+  },
+  {
+   "answer": "Rayleigh scattering",
+   "tier": 2
+  },
+  {
+   "answer": "Mie scattering",
+   "tier": 2
+  },
+  {
+   "answer": "Raman effect",
+   "tier": 2,
+   "aliases": [
+    "Raman scattering"
+   ]
+  },
+  {
+   "answer": "Compton effect",
+   "tier": 2,
+   "aliases": [
+    "Compton scattering"
+   ]
+  },
+  {
+   "answer": "Zeeman effect",
+   "tier": 2
+  },
+  {
+   "answer": "Stark effect",
+   "tier": 2
+  },
+  {
+   "answer": "Hall effect",
+   "tier": 2
+  },
+  {
+   "answer": "Meissner effect",
+   "tier": 2
+  },
+  {
+   "answer": "Josephson effect",
+   "tier": 2
+  },
+  {
+   "answer": "Casimir effect",
+   "tier": 2
+  },
+  {
+   "answer": "Peltier effect",
+   "tier": 2
+  },
+  {
+   "answer": "Seebeck effect",
+   "tier": 2
+  },
+  {
+   "answer": "Thomson effect",
+   "tier": 2
+  },
+  {
+   "answer": "Piezoelectric effect",
+   "tier": 2,
+   "aliases": [
+    "Piezoelectricity"
+   ]
+  },
+  {
+   "answer": "Leidenfrost effect",
+   "tier": 2
+  },
+  {
+   "answer": "Mpemba effect",
+   "tier": 2
+  },
+  {
+   "answer": "Magnus effect",
+   "tier": 2
+  },
+  {
+   "answer": "Venturi effect",
+   "tier": 2
+  },
+  {
+   "answer": "Coandă effect",
+   "tier": 2
+  },
+  {
+   "answer": "Bernoulli effect",
+   "tier": 2
+  },
+  {
+   "answer": "Brazil nut effect",
+   "tier": 2
+  },
+  {
+   "answer": "Kaye effect",
+   "tier": 2
+  },
+  {
+   "answer": "Cheerios effect",
+   "tier": 2
+  },
+  {
+   "answer": "Marangoni effect",
+   "tier": 2
+  },
+  {
+   "answer": "Weissenberg effect",
+   "tier": 2
+  },
+  {
+   "answer": "Joule–Thomson effect",
+   "tier": 2
+  },
+  {
+   "answer": "Joule's law",
+   "tier": 2,
+   "aliases": [
+    "Joule's first law",
+    "Joule heating"
+   ]
+  },
+  {
+   "answer": "Biot–Savart law",
+   "tier": 2
+  },
+  {
+   "answer": "Lorentz force law",
+   "tier": 2,
+   "aliases": [
+    "Lorentz force"
+   ]
+  },
+  {
+   "answer": "Fleming's left-hand rule",
+   "tier": 2,
+   "aliases": [
+    "Fleming's right-hand rule",
+    "Fleming's rules",
+    "Right-hand rule"
+   ]
+  },
+  {
+   "answer": "Maxwell's laws",
+   "tier": 2
+  },
+  {
+   "answer": "Electromagnetic theory",
+   "tier": 2,
+   "aliases": [
+    "Electromagnetism"
+   ]
+  },
+  {
+   "answer": "Wave–particle duality",
+   "tier": 2
+  },
+  {
+   "answer": "Bohr model",
+   "tier": 2,
+   "aliases": [
+    "Bohr's atomic model",
+    "Bohr theory"
+   ]
+  },
+  {
+   "answer": "Rutherford model",
+   "tier": 2,
+   "aliases": [
+    "Rutherford's atomic model",
+    "Plum pudding model"
+   ]
+  },
+  {
+   "answer": "Correspondence principle",
+   "tier": 2
+  },
+  {
+   "answer": "Complementarity principle",
+   "tier": 2,
+   "aliases": [
+    "Bohr's complementarity"
+   ]
+  },
+  {
+   "answer": "Schrödinger equation",
+   "tier": 2,
+   "aliases": [
+    "Schrodinger's equation",
+    "Schrödinger's cat"
+   ]
+  },
+  {
+   "answer": "Many-worlds interpretation",
+   "tier": 2,
+   "aliases": [
+    "Many worlds"
+   ]
+  },
+  {
+   "answer": "Copenhagen interpretation",
+   "tier": 2
+  },
+  {
+   "answer": "Bell's theorem",
+   "tier": 2,
+   "aliases": [
+    "Bell's inequality"
+   ]
+  },
+  {
+   "answer": "No-cloning theorem",
+   "tier": 2
+  },
+  {
+   "answer": "Noether's theorem",
+   "tier": 2
+  },
+  {
+   "answer": "Principle of least action",
+   "tier": 2,
+   "aliases": [
+    "Least action"
+   ]
+  },
+  {
+   "answer": "Hamilton's principle",
+   "tier": 2
+  },
+  {
+   "answer": "Law of falling bodies",
+   "tier": 2,
+   "aliases": [
+    "Galileo's law of falling bodies"
+   ]
+  },
+  {
+   "answer": "Pendulum law",
+   "tier": 2,
+   "aliases": [
+    "Law of the pendulum"
+   ]
+  },
+  {
+   "answer": "Torricelli's law",
+   "tier": 2
+  },
+  {
+   "answer": "Stokes' law",
+   "tier": 2,
+   "aliases": [
+    "Stokes's law"
+   ]
+  },
+  {
+   "answer": "Poiseuille's law",
+   "tier": 2,
+   "aliases": [
+    "Hagen–Poiseuille law"
+   ]
+  },
+  {
+   "answer": "Darcy's law",
+   "tier": 2
+  },
+  {
+   "answer": "Newton's law of cooling",
+   "tier": 2
+  },
+  {
+   "answer": "Newton's law of viscosity",
+   "tier": 2
+  },
+  {
+   "answer": "Cosmological principle",
+   "tier": 2
+  },
+  {
+   "answer": "Dark matter",
+   "tier": 2
+  },
+  {
+   "answer": "Dark energy",
+   "tier": 2
+  },
+  {
+   "answer": "Steady state theory",
+   "tier": 2,
+   "aliases": [
+    "Steady State"
+   ]
+  },
+  {
+   "answer": "Inflation",
+   "tier": 2,
+   "aliases": [
+    "Cosmic inflation",
+    "Inflationary theory"
+   ]
+  },
+  {
+   "answer": "Hawking radiation",
+   "tier": 2
+  },
+  {
+   "answer": "Black hole theory",
+   "tier": 2
+  },
+  {
+   "answer": "Chandrasekhar limit",
+   "tier": 2
+  },
+  {
+   "answer": "Roche limit",
+   "tier": 2
+  },
+  {
+   "answer": "Kepler's first law",
+   "tier": 2,
+   "aliases": [
+    "Kepler's second law",
+    "Kepler's third law",
+    "Law of equal areas"
+   ]
+  },
+  {
+   "answer": "Olbers' paradox",
+   "tier": 2,
+   "aliases": [
+    "Olbers's paradox"
+   ]
+  },
+  {
+   "answer": "Nebular hypothesis",
+   "tier": 2
+  },
+  {
+   "answer": "Giant-impact hypothesis",
+   "tier": 2
+  },
+  {
+   "answer": "Snowball Earth",
+   "tier": 2
+  },
+  {
+   "answer": "Milankovitch cycles",
+   "tier": 2
+  },
+  {
+   "answer": "Panspermia",
+   "tier": 2
+  },
+  {
+   "answer": "Abiogenesis",
+   "tier": 2
+  },
+  {
+   "answer": "Fermi paradox",
+   "tier": 2
+  },
+  {
+   "answer": "Rare Earth hypothesis",
+   "tier": 2
+  },
+  {
+   "answer": "Drake equation",
+   "tier": 2
+  },
+  {
+   "answer": "Theory of everything",
+   "tier": 2,
+   "aliases": [
+    "Grand unified theory",
+    "GUT"
+   ]
+  },
+  {
+   "answer": "M-theory",
+   "tier": 2
+  },
+  {
+   "answer": "Loop quantum gravity",
+   "tier": 2
+  },
+  {
+   "answer": "Supersymmetry",
+   "tier": 2
+  },
+  {
+   "answer": "Standard Model",
+   "tier": 2
+  },
+  {
+   "answer": "Higgs mechanism",
+   "tier": 2,
+   "aliases": [
+    "Higgs field",
+    "Higgs boson"
+   ]
+  },
+  {
+   "answer": "Gene theory",
+   "tier": 2,
+   "aliases": [
+    "Chromosome theory of inheritance",
+    "Boveri–Sutton chromosome theory"
+   ]
+  },
+  {
+   "answer": "Central dogma",
+   "tier": 2,
+   "aliases": [
+    "Central dogma of molecular biology"
+   ]
+  },
+  {
+   "answer": "Hardy-Weinberg equilibrium",
+   "tier": 2
+  },
+  {
+   "answer": "Punctuated equilibrium",
+   "tier": 2
+  },
+  {
+   "answer": "Modern synthesis",
+   "tier": 2,
+   "aliases": [
+    "Neo-Darwinism"
+   ]
+  },
+  {
+   "answer": "Sexual selection",
+   "tier": 2
+  },
+  {
+   "answer": "Kin selection",
+   "tier": 2,
+   "aliases": [
+    "Hamilton's rule"
+   ]
+  },
+  {
+   "answer": "Red Queen hypothesis",
+   "tier": 2
+  },
+  {
+   "answer": "Selfish gene",
+   "tier": 2
+  },
+  {
+   "answer": "Neutral theory",
+   "tier": 2,
+   "aliases": [
+    "Neutral theory of molecular evolution"
+   ]
+  },
+  {
+   "answer": "Common descent",
+   "tier": 2,
+   "aliases": [
+    "Universal common ancestry"
+   ]
+  },
+  {
+   "answer": "Cope's rule",
+   "tier": 2
+  },
+  {
+   "answer": "Dollo's law",
+   "tier": 2
+  },
+  {
+   "answer": "Gloger's rule",
+   "tier": 2
+  },
+  {
+   "answer": "Foster's rule",
+   "tier": 2,
+   "aliases": [
+    "Island rule"
+   ]
+  },
+  {
+   "answer": "Rapoport's rule",
+   "tier": 2
+  },
+  {
+   "answer": "Thorson's rule",
+   "tier": 2
+  },
+  {
+   "answer": "Liebig's law of the minimum",
+   "tier": 2,
+   "aliases": [
+    "Law of the minimum"
+   ]
+  },
+  {
+   "answer": "Competitive exclusion principle",
+   "tier": 2,
+   "aliases": [
+    "Gause's law"
+   ]
+  },
+  {
+   "answer": "Island biogeography",
+   "tier": 2,
+   "aliases": [
+    "Theory of island biogeography"
+   ]
+  },
+  {
+   "answer": "Optimal foraging theory",
+   "tier": 2
+  },
+  {
+   "answer": "r/K selection theory",
+   "tier": 2,
+   "aliases": [
+    "r/K selection"
+   ]
+  },
+  {
+   "answer": "Lotka–Volterra",
+   "tier": 2,
+   "aliases": [
+    "Predator–prey model"
+   ]
+  },
+  {
+   "answer": "Ten percent rule",
+   "tier": 2,
+   "aliases": [
+    "10% rule"
+   ]
+  },
+  {
+   "answer": "Kleiber's law",
+   "tier": 2
+  },
+  {
+   "answer": "Weber–Fechner law",
+   "tier": 2,
+   "aliases": [
+    "Weber's law"
+   ]
+  },
+  {
+   "answer": "Fechner's law",
+   "tier": 2
+  },
+  {
+   "answer": "Hebb's rule",
+   "tier": 2,
+   "aliases": [
+    "Hebbian theory"
+   ]
+  },
+  {
+   "answer": "All-or-none law",
+   "tier": 2,
+   "aliases": [
+    "All or nothing principle"
+   ]
+  },
+  {
+   "answer": "Starling's law",
+   "tier": 2,
+   "aliases": [
+    "Frank–Starling law"
+   ]
+  },
+  {
+   "answer": "Bohr effect",
+   "tier": 2
+  },
+  {
+   "answer": "Haldane effect",
+   "tier": 2
+  },
+  {
+   "answer": "Wolff's law",
+   "tier": 2
+  },
+  {
+   "answer": "Davis's law",
+   "tier": 2
+  },
+  {
+   "answer": "Hering–Breuer reflex",
+   "tier": 2
+  },
+  {
+   "answer": "Koch's postulates",
+   "tier": 2
+  },
+  {
+   "answer": "Miasma theory",
+   "tier": 2
+  },
+  {
+   "answer": "Humorism",
+   "tier": 2,
+   "aliases": [
+    "Four humours"
+   ]
+  },
+  {
+   "answer": "Vitalism",
+   "tier": 2
+  },
+  {
+   "answer": "Preformationism",
+   "tier": 2
+  },
+  {
+   "answer": "Lysenkoism",
+   "tier": 2
+  },
+  {
+   "answer": "Cell doctrine",
+   "tier": 2,
+   "aliases": [
+    "Schwann and Schleiden"
+   ]
+  },
+  {
+   "answer": "Original horizontality",
+   "tier": 2,
+   "aliases": [
+    "Principle of original horizontality"
+   ]
+  },
+  {
+   "answer": "Cross-cutting relationships",
+   "tier": 2,
+   "aliases": [
+    "Principle of cross-cutting relationships"
+   ]
+  },
+  {
+   "answer": "Faunal succession",
+   "tier": 2,
+   "aliases": [
+    "Principle of faunal succession"
+   ]
+  },
+  {
+   "answer": "Catastrophism",
+   "tier": 2
+  },
+  {
+   "answer": "Actualism",
+   "tier": 2
+  },
+  {
+   "answer": "Isostasy",
+   "tier": 2
+  },
+  {
+   "answer": "Walther's law",
+   "tier": 2
+  },
+  {
+   "answer": "Bowen's reaction series",
+   "tier": 2
+  },
+  {
+   "answer": "Elastic rebound theory",
+   "tier": 2
+  },
+  {
+   "answer": "Wegener's theory",
+   "tier": 2
+  },
+  {
+   "answer": "Buys Ballot's law",
+   "tier": 2
+  },
+  {
+   "answer": "Ferrel's law",
+   "tier": 2
+  },
+  {
+   "answer": "Ekman transport",
+   "tier": 2
+  },
+  {
+   "answer": "Milankovitch theory",
+   "tier": 2
+  },
+  {
+   "answer": "Pareto principle",
+   "tier": 2,
+   "aliases": [
+    "80/20 rule"
+   ]
+  },
+  {
+   "answer": "Parkinson's law",
+   "tier": 2
+  },
+  {
+   "answer": "Hofstadter's law",
+   "tier": 2
+  },
+  {
+   "answer": "Sturgeon's law",
+   "tier": 2
+  },
+  {
+   "answer": "Goodhart's law",
+   "tier": 2
+  },
+  {
+   "answer": "Campbell's law",
+   "tier": 2
+  },
+  {
+   "answer": "Peter principle",
+   "tier": 2
+  },
+  {
+   "answer": "Godwin's law",
+   "tier": 2
+  },
+  {
+   "answer": "Betteridge's law",
+   "tier": 2
+  },
+  {
+   "answer": "Poe's law",
+   "tier": 2
+  },
+  {
+   "answer": "Sod's law",
+   "tier": 2
+  },
+  {
+   "answer": "Finagle's law",
+   "tier": 2
+  },
+  {
+   "answer": "Hanlon's razor",
+   "tier": 2
+  },
+  {
+   "answer": "Hitchens's razor",
+   "tier": 2
+  },
+  {
+   "answer": "Sagan standard",
+   "tier": 2
+  },
+  {
+   "answer": "Falsifiability",
+   "tier": 2,
+   "aliases": [
+    "Popper's falsifiability"
+   ]
+  },
+  {
+   "answer": "Scientific method",
+   "tier": 2
+  },
+  {
+   "answer": "Ockham's razor",
+   "tier": 2,
+   "aliases": [
+    "Law of parsimony",
+    "Parsimony"
+   ]
+  },
+  {
+   "answer": "Hawthorne effect",
+   "tier": 2
+  },
+  {
+   "answer": "Pygmalion effect",
+   "tier": 2
+  },
+  {
+   "answer": "Bystander effect",
+   "tier": 2
+  },
+  {
+   "answer": "Mere-exposure effect",
+   "tier": 2
+  },
+  {
+   "answer": "Mandela effect",
+   "tier": 2
+  },
+  {
+   "answer": "Baader–Meinhof phenomenon",
+   "tier": 2,
+   "aliases": [
+    "Frequency illusion"
+   ]
+  },
+  {
+   "answer": "Flynn effect",
+   "tier": 2
+  },
+  {
+   "answer": "Yerkes–Dodson law",
+   "tier": 2
+  },
+  {
+   "answer": "Hick's law",
+   "tier": 2,
+   "aliases": [
+    "Hick–Hyman law"
+   ]
+  },
+  {
+   "answer": "Fitts's law",
+   "tier": 2,
+   "aliases": [
+    "Fitts' law"
+   ]
+  },
+  {
+   "answer": "Miller's law",
+   "tier": 2,
+   "aliases": [
+    "Magical number seven"
+   ]
+  },
+  {
+   "answer": "Thorndike's law of effect",
+   "tier": 2,
+   "aliases": [
+    "Law of effect"
+   ]
+  },
+  {
+   "answer": "Pavlovian conditioning",
+   "tier": 2,
+   "aliases": [
+    "Classical conditioning"
+   ]
+  },
+  {
+   "answer": "Operant conditioning",
+   "tier": 2
+  },
+  {
+   "answer": "Maslow's hierarchy",
+   "tier": 2,
+   "aliases": [
+    "Maslow's hierarchy of needs"
+   ]
+  },
+  {
+   "answer": "Cognitive dissonance",
+   "tier": 2
+  },
+  {
+   "answer": "Game theory",
+   "tier": 2,
+   "aliases": [
+    "Nash equilibrium"
+   ]
+  },
+  {
+   "answer": "Information theory",
+   "tier": 2
+  },
+  {
+   "answer": "Bayes' theorem",
+   "tier": 2
+  },
+  {
+   "answer": "Central limit theorem",
+   "tier": 2
+  },
+  {
+   "answer": "Law of large numbers",
+   "tier": 2
+  },
+  {
+   "answer": "Law of averages",
+   "tier": 2
+  },
+  {
+   "answer": "Gambler's fallacy",
+   "tier": 2
+  },
+  {
+   "answer": "Metcalfe's law",
+   "tier": 2
+  },
+  {
+   "answer": "Amdahl's law",
+   "tier": 2
+  },
+  {
+   "answer": "Wirth's law",
+   "tier": 2
+  },
+  {
+   "answer": "Kryder's law",
+   "tier": 2
+  },
+  {
+   "answer": "Koomey's law",
+   "tier": 2
+  },
+  {
+   "answer": "Gresham's law",
+   "tier": 2
+  },
+  {
+   "answer": "Say's law",
+   "tier": 2
+  },
+  {
+   "answer": "Okun's law",
+   "tier": 2
+  },
+  {
+   "answer": "Law of supply and demand",
+   "tier": 2,
+   "aliases": [
+    "Supply and demand",
+    "Law of demand",
+    "Law of supply"
+   ]
+  },
+  {
+   "answer": "Law of diminishing returns",
+   "tier": 2,
+   "aliases": [
+    "Diminishing returns"
+   ]
+  },
+  {
+   "answer": "Engel's law",
+   "tier": 2
+  },
+  {
+   "answer": "Wagner's law",
+   "tier": 2
+  },
+  {
+   "answer": "Malthusian theory",
+   "tier": 2,
+   "aliases": [
+    "Malthusianism"
+   ]
+  },
+  {
+   "answer": "Law of the jungle",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Not science, strictly. The deep lets it in with a smirk, because it has seen stranger laws obeyed."
+    }
+   ]
+  },
+  {
+   "answer": "Asimov's laws",
+   "tier": 2,
+   "aliases": [
+    "Three Laws of Robotics",
+    "Laws of robotics"
+   ],
+   "lenient": [
+    {
+     "line": "Not science, strictly. The deep lets it in with a smirk, because it has seen stranger laws obeyed."
+    }
+   ]
+  },
+  {
+   "answer": "Clarke's laws",
+   "tier": 2,
+   "aliases": [
+    "Clarke's third law"
+   ],
+   "lenient": [
+    {
+     "line": "Not science, strictly. The deep lets it in with a smirk, because it has seen stranger laws obeyed."
+    }
+   ]
+  },
+  {
+   "answer": "Rule of thumb",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Not science, strictly. The deep lets it in with a smirk, because it has seen stranger laws obeyed."
+    }
+   ]
+  },
+  {
+   "answer": "Golden rule",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Not science, strictly. The deep lets it in with a smirk, because it has seen stranger laws obeyed."
+    }
+   ]
+  },
+  {
+   "answer": "Five-second rule",
+   "tier": 2,
+   "aliases": [
+    "5 second rule"
+   ],
+   "lenient": [
+    {
+     "line": "Not science, strictly. The deep lets it in with a smirk, because it has seen stranger laws obeyed."
+    }
+   ]
   }
  ],
  "traps": [

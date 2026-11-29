@@ -4,46 +4,48 @@ category: science
 flavor: Tiny rooms in a tiny city, each with a job. The deep's cells are mostly ink.
 rules: Any organelle or structure found inside or around a living cell, plant or animal.
 ---
-1 Nucleus | Nuclei
-1 Mitochondria | Mitochondrion | Powerhouse of the cell
-1 Cell membrane | Plasma membrane | Membrane
-1 Cytoplasm
-1 Cell wall
-1 Chloroplast | Chloroplasts
-2 Ribosome | Ribosomes
-2 Vacuole | Vacuoles | Central vacuole
-2 Golgi apparatus | Golgi body | Golgi | Golgi complex
-2 Endoplasmic reticulum | ER | Rough ER | Smooth ER | Rough endoplasmic reticulum | Smooth endoplasmic reticulum
-2 Lysosome | Lysosomes
-2 DNA | Chromosomes | Chromosome | Genes | Chromatin
-2 Nucleolus
-2 Nuclear membrane | Nuclear envelope
+1 Nucleus | Nuclei | Neucleus | Nucleas | Nuclues | Nucelus
+1 Mitochondria | Mitochondrion | Powerhouse of the cell | Mitocondria | Mitochondira | Mitochrondria | Mytochondria | Mitochondrial | Powerhouse | Mito
+1 Cell membrane | Plasma membrane | Membrane | Phospholipid bilayer | Lipid bilayer | Plasmalemma | Cell surface membrane
+1 Cytoplasm | Cytoplasim | Cytoplasma | Sytoplasm | Protoplasm
+1 Cell wall | Cellulose wall | Cellulose cell wall | Peptidoglycan wall
+1 Chloroplast | Chloroplasts | Cloroplast
+2 Ribosome | Ribosomes | Ribosone | Ribozome | Ribosomal | Ribosomes 80S | 70S ribosome
+2 Vacuole | Vacuoles | Central vacuole | Vaccuole | Vacuol | Large vacuole | Sap vacuole
+2 Golgi apparatus | Golgi body | Golgi | Golgi complex | Golgi bodies | Golgi apparatuses | Golgi complexes | Goldgi | Golgy | Dictyosome
+2 Endoplasmic reticulum | ER | Rough ER | Smooth ER | Rough endoplasmic reticulum | Smooth endoplasmic reticulum | Endoplasmic reticulim | Endoplasmic reticula | Reticulum | RER | SER | Sarcoplasmic reticulum
+2 Lysosome | Lysosomes | Lysozome | Lysosomal
+2 DNA | Chromosomes | Chromosome | Genes | Chromatin | Deoxyribonucleic acid | Genome | Genetic material | Chromatid | Histones
+2 Nucleolus | Nucleoli | Nucleoulus
+2 Nuclear membrane | Nuclear envelope | Nuclear envelop
 2 Cytoskeleton
-2 Centriole | Centrioles | Centrosome
-2 Flagellum | Flagella
-2 Cilia | Cilium
-2 Vesicle | Vesicles
-3 Peroxisome | Peroxisomes
+2 Centriole | Centrioles | Centrosome | Centrioll | Basal body | Basal bodies
+2 Flagellum | Flagella | Flagellae
+2 Cilia | Cilium | Cillia
+2 Vesicle | Vesicles | Vesical | Secretory vesicle | Transport vesicle
+3 Peroxisome | Peroxisomes | Peroxysome | Microbody | Glyoxysome
 3 Cytosol
-3 Microtubules | Microtubule
+3 Microtubules | Microtubule | Spindle fibres | Spindle fibers | Mitotic spindle
 3 Microfilaments | Actin filaments
 3 Intermediate filaments
 3 Nuclear pore | Nuclear pores
 3 Plasmodesmata | Plasmodesma
-3 Plastid | Plastids | Chromoplast | Leucoplast | Amyloplast
-3 Thylakoid | Thylakoids | Grana | Stroma
-3 Cristae | Matrix
-3 Pili | Pilus | Fimbriae
-3 Capsule
-3 Plasmid | Plasmids
+3 Plastid | Plastids | Chromoplast | Leucoplast | Amyloplast | Etioplast | Proplastid
+3 Thylakoid | Thylakoids | Grana | Stroma | Granum | Thylakoid membrane | Lamellae | Pyrenoid
+3 Cristae | Matrix | Crista | Mitochondrial matrix | Inner mitochondrial membrane | Outer mitochondrial membrane | Intermembrane space
+3 Pili | Pilus | Fimbriae | Fimbria | Sex pilus | Conjugation pilus
+3 Capsule | Slime layer | Bacterial capsule
+3 Plasmid | Plasmids | Plasmides
 3 Nucleoid
 3 Glycocalyx
-3 Microvilli | Microvillus
-3 Endosome | Phagosome | Contractile vacuole
+3 Microvilli | Microvillus | Brush border
+3 Endosome | Phagosome | Food vacuole | Contractile vacuole
 3 Tonoplast
-3 RNA | mRNA | Messenger RNA
+3 RNA | mRNA | Messenger RNA | Ribonucleic acid | tRNA | rRNA | Transfer RNA | Ribosomal RNA
 3 Mesosome
-3 Pseudopod | Pseudopodia
-3 Eyespot | Stigma
+3 Pseudopod | Pseudopodia | Pseudopodium | False foot
+3 Eyespot | Stigma | Stigmata
 6 Vault | Vaults | Vault organelle :: Barrel-shaped particles found in many cells in 1986 and named for the arched ceilings of cathedrals. What they do is still a mystery.
 x Cell | Cells | Atom | Molecule | Protein | Tissue | Organ | Blood | Bacteria :: Which part of a cell? The deep wants a name.
+# Widened 29 Nov 2026
+3+ Centromere | Kinetochore | Telomere / Telomeres | Nuclear lamina / Lamina | Nucleoplasm | Karyoplasm | Chromatophore / Chromatophores | Carboxysome | Magnetosome | Gas vesicle | Inclusion bodies / Inclusion body | Granules / Granule | Glycogen granules | Lipid droplet / Lipid droplets / Oil body | Starch grain / Starch granule | Melanosome / Melanosomes | Acrosome | Sarcomere | Myofibril / Myofibrils | Sarcolemma | Cell junction / Cell junctions | Tight junction / Tight junctions | Gap junction / Gap junctions | Desmosome / Desmosomes | Hemidesmosome | Adherens junction | Middle lamella | Primary cell wall | Secondary cell wall | Pits / Pit | Cell plate | Phragmoplast | Spindle apparatus / Spindle | Aster | Kinetoplast | Hydrogenosome | Mitosome | Apicoplast | Contractile ring | Cleavage furrow | Proteasome / Proteasomes | Spliceosome | Exosome | Autophagosome | Caveolae / Caveola | Clathrin | Lipid raft / Lipid rafts | Channel proteins / Ion channel / Ion channels | Protein channel | Sodium-potassium pump / Sodium potassium pump | Transport protein | Glycoprotein / Glycoproteins | Glycolipid | Phospholipid / Phospholipids | Periplasm / Periplasmic space | S-layer | Endospore | Axoneme | Undulipodium | Trichocyst | Oral groove | Gullet | Macronucleus | Micronucleus | Pellicle | Frustule | Cnidocyte / Nematocyst | Cytostome | Anal pore | Stress fibres | Lamellipodium / Lamellipodia | Filopodia / Filopodium | Uropod | Primary cilium | Kinocilium | Stereocilia | Golgi vesicle | Cisternae / Cisterna | Trans Golgi network | Nuclear matrix | Cajal body | Paraspeckles | Nuclear speckles | P-bodies / P bodies | Stress granules | Centrosome matrix | Mitochondrial DNA / mtDNA | Chloroplast DNA | Polysome / Polyribosome | Sarcoplasm | T-tubule / T tubules | Cell coat | Mitochondrial ribosomes

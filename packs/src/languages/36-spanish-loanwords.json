@@ -19,6 +19,9 @@
   },
   {
    "answer": "Tornado",
+   "aliases": [
+    "Tornadoes"
+   ],
    "tier": 1
   },
   {
@@ -27,6 +30,9 @@
   },
   {
    "answer": "Mosquito",
+   "aliases": [
+    "Mosquitoes"
+   ],
    "tier": 1
   },
   {
@@ -51,6 +57,9 @@
   },
   {
    "answer": "Guerrilla",
+   "aliases": [
+    "Guerilla"
+   ],
    "tier": 2
   },
   {
@@ -59,6 +68,10 @@
   },
   {
    "answer": "Barbecue",
+   "aliases": [
+    "Barbeque",
+    "Barbacoa"
+   ],
    "tier": 2
   },
   {
@@ -92,7 +105,9 @@
   {
    "answer": "Chilli",
    "aliases": [
-    "Chili"
+    "Chili",
+    "Chile",
+    "Chilli pepper"
    ],
    "tier": 2
   },
@@ -138,10 +153,16 @@
   },
   {
    "answer": "Lasso",
+   "aliases": [
+    "Lassoo"
+   ],
    "tier": 2
   },
   {
    "answer": "Ranch",
+   "aliases": [
+    "Rancho"
+   ],
    "tier": 2
   },
   {
@@ -178,6 +199,9 @@
   },
   {
    "answer": "Savannah",
+   "aliases": [
+    "Savanna"
+   ],
    "tier": 2
   },
   {
@@ -341,7 +365,10 @@
   },
   {
    "answer": "Cha-cha",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Cha-cha-cha"
+   ]
   },
   {
    "answer": "Mambo",
@@ -474,6 +501,9 @@
   },
   {
    "answer": "Anchovy",
+   "aliases": [
+    "Anchovies"
+   ],
    "tier": 4
   },
   {
@@ -504,6 +534,407 @@
    "answer": "Hoosegow",
    "tier": 6,
    "lore": "Old American slang for a jail, from the Spanish juzgado, a court. Cowboys of the Old West heard it from Mexican neighbours."
+  },
+  {
+   "answer": "Señor / Senor",
+   "aliases": [
+    "Senora / Señora"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Adobe",
+   "tier": 2
+  },
+  {
+   "answer": "Alfalfa",
+   "tier": 2
+  },
+  {
+   "answer": "Arroyo",
+   "tier": 2
+  },
+  {
+   "answer": "Barrio",
+   "tier": 2
+  },
+  {
+   "answer": "Bonito",
+   "tier": 2
+  },
+  {
+   "answer": "Burro",
+   "tier": 2
+  },
+  {
+   "answer": "Caballero",
+   "tier": 2
+  },
+  {
+   "answer": "Cacao",
+   "tier": 2
+  },
+  {
+   "answer": "Calaboose",
+   "tier": 2
+  },
+  {
+   "answer": "Caiman",
+   "tier": 2,
+   "aliases": [
+    "Cayman"
+   ]
+  },
+  {
+   "answer": "Cay",
+   "tier": 2,
+   "aliases": [
+    "Key"
+   ]
+  },
+  {
+   "answer": "Chaparral",
+   "tier": 2
+  },
+  {
+   "answer": "Chaps",
+   "tier": 2
+  },
+  {
+   "answer": "Chimichanga",
+   "tier": 2
+  },
+  {
+   "answer": "Chipotle",
+   "tier": 2
+  },
+  {
+   "answer": "Cigar",
+   "tier": 2
+  },
+  {
+   "answer": "Cigarillo",
+   "tier": 2
+  },
+  {
+   "answer": "Cilantro",
+   "tier": 2
+  },
+  {
+   "answer": "Cinch",
+   "tier": 2
+  },
+  {
+   "answer": "Coca",
+   "tier": 2
+  },
+  {
+   "answer": "Dengue",
+   "tier": 2
+  },
+  {
+   "answer": "Dorado",
+   "tier": 2
+  },
+  {
+   "answer": "El Dorado",
+   "tier": 2
+  },
+  {
+   "answer": "El Niño",
+   "tier": 2
+  },
+  {
+   "answer": "La Niña",
+   "tier": 2
+  },
+  {
+   "answer": "Embarcadero",
+   "tier": 2
+  },
+  {
+   "answer": "Empanada",
+   "tier": 2
+  },
+  {
+   "answer": "Enchilada",
+   "tier": 2
+  },
+  {
+   "answer": "Fajita",
+   "tier": 2,
+   "aliases": [
+    "Fajitas"
+   ]
+  },
+  {
+   "answer": "Fandango",
+   "tier": 2
+  },
+  {
+   "answer": "Filibuster",
+   "tier": 2
+  },
+  {
+   "answer": "Frijoles",
+   "tier": 2
+  },
+  {
+   "answer": "Gaucho",
+   "tier": 2
+  },
+  {
+   "answer": "Grandee",
+   "tier": 2
+  },
+  {
+   "answer": "Guano",
+   "tier": 2
+  },
+  {
+   "answer": "Guava",
+   "tier": 2
+  },
+  {
+   "answer": "Habanero",
+   "tier": 2
+  },
+  {
+   "answer": "Hacienda",
+   "tier": 2
+  },
+  {
+   "answer": "Hackamore",
+   "tier": 2
+  },
+  {
+   "answer": "Jerky",
+   "tier": 2
+  },
+  {
+   "answer": "Lariat",
+   "tier": 2
+  },
+  {
+   "answer": "Machete",
+   "tier": 2
+  },
+  {
+   "answer": "Maize",
+   "tier": 2
+  },
+  {
+   "answer": "Mariachi",
+   "tier": 2
+  },
+  {
+   "answer": "Mesquite",
+   "tier": 2
+  },
+  {
+   "answer": "Mescal",
+   "tier": 2,
+   "aliases": [
+    "Mezcal"
+   ]
+  },
+  {
+   "answer": "Olé",
+   "tier": 2
+  },
+  {
+   "answer": "Oregano",
+   "tier": 2
+  },
+  {
+   "answer": "Padre",
+   "tier": 2
+  },
+  {
+   "answer": "Palomino",
+   "tier": 2
+  },
+  {
+   "answer": "Pampas",
+   "tier": 2
+  },
+  {
+   "answer": "Paso doble",
+   "tier": 2
+  },
+  {
+   "answer": "Peyote",
+   "tier": 2
+  },
+  {
+   "answer": "Picador",
+   "tier": 2
+  },
+  {
+   "answer": "Picante",
+   "tier": 2
+  },
+  {
+   "answer": "Pimento",
+   "tier": 2,
+   "aliases": [
+    "Pimiento"
+   ]
+  },
+  {
+   "answer": "Piñata",
+   "tier": 2
+  },
+  {
+   "answer": "Pinto",
+   "tier": 2
+  },
+  {
+   "answer": "Poblano",
+   "tier": 2
+  },
+  {
+   "answer": "Pueblo",
+   "tier": 2
+  },
+  {
+   "answer": "Quesadilla",
+   "tier": 2
+  },
+  {
+   "answer": "Quinine",
+   "tier": 2
+  },
+  {
+   "answer": "Quixotic",
+   "tier": 2
+  },
+  {
+   "answer": "Sangria",
+   "tier": 2
+  },
+  {
+   "answer": "Sarsaparilla",
+   "tier": 2
+  },
+  {
+   "answer": "Serape",
+   "tier": 2
+  },
+  {
+   "answer": "Tamale",
+   "tier": 2
+  },
+  {
+   "answer": "Tequila",
+   "tier": 2
+  },
+  {
+   "answer": "Tilde",
+   "tier": 2
+  },
+  {
+   "answer": "Tomatillo",
+   "tier": 2
+  },
+  {
+   "answer": "Vamoose",
+   "tier": 2
+  },
+  {
+   "answer": "Vicuña",
+   "tier": 2
+  },
+  {
+   "answer": "Alpaca",
+   "tier": 2
+  },
+  {
+   "answer": "Ocelot",
+   "tier": 2
+  },
+  {
+   "answer": "Alcatraz",
+   "tier": 2
+  },
+  {
+   "answer": "Yucca",
+   "tier": 2
+  },
+  {
+   "answer": "Quinoa",
+   "tier": 2
+  },
+  {
+   "answer": "Merengue",
+   "tier": 2
+  },
+  {
+   "answer": "Chihuahua",
+   "tier": 2
+  },
+  {
+   "answer": "Mojito",
+   "tier": 2
+  },
+  {
+   "answer": "Gazpacho",
+   "tier": 2
+  },
+  {
+   "answer": "Comrade",
+   "tier": 2
+  },
+  {
+   "answer": "Sassafras",
+   "tier": 2
+  },
+  {
+   "answer": "Daiquiri",
+   "tier": 2
+  },
+  {
+   "answer": "Guanaco",
+   "tier": 2
+  },
+  {
+   "answer": "Manatee",
+   "tier": 2
+  },
+  {
+   "answer": "Cassava",
+   "tier": 2
+  },
+  {
+   "answer": "Cannibal",
+   "tier": 2
+  },
+  {
+   "answer": "Don",
+   "tier": 2
+  },
+  {
+   "answer": "Peon",
+   "tier": 2
+  },
+  {
+   "answer": "Hidalgo",
+   "tier": 2
+  },
+  {
+   "answer": "Cacique",
+   "tier": 2
+  },
+  {
+   "answer": "Placer",
+   "tier": 2
+  },
+  {
+   "answer": "Huevos rancheros",
+   "tier": 2,
+   "aliases": [
+    "Rancheros"
+   ]
   }
  ],
  "traps": [

@@ -6,21 +6,21 @@ Rules: Any novel or unfinished work by Jane Austen, or any of her characters, by
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (131 answers)
+## Accepted now (178 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (7)
 
-- Pride and Prejudice — Pride and Predjudice
+- Pride and Prejudice — Pride and Predjudice | Pride and Prejudise | P&P
 - Emma
-- Sense and Sensibility
-- Mr Darcy — Darcy | Fitzwilliam Darcy
-- Elizabeth Bennet — Lizzy Bennet | Lizzie Bennet | Elizabeth | Lizzy | Eliza Bennet
+- Sense and Sensibility — Sense and Sensability
+- Mr Darcy — Darcy | Fitzwilliam Darcy | Mr Fitzwilliam Darcy
+- Elizabeth Bennet — Lizzy Bennet | Lizzie Bennet | Elizabeth | Lizzy | Eliza Bennet | Lizzie | Elizabeth Darcy
 - Persuasion
 - Mansfield Park
 
-### Tier 2: common (38)
+### Tier 2: common (45)
 
 - Northanger Abbey
 - Emma Woodhouse — Woodhouse
@@ -29,7 +29,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mr Bingley — Bingley | Charles Bingley
 - Mr Wickham — Wickham | George Wickham
 - Mr Collins — Collins | William Collins
-- Lady Catherine de Bourgh — Lady Catherine | De Bourgh | Anne de Bourgh
+- Lady Catherine de Bourgh — Lady Catherine | De Bourgh | Anne de Bourgh | Lady Catherine De Burgh | Catherine de Bourgh
 - Mrs Bennet — Mr Bennet | The Bennets | Bennet
 - Lydia Bennet — Lydia
 - Kitty Bennet — Kitty | Catherine Bennet
@@ -39,9 +39,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Georgiana Darcy — Georgiana
 - Elinor Dashwood — Elinor
 - Marianne Dashwood — Marianne
-- Colonel Brandon — Brandon
+- Colonel Brandon — Brandon | Christopher Brandon
 - Edward Ferrars — Ferrars
-- John Willoughby — Willoughby
+- John Willoughby — Willoughby | Mr Willoughby
 - Lucy Steele
 - Mrs Dashwood — Fanny Dashwood | John Dashwood | Margaret Dashwood | Mrs Jennings | Sir John Middleton
 - Robert Ferrars
@@ -51,7 +51,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mary Musgrove — Louisa Musgrove | Henrietta Musgrove | Charles Musgrove
 - Lady Russell
 - Mr Elliot — William Elliot
-- Admiral Croft — Mrs Croft
+- Admiral Croft — Mrs Croft | Sophia Croft
 - Captain Benwick — Captain Harville
 - Mrs Clay — Mrs Smith
 - Fanny Price — Fanny
@@ -59,7 +59,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Henry Crawford — Mary Crawford | The Crawfords
 - Sir Thomas Bertram — Lady Bertram | Tom Bertram | Maria Bertram | Julia Bertram | Mrs Norris | Mr Rushworth | William Price | Mr Yates
 - Catherine Morland — Catherine
-- Henry Tilney — Tilney | Eleanor Tilney | General Tilney | Frederick Tilney | Isabella Thorpe | John Thorpe | Mrs Allen | Mr Allen
+- Henry Tilney — Tilney
+- Eleanor Tilney
+- General Tilney
+- Frederick Tilney — Captain Tilney
+- Isabella Thorpe
+- John Thorpe
+- Mrs Allen
+- Mr Allen
 
 ### Tier 3: known to fans (84)
 
@@ -67,16 +74,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Frank Churchill — Churchill
 - Jane Fairfax
 - Miss Bates
-- Mrs Elton — Mr Elton | Augusta Elton
-- Mr Woodhouse
-- Mrs Weston — Mr Weston
+- Mrs Elton — Mr Elton | Augusta Elton | Philip Elton
+- Mr Woodhouse — Henry Woodhouse
+- Mrs Weston — Mr Weston | Anne Taylor
 - Miss Taylor
 - Robert Martin
 - Isabella Knightley — John Knightley
 - Colonel Fitzwilliam
-- Mrs Gardiner — Mr Gardiner
+- Mrs Gardiner — Mr Gardiner | Edward Gardiner
 - Sir William Lucas
-- Mrs Phillips — Mrs Hurst | Mr Hurst | Mrs Reynolds
+- Mrs Phillips — Mrs Hurst | Mr Hurst | Mrs Reynolds | Louisa Hurst
 - Sanditon — Charlotte Heywood | Sidney Parker | Lady Denham
 - Lady Susan — Lady Susan Vernon | The Watsons | Emma Watson
 - Love and Freindship — Love and Friendship | Juvenilia | The History of England
@@ -92,18 +99,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lost in Austen
 - Bride and Prejudice
 - Pemberley
-- Netherfield
-- Rosings
+- Netherfield — Netherfield Park
+- Rosings — Rosings Park
 - Hartfield
 - Highbury
 - Donwell Abbey
-- Kellynch Hall
+- Kellynch Hall — Kellynch
 - Uppercross
 - Lyme Regis
 - Lyme
 - Bath
-- Barton Cottage
-- Norland
+- Barton Cottage — Barton Park
+- Norland — Norland Park
 - Cleveland
 - Delaford
 - Mansfield
@@ -126,7 +133,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Nancy Steele
 - Mrs Ferrars
 - Mr Palmer
-- Charlotte Palmer
+- Charlotte Palmer — Mrs Palmer
 - Thomas Palmer
 - Miss Grey
 - Mrs Smith of Allenham
@@ -147,6 +154,49 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Colonel Campbell
 - Mr Cox
 - Mrs Bates
+
+### Tier 4: obscure (40)
+
+- Henry Dashwood
+- Mr Phillips
+- Maria Lucas
+- Colonel Forster
+- Mrs Forster
+- Mr Denny — Denny
+- Susan Price
+- Mrs Rushworth
+- Tom Parker
+- Miss Lambe — Georgiana Lambe
+- Frederica Vernon
+- Reginald De Courcy
+- Volume the First
+- Plan of a Novel
+- Sir Charles Grandison
+- Lesley Castle
+- Catharine, or the Bower — Catharine
+- Elinor and Marianne
+- First Impressions
+- Susan
+- The Elliots
+- Hunsford
+- Randalls
+- Box Hill
+- Combe Magna
+- Camden Place
+- Portsmouth
+- Thornton Lacey
+- Fullerton
+- Woodston
+- Steventon
+- Chawton
+- Becoming Jane
+- Fire Island
+- Mr Darcy's wet shirt — Wet shirt
+- Romola Garai
+- Dakota Johnson
+- Sally Hawkins
+- Alan Rickman
+- Hugh Grant
 
 ### Tier 6: rare jackpots (2)
 

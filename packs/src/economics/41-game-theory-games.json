@@ -8,7 +8,8 @@
   {
    "answer": "Prisoner's dilemma",
    "aliases": [
-    "Prisoner dilemma"
+    "Prisoner dilemma",
+    "Prisoner's dillema"
    ],
    "tier": 1
   },
@@ -16,14 +17,18 @@
    "answer": "Nash equilibrium",
    "aliases": [
     "Nash",
-    "John Nash"
+    "John Nash",
+    "Nash equilibria",
+    "Nash eqilibrium",
+    "Nash equilibrum"
    ],
    "tier": 1
   },
   {
    "answer": "Zero-sum game",
    "aliases": [
-    "Zero sum"
+    "Zero sum",
+    "Negative-sum game"
    ],
    "tier": 1
   },
@@ -32,12 +37,17 @@
    "aliases": [
     "Game of chicken",
     "Hawk-dove",
-    "Hawk and dove"
+    "Hawk and dove",
+    "Snowdrift game"
    ],
    "tier": 2
   },
   {
    "answer": "Tit for tat",
+   "aliases": [
+    "Tit 4 tat",
+    "Tit for two tats"
+   ],
    "tier": 2
   },
   {
@@ -46,6 +56,9 @@
   },
   {
    "answer": "Tragedy of the commons",
+   "aliases": [
+    "Tragedy of commons"
+   ],
    "tier": 2
   },
   {
@@ -60,7 +73,9 @@
    "answer": "Rock paper scissors",
    "aliases": [
     "Paper scissors rock",
-    "Scissors paper rock"
+    "Scissors paper rock",
+    "Roshambo",
+    "Jan-ken-pon"
    ],
    "tier": 2
   },
@@ -71,7 +86,8 @@
   {
    "answer": "Mutually assured destruction",
    "aliases": [
-    "MAD"
+    "MAD",
+    "Mutual assured destruction"
    ],
    "tier": 2
   },
@@ -79,7 +95,10 @@
    "answer": "Pareto efficiency",
    "aliases": [
     "Pareto optimal",
-    "Pareto optimality"
+    "Pareto optimality",
+    "Pareto efficient",
+    "Pareto improvement",
+    "Pareto"
    ],
    "tier": 2
   },
@@ -100,7 +119,8 @@
   {
    "answer": "Free rider problem",
    "aliases": [
-    "Free rider"
+    "Free rider",
+    "Free riding"
    ],
    "tier": 2
   },
@@ -119,7 +139,9 @@
   {
    "answer": "Minimax",
    "aliases": [
-    "Minimax theorem"
+    "Minimax theorem",
+    "Maximin",
+    "Minmax"
    ],
    "tier": 2
   },
@@ -133,7 +155,8 @@
   {
    "answer": "Monty Hall problem",
    "aliases": [
-    "Monty Hall"
+    "Monty Hall",
+    "Let's Make a Deal problem"
    ],
    "tier": 2,
    "lenient": [
@@ -144,6 +167,9 @@
   },
   {
    "answer": "First-mover advantage",
+   "aliases": [
+    "First mover"
+   ],
    "tier": 2
   },
   {
@@ -164,7 +190,8 @@
     "Second-price auction",
     "English auction",
     "Dutch auction",
-    "Sealed-bid auction"
+    "Sealed-bid auction",
+    "First-price sealed-bid auction"
    ],
    "tier": 2
   },
@@ -177,7 +204,8 @@
    "aliases": [
     "Beauty contest",
     "Guess two-thirds of the average",
-    "p-beauty contest"
+    "p-beauty contest",
+    "Guess 2/3 of the average"
    ],
    "tier": 3
   },
@@ -203,7 +231,8 @@
   {
    "answer": "El Farol Bar problem",
    "aliases": [
-    "El Farol"
+    "El Farol",
+    "El Farol problem"
    ],
    "tier": 3
   },
@@ -248,7 +277,9 @@
   {
    "answer": "Subgame perfect equilibrium",
    "aliases": [
-    "Subgame perfection"
+    "Subgame perfection",
+    "Subgame perfect Nash equilibrium",
+    "SPNE"
    ],
    "tier": 3
   },
@@ -266,7 +297,8 @@
   {
    "answer": "Evolutionarily stable strategy",
    "aliases": [
-    "ESS"
+    "ESS",
+    "Evolutionary stable strategy"
    ],
    "tier": 3
   },
@@ -308,7 +340,10 @@
     "Bertrand competition",
     "Bertrand",
     "Stackelberg",
-    "Stackelberg competition"
+    "Stackelberg competition",
+    "Bertrand model",
+    "Bertrand paradox",
+    "Stackelberg model"
    ],
    "tier": 3
   },
@@ -423,7 +458,8 @@
    "answer": "Cake cutting",
    "aliases": [
     "I cut you choose",
-    "Fair division"
+    "Fair division",
+    "Divide and choose"
    ],
    "tier": 3
   },
@@ -431,6 +467,431 @@
    "answer": "Rock-paper-scissors-lizard-Spock",
    "tier": 6,
    "lore": "Sam Kass and Karen Bryla added two moves so the game deadlocked less often. The Big Bang Theory made it famous."
+  },
+  {
+   "answer": "Tacit collusion",
+   "tier": 4
+  },
+  {
+   "answer": "Kinked demand curve",
+   "tier": 4
+  },
+  {
+   "answer": "Game tree",
+   "tier": 4,
+   "aliases": [
+    "Extensive form"
+   ]
+  },
+  {
+   "answer": "Normal form",
+   "tier": 4,
+   "aliases": [
+    "Payoff matrix"
+   ]
+  },
+  {
+   "answer": "Rationality",
+   "tier": 4,
+   "aliases": [
+    "Rational player"
+   ]
+  },
+  {
+   "answer": "Bounded rationality",
+   "tier": 4
+  },
+  {
+   "answer": "Common knowledge",
+   "tier": 4
+  },
+  {
+   "answer": "Perfect information",
+   "tier": 4
+  },
+  {
+   "answer": "Imperfect information",
+   "tier": 4
+  },
+  {
+   "answer": "Incomplete information",
+   "tier": 4
+  },
+  {
+   "answer": "Asymmetric information",
+   "tier": 4
+  },
+  {
+   "answer": "Adverse selection",
+   "tier": 4
+  },
+  {
+   "answer": "Moral hazard",
+   "tier": 4
+  },
+  {
+   "answer": "Principal-agent problem",
+   "tier": 4
+  },
+  {
+   "answer": "Mechanism design",
+   "tier": 4
+  },
+  {
+   "answer": "Revelation principle",
+   "tier": 4
+  },
+  {
+   "answer": "All-pay auction",
+   "tier": 4
+  },
+  {
+   "answer": "Revenue equivalence",
+   "tier": 4
+  },
+  {
+   "answer": "Median voter theorem",
+   "tier": 4
+  },
+  {
+   "answer": "Gibbard–Satterthwaite theorem",
+   "tier": 4
+  },
+  {
+   "answer": "Matching market",
+   "tier": 4
+  },
+  {
+   "answer": "Cooperative game",
+   "tier": 4
+  },
+  {
+   "answer": "Non-cooperative game",
+   "tier": 4
+  },
+  {
+   "answer": "Core",
+   "tier": 4
+  },
+  {
+   "answer": "Nucleolus",
+   "tier": 4
+  },
+  {
+   "answer": "Bargaining problem",
+   "tier": 4,
+   "aliases": [
+    "Nash bargaining solution"
+   ]
+  },
+  {
+   "answer": "Kalai–Smorodinsky",
+   "tier": 4
+  },
+  {
+   "answer": "Sequential game",
+   "tier": 4
+  },
+  {
+   "answer": "Simultaneous game",
+   "tier": 4
+  },
+  {
+   "answer": "Infinitely repeated game",
+   "tier": 4
+  },
+  {
+   "answer": "Correlated equilibrium",
+   "tier": 4
+  },
+  {
+   "answer": "Trembling hand perfect equilibrium",
+   "tier": 4,
+   "aliases": [
+    "Trembling hand"
+   ]
+  },
+  {
+   "answer": "Perfect Bayesian equilibrium",
+   "tier": 4
+  },
+  {
+   "answer": "Sequential equilibrium",
+   "tier": 4
+  },
+  {
+   "answer": "Quantal response equilibrium",
+   "tier": 4
+  },
+  {
+   "answer": "Level-k thinking",
+   "tier": 4
+  },
+  {
+   "answer": "Credible threat",
+   "tier": 4
+  },
+  {
+   "answer": "Commitment device",
+   "tier": 4
+  },
+  {
+   "answer": "Burning bridges",
+   "tier": 4
+  },
+  {
+   "answer": "Doomsday device",
+   "tier": 4,
+   "aliases": [
+    "Doomsday machine"
+   ]
+  },
+  {
+   "answer": "Madman theory",
+   "tier": 4
+  },
+  {
+   "answer": "Salami tactics",
+   "tier": 4
+  },
+  {
+   "answer": "Arms race",
+   "tier": 4
+  },
+  {
+   "answer": "Security dilemma",
+   "tier": 4
+  },
+  {
+   "answer": "War of attrition",
+   "tier": 4
+  },
+  {
+   "answer": "Coordination failure",
+   "tier": 4
+  },
+  {
+   "answer": "Bank run",
+   "tier": 4
+  },
+  {
+   "answer": "Diamond–Dybvig model",
+   "tier": 4
+  },
+  {
+   "answer": "Job market signalling",
+   "tier": 4,
+   "aliases": [
+    "Spence signalling"
+   ]
+  },
+  {
+   "answer": "Screening",
+   "tier": 4
+  },
+  {
+   "answer": "Handicap principle",
+   "tier": 4
+  },
+  {
+   "answer": "Costly signalling",
+   "tier": 4
+  },
+  {
+   "answer": "Sender–receiver game",
+   "tier": 4
+  },
+  {
+   "answer": "Inspection game",
+   "tier": 4
+  },
+  {
+   "answer": "Two envelopes problem",
+   "tier": 4
+  },
+  {
+   "answer": "Newcomb's paradox",
+   "tier": 4,
+   "aliases": [
+    "Newcomb's problem"
+   ]
+  },
+  {
+   "answer": "Unexpected hanging paradox",
+   "tier": 4
+  },
+  {
+   "answer": "Split or Steal",
+   "tier": 4,
+   "aliases": [
+    "Golden Balls"
+   ]
+  },
+  {
+   "answer": "Odds and evens",
+   "tier": 4
+  },
+  {
+   "answer": "Morra",
+   "tier": 4
+  },
+  {
+   "answer": "Mora",
+   "tier": 4
+  },
+  {
+   "answer": "Chopsticks",
+   "tier": 4
+  },
+  {
+   "answer": "Checkers",
+   "tier": 4,
+   "aliases": [
+    "Draughts"
+   ]
+  },
+  {
+   "answer": "Dots and boxes",
+   "tier": 4
+  },
+  {
+   "answer": "Sim",
+   "tier": 4
+  },
+  {
+   "answer": "Hackenbush",
+   "tier": 4
+  },
+  {
+   "answer": "Kayles",
+   "tier": 4
+  },
+  {
+   "answer": "Wythoff's game",
+   "tier": 4
+  },
+  {
+   "answer": "Sprague–Grundy theorem",
+   "tier": 4
+  },
+  {
+   "answer": "Combinatorial game theory",
+   "tier": 4
+  },
+  {
+   "answer": "Strategy-stealing argument",
+   "tier": 4
+  },
+  {
+   "answer": "Shapley–Shubik index",
+   "tier": 4
+  },
+  {
+   "answer": "Banzhaf power index",
+   "tier": 4
+  },
+  {
+   "answer": "Prisoners and hats",
+   "tier": 4,
+   "aliases": [
+    "Hat puzzle"
+   ]
+  },
+  {
+   "answer": "Blue-eyed islanders puzzle",
+   "tier": 4,
+   "aliases": [
+    "Blue eyes puzzle"
+   ]
+  },
+  {
+   "answer": "Muddy children puzzle",
+   "tier": 4
+  },
+  {
+   "answer": "Coordinated attack problem",
+   "tier": 4,
+   "aliases": [
+    "Two generals problem"
+   ]
+  },
+  {
+   "answer": "Byzantine generals problem",
+   "tier": 4
+  },
+  {
+   "answer": "Secretary problem",
+   "tier": 4
+  },
+  {
+   "answer": "Gambler's ruin",
+   "tier": 4
+  },
+  {
+   "answer": "St Petersburg paradox",
+   "tier": 4
+  },
+  {
+   "answer": "Allais paradox",
+   "tier": 4
+  },
+  {
+   "answer": "Ellsberg paradox",
+   "tier": 4
+  },
+  {
+   "answer": "Parrondo's paradox",
+   "tier": 4
+  },
+  {
+   "answer": "Abilene paradox",
+   "tier": 4
+  },
+  {
+   "answer": "Paradox of voting",
+   "tier": 4
+  },
+  {
+   "answer": "Tyranny of small decisions",
+   "tier": 4
+  },
+  {
+   "answer": "Social dilemma",
+   "tier": 4
+  },
+  {
+   "answer": "Collective action problem",
+   "tier": 4
+  },
+  {
+   "answer": "Common-pool resource",
+   "tier": 4
+  },
+  {
+   "answer": "Coase theorem",
+   "tier": 4
+  },
+  {
+   "answer": "Vickrey–Clarke–Groves",
+   "tier": 4,
+   "aliases": [
+    "VCG"
+   ]
+  },
+  {
+   "answer": "Envy-free",
+   "tier": 4
+  },
+  {
+   "answer": "Win-stay lose-shift",
+   "tier": 4,
+   "aliases": [
+    "Pavlov"
+   ]
+  },
+  {
+   "answer": "Generous tit for tat",
+   "tier": 4
   }
  ],
  "traps": [

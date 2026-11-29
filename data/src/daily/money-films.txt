@@ -5,13 +5,13 @@ flavor: Lunch is for wimps, said the man on the screen. The deep has never once 
 rules: Any film, drama or documentary, whose story turns on money, markets, business, fraud or a company.
 ---
 1 The Wolf of Wall Street | Wolf of Wall Street | Wolf of Wallstreet
-1 Wall Street | Wall Street Money Never Sleeps | Money Never Sleeps | Gordon Gekko
+1 Wall Street | Wall Street Money Never Sleeps | Money Never Sleeps | Gordon Gekko | Wall Street 2
 1 The Big Short | Big Short
 1 The Social Network | Social Network
 1 Margin Call
 1 Trading Places
 2 Moneyball
-2 Glengarry Glen Ross | Glengarry
+2 Glengarry Glen Ross | Glengarry | Glengary Glen Ross
 2 Boiler Room
 2 Too Big to Fail
 2 Inside Job
@@ -45,12 +45,12 @@ rules: Any film, drama or documentary, whose story turns on money, markets, busi
 3 Sabrina
 3 Citizen Kane
 3 There Will Be Blood
-3~ The Godfather | Godfather :: The family business. The deep accepts it as a corporate drama, with extra horse heads.
+3~ The Godfather | Godfather | The Godfather Part II :: The family business. The deep accepts it as a corporate drama, with extra horse heads.
 3~ Scarface :: A business story, of a sort. The deep does not ask where the money came from.
 3~ Succession :: A series rather than a film, but the deep would not dare refuse the Roys.
 3 Parasite
 3~ Squid Game :: A series, and a game, but money is all it is about. The deep lets it play.
-3~ Charlie and the Chocolate Factory | Willy Wonka and the Chocolate Factory | Wonka :: A business story at heart: a factory, a succession, a hostile takeover by a boy.
+3~ Charlie and the Chocolate Factory | Willy Wonka and the Chocolate Factory | Wonka | Willy Wonka :: A business story at heart: a factory, a succession, a hostile takeover by a boy.
 3 It's a Wonderful Life | Its a Wonderful Life | Bailey Building and Loan
 3~ Mary Poppins :: A run on the Fidelity Fiduciary Bank, started over tuppence. A finance film, if you squint. The deep is squinting.
 3~ A Christmas Carol | Scrooge | The Muppet Christmas Carol :: Greed, ghosts and a change of heart. The deep finds it very relatable.
@@ -87,7 +87,9 @@ rules: Any film, drama or documentary, whose story turns on money, markets, busi
 3+~ Industry | Billions | Mad Men | The Apprentice | Shark Tank | Dragons' Den / Dragon's Den :: A series, not a film. The deep binge-watched it anyway and lets it count.
 3+ The Hudsucker Proxy | Executive Suite | Patterns | Network | Rollerball | Sweet Smell of Success | How to Succeed in Business Without Really Trying | The Apartment | Baby Boom | Tucker / Tucker: The Man and His Dream | The Aviator | The Men Who Built America | The Merchant of Venice | Bulworth | Regarding Henry | Mr Deeds / Mr. Deeds Goes to Town | Mr Smith Goes to Washington | Meet John Doe
 3+ Master of the Game | Quiz Show | The Informant! / The Informant | The International | Duplicity | Cosmopolis | Two for the Money | Freakonomics | Capitalism: A Love Story | Roger & Me / Roger and Me | Food Inc / Food Inc. | The Money Pit | Silicon Cowboys | General Magic | Print the Legend | Banking on Bitcoin | Becoming Warren Buffett | Madoff: The Monster of Wall Street | Trust Me | Chasing Madoff | Bitconned
-3+ Hard Times | Modern Times | Wall-E / WALL-E | Brazil | Sorry to Bother You | Triangle of Sadness | Glass Onion | Knives Out | The Menu | Saltburn | Blue Jasmine | The Great Gatsby / Great Gatsby | Pretty Woman | Coming to America | Arthur | Crazy Rich Asians | Clueless
+3+ Hard Times | Modern Times | Wall-E / WALL-E | Brazil | Sorry to Bother You | Triangle of Sadness | Glass Onion | Knives Out | The Menu | Saltburn | Blue Jasmine | The Great Gatsby / Great Gatsby / Gatsby | Pretty Woman | Coming to America | Arthur | Crazy Rich Asians | Clueless
 6 Greed | Greed 1924 :: Erich von Stroheim's 1924 epic about a dentist ruined by a lottery win ran nearly eight hours. The studio cut it to two and burned the rest.
 6 Metropolis :: Fritz Lang's 1927 vision of a city where the rich play in gardens above and workers toil in machines below. A robot Maria stirs the workers to riot.
 x Film | Movie | Documentary | Money | Business | Wall Street film | Netflix | Hollywood :: Which film? The deep wants a title.
+# Widened 29 Nov 2026
+4+ Floored | The China Hustle | Betting on Zero | Inside Man | The Bank Job | The Italian Job | Hell or High Water | A Simple Plan | Shallow Grave | Lock, Stock and Two Smoking Barrels / Lock Stock | Snatch | Layer Cake | Blow | American Gangster | Casino | Goodfellas | The Laundromat | The Big Kahuna | Tin Men | Blank Check | Fun with Dick and Jane | Tower Heist | Ruthless People | Dirty Rotten Scoundrels | Matchstick Men | The Sting | Paper Moon | The Producers | The Thomas Crown Affair | How to Steal a Million | Rififi | The Banker | The Company Men | In Good Company | Disclosure | Nine to Five / 9 to 5 | The Secret of My Success / Secret of My Success | A Face in the Crowd | The Fountainhead | Giant | Chinatown | The Treasure of the Sierra Madre | Money Train | Wrath of Man | Easy Money / Snabba Cash | 99 Homes | The Beanie Bubble | Ford v Ferrari / Le Mans '66 | Big Eyes | House of Gucci | Confessions of a Shopaholic | Eat the Rich: The GameStop Saga | Trust No One: The Hunt for the Crypto King | Fyre Fraud | Bad Vegan | The Tinder Swindler | Downfall: The Case Against Boeing | American Made | War Dogs | Lord of War | Blood Diamond | Syriana | Wall Street Warriors | Cash McCall

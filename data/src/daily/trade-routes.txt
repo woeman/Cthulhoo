@@ -4,25 +4,25 @@ category: history
 flavor: Caravans and galleons, silk and slaves and silver. Every road of trade runs downhill to the sea.
 rules: Any famous route along which goods were carried and traded, by land or sea.
 ---
-1 Silk Road | Silk Route | Silk Roads | The Silk Road
-1 Spice Route | Spice Road | Spice Trade | Spice Routes | Maritime Silk Road | Maritime Silk Route
+1 Silk Road | Silk Route | Silk trade | Silk Roads | The Silk Road | Silk Way | Great Silk Road | Silk Roads network
+1 Spice Route | Spice Road | Spice Trade | Spice Routes | Maritime Silk Road | Maritime Silk Route | Pepper trade | Clove trade | Cinnamon trade | Spice Islands trade
 1 Amber Road | Amber Route | Amber Trail
-1 Incense Route | Incense Road | Frankincense Route | Incense Trail
-1 Trans-Saharan trade | Trans-Saharan route | Saharan trade route | Trans Saharan | Salt road | Gold and salt trade | Salt and gold trade | Sahara trade route
-2 Tea Horse Road | Tea Route | Tea Road | Ancient Tea Horse Road | Southern Silk Road | Tea Horse Route
-2 Triangular trade | Triangle trade | Atlantic slave trade | Middle Passage | Triangular trade route | Slave trade
+1 Incense Route | Incense Road | Frankincense Route | Incense Trail | Frankincense Road | Frankincense trail | Myrrh route
+1 Trans-Saharan trade | Trans-Saharan route | Saharan trade route | Trans Saharan | Salt road | Gold and salt trade | Salt and gold trade | Sahara trade route | Saharan caravan | Salt Road Sahara | Trans-Sahara | Saharan gold trade | Mali gold trade | Ghana gold trade
+2 Tea Horse Road | Tea Route | Tea trade | Tea Road | Ancient Tea Horse Road | Southern Silk Road | Tea Horse Route | Chamadao | Tea and Horse Road
+2 Triangular trade | Triangle trade | Atlantic slave trade | Middle Passage | Triangular trade route | Slave trade | Transatlantic slave trade | Rum triangle | Sugar triangle
 2 Manila galleon | Manila galleons | Acapulco galleon | Manila-Acapulco galleon | Galleon trade | Nao de China
 2 Spanish treasure fleet | Treasure fleet | Flota | Silver fleet | Plate fleet | Indies fleet
 2 Hanseatic League | Hanseatic route | Hansa | Hanse | Hanseatic trade
-2 Via Appia | Appian Way | Roman roads
-2 Royal Road | Persian Royal Road
+2 Via Appia | Appian Way | Roman roads | Via Appia Antica | Appian way road
+2 Royal Road | Persian Royal Road | Royal Road of Persia
 2+ King's Highway / Kings Highway | Via Regia / Via Maris | Way of the Sea / Way of Horus
-2 Grand Trunk Road | Uttarapath | GT Road | Sadak-e-Azam | Long Walk
-2 Grand Canal | Beijing-Hangzhou Grand Canal | Jinghang Canal
-2 Volga trade route | Volga route | Route from the Varangians to the Greeks | Varangian route | Dnieper route | Varangians to the Greeks
-2 Oregon Trail | Santa Fe Trail | California Trail | Chisholm Trail | Mormon Trail | Old Spanish Trail | Natchez Trace | El Camino Real | Camino Real | Goodnight-Loving Trail | Bozeman Trail
+2 Grand Trunk Road | Uttarapath | GT Road | Sadak-e-Azam | Long Walk | Grand Trunk
+2 Grand Canal | Beijing-Hangzhou Grand Canal | Jinghang Canal | Grand Canal of China
+2 Volga trade route | Volga route | Route from the Varangians to the Greeks | Varangian route | Dnieper route | Varangians to the Greeks | Volga-Baltic route
+2+ Oregon Trail | Santa Fe Trail | California Trail | Chisholm Trail | Mormon Trail | Old Spanish Trail | Natchez Trace | El Camino Real / Camino Real / Camino Real de California | Goodnight-Loving Trail | Bozeman Trail
 2+~ Pony Express | Overland Mail / Butterfield Overland Mail | Wells Fargo :: Mail and gold rode these routes. The deep counts the saddlebags.
-2 Northwest Passage | North West Passage | Northern Sea Route | Northeast Passage
+2+ Northwest Passage / North West Passage | Northern Sea Route / Northeast Passage | NW Passage
 2 Cape Route | Cape of Good Hope route | Route around Africa | Carreira da India | Carreira da Índia | Portuguese India Armadas
 2+~ Suez Canal / Suez route | Panama Canal / Panama route :: A cut for trade, if not an ancient road. The deep lets the ships through.
 2+ Fur trade / Fur trade routes / Voyageur routes | Hudson's Bay route | Methye Portage | York Factory Express
@@ -32,10 +32,10 @@ rules: Any famous route along which goods were carried and traded, by land or se
 2 Great North Road | Great North Road Australia | Old Great North Road :: Built by convicts to link Sydney and the Hunter. The deep tips its hat.
 2+~ Birdsville Track / Strzelecki Track / Oodnadatta Track | Canning Stock Route | Ghan track | Afghan cameleers' route / Cobb & Co route / Cobb and Co :: A track for cattle, camels or coaches across the Australian bush. The deep calls it a trade route.
 2+ Tokaido | Tōkaidō | Nakasendo / Nakasendō | Five Routes | Gokaido
-2 Inca road system | Inca Trail | Qhapaq Ñan | Qhapaq Nan | Inca roads
+2 Inca road system | Inca Trail | Qhapaq Ñan | Qhapaq Nan | Inca roads | Inca highway | Royal Inca Road
 2 Turquoise Road | Turquoise Trail | Obsidian trade | Jade Road | Jade Route | Lapis lazuli route | Lapis Route | Great Khorasan Road | Khorasan Road
 2 Sahel caravan route | Timbuktu route | Taghaza route | Bilma route | Darb el-Arbain | Forty Days Road | Darb al-Arba'in | Garamantian route
-2 Swahili Coast trade | Indian Ocean trade | Monsoon route | Dhow trade | Monsoon trade
+2 Swahili Coast trade | Indian Ocean trade | Monsoon route | Monsoon trade route | Dhow trade | Monsoon trade | Swahili trade route | Indian Ocean trade network | Kilwa trade | Zanzibar trade
 2 Sweet Trade | Sugar route | Rum trade | Molasses trade | Opium trade | Opium route | Opium Wars trade | Canton System | Canton trade | Old China Trade
 2+~ Tea clippers / Great Tea Race / Wool clippers / Wool route / Clipper Route / Clipper route | Roaring Forties | Brouwer Route / Brouwer route :: The clipper ships ran the Roaring Forties to Australia and China. The deep remembers every wreck.
 2+~ Hudson's Bay Company | East India Company | Dutch East India Company / VOC :: A trading company, not a route. The deep allows it on account of the ships.
@@ -44,9 +44,15 @@ rules: Any famous route along which goods were carried and traded, by land or se
 2+ Rhine route / Danube route / Elbe route | Baltic trade | Sound | Øresund | Oresund | Sound toll
 3+ Via Egnatia | Via Flaminia | Via Aurelia | Via Domitia | Via Augusta | Via Julia Augusta | Via Postumia | Via Francigena | Watling Street | Fosse Way | Ermine Street | Icknield Way | Dere Street | Stanegate | Ridgeway / The Ridgeway
 3+ Wakhan Corridor | Hexi Corridor | Gansu Corridor | Karakoram Highway | Khyber Pass | Bolan Pass | Pamir route | Tarim route | Taklamakan route | Northern Silk Road | Steppe Route | Fur Road | Sable Road | Muscovy Company route
-3+ Chincha trade | Guano trade | Nitrate route | Potosí silver route | Potosi route | Camino de Plata | Silver route | Ruta de la Plata | Camino Real de Tierra Adentro | Acapulco road | Portobelo fair | Cartagena fleet
+3+ Chincha trade | Guano trade | Nitrate route | Potosí silver route | Potosi route | Camino de Plata | Silver route | Ruta de la Plata / Via de la Plata | Camino Real de Tierra Adentro | Acapulco road | Portobelo fair / Portobello fair | Cartagena fleet
 3+ Kalinga route | Funan route | Strait of Malacca route | Melaka route | Srivijaya route | Majapahit route | Sea of Japan route | Hakata route | Luzon route | Ryukyu trade
 3+ Berenike route | Myos Hormos | Periplus route | Erythraean Sea route | Erythraean Sea
 6 Kitamae-bune :: Japanese "northbound ships" that from the 1600s sailed the Sea of Japan coast, buying in each port and selling in the next: kelp to Okinawa, rice to Osaka.
 6 Muziris :: A lost port of Kerala where Rome bought pepper. A papyrus records one ship's cargo worth enough to buy 2,400 acres of Egyptian farmland.
 x Road | Route | Trade | Highway | Ship | Caravan | Camel | Sea | Ocean | Trading | Merchant | Shipping lane :: Which route? The deep wants it by name.
+# Widened 29 Nov 2026
+2+ Trans-Arabian route / Arabian caravan route | Darb Zubaydah / Darb al-Zubaydah | Via Nova Traiana | Nabataean route / Petra trade route | Tea Road of Russia / Siberian Route / Great Siberian Route / Sibirsky Trakt | Kiakhta trade / Kyakhta trade | Great Tea Road | Varangian Way | Maritime Jade Road | Kula ring / Kula exchange | Macassan trepang trade / Macassan trade / Trepang trade / Macassans | Hiri trade / Hiri | Torres Strait trade | Greenstone trade / Pounamu trade | Spanish Main | Carrera de Indias / Carrera de las Indias | Cerro Rico route | Sandalwood trade | Bêche-de-mer trade / Beche de mer | Azalai / Azalai salt caravan | Taoudenni salt road | Lüneburg salt road / Old Salt Road Germany | Salt Road Japan / Shionomichi | Banda Islands / Nutmeg trade / Nutmeg route | Porcelain route / Ceramic Road / Porcelain Road | Mocha trade | Bass Strait trade | Murray River trade / Murray River paddle steamers / River Murray trade
+# Widened 29 Nov 2026
+3+ Viking trade routes / Viking routes / Norse trade route | Byzantine trade route | North Sea trade | Red Sea trade / Red Sea route | Persian Gulf trade / Gulf trade route | Bay of Bengal route | South China Sea route | Arabian Sea route | Malabar Coast trade | Levantine trade | Nile trade / Nile route | Mesopotamian trade | Dilmun trade / Meluhha trade / Magan trade | Aksum trade / Axumite trade | Great Zimbabwe trade | Polynesian trade / Lapita trade | Steppe Road | Sogdian route / Sogdian trade | Bactrian route | Tuareg caravan / Tuareg caravans | Bornu route / Kanem route | Ming treasure voyages / Treasure voyages / Zheng He's voyages / Zheng He | Arab slave trade / Indian Ocean slave trade / East African slave trade | Aboriginal trade routes / Pituri trade / Ochre trade | Coffee trade | Cotton trade | Ivory trade | Cod trade / Newfoundland fish trade | Mississippi River trade | Columbia River trade | Wilderness Road | Great Wagon Road | Boston Post Road | National Road / Cumberland Road | Darling River trade | Gold escort route | Brenner Pass | Karakoram Pass
+3+~ Erie Canal | Kiel Canal | Canal du Midi | Saint Lawrence Seaway / St Lawrence Seaway :: A cut for trade, if not an ancient road. The deep lets the barges through.
+3+~ Murranji Track :: A track for cattle across the outback. The deep counts the hoofprints.

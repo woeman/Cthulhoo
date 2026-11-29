@@ -6,39 +6,56 @@ Rules: Any country or state where prices once ran out of control, at or near the
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (47 answers)
+## Accepted now (68 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (3)
 
-- Zimbabwe — Rhodesia
-- Germany — Weimar Germany | Weimar Republic | Weimar
-- Venezuela
+- Zimbabwe — Rhodesia | Zimbabway | Zimbabwae | Zimbawe | Republic of Zimbabwe
+- Germany — Weimar Germany | Weimar Republic | Weimar | Weimar era Germany | Weimar Germany 1923 | German Reich | Deutschland | Germany 1923
+- Venezuela — Venezula | Venezuala | Bolivarian Republic of Venezuela
 
 ### Tier 2: common (4)
 
-- Argentina
-- Hungary
-- Yugoslavia — Serbia | FR Yugoslavia
-- Brazil
+- Argentina — Argentine Republic | Argentinia
+- Hungary — Hungary 1946 | Magyarország | Kingdom of Hungary
+- Yugoslavia — Serbia | FR Yugoslavia | Jugoslavia | Former Yugoslavia | Serbia and Montenegro | Montenegro
+- Brazil — Brasil
 
-### Tier 3: known to fans (12)
+### Tier 3: known to fans (29)
 
 - Peru
 - Bolivia
 - Nicaragua
 - Poland
-- Austria
-- Greece
-- China — Republic of China
-- Russia — Soviet Union | USSR
-- Lebanon
+- Austria — Austria-Hungary
+- Greece — Hellas | Occupied Greece
+- China — Republic of China | Nationalist China | Kuomintang China | KMT China
+- Russia — Soviet Union | USSR | Soviet Russia | Russian Federation | Russian SFSR
+- Lebanon — Lebanese Republic
 - Turkey — Türkiye
 - Iran
 - Israel
+- Ecuador
+- Suriname
+- Indonesia
+- Vietnam
+- Iraq
+- Ghana
+- Uganda
+- Mozambique
+- Sierra Leone
+- Malawi
+- Zambia
+- Romania
+- Latvia
+- Lithuania
+- Estonia
+- Malaya
+- Burma — Myanmar
 
-### Tier 4: obscure (23)
+### Tier 4: obscure (26)
 
 - Ukraine
 - Armenia
@@ -46,12 +63,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Belarus
 - Turkmenistan
 - Sudan
-- Zaire — Democratic Republic of the Congo | DR Congo | DRC | Congo
+- Zaire — Democratic Republic of the Congo | DR Congo | DRC | Congo | Congo-Kinshasa
 - Angola
 - Chile
 - Bulgaria
-- Taiwan
-- North Korea
+- Taiwan — Formosa
+- North Korea — DPRK
 - South Sudan
 - Somalia
 - Syria
@@ -63,13 +80,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Moldova
 - Bosnia — Bosnia and Herzegovina
 - Croatia
+- Republika Srpska
+- Krajina — Republic of Serbian Krajina
+- Transnistria
 
-### Tier 5: expert (4)
+### Tier 5: expert (5)
 
-- Philippines
-- France
-- Confederate States — Confederacy | Confederate States of America
-- United States — USA | America
+- Philippines — Japanese-occupied Philippines | Banana money
+- France — Revolutionary France | French Revolution | Assignats
+- Confederate States — Confederacy | Confederate States of America | Confederate dollar
+- United States — USA | America | Continental currency | Continental dollar | American Revolution
+- Mexico — Mexican Revolution
 
 ### Tier 6: rare jackpots (1)
 

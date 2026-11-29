@@ -12,7 +12,11 @@
     "Solar energy",
     "Sun",
     "Sunlight",
-    "Solar panels"
+    "Solar panels",
+    "Photovoltaic",
+    "PV",
+    "Solar PV",
+    "Rooftop solar"
    ],
    "tier": 1
   },
@@ -22,12 +26,17 @@
     "Wind power",
     "Wind energy",
     "Wind turbines",
-    "Wind farm"
+    "Wind farm",
+    "Offshore wind"
    ],
    "tier": 1
   },
   {
    "answer": "Coal",
+   "aliases": [
+    "Coal power",
+    "Bituminous coal"
+   ],
    "tier": 1
   },
   {
@@ -37,7 +46,9 @@
     "Nuclear energy",
     "Nuclear fission",
     "Fission",
-    "Uranium"
+    "Uranium",
+    "Atomic energy",
+    "Atomic power"
    ],
    "tier": 1
   },
@@ -48,7 +59,11 @@
     "Crude oil",
     "Petrol",
     "Gasoline",
-    "Diesel"
+    "Diesel",
+    "Crude",
+    "Fuel oil",
+    "Heating oil",
+    "Black gold"
    ],
    "tier": 1
   },
@@ -57,7 +72,10 @@
    "aliases": [
     "Natural gas",
     "LNG",
-    "Methane"
+    "Methane",
+    "Liquefied natural gas",
+    "CNG",
+    "Town gas"
    ],
    "tier": 1
   },
@@ -68,7 +86,10 @@
     "Hydroelectricity",
     "Hydropower",
     "Water",
-    "Dams"
+    "Dams",
+    "Hydroelectric power",
+    "Water power",
+    "Water wheel"
    ],
    "tier": 1
   },
@@ -76,7 +97,8 @@
    "answer": "Geothermal",
    "aliases": [
     "Geothermal energy",
-    "Geothermal power"
+    "Geothermal power",
+    "Hot rocks"
    ],
    "tier": 2
   },
@@ -85,7 +107,8 @@
    "aliases": [
     "Tidal power",
     "Tidal energy",
-    "Tides"
+    "Tides",
+    "Tidal stream"
    ],
    "tier": 2
   },
@@ -103,7 +126,9 @@
    "aliases": [
     "Biofuel",
     "Biofuels",
-    "Bioenergy"
+    "Bioenergy",
+    "Wood pellets",
+    "Pellets"
    ],
    "tier": 2
   },
@@ -112,7 +137,8 @@
    "aliases": [
     "Firewood",
     "Timber",
-    "Logs"
+    "Logs",
+    "Wood fire"
    ],
    "tier": 2
   },
@@ -121,21 +147,25 @@
    "aliases": [
     "Green hydrogen",
     "Fuel cell",
-    "Hydrogen fuel cell"
+    "Hydrogen fuel cell",
+    "Blue hydrogen"
    ],
    "tier": 2
   },
   {
    "answer": "Nuclear fusion",
    "aliases": [
-    "Fusion"
+    "Fusion",
+    "Fusion power"
    ],
    "tier": 2
   },
   {
    "answer": "Ethanol",
    "aliases": [
-    "Bioethanol"
+    "Bioethanol",
+    "E10",
+    "E85"
    ],
    "tier": 2
   },
@@ -150,14 +180,18 @@
   {
    "answer": "Batteries",
    "aliases": [
-    "Battery"
+    "Battery",
+    "Lithium battery",
+    "Lithium-ion battery",
+    "Battery storage"
    ],
    "tier": 2
   },
   {
    "answer": "Food",
    "aliases": [
-    "Calories"
+    "Calories",
+    "Kilojoules"
    ],
    "tier": 2
   },
@@ -165,7 +199,8 @@
    "answer": "Kerosene",
    "aliases": [
     "Paraffin",
-    "Jet fuel"
+    "Jet fuel",
+    "Lamp oil"
    ],
    "tier": 2
   },
@@ -174,7 +209,9 @@
    "aliases": [
     "Propane",
     "Butane",
-    "Autogas"
+    "Autogas",
+    "Liquefied petroleum gas",
+    "Bottled gas"
    ],
    "tier": 2
   },
@@ -199,7 +236,8 @@
    "answer": "Animal power",
    "aliases": [
     "Horses",
-    "Oxen"
+    "Oxen",
+    "Horse power"
    ],
    "tier": 2
   },
@@ -208,7 +246,9 @@
    "aliases": [
     "Fracking",
     "Shale gas",
-    "Coal seam"
+    "Coal seam",
+    "CSG",
+    "Coalbed methane"
    ],
    "tier": 2
   },
@@ -216,7 +256,9 @@
    "answer": "Oil sands",
    "aliases": [
     "Tar sands",
-    "Shale oil"
+    "Shale oil",
+    "Bitumen",
+    "Oil shale"
    ],
    "tier": 2
   },
@@ -247,7 +289,8 @@
    "answer": "Dung",
    "aliases": [
     "Cow dung",
-    "Manure"
+    "Manure",
+    "Cow pats"
    ],
    "tier": 3
   },
@@ -271,7 +314,8 @@
   {
    "answer": "Ocean thermal energy",
    "aliases": [
-    "OTEC"
+    "OTEC",
+    "Ocean thermal energy conversion"
    ],
    "tier": 3
   },
@@ -286,7 +330,8 @@
   {
    "answer": "Pumped hydro",
    "aliases": [
-    "Snowy 2.0"
+    "Snowy 2.0",
+    "Pumped storage"
    ],
    "tier": 3
   },
@@ -294,7 +339,8 @@
    "answer": "Concentrated solar",
    "aliases": [
     "Solar thermal",
-    "CSP"
+    "CSP",
+    "Concentrated solar power"
    ],
    "tier": 3
   },
@@ -388,6 +434,219 @@
    ],
    "tier": 6,
    "lore": "Oil from whales lit the lamps of the 1800s and sent whalers to every ocean. The deep remembers what it cost the whales."
+  },
+  {
+   "answer": "Uranium-235",
+   "tier": 4,
+   "aliases": [
+    "U-235"
+   ]
+  },
+  {
+   "answer": "Deuterium",
+   "tier": 4
+  },
+  {
+   "answer": "Tritium",
+   "tier": 4
+  },
+  {
+   "answer": "Helium-3",
+   "tier": 4
+  },
+  {
+   "answer": "Antimatter",
+   "tier": 4
+  },
+  {
+   "answer": "Candle",
+   "tier": 4,
+   "aliases": [
+    "Candles",
+    "Wax"
+   ]
+  },
+  {
+   "answer": "Beeswax",
+   "tier": 4
+  },
+  {
+   "answer": "Whale blubber",
+   "tier": 4
+  },
+  {
+   "answer": "Seal oil",
+   "tier": 4
+  },
+  {
+   "answer": "Fish oil",
+   "tier": 4
+  },
+  {
+   "answer": "Vegetable oil",
+   "tier": 4,
+   "aliases": [
+    "Used cooking oil",
+    "Cooking oil"
+   ]
+  },
+  {
+   "answer": "Palm oil",
+   "tier": 4
+  },
+  {
+   "answer": "Canola oil",
+   "tier": 4,
+   "aliases": [
+    "Rapeseed oil"
+   ]
+  },
+  {
+   "answer": "Straw",
+   "tier": 4
+  },
+  {
+   "answer": "Switchgrass",
+   "tier": 4
+  },
+  {
+   "answer": "Wood chips",
+   "tier": 4
+  },
+  {
+   "answer": "Camel dung",
+   "tier": 4
+  },
+  {
+   "answer": "Yak dung",
+   "tier": 4
+  },
+  {
+   "answer": "Sewage",
+   "tier": 4,
+   "aliases": [
+    "Sewage gas"
+   ]
+  },
+  {
+   "answer": "Methanol",
+   "tier": 4
+  },
+  {
+   "answer": "Butanol",
+   "tier": 4
+  },
+  {
+   "answer": "Synthetic fuel",
+   "tier": 4,
+   "aliases": [
+    "Synfuel",
+    "E-fuel",
+    "E-fuels"
+   ]
+  },
+  {
+   "answer": "Sustainable aviation fuel",
+   "tier": 4,
+   "aliases": [
+    "SAF"
+   ]
+  },
+  {
+   "answer": "Biochar",
+   "tier": 4
+  },
+  {
+   "answer": "Coal gas",
+   "tier": 4
+  },
+  {
+   "answer": "Coke oven gas",
+   "tier": 4
+  },
+  {
+   "answer": "Producer gas",
+   "tier": 4
+  },
+  {
+   "answer": "Water gas",
+   "tier": 4
+  },
+  {
+   "answer": "Acetylene",
+   "tier": 4
+  },
+  {
+   "answer": "Naphtha",
+   "tier": 4
+  },
+  {
+   "answer": "Bunker fuel",
+   "tier": 4
+  },
+  {
+   "answer": "Heavy fuel oil",
+   "tier": 4
+  },
+  {
+   "answer": "Gunpowder",
+   "tier": 4,
+   "aliases": [
+    "Black powder"
+   ]
+  },
+  {
+   "answer": "Rocket fuel",
+   "tier": 4,
+   "aliases": [
+    "Liquid hydrogen",
+    "Liquid oxygen"
+   ]
+  },
+  {
+   "answer": "Space solar",
+   "tier": 4,
+   "aliases": [
+    "Space-based solar power"
+   ]
+  },
+  {
+   "answer": "Kite power",
+   "tier": 4,
+   "aliases": [
+    "Airborne wind"
+   ]
+  },
+  {
+   "answer": "Run-of-river",
+   "tier": 4
+  },
+  {
+   "answer": "Micro hydro",
+   "tier": 4
+  },
+  {
+   "answer": "Dynamo",
+   "tier": 4,
+   "aliases": [
+    "Hand crank",
+    "Wind-up"
+   ]
+  },
+  {
+   "answer": "Fire",
+   "tier": 4
+  },
+  {
+   "answer": "Steam",
+   "tier": 4,
+   "aliases": [
+    "Steam power"
+   ]
+  },
+  {
+   "answer": "Flow battery",
+   "tier": 4
   }
  ],
  "traps": [

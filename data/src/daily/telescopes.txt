@@ -4,82 +4,94 @@ category: science
 flavor: Great glass eyes turned to the sky. The deep has never needed one; it waits for the stars to come down.
 rules: Any notable telescope, space telescope or observatory, by its name.
 ---
-1 Hubble | Hubble Space Telescope | HST
-1 James Webb Space Telescope | James Webb | JWST | Webb
-2 Parkes | Parkes radio telescope | The Dish | Murriyang
+1 Hubble | Hubble Space Telescope | HST | Hubbel
+1 James Webb Space Telescope | James Webb | JWST | Webb | Webb Space Telescope | JWT | James Web
+2 Parkes | Parkes radio telescope | The Dish | Murriyang | CSIRO Parkes | The Dish at Parkes | The Dish film
 2 Siding Spring | Siding Spring Observatory
-2 Arecibo | Arecibo Observatory | Arecibo telescope
-2 Jodrell Bank | Lovell Telescope | Lovell
-2 Mount Palomar | Palomar | Palomar Observatory | Hale Telescope
+2 Arecibo | Arecibo Observatory | Arecibo telescope | Arecibo radio telescope | Arecibo dish
+2 Jodrell Bank | Lovell Telescope | Lovell | Jodrell
+2 Mount Palomar | Palomar | Palomar Observatory | Hale Telescope | Palomar Mountain | 200-inch
 2 Mauna Kea | Mauna Kea Observatories | Keck | Keck Observatory | W. M. Keck Observatory
-2 Very Large Telescope | VLT
-2 Very Large Array | VLA
-2 Square Kilometre Array | SKA | Square Kilometer Array
-2 Kepler | Kepler Space Telescope
+2 Very Large Telescope | VLT | VLT Paranal
+2 Very Large Array | VLA | Karl G. Jansky Very Large Array | Jansky VLA
+2 Square Kilometre Array | SKA | Square Kilometer Array | SKA-Low | SKA-Mid
+2 Kepler | Kepler Space Telescope | Kepler mission | K2
 2 Chandra | Chandra X-ray Observatory
 2 Spitzer | Spitzer Space Telescope
 2 Royal Observatory Greenwich | Greenwich Observatory | Greenwich
-2 Mount Stromlo | Mount Stromlo Observatory
-2 Sydney Observatory
-2 Mount Wilson | Mount Wilson Observatory | Hooker Telescope
-2 Yerkes Observatory | Yerkes
-2 Lowell Observatory | Lowell
-2 Griffith Observatory | Griffith
-2 Atacama Large Millimeter Array | ALMA
+2 Mount Stromlo | Mount Stromlo Observatory | Stromlo | Mt Stromlo
+2 Sydney Observatory | Sydney Observatory Hill | Observatory Hill
+2 Mount Wilson | Mount Wilson Observatory | Hooker Telescope | Mt Wilson | 100-inch
+2 Yerkes Observatory | Yerkes | Yerkes refractor
+2 Lowell Observatory | Lowell | Lowell Observatory Flagstaff | Flagstaff
+2 Griffith Observatory | Griffith | Griffith Park Observatory
+2 Atacama Large Millimeter Array | ALMA | Atacama Large Millimeter/submillimeter Array | Atacama array
 2 Event Horizon Telescope | EHT
-2 FAST | Five-hundred-metre Aperture Spherical Telescope | Tianyan
-2 Gran Telescopio Canarias | GTC
-2 Extremely Large Telescope | ELT | European Extremely Large Telescope
-2 Vera C. Rubin Observatory | Rubin Observatory | Large Synoptic Survey Telescope | LSST
+2 FAST | Five-hundred-metre Aperture Spherical Telescope | Tianyan | China's FAST | Sky Eye | China Sky Eye
+2 Gran Telescopio Canarias | GTC | GranTeCan
+2 Extremely Large Telescope | ELT | European Extremely Large Telescope | E-ELT | ELT Chile
+2 Vera C. Rubin Observatory | Rubin Observatory | Large Synoptic Survey Telescope | LSST | Vera Rubin
 2 Giant Magellan Telescope | GMT
 3 Thirty Meter Telescope | TMT
-3 Gaia
+3 Gaia | Gaia mission
 3 TESS | Transiting Exoplanet Survey Satellite
-3 Planck | Planck telescope
+3 Planck | Planck telescope | Planck satellite
 3 Herschel | Herschel Space Observatory
-3 Euclid
-3 Nancy Grace Roman Space Telescope | Roman Space Telescope | Roman
+3 Euclid | Euclid mission
+3 Nancy Grace Roman Space Telescope | Roman Space Telescope | Roman | Nancy Grace Roman | WFIRST
 3 Fermi | Fermi Gamma-ray Space Telescope
 3 Compton | Compton Gamma Ray Observatory
-3 COBE | WMAP
-3 XMM-Newton
+3 COBE | WMAP | Cosmic Background Explorer | Wilkinson Microwave Anisotropy Probe
+3 XMM-Newton | XMM
 3+~ LIGO | Virgo :: A gravitational-wave detector rather than a telescope. The deep felt the ripples.
 3~ IceCube :: A neutrino detector buried in Antarctic ice, an observatory of a kind. The deep allows it.
-3 Super-Kamiokande | Kamiokande
+3 Super-Kamiokande | Kamiokande | Super-K
 3 Murchison Widefield Array | MWA
-3 ASKAP | Australian Square Kilometre Array Pathfinder
+3 ASKAP | Australian Square Kilometre Array Pathfinder | Australian SKA Pathfinder
 3 Anglo-Australian Telescope | AAT
-3 Australia Telescope Compact Array | ATCA | Narrabri
-3 Tidbinbilla | Canberra Deep Space Communication Complex
-3 Molonglo | Molonglo Observatory
+3 Australia Telescope Compact Array | ATCA | Narrabri | Paul Wild Observatory
+3 Tidbinbilla | Canberra Deep Space Communication Complex | CDSCC | Canberra Deep Space
+3 Molonglo | Molonglo Observatory | Mills Cross | MOST
 3 Perth Observatory
-3 Paranal | Paranal Observatory | La Silla | Cerro Tololo
-3 South African Large Telescope | SALT | MeerKAT
-3 Green Bank Telescope | Green Bank
-3 Effelsberg
-3 Leviathan of Parsonstown | Leviathan | Birr Castle
-3 Herschel's 40-foot telescope | Herschel 40-foot
-3 Uraniborg | Tycho Brahe's observatory
-3 Jantar Mantar
-3 Ulugh Beg Observatory | Ulugh Beg
+3 Paranal | Paranal Observatory | La Silla | Cerro Tololo | Cerro Paranal | CTIO
+3 South African Large Telescope | SALT | MeerKAT | Southern African Large Telescope
+3 Green Bank Telescope | Green Bank | Robert C. Byrd Green Bank Telescope | GBT
+3 Effelsberg | Effelsberg radio telescope
+3 Leviathan of Parsonstown | Leviathan | Birr Castle | Rosse telescope | Lord Rosse
+3 Herschel's 40-foot telescope | Herschel 40-foot | Herschel 40 ft
+3 Uraniborg | Tycho Brahe's observatory | Stjerneborg | Tycho's observatory
+3 Jantar Mantar | Jaipur Jantar Mantar | Delhi Jantar Mantar
+3 Ulugh Beg Observatory | Ulugh Beg | Samarkand observatory
 3 Cheomseongdae
 3~ Stonehenge :: A stone circle aligned with the sun, perhaps the oldest observatory of all. The deep lets it in.
 3 Chankillo
 3 Pic du Midi
-4 Kitt Peak
-4 McDonald Observatory | Hobby–Eberly Telescope
-4 Lick Observatory
+4 Kitt Peak | Kitt Peak National Observatory
+4 McDonald Observatory | Hobby–Eberly Telescope | HET
+4 Lick Observatory | Mount Hamilton
 4 Pulkovo Observatory
-4 BTA-6
+4 BTA-6 | Large Altazimuth Telescope
 4 Subaru | Subaru Telescope
-4 Gemini | Gemini Observatory
+4 Gemini | Gemini Observatory | Gemini North | Gemini South
 4 Large Binocular Telescope | LBT
-4 Sloan Digital Sky Survey | SDSS
+4 Sloan Digital Sky Survey | SDSS | Sloan
 4 Wide-field Infrared Survey Explorer | WISE | NEOWISE
 4 Hipparcos
 4 CHEOPS
-4 SOHO
+4 SOHO | Solar and Heliospheric Observatory
 4~ Parker Solar Probe :: A spacecraft that touches the sun rather than a telescope. The deep was impressed.
-4 Allen Telescope Array | ATA | SETI
+4 Allen Telescope Array | ATA | SETI | SETI Institute
 6 Big Ear | Big Ear radio telescope | Wow! signal :: In 1977 Ohio's Big Ear radio telescope caught a strong 72-second signal. Astronomer Jerry Ehman circled it and wrote Wow! It never came back.
 x Telescope | Observatory | Space telescope | Radio telescope | Binoculars | Microscope | Lens | Satellite :: Which one? The deep wants a name.
+# Widened 29 Nov 2026
+2+ Royal Observatory / Royal Greenwich Observatory / Greenwich Royal Observatory / Flamsteed House
+3+ Murchison Radio-astronomy Observatory / Murchison
+3+ Mopra / Mopra telescope | Honeysuckle Creek / Honeysuckle Creek Tracking Station | Carnarvon Tracking Station | Melbourne Observatory / Great Melbourne Telescope | Adelaide Observatory | Mount Burnett Observatory | Mount John / Mount John Observatory / University of Canterbury Mount John | Gingin / Gingin Observatory | Zadko Telescope | UK Schmidt / UK Schmidt Telescope | SkyMapper | Skylab ATM | Macquarie University Observatory | Thomas Brisbane / Parramatta Observatory
+3+ Mount Graham | MMT / Multiple Mirror Telescope | Magellan / Magellan telescopes / Baade / Clay | Blanco / Blanco telescope / Dark Energy Camera / DECam | Mayall / Mayall telescope / DESI | Isaac Newton Telescope / INT / Galileo Galilei / Edwin Hubble / Caroline Herschel / Patrick Moore / Carl Sagan / Neil deGrasse Tyson | William Herschel Telescope / WHT | Nordic Optical Telescope / NOT | Telescopio Nazionale Galileo / TNG | Roque de los Muchachos / Roque de los Muchachos Observatory / La Palma | Teide Observatory / Teide | Calar Alto | Mauna Loa | Haleakalā / Haleakala / Daniel K. Inouye Solar Telescope / DKIST / Inouye | Big Bear Solar Observatory | McMath–Pierce / McMath-Pierce Solar Telescope | Kodaikanal | Giant Metrewave Radio Telescope / GMRT | Devasthal / Devasthal Optical Telescope / Aryabhatta | Mount Abu | Xinglong / LAMOST / Guo Shoujing | Purple Mountain Observatory | Nobeyama / Nobeyama Radio Observatory | Kiso | Okayama | Seimei | Bohyunsan | Lulin | Sutherland / South African Astronomical Observatory / SAAO | HESS / H.E.S.S. / High Energy Stereoscopic System | MAGIC | VERITAS | Cherenkov Telescope Array / CTA / CTAO | Pierre Auger / Pierre Auger Observatory | IceCube Neutrino Observatory | KM3NeT | ANTARES | Sudbury Neutrino Observatory / SNO | Kamioka | Daya Bay | JUNO | LIGO Hanford / LIGO Livingston | KAGRA | GEO600 | LISA / Laser Interferometer Space Antenna
+3+ Jodrell Bank Mark II | Dwingeloo / Dwingeloo Radio Observatory | Westerbork / Westerbork Synthesis Radio Telescope | LOFAR / Low-Frequency Array | Nançay / Nancay | IRAM / Pico Veleta / NOEMA / Plateau de Bure | James Clerk Maxwell Telescope / JCMT | Submillimeter Array / SMA | APEX / Atacama Pathfinder Experiment | South Pole Telescope / SPT | BICEP / BICEP2 / BICEP3 / Keck Array | Atacama Cosmology Telescope / ACT | Simons Observatory | CHIME / Canadian Hydrogen Intensity Mapping Experiment | Dominion Radio Astrophysical Observatory / DRAO | Algonquin Radio Observatory | Haystack / Haystack Observatory | Owens Valley / OVRO | Hat Creek | RATAN-600 / RATAN | Mount Hopkins / Whipple Observatory | Apache Point / Apache Point Observatory | Very Long Baseline Array / VLBA | Mount Lemmon | Catalina Sky Survey / Catalina | Pan-STARRS / PanSTARRS | ATLAS / ATLAS survey | Zwicky Transient Facility / ZTF / Samuel Oschin Telescope / Oschin | Palomar 48-inch / Palomar Schmidt
+3+ Galileo / Galileo's telescope / Galilean telescope | Newton's telescope / Newtonian telescope / Newtonian reflector | Huygens | Hevelius | Cassini / Paris Observatory / Observatoire de Paris | Dunsink | Armagh / Armagh Observatory | Royal Observatory Edinburgh / Calton Hill | Cape Observatory | Dudley Observatory | Harvard College Observatory | US Naval Observatory / USNO | Allegheny | Dearborn | Lowell's Mars Hill / Mars Hill | Clark refractor / Alvan Clark | Great Refractor | Potsdam / Einstein Tower / Einsteinturm
+3+ Swift / Neil Gehrels Swift Observatory | NuSTAR | IXPE | eROSITA | Suzaku | ASCA | ROSAT | Einstein Observatory / HEAO-2 | Uhuru | INTEGRAL | AstroSat | Hisaki | Hinode | SDO / Solar Dynamics Observatory | Solar Orbiter | STEREO | IRAS / Infrared Astronomical Satellite | ISO / Infrared Space Observatory | Akari | GALEX | Copernicus / OAO-3 | IUE / International Ultraviolet Explorer | FUSE | Corot / CoRoT | PLATO | Ariel | Xuntian / CSST / Chinese Space Station Telescope | Spektr-RG | Spektr-R / RadioAstron | HALCA | LUVOIR / Habitable Worlds Observatory / HWO | Lynx | Athena | SPHEREx | Pandora
+3+~ Telescope Peak / Mount Telescope :: A mountain named for it. Counted, from a distance.
+4+~ Eye of Sauron / Palantír / Palantir / Death Star / Deep Thought :: A seeing thing of fiction. The deep counts the gaze.
+4+ Mount Kent / Mount Kent Observatory
+3+~ Voyager | Voyager 1 | Pioneer | New Horizons | Ulysses probe | Cassini probe :: A probe rather than a telescope, but it looked. Counted.

@@ -6,47 +6,268 @@ Rules: Any named law, principle, theory or effect from physics, chemistry, biolo
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (81 answers)
+## Accepted now (302 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (4)
 
-- Newton's laws of motion — Newton's laws | Laws of motion | Newton's first law | Newton's second law | Newton's third law | F=ma
-- Gravity — Law of gravity | Law of universal gravitation | Gravitation | Newton's law of gravity
-- Theory of relativity — Relativity | General relativity | Special relativity | E=mc2
-- Evolution — Theory of evolution | Natural selection | Survival of the fittest | Darwinism
+- Newton's laws of motion — Newton's laws | Laws of motion | Newton's first law | Newton's second law | Newton's third law | F=ma | Newton's laws of physics | Law of inertia | Inertia | Action and reaction | Newton's 3rd law | Newton's 1st law | Newton's 2nd law | Every action has an equal and opposite reaction
+- Gravity — Law of gravity | Law of universal gravitation | Gravitation | Newton's law of gravity | Theory of gravity | Gravitational theory | Universal gravitation | Newton's law of universal gravitation | Newtonian gravity
+- Theory of relativity — Relativity | General relativity | Special relativity | E=mc2 | Einstein's theory of relativity | Theory of general relativity | Theory of special relativity | Mass-energy equivalence | Galilean relativity | Galilean invariance
+- Evolution — Theory of evolution | Natural selection | Survival of the fittest | Darwinism | Theory of natural selection | Darwin's theory | Darwin's theory of evolution | Evolutionary theory | Evolution by natural selection
 
-### Tier 2: common (28)
+### Tier 2: common (249)
 
-- Big Bang — Big Bang theory
+- Big Bang — Big Bang theory | Big Bang model
 - Archimedes' principle — Eureka
 - Ohm's law
 - Boyle's law
 - Charles's law — Charles' law
 - Hooke's law
-- Laws of thermodynamics — Thermodynamics | First law of thermodynamics | Second law of thermodynamics | Entropy | Conservation of energy
+- Laws of thermodynamics — Thermodynamics | First law of thermodynamics | Second law of thermodynamics | Entropy | Conservation of energy | Zeroth law of thermodynamics | Third law of thermodynamics | Law of conservation of energy | Law of entropy
 - Kepler's laws — Kepler's laws of planetary motion | Kepler's law
 - Bernoulli's principle — Bernoulli principle | Bernoulli's law
 - Pascal's law — Pascal's principle
-- Heisenberg's uncertainty principle — Uncertainty principle | Heisenberg
-- Quantum theory — Quantum mechanics | Quantum physics
-- Plate tectonics — Continental drift
-- Germ theory — Germ theory of disease
+- Heisenberg's uncertainty principle — Uncertainty principle | Heisenberg | Heisenberg uncertainty principle
+- Quantum theory — Quantum mechanics | Quantum physics | Quantum field theory | Quantum electrodynamics | QED | Quantum chromodynamics | QCD | Quantum entanglement | Entanglement
+- Plate tectonics — Continental drift | Theory of plate tectonics | Seafloor spreading
+- Germ theory — Germ theory of disease | Pasteur's germ theory
 - Cell theory
 - Atomic theory
-- Conservation of mass — Law of conservation of mass
-- Conservation of momentum
-- Doppler effect — Doppler
+- Conservation of mass — Law of conservation of mass | Lavoisier's law | Law of conservation of matter | Conservation of matter
+- Conservation of momentum — Law of conservation of momentum | Conservation of angular momentum
+- Doppler effect — Doppler | Doppler shift | Redshift | Blueshift
 - Murphy's law
 - Snell's law — Law of refraction
 - Coulomb's law
-- Avogadro's law — Avogadro's number | Avogadro
-- Mendel's laws — Mendelian inheritance | Law of segregation | Law of independent assortment
+- Avogadro's law — Avogadro's number | Avogadro | Avogadro's hypothesis | Avogadro constant
+- Mendel's laws — Mendelian inheritance | Law of segregation | Law of independent assortment | Laws of inheritance | Mendel's laws of inheritance | Law of dominance | Mendelian genetics
 - Hubble's law — Hubble–Lemaître law
-- Pauli exclusion principle — Exclusion principle
+- Pauli exclusion principle — Exclusion principle | Pauli principle | Pauli's exclusion principle
 - Le Chatelier's principle — Le Chatelier
 - Faraday's law — Faraday's law of induction
+- Law of conservation of charge — Conservation of charge
+- Law of definite proportions — Proust's law | Law of constant composition
+- Law of multiple proportions
+- Law of reciprocal proportions
+- Periodic law — Mendeleev's periodic law | Periodic table
+- Octet rule
+- Markovnikov's rule — Markovnikov rule
+- Zaitsev's rule
+- Hückel's rule
+- Hess's law
+- Law of mass action
+- Arrhenius theory — Arrhenius acid theory | Arrhenius equation
+- Brønsted–Lowry theory — Bronsted-Lowry
+- Lewis acid theory — Lewis theory
+- Collision theory
+- Kinetic theory — Kinetic molecular theory | Kinetic theory of gases
+- VSEPR theory — VSEPR
+- Valence bond theory
+- Molecular orbital theory
+- Crystal field theory
+- Ideal gas law — PV=nRT | Ideal gas equation
+- Combined gas law
+- Amontons' law
+- Dalton's law of partial pressures
+- Faraday's laws of electrolysis
+- Nernst equation
+- Rayleigh scattering
+- Mie scattering
+- Raman effect — Raman scattering
+- Compton effect — Compton scattering
+- Zeeman effect
+- Stark effect
+- Hall effect
+- Meissner effect
+- Josephson effect
+- Casimir effect
+- Peltier effect
+- Seebeck effect
+- Thomson effect
+- Piezoelectric effect — Piezoelectricity
+- Leidenfrost effect
+- Mpemba effect
+- Magnus effect
+- Venturi effect
+- Coandă effect
+- Bernoulli effect
+- Brazil nut effect
+- Kaye effect
+- Cheerios effect
+- Marangoni effect
+- Weissenberg effect
+- Joule–Thomson effect
+- Joule's law — Joule's first law | Joule heating
+- Biot–Savart law
+- Lorentz force law — Lorentz force
+- Fleming's left-hand rule — Fleming's right-hand rule | Fleming's rules | Right-hand rule
+- Maxwell's laws
+- Electromagnetic theory — Electromagnetism
+- Wave–particle duality
+- Bohr model — Bohr's atomic model | Bohr theory
+- Rutherford model — Rutherford's atomic model | Plum pudding model
+- Correspondence principle
+- Complementarity principle — Bohr's complementarity
+- Schrödinger equation — Schrodinger's equation | Schrödinger's cat
+- Many-worlds interpretation — Many worlds
+- Copenhagen interpretation
+- Bell's theorem — Bell's inequality
+- No-cloning theorem
+- Noether's theorem
+- Principle of least action — Least action
+- Hamilton's principle
+- Law of falling bodies — Galileo's law of falling bodies
+- Pendulum law — Law of the pendulum
+- Torricelli's law
+- Stokes' law — Stokes's law
+- Poiseuille's law — Hagen–Poiseuille law
+- Darcy's law
+- Newton's law of cooling
+- Newton's law of viscosity
+- Cosmological principle
+- Dark matter
+- Dark energy
+- Steady state theory — Steady State
+- Inflation — Cosmic inflation | Inflationary theory
+- Hawking radiation
+- Black hole theory
+- Chandrasekhar limit
+- Roche limit
+- Kepler's first law — Kepler's second law | Kepler's third law | Law of equal areas
+- Olbers' paradox — Olbers's paradox
+- Nebular hypothesis
+- Giant-impact hypothesis
+- Snowball Earth
+- Milankovitch cycles
+- Panspermia
+- Abiogenesis
+- Fermi paradox
+- Rare Earth hypothesis
+- Drake equation
+- Theory of everything — Grand unified theory | GUT
+- M-theory
+- Loop quantum gravity
+- Supersymmetry
+- Standard Model
+- Higgs mechanism — Higgs field | Higgs boson
+- Gene theory — Chromosome theory of inheritance | Boveri–Sutton chromosome theory
+- Central dogma — Central dogma of molecular biology
+- Hardy-Weinberg equilibrium
+- Punctuated equilibrium
+- Modern synthesis — Neo-Darwinism
+- Sexual selection
+- Kin selection — Hamilton's rule
+- Red Queen hypothesis
+- Selfish gene
+- Neutral theory — Neutral theory of molecular evolution
+- Common descent — Universal common ancestry
+- Cope's rule
+- Dollo's law
+- Gloger's rule
+- Foster's rule — Island rule
+- Rapoport's rule
+- Thorson's rule
+- Liebig's law of the minimum — Law of the minimum
+- Competitive exclusion principle — Gause's law
+- Island biogeography — Theory of island biogeography
+- Optimal foraging theory
+- r/K selection theory — r/K selection
+- Lotka–Volterra — Predator–prey model
+- Ten percent rule — 10% rule
+- Kleiber's law
+- Weber–Fechner law — Weber's law
+- Fechner's law
+- Hebb's rule — Hebbian theory
+- All-or-none law — All or nothing principle
+- Starling's law — Frank–Starling law
+- Bohr effect
+- Haldane effect
+- Wolff's law
+- Davis's law
+- Hering–Breuer reflex
+- Koch's postulates
+- Miasma theory
+- Humorism — Four humours
+- Vitalism
+- Preformationism
+- Lysenkoism
+- Cell doctrine — Schwann and Schleiden
+- Original horizontality — Principle of original horizontality
+- Cross-cutting relationships — Principle of cross-cutting relationships
+- Faunal succession — Principle of faunal succession
+- Catastrophism
+- Actualism
+- Isostasy
+- Walther's law
+- Bowen's reaction series
+- Elastic rebound theory
+- Wegener's theory
+- Buys Ballot's law
+- Ferrel's law
+- Ekman transport
+- Milankovitch theory
+- Pareto principle — 80/20 rule
+- Parkinson's law
+- Hofstadter's law
+- Sturgeon's law
+- Goodhart's law
+- Campbell's law
+- Peter principle
+- Godwin's law
+- Betteridge's law
+- Poe's law
+- Sod's law
+- Finagle's law
+- Hanlon's razor
+- Hitchens's razor
+- Sagan standard
+- Falsifiability — Popper's falsifiability
+- Scientific method
+- Ockham's razor — Law of parsimony | Parsimony
+- Hawthorne effect
+- Pygmalion effect
+- Bystander effect
+- Mere-exposure effect
+- Mandela effect
+- Baader–Meinhof phenomenon — Frequency illusion
+- Flynn effect
+- Yerkes–Dodson law
+- Hick's law — Hick–Hyman law
+- Fitts's law — Fitts' law
+- Miller's law — Magical number seven
+- Thorndike's law of effect — Law of effect
+- Pavlovian conditioning — Classical conditioning
+- Operant conditioning
+- Maslow's hierarchy — Maslow's hierarchy of needs
+- Cognitive dissonance
+- Game theory — Nash equilibrium
+- Information theory
+- Bayes' theorem
+- Central limit theorem
+- Law of large numbers
+- Law of averages
+- Gambler's fallacy
+- Metcalfe's law
+- Amdahl's law
+- Wirth's law
+- Kryder's law
+- Koomey's law
+- Gresham's law
+- Say's law
+- Okun's law
+- Law of supply and demand — Supply and demand | Law of demand | Law of supply
+- Law of diminishing returns — Diminishing returns
+- Engel's law
+- Wagner's law
+- Malthusian theory — Malthusianism
+- Law of the jungle
+- Asimov's laws — Three Laws of Robotics | Laws of robotics
+- Clarke's laws — Clarke's third law
+- Rule of thumb
+- Golden rule
+- Five-second rule — 5 second rule
 
 ### Tier 3: known to fans (42)
 
@@ -61,18 +282,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hardy–Weinberg principle — Hardy-Weinberg
 - Stefan–Boltzmann law — Stefan-Boltzmann
 - Wien's law
-- Planck's law — Planck constant
-- Hund's rule — Aufbau principle
+- Planck's law — Planck constant | Planck's constant | Planck's quantum theory | Quantum hypothesis
+- Hund's rule — Aufbau principle | Pauli and Hund
 - Bragg's law
-- Kirchhoff's laws
+- Kirchhoff's laws — Kirchhoff's current law | Kirchhoff's voltage law | Kirchoff's laws
 - Ampère's law
 - Gauss's law
 - Maxwell's equations
-- Fick's law
+- Fick's law — Fick's law of diffusion
 - Graham's law
 - Raoult's law
 - Beer–Lambert law — Beer's law
-- Steno's laws — Law of superposition | Superposition
+- Steno's laws — Law of superposition | Superposition | Principle of superposition
 - Uniformitarianism
 - Gaia hypothesis — Gaia theory
 - Endosymbiotic theory
@@ -84,7 +305,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tyndall effect
 - Placebo effect
 - Dunning–Kruger effect
-- Copernican principle — Heliocentrism | Heliocentric theory
+- Copernican principle — Heliocentrism | Heliocentric theory | Copernican model
 - Anthropic principle
 - Equivalence principle
 - Mach's principle

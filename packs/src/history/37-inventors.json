@@ -10,14 +10,18 @@
    "aliases": [
     "Edison",
     "Thomas Alva Edison",
-    "Tom Edison"
+    "Tom Edison",
+    "Thomas Eddison",
+    "Eddison"
    ],
    "tier": 1
   },
   {
    "answer": "Nikola Tesla",
    "aliases": [
-    "Tesla"
+    "Tesla",
+    "Nicola Tesla",
+    "Nikolai Tesla"
    ],
    "tier": 1
   },
@@ -75,7 +79,8 @@
    "answer": "Johannes Gutenberg",
    "aliases": [
     "Gutenberg",
-    "Johann Gutenberg"
+    "Johann Gutenberg",
+    "Guttenberg"
    ],
    "tier": 2
   },
@@ -90,14 +95,16 @@
    "answer": "John Logie Baird",
    "aliases": [
     "Logie Baird",
-    "Baird"
+    "Baird",
+    "John Baird"
    ],
    "tier": 2
   },
   {
    "answer": "Tim Berners-Lee",
    "aliases": [
-    "Berners-Lee"
+    "Berners-Lee",
+    "Sir Tim Berners-Lee"
    ],
    "tier": 2
   },
@@ -113,6 +120,9 @@
   },
   {
    "answer": "Archimedes",
+   "aliases": [
+    "Archimedes of Syracuse"
+   ],
    "tier": 2
   },
   {
@@ -179,7 +189,8 @@
   {
    "answer": "Samuel Morse",
    "aliases": [
-    "Morse"
+    "Morse",
+    "Samuel F. B. Morse"
    ],
    "tier": 2
   },
@@ -207,7 +218,8 @@
   {
    "answer": "Alexander Fleming",
    "aliases": [
-    "Fleming"
+    "Fleming",
+    "Sir Alexander Fleming"
    ],
    "tier": 2
   },
@@ -271,7 +283,8 @@
   {
    "answer": "Hedy Lamarr",
    "aliases": [
-    "Lamarr"
+    "Lamarr",
+    "Hedy Lamar"
    ],
    "tier": 2
   },
@@ -408,7 +421,9 @@
   {
    "answer": "King Camp Gillette",
    "aliases": [
-    "Gillette"
+    "Gillette",
+    "King C. Gillette",
+    "King Gillette"
    ],
    "tier": 2
   },
@@ -467,13 +482,17 @@
   },
   {
    "answer": "Niepce",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Joseph-Nicéphore Niépce"
+   ]
   },
   {
    "answer": "William Fox Talbot",
    "tier": 2,
    "aliases": [
-    "Fox Talbot"
+    "Fox Talbot",
+    "William Henry Fox Talbot"
    ]
   },
   {
@@ -930,7 +949,8 @@
     "Ridley",
     "Hugh Victor McKay",
     "McKay",
-    "Sunshine Harvester"
+    "Sunshine Harvester",
+    "H.V. McKay"
    ],
    "tier": 2
   },
@@ -947,7 +967,8 @@
    "aliases": [
     "Clark",
     "Bionic ear",
-    "Cochlear implant"
+    "Cochlear implant",
+    "Graham Clark"
    ],
    "tier": 2
   },
@@ -1058,7 +1079,8 @@
    "answer": "Hermann Hollerith",
    "tier": 3,
    "aliases": [
-    "Hollerith"
+    "Hollerith",
+    "Herman Hollerith"
    ]
   },
   {
@@ -1295,7 +1317,8 @@
    "answer": "Christopher Sholes",
    "tier": 3,
    "aliases": [
-    "Sholes"
+    "Sholes",
+    "Christopher Latham Sholes"
    ]
   },
   {
@@ -1362,6 +1385,677 @@
    ],
    "tier": 6,
    "lore": "A 12th-century engineer from Mesopotamia whose Book of Knowledge of Ingenious Mechanical Devices drew a crankshaft, water clocks and a robot band."
+  },
+  {
+   "answer": "Nicolaus Otto",
+   "tier": 4,
+   "aliases": [
+    "Otto"
+   ]
+  },
+  {
+   "answer": "Wilhelm Maybach",
+   "tier": 4,
+   "aliases": [
+    "Maybach"
+   ]
+  },
+  {
+   "answer": "Ferdinand Porsche",
+   "tier": 4
+  },
+  {
+   "answer": "André Michelin",
+   "tier": 4,
+   "aliases": [
+    "Michelin brothers"
+   ]
+  },
+  {
+   "answer": "Elisha Gray",
+   "tier": 4
+  },
+  {
+   "answer": "Antonio Meucci",
+   "tier": 4,
+   "aliases": [
+    "Meucci"
+   ]
+  },
+  {
+   "answer": "Vladimir Zworykin",
+   "tier": 4,
+   "aliases": [
+    "Zworykin"
+   ]
+  },
+  {
+   "answer": "Heinrich Hertz",
+   "tier": 4
+  },
+  {
+   "answer": "Federico Faggin",
+   "tier": 4
+  },
+  {
+   "answer": "Ray Tomlinson",
+   "tier": 4
+  },
+  {
+   "answer": "James Gosling",
+   "tier": 4
+  },
+  {
+   "answer": "Guido van Rossum",
+   "tier": 4
+  },
+  {
+   "answer": "John Napier",
+   "tier": 4,
+   "aliases": [
+    "Napier"
+   ]
+  },
+  {
+   "answer": "William Oughtred",
+   "tier": 4
+  },
+  {
+   "answer": "Zacharias Janssen",
+   "tier": 4
+  },
+  {
+   "answer": "Hans Lippershey",
+   "tier": 4,
+   "aliases": [
+    "Lippershey"
+   ]
+  },
+  {
+   "answer": "Matthew Boulton",
+   "tier": 4
+  },
+  {
+   "answer": "Jethro Tull",
+   "tier": 4
+  },
+  {
+   "answer": "George Westinghouse",
+   "tier": 4,
+   "aliases": [
+    "Westinghouse"
+   ]
+  },
+  {
+   "answer": "Werner von Siemens",
+   "tier": 4,
+   "aliases": [
+    "Siemens"
+   ]
+  },
+  {
+   "answer": "Frank Sprague",
+   "tier": 4
+  },
+  {
+   "answer": "Sarah Boone",
+   "tier": 4
+  },
+  {
+   "answer": "Ruth Wakefield",
+   "tier": 4
+  },
+  {
+   "answer": "Katharine Blodgett",
+   "tier": 4
+  },
+  {
+   "answer": "Valerie Thomas",
+   "tier": 4
+  },
+  {
+   "answer": "Shirley Ann Jackson",
+   "tier": 4
+  },
+  {
+   "answer": "Martha Coston",
+   "tier": 4
+  },
+  {
+   "answer": "Beulah Louise Henry",
+   "tier": 4
+  },
+  {
+   "answer": "Joy Mangano",
+   "tier": 4
+  },
+  {
+   "answer": "Sara Blakely",
+   "tier": 4
+  },
+  {
+   "answer": "Mary Phelps Jacob",
+   "tier": 4,
+   "aliases": [
+    "Caresse Crosby"
+   ]
+  },
+  {
+   "answer": "Nancy Johnson",
+   "tier": 4
+  },
+  {
+   "answer": "Melitta Bentz",
+   "tier": 4
+  },
+  {
+   "answer": "Edwin Land",
+   "tier": 4
+  },
+  {
+   "answer": "Steven Sasson",
+   "tier": 4
+  },
+  {
+   "answer": "Eadweard Muybridge",
+   "tier": 4
+  },
+  {
+   "answer": "Linus Yale",
+   "tier": 4,
+   "aliases": [
+    "Yale"
+   ]
+  },
+  {
+   "answer": "Whitcomb Judson",
+   "tier": 4
+  },
+  {
+   "answer": "Gideon Sundback",
+   "tier": 4
+  },
+  {
+   "answer": "George de Mestral",
+   "tier": 4,
+   "aliases": [
+    "De Mestral"
+   ]
+  },
+  {
+   "answer": "Clarence Birdseye",
+   "tier": 4,
+   "aliases": [
+    "Birdseye"
+   ]
+  },
+  {
+   "answer": "Nicolas Appert",
+   "tier": 4
+  },
+  {
+   "answer": "Peter Durand",
+   "tier": 4
+  },
+  {
+   "answer": "Frederick McKinley Jones",
+   "tier": 4
+  },
+  {
+   "answer": "Jacob Perkins",
+   "tier": 4
+  },
+  {
+   "answer": "Carl von Linde",
+   "tier": 4
+  },
+  {
+   "answer": "John Gorrie",
+   "tier": 4
+  },
+  {
+   "answer": "Charles Kettering",
+   "tier": 4
+  },
+  {
+   "answer": "Thomas Midgley",
+   "tier": 4
+  },
+  {
+   "answer": "Earl Tupper",
+   "tier": 4,
+   "aliases": [
+    "Tupper"
+   ]
+  },
+  {
+   "answer": "Spencer Silver",
+   "tier": 4
+  },
+  {
+   "answer": "Art Fry",
+   "tier": 4
+  },
+  {
+   "answer": "Ermal Fraze",
+   "tier": 4
+  },
+  {
+   "answer": "Jacob Schick",
+   "tier": 4
+  },
+  {
+   "answer": "Bartolomeo Cristofori",
+   "tier": 4
+  },
+  {
+   "answer": "Adolphe Sax",
+   "tier": 4,
+   "aliases": [
+    "Sax"
+   ]
+  },
+  {
+   "answer": "Leo Fender",
+   "tier": 4,
+   "aliases": [
+    "Fender"
+   ]
+  },
+  {
+   "answer": "Les Paul",
+   "tier": 4
+  },
+  {
+   "answer": "Robert Moog",
+   "tier": 4,
+   "aliases": [
+    "Bob Moog",
+    "Moog"
+   ]
+  },
+  {
+   "answer": "Masaru Ibuka",
+   "tier": 4
+  },
+  {
+   "answer": "Shuji Nakamura",
+   "tier": 4
+  },
+  {
+   "answer": "Nick Holonyak",
+   "tier": 4
+  },
+  {
+   "answer": "Theodore Maiman",
+   "tier": 4
+  },
+  {
+   "answer": "Charles Townes",
+   "tier": 4
+  },
+  {
+   "answer": "Arthur Schawlow",
+   "tier": 4
+  },
+  {
+   "answer": "Gordon Gould",
+   "tier": 4
+  },
+  {
+   "answer": "Ernst Ruska",
+   "tier": 4
+  },
+  {
+   "answer": "Godfrey Hounsfield",
+   "tier": 4
+  },
+  {
+   "answer": "Raymond Damadian",
+   "tier": 4
+  },
+  {
+   "answer": "Paul Lauterbur",
+   "tier": 4
+  },
+  {
+   "answer": "Wilson Greatbatch",
+   "tier": 4
+  },
+  {
+   "answer": "Rune Elmqvist",
+   "tier": 4
+  },
+  {
+   "answer": "Fiona Wood",
+   "tier": 4
+  },
+  {
+   "answer": "John Lysaght",
+   "tier": 4
+  },
+  {
+   "answer": "James Harrison",
+   "tier": 4
+  },
+  {
+   "answer": "Ted Bullock",
+   "tier": 4
+  },
+  {
+   "answer": "Frederick York Wolseley",
+   "tier": 4,
+   "aliases": [
+    "Wolseley"
+   ]
+  },
+  {
+   "answer": "Juan de la Cierva",
+   "tier": 4
+  },
+  {
+   "answer": "Hans von Ohain",
+   "tier": 4
+  },
+  {
+   "answer": "Konstantin Tsiolkovsky",
+   "tier": 4,
+   "aliases": [
+    "Tsiolkovsky"
+   ]
+  },
+  {
+   "answer": "Sergei Korolev",
+   "tier": 4,
+   "aliases": [
+    "Korolev"
+   ]
+  },
+  {
+   "answer": "Christopher Cockerell",
+   "tier": 4,
+   "aliases": [
+    "Cockerell"
+   ]
+  },
+  {
+   "answer": "Barnes Wallis",
+   "tier": 4,
+   "aliases": [
+    "Wallis"
+   ]
+  },
+  {
+   "answer": "Robert Watson-Watt",
+   "tier": 4,
+   "aliases": [
+    "Watson-Watt"
+   ]
+  },
+  {
+   "answer": "Otto Lilienthal",
+   "tier": 4,
+   "aliases": [
+    "Lilienthal"
+   ]
+  },
+  {
+   "answer": "George Cayley",
+   "tier": 4,
+   "aliases": [
+    "Cayley"
+   ]
+  },
+  {
+   "answer": "Alberto Santos-Dumont",
+   "tier": 4,
+   "aliases": [
+    "Santos-Dumont"
+   ]
+  },
+  {
+   "answer": "Ferdinand von Zeppelin",
+   "tier": 4,
+   "aliases": [
+    "Zeppelin"
+   ]
+  },
+  {
+   "answer": "Glenn Curtiss",
+   "tier": 4
+  },
+  {
+   "answer": "Gustave Whitehead",
+   "tier": 4
+  },
+  {
+   "answer": "Richard Pearse",
+   "tier": 4
+  },
+  {
+   "answer": "Hiram Percy Maxim",
+   "tier": 4
+  },
+  {
+   "answer": "Oliver Evans",
+   "tier": 4
+  },
+  {
+   "answer": "Charles Parsons",
+   "tier": 4
+  },
+  {
+   "answer": "Gustaf de Laval",
+   "tier": 4
+  },
+  {
+   "answer": "Lester Pelton",
+   "tier": 4
+  },
+  {
+   "answer": "Benoît Fourneyron",
+   "tier": 4
+  },
+  {
+   "answer": "Galileo Ferraris",
+   "tier": 4
+  },
+  {
+   "answer": "Hippolyte Fontaine",
+   "tier": 4
+  },
+  {
+   "answer": "Zénobe Gramme",
+   "tier": 4
+  },
+  {
+   "answer": "William Sturgeon",
+   "tier": 4
+  },
+  {
+   "answer": "Joseph Henry",
+   "tier": 4
+  },
+  {
+   "answer": "Georg Ohm",
+   "tier": 4,
+   "aliases": [
+    "Ohm"
+   ]
+  },
+  {
+   "answer": "André-Marie Ampère",
+   "tier": 4,
+   "aliases": [
+    "Ampere"
+   ]
+  },
+  {
+   "answer": "Charles Wheatstone",
+   "tier": 4,
+   "aliases": [
+    "Wheatstone"
+   ]
+  },
+  {
+   "answer": "William Fothergill Cooke",
+   "tier": 4
+  },
+  {
+   "answer": "Claude Chappe",
+   "tier": 4
+  },
+  {
+   "answer": "Émile Baudot",
+   "tier": 4,
+   "aliases": [
+    "Baudot"
+   ]
+  },
+  {
+   "answer": "Richard March Hoe",
+   "tier": 4
+  },
+  {
+   "answer": "Friedrich Koenig",
+   "tier": 4
+  },
+  {
+   "answer": "Alois Senefelder",
+   "tier": 4,
+   "aliases": [
+    "Senefelder"
+   ]
+  },
+  {
+   "answer": "Chester Carlson",
+   "tier": 4
+  },
+  {
+   "answer": "Taqi al-Din",
+   "tier": 4
+  },
+  {
+   "answer": "Ernő Rubik",
+   "tier": 4,
+   "aliases": [
+    "Rubik"
+   ]
+  },
+  {
+   "answer": "Ralph Baer",
+   "tier": 4
+  },
+  {
+   "answer": "Nolan Bushnell",
+   "tier": 4
+  },
+  {
+   "answer": "Alexey Pajitnov",
+   "tier": 4
+  },
+  {
+   "answer": "Dean Kamen",
+   "tier": 4
+  },
+  {
+   "answer": "Shawn Fanning",
+   "tier": 4
+  },
+  {
+   "answer": "Larry Page",
+   "tier": 4
+  },
+  {
+   "answer": "Sergey Brin",
+   "tier": 4
+  },
+  {
+   "answer": "Frank Epperson",
+   "tier": 4
+  },
+  {
+   "answer": "Chester Greenwood",
+   "tier": 4
+  },
+  {
+   "answer": "Alexander Miles",
+   "tier": 4
+  },
+  {
+   "answer": "Edwin Budding",
+   "tier": 4
+  },
+  {
+   "answer": "Hubert Cecil Booth",
+   "tier": 4
+  },
+  {
+   "answer": "Murray Spangler",
+   "tier": 4
+  },
+  {
+   "answer": "William Hoover",
+   "tier": 4
+  },
+  {
+   "answer": "Joseph Gayetty",
+   "tier": 4
+  },
+  {
+   "answer": "Seth Wheeler",
+   "tier": 4
+  },
+  {
+   "answer": "Sylvan Goldman",
+   "tier": 4
+  },
+  {
+   "answer": "John Pemberton",
+   "tier": 4
+  },
+  {
+   "answer": "Caleb Bradham",
+   "tier": 4
+  },
+  {
+   "answer": "Will Keith Kellogg",
+   "tier": 4,
+   "aliases": [
+    "Kellogg"
+   ]
+  },
+  {
+   "answer": "John Harvey Kellogg",
+   "tier": 4
+  },
+  {
+   "answer": "Charles Strite",
+   "tier": 4
+  },
+  {
+   "answer": "Otto Rohwedder",
+   "tier": 4
+  },
+  {
+   "answer": "George Crum",
+   "tier": 4
+  },
+  {
+   "answer": "Walter Morrison",
+   "tier": 4
+  },
+  {
+   "answer": "James Naismith",
+   "tier": 4
+  },
+  {
+   "answer": "William Painter",
+   "tier": 4
+  },
+  {
+   "answer": "Ted Hoff",
+   "tier": 4
   }
  ],
  "traps": [

@@ -6,64 +6,64 @@ Rules: Any named dog from history, film, TV, books, cartoons or the news, by its
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (204 answers)
+## Accepted now (318 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (8)
 
-- Scooby-Doo — Scooby | Scoob
-- Snoopy
-- Lassie
-- Bluey — Bluey Heeler
-- Pluto
-- Goofy
-- Red Dog — Koko | Red Dog Pilbara | Tally Ho
-- Clifford — Clifford the Big Red Dog
+- Scooby-Doo — Scooby | Scoob | Scooby Dooby Doo | Scoobie Doo
+- Snoopy — Snoopy dog
+- Lassie — Lassie Come Home
+- Bluey — Bluey Heeler | Bluey the dog
+- Pluto — Pluto the dog | Pluto Pup
+- Goofy — Goofy dog | Dippy Dawg
+- Red Dog — Koko | Red Dog Pilbara | Tally Ho | Red Dog of the Pilbara | Koko the kelpie
+- Clifford — Clifford the Big Red Dog | Big Red Dog
 
-### Tier 2: common (84)
+### Tier 2: common (104)
 
 - Bingo Heeler — Bingo
-- Bandit — Bandit Heeler
-- Chilli — Chilli Heeler
-- Hachiko — Hachi
-- Laika
-- Toto
-- Beethoven
+- Bandit — Bandit Heeler | Bluey's dad
+- Chilli — Chilli Heeler | Bluey's mum
+- Hachiko — Hachi | Hachi: A Dog's Tale | Hachi the Akita
+- Laika — Space dog Laika | Muttnik | Kudryavka
+- Toto — Toto from Oz
+- Beethoven — Beethoven the St Bernard
 - Marley — Marley and Me
-- Rin Tin Tin
-- Gromit
-- Odie
+- Rin Tin Tin — Rinty
+- Gromit — Wallace and Gromit
+- Odie — Odie from Garfield
 - Santa's Little Helper
-- Brian — Brian Griffin
-- Scrappy-Doo — Scrappy
-- Hooch
-- Air Bud — Buddy
-- Old Yeller
-- Pongo
+- Brian — Brian Griffin | Brian from Family Guy
+- Scrappy-Doo — Scrappy | Scrappy Dappy Doo
+- Hooch — Turner and Hooch
+- Air Bud — Buddy | Buddy the golden retriever
+- Old Yeller — Ol' Yeller
+- Pongo — 101 Dalmatians | Dalmatians | One Hundred and One Dalmatians | Pongo and Missis | Missis
 - Perdita — Perdy
-- Lucky
+- Lucky — Lucky from Bluey
 - Patch
 - Rolly
 - Penny
 - Freckles
-- Dug
-- Bolt
-- Slinky — Slinky Dog
+- Dug — Dug from Up | Dug the dog
+- Bolt — Bolt the dog
+- Slinky — Slinky Dog | Slink
 - Hound of the Baskervilles — The Hound | Baskerville hound
-- Fang
-- Fluffy
-- Cerberus — Kerberos
-- Gnasher
+- Fang — Fang the boarhound | Hagrid's dog
+- Fluffy — Fluffy the three-headed dog
+- Cerberus — Kerberos | Cerberos
+- Gnasher — Gnipper
 - Dogmatix — Idefix
-- Snowy — Milou
-- Spot — Spot the Dog
+- Snowy — Milou | Tintin's dog
+- Spot — Spot the Dog | Where's Spot
 - Muttley
-- Droopy
+- Droopy — Droopy Dog
 - Huckleberry Hound — Huckleberry | Huck
 - Courage — Courage the Cowardly Dog
-- Jake — Jake the Dog
-- Blue — Blue's Clues
+- Jake — Jake the Dog | Jake from Adventure Time
+- Blue — Blue's Clues | Blue from Blue's Clues
 - Chase
 - Marshall
 - Skye
@@ -71,89 +71,109 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rocky
 - Zuma
 - Everest
-- Astro
-- K-9
-- Wishbone
-- Eddie — Moose
-- Comet
-- Benji
-- Lady
+- Astro — Astro Jetson
+- K-9 — K9 from Doctor Who
+- Wishbone — Wishbone the dog
+- Eddie — Moose | Eddie from Frasier
+- Comet — Comet Tanner
+- Benji — Benjy
+- Lady — Lady and the Tramp
 - Tramp
-- Bouncer
-- Fala
-- Checkers
+- Bouncer — Bouncer from Neighbours
+- Fala — Murray the Outlaw of Falahill
+- Checkers — Checkers speech
 - Millie
 - Barney
-- Bo
+- Bo — Bo Obama | Sunny Obama
 - Sunny
 - Champ
 - Major
-- Buddy Clinton
+- Buddy Clinton — Buddy the Labrador
 - Him and Her
-- Rex Reagan
+- Rex Reagan — Lucky Reagan
 - Laddie Boy
 - Krypto — Krypto the Superdog
 - Belka
 - Strelka
 - Balto
 - Togo
-- Greyfriars Bobby — Bobby
-- Argos — Argus
-- Nana
+- Greyfriars Bobby — Bobby | Bobby of Greyfriars
+- Argos — Argus | Odysseus's dog
+- Nana — Nana from Peter Pan
 - Bullseye
-- Cujo
+- Cujo — Cujo the St Bernard
 - White Fang
-- Buck
+- Buck — Call of the Wild
 - Underdog
-- Rex — Inspector Rex | Kommissar Rex
-- Frank — Frank the pug
+- Rex — Inspector Rex | Kommissar Rex | Rex the dog
+- Frank — Frank the pug | Men in Black dog
+- Paw Patrol — Ryder's pups
+- Belka and Strelka
+- Swansea Jack
+- Owney
+- Dog on the Tuckerbox
+- Bob the Railway Dog
+- Nemo the war dog
+- Lucca — Lucca the Marine dog
+- Conan — Conan the hero dog
+- Gunner — Gunner the kelpie
+- Patsy Ann
+- Major Biden — Commander | Champ Biden
+- Millie Bush — Barney Bush | Miss Beazley
+- Pushinka
+- Liberty Ford — Liberty
+- Grits Carter
+- King Tut
+- Dash the King Charles
+- Rufus Churchill
+- Susan the corgi — Willow | The Queen's corgis | Royal corgis | Corgis | Muick | Sandy | Candy | Vulcan
 
-### Tier 3: known to fans (109)
+### Tier 3: known to fans (189)
 
 - Napoleon
 - Lafayette
-- Nymeria
+- Nymeria — Direwolves
 - Ghost
 - Grey Wind
 - Summer
 - Shaggydog
-- Shadow
+- Shadow — Homeward Bound
 - Chance
 - Toby
-- Mr Pickles
-- Spike
+- Mr Pickles — Kevin the dog
+- Spike — Spike Bulldog
 - Ace — Bat-Hound | Ace the Bat-Hound
-- Max
-- Duke
+- Max — Max from Secret Life of Pets | Max the Grinch's dog
+- Duke — Secret Life of Pets
 - Gidget
 - Snowball
 - Sergeant Stubby — Stubby
 - Bum — Bummer and Lazarus
-- Gelert
-- Rowlf
+- Gelert — Beddgelert
+- Rowlf — Rowlf the dog
 - Sparky
 - Dogbert
 - Deputy Dawg
-- Hong Kong Phooey
-- Spuds MacKenzie
-- Nipper
+- Hong Kong Phooey — Penrod Pooch
+- Spuds MacKenzie — Spuds
+- Nipper — His Master's Voice | HMV dog
 - Uggie
 - Higgins
-- Petey
+- Petey — Pete the Pup
 - Arfur
 - Ein
-- Jock
+- Jock — Si and Am
 - Trusty
 - Peg
-- Copper
+- Copper — The Fox and the Hound
 - Chief
-- Dodger
+- Dodger — Oliver & Company
 - Francis
 - Rita
 - Einstein
 - Tito
-- Bruiser
-- Mr Peabody — Peabody
+- Bruiser — Bruiser Woods
+- Mr Peabody — Peabody | Sherman
 - Boomer
 - Rusty
 - Rufus
@@ -167,33 +187,33 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mutley
 - Fred Basset
 - Hairy Maclary
-- Schnitzel von Krumm
+- Schnitzel von Krumm — Hairy Maclary from Donaldson's Dairy
 - Bottomley Potts
 - Hercules Morse
 - Muffin McLay
 - Bitzer Maloney
 - Scarface Claw
-- Pickles
+- Pickles — Pickles the dog
 - Station Jim
 - Rags
-- Smoky
-- Chips
+- Smoky — Smoky the Yorkie
+- Chips — Chips the war dog
 - Gander
-- Judy
+- Judy — Judy the pointer
 - Antis
 - Bamse
 - Nemo
-- Cairo
+- Cairo — Cairo the SEAL dog
 - Sallie
 - Dorado
 - Roselle
 - Endal
 - Mancs
-- Barry
+- Barry — Barry the St Bernard
 - Jack the signal dog
 - Horrie the Wog Dog
 - Horrie
-- Sarbi
+- Sarbi — Sarbi the explosives dog
 - Trooper Sarbi
 - Kuga
 - Oddball
@@ -211,18 +231,115 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lump
 - Snuppy
 - Tillamook Cheddar
-- Terry
+- Terry — Terry the Cairn
 - Jiff
-- Boo
-- Doug the Pug
-- Tuna
+- Boo — Boo the Pomeranian
+- Doug the Pug — Doug
+- Tuna — Tuna the chiweenie
 - Marnie
 - Bunsen
 - Mishka
+- Wellard
+- Porthos
+- Bullet — Bullet the wonder dog
+- Ruff Ruffman
+- Buster — Buster from Toy Story
+- Zero — Zero from Nightmare Before Christmas
+- Dante — Dante from Coco
+- Pom Pom
+- Snowball II
+- Sam from I Am Legend
+- Shiloh
+- Skip — My Dog Skip
+- Jerry Lee
+- Fluke
+- Marmaduke
+- Dougal — Dougal the dog | The Magic Roundabout
+- Pudsey — Pudsey the dog
+- Wags the Dog — Wags
+- Bingo and Rolly — Puppy Dog Pals
+- Doggie Daddy — Augie Doggie
+- McGruff — McGruff the Crime Dog
+- Rantanplan
+- Bitzer — Bitzer from Shaun the Sheep
+- Dogtanian — Dogtanian and the Three Muskehounds
+- Barkley — Barkley from Sesame Street
+- Gaspode — Gaspode the Wonder Dog
+- Huan — Garm | Garmr | Carcharoth
+- Laelaps
+- Orthrus — Orthros
+- Black Shuck — Shuck
+- The Grim
+- Hellhound
+- Cŵn Annwn
+- Cù-sìth
+- Barghest — Barguest
+- Muffin Heeler — Muffin
+- Socks Heeler — Socks
+- Stripe Heeler — Stripe | Uncle Stripe
+- Trixie Heeler — Trixie | Aunt Trixie
+- Nana Heeler
+- Bob Heeler
+- Rad Heeler — Rad
+- Chris Heeler — Bandit's mum
+- Rusty from Bluey
+- Indy
+- Winton
+- Judo
+- Chloe
+- Honey
+- Missy
+- Jack Russell from Bluey
+- Lila
+- Snickers
+- Mackenzie
+- Calypso
+- Coco
+- Bentley
+- Strongheart
+- Jean the Vitagraph Dog
+- Bear from Monica
+- Gidget the chihuahua — Taco Bell chihuahua | Yo Quiero Taco Bell
+- Target dog — Bullseye the Target dog
+- Andrex puppy — Andrex dog
+- Dulux dog
+- Churchill — Churchill the insurance dog | Churchie
+- Doge — Kabosu | Doge meme | Dogecoin dog
+- Cheems — Balltze
+- Jiffpom
+- Bodhi — Menswear Dog
+- Crusoe — Crusoe the dachshund
+- Manny the Frenchie
+- Grumpy Dog
+- Maggie the kelpie
+- Ruby the rescue dog
+- Sniffer dog — Beagle Brigade
+- Kip the kelpie
+- Padfoot — Snuffles
+- Pal — Pal the collie
+- Old Blue — Bluey the cattle dog | Bluey the oldest dog
+- Bobi — Bobi the Rafeiro
+
+### Tier 4: obscure (14)
+
+- Garfield
+- Top Cat
+- Sylvester
+- Felix
+- Larry the Cat
+- Anubis
+- Clever Hans
+- Snoop Dogg — Snoop Dog
+- Dog the Bounty Hunter — Duane Chapman
+- Reservoir Dogs
+- Isle of Dogs
+- Wag the Dog
+- Hound Dog
+- Who Let the Dogs Out
 
 ### Tier 6: rare jackpots (3)
 
-- Bobbie the Wonder Dog
+- Bobbie the Wonder Dog — Bobbie
 - Peritas
 - Owney the post office dog
 

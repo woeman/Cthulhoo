@@ -6,88 +6,305 @@ Rules: Any well-known equation, formula or identity from maths, science or finan
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (71 answers)
+## Accepted now (288 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (3)
 
-- E=mc² — Mass-energy equivalence
-- Pythagorean theorem — Pythagoras' theorem | Pythagoras | a²+b²=c² | a^2+b^2=c^2
-- Area of a circle — πr² | pi r squared
+- E=mc² — Mass-energy equivalence | E equals mc squared | E=mc squared | Einstein's equation
+- Pythagorean theorem — Pythagoras' theorem | Pythagoras | a²+b²=c² | a^2+b^2=c^2 | Pythagorean theorum | Pythagoras theorum | Pythagorus theorem | Pythagorean | Pythagoras's theorem | a squared plus b squared equals c squared
+- Area of a circle — πr² | pi r squared | Pi r² | Circle area
 
-### Tier 2: common (29)
+### Tier 2: common (241)
 
-- F=ma — Newton's second law
-- Quadratic formula — Quadratic equation
-- Circumference of a circle — 2πr | Pi d | πd
+- F=ma — Newton's second law | Force equals mass times acceleration | Force = mass x acceleration | Newton's second law of motion
+- Quadratic formula — Quadratic equation | x = (-b ± √(b²-4ac))/2a | Minus b plus or minus | -b±√(b²-4ac)/2a | ax²+bx+c=0
+- Circumference of a circle — 2πr | Pi d | πd | C=2πr | C=πd | 2 pi r | Pi times diameter | Circle circumference
 - Speed equals distance over time — Speed = distance / time | s=d/t
-- V=IR — Ohm's law
-- Euler's identity — e^iπ + 1 = 0 | Euler's formula
-- Compound interest — Compound interest formula
+- V=IR — Ohm's law | I=V/R | R=V/I
+- Euler's identity — e^iπ + 1 = 0 | Euler's formula | e^iπ=-1 | e to the i pi | Euler identity | e^iθ=cosθ+isinθ
+- Compound interest — Compound interest formula | A=P(1+r/n)^nt | A = P(1+r)^n | FV=PV(1+r)^n
 - Simple interest — I=PRT
 - Pi
 - Golden ratio
 - Phi
-- Schrödinger equation — Schrödinger's equation
+- Schrödinger equation — Schrödinger's equation | Schroedinger equation | Wave function equation
 - Maxwell's equations
-- Newton's law of universal gravitation — Law of gravitation | F=Gm1m2/r²
-- Ideal gas law — PV=nRT
-- Photosynthesis equation — Photosynthesis
-- Respiration equation — Respiration
+- Newton's law of universal gravitation — Law of gravitation | F=Gm1m2/r² | Universal gravitation | Newton's law of gravity | Law of gravity | Gravity equation | Inverse square law
+- Ideal gas law — PV=nRT | Ideal gas equation | General gas equation | Gas law
+- Photosynthesis equation — Photosynthesis | 6CO2 + 6H2O → C6H12O6 + 6O2 | Carbon dioxide + water = glucose + oxygen
+- Respiration equation — Respiration | Cellular respiration | C6H12O6 + 6O2 → 6CO2 + 6H2O
 - Density = mass / volume — Density formula | D=m/V
-- Kinetic energy — ½mv² | KE=½mv²
-- Potential energy — mgh | PE=mgh
+- Kinetic energy — ½mv² | KE=½mv² | E=½mv²
+- Potential energy — mgh | PE=mgh | Gravitational potential energy | Ep=mgh | GPE | U=-GMm/r
 - Work = force × distance — W=Fd
-- Power = work / time — P=VI
-- Black–Scholes — Black Scholes formula | Black–Scholes equation
-- Einstein field equations — Field equations
+- Power = work / time — P=VI | Power = IV | P=IV | Electrical power
+- Black–Scholes — Black Scholes formula | Black–Scholes equation | Black-Scholes-Merton | Black Scholes model
+- Einstein field equations — Field equations | General relativity equations | Einstein's field equations
 - Dirac equation
 - Navier–Stokes equations — Navier-Stokes
-- Bayes' theorem
-- Fourier transform
+- Bayes' theorem — Bayes's theorem | Bayes rule | Bayes' law
+- Fourier transform — Fourier series | Fourier
 - Wave equation
+- Speed of light — c = 299,792,458 m/s
+- Momentum — p=mv
+- Acceleration — a=Δv/t | a = (v-u)/t
+- Equations of motion — SUVAT | v=u+at | s=ut+½at² | v²=u²+2as
+- Weight — W=mg
+- Pressure — P=F/A | Pressure = force | area
+- Hooke's law — F=kx
+- Snell's law — n1 sin θ1 = n2 sin θ2
+- Coulomb's law — F=kq1q2/r²
+- Kirchhoff's laws — Kirchhoff's current law | Kirchhoff's voltage law
+- Charge — Q=It
+- Energy = power × time — E=Pt
+- Wave speed — v=fλ | v = f lambda
+- Efficiency — Efficiency formula
+- Moment — Moment = force × distance | Torque | τ=rF
+- Centripetal force — F=mv²/r | Centripetal acceleration | a=v²/r
+- Impulse — FΔt
+- Momentum conservation — Conservation of momentum
+- Conservation of energy
+- Archimedes' principle — Buoyancy
+- Bernoulli's equation — Bernoulli's principle | Bernoulli equation
+- Boyle's law — PV=k | P1V1=P2V2
+- Charles's law — Charles' law | V/T=k
+- Gay-Lussac's law
+- Avogadro's law — Avogadro's number | Avogadro constant
+- Combined gas law
+- Dalton's law
+- Henry's law
+- Graham's law
+- Faraday's law — Faraday's law of induction
+- Lenz's law
+- Ampère's law
+- Gauss's law — Gauss' law
+- Biot–Savart law — Biot-Savart
+- Lorentz force — F=q(E+v×B)
+- Newton's law of cooling
+- Newton's first law — Newton's third law | Newton's laws | Newton's laws of motion
+- Kepler's laws — Kepler's third law | T²∝a³
+- Escape velocity — v=√(2GM/r)
+- Schwarzschild radius — r=2GM/c²
+- Uncertainty principle — Heisenberg uncertainty principle | ΔxΔp≥ħ/2
+- Klein–Gordon equation — Klein-Gordon
+- Yang–Mills — Yang-Mills equations
+- Hamilton's equations — Hamiltonian
+- Lagrangian
+- Friedmann equations — Friedmann equation
+- Rydberg formula — Rydberg equation
+- Bragg's law — nλ=2d sin θ
+- Wien's law — Wien's displacement law
+- Planck's law
+- Rayleigh–Jeans law
+- Doppler effect — Doppler equation | Doppler formula
+- Time dilation — Lorentz factor | γ=1/√(1−v²/c²)
+- E²=(pc)²+(mc²)² — Energy–momentum relation
+- Fine-structure constant — α≈1/137
+- Poisson's equation — Laplace's equation
+- Continuity equation
+- Diffusion equation — Fick's law | Fick's laws
+- Gibbs free energy — ΔG=ΔH−TΔS | Gibbs equation
+- Clausius–Clapeyron — Clausius-Clapeyron equation
+- Van der Waals equation
+- Beer–Lambert law — Beer-Lambert | A=εlc
+- Born–Haber cycle — Hess's law
+- Mole formula — n=m/M | Moles = mass | molar mass
+- Concentration — c=n/V
+- pH — pH=-log[H+] | pH formula
+- Equilibrium constant — Kc
+- Water — H2O
+- Combustion of methane — CH4 + 2O2 → CO2 + 2H2O
+- Haber process — N2 + 3H2 ⇌ 2NH3
+- Neutralisation — Acid + base = salt + water
+- Rusting equation
+- Binomial theorem — Binomial expansion | Pascal's triangle
+- Difference of two squares — a²−b²=(a+b)(a−b)
+- Perfect square — (a+b)²=a²+2ab+b²
+- Area of a triangle — ½bh | Half base times height | Area of a trapezium | Area of a trapezoid
+- Heron's formula
+- Area of a rectangle — Length times width | l×w
+- Volume of a cylinder — πr²h | Volume of a cone
+- Volume of a cube — s³
+- Surface area of a sphere — 4πr²
+- Distance formula — √((x2−x1)²+(y2−y1)²)
+- Midpoint formula
+- Equation of a circle — x²+y²=r²
+- Sum of an arithmetic series — Arithmetic series | n/2(a+l)
+- Geometric series — Sum of a geometric series | a/(1−r)
+- Gauss's sum — n(n+1)/2 | 1+2+3+…+n
+- Sum of angles in a triangle — 180 degrees
+- Interior angles formula — (n−2)×180
+- Exponential growth — Exponential decay | N=N0e^kt
+- Half-life formula
+- Logarithm rules — log(ab)=log a+log b
+- Change of base formula
+- Natural log — Euler's number
+- Derivative — Power rule | d/dx xⁿ = nxⁿ⁻¹
+- Chain rule
+- Product rule
+- Quotient rule
+- Fundamental theorem of calculus
+- Integration by parts
+- Taylor series — Maclaurin series
+- Stirling's formula — Stirling's approximation
+- Leibniz formula for π — Leibniz series
+- Basel problem — π²/6 | Sum of 1/n²
+- Wallis product
+- Euler product formula
+- Prime number theorem
+- Goldbach conjecture
+- Collatz conjecture — 3n+1
+- Four colour theorem — Four color theorem
+- Pick's theorem
+- Ptolemy's theorem
+- Thales' theorem
+- De Moivre's theorem — De Moivre's formula
+- Cauchy–Schwarz inequality — Cauchy-Schwarz
+- Triangle inequality
+- AM–GM inequality — AM-GM
+- Central limit theorem
+- Normal distribution — Bell curve | Gaussian | Gaussian distribution
+- Mean — Average formula
+- Variance
+- Z-score — z=(x−μ)/σ
+- Pearson correlation — Correlation coefficient
+- Least squares — Linear regression | Regression equation
+- Chi-squared — Chi-square test
+- Poisson distribution
+- Binomial distribution — nCr | Combinations formula | Permutations formula | nPr
+- Law of large numbers
+- Markov chain
+- Shannon–Hartley theorem — Shannon-Hartley
+- Nyquist theorem — Sampling theorem
+- Pareto principle — 80/20 rule
+- Supply and demand — Qd=Qs
+- Elasticity — Price elasticity of demand | PED
+- Phillips curve
+- Okun's law
+- Taylor rule
+- Solow model — Solow growth model | Cobb–Douglas | Cobb-Douglas production function
+- Keynesian multiplier — Multiplier | 1/(1−MPC)
+- Marginal propensity to consume — MPC
+- IS–LM — IS-LM model
+- Laffer curve
+- Gini coefficient
+- Purchasing power parity — PPP
+- Interest rate parity
+- Real interest rate — Fisher effect | r = i − π
+- Inflation rate formula — CPI
+- Profit = revenue − costs — Profit formula | Revenue minus costs
+- Break-even — Break-even point | Break-even formula
+- Return on investment — ROI
+- Return on equity — ROE
+- Price to earnings — P/E ratio
+- Earnings per share — EPS
+- Gordon growth model — Dividend discount model
+- Weighted average cost of capital — WACC
+- Modigliani–Miller — Modigliani-Miller theorem
+- Internal rate of return — IRR
+- Annuity formula — Loan repayment formula | Mortgage formula
+- Rule of 70
+- Sharpe ratio
+- Markowitz — Modern portfolio theory | Efficient frontier
+- Altman Z-score
+- DuPont analysis — DuPont identity
+- Current ratio
+- Gross margin — Profit margin
+- Markup
+- Debt to equity — Gearing ratio
+- Little's law
+- Economic order quantity — EOQ
+- Net worth — Assets minus liabilities
+- Balance sheet equation
+- Interest = principal × rate × time
+- Rule of 114
+- Rule of 144
+- 1+1=2 — One plus one equals two | Ramanujan sum | 1+2+3+…=−1/12
+- 2+2=4
+- 2+2=5 — Two plus two equals five
+- i²=−1 — i squared equals minus one | Imaginary unit
+- 0.999…=1 — 0.999 recurring = 1
+- Bekenstein–Hawking entropy — Hawking radiation | S=kc³A/4Għ
+- Hawking temperature
+- Chandrasekhar limit
+- Eddington limit
+- Tsiolkovsky equation — Δv=ve ln(m0/mf)
+- Sabermetrics — Pythagorean expectation
+- Duckworth–Lewis — DLS | Duckworth–Lewis–Stern
+- Elo rating — Elo formula
+- Body surface area
+- Harris–Benedict equation — Harris-Benedict | BMR formula
+- Cockcroft–Gault — eGFR
+- Friedewald equation
+- Fick principle — Cardiac output | CO = HR × SV
+- Poiseuille's law — Hagen–Poiseuille
+- Starling equation
+- Goldman equation
+- Hodgkin–Huxley — Hodgkin-Huxley model
+- Nernst potential
+- Lineweaver–Burk
+- Breeder's equation — R=h²S
+- Price equation
+- Hamilton's rule — rB>C
+- Logistic growth — dN/dt=rN(1−N/K)
+- Exponential population growth — dN/dt=rN
+- Malthusian growth model
+- SIR model — R0 | Basic reproduction number
+- Allometric scaling — Kleiber's law
+- Metcalfe's law
+- Moore's law
+- Amdahl's law
+- Zipf's law
+- Benford's law
+- Standard deviation — Standard deviation formula
 
-### Tier 3: known to fans (30)
+### Tier 3: known to fans (35)
 
 - Heat equation
 - Drake equation
-- Fermat's Last Theorem
-- Euler's polyhedron formula — V−E+F=2
-- Second law of thermodynamics — Entropy
-- Planck's equation — E=hf | E=hν
+- Fermat's Last Theorem — a^n+b^n=c^n | FLT
+- Euler's polyhedron formula — V−E+F=2 | Euler's formula for polyhedra | Euler characteristic
+- Second law of thermodynamics — Entropy | Laws of thermodynamics | First law of thermodynamics | Thermodynamics
+- Planck's equation — E=hf | E=hν | Planck relation | Planck–Einstein relation
 - de Broglie equation — λ=h/p
 - Hubble's law — v=H0d
 - Logistic equation
 - Lotka–Volterra equations — Predator-prey equations
-- Fibonacci sequence — Fibonacci
+- Fibonacci sequence — Fibonacci | Fibonacci numbers | Fibonacci series
 - Fisher equation
 - Quantity theory of money — MV=PT | MV = PY | Equation of exchange
 - GDP = C + I + G + (X − M) — GDP formula | C+I+G+NX | Expenditure approach
 - Accounting equation — Assets = Liabilities + Equity | A = L + E
 - Rule of 72
-- Present value — Net present value | NPV | Future value
+- Present value — Net present value | NPV | Future value | PV formula | Discounted cash flow | DCF | Time value of money
 - Capital asset pricing model — CAPM
 - Kelly criterion
 - Tsiolkovsky rocket equation — Rocket equation
 - Boltzmann's entropy formula — S = k log W
 - Shannon's entropy — Information entropy
 - Lorentz transformation
-- Sine rule — Cosine rule | SOH CAH TOA | Trigonometry
-- Gradient — y=mx+c | y = mx + b | Equation of a line
-- Volume of a sphere — 4/3πr³
+- Sine rule — Cosine rule | SOH CAH TOA | Trigonometry | Law of sines | Law of cosines | Pythagorean identity | sin²+cos²=1 | Trig identities
+- Gradient — y=mx+c | y = mx + b | Equation of a line | Slope formula | Slope-intercept form | m=(y2-y1)/(x2-x1) | Rise over run
+- Volume of a sphere — 4/3πr³ | V=4/3πr³ | Sphere volume
 - Euler–Lagrange equation
 - Cauchy–Riemann equations
 - Riemann hypothesis — Riemann zeta function
-- Mandelbrot set — z²+c
+- Mandelbrot set — z²+c | Mandelbrot | z→z²+c
+- Equation of Time
+- Formula One — F1
+- Baby formula
+- Secret formula — Krabby Patty formula | Coca-Cola formula
+- Magic formula
 
 ### Tier 4: obscure (8)
 
-- Stefan–Boltzmann law
-- Hardy–Weinberg equation — p²+2pq+q²=1
+- Stefan–Boltzmann law — Stefan-Boltzmann
+- Hardy–Weinberg equation — p²+2pq+q²=1 | Hardy Weinberg principle | Hardy-Weinberg equilibrium
 - Henderson–Hasselbalch equation
 - Nernst equation
-- Arrhenius equation
+- Arrhenius equation — Rate equation | Rate law
 - Michaelis–Menten equation
 - BMI
 - Body mass index

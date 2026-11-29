@@ -6,14 +6,14 @@ Rules: Anyone best known for inventing something, by full name or surname.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (206 answers)
+## Accepted now (348 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (7)
 
-- Thomas Edison — Edison | Thomas Alva Edison | Tom Edison
-- Nikola Tesla — Tesla
+- Thomas Edison — Edison | Thomas Alva Edison | Tom Edison | Thomas Eddison | Eddison
+- Nikola Tesla — Tesla | Nicola Tesla | Nikolai Tesla
 - Alexander Graham Bell — Graham Bell | Bell | Alexander Bell
 - Leonardo da Vinci — Da Vinci | Leonardo
 - Wright brothers — Wright | Orville Wright | Wilbur Wright | Wrights | Orville and Wilbur Wright
@@ -23,12 +23,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 ### Tier 2: common (144)
 
 - Henry Ford — Ford
-- Johannes Gutenberg — Gutenberg | Johann Gutenberg
+- Johannes Gutenberg — Gutenberg | Johann Gutenberg | Guttenberg
 - Guglielmo Marconi — Marconi
-- John Logie Baird — Logie Baird | Baird
-- Tim Berners-Lee — Berners-Lee
+- John Logie Baird — Logie Baird | Baird | John Baird
+- Tim Berners-Lee — Berners-Lee | Sir Tim Berners-Lee
 - Steve Jobs — Jobs | Steve Wozniak | Wozniak | Woz
-- Archimedes
+- Archimedes — Archimedes of Syracuse
 - Galileo — Galileo Galilei
 - Isaac Newton — Newton
 - Alfred Nobel — Nobel
@@ -37,11 +37,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - George Stephenson — Stephenson | Robert Stephenson
 - Richard Trevithick — Trevithick
 - Isambard Kingdom Brunel — Brunel
-- Samuel Morse — Morse
+- Samuel Morse — Morse | Samuel F. B. Morse
 - Eli Whitney — Whitney
 - Louis Braille — Braille
 - Louis Pasteur — Pasteur
-- Alexander Fleming — Fleming
+- Alexander Fleming — Fleming | Sir Alexander Fleming
 - Marie Curie — Curie | Madame Curie
 - Charles Babbage — Babbage
 - Ada Lovelace — Lovelace
@@ -50,7 +50,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Elon Musk — Musk
 - Bill Gates — Gates
 - Mark Zuckerberg — Zuckerberg
-- Hedy Lamarr — Lamarr
+- Hedy Lamarr — Lamarr | Hedy Lamar
 - Grace Hopper — Hopper
 - Wilhelm Röntgen — Wilhelm Roentgen | Roentgen | Röntgen
 - Michael Faraday — Faraday
@@ -70,7 +70,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Philo Farnsworth — Farnsworth
 - Percy Spencer — Spencer
 - Willis Carrier — Carrier
-- King Camp Gillette — Gillette
+- King Camp Gillette — Gillette | King C. Gillette | King Gillette
 - Levi Strauss — Strauss
 - Charles Goodyear — Goodyear
 - John Boyd Dunlop — Dunlop
@@ -79,8 +79,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Joseph-Marie Jacquard — Jacquard
 - Louis Daguerre — Daguerre
 - Nicéphore Niépce
-- Niepce
-- William Fox Talbot — Fox Talbot
+- Niepce — Joseph-Nicéphore Niépce
+- William Fox Talbot — Fox Talbot | William Henry Fox Talbot
 - George Eastman — Eastman
 - Lumière brothers — Lumière | Auguste Lumière | Louis Lumière
 - Montgolfier brothers — Montgolfier | Montgolfiers
@@ -150,9 +150,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fred Hollows — Hollows
 - David Unaipon — Unaipon
 - Lawrence Hargrave — Hargrave
-- John Ridley — Ridley | Hugh Victor McKay | McKay | Sunshine Harvester
+- John Ridley — Ridley | Hugh Victor McKay | McKay | Sunshine Harvester | H.V. McKay
 - Alfred Traeger — Traeger | Pedal radio
-- Graeme Clark — Clark | Bionic ear | Cochlear implant
+- Graeme Clark — Clark | Bionic ear | Cochlear implant | Graham Clark
 - David Warren — Warren | Black box | Flight recorder
 - Lance Hill — Hills Hoist | Hill
 - Edward Hallstrom — Hallstrom
@@ -169,7 +169,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 3: known to fans (53)
 
-- Hermann Hollerith — Hollerith
+- Hermann Hollerith — Hollerith | Herman Hollerith
 - John Atanasoff
 - Konrad Zuse — Zuse
 - Tommy Flowers
@@ -211,7 +211,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cyrus McCormick — McCormick
 - John Deere — Deere
 - Joseph Glidden — Glidden
-- Christopher Sholes — Sholes
+- Christopher Sholes — Sholes | Christopher Latham Sholes
 - Ottmar Mergenthaler
 - Linn Boyd Benton
 - Nathaniel Wyeth
@@ -222,6 +222,151 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - John Wesley Hyatt
 - Fritz Haber — Haber
 - Carl Bosch
+
+### Tier 4: obscure (142)
+
+- Nicolaus Otto — Otto
+- Wilhelm Maybach — Maybach
+- Ferdinand Porsche
+- André Michelin — Michelin brothers
+- Elisha Gray
+- Antonio Meucci — Meucci
+- Vladimir Zworykin — Zworykin
+- Heinrich Hertz
+- Federico Faggin
+- Ray Tomlinson
+- James Gosling
+- Guido van Rossum
+- John Napier — Napier
+- William Oughtred
+- Zacharias Janssen
+- Hans Lippershey — Lippershey
+- Matthew Boulton
+- Jethro Tull
+- George Westinghouse — Westinghouse
+- Werner von Siemens — Siemens
+- Frank Sprague
+- Sarah Boone
+- Ruth Wakefield
+- Katharine Blodgett
+- Valerie Thomas
+- Shirley Ann Jackson
+- Martha Coston
+- Beulah Louise Henry
+- Joy Mangano
+- Sara Blakely
+- Mary Phelps Jacob — Caresse Crosby
+- Nancy Johnson
+- Melitta Bentz
+- Edwin Land
+- Steven Sasson
+- Eadweard Muybridge
+- Linus Yale — Yale
+- Whitcomb Judson
+- Gideon Sundback
+- George de Mestral — De Mestral
+- Clarence Birdseye — Birdseye
+- Nicolas Appert
+- Peter Durand
+- Frederick McKinley Jones
+- Jacob Perkins
+- Carl von Linde
+- John Gorrie
+- Charles Kettering
+- Thomas Midgley
+- Earl Tupper — Tupper
+- Spencer Silver
+- Art Fry
+- Ermal Fraze
+- Jacob Schick
+- Bartolomeo Cristofori
+- Adolphe Sax — Sax
+- Leo Fender — Fender
+- Les Paul
+- Robert Moog — Bob Moog | Moog
+- Masaru Ibuka
+- Shuji Nakamura
+- Nick Holonyak
+- Theodore Maiman
+- Charles Townes
+- Arthur Schawlow
+- Gordon Gould
+- Ernst Ruska
+- Godfrey Hounsfield
+- Raymond Damadian
+- Paul Lauterbur
+- Wilson Greatbatch
+- Rune Elmqvist
+- Fiona Wood
+- John Lysaght
+- James Harrison
+- Ted Bullock
+- Frederick York Wolseley — Wolseley
+- Juan de la Cierva
+- Hans von Ohain
+- Konstantin Tsiolkovsky — Tsiolkovsky
+- Sergei Korolev — Korolev
+- Christopher Cockerell — Cockerell
+- Barnes Wallis — Wallis
+- Robert Watson-Watt — Watson-Watt
+- Otto Lilienthal — Lilienthal
+- George Cayley — Cayley
+- Alberto Santos-Dumont — Santos-Dumont
+- Ferdinand von Zeppelin — Zeppelin
+- Glenn Curtiss
+- Gustave Whitehead
+- Richard Pearse
+- Hiram Percy Maxim
+- Oliver Evans
+- Charles Parsons
+- Gustaf de Laval
+- Lester Pelton
+- Benoît Fourneyron
+- Galileo Ferraris
+- Hippolyte Fontaine
+- Zénobe Gramme
+- William Sturgeon
+- Joseph Henry
+- Georg Ohm — Ohm
+- André-Marie Ampère — Ampere
+- Charles Wheatstone — Wheatstone
+- William Fothergill Cooke
+- Claude Chappe
+- Émile Baudot — Baudot
+- Richard March Hoe
+- Friedrich Koenig
+- Alois Senefelder — Senefelder
+- Chester Carlson
+- Taqi al-Din
+- Ernő Rubik — Rubik
+- Ralph Baer
+- Nolan Bushnell
+- Alexey Pajitnov
+- Dean Kamen
+- Shawn Fanning
+- Larry Page
+- Sergey Brin
+- Frank Epperson
+- Chester Greenwood
+- Alexander Miles
+- Edwin Budding
+- Hubert Cecil Booth
+- Murray Spangler
+- William Hoover
+- Joseph Gayetty
+- Seth Wheeler
+- Sylvan Goldman
+- John Pemberton
+- Caleb Bradham
+- Will Keith Kellogg — Kellogg
+- John Harvey Kellogg
+- Charles Strite
+- Otto Rohwedder
+- George Crum
+- Walter Morrison
+- James Naismith
+- William Painter
+- Ted Hoff
 
 ### Tier 6: rare jackpots (2)
 

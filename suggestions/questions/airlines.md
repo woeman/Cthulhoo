@@ -6,7 +6,7 @@ Rules: Any airline that carries or once carried passengers or cargo, from any co
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (863 answers)
+## Accepted now (883 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - American Airlines — American | AA | American Air | American Airlines Cargo | American Airways
 - Delta — Delta Air Lines | Delta Connection | Delta Cargo | Delta Airways | Delta Air | Dela | Delat
 - United — United Airlines | United Express | United Airlines Cargo | United Airways | United Air
-- Qantas — Qantas Airways | Qantas Airlines | Qantas Empire Airways | Qantas Air
+- Qantas — Qantas Airways | Qantas Airlines | Qantas Empire Airways | Qantas Air | Quantus | Qantis | Quantis | Kantas | Qantas Freight | Quantas
 
 ### Tier 2: common (44)
 
@@ -50,7 +50,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - ANA — All Nippon Airways | All Nippon | ANA Airlines | ANA Air | ANA Airways
 - Thai Airways — Thai | Thai Airways International | Thai Airlines | Thai Air
 - Malaysia Airlines — MAS | Malaysian Airlines | Malaysian Airline System | Malaysia Airways
-- Air New Zealand — Air NZ | Tasman Empire Airways | Tasman Empire Airways Limited | Air New Zealand Link
+- Air New Zealand — Air NZ | Tasman Empire Airways | Tasman Empire Airways Limited | Air New Zealand Link | TEAL
 - Virgin Australia — Virgin Blue | Virgin Australia Regional Airlines | V Australia | Pacific Blue | Virgin Australia Airlines | Virgin Australia Airways
 - Pan Am — Pan American | Pan American World Airways | Pan American Airways | Pan American Airlines | Pan Am Airlines | Pan Am Airways | Pan Am Air
 - TWA — Trans World Airlines | Transcontinental & Western Air | TWA Airlines | TWA Air | TWA Airways
@@ -173,7 +173,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - UPS Airlines — UPS | UPS Air | United Parcel Service | UPS Air Cargo
 - DHL — DHL Aviation | DHL Air | European Air Transport | DHL Airways | DHL Air UK | DHL Airlines
 - Ansett — Ansett Australia | Ansett Airlines | Ansett Airways | Ansett Air
-- Fiji Airways — Air Pacific | Fiji Link | Fiji Airlines
+- Fiji Airways — Air Pacific | Fiji Link | Fiji Airlines | Pacific Sun
 - Rex — Regional Express | Rex Airlines
 - Air Arabia — Air Arabia Abu Dhabi | Air Arabia Egypt | Air Arabia Maroc
 - flydubai — flydubai Airlines | flydubai Airways | flydubai Air
@@ -333,7 +333,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bonza — Bonza Airlines | Bonza Airways | Bonza Air
 - Australian Airlines — Trans Australia Airlines | TAA | Australian Airways | Australian Air
 - Tigerair Australia — Tigerair Australia Airlines | Tigerair Australia Airways
-- Air Niugini
+- Air Niugini — Air New Guinea
 - Air Vanuatu
 - Air Tahiti Nui
 - Aircalin — Air Calédonie International
@@ -363,7 +363,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Transaero — Transaero Airlines | Transaero Airways | Transaero Air
 - TACA — TACA Airlines | Grupo TACA | TACA Airways | TACA Air
 
-### Tier 5: expert (519)
+### Tier 5: expert (539)
 
 - Air One
 - Meridiana — Air Italy | Meridiana fly | Alisarda | Meridiana Airlines | Meridiana Airways | Meridiana Air
@@ -860,23 +860,23 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Malaysia-Singapore Airlines — Malaysia-Singapore Airways | Malaysia-Singapore Air
 - Air Siam
 - Hong Kong Airways
-- NAC — National Airways Corporation | NAC Airlines
+- NAC — National Airways Corporation | NAC Airlines | New Zealand National Airways Corporation
 - Mount Cook Airline — Mount Cook
 - Ansett New Zealand — Ansett New Zealand Airlines | Ansett New Zealand Airways | Ansett New Zealand Air
 - Origin Pacific Airways — Origin Pacific Airlines | Origin Pacific Air
 - Freedom Air — Freedom Airlines | Freedom Airways
 - Air Nelson
-- Kendell Airlines — Kendell Airways | Kendell Air
-- Hazelton Airlines — Hazelton Airways | Hazelton Air
+- Kendell Airlines — Kendell Airways | Kendell Air | Kendell
+- Hazelton Airlines — Hazelton Airways | Hazelton Air | Hazelton
 - OzJet — OzJet Airlines | OzJet Airways | OzJet Air
 - Australian National Airways — Australian National Airlines | Australian National Air
-- MacRobertson Miller Airlines — MacRobertson Miller Airways | MacRobertson Miller Air
-- Connellan Airways — Connellan Airlines | Connellan Air
+- MacRobertson Miller Airlines — MacRobertson Miller Airways | MacRobertson Miller Air | MMA | MacRobertson Miller
+- Connellan Airways — Connellan Airlines | Connellan Air | Connair
 - Skytrans — Skytrans Airlines | Skytrans Airways | Skytrans Air
 - Network Aviation — Network Aviation Airlines | Network Aviation Airways | Network Aviation Air
 - Link Airways — Link Airlines | Link Air
 - Fly Corporate — Fly Corporate Airlines | Fly Corporate Airways | Fly Corporate Air
-- Air Fiji
+- Air Fiji — Fiji Air
 - PNG Air — PNG Airlines
 - Air Marshall Islands
 - Air Calédonie
@@ -884,6 +884,26 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Virgin Nigeria — Virgin Nigeria Airlines | Virgin Nigeria Airways | Virgin Nigeria Air
 - Virgin Samoa — Polynesian Blue | Virgin Samoa Airlines | Virgin Samoa Airways | Virgin Samoa Air
 - DELAG — Deutsche Luftschiffahrts-AG | DELAG Airlines | DELAG Airways | DELAG Air
+- Sharp Airlines
+- Hinterland Aviation
+- Butler Air Transport
+- Airlines of New South Wales
+- Eastern Australia Airlines
+- Sunstate Airlines
+- Southern Australia Airlines
+- Norfolk Air
+- Originair
+- Barrier Air
+- Stewart Island Flights
+- Golden Bay Air
+- Air2there
+- Air Safaris
+- Talofa Airways
+- Air Australia — Strategic Airlines
+- Air Queensland — Bush Pilots Airways
+- National Jet Systems — Cobham Aviation | Cobham Aviation Services | National Jet
+- Toll Aviation — Toll Priority
+- Pel-Air
 
 ### Tier 6: rare jackpots (3)
 
@@ -891,18 +911,19 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Air Koryo — Air Koryo North Korea
 - St. Petersburg–Tampa Airboat Line — Airboat Line | Tampa Airboat Line
 
-## Refused on purpose (11)
+## Refused on purpose (12)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Airline | Airlines | Budget airline | Low-cost airline | Flag carrier | Charter flights — "Which airline? The deep wants its name."
+- Airline | Airlines | Budget airline | Low-cost airline | Flag carrier | Charter flights | Flight — "Which airline? The deep wants its name."
 - Boeing | Airbus | Embraer | Bombardier | Lockheed | Lockheed Martin | McDonnell Douglas | Douglas | Cessna | Learjet | Gulfstream | de Havilland | ATR | Sukhoi | Tupolev | Ilyushin | Fokker | Rolls-Royce | Piper | Beechcraft | Dassault | Antonov Design Bureau — "An aircraft maker, not an airline."
 - Concorde | Jumbo jet | Boeing 747 | Airbus A380 | Dreamliner — "An aircraft, flown by British Airways and Air France."
 - Heathrow | Gatwick | Stansted | Luton | JFK | LAX | O'Hare | Changi | Schiphol | Charles de Gaulle | Dubai International | Heathrow Airport | Manchester Airport — "An airport, not an airline."
 - Star Alliance | Oneworld | SkyTeam — "An alliance of airlines. Name one of its members."
 - IAG | International Airlines Group | Air France-KLM | Lufthansa Group | Virgin Group — "A holding group. Name one of its airlines."
-- Skyscanner | Expedia | Booking.com | Trailfinders | lastminute.com | Kayak | Trivago | Google Flights — "A booking site, not an airline."
-- RAF | Royal Air Force | US Air Force | Luftwaffe | Red Arrows | Air Force One — "Military flying, not an airline."
+- Skyscanner | Expedia | Booking.com | Trailfinders | lastminute.com | Kayak | Trivago | Google Flights | Flight Centre | Wotif — "A booking site, not an airline."
+- RAF | Royal Air Force | US Air Force | Luftwaffe | Red Arrows | Air Force One | Royal Australian Air Force | RNZAF | Royal New Zealand Air Force — "Military flying, not an airline."
 - Oceanic Airlines | Oceanic | Ajira Airways — "Fictional: it flies only in films and on television, Lost among them."
 - Virgin Galactic — "A space-tourism company, not an airline."
 - National Express — "A coach company. It keeps to the roads."
+- Royal Flying Doctor Service | Flying Doctor | Flying Doctors | RFDS — "An air ambulance, and an Australian treasure, but not an airline."

@@ -4,9 +4,9 @@ category: language
 flavor: KPIs, ROI and a meeting about the meeting. The deep has only one acronym: RIP.
 rules: Any acronym or abbreviation common in business, work, finance or the office, by its letters or what they stand for.
 ---
-1 CEO | Chief Executive Officer
-1 ASAP | As soon as possible
-1 HR | Human resources
+1 CEO | Chief Executive Officer | Chief exec | Chief executive
+1 ASAP | As soon as possible | As soon as possible please
+1 HR | Human resources | Human Resources department | People and culture
 1 GST | Goods and services tax
 1 Ltd | Limited
 1 Pty Ltd | Pty | Proprietary limited
@@ -19,7 +19,7 @@ rules: Any acronym or abbreviation common in business, work, finance or the offi
 2 ROI | Return on investment
 2 B2B | Business to business
 2 B2C | Business to consumer
-2 IPO | Initial public offering
+2 IPO | Initial public offering | Float | Initial public offer
 2 GDP | Gross domestic product
 2 VAT | Value added tax
 2 ABN | Australian Business Number
@@ -30,40 +30,40 @@ rules: Any acronym or abbreviation common in business, work, finance or the offi
 2 ASIC | Australian Securities and Investments Commission
 2 ACCC
 2 EOFY | End of financial year
-2 EOD | End of day
+2 EOD | End of day | End of business
 2 COB | Close of business
-2 OOO | Out of office
+2 OOO | Out of office | OOTO | Out of the office
 2 FYI | For your information
 2 TBC | To be confirmed
 2 TBA | To be announced
-2 ETA | Estimated time of arrival
-2 RSVP
+2 ETA | Estimated time of arrival | Expected time of arrival
+2 RSVP | Répondez s'il vous plaît | Please reply
 2 AGM | Annual general meeting
 2 PR | Public relations
 2 IT | Information technology
 3 R&D | Research and development
-3 P&L | Profit and loss
-3 EBITDA
-3 EBIT
+3 P&L | Profit and loss | Profit and loss statement | PnL
+3 EBITDA | Earnings before interest, taxes, depreciation and amortisation | Earnings before interest tax depreciation and amortization
+3 EBIT | Earnings before interest and tax | Earnings before interest and taxes
 3 EPS | Earnings per share
 3 P/E | PE ratio | Price to earnings
 3 NPV | Net present value
 3 IRR | Internal rate of return
-3 CAGR
-3 YoY | Year on year
+3 CAGR | Compound annual growth rate
+3 YoY | Year on year | Y/Y | Year over year
 3 QoQ | Quarter on quarter
 3 YTD | Year to date
-3 MTD
+3 MTD | Month to date
 3 FY | Financial year
 3+ Q1 | Q2 | Q3 | Q4
-3 SWOT | SWOT analysis
-3 SMART | SMART goals
+3 SWOT | SWOT analysis | Strengths weaknesses opportunities threats
+3 SMART | SMART goals | Specific measurable achievable relevant time-bound
 3 OKR | OKRs | Objectives and key results
 3 USP | Unique selling point | Unique selling proposition
 3 CRM | Customer relationship management
 3 ERP | Enterprise resource planning
 3 SaaS | Software as a service
-3 SME | SMEs | Small and medium enterprises
+3 SME | SMEs | Small and medium enterprises | Small to medium enterprise | Small and medium-sized enterprises | SMB | Small and medium business
 3 MVP | Minimum viable product
 3 SEO | Search engine optimisation
 3 PPC | Pay per click
@@ -79,15 +79,15 @@ rules: Any acronym or abbreviation common in business, work, finance or the offi
 3+ AR / Accounts receivable | AP / Accounts payable
 3+ GAAP | IFRS
 3+ CPA | CA / Chartered accountant
-3 MBA
-3 WFH | Work from home
+3 MBA | Master of Business Administration
+3 WFH | Work from home | Working from home
 3 PTO | Paid time off
 3 KYC | Know your customer
 3 AML | Anti-money laundering
-3 FMCG | Fast-moving consumer goods
+3 FMCG | Fast-moving consumer goods | CPG | Consumer packaged goods
 3 M&A | Mergers and acquisitions
 3 LBO | Leveraged buyout
-3 VC | Venture capital
+3 VC | Venture capital | Venture capitalist
 3 PE | Private equity
 3 AUM | Assets under management
 3+ NFP / Not for profit | NGO
@@ -108,12 +108,17 @@ rules: Any acronym or abbreviation common in business, work, finance or the offi
 4 BYOD | Bring your own device
 4 SOP | Standard operating procedure
 4 SKU | Stock keeping unit
-4 RRP | Recommended retail price
+4 RRP | Recommended retail price | Recommended retail
 4 POS | Point of sale
-4 EFTPOS
+4 EFTPOS | Electronic funds transfer at point of sale
 4 BNPL | Buy now pay later
 4+ LTV / Lifetime value | CAC / Customer acquisition cost
 4 NPS | Net promoter score
 4+ ARR | MRR
 6 Quango | QUANGO :: A quasi-autonomous non-governmental organisation: a body paid for by government but run at arm's length. The word was coined in the 1960s.
 x Acronym | Abbreviation | Business | Office | Meeting | Email :: Which one? The deep wants the letters.
+# Widened 29 Nov 2026
+3+ CIO / Chief Information Officer | CISO / Chief Information Security Officer | CPO / Chief Product Officer / Chief People Officer | CRO / Chief Revenue Officer / Chief Risk Officer | CHRO / Chief Human Resources Officer | CCO / Chief Commercial Officer / Chief Customer Officer | CDO / Chief Data Officer / Chief Digital Officer | CAO | CSO / Chief Strategy Officer | CXO / C-suite / C-level | GM / General manager / Gross margin | MD / Managing director | VP / Vice president | SVP / EVP | PA / Personal assistant | EA / Executive assistant | PM / Project manager / Product manager | BA / Business analyst | QA / Quality assurance / Q and A | QC / Quality control | PMO / Project management office | OD / Organisational development | L&D / Learning and development | IR / Investor relations / Industrial relations | IP / Intellectual property | T&C / T&Cs / Terms and conditions | ToS / Terms of service | EULA | GDPR | SOX / Sarbanes-Oxley | FCA | SEC | ACMA | APRA | AUSTRAC | FWC / Fair Work Commission | EEO / Equal employment opportunity | DEI / D&I / Diversity, equity and inclusion | EAP / Employee assistance program | EBA / Enterprise bargaining agreement | KRA / Key result area | JD / Job description | CV / Curriculum vitae | ATS / Applicant tracking system | OTE / On-target earnings | FTE / Full-time equivalent | PT / Part-time | FT / Full-time | TOIL / Time off in lieu | AL / Annual leave | LSL / Long service leave | SL / Sick leave | PPL / Paid parental leave | RDO / Rostered day off | Super / Superannuation | SG / Superannuation guarantee | 401(k) / 401k | IRA | ESOP / Employee share ownership plan | RSU / RSUs / Restricted stock units | LTI / Long-term incentive | STI / Short-term incentive
+3+ BAU / Business as usual | EOW / End of week | EOM / End of month | EOQ / End of quarter | EOY / End of year | ICYMI / In case you missed it | AFAIK / As far as I know | IMO / IMHO / In my opinion | FWIW / For what it's worth | NB / Nota bene | PS / Postscript | CC / Carbon copy | BCC / Blind carbon copy | FW / FWD / Forward | RE / Regarding | Attn / Attention | TBD / To be determined | TBH | N/A / Not applicable | NRN / No reply needed | NNTR / No need to reply | WFO / Work from office | RTO / Return to office | PIP / Performance improvement plan | 1:1 / One-on-one / 1-on-1 | QBR / Quarterly business review | AOP / Annual operating plan | MOM / Minutes of meeting | DM / Direct message | IM / Instant message | VPN | VoIP | HRIS | LMS / Learning management system | POC / Proof of concept / Point of contact | SOW / Statement of work | MSA / Master service agreement | LOI / Letter of intent | HOA / Heads of agreement | RFI / Request for information | EOI / Expression of interest | BAFO / Best and final offer | T&M / Time and materials | FOB / Free on board | CIF / Cost insurance and freight | DDP / Delivered duty paid | EXW / Ex works | Incoterms | 3PL / Third-party logistics | JIT / Just in time | MRP / Material requirements planning | MOQ / Minimum order quantity | RMA / Return merchandise authorisation | WMS / Warehouse management system | EDI / Electronic data interchange | GTIN | UPC / Universal Product Code | EAN / Barcode | RFID | OEM / Original equipment manufacturer | ODM | VAR / Value-added reseller | DTC / D2C / Direct to consumer | C2C / Consumer to consumer | B2G / Business to government | G2B | P2P / Peer to peer | O2O
+3+ GP / Gross profit | NP / Net profit | NOI | OPEX / Opex / Operating expenditure / Operating expenses | CAPEX / Capex / Capital expenditure | D&A / Depreciation and amortisation | SG&A / Selling, general and administrative | WACC / Weighted average cost of capital | ROE / Return on equity | ROA / Return on assets | ROCE / Return on capital employed | ROIC / Return on invested capital | ROS / Return on sales | EVA / Economic value added | FCF / Free cash flow | DCF / Discounted cash flow | EV / Enterprise value | EV/EBITDA | P/B / Price to book | PEG / PEG ratio | DPS / Dividends per share | DRP / Dividend reinvestment plan | NAV / Net asset value | NTA / Net tangible assets | MOIC | TSR / Total shareholder return | LTM / TTM / Trailing twelve months | H1 / H2 / First half / Second half | 1H / 2H | FY24 / FY25 | CY / Calendar year | PCP / Prior corresponding period | BPS / Basis points / bps | LIBOR | BBSW | SOFR | FX / Forex / Foreign exchange | ETF / Exchange-traded fund | REIT / Real estate investment trust | LIC / Listed investment company | ASX 200 / ASX200 | S&P 500 / S&P | NYSE | NASDAQ / Nasdaq | FTSE / FTSE 100 | DJIA / Dow Jones / The Dow | LSE | NZX | HKEX | SGX | TSX | OTC / Over the counter | HFT / High-frequency trading | SRI / Socially responsible investing | SPAC | SPV / Special purpose vehicle | LLC / Limited liability company | LLP / Limited liability partnership | PLC / Public limited company | GmbH | AG | SA / S.A. | BV / B.V. | NV / N.V. | AB | Oy | KK / Kabushiki kaisha | Pte Ltd / Pte | Sdn Bhd | Corp / Corporation | Co / Company | Bros / Brothers | NL / No liability | ARBN | IAS | AASB | FASB | IFRS 16 | XBRL | CPA Australia | ACCA / CIMA | CFA / Chartered Financial Analyst | CA ANZ | FRM | CFP / Certified Financial Planner | AFSL / Australian Financial Services Licence | PDS / Product disclosure statement | FSG | SOA / Statement of advice | ABR / Australian Business Register | BSB | IBAN | SWIFT / SWIFT code / BIC | ACH | EFT / Electronic funds transfer | BPAY | NPP / PayID / Osko
+3+~ OMG | BRB / Be right back | TTYL | IDK / I don't know | SMH | IRL / In real life | YOLO | TGIF / Thank God it's Friday | AFK / Away from keyboard | NSFW / Not safe for work | OOTD | AKA / Also known as | ETC / Etc / Et cetera | IE / i.e. | EG / e.g. | VIP / Very important person | PhD | DOB / Date of birth | ID | PIN / PIN number | ATM / ATM machine | FAQ / FAQs / Frequently asked questions | AI / Artificial intelligence | API | URL | IoT / Internet of things | UX / User experience | UI / User interface :: Not strictly business, but it lives in every office inbox. The deep allows it.

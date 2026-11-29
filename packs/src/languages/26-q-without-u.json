@@ -86,6 +86,9 @@
   },
   {
    "answer": "Nasdaq",
+   "aliases": [
+    "Nasdaq Composite"
+   ],
    "tier": 2
   },
   {
@@ -254,7 +257,8 @@
   {
    "answer": "Faqir",
    "aliases": [
-    "Faqirs"
+    "Faqirs",
+    "Faqeer"
    ],
    "tier": 3
   },
@@ -548,7 +552,8 @@
   {
    "answer": "Qanun",
    "aliases": [
-    "Qanuns"
+    "Qanuns",
+    "Qanoon"
    ],
    "tier": 4
   },
@@ -1519,6 +1524,118 @@
    "tier": 5
   },
   {
+   "answer": "Qobuz",
+   "tier": 5
+  },
+  {
+   "answer": "Qwant",
+   "tier": 5
+  },
+  {
+   "answer": "Qiddiya",
+   "tier": 5
+  },
+  {
+   "answer": "Zhaoqing",
+   "tier": 5
+  },
+  {
+   "answer": "Tianqi",
+   "tier": 5
+  },
+  {
+   "answer": "Qarun",
+   "tier": 5
+  },
+  {
+   "answer": "Qamani'tuaq",
+   "tier": 5
+  },
+  {
+   "answer": "Siq",
+   "tier": 5
+  },
+  {
+   "answer": "Qasr",
+   "tier": 5
+  },
+  {
+   "answer": "Qasigiannguit",
+   "tier": 5
+  },
+  {
+   "answer": "Qallunaat",
+   "tier": 5
+  },
+  {
+   "answer": "Qiviuq",
+   "tier": 5
+  },
+  {
+   "answer": "Nanuq",
+   "tier": 5
+  },
+  {
+   "answer": "Aqsarniit",
+   "tier": 5
+  },
+  {
+   "answer": "Qilaut",
+   "tier": 5
+  },
+  {
+   "answer": "Qaujimajatuqangit",
+   "tier": 5
+  },
+  {
+   "answer": "Mi'kmaq",
+   "tier": 5
+  },
+  {
+   "answer": "Halaqa",
+   "tier": 5
+  },
+  {
+   "answer": "Rizq",
+   "tier": 5
+  },
+  {
+   "answer": "Burqini",
+   "tier": 5
+  },
+  {
+   "answer": "Qandahar",
+   "tier": 5
+  },
+  {
+   "answer": "Qadiri",
+   "tier": 5
+  },
+  {
+   "answer": "Qeej",
+   "tier": 5
+  },
+  {
+   "answer": "Iraq War",
+   "tier": 5
+  },
+  {
+   "answer": "Qian",
+   "tier": 5
+  },
+  {
+   "answer": "Qiang",
+   "tier": 5
+  },
+  {
+   "answer": "Qinzhou",
+   "tier": 5
+  },
+  {
+   "answer": "Qianjiang",
+   "tier": 5
+  },
+  {
    "answer": "Qinghaosu",
    "aliases": [
     "Qinghaosus"
@@ -1609,7 +1726,18 @@
     "Al-Quaida",
     "Quatari",
     "Iraquis",
-    "Niquab"
+    "Niquab",
+    "Quantum",
+    "Quraysh",
+    "Queensland",
+    "Brusque",
+    "Physique",
+    "Squash",
+    "Sequin",
+    "Request",
+    "Aqua",
+    "Qunu",
+    "Qusayr"
    ],
    "reason": "There's a U right after the Q."
   },
@@ -1632,7 +1760,16 @@
     "Gaddafi",
     "Chungking",
     "Peking",
-    "Koran"
+    "Koran",
+    "Tarik",
+    "Kandahar",
+    "Burkini",
+    "Kaph",
+    "Xhosa",
+    "Nunavut",
+    "Inuktitut",
+    "Inuksuk",
+    "Inukshuk"
    ],
    "reason": "No Q in that spelling."
   },
@@ -1660,7 +1797,8 @@
     "IQ",
     "FAQ",
     "Q&A",
-    "SQL"
+    "SQL",
+    "QLD"
    ],
    "reason": "An abbreviation, so the deep won't take it."
   }

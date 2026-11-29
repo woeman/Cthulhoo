@@ -6,66 +6,66 @@ Rules: Any geometric shape, flat or solid, curve or polyhedron, in any number of
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (375 answers)
+## Accepted now (399 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (15)
 
-- Circle
+- Circle — Circular
 - Square — Regular quadrilateral
-- Rectangle — Oblong
+- Rectangle — Oblong | Rectangular
 - Oval — Oval shape
-- Cube — Hexahedron | Regular hexahedron | D6
-- Sphere — Ball | Globe | Orb
-- Pyramid
-- Cylinder — Circular cylinder | Right circular cylinder
-- Cone — Circular cone | Right circular cone
+- Cube — Hexahedron | Regular hexahedron | D6 | Cubic | Cubical | Dice | Die | Cube dice | Rubik's cube
+- Sphere — Ball | Globe | Orb | Spherical
+- Pyramid — Pyramidal
+- Cylinder — Circular cylinder | Right circular cylinder | Cylindrical
+- Cone — Circular cone | Right circular cone | Conical
 - Star — Star shape | Four-pointed star
-- Heart — Love heart | Heart shape
-- Triangle — Trigon | 3-gon
-- Pentagon — 5-gon
-- Hexagon — 6-gon
-- Octagon — 8-gon
+- Heart — Love heart | Heart shape | Heart-shaped
+- Triangle — Trigon | 3-gon | Triangular
+- Pentagon — 5-gon | Regular pentagon | Pentagonal
+- Hexagon — 6-gon | Regular hexagon | Hexagonal
+- Octagon — 8-gon | Regular octagon | Octagonal
 
 ### Tier 2: common (30)
 
 - Rhombus — Diamond | Rhomb
-- Ellipse
+- Ellipse — Elliptical | Elliptic
 - Parallelogram — Rhomboid
-- Trapezium — Trapezoid
+- Trapezium — Trapezoid | Trapezia | Trapezoidal
 - Kite — Deltoid
-- Semicircle — Half circle | Half moon
-- Crescent — Crescent moon
-- Polygon — Regular polygon | Irregular polygon | N-gon
+- Semicircle — Half circle | Half moon | Semicircular
+- Crescent — Crescent moon | Moon | Moon shape
+- Polygon — Regular polygon | Irregular polygon | N-gon | Equilateral polygon | Concave polygon | Convex polygon | Simple polygon | Complex polygon | Self-intersecting polygon | Polygonal
 - Cuboid — Rectangular prism | Rectangular box | Box | Rectangular cuboid | Rectangular solid
-- Prism
-- Tetrahedron — Triangular pyramid | D4 | Triangle-based pyramid | Triangular-based pyramid
-- Octahedron — D8 | Square bipyramid | Square dipyramid | Triangular antiprism
-- Dodecahedron — D12
-- Icosahedron — D20
-- Torus — Doughnut | Donut | Ring torus | Horn torus | Spindle torus
-- Hemisphere
+- Prism — Prismatic
+- Tetrahedron — Triangular pyramid | D4 | Triangle-based pyramid | Triangular-based pyramid | Tetrahedra | Tetrahedral | Pyraminx
+- Octahedron — D8 | Square bipyramid | Square dipyramid | Triangular antiprism | Octahedra | Octahedral
+- Dodecahedron — D12 | Dodecahedra | Dodecahedral | Megaminx
+- Icosahedron — D20 | Icosahedra | Icosahedral
+- Torus — Doughnut | Donut | Ring torus | Horn torus | Spindle torus | Tori | Toroidal
+- Hemisphere — Half sphere | Half a sphere | Dome
 - Triangular prism
-- Pentagram — Pentangle | Five-pointed star
+- Pentagram — Pentangle | Five-pointed star | Pentacle | Star pentagon
 - Spiral
 - Cross — Plus | Plus sign
-- Equilateral triangle — Equilateral | Equiangular triangle
+- Equilateral triangle — Equilateral | Equiangular triangle | Regular triangle
 - Isosceles triangle — Isosceles
 - Scalene triangle — Scalene
 - Right-angled triangle — Right triangle | Right angle triangle
 - Polyhedron — Polyhedra
-- Quadrilateral — Quadrangle | Tetragon | 4-gon
-- Heptagon — Septagon | 7-gon
-- Nonagon — Enneagon | 9-gon
-- Decagon — 10-gon
-- Dodecagon — 12-gon
+- Quadrilateral — Quadrangle | Tetragon | 4-gon | Concave quadrilateral | Convex quadrilateral
+- Heptagon — Septagon | 7-gon | Regular heptagon | Heptagonal
+- Nonagon — Enneagon | 9-gon | Nonogon
+- Decagon — 10-gon | Regular decagon | Decagonal
+- Dodecagon — 12-gon | Duodecagon | Regular dodecagon
 
 ### Tier 3: known to fans (49)
 
-- Parabola
+- Parabola — Parabolic
 - Hyperbola
-- Helix
+- Helix — Helices | Helical | Spring | Coil
 - Lemniscate — Lemniscate of Bernoulli | Infinity symbol | Infinity sign | Figure of eight | Figure eight
 - Cardioid
 - Annulus — Ring
@@ -74,7 +74,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Arrow
 - Chevron
 - Hexagram — Star of David | Six-pointed star
-- Frustum — Truncated cone | Truncated pyramid | Conical frustum
+- Frustum — Truncated cone | Truncated pyramid | Conical frustum | Frusta
 - Parallelepiped
 - Ellipsoid
 - Spheroid — Oblate spheroid | Prolate spheroid
@@ -84,36 +84,36 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Square pyramid — Square-based pyramid
 - Möbius strip — Möbius band | Moebius strip | Mobius loop
 - Klein bottle
-- Tesseract — Hypercube | 8-cell | Octachoron
-- Truncated icosahedron — Buckyball | Football shape | Soccer ball | Soccer ball shape
+- Tesseract — Hypercube | 8-cell | Octachoron | 4D cube | Four-dimensional cube
+- Truncated icosahedron — Buckyball | Football shape | Soccer ball | Soccer ball shape | Football | Buckminsterfullerene
 - Rhombic dodecahedron
 - Cuboctahedron
 - Icosidodecahedron
 - Squircle
 - Reuleaux triangle
 - Quadrant — Quarter circle
-- Teardrop — Raindrop | Droplet
+- Teardrop — Raindrop | Droplet | Drop | Drop shape
 - Obtuse triangle — Obtuse-angled triangle
 - Acute triangle — Acute-angled triangle
-- Koch snowflake — Koch curve | Von Koch snowflake
+- Koch snowflake — Koch curve | Von Koch snowflake | Snowflake
 - Sierpinski triangle — Sierpinski gasket
 - Cycloid — Brachistochrone | Tautochrone
 - Catenary
 - Logarithmic spiral
 - Golden spiral — Fibonacci spiral
-- Hendecagon — Undecagon | Endecagon | 11-gon
+- Hendecagon — Undecagon | Endecagon | 11-gon | Elevengon
 - Tridecagon — Triskaidecagon | 13-gon
 - Icosagon — 20-gon
 - Chiliagon — 1000-gon
-- Wedge
+- Wedge — Triangular wedge
 - Line — Straight line | Line segment | Ray
-- Platonic solid — Platonic solids
+- Platonic solid — Platonic solids | Platonic
 - Mandelbrot set — Mandelbrot
 - Arc — Circular arc
-- Disc — Disk
+- Disc — Disk | Coin
 - Fractal
 
-### Tier 4: obscure (75)
+### Tier 4: obscure (76)
 
 - Deltoid curve — Tricuspoid
 - Astroid
@@ -127,8 +127,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Superellipse — Lamé curve
 - Stadium — Discorectangle | Obround | Pill shape | Pill
 - Capsule — Spherocylinder
-- Lune
-- Vesica piscis — Mandorla
+- Lune — Lunule
+- Vesica piscis — Mandorla | Vesica
 - Segment
 - Trefoil — Shamrock
 - Quatrefoil
@@ -162,12 +162,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hypersphere — Glome | 3-sphere
 - Simplex
 - Polytope
-- Apeirogon
+- Apeirogon — Infinite-gon | Infinigon | Infinity-gon
 - Decahedron
 - Polyomino
 - Tetromino
 - Pentomino
-- Sinusoid — Sine wave | Sine curve
+- Sinusoid — Sine wave | Sine curve | Wavy line | Wave
 - Penrose triangle — Impossible triangle | Tribar
 - Golden rectangle
 - Tetradecagon — Tetrakaidecagon | 14-gon
@@ -190,8 +190,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rounded rectangle — Rounded square
 - Double helix
 - Conic section — Conic
+- Many-sided polygon — 101-gon | 102-gon | 103-gon | 104-gon | 105-gon | 106-gon | 107-gon | 108-gon | 109-gon | 110-gon | 111-gon | 112-gon | 113-gon | 114-gon | 115-gon | 116-gon | 117-gon | 118-gon | 119-gon | 120-gon | 121-gon | 122-gon | 123-gon | 124-gon | 125-gon | 126-gon | 127-gon | 128-gon | 129-gon | 130-gon | 131-gon | 132-gon | 133-gon | 134-gon | 135-gon | 136-gon | 137-gon | 138-gon | 139-gon | 140-gon | 141-gon | 142-gon | 143-gon | 144-gon | 145-gon | 146-gon | 147-gon | 148-gon | 149-gon | 150-gon | 151-gon | 152-gon | 153-gon | 154-gon | 155-gon | 156-gon | 157-gon | 158-gon | 159-gon | 160-gon | 161-gon | 162-gon | 163-gon | 164-gon | 165-gon | 166-gon | 167-gon | 168-gon | 169-gon | 170-gon | 171-gon | 172-gon | 173-gon | 174-gon | 175-gon | 176-gon | 177-gon | 178-gon | 179-gon | 180-gon | 181-gon | 182-gon | 183-gon | 184-gon | 185-gon | 186-gon | 187-gon | 188-gon | 189-gon | 190-gon | 191-gon | 192-gon | 193-gon | 194-gon | 195-gon | 196-gon | 197-gon | 198-gon | 199-gon | 200-gon | 201-gon | 202-gon | 203-gon | 204-gon | 205-gon | 206-gon | 207-gon | 208-gon | 209-gon | 210-gon | 211-gon | 212-gon | 213-gon | 214-gon | 215-gon | 216-gon | 217-gon | 218-gon | 219-gon | 220-gon | 221-gon | 222-gon | 223-gon | 224-gon | 225-gon | 226-gon | 227-gon | 228-gon | 229-gon | 230-gon | 231-gon | 232-gon | 233-gon | 234-gon | 235-gon | 236-gon | 237-gon | 238-gon | 239-gon | 240-gon | 241-gon | 242-gon | 243-gon | 244-gon | 245-gon | 246-gon | 247-gon | 248-gon | 249-gon | 250-gon | 251-gon | 252-gon | 253-gon | 254-gon | 255-gon | 256-gon | 258-gon | 259-gon | 260-gon | 261-gon | 262-gon | 263-gon | 264-gon | 265-gon | 266-gon | 267-gon | 268-gon | 269-gon | 270-gon | 271-gon | 272-gon | 273-gon | 274-gon | 275-gon | 276-gon | 277-gon | 278-gon | 279-gon | 280-gon | 281-gon | 282-gon | 283-gon | 284-gon | 285-gon | 286-gon | 287-gon | 288-gon | 289-gon | 290-gon | 291-gon | 292-gon | 293-gon | 294-gon | 295-gon | 296-gon | 297-gon | 298-gon | 299-gon | 300-gon | 301-gon | 302-gon | 303-gon | 304-gon | 305-gon | 306-gon | 307-gon | 308-gon | 309-gon | 310-gon | 311-gon | 312-gon | 313-gon | 314-gon | 315-gon | 316-gon | 317-gon | 318-gon | 319-gon | 320-gon | 321-gon | 322-gon | 323-gon | 324-gon | 325-gon | 326-gon | 327-gon | 328-gon | 329-gon | 330-gon | 331-gon | 332-gon | 333-gon | 334-gon | 335-gon | 336-gon | 337-gon | 338-gon | 339-gon | 340-gon | 341-gon | 342-gon | 343-gon | 344-gon | 345-gon | 346-gon | 347-gon | 348-gon | 349-gon | 350-gon | 351-gon | 352-gon | 353-gon | 354-gon | 355-gon | 356-gon | 357-gon | 358-gon | 359-gon | 360-gon | 361-gon | 362-gon | 363-gon | 364-gon | 365-gon | 366-gon | 367-gon | 368-gon | 369-gon | 370-gon | 371-gon | 372-gon | 373-gon | 374-gon | 375-gon | 376-gon | 377-gon | 378-gon | 379-gon | 380-gon | 381-gon | 382-gon | 383-gon | 384-gon | 385-gon | 386-gon | 387-gon | 388-gon | 389-gon | 390-gon | 391-gon | 392-gon | 393-gon | 394-gon | 395-gon | 396-gon | 397-gon | 398-gon | 399-gon | 400-gon | 401-gon | 402-gon | 403-gon | 404-gon | 405-gon | 406-gon | 407-gon | 408-gon | 409-gon | 410-gon | 411-gon | 412-gon | 413-gon | 414-gon | 415-gon | 416-gon | 417-gon | 418-gon | 419-gon | 420-gon | 421-gon | 422-gon | 423-gon | 424-gon | 425-gon | 426-gon | 427-gon | 428-gon | 429-gon | 430-gon | 431-gon | 432-gon | 433-gon | 434-gon | 435-gon | 436-gon | 437-gon | 438-gon | 439-gon | 440-gon | 441-gon | 442-gon | 443-gon | 444-gon | 445-gon | 446-gon | 447-gon | 448-gon | 449-gon | 450-gon | 451-gon | 452-gon | 453-gon | 454-gon | 455-gon | 456-gon | 457-gon | 458-gon | 459-gon | 460-gon | 461-gon | 462-gon | 463-gon | 464-gon | 465-gon | 466-gon | 467-gon | 468-gon | 469-gon | 470-gon | 471-gon | 472-gon | 473-gon | 474-gon | 475-gon | 476-gon | 477-gon | 478-gon | 479-gon | 480-gon | 481-gon | 482-gon | 483-gon | 484-gon | 485-gon | 486-gon | 487-gon | 488-gon | 489-gon | 490-gon | 491-gon | 492-gon | 493-gon | 494-gon | 495-gon | 496-gon | 497-gon | 498-gon | 499-gon | 500-gon | 501-gon | 502-gon | 503-gon | 504-gon | 505-gon | 506-gon | 507-gon | 508-gon | 509-gon | 510-gon | 511-gon | 512-gon | 513-gon | 514-gon | 515-gon | 516-gon | 517-gon | 518-gon | 519-gon | 520-gon | 521-gon | 522-gon | 523-gon | 524-gon | 525-gon | 526-gon | 527-gon | 528-gon | 529-gon | 530-gon | 531-gon | 532-gon | 533-gon | 534-gon | 535-gon | 536-gon | 537-gon | 538-gon | 539-gon | 540-gon | 541-gon | 542-gon | 543-gon | 544-gon | 545-gon | 546-gon | 547-gon | 548-gon | 549-gon | 550-gon | 551-gon | 552-gon | 553-gon | 554-gon | 555-gon | 556-gon | 557-gon | 558-gon | 559-gon | 560-gon | 561-gon | 562-gon | 563-gon | 564-gon | 565-gon | 566-gon | 567-gon | 568-gon | 569-gon | 570-gon | 571-gon | 572-gon | 573-gon | 574-gon | 575-gon | 576-gon | 577-gon | 578-gon | 579-gon | 580-gon | 581-gon | 582-gon | 583-gon | 584-gon | 585-gon | 586-gon | 587-gon | 588-gon | 589-gon | 590-gon | 591-gon | 592-gon | 593-gon | 594-gon | 595-gon | 596-gon | 597-gon | 598-gon | 599-gon | 600-gon | 601-gon | 602-gon | 603-gon | 604-gon | 605-gon | 606-gon | 607-gon | 608-gon | 609-gon | 610-gon | 611-gon | 612-gon | 613-gon | 614-gon | 615-gon | 616-gon | 617-gon | 618-gon | 619-gon | 620-gon | 621-gon | 622-gon | 623-gon | 624-gon | 625-gon | 626-gon | 627-gon | 628-gon | 629-gon | 630-gon | 631-gon | 632-gon | 633-gon | 634-gon | 635-gon | 636-gon | 637-gon | 638-gon | 639-gon | 640-gon | 641-gon | 642-gon | 643-gon | 644-gon | 645-gon | 646-gon | 647-gon | 648-gon | 649-gon | 650-gon | 651-gon | 652-gon | 653-gon | 654-gon | 655-gon | 656-gon | 657-gon | 658-gon | 659-gon | 660-gon | 661-gon | 662-gon | 663-gon | 664-gon | 665-gon | 666-gon | 667-gon | 668-gon | 669-gon | 670-gon | 671-gon | 672-gon | 673-gon | 674-gon | 675-gon | 676-gon | 677-gon | 678-gon | 679-gon | 680-gon | 681-gon | 682-gon | 683-gon | 684-gon | 685-gon | 686-gon | 687-gon | 688-gon | 689-gon | 690-gon | 691-gon | 692-gon | 693-gon | 694-gon | 695-gon | 696-gon | 697-gon | 698-gon | 699-gon | 700-gon | 701-gon | 702-gon | 703-gon | 704-gon | 705-gon | 706-gon | 707-gon | 708-gon | 709-gon | 710-gon | 711-gon | 712-gon | 713-gon | 714-gon | 715-gon | 716-gon | 717-gon | 718-gon | 719-gon | 720-gon | 721-gon | 722-gon | 723-gon | 724-gon | 725-gon | 726-gon | 727-gon | 728-gon | 729-gon | 730-gon | 731-gon | 732-gon | 733-gon | 734-gon | 735-gon | 736-gon | 737-gon | 738-gon | 739-gon | 740-gon | 741-gon | 742-gon | 743-gon | 744-gon | 745-gon | 746-gon | 747-gon | 748-gon | 749-gon | 750-gon | 751-gon | 752-gon | 753-gon | 754-gon | 755-gon | 756-gon | 757-gon | 758-gon | 759-gon | 760-gon | 761-gon | 762-gon | 763-gon | 764-gon | 765-gon | 766-gon | 767-gon | 768-gon | 769-gon | 770-gon | 771-gon | 772-gon | 773-gon | 774-gon | 775-gon | 776-gon | 777-gon | 778-gon | 779-gon | 780-gon | 781-gon | 782-gon | 783-gon | 784-gon | 785-gon | 786-gon | 787-gon | 788-gon | 789-gon | 790-gon | 791-gon | 792-gon | 793-gon | 794-gon | 795-gon | 796-gon | 797-gon | 798-gon | 799-gon | 800-gon | 801-gon | 802-gon | 803-gon | 804-gon | 805-gon | 806-gon | 807-gon | 808-gon | 809-gon | 810-gon | 811-gon | 812-gon | 813-gon | 814-gon | 815-gon | 816-gon | 817-gon | 818-gon | 819-gon | 820-gon | 821-gon | 822-gon | 823-gon | 824-gon | 825-gon | 826-gon | 827-gon | 828-gon | 829-gon | 830-gon | 831-gon | 832-gon | 833-gon | 834-gon | 835-gon | 836-gon | 837-gon | 838-gon | 839-gon | 840-gon | 841-gon | 842-gon | 843-gon | 844-gon | 845-gon | 846-gon | 847-gon | 848-gon | 849-gon | 850-gon | 851-gon | 852-gon | 853-gon | 854-gon | 855-gon | 856-gon | 857-gon | 858-gon | 859-gon | 860-gon | 861-gon | 862-gon | 863-gon | 864-gon | 865-gon | 866-gon | 867-gon | 868-gon | 869-gon | 870-gon | 871-gon | 872-gon | 873-gon | 874-gon | 875-gon | 876-gon | 877-gon | 878-gon | 879-gon | 880-gon | 881-gon | 882-gon | 883-gon | 884-gon | 885-gon | 886-gon | 887-gon | 888-gon | 889-gon | 890-gon | 891-gon | 892-gon | 893-gon | 894-gon | 895-gon | 896-gon | 897-gon | 898-gon | 899-gon | 900-gon | 901-gon | 902-gon | 903-gon | 904-gon | 905-gon | 906-gon | 907-gon | 908-gon | 909-gon | 910-gon | 911-gon | 912-gon | 913-gon | 914-gon | 915-gon | 916-gon | 917-gon | 918-gon | 919-gon | 920-gon | 921-gon | 922-gon | 923-gon | 924-gon | 925-gon | 926-gon | 927-gon | 928-gon | 929-gon | 930-gon | 931-gon | 932-gon | 933-gon | 934-gon | 935-gon | 936-gon | 937-gon | 938-gon | 939-gon | 940-gon | 941-gon | 942-gon | 943-gon | 944-gon | 945-gon | 946-gon | 947-gon | 948-gon | 949-gon | 950-gon | 951-gon | 952-gon | 953-gon | 954-gon | 955-gon | 956-gon | 957-gon | 958-gon | 959-gon | 960-gon | 961-gon | 962-gon | 963-gon | 964-gon | 965-gon | 966-gon | 967-gon | 968-gon | 969-gon | 970-gon | 971-gon | 972-gon | 973-gon | 974-gon | 975-gon | 976-gon | 977-gon | 978-gon | 979-gon | 980-gon | 981-gon | 982-gon | 983-gon | 984-gon | 985-gon | 986-gon | 987-gon | 988-gon | 989-gon | 990-gon | 991-gon | 992-gon | 993-gon | 994-gon | 995-gon | 996-gon | 997-gon | 998-gon | 999-gon | 1024-gon | 2000-gon | 2048-gon | 4096-gon | 5000-gon | 9999-gon | 65536-gon | 100000-gon
 
-### Tier 5: expert (203)
+### Tier 5: expert (226)
 
 - Cissoid
 - Conchoid
@@ -244,7 +245,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Goldberg polyhedron
 - Szilassi polyhedron
 - Császár polyhedron
-- Hyperbolic paraboloid — Saddle | Saddle surface
+- Hyperbolic paraboloid — Saddle | Saddle surface | Pringles | Pringle shape
 - Catenoid
 - Helicoid
 - Pseudosphere — Tractroid | Tractricoid
@@ -370,7 +371,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cassini oval — Oval of Cassini
 - Involute — Involute of a circle
 - Lituus
-- Butterfly curve
+- Butterfly curve — Butterfly
 - Trefoil knot
 - Boy's surface
 - Roman surface
@@ -396,6 +397,29 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kepler triangle
 - Triquetra
 - Borromean rings
+- Maltese cross
+- Saltire — Saint Andrew's cross | X cross
+- Reuleaux polygon
+- Toroid
+- Penrose tiling — Penrose tiles | Penrose tile
+- Penrose stairs — Penrose steps | Impossible staircase | Penrose staircase
+- Seifert surface
+- Knot — Mathematical knot
+- Unknot
+- Torus knot
+- Polychoron — 4-polytope | Polycell
+- Klein quartic
+- Calabi–Yau manifold — Calabi-Yau | Calabi-Yau space
+- Heronian triangle
+- Pythagorean triangle — 3-4-5 triangle | Pythagorean triple triangle
+- Tangential quadrilateral
+- Orthodiagonal quadrilateral
+- Right trapezium — Right trapezoid
+- Right kite
+- Antiparallelogram — Crossed parallelogram
+- Crossed quadrilateral — Bowtie | Crossed square
+- Zigzag — Zigzag line
+- Zocchihedron — D100
 
 ### Tier 6: rare jackpots (3)
 

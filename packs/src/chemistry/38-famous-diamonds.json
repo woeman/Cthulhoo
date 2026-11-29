@@ -12,7 +12,9 @@
     "Blue Hope",
     "French Blue",
     "Tavernier Blue",
-    "Le bleu de France"
+    "Le bleu de France",
+    "Hope Diamon",
+    "Hope blue diamond"
    ],
    "tier": 1
   },
@@ -21,7 +23,10 @@
    "aliases": [
     "Kohinur",
     "Mountain of Light",
-    "Kohinoor diamond"
+    "Kohinoor diamond",
+    "Kohinor",
+    "Koh-e-Noor",
+    "Kooh-i-Noor"
    ],
    "tier": 1
   },
@@ -34,7 +39,14 @@
     "Cullinan I",
     "Cullinan II",
     "Lesser Star of Africa",
-    "Second Star of Africa"
+    "Second Star of Africa",
+    "Cullinan III",
+    "Cullinan IV",
+    "Cullinan V",
+    "Cullinan VI",
+    "Cullinan VII",
+    "Cullinan VIII",
+    "Cullinan IX"
    ],
    "tier": 1
   },
@@ -57,7 +69,8 @@
    "aliases": [
     "Regent Diamond",
     "Pitt Diamond",
-    "Pitt"
+    "Pitt",
+    "Le Régent"
    ],
    "tier": 2
   },
@@ -66,7 +79,8 @@
    "aliases": [
     "Orloff",
     "Orlov Diamond",
-    "Orloff Diamond"
+    "Orloff Diamond",
+    "Amsterdam Orlov"
    ],
    "tier": 2
   },
@@ -82,7 +96,8 @@
    "answer": "Dresden Green",
    "aliases": [
     "Dresden Green Diamond",
-    "Dresden"
+    "Dresden",
+    "Green Dresden"
    ],
    "tier": 2
   },
@@ -102,7 +117,8 @@
     "Taylor-Burton Diamond",
     "Elizabeth Taylor diamond",
     "Krupp Diamond",
-    "Krupp"
+    "Krupp",
+    "Burton-Taylor"
    ],
    "tier": 2
   },
@@ -118,7 +134,8 @@
    "answer": "Pink Star",
    "aliases": [
     "Steinmetz Pink",
-    "Pink Star Diamond"
+    "Pink Star Diamond",
+    "CTF Pink Star"
    ],
    "tier": 2
   },
@@ -165,7 +182,9 @@
    "aliases": [
     "Wittelsbach Diamond",
     "Wittelsbach-Graff",
-    "Blue Wittelsbach"
+    "Blue Wittelsbach",
+    "Wittelsbach Blue",
+    "Der Blaue Wittelsbacher"
    ],
    "tier": 2
   },
@@ -175,7 +194,9 @@
     "Darya-i-Noor",
     "Darya-e Noor",
     "Sea of Light",
-    "Daria-i-Noor"
+    "Daria-i-Noor",
+    "Daria-e-Noor",
+    "Darya-i-Nur"
    ],
    "tier": 2
   },
@@ -190,14 +211,16 @@
   {
    "answer": "Centenary",
    "aliases": [
-    "Centenary Diamond"
+    "Centenary Diamond",
+    "De Beers Centenary"
    ],
    "tier": 3
   },
   {
    "answer": "Millennium Star",
    "aliases": [
-    "Millennium Star Diamond"
+    "Millennium Star Diamond",
+    "Millenium Star"
    ],
    "tier": 2
   },
@@ -371,7 +394,10 @@
   },
   {
    "answer": "Ahmedabad",
-   "tier": 5
+   "tier": 5,
+   "aliases": [
+    "Ahmadabad Diamond"
+   ]
   },
   {
    "answer": "Akbar Shah",
@@ -414,7 +440,8 @@
    "answer": "Eugenie",
    "tier": 5,
    "aliases": [
-    "Eugenie Blue"
+    "Eugenie Blue",
+    "Empress Eugenie"
    ]
   },
   {
@@ -442,7 +469,10 @@
   },
   {
    "answer": "Juliette Pink",
-   "tier": 5
+   "tier": 5,
+   "aliases": [
+    "Juliet Pink"
+   ]
   },
   {
    "answer": "Kimberley",
@@ -622,6 +652,153 @@
    ],
    "tier": 6,
    "lore": "Legend says a fisherman found it on an Istanbul rubbish heap and swapped it to a spoon-maker for three spoons. It now glitters in Topkapi Palace."
+  },
+  {
+   "answer": "Dresden White",
+   "tier": 2
+  },
+  {
+   "answer": "Moussaieff Blue",
+   "tier": 2
+  },
+  {
+   "answer": "De Beers Diamond",
+   "tier": 2
+  },
+  {
+   "answer": "Hope of Africa",
+   "tier": 2
+  },
+  {
+   "answer": "Perfect Pink",
+   "tier": 2
+  },
+  {
+   "answer": "Premier Rose",
+   "tier": 2
+  },
+  {
+   "answer": "Red Cross",
+   "tier": 2,
+   "aliases": [
+    "Red Cross Diamond"
+   ]
+  },
+  {
+   "answer": "Unique Pink",
+   "tier": 2
+  },
+  {
+   "answer": "Zoe Diamond",
+   "tier": 2
+  },
+  {
+   "answer": "Blue Heart",
+   "tier": 2,
+   "aliases": [
+    "Unzue Blue Heart"
+   ]
+  },
+  {
+   "answer": "Mouawad Splendour",
+   "tier": 2
+  },
+  {
+   "answer": "Tiffany Blue",
+   "tier": 2
+  },
+  {
+   "answer": "Grand Condé",
+   "tier": 2,
+   "aliases": [
+    "Le Grand Condé",
+    "Condé Pink"
+   ]
+  },
+  {
+   "answer": "Rajah of Mattan",
+   "tier": 2
+  },
+  {
+   "answer": "Braganza",
+   "tier": 2,
+   "aliases": [
+    "Braganza Diamond"
+   ]
+  },
+  {
+   "answer": "Portuguese",
+   "tier": 2
+  },
+  {
+   "answer": "Holland",
+   "tier": 2,
+   "aliases": [
+    "Holland Diamond"
+   ]
+  },
+  {
+   "answer": "Cleveland",
+   "tier": 2,
+   "aliases": [
+    "Cleveland Diamond"
+   ]
+  },
+  {
+   "answer": "Ashberg",
+   "tier": 2
+  },
+  {
+   "answer": "Star of Arkansas",
+   "tier": 2
+  },
+  {
+   "answer": "Uncle Sam",
+   "tier": 2,
+   "aliases": [
+    "Uncle Sam Diamond"
+   ]
+  },
+  {
+   "answer": "Kahn Canary",
+   "tier": 2
+  },
+  {
+   "answer": "Argyle Cardinal",
+   "tier": 2
+  },
+  {
+   "answer": "Argyle Everglow",
+   "tier": 2
+  },
+  {
+   "answer": "Argyle Muse",
+   "tier": 2
+  },
+  {
+   "answer": "Sefadu",
+   "tier": 2
+  },
+  {
+   "answer": "Lesotho Brown",
+   "tier": 2,
+   "aliases": [
+    "Lesotho Diamond"
+   ]
+  },
+  {
+   "answer": "Lady Mary",
+   "tier": 2,
+   "aliases": [
+    "Lady Mary Diamond"
+   ]
+  },
+  {
+   "answer": "Dudley",
+   "tier": 2,
+   "aliases": [
+    "Dudley Diamond"
+   ]
   }
  ],
  "traps": [

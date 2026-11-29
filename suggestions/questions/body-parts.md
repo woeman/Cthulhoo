@@ -6,7 +6,7 @@ Rules: Any part of the human body, outside or inside, by its everyday or medical
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (898 answers)
+## Accepted now (909 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -177,7 +177,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hormones
 - Immune system
 - Adrenal gland — Adrenal glands | Adrenals | Adrenal | Suprarenal glands | Suprarenal gland
-- Pituitary gland — Pituitary | Hypophysis | Master gland | Anterior pituitary | Posterior pituitary | Adenohypophysis | Neurohypophysis
+- Pituitary gland — Pituitary | Hypophysis | Master gland | Anterior pituitary | Posterior pituitary | Adenohypophysis | Neurohypophysis | Pituitary body
 - Hypothalamus — Hypothalmus
 - Sweat glands — Sweat gland | Eccrine glands | Eccrine gland | Apocrine glands | Apocrine gland
 - Tissue
@@ -191,7 +191,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Vagus nerve — Vagus | Cranial nerve X | CN X | Tenth cranial nerve | Vagal nerve
 - Saliva
 
-### Tier 4: obscure (274)
+### Tier 4: obscure (279)
 
 - Underarm
 - Biceps — Biceps brachii | Bis
@@ -249,9 +249,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hip flexor — Iliopsoas
 - Jaw muscle
 - Thymus — Thymus gland
-- Pineal gland — Pineal | Pineal body | Third eye | Epiphysis cerebri
-- Amygdala — Amygdalae | Amygdaloid body | Amygdaloid nucleus
-- Hippocampus — Hippocampi | Hippocampal formation | Ammon's horn | Cornu ammonis | CA1 | CA3
+- Pineal gland — Pineal | Pineal body | Third eye | Epiphysis cerebri | Epiphysis | Third eye gland | Seat of the soul
+- Amygdala — Amygdalae | Amygdaloid body | Amygdaloid nucleus | Amygdala gland | Fear centre | Fear center
+- Hippocampus — Hippocampi | Hippocampal formation | Ammon's horn | Cornu ammonis | CA1 | CA3 | Hippocampus gland | Memory centre | Memory center
 - Cortex — Cerebral cortex | Neocortex | Isocortex | Cerebral mantle
 - Frontal lobe — Frontal lobes | Frontal cortex | Frontal
 - Medulla — Medulla oblongata | Myelencephalon
@@ -291,6 +291,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Adenoids — Adenoid | Pharyngeal tonsil
 - Gonads — Sex glands | Goands
 - Parathyroid glands — Parathyroid gland | Parathyroid | Parathyroids
+- Prefrontal
+- Limbic
+- Speech centre — Speech center | Language centre | Language center
+- Wernicke's region
+- Insula of Reil
 - Dencephalon — Iencephalon
 - Gluteus medius
 - Gluteus minimus
@@ -468,7 +473,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Retinal pigment epithelium — RPE
 - Ganglion cells — Retinal ganglion cells | Bipolar cells
 
-### Tier 5: expert (449)
+### Tier 5: expert (455)
 
 - Scaphoid bone — Os scaphoideum | Navicular of the hand | Scafoid
 - Occipital — Occiput | Os occipitale | Occipital bones
@@ -770,6 +775,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Area MT — V5 | MT | Middle temporal area
 - Organ of Corti — Spiral organ
 - Vomeronasal organ — Jacobson's organ | Organ of Jacobson | VNO
+- Inferior olive
+- Olfactory cortex
+- Optic radiation — Optic radiations | Geniculocalcarine tract
+- Interpeduncular nucleus
+- Gustatory cortex — Taste cortex
+- Frontal operculum
 - Lateral pterygoid — Medial pterygoid | Pterygoids | Pterygoid
 - Digastric
 - Mylohyoid

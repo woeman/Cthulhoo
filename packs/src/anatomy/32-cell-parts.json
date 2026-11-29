@@ -8,7 +8,11 @@
   {
    "answer": "Nucleus",
    "aliases": [
-    "Nuclei"
+    "Nuclei",
+    "Neucleus",
+    "Nucleas",
+    "Nuclues",
+    "Nucelus"
    ],
    "tier": 1
   },
@@ -16,7 +20,14 @@
    "answer": "Mitochondria",
    "aliases": [
     "Mitochondrion",
-    "Powerhouse of the cell"
+    "Powerhouse of the cell",
+    "Mitocondria",
+    "Mitochondira",
+    "Mitochrondria",
+    "Mytochondria",
+    "Mitochondrial",
+    "Powerhouse",
+    "Mito"
    ],
    "tier": 1
   },
@@ -24,29 +35,50 @@
    "answer": "Cell membrane",
    "aliases": [
     "Plasma membrane",
-    "Membrane"
+    "Membrane",
+    "Phospholipid bilayer",
+    "Lipid bilayer",
+    "Plasmalemma",
+    "Cell surface membrane"
    ],
    "tier": 1
   },
   {
    "answer": "Cytoplasm",
+   "aliases": [
+    "Cytoplasim",
+    "Cytoplasma",
+    "Sytoplasm",
+    "Protoplasm"
+   ],
    "tier": 1
   },
   {
    "answer": "Cell wall",
+   "aliases": [
+    "Cellulose wall",
+    "Cellulose cell wall",
+    "Peptidoglycan wall"
+   ],
    "tier": 1
   },
   {
    "answer": "Chloroplast",
    "aliases": [
-    "Chloroplasts"
+    "Chloroplasts",
+    "Cloroplast"
    ],
    "tier": 1
   },
   {
    "answer": "Ribosome",
    "aliases": [
-    "Ribosomes"
+    "Ribosomes",
+    "Ribosone",
+    "Ribozome",
+    "Ribosomal",
+    "Ribosomes 80S",
+    "70S ribosome"
    ],
    "tier": 2
   },
@@ -54,7 +86,11 @@
    "answer": "Vacuole",
    "aliases": [
     "Vacuoles",
-    "Central vacuole"
+    "Central vacuole",
+    "Vaccuole",
+    "Vacuol",
+    "Large vacuole",
+    "Sap vacuole"
    ],
    "tier": 2
   },
@@ -63,7 +99,13 @@
    "aliases": [
     "Golgi body",
     "Golgi",
-    "Golgi complex"
+    "Golgi complex",
+    "Golgi bodies",
+    "Golgi apparatuses",
+    "Golgi complexes",
+    "Goldgi",
+    "Golgy",
+    "Dictyosome"
    ],
    "tier": 2
   },
@@ -74,14 +116,22 @@
     "Rough ER",
     "Smooth ER",
     "Rough endoplasmic reticulum",
-    "Smooth endoplasmic reticulum"
+    "Smooth endoplasmic reticulum",
+    "Endoplasmic reticulim",
+    "Endoplasmic reticula",
+    "Reticulum",
+    "RER",
+    "SER",
+    "Sarcoplasmic reticulum"
    ],
    "tier": 2
   },
   {
    "answer": "Lysosome",
    "aliases": [
-    "Lysosomes"
+    "Lysosomes",
+    "Lysozome",
+    "Lysosomal"
    ],
    "tier": 2
   },
@@ -91,18 +141,28 @@
     "Chromosomes",
     "Chromosome",
     "Genes",
-    "Chromatin"
+    "Chromatin",
+    "Deoxyribonucleic acid",
+    "Genome",
+    "Genetic material",
+    "Chromatid",
+    "Histones"
    ],
    "tier": 2
   },
   {
    "answer": "Nucleolus",
+   "aliases": [
+    "Nucleoli",
+    "Nucleoulus"
+   ],
    "tier": 2
   },
   {
    "answer": "Nuclear membrane",
    "aliases": [
-    "Nuclear envelope"
+    "Nuclear envelope",
+    "Nuclear envelop"
    ],
    "tier": 2
   },
@@ -114,35 +174,46 @@
    "answer": "Centriole",
    "aliases": [
     "Centrioles",
-    "Centrosome"
+    "Centrosome",
+    "Centrioll",
+    "Basal body",
+    "Basal bodies"
    ],
    "tier": 2
   },
   {
    "answer": "Flagellum",
    "aliases": [
-    "Flagella"
+    "Flagella",
+    "Flagellae"
    ],
    "tier": 2
   },
   {
    "answer": "Cilia",
    "aliases": [
-    "Cilium"
+    "Cilium",
+    "Cillia"
    ],
    "tier": 2
   },
   {
    "answer": "Vesicle",
    "aliases": [
-    "Vesicles"
+    "Vesicles",
+    "Vesical",
+    "Secretory vesicle",
+    "Transport vesicle"
    ],
    "tier": 2
   },
   {
    "answer": "Peroxisome",
    "aliases": [
-    "Peroxisomes"
+    "Peroxisomes",
+    "Peroxysome",
+    "Microbody",
+    "Glyoxysome"
    ],
    "tier": 3
   },
@@ -153,7 +224,10 @@
   {
    "answer": "Microtubules",
    "aliases": [
-    "Microtubule"
+    "Microtubule",
+    "Spindle fibres",
+    "Spindle fibers",
+    "Mitotic spindle"
    ],
    "tier": 3
   },
@@ -188,7 +262,9 @@
     "Plastids",
     "Chromoplast",
     "Leucoplast",
-    "Amyloplast"
+    "Amyloplast",
+    "Etioplast",
+    "Proplastid"
    ],
    "tier": 3
   },
@@ -197,14 +273,23 @@
    "aliases": [
     "Thylakoids",
     "Grana",
-    "Stroma"
+    "Stroma",
+    "Granum",
+    "Thylakoid membrane",
+    "Lamellae",
+    "Pyrenoid"
    ],
    "tier": 3
   },
   {
    "answer": "Cristae",
    "aliases": [
-    "Matrix"
+    "Matrix",
+    "Crista",
+    "Mitochondrial matrix",
+    "Inner mitochondrial membrane",
+    "Outer mitochondrial membrane",
+    "Intermembrane space"
    ],
    "tier": 3
   },
@@ -212,18 +297,26 @@
    "answer": "Pili",
    "aliases": [
     "Pilus",
-    "Fimbriae"
+    "Fimbriae",
+    "Fimbria",
+    "Sex pilus",
+    "Conjugation pilus"
    ],
    "tier": 3
   },
   {
    "answer": "Capsule",
+   "aliases": [
+    "Slime layer",
+    "Bacterial capsule"
+   ],
    "tier": 3
   },
   {
    "answer": "Plasmid",
    "aliases": [
-    "Plasmids"
+    "Plasmids",
+    "Plasmides"
    ],
    "tier": 3
   },
@@ -238,7 +331,8 @@
   {
    "answer": "Microvilli",
    "aliases": [
-    "Microvillus"
+    "Microvillus",
+    "Brush border"
    ],
    "tier": 3
   },
@@ -246,6 +340,7 @@
    "answer": "Endosome",
    "aliases": [
     "Phagosome",
+    "Food vacuole",
     "Contractile vacuole"
    ],
    "tier": 3
@@ -258,7 +353,12 @@
    "answer": "RNA",
    "aliases": [
     "mRNA",
-    "Messenger RNA"
+    "Messenger RNA",
+    "Ribonucleic acid",
+    "tRNA",
+    "rRNA",
+    "Transfer RNA",
+    "Ribosomal RNA"
    ],
    "tier": 3
   },
@@ -269,14 +369,17 @@
   {
    "answer": "Pseudopod",
    "aliases": [
-    "Pseudopodia"
+    "Pseudopodia",
+    "Pseudopodium",
+    "False foot"
    ],
    "tier": 3
   },
   {
    "answer": "Eyespot",
    "aliases": [
-    "Stigma"
+    "Stigma",
+    "Stigmata"
    ],
    "tier": 3
   },
@@ -288,6 +391,467 @@
    ],
    "tier": 6,
    "lore": "Barrel-shaped particles found in many cells in 1986 and named for the arched ceilings of cathedrals. What they do is still a mystery."
+  },
+  {
+   "answer": "Centromere",
+   "tier": 3
+  },
+  {
+   "answer": "Kinetochore",
+   "tier": 3
+  },
+  {
+   "answer": "Telomere",
+   "tier": 3,
+   "aliases": [
+    "Telomeres"
+   ]
+  },
+  {
+   "answer": "Nuclear lamina",
+   "tier": 3,
+   "aliases": [
+    "Lamina"
+   ]
+  },
+  {
+   "answer": "Nucleoplasm",
+   "tier": 3
+  },
+  {
+   "answer": "Karyoplasm",
+   "tier": 3
+  },
+  {
+   "answer": "Chromatophore",
+   "tier": 3,
+   "aliases": [
+    "Chromatophores"
+   ]
+  },
+  {
+   "answer": "Carboxysome",
+   "tier": 3
+  },
+  {
+   "answer": "Magnetosome",
+   "tier": 3
+  },
+  {
+   "answer": "Gas vesicle",
+   "tier": 3
+  },
+  {
+   "answer": "Inclusion bodies",
+   "tier": 3,
+   "aliases": [
+    "Inclusion body"
+   ]
+  },
+  {
+   "answer": "Granules",
+   "tier": 3,
+   "aliases": [
+    "Granule"
+   ]
+  },
+  {
+   "answer": "Glycogen granules",
+   "tier": 3
+  },
+  {
+   "answer": "Lipid droplet",
+   "tier": 3,
+   "aliases": [
+    "Lipid droplets",
+    "Oil body"
+   ]
+  },
+  {
+   "answer": "Starch grain",
+   "tier": 3,
+   "aliases": [
+    "Starch granule"
+   ]
+  },
+  {
+   "answer": "Melanosome",
+   "tier": 3,
+   "aliases": [
+    "Melanosomes"
+   ]
+  },
+  {
+   "answer": "Acrosome",
+   "tier": 3
+  },
+  {
+   "answer": "Sarcomere",
+   "tier": 3
+  },
+  {
+   "answer": "Myofibril",
+   "tier": 3,
+   "aliases": [
+    "Myofibrils"
+   ]
+  },
+  {
+   "answer": "Sarcolemma",
+   "tier": 3
+  },
+  {
+   "answer": "Cell junction",
+   "tier": 3,
+   "aliases": [
+    "Cell junctions"
+   ]
+  },
+  {
+   "answer": "Tight junction",
+   "tier": 3,
+   "aliases": [
+    "Tight junctions"
+   ]
+  },
+  {
+   "answer": "Gap junction",
+   "tier": 3,
+   "aliases": [
+    "Gap junctions"
+   ]
+  },
+  {
+   "answer": "Desmosome",
+   "tier": 3,
+   "aliases": [
+    "Desmosomes"
+   ]
+  },
+  {
+   "answer": "Hemidesmosome",
+   "tier": 3
+  },
+  {
+   "answer": "Adherens junction",
+   "tier": 3
+  },
+  {
+   "answer": "Middle lamella",
+   "tier": 3
+  },
+  {
+   "answer": "Primary cell wall",
+   "tier": 3
+  },
+  {
+   "answer": "Secondary cell wall",
+   "tier": 3
+  },
+  {
+   "answer": "Pits",
+   "tier": 3,
+   "aliases": [
+    "Pit"
+   ]
+  },
+  {
+   "answer": "Cell plate",
+   "tier": 3
+  },
+  {
+   "answer": "Phragmoplast",
+   "tier": 3
+  },
+  {
+   "answer": "Spindle apparatus",
+   "tier": 3,
+   "aliases": [
+    "Spindle"
+   ]
+  },
+  {
+   "answer": "Aster",
+   "tier": 3
+  },
+  {
+   "answer": "Kinetoplast",
+   "tier": 3
+  },
+  {
+   "answer": "Hydrogenosome",
+   "tier": 3
+  },
+  {
+   "answer": "Mitosome",
+   "tier": 3
+  },
+  {
+   "answer": "Apicoplast",
+   "tier": 3
+  },
+  {
+   "answer": "Contractile ring",
+   "tier": 3
+  },
+  {
+   "answer": "Cleavage furrow",
+   "tier": 3
+  },
+  {
+   "answer": "Proteasome",
+   "tier": 3,
+   "aliases": [
+    "Proteasomes"
+   ]
+  },
+  {
+   "answer": "Spliceosome",
+   "tier": 3
+  },
+  {
+   "answer": "Exosome",
+   "tier": 3
+  },
+  {
+   "answer": "Autophagosome",
+   "tier": 3
+  },
+  {
+   "answer": "Caveolae",
+   "tier": 3,
+   "aliases": [
+    "Caveola"
+   ]
+  },
+  {
+   "answer": "Clathrin",
+   "tier": 3
+  },
+  {
+   "answer": "Lipid raft",
+   "tier": 3,
+   "aliases": [
+    "Lipid rafts"
+   ]
+  },
+  {
+   "answer": "Channel proteins",
+   "tier": 3,
+   "aliases": [
+    "Ion channel",
+    "Ion channels"
+   ]
+  },
+  {
+   "answer": "Protein channel",
+   "tier": 3
+  },
+  {
+   "answer": "Sodium-potassium pump",
+   "tier": 3
+  },
+  {
+   "answer": "Transport protein",
+   "tier": 3
+  },
+  {
+   "answer": "Glycoprotein",
+   "tier": 3,
+   "aliases": [
+    "Glycoproteins"
+   ]
+  },
+  {
+   "answer": "Glycolipid",
+   "tier": 3
+  },
+  {
+   "answer": "Phospholipid",
+   "tier": 3,
+   "aliases": [
+    "Phospholipids"
+   ]
+  },
+  {
+   "answer": "Periplasm",
+   "tier": 3,
+   "aliases": [
+    "Periplasmic space"
+   ]
+  },
+  {
+   "answer": "S-layer",
+   "tier": 3
+  },
+  {
+   "answer": "Endospore",
+   "tier": 3
+  },
+  {
+   "answer": "Axoneme",
+   "tier": 3
+  },
+  {
+   "answer": "Undulipodium",
+   "tier": 3
+  },
+  {
+   "answer": "Trichocyst",
+   "tier": 3
+  },
+  {
+   "answer": "Oral groove",
+   "tier": 3
+  },
+  {
+   "answer": "Gullet",
+   "tier": 3
+  },
+  {
+   "answer": "Macronucleus",
+   "tier": 3
+  },
+  {
+   "answer": "Micronucleus",
+   "tier": 3
+  },
+  {
+   "answer": "Pellicle",
+   "tier": 3
+  },
+  {
+   "answer": "Frustule",
+   "tier": 3
+  },
+  {
+   "answer": "Cnidocyte",
+   "tier": 3,
+   "aliases": [
+    "Nematocyst"
+   ]
+  },
+  {
+   "answer": "Cytostome",
+   "tier": 3
+  },
+  {
+   "answer": "Anal pore",
+   "tier": 3
+  },
+  {
+   "answer": "Stress fibres",
+   "tier": 3
+  },
+  {
+   "answer": "Lamellipodium",
+   "tier": 3,
+   "aliases": [
+    "Lamellipodia"
+   ]
+  },
+  {
+   "answer": "Filopodia",
+   "tier": 3,
+   "aliases": [
+    "Filopodium"
+   ]
+  },
+  {
+   "answer": "Uropod",
+   "tier": 3
+  },
+  {
+   "answer": "Primary cilium",
+   "tier": 3
+  },
+  {
+   "answer": "Kinocilium",
+   "tier": 3
+  },
+  {
+   "answer": "Stereocilia",
+   "tier": 3
+  },
+  {
+   "answer": "Golgi vesicle",
+   "tier": 3
+  },
+  {
+   "answer": "Cisternae",
+   "tier": 3,
+   "aliases": [
+    "Cisterna"
+   ]
+  },
+  {
+   "answer": "Trans Golgi network",
+   "tier": 3
+  },
+  {
+   "answer": "Nuclear matrix",
+   "tier": 3
+  },
+  {
+   "answer": "Cajal body",
+   "tier": 3
+  },
+  {
+   "answer": "Paraspeckles",
+   "tier": 3
+  },
+  {
+   "answer": "Nuclear speckles",
+   "tier": 3
+  },
+  {
+   "answer": "P-bodies",
+   "tier": 3
+  },
+  {
+   "answer": "Stress granules",
+   "tier": 3
+  },
+  {
+   "answer": "Centrosome matrix",
+   "tier": 3
+  },
+  {
+   "answer": "Mitochondrial DNA",
+   "tier": 3,
+   "aliases": [
+    "mtDNA"
+   ]
+  },
+  {
+   "answer": "Chloroplast DNA",
+   "tier": 3
+  },
+  {
+   "answer": "Polysome",
+   "tier": 3,
+   "aliases": [
+    "Polyribosome"
+   ]
+  },
+  {
+   "answer": "Sarcoplasm",
+   "tier": 3
+  },
+  {
+   "answer": "T-tubule",
+   "tier": 3,
+   "aliases": [
+    "T tubules"
+   ]
+  },
+  {
+   "answer": "Cell coat",
+   "tier": 3
+  },
+  {
+   "answer": "Mitochondrial ribosomes",
+   "tier": 3
   }
  ],
  "traps": [

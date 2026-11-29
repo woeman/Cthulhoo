@@ -8,7 +8,10 @@
   {
    "answer": "E=mc²",
    "aliases": [
-    "Mass-energy equivalence"
+    "Mass-energy equivalence",
+    "E equals mc squared",
+    "E=mc squared",
+    "Einstein's equation"
    ],
    "tier": 1
   },
@@ -18,7 +21,13 @@
     "Pythagoras' theorem",
     "Pythagoras",
     "a²+b²=c²",
-    "a^2+b^2=c^2"
+    "a^2+b^2=c^2",
+    "Pythagorean theorum",
+    "Pythagoras theorum",
+    "Pythagorus theorem",
+    "Pythagorean",
+    "Pythagoras's theorem",
+    "a squared plus b squared equals c squared"
    ],
    "tier": 1
   },
@@ -26,21 +35,30 @@
    "answer": "Area of a circle",
    "aliases": [
     "πr²",
-    "pi r squared"
+    "pi r squared",
+    "Pi r²",
+    "Circle area"
    ],
    "tier": 1
   },
   {
    "answer": "F=ma",
    "aliases": [
-    "Newton's second law"
+    "Newton's second law",
+    "Force equals mass times acceleration",
+    "Force = mass x acceleration",
+    "Newton's second law of motion"
    ],
    "tier": 2
   },
   {
    "answer": "Quadratic formula",
    "aliases": [
-    "Quadratic equation"
+    "Quadratic equation",
+    "x = (-b ± √(b²-4ac))/2a",
+    "Minus b plus or minus",
+    "-b±√(b²-4ac)/2a",
+    "ax²+bx+c=0"
    ],
    "tier": 2
   },
@@ -49,7 +67,12 @@
    "aliases": [
     "2πr",
     "Pi d",
-    "πd"
+    "πd",
+    "C=2πr",
+    "C=πd",
+    "2 pi r",
+    "Pi times diameter",
+    "Circle circumference"
    ],
    "tier": 2
   },
@@ -64,7 +87,9 @@
   {
    "answer": "V=IR",
    "aliases": [
-    "Ohm's law"
+    "Ohm's law",
+    "I=V/R",
+    "R=V/I"
    ],
    "tier": 2
   },
@@ -72,14 +97,21 @@
    "answer": "Euler's identity",
    "aliases": [
     "e^iπ + 1 = 0",
-    "Euler's formula"
+    "Euler's formula",
+    "e^iπ=-1",
+    "e to the i pi",
+    "Euler identity",
+    "e^iθ=cosθ+isinθ"
    ],
    "tier": 2
   },
   {
    "answer": "Compound interest",
    "aliases": [
-    "Compound interest formula"
+    "Compound interest formula",
+    "A=P(1+r/n)^nt",
+    "A = P(1+r)^n",
+    "FV=PV(1+r)^n"
    ],
    "tier": 2
   },
@@ -120,7 +152,9 @@
   {
    "answer": "Schrödinger equation",
    "aliases": [
-    "Schrödinger's equation"
+    "Schrödinger's equation",
+    "Schroedinger equation",
+    "Wave function equation"
    ],
    "tier": 2
   },
@@ -132,28 +166,40 @@
    "answer": "Newton's law of universal gravitation",
    "aliases": [
     "Law of gravitation",
-    "F=Gm1m2/r²"
+    "F=Gm1m2/r²",
+    "Universal gravitation",
+    "Newton's law of gravity",
+    "Law of gravity",
+    "Gravity equation",
+    "Inverse square law"
    ],
    "tier": 2
   },
   {
    "answer": "Ideal gas law",
    "aliases": [
-    "PV=nRT"
+    "PV=nRT",
+    "Ideal gas equation",
+    "General gas equation",
+    "Gas law"
    ],
    "tier": 2
   },
   {
    "answer": "Photosynthesis equation",
    "aliases": [
-    "Photosynthesis"
+    "Photosynthesis",
+    "6CO2 + 6H2O → C6H12O6 + 6O2",
+    "Carbon dioxide + water = glucose + oxygen"
    ],
    "tier": 2
   },
   {
    "answer": "Respiration equation",
    "aliases": [
-    "Respiration"
+    "Respiration",
+    "Cellular respiration",
+    "C6H12O6 + 6O2 → 6CO2 + 6H2O"
    ],
    "tier": 2
   },
@@ -169,7 +215,8 @@
    "answer": "Kinetic energy",
    "aliases": [
     "½mv²",
-    "KE=½mv²"
+    "KE=½mv²",
+    "E=½mv²"
    ],
    "tier": 2
   },
@@ -177,7 +224,11 @@
    "answer": "Potential energy",
    "aliases": [
     "mgh",
-    "PE=mgh"
+    "PE=mgh",
+    "Gravitational potential energy",
+    "Ep=mgh",
+    "GPE",
+    "U=-GMm/r"
    ],
    "tier": 2
   },
@@ -191,7 +242,10 @@
   {
    "answer": "Power = work / time",
    "aliases": [
-    "P=VI"
+    "P=VI",
+    "Power = IV",
+    "P=IV",
+    "Electrical power"
    ],
    "tier": 2
   },
@@ -199,14 +253,18 @@
    "answer": "Black–Scholes",
    "aliases": [
     "Black Scholes formula",
-    "Black–Scholes equation"
+    "Black–Scholes equation",
+    "Black-Scholes-Merton",
+    "Black Scholes model"
    ],
    "tier": 2
   },
   {
    "answer": "Einstein field equations",
    "aliases": [
-    "Field equations"
+    "Field equations",
+    "General relativity equations",
+    "Einstein's field equations"
    ],
    "tier": 2
   },
@@ -223,10 +281,19 @@
   },
   {
    "answer": "Bayes' theorem",
+   "aliases": [
+    "Bayes's theorem",
+    "Bayes rule",
+    "Bayes' law"
+   ],
    "tier": 2
   },
   {
    "answer": "Fourier transform",
+   "aliases": [
+    "Fourier series",
+    "Fourier"
+   ],
    "tier": 2
   },
   {
@@ -243,19 +310,28 @@
   },
   {
    "answer": "Fermat's Last Theorem",
+   "aliases": [
+    "a^n+b^n=c^n",
+    "FLT"
+   ],
    "tier": 3
   },
   {
    "answer": "Euler's polyhedron formula",
    "aliases": [
-    "V−E+F=2"
+    "V−E+F=2",
+    "Euler's formula for polyhedra",
+    "Euler characteristic"
    ],
    "tier": 3
   },
   {
    "answer": "Second law of thermodynamics",
    "aliases": [
-    "Entropy"
+    "Entropy",
+    "Laws of thermodynamics",
+    "First law of thermodynamics",
+    "Thermodynamics"
    ],
    "tier": 3
   },
@@ -263,7 +339,9 @@
    "answer": "Planck's equation",
    "aliases": [
     "E=hf",
-    "E=hν"
+    "E=hν",
+    "Planck relation",
+    "Planck–Einstein relation"
    ],
    "tier": 3
   },
@@ -295,7 +373,9 @@
   {
    "answer": "Fibonacci sequence",
    "aliases": [
-    "Fibonacci"
+    "Fibonacci",
+    "Fibonacci numbers",
+    "Fibonacci series"
    ],
    "tier": 3
   },
@@ -338,7 +418,11 @@
    "aliases": [
     "Net present value",
     "NPV",
-    "Future value"
+    "Future value",
+    "PV formula",
+    "Discounted cash flow",
+    "DCF",
+    "Time value of money"
    ],
    "tier": 3
   },
@@ -383,7 +467,12 @@
    "aliases": [
     "Cosine rule",
     "SOH CAH TOA",
-    "Trigonometry"
+    "Trigonometry",
+    "Law of sines",
+    "Law of cosines",
+    "Pythagorean identity",
+    "sin²+cos²=1",
+    "Trig identities"
    ],
    "tier": 3
   },
@@ -392,14 +481,20 @@
    "aliases": [
     "y=mx+c",
     "y = mx + b",
-    "Equation of a line"
+    "Equation of a line",
+    "Slope formula",
+    "Slope-intercept form",
+    "m=(y2-y1)/(x2-x1)",
+    "Rise over run"
    ],
    "tier": 3
   },
   {
    "answer": "Volume of a sphere",
    "aliases": [
-    "4/3πr³"
+    "4/3πr³",
+    "V=4/3πr³",
+    "Sphere volume"
    ],
    "tier": 3
   },
@@ -421,18 +516,25 @@
   {
    "answer": "Mandelbrot set",
    "aliases": [
-    "z²+c"
+    "z²+c",
+    "Mandelbrot",
+    "z→z²+c"
    ],
    "tier": 3
   },
   {
    "answer": "Stefan–Boltzmann law",
+   "aliases": [
+    "Stefan-Boltzmann"
+   ],
    "tier": 4
   },
   {
    "answer": "Hardy–Weinberg equation",
    "aliases": [
-    "p²+2pq+q²=1"
+    "p²+2pq+q²=1",
+    "Hardy Weinberg principle",
+    "Hardy-Weinberg equilibrium"
    ],
    "tier": 4
   },
@@ -446,6 +548,10 @@
   },
   {
    "answer": "Arrhenius equation",
+   "aliases": [
+    "Rate equation",
+    "Rate law"
+   ],
    "tier": 4
   },
   {
@@ -479,6 +585,1395 @@
    ],
    "tier": 6,
    "lore": "Hardy took taxi 1729 and called it dull. Ramanujan said no, it is the smallest number that is the sum of two cubes in two different ways."
+  },
+  {
+   "answer": "Speed of light",
+   "tier": 2,
+   "aliases": [
+    "c = 299,792,458 m/s"
+   ]
+  },
+  {
+   "answer": "Momentum",
+   "tier": 2,
+   "aliases": [
+    "p=mv"
+   ]
+  },
+  {
+   "answer": "Acceleration",
+   "tier": 2,
+   "aliases": [
+    "a=Δv/t",
+    "a = (v-u)/t"
+   ]
+  },
+  {
+   "answer": "Equations of motion",
+   "tier": 2,
+   "aliases": [
+    "SUVAT",
+    "v=u+at",
+    "s=ut+½at²",
+    "v²=u²+2as"
+   ]
+  },
+  {
+   "answer": "Weight",
+   "tier": 2,
+   "aliases": [
+    "W=mg"
+   ]
+  },
+  {
+   "answer": "Pressure",
+   "tier": 2,
+   "aliases": [
+    "P=F/A",
+    "Pressure = force",
+    "area"
+   ]
+  },
+  {
+   "answer": "Hooke's law",
+   "tier": 2,
+   "aliases": [
+    "F=kx"
+   ]
+  },
+  {
+   "answer": "Snell's law",
+   "tier": 2,
+   "aliases": [
+    "n1 sin θ1 = n2 sin θ2"
+   ]
+  },
+  {
+   "answer": "Coulomb's law",
+   "tier": 2,
+   "aliases": [
+    "F=kq1q2/r²"
+   ]
+  },
+  {
+   "answer": "Kirchhoff's laws",
+   "tier": 2,
+   "aliases": [
+    "Kirchhoff's current law",
+    "Kirchhoff's voltage law"
+   ]
+  },
+  {
+   "answer": "Charge",
+   "tier": 2,
+   "aliases": [
+    "Q=It"
+   ]
+  },
+  {
+   "answer": "Energy = power × time",
+   "tier": 2,
+   "aliases": [
+    "E=Pt"
+   ]
+  },
+  {
+   "answer": "Wave speed",
+   "tier": 2,
+   "aliases": [
+    "v=fλ",
+    "v = f lambda"
+   ]
+  },
+  {
+   "answer": "Efficiency",
+   "tier": 2,
+   "aliases": [
+    "Efficiency formula"
+   ]
+  },
+  {
+   "answer": "Moment",
+   "tier": 2,
+   "aliases": [
+    "Moment = force × distance",
+    "Torque",
+    "τ=rF"
+   ]
+  },
+  {
+   "answer": "Centripetal force",
+   "tier": 2,
+   "aliases": [
+    "F=mv²/r",
+    "Centripetal acceleration",
+    "a=v²/r"
+   ]
+  },
+  {
+   "answer": "Impulse",
+   "tier": 2,
+   "aliases": [
+    "FΔt"
+   ]
+  },
+  {
+   "answer": "Momentum conservation",
+   "tier": 2,
+   "aliases": [
+    "Conservation of momentum"
+   ]
+  },
+  {
+   "answer": "Conservation of energy",
+   "tier": 2
+  },
+  {
+   "answer": "Archimedes' principle",
+   "tier": 2,
+   "aliases": [
+    "Buoyancy"
+   ]
+  },
+  {
+   "answer": "Bernoulli's equation",
+   "tier": 2,
+   "aliases": [
+    "Bernoulli's principle",
+    "Bernoulli equation"
+   ]
+  },
+  {
+   "answer": "Boyle's law",
+   "tier": 2,
+   "aliases": [
+    "PV=k",
+    "P1V1=P2V2"
+   ]
+  },
+  {
+   "answer": "Charles's law",
+   "tier": 2,
+   "aliases": [
+    "Charles' law",
+    "V/T=k"
+   ]
+  },
+  {
+   "answer": "Gay-Lussac's law",
+   "tier": 2
+  },
+  {
+   "answer": "Avogadro's law",
+   "tier": 2,
+   "aliases": [
+    "Avogadro's number",
+    "Avogadro constant"
+   ]
+  },
+  {
+   "answer": "Combined gas law",
+   "tier": 2
+  },
+  {
+   "answer": "Dalton's law",
+   "tier": 2
+  },
+  {
+   "answer": "Henry's law",
+   "tier": 2
+  },
+  {
+   "answer": "Graham's law",
+   "tier": 2
+  },
+  {
+   "answer": "Faraday's law",
+   "tier": 2,
+   "aliases": [
+    "Faraday's law of induction"
+   ]
+  },
+  {
+   "answer": "Lenz's law",
+   "tier": 2
+  },
+  {
+   "answer": "Ampère's law",
+   "tier": 2
+  },
+  {
+   "answer": "Gauss's law",
+   "tier": 2,
+   "aliases": [
+    "Gauss' law"
+   ]
+  },
+  {
+   "answer": "Biot–Savart law",
+   "tier": 2,
+   "aliases": [
+    "Biot-Savart"
+   ]
+  },
+  {
+   "answer": "Lorentz force",
+   "tier": 2,
+   "aliases": [
+    "F=q(E+v×B)"
+   ]
+  },
+  {
+   "answer": "Newton's law of cooling",
+   "tier": 2
+  },
+  {
+   "answer": "Newton's first law",
+   "tier": 2,
+   "aliases": [
+    "Newton's third law",
+    "Newton's laws",
+    "Newton's laws of motion"
+   ]
+  },
+  {
+   "answer": "Kepler's laws",
+   "tier": 2,
+   "aliases": [
+    "Kepler's third law",
+    "T²∝a³"
+   ]
+  },
+  {
+   "answer": "Escape velocity",
+   "tier": 2,
+   "aliases": [
+    "v=√(2GM/r)"
+   ]
+  },
+  {
+   "answer": "Schwarzschild radius",
+   "tier": 2,
+   "aliases": [
+    "r=2GM/c²"
+   ]
+  },
+  {
+   "answer": "Uncertainty principle",
+   "tier": 2,
+   "aliases": [
+    "Heisenberg uncertainty principle",
+    "ΔxΔp≥ħ/2"
+   ]
+  },
+  {
+   "answer": "Klein–Gordon equation",
+   "tier": 2,
+   "aliases": [
+    "Klein-Gordon"
+   ]
+  },
+  {
+   "answer": "Yang–Mills",
+   "tier": 2,
+   "aliases": [
+    "Yang-Mills equations"
+   ]
+  },
+  {
+   "answer": "Hamilton's equations",
+   "tier": 2,
+   "aliases": [
+    "Hamiltonian"
+   ]
+  },
+  {
+   "answer": "Lagrangian",
+   "tier": 2
+  },
+  {
+   "answer": "Friedmann equations",
+   "tier": 2,
+   "aliases": [
+    "Friedmann equation"
+   ]
+  },
+  {
+   "answer": "Rydberg formula",
+   "tier": 2,
+   "aliases": [
+    "Rydberg equation"
+   ]
+  },
+  {
+   "answer": "Bragg's law",
+   "tier": 2,
+   "aliases": [
+    "nλ=2d sin θ"
+   ]
+  },
+  {
+   "answer": "Wien's law",
+   "tier": 2,
+   "aliases": [
+    "Wien's displacement law"
+   ]
+  },
+  {
+   "answer": "Planck's law",
+   "tier": 2
+  },
+  {
+   "answer": "Rayleigh–Jeans law",
+   "tier": 2
+  },
+  {
+   "answer": "Doppler effect",
+   "tier": 2,
+   "aliases": [
+    "Doppler equation",
+    "Doppler formula"
+   ]
+  },
+  {
+   "answer": "Time dilation",
+   "tier": 2,
+   "aliases": [
+    "Lorentz factor",
+    "γ=1/√(1−v²/c²)"
+   ]
+  },
+  {
+   "answer": "E²=(pc)²+(mc²)²",
+   "tier": 2,
+   "aliases": [
+    "Energy–momentum relation"
+   ]
+  },
+  {
+   "answer": "Fine-structure constant",
+   "tier": 2,
+   "aliases": [
+    "α≈1/137"
+   ]
+  },
+  {
+   "answer": "Poisson's equation",
+   "tier": 2,
+   "aliases": [
+    "Laplace's equation"
+   ]
+  },
+  {
+   "answer": "Continuity equation",
+   "tier": 2
+  },
+  {
+   "answer": "Diffusion equation",
+   "tier": 2,
+   "aliases": [
+    "Fick's law",
+    "Fick's laws"
+   ]
+  },
+  {
+   "answer": "Gibbs free energy",
+   "tier": 2,
+   "aliases": [
+    "ΔG=ΔH−TΔS",
+    "Gibbs equation"
+   ]
+  },
+  {
+   "answer": "Clausius–Clapeyron",
+   "tier": 2,
+   "aliases": [
+    "Clausius-Clapeyron equation"
+   ]
+  },
+  {
+   "answer": "Van der Waals equation",
+   "tier": 2
+  },
+  {
+   "answer": "Beer–Lambert law",
+   "tier": 2,
+   "aliases": [
+    "Beer-Lambert",
+    "A=εlc"
+   ]
+  },
+  {
+   "answer": "Born–Haber cycle",
+   "tier": 2,
+   "aliases": [
+    "Hess's law"
+   ]
+  },
+  {
+   "answer": "Mole formula",
+   "tier": 2,
+   "aliases": [
+    "n=m/M",
+    "Moles = mass",
+    "molar mass"
+   ]
+  },
+  {
+   "answer": "Concentration",
+   "tier": 2,
+   "aliases": [
+    "c=n/V"
+   ]
+  },
+  {
+   "answer": "pH",
+   "tier": 2,
+   "aliases": [
+    "pH=-log[H+]",
+    "pH formula"
+   ]
+  },
+  {
+   "answer": "Equilibrium constant",
+   "tier": 2,
+   "aliases": [
+    "Kc"
+   ]
+  },
+  {
+   "answer": "Water",
+   "tier": 2,
+   "aliases": [
+    "H2O"
+   ]
+  },
+  {
+   "answer": "Combustion of methane",
+   "tier": 2,
+   "aliases": [
+    "CH4 + 2O2 → CO2 + 2H2O"
+   ]
+  },
+  {
+   "answer": "Haber process",
+   "tier": 2,
+   "aliases": [
+    "N2 + 3H2 ⇌ 2NH3"
+   ]
+  },
+  {
+   "answer": "Neutralisation",
+   "tier": 2,
+   "aliases": [
+    "Acid + base = salt + water"
+   ]
+  },
+  {
+   "answer": "Rusting equation",
+   "tier": 2
+  },
+  {
+   "answer": "Binomial theorem",
+   "tier": 2,
+   "aliases": [
+    "Binomial expansion",
+    "Pascal's triangle"
+   ]
+  },
+  {
+   "answer": "Difference of two squares",
+   "tier": 2,
+   "aliases": [
+    "a²−b²=(a+b)(a−b)"
+   ]
+  },
+  {
+   "answer": "Perfect square",
+   "tier": 2,
+   "aliases": [
+    "(a+b)²=a²+2ab+b²"
+   ]
+  },
+  {
+   "answer": "Area of a triangle",
+   "tier": 2,
+   "aliases": [
+    "½bh",
+    "Half base times height",
+    "Area of a trapezium",
+    "Area of a trapezoid"
+   ]
+  },
+  {
+   "answer": "Heron's formula",
+   "tier": 2
+  },
+  {
+   "answer": "Area of a rectangle",
+   "tier": 2,
+   "aliases": [
+    "Length times width",
+    "l×w"
+   ]
+  },
+  {
+   "answer": "Volume of a cylinder",
+   "tier": 2,
+   "aliases": [
+    "πr²h",
+    "Volume of a cone"
+   ]
+  },
+  {
+   "answer": "Volume of a cube",
+   "tier": 2,
+   "aliases": [
+    "s³"
+   ]
+  },
+  {
+   "answer": "Surface area of a sphere",
+   "tier": 2,
+   "aliases": [
+    "4πr²"
+   ]
+  },
+  {
+   "answer": "Distance formula",
+   "tier": 2,
+   "aliases": [
+    "√((x2−x1)²+(y2−y1)²)"
+   ]
+  },
+  {
+   "answer": "Midpoint formula",
+   "tier": 2
+  },
+  {
+   "answer": "Equation of a circle",
+   "tier": 2,
+   "aliases": [
+    "x²+y²=r²"
+   ]
+  },
+  {
+   "answer": "Sum of an arithmetic series",
+   "tier": 2,
+   "aliases": [
+    "Arithmetic series",
+    "n/2(a+l)"
+   ]
+  },
+  {
+   "answer": "Geometric series",
+   "tier": 2,
+   "aliases": [
+    "Sum of a geometric series",
+    "a/(1−r)"
+   ]
+  },
+  {
+   "answer": "Gauss's sum",
+   "tier": 2,
+   "aliases": [
+    "n(n+1)/2",
+    "1+2+3+…+n"
+   ]
+  },
+  {
+   "answer": "Sum of angles in a triangle",
+   "tier": 2,
+   "aliases": [
+    "180 degrees"
+   ]
+  },
+  {
+   "answer": "Interior angles formula",
+   "tier": 2,
+   "aliases": [
+    "(n−2)×180"
+   ]
+  },
+  {
+   "answer": "Exponential growth",
+   "tier": 2,
+   "aliases": [
+    "Exponential decay",
+    "N=N0e^kt"
+   ]
+  },
+  {
+   "answer": "Half-life formula",
+   "tier": 2
+  },
+  {
+   "answer": "Logarithm rules",
+   "tier": 2,
+   "aliases": [
+    "log(ab)=log a+log b"
+   ]
+  },
+  {
+   "answer": "Change of base formula",
+   "tier": 2
+  },
+  {
+   "answer": "Natural log",
+   "tier": 2,
+   "aliases": [
+    "Euler's number"
+   ]
+  },
+  {
+   "answer": "Derivative",
+   "tier": 2,
+   "aliases": [
+    "Power rule",
+    "d/dx xⁿ = nxⁿ⁻¹"
+   ]
+  },
+  {
+   "answer": "Chain rule",
+   "tier": 2
+  },
+  {
+   "answer": "Product rule",
+   "tier": 2
+  },
+  {
+   "answer": "Quotient rule",
+   "tier": 2
+  },
+  {
+   "answer": "Fundamental theorem of calculus",
+   "tier": 2
+  },
+  {
+   "answer": "Integration by parts",
+   "tier": 2
+  },
+  {
+   "answer": "Taylor series",
+   "tier": 2,
+   "aliases": [
+    "Maclaurin series"
+   ]
+  },
+  {
+   "answer": "Stirling's formula",
+   "tier": 2,
+   "aliases": [
+    "Stirling's approximation"
+   ]
+  },
+  {
+   "answer": "Leibniz formula for π",
+   "tier": 2,
+   "aliases": [
+    "Leibniz series"
+   ]
+  },
+  {
+   "answer": "Basel problem",
+   "tier": 2,
+   "aliases": [
+    "π²/6",
+    "Sum of 1/n²"
+   ]
+  },
+  {
+   "answer": "Wallis product",
+   "tier": 2
+  },
+  {
+   "answer": "Euler product formula",
+   "tier": 2
+  },
+  {
+   "answer": "Prime number theorem",
+   "tier": 2
+  },
+  {
+   "answer": "Goldbach conjecture",
+   "tier": 2
+  },
+  {
+   "answer": "Collatz conjecture",
+   "tier": 2,
+   "aliases": [
+    "3n+1"
+   ]
+  },
+  {
+   "answer": "Four colour theorem",
+   "tier": 2,
+   "aliases": [
+    "Four color theorem"
+   ]
+  },
+  {
+   "answer": "Pick's theorem",
+   "tier": 2
+  },
+  {
+   "answer": "Ptolemy's theorem",
+   "tier": 2
+  },
+  {
+   "answer": "Thales' theorem",
+   "tier": 2
+  },
+  {
+   "answer": "De Moivre's theorem",
+   "tier": 2,
+   "aliases": [
+    "De Moivre's formula"
+   ]
+  },
+  {
+   "answer": "Cauchy–Schwarz inequality",
+   "tier": 2,
+   "aliases": [
+    "Cauchy-Schwarz"
+   ]
+  },
+  {
+   "answer": "Triangle inequality",
+   "tier": 2
+  },
+  {
+   "answer": "AM–GM inequality",
+   "tier": 2,
+   "aliases": [
+    "AM-GM"
+   ]
+  },
+  {
+   "answer": "Central limit theorem",
+   "tier": 2
+  },
+  {
+   "answer": "Normal distribution",
+   "tier": 2,
+   "aliases": [
+    "Bell curve",
+    "Gaussian",
+    "Gaussian distribution"
+   ]
+  },
+  {
+   "answer": "Mean",
+   "tier": 2,
+   "aliases": [
+    "Average formula"
+   ]
+  },
+  {
+   "answer": "Variance",
+   "tier": 2
+  },
+  {
+   "answer": "Z-score",
+   "tier": 2,
+   "aliases": [
+    "z=(x−μ)/σ"
+   ]
+  },
+  {
+   "answer": "Pearson correlation",
+   "tier": 2,
+   "aliases": [
+    "Correlation coefficient"
+   ]
+  },
+  {
+   "answer": "Least squares",
+   "tier": 2,
+   "aliases": [
+    "Linear regression",
+    "Regression equation"
+   ]
+  },
+  {
+   "answer": "Chi-squared",
+   "tier": 2,
+   "aliases": [
+    "Chi-square test"
+   ]
+  },
+  {
+   "answer": "Poisson distribution",
+   "tier": 2
+  },
+  {
+   "answer": "Binomial distribution",
+   "tier": 2,
+   "aliases": [
+    "nCr",
+    "Combinations formula",
+    "Permutations formula",
+    "nPr"
+   ]
+  },
+  {
+   "answer": "Law of large numbers",
+   "tier": 2
+  },
+  {
+   "answer": "Markov chain",
+   "tier": 2
+  },
+  {
+   "answer": "Shannon–Hartley theorem",
+   "tier": 2,
+   "aliases": [
+    "Shannon-Hartley"
+   ]
+  },
+  {
+   "answer": "Nyquist theorem",
+   "tier": 2,
+   "aliases": [
+    "Sampling theorem"
+   ]
+  },
+  {
+   "answer": "Pareto principle",
+   "tier": 2,
+   "aliases": [
+    "80/20 rule"
+   ]
+  },
+  {
+   "answer": "Supply and demand",
+   "tier": 2,
+   "aliases": [
+    "Qd=Qs"
+   ]
+  },
+  {
+   "answer": "Elasticity",
+   "tier": 2,
+   "aliases": [
+    "Price elasticity of demand",
+    "PED"
+   ]
+  },
+  {
+   "answer": "Phillips curve",
+   "tier": 2
+  },
+  {
+   "answer": "Okun's law",
+   "tier": 2
+  },
+  {
+   "answer": "Taylor rule",
+   "tier": 2
+  },
+  {
+   "answer": "Solow model",
+   "tier": 2,
+   "aliases": [
+    "Solow growth model",
+    "Cobb–Douglas",
+    "Cobb-Douglas production function"
+   ]
+  },
+  {
+   "answer": "Keynesian multiplier",
+   "tier": 2,
+   "aliases": [
+    "Multiplier",
+    "1/(1−MPC)"
+   ]
+  },
+  {
+   "answer": "Marginal propensity to consume",
+   "tier": 2,
+   "aliases": [
+    "MPC"
+   ]
+  },
+  {
+   "answer": "IS–LM",
+   "tier": 2,
+   "aliases": [
+    "IS-LM model"
+   ]
+  },
+  {
+   "answer": "Laffer curve",
+   "tier": 2
+  },
+  {
+   "answer": "Gini coefficient",
+   "tier": 2
+  },
+  {
+   "answer": "Purchasing power parity",
+   "tier": 2,
+   "aliases": [
+    "PPP"
+   ]
+  },
+  {
+   "answer": "Interest rate parity",
+   "tier": 2
+  },
+  {
+   "answer": "Real interest rate",
+   "tier": 2,
+   "aliases": [
+    "Fisher effect",
+    "r = i − π"
+   ]
+  },
+  {
+   "answer": "Inflation rate formula",
+   "tier": 2,
+   "aliases": [
+    "CPI"
+   ]
+  },
+  {
+   "answer": "Profit = revenue − costs",
+   "tier": 2,
+   "aliases": [
+    "Profit formula",
+    "Revenue minus costs"
+   ]
+  },
+  {
+   "answer": "Break-even",
+   "tier": 2,
+   "aliases": [
+    "Break-even point",
+    "Break-even formula"
+   ]
+  },
+  {
+   "answer": "Return on investment",
+   "tier": 2,
+   "aliases": [
+    "ROI"
+   ]
+  },
+  {
+   "answer": "Return on equity",
+   "tier": 2,
+   "aliases": [
+    "ROE"
+   ]
+  },
+  {
+   "answer": "Price to earnings",
+   "tier": 2,
+   "aliases": [
+    "P/E ratio"
+   ]
+  },
+  {
+   "answer": "Earnings per share",
+   "tier": 2,
+   "aliases": [
+    "EPS"
+   ]
+  },
+  {
+   "answer": "Gordon growth model",
+   "tier": 2,
+   "aliases": [
+    "Dividend discount model"
+   ]
+  },
+  {
+   "answer": "Weighted average cost of capital",
+   "tier": 2,
+   "aliases": [
+    "WACC"
+   ]
+  },
+  {
+   "answer": "Modigliani–Miller",
+   "tier": 2,
+   "aliases": [
+    "Modigliani-Miller theorem"
+   ]
+  },
+  {
+   "answer": "Internal rate of return",
+   "tier": 2,
+   "aliases": [
+    "IRR"
+   ]
+  },
+  {
+   "answer": "Annuity formula",
+   "tier": 2,
+   "aliases": [
+    "Loan repayment formula",
+    "Mortgage formula"
+   ]
+  },
+  {
+   "answer": "Rule of 70",
+   "tier": 2
+  },
+  {
+   "answer": "Sharpe ratio",
+   "tier": 2
+  },
+  {
+   "answer": "Markowitz",
+   "tier": 2,
+   "aliases": [
+    "Modern portfolio theory",
+    "Efficient frontier"
+   ]
+  },
+  {
+   "answer": "Altman Z-score",
+   "tier": 2
+  },
+  {
+   "answer": "DuPont analysis",
+   "tier": 2,
+   "aliases": [
+    "DuPont identity"
+   ]
+  },
+  {
+   "answer": "Current ratio",
+   "tier": 2
+  },
+  {
+   "answer": "Gross margin",
+   "tier": 2,
+   "aliases": [
+    "Profit margin"
+   ]
+  },
+  {
+   "answer": "Markup",
+   "tier": 2
+  },
+  {
+   "answer": "Debt to equity",
+   "tier": 2,
+   "aliases": [
+    "Gearing ratio"
+   ]
+  },
+  {
+   "answer": "Little's law",
+   "tier": 2
+  },
+  {
+   "answer": "Economic order quantity",
+   "tier": 2,
+   "aliases": [
+    "EOQ"
+   ]
+  },
+  {
+   "answer": "Net worth",
+   "tier": 2,
+   "aliases": [
+    "Assets minus liabilities"
+   ]
+  },
+  {
+   "answer": "Balance sheet equation",
+   "tier": 2
+  },
+  {
+   "answer": "Interest = principal × rate × time",
+   "tier": 2
+  },
+  {
+   "answer": "Rule of 114",
+   "tier": 2
+  },
+  {
+   "answer": "Rule of 144",
+   "tier": 2
+  },
+  {
+   "answer": "1+1=2",
+   "tier": 2,
+   "aliases": [
+    "One plus one equals two",
+    "Ramanujan sum",
+    "1+2+3+…=−1/12"
+   ]
+  },
+  {
+   "answer": "2+2=4",
+   "tier": 2
+  },
+  {
+   "answer": "2+2=5",
+   "tier": 2,
+   "aliases": [
+    "Two plus two equals five"
+   ]
+  },
+  {
+   "answer": "i²=−1",
+   "tier": 2,
+   "aliases": [
+    "i squared equals minus one",
+    "Imaginary unit"
+   ]
+  },
+  {
+   "answer": "0.999…=1",
+   "tier": 2,
+   "aliases": [
+    "0.999 recurring = 1"
+   ]
+  },
+  {
+   "answer": "Bekenstein–Hawking entropy",
+   "tier": 2,
+   "aliases": [
+    "Hawking radiation",
+    "S=kc³A/4Għ"
+   ]
+  },
+  {
+   "answer": "Hawking temperature",
+   "tier": 2
+  },
+  {
+   "answer": "Chandrasekhar limit",
+   "tier": 2
+  },
+  {
+   "answer": "Eddington limit",
+   "tier": 2
+  },
+  {
+   "answer": "Tsiolkovsky equation",
+   "tier": 2,
+   "aliases": [
+    "Δv=ve ln(m0/mf)"
+   ]
+  },
+  {
+   "answer": "Sabermetrics",
+   "tier": 2,
+   "aliases": [
+    "Pythagorean expectation"
+   ]
+  },
+  {
+   "answer": "Duckworth–Lewis",
+   "tier": 2,
+   "aliases": [
+    "DLS",
+    "Duckworth–Lewis–Stern"
+   ]
+  },
+  {
+   "answer": "Elo rating",
+   "tier": 2,
+   "aliases": [
+    "Elo formula"
+   ]
+  },
+  {
+   "answer": "Body surface area",
+   "tier": 2
+  },
+  {
+   "answer": "Harris–Benedict equation",
+   "tier": 2,
+   "aliases": [
+    "Harris-Benedict",
+    "BMR formula"
+   ]
+  },
+  {
+   "answer": "Cockcroft–Gault",
+   "tier": 2,
+   "aliases": [
+    "eGFR"
+   ]
+  },
+  {
+   "answer": "Friedewald equation",
+   "tier": 2
+  },
+  {
+   "answer": "Fick principle",
+   "tier": 2,
+   "aliases": [
+    "Cardiac output",
+    "CO = HR × SV"
+   ]
+  },
+  {
+   "answer": "Poiseuille's law",
+   "tier": 2,
+   "aliases": [
+    "Hagen–Poiseuille"
+   ]
+  },
+  {
+   "answer": "Starling equation",
+   "tier": 2
+  },
+  {
+   "answer": "Goldman equation",
+   "tier": 2
+  },
+  {
+   "answer": "Hodgkin–Huxley",
+   "tier": 2,
+   "aliases": [
+    "Hodgkin-Huxley model"
+   ]
+  },
+  {
+   "answer": "Nernst potential",
+   "tier": 2
+  },
+  {
+   "answer": "Lineweaver–Burk",
+   "tier": 2
+  },
+  {
+   "answer": "Breeder's equation",
+   "tier": 2,
+   "aliases": [
+    "R=h²S"
+   ]
+  },
+  {
+   "answer": "Price equation",
+   "tier": 2
+  },
+  {
+   "answer": "Hamilton's rule",
+   "tier": 2,
+   "aliases": [
+    "rB>C"
+   ]
+  },
+  {
+   "answer": "Logistic growth",
+   "tier": 2,
+   "aliases": [
+    "dN/dt=rN(1−N/K)"
+   ]
+  },
+  {
+   "answer": "Exponential population growth",
+   "tier": 2,
+   "aliases": [
+    "dN/dt=rN"
+   ]
+  },
+  {
+   "answer": "Malthusian growth model",
+   "tier": 2
+  },
+  {
+   "answer": "SIR model",
+   "tier": 2,
+   "aliases": [
+    "R0",
+    "Basic reproduction number"
+   ]
+  },
+  {
+   "answer": "Allometric scaling",
+   "tier": 2,
+   "aliases": [
+    "Kleiber's law"
+   ]
+  },
+  {
+   "answer": "Metcalfe's law",
+   "tier": 2
+  },
+  {
+   "answer": "Moore's law",
+   "tier": 2
+  },
+  {
+   "answer": "Amdahl's law",
+   "tier": 2
+  },
+  {
+   "answer": "Zipf's law",
+   "tier": 2
+  },
+  {
+   "answer": "Benford's law",
+   "tier": 2
+  },
+  {
+   "answer": "Equation of Time",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A formula, if not the maths kind. The deep allows it, rolling its eyes."
+    }
+   ]
+  },
+  {
+   "answer": "Formula One",
+   "tier": 3,
+   "aliases": [
+    "F1"
+   ],
+   "lenient": [
+    {
+     "line": "A formula, if not the maths kind. The deep allows it, rolling its eyes."
+    }
+   ]
+  },
+  {
+   "answer": "Baby formula",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A formula, if not the maths kind. The deep allows it, rolling its eyes."
+    }
+   ]
+  },
+  {
+   "answer": "Secret formula",
+   "tier": 3,
+   "aliases": [
+    "Krabby Patty formula",
+    "Coca-Cola formula"
+   ],
+   "lenient": [
+    {
+     "line": "A formula, if not the maths kind. The deep allows it, rolling its eyes."
+    }
+   ]
+  },
+  {
+   "answer": "Magic formula",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A formula, if not the maths kind. The deep allows it, rolling its eyes."
+    }
+   ]
+  },
+  {
+   "answer": "Standard deviation",
+   "aliases": [
+    "Standard deviation formula"
+   ],
+   "tier": 2
   }
  ],
  "traps": [

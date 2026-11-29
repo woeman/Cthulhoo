@@ -6,7 +6,7 @@ Rules: Any named typeface or font family, from hand-set metal type to the fonts 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (471 answers)
+## Accepted now (508 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -14,13 +14,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Times New Roman — Times | Times Roman | TNR | New Times Roman | Times New Roman Bold | Times New Roman Italic | Times New Roman Light | Times New Roman Regular
 - Arial — Ariel | Arial Black | Arial Unicode | Arial Nova | Arial Bold | Arial Italic | Arial Light | Arial Regular
-- Comic Sans — Comic Sans MS | Comic Sans Bold | Comic Sans Italic | Comic Sans Light | Comic Sans Regular
+- Comic Sans — Comic Sans MS | Comic Sans Bold | Comic Sans Italic | Comic Sans Light | Comic Sans Regular | Comic Sans Pro
 - Helvetica — Helvetica Neue | Neue Haas Grotesk | Neue Helvetica | Helvetica Now | Helvetica Narrow | Helvetica Bold | Helvetica Italic | Helvetica Light | Helvetica Regular
 - Calibri — Calibri Bold | Calibri Italic | Calibri Regular
-- Verdana — Verdana Bold | Verdana Italic | Verdana Light | Verdana Regular
+- Verdana — Verdana Bold | Verdana Italic | Verdana Light | Verdana Regular | Verdana Pro
 - Courier — Courier font | Courier Bold | Courier Italic | Courier Light | Courier Regular
-- Georgia — Georgia Bold | Georgia Italic | Georgia Light | Georgia Regular
-- Garamond — Adobe Garamond | EB Garamond | Stempel Garamond | Apple Garamond | Garamond Premier | ITC Garamond | Monotype Garamond | Garamond Bold | Garamond Italic | Garamond Light | Garamond Regular
+- Georgia — Georgia Bold | Georgia Italic | Georgia Light | Georgia Regular | Georgia Pro
+- Garamond — Adobe Garamond | EB Garamond | Stempel Garamond | Apple Garamond | Garamond Premier | ITC Garamond | Monotype Garamond | Garamond Bold | Garamond Italic | Garamond Light | Garamond Regular | Claude Garamond
 - Wingdings — Wingdings 2 | Wingdings 3 | Wingdings Bold | Wingdings Italic | Wingdings Light | Wingdings Regular
 
 ### Tier 2: common (20)
@@ -30,19 +30,19 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Impact — Impact Bold | Impact Italic | Impact Light | Impact Regular
 - Futura — Futura PT | Futura Bold | Futura Italic | Futura Light | Futura Regular
 - Gill Sans — Gill Sans MT | Gills Sans | Gill Sans Nova | Gill Sans Ultra Bold | Gill Kayo | Gill Sans Bold | Gill Sans Italic | Gill Sans Light | Gill Sans Regular
-- Baskerville — Libre Baskerville | Baskerville Old Face | Baskerville Bold | Baskerville Italic | Baskerville Light | Baskerville Regular
+- Baskerville — Libre Baskerville | Baskerville Old Face | Baskerville Bold | Baskerville Italic | Baskerville Light | Baskerville Regular | John Baskerville
 - Tahoma — Tahoma Bold | Tahoma Italic | Tahoma Light | Tahoma Regular
 - Trebuchet MS — Trebuchet | Trebuchet MS Bold | Trebuchet MS Italic | Trebuchet MS Light | Trebuchet MS Regular
 - Cambria — Cambria Math | Cambria Bold | Cambria Italic | Cambria Light | Cambria Regular
 - Century Gothic — Century Gothic Bold | Century Gothic Italic | Century Gothic Light | Century Gothic Regular
 - Lucida — Lucida Sans | Lucida Bright | Lucida Sans Unicode | Lucida Fax | Lucida Bold | Lucida Italic | Lucida Light | Lucida Regular
 - Palatino — Palatino Linotype | Palatino Bold | Palatino Italic | Palatino Light | Palatino Regular
-- Bodoni — Bodoni MT | Bodoni 72 | Bauer Bodoni | Bodoni Poster | ITC Bodoni | Bodoni Bold | Bodoni Italic | Bodoni Light | Bodoni Regular
+- Bodoni — Bodoni MT | Bodoni 72 | Bauer Bodoni | Bodoni Poster | ITC Bodoni | Bodoni Bold | Bodoni Italic | Bodoni Light | Bodoni Regular | Giambattista Bodoni
 - Rockwell — Rockwell Extra Bold | Rockwell Bold | Rockwell Italic | Rockwell Light | Rockwell Regular
-- Franklin Gothic — ITC Franklin Gothic | Franklin Gothic Bold | Franklin Gothic Italic | Franklin Gothic Light | Franklin Gothic Regular
-- Segoe UI — Segoe | Segoe UI Emoji | Segoe UI Variable | Segoe UI Symbol | Segoe UI Bold | Segoe UI Italic | Segoe UI Light | Segoe UI Regular
+- Franklin Gothic — ITC Franklin Gothic | Franklin Gothic Bold | Franklin Gothic Italic | Franklin Gothic Light | Franklin Gothic Regular | Franklin
+- Segoe UI — Segoe | Segoe UI Emoji | Segoe UI Variable | Segoe UI Symbol | Segoe UI Bold | Segoe UI Italic | Segoe UI Light | Segoe UI Regular | Segoe Pro
 - Roboto — Roboto Mono | Roboto Slab | Roboto Condensed | Roboto Flex | Roboto Serif | Roboto Bold | Roboto Italic | Roboto Light | Roboto Regular
-- Open Sans — Open Sans Bold | Open Sans Italic | Open Sans Light | Open Sans Regular
+- Open Sans — Open Sans Bold | Open Sans Italic | Open Sans Light | Open Sans Regular | Open Sans Condensed
 - Brush Script — Brush Script MT | Brush Script Bold | Brush Script Italic | Brush Script Light | Brush Script Regular
 - Old English Text — Old English | Old English Text MT | Old English Text Bold | Old English Text Italic | Old English Text Light | Old English Text Regular
 
@@ -50,14 +50,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Johnston — Johnston Sans | New Johnston | Johnston Underground | London Underground font | Johnston100
 - Transport — Transport typeface | New Transport | GDS Transport
-- Frutiger — Frutiger Next | Neue Frutiger
+- Frutiger — Frutiger Next | Neue Frutiger | Adrian Frutiger
 - Univers — Linotype Univers | Univers Next
 - Didot — Firmin Didot
-- Caslon — Adobe Caslon | Caslon Old Face | Big Caslon | Caslon 540
-- Optima
-- Gotham — Gotham Rounded
-- Avenir — Avenir Next
-- Proxima Nova
+- Caslon — Adobe Caslon | Caslon Old Face | Big Caslon | Caslon 540 | William Caslon
+- Optima — Optima Nova
+- Gotham — Gotham Rounded | Gotham Narrow | Gotham Bold
+- Avenir — Avenir Next | Avenir Book
+- Proxima Nova — Proxima
 - Lato
 - Montserrat
 - Poppins
@@ -66,7 +66,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Noto — Noto Sans | Noto Serif | Noto IKEA | Noto Color Emoji
 - Ubuntu — Ubuntu Mono
 - San Francisco — SF Pro | SF Mono | SF Compact
-- Aptos — Bierstadt
+- Aptos — Bierstadt | Aptos Display | Aptos Narrow
 - Consolas
 - Lucida Console
 - Book Antiqua — Antiqua
@@ -75,7 +75,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Copperplate Gothic — Copperplate
 - Cooper Black — Cooper | Cooper Old Style
 - Algerian
-- Trajan
+- Trajan — Trajan Pro
 - Goudy Old Style — Goudy
 - Avant Garde — ITC Avant Garde | Avant Garde Gothic
 - DIN — DIN 1451 | FF DIN | DIN Next | DIN Pro
@@ -85,7 +85,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Webdings
 - Zapf Dingbats — Dingbats
 - Myriad — Myriad Pro
-- Bebas Neue
+- Bebas Neue — Bebas
 - Raleway
 - Arial Narrow
 - ITC Benguiat — Benguiat
@@ -109,16 +109,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Centaur
 - Plantin
 - Janson
-- Sabon
+- Sabon — Sabon Next
 - Minion — Minion Pro
 - Perpetua — Perpetua Titling | Perpetua Titling MT
 - Cheltenham
 - Century
-- Clarendon
+- Clarendon — Clarendon Bold
 - Souvenir
 - Windsor
 - Charter
-- Hoefler Text
+- Hoefler Text — Hoefler
 - Mrs Eaves
 - Candara
 - Constantia
@@ -151,7 +151,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lobster
 - Pacifico
 - Oswald
-- Playfair Display
+- Playfair Display — Playfair
 - Merriweather
 - Nunito
 - PT Sans
@@ -177,7 +177,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Broadway
 - Playbill
 - American Typewriter
-- Arial Rounded — Arial Rounded MT
+- Arial Rounded — Arial Rounded MT | Arial Rounded MT Bold
 - Segoe Print
 - Calibri Light
 - Mangal
@@ -185,7 +185,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Interstate
 - Sassoon — Sassoon Primary | Sassoon Infant
 
-### Tier 5: expert (306)
+### Tier 5: expert (343)
 
 - Microgramma
 - Syntax
@@ -400,7 +400,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Miriam
 - ProFont
 - Victor Mono
-- Operator Mono
+- Operator Mono — Operator
 - Anonymous Pro
 - Berkeley Mono
 - Comic Mono
@@ -435,7 +435,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Euclid — Euclid Circular
 - Cera Pro — Cera
 - Sofia Pro
-- Museo Sans — Museo
+- Museo Sans — Museo | Museo Slab
 - Nexa
 - GT Walsheim — Walsheim
 - GT America
@@ -493,20 +493,58 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Prestige Elite
 - Star Jedi
 - Waltograph
+- Aktiv Grotesk
+- Benton Sans
+- Carlito
+- Courier 10 Pitch
+- Orator
+- Sharp Sans
+- Domaine
+- Pitch
+- Tungsten
+- Ringside
+- Akira
+- Neue Montreal
+- Selawik
+- Century Expanded
+- Antique Olive
+- Rotis
+- Thesis
+- Officina
+- Fedra
+- Greta
+- Arnhem
+- Fresco
+- Collis
+- Calluna
+- Lyon — Lyon Text | Lyon Display
+- MICR — E-13B | MICR E-13B
+- National — National 2
+- FF Unit
+- FF Dax — Dax
+- FF Scala — Scala
+- FF Quadraat — Quadraat
+- FF Fago
+- VAG Rounded — VAG
+- NSW Foundation — NSW Foundation Font | NSW Foundation Style | Foundation Font | Foundation Handwriting | NSW Foundation Handwriting
+- Victorian Modern Cursive — Victorian Cursive | Vic Modern Cursive
+- Queensland Modern Cursive — Queensland Beginners | Queensland Cursive | QLD Beginners
+- SA Pre-cursive — South Australian Pre-cursive
 
 ### Tier 6: rare jackpots (2)
 
 - Doves Type — Doves | Doves Press type | Doves Press
 - Poliphilus — Monotype Poliphilus
 
-## Refused on purpose (7)
+## Refused on purpose (8)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Font | Typeface | Fonts | Default font | Text — "Which font? The deep wants its name."
-- Serif | Sans serif | Sans | Slab serif | Monospace | Script | Handwriting | Italic | Bold | Cursive | Calligraphy | Blackletter | Gothic | Capitals | Small caps | Lowercase | Uppercase | Roman — "A family trait, not a typeface. Name one."
+- Serif | Sans serif | Sans | Slab serif | Monospace | Script | Handwriting | Italic | Bold | Cursive | Calligraphy | Blackletter | Gothic | Capitals | Small caps | Lowercase | Uppercase | Roman | Fat Face | Egyptian — "A family trait, not a typeface. Name one."
 - Microsoft Word | Word | Photoshop | Google Docs | Canva | InDesign — "A program, not a typeface."
-- Morse code | Braille | Semaphore | Shorthand | Emoji | Hieroglyphics — "A code or a script, not a typeface."
+- Morse code | Braille | Semaphore | Shorthand | Emoji | Hieroglyphics | Cuneiform — "A code or a script, not a typeface."
 - Lorem ipsum — "Placeholder text, not a typeface."
 - Gutenberg | Johannes Gutenberg — "The man who brought movable type to Europe, not a typeface."
 - William Caxton — "The printer who brought the press to England in 1476, not a typeface."
+- Monotype | Linotype | Adobe | Adobe Fonts | Google Fonts — "A type foundry, not a typeface. Name one of its fonts."

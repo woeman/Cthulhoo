@@ -6,50 +6,50 @@ Rules: Any part or structure of a plant or flower, from root to seed.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (84 answers)
+## Accepted now (232 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (6)
 
-- Leaf — Leaves
-- Root — Roots
-- Stem — Stems | Stalk
-- Flower — Flowers | Bloom | Blossom
-- Seed — Seeds
-- Petal — Petals
+- Leaf — Leaves | Leaflet | Foliage
+- Root — Roots | Root system | Rootlet
+- Stem — Stems | Stalk | Stem of a plant | Main stem
+- Flower — Flowers | Bloom | Blossom | Floret
+- Seed — Seeds | Seedling | Pip | Pips
+- Petal — Petals | Petals of a flower
 
 ### Tier 2: common (27)
 
-- Fruit
+- Fruit — Berry | Berries
 - Branch — Branches | Twig | Twigs
 - Trunk
-- Bark
-- Thorn — Thorns | Prickle | Spine | Spines
-- Bud — Buds
-- Pollen
-- Stamen — Stamens
-- Pistil — Carpel
-- Stigma
+- Bark — Outer bark | Inner bark
+- Thorn — Thorns | Prickle | Spine | Spines | Barb
+- Bud — Buds | Flower bud | Leaf bud
+- Pollen — Pollen grain
+- Stamen — Stamens | Androecium
+- Pistil — Carpel | Gynoecium
+- Stigma — Stigmata
 - Style
-- Ovary
+- Ovary — Ovaries
 - Anther — Anthers
 - Filament
-- Sepal — Sepals
-- Nectar — Nectary
-- Shoot — Shoots
+- Sepal — Sepals | Sepals of a flower
+- Nectar — Nectary | Nectaries | Nectar gland
+- Shoot — Shoots | New growth
 - Bulb — Bulbs
 - Tuber — Tubers
-- Vein — Veins
+- Vein — Veins | Leaf vein | Venation
 - Chlorophyll
-- Chloroplast — Chloroplasts
+- Chloroplast — Chloroplasts | Plastid
 - Stomata — Stoma | Stomates
-- Xylem
-- Phloem
-- Cuticle
+- Xylem — Xylem vessels | Vessels | Tracheids
+- Phloem — Sieve tubes | Companion cells
+- Cuticle — Waxy cuticle
 - Node — Internode
 
-### Tier 3: known to fans (50)
+### Tier 3: known to fans (198)
 
 - Root hair — Root hairs
 - Taproot
@@ -57,50 +57,198 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Runner — Stolon
 - Corm
 - Tendril — Tendrils
-- Cotyledon — Seed leaf
+- Cotyledon — Seed leaf | Seed leaves | Dicotyledon | Monocotyledon
 - Embryo
 - Seed coat — Testa
 - Endosperm
 - Ovule
 - Receptacle
-- Pedicel — Peduncle
+- Pedicel — Peduncle | Flower stalk
 - Petiole — Leaf stalk
-- Blade — Lamina
+- Blade — Lamina | Leaf blade
 - Midrib
-- Axil — Axillary bud
-- Terminal bud
-- Cambium
-- Pith
+- Axil — Axillary bud | Leaf axil
+- Terminal bud — Apical bud | Apical meristem
+- Cambium — Vascular cambium | Cork cambium
+- Pith — Albedo
 - Cortex
-- Epidermis
+- Epidermis — Upper epidermis | Lower epidermis
 - Guard cells
-- Palisade layer — Spongy layer | Mesophyll
-- Calyx
+- Palisade layer — Spongy layer | Mesophyll | Palisade cells | Palisade mesophyll | Spongy mesophyll
+- Calyx — Calyxes
 - Corolla
 - Bract
 - Spathe — Spadix
 - Catkin
-- Cone — Pine cone
+- Cone — Pine cone | Fir cone
 - Spore — Spores
 - Frond
-- Needle — Needles
+- Needle — Needles | Pine needles
 - Sap
 - Resin
 - Germ
-- Husk — Hull | Shell | Pod
+- Husk — Hull | Shell | Pod | Pods | Seed pod
 - Kernel
-- Pit — Stone
-- Rind — Peel | Skin
+- Pit — Stone | Pits
+- Rind — Peel | Skin | Zest
 - Flesh — Pulp
-- Core
+- Core — Apple core
 - Heartwood — Sapwood
-- Tree ring — Growth ring | Rings
+- Tree ring — Growth ring | Rings | Annual rings
 - Leaf scar — Lenticel
 - Ligule — Stipule
 - Aerial root — Prop root | Pneumatophore
 - Haustorium
 - Pappus
 - Burr — Bur
+- Meristem — Meristems
+- Root cap
+- Root tip
+- Root nodule — Nodules
+- Lateral root
+- Fibrous roots — Fibrous root
+- Adventitious root — Adventitious roots
+- Buttress root — Buttress roots
+- Storage root
+- Tuberous root
+- Rootstock
+- Crown
+- Canopy
+- Limb
+- Bough
+- Sprig
+- Spur
+- Sucker — Suckers
+- Water shoot
+- Offset
+- Pup
+- Bulbil
+- Plantlet
+- Cladode
+- Phylloclade
+- Scape
+- Rachis
+- Inflorescence
+- Raceme
+- Panicle
+- Umbel
+- Spike
+- Spikelet
+- Capitulum — Flower head
+- Disc florets — Ray florets
+- Cyme
+- Corymb
+- Tepal — Tepals
+- Perianth
+- Hypanthium
+- Nectar guide
+- Anther sac
+- Pollen sac
+- Pollen tube
+- Micropyle
+- Funicle
+- Placenta
+- Locule
+- Septum
+- Hilum
+- Radicle
+- Plumule
+- Hypocotyl
+- Epicotyl
+- Coleoptile
+- Coleorhiza
+- Scutellum
+- Aleurone layer
+- Bran
+- Awn
+- Glume
+- Lemma
+- Palea
+- Chaff
+- Ear — Ear of corn | Cob
+- Silk — Corn silk
+- Tassel
+- Pericarp
+- Exocarp
+- Mesocarp
+- Endocarp
+- Aril
+- Elaiosome
+- Caruncle
+- Samara — Helicopter seed | Wing
+- Achene
+- Nut — Nutshell
+- Drupe
+- Pome
+- Legume
+- Capsule
+- Silique
+- Follicle
+- Caryopsis
+- Hip — Rose hip
+- Flavedo
+- Juice vesicles
+- Cell wall
+- Cellulose
+- Lignin
+- Vacuole
+- Central vacuole
+- Starch grain — Starch
+- Chromoplast
+- Amyloplast
+- Plasmodesmata
+- Collenchyma
+- Sclerenchyma
+- Parenchyma
+- Endodermis
+- Casparian strip
+- Pericycle
+- Vascular bundle — Vascular bundles
+- Vascular tissue
+- Ground tissue
+- Dermal tissue
+- Hypodermis
+- Bundle sheath
+- Cork
+- Phellem
+- Resin duct — Resin canal
+- Latex
+- Gum
+- Wax
+- Trichome — Trichomes | Leaf hairs | Hairs
+- Glandular hairs
+- Stinging hairs
+- Aerenchyma
+- Mycorrhiza — Mycorrhizae
+- Pseudobulb
+- Keiki
+- Climbing roots
+- Holdfast
+- Phyllode
+- Ocrea
+- Pulvinus
+- Sheath — Leaf sheath
+- Auricle
+- Leaf margin — Margin
+- Leaf tip — Apex
+- Leaf base
+- Serration
+- Lobe — Lobes
+- Sinus
+- Petiolule
+- Sapling
+- Clove
+- Garlic clove
+- Acorn
+- Conker
+- Gumnut
+- Wattle
+- Thistle down
+- Dandelion clock
+- Wood — Timber
+- Grain
+- Wheat germ
+- Flower spur
 
 ### Tier 6: rare jackpots (1)
 

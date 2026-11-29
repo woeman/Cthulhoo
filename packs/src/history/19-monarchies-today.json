@@ -16,7 +16,18 @@
     "England",
     "Scotland",
     "Wales",
-    "Northern Ireland"
+    "Northern Ireland",
+    "Blighty",
+    "England and Wales",
+    "Britain UK",
+    "British",
+    "Brit",
+    "Brits",
+    "English",
+    "Scottish",
+    "Scots",
+    "Welsh",
+    "Northern Irish"
    ],
    "tier": 1,
    "lore": "Its King is head of state of fifteen countries in all, this one included.",
@@ -29,6 +40,25 @@
       "Northern Ireland"
      ],
      "line": "{said} is one part of the United Kingdom, which shares one monarch. Counted."
+    },
+    {
+     "said": [
+      "Blighty"
+     ],
+     "line": "That's the country by its nickname. The deep counts it."
+    },
+    {
+     "said": [
+      "British",
+      "Brit",
+      "Brits",
+      "English",
+      "Scottish",
+      "Scots",
+      "Welsh",
+      "Northern Irish"
+     ],
+     "line": "That's what its people are called. The deep counts the country."
     }
    ]
   },
@@ -36,10 +66,23 @@
    "answer": "Spain",
    "aliases": [
     "España",
-    "Kingdom of Spain"
+    "Kingdom of Spain",
+    "Spanish",
+    "Spaniard",
+    "Spaniards"
    ],
    "tier": 1,
-   "lore": "Spain restored its monarchy in 1975, after the death of Franco."
+   "lore": "Spain restored its monarchy in 1975, after the death of Franco.",
+   "lenient": [
+    {
+     "said": [
+      "Spanish",
+      "Spaniard",
+      "Spaniards"
+     ],
+     "line": "That's what its people are called. The deep counts the country."
+    }
+   ]
   },
   {
    "answer": "Netherlands",
@@ -47,7 +90,9 @@
     "Holland",
     "Holand",
     "Kingdom of the Netherlands",
-    "Nederland"
+    "Nederland",
+    "Kingdom of Netherlands",
+    "Dutch"
    ],
    "tier": 1,
    "lenient": [
@@ -57,6 +102,12 @@
       "Holand"
      ],
      "line": "Holland is two provinces. The king has the other ten as well. Counted."
+    },
+    {
+     "said": [
+      "Dutch"
+     ],
+     "line": "That's what its people are called. The deep counts the country."
     }
    ]
   },
@@ -64,28 +115,60 @@
    "answer": "Sweden",
    "aliases": [
     "Sverige",
-    "Kingdom of Sweden"
+    "Kingdom of Sweden",
+    "Swedish",
+    "Swede"
    ],
    "tier": 1,
-   "lore": "Its King has no political power at all, and doesn't even sign the laws."
+   "lore": "Its King has no political power at all, and doesn't even sign the laws.",
+   "lenient": [
+    {
+     "said": [
+      "Swedish",
+      "Swede"
+     ],
+     "line": "That's what its people are called. The deep counts the country."
+    }
+   ]
   },
   {
    "answer": "Norway",
    "aliases": [
     "Norge",
-    "Kingdom of Norway"
+    "Kingdom of Norway",
+    "Norwegia",
+    "Norwegian"
    ],
    "tier": 1,
-   "lore": "In 1905 Norwegians voted for a monarchy, and a Danish prince took the throne as Haakon VII."
+   "lore": "In 1905 Norwegians voted for a monarchy, and a Danish prince took the throne as Haakon VII.",
+   "lenient": [
+    {
+     "said": [
+      "Norwegian"
+     ],
+     "line": "That's what its people are called. The deep counts the country."
+    }
+   ]
   },
   {
    "answer": "Denmark",
    "aliases": [
     "Danmark",
-    "Kingdom of Denmark"
+    "Kingdom of Denmark",
+    "Danish",
+    "Dane"
    ],
    "tier": 1,
-   "lore": "Margrethe II abdicated in January 2024, and her son became Frederik X."
+   "lore": "Margrethe II abdicated in January 2024, and her son became Frederik X.",
+   "lenient": [
+    {
+     "said": [
+      "Danish",
+      "Dane"
+     ],
+     "line": "That's what its people are called. The deep counts the country."
+    }
+   ]
   },
   {
    "answer": "Belgium",
@@ -93,119 +176,358 @@
     "Belgique",
     "Kingdom of Belgium",
     "België",
-    "Belgien"
+    "Belgien",
+    "Belgian"
    ],
    "tier": 1,
-   "lore": "Its monarchs are King or Queen of the Belgians, not of Belgium."
+   "lore": "Its monarchs are King or Queen of the Belgians, not of Belgium.",
+   "lenient": [
+    {
+     "said": [
+      "Belgian"
+     ],
+     "line": "That's what its people are called. The deep counts the country."
+    }
+   ]
   },
   {
    "answer": "Japan",
    "aliases": [
     "Nippon",
-    "Nihon"
+    "Nihon",
+    "State of Japan",
+    "Nippon Japan",
+    "Nippon-koku",
+    "Kingdom of Japan",
+    "Empire of Japan",
+    "Japanese Empire",
+    "Japanese"
    ],
    "tier": 1,
-   "lore": "The Emperor of Japan is the only reigning monarch in the world with the title of emperor."
+   "lore": "The Emperor of Japan is the only reigning monarch in the world with the title of emperor.",
+   "lenient": [
+    {
+     "said": [
+      "Kingdom of Japan"
+     ],
+     "line": "Japan has an emperor, not a king. Counted."
+    },
+    {
+     "said": [
+      "Empire of Japan",
+      "Japanese Empire"
+     ],
+     "line": "The empire ended in 1947. The emperor didn't. Counted."
+    },
+    {
+     "said": [
+      "Japanese"
+     ],
+     "line": "That's what its people are called. The deep counts the country."
+    }
+   ]
   },
   {
    "answer": "Monaco",
    "aliases": [
-    "Principality of Monaco"
+    "Principality of Monaco",
+    "Kingdom of Monaco",
+    "Monte Carlo",
+    "Monegasque"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Kingdom of Monaco"
+     ],
+     "line": "Monaco has a prince, not a king. Counted."
+    },
+    {
+     "said": [
+      "Monte Carlo"
+     ],
+     "line": "Monte Carlo is a district of Monaco. Counted."
+    },
+    {
+     "said": [
+      "Monegasque"
+     ],
+     "line": "That's what its people are called. The deep counts the country."
+    }
+   ]
   },
   {
    "answer": "Saudi Arabia",
    "aliases": [
     "Saudi",
     "KSA",
-    "Kingdom of Saudi Arabia"
+    "Kingdom of Saudi Arabia",
+    "Kingdom of Saudi",
+    "Saudi Arabian"
    ],
    "tier": 2,
-   "lore": "The country takes its name from its ruling family, the House of Saud."
+   "lore": "The country takes its name from its ruling family, the House of Saud.",
+   "lenient": [
+    {
+     "said": [
+      "Saudi Arabian"
+     ],
+     "line": "That's what its people are called. The deep counts the country."
+    }
+   ]
   },
   {
    "answer": "Thailand",
    "aliases": [
     "Siam",
-    "Kingdom of Thailand"
+    "Kingdom of Thailand",
+    "Prathet Thai",
+    "Thai"
    ],
    "tier": 2,
-   "lore": "King Bhumibol reigned for seventy years, from 1946 to 2016."
+   "lore": "King Bhumibol reigned for seventy years, from 1946 to 2016.",
+   "lenient": [
+    {
+     "said": [
+      "Thai"
+     ],
+     "line": "That's what its people are called. The deep counts the country."
+    }
+   ]
   },
   {
    "answer": "Canada",
-   "tier": 2
+   "aliases": [
+    "Dominion of Canada",
+    "Canadian",
+    "Kingdom of Canada"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Dominion of Canada"
+     ],
+     "line": "That's the old name. Same country, same throne. Counted."
+    },
+    {
+     "said": [
+      "Canadian"
+     ],
+     "line": "That's what its people are called. The deep counts the country."
+    },
+    {
+     "said": [
+      "Kingdom of Canada"
+     ],
+     "line": "Wrong title, right throne. Counted."
+    }
+   ]
   },
   {
    "answer": "Australia",
    "aliases": [
     "Commonwealth of Australia",
     "Austrlia",
-    "Austraia"
+    "Austraia",
+    "Oz",
+    "Aus",
+    "Down Under",
+    "Straya",
+    "Australian",
+    "Aussie",
+    "Kingdom of Australia"
    ],
    "tier": 2,
-   "lore": "In a referendum in 1999, Australians voted to keep the monarchy."
+   "lore": "In a referendum in 1999, Australians voted to keep the monarchy.",
+   "lenient": [
+    {
+     "said": [
+      "Down Under",
+      "Straya"
+     ],
+     "line": "That's the country by its nickname. The deep counts it."
+    },
+    {
+     "said": [
+      "Australian",
+      "Aussie"
+     ],
+     "line": "That's what its people are called. The deep counts the country."
+    },
+    {
+     "said": [
+      "Kingdom of Australia"
+     ],
+     "line": "Wrong title, right throne. Counted."
+    }
+   ]
   },
   {
    "answer": "Jordan",
    "aliases": [
     "Hashemite Kingdom of Jordan",
-    "Transjordan"
+    "Transjordan",
+    "Kingdom of Jordan",
+    "Jordanie",
+    "Jordanian"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Jordanian"
+     ],
+     "line": "That's what its people are called. The deep counts the country."
+    }
+   ]
   },
   {
    "answer": "Morocco",
    "aliases": [
     "Maroc",
     "Morroco",
-    "Kingdom of Morocco"
+    "Kingdom of Morocco",
+    "Moroccan"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Moroccan"
+     ],
+     "line": "That's what its people are called. The deep counts the country."
+    }
+   ]
   },
   {
    "answer": "Luxembourg",
    "aliases": [
     "Luxemburg",
     "Grand Duchy of Luxembourg",
-    "Lëtzebuerg"
+    "Lëtzebuerg",
+    "Luxembourger",
+    "Luxembourgish",
+    "Kingdom of Luxembourg"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Luxembourger",
+      "Luxembourgish"
+     ],
+     "line": "That's what its people are called. The deep counts the country."
+    },
+    {
+     "said": [
+      "Kingdom of Luxembourg"
+     ],
+     "line": "Wrong title, right throne. Counted."
+    }
+   ]
   },
   {
    "answer": "Liechtenstein",
    "aliases": [
     "Lichtenstein",
-    "Principality of Liechtenstein"
+    "Principality of Liechtenstein",
+    "Liechtensteiner",
+    "Kingdom of Liechtenstein"
    ],
    "tier": 2,
-   "lore": "Its prince holds more power than most European monarchs, including a veto over new laws."
+   "lore": "Its prince holds more power than most European monarchs, including a veto over new laws.",
+   "lenient": [
+    {
+     "said": [
+      "Liechtensteiner"
+     ],
+     "line": "That's what its people are called. The deep counts the country."
+    },
+    {
+     "said": [
+      "Kingdom of Liechtenstein"
+     ],
+     "line": "Wrong title, right throne. Counted."
+    }
+   ]
   },
   {
    "answer": "New Zealand",
    "aliases": [
     "NZ",
-    "Aotearoa"
+    "Aotearoa",
+    "Dominion of New Zealand",
+    "New Zealander",
+    "Kiwi",
+    "Kingdom of New Zealand"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Dominion of New Zealand"
+     ],
+     "line": "That's the old name. Same country, same throne. Counted."
+    },
+    {
+     "said": [
+      "New Zealander",
+      "Kiwi"
+     ],
+     "line": "That's what its people are called. The deep counts the country."
+    },
+    {
+     "said": [
+      "Kingdom of New Zealand"
+     ],
+     "line": "Wrong title, right throne. Counted."
+    }
+   ]
   },
   {
    "answer": "Bhutan",
    "aliases": [
     "Druk Yul",
-    "Kingdom of Bhutan"
+    "Kingdom of Bhutan",
+    "Bhutanese"
    ],
    "tier": 2,
-   "lore": "It measures Gross National Happiness, an idea of its fourth king."
+   "lore": "It measures Gross National Happiness, an idea of its fourth king.",
+   "lenient": [
+    {
+     "said": [
+      "Bhutanese"
+     ],
+     "line": "That's what its people are called. The deep counts the country."
+    }
+   ]
   },
   {
    "answer": "Brunei",
    "aliases": [
-    "Brunei Darussalam"
+    "Brunei Darussalam",
+    "Bruneian",
+    "Kingdom of Brunei",
+    "Sultanate of Brunei"
    ],
    "tier": 3,
-   "lore": "Its sultan is also its prime minister, and has reigned since 1967."
+   "lore": "Its sultan is also its prime minister, and has reigned since 1967.",
+   "lenient": [
+    {
+     "said": [
+      "Bruneian"
+     ],
+     "line": "That's what its people are called. The deep counts the country."
+    },
+    {
+     "said": [
+      "Kingdom of Brunei"
+     ],
+     "line": "Wrong title, right throne. Counted."
+    }
+   ]
   },
   {
    "answer": "Vatican City",
@@ -215,7 +537,10 @@
     "Vatican City State",
     "Vatican State",
     "State of the Vatican City",
-    "Città del Vaticano"
+    "Città del Vaticano",
+    "State of Vatican City",
+    "City of the Vatican",
+    "Holy See Vatican"
    ],
    "tier": 3,
    "lore": "The world's smallest country, ruled by an elected monarch: the Pope."
@@ -223,55 +548,155 @@
   {
    "answer": "Qatar",
    "aliases": [
-    "State of Qatar"
+    "State of Qatar",
+    "Qatari",
+    "Kingdom of Qatar",
+    "Emirate of Qatar"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Qatari"
+     ],
+     "line": "That's what its people are called. The deep counts the country."
+    },
+    {
+     "said": [
+      "Kingdom of Qatar"
+     ],
+     "line": "Wrong title, right throne. Counted."
+    }
+   ]
   },
   {
    "answer": "United Arab Emirates",
    "aliases": [
     "UAE",
-    "Emirates"
+    "Emirates",
+    "Emirati"
    ],
    "tier": 3,
-   "lore": "Each of its seven emirates has its own ruler, and they choose the president from among them."
+   "lore": "Each of its seven emirates has its own ruler, and they choose the president from among them.",
+   "lenient": [
+    {
+     "said": [
+      "Emirati"
+     ],
+     "line": "That's what its people are called. The deep counts the country."
+    }
+   ]
   },
   {
    "answer": "Kuwait",
    "aliases": [
-    "State of Kuwait"
+    "State of Kuwait",
+    "Kuwaiti",
+    "Kingdom of Kuwait",
+    "Emirate of Kuwait"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Kuwaiti"
+     ],
+     "line": "That's what its people are called. The deep counts the country."
+    },
+    {
+     "said": [
+      "Kingdom of Kuwait"
+     ],
+     "line": "Wrong title, right throne. Counted."
+    }
+   ]
   },
   {
    "answer": "Oman",
    "aliases": [
-    "Sultanate of Oman"
+    "Sultanate of Oman",
+    "Kingdom of Oman",
+    "Muscat and Oman",
+    "Sultanate of Muscat and Oman",
+    "Omani",
+    "Omani Empire",
+    "Empire of Oman"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Kingdom of Oman"
+     ],
+     "line": "Oman has a sultan, not a king. Counted."
+    },
+    {
+     "said": [
+      "Muscat and Oman",
+      "Sultanate of Muscat and Oman"
+     ],
+     "line": "That's the old name. Same country, same throne. Counted."
+    },
+    {
+     "said": [
+      "Omani"
+     ],
+     "line": "That's what its people are called. The deep counts the country."
+    },
+    {
+     "said": [
+      "Omani Empire",
+      "Empire of Oman"
+     ],
+     "line": "That's the old name. Same country, same throne. Counted."
+    }
+   ]
   },
   {
    "answer": "Bahrain",
    "aliases": [
     "Bahrein",
-    "Kingdom of Bahrain"
+    "Kingdom of Bahrain",
+    "Bahraini"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Bahraini"
+     ],
+     "line": "That's what its people are called. The deep counts the country."
+    }
+   ]
   },
   {
    "answer": "Cambodia",
    "aliases": [
     "Kampuchea",
-    "Kingdom of Cambodia"
+    "Kingdom of Cambodia",
+    "Cambodian",
+    "Khmer"
    ],
    "tier": 3,
-   "lore": "Its monarchy was abolished in 1970 and restored in 1993."
+   "lore": "Its monarchy was abolished in 1970 and restored in 1993.",
+   "lenient": [
+    {
+     "said": [
+      "Cambodian",
+      "Khmer"
+     ],
+     "line": "That's what its people are called. The deep counts the country."
+    }
+   ]
   },
   {
    "answer": "Malaysia",
    "aliases": [
     "Malaya",
-    "Federation of Malaya"
+    "Federation of Malaya",
+    "Federation of Malaysia",
+    "Malaysian",
+    "Kingdom of Malaysia"
    ],
    "tier": 3,
    "lore": "Its king is chosen for five years from among nine hereditary state rulers.",
@@ -281,119 +706,352 @@
       "Federation of Malaya"
      ],
      "line": "The old name, from before 1963. The deep counts Malaysia."
+    },
+    {
+     "said": [
+      "Malaysian"
+     ],
+     "line": "That's what its people are called. The deep counts the country."
+    },
+    {
+     "said": [
+      "Kingdom of Malaysia"
+     ],
+     "line": "Wrong title, right throne. Counted."
     }
    ]
   },
   {
    "answer": "Jamaica",
-   "tier": 3
+   "aliases": [
+    "Jamaican",
+    "Kingdom of Jamaica"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Jamaican"
+     ],
+     "line": "That's what its people are called. The deep counts the country."
+    },
+    {
+     "said": [
+      "Kingdom of Jamaica"
+     ],
+     "line": "Wrong title, right throne. Counted."
+    }
+   ]
   },
   {
    "answer": "Eswatini",
    "aliases": [
     "Swaziland",
-    "Kingdom of Eswatini"
+    "Kingdom of Eswatini",
+    "Kingdom of Swaziland",
+    "Swaziland Eswatini",
+    "Swazi",
+    "Emaswati"
    ],
    "tier": 3,
    "lore": "Called Swaziland until 2018, it is often described as Africa's last absolute monarchy.",
    "lenient": [
     {
      "said": [
-      "Swaziland"
+      "Swaziland",
+      "Kingdom of Swaziland"
      ],
      "line": "The old name, changed in 2018. Same king. Counted."
+    },
+    {
+     "said": [
+      "Swazi",
+      "Emaswati"
+     ],
+     "line": "That's what its people are called. The deep counts the country."
     }
    ]
   },
   {
    "answer": "Lesotho",
    "aliases": [
-    "Kingdom of Lesotho"
+    "Kingdom of Lesotho",
+    "Basutoland",
+    "Basotho",
+    "Mosotho"
    ],
    "tier": 3,
-   "lore": "Entirely surrounded by South Africa, it has the highest lowest point of any country, about 1,400 m."
+   "lore": "Entirely surrounded by South Africa, it has the highest lowest point of any country, about 1,400 m.",
+   "lenient": [
+    {
+     "said": [
+      "Basutoland"
+     ],
+     "line": "Lesotho's colonial name, until independence in 1966. Counted."
+    },
+    {
+     "said": [
+      "Basotho",
+      "Mosotho"
+     ],
+     "line": "That's what its people are called. The deep counts the country."
+    }
+   ]
   },
   {
    "answer": "Tonga",
    "aliases": [
-    "Kingdom of Tonga"
+    "Kingdom of Tonga",
+    "Tonga Island",
+    "Tongatapu",
+    "Friendly Islands",
+    "Tongan"
    ],
    "tier": 3,
-   "lore": "It was a British protected state until 1970, but never a colony: a rarity in the Pacific."
+   "lore": "It was a British protected state until 1970, but never a colony: a rarity in the Pacific.",
+   "lenient": [
+    {
+     "said": [
+      "Friendly Islands"
+     ],
+     "line": "That's the old name. Same country, same throne. Counted."
+    },
+    {
+     "said": [
+      "Tongan"
+     ],
+     "line": "That's what its people are called. The deep counts the country."
+    }
+   ]
   },
   {
    "answer": "Andorra",
    "aliases": [
-    "Principality of Andorra"
+    "Principality of Andorra",
+    "Andorran"
    ],
    "tier": 4,
-   "lore": "It has two princes at once: the Bishop of Urgell and the President of France."
+   "lore": "It has two princes at once: the Bishop of Urgell and the President of France.",
+   "lenient": [
+    {
+     "said": [
+      "Andorran"
+     ],
+     "line": "That's what its people are called. The deep counts the country."
+    }
+   ]
   },
   {
    "answer": "Bahamas",
    "aliases": [
-    "Commonwealth of the Bahamas"
+    "Commonwealth of the Bahamas",
+    "Commonwealth of Bahamas",
+    "Bahamas Islands",
+    "The Bahama Islands",
+    "Bahamian"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Bahamian"
+     ],
+     "line": "That's what its people are called. The deep counts the country."
+    }
+   ]
   },
   {
    "answer": "Belize",
-   "tier": 4
+   "aliases": [
+    "Kingdom of Belize",
+    "British Honduras",
+    "Belizean"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Kingdom of Belize"
+     ],
+     "line": "Belize's king lives in London, but it's a monarchy all the same. Counted."
+    },
+    {
+     "said": [
+      "British Honduras"
+     ],
+     "line": "That's its colonial name. The crown it wore then is the one it wears now. Counted."
+    },
+    {
+     "said": [
+      "Belizean"
+     ],
+     "line": "That's what its people are called. The deep counts the country."
+    }
+   ]
   },
   {
    "answer": "Grenada",
-   "tier": 4
+   "aliases": [
+    "Grenada island",
+    "Grenadian",
+    "Kingdom of Grenada"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Grenadian"
+     ],
+     "line": "That's what its people are called. The deep counts the country."
+    },
+    {
+     "said": [
+      "Kingdom of Grenada"
+     ],
+     "line": "Wrong title, right throne. Counted."
+    }
+   ]
   },
   {
    "answer": "Antigua and Barbuda",
    "aliases": [
     "Antigua",
-    "Barbuda"
+    "Barbuda",
+    "Antiguan"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Antiguan"
+     ],
+     "line": "That's what its people are called. The deep counts the country."
+    }
+   ]
   },
   {
    "answer": "Saint Lucia",
-   "tier": 4
+   "aliases": [
+    "St Lucia island",
+    "Saint Lucian",
+    "St Lucian"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Saint Lucian",
+      "St Lucian"
+     ],
+     "line": "That's what its people are called. The deep counts the country."
+    }
+   ]
   },
   {
    "answer": "Solomon Islands",
    "aliases": [
-    "Solomons"
+    "Solomons",
+    "Solomon Islander"
    ],
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "said": [
+      "Solomon Islander"
+     ],
+     "line": "That's what its people are called. The deep counts the country."
+    }
+   ]
   },
   {
    "answer": "Saint Kitts and Nevis",
    "aliases": [
     "Saint Kitts",
-    "Saint Christopher and Nevis"
+    "Saint Christopher and Nevis",
+    "Nevis",
+    "Kittitian",
+    "Nevisian"
    ],
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "said": [
+      "Kittitian",
+      "Nevisian"
+     ],
+     "line": "That's what its people are called. The deep counts the country."
+    }
+   ]
   },
   {
    "answer": "Saint Vincent and the Grenadines",
    "aliases": [
     "Saint Vincent",
-    "Saint Vincent and Grenadines"
+    "Saint Vincent and Grenadines",
+    "SVG",
+    "St Vincent Grenadines",
+    "Grenadines",
+    "Vincentian"
    ],
    "tier": 5,
-   "lore": "In 2009 its voters turned down a new constitution that would have made it a republic."
+   "lore": "In 2009 its voters turned down a new constitution that would have made it a republic.",
+   "lenient": [
+    {
+     "said": [
+      "Grenadines"
+     ],
+     "line": "The Grenadines are split between Saint Vincent and Grenada, both the King's. Counted for Saint Vincent."
+    },
+    {
+     "said": [
+      "Vincentian"
+     ],
+     "line": "That's what its people are called. The deep counts the country."
+    }
+   ]
   },
   {
    "answer": "Tuvalu",
+   "aliases": [
+    "Tuvalu islands",
+    "Ellice Islands",
+    "Tuvaluan"
+   ],
    "tier": 6,
-   "lore": "Its name means eight standing together. Twice, in 1986 and 2008, its people voted to keep the monarchy."
+   "lore": "Its name means eight standing together. Twice, in 1986 and 2008, its people voted to keep the monarchy.",
+   "lenient": [
+    {
+     "said": [
+      "Ellice Islands"
+     ],
+     "line": "That's its colonial name. The crown it wore then is the one it wears now. Counted."
+    },
+    {
+     "said": [
+      "Tuvaluan"
+     ],
+     "line": "That's what its people are called. The deep counts the country."
+    }
+   ]
   },
   {
    "answer": "Papua New Guinea",
    "aliases": [
     "PNG",
     "Papua",
-    "New Guinea"
+    "New Guinea",
+    "Papua New Guinean"
    ],
    "tier": 6,
-   "lore": "It chose to keep the British monarch at independence in 1975. Over 800 languages are spoken there, more than anywhere else."
+   "lore": "It chose to keep the British monarch at independence in 1975. Over 800 languages are spoken there, more than anywhere else.",
+   "lenient": [
+    {
+     "said": [
+      "Papua New Guinean"
+     ],
+     "line": "That's what its people are called. The deep counts the country."
+    }
+   ]
   }
  ],
  "traps": [
@@ -424,7 +1082,8 @@
     "Gambia",
     "Sierra Leone",
     "Tanganyika",
-    "Uganda"
+    "Uganda",
+    "Trinidad"
    ],
    "reason": "Once a realm of the British monarch, it has since become a republic."
   },
@@ -575,6 +1234,10 @@
   },
   {
    "answer": "Hawaii",
+   "aliases": [
+    "Kingdom of Hawaii",
+    "Hawaiian Kingdom"
+   ],
    "reason": "Its queen was overthrown in 1893. It is now a US state."
   },
   {
@@ -621,6 +1284,10 @@
   },
   {
    "answer": "Haiti",
+   "aliases": [
+    "Kingdom of Haiti",
+    "Empire of Haiti"
+   ],
    "reason": "A republic since 1859, when its last emperor fell."
   },
   {
@@ -678,7 +1345,11 @@
     "Bohemia",
     "Kingdom of England",
     "Kingdom of Scotland",
-    "Kingdom of Great Britain"
+    "Kingdom of Great Britain",
+    "Saxony",
+    "Hyderabad",
+    "Manchukuo",
+    "Kingdom of Prussia"
    ],
    "reason": "A monarchy of the past, no longer a country."
   },
@@ -742,7 +1413,8 @@
     "Saint Helena",
     "Pitcairn Islands",
     "Tokelau",
-    "Norfolk Island"
+    "Norfolk Island",
+    "Puerto Rico"
    ],
    "reason": "A dependent territory, not a sovereign state in its own right."
   },
@@ -775,7 +1447,9 @@
    "aliases": [
     "Principality of Sealand",
     "Seborga",
-    "Hutt River"
+    "Hutt River",
+    "Hutt River Province",
+    "Principality of Hutt River"
    ],
    "reason": "A self-proclaimed micronation, not a recognised country."
   },
@@ -790,7 +1464,8 @@
     "Westeros",
     "Florin",
     "Gondor",
-    "Grand Fenwick"
+    "Grand Fenwick",
+    "Latveria"
    ],
    "reason": "A kingdom of fiction."
   },
@@ -870,6 +1545,50 @@
   {
    "answer": "Tanzania",
    "reason": "Tanganyika, its mainland, was briefly a realm. Tanzania has always been a republic."
+  },
+  {
+   "answer": "Taiwan",
+   "aliases": [
+    "Republic of China"
+   ],
+   "reason": "Governed as a republic, with an elected president."
+  },
+  {
+   "answer": "Mongolia",
+   "reason": "Its last monarch, the Bogd Khan, died in 1924."
+  },
+  {
+   "answer": "Monarchy",
+   "aliases": [
+    "Monarchies",
+    "Kingdom",
+    "Kingdoms",
+    "Constitutional monarchy",
+    "Absolute monarchy",
+    "Realm",
+    "Principality",
+    "Sultanate",
+    "Grand Duchy"
+   ],
+   "reason": "That's the kind of country. Name one."
+  },
+  {
+   "answer": "King Charles",
+   "aliases": [
+    "Charles III",
+    "King Charles III",
+    "The King",
+    "Queen",
+    "Queen Elizabeth",
+    "Emperor",
+    "Pope",
+    "Sultan",
+    "Emir",
+    "Grand Duke",
+    "Prince",
+    "The Crown"
+   ],
+   "reason": "A monarch, not a country. Name a country they reign over."
   }
  ],
  "section": "World"

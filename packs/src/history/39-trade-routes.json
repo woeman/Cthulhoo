@@ -9,7 +9,11 @@
    "answer": "Silk Road",
    "aliases": [
     "Silk Route",
-    "Silk Roads"
+    "Silk trade",
+    "Silk Roads",
+    "Silk Way",
+    "Great Silk Road",
+    "Silk Roads network"
    ],
    "tier": 1
   },
@@ -20,7 +24,11 @@
     "Spice Trade",
     "Spice Routes",
     "Maritime Silk Road",
-    "Maritime Silk Route"
+    "Maritime Silk Route",
+    "Pepper trade",
+    "Clove trade",
+    "Cinnamon trade",
+    "Spice Islands trade"
    ],
    "tier": 1
   },
@@ -37,7 +45,10 @@
    "aliases": [
     "Incense Road",
     "Frankincense Route",
-    "Incense Trail"
+    "Incense Trail",
+    "Frankincense Road",
+    "Frankincense trail",
+    "Myrrh route"
    ],
    "tier": 1
   },
@@ -50,7 +61,13 @@
     "Salt road",
     "Gold and salt trade",
     "Salt and gold trade",
-    "Sahara trade route"
+    "Sahara trade route",
+    "Saharan caravan",
+    "Salt Road Sahara",
+    "Trans-Sahara",
+    "Saharan gold trade",
+    "Mali gold trade",
+    "Ghana gold trade"
    ],
    "tier": 1
   },
@@ -58,10 +75,13 @@
    "answer": "Tea Horse Road",
    "aliases": [
     "Tea Route",
+    "Tea trade",
     "Tea Road",
     "Ancient Tea Horse Road",
     "Southern Silk Road",
-    "Tea Horse Route"
+    "Tea Horse Route",
+    "Chamadao",
+    "Tea and Horse Road"
    ],
    "tier": 2
   },
@@ -72,7 +92,10 @@
     "Atlantic slave trade",
     "Middle Passage",
     "Triangular trade route",
-    "Slave trade"
+    "Slave trade",
+    "Transatlantic slave trade",
+    "Rum triangle",
+    "Sugar triangle"
    ],
    "tier": 2
   },
@@ -112,14 +135,17 @@
    "answer": "Via Appia",
    "aliases": [
     "Appian Way",
-    "Roman roads"
+    "Roman roads",
+    "Via Appia Antica",
+    "Appian way road"
    ],
    "tier": 2
   },
   {
    "answer": "Royal Road",
    "aliases": [
-    "Persian Royal Road"
+    "Persian Royal Road",
+    "Royal Road of Persia"
    ],
    "tier": 2
   },
@@ -147,7 +173,8 @@
     "Uttarapath",
     "GT Road",
     "Sadak-e-Azam",
-    "Long Walk"
+    "Long Walk",
+    "Grand Trunk"
    ],
    "tier": 2
   },
@@ -155,7 +182,8 @@
    "answer": "Grand Canal",
    "aliases": [
     "Beijing-Hangzhou Grand Canal",
-    "Jinghang Canal"
+    "Jinghang Canal",
+    "Grand Canal of China"
    ],
    "tier": 2
   },
@@ -166,24 +194,53 @@
     "Route from the Varangians to the Greeks",
     "Varangian route",
     "Dnieper route",
-    "Varangians to the Greeks"
+    "Varangians to the Greeks",
+    "Volga-Baltic route"
    ],
    "tier": 2
   },
   {
    "answer": "Oregon Trail",
+   "tier": 2
+  },
+  {
+   "answer": "Santa Fe Trail",
+   "tier": 2
+  },
+  {
+   "answer": "California Trail",
+   "tier": 2
+  },
+  {
+   "answer": "Chisholm Trail",
+   "tier": 2
+  },
+  {
+   "answer": "Mormon Trail",
+   "tier": 2
+  },
+  {
+   "answer": "Old Spanish Trail",
+   "tier": 2
+  },
+  {
+   "answer": "Natchez Trace",
+   "tier": 2
+  },
+  {
+   "answer": "El Camino Real",
+   "tier": 2,
    "aliases": [
-    "Santa Fe Trail",
-    "California Trail",
-    "Chisholm Trail",
-    "Mormon Trail",
-    "Old Spanish Trail",
-    "Natchez Trace",
-    "El Camino Real",
     "Camino Real",
-    "Goodnight-Loving Trail",
-    "Bozeman Trail"
-   ],
+    "Camino Real de California"
+   ]
+  },
+  {
+   "answer": "Goodnight-Loving Trail",
+   "tier": 2
+  },
+  {
+   "answer": "Bozeman Trail",
    "tier": 2
   },
   {
@@ -218,10 +275,17 @@
   },
   {
    "answer": "Northwest Passage",
+   "tier": 2
+  },
+  {
+   "answer": "Northern Sea Route",
+   "tier": 2,
    "aliases": [
-    "Northern Sea Route",
     "Northeast Passage"
-   ],
+   ]
+  },
+  {
+   "answer": "NW Passage",
    "tier": 2
   },
   {
@@ -388,7 +452,9 @@
    "aliases": [
     "Inca Trail",
     "Qhapaq Ñan",
-    "Inca roads"
+    "Inca roads",
+    "Inca highway",
+    "Royal Inca Road"
    ],
    "tier": 2
   },
@@ -424,8 +490,13 @@
    "aliases": [
     "Indian Ocean trade",
     "Monsoon route",
+    "Monsoon trade route",
     "Dhow trade",
-    "Monsoon trade"
+    "Monsoon trade",
+    "Swahili trade route",
+    "Indian Ocean trade network",
+    "Kilwa trade",
+    "Zanzibar trade"
    ],
    "tier": 2
   },
@@ -744,7 +815,10 @@
   },
   {
    "answer": "Ruta de la Plata",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Via de la Plata"
+   ]
   },
   {
    "answer": "Camino Real de Tierra Adentro",
@@ -756,7 +830,10 @@
   },
   {
    "answer": "Portobelo fair",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Portobello fair"
+   ]
   },
   {
    "answer": "Cartagena fleet",
@@ -831,6 +908,427 @@
    "answer": "Muziris",
    "tier": 6,
    "lore": "A lost port of Kerala where Rome bought pepper. A papyrus records one ship's cargo worth enough to buy 2,400 acres of Egyptian farmland."
+  },
+  {
+   "answer": "Trans-Arabian route",
+   "tier": 2,
+   "aliases": [
+    "Arabian caravan route"
+   ]
+  },
+  {
+   "answer": "Darb Zubaydah",
+   "tier": 2,
+   "aliases": [
+    "Darb al-Zubaydah"
+   ]
+  },
+  {
+   "answer": "Via Nova Traiana",
+   "tier": 2
+  },
+  {
+   "answer": "Nabataean route",
+   "tier": 2,
+   "aliases": [
+    "Petra trade route"
+   ]
+  },
+  {
+   "answer": "Tea Road of Russia",
+   "tier": 2,
+   "aliases": [
+    "Siberian Route",
+    "Great Siberian Route",
+    "Sibirsky Trakt"
+   ]
+  },
+  {
+   "answer": "Kiakhta trade",
+   "tier": 2,
+   "aliases": [
+    "Kyakhta trade"
+   ]
+  },
+  {
+   "answer": "Great Tea Road",
+   "tier": 2
+  },
+  {
+   "answer": "Varangian Way",
+   "tier": 2
+  },
+  {
+   "answer": "Maritime Jade Road",
+   "tier": 2
+  },
+  {
+   "answer": "Kula ring",
+   "tier": 2,
+   "aliases": [
+    "Kula exchange"
+   ]
+  },
+  {
+   "answer": "Macassan trepang trade",
+   "tier": 2,
+   "aliases": [
+    "Macassan trade",
+    "Trepang trade",
+    "Macassans"
+   ]
+  },
+  {
+   "answer": "Hiri trade",
+   "tier": 2,
+   "aliases": [
+    "Hiri"
+   ]
+  },
+  {
+   "answer": "Torres Strait trade",
+   "tier": 2
+  },
+  {
+   "answer": "Greenstone trade",
+   "tier": 2,
+   "aliases": [
+    "Pounamu trade"
+   ]
+  },
+  {
+   "answer": "Spanish Main",
+   "tier": 2
+  },
+  {
+   "answer": "Carrera de Indias",
+   "tier": 2,
+   "aliases": [
+    "Carrera de las Indias"
+   ]
+  },
+  {
+   "answer": "Cerro Rico route",
+   "tier": 2
+  },
+  {
+   "answer": "Sandalwood trade",
+   "tier": 2
+  },
+  {
+   "answer": "Bêche-de-mer trade",
+   "tier": 2,
+   "aliases": [
+    "Beche de mer"
+   ]
+  },
+  {
+   "answer": "Azalai",
+   "tier": 2,
+   "aliases": [
+    "Azalai salt caravan"
+   ]
+  },
+  {
+   "answer": "Taoudenni salt road",
+   "tier": 2
+  },
+  {
+   "answer": "Lüneburg salt road",
+   "tier": 2,
+   "aliases": [
+    "Old Salt Road Germany"
+   ]
+  },
+  {
+   "answer": "Salt Road Japan",
+   "tier": 2,
+   "aliases": [
+    "Shionomichi"
+   ]
+  },
+  {
+   "answer": "Banda Islands",
+   "tier": 2,
+   "aliases": [
+    "Nutmeg trade",
+    "Nutmeg route"
+   ]
+  },
+  {
+   "answer": "Porcelain route",
+   "tier": 2,
+   "aliases": [
+    "Ceramic Road",
+    "Porcelain Road"
+   ]
+  },
+  {
+   "answer": "Mocha trade",
+   "tier": 2
+  },
+  {
+   "answer": "Bass Strait trade",
+   "tier": 2
+  },
+  {
+   "answer": "Murray River trade",
+   "tier": 2,
+   "aliases": [
+    "Murray River paddle steamers",
+    "River Murray trade"
+   ]
+  },
+  {
+   "answer": "Viking trade routes",
+   "tier": 3,
+   "aliases": [
+    "Viking routes",
+    "Norse trade route"
+   ]
+  },
+  {
+   "answer": "Byzantine trade route",
+   "tier": 3
+  },
+  {
+   "answer": "North Sea trade",
+   "tier": 3
+  },
+  {
+   "answer": "Red Sea trade",
+   "tier": 3,
+   "aliases": [
+    "Red Sea route"
+   ]
+  },
+  {
+   "answer": "Persian Gulf trade",
+   "tier": 3,
+   "aliases": [
+    "Gulf trade route"
+   ]
+  },
+  {
+   "answer": "Bay of Bengal route",
+   "tier": 3
+  },
+  {
+   "answer": "South China Sea route",
+   "tier": 3
+  },
+  {
+   "answer": "Arabian Sea route",
+   "tier": 3
+  },
+  {
+   "answer": "Malabar Coast trade",
+   "tier": 3
+  },
+  {
+   "answer": "Levantine trade",
+   "tier": 3
+  },
+  {
+   "answer": "Nile trade",
+   "tier": 3,
+   "aliases": [
+    "Nile route"
+   ]
+  },
+  {
+   "answer": "Mesopotamian trade",
+   "tier": 3
+  },
+  {
+   "answer": "Dilmun trade",
+   "tier": 3,
+   "aliases": [
+    "Meluhha trade",
+    "Magan trade"
+   ]
+  },
+  {
+   "answer": "Aksum trade",
+   "tier": 3,
+   "aliases": [
+    "Axumite trade"
+   ]
+  },
+  {
+   "answer": "Great Zimbabwe trade",
+   "tier": 3
+  },
+  {
+   "answer": "Polynesian trade",
+   "tier": 3,
+   "aliases": [
+    "Lapita trade"
+   ]
+  },
+  {
+   "answer": "Steppe Road",
+   "tier": 3
+  },
+  {
+   "answer": "Sogdian route",
+   "tier": 3,
+   "aliases": [
+    "Sogdian trade"
+   ]
+  },
+  {
+   "answer": "Bactrian route",
+   "tier": 3
+  },
+  {
+   "answer": "Tuareg caravan",
+   "tier": 3,
+   "aliases": [
+    "Tuareg caravans"
+   ]
+  },
+  {
+   "answer": "Bornu route",
+   "tier": 3,
+   "aliases": [
+    "Kanem route"
+   ]
+  },
+  {
+   "answer": "Ming treasure voyages",
+   "tier": 3,
+   "aliases": [
+    "Treasure voyages",
+    "Zheng He's voyages",
+    "Zheng He"
+   ]
+  },
+  {
+   "answer": "Arab slave trade",
+   "tier": 3,
+   "aliases": [
+    "Indian Ocean slave trade",
+    "East African slave trade"
+   ]
+  },
+  {
+   "answer": "Aboriginal trade routes",
+   "tier": 3,
+   "aliases": [
+    "Pituri trade",
+    "Ochre trade"
+   ]
+  },
+  {
+   "answer": "Coffee trade",
+   "tier": 3
+  },
+  {
+   "answer": "Cotton trade",
+   "tier": 3
+  },
+  {
+   "answer": "Ivory trade",
+   "tier": 3
+  },
+  {
+   "answer": "Cod trade",
+   "tier": 3,
+   "aliases": [
+    "Newfoundland fish trade"
+   ]
+  },
+  {
+   "answer": "Mississippi River trade",
+   "tier": 3
+  },
+  {
+   "answer": "Columbia River trade",
+   "tier": 3
+  },
+  {
+   "answer": "Wilderness Road",
+   "tier": 3
+  },
+  {
+   "answer": "Great Wagon Road",
+   "tier": 3
+  },
+  {
+   "answer": "Boston Post Road",
+   "tier": 3
+  },
+  {
+   "answer": "National Road",
+   "tier": 3,
+   "aliases": [
+    "Cumberland Road"
+   ]
+  },
+  {
+   "answer": "Darling River trade",
+   "tier": 3
+  },
+  {
+   "answer": "Gold escort route",
+   "tier": 3
+  },
+  {
+   "answer": "Brenner Pass",
+   "tier": 3
+  },
+  {
+   "answer": "Karakoram Pass",
+   "tier": 3
+  },
+  {
+   "answer": "Erie Canal",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A cut for trade, if not an ancient road. The deep lets the barges through."
+    }
+   ]
+  },
+  {
+   "answer": "Kiel Canal",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A cut for trade, if not an ancient road. The deep lets the barges through."
+    }
+   ]
+  },
+  {
+   "answer": "Canal du Midi",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A cut for trade, if not an ancient road. The deep lets the barges through."
+    }
+   ]
+  },
+  {
+   "answer": "Saint Lawrence Seaway",
+   "tier": 3,
+   "aliases": [
+    "St Lawrence Seaway"
+   ],
+   "lenient": [
+    {
+     "line": "A cut for trade, if not an ancient road. The deep lets the barges through."
+    }
+   ]
+  },
+  {
+   "answer": "Murranji Track",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A track for cattle across the outback. The deep counts the hoofprints."
+    }
+   ]
   }
  ],
  "traps": [

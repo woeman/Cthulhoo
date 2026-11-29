@@ -13,18 +13,24 @@
    "answer": "The Office",
    "aliases": [
     "The Office US",
-    "The Office UK"
+    "The Office UK",
+    "The Office Australia"
    ],
    "tier": 1
   },
   {
    "answer": "Shark Tank",
+   "aliases": [
+    "Shark Tank US"
+   ],
    "tier": 1
   },
   {
    "answer": "The Apprentice",
    "aliases": [
-    "Celebrity Apprentice"
+    "Celebrity Apprentice",
+    "The Apprentice UK",
+    "The Apprentice Australia"
    ],
    "tier": 1
   },
@@ -77,6 +83,9 @@
   },
   {
    "answer": "Breaking Bad",
+   "aliases": [
+    "Breakin Bad"
+   ],
    "tier": 2,
    "lenient": [
     {
@@ -130,6 +139,9 @@
   },
   {
    "answer": "Ted Lasso",
+   "aliases": [
+    "Lasso"
+   ],
    "tier": 2,
    "lenient": [
     {
@@ -240,7 +252,8 @@
    "answer": "Kitchen Nightmares",
    "tier": 2,
    "aliases": [
-    "Ramsay's Kitchen Nightmares"
+    "Ramsay's Kitchen Nightmares",
+    "Gordon Ramsay's Kitchen Nightmares"
    ]
   },
   {
@@ -381,6 +394,9 @@
   },
   {
    "answer": "Brooklyn Nine-Nine",
+   "aliases": [
+    "B99"
+   ],
    "tier": 2,
    "lenient": [
     {
@@ -456,6 +472,9 @@
   },
   {
    "answer": "Schitt's Creek",
+   "aliases": [
+    "Shitt's Creek"
+   ],
    "tier": 3
   },
   {
@@ -481,7 +500,8 @@
   {
    "answer": "Only Fools and Horses",
    "aliases": [
-    "Del Boy"
+    "Del Boy",
+    "Only Fools"
    ],
    "tier": 3
   },
@@ -559,6 +579,9 @@
   },
   {
    "answer": "Abbott Elementary",
+   "aliases": [
+    "Abbott"
+   ],
    "tier": 3,
    "lenient": [
     {
@@ -779,6 +802,488 @@
    "answer": "Howards' Way",
    "tier": 6,
    "lore": "A BBC Sunday-night drama (1985 to 1990) of boatyards, fashion houses and boardroom feuds on the River Hamble, often called the soap of the Thatcher years."
+  },
+  {
+   "answer": "Workaholics",
+   "tier": 4
+  },
+  {
+   "answer": "Party Down",
+   "tier": 4
+  },
+  {
+   "answer": "Peep Show",
+   "tier": 4
+  },
+  {
+   "answer": "Extras",
+   "tier": 4
+  },
+  {
+   "answer": "The Larry Sanders Show",
+   "tier": 4
+  },
+  {
+   "answer": "Episodes",
+   "tier": 4
+  },
+  {
+   "answer": "Entourage",
+   "tier": 4
+  },
+  {
+   "answer": "Ballers",
+   "tier": 4
+  },
+  {
+   "answer": "House of Lies",
+   "tier": 4
+  },
+  {
+   "answer": "Dopesick",
+   "tier": 4
+  },
+  {
+   "answer": "The Playlist",
+   "tier": 4
+  },
+  {
+   "answer": "Dirty Money",
+   "tier": 4
+  },
+  {
+   "answer": "American Greed",
+   "tier": 4
+  },
+  {
+   "answer": "The Hotel Inspector",
+   "tier": 4
+  },
+  {
+   "answer": "Million Dollar Listing LA",
+   "tier": 4
+  },
+  {
+   "answer": "Flip or Flop",
+   "tier": 4
+  },
+  {
+   "answer": "Fixer Upper",
+   "tier": 4
+  },
+  {
+   "answer": "Below Deck",
+   "tier": 4
+  },
+  {
+   "answer": "Deadliest Catch",
+   "tier": 4
+  },
+  {
+   "answer": "Ice Road Truckers",
+   "tier": 4
+  },
+  {
+   "answer": "Gold Rush",
+   "tier": 4
+  },
+  {
+   "answer": "Outback Truckers",
+   "tier": 4
+  },
+  {
+   "answer": "Outback Opal Hunters",
+   "tier": 4
+  },
+  {
+   "answer": "Aussie Gold Hunters",
+   "tier": 4
+  },
+  {
+   "answer": "Border Security",
+   "tier": 4
+  },
+  {
+   "answer": "Airport",
+   "tier": 4
+  },
+  {
+   "answer": "Airline",
+   "tier": 4
+  },
+  {
+   "answer": "The Good Wife",
+   "tier": 4
+  },
+  {
+   "answer": "The Good Fight",
+   "tier": 4
+  },
+  {
+   "answer": "Boston Legal",
+   "tier": 4
+  },
+  {
+   "answer": "Ally McBeal",
+   "tier": 4
+  },
+  {
+   "answer": "LA Law",
+   "tier": 4
+  },
+  {
+   "answer": "Damages",
+   "tier": 4
+  },
+  {
+   "answer": "Janet King",
+   "tier": 4
+  },
+  {
+   "answer": "Crownies",
+   "tier": 4
+  },
+  {
+   "answer": "All Saints",
+   "tier": 4
+  },
+  {
+   "answer": "Kath & Kim",
+   "tier": 4
+  },
+  {
+   "answer": "Housos",
+   "tier": 4
+  },
+  {
+   "answer": "Upper Middle Bogan",
+   "tier": 4
+  },
+  {
+   "answer": "Colin from Accounts",
+   "tier": 4
+  },
+  {
+   "answer": "The Newsreader",
+   "tier": 4
+  },
+  {
+   "answer": "Fat Tony & Co",
+   "tier": 4
+  },
+  {
+   "answer": "Diary of an Uber Driver",
+   "tier": 4
+  },
+  {
+   "answer": "Aunty Donna's Coffee Café",
+   "tier": 4,
+   "aliases": [
+    "Coffee Cafe"
+   ]
+  },
+  {
+   "answer": "Trailer Park Boys",
+   "tier": 4
+  },
+  {
+   "answer": "Die Höhle der Löwen",
+   "tier": 4
+  },
+  {
+   "answer": "Tigers of Money",
+   "tier": 4
+  },
+  {
+   "answer": "Golden Balls",
+   "tier": 4
+  },
+  {
+   "answer": "Cash Cab",
+   "tier": 4
+  },
+  {
+   "answer": "Rich House, Poor House",
+   "tier": 4
+  },
+  {
+   "answer": "Back to the Floor",
+   "tier": 4
+  },
+  {
+   "answer": "The Checkout",
+   "tier": 4
+  },
+  {
+   "answer": "Money Talks",
+   "tier": 4
+  },
+  {
+   "answer": "Squawk Box",
+   "tier": 4
+  },
+  {
+   "answer": "Fast Money",
+   "tier": 4
+  },
+  {
+   "answer": "Shark Tank India",
+   "tier": 4
+  },
+  {
+   "answer": "Young Apprentice",
+   "tier": 4
+  },
+  {
+   "answer": "Junior Apprentice",
+   "tier": 4
+  },
+  {
+   "answer": "The Apprentice: You're Fired",
+   "tier": 4,
+   "aliases": [
+    "You're Fired"
+   ]
+  },
+  {
+   "answer": "The Paradise",
+   "tier": 4
+  },
+  {
+   "answer": "Upstairs Downstairs",
+   "tier": 4
+  },
+  {
+   "answer": "Downton Abbey",
+   "tier": 4
+  },
+  {
+   "answer": "The Gilded Age",
+   "tier": 4
+  },
+  {
+   "answer": "Falcon Crest",
+   "tier": 4
+  },
+  {
+   "answer": "Knots Landing",
+   "tier": 4
+  },
+  {
+   "answer": "Empire",
+   "tier": 4
+  },
+  {
+   "answer": "Power",
+   "tier": 4
+  },
+  {
+   "answer": "Weeds",
+   "tier": 4
+  },
+  {
+   "answer": "The Wire",
+   "tier": 4
+  },
+  {
+   "answer": "Gomorrah",
+   "tier": 4
+  },
+  {
+   "answer": "McMafia",
+   "tier": 4
+  },
+  {
+   "answer": "Top Boy",
+   "tier": 4
+  },
+  {
+   "answer": "Snowfall",
+   "tier": 4
+  },
+  {
+   "answer": "Griselda",
+   "tier": 4
+  },
+  {
+   "answer": "Money Heist",
+   "tier": 4,
+   "aliases": [
+    "La Casa de Papel"
+   ]
+  },
+  {
+   "answer": "Hustle",
+   "tier": 4
+  },
+  {
+   "answer": "Leverage",
+   "tier": 4
+  },
+  {
+   "answer": "White Collar",
+   "tier": 4
+  },
+  {
+   "answer": "Suits LA",
+   "tier": 4
+  },
+  {
+   "answer": "Pearson",
+   "tier": 4
+  },
+  {
+   "answer": "Franklin & Bash",
+   "tier": 4
+  },
+  {
+   "answer": "Kitchen Confidential",
+   "tier": 4
+  },
+  {
+   "answer": "Archer",
+   "tier": 4
+  },
+  {
+   "answer": "Detroiters",
+   "tier": 4
+  },
+  {
+   "answer": "The Repair Shop",
+   "tier": 4
+  },
+  {
+   "answer": "Dickinson's Real Deal",
+   "tier": 4
+  },
+  {
+   "answer": "Hardcore Pawn",
+   "tier": 4
+  },
+  {
+   "answer": "Storage Hunters",
+   "tier": 4
+  },
+  {
+   "answer": "Auction Hunters",
+   "tier": 4
+  },
+  {
+   "answer": "Barter Kings",
+   "tier": 4
+  },
+  {
+   "answer": "American Restoration",
+   "tier": 4
+  },
+  {
+   "answer": "Counting Cars",
+   "tier": 4
+  },
+  {
+   "answer": "Fast N' Loud",
+   "tier": 4
+  },
+  {
+   "answer": "West Coast Customs",
+   "tier": 4
+  },
+  {
+   "answer": "American Chopper",
+   "tier": 4,
+   "aliases": [
+    "Orange County Choppers"
+   ]
+  },
+  {
+   "answer": "Duck Dynasty",
+   "tier": 4
+  },
+  {
+   "answer": "Cake Boss",
+   "tier": 4
+  },
+  {
+   "answer": "Ace of Cakes",
+   "tier": 4
+  },
+  {
+   "answer": "DC Cupcakes",
+   "tier": 4
+  },
+  {
+   "answer": "Say Yes to the Dress",
+   "tier": 4
+  },
+  {
+   "answer": "Ink Master",
+   "tier": 4
+  },
+  {
+   "answer": "Project Runway",
+   "tier": 4
+  },
+  {
+   "answer": "The Hills",
+   "tier": 4
+  },
+  {
+   "answer": "Emily in Paris",
+   "tier": 4
+  },
+  {
+   "answer": "Younger",
+   "tier": 4
+  },
+  {
+   "answer": "The Bold Type",
+   "tier": 4
+  },
+  {
+   "answer": "Girlboss",
+   "tier": 4
+  },
+  {
+   "answer": "Halston",
+   "tier": 4
+  },
+  {
+   "answer": "The Newsroom",
+   "tier": 4
+  },
+  {
+   "answer": "Sports Night",
+   "tier": 4
+  },
+  {
+   "answer": "Studio 60 on the Sunset Strip",
+   "tier": 4,
+   "aliases": [
+    "Studio 60"
+   ]
+  },
+  {
+   "answer": "The Mary Tyler Moore Show",
+   "tier": 4,
+   "aliases": [
+    "Mary Tyler Moore"
+   ]
+  },
+  {
+   "answer": "Frasier",
+   "tier": 4
+  },
+  {
+   "answer": "Just Shoot Me",
+   "tier": 4
+  },
+  {
+   "answer": "Spin City",
+   "tier": 4
+  },
+  {
+   "answer": "Cybill",
+   "tier": 4
   }
  ],
  "traps": [

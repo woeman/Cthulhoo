@@ -155,7 +155,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Gu
 - Yu
 
-## Refused on purpose (5)
+## Refused on purpose (6)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -163,4 +163,5 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - CU | ZN | PB | SN | HG | MG | CA | KR | AU — "A chemical symbol, not a word."
 - LE | IL | DU | TU | JE | NI | SE | SU — "French, not English, so not allowed."
 - XO — "Hugs and kisses, but not a word Scrabble knows."
-- I | O — "One letter. The question wants two."
+- I | O | B | C | D | E | F | G | H | J | K | L | M | N | P | Q | R | S | T | U | V | W | X | Y | Z — "One letter. The question wants two."
+- Hmm | Mmm | Shh | Ssh | Psst | Brr | Pfft | Tsk | Zzz | Grr | Uhh | Umm | Err | Erm | Oops | Aha | Ah ha | Okay | Okey | Yeah | Yep | Nah | Nay | Yay | Hey | Hah | Oh no | Doh | Ray | Fah | Soh | Lah | Sol | Bye | AAA — "Over two letters. Many have a two-letter cousin that counts, like HM, OK or YA."

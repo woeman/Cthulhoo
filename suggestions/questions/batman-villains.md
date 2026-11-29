@@ -6,49 +6,82 @@ Rules: Any recurring enemy of Batman from the comics, films, TV or games, by nam
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (80 answers)
+## Accepted now (163 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (9)
 
-- The Joker
-- The Penguin — Oswald Cobblepot | Oz Cobb
-- Catwoman — Selina Kyle
-- The Riddler — Edward Nygma | Edward Nashton
-- Two-Face — Harvey Dent
-- Harley Quinn — Harleen Quinzel | Harley
+- The Joker — Mr J | Clown Prince of Crime | Jack Napier | Arthur Fleck
+- The Penguin — Oswald Cobblepot | Oz Cobb | Pengiun | Oswald Copplepot | Cobblepot | Ozzie
+- Catwoman — Selina Kyle | Selena Kyle
+- The Riddler — Edward Nygma | Edward Nashton | Riddle man | E. Nigma | Eddie Nygma | Edward Nigma | Nygma
+- Two-Face — Harvey Dent | Two Faced
+- Harley Quinn — Harleen Quinzel | Harley | Harlequin | Harley Quin | Harly Quinn | Dr Harleen Quinzel
 - Bane
-- Poison Ivy — Pamela Isley
-- Mr. Freeze — Victor Fries
+- Poison Ivy — Pamela Isley | Ivy | Pamela Isely | Dr Pamela Isley
+- Mr. Freeze — Victor Fries | Mister Freeze | Dr Freeze | Freeze | Dr Victor Fries
 
-### Tier 2: common (12)
+### Tier 2: common (45)
 
-- The Scarecrow — Jonathan Crane
-- Ra's al Ghul — Rhas al Ghul
-- Talia al Ghul — Talia
+- The Scarecrow — Jonathan Crane | Dr Jonathan Crane | Dr Crane
+- Ra's al Ghul — Rhas al Ghul | Ras Al Gul | Raz al Ghul | Ras al Ghoul | Demon's Head | Henri Ducard
+- Talia al Ghul — Talia | Miranda Tate
 - Killer Croc — Croc | Waylon Jones
-- Clayface — Basil Karlo | Matt Hagen
-- Mad Hatter — Jervis Tetch
-- Carmine Falcone — Falcone
-- Sal Maroni — Maroni
+- Clayface — Basil Karlo | Matt Hagen | Preston Payne | Sondra Fuller | Lady Clay
+- Mad Hatter — Jervis Tetch | Hatter
+- Carmine Falcone — Falcone | The Roman
+- Sal Maroni — Maroni | Salvatore Maroni
 - Max Shreck
-- Lex Luthor
+- Lex Luthor — Luthor
 - Darkseid
 - Doomsday
+- Brainiac
+- General Zod — Zod
+- Sinestro
+- Black Adam
+- Gorilla Grodd — Grodd
+- Cheetah
+- Reverse-Flash
+- Captain Cold
+- Heath Ledger
+- Jack Nicholson
+- Joaquin Phoenix
+- Jared Leto
+- Mark Hamill
+- Cesar Romero
+- Barry Keoghan
+- Danny DeVito
+- Michelle Pfeiffer
+- Jim Carrey
+- Tom Hardy
+- Colin Farrell
+- Paul Dano
+- Cillian Murphy
+- Liam Neeson
+- Uma Thurman
+- Arnold Schwarzenegger
+- Tommy Lee Jones
+- Aaron Eckhart
+- Zoë Kravitz
+- Anne Hathaway
+- Eartha Kitt
+- Julie Newmar
+- Burgess Meredith
+- Frank Gorshin
 
-### Tier 3: known to fans (58)
+### Tier 3: known to fans (108)
 
-- Hush — Thomas Elliot | Tommy Elliot
-- The Ventriloquist — Scarface | Arnold Wesker
+- Hush — Thomas Elliot | Tommy Elliot | Dr Thomas Elliot
+- The Ventriloquist — Scarface | Arnold Wesker | Peyton Riley
 - Deadshot — Floyd Lawton
-- Hugo Strange
+- Hugo Strange — Professor Hugo Strange | Dr Hugo Strange
 - Black Mask — Roman Sionis
-- Man-Bat — Kirk Langstrom
+- Man-Bat — Kirk Langstrom | Dr Kirk Langstrom
 - Firefly — Garfield Lynns
-- Victor Zsasz — Mr Zsasz | Zsasz
-- Deathstroke — Slade Wilson
-- Red Hood — Jason Todd
+- Victor Zsasz — Mr Zsasz | Zsasz | Szasz | Mister Zsasz
+- Deathstroke — Slade Wilson | Deathstroke the Terminator
+- Red Hood — Jason Todd | Arkham Knight
 - Court of Owls — Talon | Talons
 - Calendar Man — Julian Day
 - Killer Moth
@@ -97,6 +130,56 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lock-Up
 - Great White Shark
 - Humpty Dumpty
+- Mr Toad
+- Jason Blood
+- Spellbinder
+- Inque
+- Shriek
+- Phantasm — Andrea Beaumont
+- Baby Doll
+- Roxy Rocket
+- Red Claw
+- The Terrible Trio
+- Mad Bomber
+- The Mime
+- Ragdoll
+- Catman
+- Cavalier
+- Tally Man
+- Kobra
+- League of Shadows — League of Assassins
+- Ubu
+- Nyssa al Ghul — Nyssa Raatko
+- Owlman
+- Bat-Mite
+- Prometheus
+- Jane Doe
+- Planet Master
+- The Wrath
+- Lord Death Man — Death-Man
+- Doctor No-Face
+- Zebra-Man
+- Sportsmaster
+- Abattoir
+- Captain Boomerang
+- Mr Camera
+- Jerome Valeska — Jeremiah Valeska
+- Fish Mooney
+- Theo Galavan — Galavan
+- Tabitha Galavan — Tigress
+- Barbara Kean
+- Ivy Pepper
+- Sofia Falcone — Sofia Gigante
+- Mario Falcone
+- The Executioner
+- Gillian Loeb — Commissioner Loeb
+- Flashpoint Batman — Thomas Wayne Batman
+- Zur-En-Arrh — Batman of Zur-En-Arrh
+- Barbatos
+- The Dark Knights — The Red Death | The Devastator | The Merciless | The Drowned | The Dawnbreaker | The Murder Machine
+- Duela Dent — Joker's Daughter
+- Jokerz
+- Brother Eye
 
 ### Tier 6: rare jackpots (1)
 

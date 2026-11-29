@@ -7,14 +7,24 @@
  "answers": [
   {
    "answer": "Ocean",
+   "aliases": [
+    "World ocean"
+   ],
    "tier": 1
   },
   {
    "answer": "Sea",
+   "aliases": [
+    "Seas"
+   ],
    "tier": 1
   },
   {
    "answer": "Bay",
+   "aliases": [
+    "Bays",
+    "Embayment"
+   ],
    "tier": 1
   },
   {
@@ -34,6 +44,9 @@
   },
   {
    "answer": "Deep",
+   "aliases": [
+    "Deepwater"
+   ],
    "tier": 2
   },
   {
@@ -43,14 +56,19 @@
   {
    "answer": "Waves",
    "aliases": [
-    "Brine"
+    "Brine",
+    "Breakers",
+    "Rollers",
+    "Whitecaps",
+    "White horses"
    ],
    "tier": 2
   },
   {
    "answer": "Blue",
    "aliases": [
-    "The big blue"
+    "The big blue",
+    "Bluewater"
    ],
    "tier": 2
   },
@@ -59,7 +77,8 @@
    "aliases": [
     "Open sea",
     "Open ocean",
-    "Offshore"
+    "Offshore",
+    "International waters"
    ],
    "tier": 2
   },
@@ -88,6 +107,9 @@
   },
   {
    "answer": "Inlet",
+   "aliases": [
+    "Arm of the sea"
+   ],
    "tier": 2
   },
   {
@@ -103,6 +125,9 @@
   },
   {
    "answer": "Estuary",
+   "aliases": [
+    "Estuaries"
+   ],
    "tier": 2
   },
   {
@@ -137,6 +162,9 @@
   },
   {
    "answer": "Reef",
+   "aliases": [
+    "Coral reef"
+   ],
    "tier": 2
   },
   {
@@ -211,6 +239,10 @@
   },
   {
    "answer": "Swell",
+   "aliases": [
+    "Ocean swell",
+    "Groundswell"
+   ],
    "tier": 3
   },
   {
@@ -220,7 +252,11 @@
   {
    "answer": "Tide",
    "aliases": [
-    "Tides"
+    "Tides",
+    "High tide",
+    "Low tide",
+    "Ebb tide",
+    "Flood tide"
    ],
    "tier": 3
   },
@@ -251,7 +287,10 @@
   },
   {
    "answer": "Whale-road",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Gannet's bath"
+   ]
   },
   {
    "answer": "Swan-road",
@@ -378,7 +417,10 @@
   },
   {
    "answer": "Hadal",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Hadal zone"
+   ]
   },
   {
    "answer": "Sargasso",
@@ -395,6 +437,148 @@
    "answer": "Thalassocracy",
    "tier": 6,
    "lore": "A kingdom whose power rested on rule of the sea, like Minoan Crete or Venice. From thalassa, Greek for sea. The deep has its own."
+  },
+  {
+   "answer": "Deep blue sea",
+   "tier": 4,
+   "aliases": [
+    "Deep blue"
+   ]
+  },
+  {
+   "answer": "Into the drink",
+   "tier": 4
+  },
+  {
+   "answer": "Old briny",
+   "tier": 4
+  },
+  {
+   "answer": "Briny deep",
+   "tier": 4
+  },
+  {
+   "answer": "Offing",
+   "tier": 4,
+   "aliases": [
+    "In the offing"
+   ]
+  },
+  {
+   "answer": "Open water",
+   "tier": 4,
+   "aliases": [
+    "Open waters"
+   ]
+  },
+  {
+   "answer": "Pelagic zone",
+   "tier": 4
+  },
+  {
+   "answer": "Narrows",
+   "tier": 4
+  },
+  {
+   "answer": "Seaway",
+   "tier": 4
+  },
+  {
+   "answer": "Kyle",
+   "tier": 4,
+   "aliases": [
+    "Kyles"
+   ]
+  },
+  {
+   "answer": "Voe",
+   "tier": 4
+  },
+  {
+   "answer": "Ria",
+   "tier": 4
+  },
+  {
+   "answer": "Tidal creek",
+   "tier": 4
+  },
+  {
+   "answer": "Mar",
+   "tier": 4,
+   "aliases": [
+    "El mar"
+   ]
+  },
+  {
+   "answer": "Meer",
+   "tier": 4,
+   "aliases": [
+    "Zee"
+   ]
+  },
+  {
+   "answer": "Umi",
+   "tier": 4
+  },
+  {
+   "answer": "Moana",
+   "tier": 4
+  },
+  {
+   "answer": "Inland sea",
+   "tier": 4
+  },
+  {
+   "answer": "Marginal sea",
+   "tier": 4
+  },
+  {
+   "answer": "Epeiric sea",
+   "tier": 4,
+   "aliases": [
+    "Epicontinental sea"
+   ]
+  },
+  {
+   "answer": "Mare Nostrum",
+   "tier": 4
+  },
+  {
+   "answer": "Mare Tenebrosum",
+   "tier": 4,
+   "aliases": [
+    "Sea of Darkness"
+   ]
+  },
+  {
+   "answer": "Neptune's kingdom",
+   "tier": 4,
+   "aliases": [
+    "Neptune's domain"
+   ]
+  },
+  {
+   "answer": "Deep sea",
+   "tier": 4,
+   "aliases": [
+    "Deep ocean"
+   ]
+  },
+  {
+   "answer": "Salt chuck",
+   "tier": 4
+  },
+  {
+   "answer": "Big pond",
+   "tier": 4
+  },
+  {
+   "answer": "Herring pond",
+   "tier": 4
+  },
+  {
+   "answer": "Oggin",
+   "tier": 4
   }
  ],
  "traps": [

@@ -7,38 +7,71 @@
  "answers": [
   {
    "answer": "Scary",
+   "aliases": [
+    "Scarey",
+    "Scarry"
+   ],
    "tier": 1
   },
   {
    "answer": "Frightening",
+   "aliases": [
+    "Frightning",
+    "Frighting"
+   ],
    "tier": 1
   },
   {
    "answer": "Creepy",
+   "aliases": [
+    "Creepie"
+   ],
    "tier": 1
   },
   {
    "answer": "Spooky",
+   "aliases": [
+    "Spookie",
+    "Spooky-ooky"
+   ],
    "tier": 1
   },
   {
    "answer": "Terrifying",
+   "aliases": [
+    "Terrifiying",
+    "Terryfying"
+   ],
    "tier": 1
   },
   {
    "answer": "Horrifying",
+   "aliases": [
+    "Horifying"
+   ],
    "tier": 1
   },
   {
    "answer": "Eerie",
+   "aliases": [
+    "Eery",
+    "Eirie",
+    "Erie"
+   ],
    "tier": 1
   },
   {
    "answer": "Petrifying",
+   "aliases": [
+    "Petrifiying"
+   ],
    "tier": 2
   },
   {
    "answer": "Chilling",
+   "aliases": [
+    "Chillin"
+   ],
    "tier": 2
   },
   {
@@ -55,18 +88,32 @@
   },
   {
    "answer": "Ghastly",
+   "aliases": [
+    "Gastly"
+   ],
    "tier": 2
   },
   {
    "answer": "Gruesome",
+   "aliases": [
+    "Grusome",
+    "Grewsome"
+   ],
    "tier": 2
   },
   {
    "answer": "Grisly",
+   "aliases": [
+    "Grizzly"
+   ],
    "tier": 2
   },
   {
    "answer": "Macabre",
+   "aliases": [
+    "Macarbre",
+    "Macabe"
+   ],
    "tier": 2
   },
   {
@@ -79,6 +126,9 @@
   },
   {
    "answer": "Ominous",
+   "aliases": [
+    "Omninous"
+   ],
    "tier": 2
   },
   {
@@ -119,6 +169,9 @@
   },
   {
    "answer": "Dreadful",
+   "aliases": [
+    "Dread"
+   ],
    "tier": 2
   },
   {
@@ -146,10 +199,17 @@
   },
   {
    "answer": "Nightmarish",
+   "aliases": [
+    "Nightmare",
+    "Nightmareish"
+   ],
    "tier": 2
   },
   {
    "answer": "Haunting",
+   "aliases": [
+    "Haunted"
+   ],
    "tier": 2
   },
   {
@@ -265,6 +325,9 @@
   },
   {
    "answer": "Malignant",
+   "aliases": [
+    "Malign"
+   ],
    "tier": 3
   },
   {
@@ -381,12 +444,849 @@
   },
   {
    "answer": "Creepy-crawly",
+   "aliases": [
+    "Crawly"
+   ],
    "tier": 4
   },
   {
    "answer": "Cyclopean",
    "tier": 6,
    "lore": "Built of huge rough stones, as if by the Cyclopes. Lovecraft used it so often for R'lyeh's walls that it came to mean vast and terrifying."
+  },
+  {
+   "answer": "Hair-raiser",
+   "tier": 2
+  },
+  {
+   "answer": "Spine-tingler",
+   "tier": 2
+  },
+  {
+   "answer": "Frightful",
+   "tier": 2,
+   "aliases": [
+    "Frightfully"
+   ]
+  },
+  {
+   "answer": "Terrorising",
+   "tier": 2,
+   "aliases": [
+    "Terrorizing"
+   ]
+  },
+  {
+   "answer": "Fear-inducing",
+   "tier": 2
+  },
+  {
+   "answer": "Panic-inducing",
+   "tier": 2
+  },
+  {
+   "answer": "Scaring",
+   "tier": 2
+  },
+  {
+   "answer": "Spine-chiller",
+   "tier": 2
+  },
+  {
+   "answer": "Goosebump-inducing",
+   "tier": 2,
+   "aliases": [
+    "Goosebumps",
+    "Gives me goosebumps"
+   ]
+  },
+  {
+   "answer": "Shuddersome",
+   "tier": 2
+  },
+  {
+   "answer": "Shuddery",
+   "tier": 2
+  },
+  {
+   "answer": "Bone-chiller",
+   "tier": 2
+  },
+  {
+   "answer": "Spookified",
+   "tier": 3
+  },
+  {
+   "answer": "Creepified",
+   "tier": 3
+  },
+  {
+   "answer": "Haunt-ridden",
+   "tier": 3
+  },
+  {
+   "answer": "Wicked",
+   "tier": 3
+  },
+  {
+   "answer": "Evil",
+   "tier": 3
+  },
+  {
+   "answer": "Malefic",
+   "tier": 3,
+   "aliases": [
+    "Maleficent"
+   ]
+  },
+  {
+   "answer": "Baneful",
+   "tier": 3
+  },
+  {
+   "answer": "Accursed",
+   "tier": 3,
+   "aliases": [
+    "Cursed"
+   ]
+  },
+  {
+   "answer": "Damned",
+   "tier": 3
+  },
+  {
+   "answer": "Satanic",
+   "tier": 3
+  },
+  {
+   "answer": "Infernal",
+   "tier": 3
+  },
+  {
+   "answer": "Stygian",
+   "tier": 3
+  },
+  {
+   "answer": "Abysmal",
+   "tier": 3
+  },
+  {
+   "answer": "Tenebrous",
+   "tier": 3
+  },
+  {
+   "answer": "Murky",
+   "tier": 3
+  },
+  {
+   "answer": "Shadowy",
+   "tier": 3,
+   "aliases": [
+    "Shady"
+   ]
+  },
+  {
+   "answer": "Dark",
+   "tier": 3
+  },
+  {
+   "answer": "Gloomy",
+   "tier": 3,
+   "aliases": [
+    "Gloom-laden"
+   ]
+  },
+  {
+   "answer": "Funereal",
+   "tier": 3
+  },
+  {
+   "answer": "Sepulchral",
+   "tier": 3
+  },
+  {
+   "answer": "Deathly",
+   "tier": 3
+  },
+  {
+   "answer": "Deathlike",
+   "tier": 3
+  },
+  {
+   "answer": "Corpse-like",
+   "tier": 3
+  },
+  {
+   "answer": "Cadaverous",
+   "tier": 3
+  },
+  {
+   "answer": "Skeletal",
+   "tier": 3
+  },
+  {
+   "answer": "Wraithlike",
+   "tier": 3
+  },
+  {
+   "answer": "Phantasmal",
+   "tier": 3,
+   "aliases": [
+    "Phantasmagorical"
+   ]
+  },
+  {
+   "answer": "Ghostlike",
+   "tier": 3
+  },
+  {
+   "answer": "Supernatural",
+   "tier": 3
+  },
+  {
+   "answer": "Paranormal",
+   "tier": 3
+  },
+  {
+   "answer": "Occult",
+   "tier": 3
+  },
+  {
+   "answer": "Arcane",
+   "tier": 3
+  },
+  {
+   "answer": "Witchy",
+   "tier": 3
+  },
+  {
+   "answer": "Spellbinding",
+   "tier": 3
+  },
+  {
+   "answer": "Bewitched",
+   "tier": 3,
+   "aliases": [
+    "Bewitching"
+   ]
+  },
+  {
+   "answer": "Hexed",
+   "tier": 3
+  },
+  {
+   "answer": "Possessed",
+   "tier": 3
+  },
+  {
+   "answer": "Spooktacular",
+   "tier": 3
+  },
+  {
+   "answer": "Distressing",
+   "tier": 3
+  },
+  {
+   "answer": "Upsetting",
+   "tier": 3
+  },
+  {
+   "answer": "Traumatic",
+   "tier": 3,
+   "aliases": [
+    "Traumatising",
+    "Traumatizing"
+   ]
+  },
+  {
+   "answer": "Scarring",
+   "tier": 3
+  },
+  {
+   "answer": "Terrorful",
+   "tier": 3
+  },
+  {
+   "answer": "Panicky",
+   "tier": 3
+  },
+  {
+   "answer": "Jumpy",
+   "tier": 3
+  },
+  {
+   "answer": "Jarring",
+   "tier": 3
+  },
+  {
+   "answer": "Jolting",
+   "tier": 3
+  },
+  {
+   "answer": "Hair-curling",
+   "tier": 3
+  },
+  {
+   "answer": "Toe-curling",
+   "tier": 3
+  },
+  {
+   "answer": "Stomach-churning",
+   "tier": 3
+  },
+  {
+   "answer": "Gut-wrenching",
+   "tier": 3
+  },
+  {
+   "answer": "Heart-pounding",
+   "tier": 3
+  },
+  {
+   "answer": "Pulse-pounding",
+   "tier": 3
+  },
+  {
+   "answer": "White-knuckle",
+   "tier": 3,
+   "aliases": [
+    "White-knuckled"
+   ]
+  },
+  {
+   "answer": "Edge-of-your-seat",
+   "tier": 3
+  },
+  {
+   "answer": "Nail-biting",
+   "tier": 3
+  },
+  {
+   "answer": "Suspenseful",
+   "tier": 3,
+   "aliases": [
+    "Tense"
+   ]
+  },
+  {
+   "answer": "Gripping",
+   "tier": 3
+  },
+  {
+   "answer": "Thrilling",
+   "tier": 3
+  },
+  {
+   "answer": "Shuddering",
+   "tier": 3
+  },
+  {
+   "answer": "Quaking",
+   "tier": 3
+  },
+  {
+   "answer": "Trembling",
+   "tier": 3
+  },
+  {
+   "answer": "Cold-blooded",
+   "tier": 3
+  },
+  {
+   "answer": "Blood-chilling",
+   "tier": 3
+  },
+  {
+   "answer": "Blood-freezing",
+   "tier": 3
+  },
+  {
+   "answer": "Flesh-creeping",
+   "tier": 3
+  },
+  {
+   "answer": "Creepsome",
+   "tier": 3
+  },
+  {
+   "answer": "Skin-prickling",
+   "tier": 3
+  },
+  {
+   "answer": "Hackle-raising",
+   "tier": 3
+  },
+  {
+   "answer": "Bloodthirsty",
+   "tier": 3
+  },
+  {
+   "answer": "Murderous",
+   "tier": 3
+  },
+  {
+   "answer": "Deadly",
+   "tier": 3
+  },
+  {
+   "answer": "Lethal",
+   "tier": 3
+  },
+  {
+   "answer": "Savage",
+   "tier": 3
+  },
+  {
+   "answer": "Feral",
+   "tier": 3
+  },
+  {
+   "answer": "Ferocious",
+   "tier": 3
+  },
+  {
+   "answer": "Fierce",
+   "tier": 3
+  },
+  {
+   "answer": "Vicious",
+   "tier": 3
+  },
+  {
+   "answer": "Brutal",
+   "tier": 3
+  },
+  {
+   "answer": "Cruel",
+   "tier": 3
+  },
+  {
+   "answer": "Merciless",
+   "tier": 3
+  },
+  {
+   "answer": "Ruthless",
+   "tier": 3
+  },
+  {
+   "answer": "Remorseless",
+   "tier": 3
+  },
+  {
+   "answer": "Unrelenting",
+   "tier": 3
+  },
+  {
+   "answer": "Relentless",
+   "tier": 3
+  },
+  {
+   "answer": "Predatory",
+   "tier": 3
+  },
+  {
+   "answer": "Bestial",
+   "tier": 3
+  },
+  {
+   "answer": "Inhuman",
+   "tier": 3
+  },
+  {
+   "answer": "Unnatural",
+   "tier": 3
+  },
+  {
+   "answer": "Unspeakable",
+   "tier": 3
+  },
+  {
+   "answer": "Unmentionable",
+   "tier": 3
+  },
+  {
+   "answer": "Unnameable",
+   "tier": 3,
+   "aliases": [
+    "Unnamable"
+   ]
+  },
+  {
+   "answer": "Indescribable",
+   "tier": 3
+  },
+  {
+   "answer": "Nameless",
+   "tier": 3
+  },
+  {
+   "answer": "Unknowable",
+   "tier": 3
+  },
+  {
+   "answer": "Incomprehensible",
+   "tier": 3
+  },
+  {
+   "answer": "Inconceivable",
+   "tier": 3
+  },
+  {
+   "answer": "Abyssal",
+   "tier": 3
+  },
+  {
+   "answer": "Lovecraftesque",
+   "tier": 3
+  },
+  {
+   "answer": "Cthulhoid",
+   "tier": 3,
+   "aliases": [
+    "Cthulhian"
+   ]
+  },
+  {
+   "answer": "Antediluvian",
+   "tier": 3
+  },
+  {
+   "answer": "Blasphemous",
+   "tier": 3
+  },
+  {
+   "answer": "Non-Euclidean",
+   "tier": 3
+  },
+  {
+   "answer": "Gibbous",
+   "tier": 3
+  },
+  {
+   "answer": "Tentacular",
+   "tier": 3,
+   "aliases": [
+    "Tentacled"
+   ]
+  },
+  {
+   "answer": "Batrachian",
+   "tier": 3
+  },
+  {
+   "answer": "Ichthyic",
+   "tier": 3
+  },
+  {
+   "answer": "Fungoid",
+   "tier": 3
+  },
+  {
+   "answer": "Noisome",
+   "tier": 3
+  },
+  {
+   "answer": "Charnel",
+   "tier": 3
+  },
+  {
+   "answer": "Putrid",
+   "tier": 3,
+   "aliases": [
+    "Putrescent"
+   ]
+  },
+  {
+   "answer": "Fetid",
+   "tier": 3,
+   "aliases": [
+    "Foetid"
+   ]
+  },
+  {
+   "answer": "Mephitic",
+   "tier": 3
+  },
+  {
+   "answer": "Loathsome",
+   "tier": 3
+  },
+  {
+   "answer": "Foul",
+   "tier": 3
+  },
+  {
+   "answer": "Vile",
+   "tier": 3
+  },
+  {
+   "answer": "Odious",
+   "tier": 3
+  },
+  {
+   "answer": "Execrable",
+   "tier": 3
+  },
+  {
+   "answer": "Detestable",
+   "tier": 3
+  },
+  {
+   "answer": "Repugnant",
+   "tier": 3
+  },
+  {
+   "answer": "Nauseating",
+   "tier": 3
+  },
+  {
+   "answer": "Sickening",
+   "tier": 3
+  },
+  {
+   "answer": "Disgusting",
+   "tier": 3
+  },
+  {
+   "answer": "Gross",
+   "tier": 3
+  },
+  {
+   "answer": "Icky",
+   "tier": 3
+  },
+  {
+   "answer": "Yucky",
+   "tier": 3
+  },
+  {
+   "answer": "Bogeyman-ish",
+   "tier": 3
+  },
+  {
+   "answer": "Boo",
+   "tier": 3
+  },
+  {
+   "answer": "Spoopy",
+   "tier": 3
+  },
+  {
+   "answer": "Creeptastic",
+   "tier": 3
+  },
+  {
+   "answer": "Freaky-deaky",
+   "tier": 3
+  },
+  {
+   "answer": "Freaking scary",
+   "tier": 3,
+   "aliases": [
+    "Freaking terrifying"
+   ]
+  },
+  {
+   "answer": "Frickin scary",
+   "tier": 3
+  },
+  {
+   "answer": "Hella scary",
+   "tier": 3,
+   "aliases": [
+    "Mad scary"
+   ]
+  },
+  {
+   "answer": "Scaresome",
+   "tier": 3
+  },
+  {
+   "answer": "Awe-inspiring",
+   "tier": 3
+  },
+  {
+   "answer": "Dread-inducing",
+   "tier": 3
+  },
+  {
+   "answer": "Dread-filled",
+   "tier": 3
+  },
+  {
+   "answer": "Fraught",
+   "tier": 3
+  },
+  {
+   "answer": "Perilous",
+   "tier": 3
+  },
+  {
+   "answer": "Dangerous",
+   "tier": 3
+  },
+  {
+   "answer": "Hazardous",
+   "tier": 3
+  },
+  {
+   "answer": "Risky",
+   "tier": 3
+  },
+  {
+   "answer": "Treacherous",
+   "tier": 3
+  },
+  {
+   "answer": "Precarious",
+   "tier": 3
+  },
+  {
+   "answer": "Hairy",
+   "tier": 3
+  },
+  {
+   "answer": "Dicey",
+   "tier": 3
+  },
+  {
+   "answer": "Sketchy",
+   "tier": 3
+  },
+  {
+   "answer": "Dodgy",
+   "tier": 3
+  },
+  {
+   "answer": "Dark and stormy",
+   "tier": 3
+  },
+  {
+   "answer": "Grimdark",
+   "tier": 3
+  },
+  {
+   "answer": "Bleak",
+   "tier": 3
+  },
+  {
+   "answer": "Dismal",
+   "tier": 3
+  },
+  {
+   "answer": "Desolate",
+   "tier": 3
+  },
+  {
+   "answer": "Forlorn",
+   "tier": 3
+  },
+  {
+   "answer": "Bloody awful",
+   "tier": 3
+  },
+  {
+   "answer": "Spooky season",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "The season, not quite the word. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Halloween",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "The season, not quite the word. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Halloweeny",
+   "tier": 4,
+   "aliases": [
+    "Halloweenish"
+   ],
+   "lenient": [
+    {
+     "line": "The season, not quite the word. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Awful-awesome",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "The old sense: grand enough to frighten. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Sublime",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "The old sense: grand enough to frighten. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Eldritchian",
+   "tier": 4
+  },
+  {
+   "answer": "Unhallowed",
+   "tier": 4
+  },
+  {
+   "answer": "Daemonic",
+   "tier": 4,
+   "aliases": [
+    "Daemoniac"
+   ]
+  },
+  {
+   "answer": "Pandemoniac",
+   "tier": 4
+  },
+  {
+   "answer": "Hellborn",
+   "tier": 4
+  },
+  {
+   "answer": "Nightmare-fuel",
+   "tier": 4
+  },
+  {
+   "answer": "Uncanny valley",
+   "tier": 4
+  },
+  {
+   "answer": "Liminal",
+   "tier": 4
+  },
+  {
+   "answer": "Creepypasta",
+   "tier": 4
+  },
+  {
+   "answer": "Spine-freezing",
+   "tier": 4
+  },
+  {
+   "answer": "Hair-whitening",
+   "tier": 4
+  },
+  {
+   "answer": "Grave-cold",
+   "tier": 4
+  },
+  {
+   "answer": "Witching-hour",
+   "tier": 4
   }
  ],
  "traps": [

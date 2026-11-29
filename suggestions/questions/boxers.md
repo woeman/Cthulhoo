@@ -6,40 +6,40 @@ Rules: Any professional or Olympic boxer, past or present, by name or famous nic
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (93 answers)
+## Accepted now (290 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (7)
 
-- Muhammad Ali — Ali | Cassius Clay | The Greatest
-- Mike Tyson — Tyson | Iron Mike
-- Floyd Mayweather — Mayweather | Floyd Mayweather Jr | Money Mayweather
-- Manny Pacquiao — Pacquiao | Pacman
-- George Foreman — Foreman
-- Rocky Marciano — Marciano
-- Joe Frazier — Smokin' Joe | Smokin Joe Frazier
+- Muhammad Ali — Ali | Cassius Clay | The Greatest | Mohammed Ali | Mohammad Ali | Muhammed Ali | Mohamed Ali | Cassius Marcellus Clay
+- Mike Tyson — Tyson | Iron Mike | Kid Dynamite | Mike Tysen
+- Floyd Mayweather — Mayweather | Floyd Mayweather Jr | Money Mayweather | Pretty Boy Floyd | Floyd Mayweather Junior
+- Manny Pacquiao — Pacquiao | Pacman | Manny Pacman | Manny Pacquio
+- George Foreman — Foreman | Big George
+- Rocky Marciano — Marciano | The Brockton Blockbuster
+- Joe Frazier — Smokin' Joe | Smokin Joe Frazier | Smoking Joe | Frazier
 
 ### Tier 2: common (33)
 
 - Sugar Ray Leonard — Ray Leonard
 - Sugar Ray Robinson — Ray Robinson
 - Joe Louis — The Brown Bomber
-- Jack Dempsey — Dempsey
-- Evander Holyfield — Holyfield
+- Jack Dempsey — Dempsey | The Manassa Mauler
+- Evander Holyfield — Holyfield | The Real Deal
 - Lennox Lewis — Lennox
 - Tyson Fury — Fury | The Gypsy King
 - Anthony Joshua — AJ | Joshua
-- Oleksandr Usyk — Usyk
+- Oleksandr Usyk — Usyk | Alexander Usyk | Oleksandr Usik
 - Deontay Wilder — Wilder | Bronze Bomber
 - Canelo Álvarez — Canelo | Saúl Álvarez
 - Oscar De La Hoya — De La Hoya | Golden Boy
-- Marvin Hagler — Marvelous Marvin Hagler | Hagler
-- Thomas Hearns — Hitman Hearns | Tommy Hearns
+- Marvin Hagler — Marvelous Marvin Hagler | Hagler | Marvellous Marvin Hagler
+- Thomas Hearns — Hitman Hearns | Tommy Hearns | The Hitman | Hearns | The Motor City Cobra
 - Roberto Durán — Duran | Hands of Stone
 - Julio César Chávez — Chávez
 - Jake LaMotta — LaMotta | Raging Bull
-- Sonny Liston — Liston
+- Sonny Liston — Liston | Charles Liston
 - Jack Johnson — Galveston Giant
 - Larry Holmes — Holmes
 - Ken Norton
@@ -48,7 +48,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ricky Hatton — Hatton
 - Naseem Hamed — Prince Naseem | Prince Naz | Naz
 - Frank Bruno — Bruno
-- Chris Eubank — Eubank
+- Chris Eubank — Eubank | Chris Eubank Sr
 - Chris Eubank Jr
 - Nigel Benn — The Dark Destroyer
 - Amir Khan
@@ -61,22 +61,22 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Claressa Shields — Shields
 - Nicola Adams
 - Laila Ali
-- Jeff Fenech — Fenech
-- Kostya Tszyu — Tszyu
+- Jeff Fenech — Fenech | The Marrickville Mauler
+- Kostya Tszyu — Tszyu | Kostya Tzu
 - Tim Tszyu
 - Nikita Tszyu
 - Lionel Rose
 - Danny Green
 - Jeff Horn — Horn
-- Anthony Mundine — Mundine | The Man
+- Anthony Mundine — Mundine | The Man | Choc Mundine | Choc
 - Les Darcy — Darcy
 - Johnny Famechon — Famechon
-- Vasiliy Lomachenko — Lomachenko | Loma
+- Vasiliy Lomachenko — Lomachenko | Loma | Vasyl Lomachenko
 - Gennady Golovkin — GGG | Triple G | Golovkin
-- Wladimir Klitschko — Klitschko | Klitschko brothers
+- Wladimir Klitschko — Klitschko | Klitschko brothers | Dr Steelhammer
 - Vitali Klitschko
 - Naoya Inoue — Inoue | The Monster
-- Terence Crawford — Crawford | Bud
+- Terence Crawford — Crawford | Bud | Bud Crawford
 - Errol Spence — Errol Spence Jr
 - Gervonta Davis — Tank Davis | Tank
 - Ryan Garcia
@@ -86,10 +86,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - James Toney — Lights Out
 - Pernell Whitaker — Sweet Pea
 - Riddick Bowe — Bowe
-- Buster Douglas — James Buster Douglas
+- Buster Douglas — James Buster Douglas | James Douglas
 - Conor McGregor — McGregor
 
-### Tier 4: obscure (21)
+### Tier 4: obscure (218)
 
 - Michael Spinks — Spinks
 - Leon Spinks
@@ -98,24 +98,221 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Willie Pep
 - Max Schmeling — Schmeling
 - Primo Carnera — Carnera
-- James J. Braddock — James Braddock | Braddock | Cinderella Man
+- James J. Braddock — James Braddock | Braddock | Cinderella Man | Jim Braddock
 - John L. Sullivan
-- Jim Corbett — Gentleman Jim
+- Jim Corbett — Gentleman Jim | James J. Corbett | Gentleman Jim Corbett
 - Ingemar Johansson
 - Floyd Patterson — Patterson
 - Henry Cooper — Our Enery
 - Teófilo Stevenson
 - Félix Savón
 - Jake Paul
-- Rocky Balboa — Rocky
+- Rocky Balboa — Rocky | The Italian Stallion
 - Apollo Creed
 - Adonis Creed — Creed
 - Ivan Drago — Drago
 - Clubber Lang
+- Ezzard Charles
+- Jersey Joe Walcott
+- Jimmy Ellis
+- Ernie Terrell
+- Ken Buchanan
+- Alexis Argüello
+- Salvador Sánchez
+- Wilfredo Gómez
+- Carlos Monzón
+- Rubén Olivares
+- Aaron Pryor
+- Mike McCallum
+- Félix Trinidad — Tito Trinidad
+- Miguel Cotto
+- Shane Mosley — Sugar Shane Mosley
+- Zab Judah
+- Arturo Gatti
+- Micky Ward
+- Erik Morales
+- Marco Antonio Barrera — Barrera
+- Juan Manuel Márquez
+- Ricardo López — Finito
+- Prince Charles Martin
+- Michael Moorer
+- Hasim Rahman
+- David Haye — The Hayemaker
+- Audley Harrison
+- Dereck Chisora — Del Boy
+- Dillian Whyte
+- Joseph Parker
+- Andy Ruiz Jr — Andy Ruiz
+- Luis Ortiz — King Kong
+- Daniel Dubois
+- Joe Joyce
+- Zhilei Zhang
+- Jim Watt
+- John Conteh
+- Alan Minter
+- Dennis Andries
+- Lloyd Honeyghan
+- Herol Graham
+- Michael Watson
+- Steve Collins
+- Joe Bugner
+- Chris Finnegan
+- Freddie Mills
+- Jimmy Wilde
+- Ted Kid Lewis
+- Randolph Turpin
+- Brian London
+- Danny Williams
+- Kell Brook
+- Josh Taylor
+- Josh Warrington
+- Leigh Wood
+- Carl Frampton
+- Callum Smith
+- Liam Smith
+- George Groves
+- James DeGale
+- Billy Joe Saunders
+- Natasha Jonas
+- Savannah Marshall
+- Chantelle Cameron
+- Lauren Price
+- Ebanie Bridges
+- Cherneka Johnson
+- Skye Nicolson
+- Harry Garside
+- Paul Gallen
+- Sonny Bill Williams
+- Barry Michael
+- Wally Taylor
+- Dave Sands
+- Jimmy Carruthers
+- Tony Mundine
+- Hector Thompson
+- Vic Patrick
+- Shannan Taylor
+- Sam Soliman
+- Billy Dib
+- Michael Katsidis
+- Daniel Geale
+- Lucas Browne
+- Alex Leapai
+- George Kambosos — George Kambosos Jr
+- Jai Opetaia
+- Moloney brothers — Jason Moloney | Andrew Moloney
+- Andrew Tabiti
+- David Tua
+- Shane Cameron
+- Logan Paul
+- KSI
+- Ilunga Makabu
+- Keith Thurman
+- Danny Garcia
+- Adrien Broner
+- Devin Haney
+- Teofimo Lopez
+- Jermell Charlo
+- Jermall Charlo
+- Andre Ward
+- Sergey Kovalev
+- Artur Beterbiev
+- Dmitry Bivol
+- David Benavidez
+- Jaime Munguía
+- Juan Francisco Estrada
+- Roman González — Chocolatito
+- Srisaket Sor Rungvisai
+- Kazuto Ioka
+- Pongsaklek Wonjongkam
+- Khaosai Galaxy
+- Fighting Harada — Masahiko Harada
+- Flash Elorde
+- Nonito Donaire
+- Donnie Nietes
+- Jerwin Ancajas
+- Pancho Villa
+- Tommy Burns
+- James Jeffries — Jim Jeffries
+- Bob Fitzsimmons
+- Jess Willard
+- Max Baer
+- Joe Walcott
+- Battling Siki
+- Sam Langford
+- Harry Greb
+- Mickey Walker
+- Tony Zale
+- Rocky Graziano
+- Marcel Cerdan
+- Carmen Basilio
+- Emile Griffith
+- Benny Paret
+- Jose Torres
+- Dick Tiger
+- Bob Foster
+- Tony Canzoneri
+- Barney Ross
+- Benny Leonard
+- Abe Attell
+- Kid Gavilan
+- Ike Williams
+- Joe Gans
+- Jack Britton
+- Packey McFarland
+- Terry McGovern
+- Tiger Flowers
+- George Dixon
+- Panama Al Brown
+- Young Griffo
+- Jem Mace
+- Tom Cribb
+- Jack Broughton
+- James Figg
+- Bill Richmond
+- Gene Fullmer
+- Ray Mancini — Boom Boom Mancini
+- Duk-koo Kim
+- Hector Camacho — Macho Camacho
+- Edwin Rosario
+- Vinny Paz — Vinny Pazienza
+- Iran Barkley
+- Michael Nunn
+- Gerald McClellan
+- Christy Martin
+- Lucia Rijker
+- Regina Halmich
+- Ann Wolfe
+- Cecilia Brækhus
+- Amanda Serrano
+- Alycia Baumgardner
+- Mikaela Mayer
+- Seniesa Estrada
+- Imane Khelif
+- Lin Yu-ting
+- Ángel Herrera
+- Guillermo Rigondeaux — Rigondeaux
+- Andy Cruz
+- Roniel Iglesias
+- László Papp
+- Ray Mercer
+- Andrew Golota
+- Tommy Morrison
+- Gerry Cooney
+- Ernie Shavers — Earnie Shavers
+- Ron Lyle
+- Jerry Quarry
+- Oscar Bonavena
+- Henry Maske
+- Dariusz Michalczewski
+- Sven Ottke
+- Arthur Abraham
+- Felix Sturm
+- Marco Huck
+- Firat Arslan
 
 ### Tier 6: rare jackpots (2)
 
-- Daniel Mendoza
+- Daniel Mendoza — Mendoza
 - Tom Molineaux
 
 ## Refused on purpose (2)

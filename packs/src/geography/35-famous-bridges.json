@@ -23,6 +23,9 @@
   },
   {
    "answer": "Tower Bridge",
+   "aliases": [
+    "London Tower Bridge"
+   ],
    "tier": 1
   },
   {
@@ -74,6 +77,9 @@
   },
   {
    "answer": "Story Bridge",
+   "aliases": [
+    "Brisbane Story Bridge"
+   ],
    "tier": 2
   },
   {
@@ -99,21 +105,24 @@
   {
    "answer": "Millau Viaduct",
    "aliases": [
-    "Millau"
+    "Millau",
+    "Viaduc de Millau"
    ],
    "tier": 2
   },
   {
    "answer": "Øresund Bridge",
    "aliases": [
-    "The Bridge"
+    "The Bridge",
+    "Øresundsbron"
    ],
    "tier": 2
   },
   {
    "answer": "Akashi Kaikyō Bridge",
    "aliases": [
-    "Akashi Bridge"
+    "Akashi Bridge",
+    "Pearl Bridge"
    ],
    "tier": 2
   },
@@ -129,7 +138,8 @@
    "answer": "Verrazzano-Narrows Bridge",
    "aliases": [
     "Verrazano Bridge",
-    "Verrazzano Bridge"
+    "Verrazzano Bridge",
+    "Verrazano-Narrows Bridge"
    ],
    "tier": 2
   },
@@ -148,7 +158,8 @@
   {
    "answer": "Bay Bridge",
    "aliases": [
-    "San Francisco–Oakland Bay Bridge"
+    "San Francisco–Oakland Bay Bridge",
+    "Oakland Bay Bridge"
    ],
    "tier": 2
   },
@@ -201,7 +212,8 @@
   {
    "answer": "Menai Suspension Bridge",
    "aliases": [
-    "Menai Bridge"
+    "Menai Bridge",
+    "Britannia Bridge"
    ],
    "tier": 3
   },
@@ -247,7 +259,8 @@
   {
    "answer": "Stari Most",
    "aliases": [
-    "Mostar Bridge"
+    "Mostar Bridge",
+    "Old Bridge Mostar"
    ],
    "tier": 3
   },
@@ -255,7 +268,8 @@
    "answer": "Széchenyi Chain Bridge",
    "aliases": [
     "Chain Bridge",
-    "Szechenyi Bridge"
+    "Szechenyi Bridge",
+    "Budapest Chain Bridge"
    ],
    "tier": 3
   },
@@ -266,7 +280,8 @@
   {
    "answer": "Bosphorus Bridge",
    "aliases": [
-    "15 July Martyrs Bridge"
+    "15 July Martyrs Bridge",
+    "Bosporus Bridge"
    ],
    "tier": 3
   },
@@ -274,7 +289,8 @@
    "answer": "Bridge on the River Kwai",
    "aliases": [
     "River Kwai Bridge",
-    "Death Railway Bridge"
+    "Death Railway Bridge",
+    "Kwai bridge"
    ],
    "tier": 3
   },
@@ -285,7 +301,9 @@
   {
    "answer": "Gateshead Millennium Bridge",
    "aliases": [
-    "Tyne Bridge"
+    "Tyne Bridge",
+    "Blinking Eye Bridge",
+    "Winking Eye Bridge"
    ],
    "tier": 3
   },
@@ -306,7 +324,9 @@
   {
    "answer": "Khaju Bridge",
    "aliases": [
-    "Si-o-se-pol"
+    "Si-o-se-pol",
+    "Allahverdi Khan Bridge",
+    "33 Arches Bridge"
    ],
    "tier": 3
   },
@@ -511,6 +531,1257 @@
    "answer": "Bifröst",
    "tier": 6,
    "lore": "The burning rainbow bridge of Norse myth, joining the world of men to Asgard, watched by the god Heimdall. It is fated to break at Ragnarök."
+  },
+  {
+   "answer": "Sunshine Skyway Bridge",
+   "tier": 4,
+   "aliases": [
+    "Sunshine Skyway"
+   ]
+  },
+  {
+   "answer": "Ambassador Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Peace Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Thousand Islands Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Jacques Cartier Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Pont Jacques-Cartier",
+   "tier": 4
+  },
+  {
+   "answer": "Champlain Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Lethbridge Viaduct",
+   "tier": 4
+  },
+  {
+   "answer": "Queensboro Bridge",
+   "tier": 4,
+   "aliases": [
+    "59th Street Bridge"
+   ]
+  },
+  {
+   "answer": "Throgs Neck Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Bronx–Whitestone Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Triborough Bridge",
+   "tier": 4,
+   "aliases": [
+    "RFK Bridge"
+   ]
+  },
+  {
+   "answer": "Bayonne Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Goethals Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Tappan Zee Bridge",
+   "tier": 4,
+   "aliases": [
+    "Mario Cuomo Bridge"
+   ]
+  },
+  {
+   "answer": "Ben Franklin Bridge",
+   "tier": 4,
+   "aliases": [
+    "Benjamin Franklin Bridge"
+   ]
+  },
+  {
+   "answer": "Walt Whitman Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Delaware Memorial Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Arlington Memorial Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Key Bridge",
+   "tier": 4,
+   "aliases": [
+    "Francis Scott Key Bridge"
+   ]
+  },
+  {
+   "answer": "Natchez Trace Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Hernando de Soto Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Tunkhannock Viaduct",
+   "tier": 4
+  },
+  {
+   "answer": "Smithfield Street Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Roberto Clemente Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Gold Star Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Zakim Bridge",
+   "tier": 4,
+   "aliases": [
+    "Leonard P. Zakim Bunker Hill Memorial Bridge"
+   ]
+  },
+  {
+   "answer": "Longfellow Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Ravenel Bridge",
+   "tier": 4,
+   "aliases": [
+    "Arthur Ravenel Jr. Bridge"
+   ]
+  },
+  {
+   "answer": "Pennybacker Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Congress Avenue Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Margaret Hunt Hill Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Coronado Bridge",
+   "tier": 4,
+   "aliases": [
+    "San Diego–Coronado Bridge"
+   ]
+  },
+  {
+   "answer": "Bixby Creek Bridge",
+   "tier": 4,
+   "aliases": [
+    "Bixby Bridge"
+   ]
+  },
+  {
+   "answer": "Foresthill Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Richmond–San Rafael Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "San Mateo Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Dumbarton Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Carquinez Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Colorado Street Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Vincent Thomas Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Sixth Street Viaduct",
+   "tier": 4
+  },
+  {
+   "answer": "Astoria–Megler Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "St. Johns Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Hawthorne Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Steel Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Fremont Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Tilikum Crossing",
+   "tier": 4
+  },
+  {
+   "answer": "Deception Pass Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Lacey V. Murrow Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Evergreen Point Floating Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Mike O'Callaghan–Pat Tillman Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Navajo Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Glen Canyon Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Perrine Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Big Four Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Chain of Rocks Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Covered bridges of Madison County",
+   "tier": 4,
+   "aliases": [
+    "Roseman Bridge"
+   ]
+  },
+  {
+   "answer": "Mathematical Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Pulteney Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Severn Crossing",
+   "tier": 4,
+   "aliases": [
+    "Second Severn Crossing",
+    "Prince of Wales Bridge"
+   ]
+  },
+  {
+   "answer": "Transporter Bridge",
+   "tier": 4,
+   "aliases": [
+    "Middlesbrough Transporter Bridge"
+   ]
+  },
+  {
+   "answer": "Newport Transporter Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Pontcysyllte Aqueduct",
+   "tier": 4
+  },
+  {
+   "answer": "Tarr Steps",
+   "tier": 4
+  },
+  {
+   "answer": "Skye Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Tay Bridge",
+   "tier": 4,
+   "aliases": [
+    "Tay Rail Bridge"
+   ]
+  },
+  {
+   "answer": "Kessock Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Glenfinnan Viaduct",
+   "tier": 4,
+   "aliases": [
+    "Harry Potter bridge"
+   ]
+  },
+  {
+   "answer": "Ribblehead Viaduct",
+   "tier": 4
+  },
+  {
+   "answer": "Royal Albert Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Hammersmith Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Albert Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Chelsea Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Battersea Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Blackfriars Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Southwark Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Vauxhall Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Lambeth Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Hungerford Bridge",
+   "tier": 4,
+   "aliases": [
+    "Golden Jubilee Bridges"
+   ]
+  },
+  {
+   "answer": "Putney Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Kew Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Queen Elizabeth II Bridge",
+   "tier": 4,
+   "aliases": [
+    "Dartford Crossing"
+   ]
+  },
+  {
+   "answer": "Ha'penny Bridge",
+   "tier": 4,
+   "aliases": [
+    "Ha'penny"
+   ]
+  },
+  {
+   "answer": "Samuel Beckett Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "O'Connell Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Carrick-a-Rede Rope Bridge",
+   "tier": 4,
+   "aliases": [
+    "Carrick-a-Rede"
+   ]
+  },
+  {
+   "answer": "Pont d'Avignon",
+   "tier": 4,
+   "aliases": [
+    "Pont Saint-Bénézet"
+   ]
+  },
+  {
+   "answer": "Pont de Normandie",
+   "tier": 4
+  },
+  {
+   "answer": "Pont de Tancarville",
+   "tier": 4
+  },
+  {
+   "answer": "Pont Valentré",
+   "tier": 4
+  },
+  {
+   "answer": "Pont Mirabeau",
+   "tier": 4
+  },
+  {
+   "answer": "Pont de l'Alma",
+   "tier": 4
+  },
+  {
+   "answer": "Pont Saint-Michel",
+   "tier": 4
+  },
+  {
+   "answer": "Pont au Change",
+   "tier": 4
+  },
+  {
+   "answer": "Passerelle Simone-de-Beauvoir",
+   "tier": 4
+  },
+  {
+   "answer": "Pont de Bir-Hakeim",
+   "tier": 4
+  },
+  {
+   "answer": "Pont des Invalides",
+   "tier": 4
+  },
+  {
+   "answer": "Pont de la Concorde",
+   "tier": 4
+  },
+  {
+   "answer": "Pont Royal",
+   "tier": 4
+  },
+  {
+   "answer": "Viaduc de Garabit",
+   "tier": 4,
+   "aliases": [
+    "Garabit Viaduct"
+   ]
+  },
+  {
+   "answer": "Pont de Saint-Nazaire",
+   "tier": 4
+  },
+  {
+   "answer": "Ponte della Costituzione",
+   "tier": 4,
+   "aliases": [
+    "Calatrava bridge"
+   ]
+  },
+  {
+   "answer": "Ponte dell'Accademia",
+   "tier": 4
+  },
+  {
+   "answer": "Ponte degli Scalzi",
+   "tier": 4
+  },
+  {
+   "answer": "Ponte Milvio",
+   "tier": 4
+  },
+  {
+   "answer": "Ponte Fabricio",
+   "tier": 4,
+   "aliases": [
+    "Pons Fabricius"
+   ]
+  },
+  {
+   "answer": "Ponte Sisto",
+   "tier": 4
+  },
+  {
+   "answer": "Ponte Rotto",
+   "tier": 4
+  },
+  {
+   "answer": "Ponte Pietra",
+   "tier": 4
+  },
+  {
+   "answer": "Ponte Coperto",
+   "tier": 4
+  },
+  {
+   "answer": "Ponte San Giorgio",
+   "tier": 4
+  },
+  {
+   "answer": "Puente de Alcántara",
+   "tier": 4
+  },
+  {
+   "answer": "Puente Romano Córdoba",
+   "tier": 4,
+   "aliases": [
+    "Roman bridge of Córdoba"
+   ]
+  },
+  {
+   "answer": "Puente Nuevo",
+   "tier": 4,
+   "aliases": [
+    "Ronda bridge"
+   ]
+  },
+  {
+   "answer": "Puente de Vizcaya",
+   "tier": 4,
+   "aliases": [
+    "Vizcaya Bridge"
+   ]
+  },
+  {
+   "answer": "Puente del Alamillo",
+   "tier": 4,
+   "aliases": [
+    "Alamillo Bridge"
+   ]
+  },
+  {
+   "answer": "Puente de Triana",
+   "tier": 4
+  },
+  {
+   "answer": "Ponte Luís I",
+   "tier": 4,
+   "aliases": [
+    "Dom Luís I Bridge",
+    "Luis I Bridge"
+   ]
+  },
+  {
+   "answer": "Ponte da Arrábida",
+   "tier": 4
+  },
+  {
+   "answer": "Ponte Dona Maria Pia",
+   "tier": 4
+  },
+  {
+   "answer": "Kapellbrücke",
+   "tier": 4,
+   "aliases": [
+    "Chapel Bridge"
+   ]
+  },
+  {
+   "answer": "Spreuerbrücke",
+   "tier": 4
+  },
+  {
+   "answer": "Krämerbrücke",
+   "tier": 4
+  },
+  {
+   "answer": "Hohenzollern Bridge",
+   "tier": 4,
+   "aliases": [
+    "Hohenzollernbrücke"
+   ]
+  },
+  {
+   "answer": "Glienicke Bridge",
+   "tier": 4,
+   "aliases": [
+    "Bridge of Spies"
+   ]
+  },
+  {
+   "answer": "Oberbaum Bridge",
+   "tier": 4,
+   "aliases": [
+    "Oberbaumbrücke"
+   ]
+  },
+  {
+   "answer": "Köhlbrand Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Old Bridge Heidelberg",
+   "tier": 4,
+   "aliases": [
+    "Alte Brücke"
+   ]
+  },
+  {
+   "answer": "Steinerne Brücke",
+   "tier": 4,
+   "aliases": [
+    "Stone Bridge Regensburg"
+   ]
+  },
+  {
+   "answer": "Fehmarn Sound Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Magdeburg Water Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Great Belt Bridge",
+   "tier": 4,
+   "aliases": [
+    "Storebælt Bridge"
+   ]
+  },
+  {
+   "answer": "Little Belt Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Svinesund Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Høga Kusten Bridge",
+   "tier": 4,
+   "aliases": [
+    "High Coast Bridge"
+   ]
+  },
+  {
+   "answer": "Tromsø Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Atlantic Ocean Road",
+   "tier": 4,
+   "aliases": [
+    "Storseisundet Bridge"
+   ]
+  },
+  {
+   "answer": "Hålogaland Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Russky Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Crimean Bridge",
+   "tier": 4,
+   "aliases": [
+    "Kerch Bridge"
+   ]
+  },
+  {
+   "answer": "Palace Bridge",
+   "tier": 4,
+   "aliases": [
+    "Dvortsovy Bridge"
+   ]
+  },
+  {
+   "answer": "Bolshoy Moskvoretsky Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Patriarshy Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Yavuz Sultan Selim Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "1915 Çanakkale Bridge",
+   "tier": 4,
+   "aliases": [
+    "Canakkale Bridge"
+   ]
+  },
+  {
+   "answer": "Fatih Sultan Mehmet Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Osman Gazi Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "King Fahd Causeway",
+   "tier": 4
+  },
+  {
+   "answer": "Sheikh Zayed Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Al Maqta Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Dubai Creek Bridge",
+   "tier": 4,
+   "aliases": [
+    "Al Maktoum Bridge"
+   ]
+  },
+  {
+   "answer": "6th October Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Qasr al-Nil Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Victoria Falls Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Mandela Bridge",
+   "tier": 4,
+   "aliases": [
+    "Nelson Mandela Bridge"
+   ]
+  },
+  {
+   "answer": "Bloukrans Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Third Mainland Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Lekki–Ikoyi Link Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Bandra–Worli Sea Link",
+   "tier": 4,
+   "aliases": [
+    "Rajiv Gandhi Sea Link"
+   ]
+  },
+  {
+   "answer": "Atal Setu",
+   "tier": 4,
+   "aliases": [
+    "Mumbai Trans Harbour Link"
+   ]
+  },
+  {
+   "answer": "Vidyasagar Setu",
+   "tier": 4,
+   "aliases": [
+    "Second Hooghly Bridge"
+   ]
+  },
+  {
+   "answer": "Pamban Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Chenab Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Bogibeel Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Mahatma Gandhi Setu",
+   "tier": 4
+  },
+  {
+   "answer": "Lakshman Jhula",
+   "tier": 4
+  },
+  {
+   "answer": "Ram Jhula",
+   "tier": 4
+  },
+  {
+   "answer": "Padma Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Hussaini Hanging Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Penang Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Sultan Abdul Halim Muadzam Shah Bridge",
+   "tier": 4,
+   "aliases": [
+    "Penang Second Bridge"
+   ]
+  },
+  {
+   "answer": "Langkawi Sky Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Henderson Waves",
+   "tier": 4
+  },
+  {
+   "answer": "Rama VIII Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Bhumibol Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "My Thuan Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Dragon Bridge",
+   "tier": 4,
+   "aliases": [
+    "Cầu Rồng"
+   ]
+  },
+  {
+   "answer": "Long Bien Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Huc Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Japanese Bridge Hoi An",
+   "tier": 4,
+   "aliases": [
+    "Japanese Covered Bridge"
+   ]
+  },
+  {
+   "answer": "Suramadu Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Jembatan Ampera",
+   "tier": 4,
+   "aliases": [
+    "Ampera Bridge"
+   ]
+  },
+  {
+   "answer": "San Juanico Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Nanpu Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Yangpu Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Lupu Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Donghai Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Hangzhou Bay Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Jiaozhou Bay Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Sutong Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Runyang Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Jiangyin Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Nanjing Yangtze River Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Wuhan Yangtze River Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Chaotianmen Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Lugou Bridge",
+   "tier": 4,
+   "aliases": [
+    "Marco Polo Bridge"
+   ]
+  },
+  {
+   "answer": "Zhaozhou Bridge",
+   "tier": 4,
+   "aliases": [
+    "Anji Bridge"
+   ]
+  },
+  {
+   "answer": "Baodai Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Xihoumen Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Duge Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Beipanjiang Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Siduhe Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Tsing Ma Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Stonecutters Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Ting Kau Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Kap Shui Mun Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Gwangan Bridge",
+   "tier": 4,
+   "aliases": [
+    "Diamond Bridge"
+   ]
+  },
+  {
+   "answer": "Banpo Bridge",
+   "tier": 4,
+   "aliases": [
+    "Moonlight Rainbow Fountain"
+   ]
+  },
+  {
+   "answer": "Incheon Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Seohae Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Yi Sun-sin Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Great Seto Bridge",
+   "tier": 4,
+   "aliases": [
+    "Seto Ohashi"
+   ]
+  },
+  {
+   "answer": "Kurushima-Kaikyō Bridge",
+   "tier": 4,
+   "aliases": [
+    "Kurushima Bridge"
+   ]
+  },
+  {
+   "answer": "Tatara Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Eshima Ohashi",
+   "tier": 4
+  },
+  {
+   "answer": "Nihonbashi",
+   "tier": 4
+  },
+  {
+   "answer": "Kachidoki Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Kiyosu Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Togetsukyo Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Kazurabashi",
+   "tier": 4
+  },
+  {
+   "answer": "Saruhashi",
+   "tier": 4,
+   "aliases": [
+    "Monkey Bridge"
+   ]
+  },
+  {
+   "answer": "Tsutenkyo Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Megane Bridge Nagasaki",
+   "tier": 4,
+   "aliases": [
+    "Spectacles Bridge"
+   ]
+  },
+  {
+   "answer": "Te Rewa Rewa Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Kawarau Bridge",
+   "tier": 4,
+   "aliases": [
+    "Kawarau Gorge Suspension Bridge"
+   ]
+  },
+  {
+   "answer": "Bridge to Nowhere",
+   "tier": 4
+  },
+  {
+   "answer": "Shakespear Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Glebe Island Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Spit Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Sandridge Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Webb Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Swan Street Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Morell Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Seafarers Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Evan Walker Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Hindmarsh Island Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Matagarup Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Narrows Bridge Perth",
+   "tier": 4,
+   "aliases": [
+    "Narrows Bridge"
+   ]
+  },
+  {
+   "answer": "Fremantle Traffic Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Elizabeth Quay Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Sea Cliff Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Burdekin Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Puente de Boyacá",
+   "tier": 4
+  },
+  {
+   "answer": "Puente Centenario",
+   "tier": 4
+  },
+  {
+   "answer": "Bridge of the Americas",
+   "tier": 4,
+   "aliases": [
+    "Puente de las Américas"
+   ]
+  },
+  {
+   "answer": "Puente Baluarte",
+   "tier": 4
+  },
+  {
+   "answer": "Ponte Hercílio Luz",
+   "tier": 4,
+   "aliases": [
+    "Hercílio Luz Bridge"
+   ]
+  },
+  {
+   "answer": "Ponte Estaiada",
+   "tier": 4,
+   "aliases": [
+    "Octávio Frias de Oliveira Bridge"
+   ]
+  },
+  {
+   "answer": "Ponte JK",
+   "tier": 4,
+   "aliases": [
+    "Juscelino Kubitschek Bridge"
+   ]
+  },
+  {
+   "answer": "Puente Inca",
+   "tier": 4,
+   "aliases": [
+    "Q'eswachaka"
+   ]
+  },
+  {
+   "answer": "Q'eswachaka rope bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Puente General Rafael Urdaneta",
+   "tier": 4
+  },
+  {
+   "answer": "Chacao Channel Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Sino-Korean Friendship Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Bridge of No Return",
+   "tier": 4
+  },
+  {
+   "answer": "Pegasus Bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Ludendorff Bridge",
+   "tier": 4,
+   "aliases": [
+    "Bridge at Remagen"
+   ]
+  },
+  {
+   "answer": "Arnhem Bridge",
+   "tier": 4,
+   "aliases": [
+    "John Frost Bridge"
+   ]
+  },
+  {
+   "answer": "Waalbrug",
+   "tier": 4
+  },
+  {
+   "answer": "Magere Brug",
+   "tier": 4,
+   "aliases": [
+    "Skinny Bridge"
+   ]
+  },
+  {
+   "answer": "Brig of Doon",
+   "tier": 4
   }
  ],
  "traps": [

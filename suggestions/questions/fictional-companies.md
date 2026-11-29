@@ -6,7 +6,7 @@ Rules: Any made-up company, corporation, shop or brand from film, TV, books, com
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (204 answers)
+## Accepted now (271 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -14,15 +14,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Acme — Acme Corporation | Acme Corp
 - Wayne Enterprises — Wayne Industries | Wayne Corp | Wayne Tech
-- Stark Industries — Stark Enterprises | Stark Tech
-- Wonka — Wonka Industries | Willy Wonka's Chocolate Factory | Wonka Chocolate Factory | Wonka Factory | Wonka's
+- Stark Industries — Stark Enterprises | Stark Tech | Stark Corp
+- Wonka — Wonka Industries | Willy Wonka's Chocolate Factory | Wonka Chocolate Factory | Wonka Factory | Wonka's | Wonka's Factory
 - Umbrella Corporation — Umbrella | Umbrella Corp
-- Dunder Mifflin — Dunder Mifflin Paper Company
+- Dunder Mifflin — Dunder Mifflin Paper Company | Dunder Miflin | Dunder Mifflin Sabre
 - Monsters Inc — Monsters Incorporated
 
 ### Tier 2: common (124)
 
-- Krusty Krab — Chum Bucket
+- Krusty Krab — Chum Bucket | Krusty Crab
 - Los Pollos Hermanos — Pollos Hermanos
 - Cyberdyne — Cyberdyne Systems | Skynet
 - Weyland-Yutani — Weyland Corp | Weyland Corporation | The Company
@@ -31,14 +31,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - LexCorp
 - Initech
 - Vandelay Industries — Vandelay
-- Bluth Company — Bluth's Original Frozen Banana Stand | Bluth's Frozen Bananas | Banana stand
+- Bluth Company — Bluth's Original Frozen Banana Stand | Bluth's Frozen Bananas | Banana stand | Bluth Development | Bluth's Original Frozen Banana | Bluth's Banana Stand
 - Waystar Royco — Waystar | Royco
-- Pied Piper — Hooli
+- Pied Piper
 - Soylent — Soylent Corporation | Soylent Green
 - Gringotts — Gringotts Wizarding Bank | Gringotts Bank
-- Oceanic Airlines — Oceanic | Oceanic 815
+- Oceanic Airlines — Oceanic | Oceanic 815 | Oceanic Air
 - Duff — Duff Beer | Duff Brewery
-- Kwik-E-Mart
+- Kwik-E-Mart — Quik-E-Mart
 - Springfield Nuclear Power Plant — Springfield Nuclear | Burns' power plant | Burns Nuclear Plant | Power plant
 - Moe's Tavern — Moe's
 - Buy n Large — BnL
@@ -101,7 +101,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hammer Industries
 - Roxxon
 - Kord Industries
-- Queen Consolidated
+- Queen Consolidated — Queen Industries
 - Merdeka Oil
 - Rand Corporation
 - Alchemax
@@ -172,7 +172,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dalmatian Plantation — Cruella's | House of DeVil | De Vil
 - Nation Building Authority — NBA
 
-### Tier 4: obscure (50)
+### Tier 4: obscure (117)
 
 - Arkham Asylum
 - Ace Chemicals
@@ -181,7 +181,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kord Omniversal
 - Wayne Foundation
 - Ferris Aircraft
-- Ellingson Mineral
+- Ellingson Mineral — Ellingson
 - Gattaca
 - Tessier-Ashpool
 - Hosaka
@@ -224,6 +224,73 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Spacer's Choice
 - Auntie Cleo's
 - Halcyon Holdings
+- Dillinger
+- Dewey Cheatem & Howe
+- Vought — Vought International
+- Mann Co.
+- Red Apple — Red Apple cigarettes
+- Morley — Morley cigarettes
+- Fruit Brute
+- MacLaren's — MacLaren's Pub
+- Luke's Diner
+- The Max
+- The Peach Pit
+- Arnold's — Arnold's Drive-In
+- Al's Diner
+- Itchy & Scratchy Studios
+- Burns Casino
+- Laramie cigarettes
+- Squishee
+- Krustyco
+- Slurm
+- Applied Cryogenics
+- Gas 'n' Go
+- Entertainment 720
+- Very Good Building & Development
+- Vance Refrigeration
+- Sitwell Enterprises
+- Austero — Austero Bluth
+- Hamlin, Hamlin & McGill — HHM
+- Davis & Main
+- Madrigal Electromotive — Madrigal
+- Gray Matter Technologies — Gray Matter
+- Saul Goodman & Associates
+- Pearson Hardman — Pearson Specter Litt
+- Bendix
+- Lumon Industries — Lumon
+- Raviga
+- Aviato
+- Delos — Delos Incorporated
+- Incom
+- Sienar
+- Kuat Drive Yards
+- Corellian Engineering Corporation
+- Czerka
+- Tagge Company
+- Megadodo Publications
+- Milliways — Restaurant at the End of the Universe
+- Virtucon
+- Globodyne
+- Veridian Dynamics
+- Palmer Technologies
+- S.T.A.R. Labs
+- Rearden Steel — Rearden Metal
+- Taggart Transcontinental
+- d'Anconia Copper
+- Bertie Bott's — Bertie Bott's Every Flavour Beans
+- Monarch Solutions — Monarch
+- Rossum's Universal Robots — RUR
+- U.S. Robots and Mechanical Men — US Robots
+- Adipose Industries
+- Cybus Industries
+- E Corp — Evil Corp
+- Allsafe
+- Waystar Studios
+- Pierce Global Media — PGM
+- GoJo
+- ATN
+- Gortz Media — Big Gortz
+- Hooli
 
 ### Tier 6: rare jackpots (1)
 

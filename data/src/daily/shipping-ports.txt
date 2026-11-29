@@ -4,74 +4,76 @@ category: geography
 flavor: Cranes like iron herons, ships stacked with boxes. Every so often a container falls overboard to the deep.
 rules: Any port known for container, bulk or other cargo shipping, by the port or its city.
 ---
-1 Shanghai
-1 Singapore
-1 Rotterdam
-2 Hong Kong
+1 Shanghai | Port of Shanghai | Yangshan
+1 Singapore | Port of Singapore | Tuas | Pasir Panjang | Keppel
+1 Rotterdam | Port of Rotterdam | Europoort | Maasvlakte | Rotterdam Europoort
+2 Hong Kong | Kwai Chung | Kwai Tsing | Victoria Harbour | Port of Hong Kong
 2 Los Angeles | LA | Port of Los Angeles
-2 Long Beach
-2 Hamburg
-2 Antwerp | Antwerpen | Antwerp-Bruges
-2 Dubai | Jebel Ali
-2 Shenzhen | Yantian
-2 Busan | Pusan
-2 Sydney | Port Botany | Botany Bay
-2 Melbourne
-2 New York | New Jersey | Newark | Port Elizabeth
+2 Long Beach | Port of Long Beach | San Pedro | San Pedro Bay
+2 Hamburg | Port of Hamburg
+2 Antwerp | Antwerpen | Antwerp-Bruges | Port of Antwerp
+2 Dubai | Jebel Ali | Port Rashid
+2 Shenzhen | Yantian | Shekou | Chiwan | Port of Shenzhen
+2 Busan | Pusan | Port of Busan
+2 Sydney | Port Botany | Botany Bay | Port Jackson | Sydney Harbour
+2 Melbourne | Port of Melbourne | Webb Dock | Swanson Dock
+2 New York | New Jersey | Newark | Port Elizabeth | Port of New York | Port of New York and New Jersey | Bayonne | Staten Island
 3 Ningbo | Ningbo-Zhoushan
 3 Guangzhou | Canton
-3 Qingdao
-3 Tianjin
-3 Xiamen
-3 Kaohsiung
-3 Port Klang | Klang
-3 Felixstowe
+3 Qingdao | Tsingtao
+3 Tianjin | Tientsin | Xingang | Tianjin Xingang
+3 Xiamen | Amoy
+3 Kaohsiung | Takao
+3 Port Klang | Klang | Port Kelang | Westport | Northport
+3 Felixstowe | Port of Felixstowe
 3 Southampton
-3 Bremerhaven | Bremen
+3 Bremerhaven | Bremen | Bremerhafen
 3 Le Havre
-3 Marseille | Marseilles
+3 Marseille | Marseilles | Marseille-Fos | Fos-sur-Mer | Fos
 3 Valencia
 3 Algeciras
 3 Piraeus
-3 Genoa
-3 Brisbane
-3 Fremantle | Perth
+3 Genoa | Genova
+3 Brisbane | Port of Brisbane
+3 Fremantle | Perth | Port of Fremantle | Freo | Kwinana
 3 Port Hedland
-3 Newcastle
+3 Newcastle | Port of Newcastle | Newcastle NSW
 3 Tokyo
 3 Yokohama
-3 Kobe
+3 Kobe | Port of Kobe
 3 Osaka
 3 Nagoya
-3 Auckland
-3 Tauranga
-3 Vancouver
-3 Savannah
-3 Houston
+3 Auckland | Ports of Auckland
+3 Tauranga | Port of Tauranga | Mount Maunganui
+3 Vancouver | Port of Vancouver | Deltaport | Roberts Bank
+3 Savannah | Port of Savannah | Garden City
+3 Houston | Port of Houston | Houston Ship Channel
 3 Seattle | Tacoma
 3 Oakland
-3 Santos
-3 Durban
+3 Santos | Port of Santos
+3 Durban | Port of Durban
 3 Mumbai | Bombay | Nhava Sheva | Jawaharlal Nehru Port | JNPT
-3 Colombo
-3 Jeddah
-3 Port Said
-3 Mombasa
-3 Lagos | Apapa
+3 Colombo | Port of Colombo
+3 Jeddah | Jeddah Islamic Port | Jiddah
+3 Port Said | East Port Said | Port Said East
+3 Mombasa | Kilindini
+3 Lagos | Apapa | Tin Can Island | Lekki
 3 Liverpool
 3 London | Tilbury | London Gateway
-3 St Petersburg
-3 Gdansk
-3 Istanbul | Ambarli
+3 St Petersburg | Saint Petersburg | Leningrad
+3 Gdansk | Danzig
+3 Istanbul | Ambarli | Haydarpasa
 3 Haifa
 3 New Orleans
 3 Montreal
 3 Halifax
-3 Manila
+3 Manila | Port of Manila | Manila North Harbor | Manila South Harbor
 3 Jakarta | Tanjung Priok
-3 Ho Chi Minh City | Saigon | Cat Lai
+3 Ho Chi Minh City | Saigon | Cat Lai | Cai Mep
 3 Laem Chabang | Bangkok
-4+ Tanjung Pelepas | Tangier Med / Tanger Med / Tangier | Salalah | Gioia Tauro | Mundra | Karachi | Chittagong | Callao | Buenos Aires | Cartagena | Balboa | Colon | Manzanillo | Prince Rupert | Corpus Christi | Novorossiysk | Dampier | Gladstone | Hay Point | Port Kembla | Geelong | Adelaide | Darwin | Townsville | Lyttelton | Dalian | Lianyungang | Rizhao | Tangshan | Yingkou | Incheon | Gwangyang | Khalifa Port / Abu Dhabi | Dammam | Sohar | Djibouti | Dar es Salaam | Tema | Abidjan | Dakar | Cape Town | Port Elizabeth South Africa | Ngqura | Gothenburg | Aarhus | Zeebrugge | Dunkirk | Barcelona | Trieste | Koper | Constanta | Odessa | Riga | Klaipeda | Bilbao | Lisbon | Sines | Baltimore | Norfolk | Charleston | Jacksonville | Miami | Philadelphia | Portland | Anchorage | Veracruz | Lazaro Cardenas | Kingston | Freeport | Montevideo | Valparaiso | San Antonio
+4+ Tanjung Pelepas | Tangier Med / Tanger Med / Tangier | Salalah / Port of Salalah | Gioia Tauro | Mundra / Adani Mundra | Karachi / Port Qasim | Chittagong / Chattogram | Callao | Buenos Aires | Cartagena | Balboa | Colon | Manzanillo | Prince Rupert | Corpus Christi | Novorossiysk | Dampier | Gladstone | Hay Point | Port Kembla | Geelong | Adelaide / Outer Harbor | Darwin | Townsville | Lyttelton | Dalian / Port of Dalian / Dairen | Lianyungang | Rizhao | Tangshan | Yingkou | Incheon | Gwangyang | Khalifa Port / Abu Dhabi | Dammam | Sohar | Djibouti | Dar es Salaam | Tema | Abidjan | Dakar | Cape Town | Port Elizabeth South Africa | Ngqura | Gothenburg | Aarhus | Zeebrugge | Dunkirk | Barcelona | Trieste | Koper | Constanta | Odessa | Riga | Klaipeda | Bilbao | Lisbon | Sines | Baltimore | Norfolk | Charleston | Jacksonville | Miami | Philadelphia | Portland | Anchorage | Veracruz | Lazaro Cardenas | Kingston | Freeport | Montevideo | Valparaiso | San Antonio
 6 South Louisiana | Port of South Louisiana :: It stretches 54 miles along the Mississippi between New Orleans and Baton Rouge, one of the busiest bulk ports in the Americas by tonnage.
 x Port | Harbour | Harbor | Dock | Docks | Wharf | Container | Ship :: Which port? The deep wants a name.
 x Suez Canal | Panama Canal | Suez | Panama | Strait of Malacca | Strait of Hormuz :: A busy shipping route, but not a port.
+# Widened 29 Nov 2026
+4+ Hamad Port / Hamad | Doha | Bandar Abbas / Shahid Rajaee | Umm Qasr | Basra | Kuwait / Shuwaikh / Shuaiba | Aqaba | Beirut | Alexandria | Damietta | Ain Sokhna / Sokhna | Port Sudan | Berbera | Mogadishu | Lamu | Maputo | Beira | Walvis Bay | Luanda | Lobito | Pointe-Noire | Douala | Kribi | Lomé / Lome | Cotonou | Port Harcourt | Onne | Freetown | Monrovia | Conakry | Nouakchott | Casablanca | Algiers | Oran | Tunis | Rades | Tripoli | Misrata | Benghazi | Valletta / Marsaxlokk / Malta Freeport | Limassol | Mersin | Izmir | Thessaloniki | Varna | Burgas | La Spezia | Livorno | Naples / Napoli | Venice / Venezia | Taranto | Palermo | Rijeka | Durres | Sète | Bordeaux | Nantes / Saint-Nazaire | Brest | Rouen | Calais | Dover | Immingham | Grimsby | Hull | Tees / Teesport | Tyne | Grangemouth | Leith | Aberdeen | Belfast | Dublin | Cork | Bristol / Avonmouth / Portbury | Cardiff | Milford Haven | Holyhead | Harwich | Portsmouth | Plymouth | Thamesport | Medway | Ipswich | Amsterdam | IJmuiden | Vlissingen / Flushing | Terneuzen | Ghent | Ostend | Wilhelmshaven | JadeWeserPort | Kiel | Lübeck / Lubeck | Rostock | Duisburg | Copenhagen | Malmö / Malmo | Helsingborg | Stockholm | Oslo | Bergen | Helsinki | Kotka | Tallinn / Muuga | Ventspils | Gdynia | Szczecin / Swinoujscie | Kaliningrad / Baltiysk | Ust-Luga | Primorsk | Murmansk | Arkhangelsk | Vladivostok | Nakhodka / Vostochny | Las Palmas | Santa Cruz de Tenerife | Tarragona | Huelva | Seville / Sevilla | Cádiz / Cadiz | Leixões / Leixoes / Porto | Setúbal / Setubal | Ponta Delgada | Port Louis | Toamasina / Tamatave | Victoria Seychelles | Hambantota | Chennai / Madras / Ennore | Kolkata / Calcutta / Haldia | Visakhapatnam / Vizag | Kochi / Cochin / Vallarpadam | Kandla / Deendayal | Pipavav | Hazira | Paradip | Gwadar | Mongla | Yangon / Rangoon / Thilawa | Penang / George Town | Johor / Pasir Gudang | Kuantan | Bintulu | Kota Kinabalu | Surabaya / Tanjung Perak | Semarang | Belawan / Medan | Batam | Makassar | Davao | Cebu | Subic Bay | Haiphong / Hai Phong | Da Nang | Quy Nhon | Sihanoukville | Map Ta Phut | Songkhla | Keelung | Taichung | Hakata / Fukuoka | Kitakyushu | Shimizu | Chiba | Kawasaki | Yokkaichi | Hiroshima | Niigata | Tomakomai | Ulsan | Pyeongtaek | Mokpo | Nampo | Rajin | Fuzhou | Quanzhou | Shantou | Zhanjiang | Beibu Gulf / Qinzhou / Beihai / Fangchenggang | Haikou | Yangpu | Zhuhai | Dongguan | Nansha | Taicang | Nantong | Zhenjiang | Nanjing | Wuhan | Chongqing | Suzhou | Yantai | Weihai | Qinhuangdao | Caofeidian | Huanghua | Jinzhou | Dandong | Macau | Sorong | Port Moresby / Lae | Suva | Nouméa / Noumea | Papeete | Apia | Nuku'alofa | Honolulu | Napier | Port Chalmers / Dunedin | Nelson | Timaru | Bluff | Wellington / CentrePort | Whangarei / Marsden Point | New Plymouth / Port Taranaki | Gisborne | Hobart | Burnie | Bell Bay / Launceston | Devonport | Bunbury | Albany | Esperance | Geraldton | Port Walcott / Cape Lambert | Gove | Weipa | Abbot Point | Mackay | Cairns | Bundaberg | Whyalla | Port Pirie | Port Lincoln | Portland Victoria | Westernport / Hastings | Eden | Yamba | Coffs Harbour | Saint John | Quebec City | Thunder Bay | Duluth | Chicago | Detroit | Cleveland | Toledo | Port Arthur | Beaumont | Lake Charles | Mobile | Tampa | Port Everglades | Port Canaveral | Wilmington | Boston | Port of Virginia | Hampton Roads | Brownsville | Galveston | Texas City | Freeport Texas | Plaquemines | Baton Rouge | St. Louis | Memphis | Pittsburgh | Everett | San Diego | San Francisco | Stockton | Richmond | Valdez | Dutch Harbor / Unalaska | Ensenada | Altamira | Tampico | Coatzacoalcos | Progreso | Puerto Limón / Limon | Puerto Cortés / Puerto Cortes | Puerto Quetzal | Acajutla | Corinto | Caucedo | Rio Haina | Port-au-Prince | Havana / Mariel | Kingston Jamaica | Point Lisas | Port of Spain | Bridgetown | Willemstad | Paramaribo | Barranquilla | Santa Marta | Buenaventura | Guayaquil | Posorja | Paita | Matarani | Arica | Iquique | Antofagasta | Mejillones | San Vicente | Talcahuano | Punta Arenas | Rosario | Bahía Blanca / Bahia Blanca | Ushuaia | Asunción | Rio Grande | Paranaguá / Paranagua | Itajaí / Itajai | Navegantes | Itapoá | Rio de Janeiro | Itaguaí / Sepetiba | Vitória / Vitoria / Tubarão | Salvador | Suape | Pecém / Pecem | São Luís / Itaqui | Belém | Manaus

@@ -8,28 +8,37 @@
   {
    "answer": "France",
    "aliases": [
-    "République française"
+    "République française",
+    "French Republic"
    ],
    "tier": 1
   },
   {
    "answer": "Germany",
    "aliases": [
-    "Deutschland"
+    "Deutschland",
+    "Federal Republic of Germany",
+    "FRG",
+    "Bundesrepublik Deutschland",
+    "BRD"
    ],
    "tier": 1
   },
   {
    "answer": "Italy",
    "aliases": [
-    "Italia"
+    "Italia",
+    "Italian Republic",
+    "Repubblica Italiana"
    ],
    "tier": 1
   },
   {
    "answer": "Spain",
    "aliases": [
-    "España"
+    "España",
+    "Kingdom of Spain",
+    "Reino de España"
    ],
    "tier": 1
   },
@@ -37,22 +46,35 @@
    "answer": "Netherlands",
    "aliases": [
     "Holland",
-    "Nederland"
+    "Nederland",
+    "Kingdom of the Netherlands"
    ],
    "tier": 2
   },
   {
    "answer": "Belgium",
+   "aliases": [
+    "Belgique",
+    "België",
+    "Belgien",
+    "Kingdom of Belgium"
+   ],
    "tier": 2
   },
   {
    "answer": "Portugal",
+   "aliases": [
+    "Portuguese Republic",
+    "República Portuguesa"
+   ],
    "tier": 2
   },
   {
    "answer": "Greece",
    "aliases": [
-    "Hellas"
+    "Hellas",
+    "Hellenic Republic",
+    "Ellada"
    ],
    "tier": 2
   },
@@ -60,42 +82,51 @@
    "answer": "Ireland",
    "aliases": [
     "Republic of Ireland",
-    "Eire"
+    "Eire",
+    "Rep of Ireland",
+    "ROI",
+    "Irish Republic"
    ],
    "tier": 2
   },
   {
    "answer": "Austria",
    "aliases": [
-    "Österreich"
+    "Österreich",
+    "Republic of Austria"
    ],
    "tier": 2
   },
   {
    "answer": "Sweden",
    "aliases": [
-    "Sverige"
+    "Sverige",
+    "Kingdom of Sweden"
    ],
    "tier": 2
   },
   {
    "answer": "Poland",
    "aliases": [
-    "Polska"
+    "Polska",
+    "Republic of Poland",
+    "Rzeczpospolita Polska"
    ],
    "tier": 2
   },
   {
    "answer": "Denmark",
    "aliases": [
-    "Danmark"
+    "Danmark",
+    "Kingdom of Denmark"
    ],
    "tier": 2
   },
   {
    "answer": "Finland",
    "aliases": [
-    "Suomi"
+    "Suomi",
+    "Republic of Finland"
    ],
    "tier": 3
   },
@@ -104,7 +135,9 @@
    "aliases": [
     "Czech Republic",
     "Czech",
-    "Czechoslovakia"
+    "Czechoslovakia",
+    "Česko",
+    "Česká republika"
    ],
    "tier": 3
   },
@@ -118,50 +151,85 @@
   {
    "answer": "Romania",
    "aliases": [
-    "Rumania"
+    "Rumania",
+    "Roumania"
    ],
    "tier": 3
   },
   {
    "answer": "Bulgaria",
+   "aliases": [
+    "Bulgariya",
+    "Republic of Bulgaria",
+    "Balgariya"
+   ],
    "tier": 3
   },
   {
    "answer": "Croatia",
    "aliases": [
-    "Hrvatska"
+    "Hrvatska",
+    "Republic of Croatia"
    ],
    "tier": 3
   },
   {
    "answer": "Slovakia",
+   "aliases": [
+    "Slovak Republic",
+    "Slovensko"
+   ],
    "tier": 4
   },
   {
    "answer": "Slovenia",
+   "aliases": [
+    "Slovenija",
+    "Republic of Slovenia"
+   ],
    "tier": 4
   },
   {
    "answer": "Lithuania",
+   "aliases": [
+    "Lietuva",
+    "Republic of Lithuania"
+   ],
    "tier": 4
   },
   {
    "answer": "Latvia",
+   "aliases": [
+    "Latvija",
+    "Republic of Latvia"
+   ],
    "tier": 4
   },
   {
    "answer": "Estonia",
+   "aliases": [
+    "Eesti",
+    "Republic of Estonia"
+   ],
    "tier": 4
   },
   {
    "answer": "Luxembourg",
    "aliases": [
-    "Luxemburg"
+    "Luxemburg",
+    "Grand Duchy of Luxembourg",
+    "Lëtzebuerg",
+    "Luxemburgo"
    ],
    "tier": 4
   },
   {
    "answer": "Cyprus",
+   "aliases": [
+    "Republic of Cyprus",
+    "Kypros",
+    "Kıbrıs"
+   ],
    "tier": 5
   },
   {
@@ -184,6 +252,10 @@
   },
   {
    "answer": "Malta",
+   "aliases": [
+    "Republic of Malta",
+    "Repubblika ta' Malta"
+   ],
    "tier": 6,
    "lore": "The smallest member of the EU by size and by people. It joined in 2004 with nine other countries."
   }

@@ -6,86 +6,86 @@ Rules: Any brand of sportswear, sports shoes or sporting equipment, by its name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (104 answers)
+## Accepted now (487 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (7)
 
-- Nike
-- Adidas
-- Puma
-- Under Armour
-- Reebok
-- Asics
-- New Balance
+- Nike — Nikey | Nike Air | Nike Inc | Swoosh | Nike Golf | Nike Vapor | Nike Flight
+- Adidas — Addidas | Adiddas | Addias | Adidas Originals | Three Stripes | Adi | Adidas Hockey | Adidas Cricket | Adidas Freak | Adidas Boxing | Adidas Yeezy | Adidas Al Rihla | Al Rihla | Adidas Jabulani | Jabulani | Adidas Telstar | Telstar | Adidas Tango | Tango
+- Puma — Puma Suede | Puma Cricket | Puma Orbita
+- Under Armour — Under Armor | UA | Under Armour Curry | Under Armour Football | Under Armour Project Rock | Project Rock
+- Reebok — Rebok | Reebock | Reebok Hockey | Reebok Fitness
+- Asics — Ascis | Asics Gel | Gel-Kayano | Asics Tiger
+- New Balance — NB | New Balance Cricket
 
 ### Tier 2: common (30)
 
-- Lululemon
-- Converse
-- Vans
+- Lululemon — Lulu | Lululemon Athletica
+- Converse — Chuck Taylor | Chucks | Converse All Star | All Stars
+- Vans — Vans Off the Wall
 - Fila
-- Umbro
-- Kappa
-- Le Coq Sportif
-- Lotto
+- Umbro — Umbro England
+- Kappa — Kappa Kombat | Kappa Italy
+- Le Coq Sportif — Le Coq Sportiff | Le Coq Sportif France
+- Lotto — Lotto Tennis
 - Diadora
-- Mizuno
-- Brooks
-- Saucony
-- Hoka — Hoka One One
+- Mizuno — Mizuno Wave | Mizuno Golf | Mizuno Baseball
+- Brooks — Brooks Running
+- Saucony — Saucony Kinvara | Saucony Originals
+- Hoka — Hoka One One | Hoka One
 - On — On Running | On Cloud
-- Skechers
-- Champion
+- Skechers — Sketchers | Skechers USA
+- Champion — Champion Athleticwear | Champion Reverse Weave
 - Ellesse
-- Lonsdale
-- Everlast
-- Slazenger
-- Wilson
-- Spalding
-- Head
-- Babolat
-- Yonex
-- Dunlop
+- Lonsdale — Lonsdale London
+- Everlast — Everlast Boxing
+- Slazenger — Slazenger Wimbledon | Slazenger Cricket
+- Wilson — Wilson Sporting Goods | Wilson Pro Staff | Wilson Staff | Wilson A2000 | Wilson NBA
+- Spalding — Spaulding | Spalding NBA | Spalding Netball
+- Head — Head Skis | Head Radical
+- Babolat — Babolat Pure Drive
+- Yonex — Yonex Badminton
+- Dunlop — Dunlop Fort | Dunlop Squash
 - Prince
-- Callaway
+- Callaway — Callaway Odyssey
 - TaylorMade
 - Titleist
 
-### Tier 3: known to fans (52)
+### Tier 3: known to fans (424)
 
 - Ping
-- Gray-Nicolls
-- Kookaburra
+- Gray-Nicolls — Grey Nicolls | Gray-Nichols | Grey-Nicholls
+- Kookaburra — Kookaburra Hockey | Kookaburra Kahuna | Kookaburra AFL
 - Gunn & Moore — GM
-- Canterbury — Canterbury of New Zealand
-- Gilbert
-- Sherrin
-- Steeden
+- Canterbury — Canterbury of New Zealand | Canterbury CCC
+- Gilbert — Gilbert Rugby | Gilbert Netball
+- Sherrin — Sherrin Kangaroo
+- Steeden — Steeden Rugby
 - Rip Curl
 - Billabong
-- Quiksilver
-- Speedo
+- Quiksilver — Quicksilver | Quiksilver Roxy | Roxy
+- Speedo — Speedo LZR | LZR Racer
 - Arena
 - Zoggs
 - Oakley
-- Garmin
+- Garmin — Garmin Golf
 - Fitbit
-- Patagonia
+- Patagonia — Patagonia Worn Wear
 - The North Face
 - Columbia
 - Kathmandu
-- Salomon
-- Merrell
-- Arc'teryx
+- Salomon — Salomon Skis
+- Merrell — Merrell Trail Glove
+- Arc'teryx — Arcterix
 - Mountain Hardwear
-- Rossignol
-- Burton
+- Rossignol — Rossignol Skis
+- Burton — Burton Snowboards
 - Volcom
-- Rawlings
-- Louisville Slugger
-- Easton
+- Rawlings — Rawlings Gold Glove
+- Louisville Slugger — Louisville
+- Easton — Easton Hockey
 - Bauer
 - CCM
 - Gymshark
@@ -96,34 +96,417 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - KooGa
 - Macron
 - Joma
-- Hummel
-- Kelme
+- Hummel — Hummel Denmark
+- Kelme — Kelme Spain
 - Penalty
-- Mitre
-- Select
-- Molten
-- Mikasa
-- Decathlon
+- Mitre — Mitre Delta | Mitre Ultimax
+- Select — Select Brillant
+- Molten — Molten Basketball
+- Mikasa — Mikasa Volleyball
+- Decathlon — Domyos | Btwin | Kalenji | Tribord | Artengo | Kiprun
 - Kipsta
 - Quechua
 - Rebel — Rebel Sport
+- TYR
+- Funkita
+- Funky Trunks
+- Jolyn
+- Seafolly
+- Maru
+- Finis
+- Aqua Sphere
+- Huub
+- Orca
+- Zone3
+- 2XU — Two XU
+- Skins
+- Compressport
+- Zoot
+- Castelli
+- Rapha
+- Assos
+- Pearl Izumi
+- Sportful
+- Santini
+- Specialized
+- Trek
+- Giant
+- Cannondale
+- Cervélo
+- Pinarello
+- Bianchi
+- Shimano
+- SRAM
+- Campagnolo
+- Fox Racing — Fox
+- Troy Lee Designs
+- POC
+- Giro
+- Bell
+- Kask
+- Lazer
+- Wahoo
+- Polar
+- Suunto
+- Coros
+- Whoop
+- Newton Running
+- Allbirds
+- Veja
+- Xtep
+- 361 Degrees — 361°
+- Erke
+- Qiaodan
+- Bata
+- Power
+- North Star
+- Gola
+- Hi-Tec
+- Ryka
+- Avia
+- Spira
+- Etonic
+- AND1
+- Ewing — Ewing Athletics
+- Sergio Tacchini
+- Fred Perry
+- Lacoste
+- Australian — L'Alpina
+- Admiral
+- Bukta
+- Patrick
+- Le Tigre
+- Salewa
+- La Sportiva
+- Scarpa
+- Lowa
+- Meindl
+- Keen
+- Teva
+- Chaco
+- Vivobarefoot
+- Xero — Xero Shoes
+- Five Fingers — Vibram FiveFingers | Vibram
+- Dynafit
+- Mammut
+- Black Diamond
+- Petzl
+- Osprey
+- Deuter
+- Gregory
+- Marmot
+- Rab
+- Montane
+- Berghaus
+- Jack Wolfskin
+- Fjällräven
+- Haglöfs
+- Norrøna
+- Helly Hansen
+- Musto
+- Henri Lloyd
+- Gill
+- Icebreaker
+- Smartwool
+- Macpac
+- Mont — Mont Adventure
+- Mountain Designs
+- Black Wolf
+- One Planet
+- Sea to Summit
+- Darn Tough
+- Injinji
+- Swiftwick
+- Balega
+- Thorlos
+- DC — DC Shoes
+- Element
+- Etnies
+- Emerica
+- Globe
+- Supra
+- Santa Cruz — Santa Cruz Skateboards
+- Thrasher
+- Independent — Independent Trucks
+- Spitfire
+- Baker
+- Zero
+- Girl Skateboards
+- Palace — Palace Skateboards
+- Supreme
+- Hurley
+- O'Neill — O'Neills Irish
+- Body Glove
+- FCS
+- Channel Islands
+- Lost Surfboards
+- JS Industries — JS
+- Firewire
+- Haydenshapes
+- Sharp Eye
+- Dakine
+- Reef
+- Havaianas
+- Mambo
+- Town & Country — T&C Surf Designs
+- Hang Ten
+- Ocean Pacific — OP
+- Stüssy
+- Salty Crew
+- Vissla
+- Atomic
+- Fischer
+- K2
+- Völkl
+- Elan
+- Blizzard
+- Nordica
+- Lange
+- Tecnica
+- Dalbello
+- Line Skis
+- Armada
+- Faction
+- Black Crows
+- Spyder
+- Kjus
+- Descente
+- Goldwin
+- Bogner
+- Moncler Grenoble
+- Phenix
+- Obermeyer
+- Tecnifibre
+- Pro Kennex
+- Volkl Tennis
+- Solinco
+- Luxilon
+- Penn
+- K-Swiss Tennis
+- Victor
+- Carlton
+- Forza
+- Butterfly
+- Stiga
+- DHS
+- Joola
+- Donic
+- Killerspin
+- Cornilleau
+- Selkirk
+- Franklin
+- Paddletek
+- Harrow
+- Grays
+- Mercian
+- Osaka
+- Dita
+- TK — TK Hockey
+- Ritual
+- Gryphon
+- Malik
+- Brabo
+- Byte
+- Princess
+- Cobra — Cobra Golf
+- Srixon
+- Cleveland — Cleveland Golf
+- Odyssey
+- Scotty Cameron
+- Bettinardi
+- PXG
+- Honma
+- Bridgestone Golf
+- Ben Hogan
+- MacGregor
+- FootJoy
+- Ecco Golf
+- Galvin Green
+- Peter Millar
+- J Lindeberg
+- Greyson
+- Travis Mathew
+- Bushnell
+- Sun Mountain
+- Vessel
+- SG — Sanspareils Greenlands
+- SS — Sareen Sports
+- MRF
+- Spartan
+- Masuri
+- Shrey
+- Albion
+- Aero
+- Moonwalkr
+- Duke's
+- Readers
+- Woodworm
+- Hunts County
+- Salix
+- Newbery
+- Chase
+- Ton
+- BAS — BAS Vampire
+- Sanspareil
+- Marucci
+- Victus
+- Old Hickory
+- Nokona
+- Demarini
+- Worth
+- Riddell
+- Schutt
+- Xenith
+- Cutters
+- Shock Doctor
+- Warrior — Warrior Hockey
+- Sherwood
+- Graf
+- True — True Hockey
+- Koho
+- Brine
+- STX
+- Maverik
+- Cascade
+- ECD
+- Title — Title Boxing
+- Cleto Reyes — Reyes
+- Winning
+- Hayabusa
+- Venum
+- Twins — Twins Special
+- Fairtex
+- Rival
+- Ringside
+- Sting
+- Grant
+- Hatton — Hatton Boxing
+- RDX
+- Bad Boy
+- Tapout
+- Hardcore Training
+- Rogue — Rogue Fitness
+- Eleiko
+- Concept2
+- Peloton
+- Technogym
+- Life Fitness
+- Precor
+- NordicTrack
+- Bowflex
+- Schwinn
+- Hammer Strength
+- Lifeline Fitness
+- TRX
+- Theraband
+- Manduka
+- Liforme
+- Gaiam
+- Jade Yoga
+- Hyperice
+- Theragun — Therabody
+- Rumble Roller
+- Trigger Point
+- Blackroll
+- Ivy Park
+- Yeezy
+- Fear of God Essentials — Fear of God
+- Vuori
+- Outdoor Voices
+- Beyond Yoga
+- Athleta
+- Fabletics
+- Girlfriend Collective
+- P.E Nation
+- LSKD
+- Stax
+- Ryderwear
+- Rockwear
+- Lorna Jane
+- Running Bare
+- Nimble
+- Elle Sport — Elle Sport Basic
+- Bandier
+- Varley
+- Year of Ours
+- Splits59
+- Koral
+- Tracksmith
+- Satisfy
+- Bandit
+- Ciele
+- Janji
+- Soar — Soar Running
+- District Vision
+- Represent 247
+- YoungLA
+- Alphalete
+- Buffbunny
+- NVGTN
+- Echt
+- Oner Active
+- Bo+Tee — Bo and Tee
+- TALA
+- Adanola
+- Set Active
+- Free People Movement — FP Movement
+- Aerie Offline — Offline
+- Old Navy Active
+- Kmart Active — Kmart Activewear
+- Target Active
+- Erreà
+- Legea
+- Givova
+- Zeus
+- Uhlsport
+- Reusch
+- Sells
+- Stanno
+- Craft
+- Bjorn Borg
+- BLK
+- Classic Sportswear
+- Kukri
+- Samurai
+- Rhino Rugby
+- Burley — Burley Sekem
+- Baden
+- Tachikara
+- Gala
+- Derbystar
+- Topper
+- Olympikus
+- Athleta Brazil
+- Charly
+- Pirma
 
-### Tier 4: obscure (14)
+### Tier 4: obscure (25)
 
-- Jordan — Air Jordan
+- Jordan — Air Jordan | Jumpman
 - Starter
 - Russell Athletic
 - Kswiss
 - Dunlop Volley — Volley
 - Bonds
-- Peak
+- Peak — Peak Performance
 - Anta
-- Li-Ning
-- Onitsuka Tiger
+- Li-Ning — Li-Ning Badminton
+- Onitsuka Tiger — Onitsuka | Tiger
 - Karhu
 - Inov-8
-- Altra
+- Altra — Altra Running
 - Topo
+- Anaconda
+- Paddy Pallin
+- Intersport
+- JD Sports — JD
+- Foot Locker
+- Sports Direct
+- Dick's Sporting Goods — Dicks
+- Platypus — Platypus Shoes
+- Hype DC
+- Athlete's Foot
+- Amart — Amart Sports
 
 ### Tier 6: rare jackpots (1)
 

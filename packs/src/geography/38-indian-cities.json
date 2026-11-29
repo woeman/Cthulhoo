@@ -8,40 +8,60 @@
   {
    "answer": "Mumbai",
    "aliases": [
-    "Bombay"
+    "Bombay",
+    "Mumbay",
+    "Bombai"
    ],
    "tier": 1
   },
   {
    "answer": "Delhi",
    "aliases": [
-    "New Delhi"
+    "New Delhi",
+    "Dilli",
+    "Old Delhi",
+    "Dehli",
+    "New Dehli",
+    "Nayi Dilli"
    ],
    "tier": 1
   },
   {
    "answer": "Kolkata",
    "aliases": [
-    "Calcutta"
+    "Calcutta",
+    "Kolkatta",
+    "Calcuta",
+    "Kalkata"
    ],
    "tier": 1
   },
   {
    "answer": "Chennai",
    "aliases": [
-    "Madras"
+    "Madras",
+    "Chenai",
+    "Chennei"
    ],
    "tier": 1
   },
   {
    "answer": "Bangalore",
    "aliases": [
-    "Bengaluru"
+    "Bengaluru",
+    "Bengalooru",
+    "Banglore",
+    "Bangaluru"
    ],
    "tier": 1
   },
   {
    "answer": "Hyderabad",
+   "aliases": [
+    "Hyderbad",
+    "Hydrabad",
+    "Secunderabad"
+   ],
    "tier": 2
   },
   {
@@ -50,13 +70,20 @@
   },
   {
    "answer": "Jaipur",
+   "aliases": [
+    "Jeypore",
+    "Pink City"
+   ],
    "tier": 2
   },
   {
    "answer": "Goa",
    "aliases": [
     "Panaji",
-    "Panjim"
+    "Panjim",
+    "Margao",
+    "Madgaon",
+    "Mapusa"
    ],
    "tier": 2
   },
@@ -64,7 +91,11 @@
    "answer": "Varanasi",
    "aliases": [
     "Benares",
-    "Banaras"
+    "Banaras",
+    "Benaras",
+    "Banares",
+    "Varnasi",
+    "Kashi"
    ],
    "tier": 2
   },
@@ -77,6 +108,10 @@
   },
   {
    "answer": "Ahmedabad",
+   "aliases": [
+    "Amdavad",
+    "Ahmadabad"
+   ],
    "tier": 2
   },
   {
@@ -86,7 +121,8 @@
   {
    "answer": "Kochi",
    "aliases": [
-    "Cochin"
+    "Cochin",
+    "Ernakulam"
    ],
    "tier": 2
   },
@@ -143,7 +179,8 @@
   {
    "answer": "Pondicherry",
    "aliases": [
-    "Puducherry"
+    "Puducherry",
+    "Pondy"
    ],
    "tier": 3
   },
@@ -158,14 +195,18 @@
   {
    "answer": "Thiruvananthapuram",
    "aliases": [
-    "Trivandrum"
+    "Trivandrum",
+    "Tiruvananthapuram",
+    "Trivandram"
    ],
    "tier": 3
   },
   {
    "answer": "Visakhapatnam",
    "aliases": [
-    "Vizag"
+    "Vizag",
+    "Vishakhapatnam",
+    "Waltair"
    ],
    "tier": 3
   },
@@ -241,7 +282,9 @@
   {
    "answer": "Allahabad",
    "aliases": [
-    "Prayagraj"
+    "Prayagraj",
+    "Prayag",
+    "Illahabad"
    ],
    "tier": 3
   },
@@ -260,7 +303,9 @@
   {
    "answer": "Mathura",
    "aliases": [
-    "Vrindavan"
+    "Vrindavan",
+    "Vrindaban",
+    "Brindavan"
    ],
    "tier": 3
   },
@@ -548,6 +593,1127 @@
    "answer": "Fatehpur Sikri",
    "tier": 6,
    "lore": "Akbar built it as his Mughal capital in the 1570s, then left it about fourteen years later, possibly because the water ran short. It stands almost whole."
+  },
+  {
+   "answer": "Thane",
+   "tier": 2
+  },
+  {
+   "answer": "Navi Mumbai",
+   "tier": 2
+  },
+  {
+   "answer": "Pimpri-Chinchwad",
+   "tier": 2
+  },
+  {
+   "answer": "Kalyan",
+   "tier": 2
+  },
+  {
+   "answer": "Vasai-Virar",
+   "tier": 2
+  },
+  {
+   "answer": "Bhiwandi",
+   "tier": 2
+  },
+  {
+   "answer": "Amravati",
+   "tier": 2
+  },
+  {
+   "answer": "Akola",
+   "tier": 2
+  },
+  {
+   "answer": "Nanded",
+   "tier": 2
+  },
+  {
+   "answer": "Jalgaon",
+   "tier": 2
+  },
+  {
+   "answer": "Latur",
+   "tier": 2
+  },
+  {
+   "answer": "Sangli",
+   "tier": 2
+  },
+  {
+   "answer": "Satara",
+   "tier": 2
+  },
+  {
+   "answer": "Ratnagiri",
+   "tier": 2
+  },
+  {
+   "answer": "Alibag",
+   "tier": 2
+  },
+  {
+   "answer": "Lonavala",
+   "tier": 2
+  },
+  {
+   "answer": "Mahabaleshwar",
+   "tier": 2
+  },
+  {
+   "answer": "Shirdi",
+   "tier": 2
+  },
+  {
+   "answer": "Matheran",
+   "tier": 2
+  },
+  {
+   "answer": "Pandharpur",
+   "tier": 2
+  },
+  {
+   "answer": "Gandhinagar",
+   "tier": 2
+  },
+  {
+   "answer": "Bhavnagar",
+   "tier": 2
+  },
+  {
+   "answer": "Jamnagar",
+   "tier": 2
+  },
+  {
+   "answer": "Junagadh",
+   "tier": 2
+  },
+  {
+   "answer": "Anand",
+   "tier": 2
+  },
+  {
+   "answer": "Navsari",
+   "tier": 2
+  },
+  {
+   "answer": "Valsad",
+   "tier": 2
+  },
+  {
+   "answer": "Vapi",
+   "tier": 2
+  },
+  {
+   "answer": "Mehsana",
+   "tier": 2
+  },
+  {
+   "answer": "Palanpur",
+   "tier": 2
+  },
+  {
+   "answer": "Gandhidham",
+   "tier": 2
+  },
+  {
+   "answer": "Morbi",
+   "tier": 2
+  },
+  {
+   "answer": "Surendranagar",
+   "tier": 2
+  },
+  {
+   "answer": "Daman",
+   "tier": 2
+  },
+  {
+   "answer": "Diu",
+   "tier": 2
+  },
+  {
+   "answer": "Silvassa",
+   "tier": 2
+  },
+  {
+   "answer": "Udupi",
+   "tier": 2
+  },
+  {
+   "answer": "Manipal",
+   "tier": 2
+  },
+  {
+   "answer": "Hassan",
+   "tier": 2
+  },
+  {
+   "answer": "Shimoga",
+   "tier": 2,
+   "aliases": [
+    "Shivamogga"
+   ]
+  },
+  {
+   "answer": "Davangere",
+   "tier": 2
+  },
+  {
+   "answer": "Bellary",
+   "tier": 2,
+   "aliases": [
+    "Ballari"
+   ]
+  },
+  {
+   "answer": "Gulbarga",
+   "tier": 2,
+   "aliases": [
+    "Kalaburagi"
+   ]
+  },
+  {
+   "answer": "Bijapur",
+   "tier": 2,
+   "aliases": [
+    "Vijayapura"
+   ]
+  },
+  {
+   "answer": "Bidar",
+   "tier": 2
+  },
+  {
+   "answer": "Hubballi",
+   "tier": 2
+  },
+  {
+   "answer": "Tumkur",
+   "tier": 2,
+   "aliases": [
+    "Tumakuru"
+   ]
+  },
+  {
+   "answer": "Mandya",
+   "tier": 2
+  },
+  {
+   "answer": "Chikmagalur",
+   "tier": 2,
+   "aliases": [
+    "Chikkamagaluru"
+   ]
+  },
+  {
+   "answer": "Karwar",
+   "tier": 2
+  },
+  {
+   "answer": "Gokarna",
+   "tier": 2
+  },
+  {
+   "answer": "Badami",
+   "tier": 2
+  },
+  {
+   "answer": "Hospet",
+   "tier": 2,
+   "aliases": [
+    "Hosapete"
+   ]
+  },
+  {
+   "answer": "Bhatkal",
+   "tier": 2
+  },
+  {
+   "answer": "Kasaragod",
+   "tier": 2
+  },
+  {
+   "answer": "Kannur",
+   "tier": 2,
+   "aliases": [
+    "Cannanore"
+   ]
+  },
+  {
+   "answer": "Palakkad",
+   "tier": 2,
+   "aliases": [
+    "Palghat"
+   ]
+  },
+  {
+   "answer": "Malappuram",
+   "tier": 2
+  },
+  {
+   "answer": "Kottayam",
+   "tier": 2
+  },
+  {
+   "answer": "Pathanamthitta",
+   "tier": 2
+  },
+  {
+   "answer": "Munnar",
+   "tier": 2
+  },
+  {
+   "answer": "Varkala",
+   "tier": 2
+  },
+  {
+   "answer": "Kovalam",
+   "tier": 2
+  },
+  {
+   "answer": "Guruvayur",
+   "tier": 2
+  },
+  {
+   "answer": "Thekkady",
+   "tier": 2,
+   "aliases": [
+    "Kumily"
+   ]
+  },
+  {
+   "answer": "Nagercoil",
+   "tier": 2
+  },
+  {
+   "answer": "Kanyakumari",
+   "tier": 2,
+   "aliases": [
+    "Cape Comorin"
+   ]
+  },
+  {
+   "answer": "Tirunelveli",
+   "tier": 2
+  },
+  {
+   "answer": "Thoothukudi",
+   "tier": 2,
+   "aliases": [
+    "Tuticorin"
+   ]
+  },
+  {
+   "answer": "Rameswaram",
+   "tier": 2
+  },
+  {
+   "answer": "Erode",
+   "tier": 2
+  },
+  {
+   "answer": "Tiruppur",
+   "tier": 2
+  },
+  {
+   "answer": "Vellore",
+   "tier": 2
+  },
+  {
+   "answer": "Hosur",
+   "tier": 2
+  },
+  {
+   "answer": "Krishnagiri",
+   "tier": 2
+  },
+  {
+   "answer": "Dindigul",
+   "tier": 2
+  },
+  {
+   "answer": "Karur",
+   "tier": 2
+  },
+  {
+   "answer": "Namakkal",
+   "tier": 2
+  },
+  {
+   "answer": "Kumbakonam",
+   "tier": 2
+  },
+  {
+   "answer": "Chidambaram",
+   "tier": 2
+  },
+  {
+   "answer": "Cuddalore",
+   "tier": 2
+  },
+  {
+   "answer": "Mahabalipuram",
+   "tier": 2,
+   "aliases": [
+    "Mamallapuram"
+   ]
+  },
+  {
+   "answer": "Kodaikanal",
+   "tier": 2
+  },
+  {
+   "answer": "Yercaud",
+   "tier": 2
+  },
+  {
+   "answer": "Coonoor",
+   "tier": 2
+  },
+  {
+   "answer": "Nellore",
+   "tier": 2
+  },
+  {
+   "answer": "Kurnool",
+   "tier": 2
+  },
+  {
+   "answer": "Kakinada",
+   "tier": 2
+  },
+  {
+   "answer": "Rajahmundry",
+   "tier": 2,
+   "aliases": [
+    "Rajamahendravaram"
+   ]
+  },
+  {
+   "answer": "Anantapur",
+   "tier": 2
+  },
+  {
+   "answer": "Kadapa",
+   "tier": 2
+  },
+  {
+   "answer": "Eluru",
+   "tier": 2
+  },
+  {
+   "answer": "Ongole",
+   "tier": 2
+  },
+  {
+   "answer": "Srikakulam",
+   "tier": 2
+  },
+  {
+   "answer": "Vizianagaram",
+   "tier": 2
+  },
+  {
+   "answer": "Amaravati",
+   "tier": 2
+  },
+  {
+   "answer": "Puttaparthi",
+   "tier": 2
+  },
+  {
+   "answer": "Karimnagar",
+   "tier": 2
+  },
+  {
+   "answer": "Nizamabad",
+   "tier": 2
+  },
+  {
+   "answer": "Khammam",
+   "tier": 2
+  },
+  {
+   "answer": "Nalgonda",
+   "tier": 2
+  },
+  {
+   "answer": "Mahbubnagar",
+   "tier": 2
+  },
+  {
+   "answer": "Adilabad",
+   "tier": 2
+  },
+  {
+   "answer": "Ramagundam",
+   "tier": 2
+  },
+  {
+   "answer": "Bhilai",
+   "tier": 2
+  },
+  {
+   "answer": "Durg",
+   "tier": 2
+  },
+  {
+   "answer": "Bilaspur",
+   "tier": 2
+  },
+  {
+   "answer": "Korba",
+   "tier": 2
+  },
+  {
+   "answer": "Jagdalpur",
+   "tier": 2
+  },
+  {
+   "answer": "Rourkela",
+   "tier": 2
+  },
+  {
+   "answer": "Sambalpur",
+   "tier": 2
+  },
+  {
+   "answer": "Berhampur",
+   "tier": 2,
+   "aliases": [
+    "Brahmapur"
+   ]
+  },
+  {
+   "answer": "Balasore",
+   "tier": 2
+  },
+  {
+   "answer": "Bokaro",
+   "tier": 2
+  },
+  {
+   "answer": "Hazaribagh",
+   "tier": 2
+  },
+  {
+   "answer": "Deoghar",
+   "tier": 2
+  },
+  {
+   "answer": "Muzaffarpur",
+   "tier": 2
+  },
+  {
+   "answer": "Bhagalpur",
+   "tier": 2
+  },
+  {
+   "answer": "Darbhanga",
+   "tier": 2
+  },
+  {
+   "answer": "Purnia",
+   "tier": 2
+  },
+  {
+   "answer": "Hajipur",
+   "tier": 2
+  },
+  {
+   "answer": "Arrah",
+   "tier": 2
+  },
+  {
+   "answer": "Begusarai",
+   "tier": 2
+  },
+  {
+   "answer": "Chhapra",
+   "tier": 2
+  },
+  {
+   "answer": "Motihari",
+   "tier": 2
+  },
+  {
+   "answer": "Kharagpur",
+   "tier": 2
+  },
+  {
+   "answer": "Haldia",
+   "tier": 2
+  },
+  {
+   "answer": "Bardhaman",
+   "tier": 2,
+   "aliases": [
+    "Burdwan"
+   ]
+  },
+  {
+   "answer": "Malda",
+   "tier": 2
+  },
+  {
+   "answer": "Kalimpong",
+   "tier": 2
+  },
+  {
+   "answer": "Krishnanagar",
+   "tier": 2
+  },
+  {
+   "answer": "Shantiniketan",
+   "tier": 2,
+   "aliases": [
+    "Santiniketan"
+   ]
+  },
+  {
+   "answer": "Bolpur",
+   "tier": 2
+  },
+  {
+   "answer": "Serampore",
+   "tier": 2
+  },
+  {
+   "answer": "Chandannagar",
+   "tier": 2,
+   "aliases": [
+    "Chandernagore"
+   ]
+  },
+  {
+   "answer": "Barrackpore",
+   "tier": 2
+  },
+  {
+   "answer": "Digha",
+   "tier": 2
+  },
+  {
+   "answer": "Jorhat",
+   "tier": 2
+  },
+  {
+   "answer": "Dibrugarh",
+   "tier": 2
+  },
+  {
+   "answer": "Silchar",
+   "tier": 2
+  },
+  {
+   "answer": "Tezpur",
+   "tier": 2
+  },
+  {
+   "answer": "Nagaon",
+   "tier": 2
+  },
+  {
+   "answer": "Tinsukia",
+   "tier": 2
+  },
+  {
+   "answer": "Dimapur",
+   "tier": 2
+  },
+  {
+   "answer": "Tura",
+   "tier": 2
+  },
+  {
+   "answer": "Cherrapunji",
+   "tier": 2,
+   "aliases": [
+    "Sohra"
+   ]
+  },
+  {
+   "answer": "Tawang",
+   "tier": 2
+  },
+  {
+   "answer": "Pasighat",
+   "tier": 2
+  },
+  {
+   "answer": "Ziro",
+   "tier": 2
+  },
+  {
+   "answer": "Namchi",
+   "tier": 2
+  },
+  {
+   "answer": "Pelling",
+   "tier": 2
+  },
+  {
+   "answer": "Greater Noida",
+   "tier": 2
+  },
+  {
+   "answer": "Firozabad",
+   "tier": 2
+  },
+  {
+   "answer": "Moradabad",
+   "tier": 2
+  },
+  {
+   "answer": "Saharanpur",
+   "tier": 2
+  },
+  {
+   "answer": "Muzaffarnagar",
+   "tier": 2
+  },
+  {
+   "answer": "Jhansi",
+   "tier": 2
+  },
+  {
+   "answer": "Mirzapur",
+   "tier": 2
+  },
+  {
+   "answer": "Rae Bareli",
+   "tier": 2
+  },
+  {
+   "answer": "Sultanpur",
+   "tier": 2
+  },
+  {
+   "answer": "Etawah",
+   "tier": 2
+  },
+  {
+   "answer": "Mainpuri",
+   "tier": 2
+  },
+  {
+   "answer": "Shahjahanpur",
+   "tier": 2
+  },
+  {
+   "answer": "Rampur",
+   "tier": 2
+  },
+  {
+   "answer": "Bulandshahr",
+   "tier": 2
+  },
+  {
+   "answer": "Hapur",
+   "tier": 2
+  },
+  {
+   "answer": "Sitapur",
+   "tier": 2
+  },
+  {
+   "answer": "Lakhimpur",
+   "tier": 2
+  },
+  {
+   "answer": "Banda",
+   "tier": 2
+  },
+  {
+   "answer": "Gonda",
+   "tier": 2
+  },
+  {
+   "answer": "Bahraich",
+   "tier": 2
+  },
+  {
+   "answer": "Basti",
+   "tier": 2
+  },
+  {
+   "answer": "Azamgarh",
+   "tier": 2
+  },
+  {
+   "answer": "Ballia",
+   "tier": 2
+  },
+  {
+   "answer": "Jaunpur",
+   "tier": 2
+  },
+  {
+   "answer": "Ghazipur",
+   "tier": 2
+  },
+  {
+   "answer": "Deoria",
+   "tier": 2
+  },
+  {
+   "answer": "Haldwani",
+   "tier": 2
+  },
+  {
+   "answer": "Rudrapur",
+   "tier": 2
+  },
+  {
+   "answer": "Roorkee",
+   "tier": 2
+  },
+  {
+   "answer": "Almora",
+   "tier": 2
+  },
+  {
+   "answer": "Ranikhet",
+   "tier": 2
+  },
+  {
+   "answer": "Kasauli",
+   "tier": 2
+  },
+  {
+   "answer": "Solan",
+   "tier": 2
+  },
+  {
+   "answer": "Mandi",
+   "tier": 2
+  },
+  {
+   "answer": "Kullu",
+   "tier": 2
+  },
+  {
+   "answer": "Dalhousie",
+   "tier": 2
+  },
+  {
+   "answer": "Chamba",
+   "tier": 2
+  },
+  {
+   "answer": "Palampur",
+   "tier": 2
+  },
+  {
+   "answer": "Kangra",
+   "tier": 2
+  },
+  {
+   "answer": "Una",
+   "tier": 2
+  },
+  {
+   "answer": "Patiala",
+   "tier": 2
+  },
+  {
+   "answer": "Bathinda",
+   "tier": 2
+  },
+  {
+   "answer": "Mohali",
+   "tier": 2
+  },
+  {
+   "answer": "Pathankot",
+   "tier": 2
+  },
+  {
+   "answer": "Hoshiarpur",
+   "tier": 2
+  },
+  {
+   "answer": "Moga",
+   "tier": 2
+  },
+  {
+   "answer": "Firozpur",
+   "tier": 2
+  },
+  {
+   "answer": "Kapurthala",
+   "tier": 2
+  },
+  {
+   "answer": "Anandpur Sahib",
+   "tier": 2
+  },
+  {
+   "answer": "Panipat",
+   "tier": 2
+  },
+  {
+   "answer": "Karnal",
+   "tier": 2
+  },
+  {
+   "answer": "Ambala",
+   "tier": 2
+  },
+  {
+   "answer": "Rohtak",
+   "tier": 2
+  },
+  {
+   "answer": "Hisar",
+   "tier": 2
+  },
+  {
+   "answer": "Sonipat",
+   "tier": 2
+  },
+  {
+   "answer": "Panchkula",
+   "tier": 2
+  },
+  {
+   "answer": "Kurukshetra",
+   "tier": 2
+  },
+  {
+   "answer": "Bhiwani",
+   "tier": 2
+  },
+  {
+   "answer": "Sirsa",
+   "tier": 2
+  },
+  {
+   "answer": "Rewari",
+   "tier": 2
+  },
+  {
+   "answer": "Yamunanagar",
+   "tier": 2
+  },
+  {
+   "answer": "Udhampur",
+   "tier": 2
+  },
+  {
+   "answer": "Katra",
+   "tier": 2
+  },
+  {
+   "answer": "Anantnag",
+   "tier": 2
+  },
+  {
+   "answer": "Baramulla",
+   "tier": 2
+  },
+  {
+   "answer": "Gulmarg",
+   "tier": 2
+  },
+  {
+   "answer": "Pahalgam",
+   "tier": 2
+  },
+  {
+   "answer": "Sonamarg",
+   "tier": 2
+  },
+  {
+   "answer": "Kargil",
+   "tier": 2
+  },
+  {
+   "answer": "Alwar",
+   "tier": 2
+  },
+  {
+   "answer": "Bharatpur",
+   "tier": 2
+  },
+  {
+   "answer": "Sikar",
+   "tier": 2
+  },
+  {
+   "answer": "Chittorgarh",
+   "tier": 2,
+   "aliases": [
+    "Chittor"
+   ]
+  },
+  {
+   "answer": "Bhilwara",
+   "tier": 2
+  },
+  {
+   "answer": "Mount Abu",
+   "tier": 2
+  },
+  {
+   "answer": "Barmer",
+   "tier": 2
+  },
+  {
+   "answer": "Nathdwara",
+   "tier": 2
+  },
+  {
+   "answer": "Bundi",
+   "tier": 2
+  },
+  {
+   "answer": "Jhunjhunu",
+   "tier": 2
+  },
+  {
+   "answer": "Mandawa",
+   "tier": 2
+  },
+  {
+   "answer": "Tonk",
+   "tier": 2
+  },
+  {
+   "answer": "Sri Ganganagar",
+   "tier": 2
+  },
+  {
+   "answer": "Sagar",
+   "tier": 2
+  },
+  {
+   "answer": "Rewa",
+   "tier": 2
+  },
+  {
+   "answer": "Satna",
+   "tier": 2
+  },
+  {
+   "answer": "Ratlam",
+   "tier": 2
+  },
+  {
+   "answer": "Dewas",
+   "tier": 2
+  },
+  {
+   "answer": "Mandu",
+   "tier": 2,
+   "aliases": [
+    "Mandav"
+   ]
+  },
+  {
+   "answer": "Orchha",
+   "tier": 2
+  },
+  {
+   "answer": "Pachmarhi",
+   "tier": 2
+  },
+  {
+   "answer": "Omkareshwar",
+   "tier": 2
+  },
+  {
+   "answer": "Maheshwar",
+   "tier": 2
+  },
+  {
+   "answer": "Burhanpur",
+   "tier": 2
+  },
+  {
+   "answer": "Chhindwara",
+   "tier": 2
+  },
+  {
+   "answer": "Katni",
+   "tier": 2
+  },
+  {
+   "answer": "Singrauli",
+   "tier": 2
+  },
+  {
+   "answer": "Vidisha",
+   "tier": 2
+  },
+  {
+   "answer": "Raigarh",
+   "tier": 2
+  },
+  {
+   "answer": "Ambikapur",
+   "tier": 2
+  },
+  {
+   "answer": "Patan",
+   "tier": 2
+  },
+  {
+   "answer": "Palitana",
+   "tier": 2
+  },
+  {
+   "answer": "Saputara",
+   "tier": 2
+  },
+  {
+   "answer": "Vasco da Gama",
+   "tier": 2,
+   "aliases": [
+    "Vasco"
+   ]
+  },
+  {
+   "answer": "Faizabad",
+   "tier": 2
+  },
+  {
+   "answer": "Ahmednagar",
+   "tier": 2,
+   "aliases": [
+    "Ahilyanagar"
+   ]
+  },
+  {
+   "answer": "Madikeri",
+   "tier": 2
+  },
+  {
+   "answer": "Kedarnath",
+   "tier": 2
+  },
+  {
+   "answer": "Badrinath",
+   "tier": 2
+  },
+  {
+   "answer": "Rajgir",
+   "tier": 2
+  },
+  {
+   "answer": "Sawai Madhopur",
+   "tier": 2
+  },
+  {
+   "answer": "Murshidabad",
+   "tier": 2
+  },
+  {
+   "answer": "Chitrakoot",
+   "tier": 2
   }
  ],
  "traps": [

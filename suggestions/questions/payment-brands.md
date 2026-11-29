@@ -6,45 +6,45 @@ Rules: Any card network, card, digital wallet, buy-now-pay-later firm or payment
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (168 answers)
+## Accepted now (335 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (9)
 
-- Visa — Visa card | Visa Debit | Visa Credit | Visa Electron
-- Mastercard — Master | Mastercard Debit | Maestro | Cirrus
-- American Express
+- Visa — Visa card | Visa Debit | Visa Credit | Visa Electron | Visa Infinite | Visa Platinum | Visa Signature | Visa Gold | Visa prepaid | Viza
+- Mastercard — Master | Mastercard Debit | Maestro | Cirrus | Mastercard World | World Elite Mastercard | Mastercharge
+- American Express — Amex Gold
 - Amex — Amex card
 - Centurion
 - Black Card — Amex Black
-- PayPal
+- PayPal — PayPal Pay Later
 - Apple Pay — Apple Card | Apple Wallet | Apple Cash
 - Afterpay — Clearpay | Cash App Afterpay
 
 ### Tier 2: common (17)
 
-- Google Pay — Google Wallet | G Pay | Android Pay | Google Pay Send
-- Diners Club — Diners | Diners Club International | Diners Club Card
-- Discover — Discover Card | Discover Network
-- EFTPOS — Eftpos Australia | Interac | Debit card | EFTPOS card
-- Zip — Zip Pay | Zip Money | Quadpay
+- Google Pay — Google Wallet | G Pay | Android Pay | Google Pay Send | Google Wallet Pay | Tap to Pay
+- Diners Club — Diners | Diners Club International | Diners Club Card | Diners International
+- Discover — Discover Card | Discover Network | Discover It
+- EFTPOS — Eftpos Australia | Interac | Debit card | EFTPOS card | Savings card
+- Zip — Zip Pay | Zip Money | Quadpay | Zip Co
 - Klarna
-- Samsung Pay — Samsung Wallet
+- Samsung Pay — Samsung Wallet | Samsung
 - Venmo
-- Cash App — Square Cash | Square | Block
+- Cash App — Square Cash | Square | Block | Square reader | Square terminal
 - Stripe
 - JCB — Japan Credit Bureau | JCB card
 - UnionPay — China UnionPay | CUP
-- Alipay — Alipay HK | Ant Pay
-- WeChat Pay — Weixin Pay | Tenpay
+- Alipay — Alipay HK | Ant Pay | Alipay plus
+- WeChat Pay — Weixin Pay | Tenpay | Weixin
 - BPAY
 - PayID — Osko | NPP | New Payments Platform
-- Bitcoin — Crypto | Crypto.com card | Coinbase Card | Binance Card
+- Bitcoin — Crypto | Crypto.com card | Coinbase Card | Binance Card | BTC | BNB
 
-### Tier 3: known to fans (136)
+### Tier 3: known to fans (303)
 
-- Humm — Hummgroup
+- Humm — Hummgroup | Humm90
 - Flexigroup
 - Oxipay
 - Bundll
@@ -80,7 +80,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dana
 - OVO
 - GoPay
-- Touch n Go
+- Touch n Go — TNG eWallet
 - PayNow
 - PayMe
 - Kakao Pay
@@ -110,7 +110,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Citi — Citibank card | Citi card
 - Amex Platinum — Platinum card
 - Gold card — Gold Amex
-- Bankcard — BankAmericard
+- Bankcard — BankAmericard | BankAmericard Visa | Bankcard Australia
 - Access card — Access
 - Up
 - Up Bank
@@ -180,6 +180,173 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jaringan Prima
 - GPN
 - Charge card — Charga-Plate | Charge plate
+- Tyro — Tyro EFTPOS
+- Adyen
+- Worldpay
+- Fiserv — First Data
+- Global Payments
+- Braintree
+- Checkout.com
+- Paddle
+- Mollie
+- Razorpay
+- PayU
+- Paysafe — Paysafecard
+- Skrill
+- Neteller
+- Ecopayz
+- Payeer
+- POLi — POLi Payments
+- Australia Post Load&Go — Load&Go
+- Vanilla Visa — Vanilla card | Vanilla gift card
+- Prezzee — Prezzee card
+- Gift card — Gift cards | Coles Mastercard gift card
+- Woolworths Everyday — Everyday Pay | Everyday Rewards
+- Flybuys
+- Qantas Frequent Flyer
+- Velocity — Velocity Frequent Flyer
+- Monzo
+- Starling — Starling Bank
+- N26
+- Chime
+- SoFi
+- Curve — Curve card
+- Paysend
+- Xoom
+- Azimo
+- Ria — Ria Money Transfer
+- Small World
+- Instarem
+- Cirrus network
+- Interlink
+- Pulse — PULSE network
+- NYCE
+- Accel
+- Shazam
+- Interac e-Transfer — e-Transfer
+- Faster Payments
+- Pay by Bank
+- Open Banking
+- SEPA — SEPA Instant
+- SWIFT — SWIFT transfer
+- Fedwire
+- ACH
+- Zelle Pay
+- RTP
+- FedNow
+- UPI Lite
+- BHIM — BHIM UPI
+- Paytm Wallet
+- PhonePe UPI
+- Google Pay India — GPay India
+- Amazon Pay India
+- MobiKwik
+- Freecharge
+- QRIS
+- ShopeePay
+- Lazada Wallet
+- LinkAja
+- Maya — PayMaya
+- Boost — Boost wallet
+- Momo
+- ZaloPay
+- TrueMoney
+- Rabbit LINE Pay
+- Samsung Wallet Pay
+- Merpay
+- QUICPay
+- nanaco
+- WAON
+- PASMO
+- ICOCA
+- Yandex Pay — Yandex Money | YooMoney
+- Qiwi
+- SberPay
+- Mir Pay
+- M-Pesa Safaricom
+- MTN MoMo — MTN Mobile Money
+- Airtel Money
+- Orange Money
+- OPay
+- PalmPay
+- Chipper Cash
+- Mercado Pago
+- PicPay
+- Nubank — Nu
+- PagSeguro — PagBank
+- Rappi Pay
+- Nequi
+- Daviplata
+- Yape
+- Plin
+- Ualá
+- OXXO — Oxxo Pay
+- Boleto — Boleto Bancário
+- Ethereum — Ether | ETH
+- Litecoin
+- Dogecoin — Doge
+- Tether — USDT
+- USDC — USD Coin
+- Ripple — XRP
+- Solana
+- Monero
+- Kraken
+- Lightning Network — Lightning
+- e-CNY — Digital yuan | Digital renminbi
+- Digital pound — Digital euro | CBDC
+- Carte Blanche
+- Sears card — Sears Discover
+- Eurocard
+- Interbank
+- Chargex
+- Barclaycard Visa
+- Optima
+- Blue from American Express — Amex Blue
+- Black Amex — Amex Centurion
+- Myer card — Myer one
+- David Jones card — David Jones Amex
+- Harvey Norman card — GE card
+- Kmart Pay — Kmart card
+- Bunnings PowerPass — PowerPass
+- Target REDcard — Redcard
+- Costco card — Costco membership
+- Amazon card — Amazon Prime card | Amazon Store Card
+- Apple Card Titanium
+- Uber Cash
+- Uber Eats
+- DoorDash
+- Starbucks card — Starbucks app
+- PayPal Honey
+- Afterpay Plus
+- Latitude 28 Degrees
+- Coles card — Coles Pay
+- Woolworths Pay — Everyday Pay Woolworths
+- Ampol — Ampol card
+- Shell card
+- Caltex StarCard — StarCard
+- Motorpass
+- WEX
+- Cashrewards
+- ShopBack
+- Rakuten — Rakuten Cashback
+- PayPass — Mastercard PayPass
+- payWave — Visa payWave
+- Laybuy NZ
+- Genoapay
+- Q Card — Q Mastercard
+- Farmers card
+- Gem Visa NZ
+- Kiwibank
+- ASB
+- Westpac NZ
+- BNZ
+- Paymark
+- Windcave — Payment Express
+- POLi NZ
+- Prezzy card — Prezzy
+- Bitcoin ATM — Crypto ATM
+- ATM — Cash machine | Hole in the wall | Cashpoint | Redi teller | Handybank
+- Libra — Diem
 
 ### Tier 6: rare jackpots (6)
 

@@ -8,7 +8,10 @@
   {
    "answer": "Ming",
    "aliases": [
-    "Ming dynasty"
+    "Ming dynasty",
+    "Ming Empire",
+    "Great Ming",
+    "Ming China"
    ],
    "tier": 1
   },
@@ -19,21 +22,30 @@
     "Ching",
     "Manchu",
     "Manchu dynasty",
-    "Ching dynasty"
+    "Ching dynasty",
+    "Qing Empire",
+    "Great Qing",
+    "Manchu Qing",
+    "Qing China",
+    "Ching Empire"
    ],
    "tier": 1
   },
   {
    "answer": "Han",
    "aliases": [
-    "Han dynasty"
+    "Han dynasty",
+    "Han Empire",
+    "Han China"
    ],
    "tier": 1
   },
   {
    "answer": "Tang",
    "aliases": [
-    "Tang dynasty"
+    "Tang dynasty",
+    "Tang Empire",
+    "Tang China"
    ],
    "tier": 1
   },
@@ -42,7 +54,10 @@
    "aliases": [
     "Song dynasty",
     "Sung",
-    "Sung dynasty"
+    "Sung dynasty",
+    "Song Empire",
+    "Sung Empire",
+    "Song China"
    ],
    "tier": 1
   },
@@ -51,7 +66,9 @@
    "aliases": [
     "Qin dynasty",
     "Chin",
-    "Qin Shi Huang"
+    "Qin Shi Huang",
+    "Qin Empire",
+    "Chin Empire"
    ],
    "tier": 1
   },
@@ -60,7 +77,13 @@
    "aliases": [
     "Yuan dynasty",
     "Mongol dynasty",
-    "Kublai Khan"
+    "Kublai Khan",
+    "Yuan Empire",
+    "Great Yuan",
+    "Mongol Yuan",
+    "Kublai",
+    "Genghis Khan",
+    "Mongol Empire"
    ],
    "tier": 2
   },
@@ -71,7 +94,10 @@
     "Chou",
     "Chou dynasty",
     "Western Zhou",
-    "Eastern Zhou"
+    "Eastern Zhou",
+    "Western Chou",
+    "Eastern Chou",
+    "Zhou Empire"
    ],
    "tier": 2
   },
@@ -79,7 +105,9 @@
    "answer": "Shang",
    "aliases": [
     "Shang dynasty",
-    "Yin"
+    "Yin",
+    "Shang-Yin",
+    "Yin dynasty"
    ],
    "tier": 2
   },
@@ -87,14 +115,18 @@
    "answer": "Xia",
    "aliases": [
     "Xia dynasty",
-    "Hsia"
+    "Hsia",
+    "Hsia dynasty",
+    "Hsia Empire"
    ],
    "tier": 2
   },
   {
    "answer": "Sui",
    "aliases": [
-    "Sui dynasty"
+    "Sui dynasty",
+    "Sui Empire",
+    "Sui China"
    ],
    "tier": 2
   },
@@ -104,17 +136,26 @@
     "Jin dynasty",
     "Western Jin",
     "Eastern Jin",
-    "Chin dynasty"
+    "Chin dynasty",
+    "Jin Empire",
+    "Tsin",
+    "Tsin dynasty"
    ],
    "tier": 2
   },
   {
    "answer": "Northern Song",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Northern Sung"
+   ]
   },
   {
    "answer": "Southern Song",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Southern Sung"
+   ]
   },
   {
    "answer": "Western Han",
@@ -141,21 +182,28 @@
    "answer": "Wei",
    "tier": 2,
    "aliases": [
-    "Cao Wei"
+    "Cao Wei",
+    "Wei kingdom",
+    "Kingdom of Wei"
    ]
   },
   {
    "answer": "Shu",
    "tier": 2,
    "aliases": [
-    "Shu Han"
+    "Shu Han",
+    "Shu kingdom",
+    "Kingdom of Shu"
    ]
   },
   {
    "answer": "Wu",
    "tier": 2,
    "aliases": [
-    "Eastern Wu"
+    "Eastern Wu",
+    "Wu kingdom",
+    "Kingdom of Wu",
+    "Sun Wu"
    ]
   },
   {
@@ -191,7 +239,10 @@
    "answer": "Liao",
    "tier": 3,
    "aliases": [
-    "Khitan"
+    "Khitan",
+    "Liao dynasty",
+    "Khitan Liao",
+    "Kitan"
    ]
   },
   {
@@ -205,7 +256,10 @@
    "answer": "Western Xia",
    "tier": 3,
    "aliases": [
-    "Tangut"
+    "Tangut",
+    "Xi Xia",
+    "Tangut Xia",
+    "Western Hsia"
    ]
   },
   {
@@ -213,7 +267,8 @@
    "tier": 3,
    "aliases": [
     "Xin dynasty",
-    "Wang Mang"
+    "Wang Mang",
+    "Hsin"
    ]
   },
   {
@@ -284,16 +339,23 @@
    "answer": "Wu Zhou",
    "tier": 3,
    "aliases": [
-    "Zhou of Wu Zetian"
+    "Zhou of Wu Zetian",
+    "Second Zhou"
    ]
   },
   {
    "answer": "Shun",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Li Zicheng"
+   ]
   },
   {
    "answer": "Southern Ming",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Southern Ming dynasty"
+   ]
   },
   {
    "answer": "Northern and Southern dynasties",
@@ -411,6 +473,302 @@
    ],
    "tier": 6,
    "lore": "Hong Xiuquan, who believed himself Jesus' younger brother, ruled much of southern China from Nanjing (1851 to 1864) in a war that killed some 20 million."
+  },
+  {
+   "answer": "Warring States era",
+   "tier": 2
+  },
+  {
+   "answer": "Spring and Autumn era",
+   "tier": 2
+  },
+  {
+   "answer": "Jin of the Jurchens",
+   "tier": 3,
+   "aliases": [
+    "Jurchen",
+    "Jurchen dynasty",
+    "Golden Jin"
+   ]
+  },
+  {
+   "answer": "Northern Yuan",
+   "tier": 3,
+   "aliases": [
+    "Northern Yuan dynasty"
+   ]
+  },
+  {
+   "answer": "Qara Khitai",
+   "tier": 3,
+   "aliases": [
+    "Kara Khitai",
+    "Western Liao"
+   ]
+  },
+  {
+   "answer": "Former Zhao",
+   "tier": 3
+  },
+  {
+   "answer": "Ran Wei",
+   "tier": 3
+  },
+  {
+   "answer": "Tuyuhun",
+   "tier": 3
+  },
+  {
+   "answer": "Bohai",
+   "tier": 3,
+   "aliases": [
+    "Balhae"
+   ]
+  },
+  {
+   "answer": "Wu Zetian",
+   "tier": 3,
+   "aliases": [
+    "Empress Wu"
+   ]
+  },
+  {
+   "answer": "Five Dynasties period",
+   "tier": 3
+  },
+  {
+   "answer": "Ten Kingdoms",
+   "tier": 3
+  },
+  {
+   "answer": "Sixteen Kingdoms period",
+   "tier": 3
+  },
+  {
+   "answer": "Northern and Southern",
+   "tier": 3,
+   "aliases": [
+    "Southern and Northern dynasties"
+   ]
+  },
+  {
+   "answer": "Six Dynasties period",
+   "tier": 3
+  },
+  {
+   "answer": "Zheng",
+   "tier": 3,
+   "aliases": [
+    "Kingdom of Tungning",
+    "Tungning",
+    "Koxinga"
+   ]
+  },
+  {
+   "answer": "Three Feudatories",
+   "tier": 3
+  },
+  {
+   "answer": "Taiping rebellion",
+   "tier": 3
+  },
+  {
+   "answer": "Yan",
+   "tier": 3,
+   "aliases": [
+    "Yan state"
+   ]
+  },
+  {
+   "answer": "Chu state",
+   "tier": 3,
+   "aliases": [
+    "State of Chu"
+   ]
+  },
+  {
+   "answer": "Zhao",
+   "tier": 3,
+   "aliases": [
+    "Zhao state"
+   ]
+  },
+  {
+   "answer": "Qi",
+   "tier": 3,
+   "aliases": [
+    "Qi state"
+   ]
+  },
+  {
+   "answer": "Wei state",
+   "tier": 3
+  },
+  {
+   "answer": "Han state",
+   "tier": 3
+  },
+  {
+   "answer": "Lu",
+   "tier": 3,
+   "aliases": [
+    "State of Lu"
+   ]
+  },
+  {
+   "answer": "Jin state",
+   "tier": 3
+  },
+  {
+   "answer": "Wu state",
+   "tier": 3
+  },
+  {
+   "answer": "Yue",
+   "tier": 3,
+   "aliases": [
+    "Yue state"
+   ]
+  },
+  {
+   "answer": "Chu Han",
+   "tier": 3,
+   "aliases": [
+    "Chu-Han contention",
+    "Western Chu"
+   ]
+  },
+  {
+   "answer": "Erlitou",
+   "tier": 3,
+   "aliases": [
+    "Erlitou culture"
+   ]
+  },
+  {
+   "answer": "Longshan",
+   "tier": 3,
+   "aliases": [
+    "Longshan culture"
+   ]
+  },
+  {
+   "answer": "Yangshao",
+   "tier": 3,
+   "aliases": [
+    "Yangshao culture"
+   ]
+  },
+  {
+   "answer": "Liangzhu",
+   "tier": 3
+  },
+  {
+   "answer": "Sanxingdui",
+   "tier": 3
+  },
+  {
+   "answer": "Shu kingdom ancient",
+   "tier": 3,
+   "aliases": [
+    "Ancient Shu"
+   ]
+  },
+  {
+   "answer": "Ba",
+   "tier": 3,
+   "aliases": [
+    "Ba state"
+   ]
+  },
+  {
+   "answer": "Nanyue",
+   "tier": 3,
+   "aliases": [
+    "Nam Viet"
+   ]
+  },
+  {
+   "answer": "Dian",
+   "tier": 3,
+   "aliases": [
+    "Dian kingdom"
+   ]
+  },
+  {
+   "answer": "Gojoseon",
+   "tier": 3
+  },
+  {
+   "answer": "Yellow Emperor",
+   "aliases": [
+    "Huangdi",
+    "Three Sovereigns and Five Emperors",
+    "Five Emperors",
+    "Three Sovereigns"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The legends before the Xia. The deep remembers when they were the story. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Nurhaci",
+   "aliases": [
+    "Puyi",
+    "Last Emperor",
+    "Cixi",
+    "Empress Dowager Cixi",
+    "Kangxi",
+    "Qianlong"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A Qing ruler, near enough. The deep counts the dynasty in him."
+    }
+   ]
+  },
+  {
+   "answer": "Hongwu",
+   "aliases": [
+    "Yongle",
+    "Zhu Yuanzhang",
+    "Zheng He"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A Ming figure. The deep counts the dynasty."
+    }
+   ]
+  },
+  {
+   "answer": "Terracotta Army",
+   "aliases": [
+    "Terracotta Warriors",
+    "First Emperor"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Qin's work. The deep counts the dynasty."
+    }
+   ]
+  },
+  {
+   "answer": "Taiwan",
+   "aliases": [
+    "Republic of China on Taiwan"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The Republic's last ground. A republic, not a dynasty, but the deep allows it."
+    }
+   ]
   }
  ],
  "traps": [

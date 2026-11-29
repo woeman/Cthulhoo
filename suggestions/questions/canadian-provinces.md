@@ -6,37 +6,42 @@ Rules: Any of Canada's ten provinces or three territories, or a historical one, 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (14 answers)
+## Accepted now (19 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (3)
 
-- Ontario — ON
-- Quebec — QC
-- British Columbia — BC
+- Ontario — ON | Ont | Ontaria | Province of Ontario
+- Quebec — QC | Québec province | Province of Quebec | La Belle Province | Quebeck | Kebec | Quebek
+- British Columbia — BC | Brit Columbia | British Colombia | Province of British Columbia
 
 ### Tier 2: common (3)
 
-- Alberta
-- Nova Scotia
-- Manitoba
+- Alberta — AB | Alta | Albera
+- Nova Scotia — NS | Nova Scocia | Nova Scotsia | Nouvelle-Écosse
+- Manitoba — MB | Man. | Manatoba | Manitobah
 
 ### Tier 3: known to fans (4)
 
-- Saskatchewan — Sask
-- New Brunswick
-- Newfoundland and Labrador — Newfoundland | Labrador | NL
-- Yukon — Yukon Territory
+- Saskatchewan — Sask | SK | Saskatchawan | Saskachewan | Saskatchewen | Saskatchwan | Saskachawan
+- New Brunswick — NB | Nouveau-Brunswick | New Brunswik
+- Newfoundland and Labrador — Newfoundland | Labrador | NL | Nfld | Newfie | The Rock | Newfoundland and Labador | Terre-Neuve-et-Labrador
+- Yukon — Yukon Territory | YT | Yukon Territories
 
-### Tier 4: obscure (2)
+### Tier 4: obscure (7)
 
-- Prince Edward Island — PEI
-- Northwest Territories — NWT
+- Prince Edward Island — PEI | PE | Prince Edward Isle | Île-du-Prince-Édouard | Prince Edwards Island
+- Northwest Territories — NWT | NT | Northwestern Territories | North West Territory
+- Upper Canada — Canada West
+- Lower Canada — Canada East
+- Acadia — Acadie
+- Vancouver Island — Cape Breton | Cape Breton Island
+- Dominion of Newfoundland
 
 ### Tier 5: expert (1)
 
-- Nunavut
+- Nunavut — NU | Nunavit | Nunavet | Nunuvut
 
 ### Tier 6: rare jackpots (1)
 

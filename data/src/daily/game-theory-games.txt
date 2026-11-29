@@ -4,39 +4,39 @@ category: science
 flavor: Prisoners, chickens and stags, all trying to outguess each other. The deep always defects.
 rules: Any named game, strategy, puzzle or concept from game theory, by its common name.
 ---
-1 Prisoner's dilemma | Prisoners dilemma | The prisoner's dilemma | Prisoner dilemma
-1 Nash equilibrium | Nash | John Nash
-1 Zero-sum game | Zero sum | Zero-sum | Zero sum game
-2 Chicken | Game of chicken | Hawk-dove | Hawk dove | Hawk and dove
-2 Tit for tat | Tit-for-tat
+1 Prisoner's dilemma | Prisoners dilemma | The prisoner's dilemma | Prisoner dilemma | Prisoner's dillema
+1 Nash equilibrium | Nash | John Nash | Nash equilibria | Nash eqilibrium | Nash equilibrum
+1 Zero-sum game | Zero sum | Zero-sum | Zero sum game | Negative-sum game
+2 Chicken | Game of chicken | Hawk-dove | Hawk dove | Hawk and dove | Snowdrift game
+2 Tit for tat | Tit-for-tat | Tit 4 tat | Tit for two tats
 2 Stag hunt | The stag hunt
-2 Tragedy of the commons | The tragedy of the commons
+2 Tragedy of the commons | The tragedy of the commons | Tragedy of commons
 2 Ultimatum game | The ultimatum game
 2 Dictator game
-2 Rock paper scissors | Rock, paper, scissors | Paper scissors rock | Scissors paper rock
+2 Rock paper scissors | Rock, paper, scissors | Paper scissors rock | Scissors paper rock | Roshambo | Jan-ken-pon
 2 Battle of the sexes
-2 Mutually assured destruction | MAD
-2 Pareto efficiency | Pareto optimal | Pareto optimality
+2 Mutually assured destruction | MAD | Mutual assured destruction
+2 Pareto efficiency | Pareto optimal | Pareto optimality | Pareto efficient | Pareto improvement | Pareto
 2 Dominant strategy
 2 Win-win | Positive-sum game | Positive sum | Non-zero-sum | Non-zero-sum game
-2 Free rider problem | Free rider | Free-rider
+2 Free rider problem | Free rider | Free-rider | Free riding
 2 Public goods game
 2 Trust game
 2 Matching pennies
-2 Minimax | Minimax theorem
+2 Minimax | Minimax theorem | Maximin | Minmax
 2 Iterated prisoner's dilemma | Repeated game
-2~ Monty Hall problem | Monty Hall :: Strictly a probability puzzle, but game theorists love it. The deep switches doors.
-2 First-mover advantage | First mover advantage
+2~ Monty Hall problem | Monty Hall | Let's Make a Deal problem :: Strictly a probability puzzle, but game theorists love it. The deep switches doors.
+2 First-mover advantage | First mover advantage | First mover
 2 Brinkmanship
 2 Bargaining | Nash bargaining
-2 Auction | Vickrey auction | Second-price auction | English auction | Dutch auction | Sealed-bid auction
+2 Auction | Vickrey auction | Second-price auction | English auction | Dutch auction | Sealed-bid auction | First-price sealed-bid auction
 3 Centipede game
-3 Keynesian beauty contest | Beauty contest | Guess two-thirds of the average | p-beauty contest
+3 Keynesian beauty contest | Beauty contest | Guess two-thirds of the average | p-beauty contest | Guess 2/3 of the average
 3 Volunteer's dilemma
 3 Traveller's dilemma | Traveler's dilemma
 3 Dollar auction
 3 Pirate game
-3 El Farol Bar problem | El Farol
+3 El Farol Bar problem | El Farol | El Farol problem
 3 Colonel Blotto | Blotto game
 3 Nim
 3 Coordination game
@@ -45,17 +45,17 @@ rules: Any named game, strategy, puzzle or concept from game theory, by its comm
 3 Cheap talk
 3 Mixed strategy
 3 Pure strategy
-3 Subgame perfect equilibrium | Subgame perfection
+3 Subgame perfect equilibrium | Subgame perfection | Subgame perfect Nash equilibrium | SPNE
 3 Backward induction
 3 Bayesian game | Bayesian Nash equilibrium
-3 Evolutionarily stable strategy | ESS
+3 Evolutionarily stable strategy | ESS | Evolutionary stable strategy
 3 Shapley value
 3 Grim trigger
 3 Folk theorem
 3 Prisoner's dilemma tournament | Axelrod tournament | Axelrod
 3 Diner's dilemma | Unscrupulous diner's dilemma
 3 Peace war game
-3 Cournot competition | Cournot | Bertrand competition | Bertrand | Stackelberg | Stackelberg competition
+3 Cournot competition | Cournot | Bertrand competition | Bertrand | Stackelberg | Stackelberg competition | Bertrand model | Bertrand paradox | Stackelberg model
 3 Braess's paradox | Braess paradox
 3 Arrow's impossibility theorem | Arrow's theorem
 3 Condorcet paradox
@@ -75,7 +75,9 @@ rules: Any named game, strategy, puzzle or concept from game theory, by its comm
 3 Go
 3 Sprouts
 3 Chomp
-3 Cake cutting | I cut you choose | Fair division
+3 Cake cutting | I cut you choose | Fair division | Divide and choose
 6 Rock-paper-scissors-lizard-Spock | Rock paper scissors lizard Spock :: Sam Kass and Karen Bryla added two moves so the game deadlocked less often. The Big Bang Theory made it famous.
 x Game | Strategy | Theory | Economics | Maths | Mathematics | Win | Lose | Draw :: Which game or idea? The deep wants a name.
 x Monopoly | Cluedo | Scrabble | Snakes and ladders | Fortnite | Minecraft :: A fine game, but not one from game theory.
+# Widened 29 Nov 2026
+4+ Tacit collusion | Kinked demand curve | Game tree / Extensive form | Normal form / Payoff matrix | Rationality / Rational player | Bounded rationality | Common knowledge | Perfect information | Imperfect information | Incomplete information | Asymmetric information | Adverse selection | Moral hazard | Principal-agent problem / Principal–agent problem | Mechanism design | Revelation principle | All-pay auction | Revenue equivalence | Median voter theorem | Gibbard–Satterthwaite theorem | Matching market | Cooperative game | Non-cooperative game | Core | Nucleolus | Bargaining problem / Nash bargaining solution | Kalai–Smorodinsky | Sequential game | Simultaneous game | Infinitely repeated game | Correlated equilibrium | Trembling hand perfect equilibrium / Trembling hand | Perfect Bayesian equilibrium | Sequential equilibrium | Quantal response equilibrium | Level-k thinking | Credible threat | Commitment device | Burning bridges | Doomsday device / Doomsday machine | Madman theory | Salami tactics | Arms race | Security dilemma | War of attrition | Coordination failure | Bank run | Diamond–Dybvig model | Job market signalling / Spence signalling | Screening | Handicap principle | Costly signalling | Sender–receiver game | Inspection game | Two envelopes problem | Newcomb's paradox / Newcomb's problem | Unexpected hanging paradox | Split or Steal / Golden Balls | Odds and evens | Morra | Mora | Chopsticks | Checkers / Draughts | Dots and boxes | Sim | Hackenbush | Kayles | Wythoff's game | Sprague–Grundy theorem | Combinatorial game theory | Strategy-stealing argument | Shapley–Shubik index | Banzhaf power index | Prisoners and hats / Hat puzzle | Blue-eyed islanders puzzle / Blue eyes puzzle | Muddy children puzzle | Coordinated attack problem / Two generals problem | Byzantine generals problem | Secretary problem | Gambler's ruin | St Petersburg paradox | Allais paradox | Ellsberg paradox | Parrondo's paradox | Abilene paradox | Paradox of voting | Tyranny of small decisions | Social dilemma | Collective action problem | Common-pool resource | Coase theorem | Vickrey–Clarke–Groves / VCG | Envy-free | Win-stay lose-shift / Pavlov | Generous tit for tat

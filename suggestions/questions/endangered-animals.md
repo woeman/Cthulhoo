@@ -6,31 +6,31 @@ Rules: Any animal listed as threatened, endangered or critically endangered, wor
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (85 answers)
+## Accepted now (300 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (6)
 
-- Tiger — Tigers | Bengal tiger | Sumatran tiger | Amur tiger | Siberian tiger
-- Giant panda — Panda
-- Orangutan — Orangutans | Bornean orangutan | Sumatran orangutan
-- Rhino — Rhinoceros | Black rhino | White rhino | Javan rhino | Sumatran rhino | Northern white rhino
-- Elephant — African elephant | Asian elephant | Elephants
+- Tiger — Tigers | Bengal tiger | Sumatran tiger | Amur tiger | Siberian tiger | Malayan tiger | Indochinese tiger | South China tiger | Tigre
+- Giant panda — Panda | Panda bear
+- Orangutan — Orangutans | Bornean orangutan | Sumatran orangutan | Orangutang
+- Rhino — Rhinoceros | Black rhino | White rhino | Javan rhino | Sumatran rhino | Northern white rhino | Indian rhino | Greater one-horned rhinoceros | Rhinocerous
+- Elephant — African elephant | Asian elephant | Elephants | African forest elephant | Forest elephant | Bornean elephant | Indian elephant
 - Koala — Koalas
 
 ### Tier 2: common (28)
 
-- Gorilla — Mountain gorilla | Western gorilla | Eastern gorilla
+- Gorilla — Mountain gorilla | Western gorilla | Eastern gorilla | Western lowland gorilla | Eastern lowland gorilla | Cross River gorilla | Silverback
 - Snow leopard
 - Polar bear
 - Blue whale
-- Sea turtle — Hawksbill turtle | Green turtle | Leatherback | Loggerhead | Turtle
-- Chimpanzee — Chimp | Bonobo
+- Sea turtle — Hawksbill turtle | Green turtle | Leatherback | Loggerhead | Turtle | Green sea turtle | Hawksbill | Leatherback turtle | Loggerhead turtle | Kemp's ridley | Olive ridley | Flatback turtle
+- Chimpanzee — Chimp | Bonobo | Pygmy chimpanzee
 - Red panda
-- Pangolin — Pangolins
+- Pangolin — Pangolins | Chinese pangolin | Scaly anteater
 - Vaquita
-- Amur leopard — Leopard
+- Amur leopard — Leopard | Far Eastern leopard | Arabian leopard
 - Cheetah
 - Tasmanian devil
 - Bilby — Greater bilby
@@ -42,7 +42,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Axolotl
 - Sumatran elephant
 - Red wolf — Ethiopian wolf
-- African wild dog — Painted dog | Hunting dog
+- African wild dog — Painted dog | Hunting dog | Painted wolf | Cape hunting dog | Wild dog
 - Lion
 - Grevy's zebra
 - Okapi
@@ -57,12 +57,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - California condor — Condor
 - Kiwi
 - Hector's dolphin — Maui dolphin
-- North Atlantic right whale — Right whale
+- North Atlantic right whale — Right whale | Southern right whale
 - Sei whale — Fin whale
 - Dugong
 - Manatee
 - Hawaiian monk seal — Mediterranean monk seal | Monk seal
-- Great white shark — Whale shark | Hammerhead | Scalloped hammerhead
+- Great white shark — Whale shark | Hammerhead | Scalloped hammerhead | Hammerhead shark | Great hammerhead
 - Coral — Staghorn coral | Elkhorn coral
 - Platypus
 - Spotted-tailed quoll — Northern quoll | Quoll
@@ -73,7 +73,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Swift parrot
 - Night parrot
 - Western swamp tortoise
-- Southern corroboree frog — Corroboree frog
+- Southern corroboree frog — Corroboree frog | Northern corroboree frog
 - Grey nurse shark
 - Bridled nailtail wallaby — Nailtail wallaby
 - Gilbert's potoroo
@@ -102,6 +102,224 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Chinese giant salamander — Giant salamander
 - Sunda pangolin
 - Asiatic lion
+
+### Tier 4: obscure (215)
+
+- Lemur — Ring-tailed lemur
+- Aye-aye
+- Indri
+- Sifaka — Silky sifaka
+- Cotton-top tamarin
+- Snub-nosed monkey — Golden snub-nosed monkey
+- Tonkin snub-nosed monkey
+- Siamang
+- Gibbon — Hainan gibbon | Lar gibbon
+- Slow loris
+- Tarsier
+- Drill
+- Mandrill
+- Barbary macaque
+- Celebes crested macaque — Crested black macaque
+- Muriqui
+- Spider monkey
+- Howler monkey
+- Galápagos tortoise
+- Radiated tortoise
+- Ploughshare tortoise
+- Komodo dragon
+- Chinese alligator
+- Philippine crocodile
+- Cuban crocodile
+- Orinoco crocodile
+- Siamese crocodile
+- Tuatara
+- Olm
+- Hellbender
+- Golden mantella
+- Panamanian golden frog
+- Baiji — Yangtze river dolphin
+- Irrawaddy dolphin
+- Ganges river dolphin
+- Amazon river dolphin — Boto | Pink river dolphin
+- Sperm whale
+- Steller sea lion
+- Australian sea lion
+- Galápagos penguin
+- African penguin
+- Yellow-eyed penguin — Hoiho
+- Emperor penguin
+- Takahē
+- Kea
+- Kākā
+- Kiwi bird — North Island brown kiwi | Rowi | Little spotted kiwi
+- Black robin
+- Black stilt — Kakī
+- Mauritius kestrel
+- Pink pigeon
+- Lear's macaw
+- Great green macaw
+- Kākāriki — Orange-fronted parakeet
+- Bali myna — Bali starling
+- Javan hawk-eagle
+- Harpy eagle
+- Steller's sea eagle
+- Spoon-billed sandpiper
+- Christmas Island frigatebird
+- Albatross — Wandering albatross | Amsterdam albatross
+- Shoebill
+- Northern bald ibis — Bald ibis
+- Crested ibis
+- Red-crowned crane
+- Siberian crane
+- Kagu
+- Helmeted hornbill
+- Great Indian bustard
+- Bengal florican
+- Vulture — White-backed vulture | Hooded vulture | Rüppell's vulture
+- Andean condor
+- Saiga — Saiga antelope
+- Scimitar oryx — Scimitar-horned oryx
+- Arabian oryx
+- Dama gazelle
+- Mountain bongo — Bongo
+- Tamaraw
+- Anoa
+- Banteng
+- Gaur
+- Wild water buffalo
+- Przewalski's horse — Przewalski horse | Takhi
+- Mountain zebra
+- Wild ass — African wild ass | Somali wild ass
+- Hippopotamus — Hippo
+- Giraffe — Reticulated giraffe
+- Mountain tapir — Malayan tapir | Tapir
+- Sun bear
+- Sloth bear
+- Asiatic black bear — Moon bear
+- Spectacled bear — Andean bear
+- Clouded leopard
+- Fishing cat
+- Flat-headed cat
+- Asiatic cheetah
+- Dhole
+- Darwin's fox
+- Island fox
+- Sea otter
+- Giant otter
+- Fossa
+- Hispaniolan solenodon — Solenodon
+- Golden-rumped elephant shrew
+- Riverine rabbit
+- Volcano rabbit
+- Pygmy rabbit
+- Kangaroo rat
+- Vancouver Island marmot
+- Bumblebee bat — Kitti's hog-nosed bat
+- Flying fox — Spectacled flying fox | Grey-headed flying fox
+- Ghost bat
+- Southern bent-wing bat
+- Christmas Island flying fox
+- Woylie — Brush-tailed bettong
+- Northern bettong
+- Burrowing bettong — Boodie
+- Western quoll — Chuditch
+- Eastern quoll
+- Greater glider
+- Western ringtail possum
+- Long-footed potoroo
+- Quokka
+- Golden bandicoot
+- Eastern barred bandicoot
+- Western barred bandicoot
+- Dibbler
+- Julia Creek dunnart
+- Kangaroo Island dunnart
+- Sandhill dunnart
+- Brush-tailed rock-wallaby
+- Proserpine rock-wallaby
+- Banded hare-wallaby — Mala
+- Rufous hare-wallaby
+- Tree kangaroo — Lumholtz's tree-kangaroo | Bennett's tree-kangaroo | Goodfellow's tree-kangaroo
+- Christmas Island shrew
+- Smoky mouse
+- Pookila — New Holland mouse
+- Heath mouse
+- Golden-shouldered parrot
+- Western ground parrot
+- Princess parrot
+- Glossy black cockatoo
+- Red-tailed black cockatoo
+- Baudin's cockatoo
+- Gang-gang cockatoo
+- Superb parrot
+- Southern cassowary
+- Helmeted honeyeater
+- Eungella honeyeater
+- Painted honeyeater
+- Black-throated finch
+- Star finch
+- Hooded plover
+- Eastern curlew — Far eastern curlew
+- Australasian bittern
+- Red goshawk
+- Mallee emu-wren
+- Western bristlebird
+- Noisy scrub-bird
+- Coxen's fig parrot
+- Lord Howe woodhen
+- Norfolk Island green parrot
+- Christmas Island hawk-owl
+- Abbott's booby
+- Grey-headed albatross
+- Trout cod
+- Macquarie perch
+- Australian lungfish — Queensland lungfish
+- Speartooth shark
+- Sawfish — Largetooth sawfish | Green sawfish
+- Manta ray — Giant manta ray
+- Angel shark
+- Shortfin mako — Mako shark
+- Oceanic whitetip shark — Whitetip shark
+- Basking shark
+- Bluefin tuna — Southern bluefin tuna | Atlantic bluefin tuna
+- European eel
+- Sturgeon — Beluga sturgeon | Chinese sturgeon | Lake sturgeon
+- Paddlefish
+- Mekong giant catfish
+- Humphead wrasse — Napoleon wrasse
+- Seahorse
+- Totoaba
+- Devils Hole pupfish — Pupfish
+- Coelacanth
+- Gooty sapphire tarantula
+- Monarch butterfly
+- Rusty patched bumblebee
+- Queen Alexandra's birdwing
+- Richmond birdwing
+- Bogong moth
+- Giant Gippsland earthworm
+- Blue-throated macaw
+- Grauer's gorilla
+- Tibetan antelope — Chiru
+- Javan leopard
+- Sri Lankan leopard
+- Persian leopard
+- Hedgehog
+- Puffin — Atlantic puffin
+- Turtle dove
+- Grey parrot — African grey parrot
+- Lesser prairie chicken
+- Greater sage-grouse
+- Florida panther
+- Grizzly bear
+- Gopher tortoise
+- Desert tortoise
+- Bog turtle
+- Pallid sturgeon
+- Hawaiian crow — ʻAlalā
+- Nene — Hawaiian goose
+- Kiwikiu
+- Puaiohi
 
 ### Tier 6: rare jackpots (1)
 

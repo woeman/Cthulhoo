@@ -6,29 +6,29 @@ Rules: Any word or phrase first recorded in, or made famous by, Shakespeare's pl
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (109 answers)
+## Accepted now (300 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (5)
 
-- To be or not to be
-- Break the ice
+- To be or not to be — To be or not to be that is the question | That is the question
+- Break the ice — Breaking the ice | Broke the ice | Ice breaker
 - Wild-goose chase
-- All that glitters is not gold — All that glisters is not gold
-- Green-eyed monster
+- All that glitters is not gold — All that glisters is not gold | All that glitters isn't gold | Not all that glitters is gold | All that glistens is not gold
+- Green-eyed monster — Green with envy | Jealousy is the green-eyed monster
 
-### Tier 2: common (30)
+### Tier 2: common (220)
 
 - Bedroom
-- Swagger
-- Lonely
+- Swagger — Swaggering
+- Lonely — Loneliness
 - Eyeball
 - Fashionable
-- Gossip
-- Assassination
+- Gossip — Gossiping
+- Assassination — Assassinate
 - Bandit
-- Puking
+- Puking — Puke
 - Zany
 - Laughable
 - Majestic
@@ -49,20 +49,210 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bloodstained
 - Countless
 - Critic
-- Dishearten
+- Dishearten — Disheartened | Disheartening
+- Amazement
+- Bedazzled — Bedazzle
+- Belongings
+- Cater — Caterwaul
+- Compromise
+- Courtship
+- Dewdrop
+- Dexterously
+- Downstairs
+- Employer
+- Engagements
+- Enrapt
+- Epileptic
+- Equivocal
+- Eventful
+- Exposure
+- Fitful
+- Flawed
+- Frugal
+- Gnarled
+- Grovel
+- Gust
+- Hot-blooded
+- Hunchbacked
+- Impartial
+- Inauspicious
+- Indistinguishable
+- Invulnerable
+- Jaded
+- Label
+- Luggage
+- Manager
+- Marketable
+- Misplaced
+- Mountaineer
+- Noiseless
+- Obsequiously
+- Olympian
+- Pageantry
+- Pedant
+- Perusal
+- Reclusive
+- Refractory
+- Remorseless
+- Rumination
+- Sanctimonious
+- Savagery
+- Secure
+- Shooting star
+- Submerge
+- Summit
+- Suspicious
+- Tranquil
+- Undress
+- Unearthly
+- Unmitigated
+- Varied
+- Watchdog
+- Well-read
+- Advertising
+- Anchovy
+- Antipodes
+- Apostrophe
+- Auspicious
+- Barefaced
+- Birthplace
+- Blanket
+- Bloodsucking — Bloodsucker
+- Bump
+- Buzzer
+- Circumstantial
+- Coldhearted
+- Consign
+- Deafening
+- Distasteful
+- Dwindle
+- Eyesore
+- Fairyland
+- Fixture
+- Foppish
+- Frugality
+- Gallantry
+- Go-between
+- Hereditary
+- Honey-tongued
+- Hurry
+- Ill-tempered
+- Impede
+- Kickshaws
+- Lackey
+- Lustrous
+- Malignancy
+- Metamorphize
+- Mewling
+- Nervy
+- New-fangled
+- Overgrowth
+- Pedantical
+- Pell-mell
+- Rancorous
+- Rival
+- Sacrificial
+- Schoolboy
+- Slugabed
+- Soft-hearted
+- Spectacled
+- Spongy
+- Tardiness
+- Time-honoured — Time-honored
+- Traditional
+- Unaware
+- Unchanging
+- Unhelpful
+- Unpolluted
+- Unsolicited
+- Vaulting
+- Wormhole
+- A foregone conclusion
+- All's well that ends well
+- As good luck would have it
+- As merry as the day is long
+- Bag and baggage
+- Beast with two backs
+- Budge an inch — Not budge an inch
+- Dog will have its day — Every dog will have his day | Every dog has its day
+- Flesh and blood
+- Full circle — Come full circle | The wheel is come full circle
+- Give the devil his due
+- Heart's content — To your heart's content
+- Hoist with his own petard — Hoist by his own petard | Hoisted by your own petard
+- Household words — Household word
+- It's Greek to me — It was Greek to me | Greek to me
+- Knit brow — Knitted brow
+- Live long day
+- Make your hair stand on end — Hair stand on end
+- Mum's the word
+- Naked truth
+- Not slept one wink — Not a wink | Not sleep a wink
+- Pound of flesh
+- Play fast and loose — Fast and loose
+- Short shrift
+- Strange bedfellows — Misery acquaints a man with strange bedfellows
+- Swift as a shadow
+- The game is afoot
+- The course of true love never did run smooth — Course of true love
+- The crack of doom
+- The devil can cite scripture
+- The more fool you
+- The short and the long of it — Long and the short of it
+- There's the rub — Ay, there's the rub
+- Tower of strength
+- Truth will out
+- We few, we happy few — Band of brothers | We band of brothers
+- What the dickens
+- Wish is father to the thought
+- Woe is me
+- Your own flesh and blood
+- Neither a borrower nor a lender be
+- This above all: to thine own self be true — To thine own self be true
+- Frailty, thy name is woman
+- Get thee to a nunnery
+- Good night, sweet prince
+- The rest is silence
+- Though this be madness
+- There are more things in heaven and earth
+- To sleep, perchance to dream — Perchance to dream
+- Shuffle off this mortal coil — Mortal coil
+- Slings and arrows — The slings and arrows of outrageous fortune
+- The undiscovered country
+- Words, words, words
+- Once more unto the breach — Once more unto the breach, dear friends
+- Cry havoc — Cry havoc and let slip the dogs of war | Dogs of war
+- The fault, dear Brutus — The fault is not in our stars
+- Cowards die many times before their deaths
+- Lord, what fools these mortals be — What fools these mortals be
+- If music be the food of love — If music be the food of love, play on
+- Some are born great — Some are born great, some achieve greatness
+- All the world's a stage
+- Shall I compare thee to a summer's day — Shall I compare thee
+- Romeo, Romeo, wherefore art thou Romeo — Wherefore art thou Romeo
+- But soft, what light
+- Is this a dagger which I see before me — Is this a dagger
+- Tomorrow and tomorrow and tomorrow
+- Out, out, brief candle — Brief candle
+- Sound and fury — Full of sound and fury | Signifying nothing
+- Uneasy lies the head that wears a crown
+- The better part of valour is discretion — Discretion is the better part of valour
+- The quality of mercy — The quality of mercy is not strained
+- If you prick us, do we not bleed
+- Hell is empty and all the devils are here
 
-### Tier 3: known to fans (50)
+### Tier 3: known to fans (51)
 
 - Elbow
 - Generous
-- Hobnob
+- Hobnob — Hobnobbing
 - Inaudible
 - Madcap
 - Mimic
 - Negotiate
 - Rant
 - Scuffle
-- Skim milk
+- Skim milk — Skimmed milk
 - Torture
 - Uncomfortable
 - Unreal
@@ -71,58 +261,59 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Arch-villain
 - Champion
 - Cold-blooded
-- Bated breath — With bated breath
+- Bated breath — With bated breath | Baited breath
 - Heart of gold
 - Fair play
 - Foul play
 - Good riddance
-- In a pickle
+- In a pickle — Pickle
 - Set your teeth on edge
 - Too much of a good thing
 - Love is blind
-- Wear your heart on your sleeve
+- Wear your heart on your sleeve — Heart on your sleeve | Heart on my sleeve | Wear my heart upon my sleeve
 - Vanish into thin air — Into thin air
 - Dead as a doornail
-- Kill with kindness
+- Kill with kindness — Kill them with kindness | Killing with kindness
 - Laughing stock
 - One fell swoop — In one fell swoop
-- Brave new world
+- Brave new world — O brave new world
 - Forever and a day
 - Neither here nor there
-- Off with his head
+- Off with his head — Off with her head | Off with their heads
 - Knock knock! Who's there? — Knock knock
-- The world's your oyster — The world is your oyster
+- The world's your oyster — The world is your oyster | The world is mine oyster
 - Sorry sight
-- Seen better days
+- Seen better days — Have seen better days | We have seen better days
 - Lie low
 - Elbow room
-- Fight fire with fire
-- Eaten out of house and home
-- Fair is foul
-- Something wicked this way comes
-- Star-crossed lovers — Star-crossed
+- Fight fire with fire — Fight fire
+- Eaten out of house and home — Eat out of house and home | Out of house and home
+- Fair is foul — Fair is foul and foul is fair
+- Something wicked this way comes — By the pricking of my thumbs
+- Star-crossed lovers — Star-crossed | A pair of star-crossed lovers
 - What's in a name
-- A rose by any other name
+- A rose by any other name — A rose by any other name would smell as sweet
+- Apparel oft proclaims the man — Clothes make the man
 
 ### Tier 4: obscure (23)
 
-- Parting is such sweet sorrow
-- Et tu, Brute
+- Parting is such sweet sorrow — Sweet sorrow
+- Et tu, Brute — Et tu Brutus | And you, Brutus
 - Beware the Ides of March — Ides of March
-- Friends, Romans, countrymen
-- Now is the winter of our discontent
-- A horse, a horse, my kingdom for a horse
-- Double, double toil and trouble
+- Friends, Romans, countrymen — Lend me your ears
+- Now is the winter of our discontent — Winter of discontent | The winter of our discontent
+- A horse, a horse, my kingdom for a horse — My kingdom for a horse
+- Double, double toil and trouble — Toil and trouble | Hubble bubble toil and trouble
 - Out, damned spot
 - Exit, pursued by a bear
-- The lady doth protest too much
+- The lady doth protest too much — The lady doth protest too much, methinks | Methinks the lady doth protest too much | Doth protest too much | Protest too much
 - Brevity is the soul of wit
-- Method in the madness — Method in my madness
-- Something is rotten in the state of Denmark
-- Alas, poor Yorick
+- Method in the madness — Method in my madness | Method to the madness | Method to my madness | There's method in it
+- Something is rotten in the state of Denmark — Something's rotten in Denmark | Rotten in the state of Denmark
+- Alas, poor Yorick — I knew him well | Alas poor Yorick I knew him well
 - Full fathom five
 - Sea change
-- Such stuff as dreams are made on
+- Such stuff as dreams are made on — Such stuff as dreams are made of | The stuff dreams are made of
 - Salad days
 - The be-all and the end-all — Be-all and end-all
 - Primrose path

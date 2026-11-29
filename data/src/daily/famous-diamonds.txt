@@ -4,28 +4,28 @@ category: misc
 flavor: Some stones are so old and bright they are said to carry a curse. The deep has collected them all.
 rules: Any named diamond in history or legend, by its name.
 ---
-1 Hope Diamond | Hope | The Hope | Hope diamond | Blue Hope | French Blue | Tavernier Blue | Le bleu de France
-1 Koh-i-Noor | Kohinoor | Koh i Noor | Kohinur | Koh-i-Nur | Mountain of Light | Kohinoor diamond
-1 Cullinan | Cullinan Diamond | Great Star of Africa | Star of Africa | Cullinan I | Cullinan 1 | Cullinan II | Lesser Star of Africa | Second Star of Africa | Cullinan diamond
+1 Hope Diamond | Hope | The Hope | Hope diamond | Blue Hope | French Blue | Tavernier Blue | Le bleu de France | Hope Diamon | Hope blue diamond
+1 Koh-i-Noor | Kohinoor | Koh i Noor | Kohinur | Koh-i-Nur | Mountain of Light | Kohinoor diamond | Kohinor | Koh-e-Noor | Kooh-i-Noor
+1 Cullinan | Cullinan Diamond | Great Star of Africa | Star of Africa | Cullinan I | Cullinan 1 | Cullinan II | Lesser Star of Africa | Second Star of Africa | Cullinan diamond | Cullinan III | Cullinan IV | Cullinan V | Cullinan VI | Cullinan VII | Cullinan VIII | Cullinan IX
 2~ Heart of the Ocean | Le Coeur de la Mer | Coeur de la Mer | Titanic diamond | The Heart of the Ocean :: Not real: Rose's necklace in Titanic was a film prop, inspired by the Hope.
-2 Regent | Regent Diamond | Pitt Diamond | The Regent | Pitt
-2 Orlov | Orloff | Orlov Diamond | Orloff Diamond
+2 Regent | Regent Diamond | Pitt Diamond | The Regent | Pitt | Le Régent
+2 Orlov | Orloff | Orlov Diamond | Orloff Diamond | Amsterdam Orlov
 2 Sancy | Sancy Diamond | Le Sancy
-2 Dresden Green | Dresden Green Diamond | Dresden
+2 Dresden Green | Dresden Green Diamond | Dresden | Green Dresden
 2 Florentine | Florentine Diamond | Tuscan | Austrian Yellow | Grand Duke of Tuscany
-2 Taylor-Burton | Taylor Burton | Taylor-Burton Diamond | Elizabeth Taylor diamond | Krupp Diamond | Elizabeth Taylor Diamond | Krupp
+2 Taylor-Burton | Taylor Burton | Taylor-Burton Diamond | Elizabeth Taylor diamond | Krupp Diamond | Elizabeth Taylor Diamond | Krupp | Burton-Taylor
 2 Golden Jubilee | Golden Jubilee Diamond | Unnamed Brown
-2 Pink Star | Steinmetz Pink | Pink Star Diamond
+2 Pink Star | Steinmetz Pink | Pink Star Diamond | CTF Pink Star
 2 Great Mogul | Great Mughal | Great Mogul Diamond
 2 Idol's Eye | Idols Eye | Idol Eye
 3 Excelsior | Excelsior Diamond
 3 Star of the South | Estrela do Sul
 2 Tiffany Yellow | Tiffany Diamond | Tiffany Yellow Diamond | Tiffany
-2 Wittelsbach | Wittelsbach Diamond | Wittelsbach-Graff | Wittelsbach Graff | Blue Wittelsbach
-2 Darya-ye Noor | Darya-i-Noor | Darya-e Noor | Sea of Light | Daria-i-Noor
+2 Wittelsbach | Wittelsbach Diamond | Wittelsbach-Graff | Wittelsbach Graff | Blue Wittelsbach | Wittelsbach Blue | Der Blaue Wittelsbacher
+2 Darya-ye Noor | Darya-i-Noor | Darya-e Noor | Sea of Light | Daria-i-Noor | Daria-e-Noor | Darya-i-Nur
 3 Nur-ul-Ain | Noor-ol-Ain | Light of the Eye
-3 Centenary | Centenary Diamond
-2 Millennium Star | Millennium Star Diamond
+3 Centenary | Centenary Diamond | De Beers Centenary
+2 Millennium Star | Millennium Star Diamond | Millenium Star
 3 Sergio | Carbonado do Sergio | Sergio Diamond
 3 Lesedi La Rona | Lesedi la Rona | Our Light
 2 Argyle Pink Jubilee | Pink Jubilee | Argyle Pink | Argyle Library Pink | Argyle diamond | Argyle Pink diamond | Argyle Violet | Argyle Phoenix
@@ -44,7 +44,7 @@ rules: Any named diamond in history or legend, by its name.
 3 Star of the East | Star of the East Diamond
 3 Beau Sancy | Beau Sancy Diamond
 4+ Graff Pink | Graff Venus | Graff Constellation / Constellation | Lesotho Promise | Lesotho Legend | Letseng Legacy
-5+ Archduke Joseph | Ahmedabad | Akbar Shah / Shepherd's Stone | Arcot / Arcots | Briolette of India / Briolette | Deepdene | Earth Star | Emperor Maximilian | English Dresden | Eugenie / Eugenie Blue | Graff Pink Legacy / Pink Legacy | Great Chrysanthemum | Hancock Red | Heart of Eternity | Incomparable | Juliette Pink | Kimberley | Le Grand Mazarin / Grand Mazarin | Mazarin / Mazarin diamonds | Mirror of Portugal | Moon of Baroda | Nizam | Paragon | Pigot | Polar Star | Porter Rhodes | Princie | Queen of Holland | Star of Sierra Leone | Steinmetz | Tereschenko | Victoria-Transvaal | Winston Blue | Woyie River | Zale Light of Peace
+5+ Archduke Joseph | Ahmedabad / Ahmadabad Diamond | Akbar Shah / Shepherd's Stone | Arcot / Arcots | Briolette of India / Briolette | Deepdene | Earth Star | Emperor Maximilian | English Dresden | Eugenie / Eugenie Blue / Empress Eugenie | Graff Pink Legacy / Pink Legacy | Great Chrysanthemum | Hancock Red | Heart of Eternity | Incomparable | Juliette Pink / Juliet Pink | Kimberley | Le Grand Mazarin / Grand Mazarin | Mazarin / Mazarin diamonds | Mirror of Portugal | Moon of Baroda | Nizam | Paragon | Pigot | Polar Star | Porter Rhodes | Princie | Queen of Holland | Star of Sierra Leone | Steinmetz | Tereschenko | Victoria-Transvaal | Winston Blue | Woyie River | Zale Light of Peace
 3 Great Table | Great Table Diamond
 4+ Golden Pelican | Golden Maharaja
 3 Black Orlov | Eye of Brahma | Black Orloff :: A black diamond of the 1930s, said to bring death to those who own it. The legend is almost certainly invented.
@@ -53,3 +53,5 @@ rules: Any named diamond in history or legend, by its name.
 6 Spoonmaker's Diamond | Spoonmaker's | Spoonmaker | Kasikci | Kaşıkçı | Spoonmakers Diamond :: Legend says a fisherman found it on an Istanbul rubbish heap and swapped it to a spoon-maker for three spoons. It now glitters in Topkapi Palace.
 x Diamond | Diamonds | Engagement ring | Crown Jewels | Ruby | Emerald | Sapphire | Pearl | Opal | Gemstone | Bling | De Beers :: A treasure, but which named diamond?
 x Lucy in the Sky | Lucy in the Sky with Diamonds | Diamond in the rough | Diamonds are Forever | Shine bright like a diamond | Blood Diamond :: A song or film. The deep wants a stone with a name.
+# Widened 29 Nov 2026
+2+ Dresden White | Moussaieff Blue | De Beers Diamond | Hope of Africa | Perfect Pink | Premier Rose | Red Cross / Red Cross Diamond | Unique Pink | Zoe Diamond | Blue Heart / Unzue Blue Heart | Mouawad Splendour | Tiffany Blue | Grand Condé / Le Grand Condé / Condé Pink | Rajah of Mattan | Braganza / Braganza Diamond | Portuguese / The Portuguese | Holland / Holland Diamond | Cleveland / Cleveland Diamond | Ashberg | Star of Arkansas | Uncle Sam / Uncle Sam Diamond | Kahn Canary | Argyle Cardinal | Argyle Everglow | Argyle Muse | Sefadu | Lesotho Brown / Lesotho Diamond | Lady Mary / Lady Mary Diamond | Dudley / Dudley Diamond

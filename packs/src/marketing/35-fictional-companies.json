@@ -26,7 +26,8 @@
    "answer": "Stark Industries",
    "aliases": [
     "Stark Enterprises",
-    "Stark Tech"
+    "Stark Tech",
+    "Stark Corp"
    ],
    "tier": 1
   },
@@ -37,7 +38,8 @@
     "Willy Wonka's Chocolate Factory",
     "Wonka Chocolate Factory",
     "Wonka Factory",
-    "Wonka's"
+    "Wonka's",
+    "Wonka's Factory"
    ],
    "tier": 1
   },
@@ -52,7 +54,9 @@
   {
    "answer": "Dunder Mifflin",
    "aliases": [
-    "Dunder Mifflin Paper Company"
+    "Dunder Mifflin Paper Company",
+    "Dunder Miflin",
+    "Dunder Mifflin Sabre"
    ],
    "tier": 1
   },
@@ -66,7 +70,8 @@
   {
    "answer": "Krusty Krab",
    "aliases": [
-    "Chum Bucket"
+    "Chum Bucket",
+    "Krusty Crab"
    ],
    "tier": 2
   },
@@ -129,7 +134,10 @@
    "aliases": [
     "Bluth's Original Frozen Banana Stand",
     "Bluth's Frozen Bananas",
-    "Banana stand"
+    "Banana stand",
+    "Bluth Development",
+    "Bluth's Original Frozen Banana",
+    "Bluth's Banana Stand"
    ],
    "tier": 2
   },
@@ -143,9 +151,6 @@
   },
   {
    "answer": "Pied Piper",
-   "aliases": [
-    "Hooli"
-   ],
    "tier": 2
   },
   {
@@ -168,7 +173,8 @@
    "answer": "Oceanic Airlines",
    "aliases": [
     "Oceanic",
-    "Oceanic 815"
+    "Oceanic 815",
+    "Oceanic Air"
    ],
    "tier": 2
   },
@@ -182,6 +188,9 @@
   },
   {
    "answer": "Kwik-E-Mart",
+   "aliases": [
+    "Quik-E-Mart"
+   ],
    "tier": 2
   },
   {
@@ -666,7 +675,10 @@
   },
   {
    "answer": "Queen Consolidated",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Queen Industries"
+   ]
   },
   {
    "answer": "Merdeka Oil",
@@ -959,7 +971,10 @@
   },
   {
    "answer": "Ellingson Mineral",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Ellingson"
+   ]
   },
   {
    "answer": "Gattaca",
@@ -1133,6 +1148,337 @@
   },
   {
    "answer": "Halcyon Holdings",
+   "tier": 4
+  },
+  {
+   "answer": "Dillinger",
+   "tier": 4
+  },
+  {
+   "answer": "Dewey Cheatem & Howe",
+   "tier": 4
+  },
+  {
+   "answer": "Vought",
+   "tier": 4,
+   "aliases": [
+    "Vought International"
+   ]
+  },
+  {
+   "answer": "Mann Co.",
+   "tier": 4
+  },
+  {
+   "answer": "Red Apple",
+   "tier": 4,
+   "aliases": [
+    "Red Apple cigarettes"
+   ]
+  },
+  {
+   "answer": "Morley",
+   "tier": 4,
+   "aliases": [
+    "Morley cigarettes"
+   ]
+  },
+  {
+   "answer": "Fruit Brute",
+   "tier": 4
+  },
+  {
+   "answer": "MacLaren's",
+   "tier": 4,
+   "aliases": [
+    "MacLaren's Pub"
+   ]
+  },
+  {
+   "answer": "Luke's Diner",
+   "tier": 4
+  },
+  {
+   "answer": "The Max",
+   "tier": 4
+  },
+  {
+   "answer": "The Peach Pit",
+   "tier": 4
+  },
+  {
+   "answer": "Arnold's",
+   "tier": 4,
+   "aliases": [
+    "Arnold's Drive-In"
+   ]
+  },
+  {
+   "answer": "Al's Diner",
+   "tier": 4
+  },
+  {
+   "answer": "Itchy & Scratchy Studios",
+   "tier": 4
+  },
+  {
+   "answer": "Burns Casino",
+   "tier": 4
+  },
+  {
+   "answer": "Laramie cigarettes",
+   "tier": 4
+  },
+  {
+   "answer": "Squishee",
+   "tier": 4
+  },
+  {
+   "answer": "Krustyco",
+   "tier": 4
+  },
+  {
+   "answer": "Slurm",
+   "tier": 4
+  },
+  {
+   "answer": "Applied Cryogenics",
+   "tier": 4
+  },
+  {
+   "answer": "Gas 'n' Go",
+   "tier": 4
+  },
+  {
+   "answer": "Entertainment 720",
+   "tier": 4
+  },
+  {
+   "answer": "Very Good Building & Development",
+   "tier": 4
+  },
+  {
+   "answer": "Vance Refrigeration",
+   "tier": 4
+  },
+  {
+   "answer": "Sitwell Enterprises",
+   "tier": 4
+  },
+  {
+   "answer": "Austero",
+   "tier": 4,
+   "aliases": [
+    "Austero Bluth"
+   ]
+  },
+  {
+   "answer": "Hamlin, Hamlin & McGill",
+   "tier": 4,
+   "aliases": [
+    "HHM"
+   ]
+  },
+  {
+   "answer": "Davis & Main",
+   "tier": 4
+  },
+  {
+   "answer": "Madrigal Electromotive",
+   "tier": 4,
+   "aliases": [
+    "Madrigal"
+   ]
+  },
+  {
+   "answer": "Gray Matter Technologies",
+   "tier": 4,
+   "aliases": [
+    "Gray Matter"
+   ]
+  },
+  {
+   "answer": "Saul Goodman & Associates",
+   "tier": 4
+  },
+  {
+   "answer": "Pearson Hardman",
+   "tier": 4,
+   "aliases": [
+    "Pearson Specter Litt"
+   ]
+  },
+  {
+   "answer": "Bendix",
+   "tier": 4
+  },
+  {
+   "answer": "Lumon Industries",
+   "tier": 4,
+   "aliases": [
+    "Lumon"
+   ]
+  },
+  {
+   "answer": "Raviga",
+   "tier": 4
+  },
+  {
+   "answer": "Aviato",
+   "tier": 4
+  },
+  {
+   "answer": "Delos",
+   "tier": 4,
+   "aliases": [
+    "Delos Incorporated"
+   ]
+  },
+  {
+   "answer": "Incom",
+   "tier": 4
+  },
+  {
+   "answer": "Sienar",
+   "tier": 4
+  },
+  {
+   "answer": "Kuat Drive Yards",
+   "tier": 4
+  },
+  {
+   "answer": "Corellian Engineering Corporation",
+   "tier": 4
+  },
+  {
+   "answer": "Czerka",
+   "tier": 4
+  },
+  {
+   "answer": "Tagge Company",
+   "tier": 4
+  },
+  {
+   "answer": "Megadodo Publications",
+   "tier": 4
+  },
+  {
+   "answer": "Milliways",
+   "tier": 4,
+   "aliases": [
+    "Restaurant at the End of the Universe"
+   ]
+  },
+  {
+   "answer": "Virtucon",
+   "tier": 4
+  },
+  {
+   "answer": "Globodyne",
+   "tier": 4
+  },
+  {
+   "answer": "Veridian Dynamics",
+   "tier": 4
+  },
+  {
+   "answer": "Palmer Technologies",
+   "tier": 4
+  },
+  {
+   "answer": "S.T.A.R. Labs",
+   "tier": 4
+  },
+  {
+   "answer": "Rearden Steel",
+   "tier": 4,
+   "aliases": [
+    "Rearden Metal"
+   ]
+  },
+  {
+   "answer": "Taggart Transcontinental",
+   "tier": 4
+  },
+  {
+   "answer": "d'Anconia Copper",
+   "tier": 4
+  },
+  {
+   "answer": "Bertie Bott's",
+   "tier": 4,
+   "aliases": [
+    "Bertie Bott's Every Flavour Beans"
+   ]
+  },
+  {
+   "answer": "Monarch Solutions",
+   "tier": 4,
+   "aliases": [
+    "Monarch"
+   ]
+  },
+  {
+   "answer": "Rossum's Universal Robots",
+   "tier": 4,
+   "aliases": [
+    "RUR"
+   ]
+  },
+  {
+   "answer": "U.S. Robots and Mechanical Men",
+   "tier": 4,
+   "aliases": [
+    "US Robots"
+   ]
+  },
+  {
+   "answer": "Adipose Industries",
+   "tier": 4
+  },
+  {
+   "answer": "Cybus Industries",
+   "tier": 4
+  },
+  {
+   "answer": "E Corp",
+   "tier": 4,
+   "aliases": [
+    "Evil Corp"
+   ]
+  },
+  {
+   "answer": "Allsafe",
+   "tier": 4
+  },
+  {
+   "answer": "Waystar Studios",
+   "tier": 4
+  },
+  {
+   "answer": "Pierce Global Media",
+   "tier": 4,
+   "aliases": [
+    "PGM"
+   ]
+  },
+  {
+   "answer": "GoJo",
+   "tier": 4
+  },
+  {
+   "answer": "ATN",
+   "tier": 4
+  },
+  {
+   "answer": "Gortz Media",
+   "tier": 4,
+   "aliases": [
+    "Big Gortz"
+   ]
+  },
+  {
+   "answer": "Hooli",
    "tier": 4
   }
  ],

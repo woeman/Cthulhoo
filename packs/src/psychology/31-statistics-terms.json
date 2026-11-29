@@ -9,27 +9,45 @@
    "answer": "Mean",
    "aliases": [
     "Average",
-    "Arithmetic mean"
+    "Arithmetic mean",
+    "Mean average",
+    "Sample mean",
+    "Population mean",
+    "Mu",
+    "X bar"
    ],
    "tier": 1
   },
   {
    "answer": "Median",
+   "aliases": [
+    "Middle value"
+   ],
    "tier": 1
   },
   {
    "answer": "Mode",
+   "aliases": [
+    "Modal",
+    "Most common value"
+   ],
    "tier": 1
   },
   {
    "answer": "Range",
+   "aliases": [
+    "Data range"
+   ],
    "tier": 1
   },
   {
    "answer": "Standard deviation",
    "aliases": [
     "SD",
-    "Std dev"
+    "Std dev",
+    "Std deviation",
+    "Stdev",
+    "Std"
    ],
    "tier": 1
   },
@@ -42,28 +60,48 @@
   },
   {
    "answer": "Variance",
+   "aliases": [
+    "Sample variance",
+    "Population variance"
+   ],
    "tier": 2
   },
   {
    "answer": "Probability",
+   "aliases": [
+    "Probabilities",
+    "Chance"
+   ],
    "tier": 2
   },
   {
    "answer": "Correlation",
    "aliases": [
-    "Correlation coefficient"
+    "Correlation coefficient",
+    "Correlated",
+    "Positive correlation",
+    "Negative correlation",
+    "Pearson correlation",
+    "Pearson's r",
+    "Spearman's rank",
+    "Spearman correlation",
+    "Rank correlation"
    ],
    "tier": 2
   },
   {
    "answer": "Outlier",
+   "aliases": [
+    "Anomaly"
+   ],
    "tier": 2
   },
   {
    "answer": "Sample",
    "aliases": [
     "Sampling",
-    "Sample size"
+    "Sample size",
+    "Sampled"
    ],
    "tier": 2
   },
@@ -76,7 +114,10 @@
    "aliases": [
     "Bell curve",
     "Gaussian distribution",
-    "Gaussian"
+    "Gaussian",
+    "Normal curve",
+    "Bell-shaped curve",
+    "Gauss curve"
    ],
    "tier": 2
   },
@@ -86,7 +127,11 @@
     "Quartile",
     "Interquartile range",
     "IQR",
-    "Decile"
+    "Decile",
+    "Upper quartile",
+    "Lower quartile",
+    "Quintile",
+    "Quantile"
    ],
    "tier": 2
   },
@@ -94,7 +139,15 @@
    "answer": "Regression",
    "aliases": [
     "Linear regression",
-    "Line of best fit"
+    "Line of best fit",
+    "Regression analysis",
+    "Least squares",
+    "Ordinary least squares",
+    "OLS",
+    "Multiple regression",
+    "Logistic regression",
+    "Trend line",
+    "Regression line"
    ],
    "tier": 2
   },
@@ -103,16 +156,27 @@
    "aliases": [
     "Null hypothesis",
     "Hypothesis test",
-    "Alternative hypothesis"
+    "Alternative hypothesis",
+    "Null",
+    "H0",
+    "Hypothesis testing",
+    "Significance test"
    ],
    "tier": 2
   },
   {
    "answer": "P-value",
+   "aliases": [
+    "p < 0.05"
+   ],
    "tier": 2
   },
   {
    "answer": "Confidence interval",
+   "aliases": [
+    "95% confidence interval",
+    "Confidence level"
+   ],
    "tier": 2
   },
   {
@@ -123,7 +187,11 @@
    "answer": "Bias",
    "aliases": [
     "Sampling bias",
-    "Selection bias"
+    "Selection bias",
+    "Response bias",
+    "Non-response bias",
+    "Confirmation bias",
+    "Statistical bias"
    ],
    "tier": 2
   },
@@ -134,7 +202,9 @@
   {
    "answer": "Bar chart",
    "aliases": [
-    "Bar graph"
+    "Bar graph",
+    "Column graph",
+    "Column chart"
    ],
    "tier": 2
   },
@@ -145,7 +215,9 @@
   {
    "answer": "Scatter plot",
    "aliases": [
-    "Scatter graph"
+    "Scatter graph",
+    "Scatter diagram",
+    "Scattergram"
    ],
    "tier": 2
   },
@@ -153,21 +225,29 @@
    "answer": "Box plot",
    "aliases": [
     "Box and whisker plot",
-    "Box-and-whisker"
+    "Box-and-whisker",
+    "Whiskers"
    ],
    "tier": 2
   },
   {
    "answer": "Frequency",
    "aliases": [
-    "Frequency table"
+    "Frequency table",
+    "Relative frequency",
+    "Frequency distribution",
+    "Tally",
+    "Tally chart"
    ],
    "tier": 2
   },
   {
    "answer": "Data",
    "aliases": [
-    "Dataset"
+    "Dataset",
+    "Raw data",
+    "Big data",
+    "Datum"
    ],
    "tier": 2
   },
@@ -175,7 +255,12 @@
    "answer": "Variable",
    "aliases": [
     "Independent variable",
-    "Dependent variable"
+    "Dependent variable",
+    "Categorical variable",
+    "Continuous variable",
+    "Discrete variable",
+    "Qualitative",
+    "Quantitative"
    ],
    "tier": 2
   },
@@ -190,7 +275,10 @@
    "answer": "Statistical significance",
    "aliases": [
     "Significance",
-    "Significant"
+    "Significant",
+    "Statistically significant",
+    "Significance level",
+    "Alpha"
    ],
    "tier": 2
   },
@@ -198,7 +286,9 @@
    "answer": "Random sample",
    "aliases": [
     "Randomisation",
-    "Randomization"
+    "Randomization",
+    "Random sampling",
+    "Simple random sample"
    ],
    "tier": 2
   },
@@ -210,7 +300,11 @@
    "answer": "Skew",
    "aliases": [
     "Skewness",
-    "Skewed"
+    "Skewed",
+    "Positive skew",
+    "Negative skew",
+    "Left-skewed",
+    "Right-skewed"
    ],
    "tier": 2
   },
@@ -224,12 +318,19 @@
   },
   {
    "answer": "Z-score",
+   "aliases": [
+    "Standard score",
+    "Z value"
+   ],
    "tier": 2
   },
   {
    "answer": "T-test",
    "aliases": [
-    "Student's t-test"
+    "Student's t-test",
+    "Paired t-test",
+    "Two-sample t-test",
+    "t statistic"
    ],
    "tier": 3
   },
@@ -237,7 +338,8 @@
    "answer": "Chi-squared",
    "aliases": [
     "Chi-square",
-    "Chi squared test"
+    "Chi squared test",
+    "Chi square test"
    ],
    "tier": 3
   },
@@ -272,20 +374,28 @@
   },
   {
    "answer": "Odds",
+   "aliases": [
+    "Odds ratio",
+    "Log odds"
+   ],
    "tier": 3
   },
   {
    "answer": "Survey",
    "aliases": [
     "Census",
-    "Poll"
+    "Poll",
+    "Questionnaire",
+    "Opinion poll"
    ],
    "tier": 3
   },
   {
    "answer": "Bayes' theorem",
    "aliases": [
-    "Bayesian"
+    "Bayesian",
+    "Bayesian inference",
+    "Bayes' rule"
    ],
    "tier": 3
   },
@@ -322,14 +432,18 @@
   {
    "answer": "Type I error",
    "aliases": [
-    "False positive"
+    "False positive",
+    "Type one error",
+    "Alpha error"
    ],
    "tier": 3
   },
   {
    "answer": "Type II error",
    "aliases": [
-    "False negative"
+    "False negative",
+    "Type two error",
+    "Beta error"
    ],
    "tier": 3
   },
@@ -340,7 +454,9 @@
   {
    "answer": "R-squared",
    "aliases": [
-    "Coefficient of determination"
+    "Coefficient of determination",
+    "R²",
+    "Adjusted R-squared"
    ],
    "tier": 3
   },
@@ -379,7 +495,12 @@
     "Cluster sampling",
     "Systematic sampling",
     "Quota sampling",
-    "Convenience sampling"
+    "Convenience sampling",
+    "Stratified sample",
+    "Cluster sample",
+    "Systematic sample",
+    "Snowball sampling",
+    "Purposive sampling"
    ],
    "tier": 3
   },
@@ -412,7 +533,12 @@
    "aliases": [
     "Blind trial",
     "Randomised controlled trial",
-    "RCT"
+    "RCT",
+    "Single-blind",
+    "Blinding",
+    "Randomised control trial",
+    "Randomized controlled trial",
+    "Clinical trial"
    ],
    "tier": 3
   },
@@ -504,7 +630,9 @@
   {
    "answer": "Interpolation",
    "aliases": [
-    "Extrapolation"
+    "Extrapolation",
+    "Interpolate",
+    "Extrapolate"
    ],
    "tier": 3
   },
@@ -522,14 +650,19 @@
   {
    "answer": "Likelihood",
    "aliases": [
-    "Maximum likelihood"
+    "Maximum likelihood",
+    "Likelihood ratio",
+    "MLE",
+    "Maximum likelihood estimation"
    ],
    "tier": 3
   },
   {
    "answer": "Prior",
    "aliases": [
-    "Posterior"
+    "Posterior",
+    "Prior probability",
+    "Posterior probability"
    ],
    "tier": 3
   },
@@ -541,6 +674,1338 @@
    ],
    "tier": 6,
    "lore": "The t-test's inventor, William Gosset, worked for Guinness, which barred staff from publishing. So he signed his papers Student."
+  },
+  {
+   "answer": "Population parameter",
+   "tier": 2,
+   "aliases": [
+    "Parameter"
+   ]
+  },
+  {
+   "answer": "Estimator",
+   "tier": 2,
+   "aliases": [
+    "Estimate",
+    "Point estimate"
+   ]
+  },
+  {
+   "answer": "Inference",
+   "tier": 2,
+   "aliases": [
+    "Statistical inference"
+   ]
+  },
+  {
+   "answer": "Descriptive statistics",
+   "tier": 2
+  },
+  {
+   "answer": "Inferential statistics",
+   "tier": 2
+  },
+  {
+   "answer": "Summary statistics",
+   "tier": 2
+  },
+  {
+   "answer": "Measures of central tendency",
+   "tier": 2,
+   "aliases": [
+    "Central tendency"
+   ]
+  },
+  {
+   "answer": "Measures of spread",
+   "tier": 2,
+   "aliases": [
+    "Dispersion",
+    "Spread"
+   ]
+  },
+  {
+   "answer": "Mean absolute deviation",
+   "tier": 2,
+   "aliases": [
+    "MAD"
+   ]
+  },
+  {
+   "answer": "Coefficient of variation",
+   "tier": 2,
+   "aliases": [
+    "CV"
+   ]
+  },
+  {
+   "answer": "Five-number summary",
+   "tier": 2
+  },
+  {
+   "answer": "Sample space",
+   "tier": 2
+  },
+  {
+   "answer": "Event",
+   "tier": 2
+  },
+  {
+   "answer": "Outcome",
+   "tier": 2
+  },
+  {
+   "answer": "Trial",
+   "tier": 2
+  },
+  {
+   "answer": "Experiment",
+   "tier": 2
+  },
+  {
+   "answer": "Observational study",
+   "tier": 2
+  },
+  {
+   "answer": "Cohort study",
+   "tier": 2
+  },
+  {
+   "answer": "Case-control study",
+   "tier": 2
+  },
+  {
+   "answer": "Longitudinal study",
+   "tier": 2
+  },
+  {
+   "answer": "Cross-sectional study",
+   "tier": 2
+  },
+  {
+   "answer": "Panel data",
+   "tier": 2
+  },
+  {
+   "answer": "Meta-analysis",
+   "tier": 2
+  },
+  {
+   "answer": "Systematic review",
+   "tier": 2
+  },
+  {
+   "answer": "Effect size",
+   "tier": 2,
+   "aliases": [
+    "Cohen's d"
+   ]
+  },
+  {
+   "answer": "Power",
+   "tier": 2,
+   "aliases": [
+    "Statistical power"
+   ]
+  },
+  {
+   "answer": "Sample size calculation",
+   "tier": 2
+  },
+  {
+   "answer": "Null distribution",
+   "tier": 2
+  },
+  {
+   "answer": "Test statistic",
+   "tier": 2
+  },
+  {
+   "answer": "Critical value",
+   "tier": 2
+  },
+  {
+   "answer": "Rejection region",
+   "tier": 2
+  },
+  {
+   "answer": "One-tailed test",
+   "tier": 2,
+   "aliases": [
+    "One-tailed"
+   ]
+  },
+  {
+   "answer": "Two-tailed test",
+   "tier": 2,
+   "aliases": [
+    "Two-tailed"
+   ]
+  },
+  {
+   "answer": "F-test",
+   "tier": 2,
+   "aliases": [
+    "F statistic",
+    "F-distribution"
+   ]
+  },
+  {
+   "answer": "Mann–Whitney U test",
+   "tier": 2,
+   "aliases": [
+    "Mann-Whitney",
+    "Wilcoxon",
+    "Wilcoxon signed-rank"
+   ]
+  },
+  {
+   "answer": "Kruskal–Wallis",
+   "tier": 2
+  },
+  {
+   "answer": "Fisher's exact test",
+   "tier": 2
+  },
+  {
+   "answer": "Kolmogorov–Smirnov",
+   "tier": 2,
+   "aliases": [
+    "KS test"
+   ]
+  },
+  {
+   "answer": "Shapiro–Wilk",
+   "tier": 2
+  },
+  {
+   "answer": "Levene's test",
+   "tier": 2
+  },
+  {
+   "answer": "Tukey's test",
+   "tier": 2,
+   "aliases": [
+    "Tukey HSD"
+   ]
+  },
+  {
+   "answer": "Bonferroni",
+   "tier": 2,
+   "aliases": [
+    "Bonferroni correction"
+   ]
+  },
+  {
+   "answer": "Multiple comparisons",
+   "tier": 2,
+   "aliases": [
+    "Multiple testing"
+   ]
+  },
+  {
+   "answer": "False discovery rate",
+   "tier": 2,
+   "aliases": [
+    "FDR"
+   ]
+  },
+  {
+   "answer": "P-hacking",
+   "tier": 2,
+   "aliases": [
+    "Data dredging"
+   ]
+  },
+  {
+   "answer": "Publication bias",
+   "tier": 2
+  },
+  {
+   "answer": "Replication crisis",
+   "tier": 2
+  },
+  {
+   "answer": "Sampling error",
+   "tier": 2
+  },
+  {
+   "answer": "Non-sampling error",
+   "tier": 2
+  },
+  {
+   "answer": "Standard error of the mean",
+   "tier": 2,
+   "aliases": [
+    "SEM"
+   ]
+  },
+  {
+   "answer": "Unbiased estimator",
+   "tier": 2
+  },
+  {
+   "answer": "Consistency",
+   "tier": 2
+  },
+  {
+   "answer": "Efficiency",
+   "tier": 2
+  },
+  {
+   "answer": "Robust statistics",
+   "tier": 2,
+   "aliases": [
+    "Robust"
+   ]
+  },
+  {
+   "answer": "Trimmed mean",
+   "tier": 2
+  },
+  {
+   "answer": "Winsorising",
+   "tier": 2,
+   "aliases": [
+    "Winsorizing"
+   ]
+  },
+  {
+   "answer": "Mean squared error",
+   "tier": 2,
+   "aliases": [
+    "MSE"
+   ]
+  },
+  {
+   "answer": "Root mean square error",
+   "tier": 2,
+   "aliases": [
+    "RMSE"
+   ]
+  },
+  {
+   "answer": "Mean absolute error",
+   "tier": 2,
+   "aliases": [
+    "MAE"
+   ]
+  },
+  {
+   "answer": "Residual",
+   "tier": 2,
+   "aliases": [
+    "Residuals"
+   ]
+  },
+  {
+   "answer": "Fitted value",
+   "tier": 2
+  },
+  {
+   "answer": "Slope",
+   "tier": 2
+  },
+  {
+   "answer": "Intercept",
+   "tier": 2
+  },
+  {
+   "answer": "Coefficient",
+   "tier": 2
+  },
+  {
+   "answer": "Dummy variable",
+   "tier": 2
+  },
+  {
+   "answer": "Interaction term",
+   "tier": 2
+  },
+  {
+   "answer": "Collinearity",
+   "tier": 2
+  },
+  {
+   "answer": "Endogeneity",
+   "tier": 2
+  },
+  {
+   "answer": "Instrumental variable",
+   "tier": 2
+  },
+  {
+   "answer": "Omitted variable bias",
+   "tier": 2
+  },
+  {
+   "answer": "Fixed effects",
+   "tier": 2,
+   "aliases": [
+    "Random effects"
+   ]
+  },
+  {
+   "answer": "Mixed model",
+   "tier": 2
+  },
+  {
+   "answer": "Hierarchical model",
+   "tier": 2,
+   "aliases": [
+    "Multilevel model"
+   ]
+  },
+  {
+   "answer": "Generalised linear model",
+   "tier": 2,
+   "aliases": [
+    "GLM"
+   ]
+  },
+  {
+   "answer": "Probit",
+   "tier": 2
+  },
+  {
+   "answer": "Logit",
+   "tier": 2
+  },
+  {
+   "answer": "Poisson regression",
+   "tier": 2
+  },
+  {
+   "answer": "Survival analysis",
+   "tier": 2,
+   "aliases": [
+    "Kaplan–Meier"
+   ]
+  },
+  {
+   "answer": "Hazard ratio",
+   "tier": 2
+  },
+  {
+   "answer": "Cox regression",
+   "tier": 2,
+   "aliases": [
+    "Cox proportional hazards"
+   ]
+  },
+  {
+   "answer": "Relative risk",
+   "tier": 2,
+   "aliases": [
+    "Risk ratio"
+   ]
+  },
+  {
+   "answer": "Absolute risk",
+   "tier": 2
+  },
+  {
+   "answer": "Number needed to treat",
+   "tier": 2,
+   "aliases": [
+    "NNT"
+   ]
+  },
+  {
+   "answer": "Sensitivity",
+   "tier": 2
+  },
+  {
+   "answer": "Specificity",
+   "tier": 2
+  },
+  {
+   "answer": "Positive predictive value",
+   "tier": 2,
+   "aliases": [
+    "PPV"
+   ]
+  },
+  {
+   "answer": "ROC curve",
+   "tier": 2,
+   "aliases": [
+    "AUC"
+   ]
+  },
+  {
+   "answer": "Confusion matrix",
+   "tier": 2
+  },
+  {
+   "answer": "Precision",
+   "tier": 2
+  },
+  {
+   "answer": "Recall",
+   "tier": 2
+  },
+  {
+   "answer": "Accuracy",
+   "tier": 2
+  },
+  {
+   "answer": "F1 score",
+   "tier": 2
+  },
+  {
+   "answer": "Cross-validation",
+   "tier": 2
+  },
+  {
+   "answer": "Training set",
+   "tier": 2,
+   "aliases": [
+    "Test set"
+   ]
+  },
+  {
+   "answer": "Underfitting",
+   "tier": 2
+  },
+  {
+   "answer": "Bias–variance tradeoff",
+   "tier": 2,
+   "aliases": [
+    "Bias-variance"
+   ]
+  },
+  {
+   "answer": "Principal component analysis",
+   "tier": 2,
+   "aliases": [
+    "PCA"
+   ]
+  },
+  {
+   "answer": "Factor analysis",
+   "tier": 2
+  },
+  {
+   "answer": "Cluster analysis",
+   "tier": 2,
+   "aliases": [
+    "Clustering",
+    "K-means"
+   ]
+  },
+  {
+   "answer": "Discriminant analysis",
+   "tier": 2
+  },
+  {
+   "answer": "Decision tree",
+   "tier": 2
+  },
+  {
+   "answer": "Random forest",
+   "tier": 2
+  },
+  {
+   "answer": "Machine learning",
+   "tier": 2
+  },
+  {
+   "answer": "Data mining",
+   "tier": 2
+  },
+  {
+   "answer": "Neural network",
+   "tier": 2
+  },
+  {
+   "answer": "Bernoulli distribution",
+   "tier": 2,
+   "aliases": [
+    "Bernoulli trial"
+   ]
+  },
+  {
+   "answer": "Geometric distribution",
+   "tier": 2
+  },
+  {
+   "answer": "Negative binomial",
+   "tier": 2
+  },
+  {
+   "answer": "Hypergeometric distribution",
+   "tier": 2
+  },
+  {
+   "answer": "Multinomial",
+   "tier": 2
+  },
+  {
+   "answer": "Gamma distribution",
+   "tier": 2
+  },
+  {
+   "answer": "Beta distribution",
+   "tier": 2
+  },
+  {
+   "answer": "Chi-squared distribution",
+   "tier": 2
+  },
+  {
+   "answer": "Cauchy distribution",
+   "tier": 2
+  },
+  {
+   "answer": "Weibull distribution",
+   "tier": 2
+  },
+  {
+   "answer": "Pareto distribution",
+   "tier": 2,
+   "aliases": [
+    "Power law"
+   ]
+  },
+  {
+   "answer": "Zipf distribution",
+   "tier": 2
+  },
+  {
+   "answer": "Standard normal",
+   "tier": 2,
+   "aliases": [
+    "Standard normal distribution"
+   ]
+  },
+  {
+   "answer": "Probability density function",
+   "tier": 2,
+   "aliases": [
+    "PDF"
+   ]
+  },
+  {
+   "answer": "Cumulative distribution function",
+   "tier": 2,
+   "aliases": [
+    "CDF"
+   ]
+  },
+  {
+   "answer": "Probability mass function",
+   "tier": 2,
+   "aliases": [
+    "PMF"
+   ]
+  },
+  {
+   "answer": "Moment",
+   "tier": 2,
+   "aliases": [
+    "Moments"
+   ]
+  },
+  {
+   "answer": "Moment generating function",
+   "tier": 2
+  },
+  {
+   "answer": "Joint probability",
+   "tier": 2
+  },
+  {
+   "answer": "Marginal probability",
+   "tier": 2
+  },
+  {
+   "answer": "Joint distribution",
+   "tier": 2
+  },
+  {
+   "answer": "Bivariate",
+   "tier": 2
+  },
+  {
+   "answer": "Multivariate",
+   "tier": 2
+  },
+  {
+   "answer": "Univariate",
+   "tier": 2
+  },
+  {
+   "answer": "Independence",
+   "tier": 2
+  },
+  {
+   "answer": "Dependence",
+   "tier": 2
+  },
+  {
+   "answer": "Mutually exclusive events",
+   "tier": 2
+  },
+  {
+   "answer": "Complement",
+   "tier": 2
+  },
+  {
+   "answer": "Union",
+   "tier": 2
+  },
+  {
+   "answer": "Intersection",
+   "tier": 2
+  },
+  {
+   "answer": "Venn diagram",
+   "tier": 2
+  },
+  {
+   "answer": "Tree diagram",
+   "tier": 2,
+   "aliases": [
+    "Probability tree"
+   ]
+  },
+  {
+   "answer": "Two-way table",
+   "tier": 2,
+   "aliases": [
+    "Contingency table",
+    "Cross-tab"
+   ]
+  },
+  {
+   "answer": "Permutation",
+   "tier": 2,
+   "aliases": [
+    "Permutations"
+   ]
+  },
+  {
+   "answer": "Combination",
+   "tier": 2,
+   "aliases": [
+    "Combinations"
+   ]
+  },
+  {
+   "answer": "Factorial",
+   "tier": 2
+  },
+  {
+   "answer": "Random",
+   "tier": 2
+  },
+  {
+   "answer": "Randomness",
+   "tier": 2
+  },
+  {
+   "answer": "Stochastic",
+   "tier": 2,
+   "aliases": [
+    "Stochastic process"
+   ]
+  },
+  {
+   "answer": "Random walk",
+   "tier": 2
+  },
+  {
+   "answer": "Markov process",
+   "tier": 2
+  },
+  {
+   "answer": "Brownian motion",
+   "tier": 2
+  },
+  {
+   "answer": "Gambler's fallacy",
+   "tier": 2
+  },
+  {
+   "answer": "Law of averages",
+   "tier": 2
+  },
+  {
+   "answer": "Monty Hall problem",
+   "tier": 2
+  },
+  {
+   "answer": "Birthday problem",
+   "tier": 2,
+   "aliases": [
+    "Birthday paradox"
+   ]
+  },
+  {
+   "answer": "Base rate fallacy",
+   "tier": 2,
+   "aliases": [
+    "Base rate"
+   ]
+  },
+  {
+   "answer": "Prosecutor's fallacy",
+   "tier": 2
+  },
+  {
+   "answer": "Berkson's paradox",
+   "tier": 2
+  },
+  {
+   "answer": "Ecological fallacy",
+   "tier": 2
+  },
+  {
+   "answer": "Texas sharpshooter fallacy",
+   "tier": 2
+  },
+  {
+   "answer": "Cherry picking",
+   "tier": 2
+  },
+  {
+   "answer": "Lies, damned lies and statistics",
+   "tier": 2
+  },
+  {
+   "answer": "Spurious correlation",
+   "tier": 2
+  },
+  {
+   "answer": "Correlation does not imply causation",
+   "tier": 2
+  },
+  {
+   "answer": "Causal inference",
+   "tier": 2
+  },
+  {
+   "answer": "Counterfactual",
+   "tier": 2
+  },
+  {
+   "answer": "Natural experiment",
+   "tier": 2
+  },
+  {
+   "answer": "A/B test",
+   "tier": 2,
+   "aliases": [
+    "A/B testing",
+    "Split test"
+   ]
+  },
+  {
+   "answer": "Blind test",
+   "tier": 2
+  },
+  {
+   "answer": "Placebo effect",
+   "tier": 2
+  },
+  {
+   "answer": "Hawthorne effect",
+   "tier": 2
+  },
+  {
+   "answer": "Selection effect",
+   "tier": 2
+  },
+  {
+   "answer": "Self-selection bias",
+   "tier": 2
+  },
+  {
+   "answer": "Volunteer bias",
+   "tier": 2
+  },
+  {
+   "answer": "Recall bias",
+   "tier": 2
+  },
+  {
+   "answer": "Observer bias",
+   "tier": 2
+  },
+  {
+   "answer": "Attrition",
+   "tier": 2
+  },
+  {
+   "answer": "Weighting",
+   "tier": 2
+  },
+  {
+   "answer": "Imputation",
+   "tier": 2
+  },
+  {
+   "answer": "Missing data",
+   "tier": 2
+  },
+  {
+   "answer": "Outlier detection",
+   "tier": 2
+  },
+  {
+   "answer": "Normalisation",
+   "tier": 2,
+   "aliases": [
+    "Normalization"
+   ]
+  },
+  {
+   "answer": "Standardisation",
+   "tier": 2,
+   "aliases": [
+    "Standardization"
+   ]
+  },
+  {
+   "answer": "Log transform",
+   "tier": 2,
+   "aliases": [
+    "Transformation"
+   ]
+  },
+  {
+   "answer": "Data cleaning",
+   "tier": 2
+  },
+  {
+   "answer": "Grouped data",
+   "tier": 2
+  },
+  {
+   "answer": "Class interval",
+   "tier": 2,
+   "aliases": [
+    "Bins"
+   ]
+  },
+  {
+   "answer": "Frequency polygon",
+   "tier": 2
+  },
+  {
+   "answer": "Line graph",
+   "tier": 2
+  },
+  {
+   "answer": "Dot plot",
+   "tier": 2
+  },
+  {
+   "answer": "Pictogram",
+   "tier": 2
+  },
+  {
+   "answer": "Pareto chart",
+   "tier": 2
+  },
+  {
+   "answer": "Control chart",
+   "tier": 2
+  },
+  {
+   "answer": "Run chart",
+   "tier": 2
+  },
+  {
+   "answer": "Heat map",
+   "tier": 2
+  },
+  {
+   "answer": "Violin plot",
+   "tier": 2
+  },
+  {
+   "answer": "QQ plot",
+   "tier": 2
+  },
+  {
+   "answer": "Residual plot",
+   "tier": 2
+  },
+  {
+   "answer": "Funnel plot",
+   "tier": 2
+  },
+  {
+   "answer": "Forest plot",
+   "tier": 2
+  },
+  {
+   "answer": "Infographic",
+   "tier": 2
+  },
+  {
+   "answer": "Pie graph",
+   "tier": 2
+  },
+  {
+   "answer": "Bubble chart",
+   "tier": 2
+  },
+  {
+   "answer": "Stacked bar",
+   "tier": 2
+  },
+  {
+   "answer": "Area chart",
+   "tier": 2
+  },
+  {
+   "answer": "Census data",
+   "tier": 2
+  },
+  {
+   "answer": "Sampling frame",
+   "tier": 2
+  },
+  {
+   "answer": "Representative sample",
+   "tier": 2
+  },
+  {
+   "answer": "Sampling distribution",
+   "tier": 2
+  },
+  {
+   "answer": "Bootstrap sample",
+   "tier": 2
+  },
+  {
+   "answer": "Jackknife",
+   "tier": 2
+  },
+  {
+   "answer": "Permutation test",
+   "tier": 2
+  },
+  {
+   "answer": "Simulation",
+   "tier": 2
+  },
+  {
+   "answer": "Random number",
+   "tier": 2
+  },
+  {
+   "answer": "Pseudorandom",
+   "tier": 2
+  },
+  {
+   "answer": "Seed",
+   "tier": 2
+  },
+  {
+   "answer": "Expected frequency",
+   "tier": 2
+  },
+  {
+   "answer": "Observed frequency",
+   "tier": 2
+  },
+  {
+   "answer": "Goodness of fit",
+   "tier": 2
+  },
+  {
+   "answer": "Error bars",
+   "tier": 2
+  },
+  {
+   "answer": "Pooled variance",
+   "tier": 2
+  },
+  {
+   "answer": "Sum of squares",
+   "tier": 2
+  },
+  {
+   "answer": "Mean square",
+   "tier": 2
+  },
+  {
+   "answer": "Total variation",
+   "tier": 2
+  },
+  {
+   "answer": "Explained variance",
+   "tier": 2
+  },
+  {
+   "answer": "Unexplained variance",
+   "tier": 2
+  },
+  {
+   "answer": "Correlation matrix",
+   "tier": 2
+  },
+  {
+   "answer": "Covariance matrix",
+   "tier": 2
+  },
+  {
+   "answer": "Eigenvalue",
+   "tier": 2
+  },
+  {
+   "answer": "Leverage",
+   "tier": 2
+  },
+  {
+   "answer": "Influential point",
+   "tier": 2,
+   "aliases": [
+    "Cook's distance"
+   ]
+  },
+  {
+   "answer": "Mahalanobis distance",
+   "tier": 2
+  },
+  {
+   "answer": "Chebyshev's inequality",
+   "tier": 2
+  },
+  {
+   "answer": "Empirical rule",
+   "tier": 2,
+   "aliases": [
+    "68-95-99.7 rule",
+    "68–95–99.7"
+   ]
+  },
+  {
+   "answer": "Three sigma",
+   "tier": 2
+  },
+  {
+   "answer": "Five sigma",
+   "tier": 2
+  },
+  {
+   "answer": "Benford's law",
+   "tier": 2
+  },
+  {
+   "answer": "Pareto principle",
+   "tier": 2,
+   "aliases": [
+    "80/20 rule"
+   ]
+  },
+  {
+   "answer": "Long tail",
+   "tier": 2,
+   "aliases": [
+    "Fat tail",
+    "Heavy tail"
+   ]
+  },
+  {
+   "answer": "Black swan",
+   "tier": 2
+  },
+  {
+   "answer": "Regression fallacy",
+   "tier": 2
+  },
+  {
+   "answer": "Mean reversion",
+   "tier": 2
+  },
+  {
+   "answer": "Seasonality",
+   "tier": 2
+  },
+  {
+   "answer": "Trend analysis",
+   "tier": 2
+  },
+  {
+   "answer": "Forecast",
+   "tier": 2,
+   "aliases": [
+    "Forecasting"
+   ]
+  },
+  {
+   "answer": "ARIMA",
+   "tier": 2
+  },
+  {
+   "answer": "Exponential smoothing",
+   "tier": 2
+  },
+  {
+   "answer": "Base year",
+   "tier": 2
+  },
+  {
+   "answer": "Real terms",
+   "tier": 2
+  },
+  {
+   "answer": "Per capita",
+   "tier": 2
+  },
+  {
+   "answer": "Rate",
+   "tier": 2
+  },
+  {
+   "answer": "Ratio",
+   "tier": 2
+  },
+  {
+   "answer": "Proportion",
+   "tier": 2
+  },
+  {
+   "answer": "Fraction",
+   "tier": 2
+  },
+  {
+   "answer": "Rate of change",
+   "tier": 2
+  },
+  {
+   "answer": "Growth rate",
+   "tier": 2
+  },
+  {
+   "answer": "Annualised",
+   "tier": 2
+  },
+  {
+   "answer": "Rolling average",
+   "tier": 2,
+   "aliases": [
+    "Rolling mean"
+   ]
+  },
+  {
+   "answer": "Smoothing",
+   "tier": 2
+  },
+  {
+   "answer": "Noise",
+   "tier": 2
+  },
+  {
+   "answer": "Signal",
+   "tier": 2
+  },
+  {
+   "answer": "Signal-to-noise ratio",
+   "tier": 2
+  },
+  {
+   "answer": "Quality control",
+   "tier": 2
+  },
+  {
+   "answer": "Statistical process control",
+   "tier": 2
+  },
+  {
+   "answer": "Acceptance sampling",
+   "tier": 2
+  },
+  {
+   "answer": "Actuary",
+   "tier": 2,
+   "aliases": [
+    "Actuarial science"
+   ]
+  },
+  {
+   "answer": "Life table",
+   "tier": 2,
+   "aliases": [
+    "Mortality table"
+   ]
+  },
+  {
+   "answer": "Life expectancy",
+   "tier": 2
+  },
+  {
+   "answer": "Birth rate",
+   "tier": 2
+  },
+  {
+   "answer": "Death rate",
+   "tier": 2,
+   "aliases": [
+    "Mortality rate"
+   ]
+  },
+  {
+   "answer": "Fertility rate",
+   "tier": 2
+  },
+  {
+   "answer": "Unemployment rate",
+   "tier": 2
+  },
+  {
+   "answer": "Inflation rate",
+   "tier": 2
+  },
+  {
+   "answer": "Margin of victory",
+   "tier": 2
+  },
+  {
+   "answer": "Swing",
+   "tier": 2
+  },
+  {
+   "answer": "Exit poll",
+   "tier": 2
+  },
+  {
+   "answer": "Polling",
+   "tier": 2
+  },
+  {
+   "answer": "Pollster",
+   "tier": 2
+  },
+  {
+   "answer": "Statistician",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A word about statistics rather than of it. The deep, being an outlier, allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Stats",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A word about statistics rather than of it. The deep, being an outlier, allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Statistic",
+   "aliases": [
+    "Sample statistic"
+   ],
+   "tier": 2
   }
  ],
  "traps": [

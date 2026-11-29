@@ -6,86 +6,361 @@ Rules: Any word or phrase used in statistics or probability, by its usual name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (90 answers)
+## Accepted now (367 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (6)
 
-- Mean — Average | Arithmetic mean
-- Median
-- Mode
-- Range
-- Standard deviation — SD | Std dev
+- Mean — Average | Arithmetic mean | Mean average | Sample mean | Population mean | Mu | X bar
+- Median — Middle value
+- Mode — Modal | Most common value
+- Range — Data range
+- Standard deviation — SD | Std dev | Std deviation | Stdev | Std
 - Percentage — Percent
 
-### Tier 2: common (30)
+### Tier 2: common (305)
 
-- Variance
-- Probability
-- Correlation — Correlation coefficient
-- Outlier
-- Sample — Sampling | Sample size
+- Variance — Sample variance | Population variance
+- Probability — Probabilities | Chance
+- Correlation — Correlation coefficient | Correlated | Positive correlation | Negative correlation | Pearson correlation | Pearson's r | Spearman's rank | Spearman correlation | Rank correlation
+- Outlier — Anomaly
+- Sample — Sampling | Sample size | Sampled
 - Population
-- Normal distribution — Bell curve | Gaussian distribution | Gaussian
-- Percentile — Quartile | Interquartile range | IQR | Decile
-- Regression — Linear regression | Line of best fit
-- Hypothesis — Null hypothesis | Hypothesis test | Alternative hypothesis
-- P-value
-- Confidence interval
+- Normal distribution — Bell curve | Gaussian distribution | Gaussian | Normal curve | Bell-shaped curve | Gauss curve
+- Percentile — Quartile | Interquartile range | IQR | Decile | Upper quartile | Lower quartile | Quintile | Quantile
+- Regression — Linear regression | Line of best fit | Regression analysis | Least squares | Ordinary least squares | OLS | Multiple regression | Logistic regression | Trend line | Regression line
+- Hypothesis — Null hypothesis | Hypothesis test | Alternative hypothesis | Null | H0 | Hypothesis testing | Significance test
+- P-value — p < 0.05
+- Confidence interval — 95% confidence interval | Confidence level
 - Margin of error
-- Bias — Sampling bias | Selection bias
+- Bias — Sampling bias | Selection bias | Response bias | Non-response bias | Confirmation bias | Statistical bias
 - Histogram
-- Bar chart — Bar graph
+- Bar chart — Bar graph | Column graph | Column chart
 - Pie chart
-- Scatter plot — Scatter graph
-- Box plot — Box and whisker plot | Box-and-whisker
-- Frequency — Frequency table
-- Data — Dataset
-- Variable — Independent variable | Dependent variable
+- Scatter plot — Scatter graph | Scatter diagram | Scattergram
+- Box plot — Box and whisker plot | Box-and-whisker | Whiskers
+- Frequency — Frequency table | Relative frequency | Frequency distribution | Tally | Tally chart
+- Data — Dataset | Raw data | Big data | Datum
+- Variable — Independent variable | Dependent variable | Categorical variable | Continuous variable | Discrete variable | Qualitative | Quantitative
 - Causation — Correlation is not causation
-- Statistical significance — Significance | Significant
-- Random sample — Randomisation | Randomization
+- Statistical significance — Significance | Significant | Statistically significant | Significance level | Alpha
+- Random sample — Randomisation | Randomization | Random sampling | Simple random sample
 - Control group
-- Skew — Skewness | Skewed
+- Skew — Skewness | Skewed | Positive skew | Negative skew | Left-skewed | Right-skewed
 - Distribution
 - Standard error
-- Z-score
+- Z-score — Standard score | Z value
+- Population parameter — Parameter
+- Estimator — Estimate | Point estimate
+- Inference — Statistical inference
+- Descriptive statistics
+- Inferential statistics
+- Summary statistics
+- Measures of central tendency — Central tendency
+- Measures of spread — Dispersion | Spread
+- Mean absolute deviation — MAD
+- Coefficient of variation — CV
+- Five-number summary
+- Sample space
+- Event
+- Outcome
+- Trial
+- Experiment
+- Observational study
+- Cohort study
+- Case-control study
+- Longitudinal study
+- Cross-sectional study
+- Panel data
+- Meta-analysis
+- Systematic review
+- Effect size — Cohen's d
+- Power — Statistical power
+- Sample size calculation
+- Null distribution
+- Test statistic
+- Critical value
+- Rejection region
+- One-tailed test — One-tailed
+- Two-tailed test — Two-tailed
+- F-test — F statistic | F-distribution
+- Mann–Whitney U test — Mann-Whitney | Wilcoxon | Wilcoxon signed-rank
+- Kruskal–Wallis
+- Fisher's exact test
+- Kolmogorov–Smirnov — KS test
+- Shapiro–Wilk
+- Levene's test
+- Tukey's test — Tukey HSD
+- Bonferroni — Bonferroni correction
+- Multiple comparisons — Multiple testing
+- False discovery rate — FDR
+- P-hacking — Data dredging
+- Publication bias
+- Replication crisis
+- Sampling error
+- Non-sampling error
+- Standard error of the mean — SEM
+- Unbiased estimator
+- Consistency
+- Efficiency
+- Robust statistics — Robust
+- Trimmed mean
+- Winsorising — Winsorizing
+- Mean squared error — MSE
+- Root mean square error — RMSE
+- Mean absolute error — MAE
+- Residual — Residuals
+- Fitted value
+- Slope
+- Intercept
+- Coefficient
+- Dummy variable
+- Interaction term
+- Collinearity
+- Endogeneity
+- Instrumental variable
+- Omitted variable bias
+- Fixed effects — Random effects
+- Mixed model
+- Hierarchical model — Multilevel model
+- Generalised linear model — GLM
+- Probit
+- Logit
+- Poisson regression
+- Survival analysis — Kaplan–Meier
+- Hazard ratio
+- Cox regression — Cox proportional hazards
+- Relative risk — Risk ratio
+- Absolute risk
+- Number needed to treat — NNT
+- Sensitivity
+- Specificity
+- Positive predictive value — PPV
+- ROC curve — AUC
+- Confusion matrix
+- Precision
+- Recall
+- Accuracy
+- F1 score
+- Cross-validation
+- Training set — Test set
+- Underfitting
+- Bias–variance tradeoff — Bias-variance
+- Principal component analysis — PCA
+- Factor analysis
+- Cluster analysis — Clustering | K-means
+- Discriminant analysis
+- Decision tree
+- Random forest
+- Machine learning
+- Data mining
+- Neural network
+- Bernoulli distribution — Bernoulli trial
+- Geometric distribution
+- Negative binomial
+- Hypergeometric distribution
+- Multinomial
+- Gamma distribution
+- Beta distribution
+- Chi-squared distribution
+- Cauchy distribution
+- Weibull distribution
+- Pareto distribution — Power law
+- Zipf distribution
+- Standard normal — Standard normal distribution
+- Probability density function — PDF
+- Cumulative distribution function — CDF
+- Probability mass function — PMF
+- Moment — Moments
+- Moment generating function
+- Joint probability
+- Marginal probability
+- Joint distribution
+- Bivariate
+- Multivariate
+- Univariate
+- Independence
+- Dependence
+- Mutually exclusive events
+- Complement
+- Union
+- Intersection
+- Venn diagram
+- Tree diagram — Probability tree
+- Two-way table — Contingency table | Cross-tab
+- Permutation — Permutations
+- Combination — Combinations
+- Factorial
+- Random
+- Randomness
+- Stochastic — Stochastic process
+- Random walk
+- Markov process
+- Brownian motion
+- Gambler's fallacy
+- Law of averages
+- Monty Hall problem
+- Birthday problem — Birthday paradox
+- Base rate fallacy — Base rate
+- Prosecutor's fallacy
+- Berkson's paradox
+- Ecological fallacy
+- Texas sharpshooter fallacy
+- Cherry picking
+- Lies, damned lies and statistics
+- Spurious correlation
+- Correlation does not imply causation
+- Causal inference
+- Counterfactual
+- Natural experiment
+- A/B test — A/B testing | Split test
+- Blind test
+- Placebo effect
+- Hawthorne effect
+- Selection effect
+- Self-selection bias
+- Volunteer bias
+- Recall bias
+- Observer bias
+- Attrition
+- Weighting
+- Imputation
+- Missing data
+- Outlier detection
+- Normalisation — Normalization
+- Standardisation — Standardization
+- Log transform — Transformation
+- Data cleaning
+- Grouped data
+- Class interval — Bins
+- Frequency polygon
+- Line graph
+- Dot plot
+- Pictogram
+- Pareto chart
+- Control chart
+- Run chart
+- Heat map
+- Violin plot
+- QQ plot
+- Residual plot
+- Funnel plot
+- Forest plot
+- Infographic
+- Pie graph
+- Bubble chart
+- Stacked bar
+- Area chart
+- Census data
+- Sampling frame
+- Representative sample
+- Sampling distribution
+- Bootstrap sample
+- Jackknife
+- Permutation test
+- Simulation
+- Random number
+- Pseudorandom
+- Seed
+- Expected frequency
+- Observed frequency
+- Goodness of fit
+- Error bars
+- Pooled variance
+- Sum of squares
+- Mean square
+- Total variation
+- Explained variance
+- Unexplained variance
+- Correlation matrix
+- Covariance matrix
+- Eigenvalue
+- Leverage
+- Influential point — Cook's distance
+- Mahalanobis distance
+- Chebyshev's inequality
+- Empirical rule — 68-95-99.7 rule | 68–95–99.7
+- Three sigma
+- Five sigma
+- Benford's law
+- Pareto principle — 80/20 rule
+- Long tail — Fat tail | Heavy tail
+- Black swan
+- Regression fallacy
+- Mean reversion
+- Seasonality
+- Trend analysis
+- Forecast — Forecasting
+- ARIMA
+- Exponential smoothing
+- Base year
+- Real terms
+- Per capita
+- Rate
+- Ratio
+- Proportion
+- Fraction
+- Rate of change
+- Growth rate
+- Annualised
+- Rolling average — Rolling mean
+- Smoothing
+- Noise
+- Signal
+- Signal-to-noise ratio
+- Quality control
+- Statistical process control
+- Acceptance sampling
+- Actuary — Actuarial science
+- Life table — Mortality table
+- Life expectancy
+- Birth rate
+- Death rate — Mortality rate
+- Fertility rate
+- Unemployment rate
+- Inflation rate
+- Margin of victory
+- Swing
+- Exit poll
+- Polling
+- Pollster
+- Statistic — Sample statistic
 
-### Tier 3: known to fans (53)
+### Tier 3: known to fans (55)
 
-- T-test — Student's t-test
-- Chi-squared — Chi-square | Chi squared test
+- T-test — Student's t-test | Paired t-test | Two-sample t-test | t statistic
+- Chi-squared — Chi-square | Chi squared test | Chi square test
 - Weighted average — Weighted mean
 - Index — Index number
 - Trend
 - Moving average
 - Expected value — Expectation
-- Odds
-- Survey — Census | Poll
-- Bayes' theorem — Bayesian
+- Odds — Odds ratio | Log odds
+- Survey — Census | Poll | Questionnaire | Opinion poll
+- Bayes' theorem — Bayesian | Bayesian inference | Bayes' rule
 - Central limit theorem
 - Law of large numbers
 - Kurtosis
 - Binomial distribution — Binomial
 - Poisson distribution — Poisson
 - Degrees of freedom
-- Type I error — False positive
-- Type II error — False negative
+- Type I error — False positive | Type one error | Alpha error
+- Type II error — False negative | Type two error | Beta error
 - Covariance
-- R-squared — Coefficient of determination
+- R-squared — Coefficient of determination | R² | Adjusted R-squared
 - ANOVA — Analysis of variance
 - Geometric mean
 - Harmonic mean
 - Stem and leaf plot — Stem-and-leaf
 - Cumulative frequency — Ogive
-- Stratified sampling — Cluster sampling | Systematic sampling | Quota sampling | Convenience sampling
+- Stratified sampling — Cluster sampling | Systematic sampling | Quota sampling | Convenience sampling | Stratified sample | Cluster sample | Systematic sample | Snowball sampling | Purposive sampling
 - Simpson's paradox
 - Regression to the mean
 - Survivorship bias
 - Confounding variable — Confounder | Lurking variable
 - Placebo
-- Double-blind — Blind trial | Randomised controlled trial | RCT
+- Double-blind — Blind trial | Randomised controlled trial | RCT | Single-blind | Blinding | Randomised control trial | Randomized controlled trial | Clinical trial
 - Monte Carlo — Monte Carlo simulation
 - Bootstrapping — Bootstrap
 - Markov chain
@@ -102,11 +377,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Autocorrelation
 - Time series
 - Seasonally adjusted — Seasonal adjustment
-- Interpolation — Extrapolation
+- Interpolation — Extrapolation | Interpolate | Extrapolate
 - Sigma — Six sigma
 - Gini coefficient
-- Likelihood — Maximum likelihood
-- Prior — Posterior
+- Likelihood — Maximum likelihood | Likelihood ratio | MLE | Maximum likelihood estimation
+- Prior — Posterior | Prior probability | Posterior probability
+- Statistician
+- Stats
 
 ### Tier 6: rare jackpots (1)
 

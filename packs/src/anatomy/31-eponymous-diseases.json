@@ -9,7 +9,12 @@
    "answer": "Alzheimer's disease",
    "aliases": [
     "Alzheimer's",
-    "Alzheimer"
+    "Alzheimer",
+    "Alzheimer disease",
+    "Altzheimers",
+    "Alzhiemers",
+    "Alzeimers",
+    "Alzheimer's dementia"
    ],
    "tier": 1
   },
@@ -17,7 +22,10 @@
    "answer": "Parkinson's disease",
    "aliases": [
     "Parkinson's",
-    "Parkinson"
+    "Parkinson",
+    "Parkinson disease",
+    "Parkinsonism",
+    "Parkinsons's"
    ],
    "tier": 1
   },
@@ -25,7 +33,9 @@
    "answer": "Down syndrome",
    "aliases": [
     "Down's syndrome",
-    "Down"
+    "Down",
+    "Down's",
+    "Trisomy 21"
    ],
    "tier": 1
   },
@@ -33,7 +43,10 @@
    "answer": "Crohn's disease",
    "aliases": [
     "Crohn's",
-    "Crohn"
+    "Crohn",
+    "Crohn disease",
+    "Chrons",
+    "Chrohns"
    ],
    "tier": 2
   },
@@ -41,7 +54,10 @@
    "answer": "Tourette syndrome",
    "aliases": [
     "Tourette's",
-    "Tourette"
+    "Tourette",
+    "Tourettes syndrome",
+    "Gilles de la Tourette syndrome",
+    "Tourets"
    ],
    "tier": 2
   },
@@ -49,7 +65,11 @@
    "answer": "Asperger syndrome",
    "aliases": [
     "Asperger's",
-    "Asperger"
+    "Asperger",
+    "Aspergers syndrome",
+    "Aspergers's",
+    "Asbergers",
+    "Assburgers"
    ],
    "tier": 2
   },
@@ -57,7 +77,8 @@
    "answer": "Huntington's disease",
    "aliases": [
     "Huntington's",
-    "Huntington's chorea"
+    "Huntington's chorea",
+    "Huntington disease"
    ],
    "tier": 2
   },
@@ -66,7 +87,11 @@
    "aliases": [
     "Hodgkin's",
     "Hodgkin's disease",
-    "Non-Hodgkin lymphoma"
+    "Non-Hodgkin lymphoma",
+    "Hodgkin's lymphoma",
+    "Hodgkin",
+    "Non-Hodgkin's lymphoma",
+    "Non-Hodgkins"
    ],
    "tier": 2
   },
@@ -74,14 +99,17 @@
    "answer": "Lou Gehrig's disease",
    "aliases": [
     "Lou Gehrig",
-    "Gehrig's disease"
+    "Gehrig's disease",
+    "Lou Gehrig's",
+    "Gehrig"
    ],
    "tier": 2
   },
   {
    "answer": "Graves' disease",
    "aliases": [
-    "Graves"
+    "Graves",
+    "Graves's disease"
    ],
    "tier": 2
   },
@@ -97,14 +125,16 @@
    "answer": "Cushing's syndrome",
    "aliases": [
     "Cushing's",
-    "Cushing"
+    "Cushing",
+    "Cushing's disease"
    ],
    "tier": 2
   },
   {
    "answer": "Bell's palsy",
    "aliases": [
-    "Bell's"
+    "Bell's",
+    "Bell palsy"
    ],
    "tier": 2
   },
@@ -112,7 +142,10 @@
    "answer": "Raynaud's",
    "aliases": [
     "Raynaud's disease",
-    "Raynaud's syndrome"
+    "Raynaud's syndrome",
+    "Raynaud's phenomenon",
+    "Raynaud phenomenon",
+    "Reynaud's"
    ],
    "tier": 2
   },
@@ -120,14 +153,16 @@
    "answer": "Hashimoto's",
    "aliases": [
     "Hashimoto's thyroiditis",
-    "Hashimoto"
+    "Hashimoto",
+    "Hashimoto's disease"
    ],
    "tier": 2
   },
   {
    "answer": "Guillain–Barré syndrome",
    "aliases": [
-    "Guillain-Barre"
+    "Guillain-Barre",
+    "GBS"
    ],
    "tier": 2
   },
@@ -135,7 +170,11 @@
    "answer": "Creutzfeldt–Jakob disease",
    "aliases": [
     "Creutzfeldt-Jakob",
-    "CJD"
+    "CJD",
+    "Creutzfeld Jacob",
+    "Creutzfeldt Jacob",
+    "Mad cow disease in people",
+    "vCJD"
    ],
    "tier": 2
   },
@@ -157,7 +196,8 @@
   {
    "answer": "Burkitt lymphoma",
    "aliases": [
-    "Burkitt's lymphoma"
+    "Burkitt's lymphoma",
+    "Burkitt's"
    ],
    "tier": 2
   },
@@ -175,28 +215,33 @@
   {
    "answer": "Osgood–Schlatter disease",
    "aliases": [
-    "Osgood-Schlatter"
+    "Osgood-Schlatter",
+    "Osgood Schlatters"
    ],
    "tier": 2
   },
   {
    "answer": "Sjögren's syndrome",
    "aliases": [
-    "Sjogren's"
+    "Sjogren's",
+    "Sjogren syndrome"
    ],
    "tier": 2
   },
   {
    "answer": "Paget's disease",
    "aliases": [
-    "Paget's"
+    "Paget's",
+    "Paget's disease of bone"
    ],
    "tier": 2
   },
   {
    "answer": "Dupuytren's contracture",
    "aliases": [
-    "Dupuytren's"
+    "Dupuytren's",
+    "Dupuytren contracture",
+    "Viking disease"
    ],
    "tier": 2
   },
@@ -204,7 +249,10 @@
    "answer": "Munchausen syndrome",
    "aliases": [
     "Munchausen",
-    "Munchausen by proxy"
+    "Munchausen by proxy",
+    "Munchausen's",
+    "Munchausen syndrome by proxy",
+    "Factitious disorder imposed on another"
    ],
    "tier": 2
   },
@@ -220,7 +268,8 @@
   {
    "answer": "Legionnaires' disease",
    "aliases": [
-    "Legionnaires"
+    "Legionnaires",
+    "Legionellosis"
    ],
    "tier": 2,
    "lenient": [
@@ -233,14 +282,16 @@
    "answer": "Klinefelter syndrome",
    "aliases": [
     "Klinefelter's",
-    "Klinefelter"
+    "Klinefelter",
+    "Klinefelter's syndrome"
    ],
    "tier": 2
   },
   {
    "answer": "Turner syndrome",
    "aliases": [
-    "Turner's syndrome"
+    "Turner's syndrome",
+    "Turner's"
    ],
    "tier": 2
   },
@@ -248,7 +299,8 @@
    "answer": "Marfan syndrome",
    "aliases": [
     "Marfan's",
-    "Marfan"
+    "Marfan",
+    "Marfan's syndrome"
    ],
    "tier": 3
   },
@@ -263,14 +315,16 @@
   {
    "answer": "Wilson's disease",
    "aliases": [
-    "Wilson's"
+    "Wilson's",
+    "Wilson disease"
    ],
    "tier": 3
   },
   {
    "answer": "Chagas disease",
    "aliases": [
-    "Chagas"
+    "Chagas",
+    "Chagas's disease"
    ],
    "tier": 3
   },
@@ -321,32 +375,45 @@
    "aliases": [
     "Wernicke–Korsakoff",
     "Wernicke's encephalopathy",
-    "Korsakoff's"
+    "Korsakoff's",
+    "Korsakoff's syndrome",
+    "Korsakov",
+    "Korsakoff",
+    "Wernicke-Korsakoff syndrome",
+    "Wernicke"
    ],
    "tier": 3
   },
   {
    "answer": "Bechterew's disease",
+   "aliases": [
+    "Bechterew disease",
+    "Ankylosing spondylitis"
+   ],
    "tier": 3
   },
   {
    "answer": "Behçet's disease",
    "aliases": [
-    "Behcet's"
+    "Behcet's",
+    "Behçet disease"
    ],
    "tier": 3
   },
   {
    "answer": "Fanconi anaemia",
    "aliases": [
-    "Fanconi anemia"
+    "Fanconi anemia",
+    "Fanconi syndrome",
+    "Fanconi"
    ],
    "tier": 3
   },
   {
    "answer": "Gaucher's disease",
    "aliases": [
-    "Gaucher disease"
+    "Gaucher disease",
+    "Gauchers"
    ],
    "tier": 3
   },
@@ -359,18 +426,31 @@
   },
   {
    "answer": "Pompe disease",
+   "aliases": [
+    "Pompe's disease"
+   ],
    "tier": 3
   },
   {
    "answer": "Fabry disease",
+   "aliases": [
+    "Fabry's"
+   ],
    "tier": 3
   },
   {
    "answer": "Rett syndrome",
+   "aliases": [
+    "Retts",
+    "Rett's syndrome"
+   ],
    "tier": 3
   },
   {
    "answer": "Angelman syndrome",
+   "aliases": [
+    "Angelman's"
+   ],
    "tier": 3
   },
   {
@@ -382,14 +462,24 @@
   },
   {
    "answer": "Williams syndrome",
+   "aliases": [
+    "Williams-Beuren syndrome"
+   ],
    "tier": 3
   },
   {
    "answer": "Edwards syndrome",
+   "aliases": [
+    "Trisomy 18"
+   ],
    "tier": 3
   },
   {
    "answer": "Patau syndrome",
+   "aliases": [
+    "Patau's syndrome",
+    "Trisomy 13"
+   ],
    "tier": 3
   },
   {
@@ -401,6 +491,9 @@
   },
   {
    "answer": "Kawasaki disease",
+   "aliases": [
+    "Kawasaki's"
+   ],
    "tier": 3
   },
   {
@@ -409,27 +502,38 @@
   },
   {
    "answer": "Peyronie's disease",
+   "aliases": [
+    "Peyronies"
+   ],
    "tier": 3
   },
   {
    "answer": "Tietze syndrome",
+   "aliases": [
+    "Tietze's syndrome"
+   ],
    "tier": 3
   },
   {
    "answer": "Brugada syndrome",
+   "aliases": [
+    "Brugada"
+   ],
    "tier": 3
   },
   {
    "answer": "Wolff–Parkinson–White syndrome",
    "aliases": [
-    "WPW"
+    "WPW",
+    "Wolff-Parkinson-White"
    ],
    "tier": 3
   },
   {
    "answer": "Stevens–Johnson syndrome",
    "aliases": [
-    "Stevens-Johnson"
+    "Stevens-Johnson",
+    "SJS"
    ],
    "tier": 3
   },
@@ -437,12 +541,19 @@
    "answer": "Duchenne muscular dystrophy",
    "aliases": [
     "Duchenne",
-    "Becker muscular dystrophy"
+    "Becker muscular dystrophy",
+    "Duchenne's",
+    "DMD",
+    "Becker's"
    ],
    "tier": 3
   },
   {
    "answer": "Hirschsprung's disease",
+   "aliases": [
+    "Hirschsprungs",
+    "Hirschsprung disease"
+   ],
    "tier": 3
   },
   {
@@ -456,12 +567,16 @@
   {
    "answer": "Barrett's oesophagus",
    "aliases": [
-    "Barrett's esophagus"
+    "Barrett's esophagus",
+    "Barrett's"
    ],
    "tier": 3
   },
   {
    "answer": "Whipple's disease",
+   "aliases": [
+    "Whipple disease"
+   ],
    "tier": 3
   },
   {
@@ -470,10 +585,17 @@
   },
   {
    "answer": "Sheehan's syndrome",
+   "aliases": [
+    "Sheehan syndrome"
+   ],
    "tier": 3
   },
   {
    "answer": "Sydenham's chorea",
+   "aliases": [
+    "Sydenham chorea",
+    "St Vitus' dance"
+   ],
    "tier": 3
   },
   {
@@ -491,7 +613,9 @@
   {
    "answer": "Legg–Calvé–Perthes disease",
    "aliases": [
-    "Perthes disease"
+    "Perthes disease",
+    "Legg–Calvé–Perthes",
+    "Perthes"
    ],
    "tier": 3
   },
@@ -505,12 +629,16 @@
   },
   {
    "answer": "Batten disease",
+   "aliases": [
+    "Batten's disease"
+   ],
    "tier": 3
   },
   {
    "answer": "Capgras delusion",
    "aliases": [
-    "Capgras syndrome"
+    "Capgras syndrome",
+    "Capgras"
    ],
    "tier": 3
   },
@@ -518,14 +646,17 @@
    "answer": "Cotard's syndrome",
    "aliases": [
     "Cotard delusion",
-    "Walking corpse syndrome"
+    "Walking corpse syndrome",
+    "Cotard syndrome",
+    "Cotard's"
    ],
    "tier": 3
   },
   {
    "answer": "De Clérambault's syndrome",
    "aliases": [
-    "De Clerambault syndrome"
+    "De Clerambault syndrome",
+    "Erotomania"
    ],
    "tier": 3
   },
@@ -533,6 +664,973 @@
    "answer": "Stendhal syndrome",
    "tier": 6,
    "lore": "Named after the French writer Stendhal, who felt faint and dizzy on seeing the art of Florence in 1817. Visitors there still report it."
+  },
+  {
+   "answer": "Lewy body dementia",
+   "tier": 3,
+   "aliases": [
+    "Dementia with Lewy bodies",
+    "Lewy body disease",
+    "Lewy bodies"
+   ]
+  },
+  {
+   "answer": "Pick's disease",
+   "tier": 3
+  },
+  {
+   "answer": "Wernicke's aphasia",
+   "tier": 3
+  },
+  {
+   "answer": "Broca's aphasia",
+   "tier": 3
+  },
+  {
+   "answer": "Bell's mania",
+   "tier": 3
+  },
+  {
+   "answer": "Ganser syndrome",
+   "tier": 3
+  },
+  {
+   "answer": "Diogenes syndrome",
+   "tier": 3
+  },
+  {
+   "answer": "Peter Pan syndrome",
+   "tier": 3
+  },
+  {
+   "answer": "Cinderella syndrome",
+   "tier": 3
+  },
+  {
+   "answer": "Othello syndrome",
+   "tier": 3
+  },
+  {
+   "answer": "Ondine's curse",
+   "tier": 3,
+   "aliases": [
+    "Ondine's syndrome"
+   ]
+  },
+  {
+   "answer": "Alice in Wonderland syndrome",
+   "tier": 3,
+   "aliases": [
+    "Todd's syndrome"
+   ]
+  },
+  {
+   "answer": "Jerusalem syndrome",
+   "tier": 3
+  },
+  {
+   "answer": "Paris syndrome",
+   "tier": 3
+  },
+  {
+   "answer": "Florence syndrome",
+   "tier": 3
+  },
+  {
+   "answer": "Lesch–Nyhan syndrome",
+   "tier": 3,
+   "aliases": [
+    "Lesch-Nyhan"
+   ]
+  },
+  {
+   "answer": "Fragile X",
+   "tier": 3
+  },
+  {
+   "answer": "Noonan syndrome",
+   "tier": 3,
+   "aliases": [
+    "Noonan's"
+   ]
+  },
+  {
+   "answer": "DiGeorge syndrome",
+   "tier": 3
+  },
+  {
+   "answer": "Cri du chat",
+   "tier": 3
+  },
+  {
+   "answer": "Waardenburg syndrome",
+   "tier": 3
+  },
+  {
+   "answer": "Treacher Collins syndrome",
+   "tier": 3,
+   "aliases": [
+    "Treacher Collins"
+   ]
+  },
+  {
+   "answer": "Crouzon syndrome",
+   "tier": 3
+  },
+  {
+   "answer": "Apert syndrome",
+   "tier": 3
+  },
+  {
+   "answer": "Sturge–Weber syndrome",
+   "tier": 3,
+   "aliases": [
+    "Sturge-Weber"
+   ]
+  },
+  {
+   "answer": "Von Hippel–Lindau disease",
+   "tier": 3,
+   "aliases": [
+    "Von Hippel-Lindau",
+    "VHL"
+   ]
+  },
+  {
+   "answer": "Von Willebrand disease",
+   "tier": 3,
+   "aliases": [
+    "Von Willebrands"
+   ]
+  },
+  {
+   "answer": "Hartnup disease",
+   "tier": 3
+  },
+  {
+   "answer": "Menkes disease",
+   "tier": 3
+  },
+  {
+   "answer": "Alport syndrome",
+   "tier": 3
+  },
+  {
+   "answer": "Bartter syndrome",
+   "tier": 3
+  },
+  {
+   "answer": "Gilbert's syndrome",
+   "tier": 3,
+   "aliases": [
+    "Gilbert syndrome"
+   ]
+  },
+  {
+   "answer": "Crigler–Najjar syndrome",
+   "tier": 3,
+   "aliases": [
+    "Crigler-Najjar"
+   ]
+  },
+  {
+   "answer": "Dubin–Johnson syndrome",
+   "tier": 3,
+   "aliases": [
+    "Dubin-Johnson"
+   ]
+  },
+  {
+   "answer": "Hashimoto's encephalopathy",
+   "tier": 3
+  },
+  {
+   "answer": "Grave's ophthalmopathy",
+   "tier": 3
+  },
+  {
+   "answer": "Addisonian crisis",
+   "tier": 3
+  },
+  {
+   "answer": "Zollinger–Ellison syndrome",
+   "tier": 3,
+   "aliases": [
+    "Zollinger-Ellison"
+   ]
+  },
+  {
+   "answer": "Mallory–Weiss tear",
+   "tier": 3,
+   "aliases": [
+    "Mallory-Weiss"
+   ]
+  },
+  {
+   "answer": "Boerhaave syndrome",
+   "tier": 3
+  },
+  {
+   "answer": "Budd–Chiari syndrome",
+   "tier": 3,
+   "aliases": [
+    "Budd-Chiari"
+   ]
+  },
+  {
+   "answer": "Goodpasture syndrome",
+   "tier": 3,
+   "aliases": [
+    "Goodpasture's"
+   ]
+  },
+  {
+   "answer": "Wegener's granulomatosis",
+   "tier": 3,
+   "aliases": [
+    "Wegeners"
+   ]
+  },
+  {
+   "answer": "Churg–Strauss syndrome",
+   "tier": 3,
+   "aliases": [
+    "Churg-Strauss"
+   ]
+  },
+  {
+   "answer": "Takayasu's arteritis",
+   "tier": 3,
+   "aliases": [
+    "Takayasu arteritis"
+   ]
+  },
+  {
+   "answer": "Henoch–Schönlein purpura",
+   "tier": 3,
+   "aliases": [
+    "HSP"
+   ]
+  },
+  {
+   "answer": "Kimura disease",
+   "tier": 3
+  },
+  {
+   "answer": "Castleman disease",
+   "tier": 3
+  },
+  {
+   "answer": "Hand–Schüller–Christian disease",
+   "tier": 3
+  },
+  {
+   "answer": "Letterer–Siwe disease",
+   "tier": 3
+  },
+  {
+   "answer": "Waldenström macroglobulinemia",
+   "tier": 3,
+   "aliases": [
+    "Waldenstrom's"
+   ]
+  },
+  {
+   "answer": "Ewing's sarcoma",
+   "tier": 3,
+   "aliases": [
+    "Ewing sarcoma",
+    "Ewings"
+   ]
+  },
+  {
+   "answer": "Wilms' tumour",
+   "tier": 3,
+   "aliases": [
+    "Wilms tumor"
+   ]
+  },
+  {
+   "answer": "Merkel cell carcinoma",
+   "tier": 3
+  },
+  {
+   "answer": "Hürthle cell",
+   "tier": 3,
+   "aliases": [
+    "Hurthle cell carcinoma"
+   ]
+  },
+  {
+   "answer": "Krukenberg tumour",
+   "tier": 3
+  },
+  {
+   "answer": "Pancoast tumour",
+   "tier": 3,
+   "aliases": [
+    "Pancoast tumor"
+   ]
+  },
+  {
+   "answer": "Baker's cyst",
+   "tier": 3
+  },
+  {
+   "answer": "Morton's neuroma",
+   "tier": 3
+  },
+  {
+   "answer": "De Quervain's tenosynovitis",
+   "tier": 3,
+   "aliases": [
+    "De Quervain's"
+   ]
+  },
+  {
+   "answer": "Scheuermann's disease",
+   "tier": 3,
+   "aliases": [
+    "Scheuermann's kyphosis"
+   ]
+  },
+  {
+   "answer": "Freiberg's disease",
+   "tier": 3
+  },
+  {
+   "answer": "Köhler disease",
+   "tier": 3
+  },
+  {
+   "answer": "Madelung's deformity",
+   "tier": 3
+  },
+  {
+   "answer": "Volkmann's contracture",
+   "tier": 3
+  },
+  {
+   "answer": "Sudeck's atrophy",
+   "tier": 3
+  },
+  {
+   "answer": "Colles' fracture",
+   "tier": 3
+  },
+  {
+   "answer": "Smith's fracture",
+   "tier": 3
+  },
+  {
+   "answer": "Pott's fracture",
+   "tier": 3
+  },
+  {
+   "answer": "Jones fracture",
+   "tier": 3
+  },
+  {
+   "answer": "Bennett's fracture",
+   "tier": 3
+  },
+  {
+   "answer": "Monteggia fracture",
+   "tier": 3
+  },
+  {
+   "answer": "Galeazzi fracture",
+   "tier": 3
+  },
+  {
+   "answer": "Maisonneuve fracture",
+   "tier": 3
+  },
+  {
+   "answer": "Barton's fracture",
+   "tier": 3
+  },
+  {
+   "answer": "Boxer's fracture",
+   "tier": 3
+  },
+  {
+   "answer": "Lobstein syndrome",
+   "tier": 3
+  },
+  {
+   "answer": "Romano–Ward syndrome",
+   "tier": 3,
+   "aliases": [
+    "Long QT",
+    "Romano-Ward"
+   ]
+  },
+  {
+   "answer": "Jervell and Lange-Nielsen syndrome",
+   "tier": 3
+  },
+  {
+   "answer": "Hutchinson–Gilford progeria",
+   "tier": 3,
+   "aliases": [
+    "Hutchinson-Gilford",
+    "Progeria"
+   ]
+  },
+  {
+   "answer": "Werner syndrome",
+   "tier": 3
+  },
+  {
+   "answer": "Cockayne syndrome",
+   "tier": 3
+  },
+  {
+   "answer": "Bloom syndrome",
+   "tier": 3
+  },
+  {
+   "answer": "Usher syndrome",
+   "tier": 3
+  },
+  {
+   "answer": "Leber's congenital amaurosis",
+   "tier": 3,
+   "aliases": [
+    "Leber"
+   ]
+  },
+  {
+   "answer": "Stargardt disease",
+   "tier": 3,
+   "aliases": [
+    "Stargardt's"
+   ]
+  },
+  {
+   "answer": "Coats' disease",
+   "tier": 3
+  },
+  {
+   "answer": "Best disease",
+   "tier": 3
+  },
+  {
+   "answer": "Eales disease",
+   "tier": 3
+  },
+  {
+   "answer": "Fuchs' dystrophy",
+   "tier": 3
+  },
+  {
+   "answer": "Horner's syndrome",
+   "tier": 3,
+   "aliases": [
+    "Horner syndrome"
+   ]
+  },
+  {
+   "answer": "Adie's pupil",
+   "tier": 3,
+   "aliases": [
+    "Adie syndrome"
+   ]
+  },
+  {
+   "answer": "Argyll Robertson pupil",
+   "tier": 3
+  },
+  {
+   "answer": "Ramsay Hunt syndrome",
+   "tier": 3,
+   "aliases": [
+    "Ramsay Hunt"
+   ]
+  },
+  {
+   "answer": "Bell's phenomenon",
+   "tier": 3
+  },
+  {
+   "answer": "Arnold–Chiari malformation",
+   "tier": 3,
+   "aliases": [
+    "Chiari malformation",
+    "Arnold-Chiari"
+   ]
+  },
+  {
+   "answer": "Dandy–Walker syndrome",
+   "tier": 3,
+   "aliases": [
+    "Dandy-Walker"
+   ]
+  },
+  {
+   "answer": "Moyamoya",
+   "tier": 3
+  },
+  {
+   "answer": "Binswanger's disease",
+   "tier": 3
+  },
+  {
+   "answer": "Gerstmann–Sträussler–Scheinker",
+   "tier": 3,
+   "aliases": [
+    "GSS"
+   ]
+  },
+  {
+   "answer": "Kluver–Bucy syndrome",
+   "tier": 3,
+   "aliases": [
+    "Klüver–Bucy"
+   ]
+  },
+  {
+   "answer": "Kleine–Levin syndrome",
+   "tier": 3,
+   "aliases": [
+    "Kleine-Levin",
+    "Sleeping Beauty syndrome"
+   ]
+  },
+  {
+   "answer": "Tourette's disorder",
+   "tier": 3
+  },
+  {
+   "answer": "Plummer–Vinson syndrome",
+   "tier": 3
+  },
+  {
+   "answer": "Plummer's disease",
+   "tier": 3
+  },
+  {
+   "answer": "Graves–Basedow",
+   "tier": 3,
+   "aliases": [
+    "Basedow's disease",
+    "Basedow"
+   ]
+  },
+  {
+   "answer": "Riedel's thyroiditis",
+   "tier": 3
+  },
+  {
+   "answer": "De Quervain's thyroiditis",
+   "tier": 3
+  },
+  {
+   "answer": "Nelson's syndrome",
+   "tier": 3
+  },
+  {
+   "answer": "Simmonds' disease",
+   "tier": 3
+  },
+  {
+   "answer": "Kallmann syndrome",
+   "tier": 3,
+   "aliases": [
+    "Kallmann"
+   ]
+  },
+  {
+   "answer": "Laron syndrome",
+   "tier": 3
+  },
+  {
+   "answer": "Sotos syndrome",
+   "tier": 3
+  },
+  {
+   "answer": "Beckwith–Wiedemann syndrome",
+   "tier": 3,
+   "aliases": [
+    "Beckwith-Wiedemann"
+   ]
+  },
+  {
+   "answer": "Russell–Silver syndrome",
+   "tier": 3,
+   "aliases": [
+    "Silver-Russell"
+   ]
+  },
+  {
+   "answer": "Cornelia de Lange syndrome",
+   "tier": 3
+  },
+  {
+   "answer": "Smith–Magenis syndrome",
+   "tier": 3
+  },
+  {
+   "answer": "Rubinstein–Taybi syndrome",
+   "tier": 3
+  },
+  {
+   "answer": "Wiskott–Aldrich syndrome",
+   "tier": 3,
+   "aliases": [
+    "Wiskott-Aldrich"
+   ]
+  },
+  {
+   "answer": "Chediak–Higashi syndrome",
+   "tier": 3
+  },
+  {
+   "answer": "Job syndrome",
+   "tier": 3
+  },
+  {
+   "answer": "Bruton's agammaglobulinemia",
+   "tier": 3
+  },
+  {
+   "answer": "Kostmann syndrome",
+   "tier": 3
+  },
+  {
+   "answer": "Diamond–Blackfan anaemia",
+   "tier": 3,
+   "aliases": [
+    "Diamond-Blackfan"
+   ]
+  },
+  {
+   "answer": "Zika",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Named after a place, not a person. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Ebola",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Named after a place, not a person. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Marburg virus",
+   "tier": 3,
+   "aliases": [
+    "Marburg"
+   ],
+   "lenient": [
+    {
+     "line": "Named after a place, not a person. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "West Nile virus",
+   "tier": 3,
+   "aliases": [
+    "West Nile"
+   ],
+   "lenient": [
+    {
+     "line": "Named after a place, not a person. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Lassa fever",
+   "tier": 3,
+   "aliases": [
+    "Lassa"
+   ],
+   "lenient": [
+    {
+     "line": "Named after a place, not a person. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Rocky Mountain spotted fever",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Named after a place, not a person. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Coxsackie",
+   "tier": 3,
+   "aliases": [
+    "Coxsackie virus"
+   ],
+   "lenient": [
+    {
+     "line": "Named after a place, not a person. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Norwalk virus",
+   "tier": 3,
+   "aliases": [
+    "Norovirus"
+   ],
+   "lenient": [
+    {
+     "line": "Named after a place, not a person. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Hantavirus",
+   "tier": 3,
+   "aliases": [
+    "Hanta"
+   ],
+   "lenient": [
+    {
+     "line": "Named after a place, not a person. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Japanese encephalitis",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Named after a place, not a person. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Spanish flu",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Named after a place, not a person. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Bornholm disease",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Named after a place, not a person. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Q fever",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Named after a place, not a person. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Tommy John surgery",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Named after a person, if not a disease. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Salk vaccine",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Named after a person, if not a disease. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Achilles tendinitis",
+   "tier": 3,
+   "aliases": [
+    "Achilles heel",
+    "Achilles tendon"
+   ],
+   "lenient": [
+    {
+     "line": "Named after a hero, not a doctor. The deep counts the heel."
+    }
+   ]
+  },
+  {
+   "answer": "Oedipus complex",
+   "tier": 3,
+   "aliases": [
+    "Electra complex",
+    "Narcissism",
+    "Narcissistic personality disorder",
+    "Sadism",
+    "Masochism",
+    "Priapism"
+   ],
+   "lenient": [
+    {
+     "line": "Named after a figure of myth or a writer. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Munchausen by internet",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A name for a pattern, not a diagnosis. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Elephant Man disease",
+   "tier": 3,
+   "aliases": [
+    "Proteus syndrome"
+   ],
+   "lenient": [
+    {
+     "line": "Joseph Merrick had it. The deep counts the man."
+    }
+   ]
+  },
+  {
+   "answer": "Salmonella",
+   "tier": 3,
+   "aliases": [
+    "Salmonellosis"
+   ],
+   "lenient": [
+    {
+     "line": "Named after Daniel Salmon, a vet. The bacterium, but the deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Listeria",
+   "tier": 3,
+   "aliases": [
+    "Listeriosis"
+   ],
+   "lenient": [
+    {
+     "line": "Named after Joseph Lister. The deep counts the antiseptic man."
+    }
+   ]
+  },
+  {
+   "answer": "Brucellosis",
+   "tier": 3,
+   "aliases": [
+    "Brucella"
+   ],
+   "lenient": [
+    {
+     "line": "Named after David Bruce. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Pasteurella",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Named after Louis Pasteur. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Rickettsia",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Named after the person who found the bug. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Escherichia coli",
+   "tier": 3,
+   "aliases": [
+    "E coli"
+   ],
+   "lenient": [
+    {
+     "line": "Named after the person who found the bug. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Klebsiella",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Named after the person who found the bug. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Neisseria",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Named after the person who found the bug. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Shigella",
+   "tier": 3,
+   "aliases": [
+    "Shigellosis"
+   ],
+   "lenient": [
+    {
+     "line": "Named after the person who found the bug. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Yersinia",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Named after the person who found the bug. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Christmas disease",
+   "aliases": [
+    "Haemophilia B",
+    "Hemophilia B"
+   ],
+   "tier": 3,
+   "lore": "Haemophilia B, named after Stephen Christmas, the first patient described, in 1952."
+  },
+  {
+   "answer": "Tommy John injury",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Named after a pitcher whose elbow was rebuilt in 1974. An injury, not a disease. Counted."
+    }
+   ]
   }
  ],
  "traps": [

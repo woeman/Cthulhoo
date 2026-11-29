@@ -4,57 +4,57 @@ category: language
 flavor: Kia ora from across the Tasman. The deep knows Tangaroa well; they share a neighbourhood.
 rules: Any word from te reo Māori that is used in everyday New Zealand English, with or without macrons.
 ---
-1 Kia ora
-1 Haka
+1 Kia ora | Kia Ora koe
+1 Haka | Ka mate | Ka Mate haka | Kapa o Pango
 1 Kiwi
 1 Aotearoa
 1 Hāngī | Hangi
-1 Whānau | Whanau
-2 Kai
+1 Whānau | Whanau | Fanau
+2 Kai | Kai time
 2 Marae
 2 Pākehā | Pakeha
-2 Mana
+2 Mana | Mana motuhake
 2 Tapu
 2 Koha
-2 Aroha
-2 Waka
+2 Aroha | Arohanui
+2 Waka | Waka ama | Waka taua | Waka hourua
 2 Wairua
-2 Whare
+2 Whare | Whare kai
 2 Puku
 2 Ka pai
 2 Kia kaha
-2 Haere mai | Haere rā | Haere ra
-2 Mōrena | Morena
-2 Tēnā koe | Tena koe | Tēnā koutou
+2 Haere mai | Haere rā | Haere ra | Haere atu | Haere
+2 Mōrena | Morena | Ata mārie
+2 Tēnā koe | Tena koe | Tēnā koutou | Tēnā kōrua | Tēnā tātou
 2 Tangi | Tangihanga
-2 Hui
+2 Hui | Hui-hui
 2 Iwi
 2 Hapū | Hapu
-2 Tamariki
+2 Tamariki | Tamaiti
 2 Mokopuna
-2 Kaumātua | Kaumatua
-2 Tikanga
+2 Kaumātua | Kaumatua | Kuia | Koro | Koroua
+2 Tikanga | Tikanga Māori
 2 Kaitiaki | Kaitiakitanga
-2 Manaakitanga
+2 Manaakitanga | Manaaki
 2 Whakapapa
 2 Whenua
 2 Moana
 2 Maunga
-3 Awa
-3 Roto
+3 Awa | Te Awa
+3 Roto | Rotorua
 3 Puke
-3 Kūmara | Kumara
-3 Pāua | Paua
+3 Kūmara | Kumara | Kumera | Kumura
+3 Pāua | Paua | Paua shell
 3 Kina
 3 Pipi | Pipis
 3 Tuatua
-3 Tuna
-3 Kererū | Kereru
-3 Tūī | Tui
-3 Kea
+3 Tuna | Tuna heke
+3 Kererū | Kereru | Kūkupa
+3 Tūī | Tui | Tuis
+3 Kea | Keas
 3 Kākāpō | Kakapo
 3 Kākā | Kaka
-3 Pūkeko | Pukeko
+3 Pūkeko | Pukeko | Pukekoes
 3 Weka
 3 Moa
 3 Takahē | Takahe
@@ -66,18 +66,18 @@ rules: Any word from te reo Māori that is used in everyday New Zealand English,
 3 Kōwhai | Kowhai
 3 Mānuka | Manuka
 3 Harakeke | Flax
-3 Ponga
+3 Ponga | Punga
 3 Pounamu | Greenstone
-3 Moko | Tā moko | Moko kauae
+3 Moko | Tā moko | Moko kauae | Mataora
 3 Poi
-3 Taonga
+3 Taonga | Taonga tuku iho
 3 Tiki | Hei-tiki
-3 Mere
+3 Mere | Mere pounamu
 3 Taiaha
 3 Pā | Pa
-3 Wharenui
+3 Wharenui | Whare tupuna
 3 Karakia
-3 Waiata
+3 Waiata | Waiata ā-ringa
 3 Pōwhiri | Powhiri
 3 Hongi
 3 Kapa haka
@@ -87,15 +87,25 @@ rules: Any word from te reo Māori that is used in everyday New Zealand English,
 4 Taniwha
 4 Pūrākau
 4 Hīkoi | Hikoi
-4 Mahi
-4 Ako
-4 Kōrero | Korero
+4 Mahi | Mahi kai
+4 Ako | Ako Aotearoa
+4 Kōrero | Korero | Kōrerorero
 4 Ngā mihi | Nga mihi
 4 Puha
-4 Rewena | Rēwena bread
+4 Rewena | Rēwena bread | Rewena paraoa | Paraoa
 4 Tangata whenua
 4 Kaupapa
 4 Wānanga
 4 Kōhanga reo
-6 Matariki :: The Māori name for the Pleiades, whose rising in midwinter marks the Māori new year. Since 2022 it has been a public holiday in New Zealand.
+6 Matariki | Puanga :: The Māori name for the Pleiades, whose rising in midwinter marks the Māori new year. Since 2022 it has been a public holiday in New Zealand.
 x New Zealand | NZ | Maori | Māori | Language | Word :: Which word? The deep wants the kupu.
+# Widened 29 Nov 2026
+2+ Te reo / Te reo Māori / Te Reo Maori / Reo | Te Ao Māori / Te Ao Maori | Tangata Tiriti | Te Tiriti / Te Tiriti o Waitangi / Tiriti | Waitangi | Pēpi / Pepi | Mātua / Matua / Whaea / Whāea | Māmā / Mama / Pāpā / Papa / Papatūānuku | Nan / Nana | Tuakana / Teina | Tāne / Tane / Tāne Mahuta | Wāhine / Wahine / Wahine toa | Hoa / E hoa / Hoa aroha | Kei te pēhea koe / Kei te pehea koe | Kei te pai / Kei te pai ahau | Pōkarekare Ana / Pokarekare Ana | E noho rā / E noho ra | Ka kite / Ka kite anō / Ka kite ano / Kia pai tō rā | Nau mai / Nau mai haere mai | Mauri ora / Mauri | Tēnā rawa atu koe | Ngā mihi nui / Nga mihi nui / Ngā mihi mahana | Mihi / Mihimihi | Pepeha | Kia tūpato / Kia tupato | Āe / Ae / Kāo / Kao | Tino pai / Tino rangatiratanga | Rawe / Ka rawe / Mīharo / Miharo | Kōhanga / Kohanga | Kura / Kura kaupapa / Kura Kaupapa Māori | Whare kura / Wharekura | Whare wānanga | Ākonga / Akonga | Kaiako | Pukapuka | Rorohiko | Wharepaku / Whare paku | Pōrangi / Porangi | Hōhā / Hoha | Taihoa | Kia tere | Kōtiro / Kotiro | Kai moana / Kaimoana | Rourou | Kete | Kākahu / Kakahu | Korowai | Piupiu | Pari | Tīpare
+3+ Mōkihi | Wero | Karanga / Kaikaranga | Whaikōrero / Whaikorero | Paepae | Tūrangawaewae / Turangawaewae | Ahi kā / Ahi ka | Utu | Muru | Rāhui / Rahui | Noa | Tohu | Mātauranga / Matauranga | Kaupapa Māori | Whanaungatanga | Kotahitanga | Rangatiratanga | Wairuatanga | Aroha ki te tangata | Whakamā / Whakama | Whakataukī / Whakatauki | Whakairo | Raranga | Tukutuku | Kōwhaiwhai / Kowhaiwhai | Tāniko / Taniko | Pūtōrino | Kōauau | Taonga pūoro / Taonga puoro | Pūkaea | Pūtātara
+3+ Kōtuku / Kotuku | Kārearea / Karearea | Ruru | Pīwakawaka / Piwakawaka | Korimako | Hihi | Kōkako / Kokako | Tīeke / Tieke | Toroa | Kororā / Korora | Hoiho | Tawaki | Kahu | Pūteketeke / Puteketeke | Tauhou | Riroriro | Pīpīwharauroa | Pūtangitangi | Pāteke | Whio | Kakī / Kaki | Kuaka | Tara | Tōrea | Pīhoihoi | Kōparapara | Huia | Hōkioi | Kiwi pukupuku / Rowi / Tokoeka / Roroa | Kekeno | Rāpoka | Tohorā | Aihe | Pakake | Pekapeka | Wētā / Weta / Wetapunga / Wētāpunga | Ngāokeoke | Pūpūrangi | Kōura / Koura | Kōaro | Īnanga / Inanga | Kahawai | Tāmure | Hāpuku / Hapuka | Moki | Pātiki / Patiki | Mangō | Kanae | Kōkopu / Kokopu | Tuangi | Kūtai / Kutai | Pūpū | Tio | Toheroa
+3+ Kahikatea | Mataī / Matai | Miro | Tānekaha | Kawakawa | Kānuka / Kanuka | Rātā / Rata | Kōhūhū | Pūriri / Puriri | Karaka | Tītoki | Taraire | Tawa | Kohekohe | Hīnau | Māhoe | Horoeka | Tī kōuka / Ti kouka / Tī | Nīkau / Nikau | Mamaku | Wheki | Kiekie | Raupō / Raupo | Toetoe | Pīngao | Kūmarahou | Rengarenga | Kōwhai ngutu-kākā | Pikopiko | Kamokamo | Taewa | Kānga / Kanga pirau / Kānga kōpiro | Parāoa parai | Tītī | Boil-up | Umu | Kōhatu / Kohatu
+3+ Te Rā / Rā / Ra | Marama / Te Marama | Whetū / Whetu | Rangi / Ranginui | Tāwhirimātea / Tawhirimatea | Tūmatauenga / Tumatauenga / Tū | Rongo / Rongomātāne | Haumia / Haumia-tiketike | Rūaumoko / Ruaumoko | Māui / Maui / Māui-tikitiki-a-Taranga | Hine-nui-te-pō / Hine nui te po | Hinemoa | Kupe | Hawaiki / Hawaiiki | Te Ika-a-Māui / Te Ika a Maui | Te Waipounamu / Te Wai Pounamu | Rakiura | Tāmaki Makaurau / Tamaki Makaurau / Tāmaki | Te Whanganui-a-Tara / Te Whanganui a Tara | Ōtautahi / Otautahi | Ōtepoti / Otepoti | Kirikiriroa | Te Papa / Te Papa Tongarewa | Aoraki | Tongariro | Ruapehu | Ngāuruhoe | Taupō / Taupo | Waikato | Whanganui | Wai / Waimakariri / Waitematā / Waitemata
+3+ Mihi whakatau | Whakatau | Hura kōhatu | Kawe mate | Tūpāpaku | Kawa | Mahi tahi | Tangata | Takatāpui / Takatapui | Rangatahi | Pakeke | Tipuna / Tupuna / Tūpuna / Tīpuna | Atua | Patupaiarehe / Patupairehe | Ponaturi | Tipua | Ngeri | Peruperu | Haka taparahi
+3+~ Jandals / Togs / Chilly bin / Bach / Crib / Dairy / Tramping / Sweet as / Chur / Yeah nah / Hokey pokey / Pavlova / L&P / Buzzy Bee :: Kiwi English, not a Māori word. The deep counts the accent.
+3+~ All Blacks / Black Ferns / Silver Ferns / Kiwis league / Tall Blacks :: A team, not a word. The deep counts the fern.
+3+~ Aloha / Mahalo / Ohana / Talofa / Malo e lelei / Bula / Kia orana :: A word from a cousin language of the Pacific. The deep allows it.

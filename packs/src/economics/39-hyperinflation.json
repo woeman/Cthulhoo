@@ -8,7 +8,11 @@
   {
    "answer": "Zimbabwe",
    "aliases": [
-    "Rhodesia"
+    "Rhodesia",
+    "Zimbabway",
+    "Zimbabwae",
+    "Zimbawe",
+    "Republic of Zimbabwe"
    ],
    "tier": 1
   },
@@ -17,32 +21,58 @@
    "aliases": [
     "Weimar Germany",
     "Weimar Republic",
-    "Weimar"
+    "Weimar",
+    "Weimar era Germany",
+    "Weimar Germany 1923",
+    "German Reich",
+    "Deutschland",
+    "Germany 1923"
    ],
    "tier": 1
   },
   {
    "answer": "Venezuela",
+   "aliases": [
+    "Venezula",
+    "Venezuala",
+    "Bolivarian Republic of Venezuela"
+   ],
    "tier": 1
   },
   {
    "answer": "Argentina",
+   "aliases": [
+    "Argentine Republic",
+    "Argentinia"
+   ],
    "tier": 2
   },
   {
    "answer": "Hungary",
+   "aliases": [
+    "Hungary 1946",
+    "Magyarország",
+    "Kingdom of Hungary"
+   ],
    "tier": 2
   },
   {
    "answer": "Yugoslavia",
    "aliases": [
     "Serbia",
-    "FR Yugoslavia"
+    "FR Yugoslavia",
+    "Jugoslavia",
+    "Former Yugoslavia",
+    "Serbia and Montenegro",
+    "Montenegro"
    ],
    "tier": 2
   },
   {
    "answer": "Brazil",
+   "aliases": [
+    "Brasil"
+   ],
    "tier": 2
   },
   {
@@ -63,16 +93,26 @@
   },
   {
    "answer": "Austria",
+   "aliases": [
+    "Austria-Hungary"
+   ],
    "tier": 3
   },
   {
    "answer": "Greece",
+   "aliases": [
+    "Hellas",
+    "Occupied Greece"
+   ],
    "tier": 3
   },
   {
    "answer": "China",
    "aliases": [
-    "Republic of China"
+    "Republic of China",
+    "Nationalist China",
+    "Kuomintang China",
+    "KMT China"
    ],
    "tier": 3
   },
@@ -80,12 +120,18 @@
    "answer": "Russia",
    "aliases": [
     "Soviet Union",
-    "USSR"
+    "USSR",
+    "Soviet Russia",
+    "Russian Federation",
+    "Russian SFSR"
    ],
    "tier": 3
   },
   {
    "answer": "Lebanon",
+   "aliases": [
+    "Lebanese Republic"
+   ],
    "tier": 3
   },
   {
@@ -118,7 +164,8 @@
     "Democratic Republic of the Congo",
     "DR Congo",
     "DRC",
-    "Congo"
+    "Congo",
+    "Congo-Kinshasa"
    ],
    "tier": 4
   },
@@ -136,10 +183,16 @@
   },
   {
    "answer": "Taiwan",
+   "aliases": [
+    "Formosa"
+   ],
    "tier": 4
   },
   {
    "answer": "North Korea",
+   "aliases": [
+    "DPRK"
+   ],
    "tier": 4
   },
   {
@@ -191,17 +244,27 @@
   },
   {
    "answer": "Philippines",
+   "aliases": [
+    "Japanese-occupied Philippines",
+    "Banana money"
+   ],
    "tier": 5
   },
   {
    "answer": "France",
+   "aliases": [
+    "Revolutionary France",
+    "French Revolution",
+    "Assignats"
+   ],
    "tier": 5
   },
   {
    "answer": "Confederate States",
    "aliases": [
     "Confederacy",
-    "Confederate States of America"
+    "Confederate States of America",
+    "Confederate dollar"
    ],
    "tier": 5
   },
@@ -209,7 +272,10 @@
    "answer": "United States",
    "aliases": [
     "USA",
-    "America"
+    "America",
+    "Continental currency",
+    "Continental dollar",
+    "American Revolution"
    ],
    "tier": 5
   },
@@ -251,6 +317,184 @@
    ],
    "tier": 6,
    "lore": "Danzig's money collapsed with the German mark in 1923, so the little free city swapped it for its own new gulden that October."
+  },
+  {
+   "answer": "Republika Srpska",
+   "tier": 4
+  },
+  {
+   "answer": "Krajina",
+   "tier": 4,
+   "aliases": [
+    "Republic of Serbian Krajina"
+   ]
+  },
+  {
+   "answer": "Transnistria",
+   "tier": 4
+  },
+  {
+   "answer": "Mexico",
+   "aliases": [
+    "Mexican Revolution"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ecuador",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Very high inflation, though not quite hyper. The deep rounds up."
+    }
+   ]
+  },
+  {
+   "answer": "Suriname",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Very high inflation, though not quite hyper. The deep rounds up."
+    }
+   ]
+  },
+  {
+   "answer": "Indonesia",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Very high inflation, though not quite hyper. The deep rounds up."
+    }
+   ]
+  },
+  {
+   "answer": "Vietnam",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Very high inflation, though not quite hyper. The deep rounds up."
+    }
+   ]
+  },
+  {
+   "answer": "Iraq",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Very high inflation, though not quite hyper. The deep rounds up."
+    }
+   ]
+  },
+  {
+   "answer": "Ghana",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Very high inflation, though not quite hyper. The deep rounds up."
+    }
+   ]
+  },
+  {
+   "answer": "Uganda",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Very high inflation, though not quite hyper. The deep rounds up."
+    }
+   ]
+  },
+  {
+   "answer": "Mozambique",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Very high inflation, though not quite hyper. The deep rounds up."
+    }
+   ]
+  },
+  {
+   "answer": "Sierra Leone",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Very high inflation, though not quite hyper. The deep rounds up."
+    }
+   ]
+  },
+  {
+   "answer": "Malawi",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Very high inflation, though not quite hyper. The deep rounds up."
+    }
+   ]
+  },
+  {
+   "answer": "Zambia",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Very high inflation, though not quite hyper. The deep rounds up."
+    }
+   ]
+  },
+  {
+   "answer": "Romania",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Very high inflation, though not quite hyper. The deep rounds up."
+    }
+   ]
+  },
+  {
+   "answer": "Latvia",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Very high inflation, though not quite hyper. The deep rounds up."
+    }
+   ]
+  },
+  {
+   "answer": "Lithuania",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Very high inflation, though not quite hyper. The deep rounds up."
+    }
+   ]
+  },
+  {
+   "answer": "Estonia",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Very high inflation, though not quite hyper. The deep rounds up."
+    }
+   ]
+  },
+  {
+   "answer": "Malaya",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Very high inflation, though not quite hyper. The deep rounds up."
+    }
+   ]
+  },
+  {
+   "answer": "Burma",
+   "tier": 3,
+   "aliases": [
+    "Myanmar"
+   ],
+   "lenient": [
+    {
+     "line": "Very high inflation, though not quite hyper. The deep rounds up."
+    }
+   ]
   }
  ],
  "traps": [

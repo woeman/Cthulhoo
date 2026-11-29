@@ -7,18 +7,36 @@
  "answers": [
   {
    "answer": "Bang",
+   "aliases": [
+    "Bang bang"
+   ],
    "tier": 1
   },
   {
    "answer": "Boom",
+   "aliases": [
+    "Booom",
+    "Boooom",
+    "Ba-boom",
+    "Badaboom"
+   ],
    "tier": 1
   },
   {
    "answer": "Buzz",
+   "aliases": [
+    "Bzz",
+    "Bzzz",
+    "Buzzz",
+    "Buzzing"
+   ],
    "tier": 1
   },
   {
    "answer": "Splash",
+   "aliases": [
+    "Splish splash"
+   ],
    "tier": 1
   },
   {
@@ -27,38 +45,73 @@
   },
   {
    "answer": "Crash",
+   "aliases": [
+    "Crash bang wallop"
+   ],
    "tier": 1
   },
   {
    "answer": "Woof",
+   "aliases": [
+    "Woof woof",
+    "Wuff",
+    "Bow-wow",
+    "Arf",
+    "Ruff",
+    "Wof"
+   ],
    "tier": 1
   },
   {
    "answer": "Meow",
    "aliases": [
     "Miaow",
-    "Mew"
+    "Mew",
+    "Miaou",
+    "Meaow",
+    "Meeow",
+    "Miau"
    ],
    "tier": 1
   },
   {
    "answer": "Moo",
+   "aliases": [
+    "Mooo",
+    "Moooo"
+   ],
    "tier": 1
   },
   {
    "answer": "Quack",
+   "aliases": [
+    "Quack quack"
+   ],
    "tier": 1
   },
   {
    "answer": "Sizzle",
+   "aliases": [
+    "Sizzling"
+   ],
    "tier": 2
   },
   {
    "answer": "Hiss",
+   "aliases": [
+    "Hisss",
+    "Sss",
+    "Ssss"
+   ],
    "tier": 2
   },
   {
    "answer": "Click",
+   "aliases": [
+    "Clickety-click",
+    "Click-clack",
+    "Clickety-clack"
+   ],
    "tier": 2
   },
   {
@@ -69,14 +122,16 @@
    "answer": "Ding",
    "aliases": [
     "Ding dong",
-    "Dong"
+    "Dong",
+    "Dingaling"
    ],
    "tier": 2
   },
   {
    "answer": "Drip",
    "aliases": [
-    "Drip drop"
+    "Drip drop",
+    "Drip-drip"
    ],
    "tier": 2
   },
@@ -91,12 +146,16 @@
   {
    "answer": "Whoosh",
    "aliases": [
-    "Swoosh"
+    "Swoosh",
+    "Woosh"
    ],
    "tier": 2
   },
   {
    "answer": "Zoom",
+   "aliases": [
+    "Zooom"
+   ],
    "tier": 2
   },
   {
@@ -110,7 +169,9 @@
   {
    "answer": "Gulp",
    "aliases": [
-    "Glug"
+    "Glug",
+    "Gulp gulp",
+    "Glug glug"
    ],
    "tier": 2
   },
@@ -121,7 +182,8 @@
   {
    "answer": "Burp",
    "aliases": [
-    "Belch"
+    "Belch",
+    "Urp"
    ],
    "tier": 2
   },
@@ -133,7 +195,10 @@
    "answer": "Achoo",
    "aliases": [
     "Atishoo",
-    "Sneeze"
+    "Sneeze",
+    "Ah-choo",
+    "Atchoo",
+    "Kerchoo"
    ],
    "tier": 2
   },
@@ -144,7 +209,9 @@
   {
    "answer": "Snore",
    "aliases": [
-    "Zzz"
+    "Zzz",
+    "Zzzz",
+    "Zzzzz"
    ],
    "tier": 2
   },
@@ -152,14 +219,16 @@
    "answer": "Tick",
    "aliases": [
     "Tock",
-    "Tick-tock"
+    "Tick-tock",
+    "Tic toc"
    ],
    "tier": 2
   },
   {
    "answer": "Knock",
    "aliases": [
-    "Knock knock"
+    "Knock knock",
+    "Rat-tat"
    ],
    "tier": 2
   },
@@ -169,18 +238,34 @@
   },
   {
    "answer": "Beep",
+   "aliases": [
+    "Beep beep"
+   ],
    "tier": 2
   },
   {
    "answer": "Honk",
+   "aliases": [
+    "Honk honk"
+   ],
    "tier": 2
   },
   {
    "answer": "Toot",
+   "aliases": [
+    "Toot toot"
+   ],
    "tier": 2
   },
   {
    "answer": "Vroom",
+   "aliases": [
+    "Vroom vroom",
+    "Vrrroom",
+    "Brrm",
+    "Brum brum",
+    "Brmm"
+   ],
    "tier": 2
   },
   {
@@ -241,14 +326,25 @@
   },
   {
    "answer": "Oink",
+   "aliases": [
+    "Oink oink"
+   ],
    "tier": 3
   },
   {
    "answer": "Baa",
+   "aliases": [
+    "Baaa",
+    "Baa baa",
+    "Maa"
+   ],
    "tier": 3
   },
   {
    "answer": "Neigh",
+   "aliases": [
+    "Neeeigh"
+   ],
    "tier": 3
   },
   {
@@ -257,13 +353,19 @@
   },
   {
    "answer": "Cock-a-doodle-doo",
+   "aliases": [
+    "Cock-a-doodle-do",
+    "Kukuriku"
+   ],
    "tier": 3
   },
   {
    "answer": "Tweet",
    "aliases": [
     "Cheep",
-    "Chirp"
+    "Chirp",
+    "Tweet tweet",
+    "Cheep cheep"
    ],
    "tier": 3
   },
@@ -271,14 +373,17 @@
    "answer": "Hoot",
    "aliases": [
     "Twit-twoo",
-    "Tu-whit tu-whoo"
+    "Tu-whit tu-whoo",
+    "Tu-whit tu-who",
+    "Hoo hoo"
    ],
    "tier": 3
   },
   {
    "answer": "Ribbit",
    "aliases": [
-    "Croak"
+    "Croak",
+    "Ribbet"
    ],
    "tier": 3
   },
@@ -313,7 +418,8 @@
   {
    "answer": "Yap",
    "aliases": [
-    "Yelp"
+    "Yelp",
+    "Yip"
    ],
    "tier": 3
   },
@@ -350,6 +456,10 @@
   },
   {
    "answer": "Kaboom",
+   "aliases": [
+    "Kablooey",
+    "Kablam"
+   ],
    "tier": 3
   },
   {
@@ -406,7 +516,8 @@
   {
    "answer": "Jingle",
    "aliases": [
-    "Jangle"
+    "Jangle",
+    "Jingle jangle"
    ],
    "tier": 3
   },
@@ -425,7 +536,8 @@
   {
    "answer": "Whirr",
    "aliases": [
-    "Whir"
+    "Whir",
+    "Whirring"
    ],
    "tier": 3
   },
@@ -460,14 +572,17 @@
   {
    "answer": "Ka-ching",
    "aliases": [
-    "Cha-ching"
+    "Cha-ching",
+    "Ching-ching",
+    "Kerching"
    ],
    "tier": 3
   },
   {
    "answer": "Plink",
    "aliases": [
-    "Plonk"
+    "Plonk",
+    "Plink plonk"
    ],
    "tier": 3
   },
@@ -514,7 +629,8 @@
    "answer": "Shush",
    "aliases": [
     "Shh",
-    "Hush"
+    "Hush",
+    "Shhh"
    ],
    "tier": 3
   },
@@ -566,6 +682,632 @@
    "answer": "Susurrus",
    "tier": 6,
    "lore": "A soft whispering or rustling sound, from the Latin for hum. Poets love it for the wind in leaves, or the sea on sand."
+  },
+  {
+   "answer": "Bleat",
+   "tier": 4
+  },
+  {
+   "answer": "Whinny",
+   "tier": 4
+  },
+  {
+   "answer": "Bonk",
+   "tier": 4
+  },
+  {
+   "answer": "Boink",
+   "tier": 4
+  },
+  {
+   "answer": "Clonk",
+   "tier": 4
+  },
+  {
+   "answer": "Donk",
+   "tier": 4
+  },
+  {
+   "answer": "Thonk",
+   "tier": 4
+  },
+  {
+   "answer": "Whump",
+   "tier": 4
+  },
+  {
+   "answer": "Whomp",
+   "tier": 4
+  },
+  {
+   "answer": "Womp womp",
+   "tier": 4
+  },
+  {
+   "answer": "Flump",
+   "tier": 4
+  },
+  {
+   "answer": "Kersplat",
+   "tier": 4,
+   "aliases": [
+    "Kersplash",
+    "Kersplosh"
+   ]
+  },
+  {
+   "answer": "Kerthunk",
+   "tier": 4
+  },
+  {
+   "answer": "Kerflop",
+   "tier": 4
+  },
+  {
+   "answer": "Crack",
+   "tier": 4
+  },
+  {
+   "answer": "Creak",
+   "tier": 4
+  },
+  {
+   "answer": "Squish",
+   "tier": 4
+  },
+  {
+   "answer": "Squash",
+   "tier": 4
+  },
+  {
+   "answer": "Squidge",
+   "tier": 4
+  },
+  {
+   "answer": "Squirt",
+   "tier": 4
+  },
+  {
+   "answer": "Spurt",
+   "tier": 4
+  },
+  {
+   "answer": "Spritz",
+   "tier": 4
+  },
+  {
+   "answer": "Gloop",
+   "tier": 4
+  },
+  {
+   "answer": "Slosh",
+   "tier": 4
+  },
+  {
+   "answer": "Swash",
+   "tier": 4
+  },
+  {
+   "answer": "Fwoosh",
+   "tier": 4
+  },
+  {
+   "answer": "Phew",
+   "tier": 4,
+   "aliases": [
+    "Whew"
+   ]
+  },
+  {
+   "answer": "Pfft",
+   "tier": 4,
+   "aliases": [
+    "Pff"
+   ]
+  },
+  {
+   "answer": "Tsk",
+   "tier": 4,
+   "aliases": [
+    "Tsk tsk",
+    "Tut tut"
+   ]
+  },
+  {
+   "answer": "Psst",
+   "tier": 4
+  },
+  {
+   "answer": "Hmm",
+   "tier": 4,
+   "aliases": [
+    "Hmmm"
+   ]
+  },
+  {
+   "answer": "Mmm",
+   "tier": 4,
+   "aliases": [
+    "Yum",
+    "Yum yum",
+    "Nom nom"
+   ]
+  },
+  {
+   "answer": "Ow",
+   "tier": 4,
+   "aliases": [
+    "Ouch"
+   ]
+  },
+  {
+   "answer": "Oof",
+   "tier": 4
+  },
+  {
+   "answer": "Boo hoo",
+   "tier": 4
+  },
+  {
+   "answer": "Wah",
+   "tier": 4,
+   "aliases": [
+    "Waah"
+   ]
+  },
+  {
+   "answer": "Ha ha",
+   "tier": 4,
+   "aliases": [
+    "Hahaha"
+   ]
+  },
+  {
+   "answer": "Hee hee",
+   "tier": 4,
+   "aliases": [
+    "Tee hee"
+   ]
+  },
+  {
+   "answer": "Ho ho ho",
+   "tier": 4
+  },
+  {
+   "answer": "Hic",
+   "tier": 4
+  },
+  {
+   "answer": "Sniffle",
+   "tier": 4
+  },
+  {
+   "answer": "Snort",
+   "tier": 4
+  },
+  {
+   "answer": "Snuffle",
+   "tier": 4
+  },
+  {
+   "answer": "Wheeze",
+   "tier": 4
+  },
+  {
+   "answer": "Huff",
+   "tier": 4,
+   "aliases": [
+    "Huff and puff"
+   ]
+  },
+  {
+   "answer": "Puff",
+   "tier": 4
+  },
+  {
+   "answer": "Gasp",
+   "tier": 4
+  },
+  {
+   "answer": "Groan",
+   "tier": 4
+  },
+  {
+   "answer": "Moan",
+   "tier": 4
+  },
+  {
+   "answer": "Sigh",
+   "tier": 4
+  },
+  {
+   "answer": "Whine",
+   "tier": 4
+  },
+  {
+   "answer": "Yowl",
+   "tier": 4
+  },
+  {
+   "answer": "Caterwaul",
+   "tier": 4
+  },
+  {
+   "answer": "Mewl",
+   "tier": 4
+  },
+  {
+   "answer": "Bray",
+   "tier": 4,
+   "aliases": [
+    "Hee-haw"
+   ]
+  },
+  {
+   "answer": "Bellow",
+   "tier": 4
+  },
+  {
+   "answer": "Gobble",
+   "tier": 4,
+   "aliases": [
+    "Gobble gobble"
+   ]
+  },
+  {
+   "answer": "Cackle",
+   "tier": 4
+  },
+  {
+   "answer": "Chirrup",
+   "tier": 4
+  },
+  {
+   "answer": "Trill",
+   "tier": 4
+  },
+  {
+   "answer": "Warble",
+   "tier": 4
+  },
+  {
+   "answer": "Twitter",
+   "tier": 4
+  },
+  {
+   "answer": "Chitter",
+   "tier": 4
+  },
+  {
+   "answer": "Chatter",
+   "tier": 4
+  },
+  {
+   "answer": "Cuckoo",
+   "tier": 4,
+   "aliases": [
+    "Coo coo"
+   ]
+  },
+  {
+   "answer": "Peep",
+   "tier": 4
+  },
+  {
+   "answer": "Squeal",
+   "tier": 4
+  },
+  {
+   "answer": "Snarl",
+   "tier": 4
+  },
+  {
+   "answer": "Ululate",
+   "tier": 4
+  },
+  {
+   "answer": "Rattle",
+   "tier": 4
+  },
+  {
+   "answer": "Clack",
+   "tier": 4,
+   "aliases": [
+    "Clackety-clack"
+   ]
+  },
+  {
+   "answer": "Clink",
+   "tier": 4,
+   "aliases": [
+    "Chink",
+    "Tink"
+   ]
+  },
+  {
+   "answer": "Bong",
+   "tier": 4
+  },
+  {
+   "answer": "Gong",
+   "tier": 4
+  },
+  {
+   "answer": "Ting",
+   "tier": 4,
+   "aliases": [
+    "Ting-a-ling"
+   ]
+  },
+  {
+   "answer": "Brring",
+   "tier": 4,
+   "aliases": [
+    "Ring ring"
+   ]
+  },
+  {
+   "answer": "Bzzt",
+   "tier": 4,
+   "aliases": [
+    "Zzzt"
+   ]
+  },
+  {
+   "answer": "Snap crackle pop",
+   "tier": 4,
+   "aliases": [
+    "Snap, crackle and pop"
+   ]
+  },
+  {
+   "answer": "Fizzle",
+   "tier": 4
+  },
+  {
+   "answer": "Sputter",
+   "tier": 4
+  },
+  {
+   "answer": "Splutter",
+   "tier": 4
+  },
+  {
+   "answer": "Thrum",
+   "tier": 4
+  },
+  {
+   "answer": "Drone",
+   "tier": 4
+  },
+  {
+   "answer": "Grumble",
+   "tier": 4
+  },
+  {
+   "answer": "Burble",
+   "tier": 4
+  },
+  {
+   "answer": "Babble",
+   "tier": 4
+  },
+  {
+   "answer": "Bubble",
+   "tier": 4
+  },
+  {
+   "answer": "Blah blah",
+   "tier": 4,
+   "aliases": [
+    "Blah"
+   ]
+  },
+  {
+   "answer": "Yada yada",
+   "tier": 4
+  },
+  {
+   "answer": "Jabber",
+   "tier": 4
+  },
+  {
+   "answer": "Gibber",
+   "tier": 4
+  },
+  {
+   "answer": "Mutter",
+   "tier": 4
+  },
+  {
+   "answer": "Natter",
+   "tier": 4
+  },
+  {
+   "answer": "Prattle",
+   "tier": 4
+  },
+  {
+   "answer": "Twaddle",
+   "tier": 4
+  },
+  {
+   "answer": "Plunk",
+   "tier": 4
+  },
+  {
+   "answer": "Strum",
+   "tier": 4
+  },
+  {
+   "answer": "Sproing",
+   "tier": 4
+  },
+  {
+   "answer": "Doink",
+   "tier": 4
+  },
+  {
+   "answer": "Whizz",
+   "tier": 4,
+   "aliases": [
+    "Whiz"
+   ]
+  },
+  {
+   "answer": "Whizz-bang",
+   "tier": 4
+  },
+  {
+   "answer": "Thwip",
+   "tier": 4
+  },
+  {
+   "answer": "Shing",
+   "tier": 4
+  },
+  {
+   "answer": "Swoop",
+   "tier": 4
+  },
+  {
+   "answer": "Whip-crack",
+   "tier": 4
+  },
+  {
+   "answer": "Smash",
+   "tier": 4
+  },
+  {
+   "answer": "Shatter",
+   "tier": 4
+  },
+  {
+   "answer": "Gnash",
+   "tier": 4
+  },
+  {
+   "answer": "Smooch",
+   "tier": 4
+  },
+  {
+   "answer": "Tap",
+   "tier": 4,
+   "aliases": [
+    "Tap tap"
+   ]
+  },
+  {
+   "answer": "Rap",
+   "tier": 4
+  },
+  {
+   "answer": "Clomp",
+   "tier": 4
+  },
+  {
+   "answer": "Stomp",
+   "tier": 4
+  },
+  {
+   "answer": "Tromp",
+   "tier": 4
+  },
+  {
+   "answer": "Patter",
+   "tier": 4
+  },
+  {
+   "answer": "Plip",
+   "tier": 4
+  },
+  {
+   "answer": "Trickle",
+   "tier": 4
+  },
+  {
+   "answer": "Gush",
+   "tier": 4
+  },
+  {
+   "answer": "Blam",
+   "tier": 4,
+   "aliases": [
+    "Blammo"
+   ]
+  },
+  {
+   "answer": "Pew pew",
+   "tier": 4,
+   "aliases": [
+    "Pew"
+   ]
+  },
+  {
+   "answer": "Brrrt",
+   "tier": 4,
+   "aliases": [
+    "Brrt"
+   ]
+  },
+  {
+   "answer": "Chugga chugga",
+   "tier": 4,
+   "aliases": [
+    "Chug chug",
+    "Chuff chuff",
+    "Chug"
+   ]
+  },
+  {
+   "answer": "Clippety-clop",
+   "tier": 4
+  },
+  {
+   "answer": "Nee-naw",
+   "tier": 4
+  },
+  {
+   "answer": "Wee-woo",
+   "tier": 4
+  },
+  {
+   "answer": "Parp",
+   "tier": 4
+  },
+  {
+   "answer": "Fart",
+   "tier": 4
+  },
+  {
+   "answer": "Raspberry",
+   "tier": 4,
+   "aliases": [
+    "Blbbbt"
+   ]
+  },
+  {
+   "answer": "Mm-hmm",
+   "tier": 4,
+   "aliases": [
+    "Uh-huh"
+   ]
+  },
+  {
+   "answer": "Er",
+   "tier": 4,
+   "aliases": [
+    "Um",
+    "Erm"
+   ]
+  },
+  {
+   "answer": "Bash",
+   "tier": 4
+  },
+  {
+   "answer": "Ker-pow",
+   "tier": 4
   }
  ],
  "traps": [

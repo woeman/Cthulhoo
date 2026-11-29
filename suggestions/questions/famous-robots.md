@@ -6,7 +6,7 @@ Rules: Any named robot, android, cyborg or AI with a body, from film, TV, books,
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (215 answers)
+## Accepted now (299 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -15,8 +15,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - R2-D2 — R2 | Artoo | Artoo-Detoo
 - C-3PO — 3PO | Threepio | See-Threepio | C3P0
 - WALL-E
-- Terminator — T-800 | T-1000 | Arnie | Model 101 | T-X
-- Optimus Prime — Optimus | Optimus Prime Transformer
+- Terminator — T-800 | T-1000 | Arnie | Model 101 | T-X | Arnie Terminator
+- Optimus Prime — Optimus | Optimus Prime Transformer | Orion Pax
 - Bender — Bender Rodriguez | Bender Bending Rodriguez
 - Robocop — Alex Murphy
 
@@ -26,10 +26,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bumblebee
 - Megatron
 - BB-8
-- K-2SO — K2
+- K-2SO — K2 | Kay-Tuesso
 - HAL 9000 — HAL
 - Baymax
-- Johnny 5 — Johnny Five | Number 5 | No 5 | Short Circuit robot
+- Johnny 5 — Johnny Five | Number 5 | No 5 | Short Circuit robot | Number Five
 - Robby the Robot — Robby | Robbie the Robot
 - Marvin — Marvin the Paranoid Android | Paranoid Android
 - Dalek — Daleks
@@ -49,7 +49,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ultron
 - Vision
 - Mechagodzilla
-- Astro Boy — Mighty Atom | Tetsuwan Atom
+- Astro Boy — Mighty Atom | Tetsuwan Atom | Atom Boy
 - Doraemon
 - Mega Man — Rockman
 - GLaDOS
@@ -58,12 +58,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Asimo
 - Sophia — Sophia the robot
 - Atlas
-- Spot — Spot the robot dog
+- Spot — Spot the robot dog | Boston Dynamics Spot
 - BigDog
 - Roomba — Robot vacuum
-- Mars rover — Curiosity | Perseverance | Opportunity | Spirit | Sojourner | Lunokhod | Rover
+- Mars rover — Curiosity | Perseverance | Opportunity | Spirit | Sojourner | Lunokhod | Rover | Curiosity rover | Perseverance rover | Spirit rover | Opportunity rover
 - Aibo — Sony Aibo
-- Twiki — Dr Theopolis
+- Twiki — Dr Theopolis | Tweaky
 - Robot — Robot B-9 | B-9 | Danger Will Robinson | Lost in Space robot
 - Kryten — Kryten 2X4B-523P
 - Metal Mickey
@@ -77,7 +77,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mazinger Z — Mazinger
 - Gundam — RX-78-2 | Mobile Suit Gundam
 - Voltron
-- Mr Roboto — Mister Roboto | Domo arigato
+- Mr Roboto — Mister Roboto | Domo arigato | Domo arigato Mr Roboto
 - M3GAN — Megan
 - Chappie
 - Mother — MU-TH-UR 6000 | Muthur
@@ -85,7 +85,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tesla Optimus — Tesla Bot | Optimus humanoid
 - Shakey — Shakey the robot
 - Unimate
-- Deep Blue
+- Deep Blue — IBM Deep Blue
 - Watson
 - AlphaGo
 
@@ -104,9 +104,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ratchet
 - Shockwave
 - Arcee
-- Jetfire
+- Jetfire — Skyfire
 - Wheeljack
-- Hot Rod
+- Hot Rod — Rodimus
 - Rodimus Prime
 - Unicron
 - Robotboy
@@ -137,7 +137,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Huyang
 - BD-1
 - Droideka
-- Battle droid — Super battle droid
+- Battle droid — Super battle droid | B1 battle droid
 - General Grievous — Grievous
 - EDI
 - Legion
@@ -183,7 +183,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Robotica
 - Gigantor — Tetsujin 28
 - Getter Robo
-- Eva — Evangelion | Unit-01
+- Eva — Evangelion | Unit-01 | Eva Unit-01 | EVA-01
 - Mobile Police Patlabor — Patlabor
 - Major Kusanagi — Motoko Kusanagi
 - Tachikoma
@@ -231,6 +231,93 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rosalind Franklin rover
 - Yutu
 - Zhurong
+
+### Tier 4: obscure (84)
+
+- Bulkhead
+- Ultra Magnus
+- Galvatron
+- Devastator
+- Sideswipe
+- Sunstreaker
+- Prowl
+- Blaster
+- Cliffjumper
+- Mirage
+- Hound
+- Perceptor
+- Omega Supreme
+- Metroplex
+- Dinobots
+- Swoop
+- Slag
+- Sludge
+- Snarl
+- Optimus Primal
+- Rhinox
+- Decepticon — Decepticons
+- Autobot — Autobots
+- Zords — Megazord
+- Alpha 5
+- Voltes V
+- Gurren Lagann
+- Metal Sonic
+- E-123 Omega
+- Mettaton
+- P-Body
+- Wheatley
+- HK-47
+- 2-1B
+- Gonk droid — GNK droid | Gonk
+- Mouse droid
+- Probe droid
+- R5-D4
+- Cylon Centurion
+- Lore
+- B-4
+- Talkie Toaster
+- Hymie
+- XJ-9 — Jenny Wakeman | My Life as a Teenage Robot
+- Clank
+- Mr Handy — Codsworth
+- Liberty Prime
+- Protectron
+- Assaultron
+- Nick Valentine
+- 2B — YoRHa 2B
+- 9S
+- Rodney Copperbottom
+- Fender
+- Bigweld
+- Dum-E
+- JARVIS
+- FRIDAY
+- Iron Legion
+- Jaeger — Gipsy Danger
+- Striker Eureka
+- Cherno Alpha
+- Sergeant Bash
+- Refbot
+- Paro
+- Furby
+- Robosapien
+- Big Trak
+- Omnibot
+- Da Vinci surgical robot — Da Vinci
+- Grey Walter's tortoise — Elsie
+- Karakuri
+- Maillardet's automaton
+- Coppelia
+- Olimpia
+- The Steam Man of the Prairies
+- Adam Link
+- R. Daneel Olivaw — Daneel Olivaw
+- R. Giskard
+- Andrew Martin — Bicentennial Man
+- Speedy
+- Cutie — QT-1
+- Klara
+- Murderbot
 
 ### Tier 6: rare jackpots (2)
 

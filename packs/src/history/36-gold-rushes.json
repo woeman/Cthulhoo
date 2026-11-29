@@ -10,7 +10,12 @@
    "tier": 1,
    "aliases": [
     "California Gold Rush",
-    "Californian gold rush"
+    "Californian gold rush",
+    "Califonia",
+    "Calfornia",
+    "Californa",
+    "California gold rush 1849",
+    "1848"
    ]
   },
   {
@@ -36,7 +41,11 @@
    "answer": "Victoria",
    "tier": 1,
    "aliases": [
-    "Victorian gold rush"
+    "Victorian gold rush",
+    "Ballaarat",
+    "Ballerat",
+    "1851",
+    "Sovereign Hill"
    ]
   },
   {
@@ -64,7 +73,14 @@
    "answer": "Klondike",
    "tier": 1,
    "aliases": [
-    "Klondike Gold Rush"
+    "Klondike Gold Rush",
+    "Klondyke",
+    "Klondike gold rush 1896",
+    "1896",
+    "1897",
+    "1898",
+    "Chilkoot Pass",
+    "Skagway"
    ]
   },
   {
@@ -88,7 +104,12 @@
    "aliases": [
     "Kalgoorlie gold rush",
     "Western Australian gold rush",
-    "WA gold rush"
+    "WA gold rush",
+    "Kalgoorli",
+    "Kalgorlie",
+    "Kalgoolie",
+    "Super Pit",
+    "1893"
    ]
   },
   {
@@ -142,7 +163,12 @@
    "answer": "Witwatersrand",
    "tier": 2,
    "aliases": [
-    "Witwatersrand Gold Rush"
+    "Witwatersrand Gold Rush",
+    "Witswatersrand",
+    "Witwatersrandt",
+    "South Africa",
+    "South African gold rush",
+    "1886"
    ]
   },
   {
@@ -170,7 +196,9 @@
    "tier": 2,
    "aliases": [
     "Otago Gold Rush",
-    "Central Otago"
+    "Central Otago",
+    "Otago goldfields",
+    "1861"
    ]
   },
   {
@@ -262,7 +290,8 @@
    "aliases": [
     "Black Hills Gold Rush",
     "Deadwood",
-    "Dakota gold rush"
+    "Dakota gold rush",
+    "Homestake"
    ],
    "tier": 2
   },
@@ -301,7 +330,10 @@
   },
   {
    "answer": "Alaska",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Alaskan gold rush"
+   ]
   },
   {
    "answer": "Nome",
@@ -475,7 +507,9 @@
    "answer": "Australian gold rush",
    "tier": 2,
    "aliases": [
-    "Australian gold rushes"
+    "Australian gold rushes",
+    "Australia",
+    "Aussie gold rush"
    ]
   },
   {
@@ -1129,6 +1163,393 @@
    ],
    "tier": 6,
    "lore": "In 1869 two Cornish miners at Moliagul, Victoria, dug up the Welcome Stranger, the largest alluvial gold nugget ever found: 72 kg of gold, just 3 cm underground."
+  },
+  {
+   "answer": "New Zealand gold rush",
+   "tier": 4,
+   "aliases": [
+    "NZ gold rush"
+   ]
+  },
+  {
+   "answer": "Canadian gold rush",
+   "tier": 4,
+   "aliases": [
+    "Canada"
+   ]
+  },
+  {
+   "answer": "Madre de Dios",
+   "tier": 4
+  },
+  {
+   "answer": "Mount Kare",
+   "tier": 4
+  },
+  {
+   "answer": "Porgera",
+   "tier": 4
+  },
+  {
+   "answer": "Wau",
+   "tier": 4,
+   "aliases": [
+    "Bulolo",
+    "Edie Creek"
+   ]
+  },
+  {
+   "answer": "Jebel Amer",
+   "tier": 4
+  },
+  {
+   "answer": "Las Claritas",
+   "tier": 4
+  },
+  {
+   "answer": "Kalimantan gold rush",
+   "tier": 4
+  },
+  {
+   "answer": "Nevada City",
+   "tier": 4
+  },
+  {
+   "answer": "Grass Valley",
+   "tier": 4
+  },
+  {
+   "answer": "Placerville",
+   "tier": 4,
+   "aliases": [
+    "Hangtown"
+   ]
+  },
+  {
+   "answer": "Coloma",
+   "tier": 4
+  },
+  {
+   "answer": "Mother Lode",
+   "tier": 4
+  },
+  {
+   "answer": "Rich Bar",
+   "tier": 4
+  },
+  {
+   "answer": "Weaverville",
+   "tier": 4
+  },
+  {
+   "answer": "Jacksonville Oregon",
+   "tier": 4
+  },
+  {
+   "answer": "Oregon gold rush",
+   "tier": 4
+  },
+  {
+   "answer": "Arizona gold rush",
+   "tier": 4,
+   "aliases": [
+    "Wickenburg"
+   ]
+  },
+  {
+   "answer": "Lynx Creek",
+   "tier": 4
+  },
+  {
+   "answer": "Randsburg",
+   "tier": 4
+  },
+  {
+   "answer": "Holcomb Valley",
+   "tier": 4
+  },
+  {
+   "answer": "Gold Hill",
+   "tier": 4
+  },
+  {
+   "answer": "Central City",
+   "tier": 4,
+   "aliases": [
+    "Gregory Gulch"
+   ]
+  },
+  {
+   "answer": "Breckenridge",
+   "tier": 4
+  },
+  {
+   "answer": "Fairplay",
+   "tier": 4
+  },
+  {
+   "answer": "Telluride",
+   "tier": 4
+  },
+  {
+   "answer": "Creede",
+   "tier": 4
+  },
+  {
+   "answer": "Ouray",
+   "tier": 4
+  },
+  {
+   "answer": "Silverton",
+   "tier": 4
+  },
+  {
+   "answer": "Ruby",
+   "tier": 4,
+   "aliases": [
+    "Iditarod"
+   ]
+  },
+  {
+   "answer": "Cariboo Road",
+   "tier": 4
+  },
+  {
+   "answer": "Rossland",
+   "tier": 4
+  },
+  {
+   "answer": "Nelson BC",
+   "tier": 4
+  },
+  {
+   "answer": "Yellowknife",
+   "tier": 4
+  },
+  {
+   "answer": "Hollinger",
+   "tier": 4
+  },
+  {
+   "answer": "Abitibi",
+   "tier": 4
+  },
+  {
+   "answer": "Val-d'Or",
+   "tier": 4
+  },
+  {
+   "answer": "Nova Scotia gold rush",
+   "tier": 4
+  },
+  {
+   "answer": "Gwynfynydd",
+   "tier": 4
+  },
+  {
+   "answer": "Leadhills",
+   "tier": 4,
+   "aliases": [
+    "Wanlockhead"
+   ]
+  },
+  {
+   "answer": "Croydon gold rush",
+   "tier": 4
+  },
+  {
+   "answer": "Hodgkinson",
+   "tier": 4,
+   "aliases": [
+    "Hodgkinson River"
+   ]
+  },
+  {
+   "answer": "Etheridge",
+   "tier": 4
+  },
+  {
+   "answer": "Ravenswood",
+   "tier": 4
+  },
+  {
+   "answer": "Clermont",
+   "tier": 4
+  },
+  {
+   "answer": "Cape River",
+   "tier": 4
+  },
+  {
+   "answer": "Gilberton",
+   "tier": 4
+  },
+  {
+   "answer": "Coen",
+   "tier": 4
+  },
+  {
+   "answer": "Palmer goldfield",
+   "tier": 4
+  },
+  {
+   "answer": "Lucknow",
+   "tier": 4
+  },
+  {
+   "answer": "Braidwood",
+   "tier": 4
+  },
+  {
+   "answer": "Majors Creek",
+   "tier": 4
+  },
+  {
+   "answer": "Captains Flat",
+   "tier": 4
+  },
+  {
+   "answer": "Mount McDonald",
+   "tier": 4
+  },
+  {
+   "answer": "Tuena",
+   "tier": 4
+  },
+  {
+   "answer": "Trunkey Creek",
+   "tier": 4
+  },
+  {
+   "answer": "Rockley",
+   "tier": 4
+  },
+  {
+   "answer": "Ironbarks",
+   "tier": 4,
+   "aliases": [
+    "Stuart Town"
+   ]
+  },
+  {
+   "answer": "Rheola",
+   "tier": 4
+  },
+  {
+   "answer": "Wedderburn",
+   "tier": 4
+  },
+  {
+   "answer": "Tarnagulla",
+   "tier": 4
+  },
+  {
+   "answer": "Kingower",
+   "tier": 4
+  },
+  {
+   "answer": "Bealiba",
+   "tier": 4
+  },
+  {
+   "answer": "Smythesdale",
+   "tier": 4
+  },
+  {
+   "answer": "Steiglitz",
+   "tier": 4
+  },
+  {
+   "answer": "Anakie",
+   "tier": 4
+  },
+  {
+   "answer": "Woods Point",
+   "tier": 4
+  },
+  {
+   "answer": "Jamieson",
+   "tier": 4
+  },
+  {
+   "answer": "Harrietville",
+   "tier": 4
+  },
+  {
+   "answer": "Yackandandah",
+   "tier": 4
+  },
+  {
+   "answer": "Wahgunyah",
+   "tier": 4
+  },
+  {
+   "answer": "Eldorado Victoria",
+   "tier": 4
+  },
+  {
+   "answer": "Crooked River",
+   "tier": 4
+  },
+  {
+   "answer": "Dargo",
+   "tier": 4
+  },
+  {
+   "answer": "Mount Wills",
+   "tier": 4
+  },
+  {
+   "answer": "Bendoc",
+   "tier": 4
+  },
+  {
+   "answer": "Nerrigundah",
+   "tier": 4
+  },
+  {
+   "answer": "Mogo",
+   "tier": 4
+  },
+  {
+   "answer": "Cromwell",
+   "tier": 4
+  },
+  {
+   "answer": "Bannockburn",
+   "tier": 4
+  },
+  {
+   "answer": "Kawarau",
+   "tier": 4
+  },
+  {
+   "answer": "Cardrona",
+   "tier": 4
+  },
+  {
+   "answer": "Arrow River",
+   "tier": 4
+  },
+  {
+   "answer": "Shotover River",
+   "tier": 4
+  },
+  {
+   "answer": "Waipu",
+   "tier": 4
+  },
+  {
+   "answer": "Greymouth",
+   "tier": 4
+  },
+  {
+   "answer": "Waiuta",
+   "tier": 4
+  },
+  {
+   "answer": "Karangahake Gorge",
+   "tier": 4
   }
  ],
  "traps": [

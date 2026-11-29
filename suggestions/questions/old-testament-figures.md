@@ -6,7 +6,7 @@ Rules: Any person named in the Old Testament or Hebrew Bible, by any common Engl
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (134 answers)
+## Accepted now (331 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -14,34 +14,34 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Adam
 - Eve
-- Noah
-- Moses
-- Abraham — Abram
-- David — King David
-- Goliath
+- Noah — Noach | Nuh | Noe
+- Moses — Moshe | Mosheh | Musa | Moises
+- Abraham — Abram | Avraham | Ibrahim | Father Abraham
+- David — King David | Dawid | Dovid
+- Goliath — Goliath of Gath | Goliah
 
 ### Tier 2: common (34)
 
-- Solomon — King Solomon
-- Jonah
-- Samson
-- Delilah
+- Solomon — King Solomon | Shlomo | Sulaiman | Salomon
+- Jonah — Jonas | Yonah | Yunus
+- Samson — Shimshon
+- Delilah — Dalila
 - Cain
 - Abel
-- Isaac
-- Jacob — Israel
-- Joseph
+- Isaac — Yitzhak | Itzhak | Ishaq | Isaak
+- Jacob — Israel | Yaakov | Yakov
+- Joseph — Yosef | Yusuf
 - Daniel
-- Esther — Queen Esther
+- Esther — Queen Esther | Hadassah
 - Ruth
 - Job
-- Elijah
-- Isaiah
-- Jeremiah
-- Ezekiel
-- Methuselah
-- Sarah — Sarai
-- Rebecca — Rebekah
+- Elijah — Elias | Eliyahu | Ilyas
+- Isaiah — Isaias | Yeshayahu
+- Jeremiah — Jeremias | Yirmiyahu
+- Ezekiel — Ezechiel
+- Methuselah — Methusaleh | Methusela | Metushelach
+- Sarah — Sarai | Sara
+- Rebecca — Rebekah | Rivka | Rivkah
 - Rachel
 - Leah
 - Aaron
@@ -61,7 +61,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Ahab — King Ahab
 - Elisha
-- Nebuchadnezzar
+- Nebuchadnezzar — Nebuchadrezzar | Nebuchadnezzer
 - Belshazzar
 - Shadrach
 - Meshach
@@ -78,7 +78,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ham
 - Japheth
 - Nimrod
-- Melchizedek
+- Melchizedek — Melchisedech | Melchizedeck
 - Benjamin
 - Judah
 - Reuben
@@ -115,7 +115,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Nehemiah
 - Mordecai
 - Haman
-- Ahasuerus — Xerxes
+- Ahasuerus — Xerxes | King Xerxes
 - Cyrus — Cyrus the Great
 - Darius
 - Hosea
@@ -125,7 +125,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Micah
 - Nahum
 
-### Tier 4: obscure (27)
+### Tier 4: obscure (224)
 
 - Habakkuk
 - Zephaniah
@@ -140,7 +140,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Othniel
 - Achan
 - Korah
-- Zipporah
+- Zipporah — Sepphora
 - Jethro
 - Phinehas
 - Naaman
@@ -154,6 +154,203 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Judith
 - Satan — Lucifer
 - God — Yahweh | Jehovah | The Lord
+- Adah
+- Zillah
+- Tubal-cain
+- Jubal
+- Jabal
+- Naamah
+- Enosh — Enos
+- Kenan — Cainan
+- Mahalalel
+- Jared
+- Canaan
+- Cush
+- Mizraim
+- Asshur
+- Arphaxad
+- Eber
+- Peleg
+- Terah
+- Nahor
+- Haran
+- Milcah
+- Keturah
+- Bethuel
+- Laban
+- Eliezer
+- Abimelech
+- Ephraim
+- Bilhah
+- Zilpah
+- Shechem
+- Hamor
+- Onan
+- Perez
+- Zerah
+- Asenath
+- Jochebed
+- Amram
+- Shiphrah
+- Puah
+- Nadab
+- Abihu
+- Eleazar
+- Ithamar
+- Hur
+- Bezalel
+- Oholiab
+- Dathan
+- Abiram
+- Balak
+- Zelophehad
+- Hobab
+- Sihon
+- Eglon
+- Shamgar
+- Barak
+- Tola
+- Jair
+- Ibzan
+- Elon
+- Abdon
+- Orpah
+- Obed
+- Peninnah
+- Hophni
+- Ichabod
+- Kish
+- Abner
+- Ish-bosheth
+- Mephibosheth
+- Ahinoam
+- Agag
+- Doeg
+- Ahimelech
+- Nabal
+- Witch of Endor — Medium of Endor
+- Amnon
+- Adonijah
+- Zadok
+- Abiathar
+- Hiram
+- Benaiah
+- Ittai
+- Hushai
+- Ahithophel
+- Shimei
+- Barzillai
+- Uzzah
+- Abishai
+- Asahel
+- Amasa
+- Ziba
+- Abishag
+- Naamah the Ammonite
+- Abijah
+- Asa
+- Jehoshaphat
+- Jehoram
+- Ahaziah
+- Joash — Jehoash
+- Amaziah
+- Uzziah — Azariah
+- Jotham
+- Ahaz
+- Amon
+- Jehoahaz
+- Jehoiakim
+- Jehoiachin
+- Zedekiah
+- Baasha
+- Elah
+- Zimri
+- Tibni
+- Jeroboam II
+- Shallum
+- Menahem
+- Pekahiah
+- Pekah
+- Hoshea
+- Ben-Hadad
+- Hazael
+- Rezin
+- Tiglath-Pileser
+- Shalmaneser
+- Sargon
+- Sennacherib
+- Esarhaddon
+- Merodach-Baladan
+- Pharaoh Necho — Necho
+- Shishak
+- Evil-Merodach
+- Darius the Mede
+- Artaxerxes
+- Huldah
+- Hilkiah
+- Shaphan
+- Baruch
+- Ebed-Melech
+- Gedaliah
+- Pashhur
+- Hananiah
+- Mishael
+- Ashpenaz
+- Arioch
+- Zerubbabel
+- Joshua the High Priest
+- Sheshbazzar
+- Sanballat
+- Tobiah
+- Geshem
+- Jeshua
+- Bigthan
+- Zeresh
+- Hegai
+- Elihu
+- Eliphaz
+- Bildad
+- Zophar
+- Jemima
+- Keziah
+- Keren-happuch
+- Agur
+- Lemuel
+- Shulamite — Shulammite
+- Gomer
+- Beeri
+- Amittai
+- Iddo
+- Ahijah
+- Micaiah
+- Shemaiah
+- Jahaziel
+- Oded
+- Gad the seer
+- Asaph
+- Heman
+- Ethan
+- Jabez
+- Obed-Edom
+- Ezer
+- Tirzah
+- Mahlah
+- Noa
+- Hoglah
+- Cozbi
+- Rizpah
+- Achsah
+- Heber
+- Abital
+- Haggith
+- Maacah
+- Holofernes
+- Susanna
+- Tobias
+- Judas Maccabeus — Judah Maccabee | Judas Maccabaeus
+- Mattathias
+- Antiochus Epiphanes — Antiochus
+- Eleazar the martyr
 
 ### Tier 6: rare jackpots (1)
 

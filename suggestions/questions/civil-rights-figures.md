@@ -6,35 +6,35 @@ Rules: Anyone famous for campaigning for equal rights, freedom or justice, by fu
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (212 answers)
+## Accepted now (696 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (7)
 
-- Martin Luther King — Martin Luther King Jr | MLK | Dr King | King | Martin Luther King Junior | Dr Martin Luther King
+- Martin Luther King — Martin Luther King Jr | MLK | Dr King | King | Martin Luther King Junior | Dr Martin Luther King | Martin Luther King Jnr | Martin Luthor King | MLK Jr | Rev King | Reverend King | Michael King
 - Rosa Parks — Parks
-- Nelson Mandela — Mandela | Madiba
-- Mahatma Gandhi — Gandhi | Mohandas Gandhi | Mohandas Karamchand Gandhi | Ghandi | Bapu
-- Malala Yousafzai — Malala | Yousafzai
+- Nelson Mandela — Mandela | Madiba | Nelson Rolihlahla Mandela | Rolihlahla Mandela | Mandella | Nelson Mandella
+- Mahatma Gandhi — Gandhi | Mohandas Gandhi | Mohandas Karamchand Gandhi | Ghandi | Bapu | Mahatma | Gandi | Mahatma Ghandi | Mohandas K Gandhi | M K Gandhi
+- Malala Yousafzai — Malala | Yousafzai | Malala Yousefzai | Malala Yousafzi
 - Malcolm X — El-Hajj Malik El-Shabazz
-- Eddie Mabo — Mabo | Koiki Mabo | Eddie Koiki Mabo
+- Eddie Mabo — Mabo | Koiki Mabo | Eddie Koiki Mabo | Eddie Mabbo
 
-### Tier 2: common (82)
+### Tier 2: common (515)
 
 - Harriet Tubman — Tubman
-- Frederick Douglass — Douglass | Frederick Douglas
-- Emmeline Pankhurst — Pankhurst | Pankhursts
+- Frederick Douglass — Douglass | Frederick Douglas | Fredrick Douglass | Fredrick Douglas
+- Emmeline Pankhurst — Pankhurst | Pankhursts | Emmaline Pankhurst | Emily Pankhurst
 - Susan B Anthony — Susan Anthony
 - Sojourner Truth
-- Desmond Tutu — Tutu | Archbishop Tutu
+- Desmond Tutu — Tutu | Archbishop Tutu | Bishop Tutu | Bishop Desmond Tutu
 - Steve Biko — Biko
-- Aung San Suu Kyi — Suu Kyi
+- Aung San Suu Kyi — Suu Kyi | Aung San Su Kyi | Suu Kyi Aung San | Daw Aung San Suu Kyi
 - Harvey Milk — Milk
 - Charles Perkins — Perkins | Charlie Perkins
 - Vincent Lingiari — Lingiari
 - Faith Bandler — Bandler
-- Oodgeroo Noonuccal — Oodgeroo | Kath Walker
+- Oodgeroo Noonuccal — Oodgeroo | Kath Walker | Oodgeroo of the tribe Noonuccal
 - Jessie Street
 - Vida Goldstein — Goldstein
 - Neville Bonner — Bonner
@@ -46,7 +46,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Medgar Evers — Evers
 - Jesse Jackson
 - Coretta Scott King — Coretta King
-- W E B Du Bois — Du Bois
+- W E B Du Bois — Du Bois | William Edward Burghardt Du Bois
 - Booker T Washington — Booker Washington
 - Ida B Wells — Ida Wells
 - Thurgood Marshall
@@ -60,28 +60,28 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cesar Chavez — Chavez
 - Gloria Steinem — Steinem
 - Betty Friedan — Friedan
-- Ruth Bader Ginsburg — RBG | Ginsburg
+- Ruth Bader Ginsburg — RBG | Ginsburg | Ruth Ginsburg | Notorious RBG
 - Elizabeth Cady Stanton — Cady Stanton
 - Mary Wollstonecraft — Wollstonecraft
 - Millicent Fawcett — Fawcett
 - Emily Davison — Emily Wilding Davison
 - Kate Sheppard — Sheppard
-- Marsha P Johnson — Marsha Johnson
+- Marsha P Johnson — Marsha Johnson | Marsha
 - William Wilberforce — Wilberforce
 - Olaudah Equiano — Equiano
 - Abraham Lincoln — Lincoln
 - Dalai Lama — Tenzin Gyatso
 - Andrei Sakharov — Sakharov
-- Alexei Navalny — Navalny
+- Alexei Navalny — Navalny | Alexey Navalny | Aleksei Navalny
 - Lech Walesa — Walesa
 - Vaclav Havel — Havel
 - Wangari Maathai — Maathai
-- Greta Thunberg — Greta | Thunberg
+- Greta Thunberg — Greta | Thunberg | Greta Thunburg
 - Eleanor Roosevelt
 - Helen Keller — Keller
 - Mother Teresa
 - Oscar Romero — Romero
-- B R Ambedkar — Ambedkar | Babasaheb Ambedkar | Bhimrao Ambedkar
+- B R Ambedkar — Ambedkar | Babasaheb Ambedkar | Bhimrao Ambedkar | Dr Ambedkar
 - Ai Weiwei — Weiwei
 - Liu Xiaobo — Xiaobo
 - Martin Luther — Luther
@@ -104,8 +104,441 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bono
 - Bob Geldof — Geldof
 - George Clooney — Clooney
+- Harriet Beecher Stowe — Beecher Stowe
+- Lucy Stone
+- Alice Paul
+- Carrie Chapman Catt
+- Ida Husted Harper
+- Frances Willard
+- Amelia Bloomer
+- Victoria Woodhull
+- Margaret Sanger
+- Dorothy Day
+- Mother Jones — Mary Harris Jones
+- Emma Goldman
+- Lucy Parsons
+- Eugene Debs
+- Joe Hill
+- Big Bill Haywood
+- A J Muste
+- Paul Robeson — Robeson
+- Marcus Garvey — Garvey
+- Langston Hughes
+- Zora Neale Hurston
+- Mary Church Terrell
+- Nannie Helen Burroughs
+- Madam C J Walker
+- Pauli Murray
+- Constance Baker Motley
+- Charles Hamilton Houston
+- Ralph Bunche
+- Ruby Hurley
+- Jo Ann Robinson
+- E D Nixon
+- Fred Shuttlesworth
+- Hosea Williams
+- C T Vivian
+- Joseph Lowery
+- Wyatt Tee Walker
+- Viola Liuzzo
+- James Reeb
+- Jimmie Lee Jackson
+- Amelia Boynton
+- Annie Lee Cooper
+- Unita Blackwell
+- Victoria Gray Adams
+- Joan Trumpauer Mulholland
+- Bob Zellner
+- Gloria Richardson
+- H Rap Brown — Jamal Abdullah al-Amin
+- Kathleen Cleaver
+- Eldridge Cleaver
+- Elaine Brown
+- Assata Shakur
+- Audre Lorde
+- bell hooks
+- Kimberlé Crenshaw
+- Alicia Garza
+- Patrisse Cullors
+- Opal Tometi
+- DeRay Mckesson
+- Tamika Mallory
+- Shaun King
+- Ben Crump
+- Jesse Jackson Jr
+- Martin Luther King III
+- Bernice King
+- Yolanda King
+- Dick Gregory
+- Harry Belafonte
+- Nina Simone
+- Sidney Poitier
+- Rev James Lawson — James Lawson
+- Glenn Smiley
+- Myles Horton
+- Archie Roach
+- Ruby Hunter
+- Kev Carmody
+- Aden Ridgeway
+- Rachel Perkins
+- Hetti Perkins
+- Lidia Thorpe
+- Nova Peris
+- Pat Turner
+- June Mills
+- Jenny Munro
+- Isabell Coe
+- Paul Coe
+- Chicka Dixon
+- Bobbi Sykes — Roberta Sykes
+- Dexter Daniels
+- Billy Craigie
+- Michael Anderson
+- Tony Coorey
+- Gordon Briscoe
+- Ruby Langford Ginibi
+- Sally Morgan
+- Bruce Pascoe
+- Richard Frankland
+- Noel Tovey
+- Mick Gooda
+- Teela Reid
+- Tim Goodwin
+- Dean Parkin
+- Sol Bellear
+- Bob Bellear — Robert Bellear
+- Lyall Munro
+- Ann Curthoys
+- Jack Horner
+- Gladys Nicholls
+- Joyce Clague
+- Henrietta Dugdale
+- Mary Colton
+- Elizabeth Webb Nicholls
+- Bessie Rischbieth
+- Jessie Rooke
+- Annie Lowe
+- Dorothy Tangney
+- Enid Lyons
+- Germaine Greer — Greer
+- Elizabeth Reid
+- Sara Dowse
+- Wendy McCarthy
+- Jocelynne Scutt
+- Moira Rayner
+- Clementine Ford
+- Rosie Batty AO
+- Saxon Mullins
+- Chanel Contos
+- Kate Jenkinson
+- Natasha Stott Despoja
+- Christine Forster
+- Bob Brown
+- Kerryn Phelps
+- Alex Greenwich
+- Magda Szubanski
+- Benjamin Law
+- Ronald Wilson
+- Julian Assange — Assange
+- Edward Snowden — Snowden
+- Chelsea Manning — Manning
+- Daniel Ellsberg — Ellsberg
+- Anna Politkovskaya — Politkovskaya
+- Natalia Estemirova
+- Boris Nemtsov — Nemtsov
+- Vladimir Kara-Murza
+- Garry Kasparov
+- Yulia Navalnaya
+- Svetlana Tsikhanouskaya — Tsikhanouskaya
+- Maria Kalesnikava
+- Ales Bialiatski
+- Natan Sharansky — Anatoly Shcharansky | Sharansky
+- Elena Bonner — Yelena Bonner
+- Yuri Orlov
+- Vladimir Bukovsky
+- Andrei Sinyavsky
+- Jan Palach — Palach
+- Jan Zajíc
+- Adam Michnik
+- Jacek Kuroń
+- Bronisław Geremek
+- Jerzy Popiełuszko
+- Anna Walentynowicz
+- Imre Nagy
+- Alexander Dubček — Dubcek
+- Claus von Stauffenberg — Stauffenberg
+- Janusz Korczak — Korczak
+- Elie Wiesel — Wiesel
+- Simon Wiesenthal — Wiesenthal
+- Nicholas Winton — Sir Nicholas Winton
+- Frank Foley
+- Varian Fry
+- Aristides de Sousa Mendes — Sousa Mendes
+- Giorgio Perlasca
+- Witold Pilecki — Pilecki
+- Jan Karski — Karski
+- Hannah Szenes — Hannah Senesh
+- Hannah Arendt
+- Eleanor Rathbone
+- Josephine Butler
+- Octavia Hill
+- Elizabeth Fry
+- Annie Besant
+- Annie Kenney
+- Emily Hobhouse
+- Lady Constance Lytton
+- Sophia Duleep Singh — Princess Sophia Duleep Singh
+- Mary Seacole — Seacole
+- Ignatius Sancho
+- Ottobah Cugoano
+- Granville Sharp
+- James Somerset
+- John Newton
+- Hannah More
+- Elizabeth Heyrick
+- Mary Prince
+- Thomas Fowell Buxton
+- Zachary Macaulay
+- Daniel O'Connell — O'Connell
+- Wolfe Tone
+- Bernadette Devlin — Bernadette McAliskey
+- John Hume — Hume
+- Bobby Sands — Sands
+- Mairead Corrigan — Mairead Maguire
+- Betty Williams
+- Peadar O'Donnell
+- Michael Davitt
+- Countess Markievicz — Constance Markievicz
+- Hanna Sheehy-Skeffington
+- Mary Robinson
+- Inez McCormack
+- Govan Mbeki
+- Denis Goldberg
+- Bram Fischer
+- Beyers Naudé
+- Trevor Huddleston — Father Trevor Huddleston
+- Allan Boesak
+- Frank Chikane
+- Hector Pieterson — Hector Peterson
+- Tsietsi Mashinini
+- Solomon Mahlangu
+- Lilian Ngoyi
+- Helen Joseph
+- Rahima Moosa
+- Sophia Williams-De Bruyn
+- Dorothy Nyembe
+- Charlotte Maxeke
+- Sol Plaatje
+- John Dube
+- Pixley ka Isaka Seme
+- Dulcie September
+- Neil Aggett
+- Rick Turner
+- Steve Tshwete
+- Mac Maharaj
+- Kader Asmal
+- Albie Sachs
+- Zackie Achmat
+- Mamphela Ramphele
+- Thuli Madonsela
+- Graça Machel
+- Samora Machel
+- Eduardo Mondlane
+- Amílcar Cabral
+- Agostinho Neto
+- Julius Nyerere — Nyerere
+- Dedan Kimathi
+- Kenneth Kaunda — Kaunda
+- Seretse Khama
+- Sam Nujoma
+- Herman Toivo ya Toivo
+- Joshua Nkomo
+- Fela Kuti — Fela
+- Wole Soyinka — Soyinka
+- Chinua Achebe
+- Ngũgĩ wa Thiong'o
+- Funmilayo Ransome-Kuti
+- Ellen Johnson Sirleaf
+- Tawakkol Karman
+- Malalai Joya
+- Mukhtar Mai — Mukhtaran Mai
+- Asma Jahangir
+- Abdul Sattar Edhi — Edhi
+- Baba Amte
+- Medha Patkar
+- Anna Hazare
+- Arundhati Roy
+- Vandana Shiva
+- Irom Sharmila
+- Savitribai Phule — Phule
+- Jyotirao Phule — Jyotiba Phule
+- Raja Ram Mohan Roy — Ram Mohan Roy
+- Ishwar Chandra Vidyasagar
+- Sarojini Naidu
+- Kasturba Gandhi
+- Vinoba Bhave
+- Khan Abdul Ghaffar Khan — Badshah Khan | Frontier Gandhi
+- Bhagat Singh
+- Lala Lajpat Rai
+- Bal Gangadhar Tilak — Tilak
+- Periyar — E V Ramasamy
+- Kanshi Ram
+- Mahasweta Devi
+- Teesta Setalvad
+- Sunitha Krishnan
+- Bezwada Wilson
+- Ela Bhatt
+- Aruna Roy
+- Sampat Pal
+- Sun Yat-sen
+- Qiu Jin
+- Wei Jingsheng
+- Fang Lizhi
+- Chai Ling
+- Wang Dan
+- Wuer Kaixi
+- Tank Man
+- Liu Xia
+- Chen Guangcheng
+- Ilham Tohti
+- Rahile Dawut
+- Joshua Wong
+- Agnes Chow
+- Nathan Law
+- Jimmy Lai
+- Martin Lee
+- Benny Tai
+- Ding Zilin
+- Xu Zhiyong
+- Gao Zhisheng
+- Tenzin Delek Rinpoche
+- Panchen Lama — Gedhun Choekyi Nyima
+- Lobsang Sangay
+- Park Won-soon
+- Ji Seong-ho
+- Yeonmi Park — Park Yeon-mi
+- Shin Dong-hyuk
+- Fusae Ichikawa
+- Kanno Suga
+- Corazon Aquino — Cory Aquino
+- Maria Ressa
+- Leila de Lima
+- José Rizal — Rizal
+- Andrés Bonifacio
+- Gabriela Silang
+- Thich Nhat Hanh
+- Thích Quảng Đức
+- Pham Doan Trang
+- Sombath Somphone
+- Sulak Sivaraksa
+- Netiwit Chotiphatphaisal
+- Panusaya Sithijirawattanakul
+- Min Ko Naing
+- Ma Thida
+- Daw Khin Kyi
+- U Thant
+- Tan Malaka
+- Munir Said Thalib — Munir
+- Kartini — Raden Ajeng Kartini
+- Pramoedya Ananta Toer
+- Carlos Belo — Bishop Belo
+- Rosa Muki Bonaparte
+- Antonio de Montesinos
+- Túpac Amaru II — Tupac Amaru
+- Túpac Katari
+- Juana Azurduy
+- José Martí
+- Emiliano Zapata — Zapata
+- Benito Juárez
+- Subcomandante Marcos
+- Óscar Arnulfo Romero — Archbishop Romero
+- Ignacio Ellacuría
+- Dom Hélder Câmara — Helder Camara
+- Chico Mendes — Mendes
+- Dorothy Stang
+- Marielle Franco
+- Paulo Freire — Freire
+- Berta Cáceres
+- Las Madres de la Plaza de Mayo — Mothers of the Plaza de Mayo | Madres de Plaza de Mayo
+- Estela de Carlotto
+- Adolfo Pérez Esquivel
+- Victor Jara
+- Violeta Parra
+- Camila Vallejo
+- Gabriela Mistral
+- Eva Perón — Evita
+- Oswaldo Payá
+- Las Damas de Blanco — Ladies in White
+- Yoani Sánchez
+- Guillermo Fariñas
+- Leopoldo López
+- María Corina Machado
+- Óscar Arias
+- Jean-Bertrand Aristide
+- Jean-Jacques Dessalines
+- Sam Sharpe
+- Nanny of the Maroons — Queen Nanny
+- Paul Bogle
+- Walter Rodney
+- Claudia Jones
+- Darcus Howe
+- Olive Morris
+- Doreen Lawrence — Baroness Lawrence
+- Benjamin Zephaniah — Zephaniah
+- Linton Kwesi Johnson
+- Lord Woolley — Simon Woolley
+- Gina Miller
+- Mary Ann Shadd
+- Harriet Jacobs
+- Henry Highland Garnet
+- David Walker
+- Nat Turner
+- Denmark Vesey
+- Gabriel Prosser
+- Dred Scott
+- Henry Box Brown
+- William Lloyd Garrison — Garrison
+- Wendell Phillips
+- Theodore Weld
+- Angelina Grimké
+- Sarah Grimké
+- Levi Coffin
+- William Still
+- Thaddeus Stevens
+- Charles Sumner
+- Robert Smalls
+- Mary Ellen Pleasant
+- Elizabeth Freeman — Mum Bett
+- Phillis Wheatley
+- Crispus Attucks
+- Prince Hall
+- Richard Allen
+- Absalom Jones
+- Paul Cuffe
+- Martin Delany
+- Elijah Muhammad
+- Louis Farrakhan
+- Betty Shabazz
+- Mamie Till — Mamie Till-Mobley
+- Myrlie Evers — Myrlie Evers-Williams
+- Jim Zwerg
+- James Peck
+- Ernest Green
+- Melba Pattillo Beals
+- Minnijean Brown
+- Oliver Brown
+- Eleanor Holmes Norton
+- Barbara Jordan
+- Aurelia Browder
+- Mary Louise Smith
+- Irene Morgan
+- Sarah Keys
+- Elizabeth Jennings — Elizabeth Jennings Graham
+- Homer Plessy — Plessy
+- Marian Anderson
+- Mahalia Jackson
 
-### Tier 3: known to fans (121)
+### Tier 3: known to fans (172)
 
 - Christabel Pankhurst
 - Sylvia Pankhurst
@@ -142,7 +575,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Stan Grant
 - Megan Davis
 - Pat Anderson
-- Thomas Mayo
+- Thomas Mayo — Thomas Mayor
 - Mick Dodson
 - Pat Dodson
 - Galarrwuy Yunupingu — Yunupingu
@@ -150,10 +583,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pearl Gibbs
 - Mum Shirl — Shirley Smith
 - Gladys Elphick
-- Doug Nicholls — Pastor Doug Nicholls
+- Doug Nicholls — Pastor Doug Nicholls | Sir Doug Nicholls
 - Margaret Tucker
 - Bill Onus
-- William Ferguson
+- William Ferguson — Bill Ferguson
 - Fred Maynard
 - Tom Calma
 - June Oscar
@@ -228,6 +661,57 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Xanana Gusmão — Xanana
 - Ninoy Aquino — Benigno Aquino
 - Kim Dae-jung
+- Tommie Smith
+- John Carlos
+- Peter Norman
+- Andrew Goodman
+- Michael Schwerner
+- James Chaney
+- Hans Scholl
+- Nadezhda Tolokonnikova
+- Maria Alyokhina
+- Mildred Loving
+- Richard Loving
+- Elizabeth Eckford
+- Linda Brown
+- Paul Stephenson
+- Tarana Burke
+- Bertie Williams
+- Mandawuy Yunupingu
+- Jackie Robinson
+- Arthur Ashe
+- Billie Jean King
+- Megan Rapinoe
+- Marcus Rashford
+- Nicky Winmar
+- Michael Long
+- Pussy Riot
+- Little Rock Nine
+- Freedom Riders
+- Gurindji strikers — Wave Hill walk-off
+- Tent Embassy — Aboriginal Tent Embassy
+- Suffragettes of the WSPU — WSPU
+- Black Panthers — Black Panther Party
+- Me Too — Me Too movement
+- Charter 77
+- Solidarity — Solidarność
+- Cathy Freeman
+- Anne Frank
+- Stephen Lawrence
+- Jacinda Ardern
+- Princess Diana — Diana | Lady Di
+- Lady Gaga
+- Oprah Winfrey — Oprah
+- Ellen DeGeneres — Ellen
+- Elton John
+- Freddie Mercury
+- John Lennon — Lennon
+- Yoko Ono
+- Bob Marley — Marley
+- Joan Baez
+- Bob Dylan — Dylan
+- Pete Seeger
+- Woody Guthrie
 
 ### Tier 6: rare jackpots (2)
 

@@ -11,13 +11,23 @@
     "Home loan",
     "Housing loan",
     "Mortgages",
-    "House loan"
+    "House loan",
+    "Home mortgage",
+    "Mortage",
+    "Morgage",
+    "Fixed-rate mortgage",
+    "Variable-rate mortgage",
+    "Owner-occupier loan"
    ],
    "tier": 1
   },
   {
    "answer": "Car loan",
-   "tier": 1
+   "tier": 1,
+   "aliases": [
+    "Auto finance",
+    "Motor finance"
+   ]
   },
   {
    "answer": "Auto loan",
@@ -42,7 +52,8 @@
   {
    "answer": "Personal loan",
    "aliases": [
-    "Personal loans"
+    "Personal loans",
+    "Unsecured personal loan"
    ],
    "tier": 1
   },
@@ -51,13 +62,18 @@
    "aliases": [
     "Credit cards",
     "Credit card debt",
-    "Store card"
+    "Store card",
+    "Charge card"
    ],
    "tier": 1
   },
   {
    "answer": "Student loan",
-   "tier": 1
+   "tier": 1,
+   "aliases": [
+    "College loan",
+    "VET Student Loan"
+   ]
   },
   {
    "answer": "HECS",
@@ -101,7 +117,8 @@
    "tier": 1,
    "aliases": [
     "Payday",
-    "Payday lender"
+    "Payday lender",
+    "SACC"
    ]
   },
   {
@@ -118,7 +135,12 @@
   },
   {
    "answer": "Buy now pay later",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Zip Pay",
+    "Klarna",
+    "Humm"
+   ]
   },
   {
    "answer": "BNPL",
@@ -162,7 +184,8 @@
    "aliases": [
     "Commercial loan",
     "Small business loan",
-    "Business line of credit"
+    "Business line of credit",
+    "SBA loan"
    ],
    "tier": 2
   },
@@ -172,7 +195,9 @@
     "Credit line",
     "Revolving credit",
     "Revolver",
-    "Credit facility"
+    "Credit facility",
+    "Revolving line of credit",
+    "Revolving credit facility"
    ],
    "tier": 2
   },
@@ -185,7 +210,8 @@
     "Equity loan",
     "Redraw",
     "Redraw facility",
-    "Equity release"
+    "Equity release",
+    "Second mortgage"
    ],
    "tier": 2
   },
@@ -211,7 +237,8 @@
     "Margin loan",
     "Margin lending",
     "Margin",
-    "Buying on margin"
+    "Buying on margin",
+    "Margin account"
    ],
    "tier": 2
   },
@@ -229,7 +256,8 @@
    "aliases": [
     "Interest-only",
     "Principal and interest",
-    "P&I"
+    "P&I",
+    "Interest-only mortgage"
    ]
   },
   {
@@ -283,7 +311,8 @@
     "Guarantor",
     "Family guarantee",
     "Co-signed loan",
-    "Cosigner loan"
+    "Cosigner loan",
+    "Guarantor home loan"
    ],
    "tier": 2
   },
@@ -311,7 +340,8 @@
    "aliases": [
     "Microcredit",
     "Microfinance",
-    "Kiva loan"
+    "Kiva loan",
+    "Grameen loan"
    ],
    "tier": 2
   },
@@ -330,7 +360,8 @@
    "answer": "Title loan",
    "aliases": [
     "Car title loan",
-    "Logbook loan"
+    "Logbook loan",
+    "Title pawn"
    ],
    "tier": 2
   },
@@ -634,7 +665,10 @@
   },
   {
    "answer": "IMF loan",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "IMF bailout"
+   ]
   },
   {
    "answer": "Bailout",
@@ -665,7 +699,10 @@
   },
   {
    "answer": "Overnight loan",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Interbank lending"
+   ]
   },
   {
    "answer": "Repo",
@@ -1055,6 +1092,186 @@
    ],
    "tier": 6,
    "lore": "The old \"live pledge\": the lender worked the land until its yield paid the debt. A mortgage, French for \"dead pledge\", earned the lender nothing."
+  },
+  {
+   "answer": "Leveraged buyout loan",
+   "tier": 4,
+   "aliases": [
+    "LBO"
+   ]
+  },
+  {
+   "answer": "Debtor finance",
+   "tier": 4
+  },
+  {
+   "answer": "Amortising loan",
+   "tier": 4,
+   "aliases": [
+    "Amortizing loan"
+   ]
+  },
+  {
+   "answer": "Low-deposit loan",
+   "tier": 4,
+   "aliases": [
+    "Low deposit home loan"
+   ]
+  },
+  {
+   "answer": "100% mortgage",
+   "tier": 4
+  },
+  {
+   "answer": "Jumbo loan",
+   "tier": 4
+  },
+  {
+   "answer": "FHA loan",
+   "tier": 4
+  },
+  {
+   "answer": "VA loan",
+   "tier": 4
+  },
+  {
+   "answer": "USDA loan",
+   "tier": 4
+  },
+  {
+   "answer": "Alt-A",
+   "tier": 4
+  },
+  {
+   "answer": "Shared appreciation mortgage",
+   "tier": 4
+  },
+  {
+   "answer": "Vacant land loan",
+   "tier": 4
+  },
+  {
+   "answer": "No interest loan",
+   "tier": 4,
+   "aliases": [
+    "NILS",
+    "No Interest Loan Scheme"
+   ]
+  },
+  {
+   "answer": "Centrelink advance",
+   "tier": 4,
+   "aliases": [
+    "Advance payment"
+   ]
+  },
+  {
+   "answer": "Life insurance loan",
+   "tier": 4,
+   "aliases": [
+    "Policy loan"
+   ]
+  },
+  {
+   "answer": "401(k) loan",
+   "tier": 4
+  },
+  {
+   "answer": "SMSF loan",
+   "tier": 4,
+   "aliases": [
+    "Limited recourse borrowing"
+   ]
+  },
+  {
+   "answer": "Hard money loan",
+   "tier": 4
+  },
+  {
+   "answer": "Private money loan",
+   "tier": 4
+  },
+  {
+   "answer": "Qard hasan",
+   "tier": 4
+  },
+  {
+   "answer": "Call loan",
+   "tier": 4
+  },
+  {
+   "answer": "Demand loan",
+   "tier": 4
+  },
+  {
+   "answer": "Stock loan",
+   "tier": 4,
+   "aliases": [
+    "Securities lending"
+   ]
+  },
+  {
+   "answer": "Vendor finance",
+   "tier": 4
+  },
+  {
+   "answer": "Seller financing",
+   "tier": 4
+  },
+  {
+   "answer": "Owner finance",
+   "tier": 4
+  },
+  {
+   "answer": "Credit union loan",
+   "tier": 4
+  },
+  {
+   "answer": "Building society mortgage",
+   "tier": 4
+  },
+  {
+   "answer": "Secured credit card",
+   "tier": 4
+  },
+  {
+   "answer": "On the cuff",
+   "tier": 4
+  },
+  {
+   "answer": "Put it on the slate",
+   "tier": 4,
+   "aliases": [
+    "Slate"
+   ]
+  },
+  {
+   "answer": "Layaway",
+   "tier": 4
+  },
+  {
+   "answer": "Parent PLUS loan",
+   "tier": 4
+  },
+  {
+   "answer": "Perkins loan",
+   "tier": 4
+  },
+  {
+   "answer": "Stafford loan",
+   "tier": 4
+  },
+  {
+   "answer": "Income-contingent loan",
+   "tier": 4
+  },
+  {
+   "answer": "Gold loan",
+   "tier": 4
+  },
+  {
+   "answer": "Zero-interest loan",
+   "tier": 4
   }
  ],
  "traps": [

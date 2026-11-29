@@ -6,7 +6,7 @@ Rules: Any drink, hot or cold, with or without alcohol, by its everyday name, it
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (1231 answers)
+## Accepted now (1234 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -343,10 +343,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - IPA — IPA beer | India pale ale | American IPA | English IPA | American IPA beer | English IPA beer
 - Pale ale — American pale ale | APA | English pale ale | Pale
 - Bitter — Bitter ale | English bitter | Bitter beer | English bitter beer | Yorkshire bitter | Northern bitter
-- Pilsner — Pils | Pilsener | Pilsner lager | Bohemian pilsner | Czech pilsner | Czech pale lager | German pilsner | German pils | Italian pilsner | New Zealand pilsner | Pilsner beer | Pils beer | Pilsener beer | Pilsner lager beer | Bohemian pilsner beer | Czech pilsner beer | German pilsner beer | German pils beer | Italian pilsner beer | New Zealand pilsner beer | American pilsner | Světlý ležák | Ležák | Výčepní
+- Pilsner — Pils | Pilsener | Pilsner lager | Bohemian pilsner | Czech pilsner | Czech pale lager | German pilsner | German pils | Italian pilsner | New Zealand pilsner | Pilsner beer | Pils beer | Pilsener beer | Pilsner lager beer | Bohemian pilsner beer | Czech pilsner beer | German pilsner beer | German pils beer | Italian pilsner beer | New Zealand pilsner beer | American pilsner | Světlý ležák | Ležák | Výčepní | Pilsen | Italian pils | NZ pilsner | NZ pils
 - Porter — London porter | English porter | Porter beer | London porter beer | English porter beer
 - Wheat beer — Wheat | Wheat ale | American wheat | American wheat beer
-- Mild — Mild ale | Dark mild | Light mild | English mild | Mild beer | Dark mild beer | Light mild beer | English mild beer
+- Mild — Mild ale | Dark mild | Light mild | English mild | Mild beer | Dark mild beer | Light mild beer | English mild beer | Dark mild ale
 - Golden ale — Golden | Summer ale | Golden beer | British golden ale | English golden ale
 - Brown ale — Brown | Nut brown ale | Northern brown ale | Southern brown ale | English brown ale | American brown ale | London brown ale | Brown beer | Nut brown
 - Irish red ale — Red ale | Irish red | Red | Red beer | Irish ale | Irish red beer
@@ -363,7 +363,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kölsch — Koelsch | Kölsch beer | Koelsch beer
 - Saison — Bière de saison | Saison beer
 - Lambic — Lambiek | Lambik | Fruit lambic | Lambic beer | Lambiek beer | Lambik beer | Fruit lambic beer | Pêche | Peach lambic | Blackcurrant lambic
-- Sour beer — Sour ale | Kettle sour | Fruited sour | Smoothie sour | Kettle sour beer | Fruited sour beer | Smoothie sour beer
+- Sour beer — Sour ale | Kettle sour | Fruited sour | Smoothie sour | Kettle sour beer | Fruited sour beer | Smoothie sour beer | Pastry sour | Fruit sour
 - Barley wine — Barley wine ale | English barley wine | American barley wine | Barley wine beer | English barley wine beer | American barley wine beer
 - Imperial stout — Russian imperial stout | RIS | Imperial Russian stout | Double stout | Imperial stout beer | Russian imperial stout beer | Imperial Russian stout beer | Double stout beer
 - Milk stout — Sweet stout | Cream stout | Milk stout beer | Sweet stout beer | Cream stout beer
@@ -392,7 +392,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kellerbier — Keller | Zwickelbier | Zwickel | Cellar beer | Ungespundet | Keller beer | Zwickel beer | Ungespundet beer
 - Festbier — Fest beer
 - Vienna lager — Wiener lager | Viennese lager | Vienna lager beer | Vienna beer | Wiener lager beer | Viennese lager beer
-- Pale lager — International pale lager | Premium lager | Euro lager | Continental lager | European lager | Premium lager beer | Euro lager beer | Continental lager beer | European lager beer
+- Pale lager — International pale lager | Premium lager | Euro lager | Continental lager | European lager | Premium lager beer | Euro lager beer | Continental lager beer | European lager beer | Australian lager | International lager
 - Dark lager — International dark lager | Dark lager beer | International dark lager beer
 - Amber lager — Red lager | International amber lager | Amber lager beer | Red lager beer | International amber lager beer
 - American lager — American adjunct lager | Adjunct lager | Standard American lager | American pale lager | American lager beer | American adjunct lager beer | Adjunct lager beer | Standard American lager beer
@@ -415,7 +415,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ordinary bitter — Ordinary | Session bitter | Session bitter beer
 - Spiced beer — Spice beer | Spiced ale | Herb beer | Herb and spice beer
 
-### Tier 5: expert (837)
+### Tier 5: expert (840)
 
 - Cortadito
 - Café de olla
@@ -1204,6 +1204,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hazy pale ale — Hazy pale | New England pale ale | NEPA | NEPA beer
 - XPA — Extra pale ale
 - Strong lager — Super lager | Super-strength lager | Strong lager beer | Super lager beer | Super-strength lager beer
+- Australian pale ale — Australian-style pale ale | Aussie pale ale
 - Cold IPA — Cold IPA beer
 - Sour IPA — Sour IPA beer
 - Smoked porter — Smoke porter | Smoked porter beer | Smoke porter beer
@@ -1252,6 +1253,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dorada Pampeana — Dorada Pampeana beer
 - IPA Argenta — IPA Argenta beer
 - Pre-Prohibition porter — Pre-Prohibition porter beer
+- Pacific ale — Pacific-style ale
+- Tesgüino — Tiswin
 - Sahti — Sahti beer
 - Zoigl — Zoiglbier | Zoigl beer
 

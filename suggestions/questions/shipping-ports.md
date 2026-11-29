@@ -6,95 +6,95 @@ Rules: Any port known for container, bulk or other cargo shipping, by the port o
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (140 answers)
+## Accepted now (464 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (3)
 
-- Shanghai
-- Singapore
-- Rotterdam
+- Shanghai — Port of Shanghai | Yangshan
+- Singapore — Port of Singapore | Tuas | Pasir Panjang | Keppel
+- Rotterdam — Port of Rotterdam | Europoort | Maasvlakte | Rotterdam Europoort
 
 ### Tier 2: common (11)
 
-- Hong Kong
+- Hong Kong — Kwai Chung | Kwai Tsing | Victoria Harbour | Port of Hong Kong
 - Los Angeles — LA | Port of Los Angeles
-- Long Beach
-- Hamburg
-- Antwerp — Antwerpen | Antwerp-Bruges
-- Dubai — Jebel Ali
-- Shenzhen — Yantian
-- Busan — Pusan
-- Sydney — Port Botany | Botany Bay
-- Melbourne
-- New York — New Jersey | Newark | Port Elizabeth
+- Long Beach — Port of Long Beach | San Pedro | San Pedro Bay
+- Hamburg — Port of Hamburg
+- Antwerp — Antwerpen | Antwerp-Bruges | Port of Antwerp
+- Dubai — Jebel Ali | Port Rashid
+- Shenzhen — Yantian | Shekou | Chiwan | Port of Shenzhen
+- Busan — Pusan | Port of Busan
+- Sydney — Port Botany | Botany Bay | Port Jackson | Sydney Harbour
+- Melbourne — Port of Melbourne | Webb Dock | Swanson Dock
+- New York — New Jersey | Newark | Port Elizabeth | Port of New York | Port of New York and New Jersey | Bayonne | Staten Island
 
 ### Tier 3: known to fans (53)
 
 - Ningbo — Ningbo-Zhoushan
 - Guangzhou — Canton
-- Qingdao
-- Tianjin
-- Xiamen
-- Kaohsiung
-- Port Klang — Klang
-- Felixstowe
+- Qingdao — Tsingtao
+- Tianjin — Tientsin | Xingang | Tianjin Xingang
+- Xiamen — Amoy
+- Kaohsiung — Takao
+- Port Klang — Klang | Port Kelang | Westport | Northport
+- Felixstowe — Port of Felixstowe
 - Southampton
-- Bremerhaven — Bremen
+- Bremerhaven — Bremen | Bremerhafen
 - Le Havre
-- Marseille — Marseilles
+- Marseille — Marseilles | Marseille-Fos | Fos-sur-Mer | Fos
 - Valencia
 - Algeciras
 - Piraeus
-- Genoa
-- Brisbane
-- Fremantle — Perth
+- Genoa — Genova
+- Brisbane — Port of Brisbane
+- Fremantle — Perth | Port of Fremantle | Freo | Kwinana
 - Port Hedland
-- Newcastle
+- Newcastle — Port of Newcastle | Newcastle NSW
 - Tokyo
 - Yokohama
-- Kobe
+- Kobe — Port of Kobe
 - Osaka
 - Nagoya
-- Auckland
-- Tauranga
-- Vancouver
-- Savannah
-- Houston
+- Auckland — Ports of Auckland
+- Tauranga — Port of Tauranga | Mount Maunganui
+- Vancouver — Port of Vancouver | Deltaport | Roberts Bank
+- Savannah — Port of Savannah | Garden City
+- Houston — Port of Houston | Houston Ship Channel
 - Seattle — Tacoma
 - Oakland
-- Santos
-- Durban
+- Santos — Port of Santos
+- Durban — Port of Durban
 - Mumbai — Bombay | Nhava Sheva | Jawaharlal Nehru Port | JNPT
-- Colombo
-- Jeddah
-- Port Said
-- Mombasa
-- Lagos — Apapa
+- Colombo — Port of Colombo
+- Jeddah — Jeddah Islamic Port | Jiddah
+- Port Said — East Port Said | Port Said East
+- Mombasa — Kilindini
+- Lagos — Apapa | Tin Can Island | Lekki
 - Liverpool
 - London — Tilbury | London Gateway
-- St Petersburg
-- Gdansk
-- Istanbul — Ambarli
+- St Petersburg — Leningrad
+- Gdansk — Danzig
+- Istanbul — Ambarli | Haydarpasa
 - Haifa
 - New Orleans
 - Montreal
 - Halifax
-- Manila
+- Manila — Port of Manila | Manila North Harbor | Manila South Harbor
 - Jakarta — Tanjung Priok
-- Ho Chi Minh City — Saigon | Cat Lai
+- Ho Chi Minh City — Saigon | Cat Lai | Cai Mep
 - Laem Chabang — Bangkok
 
-### Tier 4: obscure (72)
+### Tier 4: obscure (396)
 
 - Tanjung Pelepas
 - Tangier Med — Tanger Med | Tangier
-- Salalah
+- Salalah — Port of Salalah
 - Gioia Tauro
-- Mundra
-- Karachi
-- Chittagong
+- Mundra — Adani Mundra
+- Karachi — Port Qasim
+- Chittagong — Chattogram
 - Callao
 - Buenos Aires
 - Cartagena
@@ -109,11 +109,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hay Point
 - Port Kembla
 - Geelong
-- Adelaide
+- Adelaide — Outer Harbor
 - Darwin
 - Townsville
 - Lyttelton
-- Dalian
+- Dalian — Port of Dalian | Dairen
 - Lianyungang
 - Rizhao
 - Tangshan
@@ -160,6 +160,330 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Montevideo
 - Valparaiso
 - San Antonio
+- Hamad Port — Hamad
+- Doha
+- Bandar Abbas — Shahid Rajaee
+- Umm Qasr
+- Basra
+- Kuwait — Shuwaikh | Shuaiba
+- Aqaba
+- Beirut
+- Alexandria
+- Damietta
+- Ain Sokhna — Sokhna
+- Port Sudan
+- Berbera
+- Mogadishu
+- Lamu
+- Maputo
+- Beira
+- Walvis Bay
+- Luanda
+- Lobito
+- Pointe-Noire
+- Douala
+- Kribi
+- Lomé
+- Cotonou
+- Port Harcourt
+- Onne
+- Freetown
+- Monrovia
+- Conakry
+- Nouakchott
+- Casablanca
+- Algiers
+- Oran
+- Tunis
+- Rades
+- Tripoli
+- Misrata
+- Benghazi
+- Valletta — Marsaxlokk | Malta Freeport
+- Limassol
+- Mersin
+- Izmir
+- Thessaloniki
+- Varna
+- Burgas
+- La Spezia
+- Livorno
+- Naples — Napoli
+- Venice — Venezia
+- Taranto
+- Palermo
+- Rijeka
+- Durres
+- Sète
+- Bordeaux
+- Nantes — Saint-Nazaire
+- Brest
+- Rouen
+- Calais
+- Dover
+- Immingham
+- Grimsby
+- Hull
+- Tees — Teesport
+- Tyne
+- Grangemouth
+- Leith
+- Aberdeen
+- Belfast
+- Dublin
+- Cork
+- Bristol — Avonmouth | Portbury
+- Cardiff
+- Milford Haven
+- Holyhead
+- Harwich
+- Portsmouth
+- Plymouth
+- Thamesport
+- Medway
+- Ipswich
+- Amsterdam
+- IJmuiden
+- Vlissingen — Flushing
+- Terneuzen
+- Ghent
+- Ostend
+- Wilhelmshaven
+- JadeWeserPort
+- Kiel
+- Lübeck
+- Rostock
+- Duisburg
+- Copenhagen
+- Malmö
+- Helsingborg
+- Stockholm
+- Oslo
+- Bergen
+- Helsinki
+- Kotka
+- Tallinn — Muuga
+- Ventspils
+- Gdynia
+- Szczecin — Swinoujscie
+- Kaliningrad — Baltiysk
+- Ust-Luga
+- Primorsk
+- Murmansk
+- Arkhangelsk
+- Vladivostok
+- Nakhodka — Vostochny
+- Las Palmas
+- Santa Cruz de Tenerife
+- Tarragona
+- Huelva
+- Seville — Sevilla
+- Cádiz
+- Leixões — Porto
+- Setúbal
+- Ponta Delgada
+- Port Louis
+- Toamasina — Tamatave
+- Victoria Seychelles
+- Hambantota
+- Chennai — Madras | Ennore
+- Kolkata — Calcutta | Haldia
+- Visakhapatnam — Vizag
+- Kochi — Cochin | Vallarpadam
+- Kandla — Deendayal
+- Pipavav
+- Hazira
+- Paradip
+- Gwadar
+- Mongla
+- Yangon — Rangoon | Thilawa
+- Penang — George Town
+- Johor — Pasir Gudang
+- Kuantan
+- Bintulu
+- Kota Kinabalu
+- Surabaya — Tanjung Perak
+- Semarang
+- Belawan — Medan
+- Batam
+- Makassar
+- Davao
+- Cebu
+- Subic Bay
+- Haiphong
+- Da Nang
+- Quy Nhon
+- Sihanoukville
+- Map Ta Phut
+- Songkhla
+- Keelung
+- Taichung
+- Hakata — Fukuoka
+- Kitakyushu
+- Shimizu
+- Chiba
+- Kawasaki
+- Yokkaichi
+- Hiroshima
+- Niigata
+- Tomakomai
+- Ulsan
+- Pyeongtaek
+- Mokpo
+- Nampo
+- Rajin
+- Fuzhou
+- Quanzhou
+- Shantou
+- Zhanjiang
+- Beibu Gulf — Qinzhou | Beihai | Fangchenggang
+- Haikou
+- Yangpu
+- Zhuhai
+- Dongguan
+- Nansha
+- Taicang
+- Nantong
+- Zhenjiang
+- Nanjing
+- Wuhan
+- Chongqing
+- Suzhou
+- Yantai
+- Weihai
+- Qinhuangdao
+- Caofeidian
+- Huanghua
+- Jinzhou
+- Dandong
+- Macau
+- Sorong
+- Port Moresby — Lae
+- Suva
+- Nouméa
+- Papeete
+- Apia
+- Nuku'alofa
+- Honolulu
+- Napier
+- Port Chalmers — Dunedin
+- Nelson
+- Timaru
+- Bluff
+- Wellington — CentrePort
+- Whangarei — Marsden Point
+- New Plymouth — Port Taranaki
+- Gisborne
+- Hobart
+- Burnie
+- Bell Bay — Launceston
+- Devonport
+- Bunbury
+- Albany
+- Esperance
+- Geraldton
+- Port Walcott — Cape Lambert
+- Gove
+- Weipa
+- Abbot Point
+- Mackay
+- Cairns
+- Bundaberg
+- Whyalla
+- Port Pirie
+- Port Lincoln
+- Portland Victoria
+- Westernport — Hastings
+- Eden
+- Yamba
+- Coffs Harbour
+- Saint John
+- Quebec City
+- Thunder Bay
+- Duluth
+- Chicago
+- Detroit
+- Cleveland
+- Toledo
+- Port Arthur
+- Beaumont
+- Lake Charles
+- Mobile
+- Tampa
+- Port Everglades
+- Port Canaveral
+- Wilmington
+- Boston
+- Port of Virginia
+- Hampton Roads
+- Brownsville
+- Galveston
+- Texas City
+- Freeport Texas
+- Plaquemines
+- Baton Rouge
+- St. Louis
+- Memphis
+- Pittsburgh
+- Everett
+- San Diego
+- San Francisco
+- Stockton
+- Richmond
+- Valdez
+- Dutch Harbor — Unalaska
+- Ensenada
+- Altamira
+- Tampico
+- Coatzacoalcos
+- Progreso
+- Puerto Limón — Limon
+- Puerto Cortés
+- Puerto Quetzal
+- Acajutla
+- Corinto
+- Caucedo
+- Rio Haina
+- Port-au-Prince
+- Havana — Mariel
+- Kingston Jamaica
+- Point Lisas
+- Port of Spain
+- Bridgetown
+- Willemstad
+- Paramaribo
+- Barranquilla
+- Santa Marta
+- Buenaventura
+- Guayaquil
+- Posorja
+- Paita
+- Matarani
+- Arica
+- Iquique
+- Antofagasta
+- Mejillones
+- San Vicente
+- Talcahuano
+- Punta Arenas
+- Rosario
+- Bahía Blanca
+- Ushuaia
+- Asunción
+- Rio Grande
+- Paranaguá
+- Itajaí
+- Navegantes
+- Itapoá
+- Rio de Janeiro
+- Itaguaí — Sepetiba
+- Vitória — Tubarão
+- Salvador
+- Suape
+- Pecém
+- São Luís — Itaqui
+- Belém
+- Manaus
 
 ### Tier 6: rare jackpots (1)
 

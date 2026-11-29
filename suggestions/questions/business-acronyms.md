@@ -6,15 +6,15 @@ Rules: Any acronym or abbreviation common in business, work, finance or the offi
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (124 answers)
+## Accepted now (379 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (7)
 
-- CEO — Chief Executive Officer
-- ASAP — As soon as possible
-- HR — Human resources
+- CEO — Chief Executive Officer | Chief exec | Chief executive
+- ASAP — As soon as possible | As soon as possible please
+- HR — Human resources | Human Resources department | People and culture
 - GST — Goods and services tax
 - Ltd — Limited
 - Pty Ltd — Pty | Proprietary limited
@@ -30,7 +30,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - ROI — Return on investment
 - B2B — Business to business
 - B2C — Business to consumer
-- IPO — Initial public offering
+- IPO — Initial public offering | Float | Initial public offer
 - GDP — Gross domestic product
 - VAT — Value added tax
 - ABN — Australian Business Number
@@ -41,46 +41,46 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - ASIC — Australian Securities and Investments Commission
 - ACCC
 - EOFY — End of financial year
-- EOD — End of day
+- EOD — End of day | End of business
 - COB — Close of business
-- OOO — Out of office
+- OOO — Out of office | OOTO | Out of the office
 - FYI — For your information
 - TBC — To be confirmed
 - TBA — To be announced
-- ETA — Estimated time of arrival
-- RSVP
+- ETA — Estimated time of arrival | Expected time of arrival
+- RSVP — Répondez s'il vous plaît | Please reply
 - AGM — Annual general meeting
 - PR — Public relations
 - IT — Information technology
 
-### Tier 3: known to fans (59)
+### Tier 3: known to fans (314)
 
 - R&D — Research and development
-- P&L — Profit and loss
-- EBITDA
-- EBIT
+- P&L — Profit and loss | Profit and loss statement | PnL
+- EBITDA — Earnings before interest, taxes, depreciation and amortisation | Earnings before interest tax depreciation and amortization
+- EBIT — Earnings before interest and tax | Earnings before interest and taxes
 - EPS — Earnings per share
 - P/E — PE ratio | Price to earnings
 - NPV — Net present value
 - IRR — Internal rate of return
-- CAGR
-- YoY — Year on year
+- CAGR — Compound annual growth rate
+- YoY — Year on year | Y/Y | Year over year
 - QoQ — Quarter on quarter
 - YTD — Year to date
-- MTD
+- MTD — Month to date
 - FY — Financial year
 - Q1
 - Q2
 - Q3
 - Q4
-- SWOT — SWOT analysis
-- SMART — SMART goals
+- SWOT — SWOT analysis | Strengths weaknesses opportunities threats
+- SMART — SMART goals | Specific measurable achievable relevant time-bound
 - OKR — OKRs | Objectives and key results
 - USP — Unique selling point | Unique selling proposition
 - CRM — Customer relationship management
 - ERP — Enterprise resource planning
 - SaaS — Software as a service
-- SME — SMEs | Small and medium enterprises
+- SME — SMEs | Small and medium enterprises | Small to medium enterprise | Small and medium-sized enterprises | SMB | Small and medium business
 - MVP — Minimum viable product
 - SEO — Search engine optimisation
 - PPC — Pay per click
@@ -101,19 +101,274 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - IFRS
 - CPA
 - CA — Chartered accountant
-- MBA
-- WFH — Work from home
+- MBA — Master of Business Administration
+- WFH — Work from home | Working from home
 - PTO — Paid time off
 - KYC — Know your customer
 - AML — Anti-money laundering
-- FMCG — Fast-moving consumer goods
+- FMCG — Fast-moving consumer goods | CPG | Consumer packaged goods
 - M&A — Mergers and acquisitions
 - LBO — Leveraged buyout
-- VC — Venture capital
+- VC — Venture capital | Venture capitalist
 - Private equity
 - AUM — Assets under management
 - NFP — Not for profit
 - NGO
+- CIO — Chief Information Officer
+- CISO — Chief Information Security Officer
+- CPO — Chief Product Officer | Chief People Officer
+- CRO — Chief Revenue Officer | Chief Risk Officer
+- CHRO — Chief Human Resources Officer
+- CCO — Chief Commercial Officer | Chief Customer Officer
+- CDO — Chief Data Officer | Chief Digital Officer
+- CAO
+- CSO — Chief Strategy Officer
+- CXO — C-suite | C-level
+- GM — General manager | Gross margin
+- MD — Managing director
+- VP — Vice president
+- SVP — EVP
+- PA — Personal assistant
+- EA — Executive assistant
+- PM — Project manager | Product manager
+- BA — Business analyst
+- QA — Quality assurance | Q and A
+- QC — Quality control
+- PMO — Project management office
+- OD — Organisational development
+- L&D — Learning and development
+- IR — Investor relations | Industrial relations
+- IP — Intellectual property
+- T&C — T&Cs | Terms and conditions
+- ToS — Terms of service
+- EULA
+- GDPR
+- SOX — Sarbanes-Oxley
+- FCA
+- SEC
+- ACMA
+- APRA
+- AUSTRAC
+- FWC — Fair Work Commission
+- EEO — Equal employment opportunity
+- DEI — D&I | Diversity, equity and inclusion
+- EAP — Employee assistance program
+- EBA — Enterprise bargaining agreement
+- KRA — Key result area
+- JD — Job description
+- CV — Curriculum vitae
+- ATS — Applicant tracking system
+- OTE — On-target earnings
+- FTE — Full-time equivalent
+- PT — Part-time
+- FT — Full-time
+- TOIL — Time off in lieu
+- AL — Annual leave
+- LSL — Long service leave
+- SL — Sick leave
+- PPL — Paid parental leave
+- RDO — Rostered day off
+- Super — Superannuation
+- SG — Superannuation guarantee
+- 401(k)
+- IRA
+- ESOP — Employee share ownership plan
+- RSU — RSUs | Restricted stock units
+- LTI — Long-term incentive
+- STI — Short-term incentive
+- BAU — Business as usual
+- EOW — End of week
+- EOM — End of month
+- EOQ — End of quarter
+- EOY — End of year
+- ICYMI — In case you missed it
+- AFAIK — As far as I know
+- IMO — IMHO | In my opinion
+- FWIW — For what it's worth
+- NB — Nota bene
+- PS — Postscript
+- CC — Carbon copy
+- BCC — Blind carbon copy
+- FW — FWD | Forward
+- RE — Regarding
+- Attn — Attention
+- TBD — To be determined
+- TBH
+- N/A — Not applicable
+- NRN — No reply needed
+- NNTR — No need to reply
+- WFO — Work from office
+- RTO — Return to office
+- PIP — Performance improvement plan
+- 1:1 — One-on-one
+- QBR — Quarterly business review
+- AOP — Annual operating plan
+- MOM — Minutes of meeting
+- DM — Direct message
+- IM — Instant message
+- VPN
+- VoIP
+- HRIS
+- LMS — Learning management system
+- POC — Proof of concept | Point of contact
+- SOW — Statement of work
+- MSA — Master service agreement
+- LOI — Letter of intent
+- HOA — Heads of agreement
+- RFI — Request for information
+- EOI — Expression of interest
+- BAFO — Best and final offer
+- T&M — Time and materials
+- FOB — Free on board
+- CIF — Cost insurance and freight
+- DDP — Delivered duty paid
+- EXW — Ex works
+- Incoterms
+- 3PL — Third-party logistics
+- JIT — Just in time
+- MRP — Material requirements planning
+- MOQ — Minimum order quantity
+- RMA — Return merchandise authorisation
+- WMS — Warehouse management system
+- EDI — Electronic data interchange
+- GTIN
+- UPC — Universal Product Code
+- EAN — Barcode
+- RFID
+- OEM — Original equipment manufacturer
+- ODM
+- VAR — Value-added reseller
+- DTC — D2C | Direct to consumer
+- C2C — Consumer to consumer
+- B2G — Business to government
+- G2B
+- P2P — Peer to peer
+- O2O
+- GP — Gross profit
+- NP — Net profit
+- NOI
+- OPEX — Operating expenditure | Operating expenses
+- CAPEX — Capital expenditure
+- D&A — Depreciation and amortisation
+- SG&A — Selling, general and administrative
+- WACC — Weighted average cost of capital
+- ROE — Return on equity
+- ROA — Return on assets
+- ROCE — Return on capital employed
+- ROIC — Return on invested capital
+- ROS — Return on sales
+- EVA — Economic value added
+- FCF — Free cash flow
+- DCF — Discounted cash flow
+- EV — Enterprise value
+- EV/EBITDA
+- P/B — Price to book
+- PEG — PEG ratio
+- DPS — Dividends per share
+- DRP — Dividend reinvestment plan
+- NAV — Net asset value
+- NTA — Net tangible assets
+- MOIC
+- TSR — Total shareholder return
+- LTM — TTM | Trailing twelve months
+- H1 — H2 | First half | Second half
+- 1H — 2H
+- FY24 — FY25
+- CY — Calendar year
+- PCP — Prior corresponding period
+- BPS — Basis points
+- LIBOR
+- BBSW
+- SOFR
+- FX — Forex | Foreign exchange
+- ETF — Exchange-traded fund
+- REIT — Real estate investment trust
+- LIC — Listed investment company
+- ASX 200
+- S&P 500 — S&P
+- NYSE
+- NASDAQ
+- FTSE — FTSE 100
+- DJIA — Dow Jones | The Dow
+- LSE
+- NZX
+- HKEX
+- SGX
+- TSX
+- OTC — Over the counter
+- HFT — High-frequency trading
+- SRI — Socially responsible investing
+- SPAC
+- SPV — Special purpose vehicle
+- LLC — Limited liability company
+- LLP — Limited liability partnership
+- PLC — Public limited company
+- GmbH
+- AG
+- SA
+- BV
+- NV
+- AB
+- Oy
+- KK — Kabushiki kaisha
+- Pte Ltd — Pte
+- Sdn Bhd
+- Corp — Corporation
+- Co — Company
+- Bros — Brothers
+- NL — No liability
+- ARBN
+- IAS
+- AASB
+- FASB
+- IFRS 16
+- XBRL
+- CPA Australia
+- ACCA — CIMA
+- CFA — Chartered Financial Analyst
+- CA ANZ
+- FRM
+- CFP — Certified Financial Planner
+- AFSL — Australian Financial Services Licence
+- PDS — Product disclosure statement
+- FSG
+- SOA — Statement of advice
+- ABR — Australian Business Register
+- BSB
+- IBAN
+- SWIFT — SWIFT code | BIC
+- ACH
+- EFT — Electronic funds transfer
+- BPAY
+- NPP — PayID | Osko
+- OMG
+- BRB — Be right back
+- TTYL
+- IDK — I don't know
+- SMH
+- IRL — In real life
+- YOLO
+- TGIF — Thank God it's Friday
+- AFK — Away from keyboard
+- NSFW — Not safe for work
+- OOTD
+- AKA — Also known as
+- ETC — Et cetera
+- IE
+- EG
+- VIP — Very important person
+- PhD
+- DOB — Date of birth
+- ID
+- PIN — PIN number
+- ATM — ATM machine
+- FAQ — FAQs | Frequently asked questions
+- AI — Artificial intelligence
+- API
+- URL
+- IoT — Internet of things
+- UX — User experience
+- UI — User interface
 
 ### Tier 4: obscure (27)
 
@@ -135,9 +390,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - BYOD — Bring your own device
 - SOP — Standard operating procedure
 - SKU — Stock keeping unit
-- RRP — Recommended retail price
+- RRP — Recommended retail price | Recommended retail
 - POS — Point of sale
-- EFTPOS
+- EFTPOS — Electronic funds transfer at point of sale
 - BNPL — Buy now pay later
 - LTV — Lifetime value
 - CAC — Customer acquisition cost

@@ -41,11 +41,29 @@
     "Ammon's horn",
     "Cornu ammonis",
     "CA1",
-    "CA3"
+    "CA3",
+    "Hippocampus gland",
+    "Memory centre",
+    "Memory center"
    ],
    "tier": 1,
    "openSecret": true,
-   "lore": "Named after the seahorse, for its curled shape. In London cabbies it grows as they learn the city's streets."
+   "lore": "Named after the seahorse, for its curled shape. In London cabbies it grows as they learn the city's streets.",
+   "lenient": [
+    {
+     "said": [
+      "Hippocampus gland"
+     ],
+     "line": "Not a gland, but the hippocampus will forget you said so. Counted."
+    },
+    {
+     "said": [
+      "Memory centre",
+      "Memory center"
+     ],
+     "line": "The hippocampus, as everyone means it. Counted."
+    }
+   ]
   },
   {
    "answer": "Hypothalamus",
@@ -60,10 +78,28 @@
    "aliases": [
     "Amygdalae",
     "Amygdaloid body",
-    "Amygdaloid nucleus"
+    "Amygdaloid nucleus",
+    "Amygdala gland",
+    "Fear centre",
+    "Fear center"
    ],
    "tier": 1,
-   "lore": "From the Greek for 'almond', which it resembles in size and shape."
+   "lore": "From the Greek for 'almond', which it resembles in size and shape.",
+   "lenient": [
+    {
+     "said": [
+      "Amygdala gland"
+     ],
+     "line": "Not a gland, but the amygdala isn't frightened of you. Counted."
+    },
+    {
+     "said": [
+      "Fear centre",
+      "Fear center"
+     ],
+     "line": "The amygdala, as everyone means it. Counted."
+    }
+   ]
   },
   {
    "answer": "Cerebral cortex",
@@ -133,7 +169,8 @@
     "Anterior pituitary",
     "Posterior pituitary",
     "Adenohypophysis",
-    "Neurohypophysis"
+    "Neurohypophysis",
+    "Pituitary body"
    ],
    "tier": 2
   },
@@ -143,16 +180,26 @@
     "Pineal",
     "Pineal body",
     "Epiphysis cerebri",
-    "Third eye"
+    "Third eye",
+    "Epiphysis",
+    "Third eye gland",
+    "Seat of the soul"
    ],
    "tier": 2,
    "lore": "Named for its pine-cone shape. Descartes believed it was the principal seat of the soul.",
    "lenient": [
     {
      "said": [
-      "Third eye"
+      "Third eye",
+      "Third eye gland"
      ],
      "line": "A mystic's name for it. It is a gland, and it sees nothing at all. Counted."
+    },
+    {
+     "said": [
+      "Seat of the soul"
+     ],
+     "line": "Descartes' guess at its job. It makes melatonin instead. Counted."
     }
    ]
   },
@@ -181,7 +228,8 @@
     "Dorsolateral prefrontal cortex",
     "Ventromedial prefrontal cortex",
     "vmPFC",
-    "DLPFC"
+    "DLPFC",
+    "Prefrontal"
    ],
    "tier": 2
   },
@@ -217,7 +265,8 @@
   {
    "answer": "Limbic system",
    "aliases": [
-    "Limbic lobe"
+    "Limbic lobe",
+    "Limbic"
    ],
    "tier": 2
   },
@@ -226,16 +275,32 @@
    "aliases": [
     "Broca area",
     "Broca's region",
-    "Broca's"
+    "Broca's",
+    "Speech centre",
+    "Speech center",
+    "Language centre",
+    "Language center"
    ],
    "tier": 2,
-   "lore": "Named after Paul Broca, whose patient of 1861 could say only one word: 'tan'."
+   "lore": "Named after Paul Broca, whose patient of 1861 could say only one word: 'tan'.",
+   "lenient": [
+    {
+     "said": [
+      "Speech centre",
+      "Speech center",
+      "Language centre",
+      "Language center"
+     ],
+     "line": "Broca's area does the talking, so it takes the credit. Counted."
+    }
+   ]
   },
   {
    "answer": "Wernicke's area",
    "aliases": [
     "Wernicke area",
-    "Wernicke's"
+    "Wernicke's",
+    "Wernicke's region"
    ],
    "tier": 2
   },
@@ -301,7 +366,8 @@
    "aliases": [
     "Insular cortex",
     "Insular lobe",
-    "Island of Reil"
+    "Island of Reil",
+    "Insula of Reil"
    ],
    "tier": 3,
    "lore": "Latin for 'island': a whole lobe hidden deep inside a fold of the brain."
@@ -675,7 +741,8 @@
    "aliases": [
     "Olivary body",
     "Olivary nucleus",
-    "Olives"
+    "Olives",
+    "Inferior olive"
    ],
    "tier": 4
   },
@@ -1153,6 +1220,9 @@
   },
   {
    "answer": "Piriform cortex",
+   "aliases": [
+    "Olfactory cortex"
+   ],
    "tier": 5
   },
   {
@@ -1303,6 +1373,29 @@
    "tier": 5
   },
   {
+   "answer": "Optic radiation",
+   "aliases": [
+    "Optic radiations",
+    "Geniculocalcarine tract"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Interpeduncular nucleus",
+   "tier": 5
+  },
+  {
+   "answer": "Gustatory cortex",
+   "aliases": [
+    "Taste cortex"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Frontal operculum",
+   "tier": 5
+  },
+  {
    "answer": "Claustrum",
    "tier": 6,
    "lore": "Francis Crick was still revising a paper about it the day he died, in 2004. He suspected it might conduct consciousness."
@@ -1347,7 +1440,8 @@
    "answer": "Skull",
    "aliases": [
     "Cranium",
-    "Braincase"
+    "Braincase",
+    "Sella turcica"
    ],
    "reason": "The bone around the brain, not part of it."
   },
@@ -1377,7 +1471,9 @@
     "Trigeminal nerve",
     "Facial nerve",
     "Auditory nerve",
-    "Oculomotor nerve"
+    "Oculomotor nerve",
+    "Nerve",
+    "Nerves"
    ],
    "reason": "A nerve leaving the brain, not part of it."
   },

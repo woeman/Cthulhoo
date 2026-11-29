@@ -13,7 +13,11 @@
     "Woollies",
     "Woolworth",
     "Woolworths Metro",
-    "Countdown"
+    "Countdown",
+    "Woolys",
+    "Wollies",
+    "Woolwoths",
+    "Woolworths NZ"
    ],
    "tier": 1
   },
@@ -32,7 +36,8 @@
    "answer": "Aldi",
    "aliases": [
     "Aldi Sud",
-    "Aldi Nord"
+    "Aldi Nord",
+    "Hofer"
    ],
    "tier": 1
   },
@@ -101,6 +106,9 @@
   },
   {
    "answer": "Lidl",
+   "aliases": [
+    "Liddle"
+   ],
    "tier": 2
   },
   {
@@ -1455,6 +1463,262 @@
    ],
    "tier": 6,
    "lore": "Michael Cullen's King Kullen opened in Queens in 1930 and is often called America's first true supermarket: pile it high, sell it cheap."
+  },
+  {
+   "answer": "Biedronka",
+   "tier": 4
+  },
+  {
+   "answer": "Żabka",
+   "tier": 4
+  },
+  {
+   "answer": "Lewiatan",
+   "tier": 4
+  },
+  {
+   "answer": "Dino",
+   "tier": 4
+  },
+  {
+   "answer": "Billa",
+   "tier": 4
+  },
+  {
+   "answer": "Interspar Austria",
+   "tier": 4
+  },
+  {
+   "answer": "ICA",
+   "tier": 4
+  },
+  {
+   "answer": "Willys",
+   "tier": 4
+  },
+  {
+   "answer": "Hemköp",
+   "tier": 4
+  },
+  {
+   "answer": "Rimi",
+   "tier": 4
+  },
+  {
+   "answer": "Maxima",
+   "tier": 4
+  },
+  {
+   "answer": "Prisma",
+   "tier": 4
+  },
+  {
+   "answer": "K-Citymarket",
+   "tier": 4,
+   "aliases": [
+    "K-Market",
+    "K-Supermarket"
+   ]
+  },
+  {
+   "answer": "S-Market",
+   "tier": 4
+  },
+  {
+   "answer": "Rema 1000",
+   "tier": 4
+  },
+  {
+   "answer": "Bunnpris",
+   "tier": 4
+  },
+  {
+   "answer": "Meny",
+   "tier": 4
+  },
+  {
+   "answer": "Føtex",
+   "tier": 4
+  },
+  {
+   "answer": "Bilka",
+   "tier": 4
+  },
+  {
+   "answer": "Pingo Doce",
+   "tier": 4
+  },
+  {
+   "answer": "Continente",
+   "tier": 4
+  },
+  {
+   "answer": "Sklavenitis",
+   "tier": 4
+  },
+  {
+   "answer": "AB Vassilopoulos",
+   "tier": 4
+  },
+  {
+   "answer": "BIM",
+   "tier": 4
+  },
+  {
+   "answer": "A101",
+   "tier": 4
+  },
+  {
+   "answer": "ŞOK",
+   "tier": 4,
+   "aliases": [
+    "Sok Market"
+   ]
+  },
+  {
+   "answer": "Magnit",
+   "tier": 4
+  },
+  {
+   "answer": "Pyaterochka",
+   "tier": 4
+  },
+  {
+   "answer": "Perekrestok",
+   "tier": 4
+  },
+  {
+   "answer": "Mega Image",
+   "tier": 4
+  },
+  {
+   "answer": "Profi",
+   "tier": 4
+  },
+  {
+   "answer": "Lidl Ireland",
+   "tier": 4
+  },
+  {
+   "answer": "Soriana",
+   "tier": 4
+  },
+  {
+   "answer": "Chedraui",
+   "tier": 4
+  },
+  {
+   "answer": "Bodega Aurrera",
+   "tier": 4
+  },
+  {
+   "answer": "OXXO",
+   "tier": 4
+  },
+  {
+   "answer": "Pão de Açúcar",
+   "tier": 4
+  },
+  {
+   "answer": "Assaí",
+   "tier": 4
+  },
+  {
+   "answer": "Atacadão",
+   "tier": 4
+  },
+  {
+   "answer": "Coto",
+   "tier": 4
+  },
+  {
+   "answer": "Disco",
+   "tier": 4
+  },
+  {
+   "answer": "Líder",
+   "tier": 4
+  },
+  {
+   "answer": "Unimarc",
+   "tier": 4
+  },
+  {
+   "answer": "Tottus",
+   "tier": 4
+  },
+  {
+   "answer": "Plaza Vea",
+   "tier": 4
+  },
+  {
+   "answer": "Wong",
+   "tier": 4
+  },
+  {
+   "answer": "Hema",
+   "tier": 4,
+   "aliases": [
+    "Freshippo"
+   ]
+  },
+  {
+   "answer": "Yonghui",
+   "tier": 4
+  },
+  {
+   "answer": "RT-Mart",
+   "tier": 4
+  },
+  {
+   "answer": "CR Vanguard",
+   "tier": 4
+  },
+  {
+   "answer": "Star Bazaar",
+   "tier": 4
+  },
+  {
+   "answer": "Naivas",
+   "tier": 4
+  },
+  {
+   "answer": "Quickmart",
+   "tier": 4
+  },
+  {
+   "answer": "Choppies",
+   "tier": 4
+  },
+  {
+   "answer": "Othaim",
+   "tier": 4,
+   "aliases": [
+    "Abdullah Al Othaim"
+   ]
+  },
+  {
+   "answer": "Union Coop",
+   "tier": 4
+  },
+  {
+   "answer": "Fresh Choice",
+   "tier": 4
+  },
+  {
+   "answer": "Super Value",
+   "tier": 4
+  },
+  {
+   "answer": "NQR",
+   "tier": 4,
+   "aliases": [
+    "Not Quite Right"
+   ]
+  },
+  {
+   "answer": "Cheaper Buy Miles",
+   "tier": 4
   }
  ],
  "traps": [

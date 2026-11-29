@@ -8,75 +8,111 @@
   {
    "answer": "Synergy",
    "aliases": [
-    "Synergies"
+    "Synergies",
+    "Synergise",
+    "Synergize",
+    "Synergistic"
    ],
    "tier": 1
   },
   {
    "answer": "Circle back",
    "aliases": [
-    "Circling back"
+    "Circling back",
+    "Let's circle back"
    ],
    "tier": 1
   },
   {
    "answer": "Touch base",
+   "aliases": [
+    "Touching base"
+   ],
    "tier": 1
   },
   {
    "answer": "Think outside the box",
    "aliases": [
-    "Outside the box"
+    "Outside the box",
+    "Thinking outside the box"
    ],
    "tier": 1
   },
   {
    "answer": "Low-hanging fruit",
+   "aliases": [
+    "Low hanging fruits"
+   ],
    "tier": 1
   },
   {
    "answer": "Win-win",
+   "aliases": [
+    "Win-win situation"
+   ],
    "tier": 1
   },
   {
    "answer": "Deep dive",
+   "aliases": [
+    "Deep diving"
+   ],
    "tier": 2
   },
   {
    "answer": "Take it offline",
    "aliases": [
-    "Offline"
+    "Offline",
+    "Take this offline",
+    "Let's take this offline"
    ],
    "tier": 2
   },
   {
    "answer": "Move the needle",
+   "aliases": [
+    "Moving the needle"
+   ],
    "tier": 2
   },
   {
    "answer": "Paradigm shift",
    "aliases": [
-    "Paradigm"
+    "Paradigm",
+    "Shift the paradigm"
    ],
    "tier": 2
   },
   {
    "answer": "Leverage",
+   "aliases": [
+    "Leveraging",
+    "Leveraged"
+   ],
    "tier": 2
   },
   {
    "answer": "Bandwidth",
+   "aliases": [
+    "Don't have the bandwidth",
+    "No bandwidth"
+   ],
    "tier": 2
   },
   {
    "answer": "Going forward",
    "aliases": [
-    "Moving forward"
+    "Moving forward",
+    "Moving forwards",
+    "Go-forward"
    ],
    "tier": 2
   },
   {
    "answer": "At the end of the day",
+   "aliases": [
+    "End of the day"
+   ],
    "tier": 2
   },
   {
@@ -88,19 +124,24 @@
   },
   {
    "answer": "Drill down",
+   "aliases": [
+    "Drilling down"
+   ],
    "tier": 2
   },
   {
    "answer": "Reach out",
    "aliases": [
-    "Reaching out"
+    "Reaching out",
+    "Reached out"
    ],
    "tier": 2
   },
   {
    "answer": "Ping",
    "aliases": [
-    "Ping me"
+    "Ping me",
+    "Pinging"
    ],
    "tier": 2
   },
@@ -108,12 +149,21 @@
    "answer": "Loop in",
    "aliases": [
     "Keep me in the loop",
-    "In the loop"
+    "In the loop",
+    "Looping in",
+    "Loop me in",
+    "Cc",
+    "Bcc",
+    "Cc'd"
    ],
    "tier": 2
   },
   {
    "answer": "On the same page",
+   "aliases": [
+    "Same page",
+    "Get on the same page"
+   ],
    "tier": 2
   },
   {
@@ -122,42 +172,57 @@
   },
   {
    "answer": "Boil the ocean",
+   "aliases": [
+    "Boiling the ocean"
+   ],
    "tier": 2
   },
   {
    "answer": "Pivot",
+   "aliases": [
+    "Pivoting"
+   ],
    "tier": 2
   },
   {
    "answer": "Disrupt",
    "aliases": [
     "Disruptor",
-    "Disruption"
+    "Disruption",
+    "Disruptive",
+    "Disruptive innovation"
    ],
    "tier": 2
   },
   {
    "answer": "Value add",
    "aliases": [
-    "Added value"
+    "Added value",
+    "Value-added"
    ],
    "tier": 2
   },
   {
    "answer": "Best practice",
+   "aliases": [
+    "Best practices"
+   ],
    "tier": 2
   },
   {
    "answer": "Core competency",
    "aliases": [
-    "Core competencies"
+    "Core competencies",
+    "Core competence"
    ],
    "tier": 2
   },
   {
    "answer": "Key takeaway",
    "aliases": [
-    "Takeaways"
+    "Takeaways",
+    "Key takeaways",
+    "Takeaway"
    ],
    "tier": 2
   },
@@ -165,7 +230,11 @@
    "answer": "Action item",
    "aliases": [
     "Action items",
-    "Actionable"
+    "Actionable",
+    "Action points",
+    "Action point",
+    "Actioned",
+    "Action it"
    ],
    "tier": 2
   },
@@ -179,12 +248,17 @@
   {
    "answer": "Stakeholders",
    "aliases": [
-    "Stakeholder"
+    "Stakeholder",
+    "Stakeholder management",
+    "Key stakeholders"
    ],
    "tier": 2
   },
   {
    "answer": "Buy-in",
+   "aliases": [
+    "Get buy-in"
+   ],
    "tier": 2
   },
   {
@@ -194,7 +268,8 @@
   {
    "answer": "Ballpark",
    "aliases": [
-    "Ballpark figure"
+    "Ballpark figure",
+    "In the ballpark"
    ],
    "tier": 2
   },
@@ -211,46 +286,72 @@
   },
   {
    "answer": "Wheelhouse",
+   "aliases": [
+    "In my wheelhouse"
+   ],
    "tier": 3
   },
   {
    "answer": "Hard stop",
+   "aliases": [
+    "I have a hard stop"
+   ],
    "tier": 3
   },
   {
    "answer": "Helicopter view",
    "tier": 3,
    "aliases": [
-    "30,000-foot view"
+    "30,000-foot view",
+    "10,000 foot view",
+    "50,000 foot view",
+    "High level",
+    "At a high level"
    ]
   },
   {
    "answer": "Big picture",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Big-picture thinking"
+   ]
   },
   {
    "answer": "Granular",
+   "aliases": [
+    "Granularity"
+   ],
    "tier": 3
   },
   {
    "answer": "Holistic",
+   "aliases": [
+    "Holistically"
+   ],
    "tier": 3
   },
   {
    "answer": "Scalable",
    "aliases": [
-    "Scale"
+    "Scale",
+    "Scalability",
+    "At scale",
+    "Scale up"
    ],
    "tier": 3
   },
   {
    "answer": "Streamline",
+   "aliases": [
+    "Streamlining"
+   ],
    "tier": 3
   },
   {
    "answer": "Empower",
    "aliases": [
-    "Empowerment"
+    "Empowerment",
+    "Empowered"
    ],
    "tier": 3
   },
@@ -263,6 +364,10 @@
   },
   {
    "answer": "Learnings",
+   "aliases": [
+    "Lessons learned",
+    "Lessons learnt"
+   ],
    "tier": 3
   },
   {
@@ -282,7 +387,10 @@
   },
   {
    "answer": "Right-sizing",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Right-size"
+   ]
   },
   {
    "answer": "Downsizing",
@@ -322,6 +430,12 @@
   },
   {
    "answer": "Value proposition",
+   "aliases": [
+    "Value prop",
+    "USP",
+    "Unique selling point",
+    "Unique selling proposition"
+   ],
    "tier": 3
   },
   {
@@ -330,6 +444,9 @@
   },
   {
    "answer": "Ducks in a row",
+   "aliases": [
+    "Get our ducks in a row"
+   ],
    "tier": 3
   },
   {
@@ -342,6 +459,9 @@
   },
   {
    "answer": "Run the numbers",
+   "aliases": [
+    "Crunch the numbers"
+   ],
    "tier": 3
   },
   {
@@ -354,16 +474,25 @@
   },
   {
    "answer": "Peel the onion",
+   "aliases": [
+    "Peel back the onion",
+    "Peel back the layers"
+   ],
    "tier": 3
   },
   {
    "answer": "Drink the Kool-Aid",
+   "aliases": [
+    "Drank the Kool-Aid",
+    "Kool-Aid"
+   ],
    "tier": 3
   },
   {
    "answer": "Eat your own dog food",
    "aliases": [
-    "Dogfooding"
+    "Dogfooding",
+    "Eating our own dog food"
    ],
    "tier": 3
   },
@@ -381,7 +510,12 @@
   },
   {
    "answer": "Put a pin in it",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Pin it",
+    "Park that",
+    "Car park it"
+   ]
   },
   {
    "answer": "Park it",
@@ -393,21 +527,33 @@
   {
    "answer": "Let's unpack that",
    "aliases": [
-    "Unpack"
+    "Unpack",
+    "Unpack that"
    ],
    "tier": 3
   },
   {
    "answer": "Per my last email",
+   "aliases": [
+    "As per my last email",
+    "As per my previous email"
+   ],
    "tier": 3
   },
   {
    "answer": "Hope this email finds you well",
+   "aliases": [
+    "I hope this finds you well",
+    "Hope you're well"
+   ],
    "tier": 3
   },
   {
    "answer": "Quick question",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Quick one"
+   ]
   },
   {
    "answer": "Quick chat",
@@ -460,7 +606,11 @@
   },
   {
    "answer": "Stand-up",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Stand-up meeting",
+    "Daily stand-up"
+   ]
   },
   {
    "answer": "Growth hacking",
@@ -534,6 +684,1301 @@
    "answer": "Mushroom management",
    "tier": 6,
    "lore": "Keeping staff in the dark and feeding them manure. The phrase dates back to at least the 1970s. The deep runs its own department this way."
+  },
+  {
+   "answer": "Move the goalposts",
+   "tier": 3,
+   "aliases": [
+    "Shifting the goalposts"
+   ]
+  },
+  {
+   "answer": "Open the kimono",
+   "tier": 3
+  },
+  {
+   "answer": "Punch a puppy",
+   "tier": 3
+  },
+  {
+   "answer": "Price point",
+   "tier": 3
+  },
+  {
+   "answer": "Ecosystem play",
+   "tier": 3
+  },
+  {
+   "answer": "Wins",
+   "tier": 3,
+   "aliases": [
+    "Small wins"
+   ]
+  },
+  {
+   "answer": "Lean in",
+   "tier": 3,
+   "aliases": [
+    "Leaning in"
+   ]
+  },
+  {
+   "answer": "Lean",
+   "tier": 3
+  },
+  {
+   "answer": "Lean startup",
+   "tier": 3
+  },
+  {
+   "answer": "Agile methodology",
+   "tier": 3,
+   "aliases": [
+    "Agile working"
+   ]
+  },
+  {
+   "answer": "Hustle culture",
+   "tier": 3
+  },
+  {
+   "answer": "Grind",
+   "tier": 3
+  },
+  {
+   "answer": "Rise and grind",
+   "tier": 3
+  },
+  {
+   "answer": "Hustle and grind",
+   "tier": 3
+  },
+  {
+   "answer": "Crush it",
+   "tier": 3,
+   "aliases": [
+    "Crushing it"
+   ]
+  },
+  {
+   "answer": "Killing it",
+   "tier": 3
+  },
+  {
+   "answer": "Rockstar",
+   "tier": 3,
+   "aliases": [
+    "Ninja",
+    "Guru",
+    "Wizard",
+    "Evangelist"
+   ]
+  },
+  {
+   "answer": "10x",
+   "tier": 3,
+   "aliases": [
+    "10x engineer",
+    "10x developer"
+   ]
+  },
+  {
+   "answer": "Fail fast",
+   "tier": 3,
+   "aliases": [
+    "Fail fast fail often",
+    "Fail forward"
+   ]
+  },
+  {
+   "answer": "Move fast and break things",
+   "tier": 3
+  },
+  {
+   "answer": "Minimum viable product",
+   "tier": 3,
+   "aliases": [
+    "MVP"
+   ]
+  },
+  {
+   "answer": "Product-market fit",
+   "tier": 3
+  },
+  {
+   "answer": "Go to market",
+   "tier": 3,
+   "aliases": [
+    "GTM"
+   ]
+  },
+  {
+   "answer": "Time to market",
+   "tier": 3
+  },
+  {
+   "answer": "Blue ocean",
+   "tier": 3,
+   "aliases": [
+    "Blue ocean strategy",
+    "Red ocean"
+   ]
+  },
+  {
+   "answer": "First-mover advantage",
+   "tier": 3,
+   "aliases": [
+    "First mover"
+   ]
+  },
+  {
+   "answer": "Land and expand",
+   "tier": 3
+  },
+  {
+   "answer": "Upsell",
+   "tier": 3,
+   "aliases": [
+    "Upselling",
+    "Cross-sell",
+    "Cross-selling"
+   ]
+  },
+  {
+   "answer": "Funnel",
+   "tier": 3,
+   "aliases": [
+    "Sales funnel",
+    "Top of funnel",
+    "Bottom of funnel"
+   ]
+  },
+  {
+   "answer": "Pipeline",
+   "tier": 3,
+   "aliases": [
+    "In the pipeline"
+   ]
+  },
+  {
+   "answer": "Conversion",
+   "tier": 3,
+   "aliases": [
+    "Conversion rate"
+   ]
+  },
+  {
+   "answer": "Churn",
+   "tier": 3,
+   "aliases": [
+    "Churn rate"
+   ]
+  },
+  {
+   "answer": "KPI",
+   "tier": 3,
+   "aliases": [
+    "KPIs",
+    "Key performance indicators",
+    "Key performance indicator"
+   ]
+  },
+  {
+   "answer": "OKR",
+   "tier": 3,
+   "aliases": [
+    "OKRs",
+    "Objectives and key results"
+   ]
+  },
+  {
+   "answer": "ROI",
+   "tier": 3,
+   "aliases": [
+    "Return on investment"
+   ]
+  },
+  {
+   "answer": "SMART goals",
+   "tier": 3,
+   "aliases": [
+    "SMART"
+   ]
+  },
+  {
+   "answer": "SWOT",
+   "tier": 3,
+   "aliases": [
+    "SWOT analysis"
+   ]
+  },
+  {
+   "answer": "Benchmarking",
+   "tier": 3,
+   "aliases": [
+    "Benchmark"
+   ]
+  },
+  {
+   "answer": "Best-in-class",
+   "tier": 3,
+   "aliases": [
+    "World-class"
+   ]
+  },
+  {
+   "answer": "Industry-leading",
+   "tier": 3,
+   "aliases": [
+    "Market-leading",
+    "Market leader"
+   ]
+  },
+  {
+   "answer": "Robust",
+   "tier": 3,
+   "aliases": [
+    "Robust solution"
+   ]
+  },
+  {
+   "answer": "Seamless",
+   "tier": 3,
+   "aliases": [
+    "Seamlessly"
+   ]
+  },
+  {
+   "answer": "End-to-end",
+   "tier": 3
+  },
+  {
+   "answer": "Turnkey",
+   "tier": 3,
+   "aliases": [
+    "Turnkey solution"
+   ]
+  },
+  {
+   "answer": "Plug and play",
+   "tier": 3
+  },
+  {
+   "answer": "Out of the box",
+   "tier": 3
+  },
+  {
+   "answer": "Solution",
+   "tier": 3,
+   "aliases": [
+    "Solutions",
+    "Solutioning",
+    "Solutionise"
+   ]
+  },
+  {
+   "answer": "Use case",
+   "tier": 3,
+   "aliases": [
+    "Use cases"
+   ]
+  },
+  {
+   "answer": "Learnings and insights",
+   "tier": 3,
+   "aliases": [
+    "Insights",
+    "Actionable insights"
+   ]
+  },
+  {
+   "answer": "Alignment",
+   "tier": 3,
+   "aliases": [
+    "Aligned",
+    "Let's align",
+    "Alignment meeting"
+   ]
+  },
+  {
+   "answer": "Cadence",
+   "tier": 3,
+   "aliases": [
+    "Regular cadence"
+   ]
+  },
+  {
+   "answer": "Bandwidth issue",
+   "tier": 3
+  },
+  {
+   "answer": "Capacity",
+   "tier": 3
+  },
+  {
+   "answer": "Resource",
+   "tier": 3,
+   "aliases": [
+    "Resourcing",
+    "Under-resourced"
+   ]
+  },
+  {
+   "answer": "Upskill",
+   "tier": 3,
+   "aliases": [
+    "Upskilling",
+    "Reskilling"
+   ]
+  },
+  {
+   "answer": "Talent",
+   "tier": 3,
+   "aliases": [
+    "Talent acquisition",
+    "Human capital"
+   ]
+  },
+  {
+   "answer": "Culture fit",
+   "tier": 3,
+   "aliases": [
+    "Cultural fit"
+   ]
+  },
+  {
+   "answer": "Work-life balance",
+   "tier": 3
+  },
+  {
+   "answer": "Quiet quitting",
+   "tier": 3,
+   "aliases": [
+    "Quiet firing"
+   ]
+  },
+  {
+   "answer": "Bare minimum Monday",
+   "tier": 3
+  },
+  {
+   "answer": "Hybrid working",
+   "tier": 3,
+   "aliases": [
+    "Hybrid"
+   ]
+  },
+  {
+   "answer": "WFH",
+   "tier": 3,
+   "aliases": [
+    "Working from home",
+    "Work from home"
+   ]
+  },
+  {
+   "answer": "Return to office",
+   "tier": 3,
+   "aliases": [
+    "RTO"
+   ]
+  },
+  {
+   "answer": "Hot-desking",
+   "tier": 3,
+   "aliases": [
+    "Hot desk"
+   ]
+  },
+  {
+   "answer": "Circle the wagons",
+   "tier": 3
+  },
+  {
+   "answer": "Close of play",
+   "tier": 3,
+   "aliases": [
+    "COB",
+    "Close of business",
+    "EOD",
+    "End of day",
+    "EOP"
+   ]
+  },
+  {
+   "answer": "By end of week",
+   "tier": 3,
+   "aliases": [
+    "EOW"
+   ]
+  },
+  {
+   "answer": "ASAP",
+   "tier": 3,
+   "aliases": [
+    "As soon as possible"
+   ]
+  },
+  {
+   "answer": "FYI",
+   "tier": 3,
+   "aliases": [
+    "For your information"
+   ]
+  },
+  {
+   "answer": "FYA",
+   "tier": 3
+  },
+  {
+   "answer": "TL;DR",
+   "tier": 3
+  },
+  {
+   "answer": "Net-net",
+   "tier": 3
+  },
+  {
+   "answer": "Long story short",
+   "tier": 3
+  },
+  {
+   "answer": "Double-click on that",
+   "tier": 3,
+   "aliases": [
+    "Double click"
+   ]
+  },
+  {
+   "answer": "Lean into",
+   "tier": 3,
+   "aliases": [
+    "Lean into it"
+   ]
+  },
+  {
+   "answer": "Level set",
+   "tier": 3
+  },
+  {
+   "answer": "Socialise",
+   "tier": 3,
+   "aliases": [
+    "Socialize",
+    "Socialise it"
+   ]
+  },
+  {
+   "answer": "Swim lane",
+   "tier": 3,
+   "aliases": [
+    "Swimlanes",
+    "Stay in your lane"
+   ]
+  },
+  {
+   "answer": "Silo",
+   "tier": 3,
+   "aliases": [
+    "Silos",
+    "Siloed",
+    "Break down silos"
+   ]
+  },
+  {
+   "answer": "Joined-up thinking",
+   "tier": 3,
+   "aliases": [
+    "Joined up"
+   ]
+  },
+  {
+   "answer": "Cross-functional",
+   "tier": 3
+  },
+  {
+   "answer": "Matrix",
+   "tier": 3,
+   "aliases": [
+    "Matrix management"
+   ]
+  },
+  {
+   "answer": "Ladder up",
+   "tier": 3,
+   "aliases": [
+    "Ladders up"
+   ]
+  },
+  {
+   "answer": "Tee up",
+   "tier": 3,
+   "aliases": [
+    "Teed up"
+   ]
+  },
+  {
+   "answer": "Tee it up",
+   "tier": 3
+  },
+  {
+   "answer": "Punt",
+   "tier": 3,
+   "aliases": [
+    "Punt it",
+    "Kick the can",
+    "Kick the can down the road"
+   ]
+  },
+  {
+   "answer": "Low-hanging",
+   "tier": 3
+  },
+  {
+   "answer": "Moving parts",
+   "tier": 3,
+   "aliases": [
+    "Lots of moving parts"
+   ]
+  },
+  {
+   "answer": "Heavy lifting",
+   "tier": 3,
+   "aliases": [
+    "Do the heavy lifting"
+   ]
+  },
+  {
+   "answer": "Open door policy",
+   "tier": 3,
+   "aliases": [
+    "My door is always open"
+   ]
+  },
+  {
+   "answer": "Run with it",
+   "tier": 3,
+   "aliases": [
+    "Run with that"
+   ]
+  },
+  {
+   "answer": "Get the ball rolling",
+   "tier": 3,
+   "aliases": [
+    "Ball rolling"
+   ]
+  },
+  {
+   "answer": "Keep me posted",
+   "tier": 3,
+   "aliases": [
+    "Keep you posted"
+   ]
+  },
+  {
+   "answer": "Pushback",
+   "tier": 3
+  },
+  {
+   "answer": "Ask",
+   "tier": 3,
+   "aliases": [
+    "Big ask",
+    "What's the ask"
+   ]
+  },
+  {
+   "answer": "Flag",
+   "tier": 3,
+   "aliases": [
+    "Flagging",
+    "Red flag",
+    "Raise a flag"
+   ]
+  },
+  {
+   "answer": "Escalate",
+   "tier": 3,
+   "aliases": [
+    "Escalation"
+   ]
+  },
+  {
+   "answer": "Hard deadline",
+   "tier": 3
+  },
+  {
+   "answer": "Due diligence",
+   "tier": 3,
+   "aliases": [
+    "DD"
+   ]
+  },
+  {
+   "answer": "Sanity check",
+   "tier": 3
+  },
+  {
+   "answer": "Dot the i's and cross the t's",
+   "tier": 3,
+   "aliases": [
+    "Dot the i's",
+    "Cross the t's"
+   ]
+  },
+  {
+   "answer": "Tick the box",
+   "tier": 3,
+   "aliases": [
+    "Tick-box",
+    "Box-ticking",
+    "Check the box",
+    "Checkbox exercise"
+   ]
+  },
+  {
+   "answer": "Bells and whistles",
+   "tier": 3
+  },
+  {
+   "answer": "Nice to have",
+   "tier": 3,
+   "aliases": [
+    "Must have",
+    "Need to have"
+   ]
+  },
+  {
+   "answer": "Table stakes",
+   "tier": 3
+  },
+  {
+   "answer": "Reinvent the wheel",
+   "tier": 3,
+   "aliases": [
+    "Don't reinvent the wheel"
+   ]
+  },
+  {
+   "answer": "Boots on the ground",
+   "tier": 3
+  },
+  {
+   "answer": "All hands",
+   "tier": 3,
+   "aliases": [
+    "All hands on deck"
+   ]
+  },
+  {
+   "answer": "Town hall",
+   "tier": 3
+  },
+  {
+   "answer": "Offsite",
+   "tier": 3,
+   "aliases": [
+    "Away day"
+   ]
+  },
+  {
+   "answer": "Team building",
+   "tier": 3
+  },
+  {
+   "answer": "Trust fall",
+   "tier": 3
+  },
+  {
+   "answer": "Icebreaker",
+   "tier": 3
+  },
+  {
+   "answer": "Breakout session",
+   "tier": 3,
+   "aliases": [
+    "Breakout room",
+    "Breakouts"
+   ]
+  },
+  {
+   "answer": "Brain dump",
+   "tier": 3
+  },
+  {
+   "answer": "Mind map",
+   "tier": 3,
+   "aliases": [
+    "Mind mapping"
+   ]
+  },
+  {
+   "answer": "Post-it notes",
+   "tier": 3,
+   "aliases": [
+    "Sticky notes",
+    "Post-its"
+   ]
+  },
+  {
+   "answer": "Whiteboard",
+   "tier": 3,
+   "aliases": [
+    "Whiteboarding",
+    "Whiteboard session"
+   ]
+  },
+  {
+   "answer": "Retro",
+   "tier": 3,
+   "aliases": [
+    "Retrospective"
+   ]
+  },
+  {
+   "answer": "Post-mortem",
+   "tier": 3,
+   "aliases": [
+    "Lessons-learned session"
+   ]
+  },
+  {
+   "answer": "Value creation",
+   "tier": 3,
+   "aliases": [
+    "Create value",
+    "Shareholder value",
+    "Stakeholder value"
+   ]
+  },
+  {
+   "answer": "Rightshoring",
+   "tier": 3,
+   "aliases": [
+    "Offshoring",
+    "Nearshoring",
+    "Outsourcing",
+    "Insourcing"
+   ]
+  },
+  {
+   "answer": "Cost savings",
+   "tier": 3,
+   "aliases": [
+    "Cost optimisation",
+    "Cost optimization",
+    "Efficiencies",
+    "Efficiency gains"
+   ]
+  },
+  {
+   "answer": "Transformation",
+   "tier": 3,
+   "aliases": [
+    "Digital transformation",
+    "Transformational"
+   ]
+  },
+  {
+   "answer": "Innovation",
+   "tier": 3,
+   "aliases": [
+    "Innovate",
+    "Innovative"
+   ]
+  },
+  {
+   "answer": "Unicorn startup",
+   "tier": 3,
+   "aliases": [
+    "Decacorn"
+   ]
+  },
+  {
+   "answer": "Exit strategy",
+   "tier": 3,
+   "aliases": [
+    "Exit"
+   ]
+  },
+  {
+   "answer": "Burn",
+   "tier": 3,
+   "aliases": [
+    "Cash burn"
+   ]
+  },
+  {
+   "answer": "Bootstrapping",
+   "tier": 3,
+   "aliases": [
+    "Bootstrap"
+   ]
+  },
+  {
+   "answer": "Pre-revenue",
+   "tier": 3,
+   "aliases": [
+    "Post-revenue"
+   ]
+  },
+  {
+   "answer": "Series A",
+   "tier": 3,
+   "aliases": [
+    "Seed round",
+    "Funding round"
+   ]
+  },
+  {
+   "answer": "Hockey stick",
+   "tier": 3,
+   "aliases": [
+    "Hockey-stick growth"
+   ]
+  },
+  {
+   "answer": "Up and to the right",
+   "tier": 3
+  },
+  {
+   "answer": "Exponential growth",
+   "tier": 3,
+   "aliases": [
+    "Hypergrowth",
+    "Blitzscaling"
+   ]
+  },
+  {
+   "answer": "Network effects",
+   "tier": 3,
+   "aliases": [
+    "Network effect"
+   ]
+  },
+  {
+   "answer": "Platform play",
+   "tier": 3
+  },
+  {
+   "answer": "Monetise",
+   "tier": 3,
+   "aliases": [
+    "Monetize",
+    "Monetisation",
+    "Monetization"
+   ]
+  },
+  {
+   "answer": "Eyeballs",
+   "tier": 3
+  },
+  {
+   "answer": "Engagement",
+   "tier": 3,
+   "aliases": [
+    "Engagement metrics"
+   ]
+  },
+  {
+   "answer": "Stickiness",
+   "tier": 3,
+   "aliases": [
+    "Sticky"
+   ]
+  },
+  {
+   "answer": "Growth mindset",
+   "tier": 3,
+   "aliases": [
+    "Fixed mindset"
+   ]
+  },
+  {
+   "answer": "Data-driven",
+   "tier": 3,
+   "aliases": [
+    "Datafication"
+   ]
+  },
+  {
+   "answer": "Big data",
+   "tier": 3
+  },
+  {
+   "answer": "AI-powered",
+   "tier": 3,
+   "aliases": [
+    "AI first"
+   ]
+  },
+  {
+   "answer": "Cloud-first",
+   "tier": 3,
+   "aliases": [
+    "Cloud native",
+    "Mobile-first"
+   ]
+  },
+  {
+   "answer": "Digital native",
+   "tier": 3
+  },
+  {
+   "answer": "Paradigm-shifting",
+   "tier": 3
+  },
+  {
+   "answer": "Next-gen",
+   "tier": 3,
+   "aliases": [
+    "Next generation"
+   ]
+  },
+  {
+   "answer": "Future-proof",
+   "tier": 3,
+   "aliases": [
+    "Future-proofing"
+   ]
+  },
+  {
+   "answer": "Purpose-driven",
+   "tier": 3,
+   "aliases": [
+    "Purpose",
+    "Our why",
+    "Find your why",
+    "Start with why"
+   ]
+  },
+  {
+   "answer": "Authentic",
+   "tier": 3,
+   "aliases": [
+    "Authenticity",
+    "Bring your whole self to work"
+   ]
+  },
+  {
+   "answer": "Wellness",
+   "tier": 3,
+   "aliases": [
+    "Wellbeing",
+    "Self-care"
+   ]
+  },
+  {
+   "answer": "Resilience",
+   "tier": 3,
+   "aliases": [
+    "Resilient"
+   ]
+  },
+  {
+   "answer": "Pivot to video",
+   "tier": 3
+  },
+  {
+   "answer": "Content",
+   "tier": 3,
+   "aliases": [
+    "Thought leadership content"
+   ]
+  },
+  {
+   "answer": "Personal brand",
+   "tier": 3,
+   "aliases": [
+    "Personal branding"
+   ]
+  },
+  {
+   "answer": "Networking",
+   "tier": 3,
+   "aliases": [
+    "Working the room"
+   ]
+  },
+  {
+   "answer": "Pick your brain",
+   "tier": 3,
+   "aliases": [
+    "Can I pick your brain"
+   ]
+  },
+  {
+   "answer": "Coffee chat",
+   "tier": 3,
+   "aliases": [
+    "Grab a coffee",
+    "Virtual coffee"
+   ]
+  },
+  {
+   "answer": "Rain check",
+   "tier": 3,
+   "aliases": [
+    "Take a rain check"
+   ]
+  },
+  {
+   "answer": "Open to work",
+   "tier": 3,
+   "aliases": [
+    "Hashtag open to work"
+   ]
+  },
+  {
+   "answer": "Humbled and honoured",
+   "tier": 3,
+   "aliases": [
+    "Humbled",
+    "Thrilled to announce",
+    "Excited to share"
+   ]
+  },
+  {
+   "answer": "Learn more",
+   "tier": 3,
+   "aliases": [
+    "Let's connect",
+    "Let's talk",
+    "Let's chat",
+    "Let's discuss",
+    "Let's sync",
+    "Let's touch base",
+    "Let's huddle"
+   ]
+  },
+  {
+   "answer": "Huddle",
+   "tier": 3,
+   "aliases": [
+    "Quick huddle"
+   ]
+  },
+  {
+   "answer": "Blamestorm",
+   "tier": 4,
+   "aliases": [
+    "Blamestorming session"
+   ]
+  },
+  {
+   "answer": "Mushroom treatment",
+   "tier": 4
+  },
+  {
+   "answer": "Seagull manager",
+   "tier": 4,
+   "aliases": [
+    "Seagull management"
+   ]
+  },
+  {
+   "answer": "Swoop and poop",
+   "tier": 4
+  },
+  {
+   "answer": "Death by PowerPoint",
+   "tier": 4,
+   "aliases": [
+    "Death by meeting"
+   ]
+  },
+  {
+   "answer": "Meeting that could have been an email",
+   "tier": 4,
+   "aliases": [
+    "This could have been an email"
+   ]
+  },
+  {
+   "answer": "Reply all",
+   "tier": 4
+  },
+  {
+   "answer": "Out of office",
+   "tier": 4,
+   "aliases": [
+    "OOO"
+   ]
+  },
+  {
+   "answer": "Back-to-back",
+   "tier": 4,
+   "aliases": [
+    "Back to back meetings"
+   ]
+  },
+  {
+   "answer": "Wins and learnings",
+   "tier": 4
+  },
+  {
+   "answer": "Pre-meeting",
+   "tier": 4,
+   "aliases": [
+    "Pre-meet",
+    "Meeting before the meeting"
+   ]
+  },
+  {
+   "answer": "Bio break",
+   "tier": 4
+  },
+  {
+   "answer": "Comfort break",
+   "tier": 4
+  },
+  {
+   "answer": "Hard pass",
+   "tier": 4,
+   "aliases": [
+    "Soft launch",
+    "Soft pass"
+   ]
+  },
+  {
+   "answer": "Low-touch",
+   "tier": 4,
+   "aliases": [
+    "High-touch"
+   ]
+  },
+  {
+   "answer": "Run rate",
+   "tier": 4
+  },
+  {
+   "answer": "EBITDA",
+   "tier": 4
+  },
+  {
+   "answer": "Top line",
+   "tier": 4
+  },
+  {
+   "answer": "Headwinds",
+   "tier": 4,
+   "aliases": [
+    "Tailwinds",
+    "Headwind",
+    "Tailwind"
+   ]
+  },
+  {
+   "answer": "Green shoots",
+   "tier": 4
+  },
+  {
+   "answer": "Dry powder",
+   "tier": 4
+  },
+  {
+   "answer": "Boil the frog",
+   "tier": 4
+  },
+  {
+   "answer": "Dead cat bounce",
+   "tier": 4
+  },
+  {
+   "answer": "Cash cow",
+   "tier": 4
+  },
+  {
+   "answer": "Dogs and stars",
+   "tier": 4,
+   "aliases": [
+    "Question marks",
+    "BCG matrix"
+   ]
+  },
+  {
+   "answer": "Moonshot",
+   "tier": 4,
+   "aliases": [
+    "Moonshot thinking"
+   ]
+  },
+  {
+   "answer": "Skunkworks",
+   "tier": 4
+  },
+  {
+   "answer": "Lighthouse customer",
+   "tier": 4,
+   "aliases": [
+    "Lighthouse project"
+   ]
+  },
+  {
+   "answer": "Beachhead",
+   "tier": 4,
+   "aliases": [
+    "Beachhead market"
+   ]
+  },
+  {
+   "answer": "Shift left",
+   "tier": 4
+  },
+  {
+   "answer": "Single source of truth",
+   "tier": 4,
+   "aliases": [
+    "SSOT"
+   ]
+  },
+  {
+   "answer": "Golden thread",
+   "tier": 4
+  },
+  {
+   "answer": "PowerPoint",
+   "tier": 4,
+   "aliases": [
+    "Deck",
+    "Slide deck",
+    "Pitch deck"
+   ],
+   "lenient": [
+    {
+     "line": "A thing in the meeting rather than a phrase. The deep has seen the slides. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Spreadsheet",
+   "tier": 4,
+   "aliases": [
+    "Excel",
+    "Gantt chart"
+   ],
+   "lenient": [
+    {
+     "line": "Office kit, not jargon. Counted, wearily."
+    }
+   ]
+  },
+  {
+   "answer": "Not a problem, an opportunity",
+   "aliases": [
+    "It's not a problem, it's an opportunity"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pivot table",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A spreadsheet tool, but the deep has sat through the meeting. Counted."
+    }
+   ]
   }
  ],
  "traps": [
