@@ -1,0 +1,46 @@
+id: accounting-why-accountant
+text: Name a reason someone might hire an accountant.
+flavor: The accountant came highly recommended. He knows where every dollar went, and every diver.
+rules: Any reason a person, family or business might pay an accountant or bookkeeper.
+section: The profession
+---
+1 Tax return | Tax | Doing taxes | Do my tax | Lodging tax
+1 Save money | Save tax | Pay less tax | Tax refund | Get a bigger refund
+1 Bookkeeping | Keep the books | Records | Record keeping
+1 Starting a business | New business | Set up a business | Business advice
+1 Payroll | Paying staff | Wages
+1 Budget | Budgeting | Help with money | Money advice | Managing money
+2 BAS | GST | Business activity statement
+2 Audit | Auditing | Financial audit
+2 Financial statements | Accounts | Annual accounts | Reports | Profit and loss
+2 Too busy | No time | Save time
+2 Confusing | Too complicated | Tax is hard | Don't understand tax
+2 Avoid mistakes | Accuracy | Get it right | Avoid fines | Avoid penalties
+2 ATO audit | ATO letter | Trouble with the ATO | Tax debt | Tax problems
+2 Buying a house | Home loan | Mortgage | Loan application
+2 Investments | Shares | Investment property | Rental property | Capital gains
+2 Superannuation | Super | Self-managed super fund | SMSF | Retirement
+2 Inheritance | Estate | Deceased estate | Will
+2 Divorce | Separation | Property settlement
+2 Selling a business | Buying a business | Business valuation | Valuation
+2 Business plan | Forecasting | Cash flow forecast | Planning
+2 Grants | Government grants | R&D tax incentive
+2 Raising money | Investors | Due diligence
+2 Fraud | Fraud investigation | Forensic accounting :: Forensic accountants trace money in fraud and court cases.
+2 Company structure | Setting up a company | Trust | Partnership
+2 Peace of mind | Less stress | Worry
+2 Expertise | Knowledge | Advice | Experience
+2 Debt | Debt help | Bankruptcy | Insolvency | Liquidation | Administration
+2 Software | Xero | MYOB | QuickBooks | Setting up software
+2 Cost control | Cutting costs
+2 Pricing | Setting prices
+2 Overseas income | Foreign income | Moving overseas
+2 Crypto | Cryptocurrency tax
+2 Farm | Farming | Primary production
+2 Charity | Not-for-profit | Club treasurer
+2 Required by law | Legal requirement | Company law
+2 Bank requires it | Lender requires it
+3 Succession planning
+3 Transfer pricing
+3 Tax residency | Residency
+6 Catching a criminal | Al Capone :: Al Capone was jailed in 1931 for tax evasion after Treasury accountant Frank Wilson traced his hidden income.

@@ -1,0 +1,47 @@
+id: accounting-departments
+text: Name a department you might find in a big company.
+flavor: Every floor of the drowned head office has a department. The bottom floor's sign has worn away.
+rules: Any department, team or division that a large company commonly has.
+section: Starters
+---
+1 HR | Human resources | People and culture | People team | Personnel
+1 Finance | Accounts | Accounting | Accounts department | Accounts payable | Accounts receivable
+1 Marketing
+1 Sales
+1 IT | Information technology | Tech | Technology | Tech support | Help desk
+1 Customer service | Customer support | Call centre | Customer care | Customer experience
+2 Legal | Legal department | Lawyers | Compliance
+2 Payroll
+2 Operations | Ops
+2 Research and development | R&D | Research | Innovation
+2 Production | Manufacturing | Factory | Factory floor
+2 Purchasing | Procurement | Buying
+2 Logistics | Shipping | Distribution | Warehouse | Supply chain | Dispatch
+2 Administration | Admin | Reception | Front desk
+2 Management | Executive | Board | Leadership | C-suite | Head office
+2 Public relations | PR | Communications | Comms | Media
+2 Advertising
+2 Design | Product design | Creative
+2 Engineering | Software engineering | Development
+2 Quality control | Quality assurance | QA
+2 Health and safety | WHS | OHS | Safety
+2 Audit | Internal audit | Risk | Risk management
+2 Strategy | Planning | Business development
+2 Investor relations
+2 Tax | Treasury
+2 Security
+2 Facilities | Maintenance | Cleaning
+2 Training | Learning and development | L&D
+2 Recruitment | Talent | Hiring | Talent acquisition
+2 Data | Analytics | Business intelligence
+2 Product | Product management
+2 Digital | E-commerce | Online | Social media
+2 Credit | Collections | Debt collection
+2 Mail room | Mailroom | Post room
+2 Sustainability | ESG
+2 Events
+2 Partnerships | Sponsorship
+3 Corporate affairs | Government relations
+3 Company secretary | Secretariat
+3 Mergers and acquisitions | M&A
+6 Skunkworks :: "Skunk Works" was Lockheed's secret 1940s jet team. Now any small, secret team working on new ideas is called a skunkworks.

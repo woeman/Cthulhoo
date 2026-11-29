@@ -1,0 +1,35 @@
+id: accounting-public-holidays
+text: Name a public holiday in Australia.
+flavor: Penalty rates apply on public holidays. In the deep, every day is a public holiday, and the rate is terrible.
+rules: Any national, state or territory public holiday in Australia, including local show days.
+section: Starters
+---
+1 Christmas | Christmas Day
+1 Boxing Day
+1 New Year's Day | New Years Day | New Year
+1 Australia Day | 26 January
+1 Anzac Day | 25 April
+1 Easter | Good Friday | Easter Monday | Easter Saturday | Easter Sunday
+2 King's Birthday | Queen's Birthday | King's Birthday holiday | Queens Birthday
+2 Labour Day | Eight Hours Day | May Day
+2 Melbourne Cup | Melbourne Cup Day | Cup Day
+2 AFL Grand Final | Grand Final Friday | Friday before the AFL Grand Final
+2 Bank holiday | Bank Holiday
+2 Canberra Day
+2 Reconciliation Day
+2 Adelaide Cup | Adelaide Cup Day
+2 Western Australia Day | WA Day | Foundation Day
+2 Picnic Day :: The Northern Territory's Picnic Day, on the first Monday of August, is a public holiday.
+2 Royal Queensland Show | Ekka | Ekka Wednesday | Show Day | Show holiday
+2 Royal Hobart Regatta | Hobart Regatta | Regatta Day
+2 Recreation Day
+2 Proclamation Day
+2 Christmas Eve | New Year's Eve
+2 Hobart Show Day | Launceston Show Day
+2 Family and Community Day
+2 National Day of Mourning :: A one-off public holiday was held on 22 September 2022 for the death of Queen Elizabeth II.
+3 Devonport Cup | Burnie Show
+3 Alice Springs Show Day | Borroloola Show Day
+6 King Island Show :: Local show days, like the King Island Show in Tasmania, are public holidays only in their own area.
+x NAIDOC Week | NAIDOC :: NAIDOC Week is a national celebration, but it is not a public holiday.
+x Halloween | Valentine's Day | Mother's Day | Father's Day :: A day people celebrate, but not a public holiday.

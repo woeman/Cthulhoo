@@ -1,0 +1,53 @@
+id: accounting-employee-pay
+text: Name a way a business pays or rewards its workers.
+flavor: The company paid its divers in gold coins, cast in shapes no mint has ever used.
+rules: Any form of pay, bonus, benefit or reward an employer gives staff.
+section: Recording
+---
+1 Wages | Wage | Hourly rate | Hourly pay | Pay
+1 Salary
+1 Bonus | Bonuses | Christmas bonus | Performance bonus
+1 Superannuation | Super | Super contributions
+1 Overtime | Overtime pay
+1 Pay rise | Raise | Promotion
+2 Commission | Sales commission
+2 Penalty rates | Weekend rates | Sunday rates | Public holiday rates
+2 Annual leave | Holidays | Holiday pay | Paid leave | Leave loading
+2 Sick leave | Personal leave | Carer's leave
+2 Long service leave
+2 Parental leave | Maternity leave | Paternity leave
+2 Shares | Share options | Stock options | Employee share scheme | Equity
+2 Profit sharing
+2 Company car | Car | Car allowance | Novated lease
+2 Phone | Company phone | Laptop | Work laptop
+2 Allowances | Travel allowance | Meal allowance | Uniform allowance | Tool allowance
+2 Tips | Tipping
+2 Gift card | Gift vouchers | Vouchers
+2 Employee discount | Staff discount
+2 Free food | Free lunch | Snacks | Free coffee | Pizza
+2 Employee of the month | Award | Awards | Certificate | Trophy
+2 Thank you | Praise | Recognition | Shout-out
+2 Flexible hours | Work from home | Flexible working | Remote work | Four-day week
+2 Extra day off | Day off | Birthday leave | Wellbeing day
+2 Training | Courses | Study leave | Paid study
+2 Health insurance | Private health | Gym membership | Wellness program
+2 Christmas party | Staff party | Team lunch | Team building | Social events
+2 Salary packaging | Salary sacrifice
+2 Fringe benefits | Perks | Benefits
+2 Piece rates | Piecework :: Piece rates pay workers per item they make or pick, as fruit pickers often are.
+2 Sign-on bonus | Signing bonus
+2 Retention bonus
+2 Redundancy pay | Severance
+2 Workers' compensation | Workers comp
+2 Housing | Accommodation | Board
+2 Travel | Free flights | Trips | Incentive trip
+2 Uniform
+2 Back pay
+2 Junior rates | Apprentice wages
+2 Casual loading :: Casual workers in Australia usually get a 25% loading on top of the base rate instead of paid leave.
+3 Golden handshake | Golden parachute | Golden handcuffs
+3 Payment in kind
+3 Sabbatical
+3 Purchased leave
+3 Stipend | Honorarium
+6 Salt | Salt money :: The word "salary" comes from Latin "sal", salt. The story that Roman soldiers were paid in salt is popular but unproven.

@@ -1,0 +1,58 @@
+id: accounting-business-measures
+text: Name something a business measures to see how well it is doing.
+flavor: The board watches the numbers every quarter. Lately one number has been counting down.
+rules: Any figure, ratio or indicator a business tracks to judge its performance.
+section: Reporting
+---
+1 Profit | Profits | Net profit | Gross profit | Earnings
+1 Sales | Revenue | Turnover | Income | Takings
+1 Customers | Number of customers | Customer numbers | New customers
+1 Costs | Expenses | Spending
+1 Customer satisfaction | Reviews | Ratings | Feedback | Star ratings | Customer reviews
+1 Market share
+2 Profit margin | Margin | Gross margin | Net margin
+2 Cash flow | Cash | Cash in the bank
+2 Growth | Sales growth | Revenue growth
+2 Share price | Market value | Market capitalisation | Market cap
+2 Return on investment | ROI
+2 Return on equity | ROE | Return on assets | ROA
+2 Earnings per share | EPS
+2 EBIT | EBITDA
+2 Website traffic | Website visits | Clicks | Page views
+2 Social media followers | Followers | Likes | Engagement
+2 Conversion rate | Conversions
+2 Customer retention | Repeat customers | Churn | Churn rate | Loyalty
+2 Net Promoter Score | NPS
+2 Staff turnover | Employee turnover | Staff retention
+2 Staff satisfaction | Employee engagement | Staff morale
+2 Productivity | Output | Units produced
+2 Inventory turnover | Stock turnover | Stock levels | Inventory
+2 Debt | Gearing | Debt to equity
+2 Break-even | Break-even point
+2 Average sale | Average order value | Basket size | Average transaction value
+2 Customer acquisition cost | CAC
+2 Lifetime value | Customer lifetime value | LTV | CLV
+2 Complaints | Number of complaints | Returns | Refunds
+2 Wait times | Delivery times | Speed of service
+2 Defects | Error rate | Faults | Quality
+2 Accidents | Safety incidents | Lost time injuries | LTIFR
+2 Brand awareness | Brand recognition
+2 Footfall | Foot traffic | Walk-ins
+2 Sales per square metre | Same-store sales | Like-for-like sales
+2 Budget | Variance | Budget versus actual
+2 Liquidity | Current ratio | Quick ratio
+2 Dividends | Dividend yield
+2 Overheads
+2 Accounts receivable | Debtors | Debtor days
+2 Monthly recurring revenue | MRR | ARR | Annual recurring revenue
+2 Active users | Daily active users | Monthly active users | DAU | MAU
+2 Downloads | App downloads
+2 Emissions | Carbon footprint
+2 Occupancy rate | Occupancy
+2 Billable hours | Utilisation
+2 KPIs | KPI | Key performance indicators
+3 Balanced scorecard
+3 Burn rate :: Burn rate is how fast a start-up spends its cash. "Runway" is how many months it has before the cash runs out.
+3 Economic value added | EVA
+3 Weighted average cost of capital | WACC
+6 Gross merchandise value | GMV :: GMV is the total value of goods sold through a marketplace like eBay, before the platform's fees are taken.

@@ -1,0 +1,55 @@
+id: accounting-employment-contract
+text: Name something written in an employment contract.
+flavor: Clause 14: the employee agrees to work at any depth required. Nobody reads clause 14.
+rules: Any term, detail or condition commonly set out in a job contract or letter of offer.
+section: The profession
+---
+1 Pay | Salary | Wage | Wages | Pay rate | Hourly rate
+1 Hours | Working hours | Hours of work | Start time | Finish time | Shifts | Roster
+1 Job title | Position | Role | Job description | Duties
+1 Start date | Commencement date
+1 Leave | Annual leave | Holidays | Sick leave | Personal leave
+1 Names | Employer name | Employee name | Your name | Company name
+2 Superannuation | Super
+2 Probation | Probation period | Probationary period | Trial period
+2 Notice period | Notice | Resignation | Termination | Ending the contract
+2 Full-time | Part-time | Casual | Fixed-term | Permanent | Contract type | Employment type
+2 Award | Modern award | Enterprise agreement | EBA | Enterprise bargaining agreement
+2 Overtime
+2 Penalty rates | Weekend rates
+2 Location | Workplace | Place of work | Address
+2 Confidentiality | Non-disclosure | NDA | Confidential information
+2 Restraint of trade | Non-compete | Non-compete clause | Restraint clause
+2 Intellectual property | IP | Who owns your work
+2 Code of conduct | Policies | Company policies | Rules
+2 Dress code | Uniform
+2 Signature | Signatures | Sign here | Date
+2 Bonus | Commission | Incentives
+2 Benefits | Perks | Allowances | Company car | Phone
+2 Breaks | Meal breaks | Lunch break | Rest breaks
+2 Reporting line | Manager | Supervisor | Reports to
+2 Performance reviews | Reviews | Appraisals
+2 Redundancy
+2 Dispute resolution | Grievance procedure
+2 Work health and safety | WHS | OHS | Safety
+2 Training | Professional development
+2 Travel | Relocation
+2 Flexible work | Work from home | Remote work
+2 Parental leave | Long service leave
+2 Pay day | Pay frequency | Fortnightly | Monthly | Weekly
+2 Tax | PAYG withholding | TFN declaration
+2 Background check | Police check | Working with children check | References
+2 Right to work | Visa conditions
+2 Privacy | Personal information | Surveillance | Monitoring
+2 Social media policy
+2 Conflict of interest | Second jobs | Outside work
+2 Return of property | Company property
+2 Governing law | Jurisdiction
+2 Entire agreement | Variation | Severability
+2 Fair Work Information Statement | Fair Work :: Australian employers must give new staff the Fair Work Information Statement.
+2 National Employment Standards | NES
+3 Garden leave :: "Garden leave" is when a departing worker is paid to stay home during the notice period.
+3 Clawback | Clawback clause
+3 Moral rights
+3 Set-off clause
+6 Golden handcuffs :: "Golden handcuffs" are rewards, such as shares, that a worker loses if they leave early.
