@@ -1,0 +1,61 @@
+id: economics-household-costs
+text: Name something a household spends money on.
+flavor: The ledger on the kitchen table fills itself in at night, in a hand no one in the house can read.
+rules: Any regular cost of running a home or a family, weekly, monthly or yearly: bills, food, transport, fees and the like.
+section: Microeconomics
+---
+1 Rent | Rental | Renting | Rent payments | Housing
+1 Mortgage | Home loan | Mortgage repayments | Mortgage payments | Loan repayments | House repayments
+1 Groceries | Food | Supermarket | Shopping | Grocery shopping | Weekly shop | Food shopping | Grocery bill | Food bill | Supermarket shopping
+1 Electricity | Power | Power bill | Electricity bill | Electric bill | Energy | Energy bill | Electrical bill
+1 Petrol | Fuel | Gas for the car | Diesel | Petrol bill | Fuel bill | Gasoline
+1 Gas | Gas bill | Natural gas | Bottled gas | LPG
+1 Water | Water bill | Water rates | Water usage
+1 Internet | Wi-Fi | Wifi | Broadband | NBN | Internet bill | Data | Interet | Interent | Intenet
+1 Phone | Phone bill | Mobile | Mobile phone | Mobile phone bill | Phone plan | Mobile plan | Cell phone | Telephone | Landline
+1 Bills | Utilities | Utility bills | Household bills | The bills | Utility
+2 Insurance | Home insurance | Car insurance | Contents insurance | Health insurance | Private health insurance | Life insurance | Pet insurance | Health cover | Home and contents insurance | Income protection
+2 School fees | Education | Tuition | School | Schooling | Uniforms | School uniforms | School supplies | Stationery | Textbooks | Books for school | Excursions | Uni fees | University fees | HECS | HELP debt | Tutoring | Tutor | Uni | Excursion
+2 Childcare | Daycare | Day care | Child care | Babysitting | Babysitter | Nanny | Before and after school care | OSHC | Kindergarten | Preschool | Kindy
+2 Streaming | Netflix | Subscriptions | Streaming services | Stan | Disney Plus | Disney+ | Spotify | Binge | Foxtel | Pay TV | Amazon Prime | YouTube Premium | Apple Music | Kayo | Paramount Plus | Apple TV
+2 Car | Car repayments | Car loan | Car payments | Car lease | Novated lease | Vehicle
+2 Car registration | Rego | Registration | CTP | Green slip | Licence | Driver's licence | Drivers license
+2 Car repairs | Car service | Servicing | Mechanic | Tyres | Maintenance | Repairs | Home repairs | Household repairs | Plumber | Electrician | Tradies
+2 Public transport | Train fares | Bus fares | Opal card | Myki | Go card | Transport | Tram | Train | Bus | Ferry | Fares | Commuting | Opal | Myki card | Go card fares
+2 Council rates | Rates | Property tax | Land tax | Strata | Strata fees | Body corporate | Body corporate fees | Owners corporation | HOA fees
+2 Clothes | Clothing | Shoes | Fashion | Clothes shopping | Apparel
+2 Takeaway | Eating out | Restaurants | Dining out | Uber Eats | Menulog | DoorDash | Fast food | Coffee | Cafe | Lunches | Lunch | Food delivery | Delivery | Takeaway coffee | Coffees
+2 Health care | Doctor | Doctors | GP | Medical | Medicine | Medicines | Medication | Prescriptions | Chemist | Pharmacy | Dentist | Dental | Optometrist | Glasses | Physio | Hospital | Specialist | Gap fees | Medical bills
+2 Holidays | Holiday | Travel | Flights | Vacation | Trips | Accommodation | Hotel | Airfares
+2 Pets | Pet food | Vet | Vet bills | Dog food | Cat food | Pet costs
+2 Entertainment | Going out | Movies | Cinema | Concerts | Hobbies | Fun | Leisure | Recreation | Tickets | Sport | Sports | Gym | Gym membership | Fitness | Swimming lessons | Music lessons | Lessons | Extracurricular activities | Activities | Kids sport | Kids sports | Sports fees | Club sport
+2 Gifts | Presents | Birthday presents | Christmas | Christmas presents | Birthdays | Celebrations | Parties | Birthday parties | Kids parties
+2 Furniture | Appliances | Whitegoods | Electronics | Homewares | Household items | Cleaning products | Toiletries | Household goods | Furnishings | Bedding | Toilet paper | Shampoo | Soap | Toothpaste | Toys | Kids toys
+2 Tax | Taxes | Income tax | GST
+2 Credit card | Credit card bill | Credit card repayments | Credit card debt | Debt repayments | Debt | Interest | Loans | Personal loan | Buy now pay later | Afterpay | Zip | Bank fees | Fees
+2 Savings | Saving | Superannuation | Super | Investments | Retirement savings | Emergency fund | Rainy day fund
+3 Haircuts | Hairdresser | Barber | Beauty | Cosmetics | Makeup | Nails | Personal care | Grooming | Skincare
+3 Alcohol | Booze | Grog | Wine | Beer | Bottle shop | Bottle-o | Drinks | Spirits
+3 Cigarettes | Smokes | Tobacco | Vapes | Vaping | Durries | Ciggies
+3 Gambling | Lotto | Lottery | Pokies | Betting | Scratchies | Scratch cards | Keno | Powerball | Sports betting | Gamling | Gambing
+3 Parking | Parking fees | Parking fines | Tolls | Toll | E-tag | E-toll | Linkt | Fines | Speeding fines
+3 Gardening | Garden | Lawn mowing | Gardener | Plants | Pool | Pool maintenance | Pool chemicals
+3 Cleaning | Cleaner | House cleaning | Laundry | Dry cleaning | Washing powder | Detergent
+3 Software | Apps | App subscriptions | Cloud storage | iCloud | Antivirus | Video games | Games | Gaming
+3 Charity | Donations | Tithe | Tithing | Church | Sponsorship
+3 Newspaper | Newspapers | Magazines | News subscription | Books
+3 Union fees | Membership fees | Memberships | Club fees | Club membership | Professional fees | Ambulance cover | Ambulance subscription | Roadside assistance | NRMA | RACV | RACQ | RAA | RAC
+3 Nappies | Diapers | Baby formula | Formula | Baby food | Baby products | Wipes
+3 Pocket money | Allowance | Kids' pocket money
+3 Child support | Alimony | Maintenance payments
+3 Moving | Removalists | Storage | Storage unit
+3 Heating | Cooling | Air conditioning | Firewood | Heating oil | Air con | Aircon | Air-con
+4 Security | Alarm | Alarm monitoring | Home security | Locksmith | Pest control | Exterminator | Termite inspection
+4 Funerals | Funeral | Funeral insurance | Funeral plan
+4 Bin | Garbage | Rubbish collection | Skip bin | Waste removal | Bin hire
+4 Postage | Stamps | Post | Shipping | Courier
+4 Batteries | Light bulbs | Globes
+4 Pet registration | Dog registration | Dog licence | Cat registration | Animal registration
+6 TV licence | Television licence | TV license | Radio licence | Licence fee :: Australians paid a yearly licence to own a TV or radio until 1974. In Britain the TV licence fee is still collected.
+x Money | Cash | Stuff | Things | Everything :: Fair, but name the thing the money goes on.
+x Income | Wages | Salary | Pay :: That comes in. Name something that goes out.

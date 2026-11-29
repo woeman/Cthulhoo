@@ -1,0 +1,113 @@
+id: finance-dow-jones
+text: Name a company that is, or once was, in the Dow Jones Industrial Average.
+flavor: Thirty names are carved on the pillar. When one is chiselled off, the sea takes it, and keeps it forever.
+rules: Any company that has been one of the stocks in the Dow Jones Industrial Average, now or at any time since 1896. Older names of a company count.
+section: Markets
+source: S&P Dow Jones Indices announcements of changes to the average, up to 2025.
+---
+1 Apple | Apple Inc | AAPL
+1 Microsoft | MSFT | Microsoft Corporation
+1 Coca-Cola | Coca Cola | Coke | The Coca-Cola Company | KO
+1 McDonald's | McDonalds | Maccas | MCD
+1 Walt Disney | Disney | The Walt Disney Company | DIS
+1 Nike | NKE
+1 Amazon | Amazon.com | AMZN
+1 Boeing | BA | The Boeing Company
+1 Nvidia | NVIDIA | NVDA
+2 Walmart | Wal-Mart | Wal-Mart Stores | WMT
+2 JPMorgan Chase | JP Morgan | JPMorgan | J.P. Morgan | JP Morgan Chase | Chase | J P Morgan | JPM | Chase Manhattan
+2 Goldman Sachs | Goldman | GS
+2 Visa | V
+2 IBM | International Business Machines | Big Blue
+2 Intel | INTC
+2 Johnson & Johnson | Johnson and Johnson | J&J | JNJ
+2 Procter & Gamble | Procter and Gamble | P&G | Proctor & Gamble | Proctor and Gamble | PG
+2 American Express | Amex | AXP
+2 Chevron | ChevronTexaco | Standard Oil of California | Socal | CVX
+2 ExxonMobil | Exxon Mobil | Exxon | Standard Oil of New Jersey | Standard Oil | Esso | XOM
+2 General Electric | GE | General Electric Company :: An original member of 1896, GE stayed in for more than a century until it was dropped in 2018, the last of the first twelve.
+2 Caterpillar | CAT | Cat
+2 3M | Minnesota Mining and Manufacturing | MMM | Three M
+2 Home Depot | The Home Depot | HD
+2 Cisco | Cisco Systems | CSCO
+2 Verizon | Verizon Communications | VZ | Bell Atlantic
+2 Pfizer | PFE
+2 Merck | Merck & Co | MRK
+2 Salesforce | CRM | Salesforce.com
+2 General Motors | GM
+2 AT&T | ATT | American Telephone and Telegraph | AT and T | SBC | SBC Communications | Southwestern Bell
+2 Kodak | Eastman Kodak | Kodak Company
+2 Hewlett-Packard | HP | Hewlett Packard | HPQ
+2 Bank of America | BofA | BAC | Bank of America Merrill Lynch
+2 Citigroup | Citi | Citibank | Citicorp
+2 Honeywell | Honeywell International | AlliedSignal | Allied Signal | Allied Chemical | Allied Chemical & Dye | Allied Corporation
+2 Travelers | The Travelers Companies | TRV | St Paul Travelers | Travelers Group
+2 UnitedHealth | UnitedHealth Group | UNH | United Health
+2 Amgen | AMGN
+2 Sherwin-Williams | Sherwin Williams | SHW
+2 Walgreens | Walgreens Boots Alliance | WBA | Walgreen
+2 Dow Inc | Dow Chemical | DowDuPont
+2 DuPont | Du Pont | E. I. du Pont de Nemours | EI DuPont | DD
+2 Sears | Sears Roebuck | Sears, Roebuck and Co | Sears Roebuck and Company
+2 Alcoa | Aluminum Company of America | Aluminium Company of America
+2 Kraft | Kraft Foods | Kraft Heinz
+2 Philip Morris | Altria | Altria Group | Philip Morris Companies | MO | Philip Morris International | PMI
+2 AIG | American International Group
+2 Raytheon | RTX | Raytheon Technologies | United Technologies | UTX | United Aircraft
+2 Woolworth | F. W. Woolworth | FW Woolworth | Woolworth Company | Venator | Foot Locker
+2 US Steel | United States Steel | U.S. Steel | USX
+2 Bethlehem Steel | Bethlehem
+2 Goodyear | Goodyear Tire | Goodyear Tire and Rubber
+2 Westinghouse | Westinghouse Electric
+2 Texaco | Texas Company | The Texas Company
+3 Chrysler | Chrysler Corporation
+3 International Paper | IP
+3 Union Carbide | Union Carbide and Carbon
+3 International Harvester | Navistar | Navistar International
+3 American Can | Primerica | American Can Company
+3 Owens-Illinois | Owens Illinois | Owens-Illinois Glass
+3 Johns Manville | Johns-Manville | Manville
+3 Anaconda Copper | Anaconda | Anaconda Copper Mining
+3 Inco | International Nickel | International Nickel Company
+3 General Foods | Postum | Postum Company
+3 Nash Motors | Nash
+3 Hudson Motor Car | Hudson Motor | Hudson
+3 Mack Trucks | Mack | International Motor Truck
+3 Radio Corporation of America | RCA
+3 Paramount Publix | Paramount | Paramount Famous Lasky
+3 Loew's | Loews | Loew's Incorporated
+3 Wright Aeronautical | Curtiss-Wright | Curtiss Wright | Wright
+3 Victor Talking Machine | Victor
+3 Standard Oil of New York | Socony | Socony-Vacuum | Mobil
+3 Corn Products Refining | CPC International | Bestfoods | Corn Products
+3 National Distillers | National Distillers Products
+3 American Smelting | ASARCO | American Smelting and Refining
+4 American Tobacco | American Brands | Fortune Brands
+3 Swift & Company | Swift | Swift and Company
+3 National Steel
+3 Liggett & Myers | Liggett and Myers | Texas Gulf Sulphur | Texas Gulf
+3 Western Union
+3 Atlantic Refining | Atlantic Richfield
+3 Studebaker
+3 Borden | Borden Company
+3 Goodrich | B. F. Goodrich | BF Goodrich
+3 National Cash Register | NCR
+3 Utah Copper | Kennecott | Kennecott Copper
+3 Westinghouse Air Brake
+3 Central Leather
+3 American Locomotive | Alco
+3 Baldwin Locomotive
+3 Republic Steel
+4 American Cotton Oil :: One of the twelve original stocks of 26 May 1896, when Charles Dow first published the average.
+4 American Sugar | American Sugar Refining | Domino Sugar
+4 Chicago Gas | Peoples Gas
+6 Distilling & Cattle Feeding | Distilling and Cattle Feeding | Whiskey Trust :: An original 1896 member: a whiskey distiller that fed its leftover mash to cattle. It was better known as the Whiskey Trust.
+4 Laclede Gas | Laclede Gas Light | Spire
+4 National Lead | NL Industries | Dutch Boy
+4 North American Company | North American
+4 Tennessee Coal, Iron and Railroad | Tennessee Coal Iron and Railroad | Tennessee Coal and Iron | TCI | Tennessee Coal
+4 US Leather | United States Leather
+4 US Rubber | United States Rubber | Uniroyal
+x Ford | Ford Motor | Ford Motor Company | PepsiCo | Pepsi | Berkshire Hathaway | Starbucks | Oracle | Wells Fargo | Morgan Stanley | FedEx | UPS :: A Wall Street giant, but never one of the Dow thirty.
+x Dow Jones | Dow | The Dow | Dow Jones Industrial Average :: That's the average itself. Name a company in it.
+x Tesla | Meta | Facebook | Alphabet | Google | Netflix :: A giant, but not one the Dow has ever held.
