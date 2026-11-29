@@ -6,7 +6,7 @@ Rules: Any flavour of ice cream, gelato or sorbet you could buy in a shop or sco
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (735 answers)
+## Accepted now (737 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -40,7 +40,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Coconut — Coconut rough | Cocco | Toasted coconut | Coconut milk | Bounty | Pina colada | Coco | Nariyal
 - Hazelnut — Nocciola | Nutella | Gianduja | Bacio | Baci | Ferrero Rocher | Hazlenut | Chocolate hazelnut | Choc hazelnut | Filbert | Hazel | Cob | Barcelona nut | Filbert nut | Noisette
 - Boysenberry — Boysenberry swirl | Boysenberry ripple
-- Macadamia — Macadamia nut | Honey macadamia | Maple macadamia | White chocolate macadamia | Queensland nut | Bush nut | Bauple nut | Mac nut
+- Macadamia — Macadamia nut | Honey macadamia | Maple macadamia | White chocolate macadamia | Queensland nut | Bush nut | Bauple nut | Mac nut | Bopple nut | Gympie nut | Hawaii nut | Hawaiian nut
 - Peanut butter — Peanut butter cup | Peanut | Peanut butter chocolate | Snickers | Reese's | Chocolate peanut butter | Peanut brittle | Peanut butter swirl | Groundnut | Monkey nut | Goober | Goober pea | Salted peanut | Roasted peanut | Dry roasted peanut | Honey roasted peanut | Spanish peanut | Virginia peanut | Moongphali | Mungfali | Maní | Cacahuete | Pinder | Boiled peanut
 - Butterscotch — Scotch | Buttered scotch
 - Rocky road — Rocky rd | Heavenly hash
@@ -272,7 +272,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Davidson plum
 - Lemon myrtle
 - Wattleseed
-- Quandong — Native peach | Desert quandong | Desert peach | Sweet quandong
+- Quandong — Native peach | Desert quandong | Desert peach | Sweet quandong | Quandong nut | Quandong kernel
 - Riberry
 - Strawberry gum
 - Bush honey
@@ -416,7 +416,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pili nut — Pili
 - Soy nut — Soya nut | Roasted soybean | Roasted soybean nut
 
-### Tier 5: expert (338)
+### Tier 5: expert (340)
 
 - Olive oil
 - Balsamic
@@ -723,7 +723,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ice cream bean — Inga
 - Chinquapin — Chinkapin
 - Heartnut — Japanese walnut
-- Bunya nut — Bunya pine nut | Bunya
+- Bunya nut — Bunya pine nut | Bunya | Bunya bunya | Bunya bunya nut
 - Sacha inchi — Inca peanut | Inca inchi | Sacha peanut | Mountain peanut
 - Fox nut — Makhana | Phool makhana | Gorgon nut
 - Baru nut — Baru almond | Barukas | Baru
@@ -754,6 +754,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Manchurian walnut
 - Physic nut — Jatropha | Physic | Jatropha nut
 - Tung nut — Tung
+- Argan nut — Argan | Argan kernel
+- Palm nut — Oil palm nut | Palm kernel
 - Coco de mer — Double coconut | Sea coconut | Seychelles nut
 - Buah keluak — Keluak | Kluwak | Pangium
 

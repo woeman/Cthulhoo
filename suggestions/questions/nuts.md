@@ -6,7 +6,7 @@ Rules: Any nut, botanical or culinary: peanuts and almonds count, whatever botan
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (62 answers)
+## Accepted now (65 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -20,7 +20,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pistachio — Pista | Pistachio nut | Pista nut
 - Brazil nut — Cream nut | Castanha-do-pará | Para nut | Brazil | Castanha-do-pará nut
 - Pecan — Candied pecan | Pecan nut | Candied pecan nut
-- Macadamia — Queensland nut | Bush nut | Bauple nut | Mac nut | Macadamia nut
+- Macadamia — Queensland nut | Bush nut | Bauple nut | Mac nut | Macadamia nut | Bopple nut | Gympie nut | Hawaii nut | Hawaiian nut
 - Chestnut — Sweet chestnut | Spanish chestnut | Chinese chestnut | Marron | Roast chestnut | Roasted chestnut | Marron glacé | Castaña | Châtaigne
 - Pine nut — Pine kernel | Pignoli | Pignolia | Piñon | Pinyon | Cedar nut | Chilgoza | Chilgoza pine nut | Neoza
 
@@ -50,7 +50,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Chinquapin — Chinkapin
 - Heartnut — Japanese walnut
-- Bunya nut — Bunya pine nut | Bunya
+- Bunya nut — Bunya pine nut | Bunya | Bunya bunya | Bunya bunya nut
 - Sacha inchi — Inca peanut | Inca inchi | Sacha peanut | Mountain peanut
 - Fox nut — Makhana | Phool makhana | Gorgon nut
 - Baru nut — Baru almond | Barukas | Baru
@@ -65,7 +65,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lotus nut — Lotus seed
 - Apricot kernel — Apricot seed | Chinese almond | Apricot nut
 
-### Tier 5: expert (17)
+### Tier 5: expert (20)
 
 - Paradise nut — Sapucaia | Sapucaia nut | Monkey pot nut
 - Breadnut
@@ -84,6 +84,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Manchurian walnut
 - Physic nut — Jatropha | Physic | Jatropha nut
 - Tung nut — Tung
+- Argan nut — Argan | Argan kernel
+- Palm nut — Oil palm nut | Palm kernel
+- Quandong — Quandong nut | Quandong kernel
 
 ### Tier 6: rare jackpots (2)
 
@@ -104,7 +107,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Walnut Whip | Snickers | Topic | Peanut M&M's — "A chocolate sweet, not a nut."
 - Sunflower seed | Pumpkin seed | Pepita | Sesame | Sesame seed | Chia | Chia seed | Flaxseed | Linseed | Poppy seed | Melon seed | Watermelon seed | Egusi | Hemp seed | Hemp heart — "A seed, not a nut."
 - Chickpea | Lentil | Soybean | Edamame | Broad bean — "A pulse, not sold as a nut."
-- Hex nut | Wing nut | Lock nut | Lug nut | Cap nut | Flange nut | Nyloc nut | Hexagon nut | Nut and bolt | Nuts and bolts | Bolt — "The kind that goes on a bolt."
+- Hex nut | Wing nut | Lock nut | Lug nut | Cap nut | Flange nut | Nyloc nut | Hexagon nut | Nut and bolt | Nuts and bolts | Bolt | Wheel nut — "The kind that goes on a bolt."
 - Nutcracker — "For cracking nuts, not a nut."
 - Pine cone | Fir cone — "Where pine nuts grow, but not a nut."
 - KP | KP Nuts | Planters | Mr Peanut | Blue Diamond | Beer Nuts — "A brand, not a nut."

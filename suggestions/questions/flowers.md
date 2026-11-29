@@ -6,20 +6,20 @@ Rules: Any plant grown or known for its flowers, garden or wild, as a group or a
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (521 answers)
+## Accepted now (535 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (15)
 
-- Rose — Roses | Gulab | Red rose | White rose | Yellow rose | Pink rose | Rose flower | Rose bush | Rosa | Tea rose | Hybrid tea | Hybrid tea rose | Floribunda | Climbing rose | Rambling rose | Rambler rose | Peace rose | Shrub rose | Miniature rose
+- Rose — Roses | Gulab | Red rose | White rose | Yellow rose | Pink rose | Rose flower | Rose bush | Rosa | Tea rose | Hybrid tea | Hybrid tea rose | Floribunda | Climbing rose | Rambling rose | Rambler rose | Peace rose | Shrub rose | Miniature rose | Blue rose | Black rose | Rosebud
 - Tulip — Tulips | Tulip flower
 - Daisy — Common daisy | English daisy | Lawn daisy | Bellis | Daisy flower
 - Sunflower — Surajmukhi | Helianthus
 - Daffodil — Daffs | Daffodil flower
 - Lily — Lilies | Lilium | Lily flower | Asiatic lily | Oriental lily | Casa Blanca lily | Trumpet lily | Orange lily | White lily
-- Orchid — Orchid flower | Orkid | Orchidaceae
-- Carnation — Carnation flower
+- Orchid — Orchid flower | Orkid | Orchidaceae | Black orchid
+- Carnation — Carnation flower | Green carnation | Red carnation | White carnation | Pink carnation
 - Poppy — Red poppy | Poppies | Poppy flower | Papaver
 - Lavender — English lavender | French lavender | Lavandula | Lavender flower
 - Bluebell — Common bluebell | English bluebell | Wild hyacinth | Spanish bluebell | Bluebell flower
@@ -71,7 +71,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Gardenia — Cape jasmine | Gardenia flower
 - Gerbera — Gerbera daisy | Barberton daisy | Gerbera flower | Transvaal daisy | Gerbera jamesonii
 - Freesia — Freesia flower
-- Gladiolus — Gladioli | Gladiola | Sword lily | Gladiolus flower | Glads | Glad
+- Gladiolus — Gladioli | Gladiola | Sword lily | Gladiolus flower | Glads | Glad | Gladdies | Gladdie
 - Aster — Aster flower
 - Zinnia — Zinnia flower
 - Cosmos — Cosmos flower
@@ -95,7 +95,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Clover — Red clover | White clover | Clover flower
 - Gorse — Furze | Whin | Gorse flower
 - Cowslip — Cowslip flower
-- Corn Poppy — Field poppy | Common poppy | Flanders poppy | Remembrance poppy | Corn Poppy flower
+- Corn Poppy — Field poppy | Common poppy | Flanders poppy | Remembrance poppy | Corn Poppy flower | Anzac poppy
 - Opium Poppy — Breadseed poppy | Opium Poppy flower
 - California Poppy — Californian poppy | Golden poppy | Eschscholzia | California Poppy flower
 - Oxeye Daisy — Moon daisy | Marguerite | Dog daisy | Oxeye Daisy flower
@@ -114,19 +114,19 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Polyanthus — Polyanthus flower
 - Stock — Stocks | Gillyflower | Matthiola | Stock flower
 - Alstroemeria — Peruvian lily | Lily of the Incas | Alstroemeria flower
-- Agapanthus — African lily | Lily of the Nile | Agapanthus flower
+- Agapanthus — African lily | Lily of the Nile | Agapanthus flower | Aggies | Aggie
 - Allium — Ornamental onion | Allium flower
 - Red Hot Poker — Kniphofia | Torch lily | Red Hot Poker flower
 - Protea — Sugarbush | Protea flower
 - Waratah — Telopea | Waratah flower
-- Kangaroo Paw — Anigozanthos | Kangaroo Paw flower
+- Kangaroo Paw — Anigozanthos | Kangaroo Paw flower | Red and green kangaroo paw
 - Frangipani — Plumeria | Temple tree | Dok champa | Frangipani flower
 - Jacaranda — Jacaranda flower
 - Wattle — Golden wattle | Mimosa | Wattle flower | Silver wattle | Acacia dealbata | Acacia
 - Bottlebrush — Callistemon | Bottlebrush flower
 - Passionflower — Passiflora | Passionfruit flower | Maypop
 - Gentian — Gentiana | Gentian flower
-- Hellebore — Christmas rose | Lenten rose | Helleborus | Hellebore flower
+- Hellebore — Christmas rose | Lenten rose | Helleborus | Hellebore flower | Winter rose
 - Lisianthus — Eustoma | Prairie gentian | Lisianthus flower
 - Gypsophila — Baby's breath | Gypsophila flower
 - Statice — Sea lavender | Limonium | Statice flower
@@ -156,7 +156,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wood Anemone — Wood Anemone flower
 - Bee Orchid — Bee Orchid flower
 - Moth Orchid — Phalaenopsis | Moth Orchid flower | Anggrek bulan
-- Rafflesia — Corpse lily | Monster flower | Rafflesia flower
+- Rafflesia — Corpse lily | Monster flower | Rafflesia flower | Stinking corpse lily
 - Titan Arum — Corpse flower | Corpse plant | Amorphophallus | Titan Arum flower
 - Pinks — Dianthus | Pink | Garden pinks | Pinks flower
 - Evening Primrose — Oenothera | Evening Primrose flower
@@ -169,7 +169,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - St John's Wort — Hypericum | Tutsan | St John's Wort flower
 - Monkshood — Aconitum | Aconite | Wolfsbane | Monkshood flower
 
-### Tier 4: obscure (138)
+### Tier 4: obscure (143)
 
 - Saffron Crocus — Saffron | Saffron Crocus flower
 - Tuberose — Rajnigandha | Polianthes | Tuberose flower
@@ -273,7 +273,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Angel's Trumpet — Brugmansia | Angel's Trumpet flower
 - Butterfly Pea — Aparajita | Blue pea | Clitoria | Butterfly Pea flower
 - Golden Shower — Golden shower tree | Amaltas | Indian laburnum | Ratchaphruek | Cassia fistula | Golden Shower flower
-- Gulmohar — Royal poinciana | Flamboyant | Flame tree | Delonix | Gulmohar flower
+- Gulmohar — Royal poinciana | Flamboyant | Flame tree | Delonix | Gulmohar flower | Poinciana | Delonix regia
 - Palash — Flame of the forest | Dhak | Tesu | Butea | Palash flower
 - Christmas Cactus — Schlumbergera | Thanksgiving cactus | Christmas Cactus flower
 - Canna — Canna lily | Canna flower
@@ -309,8 +309,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Scarlet Pimpernel — Pimpernel | Poor man's weatherglass | Anagallis | Scarlet Pimpernel flower
 - Vetch — Tufted vetch | Bush vetch | Common vetch | Vicia | Vetch flower
 - Himalayan Balsam — Policeman's helmet | Jumping Jack | Impatiens glandulifera | Himalayan Balsam flower
+- Gymea lily — Gymea | Doryanthes | Doryanthes excelsa | Giant spear lily
+- Manuka — Manuka flower | Leptospermum | Tea tree | Tea tree flower | New Zealand tea tree
+- Kakabeak — Kōwhai ngutukākā | Clianthus | Clianthus puniceus
+- Pigface — Pig's face | Carpobrotus
+- Gum blossom — Gum flower | Eucalyptus flower | Eucalyptus blossom | Flowering gum | Red flowering gum | Gum tree flower | Tasmanian blue gum | Blue gum
 
-### Tier 5: expert (230)
+### Tier 5: expert (239)
 
 - Oxlip — Oxlip flower
 - Crown Imperial — Crown Imperial flower
@@ -359,9 +364,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Namaqualand Daisy — Dimorphotheca | Namaqualand Daisy flower
 - Livingstone Daisy — Mesembryanthemum | Livingstone Daisy flower
 - Christmas Bush — NSW Christmas bush | Christmas Bush flower
-- Pink Heath — Common heath | Pink Heath flower
+- Pink Heath — Common heath | Pink Heath flower | Epacris | Epacris impressa
 - Geraldton Wax — Waxflower | Geraldton Wax flower
-- Royal Bluebell — Royal Bluebell flower
+- Royal Bluebell — Royal Bluebell flower | Wahlenbergia | Wahlenbergia gloriosa
 - Sturt's Desert Rose — Sturt's Desert Rose flower
 - Cooktown Orchid — Cooktown Orchid flower
 - Common Spotted Orchid — Common Spotted Orchid flower
@@ -423,7 +428,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Traveller's Joy — Old man's beard | Wild clematis | Traveller's Joy flower
 - Wild Pansy — Heartsease | Johnny jump up | Wild Pansy flower
 - Wild Daffodil — Lent lily | Wild Daffodil flower
-- Hebe — Hebe flower
+- Hebe — Hebe flower | Koromiko
 - Stonecrop — Sedum | Stonecrop flower
 - Ice Plant — Ice Plant flower
 - Portulaca — Moss rose | Portulaca flower
@@ -465,7 +470,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mahonia — Oregon grape | Oregon grape holly | Mahonia flower
 - Pieris — Lily of the valley shrub | Andromeda | Pieris flower
 - Osmanthus — Sweet osmanthus | Fragrant olive | Sweet olive | Guihua | Osmanthus flower
-- Boronia — Brown boronia | Red boronia | Boronia flower
+- Boronia — Brown boronia | Red boronia | Boronia flower | Native rose
 - Correa — Native fuchsia | Australian fuchsia | Correa flower
 - Gomphrena — Globe amaranth | Gomphrena flower
 - Blue Daisy — Felicia | Kingfisher daisy | Blue marguerite | Blue Daisy flower
@@ -542,6 +547,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Leschenaultia — Lechenaultia | Blue leschenaultia | Leschenaultia flower
 - Fringed Lily — Thysanotus | Fringed Lily flower
 - Billy Buttons — Craspedia | Billy balls | Woollyheads | Billy Buttons flower
+- Rata — Northern rata | Southern rata
+- Native violet — Australian native violet | Ivy-leaved violet | Viola hederacea
+- Dryandra
+- Renga renga lily — Rengarenga | Renga lily | Arthropodium | Arthropodium cirratum
+- Kotukutuku — Tree fuchsia | New Zealand fuchsia | Fuchsia excorticata
+- Puawananga — Clematis paniculata | New Zealand clematis
+- Harakeke — NZ flax | New Zealand flax | Phormium | Harakeke flower
+- Rewarewa — New Zealand honeysuckle | Knightia | Knightia excelsa
+- Mountain daisy — Celmisia | New Zealand mountain daisy
 
 ### Tier 6: rare jackpots (3)
 

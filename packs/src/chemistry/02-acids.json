@@ -40,7 +40,8 @@
     "Dihydrogen sulfate",
     "Dihydrogen sulphate",
     "Sulfuric",
-    "Sulphuric"
+    "Sulphuric",
+    "Car battery acid"
    ],
    "tier": 1,
    "lore": "Made in greater amounts than any other chemical. Its output was once a measure of a nation's industrial might."
@@ -341,6 +342,30 @@
    ],
    "tier": 2,
    "lore": "Joseph Lister used it to keep surgical wounds free of germs from 1865, founding antiseptic surgery."
+  },
+  {
+   "answer": "Vinegar",
+   "aliases": [
+    "Malt vinegar",
+    "Cider vinegar",
+    "Balsamic vinegar",
+    "White vinegar"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Chemically it's watery acetic acid, but every cook and every school volcano calls it an acid. The deep does too."
+    }
+   ]
+  },
+  {
+   "answer": "Lemon juice",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Mostly water and citric acid, but cooks call it an acid and so does the deep."
+    }
+   ]
   },
   {
    "answer": "Hydrobromic acid",
@@ -690,6 +715,15 @@
    ],
    "tier": 3,
    "lore": "Named after the ox, Taurus, because it was first found in ox bile, in 1827."
+  },
+  {
+   "answer": "Lime juice",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Citric acid in a squeeze, and the acid that cooks a ceviche. The deep counts it."
+    }
+   ]
   },
   {
    "answer": "Chloric acid",
@@ -3017,6 +3051,13 @@
    "tier": 5
   },
   {
+   "answer": "Sinapic acid",
+   "aliases": [
+    "Sinapinic acid"
+   ],
+   "tier": 5
+  },
+  {
    "answer": "Xenic acid",
    "aliases": [
     "Xenic"
@@ -3127,7 +3168,8 @@
     "Acid jazz",
     "Acid rock",
     "Acid techno",
-    "Acid trance"
+    "Acid trance",
+    "Acid house music"
    ],
    "reason": "A style of dance music, not a chemical."
   },
@@ -3151,29 +3193,7 @@
    "reason": "Stomach acid rising into the gullet. Name the acid itself."
   },
   {
-   "answer": "Vinegar",
-   "aliases": [
-    "Malt vinegar",
-    "Cider vinegar",
-    "Balsamic vinegar",
-    "White vinegar"
-   ],
-   "reason": "Mostly water with some acetic acid in it. Name the acid itself."
-  },
-  {
-   "answer": "Lemon juice",
-   "aliases": [
-    "Lemon",
-    "Orange juice",
-    "Grapefruit juice"
-   ],
-   "reason": "Sour from citric acid, but a juice isn't an acid. Name the acid in it."
-  },
-  {
    "answer": "Lime",
-   "aliases": [
-    "Lime juice"
-   ],
    "reason": "Neither lime is an acid: the fruit is sour with citric acid, and the mineral is an alkali."
   },
   {
@@ -3405,6 +3425,17 @@
     "BCAAs"
    ],
    "reason": "Three amino acids sold together, not one acid. Name one of them."
+  },
+  {
+   "answer": "Orange juice",
+   "aliases": [
+    "Grapefruit juice"
+   ],
+   "reason": "Sour with citric acid, but a breakfast drink rather than an acid. Name the acid in it."
+  },
+  {
+   "answer": "Lemon",
+   "reason": "A fruit, sour with citric acid but not an acid itself. Its juice would just about count."
   }
  ],
  "section": "Acids and bases",

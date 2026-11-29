@@ -1019,7 +1019,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Guatemalan Black Howler — Yucatán black howler | Mexican black howler
 - Black-headed Spider Monkey
 - Brown Spider Monkey — Variegated spider monkey
-- Red-faced Spider Monkey — Guiana spider monkey | Red-faced black spider monkey
+- Red-faced Spider Monkey — Guiana spider monkey | Red-faced black spider monkey | Black spider monkey
 - Common Woolly Monkey — Brown woolly monkey | Humboldt's woolly monkey
 - Yellow-tailed Woolly Monkey — Peruvian yellow-tailed woolly monkey
 - Diademed Sifaka — Diademed simpona
