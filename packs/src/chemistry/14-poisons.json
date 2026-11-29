@@ -1,0 +1,4131 @@
+{
+ "id": "chemistry-poisons",
+ "text": "Name a poison.",
+ "category": "science",
+ "flavor": "Some come in pretty bottles. Some grow beside the garden path. All of them are patient.",
+ "rules": "Any poison, toxin, venom or poison gas, natural or man-made. Poisonous plants and fungi count by name, such as hemlock, and venomous animals count as their venom. Everyday medicines don't.",
+ "answers": [
+  {
+   "answer": "Arsenic",
+   "aliases": [
+    "Arsenic trioxide",
+    "White arsenic",
+    "As2O3",
+    "Arsenous oxide",
+    "Arsenic poisoning",
+    "Inheritance powder",
+    "Poudre de succession",
+    "Arsenic and Old Lace"
+   ],
+   "tier": 1,
+   "lore": "Once hard to trace in a body, until James Marsh devised a reliable test for it in 1836.",
+   "lenient": [
+    {
+     "said": [
+      "Inheritance powder",
+      "Poudre de succession"
+     ],
+     "line": "Its old nickname, from heirs in a hurry. The deep counts the arsenic."
+    }
+   ]
+  },
+  {
+   "answer": "Cyanide",
+   "aliases": [
+    "Potassium cyanide",
+    "Sodium cyanide",
+    "KCN",
+    "NaCN",
+    "Cyanide pill",
+    "Cyanide capsule",
+    "Cyanide poisoning"
+   ],
+   "tier": 1,
+   "lore": "Some people smell bitter almonds on it. Many can't smell it at all, through a quirk of their genes."
+  },
+  {
+   "answer": "Strychnine",
+   "aliases": [
+    "Strychnine poisoning"
+   ],
+   "tier": 1,
+   "lore": "In the 1904 Olympic marathon, the winner, Thomas Hicks, was given doses of it as a stimulant during the race."
+  },
+  {
+   "answer": "Hemlock",
+   "aliases": [
+    "Poison hemlock",
+    "Conium",
+    "Conium maculatum",
+    "Hemlock poisoning"
+   ],
+   "tier": 1,
+   "lore": "Athens put Socrates to death with a cup of it in 399 BC."
+  },
+  {
+   "answer": "Deadly nightshade",
+   "aliases": [
+    "Belladonna",
+    "Nightshade",
+    "Atropa belladonna",
+    "Dwale",
+    "Deadly nightshade poisoning",
+    "Deadly nightshade berries",
+    "Nightshade berries",
+    "Belladonna berries"
+   ],
+   "tier": 1,
+   "lore": "Its other name, belladonna, means beautiful lady: Italian women used its juice to widen their pupils."
+  },
+  {
+   "answer": "Ricin",
+   "aliases": [
+    "Ricin poisoning"
+   ],
+   "tier": 1,
+   "lore": "Made from castor beans. A dose the size of a few grains of salt can kill."
+  },
+  {
+   "answer": "Carbon monoxide",
+   "aliases": [
+    "CO",
+    "Carbon monoxide poisoning",
+    "Coal gas",
+    "Town gas",
+    "Car exhaust",
+    "Exhaust fumes",
+    "Car fumes",
+    "Exhaust"
+   ],
+   "tier": 1,
+   "lore": "It has no colour, smell or taste, which is why homes have alarms for it."
+  },
+  {
+   "answer": "Mercury",
+   "aliases": [
+    "Quicksilver",
+    "Mercury poisoning",
+    "Mercury vapour",
+    "Mercury vapor"
+   ],
+   "tier": 1,
+   "lore": "Hatters used it to make felt, which may lie behind the phrase 'mad as a hatter'."
+  },
+  {
+   "answer": "Lead",
+   "aliases": [
+    "Lead paint",
+    "Lead poisoning",
+    "Lead pipes",
+    "Lead pipe"
+   ],
+   "tier": 1,
+   "lore": "Plumbers are named after it: the Latin for lead is plumbum."
+  },
+  {
+   "answer": "Rat poison",
+   "aliases": [
+    "Rodenticide",
+    "Rat bait",
+    "Ratsak",
+    "Ratsack",
+    "Rat killer",
+    "Rat pellets",
+    "Mouse bait",
+    "Mouse poison",
+    "Mice poison",
+    "Mouse killer",
+    "Rodent bait"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Snake venom",
+   "aliases": [
+    "Snake",
+    "Snakebite",
+    "Snake poison"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Polonium",
+   "aliases": [
+    "Polonium-210",
+    "Po-210",
+    "Polonium poisoning"
+   ],
+   "tier": 2,
+   "lore": "Discovered by Marie and Pierre Curie in 1898, and named after her homeland, Poland."
+  },
+  {
+   "answer": "Thallium",
+   "aliases": [
+    "Thallium poisoning",
+    "Thallium sulfate",
+    "Thallium sulphate",
+    "Thall-Rat"
+   ],
+   "tier": 2,
+   "lore": "In 1977 a nurse who had read Agatha Christie's The Pale Horse recognised thallium poisoning in a sick toddler, and saved her life."
+  },
+  {
+   "answer": "Sarin",
+   "aliases": [
+    "Sarin gas",
+    "GB",
+    "Sarin poisoning"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "VX",
+   "aliases": [
+    "VX nerve agent",
+    "VX gas",
+    "VX poisoning"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Novichok",
+   "aliases": [
+    "Novichok agent",
+    "A-234",
+    "Novichok poisoning",
+    "A-232",
+    "A-230"
+   ],
+   "tier": 2,
+   "lore": "Its name is Russian for newcomer."
+  },
+  {
+   "answer": "Mustard gas",
+   "aliases": [
+    "Sulfur mustard",
+    "Sulphur mustard",
+    "Yperite",
+    "Mustard agent",
+    "Mustard gas poisoning",
+    "Mustard"
+   ],
+   "tier": 2,
+   "lore": "Not a gas but an oily liquid, and nothing to do with mustard apart from its smell."
+  },
+  {
+   "answer": "Chlorine",
+   "aliases": [
+    "Chlorine gas",
+    "Chlorine poisoning",
+    "Pool chlorine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hydrogen cyanide",
+   "aliases": [
+    "Prussic acid",
+    "Hydrocyanic acid",
+    "HCN",
+    "Zyklon B",
+    "Hydrogen cyanide poisoning",
+    "Cyanide gas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Botulinum toxin",
+   "aliases": [
+    "Botulinum",
+    "Botox",
+    "Botulism",
+    "Botulin",
+    "Botulism toxin",
+    "Botulinum neurotoxin",
+    "Botulinum toxin poisoning"
+   ],
+   "tier": 2,
+   "lore": "The most lethal substance known, yet in tiny doses it smooths wrinkles as Botox.",
+   "lenient": [
+    {
+     "said": [
+      "Botox"
+     ],
+     "line": "That is the cosmetic version. It is still the deadliest toxin known. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Tetrodotoxin",
+   "aliases": [
+    "TTX",
+    "Fugu",
+    "Fugu poison",
+    "Pufferfish",
+    "Pufferfish poison",
+    "Blowfish",
+    "Blue-ringed octopus",
+    "Tetrodotoxin poisoning",
+    "Rough-skinned newt",
+    "Newt",
+    "Taricha",
+    "Toadfish",
+    "Toado",
+    "Toadie",
+    "Blowie",
+    "Blue ring octopus",
+    "Blue ringed",
+    "Blue ring"
+   ],
+   "tier": 2,
+   "lore": "In Japan, chefs train for years and need a licence before they may prepare fugu.",
+   "lenient": [
+    {
+     "said": [
+      "Pufferfish",
+      "Blowfish",
+      "Blue-ringed octopus",
+      "Newt",
+      "Toadfish",
+      "Rough-skinned newt"
+     ],
+     "line": "{said} carries the poison rather than being it. The deep counts the tetrodotoxin inside."
+    }
+   ]
+  },
+  {
+   "answer": "Curare",
+   "aliases": [
+    "Curare poisoning",
+    "Arrow poison",
+    "Poison arrow",
+    "Poisoned arrow",
+    "Dart poison"
+   ],
+   "tier": 2,
+   "lore": "A South American arrow poison that paralyses the muscles. It was later used in surgery."
+  },
+  {
+   "answer": "Digitalis",
+   "aliases": [
+    "Digitalin",
+    "Digitalis poisoning"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Foxglove",
+   "aliases": [
+    "Digitalis purpurea",
+    "Foxglove poisoning"
+   ],
+   "tier": 2,
+   "lore": "The source of digitalis, the heart drug that William Withering described in 1785."
+  },
+  {
+   "answer": "Wolfsbane",
+   "aliases": [
+    "Aconite",
+    "Monkshood",
+    "Aconitum",
+    "Queen of poisons",
+    "Devil's helmet",
+    "Wolfsbane poisoning"
+   ],
+   "tier": 2,
+   "lore": "Called the queen of poisons. Gardeners are told to wear gloves when they handle it."
+  },
+  {
+   "answer": "Nicotine",
+   "aliases": [
+    "Nicotine poisoning"
+   ],
+   "tier": 2,
+   "lore": "Tobacco plants make it as a natural insecticide, to fend off the insects that eat them."
+  },
+  {
+   "answer": "Oleander",
+   "aliases": [
+    "Nerium oleander",
+    "Rose laurel",
+    "Oleander poisoning"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Death cap",
+   "aliases": [
+    "Death cap mushroom",
+    "Amanita phalloides",
+    "Death cap poisoning",
+    "Amanita"
+   ],
+   "tier": 2,
+   "lore": "Behind most deaths from eating wild mushrooms. Survivors say it tasted pleasant."
+  },
+  {
+   "answer": "Mandrake",
+   "aliases": [
+    "Mandragora",
+    "Mandrake root",
+    "Mandrake poisoning"
+   ],
+   "tier": 2,
+   "lore": "Legend says its root shrieks when pulled from the ground, killing anyone who hears it."
+  },
+  {
+   "answer": "Atropine",
+   "aliases": [
+    "Atropine poisoning"
+   ],
+   "tier": 2,
+   "lore": "A poison itself, yet it is the standard antidote to nerve agents."
+  },
+  {
+   "answer": "Bleach",
+   "aliases": [
+    "Sodium hypochlorite",
+    "Chlorine bleach",
+    "Bleach poisoning",
+    "Domestos",
+    "White King"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ethylene glycol",
+   "aliases": [
+    "Antifreeze",
+    "Ethylene glycol poisoning",
+    "Glycol",
+    "Coolant",
+    "Radiator fluid",
+    "Radiator coolant",
+    "Engine coolant"
+   ],
+   "tier": 2,
+   "lore": "It tastes sweet, so antifreeze often has a bitter additive to stop anyone drinking it.",
+   "lenient": [
+    {
+     "said": [
+      "Antifreeze",
+      "Coolant",
+      "Radiator fluid"
+     ],
+     "line": "That is the bottle. The poison in it is ethylene glycol. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "DDT",
+   "aliases": [
+    "Dichlorodiphenyltrichloroethane",
+    "DDT poisoning"
+   ],
+   "tier": 2,
+   "lore": "Rachel Carson's book Silent Spring exposed its harm to birds in 1962."
+  },
+  {
+   "answer": "Weedkiller",
+   "aliases": [
+    "Herbicide"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Insecticide",
+   "aliases": [
+    "Bug spray",
+    "Fly spray",
+    "Mortein",
+    "Baygon",
+    "Insect spray",
+    "Cockroach spray",
+    "Roach spray",
+    "Cockroach bait",
+    "Surface spray",
+    "Sheep dip",
+    "Flea powder"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Warfarin",
+   "aliases": [
+    "Warfarin poisoning"
+   ],
+   "tier": 2,
+   "lore": "Launched as a rat poison in 1948, it later became one of the most prescribed blood thinners."
+  },
+  {
+   "answer": "Poison ivy",
+   "aliases": [
+    "Toxicodendron radicans",
+    "Poison ivy poisoning"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scorpion venom",
+   "aliases": [
+    "Scorpion",
+    "Scorpion sting",
+    "Deathstalker",
+    "Deathstalker scorpion",
+    "Bark scorpion",
+    "Arizona bark scorpion",
+    "Fat-tailed scorpion",
+    "Indian red scorpion"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spider venom",
+   "aliases": [
+    "Spider",
+    "Spider bite",
+    "Tarantula",
+    "White-tailed spider",
+    "White tail spider",
+    "White tail",
+    "Huntsman",
+    "Huntsman spider",
+    "Wolf spider",
+    "Trapdoor spider",
+    "Daddy long legs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bee venom",
+   "aliases": [
+    "Bee",
+    "Bee sting",
+    "Apitoxin",
+    "Honeybee venom",
+    "Honey bee"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pesticide",
+   "tier": 2
+  },
+  {
+   "answer": "Phosgene",
+   "aliases": [
+    "Phosgene poisoning"
+   ],
+   "tier": 3,
+   "lore": "Smells of freshly cut hay."
+  },
+  {
+   "answer": "Lewisite",
+   "aliases": [
+    "Lewisite poisoning"
+   ],
+   "tier": 3,
+   "lore": "An arsenic gas nicknamed the dew of death."
+  },
+  {
+   "answer": "Tabun",
+   "aliases": [
+    "GA",
+    "Tabun poisoning"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Soman",
+   "aliases": [
+    "GD",
+    "Soman poisoning"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hydrogen sulfide",
+   "aliases": [
+    "Hydrogen sulphide",
+    "H2S",
+    "Hydrogen sulfide poisoning"
+   ],
+   "tier": 3,
+   "lore": "Smells of rotten eggs, but at high levels it deadens the sense of smell."
+  },
+  {
+   "answer": "Methanol",
+   "aliases": [
+    "Wood alcohol",
+    "Methyl alcohol",
+    "Methanol poisoning",
+    "Windscreen washer fluid",
+    "Windshield washer fluid",
+    "Washer fluid"
+   ],
+   "tier": 3,
+   "lore": "Badly made spirits can contain it, and even a small amount can cause blindness."
+  },
+  {
+   "answer": "Paraquat",
+   "aliases": [
+    "Paraquat poisoning"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Agent Orange",
+   "aliases": [
+    "Agent Orange poisoning"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dioxin",
+   "aliases": [
+    "TCDD",
+    "Dioxins",
+    "Doxin",
+    "Dioxin poisoning"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Formaldehyde",
+   "aliases": [
+    "Formalin",
+    "Formaldehyde poisoning"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chloroform",
+   "aliases": [
+    "Chloroform poisoning"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "White phosphorus",
+   "aliases": [
+    "Phosphorus",
+    "White phosphorus poisoning"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cadmium",
+   "aliases": [
+    "Cadium",
+    "Cadmium poisoning"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Antimony",
+   "aliases": [
+    "Antimony poisoning"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Plutonium",
+   "aliases": [
+    "Plutonium poisoning"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fentanyl",
+   "aliases": [
+    "Fentanyl poisoning"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ethanol",
+   "aliases": [
+    "Alcohol",
+    "Ethyl alcohol",
+    "Ethanol poisoning",
+    "Booze",
+    "Grog",
+    "Liquor",
+    "Hand sanitiser",
+    "Hand sanitizer"
+   ],
+   "tier": 3,
+   "lore": "To be intoxicated is, at root, to be poisoned: the word comes from the Latin toxicum."
+  },
+  {
+   "answer": "Aconitine",
+   "aliases": [
+    "Aconitine poisoning"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coniine",
+   "aliases": [
+    "Coniine poisoning"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Digoxin",
+   "aliases": [
+    "Digoxin poisoning"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Digitoxin",
+   "aliases": [
+    "Digitoxin poisoning"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hyoscine",
+   "aliases": [
+    "Scopolamine",
+    "Devil's breath",
+    "Hyoscine poisoning"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Solanine",
+   "aliases": [
+    "Green potato",
+    "Green potatoes",
+    "Solanine poisoning",
+    "Potato leaves",
+    "Potato plant"
+   ],
+   "tier": 3,
+   "lore": "Found in green potatoes and their sprouts."
+  },
+  {
+   "answer": "Colchicine",
+   "aliases": [
+    "Colchicine poisoning"
+   ],
+   "tier": 3,
+   "lore": "Made from the autumn crocus. In tiny doses it treats gout."
+  },
+  {
+   "answer": "Amygdalin",
+   "aliases": [
+    "Laetrile",
+    "Vitamin B17",
+    "Apple seeds",
+    "Apple pips",
+    "Amygdalin poisoning",
+    "Cherry pits",
+    "Cherry stones",
+    "Peach pits",
+    "Peach stones",
+    "Plum stones",
+    "Fruit stones"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Urushiol",
+   "aliases": [
+    "Urushiol poisoning"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ergot",
+   "aliases": [
+    "Ergot fungus",
+    "Claviceps purpurea",
+    "Ergot poisoning"
+   ],
+   "tier": 3,
+   "lore": "A fungus of rye that caused outbreaks of St Anthony's fire in the Middle Ages."
+  },
+  {
+   "answer": "Aflatoxin",
+   "aliases": [
+    "Aflatoxin poisoning"
+   ],
+   "tier": 3,
+   "lore": "Made by moulds on peanuts and grain, and one of the strongest natural causes of liver cancer."
+  },
+  {
+   "answer": "Amatoxin",
+   "aliases": [
+    "Amanitin",
+    "Alpha-amanitin",
+    "Amatoxin poisoning"
+   ],
+   "tier": 3,
+   "lore": "The poison of the death cap. It shuts down the liver days after the meal."
+  },
+  {
+   "answer": "Abrin",
+   "aliases": [
+    "Abrin poisoning"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Batrachotoxin",
+   "aliases": [
+    "Batracotoxin",
+    "Poison dart frog",
+    "Poison dart frog poison",
+    "Dart frog",
+    "Poison frog",
+    "Golden poison frog",
+    "Pitohui",
+    "Hooded pitohui",
+    "Batrachotoxin poisoning",
+    "Poison arrow frog",
+    "Arrow frog"
+   ],
+   "tier": 3,
+   "lore": "Hunters in Colombia rubbed their blowgun darts on the backs of golden poison frogs."
+  },
+  {
+   "answer": "Saxitoxin",
+   "aliases": [
+    "STX",
+    "Paralytic shellfish poison",
+    "Saxitoxin poisoning",
+    "Shellfish poisoning",
+    "Paralytic shellfish poisoning",
+    "PSP",
+    "Shellfish toxin"
+   ],
+   "tier": 3,
+   "lore": "Causes paralytic shellfish poisoning, from algae that the shellfish eat."
+  },
+  {
+   "answer": "Tetanus toxin",
+   "aliases": [
+    "Tetanospasmin",
+    "Tetanus",
+    "Tetanus toxin poisoning"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anthrax toxin",
+   "aliases": [
+    "Anthrax",
+    "Anthrax toxin poisoning"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fly agaric",
+   "aliases": [
+    "Amanita muscaria",
+    "Fly amanita",
+    "Fly agaric poisoning"
+   ],
+   "tier": 3,
+   "lore": "The red-and-white toadstool of fairy tales."
+  },
+  {
+   "answer": "Destroying angel",
+   "aliases": [
+    "Amanita virosa",
+    "Amanita bisporigera",
+    "Amanita ocreata",
+    "Destroying angel poisoning"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yew",
+   "aliases": [
+    "Yew tree",
+    "Taxus",
+    "English yew",
+    "Yew berries",
+    "Yew poisoning",
+    "Taxus baccata"
+   ],
+   "tier": 3,
+   "lore": "Almost every part of the yew is poisonous, except the red flesh around its seed."
+  },
+  {
+   "answer": "Castor bean",
+   "aliases": [
+    "Castor oil plant",
+    "Castor plant",
+    "Ricinus communis",
+    "Castor bean poisoning"
+   ],
+   "tier": 3,
+   "lore": "The source of ricin, and also of castor oil, which is safe."
+  },
+  {
+   "answer": "Water hemlock",
+   "aliases": [
+    "Cowbane",
+    "Cicuta",
+    "Water hemlock poisoning"
+   ],
+   "tier": 3,
+   "lore": "Thought to be the most poisonous plant in North America."
+  },
+  {
+   "answer": "Henbane",
+   "aliases": [
+    "Hyoscyamus niger",
+    "Stinking nightshade",
+    "Henbane poisoning"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Datura",
+   "aliases": [
+    "Jimsonweed",
+    "Thorn apple",
+    "Devil's trumpet",
+    "Datura stramonium",
+    "Jamestown weed",
+    "Datura poisoning"
+   ],
+   "tier": 3,
+   "lore": "Also called Jamestown weed, after English soldiers at Jamestown ate it in 1676 and acted strangely for days."
+  },
+  {
+   "answer": "Lily of the valley",
+   "aliases": [
+    "Convallaria",
+    "Lily of the valley poisoning"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Laburnum",
+   "aliases": [
+    "Golden chain tree",
+    "Golden rain",
+    "Laburnum poisoning"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Poison oak",
+   "aliases": [
+    "Poison oak poisoning"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tobacco",
+   "aliases": [
+    "Tobacco plant",
+    "Nicotiana",
+    "Tobacco poisoning",
+    "Cigarettes",
+    "Ciggies",
+    "Durries",
+    "Cigarette smoke",
+    "Tobacco smoke",
+    "Smoking",
+    "Cigars"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cobra venom",
+   "aliases": [
+    "Cobra",
+    "King cobra",
+    "King cobra venom",
+    "Spitting cobra",
+    "Egyptian cobra",
+    "Asp",
+    "Indian cobra",
+    "Cleopatra's asp"
+   ],
+   "tier": 3,
+   "lore": "A king cobra can deliver enough venom in one bite to kill an elephant."
+  },
+  {
+   "answer": "Black mamba venom",
+   "aliases": [
+    "Black mamba",
+    "Mamba",
+    "Mamba venom",
+    "Green mamba"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rattlesnake venom",
+   "aliases": [
+    "Rattlesnake",
+    "Rattler",
+    "Diamondback",
+    "Western diamondback"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Black widow venom",
+   "aliases": [
+    "Black widow",
+    "Black widow spider",
+    "Black widow bite"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wasp venom",
+   "aliases": [
+    "Wasp",
+    "Wasp sting",
+    "Hornet",
+    "Hornet venom",
+    "Asian giant hornet",
+    "Murder hornet",
+    "Northern giant hornet",
+    "European wasp",
+    "Paper wasp"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jellyfish venom",
+   "aliases": [
+    "Jellyfish",
+    "Jellyfish sting"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Box jellyfish venom",
+   "aliases": [
+    "Box jellyfish",
+    "Sea wasp",
+    "Irukandji",
+    "Irukandji jellyfish",
+    "Chironex",
+    "Stinger",
+    "Marine stinger",
+    "Marine stingers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stonefish venom",
+   "aliases": [
+    "Stonefish"
+   ],
+   "tier": 3,
+   "lore": "The stonefish is the most venomous fish known, and its spines can pierce a beach shoe."
+  },
+  {
+   "answer": "Ammonia",
+   "aliases": [
+    "Ammonia poisoning",
+    "Cloudy ammonia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Arsine",
+   "aliases": [
+    "Arsine poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Phosphine",
+   "aliases": [
+    "Phosphine poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Beryllium",
+   "aliases": [
+    "Beryllium poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Barium",
+   "aliases": [
+    "Barium poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Uranium",
+   "aliases": [
+    "Uranium poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Radium",
+   "aliases": [
+    "Radium poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hexavalent chromium",
+   "aliases": [
+    "Chromium-6",
+    "Chromium VI",
+    "Hexavalent chromium poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fluorine",
+   "aliases": [
+    "Fluorine poisoning",
+    "Fluoride",
+    "Sodium fluoride"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dimethylmercury",
+   "aliases": [
+    "Dimethylmercury poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Methylmercury",
+   "aliases": [
+    "Methylmercury poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tetraethyl lead",
+   "aliases": [
+    "Leaded petrol",
+    "Leaded gasoline",
+    "TEL",
+    "Tetraethyl lead poisoning"
+   ],
+   "tier": 4,
+   "lore": "Added to petrol from the 1920s to stop engine knock. Algeria, the last country to sell leaded petrol, stopped in 2021."
+  },
+  {
+   "answer": "Scheele's green",
+   "aliases": [
+    "Copper arsenite",
+    "Scheele's green poisoning"
+   ],
+   "tier": 4,
+   "lore": "A green pigment made with arsenic. One theory blames green wallpaper for Napoleon's death on St Helena."
+  },
+  {
+   "answer": "Paris green",
+   "aliases": [
+    "Emerald green",
+    "Copper acetoarsenite",
+    "Paris green poisoning"
+   ],
+   "tier": 4,
+   "lore": "A vivid green pigment, also used to kill rats in the sewers of Paris."
+  },
+  {
+   "answer": "Benzene",
+   "aliases": [
+    "Benzene poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Carbon tetrachloride",
+   "aliases": [
+    "Carbon tetrachloride poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Diethylene glycol",
+   "aliases": [
+    "Diethylene glycol poisoning",
+    "Brake fluid"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Caustic soda",
+   "aliases": [
+    "Lye",
+    "Sodium hydroxide",
+    "Drain cleaner",
+    "Caustic soda poisoning",
+    "Oven cleaner",
+    "Drano",
+    "Draino"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hydrofluoric acid",
+   "aliases": [
+    "Hydrogen fluoride",
+    "Hydrofluoric acid poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sodium azide",
+   "aliases": [
+    "Sodium azide poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cyclosarin",
+   "aliases": [
+    "GF",
+    "Cyclosarin poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Chloropicrin",
+   "aliases": [
+    "Chloropicrin poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cyanogen chloride",
+   "aliases": [
+    "Cyanogen chloride poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tear gas",
+   "aliases": [
+    "CS gas",
+    "CN gas",
+    "Tear gas poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Glyphosate",
+   "aliases": [
+    "Roundup",
+    "Glyphosate poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Parathion",
+   "aliases": [
+    "Parathion poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Malathion",
+   "aliases": [
+    "Malathion poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rotenone",
+   "aliases": [
+    "Rotenone poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Brodifacoum",
+   "aliases": [
+    "Brodifacoum poisoning",
+    "Talon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Zinc phosphide",
+   "aliases": [
+    "Zinc phosphide poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Aluminium phosphide",
+   "aliases": [
+    "Aluminum phosphide",
+    "Phostoxin",
+    "Aluminium phosphide poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sodium fluoroacetate",
+   "aliases": [
+    "1080",
+    "Compound 1080",
+    "Fluoroacetate",
+    "Sodium fluoroacetate poisoning",
+    "Fox bait",
+    "Dingo bait",
+    "Wild dog bait"
+   ],
+   "tier": 4,
+   "lore": "Called 1080 after its laboratory catalogue number. New Zealand uses it against possums."
+  },
+  {
+   "answer": "Metaldehyde",
+   "aliases": [
+    "Slug pellets",
+    "Metaldehyde poisoning",
+    "Snail bait",
+    "Snail pellets",
+    "Snail killer",
+    "Slug bait",
+    "Slug killer"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Diphtheria toxin",
+   "aliases": [
+    "Diphtheria",
+    "Diphtheria toxin poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cholera toxin",
+   "aliases": [
+    "Cholera",
+    "Cholera toxin poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Shiga toxin",
+   "aliases": [
+    "Shiga toxin poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Carfentanil",
+   "aliases": [
+    "Carfentanil poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Taxine",
+   "aliases": [
+    "Taxin",
+    "Taxine poisoning"
+   ],
+   "tier": 4,
+   "lore": "The poison of the yew."
+  },
+  {
+   "answer": "Hyoscyamine",
+   "aliases": [
+    "Hyoscyamine poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Oleandrin",
+   "aliases": [
+    "Oleandrin poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cicutoxin",
+   "aliases": [
+    "Cicutoxin poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Muscarine",
+   "aliases": [
+    "Muscarine poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Muscimol",
+   "aliases": [
+    "Muscimol poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ibotenic acid",
+   "aliases": [
+    "Ibotenic acid poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Phalloidin",
+   "aliases": [
+    "Phalloidin poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Orellanine",
+   "aliases": [
+    "Orellanine poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ergotamine",
+   "aliases": [
+    "Ergotamine poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Grayanotoxin",
+   "aliases": [
+    "Andromedotoxin",
+    "Grayanotoxin poisoning"
+   ],
+   "tier": 4,
+   "lore": "The poison in rhododendron nectar, and in the honey made from it."
+  },
+  {
+   "answer": "Physostigmine",
+   "aliases": [
+    "Eserine",
+    "Physostigmine poisoning"
+   ],
+   "tier": 4,
+   "lore": "From the Calabar bean. It became one of the first drugs for glaucoma."
+  },
+  {
+   "answer": "Tubocurarine",
+   "aliases": [
+    "Tubocurarine poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ouabain",
+   "aliases": [
+    "Ouabain poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Picrotoxin",
+   "aliases": [
+    "Picrotoxin poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Brucine",
+   "aliases": [
+    "Brucine poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cantharidin",
+   "aliases": [
+    "Spanish fly",
+    "Blister beetle",
+    "Cantharidin poisoning"
+   ],
+   "tier": 4,
+   "lore": "The active part of Spanish fly, which is crushed blister beetles."
+  },
+  {
+   "answer": "Bufotoxin",
+   "aliases": [
+    "Toad venom",
+    "Cane toad",
+    "Toad poison",
+    "Toad",
+    "Bufotoxin poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ciguatoxin",
+   "aliases": [
+    "Ciguatera",
+    "Ciguatoxin poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Domoic acid",
+   "aliases": [
+    "Amnesic shellfish poison",
+    "Domoic acid poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Palytoxin",
+   "aliases": [
+    "Palytoxin poisoning"
+   ],
+   "tier": 4,
+   "lore": "Found in some aquarium corals. People have been poisoned cleaning their fish tanks."
+  },
+  {
+   "answer": "Conotoxin",
+   "aliases": [
+    "Cone snail",
+    "Cone snail venom",
+    "Cone shell",
+    "Conotoxin poisoning",
+    "Cone shells"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Melittin",
+   "aliases": [
+    "Melittin poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Latrotoxin",
+   "aliases": [
+    "Alpha-latrotoxin",
+    "Latrotoxin poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bungarotoxin",
+   "aliases": [
+    "Alpha-bungarotoxin",
+    "Bungarotoxin poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Panther cap",
+   "aliases": [
+    "Amanita pantherina",
+    "Panther cap poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Deadly webcap",
+   "aliases": [
+    "Cortinarius rubellus",
+    "Deadly webcap poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "False morel",
+   "aliases": [
+    "Gyromitra esculenta",
+    "Brain mushroom",
+    "False morel poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rosary pea",
+   "aliases": [
+    "Jequirity bean",
+    "Abrus precatorius",
+    "Crab's eye",
+    "Precatory bean",
+    "Rosary pea poisoning",
+    "Jequirity"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hemlock water dropwort",
+   "aliases": [
+    "Water dropwort",
+    "Dead man's fingers",
+    "Oenanthe crocata",
+    "Hemlock water dropwort poisoning"
+   ],
+   "tier": 4,
+   "lore": "Its roots look like parsnips, and it is one of Britain's most poisonous plants."
+  },
+  {
+   "answer": "Angel's trumpet",
+   "aliases": [
+    "Brugmansia",
+    "Angel's trumpet poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Daffodil",
+   "aliases": [
+    "Narcissus",
+    "Daffodil bulb",
+    "Daffodil poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rhubarb leaves",
+   "aliases": [
+    "Rhubarb",
+    "Rhubarb leaf",
+    "Rhubarb leaves poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rhododendron",
+   "aliases": [
+    "Azalea",
+    "Rhododendron poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mistletoe",
+   "aliases": [
+    "Mistletoe poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Poison sumac",
+   "aliases": [
+    "Poison sumac poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Strychnine tree",
+   "aliases": [
+    "Nux vomica",
+    "Strychnos nux-vomica",
+    "Poison nut",
+    "Strychnine tree poisoning",
+    "Strychnos"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ackee",
+   "aliases": [
+    "Akee",
+    "Unripe ackee",
+    "Ackee poisoning"
+   ],
+   "tier": 4,
+   "lore": "Jamaica's national fruit is poisonous until it ripens and splits open."
+  },
+  {
+   "answer": "Cassava",
+   "aliases": [
+    "Manioc",
+    "Bitter cassava",
+    "Cassava poisoning"
+   ],
+   "tier": 4,
+   "lore": "Its roots must be soaked or cooked to get rid of the compounds that turn into cyanide."
+  },
+  {
+   "answer": "Manchineel",
+   "aliases": [
+    "Manchineel tree",
+    "Beach apple",
+    "Little apple of death",
+    "Manzanilla de la muerte",
+    "Hippomane mancinella",
+    "Manchineel poisoning"
+   ],
+   "tier": 4,
+   "lore": "Called the little apple of death. Even sheltering under it in the rain can blister the skin."
+  },
+  {
+   "answer": "Gympie-gympie",
+   "aliases": [
+    "Stinging tree",
+    "Dendrocnide moroides",
+    "Gympie-gympie poisoning",
+    "Gympie stinger",
+    "Gympie",
+    "Suicide plant",
+    "Giant stinging tree"
+   ],
+   "tier": 4,
+   "lore": "Australia's stinging tree. Its sting can hurt for months."
+  },
+  {
+   "answer": "Giant hogweed",
+   "aliases": [
+    "Hogweed",
+    "Heracleum mantegazzianum",
+    "Giant hogweed poisoning"
+   ],
+   "tier": 4,
+   "lore": "Its sap makes skin burn and blister in sunlight."
+  },
+  {
+   "answer": "Hellebore",
+   "aliases": [
+    "Christmas rose",
+    "Helleborus",
+    "Lenten rose",
+    "Black hellebore",
+    "Hellebore poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "White snakeroot",
+   "aliases": [
+    "Snakeroot",
+    "Ageratina altissima",
+    "White snakeroot poisoning"
+   ],
+   "tier": 4,
+   "lore": "Its poison passes into cows' milk. Milk sickness from it killed Abraham Lincoln's mother in 1818."
+  },
+  {
+   "answer": "Autumn crocus",
+   "aliases": [
+    "Meadow saffron",
+    "Colchicum",
+    "Autumn crocus poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bitter almond",
+   "aliases": [
+    "Bitter almonds",
+    "Bitter almond poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ragwort",
+   "aliases": [
+    "Common ragwort",
+    "Tansy ragwort",
+    "Senecio jacobaea",
+    "Ragwort poisoning"
+   ],
+   "tier": 4,
+   "lore": "A yellow weed that poisons horses, and one that British law asks landowners to control."
+  },
+  {
+   "answer": "Taipan venom",
+   "aliases": [
+    "Taipan",
+    "Inland taipan",
+    "Fierce snake",
+    "Coastal taipan"
+   ],
+   "tier": 4,
+   "lore": "The inland taipan has the most toxic venom of any land snake, yet it is shy and seldom bites."
+  },
+  {
+   "answer": "Viper venom",
+   "aliases": [
+    "Viper",
+    "Russell's viper",
+    "Saw-scaled viper",
+    "Gaboon viper",
+    "Pit viper",
+    "Puff adder"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Adder venom",
+   "aliases": [
+    "Adder",
+    "Common adder",
+    "European adder",
+    "Vipera berus"
+   ],
+   "tier": 4,
+   "lore": "The adder is Britain's only venomous snake."
+  },
+  {
+   "answer": "Krait venom",
+   "aliases": [
+    "Krait",
+    "Common krait",
+    "Banded krait"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sea snake venom",
+   "aliases": [
+    "Sea snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Redback venom",
+   "aliases": [
+    "Redback",
+    "Redback spider"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Funnel-web venom",
+   "aliases": [
+    "Funnel-web spider",
+    "Funnel-web",
+    "Sydney funnel-web",
+    "Atracotoxin"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Brown recluse venom",
+   "aliases": [
+    "Brown recluse",
+    "Recluse spider",
+    "Violin spider"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Stingray venom",
+   "aliases": [
+    "Stingray",
+    "Stingray barb"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hydrochloric acid",
+   "aliases": [
+    "Muriatic acid",
+    "Spirit of salt",
+    "Spirits of salt",
+    "Brick acid",
+    "Hydrochloric acid poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sulfuric acid",
+   "aliases": [
+    "Sulphuric acid",
+    "Battery acid",
+    "Oil of vitriol",
+    "Vitriol",
+    "Sulfuric acid poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pepper spray",
+   "aliases": [
+    "Capsaicin",
+    "OC spray",
+    "Mace",
+    "Pepper spray poisoning",
+    "Capsicum spray"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Morphine",
+   "aliases": [
+    "Diamorphine",
+    "Heroin",
+    "Morphine poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Opium",
+   "aliases": [
+    "Laudanum",
+    "Opium poppy",
+    "Poppy",
+    "Papaver somniferum",
+    "Opium poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lilies",
+   "aliases": [
+    "Lily",
+    "Easter lily",
+    "Tiger lily",
+    "Lilium",
+    "Lilies poisoning"
+   ],
+   "tier": 4,
+   "lore": "Fairly harmless to people, but a cat can die of kidney failure after licking lily pollen off its fur."
+  },
+  {
+   "answer": "Holly",
+   "aliases": [
+    "Holly berries",
+    "Ilex aquifolium",
+    "Holly poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bluebell",
+   "aliases": [
+    "Bluebells",
+    "Common bluebell",
+    "Hyacinthoides non-scripta",
+    "Bluebell poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cherry laurel",
+   "aliases": [
+    "Laurel",
+    "Common laurel",
+    "Prunus laurocerasus",
+    "Cherry laurel poisoning"
+   ],
+   "tier": 4,
+   "lore": "Its crushed leaves give off cyanide. Victorian insect collectors used them in their killing jars."
+  },
+  {
+   "answer": "Nutmeg",
+   "aliases": [
+    "Myristicin",
+    "Nutmeg poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Oxalic acid",
+   "aliases": [
+    "Oxalic acid poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Theobromine",
+   "aliases": [
+    "Chocolate",
+    "Dark chocolate",
+    "Cocoa",
+    "Theobromine poisoning"
+   ],
+   "tier": 4,
+   "lore": "The bitter stimulant in chocolate. Dogs clear it so slowly that a bar of dark chocolate can poison one."
+  },
+  {
+   "answer": "Xylitol",
+   "aliases": [
+    "Xylitol poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Magic mushrooms",
+   "aliases": [
+    "Liberty cap",
+    "Psilocybin",
+    "Psilocybin mushrooms",
+    "Psilocybe",
+    "Magic mushrooms poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Petrol",
+   "aliases": [
+    "Gasoline",
+    "Petrol poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kerosene",
+   "aliases": [
+    "Paraffin",
+    "Paraffin oil",
+    "Lamp oil",
+    "Kerosene poisoning",
+    "Kero"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Turpentine",
+   "aliases": [
+    "Turps",
+    "Turpentine poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Methylated spirits",
+   "aliases": [
+    "Meths",
+    "Methylated spirit",
+    "Denatured alcohol",
+    "Methylated spirits poisoning",
+    "Metho"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mothballs",
+   "aliases": [
+    "Naphthalene",
+    "Paradichlorobenzene",
+    "Mothballs poisoning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ant venom",
+   "aliases": [
+    "Ant",
+    "Ants",
+    "Ant sting",
+    "Fire ant",
+    "Fire ants",
+    "Bullet ant",
+    "Solenopsin",
+    "Poneratoxin",
+    "Jack jumper",
+    "Jack jumper ant",
+    "Jumping jack",
+    "Jumper ant",
+    "Bull ant",
+    "Bulldog ant"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cocaine",
+   "aliases": [
+    "Crack",
+    "Crack cocaine"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Methamphetamine",
+   "aliases": [
+    "Meth",
+    "Crystal meth",
+    "Ice",
+    "Amphetamine",
+    "Amphetamines",
+    "Speed"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "MDMA",
+   "aliases": [
+    "Ecstasy",
+    "Pingers"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Osmium tetroxide",
+   "aliases": [
+    "Osmium tetroxide poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nickel carbonyl",
+   "aliases": [
+    "Nickel carbonyl poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hydrazine",
+   "aliases": [
+    "Hydrazine poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Acrolein",
+   "aliases": [
+    "Acrolein poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Acrylamide",
+   "aliases": [
+    "Acrylamide poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nitrobenzene",
+   "aliases": [
+    "Nitrobenzene poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Phenol",
+   "aliases": [
+    "Carbolic acid",
+    "Phenol poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vinyl chloride",
+   "aliases": [
+    "Vinyl chloride poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Polychlorinated biphenyls",
+   "aliases": [
+    "PCBs",
+    "PCB",
+    "Polychlorinated biphenyls poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "PFAS",
+   "aliases": [
+    "Forever chemicals",
+    "PFOA",
+    "PFOS",
+    "PFAS poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mercuric chloride",
+   "aliases": [
+    "Corrosive sublimate",
+    "Mercury chloride",
+    "Mercuric chloride poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Copper sulfate",
+   "aliases": [
+    "Copper sulphate",
+    "Blue vitriol",
+    "Copper sulfate poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sodium nitrite",
+   "aliases": [
+    "Sodium nitrite poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Boric acid",
+   "aliases": [
+    "Boric acid poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chlorine trifluoride",
+   "aliases": [
+    "Chlorine trifluoride poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nitrogen dioxide",
+   "aliases": [
+    "Nitrogen dioxide poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ozone",
+   "aliases": [
+    "Ozone poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sulfur dioxide",
+   "aliases": [
+    "Sulphur dioxide",
+    "Sulfur dioxide poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Carbon dioxide",
+   "aliases": [
+    "Carbon dioxide poisoning",
+    "CO2"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chloramine",
+   "aliases": [
+    "Chloramine poisoning",
+    "Chloramine gas",
+    "Chloramines",
+    "Bleach and ammonia"
+   ],
+   "tier": 5,
+   "lore": "Forms when bleach meets ammonia, which is why cleaning products should never be mixed."
+  },
+  {
+   "answer": "Ethylene oxide",
+   "aliases": [
+    "Ethylene oxide poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Methyl isocyanate",
+   "aliases": [
+    "Methyl isocyanate poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Stibine",
+   "aliases": [
+    "Stibine poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Radon",
+   "aliases": [
+    "Radon poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lead acetate",
+   "aliases": [
+    "Sugar of lead",
+    "Lead acetate poisoning"
+   ],
+   "tier": 5,
+   "lore": "Called sugar of lead for its sweet taste. Roman grape syrup boiled in lead pots contained it."
+  },
+  {
+   "answer": "White lead",
+   "aliases": [
+    "Lead carbonate",
+    "Ceruse",
+    "Venetian ceruse",
+    "White lead poisoning"
+   ],
+   "tier": 5,
+   "lore": "Mixed into Venetian ceruse, the white face paint of Elizabethan England."
+  },
+  {
+   "answer": "Isopropyl alcohol",
+   "aliases": [
+    "Isopropanol",
+    "Rubbing alcohol",
+    "Isopropyl alcohol poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Diphosgene",
+   "aliases": [
+    "Diphosgene poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "VR",
+   "aliases": [
+    "Russian VX",
+    "VR poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nitrogen mustard",
+   "aliases": [
+    "Nitrogen mustard poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "BZ",
+   "aliases": [
+    "Agent BZ",
+    "Quinuclidinyl benzilate",
+    "BZ poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Adamsite",
+   "aliases": [
+    "Adamsite poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Diquat",
+   "aliases": [
+    "Diquat poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Atrazine",
+   "aliases": [
+    "Atrazine poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "2,4-D",
+   "aliases": [
+    "2,4-D poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dieldrin",
+   "aliases": [
+    "Dieldrin poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aldrin",
+   "aliases": [
+    "Aldrin poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lindane",
+   "aliases": [
+    "Lindane poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chlordane",
+   "aliases": [
+    "Chlordane poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Endrin",
+   "aliases": [
+    "Endrin poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Heptachlor",
+   "aliases": [
+    "Heptachlor poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mirex",
+   "aliases": [
+    "Mirex poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Toxaphene",
+   "aliases": [
+    "Toxaphene poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chlorpyrifos",
+   "aliases": [
+    "Chlorpyrifos poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Diazinon",
+   "aliases": [
+    "Diazinon poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dichlorvos",
+   "aliases": [
+    "Dichlorvos poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aldicarb",
+   "aliases": [
+    "Temik",
+    "Aldicarb poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Carbofuran",
+   "aliases": [
+    "Carbofuran poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Carbaryl",
+   "aliases": [
+    "Carbaryl poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Methomyl",
+   "aliases": [
+    "Methomyl poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Imidacloprid",
+   "aliases": [
+    "Imidacloprid poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pyrethrin",
+   "aliases": [
+    "Pyrethrum",
+    "Pyrethrin poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Permethrin",
+   "aliases": [
+    "Permethrin poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bromadiolone",
+   "aliases": [
+    "Bromadiolone poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Difenacoum",
+   "aliases": [
+    "Difenacoum poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bromethalin",
+   "aliases": [
+    "Bromethalin poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Red squill",
+   "aliases": [
+    "Red squill poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chloralose",
+   "aliases": [
+    "Alphachloralose",
+    "Chloralose poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tetramine",
+   "aliases": [
+    "TETS",
+    "Tetramine poisoning",
+    "Tetamine"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Succinylcholine",
+   "aliases": [
+    "Suxamethonium",
+    "Succinylcholine poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chloral hydrate",
+   "aliases": [
+    "Mickey Finn",
+    "Knockout drops",
+    "Chloral hydrate poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Caffeine",
+   "aliases": [
+    "Caffeine poisoning"
+   ],
+   "tier": 5,
+   "lore": "Plants make it as a natural pesticide."
+  },
+  {
+   "answer": "Pertussis toxin",
+   "aliases": [
+    "Pertussis toxin poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Staphylococcal enterotoxin B",
+   "aliases": [
+    "SEB",
+    "Staphylococcal enterotoxin B poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Microcystin",
+   "aliases": [
+    "Microcystin poisoning",
+    "Blue-green algae",
+    "Cyanobacteria",
+    "Cyanotoxin",
+    "Algal bloom",
+    "Toxic algae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Anatoxin-a",
+   "aliases": [
+    "Very Fast Death Factor",
+    "Anatoxin-a poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ochratoxin",
+   "aliases": [
+    "Ochratoxin poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Patulin",
+   "aliases": [
+    "Patulin poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "T-2 toxin",
+   "aliases": [
+    "Yellow rain",
+    "T-2 toxin poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fumonisin",
+   "aliases": [
+    "Fumonisin poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zearalenone",
+   "aliases": [
+    "Zearalenone poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vomitoxin",
+   "aliases": [
+    "Deoxynivalenol",
+    "Vomitoxin poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gyromitrin",
+   "aliases": [
+    "Gyromitrin poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Coprine",
+   "aliases": [
+    "Coprine poisoning",
+    "Common ink cap",
+    "Inky cap",
+    "Tippler's bane",
+    "Coprinopsis atramentaria"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Oenanthotoxin",
+   "aliases": [
+    "Oenanthotoxin poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cytisine",
+   "aliases": [
+    "Cytisine poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lycorine",
+   "aliases": [
+    "Lycorine poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Convallatoxin",
+   "aliases": [
+    "Convallatoxin poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Veratridine",
+   "aliases": [
+    "Veratridine poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Protoanemonin",
+   "aliases": [
+    "Protoanemonin poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gelsemine",
+   "aliases": [
+    "Gelsemine poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Strophanthin",
+   "aliases": [
+    "Strophanthin poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Thevetin",
+   "aliases": [
+    "Thevetin poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cerberin",
+   "aliases": [
+    "Cerberin poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tremetol",
+   "aliases": [
+    "Tremetol poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hypoglycin",
+   "aliases": [
+    "Hypoglycin poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Linamarin",
+   "aliases": [
+    "Linamarin poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tutin",
+   "aliases": [
+    "Tutin poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Phytohaemagglutinin",
+   "aliases": [
+    "Phytohemagglutinin",
+    "Raw kidney beans",
+    "Kidney beans",
+    "Phytohaemagglutinin poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bufotenin",
+   "aliases": [
+    "Bufotenin poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Okadaic acid",
+   "aliases": [
+    "Diarrhetic shellfish poison",
+    "Okadaic acid poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Brevetoxin",
+   "aliases": [
+    "Red tide",
+    "Brevetoxin poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Maitotoxin",
+   "aliases": [
+    "Maitotoxin poisoning"
+   ],
+   "tier": 5,
+   "lore": "Possibly the most toxic substance known that is not a protein."
+  },
+  {
+   "answer": "Apamin",
+   "aliases": [
+    "Apamin poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dendrotoxin",
+   "aliases": [
+    "Dendrotoxin poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Taipoxin",
+   "aliases": [
+    "Taipoxin poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Crotoxin",
+   "aliases": [
+    "Crotoxin poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cobratoxin",
+   "aliases": [
+    "Alpha-cobratoxin",
+    "Cobratoxin poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chlorotoxin",
+   "aliases": [
+    "Chlorotoxin poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Funeral bell",
+   "aliases": [
+    "Galerina marginata",
+    "Autumn skullcap",
+    "Deadly galerina",
+    "Funeral bell poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fool's webcap",
+   "aliases": [
+    "Cortinarius orellanus",
+    "Fool's webcap poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fool's funnel",
+   "aliases": [
+    "Clitocybe rivulosa",
+    "Fool's funnel poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Poison fire coral",
+   "aliases": [
+    "Podostroma cornu-damae",
+    "Trichoderma cornu-damae",
+    "Poison fire coral poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Woody nightshade",
+   "aliases": [
+    "Bittersweet",
+    "Bittersweet nightshade",
+    "Solanum dulcamara",
+    "Woody nightshade poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Black nightshade",
+   "aliases": [
+    "Solanum nigrum",
+    "Black nightshade poisoning",
+    "Blackberry nightshade"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lords-and-ladies",
+   "aliases": [
+    "Cuckoo pint",
+    "Arum maculatum",
+    "Wild arum",
+    "Lords-and-ladies poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Larkspur",
+   "aliases": [
+    "Delphinium",
+    "Larkspur poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "White hellebore",
+   "aliases": [
+    "Veratrum",
+    "Veratrum album",
+    "False hellebore",
+    "White hellebore poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Apricot kernels",
+   "aliases": [
+    "Apricot kernel",
+    "Apricot seeds",
+    "Apricot kernels poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Calabar bean",
+   "aliases": [
+    "Physostigma venenosum",
+    "Ordeal bean",
+    "Calabar bean poisoning"
+   ],
+   "tier": 5,
+   "lore": "Once used in trials by ordeal in Nigeria: an accused person who vomited it up was declared innocent."
+  },
+  {
+   "answer": "Strophanthus",
+   "aliases": [
+    "Strophanthus poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gelsemium",
+   "aliases": [
+    "Yellow jessamine",
+    "Heartbreak grass",
+    "Gelsemium elegans",
+    "Gelsemium poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yellow oleander",
+   "aliases": [
+    "Thevetia",
+    "Lucky nut",
+    "Yellow oleander poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pong-pong tree",
+   "aliases": [
+    "Cerbera odollam",
+    "Pong-pong",
+    "Othalanga",
+    "Pong-pong tree poisoning",
+    "Suicide tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Buttercup",
+   "aliases": [
+    "Ranunculus",
+    "Buttercup poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lantana",
+   "aliases": [
+    "Lantana poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wisteria",
+   "aliases": [
+    "Wisteria poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bloodroot",
+   "aliases": [
+    "Bloodroot poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pokeweed",
+   "aliases": [
+    "Pokeberry",
+    "Pokeweed poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jerusalem cherry",
+   "aliases": [
+    "Jerusalem cherry poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dieffenbachia",
+   "aliases": [
+    "Dumb cane",
+    "Dieffenbachia poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sago palm",
+   "aliases": [
+    "Cycad",
+    "Sago palm poisoning",
+    "Macrozamia",
+    "Burrawang",
+    "Zamia",
+    "Zamia palm",
+    "Cycads"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tutu",
+   "aliases": [
+    "Tutu poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bracken",
+   "aliases": [
+    "Bracken poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spurge",
+   "aliases": [
+    "Euphorbia",
+    "Sun spurge",
+    "Spurge poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Horse chestnut",
+   "aliases": [
+    "Conker",
+    "Conkers",
+    "Horse chestnut poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Boomslang venom",
+   "aliases": [
+    "Boomslang"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tiger snake venom",
+   "aliases": [
+    "Tiger snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Brown snake venom",
+   "aliases": [
+    "Brown snake",
+    "Eastern brown snake",
+    "Eastern brown",
+    "Common brown snake",
+    "Dugite",
+    "Gwardar",
+    "Western brown snake",
+    "Western brown"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Death adder venom",
+   "aliases": [
+    "Death adder",
+    "Deaf adder"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fer-de-lance venom",
+   "aliases": [
+    "Fer-de-lance"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bushmaster venom",
+   "aliases": [
+    "Bushmaster"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Copperhead venom",
+   "aliases": [
+    "Copperhead"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cottonmouth venom",
+   "aliases": [
+    "Cottonmouth",
+    "Water moccasin"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Coral snake venom",
+   "aliases": [
+    "Coral snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wandering spider venom",
+   "aliases": [
+    "Brazilian wandering spider",
+    "Wandering spider",
+    "Banana spider",
+    "Phoneutria"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Portuguese man o' war venom",
+   "aliases": [
+    "Portuguese man o' war",
+    "Man o' war",
+    "Bluebottle",
+    "Bluebottles"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lionfish venom",
+   "aliases": [
+    "Lionfish"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Weever fish venom",
+   "aliases": [
+    "Weever fish",
+    "Weever"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Platypus venom",
+   "aliases": [
+    "Platypus",
+    "Platypus spur"
+   ],
+   "tier": 5,
+   "lore": "Male platypuses have a venomous spur on each back leg. The pain can last for weeks."
+  },
+  {
+   "answer": "Gila monster venom",
+   "aliases": [
+    "Gila monster",
+    "Beaded lizard",
+    "Mexican beaded lizard"
+   ],
+   "tier": 5,
+   "lore": "A protein in it led to exenatide, a drug for type 2 diabetes."
+  },
+  {
+   "answer": "Komodo dragon venom",
+   "aliases": [
+    "Komodo dragon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Centipede venom",
+   "aliases": [
+    "Centipede",
+    "Giant centipede"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Solenodon venom",
+   "aliases": [
+    "Solenodon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nitric acid",
+   "aliases": [
+    "Aqua fortis",
+    "Nitric acid poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Grapes",
+   "aliases": [
+    "Raisins",
+    "Sultanas",
+    "Currants",
+    "Grapes poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "White spirit",
+   "aliases": [
+    "Mineral spirits",
+    "Paint thinner",
+    "White spirit poisoning",
+    "Thinners",
+    "Paint thinners"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Camphor",
+   "aliases": [
+    "Camphor poisoning",
+    "Camphorated oil",
+    "Camphor laurel"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Laundry pods",
+   "aliases": [
+    "Laundry capsules",
+    "Detergent pods",
+    "Liquitabs",
+    "Tide pods",
+    "Laundry pods poisoning",
+    "Dishwasher tablets",
+    "Dishwasher pods",
+    "Dishwasher powder",
+    "Dishwasher detergent",
+    "Laundry detergent",
+    "Washing powder",
+    "Detergent"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Butane",
+   "aliases": [
+    "Lighter gas",
+    "Lighter refill",
+    "Butane poisoning",
+    "Lighter fluid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Toluene",
+   "aliases": [
+    "Toluene poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Caesium-137",
+   "aliases": [
+    "Cesium-137",
+    "Caesium",
+    "Cesium",
+    "Radiocaesium",
+    "Caesium-137 poisoning"
+   ],
+   "tier": 5,
+   "lore": "In 1987 scrap collectors in Goiânia, Brazil, broke open an abandoned radiotherapy unit. Its glowing blue powder killed four people."
+  },
+  {
+   "answer": "Strontium-90",
+   "aliases": [
+    "Radiostrontium",
+    "Strontium-90 poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ivy",
+   "aliases": [
+    "English ivy",
+    "Common ivy",
+    "Hedera helix",
+    "Ivy poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Privet",
+   "aliases": [
+    "Privet berries",
+    "Ligustrum",
+    "Privet poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Snowdrop",
+   "aliases": [
+    "Snowdrops",
+    "Galanthus",
+    "Snowdrop poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hyacinth",
+   "aliases": [
+    "Hyacinth bulbs",
+    "Hyacinth poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tulip",
+   "aliases": [
+    "Tulips",
+    "Tulip bulbs",
+    "Tulip poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Elder",
+   "aliases": [
+    "Elderberry",
+    "Elderberries",
+    "Raw elderberries",
+    "Sambucus",
+    "Elder poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Thujone",
+   "aliases": [
+    "Wormwood",
+    "Thujone poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tansy",
+   "aliases": [
+    "Tansy poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pennyroyal",
+   "aliases": [
+    "Pennyroyal oil",
+    "Pulegone",
+    "Pennyroyal poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fool's parsley",
+   "aliases": [
+    "Aethusa cynapium",
+    "Fool's parsley poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dog's mercury",
+   "aliases": [
+    "Mercurialis perennis",
+    "Dog's mercury poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Black bryony",
+   "aliases": [
+    "Black bryony poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spindle",
+   "aliases": [
+    "Spindle tree",
+    "Euonymus",
+    "Spindle poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mezereon",
+   "aliases": [
+    "Daphne",
+    "Daphne mezereum",
+    "Mezereon poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lupin",
+   "aliases": [
+    "Lupins",
+    "Lupin beans",
+    "Bitter lupin",
+    "Lupin poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sulphur tuft",
+   "aliases": [
+    "Sulfur tuft",
+    "Hypholoma fasciculare",
+    "Sulphur tuft poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yellow stainer",
+   "aliases": [
+    "Agaricus xanthodermus",
+    "Yellow stainer poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Devil's bolete",
+   "aliases": [
+    "Satan's bolete",
+    "Rubroboletus satanas",
+    "Devil's bolete poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Brown roll-rim",
+   "aliases": [
+    "Paxillus involutus",
+    "Poison pax",
+    "Brown roll-rim poisoning"
+   ],
+   "tier": 5,
+   "lore": "Once eaten widely, until the German mycologist Julius Schäffer died after a meal of it in 1944."
+  },
+  {
+   "answer": "Jack-o'-lantern mushroom",
+   "aliases": [
+    "Jack-o'-lantern",
+    "Omphalotus",
+    "Jack-o'-lantern mushroom poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Deadly dapperling",
+   "aliases": [
+    "Lepiota",
+    "Deadly dapperling poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Angel's wings",
+   "aliases": [
+    "Pleurocybella porrigens",
+    "Angel's wings poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shrew venom",
+   "aliases": [
+    "Shrew",
+    "Short-tailed shrew",
+    "Water shrew"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Caterpillar venom",
+   "aliases": [
+    "Puss caterpillar",
+    "Lonomia",
+    "Oak processionary caterpillar",
+    "Hairy caterpillar",
+    "Itchy grub",
+    "Itchy grubs",
+    "Processionary caterpillar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sea urchin venom",
+   "aliases": [
+    "Sea urchin",
+    "Flower urchin"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Samandarin",
+   "aliases": [
+    "Fire salamander",
+    "Salamander",
+    "Salamander poison",
+    "Samandarin poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aqua Tofana",
+   "aliases": [
+    "Acqua Tofana",
+    "Aqua Toffana",
+    "Aqua Tofana poisoning"
+   ],
+   "tier": 5,
+   "lore": "Sold in 17th-century Italy disguised as a cosmetic. Legend says some 600 husbands died of it."
+  },
+  {
+   "answer": "Cantarella",
+   "aliases": [
+    "La Cantarella",
+    "Cantarella poisoning"
+   ],
+   "tier": 5,
+   "lore": "The poison the Borgias were said to use. Nobody knows what was in it, or whether it existed at all."
+  },
+  {
+   "answer": "Calomel",
+   "aliases": [
+    "Mercurous chloride",
+    "Calomel poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cinnabar",
+   "aliases": [
+    "Vermilion",
+    "Mercury sulfide",
+    "Mercuric sulfide",
+    "Cinnabar poisoning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mulga snake venom",
+   "aliases": [
+    "Mulga snake",
+    "King brown",
+    "King brown snake",
+    "Mulga"
+   ],
+   "tier": 5,
+   "lore": "Also called the king brown. It delivers more venom in one bite than any other Australian snake."
+  },
+  {
+   "answer": "Red-bellied black snake venom",
+   "aliases": [
+    "Red-bellied black snake",
+    "Red belly black snake",
+    "Red-bellied black",
+    "Red belly black",
+    "Red belly",
+    "Black snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Paralysis tick venom",
+   "aliases": [
+    "Paralysis tick",
+    "Tick",
+    "Tick bite",
+    "Tick venom",
+    "Tick toxin",
+    "Tick paralysis",
+    "Holocyclotoxin",
+    "Ixodes holocyclus",
+    "Bush tick",
+    "Scrub tick",
+    "Dog tick"
+   ],
+   "tier": 5,
+   "lore": "The paralysis tick of Australia's east coast can fell a dog, and now and then a child, with the toxin in its saliva."
+  },
+  {
+   "answer": "Mouse spider venom",
+   "aliases": [
+    "Mouse spider",
+    "Missulena"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Crown-of-thorns starfish venom",
+   "aliases": [
+    "Crown-of-thorns starfish",
+    "Crown of thorns"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Moreton Bay chestnut",
+   "aliases": [
+    "Black bean",
+    "Castanospermum",
+    "Castanospermine"
+   ],
+   "tier": 5,
+   "lore": "The seeds of this Queensland rainforest tree are toxic raw. Aboriginal people made them safe with days of soaking and baking."
+  },
+  {
+   "answer": "Nardoo",
+   "tier": 5,
+   "lore": "The fern thought to have finished Burke and Wills: eaten without the right preparation, it strips the body of vitamin B1."
+  },
+  {
+   "answer": "Finger cherry",
+   "tier": 5,
+   "lore": "A North Queensland fruit long blamed for sudden, lasting blindness in those who ate it."
+  },
+  {
+   "answer": "Gastrolobium",
+   "aliases": [
+    "Poison pea",
+    "Poison peas",
+    "Heart-leaf poison bush",
+    "Heartleaf poison",
+    "York Road poison",
+    "Box poison",
+    "Poison bush"
+   ],
+   "tier": 5,
+   "lore": "The poison peas of Western Australia make their own 1080. Native animals shrug it off; sheep, foxes and cats do not."
+  },
+  {
+   "answer": "Paterson's curse",
+   "aliases": [
+    "Patterson's curse",
+    "Salvation Jane",
+    "Riverina bluebell"
+   ],
+   "tier": 5,
+   "lore": "Purple fields of it look lovely and kill horses: its alkaloids destroy the liver."
+  },
+  {
+   "answer": "Ghost fungus",
+   "aliases": [
+    "Ghost mushroom",
+    "Omphalotus nidiformis"
+   ],
+   "tier": 5,
+   "lore": "It glows green in the dark in Australian forests, looks like an oyster mushroom and brings on hours of vomiting."
+  },
+  {
+   "answer": "White cedar",
+   "aliases": [
+    "Cape lilac",
+    "Chinaberry",
+    "Melia azedarach",
+    "White cedar berries"
+   ],
+   "tier": 5,
+   "lore": "Its yellow berries litter Australian footpaths each winter. A handful can kill a pig or a dog."
+  },
+  {
+   "answer": "Rhus tree",
+   "aliases": [
+    "Rhus",
+    "Wax tree",
+    "Japanese wax tree"
+   ],
+   "tier": 5,
+   "lore": "A garden tree with glorious autumn leaves and the same sap as poison ivy."
+  },
+  {
+   "answer": "Mother of millions",
+   "aliases": [
+    "Bryophyllum"
+   ],
+   "tier": 5,
+   "lore": "A garden succulent gone wild in Queensland and New South Wales, where its flowers kill cattle."
+  },
+  {
+   "answer": "Arum lily",
+   "aliases": [
+    "Calla lily",
+    "Zantedeschia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hydrangea",
+   "aliases": [
+    "Hydrangeas"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Macadamia nuts",
+   "aliases": [
+    "Macadamia",
+    "Macadamias"
+   ],
+   "tier": 5,
+   "lore": "Harmless to people. In dogs they bring on weakness and tremors, and nobody yet knows why."
+  },
+  {
+   "answer": "Onions",
+   "aliases": [
+    "Onion",
+    "Garlic",
+    "Chives",
+    "Leeks"
+   ],
+   "tier": 5,
+   "lore": "Onions, garlic and their kin break down the red blood cells of dogs and cats."
+  },
+  {
+   "answer": "Avocado",
+   "aliases": [
+    "Avocados",
+    "Persin"
+   ],
+   "tier": 5,
+   "lore": "Its persin is harmless to people but can kill birds, rabbits and horses."
+  },
+  {
+   "answer": "Melamine",
+   "tier": 5,
+   "lore": "The chemical stirred into watered-down milk in China in 2008 to fake its protein. It sickened some 300,000 babies."
+  },
+  {
+   "answer": "Formic acid",
+   "aliases": [
+    "Methanoic acid"
+   ],
+   "tier": 5,
+   "lore": "The sting in an ant's bite. Its name comes from formica, the Latin for ant."
+  },
+  {
+   "answer": "Potassium chloride",
+   "aliases": [
+    "KCl"
+   ],
+   "tier": 5,
+   "lore": "The last of the three drugs in a lethal injection: it stops the heart."
+  },
+  {
+   "answer": "Acetone",
+   "aliases": [
+    "Nail polish remover",
+    "Nail varnish remover",
+    "Propanone"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bromine",
+   "tier": 5
+  },
+  {
+   "answer": "Iodine",
+   "tier": 5
+  },
+  {
+   "answer": "Selenium",
+   "tier": 5
+  },
+  {
+   "answer": "Tributyltin",
+   "aliases": [
+    "TBT",
+    "Organotin"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hydrogen peroxide",
+   "aliases": [
+    "Peroxide"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Borax",
+   "aliases": [
+    "Sodium borate"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pindone",
+   "tier": 5,
+   "lore": "The rabbit poison used around Australian towns, where 1080 would be too great a risk to pets."
+  },
+  {
+   "answer": "Eucalyptus oil",
+   "aliases": [
+    "Eucalyptus",
+    "Eucalyptol",
+    "Cineole",
+    "Eucalyptus leaves",
+    "Gum leaves"
+   ],
+   "tier": 5,
+   "lore": "A teaspoon can put a child in hospital. Koalas spend much of their energy just neutralising the leaves."
+  },
+  {
+   "answer": "Tea tree oil",
+   "aliases": [
+    "Ti tree oil",
+    "Melaleuca oil"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Diesel",
+   "tier": 5
+  },
+  {
+   "answer": "Barbiturates",
+   "aliases": [
+    "Barbiturate",
+    "Pentobarbital",
+    "Pentobarbitone",
+    "Nembutal",
+    "Phenobarbital",
+    "Phenobarbitone",
+    "Veronal",
+    "Barbital",
+    "Barbitone",
+    "Sodium thiopental",
+    "Thiopental"
+   ],
+   "tier": 5,
+   "lore": "The sleeping draught of the golden age of crime fiction: Agatha Christie killed with Veronal more than once."
+  },
+  {
+   "answer": "Mad honey",
+   "aliases": [
+    "Deli bal",
+    "Rhododendron honey",
+    "Mad honey poisoning"
+   ],
+   "tier": 6,
+   "lore": "Honey from rhododendron nectar. In 401 BC it laid low Xenophon's Greek army near the Black Sea."
+  },
+  {
+   "answer": "Slow loris venom",
+   "aliases": [
+    "Slow loris",
+    "Loris"
+   ],
+   "tier": 6,
+   "lore": "The only venomous primate. It mixes oil from a gland on its arm with its saliva to make a toxic bite."
+  },
+  {
+   "answer": "Upas tree",
+   "aliases": [
+    "Upas",
+    "Antiaris toxicaria",
+    "Antiaris",
+    "Upas tree poisoning"
+   ],
+   "tier": 6,
+   "lore": "Its sap tipped Javanese arrows. Travellers' tales claimed it killed every living thing for miles around."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Poison",
+   "aliases": [
+    "Poisons"
+   ],
+   "reason": "That covers every poison. Name one."
+  },
+  {
+   "answer": "Toxin",
+   "aliases": [
+    "Toxins",
+    "Neurotoxin",
+    "Haemotoxin",
+    "Hemotoxin",
+    "Cytotoxin",
+    "Cardiotoxin",
+    "Mycotoxin",
+    "Phytotoxin",
+    "Endotoxin",
+    "Exotoxin",
+    "Enterotoxin",
+    "Alkaloid",
+    "Heavy metal",
+    "Nerve agent",
+    "Nerve gas",
+    "Blister agent",
+    "Choking agent",
+    "Blood agent",
+    "Chemical weapon",
+    "Organophosphate",
+    "Neonicotinoid",
+    "Organochlorine"
+   ],
+   "reason": "A kind of poison, not a particular one. Name one."
+  },
+  {
+   "answer": "Venom",
+   "aliases": [
+    "Venoms"
+   ],
+   "reason": "Whose venom? Name the animal or its toxin."
+  },
+  {
+   "answer": "Poison gas",
+   "aliases": [
+    "Gas",
+    "Toxic gas",
+    "Poisonous gas"
+   ],
+   "reason": "Many gases are poisonous. Name one."
+  },
+  {
+   "answer": "Poisonous mushroom",
+   "aliases": [
+    "Toadstool",
+    "Poisonous fungus",
+    "Mushroom",
+    "Poisonous plant",
+    "Poisonous berries",
+    "Berries"
+   ],
+   "reason": "That covers a great many. Name one."
+  },
+  {
+   "answer": "Paracetamol",
+   "aliases": [
+    "Acetaminophen",
+    "Tylenol",
+    "Calpol",
+    "Panadol",
+    "Aspirin",
+    "Ibuprofen",
+    "Insulin",
+    "Sleeping pills",
+    "Sleeping tablets",
+    "Xanax",
+    "Temazepam",
+    "Nurofen",
+    "Antibiotics",
+    "Penicillin",
+    "Cough medicine",
+    "Cough syrup",
+    "Medicine",
+    "Medication",
+    "Painkillers",
+    "Tablets",
+    "Pills"
+   ],
+   "reason": "A medicine, safe at the right dose, though an overdose is dangerous."
+  },
+  {
+   "answer": "Water",
+   "aliases": [
+    "H2O"
+   ],
+   "reason": "Paracelsus said the dose makes the poison, but water still isn't counted as one."
+  },
+  {
+   "answer": "Asbestos",
+   "reason": "Deadly to breathe in, but its fibres do the harm; it isn't a poison."
+  },
+  {
+   "answer": "Radiation",
+   "aliases": [
+    "Radioactivity",
+    "Nuclear radiation",
+    "Gamma rays"
+   ],
+   "reason": "Harmful energy, not a substance. Name a radioactive poison instead."
+  },
+  {
+   "answer": "Bacteria",
+   "aliases": [
+    "Bacterium",
+    "Virus",
+    "Germ",
+    "Germs",
+    "Salmonella",
+    "E. coli",
+    "Listeria"
+   ],
+   "reason": "Germs that cause infection, not a poison. Some make toxins: name the toxin."
+  },
+  {
+   "answer": "Food poisoning",
+   "reason": "An illness, not a poison. Name what causes it."
+  },
+  {
+   "answer": "Napalm",
+   "reason": "It burns rather than poisons."
+  },
+  {
+   "answer": "Poinsettia",
+   "reason": "Its reputation is a myth: it is only mildly irritating."
+  },
+  {
+   "answer": "Antidote",
+   "aliases": [
+    "Antivenom",
+    "Antivenin",
+    "Mithridate",
+    "Theriac"
+   ],
+   "reason": "The cure for a poison, not a poison."
+  },
+  {
+   "answer": "Iocane powder",
+   "aliases": [
+    "Iocane"
+   ],
+   "reason": "Fiction: the poison in The Princess Bride."
+  },
+  {
+   "answer": "Nightlock",
+   "aliases": [
+    "Nightlock berries"
+   ],
+   "reason": "Fiction: the berries from The Hunger Games."
+  },
+  {
+   "answer": "Basilisk venom",
+   "aliases": [
+    "Basilisk"
+   ],
+   "reason": "Fiction: from Harry Potter."
+  },
+  {
+   "answer": "Kryptonite",
+   "reason": "Fiction, and only deadly to Superman."
+  },
+  {
+   "answer": "Poisoned apple",
+   "aliases": [
+    "Poison apple",
+    "Apple"
+   ],
+   "reason": "Only Snow White's was poisoned. Apples themselves are safe to eat."
+  },
+  {
+   "answer": "Ketamine",
+   "reason": "A medicine, safe at the right dose, though an overdose is dangerous."
+  },
+  {
+   "answer": "Absinthe",
+   "reason": "A drink once blamed for madness. It was later cleared, and is sold again."
+  },
+  {
+   "answer": "Stinging nettle",
+   "aliases": [
+    "Nettle",
+    "Nettles",
+    "Stinging nettles"
+   ],
+   "reason": "It stings, but it won't poison you. Its young leaves make a fair soup."
+  },
+  {
+   "answer": "Chromium",
+   "reason": "Most chromium is harmless. Only one form of it is a poison, and you'd have to name it."
+  },
+  {
+   "answer": "Natural gas",
+   "aliases": [
+    "Propane",
+    "Mains gas"
+   ],
+   "reason": "It can suffocate or explode, but it isn't poisonous. Old coal gas was, for its carbon monoxide."
+  },
+  {
+   "answer": "Silica gel",
+   "aliases": [
+    "Silica gel sachet",
+    "Silica gel packet",
+    "Silica beads"
+   ],
+   "reason": "The sachet says DO NOT EAT, but the beads are harmless. The warning is about choking."
+  },
+  {
+   "answer": "Python",
+   "aliases": [
+    "Carpet python",
+    "Diamond python",
+    "Boa",
+    "Boa constrictor",
+    "Anaconda",
+    "Constrictor"
+   ],
+   "reason": "No venom at all. A python squeezes."
+  },
+  {
+   "answer": "Sugar",
+   "aliases": [
+    "Junk food",
+    "Fast food"
+   ],
+   "reason": "Bad for you by the bagful, but not a poison."
+  },
+  {
+   "answer": "The Strangler",
+   "aliases": [
+    "Tears of Lys",
+    "Manticore venom",
+    "Sweetsleep",
+    "Essence of Nightshade",
+    "Widow's Blood"
+   ],
+   "reason": "Fiction: one of the poisons of Game of Thrones."
+  }
+ ],
+ "section": "Toxicology"
+}

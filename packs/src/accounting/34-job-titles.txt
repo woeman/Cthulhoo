@@ -1,0 +1,50 @@
+id: accounting-job-titles
+text: Name a job title you might find in a company.
+flavor: Every title on the org chart is filled. One has no name, only a symbol.
+rules: Any common job title in a business, from the boss down.
+section: Starters
+---
+1 CEO | Chief executive officer | Chief executive | Managing director | MD
+1 Manager | General manager | GM | Branch manager | Store manager
+1 Boss
+1 Accountant
+1 Receptionist
+1 Secretary | Personal assistant | PA | Executive assistant | EA | Assistant
+2 CFO | Chief financial officer | Finance director
+2 COO | Chief operating officer
+2 CTO | Chief technology officer | CIO | Chief information officer
+2 CMO | Chief marketing officer | Marketing manager | Marketing director
+2 Chair | Chairman | Chairwoman | Chairperson | Chair of the board
+2 Director | Board member | Non-executive director
+2 President | Vice president | VP
+2 Founder | Co-founder | Owner
+2 Supervisor | Team leader | Team lead | Foreman
+2 Assistant manager | Deputy manager
+2 Salesperson | Sales assistant | Sales rep | Sales representative | Account manager
+2 Bookkeeper
+2 Payroll officer | Payroll clerk
+2 HR manager | HR officer | Recruiter
+2 Analyst | Business analyst | Financial analyst | Data analyst
+2 Consultant
+2 Administrator | Admin assistant | Office manager | Clerk | Office worker
+2 Intern | Graduate | Trainee | Apprentice | Work experience
+2 Engineer | Software engineer | Developer | Programmer
+2 Designer
+2 Project manager
+2 Customer service officer | Customer service representative | Call centre operator
+2 IT support | Technician
+2 Cleaner | Janitor
+2 Security guard
+2 Courier | Delivery driver | Driver
+2 Cashier | Checkout operator
+2 Product manager
+2 Lawyer | General counsel | Company lawyer
+2 Auditor
+2 Controller | Financial controller | Comptroller
+2 Treasurer
+2 Company secretary
+2 Head of department | Department head
+2 Operations manager
+2 Partner :: In accounting and law firms, the owners are usually called partners.
+3 Chief people officer | CPO | Chief human resources officer | CHRO
+6 Evangelist | Tech evangelist | Brand evangelist :: Apple made "evangelist" a real job title in the 1980s, for staff who won software makers over to the Mac.

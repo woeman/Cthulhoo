@@ -1,0 +1,1473 @@
+{
+ "id": "languages-aussie-slang",
+ "text": "Give a word of Australian slang.",
+ "category": "language",
+ "flavor": "Arvo, brekkie and a cold one in the esky. The deep has been called a few things by Aussie fishermen.",
+ "rules": "Any word or short phrase of Australian slang or Strine, with its usual spelling or a close one.",
+ "answers": [
+  {
+   "answer": "G'day",
+   "aliases": [
+    "Gidday",
+    "G'day mate",
+    "Good day",
+    "Gooday"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mate",
+   "aliases": [
+    "Maaate"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Arvo",
+   "aliases": [
+    "Afto",
+    "This arvo",
+    "S'arvo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Brekkie",
+   "aliases": [
+    "Brekky",
+    "Breakie",
+    "Brekka"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Barbie",
+   "aliases": [
+    "Barby",
+    "BBQ",
+    "Throw a shrimp on the barbie",
+    "Snag on the barbie"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Thongs",
+   "aliases": [
+    "Thong",
+    "Double pluggers",
+    "Pluggers"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Esky",
+   "aliases": [
+    "Eski",
+    "Eskies"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Servo",
+   "aliases": [
+    "Service station"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ute",
+   "tier": 2
+  },
+  {
+   "answer": "Bogan",
+   "tier": 2
+  },
+  {
+   "answer": "Fair dinkum",
+   "aliases": [
+    "Dinkum",
+    "Dinky-di",
+    "Fair dinkum mate"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "No worries",
+   "aliases": [
+    "No wukkas",
+    "No wuckin furries",
+    "No worries mate",
+    "No wuckas",
+    "No dramas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stubby",
+   "aliases": [
+    "Stubbie",
+    "Stubby holder",
+    "Stubbies",
+    "Stubbie holder",
+    "Stubby cooler"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sanger",
+   "aliases": [
+    "Sanga",
+    "Snag",
+    "Sausage sizzle",
+    "Sambo",
+    "Sammie",
+    "Sanga sanger",
+    "Snag sanger",
+    "Democracy sausage"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Footy",
+   "aliases": [
+    "Footie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bottle-o",
+   "aliases": [
+    "Bottle shop",
+    "Bottlo",
+    "Bottle oh"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Maccas",
+   "aliases": [
+    "Mackers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Avo",
+   "tier": 2
+  },
+  {
+   "answer": "Cuppa",
+   "tier": 2
+  },
+  {
+   "answer": "Chook",
+   "tier": 2
+  },
+  {
+   "answer": "Mozzie",
+   "aliases": [
+    "Mozzies",
+    "Mossie",
+    "Mozzy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sunnies",
+   "aliases": [
+    "Sunny's"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Togs",
+   "tier": 2
+  },
+  {
+   "answer": "Cossie",
+   "tier": 2,
+   "aliases": [
+    "Cozzie"
+   ]
+  },
+  {
+   "answer": "Bathers",
+   "tier": 2
+  },
+  {
+   "answer": "Swimmers",
+   "tier": 2
+  },
+  {
+   "answer": "Daggy",
+   "aliases": [
+    "Dag"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Drongo",
+   "tier": 2
+  },
+  {
+   "answer": "Galah",
+   "tier": 2
+  },
+  {
+   "answer": "Stoked",
+   "tier": 2
+  },
+  {
+   "answer": "Heaps",
+   "tier": 2
+  },
+  {
+   "answer": "Ripper",
+   "tier": 2,
+   "aliases": [
+    "Rippa",
+    "Ripper mate",
+    "You little ripper",
+    "Bewdy",
+    "Bewdie"
+   ]
+  },
+  {
+   "answer": "Beaut",
+   "tier": 2,
+   "aliases": [
+    "You beauty"
+   ]
+  },
+  {
+   "answer": "Strewth",
+   "tier": 2,
+   "aliases": [
+    "Struth",
+    "Strooth",
+    "Streuth"
+   ]
+  },
+  {
+   "answer": "Crikey",
+   "tier": 2
+  },
+  {
+   "answer": "Stone the crows",
+   "tier": 2
+  },
+  {
+   "answer": "Hooroo",
+   "tier": 2,
+   "aliases": [
+    "Ooroo"
+   ]
+  },
+  {
+   "answer": "Ta-ta",
+   "tier": 2
+  },
+  {
+   "answer": "See ya later",
+   "tier": 2,
+   "aliases": [
+    "See ya",
+    "Catch ya",
+    "Catch ya later"
+   ]
+  },
+  {
+   "answer": "Ta",
+   "tier": 2
+  },
+  {
+   "answer": "Reckon",
+   "tier": 2
+  },
+  {
+   "answer": "She'll be right",
+   "aliases": [
+    "She'll be apples",
+    "She'll be sweet",
+    "She's right",
+    "She'll be right mate",
+    "Sweet as"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bludger",
+   "aliases": [
+    "Dole bludger",
+    "Bludging",
+    "Bludge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dunny",
+   "aliases": [
+    "Dunnies",
+    "Thunderbox",
+    "Long drop",
+    "Dunny can"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Doona",
+   "tier": 2
+  },
+  {
+   "answer": "Tinny",
+   "aliases": [
+    "Tinnie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Slab",
+   "tier": 2
+  },
+  {
+   "answer": "Goon",
+   "aliases": [
+    "Goon bag",
+    "Goon sack",
+    "Goon of fortune"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tradie",
+   "tier": 3
+  },
+  {
+   "answer": "Sparky",
+   "tier": 3
+  },
+  {
+   "answer": "Chippy",
+   "tier": 3,
+   "aliases": [
+    "Chippie"
+   ]
+  },
+  {
+   "answer": "Brickie",
+   "tier": 3
+  },
+  {
+   "answer": "Truckie",
+   "tier": 3
+  },
+  {
+   "answer": "Postie",
+   "tier": 3
+  },
+  {
+   "answer": "Garbo",
+   "tier": 3
+  },
+  {
+   "answer": "Ambo",
+   "tier": 3
+  },
+  {
+   "answer": "Rellies",
+   "aliases": [
+    "Rello",
+    "Relos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Uni",
+   "tier": 3
+  },
+  {
+   "answer": "Defo",
+   "tier": 3
+  },
+  {
+   "answer": "Devo",
+   "aliases": [
+    "Devastated"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cark it",
+   "aliases": [
+    "Carked it"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chuck a sickie",
+   "aliases": [
+    "Sickie",
+    "Throw a sickie",
+    "Pull a sickie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chuck a U-ey",
+   "aliases": [
+    "U-ey",
+    "Chuck a youie",
+    "Chuck a U-ie",
+    "Chuck a yewie",
+    "Hang a U-ey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chockers",
+   "aliases": [
+    "Chock-a-block"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dead set",
+   "tier": 3
+  },
+  {
+   "answer": "Deadset legend",
+   "aliases": [
+    "Legend"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ankle biter",
+   "aliases": [
+    "Ankle biters",
+    "Rug rat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Billabong",
+   "tier": 3
+  },
+  {
+   "answer": "Bush",
+   "tier": 3
+  },
+  {
+   "answer": "Outback",
+   "tier": 3
+  },
+  {
+   "answer": "Back of Bourke",
+   "tier": 3,
+   "aliases": [
+    "Back o' Bourke"
+   ]
+  },
+  {
+   "answer": "Woop Woop",
+   "tier": 3
+  },
+  {
+   "answer": "Beyond the black stump",
+   "tier": 3,
+   "aliases": [
+    "Black stump"
+   ]
+  },
+  {
+   "answer": "Cobber",
+   "tier": 3
+  },
+  {
+   "answer": "Digger",
+   "tier": 3
+  },
+  {
+   "answer": "Larrikin",
+   "tier": 3
+  },
+  {
+   "answer": "Sheila",
+   "tier": 3
+  },
+  {
+   "answer": "Bloke",
+   "tier": 3
+  },
+  {
+   "answer": "Fossick",
+   "tier": 3
+  },
+  {
+   "answer": "Grog",
+   "tier": 3
+  },
+  {
+   "answer": "Hard yakka",
+   "aliases": [
+    "Yakka",
+    "Hard yakker",
+    "Yacker"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Knackered",
+   "tier": 3
+  },
+  {
+   "answer": "Stuffed",
+   "tier": 3
+  },
+  {
+   "answer": "Buggered",
+   "tier": 3
+  },
+  {
+   "answer": "Spewin",
+   "aliases": [
+    "Spewing",
+    "Spew"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Toey",
+   "tier": 3
+  },
+  {
+   "answer": "Ocker",
+   "tier": 3
+  },
+  {
+   "answer": "Yobbo",
+   "aliases": [
+    "Yob"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wowser",
+   "tier": 3
+  },
+  {
+   "answer": "Whinge",
+   "aliases": [
+    "Whinger",
+    "Whingeing Pom"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mexican",
+   "tier": 3
+  },
+  {
+   "answer": "Banana bender",
+   "tier": 3
+  },
+  {
+   "answer": "Sandgroper",
+   "tier": 3
+  },
+  {
+   "answer": "Cockroach",
+   "tier": 3
+  },
+  {
+   "answer": "Croweater",
+   "tier": 3
+  },
+  {
+   "answer": "Taswegian",
+   "aliases": [
+    "Tassie",
+    "Tazzie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rack off",
+   "tier": 3
+  },
+  {
+   "answer": "Hit the frog and toad",
+   "tier": 3
+  },
+  {
+   "answer": "Flat out like a lizard drinking",
+   "tier": 3
+  },
+  {
+   "answer": "Not my bowl of rice",
+   "tier": 3
+  },
+  {
+   "answer": "Dog's breakfast",
+   "tier": 3
+  },
+  {
+   "answer": "Bob's your uncle",
+   "tier": 3
+  },
+  {
+   "answer": "Bush telly",
+   "tier": 3
+  },
+  {
+   "answer": "Budgie smugglers",
+   "tier": 3
+  },
+  {
+   "answer": "Fang it",
+   "tier": 3
+  },
+  {
+   "answer": "Hoon",
+   "tier": 3,
+   "aliases": [
+    "Hooning",
+    "Hoon driver"
+   ]
+  },
+  {
+   "answer": "Hoons",
+   "tier": 3
+  },
+  {
+   "answer": "Grouse",
+   "tier": 3
+  },
+  {
+   "answer": "Spit the dummy",
+   "tier": 3
+  },
+  {
+   "answer": "Wag",
+   "aliases": [
+    "Wagging"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pash",
+   "tier": 3
+  },
+  {
+   "answer": "Pozzy",
+   "aliases": [
+    "Possie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sav",
+   "aliases": [
+    "Savs",
+    "Saveloy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Choccy",
+   "tier": 4
+  },
+  {
+   "answer": "Biccy",
+   "aliases": [
+    "Bikkie",
+    "Biccies",
+    "Bickie"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Chunder",
+   "tier": 4
+  },
+  {
+   "answer": "Cactus",
+   "tier": 4
+  },
+  {
+   "answer": "Stickybeak",
+   "aliases": [
+    "Stickybeaking"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Shonky",
+   "tier": 4
+  },
+  {
+   "answer": "Ridgy-didge",
+   "aliases": [
+    "Ridgie didge"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bodgy",
+   "tier": 4
+  },
+  {
+   "answer": "Sook",
+   "aliases": [
+    "Sooky"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dobber",
+   "aliases": [
+    "Dob",
+    "Dob in",
+    "Dobbing"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bonzer",
+   "aliases": [
+    "Bonza"
+   ],
+   "tier": 6,
+   "lore": "Old Aussie for excellent, recorded from about 1904. Some think it comes from bonanza, a rich vein of gold. Few people under eighty say it now."
+  },
+  {
+   "answer": "Cripes",
+   "tier": 4
+  },
+  {
+   "answer": "Struth mate",
+   "tier": 4
+  },
+  {
+   "answer": "Fair go",
+   "tier": 4,
+   "aliases": [
+    "Fair crack of the whip"
+   ]
+  },
+  {
+   "answer": "Fair suck of the sav",
+   "tier": 4
+  },
+  {
+   "answer": "Have a go, ya mug",
+   "tier": 4,
+   "aliases": [
+    "Have a go"
+   ]
+  },
+  {
+   "answer": "Ratbag",
+   "tier": 4
+  },
+  {
+   "answer": "Derro",
+   "tier": 4
+  },
+  {
+   "answer": "Feral",
+   "tier": 4
+  },
+  {
+   "answer": "Westie",
+   "tier": 4
+  },
+  {
+   "answer": "Flanno",
+   "tier": 4,
+   "aliases": [
+    "Flannie"
+   ]
+  },
+  {
+   "answer": "Ugg boots",
+   "tier": 4,
+   "aliases": [
+    "Uggies",
+    "Ugg"
+   ]
+  },
+  {
+   "answer": "Trackie daks",
+   "tier": 4,
+   "aliases": [
+    "Trackies",
+    "Trakkies"
+   ]
+  },
+  {
+   "answer": "Daks",
+   "tier": 4,
+   "aliases": [
+    "Dacks",
+    "Dak"
+   ]
+  },
+  {
+   "answer": "Blundstones",
+   "tier": 4,
+   "aliases": [
+    "Blunnies"
+   ]
+  },
+  {
+   "answer": "Akubra",
+   "tier": 4
+  },
+  {
+   "answer": "Speedos",
+   "tier": 4,
+   "aliases": [
+    "Dick togs"
+   ]
+  },
+  {
+   "answer": "Boardies",
+   "tier": 4,
+   "aliases": [
+    "Boardshorts"
+   ]
+  },
+  {
+   "answer": "Rashie",
+   "tier": 4
+  },
+  {
+   "answer": "Zinc",
+   "tier": 4,
+   "aliases": [
+    "Zinc cream"
+   ]
+  },
+  {
+   "answer": "Slip slop slap",
+   "tier": 4
+  },
+  {
+   "answer": "Brolly",
+   "tier": 4
+  },
+  {
+   "answer": "Pressie",
+   "tier": 4,
+   "aliases": [
+    "Prezzie"
+   ]
+  },
+  {
+   "answer": "Chrissie",
+   "tier": 4,
+   "aliases": [
+    "Chrissy"
+   ]
+  },
+  {
+   "answer": "Crimbo",
+   "tier": 4
+  },
+  {
+   "answer": "Arvo tea",
+   "tier": 4
+  },
+  {
+   "answer": "Smoko",
+   "tier": 4
+  },
+  {
+   "answer": "Tucker",
+   "tier": 4
+  },
+  {
+   "answer": "Bush tucker",
+   "tier": 4
+  },
+  {
+   "answer": "Dead horse",
+   "tier": 4,
+   "aliases": [
+    "Tomato sauce"
+   ]
+  },
+  {
+   "answer": "Dim sim",
+   "tier": 4,
+   "aliases": [
+    "Dimmy",
+    "Dimmie"
+   ]
+  },
+  {
+   "answer": "Potato cake",
+   "tier": 4,
+   "aliases": [
+    "Potato scallop",
+    "Scallop"
+   ]
+  },
+  {
+   "answer": "Chiko roll",
+   "tier": 4
+  },
+  {
+   "answer": "Pluto pup",
+   "tier": 4,
+   "aliases": [
+    "Dagwood dog",
+    "Dippy dog"
+   ]
+  },
+  {
+   "answer": "Party pie",
+   "tier": 4
+  },
+  {
+   "answer": "Sausage roll",
+   "tier": 4,
+   "aliases": [
+    "Sausage rollies"
+   ]
+  },
+  {
+   "answer": "Fairy bread",
+   "tier": 4
+  },
+  {
+   "answer": "Vego",
+   "tier": 4
+  },
+  {
+   "answer": "Vedgie",
+   "tier": 4
+  },
+  {
+   "answer": "Coldie",
+   "tier": 4
+  },
+  {
+   "answer": "Frothy",
+   "tier": 4,
+   "aliases": [
+    "Frothie"
+   ]
+  },
+  {
+   "answer": "Bevvy",
+   "tier": 4,
+   "aliases": [
+    "Bevvies",
+    "Bevo"
+   ]
+  },
+  {
+   "answer": "Schooner",
+   "tier": 4
+  },
+  {
+   "answer": "Middy",
+   "tier": 4
+  },
+  {
+   "answer": "Pot",
+   "tier": 4
+  },
+  {
+   "answer": "Pony",
+   "tier": 4
+  },
+  {
+   "answer": "Long neck",
+   "tier": 4,
+   "aliases": [
+    "Longie",
+    "Tallie"
+   ]
+  },
+  {
+   "answer": "Traveller",
+   "tier": 4
+  },
+  {
+   "answer": "Shout",
+   "tier": 4,
+   "aliases": [
+    "My shout",
+    "Your shout"
+   ]
+  },
+  {
+   "answer": "Piss",
+   "tier": 4,
+   "aliases": [
+    "On the piss"
+   ]
+  },
+  {
+   "answer": "Pissed",
+   "tier": 4,
+   "aliases": [
+    "Maggot",
+    "Rotten",
+    "Blotto",
+    "Sloshed",
+    "Legless",
+    "Full as a goog"
+   ]
+  },
+  {
+   "answer": "Piss-up",
+   "tier": 4
+  },
+  {
+   "answer": "BYO",
+   "tier": 4,
+   "aliases": [
+    "Bring your own"
+   ]
+  },
+  {
+   "answer": "Cask wine",
+   "tier": 4
+  },
+  {
+   "answer": "Never Never",
+   "tier": 4
+  },
+  {
+   "answer": "Out bush",
+   "tier": 4
+  },
+  {
+   "answer": "Bushie",
+   "tier": 4
+  },
+  {
+   "answer": "Bushranger",
+   "tier": 4
+  },
+  {
+   "answer": "Swagman",
+   "tier": 4,
+   "aliases": [
+    "Swaggie",
+    "Swag"
+   ]
+  },
+  {
+   "answer": "Jackaroo",
+   "tier": 4,
+   "aliases": [
+    "Jackeroo",
+    "Jillaroo"
+   ]
+  },
+  {
+   "answer": "Cocky",
+   "tier": 4,
+   "aliases": [
+    "Cow cocky"
+   ]
+  },
+  {
+   "answer": "Drover",
+   "tier": 4
+  },
+  {
+   "answer": "Grazier",
+   "tier": 4
+  },
+  {
+   "answer": "Bullocky",
+   "tier": 4
+  },
+  {
+   "answer": "Roo",
+   "tier": 4,
+   "aliases": [
+    "Roos"
+   ]
+  },
+  {
+   "answer": "Skippy",
+   "tier": 4
+  },
+  {
+   "answer": "Drop bear",
+   "tier": 4
+  },
+  {
+   "answer": "Blowie",
+   "tier": 4,
+   "aliases": [
+    "Blow fly"
+   ]
+  },
+  {
+   "answer": "Croc",
+   "tier": 4
+  },
+  {
+   "answer": "Righto",
+   "tier": 4,
+   "aliases": [
+    "Righty-o",
+    "Rightio"
+   ]
+  },
+  {
+   "answer": "Too right",
+   "tier": 4
+  },
+  {
+   "answer": "Yeah nah",
+   "tier": 4
+  },
+  {
+   "answer": "Nah yeah",
+   "tier": 4
+  },
+  {
+   "answer": "Yeah no",
+   "tier": 4
+  },
+  {
+   "answer": "How ya goin'",
+   "tier": 4,
+   "aliases": [
+    "How ya going"
+   ]
+  },
+  {
+   "answer": "Ow ya goin",
+   "tier": 4
+  },
+  {
+   "answer": "Onya",
+   "tier": 4,
+   "aliases": [
+    "Good on ya",
+    "Good on you"
+   ]
+  },
+  {
+   "answer": "Fully sick",
+   "tier": 4,
+   "aliases": [
+    "Sick"
+   ]
+  },
+  {
+   "answer": "Heaps good",
+   "tier": 4
+  },
+  {
+   "answer": "Deadly",
+   "tier": 4
+  },
+  {
+   "answer": "Bloody oath",
+   "tier": 4,
+   "aliases": [
+    "Bloody",
+    "Bloody hell"
+   ]
+  },
+  {
+   "answer": "Bloody ripper",
+   "tier": 4
+  },
+  {
+   "answer": "Crack the shits",
+   "tier": 4,
+   "aliases": [
+    "Cracking the sads",
+    "Crack a sad"
+   ]
+  },
+  {
+   "answer": "Dummy spit",
+   "tier": 4,
+   "aliases": [
+    "Spat the dummy"
+   ]
+  },
+  {
+   "answer": "Throw a wobbly",
+   "tier": 4,
+   "aliases": [
+    "Wobbly"
+   ]
+  },
+  {
+   "answer": "Bluey",
+   "tier": 4
+  },
+  {
+   "answer": "Lofty",
+   "tier": 4
+  },
+  {
+   "answer": "Curly",
+   "tier": 4
+  },
+  {
+   "answer": "Rough as guts",
+   "tier": 4,
+   "aliases": [
+    "Rough as bags"
+   ]
+  },
+  {
+   "answer": "Built like a brick dunny",
+   "tier": 4
+  },
+  {
+   "answer": "Mad as a cut snake",
+   "tier": 4
+  },
+  {
+   "answer": "Flat chat",
+   "tier": 4
+  },
+  {
+   "answer": "Full bore",
+   "tier": 4
+  },
+  {
+   "answer": "Going off",
+   "tier": 4
+  },
+  {
+   "answer": "Going troppo",
+   "tier": 4,
+   "aliases": [
+    "Troppo"
+   ]
+  },
+  {
+   "answer": "Kark it",
+   "tier": 4
+  },
+  {
+   "answer": "Shoot through",
+   "tier": 4,
+   "aliases": [
+    "Shot through"
+   ]
+  },
+  {
+   "answer": "Get stuffed",
+   "tier": 4
+  },
+  {
+   "answer": "Pull your head in",
+   "tier": 4
+  },
+  {
+   "answer": "Pig's arse",
+   "tier": 4,
+   "aliases": [
+    "In a pig's eye"
+   ]
+  },
+  {
+   "answer": "Bull dust",
+   "tier": 4
+  },
+  {
+   "answer": "Furphy",
+   "tier": 4
+  },
+  {
+   "answer": "Porky",
+   "tier": 4,
+   "aliases": [
+    "Porkies"
+   ]
+  },
+  {
+   "answer": "Bodgie",
+   "tier": 4
+  },
+  {
+   "answer": "Dodgy",
+   "tier": 4
+  },
+  {
+   "answer": "Sus",
+   "tier": 4
+  },
+  {
+   "answer": "Crook",
+   "tier": 4
+  },
+  {
+   "answer": "A sausage short of a barbie",
+   "tier": 4
+  },
+  {
+   "answer": "Few roos loose in the top paddock",
+   "tier": 4,
+   "aliases": [
+    "Kangaroos loose in the top paddock"
+   ]
+  },
+  {
+   "answer": "As useful as an ashtray on a motorbike",
+   "tier": 4
+  },
+  {
+   "answer": "Like a shag on a rock",
+   "tier": 4
+  },
+  {
+   "answer": "Mad as a meat axe",
+   "tier": 4
+  },
+  {
+   "answer": "Up a gum tree",
+   "tier": 4
+  },
+  {
+   "answer": "Missus",
+   "tier": 4
+  },
+  {
+   "answer": "The old man",
+   "tier": 4,
+   "aliases": [
+    "Old girl"
+   ]
+  },
+  {
+   "answer": "Blokey",
+   "tier": 4
+  },
+  {
+   "answer": "True blue",
+   "tier": 4
+  },
+  {
+   "answer": "Aussie battler",
+   "tier": 4,
+   "aliases": [
+    "Battler"
+   ]
+  },
+  {
+   "answer": "Tall poppy",
+   "tier": 4,
+   "aliases": [
+    "Tall poppy syndrome"
+   ]
+  },
+  {
+   "answer": "Oz",
+   "tier": 4,
+   "aliases": [
+    "Straya",
+    "Strayan"
+   ]
+  },
+  {
+   "answer": "Hundy",
+   "tier": 4,
+   "aliases": [
+    "Hundie"
+   ]
+  },
+  {
+   "answer": "Fiver",
+   "tier": 4,
+   "aliases": [
+    "Tenner"
+   ]
+  },
+  {
+   "answer": "Shrapnel",
+   "tier": 4
+  },
+  {
+   "answer": "Brass razoo",
+   "tier": 4,
+   "aliases": [
+    "Haven't got a brass razoo"
+   ]
+  },
+  {
+   "answer": "Bush week",
+   "tier": 4
+  },
+  {
+   "answer": "Firie",
+   "tier": 4,
+   "aliases": [
+    "Firies"
+   ]
+  },
+  {
+   "answer": "Wharfie",
+   "tier": 4
+  },
+  {
+   "answer": "Muso",
+   "tier": 4
+  },
+  {
+   "answer": "Journo",
+   "tier": 4
+  },
+  {
+   "answer": "Sparkie",
+   "tier": 4
+  },
+  {
+   "answer": "Pollie",
+   "tier": 4,
+   "aliases": [
+    "Pollies"
+   ]
+  },
+  {
+   "answer": "Rego",
+   "tier": 4
+  },
+  {
+   "answer": "Reno",
+   "tier": 4,
+   "aliases": [
+    "Renos"
+   ]
+  },
+  {
+   "answer": "Compo",
+   "tier": 4
+  },
+  {
+   "answer": "Speccy",
+   "tier": 4
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Australia",
+   "aliases": [
+    "Aussie",
+    "Kangaroo",
+    "Koala",
+    "Vegemite",
+    "Slang"
+   ],
+   "reason": "Which word? The deep wants the slang."
+  }
+ ],
+ "section": "Our region"
+}

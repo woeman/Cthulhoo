@@ -1,0 +1,1954 @@
+{
+ "id": "history-pirates",
+ "text": "Name a pirate.",
+ "category": "history",
+ "flavor": "No prey, no pay. They sailed under black flags, and some of them, it is said, still do.",
+ "rules": "Any real pirate, privateer, buccaneer or corsair, from any age and any sea. Pirates of books and films don't count, and nor do whole crews or peoples.",
+ "answers": [
+  {
+   "answer": "Blackbeard",
+   "aliases": [
+    "Edward Teach",
+    "Edward Thatch",
+    "Edward Thache",
+    "Teach",
+    "Thatch",
+    "Captain Teach",
+    "Captain Blackbeard",
+    "Captain Edward Teach",
+    "Captain Edward Thatch",
+    "Captain Edward Thache",
+    "Blackbeard the Pirate",
+    "Captain Thatch"
+   ],
+   "tier": 1,
+   "lore": "He stuck slow-burning fuses under his hat, it is said, to wreathe his face in smoke before a fight."
+  },
+  {
+   "answer": "Captain Kidd",
+   "aliases": [
+    "William Kidd",
+    "Kidd",
+    "Captain William Kidd"
+   ],
+   "tier": 1,
+   "lore": "Legend says he buried treasure on Gardiners Island, New York. Some really was dug up there, in 1699."
+  },
+  {
+   "answer": "Henry Morgan",
+   "aliases": [
+    "Sir Henry Morgan",
+    "Captain Morgan",
+    "Morgan",
+    "Captain Henry Morgan"
+   ],
+   "tier": 1,
+   "lore": "The buccaneer ended his days as a knight and Lieutenant Governor of Jamaica. The rum came later."
+  },
+  {
+   "answer": "Anne Bonny",
+   "aliases": [
+    "Bonny",
+    "Ann Bonny",
+    "Captain Anne Bonny",
+    "Captain Bonny",
+    "Bonnie",
+    "Bonney",
+    "Captain Ann Bonny",
+    "Captain Bonnie",
+    "Captain Bonney"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mary Read",
+   "aliases": [
+    "Read",
+    "Mark Read",
+    "Captain Mary Read",
+    "Captain Read",
+    "Captain Mark Read"
+   ],
+   "tier": 1,
+   "lore": "She served as a man in the army and at sea. Captured in 1720, she pleaded pregnancy to escape the noose, but died of fever in prison months later."
+  },
+  {
+   "answer": "Francis Drake",
+   "aliases": [
+    "Sir Francis Drake",
+    "Drake",
+    "El Draque",
+    "Captain Francis Drake",
+    "Captain Drake"
+   ],
+   "tier": 1,
+   "openSecret": true,
+   "lore": "The Spanish called him El Draque, the Dragon."
+  },
+  {
+   "answer": "Calico Jack",
+   "aliases": [
+    "Jack Rackham",
+    "John Rackham",
+    "Rackham",
+    "Calico Jack Rackham",
+    "Captain Calico Jack",
+    "Captain Jack Rackham",
+    "Captain John Rackham",
+    "Captain Rackham",
+    "Captain Calico Jack Rackham",
+    "Captain Jack"
+   ],
+   "tier": 1,
+   "lore": "Often credited with the pirate flag of a skull above crossed cutlasses."
+  },
+  {
+   "answer": "Bartholomew Roberts",
+   "aliases": [
+    "Black Bart",
+    "Roberts",
+    "Black Bart Roberts",
+    "Barti Ddu",
+    "John Roberts",
+    "Captain Bartholomew Roberts",
+    "Captain Roberts",
+    "Captain Black Bart",
+    "Captain Black Bart Roberts",
+    "Captain John Roberts",
+    "Captain Barti Ddu"
+   ],
+   "tier": 2,
+   "lore": "He took more than 400 ships, more than any pirate of his age, and preferred tea to rum, it is said."
+  },
+  {
+   "answer": "Grace O'Malley",
+   "aliases": [
+    "Gráinne Mhaol",
+    "Granuaile",
+    "Gráinne Ní Mháille",
+    "O'Malley",
+    "Grainne O'Malley",
+    "Captain Grace O'Malley",
+    "Captain O'Malley",
+    "Captain Gráinne Mhaol",
+    "Captain Granuaile",
+    "Captain Gráinne Ní Mháille",
+    "Captain Grainne O'Malley",
+    "Pirate Queen"
+   ],
+   "tier": 2,
+   "lore": "She met Elizabeth I in 1593 and, legend says, refused to bow to a queen she did not recognise."
+  },
+  {
+   "answer": "Ching Shih",
+   "aliases": [
+    "Zheng Yi Sao",
+    "Cheng I Sao",
+    "Madame Ching",
+    "Shi Yang",
+    "Shi Xianggu",
+    "Ching Yih Saou",
+    "Mrs Ching",
+    "Cheng Yi Sao",
+    "Captain Ching Shih",
+    "Zheng Shi",
+    "Captain Ching",
+    "Captain Zheng Yi Sao",
+    "Captain Cheng I Sao",
+    "Captain Madame Ching",
+    "Captain Mrs Ching",
+    "Ching",
+    "Captain Shi Yang",
+    "Captain Shi Xianggu",
+    "Captain Ching Yih Saou",
+    "Captain Cheng Yi Sao",
+    "Captain Zheng Shi"
+   ],
+   "tier": 2,
+   "lore": "She commanded tens of thousands of pirates, then negotiated a pardon in 1810 and kept her fortune."
+  },
+  {
+   "answer": "Walter Raleigh",
+   "aliases": [
+    "Sir Walter Raleigh",
+    "Raleigh",
+    "Ralegh",
+    "Walter Ralegh",
+    "Captain Walter Raleigh",
+    "Captain Raleigh",
+    "Captain Ralegh",
+    "Captain Walter Ralegh"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Henry Every",
+   "aliases": [
+    "Henry Avery",
+    "Every",
+    "Avery",
+    "Long Ben",
+    "John Avery",
+    "Benjamin Bridgeman",
+    "Captain Henry Every",
+    "Captain Every",
+    "Captain Long Ben",
+    "Captain John Avery",
+    "Captain Henry Avery",
+    "Captain Avery",
+    "Captain Benjamin Bridgeman"
+   ],
+   "tier": 2,
+   "lore": "His 1695 raid on a Mughal treasure ship set off the first worldwide manhunt. He was never caught."
+  },
+  {
+   "answer": "Stede Bonnet",
+   "aliases": [
+    "Bonnet",
+    "Gentleman Pirate",
+    "Captain Stede Bonnet",
+    "Captain Bonnet"
+   ],
+   "tier": 2,
+   "lore": "A rich Barbados landowner with no sea experience, he bought his own pirate ship and paid his crew wages."
+  },
+  {
+   "answer": "Samuel Bellamy",
+   "aliases": [
+    "Black Sam Bellamy",
+    "Black Sam",
+    "Bellamy",
+    "Sam Bellamy",
+    "Captain Samuel Bellamy",
+    "Captain Bellamy",
+    "Captain Black Sam Bellamy",
+    "Captain Black Sam",
+    "Captain Sam Bellamy"
+   ],
+   "tier": 2,
+   "lore": "Found off Cape Cod in 1984, his ship the Whydah became the first pirate wreck ever confirmed."
+  },
+  {
+   "answer": "Jean Lafitte",
+   "aliases": [
+    "Lafitte",
+    "Jean Laffite",
+    "Laffite",
+    "Captain Jean Lafitte",
+    "Captain Lafitte",
+    "Captain Jean Laffite",
+    "Captain Laffite"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hayreddin Barbarossa",
+   "aliases": [
+    "Hayreddin",
+    "Khair ad-Din",
+    "Hızır Reis",
+    "Kheireddin",
+    "Hayreddin Pasha",
+    "Khizr Reis",
+    "Captain Hayreddin Barbarossa",
+    "Captain Barbarossa",
+    "Captain Hayreddin",
+    "Captain Khair ad-Din",
+    "Captain Hızır Reis",
+    "Barbaros Hayreddin Pasha",
+    "Barbaros Hayreddin",
+    "Captain Kheireddin",
+    "Captain Hayreddin Pasha",
+    "Captain Khizr Reis",
+    "Captain Barbaros Hayreddin Pasha",
+    "Captain Barbaros Hayreddin",
+    "Barbarossa",
+    "Barbarossa brothers",
+    "Redbeard",
+    "Barbrossa",
+    "Barbaossa",
+    "Captain Barbrossa",
+    "Captain Barbaossa"
+   ],
+   "tier": 2,
+   "lore": "He began as a corsair and rose to be grand admiral of the Ottoman fleet."
+  },
+  {
+   "answer": "John Hawkins",
+   "aliases": [
+    "Sir John Hawkins",
+    "John Hawkyns",
+    "Captain John Hawkins",
+    "Captain John Hawkyns",
+    "Hawkins",
+    "Captain Hawkins"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Edward Low",
+   "aliases": [
+    "Ned Low",
+    "Captain Edward Low",
+    "Captain Low",
+    "Low",
+    "Lowe",
+    "Captain Ned Low",
+    "Captain Lowe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Charles Vane",
+   "aliases": [
+    "Vane",
+    "Captain Charles Vane",
+    "Captain Vane"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Benjamin Hornigold",
+   "aliases": [
+    "Hornigold",
+    "Captain Benjamin Hornigold",
+    "Captain Hornigold"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thomas Tew",
+   "aliases": [
+    "Tew",
+    "Captain Thomas Tew",
+    "Captain Tew"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Edward England",
+   "aliases": [
+    "Captain Edward England",
+    "Captain England"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Israel Hands",
+   "aliases": [
+    "Captain Israel Hands",
+    "Captain Hands",
+    "Hands"
+   ],
+   "tier": 3,
+   "lore": "Blackbeard's real second-in-command. Robert Louis Stevenson borrowed his name for Treasure Island."
+  },
+  {
+   "answer": "Olivier Levasseur",
+   "aliases": [
+    "La Buse",
+    "Levasseur",
+    "The Buzzard",
+    "Captain Olivier Levasseur",
+    "Captain Levasseur",
+    "Captain La Buse",
+    "Captain Buzzard",
+    "Buse"
+   ],
+   "tier": 3,
+   "lore": "He is said to have flung a coded message into the crowd at his hanging. Treasure hunters still try to read it."
+  },
+  {
+   "answer": "Francis L'Olonnais",
+   "aliases": [
+    "L'Olonnais",
+    "François l'Olonnais",
+    "Jean-David Nau",
+    "Lolonois",
+    "Captain Francis L'Olonnais",
+    "Captain L'Olonnais",
+    "Captain François l'Olonnais",
+    "Captain Jean-David Nau",
+    "Captain Lolonois"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "William Dampier",
+   "aliases": [
+    "Dampier",
+    "Captain William Dampier",
+    "Captain Dampier"
+   ],
+   "tier": 3,
+   "lore": "Buccaneer and naturalist, and the first person to sail round the world three times."
+  },
+  {
+   "answer": "Woodes Rogers",
+   "aliases": [
+    "Rogers",
+    "Captain Woodes Rogers",
+    "Captain Rogers"
+   ],
+   "tier": 3,
+   "lore": "A privateer who rescued Alexander Selkirk, the real Robinson Crusoe, then governed the Bahamas to hunt pirates."
+  },
+  {
+   "answer": "Klaus Störtebeker",
+   "aliases": [
+    "Störtebeker",
+    "Claus Störtebeker",
+    "Captain Klaus Störtebeker",
+    "Captain Störtebeker",
+    "Captain Claus Störtebeker"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Martin Frobisher",
+   "aliases": [
+    "Frobisher",
+    "Sir Martin Frobisher",
+    "Captain Martin Frobisher",
+    "Captain Frobisher"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thomas Cavendish",
+   "aliases": [
+    "Cavendish",
+    "Captain Thomas Cavendish",
+    "Captain Cavendish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Richard Grenville",
+   "aliases": [
+    "Grenville",
+    "Sir Richard Grenville",
+    "Captain Richard Grenville",
+    "Captain Grenville"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Piri Reis",
+   "aliases": [
+    "Captain Piri Reis"
+   ],
+   "tier": 3,
+   "lore": "Corsair turned admiral. His world map of 1513 is one of the oldest to show the Americas."
+  },
+  {
+   "answer": "Oruç Reis",
+   "aliases": [
+    "Oruç Barbarossa",
+    "Aruj",
+    "Oruj",
+    "Baba Oruç",
+    "Aruj Barbarossa",
+    "Captain Oruç Reis",
+    "Captain Aruj",
+    "Captain Oruj",
+    "Captain Baba Oruç",
+    "Captain Oruç Barbarossa",
+    "Captain Aruj Barbarossa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Turgut Reis",
+   "aliases": [
+    "Dragut",
+    "Turgut",
+    "Torghoud",
+    "Captain Turgut Reis",
+    "Captain Dragut",
+    "Captain Turgut",
+    "Captain Torghoud"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jack Ward",
+   "aliases": [
+    "John Ward",
+    "Yusuf Reis",
+    "Captain Ward",
+    "Captain Jack Ward",
+    "Ward",
+    "Captain John Ward",
+    "Captain Yusuf Reis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Piet Hein",
+   "aliases": [
+    "Piet Heyn",
+    "Pieter Pieterszoon Hein",
+    "Captain Piet Hein",
+    "Captain Hein",
+    "Hein",
+    "Heyn",
+    "Captain Piet Heyn",
+    "Captain Pieter Pieterszoon Hein",
+    "Captain Heyn"
+   ],
+   "tier": 3,
+   "lore": "In 1628 he captured an entire Spanish treasure fleet off Cuba."
+  },
+  {
+   "answer": "Jean Bart",
+   "aliases": [
+    "Captain Jean Bart",
+    "Captain Bart"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Robert Surcouf",
+   "aliases": [
+    "Surcouf",
+    "Captain Robert Surcouf",
+    "Captain Surcouf"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jeanne de Clisson",
+   "aliases": [
+    "Lioness of Brittany",
+    "Jeanne de Belleville",
+    "Clisson",
+    "Captain Jeanne de Clisson",
+    "Captain Clisson",
+    "Captain Jeanne de Belleville"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Koxinga",
+   "aliases": [
+    "Zheng Chenggong",
+    "Coxinga",
+    "Cheng Ch'eng-kung",
+    "Captain Koxinga",
+    "Captain Zheng Chenggong",
+    "Captain Coxinga",
+    "Captain Cheng Ch'eng-kung"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sayyida al Hurra",
+   "aliases": [
+    "Al Sayyida al Hurra",
+    "Captain Sayyida al Hurra"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cheung Po Tsai",
+   "aliases": [
+    "Zhang Bao",
+    "Cheung Po",
+    "Chang Pao",
+    "Captain Cheung Po Tsai",
+    "Captain Zhang Bao",
+    "Captain Cheung Po",
+    "Captain Chang Pao"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Zheng Yi",
+   "aliases": [
+    "Cheng I",
+    "Cheng Yi",
+    "Captain Zheng Yi",
+    "Captain Cheng I",
+    "Captain Cheng Yi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Zheng Zhilong",
+   "aliases": [
+    "Nicholas Iquan",
+    "Iquan",
+    "Captain Zheng Zhilong",
+    "Captain Nicholas Iquan",
+    "Captain Iquan"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Roberto Cofresí",
+   "aliases": [
+    "Cofresí",
+    "El Pirata Cofresí",
+    "Captain Roberto Cofresí",
+    "Captain Cofresí"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Henry Jennings",
+   "aliases": [
+    "Jennings",
+    "Captain Henry Jennings",
+    "Captain Jennings"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Laurens de Graaf",
+   "aliases": [
+    "Lorencillo",
+    "de Graaf",
+    "Captain Laurens de Graaf",
+    "Captain Graaf",
+    "Graaf",
+    "Captain Lorencillo",
+    "Captain de Graaf"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Michel de Grammont",
+   "aliases": [
+    "Grammont",
+    "Chevalier de Grammont",
+    "Captain Michel de Grammont",
+    "Captain Grammont",
+    "Captain Chevalier de Grammont"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Christopher Myngs",
+   "aliases": [
+    "Myngs",
+    "Christopher Mings",
+    "Captain Christopher Myngs",
+    "Captain Myngs",
+    "Captain Christopher Mings"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Daniel Montbars",
+   "aliases": [
+    "Montbars",
+    "Montbars the Exterminator",
+    "Captain Daniel Montbars",
+    "Captain Montbars"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Roche Braziliano",
+   "aliases": [
+    "Rock the Brazilian",
+    "Rock Brasiliano",
+    "Roc Brasiliano",
+    "Captain Roche Braziliano",
+    "Captain Braziliano",
+    "Captain Rock Brasiliano",
+    "Captain Roc Brasiliano"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bartholomew Sharp",
+   "aliases": [
+    "Bartholomew Sharpe",
+    "Captain Bartholomew Sharp",
+    "Captain Sharp",
+    "Captain Bartholomew Sharpe"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Howell Davis",
+   "aliases": [
+    "Hywel Davis",
+    "Captain Howell Davis",
+    "Captain Hywel Davis",
+    "Davis",
+    "Captain Davis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Paulsgrave Williams",
+   "aliases": [
+    "Captain Paulsgrave Williams",
+    "Captain Williams"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "George Lowther",
+   "aliases": [
+    "Lowther",
+    "Captain George Lowther",
+    "Captain Lowther"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "William Fly",
+   "aliases": [
+    "Captain William Fly",
+    "Captain Fly"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kanhoji Angre",
+   "aliases": [
+    "Conajee Angria",
+    "Kanhoji Angria",
+    "Angre",
+    "Captain Kanhoji Angre",
+    "Captain Angre",
+    "Captain Conajee Angria",
+    "Captain Kanhoji Angria"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "John Paul Jones",
+   "aliases": [
+    "Captain John Paul Jones",
+    "Captain Jones"
+   ],
+   "tier": 4,
+   "lore": "The British called him a pirate. Americans call him the father of their navy."
+  },
+  {
+   "answer": "Kemal Reis",
+   "aliases": [
+    "Captain Kemal Reis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Murat Reis the Elder",
+   "aliases": [
+    "Murad Reis the Elder",
+    "Captain Murat Reis the Elder"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jan Janszoon",
+   "aliases": [
+    "Murat Reis the Younger",
+    "Murad Reis the Younger",
+    "Jan Janszoon van Haarlem",
+    "Captain Jan Janszoon",
+    "Captain Janszoon",
+    "Murat Reis",
+    "Murad Reis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Uluç Ali",
+   "aliases": [
+    "Occhiali",
+    "Ochiali",
+    "Uluj Ali",
+    "Uluch Ali",
+    "Kılıç Ali Pasha",
+    "Captain Uluç Ali",
+    "Captain Occhiali",
+    "Captain Ochiali",
+    "Captain Uluj Ali",
+    "Captain Uluch Ali",
+    "Captain Kılıç Ali Pasha"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hamidou Reis",
+   "aliases": [
+    "Raïs Hamidou",
+    "Hamidou",
+    "Captain Hamidou Reis",
+    "Captain Raïs Hamidou",
+    "Captain Hamidou"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Simon Danziker",
+   "aliases": [
+    "Simon de Danser",
+    "Zymen Danseker",
+    "Danziker",
+    "Dansker",
+    "Simon Reis",
+    "Captain Simon Danziker",
+    "Captain Danziker",
+    "Captain Simon de Danser",
+    "Captain Zymen Danseker",
+    "Captain Dansker",
+    "Captain Simon Reis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Peter Easton",
+   "aliases": [
+    "Easton",
+    "Captain Peter Easton",
+    "Captain Easton"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gödeke Michels",
+   "aliases": [
+    "Goedeke Michels",
+    "Captain Gödeke Michels",
+    "Captain Michels",
+    "Captain Goedeke Michels"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jean Fleury",
+   "aliases": [
+    "Juan Florín",
+    "Jean Florin",
+    "Captain Jean Fleury",
+    "Captain Fleury",
+    "Captain Juan Florín",
+    "Captain Jean Florin"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "François Le Clerc",
+   "aliases": [
+    "Jambe de Bois",
+    "Le Clerc",
+    "Captain François Le Clerc",
+    "Captain Clerc",
+    "Captain Jambe de Bois",
+    "Captain Le Clerc",
+    "Peg Leg",
+    "Wooden Leg"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jacques de Sores",
+   "aliases": [
+    "Captain Jacques de Sores",
+    "Captain Sores"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "René Duguay-Trouin",
+   "aliases": [
+    "Duguay-Trouin",
+    "Captain René Duguay-Trouin",
+    "Captain Duguay-Trouin"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Benito de Soto",
+   "aliases": [
+    "Captain Benito de Soto",
+    "Captain Soto"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Richard Hawkins",
+   "aliases": [
+    "Sir Richard Hawkins",
+    "Captain Richard Hawkins"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Christopher Newport",
+   "aliases": [
+    "Captain Christopher Newport",
+    "Captain Newport"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "James Lancaster",
+   "aliases": [
+    "Sir James Lancaster",
+    "Captain James Lancaster",
+    "Captain Lancaster"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "John Oxenham",
+   "aliases": [
+    "Captain John Oxenham",
+    "Captain Oxenham"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "George Clifford",
+   "aliases": [
+    "Earl of Cumberland",
+    "Captain George Clifford",
+    "Captain Clifford"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rachel Wall",
+   "aliases": [
+    "Captain Rachel Wall",
+    "Captain Wall"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Henry Mainwaring",
+   "aliases": [
+    "Sir Henry Mainwaring",
+    "Captain Henry Mainwaring",
+    "Captain Mainwaring"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Teuta",
+   "aliases": [
+    "Queen Teuta",
+    "Captain Teuta"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Alexander Selkirk",
+   "aliases": [
+    "Selkirk",
+    "Alexander Selcraig",
+    "Captain Alexander Selkirk",
+    "Captain Selkirk",
+    "Captain Alexander Selcraig"
+   ],
+   "tier": 4,
+   "lore": "A privateer's sailing master, marooned on a Pacific island from 1704 to 1709. His story is thought to have inspired Robinson Crusoe."
+  },
+  {
+   "answer": "Black Caesar",
+   "aliases": [
+    "Captain Black Caesar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lady Killigrew",
+   "aliases": [
+    "Mary Killigrew",
+    "Elizabeth Killigrew",
+    "Captain Mary Killigrew",
+    "Captain Elizabeth Killigrew"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Christina Anna Skytte",
+   "aliases": [
+    "Captain Christina Anna Skytte"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ingela Gathenhielm",
+   "aliases": [
+    "Captain Ingela Gathenhielm"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lars Gathenhielm",
+   "aliases": [
+    "Captain Lars Gathenhielm",
+    "Gathenhielm"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cornelis Jol",
+   "aliases": [
+    "Houtebeen",
+    "Captain Cornelis Jol",
+    "Captain Jol",
+    "Captain Houtebeen"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Edward Mansvelt",
+   "aliases": [
+    "Edward Mansfield",
+    "Mansvelt",
+    "Captain Edward Mansvelt",
+    "Captain Mansvelt",
+    "Captain Edward Mansfield"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Thomas Anstis",
+   "aliases": [
+    "Captain Thomas Anstis",
+    "Captain Anstis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Walter Kennedy",
+   "aliases": [
+    "Captain Walter Kennedy",
+    "Captain Kennedy"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Francis Spriggs",
+   "aliases": [
+    "Captain Francis Spriggs",
+    "Captain Spriggs"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "John Phillips",
+   "aliases": [
+    "Captain John Phillips"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "John Gow",
+   "aliases": [
+    "Captain John Gow",
+    "Captain Gow"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "John Taylor",
+   "aliases": [
+    "Captain John Taylor",
+    "Captain Taylor"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Christopher Condent",
+   "aliases": [
+    "Christopher Congdon",
+    "William Condent",
+    "Captain Christopher Condent",
+    "Captain Condent",
+    "Captain Christopher Congdon",
+    "Captain William Condent"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Robert Culliford",
+   "aliases": [
+    "Captain Robert Culliford",
+    "Captain Culliford"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dirk Chivers",
+   "aliases": [
+    "Captain Dirk Chivers",
+    "Captain Chivers"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nathaniel North",
+   "aliases": [
+    "Captain Nathaniel North",
+    "Captain North"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "John Bowen",
+   "aliases": [
+    "Captain John Bowen",
+    "Captain Bowen"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "James Plaintain",
+   "aliases": [
+    "Captain James Plaintain",
+    "Captain Plaintain"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Abraham Samuel",
+   "aliases": [
+    "Captain Abraham Samuel",
+    "Captain Samuel"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Richard Worley",
+   "aliases": [
+    "Captain Richard Worley",
+    "Captain Worley"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Basil Ringrose",
+   "aliases": [
+    "Captain Basil Ringrose",
+    "Captain Ringrose"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lionel Wafer",
+   "aliases": [
+    "Captain Lionel Wafer",
+    "Captain Wafer"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Edward Davis",
+   "aliases": [
+    "Captain Edward Davis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "John Coxon",
+   "aliases": [
+    "Captain John Coxon",
+    "Captain Coxon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Alexandre Exquemelin",
+   "aliases": [
+    "Exquemelin",
+    "Esquemeling",
+    "John Esquemeling",
+    "Captain Alexandre Exquemelin",
+    "Captain Exquemelin",
+    "Captain Esquemeling",
+    "Captain John Esquemeling"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bartholomew Portugues",
+   "aliases": [
+    "Bartolomeu Português",
+    "Captain Bartholomew Portugues",
+    "Captain Portugues",
+    "Captain Bartolomeu Português"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pierre Le Grand",
+   "aliases": [
+    "Captain Pierre Le Grand",
+    "Captain Grand"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jacques Cassard",
+   "aliases": [
+    "Captain Jacques Cassard",
+    "Captain Cassard"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Charles Gibbs",
+   "aliases": [
+    "Captain Charles Gibbs",
+    "Captain Gibbs"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pedro Gilbert",
+   "aliases": [
+    "Captain Pedro Gilbert",
+    "Captain Gilbert"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bully Hayes",
+   "aliases": [
+    "William Henry Hayes",
+    "Captain Bully Hayes",
+    "Captain Hayes",
+    "Captain William Henry Hayes"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eli Boggs",
+   "aliases": [
+    "Captain Eli Boggs",
+    "Captain Boggs"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Louis-Michel Aury",
+   "aliases": [
+    "Louis Aury",
+    "Captain Louis-Michel Aury",
+    "Captain Aury",
+    "Captain Louis Aury"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Renato Beluche",
+   "aliases": [
+    "Captain Renato Beluche",
+    "Captain Beluche"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vincenzo Gambi",
+   "aliases": [
+    "Captain Vincenzo Gambi",
+    "Captain Gambi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Anne Dieu-le-Veut",
+   "aliases": [
+    "Captain Anne Dieu-le-Veut",
+    "Captain Dieu-le-Veut"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mary Critchett",
+   "aliases": [
+    "Captain Mary Critchett",
+    "Captain Critchett"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sextus Pompey",
+   "aliases": [
+    "Sextus Pompeius",
+    "Captain Sextus Pompey",
+    "Captain Pompey",
+    "Captain Sextus Pompeius"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dionysius the Phocaean",
+   "aliases": [
+    "Dionysius of Phocaea",
+    "Captain Dionysius the Phocaean"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Polycrates",
+   "aliases": [
+    "Polycrates of Samos",
+    "Captain Polycrates"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Demetrius of Pharos",
+   "aliases": [
+    "Captain Demetrius of Pharos"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wijerd Jelckama",
+   "aliases": [
+    "Captain Wijerd Jelckama",
+    "Captain Jelckama"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "John Hawley",
+   "aliases": [
+    "Captain John Hawley",
+    "Captain Hawley"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Harry Pay",
+   "aliases": [
+    "Arripay",
+    "Captain Harry Pay",
+    "Captain Pay",
+    "Captain Arripay"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Alv Erlingsson",
+   "aliases": [
+    "Captain Alv Erlingsson",
+    "Captain Erlingsson"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wang Zhi",
+   "aliases": [
+    "Captain Wang Zhi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Limahong",
+   "aliases": [
+    "Lim Ah Hong",
+    "Lin Feng",
+    "Captain Limahong",
+    "Captain Lim Ah Hong",
+    "Captain Lin Feng"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shap Ng-tsai",
+   "aliases": [
+    "Captain Shap Ng-tsai"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Murakami Takeyoshi",
+   "aliases": [
+    "Captain Murakami Takeyoshi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kunjali Marakkar",
+   "aliases": [
+    "Kunhali Marakkar",
+    "Captain Kunjali Marakkar",
+    "Captain Kunhali Marakkar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sinan Reis",
+   "aliases": [
+    "Captain Sinan Reis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Salah Reis",
+   "aliases": [
+    "Captain Salah Reis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kurtoğlu Muslihiddin Reis",
+   "aliases": [
+    "Kurtoğlu",
+    "Captain Kurtoğlu Muslihiddin Reis",
+    "Captain Kurtoğlu"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ali Bitchin",
+   "aliases": [
+    "Ali Bitchnin",
+    "Ali Piccinin",
+    "Captain Ali Bitchin",
+    "Captain Bitchin",
+    "Captain Ali Bitchnin",
+    "Captain Ali Piccinin"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pierre Lafitte",
+   "aliases": [
+    "Pierre Laffite",
+    "Captain Pierre Lafitte",
+    "Captain Pierre Laffite"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dominique You",
+   "aliases": [
+    "Captain Dominique You"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Abduwali Muse",
+   "aliases": [
+    "Abdiwali Muse",
+    "Muse",
+    "Captain Abduwali Muse",
+    "Captain Abdiwali Muse",
+    "Captain Muse"
+   ],
+   "tier": 5,
+   "lore": "The only survivor of the four pirates who seized the Maersk Alabama in 2009. A US court jailed him for over 33 years."
+  },
+  {
+   "answer": "Mohamed Abdi Hassan",
+   "aliases": [
+    "Afweyne",
+    "Captain Mohamed Abdi Hassan",
+    "Captain Afweyne"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rahmah ibn Jabir al-Jalahimah",
+   "aliases": [
+    "Rahmah ibn Jabir",
+    "Rahmah bin Jabir",
+    "Captain Rahmah ibn Jabir al-Jalahimah",
+    "Captain Rahmah ibn Jabir",
+    "Captain Rahmah bin Jabir"
+   ],
+   "tier": 5,
+   "lore": "The Persian Gulf's most famous pirate. Cornered in 1826, he blew up his own ship rather than surrender."
+  },
+  {
+   "answer": "Emanuel Wynne",
+   "aliases": [
+    "Emanuel Wynn",
+    "Captain Emanuel Wynne",
+    "Captain Wynne",
+    "Captain Emanuel Wynn"
+   ],
+   "tier": 5,
+   "lore": "His flag of 1700, a skull over crossbones with an hourglass, is one of the earliest recorded pirate flags."
+  },
+  {
+   "answer": "Christopher Moody",
+   "aliases": [
+    "Captain Christopher Moody",
+    "Captain Moody"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Moses Cohen Henriques",
+   "aliases": [
+    "Captain Moses Cohen Henriques",
+    "Captain Henriques"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Amaro Pargo",
+   "aliases": [
+    "Amaro Rodríguez Felipe",
+    "Captain Amaro Pargo",
+    "Captain Pargo",
+    "Captain Amaro Rodríguez Felipe"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Charlotte Badger",
+   "aliases": [
+    "Captain Charlotte Badger",
+    "Captain Badger"
+   ],
+   "tier": 5,
+   "lore": "A convict who helped seize the brig Venus in 1806, she is often called Australia's first female pirate."
+  },
+  {
+   "answer": "Nicholas van Hoorn",
+   "aliases": [
+    "Van Hoorn",
+    "Nikolaas van Hoorn",
+    "Captain Nicholas van Hoorn",
+    "Captain van Hoorn",
+    "Captain Nikolaas van Hoorn",
+    "Captain Hoorn"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "George Shelvocke",
+   "aliases": [
+    "Shelvocke",
+    "Captain George Shelvocke",
+    "Captain Shelvocke"
+   ],
+   "tier": 5,
+   "lore": "An albatross shot on his voyage, told in his book of 1726, later inspired the crime at the heart of Coleridge's Rime of the Ancient Mariner."
+  },
+  {
+   "answer": "John Clipperton",
+   "aliases": [
+    "Captain John Clipperton",
+    "Captain Clipperton"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "John Quelch",
+   "aliases": [
+    "Captain John Quelch",
+    "Captain Quelch"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Miguel Enríquez",
+   "aliases": [
+    "Captain Miguel Enríquez",
+    "Captain Enríquez"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Joshua Barney",
+   "aliases": [
+    "Captain Joshua Barney",
+    "Captain Barney"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Claes Compaen",
+   "aliases": [
+    "Captain Claes Compaen",
+    "Captain Compaen"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Klein Henszlein",
+   "aliases": [
+    "Captain Klein Henszlein",
+    "Captain Henszlein"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Francis Verney",
+   "aliases": [
+    "Sir Francis Verney",
+    "Captain Francis Verney",
+    "Captain Verney"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "William de Marisco",
+   "aliases": [
+    "Captain William de Marisco",
+    "Captain de Marisco"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Elise Eskilsdotter",
+   "aliases": [
+    "Captain Elise Eskilsdotter",
+    "Captain Eskilsdotter"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Michel le Basque",
+   "aliases": [
+    "Captain Michel le Basque"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cai Qian",
+   "aliases": [
+    "Captain Cai Qian"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eustace the Monk",
+   "aliases": [
+    "Eustache the Monk",
+    "Eustache le Moine",
+    "Eustace Busket",
+    "Captain Eustace the Monk",
+    "Captain Eustache le Moine",
+    "Captain Eustace Busket"
+   ],
+   "tier": 6,
+   "lore": "A monk turned pirate who fought for England and France in turn. Legend said he could make his ship invisible."
+  },
+  {
+   "answer": "Pier Gerlofs Donia",
+   "aliases": [
+    "Grutte Pier",
+    "Greate Pier",
+    "Big Pier",
+    "Pier Gerlofs",
+    "Captain Pier Gerlofs Donia",
+    "Captain Donia",
+    "Captain Grutte Pier",
+    "Captain Greate Pier",
+    "Captain Big Pier",
+    "Captain Pier Gerlofs"
+   ],
+   "tier": 6,
+   "lore": "Big Pier, a Frisian farmer of legendary strength, took to piracy after soldiers burned his village in 1515."
+  },
+  {
+   "answer": "Hippolyte Bouchard",
+   "aliases": [
+    "Hipólito Bouchard",
+    "Bouchard",
+    "Captain Hippolyte Bouchard",
+    "Captain Bouchard",
+    "Captain Hipólito Bouchard"
+   ],
+   "tier": 6,
+   "lore": "An Argentine privateer who in 1818 captured Monterey, then the capital of Spanish California."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Pirate",
+   "reason": "Every answer here is a pirate. Name one of them."
+  },
+  {
+   "answer": "Jack Sparrow",
+   "aliases": [
+    "Captain Jack Sparrow",
+    "Hector Barbossa",
+    "Barbossa",
+    "Will Turner",
+    "Elizabeth Swann",
+    "Long John Silver",
+    "Captain Flint",
+    "Billy Bones",
+    "Ben Gunn",
+    "Jim Hawkins",
+    "Captain Hook",
+    "James Hook",
+    "Hook",
+    "Smee",
+    "Mr Smee",
+    "Captain Pugwash",
+    "Pugwash",
+    "Dread Pirate Roberts",
+    "Captain Blood",
+    "Peter Blood",
+    "Monkey D. Luffy",
+    "Luffy",
+    "Gol D. Roger",
+    "Captain Feathersword",
+    "Guybrush Threepwood",
+    "LeChuck",
+    "Sandokan",
+    "Pirate King",
+    "Edward Kenway",
+    "Captain Crook",
+    "Pirate Jenny",
+    "One-Eyed Willy",
+    "Captain Barbossa",
+    "Captain Hector Barbossa",
+    "Captain Teague",
+    "Teague",
+    "Captain Silver",
+    "Captain Long John Silver",
+    "Silver",
+    "Long John",
+    "Flint",
+    "Captain Kenway",
+    "Captain Edward Kenway",
+    "Kenway",
+    "Captain Swann",
+    "Captain Sparrow",
+    "Sparrow",
+    "Captain Salazar",
+    "Armando Salazar",
+    "Salazar",
+    "Captain James Hook",
+    "Captain Billy Bones",
+    "Captain Luffy",
+    "Captain Will Turner"
+   ],
+   "reason": "A pirate of books, films or cartoons, not of history."
+  },
+  {
+   "answer": "Red Rackham",
+   "reason": "A pirate from Tintin. The real Rackham was known as Calico Jack."
+  },
+  {
+   "answer": "Davy Jones",
+   "aliases": [
+    "Davy Jones' Locker",
+    "Captain Davy Jones"
+   ],
+   "reason": "The sailors' devil of the deep, not a real pirate."
+  },
+  {
+   "answer": "Johnny Depp",
+   "aliases": [
+    "Orlando Bloom",
+    "Keira Knightley",
+    "Geoffrey Rush",
+    "Errol Flynn"
+   ],
+   "reason": "An actor who played a pirate, not a real one."
+  },
+  {
+   "answer": "Peter Pan",
+   "reason": "A boy who fought pirates, not one himself."
+  },
+  {
+   "answer": "Pirates of the Caribbean",
+   "aliases": [
+    "Pirates of Penzance",
+    "Treasure Island",
+    "Black Sails",
+    "Our Flag Means Death",
+    "One Piece",
+    "The Goonies"
+   ],
+   "reason": "A story, not a pirate."
+  },
+  {
+   "answer": "Robert Maynard",
+   "aliases": [
+    "Maynard",
+    "Lieutenant Maynard"
+   ],
+   "reason": "The naval officer who killed Blackbeard: a pirate hunter, not a pirate."
+  },
+  {
+   "answer": "Horatio Nelson",
+   "aliases": [
+    "Nelson",
+    "Admiral Nelson",
+    "Lord Nelson",
+    "Captain Cook",
+    "James Cook",
+    "Christopher Columbus",
+    "Columbus",
+    "Ferdinand Magellan",
+    "Magellan",
+    "Erik the Red",
+    "Leif Erikson"
+   ],
+   "reason": "A navy man or an explorer, not a pirate."
+  },
+  {
+   "answer": "Captain Phillips",
+   "aliases": [
+    "Richard Phillips"
+   ],
+   "reason": "The captain the pirates seized, not a pirate."
+  },
+  {
+   "answer": "Julius Caesar",
+   "aliases": [
+    "Caesar"
+   ],
+   "reason": "Taken by pirates as a young man, not one himself. He did come back for them."
+  },
+  {
+   "answer": "Hernando de Soto",
+   "aliases": [
+    "Hernán Cortés",
+    "Cortés",
+    "Francisco Pizarro",
+    "Pizarro"
+   ],
+   "reason": "A conquistador, not a pirate."
+  },
+  {
+   "answer": "Billy the Kid",
+   "aliases": [
+    "Robin Hood",
+    "Dick Turpin",
+    "Ned Kelly",
+    "Jesse James",
+    "Bonnie and Clyde"
+   ],
+   "reason": "An outlaw, but on land, not at sea."
+  },
+  {
+   "answer": "José Gaspar",
+   "aliases": [
+    "Gasparilla"
+   ],
+   "reason": "A Florida legend, toasted at Tampa's Gasparilla festival, with no proof he ever lived."
+  },
+  {
+   "answer": "Jacquotte Delahaye",
+   "aliases": [
+    "Jacquotte"
+   ],
+   "reason": "A Caribbean legend. No record shows she was real."
+  },
+  {
+   "answer": "Alfhild",
+   "aliases": [
+    "Awilda",
+    "Alwilda"
+   ],
+   "reason": "A princess of Norse legend."
+  },
+  {
+   "answer": "Charlotte de Berry",
+   "reason": "A heroine of Victorian penny fiction, not of history."
+  },
+  {
+   "answer": "Captain Misson",
+   "aliases": [
+    "Misson",
+    "Libertalia"
+   ],
+   "reason": "Probably invented, pirate utopia and all, by the author of A General History of the Pyrates."
+  },
+  {
+   "answer": "Ragnar Lothbrok",
+   "aliases": [
+    "Ragnar Lodbrok",
+    "Ragnar"
+   ],
+   "reason": "A Viking of saga, more legend than record."
+  },
+  {
+   "answer": "Vikings",
+   "aliases": [
+    "Norsemen"
+   ],
+   "reason": "A whole seafaring people, not one pirate."
+  },
+  {
+   "answer": "Barbary pirates",
+   "aliases": [
+    "Barbary corsairs",
+    "Somali pirates",
+    "Buccaneers",
+    "Corsairs",
+    "Privateers",
+    "Wokou",
+    "Cilician pirates",
+    "Sea Peoples",
+    "Brethren of the Coast",
+    "Victual Brothers",
+    "Sea Dogs"
+   ],
+   "reason": "A whole crowd of pirates. Name just one."
+  },
+  {
+   "answer": "Reis",
+   "aliases": [
+    "Rais"
+   ],
+   "reason": "A rank, meaning captain, that many corsairs held. Add the name."
+  },
+  {
+   "answer": "Jolly Roger",
+   "reason": "A pirate flag, not a pirate."
+  },
+  {
+   "answer": "Pittsburgh Pirates",
+   "aliases": [
+    "Orlando Pirates",
+    "Tampa Bay Buccaneers"
+   ],
+   "reason": "A sports team, not a crew."
+  },
+  {
+   "answer": "Radio Caroline",
+   "aliases": [
+    "Radio London",
+    "Pirate radio"
+   ],
+   "reason": "A pirate radio station: it broadcast from the sea rather than robbing on it."
+  },
+  {
+   "answer": "Pirate Bay",
+   "aliases": [
+    "Pirate Party"
+   ],
+   "reason": "Named after pirates, but with no ship and no sea."
+  },
+  {
+   "answer": "Bluebeard",
+   "aliases": [
+    "Captain Bluebeard",
+    "Barbe Bleue"
+   ],
+   "reason": "A wife-killer of French folk tale, not a pirate."
+  },
+  {
+   "answer": "Sinbad",
+   "aliases": [
+    "Sinbad the Sailor",
+    "Sindbad"
+   ],
+   "reason": "A sailor of the Arabian Nights, and not a pirate."
+  },
+  {
+   "answer": "Robinson Crusoe",
+   "aliases": [
+    "Crusoe"
+   ],
+   "reason": "A castaway of fiction, not a pirate."
+  }
+ ],
+ "section": "World"
+}

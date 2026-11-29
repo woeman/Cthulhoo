@@ -1,0 +1,43 @@
+id: finance-reasons-to-borrow
+text: Name a reason people borrow money.
+flavor: Everyone who borrows from the deep means to pay it back. The deep keeps excellent records.
+rules: Anything people commonly take out a loan, use credit or borrow from friends for.
+section: Personal finance
+---
+1 House | Home | Buy a house | Mortgage | Home loan | Property | Apartment | Unit
+1 Car | Buy a car | Car loan | Vehicle | Ute
+1 Study | University | Uni | Education | School fees | HECS | Student loan | TAFE | School | College
+1 Holiday | Travel | Trip | Overseas trip
+1 Business | Start a business | Starting a business | Business loan
+1 Emergency | Emergencies | Unexpected bills | Bills
+2 Wedding
+2 Renovation | Renovations | Renovating | New kitchen | Home improvements | Extension | Renovate | Renovating the house
+2 Medical bills | Surgery | Hospital | Dental | Dentist | IVF | Vet bills | Vet | Medical | Medical expenses | Health
+2 Pay off debt | Debt consolidation | Consolidate debt | Other debts | Credit card debt | Debt | Debts
+2 Rent | Bond | Rental bond | Paying rent
+2 Investing | Investment | Shares | Investment property | Margin loan
+2 Christmas | Presents | Gifts
+2 Furniture | Couch | Fridge | Appliances | Washing machine | Whitegoods
+2 Phone | New phone | iPhone | Laptop | Computer | TV
+2 Boat | Caravan | Motorbike | Jet ski
+2 Food | Groceries | Petrol | Fuel
+2 Funeral
+2 Gambling | Betting | Pokies
+2 Moving | Moving house | Relocation
+2 Divorce | Legal fees | Lawyer
+2 Lost job | Unemployment | Between jobs | Cash flow
+2 Clothes | Shopping | Fashion
+2 Concert tickets | Tickets | Festival
+2 Baby | Having a baby | Kids | Childcare
+2 Cosmetic surgery | Braces | Orthodontist
+2 Solar panels | Solar | Electric car | EV
+2 Farm | Land | Block of land | Equipment | Machinery
+2 Tax bill | Tax | Paying tax
+3 Bail
+3 Engagement ring | Ring
+3 Leverage
+3 Takeover | Buyout | Leveraged buyout
+3 Arbitrage
+3 Payday | Until payday | Payday loan
+6 Bridging finance | Bridging loan :: A bridging loan covers the gap when you buy a new home before your old one has sold.
+x Because :: The deep requires an actual reason.

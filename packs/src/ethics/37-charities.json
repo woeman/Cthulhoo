@@ -1,0 +1,3174 @@
+{
+ "id": "ethics-charities",
+ "text": "Name a charity.",
+ "category": "misc",
+ "flavor": "Coins dropped in a tin rattle all the way down. Somebody, somewhere, is grateful.",
+ "rules": "Any well-known charity, aid agency or not-for-profit that raises money for a cause, by name or initials.",
+ "answers": [
+  {
+   "answer": "Red Cross",
+   "aliases": [
+    "Australian Red Cross",
+    "British Red Cross",
+    "American Red Cross",
+    "International Red Cross",
+    "ICRC",
+    "Red Crescent",
+    "Red Cross Red Crescent",
+    "Australian Red Cross Lifeblood",
+    "Lifeblood",
+    "Red Cross Blood Service"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Salvation Army",
+   "aliases": [
+    "The Salvos",
+    "Salvo",
+    "Sallies",
+    "Sally Army",
+    "Red Shield Appeal",
+    "Salvation Army Red Shield Appeal",
+    "Salvos Stores"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "UNICEF",
+   "aliases": [
+    "UN Children's Fund",
+    "United Nations Children's Fund",
+    "UNICEF Australia",
+    "UNICEF UK",
+    "UNICEF USA"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Oxfam",
+   "aliases": [
+    "Oxfam International",
+    "Oxfam Australia",
+    "Oxfam Trailwalker",
+    "Oxfam UK",
+    "Oxfam America"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "World Vision",
+   "aliases": [
+    "40 Hour Famine",
+    "World Vision 40 Hour Famine",
+    "World Vision Australia"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Save the Children",
+   "aliases": [
+    "Save The Children Fund",
+    "Save the Children Australia",
+    "Save the Children UK",
+    "Save the Children USA"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "RSPCA",
+   "aliases": [
+    "Royal Society for the Prevention of Cruelty to Animals",
+    "ASPCA",
+    "SPCA",
+    "RSPCA Australia"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "St Vincent de Paul",
+   "aliases": [
+    "Vinnies",
+    "St Vinnies",
+    "Society of St Vincent de Paul",
+    "St Vincent de Paul Society",
+    "Vincent de Paul"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Medecins Sans Frontieres",
+   "aliases": [
+    "Doctors Without Borders",
+    "MSF",
+    "MSF Australia",
+    "Médecins Sans Frontières Australia",
+    "Doctors Without Borders USA"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Greenpeace",
+   "tier": 2
+  },
+  {
+   "answer": "Amnesty International",
+   "aliases": [
+    "Amnesty"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "WWF",
+   "aliases": [
+    "World Wildlife Fund",
+    "World Wide Fund for Nature"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cancer Council",
+   "aliases": [
+    "Cancer Council Australia",
+    "Cancer Research UK",
+    "American Cancer Society",
+    "Cancer Society",
+    "Cancer Research"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Smith Family",
+   "tier": 2
+  },
+  {
+   "answer": "Movember",
+   "aliases": [
+    "Movember Foundation",
+    "Mo Bros",
+    "Movember Australia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Make-A-Wish",
+   "aliases": [
+    "Make-A-Wish Foundation",
+    "Make-A-Wish Australia",
+    "Make-A-Wish UK",
+    "Make-A-Wish America"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ronald McDonald House",
+   "aliases": [
+    "Ronald McDonald House Charities",
+    "RMHC",
+    "Ronald McDonald House Australia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Barnardos",
+   "aliases": [
+    "Barnardos Australia",
+    "Barnardo's UK"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lifeline",
+   "aliases": [
+    "Lifeline Australia",
+    "Lifeline NZ"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "beyondblue",
+   "aliases": [
+    "Beyond Blue Support Service"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Habitat for Humanity",
+   "aliases": [
+    "Habitat for Humanity Australia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gates Foundation",
+   "aliases": [
+    "Bill and Melinda Gates Foundation",
+    "Bill Gates Foundation",
+    "Melinda Gates Foundation"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mission Australia",
+   "tier": 2
+  },
+  {
+   "answer": "Anglicare",
+   "tier": 3
+  },
+  {
+   "answer": "Uniting Care",
+   "tier": 3,
+   "aliases": [
+    "Uniting"
+   ]
+  },
+  {
+   "answer": "Catholic Care",
+   "tier": 3
+  },
+  {
+   "answer": "Centacare",
+   "tier": 3
+  },
+  {
+   "answer": "Guide Dogs",
+   "aliases": [
+    "Guide Dogs Australia",
+    "Guide Dogs for the Blind",
+    "Seeing Eye Dogs",
+    "Guide Dogs UK",
+    "Guide Dogs for the Blind Association",
+    "The Seeing Eye"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Royal Flying Doctor Service",
+   "aliases": [
+    "Flying Doctors",
+    "RFDS",
+    "Flying Doctor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Starlight Children's Foundation",
+   "aliases": [
+    "Starlight Foundation",
+    "Starlight"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "OzHarvest",
+   "tier": 2
+  },
+  {
+   "answer": "Foodbank",
+   "aliases": [
+    "Foodbank Australia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fred Hollows Foundation",
+   "aliases": [
+    "Fred Hollows"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Heart Foundation",
+   "aliases": [
+    "National Heart Foundation",
+    "British Heart Foundation",
+    "American Heart Association"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Legacy",
+   "aliases": [
+    "Legacy Australia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "RSL",
+   "aliases": [
+    "Returned and Services League",
+    "RSL Australia",
+    "RSL Queensland"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Plan International",
+   "aliases": [
+    "Plan",
+    "Foster Parents Plan",
+    "Plan International UK"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Compassion",
+   "aliases": [
+    "Compassion International",
+    "Compassion Australia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "CARE",
+   "aliases": [
+    "CARE International",
+    "CARE Australia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kids Helpline",
+   "tier": 2
+  },
+  {
+   "answer": "McGrath Foundation",
+   "aliases": [
+    "McGrath Foundation Pink"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Black Dog Institute",
+   "aliases": [
+    "Black Dog"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Headspace",
+   "aliases": [
+    "Headspace Australia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Children in Need",
+   "aliases": [
+    "BBC Children in Need"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Comic Relief",
+   "aliases": [
+    "Red Nose Day",
+    "Red Nose Day Australia",
+    "Red Nose",
+    "Comic Relief USA",
+    "Red Nose Day USA"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wikimedia",
+   "aliases": [
+    "Wikimedia Foundation",
+    "Wikipedia",
+    "Wikimedia Australia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Doctors of the World",
+   "aliases": [
+    "Medecins du Monde"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rotary",
+   "tier": 3,
+   "aliases": [
+    "Rotary International",
+    "Rotary Club"
+   ]
+  },
+  {
+   "answer": "Lions Club",
+   "tier": 3,
+   "aliases": [
+    "Lions Clubs",
+    "Lions Clubs International"
+   ]
+  },
+  {
+   "answer": "Kiwanis",
+   "tier": 3
+  },
+  {
+   "answer": "YMCA",
+   "aliases": [
+    "Y",
+    "YWCA"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scouts",
+   "aliases": [
+    "Scouts Australia",
+    "Girl Guides",
+    "Guides",
+    "Boy Scouts",
+    "Girl Scouts"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wesley Mission",
+   "aliases": [
+    "Wesley"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cure Cancer",
+   "aliases": [
+    "Leukaemia Foundation",
+    "Leukemia Foundation",
+    "Leukaemia & Lymphoma Society"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Breast Cancer Network",
+   "tier": 3,
+   "aliases": [
+    "National Breast Cancer Foundation"
+   ]
+  },
+  {
+   "answer": "NBCF",
+   "tier": 3
+  },
+  {
+   "answer": "Pink Ribbon",
+   "tier": 3
+  },
+  {
+   "answer": "Breast Cancer Care",
+   "tier": 3
+  },
+  {
+   "answer": "Susan G Komen",
+   "tier": 3,
+   "aliases": [
+    "Komen"
+   ]
+  },
+  {
+   "answer": "World Food Programme",
+   "aliases": [
+    "WFP",
+    "World Food Program"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "UNHCR",
+   "aliases": [
+    "UN Refugee Agency",
+    "Australia for UNHCR",
+    "UN Refugee"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Australian Conservation Foundation",
+   "aliases": [
+    "ACF"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bush Heritage",
+   "tier": 3,
+   "aliases": [
+    "Bush Heritage Australia"
+   ]
+  },
+  {
+   "answer": "Landcare",
+   "tier": 3,
+   "aliases": [
+    "Landcare Australia"
+   ]
+  },
+  {
+   "answer": "Clean Up Australia",
+   "tier": 3,
+   "aliases": [
+    "Clean Up Australia Day"
+   ]
+  },
+  {
+   "answer": "Surf Life Saving",
+   "tier": 3,
+   "aliases": [
+    "Surf Life Saving Australia",
+    "Surf Lifesavers",
+    "Lifesavers"
+   ]
+  },
+  {
+   "answer": "Nippers",
+   "tier": 3
+  },
+  {
+   "answer": "RNLI",
+   "tier": 3
+  },
+  {
+   "answer": "Royal National Lifeboat Institution",
+   "tier": 3,
+   "aliases": [
+    "Royal Life Saving"
+   ]
+  },
+  {
+   "answer": "Variety",
+   "aliases": [
+    "Variety the Children's Charity",
+    "Variety Club"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Daniel Morcombe Foundation",
+   "aliases": [
+    "Bravehearts",
+    "Act for Kids"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dogs Home",
+   "tier": 3,
+   "aliases": [
+    "Lost Dogs Home"
+   ]
+  },
+  {
+   "answer": "Battersea",
+   "tier": 3,
+   "aliases": [
+    "Battersea Dogs Home",
+    "Battersea Dogs & Cats Home"
+   ]
+  },
+  {
+   "answer": "Animal Welfare League",
+   "tier": 3,
+   "aliases": [
+    "AWL"
+   ]
+  },
+  {
+   "answer": "PETA",
+   "tier": 3,
+   "aliases": [
+    "People for the Ethical Treatment of Animals"
+   ]
+  },
+  {
+   "answer": "Sea Shepherd",
+   "tier": 3
+  },
+  {
+   "answer": "Animals Australia",
+   "tier": 3
+  },
+  {
+   "answer": "Voiceless",
+   "tier": 3
+  },
+  {
+   "answer": "Humane Society",
+   "tier": 3
+  },
+  {
+   "answer": "Dogs Trust",
+   "tier": 3
+  },
+  {
+   "answer": "Cats Protection",
+   "tier": 3
+  },
+  {
+   "answer": "WaterAid",
+   "aliases": [
+    "charity: water",
+    "WaterAid Australia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kiva",
+   "tier": 2
+  },
+  {
+   "answer": "GiveDirectly",
+   "aliases": [
+    "Against Malaria Foundation",
+    "AMF",
+    "GiveWell",
+    "GiveDirectly Africa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Feed the Children",
+   "aliases": [
+    "Feeding America",
+    "Trussell Trust"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shelter",
+   "tier": 3
+  },
+  {
+   "answer": "Crisis",
+   "tier": 3
+  },
+  {
+   "answer": "Homeless Australia",
+   "tier": 3
+  },
+  {
+   "answer": "Big Issue",
+   "tier": 3
+  },
+  {
+   "answer": "Orange Sky",
+   "tier": 3,
+   "aliases": [
+    "Orange Sky Laundry"
+   ]
+  },
+  {
+   "answer": "Vinnies CEO Sleepout",
+   "tier": 3
+  },
+  {
+   "answer": "Launch Housing",
+   "tier": 3
+  },
+  {
+   "answer": "Alzheimer's Society",
+   "aliases": [
+    "Dementia Australia",
+    "Alzheimer's Association",
+    "Alzheimers Australia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Diabetes Australia",
+   "aliases": [
+    "Diabetes UK",
+    "JDRF",
+    "Breakthrough T1D"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cystic Fibrosis",
+   "aliases": [
+    "Cystic Fibrosis Australia",
+    "65 Roses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Macmillan",
+   "aliases": [
+    "Macmillan Cancer Support",
+    "Marie Curie",
+    "Sue Ryder"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mind",
+   "tier": 3
+  },
+  {
+   "answer": "Samaritans",
+   "tier": 3
+  },
+  {
+   "answer": "NSPCC",
+   "tier": 3
+  },
+  {
+   "answer": "Childline",
+   "tier": 3
+  },
+  {
+   "answer": "Mencap",
+   "tier": 3
+  },
+  {
+   "answer": "Help for Heroes",
+   "tier": 3
+  },
+  {
+   "answer": "Royal British Legion",
+   "tier": 3
+  },
+  {
+   "answer": "Poppy Appeal",
+   "tier": 3
+  },
+  {
+   "answer": "Age UK",
+   "tier": 3,
+   "aliases": [
+    "Age Concern"
+   ]
+  },
+  {
+   "answer": "United Way",
+   "tier": 3
+  },
+  {
+   "answer": "Goodwill",
+   "tier": 3,
+   "aliases": [
+    "Goodwill Industries"
+   ]
+  },
+  {
+   "answer": "Feeding Australia",
+   "tier": 3
+  },
+  {
+   "answer": "Second Bite",
+   "tier": 3
+  },
+  {
+   "answer": "Live Aid",
+   "aliases": [
+    "Band Aid",
+    "USA for Africa",
+    "Farm Aid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Make Poverty History",
+   "aliases": [
+    "Global Citizen",
+    "ONE",
+    "ONE Campaign"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Australian Volunteers",
+   "aliases": [
+    "Volunteers",
+    "Meals on Wheels",
+    "Meals On Wheels Australia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Camp Quality",
+   "tier": 3
+  },
+  {
+   "answer": "Redkite",
+   "tier": 3
+  },
+  {
+   "answer": "Canteen",
+   "tier": 3
+  },
+  {
+   "answer": "Ronald McDonald Family Room",
+   "tier": 3
+  },
+  {
+   "answer": "Sony Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Very Special Kids",
+   "tier": 3
+  },
+  {
+   "answer": "Bear Cottage",
+   "tier": 3
+  },
+  {
+   "answer": "Cure Kids",
+   "tier": 3
+  },
+  {
+   "answer": "Starship Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Plunket",
+   "tier": 3
+  },
+  {
+   "answer": "St John",
+   "tier": 3,
+   "aliases": [
+    "St John Ambulance",
+    "St Johns Ambulance"
+   ]
+  },
+  {
+   "answer": "Doctors for the Environment",
+   "tier": 3
+  },
+  {
+   "answer": "Australian Marine Conservation Society",
+   "tier": 3
+  },
+  {
+   "answer": "AMCS",
+   "tier": 3
+  },
+  {
+   "answer": "Taronga Conservation Society",
+   "tier": 3
+  },
+  {
+   "answer": "Australian Wildlife Conservancy",
+   "tier": 3
+  },
+  {
+   "answer": "WIRES",
+   "tier": 3
+  },
+  {
+   "answer": "Wildlife Victoria",
+   "tier": 3
+  },
+  {
+   "answer": "Opportunity International",
+   "tier": 3
+  },
+  {
+   "answer": "Tearfund",
+   "tier": 3
+  },
+  {
+   "answer": "Caritas",
+   "tier": 3,
+   "aliases": [
+    "Caritas Australia"
+   ]
+  },
+  {
+   "answer": "Christian Aid",
+   "tier": 3
+  },
+  {
+   "answer": "CAFOD",
+   "tier": 3
+  },
+  {
+   "answer": "Samaritan's Purse",
+   "tier": 3
+  },
+  {
+   "answer": "Operation Christmas Child",
+   "tier": 3
+  },
+  {
+   "answer": "Baptist World Aid",
+   "tier": 3
+  },
+  {
+   "answer": "ADRA",
+   "tier": 3
+  },
+  {
+   "answer": "Anglican Overseas Aid",
+   "tier": 3
+  },
+  {
+   "answer": "Act for Peace",
+   "tier": 3
+  },
+  {
+   "answer": "Wellcome Trust",
+   "tier": 3,
+   "aliases": [
+    "Wellcome"
+   ]
+  },
+  {
+   "answer": "Rockefeller Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Ford Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Open Society Foundations",
+   "tier": 3,
+   "aliases": [
+    "Open Society"
+   ]
+  },
+  {
+   "answer": "Carnegie",
+   "tier": 3,
+   "aliases": [
+    "Carnegie Foundation"
+   ]
+  },
+  {
+   "answer": "Nuffield",
+   "tier": 3,
+   "aliases": [
+    "Nuffield Foundation"
+   ]
+  },
+  {
+   "answer": "Paul Ramsay Foundation",
+   "tier": 3,
+   "aliases": [
+    "Ramsay Foundation"
+   ]
+  },
+  {
+   "answer": "Ian Potter Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Myer Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Mother Teresa's Missionaries of Charity",
+   "aliases": [
+    "Missionaries of Charity"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Prostate Cancer Foundation",
+   "aliases": [
+    "PCFA",
+    "Prostate Cancer UK"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "R U OK",
+   "aliases": [
+    "R U OK Day",
+    "Are You OK",
+    "Are You OK Day"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stroke Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Kidney Health Australia",
+   "tier": 3
+  },
+  {
+   "answer": "Asthma Australia",
+   "tier": 3
+  },
+  {
+   "answer": "Arthritis Australia",
+   "tier": 3
+  },
+  {
+   "answer": "MS Australia",
+   "tier": 3
+  },
+  {
+   "answer": "MS Society",
+   "tier": 3
+  },
+  {
+   "answer": "Multiple Sclerosis Society",
+   "tier": 3
+  },
+  {
+   "answer": "Epilepsy Action",
+   "tier": 3
+  },
+  {
+   "answer": "Vision Australia",
+   "tier": 3
+  },
+  {
+   "answer": "Royal Institute for Deaf and Blind Children",
+   "tier": 3
+  },
+  {
+   "answer": "RIDBC",
+   "tier": 3
+  },
+  {
+   "answer": "Hear for You",
+   "tier": 3
+  },
+  {
+   "answer": "Down Syndrome Australia",
+   "tier": 3
+  },
+  {
+   "answer": "Autism Awareness",
+   "tier": 3,
+   "aliases": [
+    "Autism Spectrum Australia"
+   ]
+  },
+  {
+   "answer": "Aspect",
+   "tier": 3
+  },
+  {
+   "answer": "Autism Speaks",
+   "tier": 3
+  },
+  {
+   "answer": "Cerebral Palsy Alliance",
+   "tier": 3
+  },
+  {
+   "answer": "Scope",
+   "tier": 3
+  },
+  {
+   "answer": "Life Without Barriers",
+   "tier": 3
+  },
+  {
+   "answer": "Endeavour Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Lifestart",
+   "tier": 3
+  },
+  {
+   "answer": "Clinton Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Obama Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Prince's Trust",
+   "tier": 3
+  },
+  {
+   "answer": "King's Trust",
+   "tier": 3
+  },
+  {
+   "answer": "Diana Award",
+   "tier": 3
+  },
+  {
+   "answer": "Prince's Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Earthshot",
+   "tier": 3,
+   "aliases": [
+    "Earthshot Prize"
+   ]
+  },
+  {
+   "answer": "Indigenous Literacy Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Clontarf Foundation",
+   "tier": 3,
+   "aliases": [
+    "Clontarf"
+   ]
+  },
+  {
+   "answer": "Australian Indigenous Education Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "AIEF",
+   "tier": 3
+  },
+  {
+   "answer": "Reconciliation Australia",
+   "tier": 3
+  },
+  {
+   "answer": "Indigenous Marathon Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Bowel Cancer Australia",
+   "tier": 3
+  },
+  {
+   "answer": "Melanoma Institute",
+   "tier": 3
+  },
+  {
+   "answer": "Ovarian Cancer Australia",
+   "tier": 3
+  },
+  {
+   "answer": "Brain Cancer Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Mark Hughes Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Children's Cancer Institute",
+   "tier": 3
+  },
+  {
+   "answer": "Kids Cancer Project",
+   "tier": 3
+  },
+  {
+   "answer": "Fistula Foundation",
+   "aliases": [
+    "Hamlin Fistula",
+    "Catherine Hamlin Fistula Foundation",
+    "Hamlin Fistula Ethiopia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Smile Train",
+   "aliases": [
+    "Operation Smile",
+    "Interplast",
+    "Mercy Ships"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Room to Read",
+   "tier": 3
+  },
+  {
+   "answer": "Pratham",
+   "tier": 3
+  },
+  {
+   "answer": "BRAC",
+   "tier": 3
+  },
+  {
+   "answer": "Grameen",
+   "tier": 3,
+   "aliases": [
+    "Grameen Bank",
+    "Grameen Foundation"
+   ]
+  },
+  {
+   "answer": "Wikileaks Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Electronic Frontier Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "EFF",
+   "tier": 3
+  },
+  {
+   "answer": "Mozilla Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Internet Archive",
+   "tier": 3
+  },
+  {
+   "answer": "Free Software Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "The Ocean Cleanup",
+   "tier": 3
+  },
+  {
+   "answer": "Surfrider",
+   "tier": 3,
+   "aliases": [
+    "Surfrider Foundation"
+   ]
+  },
+  {
+   "answer": "Tangaroa Blue",
+   "tier": 3
+  },
+  {
+   "answer": "Take 3",
+   "tier": 3,
+   "aliases": [
+    "Take 3 for the Sea"
+   ]
+  },
+  {
+   "answer": "Seabin",
+   "tier": 3
+  },
+  {
+   "answer": "4ocean",
+   "tier": 3
+  },
+  {
+   "answer": "Polio Plus",
+   "tier": 3,
+   "aliases": [
+    "End Polio"
+   ]
+  },
+  {
+   "answer": "Global Fund",
+   "tier": 3
+  },
+  {
+   "answer": "Gavi",
+   "tier": 3,
+   "aliases": [
+    "Gavi the Vaccine Alliance"
+   ]
+  },
+  {
+   "answer": "CEPI",
+   "tier": 3
+  },
+  {
+   "answer": "Kidney Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Steve Waugh Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Shane Warne Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Johnny Warren Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Love Your Sister",
+   "tier": 3
+  },
+  {
+   "answer": "Sam's Army",
+   "tier": 3
+  },
+  {
+   "answer": "Aussie Helpers",
+   "tier": 3
+  },
+  {
+   "answer": "Rural Aid",
+   "tier": 3
+  },
+  {
+   "answer": "Buy a Bale",
+   "tier": 3
+  },
+  {
+   "answer": "Drought Angels",
+   "tier": 3,
+   "aliases": [
+    "Farm Angels"
+   ]
+  },
+  {
+   "answer": "Need for Feed",
+   "tier": 3
+  },
+  {
+   "answer": "Thankyou",
+   "tier": 3,
+   "aliases": [
+    "Thankyou Group"
+   ]
+  },
+  {
+   "answer": "Who Gives a Crap",
+   "tier": 3
+  },
+  {
+   "answer": "Eat My Lunch",
+   "tier": 3
+  },
+  {
+   "answer": "Hello Sunday",
+   "tier": 3
+  },
+  {
+   "answer": "Hope Street",
+   "tier": 3
+  },
+  {
+   "answer": "Coram",
+   "aliases": [
+    "Foundling Hospital",
+    "Coram's Fields"
+   ],
+   "tier": 6,
+   "lore": "Founded in 1739 by sea captain Thomas Coram for London's abandoned babies; Handel gave concerts to fund it. Still working today."
+  },
+  {
+   "answer": "Royal Humane Society",
+   "aliases": [
+    "Humane Society of London"
+   ],
+   "tier": 6,
+   "lore": "Founded in 1774 to revive the \"apparently drowned\". It handed out medals for rescues at sea and bought resuscitation kits for the Thames."
+  },
+  {
+   "answer": "St Jude",
+   "tier": 3,
+   "aliases": [
+    "St Jude Children's Research Hospital",
+    "St Jude's"
+   ]
+  },
+  {
+   "answer": "Shriners",
+   "tier": 3,
+   "aliases": [
+    "Shriners Hospitals for Children"
+   ]
+  },
+  {
+   "answer": "March of Dimes",
+   "tier": 3
+  },
+  {
+   "answer": "Muscular Dystrophy Association",
+   "tier": 3,
+   "aliases": [
+    "MDA",
+    "Jerry Lewis Telethon"
+   ]
+  },
+  {
+   "answer": "Special Olympics",
+   "tier": 3
+  },
+  {
+   "answer": "Paralympics Australia",
+   "tier": 3
+  },
+  {
+   "answer": "Wounded Warrior Project",
+   "tier": 3
+  },
+  {
+   "answer": "Tunnel to Towers",
+   "tier": 3
+  },
+  {
+   "answer": "Toys for Tots",
+   "tier": 3
+  },
+  {
+   "answer": "Big Brothers Big Sisters",
+   "tier": 3
+  },
+  {
+   "answer": "Boys and Girls Club",
+   "tier": 3,
+   "aliases": [
+    "Boys & Girls Clubs of America"
+   ]
+  },
+  {
+   "answer": "Habitat ReStore",
+   "tier": 3,
+   "aliases": [
+    "ReStore"
+   ]
+  },
+  {
+   "answer": "Direct Relief",
+   "tier": 3
+  },
+  {
+   "answer": "Americares",
+   "tier": 3
+  },
+  {
+   "answer": "International Rescue Committee",
+   "tier": 3,
+   "aliases": [
+    "IRC"
+   ]
+  },
+  {
+   "answer": "Mercy Corps",
+   "tier": 3
+  },
+  {
+   "answer": "Islamic Relief",
+   "tier": 3,
+   "aliases": [
+    "Islamic Relief Worldwide"
+   ]
+  },
+  {
+   "answer": "Human Appeal",
+   "tier": 3
+  },
+  {
+   "answer": "Muslim Aid",
+   "tier": 3
+  },
+  {
+   "answer": "Penny Appeal",
+   "tier": 3
+  },
+  {
+   "answer": "World Jewish Relief",
+   "tier": 3
+  },
+  {
+   "answer": "American Jewish Joint Distribution Committee",
+   "tier": 3,
+   "aliases": [
+    "JDC"
+   ]
+  },
+  {
+   "answer": "Hillel",
+   "tier": 3
+  },
+  {
+   "answer": "Jewish Care",
+   "tier": 3
+  },
+  {
+   "answer": "Khalsa Aid",
+   "tier": 3
+  },
+  {
+   "answer": "Sewa International",
+   "tier": 3
+  },
+  {
+   "answer": "Akshaya Patra",
+   "tier": 3
+  },
+  {
+   "answer": "Smile Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "CRY",
+   "tier": 3,
+   "aliases": [
+    "Child Rights and You"
+   ]
+  },
+  {
+   "answer": "HelpAge",
+   "tier": 3,
+   "aliases": [
+    "HelpAge International"
+   ]
+  },
+  {
+   "answer": "Age Concern NZ",
+   "tier": 3
+  },
+  {
+   "answer": "Heifer International",
+   "tier": 3,
+   "aliases": [
+    "Heifer"
+   ]
+  },
+  {
+   "answer": "ActionAid",
+   "tier": 3
+  },
+  {
+   "answer": "Concern Worldwide",
+   "tier": 3,
+   "aliases": [
+    "Concern"
+   ]
+  },
+  {
+   "answer": "Trócaire",
+   "tier": 3
+  },
+  {
+   "answer": "GOAL",
+   "tier": 3
+  },
+  {
+   "answer": "Sightsavers",
+   "tier": 3
+  },
+  {
+   "answer": "Leprosy Mission",
+   "tier": 3
+  },
+  {
+   "answer": "Water.org",
+   "tier": 3
+  },
+  {
+   "answer": "Tearfund UK",
+   "tier": 3
+  },
+  {
+   "answer": "World Relief",
+   "tier": 3
+  },
+  {
+   "answer": "Food for the Hungry",
+   "tier": 3
+  },
+  {
+   "answer": "Children International",
+   "tier": 3
+  },
+  {
+   "answer": "ChildFund",
+   "tier": 3,
+   "aliases": [
+    "ChildFund Australia",
+    "Christian Children's Fund"
+   ]
+  },
+  {
+   "answer": "SOS Children's Villages",
+   "tier": 3,
+   "aliases": [
+    "SOS Kinderdorf"
+   ]
+  },
+  {
+   "answer": "Hope and Homes for Children",
+   "tier": 3
+  },
+  {
+   "answer": "Lumos",
+   "tier": 3
+  },
+  {
+   "answer": "War Child",
+   "tier": 3
+  },
+  {
+   "answer": "Girl Effect",
+   "tier": 3
+  },
+  {
+   "answer": "Camfed",
+   "tier": 3
+  },
+  {
+   "answer": "Malala Fund",
+   "tier": 3
+  },
+  {
+   "answer": "Breast Cancer Now",
+   "tier": 3
+  },
+  {
+   "answer": "Teenage Cancer Trust",
+   "tier": 3
+  },
+  {
+   "answer": "Children with Cancer UK",
+   "tier": 3
+  },
+  {
+   "answer": "Great Ormond Street Hospital Charity",
+   "tier": 3,
+   "aliases": [
+    "GOSH Charity",
+    "Great Ormond Street"
+   ]
+  },
+  {
+   "answer": "Sick Kids Foundation",
+   "tier": 3,
+   "aliases": [
+    "SickKids"
+   ]
+  },
+  {
+   "answer": "Starship",
+   "tier": 3
+  },
+  {
+   "answer": "Sydney Children's Hospitals Foundation",
+   "tier": 3,
+   "aliases": [
+    "Gold Telethon"
+   ]
+  },
+  {
+   "answer": "Royal Children's Hospital Good Friday Appeal",
+   "tier": 3,
+   "aliases": [
+    "Good Friday Appeal"
+   ]
+  },
+  {
+   "answer": "Telethon",
+   "tier": 3,
+   "aliases": [
+    "Channel 7 Telethon"
+   ]
+  },
+  {
+   "answer": "Humpty Dumpty Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Kids Cancer Care",
+   "tier": 3
+  },
+  {
+   "answer": "Leukaemia Foundation's World's Greatest Shave",
+   "tier": 3,
+   "aliases": [
+    "World's Greatest Shave",
+    "Greatest Shave"
+   ]
+  },
+  {
+   "answer": "Relay for Life",
+   "tier": 3
+  },
+  {
+   "answer": "Daffodil Day",
+   "tier": 3
+  },
+  {
+   "answer": "Pink Ribbon Day",
+   "tier": 3
+  },
+  {
+   "answer": "Biggest Morning Tea",
+   "tier": 3,
+   "aliases": [
+    "Australia's Biggest Morning Tea"
+   ]
+  },
+  {
+   "answer": "Jeans for Genes",
+   "tier": 3,
+   "aliases": [
+    "Jeans for Genes Day",
+    "Children's Medical Research Institute"
+   ]
+  },
+  {
+   "answer": "Dry July",
+   "tier": 3
+  },
+  {
+   "answer": "Ocsober",
+   "tier": 3,
+   "aliases": [
+    "Hello Sunday Morning"
+   ]
+  },
+  {
+   "answer": "FebFast",
+   "tier": 3
+  },
+  {
+   "answer": "Steptember",
+   "tier": 3
+  },
+  {
+   "answer": "Ride to Conquer Cancer",
+   "tier": 3
+  },
+  {
+   "answer": "Mother's Day Classic",
+   "tier": 3
+  },
+  {
+   "answer": "Big Freeze",
+   "tier": 3,
+   "aliases": [
+    "FightMND"
+   ]
+  },
+  {
+   "answer": "MND Association",
+   "tier": 3,
+   "aliases": [
+    "MND Australia"
+   ]
+  },
+  {
+   "answer": "Parkinson's UK",
+   "tier": 3,
+   "aliases": [
+    "Parkinson's Australia",
+    "Michael J Fox Foundation"
+   ]
+  },
+  {
+   "answer": "Brain Tumour Charity",
+   "tier": 3
+  },
+  {
+   "answer": "British Lung Foundation",
+   "tier": 3,
+   "aliases": [
+    "Asthma + Lung UK"
+   ]
+  },
+  {
+   "answer": "Lung Foundation Australia",
+   "tier": 3
+  },
+  {
+   "answer": "Heart Research UK",
+   "tier": 3
+  },
+  {
+   "answer": "Heart Research Australia",
+   "tier": 3
+  },
+  {
+   "answer": "Kidney Research UK",
+   "tier": 3
+  },
+  {
+   "answer": "National Kidney Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Diabetes Victoria",
+   "tier": 3
+  },
+  {
+   "answer": "SANE",
+   "tier": 3,
+   "aliases": [
+    "SANE Australia"
+   ]
+  },
+  {
+   "answer": "Orygen",
+   "tier": 3
+  },
+  {
+   "answer": "Batyr",
+   "tier": 3
+  },
+  {
+   "answer": "ReachOut",
+   "tier": 3
+  },
+  {
+   "answer": "Gidget Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "PANDA",
+   "tier": 3
+  },
+  {
+   "answer": "Butterfly Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Black Dog Ride",
+   "tier": 3
+  },
+  {
+   "answer": "Men's Shed",
+   "tier": 3,
+   "aliases": [
+    "Men's Sheds",
+    "Australian Men's Shed Association"
+   ]
+  },
+  {
+   "answer": "Soldier On",
+   "tier": 3
+  },
+  {
+   "answer": "Mates4Mates",
+   "tier": 3
+  },
+  {
+   "answer": "Legacy Badge Day",
+   "tier": 3
+  },
+  {
+   "answer": "Poppy Day",
+   "tier": 3
+  },
+  {
+   "answer": "Help for Heroes UK",
+   "tier": 3
+  },
+  {
+   "answer": "SSAFA",
+   "tier": 3
+  },
+  {
+   "answer": "Combat Stress",
+   "tier": 3
+  },
+  {
+   "answer": "Invictus Games Foundation",
+   "tier": 3,
+   "aliases": [
+    "Invictus Games"
+   ]
+  },
+  {
+   "answer": "FareShare",
+   "tier": 3
+  },
+  {
+   "answer": "Feeding Britain",
+   "tier": 3
+  },
+  {
+   "answer": "City Harvest",
+   "tier": 3
+  },
+  {
+   "answer": "Food Lifeline",
+   "tier": 3
+  },
+  {
+   "answer": "Second Harvest",
+   "tier": 3
+  },
+  {
+   "answer": "Food for Life",
+   "tier": 3
+  },
+  {
+   "answer": "Hare Krishna Food for Life",
+   "tier": 3
+  },
+  {
+   "answer": "Salvation Army Christmas Appeal",
+   "tier": 3
+  },
+  {
+   "answer": "Vinnies Winter Appeal",
+   "tier": 3
+  },
+  {
+   "answer": "Wesley Mission Christmas",
+   "tier": 3
+  },
+  {
+   "answer": "Exodus Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Rough Edges",
+   "tier": 3
+  },
+  {
+   "answer": "St Mungo's",
+   "tier": 3
+  },
+  {
+   "answer": "Centrepoint",
+   "tier": 3
+  },
+  {
+   "answer": "Depaul",
+   "tier": 3
+  },
+  {
+   "answer": "Simon Community",
+   "tier": 3
+  },
+  {
+   "answer": "Focus Ireland",
+   "tier": 3
+  },
+  {
+   "answer": "Coalition for the Homeless",
+   "tier": 3
+  },
+  {
+   "answer": "Covenant House",
+   "tier": 3
+  },
+  {
+   "answer": "Youth Off The Streets",
+   "tier": 3,
+   "aliases": [
+    "Father Chris Riley"
+   ]
+  },
+  {
+   "answer": "Kids Under Cover",
+   "tier": 3
+  },
+  {
+   "answer": "Hutt Street Centre",
+   "tier": 3
+  },
+  {
+   "answer": "Sacred Heart Mission",
+   "tier": 3
+  },
+  {
+   "answer": "Ozanam House",
+   "tier": 3
+  },
+  {
+   "answer": "Dogs' Refuge Home",
+   "tier": 3
+  },
+  {
+   "answer": "Canine Companions",
+   "tier": 3
+  },
+  {
+   "answer": "Assistance Dogs Australia",
+   "tier": 3
+  },
+  {
+   "answer": "Hearing Dogs for Deaf People",
+   "tier": 3
+  },
+  {
+   "answer": "Blue Cross",
+   "tier": 3
+  },
+  {
+   "answer": "PDSA",
+   "tier": 3
+  },
+  {
+   "answer": "RSPB",
+   "tier": 3,
+   "aliases": [
+    "Royal Society for the Protection of Birds"
+   ]
+  },
+  {
+   "answer": "Wildlife Trusts",
+   "tier": 3
+  },
+  {
+   "answer": "National Trust",
+   "tier": 3
+  },
+  {
+   "answer": "National Trust Australia",
+   "tier": 3
+  },
+  {
+   "answer": "English Heritage",
+   "tier": 3
+  },
+  {
+   "answer": "Woodland Trust",
+   "tier": 3
+  },
+  {
+   "answer": "Born Free",
+   "tier": 3,
+   "aliases": [
+    "Born Free Foundation"
+   ]
+  },
+  {
+   "answer": "IFAW",
+   "tier": 3,
+   "aliases": [
+    "International Fund for Animal Welfare"
+   ]
+  },
+  {
+   "answer": "WSPA",
+   "tier": 3,
+   "aliases": [
+    "World Animal Protection"
+   ]
+  },
+  {
+   "answer": "Four Paws",
+   "tier": 3
+  },
+  {
+   "answer": "Humane Society International",
+   "tier": 3
+  },
+  {
+   "answer": "Best Friends Animal Society",
+   "tier": 3
+  },
+  {
+   "answer": "Petsmart Charities",
+   "tier": 3
+  },
+  {
+   "answer": "Jane Goodall Institute",
+   "tier": 3
+  },
+  {
+   "answer": "Dian Fossey Gorilla Fund",
+   "tier": 3
+  },
+  {
+   "answer": "Orangutan Foundation",
+   "tier": 3,
+   "aliases": [
+    "Borneo Orangutan Survival"
+   ]
+  },
+  {
+   "answer": "Save the Elephants",
+   "tier": 3
+  },
+  {
+   "answer": "David Sheldrick Wildlife Trust",
+   "tier": 3,
+   "aliases": [
+    "Sheldrick Trust"
+   ]
+  },
+  {
+   "answer": "Wildlife Conservation Society",
+   "tier": 3,
+   "aliases": [
+    "WCS"
+   ]
+  },
+  {
+   "answer": "Conservation International",
+   "tier": 3
+  },
+  {
+   "answer": "The Nature Conservancy",
+   "tier": 3
+  },
+  {
+   "answer": "Sierra Club",
+   "tier": 3
+  },
+  {
+   "answer": "Rainforest Alliance",
+   "tier": 3
+  },
+  {
+   "answer": "Rainforest Trust",
+   "tier": 3
+  },
+  {
+   "answer": "Friends of the Earth",
+   "tier": 3
+  },
+  {
+   "answer": "350.org",
+   "tier": 3,
+   "aliases": [
+    "350"
+   ]
+  },
+  {
+   "answer": "Earthjustice",
+   "tier": 3
+  },
+  {
+   "answer": "Environmental Defense Fund",
+   "tier": 3,
+   "aliases": [
+    "EDF"
+   ]
+  },
+  {
+   "answer": "Ocean Conservancy",
+   "tier": 3
+  },
+  {
+   "answer": "Oceana",
+   "tier": 3
+  },
+  {
+   "answer": "Marine Conservation Society",
+   "tier": 3
+  },
+  {
+   "answer": "Great Barrier Reef Foundation",
+   "tier": 3,
+   "aliases": [
+    "Reef Foundation"
+   ]
+  },
+  {
+   "answer": "Australian Koala Foundation",
+   "tier": 3,
+   "aliases": [
+    "Koala Foundation"
+   ]
+  },
+  {
+   "answer": "Koala Hospital",
+   "tier": 3,
+   "aliases": [
+    "Port Macquarie Koala Hospital"
+   ]
+  },
+  {
+   "answer": "Australia Zoo Wildlife Warriors",
+   "tier": 3,
+   "aliases": [
+    "Wildlife Warriors"
+   ]
+  },
+  {
+   "answer": "Steve Irwin Wildlife Warriors",
+   "tier": 3
+  },
+  {
+   "answer": "Bob Brown Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Greening Australia",
+   "tier": 3
+  },
+  {
+   "answer": "Planet Ark",
+   "tier": 3
+  },
+  {
+   "answer": "Trees for Life",
+   "tier": 3
+  },
+  {
+   "answer": "Conservation Volunteers Australia",
+   "tier": 3
+  },
+  {
+   "answer": "Australian Wildlife Society",
+   "tier": 3
+  },
+  {
+   "answer": "Bat Conservation International",
+   "tier": 3
+  },
+  {
+   "answer": "Partners in Health",
+   "tier": 3,
+   "aliases": [
+    "PIH"
+   ]
+  },
+  {
+   "answer": "Sight For All",
+   "tier": 3
+  },
+  {
+   "answer": "Orbis",
+   "tier": 3,
+   "aliases": [
+    "Orbis International"
+   ]
+  },
+  {
+   "answer": "Lions Eye Institute",
+   "tier": 3
+  },
+  {
+   "answer": "Seva",
+   "tier": 3,
+   "aliases": [
+    "Seva Foundation"
+   ]
+  },
+  {
+   "answer": "CBM",
+   "tier": 3,
+   "aliases": [
+    "Christian Blind Mission"
+   ]
+  },
+  {
+   "answer": "Carter Center",
+   "tier": 3
+  },
+  {
+   "answer": "Elton John AIDS Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Terrence Higgins Trust",
+   "tier": 3
+  },
+  {
+   "answer": "amfAR",
+   "tier": 3
+  },
+  {
+   "answer": "Bobby Moore Fund",
+   "tier": 3
+  },
+  {
+   "answer": "Smith Family Learning for Life",
+   "tier": 3
+  },
+  {
+   "answer": "Alannah & Madeline Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Dolly's Dream",
+   "tier": 3
+  },
+  {
+   "answer": "Beyond 13",
+   "tier": 3,
+   "aliases": [
+    "Raise Foundation"
+   ]
+  },
+  {
+   "answer": "Life Education",
+   "tier": 3,
+   "aliases": [
+    "Healthy Harold",
+    "Life Education Australia"
+   ]
+  },
+  {
+   "answer": "Books in Homes",
+   "tier": 3
+  },
+  {
+   "answer": "Dymocks Children's Charities",
+   "tier": 3
+  },
+  {
+   "answer": "Story Dogs",
+   "tier": 3
+  },
+  {
+   "answer": "Big Picture",
+   "tier": 3
+  },
+  {
+   "answer": "Action for Children",
+   "tier": 3
+  },
+  {
+   "answer": "Children's Society",
+   "tier": 3
+  },
+  {
+   "answer": "Kids Company",
+   "tier": 3
+  },
+  {
+   "answer": "Place2Be",
+   "tier": 3
+  },
+  {
+   "answer": "YoungMinds",
+   "tier": 3
+  },
+  {
+   "answer": "National Children's Home",
+   "tier": 3
+  },
+  {
+   "answer": "Kinship Carers",
+   "tier": 3
+  },
+  {
+   "answer": "Berry Street",
+   "tier": 3
+  },
+  {
+   "answer": "MacKillop Family Services",
+   "tier": 3,
+   "aliases": [
+    "MacKillop"
+   ]
+  },
+  {
+   "answer": "Anglicare Victoria",
+   "tier": 3
+  },
+  {
+   "answer": "Apex",
+   "tier": 3,
+   "aliases": [
+    "Apex Club",
+    "Apex Australia"
+   ]
+  },
+  {
+   "answer": "Zonta",
+   "tier": 3,
+   "aliases": [
+    "Zonta International"
+   ]
+  },
+  {
+   "answer": "Soroptimist",
+   "tier": 3,
+   "aliases": [
+    "Soroptimist International"
+   ]
+  },
+  {
+   "answer": "Quota",
+   "tier": 3
+  },
+  {
+   "answer": "Country Women's Association",
+   "tier": 3,
+   "aliases": [
+    "CWA"
+   ]
+  },
+  {
+   "answer": "Freemasons",
+   "tier": 3,
+   "aliases": [
+    "Masonic Charities"
+   ]
+  },
+  {
+   "answer": "Knights of Columbus",
+   "tier": 3
+  },
+  {
+   "answer": "Elks",
+   "tier": 3,
+   "aliases": [
+    "Elks Lodge"
+   ]
+  },
+  {
+   "answer": "Round Table",
+   "tier": 3
+  },
+  {
+   "answer": "Jaycees",
+   "tier": 3,
+   "aliases": [
+    "JCI"
+   ]
+  },
+  {
+   "answer": "Inner Wheel",
+   "tier": 3
+  },
+  {
+   "answer": "Ladies' Auxiliary",
+   "tier": 3
+  },
+  {
+   "answer": "Red Hat Society",
+   "tier": 3
+  },
+  {
+   "answer": "Probus",
+   "tier": 3
+  },
+  {
+   "answer": "Chan Zuckerberg Initiative",
+   "tier": 3,
+   "aliases": [
+    "CZI"
+   ]
+  },
+  {
+   "answer": "Bezos Earth Fund",
+   "tier": 3
+  },
+  {
+   "answer": "Bloomberg Philanthropies",
+   "tier": 3
+  },
+  {
+   "answer": "Michael and Susan Dell Foundation",
+   "tier": 3,
+   "aliases": [
+    "Dell Foundation"
+   ]
+  },
+  {
+   "answer": "Howard Hughes Medical Institute",
+   "tier": 3,
+   "aliases": [
+    "HHMI"
+   ]
+  },
+  {
+   "answer": "Hewlett Foundation",
+   "tier": 3,
+   "aliases": [
+    "William and Flora Hewlett Foundation"
+   ]
+  },
+  {
+   "answer": "MacArthur Foundation",
+   "tier": 3,
+   "aliases": [
+    "MacArthur"
+   ]
+  },
+  {
+   "answer": "Packard Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Mellon Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Kellogg Foundation",
+   "tier": 3,
+   "aliases": [
+    "W K Kellogg Foundation"
+   ]
+  },
+  {
+   "answer": "Walton Family Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Lilly Endowment",
+   "tier": 3
+  },
+  {
+   "answer": "Robert Wood Johnson Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Clinton Global Initiative",
+   "tier": 3
+  },
+  {
+   "answer": "Minderoo",
+   "tier": 3,
+   "aliases": [
+    "Minderoo Foundation"
+   ]
+  },
+  {
+   "answer": "Forrest Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Pratt Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Lowy Institute",
+   "tier": 3,
+   "aliases": [
+    "Lowy Foundation"
+   ]
+  },
+  {
+   "answer": "Tim Fairfax Family Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Vincent Fairfax Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Sidney Myer Fund",
+   "tier": 3
+  },
+  {
+   "answer": "Snow Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Atlassian Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Canva Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Google.org",
+   "tier": 3
+  },
+  {
+   "answer": "Salesforce Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Open Philanthropy",
+   "tier": 3
+  },
+  {
+   "answer": "Gatsby Foundation",
+   "tier": 3,
+   "aliases": [
+    "Gatsby Charitable Foundation"
+   ]
+  },
+  {
+   "answer": "Garfield Weston Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Leverhulme Trust",
+   "tier": 3
+  },
+  {
+   "answer": "Joseph Rowntree Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Esmée Fairbairn",
+   "tier": 3,
+   "aliases": [
+    "Esmee Fairbairn Foundation"
+   ]
+  },
+  {
+   "answer": "Paul Hamlyn Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Aga Khan Foundation",
+   "tier": 3,
+   "aliases": [
+    "Aga Khan Development Network"
+   ]
+  },
+  {
+   "answer": "Tata Trusts",
+   "tier": 3,
+   "aliases": [
+    "Tata Trust"
+   ]
+  },
+  {
+   "answer": "Azim Premji Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Infosys Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Novo Nordisk Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Bosch Foundation",
+   "tier": 3,
+   "aliases": [
+    "Robert Bosch Stiftung"
+   ]
+  },
+  {
+   "answer": "Bertelsmann Stiftung",
+   "tier": 3
+  },
+  {
+   "answer": "Fondation de France",
+   "tier": 3
+  },
+  {
+   "answer": "Nippon Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Li Ka Shing Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Jack Ma Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Mo Ibrahim Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Tony Elumelu Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Dangote Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Mastercard Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Ikea Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Laudes Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Children's Investment Fund Foundation",
+   "tier": 3,
+   "aliases": [
+    "CIFF"
+   ]
+  },
+  {
+   "answer": "Skoll Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Omidyar Network",
+   "tier": 3
+  },
+  {
+   "answer": "Rockefeller Brothers Fund",
+   "tier": 3
+  },
+  {
+   "answer": "Kresge Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Effective Altruism",
+   "tier": 3,
+   "aliases": [
+    "Giving What We Can"
+   ]
+  },
+  {
+   "answer": "Malaria Consortium",
+   "tier": 3
+  },
+  {
+   "answer": "Helen Keller International",
+   "tier": 3,
+   "aliases": [
+    "Helen Keller Intl"
+   ]
+  },
+  {
+   "answer": "New Incentives",
+   "tier": 3
+  },
+  {
+   "answer": "Deworm the World",
+   "tier": 3,
+   "aliases": [
+    "Evidence Action"
+   ]
+  },
+  {
+   "answer": "Schistosomiasis Control Initiative",
+   "tier": 3,
+   "aliases": [
+    "SCI Foundation",
+    "Unlimit Health"
+   ]
+  },
+  {
+   "answer": "Nothing But Nets",
+   "tier": 3
+  },
+  {
+   "answer": "Malaria No More",
+   "tier": 3
+  },
+  {
+   "answer": "One Acre Fund",
+   "tier": 3
+  },
+  {
+   "answer": "Village Enterprise",
+   "tier": 3
+  },
+  {
+   "answer": "Living Goods",
+   "tier": 3
+  },
+  {
+   "answer": "Last Mile Health",
+   "tier": 3
+  },
+  {
+   "answer": "Possible Health",
+   "tier": 3
+  },
+  {
+   "answer": "Watsi",
+   "tier": 3
+  },
+  {
+   "answer": "Zipline",
+   "tier": 3
+  },
+  {
+   "answer": "StrongMinds",
+   "tier": 3
+  },
+  {
+   "answer": "Project Healthy Children",
+   "tier": 3
+  },
+  {
+   "answer": "Iodine Global Network",
+   "tier": 3
+  },
+  {
+   "answer": "GAIN",
+   "tier": 3,
+   "aliases": [
+    "Global Alliance for Improved Nutrition"
+   ]
+  },
+  {
+   "answer": "The Life You Can Save",
+   "tier": 3
+  },
+  {
+   "answer": "Shelter Scotland",
+   "tier": 3
+  },
+  {
+   "answer": "Homeless Link",
+   "tier": 3
+  },
+  {
+   "answer": "Emmaus",
+   "tier": 3
+  },
+  {
+   "answer": "Tiny Homes Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Street Smart",
+   "tier": 3
+  },
+  {
+   "answer": "Two Good",
+   "tier": 3,
+   "aliases": [
+    "Two Good Co"
+   ]
+  },
+  {
+   "answer": "Youth Projects",
+   "tier": 3
+  },
+  {
+   "answer": "Ronald McDonald House NZ",
+   "tier": 3
+  },
+  {
+   "answer": "KidsCan",
+   "tier": 3,
+   "aliases": [
+    "KidsCan NZ"
+   ]
+  },
+  {
+   "answer": "Women's Refuge",
+   "tier": 3
+  },
+  {
+   "answer": "White Ribbon",
+   "tier": 3,
+   "aliases": [
+    "White Ribbon Australia"
+   ]
+  },
+  {
+   "answer": "Our Watch",
+   "tier": 3
+  },
+  {
+   "answer": "1800RESPECT",
+   "tier": 3
+  },
+  {
+   "answer": "Safe Steps",
+   "tier": 3
+  },
+  {
+   "answer": "Domestic Violence NSW",
+   "tier": 3
+  },
+  {
+   "answer": "Refuge UK",
+   "tier": 3
+  },
+  {
+   "answer": "Women's Aid",
+   "tier": 3
+  },
+  {
+   "answer": "Rape Crisis",
+   "tier": 3
+  },
+  {
+   "answer": "Samaritans Ireland",
+   "tier": 3
+  },
+  {
+   "answer": "Pieta House",
+   "tier": 3,
+   "aliases": [
+    "Pieta"
+   ]
+  },
+  {
+   "answer": "Rethink Mental Illness",
+   "tier": 3
+  },
+  {
+   "answer": "Mental Health Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Campaign Against Living Miserably",
+   "tier": 3,
+   "aliases": [
+    "CALM"
+   ]
+  },
+  {
+   "answer": "Andy's Man Club",
+   "tier": 3
+  },
+  {
+   "answer": "NAMI",
+   "tier": 3,
+   "aliases": [
+    "National Alliance on Mental Illness"
+   ]
+  },
+  {
+   "answer": "Trevor Project",
+   "tier": 3
+  },
+  {
+   "answer": "Stonewall",
+   "tier": 3
+  },
+  {
+   "answer": "Minus18",
+   "tier": 3
+  },
+  {
+   "answer": "Twenty10",
+   "tier": 3
+  },
+  {
+   "answer": "It Gets Better",
+   "tier": 3,
+   "aliases": [
+    "It Gets Better Project"
+   ]
+  },
+  {
+   "answer": "GLAAD",
+   "tier": 3
+  },
+  {
+   "answer": "Human Rights Campaign",
+   "tier": 3,
+   "aliases": [
+    "HRC"
+   ]
+  },
+  {
+   "answer": "ACLU",
+   "tier": 3,
+   "aliases": [
+    "American Civil Liberties Union"
+   ]
+  },
+  {
+   "answer": "Southern Poverty Law Center",
+   "tier": 3,
+   "aliases": [
+    "SPLC"
+   ]
+  },
+  {
+   "answer": "NAACP",
+   "tier": 3
+  },
+  {
+   "answer": "Human Rights Watch",
+   "tier": 3,
+   "aliases": [
+    "HRW"
+   ]
+  },
+  {
+   "answer": "Liberty",
+   "tier": 3,
+   "aliases": [
+    "Liberty UK"
+   ]
+  },
+  {
+   "answer": "Refugee Council",
+   "tier": 3
+  },
+  {
+   "answer": "Asylum Seeker Resource Centre",
+   "tier": 3,
+   "aliases": [
+    "ASRC"
+   ]
+  },
+  {
+   "answer": "Refugee Action",
+   "tier": 3
+  },
+  {
+   "answer": "International Medical Corps",
+   "tier": 3
+  },
+  {
+   "answer": "Project HOPE",
+   "tier": 3
+  },
+  {
+   "answer": "Team Rubicon",
+   "tier": 3
+  },
+  {
+   "answer": "Rapid Relief Team",
+   "tier": 3
+  },
+  {
+   "answer": "Disaster Relief Australia",
+   "tier": 3
+  },
+  {
+   "answer": "Lions Disaster Relief",
+   "tier": 3
+  },
+  {
+   "answer": "ShelterBox",
+   "tier": 3
+  },
+  {
+   "answer": "Global Giving",
+   "tier": 3
+  },
+  {
+   "answer": "Charity Navigator",
+   "tier": 3
+  },
+  {
+   "answer": "Sport Relief",
+   "tier": 3
+  },
+  {
+   "answer": "Soccer Aid",
+   "tier": 3
+  },
+  {
+   "answer": "Children in Need Pudsey",
+   "tier": 3,
+   "aliases": [
+    "Pudsey Bear"
+   ]
+  },
+  {
+   "answer": "Text Santa",
+   "tier": 3
+  },
+  {
+   "answer": "Stand Up to Cancer",
+   "tier": 3,
+   "aliases": [
+    "SU2C"
+   ]
+  },
+  {
+   "answer": "Race for Life",
+   "tier": 3
+  },
+  {
+   "answer": "Moonwalk",
+   "tier": 3,
+   "aliases": [
+    "Walk the Walk"
+   ]
+  },
+  {
+   "answer": "Ice Bucket Challenge",
+   "tier": 3,
+   "aliases": [
+    "ALS Association",
+    "ALS"
+   ]
+  },
+  {
+   "answer": "Live 8",
+   "tier": 3
+  },
+  {
+   "answer": "Band Aid 30",
+   "tier": 3
+  },
+  {
+   "answer": "We Are the World",
+   "tier": 3
+  },
+  {
+   "answer": "Hope for Haiti",
+   "tier": 3,
+   "aliases": [
+    "Hope for Haiti Now"
+   ]
+  },
+  {
+   "answer": "Fire Fight Australia",
+   "tier": 3
+  },
+  {
+   "answer": "Bushfire Appeal",
+   "tier": 3,
+   "aliases": [
+    "Red Cross Bushfire Appeal"
+   ]
+  },
+  {
+   "answer": "WIRES Bushfire Appeal",
+   "tier": 3
+  },
+  {
+   "answer": "Aussie Ark",
+   "tier": 3
+  },
+  {
+   "answer": "Starlight Express Room",
+   "tier": 3
+  },
+  {
+   "answer": "Clown Doctors",
+   "tier": 3,
+   "aliases": [
+    "Humour Foundation"
+   ]
+  },
+  {
+   "answer": "Theodora",
+   "tier": 3,
+   "aliases": [
+    "Giggle Doctors"
+   ]
+  },
+  {
+   "answer": "Teach For All",
+   "aliases": [
+    "Teach for America",
+    "Teach For Australia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Australian Doctors International",
+   "tier": 3
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Charity",
+   "aliases": [
+    "Charities",
+    "NGO",
+    "Not for profit",
+    "Nonprofit",
+    "Foundation",
+    "Fundraiser",
+    "Donation",
+    "Op shop",
+    "Tax deduction"
+   ],
+   "reason": "Which one? The deep wants a name on the collection tin."
+  },
+  {
+   "answer": "United Nations",
+   "aliases": [
+    "UN",
+    "World Bank",
+    "IMF",
+    "WHO",
+    "World Health Organization",
+    "Government",
+    "Centrelink",
+    "Medicare",
+    "NDIS"
+   ],
+   "reason": "A government body or agency, not a charity."
+  },
+  {
+   "answer": "GoFundMe",
+   "aliases": [
+    "Kickstarter",
+    "Patreon",
+    "Indiegogo",
+    "JustGiving",
+    "Pozible",
+    "Chuffed"
+   ],
+   "reason": "A website for raising money, not a charity itself."
+  }
+ ],
+ "section": "Causes"
+}

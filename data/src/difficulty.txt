@@ -99,3 +99,38 @@ hard: accounting-audit-terms, accounting-accounting-history, accounting-accounti
 easy: law-road-rules, law-over-18, law-on-screen, law-fines, law-scams, law-courtroom-things, law-evidence, law-school-rules
 easy: law-police-gear, law-fictional-detectives, law-crimes, law-court-words, law-punishments, law-human-rights
 hard: law-legal-latin, law-historic-codes, law-intellectual-property
+# bigger packs, batch 2 (anatomy, psychology, chemistry), 29 Nov 2026
+easy: anatomy-first-aid-kit, anatomy-injuries, anatomy-symptoms, anatomy-hospital-things, anatomy-body-systems, anatomy-healthy-habits
+easy: anatomy-body-fluids, anatomy-automatic-actions, anatomy-medical-jobs, anatomy-fictional-doctors, anatomy-medicines
+hard: anatomy-joints, anatomy-digestive-system, anatomy-medical-pioneers
+easy: psychology-dreams, psychology-sleep, psychology-study-tips, psychology-stress-relief, psychology-body-language, psychology-everyday-words
+easy: psychology-baby-milestones, psychology-happiness, psychology-common-fears, psychology-motivators, psychology-mental-health-help
+hard: psychology-brain-chemicals, psychology-learning, psychology-social
+easy: chemistry-household-chemicals, chemistry-things-that-burn, chemistry-lab-safety, chemistry-famous-scientists, chemistry-fuels
+easy: chemistry-acidic-things, chemistry-words, chemistry-things-that-dissolve, chemistry-made-from-oil, chemistry-science-demos
+hard: chemistry-reaction-types, chemistry-element-names
+# bigger packs, batch 3 (history), 29 Nov 2026
+easy: history-wonders, history-inventions, history-famous-women, history-middle-ages, history-old-jobs
+# bigger packs, batches 4 and 5 (every pack to 50), 29 Nov 2026
+easy: accounting-departments, accounting-job-titles, accounting-entrepreneurs, accounting-employee-pay, accounting-high-street, accounting-franchises
+easy: accounting-job-interview, accounting-employability-skills, accounting-grow-business, accounting-bank-account-id, accounting-open-24-hours, accounting-why-accountant
+easy: accounting-public-holidays, accounting-teen-businesses, anatomy-face, anatomy-arm-and-hand, anatomy-leg-and-foot, anatomy-allergies
+easy: anatomy-heart-races, anatomy-donate, anatomy-pairs, anatomy-body-idioms, anatomy-skin-conditions, anatomy-exercise
+easy: anatomy-sneeze, anatomy-animal-parts, anatomy-body-measurements, anatomy-bad-for-health, anatomy-ticklish, chemistry-things-that-melt
+easy: chemistry-kitchen-chemistry, chemistry-liquids, chemistry-things-that-float, chemistry-natural-materials, chemistry-conductors, chemistry-mixtures
+easy: chemistry-magnetic, chemistry-made-of-metal, economics-sale-events, economics-australian-made, economics-second-hand, economics-big-economies
+easy: economics-farm-products, economics-saving-money, economics-australian-companies, ethics-white-lies, ethics-recycling, ethics-fairtrade
+easy: ethics-single-use-plastic, ethics-ask-permission, ethics-deciding-fairly, ethics-change-makers, ethics-saving-water, ethics-new-student
+easy: finance-ways-to-pay, finance-australian-coins, finance-bank-branch, finance-pocket-money, finance-reasons-to-borrow, finance-money-sayings
+easy: geography-australian-landmarks, geography-map-features, geography-natural-disasters, geography-world-landmarks, geography-australian-beaches, history-ancient-egypt
+easy: history-ancient-rome, history-australian-inventions, history-convict-australia, history-world-war-two, languages-thank-you, languages-italian-loanwords
+easy: languages-text-speak, languages-languages-at-home, law-consumer-rights, law-drive-legally, law-law-enforcement, law-go-to-court
+easy: law-pool-rules, law-road-signs, law-voting, law-pet-laws, law-bike-rules, law-famous-prisons
+easy: law-biosecurity, law-call-000, law-fairy-tale-crimes, law-getting-married, law-everyday-contracts, law-plane-rules
+easy: marketing-logos, marketing-chips-snacks, marketing-toiletry-brands, marketing-why-choose-brand, marketing-packaging, marketing-supermarket-tricks
+easy: marketing-delivery-apps, marketing-news-media, marketing-tv-radio, marketing-video-game-franchises, psychology-bad-habits, psychology-pet-peeves
+easy: psychology-first-impressions, psychology-procrastination, psychology-nervous-habits, psychology-signs-of-lying, psychology-collecting, psychology-addictions
+easy: psychology-resolutions, psychology-good-friend, psychology-when-bored, psychology-mood, psychology-show-love, psychology-good-leader
+easy: psychology-makes-people-laugh, psychology-join-groups, psychology-fitting-in
+hard: accounting-business-measures, anatomy-heart-parts, anatomy-skin-parts, chemistry-fireworks, chemistry-radioactive, economics-factors-of-production
+hard: history-famous-documents, languages-arabic-loanwords, law-real-lawyers, psychology-experiment-animals

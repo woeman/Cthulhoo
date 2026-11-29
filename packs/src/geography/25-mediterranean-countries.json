@@ -1,0 +1,489 @@
+{
+ "id": "geography-mediterranean-countries",
+ "text": "Name a country with a Mediterranean coastline.",
+ "category": "geography",
+ "flavor": "Homer called it the wine-dark sea. Something old still swims in it.",
+ "rules": "Any country whose own mainland or islands touch the Mediterranean or one of its arms, such as the Adriatic or Aegean.",
+ "answers": [
+  {
+   "answer": "Italy",
+   "aliases": [
+    "Italia",
+    "Italian Republic",
+    "Repubblica Italiana"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Spain",
+   "aliases": [
+    "España",
+    "Kingdom of Spain",
+    "Reino de España",
+    "Espanya",
+    "Spane"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Greece",
+   "aliases": [
+    "Hellas",
+    "Hellenic Republic",
+    "Ellada",
+    "Hellenic",
+    "Ellas",
+    "Grease"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Grease"
+     ],
+     "line": "Greece, spelt like the musical. Your spelling is not the one that they want. Counted anyway."
+    }
+   ]
+  },
+  {
+   "answer": "France",
+   "aliases": [
+    "French Republic",
+    "République française",
+    "La France",
+    "Frans"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Turkey",
+   "aliases": [
+    "Türkiye",
+    "Republic of Turkey",
+    "Republic of Türkiye",
+    "Turkish Republic",
+    "Türkiye Cumhuriyeti"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Egypt",
+   "aliases": [
+    "Misr",
+    "Masr",
+    "Arab Republic of Egypt",
+    "Egypte"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Croatia",
+   "aliases": [
+    "Hrvatska",
+    "Republic of Croatia",
+    "Republika Hrvatska",
+    "Croasha"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Malta",
+   "aliases": [
+    "Republic of Malta",
+    "Repubblika ta' Malta",
+    "Moltar",
+    "Malter",
+    "Molter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cyprus",
+   "aliases": [
+    "Republic of Cyprus",
+    "Kypros",
+    "Kıbrıs",
+    "Kypriaki Dimokratia",
+    "Cypress",
+    "Siprus",
+    "Sypris",
+    "Sypress"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Cypress"
+     ],
+     "line": "Cyprus, spelt like a tree. The deep has decided not to make this a problem. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Israel",
+   "aliases": [
+    "State of Israel",
+    "Yisrael",
+    "Medinat Yisrael",
+    "Isrial",
+    "Izreal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Monaco",
+   "aliases": [
+    "Principality of Monaco",
+    "Principauté de Monaco",
+    "Monte Carlo"
+   ],
+   "tier": 2,
+   "openSecret": true,
+   "lore": "Smaller than New York's Central Park, yet it has almost 4 km of Mediterranean coast.",
+   "lenient": [
+    {
+     "said": [
+      "Monte Carlo"
+     ],
+     "line": "That is one neighbourhood with a casino. Admittedly the whole country is not much bigger. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Morocco",
+   "aliases": [
+    "Kingdom of Morocco",
+    "Maroc",
+    "Al-Maghrib",
+    "Marruecos",
+    "Morroco",
+    "Morroko",
+    "Moroko",
+    "Marroco"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tunisia",
+   "aliases": [
+    "Tunisian Republic",
+    "Republic of Tunisia",
+    "Tunis",
+    "Tunisie",
+    "Tunezia",
+    "Tuneesia"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Tunis"
+     ],
+     "line": "That is the capital. The country is named after it, which is the only reason this gets through. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Libya",
+   "aliases": [
+    "State of Libya",
+    "Libyan Arab Jamahiriya",
+    "Libia",
+    "Libye",
+    "Lybia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lebanon",
+   "aliases": [
+    "Lebanese Republic",
+    "Lubnan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Algeria",
+   "aliases": [
+    "People's Democratic Republic of Algeria",
+    "Algérie",
+    "Al-Jazair",
+    "Algiers"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Algiers"
+     ],
+     "line": "That is the capital. The country is the large thing surrounding it. The deep counts the large thing."
+    }
+   ]
+  },
+  {
+   "answer": "Albania",
+   "aliases": [
+    "Republic of Albania",
+    "Shqipëria",
+    "Shqipëri"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Syria",
+   "aliases": [
+    "Syrian Arab Republic",
+    "Suriya",
+    "Souria",
+    "Syrie"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Montenegro",
+   "aliases": [
+    "Crna Gora",
+    "Republic of Montenegro"
+   ],
+   "tier": 4,
+   "lore": "Its Bay of Kotor is often called Europe's southernmost fjord, though it is really a drowned river canyon."
+  },
+  {
+   "answer": "Palestine",
+   "aliases": [
+    "State of Palestine",
+    "Gaza",
+    "Gaza Strip",
+    "Palestinian Territories",
+    "Palestinian territory",
+    "Occupied Palestinian Territories",
+    "Palestinian Authority",
+    "Filastin",
+    "Palestinian State"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bosnia and Herzegovina",
+   "aliases": [
+    "Bosnia",
+    "Bosnia-Herzegovina",
+    "BiH",
+    "Bosnia-Hercegovina",
+    "Bosna i Hercegovina",
+    "Herzegovina",
+    "Bosnia and Hercegovina"
+   ],
+   "tier": 6,
+   "lore": "Its entire coastline is about 20 km long, around the town of Neum."
+  },
+  {
+   "answer": "Slovenia",
+   "aliases": [
+    "Slovenija",
+    "Republic of Slovenia",
+    "Republika Slovenija"
+   ],
+   "tier": 6,
+   "lore": "Squeezes about 47 km of Adriatic coast between Italy and Croatia."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Portugal",
+   "reason": "Portugal faces only the Atlantic."
+  },
+  {
+   "answer": "Jordan",
+   "reason": "Jordan's only coast is on the Red Sea."
+  },
+  {
+   "answer": "Bulgaria",
+   "reason": "Bulgaria's coast is on the Black Sea."
+  },
+  {
+   "answer": "Romania",
+   "reason": "Romania's coast is on the Black Sea."
+  },
+  {
+   "answer": "United Kingdom",
+   "aliases": [
+    "UK",
+    "Britain",
+    "Great Britain",
+    "England"
+   ],
+   "reason": "Gibraltar is a British territory, but the UK itself has no Mediterranean shore."
+  },
+  {
+   "answer": "Gibraltar",
+   "aliases": [
+    "Akrotiri and Dhekelia",
+    "Akrotiri",
+    "Dhekelia",
+    "Sovereign Base Areas"
+   ],
+   "reason": "A British Overseas Territory, not a country."
+  },
+  {
+   "answer": "Saudi Arabia",
+   "reason": "Saudi Arabia's coasts are on the Red Sea and the Persian Gulf."
+  },
+  {
+   "answer": "Andorra",
+   "reason": "Andorra is landlocked, high in the Pyrenees."
+  },
+  {
+   "answer": "San Marino",
+   "reason": "San Marino is landlocked, inside Italy."
+  },
+  {
+   "answer": "Vatican City",
+   "aliases": [
+    "Vatican",
+    "Holy See"
+   ],
+   "reason": "Landlocked, inside Rome."
+  },
+  {
+   "answer": "Northern Cyprus",
+   "aliases": [
+    "TRNC",
+    "Turkish Republic of Northern Cyprus",
+    "North Cyprus"
+   ],
+   "reason": "Recognised as a country only by Turkey."
+  },
+  {
+   "answer": "Sicily",
+   "aliases": [
+    "Sardinia",
+    "Capri",
+    "Elba",
+    "Lampedusa",
+    "Ischia"
+   ],
+   "reason": "An Italian island, not a country of its own."
+  },
+  {
+   "answer": "Corsica",
+   "reason": "A French island, not a country of its own."
+  },
+  {
+   "answer": "Crete",
+   "aliases": [
+    "Rhodes",
+    "Corfu",
+    "Santorini",
+    "Mykonos",
+    "Lesbos",
+    "Kos",
+    "Greek islands",
+    "Aegean islands",
+    "Ionian islands"
+   ],
+   "reason": "A Greek island, not a country of its own."
+  },
+  {
+   "answer": "Majorca",
+   "aliases": [
+    "Mallorca",
+    "Ibiza",
+    "Menorca",
+    "Minorca",
+    "Formentera",
+    "Balearic Islands",
+    "Balearics"
+   ],
+   "reason": "One of Spain's Balearic Islands, not a country of its own."
+  },
+  {
+   "answer": "Ceuta",
+   "aliases": [
+    "Melilla"
+   ],
+   "reason": "A Spanish city on the African shore. Spain already counts."
+  },
+  {
+   "answer": "Yugoslavia",
+   "aliases": [
+    "Kingdom of Yugoslavia",
+    "SFR Yugoslavia"
+   ],
+   "reason": "Broke up in the 1990s. Croatia got most of its old coastline."
+  },
+  {
+   "answer": "Serbia and Montenegro",
+   "reason": "Split in 2006, and the coast went with the smaller half."
+  },
+  {
+   "answer": "Ottoman Empire",
+   "aliases": [
+    "Roman Empire",
+    "Byzantine Empire",
+    "Byzantium",
+    "Carthage",
+    "Phoenicia",
+    "Republic of Venice",
+    "Venetian Republic",
+    "Ancient Rome",
+    "Ancient Greece",
+    "Ancient Egypt",
+    "Etruria"
+   ],
+   "reason": "A power of the past, not a country today."
+  },
+  {
+   "answer": "French Riviera",
+   "aliases": [
+    "Riviera",
+    "Côte d'Azur",
+    "Costa del Sol",
+    "Costa Brava",
+    "Amalfi Coast",
+    "Dalmatia",
+    "Istria",
+    "Levant",
+    "Maghreb",
+    "Balkans",
+    "North Africa",
+    "Middle East"
+   ],
+   "reason": "A stretch of coast, not a country."
+  }
+ ],
+ "decoys": [
+  "Serbia",
+  "North Macedonia",
+  "Macedonia",
+  "Iraq",
+  "Iran",
+  "Ukraine",
+  "Georgia",
+  "Hungary",
+  "Austria",
+  "Switzerland",
+  "Germany",
+  "Sudan",
+  "Mauritania",
+  "Yemen",
+  "Oman",
+  "Kuwait",
+  "Cuba",
+  "Chad",
+  "Niger",
+  "Mali",
+  "Malawi",
+  "Moldova",
+  "Mongolia",
+  "Siberia",
+  "Liberia",
+  "Malaysia",
+  "Maldives",
+  "Persia",
+  "Bali",
+  "Slovakia",
+  "Czech Republic"
+ ],
+ "section": "World"
+}

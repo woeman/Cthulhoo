@@ -1,0 +1,535 @@
+{
+ "id": "geography-german-cities",
+ "text": "Name a city in Germany.",
+ "category": "geography",
+ "flavor": "Cathedrals, beer halls and castles on the Rhine. The deep hears bells from villages drowned by dams.",
+ "rules": "Any city or town in Germany, by its English or German name.",
+ "answers": [
+  {
+   "answer": "Berlin",
+   "tier": 1
+  },
+  {
+   "answer": "Munich",
+   "aliases": [
+    "München",
+    "Muenchen"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hamburg",
+   "tier": 1
+  },
+  {
+   "answer": "Frankfurt",
+   "aliases": [
+    "Frankfurt am Main"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cologne",
+   "aliases": [
+    "Köln",
+    "Koeln"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Düsseldorf",
+   "aliases": [
+    "Duesseldorf"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stuttgart",
+   "tier": 2
+  },
+  {
+   "answer": "Dresden",
+   "tier": 2
+  },
+  {
+   "answer": "Leipzig",
+   "tier": 2
+  },
+  {
+   "answer": "Bonn",
+   "tier": 2
+  },
+  {
+   "answer": "Heidelberg",
+   "tier": 2
+  },
+  {
+   "answer": "Nuremberg",
+   "aliases": [
+    "Nürnberg"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hanover",
+   "aliases": [
+    "Hannover"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dortmund",
+   "tier": 2
+  },
+  {
+   "answer": "Bremen",
+   "tier": 2
+  },
+  {
+   "answer": "Essen",
+   "tier": 2
+  },
+  {
+   "answer": "Aachen",
+   "aliases": [
+    "Aix-la-Chapelle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bamberg",
+   "tier": 3
+  },
+  {
+   "answer": "Bayreuth",
+   "tier": 3
+  },
+  {
+   "answer": "Würzburg",
+   "tier": 3
+  },
+  {
+   "answer": "Rothenburg ob der Tauber",
+   "aliases": [
+    "Rothenburg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Regensburg",
+   "tier": 3
+  },
+  {
+   "answer": "Augsburg",
+   "tier": 3
+  },
+  {
+   "answer": "Freiburg",
+   "aliases": [
+    "Freiburg im Breisgau"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Baden-Baden",
+   "tier": 3
+  },
+  {
+   "answer": "Karlsruhe",
+   "tier": 3
+  },
+  {
+   "answer": "Mannheim",
+   "tier": 3
+  },
+  {
+   "answer": "Mainz",
+   "tier": 3
+  },
+  {
+   "answer": "Wiesbaden",
+   "tier": 3
+  },
+  {
+   "answer": "Trier",
+   "tier": 3
+  },
+  {
+   "answer": "Koblenz",
+   "tier": 3
+  },
+  {
+   "answer": "Kiel",
+   "tier": 3
+  },
+  {
+   "answer": "Lübeck",
+   "tier": 3
+  },
+  {
+   "answer": "Rostock",
+   "tier": 3
+  },
+  {
+   "answer": "Potsdam",
+   "tier": 3
+  },
+  {
+   "answer": "Weimar",
+   "tier": 3
+  },
+  {
+   "answer": "Erfurt",
+   "tier": 3
+  },
+  {
+   "answer": "Jena",
+   "tier": 3
+  },
+  {
+   "answer": "Magdeburg",
+   "tier": 3
+  },
+  {
+   "answer": "Halle",
+   "tier": 3
+  },
+  {
+   "answer": "Wolfsburg",
+   "tier": 3
+  },
+  {
+   "answer": "Ingolstadt",
+   "tier": 3
+  },
+  {
+   "answer": "Gelsenkirchen",
+   "tier": 3
+  },
+  {
+   "answer": "Bochum",
+   "tier": 3
+  },
+  {
+   "answer": "Duisburg",
+   "tier": 3
+  },
+  {
+   "answer": "Wuppertal",
+   "tier": 3
+  },
+  {
+   "answer": "Münster",
+   "tier": 3
+  },
+  {
+   "answer": "Osnabrück",
+   "tier": 3
+  },
+  {
+   "answer": "Göttingen",
+   "tier": 3
+  },
+  {
+   "answer": "Kassel",
+   "tier": 3
+  },
+  {
+   "answer": "Braunschweig",
+   "aliases": [
+    "Brunswick"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hamelin",
+   "aliases": [
+    "Hameln"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oberammergau",
+   "tier": 3
+  },
+  {
+   "answer": "Garmisch-Partenkirchen",
+   "aliases": [
+    "Garmisch"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Berchtesgaden",
+   "tier": 3
+  },
+  {
+   "answer": "Füssen",
+   "tier": 3
+  },
+  {
+   "answer": "Passau",
+   "tier": 3
+  },
+  {
+   "answer": "Ulm",
+   "tier": 3
+  },
+  {
+   "answer": "Konstanz",
+   "aliases": [
+    "Constance"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tübingen",
+   "tier": 3
+  },
+  {
+   "answer": "Chemnitz",
+   "aliases": [
+    "Karl-Marx-Stadt"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zwickau",
+   "tier": 3
+  },
+  {
+   "answer": "Görlitz",
+   "tier": 3
+  },
+  {
+   "answer": "Meissen",
+   "tier": 3
+  },
+  {
+   "answer": "Wittenberg",
+   "aliases": [
+    "Lutherstadt Wittenberg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eisenach",
+   "tier": 3
+  },
+  {
+   "answer": "Worms",
+   "tier": 3
+  },
+  {
+   "answer": "Speyer",
+   "tier": 3
+  },
+  {
+   "answer": "Mönchengladbach",
+   "tier": 3
+  },
+  {
+   "answer": "Leverkusen",
+   "tier": 3
+  },
+  {
+   "answer": "Hoffenheim",
+   "aliases": [
+    "Sinsheim"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kaiserslautern",
+   "tier": 3
+  },
+  {
+   "answer": "Saarbrücken",
+   "tier": 3
+  },
+  {
+   "answer": "Oldenburg",
+   "tier": 3
+  },
+  {
+   "answer": "Schwerin",
+   "tier": 3
+  },
+  {
+   "answer": "Stralsund",
+   "tier": 3
+  },
+  {
+   "answer": "Wismar",
+   "tier": 3
+  },
+  {
+   "answer": "Flensburg",
+   "tier": 3
+  },
+  {
+   "answer": "Bremerhaven",
+   "tier": 3
+  },
+  {
+   "answer": "Cuxhaven",
+   "tier": 3
+  },
+  {
+   "answer": "Hildesheim",
+   "tier": 3
+  },
+  {
+   "answer": "Goslar",
+   "tier": 3
+  },
+  {
+   "answer": "Quedlinburg",
+   "tier": 3
+  },
+  {
+   "answer": "Dessau",
+   "tier": 3
+  },
+  {
+   "answer": "Marburg",
+   "tier": 3
+  },
+  {
+   "answer": "Gießen",
+   "tier": 3
+  },
+  {
+   "answer": "Darmstadt",
+   "tier": 3
+  },
+  {
+   "answer": "Heilbronn",
+   "tier": 3
+  },
+  {
+   "answer": "Pforzheim",
+   "tier": 3
+  },
+  {
+   "answer": "Offenbach",
+   "tier": 3
+  },
+  {
+   "answer": "Herzogenaurach",
+   "tier": 3
+  },
+  {
+   "answer": "Dachau",
+   "tier": 3
+  },
+  {
+   "answer": "Nördlingen",
+   "tier": 3
+  },
+  {
+   "answer": "Dinkelsbühl",
+   "tier": 3
+  },
+  {
+   "answer": "Lindau",
+   "tier": 3
+  },
+  {
+   "answer": "Cochem",
+   "tier": 3
+  },
+  {
+   "answer": "Bacharach",
+   "tier": 3
+  },
+  {
+   "answer": "Rüdesheim",
+   "tier": 3
+  },
+  {
+   "answer": "Bernkastel-Kues",
+   "tier": 3
+  },
+  {
+   "answer": "Solingen",
+   "tier": 3
+  },
+  {
+   "answer": "Krefeld",
+   "tier": 3
+  },
+  {
+   "answer": "Paderborn",
+   "tier": 3
+  },
+  {
+   "answer": "Siegen",
+   "tier": 3
+  },
+  {
+   "answer": "Fulda",
+   "tier": 3
+  },
+  {
+   "answer": "Coburg",
+   "tier": 3
+  },
+  {
+   "answer": "Erlangen",
+   "tier": 3
+  },
+  {
+   "answer": "Fürth",
+   "tier": 3
+  },
+  {
+   "answer": "Bautzen",
+   "tier": 3
+  },
+  {
+   "answer": "Cottbus",
+   "tier": 3
+  },
+  {
+   "answer": "Frankfurt an der Oder",
+   "aliases": [
+    "Frankfurt Oder"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bielefeld",
+   "tier": 6,
+   "lore": "A long-running German joke says Bielefeld does not exist. In 2019 the city offered a million euros to anyone who could prove that. Nobody could."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Germany",
+   "aliases": [
+    "Deutschland",
+    "Bavaria",
+    "Bayern",
+    "Saxony",
+    "Black Forest",
+    "Rhine",
+    "Ruhr",
+    "Prussia"
+   ],
+   "reason": "A state or region, not a city."
+  },
+  {
+   "answer": "Vienna",
+   "aliases": [
+    "Salzburg",
+    "Zurich",
+    "Prague",
+    "Strasbourg",
+    "Amsterdam"
+   ],
+   "reason": "A fine city near Germany, but not in it."
+  }
+ ],
+ "section": "World"
+}

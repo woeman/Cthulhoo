@@ -1,0 +1,1836 @@
+{
+ "id": "finance-payment-brands",
+ "text": "Name a credit card or payment brand.",
+ "category": "misc",
+ "flavor": "The deep accepts every form of tribute. Tap, swipe or sign in blood.",
+ "rules": "Any card network, card, digital wallet, buy-now-pay-later firm or payment app, by brand.",
+ "answers": [
+  {
+   "answer": "Visa",
+   "aliases": [
+    "Visa card",
+    "Visa Debit",
+    "Visa Credit",
+    "Visa Electron",
+    "Visa Infinite",
+    "Visa Platinum",
+    "Visa Signature",
+    "Visa Gold",
+    "Visa prepaid",
+    "Viza"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mastercard",
+   "aliases": [
+    "Master",
+    "Mastercard Debit",
+    "Maestro",
+    "Cirrus",
+    "Mastercard World",
+    "World Elite Mastercard",
+    "Mastercharge"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "American Express",
+   "tier": 1,
+   "aliases": [
+    "Amex Gold"
+   ]
+  },
+  {
+   "answer": "Amex",
+   "tier": 1,
+   "aliases": [
+    "Amex card"
+   ]
+  },
+  {
+   "answer": "Centurion",
+   "tier": 1
+  },
+  {
+   "answer": "Black Card",
+   "tier": 1,
+   "aliases": [
+    "Amex Black"
+   ]
+  },
+  {
+   "answer": "PayPal",
+   "aliases": [
+    "PayPal Pay Later"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Apple Pay",
+   "aliases": [
+    "Apple Card",
+    "Apple Wallet",
+    "Apple Cash"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Afterpay",
+   "aliases": [
+    "Clearpay",
+    "Cash App Afterpay"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Google Pay",
+   "aliases": [
+    "Google Wallet",
+    "G Pay",
+    "Android Pay",
+    "Google Pay Send",
+    "Google Wallet Pay",
+    "Tap to Pay"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Diners Club",
+   "aliases": [
+    "Diners",
+    "Diners Club International",
+    "Diners Club Card",
+    "Diners International"
+   ],
+   "tier": 2,
+   "lore": "In 1950 Frank McNamara forgot his wallet at a New York dinner. His cardboard Diners Club card is often called the first modern charge card."
+  },
+  {
+   "answer": "Discover",
+   "aliases": [
+    "Discover Card",
+    "Discover Network",
+    "Discover It"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "EFTPOS",
+   "aliases": [
+    "Eftpos Australia",
+    "Interac",
+    "Debit card",
+    "EFTPOS card",
+    "Savings card"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zip",
+   "aliases": [
+    "Zip Pay",
+    "Zip Money",
+    "Quadpay",
+    "Zip Co"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Klarna",
+   "tier": 2
+  },
+  {
+   "answer": "Samsung Pay",
+   "aliases": [
+    "Samsung Wallet",
+    "Samsung"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Venmo",
+   "tier": 2
+  },
+  {
+   "answer": "Cash App",
+   "aliases": [
+    "Square Cash",
+    "Square",
+    "Block",
+    "Square reader",
+    "Square terminal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stripe",
+   "tier": 2
+  },
+  {
+   "answer": "JCB",
+   "aliases": [
+    "Japan Credit Bureau",
+    "JCB card"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "UnionPay",
+   "aliases": [
+    "China UnionPay",
+    "CUP"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alipay",
+   "aliases": [
+    "Alipay HK",
+    "Ant Pay",
+    "Alipay plus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "WeChat Pay",
+   "aliases": [
+    "Weixin Pay",
+    "Tenpay",
+    "Weixin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "BPAY",
+   "tier": 2
+  },
+  {
+   "answer": "PayID",
+   "aliases": [
+    "Osko",
+    "NPP",
+    "New Payments Platform"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Humm",
+   "tier": 3,
+   "aliases": [
+    "Hummgroup",
+    "Humm90"
+   ]
+  },
+  {
+   "answer": "Flexigroup",
+   "tier": 3
+  },
+  {
+   "answer": "Oxipay",
+   "tier": 3
+  },
+  {
+   "answer": "Bundll",
+   "tier": 3
+  },
+  {
+   "answer": "Openpay",
+   "tier": 3
+  },
+  {
+   "answer": "Latitude Pay",
+   "tier": 3
+  },
+  {
+   "answer": "Laybuy",
+   "tier": 3
+  },
+  {
+   "answer": "Latitude",
+   "tier": 3,
+   "aliases": [
+    "Latitude Financial",
+    "Latitude Gem",
+    "Gem Visa"
+   ]
+  },
+  {
+   "answer": "GE Money",
+   "tier": 3
+  },
+  {
+   "answer": "Go Mastercard",
+   "tier": 3
+  },
+  {
+   "answer": "28 Degrees",
+   "tier": 3,
+   "aliases": [
+    "28 Degrees Mastercard",
+    "28 Degrees card",
+    "Coles Mastercard"
+   ]
+  },
+  {
+   "answer": "Woolworths card",
+   "tier": 3
+  },
+  {
+   "answer": "Qantas Money",
+   "tier": 3,
+   "aliases": [
+    "Qantas card"
+   ]
+  },
+  {
+   "answer": "Virgin Money",
+   "tier": 3
+  },
+  {
+   "answer": "Zelle",
+   "tier": 3
+  },
+  {
+   "answer": "Wise",
+   "tier": 3
+  },
+  {
+   "answer": "TransferWise",
+   "tier": 3
+  },
+  {
+   "answer": "Revolut",
+   "tier": 3
+  },
+  {
+   "answer": "Western Union",
+   "tier": 3
+  },
+  {
+   "answer": "MoneyGram",
+   "tier": 3
+  },
+  {
+   "answer": "Remitly",
+   "tier": 3
+  },
+  {
+   "answer": "WorldRemit",
+   "tier": 3
+  },
+  {
+   "answer": "OFX",
+   "tier": 3
+  },
+  {
+   "answer": "Payoneer",
+   "tier": 3
+  },
+  {
+   "answer": "Paytm",
+   "tier": 3
+  },
+  {
+   "answer": "PhonePe",
+   "tier": 3
+  },
+  {
+   "answer": "UPI",
+   "tier": 3,
+   "aliases": [
+    "Unified Payments Interface"
+   ]
+  },
+  {
+   "answer": "M-Pesa",
+   "tier": 3
+  },
+  {
+   "answer": "Pix",
+   "tier": 3
+  },
+  {
+   "answer": "Paystack",
+   "tier": 3
+  },
+  {
+   "answer": "Flutterwave",
+   "tier": 3
+  },
+  {
+   "answer": "GCash",
+   "tier": 3
+  },
+  {
+   "answer": "GrabPay",
+   "tier": 3
+  },
+  {
+   "answer": "Dana",
+   "tier": 3
+  },
+  {
+   "answer": "OVO",
+   "tier": 3
+  },
+  {
+   "answer": "GoPay",
+   "tier": 3
+  },
+  {
+   "answer": "Touch n Go",
+   "tier": 3,
+   "aliases": [
+    "TNG eWallet"
+   ]
+  },
+  {
+   "answer": "PayNow",
+   "tier": 3
+  },
+  {
+   "answer": "PayMe",
+   "tier": 3
+  },
+  {
+   "answer": "Kakao Pay",
+   "tier": 3
+  },
+  {
+   "answer": "Naver Pay",
+   "tier": 3
+  },
+  {
+   "answer": "Line Pay",
+   "tier": 3
+  },
+  {
+   "answer": "PayPay",
+   "tier": 3
+  },
+  {
+   "answer": "Rakuten Pay",
+   "tier": 3
+  },
+  {
+   "answer": "Suica",
+   "tier": 3
+  },
+  {
+   "answer": "Octopus",
+   "tier": 3,
+   "aliases": [
+    "Octopus card"
+   ]
+  },
+  {
+   "answer": "Opal",
+   "tier": 3,
+   "aliases": [
+    "Opal card"
+   ]
+  },
+  {
+   "answer": "Myki",
+   "tier": 3
+  },
+  {
+   "answer": "Go Card",
+   "tier": 3
+  },
+  {
+   "answer": "Oyster",
+   "tier": 3,
+   "aliases": [
+    "Oyster card"
+   ]
+  },
+  {
+   "answer": "SmartRider",
+   "tier": 3
+  },
+  {
+   "answer": "MetroCard",
+   "tier": 3
+  },
+  {
+   "answer": "Amazon Pay",
+   "tier": 3
+  },
+  {
+   "answer": "Shop Pay",
+   "tier": 3,
+   "aliases": [
+    "Shopify Pay"
+   ]
+  },
+  {
+   "answer": "Meta Pay",
+   "tier": 3
+  },
+  {
+   "answer": "Facebook Pay",
+   "tier": 3
+  },
+  {
+   "answer": "Microsoft Pay",
+   "tier": 3
+  },
+  {
+   "answer": "Click to Pay",
+   "tier": 3
+  },
+  {
+   "answer": "Masterpass",
+   "tier": 3
+  },
+  {
+   "answer": "Visa Checkout",
+   "tier": 3
+  },
+  {
+   "answer": "Bitcoin",
+   "aliases": [
+    "Crypto",
+    "Crypto.com card",
+    "Coinbase Card",
+    "Binance Card",
+    "BTC",
+    "BNB"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Barclaycard",
+   "tier": 3,
+   "aliases": [
+    "Barclays card"
+   ]
+  },
+  {
+   "answer": "Capital One",
+   "tier": 3
+  },
+  {
+   "answer": "Chase Sapphire",
+   "tier": 3,
+   "aliases": [
+    "Sapphire"
+   ]
+  },
+  {
+   "answer": "Citi",
+   "tier": 3,
+   "aliases": [
+    "Citibank card",
+    "Citi card"
+   ]
+  },
+  {
+   "answer": "Amex Platinum",
+   "tier": 3,
+   "aliases": [
+    "Platinum card"
+   ]
+  },
+  {
+   "answer": "Gold card",
+   "tier": 3,
+   "aliases": [
+    "Gold Amex"
+   ]
+  },
+  {
+   "answer": "Bankcard",
+   "tier": 3,
+   "aliases": [
+    "BankAmericard",
+    "BankAmericard Visa",
+    "Bankcard Australia"
+   ]
+  },
+  {
+   "answer": "Access card",
+   "tier": 3,
+   "aliases": [
+    "Access"
+   ]
+  },
+  {
+   "answer": "Up",
+   "tier": 3
+  },
+  {
+   "answer": "Up Bank",
+   "tier": 3
+  },
+  {
+   "answer": "ING",
+   "tier": 3
+  },
+  {
+   "answer": "Macquarie card",
+   "tier": 3
+  },
+  {
+   "answer": "CommBank",
+   "tier": 3
+  },
+  {
+   "answer": "NetBank",
+   "tier": 3
+  },
+  {
+   "answer": "Westpac",
+   "tier": 3
+  },
+  {
+   "answer": "ANZ",
+   "tier": 3
+  },
+  {
+   "answer": "NAB",
+   "tier": 3
+  },
+  {
+   "answer": "Bankwest",
+   "tier": 3
+  },
+  {
+   "answer": "Suncorp",
+   "tier": 3
+  },
+  {
+   "answer": "St George",
+   "tier": 3
+  },
+  {
+   "answer": "Bendigo Bank",
+   "tier": 3
+  },
+  {
+   "answer": "Beem",
+   "tier": 3,
+   "aliases": [
+    "Beem It"
+   ]
+  },
+  {
+   "answer": "Payright",
+   "tier": 3
+  },
+  {
+   "answer": "Brighte",
+   "tier": 3
+  },
+  {
+   "answer": "Splitit",
+   "tier": 3
+  },
+  {
+   "answer": "Affirm",
+   "tier": 3
+  },
+  {
+   "answer": "Sezzle",
+   "tier": 3
+  },
+  {
+   "answer": "Afterpay Card",
+   "tier": 3
+  },
+  {
+   "answer": "Zip Plus",
+   "tier": 3
+  },
+  {
+   "answer": "ApplePayLater",
+   "tier": 3
+  },
+  {
+   "answer": "PayPal Pay in 4",
+   "tier": 3
+  },
+  {
+   "answer": "Pay in 4",
+   "tier": 3
+  },
+  {
+   "answer": "Cheque",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A way to pay, though not a brand. It counts."
+    }
+   ]
+  },
+  {
+   "answer": "Check",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A way to pay, though not a brand. It counts."
+    }
+   ]
+  },
+  {
+   "answer": "Bank transfer",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A way to pay, though not a brand. It counts."
+    }
+   ]
+  },
+  {
+   "answer": "Direct debit",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A way to pay, though not a brand. It counts."
+    }
+   ]
+  },
+  {
+   "answer": "Cash",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A way to pay, though not a brand. It counts."
+    }
+   ]
+  },
+  {
+   "answer": "Money order",
+   "tier": 3,
+   "aliases": [
+    "Postal order"
+   ],
+   "lenient": [
+    {
+     "line": "A way to pay, though not a brand. It counts."
+    }
+   ]
+  },
+  {
+   "answer": "Traveller's cheque",
+   "tier": 3,
+   "aliases": [
+    "Travelers check"
+   ],
+   "lenient": [
+    {
+     "line": "A way to pay, though not a brand. It counts."
+    }
+   ]
+  },
+  {
+   "answer": "Mondex",
+   "aliases": [
+    "Proton",
+    "Moneo",
+    "Geldkarte"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Carte Bleue",
+   "tier": 3,
+   "aliases": [
+    "Carte Bancaire",
+    "CB"
+   ]
+  },
+  {
+   "answer": "Girocard",
+   "tier": 3
+  },
+  {
+   "answer": "EC card",
+   "tier": 3
+  },
+  {
+   "answer": "Bancontact",
+   "tier": 3
+  },
+  {
+   "answer": "Maestro card",
+   "tier": 3
+  },
+  {
+   "answer": "iDEAL",
+   "tier": 3
+  },
+  {
+   "answer": "Dankort",
+   "tier": 3
+  },
+  {
+   "answer": "BankAxept",
+   "tier": 3
+  },
+  {
+   "answer": "Swish",
+   "tier": 3
+  },
+  {
+   "answer": "Vipps",
+   "tier": 3
+  },
+  {
+   "answer": "MobilePay",
+   "tier": 3
+  },
+  {
+   "answer": "Twint",
+   "tier": 3
+  },
+  {
+   "answer": "Bizum",
+   "tier": 3
+  },
+  {
+   "answer": "Multibanco",
+   "tier": 3
+  },
+  {
+   "answer": "Blik",
+   "tier": 3
+  },
+  {
+   "answer": "Sofort",
+   "tier": 3
+  },
+  {
+   "answer": "Giropay",
+   "tier": 3
+  },
+  {
+   "answer": "Trustly",
+   "tier": 3
+  },
+  {
+   "answer": "Satispay",
+   "tier": 3
+  },
+  {
+   "answer": "Payconiq",
+   "tier": 3
+  },
+  {
+   "answer": "Elo",
+   "tier": 3
+  },
+  {
+   "answer": "Hipercard",
+   "tier": 3
+  },
+  {
+   "answer": "RuPay",
+   "tier": 3
+  },
+  {
+   "answer": "Mir",
+   "tier": 3
+  },
+  {
+   "answer": "Troy",
+   "tier": 3
+  },
+  {
+   "answer": "Verve",
+   "tier": 3
+  },
+  {
+   "answer": "BC Card",
+   "tier": 3
+  },
+  {
+   "answer": "Interswitch",
+   "tier": 3
+  },
+  {
+   "answer": "Napas",
+   "tier": 3
+  },
+  {
+   "answer": "PromptPay",
+   "tier": 3
+  },
+  {
+   "answer": "DuitNow",
+   "tier": 3
+  },
+  {
+   "answer": "NETS",
+   "tier": 3
+  },
+  {
+   "answer": "EasyCard",
+   "tier": 3
+  },
+  {
+   "answer": "Jaringan Prima",
+   "tier": 3
+  },
+  {
+   "answer": "GPN",
+   "tier": 3
+  },
+  {
+   "answer": "Charge card",
+   "aliases": [
+    "Charga-Plate",
+    "Charge plate"
+   ],
+   "tier": 3,
+   "lore": "Before plastic: little metal plates that department stores issued from the 1930s."
+  },
+  {
+   "answer": "Hawala",
+   "tier": 6,
+   "lenient": [
+    {
+     "line": "Old ways to send money without moving coin: hawala brokers' trust, Italian bills of exchange, Tang China's \"flying money\" notes."
+    }
+   ]
+  },
+  {
+   "answer": "Hundi",
+   "tier": 6,
+   "lenient": [
+    {
+     "line": "Old ways to send money without moving coin: hawala brokers' trust, Italian bills of exchange, Tang China's \"flying money\" notes."
+    }
+   ]
+  },
+  {
+   "answer": "Fei qian",
+   "tier": 6,
+   "lenient": [
+    {
+     "line": "Old ways to send money without moving coin: hawala brokers' trust, Italian bills of exchange, Tang China's \"flying money\" notes."
+    }
+   ]
+  },
+  {
+   "answer": "Flying money",
+   "tier": 6,
+   "lenient": [
+    {
+     "line": "Old ways to send money without moving coin: hawala brokers' trust, Italian bills of exchange, Tang China's \"flying money\" notes."
+    }
+   ]
+  },
+  {
+   "answer": "Bill of exchange",
+   "tier": 6,
+   "lenient": [
+    {
+     "line": "Old ways to send money without moving coin: hawala brokers' trust, Italian bills of exchange, Tang China's \"flying money\" notes."
+    }
+   ]
+  },
+  {
+   "answer": "Lettre de change",
+   "tier": 6,
+   "lenient": [
+    {
+     "line": "Old ways to send money without moving coin: hawala brokers' trust, Italian bills of exchange, Tang China's \"flying money\" notes."
+    }
+   ]
+  },
+  {
+   "answer": "Tyro",
+   "tier": 3,
+   "aliases": [
+    "Tyro EFTPOS"
+   ]
+  },
+  {
+   "answer": "Adyen",
+   "tier": 3
+  },
+  {
+   "answer": "Worldpay",
+   "tier": 3
+  },
+  {
+   "answer": "Fiserv",
+   "tier": 3,
+   "aliases": [
+    "First Data"
+   ]
+  },
+  {
+   "answer": "Global Payments",
+   "tier": 3
+  },
+  {
+   "answer": "Braintree",
+   "tier": 3
+  },
+  {
+   "answer": "Checkout.com",
+   "tier": 3
+  },
+  {
+   "answer": "Paddle",
+   "tier": 3
+  },
+  {
+   "answer": "Mollie",
+   "tier": 3
+  },
+  {
+   "answer": "Razorpay",
+   "tier": 3
+  },
+  {
+   "answer": "PayU",
+   "tier": 3
+  },
+  {
+   "answer": "Paysafe",
+   "tier": 3,
+   "aliases": [
+    "Paysafecard"
+   ]
+  },
+  {
+   "answer": "Skrill",
+   "tier": 3
+  },
+  {
+   "answer": "Neteller",
+   "tier": 3
+  },
+  {
+   "answer": "Ecopayz",
+   "tier": 3
+  },
+  {
+   "answer": "Payeer",
+   "tier": 3
+  },
+  {
+   "answer": "POLi",
+   "tier": 3,
+   "aliases": [
+    "POLi Payments"
+   ]
+  },
+  {
+   "answer": "Australia Post Load&Go",
+   "tier": 3,
+   "aliases": [
+    "Load&Go"
+   ]
+  },
+  {
+   "answer": "Vanilla Visa",
+   "tier": 3,
+   "aliases": [
+    "Vanilla card",
+    "Vanilla gift card"
+   ]
+  },
+  {
+   "answer": "Prezzee",
+   "tier": 3,
+   "aliases": [
+    "Prezzee card"
+   ]
+  },
+  {
+   "answer": "Gift card",
+   "tier": 3,
+   "aliases": [
+    "Gift cards",
+    "Coles Mastercard gift card"
+   ]
+  },
+  {
+   "answer": "Woolworths Everyday",
+   "tier": 3,
+   "aliases": [
+    "Everyday Pay",
+    "Everyday Rewards"
+   ]
+  },
+  {
+   "answer": "Flybuys",
+   "tier": 3
+  },
+  {
+   "answer": "Qantas Frequent Flyer",
+   "tier": 3
+  },
+  {
+   "answer": "Velocity",
+   "tier": 3,
+   "aliases": [
+    "Velocity Frequent Flyer"
+   ]
+  },
+  {
+   "answer": "Monzo",
+   "tier": 3
+  },
+  {
+   "answer": "Starling",
+   "tier": 3,
+   "aliases": [
+    "Starling Bank"
+   ]
+  },
+  {
+   "answer": "N26",
+   "tier": 3
+  },
+  {
+   "answer": "Chime",
+   "tier": 3
+  },
+  {
+   "answer": "SoFi",
+   "tier": 3
+  },
+  {
+   "answer": "Curve",
+   "tier": 3,
+   "aliases": [
+    "Curve card"
+   ]
+  },
+  {
+   "answer": "Paysend",
+   "tier": 3
+  },
+  {
+   "answer": "Xoom",
+   "tier": 3
+  },
+  {
+   "answer": "Azimo",
+   "tier": 3
+  },
+  {
+   "answer": "Ria",
+   "tier": 3,
+   "aliases": [
+    "Ria Money Transfer"
+   ]
+  },
+  {
+   "answer": "Small World",
+   "tier": 3
+  },
+  {
+   "answer": "Instarem",
+   "tier": 3
+  },
+  {
+   "answer": "Cirrus network",
+   "tier": 3
+  },
+  {
+   "answer": "Interlink",
+   "tier": 3
+  },
+  {
+   "answer": "Pulse",
+   "tier": 3,
+   "aliases": [
+    "PULSE network"
+   ]
+  },
+  {
+   "answer": "NYCE",
+   "tier": 3
+  },
+  {
+   "answer": "Accel",
+   "tier": 3
+  },
+  {
+   "answer": "Shazam",
+   "tier": 3
+  },
+  {
+   "answer": "Interac e-Transfer",
+   "tier": 3,
+   "aliases": [
+    "e-Transfer"
+   ]
+  },
+  {
+   "answer": "Faster Payments",
+   "tier": 3
+  },
+  {
+   "answer": "Pay by Bank",
+   "tier": 3
+  },
+  {
+   "answer": "Open Banking",
+   "tier": 3
+  },
+  {
+   "answer": "SEPA",
+   "tier": 3,
+   "aliases": [
+    "SEPA Instant"
+   ]
+  },
+  {
+   "answer": "SWIFT",
+   "tier": 3,
+   "aliases": [
+    "SWIFT transfer"
+   ]
+  },
+  {
+   "answer": "Fedwire",
+   "tier": 3
+  },
+  {
+   "answer": "ACH",
+   "tier": 3
+  },
+  {
+   "answer": "Zelle Pay",
+   "tier": 3
+  },
+  {
+   "answer": "RTP",
+   "tier": 3
+  },
+  {
+   "answer": "FedNow",
+   "tier": 3
+  },
+  {
+   "answer": "UPI Lite",
+   "tier": 3
+  },
+  {
+   "answer": "BHIM",
+   "tier": 3,
+   "aliases": [
+    "BHIM UPI"
+   ]
+  },
+  {
+   "answer": "Paytm Wallet",
+   "tier": 3
+  },
+  {
+   "answer": "PhonePe UPI",
+   "tier": 3
+  },
+  {
+   "answer": "Google Pay India",
+   "tier": 3,
+   "aliases": [
+    "GPay India"
+   ]
+  },
+  {
+   "answer": "Amazon Pay India",
+   "tier": 3
+  },
+  {
+   "answer": "MobiKwik",
+   "tier": 3
+  },
+  {
+   "answer": "Freecharge",
+   "tier": 3
+  },
+  {
+   "answer": "QRIS",
+   "tier": 3
+  },
+  {
+   "answer": "ShopeePay",
+   "tier": 3
+  },
+  {
+   "answer": "Lazada Wallet",
+   "tier": 3
+  },
+  {
+   "answer": "LinkAja",
+   "tier": 3
+  },
+  {
+   "answer": "Maya",
+   "tier": 3,
+   "aliases": [
+    "PayMaya"
+   ]
+  },
+  {
+   "answer": "Boost",
+   "tier": 3,
+   "aliases": [
+    "Boost wallet"
+   ]
+  },
+  {
+   "answer": "Momo",
+   "tier": 3
+  },
+  {
+   "answer": "ZaloPay",
+   "tier": 3
+  },
+  {
+   "answer": "TrueMoney",
+   "tier": 3
+  },
+  {
+   "answer": "Rabbit LINE Pay",
+   "tier": 3
+  },
+  {
+   "answer": "Samsung Wallet Pay",
+   "tier": 3
+  },
+  {
+   "answer": "Merpay",
+   "tier": 3
+  },
+  {
+   "answer": "QUICPay",
+   "tier": 3
+  },
+  {
+   "answer": "nanaco",
+   "tier": 3
+  },
+  {
+   "answer": "WAON",
+   "tier": 3
+  },
+  {
+   "answer": "PASMO",
+   "tier": 3
+  },
+  {
+   "answer": "ICOCA",
+   "tier": 3
+  },
+  {
+   "answer": "Yandex Pay",
+   "tier": 3,
+   "aliases": [
+    "Yandex Money",
+    "YooMoney"
+   ]
+  },
+  {
+   "answer": "Qiwi",
+   "tier": 3
+  },
+  {
+   "answer": "SberPay",
+   "tier": 3
+  },
+  {
+   "answer": "Mir Pay",
+   "tier": 3
+  },
+  {
+   "answer": "M-Pesa Safaricom",
+   "tier": 3
+  },
+  {
+   "answer": "MTN MoMo",
+   "tier": 3,
+   "aliases": [
+    "MTN Mobile Money"
+   ]
+  },
+  {
+   "answer": "Airtel Money",
+   "tier": 3
+  },
+  {
+   "answer": "Orange Money",
+   "tier": 3
+  },
+  {
+   "answer": "OPay",
+   "tier": 3
+  },
+  {
+   "answer": "PalmPay",
+   "tier": 3
+  },
+  {
+   "answer": "Chipper Cash",
+   "tier": 3
+  },
+  {
+   "answer": "Mercado Pago",
+   "tier": 3
+  },
+  {
+   "answer": "PicPay",
+   "tier": 3
+  },
+  {
+   "answer": "Nubank",
+   "tier": 3,
+   "aliases": [
+    "Nu"
+   ]
+  },
+  {
+   "answer": "PagSeguro",
+   "tier": 3,
+   "aliases": [
+    "PagBank"
+   ]
+  },
+  {
+   "answer": "Rappi Pay",
+   "tier": 3
+  },
+  {
+   "answer": "Nequi",
+   "tier": 3
+  },
+  {
+   "answer": "Daviplata",
+   "tier": 3
+  },
+  {
+   "answer": "Yape",
+   "tier": 3
+  },
+  {
+   "answer": "Plin",
+   "tier": 3
+  },
+  {
+   "answer": "Ualá",
+   "tier": 3
+  },
+  {
+   "answer": "OXXO",
+   "tier": 3,
+   "aliases": [
+    "Oxxo Pay"
+   ]
+  },
+  {
+   "answer": "Boleto",
+   "tier": 3,
+   "aliases": [
+    "Boleto Bancário"
+   ]
+  },
+  {
+   "answer": "Ethereum",
+   "tier": 3,
+   "aliases": [
+    "Ether",
+    "ETH"
+   ]
+  },
+  {
+   "answer": "Litecoin",
+   "tier": 3
+  },
+  {
+   "answer": "Dogecoin",
+   "tier": 3,
+   "aliases": [
+    "Doge"
+   ]
+  },
+  {
+   "answer": "Tether",
+   "tier": 3,
+   "aliases": [
+    "USDT"
+   ]
+  },
+  {
+   "answer": "USDC",
+   "tier": 3,
+   "aliases": [
+    "USD Coin"
+   ]
+  },
+  {
+   "answer": "Ripple",
+   "tier": 3,
+   "aliases": [
+    "XRP"
+   ]
+  },
+  {
+   "answer": "Solana",
+   "tier": 3
+  },
+  {
+   "answer": "Monero",
+   "tier": 3
+  },
+  {
+   "answer": "Kraken",
+   "tier": 3
+  },
+  {
+   "answer": "Lightning Network",
+   "tier": 3,
+   "aliases": [
+    "Lightning"
+   ]
+  },
+  {
+   "answer": "e-CNY",
+   "tier": 3,
+   "aliases": [
+    "Digital yuan",
+    "Digital renminbi"
+   ]
+  },
+  {
+   "answer": "Digital pound",
+   "tier": 3,
+   "aliases": [
+    "Digital euro",
+    "CBDC"
+   ]
+  },
+  {
+   "answer": "Carte Blanche",
+   "tier": 3
+  },
+  {
+   "answer": "Sears card",
+   "tier": 3,
+   "aliases": [
+    "Sears Discover"
+   ]
+  },
+  {
+   "answer": "Eurocard",
+   "tier": 3
+  },
+  {
+   "answer": "Interbank",
+   "tier": 3
+  },
+  {
+   "answer": "Chargex",
+   "tier": 3
+  },
+  {
+   "answer": "Barclaycard Visa",
+   "tier": 3
+  },
+  {
+   "answer": "Optima",
+   "tier": 3
+  },
+  {
+   "answer": "Blue from American Express",
+   "tier": 3,
+   "aliases": [
+    "Amex Blue"
+   ]
+  },
+  {
+   "answer": "Black Amex",
+   "tier": 3,
+   "aliases": [
+    "Amex Centurion"
+   ]
+  },
+  {
+   "answer": "Myer card",
+   "tier": 3,
+   "aliases": [
+    "Myer one"
+   ]
+  },
+  {
+   "answer": "David Jones card",
+   "tier": 3,
+   "aliases": [
+    "David Jones Amex"
+   ]
+  },
+  {
+   "answer": "Harvey Norman card",
+   "tier": 3,
+   "aliases": [
+    "GE card"
+   ]
+  },
+  {
+   "answer": "Kmart Pay",
+   "tier": 3,
+   "aliases": [
+    "Kmart card"
+   ]
+  },
+  {
+   "answer": "Bunnings PowerPass",
+   "tier": 3,
+   "aliases": [
+    "PowerPass"
+   ]
+  },
+  {
+   "answer": "Target REDcard",
+   "tier": 3,
+   "aliases": [
+    "Redcard"
+   ]
+  },
+  {
+   "answer": "Costco card",
+   "tier": 3,
+   "aliases": [
+    "Costco membership"
+   ]
+  },
+  {
+   "answer": "Amazon card",
+   "tier": 3,
+   "aliases": [
+    "Amazon Prime card",
+    "Amazon Store Card"
+   ]
+  },
+  {
+   "answer": "Apple Card Titanium",
+   "tier": 3
+  },
+  {
+   "answer": "Uber Cash",
+   "tier": 3
+  },
+  {
+   "answer": "Uber Eats",
+   "tier": 3
+  },
+  {
+   "answer": "DoorDash",
+   "tier": 3
+  },
+  {
+   "answer": "Starbucks card",
+   "tier": 3,
+   "aliases": [
+    "Starbucks app"
+   ]
+  },
+  {
+   "answer": "PayPal Honey",
+   "tier": 3
+  },
+  {
+   "answer": "Afterpay Plus",
+   "tier": 3
+  },
+  {
+   "answer": "Latitude 28 Degrees",
+   "tier": 3
+  },
+  {
+   "answer": "Coles card",
+   "tier": 3,
+   "aliases": [
+    "Coles Pay"
+   ]
+  },
+  {
+   "answer": "Woolworths Pay",
+   "tier": 3,
+   "aliases": [
+    "Everyday Pay Woolworths"
+   ]
+  },
+  {
+   "answer": "Ampol",
+   "tier": 3,
+   "aliases": [
+    "Ampol card"
+   ]
+  },
+  {
+   "answer": "Shell card",
+   "tier": 3
+  },
+  {
+   "answer": "Caltex StarCard",
+   "tier": 3,
+   "aliases": [
+    "StarCard"
+   ]
+  },
+  {
+   "answer": "Motorpass",
+   "tier": 3
+  },
+  {
+   "answer": "WEX",
+   "tier": 3
+  },
+  {
+   "answer": "Cashrewards",
+   "tier": 3
+  },
+  {
+   "answer": "ShopBack",
+   "tier": 3
+  },
+  {
+   "answer": "Rakuten",
+   "tier": 3,
+   "aliases": [
+    "Rakuten Cashback"
+   ]
+  },
+  {
+   "answer": "PayPass",
+   "tier": 3,
+   "aliases": [
+    "Mastercard PayPass"
+   ]
+  },
+  {
+   "answer": "payWave",
+   "tier": 3,
+   "aliases": [
+    "Visa payWave"
+   ]
+  },
+  {
+   "answer": "Laybuy NZ",
+   "tier": 3
+  },
+  {
+   "answer": "Genoapay",
+   "tier": 3
+  },
+  {
+   "answer": "Q Card",
+   "tier": 3,
+   "aliases": [
+    "Q Mastercard"
+   ]
+  },
+  {
+   "answer": "Farmers card",
+   "tier": 3
+  },
+  {
+   "answer": "Gem Visa NZ",
+   "tier": 3
+  },
+  {
+   "answer": "Kiwibank",
+   "tier": 3
+  },
+  {
+   "answer": "ASB",
+   "tier": 3
+  },
+  {
+   "answer": "Westpac NZ",
+   "tier": 3
+  },
+  {
+   "answer": "BNZ",
+   "tier": 3
+  },
+  {
+   "answer": "Paymark",
+   "tier": 3
+  },
+  {
+   "answer": "Windcave",
+   "tier": 3,
+   "aliases": [
+    "Payment Express"
+   ]
+  },
+  {
+   "answer": "POLi NZ",
+   "tier": 3
+  },
+  {
+   "answer": "Prezzy card",
+   "tier": 3,
+   "aliases": [
+    "Prezzy"
+   ]
+  },
+  {
+   "answer": "Bitcoin ATM",
+   "tier": 3,
+   "aliases": [
+    "Crypto ATM"
+   ],
+   "lenient": [
+    {
+     "line": "A machine for paying, if not a brand. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "ATM",
+   "tier": 3,
+   "aliases": [
+    "Cash machine",
+    "Hole in the wall",
+    "Cashpoint",
+    "Redi teller",
+    "Handybank"
+   ],
+   "lenient": [
+    {
+     "line": "A machine for paying, if not a brand. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Libra",
+   "aliases": [
+    "Diem"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Facebook's own money, announced in 2019 and dropped in 2022. Counted as a brand that nearly was."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Card",
+   "aliases": [
+    "Credit card",
+    "Debit",
+    "Plastic",
+    "Tap",
+    "Contactless",
+    "Wallet",
+    "Money"
+   ],
+   "reason": "Which brand? The deep wants a name stamped on the card."
+  }
+ ],
+ "section": "Banking"
+}

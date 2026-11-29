@@ -1,0 +1,77 @@
+id: anatomy-medical-jobs
+text: Name a job in health or medicine.
+flavor: The ship's surgeon also cut hair, pulled teeth and sang at funerals. It was a small ship.
+rules: Any job, profession or specialist role in healthcare, medicine or caring for the sick.
+section: Medicine
+---
+1 Doctor | GP | General practitioner | Family doctor | Physician
+1 Nurse | Registered nurse | RN | Enrolled nurse | Nurses
+1 Surgeon
+1 Dentist
+1 Paramedic | Ambulance officer | Ambo | Ambulance driver
+1 Pharmacist | Chemist
+1 Vet | Veterinarian
+1 Physiotherapist | Physio
+1 Midwife
+2 Psychologist | Psychiatrist | Counsellor | Therapist
+2 Optometrist | Optician | Ophthalmologist | Eye doctor
+2 Anaesthetist | Anesthetist | Anesthesiologist
+2 Radiographer | Radiologist | Sonographer | X-ray technician
+2 Occupational therapist | OT
+2 Speech pathologist | Speech therapist | Speechie
+2 Dietitian | Nutritionist
+2 Chiropractor | Osteopath
+2 Podiatrist
+2 Paediatrician | Pediatrician
+2 Cardiologist | Heart surgeon
+2 Neurologist | Neurosurgeon | Brain surgeon
+2 Oncologist
+2 Dermatologist
+2 Obstetrician | Gynaecologist | Gynecologist | OBGYN
+2 Orthopaedic surgeon | Orthopedic surgeon
+2 Orthodontist | Dental hygienist | Dental nurse | Dental assistant
+2 Pathologist | Lab technician | Medical scientist | Phlebotomist
+2 Coroner | Forensic pathologist | Medical examiner
+2 Audiologist
+2 Exercise physiologist
+2 Personal care worker | Aged care worker | Carer | Disability support worker | Support worker
+2 Wardsperson | Orderly | Porter
+2 Medical receptionist | Practice manager | Receptionist | Hospital receptionist
+2 Hospital chaplain | Chaplain
+2 Social worker
+2 Emergency doctor | ED doctor | Intensivist
+2 Flying doctor | Royal Flying Doctor
+2 Surgeon general | Chief medical officer | Chief health officer
+2 Epidemiologist
+2 Pharmacologist
+2 Geriatrician
+2 Endocrinologist
+2 Gastroenterologist
+2 Urologist
+2 Nephrologist
+2 Rheumatologist
+2 Haematologist | Hematologist
+2 Immunologist | Allergist
+2 Plastic surgeon | Cosmetic surgeon
+2 ENT | Ear nose and throat surgeon | Otolaryngologist
+2 Pulmonologist | Respiratory physician
+2 Intern | Resident | Registrar | Junior doctor | Consultant | Specialist
+2 Nurse practitioner | Clinical nurse specialist
+2 Lifeguard | First aider | Lifesaver
+2 Masseur | Massage therapist | Myotherapist
+2 Acupuncturist
+2 Naturopath | Herbalist | Homeopath
+2 Paramedic practitioner
+2 Medical researcher | Scientist
+2 Genetic counsellor
+2 Prosthetist | Orthotist
+2 Perfusionist :: A perfusionist runs the heart-lung machine that keeps a patient alive while their heart is stopped for surgery.
+2 Embalmer | Mortician
+3 Anaesthetic technician
+3 Cytologist
+3 Toxicologist
+3 Doula
+3 Sterilisation technician | CSSD technician
+4 Barber-surgeon :: Barber-surgeons cut hair and limbs alike. The red and white barber's pole recalls the blood and bandages.
+4 Leech collector :: Leech collectors waded into ponds and let leeches bite their legs, then sold them to doctors for bloodletting.
+6 Apothecary :: The apothecary mixed and sold medicines. The Worshipful Society of Apothecaries in London was founded in 1617.

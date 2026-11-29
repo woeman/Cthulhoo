@@ -1,0 +1,566 @@
+{
+ "id": "marketing-biscuits",
+ "text": "Name a biscuit or cookie.",
+ "category": "food",
+ "flavor": "Dunked in tea until they fall apart. The deep catches every crumb that sinks.",
+ "rules": "Any brand or kind of sweet or savoury biscuit, cookie or cracker, by its name.",
+ "answers": [
+  {
+   "answer": "Tim Tam",
+   "aliases": [
+    "Tim Tams"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Anzac biscuit",
+   "aliases": [
+    "Anzac",
+    "Anzac biscuits",
+    "Anzac cookie"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Oreo",
+   "aliases": [
+    "Oreos"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Chocolate chip cookie",
+   "aliases": [
+    "Choc chip cookie",
+    "Chocolate chip",
+    "Choc chip"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Shortbread",
+   "tier": 1
+  },
+  {
+   "answer": "Gingerbread",
+   "aliases": [
+    "Gingerbread man",
+    "Ginger nut",
+    "Ginger nuts",
+    "Ginger snap"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Arnott's Scotch Finger",
+   "aliases": [
+    "Scotch Finger",
+    "Scotch Fingers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Monte Carlo",
+   "aliases": [
+    "Monte Carlos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Iced VoVo",
+   "aliases": [
+    "Vovo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mint Slice",
+   "tier": 2
+  },
+  {
+   "answer": "Kingston",
+   "aliases": [
+    "Kingstons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Venetian",
+   "aliases": [
+    "Venetians"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Teddy Bear",
+   "aliases": [
+    "Teddy Bear biscuits",
+    "Teddies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Milk Arrowroot",
+   "aliases": [
+    "Arrowroot",
+    "Milk Arrowroots"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nice",
+   "aliases": [
+    "Nice biscuits"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marie",
+   "aliases": [
+    "Marie biscuit",
+    "Milk Coffee"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Granita",
+   "tier": 2
+  },
+  {
+   "answer": "Butternut Snap",
+   "aliases": [
+    "Butternut Snaps"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Choc Ripple",
+   "aliases": [
+    "Chocolate Ripple",
+    "Choc Ripples"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wagon Wheel",
+   "aliases": [
+    "Wagon Wheels"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gaiety",
+   "tier": 2
+  },
+  {
+   "answer": "Shapes",
+   "tier": 2
+  },
+  {
+   "answer": "Barbecue Shapes",
+   "tier": 2,
+   "aliases": [
+    "BBQ Shapes"
+   ]
+  },
+  {
+   "answer": "Pizza Shapes",
+   "tier": 2
+  },
+  {
+   "answer": "Chicken Crimpy",
+   "tier": 2
+  },
+  {
+   "answer": "Cheddar Shapes",
+   "tier": 2
+  },
+  {
+   "answer": "Jatz",
+   "tier": 2
+  },
+  {
+   "answer": "Saladas",
+   "aliases": [
+    "Salada"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vita-Weat",
+   "tier": 2
+  },
+  {
+   "answer": "Sao",
+   "aliases": [
+    "Saos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cruskits",
+   "tier": 2
+  },
+  {
+   "answer": "Ritz",
+   "aliases": [
+    "Ritz crackers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Savoy",
+   "aliases": [
+    "Savoys"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Digestive",
+   "aliases": [
+    "Digestives",
+    "Chocolate digestive",
+    "McVitie's Digestive"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hobnob",
+   "aliases": [
+    "Hobnobs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jammie Dodger",
+   "aliases": [
+    "Jammie Dodgers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Custard cream",
+   "aliases": [
+    "Custard creams"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bourbon",
+   "aliases": [
+    "Bourbon biscuit",
+    "Bourbons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rich Tea",
+   "tier": 3
+  },
+  {
+   "answer": "Jaffa Cake",
+   "aliases": [
+    "Jaffa Cakes"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A cake by law in Britain, but the deep calls it a biscuit."
+    }
+   ]
+  },
+  {
+   "answer": "Garibaldi",
+   "tier": 3
+  },
+  {
+   "answer": "Penguin",
+   "tier": 3
+  },
+  {
+   "answer": "Club",
+   "tier": 3
+  },
+  {
+   "answer": "Party Ring",
+   "aliases": [
+    "Party Rings"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fig roll",
+   "aliases": [
+    "Fig rolls",
+    "Fig Newton",
+    "Fig Newtons"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chips Ahoy",
+   "tier": 3
+  },
+  {
+   "answer": "Snickerdoodle",
+   "tier": 3
+  },
+  {
+   "answer": "Macaron",
+   "aliases": [
+    "Macarons",
+    "Macaroon",
+    "Macaroons"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Biscotti",
+   "aliases": [
+    "Cantucci"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Amaretti",
+   "aliases": [
+    "Amaretto biscuit"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Florentine",
+   "aliases": [
+    "Florentines"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brandy snap",
+   "aliases": [
+    "Brandy snaps"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Melting moment",
+   "aliases": [
+    "Melting moments",
+    "Yo-yo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jam drop",
+   "aliases": [
+    "Jam drops",
+    "Thumbprint"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Afghan",
+   "aliases": [
+    "Afghans"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Belgian biscuit",
+   "aliases": [
+    "Belgian slice"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oatmeal raisin",
+   "aliases": [
+    "Oatmeal cookie",
+    "Oat cookie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Peanut butter cookie",
+   "tier": 3
+  },
+  {
+   "answer": "Stroopwafel",
+   "aliases": [
+    "Stroopwafels"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Speculoos",
+   "aliases": [
+    "Biscoff",
+    "Lotus biscuit"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pocky",
+   "tier": 3
+  },
+  {
+   "answer": "Fortune cookie",
+   "aliases": [
+    "Fortune cookies"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wafer",
+   "aliases": [
+    "Wafers",
+    "Pink wafer",
+    "Pink wafers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tic Toc",
+   "aliases": [
+    "Tic Tocs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Malt-O-Milk",
+   "tier": 3
+  },
+  {
+   "answer": "Tiny Teddy",
+   "aliases": [
+    "Tiny Teddies"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lebkuchen",
+   "tier": 3
+  },
+  {
+   "answer": "Pfeffernüsse",
+   "tier": 3
+  },
+  {
+   "answer": "Speculaas",
+   "tier": 3
+  },
+  {
+   "answer": "Madeleine",
+   "aliases": [
+    "Madeleines"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Langue de chat",
+   "tier": 3
+  },
+  {
+   "answer": "Alfajor",
+   "aliases": [
+    "Alfajores"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Polvorón",
+   "tier": 3
+  },
+  {
+   "answer": "Rugelach",
+   "tier": 3
+  },
+  {
+   "answer": "Hamantaschen",
+   "tier": 3
+  },
+  {
+   "answer": "Kourabiedes",
+   "tier": 3
+  },
+  {
+   "answer": "Krumkake",
+   "tier": 3
+  },
+  {
+   "answer": "Graham cracker",
+   "aliases": [
+    "Graham crackers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Animal crackers",
+   "tier": 3
+  },
+  {
+   "answer": "Water cracker",
+   "aliases": [
+    "Water crackers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cream cracker",
+   "aliases": [
+    "Cream crackers"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hardtack",
+   "aliases": [
+    "Ship's biscuit"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A sailor's biscuit, hard as a plank. The deep has eaten many."
+    }
+   ]
+  },
+  {
+   "answer": "Anzac tile",
+   "aliases": [
+    "Anzac wafer"
+   ],
+   "tier": 6,
+   "lore": "A rock-hard ration biscuit sent to Australian soldiers in the First World War. Some were so tough they were used as postcards."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Biscuit",
+   "aliases": [
+    "Biscuits",
+    "Cookie",
+    "Cookies",
+    "Cracker",
+    "Crackers",
+    "Cake",
+    "Slice",
+    "Arnott's"
+   ],
+   "reason": "Which biscuit? The deep wants a name."
+  },
+  {
+   "answer": "Scone",
+   "aliases": [
+    "Scones",
+    "Muffin",
+    "Doughnut",
+    "Donut",
+    "Lamington",
+    "Pavlova",
+    "Croissant"
+   ],
+   "reason": "A sweet treat, but not a biscuit."
+  }
+ ],
+ "section": "Brands"
+}

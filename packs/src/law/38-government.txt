@@ -1,0 +1,60 @@
+id: law-government
+text: Name a part, level or job in Australian government.
+flavor: Parliament sits in Canberra. Something older sits in session in the trench and has never adjourned.
+rules: Any level, house, office or role in Australia's federal, state, territory or local government.
+section: Foundations
+---
+1 Prime Minister | PM
+1 Parliament | Federal Parliament | Parliament House
+1 Senate | Senators | Senator
+1 House of Representatives | House of Reps | Lower house | MPs | Members of Parliament
+1 Local council | Council | Councils | Local government | Mayor | Councillors
+1 State government | State parliament | Premier | Premiers
+2 Federal government | Commonwealth | Commonwealth government | Federal
+2 Governor-General | Governor General :: The Governor-General represents the King and formally appoints the Prime Minister.
+2 Governor | State governor
+2 King | Monarch | The Crown | King Charles | Queen
+2 Cabinet | Ministers | Minister | Cabinet minister
+2 Treasurer
+2 Deputy Prime Minister | Deputy PM
+2 Opposition | Leader of the Opposition | Shadow minister | Shadow cabinet
+2 Speaker | Speaker of the House
+2 President of the Senate
+2 Chief Minister :: The NT and the ACT have a Chief Minister instead of a Premier.
+2 Lord Mayor
+2 High Court | Courts | Judiciary
+2 Constitution
+2 Public service | Public servants | Departments | Government departments
+2 Electorates | Electorate | Seats | Divisions
+2 Upper house | Legislative Council
+2 Legislative Assembly | House of Assembly
+2 Backbenchers | Backbench | Frontbench
+2 Crossbench | Independents | Teals
+2 Political parties | Labor | Liberal | Nationals | Greens | One Nation | Coalition
+2 Whip | Party whip
+2 Attorney-General | Attorney General
+2 Foreign Minister | Defence Minister | Health Minister | Education Minister
+2 Executive | Legislature | Separation of powers
+2 Question Time
+2 Hansard :: Hansard is the word-for-word record of what is said in parliament.
+2 Budget | Federal budget
+2 Bills | Acts | Laws | Legislation
+2 Royal assent
+2 Electoral Commission | AEC | Australian Electoral Commission
+2 Senate estimates | Estimates
+2 Committees | Parliamentary committees
+2 Territories | ACT | Northern Territory | NT
+2 Shire | Shire president
+2 Ombudsman | Auditor-General
+2 Canberra
+2 Federation | 1901
+2 Referendum | Referendums
+2 Clerk of the House | Usher of the Black Rod | Black Rod | Serjeant-at-Arms | Sergeant-at-Arms
+2 Mace :: The mace in the House of Representatives is a symbol of the Speaker's authority.
+2 Double dissolution :: A double dissolution sends both houses of parliament to an election at once, to break a deadlock.
+2 Ministry | Portfolio
+3 Executive Council | Federal Executive Council
+3 Joint sitting
+3 Unicameral | One house :: Queensland abolished its upper house in 1922, so it has only one house of parliament.
+3 Westminster system
+6 Dismissal | The Dismissal :: In 1975 Governor-General Sir John Kerr dismissed Prime Minister Gough Whitlam, the only time this has happened in Australia.

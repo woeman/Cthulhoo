@@ -1,0 +1,37 @@
+id: languages-french-speaking
+text: Name a country where French is an official language.
+flavor: "Bonjour," says the voice from the trench. It speaks every language. French is simply its favourite.
+rules: Any country where French is an official or co-official language at national level.
+section: World languages
+---
+1 France
+1 Canada
+1 Belgium
+1 Switzerland
+2 Luxembourg
+2 Monaco
+2 Haiti
+2 Senegal
+2 Ivory Coast | Côte d'Ivoire | Cote d'Ivoire
+2 Democratic Republic of the Congo | DR Congo | DRC | Congo-Kinshasa | Zaire
+2 Republic of the Congo | Congo | Congo-Brazzaville
+2 Cameroon
+2 Madagascar
+2 Guinea
+2 Benin
+2 Togo
+3 Burkina Faso :: Burkina Faso made French a "working language" instead of an official one in 2023. We still count it.
+3 Niger :: Niger made Hausa its national language in 2025, with French kept as a working language. We still count it.
+2 Chad
+2 Central African Republic | CAR
+2 Gabon
+2 Burundi
+2 Rwanda
+2 Djibouti
+2 Comoros
+2 Seychelles
+6 Vanuatu :: Vanuatu has three official languages: Bislama, English and French, left over from its joint British and French rule until 1980.
+2 Equatorial Guinea
+3 Mali :: Mali dropped French as an official language in 2023, keeping it as a working language. We still count it.
+x Algeria | Morocco | Tunisia | Lebanon | Mauritania :: French is widely spoken there, but it is not an official language.
+x New Caledonia | French Polynesia | Tahiti | Réunion | Reunion | Martinique | Guadeloupe | French Guiana | Mayotte | Quebec | Québec | Wallis and Futuna | Saint Pierre and Miquelon :: That one is French-speaking, but it is a territory or province, not a country.

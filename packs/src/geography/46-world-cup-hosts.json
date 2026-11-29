@@ -1,0 +1,403 @@
+{
+ "id": "geography-world-cup-hosts",
+ "text": "Name a country that has hosted the men's football World Cup.",
+ "category": "sport",
+ "flavor": "Every four years a nation opens its gates, and the whole world pours in like the tide.",
+ "rules": "Hosts and co-hosts of the men's FIFA World Cup, up to and including 2026. Future hosts don't count yet.",
+ "answers": [
+  {
+   "answer": "Brazil",
+   "aliases": [
+    "Brasil",
+    "Federative Republic of Brazil"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Qatar",
+   "aliases": [
+    "State of Qatar",
+    "Katar",
+    "Cutter",
+    "Kutter"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Russia",
+   "aliases": [
+    "Russian Federation",
+    "Rossiya",
+    "Rusha"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Germany",
+   "aliases": [
+    "West Germany",
+    "Deutschland",
+    "FRG",
+    "Federal Republic of Germany",
+    "BRD",
+    "Germany West"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "United States",
+   "aliases": [
+    "USA",
+    "US",
+    "America",
+    "United States of America",
+    "Estados Unidos",
+    "The States",
+    "US of A",
+    "USA 94",
+    "USA Canada Mexico",
+    "USA, Canada and Mexico",
+    "United States, Canada and Mexico",
+    "United States Canada Mexico",
+    "USA Mexico Canada"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "USA Canada Mexico"
+     ],
+     "line": "Three hosts in one breath. The deep counts the first and lets the other two go."
+    }
+   ]
+  },
+  {
+   "answer": "France",
+   "aliases": [
+    "Frans",
+    "France 98"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "South Africa",
+   "aliases": [
+    "RSA",
+    "Republic of South Africa",
+    "Mzansi",
+    "S Africa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "England",
+   "aliases": [
+    "United Kingdom",
+    "UK",
+    "Great Britain",
+    "Britain",
+    "GB",
+    "Blighty",
+    "Albion",
+    "England 66"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "United Kingdom",
+      "UK",
+      "Great Britain",
+      "Britain"
+     ],
+     "line": "The United Kingdom has four football teams, and only one hosted. The deep knows which. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Mexico",
+   "aliases": [
+    "United Mexican States",
+    "Estados Unidos Mexicanos",
+    "Mexico 86",
+    "Mexico 70",
+    "Mexico USA Canada",
+    "Mexico, USA and Canada",
+    "Mexico Canada USA"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Japan",
+   "aliases": [
+    "Nippon",
+    "Nihon",
+    "Japan and South Korea",
+    "Japan Korea",
+    "Japan and Korea"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Japan and Korea"
+     ],
+     "line": "Two hosts in one breath. The deep counts the first and quietly ignores the second."
+    }
+   ]
+  },
+  {
+   "answer": "South Korea",
+   "aliases": [
+    "Korea",
+    "Republic of Korea",
+    "Korea Republic",
+    "ROK",
+    "Hanguk",
+    "Daehan Minguk",
+    "South Korea and Japan",
+    "Korea Japan",
+    "Korea and Japan"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Korea"
+     ],
+     "line": "There are two Koreas, and only one hosted. The deep assumes the southern one. Counted."
+    },
+    {
+     "said": [
+      "Korea and Japan"
+     ],
+     "line": "Two hosts in one breath. The deep counts the first and quietly ignores the second."
+    }
+   ]
+  },
+  {
+   "answer": "Canada",
+   "aliases": [
+    "Canada USA Mexico",
+    "Canada, USA and Mexico",
+    "Canada Mexico USA",
+    "Canada, Mexico and USA"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Italy",
+   "aliases": [
+    "Italia",
+    "Italian Republic",
+    "Italia 90"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spain",
+   "aliases": [
+    "España",
+    "Kingdom of Spain",
+    "Espana 82"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Argentina",
+   "aliases": [
+    "Argentine Republic",
+    "Argentina 78"
+   ],
+   "tier": 3,
+   "lore": "Host and winner in 1978, under a military junta."
+  },
+  {
+   "answer": "Uruguay",
+   "aliases": [
+    "Oriental Republic of Uruguay"
+   ],
+   "tier": 4,
+   "lore": "Host and winner of the very first World Cup, in 1930, the centenary of its first constitution."
+  },
+  {
+   "answer": "Sweden",
+   "aliases": [
+    "Sverige",
+    "Kingdom of Sweden"
+   ],
+   "tier": 5,
+   "lore": "Host in 1958, when a 17-year-old Pelé scored twice in the final against the hosts."
+  },
+  {
+   "answer": "Chile",
+   "aliases": [
+    "Republic of Chile",
+    "Chilli"
+   ],
+   "tier": 5,
+   "lore": "Host in 1962, two years after the most powerful earthquake ever recorded struck the country."
+  },
+  {
+   "answer": "Switzerland",
+   "aliases": [
+    "Swiss",
+    "Schweiz",
+    "Suisse",
+    "Svizzera",
+    "Helvetia",
+    "Confoederatio Helvetica",
+    "Swiss Confederation"
+   ],
+   "tier": 6,
+   "lore": "Host in 1954, when West Germany beat the mighty Hungarians in the final: the Miracle of Bern."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Morocco",
+   "reason": "Co-hosting in 2030, after five failed bids. Not yet."
+  },
+  {
+   "answer": "Portugal",
+   "reason": "Co-hosting in 2030. Not yet."
+  },
+  {
+   "answer": "Paraguay",
+   "reason": "Will stage one of the centenary matches in 2030. Not yet."
+  },
+  {
+   "answer": "Saudi Arabia",
+   "aliases": [
+    "Saudi"
+   ],
+   "reason": "Hosting in 2034. Not yet."
+  },
+  {
+   "answer": "Australia",
+   "aliases": [
+    "New Zealand",
+    "Australia and New Zealand",
+    "Oz"
+   ],
+   "reason": "Co-hosted the 2023 Women's World Cup, never the men's."
+  },
+  {
+   "answer": "China",
+   "reason": "Hosted the Women's World Cup twice, never the men's."
+  },
+  {
+   "answer": "Netherlands",
+   "aliases": [
+    "Holland",
+    "Belgium"
+   ],
+   "reason": "Belgium and the Netherlands co-hosted Euro 2000, but neither has hosted a World Cup."
+  },
+  {
+   "answer": "Scotland",
+   "aliases": [
+    "Wales",
+    "Northern Ireland",
+    "Ireland"
+   ],
+   "reason": "Never hosted. In 1966 every match was played in England."
+  },
+  {
+   "answer": "North Korea",
+   "reason": "Never hosted. It was the South that co-hosted in 2002."
+  },
+  {
+   "answer": "East Germany",
+   "reason": "Never hosted, though it beat West Germany at the 1974 finals in the West."
+  },
+  {
+   "answer": "Soviet Union",
+   "aliases": [
+    "USSR"
+   ],
+   "reason": "Never hosted. Russia had to wait until 2018."
+  },
+  {
+   "answer": "Colombia",
+   "reason": "Chosen to host in 1986, then pulled out. Mexico stepped in."
+  },
+  {
+   "answer": "Austria",
+   "aliases": [
+    "Poland",
+    "Ukraine"
+   ],
+   "reason": "Has co-hosted a European Championship, but never a World Cup."
+  },
+  {
+   "answer": "North America",
+   "aliases": [
+    "CONCACAF"
+   ],
+   "reason": "Three countries share the 2026 finals. Name one of them."
+  },
+  {
+   "answer": "Europe",
+   "aliases": [
+    "South America",
+    "Asia",
+    "Oceania"
+   ],
+   "reason": "A continent. Name a country."
+  },
+  {
+   "answer": "Wembley",
+   "aliases": [
+    "Rio",
+    "Rio de Janeiro",
+    "Maracana",
+    "Moscow",
+    "Doha",
+    "Paris",
+    "London",
+    "Berlin",
+    "Rome",
+    "Madrid",
+    "Mexico City",
+    "Buenos Aires",
+    "Johannesburg",
+    "Montevideo",
+    "Lusail"
+   ],
+   "reason": "A stadium or a city. Name the country around it."
+  },
+  {
+   "answer": "Nigeria",
+   "aliases": [
+    "Egypt",
+    "Ghana",
+    "Cameroon",
+    "Senegal",
+    "Algeria",
+    "Tunisia",
+    "Ivory Coast",
+    "Kenya"
+   ],
+   "reason": "Never hosted. Africa's only finals so far were in 2010, far to the south."
+  },
+  {
+   "answer": "Turkey",
+   "aliases": [
+    "Greece",
+    "Croatia",
+    "Denmark",
+    "Norway",
+    "Hungary",
+    "Yugoslavia",
+    "Czechoslovakia",
+    "India"
+   ],
+   "reason": "Never hosted."
+  }
+ ],
+ "decoys": [
+  "Prussia"
+ ],
+ "section": "World"
+}

@@ -1,0 +1,4301 @@
+{
+ "id": "languages-ologies",
+ "text": "Name an -ology: the study of something.",
+ "category": "language",
+ "flavor": "There is a study of everything, if you look. Someone, somewhere, is studying the things that look back.",
+ "rules": "Any real field of study whose name ends in -ology or -logy. Words that only end that way, like apology, don't count.",
+ "answers": [
+  {
+   "answer": "Biology",
+   "aliases": [
+    "Byology",
+    "Bio",
+    "Biologist",
+    "Byologist"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Psychology",
+   "aliases": [
+    "Psycology",
+    "Physcology",
+    "Physchology",
+    "Pyschology",
+    "Phsycology",
+    "Psych",
+    "Psychologist",
+    "Psycologist",
+    "Physcologist",
+    "Physchologist",
+    "Pyschologist",
+    "Phsycologist"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Geology",
+   "aliases": [
+    "Geologist"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sociology",
+   "aliases": [
+    "Socology",
+    "Sociologist",
+    "Socologist"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Archaeology",
+   "aliases": [
+    "Archeology",
+    "Arkeology",
+    "Arkiology",
+    "Arkaeology",
+    "Archaeologist",
+    "Archeologist",
+    "Arkeologist",
+    "Arkiologist",
+    "Arkaeologist"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Zoology",
+   "aliases": [
+    "Zology",
+    "Zoologist",
+    "Zologist"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Theology",
+   "aliases": [
+    "Christian theology",
+    "Catholic theology",
+    "Islamic theology",
+    "Theologist",
+    "Christian theologist",
+    "Catholic theologist",
+    "Islamic theologist",
+    "Theologian"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Astrology",
+   "aliases": [
+    "Atrology",
+    "Asrology",
+    "Astrologist",
+    "Atrologist",
+    "Asrologist",
+    "Astrologer"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "line": "A field of study in the way that reading tea leaves is a field of study. The stars say it counts. So does the deep."
+    }
+   ]
+  },
+  {
+   "answer": "Ecology",
+   "aliases": [
+    "Ecologist"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Anthropology",
+   "aliases": [
+    "Anthro",
+    "Anthropologist"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Criminology",
+   "aliases": [
+    "Criminologist"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Radiology",
+   "aliases": [
+    "Radiologist"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cardiology",
+   "aliases": [
+    "Caridology",
+    "Cadriology",
+    "Cardology",
+    "Cartiology",
+    "Cardiologist",
+    "Caridologist",
+    "Cadriologist",
+    "Cardologist",
+    "Cartiologist"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dermatology",
+   "aliases": [
+    "Dermatologist"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Neurology",
+   "aliases": [
+    "Neurologist"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Meteorology",
+   "aliases": [
+    "Meterology",
+    "Metorology",
+    "Meteorologist",
+    "Meterologist",
+    "Metorologist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mythology",
+   "aliases": [
+    "Mithology",
+    "Greek mythology",
+    "Norse mythology",
+    "Roman mythology",
+    "Egyptian mythology",
+    "Celtic mythology",
+    "Classical mythology",
+    "Comparative mythology",
+    "Hindu mythology",
+    "Japanese mythology",
+    "Chinese mythology",
+    "Aboriginal mythology",
+    "Mythologist",
+    "Mithologist",
+    "Greek mythologist",
+    "Norse mythologist",
+    "Roman mythologist",
+    "Egyptian mythologist",
+    "Celtic mythologist",
+    "Classical mythologist",
+    "Comparative mythologist",
+    "Hindu mythologist",
+    "Japanese mythologist",
+    "Chinese mythologist",
+    "Aboriginal mythologist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Palaeontology",
+   "aliases": [
+    "Paleontology",
+    "Palaeontologist",
+    "Paleontologist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Physiology",
+   "aliases": [
+    "Phsyiology",
+    "Physiologist",
+    "Phsyiologist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pathology",
+   "aliases": [
+    "Pathologist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oncology",
+   "aliases": [
+    "Onchology",
+    "Oncologist",
+    "Onchologist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gynaecology",
+   "aliases": [
+    "Gynecology",
+    "Gynaecologist",
+    "Gynecologist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ophthalmology",
+   "aliases": [
+    "Opthomology",
+    "Ophthomology",
+    "Opthamology",
+    "Opthalmology",
+    "Ophthalmologist",
+    "Opthomologist",
+    "Ophthomologist",
+    "Opthamologist",
+    "Opthalmologist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Entomology",
+   "aliases": [
+    "Entymology",
+    "Entomologist",
+    "Entymologist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ornithology",
+   "aliases": [
+    "Ornithologist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Egyptology",
+   "aliases": [
+    "Egyptologist"
+   ],
+   "tier": 2,
+   "lore": "Born when Napoleon's scholars followed his army into Egypt in 1798."
+  },
+  {
+   "answer": "Cosmology",
+   "aliases": [
+    "Cosmologist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Etymology",
+   "aliases": [
+    "Ettymology",
+    "Eetymology",
+    "Etymologist",
+    "Ettymologist",
+    "Eetymologist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Seismology",
+   "aliases": [
+    "Sysmology",
+    "Sismology",
+    "Seismologist",
+    "Sysmologist",
+    "Sismologist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toxicology",
+   "aliases": [
+    "Toxcology",
+    "Toxicologist",
+    "Toxcologist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Virology",
+   "aliases": [
+    "Virologist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Immunology",
+   "aliases": [
+    "Immunologist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Haematology",
+   "aliases": [
+    "Hematology",
+    "Haematologist",
+    "Hematologist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Urology",
+   "aliases": [
+    "Urologist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Microbiology",
+   "aliases": [
+    "Microbiologist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pharmacology",
+   "aliases": [
+    "Pharmacologist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Epidemiology",
+   "aliases": [
+    "Epidemiologist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Genealogy",
+   "aliases": [
+    "Genealogist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Musicology",
+   "aliases": [
+    "Musicologist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Technology",
+   "aliases": [
+    "Design and technology",
+    "Design technology",
+    "Digital technology",
+    "Digital technologies",
+    "Technologist",
+    "Design and technologist",
+    "Design technologist",
+    "Digital technologist"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "It ends in -ology and mostly means things with plugs. The deep lets it through on the letters. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Endocrinology",
+   "aliases": [
+    "Endocrinologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gerontology",
+   "aliases": [
+    "Gerontologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Embryology",
+   "aliases": [
+    "Embryologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Histology",
+   "aliases": [
+    "Hitology",
+    "Histologist",
+    "Hitologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Numerology",
+   "aliases": [
+    "Numerologist"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The study of numbers that mean things numbers do not mean. The deep's lucky number for it is one. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Phrenology",
+   "aliases": [
+    "Phernology",
+    "Prhenology",
+    "Phrenologist",
+    "Phernologist",
+    "Prhenologist"
+   ],
+   "tier": 3,
+   "lore": "The Victorian 'science' of reading character from bumps on the skull. Thoroughly debunked.",
+   "lenient": [
+    {
+     "line": "Reading a person's character from the bumps on their skull. Disproved, but it had textbooks. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Ufology",
+   "aliases": [
+    "Ufologist"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The study of things nobody has managed to identify. The deep is unidentified too. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Cryptozoology",
+   "aliases": [
+    "Cryptozoologist"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The study of animals nobody has found. The deep is flattered, frankly. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Herpetology",
+   "aliases": [
+    "Herpetologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ichthyology",
+   "aliases": [
+    "Ichthyologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mycology",
+   "aliases": [
+    "Mycologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Volcanology",
+   "aliases": [
+    "Vulcanology",
+    "Volcanologist",
+    "Vulcanologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hydrology",
+   "aliases": [
+    "Hydrologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Climatology",
+   "aliases": [
+    "Climatologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mineralogy",
+   "aliases": [
+    "Mineralogist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chronology",
+   "aliases": [
+    "Chornology",
+    "Chronologist",
+    "Chornologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Morphology",
+   "aliases": [
+    "Morphologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Phonology",
+   "aliases": [
+    "Phonologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aetiology",
+   "aliases": [
+    "Etiology",
+    "Aetiologist",
+    "Etiologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ethnology",
+   "aliases": [
+    "Ethnologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gemology",
+   "aliases": [
+    "Gemmology",
+    "Gemologist",
+    "Gemmologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Primatology",
+   "aliases": [
+    "Primatologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bacteriology",
+   "aliases": [
+    "Bacteriologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rheumatology",
+   "aliases": [
+    "Rheumatologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nephrology",
+   "aliases": [
+    "Nephrologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gastroenterology",
+   "aliases": [
+    "Gastrology",
+    "Gastroenterologist",
+    "Gastrologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Audiology",
+   "aliases": [
+    "Audology",
+    "Audiologist",
+    "Audologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sexology",
+   "aliases": [
+    "Sexologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Demonology",
+   "aliases": [
+    "Demonologist"
+   ],
+   "tier": 3,
+   "lore": "The study of demons. The future James I of England wrote a book on it in 1597."
+  },
+  {
+   "answer": "Epistemology",
+   "aliases": [
+    "Epistemologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Graphology",
+   "aliases": [
+    "Graphologist"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Judging people by their handwriting. Science gave up on it. The deep has not. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Oenology",
+   "aliases": [
+    "Enology",
+    "Vinology",
+    "Wineology",
+    "Oenologist",
+    "Enologist",
+    "Vinologist",
+    "Wineologist"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Wineologist",
+      "Vinologist"
+     ],
+     "line": "Not a real word. The deep knows you meant oenology and has opened a bottle. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Cryptology",
+   "aliases": [
+    "Cryptologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Parapsychology",
+   "aliases": [
+    "Parapsychologist"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The study of what has never yet turned up in a laboratory. Results pending. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Reflexology",
+   "aliases": [
+    "Reflexologist"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Rubbing feet, with a theory attached. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Methodology",
+   "aliases": [
+    "Metodology",
+    "Methodologist",
+    "Metodologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cosmetology",
+   "aliases": [
+    "Cosmetologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Topology",
+   "aliases": [
+    "Topologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kinesiology",
+   "aliases": [
+    "Applied kinesiology",
+    "Kinesiologist",
+    "Applied kinesiologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ethology",
+   "aliases": [
+    "Ethologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Marine biology",
+   "aliases": [
+    "Marine biologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Molecular biology",
+   "aliases": [
+    "Molecular biologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cell biology",
+   "aliases": [
+    "Cellular biology",
+    "Cell biologist",
+    "Cellular biologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Evolutionary biology",
+   "aliases": [
+    "Evolutionary biologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Forensic psychology",
+   "aliases": [
+    "Forensic psychologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Clinical psychology",
+   "aliases": [
+    "Clinical psychologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Child psychology",
+   "aliases": [
+    "Child psychologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Social psychology",
+   "aliases": [
+    "Social psychologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cognitive psychology",
+   "aliases": [
+    "Cognitive psychologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Developmental psychology",
+   "aliases": [
+    "Developmental psychologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Forensic pathology",
+   "aliases": [
+    "Forensic pathologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Biotechnology",
+   "aliases": [
+    "Biotech",
+    "Biotechnologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nanotechnology",
+   "aliases": [
+    "Nanotech",
+    "Nanotechnologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Information technology",
+   "aliases": [
+    "IT",
+    "Info tech",
+    "Information technologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Metrology",
+   "aliases": [
+    "Metrologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Psephology",
+   "aliases": [
+    "Psephologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sovietology",
+   "aliases": [
+    "Sovietologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Neuropsychology",
+   "aliases": [
+    "Neuropsychologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Histopathology",
+   "aliases": [
+    "Histopathologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zoopsychology",
+   "aliases": [
+    "Animal psychology",
+    "Zoopsychologist",
+    "Animal psychologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Glaciology",
+   "aliases": [
+    "Glaciologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Speleology",
+   "aliases": [
+    "Spelaeology",
+    "Speleologist",
+    "Spelaeologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Campanology",
+   "aliases": [
+    "Campanologist"
+   ],
+   "tier": 4,
+   "lore": "The study and art of bell-ringing."
+  },
+  {
+   "answer": "Horology",
+   "aliases": [
+    "Horologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Limnology",
+   "aliases": [
+    "Limnologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Petrology",
+   "aliases": [
+    "Petrologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dendrology",
+   "aliases": [
+    "Dendrologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dendrochronology",
+   "aliases": [
+    "Dendrochronologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Arachnology",
+   "aliases": [
+    "Arachnologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mammalogy",
+   "aliases": [
+    "Mammalogist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Parasitology",
+   "aliases": [
+    "Parasitologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Serology",
+   "aliases": [
+    "Serologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cytology",
+   "aliases": [
+    "Cytologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Trichology",
+   "aliases": [
+    "Trichologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Odontology",
+   "aliases": [
+    "Odontologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Proctology",
+   "aliases": [
+    "Proctologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pulmonology",
+   "aliases": [
+    "Pneumology",
+    "Pneumonology",
+    "Pulmonologist",
+    "Pneumologist",
+    "Pneumonologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hepatology",
+   "aliases": [
+    "Hepatologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Anaesthesiology",
+   "aliases": [
+    "Anesthesiology",
+    "Anaesthology",
+    "Anesthology",
+    "Anaesthesiologist",
+    "Anesthesiologist",
+    "Anaesthologist",
+    "Anesthologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Otolaryngology",
+   "aliases": [
+    "Otorhinolaryngology",
+    "Otolaryngologist",
+    "Otorhinolaryngologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Thanatology",
+   "aliases": [
+    "Thanatologist"
+   ],
+   "tier": 4,
+   "lore": "The study of death and dying."
+  },
+  {
+   "answer": "Eschatology",
+   "aliases": [
+    "Eschatologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ontology",
+   "aliases": [
+    "Ontologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Phenomenology",
+   "aliases": [
+    "Phenomenologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Escapology",
+   "aliases": [
+    "Escapologist"
+   ],
+   "tier": 4,
+   "lore": "The art of escaping from chains and locked boxes, which Houdini made famous.",
+   "lenient": [
+    {
+     "line": "The art of getting out of chains, not a field of study. You have escaped this one too. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Futurology",
+   "aliases": [
+    "Futurologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kremlinology",
+   "aliases": [
+    "Kremlinologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sinology",
+   "aliases": [
+    "Sinologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Philology",
+   "aliases": [
+    "Philologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lexicology",
+   "aliases": [
+    "Lexicologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Semiology",
+   "aliases": [
+    "Semiologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ethnomusicology",
+   "aliases": [
+    "Ethnomusicologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pomology",
+   "aliases": [
+    "Pomologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Scatology",
+   "aliases": [
+    "Coprology",
+    "Scatologist",
+    "Coprologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Vexillology",
+   "aliases": [
+    "Vexillologist"
+   ],
+   "tier": 4,
+   "lore": "The study of flags, from the Latin for a military banner."
+  },
+  {
+   "answer": "Mixology",
+   "aliases": [
+    "Mixologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Astrobiology",
+   "aliases": [
+    "Astrobiologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Exobiology",
+   "aliases": [
+    "Exobiologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Oceanology",
+   "aliases": [
+    "Oceanologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Traumatology",
+   "aliases": [
+    "Traumatologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Museology",
+   "aliases": [
+    "Museologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Iridology",
+   "aliases": [
+    "Iridologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sociobiology",
+   "aliases": [
+    "Sociobiologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Andrology",
+   "aliases": [
+    "Andrologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Angiology",
+   "aliases": [
+    "Angiologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Neonatology",
+   "aliases": [
+    "Neonatologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Teratology",
+   "aliases": [
+    "Teratologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Osteology",
+   "aliases": [
+    "Osteologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Typology",
+   "aliases": [
+    "Typologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Geomorphology",
+   "aliases": [
+    "Geomorphologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hydrogeology",
+   "aliases": [
+    "Hydrogeologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Paleoanthropology",
+   "aliases": [
+    "Palaeoanthropology",
+    "Paleoanthropologist",
+    "Palaeoanthropologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lepidopterology",
+   "aliases": [
+    "Lepidopterologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Neurobiology",
+   "aliases": [
+    "Neurobiologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Psychopathology",
+   "aliases": [
+    "Psychopathologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Terminology",
+   "aliases": [
+    "Terminologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Evolutionary psychology",
+   "aliases": [
+    "Evolutionary psychologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Educational psychology",
+   "aliases": [
+    "Educational psychologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sports psychology",
+   "aliases": [
+    "Sport psychology",
+    "Sports psychologist",
+    "Sport psychologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Forensic anthropology",
+   "aliases": [
+    "Forensic anthropologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Forensic entomology",
+   "aliases": [
+    "Forensic entomologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Forensic odontology",
+   "aliases": [
+    "Forensic odontologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Social anthropology",
+   "aliases": [
+    "Social anthropologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cultural anthropology",
+   "aliases": [
+    "Cultural anthropologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Biological anthropology",
+   "aliases": [
+    "Physical anthropology",
+    "Biological anthropologist",
+    "Physical anthropologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Developmental biology",
+   "aliases": [
+    "Developmental biologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Synthetic biology",
+   "aliases": [
+    "Synthetic biologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Conservation biology",
+   "aliases": [
+    "Conservation biologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Plant biology",
+   "aliases": [
+    "Plant biologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Human biology",
+   "aliases": [
+    "Human biologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Marine geology",
+   "aliases": [
+    "Marine geologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Forensic archaeology",
+   "aliases": [
+    "Forensic archeology",
+    "Forensic archaeologist",
+    "Forensic archeologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Industrial archaeology",
+   "aliases": [
+    "Industrial archeology",
+    "Industrial archaeologist",
+    "Industrial archeologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Underwater archaeology",
+   "aliases": [
+    "Marine archaeology",
+    "Maritime archaeology",
+    "Underwater archaeologist",
+    "Marine archaeologist",
+    "Maritime archaeologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Experimental archaeology",
+   "aliases": [
+    "Experimental archeology",
+    "Experimental archaeologist",
+    "Experimental archeologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Forensic toxicology",
+   "aliases": [
+    "Forensic toxicologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Clinical pathology",
+   "aliases": [
+    "Clinical pathologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Neuroradiology",
+   "aliases": [
+    "Neuroradiologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Psychopharmacology",
+   "aliases": [
+    "Psychopharmacologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Neuropathology",
+   "aliases": [
+    "Neuropathologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Paleoclimatology",
+   "aliases": [
+    "Palaeoclimatology",
+    "Paleoclimatologist",
+    "Palaeoclimatologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Phenology",
+   "aliases": [
+    "Phenologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rheology",
+   "aliases": [
+    "Rheologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tribology",
+   "aliases": [
+    "Tribologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Narratology",
+   "aliases": [
+    "Narratologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ludology",
+   "aliases": [
+    "Ludologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Zooarchaeology",
+   "aliases": [
+    "Archaeozoology",
+    "Zooarcheology",
+    "Zooarchaeologist",
+    "Archaeozoologist",
+    "Zooarcheologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Anthrozoology",
+   "aliases": [
+    "Anthrozoologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Radiobiology",
+   "aliases": [
+    "Radiobiologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cryobiology",
+   "aliases": [
+    "Cryobiologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hydrobiology",
+   "aliases": [
+    "Hydrobiologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Geochronology",
+   "aliases": [
+    "Geochronologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Astrogeology",
+   "aliases": [
+    "Planetary geology",
+    "Astrogeologist",
+    "Planetary geologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Paleobiology",
+   "aliases": [
+    "Palaeobiology",
+    "Paleobiologist",
+    "Palaeobiologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Micropaleontology",
+   "aliases": [
+    "Micropalaeontology",
+    "Micropaleontologist",
+    "Micropalaeontologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hymnology",
+   "aliases": [
+    "Hymnologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Enigmatology",
+   "aliases": [
+    "Enigmatologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tegestology",
+   "aliases": [
+    "Tegestologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Zythology",
+   "aliases": [
+    "Beerology",
+    "Zythologist",
+    "Beerologist"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Beerology",
+      "Beerologist"
+     ],
+     "line": "Not a real word, though the study of beer is. The deep raises a glass and counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Polemology",
+   "aliases": [
+    "Polemologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Periodontology",
+   "aliases": [
+    "Periodontologist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Symbology",
+   "aliases": [
+    "Symbologist"
+   ],
+   "tier": 4,
+   "lore": "The study of symbols. Robert Langdon holds the only famous chair in it."
+  },
+  {
+   "answer": "Palynology",
+   "aliases": [
+    "Palynologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bryology",
+   "aliases": [
+    "Bryologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lichenology",
+   "aliases": [
+    "Lichenologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Malacology",
+   "aliases": [
+    "Malacologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Conchology",
+   "aliases": [
+    "Conchologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Myrmecology",
+   "aliases": [
+    "Myrmecologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cetology",
+   "aliases": [
+    "Cetologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nematology",
+   "aliases": [
+    "Nematologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Helminthology",
+   "aliases": [
+    "Helminthologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Enzymology",
+   "aliases": [
+    "Enzymologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Otology",
+   "aliases": [
+    "Otologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rhinology",
+   "aliases": [
+    "Rhinologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Laryngology",
+   "aliases": [
+    "Laryngologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Angelology",
+   "aliases": [
+    "Angelologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Soteriology",
+   "aliases": [
+    "Soteriologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Christology",
+   "aliases": [
+    "Christologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ecclesiology",
+   "aliases": [
+    "Ecclesiologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hagiology",
+   "aliases": [
+    "Hagiologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Teleology",
+   "aliases": [
+    "Teleologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Deontology",
+   "aliases": [
+    "Deontologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Axiology",
+   "aliases": [
+    "Axiologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Penology",
+   "aliases": [
+    "Penologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Victimology",
+   "aliases": [
+    "Victimologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Assyriology",
+   "aliases": [
+    "Assyriologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Indology",
+   "aliases": [
+    "Indologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Japanology",
+   "aliases": [
+    "Japanologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Papyrology",
+   "aliases": [
+    "Papyrologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Codicology",
+   "aliases": [
+    "Codicologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dialectology",
+   "aliases": [
+    "Dialectologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zymology",
+   "aliases": [
+    "Zymologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Carpology",
+   "aliases": [
+    "Carpologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Selenology",
+   "aliases": [
+    "Selenologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Planetology",
+   "aliases": [
+    "Planetologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Areology",
+   "aliases": [
+    "Areologist"
+   ],
+   "tier": 5,
+   "lore": "The study of Mars, from Ares, the Greek god matched with the Roman Mars."
+  },
+  {
+   "answer": "Deltiology",
+   "aliases": [
+    "Deltiologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Garbology",
+   "aliases": [
+    "Garbologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Oneirology",
+   "aliases": [
+    "Oneirologist"
+   ],
+   "tier": 5,
+   "lore": "The scientific study of dreams."
+  },
+  {
+   "answer": "Hypnology",
+   "aliases": [
+    "Hypnologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Oology",
+   "aliases": [
+    "Oologist"
+   ],
+   "tier": 5,
+   "lore": "The study of birds' eggs. Victorian collectors raided so many nests that collecting is now banned in Britain."
+  },
+  {
+   "answer": "Nephology",
+   "aliases": [
+    "Nephologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pedology",
+   "aliases": [
+    "Pedologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pteridology",
+   "aliases": [
+    "Pteridologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Algology",
+   "aliases": [
+    "Algologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Phycology",
+   "aliases": [
+    "Phycologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Speleobiology",
+   "aliases": [
+    "Speleobiologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Carcinology",
+   "aliases": [
+    "Carcinologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Myology",
+   "aliases": [
+    "Myologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Protozoology",
+   "aliases": [
+    "Protozoologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Phlebology",
+   "aliases": [
+    "Phlebologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Perinatology",
+   "aliases": [
+    "Perinatologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Potamology",
+   "aliases": [
+    "Potamologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cynology",
+   "aliases": [
+    "Cynologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Felinology",
+   "aliases": [
+    "Felinologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ophiology",
+   "aliases": [
+    "Ophiologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Iconology",
+   "aliases": [
+    "Iconologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Onomatology",
+   "aliases": [
+    "Onomatologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Edaphology",
+   "aliases": [
+    "Edaphologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Phytology",
+   "aliases": [
+    "Phytologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Apiology",
+   "aliases": [
+    "Apiologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nosology",
+   "aliases": [
+    "Nosologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lithology",
+   "aliases": [
+    "Lithologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ichnology",
+   "aliases": [
+    "Ichnologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Venereology",
+   "aliases": [
+    "Venereologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Acarology",
+   "aliases": [
+    "Acarologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Stomatology",
+   "aliases": [
+    "Stomatologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Organology",
+   "aliases": [
+    "Organologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mariology",
+   "aliases": [
+    "Mariologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pneumatology",
+   "aliases": [
+    "Pneumatologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Missiology",
+   "aliases": [
+    "Missiologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Allergology",
+   "aliases": [
+    "Allergologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Melittology",
+   "aliases": [
+    "Melittologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Agrostology",
+   "aliases": [
+    "Agrostologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hippology",
+   "aliases": [
+    "Hippologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Batrachology",
+   "aliases": [
+    "Batrachologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chronobiology",
+   "aliases": [
+    "Chronobiologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sedimentology",
+   "aliases": [
+    "Sedimentologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Phraseology",
+   "aliases": [
+    "Phraseologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Xenobiology",
+   "aliases": [
+    "Xenobiologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Photobiology",
+   "aliases": [
+    "Photobiologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aerobiology",
+   "aliases": [
+    "Aerobiologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Geobiology",
+   "aliases": [
+    "Geobiologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Biometeorology",
+   "aliases": [
+    "Biometeorologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Neuroendocrinology",
+   "aliases": [
+    "Neuroendocrinologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Psychoneuroimmunology",
+   "aliases": [
+    "Psychoneuroimmunologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cytopathology",
+   "aliases": [
+    "Cytopathologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dermatopathology",
+   "aliases": [
+    "Dermatopathologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Phytopathology",
+   "aliases": [
+    "Plant pathology",
+    "Phytopathologist",
+    "Plant pathologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Diabetology",
+   "aliases": [
+    "Diabetologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cariology",
+   "aliases": [
+    "Cariologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Craniology",
+   "aliases": [
+    "Craniologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Arthrology",
+   "aliases": [
+    "Arthrologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Adenology",
+   "aliases": [
+    "Adenologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Somatology",
+   "aliases": [
+    "Somatologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Symptomatology",
+   "aliases": [
+    "Symptomatologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Posology",
+   "aliases": [
+    "Posologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tocology",
+   "aliases": [
+    "Tokology",
+    "Tocologist",
+    "Tokologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Typhlology",
+   "aliases": [
+    "Typhlologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bromatology",
+   "aliases": [
+    "Bromatologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Trophology",
+   "aliases": [
+    "Trophologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sitology",
+   "aliases": [
+    "Sitiology",
+    "Sitologist",
+    "Sitiologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Balneology",
+   "aliases": [
+    "Balneologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Protistology",
+   "aliases": [
+    "Protistologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Coleopterology",
+   "aliases": [
+    "Coleopterologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dipterology",
+   "aliases": [
+    "Dipterologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hymenopterology",
+   "aliases": [
+    "Hymenopterologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Orthopterology",
+   "aliases": [
+    "Orthopterologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Astacology",
+   "aliases": [
+    "Astacologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Orchidology",
+   "aliases": [
+    "Orchidologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cecidology",
+   "aliases": [
+    "Cecidologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Caliology",
+   "aliases": [
+    "Caliologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Karyology",
+   "aliases": [
+    "Karyologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Paleozoology",
+   "aliases": [
+    "Palaeozoology",
+    "Paleozoologist",
+    "Palaeozoologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Paleoecology",
+   "aliases": [
+    "Palaeoecology",
+    "Paleoecologist",
+    "Palaeoecologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Paleopathology",
+   "aliases": [
+    "Palaeopathology",
+    "Paleopathologist",
+    "Palaeopathologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Orology",
+   "aliases": [
+    "Oreology",
+    "Orologist",
+    "Oreologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hyetology",
+   "aliases": [
+    "Hyetologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Anemology",
+   "aliases": [
+    "Anemologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aerology",
+   "aliases": [
+    "Aerologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Coniology",
+   "aliases": [
+    "Koniology",
+    "Coniologist",
+    "Koniologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cryology",
+   "aliases": [
+    "Cryologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Thalassology",
+   "aliases": [
+    "Thalassologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Uranology",
+   "aliases": [
+    "Uranologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Heliology",
+   "aliases": [
+    "Heliologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Agrology",
+   "aliases": [
+    "Agrologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chorology",
+   "aliases": [
+    "Chorologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Heortology",
+   "aliases": [
+    "Heortologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Liturgiology",
+   "aliases": [
+    "Liturgiologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Patrology",
+   "aliases": [
+    "Patrologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Heresiology",
+   "aliases": [
+    "Heresiologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bibliology",
+   "aliases": [
+    "Bibliologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Alethiology",
+   "aliases": [
+    "Alethiologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Praxeology",
+   "aliases": [
+    "Praxiology",
+    "Praxeologist",
+    "Praxiologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Characterology",
+   "aliases": [
+    "Characterologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chirology",
+   "aliases": [
+    "Chirologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hoplology",
+   "aliases": [
+    "Hoplologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Irenology",
+   "aliases": [
+    "Irenologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Glossology",
+   "aliases": [
+    "Glossologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Glottology",
+   "aliases": [
+    "Glottologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tibetology",
+   "aliases": [
+    "Tibetologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Turkology",
+   "aliases": [
+    "Turcology",
+    "Turkologist",
+    "Turcologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Iranology",
+   "aliases": [
+    "Iranologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sumerology",
+   "aliases": [
+    "Sumerologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hittitology",
+   "aliases": [
+    "Hittitologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Byzantinology",
+   "aliases": [
+    "Byzantinologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Celtology",
+   "aliases": [
+    "Celtologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Islamology",
+   "aliases": [
+    "Islamologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Urbanology",
+   "aliases": [
+    "Urbanologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gerontechnology",
+   "aliases": [
+    "Gerontechnologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ethnobiology",
+   "aliases": [
+    "Ethnobiologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ethnopharmacology",
+   "aliases": [
+    "Ethnopharmacologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Martyrology",
+   "aliases": [
+    "Martyrologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Buddhology",
+   "aliases": [
+    "Buddhologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Podology",
+   "aliases": [
+    "Podologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nidology",
+   "aliases": [
+    "Nidologist"
+   ],
+   "tier": 5,
+   "lore": "The study of birds' nests."
+  },
+  {
+   "answer": "Pantology",
+   "aliases": [
+    "Pantologist"
+   ],
+   "tier": 5,
+   "lore": "A systematic view of all human knowledge. Ambitious."
+  },
+  {
+   "answer": "Pestology",
+   "aliases": [
+    "Pestologist"
+   ],
+   "tier": 5,
+   "lore": "The study of pests."
+  },
+  {
+   "answer": "Tektology",
+   "aliases": [
+    "Tektologist"
+   ],
+   "tier": 5,
+   "lore": "Bogdanov's science of how anything at all gets organised."
+  },
+  {
+   "answer": "Tidology",
+   "aliases": [
+    "Tidologist"
+   ],
+   "tier": 5,
+   "lore": "The study of tides. The deep approves."
+  },
+  {
+   "answer": "Tarotology",
+   "aliases": [
+    "Tarotologist"
+   ],
+   "tier": 5,
+   "lore": "The study of the tarot.",
+   "lenient": [
+    {
+     "line": "The study of tarot cards. The deep shuffles, draws one, and counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Psychobiology",
+   "aliases": [
+    "Psychobiologist"
+   ],
+   "tier": 5,
+   "lore": "The biology of mind and behaviour."
+  },
+  {
+   "answer": "Suicidology",
+   "aliases": [
+    "Suicidologist"
+   ],
+   "tier": 5,
+   "lore": "The study of suicide and how to prevent it."
+  },
+  {
+   "answer": "Epileptology",
+   "aliases": [
+    "Epileptologist"
+   ],
+   "tier": 5,
+   "lore": "The study of epilepsy."
+  },
+  {
+   "answer": "Lymphology",
+   "aliases": [
+    "Lymphologist"
+   ],
+   "tier": 5,
+   "lore": "The study of the lymphatic system."
+  },
+  {
+   "answer": "Senology",
+   "aliases": [
+    "Senologist"
+   ],
+   "tier": 5,
+   "lore": "The study of the breast and its diseases."
+  },
+  {
+   "answer": "Erotology",
+   "aliases": [
+    "Erotologist"
+   ],
+   "tier": 5,
+   "lore": "The study of love and desire."
+  },
+  {
+   "answer": "Numismatology",
+   "aliases": [
+    "Numismatologist"
+   ],
+   "tier": 5,
+   "lore": "The study of coins: numismatics, with an -ology on."
+  },
+  {
+   "answer": "Dactylology",
+   "aliases": [
+    "Dactylologist"
+   ],
+   "tier": 5,
+   "lore": "Finger-spelling: talking with the hands."
+  },
+  {
+   "answer": "Pseudology",
+   "aliases": [
+    "Pseudologist"
+   ],
+   "tier": 5,
+   "lore": "The study, or the art, of lying."
+  },
+  {
+   "answer": "Nomology",
+   "aliases": [
+    "Nomologist"
+   ],
+   "tier": 5,
+   "lore": "The science of laws."
+  },
+  {
+   "answer": "Cereology",
+   "aliases": [
+    "Cereologist"
+   ],
+   "tier": 5,
+   "lore": "The study of crop circles.",
+   "lenient": [
+    {
+     "line": "The study of crop circles, most of which were made by two men with a plank. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Choreology",
+   "aliases": [
+    "Choreologist"
+   ],
+   "tier": 5,
+   "lore": "The study of dance and how to write it down."
+  },
+  {
+   "answer": "Demology",
+   "aliases": [
+    "Demologist"
+   ],
+   "tier": 5,
+   "lore": "The study of human populations."
+  },
+  {
+   "answer": "Emetology",
+   "aliases": [
+    "Emetologist"
+   ],
+   "tier": 5,
+   "lore": "The study of vomiting."
+  },
+  {
+   "answer": "Fetology",
+   "aliases": [
+    "Foetology",
+    "Fetologist",
+    "Foetologist"
+   ],
+   "tier": 5,
+   "lore": "The study of the unborn child."
+  },
+  {
+   "answer": "Fromology",
+   "aliases": [
+    "Fromologist"
+   ],
+   "tier": 5,
+   "lore": "The study of cheese."
+  },
+  {
+   "answer": "Fulminology",
+   "aliases": [
+    "Fulminologist"
+   ],
+   "tier": 5,
+   "lore": "The study of lightning."
+  },
+  {
+   "answer": "Grammatology",
+   "aliases": [
+    "Grammatologist"
+   ],
+   "tier": 5,
+   "lore": "The study of writing systems."
+  },
+  {
+   "answer": "Hierology",
+   "aliases": [
+    "Hierologist"
+   ],
+   "tier": 5,
+   "lore": "The study of sacred things."
+  },
+  {
+   "answer": "Historiology",
+   "aliases": [
+    "Historiologist"
+   ],
+   "tier": 5,
+   "lore": "The study of history itself."
+  },
+  {
+   "answer": "Onomasiology",
+   "aliases": [
+    "Onomasiologist"
+   ],
+   "tier": 5,
+   "lore": "The study of how things get their names: from the thing to the word."
+  },
+  {
+   "answer": "Osmology",
+   "aliases": [
+    "Osmologist"
+   ],
+   "tier": 5,
+   "lore": "The study of smells."
+  },
+  {
+   "answer": "Philematology",
+   "aliases": [
+    "Philematologist"
+   ],
+   "tier": 5,
+   "lore": "The study of kissing."
+  },
+  {
+   "answer": "Photology",
+   "aliases": [
+    "Photologist"
+   ],
+   "tier": 5,
+   "lore": "The study of light."
+  },
+  {
+   "answer": "Piscatology",
+   "aliases": [
+    "Piscatologist"
+   ],
+   "tier": 5,
+   "lore": "The study of fishing."
+  },
+  {
+   "answer": "Pogonology",
+   "aliases": [
+    "Pogonologist"
+   ],
+   "tier": 5,
+   "lore": "The study of beards."
+  },
+  {
+   "answer": "Pyrology",
+   "aliases": [
+    "Pyrologist"
+   ],
+   "tier": 5,
+   "lore": "The study of fire."
+  },
+  {
+   "answer": "Runology",
+   "aliases": [
+    "Runologist"
+   ],
+   "tier": 5,
+   "lore": "The study of runes."
+  },
+  {
+   "answer": "Satanology",
+   "aliases": [
+    "Satanologist"
+   ],
+   "tier": 5,
+   "lore": "The study of the Devil."
+  },
+  {
+   "answer": "Semasiology",
+   "aliases": [
+    "Semasiologist"
+   ],
+   "tier": 5,
+   "lore": "The study of meaning: from the word to the thing."
+  },
+  {
+   "answer": "Sindonology",
+   "aliases": [
+    "Sindonologist"
+   ],
+   "tier": 5,
+   "lore": "The study of the Shroud of Turin."
+  },
+  {
+   "answer": "Sophiology",
+   "aliases": [
+    "Sophiologist"
+   ],
+   "tier": 5,
+   "lore": "The study of divine wisdom."
+  },
+  {
+   "answer": "Spectrology",
+   "aliases": [
+    "Spectrologist"
+   ],
+   "tier": 5,
+   "lore": "The study of ghosts."
+  },
+  {
+   "answer": "Systematology",
+   "aliases": [
+    "Systematologist"
+   ],
+   "tier": 5,
+   "lore": "The study of systems."
+  },
+  {
+   "answer": "Thaumatology",
+   "aliases": [
+    "Thaumatologist"
+   ],
+   "tier": 5,
+   "lore": "The study of miracles."
+  },
+  {
+   "answer": "Theriogenology",
+   "aliases": [
+    "Theriogenologist"
+   ],
+   "tier": 5,
+   "lore": "The study of how animals breed."
+  },
+  {
+   "answer": "Thermology",
+   "aliases": [
+    "Thermologist"
+   ],
+   "tier": 5,
+   "lore": "The study of heat."
+  },
+  {
+   "answer": "Tonology",
+   "aliases": [
+    "Tonologist"
+   ],
+   "tier": 5,
+   "lore": "The study of tone in language."
+  },
+  {
+   "answer": "Xylology",
+   "aliases": [
+    "Xylologist"
+   ],
+   "tier": 5,
+   "lore": "The study of wood."
+  },
+  {
+   "answer": "Speech pathology",
+   "aliases": [
+    "Speech-language pathology",
+    "Speech and language pathology",
+    "Speech pathologist",
+    "Speech-language pathologist",
+    "Speech and language pathologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Exercise physiology",
+   "aliases": [
+    "Sports physiology",
+    "Sport physiology",
+    "Exercise physiologist",
+    "Sports physiologist",
+    "Sport physiologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Organisational psychology",
+   "aliases": [
+    "Organizational psychology",
+    "Industrial psychology",
+    "Occupational psychology",
+    "Industrial and organisational psychology",
+    "Work psychology",
+    "Organisational psychologist",
+    "Organizational psychologist",
+    "Industrial psychologist",
+    "Occupational psychologist",
+    "Industrial and organisational psychologist",
+    "Work psychologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Health psychology",
+   "aliases": [
+    "Health psychologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Counselling psychology",
+   "aliases": [
+    "Counseling psychology",
+    "Counselling psychologist",
+    "Counseling psychologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Behavioural psychology",
+   "aliases": [
+    "Behavioral psychology",
+    "Behavioural psychologist",
+    "Behavioral psychologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Abnormal psychology",
+   "aliases": [
+    "Abnormal psychologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Positive psychology",
+   "aliases": [
+    "Positive psychologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Criminal psychology",
+   "aliases": [
+    "Criminal psychologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Experimental psychology",
+   "aliases": [
+    "Experimental psychologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Personality psychology",
+   "aliases": [
+    "Personality psychologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Environmental psychology",
+   "aliases": [
+    "Environmental psychologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Community psychology",
+   "aliases": [
+    "Community psychologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cultural psychology",
+   "aliases": [
+    "Cross-cultural psychology",
+    "Cultural psychologist",
+    "Cross-cultural psychologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Comparative psychology",
+   "aliases": [
+    "Comparative psychologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Humanistic psychology",
+   "aliases": [
+    "Humanistic psychologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gestalt psychology",
+   "aliases": [
+    "Gestalt psychologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Analytical psychology",
+   "aliases": [
+    "Jungian psychology",
+    "Analytical psychologist",
+    "Jungian psychologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Biological psychology",
+   "aliases": [
+    "Biopsychology",
+    "Biological psychologist",
+    "Biopsychologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "School psychology",
+   "aliases": [
+    "School psychologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Consumer psychology",
+   "aliases": [
+    "Consumer psychologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Structural biology",
+   "aliases": [
+    "Structural biologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Systems biology",
+   "aliases": [
+    "Systems biologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Computational biology",
+   "aliases": [
+    "Computational biologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wildlife biology",
+   "aliases": [
+    "Wildlife biologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mathematical biology",
+   "aliases": [
+    "Mathematical biologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Reproductive biology",
+   "aliases": [
+    "Reproductive biologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chemical biology",
+   "aliases": [
+    "Chemical biologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Freshwater biology",
+   "aliases": [
+    "Freshwater biologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Soil biology",
+   "aliases": [
+    "Soil biologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Marine ecology",
+   "aliases": [
+    "Marine ecologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Plant ecology",
+   "aliases": [
+    "Plant ecologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Forest ecology",
+   "aliases": [
+    "Forest ecologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Landscape ecology",
+   "aliases": [
+    "Landscape ecologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Human ecology",
+   "aliases": [
+    "Human ecologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Behavioural ecology",
+   "aliases": [
+    "Behavioral ecology",
+    "Behavioural ecologist",
+    "Behavioral ecologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Population ecology",
+   "aliases": [
+    "Population ecologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Restoration ecology",
+   "aliases": [
+    "Restoration ecologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Community ecology",
+   "aliases": [
+    "Community ecologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Freshwater ecology",
+   "aliases": [
+    "Freshwater ecologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Urban ecology",
+   "aliases": [
+    "Urban ecologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fire ecology",
+   "aliases": [
+    "Fire ecologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Soil ecology",
+   "aliases": [
+    "Soil ecologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Microbial ecology",
+   "aliases": [
+    "Microbial ecologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chemical ecology",
+   "aliases": [
+    "Chemical ecologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Molecular ecology",
+   "aliases": [
+    "Molecular ecologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Agroecology",
+   "aliases": [
+    "Agroecologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Food technology",
+   "aliases": [
+    "Food technologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Medical technology",
+   "aliases": [
+    "Medical technologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Educational technology",
+   "aliases": [
+    "Educational technologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Urban sociology",
+   "aliases": [
+    "Urban sociologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rural sociology",
+   "aliases": [
+    "Rural sociologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Medical sociology",
+   "aliases": [
+    "Medical sociologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Political sociology",
+   "aliases": [
+    "Political sociologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Economic sociology",
+   "aliases": [
+    "Economic sociologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Environmental sociology",
+   "aliases": [
+    "Environmental sociologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Plant physiology",
+   "aliases": [
+    "Plant physiologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Human physiology",
+   "aliases": [
+    "Human physiologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Animal physiology",
+   "aliases": [
+    "Animal physiologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Neurophysiology",
+   "aliases": [
+    "Neurophysiologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Electrophysiology",
+   "aliases": [
+    "Electrophysiologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pathophysiology",
+   "aliases": [
+    "Pathophysiologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ecophysiology",
+   "aliases": [
+    "Ecophysiologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Psychophysiology",
+   "aliases": [
+    "Psychophysiologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Veterinary pathology",
+   "aliases": [
+    "Veterinary pathologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Anatomical pathology",
+   "aliases": [
+    "Anatomic pathology",
+    "Anatomical pathologist",
+    "Anatomic pathologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chemical pathology",
+   "aliases": [
+    "Chemical pathologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Molecular pathology",
+   "aliases": [
+    "Molecular pathologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Oral pathology",
+   "aliases": [
+    "Oral pathologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Paediatric cardiology",
+   "aliases": [
+    "Pediatric cardiology",
+    "Paediatric cardiologist",
+    "Pediatric cardiologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Interventional cardiology",
+   "aliases": [
+    "Interventional cardiologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Interventional radiology",
+   "aliases": [
+    "Interventional radiologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Diagnostic radiology",
+   "aliases": [
+    "Diagnostic radiologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Medical microbiology",
+   "aliases": [
+    "Medical microbiologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Clinical microbiology",
+   "aliases": [
+    "Clinical microbiologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Food microbiology",
+   "aliases": [
+    "Food microbiologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Soil microbiology",
+   "aliases": [
+    "Soil microbiologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Environmental microbiology",
+   "aliases": [
+    "Environmental microbiologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Industrial microbiology",
+   "aliases": [
+    "Industrial microbiologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Clinical pharmacology",
+   "aliases": [
+    "Clinical pharmacologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Neuropharmacology",
+   "aliases": [
+    "Neuropharmacologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Clinical immunology",
+   "aliases": [
+    "Clinical immunologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Radiation oncology",
+   "aliases": [
+    "Radiation oncologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Medical oncology",
+   "aliases": [
+    "Medical oncologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Surgical oncology",
+   "aliases": [
+    "Surgical oncologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Paediatric oncology",
+   "aliases": [
+    "Pediatric oncology",
+    "Paediatric oncologist",
+    "Pediatric oncologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gynaecological oncology",
+   "aliases": [
+    "Gynecologic oncology",
+    "Gynaecologic oncology",
+    "Gynecological oncology",
+    "Gynaecological oncologist",
+    "Gynecologic oncologist",
+    "Gynaecologic oncologist",
+    "Gynecological oncologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Neuro-oncology",
+   "aliases": [
+    "Neuro-oncologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Paediatric neurology",
+   "aliases": [
+    "Pediatric neurology",
+    "Paediatric neurologist",
+    "Pediatric neurologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Reproductive endocrinology",
+   "aliases": [
+    "Reproductive endocrinologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Clinical toxicology",
+   "aliases": [
+    "Clinical toxicologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Environmental toxicology",
+   "aliases": [
+    "Environmental toxicologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ecotoxicology",
+   "aliases": [
+    "Ecotoxicologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Medical entomology",
+   "aliases": [
+    "Medical entomologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Veterinary parasitology",
+   "aliases": [
+    "Veterinary parasitologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Clinical epidemiology",
+   "aliases": [
+    "Clinical epidemiologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Molecular epidemiology",
+   "aliases": [
+    "Molecular epidemiologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Liberation theology",
+   "aliases": [
+    "Liberation theologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Systematic theology",
+   "aliases": [
+    "Systematic theologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Moral theology",
+   "aliases": [
+    "Moral theologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Natural theology",
+   "aliases": [
+    "Natural theologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pastoral theology",
+   "aliases": [
+    "Pastoral theologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Practical theology",
+   "aliases": [
+    "Practical theologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Historical theology",
+   "aliases": [
+    "Historical theologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Biblical theology",
+   "aliases": [
+    "Biblical theologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dogmatic theology",
+   "aliases": [
+    "Dogmatic theologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Feminist theology",
+   "aliases": [
+    "Feminist theologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Process theology",
+   "aliases": [
+    "Process theologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Biblical archaeology",
+   "aliases": [
+    "Biblical archeology",
+    "Biblical archaeologist",
+    "Biblical archeologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Classical archaeology",
+   "aliases": [
+    "Classical archeology",
+    "Classical archaeologist",
+    "Classical archeologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Landscape archaeology",
+   "aliases": [
+    "Landscape archeology",
+    "Landscape archaeologist",
+    "Landscape archeologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bioarchaeology",
+   "aliases": [
+    "Bioarcheology",
+    "Bioarchaeologist",
+    "Bioarcheologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Geoarchaeology",
+   "aliases": [
+    "Geoarcheology",
+    "Geoarchaeologist",
+    "Geoarcheologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ethnoarchaeology",
+   "aliases": [
+    "Ethnoarcheology",
+    "Ethnoarchaeologist",
+    "Ethnoarcheologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Physical geology",
+   "aliases": [
+    "Physical geologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Historical geology",
+   "aliases": [
+    "Historical geologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Structural geology",
+   "aliases": [
+    "Structural geologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Engineering geology",
+   "aliases": [
+    "Engineering geologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Environmental geology",
+   "aliases": [
+    "Environmental geologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Petroleum geology",
+   "aliases": [
+    "Petroleum geologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Economic geology",
+   "aliases": [
+    "Economic geologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mining geology",
+   "aliases": [
+    "Mining geologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Linguistic anthropology",
+   "aliases": [
+    "Linguistic anthropologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Medical anthropology",
+   "aliases": [
+    "Medical anthropologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Visual anthropology",
+   "aliases": [
+    "Visual anthropologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Economic anthropology",
+   "aliases": [
+    "Economic anthropologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Political anthropology",
+   "aliases": [
+    "Political anthropologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Applied anthropology",
+   "aliases": [
+    "Applied anthropologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Physical cosmology",
+   "aliases": [
+    "Physical cosmologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Historical musicology",
+   "aliases": [
+    "Historical musicologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Invertebrate zoology",
+   "aliases": [
+    "Invertebrate zoologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vertebrate zoology",
+   "aliases": [
+    "Vertebrate zoologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vertebrate palaeontology",
+   "aliases": [
+    "Vertebrate paleontology",
+    "Vertebrate palaeontologist",
+    "Vertebrate paleontologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Invertebrate palaeontology",
+   "aliases": [
+    "Invertebrate paleontology",
+    "Invertebrate palaeontologist",
+    "Invertebrate paleontologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Teuthology",
+   "aliases": [
+    "Teuthologist"
+   ],
+   "tier": 6,
+   "lore": "The study of cephalopods: squid, octopuses and their kin, from the Greek for squid."
+  },
+  {
+   "answer": "Batology",
+   "aliases": [
+    "Batologist"
+   ],
+   "tier": 6,
+   "lore": "The study of brambles, from the Greek for bramble."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Apology",
+   "aliases": [
+    "Anthology",
+    "Tautology",
+    "Analogy",
+    "Trilogy",
+    "Eulogy",
+    "Doxology",
+    "Tetralogy",
+    "Duology",
+    "Pentalogy",
+    "Hexalogy",
+    "Quadrilogy"
+   ],
+   "reason": "It only ends in -logy. Sorry."
+  },
+  {
+   "answer": "Necrology",
+   "reason": "A list of the dead, not the study of them."
+  },
+  {
+   "answer": "Scientology",
+   "reason": "A religion, whatever its name claims."
+  },
+  {
+   "answer": "Ology",
+   "aliases": [
+    "Ologies",
+    "Logy"
+   ],
+   "reason": "Which one?"
+  },
+  {
+   "answer": "Astronomy",
+   "reason": "No -ology in it. Astrology is the other one."
+  },
+  {
+   "answer": "Pedagogy",
+   "reason": "-agogy, not -ology."
+  },
+  {
+   "answer": "Ideology",
+   "reason": "A system of beliefs, not a field of study."
+  },
+  {
+   "answer": "Agronomy",
+   "aliases": [
+    "Economy",
+    "Economics",
+    "Anatomy",
+    "Botany",
+    "Chemistry",
+    "Physics",
+    "Maths",
+    "Mathematics",
+    "Taxonomy",
+    "Gastronomy",
+    "Geography",
+    "History",
+    "Medicine",
+    "Science",
+    "Engineering",
+    "Philosophy",
+    "Psychiatry",
+    "Dentistry",
+    "Forestry",
+    "Geometry",
+    "Optometry",
+    "Podiatry",
+    "Oceanography",
+    "Linguistics",
+    "Genetics",
+    "Paediatrics",
+    "Pediatrics",
+    "Obstetrics",
+    "Statistics",
+    "Trigonometry",
+    "Algebra",
+    "Calculus",
+    "Biochemistry",
+    "Astrophysics",
+    "Geophysics",
+    "Accounting",
+    "Finance",
+    "Commerce",
+    "Politics",
+    "Political science",
+    "Computer science",
+    "Nursing",
+    "Architecture",
+    "Law",
+    "Literature",
+    "Earth science",
+    "Environmental science",
+    "Robotics",
+    "Electronics",
+    "Ethics",
+    "Logic",
+    "Semantics",
+    "Phonetics",
+    "Orthopaedics",
+    "Orthopedics",
+    "Geriatrics",
+    "Orthodontics",
+    "Cartography",
+    "Demography",
+    "Numismatics",
+    "Thermodynamics",
+    "English",
+    "Music",
+    "Art",
+    "Drama",
+    "PE"
+   ],
+   "reason": "A field of study, but with no -ology in its name."
+  },
+  {
+   "answer": "Cthulhuology",
+   "aliases": [
+    "Cthulhology",
+    "Dinosaurology"
+   ],
+   "reason": "Not a recognised field. Not yet."
+  }
+ ],
+ "section": "Word play"
+}

@@ -1,0 +1,725 @@
+{
+ "id": "languages-rhymes-with-drown",
+ "text": "Name a word that rhymes with drown.",
+ "category": "language",
+ "flavor": "Drown. Down. Town. Somewhere below, the bells of a sunken town are still ringing.",
+ "rules": "Any real English word that rhymes with drown, including compounds like downtown, hyphens and all. Names and phrases like 'calm down' don't count, and spelling must be exact.",
+ "exact": true,
+ "answers": [
+  {
+   "answer": "Down",
+   "tier": 1
+  },
+  {
+   "answer": "Town",
+   "tier": 1
+  },
+  {
+   "answer": "Brown",
+   "tier": 1
+  },
+  {
+   "answer": "Crown",
+   "tier": 1
+  },
+  {
+   "answer": "Clown",
+   "tier": 1
+  },
+  {
+   "answer": "Frown",
+   "tier": 1
+  },
+  {
+   "answer": "Gown",
+   "tier": 1
+  },
+  {
+   "answer": "Downtown",
+   "tier": 1,
+   "lore": "Petula Clark's 1964 hit was written by Tony Hatch after his first trip to New York."
+  },
+  {
+   "answer": "Noun",
+   "tier": 2,
+   "lore": "From the Latin nomen, a name, by way of Old French."
+  },
+  {
+   "answer": "Renown",
+   "tier": 2,
+   "lore": "From the Old French renon, fame: literally, being named again and again."
+  },
+  {
+   "answer": "Uptown",
+   "tier": 2
+  },
+  {
+   "answer": "Nightgown",
+   "tier": 2
+  },
+  {
+   "answer": "Sundown",
+   "tier": 2
+  },
+  {
+   "answer": "Countdown",
+   "tier": 2
+  },
+  {
+   "answer": "Meltdown",
+   "tier": 2
+  },
+  {
+   "answer": "Lockdown",
+   "tier": 2,
+   "lore": "Once prison slang for keeping inmates in their cells. In 2020 it was Collins's word of the year."
+  },
+  {
+   "answer": "Breakdown",
+   "tier": 2
+  },
+  {
+   "answer": "Touchdown",
+   "tier": 2
+  },
+  {
+   "answer": "Shutdown",
+   "tier": 2
+  },
+  {
+   "answer": "Showdown",
+   "tier": 2
+  },
+  {
+   "answer": "Hometown",
+   "tier": 2
+  },
+  {
+   "answer": "Chinatown",
+   "tier": 2
+  },
+  {
+   "answer": "Pronoun",
+   "tier": 3
+  },
+  {
+   "answer": "Midtown",
+   "tier": 3
+  },
+  {
+   "answer": "Boomtown",
+   "tier": 3
+  },
+  {
+   "answer": "Ballgown",
+   "tier": 3
+  },
+  {
+   "answer": "Slowdown",
+   "tier": 3
+  },
+  {
+   "answer": "Crackdown",
+   "tier": 3
+  },
+  {
+   "answer": "Letdown",
+   "tier": 3
+  },
+  {
+   "answer": "Rundown",
+   "tier": 3
+  },
+  {
+   "answer": "Markdown",
+   "tier": 3
+  },
+  {
+   "answer": "Knockdown",
+   "tier": 3
+  },
+  {
+   "answer": "Takedown",
+   "tier": 3
+  },
+  {
+   "answer": "Lowdown",
+   "tier": 3
+  },
+  {
+   "answer": "Shakedown",
+   "tier": 3
+  },
+  {
+   "answer": "Hoedown",
+   "tier": 3,
+   "lore": "An American square-dance party, and the stamping finale of Aaron Copland's ballet Rodeo."
+  },
+  {
+   "answer": "Smackdown",
+   "tier": 3
+  },
+  {
+   "answer": "Hand-me-down",
+   "tier": 3
+  },
+  {
+   "answer": "Upside-down",
+   "tier": 3
+  },
+  {
+   "answer": "Eiderdown",
+   "tier": 3,
+   "lore": "Named after the eider duck, which lines its nest with down plucked from its own breast."
+  },
+  {
+   "answer": "Clampdown",
+   "tier": 3
+  },
+  {
+   "answer": "Top-down",
+   "tier": 3
+  },
+  {
+   "answer": "Small-town",
+   "tier": 3
+  },
+  {
+   "answer": "Dressing gown",
+   "tier": 3
+  },
+  {
+   "answer": "Crosstown",
+   "tier": 4
+  },
+  {
+   "answer": "Shantytown",
+   "tier": 4
+  },
+  {
+   "answer": "Half-crown",
+   "tier": 4,
+   "lore": "A British coin worth two shillings and sixpence. It was withdrawn in 1970, just ahead of decimalisation."
+  },
+  {
+   "answer": "Putdown",
+   "tier": 4
+  },
+  {
+   "answer": "Comedown",
+   "tier": 4
+  },
+  {
+   "answer": "Rubdown",
+   "tier": 4
+  },
+  {
+   "answer": "Splashdown",
+   "tier": 4
+  },
+  {
+   "answer": "Turndown",
+   "tier": 4
+  },
+  {
+   "answer": "Sit-down",
+   "tier": 4
+  },
+  {
+   "answer": "Drawdown",
+   "tier": 4
+  },
+  {
+   "answer": "Climbdown",
+   "tier": 4
+  },
+  {
+   "answer": "Cooldown",
+   "tier": 4
+  },
+  {
+   "answer": "Lie-down",
+   "tier": 4
+  },
+  {
+   "answer": "Wind-down",
+   "tier": 4
+  },
+  {
+   "answer": "Tumbledown",
+   "tier": 4
+  },
+  {
+   "answer": "Facedown",
+   "tier": 4
+  },
+  {
+   "answer": "Thistledown",
+   "tier": 4,
+   "lore": "The silky fluff that carries thistle seeds away on the wind."
+  },
+  {
+   "answer": "Dressing-down",
+   "tier": 4
+  },
+  {
+   "answer": "Thumbs-down",
+   "tier": 4
+  },
+  {
+   "answer": "Drop-down",
+   "tier": 4
+  },
+  {
+   "answer": "Teardown",
+   "tier": 4
+  },
+  {
+   "answer": "Closedown",
+   "tier": 4
+  },
+  {
+   "answer": "Cutdown",
+   "tier": 4
+  },
+  {
+   "answer": "Shootdown",
+   "tier": 4
+  },
+  {
+   "answer": "Backdown",
+   "tier": 4
+  },
+  {
+   "answer": "Cowtown",
+   "tier": 4
+  },
+  {
+   "answer": "Pat-down",
+   "tier": 4
+  },
+  {
+   "answer": "Trickle-down",
+   "tier": 4
+  },
+  {
+   "answer": "Mixdown",
+   "tier": 4
+  },
+  {
+   "answer": "Toytown",
+   "tier": 5
+  },
+  {
+   "answer": "Out-of-town",
+   "tier": 5
+  },
+  {
+   "answer": "Bedgown",
+   "tier": 5
+  },
+  {
+   "answer": "Uncrown",
+   "tier": 5
+  },
+  {
+   "answer": "Nut-brown",
+   "tier": 5
+  },
+  {
+   "answer": "Adown",
+   "tier": 5
+  },
+  {
+   "answer": "Throwdown",
+   "tier": 5
+  },
+  {
+   "answer": "Beatdown",
+   "tier": 5
+  },
+  {
+   "answer": "Stand-down",
+   "tier": 5
+  },
+  {
+   "answer": "Step-down",
+   "tier": 5
+  },
+  {
+   "answer": "Write-down",
+   "tier": 5
+  },
+  {
+   "answer": "Tie-down",
+   "tier": 5
+  },
+  {
+   "answer": "Pull-down",
+   "tier": 5
+  },
+  {
+   "answer": "Kickdown",
+   "tier": 5
+  },
+  {
+   "answer": "Broken-down",
+   "tier": 5
+  },
+  {
+   "answer": "Watered-down",
+   "tier": 5
+  },
+  {
+   "answer": "Godown",
+   "tier": 5,
+   "lore": "A warehouse in East and South Asia, from the Malay gudang."
+  },
+  {
+   "answer": "Swansdown",
+   "tier": 5
+  },
+  {
+   "answer": "Lown",
+   "tier": 5,
+   "lore": "A Scots and dialect word for calm or quiet, in use since the 1400s. A lown night is a still one."
+  },
+  {
+   "answer": "Reach-me-down",
+   "tier": 5
+  },
+  {
+   "answer": "Chowdown",
+   "tier": 5
+  },
+  {
+   "answer": "Blowdown",
+   "tier": 5
+  },
+  {
+   "answer": "Beclown",
+   "tier": 5
+  },
+  {
+   "answer": "Discrown",
+   "tier": 5
+  },
+  {
+   "answer": "Decrown",
+   "tier": 5
+  },
+  {
+   "answer": "Recrown",
+   "tier": 5
+  },
+  {
+   "answer": "Outfrown",
+   "tier": 5
+  },
+  {
+   "answer": "Bringdown",
+   "tier": 5
+  },
+  {
+   "answer": "Builddown",
+   "tier": 5
+  },
+  {
+   "answer": "Holddown",
+   "tier": 5
+  },
+  {
+   "answer": "Intown",
+   "tier": 5
+  },
+  {
+   "answer": "Lookdown",
+   "tier": 5
+  },
+  {
+   "answer": "Pastedown",
+   "tier": 5
+  },
+  {
+   "answer": "Paydown",
+   "tier": 5
+  },
+  {
+   "answer": "Phasedown",
+   "tier": 5
+  },
+  {
+   "answer": "Pindown",
+   "tier": 5
+  },
+  {
+   "answer": "Playdown",
+   "tier": 5
+  },
+  {
+   "answer": "Pushdown",
+   "tier": 5
+  },
+  {
+   "answer": "Scrumdown",
+   "tier": 5
+  },
+  {
+   "answer": "Bouncedown",
+   "tier": 5
+  },
+  {
+   "answer": "Shacktown",
+   "tier": 5
+  },
+  {
+   "answer": "Shiretown",
+   "tier": 5
+  },
+  {
+   "answer": "Dogtown",
+   "tier": 5
+  },
+  {
+   "answer": "Cabbagetown",
+   "tier": 5
+  },
+  {
+   "answer": "Cloudtown",
+   "tier": 5
+  },
+  {
+   "answer": "Slimdown",
+   "tier": 5
+  },
+  {
+   "answer": "Spelldown",
+   "tier": 5
+  },
+  {
+   "answer": "Stowdown",
+   "tier": 5
+  },
+  {
+   "answer": "Thindown",
+   "tier": 5
+  },
+  {
+   "answer": "Washdown",
+   "tier": 5
+  },
+  {
+   "answer": "Undergown",
+   "tier": 5
+  },
+  {
+   "answer": "Ungown",
+   "tier": 5
+  },
+  {
+   "answer": "Disgown",
+   "tier": 5
+  },
+  {
+   "answer": "Shortgown",
+   "tier": 5
+  },
+  {
+   "answer": "Bluegown",
+   "tier": 5
+  },
+  {
+   "answer": "Dumbed-down",
+   "tier": 5
+  },
+  {
+   "answer": "Stripped-down",
+   "tier": 5
+  },
+  {
+   "answer": "Scaled-down",
+   "tier": 5
+  },
+  {
+   "answer": "Adnoun",
+   "tier": 6,
+   "lore": "An adjective doing a noun's job, like 'meek' in 'Blessed are the meek'. It rhymes with noun, naturally."
+  },
+  {
+   "answer": "Embrown",
+   "aliases": [
+    "Imbrown"
+   ],
+   "tier": 6,
+   "lore": "To make brown or dusky. In Paradise Lost, Milton's unpierced shade 'imbrowned the noontide bowers'."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Drown",
+   "aliases": [
+    "Drowned",
+    "Drowning",
+    "Drowns",
+    "Drownded"
+   ],
+   "reason": "That's the word itself. Nice try."
+  },
+  {
+   "answer": "Crowns",
+   "aliases": [
+    "Towns",
+    "Gowns",
+    "Clowns",
+    "Frowns",
+    "Browns",
+    "Downs",
+    "Nouns",
+    "Pronouns",
+    "Nightgowns",
+    "Countdowns",
+    "Breakdowns"
+   ],
+   "reason": "The S spoils the rhyme."
+  },
+  {
+   "answer": "Ground",
+   "aliases": [
+    "Round",
+    "Sound",
+    "Found",
+    "Hound",
+    "Pound",
+    "Mound",
+    "Wound",
+    "Bound",
+    "Around",
+    "Crowned",
+    "Frowned",
+    "Browned",
+    "Gowned",
+    "Downed",
+    "Clowned"
+   ],
+   "reason": "Close, but the D on the end spoils it."
+  },
+  {
+   "answer": "Own",
+   "aliases": [
+    "Known",
+    "Shown",
+    "Blown",
+    "Grown",
+    "Flown",
+    "Thrown",
+    "Mown",
+    "Sown",
+    "Sewn",
+    "Stone",
+    "Phone",
+    "Tone",
+    "Bone",
+    "Alone",
+    "Throne",
+    "Zone",
+    "Cone",
+    "Loan",
+    "Moan",
+    "Groan",
+    "Lone",
+    "Unknown",
+    "Overgrown",
+    "Overthrown"
+   ],
+   "reason": "It sounds like bone, not down."
+  },
+  {
+   "answer": "Drawn",
+   "aliases": [
+    "Dawn",
+    "Lawn",
+    "Yawn",
+    "Brawn",
+    "Pawn",
+    "Spawn",
+    "Fawn",
+    "Prawn",
+    "Gone",
+    "Done"
+   ],
+   "reason": "A different vowel."
+  },
+  {
+   "answer": "Brownie",
+   "aliases": [
+    "Townie",
+    "Clowning",
+    "Frowning",
+    "Crowning",
+    "Downy",
+    "Browning"
+   ],
+   "reason": "An extra syllable spoils it."
+  },
+  {
+   "answer": "Ghost town",
+   "aliases": [
+    "Market town",
+    "Old town",
+    "New town",
+    "County town"
+   ],
+   "reason": "Two words, and the deep wants one. Town on its own would do."
+  },
+  {
+   "answer": "Wedding gown",
+   "aliases": [
+    "Evening gown",
+    "Hospital gown",
+    "Tea gown"
+   ],
+   "reason": "Two words, and the deep wants one. Gown on its own would do."
+  },
+  {
+   "answer": "Hash brown",
+   "aliases": [
+    "Hash browns",
+    "Golden brown",
+    "Light brown",
+    "Dark brown"
+   ],
+   "reason": "Two words, and the deep wants one. Brown on its own would do."
+  },
+  {
+   "answer": "Triple crown",
+   "reason": "Two words, and the deep wants one. Crown on its own would do."
+  },
+  {
+   "answer": "Calm down",
+   "aliases": [
+    "Settle down",
+    "Fall down",
+    "Hunker down",
+    "Lay down",
+    "Get down"
+   ],
+   "reason": "A phrase, and the deep wants a word. Down on its own would do."
+  },
+  {
+   "answer": "Motown",
+   "aliases": [
+    "Tinseltown",
+    "Cape Town",
+    "Georgetown",
+    "Jamestown",
+    "Freetown",
+    "Charlie Brown",
+    "Gordon Brown",
+    "Dan Brown",
+    "James Brown"
+   ],
+   "reason": "A name, not an everyday word."
+  }
+ ],
+ "section": "Word play"
+}

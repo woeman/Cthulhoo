@@ -1,0 +1,1609 @@
+{
+ "id": "languages-maori-words",
+ "text": "Give a Māori word used in New Zealand English.",
+ "category": "language",
+ "flavor": "Kia ora from across the Tasman. The deep knows Tangaroa well; they share a neighbourhood.",
+ "rules": "Any word from te reo Māori that is used in everyday New Zealand English, with or without macrons.",
+ "answers": [
+  {
+   "answer": "Kia ora",
+   "aliases": [
+    "Kia Ora koe"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Haka",
+   "aliases": [
+    "Ka mate",
+    "Ka Mate haka",
+    "Kapa o Pango"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kiwi",
+   "tier": 1
+  },
+  {
+   "answer": "Aotearoa",
+   "tier": 1
+  },
+  {
+   "answer": "Hāngī",
+   "tier": 1
+  },
+  {
+   "answer": "Whānau",
+   "aliases": [
+    "Fanau"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kai",
+   "aliases": [
+    "Kai time"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marae",
+   "tier": 2
+  },
+  {
+   "answer": "Pākehā",
+   "tier": 2
+  },
+  {
+   "answer": "Mana",
+   "aliases": [
+    "Mana motuhake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tapu",
+   "tier": 2
+  },
+  {
+   "answer": "Koha",
+   "tier": 2
+  },
+  {
+   "answer": "Aroha",
+   "aliases": [
+    "Arohanui"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Waka",
+   "aliases": [
+    "Waka ama",
+    "Waka taua",
+    "Waka hourua"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wairua",
+   "tier": 2
+  },
+  {
+   "answer": "Whare",
+   "aliases": [
+    "Whare kai"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Puku",
+   "tier": 2
+  },
+  {
+   "answer": "Ka pai",
+   "tier": 2
+  },
+  {
+   "answer": "Kia kaha",
+   "tier": 2
+  },
+  {
+   "answer": "Haere mai",
+   "aliases": [
+    "Haere rā",
+    "Haere atu",
+    "Haere"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mōrena",
+   "aliases": [
+    "Ata mārie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tēnā koe",
+   "aliases": [
+    "Tēnā koutou",
+    "Tēnā kōrua",
+    "Tēnā tātou"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tangi",
+   "aliases": [
+    "Tangihanga"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hui",
+   "aliases": [
+    "Hui-hui"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Iwi",
+   "tier": 2
+  },
+  {
+   "answer": "Hapū",
+   "tier": 2
+  },
+  {
+   "answer": "Tamariki",
+   "aliases": [
+    "Tamaiti"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mokopuna",
+   "tier": 2
+  },
+  {
+   "answer": "Kaumātua",
+   "aliases": [
+    "Kuia",
+    "Koro",
+    "Koroua"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tikanga",
+   "aliases": [
+    "Tikanga Māori"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kaitiaki",
+   "aliases": [
+    "Kaitiakitanga"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Manaakitanga",
+   "aliases": [
+    "Manaaki"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Whakapapa",
+   "tier": 2
+  },
+  {
+   "answer": "Whenua",
+   "tier": 2
+  },
+  {
+   "answer": "Moana",
+   "tier": 2
+  },
+  {
+   "answer": "Maunga",
+   "tier": 2
+  },
+  {
+   "answer": "Awa",
+   "aliases": [
+    "Te Awa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Roto",
+   "aliases": [
+    "Rotorua"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Puke",
+   "tier": 3
+  },
+  {
+   "answer": "Kūmara",
+   "aliases": [
+    "Kumera",
+    "Kumura"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pāua",
+   "aliases": [
+    "Paua shell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kina",
+   "tier": 3
+  },
+  {
+   "answer": "Pipi",
+   "aliases": [
+    "Pipis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tuatua",
+   "tier": 3
+  },
+  {
+   "answer": "Tuna",
+   "aliases": [
+    "Tuna heke"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kererū",
+   "aliases": [
+    "Kūkupa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tūī",
+   "aliases": [
+    "Tuis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kea",
+   "aliases": [
+    "Keas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kākāpō",
+   "tier": 3
+  },
+  {
+   "answer": "Kākā",
+   "tier": 3
+  },
+  {
+   "answer": "Pūkeko",
+   "aliases": [
+    "Pukekoes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Weka",
+   "tier": 3
+  },
+  {
+   "answer": "Moa",
+   "tier": 3
+  },
+  {
+   "answer": "Takahē",
+   "tier": 3
+  },
+  {
+   "answer": "Tuatara",
+   "tier": 3
+  },
+  {
+   "answer": "Pōhutukawa",
+   "tier": 3
+  },
+  {
+   "answer": "Kauri",
+   "tier": 3
+  },
+  {
+   "answer": "Rimu",
+   "tier": 3
+  },
+  {
+   "answer": "Tōtara",
+   "tier": 3
+  },
+  {
+   "answer": "Kōwhai",
+   "tier": 3
+  },
+  {
+   "answer": "Mānuka",
+   "tier": 3
+  },
+  {
+   "answer": "Harakeke",
+   "aliases": [
+    "Flax"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ponga",
+   "aliases": [
+    "Punga"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pounamu",
+   "aliases": [
+    "Greenstone"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Moko",
+   "aliases": [
+    "Tā moko",
+    "Moko kauae",
+    "Mataora"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Poi",
+   "tier": 3
+  },
+  {
+   "answer": "Taonga",
+   "aliases": [
+    "Taonga tuku iho"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tiki",
+   "aliases": [
+    "Hei-tiki"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mere",
+   "aliases": [
+    "Mere pounamu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Taiaha",
+   "tier": 3
+  },
+  {
+   "answer": "Pā",
+   "tier": 3
+  },
+  {
+   "answer": "Wharenui",
+   "aliases": [
+    "Whare tupuna"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Karakia",
+   "tier": 3
+  },
+  {
+   "answer": "Waiata",
+   "aliases": [
+    "Waiata ā-ringa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pōwhiri",
+   "tier": 3
+  },
+  {
+   "answer": "Hongi",
+   "tier": 3
+  },
+  {
+   "answer": "Kapa haka",
+   "tier": 3
+  },
+  {
+   "answer": "Rangatira",
+   "tier": 3
+  },
+  {
+   "answer": "Ariki",
+   "tier": 3
+  },
+  {
+   "answer": "Tohunga",
+   "tier": 3
+  },
+  {
+   "answer": "Taniwha",
+   "tier": 4
+  },
+  {
+   "answer": "Pūrākau",
+   "tier": 4
+  },
+  {
+   "answer": "Hīkoi",
+   "tier": 4
+  },
+  {
+   "answer": "Mahi",
+   "aliases": [
+    "Mahi kai"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ako",
+   "aliases": [
+    "Ako Aotearoa"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kōrero",
+   "aliases": [
+    "Kōrerorero"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ngā mihi",
+   "tier": 4
+  },
+  {
+   "answer": "Puha",
+   "tier": 4
+  },
+  {
+   "answer": "Rewena",
+   "aliases": [
+    "Rēwena bread",
+    "Rewena paraoa",
+    "Paraoa"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tangata whenua",
+   "tier": 4
+  },
+  {
+   "answer": "Kaupapa",
+   "tier": 4
+  },
+  {
+   "answer": "Wānanga",
+   "tier": 4
+  },
+  {
+   "answer": "Kōhanga reo",
+   "tier": 4
+  },
+  {
+   "answer": "Matariki",
+   "aliases": [
+    "Puanga"
+   ],
+   "tier": 6,
+   "lore": "The Māori name for the Pleiades, whose rising in midwinter marks the Māori new year. Since 2022 it has been a public holiday in New Zealand."
+  },
+  {
+   "answer": "Te reo",
+   "tier": 2,
+   "aliases": [
+    "Te reo Māori",
+    "Reo"
+   ]
+  },
+  {
+   "answer": "Te Ao Māori",
+   "tier": 2
+  },
+  {
+   "answer": "Tangata Tiriti",
+   "tier": 2
+  },
+  {
+   "answer": "Te Tiriti",
+   "tier": 2,
+   "aliases": [
+    "Te Tiriti o Waitangi",
+    "Tiriti"
+   ]
+  },
+  {
+   "answer": "Waitangi",
+   "tier": 2
+  },
+  {
+   "answer": "Pēpi",
+   "tier": 2
+  },
+  {
+   "answer": "Mātua",
+   "tier": 2,
+   "aliases": [
+    "Whaea"
+   ]
+  },
+  {
+   "answer": "Māmā",
+   "tier": 2,
+   "aliases": [
+    "Pāpā",
+    "Papatūānuku"
+   ]
+  },
+  {
+   "answer": "Nan",
+   "tier": 2,
+   "aliases": [
+    "Nana"
+   ]
+  },
+  {
+   "answer": "Tuakana",
+   "tier": 2,
+   "aliases": [
+    "Teina"
+   ]
+  },
+  {
+   "answer": "Tāne",
+   "tier": 2,
+   "aliases": [
+    "Tāne Mahuta"
+   ]
+  },
+  {
+   "answer": "Wāhine",
+   "tier": 2,
+   "aliases": [
+    "Wahine toa"
+   ]
+  },
+  {
+   "answer": "Hoa",
+   "tier": 2,
+   "aliases": [
+    "E hoa",
+    "Hoa aroha"
+   ]
+  },
+  {
+   "answer": "Kei te pēhea koe",
+   "tier": 2
+  },
+  {
+   "answer": "Kei te pai",
+   "tier": 2,
+   "aliases": [
+    "Kei te pai ahau"
+   ]
+  },
+  {
+   "answer": "Pōkarekare Ana",
+   "tier": 2
+  },
+  {
+   "answer": "E noho rā",
+   "tier": 2
+  },
+  {
+   "answer": "Ka kite",
+   "tier": 2,
+   "aliases": [
+    "Ka kite anō",
+    "Kia pai tō rā"
+   ]
+  },
+  {
+   "answer": "Nau mai",
+   "tier": 2,
+   "aliases": [
+    "Nau mai haere mai"
+   ]
+  },
+  {
+   "answer": "Mauri ora",
+   "tier": 2,
+   "aliases": [
+    "Mauri"
+   ]
+  },
+  {
+   "answer": "Tēnā rawa atu koe",
+   "tier": 2
+  },
+  {
+   "answer": "Ngā mihi nui",
+   "tier": 2,
+   "aliases": [
+    "Ngā mihi mahana"
+   ]
+  },
+  {
+   "answer": "Mihi",
+   "tier": 2,
+   "aliases": [
+    "Mihimihi"
+   ]
+  },
+  {
+   "answer": "Pepeha",
+   "tier": 2
+  },
+  {
+   "answer": "Kia tūpato",
+   "tier": 2
+  },
+  {
+   "answer": "Āe",
+   "tier": 2,
+   "aliases": [
+    "Kāo"
+   ]
+  },
+  {
+   "answer": "Tino pai",
+   "tier": 2,
+   "aliases": [
+    "Tino rangatiratanga"
+   ]
+  },
+  {
+   "answer": "Rawe",
+   "tier": 2,
+   "aliases": [
+    "Ka rawe",
+    "Mīharo"
+   ]
+  },
+  {
+   "answer": "Kōhanga",
+   "tier": 2
+  },
+  {
+   "answer": "Kura",
+   "tier": 2,
+   "aliases": [
+    "Kura kaupapa",
+    "Kura Kaupapa Māori"
+   ]
+  },
+  {
+   "answer": "Whare kura",
+   "tier": 2
+  },
+  {
+   "answer": "Whare wānanga",
+   "tier": 2
+  },
+  {
+   "answer": "Ākonga",
+   "tier": 2
+  },
+  {
+   "answer": "Kaiako",
+   "tier": 2
+  },
+  {
+   "answer": "Pukapuka",
+   "tier": 2
+  },
+  {
+   "answer": "Rorohiko",
+   "tier": 2
+  },
+  {
+   "answer": "Wharepaku",
+   "tier": 2
+  },
+  {
+   "answer": "Pōrangi",
+   "tier": 2
+  },
+  {
+   "answer": "Hōhā",
+   "tier": 2
+  },
+  {
+   "answer": "Taihoa",
+   "tier": 2
+  },
+  {
+   "answer": "Kia tere",
+   "tier": 2
+  },
+  {
+   "answer": "Kōtiro",
+   "tier": 2
+  },
+  {
+   "answer": "Kai moana",
+   "tier": 2
+  },
+  {
+   "answer": "Rourou",
+   "tier": 2
+  },
+  {
+   "answer": "Kete",
+   "tier": 2
+  },
+  {
+   "answer": "Kākahu",
+   "tier": 2
+  },
+  {
+   "answer": "Korowai",
+   "tier": 2
+  },
+  {
+   "answer": "Piupiu",
+   "tier": 2
+  },
+  {
+   "answer": "Pari",
+   "tier": 2
+  },
+  {
+   "answer": "Tīpare",
+   "tier": 2
+  },
+  {
+   "answer": "Mōkihi",
+   "tier": 3
+  },
+  {
+   "answer": "Wero",
+   "tier": 3
+  },
+  {
+   "answer": "Karanga",
+   "tier": 3,
+   "aliases": [
+    "Kaikaranga"
+   ]
+  },
+  {
+   "answer": "Whaikōrero",
+   "tier": 3
+  },
+  {
+   "answer": "Paepae",
+   "tier": 3
+  },
+  {
+   "answer": "Tūrangawaewae",
+   "tier": 3
+  },
+  {
+   "answer": "Ahi kā",
+   "tier": 3
+  },
+  {
+   "answer": "Utu",
+   "tier": 3
+  },
+  {
+   "answer": "Muru",
+   "tier": 3
+  },
+  {
+   "answer": "Rāhui",
+   "tier": 3
+  },
+  {
+   "answer": "Noa",
+   "tier": 3
+  },
+  {
+   "answer": "Tohu",
+   "tier": 3
+  },
+  {
+   "answer": "Mātauranga",
+   "tier": 3
+  },
+  {
+   "answer": "Kaupapa Māori",
+   "tier": 3
+  },
+  {
+   "answer": "Whanaungatanga",
+   "tier": 3
+  },
+  {
+   "answer": "Kotahitanga",
+   "tier": 3
+  },
+  {
+   "answer": "Rangatiratanga",
+   "tier": 3
+  },
+  {
+   "answer": "Wairuatanga",
+   "tier": 3
+  },
+  {
+   "answer": "Aroha ki te tangata",
+   "tier": 3
+  },
+  {
+   "answer": "Whakamā",
+   "tier": 3
+  },
+  {
+   "answer": "Whakataukī",
+   "tier": 3
+  },
+  {
+   "answer": "Whakairo",
+   "tier": 3
+  },
+  {
+   "answer": "Raranga",
+   "tier": 3
+  },
+  {
+   "answer": "Tukutuku",
+   "tier": 3
+  },
+  {
+   "answer": "Kōwhaiwhai",
+   "tier": 3
+  },
+  {
+   "answer": "Tāniko",
+   "tier": 3
+  },
+  {
+   "answer": "Pūtōrino",
+   "tier": 3
+  },
+  {
+   "answer": "Kōauau",
+   "tier": 3
+  },
+  {
+   "answer": "Taonga pūoro",
+   "tier": 3
+  },
+  {
+   "answer": "Pūkaea",
+   "tier": 3
+  },
+  {
+   "answer": "Pūtātara",
+   "tier": 3
+  },
+  {
+   "answer": "Kōtuku",
+   "tier": 3
+  },
+  {
+   "answer": "Kārearea",
+   "tier": 3
+  },
+  {
+   "answer": "Ruru",
+   "tier": 3
+  },
+  {
+   "answer": "Pīwakawaka",
+   "tier": 3
+  },
+  {
+   "answer": "Korimako",
+   "tier": 3
+  },
+  {
+   "answer": "Hihi",
+   "tier": 3
+  },
+  {
+   "answer": "Kōkako",
+   "tier": 3
+  },
+  {
+   "answer": "Tīeke",
+   "tier": 3
+  },
+  {
+   "answer": "Toroa",
+   "tier": 3
+  },
+  {
+   "answer": "Kororā",
+   "tier": 3
+  },
+  {
+   "answer": "Hoiho",
+   "tier": 3
+  },
+  {
+   "answer": "Tawaki",
+   "tier": 3
+  },
+  {
+   "answer": "Kahu",
+   "tier": 3
+  },
+  {
+   "answer": "Pūteketeke",
+   "tier": 3
+  },
+  {
+   "answer": "Tauhou",
+   "tier": 3
+  },
+  {
+   "answer": "Riroriro",
+   "tier": 3
+  },
+  {
+   "answer": "Pīpīwharauroa",
+   "tier": 3
+  },
+  {
+   "answer": "Pūtangitangi",
+   "tier": 3
+  },
+  {
+   "answer": "Pāteke",
+   "tier": 3
+  },
+  {
+   "answer": "Whio",
+   "tier": 3
+  },
+  {
+   "answer": "Kakī",
+   "tier": 3
+  },
+  {
+   "answer": "Kuaka",
+   "tier": 3
+  },
+  {
+   "answer": "Tara",
+   "tier": 3
+  },
+  {
+   "answer": "Tōrea",
+   "tier": 3
+  },
+  {
+   "answer": "Pīhoihoi",
+   "tier": 3
+  },
+  {
+   "answer": "Kōparapara",
+   "tier": 3
+  },
+  {
+   "answer": "Huia",
+   "tier": 3
+  },
+  {
+   "answer": "Hōkioi",
+   "tier": 3
+  },
+  {
+   "answer": "Kiwi pukupuku",
+   "tier": 3,
+   "aliases": [
+    "Rowi",
+    "Tokoeka",
+    "Roroa"
+   ]
+  },
+  {
+   "answer": "Kekeno",
+   "tier": 3
+  },
+  {
+   "answer": "Rāpoka",
+   "tier": 3
+  },
+  {
+   "answer": "Tohorā",
+   "tier": 3
+  },
+  {
+   "answer": "Aihe",
+   "tier": 3
+  },
+  {
+   "answer": "Pakake",
+   "tier": 3
+  },
+  {
+   "answer": "Pekapeka",
+   "tier": 3
+  },
+  {
+   "answer": "Wētā",
+   "tier": 3,
+   "aliases": [
+    "Wetapunga"
+   ]
+  },
+  {
+   "answer": "Ngāokeoke",
+   "tier": 3
+  },
+  {
+   "answer": "Pūpūrangi",
+   "tier": 3
+  },
+  {
+   "answer": "Kōura",
+   "tier": 3
+  },
+  {
+   "answer": "Kōaro",
+   "tier": 3
+  },
+  {
+   "answer": "Īnanga",
+   "tier": 3
+  },
+  {
+   "answer": "Kahawai",
+   "tier": 3
+  },
+  {
+   "answer": "Tāmure",
+   "tier": 3
+  },
+  {
+   "answer": "Hāpuku",
+   "tier": 3,
+   "aliases": [
+    "Hapuka"
+   ]
+  },
+  {
+   "answer": "Moki",
+   "tier": 3
+  },
+  {
+   "answer": "Pātiki",
+   "tier": 3
+  },
+  {
+   "answer": "Mangō",
+   "tier": 3
+  },
+  {
+   "answer": "Kanae",
+   "tier": 3
+  },
+  {
+   "answer": "Kōkopu",
+   "tier": 3
+  },
+  {
+   "answer": "Tuangi",
+   "tier": 3
+  },
+  {
+   "answer": "Kūtai",
+   "tier": 3
+  },
+  {
+   "answer": "Pūpū",
+   "tier": 3
+  },
+  {
+   "answer": "Tio",
+   "tier": 3
+  },
+  {
+   "answer": "Toheroa",
+   "tier": 3
+  },
+  {
+   "answer": "Kahikatea",
+   "tier": 3
+  },
+  {
+   "answer": "Mataī",
+   "tier": 3
+  },
+  {
+   "answer": "Miro",
+   "tier": 3
+  },
+  {
+   "answer": "Tānekaha",
+   "tier": 3
+  },
+  {
+   "answer": "Kawakawa",
+   "tier": 3
+  },
+  {
+   "answer": "Kānuka",
+   "tier": 3
+  },
+  {
+   "answer": "Rātā",
+   "tier": 3
+  },
+  {
+   "answer": "Kōhūhū",
+   "tier": 3
+  },
+  {
+   "answer": "Pūriri",
+   "tier": 3
+  },
+  {
+   "answer": "Karaka",
+   "tier": 3
+  },
+  {
+   "answer": "Tītoki",
+   "tier": 3
+  },
+  {
+   "answer": "Taraire",
+   "tier": 3
+  },
+  {
+   "answer": "Tawa",
+   "tier": 3
+  },
+  {
+   "answer": "Kohekohe",
+   "tier": 3
+  },
+  {
+   "answer": "Hīnau",
+   "tier": 3
+  },
+  {
+   "answer": "Māhoe",
+   "tier": 3
+  },
+  {
+   "answer": "Horoeka",
+   "tier": 3
+  },
+  {
+   "answer": "Tī kōuka",
+   "tier": 3,
+   "aliases": [
+    "Tī"
+   ]
+  },
+  {
+   "answer": "Nīkau",
+   "tier": 3
+  },
+  {
+   "answer": "Mamaku",
+   "tier": 3
+  },
+  {
+   "answer": "Wheki",
+   "tier": 3
+  },
+  {
+   "answer": "Kiekie",
+   "tier": 3
+  },
+  {
+   "answer": "Raupō",
+   "tier": 3
+  },
+  {
+   "answer": "Toetoe",
+   "tier": 3
+  },
+  {
+   "answer": "Pīngao",
+   "tier": 3
+  },
+  {
+   "answer": "Kūmarahou",
+   "tier": 3
+  },
+  {
+   "answer": "Rengarenga",
+   "tier": 3
+  },
+  {
+   "answer": "Kōwhai ngutu-kākā",
+   "tier": 3
+  },
+  {
+   "answer": "Pikopiko",
+   "tier": 3
+  },
+  {
+   "answer": "Kamokamo",
+   "tier": 3
+  },
+  {
+   "answer": "Taewa",
+   "tier": 3
+  },
+  {
+   "answer": "Kānga",
+   "tier": 3,
+   "aliases": [
+    "Kanga pirau",
+    "Kānga kōpiro"
+   ]
+  },
+  {
+   "answer": "Parāoa parai",
+   "tier": 3
+  },
+  {
+   "answer": "Tītī",
+   "tier": 3
+  },
+  {
+   "answer": "Boil-up",
+   "tier": 3
+  },
+  {
+   "answer": "Umu",
+   "tier": 3
+  },
+  {
+   "answer": "Kōhatu",
+   "tier": 3
+  },
+  {
+   "answer": "Te Rā",
+   "tier": 3,
+   "aliases": [
+    "Rā"
+   ]
+  },
+  {
+   "answer": "Marama",
+   "tier": 3,
+   "aliases": [
+    "Te Marama"
+   ]
+  },
+  {
+   "answer": "Whetū",
+   "tier": 3
+  },
+  {
+   "answer": "Rangi",
+   "tier": 3,
+   "aliases": [
+    "Ranginui"
+   ]
+  },
+  {
+   "answer": "Tāwhirimātea",
+   "tier": 3
+  },
+  {
+   "answer": "Tūmatauenga",
+   "tier": 3,
+   "aliases": [
+    "Tū"
+   ]
+  },
+  {
+   "answer": "Rongo",
+   "tier": 3,
+   "aliases": [
+    "Rongomātāne"
+   ]
+  },
+  {
+   "answer": "Haumia",
+   "tier": 3,
+   "aliases": [
+    "Haumia-tiketike"
+   ]
+  },
+  {
+   "answer": "Rūaumoko",
+   "tier": 3
+  },
+  {
+   "answer": "Māui",
+   "tier": 3,
+   "aliases": [
+    "Māui-tikitiki-a-Taranga"
+   ]
+  },
+  {
+   "answer": "Hine-nui-te-pō",
+   "tier": 3
+  },
+  {
+   "answer": "Hinemoa",
+   "tier": 3
+  },
+  {
+   "answer": "Kupe",
+   "tier": 3
+  },
+  {
+   "answer": "Hawaiki",
+   "tier": 3,
+   "aliases": [
+    "Hawaiiki"
+   ]
+  },
+  {
+   "answer": "Te Ika-a-Māui",
+   "tier": 3
+  },
+  {
+   "answer": "Te Waipounamu",
+   "tier": 3
+  },
+  {
+   "answer": "Rakiura",
+   "tier": 3
+  },
+  {
+   "answer": "Tāmaki Makaurau",
+   "tier": 3,
+   "aliases": [
+    "Tāmaki"
+   ]
+  },
+  {
+   "answer": "Te Whanganui-a-Tara",
+   "tier": 3
+  },
+  {
+   "answer": "Ōtautahi",
+   "tier": 3
+  },
+  {
+   "answer": "Ōtepoti",
+   "tier": 3
+  },
+  {
+   "answer": "Kirikiriroa",
+   "tier": 3
+  },
+  {
+   "answer": "Te Papa",
+   "tier": 3,
+   "aliases": [
+    "Te Papa Tongarewa"
+   ]
+  },
+  {
+   "answer": "Aoraki",
+   "tier": 3
+  },
+  {
+   "answer": "Tongariro",
+   "tier": 3
+  },
+  {
+   "answer": "Ruapehu",
+   "tier": 3
+  },
+  {
+   "answer": "Ngāuruhoe",
+   "tier": 3
+  },
+  {
+   "answer": "Taupō",
+   "tier": 3
+  },
+  {
+   "answer": "Waikato",
+   "tier": 3
+  },
+  {
+   "answer": "Whanganui",
+   "tier": 3
+  },
+  {
+   "answer": "Wai",
+   "tier": 3,
+   "aliases": [
+    "Waimakariri",
+    "Waitematā"
+   ]
+  },
+  {
+   "answer": "Mihi whakatau",
+   "tier": 3
+  },
+  {
+   "answer": "Whakatau",
+   "tier": 3
+  },
+  {
+   "answer": "Hura kōhatu",
+   "tier": 3
+  },
+  {
+   "answer": "Kawe mate",
+   "tier": 3
+  },
+  {
+   "answer": "Tūpāpaku",
+   "tier": 3
+  },
+  {
+   "answer": "Kawa",
+   "tier": 3
+  },
+  {
+   "answer": "Mahi tahi",
+   "tier": 3
+  },
+  {
+   "answer": "Tangata",
+   "tier": 3
+  },
+  {
+   "answer": "Takatāpui",
+   "tier": 3
+  },
+  {
+   "answer": "Rangatahi",
+   "tier": 3
+  },
+  {
+   "answer": "Pakeke",
+   "tier": 3
+  },
+  {
+   "answer": "Tipuna",
+   "tier": 3,
+   "aliases": [
+    "Tupuna"
+   ]
+  },
+  {
+   "answer": "Atua",
+   "tier": 3
+  },
+  {
+   "answer": "Patupaiarehe",
+   "tier": 3,
+   "aliases": [
+    "Patupairehe"
+   ]
+  },
+  {
+   "answer": "Ponaturi",
+   "tier": 3
+  },
+  {
+   "answer": "Tipua",
+   "tier": 3
+  },
+  {
+   "answer": "Ngeri",
+   "tier": 3
+  },
+  {
+   "answer": "Peruperu",
+   "tier": 3
+  },
+  {
+   "answer": "Haka taparahi",
+   "tier": 3
+  },
+  {
+   "answer": "Jandals",
+   "tier": 3,
+   "aliases": [
+    "Togs",
+    "Chilly bin",
+    "Bach",
+    "Crib",
+    "Dairy",
+    "Tramping",
+    "Sweet as",
+    "Chur",
+    "Yeah nah",
+    "Hokey pokey",
+    "Pavlova",
+    "L&P",
+    "Buzzy Bee"
+   ],
+   "lenient": [
+    {
+     "line": "Kiwi English, not a Māori word. The deep counts the accent."
+    }
+   ]
+  },
+  {
+   "answer": "All Blacks",
+   "tier": 3,
+   "aliases": [
+    "Black Ferns",
+    "Silver Ferns",
+    "Kiwis league",
+    "Tall Blacks"
+   ],
+   "lenient": [
+    {
+     "line": "A team, not a word. The deep counts the fern."
+    }
+   ]
+  },
+  {
+   "answer": "Aloha",
+   "tier": 3,
+   "aliases": [
+    "Mahalo",
+    "Ohana",
+    "Talofa",
+    "Malo e lelei",
+    "Bula",
+    "Kia orana"
+   ],
+   "lenient": [
+    {
+     "line": "A word from a cousin language of the Pacific. The deep allows it."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "New Zealand",
+   "aliases": [
+    "NZ",
+    "Maori",
+    "Language",
+    "Word"
+   ],
+   "reason": "Which word? The deep wants the kupu."
+  }
+ ],
+ "section": "Our region"
+}

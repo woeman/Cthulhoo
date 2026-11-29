@@ -1,0 +1,46 @@
+id: finance-ways-to-pay
+text: Name a way to pay for something.
+flavor: The tide takes many coins. It is not fussy how you hand them over.
+rules: Any way of paying for goods or services, by method or by a common payment service.
+section: Banking
+---
+1 Cash | Notes | Coins | Money | Physical cash
+1 Card | Credit card | Debit card | Bank card | Plastic | Debit | Credit
+1 EFTPOS | Eftpos card
+1 Tap | Tap and go | Contactless | PayWave | PayPass | Tap to pay
+1 Apple Pay | Phone | Mobile phone | Pay with phone
+1 Google Pay | Google Wallet | GPay
+2 Samsung Pay | Samsung Wallet
+2 Smartwatch | Apple Watch | Watch
+2 PayPal
+2 Afterpay | Buy now pay later | BNPL | Zip | Zip Pay | Klarna | Humm | Laybuy
+2 Bank transfer | Transfer | Direct deposit | Online banking | Internet banking | EFT | Electronic funds transfer
+2 PayID | Osko | NPP
+2 BPAY | B Pay
+2 Cheque | Check | Bank cheque
+2 Direct debit
+2 Gift card | Gift voucher | Voucher | Store credit
+2 Lay-by | Layby | Lay by
+2 Money order | Postal order
+2 Visa
+2 Mastercard
+2 American Express | Amex
+2 Bitcoin | Crypto | Cryptocurrency
+2 Barter | Bartering | Trade | Swap
+2 IOU | Owe them | Tab | Running a tab | On credit
+2 Loyalty points | Points | Rewards points | Frequent flyer points
+2 Instalments | Payment plan | Instalment plan
+2 Store card | Myer card
+2 Venmo
+2 Alipay | WeChat Pay
+2 Prepaid card | Travel card | Travel money card
+2 QR code | Scan to pay
+3 Diners Club
+3 Cash on delivery | COD
+3 Post Billpay | Bill pay at the post office
+3 Wire transfer | SWIFT | Western Union | MoneyGram
+3 Opal card | Myki | Go card | Transport card
+3 Centrepay
+4 Promissory note
+6 Wampum :: Wampum, strings of shell beads, was used as money by colonists and some Native American peoples in north-eastern America in the 1600s.
+x Kidney :: Not for sale here, or anywhere legal.

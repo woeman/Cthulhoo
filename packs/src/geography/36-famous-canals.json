@@ -1,0 +1,1449 @@
+{
+ "id": "geography-famous-canals",
+ "text": "Name a famous canal.",
+ "category": "geography",
+ "flavor": "Rivers drawn with a ruler. Water that goes where it is told, mostly. The deep has opinions about locks.",
+ "rules": "Any notable man-made canal or ship canal, by its name.",
+ "answers": [
+  {
+   "answer": "Suez Canal",
+   "aliases": [
+    "Suez",
+    "Suez Canal Egypt",
+    "Qanat as-Suways",
+    "Sues Canal",
+    "Suez Kanal"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Panama Canal",
+   "aliases": [
+    "Panama",
+    "Panama Kanal",
+    "Canal de Panamá"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Grand Canal",
+   "aliases": [
+    "Grand Canal of China",
+    "Beijing-Hangzhou Grand Canal",
+    "Venice Grand Canal",
+    "Canal Grande",
+    "Grand Canal of Venice",
+    "Venetian Grand Canal",
+    "Jing-Hang Grand Canal",
+    "Da Yunhe",
+    "Imperial Canal",
+    "Jinghang Canal",
+    "Beijing-Hangzhou Canal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Erie Canal",
+   "aliases": [
+    "Erie",
+    "Clinton's Ditch",
+    "Clinton's Big Ditch",
+    "Grand Western Canal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kiel Canal",
+   "aliases": [
+    "Kiel",
+    "Nord-Ostsee-Kanal",
+    "Kaiser-Wilhelm-Kanal",
+    "Kaiser Wilhelm Canal",
+    "Kiel Kanal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Corinth Canal",
+   "aliases": [
+    "Corinth",
+    "Corinthian Canal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Manchester Ship Canal",
+   "aliases": [
+    "Manchester Canal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Canal du Midi",
+   "aliases": [
+    "Midi",
+    "Canal de Midi",
+    "Canal royal en Languedoc"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rideau Canal",
+   "aliases": [
+    "Rideau",
+    "Rideau Canal Skateway"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Welland Canal",
+   "aliases": [
+    "Welland",
+    "Welland Ship Canal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Caledonian Canal",
+   "aliases": [
+    "Caledonian",
+    "Great Glen",
+    "Loch Ness canal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Göta Canal",
+   "aliases": [
+    "Göta",
+    "Göta kanal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bridgewater Canal",
+   "aliases": [
+    "Duke's Canal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grand Union Canal",
+   "aliases": [
+    "Grand Union",
+    "Grand Junction Canal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Leeds and Liverpool Canal",
+   "aliases": [
+    "Leeds–Liverpool Canal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kennet and Avon Canal",
+   "aliases": [
+    "Kennet and Avon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Llangollen Canal",
+   "aliases": [
+    "Pontcysyllte Aqueduct",
+    "Pontcysyllte",
+    "Ellesmere Canal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Forth and Clyde Canal",
+   "aliases": [
+    "Union Canal",
+    "Forth and Clyde",
+    "Edinburgh and Glasgow Union Canal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Regent's Canal",
+   "aliases": [
+    "Regent Canal",
+    "Little Venice"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Canal Saint-Martin",
+   "aliases": [
+    "Canal St Martin",
+    "Saint Martin Canal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Herengracht",
+   "aliases": [
+    "Prinsengracht",
+    "Keizersgracht",
+    "Singel",
+    "Amsterdam canals",
+    "Canals of Amsterdam",
+    "Grachten",
+    "Grachtengordel",
+    "Canal Ring"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "North Sea Canal",
+   "aliases": [
+    "Noordzeekanaal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cape Cod Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Love Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Chicago Sanitary and Ship Canal",
+   "aliases": [
+    "Illinois and Michigan Canal",
+    "Chicago Ship Canal",
+    "Chicago River canal",
+    "I&M Canal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Houston Ship Channel",
+   "tier": 3
+  },
+  {
+   "answer": "Saint Lawrence Seaway",
+   "aliases": [
+    "St Lawrence Seaway",
+    "Seaway"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "White Sea–Baltic Canal",
+   "aliases": [
+    "White Sea Canal",
+    "Belomorkanal",
+    "White Sea–Baltic",
+    "Stalin White Sea–Baltic Canal",
+    "Belomor"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Volga–Don Canal",
+   "aliases": [
+    "Lenin Volga–Don Canal"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Moscow Canal",
+   "aliases": [
+    "Moscow–Volga Canal",
+    "Canal imeni Moskvy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rhine–Main–Danube Canal",
+   "aliases": [
+    "Main-Danube Canal",
+    "Rhine-Main-Danube"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mittelland Canal",
+   "aliases": [
+    "Mittellandkanal"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Chesapeake and Delaware Canal",
+   "aliases": [
+    "C&D Canal"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Canal de Briare",
+   "aliases": [
+    "Briare Aqueduct"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Canal de Bourgogne",
+   "aliases": [
+    "Burgundy Canal"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Grand Canal Dublin",
+   "tier": 4
+  },
+  {
+   "answer": "Royal Canal",
+   "tier": 4
+  },
+  {
+   "answer": "Karakum Canal",
+   "aliases": [
+    "Karakum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gold Coast canals",
+   "aliases": [
+    "Surfers Paradise canals",
+    "Broadbeach Waters"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Indira Gandhi Canal",
+   "aliases": [
+    "Rajasthan Canal"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Danube–Black Sea Canal",
+   "tier": 4
+  },
+  {
+   "answer": "Albert Canal",
+   "aliases": [
+    "Albertkanaal"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Venice",
+   "tier": 3,
+   "aliases": [
+    "Canals of Venice",
+    "Venetian canals",
+    "Rio",
+    "Giudecca Canal",
+    "Canale della Giudecca",
+    "Cannaregio Canal"
+   ],
+   "lenient": [
+    {
+     "line": "A city of canals rather than one canal. The deep floats it through."
+    }
+   ]
+  },
+  {
+   "answer": "Amsterdam",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A city of canals rather than one canal. The deep floats it through."
+    }
+   ]
+  },
+  {
+   "answer": "Bruges",
+   "tier": 3,
+   "aliases": [
+    "Canals of Bruges",
+    "Reien"
+   ],
+   "lenient": [
+    {
+     "line": "A city of canals rather than one canal. The deep floats it through."
+    }
+   ]
+  },
+  {
+   "answer": "Birmingham",
+   "tier": 3,
+   "aliases": [
+    "Birmingham Canal Navigations",
+    "BCN"
+   ],
+   "lenient": [
+    {
+     "line": "A city of canals rather than one canal. The deep floats it through."
+    }
+   ]
+  },
+  {
+   "answer": "Falkirk Wheel",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A boat lift joining two canals, not a canal itself. The deep goes round with it."
+    }
+   ]
+  },
+  {
+   "answer": "Canal of the Pharaohs",
+   "aliases": [
+    "Necho's Canal",
+    "Ancient Suez Canal",
+    "Necho Canal",
+    "Darius Canal",
+    "Trajan's Canal",
+    "Ptolemy's Canal",
+    "Amnis Trajanus"
+   ],
+   "tier": 6,
+   "lore": "Pharaohs dug a canal from the Nile to the Red Sea, finished under the Persian king Darius around 500 BC, a forerunner of Suez."
+  },
+  {
+   "answer": "Little Venice London",
+   "tier": 3
+  },
+  {
+   "answer": "Paddington Basin",
+   "tier": 3
+  },
+  {
+   "answer": "Camden Lock",
+   "tier": 3
+  },
+  {
+   "answer": "Limehouse Cut",
+   "tier": 3
+  },
+  {
+   "answer": "Grand Surrey Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Royal Military Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Exeter Canal",
+   "tier": 3,
+   "aliases": [
+    "Exeter Ship Canal"
+   ]
+  },
+  {
+   "answer": "Gloucester and Sharpness Canal",
+   "tier": 3,
+   "aliases": [
+    "Gloucester & Sharpness"
+   ]
+  },
+  {
+   "answer": "Trent and Mersey Canal",
+   "tier": 3,
+   "aliases": [
+    "Trent & Mersey"
+   ]
+  },
+  {
+   "answer": "Shropshire Union Canal",
+   "tier": 3,
+   "aliases": [
+    "Shroppie"
+   ]
+  },
+  {
+   "answer": "Oxford Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Coventry Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Staffordshire and Worcestershire Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Worcester and Birmingham Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Stratford-upon-Avon Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Rochdale Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Huddersfield Narrow Canal",
+   "tier": 3,
+   "aliases": [
+    "Standedge Tunnel"
+   ]
+  },
+  {
+   "answer": "Montgomery Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Monmouthshire and Brecon Canal",
+   "tier": 3,
+   "aliases": [
+    "Mon and Brec"
+   ]
+  },
+  {
+   "answer": "Crinan Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Ulster Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Grand Canal Ireland",
+   "tier": 3,
+   "aliases": [
+    "Grand Canal of Ireland"
+   ]
+  },
+  {
+   "answer": "Royal Canal Ireland",
+   "tier": 3
+  },
+  {
+   "answer": "Shannon–Erne Waterway",
+   "tier": 3
+  },
+  {
+   "answer": "Newry Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Tavistock Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Chichester Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Wey Navigation",
+   "tier": 3
+  },
+  {
+   "answer": "Basingstoke Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Lee Navigation",
+   "tier": 3,
+   "aliases": [
+    "River Lee Navigation"
+   ]
+  },
+  {
+   "answer": "Aire and Calder Navigation",
+   "tier": 3
+  },
+  {
+   "answer": "Bude Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Thames and Severn Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Wilts and Berks Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Grantham Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Chesterfield Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Peak Forest Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Ashby Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Macclesfield Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Caldon Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Erewash Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Nottingham Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Lancaster Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Ripon Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Pocklington Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Ellesmere Port",
+   "tier": 3
+  },
+  {
+   "answer": "Anderton Boat Lift",
+   "tier": 3,
+   "aliases": [
+    "Anderton Lift"
+   ]
+  },
+  {
+   "answer": "Canal du Centre",
+   "tier": 3,
+   "aliases": [
+    "Canal du Centre Belgium"
+   ]
+  },
+  {
+   "answer": "Canal du Nivernais",
+   "tier": 3,
+   "aliases": [
+    "Nivernais"
+   ]
+  },
+  {
+   "answer": "Canal de la Marne au Rhin",
+   "tier": 3,
+   "aliases": [
+    "Marne–Rhine Canal"
+   ]
+  },
+  {
+   "answer": "Canal latéral à la Garonne",
+   "tier": 3,
+   "aliases": [
+    "Garonne Canal",
+    "Canal de Garonne"
+   ]
+  },
+  {
+   "answer": "Canal des Deux Mers",
+   "tier": 3
+  },
+  {
+   "answer": "Canal de l'Ourcq",
+   "tier": 3,
+   "aliases": [
+    "Ourcq Canal"
+   ]
+  },
+  {
+   "answer": "Canal Saint-Denis",
+   "tier": 3
+  },
+  {
+   "answer": "Canal d'Orléans",
+   "tier": 3
+  },
+  {
+   "answer": "Canal de Nantes à Brest",
+   "tier": 3,
+   "aliases": [
+    "Nantes–Brest Canal"
+   ]
+  },
+  {
+   "answer": "Rhône–Rhine Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Ghent–Terneuzen Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Brussels–Charleroi Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Strépy-Thieu boat lift",
+   "tier": 3
+  },
+  {
+   "answer": "Juliana Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Amsterdam–Rhine Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Noordhollandsch Kanaal",
+   "tier": 3
+  },
+  {
+   "answer": "Twentekanaal",
+   "tier": 3
+  },
+  {
+   "answer": "Dortmund–Ems Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Elbe–Lübeck Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Elbe–Havel Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Oder–Havel Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Teltow Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Landwehr Canal",
+   "tier": 3,
+   "aliases": [
+    "Landwehrkanal"
+   ]
+  },
+  {
+   "answer": "Ludwig Canal",
+   "tier": 3,
+   "aliases": [
+    "Ludwig-Donau-Main-Kanal",
+    "Fossa Carolina",
+    "Charlemagne's canal"
+   ]
+  },
+  {
+   "answer": "Danube–Tisza–Danube Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Canal of Corinth",
+   "tier": 3
+  },
+  {
+   "answer": "Canale Grande",
+   "tier": 3,
+   "aliases": [
+    "Grand Canal Venice"
+   ]
+  },
+  {
+   "answer": "Naviglio",
+   "tier": 3,
+   "aliases": [
+    "Navigli",
+    "Naviglio Grande",
+    "Naviglio Pavese",
+    "Milan canals"
+   ]
+  },
+  {
+   "answer": "Canale di Cavour",
+   "tier": 3,
+   "aliases": [
+    "Cavour Canal"
+   ]
+  },
+  {
+   "answer": "Canal de Castilla",
+   "tier": 3
+  },
+  {
+   "answer": "Canal Imperial de Aragón",
+   "tier": 3,
+   "aliases": [
+    "Imperial Canal of Aragon"
+   ]
+  },
+  {
+   "answer": "Göta älv",
+   "tier": 3,
+   "aliases": [
+    "Trollhätte Canal",
+    "Trollhätte kanal"
+   ]
+  },
+  {
+   "answer": "Telemark Canal",
+   "tier": 3,
+   "aliases": [
+    "Telemarkskanalen"
+   ]
+  },
+  {
+   "answer": "Saimaa Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Stecknitz Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Augustów Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Elbląg Canal",
+   "tier": 3,
+   "aliases": [
+    "Oberland Canal"
+   ]
+  },
+  {
+   "answer": "Bega Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Volga–Baltic Waterway",
+   "tier": 3,
+   "aliases": [
+    "Mariinsk Canal System"
+   ]
+  },
+  {
+   "answer": "Twente Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Chesapeake and Ohio Canal",
+   "tier": 3,
+   "aliases": [
+    "C&O Canal"
+   ]
+  },
+  {
+   "answer": "Delaware and Raritan Canal",
+   "tier": 3,
+   "aliases": [
+    "D&R Canal"
+   ]
+  },
+  {
+   "answer": "Morris Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Delaware and Hudson Canal",
+   "tier": 3,
+   "aliases": [
+    "D&H Canal"
+   ]
+  },
+  {
+   "answer": "Champlain Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Oswego Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Cayuga–Seneca Canal",
+   "tier": 3
+  },
+  {
+   "answer": "New York State Barge Canal",
+   "tier": 3,
+   "aliases": [
+    "Barge Canal"
+   ]
+  },
+  {
+   "answer": "Ohio and Erie Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Miami and Erie Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Wabash and Erie Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Pennsylvania Main Line Canal",
+   "tier": 3,
+   "aliases": [
+    "Main Line of Public Works"
+   ]
+  },
+  {
+   "answer": "Dismal Swamp Canal",
+   "tier": 3,
+   "aliases": [
+    "Great Dismal Swamp Canal"
+   ]
+  },
+  {
+   "answer": "Augusta Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Middlesex Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Blackstone Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Lachine Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Trent–Severn Waterway",
+   "tier": 3,
+   "aliases": [
+    "Trent-Severn"
+   ]
+  },
+  {
+   "answer": "Sault Ste Marie Canal",
+   "tier": 3,
+   "aliases": [
+    "Soo Locks",
+    "Sault Locks"
+   ]
+  },
+  {
+   "answer": "Murray Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Shubenacadie Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Chambly Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Gulf Intracoastal Waterway",
+   "tier": 3,
+   "aliases": [
+    "Intracoastal Waterway",
+    "Atlantic Intracoastal Waterway"
+   ]
+  },
+  {
+   "answer": "Tennessee–Tombigbee Waterway",
+   "tier": 3,
+   "aliases": [
+    "Tenn-Tom"
+   ]
+  },
+  {
+   "answer": "All-American Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Los Angeles Aqueduct",
+   "tier": 3
+  },
+  {
+   "answer": "California Aqueduct",
+   "tier": 3
+  },
+  {
+   "answer": "Central Arizona Project",
+   "tier": 3
+  },
+  {
+   "answer": "Venice Canals Los Angeles",
+   "tier": 3,
+   "aliases": [
+    "Venice LA canals",
+    "Venice Beach canals"
+   ]
+  },
+  {
+   "answer": "Fort Lauderdale canals",
+   "tier": 3
+  },
+  {
+   "answer": "Naples canals",
+   "tier": 3
+  },
+  {
+   "answer": "Xochimilco",
+   "tier": 3,
+   "aliases": [
+    "Canals of Xochimilco",
+    "Chinampas"
+   ]
+  },
+  {
+   "answer": "Lingqu Canal",
+   "tier": 3,
+   "aliases": [
+    "Lingqu",
+    "Magic Canal"
+   ]
+  },
+  {
+   "answer": "Zhengguo Canal",
+   "tier": 3,
+   "aliases": [
+    "Zhengguo Qu"
+   ]
+  },
+  {
+   "answer": "Dujiangyan",
+   "tier": 3
+  },
+  {
+   "answer": "Hongqi Canal",
+   "tier": 3,
+   "aliases": [
+    "Red Flag Canal"
+   ]
+  },
+  {
+   "answer": "South–North Water Transfer",
+   "tier": 3,
+   "aliases": [
+    "South-North Water Transfer Project"
+   ]
+  },
+  {
+   "answer": "Bangkok canals",
+   "tier": 3,
+   "aliases": [
+    "Khlongs",
+    "Klongs",
+    "Khlong",
+    "Khlong Saen Saep"
+   ]
+  },
+  {
+   "answer": "Damnoen Saduak",
+   "tier": 3,
+   "aliases": [
+    "Floating market"
+   ]
+  },
+  {
+   "answer": "Suzhou canals",
+   "tier": 3,
+   "aliases": [
+    "Venice of the East"
+   ]
+  },
+  {
+   "answer": "Shanghai Suzhou Creek",
+   "tier": 3
+  },
+  {
+   "answer": "Osaka canals",
+   "tier": 3,
+   "aliases": [
+    "Dotonbori",
+    "Dōtonbori canal"
+   ]
+  },
+  {
+   "answer": "Otaru Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Biwa Canal",
+   "tier": 3,
+   "aliases": [
+    "Lake Biwa Canal"
+   ]
+  },
+  {
+   "answer": "Tokyo canals",
+   "tier": 3,
+   "aliases": [
+    "Nihonbashi River"
+   ]
+  },
+  {
+   "answer": "Cheonggyecheon",
+   "tier": 3
+  },
+  {
+   "answer": "Pasig River",
+   "tier": 3,
+   "aliases": [
+    "Manila canals"
+   ]
+  },
+  {
+   "answer": "Kerala backwaters",
+   "tier": 3,
+   "aliases": [
+    "Backwaters of Kerala",
+    "Alleppey backwaters"
+   ]
+  },
+  {
+   "answer": "Buckingham Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Sirhind Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Ganges Canal",
+   "tier": 3,
+   "aliases": [
+    "Upper Ganges Canal"
+   ]
+  },
+  {
+   "answer": "Jonglei Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Mahmoudiyah Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Ismailia Canal",
+   "tier": 3,
+   "aliases": [
+    "Sweet Water Canal",
+    "Suez Bypass",
+    "New Suez Canal",
+    "Second Suez Canal",
+    "Great Bitter Lake",
+    "Bitter Lakes",
+    "Port Said",
+    "Port Tewfik"
+   ]
+  },
+  {
+   "answer": "Toshka Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Qanat",
+   "tier": 3,
+   "aliases": [
+    "Qanats",
+    "Karez"
+   ]
+  },
+  {
+   "answer": "Nahrawan Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Royal Canal of Babylon",
+   "tier": 3,
+   "aliases": [
+    "Nahr Malka"
+   ]
+  },
+  {
+   "answer": "Mandurah canals",
+   "tier": 3
+  },
+  {
+   "answer": "Port Adelaide canals",
+   "tier": 3
+  },
+  {
+   "answer": "Patterson Lakes",
+   "tier": 3
+  },
+  {
+   "answer": "Sydney canals",
+   "tier": 3,
+   "aliases": [
+    "Alexandra Canal",
+    "Alexandra Canal Sydney",
+    "Shea's Creek canal"
+   ]
+  },
+  {
+   "answer": "Cooks River canal",
+   "tier": 3
+  },
+  {
+   "answer": "Hawthorne Canal",
+   "tier": 3,
+   "aliases": [
+    "Hawthorne Canal Sydney"
+   ]
+  },
+  {
+   "answer": "Coode Canal",
+   "tier": 3,
+   "aliases": [
+    "Coode Canal Melbourne"
+   ]
+  },
+  {
+   "answer": "Elwood Canal",
+   "tier": 3,
+   "aliases": [
+    "Elwood"
+   ]
+  },
+  {
+   "answer": "Riverland channels",
+   "tier": 3,
+   "aliases": [
+    "Murrumbidgee Irrigation Area",
+    "MIA canals"
+   ]
+  },
+  {
+   "answer": "Snowy Mountains scheme",
+   "tier": 3,
+   "aliases": [
+    "Snowy Hydro",
+    "Snowy scheme"
+   ]
+  },
+  {
+   "answer": "Goulburn–Murray",
+   "tier": 3,
+   "aliases": [
+    "Goulburn-Murray Irrigation"
+   ]
+  },
+  {
+   "answer": "Christchurch canals",
+   "tier": 3,
+   "aliases": [
+    "Avon River canals"
+   ]
+  },
+  {
+   "answer": "Xerxes Canal",
+   "tier": 3,
+   "aliases": [
+    "Canal of Xerxes",
+    "Athos canal"
+   ]
+  },
+  {
+   "answer": "Car Dyke",
+   "tier": 3
+  },
+  {
+   "answer": "Grand Canal of Alsace",
+   "tier": 3,
+   "aliases": [
+    "Grand Canal d'Alsace"
+   ]
+  },
+  {
+   "answer": "Canal Grande Trieste",
+   "tier": 3,
+   "aliases": [
+    "Grand Canal Trieste"
+   ]
+  },
+  {
+   "answer": "Miraflores Locks",
+   "tier": 3,
+   "aliases": [
+    "Gatun Locks",
+    "Pedro Miguel Locks",
+    "Gatun Lake",
+    "Gaillard Cut",
+    "Culebra Cut",
+    "Agua Clara Locks",
+    "Cocoli Locks",
+    "Panama Canal expansion",
+    "Third set of locks"
+   ]
+  },
+  {
+   "answer": "Canal Street",
+   "tier": 4,
+   "aliases": [
+    "Canal Street New Orleans",
+    "Canal Street Manchester",
+    "Canal Street New York"
+   ],
+   "lenient": [
+    {
+     "line": "A street named after a canal. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Bosphorus",
+   "tier": 4,
+   "aliases": [
+    "Bosporus",
+    "Dardanelles",
+    "Strait of Gibraltar",
+    "Strait of Hormuz",
+    "Strait of Malacca",
+    "Panama Isthmus"
+   ],
+   "lenient": [
+    {
+     "line": "A strait, not a canal. The water is real. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Mars canals",
+   "tier": 4,
+   "aliases": [
+    "Martian canals",
+    "Canals of Mars",
+    "Canali"
+   ],
+   "lenient": [
+    {
+     "line": "The canals Schiaparelli and Lowell thought they saw on Mars. There are none. The deep counts the dream."
+    }
+   ]
+  },
+  {
+   "answer": "Root canal",
+   "tier": 4,
+   "aliases": [
+    "Ear canal",
+    "Alimentary canal",
+    "Birth canal"
+   ],
+   "lenient": [
+    {
+     "line": "Anatomy, not a waterway. The deep counts it, but winces. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Rio di Palazzo",
+   "tier": 3,
+   "lore": "The canal under the Bridge of Sighs, between the Doge's Palace and the prisons."
+  },
+  {
+   "answer": "Kra Canal",
+   "aliases": [
+    "Thai Canal"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Proposed across Thailand's narrow neck for 300 years. Never dug. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Nicaragua Canal",
+   "aliases": [
+    "Nicaraguan Canal",
+    "Grand Inter-oceanic Canal"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Proposed again and again, never built. Counted for ambition."
+    }
+   ]
+  },
+  {
+   "answer": "Istanbul Canal",
+   "aliases": [
+    "Kanal Istanbul"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Planned beside the Bosphorus, not yet finished. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Diolkos",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A paved slipway for dragging ships over the Isthmus of Corinth, long before the canal. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Fossdyke",
+   "tier": 3,
+   "lore": "Dug by the Romans around 120 AD near Lincoln and still used, the oldest canal in England still navigable."
+  },
+  {
+   "answer": "Ever Given",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The ship that blocked the Suez Canal for six days in 2021. The deep counts the canal through her."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Canal",
+   "aliases": [
+    "Waterway",
+    "Lock",
+    "River",
+    "Channel",
+    "Narrowboat",
+    "Barge"
+   ],
+   "reason": "Which canal? The deep wants a name."
+  },
+  {
+   "answer": "Thames",
+   "aliases": [
+    "Nile",
+    "Mississippi",
+    "Rhine",
+    "Danube",
+    "Amazon",
+    "Murray",
+    "English Channel"
+   ],
+   "reason": "A river or a strait, not a man-made canal."
+  }
+ ],
+ "section": "World"
+}

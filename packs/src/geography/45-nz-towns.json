@@ -1,0 +1,520 @@
+{
+ "id": "geography-nz-towns",
+ "text": "Name a town or city in New Zealand.",
+ "category": "geography",
+ "flavor": "Fiords, geysers and a lot of sheep. The deep keeps watch along both islands' long coasts.",
+ "rules": "Any city, town or village in New Zealand, by its English or Māori name.",
+ "answers": [
+  {
+   "answer": "Auckland",
+   "aliases": [
+    "Tāmaki Makaurau"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Wellington",
+   "aliases": [
+    "Te Whanganui-a-Tara"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Christchurch",
+   "aliases": [
+    "Ōtautahi"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Queenstown",
+   "tier": 1
+  },
+  {
+   "answer": "Rotorua",
+   "tier": 2
+  },
+  {
+   "answer": "Dunedin",
+   "aliases": [
+    "Ōtepoti"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hamilton",
+   "aliases": [
+    "Kirikiriroa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Napier",
+   "tier": 2
+  },
+  {
+   "answer": "Nelson",
+   "tier": 2
+  },
+  {
+   "answer": "Tauranga",
+   "tier": 2
+  },
+  {
+   "answer": "Wanaka",
+   "tier": 2
+  },
+  {
+   "answer": "Invercargill",
+   "tier": 2
+  },
+  {
+   "answer": "Palmerston North",
+   "aliases": [
+    "Palmy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hastings",
+   "tier": 2
+  },
+  {
+   "answer": "New Plymouth",
+   "tier": 2
+  },
+  {
+   "answer": "Taupō",
+   "tier": 2
+  },
+  {
+   "answer": "Gisborne",
+   "tier": 2
+  },
+  {
+   "answer": "Whangārei",
+   "tier": 2
+  },
+  {
+   "answer": "Kaikōura",
+   "tier": 2
+  },
+  {
+   "answer": "Blenheim",
+   "tier": 2
+  },
+  {
+   "answer": "Timaru",
+   "tier": 2
+  },
+  {
+   "answer": "Whanganui",
+   "aliases": [
+    "Wanganui"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Picton",
+   "tier": 3
+  },
+  {
+   "answer": "Greymouth",
+   "tier": 3
+  },
+  {
+   "answer": "Hokitika",
+   "tier": 3
+  },
+  {
+   "answer": "Westport",
+   "tier": 3
+  },
+  {
+   "answer": "Oamaru",
+   "tier": 3
+  },
+  {
+   "answer": "Ashburton",
+   "tier": 3
+  },
+  {
+   "answer": "Masterton",
+   "tier": 3
+  },
+  {
+   "answer": "Levin",
+   "tier": 3
+  },
+  {
+   "answer": "Lower Hutt",
+   "aliases": [
+    "Hutt",
+    "Upper Hutt"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Porirua",
+   "tier": 3
+  },
+  {
+   "answer": "Paraparaumu",
+   "aliases": [
+    "Kapiti"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Te Anau",
+   "tier": 3
+  },
+  {
+   "answer": "Arrowtown",
+   "tier": 3
+  },
+  {
+   "answer": "Cromwell",
+   "tier": 3
+  },
+  {
+   "answer": "Alexandra",
+   "tier": 3
+  },
+  {
+   "answer": "Akaroa",
+   "tier": 3
+  },
+  {
+   "answer": "Hanmer Springs",
+   "tier": 3
+  },
+  {
+   "answer": "Franz Josef",
+   "aliases": [
+    "Waiau"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fox Glacier",
+   "tier": 3
+  },
+  {
+   "answer": "Milford Sound",
+   "aliases": [
+    "Piopiotahi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Paihia",
+   "tier": 3
+  },
+  {
+   "answer": "Russell",
+   "aliases": [
+    "Kororāreka"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kerikeri",
+   "tier": 3
+  },
+  {
+   "answer": "Waitangi",
+   "tier": 3
+  },
+  {
+   "answer": "Kaitaia",
+   "tier": 3
+  },
+  {
+   "answer": "Coromandel",
+   "tier": 3
+  },
+  {
+   "answer": "Whitianga",
+   "tier": 3
+  },
+  {
+   "answer": "Thames",
+   "tier": 3
+  },
+  {
+   "answer": "Waihi",
+   "tier": 3
+  },
+  {
+   "answer": "Raglan",
+   "tier": 3
+  },
+  {
+   "answer": "Matamata",
+   "aliases": [
+    "Hobbiton"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cambridge",
+   "tier": 3
+  },
+  {
+   "answer": "Te Awamutu",
+   "tier": 3
+  },
+  {
+   "answer": "Tokoroa",
+   "tier": 3
+  },
+  {
+   "answer": "Taihape",
+   "tier": 3
+  },
+  {
+   "answer": "Ohakune",
+   "tier": 3
+  },
+  {
+   "answer": "Martinborough",
+   "tier": 3
+  },
+  {
+   "answer": "Featherston",
+   "tier": 3
+  },
+  {
+   "answer": "Gore",
+   "tier": 3
+  },
+  {
+   "answer": "Bluff",
+   "tier": 3
+  },
+  {
+   "answer": "Twizel",
+   "tier": 3
+  },
+  {
+   "answer": "Tekapo",
+   "aliases": [
+    "Lake Tekapo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mount Cook Village",
+   "aliases": [
+    "Aoraki"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Methven",
+   "tier": 3
+  },
+  {
+   "answer": "Rangiora",
+   "tier": 3
+  },
+  {
+   "answer": "Kaiapoi",
+   "tier": 3
+  },
+  {
+   "answer": "Lyttelton",
+   "tier": 3
+  },
+  {
+   "answer": "Motueka",
+   "tier": 3
+  },
+  {
+   "answer": "Takaka",
+   "tier": 3
+  },
+  {
+   "answer": "Stratford",
+   "tier": 3
+  },
+  {
+   "answer": "Hāwera",
+   "tier": 3
+  },
+  {
+   "answer": "Wairoa",
+   "tier": 3
+  },
+  {
+   "answer": "Ōpōtiki",
+   "tier": 3
+  },
+  {
+   "answer": "Whakatāne",
+   "tier": 3
+  },
+  {
+   "answer": "Mount Maunganui",
+   "aliases": [
+    "The Mount"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Katikati",
+   "tier": 3
+  },
+  {
+   "answer": "Te Puke",
+   "tier": 3
+  },
+  {
+   "answer": "Huntly",
+   "tier": 3
+  },
+  {
+   "answer": "Pukekohe",
+   "tier": 3
+  },
+  {
+   "answer": "Warkworth",
+   "tier": 3
+  },
+  {
+   "answer": "Dargaville",
+   "tier": 3
+  },
+  {
+   "answer": "Ōtorohanga",
+   "tier": 3
+  },
+  {
+   "answer": "Waitomo",
+   "tier": 3
+  },
+  {
+   "answer": "Murupara",
+   "tier": 3
+  },
+  {
+   "answer": "Ruatoria",
+   "tier": 3
+  },
+  {
+   "answer": "Balclutha",
+   "tier": 3
+  },
+  {
+   "answer": "Mosgiel",
+   "tier": 3
+  },
+  {
+   "answer": "Reefton",
+   "tier": 3
+  },
+  {
+   "answer": "Kumara",
+   "tier": 3
+  },
+  {
+   "answer": "Ross",
+   "tier": 3
+  },
+  {
+   "answer": "Haast",
+   "tier": 3
+  },
+  {
+   "answer": "Oban",
+   "aliases": [
+    "Stewart Island"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kawakawa",
+   "tier": 3
+  },
+  {
+   "answer": "Ōhope",
+   "tier": 3
+  },
+  {
+   "answer": "Paeroa",
+   "tier": 3
+  },
+  {
+   "answer": "Te Kūiti",
+   "tier": 3
+  },
+  {
+   "answer": "Dannevirke",
+   "tier": 3
+  },
+  {
+   "answer": "Feilding",
+   "tier": 3
+  },
+  {
+   "answer": "Marton",
+   "tier": 3
+  },
+  {
+   "answer": "Bulls",
+   "tier": 3
+  },
+  {
+   "answer": "Foxton",
+   "tier": 3
+  },
+  {
+   "answer": "Ōtaki",
+   "tier": 3
+  },
+  {
+   "answer": "Waikanae",
+   "tier": 3
+  },
+  {
+   "answer": "Taumatawhakatangihangakoauauotamateaturipukakapikimaungahoronukupokaiwhenuakitanatahu",
+   "aliases": [
+    "Taumata"
+   ],
+   "tier": 6,
+   "lore": "A hill in Hawke's Bay with the world's longest place name, 85 letters, telling of Tamatea playing his flute to his loved one."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "New Zealand",
+   "aliases": [
+    "Aotearoa",
+    "North Island",
+    "South Island",
+    "Te Ika-a-Māui",
+    "Te Waipounamu",
+    "Fiordland",
+    "Canterbury",
+    "Otago",
+    "Waikato",
+    "Northland"
+   ],
+   "reason": "An island or region, not a town."
+  },
+  {
+   "answer": "Sydney",
+   "aliases": [
+    "Melbourne",
+    "Brisbane",
+    "Hobart",
+    "Perth",
+    "Suva",
+    "Nouméa"
+   ],
+   "reason": "A good town, but across the ditch."
+  }
+ ],
+ "section": "Our region"
+}

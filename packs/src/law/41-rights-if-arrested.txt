@@ -1,0 +1,37 @@
+id: law-rights-if-arrested
+text: Name a right a person has if they are arrested in Australia.
+flavor: You have the right to remain silent. Down here, silence is not a right. It is the rule.
+rules: Any right or protection a person has when arrested or questioned by police in Australia.
+section: Courts
+---
+1 Right to silence | Remain silent | Stay silent | Don't have to answer questions | Right to remain silent
+1 Lawyer | Right to a lawyer | Call a lawyer | Legal advice | Legal Aid | Solicitor
+1 Phone call | Make a phone call | Call someone | Contact a friend | Contact family
+1 Presumed innocent | Innocent until proven guilty | Presumption of innocence
+1 Know why you are arrested | Be told the charge | Reason for arrest | Told why
+1 Interpreter | Translator
+2 Bail | Apply for bail
+2 Fair trial | Trial | Right to a fair trial | Jury trial
+2 Medical help | Medical attention | See a doctor | Medical treatment
+2 Not be mistreated | No torture | Not be hurt | Humane treatment | Safety
+2 Food and water | Toilet | Rest | Sleep
+2 Support person | Parent | Guardian | Independent person | Youth support :: Under-18s must have a parent, guardian or independent adult present when police interview them.
+2 Aboriginal Legal Service | ALS | Custody notification service :: In NSW, police must tell the Aboriginal Legal Service when they hold an Aboriginal person, through the Custody Notification Service.
+2 Consular assistance | Contact your embassy | Consulate
+2 Recorded interview | Interview recorded | Video record :: Police interviews about serious crimes in Australia are usually recorded on video.
+2 Be brought before a court | See a magistrate | Go before a court
+2 Be released | Released without charge | Time limit | Detention time limit
+2 Know the officer's name | Officer's name and station | Badge number
+2 Refuse a search | Search rules | Strip search rules
+2 Complain | Make a complaint | Ombudsman
+2 Give only your name and address | Name and address
+2 Appeal | Right to appeal
+2 Habeas corpus :: Habeas corpus lets a court order that someone held in custody be brought before it, to test whether the detention is lawful.
+2 Caution | Be cautioned | Police caution
+2 No self-incrimination | Privilege against self-incrimination
+2 Legal aid lawyer | Duty lawyer
+2 Challenge the evidence | Cross-examine witnesses
+2 Not be tried twice | Double jeopardy
+3 Miranda rights :: "Miranda rights" are American. Australian police give a "caution" instead, though it says much the same thing.
+3 Anunga rules :: The Anunga rules, from a 1976 NT case, set out how police should question Aboriginal people fairly.
+6 Dietrich | Dietrich v The Queen :: In Dietrich v The Queen (1992), the High Court said a trial for a serious crime may be stopped if the accused has no lawyer.

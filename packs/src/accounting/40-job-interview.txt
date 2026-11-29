@@ -1,0 +1,50 @@
+id: accounting-job-interview
+text: Name a question you might be asked in a job interview.
+flavor: "Where do you see yourself in five years?" asks the interviewer. You see yourself much, much deeper.
+rules: Any common job interview question. Close wording counts.
+section: Starters
+---
+1 Tell me about yourself | Tell us about yourself | Introduce yourself | Who are you
+1 What are your strengths | Strengths | Greatest strength | What are you good at
+1 What are your weaknesses | Weaknesses | Greatest weakness | What is your biggest weakness
+1 Why do you want this job | Why do you want to work here | Why this job | Why this company
+1 Where do you see yourself in five years | Where do you see yourself in 5 years | Five years | Five-year plan
+1 Why should we hire you | Why should we choose you | Why you
+2 Do you have any questions | Any questions for us | Do you have any questions for us | Any questions
+2 What experience do you have | Experience | Previous experience | Work history
+2 Why did you leave your last job | Why are you leaving | Why did you leave
+2 What do you know about us | What do you know about the company
+2 Tell me about a time you solved a problem | Problem solving | Tell me about a challenge | Biggest challenge
+2 Tell me about a time you worked in a team | Teamwork | Are you a team player
+2 How do you handle stress | How do you work under pressure | Pressure | Stress
+2 What are your salary expectations | Salary | How much do you want to be paid | Expected salary | Pay expectations
+2 When can you start | Start date | Availability | What hours can you work | Are you available on weekends
+2 What is your greatest achievement | Proudest achievement | Achievements
+2 How would your friends describe you | Describe yourself in three words | Three words
+2 What are your hobbies | Hobbies | What do you do in your spare time | Interests
+2 What motivates you | Motivation
+2 Tell me about a time you made a mistake | Mistakes | A time you failed | Failure
+2 How do you handle conflict | Conflict | Difficult customer | Dealing with difficult people
+2 What is your dream job | Dream job
+2 Are you willing to relocate | Relocate | Can you travel
+2 Do you have a driver's licence | Driver's licence | Can you drive | Do you have a car
+2 Can you work under minimal supervision | Can you work alone | Work independently
+2 What would your last boss say about you | References | Referees | Can we contact your referees
+2 How do you prioritise | Time management | Organisation | Multitasking
+2 Tell me about a time you showed leadership | Leadership | Are you a leader
+2 Where did you study | Education | Qualifications | What did you study
+2 What do you think this job involves | Understanding of the role
+2 What sets you apart | What makes you unique | Unique
+2 Do you work well with others | People skills | Communication skills
+2 What would you do if | Hypothetical | Scenario question | Situational question
+2 Sell me this pen | Sell me this pencil | Sell me something
+2 How did you hear about this job | How did you find us
+2 Have you got any gaps in your résumé | Gaps in your CV | Gap in your resume | Explain the gap
+2 What do you like doing least | What don't you like doing
+2 What's your favourite subject | Favourite subject at school
+2 If you were an animal, what would you be | If you were an animal | What animal would you be
+3 How many golf balls fit in a plane | Brain teaser | Estimation question | Fermi question :: Brain teasers like "how many golf balls fit in a plane" were famous at Google until it said they predicted nothing.
+3 Do you have the right to work in Australia | Right to work | Visa | Working rights
+3 STAR | STAR method | Behavioural question :: The STAR method answers interview questions with Situation, Task, Action and Result.
+6 Why are manhole covers round | Manhole covers :: "Why are manhole covers round?" was a classic Microsoft puzzle question. One answer: a round cover cannot fall through its own hole.
+3 Are you pregnant | How old are you | Are you married | Do you plan to have kids | What religion are you :: Some people do get asked this, but in Australia it can be unlawful discrimination.

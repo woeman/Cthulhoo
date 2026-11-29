@@ -1,0 +1,2199 @@
+{
+ "id": "chemistry-gemstones",
+ "text": "Name a gemstone.",
+ "category": "science",
+ "flavor": "Hard, bright and patient. The earth buried them for a reason, and we keep digging them up.",
+ "rules": "Any gemstone: precious or semi-precious, organic gems such as pearl and amber, synthetics such as cubic zirconia, and famous single stones. A named variety such as ruby counts separately from its mineral. Metals and man-made glass don't count.",
+ "answers": [
+  {
+   "answer": "Diamond",
+   "aliases": [
+    "Heera",
+    "Hira",
+    "Lab-grown diamond",
+    "Synthetic diamond",
+    "White diamond",
+    "Adamant",
+    "Lab diamond",
+    "Lab-created diamond",
+    "Lab-made diamond",
+    "Man-made diamond",
+    "CVD diamond",
+    "HPHT diamond",
+    "Rough diamond",
+    "Raw diamond"
+   ],
+   "tier": 1,
+   "lore": "The hardest natural material, yet nothing but carbon, the same element as the graphite in a pencil."
+  },
+  {
+   "answer": "Ruby",
+   "aliases": [
+    "Manik",
+    "Manikya",
+    "Pigeon's blood ruby",
+    "Synthetic ruby",
+    "Lab-grown ruby",
+    "Lab-created ruby",
+    "Burmese ruby",
+    "Burma ruby",
+    "Yaqoot",
+    "Yakut",
+    "Rubie",
+    "Rubi"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Emerald",
+   "aliases": [
+    "Panna",
+    "Synthetic emerald",
+    "Lab-grown emerald",
+    "Lab-created emerald",
+    "Colombian emerald",
+    "Smaragd",
+    "Zamurrad"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sapphire",
+   "aliases": [
+    "Neelam",
+    "Blue sapphire",
+    "Synthetic sapphire",
+    "Lab-grown sapphire",
+    "Lab-created sapphire",
+    "Ceylon sapphire",
+    "Kashmir sapphire",
+    "Burmese sapphire",
+    "Teal sapphire",
+    "Saffire",
+    "Australian sapphire"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pearl",
+   "aliases": [
+    "Moti",
+    "Cultured pearl",
+    "Natural pearl"
+   ],
+   "tier": 1,
+   "openSecret": true
+  },
+  {
+   "answer": "Amethyst",
+   "aliases": [
+    "Purple quartz"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Opal",
+   "aliases": [
+    "Precious opal",
+    "White opal",
+    "Synthetic opal",
+    "Lab-grown opal",
+    "Australian opal",
+    "Coober Pedy opal",
+    "Opal doublet",
+    "Opal triplet"
+   ],
+   "tier": 1,
+   "lore": "Australia mines most of the world's precious opal, and made it the national gemstone in 1993.",
+   "lenient": [
+    {
+     "said": [
+      "Opal doublet",
+      "Opal triplet"
+     ],
+     "line": "A thin slice of opal glued to a backing. Still opal, just spread thin. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Topaz",
+   "aliases": [
+    "Blue topaz",
+    "White topaz",
+    "London blue topaz",
+    "Swiss blue topaz",
+    "Sky blue topaz",
+    "Mystic topaz",
+    "Pink topaz",
+    "Golden topaz",
+    "Sherry topaz"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Jade",
+   "aliases": [
+    "Jade stone"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Garnet",
+   "aliases": [
+    "Carbuncle",
+    "Red garnet"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Aquamarine",
+   "tier": 2
+  },
+  {
+   "answer": "Turquoise",
+   "aliases": [
+    "Persian turquoise",
+    "Firoza",
+    "Feroza",
+    "Firuza"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Amber",
+   "aliases": [
+    "Baltic amber",
+    "Succinite",
+    "Dominican amber",
+    "Burmite",
+    "Burmese amber"
+   ],
+   "tier": 2,
+   "lore": "Fossilised tree resin. Some pieces hold insects that were trapped tens of millions of years ago."
+  },
+  {
+   "answer": "Onyx",
+   "aliases": [
+    "Black onyx"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peridot",
+   "aliases": [
+    "Chrysolite",
+    "Evening emerald"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Quartz",
+   "aliases": [
+    "Aura quartz",
+    "Angel aura quartz",
+    "Aqua aura quartz"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lapis lazuli",
+   "aliases": [
+    "Lapis",
+    "Lazuli"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Moonstone",
+   "aliases": [
+    "Adularia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tourmaline",
+   "tier": 2
+  },
+  {
+   "answer": "Citrine",
+   "aliases": [
+    "Madeira citrine",
+    "Madeira topaz"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tanzanite",
+   "tier": 2,
+   "lore": "Found in only one small patch of the world, in the Merelani Hills of Tanzania, in sight of Kilimanjaro."
+  },
+  {
+   "answer": "Agate",
+   "aliases": [
+    "Banded agate",
+    "Aqeeq",
+    "Aqiq",
+    "Hakik"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Obsidian",
+   "aliases": [
+    "Volcanic glass",
+    "Dragonglass",
+    "Black obsidian"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Dragonglass"
+     ],
+     "line": "Dragonglass is from Game of Thrones. The deep counts the real volcanic glass."
+    }
+   ]
+  },
+  {
+   "answer": "Jet",
+   "aliases": [
+    "Whitby jet",
+    "Black amber"
+   ],
+   "tier": 2,
+   "lore": "Fossilised wood. Queen Victoria wore Whitby jet in mourning for Prince Albert and made it the fashion."
+  },
+  {
+   "answer": "Coral",
+   "aliases": [
+    "Moonga",
+    "Red coral",
+    "Precious coral",
+    "Pink coral",
+    "Angel skin coral",
+    "Marjan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alexandrite",
+   "tier": 2,
+   "lore": "Green by daylight, red by candlelight. It is said to have been found in the Urals on the future Tsar Alexander II's birthday."
+  },
+  {
+   "answer": "Tiger's eye",
+   "aliases": [
+    "Tiger eye"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rose quartz",
+   "tier": 2
+  },
+  {
+   "answer": "Zircon",
+   "aliases": [
+    "Jacinth",
+    "Hyacinth",
+    "Jargoon",
+    "Blue zircon",
+    "Matara diamond"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jasper",
+   "aliases": [
+    "Red jasper",
+    "Yellow jasper",
+    "Green jasper",
+    "Poppy jasper",
+    "Brecciated jasper",
+    "Zebra jasper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Malachite",
+   "tier": 2
+  },
+  {
+   "answer": "Bloodstone",
+   "aliases": [
+    "Heliotrope"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cubic zirconia",
+   "aliases": [
+    "CZ",
+    "Zirconia",
+    "Cubic zirconium",
+    "Diamonique"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Diamonique"
+     ],
+     "line": "A brand from the shopping channels. The deep counts the stone inside the box."
+    }
+   ]
+  },
+  {
+   "answer": "Spinel",
+   "aliases": [
+    "Balas ruby",
+    "Synthetic spinel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Haematite",
+   "aliases": [
+    "Hematite"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Carnelian",
+   "tier": 3
+  },
+  {
+   "answer": "Chalcedony",
+   "tier": 3
+  },
+  {
+   "answer": "Beryl",
+   "aliases": [
+    "Green beryl"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Corundum",
+   "tier": 3
+  },
+  {
+   "answer": "Morganite",
+   "aliases": [
+    "Pink beryl"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kunzite",
+   "tier": 3
+  },
+  {
+   "answer": "Iolite",
+   "aliases": [
+    "Cordierite",
+    "Water sapphire",
+    "Dichroite"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Labradorite",
+   "tier": 3
+  },
+  {
+   "answer": "Rhodochrosite",
+   "aliases": [
+    "Inca rose"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rhodonite",
+   "tier": 3
+  },
+  {
+   "answer": "Sodalite",
+   "tier": 3
+  },
+  {
+   "answer": "Fluorite",
+   "aliases": [
+    "Fluorspar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aventurine",
+   "aliases": [
+    "Green aventurine",
+    "Indian jade"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chrysoprase",
+   "aliases": [
+    "Australian jade"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Australian jade"
+     ],
+     "line": "Chrysoprase, sold as Australian jade. Not jade at all, but it counts."
+    }
+   ]
+  },
+  {
+   "answer": "Sardonyx",
+   "tier": 3
+  },
+  {
+   "answer": "Smoky quartz",
+   "aliases": [
+    "Smokey quartz",
+    "Cairngorm",
+    "Smoky topaz"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rock crystal",
+   "aliases": [
+    "Clear quartz",
+    "Crystal quartz"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ametrine",
+   "tier": 3
+  },
+  {
+   "answer": "Moissanite",
+   "aliases": [
+    "Carborundum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Black opal",
+   "aliases": [
+    "Lightning Ridge opal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fire opal",
+   "aliases": [
+    "Mexican fire opal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Star sapphire",
+   "tier": 3
+  },
+  {
+   "answer": "Pink diamond",
+   "aliases": [
+    "Argyle pink",
+    "Argyle pink diamond",
+    "Argyle diamond"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Argyle diamond"
+     ],
+     "line": "Argyle dug up mostly brown diamonds. Its pinks made it famous. Counted as one."
+    }
+   ]
+  },
+  {
+   "answer": "Black pearl",
+   "aliases": [
+    "Tahitian pearl"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mother-of-pearl",
+   "aliases": [
+    "Nacre"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cat's eye",
+   "aliases": [
+    "Cymophane",
+    "Lehsunia",
+    "Vaidurya",
+    "Chrysoberyl cat's eye"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sunstone",
+   "aliases": [
+    "Heliolite",
+    "Oregon sunstone"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Amazonite",
+   "aliases": [
+    "Amazonstone",
+    "Amazon jade"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Azurite",
+   "tier": 3
+  },
+  {
+   "answer": "Chrysocolla",
+   "tier": 3
+  },
+  {
+   "answer": "Pyrite",
+   "aliases": [
+    "Fool's gold",
+    "Iron pyrite"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Fool's gold"
+     ],
+     "line": "Not gold, as the name warns. Cut and polished, it is a gem. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Marcasite",
+   "tier": 3
+  },
+  {
+   "answer": "Olivine",
+   "tier": 3
+  },
+  {
+   "answer": "Jadeite",
+   "aliases": [
+    "Imperial jade",
+    "Burmese jade",
+    "Lavender jade"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nephrite",
+   "aliases": [
+    "Pounamu",
+    "Greenstone",
+    "Hetian jade",
+    "Hotan jade",
+    "Khotan jade",
+    "Mutton-fat jade",
+    "New Zealand jade"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chrysoberyl",
+   "tier": 3
+  },
+  {
+   "answer": "Heliodor",
+   "aliases": [
+    "Golden beryl",
+    "Yellow beryl"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hope Diamond",
+   "aliases": [
+    "Hope"
+   ],
+   "tier": 3,
+   "lore": "A deep blue diamond said to carry a curse. The jeweller who gave it to the Smithsonian in 1958 sent it by registered post."
+  },
+  {
+   "answer": "Koh-i-Noor",
+   "aliases": [
+    "Koh-i-Nur",
+    "Mountain of Light"
+   ],
+   "tier": 3,
+   "lore": "Its name means 'mountain of light'. It is set in a British crown, and India, Pakistan, Afghanistan and Iran have all claimed it."
+  },
+  {
+   "answer": "Feldspar",
+   "tier": 3
+  },
+  {
+   "answer": "Moldavite",
+   "tier": 3,
+   "lore": "Green glass made when a meteorite struck what is now southern Germany, about 15 million years ago, and flung molten rock east."
+  },
+  {
+   "answer": "Larimar",
+   "aliases": [
+    "Pectolite",
+    "Atlantis stone"
+   ],
+   "tier": 3,
+   "lore": "A sky-blue stone found in only one place on Earth: the mountains of the Dominican Republic."
+  },
+  {
+   "answer": "Charoite",
+   "tier": 3
+  },
+  {
+   "answer": "Apatite",
+   "tier": 3
+  },
+  {
+   "answer": "Kyanite",
+   "tier": 3
+  },
+  {
+   "answer": "Prehnite",
+   "tier": 3
+  },
+  {
+   "answer": "Rubellite",
+   "aliases": [
+    "Red tourmaline",
+    "Pink tourmaline"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Paraíba tourmaline",
+   "aliases": [
+    "Paraiba"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Watermelon tourmaline",
+   "tier": 3
+  },
+  {
+   "answer": "Padparadscha",
+   "tier": 3
+  },
+  {
+   "answer": "Black diamond",
+   "aliases": [
+    "Carbonado"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Andalusite",
+   "tier": 4
+  },
+  {
+   "answer": "Diopside",
+   "tier": 4
+  },
+  {
+   "answer": "Hiddenite",
+   "tier": 4
+  },
+  {
+   "answer": "Spodumene",
+   "tier": 4
+  },
+  {
+   "answer": "Rutilated quartz",
+   "tier": 4
+  },
+  {
+   "answer": "Serpentine",
+   "aliases": [
+    "Bowenite",
+    "New jade"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sphene",
+   "aliases": [
+    "Titanite"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Spessartine",
+   "aliases": [
+    "Spessartite",
+    "Mandarin garnet"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tsavorite",
+   "aliases": [
+    "Tsavolite"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Demantoid",
+   "tier": 4
+  },
+  {
+   "answer": "Almandine",
+   "aliases": [
+    "Almandite"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pyrope",
+   "aliases": [
+    "Bohemian garnet"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Grossular",
+   "aliases": [
+    "Grossularite"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hessonite",
+   "aliases": [
+    "Gomed",
+    "Cinnamon stone"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rhodolite",
+   "tier": 4
+  },
+  {
+   "answer": "Uvarovite",
+   "tier": 4
+  },
+  {
+   "answer": "Andradite",
+   "tier": 4
+  },
+  {
+   "answer": "Zoisite",
+   "tier": 4
+  },
+  {
+   "answer": "Sugilite",
+   "aliases": [
+    "Luvulite"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ammolite",
+   "aliases": [
+    "Korite"
+   ],
+   "tier": 4,
+   "lore": "Made from the fossilised shells of ammonites, and mined chiefly in Alberta, Canada."
+  },
+  {
+   "answer": "Apophyllite",
+   "tier": 4
+  },
+  {
+   "answer": "Goshenite",
+   "aliases": [
+    "Colourless beryl",
+    "Colorless beryl"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Red beryl",
+   "aliases": [
+    "Bixbite",
+    "Red emerald"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fire agate",
+   "tier": 4
+  },
+  {
+   "answer": "Moss agate",
+   "tier": 4
+  },
+  {
+   "answer": "Blue lace agate",
+   "tier": 4
+  },
+  {
+   "answer": "Sard",
+   "aliases": [
+    "Sardius"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Prasiolite",
+   "aliases": [
+    "Green amethyst",
+    "Green quartz"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hawk's eye",
+   "aliases": [
+    "Falcon's eye"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Copal",
+   "tier": 4
+  },
+  {
+   "answer": "Abalone",
+   "aliases": [
+    "Paua",
+    "Paua shell",
+    "Ormer",
+    "Abalone shell"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ivory",
+   "tier": 4
+  },
+  {
+   "answer": "Akoya pearl",
+   "aliases": [
+    "Akoya"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "South Sea pearl",
+   "aliases": [
+    "Broome pearl",
+    "Paspaley pearl"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Blue John",
+   "aliases": [
+    "Derbyshire Spar"
+   ],
+   "tier": 4,
+   "lore": "A banded purple and yellow fluorite found only in the hills near Castleton, in Derbyshire."
+  },
+  {
+   "answer": "Selenite",
+   "tier": 4
+  },
+  {
+   "answer": "Howlite",
+   "tier": 4
+  },
+  {
+   "answer": "Petrified wood",
+   "aliases": [
+    "Fossilised wood",
+    "Fossilized wood",
+    "Fossil wood"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Herkimer diamond",
+   "tier": 4
+  },
+  {
+   "answer": "Boulder opal",
+   "aliases": [
+    "Yowah nut",
+    "Yowah opal",
+    "Pipe opal"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Indicolite",
+   "aliases": [
+    "Blue tourmaline"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Imperial topaz",
+   "tier": 4
+  },
+  {
+   "answer": "Star ruby",
+   "tier": 4
+  },
+  {
+   "answer": "Yellow sapphire",
+   "aliases": [
+    "Pukhraj"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pink sapphire",
+   "tier": 4
+  },
+  {
+   "answer": "Blue diamond",
+   "tier": 4
+  },
+  {
+   "answer": "Yellow diamond",
+   "aliases": [
+    "Canary diamond"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cullinan",
+   "aliases": [
+    "Cullinan Diamond",
+    "Great Star of Africa",
+    "Star of Africa",
+    "Lesser Star of Africa",
+    "Cullinan I",
+    "Cullinan II",
+    "Cullinan III",
+    "Cullinan IV",
+    "Cullinan V",
+    "Second Star of Africa"
+   ],
+   "tier": 4,
+   "lore": "The largest gem-quality rough diamond ever found: 3,106 carats, in South Africa in 1905. Its two biggest pieces are in the Crown Jewels."
+  },
+  {
+   "answer": "Star of India",
+   "tier": 4,
+   "lore": "A huge star sapphire, stolen from New York's natural history museum in 1964 and found weeks later in a Miami bus station locker."
+  },
+  {
+   "answer": "Black Prince's Ruby",
+   "aliases": [
+    "Black Prince Ruby"
+   ],
+   "tier": 4,
+   "lore": "The great red stone at the front of the Imperial State Crown is not a ruby at all, but a spinel."
+  },
+  {
+   "answer": "Ethiopian opal",
+   "aliases": [
+    "Welo opal",
+    "Wollo opal"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Matrix opal",
+   "aliases": [
+    "Opal matrix"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Benitoite",
+   "tier": 5,
+   "lore": "California's state gem. It glows a vivid blue under ultraviolet light."
+  },
+  {
+   "answer": "Euclase",
+   "tier": 5
+  },
+  {
+   "answer": "Vesuvianite",
+   "aliases": [
+    "Idocrase"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Scapolite",
+   "tier": 5
+  },
+  {
+   "answer": "Seraphinite",
+   "aliases": [
+    "Clinochlore"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Unakite",
+   "tier": 5
+  },
+  {
+   "answer": "Variscite",
+   "tier": 5
+  },
+  {
+   "answer": "Thulite",
+   "tier": 5
+  },
+  {
+   "answer": "Aragonite",
+   "tier": 5
+  },
+  {
+   "answer": "Dumortierite",
+   "tier": 5
+  },
+  {
+   "answer": "Epidote",
+   "tier": 5
+  },
+  {
+   "answer": "Pietersite",
+   "tier": 5
+  },
+  {
+   "answer": "Tiger iron",
+   "tier": 5
+  },
+  {
+   "answer": "Tektite",
+   "aliases": [
+    "Australite"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tortoiseshell",
+   "tier": 5
+  },
+  {
+   "answer": "Conch pearl",
+   "tier": 5
+  },
+  {
+   "answer": "Freshwater pearl",
+   "tier": 5
+  },
+  {
+   "answer": "Melo pearl",
+   "tier": 5
+  },
+  {
+   "answer": "Baroque pearl",
+   "tier": 5
+  },
+  {
+   "answer": "Keshi pearl",
+   "aliases": [
+    "Keshi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spectrolite",
+   "tier": 5
+  },
+  {
+   "answer": "Orthoclase",
+   "tier": 5
+  },
+  {
+   "answer": "Lazurite",
+   "tier": 5
+  },
+  {
+   "answer": "Haüyne",
+   "aliases": [
+    "Hauynite"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cinnabar",
+   "tier": 5
+  },
+  {
+   "answer": "Smithsonite",
+   "tier": 5
+  },
+  {
+   "answer": "Hemimorphite",
+   "tier": 5
+  },
+  {
+   "answer": "Sphalerite",
+   "tier": 5
+  },
+  {
+   "answer": "Cassiterite",
+   "tier": 5
+  },
+  {
+   "answer": "Scheelite",
+   "tier": 5
+  },
+  {
+   "answer": "Cerussite",
+   "tier": 5
+  },
+  {
+   "answer": "Calcite",
+   "tier": 5
+  },
+  {
+   "answer": "Staurolite",
+   "aliases": [
+    "Fairy cross"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chiastolite",
+   "aliases": [
+    "Cross stone"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sillimanite",
+   "aliases": [
+    "Fibrolite"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kornerupine",
+   "tier": 5
+  },
+  {
+   "answer": "Sinhalite",
+   "tier": 5
+  },
+  {
+   "answer": "Serendibite",
+   "tier": 5
+  },
+  {
+   "answer": "Grandidierite",
+   "tier": 5
+  },
+  {
+   "answer": "Jeremejevite",
+   "tier": 5
+  },
+  {
+   "answer": "Musgravite",
+   "tier": 5
+  },
+  {
+   "answer": "Poudretteite",
+   "tier": 5
+  },
+  {
+   "answer": "Pezzottaite",
+   "aliases": [
+    "Raspberry beryl"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hibonite",
+   "tier": 5
+  },
+  {
+   "answer": "Ekanite",
+   "tier": 5
+  },
+  {
+   "answer": "Phenakite",
+   "tier": 5
+  },
+  {
+   "answer": "Datolite",
+   "tier": 5
+  },
+  {
+   "answer": "Axinite",
+   "tier": 5
+  },
+  {
+   "answer": "Brazilianite",
+   "tier": 5
+  },
+  {
+   "answer": "Zincite",
+   "tier": 5
+  },
+  {
+   "answer": "Sapphirine",
+   "tier": 5
+  },
+  {
+   "answer": "Tugtupite",
+   "tier": 5
+  },
+  {
+   "answer": "Hackmanite",
+   "tier": 5
+  },
+  {
+   "answer": "Zultanite",
+   "aliases": [
+    "Diaspore",
+    "Csarite"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Clinohumite",
+   "tier": 5
+  },
+  {
+   "answer": "Lepidolite",
+   "tier": 5
+  },
+  {
+   "answer": "Lazulite",
+   "tier": 5
+  },
+  {
+   "answer": "Prase",
+   "tier": 5
+  },
+  {
+   "answer": "Plasma",
+   "tier": 5
+  },
+  {
+   "answer": "Mookaite",
+   "tier": 5
+  },
+  {
+   "answer": "Picture jasper",
+   "tier": 5
+  },
+  {
+   "answer": "Ocean jasper",
+   "tier": 5
+  },
+  {
+   "answer": "Dalmatian jasper",
+   "tier": 5
+  },
+  {
+   "answer": "Snowflake obsidian",
+   "tier": 5
+  },
+  {
+   "answer": "Apache tear",
+   "aliases": [
+    "Apache tears"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Libyan desert glass",
+   "aliases": [
+    "Libyan glass",
+    "Great Sand Sea glass"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Anyolite",
+   "aliases": [
+    "Ruby in zoisite"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Maxixe",
+   "tier": 5
+  },
+  {
+   "answer": "Achroite",
+   "tier": 5
+  },
+  {
+   "answer": "Verdelite",
+   "aliases": [
+    "Green tourmaline"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Schorl",
+   "aliases": [
+    "Black tourmaline"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dravite",
+   "tier": 5
+  },
+  {
+   "answer": "Elbaite",
+   "tier": 5
+  },
+  {
+   "answer": "Liddicoatite",
+   "tier": 5
+  },
+  {
+   "answer": "Chrome diopside",
+   "tier": 5
+  },
+  {
+   "answer": "Enstatite",
+   "tier": 5
+  },
+  {
+   "answer": "Danburite",
+   "tier": 5
+  },
+  {
+   "answer": "Rainbow moonstone",
+   "tier": 5
+  },
+  {
+   "answer": "Hyalite",
+   "tier": 5
+  },
+  {
+   "answer": "Trapiche emerald",
+   "tier": 5
+  },
+  {
+   "answer": "Milky quartz",
+   "tier": 5
+  },
+  {
+   "answer": "Strawberry quartz",
+   "tier": 5
+  },
+  {
+   "answer": "Tourmalinated quartz",
+   "tier": 5
+  },
+  {
+   "answer": "Crazy lace agate",
+   "tier": 5
+  },
+  {
+   "answer": "Dendritic agate",
+   "tier": 5
+  },
+  {
+   "answer": "Melanite",
+   "tier": 5
+  },
+  {
+   "answer": "Topazolite",
+   "tier": 5
+  },
+  {
+   "answer": "Malaya garnet",
+   "tier": 5
+  },
+  {
+   "answer": "Red diamond",
+   "tier": 5
+  },
+  {
+   "answer": "Brown diamond",
+   "aliases": [
+    "Champagne diamond",
+    "Chocolate diamond",
+    "Cognac diamond"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "White sapphire",
+   "tier": 5
+  },
+  {
+   "answer": "Rutile",
+   "tier": 5
+  },
+  {
+   "answer": "Timur Ruby",
+   "tier": 5
+  },
+  {
+   "answer": "Orlov",
+   "aliases": [
+    "Orlov Diamond",
+    "Orloff"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Regent Diamond",
+   "aliases": [
+    "Regent",
+    "Pitt Diamond"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sancy",
+   "aliases": [
+    "Sancy Diamond"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dresden Green",
+   "aliases": [
+    "Dresden Green Diamond"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Logan Sapphire",
+   "tier": 5
+  },
+  {
+   "answer": "Darya-i-Noor",
+   "aliases": [
+    "Darya-ye Noor",
+    "Sea of Light"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Idol's Eye",
+   "tier": 5
+  },
+  {
+   "answer": "Tiffany Yellow Diamond",
+   "aliases": [
+    "Tiffany Diamond",
+    "Tiffany Yellow"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Millennium Star",
+   "tier": 5
+  },
+  {
+   "answer": "Golden Jubilee",
+   "aliases": [
+    "Golden Jubilee Diamond"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lesedi La Rona",
+   "tier": 5
+  },
+  {
+   "answer": "Florentine Diamond",
+   "aliases": [
+    "Florentine"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Great Mogul",
+   "aliases": [
+    "Great Mogul Diamond"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Stuart Sapphire",
+   "tier": 5
+  },
+  {
+   "answer": "St Edward's Sapphire",
+   "tier": 5
+  },
+  {
+   "answer": "Pink Star",
+   "aliases": [
+    "Steinmetz Pink"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Blue opal",
+   "aliases": [
+    "Peruvian opal",
+    "Andean opal"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Black coral",
+   "tier": 5,
+   "lore": "Hawaii's state gem since 1987."
+  },
+  {
+   "answer": "Grey diamond",
+   "aliases": [
+    "Gray diamond",
+    "Salt and pepper diamond"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Green diamond",
+   "tier": 5
+  },
+  {
+   "answer": "Orange diamond",
+   "tier": 5
+  },
+  {
+   "answer": "Purple diamond",
+   "aliases": [
+    "Violet diamond"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pink opal",
+   "tier": 5
+  },
+  {
+   "answer": "Crystal opal",
+   "tier": 5
+  },
+  {
+   "answer": "Water opal",
+   "aliases": [
+    "Jelly opal"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Common opal",
+   "aliases": [
+    "Potch"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Flint",
+   "aliases": [
+    "Ohio flint",
+    "Flint Ridge flint"
+   ],
+   "tier": 5,
+   "lore": "Ohio's state gemstone since 1965, dug at Flint Ridge for thousands of years."
+  },
+  {
+   "answer": "Mahogany obsidian",
+   "tier": 5
+  },
+  {
+   "answer": "Rainbow obsidian",
+   "tier": 5
+  },
+  {
+   "answer": "Green sapphire",
+   "tier": 5
+  },
+  {
+   "answer": "Purple sapphire",
+   "aliases": [
+    "Violet sapphire"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Orange sapphire",
+   "tier": 5
+  },
+  {
+   "answer": "Black sapphire",
+   "tier": 5
+  },
+  {
+   "answer": "Parti sapphire",
+   "aliases": [
+    "Bicolour sapphire",
+    "Bicolor sapphire"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lemon quartz",
+   "aliases": [
+    "Lemon citrine",
+    "Ouro verde"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Blue quartz",
+   "tier": 5
+  },
+  {
+   "answer": "Mabe pearl",
+   "tier": 5
+  },
+  {
+   "answer": "Seed pearl",
+   "tier": 5
+  },
+  {
+   "answer": "Golden pearl",
+   "aliases": [
+    "Golden South Sea pearl"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bumblebee jasper",
+   "tier": 5
+  },
+  {
+   "answer": "Botswana agate",
+   "tier": 5
+  },
+  {
+   "answer": "Tree agate",
+   "tier": 5
+  },
+  {
+   "answer": "Lake Superior agate",
+   "tier": 5
+  },
+  {
+   "answer": "Blue chalcedony",
+   "tier": 5
+  },
+  {
+   "answer": "Chrome chalcedony",
+   "aliases": [
+    "Mtorolite"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gem silica",
+   "aliases": [
+    "Chrysocolla chalcedony"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Star garnet",
+   "tier": 5,
+   "lore": "Idaho's state gem since 1967."
+  },
+  {
+   "answer": "Celestite",
+   "aliases": [
+    "Celestine"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Angelite",
+   "tier": 5
+  },
+  {
+   "answer": "Dioptase",
+   "tier": 5
+  },
+  {
+   "answer": "Petalite",
+   "tier": 5
+  },
+  {
+   "answer": "Eilat stone",
+   "tier": 5,
+   "lore": "Israel's national stone, a blue-green mix of copper minerals."
+  },
+  {
+   "answer": "Chlorastrolite",
+   "aliases": [
+    "Isle Royale greenstone"
+   ],
+   "tier": 5,
+   "lore": "Michigan's state gem, found on Isle Royale in Lake Superior."
+  },
+  {
+   "answer": "Maw sit sit",
+   "tier": 5
+  },
+  {
+   "answer": "Strontium titanate",
+   "aliases": [
+    "Fabulite"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "YAG",
+   "aliases": [
+    "Yttrium aluminium garnet",
+    "Yttrium aluminum garnet"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "GGG",
+   "aliases": [
+    "Gadolinium gallium garnet"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "La Peregrina",
+   "aliases": [
+    "Peregrina",
+    "La Peregrina pearl"
+   ],
+   "tier": 5,
+   "lore": "A pearl worn by Mary I of England. Four centuries later, Richard Burton gave it to Elizabeth Taylor."
+  },
+  {
+   "answer": "Excelsior Diamond",
+   "aliases": [
+    "Excelsior"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jubilee Diamond",
+   "tier": 5
+  },
+  {
+   "answer": "Centenary Diamond",
+   "tier": 5
+  },
+  {
+   "answer": "Wittelsbach Diamond",
+   "aliases": [
+    "Wittelsbach-Graff Diamond",
+    "Wittelsbach-Graff",
+    "Wittelsbach"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Heart of Eternity",
+   "tier": 5
+  },
+  {
+   "answer": "Oppenheimer Blue",
+   "tier": 5
+  },
+  {
+   "answer": "Sunrise Ruby",
+   "tier": 5
+  },
+  {
+   "answer": "Moussaieff Red",
+   "tier": 5
+  },
+  {
+   "answer": "Spoonmaker's Diamond",
+   "aliases": [
+    "Spoonmaker Diamond",
+    "Kaşıkçı Diamond"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nassak Diamond",
+   "aliases": [
+    "Nassak"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Agra Diamond",
+   "tier": 5
+  },
+  {
+   "answer": "Shah Diamond",
+   "tier": 5
+  },
+  {
+   "answer": "Star of the South",
+   "tier": 5
+  },
+  {
+   "answer": "Black Orlov",
+   "aliases": [
+    "Eye of Brahma"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eureka Diamond",
+   "tier": 5
+  },
+  {
+   "answer": "Taylor–Burton Diamond",
+   "aliases": [
+    "Taylor-Burton"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Elizabeth Taylor Diamond",
+   "aliases": [
+    "Krupp Diamond"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Blue Moon of Josephine",
+   "aliases": [
+    "Blue Moon Diamond"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "DeLong Star Ruby",
+   "tier": 5
+  },
+  {
+   "answer": "Star of Bombay",
+   "tier": 5
+  },
+  {
+   "answer": "Star of Adam",
+   "tier": 5
+  },
+  {
+   "answer": "Noor-ul-Ain",
+   "tier": 5
+  },
+  {
+   "answer": "Argyle Pink Jubilee",
+   "aliases": [
+    "Pink Jubilee"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Andamooka Opal",
+   "aliases": [
+    "Andamooka",
+    "Queen's Andamooka Opal"
+   ],
+   "tier": 5,
+   "lore": "A 203-carat opal from South Australia, given to Elizabeth II on her first visit to Australia, in 1954."
+  },
+  {
+   "answer": "Olympic Australis",
+   "aliases": [
+    "Olympic Australis opal"
+   ],
+   "tier": 5,
+   "lore": "The largest gem opal ever found, dug up at Coober Pedy in 1956 and named for the Melbourne Olympics."
+  },
+  {
+   "answer": "Fire of Australia",
+   "aliases": [
+    "Fire of Australia opal"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aurora Australis",
+   "aliases": [
+    "Aurora Australis opal"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Halley's Comet",
+   "aliases": [
+    "Halley's Comet opal"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Virgin Rainbow",
+   "aliases": [
+    "Virgin Rainbow opal"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Painite",
+   "tier": 6,
+   "lore": "For decades after it was found in Myanmar in the 1950s, only a few crystals were known, and it was called the rarest gem on Earth."
+  },
+  {
+   "answer": "Taaffeite",
+   "tier": 6,
+   "lore": "The only gem first discovered already cut and polished: in 1945 Count Taaffe noticed an odd stone among some spinels he had bought in Dublin."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Gold",
+   "aliases": [
+    "Silver",
+    "Platinum",
+    "White gold",
+    "Rose gold",
+    "Palladium",
+    "Copper",
+    "Titanium",
+    "Bronze"
+   ],
+   "reason": "A metal, not a gemstone."
+  },
+  {
+   "answer": "Crystal",
+   "reason": "Too vague. Name the crystal."
+  },
+  {
+   "answer": "Gem",
+   "aliases": [
+    "Gemstone",
+    "Jewel",
+    "Precious stone",
+    "Semi-precious stone",
+    "Birthstone",
+    "Precious gem"
+   ],
+   "reason": "That covers a whole group of gems. Name one."
+  },
+  {
+   "answer": "Rhinestone",
+   "aliases": [
+    "Diamanté",
+    "Paste",
+    "Swarovski",
+    "Swarovski crystal",
+    "Glass",
+    "Lead crystal",
+    "Cut glass",
+    "Strass",
+    "Austrian crystal"
+   ],
+   "reason": "Glass, cut to sparkle. Not a gemstone."
+  },
+  {
+   "answer": "Goldstone",
+   "aliases": [
+    "Dichroic glass",
+    "Sea glass",
+    "Beach glass"
+   ],
+   "reason": "Glass made by people, not a gemstone."
+  },
+  {
+   "answer": "Kryptonite",
+   "reason": "A mineral from Superman's stories, not a real gem."
+  },
+  {
+   "answer": "Infinity Stones",
+   "aliases": [
+    "Infinity Stone",
+    "Soul Stone",
+    "Mind Stone",
+    "Time Stone",
+    "Power Stone",
+    "Reality Stone",
+    "Space Stone"
+   ],
+   "reason": "From the Marvel films. Real gems are less trouble."
+  },
+  {
+   "answer": "Philosopher's Stone",
+   "aliases": [
+    "Sorcerer's Stone"
+   ],
+   "reason": "A legend of the alchemists, said to turn lead into gold. Never found."
+  },
+  {
+   "answer": "Arkenstone",
+   "aliases": [
+    "Silmaril"
+   ],
+   "reason": "A jewel from Tolkien's stories, not a real gem."
+  },
+  {
+   "answer": "Heart of the Ocean",
+   "reason": "A fictional diamond from the film Titanic."
+  },
+  {
+   "answer": "Chaos Emerald",
+   "aliases": [
+    "Master Emerald"
+   ],
+   "reason": "From the Sonic games. Real emeralds are calmer."
+  },
+  {
+   "answer": "Dilithium",
+   "aliases": [
+    "Dilithium crystals"
+   ],
+   "reason": "Fictional crystals that power the starships of Star Trek."
+  },
+  {
+   "answer": "Kidney stone",
+   "aliases": [
+    "Gallstone",
+    "Bladder stone"
+   ],
+   "reason": "Hard-won, but not a gemstone."
+  },
+  {
+   "answer": "Granite",
+   "aliases": [
+    "Marble",
+    "Limestone",
+    "Basalt",
+    "Sandstone",
+    "Slate",
+    "Chalk",
+    "Pumice",
+    "Rock",
+    "Pebble"
+   ],
+   "reason": "A rock, not a gemstone."
+  },
+  {
+   "answer": "Graphite",
+   "aliases": [
+    "Charcoal"
+   ],
+   "reason": "Carbon, like diamond, but no gemstone."
+  },
+  {
+   "answer": "Salt",
+   "aliases": [
+    "Halite",
+    "Rock salt",
+    "Talc",
+    "Mica"
+   ],
+   "reason": "A mineral, but not a gemstone."
+  },
+  {
+   "answer": "Ambergris",
+   "reason": "A waxy substance from sperm whales, prized in perfume. Not a gem."
+  },
+  {
+   "answer": "Zirconium",
+   "reason": "A metal. The gem is zircon."
+  },
+  {
+   "answer": "Cabochon",
+   "aliases": [
+    "Brilliant",
+    "Brilliant cut",
+    "Princess cut",
+    "Baguette",
+    "Rose cut",
+    "Facet",
+    "Emerald cut",
+    "Cushion cut",
+    "Round brilliant"
+   ],
+   "reason": "A way of cutting a stone, not a stone. Name the gem."
+  },
+  {
+   "answer": "Carat",
+   "aliases": [
+    "Karat"
+   ],
+   "reason": "A unit of weight for gems, not a gem."
+  },
+  {
+   "answer": "Navaratna",
+   "aliases": [
+    "Navratna",
+    "Nine gems"
+   ],
+   "reason": "Nine gems, not one. Name one of them."
+  },
+  {
+   "answer": "Geode",
+   "aliases": [
+    "Thunder egg"
+   ],
+   "reason": "A hollow rock lined with crystals. Name the crystal."
+  },
+  {
+   "answer": "Crown Jewels",
+   "aliases": [
+    "Imperial State Crown"
+   ],
+   "reason": "A collection, not a single stone. Name one of the gems."
+  },
+  {
+   "answer": "Cherry quartz",
+   "reason": "Glass made by people to look like a gem."
+  },
+  {
+   "answer": "Imitation pearl",
+   "aliases": [
+    "Faux pearl",
+    "Majorica pearl",
+    "Fake pearl",
+    "Glass pearl"
+   ],
+   "reason": "Glass or plastic, coated to look like pearl."
+  },
+  {
+   "answer": "Lignite",
+   "reason": "Brown coal, not a gemstone. Its cousin jet is the gem."
+  },
+  {
+   "answer": "Pink Panther",
+   "aliases": [
+    "Pink Panther diamond"
+   ],
+   "reason": "The diamond in the Pink Panther films is made up."
+  },
+  {
+   "answer": "Kyber crystal",
+   "aliases": [
+    "Kyber crystals"
+   ],
+   "reason": "Star Wars' lightsaber crystals are made up."
+  },
+  {
+   "answer": "Vibranium",
+   "aliases": [
+    "Adamantium",
+    "Mithril",
+    "Unobtainium"
+   ],
+   "reason": "A made-up metal, and metals don't count anyway."
+  }
+ ],
+ "section": "Minerals"
+}

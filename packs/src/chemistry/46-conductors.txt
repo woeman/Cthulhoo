@@ -1,0 +1,52 @@
+id: chemistry-conductors
+text: Name something that conducts electricity.
+flavor: Seawater conducts beautifully. Something down here has learned to use that.
+rules: Any material or object that lets electricity flow through it, well or at least a little.
+section: Metals
+---
+1 Copper | Copper wire :: Copper is the usual metal for electrical wires.
+1 Metal | Metals
+1 Water | Salt water | Sea water | Tap water :: Pure water barely conducts. The salts dissolved in tap water and seawater let it carry current.
+1 Wire | Wires | Electrical wire | Cables
+1 Silver :: Silver is the best electrical conductor of all the metals.
+1 Gold :: Gold does not corrode, so it coats many electrical contacts.
+2 Aluminium | Aluminum :: Most high-voltage power lines use aluminium, as it is light and cheap.
+2 Iron | Steel
+2 Graphite | Pencil lead | Pencil :: Graphite is a non-metal that conducts, which is why a pencil line can carry a tiny current.
+2 Carbon | Carbon fibre | Graphene
+2 Human body | People | Humans | You | Skin | Body
+2 Lightning rod | Lightning conductor
+2 Saline | Salt solution | Electrolyte | Electrolytes
+2 Lemon | Lemons | Potato | Potatoes | Fruit :: A lemon or potato can make a simple battery because its juices conduct.
+2 Mercury
+2 Brass | Bronze
+2 Nickel | Zinc | Tin | Lead
+2 Platinum | Tungsten
+2 Titanium | Chromium | Magnesium
+2 Lithium | Sodium | Potassium
+2 Battery acid | Sulfuric acid | Acid | Acids
+2 Earth | Ground | Soil | Wet ground
+2 Coins | Keys | Paper clip | Nails | Spoon | Fork | Cutlery | Foil | Aluminium foil
+2 Solder
+2 Plasma :: Plasma, like lightning or neon light, conducts because its atoms have lost electrons.
+2 Neon | Neon gas
+2 Silicon | Semiconductors | Semiconductor :: Silicon is a semiconductor: it conducts some, and can be controlled, which makes computer chips possible.
+2 Germanium
+2 Conductive ink | Conductive paint
+2 Steel wool
+2 Railway tracks | Rails | Train tracks
+2 Power lines | Powerlines
+2 Fences | Electric fence | Barbed wire
+2 Car body | Car
+2 Electric eel | Eels
+2 Wet hands | Wet skin | Sweat
+2 Blood
+2 Molten salt | Melted salt :: Solid salt does not conduct, but melted or dissolved salt does.
+2 Superconductor | Superconductors :: Superconductors, chilled very cold, carry current with no resistance at all.
+2 Nichrome | Heating element | Toaster wire
+2 Mains water pipes | Pipes | Copper pipes
+3 Ionic solutions | Ions
+3 Indium tin oxide | ITO | Touchscreen :: Indium tin oxide is a clear conductor coating phone touchscreens.
+3 Polyacetylene | Conducting polymers | Conductive plastic :: Conducting polymers won the 2000 Nobel Prize in Chemistry for Heeger, MacDiarmid and Shirakawa.
+6 Yttrium barium copper oxide | YBCO :: YBCO, found in 1987, was the first material to superconduct above the boiling point of liquid nitrogen.
+x Rubber | Plastic | Glass | Wood | Dry wood | Air | Paper | Ceramic | Porcelain | Cloth :: That is an insulator. It stops electricity rather than carrying it.

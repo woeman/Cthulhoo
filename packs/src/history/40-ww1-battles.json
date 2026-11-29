@@ -1,0 +1,1226 @@
+{
+ "id": "history-ww1-battles",
+ "text": "Name a battle or campaign of the First World War.",
+ "category": "history",
+ "flavor": "Mud to the knee, wire to the horizon, and the sea full of iron. The deep took its share of that war.",
+ "rules": "Any battle, campaign or siege of 1914 to 1918, on land, at sea or in the air, by its usual name.",
+ "answers": [
+  {
+   "answer": "Gallipoli",
+   "tier": 1,
+   "aliases": [
+    "Gallipoli campaign"
+   ]
+  },
+  {
+   "answer": "Dardanelles",
+   "tier": 1,
+   "aliases": [
+    "Dardanelles campaign"
+   ]
+  },
+  {
+   "answer": "Anzac Cove",
+   "tier": 1
+  },
+  {
+   "answer": "Gallipolli",
+   "tier": 1
+  },
+  {
+   "answer": "Galipoli",
+   "tier": 1
+  },
+  {
+   "answer": "Çanakkale",
+   "tier": 1
+  },
+  {
+   "answer": "Somme",
+   "aliases": [
+    "Battle of the Somme",
+    "First Day on the Somme"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Verdun",
+   "aliases": [
+    "Battle of Verdun"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Passchendaele",
+   "tier": 1
+  },
+  {
+   "answer": "Third Ypres",
+   "tier": 1,
+   "aliases": [
+    "Third Battle of Ypres"
+   ]
+  },
+  {
+   "answer": "Passchendale",
+   "tier": 1
+  },
+  {
+   "answer": "Paschendale",
+   "tier": 1
+  },
+  {
+   "answer": "Passchendaele Ridge",
+   "tier": 1
+  },
+  {
+   "answer": "Ypres",
+   "aliases": [
+    "Battle of Ypres",
+    "Wipers",
+    "First Ypres",
+    "Second Ypres",
+    "Ieper"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Marne",
+   "aliases": [
+    "Battle of the Marne",
+    "First Marne",
+    "Second Marne",
+    "Miracle of the Marne"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Jutland",
+   "aliases": [
+    "Battle of Jutland",
+    "Skagerrak"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fromelles",
+   "aliases": [
+    "Battle of Fromelles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pozières",
+   "aliases": [
+    "Battle of Pozières",
+    "Mouquet Farm"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Villers-Bretonneux",
+   "aliases": [
+    "Villers-Bret"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Beersheba",
+   "aliases": [
+    "Battle of Beersheba",
+    "Charge at Beersheba",
+    "Light Horse charge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Nek",
+   "aliases": [
+    "Battle of the Nek"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lone Pine",
+   "aliases": [
+    "Battle of Lone Pine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hamel",
+   "aliases": [
+    "Battle of Hamel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Amiens",
+   "aliases": [
+    "Battle of Amiens",
+    "Black Day of the German Army"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mont St Quentin",
+   "aliases": [
+    "Peronne"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hindenburg Line",
+   "aliases": [
+    "Battle of the Hindenburg Line",
+    "St Quentin Canal",
+    "Hundred Days",
+    "Hundred Days Offensive"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Messines",
+   "aliases": [
+    "Battle of Messines",
+    "Messines Ridge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bullecourt",
+   "aliases": [
+    "Battle of Bullecourt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Polygon Wood",
+   "aliases": [
+    "Menin Road",
+    "Broodseinde"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vimy Ridge",
+   "aliases": [
+    "Vimy",
+    "Battle of Vimy Ridge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Arras",
+   "aliases": [
+    "Battle of Arras"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cambrai",
+   "aliases": [
+    "Battle of Cambrai"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Loos",
+   "aliases": [
+    "Battle of Loos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mons",
+   "aliases": [
+    "Battle of Mons",
+    "Angels of Mons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tannenberg",
+   "aliases": [
+    "Battle of Tannenberg"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Masurian Lakes",
+   "aliases": [
+    "Battles of the Masurian Lakes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brusilov Offensive",
+   "aliases": [
+    "Brusilov",
+    "Kerensky Offensive"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Caporetto",
+   "tier": 3,
+   "aliases": [
+    "Battle of Caporetto"
+   ]
+  },
+  {
+   "answer": "Kobarid",
+   "tier": 3
+  },
+  {
+   "answer": "Isonzo",
+   "tier": 3,
+   "aliases": [
+    "Battles of the Isonzo"
+   ]
+  },
+  {
+   "answer": "Vittorio Veneto",
+   "tier": 3
+  },
+  {
+   "answer": "Piave",
+   "tier": 3
+  },
+  {
+   "answer": "Kut",
+   "tier": 3,
+   "aliases": [
+    "Siege of Kut",
+    "Kut al-Amara"
+   ]
+  },
+  {
+   "answer": "Mesopotamia",
+   "tier": 3,
+   "aliases": [
+    "Mesopotamian campaign"
+   ]
+  },
+  {
+   "answer": "Baghdad",
+   "tier": 3
+  },
+  {
+   "answer": "Sinai and Palestine",
+   "tier": 3,
+   "aliases": [
+    "Sinai",
+    "Palestine campaign"
+   ]
+  },
+  {
+   "answer": "Romani",
+   "tier": 3,
+   "aliases": [
+    "Battle of Romani"
+   ]
+  },
+  {
+   "answer": "Gaza",
+   "tier": 3,
+   "aliases": [
+    "Battles of Gaza"
+   ]
+  },
+  {
+   "answer": "Megiddo",
+   "tier": 3,
+   "aliases": [
+    "Battle of Megiddo"
+   ]
+  },
+  {
+   "answer": "Damascus",
+   "tier": 3
+  },
+  {
+   "answer": "Jerusalem",
+   "tier": 3
+  },
+  {
+   "answer": "Arab Revolt",
+   "aliases": [
+    "Aqaba",
+    "Battle of Aqaba"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lawrence of Arabia",
+   "aliases": [
+    "T E Lawrence"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A man, not a battle, but the deep knows what you mean."
+    }
+   ]
+  },
+  {
+   "answer": "Coronel",
+   "aliases": [
+    "Battle of Coronel",
+    "Falklands",
+    "Battle of the Falkland Islands"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Emden",
+   "aliases": [
+    "SMS Emden",
+    "Sydney-Emden",
+    "Battle of Cocos",
+    "Cocos Islands"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Heligoland Bight",
+   "aliases": [
+    "Battle of Heligoland Bight",
+    "Dogger Bank",
+    "Battle of Dogger Bank"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lusitania",
+   "aliases": [
+    "Sinking of the Lusitania",
+    "U-boat campaign",
+    "Unrestricted submarine warfare",
+    "Battle of the Atlantic WWI"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zeebrugge Raid",
+   "aliases": [
+    "Zeebrugge",
+    "Scapa Flow",
+    "Scuttling at Scapa Flow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bloody April",
+   "tier": 2
+  },
+  {
+   "answer": "Red Baron",
+   "aliases": [
+    "Manfred von Richthofen",
+    "Richthofen"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A pilot, not a battle, though he fought in a great many. The deep lets him in."
+    }
+   ]
+  },
+  {
+   "answer": "Christmas Truce",
+   "aliases": [
+    "Christmas Truce 1914"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A pause in the fighting rather than a battle. The deep honours it."
+    }
+   ]
+  },
+  {
+   "answer": "Neuve Chapelle",
+   "tier": 3
+  },
+  {
+   "answer": "Aubers Ridge",
+   "tier": 3
+  },
+  {
+   "answer": "Festubert",
+   "tier": 3
+  },
+  {
+   "answer": "Givenchy",
+   "tier": 3
+  },
+  {
+   "answer": "Hooge",
+   "tier": 3
+  },
+  {
+   "answer": "St Eloi",
+   "tier": 3
+  },
+  {
+   "answer": "Hill 60",
+   "tier": 3,
+   "aliases": [
+    "Hill 62"
+   ]
+  },
+  {
+   "answer": "Sanctuary Wood",
+   "tier": 3,
+   "aliases": [
+    "Delville Wood",
+    "High Wood"
+   ]
+  },
+  {
+   "answer": "Thiepval",
+   "tier": 3
+  },
+  {
+   "answer": "Beaumont-Hamel",
+   "tier": 3
+  },
+  {
+   "answer": "Flers-Courcelette",
+   "tier": 3
+  },
+  {
+   "answer": "Guillemont",
+   "tier": 3
+  },
+  {
+   "answer": "Ginchy",
+   "tier": 3
+  },
+  {
+   "answer": "Ancre",
+   "tier": 3
+  },
+  {
+   "answer": "Mametz Wood",
+   "tier": 3
+  },
+  {
+   "answer": "Gommecourt",
+   "tier": 3
+  },
+  {
+   "answer": "Le Hamel",
+   "tier": 3
+  },
+  {
+   "answer": "Chemin des Dames",
+   "tier": 3
+  },
+  {
+   "answer": "Nivelle Offensive",
+   "tier": 3
+  },
+  {
+   "answer": "Second Aisne",
+   "tier": 3,
+   "aliases": [
+    "Aisne",
+    "First Aisne"
+   ]
+  },
+  {
+   "answer": "Champagne",
+   "tier": 3,
+   "aliases": [
+    "Second Champagne"
+   ]
+  },
+  {
+   "answer": "Artois",
+   "tier": 3,
+   "aliases": [
+    "Second Artois",
+    "Third Artois"
+   ]
+  },
+  {
+   "answer": "Spring Offensive",
+   "tier": 3
+  },
+  {
+   "answer": "Kaiserschlacht",
+   "tier": 3
+  },
+  {
+   "answer": "Ludendorff Offensive",
+   "tier": 3
+  },
+  {
+   "answer": "Operation Michael",
+   "tier": 3
+  },
+  {
+   "answer": "Lys",
+   "tier": 3
+  },
+  {
+   "answer": "Georgette",
+   "tier": 3
+  },
+  {
+   "answer": "Dernancourt",
+   "tier": 3
+  },
+  {
+   "answer": "Hébuterne",
+   "tier": 3
+  },
+  {
+   "answer": "Second Somme",
+   "tier": 3
+  },
+  {
+   "answer": "Belleau Wood",
+   "tier": 3
+  },
+  {
+   "answer": "Château-Thierry",
+   "tier": 3
+  },
+  {
+   "answer": "Saint-Mihiel",
+   "tier": 3,
+   "aliases": [
+    "St Mihiel"
+   ]
+  },
+  {
+   "answer": "Meuse-Argonne",
+   "tier": 3,
+   "aliases": [
+    "Argonne"
+   ]
+  },
+  {
+   "answer": "Lost Battalion",
+   "tier": 3
+  },
+  {
+   "answer": "Sergeant York",
+   "tier": 3
+  },
+  {
+   "answer": "Liège",
+   "tier": 3
+  },
+  {
+   "answer": "Antwerp",
+   "tier": 3,
+   "aliases": [
+    "Siege of Antwerp"
+   ]
+  },
+  {
+   "answer": "Namur",
+   "tier": 3
+  },
+  {
+   "answer": "Battle of the Frontiers",
+   "tier": 3,
+   "aliases": [
+    "Frontiers"
+   ]
+  },
+  {
+   "answer": "Lorraine",
+   "tier": 3
+  },
+  {
+   "answer": "Ardennes",
+   "tier": 3
+  },
+  {
+   "answer": "Charleroi",
+   "tier": 3
+  },
+  {
+   "answer": "Le Cateau",
+   "tier": 3
+  },
+  {
+   "answer": "Race to the Sea",
+   "tier": 3
+  },
+  {
+   "answer": "Yser",
+   "tier": 3
+  },
+  {
+   "answer": "Gorlice-Tarnów",
+   "tier": 3,
+   "aliases": [
+    "Gorlice"
+   ]
+  },
+  {
+   "answer": "Przemyśl",
+   "tier": 3
+  },
+  {
+   "answer": "Lemberg",
+   "tier": 3
+  },
+  {
+   "answer": "Galicia",
+   "tier": 3
+  },
+  {
+   "answer": "Lodz",
+   "tier": 3
+  },
+  {
+   "answer": "Limanowa",
+   "tier": 3
+  },
+  {
+   "answer": "Lake Naroch",
+   "tier": 3
+  },
+  {
+   "answer": "Salonika",
+   "tier": 3,
+   "aliases": [
+    "Salonika front",
+    "Macedonian front"
+   ]
+  },
+  {
+   "answer": "Doiran",
+   "tier": 3
+  },
+  {
+   "answer": "Dobro Pole",
+   "tier": 3
+  },
+  {
+   "answer": "Monastir",
+   "tier": 3
+  },
+  {
+   "answer": "Serbia",
+   "tier": 3
+  },
+  {
+   "answer": "Cer",
+   "tier": 3
+  },
+  {
+   "answer": "Kolubara",
+   "tier": 3
+  },
+  {
+   "answer": "Serbian campaign",
+   "tier": 3
+  },
+  {
+   "answer": "Great Retreat",
+   "tier": 3
+  },
+  {
+   "answer": "Albanian Golgotha",
+   "tier": 3
+  },
+  {
+   "answer": "Romania",
+   "aliases": [
+    "Romanian campaign",
+    "Mărășești",
+    "Turtucaia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Caucasus",
+   "aliases": [
+    "Sarikamish",
+    "Sarıkamış",
+    "Erzurum",
+    "Caucasus campaign"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tanga",
+   "tier": 3,
+   "aliases": [
+    "Battle of Tanga"
+   ]
+  },
+  {
+   "answer": "East Africa",
+   "tier": 3,
+   "aliases": [
+    "East African campaign"
+   ]
+  },
+  {
+   "answer": "Lettow-Vorbeck",
+   "tier": 3
+  },
+  {
+   "answer": "Battle of the Bees",
+   "tier": 3
+  },
+  {
+   "answer": "Tsingtao",
+   "aliases": [
+    "Siege of Tsingtao",
+    "Qingdao",
+    "Tsingtao campaign"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "German New Guinea",
+   "tier": 3
+  },
+  {
+   "answer": "Bita Paka",
+   "tier": 3
+  },
+  {
+   "answer": "Rabaul",
+   "tier": 3
+  },
+  {
+   "answer": "AN&MEF",
+   "tier": 3
+  },
+  {
+   "answer": "Toma",
+   "tier": 3
+  },
+  {
+   "answer": "Samoa",
+   "tier": 3,
+   "aliases": [
+    "Occupation of German Samoa"
+   ]
+  },
+  {
+   "answer": "Suvla",
+   "tier": 2,
+   "aliases": [
+    "Suvla Bay"
+   ]
+  },
+  {
+   "answer": "Krithia",
+   "tier": 2
+  },
+  {
+   "answer": "Helles",
+   "tier": 2,
+   "aliases": [
+    "Cape Helles"
+   ]
+  },
+  {
+   "answer": "Sari Bair",
+   "tier": 2,
+   "aliases": [
+    "Chunuk Bair"
+   ]
+  },
+  {
+   "answer": "Hill 60 Gallipoli",
+   "tier": 2
+  },
+  {
+   "answer": "Quinn's Post",
+   "tier": 2
+  },
+  {
+   "answer": "Landing at Anzac",
+   "tier": 2
+  },
+  {
+   "answer": "Hill 971",
+   "tier": 2
+  },
+  {
+   "answer": "Western Front",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A front rather than one battle, but the deep accepts it."
+    }
+   ]
+  },
+  {
+   "answer": "Eastern Front",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A front rather than one battle, but the deep accepts it."
+    }
+   ]
+  },
+  {
+   "answer": "Italian Front",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A front rather than one battle, but the deep accepts it."
+    }
+   ]
+  },
+  {
+   "answer": "Home front",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A front rather than one battle, but the deep accepts it."
+    }
+   ]
+  },
+  {
+   "answer": "Trench warfare",
+   "tier": 2,
+   "aliases": [
+    "Trenches"
+   ],
+   "lenient": [
+    {
+     "line": "A front rather than one battle, but the deep accepts it."
+    }
+   ]
+  },
+  {
+   "answer": "No man's land",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A front rather than one battle, but the deep accepts it."
+    }
+   ]
+  },
+  {
+   "answer": "Lagarde",
+   "tier": 3
+  },
+  {
+   "answer": "Mulhouse",
+   "tier": 3,
+   "aliases": [
+    "Mülhausen"
+   ]
+  },
+  {
+   "answer": "Morhange",
+   "tier": 3
+  },
+  {
+   "answer": "Sarrebourg",
+   "tier": 3
+  },
+  {
+   "answer": "Rossignol",
+   "tier": 3
+  },
+  {
+   "answer": "Virton",
+   "tier": 3
+  },
+  {
+   "answer": "Neufchâteau",
+   "tier": 3
+  },
+  {
+   "answer": "Halen",
+   "tier": 3,
+   "aliases": [
+    "Battle of the Silver Helmets"
+   ]
+  },
+  {
+   "answer": "Gumbinnen",
+   "tier": 3
+  },
+  {
+   "answer": "Stallupönen",
+   "tier": 3
+  },
+  {
+   "answer": "Kraśnik",
+   "tier": 3
+  },
+  {
+   "answer": "Komarów",
+   "tier": 3
+  },
+  {
+   "answer": "Rawa Ruska",
+   "tier": 3
+  },
+  {
+   "answer": "Gnila Lipa",
+   "tier": 3
+  },
+  {
+   "answer": "Vistula River",
+   "tier": 3
+  },
+  {
+   "answer": "Bolimów",
+   "tier": 3
+  },
+  {
+   "answer": "Humin",
+   "tier": 3
+  },
+  {
+   "answer": "Carpathian winter war",
+   "tier": 3
+  },
+  {
+   "answer": "Zborov",
+   "tier": 3,
+   "aliases": [
+    "Zborów"
+   ]
+  },
+  {
+   "answer": "Tarnopol",
+   "tier": 3
+  },
+  {
+   "answer": "Riga",
+   "tier": 3
+  },
+  {
+   "answer": "Operation Albion",
+   "tier": 3
+  },
+  {
+   "answer": "Cuxhaven Raid",
+   "tier": 3
+  },
+  {
+   "answer": "Tondern raid",
+   "tier": 3
+  },
+  {
+   "answer": "Raid on Scarborough",
+   "tier": 3,
+   "aliases": [
+    "Scarborough raid"
+   ]
+  },
+  {
+   "answer": "Hartlepool",
+   "tier": 3
+  },
+  {
+   "answer": "Yarmouth",
+   "tier": 3
+  },
+  {
+   "answer": "Lowestoft",
+   "tier": 3
+  },
+  {
+   "answer": "Otranto Straits",
+   "tier": 3
+  },
+  {
+   "answer": "Durazzo",
+   "tier": 3
+  },
+  {
+   "answer": "Imbros",
+   "tier": 3
+  },
+  {
+   "answer": "Rufiji Delta",
+   "tier": 3,
+   "aliases": [
+    "Königsberg"
+   ]
+  },
+  {
+   "answer": "Mahiwa",
+   "tier": 3
+  },
+  {
+   "answer": "Salaita Hill",
+   "tier": 3
+  },
+  {
+   "answer": "Longido",
+   "tier": 3
+  },
+  {
+   "answer": "Jasin",
+   "tier": 3
+  },
+  {
+   "answer": "Shaiba",
+   "tier": 3
+  },
+  {
+   "answer": "Ctesiphon",
+   "tier": 3
+  },
+  {
+   "answer": "Hanna",
+   "tier": 3
+  },
+  {
+   "answer": "Dujaila",
+   "tier": 3
+  },
+  {
+   "answer": "Sannaiyat",
+   "tier": 3
+  },
+  {
+   "answer": "Khan Baghdadi",
+   "tier": 3
+  },
+  {
+   "answer": "Sharqat",
+   "tier": 3
+  },
+  {
+   "answer": "Ramadi",
+   "tier": 3
+  },
+  {
+   "answer": "Tikrit",
+   "tier": 3
+  },
+  {
+   "answer": "Magdhaba",
+   "tier": 3
+  },
+  {
+   "answer": "Rafa",
+   "tier": 3
+  },
+  {
+   "answer": "Huj",
+   "tier": 3
+  },
+  {
+   "answer": "Mughar Ridge",
+   "tier": 3
+  },
+  {
+   "answer": "Tell Asur",
+   "tier": 3
+  },
+  {
+   "answer": "Es Salt",
+   "tier": 3
+  },
+  {
+   "answer": "Amman",
+   "tier": 3
+  },
+  {
+   "answer": "Abu Tellul",
+   "tier": 3
+  },
+  {
+   "answer": "Nazareth",
+   "tier": 3
+  },
+  {
+   "answer": "Tafilah",
+   "tier": 3,
+   "aliases": [
+    "Tafileh"
+   ]
+  },
+  {
+   "answer": "Ma'an",
+   "tier": 3
+  },
+  {
+   "answer": "Wejh",
+   "tier": 3
+  },
+  {
+   "answer": "Medina",
+   "tier": 3,
+   "aliases": [
+    "Siege of Medina"
+   ]
+  },
+  {
+   "answer": "Hejaz Railway",
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Broken Hill",
+   "aliases": [
+    "Broken Hill picnic train",
+    "Picnic train"
+   ],
+   "tier": 6,
+   "lore": "On New Year's Day 1915 two men flying an Ottoman flag fired on a picnic train near Broken Hill, killing four: the only First World War attack on Australian soil."
+  },
+  {
+   "answer": "Lake Tanganyika",
+   "aliases": [
+    "Mimi and Toutou"
+   ],
+   "tier": 6,
+   "lore": "Two British motorboats, named Mimi and Toutou, were hauled 3,000 km overland through Africa in 1915 to win control of Lake Tanganyika from German gunboats."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Battle",
+   "aliases": [
+    "War",
+    "World War I",
+    "World War One",
+    "WWI",
+    "WW1",
+    "Great War",
+    "First World War",
+    "Trench",
+    "Armistice",
+    "Tank",
+    "Anzac",
+    "Digger",
+    "Diggers"
+   ],
+   "reason": "Which battle? The deep wants it by name or place."
+  },
+  {
+   "answer": "Normandy",
+   "aliases": [
+    "D-Day",
+    "Stalingrad",
+    "Dunkirk",
+    "Kokoda",
+    "Tobruk",
+    "El Alamein",
+    "Midway",
+    "Pearl Harbor",
+    "Waterloo",
+    "Hastings",
+    "Iwo Jima",
+    "Long Tan",
+    "Battle of Britain"
+   ],
+   "reason": "A battle of another war."
+  }
+ ],
+ "section": "World"
+}

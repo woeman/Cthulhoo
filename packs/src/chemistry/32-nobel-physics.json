@@ -1,0 +1,2271 @@
+{
+ "id": "chemistry-nobel-physics",
+ "text": "Name a winner of the Nobel Prize in Physics.",
+ "category": "science",
+ "flavor": "They prised open the workings of the universe and were given gold for it. The universe has kept a list.",
+ "rules": "Anyone awarded the Nobel Prize in Physics, from the first in 1901 to the 2026 laureate. A surname is enough unless two winners share it.",
+ "answers": [
+  {
+   "answer": "Marie Curie",
+   "aliases": [
+    "Marie Skłodowska-Curie",
+    "Maria Skłodowska-Curie",
+    "Maria Skłodowska",
+    "Madame Curie",
+    "Mme Curie",
+    "Curie"
+   ],
+   "tier": 1,
+   "lore": "The first woman to win a Nobel Prize, and the only person to win in two different sciences."
+  },
+  {
+   "answer": "Max Planck",
+   "aliases": [
+    "Planck"
+   ],
+   "tier": 1,
+   "lore": "The father of quantum theory. As a student he is said to have been told physics was nearly finished."
+  },
+  {
+   "answer": "Albert Einstein",
+   "aliases": [
+    "Einstein"
+   ],
+   "tier": 1,
+   "lore": "Won not for relativity but for explaining the photoelectric effect."
+  },
+  {
+   "answer": "Niels Bohr",
+   "aliases": [
+    "Bohr"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Werner Heisenberg",
+   "aliases": [
+    "Heisenberg"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Erwin Schrödinger",
+   "aliases": [
+    "Schrödinger",
+    "Schroedinger"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Richard Feynman",
+   "aliases": [
+    "Feynman",
+    "Dick Feynman"
+   ],
+   "tier": 1,
+   "lore": "Also played the bongos, and cracked safes for fun at Los Alamos."
+  },
+  {
+   "answer": "Peter Higgs",
+   "aliases": [
+    "Higgs"
+   ],
+   "tier": 1,
+   "lore": "Predicted his boson in 1964, and waited almost half a century for the prize."
+  },
+  {
+   "answer": "Wilhelm Röntgen",
+   "aliases": [
+    "Röntgen",
+    "Roentgen",
+    "Wilhelm Roentgen",
+    "Wilhelm Conrad Röntgen"
+   ],
+   "tier": 2,
+   "lore": "The very first physics laureate, in 1901, for X-rays. He gave the prize money to his university."
+  },
+  {
+   "answer": "Henri Becquerel",
+   "aliases": [
+    "Becquerel",
+    "Antoine Henri Becquerel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pierre Curie",
+   "tier": 2
+  },
+  {
+   "answer": "J. J. Thomson",
+   "aliases": [
+    "Joseph John Thomson",
+    "Joseph Thomson",
+    "Sir J. J. Thomson",
+    "J. Thomson",
+    "Thomson"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Guglielmo Marconi",
+   "aliases": [
+    "Marconi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Robert Millikan",
+   "aliases": [
+    "Millikan",
+    "Robert A. Millikan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Louis de Broglie",
+   "aliases": [
+    "de Broglie",
+    "Broglie",
+    "Louis-Victor de Broglie",
+    "Prince de Broglie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paul Dirac",
+   "aliases": [
+    "Dirac",
+    "Paul Adrien Maurice Dirac"
+   ],
+   "tier": 2,
+   "lore": "Famously quiet. Colleagues joked about a unit, the dirac: one word an hour."
+  },
+  {
+   "answer": "James Chadwick",
+   "aliases": [
+    "Chadwick",
+    "Sir James Chadwick"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Enrico Fermi",
+   "aliases": [
+    "Fermi"
+   ],
+   "tier": 2,
+   "lore": "Element 100, fermium, is named after him."
+  },
+  {
+   "answer": "Ernest Lawrence",
+   "aliases": [
+    "Lawrence",
+    "Ernest O. Lawrence",
+    "Ernest Orlando Lawrence"
+   ],
+   "tier": 2,
+   "lore": "Inventor of the cyclotron. Element 103, lawrencium, is named after him."
+  },
+  {
+   "answer": "Wolfgang Pauli",
+   "aliases": [
+    "Pauli"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Max Born",
+   "aliases": [
+    "Born"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "John Bardeen",
+   "aliases": [
+    "Bardeen"
+   ],
+   "tier": 2,
+   "lore": "The only person to win the physics prize twice: for the transistor in 1956 and for superconductivity in 1972."
+  },
+  {
+   "answer": "William Shockley",
+   "aliases": [
+    "Shockley"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Murray Gell-Mann",
+   "aliases": [
+    "Gell-Mann"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Steven Weinberg",
+   "aliases": [
+    "Weinberg"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Andre Geim",
+   "aliases": [
+    "Geim",
+    "Andrei Geim",
+    "Sir Andre Geim"
+   ],
+   "tier": 2,
+   "lore": "Once levitated a frog with a magnet. The only person to have won both a Nobel and an Ig Nobel Prize."
+  },
+  {
+   "answer": "Kip Thorne",
+   "aliases": [
+    "Thorne",
+    "Kip S. Thorne"
+   ],
+   "tier": 2,
+   "lore": "Scientific adviser and executive producer on the film Interstellar."
+  },
+  {
+   "answer": "Roger Penrose",
+   "aliases": [
+    "Penrose",
+    "Sir Roger Penrose"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Geoffrey Hinton",
+   "aliases": [
+    "Hinton",
+    "Geoff Hinton"
+   ],
+   "tier": 2,
+   "lore": "A computer scientist often called a godfather of AI, honoured in physics for artificial neural networks."
+  },
+  {
+   "answer": "Hendrik Lorentz",
+   "aliases": [
+    "Lorentz",
+    "Hendrik Antoon Lorentz"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pieter Zeeman",
+   "aliases": [
+    "Zeeman"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lord Rayleigh",
+   "aliases": [
+    "Rayleigh",
+    "John William Strutt",
+    "John Strutt",
+    "Strutt",
+    "Baron Rayleigh"
+   ],
+   "tier": 3,
+   "lore": "Won for discovering argon, and also worked out why the sky is blue."
+  },
+  {
+   "answer": "Albert Michelson",
+   "aliases": [
+    "Michelson",
+    "Albert A. Michelson"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Johannes Diderik van der Waals",
+   "aliases": [
+    "van der Waals",
+    "Johannes van der Waals"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Heike Kamerlingh Onnes",
+   "aliases": [
+    "Kamerlingh Onnes",
+    "Onnes",
+    "Heike Onnes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Max von Laue",
+   "aliases": [
+    "von Laue",
+    "Laue"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "William Henry Bragg",
+   "aliases": [
+    "W. H. Bragg",
+    "Henry Bragg",
+    "Sir William Henry Bragg",
+    "H. Bragg",
+    "William Bragg",
+    "Sir William Bragg",
+    "W. Bragg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lawrence Bragg",
+   "aliases": [
+    "William Lawrence Bragg",
+    "W. L. Bragg",
+    "Sir Lawrence Bragg",
+    "L. Bragg",
+    "Bragg"
+   ],
+   "tier": 3,
+   "lore": "Just 25 when he shared the 1915 prize with his father, and still the youngest physics laureate."
+  },
+  {
+   "answer": "James Franck",
+   "aliases": [
+    "Franck"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gustav Hertz",
+   "aliases": [
+    "Hertz",
+    "Gustav Ludwig Hertz"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Arthur Compton",
+   "aliases": [
+    "Compton",
+    "Arthur Holly Compton"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "C. V. Raman",
+   "aliases": [
+    "Raman",
+    "Chandrasekhara Venkata Raman",
+    "Sir C. V. Raman"
+   ],
+   "tier": 3,
+   "lore": "The first Asian to win a Nobel Prize in science, in 1930."
+  },
+  {
+   "answer": "Victor Hess",
+   "aliases": [
+    "Hess",
+    "Victor Francis Hess"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Carl Anderson",
+   "aliases": [
+    "Carl David Anderson",
+    "Carl D. Anderson",
+    "Anderson"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Otto Stern",
+   "aliases": [
+    "Stern"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Isidor Isaac Rabi",
+   "aliases": [
+    "Rabi",
+    "I. I. Rabi",
+    "Isidor Rabi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hideki Yukawa",
+   "aliases": [
+    "Yukawa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Cockcroft",
+   "aliases": [
+    "Cockcroft",
+    "Sir John Cockcroft"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ernest Walton",
+   "aliases": [
+    "Walton",
+    "Ernest Thomas Sinton Walton"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Felix Bloch",
+   "aliases": [
+    "Bloch"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Walter Brattain",
+   "aliases": [
+    "Brattain",
+    "Walter Houser Brattain"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chen Ning Yang",
+   "aliases": [
+    "Yang",
+    "C. N. Yang",
+    "Yang Chen-Ning",
+    "Frank Yang"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tsung-Dao Lee",
+   "aliases": [
+    "T. D. Lee",
+    "Lee Tsung-Dao",
+    "Li Zhengdao",
+    "Li Tsung-Dao",
+    "Lee"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pavel Cherenkov",
+   "aliases": [
+    "Cherenkov",
+    "Čerenkov",
+    "Pavel Čerenkov"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Emilio Segrè",
+   "aliases": [
+    "Segrè"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lev Landau",
+   "aliases": [
+    "Landau"
+   ],
+   "tier": 3,
+   "lore": "Badly hurt in a car crash in 1962, he was handed the prize that year in a Moscow hospital."
+  },
+  {
+   "answer": "Eugene Wigner",
+   "aliases": [
+    "Wigner"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Maria Goeppert Mayer",
+   "aliases": [
+    "Goeppert Mayer",
+    "Maria Mayer",
+    "Mayer",
+    "Maria Goeppert",
+    "Goeppert"
+   ],
+   "tier": 3,
+   "lore": "The second woman to win the physics prize, in 1963, for the shell model of the atomic nucleus."
+  },
+  {
+   "answer": "Charles Townes",
+   "aliases": [
+    "Townes",
+    "Charles H. Townes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Julian Schwinger",
+   "aliases": [
+    "Schwinger"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hans Bethe",
+   "aliases": [
+    "Bethe",
+    "Hans Albrecht Bethe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Luis Alvarez",
+   "aliases": [
+    "Alvarez",
+    "Luis W. Alvarez",
+    "Luis Walter Alvarez"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dennis Gabor",
+   "aliases": [
+    "Gabor",
+    "Gábor Dénes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brian Josephson",
+   "aliases": [
+    "Josephson",
+    "Brian D. Josephson"
+   ],
+   "tier": 3,
+   "lore": "Won for an idea he had as a 22-year-old student."
+  },
+  {
+   "answer": "Aage Bohr",
+   "aliases": [
+    "Aage Niels Bohr"
+   ],
+   "tier": 3,
+   "lore": "Son of Niels Bohr. Father and son both won the physics prize."
+  },
+  {
+   "answer": "Philip Anderson",
+   "aliases": [
+    "Philip W. Anderson",
+    "Phil Anderson"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pyotr Kapitsa",
+   "aliases": [
+    "Kapitsa",
+    "Kapitza",
+    "Peter Kapitza",
+    "Pyotr Kapitza"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Arno Penzias",
+   "aliases": [
+    "Penzias",
+    "Arno Allan Penzias"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Robert Woodrow Wilson",
+   "aliases": [
+    "Robert Wilson",
+    "Robert W. Wilson",
+    "Wilson"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sheldon Glashow",
+   "aliases": [
+    "Glashow"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Abdus Salam",
+   "aliases": [
+    "Salam",
+    "Mohammad Abdus Salam"
+   ],
+   "tier": 3,
+   "lore": "Pakistan's first Nobel laureate, in 1979."
+  },
+  {
+   "answer": "Subrahmanyan Chandrasekhar",
+   "aliases": [
+    "Chandrasekhar",
+    "Chandra"
+   ],
+   "tier": 3,
+   "lore": "The nephew of C. V. Raman, the 1930 laureate."
+  },
+  {
+   "answer": "Steven Chu",
+   "aliases": [
+    "Chu"
+   ],
+   "tier": 3,
+   "lore": "Later served as the United States Secretary of Energy."
+  },
+  {
+   "answer": "Jack Kilby",
+   "aliases": [
+    "Kilby",
+    "Jack S. Kilby"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Frank Wilczek",
+   "aliases": [
+    "Wilczek"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Charles Kao",
+   "aliases": [
+    "Kao",
+    "Charles K. Kao",
+    "Charles Kuen Kao"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Konstantin Novoselov",
+   "aliases": [
+    "Novoselov",
+    "Kostya Novoselov",
+    "Sir Konstantin Novoselov"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saul Perlmutter",
+   "aliases": [
+    "Perlmutter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "François Englert",
+   "aliases": [
+    "Englert"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shuji Nakamura",
+   "aliases": [
+    "Nakamura"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rainer Weiss",
+   "aliases": [
+    "Weiss"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Donna Strickland",
+   "aliases": [
+    "Strickland"
+   ],
+   "tier": 3,
+   "lore": "In 2018 she became only the third woman to win the physics prize, 55 years after the second."
+  },
+  {
+   "answer": "Jim Peebles",
+   "aliases": [
+    "Peebles",
+    "James Peebles",
+    "P. J. E. Peebles",
+    "Phillip James Edwin Peebles"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Michel Mayor",
+   "aliases": [
+    "Mayor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Didier Queloz",
+   "aliases": [
+    "Queloz"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Andrea Ghez",
+   "aliases": [
+    "Ghez",
+    "Andrea M. Ghez"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Giorgio Parisi",
+   "aliases": [
+    "Parisi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alain Aspect",
+   "aliases": [
+    "Aspect"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anton Zeilinger",
+   "aliases": [
+    "Zeilinger"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anne L'Huillier",
+   "aliases": [
+    "L'Huillier",
+    "Huillier"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Hopfield",
+   "aliases": [
+    "Hopfield",
+    "John J. Hopfield"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Philipp Lenard",
+   "aliases": [
+    "Lenard",
+    "Philipp von Lenard"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ferdinand Braun",
+   "aliases": [
+    "Braun",
+    "Karl Ferdinand Braun",
+    "Karl Braun"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Wilhelm Wien",
+   "aliases": [
+    "Wien"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Johannes Stark",
+   "aliases": [
+    "Stark"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jean Perrin",
+   "aliases": [
+    "Perrin",
+    "Jean Baptiste Perrin"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "C. T. R. Wilson",
+   "aliases": [
+    "Charles Thomson Rees Wilson",
+    "Charles Wilson"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Clinton Davisson",
+   "aliases": [
+    "Davisson",
+    "Clinton Joseph Davisson"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "George Paget Thomson",
+   "aliases": [
+    "G. P. Thomson",
+    "George Thomson",
+    "Sir George Thomson",
+    "G. Thomson",
+    "P. Thomson"
+   ],
+   "tier": 4,
+   "lore": "His father showed that the electron is a particle. He showed that it is also a wave."
+  },
+  {
+   "answer": "Patrick Blackett",
+   "aliases": [
+    "Blackett",
+    "Patrick M. S. Blackett",
+    "Lord Blackett"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Edward Purcell",
+   "aliases": [
+    "Purcell",
+    "Edward Mills Purcell"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Willis Lamb",
+   "aliases": [
+    "Lamb",
+    "Willis E. Lamb"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Igor Tamm",
+   "aliases": [
+    "Tamm"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Donald Glaser",
+   "aliases": [
+    "Glaser",
+    "Donald A. Glaser"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Robert Hofstadter",
+   "aliases": [
+    "Hofstadter"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rudolf Mössbauer",
+   "aliases": [
+    "Mössbauer",
+    "Moessbauer"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Leon Cooper",
+   "aliases": [
+    "Cooper",
+    "Leon N. Cooper"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Robert Schrieffer",
+   "aliases": [
+    "Schrieffer",
+    "J. Robert Schrieffer",
+    "John Robert Schrieffer",
+    "Bob Schrieffer"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Leo Esaki",
+   "aliases": [
+    "Esaki",
+    "Reona Esaki"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ivar Giaever",
+   "aliases": [
+    "Giaever"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Martin Ryle",
+   "aliases": [
+    "Ryle",
+    "Sir Martin Ryle"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Antony Hewish",
+   "aliases": [
+    "Hewish",
+    "Anthony Hewish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Burton Richter",
+   "aliases": [
+    "Richter"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Samuel Ting",
+   "aliases": [
+    "Ting",
+    "Samuel C. C. Ting",
+    "Sam Ting"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nevill Mott",
+   "aliases": [
+    "Mott",
+    "Sir Nevill Mott",
+    "Neville Mott"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kenneth G. Wilson",
+   "aliases": [
+    "Kenneth Wilson",
+    "Ken Wilson"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "William Fowler",
+   "aliases": [
+    "Fowler",
+    "William Alfred Fowler",
+    "Willy Fowler"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Carlo Rubbia",
+   "aliases": [
+    "Rubbia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Simon van der Meer",
+   "aliases": [
+    "van der Meer"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Klaus von Klitzing",
+   "aliases": [
+    "von Klitzing",
+    "Klitzing"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ernst Ruska",
+   "aliases": [
+    "Ruska"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gerd Binnig",
+   "aliases": [
+    "Binnig"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Leon Lederman",
+   "aliases": [
+    "Lederman",
+    "Leon M. Lederman"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Norman Ramsey",
+   "aliases": [
+    "Ramsey",
+    "Norman F. Ramsey"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pierre-Gilles de Gennes",
+   "aliases": [
+    "de Gennes",
+    "Gennes"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Georges Charpak",
+   "aliases": [
+    "Charpak"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Russell Hulse",
+   "aliases": [
+    "Hulse",
+    "Russell A. Hulse"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Joseph Taylor",
+   "aliases": [
+    "Joseph H. Taylor",
+    "Joseph Taylor Jr.",
+    "Joe Taylor",
+    "Taylor"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Martin Perl",
+   "aliases": [
+    "Perl",
+    "Martin L. Perl"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Frederick Reines",
+   "aliases": [
+    "Reines",
+    "Fred Reines"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Claude Cohen-Tannoudji",
+   "aliases": [
+    "Cohen-Tannoudji",
+    "Tannoudji"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "William Phillips",
+   "aliases": [
+    "Phillips",
+    "William D. Phillips",
+    "Bill Phillips"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Robert Laughlin",
+   "aliases": [
+    "Laughlin",
+    "Robert B. Laughlin"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gerard 't Hooft",
+   "aliases": [
+    "'t Hooft",
+    "Hooft",
+    "Gerardus 't Hooft"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Martinus Veltman",
+   "aliases": [
+    "Veltman",
+    "Martinus J. G. Veltman",
+    "Tini Veltman"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Zhores Alferov",
+   "aliases": [
+    "Alferov",
+    "Zhores I. Alferov"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Eric Cornell",
+   "aliases": [
+    "Cornell",
+    "Eric A. Cornell"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Wolfgang Ketterle",
+   "aliases": [
+    "Ketterle"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Carl Wieman",
+   "aliases": [
+    "Wieman",
+    "Carl E. Wieman"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Raymond Davis Jr.",
+   "aliases": [
+    "Raymond Davis",
+    "Ray Davis",
+    "Davis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Masatoshi Koshiba",
+   "aliases": [
+    "Koshiba"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Riccardo Giacconi",
+   "aliases": [
+    "Giacconi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Alexei Abrikosov",
+   "aliases": [
+    "Abrikosov",
+    "Alexei A. Abrikosov",
+    "Aleksei Abrikosov"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Vitaly Ginzburg",
+   "aliases": [
+    "Ginzburg",
+    "Vitaly L. Ginzburg",
+    "Vitaly Ginsburg"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Anthony Leggett",
+   "aliases": [
+    "Leggett",
+    "Sir Anthony Leggett",
+    "Tony Leggett"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "David Gross",
+   "aliases": [
+    "Gross",
+    "David J. Gross"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "David Politzer",
+   "aliases": [
+    "Politzer",
+    "H. David Politzer"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Roy Glauber",
+   "aliases": [
+    "Glauber",
+    "Roy J. Glauber"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Theodor Hänsch",
+   "aliases": [
+    "Hänsch",
+    "Haensch",
+    "Theodor W. Hänsch"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "John Mather",
+   "aliases": [
+    "Mather",
+    "John C. Mather"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "George Smoot",
+   "aliases": [
+    "Smoot",
+    "George F. Smoot"
+   ],
+   "tier": 4,
+   "lore": "In 2009 he also won a million dollars on the TV quiz Are You Smarter Than a 5th Grader?"
+  },
+  {
+   "answer": "Albert Fert",
+   "aliases": [
+    "Fert"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Peter Grünberg",
+   "aliases": [
+    "Grünberg",
+    "Gruenberg"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Yoichiro Nambu",
+   "aliases": [
+    "Nambu"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Makoto Kobayashi",
+   "aliases": [
+    "Kobayashi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Toshihide Maskawa",
+   "aliases": [
+    "Maskawa"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Willard Boyle",
+   "aliases": [
+    "Boyle",
+    "Willard S. Boyle"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Brian Schmidt",
+   "aliases": [
+    "Schmidt",
+    "Brian P. Schmidt"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Adam Riess",
+   "aliases": [
+    "Riess",
+    "Adam G. Riess"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Serge Haroche",
+   "aliases": [
+    "Haroche"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "David Wineland",
+   "aliases": [
+    "Wineland",
+    "David J. Wineland"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Isamu Akasaki",
+   "aliases": [
+    "Akasaki"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hiroshi Amano",
+   "aliases": [
+    "Amano"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Takaaki Kajita",
+   "aliases": [
+    "Kajita"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Arthur McDonald",
+   "aliases": [
+    "McDonald",
+    "Arthur B. McDonald",
+    "Art McDonald"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "David Thouless",
+   "aliases": [
+    "Thouless",
+    "David J. Thouless"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Duncan Haldane",
+   "aliases": [
+    "Haldane",
+    "F. Duncan M. Haldane"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Michael Kosterlitz",
+   "aliases": [
+    "Kosterlitz",
+    "J. Michael Kosterlitz"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Barry Barish",
+   "aliases": [
+    "Barish",
+    "Barry C. Barish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Arthur Ashkin",
+   "aliases": [
+    "Ashkin"
+   ],
+   "tier": 4,
+   "lore": "Aged 96 when he won in 2018, for optical tweezers: the oldest physics laureate."
+  },
+  {
+   "answer": "Gérard Mourou",
+   "aliases": [
+    "Mourou"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Reinhard Genzel",
+   "aliases": [
+    "Genzel"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Syukuro Manabe",
+   "aliases": [
+    "Manabe",
+    "Suki Manabe"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Klaus Hasselmann",
+   "aliases": [
+    "Hasselmann"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "John Clauser",
+   "aliases": [
+    "Clauser",
+    "John F. Clauser"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pierre Agostini",
+   "aliases": [
+    "Agostini"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ferenc Krausz",
+   "aliases": [
+    "Krausz"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "John Clarke",
+   "aliases": [
+    "Clarke"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Michel Devoret",
+   "aliases": [
+    "Devoret",
+    "Michel H. Devoret"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "John Martinis",
+   "aliases": [
+    "Martinis",
+    "John M. Martinis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Francis Halzen",
+   "aliases": [
+    "Halzen"
+   ],
+   "tier": 4,
+   "lore": "Won alone in 2026 for IceCube, a neutrino detector built into a cubic kilometre of Antarctic ice."
+  },
+  {
+   "answer": "Gabriel Lippmann",
+   "aliases": [
+    "Lippmann",
+    "Lippman"
+   ],
+   "tier": 5,
+   "lore": "Won in 1908 for a way of taking colour photographs using the interference of light."
+  },
+  {
+   "answer": "Charles Barkla",
+   "aliases": [
+    "Barkla",
+    "Charles Glover Barkla"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Manne Siegbahn",
+   "aliases": [
+    "Karl Manne Georg Siegbahn",
+    "Siegbahn"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Owen Richardson",
+   "aliases": [
+    "Owen Willans Richardson",
+    "Richardson"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Percy Bridgman",
+   "aliases": [
+    "Bridgman",
+    "Percy Williams Bridgman"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Edward Appleton",
+   "aliases": [
+    "Appleton",
+    "Sir Edward Appleton",
+    "Edward Victor Appleton"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cecil Powell",
+   "aliases": [
+    "Powell",
+    "Cecil Frank Powell",
+    "C. F. Powell"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Frits Zernike",
+   "aliases": [
+    "Zernike"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Walther Bothe",
+   "aliases": [
+    "Bothe",
+    "Walter Bothe"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Polykarp Kusch",
+   "aliases": [
+    "Kusch"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ilya Frank",
+   "aliases": [
+    "Frank",
+    "Ilya Mikhailovich Frank"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Owen Chamberlain",
+   "aliases": [
+    "Chamberlain"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "J. Hans D. Jensen",
+   "aliases": [
+    "Jensen",
+    "Hans Jensen",
+    "Johannes Hans Daniel Jensen"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nikolay Basov",
+   "aliases": [
+    "Basov",
+    "Nikolai Basov",
+    "Nicolay Basov"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Alexander Prokhorov",
+   "aliases": [
+    "Prokhorov",
+    "Aleksandr Prokhorov"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sin-Itiro Tomonaga",
+   "aliases": [
+    "Tomonaga",
+    "Shin'ichirō Tomonaga"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Alfred Kastler",
+   "aliases": [
+    "Kastler"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hannes Alfvén",
+   "aliases": [
+    "Alfvén"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Louis Néel",
+   "aliases": [
+    "Néel"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ben Mottelson",
+   "aliases": [
+    "Mottelson",
+    "Ben Roy Mottelson"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "James Rainwater",
+   "aliases": [
+    "Rainwater",
+    "Leo James Rainwater"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "John Hasbrouck van Vleck",
+   "aliases": [
+    "van Vleck",
+    "John van Vleck"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "James Cronin",
+   "aliases": [
+    "Cronin",
+    "James Watson Cronin"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Val Fitch",
+   "aliases": [
+    "Fitch",
+    "Val Logsdon Fitch"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nicolaas Bloembergen",
+   "aliases": [
+    "Bloembergen"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Arthur Schawlow",
+   "aliases": [
+    "Schawlow",
+    "Arthur L. Schawlow",
+    "Arthur Leonard Schawlow"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kai Siegbahn",
+   "aliases": [
+    "Kai M. Siegbahn"
+   ],
+   "tier": 5,
+   "lore": "Son of Manne Siegbahn, the 1924 laureate."
+  },
+  {
+   "answer": "Heinrich Rohrer",
+   "aliases": [
+    "Rohrer"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Georg Bednorz",
+   "aliases": [
+    "Bednorz",
+    "J. Georg Bednorz",
+    "Johannes Georg Bednorz"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Alex Müller",
+   "aliases": [
+    "K. Alex Müller",
+    "Karl Alexander Müller",
+    "Müller",
+    "Mueller"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Melvin Schwartz",
+   "aliases": [
+    "Schwartz"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jack Steinberger",
+   "aliases": [
+    "Steinberger"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hans Dehmelt",
+   "aliases": [
+    "Dehmelt",
+    "Hans G. Dehmelt"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wolfgang Paul",
+   "aliases": [
+    "Paul"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jerome Friedman",
+   "aliases": [
+    "Friedman",
+    "Jerome I. Friedman"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Henry Kendall",
+   "aliases": [
+    "Kendall",
+    "Henry W. Kendall"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Richard E. Taylor",
+   "aliases": [
+    "Richard Taylor"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bertram Brockhouse",
+   "aliases": [
+    "Brockhouse"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Clifford Shull",
+   "aliases": [
+    "Shull",
+    "Clifford G. Shull"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "David Lee",
+   "aliases": [
+    "David M. Lee"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Douglas Osheroff",
+   "aliases": [
+    "Osheroff",
+    "Doug Osheroff"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Robert C. Richardson",
+   "aliases": [
+    "Robert Richardson"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Horst Störmer",
+   "aliases": [
+    "Störmer",
+    "Stoermer"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Daniel Tsui",
+   "aliases": [
+    "Tsui",
+    "Daniel C. Tsui",
+    "Dan Tsui"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Herbert Kroemer",
+   "aliases": [
+    "Kroemer",
+    "Krömer"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "John L. Hall",
+   "aliases": [
+    "John Hall",
+    "Hall",
+    "Jan Hall"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "George E. Smith",
+   "aliases": [
+    "George Smith",
+    "Smith"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gustaf Dalén",
+   "aliases": [
+    "Dalén",
+    "Nils Gustaf Dalén",
+    "Gustav Dalén"
+   ],
+   "tier": 6,
+   "lore": "Won in 1912 for automatic valves that let lighthouses run unattended. An accident that year left him blind."
+  },
+  {
+   "answer": "Charles Édouard Guillaume",
+   "aliases": [
+    "Guillaume",
+    "Charles Guillaume"
+   ],
+   "tier": 6,
+   "lore": "Won in 1920 for Invar, a nickel steel that barely grows or shrinks with heat. It made clocks and rulers truer."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Albert",
+   "aliases": [
+    "Marie",
+    "Pierre",
+    "Niels",
+    "Max",
+    "Werner",
+    "Erwin",
+    "Enrico",
+    "Richard",
+    "Peter",
+    "Wolfgang",
+    "Andrea",
+    "Donna",
+    "Kip",
+    "Geoffrey",
+    "Murray",
+    "Steven",
+    "David",
+    "John",
+    "James",
+    "Robert",
+    "Charles",
+    "Arthur",
+    "William",
+    "Ernest",
+    "Carl",
+    "Francis",
+    "Anne",
+    "Michel",
+    "Gerard",
+    "Leon"
+   ],
+   "reason": "First names won't do here. The deep wants a surname."
+  },
+  {
+   "answer": "Stephen Hawking",
+   "aliases": [
+    "Hawking"
+   ],
+   "reason": "Never won. The radiation he predicted from black holes has never been seen."
+  },
+  {
+   "answer": "Robert Oppenheimer",
+   "aliases": [
+    "J. Robert Oppenheimer",
+    "Oppenheimer"
+   ],
+   "reason": "Nominated three times, never awarded."
+  },
+  {
+   "answer": "Nikola Tesla",
+   "aliases": [
+    "Tesla"
+   ],
+   "reason": "Never won, despite rumours in 1915 that he would share the prize with Edison."
+  },
+  {
+   "answer": "Thomas Edison",
+   "aliases": [
+    "Edison"
+   ],
+   "reason": "A great inventor, never a laureate."
+  },
+  {
+   "answer": "Isaac Newton",
+   "aliases": [
+    "Newton"
+   ],
+   "reason": "Dead for nearly two centuries when the first prize was given."
+  },
+  {
+   "answer": "Galileo",
+   "aliases": [
+    "Galileo Galilei",
+    "Copernicus",
+    "Nicolaus Copernicus",
+    "Johannes Kepler",
+    "Kepler",
+    "Archimedes",
+    "Aristotle",
+    "Robert Hooke",
+    "Christiaan Huygens",
+    "Blaise Pascal",
+    "Benjamin Franklin"
+   ],
+   "reason": "Centuries too early for a Nobel."
+  },
+  {
+   "answer": "James Clerk Maxwell",
+   "aliases": [
+    "Maxwell",
+    "Clerk Maxwell"
+   ],
+   "reason": "Died in 1879, 22 years before the first prize."
+  },
+  {
+   "answer": "Michael Faraday",
+   "aliases": [
+    "Faraday"
+   ],
+   "reason": "Died in 1867, long before the first prize."
+  },
+  {
+   "answer": "Heinrich Hertz",
+   "reason": "Died in 1894, before the prizes began. A nephew of his did win."
+  },
+  {
+   "answer": "Ludwig Boltzmann",
+   "aliases": [
+    "Boltzmann"
+   ],
+   "reason": "Died in 1906 without a prize."
+  },
+  {
+   "answer": "Christian Doppler",
+   "aliases": [
+    "Doppler"
+   ],
+   "reason": "Died in 1853, long before the prizes began."
+  },
+  {
+   "answer": "Robert Boyle",
+   "reason": "Died in 1691, two centuries too early. A namesake did win, in 2009."
+  },
+  {
+   "answer": "Lise Meitner",
+   "aliases": [
+    "Meitner"
+   ],
+   "reason": "Famously overlooked. Otto Hahn won the chemistry prize for the fission she helped explain."
+  },
+  {
+   "answer": "Otto Hahn",
+   "aliases": [
+    "Hahn"
+   ],
+   "reason": "Won the chemistry prize, not physics."
+  },
+  {
+   "answer": "Ernest Rutherford",
+   "aliases": [
+    "Rutherford",
+    "Lord Rutherford"
+   ],
+   "reason": "Won the chemistry prize, in 1908, much to his amusement."
+  },
+  {
+   "answer": "Peter Debye",
+   "aliases": [
+    "Debye"
+   ],
+   "reason": "A physicist, but his prize was for chemistry, in 1936."
+  },
+  {
+   "answer": "Irène Joliot-Curie",
+   "aliases": [
+    "Joliot-Curie",
+    "Frédéric Joliot-Curie",
+    "Frédéric Joliot"
+   ],
+   "reason": "The Joliot-Curies won the chemistry prize, in 1935."
+  },
+  {
+   "answer": "Linus Pauling",
+   "aliases": [
+    "Pauling"
+   ],
+   "reason": "Won for chemistry and for peace, never for physics."
+  },
+  {
+   "answer": "Alfred Nobel",
+   "aliases": [
+    "Nobel"
+   ],
+   "reason": "He founded the prizes. He never won one."
+  },
+  {
+   "answer": "Arnold Sommerfeld",
+   "aliases": [
+    "Sommerfeld"
+   ],
+   "reason": "Nominated a record 84 times, and never awarded."
+  },
+  {
+   "answer": "Edwin Hubble",
+   "aliases": [
+    "Hubble"
+   ],
+   "reason": "Never won, though he lobbied for astronomers to be eligible."
+  },
+  {
+   "answer": "Jocelyn Bell Burnell",
+   "aliases": [
+    "Bell Burnell",
+    "Jocelyn Bell"
+   ],
+   "reason": "Discovered pulsars as a student, but the 1974 prize went to two senior colleagues."
+  },
+  {
+   "answer": "Chien-Shiung Wu",
+   "aliases": [
+    "Madame Wu",
+    "C. S. Wu",
+    "Wu"
+   ],
+   "reason": "Her experiment proved the idea that won the 1957 prize, but she was left out."
+  },
+  {
+   "answer": "Vera Rubin",
+   "reason": "Found the first strong evidence for dark matter, but was never awarded."
+  },
+  {
+   "answer": "Satyendra Nath Bose",
+   "aliases": [
+    "S. N. Bose",
+    "Satyendra Bose"
+   ],
+   "reason": "Never won, though every boson is named after him."
+  },
+  {
+   "answer": "Fred Hoyle",
+   "aliases": [
+    "Hoyle"
+   ],
+   "reason": "Famously left out of the 1983 prize, for work he had shared in."
+  },
+  {
+   "answer": "Edward Teller",
+   "reason": "Father of the hydrogen bomb, never a laureate."
+  },
+  {
+   "answer": "Alan Turing",
+   "aliases": [
+    "Turing"
+   ],
+   "reason": "A mathematician and codebreaker, never a Nobel laureate."
+  },
+  {
+   "answer": "Wernher von Braun",
+   "aliases": [
+    "von Braun"
+   ],
+   "reason": "A rocket engineer, never a laureate."
+  },
+  {
+   "answer": "Carl Sagan",
+   "aliases": [
+    "Sagan",
+    "Brian Cox",
+    "Neil deGrasse Tyson",
+    "Michio Kaku",
+    "Bill Nye"
+   ],
+   "reason": "A famous science communicator, never a Nobel laureate."
+  },
+  {
+   "answer": "Sheldon Cooper",
+   "reason": "Fictional, though his writers did let him win one in the final episode."
+  },
+  {
+   "answer": "Lord Kelvin",
+   "aliases": [
+    "Kelvin",
+    "William Thomson",
+    "Baron Kelvin"
+   ],
+   "reason": "Never won, though he lived to see the first prizes. He died in 1907."
+  },
+  {
+   "answer": "Andrei Sakharov",
+   "aliases": [
+    "Sakharov"
+   ],
+   "reason": "A physicist, but his Nobel was the 1975 Peace Prize."
+  },
+  {
+   "answer": "Joseph Rotblat",
+   "aliases": [
+    "Rotblat"
+   ],
+   "reason": "A physicist, but his Nobel was the 1995 Peace Prize."
+  },
+  {
+   "answer": "Jagadish Chandra Bose",
+   "aliases": [
+    "J. C. Bose",
+    "Jagadish Bose"
+   ],
+   "reason": "A pioneer of radio waves, never a Nobel laureate."
+  },
+  {
+   "answer": "Homi Bhabha",
+   "aliases": [
+    "Bhabha",
+    "Homi J. Bhabha"
+   ],
+   "reason": "The father of India's nuclear programme, never a Nobel laureate."
+  },
+  {
+   "answer": "Meghnad Saha",
+   "reason": "His ionisation equation transformed astrophysics, but he never won a Nobel."
+  },
+  {
+   "answer": "Hans Geiger",
+   "aliases": [
+    "Geiger"
+   ],
+   "reason": "His counter made his name, but he never won a Nobel."
+  },
+  {
+   "answer": "Henri Poincaré",
+   "aliases": [
+    "Poincaré"
+   ],
+   "reason": "Nominated again and again, but he died in 1912 without a prize."
+  },
+  {
+   "answer": "Ernst Mach",
+   "aliases": [
+    "Mach"
+   ],
+   "reason": "Never won. He died in 1916, and lives on in the Mach number."
+  },
+  {
+   "answer": "George Gamow",
+   "aliases": [
+    "Gamow"
+   ],
+   "reason": "A pioneer of the Big Bang theory, never a laureate."
+  },
+  {
+   "answer": "Emmy Noether",
+   "aliases": [
+    "Noether"
+   ],
+   "reason": "A mathematician whose theorem underpins modern physics, never a laureate."
+  },
+  {
+   "answer": "Freeman Dyson",
+   "aliases": [
+    "Dyson"
+   ],
+   "reason": "Famously never won, though he helped build the theory honoured in 1965."
+  },
+  {
+   "answer": "Edward Witten",
+   "aliases": [
+    "Witten"
+   ],
+   "reason": "Won the Fields Medal, the mathematicians' prize, but never a Nobel."
+  },
+  {
+   "answer": "Leo Szilard",
+   "aliases": [
+    "Szilard"
+   ],
+   "reason": "Conceived the nuclear chain reaction, but never won a Nobel."
+  },
+  {
+   "answer": "Edward Morley",
+   "aliases": [
+    "Morley"
+   ],
+   "reason": "His partner in the famous 1887 light experiment won alone, in 1907."
+  },
+  {
+   "answer": "Hermann von Helmholtz",
+   "aliases": [
+    "Helmholtz",
+    "Gustav Kirchhoff",
+    "Kirchhoff",
+    "James Joule",
+    "Joule",
+    "Georg Ohm",
+    "Ohm",
+    "André-Marie Ampère",
+    "Ampère",
+    "Alessandro Volta",
+    "Volta",
+    "Carl Friedrich Gauss",
+    "Gauss",
+    "Pierre-Simon Laplace",
+    "Laplace",
+    "Leonhard Euler"
+   ],
+   "reason": "Died before the first prize was given, in 1901."
+  },
+  {
+   "answer": "Ettore Majorana",
+   "aliases": [
+    "Majorana"
+   ],
+   "reason": "Vanished without trace in 1938, never a laureate."
+  }
+ ],
+ "section": "History of chemistry"
+}

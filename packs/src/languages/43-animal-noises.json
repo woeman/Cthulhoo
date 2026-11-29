@@ -1,0 +1,1122 @@
+{
+ "id": "languages-animal-noises",
+ "text": "Name a noise an animal makes.",
+ "category": "nature",
+ "flavor": "Every night sound has an owner. Most of them. The deep keeps a list of the ones that don't.",
+ "rules": "Any word for the sound an animal makes, said the way a child would say it or the grown-up way, in English or as another language hears it.",
+ "answers": [
+  {
+   "answer": "Woof",
+   "aliases": [
+    "Woof woof",
+    "Bark",
+    "Barking",
+    "Barks",
+    "Bow wow",
+    "Ruff",
+    "Arf",
+    "Wuff",
+    "Woofs",
+    "Yap",
+    "Yapping",
+    "Yip",
+    "Borf",
+    "Bork",
+    "Woofing"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Meow",
+   "aliases": [
+    "Miaow",
+    "Miaou",
+    "Meows",
+    "Mew",
+    "Miao",
+    "Meow meow",
+    "Mew mew",
+    "Meowing",
+    "Mrow",
+    "Miau",
+    "Nyan",
+    "Meaow",
+    "Meouw"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Moo",
+   "aliases": [
+    "Moos",
+    "Mooo",
+    "Moo moo",
+    "Mooing",
+    "Low",
+    "Lowing",
+    "Mou"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Quack",
+   "aliases": [
+    "Quacks",
+    "Quack quack",
+    "Quacking",
+    "Quak",
+    "Kwak",
+    "Quck"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Oink",
+   "aliases": [
+    "Oinks",
+    "Oink oink",
+    "Oinking",
+    "Grunt",
+    "Grunts",
+    "Grunting",
+    "Snort",
+    "Snorting",
+    "Squeal",
+    "Squealing"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Roar",
+   "aliases": [
+    "Roars",
+    "Roaring",
+    "Raa",
+    "Rawr",
+    "Roarr",
+    "Raaa",
+    "Rar"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Baa",
+   "aliases": [
+    "Baaa",
+    "Bleat",
+    "Bleating",
+    "Baa baa",
+    "Baah",
+    "Bah",
+    "Baaing",
+    "Maa",
+    "Meh",
+    "Mehh",
+    "Bleats"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Neigh",
+   "aliases": [
+    "Neighs",
+    "Whinny",
+    "Whinnying",
+    "Neighing",
+    "Nay",
+    "Whicker",
+    "Nicker",
+    "Snicker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hiss",
+   "aliases": [
+    "Hisses",
+    "Hissing",
+    "Sss",
+    "Ssss",
+    "Hisss"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cluck",
+   "aliases": [
+    "Clucks",
+    "Clucking",
+    "Cluck cluck",
+    "Bok",
+    "Bok bok",
+    "Bawk",
+    "Buk buk",
+    "Bock",
+    "Cackle",
+    "Cackling"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cock-a-doodle-doo",
+   "aliases": [
+    "Crow",
+    "Crowing",
+    "Cocorico",
+    "Kikeriki",
+    "Cock-a-doodle-do"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tweet",
+   "aliases": [
+    "Tweets",
+    "Tweet tweet",
+    "Chirp",
+    "Chirps",
+    "Chirping",
+    "Cheep",
+    "Cheep cheep",
+    "Twitter",
+    "Twittering",
+    "Tweeting",
+    "Chirrup",
+    "Peep",
+    "Chirp chirp",
+    "Pip",
+    "Tweeting sound"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Howl",
+   "aliases": [
+    "Howls",
+    "Howling",
+    "Awoo",
+    "Aroo",
+    "Awooo",
+    "Ow ow owoo",
+    "Bay",
+    "Baying"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Growl",
+   "aliases": [
+    "Growls",
+    "Growling",
+    "Grr",
+    "Grrr",
+    "Snarl",
+    "Snarling",
+    "Gnarl",
+    "Grrrr"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Buzz",
+   "aliases": [
+    "Buzzes",
+    "Buzzing",
+    "Bzz",
+    "Bzzz",
+    "Buzz buzz",
+    "Zzz",
+    "Hum",
+    "Humming",
+    "Drone",
+    "Bzzzz"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ribbit",
+   "aliases": [
+    "Ribbet",
+    "Croak",
+    "Croaks",
+    "Croaking",
+    "Ribbit ribbit",
+    "Ribit",
+    "Rabbit rabbit",
+    "Crok",
+    "Brekekekex"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Squeak",
+   "aliases": [
+    "Squeaks",
+    "Squeaking",
+    "Squeak squeak",
+    "Eek",
+    "Pip squeak"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hoot",
+   "aliases": [
+    "Hoots",
+    "Hooting",
+    "Twit twoo",
+    "Tu-whit tu-whoo",
+    "Hoo",
+    "Hoo hoo",
+    "Whoo",
+    "Who",
+    "Hoot hoot",
+    "Too-wit too-woo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Purr",
+   "aliases": [
+    "Purrs",
+    "Purring",
+    "Prr",
+    "Purrr"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hee-haw",
+   "aliases": [
+    "Bray",
+    "Braying",
+    "Eeyore",
+    "Ee-aw",
+    "Eeyaw",
+    "Hee-hawing",
+    "Ee-ore"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gobble",
+   "aliases": [
+    "Gobbles",
+    "Gobble gobble",
+    "Gobbling"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Honk",
+   "aliases": [
+    "Honks",
+    "Honking",
+    "Honk honk"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Caw",
+   "aliases": [
+    "Caws",
+    "Cawing",
+    "Caw caw",
+    "Kaa",
+    "Kraa",
+    "Kaw"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Trumpet",
+   "aliases": [
+    "Trumpets",
+    "Trumpeting",
+    "Toot",
+    "Pawoo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Squawk",
+   "aliases": [
+    "Squawks",
+    "Squawking",
+    "Screech",
+    "Screeching",
+    "Shriek",
+    "Scream",
+    "Screaming"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coo",
+   "aliases": [
+    "Coos",
+    "Cooing",
+    "Coo coo",
+    "Roo-coo",
+    "Croodle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Laugh",
+   "aliases": [
+    "Laughing",
+    "Laughs",
+    "Kookaburra laugh",
+    "Koo-koo-kaa-kaa",
+    "Ha ha",
+    "Hahaha",
+    "Giggle",
+    "Whoop",
+    "Whooping"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Whine",
+   "aliases": [
+    "Whines",
+    "Whining",
+    "Whimper",
+    "Whimpering",
+    "Yelp",
+    "Yelping",
+    "Yowl",
+    "Yowling",
+    "Caterwaul",
+    "Caterwauling"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cuckoo",
+   "aliases": [
+    "Cuckoos",
+    "Cuckooing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sing",
+   "aliases": [
+    "Song",
+    "Singing",
+    "Birdsong",
+    "Whale song",
+    "Warble",
+    "Warbling",
+    "Trill",
+    "Trilling",
+    "Whistle",
+    "Whistling",
+    "Carol",
+    "Carolling",
+    "Tune"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Click",
+   "aliases": [
+    "Clicks",
+    "Clicking",
+    "Echolocation",
+    "Chatter",
+    "Chattering",
+    "Chitter",
+    "Chittering",
+    "Clack"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bellow",
+   "aliases": [
+    "Bellows",
+    "Bellowing",
+    "Bugle",
+    "Bugling"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ooh ooh ah ah",
+   "aliases": [
+    "Oo oo aa aa",
+    "Ooh ooh aah aah",
+    "Ooh ah",
+    "Oo oo ah ah",
+    "Ooh aah",
+    "Gibber",
+    "Gibbering",
+    "Pant-hoot",
+    "Ook",
+    "Eek eek",
+    "Oo ee oo ah ah"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stridulation",
+   "aliases": [
+    "Stridulate",
+    "Chirr",
+    "Chirring"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Talk",
+   "aliases": [
+    "Talking",
+    "Speak",
+    "Mimic",
+    "Mimicry",
+    "Hello",
+    "Polly wants a cracker",
+    "Pretty Polly"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Arp",
+   "aliases": [
+    "Ork",
+    "Ow ow ow",
+    "Arf arf"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Moan",
+   "aliases": [
+    "Moaning",
+    "Groan",
+    "Groaning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Chest beat",
+   "aliases": [
+    "Chest beating",
+    "Pok-pok"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Signature whistle",
+   "aliases": [
+    "Squee",
+    "Eee eee"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cronk",
+   "aliases": [
+    "Zit",
+    "Zizz",
+    "Bombinate",
+    "Bombilate",
+    "Fritiniency"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vixen's scream",
+   "tier": 5
+  },
+  {
+   "answer": "Rattle",
+   "aliases": [
+    "Rattles",
+    "Rattling"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Drum",
+   "aliases": [
+    "Drumming",
+    "Tap",
+    "Tapping",
+    "Peck",
+    "Rat-a-tat"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Boom",
+   "aliases": [
+    "Booming",
+    "Boom boom",
+    "Thump",
+    "Thumping"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Chuff",
+   "aliases": [
+    "Chuffing",
+    "Chuffle",
+    "Prusten"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cry",
+   "aliases": [
+    "Crying",
+    "Call",
+    "Wail",
+    "Wailing",
+    "Keen",
+    "Lament"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Snore",
+   "tier": 4
+  },
+  {
+   "answer": "Sniff",
+   "tier": 4
+  },
+  {
+   "answer": "Sniffing",
+   "tier": 4
+  },
+  {
+   "answer": "Pant",
+   "tier": 4
+  },
+  {
+   "answer": "Panting",
+   "tier": 4
+  },
+  {
+   "answer": "Slurp",
+   "tier": 4
+  },
+  {
+   "answer": "Burp",
+   "tier": 4
+  },
+  {
+   "answer": "Fart",
+   "tier": 4
+  },
+  {
+   "answer": "Sneeze",
+   "tier": 4
+  },
+  {
+   "answer": "Cough",
+   "tier": 4
+  },
+  {
+   "answer": "Yawn",
+   "tier": 4
+  },
+  {
+   "answer": "Splash",
+   "tier": 4
+  },
+  {
+   "answer": "Hiccup",
+   "tier": 4
+  },
+  {
+   "answer": "Pipe",
+   "aliases": [
+    "Piping",
+    "Peeping",
+    "Pipes"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Blow",
+   "aliases": [
+    "Spout",
+    "Blowing",
+    "Puff"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Yodel",
+   "aliases": [
+    "Yodelling",
+    "Yodeling",
+    "Baroo"
+   ],
+   "tier": 4,
+   "lore": "The basenji, the \"barkless dog\" of central Africa, has an oddly shaped voice box and yodels where other dogs would bark."
+  },
+  {
+   "answer": "What does the fox say",
+   "aliases": [
+    "Ring-ding-ding-ding-dingeringeding",
+    "Gekker",
+    "Gekkering",
+    "Wa-pa-pa-pa-pa-pa-pow",
+    "Ring ding ding"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gabble",
+   "aliases": [
+    "Gabbling"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pule",
+   "aliases": [
+    "Puling"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Blore",
+   "aliases": [
+    "Blare",
+    "Blat",
+    "Blatting"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Skirl",
+   "aliases": [
+    "Skreigh",
+    "Skreich"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Curr",
+   "aliases": [
+    "Churr",
+    "Churring",
+    "Chur"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Troat",
+   "aliases": [
+    "Bell",
+    "Belling"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Juck",
+   "aliases": [
+    "Jucking"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Clitter",
+   "aliases": [
+    "Chirl",
+    "Whir",
+    "Whirr",
+    "Wheep",
+    "Wheeple"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mutter",
+   "tier": 5
+  },
+  {
+   "answer": "Murmur",
+   "tier": 5
+  },
+  {
+   "answer": "Gurgle",
+   "tier": 5
+  },
+  {
+   "answer": "Babble",
+   "tier": 5
+  },
+  {
+   "answer": "Burble",
+   "tier": 5
+  },
+  {
+   "answer": "Bubble",
+   "tier": 5
+  },
+  {
+   "answer": "Bubbling",
+   "tier": 5
+  },
+  {
+   "answer": "Stamp",
+   "aliases": [
+    "Stomp",
+    "Slap",
+    "Tail slap",
+    "Thwack"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Squall",
+   "aliases": [
+    "Squalling",
+    "Waul",
+    "Wrawl",
+    "Mewl",
+    "Mewling"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nyaa",
+   "tier": 5
+  },
+  {
+   "answer": "Wan wan",
+   "tier": 5
+  },
+  {
+   "answer": "Guau guau",
+   "tier": 5
+  },
+  {
+   "answer": "Ouaf ouaf",
+   "tier": 5
+  },
+  {
+   "answer": "Wau wau",
+   "tier": 5
+  },
+  {
+   "answer": "Gav gav",
+   "tier": 5
+  },
+  {
+   "answer": "Mong mong",
+   "tier": 5
+  },
+  {
+   "answer": "Hau hau",
+   "tier": 5
+  },
+  {
+   "answer": "Vov vov",
+   "tier": 5
+  },
+  {
+   "answer": "Bau bau",
+   "tier": 5
+  },
+  {
+   "answer": "Kukeleku",
+   "tier": 5
+  },
+  {
+   "answer": "Cocoroco",
+   "tier": 5
+  },
+  {
+   "answer": "Kokekokko",
+   "tier": 5
+  },
+  {
+   "answer": "Quiquiriqui",
+   "tier": 5
+  },
+  {
+   "answer": "Coin coin",
+   "tier": 5
+  },
+  {
+   "answer": "Cui cui",
+   "tier": 5
+  },
+  {
+   "answer": "Hi-han",
+   "tier": 5
+  },
+  {
+   "answer": "I-a",
+   "tier": 5
+  },
+  {
+   "answer": "Pio pio",
+   "tier": 5
+  },
+  {
+   "answer": "Mu",
+   "tier": 5
+  },
+  {
+   "answer": "Meuh",
+   "tier": 5
+  },
+  {
+   "answer": "Muu",
+   "tier": 5
+  },
+  {
+   "answer": "Groin groin",
+   "tier": 5
+  },
+  {
+   "answer": "Buu buu",
+   "tier": 5
+  },
+  {
+   "answer": "Kero kero",
+   "tier": 5
+  },
+  {
+   "answer": "Coa coa",
+   "tier": 5
+  },
+  {
+   "answer": "Cri cri",
+   "tier": 5
+  },
+  {
+   "answer": "Bzzt",
+   "tier": 5
+  },
+  {
+   "answer": "Piep",
+   "tier": 5
+  },
+  {
+   "answer": "Piu piu",
+   "tier": 5
+  },
+  {
+   "answer": "Chun chun",
+   "tier": 5
+  },
+  {
+   "answer": "Hihin",
+   "tier": 5
+  },
+  {
+   "answer": "Gaa gaa",
+   "tier": 5
+  },
+  {
+   "answer": "Kva kva",
+   "tier": 5
+  },
+  {
+   "answer": "Kwaak",
+   "tier": 5
+  },
+  {
+   "answer": "Mjau",
+   "tier": 5
+  },
+  {
+   "answer": "Miyav",
+   "tier": 5
+  },
+  {
+   "answer": "Mee",
+   "tier": 5
+  },
+  {
+   "answer": "Bê",
+   "tier": 5
+  },
+  {
+   "answer": "Mäh",
+   "tier": 5
+  },
+  {
+   "answer": "Kek",
+   "tier": 5
+  },
+  {
+   "answer": "Kekkek",
+   "tier": 5
+  },
+  {
+   "answer": "Kee-yar",
+   "tier": 5
+  },
+  {
+   "answer": "Kreee",
+   "tier": 5
+  },
+  {
+   "answer": "Kree",
+   "tier": 5
+  },
+  {
+   "answer": "Kak",
+   "tier": 5
+  },
+  {
+   "answer": "Kik",
+   "tier": 5
+  },
+  {
+   "answer": "Keer",
+   "tier": 5
+  },
+  {
+   "answer": "Yaffle",
+   "tier": 5
+  },
+  {
+   "answer": "Jug jug",
+   "tier": 5
+  },
+  {
+   "answer": "Chiff-chaff",
+   "tier": 5
+  },
+  {
+   "answer": "Pee-wit",
+   "tier": 5
+  },
+  {
+   "answer": "Bob-white",
+   "tier": 5
+  },
+  {
+   "answer": "Whip-poor-will",
+   "tier": 5
+  },
+  {
+   "answer": "Chick-a-dee",
+   "tier": 5
+  },
+  {
+   "answer": "Kiwi kiwi",
+   "tier": 5
+  },
+  {
+   "answer": "Mopoke",
+   "tier": 5
+  },
+  {
+   "answer": "More-pork",
+   "tier": 5
+  },
+  {
+   "answer": "Boobook",
+   "tier": 5
+  },
+  {
+   "answer": "Curlew",
+   "tier": 5
+  },
+  {
+   "answer": "Koo-wee",
+   "tier": 5
+  },
+  {
+   "answer": "Currawong",
+   "tier": 5
+  },
+  {
+   "answer": "Infrasound",
+   "aliases": [
+    "Infrasonic rumble",
+    "Subsonic rumble"
+   ],
+   "tier": 6,
+   "lore": "Elephants talk in rumbles too low for human ears, felt through the feet by other elephants up to ten kilometres away."
+  },
+  {
+   "answer": "Bloop",
+   "tier": 6,
+   "lore": "An enormous ultra-low sound caught by Pacific hydrophones in 1997. Some hoped for a vast sea beast; it was an icequake."
+  },
+  {
+   "answer": "Wow wow",
+   "aliases": [
+    "Great call",
+    "Duet"
+   ],
+   "tier": 6,
+   "lore": "Gibbon pairs sing a duet each dawn. The female's rising \"great call\" carries more than a kilometre through the forest."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Noise",
+   "aliases": [
+    "Sound",
+    "Animal noise",
+    "Voice",
+    "Loud",
+    "Quiet"
+   ],
+   "reason": "Which noise? The deep wants a word."
+  },
+  {
+   "answer": "Dog",
+   "aliases": [
+    "Cat",
+    "Cow",
+    "Duck",
+    "Pig",
+    "Lion",
+    "Sheep",
+    "Horse",
+    "Frog",
+    "Bird",
+    "Owl",
+    "Snake",
+    "Bee"
+   ],
+   "reason": "That's the animal. The deep wants the noise it makes."
+  },
+  {
+   "answer": "Silence",
+   "aliases": [
+    "Nothing",
+    "Silent"
+   ],
+   "reason": "The giraffe would agree. But the deep wants a noise."
+  }
+ ],
+ "decoys": [
+  "Wool",
+  "Boo",
+  "Moon",
+  "Mow",
+  "Back",
+  "Bank",
+  "Park",
+  "Rear",
+  "Road",
+  "Bar",
+  "Ban",
+  "Hit",
+  "Kiss",
+  "Hoop",
+  "Hook",
+  "Purse",
+  "Quick"
+ ],
+ "section": "Word play"
+}

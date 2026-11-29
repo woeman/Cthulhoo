@@ -1,0 +1,890 @@
+{
+ "id": "languages-no-vowel-words",
+ "text": "Name a word with no vowels: no A, E, I, O or U.",
+ "category": "language",
+ "flavor": "Some words are spelled without a single vowel, as if something swallowed them.",
+ "rules": "Any real English word with no A, E, I, O or U in it. Y and W are allowed. Abbreviations don't count, and spelling must be exact.",
+ "exact": true,
+ "answers": [
+  {
+   "answer": "Rhythm",
+   "aliases": [
+    "Rhythms"
+   ],
+   "tier": 1,
+   "lore": "With an S on the end, one of the longest everyday words with no vowel but Y."
+  },
+  {
+   "answer": "Myth",
+   "aliases": [
+    "Myths"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gym",
+   "aliases": [
+    "Gyms"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fly",
+   "aliases": [
+    "Flys"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sky",
+   "tier": 1
+  },
+  {
+   "answer": "Cry",
+   "tier": 1
+  },
+  {
+   "answer": "Dry",
+   "tier": 1
+  },
+  {
+   "answer": "Try",
+   "tier": 1
+  },
+  {
+   "answer": "Why",
+   "tier": 1
+  },
+  {
+   "answer": "My",
+   "tier": 1
+  },
+  {
+   "answer": "By",
+   "tier": 1
+  },
+  {
+   "answer": "Shy",
+   "tier": 2
+  },
+  {
+   "answer": "Spy",
+   "tier": 2
+  },
+  {
+   "answer": "Sly",
+   "tier": 2
+  },
+  {
+   "answer": "Pry",
+   "aliases": [
+    "Prys"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fry",
+   "tier": 2
+  },
+  {
+   "answer": "Hymn",
+   "aliases": [
+    "Hymns"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lynx",
+   "tier": 2
+  },
+  {
+   "answer": "Crypt",
+   "aliases": [
+    "Crypts"
+   ],
+   "tier": 2,
+   "lore": "From the Greek for 'hidden'."
+  },
+  {
+   "answer": "Nymph",
+   "aliases": [
+    "Nymphs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sync",
+   "aliases": [
+    "Synch",
+    "Syncs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hmm",
+   "aliases": [
+    "Hmmm",
+    "Hmmmm"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shh",
+   "aliases": [
+    "Shhh",
+    "Shhhh"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lynch",
+   "tier": 2
+  },
+  {
+   "answer": "Mmm",
+   "aliases": [
+    "Mmmm"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ply",
+   "tier": 3
+  },
+  {
+   "answer": "Sty",
+   "tier": 3
+  },
+  {
+   "answer": "Wry",
+   "tier": 3
+  },
+  {
+   "answer": "Thy",
+   "tier": 3
+  },
+  {
+   "answer": "Spry",
+   "tier": 3
+  },
+  {
+   "answer": "Glyph",
+   "aliases": [
+    "Glyphs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tryst",
+   "aliases": [
+    "Trysts"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Psych",
+   "tier": 3
+  },
+  {
+   "answer": "Myrrh",
+   "aliases": [
+    "Myrrhs"
+   ],
+   "tier": 3,
+   "lore": "A gift of the Magi: a resin burned as incense, and used for embalming the dead."
+  },
+  {
+   "answer": "Cyst",
+   "aliases": [
+    "Cysts"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lymph",
+   "aliases": [
+    "Lymphs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Synth",
+   "aliases": [
+    "Synths"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pygmy",
+   "tier": 3
+  },
+  {
+   "answer": "Brr",
+   "aliases": [
+    "Brrr",
+    "Brrrr"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grr",
+   "aliases": [
+    "Grrr",
+    "Grrrr"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Psst",
+   "aliases": [
+    "Pssst",
+    "Psssst"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tsk",
+   "aliases": [
+    "Tsktsktsk"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Whys",
+   "tier": 3
+  },
+  {
+   "answer": "Hmph",
+   "aliases": [
+    "Hmmph"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sylph",
+   "aliases": [
+    "Sylphs"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Shyly",
+   "tier": 4
+  },
+  {
+   "answer": "Slyly",
+   "tier": 4
+  },
+  {
+   "answer": "Dryly",
+   "tier": 4
+  },
+  {
+   "answer": "Flyby",
+   "tier": 4
+  },
+  {
+   "answer": "Nth",
+   "tier": 4,
+   "lore": "From mathematics, as in 'to the nth degree'."
+  },
+  {
+   "answer": "Pfft",
+   "aliases": [
+    "Pffft"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Zzz",
+   "aliases": [
+    "Zzzz",
+    "Zzzs"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hm",
+   "tier": 4
+  },
+  {
+   "answer": "Mm",
+   "tier": 4
+  },
+  {
+   "answer": "Sh",
+   "tier": 4
+  },
+  {
+   "answer": "Psychs",
+   "tier": 4
+  },
+  {
+   "answer": "Synchs",
+   "tier": 4
+  },
+  {
+   "answer": "Tsks",
+   "tier": 4
+  },
+  {
+   "answer": "Sphynx",
+   "tier": 4
+  },
+  {
+   "answer": "Wych",
+   "tier": 4
+  },
+  {
+   "answer": "Syzygy",
+   "tier": 5,
+   "lore": "When three bodies, such as the Sun, Moon and Earth, fall into a straight line."
+  },
+  {
+   "answer": "Xyst",
+   "tier": 5,
+   "lore": "A long covered walk in an ancient Greek gymnasium, where athletes trained in winter."
+  },
+  {
+   "answer": "Wynd",
+   "aliases": [
+    "Wynds"
+   ],
+   "tier": 5,
+   "lore": "A narrow lane between houses, in Scotland and the north of England."
+  },
+  {
+   "answer": "Wryly",
+   "tier": 5
+  },
+  {
+   "answer": "Spryly",
+   "tier": 5
+  },
+  {
+   "answer": "Hwyl",
+   "aliases": [
+    "Hwyls"
+   ],
+   "tier": 5,
+   "lore": "A Welsh word in English dictionaries for a stirring, passionate fervour."
+  },
+  {
+   "answer": "Tsktsk",
+   "tier": 5
+  },
+  {
+   "answer": "Pyx",
+   "tier": 5
+  },
+  {
+   "answer": "Flybys",
+   "tier": 5
+  },
+  {
+   "answer": "Drys",
+   "tier": 5
+  },
+  {
+   "answer": "Tsktsks",
+   "tier": 5
+  },
+  {
+   "answer": "Xysts",
+   "tier": 5
+  },
+  {
+   "answer": "Skyr",
+   "aliases": [
+    "Skyrs"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Grrrl",
+   "aliases": [
+    "Grrl",
+    "Grrls",
+    "Grrrls"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pht",
+   "tier": 5
+  },
+  {
+   "answer": "Phpht",
+   "tier": 5
+  },
+  {
+   "answer": "Pst",
+   "tier": 5
+  },
+  {
+   "answer": "Wynn",
+   "aliases": [
+    "Wynns"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wyn",
+   "aliases": [
+    "Wyns"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Twp",
+   "tier": 5
+  },
+  {
+   "answer": "Lych",
+   "tier": 5
+  },
+  {
+   "answer": "Tyg",
+   "aliases": [
+    "Tygs"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fyrd",
+   "aliases": [
+    "Fyrds"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rynd",
+   "aliases": [
+    "Rynds"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ghyll",
+   "aliases": [
+    "Ghylls"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Glycyl",
+   "aliases": [
+    "Glycyls"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tymp",
+   "aliases": [
+    "Tymps"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ny",
+   "aliases": [
+    "Nys"
+   ],
+   "tier": 5,
+   "lore": "To draw near: an old spelling of nigh."
+  },
+  {
+   "answer": "Bys",
+   "tier": 5
+  },
+  {
+   "answer": "Pwn",
+   "aliases": [
+    "Pwns"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Scry",
+   "tier": 5,
+   "lore": "To see the future in a crystal ball, or a bowl of water."
+  },
+  {
+   "answer": "Jynx",
+   "tier": 5,
+   "lore": "The wryneck, a bird once bound to a wheel in love spells. It gave English the word jinx."
+  },
+  {
+   "answer": "Xylyl",
+   "aliases": [
+    "Xylyls"
+   ],
+   "tier": 5,
+   "lore": "A cluster of atoms left when xylene loses a hydrogen. Chemists and word-game players both prize it."
+  },
+  {
+   "answer": "Hyp",
+   "aliases": [
+    "Hyps"
+   ],
+   "tier": 5,
+   "lore": "Low spirits: an old short form of hypochondria."
+  },
+  {
+   "answer": "Byrl",
+   "aliases": [
+    "Byrls"
+   ],
+   "tier": 5,
+   "lore": "To pour out drink, in old Scots."
+  },
+  {
+   "answer": "Typp",
+   "aliases": [
+    "Typps"
+   ],
+   "tier": 5,
+   "lore": "A measure of how fine a yarn is."
+  },
+  {
+   "answer": "Nymphly",
+   "tier": 5,
+   "lore": "Like a nymph. The dictionary insists."
+  },
+  {
+   "answer": "Flysch",
+   "tier": 5,
+   "lore": "Thick beds of sandstone and shale, shed into deep water as a mountain range rose."
+  },
+  {
+   "answer": "Fy",
+   "tier": 5,
+   "lore": "An old cry of disgust: fie, with less effort."
+  },
+  {
+   "answer": "Ky",
+   "tier": 5,
+   "lore": "Cows, in Scots and old northern English."
+  },
+  {
+   "answer": "Ch",
+   "tier": 5,
+   "lore": "I, as they once said it in the south-west of England."
+  },
+  {
+   "answer": "Symphysy",
+   "tier": 5,
+   "lore": "A growing together of two parts. A rarer form of a word that has vowels."
+  },
+  {
+   "answer": "Wyrm",
+   "aliases": [
+    "Wyrms"
+   ],
+   "tier": 5,
+   "lore": "A dragon of the oldest kind: no wings, no legs, all coil."
+  },
+  {
+   "answer": "Mythy",
+   "tier": 5,
+   "lore": "Like a myth, or full of them."
+  },
+  {
+   "answer": "Typy",
+   "tier": 5,
+   "lore": "True to type: said of livestock that shows its breed well."
+  },
+  {
+   "answer": "Thymy",
+   "tier": 5,
+   "lore": "Smelling of thyme, or overgrown with it."
+  },
+  {
+   "answer": "Vly",
+   "tier": 5,
+   "lore": "A hollow that holds water in the wet season. Also spelt with vowels."
+  },
+  {
+   "answer": "Gymp",
+   "aliases": [
+    "Gymps"
+   ],
+   "tier": 5,
+   "lore": "A stiffened cord for trimming upholstery: gimp, in an older spelling."
+  },
+  {
+   "answer": "Lym",
+   "aliases": [
+    "Lyms"
+   ],
+   "tier": 5,
+   "lore": "A leash, or the hound that strains on it. King Lear names one."
+  },
+  {
+   "answer": "Myc",
+   "aliases": [
+    "Mycs"
+   ],
+   "tier": 5,
+   "lore": "A gene that drives cells to divide and, when it mutates, to cancer."
+  },
+  {
+   "answer": "Skry",
+   "tier": 5,
+   "lore": "To see the future in a crystal: scry, in another spelling."
+  },
+  {
+   "answer": "Sny",
+   "tier": 5,
+   "lore": "A shipwright's word: the upward curve of a plank toward bow or stern."
+  },
+  {
+   "answer": "Swy",
+   "tier": 5,
+   "lore": "The Australian coin game two-up, from the German zwei, two."
+  },
+  {
+   "answer": "Sylphy",
+   "tier": 5,
+   "lore": "Like a sylph: slender and airy."
+  },
+  {
+   "answer": "Syn",
+   "tier": 5,
+   "lore": "An old Scots form of since."
+  },
+  {
+   "answer": "Syph",
+   "aliases": [
+    "Syphs"
+   ],
+   "tier": 5,
+   "lore": "Old slang for a disease."
+  },
+  {
+   "answer": "Tryp",
+   "aliases": [
+    "Tryps"
+   ],
+   "tier": 5,
+   "lore": "Short for trypanosome, the parasite that causes sleeping sickness."
+  },
+  {
+   "answer": "Ympt",
+   "tier": 5,
+   "lore": "Grafted or mended: the past tense of Spenser's verb ymp."
+  },
+  {
+   "answer": "Chynd",
+   "tier": 5,
+   "lore": "Cut along the backbone: a word from Spenser."
+  },
+  {
+   "answer": "Kynd",
+   "aliases": [
+    "Kynds"
+   ],
+   "tier": 5,
+   "lore": "An old spelling of kind, which Spenser also used to mean beget."
+  },
+  {
+   "answer": "Cwm",
+   "aliases": [
+    "Cwms"
+   ],
+   "tier": 6,
+   "lore": "A Welsh word for a mountain hollow. In Welsh, W is a vowel, so it was never really vowelless."
+  },
+  {
+   "answer": "Crwth",
+   "aliases": [
+    "Crwths"
+   ],
+   "tier": 6,
+   "lore": "An ancient Welsh lyre, played with a bow."
+  },
+  {
+   "answer": "Cwtch",
+   "tier": 6,
+   "lore": "Welsh English for a cuddle, or a snug little cubbyhole. The Oxford English Dictionary has it."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Strength",
+   "aliases": [
+    "Strengths",
+    "Twelfth",
+    "Angst",
+    "Script",
+    "Schism"
+   ],
+   "reason": "One vowel, hiding in there."
+  },
+  {
+   "answer": "Mr",
+   "aliases": [
+    "Mrs",
+    "Dr",
+    "St",
+    "TV",
+    "DVD",
+    "BBC",
+    "NHS",
+    "Ms",
+    "Ltd",
+    "CD",
+    "PC",
+    "HQ",
+    "BRB",
+    "TBC",
+    "PhD",
+    "km",
+    "cm",
+    "kg",
+    "BBQ",
+    "LOL",
+    "OMG",
+    "WTF",
+    "NSW",
+    "NRL",
+    "BMW",
+    "DJ",
+    "RSVP",
+    "PS",
+    "PTSD",
+    "Rd",
+    "Sq",
+    "Mph",
+    "Ft",
+    "Lb",
+    "Lbs",
+    "Hr",
+    "Hrs",
+    "Yr",
+    "Yrs",
+    "Pls",
+    "Thx",
+    "Ttyl",
+    "Jk",
+    "Btw",
+    "Idk",
+    "Tbh",
+    "Nvm",
+    "Smh",
+    "Ngl",
+    "Bff",
+    "Sms",
+    "Www",
+    "Html",
+    "Mhm"
+   ],
+   "reason": "An abbreviation, not a word."
+  },
+  {
+   "answer": "Sphinx",
+   "aliases": [
+    "Psychic",
+    "Rhythmic",
+    "Mystic",
+    "Physics",
+    "Lyric",
+    "Cynic",
+    "Cryptic",
+    "Mythic"
+   ],
+   "reason": "An I is hiding in it."
+  },
+  {
+   "answer": "Rhyme",
+   "aliases": [
+    "Thyme",
+    "Style",
+    "Type",
+    "Byte",
+    "Gyre",
+    "Hype",
+    "Lynxes",
+    "Rye",
+    "Dye",
+    "Bye",
+    "Lye",
+    "Pyre",
+    "Lyre",
+    "Tyre",
+    "Stye",
+    "Scythe",
+    "Eye",
+    "Rhymes",
+    "Cycle",
+    "System",
+    "Mystery",
+    "Psyched"
+   ],
+   "reason": "An E has crept in."
+  },
+  {
+   "answer": "Gypsy",
+   "aliases": [
+    "Gipsy",
+    "Gyp",
+    "Gyps"
+   ],
+   "reason": "Many Roma people find it offensive, so the deep won't take it."
+  },
+  {
+   "answer": "Y",
+   "aliases": [
+    "W"
+   ],
+   "reason": "A letter, not a word."
+  },
+  {
+   "answer": "Queue",
+   "reason": "Nearly all vowel."
+  },
+  {
+   "answer": "Crystal",
+   "aliases": [
+    "Gymnast",
+    "Sylvan",
+    "Dynasty"
+   ],
+   "reason": "An A is hiding in it."
+  },
+  {
+   "answer": "Rythm",
+   "aliases": [
+    "Rhythym",
+    "Rythym",
+    "Rhythmn",
+    "Rhytm",
+    "Rhytmh",
+    "Ryhthm",
+    "Rhthym"
+   ],
+   "reason": "So near. It is r-h-y-t-h-m, and here spelling is the whole game."
+  },
+  {
+   "answer": "Syrup",
+   "aliases": [
+    "Gypsum",
+    "Sulphur"
+   ],
+   "reason": "A U is hiding in it."
+  },
+  {
+   "answer": "Symbol",
+   "aliases": [
+    "Python",
+    "Nylon",
+    "Pylon",
+    "Mythology",
+    "Hydro",
+    "Typhoon"
+   ],
+   "reason": "An O is hiding in it."
+  }
+ ],
+ "section": "Word play"
+}

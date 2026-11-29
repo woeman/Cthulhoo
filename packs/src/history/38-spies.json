@@ -1,0 +1,961 @@
+{
+ "id": "history-spies",
+ "text": "Name a famous spy, real or fictional.",
+ "category": "history",
+ "flavor": "Whispers in a locked room, a photograph slipped under a door. Some secrets were carried to the bottom.",
+ "rules": "Any famous spy, secret agent, double agent or spymaster from history or fiction, by name or code name.",
+ "answers": [
+  {
+   "answer": "James Bond",
+   "aliases": [
+    "Bond",
+    "007",
+    "Double O Seven",
+    "Agent 007"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mata Hari",
+   "aliases": [
+    "Margaretha Zelle",
+    "Margaretha MacLeod"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Jason Bourne",
+   "aliases": [
+    "Bourne",
+    "David Webb"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kim Philby",
+   "aliases": [
+    "Philby",
+    "Harold Philby"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ethan Hunt",
+   "aliases": [
+    "Mission Impossible"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Austin Powers",
+   "aliases": [
+    "International Man of Mystery"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cambridge Five",
+   "aliases": [
+    "Cambridge Spies",
+    "Cambridge spy ring",
+    "Cambridge Four"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Guy Burgess",
+   "aliases": [
+    "Burgess"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Donald Maclean",
+   "aliases": [
+    "Maclean"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Anthony Blunt",
+   "aliases": [
+    "Blunt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "John Cairncross",
+   "aliases": [
+    "Cairncross"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Klaus Fuchs",
+   "aliases": [
+    "Fuchs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Julius Rosenberg",
+   "aliases": [
+    "Ethel Rosenberg",
+    "Rosenbergs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aldrich Ames",
+   "aliases": [
+    "Ames"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Robert Hanssen",
+   "aliases": [
+    "Hanssen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oleg Gordievsky",
+   "aliases": [
+    "Gordievsky"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oleg Penkovsky",
+   "aliases": [
+    "Penkovsky"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Richard Sorge",
+   "aliases": [
+    "Sorge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nancy Wake",
+   "aliases": [
+    "Wake",
+    "White Mouse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Violette Szabo",
+   "aliases": [
+    "Szabo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Noor Inayat Khan",
+   "aliases": [
+    "Inayat Khan",
+    "Noor Khan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Virginia Hall",
+   "aliases": [
+    "Hall",
+    "Limping Lady"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Juan Pujol",
+   "aliases": [
+    "Garbo",
+    "Juan Pujol Garcia",
+    "Agent Garbo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eddie Chapman",
+   "aliases": [
+    "Chapman",
+    "Agent Zigzag",
+    "Zigzag"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dusko Popov",
+   "aliases": [
+    "Popov",
+    "Tricycle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sidney Reilly",
+   "aliases": [
+    "Reilly",
+    "Ace of Spies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Christine Granville",
+   "aliases": [
+    "Krystyna Skarbek",
+    "Skarbek"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Josephine Baker",
+   "aliases": [
+    "Baker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Harry Houdini",
+   "aliases": [
+    "Houdini"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Rumoured to have spied for the Secret Service. The deep cannot prove it, and lets him slip his chains."
+    }
+   ]
+  },
+  {
+   "answer": "Edward Snowden",
+   "aliases": [
+    "Snowden"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A whistleblower more than a spy, though some call him both. The deep lets him in."
+    }
+   ]
+  },
+  {
+   "answer": "Anna Chapman",
+   "tier": 2
+  },
+  {
+   "answer": "Sergei Skripal",
+   "aliases": [
+    "Skripal",
+    "Alexander Litvinenko",
+    "Litvinenko"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vladimir Putin",
+   "aliases": [
+    "Putin"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "He was a KGB officer in Dresden. The deep keeps one eye on him."
+    }
+   ]
+  },
+  {
+   "answer": "Belle Boyd",
+   "aliases": [
+    "Rose Greenhow",
+    "Rose O'Neal Greenhow",
+    "Harriet Tubman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nathan Hale",
+   "tier": 2,
+   "aliases": [
+    "Hale"
+   ]
+  },
+  {
+   "answer": "Benedict Arnold",
+   "tier": 2,
+   "aliases": [
+    "Arnold"
+   ]
+  },
+  {
+   "answer": "John André",
+   "tier": 2,
+   "aliases": [
+    "Major André"
+   ]
+  },
+  {
+   "answer": "Culper Ring",
+   "tier": 2,
+   "aliases": [
+    "Culper"
+   ]
+  },
+  {
+   "answer": "Benjamin Tallmadge",
+   "tier": 2
+  },
+  {
+   "answer": "Francis Walsingham",
+   "aliases": [
+    "Walsingham",
+    "Sir Francis Walsingham"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Christopher Marlowe",
+   "aliases": [
+    "Marlowe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Daniel Defoe",
+   "aliases": [
+    "Defoe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ian Fleming",
+   "aliases": [
+    "Fleming"
+   ],
+   "tier": 2,
+   "lore": "He served in naval intelligence before he wrote Bond. The deep shakes his hand."
+  },
+  {
+   "answer": "Roald Dahl",
+   "aliases": [
+    "Dahl"
+   ],
+   "tier": 2,
+   "lore": "Dahl was a spy in Washington in the war, really. The deep was surprised too."
+  },
+  {
+   "answer": "Graham Greene",
+   "tier": 2,
+   "aliases": [
+    "Greene"
+   ]
+  },
+  {
+   "answer": "John le Carré",
+   "tier": 2
+  },
+  {
+   "answer": "Le Carre",
+   "tier": 2
+  },
+  {
+   "answer": "David Cornwell",
+   "tier": 2
+  },
+  {
+   "answer": "Eli Cohen",
+   "tier": 2,
+   "aliases": [
+    "Cohen"
+   ]
+  },
+  {
+   "answer": "Wolfgang Lotz",
+   "tier": 2,
+   "aliases": [
+    "Lotz"
+   ]
+  },
+  {
+   "answer": "Mordechai Vanunu",
+   "tier": 2,
+   "aliases": [
+    "Vanunu"
+   ]
+  },
+  {
+   "answer": "Jonathan Pollard",
+   "tier": 2,
+   "aliases": [
+    "Pollard"
+   ]
+  },
+  {
+   "answer": "Gary Powers",
+   "tier": 2,
+   "aliases": [
+    "Francis Gary Powers"
+   ]
+  },
+  {
+   "answer": "Rudolf Abel",
+   "tier": 2,
+   "aliases": [
+    "Abel"
+   ]
+  },
+  {
+   "answer": "Bridge of Spies",
+   "aliases": [
+    "Glienicke Bridge"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A bridge, and a film. Powers and Abel were swapped on it in 1962, so the deep lets it count."
+    }
+   ]
+  },
+  {
+   "answer": "George Smiley",
+   "tier": 2,
+   "aliases": [
+    "Smiley"
+   ]
+  },
+  {
+   "answer": "Karla",
+   "tier": 2
+  },
+  {
+   "answer": "Bill Haydon",
+   "tier": 2,
+   "aliases": [
+    "Haydon"
+   ]
+  },
+  {
+   "answer": "Alec Leamas",
+   "tier": 2,
+   "aliases": [
+    "Leamas"
+   ]
+  },
+  {
+   "answer": "Peter Guillam",
+   "tier": 2
+  },
+  {
+   "answer": "Connie Sachs",
+   "tier": 2
+  },
+  {
+   "answer": "Harry Palmer",
+   "aliases": [
+    "Palmer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jack Ryan",
+   "aliases": [
+    "Ryan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jack Bauer",
+   "aliases": [
+    "Bauer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sydney Bristow",
+   "aliases": [
+    "Bristow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Natasha Romanoff",
+   "aliases": [
+    "Black Widow",
+    "Natasha Romanova"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nick Fury",
+   "aliases": [
+    "Fury"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Evelyn Salt",
+   "aliases": [
+    "Salt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eve Polastri",
+   "aliases": [
+    "Villanelle",
+    "Killing Eve"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Philip Jennings",
+   "aliases": [
+    "Elizabeth Jennings",
+    "The Americans"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Carrie Mathison",
+   "aliases": [
+    "Carrie",
+    "Homeland",
+    "Nicholas Brody",
+    "Brody"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Maxwell Smart",
+   "aliases": [
+    "Agent 86",
+    "Get Smart",
+    "Agent 99",
+    "99"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Napoleon Solo",
+   "aliases": [
+    "Illya Kuryakin",
+    "Man from UNCLE"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Johnny English",
+   "aliases": [
+    "English"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kim",
+   "aliases": [
+    "Kimball O'Hara"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spy vs Spy",
+   "tier": 2
+  },
+  {
+   "answer": "Boris",
+   "tier": 2
+  },
+  {
+   "answer": "Natasha",
+   "tier": 2,
+   "aliases": [
+    "Boris and Natasha",
+    "Boris Badenov",
+    "Natasha Fatale"
+   ]
+  },
+  {
+   "answer": "Sterling Archer",
+   "aliases": [
+    "Archer",
+    "Lana Kane"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Carmen Sandiego",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A thief and a bungling agent. The deep allows them a cameo."
+    }
+   ]
+  },
+  {
+   "answer": "Inspector Gadget",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A thief and a bungling agent. The deep allows them a cameo."
+    }
+   ]
+  },
+  {
+   "answer": "Solid Snake",
+   "tier": 2,
+   "aliases": [
+    "Snake"
+   ]
+  },
+  {
+   "answer": "Big Boss",
+   "tier": 2
+  },
+  {
+   "answer": "Sam Fisher",
+   "tier": 2
+  },
+  {
+   "answer": "Agent 47",
+   "tier": 2
+  },
+  {
+   "answer": "Hitman",
+   "tier": 2
+  },
+  {
+   "answer": "Alex Rider",
+   "aliases": [
+    "Rider",
+    "Cherub",
+    "James Adams"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Harriet the Spy",
+   "aliases": [
+    "Harriet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spy Kids",
+   "aliases": [
+    "Carmen Cortez",
+    "Juni Cortez"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mrs Pollifax",
+   "tier": 2
+  },
+  {
+   "answer": "Modesty Blaise",
+   "tier": 2
+  },
+  {
+   "answer": "Emma Peel",
+   "tier": 2
+  },
+  {
+   "answer": "John Steed",
+   "tier": 2
+  },
+  {
+   "answer": "Avengers",
+   "tier": 2
+  },
+  {
+   "answer": "Simon Templar",
+   "tier": 2
+  },
+  {
+   "answer": "The Saint",
+   "tier": 2
+  },
+  {
+   "answer": "Jim Phelps",
+   "aliases": [
+    "Phelps"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Xander Cage",
+   "aliases": [
+    "XXX"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lord Haw-Haw",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Propagandists more than spies. The deep holds its nose and lets them in."
+    }
+   ]
+  },
+  {
+   "answer": "Tokyo Rose",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Propagandists more than spies. The deep holds its nose and lets them in."
+    }
+   ]
+  },
+  {
+   "answer": "Axis Sally",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Propagandists more than spies. The deep holds its nose and lets them in."
+    }
+   ]
+  },
+  {
+   "answer": "Fritz Duquesne",
+   "tier": 3,
+   "aliases": [
+    "Duquesne"
+   ]
+  },
+  {
+   "answer": "Duquesne Spy Ring",
+   "tier": 3
+  },
+  {
+   "answer": "Arthur Owens",
+   "tier": 3,
+   "aliases": [
+    "Snow"
+   ]
+  },
+  {
+   "answer": "Wulf Schmidt",
+   "tier": 3,
+   "aliases": [
+    "Tate"
+   ]
+  },
+  {
+   "answer": "Elyesa Bazna",
+   "tier": 3,
+   "aliases": [
+    "Cicero"
+   ]
+  },
+  {
+   "answer": "Hans-Thilo Schmidt",
+   "tier": 3,
+   "aliases": [
+    "Asché"
+   ]
+  },
+  {
+   "answer": "Ruth Werner",
+   "tier": 3,
+   "aliases": [
+    "Sonya"
+   ]
+  },
+  {
+   "answer": "Theodore Hall",
+   "tier": 3,
+   "aliases": [
+    "Ted Hall"
+   ]
+  },
+  {
+   "answer": "David Greenglass",
+   "tier": 3,
+   "aliases": [
+    "Greenglass"
+   ]
+  },
+  {
+   "answer": "Harry Gold",
+   "tier": 3
+  },
+  {
+   "answer": "Morris Cohen",
+   "tier": 3
+  },
+  {
+   "answer": "Lona Cohen",
+   "tier": 3
+  },
+  {
+   "answer": "George Blake",
+   "tier": 3,
+   "aliases": [
+    "Blake"
+   ]
+  },
+  {
+   "answer": "Melita Norwood",
+   "tier": 3,
+   "aliases": [
+    "Norwood"
+   ]
+  },
+  {
+   "answer": "Geoffrey Prime",
+   "tier": 3
+  },
+  {
+   "answer": "Michael Bettaney",
+   "tier": 3
+  },
+  {
+   "answer": "Ryszard Kukliński",
+   "tier": 3,
+   "aliases": [
+    "Kuklinski"
+   ]
+  },
+  {
+   "answer": "Adolf Tolkachev",
+   "tier": 3,
+   "aliases": [
+    "Tolkachev"
+   ]
+  },
+  {
+   "answer": "Vasili Mitrokhin",
+   "tier": 3,
+   "aliases": [
+    "Mitrokhin"
+   ]
+  },
+  {
+   "answer": "Vitaly Yurchenko",
+   "tier": 3
+  },
+  {
+   "answer": "Markus Wolf",
+   "tier": 3,
+   "aliases": [
+    "Wolf"
+   ]
+  },
+  {
+   "answer": "Günter Guillaume",
+   "tier": 3,
+   "aliases": [
+    "Guillaume"
+   ]
+  },
+  {
+   "answer": "Vladimir Petrov",
+   "tier": 3,
+   "aliases": [
+    "Petrov",
+    "Petrov Affair"
+   ]
+  },
+  {
+   "answer": "Evdokia Petrov",
+   "tier": 3
+  },
+  {
+   "answer": "Wally Clayton",
+   "tier": 3,
+   "aliases": [
+    "Walter Seddon Clayton"
+   ]
+  },
+  {
+   "answer": "Ian Milner",
+   "tier": 3
+  },
+  {
+   "answer": "Jim Hill",
+   "tier": 3
+  },
+  {
+   "answer": "Elizabeth Van Lew",
+   "tier": 3,
+   "aliases": [
+    "Van Lew"
+   ]
+  },
+  {
+   "answer": "Mary Bowser",
+   "tier": 3
+  },
+  {
+   "answer": "James Armistead",
+   "tier": 3,
+   "aliases": [
+    "James Armistead Lafayette"
+   ]
+  },
+  {
+   "answer": "Hercules Mulligan",
+   "tier": 3,
+   "aliases": [
+    "Mulligan"
+   ]
+  },
+  {
+   "answer": "Agent 355",
+   "tier": 3
+  },
+  {
+   "answer": "Anna Strong",
+   "tier": 3
+  },
+  {
+   "answer": "Robert Townsend",
+   "tier": 3
+  },
+  {
+   "answer": "Abraham Woodhull",
+   "tier": 3
+  },
+  {
+   "answer": "Ninja",
+   "aliases": [
+    "Shinobi",
+    "Mochizuki Chiyome",
+    "Hattori Hanzō"
+   ],
+   "tier": 6,
+   "lore": "Japan's medieval shinobi were spies and saboteurs before legend made them assassins. Mochizuki Chiyome is said to have trained women as agents."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Spy",
+   "aliases": [
+    "Secret agent",
+    "Agent",
+    "Double agent",
+    "Mole",
+    "Sleeper",
+    "Sleeper agent",
+    "Operative",
+    "Undercover cop",
+    "Assassin",
+    "MI5",
+    "MI6",
+    "CIA",
+    "KGB",
+    "ASIO",
+    "ASIS",
+    "FBI"
+   ],
+   "reason": "An agency or a kind of spy. Which one?"
+  }
+ ],
+ "section": "World"
+}

@@ -1,0 +1,835 @@
+{
+ "id": "chemistry-famous-diamonds",
+ "text": "Name a famous diamond.",
+ "category": "misc",
+ "flavor": "Some stones are so old and bright they are said to carry a curse. The deep has collected them all.",
+ "rules": "Any named diamond in history or legend, by its name.",
+ "answers": [
+  {
+   "answer": "Hope Diamond",
+   "aliases": [
+    "Hope",
+    "Blue Hope",
+    "French Blue",
+    "Tavernier Blue",
+    "Le bleu de France",
+    "Hope Diamon",
+    "Hope blue diamond"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Koh-i-Noor",
+   "aliases": [
+    "Kohinur",
+    "Mountain of Light",
+    "Kohinoor diamond",
+    "Kohinor",
+    "Koh-e-Noor",
+    "Kooh-i-Noor"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cullinan",
+   "aliases": [
+    "Cullinan Diamond",
+    "Great Star of Africa",
+    "Star of Africa",
+    "Cullinan I",
+    "Cullinan II",
+    "Lesser Star of Africa",
+    "Second Star of Africa",
+    "Cullinan III",
+    "Cullinan IV",
+    "Cullinan V",
+    "Cullinan VI",
+    "Cullinan VII",
+    "Cullinan VIII",
+    "Cullinan IX"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Heart of the Ocean",
+   "aliases": [
+    "Le Coeur de la Mer",
+    "Coeur de la Mer",
+    "Titanic diamond"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Not real: Rose's necklace in Titanic was a film prop, inspired by the Hope."
+    }
+   ]
+  },
+  {
+   "answer": "Regent",
+   "aliases": [
+    "Regent Diamond",
+    "Pitt Diamond",
+    "Pitt",
+    "Le Régent"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Orlov",
+   "aliases": [
+    "Orloff",
+    "Orlov Diamond",
+    "Orloff Diamond",
+    "Amsterdam Orlov"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sancy",
+   "aliases": [
+    "Sancy Diamond",
+    "Le Sancy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dresden Green",
+   "aliases": [
+    "Dresden Green Diamond",
+    "Dresden",
+    "Green Dresden"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Florentine",
+   "aliases": [
+    "Florentine Diamond",
+    "Tuscan",
+    "Austrian Yellow",
+    "Grand Duke of Tuscany"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Taylor-Burton",
+   "aliases": [
+    "Taylor-Burton Diamond",
+    "Elizabeth Taylor diamond",
+    "Krupp Diamond",
+    "Krupp",
+    "Burton-Taylor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Golden Jubilee",
+   "aliases": [
+    "Golden Jubilee Diamond",
+    "Unnamed Brown"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pink Star",
+   "aliases": [
+    "Steinmetz Pink",
+    "Pink Star Diamond",
+    "CTF Pink Star"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Great Mogul",
+   "aliases": [
+    "Great Mughal",
+    "Great Mogul Diamond"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Idol's Eye",
+   "aliases": [
+    "Idol Eye"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Excelsior",
+   "aliases": [
+    "Excelsior Diamond"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Star of the South",
+   "aliases": [
+    "Estrela do Sul"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tiffany Yellow",
+   "aliases": [
+    "Tiffany Diamond",
+    "Tiffany Yellow Diamond",
+    "Tiffany"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wittelsbach",
+   "aliases": [
+    "Wittelsbach Diamond",
+    "Wittelsbach-Graff",
+    "Blue Wittelsbach",
+    "Wittelsbach Blue",
+    "Der Blaue Wittelsbacher"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Darya-ye Noor",
+   "aliases": [
+    "Darya-i-Noor",
+    "Darya-e Noor",
+    "Sea of Light",
+    "Daria-i-Noor",
+    "Daria-e-Noor",
+    "Darya-i-Nur"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nur-ul-Ain",
+   "aliases": [
+    "Noor-ol-Ain",
+    "Light of the Eye"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Centenary",
+   "aliases": [
+    "Centenary Diamond",
+    "De Beers Centenary"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Millennium Star",
+   "aliases": [
+    "Millennium Star Diamond",
+    "Millenium Star"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sergio",
+   "aliases": [
+    "Carbonado do Sergio",
+    "Sergio Diamond"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lesedi La Rona",
+   "aliases": [
+    "Our Light"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Argyle Pink Jubilee",
+   "aliases": [
+    "Pink Jubilee",
+    "Argyle Pink",
+    "Argyle Library Pink",
+    "Argyle diamond",
+    "Argyle Pink diamond",
+    "Argyle Violet",
+    "Argyle Phoenix"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oppenheimer Blue",
+   "aliases": [
+    "Oppenheimer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blue Moon",
+   "aliases": [
+    "Blue Moon of Josephine",
+    "Josephine Blue"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hortensia",
+   "aliases": [
+    "Hortensia Diamond"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Allnatt",
+   "aliases": [
+    "Allnatt Diamond"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Agra",
+   "aliases": [
+    "Agra Diamond"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nassak",
+   "aliases": [
+    "Nassak Diamond",
+    "Eye of the Idol",
+    "Nassac"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shah",
+   "aliases": [
+    "Shah Diamond",
+    "Shah of Persia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Moussaieff Red",
+   "aliases": [
+    "Red Shield",
+    "Moussaieff"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jacob",
+   "aliases": [
+    "Jacob Diamond",
+    "Imperial",
+    "Imperial Diamond",
+    "Victoria Diamond",
+    "Great White Diamond"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jonker",
+   "aliases": [
+    "Jonker Diamond"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jubilee",
+   "aliases": [
+    "Jubilee Diamond",
+    "Reitz",
+    "Reitz Diamond"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eureka",
+   "aliases": [
+    "Eureka Diamond"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Star of the East",
+   "aliases": [
+    "Star of the East Diamond"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Beau Sancy",
+   "aliases": [
+    "Beau Sancy Diamond"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Graff Pink",
+   "tier": 4
+  },
+  {
+   "answer": "Graff Venus",
+   "tier": 4
+  },
+  {
+   "answer": "Graff Constellation",
+   "tier": 4,
+   "aliases": [
+    "Constellation"
+   ]
+  },
+  {
+   "answer": "Lesotho Promise",
+   "tier": 4
+  },
+  {
+   "answer": "Lesotho Legend",
+   "tier": 4
+  },
+  {
+   "answer": "Letseng Legacy",
+   "tier": 4
+  },
+  {
+   "answer": "Archduke Joseph",
+   "tier": 5
+  },
+  {
+   "answer": "Ahmedabad",
+   "tier": 5,
+   "aliases": [
+    "Ahmadabad Diamond"
+   ]
+  },
+  {
+   "answer": "Akbar Shah",
+   "tier": 5,
+   "aliases": [
+    "Shepherd's Stone"
+   ]
+  },
+  {
+   "answer": "Arcot",
+   "tier": 5,
+   "aliases": [
+    "Arcots"
+   ]
+  },
+  {
+   "answer": "Briolette of India",
+   "tier": 5,
+   "aliases": [
+    "Briolette"
+   ]
+  },
+  {
+   "answer": "Deepdene",
+   "tier": 5
+  },
+  {
+   "answer": "Earth Star",
+   "tier": 5
+  },
+  {
+   "answer": "Emperor Maximilian",
+   "tier": 5
+  },
+  {
+   "answer": "English Dresden",
+   "tier": 5
+  },
+  {
+   "answer": "Eugenie",
+   "tier": 5,
+   "aliases": [
+    "Eugenie Blue",
+    "Empress Eugenie"
+   ]
+  },
+  {
+   "answer": "Graff Pink Legacy",
+   "tier": 5,
+   "aliases": [
+    "Pink Legacy"
+   ]
+  },
+  {
+   "answer": "Great Chrysanthemum",
+   "tier": 5
+  },
+  {
+   "answer": "Hancock Red",
+   "tier": 5
+  },
+  {
+   "answer": "Heart of Eternity",
+   "tier": 5
+  },
+  {
+   "answer": "Incomparable",
+   "tier": 5
+  },
+  {
+   "answer": "Juliette Pink",
+   "tier": 5,
+   "aliases": [
+    "Juliet Pink"
+   ]
+  },
+  {
+   "answer": "Kimberley",
+   "tier": 5
+  },
+  {
+   "answer": "Le Grand Mazarin",
+   "tier": 5,
+   "aliases": [
+    "Grand Mazarin"
+   ]
+  },
+  {
+   "answer": "Mazarin",
+   "tier": 5,
+   "aliases": [
+    "Mazarin diamonds"
+   ]
+  },
+  {
+   "answer": "Mirror of Portugal",
+   "tier": 5
+  },
+  {
+   "answer": "Moon of Baroda",
+   "tier": 5
+  },
+  {
+   "answer": "Nizam",
+   "tier": 5
+  },
+  {
+   "answer": "Paragon",
+   "tier": 5
+  },
+  {
+   "answer": "Pigot",
+   "tier": 5
+  },
+  {
+   "answer": "Polar Star",
+   "tier": 5
+  },
+  {
+   "answer": "Porter Rhodes",
+   "tier": 5
+  },
+  {
+   "answer": "Princie",
+   "tier": 5
+  },
+  {
+   "answer": "Queen of Holland",
+   "tier": 5
+  },
+  {
+   "answer": "Star of Sierra Leone",
+   "tier": 5
+  },
+  {
+   "answer": "Steinmetz",
+   "tier": 5
+  },
+  {
+   "answer": "Tereschenko",
+   "tier": 5
+  },
+  {
+   "answer": "Victoria-Transvaal",
+   "tier": 5
+  },
+  {
+   "answer": "Winston Blue",
+   "tier": 5
+  },
+  {
+   "answer": "Woyie River",
+   "tier": 5
+  },
+  {
+   "answer": "Zale Light of Peace",
+   "tier": 5
+  },
+  {
+   "answer": "Great Table",
+   "aliases": [
+    "Great Table Diamond"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Golden Pelican",
+   "tier": 4
+  },
+  {
+   "answer": "Golden Maharaja",
+   "tier": 4
+  },
+  {
+   "answer": "Black Orlov",
+   "aliases": [
+    "Eye of Brahma",
+    "Black Orloff"
+   ],
+   "tier": 3,
+   "lore": "A black diamond of the 1930s, said to bring death to those who own it. The legend is almost certainly invented."
+  },
+  {
+   "answer": "Gem of the Jungle",
+   "tier": 4
+  },
+  {
+   "answer": "Ocean Dream",
+   "tier": 4
+  },
+  {
+   "answer": "Spirit of de Grisogono",
+   "tier": 4
+  },
+  {
+   "answer": "De Beers Millennium",
+   "tier": 4
+  },
+  {
+   "answer": "Star of Peace",
+   "tier": 4
+  },
+  {
+   "answer": "Sweet Josephine",
+   "tier": 4
+  },
+  {
+   "answer": "Blue Royal",
+   "tier": 4
+  },
+  {
+   "answer": "Eye of the Tiger",
+   "tier": 4
+  },
+  {
+   "answer": "Pumpkin Diamond",
+   "tier": 4,
+   "aliases": [
+    "Pumpkin"
+   ]
+  },
+  {
+   "answer": "Oppenheimer Yellow",
+   "tier": 4
+  },
+  {
+   "answer": "Raj Pink",
+   "tier": 4
+  },
+  {
+   "answer": "Aurora Green",
+   "tier": 4
+  },
+  {
+   "answer": "Aurora Butterfly of Peace",
+   "tier": 4
+  },
+  {
+   "answer": "Aurora Pyramid of Hope",
+   "tier": 4
+  },
+  {
+   "answer": "Bulgari Blue",
+   "tier": 4
+  },
+  {
+   "answer": "Spoonmaker's Diamond",
+   "aliases": [
+    "Spoonmaker's",
+    "Spoonmaker",
+    "Kasikci"
+   ],
+   "tier": 6,
+   "lore": "Legend says a fisherman found it on an Istanbul rubbish heap and swapped it to a spoon-maker for three spoons. It now glitters in Topkapi Palace."
+  },
+  {
+   "answer": "Dresden White",
+   "tier": 2
+  },
+  {
+   "answer": "Moussaieff Blue",
+   "tier": 2
+  },
+  {
+   "answer": "De Beers Diamond",
+   "tier": 2
+  },
+  {
+   "answer": "Hope of Africa",
+   "tier": 2
+  },
+  {
+   "answer": "Perfect Pink",
+   "tier": 2
+  },
+  {
+   "answer": "Premier Rose",
+   "tier": 2
+  },
+  {
+   "answer": "Red Cross",
+   "tier": 2,
+   "aliases": [
+    "Red Cross Diamond"
+   ]
+  },
+  {
+   "answer": "Unique Pink",
+   "tier": 2
+  },
+  {
+   "answer": "Zoe Diamond",
+   "tier": 2
+  },
+  {
+   "answer": "Blue Heart",
+   "tier": 2,
+   "aliases": [
+    "Unzue Blue Heart"
+   ]
+  },
+  {
+   "answer": "Mouawad Splendour",
+   "tier": 2
+  },
+  {
+   "answer": "Tiffany Blue",
+   "tier": 2
+  },
+  {
+   "answer": "Grand Condé",
+   "tier": 2,
+   "aliases": [
+    "Le Grand Condé",
+    "Condé Pink"
+   ]
+  },
+  {
+   "answer": "Rajah of Mattan",
+   "tier": 2
+  },
+  {
+   "answer": "Braganza",
+   "tier": 2,
+   "aliases": [
+    "Braganza Diamond"
+   ]
+  },
+  {
+   "answer": "Portuguese",
+   "tier": 2
+  },
+  {
+   "answer": "Holland",
+   "tier": 2,
+   "aliases": [
+    "Holland Diamond"
+   ]
+  },
+  {
+   "answer": "Cleveland",
+   "tier": 2,
+   "aliases": [
+    "Cleveland Diamond"
+   ]
+  },
+  {
+   "answer": "Ashberg",
+   "tier": 2
+  },
+  {
+   "answer": "Star of Arkansas",
+   "tier": 2
+  },
+  {
+   "answer": "Uncle Sam",
+   "tier": 2,
+   "aliases": [
+    "Uncle Sam Diamond"
+   ]
+  },
+  {
+   "answer": "Kahn Canary",
+   "tier": 2
+  },
+  {
+   "answer": "Argyle Cardinal",
+   "tier": 2
+  },
+  {
+   "answer": "Argyle Everglow",
+   "tier": 2
+  },
+  {
+   "answer": "Argyle Muse",
+   "tier": 2
+  },
+  {
+   "answer": "Sefadu",
+   "tier": 2
+  },
+  {
+   "answer": "Lesotho Brown",
+   "tier": 2,
+   "aliases": [
+    "Lesotho Diamond"
+   ]
+  },
+  {
+   "answer": "Lady Mary",
+   "tier": 2,
+   "aliases": [
+    "Lady Mary Diamond"
+   ]
+  },
+  {
+   "answer": "Dudley",
+   "tier": 2,
+   "aliases": [
+    "Dudley Diamond"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Diamond",
+   "aliases": [
+    "Diamonds",
+    "Engagement ring",
+    "Crown Jewels",
+    "Ruby",
+    "Emerald",
+    "Sapphire",
+    "Pearl",
+    "Opal",
+    "Gemstone",
+    "Bling",
+    "De Beers"
+   ],
+   "reason": "A treasure, but which named diamond?"
+  },
+  {
+   "answer": "Lucy in the Sky",
+   "aliases": [
+    "Lucy in the Sky with Diamonds",
+    "Diamond in the rough",
+    "Diamonds are Forever",
+    "Shine bright like a diamond",
+    "Blood Diamond"
+   ],
+   "reason": "A song or film. The deep wants a stone with a name."
+  }
+ ],
+ "section": "Minerals"
+}

@@ -1,0 +1,55 @@
+id: chemistry-fuels
+text: Name a fuel or a source of energy.
+flavor: The lamps in the drowned city still burn. Nobody has worked out what they're burning.
+rules: Any fuel, or any source of energy used to make heat, light, power or movement.
+section: Reactions
+---
+1 Petrol | Gasoline | Unleaded | Premium unleaded
+1 Diesel
+1 Coal | Black coal | Brown coal | Lignite
+1 Natural gas | Gas | Methane | LNG | Liquefied natural gas
+1 Wood | Firewood | Timber | Logs
+1 Solar | Solar power | Solar energy | Sunlight | The sun | Solar panels
+1 Wind | Wind power | Wind energy | Wind turbines
+1 Electricity | Power | Batteries | Battery
+1 Nuclear | Nuclear power | Uranium | Nuclear energy
+1 Oil | Crude oil | Petroleum
+1 Food | Calories
+2 Hydro | Hydroelectricity | Hydroelectric power | Hydropower | Water power | Snowy Hydro :: The Snowy Mountains Scheme, built from 1949 to 1974 with workers from 30 countries, is Australia's largest hydro scheme.
+2 Hydrogen | Green hydrogen | Hydrogen fuel cells
+2 LPG | Propane | Butane | Autogas | Liquefied petroleum gas
+2 Kerosene | Paraffin | Jet fuel | Avgas | Aviation fuel | Avtur
+2 Ethanol | E10 | Bioethanol | E85 | Alcohol :: E10 petrol, sold across Australia, is 10% ethanol, mostly made from sugarcane waste and grain.
+2 Biodiesel | Biofuel | Biofuels | Biomass
+2 Geothermal | Geothermal energy | Geothermal power
+2 Tidal power | Tidal energy | Wave power | Wave energy | Tidal | Waves
+2 Charcoal | Coke | Heat beads
+2 Peat | Turf
+2 Dung | Cow dung | Animal dung | Camel dung
+2 Plutonium | Thorium
+2 Fusion | Nuclear fusion
+2 Wax | Candle wax | Paraffin wax | Tallow | Beeswax
+2 Whale oil
+2 Gunpowder | Rocket fuel | Liquid hydrogen | Liquid oxygen | Hydrazine | Solid rocket fuel
+2 Methanol
+2 Biogas | Landfill gas
+2 Fuel oil | Bunker fuel | Heating oil
+2 Oil shale | Shale gas | Fracking | Coal seam gas | CSG
+2 Sugar | Glucose | ATP
+2 Fat | Body fat
+2 Muscle power | Human power | Pedal power | Horse power | Animals
+2 Gas cylinder | Barbecue gas
+2 Steam
+2 Coal tar | Tar
+2 Wood pellets | Pellets
+2 Straw | Bagasse :: Australian sugar mills burn bagasse, the crushed cane left after juicing, to power themselves.
+2 Ammonia | Green ammonia
+2 Lithium | Lithium-ion batteries
+2 Static electricity | Lightning
+2 Radioisotope thermoelectric generator | RTG | Nuclear battery :: Voyager 1, launched in 1977, still runs on heat from decaying plutonium in its RTG.
+2 Antimatter
+2 Methylated spirits | Metho | Spirit stove
+2 Coal gas | Town gas
+3 Nitromethane | Top Fuel :: Top Fuel dragsters burn nitromethane, which carries its own oxygen. Their engines make more than 10,000 horsepower.
+3 Bitumen
+6 Blubber | Seal blubber | Seal oil :: Inuit stone lamps called qulliq burn seal blubber, giving light and heat through the Arctic winter.

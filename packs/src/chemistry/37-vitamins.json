@@ -1,0 +1,294 @@
+{
+ "id": "chemistry-vitamins",
+ "text": "Name a vitamin or mineral your body needs.",
+ "category": "science",
+ "flavor": "A to K, plus iron, zinc and the rest. The deep gets its iodine from the source.",
+ "rules": "Any vitamin, by letter or chemical name, or any dietary mineral or trace element the body needs.",
+ "answers": [
+  {
+   "answer": "Vitamin C",
+   "aliases": [
+    "C",
+    "Ascorbic acid"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Vitamin D",
+   "aliases": [
+    "D",
+    "Sunshine vitamin",
+    "D3",
+    "Vitamin D3",
+    "Cholecalciferol"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Vitamin A",
+   "aliases": [
+    "A",
+    "Retinol"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Iron",
+   "tier": 1
+  },
+  {
+   "answer": "Calcium",
+   "tier": 1
+  },
+  {
+   "answer": "Vitamin B12",
+   "aliases": [
+    "B12",
+    "Cobalamin",
+    "Cyanocobalamin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vitamin E",
+   "aliases": [
+    "E",
+    "Tocopherol"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vitamin K",
+   "aliases": [
+    "K",
+    "Phylloquinone",
+    "K2"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vitamin B",
+   "aliases": [
+    "B",
+    "B vitamins",
+    "B complex",
+    "Vitamin B complex"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zinc",
+   "tier": 2
+  },
+  {
+   "answer": "Magnesium",
+   "tier": 2
+  },
+  {
+   "answer": "Potassium",
+   "tier": 2
+  },
+  {
+   "answer": "Sodium",
+   "aliases": [
+    "Salt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Iodine",
+   "tier": 2
+  },
+  {
+   "answer": "Folate",
+   "aliases": [
+    "Folic acid",
+    "Vitamin B9",
+    "B9"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vitamin B6",
+   "aliases": [
+    "B6",
+    "Pyridoxine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thiamine",
+   "aliases": [
+    "Thiamin",
+    "Vitamin B1",
+    "B1"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Riboflavin",
+   "aliases": [
+    "Vitamin B2",
+    "B2"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Niacin",
+   "aliases": [
+    "Vitamin B3",
+    "B3",
+    "Nicotinic acid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Biotin",
+   "aliases": [
+    "Vitamin B7",
+    "B7",
+    "Vitamin H"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pantothenic acid",
+   "aliases": [
+    "Vitamin B5",
+    "B5"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Phosphorus",
+   "aliases": [
+    "Phosphate"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Selenium",
+   "tier": 2
+  },
+  {
+   "answer": "Copper",
+   "tier": 2
+  },
+  {
+   "answer": "Manganese",
+   "tier": 3
+  },
+  {
+   "answer": "Chromium",
+   "tier": 3
+  },
+  {
+   "answer": "Fluoride",
+   "aliases": [
+    "Fluorine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chloride",
+   "aliases": [
+    "Chlorine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Molybdenum",
+   "tier": 3
+  },
+  {
+   "answer": "Cobalt",
+   "tier": 3
+  },
+  {
+   "answer": "Sulfur",
+   "aliases": [
+    "Sulphur"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Choline",
+   "tier": 3
+  },
+  {
+   "answer": "Beta-carotene",
+   "aliases": [
+    "Carotene"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Omega-3",
+   "aliases": [
+    "Fish oil"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A fat, not a vitamin, but the body needs it all the same. The deep, full of fish, approves."
+    }
+   ]
+  },
+  {
+   "answer": "Electrolytes",
+   "tier": 3
+  },
+  {
+   "answer": "Boron",
+   "tier": 3
+  },
+  {
+   "answer": "Silicon",
+   "tier": 3
+  },
+  {
+   "answer": "Nickel",
+   "tier": 3
+  },
+  {
+   "answer": "Vanadium",
+   "tier": 3
+  },
+  {
+   "answer": "Vitamin F",
+   "tier": 6,
+   "lore": "Once a name for essential fatty acids, dropped once they were found not to be vitamins. Most letters past K were renamed or abandoned the same way."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Vitamin",
+   "aliases": [
+    "Vitamins",
+    "Mineral",
+    "Minerals",
+    "Supplement",
+    "Multivitamin",
+    "Protein",
+    "Carbohydrate",
+    "Fibre",
+    "Fat",
+    "Water"
+   ],
+   "reason": "Which vitamin or mineral? The deep wants a name."
+  },
+  {
+   "answer": "Gold",
+   "aliases": [
+    "Silver",
+    "Lead",
+    "Mercury",
+    "Arsenic",
+    "Uranium",
+    "Plutonium"
+   ],
+   "reason": "An element, but not one the body needs. Some of these the deep keeps for poisoning."
+  }
+ ],
+ "section": "Starters"
+}

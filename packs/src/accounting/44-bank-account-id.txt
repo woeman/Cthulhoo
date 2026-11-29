@@ -1,0 +1,42 @@
+id: accounting-bank-account-id
+text: Name something you might need to open a bank account in Australia.
+flavor: To open an account with the deep you need one form of ID. It must be current. It must be dry.
+rules: Any document, detail or thing a bank may ask for when someone opens an account in Australia.
+section: Recording
+---
+1 Passport
+1 Driver's licence | Drivers licence | Licence | License | Driver's license
+1 Birth certificate
+1 Medicare card | Medicare
+1 ID | Identification | Photo ID | Proof of identity | 100 points of ID | 100 points | Identity documents
+1 Address | Proof of address | Home address | Utility bill | Electricity bill
+2 Tax file number | TFN
+2 Name | Full name
+2 Date of birth | Birthday | DOB | Age
+2 Phone number | Mobile number | Mobile phone
+2 Email | Email address
+2 Money | Deposit | Opening deposit | Cash
+2 Parent or guardian | Parent's permission | Parent | Guardian :: Children under about 14 usually need a parent or guardian to open an account.
+2 Signature | Sign
+2 Proof of age card | Photo card | Keypass | 18+ card | Proof of age
+2 Student card | Student ID | School ID
+2 Visa | Immigration documents | Visa grant
+2 Citizenship certificate
+2 Centrelink card | Pension card | Concession card | Healthcare card | Centrelink
+2 Bank statement | Statement from another bank
+2 Rates notice | Lease | Rental agreement
+2 Marriage certificate | Change of name certificate
+2 ImmiCard
+2 Employment details | Job | Employer | Income | Payslip
+2 ABN | Australian business number :: A business account needs an ABN.
+2 Selfie | Face scan | Photo
+2 Citizenship | Residency status | Tax residency
+2 Foreign tax number | Overseas tax ID
+2 Occupation
+2 Reason for opening the account | Purpose of account
+3 Know your customer | KYC :: Know-your-customer checks are required by Australia's anti-money-laundering law.
+3 AUSTRAC
+3 Document Verification Service | DVS
+3 Firearms licence | Shooter's licence
+3 Defence Force ID | Military ID
+6 Aboriginal community letter | Referee letter :: People without standard ID, including some in remote Aboriginal communities, may use a letter from a trusted referee or community elder instead.

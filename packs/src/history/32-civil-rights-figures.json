@@ -1,0 +1,3736 @@
+{
+ "id": "history-civil-rights-figures",
+ "text": "Name a civil rights or human rights campaigner.",
+ "category": "history",
+ "flavor": "They marched into the teeth of the storm and would not turn back. The deep honours the unbowed.",
+ "rules": "Anyone famous for campaigning for equal rights, freedom or justice, by full name or surname.",
+ "answers": [
+  {
+   "answer": "Martin Luther King",
+   "aliases": [
+    "Martin Luther King Jr",
+    "MLK",
+    "Dr King",
+    "King",
+    "Martin Luther King Junior",
+    "Dr Martin Luther King",
+    "Martin Luther King Jnr",
+    "Martin Luthor King",
+    "MLK Jr",
+    "Rev King",
+    "Reverend King",
+    "Michael King"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rosa Parks",
+   "aliases": [
+    "Parks"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Nelson Mandela",
+   "aliases": [
+    "Mandela",
+    "Madiba",
+    "Nelson Rolihlahla Mandela",
+    "Rolihlahla Mandela",
+    "Mandella",
+    "Nelson Mandella"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mahatma Gandhi",
+   "aliases": [
+    "Gandhi",
+    "Mohandas Gandhi",
+    "Mohandas Karamchand Gandhi",
+    "Ghandi",
+    "Bapu",
+    "Mahatma",
+    "Gandi",
+    "Mahatma Ghandi",
+    "Mohandas K Gandhi",
+    "M K Gandhi"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Malala Yousafzai",
+   "aliases": [
+    "Malala",
+    "Yousafzai",
+    "Malala Yousefzai",
+    "Malala Yousafzi"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Malcolm X",
+   "aliases": [
+    "El-Hajj Malik El-Shabazz"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Eddie Mabo",
+   "aliases": [
+    "Mabo",
+    "Koiki Mabo",
+    "Eddie Koiki Mabo",
+    "Eddie Mabbo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Harriet Tubman",
+   "aliases": [
+    "Tubman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Frederick Douglass",
+   "aliases": [
+    "Douglass",
+    "Frederick Douglas",
+    "Fredrick Douglass",
+    "Fredrick Douglas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Emmeline Pankhurst",
+   "aliases": [
+    "Pankhurst",
+    "Pankhursts",
+    "Emmaline Pankhurst",
+    "Emily Pankhurst"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Susan B Anthony",
+   "aliases": [
+    "Susan Anthony"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sojourner Truth",
+   "tier": 2
+  },
+  {
+   "answer": "Desmond Tutu",
+   "aliases": [
+    "Tutu",
+    "Archbishop Tutu",
+    "Bishop Tutu",
+    "Bishop Desmond Tutu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Steve Biko",
+   "aliases": [
+    "Biko"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aung San Suu Kyi",
+   "aliases": [
+    "Suu Kyi",
+    "Aung San Su Kyi",
+    "Suu Kyi Aung San",
+    "Daw Aung San Suu Kyi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Harvey Milk",
+   "aliases": [
+    "Milk"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Charles Perkins",
+   "aliases": [
+    "Perkins",
+    "Charlie Perkins"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vincent Lingiari",
+   "aliases": [
+    "Lingiari"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Faith Bandler",
+   "aliases": [
+    "Bandler"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oodgeroo Noonuccal",
+   "aliases": [
+    "Oodgeroo",
+    "Kath Walker",
+    "Oodgeroo of the tribe Noonuccal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jessie Street",
+   "tier": 2
+  },
+  {
+   "answer": "Vida Goldstein",
+   "aliases": [
+    "Goldstein"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Neville Bonner",
+   "aliases": [
+    "Bonner"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Noel Pearson",
+   "aliases": [
+    "Pearson"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Adam Goodes",
+   "aliases": [
+    "Goodes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marcia Langton",
+   "aliases": [
+    "Langton"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lowitja O'Donoghue",
+   "aliases": [
+    "O'Donoghue",
+    "Lowitja"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "John Lewis",
+   "tier": 2
+  },
+  {
+   "answer": "Medgar Evers",
+   "aliases": [
+    "Evers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jesse Jackson",
+   "tier": 2
+  },
+  {
+   "answer": "Coretta Scott King",
+   "aliases": [
+    "Coretta King"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "W E B Du Bois",
+   "aliases": [
+    "Du Bois",
+    "William Edward Burghardt Du Bois"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Booker T Washington",
+   "aliases": [
+    "Booker Washington"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ida B Wells",
+   "aliases": [
+    "Ida Wells"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thurgood Marshall",
+   "tier": 2
+  },
+  {
+   "answer": "Angela Davis",
+   "tier": 2
+  },
+  {
+   "answer": "James Baldwin",
+   "aliases": [
+    "Baldwin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Maya Angelou",
+   "aliases": [
+    "Angelou"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ruby Bridges",
+   "tier": 2
+  },
+  {
+   "answer": "Claudette Colvin",
+   "aliases": [
+    "Colvin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Muhammad Ali",
+   "aliases": [
+    "Ali"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Colin Kaepernick",
+   "aliases": [
+    "Kaepernick"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cesar Chavez",
+   "aliases": [
+    "Chavez"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gloria Steinem",
+   "aliases": [
+    "Steinem"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Betty Friedan",
+   "aliases": [
+    "Friedan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ruth Bader Ginsburg",
+   "aliases": [
+    "RBG",
+    "Ginsburg",
+    "Ruth Ginsburg",
+    "Notorious RBG"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Elizabeth Cady Stanton",
+   "aliases": [
+    "Cady Stanton"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mary Wollstonecraft",
+   "aliases": [
+    "Wollstonecraft"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Millicent Fawcett",
+   "aliases": [
+    "Fawcett"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Emily Davison",
+   "aliases": [
+    "Emily Wilding Davison"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kate Sheppard",
+   "aliases": [
+    "Sheppard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marsha P Johnson",
+   "aliases": [
+    "Marsha Johnson",
+    "Marsha"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "William Wilberforce",
+   "aliases": [
+    "Wilberforce"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Olaudah Equiano",
+   "aliases": [
+    "Equiano"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Abraham Lincoln",
+   "aliases": [
+    "Lincoln"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dalai Lama",
+   "aliases": [
+    "Tenzin Gyatso"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Andrei Sakharov",
+   "aliases": [
+    "Sakharov"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alexei Navalny",
+   "aliases": [
+    "Navalny",
+    "Alexey Navalny",
+    "Aleksei Navalny"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lech Walesa",
+   "aliases": [
+    "Walesa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vaclav Havel",
+   "aliases": [
+    "Havel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wangari Maathai",
+   "aliases": [
+    "Maathai"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Greta Thunberg",
+   "aliases": [
+    "Greta",
+    "Thunberg",
+    "Greta Thunburg"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eleanor Roosevelt",
+   "tier": 2
+  },
+  {
+   "answer": "Helen Keller",
+   "aliases": [
+    "Keller"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mother Teresa",
+   "tier": 2
+  },
+  {
+   "answer": "Oscar Romero",
+   "aliases": [
+    "Romero"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "B R Ambedkar",
+   "aliases": [
+    "Ambedkar",
+    "Babasaheb Ambedkar",
+    "Bhimrao Ambedkar",
+    "Dr Ambedkar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ai Weiwei",
+   "aliases": [
+    "Weiwei"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Liu Xiaobo",
+   "aliases": [
+    "Xiaobo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Martin Luther",
+   "aliases": [
+    "Luther"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "The monk, not the preacher. A rebel for conscience, so the deep lets him pass."
+    }
+   ]
+  },
+  {
+   "answer": "Emmett Till",
+   "aliases": [
+    "Till"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alan Turing",
+   "aliases": [
+    "Turing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Florence Nightingale",
+   "aliases": [
+    "Nightingale"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "More nurse than activist, though she fought the generals for her patients. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Che Guevara",
+   "aliases": [
+    "Che",
+    "Guevara"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A revolutionary, which is not quite a rights campaigner. The deep raises an eyebrow and lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Chief Joseph",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A defender of his people, if not a campaigner in the modern sense. The deep accepts."
+    }
+   ]
+  },
+  {
+   "answer": "Sitting Bull",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A defender of his people, if not a campaigner in the modern sense. The deep accepts."
+    }
+   ]
+  },
+  {
+   "answer": "Red Cloud",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A defender of his people, if not a campaigner in the modern sense. The deep accepts."
+    }
+   ]
+  },
+  {
+   "answer": "Crazy Horse",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A defender of his people, if not a campaigner in the modern sense. The deep accepts."
+    }
+   ]
+  },
+  {
+   "answer": "Geronimo",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A defender of his people, if not a campaigner in the modern sense. The deep accepts."
+    }
+   ]
+  },
+  {
+   "answer": "Tecumseh",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A defender of his people, if not a campaigner in the modern sense. The deep accepts."
+    }
+   ]
+  },
+  {
+   "answer": "Pemulwuy",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A warrior for his country more than a campaigner. The deep honours him."
+    }
+   ]
+  },
+  {
+   "answer": "Jandamarra",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A warrior for his country more than a campaigner. The deep honours him."
+    }
+   ]
+  },
+  {
+   "answer": "Yagan",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A warrior for his country more than a campaigner. The deep honours him."
+    }
+   ]
+  },
+  {
+   "answer": "Windradyne",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A warrior for his country more than a campaigner. The deep honours him."
+    }
+   ]
+  },
+  {
+   "answer": "Emma Watson",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A celebrity with a cause. The deep lets them walk the red carpet."
+    }
+   ]
+  },
+  {
+   "answer": "Angelina Jolie",
+   "tier": 2,
+   "aliases": [
+    "Jolie"
+   ],
+   "lenient": [
+    {
+     "line": "A celebrity with a cause. The deep lets them walk the red carpet."
+    }
+   ]
+  },
+  {
+   "answer": "Bono",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A celebrity with a cause. The deep lets them walk the red carpet."
+    }
+   ]
+  },
+  {
+   "answer": "Bob Geldof",
+   "tier": 2,
+   "aliases": [
+    "Geldof"
+   ],
+   "lenient": [
+    {
+     "line": "A celebrity with a cause. The deep lets them walk the red carpet."
+    }
+   ]
+  },
+  {
+   "answer": "George Clooney",
+   "tier": 2,
+   "aliases": [
+    "Clooney"
+   ],
+   "lenient": [
+    {
+     "line": "A celebrity with a cause. The deep lets them walk the red carpet."
+    }
+   ]
+  },
+  {
+   "answer": "Christabel Pankhurst",
+   "tier": 3
+  },
+  {
+   "answer": "Sylvia Pankhurst",
+   "tier": 3
+  },
+  {
+   "answer": "Ralph Abernathy",
+   "tier": 3,
+   "aliases": [
+    "Abernathy"
+   ]
+  },
+  {
+   "answer": "Fannie Lou Hamer",
+   "tier": 3,
+   "aliases": [
+    "Hamer"
+   ]
+  },
+  {
+   "answer": "Ella Baker",
+   "tier": 3
+  },
+  {
+   "answer": "Bayard Rustin",
+   "tier": 3,
+   "aliases": [
+    "Rustin"
+   ]
+  },
+  {
+   "answer": "Huey Newton",
+   "tier": 3,
+   "aliases": [
+    "Huey P Newton"
+   ]
+  },
+  {
+   "answer": "Bobby Seale",
+   "tier": 3,
+   "aliases": [
+    "Seale"
+   ]
+  },
+  {
+   "answer": "Fred Hampton",
+   "tier": 3
+  },
+  {
+   "answer": "Stokely Carmichael",
+   "tier": 3,
+   "aliases": [
+    "Carmichael",
+    "Kwame Ture"
+   ]
+  },
+  {
+   "answer": "Dolores Huerta",
+   "tier": 3,
+   "aliases": [
+    "Huerta"
+   ]
+  },
+  {
+   "answer": "Sylvia Rivera",
+   "tier": 3
+  },
+  {
+   "answer": "Peter Tatchell",
+   "tier": 3,
+   "aliases": [
+    "Tatchell"
+   ]
+  },
+  {
+   "answer": "Larry Kramer",
+   "tier": 3
+  },
+  {
+   "answer": "Thomas Clarkson",
+   "tier": 3
+  },
+  {
+   "answer": "John Brown",
+   "tier": 3
+  },
+  {
+   "answer": "Toussaint Louverture",
+   "tier": 3,
+   "aliases": [
+    "Louverture"
+   ]
+  },
+  {
+   "answer": "Shirin Ebadi",
+   "tier": 3,
+   "aliases": [
+    "Ebadi"
+   ]
+  },
+  {
+   "answer": "Narges Mohammadi",
+   "tier": 3
+  },
+  {
+   "answer": "Jane Addams",
+   "tier": 3,
+   "aliases": [
+    "Addams"
+   ]
+  },
+  {
+   "answer": "Bartolomé de las Casas",
+   "tier": 3,
+   "aliases": [
+    "Las Casas"
+   ]
+  },
+  {
+   "answer": "Benazir Bhutto",
+   "tier": 3,
+   "aliases": [
+    "Bhutto"
+   ]
+  },
+  {
+   "answer": "Kailash Satyarthi",
+   "tier": 3,
+   "aliases": [
+    "Satyarthi"
+   ]
+  },
+  {
+   "answer": "Rigoberta Menchu",
+   "tier": 3
+  },
+  {
+   "answer": "Leymah Gbowee",
+   "tier": 3,
+   "aliases": [
+    "Gbowee"
+   ]
+  },
+  {
+   "answer": "Denis Mukwege",
+   "tier": 3,
+   "aliases": [
+    "Mukwege"
+   ]
+  },
+  {
+   "answer": "Nadia Murad",
+   "tier": 3
+  },
+  {
+   "answer": "Aleksandr Solzhenitsyn",
+   "tier": 3,
+   "aliases": [
+    "Solzhenitsyn"
+   ]
+  },
+  {
+   "answer": "Oscar Wilde",
+   "tier": 3,
+   "aliases": [
+    "Wilde"
+   ]
+  },
+  {
+   "answer": "Simón Bolívar",
+   "tier": 3
+  },
+  {
+   "answer": "Pat O'Shane",
+   "tier": 3
+  },
+  {
+   "answer": "Gary Foley",
+   "tier": 3,
+   "aliases": [
+    "Foley"
+   ]
+  },
+  {
+   "answer": "Stan Grant",
+   "tier": 3
+  },
+  {
+   "answer": "Megan Davis",
+   "tier": 3
+  },
+  {
+   "answer": "Pat Anderson",
+   "tier": 3
+  },
+  {
+   "answer": "Thomas Mayo",
+   "tier": 3,
+   "aliases": [
+    "Thomas Mayor"
+   ]
+  },
+  {
+   "answer": "Mick Dodson",
+   "tier": 3
+  },
+  {
+   "answer": "Pat Dodson",
+   "tier": 3
+  },
+  {
+   "answer": "Galarrwuy Yunupingu",
+   "tier": 3,
+   "aliases": [
+    "Yunupingu"
+   ]
+  },
+  {
+   "answer": "Jack Patten",
+   "tier": 3
+  },
+  {
+   "answer": "Pearl Gibbs",
+   "tier": 3
+  },
+  {
+   "answer": "Mum Shirl",
+   "tier": 3,
+   "aliases": [
+    "Shirley Smith"
+   ]
+  },
+  {
+   "answer": "Gladys Elphick",
+   "tier": 3
+  },
+  {
+   "answer": "Doug Nicholls",
+   "tier": 3,
+   "aliases": [
+    "Pastor Doug Nicholls",
+    "Sir Doug Nicholls"
+   ]
+  },
+  {
+   "answer": "Margaret Tucker",
+   "tier": 3
+  },
+  {
+   "answer": "Bill Onus",
+   "tier": 3
+  },
+  {
+   "answer": "William Ferguson",
+   "tier": 3,
+   "aliases": [
+    "Bill Ferguson"
+   ]
+  },
+  {
+   "answer": "Fred Maynard",
+   "tier": 3
+  },
+  {
+   "answer": "Tom Calma",
+   "tier": 3
+  },
+  {
+   "answer": "June Oscar",
+   "tier": 3
+  },
+  {
+   "answer": "Linda Burney",
+   "tier": 3
+  },
+  {
+   "answer": "Dorothy Height",
+   "tier": 3
+  },
+  {
+   "answer": "A Philip Randolph",
+   "tier": 3
+  },
+  {
+   "answer": "Whitney Young",
+   "tier": 3
+  },
+  {
+   "answer": "Roy Wilkins",
+   "tier": 3
+  },
+  {
+   "answer": "James Farmer",
+   "tier": 3
+  },
+  {
+   "answer": "Andrew Young",
+   "tier": 3
+  },
+  {
+   "answer": "Diane Nash",
+   "tier": 3
+  },
+  {
+   "answer": "Julian Bond",
+   "tier": 3
+  },
+  {
+   "answer": "Bob Moses",
+   "tier": 3
+  },
+  {
+   "answer": "James Meredith",
+   "tier": 3
+  },
+  {
+   "answer": "Daisy Bates",
+   "tier": 3
+  },
+  {
+   "answer": "Septima Clark",
+   "tier": 3
+  },
+  {
+   "answer": "Mary McLeod Bethune",
+   "tier": 3,
+   "aliases": [
+    "Bethune"
+   ]
+  },
+  {
+   "answer": "Shirley Chisholm",
+   "tier": 3,
+   "aliases": [
+    "Chisholm"
+   ]
+  },
+  {
+   "answer": "Al Sharpton",
+   "tier": 3,
+   "aliases": [
+    "Sharpton"
+   ]
+  },
+  {
+   "answer": "Bryan Stevenson",
+   "tier": 3
+  },
+  {
+   "answer": "Fred Korematsu",
+   "tier": 3,
+   "aliases": [
+    "Korematsu"
+   ]
+  },
+  {
+   "answer": "Yuri Kochiyama",
+   "tier": 3
+  },
+  {
+   "answer": "Russell Means",
+   "tier": 3
+  },
+  {
+   "answer": "Dennis Banks",
+   "tier": 3
+  },
+  {
+   "answer": "Leonard Peltier",
+   "tier": 3
+  },
+  {
+   "answer": "Wilma Mankiller",
+   "tier": 3
+  },
+  {
+   "answer": "Muriel Matters",
+   "tier": 3
+  },
+  {
+   "answer": "Catherine Helen Spence",
+   "tier": 3
+  },
+  {
+   "answer": "Mary Lee",
+   "tier": 3
+  },
+  {
+   "answer": "Edith Cowan",
+   "tier": 3
+  },
+  {
+   "answer": "Rose Scott",
+   "tier": 3
+  },
+  {
+   "answer": "Louisa Lawson",
+   "tier": 3
+  },
+  {
+   "answer": "Maybanke Anderson",
+   "tier": 3
+  },
+  {
+   "answer": "Zelda D'Aprano",
+   "tier": 3
+  },
+  {
+   "answer": "Anne Summers",
+   "tier": 3
+  },
+  {
+   "answer": "Eva Cox",
+   "tier": 3
+  },
+  {
+   "answer": "Elizabeth Broderick",
+   "tier": 3,
+   "aliases": [
+    "Liz Broderick"
+   ]
+  },
+  {
+   "answer": "Rosie Batty",
+   "tier": 3
+  },
+  {
+   "answer": "Grace Tame",
+   "tier": 3
+  },
+  {
+   "answer": "Brittany Higgins",
+   "tier": 3
+  },
+  {
+   "answer": "Michael Kirby",
+   "tier": 3
+  },
+  {
+   "answer": "Julian Burnside",
+   "tier": 3
+  },
+  {
+   "answer": "Gillian Triggs",
+   "tier": 3
+  },
+  {
+   "answer": "Rodney Croome",
+   "tier": 3
+  },
+  {
+   "answer": "Ken Saro-Wiwa",
+   "tier": 3,
+   "aliases": [
+    "Saro-Wiwa"
+   ]
+  },
+  {
+   "answer": "Chris Hani",
+   "tier": 3
+  },
+  {
+   "answer": "Oliver Tambo",
+   "tier": 3,
+   "aliases": [
+    "Tambo"
+   ]
+  },
+  {
+   "answer": "Walter Sisulu",
+   "tier": 3,
+   "aliases": [
+    "Sisulu"
+   ]
+  },
+  {
+   "answer": "Albertina Sisulu",
+   "tier": 3
+  },
+  {
+   "answer": "Winnie Mandela",
+   "tier": 3,
+   "aliases": [
+    "Winnie Madikizela-Mandela"
+   ]
+  },
+  {
+   "answer": "Helen Suzman",
+   "tier": 3,
+   "aliases": [
+    "Suzman"
+   ]
+  },
+  {
+   "answer": "Ruth First",
+   "tier": 3
+  },
+  {
+   "answer": "Joe Slovo",
+   "tier": 3
+  },
+  {
+   "answer": "Albert Luthuli",
+   "tier": 3,
+   "aliases": [
+    "Luthuli"
+   ]
+  },
+  {
+   "answer": "Robert Sobukwe",
+   "tier": 3,
+   "aliases": [
+    "Sobukwe"
+   ]
+  },
+  {
+   "answer": "Ahmed Kathrada",
+   "tier": 3
+  },
+  {
+   "answer": "Patrice Lumumba",
+   "tier": 3,
+   "aliases": [
+    "Lumumba"
+   ]
+  },
+  {
+   "answer": "Kwame Nkrumah",
+   "tier": 3,
+   "aliases": [
+    "Nkrumah"
+   ]
+  },
+  {
+   "answer": "Thomas Sankara",
+   "tier": 3,
+   "aliases": [
+    "Sankara"
+   ]
+  },
+  {
+   "answer": "Raoul Wallenberg",
+   "tier": 3,
+   "aliases": [
+    "Wallenberg"
+   ]
+  },
+  {
+   "answer": "Oskar Schindler",
+   "tier": 3,
+   "aliases": [
+    "Schindler"
+   ]
+  },
+  {
+   "answer": "Irena Sendler",
+   "tier": 3,
+   "aliases": [
+    "Sendler"
+   ]
+  },
+  {
+   "answer": "Sophie Scholl",
+   "tier": 3,
+   "aliases": [
+    "Scholl"
+   ]
+  },
+  {
+   "answer": "Dietrich Bonhoeffer",
+   "tier": 3,
+   "aliases": [
+    "Bonhoeffer"
+   ]
+  },
+  {
+   "answer": "Corrie ten Boom",
+   "tier": 3
+  },
+  {
+   "answer": "Chiune Sugihara",
+   "tier": 3,
+   "aliases": [
+    "Sugihara"
+   ]
+  },
+  {
+   "answer": "Raphael Lemkin",
+   "tier": 3,
+   "aliases": [
+    "Lemkin"
+   ]
+  },
+  {
+   "answer": "René Cassin",
+   "tier": 3
+  },
+  {
+   "answer": "Peter Benenson",
+   "tier": 3,
+   "aliases": [
+    "Benenson"
+   ]
+  },
+  {
+   "answer": "Henry Dunant",
+   "tier": 3,
+   "aliases": [
+    "Dunant"
+   ]
+  },
+  {
+   "answer": "José Ramos-Horta",
+   "tier": 3,
+   "aliases": [
+    "Ramos-Horta"
+   ]
+  },
+  {
+   "answer": "Xanana Gusmão",
+   "tier": 3,
+   "aliases": [
+    "Xanana"
+   ]
+  },
+  {
+   "answer": "Ninoy Aquino",
+   "tier": 3,
+   "aliases": [
+    "Benigno Aquino"
+   ]
+  },
+  {
+   "answer": "Kim Dae-jung",
+   "tier": 3
+  },
+  {
+   "answer": "William Cooper",
+   "aliases": [
+    "Uncle William Cooper"
+   ],
+   "tier": 6,
+   "lore": "In 1938 the Yorta Yorta elder led a walk to the German consulate in Melbourne to protest Kristallnacht, one of very few private protests against it anywhere."
+  },
+  {
+   "answer": "Lucretia Mott",
+   "aliases": [
+    "Mott"
+   ],
+   "tier": 6,
+   "lore": "A Quaker preacher who co-organised the first women's rights convention at Seneca Falls in 1848 and sheltered people escaping slavery."
+  },
+  {
+   "answer": "Harriet Beecher Stowe",
+   "tier": 2,
+   "aliases": [
+    "Beecher Stowe"
+   ]
+  },
+  {
+   "answer": "Lucy Stone",
+   "tier": 2
+  },
+  {
+   "answer": "Alice Paul",
+   "tier": 2
+  },
+  {
+   "answer": "Carrie Chapman Catt",
+   "tier": 2
+  },
+  {
+   "answer": "Ida Husted Harper",
+   "tier": 2
+  },
+  {
+   "answer": "Frances Willard",
+   "tier": 2
+  },
+  {
+   "answer": "Amelia Bloomer",
+   "tier": 2
+  },
+  {
+   "answer": "Victoria Woodhull",
+   "tier": 2
+  },
+  {
+   "answer": "Margaret Sanger",
+   "tier": 2
+  },
+  {
+   "answer": "Dorothy Day",
+   "tier": 2
+  },
+  {
+   "answer": "Mother Jones",
+   "tier": 2,
+   "aliases": [
+    "Mary Harris Jones"
+   ]
+  },
+  {
+   "answer": "Emma Goldman",
+   "tier": 2
+  },
+  {
+   "answer": "Lucy Parsons",
+   "tier": 2
+  },
+  {
+   "answer": "Eugene Debs",
+   "tier": 2
+  },
+  {
+   "answer": "Joe Hill",
+   "tier": 2
+  },
+  {
+   "answer": "Big Bill Haywood",
+   "tier": 2
+  },
+  {
+   "answer": "A J Muste",
+   "tier": 2
+  },
+  {
+   "answer": "Paul Robeson",
+   "tier": 2,
+   "aliases": [
+    "Robeson"
+   ]
+  },
+  {
+   "answer": "Marcus Garvey",
+   "tier": 2,
+   "aliases": [
+    "Garvey"
+   ]
+  },
+  {
+   "answer": "Langston Hughes",
+   "tier": 2
+  },
+  {
+   "answer": "Zora Neale Hurston",
+   "tier": 2
+  },
+  {
+   "answer": "Mary Church Terrell",
+   "tier": 2
+  },
+  {
+   "answer": "Nannie Helen Burroughs",
+   "tier": 2
+  },
+  {
+   "answer": "Madam C J Walker",
+   "tier": 2
+  },
+  {
+   "answer": "Pauli Murray",
+   "tier": 2
+  },
+  {
+   "answer": "Constance Baker Motley",
+   "tier": 2
+  },
+  {
+   "answer": "Charles Hamilton Houston",
+   "tier": 2
+  },
+  {
+   "answer": "Ralph Bunche",
+   "tier": 2
+  },
+  {
+   "answer": "Ruby Hurley",
+   "tier": 2
+  },
+  {
+   "answer": "Jo Ann Robinson",
+   "tier": 2
+  },
+  {
+   "answer": "E D Nixon",
+   "tier": 2
+  },
+  {
+   "answer": "Fred Shuttlesworth",
+   "tier": 2
+  },
+  {
+   "answer": "Hosea Williams",
+   "tier": 2
+  },
+  {
+   "answer": "C T Vivian",
+   "tier": 2
+  },
+  {
+   "answer": "Joseph Lowery",
+   "tier": 2
+  },
+  {
+   "answer": "Wyatt Tee Walker",
+   "tier": 2
+  },
+  {
+   "answer": "Viola Liuzzo",
+   "tier": 2
+  },
+  {
+   "answer": "James Reeb",
+   "tier": 2
+  },
+  {
+   "answer": "Jimmie Lee Jackson",
+   "tier": 2
+  },
+  {
+   "answer": "Amelia Boynton",
+   "tier": 2
+  },
+  {
+   "answer": "Annie Lee Cooper",
+   "tier": 2
+  },
+  {
+   "answer": "Unita Blackwell",
+   "tier": 2
+  },
+  {
+   "answer": "Victoria Gray Adams",
+   "tier": 2
+  },
+  {
+   "answer": "Joan Trumpauer Mulholland",
+   "tier": 2
+  },
+  {
+   "answer": "Bob Zellner",
+   "tier": 2
+  },
+  {
+   "answer": "Gloria Richardson",
+   "tier": 2
+  },
+  {
+   "answer": "H Rap Brown",
+   "tier": 2,
+   "aliases": [
+    "Jamal Abdullah al-Amin"
+   ]
+  },
+  {
+   "answer": "Kathleen Cleaver",
+   "tier": 2
+  },
+  {
+   "answer": "Eldridge Cleaver",
+   "tier": 2
+  },
+  {
+   "answer": "Elaine Brown",
+   "tier": 2
+  },
+  {
+   "answer": "Assata Shakur",
+   "tier": 2
+  },
+  {
+   "answer": "Audre Lorde",
+   "tier": 2
+  },
+  {
+   "answer": "bell hooks",
+   "tier": 2
+  },
+  {
+   "answer": "Kimberlé Crenshaw",
+   "tier": 2
+  },
+  {
+   "answer": "Alicia Garza",
+   "tier": 2
+  },
+  {
+   "answer": "Patrisse Cullors",
+   "tier": 2
+  },
+  {
+   "answer": "Opal Tometi",
+   "tier": 2
+  },
+  {
+   "answer": "DeRay Mckesson",
+   "tier": 2
+  },
+  {
+   "answer": "Tamika Mallory",
+   "tier": 2
+  },
+  {
+   "answer": "Shaun King",
+   "tier": 2
+  },
+  {
+   "answer": "Ben Crump",
+   "tier": 2
+  },
+  {
+   "answer": "Jesse Jackson Jr",
+   "tier": 2
+  },
+  {
+   "answer": "Martin Luther King III",
+   "tier": 2
+  },
+  {
+   "answer": "Bernice King",
+   "tier": 2
+  },
+  {
+   "answer": "Yolanda King",
+   "tier": 2
+  },
+  {
+   "answer": "Dick Gregory",
+   "tier": 2
+  },
+  {
+   "answer": "Harry Belafonte",
+   "tier": 2
+  },
+  {
+   "answer": "Nina Simone",
+   "tier": 2
+  },
+  {
+   "answer": "Sidney Poitier",
+   "tier": 2
+  },
+  {
+   "answer": "Rev James Lawson",
+   "tier": 2,
+   "aliases": [
+    "James Lawson"
+   ]
+  },
+  {
+   "answer": "Glenn Smiley",
+   "tier": 2
+  },
+  {
+   "answer": "Myles Horton",
+   "tier": 2
+  },
+  {
+   "answer": "Archie Roach",
+   "tier": 2
+  },
+  {
+   "answer": "Ruby Hunter",
+   "tier": 2
+  },
+  {
+   "answer": "Kev Carmody",
+   "tier": 2
+  },
+  {
+   "answer": "Aden Ridgeway",
+   "tier": 2
+  },
+  {
+   "answer": "Rachel Perkins",
+   "tier": 2
+  },
+  {
+   "answer": "Hetti Perkins",
+   "tier": 2
+  },
+  {
+   "answer": "Lidia Thorpe",
+   "tier": 2
+  },
+  {
+   "answer": "Nova Peris",
+   "tier": 2
+  },
+  {
+   "answer": "Pat Turner",
+   "tier": 2
+  },
+  {
+   "answer": "June Mills",
+   "tier": 2
+  },
+  {
+   "answer": "Jenny Munro",
+   "tier": 2
+  },
+  {
+   "answer": "Isabell Coe",
+   "tier": 2
+  },
+  {
+   "answer": "Paul Coe",
+   "tier": 2
+  },
+  {
+   "answer": "Chicka Dixon",
+   "tier": 2
+  },
+  {
+   "answer": "Bobbi Sykes",
+   "tier": 2,
+   "aliases": [
+    "Roberta Sykes"
+   ]
+  },
+  {
+   "answer": "Dexter Daniels",
+   "tier": 2
+  },
+  {
+   "answer": "Billy Craigie",
+   "tier": 2
+  },
+  {
+   "answer": "Michael Anderson",
+   "tier": 2
+  },
+  {
+   "answer": "Tony Coorey",
+   "tier": 2
+  },
+  {
+   "answer": "Gordon Briscoe",
+   "tier": 2
+  },
+  {
+   "answer": "Ruby Langford Ginibi",
+   "tier": 2
+  },
+  {
+   "answer": "Sally Morgan",
+   "tier": 2
+  },
+  {
+   "answer": "Bruce Pascoe",
+   "tier": 2
+  },
+  {
+   "answer": "Richard Frankland",
+   "tier": 2
+  },
+  {
+   "answer": "Noel Tovey",
+   "tier": 2
+  },
+  {
+   "answer": "Mick Gooda",
+   "tier": 2
+  },
+  {
+   "answer": "Teela Reid",
+   "tier": 2
+  },
+  {
+   "answer": "Tim Goodwin",
+   "tier": 2
+  },
+  {
+   "answer": "Dean Parkin",
+   "tier": 2
+  },
+  {
+   "answer": "Sol Bellear",
+   "tier": 2
+  },
+  {
+   "answer": "Bob Bellear",
+   "tier": 2,
+   "aliases": [
+    "Robert Bellear"
+   ]
+  },
+  {
+   "answer": "Lyall Munro",
+   "tier": 2
+  },
+  {
+   "answer": "Ann Curthoys",
+   "tier": 2
+  },
+  {
+   "answer": "Jack Horner",
+   "tier": 2
+  },
+  {
+   "answer": "Gladys Nicholls",
+   "tier": 2
+  },
+  {
+   "answer": "Joyce Clague",
+   "tier": 2
+  },
+  {
+   "answer": "Henrietta Dugdale",
+   "tier": 2
+  },
+  {
+   "answer": "Mary Colton",
+   "tier": 2
+  },
+  {
+   "answer": "Elizabeth Webb Nicholls",
+   "tier": 2
+  },
+  {
+   "answer": "Bessie Rischbieth",
+   "tier": 2
+  },
+  {
+   "answer": "Jessie Rooke",
+   "tier": 2
+  },
+  {
+   "answer": "Annie Lowe",
+   "tier": 2
+  },
+  {
+   "answer": "Dorothy Tangney",
+   "tier": 2
+  },
+  {
+   "answer": "Enid Lyons",
+   "tier": 2
+  },
+  {
+   "answer": "Germaine Greer",
+   "tier": 2,
+   "aliases": [
+    "Greer"
+   ]
+  },
+  {
+   "answer": "Elizabeth Reid",
+   "tier": 2
+  },
+  {
+   "answer": "Sara Dowse",
+   "tier": 2
+  },
+  {
+   "answer": "Wendy McCarthy",
+   "tier": 2
+  },
+  {
+   "answer": "Jocelynne Scutt",
+   "tier": 2
+  },
+  {
+   "answer": "Moira Rayner",
+   "tier": 2
+  },
+  {
+   "answer": "Clementine Ford",
+   "tier": 2
+  },
+  {
+   "answer": "Rosie Batty AO",
+   "tier": 2
+  },
+  {
+   "answer": "Saxon Mullins",
+   "tier": 2
+  },
+  {
+   "answer": "Chanel Contos",
+   "tier": 2
+  },
+  {
+   "answer": "Kate Jenkinson",
+   "tier": 2
+  },
+  {
+   "answer": "Natasha Stott Despoja",
+   "tier": 2
+  },
+  {
+   "answer": "Christine Forster",
+   "tier": 2
+  },
+  {
+   "answer": "Bob Brown",
+   "tier": 2
+  },
+  {
+   "answer": "Kerryn Phelps",
+   "tier": 2
+  },
+  {
+   "answer": "Alex Greenwich",
+   "tier": 2
+  },
+  {
+   "answer": "Magda Szubanski",
+   "tier": 2
+  },
+  {
+   "answer": "Benjamin Law",
+   "tier": 2
+  },
+  {
+   "answer": "Ronald Wilson",
+   "tier": 2
+  },
+  {
+   "answer": "Julian Assange",
+   "tier": 2,
+   "aliases": [
+    "Assange"
+   ]
+  },
+  {
+   "answer": "Edward Snowden",
+   "tier": 2,
+   "aliases": [
+    "Snowden"
+   ]
+  },
+  {
+   "answer": "Chelsea Manning",
+   "tier": 2,
+   "aliases": [
+    "Manning"
+   ]
+  },
+  {
+   "answer": "Daniel Ellsberg",
+   "tier": 2,
+   "aliases": [
+    "Ellsberg"
+   ]
+  },
+  {
+   "answer": "Anna Politkovskaya",
+   "tier": 2,
+   "aliases": [
+    "Politkovskaya"
+   ]
+  },
+  {
+   "answer": "Natalia Estemirova",
+   "tier": 2
+  },
+  {
+   "answer": "Boris Nemtsov",
+   "tier": 2,
+   "aliases": [
+    "Nemtsov"
+   ]
+  },
+  {
+   "answer": "Vladimir Kara-Murza",
+   "tier": 2
+  },
+  {
+   "answer": "Garry Kasparov",
+   "tier": 2
+  },
+  {
+   "answer": "Yulia Navalnaya",
+   "tier": 2
+  },
+  {
+   "answer": "Svetlana Tsikhanouskaya",
+   "tier": 2,
+   "aliases": [
+    "Tsikhanouskaya"
+   ]
+  },
+  {
+   "answer": "Maria Kalesnikava",
+   "tier": 2
+  },
+  {
+   "answer": "Ales Bialiatski",
+   "tier": 2
+  },
+  {
+   "answer": "Natan Sharansky",
+   "tier": 2,
+   "aliases": [
+    "Anatoly Shcharansky",
+    "Sharansky"
+   ]
+  },
+  {
+   "answer": "Elena Bonner",
+   "tier": 2,
+   "aliases": [
+    "Yelena Bonner"
+   ]
+  },
+  {
+   "answer": "Yuri Orlov",
+   "tier": 2
+  },
+  {
+   "answer": "Vladimir Bukovsky",
+   "tier": 2
+  },
+  {
+   "answer": "Andrei Sinyavsky",
+   "tier": 2
+  },
+  {
+   "answer": "Jan Palach",
+   "tier": 2,
+   "aliases": [
+    "Palach"
+   ]
+  },
+  {
+   "answer": "Jan Zajíc",
+   "tier": 2
+  },
+  {
+   "answer": "Adam Michnik",
+   "tier": 2
+  },
+  {
+   "answer": "Jacek Kuroń",
+   "tier": 2
+  },
+  {
+   "answer": "Bronisław Geremek",
+   "tier": 2
+  },
+  {
+   "answer": "Jerzy Popiełuszko",
+   "tier": 2
+  },
+  {
+   "answer": "Anna Walentynowicz",
+   "tier": 2
+  },
+  {
+   "answer": "Imre Nagy",
+   "tier": 2
+  },
+  {
+   "answer": "Alexander Dubček",
+   "tier": 2,
+   "aliases": [
+    "Dubcek"
+   ]
+  },
+  {
+   "answer": "Claus von Stauffenberg",
+   "tier": 2,
+   "aliases": [
+    "Stauffenberg"
+   ]
+  },
+  {
+   "answer": "Janusz Korczak",
+   "tier": 2,
+   "aliases": [
+    "Korczak"
+   ]
+  },
+  {
+   "answer": "Elie Wiesel",
+   "tier": 2,
+   "aliases": [
+    "Wiesel"
+   ]
+  },
+  {
+   "answer": "Simon Wiesenthal",
+   "tier": 2,
+   "aliases": [
+    "Wiesenthal"
+   ]
+  },
+  {
+   "answer": "Nicholas Winton",
+   "tier": 2,
+   "aliases": [
+    "Sir Nicholas Winton"
+   ]
+  },
+  {
+   "answer": "Frank Foley",
+   "tier": 2
+  },
+  {
+   "answer": "Varian Fry",
+   "tier": 2
+  },
+  {
+   "answer": "Aristides de Sousa Mendes",
+   "tier": 2,
+   "aliases": [
+    "Sousa Mendes"
+   ]
+  },
+  {
+   "answer": "Giorgio Perlasca",
+   "tier": 2
+  },
+  {
+   "answer": "Witold Pilecki",
+   "tier": 2,
+   "aliases": [
+    "Pilecki"
+   ]
+  },
+  {
+   "answer": "Jan Karski",
+   "tier": 2,
+   "aliases": [
+    "Karski"
+   ]
+  },
+  {
+   "answer": "Hannah Szenes",
+   "tier": 2,
+   "aliases": [
+    "Hannah Senesh"
+   ]
+  },
+  {
+   "answer": "Hannah Arendt",
+   "tier": 2
+  },
+  {
+   "answer": "Eleanor Rathbone",
+   "tier": 2
+  },
+  {
+   "answer": "Josephine Butler",
+   "tier": 2
+  },
+  {
+   "answer": "Octavia Hill",
+   "tier": 2
+  },
+  {
+   "answer": "Elizabeth Fry",
+   "tier": 2
+  },
+  {
+   "answer": "Annie Besant",
+   "tier": 2
+  },
+  {
+   "answer": "Annie Kenney",
+   "tier": 2
+  },
+  {
+   "answer": "Emily Hobhouse",
+   "tier": 2
+  },
+  {
+   "answer": "Lady Constance Lytton",
+   "tier": 2
+  },
+  {
+   "answer": "Sophia Duleep Singh",
+   "tier": 2,
+   "aliases": [
+    "Princess Sophia Duleep Singh"
+   ]
+  },
+  {
+   "answer": "Mary Seacole",
+   "tier": 2,
+   "aliases": [
+    "Seacole"
+   ]
+  },
+  {
+   "answer": "Ignatius Sancho",
+   "tier": 2
+  },
+  {
+   "answer": "Ottobah Cugoano",
+   "tier": 2
+  },
+  {
+   "answer": "Granville Sharp",
+   "tier": 2
+  },
+  {
+   "answer": "James Somerset",
+   "tier": 2
+  },
+  {
+   "answer": "John Newton",
+   "tier": 2
+  },
+  {
+   "answer": "Hannah More",
+   "tier": 2
+  },
+  {
+   "answer": "Elizabeth Heyrick",
+   "tier": 2
+  },
+  {
+   "answer": "Mary Prince",
+   "tier": 2
+  },
+  {
+   "answer": "Thomas Fowell Buxton",
+   "tier": 2
+  },
+  {
+   "answer": "Zachary Macaulay",
+   "tier": 2
+  },
+  {
+   "answer": "Daniel O'Connell",
+   "tier": 2,
+   "aliases": [
+    "O'Connell"
+   ]
+  },
+  {
+   "answer": "Wolfe Tone",
+   "tier": 2
+  },
+  {
+   "answer": "Bernadette Devlin",
+   "tier": 2,
+   "aliases": [
+    "Bernadette McAliskey"
+   ]
+  },
+  {
+   "answer": "John Hume",
+   "tier": 2,
+   "aliases": [
+    "Hume"
+   ]
+  },
+  {
+   "answer": "Bobby Sands",
+   "tier": 2,
+   "aliases": [
+    "Sands"
+   ]
+  },
+  {
+   "answer": "Mairead Corrigan",
+   "tier": 2,
+   "aliases": [
+    "Mairead Maguire"
+   ]
+  },
+  {
+   "answer": "Betty Williams",
+   "tier": 2
+  },
+  {
+   "answer": "Peadar O'Donnell",
+   "tier": 2
+  },
+  {
+   "answer": "Michael Davitt",
+   "tier": 2
+  },
+  {
+   "answer": "Countess Markievicz",
+   "tier": 2,
+   "aliases": [
+    "Constance Markievicz"
+   ]
+  },
+  {
+   "answer": "Hanna Sheehy-Skeffington",
+   "tier": 2
+  },
+  {
+   "answer": "Mary Robinson",
+   "tier": 2
+  },
+  {
+   "answer": "Inez McCormack",
+   "tier": 2
+  },
+  {
+   "answer": "Govan Mbeki",
+   "tier": 2
+  },
+  {
+   "answer": "Denis Goldberg",
+   "tier": 2
+  },
+  {
+   "answer": "Bram Fischer",
+   "tier": 2
+  },
+  {
+   "answer": "Beyers Naudé",
+   "tier": 2
+  },
+  {
+   "answer": "Trevor Huddleston",
+   "tier": 2,
+   "aliases": [
+    "Father Trevor Huddleston"
+   ]
+  },
+  {
+   "answer": "Allan Boesak",
+   "tier": 2
+  },
+  {
+   "answer": "Frank Chikane",
+   "tier": 2
+  },
+  {
+   "answer": "Hector Pieterson",
+   "tier": 2,
+   "aliases": [
+    "Hector Peterson"
+   ]
+  },
+  {
+   "answer": "Tsietsi Mashinini",
+   "tier": 2
+  },
+  {
+   "answer": "Solomon Mahlangu",
+   "tier": 2
+  },
+  {
+   "answer": "Lilian Ngoyi",
+   "tier": 2
+  },
+  {
+   "answer": "Helen Joseph",
+   "tier": 2
+  },
+  {
+   "answer": "Rahima Moosa",
+   "tier": 2
+  },
+  {
+   "answer": "Sophia Williams-De Bruyn",
+   "tier": 2
+  },
+  {
+   "answer": "Dorothy Nyembe",
+   "tier": 2
+  },
+  {
+   "answer": "Charlotte Maxeke",
+   "tier": 2
+  },
+  {
+   "answer": "Sol Plaatje",
+   "tier": 2
+  },
+  {
+   "answer": "John Dube",
+   "tier": 2
+  },
+  {
+   "answer": "Pixley ka Isaka Seme",
+   "tier": 2
+  },
+  {
+   "answer": "Dulcie September",
+   "tier": 2
+  },
+  {
+   "answer": "Neil Aggett",
+   "tier": 2
+  },
+  {
+   "answer": "Rick Turner",
+   "tier": 2
+  },
+  {
+   "answer": "Steve Tshwete",
+   "tier": 2
+  },
+  {
+   "answer": "Mac Maharaj",
+   "tier": 2
+  },
+  {
+   "answer": "Kader Asmal",
+   "tier": 2
+  },
+  {
+   "answer": "Albie Sachs",
+   "tier": 2
+  },
+  {
+   "answer": "Zackie Achmat",
+   "tier": 2
+  },
+  {
+   "answer": "Mamphela Ramphele",
+   "tier": 2
+  },
+  {
+   "answer": "Thuli Madonsela",
+   "tier": 2
+  },
+  {
+   "answer": "Graça Machel",
+   "tier": 2
+  },
+  {
+   "answer": "Samora Machel",
+   "tier": 2
+  },
+  {
+   "answer": "Eduardo Mondlane",
+   "tier": 2
+  },
+  {
+   "answer": "Amílcar Cabral",
+   "tier": 2
+  },
+  {
+   "answer": "Agostinho Neto",
+   "tier": 2
+  },
+  {
+   "answer": "Julius Nyerere",
+   "tier": 2,
+   "aliases": [
+    "Nyerere"
+   ]
+  },
+  {
+   "answer": "Dedan Kimathi",
+   "tier": 2
+  },
+  {
+   "answer": "Kenneth Kaunda",
+   "tier": 2,
+   "aliases": [
+    "Kaunda"
+   ]
+  },
+  {
+   "answer": "Seretse Khama",
+   "tier": 2
+  },
+  {
+   "answer": "Sam Nujoma",
+   "tier": 2
+  },
+  {
+   "answer": "Herman Toivo ya Toivo",
+   "tier": 2
+  },
+  {
+   "answer": "Joshua Nkomo",
+   "tier": 2
+  },
+  {
+   "answer": "Fela Kuti",
+   "tier": 2,
+   "aliases": [
+    "Fela"
+   ]
+  },
+  {
+   "answer": "Wole Soyinka",
+   "tier": 2,
+   "aliases": [
+    "Soyinka"
+   ]
+  },
+  {
+   "answer": "Chinua Achebe",
+   "tier": 2
+  },
+  {
+   "answer": "Ngũgĩ wa Thiong'o",
+   "tier": 2
+  },
+  {
+   "answer": "Funmilayo Ransome-Kuti",
+   "tier": 2
+  },
+  {
+   "answer": "Ellen Johnson Sirleaf",
+   "tier": 2
+  },
+  {
+   "answer": "Tawakkol Karman",
+   "tier": 2
+  },
+  {
+   "answer": "Malalai Joya",
+   "tier": 2
+  },
+  {
+   "answer": "Mukhtar Mai",
+   "tier": 2,
+   "aliases": [
+    "Mukhtaran Mai"
+   ]
+  },
+  {
+   "answer": "Asma Jahangir",
+   "tier": 2
+  },
+  {
+   "answer": "Abdul Sattar Edhi",
+   "tier": 2,
+   "aliases": [
+    "Edhi"
+   ]
+  },
+  {
+   "answer": "Baba Amte",
+   "tier": 2
+  },
+  {
+   "answer": "Medha Patkar",
+   "tier": 2
+  },
+  {
+   "answer": "Anna Hazare",
+   "tier": 2
+  },
+  {
+   "answer": "Arundhati Roy",
+   "tier": 2
+  },
+  {
+   "answer": "Vandana Shiva",
+   "tier": 2
+  },
+  {
+   "answer": "Irom Sharmila",
+   "tier": 2
+  },
+  {
+   "answer": "Savitribai Phule",
+   "tier": 2,
+   "aliases": [
+    "Phule"
+   ]
+  },
+  {
+   "answer": "Jyotirao Phule",
+   "tier": 2,
+   "aliases": [
+    "Jyotiba Phule"
+   ]
+  },
+  {
+   "answer": "Raja Ram Mohan Roy",
+   "tier": 2,
+   "aliases": [
+    "Ram Mohan Roy"
+   ]
+  },
+  {
+   "answer": "Ishwar Chandra Vidyasagar",
+   "tier": 2
+  },
+  {
+   "answer": "Sarojini Naidu",
+   "tier": 2
+  },
+  {
+   "answer": "Kasturba Gandhi",
+   "tier": 2
+  },
+  {
+   "answer": "Vinoba Bhave",
+   "tier": 2
+  },
+  {
+   "answer": "Khan Abdul Ghaffar Khan",
+   "tier": 2,
+   "aliases": [
+    "Badshah Khan",
+    "Frontier Gandhi"
+   ]
+  },
+  {
+   "answer": "Bhagat Singh",
+   "tier": 2
+  },
+  {
+   "answer": "Lala Lajpat Rai",
+   "tier": 2
+  },
+  {
+   "answer": "Bal Gangadhar Tilak",
+   "tier": 2,
+   "aliases": [
+    "Tilak"
+   ]
+  },
+  {
+   "answer": "Periyar",
+   "tier": 2,
+   "aliases": [
+    "E V Ramasamy"
+   ]
+  },
+  {
+   "answer": "Kanshi Ram",
+   "tier": 2
+  },
+  {
+   "answer": "Mahasweta Devi",
+   "tier": 2
+  },
+  {
+   "answer": "Teesta Setalvad",
+   "tier": 2
+  },
+  {
+   "answer": "Sunitha Krishnan",
+   "tier": 2
+  },
+  {
+   "answer": "Bezwada Wilson",
+   "tier": 2
+  },
+  {
+   "answer": "Ela Bhatt",
+   "tier": 2
+  },
+  {
+   "answer": "Aruna Roy",
+   "tier": 2
+  },
+  {
+   "answer": "Sampat Pal",
+   "tier": 2
+  },
+  {
+   "answer": "Sun Yat-sen",
+   "tier": 2
+  },
+  {
+   "answer": "Qiu Jin",
+   "tier": 2
+  },
+  {
+   "answer": "Wei Jingsheng",
+   "tier": 2
+  },
+  {
+   "answer": "Fang Lizhi",
+   "tier": 2
+  },
+  {
+   "answer": "Chai Ling",
+   "tier": 2
+  },
+  {
+   "answer": "Wang Dan",
+   "tier": 2
+  },
+  {
+   "answer": "Wuer Kaixi",
+   "tier": 2
+  },
+  {
+   "answer": "Tank Man",
+   "tier": 2
+  },
+  {
+   "answer": "Liu Xia",
+   "tier": 2
+  },
+  {
+   "answer": "Chen Guangcheng",
+   "tier": 2
+  },
+  {
+   "answer": "Ilham Tohti",
+   "tier": 2
+  },
+  {
+   "answer": "Rahile Dawut",
+   "tier": 2
+  },
+  {
+   "answer": "Joshua Wong",
+   "tier": 2
+  },
+  {
+   "answer": "Agnes Chow",
+   "tier": 2
+  },
+  {
+   "answer": "Nathan Law",
+   "tier": 2
+  },
+  {
+   "answer": "Jimmy Lai",
+   "tier": 2
+  },
+  {
+   "answer": "Martin Lee",
+   "tier": 2
+  },
+  {
+   "answer": "Benny Tai",
+   "tier": 2
+  },
+  {
+   "answer": "Ding Zilin",
+   "tier": 2
+  },
+  {
+   "answer": "Xu Zhiyong",
+   "tier": 2
+  },
+  {
+   "answer": "Gao Zhisheng",
+   "tier": 2
+  },
+  {
+   "answer": "Tenzin Delek Rinpoche",
+   "tier": 2
+  },
+  {
+   "answer": "Panchen Lama",
+   "tier": 2,
+   "aliases": [
+    "Gedhun Choekyi Nyima"
+   ]
+  },
+  {
+   "answer": "Lobsang Sangay",
+   "tier": 2
+  },
+  {
+   "answer": "Park Won-soon",
+   "tier": 2
+  },
+  {
+   "answer": "Ji Seong-ho",
+   "tier": 2
+  },
+  {
+   "answer": "Yeonmi Park",
+   "tier": 2,
+   "aliases": [
+    "Park Yeon-mi"
+   ]
+  },
+  {
+   "answer": "Shin Dong-hyuk",
+   "tier": 2
+  },
+  {
+   "answer": "Fusae Ichikawa",
+   "tier": 2
+  },
+  {
+   "answer": "Kanno Suga",
+   "tier": 2
+  },
+  {
+   "answer": "Corazon Aquino",
+   "tier": 2,
+   "aliases": [
+    "Cory Aquino"
+   ]
+  },
+  {
+   "answer": "Maria Ressa",
+   "tier": 2
+  },
+  {
+   "answer": "Leila de Lima",
+   "tier": 2
+  },
+  {
+   "answer": "José Rizal",
+   "tier": 2,
+   "aliases": [
+    "Rizal"
+   ]
+  },
+  {
+   "answer": "Andrés Bonifacio",
+   "tier": 2
+  },
+  {
+   "answer": "Gabriela Silang",
+   "tier": 2
+  },
+  {
+   "answer": "Thich Nhat Hanh",
+   "tier": 2
+  },
+  {
+   "answer": "Thích Quảng Đức",
+   "tier": 2
+  },
+  {
+   "answer": "Pham Doan Trang",
+   "tier": 2
+  },
+  {
+   "answer": "Sombath Somphone",
+   "tier": 2
+  },
+  {
+   "answer": "Sulak Sivaraksa",
+   "tier": 2
+  },
+  {
+   "answer": "Netiwit Chotiphatphaisal",
+   "tier": 2
+  },
+  {
+   "answer": "Panusaya Sithijirawattanakul",
+   "tier": 2
+  },
+  {
+   "answer": "Min Ko Naing",
+   "tier": 2
+  },
+  {
+   "answer": "Ma Thida",
+   "tier": 2
+  },
+  {
+   "answer": "Daw Khin Kyi",
+   "tier": 2
+  },
+  {
+   "answer": "U Thant",
+   "tier": 2
+  },
+  {
+   "answer": "Tan Malaka",
+   "tier": 2
+  },
+  {
+   "answer": "Munir Said Thalib",
+   "tier": 2,
+   "aliases": [
+    "Munir"
+   ]
+  },
+  {
+   "answer": "Kartini",
+   "tier": 2,
+   "aliases": [
+    "Raden Ajeng Kartini"
+   ]
+  },
+  {
+   "answer": "Pramoedya Ananta Toer",
+   "tier": 2
+  },
+  {
+   "answer": "Carlos Belo",
+   "tier": 2,
+   "aliases": [
+    "Bishop Belo"
+   ]
+  },
+  {
+   "answer": "Rosa Muki Bonaparte",
+   "tier": 2
+  },
+  {
+   "answer": "Antonio de Montesinos",
+   "tier": 2
+  },
+  {
+   "answer": "Túpac Amaru II",
+   "tier": 2,
+   "aliases": [
+    "Tupac Amaru"
+   ]
+  },
+  {
+   "answer": "Túpac Katari",
+   "tier": 2
+  },
+  {
+   "answer": "Juana Azurduy",
+   "tier": 2
+  },
+  {
+   "answer": "José Martí",
+   "tier": 2
+  },
+  {
+   "answer": "Emiliano Zapata",
+   "tier": 2,
+   "aliases": [
+    "Zapata"
+   ]
+  },
+  {
+   "answer": "Benito Juárez",
+   "tier": 2
+  },
+  {
+   "answer": "Subcomandante Marcos",
+   "tier": 2
+  },
+  {
+   "answer": "Óscar Arnulfo Romero",
+   "tier": 2,
+   "aliases": [
+    "Archbishop Romero"
+   ]
+  },
+  {
+   "answer": "Ignacio Ellacuría",
+   "tier": 2
+  },
+  {
+   "answer": "Dom Hélder Câmara",
+   "tier": 2,
+   "aliases": [
+    "Helder Camara"
+   ]
+  },
+  {
+   "answer": "Chico Mendes",
+   "tier": 2,
+   "aliases": [
+    "Mendes"
+   ]
+  },
+  {
+   "answer": "Dorothy Stang",
+   "tier": 2
+  },
+  {
+   "answer": "Marielle Franco",
+   "tier": 2
+  },
+  {
+   "answer": "Paulo Freire",
+   "tier": 2,
+   "aliases": [
+    "Freire"
+   ]
+  },
+  {
+   "answer": "Berta Cáceres",
+   "tier": 2
+  },
+  {
+   "answer": "Las Madres de la Plaza de Mayo",
+   "tier": 2,
+   "aliases": [
+    "Mothers of the Plaza de Mayo",
+    "Madres de Plaza de Mayo"
+   ]
+  },
+  {
+   "answer": "Estela de Carlotto",
+   "tier": 2
+  },
+  {
+   "answer": "Adolfo Pérez Esquivel",
+   "tier": 2
+  },
+  {
+   "answer": "Victor Jara",
+   "tier": 2
+  },
+  {
+   "answer": "Violeta Parra",
+   "tier": 2
+  },
+  {
+   "answer": "Camila Vallejo",
+   "tier": 2
+  },
+  {
+   "answer": "Gabriela Mistral",
+   "tier": 2
+  },
+  {
+   "answer": "Eva Perón",
+   "tier": 2,
+   "aliases": [
+    "Evita"
+   ]
+  },
+  {
+   "answer": "Oswaldo Payá",
+   "tier": 2
+  },
+  {
+   "answer": "Las Damas de Blanco",
+   "tier": 2,
+   "aliases": [
+    "Ladies in White"
+   ]
+  },
+  {
+   "answer": "Yoani Sánchez",
+   "tier": 2
+  },
+  {
+   "answer": "Guillermo Fariñas",
+   "tier": 2
+  },
+  {
+   "answer": "Leopoldo López",
+   "tier": 2
+  },
+  {
+   "answer": "María Corina Machado",
+   "tier": 2
+  },
+  {
+   "answer": "Óscar Arias",
+   "tier": 2
+  },
+  {
+   "answer": "Jean-Bertrand Aristide",
+   "tier": 2
+  },
+  {
+   "answer": "Jean-Jacques Dessalines",
+   "tier": 2
+  },
+  {
+   "answer": "Sam Sharpe",
+   "tier": 2
+  },
+  {
+   "answer": "Nanny of the Maroons",
+   "tier": 2,
+   "aliases": [
+    "Queen Nanny"
+   ]
+  },
+  {
+   "answer": "Paul Bogle",
+   "tier": 2
+  },
+  {
+   "answer": "Walter Rodney",
+   "tier": 2
+  },
+  {
+   "answer": "Claudia Jones",
+   "tier": 2
+  },
+  {
+   "answer": "Darcus Howe",
+   "tier": 2
+  },
+  {
+   "answer": "Olive Morris",
+   "tier": 2
+  },
+  {
+   "answer": "Doreen Lawrence",
+   "tier": 2,
+   "aliases": [
+    "Baroness Lawrence"
+   ]
+  },
+  {
+   "answer": "Benjamin Zephaniah",
+   "tier": 2,
+   "aliases": [
+    "Zephaniah"
+   ]
+  },
+  {
+   "answer": "Linton Kwesi Johnson",
+   "tier": 2
+  },
+  {
+   "answer": "Lord Woolley",
+   "tier": 2,
+   "aliases": [
+    "Simon Woolley"
+   ]
+  },
+  {
+   "answer": "Gina Miller",
+   "tier": 2
+  },
+  {
+   "answer": "Mary Ann Shadd",
+   "tier": 2
+  },
+  {
+   "answer": "Harriet Jacobs",
+   "tier": 2
+  },
+  {
+   "answer": "Henry Highland Garnet",
+   "tier": 2
+  },
+  {
+   "answer": "David Walker",
+   "tier": 2
+  },
+  {
+   "answer": "Nat Turner",
+   "tier": 2
+  },
+  {
+   "answer": "Denmark Vesey",
+   "tier": 2
+  },
+  {
+   "answer": "Gabriel Prosser",
+   "tier": 2
+  },
+  {
+   "answer": "Dred Scott",
+   "tier": 2
+  },
+  {
+   "answer": "Henry Box Brown",
+   "tier": 2
+  },
+  {
+   "answer": "William Lloyd Garrison",
+   "tier": 2,
+   "aliases": [
+    "Garrison"
+   ]
+  },
+  {
+   "answer": "Wendell Phillips",
+   "tier": 2
+  },
+  {
+   "answer": "Theodore Weld",
+   "tier": 2
+  },
+  {
+   "answer": "Angelina Grimké",
+   "tier": 2
+  },
+  {
+   "answer": "Sarah Grimké",
+   "tier": 2
+  },
+  {
+   "answer": "Levi Coffin",
+   "tier": 2
+  },
+  {
+   "answer": "William Still",
+   "tier": 2
+  },
+  {
+   "answer": "Thaddeus Stevens",
+   "tier": 2
+  },
+  {
+   "answer": "Charles Sumner",
+   "tier": 2
+  },
+  {
+   "answer": "Robert Smalls",
+   "tier": 2
+  },
+  {
+   "answer": "Mary Ellen Pleasant",
+   "tier": 2
+  },
+  {
+   "answer": "Elizabeth Freeman",
+   "tier": 2,
+   "aliases": [
+    "Mum Bett"
+   ]
+  },
+  {
+   "answer": "Phillis Wheatley",
+   "tier": 2
+  },
+  {
+   "answer": "Crispus Attucks",
+   "tier": 2
+  },
+  {
+   "answer": "Prince Hall",
+   "tier": 2
+  },
+  {
+   "answer": "Richard Allen",
+   "tier": 2
+  },
+  {
+   "answer": "Absalom Jones",
+   "tier": 2
+  },
+  {
+   "answer": "Paul Cuffe",
+   "tier": 2
+  },
+  {
+   "answer": "Martin Delany",
+   "tier": 2
+  },
+  {
+   "answer": "Elijah Muhammad",
+   "tier": 2
+  },
+  {
+   "answer": "Louis Farrakhan",
+   "tier": 2
+  },
+  {
+   "answer": "Betty Shabazz",
+   "tier": 2
+  },
+  {
+   "answer": "Mamie Till",
+   "tier": 2,
+   "aliases": [
+    "Mamie Till-Mobley"
+   ]
+  },
+  {
+   "answer": "Myrlie Evers",
+   "tier": 2,
+   "aliases": [
+    "Myrlie Evers-Williams"
+   ]
+  },
+  {
+   "answer": "Jim Zwerg",
+   "tier": 2
+  },
+  {
+   "answer": "James Peck",
+   "tier": 2
+  },
+  {
+   "answer": "Ernest Green",
+   "tier": 2
+  },
+  {
+   "answer": "Melba Pattillo Beals",
+   "tier": 2
+  },
+  {
+   "answer": "Minnijean Brown",
+   "tier": 2
+  },
+  {
+   "answer": "Oliver Brown",
+   "tier": 2
+  },
+  {
+   "answer": "Eleanor Holmes Norton",
+   "tier": 2
+  },
+  {
+   "answer": "Barbara Jordan",
+   "tier": 2
+  },
+  {
+   "answer": "Aurelia Browder",
+   "tier": 2
+  },
+  {
+   "answer": "Mary Louise Smith",
+   "tier": 2
+  },
+  {
+   "answer": "Irene Morgan",
+   "tier": 2
+  },
+  {
+   "answer": "Sarah Keys",
+   "tier": 2
+  },
+  {
+   "answer": "Elizabeth Jennings",
+   "tier": 2,
+   "aliases": [
+    "Elizabeth Jennings Graham"
+   ]
+  },
+  {
+   "answer": "Homer Plessy",
+   "tier": 2,
+   "aliases": [
+    "Plessy"
+   ]
+  },
+  {
+   "answer": "Marian Anderson",
+   "tier": 2
+  },
+  {
+   "answer": "Mahalia Jackson",
+   "tier": 2
+  },
+  {
+   "answer": "Tommie Smith",
+   "tier": 3
+  },
+  {
+   "answer": "John Carlos",
+   "tier": 3
+  },
+  {
+   "answer": "Peter Norman",
+   "tier": 3
+  },
+  {
+   "answer": "Andrew Goodman",
+   "tier": 3
+  },
+  {
+   "answer": "Michael Schwerner",
+   "tier": 3
+  },
+  {
+   "answer": "James Chaney",
+   "tier": 3
+  },
+  {
+   "answer": "Hans Scholl",
+   "tier": 3
+  },
+  {
+   "answer": "Nadezhda Tolokonnikova",
+   "tier": 3
+  },
+  {
+   "answer": "Maria Alyokhina",
+   "tier": 3
+  },
+  {
+   "answer": "Mildred Loving",
+   "tier": 3
+  },
+  {
+   "answer": "Richard Loving",
+   "tier": 3
+  },
+  {
+   "answer": "Elizabeth Eckford",
+   "tier": 3
+  },
+  {
+   "answer": "Linda Brown",
+   "tier": 3
+  },
+  {
+   "answer": "Paul Stephenson",
+   "tier": 3
+  },
+  {
+   "answer": "Tarana Burke",
+   "tier": 3
+  },
+  {
+   "answer": "Bertie Williams",
+   "tier": 3
+  },
+  {
+   "answer": "Mandawuy Yunupingu",
+   "tier": 3
+  },
+  {
+   "answer": "Jackie Robinson",
+   "tier": 3
+  },
+  {
+   "answer": "Arthur Ashe",
+   "tier": 3
+  },
+  {
+   "answer": "Billie Jean King",
+   "tier": 3
+  },
+  {
+   "answer": "Megan Rapinoe",
+   "tier": 3
+  },
+  {
+   "answer": "Marcus Rashford",
+   "tier": 3
+  },
+  {
+   "answer": "Nicky Winmar",
+   "tier": 3
+  },
+  {
+   "answer": "Michael Long",
+   "tier": 3
+  },
+  {
+   "answer": "Pussy Riot",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A group rather than one campaigner. The deep counts the whole crowd as one."
+    }
+   ]
+  },
+  {
+   "answer": "Little Rock Nine",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A group rather than one campaigner. The deep counts the whole crowd as one."
+    }
+   ]
+  },
+  {
+   "answer": "Freedom Riders",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A group rather than one campaigner. The deep counts the whole crowd as one."
+    }
+   ]
+  },
+  {
+   "answer": "Gurindji strikers",
+   "tier": 3,
+   "aliases": [
+    "Wave Hill walk-off"
+   ],
+   "lenient": [
+    {
+     "line": "A group rather than one campaigner. The deep counts the whole crowd as one."
+    }
+   ]
+  },
+  {
+   "answer": "Tent Embassy",
+   "tier": 3,
+   "aliases": [
+    "Aboriginal Tent Embassy"
+   ],
+   "lenient": [
+    {
+     "line": "A group rather than one campaigner. The deep counts the whole crowd as one."
+    }
+   ]
+  },
+  {
+   "answer": "Suffragettes of the WSPU",
+   "tier": 3,
+   "aliases": [
+    "WSPU"
+   ],
+   "lenient": [
+    {
+     "line": "A group rather than one campaigner. The deep counts the whole crowd as one."
+    }
+   ]
+  },
+  {
+   "answer": "Black Panthers",
+   "tier": 3,
+   "aliases": [
+    "Black Panther Party"
+   ],
+   "lenient": [
+    {
+     "line": "A group rather than one campaigner. The deep counts the whole crowd as one."
+    }
+   ]
+  },
+  {
+   "answer": "Me Too",
+   "tier": 3,
+   "aliases": [
+    "Me Too movement"
+   ],
+   "lenient": [
+    {
+     "line": "A group rather than one campaigner. The deep counts the whole crowd as one."
+    }
+   ]
+  },
+  {
+   "answer": "Charter 77",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A group rather than one campaigner. The deep counts the whole crowd as one."
+    }
+   ]
+  },
+  {
+   "answer": "Solidarity",
+   "tier": 3,
+   "aliases": [
+    "Solidarność"
+   ],
+   "lenient": [
+    {
+     "line": "A group rather than one campaigner. The deep counts the whole crowd as one."
+    }
+   ]
+  },
+  {
+   "answer": "Cathy Freeman",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Better known for something else, but they stood up for a cause. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Anne Frank",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Better known for something else, but they stood up for a cause. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Stephen Lawrence",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Better known for something else, but they stood up for a cause. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Jacinda Ardern",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Better known for something else, but they stood up for a cause. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Princess Diana",
+   "tier": 3,
+   "aliases": [
+    "Diana",
+    "Lady Di"
+   ],
+   "lenient": [
+    {
+     "line": "Better known for something else, but they stood up for a cause. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Lady Gaga",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Better known for something else, but they stood up for a cause. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Oprah Winfrey",
+   "tier": 3,
+   "aliases": [
+    "Oprah"
+   ],
+   "lenient": [
+    {
+     "line": "Better known for something else, but they stood up for a cause. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Ellen DeGeneres",
+   "tier": 3,
+   "aliases": [
+    "Ellen"
+   ],
+   "lenient": [
+    {
+     "line": "Better known for something else, but they stood up for a cause. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Elton John",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Better known for something else, but they stood up for a cause. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Freddie Mercury",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Better known for something else, but they stood up for a cause. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "John Lennon",
+   "tier": 3,
+   "aliases": [
+    "Lennon"
+   ],
+   "lenient": [
+    {
+     "line": "Better known for something else, but they stood up for a cause. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Yoko Ono",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Better known for something else, but they stood up for a cause. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Bob Marley",
+   "tier": 3,
+   "aliases": [
+    "Marley"
+   ],
+   "lenient": [
+    {
+     "line": "Better known for something else, but they stood up for a cause. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Joan Baez",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Better known for something else, but they stood up for a cause. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Bob Dylan",
+   "tier": 3,
+   "aliases": [
+    "Dylan"
+   ],
+   "lenient": [
+    {
+     "line": "Better known for something else, but they stood up for a cause. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Pete Seeger",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Better known for something else, but they stood up for a cause. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Woody Guthrie",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Better known for something else, but they stood up for a cause. The deep allows it."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Activist",
+   "aliases": [
+    "Campaigner",
+    "Protester",
+    "Suffragette",
+    "Suffragettes",
+    "Abolitionist",
+    "Human rights",
+    "Civil rights",
+    "Feminist",
+    "Freedom fighter",
+    "Black Lives Matter",
+    "BLM"
+   ],
+   "reason": "A cause or a kind of campaigner. Who?"
+  }
+ ],
+ "section": "World"
+}

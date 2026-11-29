@@ -1,0 +1,42 @@
+id: anatomy-heart-parts
+text: Name a part of the heart.
+flavor: The heart in the trench is the size of a church. Its valves open once a century.
+rules: Any chamber, valve, vessel, layer or other part of the human heart.
+section: Circulation
+---
+1 Atrium | Atria | Left atrium | Right atrium
+1 Ventricle | Ventricles | Left ventricle | Right ventricle
+1 Valves | Valve | Heart valves
+1 Aorta
+1 Arteries | Artery | Coronary arteries | Coronary artery
+1 Veins | Vein
+2 Chambers | Four chambers | Heart chambers
+2 Mitral valve | Bicuspid valve
+2 Tricuspid valve
+2 Aortic valve
+2 Pulmonary valve
+2 Pulmonary artery
+2 Pulmonary veins
+2 Vena cava | Superior vena cava | Inferior vena cava | Venae cavae
+2 Septum | Interventricular septum | Atrial septum
+2 Heart muscle | Myocardium | Cardiac muscle
+2 Pericardium :: The pericardium is the tough bag of tissue around the heart.
+2 Endocardium | Epicardium
+2 Pacemaker | Sinoatrial node | SA node | Sinus node :: The sinoatrial node in the right atrium is the heart's natural pacemaker.
+2 Atrioventricular node | AV node
+2 Bundle of His | Purkinje fibres | Purkinje fibers
+2 Chordae tendineae | Heart strings :: The chordae tendineae, the "heart strings", hold the valves shut when the heart squeezes.
+2 Papillary muscles
+2 Apex | Base
+2 Coronary sinus
+2 Auricle | Atrial appendage | Left atrial appendage
+2 Ductus arteriosus | Foramen ovale :: Before birth, blood skips the lungs through two shortcuts that usually close soon after birth: the foramen ovale and the ductus arteriosus.
+2 Cusps | Leaflets | Valve leaflets
+2 Electrical system | Conduction system
+2 Left anterior descending artery | LAD | Widowmaker :: The left anterior descending artery is nicknamed the "widowmaker", as a blockage there is so often fatal.
+3 Trabeculae carneae
+3 Moderator band
+3 Fossa ovalis
+3 Ligamentum arteriosum
+3 Annulus | Fibrous skeleton
+6 Crista terminalis :: The crista terminalis is a ridge of muscle inside the right atrium, marking where two parts of the embryo's heart joined.

@@ -1,0 +1,1133 @@
+{
+ "id": "languages-yiddish-loanwords",
+ "text": "Name a word English has borrowed from Yiddish.",
+ "category": "language",
+ "flavor": "Chutzpah, schmooze and a little kvetching. The deep has been called a schlemiel, and it took it well.",
+ "rules": "Any English word that came from Yiddish, with any common spelling.",
+ "answers": [
+  {
+   "answer": "Chutzpah",
+   "aliases": [
+    "Chutzpa",
+    "Hutzpah",
+    "Chutspah",
+    "Chuzpah",
+    "Hutzpa"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Glitch",
+   "tier": 1
+  },
+  {
+   "answer": "Schmooze",
+   "aliases": [
+    "Shmooze",
+    "Schmoozing",
+    "Schmoozer",
+    "Shmoozing",
+    "Schmoose"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Klutz",
+   "aliases": [
+    "Klutzy",
+    "Klots"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kosher",
+   "aliases": [
+    "Not kosher",
+    "Kasher"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bagel",
+   "aliases": [
+    "Bagels",
+    "Beigel",
+    "Beygl"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Oy vey",
+   "aliases": [
+    "Oy",
+    "Oy vey iz mir",
+    "Oi vey",
+    "Oy veh",
+    "Oy gevalt",
+    "Oy vay",
+    "Oi vay"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kvetch",
+   "aliases": [
+    "Kvetching",
+    "Kvetcher",
+    "Kvetchy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Schmuck",
+   "aliases": [
+    "Shmuck",
+    "Schmuk",
+    "Shmok"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Schlep",
+   "aliases": [
+    "Shlep",
+    "Schlepp",
+    "Schlepping",
+    "Shlepping",
+    "Schlepper",
+    "Shlepper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spiel",
+   "aliases": [
+    "Shpiel",
+    "Sales spiel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mensch",
+   "aliases": [
+    "Mensh",
+    "Menschy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Maven",
+   "aliases": [
+    "Mavin",
+    "Mayvin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nosh",
+   "aliases": [
+    "Noshing",
+    "Noshery"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shtick",
+   "aliases": [
+    "Schtick",
+    "Shtik"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tchotchke",
+   "aliases": [
+    "Chotchke",
+    "Tsatske",
+    "Tchochke",
+    "Tsatskele",
+    "Chachke"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Schmaltz",
+   "aliases": [
+    "Schmaltzy",
+    "Shmaltz",
+    "Shmaltzy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kitsch",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "That one is German, though Yiddish speakers used it too. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Zilch",
+   "aliases": [
+    "Zilch-o"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shmear",
+   "aliases": [
+    "Schmear"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lox",
+   "tier": 2
+  },
+  {
+   "answer": "Pastrami",
+   "tier": 2
+  },
+  {
+   "answer": "Latke",
+   "aliases": [
+    "Latkes",
+    "Latka"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blintz",
+   "aliases": [
+    "Blintzes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Knish",
+   "aliases": [
+    "Knishes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kibitz",
+   "aliases": [
+    "Kibbitz",
+    "Kibitzer",
+    "Kibitzing",
+    "Kibbitzer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Meshuga",
+   "aliases": [
+    "Meshugga",
+    "Meshuggener",
+    "Meshuggah",
+    "Meshugah",
+    "Meshugana",
+    "Meshuggeneh"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nebbish",
+   "aliases": [
+    "Nebish",
+    "Nebekh",
+    "Nebech"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nudnik",
+   "tier": 2
+  },
+  {
+   "answer": "Putz",
+   "aliases": [
+    "Putzing around"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Schlemiel",
+   "aliases": [
+    "Shlemiel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Schlimazel",
+   "aliases": [
+    "Shlimazel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Schnoz",
+   "aliases": [
+    "Schnozz",
+    "Schnozzle",
+    "Shnoz"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shmutz",
+   "aliases": [
+    "Schmutz"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shalom",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Hebrew more than Yiddish, but Yiddish speakers use it too. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Mazel tov",
+   "aliases": [
+    "Mazal tov",
+    "Mazel",
+    "Mazal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yenta",
+   "aliases": [
+    "Yente"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bubbe",
+   "tier": 3,
+   "aliases": [
+    "Bubbie",
+    "Bubby"
+   ]
+  },
+  {
+   "answer": "Zayde",
+   "tier": 3
+  },
+  {
+   "answer": "Gelt",
+   "tier": 3
+  },
+  {
+   "answer": "Ganef",
+   "aliases": [
+    "Gonif"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gesundheit",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "German really, but American Jews spread it. The deep says bless you."
+    }
+   ]
+  },
+  {
+   "answer": "Glitzy",
+   "aliases": [
+    "Glitz"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bupkis",
+   "aliases": [
+    "Bubkes",
+    "Bupkus",
+    "Bubkis",
+    "Bubkus",
+    "Bobkes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dreck",
+   "tier": 3
+  },
+  {
+   "answer": "Fress",
+   "tier": 3
+  },
+  {
+   "answer": "Kvell",
+   "aliases": [
+    "Kvelling"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kishkes",
+   "tier": 3
+  },
+  {
+   "answer": "Megillah",
+   "aliases": [
+    "Whole megillah"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mishmash",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Older than Yiddish, but Yiddish gave it a boost. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Mitzvah",
+   "tier": 3
+  },
+  {
+   "answer": "Nu",
+   "aliases": [
+    "Nu so"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Plotz",
+   "tier": 3
+  },
+  {
+   "answer": "Schlock",
+   "aliases": [
+    "Shlock",
+    "Schlocky"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Schmatte",
+   "aliases": [
+    "Shmatte",
+    "Shmatte business"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Schmo",
+   "aliases": [
+    "Shmo",
+    "Schmoe",
+    "Shmoe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Schvitz",
+   "aliases": [
+    "Shvitz"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shamus",
+   "tier": 3
+  },
+  {
+   "answer": "Shlub",
+   "aliases": [
+    "Schlub",
+    "Shlubby",
+    "Zhlub",
+    "Schlubby"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shtetl",
+   "tier": 3
+  },
+  {
+   "answer": "Shul",
+   "tier": 3
+  },
+  {
+   "answer": "Shmendrik",
+   "tier": 3
+  },
+  {
+   "answer": "Tush",
+   "aliases": [
+    "Tushie",
+    "Tuchus",
+    "Tuches",
+    "Tukhes",
+    "Tochis",
+    "Tuchis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Verklempt",
+   "aliases": [
+    "Farklempt",
+    "Ferklempt",
+    "Verclempt"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yarmulke",
+   "aliases": [
+    "Yarmulka",
+    "Yamaka",
+    "Yarmelke"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bialy",
+   "tier": 3
+  },
+  {
+   "answer": "Challah",
+   "aliases": [
+    "Chala",
+    "Hallah",
+    "Halla"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gefilte fish",
+   "aliases": [
+    "Gefilte",
+    "Gefilta fish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kugel",
+   "tier": 3
+  },
+  {
+   "answer": "Rugelach",
+   "aliases": [
+    "Rugalach",
+    "Rugelah"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Klezmer",
+   "tier": 4
+  },
+  {
+   "answer": "Fartootst",
+   "aliases": [
+    "Farblondzhet"
+   ],
+   "tier": 6,
+   "lore": "Yiddish for muddled and befuddled, or utterly lost. A few New Yorkers still use them, usually about the subway."
+  },
+  {
+   "answer": "Shmendrick",
+   "tier": 2
+  },
+  {
+   "answer": "Shnorrer",
+   "tier": 2,
+   "aliases": [
+    "Schnorrer"
+   ]
+  },
+  {
+   "answer": "Shikse",
+   "tier": 2,
+   "aliases": [
+    "Shiksa",
+    "Shiksah"
+   ]
+  },
+  {
+   "answer": "Goy",
+   "tier": 2,
+   "aliases": [
+    "Goyim"
+   ]
+  },
+  {
+   "answer": "Landsman",
+   "tier": 2,
+   "aliases": [
+    "Landsmen"
+   ]
+  },
+  {
+   "answer": "Haimish",
+   "tier": 2,
+   "aliases": [
+    "Heimish",
+    "Haimisch"
+   ]
+  },
+  {
+   "answer": "Yiddishkeit",
+   "tier": 2
+  },
+  {
+   "answer": "Shmegegge",
+   "tier": 2,
+   "aliases": [
+    "Schmegegge",
+    "Shmegeggy"
+   ]
+  },
+  {
+   "answer": "Shlemazl",
+   "tier": 2
+  },
+  {
+   "answer": "Shmatta",
+   "tier": 2
+  },
+  {
+   "answer": "Shtup",
+   "tier": 2
+  },
+  {
+   "answer": "Schlong",
+   "tier": 2
+  },
+  {
+   "answer": "Schmutter",
+   "tier": 2
+  },
+  {
+   "answer": "Futz",
+   "tier": 2,
+   "aliases": [
+    "Futzing",
+    "Futz around"
+   ]
+  },
+  {
+   "answer": "Fakakta",
+   "tier": 2,
+   "aliases": [
+    "Farkakte",
+    "Fercockt"
+   ]
+  },
+  {
+   "answer": "Farshtunken",
+   "tier": 2
+  },
+  {
+   "answer": "Farmisht",
+   "tier": 2,
+   "aliases": [
+    "Fermisht"
+   ]
+  },
+  {
+   "answer": "Fatootsed",
+   "tier": 2
+  },
+  {
+   "answer": "Ferschlugginer",
+   "tier": 2,
+   "aliases": [
+    "Farshlugginer"
+   ]
+  },
+  {
+   "answer": "Kibosh",
+   "tier": 2,
+   "aliases": [
+    "Put the kibosh on"
+   ]
+  },
+  {
+   "answer": "Nudge",
+   "tier": 2,
+   "aliases": [
+    "Noodge",
+    "Nudzh"
+   ]
+  },
+  {
+   "answer": "Pisher",
+   "tier": 2,
+   "aliases": [
+    "Pisherke"
+   ]
+  },
+  {
+   "answer": "Momzer",
+   "tier": 2,
+   "aliases": [
+    "Mamzer",
+    "Momser"
+   ]
+  },
+  {
+   "answer": "Shnook",
+   "tier": 2,
+   "aliases": [
+    "Schnook"
+   ]
+  },
+  {
+   "answer": "Shtunk",
+   "tier": 2
+  },
+  {
+   "answer": "Trayf",
+   "tier": 2,
+   "aliases": [
+    "Treyf",
+    "Treif",
+    "Traif"
+   ]
+  },
+  {
+   "answer": "Milchig",
+   "tier": 2
+  },
+  {
+   "answer": "Fleishig",
+   "tier": 2,
+   "aliases": [
+    "Fleishik"
+   ]
+  },
+  {
+   "answer": "Pareve",
+   "tier": 2,
+   "aliases": [
+    "Parve"
+   ]
+  },
+  {
+   "answer": "Shabbos",
+   "tier": 2,
+   "aliases": [
+    "Shabbes"
+   ]
+  },
+  {
+   "answer": "Shiva",
+   "tier": 2,
+   "aliases": [
+    "Sitting shiva"
+   ]
+  },
+  {
+   "answer": "Kaddish",
+   "tier": 2
+  },
+  {
+   "answer": "Yahrzeit",
+   "tier": 2,
+   "aliases": [
+    "Yortsayt"
+   ]
+  },
+  {
+   "answer": "Bris",
+   "tier": 2
+  },
+  {
+   "answer": "Bar mitzvah",
+   "tier": 2,
+   "aliases": [
+    "Bat mitzvah",
+    "Bas mitzvah"
+   ]
+  },
+  {
+   "answer": "Chuppah",
+   "tier": 2,
+   "aliases": [
+    "Huppah"
+   ]
+  },
+  {
+   "answer": "Mazel und brocha",
+   "tier": 2
+  },
+  {
+   "answer": "L'chaim",
+   "tier": 2,
+   "aliases": [
+    "Lechaim",
+    "L'chayim"
+   ]
+  },
+  {
+   "answer": "Kaynahora",
+   "tier": 2,
+   "aliases": [
+    "Kineahora",
+    "Keyn eyn hore"
+   ]
+  },
+  {
+   "answer": "Gey gezunterheyt",
+   "tier": 2
+  },
+  {
+   "answer": "Gezunterheit",
+   "tier": 2
+  },
+  {
+   "answer": "Zei gezunt",
+   "tier": 2
+  },
+  {
+   "answer": "Feh",
+   "tier": 2
+  },
+  {
+   "answer": "Ech",
+   "tier": 2
+  },
+  {
+   "answer": "Gevalt",
+   "tier": 2,
+   "aliases": [
+    "Gevald"
+   ]
+  },
+  {
+   "answer": "Halevai",
+   "tier": 2
+  },
+  {
+   "answer": "Takeh",
+   "tier": 2
+  },
+  {
+   "answer": "Nisht",
+   "tier": 2
+  },
+  {
+   "answer": "Avade",
+   "tier": 2
+  },
+  {
+   "answer": "Schmutzig",
+   "tier": 2
+  },
+  {
+   "answer": "Pupik",
+   "tier": 2,
+   "aliases": [
+    "Pupick"
+   ]
+  },
+  {
+   "answer": "Punim",
+   "tier": 2,
+   "aliases": [
+    "Ponem"
+   ]
+  },
+  {
+   "answer": "Keppie",
+   "tier": 2,
+   "aliases": [
+    "Keppe"
+   ]
+  },
+  {
+   "answer": "Bubbeleh",
+   "tier": 2,
+   "aliases": [
+    "Bubeleh",
+    "Bubele"
+   ]
+  },
+  {
+   "answer": "Tateleh",
+   "tier": 2,
+   "aliases": [
+    "Tatele"
+   ]
+  },
+  {
+   "answer": "Mamaleh",
+   "tier": 2,
+   "aliases": [
+    "Mameleh"
+   ]
+  },
+  {
+   "answer": "Zaydie",
+   "tier": 2,
+   "aliases": [
+    "Zaidy",
+    "Zeide"
+   ]
+  },
+  {
+   "answer": "Tante",
+   "tier": 2
+  },
+  {
+   "answer": "Mishpocha",
+   "tier": 2,
+   "aliases": [
+    "Mishpacha",
+    "Mishpokhe"
+   ]
+  },
+  {
+   "answer": "Machatunim",
+   "tier": 2,
+   "aliases": [
+    "Machetunim"
+   ]
+  },
+  {
+   "answer": "Yichus",
+   "tier": 2
+  },
+  {
+   "answer": "Naches",
+   "tier": 2,
+   "aliases": [
+    "Nachas"
+   ]
+  },
+  {
+   "answer": "Tsuris",
+   "tier": 2,
+   "aliases": [
+    "Tsoris",
+    "Tzuris"
+   ]
+  },
+  {
+   "answer": "Shanda",
+   "tier": 2,
+   "aliases": [
+    "Shonda"
+   ]
+  },
+  {
+   "answer": "Bobbe meise",
+   "tier": 2,
+   "aliases": [
+    "Bubbe meise",
+    "Bubbe mayseh"
+   ]
+  },
+  {
+   "answer": "Gornisht",
+   "tier": 2,
+   "aliases": [
+    "Gornicht"
+   ]
+  },
+  {
+   "answer": "Bisl",
+   "tier": 2,
+   "aliases": [
+    "Bissel"
+   ]
+  },
+  {
+   "answer": "Macher",
+   "tier": 2,
+   "aliases": [
+    "Makher"
+   ]
+  },
+  {
+   "answer": "Gantseh macher",
+   "tier": 2,
+   "aliases": [
+    "Big macher"
+   ]
+  },
+  {
+   "answer": "Tummler",
+   "tier": 2,
+   "aliases": [
+    "Tumler"
+   ]
+  },
+  {
+   "answer": "Kochleffel",
+   "tier": 2
+  },
+  {
+   "answer": "Balabusta",
+   "tier": 2,
+   "aliases": [
+    "Baleboste"
+   ]
+  },
+  {
+   "answer": "Kaffeeklatsch",
+   "tier": 2
+  },
+  {
+   "answer": "Shpritz",
+   "tier": 2,
+   "aliases": [
+    "Spritz"
+   ]
+  },
+  {
+   "answer": "Babka",
+   "tier": 2
+  },
+  {
+   "answer": "Hamantaschen",
+   "tier": 2,
+   "aliases": [
+    "Hamantash"
+   ]
+  },
+  {
+   "answer": "Kreplach",
+   "tier": 2
+  },
+  {
+   "answer": "Kasha",
+   "tier": 2,
+   "aliases": [
+    "Kasha varnishkes"
+   ]
+  },
+  {
+   "answer": "Cholent",
+   "tier": 2,
+   "aliases": [
+    "Tsholnt"
+   ]
+  },
+  {
+   "answer": "Tzimmes",
+   "tier": 2,
+   "aliases": [
+    "Tsimmes",
+    "Tsimes"
+   ]
+  },
+  {
+   "answer": "Mandelbrot",
+   "tier": 2,
+   "aliases": [
+    "Mandel bread"
+   ]
+  },
+  {
+   "answer": "Matzo ball",
+   "tier": 2,
+   "aliases": [
+    "Matzah ball",
+    "Knaidel",
+    "Kneidlach"
+   ]
+  },
+  {
+   "answer": "Matzo",
+   "tier": 2,
+   "aliases": [
+    "Matzah",
+    "Matza"
+   ]
+  },
+  {
+   "answer": "Schav",
+   "tier": 2
+  },
+  {
+   "answer": "Lokshen",
+   "tier": 2,
+   "aliases": [
+    "Lokshen kugel"
+   ]
+  },
+  {
+   "answer": "Kichel",
+   "tier": 2,
+   "aliases": [
+    "Kichlach"
+   ]
+  },
+  {
+   "answer": "Teiglach",
+   "tier": 2
+  },
+  {
+   "answer": "Flanken",
+   "tier": 2
+  },
+  {
+   "answer": "Kishka",
+   "tier": 2,
+   "aliases": [
+    "Stuffed derma"
+   ]
+  },
+  {
+   "answer": "Gribenes",
+   "tier": 2,
+   "aliases": [
+    "Grieven"
+   ]
+  },
+  {
+   "answer": "Shmaltz herring",
+   "tier": 2
+  },
+  {
+   "answer": "Chopped liver",
+   "tier": 2
+  },
+  {
+   "answer": "Pletzel",
+   "tier": 2
+  },
+  {
+   "answer": "Shmura matzo",
+   "tier": 2
+  },
+  {
+   "answer": "Shpilkes",
+   "aliases": [
+    "Shpilkis"
+   ],
+   "tier": 2
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Yiddish word",
+   "aliases": [
+    "Hebrew",
+    "Jewish",
+    "German"
+   ],
+   "reason": "Which word? The deep wants an example."
+  }
+ ],
+ "section": "Borrowed words"
+}

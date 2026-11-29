@@ -1,0 +1,2880 @@
+{
+ "id": "languages-palindromes",
+ "text": "Name a palindrome: a word or phrase that reads the same backwards.",
+ "category": "language",
+ "flavor": "The same forwards and backwards, like something waiting for you at both ends of a tunnel.",
+ "rules": "Any real word, name or well-known phrase, in any language, that reads the same backwards, ignoring spaces and punctuation. Spelling must be exact.",
+ "exact": true,
+ "answers": [
+  {
+   "answer": "Racecar",
+   "tier": 1,
+   "lore": "Probably the most famous palindrome in English, which makes it the most common answer too."
+  },
+  {
+   "answer": "Level",
+   "tier": 1
+  },
+  {
+   "answer": "Kayak",
+   "tier": 1
+  },
+  {
+   "answer": "Radar",
+   "tier": 1
+  },
+  {
+   "answer": "Mum",
+   "tier": 1
+  },
+  {
+   "answer": "Dad",
+   "tier": 1
+  },
+  {
+   "answer": "Mom",
+   "tier": 1
+  },
+  {
+   "answer": "Noon",
+   "tier": 1
+  },
+  {
+   "answer": "Wow",
+   "tier": 1
+  },
+  {
+   "answer": "Madam",
+   "tier": 1
+  },
+  {
+   "answer": "Civic",
+   "tier": 1
+  },
+  {
+   "answer": "Anna",
+   "tier": 1
+  },
+  {
+   "answer": "Hannah",
+   "tier": 1
+  },
+  {
+   "answer": "Bob",
+   "tier": 1
+  },
+  {
+   "answer": "Eve",
+   "tier": 1
+  },
+  {
+   "answer": "Refer",
+   "tier": 2
+  },
+  {
+   "answer": "Rotor",
+   "tier": 2
+  },
+  {
+   "answer": "Peep",
+   "tier": 2
+  },
+  {
+   "answer": "Pop",
+   "tier": 2
+  },
+  {
+   "answer": "Pip",
+   "tier": 2
+  },
+  {
+   "answer": "Pup",
+   "tier": 2
+  },
+  {
+   "answer": "Nun",
+   "tier": 2
+  },
+  {
+   "answer": "Gag",
+   "tier": 2
+  },
+  {
+   "answer": "Eye",
+   "tier": 2
+  },
+  {
+   "answer": "Ewe",
+   "tier": 2
+  },
+  {
+   "answer": "Did",
+   "tier": 2
+  },
+  {
+   "answer": "Deed",
+   "tier": 2
+  },
+  {
+   "answer": "Tot",
+   "tier": 2
+  },
+  {
+   "answer": "Toot",
+   "tier": 2
+  },
+  {
+   "answer": "Tenet",
+   "tier": 2,
+   "lore": "Christopher Nolan named a whole time-reversing film after it."
+  },
+  {
+   "answer": "Otto",
+   "tier": 2
+  },
+  {
+   "answer": "Abba",
+   "tier": 2,
+   "lore": "The band's name reads the same both ways, and their logo flips the first B to make a mirror image."
+  },
+  {
+   "answer": "Poop",
+   "tier": 2
+  },
+  {
+   "answer": "Gig",
+   "tier": 2
+  },
+  {
+   "answer": "Bib",
+   "tier": 2
+  },
+  {
+   "answer": "Nan",
+   "tier": 2
+  },
+  {
+   "answer": "Never odd or even",
+   "tier": 2
+  },
+  {
+   "answer": "Step on no pets",
+   "tier": 2
+  },
+  {
+   "answer": "Was it a car or a cat I saw",
+   "tier": 2
+  },
+  {
+   "answer": "Taco cat",
+   "tier": 2
+  },
+  {
+   "answer": "Madam, I'm Adam",
+   "tier": 2
+  },
+  {
+   "answer": "A man, a plan, a canal: Panama",
+   "tier": 2
+  },
+  {
+   "answer": "Boob",
+   "tier": 2
+  },
+  {
+   "answer": "Ma'am",
+   "tier": 2
+  },
+  {
+   "answer": "SOS",
+   "tier": 2,
+   "lore": "ABBA's 1975 hit SOS: a palindrome, sung by a palindrome."
+  },
+  {
+   "answer": "LOL",
+   "tier": 2
+  },
+  {
+   "answer": "Redder",
+   "tier": 3
+  },
+  {
+   "answer": "Reviver",
+   "tier": 3
+  },
+  {
+   "answer": "Rotator",
+   "tier": 3
+  },
+  {
+   "answer": "Deified",
+   "tier": 3
+  },
+  {
+   "answer": "Repaper",
+   "tier": 3
+  },
+  {
+   "answer": "Sees",
+   "tier": 3
+  },
+  {
+   "answer": "Solos",
+   "tier": 3
+  },
+  {
+   "answer": "Stats",
+   "tier": 3
+  },
+  {
+   "answer": "Sagas",
+   "tier": 3
+  },
+  {
+   "answer": "Sexes",
+   "tier": 3
+  },
+  {
+   "answer": "Kook",
+   "tier": 3
+  },
+  {
+   "answer": "Naan",
+   "tier": 3
+  },
+  {
+   "answer": "Tat",
+   "tier": 3
+  },
+  {
+   "answer": "Pep",
+   "tier": 3
+  },
+  {
+   "answer": "Dud",
+   "tier": 3
+  },
+  {
+   "answer": "Huh",
+   "tier": 3
+  },
+  {
+   "answer": "Sis",
+   "tier": 3
+  },
+  {
+   "answer": "Tut",
+   "tier": 3
+  },
+  {
+   "answer": "Yay",
+   "tier": 3
+  },
+  {
+   "answer": "Aha",
+   "tier": 3
+  },
+  {
+   "answer": "Ada",
+   "tier": 3
+  },
+  {
+   "answer": "Ava",
+   "tier": 3
+  },
+  {
+   "answer": "Elle",
+   "tier": 3
+  },
+  {
+   "answer": "Able was I ere I saw Elba",
+   "tier": 3
+  },
+  {
+   "answer": "No lemon, no melon",
+   "tier": 3
+  },
+  {
+   "answer": "Eke",
+   "tier": 3
+  },
+  {
+   "answer": "Ere",
+   "tier": 3
+  },
+  {
+   "answer": "Tit",
+   "tier": 3
+  },
+  {
+   "answer": "Tut-tut",
+   "tier": 3
+  },
+  {
+   "answer": "Pull-up",
+   "tier": 3
+  },
+  {
+   "answer": "Heh",
+   "tier": 3
+  },
+  {
+   "answer": "Hah",
+   "tier": 3
+  },
+  {
+   "answer": "Mam",
+   "tier": 3
+  },
+  {
+   "answer": "Non",
+   "tier": 3
+  },
+  {
+   "answer": "Was it a cat I saw",
+   "tier": 3
+  },
+  {
+   "answer": "Was it a rat I saw",
+   "tier": 3
+  },
+  {
+   "answer": "Mmm",
+   "aliases": [
+    "Mmmm",
+    "Mmmmm"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sus",
+   "tier": 3
+  },
+  {
+   "answer": "AKA",
+   "tier": 3
+  },
+  {
+   "answer": "TNT",
+   "tier": 3
+  },
+  {
+   "answer": "Ana",
+   "tier": 3
+  },
+  {
+   "answer": "Ono",
+   "tier": 3
+  },
+  {
+   "answer": "Idi",
+   "tier": 3
+  },
+  {
+   "answer": "Aya",
+   "tier": 3
+  },
+  {
+   "answer": "Aja",
+   "tier": 3
+  },
+  {
+   "answer": "Lon Nol",
+   "tier": 3
+  },
+  {
+   "answer": "Pip-pip",
+   "tier": 3
+  },
+  {
+   "answer": "Wonton? Not now",
+   "tier": 3
+  },
+  {
+   "answer": "Dennis sinned",
+   "tier": 3
+  },
+  {
+   "answer": "Dennis and Edna sinned",
+   "tier": 3
+  },
+  {
+   "answer": "Pull up if I pull up",
+   "tier": 3
+  },
+  {
+   "answer": "I did, did I?",
+   "tier": 3
+  },
+  {
+   "answer": "Avid diva",
+   "aliases": [
+    "Diva avid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wet stew",
+   "tier": 3
+  },
+  {
+   "answer": "Desserts stressed",
+   "tier": 3
+  },
+  {
+   "answer": "Amor, Roma",
+   "tier": 3
+  },
+  {
+   "answer": "Roma amor",
+   "tier": 3
+  },
+  {
+   "answer": "A Toyota's a Toyota",
+   "tier": 3
+  },
+  {
+   "answer": "Ten animals I slam in a net",
+   "tier": 3
+  },
+  {
+   "answer": "Never even",
+   "tier": 3
+  },
+  {
+   "answer": "Now I won",
+   "tier": 3
+  },
+  {
+   "answer": "Drawer reward",
+   "aliases": [
+    "Reward drawer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Star rats",
+   "aliases": [
+    "Rats star"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mood doom",
+   "aliases": [
+    "Doom mood"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "I prefer pi",
+   "tier": 3
+  },
+  {
+   "answer": "Minim",
+   "tier": 4
+  },
+  {
+   "answer": "Shahs",
+   "tier": 4
+  },
+  {
+   "answer": "Malayalam",
+   "tier": 4,
+   "lore": "A language of southern India whose own name is a palindrome."
+  },
+  {
+   "answer": "Pap",
+   "tier": 4
+  },
+  {
+   "answer": "Oho",
+   "tier": 4
+  },
+  {
+   "answer": "Asa",
+   "tier": 4
+  },
+  {
+   "answer": "Lil",
+   "tier": 4
+  },
+  {
+   "answer": "Viv",
+   "tier": 4
+  },
+  {
+   "answer": "Aviva",
+   "tier": 4
+  },
+  {
+   "answer": "Oxo",
+   "tier": 4
+  },
+  {
+   "answer": "Too hot to hoot",
+   "tier": 4
+  },
+  {
+   "answer": "Do geese see God",
+   "tier": 4
+  },
+  {
+   "answer": "Mr Owl ate my metal worm",
+   "tier": 4
+  },
+  {
+   "answer": "Rats live on no evil star",
+   "tier": 4
+  },
+  {
+   "answer": "Top spot",
+   "tier": 4
+  },
+  {
+   "answer": "Nurses run",
+   "tier": 4
+  },
+  {
+   "answer": "Borrow or rob",
+   "tier": 4
+  },
+  {
+   "answer": "Don't nod",
+   "tier": 4
+  },
+  {
+   "answer": "Bub",
+   "tier": 4
+  },
+  {
+   "answer": "Zzz",
+   "aliases": [
+    "Zzzz",
+    "Zzzzz"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mm",
+   "tier": 4
+  },
+  {
+   "answer": "Tet",
+   "tier": 4
+  },
+  {
+   "answer": "Redivider",
+   "tier": 4
+  },
+  {
+   "answer": "Xanax",
+   "tier": 4
+  },
+  {
+   "answer": "A Santa at NASA",
+   "tier": 4
+  },
+  {
+   "answer": "Go hang a salami, I'm a lasagna hog",
+   "tier": 4
+  },
+  {
+   "answer": "Madam, in Eden I'm Adam",
+   "tier": 4
+  },
+  {
+   "answer": "Dammit, I'm mad",
+   "tier": 4
+  },
+  {
+   "answer": "Yreka Bakery",
+   "tier": 4
+  },
+  {
+   "answer": "Sit on a potato pan, Otis",
+   "tier": 4
+  },
+  {
+   "answer": "No x in Nixon",
+   "tier": 4
+  },
+  {
+   "answer": "Rise to vote, sir",
+   "tier": 4
+  },
+  {
+   "answer": "Draw, O coward",
+   "tier": 4
+  },
+  {
+   "answer": "Stack cats",
+   "tier": 4
+  },
+  {
+   "answer": "Lonely Tylenol",
+   "tier": 4
+  },
+  {
+   "answer": "UFO tofu",
+   "tier": 4
+  },
+  {
+   "answer": "Stressed desserts",
+   "tier": 4
+  },
+  {
+   "answer": "Sator Arepo Tenet Opera Rotas",
+   "tier": 4
+  },
+  {
+   "answer": "Saippuakauppias",
+   "tier": 4
+  },
+  {
+   "answer": "Reconocer",
+   "tier": 4
+  },
+  {
+   "answer": "Somos",
+   "tier": 4
+  },
+  {
+   "answer": "Oso",
+   "tier": 4
+  },
+  {
+   "answer": "Ojo",
+   "tier": 4
+  },
+  {
+   "answer": "Rentner",
+   "tier": 4
+  },
+  {
+   "answer": "Été",
+   "tier": 4
+  },
+  {
+   "answer": "Aibohphobia",
+   "tier": 4,
+   "lore": "A joke word for the fear of palindromes, and a palindrome itself. The deep allows it."
+  },
+  {
+   "answer": "Kek",
+   "tier": 4
+  },
+  {
+   "answer": "Aga",
+   "tier": 4
+  },
+  {
+   "answer": "Amma",
+   "tier": 4
+  },
+  {
+   "answer": "Appa",
+   "tier": 4
+  },
+  {
+   "answer": "Akka",
+   "tier": 4
+  },
+  {
+   "answer": "Atta",
+   "tier": 4
+  },
+  {
+   "answer": "Ebbe",
+   "tier": 4
+  },
+  {
+   "answer": "Alla",
+   "tier": 4
+  },
+  {
+   "answer": "Ece",
+   "tier": 4
+  },
+  {
+   "answer": "Ege",
+   "tier": 4
+  },
+  {
+   "answer": "Kajak",
+   "tier": 4
+  },
+  {
+   "answer": "Ici",
+   "tier": 4
+  },
+  {
+   "answer": "Oro",
+   "tier": 4
+  },
+  {
+   "answer": "Ovo",
+   "tier": 4
+  },
+  {
+   "answer": "Osso",
+   "tier": 4
+  },
+  {
+   "answer": "Ogopogo",
+   "tier": 4
+  },
+  {
+   "answer": "Renner",
+   "tier": 4
+  },
+  {
+   "answer": "Seles",
+   "tier": 4
+  },
+  {
+   "answer": "Natan",
+   "tier": 4
+  },
+  {
+   "answer": "Navan",
+   "tier": 4
+  },
+  {
+   "answer": "Aziza",
+   "tier": 4
+  },
+  {
+   "answer": "Salas",
+   "tier": 4
+  },
+  {
+   "answer": "Reger",
+   "tier": 4
+  },
+  {
+   "answer": "Neven",
+   "tier": 4
+  },
+  {
+   "answer": "Never a foot too far, even",
+   "tier": 4
+  },
+  {
+   "answer": "Won't lovers revolt now?",
+   "tier": 4
+  },
+  {
+   "answer": "Some men interpret nine memos",
+   "tier": 4
+  },
+  {
+   "answer": "Was it Eliot's toilet I saw?",
+   "tier": 4
+  },
+  {
+   "answer": "Name no one man",
+   "tier": 4
+  },
+  {
+   "answer": "Live on time, emit no evil",
+   "tier": 4
+  },
+  {
+   "answer": "Ma is as selfless as I am",
+   "tier": 4
+  },
+  {
+   "answer": "Not a banana baton",
+   "tier": 4
+  },
+  {
+   "answer": "No devil lived on",
+   "tier": 4
+  },
+  {
+   "answer": "Satan, oscillate my metallic sonatas",
+   "tier": 4
+  },
+  {
+   "answer": "Too bad I hid a boot",
+   "tier": 4
+  },
+  {
+   "answer": "Lisa Bonet ate no basil",
+   "tier": 4
+  },
+  {
+   "answer": "Ah, Satan sees Natasha",
+   "tier": 4
+  },
+  {
+   "answer": "Was it a bar or a bat I saw?",
+   "tier": 4
+  },
+  {
+   "answer": "Party boobytrap",
+   "tier": 4
+  },
+  {
+   "answer": "Sir, I demand, I am a maid named Iris",
+   "tier": 4
+  },
+  {
+   "answer": "Ana, nab a banana",
+   "tier": 4
+  },
+  {
+   "answer": "We panic in a pew",
+   "tier": 4
+  },
+  {
+   "answer": "Pupils slip up",
+   "tier": 4
+  },
+  {
+   "answer": "Sore was I ere I saw Eros",
+   "tier": 4
+  },
+  {
+   "answer": "Oh no! Don Ho!",
+   "tier": 4
+  },
+  {
+   "answer": "No, it is opposition",
+   "tier": 4
+  },
+  {
+   "answer": "Nate bit a Tibetan",
+   "tier": 4
+  },
+  {
+   "answer": "Cain: a maniac",
+   "tier": 4
+  },
+  {
+   "answer": "Mirror rim",
+   "tier": 4
+  },
+  {
+   "answer": "Draw, O Caesar, erase a coward",
+   "tier": 4
+  },
+  {
+   "answer": "Ma has a ham",
+   "tier": 4
+  },
+  {
+   "answer": "Pa's a sap",
+   "tier": 4
+  },
+  {
+   "answer": "A nut for a jar of tuna",
+   "tier": 4
+  },
+  {
+   "answer": "Neil, an alien",
+   "tier": 4
+  },
+  {
+   "answer": "Stella won no wallets",
+   "tier": 4
+  },
+  {
+   "answer": "Too far, Edna, we wander afoot",
+   "tier": 4
+  },
+  {
+   "answer": "Lepers repel",
+   "tier": 4
+  },
+  {
+   "answer": "Repel a leper",
+   "tier": 4
+  },
+  {
+   "answer": "Straw warts",
+   "aliases": [
+    "Warts straw"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Live evil",
+   "aliases": [
+    "Evil live"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gnu dung",
+   "tier": 4
+  },
+  {
+   "answer": "Tuna nut",
+   "tier": 4
+  },
+  {
+   "answer": "Bird rib",
+   "tier": 4
+  },
+  {
+   "answer": "Pets step",
+   "aliases": [
+    "Step pets"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dumb mud",
+   "tier": 4
+  },
+  {
+   "answer": "Mad Adam",
+   "tier": 4
+  },
+  {
+   "answer": "Anita lava la tina",
+   "tier": 4
+  },
+  {
+   "answer": "Dábale arroz a la zorra el abad",
+   "tier": 4
+  },
+  {
+   "answer": "Sum summus mus",
+   "tier": 4
+  },
+  {
+   "answer": "Roma tibi subito motibus ibit amor",
+   "tier": 4
+  },
+  {
+   "answer": "Ni talar bra latin",
+   "tier": 4
+  },
+  {
+   "answer": "Ésope reste ici et se repose",
+   "tier": 4
+  },
+  {
+   "answer": "Engage le jeu que je le gagne",
+   "tier": 4
+  },
+  {
+   "answer": "Detartrated",
+   "tier": 5,
+   "lore": "Eleven letters, from chemistry, and one of the longest palindromes in English dictionaries."
+  },
+  {
+   "answer": "Rotavator",
+   "tier": 5,
+   "lore": "A garden machine, and one of the longest palindromes in everyday British English."
+  },
+  {
+   "answer": "Kinnikinnik",
+   "tier": 5,
+   "lore": "A smoking mixture of leaves and bark, from an Algonquian word."
+  },
+  {
+   "answer": "Reifier",
+   "tier": 5
+  },
+  {
+   "answer": "Sememes",
+   "tier": 5
+  },
+  {
+   "answer": "Murdrum",
+   "tier": 5,
+   "lore": "An old Norman fine charged to a whole district for an unsolved murder."
+  },
+  {
+   "answer": "Hallah",
+   "tier": 5
+  },
+  {
+   "answer": "Keek",
+   "tier": 5
+  },
+  {
+   "answer": "Emme",
+   "tier": 5
+  },
+  {
+   "answer": "Glenelg",
+   "tier": 5,
+   "lore": "A Scottish village. NASA gave its name to a spot on Mars that the Curiosity rover would pass through twice."
+  },
+  {
+   "answer": "Wassamassaw",
+   "tier": 5
+  },
+  {
+   "answer": "Live not on evil",
+   "tier": 5
+  },
+  {
+   "answer": "Senile felines",
+   "tier": 5
+  },
+  {
+   "answer": "Evil olive",
+   "tier": 5
+  },
+  {
+   "answer": "Lion oil",
+   "tier": 5
+  },
+  {
+   "answer": "Red rum, sir, is murder",
+   "tier": 5
+  },
+  {
+   "answer": "Murder for a jar of red rum",
+   "tier": 5
+  },
+  {
+   "answer": "Yo, banana boy",
+   "tier": 5
+  },
+  {
+   "answer": "Denned",
+   "tier": 5
+  },
+  {
+   "answer": "Marram",
+   "tier": 5
+  },
+  {
+   "answer": "Terret",
+   "tier": 5
+  },
+  {
+   "answer": "Succus",
+   "tier": 5
+  },
+  {
+   "answer": "Alula",
+   "tier": 5
+  },
+  {
+   "answer": "Ama",
+   "tier": 5
+  },
+  {
+   "answer": "Aba",
+   "tier": 5
+  },
+  {
+   "answer": "Laval",
+   "tier": 5
+  },
+  {
+   "answer": "Oruro",
+   "tier": 5
+  },
+  {
+   "answer": "Neuquén",
+   "tier": 5
+  },
+  {
+   "answer": "Eva, can I see bees in a cave",
+   "tier": 5
+  },
+  {
+   "answer": "Do nine men interpret? Nine men, I nod",
+   "tier": 5
+  },
+  {
+   "answer": "In girum imus nocte et consumimur igni",
+   "tier": 5
+  },
+  {
+   "answer": "Reittier",
+   "tier": 5
+  },
+  {
+   "answer": "Lagerregal",
+   "aliases": [
+    "Regal lager"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lepel",
+   "tier": 5
+  },
+  {
+   "answer": "Ressasser",
+   "tier": 5
+  },
+  {
+   "answer": "Ala",
+   "tier": 5
+  },
+  {
+   "answer": "Awa",
+   "tier": 5
+  },
+  {
+   "answer": "Iwi",
+   "tier": 5
+  },
+  {
+   "answer": "Utu",
+   "tier": 5
+  },
+  {
+   "answer": "Ulu",
+   "tier": 5
+  },
+  {
+   "answer": "Mim",
+   "tier": 5
+  },
+  {
+   "answer": "Mem",
+   "tier": 5
+  },
+  {
+   "answer": "Vav",
+   "tier": 5
+  },
+  {
+   "answer": "Waw",
+   "tier": 5
+  },
+  {
+   "answer": "Zuz",
+   "tier": 5
+  },
+  {
+   "answer": "Uhu",
+   "tier": 5
+  },
+  {
+   "answer": "Omo",
+   "tier": 5
+  },
+  {
+   "answer": "Kik",
+   "tier": 5
+  },
+  {
+   "answer": "Oyo",
+   "tier": 5
+  },
+  {
+   "answer": "Aa",
+   "tier": 5
+  },
+  {
+   "answer": "Ara",
+   "tier": 5
+  },
+  {
+   "answer": "Ecce",
+   "tier": 5
+  },
+  {
+   "answer": "Esse",
+   "tier": 5
+  },
+  {
+   "answer": "Sedes",
+   "tier": 5
+  },
+  {
+   "answer": "Semes",
+   "tier": 5
+  },
+  {
+   "answer": "Seres",
+   "tier": 5
+  },
+  {
+   "answer": "Sinis",
+   "tier": 5
+  },
+  {
+   "answer": "Dewed",
+   "tier": 5
+  },
+  {
+   "answer": "Kazak",
+   "tier": 5
+  },
+  {
+   "answer": "Alala",
+   "tier": 5
+  },
+  {
+   "answer": "Arara",
+   "tier": 5
+  },
+  {
+   "answer": "Igigi",
+   "tier": 5
+  },
+  {
+   "answer": "Nisin",
+   "tier": 5
+  },
+  {
+   "answer": "Malam",
+   "tier": 5
+  },
+  {
+   "answer": "Matam",
+   "tier": 5
+  },
+  {
+   "answer": "Tevet",
+   "tier": 5
+  },
+  {
+   "answer": "Torot",
+   "tier": 5
+  },
+  {
+   "answer": "Degged",
+   "tier": 5
+  },
+  {
+   "answer": "Mallam",
+   "tier": 5
+  },
+  {
+   "answer": "Revver",
+   "tier": 5
+  },
+  {
+   "answer": "Selles",
+   "tier": 5
+  },
+  {
+   "answer": "Tirrit",
+   "tier": 5
+  },
+  {
+   "answer": "Evitative",
+   "tier": 5
+  },
+  {
+   "answer": "Releveler",
+   "tier": 5
+  },
+  {
+   "answer": "Akasaka",
+   "tier": 5
+  },
+  {
+   "answer": "Okonoko",
+   "tier": 5
+  },
+  {
+   "answer": "Kanakanak",
+   "tier": 5
+  },
+  {
+   "answer": "Noxon",
+   "tier": 5
+  },
+  {
+   "answer": "Apapa",
+   "tier": 5
+  },
+  {
+   "answer": "Neben",
+   "tier": 5
+  },
+  {
+   "answer": "Neffen",
+   "tier": 5
+  },
+  {
+   "answer": "Reliefpfeiler",
+   "tier": 5
+  },
+  {
+   "answer": "Retsinakanister",
+   "tier": 5
+  },
+  {
+   "answer": "Serres",
+   "tier": 5
+  },
+  {
+   "answer": "Rêver",
+   "tier": 5
+  },
+  {
+   "answer": "Sometemos",
+   "tier": 5
+  },
+  {
+   "answer": "Rallar",
+   "tier": 5
+  },
+  {
+   "answer": "Anilina",
+   "tier": 5
+  },
+  {
+   "answer": "Ingegni",
+   "tier": 5
+  },
+  {
+   "answer": "Ottetto",
+   "tier": 5
+  },
+  {
+   "answer": "Ossesso",
+   "tier": 5
+  },
+  {
+   "answer": "Negen",
+   "tier": 5
+  },
+  {
+   "answer": "Meetsysteem",
+   "tier": 5
+  },
+  {
+   "answer": "Parterretrap",
+   "tier": 5
+  },
+  {
+   "answer": "Ajaja",
+   "tier": 5
+  },
+  {
+   "answer": "Innostunut sonni",
+   "tier": 5
+  },
+  {
+   "answer": "Sumus",
+   "tier": 5
+  },
+  {
+   "answer": "Mark Kram",
+   "tier": 5
+  },
+  {
+   "answer": "Robert Trebor",
+   "tier": 5
+  },
+  {
+   "answer": "Revilo P. Oliver",
+   "aliases": [
+    "Revilo Oliver"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Satire: Veritas",
+   "tier": 5
+  },
+  {
+   "answer": "Signa te signa temere me tangis et angis",
+   "tier": 5
+  },
+  {
+   "answer": "Socorram-me, subi no ônibus em Marrocos",
+   "tier": 5
+  },
+  {
+   "answer": "Ed, I saw Harpo Marx ram Oprah W. aside",
+   "tier": 5
+  },
+  {
+   "answer": "Doc, note: I dissent. A fast never prevents a fatness. I diet on cod",
+   "tier": 5
+  },
+  {
+   "answer": "Rats drown in WordStar",
+   "tier": 5
+  },
+  {
+   "answer": "Drab as a fool, aloof as a bard",
+   "tier": 5
+  },
+  {
+   "answer": "Red roses run no risk, sir, on Nurse's order",
+   "tier": 5
+  },
+  {
+   "answer": "Yo! Bottoms up, U.S. Motto, boy!",
+   "tier": 5
+  },
+  {
+   "answer": "Al lets Della call Ed Stella",
+   "tier": 5
+  },
+  {
+   "answer": "Kay, a red nude, peeped under a yak",
+   "tier": 5
+  },
+  {
+   "answer": "Elk City, Kansas, is a snaky tickle",
+   "tier": 5
+  },
+  {
+   "answer": "Gateman sees name, garageman sees name tag",
+   "tier": 5
+  },
+  {
+   "answer": "Dog as a devil deified, lived as a god",
+   "tier": 5
+  },
+  {
+   "answer": "Go deliver a dare, vile dog",
+   "tier": 5
+  },
+  {
+   "answer": "Evil is a name of a foeman, as I live",
+   "tier": 5
+  },
+  {
+   "answer": "Cigar? Toss it in a can. It is so tragic",
+   "tier": 5
+  },
+  {
+   "answer": "No trace; not one carton",
+   "tier": 5
+  },
+  {
+   "answer": "Reviled did I live, said I, as evil I did deliver",
+   "tier": 5
+  },
+  {
+   "answer": "Tarzan raised Desi Arnaz' rat",
+   "tier": 5
+  },
+  {
+   "answer": "Now, Ned, I am a maiden nun; Ned, I am a maiden won",
+   "tier": 5
+  },
+  {
+   "answer": "Nella's simple hymn: I attain my help, Miss Allen",
+   "tier": 5
+  },
+  {
+   "answer": "Oppo",
+   "tier": 5
+  },
+  {
+   "answer": "Put-up",
+   "tier": 5
+  },
+  {
+   "answer": "Stets",
+   "tier": 5
+  },
+  {
+   "answer": "Siris",
+   "tier": 5
+  },
+  {
+   "answer": "Simis",
+   "tier": 5
+  },
+  {
+   "answer": "Sulus",
+   "tier": 5
+  },
+  {
+   "answer": "Susus",
+   "tier": 5
+  },
+  {
+   "answer": "Kaiak",
+   "tier": 5
+  },
+  {
+   "answer": "Deked",
+   "tier": 5
+  },
+  {
+   "answer": "Deled",
+   "tier": 5
+  },
+  {
+   "answer": "Tebet",
+   "tier": 5
+  },
+  {
+   "answer": "Nauruan",
+   "tier": 5,
+   "lore": "A person from Nauru: the only nationality that reads the same backwards."
+  },
+  {
+   "answer": "Hadedah",
+   "tier": 5
+  },
+  {
+   "answer": "Halalah",
+   "tier": 5
+  },
+  {
+   "answer": "Seities",
+   "tier": 5
+  },
+  {
+   "answer": "Hajjah",
+   "tier": 5
+  },
+  {
+   "answer": "Kakkak",
+   "tier": 5
+  },
+  {
+   "answer": "Anana",
+   "tier": 5
+  },
+  {
+   "answer": "Aia",
+   "tier": 5
+  },
+  {
+   "answer": "Peeweep",
+   "tier": 5
+  },
+  {
+   "answer": "Qajaq",
+   "tier": 5,
+   "lore": "The Inuit spelling of kayak: a palindrome either way."
+  },
+  {
+   "answer": "Sooloos",
+   "tier": 5
+  },
+  {
+   "answer": "Lemel",
+   "tier": 5
+  },
+  {
+   "answer": "Goog",
+   "tier": 5,
+   "lore": "Australian for an egg: full as a goog."
+  },
+  {
+   "answer": "Umu",
+   "tier": 5,
+   "lore": "A Polynesian earth oven."
+  },
+  {
+   "answer": "Obo",
+   "tier": 5
+  },
+  {
+   "answer": "Eme",
+   "tier": 5
+  },
+  {
+   "answer": "Ene",
+   "tier": 5
+  },
+  {
+   "answer": "Acca",
+   "tier": 5,
+   "lore": "Australian slang for an academic."
+  },
+  {
+   "answer": "Ee",
+   "tier": 5
+  },
+  {
+   "answer": "Oo",
+   "tier": 5
+  },
+  {
+   "answer": "Gog",
+   "tier": 5
+  },
+  {
+   "answer": "Bab",
+   "tier": 5
+  },
+  {
+   "answer": "Exe",
+   "tier": 5
+  },
+  {
+   "answer": "Adda",
+   "tier": 5
+  },
+  {
+   "answer": "Senones",
+   "tier": 5
+  },
+  {
+   "answer": "Arora",
+   "tier": 5
+  },
+  {
+   "answer": "Harrah",
+   "tier": 5
+  },
+  {
+   "answer": "Odo",
+   "tier": 5
+  },
+  {
+   "answer": "Kanak",
+   "tier": 5
+  },
+  {
+   "answer": "Nitin",
+   "tier": 5
+  },
+  {
+   "answer": "Nayan",
+   "tier": 5
+  },
+  {
+   "answer": "Reinier",
+   "tier": 5
+  },
+  {
+   "answer": "U Nu",
+   "tier": 5
+  },
+  {
+   "answer": "Nisio Isin",
+   "tier": 5
+  },
+  {
+   "answer": "Leon Noel",
+   "tier": 5
+  },
+  {
+   "answer": "Stanley Yelnats",
+   "tier": 5,
+   "lore": "The boy in the novel Holes, whose surname is his first name backwards."
+  },
+  {
+   "answer": "Sara Baras",
+   "tier": 5
+  },
+  {
+   "answer": "Tumut",
+   "tier": 5,
+   "lore": "A town in the Snowy Mountains foothills of New South Wales."
+  },
+  {
+   "answer": "Parap",
+   "tier": 5,
+   "lore": "A suburb of Darwin."
+  },
+  {
+   "answer": "Arrawarra",
+   "tier": 5,
+   "lore": "A beach village north of Coffs Harbour, New South Wales."
+  },
+  {
+   "answer": "Tubbut",
+   "aliases": [
+    "But tub"
+   ],
+   "tier": 5,
+   "lore": "A hamlet in the far east of Victoria."
+  },
+  {
+   "answer": "Hattah",
+   "tier": 5,
+   "lore": "A town, and half the name of a national park, in the Victorian Mallee."
+  },
+  {
+   "answer": "Aramara",
+   "tier": 5,
+   "lore": "A locality inland from Maryborough, Queensland."
+  },
+  {
+   "answer": "Lal Lal",
+   "tier": 5,
+   "lore": "A town near Ballarat, with a waterfall of the same name."
+  },
+  {
+   "answer": "Paraparap",
+   "tier": 5,
+   "lore": "A locality near Geelong, Victoria: nine letters either way."
+  },
+  {
+   "answer": "Wakaw",
+   "tier": 5
+  },
+  {
+   "answer": "Idappadi",
+   "tier": 5
+  },
+  {
+   "answer": "Ellemelle",
+   "tier": 5
+  },
+  {
+   "answer": "Eleele",
+   "tier": 5
+  },
+  {
+   "answer": "Qaanaaq",
+   "tier": 5,
+   "lore": "A town in the far north of Greenland."
+  },
+  {
+   "answer": "Capac",
+   "tier": 5
+  },
+  {
+   "answer": "Sarras",
+   "tier": 5
+  },
+  {
+   "answer": "Ubu",
+   "tier": 5
+  },
+  {
+   "answer": "Aoxomoxoa",
+   "tier": 5,
+   "lore": "A Grateful Dead album of 1969."
+  },
+  {
+   "answer": "Zerorez",
+   "tier": 5
+  },
+  {
+   "answer": "A Toyota",
+   "tier": 5
+  },
+  {
+   "answer": "Race fast, safe car",
+   "tier": 5
+  },
+  {
+   "answer": "My gym",
+   "tier": 5
+  },
+  {
+   "answer": "Not a ton",
+   "tier": 5
+  },
+  {
+   "answer": "Dee saw a seed",
+   "tier": 5
+  },
+  {
+   "answer": "Oozy rat in a sanitary zoo",
+   "tier": 5
+  },
+  {
+   "answer": "A dog, a panic in a pagoda",
+   "tier": 5
+  },
+  {
+   "answer": "Dogma: I am God",
+   "tier": 5
+  },
+  {
+   "answer": "God saw I was dog",
+   "tier": 5
+  },
+  {
+   "answer": "Dog doo? Good God!",
+   "tier": 5
+  },
+  {
+   "answer": "Was it a hat I saw?",
+   "tier": 5
+  },
+  {
+   "answer": "Egad, no bondage",
+   "tier": 5
+  },
+  {
+   "answer": "Flee to me, remote elf",
+   "tier": 5
+  },
+  {
+   "answer": "Harass sensuousness, Sarah",
+   "tier": 5
+  },
+  {
+   "answer": "He lived as a devil, eh?",
+   "tier": 5
+  },
+  {
+   "answer": "I'm, alas, a salami",
+   "tier": 5
+  },
+  {
+   "answer": "Kayak salad, Alaska yak",
+   "tier": 5
+  },
+  {
+   "answer": "Lager, sir, is regal",
+   "tier": 5
+  },
+  {
+   "answer": "Mix a maxim",
+   "tier": 5
+  },
+  {
+   "answer": "Must sell at tallest sum",
+   "tier": 5
+  },
+  {
+   "answer": "No lemons, no melon",
+   "tier": 5
+  },
+  {
+   "answer": "No melon, no lemon",
+   "tier": 5
+  },
+  {
+   "answer": "Now, sir, a war is won",
+   "tier": 5
+  },
+  {
+   "answer": "Oh who was it I saw, oh who",
+   "tier": 5
+  },
+  {
+   "answer": "Poor Dan is in a droop",
+   "tier": 5
+  },
+  {
+   "answer": "Solo gigolos",
+   "tier": 5
+  },
+  {
+   "answer": "Tangy gnat",
+   "tier": 5
+  },
+  {
+   "answer": "Yawn a more Roman way",
+   "tier": 5
+  },
+  {
+   "answer": "Zeus sees Suez",
+   "tier": 5
+  },
+  {
+   "answer": "Yo boy",
+   "tier": 5
+  },
+  {
+   "answer": "Oh, cameras are macho",
+   "tier": 5
+  },
+  {
+   "answer": "Sex at noon taxes",
+   "tier": 5
+  },
+  {
+   "answer": "Amy, must I jujitsu my ma?",
+   "tier": 5
+  },
+  {
+   "answer": "On no",
+   "tier": 5
+  },
+  {
+   "answer": "Stop pots",
+   "aliases": [
+    "Pots stop"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "God dog",
+   "aliases": [
+    "Dog god"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Devil lived",
+   "aliases": [
+    "Lived devil"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wolf flow",
+   "aliases": [
+    "Flow wolf"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Time emit",
+   "aliases": [
+    "Emit time"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nap pan",
+   "aliases": [
+    "Pan nap"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tip pit",
+   "aliases": [
+    "Pit tip"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ten net",
+   "aliases": [
+    "Net ten"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Won now",
+   "aliases": [
+    "Now won"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Saw was",
+   "aliases": [
+    "Was saw"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Raw war",
+   "aliases": [
+    "War raw"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tab bat",
+   "aliases": [
+    "Bat tab"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mug gum",
+   "aliases": [
+    "Gum mug"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Stun nuts",
+   "aliases": [
+    "Nuts stun"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pool loop",
+   "aliases": [
+    "Loop pool"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Peek keep",
+   "aliases": [
+    "Keep peek"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Deer reed",
+   "aliases": [
+    "Reed deer"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Trap part",
+   "aliases": [
+    "Part trap"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tips spit",
+   "aliases": [
+    "Spit tips"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Paws swap",
+   "aliases": [
+    "Swap paws"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Naive Evian",
+   "aliases": [
+    "Evian naive"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tide edit",
+   "aliases": [
+    "Edit tide"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bad dab",
+   "aliases": [
+    "Dab bad"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nip pin",
+   "aliases": [
+    "Pin nip"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Smart trams",
+   "aliases": [
+    "Trams smart"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sleep peels",
+   "aliases": [
+    "Peels sleep"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Snug guns",
+   "aliases": [
+    "Guns snug"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Decaf faced",
+   "aliases": [
+    "Faced decaf"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Deliver reviled",
+   "aliases": [
+    "Reviled deliver"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Parts strap",
+   "aliases": [
+    "Strap parts"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spoons snoops",
+   "aliases": [
+    "Snoops spoons"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pals slap",
+   "aliases": [
+    "Slap pals"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tuba abut",
+   "aliases": [
+    "Abut tuba"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Knits stink",
+   "aliases": [
+    "Stink knits"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bus sub",
+   "aliases": [
+    "Sub bus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yam may",
+   "aliases": [
+    "May yam"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ton not",
+   "aliases": [
+    "Not ton"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Top pot",
+   "aliases": [
+    "Pot top"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bun nub",
+   "aliases": [
+    "Nub bun"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dim mid",
+   "aliases": [
+    "Mid dim"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dam mad",
+   "aliases": [
+    "Mad dam"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gas sag",
+   "aliases": [
+    "Sag gas"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rat tar",
+   "aliases": [
+    "Tar rat"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tug gut",
+   "aliases": [
+    "Gut tug"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Are era",
+   "aliases": [
+    "Era are"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bag gab",
+   "aliases": [
+    "Gab bag"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bin nib",
+   "aliases": [
+    "Nib bin"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bog gob",
+   "aliases": [
+    "Gob bog"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bud dub",
+   "aliases": [
+    "Dub bud"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cod doc",
+   "aliases": [
+    "Doc cod"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dew wed",
+   "aliases": [
+    "Wed dew"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Don nod",
+   "aliases": [
+    "Nod don"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eel lee",
+   "aliases": [
+    "Lee eel"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Flog golf",
+   "aliases": [
+    "Golf flog"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gal lag",
+   "aliases": [
+    "Lag gal"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gel leg",
+   "aliases": [
+    "Leg gel"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gulp plug",
+   "aliases": [
+    "Plug gulp"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Keel leek",
+   "aliases": [
+    "Leek keel"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Liar rail",
+   "aliases": [
+    "Rail liar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Loot tool",
+   "aliases": [
+    "Tool loot"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Maps spam",
+   "aliases": [
+    "Spam maps"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Meet teem",
+   "aliases": [
+    "Teem meet"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Moor room",
+   "aliases": [
+    "Room moor"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nit tin",
+   "aliases": [
+    "Tin nit"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pans snap",
+   "aliases": [
+    "Snap pans"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pat tap",
+   "aliases": [
+    "Tap pat"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pay yap",
+   "aliases": [
+    "Yap pay"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pins snip",
+   "aliases": [
+    "Snip pins"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ports strop",
+   "aliases": [
+    "Strop ports"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rebut tuber",
+   "aliases": [
+    "Tuber rebut"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Redraw warder",
+   "aliases": [
+    "Warder redraw"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Reknit tinker",
+   "aliases": [
+    "Tinker reknit"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Remit timer",
+   "aliases": [
+    "Timer remit"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Saps spas",
+   "aliases": [
+    "Spas saps"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sloop pools",
+   "aliases": [
+    "Pools sloop"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Smug gums",
+   "aliases": [
+    "Gums smug"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spay yaps",
+   "aliases": [
+    "Yaps spay"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spot tops",
+   "aliases": [
+    "Tops spot"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Stab bats",
+   "aliases": [
+    "Bats stab"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sway yaws",
+   "aliases": [
+    "Yaws sway"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Diaper repaid",
+   "aliases": [
+    "Repaid diaper"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Saippuakivikauppias",
+   "tier": 6,
+   "lore": "Finnish for a soapstone seller. Nineteen letters, the longest palindrome in everyday use."
+  },
+  {
+   "answer": "Tattarrattat",
+   "tier": 6,
+   "lore": "James Joyce's word for a knock at the door in Ulysses, and in the Oxford English Dictionary."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Redrum",
+   "reason": "Murder spelled backwards. A reversal, not a palindrome. Ask the boy in The Shining."
+  },
+  {
+   "answer": "Palindrome",
+   "reason": "The word itself isn't one. Check."
+  },
+  {
+   "answer": "Stressed",
+   "aliases": [
+    "Desserts",
+    "Live",
+    "Evil",
+    "Stop",
+    "Pots",
+    "Drawer",
+    "Reward",
+    "Star",
+    "Rats",
+    "Diaper",
+    "Repaid",
+    "Dog",
+    "God",
+    "Devil",
+    "Lived",
+    "Regal",
+    "Lager",
+    "Wolf",
+    "Flow",
+    "Nametag",
+    "Gateman",
+    "Time",
+    "Emit",
+    "Nap",
+    "Pan",
+    "Tip",
+    "Pit",
+    "Ten",
+    "Net",
+    "Won",
+    "Now",
+    "Saw",
+    "Was",
+    "Raw",
+    "War",
+    "Tab",
+    "Bat",
+    "Mug",
+    "Gum",
+    "Stun",
+    "Nuts",
+    "Pool",
+    "Loop",
+    "Peek",
+    "Keep",
+    "Deer",
+    "Reed",
+    "Trap",
+    "Part",
+    "Tips",
+    "Spit",
+    "Pets",
+    "Step",
+    "Warts",
+    "Straw",
+    "Paws",
+    "Swap",
+    "Naive",
+    "Evian",
+    "Diva",
+    "Avid",
+    "Tide",
+    "Edit",
+    "Decaf",
+    "Faced",
+    "Deliver",
+    "Reviled",
+    "Parts",
+    "Strap",
+    "Spoons",
+    "Snoops",
+    "Pals",
+    "Slap",
+    "Tuba",
+    "Abut",
+    "Knits",
+    "Stink",
+    "Bus",
+    "Sub",
+    "Mood",
+    "Doom",
+    "Bad",
+    "Dab",
+    "Smart",
+    "Trams",
+    "Sleep",
+    "Peels",
+    "Snug",
+    "Guns"
+   ],
+   "reason": "It reverses into another word. Close, but not a palindrome."
+  },
+  {
+   "answer": "Racecars",
+   "aliases": [
+    "Kayaks",
+    "Levels",
+    "Radars",
+    "Moms",
+    "Dads",
+    "Mums",
+    "Hannahs",
+    "Rotors",
+    "Madams",
+    "Noons",
+    "Eyes",
+    "Bobs",
+    "Pups",
+    "Peeps",
+    "Deeds",
+    "Toots",
+    "Nuns",
+    "Refers",
+    "Tenets"
+   ],
+   "reason": "The S spoils it."
+  },
+  {
+   "answer": "Mama",
+   "aliases": [
+    "Papa",
+    "Nana",
+    "Dada",
+    "Haha",
+    "Yoyo",
+    "Lulu",
+    "Coco",
+    "Toto",
+    "Kiki",
+    "Mimi",
+    "Gigi",
+    "Bobo",
+    "Dodo",
+    "Tutu",
+    "Hehe",
+    "Xoxo",
+    "Bonbon",
+    "Murmur",
+    "Tartar",
+    "Cancan",
+    "Beriberi",
+    "Couscous",
+    "Bye-bye",
+    "Night night",
+    "No-no",
+    "Pompom",
+    "Tomtom",
+    "So-so",
+    "Go-go",
+    "Boo-boo",
+    "Choo-choo",
+    "Tsetse",
+    "Dumdum",
+    "Juju",
+    "Mahi-mahi",
+    "Wagga Wagga",
+    "Woy Woy",
+    "Kurri Kurri",
+    "Bora Bora",
+    "Baden-Baden",
+    "Walla Walla",
+    "Pago Pago",
+    "Sing Sing",
+    "Duran Duran",
+    "Tintin",
+    "Dik-dik",
+    "Aye-aye",
+    "Gaga",
+    "Fifi",
+    "Jojo",
+    "Pepe",
+    "Titi",
+    "Vivi",
+    "Zaza"
+   ],
+   "reason": "It repeats, but it does not mirror. Read it backwards and see."
+  },
+  {
+   "answer": "Banana",
+   "aliases": [
+    "Mississippi",
+    "Abracadabra",
+    "Bookkeeper",
+    "Hello",
+    "Mother",
+    "Dessert",
+    "Desert",
+    "Taco",
+    "Cat",
+    "Mirror",
+    "Backwards",
+    "Anagram",
+    "Palindromic",
+    "Onomatopoeia"
+   ],
+   "reason": "It has a rhythm to it, but it does not read the same backwards."
+  },
+  {
+   "answer": "Semordnilap",
+   "aliases": [
+    "Emordnilap"
+   ],
+   "reason": "The name for a word that reverses into a different word. It is 'palindromes' backwards, and not one itself."
+  },
+  {
+   "answer": "101",
+   "aliases": [
+    "11",
+    "22",
+    "33",
+    "44",
+    "55",
+    "66",
+    "77",
+    "88",
+    "99",
+    "111",
+    "121",
+    "131",
+    "141",
+    "151",
+    "161",
+    "171",
+    "181",
+    "191",
+    "202",
+    "212",
+    "222",
+    "232",
+    "242",
+    "252",
+    "262",
+    "272",
+    "282",
+    "292",
+    "303",
+    "313",
+    "323",
+    "333",
+    "343",
+    "353",
+    "363",
+    "373",
+    "383",
+    "393",
+    "404",
+    "414",
+    "424",
+    "434",
+    "444",
+    "454",
+    "464",
+    "474",
+    "484",
+    "494",
+    "505",
+    "515",
+    "525",
+    "535",
+    "545",
+    "555",
+    "565",
+    "575",
+    "585",
+    "595",
+    "606",
+    "616",
+    "626",
+    "636",
+    "646",
+    "656",
+    "666",
+    "676",
+    "686",
+    "696",
+    "707",
+    "717",
+    "727",
+    "737",
+    "747",
+    "757",
+    "767",
+    "777",
+    "787",
+    "797",
+    "808",
+    "818",
+    "828",
+    "838",
+    "848",
+    "858",
+    "868",
+    "878",
+    "888",
+    "898",
+    "909",
+    "919",
+    "929",
+    "939",
+    "949",
+    "959",
+    "969",
+    "979",
+    "989",
+    "999",
+    "1001",
+    "1111",
+    "1221",
+    "1331",
+    "1441",
+    "1551",
+    "1661",
+    "1771",
+    "1881",
+    "1991",
+    "2002",
+    "2112",
+    "2222",
+    "2332",
+    "2442",
+    "2552",
+    "2662",
+    "2772",
+    "2882",
+    "2992",
+    "3003",
+    "3113",
+    "3223",
+    "3333",
+    "3443",
+    "3553",
+    "3663",
+    "3773",
+    "3883",
+    "3993",
+    "4004",
+    "4114",
+    "4224",
+    "4334",
+    "4444",
+    "4554",
+    "4664",
+    "4774",
+    "4884",
+    "4994",
+    "5005",
+    "5115",
+    "5225",
+    "5335",
+    "5445",
+    "5555",
+    "5665",
+    "5775",
+    "5885",
+    "5995",
+    "6006",
+    "6116",
+    "6226",
+    "6336",
+    "6446",
+    "6556",
+    "6666",
+    "6776",
+    "6886",
+    "6996",
+    "7007",
+    "7117",
+    "7227",
+    "7337",
+    "7447",
+    "7557",
+    "7667",
+    "7777",
+    "7887",
+    "7997",
+    "8008",
+    "8118",
+    "8228",
+    "8338",
+    "8448",
+    "8558",
+    "8668",
+    "8778",
+    "8888",
+    "8998",
+    "9009",
+    "9119",
+    "9229",
+    "9339",
+    "9449",
+    "9559",
+    "9669",
+    "9779",
+    "9889",
+    "9999",
+    "12321",
+    "1234321",
+    "123321",
+    "02/02/2020",
+    "22/02/2022",
+    "11/11/11",
+    "12/02/2021",
+    "20/02/2002"
+   ],
+   "reason": "A palindromic number, true. The deep wants words."
+  }
+ ],
+ "section": "Word play"
+}

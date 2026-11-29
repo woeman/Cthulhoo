@@ -1,0 +1,1144 @@
+{
+ "id": "chemistry-clouds",
+ "text": "Name a type of cloud.",
+ "category": "science",
+ "flavor": "They drift overhead all day, enormous and silent. Nobody ever asks what they are watching.",
+ "rules": "Any kind of cloud: the ten main types, their species, varieties and features, special clouds such as contrails, and fog, which is cloud on the ground. Clouds in space, and weather that falls from clouds, don't count.",
+ "answers": [
+  {
+   "answer": "Cumulus",
+   "aliases": [
+    "Cotton wool cloud",
+    "Fluffy cloud",
+    "Cumulus cloud",
+    "Cu",
+    "Cotton candy cloud",
+    "Cotton wool",
+    "Popcorn cloud",
+    "Popcorn cumulus",
+    "Heap cloud"
+   ],
+   "tier": 1,
+   "lore": "From the Latin for 'heap'. A big fair-weather cumulus holds water weighing as much as a hundred elephants.",
+   "lenient": [
+    {
+     "said": [
+      "Cotton wool cloud",
+      "Fluffy cloud",
+      "Cotton candy cloud",
+      "Popcorn cloud",
+      "Cotton wool"
+     ],
+     "line": "A child's description, and an accurate one. The deep counts the cumulus."
+    }
+   ]
+  },
+  {
+   "answer": "Cirrus",
+   "aliases": [
+    "Cirrus cloud",
+    "Ci",
+    "Wispy cloud",
+    "Ice cloud"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Stratus",
+   "aliases": [
+    "Stratus cloud",
+    "St",
+    "Layer cloud",
+    "Sheet cloud"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cumulonimbus",
+   "aliases": [
+    "Thundercloud",
+    "Thunderhead",
+    "Storm cloud",
+    "Cumulonimbus cloud",
+    "Cb",
+    "Thunderstorm cloud",
+    "Hail cloud"
+   ],
+   "tier": 1,
+   "lore": "The king of clouds. Its top can tower more than ten miles high before it flattens out into an anvil."
+  },
+  {
+   "answer": "Nimbus",
+   "aliases": [
+    "Rain cloud",
+    "Nimbus cloud"
+   ],
+   "tier": 1,
+   "lore": "In 1803 Luke Howard named the clouds: cirrus, cumulus, stratus and nimbus, the rain cloud."
+  },
+  {
+   "answer": "Nimbostratus",
+   "aliases": [
+    "Nimbostratus cloud",
+    "Ns",
+    "Snow cloud"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Altocumulus",
+   "aliases": [
+    "Buttermilk sky",
+    "Altocumulus cloud",
+    "Ac"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Altostratus",
+   "aliases": [
+    "Altostratus cloud",
+    "As"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stratocumulus",
+   "aliases": [
+    "Stratocumulus cloud",
+    "Sc"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cirrocumulus",
+   "aliases": [
+    "Mackerel sky",
+    "Cirrocumulus cloud",
+    "Cc"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cirrostratus",
+   "aliases": [
+    "Cirrostratus cloud",
+    "Cs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lenticular cloud",
+   "aliases": [
+    "Lenticular",
+    "Lenticularis",
+    "Altocumulus lenticularis",
+    "Wave cloud",
+    "Lennie",
+    "UFO cloud",
+    "Cirrocumulus lenticularis",
+    "Stratocumulus lenticularis",
+    "Stack of plates",
+    "Pancake cloud",
+    "Altocumulus standing lenticular",
+    "ACSL",
+    "Standing wave cloud"
+   ],
+   "tier": 2,
+   "lore": "Smooth, lens-shaped and strangely still, they hover over mountains and are often reported as UFOs."
+  },
+  {
+   "answer": "Mammatus",
+   "aliases": [
+    "Mamma",
+    "Mammatus cloud",
+    "Mammatocumulus",
+    "Cirrus mamma",
+    "Cirrocumulus mamma",
+    "Altocumulus mamma",
+    "Altostratus mamma",
+    "Stratocumulus mamma",
+    "Cumulonimbus mamma",
+    "Cirrus mammatus",
+    "Cirrocumulus mammatus",
+    "Altocumulus mammatus",
+    "Altostratus mammatus",
+    "Stratocumulus mammatus",
+    "Cumulonimbus mammatus"
+   ],
+   "tier": 2,
+   "lore": "Pouches hanging from the underside of a storm cloud. The name comes from the Latin for 'udder'."
+  },
+  {
+   "answer": "Fog",
+   "aliases": [
+    "Fog bank",
+    "Fog cloud",
+    "Pea-souper",
+    "Pea soup fog",
+    "London fog"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Pea-souper"
+     ],
+     "line": "A thick old London fog, mostly coal smoke. A cloud on the ground with extra soot. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Contrail",
+   "aliases": [
+    "Vapour trail",
+    "Vapor trail",
+    "Condensation trail",
+    "Homogenitus",
+    "Cirrus homogenitus",
+    "Aviaticus",
+    "Contrail cloud"
+   ],
+   "tier": 2,
+   "lore": "Made when the water vapour in an aircraft's exhaust freezes into ice crystals."
+  },
+  {
+   "answer": "Pyrocumulus",
+   "aliases": [
+    "Fire cloud",
+    "Flammagenitus",
+    "Cumulus flammagenitus",
+    "Pyrocumulus cloud"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mist",
+   "aliases": [
+    "Mist cloud",
+    "Scotch mist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Noctilucent",
+   "aliases": [
+    "Noctilucent cloud",
+    "Polar mesospheric cloud",
+    "Night-shining cloud",
+    "NLC"
+   ],
+   "tier": 3,
+   "lore": "The highest clouds on Earth, around 80 km up, shining electric blue after sunset on summer nights."
+  },
+  {
+   "answer": "Nacreous",
+   "aliases": [
+    "Nacreous cloud",
+    "Mother-of-pearl cloud",
+    "Mother-of-pearl",
+    "Polar stratospheric cloud",
+    "PSC"
+   ],
+   "tier": 3,
+   "lore": "Iridescent clouds that form in the polar stratosphere, about 20 km up, and help to destroy ozone."
+  },
+  {
+   "answer": "Shelf cloud",
+   "aliases": [
+    "Arcus",
+    "Cumulus arcus",
+    "Cumulonimbus arcus",
+    "Shelf"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Funnel cloud",
+   "aliases": [
+    "Tuba",
+    "Cumulus tuba",
+    "Cumulonimbus tuba",
+    "Funnel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wall cloud",
+   "aliases": [
+    "Murus",
+    "Cumulonimbus murus",
+    "Wall"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Roll cloud",
+   "aliases": [
+    "Volutus",
+    "Stratocumulus volutus",
+    "Altocumulus volutus",
+    "Roll"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Incus",
+   "aliases": [
+    "Anvil",
+    "Anvil cloud",
+    "Cumulonimbus incus",
+    "Incus cloud"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Virga",
+   "aliases": [
+    "Fallstreaks",
+    "Jellyfish cloud",
+    "Cirrocumulus virga",
+    "Altocumulus virga",
+    "Altostratus virga",
+    "Nimbostratus virga",
+    "Stratocumulus virga",
+    "Cumulus virga",
+    "Cumulonimbus virga",
+    "Virga cloud"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fallstreak hole",
+   "aliases": [
+    "Hole-punch cloud",
+    "Punch-hole cloud",
+    "Cavum",
+    "Cirrocumulus cavum",
+    "Altocumulus cavum",
+    "Stratocumulus cavum",
+    "Fallstreak hole cloud"
+   ],
+   "tier": 3,
+   "lore": "A hole punched in a cloud layer, sometimes by an aircraft, as supercooled droplets suddenly freeze and fall."
+  },
+  {
+   "answer": "Kelvin-Helmholtz cloud",
+   "aliases": [
+    "Kelvin-Helmholtz",
+    "Fluctus",
+    "Billow cloud",
+    "Kelvin-Helmholtz wave",
+    "Cirrus fluctus",
+    "Altocumulus fluctus",
+    "Stratocumulus fluctus",
+    "Stratus fluctus",
+    "Cumulus fluctus",
+    "Billow",
+    "KH cloud"
+   ],
+   "tier": 3,
+   "lore": "Cloud waves curling over like breakers, made where layers of air slide past each other at different speeds."
+  },
+  {
+   "answer": "Pileus",
+   "aliases": [
+    "Cap cloud",
+    "Scarf cloud",
+    "Cumulus pileus",
+    "Cumulonimbus pileus",
+    "Pileus cloud"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Castellanus",
+   "aliases": [
+    "Altocumulus castellanus",
+    "Castellatus",
+    "Turret cloud",
+    "Cirrus castellanus",
+    "Cirrocumulus castellanus",
+    "Stratocumulus castellanus",
+    "Castellanus cloud"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Uncinus",
+   "aliases": [
+    "Cirrus uncinus",
+    "Mares' tails",
+    "Mare's tail",
+    "Uncinus cloud"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Congestus",
+   "aliases": [
+    "Cumulus congestus",
+    "Towering cumulus",
+    "Congestus cloud",
+    "TCU"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fractus",
+   "aliases": [
+    "Stratus fractus",
+    "Cumulus fractus",
+    "Fractostratus",
+    "Fractocumulus",
+    "Scud",
+    "Fractus cloud"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pyrocumulonimbus",
+   "aliases": [
+    "PyroCb",
+    "Cumulonimbus flammagenitus",
+    "Fire thunderstorm",
+    "Pyrocumulonimbus cloud"
+   ],
+   "tier": 3,
+   "lore": "A thunderstorm made by a wildfire. Its lightning can start new fires miles away."
+  },
+  {
+   "answer": "Supercell",
+   "aliases": [
+    "Supercell cloud",
+    "Supercell thunderstorm",
+    "Supercell storm"
+   ],
+   "tier": 3,
+   "lore": "A thunderstorm with a rotating updraft. Most of the strongest tornadoes are born from one."
+  },
+  {
+   "answer": "Asperitas",
+   "aliases": [
+    "Undulatus asperatus",
+    "Stratocumulus asperitas",
+    "Altocumulus asperitas",
+    "Asperitas cloud"
+   ],
+   "tier": 4,
+   "lore": "Added to the International Cloud Atlas in 2017, the first new cloud feature since 1951, after a push by cloud enthusiasts."
+  },
+  {
+   "answer": "Morning Glory",
+   "aliases": [
+    "Morning Glory cloud"
+   ],
+   "tier": 4,
+   "lore": "A roll cloud up to 1,000 km long that rolls in over Queensland's Gulf of Carpentaria in spring. Glider pilots ride it."
+  },
+  {
+   "answer": "Banner cloud",
+   "aliases": [
+    "Banner"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Orographic cloud",
+   "aliases": [
+    "Tablecloth",
+    "Mountain cloud",
+    "Orographic"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cloud street",
+   "aliases": [
+    "Cloud streets",
+    "Cloud street cloud"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mushroom cloud",
+   "aliases": [
+    "Mushroom",
+    "Nuclear cloud",
+    "Atomic cloud"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Haar",
+   "aliases": [
+    "Sea fret",
+    "Sea fog",
+    "Haar cloud",
+    "Sea mist",
+    "Fret"
+   ],
+   "tier": 4,
+   "lore": "The cold sea fog that rolls in off the North Sea onto the east coasts of Scotland and England."
+  },
+  {
+   "answer": "Freezing fog",
+   "aliases": [
+    "Freezing fog cloud"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fibratus",
+   "aliases": [
+    "Cirrus fibratus",
+    "Cirrostratus fibratus",
+    "Fibratus cloud"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Floccus",
+   "aliases": [
+    "Altocumulus floccus",
+    "Cirrus floccus",
+    "Cirrocumulus floccus",
+    "Stratocumulus floccus",
+    "Floccus cloud"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Humilis",
+   "aliases": [
+    "Cumulus humilis",
+    "Fair-weather cumulus",
+    "Fair-weather cloud",
+    "Humilis cloud"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mediocris",
+   "aliases": [
+    "Cumulus mediocris",
+    "Mediocris cloud"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Calvus",
+   "aliases": [
+    "Cumulonimbus calvus",
+    "Calvus cloud"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Capillatus",
+   "aliases": [
+    "Cumulonimbus capillatus",
+    "Capillatus cloud"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Undulatus",
+   "aliases": [
+    "Undulatus cloud",
+    "Cirrocumulus undulatus",
+    "Cirrostratus undulatus",
+    "Altocumulus undulatus",
+    "Altostratus undulatus",
+    "Stratocumulus undulatus",
+    "Stratus undulatus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Velum",
+   "aliases": [
+    "Veil cloud",
+    "Cumulus velum",
+    "Cumulonimbus velum",
+    "Velum cloud"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pannus",
+   "aliases": [
+    "Altostratus pannus",
+    "Nimbostratus pannus",
+    "Cumulus pannus",
+    "Cumulonimbus pannus",
+    "Pannus cloud",
+    "Fractonimbus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cumulus homogenitus",
+   "aliases": [
+    "Stratus homogenitus",
+    "Stratocumulus homogenitus",
+    "Cooling tower cloud",
+    "Power station cloud",
+    "Industrial cloud",
+    "Cumulus homogenitus cloud"
+   ],
+   "tier": 4,
+   "lore": "Cloud made by people: the heaps that rise from power-station cooling towers."
+  },
+  {
+   "answer": "Iridescent cloud",
+   "aliases": [
+    "Rainbow cloud",
+    "Iridescent"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Chinook arch",
+   "aliases": [
+    "Chinook arch cloud"
+   ],
+   "tier": 4,
+   "lore": "A band of cloud over the Rockies that heralds a warm Chinook wind."
+  },
+  {
+   "answer": "Tule fog",
+   "aliases": [
+    "Tule fog cloud"
+   ],
+   "tier": 4,
+   "lore": "A thick ground fog of California's Central Valley, named after the tule reeds of its marshes."
+  },
+  {
+   "answer": "Spissatus",
+   "aliases": [
+    "Cirrus spissatus",
+    "Spissatus cloud"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Stratiformis",
+   "aliases": [
+    "Cirrocumulus stratiformis",
+    "Altocumulus stratiformis",
+    "Stratocumulus stratiformis",
+    "Stratiformis cloud"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nebulosus",
+   "aliases": [
+    "Cirrostratus nebulosus",
+    "Stratus nebulosus",
+    "Nebulosus cloud"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Intortus",
+   "aliases": [
+    "Cirrus intortus",
+    "Intortus cloud"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vertebratus",
+   "aliases": [
+    "Cirrus vertebratus",
+    "Vertebratus cloud"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Radiatus",
+   "aliases": [
+    "Cirrus radiatus",
+    "Altocumulus radiatus",
+    "Altostratus radiatus",
+    "Stratocumulus radiatus",
+    "Cumulus radiatus",
+    "Radiatus cloud"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lacunosus",
+   "aliases": [
+    "Cirrocumulus lacunosus",
+    "Altocumulus lacunosus",
+    "Stratocumulus lacunosus",
+    "Lacunosus cloud"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Duplicatus",
+   "aliases": [
+    "Cirrus duplicatus",
+    "Cirrostratus duplicatus",
+    "Altocumulus duplicatus",
+    "Altostratus duplicatus",
+    "Stratocumulus duplicatus",
+    "Duplicatus cloud"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Translucidus",
+   "aliases": [
+    "Altocumulus translucidus",
+    "Altostratus translucidus",
+    "Stratocumulus translucidus",
+    "Stratus translucidus",
+    "Translucidus cloud"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Perlucidus",
+   "aliases": [
+    "Altocumulus perlucidus",
+    "Stratocumulus perlucidus",
+    "Perlucidus cloud"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Opacus",
+   "aliases": [
+    "Altocumulus opacus",
+    "Altostratus opacus",
+    "Stratocumulus opacus",
+    "Stratus opacus",
+    "Opacus cloud"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Praecipitatio",
+   "aliases": [
+    "Rain shaft",
+    "Precipitation shaft",
+    "Altostratus praecipitatio",
+    "Nimbostratus praecipitatio",
+    "Stratocumulus praecipitatio",
+    "Stratus praecipitatio",
+    "Cumulus praecipitatio",
+    "Cumulonimbus praecipitatio",
+    "Praecipitatio cloud",
+    "Rain curtain"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cauda",
+   "aliases": [
+    "Tail cloud",
+    "Cumulonimbus cauda",
+    "Cauda cloud"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Silvagenitus",
+   "aliases": [
+    "Forest cloud",
+    "Silvagenitus cloud",
+    "Cumulus silvagenitus",
+    "Stratus silvagenitus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Homomutatus",
+   "aliases": [
+    "Contrail cirrus",
+    "Homomutatus cloud",
+    "Cirrus homomutatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ship track",
+   "aliases": [
+    "Ship tracks",
+    "Ship track cloud"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Distrail",
+   "aliases": [
+    "Dissipation trail",
+    "Distrail cloud"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ice fog",
+   "aliases": [
+    "Pogonip",
+    "Ice fog cloud"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Radiation fog",
+   "aliases": [
+    "Radiation fog cloud",
+    "Ground fog"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Advection fog",
+   "aliases": [
+    "Advection fog cloud",
+    "Coastal fog"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Steam fog",
+   "aliases": [
+    "Sea smoke",
+    "Arctic sea smoke",
+    "Evaporation fog",
+    "Steam fog cloud",
+    "Frost smoke"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hill fog",
+   "aliases": [
+    "Hill fog cloud"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Valley fog",
+   "aliases": [
+    "Valley fog cloud"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cumulostratus",
+   "aliases": [
+    "Cumulostratus cloud"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rotor cloud",
+   "aliases": [
+    "Rotor"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Horseshoe cloud",
+   "aliases": [
+    "Horseshoe"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Overshooting top",
+   "aliases": [
+    "Overshooting top cloud"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Foehn wall",
+   "aliases": [
+    "Föhn wall",
+    "Foehn cloud",
+    "Föhn cloud",
+    "Foehn wall cloud"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Helm cloud",
+   "aliases": [
+    "Helm bar"
+   ],
+   "tier": 5,
+   "lore": "The bar of cloud over Cross Fell in Cumbria that marks the Helm Wind, often called Britain's only named wind."
+  },
+  {
+   "answer": "Moazagotl",
+   "aliases": [
+    "Moazagotl cloud"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Upslope fog",
+   "aliases": [
+    "Upslope fog cloud"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Precipitation fog",
+   "aliases": [
+    "Frontal fog",
+    "Precipitation fog cloud"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Camanchaca",
+   "aliases": [
+    "Camanchaca cloud"
+   ],
+   "tier": 5,
+   "lore": "Chile's coastal fog. In the Atacama, villagers catch it in nets for water."
+  },
+  {
+   "answer": "Diamond dust",
+   "aliases": [
+    "Diamond dust cloud"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cataractagenitus",
+   "aliases": [
+    "Waterfall cloud",
+    "Cataractagenitus cloud",
+    "Cumulus cataractagenitus"
+   ],
+   "tier": 6,
+   "lore": "Cloud made by the spray of great waterfalls, such as Victoria Falls. It joined the International Cloud Atlas in 2017."
+  },
+  {
+   "answer": "Flumen",
+   "aliases": [
+    "Beaver's tail",
+    "Beaver tail cloud",
+    "Inflow band",
+    "Cumulonimbus flumen",
+    "Flumen cloud"
+   ],
+   "tier": 6,
+   "lore": "A band of low cloud feeding into a rotating supercell storm, nicknamed the beaver's tail."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Cloud",
+   "aliases": [
+    "Low cloud",
+    "Low-level cloud",
+    "Middle cloud",
+    "Medium cloud",
+    "Mid-level cloud",
+    "High cloud",
+    "High-level cloud",
+    "Grey cloud",
+    "Gray cloud",
+    "Dark cloud",
+    "Black cloud",
+    "White cloud"
+   ],
+   "reason": "That covers many kinds of cloud. Name one."
+  },
+  {
+   "answer": "Rain",
+   "aliases": [
+    "Snow",
+    "Hail",
+    "Sleet",
+    "Drizzle"
+   ],
+   "reason": "Weather that falls from clouds, not a cloud."
+  },
+  {
+   "answer": "Rainbow",
+   "aliases": [
+    "Fog bow"
+   ],
+   "reason": "Sunlight split by drops of water, not a cloud."
+  },
+  {
+   "answer": "Halo",
+   "aliases": [
+    "Sun dog",
+    "Parhelion",
+    "Fire rainbow",
+    "Circumhorizontal arc",
+    "Sun pillar",
+    "Light pillar",
+    "Glory",
+    "Brocken spectre",
+    "Brocken specter"
+   ],
+   "reason": "A trick of light in a cloud's ice or droplets, not the cloud itself."
+  },
+  {
+   "answer": "Aurora",
+   "aliases": [
+    "Northern Lights",
+    "Southern Lights",
+    "Aurora borealis",
+    "Aurora australis"
+   ],
+   "reason": "Glowing gas far above the highest clouds."
+  },
+  {
+   "answer": "Tornado",
+   "aliases": [
+    "Twister",
+    "Waterspout",
+    "Landspout",
+    "Whirlwind",
+    "Dust devil",
+    "Fire whirl",
+    "Firenado"
+   ],
+   "reason": "A whirlwind, not a cloud, though cloud often marks its shape."
+  },
+  {
+   "answer": "Hurricane",
+   "aliases": [
+    "Cyclone",
+    "Typhoon",
+    "Tropical storm"
+   ],
+   "reason": "A whole storm system, made of many clouds."
+  },
+  {
+   "answer": "Smog",
+   "aliases": [
+    "Smoke"
+   ],
+   "reason": "Smoky pollution, not a cloud, though fog often carries it."
+  },
+  {
+   "answer": "Steam",
+   "reason": "Water from a kettle or a chimney, not a cloud in the sky."
+  },
+  {
+   "answer": "Chemtrail",
+   "reason": "A conspiracy theory. Those trails are contrails, made of ice."
+  },
+  {
+   "answer": "Ash cloud",
+   "aliases": [
+    "Volcanic ash",
+    "Volcanic cloud",
+    "Ash plume",
+    "Eruption column"
+   ],
+   "reason": "A plume of volcanic ash, not a cloud of water or ice."
+  },
+  {
+   "answer": "Nebula",
+   "aliases": [
+    "Oort cloud",
+    "Magellanic Cloud",
+    "Molecular cloud",
+    "Interstellar cloud",
+    "Gas cloud"
+   ],
+   "reason": "A cloud in space, not in the sky."
+  },
+  {
+   "answer": "Cloud computing",
+   "aliases": [
+    "iCloud"
+   ],
+   "reason": "Computers, not weather."
+  },
+  {
+   "answer": "Cloud nine",
+   "aliases": [
+    "Cloud cuckoo land",
+    "Cloud 9"
+   ],
+   "reason": "A state of bliss, not a cloud."
+  },
+  {
+   "answer": "Overcast",
+   "aliases": [
+    "Cloudy"
+   ],
+   "reason": "A state of the sky, not a kind of cloud. Name the cloud."
+  },
+  {
+   "answer": "Silver lining",
+   "reason": "Every cloud has one, they say, but it isn't a cloud."
+  },
+  {
+   "answer": "Cloudburst",
+   "aliases": [
+    "Downpour"
+   ],
+   "reason": "A sudden downpour, not a cloud."
+  },
+  {
+   "answer": "Thunderstorm",
+   "aliases": [
+    "Thunder",
+    "Lightning"
+   ],
+   "reason": "Weather a cloud makes, not the cloud itself."
+  },
+  {
+   "answer": "Dew",
+   "aliases": [
+    "Frost",
+    "Hoar frost",
+    "Rime"
+   ],
+   "reason": "Water or ice that forms on cold surfaces, not a cloud."
+  },
+  {
+   "answer": "Weather front",
+   "aliases": [
+    "Front",
+    "Cold front",
+    "Warm front",
+    "Occluded front"
+   ],
+   "reason": "Where two masses of air meet. Clouds gather there, but it isn't a cloud."
+  },
+  {
+   "answer": "Dust storm",
+   "aliases": [
+    "Dust cloud",
+    "Sandstorm",
+    "Haboob"
+   ],
+   "reason": "Dust whipped up by the wind, not a cloud of water or ice."
+  },
+  {
+   "answer": "Haze",
+   "aliases": [
+    "Dust haze"
+   ],
+   "reason": "Specks of dust, smoke or salt dimming the air, not a cloud of water or ice."
+  },
+  {
+   "answer": "Water vapour",
+   "aliases": [
+    "Water vapor"
+   ],
+   "reason": "An invisible gas. It only becomes cloud when it condenses."
+  }
+ ],
+ "section": "States of matter"
+}

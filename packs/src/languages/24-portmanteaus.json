@@ -1,0 +1,1389 @@
+{
+ "id": "languages-portmanteaus",
+ "text": "Name a portmanteau word.",
+ "category": "language",
+ "flavor": "Two things went into the dark. One thing came out.",
+ "rules": "A word blended from parts of two or more others, like brunch or Brexit, names included. Compounds that keep both words whole, like toothbrush, and acronyms like scuba don't count.",
+ "answers": [
+  {
+   "answer": "Brunch",
+   "tier": 1,
+   "lore": "Coined in 1895 by Guy Beringer, who prescribed it for Saturday-night carousers."
+  },
+  {
+   "answer": "Smog",
+   "tier": 1,
+   "lore": "Popularised in 1905 by Dr Henry Des Voeux for the smoky fogs of London."
+  },
+  {
+   "answer": "Motel",
+   "tier": 1,
+   "lore": "The first, the Milestone Mo-Tel in San Luis Obispo, California, opened in 1925."
+  },
+  {
+   "answer": "Spork",
+   "tier": 1
+  },
+  {
+   "answer": "Brexit",
+   "tier": 1,
+   "lore": "Modelled on Grexit, coined in 2012 for a Greek exit from the euro."
+  },
+  {
+   "answer": "Podcast",
+   "aliases": [
+    "Podcaster",
+    "Podcasting"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Blog",
+   "aliases": [
+    "Blogger",
+    "Blogging"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bromance",
+   "tier": 1
+  },
+  {
+   "answer": "Labradoodle",
+   "aliases": [
+    "Labradoodles"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Liger",
+   "tier": 1,
+   "lore": "A lion father and a tigress mother. Ligers can grow bigger than either parent."
+  },
+  {
+   "answer": "Frenemy",
+   "aliases": [
+    "Frienemy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Staycation",
+   "tier": 2
+  },
+  {
+   "answer": "Glamping",
+   "tier": 2
+  },
+  {
+   "answer": "Hangry",
+   "tier": 2
+  },
+  {
+   "answer": "Chillax",
+   "tier": 2
+  },
+  {
+   "answer": "Ginormous",
+   "tier": 2
+  },
+  {
+   "answer": "Emoticon",
+   "tier": 2
+  },
+  {
+   "answer": "Sitcom",
+   "tier": 2
+  },
+  {
+   "answer": "Romcom",
+   "tier": 2
+  },
+  {
+   "answer": "Mockumentary",
+   "tier": 2
+  },
+  {
+   "answer": "Vlog",
+   "aliases": [
+    "Vlogger",
+    "Vlogging"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Webinar",
+   "tier": 2
+  },
+  {
+   "answer": "Mansplain",
+   "aliases": [
+    "Mansplaining",
+    "Mansplainer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brangelina",
+   "tier": 2
+  },
+  {
+   "answer": "Skort",
+   "aliases": [
+    "Skorts"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jeggings",
+   "aliases": [
+    "Jegging"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spanglish",
+   "tier": 2
+  },
+  {
+   "answer": "Oxbridge",
+   "tier": 2
+  },
+  {
+   "answer": "Chunnel",
+   "tier": 2
+  },
+  {
+   "answer": "Bollywood",
+   "tier": 2
+  },
+  {
+   "answer": "Mocktail",
+   "tier": 2
+  },
+  {
+   "answer": "Workaholic",
+   "tier": 2
+  },
+  {
+   "answer": "Chortle",
+   "tier": 2,
+   "lore": "Coined by Lewis Carroll in Through the Looking-Glass, 1871."
+  },
+  {
+   "answer": "Wikipedia",
+   "tier": 2
+  },
+  {
+   "answer": "Camcorder",
+   "tier": 2
+  },
+  {
+   "answer": "Moped",
+   "tier": 2
+  },
+  {
+   "answer": "Breathalyser",
+   "aliases": [
+    "Breathalyzer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cyborg",
+   "tier": 2
+  },
+  {
+   "answer": "Guesstimate",
+   "aliases": [
+    "Guestimate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fantabulous",
+   "tier": 3
+  },
+  {
+   "answer": "Shopaholic",
+   "tier": 3
+  },
+  {
+   "answer": "Chocoholic",
+   "aliases": [
+    "Chocaholic"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Affluenza",
+   "tier": 3
+  },
+  {
+   "answer": "Sexting",
+   "aliases": [
+    "Sext"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bridezilla",
+   "tier": 3
+  },
+  {
+   "answer": "Snowmageddon",
+   "tier": 3
+  },
+  {
+   "answer": "Sharknado",
+   "tier": 3
+  },
+  {
+   "answer": "Franglais",
+   "tier": 3
+  },
+  {
+   "answer": "Hinglish",
+   "tier": 3
+  },
+  {
+   "answer": "Chinglish",
+   "tier": 3
+  },
+  {
+   "answer": "Nollywood",
+   "tier": 3
+  },
+  {
+   "answer": "Dramedy",
+   "tier": 3
+  },
+  {
+   "answer": "Docudrama",
+   "tier": 3
+  },
+  {
+   "answer": "Biopic",
+   "tier": 3
+  },
+  {
+   "answer": "Infomercial",
+   "tier": 3
+  },
+  {
+   "answer": "Edutainment",
+   "tier": 3
+  },
+  {
+   "answer": "Infotainment",
+   "tier": 3
+  },
+  {
+   "answer": "Telethon",
+   "tier": 3
+  },
+  {
+   "answer": "Televangelist",
+   "tier": 3
+  },
+  {
+   "answer": "Phablet",
+   "tier": 3
+  },
+  {
+   "answer": "Netiquette",
+   "tier": 3
+  },
+  {
+   "answer": "Malware",
+   "tier": 3
+  },
+  {
+   "answer": "Modem",
+   "tier": 3
+  },
+  {
+   "answer": "Pixel",
+   "tier": 3
+  },
+  {
+   "answer": "Electrocute",
+   "tier": 3
+  },
+  {
+   "answer": "Gerrymander",
+   "tier": 3,
+   "lore": "Governor Elbridge Gerry's Massachusetts district of 1812 was drawn so oddly that a cartoonist gave it claws."
+  },
+  {
+   "answer": "Stagflation",
+   "tier": 3
+  },
+  {
+   "answer": "Shrinkflation",
+   "tier": 3
+  },
+  {
+   "answer": "Reaganomics",
+   "tier": 3
+  },
+  {
+   "answer": "Bennifer",
+   "tier": 3
+  },
+  {
+   "answer": "Kimye",
+   "tier": 3
+  },
+  {
+   "answer": "Benelux",
+   "tier": 3
+  },
+  {
+   "answer": "Eurasia",
+   "tier": 3
+  },
+  {
+   "answer": "Tanzania",
+   "tier": 3,
+   "lore": "Tanganyika plus Zanzibar, which united in 1964."
+  },
+  {
+   "answer": "Eurovision",
+   "tier": 3
+  },
+  {
+   "answer": "Interpol",
+   "tier": 3
+  },
+  {
+   "answer": "Microsoft",
+   "tier": 3
+  },
+  {
+   "answer": "Netflix",
+   "tier": 3
+  },
+  {
+   "answer": "Instagram",
+   "tier": 3
+  },
+  {
+   "answer": "Pinterest",
+   "tier": 3
+  },
+  {
+   "answer": "Pokémon",
+   "tier": 3,
+   "lore": "Short for Poketto Monsutā, Japanese for 'pocket monsters'."
+  },
+  {
+   "answer": "Velcro",
+   "tier": 3,
+   "lore": "From French velours and crochet: velvet and hook."
+  },
+  {
+   "answer": "Muppet",
+   "tier": 3,
+   "lore": "Jim Henson said it blended marionette and puppet, though he also admitted he just liked the sound."
+  },
+  {
+   "answer": "Adidas",
+   "tier": 3,
+   "lore": "Adi Dassler's nickname and surname, squashed together."
+  },
+  {
+   "answer": "Spam",
+   "tier": 3,
+   "lore": "Hormel has never confirmed 'spiced ham'. It says the meaning is known only to a few former executives."
+  },
+  {
+   "answer": "Motown",
+   "tier": 3
+  },
+  {
+   "answer": "Cosplay",
+   "tier": 3
+  },
+  {
+   "answer": "Paralympics",
+   "tier": 3,
+   "lore": "First a blend of paraplegic and Olympics. The official story now says parallel."
+  },
+  {
+   "answer": "Cronut",
+   "tier": 3
+  },
+  {
+   "answer": "Frappuccino",
+   "aliases": [
+    "Frappucino"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Turducken",
+   "tier": 3
+  },
+  {
+   "answer": "Tangelo",
+   "tier": 3
+  },
+  {
+   "answer": "Jorts",
+   "tier": 3
+  },
+  {
+   "answer": "Mankini",
+   "tier": 3
+  },
+  {
+   "answer": "Tankini",
+   "tier": 3
+  },
+  {
+   "answer": "Burkini",
+   "aliases": [
+    "Burqini",
+    "Bukini",
+    "Brkini"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zorse",
+   "tier": 3
+  },
+  {
+   "answer": "Zonkey",
+   "aliases": [
+    "Zedonk"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cockapoo",
+   "aliases": [
+    "Cockerpoo",
+    "Spoodle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Puggle",
+   "tier": 3
+  },
+  {
+   "answer": "Goldendoodle",
+   "aliases": [
+    "Groodle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Galumph",
+   "tier": 3
+  },
+  {
+   "answer": "Sci-fi",
+   "aliases": [
+    "Sifi",
+    "Cifi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hi-fi",
+   "tier": 3,
+   "lore": "High fidelity, squashed. Wi-Fi's name was later chosen to echo it."
+  },
+  {
+   "answer": "Hackathon",
+   "tier": 3
+  },
+  {
+   "answer": "Barbenheimer",
+   "tier": 3,
+   "lore": "Barbie and Oppenheimer, released on the same day in July 2023, and watched by many as an unlikely double bill."
+  },
+  {
+   "answer": "Bootylicious",
+   "tier": 3
+  },
+  {
+   "answer": "Pescatarian",
+   "aliases": [
+    "Pescetarian"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Athleisure",
+   "tier": 3
+  },
+  {
+   "answer": "Megxit",
+   "tier": 4
+  },
+  {
+   "answer": "Grexit",
+   "tier": 4
+  },
+  {
+   "answer": "Brexiteer",
+   "tier": 4
+  },
+  {
+   "answer": "TomKat",
+   "tier": 4
+  },
+  {
+   "answer": "Texarkana",
+   "tier": 4
+  },
+  {
+   "answer": "Calexico",
+   "tier": 4
+  },
+  {
+   "answer": "Mexicali",
+   "tier": 4
+  },
+  {
+   "answer": "Australasia",
+   "tier": 4
+  },
+  {
+   "answer": "Indochina",
+   "tier": 4
+  },
+  {
+   "answer": "Pakistan",
+   "tier": 4,
+   "lore": "Coined in 1933 from Punjab, Afghania, Kashmir, Sindh and BaluchisTAN."
+  },
+  {
+   "answer": "Gestapo",
+   "tier": 4
+  },
+  {
+   "answer": "Amtrak",
+   "tier": 4
+  },
+  {
+   "answer": "FedEx",
+   "tier": 4
+  },
+  {
+   "answer": "Intel",
+   "tier": 4
+  },
+  {
+   "answer": "Groupon",
+   "tier": 4
+  },
+  {
+   "answer": "Digimon",
+   "tier": 4
+  },
+  {
+   "answer": "Tamagotchi",
+   "tier": 4
+  },
+  {
+   "answer": "Haribo",
+   "tier": 4
+  },
+  {
+   "answer": "Tesco",
+   "tier": 4,
+   "lore": "From T. E. Stockwell, a tea supplier, plus the founder, Jack Cohen."
+  },
+  {
+   "answer": "Aldi",
+   "tier": 4
+  },
+  {
+   "answer": "Lego",
+   "tier": 4,
+   "lore": "From Danish leg godt, 'play well'."
+  },
+  {
+   "answer": "Verizon",
+   "tier": 4
+  },
+  {
+   "answer": "Comcast",
+   "tier": 4
+  },
+  {
+   "answer": "Abenomics",
+   "tier": 4
+  },
+  {
+   "answer": "Eurocrat",
+   "tier": 4
+  },
+  {
+   "answer": "Workfare",
+   "tier": 4
+  },
+  {
+   "answer": "Rockumentary",
+   "tier": 4
+  },
+  {
+   "answer": "Advertorial",
+   "tier": 4
+  },
+  {
+   "answer": "Walkathon",
+   "tier": 4
+  },
+  {
+   "answer": "Simulcast",
+   "tier": 4
+  },
+  {
+   "answer": "Netizen",
+   "tier": 4
+  },
+  {
+   "answer": "Ransomware",
+   "tier": 4
+  },
+  {
+   "answer": "Codec",
+   "tier": 4
+  },
+  {
+   "answer": "Transistor",
+   "tier": 4
+  },
+  {
+   "answer": "Bit",
+   "aliases": [
+    "Binary digit"
+   ],
+   "tier": 4,
+   "lore": "Binary digit, squashed by the statistician John Tukey in 1947."
+  },
+  {
+   "answer": "Positron",
+   "tier": 4
+  },
+  {
+   "answer": "Quasar",
+   "tier": 4
+  },
+  {
+   "answer": "Pulsar",
+   "tier": 4
+  },
+  {
+   "answer": "Bionic",
+   "tier": 4
+  },
+  {
+   "answer": "Avionics",
+   "tier": 4
+  },
+  {
+   "answer": "Gaydar",
+   "tier": 4
+  },
+  {
+   "answer": "Motorcade",
+   "tier": 4
+  },
+  {
+   "answer": "Paratrooper",
+   "aliases": [
+    "Paratroops"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Heliport",
+   "tier": 4
+  },
+  {
+   "answer": "Carjack",
+   "tier": 4
+  },
+  {
+   "answer": "Travelogue",
+   "tier": 4
+  },
+  {
+   "answer": "Jazzercise",
+   "tier": 4
+  },
+  {
+   "answer": "Fortnight",
+   "tier": 4,
+   "lore": "Worn down from the Old English for 'fourteen nights'."
+  },
+  {
+   "answer": "Goodbye",
+   "tier": 4,
+   "lore": "Worn down over centuries from 'God be with ye'."
+  },
+  {
+   "answer": "Medicare",
+   "tier": 4
+  },
+  {
+   "answer": "Cineplex",
+   "tier": 4
+  },
+  {
+   "answer": "Email",
+   "tier": 4
+  },
+  {
+   "answer": "Hazmat",
+   "tier": 4
+  },
+  {
+   "answer": "Tofurky",
+   "aliases": [
+    "Tofurkey"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Appletini",
+   "tier": 4
+  },
+  {
+   "answer": "Brinner",
+   "tier": 4
+  },
+  {
+   "answer": "Froyo",
+   "tier": 4
+  },
+  {
+   "answer": "Pluot",
+   "tier": 4
+  },
+  {
+   "answer": "Broccoflower",
+   "aliases": [
+    "Brocoflower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tigon",
+   "aliases": [
+    "Tiglon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Beefalo",
+   "tier": 4
+  },
+  {
+   "answer": "Wholphin",
+   "aliases": [
+    "Wolphin"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Geep",
+   "tier": 4
+  },
+  {
+   "answer": "Pizzly",
+   "aliases": [
+    "Pizzly bear",
+    "Grolar",
+    "Grolar bear"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Coywolf",
+   "tier": 4
+  },
+  {
+   "answer": "Cavapoo",
+   "aliases": [
+    "Cavoodle"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pomsky",
+   "tier": 4
+  },
+  {
+   "answer": "Guyliner",
+   "tier": 4
+  },
+  {
+   "answer": "Hangxiety",
+   "tier": 4
+  },
+  {
+   "answer": "Carmageddon",
+   "tier": 4
+  },
+  {
+   "answer": "Snowpocalypse",
+   "tier": 4
+  },
+  {
+   "answer": "Singlish",
+   "tier": 4
+  },
+  {
+   "answer": "Tollywood",
+   "tier": 4
+  },
+  {
+   "answer": "Humongous",
+   "aliases": [
+    "Humungous"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Confuzzled",
+   "tier": 4
+  },
+  {
+   "answer": "Squiggle",
+   "tier": 4
+  },
+  {
+   "answer": "Splatter",
+   "tier": 4
+  },
+  {
+   "answer": "Flabbergast",
+   "tier": 4
+  },
+  {
+   "answer": "Glitterati",
+   "tier": 4
+  },
+  {
+   "answer": "Twitterati",
+   "tier": 4
+  },
+  {
+   "answer": "Blaxploitation",
+   "tier": 4
+  },
+  {
+   "answer": "Mockney",
+   "tier": 4
+  },
+  {
+   "answer": "Californication",
+   "tier": 4
+  },
+  {
+   "answer": "Hacktivist",
+   "aliases": [
+    "Hacktivism"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Frankenfood",
+   "tier": 4
+  },
+  {
+   "answer": "Fanzine",
+   "tier": 4
+  },
+  {
+   "answer": "Tween",
+   "tier": 4
+  },
+  {
+   "answer": "Snark",
+   "tier": 4,
+   "lore": "Carroll's beast is often read as snake plus shark, and modern snark as snide plus remark. Neither is certain."
+  },
+  {
+   "answer": "Konglish",
+   "tier": 4
+  },
+  {
+   "answer": "Taglish",
+   "tier": 4
+  },
+  {
+   "answer": "Kollywood",
+   "tier": 4
+  },
+  {
+   "answer": "Lollywood",
+   "tier": 4
+  },
+  {
+   "answer": "Toblerone",
+   "tier": 4,
+   "lore": "Theodor Tobler's surname blended with torrone, the Italian honey-and-almond nougat."
+  },
+  {
+   "answer": "Nescafé",
+   "tier": 4
+  },
+  {
+   "answer": "Vodafone",
+   "tier": 4
+  },
+  {
+   "answer": "Duracell",
+   "tier": 4
+  },
+  {
+   "answer": "Botox",
+   "tier": 4
+  },
+  {
+   "answer": "Agitprop",
+   "tier": 4
+  },
+  {
+   "answer": "Politburo",
+   "tier": 4
+  },
+  {
+   "answer": "Stasi",
+   "tier": 4
+  },
+  {
+   "answer": "Wagatha Christie",
+   "tier": 4
+  },
+  {
+   "answer": "Irregardless",
+   "tier": 4
+  },
+  {
+   "answer": "Ebonics",
+   "tier": 4
+  },
+  {
+   "answer": "Flexitarian",
+   "tier": 4
+  },
+  {
+   "answer": "Freegan",
+   "tier": 4
+  },
+  {
+   "answer": "Covidiot",
+   "tier": 4
+  },
+  {
+   "answer": "Listicle",
+   "tier": 4
+  },
+  {
+   "answer": "Infographic",
+   "tier": 4
+  },
+  {
+   "answer": "Transponder",
+   "tier": 4
+  },
+  {
+   "answer": "Animatronics",
+   "aliases": [
+    "Animatronic"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Remoaner",
+   "tier": 4
+  },
+  {
+   "answer": "Situationship",
+   "tier": 4
+  },
+  {
+   "answer": "Romantasy",
+   "tier": 4
+  },
+  {
+   "answer": "Shacket",
+   "tier": 4
+  },
+  {
+   "answer": "Godzilla",
+   "aliases": [
+    "Gojira"
+   ],
+   "tier": 4,
+   "lore": "In Japanese, Gojira: gorira, gorilla, plus kujira, whale."
+  },
+  {
+   "answer": "Karaoke",
+   "tier": 4,
+   "lore": "Japanese kara, empty, plus oke, short for ōkesutora: an orchestra with nobody singing."
+  },
+  {
+   "answer": "Brainiac",
+   "tier": 4
+  },
+  {
+   "answer": "Jedward",
+   "tier": 4
+  },
+  {
+   "answer": "Comintern",
+   "tier": 5
+  },
+  {
+   "answer": "Nabisco",
+   "tier": 5
+  },
+  {
+   "answer": "Frogurt",
+   "tier": 5
+  },
+  {
+   "answer": "Duffin",
+   "tier": 5
+  },
+  {
+   "answer": "Aprium",
+   "tier": 5
+  },
+  {
+   "answer": "Limequat",
+   "tier": 5
+  },
+  {
+   "answer": "Cattalo",
+   "tier": 5
+  },
+  {
+   "answer": "Leopon",
+   "tier": 5
+  },
+  {
+   "answer": "Cama",
+   "tier": 5
+  },
+  {
+   "answer": "Schnoodle",
+   "tier": 5
+  },
+  {
+   "answer": "Yorkipoo",
+   "tier": 5
+  },
+  {
+   "answer": "Maltipoo",
+   "tier": 5
+  },
+  {
+   "answer": "Chiweenie",
+   "tier": 5
+  },
+  {
+   "answer": "Murse",
+   "tier": 5
+  },
+  {
+   "answer": "Spyware",
+   "tier": 5
+  },
+  {
+   "answer": "Freeware",
+   "tier": 5
+  },
+  {
+   "answer": "Voxel",
+   "tier": 5
+  },
+  {
+   "answer": "Slurb",
+   "tier": 5
+  },
+  {
+   "answer": "Smaze",
+   "tier": 5
+  },
+  {
+   "answer": "Vog",
+   "tier": 5
+  },
+  {
+   "answer": "Twirl",
+   "tier": 5
+  },
+  {
+   "answer": "Dumbfound",
+   "tier": 5
+  },
+  {
+   "answer": "Meld",
+   "tier": 5
+  },
+  {
+   "answer": "Mimsy",
+   "tier": 5
+  },
+  {
+   "answer": "Frumious",
+   "tier": 5,
+   "lore": "Carroll's own example: fuming and furious, said by someone with a perfectly balanced mind."
+  },
+  {
+   "answer": "Brinicle",
+   "tier": 5
+  },
+  {
+   "answer": "Bregret",
+   "tier": 5
+  },
+  {
+   "answer": "Medicaid",
+   "tier": 5
+  },
+  {
+   "answer": "Denglisch",
+   "tier": 5
+  },
+  {
+   "answer": "Treggings",
+   "tier": 5
+  },
+  {
+   "answer": "Mandals",
+   "tier": 5
+  },
+  {
+   "answer": "Manglish",
+   "tier": 5
+  },
+  {
+   "answer": "Bernedoodle",
+   "tier": 5
+  },
+  {
+   "answer": "Sprocker",
+   "tier": 5
+  },
+  {
+   "answer": "Lenovo",
+   "tier": 5
+  },
+  {
+   "answer": "Infodemic",
+   "tier": 5
+  },
+  {
+   "answer": "Fintech",
+   "tier": 5
+  },
+  {
+   "answer": "Telegenic",
+   "tier": 5
+  },
+  {
+   "answer": "Qubit",
+   "tier": 5
+  },
+  {
+   "answer": "Permacrisis",
+   "tier": 5
+  },
+  {
+   "answer": "Adware",
+   "tier": 5
+  },
+  {
+   "answer": "Shareware",
+   "tier": 5
+  },
+  {
+   "answer": "Babyccino",
+   "tier": 5
+  },
+  {
+   "answer": "Cruffin",
+   "tier": 5
+  },
+  {
+   "answer": "Brookie",
+   "tier": 5
+  },
+  {
+   "answer": "Pomato",
+   "aliases": [
+    "TomTato"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Plumcot",
+   "tier": 5
+  },
+  {
+   "answer": "Ofsted",
+   "tier": 5
+  },
+  {
+   "answer": "Ofcom",
+   "tier": 5
+  },
+  {
+   "answer": "Sharenting",
+   "tier": 5
+  },
+  {
+   "answer": "Kidult",
+   "tier": 5
+  },
+  {
+   "answer": "Docusoap",
+   "tier": 5
+  },
+  {
+   "answer": "Webisode",
+   "tier": 5
+  },
+  {
+   "answer": "Slithy",
+   "tier": 6,
+   "lore": "Humpty Dumpty's example: lithe and slimy. 'You see it's like a portmanteau,' he says, coining the sense."
+  },
+  {
+   "answer": "Squarson",
+   "tier": 6,
+   "lore": "A Victorian word for a parson who was also the local squire."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Toothbrush",
+   "aliases": [
+    "Sunflower",
+    "Football",
+    "Butterfly",
+    "Rainbow",
+    "Cupcake",
+    "Keyboard",
+    "Snowman",
+    "Firework",
+    "Notebook",
+    "Bedroom",
+    "Cheesecake",
+    "Cheeseburger",
+    "Hashtag",
+    "Breakfast",
+    "Nightmare",
+    "Manspreading",
+    "Smartphone",
+    "Laptop",
+    "Website",
+    "Bluetooth",
+    "Facebook",
+    "YouTube",
+    "Snapchat",
+    "Skyscraper",
+    "Bookworm",
+    "Tupperware",
+    "Compound word",
+    "Compound"
+   ],
+   "reason": "A compound: both words kept whole, so not a blend."
+  },
+  {
+   "answer": "Scuba",
+   "aliases": [
+    "Laser",
+    "Radar",
+    "Sonar",
+    "NATO",
+    "NASA",
+    "NIMBY",
+    "Yuppie",
+    "Ikea",
+    "ASAP",
+    "Acronym"
+   ],
+   "reason": "An acronym, built from initial letters, not a blend."
+  },
+  {
+   "answer": "Taser",
+   "aliases": [
+    "Tazer"
+   ],
+   "reason": "An acronym: Thomas A. Swift's Electric Rifle."
+  },
+  {
+   "answer": "Emoji",
+   "aliases": [
+    "Emojis"
+   ],
+   "reason": "Japanese: e, picture, plus moji, character. Any echo of 'emotion' is a coincidence."
+  },
+  {
+   "answer": "Spandex",
+   "reason": "An anagram of 'expands', not a blend."
+  },
+  {
+   "answer": "Bikini",
+   "reason": "Named after Bikini Atoll, not blended from anything."
+  },
+  {
+   "answer": "Wi-Fi",
+   "reason": "A made-up brand name. 'Wireless fidelity' was tacked on later."
+  },
+  {
+   "answer": "Hamburger",
+   "reason": "Named after the city of Hamburg. There was never any ham in it."
+  },
+  {
+   "answer": "Mule",
+   "aliases": [
+    "Hinny"
+   ],
+   "reason": "A horse and donkey hybrid, but the word itself isn't a blend."
+  },
+  {
+   "answer": "Audi",
+   "reason": "Latin for 'listen!', a pun on its founder's surname, Horch. Not a blend."
+  },
+  {
+   "answer": "Can't",
+   "aliases": [
+    "Won't",
+    "Don't",
+    "Isn't",
+    "Contraction"
+   ],
+   "reason": "A contraction with an apostrophe, not a blend."
+  },
+  {
+   "answer": "Portmanteau",
+   "aliases": [
+    "Blend",
+    "Portmanteau word"
+   ],
+   "reason": "Which one? Name a particular blend. The word itself is French for a coat-carrier."
+  }
+ ],
+ "decoys": [
+  "Tiger",
+  "Horse",
+  "Donkey"
+ ],
+ "section": "Word play"
+}

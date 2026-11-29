@@ -1,0 +1,73 @@
+id: accounting-high-street
+text: Name a kind of small business you'd find on a shopping street.
+flavor: The main street of the drowned town still has its shops. The baker still bakes, though nobody knows with what.
+rules: Any kind of shop or small business you might find on a local shopping strip or high street.
+section: Starters
+---
+1 Bakery | Baker | Bakehouse | Patisserie
+1 Café | Cafe | Coffee shop
+1 Butcher | Butcher shop | Butchers
+1 Hairdresser | Hair salon | Barber | Barbershop | Salon
+1 Newsagent | Newsagency | Newsagents
+1 Chemist | Pharmacy | Pharmacist | Drug store
+1 Fish and chip shop | Fish and chips | Chippy | Fish shop
+2 Restaurant | Thai restaurant | Indian restaurant | Pizza shop | Pizzeria
+2 Takeaway | Kebab shop | Burger shop | Chinese takeaway | Sushi shop
+2 Florist | Flower shop
+2 Greengrocer | Fruit shop | Fruit and veg shop | Grocer
+2 Deli | Delicatessen
+2 Bottle shop | Bottle-o | Liquor store
+2 Pub | Bar | Hotel | Tavern
+2 Post office
+2 Bank
+2 Real estate agent | Real estate | Estate agent
+2 Dentist | Doctor | GP | Medical centre | Physio | Physiotherapist
+2 Optometrist | Optician
+2 Vet | Veterinary clinic | Pet shop | Pet store | Dog groomer
+2 Nail salon | Nails | Beauty salon | Beautician | Day spa | Massage
+2 Dry cleaner | Laundromat | Laundry
+2 Shoe repair | Key cutting | Cobbler | Shoe shop
+2 Bookshop | Bookstore
+2 Clothes shop | Boutique | Fashion shop
+2 Op shop | Charity shop | Thrift shop | Vinnies | Salvos
+2 Hardware store | Hardware shop
+2 Gift shop | Card shop | Toy shop | Toy store
+2 Jeweller | Jewellery shop | Watch repairs
+2 Phone repair | Mobile phone shop | Computer repairs
+2 Gym | Fitness studio | Yoga studio | Pilates
+2 Tattoo parlour | Tattoo shop | Tattooist
+2 Ice cream shop | Gelato shop | Gelateria
+2 Bubble tea | Bubble tea shop
+2 Milk bar | Corner store | Convenience store | Mixed business :: The milk bar, a corner shop selling milk, lollies and milkshakes, was a fixture of Australian suburbs.
+2 Accountant | Tax agent | Accounting firm | Bookkeeper
+2 Lawyer | Solicitor | Law firm
+2 Travel agent
+2 Tobacconist
+2 TAB | Betting shop | Newsagent lotto
+2 Music shop | Record shop
+2 Bike shop
+2 Sports shop | Surf shop
+2 Electronics shop | Appliance shop
+2 Furniture shop | Homewares
+2 Art gallery | Framer | Picture framer
+2 Antique shop | Antiques | Pawn shop | Second-hand shop
+2 Video store | DVD shop :: Video rental stores like Blockbuster and Video Ezy were once on every high street.
+2 Dance school | Martial arts studio | Tutoring centre
+2 Mechanic | Tyre shop | Petrol station | Car wash
+2 Childcare | Daycare
+2 Printing shop | Print shop
+2 Sewing shop | Fabric shop | Tailor | Alterations
+2 Health food shop
+2 Asian grocer | Halal butcher | Continental deli
+2 Bridal shop
+2 Funeral home | Funeral director
+2 Locksmith
+2 Juice bar | Smoothie bar
+2 Donut shop | Cake shop
+2 Chocolate shop | Lolly shop | Candy store
+3 Haberdashery :: A haberdasher sells sewing goods like buttons, ribbon and thread.
+3 Ironmonger
+3 Milliner | Hat shop
+3 Cheesemonger
+3 Fishmonger
+6 Apothecary :: An apothecary mixed and sold medicines, the old name for a chemist. London's apothecaries got their own guild in 1617.
