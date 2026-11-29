@@ -24,6 +24,7 @@ import { ICONS } from './ui/icons';
 import { MadText, calmAll, icon, madden, madnessForDepth, sealSvg, wordmarkMarkup } from './ui/art';
 import { careerGainPlate, careerStrip, countUp, telegramEl } from './ui/career';
 import { disputeBlock } from './ui/disputes';
+import { disputesTravel, sendDisputes } from './party/dispute-send';
 import { bestiaryBody, sightingCard } from './ui/bestiary';
 import { loadPlate } from './ui/plates';
 import { SIGHTING_TIER, sightingAlong, type Sighting } from './game/bestiary';
@@ -36,7 +37,8 @@ import { revisionScreen } from './screens/revision';
 import { cultBody, loadPass, postDiveToCult, seanceScreen, type SeanceEnv } from './screens/seance';
 import { loadCult } from './screens/cult';
 import { loadClassPlace } from './party/class-link';
-import { censusRead, censusReport, hasRelay, loadSeat } from './party/online';
+import { censusRead, censusReport, disputesRead, hasRelay, loadSeat } from './party/online';
+import { deskText, type DisputeRow } from './party/disputes';
 import { CENSUS_MIN, airLine, censusLine, censusRows, censusWait, diversSaid, outOfAir, shareTag, type CensusCount } from './party/census';
 import { relayId } from './screens/seance/model';
 import { collectRelics, reliquaryBody, reliquaryNote } from './screens/reliquary';
@@ -82,8 +84,12 @@ const seal = (tier: number, cls = 'seal') => h('span', { class: cls, 'aria-hidde
 const medallion = (tier: number, size: number) =>
   h('figure', { class: 'cth-seal medallion', 'data-tier': tier ? String(tier) : 'refused', 'aria-hidden': 'true', style: `--size: ${size}px${tier ? '' : '; --tier-color: var(--color-refused)'}` }, h('div', { class: 'cth-seal__disc', html: sealSvg(tier || 'refused') }));
 
+/** Signs already followed this visit: taken off whichever page of history the game lands on (see the Back guard). */
+const droppedParams = new Set<string>();
+
 /** Take a followed link's sign (?seance=, ?cult=) off the address, so a reload does not follow it again. */
 function dropParams(...names: string[]) {
+  for (const n of names) droppedParams.add(n);
   try {
     const url = new URL(location.href);
     if (!names.some((n) => url.searchParams.has(n))) return;
@@ -164,6 +170,12 @@ export class App {
   private onViewport: (() => void) | null = null;
   /** Each daily answer told to the census this visit, by day and question. */
   private heard = new Map<string, Heard>();
+  /** What the phone's Back button does on the screen in view; null on the title, where Back leaves the game. */
+  private backAction: (() => void) | null = null;
+  /** Whether a page of the browser's history stands between this screen and leaving the game. */
+  private guarded = false;
+  /** Steps back through history made by the game itself, which are not the player's Back. */
+  private skipPop = 0;
 
   private hud!: { el: HTMLElement; title: HTMLElement; num: HTMLElement; zone: HTMLElement; sound: HTMLButtonElement };
   private appEl!: HTMLElement;
@@ -243,6 +255,79 @@ export class App {
     });
     this.bindViewport();
     window.addEventListener('keydown', (e) => this.onKey(e));
+    this.bindBack();
+  }
+
+  // ===================================================== the phone's Back button
+  //
+  // The game is one page, so by itself the Back button (or the back swipe) would
+  // leave it: mid-dive with the clock running, or out of a class. Away from the
+  // title the game keeps one page of history in hand, and Back spends it: an open
+  // sheet closes, a screen goes back the way its own Back button would, and a dive
+  // or a class asks before it is left. On the title Back leaves, as it should.
+
+  private bindBack() {
+    if (ARTIFACT) return; // a sandboxed preview has no history of its own
+    try {
+      this.guarded = !!(history.state as { cthGuard?: boolean } | null)?.cthGuard;
+    } catch {
+      return;
+    }
+    window.addEventListener('popstate', () => {
+      // The page of history landed on may still carry a sign that was followed and dropped: off it comes.
+      if (droppedParams.size) dropParams(...droppedParams);
+      if (this.skipPop > 0) {
+        // The game's own step back has landed: whatever came up meanwhile is settled now.
+        this.skipPop--;
+        this.syncGuard();
+        return;
+      }
+      this.guarded = false;
+      const top = this.sheets[this.sheets.length - 1];
+      if (top) top.close();
+      else this.backAction?.();
+      this.syncGuard();
+    });
+  }
+
+  /** Keeps a page of history in hand exactly while Back has something to do here. */
+  private syncGuard() {
+    // While the game's own step back is on its way, history is left alone: it is settled when the step lands.
+    if (ARTIFACT || this.skipPop > 0) return;
+    const need = this.sheets.length > 0 || !!this.backAction;
+    try {
+      if (need && !this.guarded) {
+        history.pushState({ ...((history.state as object | null) ?? {}), cthGuard: true }, '');
+        this.guarded = true;
+      } else if (!need && this.guarded) {
+        this.guarded = false;
+        this.skipPop++;
+        history.back();
+      }
+    } catch {
+      /* a sandboxed page may not write history: Back then leaves, as before */
+    }
+  }
+
+  /** Back in the middle of a dive: asked first, since the air keeps running. */
+  private askLeaveDive() {
+    const rec = this.rec;
+    if (!rec || rec.finished) return this.showTitle();
+    const asking = !!rec.active;
+    const stay = h('button', { class: 'btn primary', type: 'button' }, 'Keep diving') as HTMLButtonElement;
+    const go = h('button', { class: 'btn ghost', type: 'button' }, 'Return to the surface') as HTMLButtonElement;
+    const words = rec.practice
+      ? 'A practice dive is not kept: leave now and it is gone.'
+      : asking
+        ? 'Your dive is kept, but the air of this question keeps running while you are away.'
+        : 'Your dive is kept as it stands. Come back today and it carries on from the next question.';
+    const sheet = this.sheet('Leave the dive?', [h('p', {}, words)], { actions: [stay, go], focus: stay });
+    stay.addEventListener('click', () => sheet.close());
+    go.addEventListener('click', () => {
+      sheet.close(true, false);
+      this.sound.click();
+      this.showTitle();
+    });
   }
 
   /**
@@ -369,8 +454,10 @@ export class App {
    * One orchestrated change of screen: the old words drift away (up as you
    * sink, down as you rise) while the new ones surface, instead of a hard swap.
    */
-  private show(screen: HTMLElement, dir: 'down' | 'up' = 'down', opts: { bare?: boolean } = {}) {
+  private show(screen: HTMLElement, dir: 'down' | 'up' = 'down', opts: { bare?: boolean; back?: () => void } = {}) {
     this.token++;
+    this.backAction = opts.back ?? null;
+    this.syncGuard();
     // A screen with its own bar (the Logbook, the Séance) takes the HUD's row too.
     this.appEl.classList.toggle('bare', !!opts.bare);
     this.stopLoops();
@@ -379,6 +466,8 @@ export class App {
     this.abyss.tension = 0;
     this.sound.setTension(0);
     this.dismissBanner();
+    // A refusal spoken on the last screen is not left standing for a screen reader to find on this one.
+    this.alert.textContent = '';
     for (const old of [...this.stage.children] as HTMLElement[]) this.retire(old, dir);
     if (!this.reduced && !screen.classList.contains('stagger')) screen.classList.add('screen-in');
     this.stage.append(screen);
@@ -447,6 +536,8 @@ export class App {
   // ================================================================ title
 
   start() {
+    // Disputes that could not be sent last time go up to the surveyors now.
+    void sendDisputes();
     const q = new URLSearchParams(location.search);
     const sign = q.get('seance');
     const cls = q.get('class');
@@ -474,6 +565,8 @@ export class App {
     this.showTitle();
     const cult = q.get('cult');
     if (cult) this.openCult(cult);
+    // The surveyors' own way in (?surveyors): every answer divers have disputed.
+    else if (q.has('surveyors')) void this.openDesk();
   }
 
   // ================================================================ career
@@ -494,7 +587,7 @@ export class App {
   /** After a dispute: a word from the surface. */
   private disputed(input: string, kept: boolean) {
     this.sound.click();
-    if (kept) this.toast('Disputed. The surveyors will look again.');
+    if (kept) this.toast(disputesTravel() ? 'Disputed, and sent to the surveyors.' : 'Disputed. It is kept in Settings to send to the surveyors.');
     else this.toast(`The deep knows “${input}” now.`);
   }
 
@@ -593,7 +686,8 @@ export class App {
         this.countdownEl(rec.day),
       );
     } else {
-      const label = progress ? `Continue the descent · ${progress + 1} of ${rec.promptIds.length}` : 'Begin the descent';
+      // A dive already begun (even one reloaded in the middle of its first question) is resumed, not begun.
+      const label = progress || rec.active ? `Resume your dive · question ${progress + 1} of ${rec.promptIds.length}` : 'Begin the descent';
       primary = h('button', { class: 'btn primary', type: 'button', onclick: () => this.beginDaily() }, label);
       actions.append(primary);
     }
@@ -735,15 +829,20 @@ export class App {
     void this.sound.start().then(() => this.sound.setMuted(this.settings.muted));
     this.sound.click();
     const picker = topicPicker({ topics: this.topics.daily(), choice: loadTopics(), legend: 'Dive into', onChange: saveTopics, onTick: () => this.sound.key() });
-    void this.topics.all().then((all) => picker.setTopics(all));
+    const offline = h('p', { class: 'chart-lede chart-offline', role: 'status', hidden: true }, 'The class packs need a connection, and could not be fetched just now. The daily topics above are all here.');
+    void this.topics.all().then((all) => {
+      picker.setTopics(all);
+      offline.hidden = all.some((t) => packOfTopic(t.id));
+    });
     const fail = h('p', { class: 'chart-fail', role: 'alert', hidden: true });
     const go = h('button', { class: 'btn primary', type: 'button' }, 'Begin the dive') as HTMLButtonElement;
     const revise = h('button', { class: 'btn', type: 'button' }, 'Revise a class pack') as HTMLButtonElement;
     const sheet = this.sheet(
       'Charted Waters',
       [
-        h('p', { class: 'chart-lede' }, 'Choose what the deep asks about. Seven questions, one answer each, as in the daily dive. Nothing is recorded: no depth is kept and no streak is at stake.'),
+        h('p', { class: 'chart-lede' }, 'Choose what the deep asks about. Up to seven questions, one answer each, as in the daily dive; a question waiting in today’s dive is held back. Nothing is recorded: no depth is kept and no streak is at stake.'),
         picker.el,
+        offline,
         fail,
         h('p', { class: 'chart-lede chart-revise' }, 'Revising for an exam? A revision dive takes one class pack, a question at a time: name every answer you can, then see what you missed.'),
       ],
@@ -787,7 +886,7 @@ export class App {
   private async plunge() {
     const rec = this.rec!;
     const screen = h('section', { class: 'screen' });
-    const token = this.show(screen);
+    const token = this.show(screen, 'down', { back: () => this.askLeaveDive() });
     this.hud.el.hidden = false;
     this.sounding.el.hidden = false;
     this.hud.title.textContent = rec.practice ? 'Practice' : `No. ${rec.day}`;
@@ -976,7 +1075,7 @@ export class App {
       plate.append(btn);
     }
     const screen = h('section', { class: 'screen prompt-screen', 'aria-labelledby': 'question' }, plate);
-    const token = this.show(screen);
+    const token = this.show(screen, 'down', { back: () => this.askLeaveDive() });
     if (bell) this.sound.toll();
 
     // Keep the gauge, the answer line and any refusal in sight above the keyboard.
@@ -1349,7 +1448,7 @@ export class App {
     // Near the floor the sea opens the Eye itself, whatever the answer was.
     const beneath = eyeOpen || cam(total) >= EYE_NEAR;
     const screen = h('section', { class: `screen reveal-screen stagger${beneath ? ' beneath-eye' : ''}`, 'aria-labelledby': 'reveal-title' }, ...kids);
-    this.show(screen);
+    this.show(screen, 'down', { back: () => this.askLeaveDive() });
     // The tier's name goes strange in the deep, except the pearl of the Unspeakable.
     const title = screen.querySelector<HTMLElement>('#reveal-title:not(.iridescent)');
     if (title) madden(title, total, this.reduced, this.madLevel(total));
@@ -1439,7 +1538,7 @@ export class App {
     const answered = !!a.answer;
     const tag = shareTag(c, CENSUS_MIN, answered);
     row.t.querySelector('.share')?.remove();
-    if (tag) row.t.append(h('span', { class: 'share' }, ` · ${tag}`));
+    if (tag) row.t.append(h('span', { class: 'share' }, row.t.textContent ? ` · ${tag}` : tag));
     row.slot.replaceChildren();
     if (c.total < CENSUS_MIN) {
       row.slot.append(h('p', { class: 'census-note' }, censusWait(c.total, CENSUS_MIN)));
@@ -1525,7 +1624,8 @@ export class App {
         if (rarest.length) more.append(h('p', {}, h('b', {}, 'Unspeakable answers: '), rarest.map((x) => x.answer).join(', ')));
         if (commonest.length) more.append((common = h('p', {}, h('b', {}, 'What everyone said: '), commonest.map((x) => x.answer).join(', '))));
       } else more.append(slot);
-      const t = h('span', { class: 't', style: tier ? `color: var(--color-tier-${tier.tier})` : '' }, a.openSecret ? this.theme.openSecret.name : tier?.name ?? this.theme.refused.name);
+      // "Refused" is for an answer the deep refused. A question that ran out of air says only that.
+      const t = h('span', { class: 't', style: tier ? `color: var(--color-tier-${tier.tier})` : '' }, a.openSecret ? this.theme.openSecret.name : tier?.name ?? (a.answer ? this.theme.refused.name : ''));
       rows.push({ a, p, t, slot, common });
       for (const s of Object.values(sightings)) {
         const c = s.day === rec.day && s.promptId === a.promptId && !rec.practice ? this.theme.bestiary.find((x) => x.id === s.id) : null;
@@ -1552,6 +1652,7 @@ export class App {
                 t,
               ),
               h('span', { class: 'm' }, `${fmtMetres(a.depth)} m`),
+              h('span', { class: 'chev', 'aria-hidden': 'true' }),
             ),
             more,
           ),
@@ -1604,6 +1705,7 @@ export class App {
       gain?.el ?? null,
       h('div', { class: 'share-row' }, shareBtn, cardBtn),
       !rec.practice && rec.day === dayNumberFor(new Date()) ? this.countdownEl(rec.day) : null,
+      rec.answers.length ? h('p', { class: 'log-hint' }, 'Tap a question to open it: what other divers said, its rarest answers, and anything the deep refused.') : null,
       log,
       h(
         'div',
@@ -1613,7 +1715,7 @@ export class App {
       ),
     );
     this.closeEye();
-    const token = this.show(screen);
+    const token = this.show(screen, 'down', { back: () => this.showTitle() });
     if (this.counts(rec)) this.censusForLog(rec, rows, token);
     const landmarkEl = screen.querySelector<HTMLElement>('.landmark[data-mad]');
     if (landmarkEl) madden(landmarkEl, total, this.reduced);
@@ -1705,6 +1807,7 @@ export class App {
       closed = true;
       this.sheets = this.sheets.filter((s) => s !== entry);
       this.syncInert();
+      this.syncGuard();
       if (!quiet) this.sound.click();
       opts.onClose?.();
       if (this.reduced) el.remove();
@@ -1722,6 +1825,7 @@ export class App {
     document.body.append(el);
     this.sheets.push(entry);
     this.syncInert();
+    this.syncGuard();
     (opts.focus ?? panel).focus({ preventScroll: true });
     return entry;
   }
@@ -1786,6 +1890,7 @@ export class App {
   private disputesSection(): HTMLElement[] {
     const list = loadDisputes();
     if (!list.length) return [];
+    const waiting = list.filter((d) => !d.sent).length;
     const copy = h('button', { class: 'btn', type: 'button' }, 'Copy the list') as HTMLButtonElement;
     copy.addEventListener('click', async () => {
       this.sound.click();
@@ -1799,12 +1904,86 @@ export class App {
     });
     return [
       h('h3', {}, 'Answers you disputed'),
-      h('p', { class: 'flavor' }, `${list.length === 1 ? 'One answer' : `${list.length} answers`} you said the deep was wrong to refuse. Until the surveyors have a line to the surface, copy the list and send it to them.`),
+      h(
+        'p',
+        { class: 'flavor' },
+        `${list.length === 1 ? 'One answer' : `${list.length} answers`} you said the deep was wrong to refuse. `,
+        !disputesTravel()
+          ? 'This dive has no line to the surveyors: copy the list and send it to them.'
+          : waiting
+            ? `${waiting === list.length ? (waiting === 1 ? 'It has' : 'They have') : `${waiting} of them have`} not reached the surveyors yet, and will be sent again when the line is up. You can also copy the list.`
+            : 'The surveyors have them all. You can copy the list too.',
+      ),
       copy,
     ];
   }
 
-  /** The Logbook: the whole career on its own screen, with the chart down to the floor. */
+  /**
+   * The surveyors' desk: every answer any diver has said the deep was wrong to
+   * refuse, read from the relay, question by question. Those the deep has since
+   * been taught are counted and left out. Reached by ?surveyors, or from Settings.
+   */
+  private async openDesk() {
+    const status = h('p', { class: 'flavor', role: 'status' }, hasRelay() ? 'Calling the surface…' : 'The surface relay is not set up, so there is no desk to read.');
+    const list = h('div', { class: 'desk' });
+    const copy = h('button', { class: 'btn primary', type: 'button', disabled: true }, 'Copy the list') as HTMLButtonElement;
+    const sheet = this.sheet('The surveyors’ desk', [status, list], { actions: [copy], onClose: () => dropParams('surveyors') });
+    if (!hasRelay()) return;
+    let rows: DisputeRow[];
+    try {
+      // This device's own disputes go up first, so the desk it reads has them.
+      await sendDisputes();
+      rows = await disputesRead();
+    } catch {
+      status.textContent = 'The surface relay cannot be reached. Check the connection, close this and try again.';
+      return;
+    }
+    // The questions are fetched, to say which disputes the deep would now accept.
+    const ids = [...new Set(rows.map((r) => r.prompt))];
+    await Promise.race([this.summon(ids).catch(() => false), sleep(4000)]);
+    if (!sheet.el.isConnected) return;
+    const open = rows.filter((r) => {
+      const p = this.bank.byId.get(r.prompt);
+      return !p || matchAnswer(p, r.input).kind !== 'accept';
+    });
+    const taught = rows.length - open.length;
+    const words = (id: string) => (this.bank.byId.get(id) ?? this.bank.about(id))?.text;
+    status.textContent = open.length
+      ? `${open.length === 1 ? 'One disputed answer' : `${open.length.toLocaleString('en-GB')} disputed answers`} from every diver, the most disputed first.${taught ? ` ${taught.toLocaleString('en-GB')} more the deep has since been taught.` : ''}`
+      : rows.length
+        ? 'Every answer disputed so far has since been taught to the deep.'
+        : 'No diver has disputed an answer yet.';
+    const by = new Map<string, DisputeRow[]>();
+    for (const r of open) by.set(r.prompt, [...(by.get(r.prompt) ?? []), r]);
+    for (const [id, group] of by) {
+      list.append(
+        h(
+          'section',
+          { class: 'desk-q' },
+          h('h3', {}, words(id) ?? id),
+          words(id) ? h('p', { class: 'desk-id' }, id) : null,
+          h(
+            'ul',
+            {},
+            ...group.map((r) => h('li', {}, h('span', { class: 'said' }, `“${r.input}”`), h('span', { class: 'desk-n' }, [r.verdict === 'unknown' ? null : r.verdict, r.voices > 1 ? `${r.voices} divers` : null].filter(Boolean).join(' · ')))),
+          ),
+        ),
+      );
+    }
+    if (!open.length) return;
+    copy.disabled = false;
+    copy.addEventListener('click', async () => {
+      this.sound.click();
+      const text = deskText(open, words);
+      try {
+        await navigator.clipboard.writeText(text);
+        this.toast('Copied the surveyors’ list.');
+      } catch {
+        this.openShareText(text);
+      }
+    });
+  }
+
   // ================================================================ the Whispering Deep
 
   /** The title's way into today's riddle, saying how it stands. */
@@ -1871,7 +2050,7 @@ export class App {
     this.setMadness(100);
     this.closeEye();
     void this.abyss.descendTo(RIDDLE_DEPTH + CAM_OFFSET, this.reduced ? 0 : 3200);
-    this.show(screen, 'down', { bare: true });
+    this.show(screen, 'down', { bare: true, back: () => this.showTitle() });
   }
 
   /** A riddle ended on screen. Its metres are already in the career, worked out from the saved riddles. */
@@ -1997,7 +2176,7 @@ export class App {
     this.sounding.el.hidden = true;
     this.setMadness(100);
     this.closeEye();
-    this.show(s.el, 'down', { bare: true });
+    this.show(s.el, 'down', { bare: true, back: () => s.back() });
     this.renderSoundIcon();
     this.music.setScene('seance');
     // Whatever screen comes next puts the candles out and closes the line, and the dive's music returns.
@@ -2033,7 +2212,7 @@ export class App {
     this.sounding.el.hidden = true;
     this.setMadness(100);
     this.closeEye();
-    this.show(r.el, 'down', { bare: true });
+    this.show(r.el, 'down', { bare: true, back: () => r.back() });
     this.renderSoundIcon();
     this.loops.push(() => r.destroy());
   }
@@ -2071,7 +2250,7 @@ export class App {
     this.sounding.el.hidden = true;
     this.setMadness(100);
     this.closeEye();
-    this.show(c.el, 'down', { bare: true });
+    this.show(c.el, 'down', { bare: true, back: () => c.back() });
     this.renderSoundIcon();
     this.music.setScene('seance');
     this.loops.push(() => {
@@ -2135,7 +2314,7 @@ export class App {
     this.hud.el.hidden = true;
     this.sounding.el.hidden = true;
     this.closeEye();
-    this.show(screen, 'down', { bare: true });
+    this.show(screen, 'down', { bare: true, back: () => this.showTitle() });
   }
 
   /** Sound, motion and vibration, and the answers you have disputed. */

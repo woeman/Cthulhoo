@@ -419,3 +419,14 @@
     display: none;
   }
 }
+
+/* a pack's link, for a teacher to hand to a class */
+.rv-share-note:empty {
+  display: none;
+}
+
+.rv-share-link {
+  font-family: var(--font-log);
+  overflow-wrap: anywhere;
+  user-select: all;
+}

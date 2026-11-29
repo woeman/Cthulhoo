@@ -2,10 +2,13 @@ import type { PromptDef } from './types';
 import { matchAnswer } from './matcher';
 
 // "The deep disagrees": a refused answer the player believes is right, kept for the
-// surveyors (the question bank) to review. There is no server yet, so disputes are
-// kept in this browser, and the Logbook can copy them out as a list.
+// surveyors (the question bank) to review. A dispute is kept in this browser and
+// sent to the surface relay's desk (src/party/disputes.ts), where every diver's
+// disputes are read in one place. One that could not be sent waits here and goes
+// up at the next visit; Settings can still copy the list out by hand.
 
-export type DisputeVerdict = 'unknown' | 'decoy' | 'trap' | 'ambiguous';
+import type { DisputeVerdict } from '../party/disputes';
+export type { DisputeVerdict };
 
 export interface Dispute {
   promptId: string;
@@ -17,6 +20,8 @@ export interface Dispute {
   day: number;
   /** Wall-clock ms when it was disputed. */
   at: number;
+  /** Whether the surveyors' desk has it. */
+  sent?: boolean;
 }
 
 /** The most disputes kept; the oldest go first. */
@@ -46,4 +51,13 @@ export function addDispute(list: Dispute[], d: Dispute): Dispute[] {
 export function disputesText(list: Dispute[]): string {
   const lines = list.map((d) => `- ${d.promptId}: "${d.input}" (${d.verdict}), dive ${d.day}. Q: ${d.question}`);
   return [`Cthulhoo: answers the deep refused (${list.length})`, ...lines].join('\n');
+}
+
+/** The disputes the surveyors' desk has not had yet. */
+export const unsentDisputes = (list: Dispute[]): Dispute[] => list.filter((d) => !d.sent);
+
+/** The list with these disputes marked as sent. */
+export function markSent(list: Dispute[], sent: Dispute[]): Dispute[] {
+  const keys = new Set(sent.map(disputeKey));
+  return list.map((d) => (keys.has(disputeKey(d)) ? { ...d, sent: true } : d));
 }

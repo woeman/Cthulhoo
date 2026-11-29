@@ -17,7 +17,7 @@ import type { PromptDef } from '../game/types';
 import { ledgerId, listClassLogs, loadClassLog, saveClassLog, withLedger, type ClassLog } from '../party/class-log';
 import { ClassLink, clearClassPlace, loadClassPlace, openClass, peekClass, saveClassPlace, type ClassHandlers, type ClassHello, type ClassLinkLike, type ClassPeek, type ClassPlace, type ViewCause } from '../party/class-link';
 import { CLASS_MAX_SEATS, type ClassErrorCode, type ClassView } from '../party/class-types';
-import { parseSign, signKind } from '../party/codes';
+import { parseSign, signKind, signShaped } from '../party/codes';
 import { hasRelay, RelayError, type LinkStatus } from '../party/online';
 import { cleanName } from '../party/room';
 import { icon } from '../ui/art';
@@ -55,6 +55,8 @@ export interface ClassDeps {
 const ASKED_KEY = 'cthulhoo.v1.classAsked';
 /** How long the line may stay lost before we ask the surface whether the class still exists. */
 const LOST_CHECK_MS = 15_000;
+/** How long the host's screen may be gone before the divers are told: a reload of the big screen takes a moment and is not news. */
+const HOST_GONE_MS = 4000;
 
 const realLink: ClassLinkFactory = (sign, hello, on, rejoin) => new ClassLink(sign, hello, on, rejoin);
 
@@ -79,10 +81,11 @@ function errorWords(code: ClassErrorCode, message: string): string {
   return message;
 }
 
-export function classScreen(env: SeanceEnv, opts: ClassOpts, deps: ClassDeps = {}): { el: HTMLElement; destroy(): void } {
+export function classScreen(env: SeanceEnv, opts: ClassOpts, deps: ClassDeps = {}): { el: HTMLElement; destroy(): void; back(): void } {
   installSeanceArt();
   const screen = new ClassScreen(env, opts, deps);
-  return { el: screen.el, destroy: () => screen.destroy() };
+  // `back`: the phone's own Back button. It never leaves a class without asking.
+  return { el: screen.el, destroy: () => screen.destroy(), back: () => screen.back(true) };
 }
 
 type Mode = 'entry' | 'host' | 'seat';
@@ -95,6 +98,9 @@ class ClassScreen {
   private barSign: HTMLElement;
   private confirmBox: HTMLElement;
   private lostEl: HTMLElement;
+  /** A diver's notice that the host's screen has dropped its line. */
+  private hostGoneEl: HTMLElement;
+  private hostGoneTimer = 0;
   private scene: Scene | null = null;
   private ctx: Ctx;
   private relay: boolean;
@@ -144,6 +150,7 @@ class ClassScreen {
     this.barSign = h('span', { class: 'sc-bar-sign' });
     this.confirmBox = h('div', { class: 'sc-confirm', hidden: true, role: 'group', 'aria-label': 'Leave the class?' });
     this.lostEl = h('p', { class: 'sc-lost', hidden: true }, h('span', { class: 'sc-lost-dot', 'aria-hidden': 'true' }), 'The line to the surface is lost. Calling again…');
+    this.hostGoneEl = h('p', { class: 'sc-lost cv-host-gone', hidden: true }, h('span', { class: 'sc-lost-dot', 'aria-hidden': 'true' }), 'The host’s screen has gone quiet. Hold on: the class carries on when it is back.');
     this.stage = h('div', { class: 'sc-stage' });
     this.el = h(
       'section',
@@ -151,6 +158,7 @@ class ClassScreen {
       h('div', { class: `sc-bar${opts.barEnd ? ' has-end' : ''}` }, this.backBtn, h('p', { class: 'sc-bar-title' }, h('span', { class: 't' }, 'The Convocation'), this.barSign), opts.barEnd ?? null),
       this.confirmBox,
       this.lostEl,
+      this.hostGoneEl,
       this.stage,
     );
     this.ctx = {
@@ -274,6 +282,7 @@ class ClassScreen {
     this.sleepAgain();
     this.mode = 'entry';
     this.view = null;
+    this.hostWatch(null);
     this.queue = [];
     this.setBar();
     this.showLost(false);
@@ -365,7 +374,7 @@ class ClassScreen {
   private async join(name: string, raw: string) {
     if (!cleanName(name)) return this.entryScene?.error('Give the class a name to call you by.', 'name');
     const sign = parseSign(raw, 'class');
-    if (!sign) return this.entryScene?.error(signKind(raw) === 'seance' ? 'That is a séance’s sign. Go back and choose the Séance to sit at it.' : BAD_CLASS_SIGN, 'sign');
+    if (!sign) return this.entryScene?.error(signKind(raw) === 'seance' ? 'That is a séance’s sign. Go back and choose the Séance to sit at it.' : signShaped(raw) ? 'No class is open with that sign. Check it on the big screen: it looks like DAGON-247.' : BAD_CLASS_SIGN, 'sign');
     this.entryScene?.busy(true);
     try {
       const peek = await (this.deps.peek ?? peekClass)(sign);
@@ -490,6 +499,30 @@ class ClassScreen {
     }
   }
 
+  /**
+   * A diver is told when the host's screen has been gone a few seconds, and when
+   * it is back. Not once the class has ended (the host is free to go), and not
+   * while this phone's own line is down (it cannot know).
+   */
+  private hostWatch(v: ClassView | null) {
+    const gone = !!v && v.role === 'seat' && v.hostHere === false && v.phase !== 'ended';
+    if (!gone) {
+      clearTimeout(this.hostGoneTimer);
+      this.hostGoneTimer = 0;
+      if (!this.hostGoneEl.hidden) {
+        this.hostGoneEl.hidden = true;
+        if (v && v.phase !== 'ended') this.env.announce('The host’s screen is back.');
+      }
+      return;
+    }
+    if (!this.hostGoneEl.hidden || this.hostGoneTimer) return;
+    this.hostGoneTimer = this.later(() => {
+      this.hostGoneTimer = 0;
+      this.hostGoneEl.hidden = false;
+      this.env.announce('The host’s screen has gone quiet. Hold on: the class carries on when it is back.');
+    }, HOST_GONE_MS);
+  }
+
   private showLost(on: boolean) {
     this.lostEl.hidden = !on;
     this.el.classList.toggle('is-lost', on);
@@ -518,6 +551,7 @@ class ClassScreen {
     if (this.dead) return;
     const was = this.view;
     this.view = v;
+    this.hostWatch(v);
     // The host's key is kept until the class is closed. A diver's seat is kept only while the
     // class lasts, so a reload after the end does not sit them back down at a finished one.
     if (this.key) {
@@ -681,7 +715,10 @@ class ClassScreen {
 
   // ------------------------------------------------------------ leaving
 
-  private back() {
+  /** `device`: the phone's Back button or swipe, which is easy to do by accident: a class is never left by it without asking. */
+  back(device = false) {
+    if (this.dead) return;
+    if (!this.confirmBox.hidden) return this.hideConfirm();
     if (this.subBack) return this.subBack();
     if (this.mode === 'entry') {
       const e = this.entryScene;
@@ -691,10 +728,11 @@ class ClassScreen {
     if (this.scene instanceof ClassCallingScene) return this.giveUp();
     const v = this.view;
     if (this.mode === 'host') {
-      if (!v || v.phase === 'ended' || (v.phase === 'lobby' && !v.seats)) return this.leaveNow();
-      return this.confirm('Close the class? It ends for everyone in it.', 'Close the class', () => this.leaveNow());
+      if (!device && (!v || v.phase === 'ended' || (v.phase === 'lobby' && !v.seats))) return this.leaveNow();
+      return this.confirm(v?.phase === 'ended' ? 'Close the class? Its results stay under Past classes on this device.' : 'Close the class? It ends for everyone in it.', 'Close the class', () => this.leaveNow());
     }
     if (v && (v.phase === 'asking' || v.phase === 'reveal')) return this.confirm('Leave the class? Your depth stays on the record.', 'Leave', () => this.leaveNow());
+    if (device && v && v.phase !== 'ended') return this.confirm('Leave the class? Your seat is given up.', 'Leave', () => this.leaveNow());
     this.leaveNow();
   }
 

@@ -76,3 +76,50 @@
 .dive-log .disputes li {
   justify-content: flex-start;
 }
+
+/* the surveyors' desk: every diver's disputes, question by question */
+.desk {
+  display: grid;
+  gap: var(--space-4);
+  text-align: left;
+}
+
+.desk-q h3 {
+  margin: 0;
+  font-size: var(--step-0);
+}
+
+.desk-id {
+  margin: 0;
+  font-family: var(--font-log);
+  font-size: var(--step--2);
+  color: var(--color-ink-muted);
+  overflow-wrap: anywhere;
+}
+
+.desk-q ul {
+  list-style: none;
+  margin: var(--space-2) 0 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-1);
+}
+
+.desk-q li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0 var(--space-3);
+}
+
+.desk-q .said {
+  font-family: var(--font-log);
+  letter-spacing: var(--tracking-log);
+  overflow-wrap: anywhere;
+}
+
+.desk-n {
+  font-size: var(--step--2);
+  color: var(--color-ink-muted);
+}

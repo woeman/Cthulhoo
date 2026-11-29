@@ -1576,11 +1576,40 @@ a.btn {
 .dive-log details > summary {
   list-style: none;
   display: grid;
-  grid-template-columns: 1.6rem 1fr auto;
+  grid-template-columns: 1.6rem 1fr auto 0.9rem;
   gap: var(--space-2);
   align-items: baseline;
   padding: var(--space-3) var(--space-1);
   cursor: pointer;
+}
+
+/* a chevron says the row opens; it turns over when it has */
+.dive-log .chev {
+  align-self: center;
+  width: 0.55rem;
+  height: 0.55rem;
+  margin-left: 0.15rem;
+  border-right: 2px solid var(--color-ink-muted);
+  border-bottom: 2px solid var(--color-ink-muted);
+  transform: translateY(-25%) rotate(45deg);
+  transition: transform 180ms ease;
+}
+
+.dive-log details[open] > summary .chev {
+  transform: translateY(15%) rotate(-135deg);
+}
+
+.dive-log details > summary:hover .chev {
+  border-color: var(--color-ink);
+}
+
+.log-hint {
+  margin: 0 6px calc(-1 * var(--space-2));
+  font-size: var(--step--1);
+  font-style: italic;
+  color: var(--color-ink-muted);
+  text-align: center;
+  text-wrap: balance;
 }
 
 .dive-log details > summary::-webkit-details-marker {
@@ -2235,4 +2264,130 @@ a.btn {
 .reduced-motion .cth-seal__disc::after,
 .reduced-motion .medallion {
   animation: none !important;
+}
+
+/* ------------------------------------------------------------------
+   Playtest polish (November 2026)
+   ------------------------------------------------------------------ */
+
+/* The smallest labels ("question 1 of 7", "career depth", "sanity") were under
+   12px on a phone. The art kit's scale is left as it is; the game reads a
+   notch larger. */
+:root {
+  --step--2: clamp(0.77rem, 0.75rem + 0.1vw, 0.82rem);
+}
+
+/* A plain button on the open sea (Practice dive, on the title and under the
+   log) stands on clean ground, not on the engraving. */
+.title-actions > .btn:not(.primary):not(.ghost) {
+  background: color-mix(in oklab, var(--color-ground) 94%, transparent);
+  box-shadow: 0 0 12px 6px var(--reserve);
+}
+
+.title-actions > .btn:not(.primary):not(.ghost):hover {
+  background: var(--color-ground);
+}
+
+/* What the deep refused, on the reveal: a reserve of clean ground under the
+   small print, so it reads over the striped sea of the Shallows. */
+.reveal-screen .dispute-block {
+  padding: var(--space-3) var(--space-4);
+  border-radius: 1.6em;
+  background: var(--reserve);
+  box-shadow: 0 0 14px 10px var(--reserve);
+}
+
+.reveal-screen .dispute-note {
+  font-size: var(--step--1);
+  color: var(--color-ink);
+  opacity: 0.82;
+}
+
+.log-hint {
+  width: fit-content;
+  max-width: calc(100% - 12px);
+  margin-inline: auto;
+  padding: 0.2em 0.9em;
+  border-radius: 999px;
+  background: var(--reserve);
+  box-shadow: 0 0 10px 7px var(--reserve);
+}
+
+/* A small phone (320 wide): the wards stay on one line, and the bar keeps its title. */
+.cs-wards .cs-v {
+  white-space: nowrap;
+}
+
+@media (max-width: 360px) {
+  .hud {
+    gap: var(--space-1);
+  }
+
+  .hud-title {
+    font-size: var(--step--1);
+    letter-spacing: 0.04em;
+  }
+
+  .cs-wards {
+    gap: var(--space-1);
+  }
+}
+
+/* A laptop (wide but short, 1366 by 768): the whole title fits without a scroll.
+   The crest sits higher, the plates and the ways down pack closer, and the
+   sound switch goes to the corner instead of taking a row of its own. */
+@media (min-width: 900px) and (max-height: 860px) {
+  .title-screen {
+    gap: var(--space-2);
+    padding-top: var(--space-3);
+    padding-bottom: var(--space-3);
+  }
+
+  .title-screen .omen-plate {
+    padding-block: var(--space-3);
+  }
+
+  .title-screen .omen-plate h2 {
+    margin-block: var(--space-1) 0;
+    font-size: var(--step-2);
+  }
+
+  .title-screen .title-actions {
+    margin-top: 0;
+    gap: var(--space-2);
+  }
+
+  /* After the day's dive: the log and the practice dive sit side by side. */
+  .title-screen .title-actions {
+    grid-template-columns: auto auto;
+    justify-content: center;
+  }
+
+  .title-screen .title-actions > * {
+    grid-column: 1 / -1;
+  }
+
+  .title-screen .title-actions > .btn {
+    grid-column: auto;
+  }
+
+  .title-screen .title-actions > .btn:only-of-type {
+    grid-column: 1 / -1;
+  }
+
+  .title-screen .title-actions .done-note,
+  .title-screen .title-actions .countdown {
+    margin: 0;
+  }
+
+  .title-screen .mode-btn {
+    min-height: 50px;
+    padding-block: var(--space-1);
+  }
+
+  .title-screen .sound-toggle {
+    position: absolute;
+    top: var(--space-3);
+    right: var(--space-4);
+  }
 }
