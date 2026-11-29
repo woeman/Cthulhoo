@@ -1,0 +1,578 @@
+{
+ "id": "marketing-abba-songs",
+ "text": "Name an ABBA song.",
+ "category": "culture",
+ "flavor": "Glitter, satin and four Swedes who never truly left. Even the drowned can't help tapping along.",
+ "rules": "Any song recorded by ABBA, by its title.",
+ "answers": [
+  {
+   "answer": "Dancing Queen",
+   "aliases": [
+    "Dancin Queen",
+    "Dansing Queen",
+    "You Are the Dancing Queen"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mamma Mia",
+   "aliases": [
+    "Mama Mia",
+    "Mamma Mia Here I Go Again"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Waterloo",
+   "aliases": [
+    "Waterlooo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fernando",
+   "tier": 1
+  },
+  {
+   "answer": "Take a Chance on Me",
+   "aliases": [
+    "Take a Chance",
+    "Take a Chance on Me Baby"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Super Trouper",
+   "aliases": [
+    "Super Trooper"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Winner Takes It All",
+   "aliases": [
+    "Winner Takes All",
+    "Winner Takes It"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gimme! Gimme! Gimme!",
+   "aliases": [
+    "Gimme Gimme Gimme (A Man After Midnight)",
+    "A Man After Midnight",
+    "Gimme Gimme",
+    "Gimmie Gimmie Gimmie",
+    "Gimmie Gimmie",
+    "Gimme",
+    "A Man After Midnight Gimme"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Money, Money, Money",
+   "aliases": [
+    "Money Money",
+    "Money Money Money Must Be Funny"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Knowing Me, Knowing You",
+   "aliases": [
+    "Knowing Me",
+    "Knowing Me Knowing You Aha"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "SOS",
+   "tier": 2
+  },
+  {
+   "answer": "Chiquitita",
+   "aliases": [
+    "Chiquitta",
+    "Chicquitita",
+    "Chiquitia",
+    "Chiqitita",
+    "Chiquititta",
+    "Chiquitata"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thank You for the Music",
+   "aliases": [
+    "Thank You for Music",
+    "Thanks for the Music"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Voulez-Vous",
+   "aliases": [
+    "Voulez Vouz",
+    "Voulez-vous Aha"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Does Your Mother Know",
+   "tier": 2
+  },
+  {
+   "answer": "Lay All Your Love on Me",
+   "aliases": [
+    "Lay Your Love on Me",
+    "Lay All Your Love"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "I Have a Dream",
+   "aliases": [
+    "I Have a Dream a Song to Sing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Honey, Honey",
+   "aliases": [
+    "Honey Honey How He Thrills Me"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ring Ring",
+   "tier": 2
+  },
+  {
+   "answer": "One of Us",
+   "tier": 2
+  },
+  {
+   "answer": "The Name of the Game",
+   "tier": 2
+  },
+  {
+   "answer": "Summer Night City",
+   "tier": 2
+  },
+  {
+   "answer": "I Do, I Do, I Do, I Do, I Do",
+   "aliases": [
+    "I Do I Do"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Angeleyes",
+   "tier": 2
+  },
+  {
+   "answer": "Slipping Through My Fingers",
+   "aliases": [
+    "Slippin Through My Fingers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Our Last Summer",
+   "tier": 2
+  },
+  {
+   "answer": "Hasta Mañana",
+   "aliases": [
+    "Hasta Manyana"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Head over Heels",
+   "tier": 2
+  },
+  {
+   "answer": "The Day Before You Came",
+   "aliases": [
+    "Day Before You Come"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Happy New Year",
+   "tier": 2
+  },
+  {
+   "answer": "When All Is Said and Done",
+   "tier": 3
+  },
+  {
+   "answer": "Eagle",
+   "tier": 3
+  },
+  {
+   "answer": "Under Attack",
+   "tier": 3
+  },
+  {
+   "answer": "So Long",
+   "tier": 3
+  },
+  {
+   "answer": "Rock Me",
+   "tier": 3
+  },
+  {
+   "answer": "Nina, Pretty Ballerina",
+   "aliases": [
+    "Nina Pretty Ballarina"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Why Did It Have to Be Me",
+   "tier": 3
+  },
+  {
+   "answer": "Hey, Hey Helen",
+   "tier": 3
+  },
+  {
+   "answer": "Bang-A-Boomerang",
+   "aliases": [
+    "Bang Boomerang",
+    "Boomerang"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Arrival",
+   "tier": 3
+  },
+  {
+   "answer": "Dum Dum Diddle",
+   "tier": 3
+  },
+  {
+   "answer": "The Visitors",
+   "tier": 3
+  },
+  {
+   "answer": "Lovelight",
+   "tier": 3
+  },
+  {
+   "answer": "Cassandra",
+   "tier": 3
+  },
+  {
+   "answer": "The Piper",
+   "tier": 3
+  },
+  {
+   "answer": "Move On",
+   "tier": 3
+  },
+  {
+   "answer": "People Need Love",
+   "tier": 3
+  },
+  {
+   "answer": "Lovers (Live a Little Longer)",
+   "aliases": [
+    "Lovers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "I Still Have Faith in You",
+   "tier": 3
+  },
+  {
+   "answer": "Don't Shut Me Down",
+   "tier": 3
+  },
+  {
+   "answer": "Just a Notion",
+   "tier": 3
+  },
+  {
+   "answer": "Little Things",
+   "tier": 3
+  },
+  {
+   "answer": "No Doubt About It",
+   "tier": 3
+  },
+  {
+   "answer": "I Can Be That Woman",
+   "tier": 3
+  },
+  {
+   "answer": "Keep an Eye on Dan",
+   "tier": 3
+  },
+  {
+   "answer": "Bumblebee",
+   "tier": 3
+  },
+  {
+   "answer": "Ode to Freedom",
+   "tier": 3
+  },
+  {
+   "answer": "Tropical Loveland",
+   "tier": 4
+  },
+  {
+   "answer": "Intermezzo No. 1",
+   "tier": 4,
+   "aliases": [
+    "Intermezzo"
+   ]
+  },
+  {
+   "answer": "Man in the Middle",
+   "tier": 4
+  },
+  {
+   "answer": "Tiger",
+   "tier": 4
+  },
+  {
+   "answer": "That's Me",
+   "tier": 4
+  },
+  {
+   "answer": "My Love, My Life",
+   "tier": 4
+  },
+  {
+   "answer": "When I Kissed the Teacher",
+   "tier": 4
+  },
+  {
+   "answer": "Kisses of Fire",
+   "tier": 4
+  },
+  {
+   "answer": "The King Has Lost His Crown",
+   "tier": 4
+  },
+  {
+   "answer": "If It Wasn't for the Nights",
+   "tier": 4
+  },
+  {
+   "answer": "As Good as New",
+   "tier": 4
+  },
+  {
+   "answer": "Two for the Price of One",
+   "tier": 4
+  },
+  {
+   "answer": "On and On and On",
+   "tier": 4
+  },
+  {
+   "answer": "Andante, Andante",
+   "tier": 4
+  },
+  {
+   "answer": "Me and I",
+   "tier": 4
+  },
+  {
+   "answer": "Like an Angel Passing Through My Room",
+   "tier": 4
+  },
+  {
+   "answer": "Soldiers",
+   "tier": 4
+  },
+  {
+   "answer": "I Wonder (Departure)",
+   "tier": 4,
+   "aliases": [
+    "I Wonder"
+   ]
+  },
+  {
+   "answer": "He Is Your Brother",
+   "tier": 4
+  },
+  {
+   "answer": "Watch Out",
+   "tier": 4
+  },
+  {
+   "answer": "King Kong Song",
+   "tier": 4
+  },
+  {
+   "answer": "Sitting in the Palmtree",
+   "tier": 4
+  },
+  {
+   "answer": "Suzy-Hang-Around",
+   "tier": 4
+  },
+  {
+   "answer": "I've Been Waiting for You",
+   "tier": 4
+  },
+  {
+   "answer": "Crazy World",
+   "tier": 4
+  },
+  {
+   "answer": "Merry-Go-Round",
+   "tier": 5
+  },
+  {
+   "answer": "Rock 'n Roll Band",
+   "tier": 5
+  },
+  {
+   "answer": "Another Town, Another Train",
+   "tier": 5
+  },
+  {
+   "answer": "Disillusion",
+   "tier": 5
+  },
+  {
+   "answer": "Love Isn't Easy",
+   "tier": 5
+  },
+  {
+   "answer": "I Am Just a Girl",
+   "tier": 5
+  },
+  {
+   "answer": "I Saw It in the Mirror",
+   "tier": 5
+  },
+  {
+   "answer": "What About Livingstone",
+   "tier": 5
+  },
+  {
+   "answer": "Gonna Sing You My Lovesong",
+   "tier": 5
+  },
+  {
+   "answer": "Hamlet III",
+   "tier": 5
+  },
+  {
+   "answer": "Put on Your White Sombrero",
+   "tier": 5
+  },
+  {
+   "answer": "Elaine",
+   "tier": 5
+  },
+  {
+   "answer": "Should I Laugh or Cry",
+   "tier": 5
+  },
+  {
+   "answer": "Dream World",
+   "tier": 5
+  },
+  {
+   "answer": "I Am the City",
+   "tier": 5
+  },
+  {
+   "answer": "Just Like That",
+   "tier": 5
+  },
+  {
+   "answer": "Hej gamle man",
+   "aliases": [
+    "Hello Old Man"
+   ],
+   "tier": 6,
+   "lore": "A 1970 Swedish song about a Salvation Army soldier, the first record all four future members of ABBA sang on together."
+  },
+  {
+   "answer": "When You Danced with Me",
+   "tier": 3
+  },
+  {
+   "answer": "Dance (While the Music Still Goes On)",
+   "tier": 3
+  },
+  {
+   "answer": "The Way Old Friends Do",
+   "tier": 3
+  },
+  {
+   "answer": "Hole in Your Soul",
+   "tier": 3
+  },
+  {
+   "answer": "Medley: Pick a Bale of Cotton",
+   "tier": 4,
+   "aliases": [
+    "Pick a Bale of Cotton"
+   ]
+  },
+  {
+   "answer": "Ring Ring (Bara du slog en signal)",
+   "tier": 4,
+   "aliases": [
+    "Bara du slog en signal"
+   ]
+  },
+  {
+   "answer": "Santa Rosa",
+   "tier": 4
+  },
+  {
+   "answer": "Get on the Carousel",
+   "tier": 4
+  },
+  {
+   "answer": "You Owe Me One",
+   "tier": 4
+  },
+  {
+   "answer": "Happy Hawaii",
+   "tier": 4
+  }
+ ],
+ "traps": [
+  {
+   "answer": "ABBA",
+   "aliases": [
+    "Agnetha",
+    "Björn",
+    "Benny",
+    "Anni-Frid",
+    "Frida",
+    "Eurovision",
+    "Disco"
+   ],
+   "reason": "The band or a member, not a song. Which song?"
+  },
+  {
+   "answer": "Stayin' Alive",
+   "aliases": [
+    "Staying Alive",
+    "I Will Survive",
+    "Y.M.C.A.",
+    "Le Freak",
+    "Waterloo Sunset",
+    "Hey Jude",
+    "Bohemian Rhapsody"
+   ],
+   "reason": "A good song, but not ABBA's."
+  }
+ ],
+ "section": "Brands"
+}

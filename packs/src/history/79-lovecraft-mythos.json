@@ -1,0 +1,1841 @@
+{
+ "id": "history-lovecraft-mythos",
+ "text": "Name a being, place or book from H. P. Lovecraft's stories.",
+ "category": "myth",
+ "flavor": "You knew this one was coming. The deep is listening very closely now.",
+ "rules": "Any god, creature, character, place or forbidden book from the Cthulhu Mythos of Lovecraft and his circle.",
+ "answers": [
+  {
+   "answer": "Cthulhu",
+   "aliases": [
+    "Great Cthulhu",
+    "Kthulhu",
+    "Cthulu",
+    "Cthulhoo",
+    "Cthullu",
+    "Chthulhu",
+    "Kathulu",
+    "Ktulu",
+    "Cuthulu",
+    "Call of Cthulhu"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Necronomicon",
+   "aliases": [
+    "Necromonicon",
+    "Necronomicom",
+    "Al Azif",
+    "Kitab al-Azif"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "R'lyeh",
+   "aliases": [
+    "Ryleh"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Azathoth",
+   "aliases": [
+    "Azatoth",
+    "Azathot",
+    "The Blind Idiot God",
+    "Daemon Sultan",
+    "Nuclear Chaos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nyarlathotep",
+   "aliases": [
+    "The Crawling Chaos",
+    "Nyarlethotep",
+    "Black Pharaoh",
+    "Haunter of the Dark"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yog-Sothoth",
+   "aliases": [
+    "Yog-Sototh",
+    "The Key and the Gate",
+    "Lurker at the Threshold",
+    "The All-in-One"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shub-Niggurath",
+   "aliases": [
+    "Black Goat of the Woods",
+    "Shub-Nigurath",
+    "Black Goat with a Thousand Young"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dagon",
+   "aliases": [
+    "Father Dagon",
+    "Esoteric Order of Dagon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hydra",
+   "aliases": [
+    "Mother Hydra"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Deep Ones",
+   "aliases": [
+    "Deep One",
+    "Innsmouth look",
+    "Fish people",
+    "Fishmen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Innsmouth",
+   "aliases": [
+    "The Shadow over Innsmouth"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Arkham",
+   "tier": 2
+  },
+  {
+   "answer": "Miskatonic University",
+   "aliases": [
+    "Miskatonic",
+    "Miskatonic River",
+    "Miskatonic U"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dunwich",
+   "aliases": [
+    "The Dunwich Horror",
+    "Wilbur Whateley",
+    "Whateley",
+    "Wilbur Whately"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Elder Things",
+   "aliases": [
+    "Elder Thing",
+    "Old Ones",
+    "Elder Ones"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shoggoth",
+   "aliases": [
+    "Shoggoths",
+    "Shogoth",
+    "Tekeli-li"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mi-go",
+   "aliases": [
+    "Fungi from Yuggoth",
+    "Yuggoth",
+    "Outer Ones"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Great Race of Yith",
+   "aliases": [
+    "Yithians",
+    "Great Race",
+    "Yith",
+    "Shadow Out of Time"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hastur",
+   "aliases": [
+    "The King in Yellow",
+    "Hastur the Unspeakable",
+    "Hastur the Unnamable",
+    "He Who Is Not to Be Named"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tsathoggua",
+   "aliases": [
+    "Zhothaqquah",
+    "Tsathogua"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nodens",
+   "aliases": [
+    "Lord of the Great Abyss"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Abdul Alhazred",
+   "aliases": [
+    "Alhazred",
+    "The Mad Arab",
+    "Abd al-Azrad"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Herbert West",
+   "aliases": [
+    "Re-Animator",
+    "Herbert West Reanimator"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Randolph Carter",
+   "aliases": [
+    "Carter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Colour Out of Space",
+   "aliases": [
+    "The Color Out of Space",
+    "The Colour"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mountains of Madness",
+   "aliases": [
+    "At the Mountains of Madness"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kadath",
+   "aliases": [
+    "Unknown Kadath",
+    "The Dream-Quest of Unknown Kadath",
+    "Kadath in the Cold Waste"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dreamlands",
+   "aliases": [
+    "The Dream-Quest"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ulthar",
+   "aliases": [
+    "Cats of Ulthar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Leng",
+   "aliases": [
+    "Plateau of Leng"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Night-gaunts",
+   "aliases": [
+    "Nightgaunt"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ghouls",
+   "aliases": [
+    "Ghoul",
+    "Pickman",
+    "Pickman's Model",
+    "Richard Upton Pickman"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ghasts",
+   "aliases": [
+    "Gugs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zoogs",
+   "tier": 3
+  },
+  {
+   "answer": "Cthugha",
+   "tier": 3
+  },
+  {
+   "answer": "Ithaqua",
+   "aliases": [
+    "Wendigo",
+    "The Wind-Walker"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yig",
+   "tier": 3
+  },
+  {
+   "answer": "Ghatanothoa",
+   "tier": 3
+  },
+  {
+   "answer": "Rhan-Tegoth",
+   "tier": 3
+  },
+  {
+   "answer": "Dhole",
+   "aliases": [
+    "Dholes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hounds of Tindalos",
+   "aliases": [
+    "Hound of Tindalos",
+    "Tindalos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Byakhee",
+   "tier": 3
+  },
+  {
+   "answer": "Star-spawn",
+   "aliases": [
+    "Star spawn of Cthulhu",
+    "Spawn of Cthulhu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cthylla",
+   "tier": 3
+  },
+  {
+   "answer": "Glaaki",
+   "tier": 3
+  },
+  {
+   "answer": "Daoloth",
+   "tier": 3
+  },
+  {
+   "answer": "Yibb-Tstll",
+   "tier": 3
+  },
+  {
+   "answer": "Ubbo-Sathla",
+   "tier": 3
+  },
+  {
+   "answer": "Abhoth",
+   "tier": 3
+  },
+  {
+   "answer": "Atlach-Nacha",
+   "tier": 3
+  },
+  {
+   "answer": "Chaugnar Faugn",
+   "tier": 3
+  },
+  {
+   "answer": "Mordiggian",
+   "tier": 3
+  },
+  {
+   "answer": "Bokrug",
+   "tier": 3
+  },
+  {
+   "answer": "The Elder Sign",
+   "tier": 3
+  },
+  {
+   "answer": "Pnakotic Manuscripts",
+   "aliases": [
+    "Pnakotic"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Unaussprechlichen Kulten",
+   "aliases": [
+    "Nameless Cults"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "De Vermis Mysteriis",
+   "tier": 3
+  },
+  {
+   "answer": "Book of Eibon",
+   "aliases": [
+    "Eibon",
+    "Liber Ivonis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cultes des Goules",
+   "tier": 3
+  },
+  {
+   "answer": "Necronomicon Ex-Mortis",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The Evil Dead's version of the book. The deep lets it in, with a shudder."
+    }
+   ]
+  },
+  {
+   "answer": "Kingsport",
+   "tier": 3
+  },
+  {
+   "answer": "Celephaïs",
+   "tier": 3
+  },
+  {
+   "answer": "Sarnath",
+   "tier": 3
+  },
+  {
+   "answer": "Lomar",
+   "tier": 4
+  },
+  {
+   "answer": "Hyperborea",
+   "tier": 4
+  },
+  {
+   "answer": "Mu",
+   "tier": 4
+  },
+  {
+   "answer": "Valusia",
+   "tier": 4
+  },
+  {
+   "answer": "K'n-yan",
+   "tier": 4
+  },
+  {
+   "answer": "Carcosa",
+   "aliases": [
+    "Lake of Hali",
+    "Hali",
+    "Lake Hali"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Henry Armitage",
+   "aliases": [
+    "Armitage"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Francis Wayland Thurston",
+   "aliases": [
+    "Thurston"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Inspector Legrasse",
+   "aliases": [
+    "Legrasse",
+    "Cthulhu cult"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Erich Zann",
+   "aliases": [
+    "The Music of Erich Zann"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Keziah Mason",
+   "tier": 4,
+   "aliases": [
+    "The Dreams in the Witch House",
+    "Witch House"
+   ]
+  },
+  {
+   "answer": "Brown Jenkin",
+   "tier": 4
+  },
+  {
+   "answer": "Nahum Gardner",
+   "tier": 4
+  },
+  {
+   "answer": "Lavinia Whateley",
+   "tier": 4
+  },
+  {
+   "answer": "Asenath Waite",
+   "aliases": [
+    "Ephraim Waite",
+    "The Thing on the Doorstep"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Danforth",
+   "tier": 4
+  },
+  {
+   "answer": "William Dyer",
+   "tier": 4,
+   "aliases": [
+    "Dyer"
+   ]
+  },
+  {
+   "answer": "Nathaniel Peaslee",
+   "aliases": [
+    "Peaslee"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Walter Gilman",
+   "tier": 4
+  },
+  {
+   "answer": "Outer Gods",
+   "tier": 4
+  },
+  {
+   "answer": "Great Old Ones",
+   "aliases": [
+    "Great Old One"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Elder Gods",
+   "tier": 4
+  },
+  {
+   "answer": "Ph'nglui mglw'nafh Cthulhu R'lyeh wgah'nagl fhtagn",
+   "aliases": [
+    "Ph'nglui",
+    "Fhtagn",
+    "Cthulhu fhtagn"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "The famous chant. The deep heard you."
+    }
+   ]
+  },
+  {
+   "answer": "Wilcox",
+   "aliases": [
+    "Henry Anthony Wilcox"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Robert Olmstead",
+   "tier": 3,
+   "aliases": [
+    "Marsh family",
+    "Captain Obed Marsh"
+   ]
+  },
+  {
+   "answer": "Zadok Allen",
+   "tier": 3
+  },
+  {
+   "answer": "Obed Marsh",
+   "tier": 3
+  },
+  {
+   "answer": "Charles Dexter Ward",
+   "aliases": [
+    "Joseph Curwen",
+    "The Case of Charles Dexter Ward",
+    "Dexter Ward"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gustaf Johansen",
+   "aliases": [
+    "Johansen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nug and Yeb",
+   "aliases": [
+    "Nug",
+    "Yeb"
+   ],
+   "tier": 6,
+   "lore": "Twin spawn of Shub-Niggurath, named in a few of Lovecraft's letters and ghost-written tales. Even the cultists tend to forget them."
+  },
+  {
+   "answer": "Clark Ashton Smith",
+   "tier": 3,
+   "aliases": [
+    "Ashton Smith"
+   ],
+   "lenient": [
+    {
+     "line": "One of the circle who wrote the Mythos, not a horror in it. The deep counts its makers."
+    }
+   ]
+  },
+  {
+   "answer": "August Derleth",
+   "tier": 3,
+   "aliases": [
+    "Derleth"
+   ],
+   "lenient": [
+    {
+     "line": "One of the circle who wrote the Mythos, not a horror in it. The deep counts its makers."
+    }
+   ]
+  },
+  {
+   "answer": "Robert E Howard",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "One of the circle who wrote the Mythos, not a horror in it. The deep counts its makers."
+    }
+   ]
+  },
+  {
+   "answer": "Robert Bloch",
+   "tier": 3,
+   "aliases": [
+    "Bloch"
+   ],
+   "lenient": [
+    {
+     "line": "One of the circle who wrote the Mythos, not a horror in it. The deep counts its makers."
+    }
+   ]
+  },
+  {
+   "answer": "Frank Belknap Long",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "One of the circle who wrote the Mythos, not a horror in it. The deep counts its makers."
+    }
+   ]
+  },
+  {
+   "answer": "Ramsey Campbell",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "One of the circle who wrote the Mythos, not a horror in it. The deep counts its makers."
+    }
+   ]
+  },
+  {
+   "answer": "Brian Lumley",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "One of the circle who wrote the Mythos, not a horror in it. The deep counts its makers."
+    }
+   ]
+  },
+  {
+   "answer": "Robert W Chambers",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "One of the circle who wrote the Mythos, not a horror in it. The deep counts its makers."
+    }
+   ]
+  },
+  {
+   "answer": "Lord Dunsany",
+   "tier": 3,
+   "aliases": [
+    "Dunsany"
+   ],
+   "lenient": [
+    {
+     "line": "One of the circle who wrote the Mythos, not a horror in it. The deep counts its makers."
+    }
+   ]
+  },
+  {
+   "answer": "Arthur Machen",
+   "tier": 3,
+   "aliases": [
+    "Machen"
+   ],
+   "lenient": [
+    {
+     "line": "One of the circle who wrote the Mythos, not a horror in it. The deep counts its makers."
+    }
+   ]
+  },
+  {
+   "answer": "Algernon Blackwood",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "One of the circle who wrote the Mythos, not a horror in it. The deep counts its makers."
+    }
+   ]
+  },
+  {
+   "answer": "Henry Kuttner",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "One of the circle who wrote the Mythos, not a horror in it. The deep counts its makers."
+    }
+   ]
+  },
+  {
+   "answer": "The Whisperer in Darkness",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A story title more than a being or a place, but the deep knows what crawls inside it."
+    }
+   ]
+  },
+  {
+   "answer": "The Rats in the Walls",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A story title more than a being or a place, but the deep knows what crawls inside it."
+    }
+   ]
+  },
+  {
+   "answer": "The Shunned House",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A story title more than a being or a place, but the deep knows what crawls inside it."
+    }
+   ]
+  },
+  {
+   "answer": "The Lurking Fear",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A story title more than a being or a place, but the deep knows what crawls inside it."
+    }
+   ]
+  },
+  {
+   "answer": "The Hound",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A story title more than a being or a place, but the deep knows what crawls inside it."
+    }
+   ]
+  },
+  {
+   "answer": "The Nameless City",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A story title more than a being or a place, but the deep knows what crawls inside it."
+    }
+   ]
+  },
+  {
+   "answer": "The Outsider",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A story title more than a being or a place, but the deep knows what crawls inside it."
+    }
+   ]
+  },
+  {
+   "answer": "The Temple",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A story title more than a being or a place, but the deep knows what crawls inside it."
+    }
+   ]
+  },
+  {
+   "answer": "The Tomb",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A story title more than a being or a place, but the deep knows what crawls inside it."
+    }
+   ]
+  },
+  {
+   "answer": "Beyond the Wall of Sleep",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A story title more than a being or a place, but the deep knows what crawls inside it."
+    }
+   ]
+  },
+  {
+   "answer": "From Beyond",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A story title more than a being or a place, but the deep knows what crawls inside it."
+    }
+   ]
+  },
+  {
+   "answer": "Cool Air",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A story title more than a being or a place, but the deep knows what crawls inside it."
+    }
+   ]
+  },
+  {
+   "answer": "The Picture in the House",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A story title more than a being or a place, but the deep knows what crawls inside it."
+    }
+   ]
+  },
+  {
+   "answer": "The Horror at Red Hook",
+   "tier": 3,
+   "aliases": [
+    "Red Hook",
+    "Robert Suydam"
+   ],
+   "lenient": [
+    {
+     "line": "A story title more than a being or a place, but the deep knows what crawls inside it."
+    }
+   ]
+  },
+  {
+   "answer": "Under the Pyramids",
+   "tier": 3,
+   "aliases": [
+    "Imprisoned with the Pharaohs"
+   ],
+   "lenient": [
+    {
+     "line": "A story title more than a being or a place, but the deep knows what crawls inside it."
+    }
+   ]
+  },
+  {
+   "answer": "The Moon-Bog",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A story title more than a being or a place, but the deep knows what crawls inside it."
+    }
+   ]
+  },
+  {
+   "answer": "Polaris",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A story title more than a being or a place, but the deep knows what crawls inside it."
+    }
+   ]
+  },
+  {
+   "answer": "Hypnos",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A story title more than a being or a place, but the deep knows what crawls inside it."
+    }
+   ]
+  },
+  {
+   "answer": "The Doom That Came to Sarnath",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A story title more than a being or a place, but the deep knows what crawls inside it."
+    }
+   ]
+  },
+  {
+   "answer": "The White Ship",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A story title more than a being or a place, but the deep knows what crawls inside it."
+    }
+   ]
+  },
+  {
+   "answer": "The Quest of Iranon",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A story title more than a being or a place, but the deep knows what crawls inside it."
+    }
+   ]
+  },
+  {
+   "answer": "The Other Gods",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A story title more than a being or a place, but the deep knows what crawls inside it."
+    }
+   ]
+  },
+  {
+   "answer": "The Strange High House in the Mist",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A story title more than a being or a place, but the deep knows what crawls inside it."
+    }
+   ]
+  },
+  {
+   "answer": "Through the Gates of the Silver Key",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A story title more than a being or a place, but the deep knows what crawls inside it."
+    }
+   ]
+  },
+  {
+   "answer": "The Mound",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A story title more than a being or a place, but the deep knows what crawls inside it."
+    }
+   ]
+  },
+  {
+   "answer": "The Curse of Yig",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A story title more than a being or a place, but the deep knows what crawls inside it."
+    }
+   ]
+  },
+  {
+   "answer": "Out of the Aeons",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A story title more than a being or a place, but the deep knows what crawls inside it."
+    }
+   ]
+  },
+  {
+   "answer": "Medusa's Coil",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A story title more than a being or a place, but the deep knows what crawls inside it."
+    }
+   ]
+  },
+  {
+   "answer": "The Electric Executioner",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A story title more than a being or a place, but the deep knows what crawls inside it."
+    }
+   ]
+  },
+  {
+   "answer": "The Diary of Alonzo Typer",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A story title more than a being or a place, but the deep knows what crawls inside it."
+    }
+   ]
+  },
+  {
+   "answer": "Winged Death",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A story title more than a being or a place, but the deep knows what crawls inside it."
+    }
+   ]
+  },
+  {
+   "answer": "The Horror in the Museum",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A story title more than a being or a place, but the deep knows what crawls inside it."
+    }
+   ]
+  },
+  {
+   "answer": "The Thing in the Moonlight",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A story title more than a being or a place, but the deep knows what crawls inside it."
+    }
+   ]
+  },
+  {
+   "answer": "The Evil Clergyman",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A story title more than a being or a place, but the deep knows what crawls inside it."
+    }
+   ]
+  },
+  {
+   "answer": "The Trail of Cthulhu",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A story title more than a being or a place, but the deep knows what crawls inside it."
+    }
+   ]
+  },
+  {
+   "answer": "The Return of the Sorcerer",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A story title more than a being or a place, but the deep knows what crawls inside it."
+    }
+   ]
+  },
+  {
+   "answer": "The Space-Eaters",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A story title more than a being or a place, but the deep knows what crawls inside it."
+    }
+   ]
+  },
+  {
+   "answer": "The Shambler from the Stars",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A story title more than a being or a place, but the deep knows what crawls inside it."
+    }
+   ]
+  },
+  {
+   "answer": "The Black Stone",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A story title more than a being or a place, but the deep knows what crawls inside it."
+    }
+   ]
+  },
+  {
+   "answer": "The Tree on the Hill",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A story title more than a being or a place, but the deep knows what crawls inside it."
+    }
+   ]
+  },
+  {
+   "answer": "Lovecraft Country",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A word or a game from the Mythos rather than a thing in it. The deep accepts it, squamously."
+    }
+   ]
+  },
+  {
+   "answer": "Arkham Horror",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A word or a game from the Mythos rather than a thing in it. The deep accepts it, squamously."
+    }
+   ]
+  },
+  {
+   "answer": "Call of Cthulhu RPG",
+   "tier": 3,
+   "aliases": [
+    "Call of Cthulhu role-playing game"
+   ],
+   "lenient": [
+    {
+     "line": "A word or a game from the Mythos rather than a thing in it. The deep accepts it, squamously."
+    }
+   ]
+  },
+  {
+   "answer": "Sanity",
+   "tier": 3,
+   "aliases": [
+    "Sanity points",
+    "SAN"
+   ],
+   "lenient": [
+    {
+     "line": "A word or a game from the Mythos rather than a thing in it. The deep accepts it, squamously."
+    }
+   ]
+  },
+  {
+   "answer": "Eldritch",
+   "tier": 3,
+   "aliases": [
+    "Eldritch horror"
+   ],
+   "lenient": [
+    {
+     "line": "A word or a game from the Mythos rather than a thing in it. The deep accepts it, squamously."
+    }
+   ]
+  },
+  {
+   "answer": "Cosmic horror",
+   "tier": 3,
+   "aliases": [
+    "Cosmicism"
+   ],
+   "lenient": [
+    {
+     "line": "A word or a game from the Mythos rather than a thing in it. The deep accepts it, squamously."
+    }
+   ]
+  },
+  {
+   "answer": "Non-Euclidean geometry",
+   "tier": 3,
+   "aliases": [
+    "Non-Euclidean"
+   ],
+   "lenient": [
+    {
+     "line": "A word or a game from the Mythos rather than a thing in it. The deep accepts it, squamously."
+    }
+   ]
+  },
+  {
+   "answer": "Cyclopean",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A word or a game from the Mythos rather than a thing in it. The deep accepts it, squamously."
+    }
+   ]
+  },
+  {
+   "answer": "Squamous",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A word or a game from the Mythos rather than a thing in it. The deep accepts it, squamously."
+    }
+   ]
+  },
+  {
+   "answer": "Rugose",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A word or a game from the Mythos rather than a thing in it. The deep accepts it, squamously."
+    }
+   ]
+  },
+  {
+   "answer": "Unnamable",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A word or a game from the Mythos rather than a thing in it. The deep accepts it, squamously."
+    }
+   ]
+  },
+  {
+   "answer": "Ia! Ia!",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A word or a game from the Mythos rather than a thing in it. The deep accepts it, squamously."
+    }
+   ]
+  },
+  {
+   "answer": "Ygnaiih",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A word or a game from the Mythos rather than a thing in it. The deep accepts it, squamously."
+    }
+   ]
+  },
+  {
+   "answer": "Yog-Sothoth neblod zin",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A word or a game from the Mythos rather than a thing in it. The deep accepts it, squamously."
+    }
+   ]
+  },
+  {
+   "answer": "Kuranes",
+   "tier": 3
+  },
+  {
+   "answer": "Vaults of Zin",
+   "tier": 3
+  },
+  {
+   "answer": "Bast",
+   "tier": 3,
+   "aliases": [
+    "Bastet"
+   ]
+  },
+  {
+   "answer": "Gol-goroth",
+   "tier": 3
+  },
+  {
+   "answer": "Shudde M'ell",
+   "tier": 3
+  },
+  {
+   "answer": "Chthonians",
+   "tier": 3
+  },
+  {
+   "answer": "Y'golonac",
+   "tier": 3
+  },
+  {
+   "answer": "Eihort",
+   "tier": 3
+  },
+  {
+   "answer": "Zoth-Ommog",
+   "tier": 3
+  },
+  {
+   "answer": "Ythogtha",
+   "tier": 3
+  },
+  {
+   "answer": "Bugg-Shash",
+   "tier": 3
+  },
+  {
+   "answer": "Nyogtha",
+   "tier": 3
+  },
+  {
+   "answer": "Zhar",
+   "tier": 3
+  },
+  {
+   "answer": "Lloigor",
+   "tier": 3
+  },
+  {
+   "answer": "Yegg-Ha",
+   "tier": 3
+  },
+  {
+   "answer": "Aphoom-Zhah",
+   "tier": 3
+  },
+  {
+   "answer": "Rlim Shaikorth",
+   "tier": 3
+  },
+  {
+   "answer": "Quachil Uttaus",
+   "tier": 3
+  },
+  {
+   "answer": "Ghroth",
+   "tier": 3
+  },
+  {
+   "answer": "Mnomquah",
+   "tier": 3
+  },
+  {
+   "answer": "Lobon",
+   "tier": 3
+  },
+  {
+   "answer": "Zo-Kalar",
+   "tier": 3
+  },
+  {
+   "answer": "Tamash",
+   "tier": 3
+  },
+  {
+   "answer": "Karakal",
+   "tier": 3
+  },
+  {
+   "answer": "Yidhra",
+   "tier": 3
+  },
+  {
+   "answer": "Vulthoom",
+   "tier": 3
+  },
+  {
+   "answer": "Shaggai",
+   "tier": 3
+  },
+  {
+   "answer": "Insects from Shaggai",
+   "tier": 3
+  },
+  {
+   "answer": "Fire Vampires",
+   "tier": 3
+  },
+  {
+   "answer": "Flying polyps",
+   "tier": 3,
+   "aliases": [
+    "Flying Polyp"
+   ]
+  },
+  {
+   "answer": "Serpent people",
+   "tier": 3,
+   "aliases": [
+    "Serpent Men"
+   ]
+  },
+  {
+   "answer": "Voormis",
+   "tier": 3
+  },
+  {
+   "answer": "Tcho-Tchos",
+   "tier": 3,
+   "aliases": [
+    "Tcho Tcho"
+   ]
+  },
+  {
+   "answer": "Men of Leng",
+   "tier": 3
+  },
+  {
+   "answer": "Moon-beasts",
+   "tier": 3
+  },
+  {
+   "answer": "Shantaks",
+   "tier": 3,
+   "aliases": [
+    "Shantak"
+   ]
+  },
+  {
+   "answer": "Dark Young",
+   "tier": 3
+  },
+  {
+   "answer": "Formless spawn",
+   "tier": 3
+  },
+  {
+   "answer": "Hunting horror",
+   "tier": 3
+  },
+  {
+   "answer": "Great Ones",
+   "tier": 3
+  },
+  {
+   "answer": "Y'ha-nthlei",
+   "tier": 3
+  },
+  {
+   "answer": "Devil Reef",
+   "tier": 3
+  },
+  {
+   "answer": "Sentinel Hill",
+   "tier": 3
+  },
+  {
+   "answer": "Aylesbury Pike",
+   "tier": 3
+  },
+  {
+   "answer": "Irem",
+   "tier": 3,
+   "aliases": [
+    "Irem of the Pillars",
+    "City of Pillars"
+   ]
+  },
+  {
+   "answer": "Yoth",
+   "tier": 3
+  },
+  {
+   "answer": "N'kai",
+   "tier": 3
+  },
+  {
+   "answer": "Dylath-Leen",
+   "tier": 3
+  },
+  {
+   "answer": "Inquanok",
+   "tier": 3
+  },
+  {
+   "answer": "Ilarnek",
+   "tier": 3
+  },
+  {
+   "answer": "Oriab",
+   "tier": 3
+  },
+  {
+   "answer": "Ngranek",
+   "tier": 3
+  },
+  {
+   "answer": "Hatheg-Kla",
+   "tier": 3
+  },
+  {
+   "answer": "Cerenarian Sea",
+   "tier": 3
+  },
+  {
+   "answer": "Serannian",
+   "tier": 3
+  },
+  {
+   "answer": "Zar",
+   "tier": 3
+  },
+  {
+   "answer": "Thalarion",
+   "tier": 3
+  },
+  {
+   "answer": "Sona-Nyl",
+   "tier": 3
+  },
+  {
+   "answer": "Pnath",
+   "tier": 3
+  },
+  {
+   "answer": "Kythanil",
+   "tier": 3
+  },
+  {
+   "answer": "Xoth",
+   "tier": 3
+  },
+  {
+   "answer": "Celaeno",
+   "tier": 3,
+   "aliases": [
+    "Celaeno Fragments"
+   ]
+  },
+  {
+   "answer": "Hyades",
+   "tier": 3
+  },
+  {
+   "answer": "Sarkomand",
+   "tier": 3
+  },
+  {
+   "answer": "Ib",
+   "tier": 3
+  },
+  {
+   "answer": "Mnar",
+   "tier": 3
+  },
+  {
+   "answer": "Olathoë",
+   "tier": 3
+  },
+  {
+   "answer": "Commoriom",
+   "tier": 3
+  },
+  {
+   "answer": "Uzuldaroum",
+   "tier": 3
+  },
+  {
+   "answer": "Averoigne",
+   "tier": 3
+  },
+  {
+   "answer": "Zothique",
+   "tier": 3
+  },
+  {
+   "answer": "Ponape",
+   "tier": 3
+  },
+  {
+   "answer": "Starry Wisdom",
+   "tier": 3,
+   "aliases": [
+    "Church of Starry Wisdom",
+    "Starry Wisdom Cult"
+   ]
+  },
+  {
+   "answer": "Federal Hill",
+   "tier": 3
+  },
+  {
+   "answer": "Shining Trapezohedron",
+   "tier": 3,
+   "aliases": [
+    "Trapezohedron"
+   ]
+  },
+  {
+   "answer": "Silver Key",
+   "tier": 3
+  },
+  {
+   "answer": "Lamp of Alhazred",
+   "tier": 3
+  },
+  {
+   "answer": "Yellow Sign",
+   "tier": 3
+  },
+  {
+   "answer": "Elder Seal",
+   "tier": 3
+  },
+  {
+   "answer": "Voorish Sign",
+   "tier": 3
+  },
+  {
+   "answer": "Powder of Ibn-Ghazi",
+   "tier": 3
+  },
+  {
+   "answer": "Dho-Hna formula",
+   "tier": 3
+  },
+  {
+   "answer": "Liber Damnatus",
+   "tier": 3
+  },
+  {
+   "answer": "Book of Dzyan",
+   "tier": 3
+  },
+  {
+   "answer": "Seven Cryptical Books of Hsan",
+   "tier": 3
+  },
+  {
+   "answer": "Ponape Scripture",
+   "tier": 3
+  },
+  {
+   "answer": "R'lyeh Text",
+   "tier": 3
+  },
+  {
+   "answer": "Revelations of Glaaki",
+   "tier": 3
+  },
+  {
+   "answer": "Cthaat Aquadingen",
+   "tier": 3
+  },
+  {
+   "answer": "Testament of Carnamagos",
+   "tier": 3
+  },
+  {
+   "answer": "G'harne Fragments",
+   "tier": 3
+  },
+  {
+   "answer": "Zanthu Tablets",
+   "tier": 3
+  },
+  {
+   "answer": "Olaus Wormius",
+   "tier": 3
+  },
+  {
+   "answer": "Professor Angell",
+   "tier": 3,
+   "aliases": [
+    "George Gammell Angell"
+   ]
+  },
+  {
+   "answer": "Old Castro",
+   "tier": 3
+  },
+  {
+   "answer": "Wilbur's twin",
+   "tier": 3
+  },
+  {
+   "answer": "Old Whateley",
+   "tier": 3,
+   "aliases": [
+    "Wizard Whateley"
+   ]
+  },
+  {
+   "answer": "Henry Wentworth Akeley",
+   "tier": 3,
+   "aliases": [
+    "Akeley"
+   ]
+  },
+  {
+   "answer": "Albert Wilmarth",
+   "tier": 3,
+   "aliases": [
+    "Wilmarth"
+   ]
+  },
+  {
+   "answer": "Robert Blake",
+   "tier": 3
+  },
+  {
+   "answer": "Delapore",
+   "tier": 3,
+   "aliases": [
+    "de la Poer",
+    "Exham Priory"
+   ]
+  },
+  {
+   "answer": "Marinus Bicknell Willett",
+   "tier": 3,
+   "aliases": [
+    "Dr Willett"
+   ]
+  },
+  {
+   "answer": "Professor Lake",
+   "tier": 3
+  },
+  {
+   "answer": "Pabodie",
+   "tier": 3
+  },
+  {
+   "answer": "Ammi Pierce",
+   "tier": 3
+  },
+  {
+   "answer": "Thomas Malone",
+   "tier": 3
+  },
+  {
+   "answer": "Kuranes king",
+   "tier": 3
+  },
+  {
+   "answer": "Iranon",
+   "tier": 3
+  },
+  {
+   "answer": "Barzai",
+   "tier": 3
+  },
+  {
+   "answer": "Atal",
+   "tier": 3
+  },
+  {
+   "answer": "Menes",
+   "tier": 3
+  },
+  {
+   "answer": "Basil Elton",
+   "tier": 3
+  },
+  {
+   "answer": "Jervas Dudley",
+   "tier": 3
+  },
+  {
+   "answer": "Arthur Jermyn",
+   "tier": 3
+  },
+  {
+   "answer": "Sir Wade Jermyn",
+   "tier": 3
+  },
+  {
+   "answer": "Martense family",
+   "tier": 3
+  },
+  {
+   "answer": "Edward Pickman Derby",
+   "tier": 3,
+   "aliases": [
+    "Edward Derby"
+   ]
+  },
+  {
+   "answer": "Zadok",
+   "tier": 3
+  },
+  {
+   "answer": "Barnabas Marsh",
+   "tier": 3
+  },
+  {
+   "answer": "Joe Sargent",
+   "tier": 3
+  },
+  {
+   "answer": "Thaddeus Gardner",
+   "tier": 3
+  },
+  {
+   "answer": "Etienne Laurent",
+   "tier": 3
+  },
+  {
+   "answer": "Dr Muñoz",
+   "tier": 3
+  },
+  {
+   "answer": "Ward Phillips",
+   "tier": 3
+  },
+  {
+   "answer": "Titus Crow",
+   "tier": 3
+  },
+  {
+   "answer": "Laban Shrewsbury",
+   "tier": 3
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Monster",
+   "aliases": [
+    "Squid",
+    "Octopus",
+    "Tentacles",
+    "Elder God",
+    "Ancient One",
+    "Horror"
+   ],
+   "reason": "Which one? The deep wants a name."
+  },
+  {
+   "answer": "Kraken",
+   "aliases": [
+    "Leviathan",
+    "Godzilla",
+    "Dracula",
+    "Frankenstein",
+    "Sauron",
+    "Pennywise"
+   ],
+   "reason": "A monster from somewhere else, not Lovecraft."
+  }
+ ],
+ "section": "World"
+}

@@ -1,0 +1,769 @@
+{
+ "id": "law-sci-fi-films",
+ "text": "Name a science fiction film.",
+ "category": "culture",
+ "flavor": "Spaceships, time machines and robots with opinions. The strangest life forms are closer than the stars.",
+ "rules": "Any science fiction feature film, from any country or decade, by its title. Sequels count.",
+ "answers": [
+  {
+   "answer": "Star Wars",
+   "aliases": [
+    "A New Hope",
+    "The Empire Strikes Back",
+    "Return of the Jedi",
+    "The Force Awakens"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "E.T. the Extra-Terrestrial",
+   "aliases": [
+    "E.T."
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Matrix",
+   "tier": 1
+  },
+  {
+   "answer": "Back to the Future",
+   "tier": 1
+  },
+  {
+   "answer": "Jurassic Park",
+   "aliases": [
+    "Jurassic World"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Avatar",
+   "tier": 1
+  },
+  {
+   "answer": "The Terminator",
+   "aliases": [
+    "Terminator 2",
+    "Terminator 2: Judgment Day",
+    "T2"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Alien",
+   "aliases": [
+    "Aliens"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Interstellar",
+   "tier": 1
+  },
+  {
+   "answer": "Inception",
+   "tier": 1
+  },
+  {
+   "answer": "2001: A Space Odyssey",
+   "aliases": [
+    "2001"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blade Runner",
+   "aliases": [
+    "Blade Runner 2049"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Close Encounters of the Third Kind",
+   "aliases": [
+    "Close Encounters"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Star Trek",
+   "aliases": [
+    "Star Trek: The Motion Picture",
+    "The Wrath of Khan",
+    "Star Trek II"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Star Trek Into Darkness",
+   "tier": 2,
+   "aliases": [
+    "Into Darkness"
+   ]
+  },
+  {
+   "answer": "Star Trek Beyond",
+   "tier": 2
+  },
+  {
+   "answer": "Star Trek 2009",
+   "tier": 2
+  },
+  {
+   "answer": "Star Trek III: The Search for Spock",
+   "tier": 3,
+   "aliases": [
+    "The Search for Spock"
+   ]
+  },
+  {
+   "answer": "Star Trek IV: The Voyage Home",
+   "tier": 3,
+   "aliases": [
+    "The Voyage Home"
+   ]
+  },
+  {
+   "answer": "Star Trek V: The Final Frontier",
+   "tier": 3
+  },
+  {
+   "answer": "Star Trek VI: The Undiscovered Country",
+   "tier": 3,
+   "aliases": [
+    "The Undiscovered Country"
+   ]
+  },
+  {
+   "answer": "Star Trek Generations",
+   "tier": 3,
+   "aliases": [
+    "Generations"
+   ]
+  },
+  {
+   "answer": "Star Trek: First Contact",
+   "tier": 3,
+   "aliases": [
+    "First Contact"
+   ]
+  },
+  {
+   "answer": "Star Trek: Insurrection",
+   "tier": 3
+  },
+  {
+   "answer": "Star Trek: Nemesis",
+   "tier": 3
+  },
+  {
+   "answer": "Independence Day",
+   "tier": 2
+  },
+  {
+   "answer": "Men in Black",
+   "tier": 2
+  },
+  {
+   "answer": "Dune",
+   "aliases": [
+    "Dune: Part Two"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Martian",
+   "tier": 2
+  },
+  {
+   "answer": "Gravity",
+   "tier": 2
+  },
+  {
+   "answer": "Arrival",
+   "tier": 2
+  },
+  {
+   "answer": "Planet of the Apes",
+   "aliases": [
+    "Rise of the Planet of the Apes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mad Max",
+   "aliases": [
+    "Mad Max: Fury Road"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "RoboCop",
+   "tier": 2
+  },
+  {
+   "answer": "Predator",
+   "tier": 2
+  },
+  {
+   "answer": "Total Recall",
+   "tier": 2
+  },
+  {
+   "answer": "The Fifth Element",
+   "tier": 2
+  },
+  {
+   "answer": "WALL-E",
+   "tier": 2
+  },
+  {
+   "answer": "Edge of Tomorrow",
+   "tier": 2
+  },
+  {
+   "answer": "Minority Report",
+   "tier": 2
+  },
+  {
+   "answer": "War of the Worlds",
+   "tier": 2
+  },
+  {
+   "answer": "District 9",
+   "tier": 2
+  },
+  {
+   "answer": "Ex Machina",
+   "tier": 2
+  },
+  {
+   "answer": "Her",
+   "tier": 2
+  },
+  {
+   "answer": "Looper",
+   "tier": 2
+  },
+  {
+   "answer": "Tron",
+   "aliases": [
+    "Tron: Legacy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ghostbusters",
+   "tier": 2
+  },
+  {
+   "answer": "Honey, I Shrunk the Kids",
+   "tier": 2
+  },
+  {
+   "answer": "Armageddon",
+   "tier": 2
+  },
+  {
+   "answer": "Deep Impact",
+   "tier": 2
+  },
+  {
+   "answer": "The Day After Tomorrow",
+   "tier": 2
+  },
+  {
+   "answer": "I, Robot",
+   "tier": 2
+  },
+  {
+   "answer": "Ready Player One",
+   "tier": 2
+  },
+  {
+   "answer": "Pacific Rim",
+   "tier": 2
+  },
+  {
+   "answer": "Godzilla",
+   "tier": 2
+  },
+  {
+   "answer": "Transformers",
+   "tier": 2
+  },
+  {
+   "answer": "A Quiet Place",
+   "tier": 2
+  },
+  {
+   "answer": "Everything Everywhere All at Once",
+   "tier": 2
+  },
+  {
+   "answer": "Metropolis",
+   "tier": 3
+  },
+  {
+   "answer": "A Trip to the Moon",
+   "aliases": [
+    "Le Voyage dans la Lune"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Day the Earth Stood Still",
+   "tier": 3
+  },
+  {
+   "answer": "Forbidden Planet",
+   "tier": 4
+  },
+  {
+   "answer": "Invasion of the Body Snatchers",
+   "tier": 3
+  },
+  {
+   "answer": "The Thing",
+   "tier": 3
+  },
+  {
+   "answer": "The Fly",
+   "tier": 3
+  },
+  {
+   "answer": "Them!",
+   "tier": 4
+  },
+  {
+   "answer": "The Time Machine",
+   "tier": 3
+  },
+  {
+   "answer": "Fantastic Voyage",
+   "tier": 4
+  },
+  {
+   "answer": "Soylent Green",
+   "tier": 3
+  },
+  {
+   "answer": "Logan's Run",
+   "tier": 3
+  },
+  {
+   "answer": "Silent Running",
+   "tier": 4
+  },
+  {
+   "answer": "Solaris",
+   "tier": 4
+  },
+  {
+   "answer": "Stalker",
+   "tier": 4
+  },
+  {
+   "answer": "A Clockwork Orange",
+   "tier": 3
+  },
+  {
+   "answer": "THX 1138",
+   "tier": 4
+  },
+  {
+   "answer": "Westworld",
+   "tier": 3
+  },
+  {
+   "answer": "The Andromeda Strain",
+   "tier": 4
+  },
+  {
+   "answer": "Rollerball",
+   "tier": 4
+  },
+  {
+   "answer": "Escape from New York",
+   "tier": 3
+  },
+  {
+   "answer": "Mad Max 2",
+   "aliases": [
+    "The Road Warrior"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "They Live",
+   "tier": 3
+  },
+  {
+   "answer": "The Abyss",
+   "tier": 3
+  },
+  {
+   "answer": "Brazil",
+   "tier": 3
+  },
+  {
+   "answer": "Starman",
+   "tier": 3
+  },
+  {
+   "answer": "Cocoon",
+   "tier": 3
+  },
+  {
+   "answer": "Short Circuit",
+   "tier": 3
+  },
+  {
+   "answer": "Flight of the Navigator",
+   "tier": 3
+  },
+  {
+   "answer": "The Last Starfighter",
+   "tier": 3
+  },
+  {
+   "answer": "Innerspace",
+   "tier": 3
+  },
+  {
+   "answer": "Batteries Not Included",
+   "tier": 3
+  },
+  {
+   "answer": "Bill & Ted's Excellent Adventure",
+   "aliases": [
+    "Bill & Ted"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spaceballs",
+   "tier": 3
+  },
+  {
+   "answer": "Galaxy Quest",
+   "tier": 3
+  },
+  {
+   "answer": "Mars Attacks!",
+   "tier": 3
+  },
+  {
+   "answer": "Contact",
+   "tier": 3
+  },
+  {
+   "answer": "Gattaca",
+   "tier": 3
+  },
+  {
+   "answer": "Dark City",
+   "tier": 4
+  },
+  {
+   "answer": "The Truman Show",
+   "tier": 3
+  },
+  {
+   "answer": "Starship Troopers",
+   "tier": 3
+  },
+  {
+   "answer": "Event Horizon",
+   "tier": 3
+  },
+  {
+   "answer": "Twelve Monkeys",
+   "tier": 3
+  },
+  {
+   "answer": "Strange Days",
+   "tier": 4
+  },
+  {
+   "answer": "Stargate",
+   "tier": 3
+  },
+  {
+   "answer": "Demolition Man",
+   "tier": 3
+  },
+  {
+   "answer": "Judge Dredd",
+   "aliases": [
+    "Dredd"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Iron Giant",
+   "tier": 3
+  },
+  {
+   "answer": "Serenity",
+   "tier": 3
+  },
+  {
+   "answer": "The Hitchhiker's Guide to the Galaxy",
+   "tier": 3
+  },
+  {
+   "answer": "Sunshine",
+   "tier": 4
+  },
+  {
+   "answer": "Moon",
+   "tier": 4
+  },
+  {
+   "answer": "Children of Men",
+   "tier": 3
+  },
+  {
+   "answer": "Primer",
+   "tier": 4
+  },
+  {
+   "answer": "Donnie Darko",
+   "tier": 3
+  },
+  {
+   "answer": "Eternal Sunshine of the Spotless Mind",
+   "tier": 3
+  },
+  {
+   "answer": "Vanilla Sky",
+   "tier": 3
+  },
+  {
+   "answer": "Equilibrium",
+   "tier": 4
+  },
+  {
+   "answer": "A.I. Artificial Intelligence",
+   "aliases": [
+    "A.I.",
+    "AI"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cloverfield",
+   "aliases": [
+    "10 Cloverfield Lane"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Source Code",
+   "tier": 3
+  },
+  {
+   "answer": "Oblivion",
+   "tier": 3
+  },
+  {
+   "answer": "Elysium",
+   "tier": 3
+  },
+  {
+   "answer": "Prometheus",
+   "tier": 3
+  },
+  {
+   "answer": "Passengers",
+   "tier": 3
+  },
+  {
+   "answer": "Ad Astra",
+   "tier": 3
+  },
+  {
+   "answer": "Annihilation",
+   "tier": 3
+  },
+  {
+   "answer": "Under the Skin",
+   "tier": 4
+  },
+  {
+   "answer": "Upgrade",
+   "tier": 3
+  },
+  {
+   "answer": "Predestination",
+   "tier": 4
+  },
+  {
+   "answer": "Snowpiercer",
+   "tier": 3
+  },
+  {
+   "answer": "Okja",
+   "tier": 4
+  },
+  {
+   "answer": "Tenet",
+   "tier": 3
+  },
+  {
+   "answer": "Nope",
+   "tier": 3
+  },
+  {
+   "answer": "Avatar: The Way of Water",
+   "aliases": [
+    "The Way of Water"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rogue One",
+   "aliases": [
+    "Rogue One: A Star Wars Story"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Guardians of the Galaxy",
+   "tier": 3
+  },
+  {
+   "answer": "Furiosa",
+   "tier": 3
+  },
+  {
+   "answer": "Godzilla Minus One",
+   "tier": 3
+  },
+  {
+   "answer": "The Creator",
+   "tier": 3
+  },
+  {
+   "answer": "Back to the Future Part II",
+   "aliases": [
+    "Back to the Future 2"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Hunger Games",
+   "tier": 3
+  },
+  {
+   "answer": "The Maze Runner",
+   "tier": 3
+  },
+  {
+   "answer": "Ender's Game",
+   "tier": 3
+  },
+  {
+   "answer": "Alita: Battle Angel",
+   "aliases": [
+    "Alita"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ghost in the Shell",
+   "tier": 3
+  },
+  {
+   "answer": "Akira",
+   "tier": 3
+  },
+  {
+   "answer": "Alien: Romulus",
+   "tier": 3
+  },
+  {
+   "answer": "Prey",
+   "tier": 3
+  },
+  {
+   "answer": "Pitch Black",
+   "tier": 3
+  },
+  {
+   "answer": "Valerian and the City of a Thousand Planets",
+   "aliases": [
+    "Valerian"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cloud Atlas",
+   "tier": 3
+  },
+  {
+   "answer": "Coherence",
+   "tier": 4
+  },
+  {
+   "answer": "Aelita",
+   "aliases": [
+    "Aelita: Queen of Mars"
+   ],
+   "tier": 6,
+   "lore": "A 1924 Soviet silent film in which an engineer flies to Mars and finds a revolution brewing. Its angular costumes are still copied today."
+  },
+  {
+   "answer": "The X-Files",
+   "aliases": [
+    "The X-Files: Fight the Future",
+    "Fight the Future",
+    "The X-Files: I Want to Believe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dr. Who and the Daleks",
+   "aliases": [
+    "Daleks' Invasion Earth 2150 A.D.",
+    "Daleks Invasion Earth"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Doctor Who",
+   "aliases": [
+    "Star Trek: The Next Generation"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A TV series first, though it made it to the cinema too. The deep counts it."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Sci-fi",
+   "aliases": [
+    "Science fiction",
+    "Space film",
+    "Alien film"
+   ],
+   "reason": "Which film? The deep wants a title."
+  },
+  {
+   "answer": "Stranger Things",
+   "aliases": [
+    "Black Mirror",
+    "The Mandalorian",
+    "Battlestar Galactica"
+   ],
+   "reason": "A TV series, not a film."
+  }
+ ],
+ "section": "Culture"
+}

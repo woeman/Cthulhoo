@@ -1,0 +1,37 @@
+id: ethics-help-homeless
+text: Name a way to help people who are homeless.
+flavor: The drowned have no homes left, only the cold. Someone should have brought them a blanket.
+rules: Any kind act, donation, service or policy that helps people who are sleeping rough or without a home.
+section: Community
+---
+1 Give food | Food | Buy them food | Buy them a meal | Meals | Sandwiches | Give a meal
+1 Give money | Money | Donate money | Spare change | Cash
+1 Blankets | Give blankets | Sleeping bags | Swags | Warm clothes | Jackets | Socks | Clothes
+1 Donate | Donate to charity | Charity | Give to charity | Fundraising
+1 Volunteer | Volunteering | Volunteer at a shelter | Soup kitchen | Food van
+1 Shelter | Homeless shelter | Housing | Give them a home | Somewhere to sleep | Emergency accommodation
+2 Talk to them | Say hello | Smile | Treat them with respect | Kindness | Be kind | Listen
+2 Water | Drinks | Coffee | Hot drinks | Cup of tea
+2 Toiletries | Hygiene packs | Toothbrush | Soap | Deodorant | Period products | Sanitary products
+2 Food bank | Foodbank | OzHarvest | Food drives | Donate food
+2 Salvation Army | Salvos | Vinnies | St Vincent de Paul | Mission Australia | Wesley Mission
+2 Help them find a job | Jobs | Job training | Work
+2 Healthcare | Doctors | Nurses | Mental health support | Counselling | Medical care
+2 Buy The Big Issue | The Big Issue | Big Issue :: The Big Issue magazine is sold on the street by vendors who keep half the cover price.
+2 Sleepout | CEO Sleepout | Vinnies CEO Sleepout | Sleep out
+2 Showers | Laundry | Washing clothes | Free showers
+2 Phone charging | Phone | SIM card | Wi-Fi
+2 Public housing | Social housing | Affordable housing | Build more houses
+2 Vote | Write to your MP | Speak up | Raise awareness
+2 Pet food | Vet care for pets | Pets
+2 Haircuts | Free haircuts
+2 Backpacks | Bags | Lockers | Storage
+2 Hand warmers | Beanies | Gloves | Umbrella | Raincoat
+2 Call a helpline | Call for help | Link2home | Ask Izzy | Helpline | Call for support
+2 Donate clothes | Clothing drive | Op shops
+2 Hire them | Give them work
+2 Christmas lunch | Christmas hampers | Hampers
+3 Housing First :: Housing First gives people a home straight away, then helps with other problems; Finland's version has cut long-term homelessness sharply.
+3 Street library | Free books
+6 Orange Sky | Mobile laundry | Laundry van :: Orange Sky began in 2014 when two Brisbane 20-year-olds put washing machines in a van to wash homeless people's clothes for free.
+x Ignore them | Walk past | Move them on :: That doesn't help.

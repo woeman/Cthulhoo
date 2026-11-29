@@ -1,0 +1,759 @@
+{
+ "id": "chemistry-australian-wildflowers",
+ "text": "Name an Australian wildflower.",
+ "category": "nature",
+ "flavor": "After rain the red desert blooms overnight, gold and pink. Nothing blooms where light never reaches.",
+ "rules": "Any flowering plant native to Australia and known for its flowers, by its common name or the genus name used by gardeners.",
+ "answers": [
+  {
+   "answer": "Wattle",
+   "aliases": [
+    "Golden wattle",
+    "Acacia",
+    "Wattles",
+    "Silver wattle"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Waratah",
+   "aliases": [
+    "Waratahs",
+    "NSW waratah",
+    "Telopea"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kangaroo paw",
+   "aliases": [
+    "Red and green kangaroo paw",
+    "Kangaroo paws",
+    "Anigozanthos"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bottlebrush",
+   "aliases": [
+    "Bottlebrushes",
+    "Callistemon"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Banksia",
+   "aliases": [
+    "Banksias",
+    "Old man banksia"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Grevillea",
+   "aliases": [
+    "Grevilleas",
+    "Spider flower"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sturt's desert pea",
+   "aliases": [
+    "Desert pea",
+    "Sturt desert pea"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Flannel flower",
+   "aliases": [
+    "Flannel flowers"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Everlasting daisy",
+   "aliases": [
+    "Paper daisy",
+    "Everlastings",
+    "Strawflower",
+    "Pink everlasting",
+    "Everlasting"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Eucalyptus flower",
+   "aliases": [
+    "Gum blossom",
+    "Gum flowers",
+    "Flowering gum",
+    "Red flowering gum"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sturt's desert rose",
+   "aliases": [
+    "Desert rose"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Royal bluebell",
+   "aliases": [
+    "Australian bluebell",
+    "Bluebell",
+    "Wahlenbergia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Christmas bush",
+   "aliases": [
+    "NSW Christmas bush",
+    "Victorian Christmas bush"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "WA Christmas tree",
+   "aliases": [
+    "Christmas tree",
+    "Moodjar",
+    "Nuytsia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boronia",
+   "aliases": [
+    "Brown boronia",
+    "Pink boronia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pink heath",
+   "aliases": [
+    "Common heath",
+    "Epacris"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Swan River daisy",
+   "aliases": [
+    "Brachyscome"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Billy buttons",
+   "aliases": [
+    "Billy button",
+    "Woollyheads",
+    "Drumsticks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pincushion",
+   "aliases": [
+    "Pincushion hakea",
+    "Hakea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Native fuchsia",
+   "aliases": [
+    "Correa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fan flower",
+   "aliases": [
+    "Scaevola"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Native violet",
+   "aliases": [
+    "Viola hederacea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Native orchid",
+   "aliases": [
+    "Orchid",
+    "Spider orchid",
+    "Donkey orchid",
+    "Greenhood",
+    "Cooktown orchid",
+    "Duck orchid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hibiscus",
+   "aliases": [
+    "Native hibiscus",
+    "Lilac hibiscus",
+    "Alyogyne"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tea tree",
+   "aliases": [
+    "Ti tree",
+    "Leptospermum",
+    "Manuka"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paperbark",
+   "aliases": [
+    "Melaleuca",
+    "Honey myrtle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wax flower",
+   "aliases": [
+    "Geraldton wax",
+    "Chamelaucium"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pea flower",
+   "aliases": [
+    "Egg and bacon",
+    "Bacon and eggs",
+    "Native pea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hardenbergia",
+   "aliases": [
+    "Happy wanderer",
+    "Native sarsaparilla",
+    "Purple coral pea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kennedia",
+   "aliases": [
+    "Running postman",
+    "Coral pea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Native frangipani",
+   "aliases": [
+    "Hymenosporum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kurrajong",
+   "aliases": [
+    "Flame tree",
+    "Illawarra flame tree"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Firewheel tree",
+   "aliases": [
+    "Wheel of fire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gymea lily",
+   "aliases": [
+    "Doryanthes",
+    "Spear lily"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grass tree",
+   "aliases": [
+    "Xanthorrhoea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mulla mulla",
+   "aliases": [
+    "Pink mulla mulla",
+    "Ptilotus",
+    "Lambs tails"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bluebell creeper",
+   "tier": 2
+  },
+  {
+   "answer": "Native iris",
+   "aliases": [
+    "Patersonia",
+    "Purple flag"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flax lily",
+   "aliases": [
+    "Dianella"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Black kangaroo paw",
+   "tier": 3
+  },
+  {
+   "answer": "Catspaw",
+   "tier": 3
+  },
+  {
+   "answer": "Lechenaultia",
+   "aliases": [
+    "Leschenaultia",
+    "Blue lechenaultia",
+    "Red lechenaultia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Feather flower",
+   "aliases": [
+    "Verticordia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Smokebush",
+   "aliases": [
+    "Conostylis",
+    "Cottonheads"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dryandra",
+   "tier": 3
+  },
+  {
+   "answer": "Isopogon",
+   "tier": 3
+  },
+  {
+   "answer": "Petrophile",
+   "aliases": [
+    "Conesticks"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hakea laurina",
+   "tier": 3
+  },
+  {
+   "answer": "Woolly bush",
+   "aliases": [
+    "Adenanthos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rose of the west",
+   "aliases": [
+    "Mottlecah",
+    "Eucalyptus macrocarpa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Silver princess",
+   "aliases": [
+    "Eucalyptus caesia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coral gum",
+   "tier": 3
+  },
+  {
+   "answer": "Scarlet banksia",
+   "tier": 3
+  },
+  {
+   "answer": "Holly-leaved banksia",
+   "tier": 3
+  },
+  {
+   "answer": "Firewood banksia",
+   "tier": 3
+  },
+  {
+   "answer": "Bull banksia",
+   "tier": 3
+  },
+  {
+   "answer": "Swamp banksia",
+   "tier": 3
+  },
+  {
+   "answer": "Coast banksia",
+   "tier": 3
+  },
+  {
+   "answer": "Hairpin banksia",
+   "tier": 3
+  },
+  {
+   "answer": "Saw banksia",
+   "tier": 3
+  },
+  {
+   "answer": "Robyn Gordon grevillea",
+   "aliases": [
+    "Robyn Gordon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Honey gem grevillea",
+   "tier": 3
+  },
+  {
+   "answer": "Silky oak",
+   "aliases": [
+    "Grevillea robusta"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mountain devil",
+   "aliases": [
+    "Lambertia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Geebung",
+   "aliases": [
+    "Persoonia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wedding bush",
+   "aliases": [
+    "Ricinocarpos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Native wisteria",
+   "aliases": [
+    "Millettia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Native clematis",
+   "aliases": [
+    "Old man's beard",
+    "Clematis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wonga wonga vine",
+   "aliases": [
+    "Pandorea",
+    "Bower vine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pigface",
+   "aliases": [
+    "Karkalla"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Parakeelya",
+   "aliases": [
+    "Calandrinia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yellow buttons",
+   "tier": 3
+  },
+  {
+   "answer": "Chocolate lily",
+   "tier": 3
+  },
+  {
+   "answer": "Vanilla lily",
+   "tier": 3
+  },
+  {
+   "answer": "Fringe lily",
+   "aliases": [
+    "Thysanotus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Milkmaids",
+   "tier": 3
+  },
+  {
+   "answer": "Early Nancy",
+   "tier": 3
+  },
+  {
+   "answer": "Bulbine lily",
+   "aliases": [
+    "Bulbine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Murnong",
+   "aliases": [
+    "Yam daisy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blue pincushion",
+   "aliases": [
+    "Brunonia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Trigger plant",
+   "aliases": [
+    "Stylidium"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sundew",
+   "aliases": [
+    "Drosera"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pitcher plant",
+   "aliases": [
+    "Albany pitcher plant",
+    "Cephalotus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Emu bush",
+   "aliases": [
+    "Eremophila",
+    "Poverty bush"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Holly flame pea",
+   "aliases": [
+    "Chorizema"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bush pea",
+   "aliases": [
+    "Pultenaea"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Parrot pea",
+   "aliases": [
+    "Dillwynia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Wedge pea",
+   "aliases": [
+    "Gompholobium"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hovea",
+   "tier": 4
+  },
+  {
+   "answer": "Swainsona",
+   "tier": 4
+  },
+  {
+   "answer": "Pomaderris",
+   "tier": 4
+  },
+  {
+   "answer": "Native heath",
+   "aliases": [
+    "Astroloma"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Darwinia",
+   "tier": 4
+  },
+  {
+   "answer": "Calytrix",
+   "aliases": [
+    "Star flower",
+    "Fringe myrtle"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Thryptomene",
+   "tier": 4
+  },
+  {
+   "answer": "Kunzea",
+   "aliases": [
+    "Burgan"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Beaufortia",
+   "tier": 4
+  },
+  {
+   "answer": "Kingia",
+   "tier": 4
+  },
+  {
+   "answer": "Rock lily",
+   "aliases": [
+    "King orchid",
+    "Dendrobium speciosum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hyacinth orchid",
+   "tier": 4
+  },
+  {
+   "answer": "Spotted sun orchid",
+   "aliases": [
+    "Sun orchid"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rabbit orchid",
+   "tier": 4
+  },
+  {
+   "answer": "Leek orchid",
+   "tier": 4
+  },
+  {
+   "answer": "Underground orchid",
+   "tier": 4
+  },
+  {
+   "answer": "Hammer orchid",
+   "tier": 4
+  },
+  {
+   "answer": "Golden guinea flower",
+   "aliases": [
+    "Guinea flower",
+    "Hibbertia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Black-eyed Susan",
+   "aliases": [
+    "Tetratheca"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Swamp lily",
+   "aliases": [
+    "Crinum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cunjevoi",
+   "tier": 4
+  },
+  {
+   "answer": "Queen of Sheba orchid",
+   "tier": 6,
+   "lore": "A dazzling purple and gold orchid of south-west Western Australia, so rarely seen that orchid hunters travel far for a single glimpse."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Flower",
+   "aliases": [
+    "Wildflower",
+    "Flowers"
+   ],
+   "reason": "Which Australian wildflower? The deep wants a name."
+  },
+  {
+   "answer": "Rose",
+   "aliases": [
+    "Tulip",
+    "Daffodil",
+    "Sunflower",
+    "Jacaranda",
+    "Poinsettia",
+    "Bird of paradise",
+    "Protea"
+   ],
+   "reason": "A lovely flower, but not an Australian native. Which wildflower?"
+  }
+ ],
+ "section": "Starters"
+}

@@ -1,0 +1,1359 @@
+{
+ "id": "ethics-hindu-gods",
+ "text": "Name a Hindu god or goddess.",
+ "category": "myth",
+ "flavor": "Many faces, many arms, and stories older than most nations. Even the deep bows to the churner of the ocean.",
+ "rules": "Any god, goddess or divine figure of Hindu tradition, including avatars, by any common name or spelling.",
+ "answers": [
+  {
+   "answer": "Shiva",
+   "aliases": [
+    "Siva",
+    "Mahadeva",
+    "Shiv",
+    "Lord Shiva",
+    "Shiv ji",
+    "Shankar",
+    "Shankara",
+    "Mahesh",
+    "Mahesha",
+    "Maheshwara",
+    "Bholenath",
+    "Nataraja",
+    "Natraj",
+    "Neelakantha",
+    "Nilakantha",
+    "Pashupati",
+    "Shambhu",
+    "Sadashiva"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Vishnu",
+   "aliases": [
+    "Narayana",
+    "Lord Vishnu",
+    "Hari",
+    "Viṣṇu",
+    "Vishnoo",
+    "Narayan",
+    "Padmanabha",
+    "Achyuta",
+    "Govinda",
+    "Vasudeva"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ganesha",
+   "aliases": [
+    "Ganesh",
+    "Ganapati",
+    "Vinayaka",
+    "Ganesa",
+    "Ganpati",
+    "Ganapathi",
+    "Vinayak",
+    "Vighneshwara",
+    "Gajanana",
+    "Lambodara",
+    "Ekadanta",
+    "Pillaiyar",
+    "Ganesh ji"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Brahma",
+   "aliases": [
+    "Lord Brahma",
+    "Brahmaa"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Krishna",
+   "aliases": [
+    "Lord Krishna",
+    "Krsna",
+    "Krishn",
+    "Shri Krishna",
+    "Sri Krishna",
+    "Gopala",
+    "Govind",
+    "Kanha",
+    "Kanhaiya",
+    "Keshava",
+    "Madhava",
+    "Mukunda",
+    "Murari",
+    "Vasudeva Krishna"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lakshmi",
+   "aliases": [
+    "Laxmi",
+    "Lakhsmi",
+    "Laksmi",
+    "Mahalakshmi",
+    "Lakshmi Devi",
+    "Mahalaxmi"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rama",
+   "aliases": [
+    "Ram",
+    "Lord Rama",
+    "Ramachandra",
+    "Raama",
+    "Shri Ram",
+    "Sri Rama",
+    "Raghava",
+    "Ram ji"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hanuman",
+   "aliases": [
+    "Anjaneya",
+    "Bajrang Bali",
+    "Maruti",
+    "Pavanputra",
+    "Hanumanji"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Parvati",
+   "aliases": [
+    "Uma",
+    "Gauri",
+    "Parvathi",
+    "Shailaputri",
+    "Girija",
+    "Haimavati",
+    "Bhavani"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Durga",
+   "aliases": [
+    "Durga Ma",
+    "Ma Durga",
+    "Durga Devi",
+    "Mahishasuramardini",
+    "Navadurga",
+    "Ambe",
+    "Amba",
+    "Ambika",
+    "Sherawali"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kali",
+   "aliases": [
+    "Kaali",
+    "Mahakali",
+    "Kali Ma",
+    "Ma Kali",
+    "Kalika",
+    "Bhadrakali",
+    "Dakshina Kali"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saraswati",
+   "aliases": [
+    "Sarasvati",
+    "Saraswathi",
+    "Sharada",
+    "Vagdevi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Indra",
+   "aliases": [
+    "Indra Dev",
+    "Shakra",
+    "Sakra",
+    "Devendra",
+    "Purandara"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Agni",
+   "aliases": [
+    "Agni Dev",
+    "Agnideva",
+    "Vahni"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Surya",
+   "aliases": [
+    "Surya Dev",
+    "Aditya",
+    "Savitr",
+    "Savitri",
+    "Bhaskara",
+    "Savitri Devi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kartikeya",
+   "aliases": [
+    "Murugan",
+    "Skanda",
+    "Subramanya",
+    "Kartik",
+    "Karthikeya",
+    "Muruga",
+    "Subrahmanya",
+    "Subramaniam",
+    "Shanmukha",
+    "Saravana",
+    "Kumaran",
+    "Senthil"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sita",
+   "aliases": [
+    "Seeta",
+    "Seetha",
+    "Janaki",
+    "Vaidehi",
+    "Maithili",
+    "Sita Devi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Radha",
+   "aliases": [
+    "Radhika",
+    "Radharani"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yama",
+   "aliases": [
+    "Yamaraj",
+    "Yamaraja",
+    "Yamraj",
+    "Dharmaraja"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Varuna",
+   "aliases": [
+    "Varun",
+    "Varun Dev"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vayu",
+   "aliases": [
+    "Vayu Dev"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Soma",
+   "aliases": [
+    "Chandra",
+    "Chandra Dev",
+    "Chandrama",
+    "Som"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kama",
+   "aliases": [
+    "Kamadeva",
+    "Kaam",
+    "Kamadev",
+    "Manmatha",
+    "Madana"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ganga",
+   "aliases": [
+    "Ganga Ma",
+    "Ganga Devi",
+    "Ma Ganga"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shakti",
+   "aliases": [
+    "Devi",
+    "Mahadevi",
+    "Śakti",
+    "Adi Shakti",
+    "Parashakti"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Narasimha",
+   "aliases": [
+    "Narsimha",
+    "Narasingha",
+    "Nrisimha",
+    "Narasimhar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Varaha",
+   "aliases": [
+    "Varaaha"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Matsya",
+   "aliases": [
+    "Matsya avatar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kurma",
+   "aliases": [
+    "Koorma",
+    "Kurma avatar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vamana",
+   "aliases": [
+    "Vaamana",
+    "Trivikrama"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Parashurama",
+   "aliases": [
+    "Parshuram",
+    "Parasurama",
+    "Parashuram"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kalki",
+   "aliases": [
+    "Kalki avatar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Balarama",
+   "aliases": [
+    "Balram",
+    "Baladeva",
+    "Balabhadra"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Buddha",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Counted as an avatar of Vishnu in many Hindu traditions. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Ayyappan",
+   "aliases": [
+    "Ayyappa",
+    "Ayyapan",
+    "Sastha",
+    "Dharma Sastha",
+    "Manikandan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jagannath",
+   "aliases": [
+    "Jagannatha",
+    "Jagganath"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vithoba",
+   "aliases": [
+    "Vitthal",
+    "Vitthala",
+    "Panduranga",
+    "Vithal",
+    "Vittal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Venkateswara",
+   "aliases": [
+    "Balaji",
+    "Venkatesh",
+    "Venkateshwara",
+    "Srinivasa",
+    "Tirupati Balaji",
+    "Govinda Venkateswara"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ardhanarishvara",
+   "tier": 3
+  },
+  {
+   "answer": "Harihara",
+   "tier": 3
+  },
+  {
+   "answer": "Dattatreya",
+   "tier": 3
+  },
+  {
+   "answer": "Annapurna",
+   "tier": 3
+  },
+  {
+   "answer": "Bhairava",
+   "aliases": [
+    "Bhairav",
+    "Kala Bhairava",
+    "Kaal Bhairav"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chamunda",
+   "aliases": [
+    "Chamundi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chinnamasta",
+   "tier": 3
+  },
+  {
+   "answer": "Tara",
+   "aliases": [
+    "Tara Devi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lalita",
+   "aliases": [
+    "Tripura Sundari"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bhuvaneshvari",
+   "tier": 3
+  },
+  {
+   "answer": "Mariamman",
+   "tier": 3
+  },
+  {
+   "answer": "Kubera",
+   "aliases": [
+    "Kuber",
+    "Kuvera"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vishvakarma",
+   "aliases": [
+    "Vishwakarma"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ashvins",
+   "aliases": [
+    "Ashvini Kumaras"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rudra",
+   "aliases": [
+    "Rudran"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Prajapati",
+   "tier": 3
+  },
+  {
+   "answer": "Aditi",
+   "tier": 3
+  },
+  {
+   "answer": "Ushas",
+   "tier": 3
+  },
+  {
+   "answer": "Mitra",
+   "tier": 3
+  },
+  {
+   "answer": "Aryaman",
+   "tier": 3
+  },
+  {
+   "answer": "Garuda",
+   "aliases": [
+    "Garud",
+    "Garudan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nandi",
+   "aliases": [
+    "Nandin",
+    "Nandikeshvara"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shesha",
+   "aliases": [
+    "Ananta",
+    "Adishesha",
+    "Sheshanaga",
+    "Shesh Naag",
+    "Adisesha"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Manasa",
+   "aliases": [
+    "Manasa Devi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shitala",
+   "aliases": [
+    "Sheetala",
+    "Shitala Mata"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Santoshi Mata",
+   "aliases": [
+    "Santoshi Ma"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Khandoba",
+   "tier": 3
+  },
+  {
+   "answer": "Rati",
+   "aliases": [
+    "Rati Devi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shani",
+   "aliases": [
+    "Shani Dev",
+    "Shanaishchara"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rahu",
+   "tier": 4
+  },
+  {
+   "answer": "Brihaspati",
+   "aliases": [
+    "Brahaspati"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Shukra",
+   "aliases": [
+    "Shukracharya"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Budha",
+   "tier": 4
+  },
+  {
+   "answer": "Mangala",
+   "tier": 4
+  },
+  {
+   "answer": "Dhanvantari",
+   "aliases": [
+    "Dhanwantari"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kamadhenu",
+   "tier": 4
+  },
+  {
+   "answer": "Ketu",
+   "tier": 4
+  },
+  {
+   "answer": "Mohini",
+   "tier": 6,
+   "lore": "Vishnu's only female avatar, who tricked the demons out of the nectar of immortality after the churning of the ocean of milk."
+  },
+  {
+   "answer": "Hayagriva",
+   "tier": 2
+  },
+  {
+   "answer": "Vishvarupa",
+   "tier": 2,
+   "aliases": [
+    "Vishwaroop"
+   ]
+  },
+  {
+   "answer": "Mahavishnu",
+   "tier": 2
+  },
+  {
+   "answer": "Narayani",
+   "tier": 2
+  },
+  {
+   "answer": "Bhumi",
+   "tier": 2,
+   "aliases": [
+    "Bhudevi",
+    "Prithvi"
+   ]
+  },
+  {
+   "answer": "Dyaus",
+   "tier": 2,
+   "aliases": [
+    "Dyaus Pita"
+   ]
+  },
+  {
+   "answer": "Prithvi Mata",
+   "tier": 2
+  },
+  {
+   "answer": "Gayatri",
+   "tier": 2,
+   "aliases": [
+    "Gayatri Devi"
+   ]
+  },
+  {
+   "answer": "Yamuna",
+   "tier": 2,
+   "aliases": [
+    "Yami"
+   ]
+  },
+  {
+   "answer": "Godavari",
+   "tier": 2
+  },
+  {
+   "answer": "Kaveri",
+   "tier": 2,
+   "aliases": [
+    "Kaveri Amma"
+   ]
+  },
+  {
+   "answer": "Narmada",
+   "tier": 2
+  },
+  {
+   "answer": "Bhagavati",
+   "tier": 2
+  },
+  {
+   "answer": "Meenakshi",
+   "tier": 2
+  },
+  {
+   "answer": "Kamakshi",
+   "tier": 2
+  },
+  {
+   "answer": "Vishalakshi",
+   "tier": 2
+  },
+  {
+   "answer": "Kanyakumari",
+   "tier": 2,
+   "aliases": [
+    "Devi Kanya Kumari"
+   ]
+  },
+  {
+   "answer": "Vaishno Devi",
+   "tier": 2
+  },
+  {
+   "answer": "Jwala Devi",
+   "tier": 2,
+   "aliases": [
+    "Jwalamukhi"
+   ]
+  },
+  {
+   "answer": "Kamakhya",
+   "tier": 2
+  },
+  {
+   "answer": "Chandi",
+   "tier": 2,
+   "aliases": [
+    "Chandika"
+   ]
+  },
+  {
+   "answer": "Ambaji",
+   "tier": 2
+  },
+  {
+   "answer": "Naina Devi",
+   "tier": 2
+  },
+  {
+   "answer": "Mansa Devi",
+   "tier": 2
+  },
+  {
+   "answer": "Bagalamukhi",
+   "tier": 2
+  },
+  {
+   "answer": "Matangi",
+   "tier": 2
+  },
+  {
+   "answer": "Kamala",
+   "tier": 2,
+   "aliases": [
+    "Kamalatmika"
+   ]
+  },
+  {
+   "answer": "Bhairavi",
+   "tier": 2
+  },
+  {
+   "answer": "Shodashi",
+   "tier": 2
+  },
+  {
+   "answer": "Brahmacharini",
+   "tier": 2
+  },
+  {
+   "answer": "Chandraghanta",
+   "tier": 2
+  },
+  {
+   "answer": "Kushmanda",
+   "tier": 2
+  },
+  {
+   "answer": "Skandamata",
+   "tier": 2
+  },
+  {
+   "answer": "Katyayani",
+   "tier": 2
+  },
+  {
+   "answer": "Kalaratri",
+   "tier": 2
+  },
+  {
+   "answer": "Mahagauri",
+   "tier": 2
+  },
+  {
+   "answer": "Siddhidatri",
+   "tier": 2
+  },
+  {
+   "answer": "Brahmani",
+   "tier": 2
+  },
+  {
+   "answer": "Vaishnavi",
+   "tier": 2
+  },
+  {
+   "answer": "Maheshwari",
+   "tier": 2
+  },
+  {
+   "answer": "Kaumari",
+   "tier": 2
+  },
+  {
+   "answer": "Varahi",
+   "tier": 2
+  },
+  {
+   "answer": "Indrani",
+   "tier": 2
+  },
+  {
+   "answer": "Renuka",
+   "tier": 2,
+   "aliases": [
+    "Yellamma"
+   ]
+  },
+  {
+   "answer": "Pidari",
+   "tier": 2
+  },
+  {
+   "answer": "Draupadi Amman",
+   "tier": 2
+  },
+  {
+   "answer": "Angalamma",
+   "tier": 2
+  },
+  {
+   "answer": "Ellaiamman",
+   "tier": 2
+  },
+  {
+   "answer": "Muneeswaran",
+   "tier": 2
+  },
+  {
+   "answer": "Madurai Veeran",
+   "tier": 2
+  },
+  {
+   "answer": "Karuppasamy",
+   "tier": 2,
+   "aliases": [
+    "Karuppu"
+   ]
+  },
+  {
+   "answer": "Aiyanar",
+   "tier": 2,
+   "aliases": [
+    "Ayyanar"
+   ]
+  },
+  {
+   "answer": "Sudalai Madan",
+   "tier": 2
+  },
+  {
+   "answer": "Kateri",
+   "tier": 2
+  },
+  {
+   "answer": "Khodiyar",
+   "tier": 2
+  },
+  {
+   "answer": "Momai",
+   "tier": 2
+  },
+  {
+   "answer": "Hinglaj Mata",
+   "tier": 2,
+   "aliases": [
+    "Hinglaj"
+   ]
+  },
+  {
+   "answer": "Karni Mata",
+   "tier": 2
+  },
+  {
+   "answer": "Shakambhari",
+   "tier": 2
+  },
+  {
+   "answer": "Rajarajeshwari",
+   "tier": 2
+  },
+  {
+   "answer": "Kamakshi Amman",
+   "tier": 2
+  },
+  {
+   "answer": "Akhilandeswari",
+   "tier": 2
+  },
+  {
+   "answer": "Ankalamma",
+   "tier": 2
+  },
+  {
+   "answer": "Peddamma",
+   "tier": 2
+  },
+  {
+   "answer": "Tulja Bhavani",
+   "tier": 2
+  },
+  {
+   "answer": "Saptashrungi",
+   "tier": 2
+  },
+  {
+   "answer": "Jogulamba",
+   "tier": 2
+  },
+  {
+   "answer": "Vasavi",
+   "tier": 2,
+   "aliases": [
+    "Vasavi Kanyaka Parameswari"
+   ]
+  },
+  {
+   "answer": "Sharika",
+   "tier": 2
+  },
+  {
+   "answer": "Kheer Bhawani",
+   "tier": 2,
+   "aliases": [
+    "Ragnya Devi"
+   ]
+  },
+  {
+   "answer": "Mata Rani",
+   "tier": 2
+  },
+  {
+   "answer": "Chintpurni",
+   "tier": 2
+  },
+  {
+   "answer": "Jagadamba",
+   "tier": 2
+  },
+  {
+   "answer": "Ambika Devi",
+   "tier": 2
+  },
+  {
+   "answer": "Kanaka Durga",
+   "tier": 2
+  },
+  {
+   "answer": "Mookambika",
+   "tier": 2
+  },
+  {
+   "answer": "Chottanikkara Bhagavathy",
+   "tier": 2
+  },
+  {
+   "answer": "Attukal Bhagavathy",
+   "tier": 2
+  },
+  {
+   "answer": "Kodungallur Bhagavathy",
+   "tier": 2
+  },
+  {
+   "answer": "Muthappan",
+   "tier": 2
+  },
+  {
+   "answer": "Guruvayurappan",
+   "tier": 2
+  },
+  {
+   "answer": "Padmanabhaswamy",
+   "tier": 2
+  },
+  {
+   "answer": "Ranganatha",
+   "tier": 2,
+   "aliases": [
+    "Ranganathaswamy"
+   ]
+  },
+  {
+   "answer": "Varadaraja",
+   "tier": 2
+  },
+  {
+   "answer": "Parthasarathy",
+   "tier": 2
+  },
+  {
+   "answer": "Rajagopala",
+   "tier": 2
+  },
+  {
+   "answer": "Dwarkadhish",
+   "tier": 2
+  },
+  {
+   "answer": "Shrinathji",
+   "tier": 2
+  },
+  {
+   "answer": "Banke Bihari",
+   "tier": 2
+  },
+  {
+   "answer": "Ranchhodrai",
+   "tier": 2
+  },
+  {
+   "answer": "Bal Gopal",
+   "tier": 2,
+   "aliases": [
+    "Bala Krishna",
+    "Laddu Gopal"
+   ]
+  },
+  {
+   "answer": "Lakshmana",
+   "tier": 2,
+   "aliases": [
+    "Laxman"
+   ]
+  },
+  {
+   "answer": "Vritra",
+   "tier": 2
+  },
+  {
+   "answer": "Navagraha",
+   "tier": 2,
+   "aliases": [
+    "Navagrahas"
+   ]
+  },
+  {
+   "answer": "Ashtadikpalas",
+   "tier": 2,
+   "aliases": [
+    "Dikpalas"
+   ]
+  },
+  {
+   "answer": "Ishana",
+   "tier": 2
+  },
+  {
+   "answer": "Nirriti",
+   "tier": 2
+  },
+  {
+   "answer": "Vasus",
+   "tier": 2,
+   "aliases": [
+    "Ashta Vasus"
+   ]
+  },
+  {
+   "answer": "Maruts",
+   "tier": 2
+  },
+  {
+   "answer": "Vishvedevas",
+   "tier": 2
+  },
+  {
+   "answer": "Apsaras",
+   "tier": 2,
+   "aliases": [
+    "Apsara"
+   ]
+  },
+  {
+   "answer": "Urvashi",
+   "tier": 2
+  },
+  {
+   "answer": "Menaka",
+   "tier": 2
+  },
+  {
+   "answer": "Rambha",
+   "tier": 2
+  },
+  {
+   "answer": "Tilottama",
+   "tier": 2
+  },
+  {
+   "answer": "Gandharvas",
+   "tier": 2,
+   "aliases": [
+    "Gandharva"
+   ]
+  },
+  {
+   "answer": "Kinnaras",
+   "tier": 2
+  },
+  {
+   "answer": "Yakshas",
+   "tier": 2,
+   "aliases": [
+    "Yaksha"
+   ]
+  },
+  {
+   "answer": "Nagas",
+   "tier": 2,
+   "aliases": [
+    "Naga"
+   ]
+  },
+  {
+   "answer": "Vasuki",
+   "tier": 2
+  },
+  {
+   "answer": "Takshaka",
+   "tier": 2
+  },
+  {
+   "answer": "Kaliya",
+   "tier": 2
+  },
+  {
+   "answer": "Shiva Parvati",
+   "tier": 2
+  },
+  {
+   "answer": "Lakshmi Narayan",
+   "tier": 2,
+   "aliases": [
+    "Lakshmi Narayana"
+   ]
+  },
+  {
+   "answer": "Sita Ram",
+   "tier": 2
+  },
+  {
+   "answer": "Radha Krishna",
+   "tier": 2
+  },
+  {
+   "answer": "Uma Maheshvara",
+   "tier": 2
+  },
+  {
+   "answer": "Dakshinamurthy",
+   "tier": 2
+  },
+  {
+   "answer": "Virabhadra",
+   "tier": 2
+  },
+  {
+   "answer": "Batuk Bhairav",
+   "tier": 2
+  },
+  {
+   "answer": "Mahakal",
+   "tier": 2,
+   "aliases": [
+    "Mahakaleshwar"
+   ]
+  },
+  {
+   "answer": "Vishwanath",
+   "tier": 2,
+   "aliases": [
+    "Kashi Vishwanath"
+   ]
+  },
+  {
+   "answer": "Pashupatinath",
+   "tier": 2
+  },
+  {
+   "answer": "Lingaraja",
+   "tier": 2
+  },
+  {
+   "answer": "Brihadeeswara",
+   "tier": 2
+  },
+  {
+   "answer": "Ekambareswarar",
+   "tier": 2
+  },
+  {
+   "answer": "Arunachaleswara",
+   "tier": 2
+  },
+  {
+   "answer": "Siddhivinayak",
+   "tier": 2
+  },
+  {
+   "answer": "Dagdusheth",
+   "tier": 2
+  },
+  {
+   "answer": "Ashtavinayak",
+   "tier": 2
+  },
+  {
+   "answer": "Uchchhishta Ganapati",
+   "tier": 2
+  },
+  {
+   "answer": "Heramba",
+   "tier": 2
+  },
+  {
+   "answer": "Vakratunda",
+   "tier": 2
+  },
+  {
+   "answer": "Gajamukha",
+   "tier": 2
+  },
+  {
+   "answer": "Riddhi",
+   "tier": 2,
+   "aliases": [
+    "Siddhi"
+   ]
+  },
+  {
+   "answer": "Tulsi",
+   "tier": 2,
+   "aliases": [
+    "Tulasi",
+    "Vrinda"
+   ]
+  },
+  {
+   "answer": "Kamadeva Rati",
+   "tier": 2
+  },
+  {
+   "answer": "Narada",
+   "tier": 2,
+   "aliases": [
+    "Narad Muni"
+   ]
+  },
+  {
+   "answer": "Daksha",
+   "tier": 2
+  },
+  {
+   "answer": "Sati",
+   "tier": 2
+  },
+  {
+   "answer": "Ugra Tara",
+   "tier": 2
+  },
+  {
+   "answer": "Rukmini",
+   "tier": 3
+  },
+  {
+   "answer": "Satyabhama",
+   "tier": 3
+  },
+  {
+   "answer": "Revati Devi",
+   "tier": 3
+  }
+ ],
+ "traps": [
+  {
+   "answer": "God",
+   "aliases": [
+    "Goddess",
+    "Avatar",
+    "Deva",
+    "Hinduism",
+    "Hindu",
+    "Om",
+    "Karma"
+   ],
+   "reason": "Which one? The deep wants a name."
+  },
+  {
+   "answer": "Zeus",
+   "aliases": [
+    "Odin",
+    "Ra",
+    "Amaterasu",
+    "Thor",
+    "Jupiter"
+   ],
+   "reason": "A god of another faith or myth, not a Hindu one."
+  }
+ ],
+ "section": "Foundations"
+}

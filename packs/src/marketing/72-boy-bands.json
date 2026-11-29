@@ -1,0 +1,557 @@
+{
+ "id": "marketing-boy-bands",
+ "text": "Name a boy band.",
+ "category": "culture",
+ "flavor": "Matching outfits, a key change, five voices in a row. The deep has its own choir, and it never stops.",
+ "rules": "Any pop vocal group of young men marketed as a boy band, from any country or decade.",
+ "answers": [
+  {
+   "answer": "One Direction",
+   "aliases": [
+    "1D"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Backstreet Boys",
+   "aliases": [
+    "BSB"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "NSYNC",
+   "aliases": [
+    "Insync",
+    "En Sync"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Take That",
+   "tier": 1
+  },
+  {
+   "answer": "Westlife",
+   "tier": 1
+  },
+  {
+   "answer": "BTS",
+   "aliases": [
+    "Bangtan Boys",
+    "Bangtan Sonyeondan"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Jonas Brothers",
+   "aliases": [
+    "Jonas Bros"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Boyzone",
+   "tier": 1
+  },
+  {
+   "answer": "New Kids on the Block",
+   "aliases": [
+    "NKOTB",
+    "New Kids"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Boyz II Men",
+   "aliases": [
+    "Boys II Men"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Five",
+   "aliases": [
+    "5ive"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blue",
+   "tier": 2
+  },
+  {
+   "answer": "Busted",
+   "tier": 2
+  },
+  {
+   "answer": "McFly",
+   "tier": 2
+  },
+  {
+   "answer": "The Wanted",
+   "tier": 2
+  },
+  {
+   "answer": "Hanson",
+   "tier": 2
+  },
+  {
+   "answer": "98 Degrees",
+   "aliases": [
+    "98°"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Jackson 5",
+   "aliases": [
+    "Jackson Five",
+    "The Jacksons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Osmonds",
+   "tier": 2
+  },
+  {
+   "answer": "Bay City Rollers",
+   "tier": 2
+  },
+  {
+   "answer": "Menudo",
+   "tier": 2
+  },
+  {
+   "answer": "New Edition",
+   "tier": 2
+  },
+  {
+   "answer": "East 17",
+   "aliases": [
+    "E17",
+    "East Seventeen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bros",
+   "tier": 2
+  },
+  {
+   "answer": "Big Time Rush",
+   "tier": 2
+  },
+  {
+   "answer": "5 Seconds of Summer",
+   "aliases": [
+    "5SOS",
+    "Five Seconds of Summer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Vamps",
+   "tier": 2
+  },
+  {
+   "answer": "Union J",
+   "tier": 2
+  },
+  {
+   "answer": "JLS",
+   "tier": 2
+  },
+  {
+   "answer": "Human Nature",
+   "tier": 2
+  },
+  {
+   "answer": "Stray Kids",
+   "tier": 2
+  },
+  {
+   "answer": "EXO",
+   "tier": 2
+  },
+  {
+   "answer": "Seventeen",
+   "tier": 2
+  },
+  {
+   "answer": "Big Bang",
+   "tier": 2
+  },
+  {
+   "answer": "Why Don't We",
+   "tier": 2
+  },
+  {
+   "answer": "PrettyMuch",
+   "tier": 2
+  },
+  {
+   "answer": "O-Town",
+   "tier": 2
+  },
+  {
+   "answer": "LFO",
+   "aliases": [
+    "Lyte Funky Ones"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dream Street",
+   "tier": 2
+  },
+  {
+   "answer": "A1",
+   "tier": 2
+  },
+  {
+   "answer": "Another Level",
+   "tier": 2
+  },
+  {
+   "answer": "911",
+   "tier": 2
+  },
+  {
+   "answer": "Let Loose",
+   "tier": 2
+  },
+  {
+   "answer": "CNCO",
+   "tier": 2
+  },
+  {
+   "answer": "Monkees",
+   "tier": 2
+  },
+  {
+   "answer": "NCT",
+   "aliases": [
+    "NCT 127",
+    "NCT Dream",
+    "NCT U"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "TXT",
+   "aliases": [
+    "Tomorrow X Together"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "ENHYPEN",
+   "tier": 3
+  },
+  {
+   "answer": "ATEEZ",
+   "tier": 3
+  },
+  {
+   "answer": "Super Junior",
+   "tier": 3
+  },
+  {
+   "answer": "SHINee",
+   "tier": 3
+  },
+  {
+   "answer": "TVXQ",
+   "aliases": [
+    "DBSK",
+    "Dong Bang Shin Ki",
+    "Tohoshinki"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "2PM",
+   "tier": 3
+  },
+  {
+   "answer": "GOT7",
+   "tier": 3
+  },
+  {
+   "answer": "Monsta X",
+   "tier": 3
+  },
+  {
+   "answer": "Wanna One",
+   "tier": 3
+  },
+  {
+   "answer": "Treasure",
+   "tier": 3
+  },
+  {
+   "answer": "iKON",
+   "tier": 3
+  },
+  {
+   "answer": "Highlight",
+   "aliases": [
+    "Beast"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "H.O.T.",
+   "tier": 3
+  },
+  {
+   "answer": "Shinhwa",
+   "tier": 3
+  },
+  {
+   "answer": "SMAP",
+   "tier": 3
+  },
+  {
+   "answer": "Arashi",
+   "tier": 3
+  },
+  {
+   "answer": "KAT-TUN",
+   "tier": 3
+  },
+  {
+   "answer": "Hey! Say! JUMP",
+   "tier": 3
+  },
+  {
+   "answer": "Snow Man",
+   "tier": 3
+  },
+  {
+   "answer": "F4",
+   "tier": 3
+  },
+  {
+   "answer": "Il Divo",
+   "tier": 3
+  },
+  {
+   "answer": "The Overtones",
+   "tier": 3
+  },
+  {
+   "answer": "Color Me Badd",
+   "tier": 3
+  },
+  {
+   "answer": "Bell Biv DeVoe",
+   "aliases": [
+    "BBD"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Immature",
+   "aliases": [
+    "IMx"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "B2K",
+   "tier": 3
+  },
+  {
+   "answer": "Az Yet",
+   "tier": 3
+  },
+  {
+   "answer": "Dru Hill",
+   "tier": 3
+  },
+  {
+   "answer": "Jodeci",
+   "tier": 3
+  },
+  {
+   "answer": "112",
+   "tier": 3
+  },
+  {
+   "answer": "Damage",
+   "tier": 3
+  },
+  {
+   "answer": "3T",
+   "tier": 3
+  },
+  {
+   "answer": "The Moffatts",
+   "tier": 3
+  },
+  {
+   "answer": "CDB",
+   "tier": 3
+  },
+  {
+   "answer": "Justice Crew",
+   "tier": 3
+  },
+  {
+   "answer": "Jedward",
+   "tier": 3
+  },
+  {
+   "answer": "Northern Line",
+   "tier": 4
+  },
+  {
+   "answer": "Phixx",
+   "tier": 4
+  },
+  {
+   "answer": "V",
+   "tier": 4
+  },
+  {
+   "answer": "Upside Down",
+   "tier": 4
+  },
+  {
+   "answer": "Point Break",
+   "tier": 4
+  },
+  {
+   "answer": "E.Y.C.",
+   "tier": 4
+  },
+  {
+   "answer": "Worlds Apart",
+   "tier": 4
+  },
+  {
+   "answer": "Stereo Kicks",
+   "tier": 4
+  },
+  {
+   "answer": "Rak-Su",
+   "tier": 4
+  },
+  {
+   "answer": "Hometown",
+   "tier": 4
+  },
+  {
+   "answer": "IM5",
+   "tier": 4
+  },
+  {
+   "answer": "Emblem3",
+   "tier": 4
+  },
+  {
+   "answer": "In Real Life",
+   "tier": 4
+  },
+  {
+   "answer": "Bed & Breakfast",
+   "tier": 4
+  },
+  {
+   "answer": "US5",
+   "tier": 4
+  },
+  {
+   "answer": "Natural",
+   "tier": 4
+  },
+  {
+   "answer": "Youngstown",
+   "tier": 4
+  },
+  {
+   "answer": "C-Note",
+   "tier": 4
+  },
+  {
+   "answer": "Plus One",
+   "tier": 4
+  },
+  {
+   "answer": "Ultimate Kaos",
+   "tier": 4
+  },
+  {
+   "answer": "D-Side",
+   "tier": 4
+  },
+  {
+   "answer": "Mytown",
+   "tier": 4
+  },
+  {
+   "answer": "Caught in the Act",
+   "tier": 4
+  },
+  {
+   "answer": "Big Fun",
+   "tier": 4
+  },
+  {
+   "answer": "Brother Beyond",
+   "tier": 4
+  },
+  {
+   "answer": "The Collective",
+   "tier": 4
+  },
+  {
+   "answer": "Sechs Kies",
+   "tier": 5
+  },
+  {
+   "answer": "g.o.d",
+   "tier": 5
+  },
+  {
+   "answer": "Seo Taiji and Boys",
+   "tier": 6,
+   "lore": "A Korean trio whose 1992 debut mixed rap and dance and reshaped Korean pop. The idol groups of the late 1990s followed in its wake."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Boy band",
+   "aliases": [
+    "Band",
+    "Choir",
+    "Barbershop quartet"
+   ],
+   "reason": "Which band? The deep wants a name."
+  },
+  {
+   "answer": "Spice Girls",
+   "aliases": [
+    "Little Mix",
+    "Girls Aloud",
+    "Destiny's Child"
+   ],
+   "reason": "A girl group, not a boy band."
+  },
+  {
+   "answer": "Queen",
+   "aliases": [
+    "Coldplay",
+    "Oasis",
+    "U2",
+    "AC/DC",
+    "INXS"
+   ],
+   "reason": "A rock band that plays its own instruments, not a boy band."
+  }
+ ],
+ "section": "Brands"
+}

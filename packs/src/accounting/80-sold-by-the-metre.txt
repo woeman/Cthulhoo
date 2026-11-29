@@ -1,0 +1,38 @@
+id: accounting-sold-by-the-metre
+text: Name something that is sold by the metre.
+flavor: The deep sells line by the fathom. Plenty of it. Nobody has ever reached the end of the reel.
+rules: Anything commonly cut and sold by the metre (or by length) in a shop.
+section: Starters
+---
+1 Fabric | Material | Cloth | Cotton | Felt | Linen
+1 Rope | Cord | String | Twine
+1 Ribbon | Ribbons | Lace | Trim
+1 Chain | Chains
+1 Wire | Electrical wire | Cable | Electrical cable | Fencing wire
+1 Carpet | Rug | Carpet runner | Vinyl flooring | Lino
+2 Timber | Wood | Pine | Skirting boards | Moulding | Dowel | Planks
+2 Hose | Garden hose | Tubing | Pipe | PVC pipe | Irrigation pipe
+2 Chicken wire | Mesh | Shade cloth | Fly screen | Flyscreen | Insect mesh
+2 Elastic | Velcro | Zippers | Bias binding | Piping
+2 Tape | Duct tape | Masking tape
+2 Fishing line | Line | Braid | Leader
+2 Curtain fabric | Curtains | Tracks | Curtain rod
+2 Paper | Butcher's paper | Wrapping paper | Contact paper | Contact
+2 Bubble wrap | Plastic sheeting | Clear plastic | Tarp
+2 Turf | Instant turf | Grass | Lawn :: Turf is usually sold by the square metre, rolled up like a carpet.
+2 Fencing | Pool fencing | Lattice
+2 Gutter | Guttering | Downpipe | Steel | Steel beams | Rebar
+2 Wallpaper | Bench top | Laminate
+2 Rubber | Rubber matting | Foam | Draught stopper
+2 LED strip lights | Light strips | Fairy lights
+2 Sausages | Snags :: Butchers sell very long coils of sausage, and some barbecues are famous for a "metre of sausage".
+2 Pizza | Metre of pizza | Pizza by the metre :: Some Australian pizzerias sell a "metre of pizza": a long tray-length pizza for a group.
+2 Beer | Metre of beer | Yard glass :: A "metre of beer" is a long wooden paddle of small glasses served in some pubs.
+2 Lollies | Sour straps | Licorice | Rainbow straps
+2 Climbing rope | Paracord | Bungee cord
+2 Hessian | Burlap | Canvas | Vinyl | Leather
+2 Ethernet cable | Speaker wire | Coaxial cable | Optic fibre
+3 Bolt of cloth | Bolt :: Fabric comes on a bolt, a long roll; shops cut off as many metres as you need.
+3 Haberdashery :: Haberdashery is the old name for sewing goods like ribbons, buttons and lace, many sold by length.
+6 Grosgrain | Grosgrain ribbon :: Grosgrain is a ribbon with fine ridges, from the French gros grain, "coarse grain". Shops cut it off the roll by the metre.
+x Metre | Ruler | Tape measure | Length :: That's the measure. Name what is sold by it.

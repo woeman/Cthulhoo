@@ -1,0 +1,658 @@
+{
+ "id": "languages-comic-strips",
+ "text": "Name a newspaper comic strip.",
+ "category": "culture",
+ "flavor": "Four panels and a punchline, every morning, for decades. The deep reads them waterlogged.",
+ "rules": "Any comic strip that ran in newspapers or magazines, or online as a strip, by its title.",
+ "answers": [
+  {
+   "answer": "Peanuts",
+   "aliases": [
+    "Charlie Brown",
+    "Snoopy"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Garfield",
+   "tier": 1
+  },
+  {
+   "answer": "Calvin and Hobbes",
+   "tier": 1
+  },
+  {
+   "answer": "The Far Side",
+   "tier": 1
+  },
+  {
+   "answer": "Ginger Meggs",
+   "tier": 1
+  },
+  {
+   "answer": "Dilbert",
+   "tier": 1
+  },
+  {
+   "answer": "Footrot Flats",
+   "tier": 1
+  },
+  {
+   "answer": "Hagar the Horrible",
+   "aliases": [
+    "Hagar"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Blondie",
+   "tier": 2
+  },
+  {
+   "answer": "Beetle Bailey",
+   "tier": 2
+  },
+  {
+   "answer": "The Phantom",
+   "tier": 2
+  },
+  {
+   "answer": "Popeye",
+   "aliases": [
+    "Thimble Theatre"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dennis the Menace",
+   "tier": 2
+  },
+  {
+   "answer": "Andy Capp",
+   "tier": 2
+  },
+  {
+   "answer": "The Wizard of Id",
+   "tier": 2
+  },
+  {
+   "answer": "B.C.",
+   "tier": 2
+  },
+  {
+   "answer": "Doonesbury",
+   "tier": 2
+  },
+  {
+   "answer": "For Better or For Worse",
+   "aliases": [
+    "For Better or Worse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cathy",
+   "tier": 2
+  },
+  {
+   "answer": "Ziggy",
+   "tier": 2
+  },
+  {
+   "answer": "Marmaduke",
+   "tier": 2
+  },
+  {
+   "answer": "Family Circus",
+   "tier": 2
+  },
+  {
+   "answer": "Hi and Lois",
+   "tier": 2
+  },
+  {
+   "answer": "Mutts",
+   "tier": 2
+  },
+  {
+   "answer": "Pearls Before Swine",
+   "tier": 2
+  },
+  {
+   "answer": "Zits",
+   "tier": 2
+  },
+  {
+   "answer": "Baby Blues",
+   "tier": 2
+  },
+  {
+   "answer": "Get Fuzzy",
+   "tier": 2
+  },
+  {
+   "answer": "Non Sequitur",
+   "tier": 2
+  },
+  {
+   "answer": "Bloom County",
+   "tier": 2
+  },
+  {
+   "answer": "Pogo",
+   "tier": 2
+  },
+  {
+   "answer": "Li'l Abner",
+   "tier": 2
+  },
+  {
+   "answer": "Dick Tracy",
+   "tier": 2
+  },
+  {
+   "answer": "Flash Gordon",
+   "tier": 2
+  },
+  {
+   "answer": "Buck Rogers",
+   "tier": 2
+  },
+  {
+   "answer": "Prince Valiant",
+   "tier": 2
+  },
+  {
+   "answer": "Mandrake the Magician",
+   "aliases": [
+    "Mandrake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tarzan",
+   "tier": 2
+  },
+  {
+   "answer": "Superman",
+   "tier": 2
+  },
+  {
+   "answer": "Spider-Man",
+   "aliases": [
+    "The Amazing Spider-Man"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Little Orphan Annie",
+   "aliases": [
+    "Orphan Annie",
+    "Annie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Krazy Kat",
+   "tier": 2
+  },
+  {
+   "answer": "Little Nemo",
+   "aliases": [
+    "Little Nemo in Slumberland"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Yellow Kid",
+   "aliases": [
+    "Hogan's Alley"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Katzenjammer Kids",
+   "tier": 2
+  },
+  {
+   "answer": "Mutt and Jeff",
+   "tier": 2
+  },
+  {
+   "answer": "Bringing Up Father",
+   "aliases": [
+    "Jiggs and Maggie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gasoline Alley",
+   "tier": 2
+  },
+  {
+   "answer": "Brenda Starr",
+   "aliases": [
+    "Brenda Starr, Reporter"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mary Worth",
+   "tier": 4
+  },
+  {
+   "answer": "Rex Morgan, M.D.",
+   "aliases": [
+    "Rex Morgan"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Judge Parker",
+   "tier": 4
+  },
+  {
+   "answer": "Steve Canyon",
+   "tier": 4
+  },
+  {
+   "answer": "Terry and the Pirates",
+   "tier": 3
+  },
+  {
+   "answer": "Modesty Blaise",
+   "tier": 3
+  },
+  {
+   "answer": "Fred Basset",
+   "tier": 3
+  },
+  {
+   "answer": "The Perishers",
+   "tier": 3
+  },
+  {
+   "answer": "The Potts",
+   "aliases": [
+    "You and Me"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bluey and Curley",
+   "tier": 3
+  },
+  {
+   "answer": "Snake Tales",
+   "tier": 3
+  },
+  {
+   "answer": "Swamp",
+   "tier": 3
+  },
+  {
+   "answer": "Fusco Brothers",
+   "tier": 3
+  },
+  {
+   "answer": "Heathcliff",
+   "tier": 3
+  },
+  {
+   "answer": "Broom-Hilda",
+   "tier": 3
+  },
+  {
+   "answer": "The Born Loser",
+   "tier": 3
+  },
+  {
+   "answer": "Frank and Ernest",
+   "tier": 3
+  },
+  {
+   "answer": "Shoe",
+   "tier": 3
+  },
+  {
+   "answer": "Sally Forth",
+   "tier": 3
+  },
+  {
+   "answer": "Rhymes with Orange",
+   "tier": 3
+  },
+  {
+   "answer": "Over the Hedge",
+   "tier": 3
+  },
+  {
+   "answer": "Sherman's Lagoon",
+   "tier": 3
+  },
+  {
+   "answer": "Frazz",
+   "tier": 4
+  },
+  {
+   "answer": "Dustin",
+   "tier": 4
+  },
+  {
+   "answer": "Luann",
+   "tier": 3
+  },
+  {
+   "answer": "Big Nate",
+   "tier": 3
+  },
+  {
+   "answer": "Foxtrot",
+   "tier": 3
+  },
+  {
+   "answer": "Jump Start",
+   "tier": 3
+  },
+  {
+   "answer": "The Boondocks",
+   "tier": 3
+  },
+  {
+   "answer": "Curtis",
+   "tier": 3
+  },
+  {
+   "answer": "Rose Is Rose",
+   "tier": 3
+  },
+  {
+   "answer": "Arlo and Janis",
+   "tier": 3
+  },
+  {
+   "answer": "Agnes",
+   "tier": 4
+  },
+  {
+   "answer": "Opus",
+   "tier": 3
+  },
+  {
+   "answer": "Outland",
+   "tier": 4
+  },
+  {
+   "answer": "Liō",
+   "tier": 4
+  },
+  {
+   "answer": "Bizarro",
+   "tier": 3
+  },
+  {
+   "answer": "Speed Bump",
+   "tier": 3
+  },
+  {
+   "answer": "Off the Mark",
+   "tier": 3
+  },
+  {
+   "answer": "Herman",
+   "tier": 3
+  },
+  {
+   "answer": "Tank McNamara",
+   "tier": 4
+  },
+  {
+   "answer": "Crankshaft",
+   "tier": 3
+  },
+  {
+   "answer": "Funky Winkerbean",
+   "tier": 3
+  },
+  {
+   "answer": "Apartment 3-G",
+   "tier": 4
+  },
+  {
+   "answer": "Prickly City",
+   "tier": 4
+  },
+  {
+   "answer": "Mother Goose and Grimm",
+   "tier": 3
+  },
+  {
+   "answer": "Wumo",
+   "tier": 3
+  },
+  {
+   "answer": "xkcd",
+   "tier": 3
+  },
+  {
+   "answer": "Penny Arcade",
+   "tier": 3
+  },
+  {
+   "answer": "Questionable Content",
+   "tier": 3
+  },
+  {
+   "answer": "Sarah's Scribbles",
+   "tier": 3
+  },
+  {
+   "answer": "Strange Planet",
+   "tier": 3
+  },
+  {
+   "answer": "Poorly Drawn Lines",
+   "tier": 3
+  },
+  {
+   "answer": "Hark! A Vagrant",
+   "tier": 3
+  },
+  {
+   "answer": "Nancy",
+   "aliases": [
+    "Nancy and Sluggo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Henry",
+   "tier": 3
+  },
+  {
+   "answer": "The Lockhorns",
+   "tier": 3
+  },
+  {
+   "answer": "Grin and Bear It",
+   "tier": 4
+  },
+  {
+   "answer": "They'll Do It Every Time",
+   "tier": 4
+  },
+  {
+   "answer": "Moomin",
+   "aliases": [
+    "Moomins"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Gambols",
+   "tier": 4
+  },
+  {
+   "answer": "Jane",
+   "tier": 4
+  },
+  {
+   "answer": "Garth",
+   "tier": 4
+  },
+  {
+   "answer": "Rupert Bear",
+   "aliases": [
+    "Rupert"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bristow",
+   "tier": 4
+  },
+  {
+   "answer": "Alex",
+   "tier": 4
+  },
+  {
+   "answer": "Love Is...",
+   "tier": 3
+  },
+  {
+   "answer": "Wee Pals",
+   "tier": 4
+  },
+  {
+   "answer": "Momma",
+   "tier": 4
+  },
+  {
+   "answer": "Bobby Sox",
+   "aliases": [
+    "Emmy Lou"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dondi",
+   "tier": 4
+  },
+  {
+   "answer": "Smokey Stover",
+   "tier": 4
+  },
+  {
+   "answer": "Barney Google and Snuffy Smith",
+   "aliases": [
+    "Snuffy Smith",
+    "Barney Google"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alley Oop",
+   "tier": 3
+  },
+  {
+   "answer": "Captain Easy",
+   "aliases": [
+    "Wash Tubbs"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Joe Palooka",
+   "tier": 4
+  },
+  {
+   "answer": "Abbie an' Slats",
+   "tier": 4
+  },
+  {
+   "answer": "Secret Agent X-9",
+   "tier": 4
+  },
+  {
+   "answer": "Rip Kirby",
+   "tier": 4
+  },
+  {
+   "answer": "Johnny Hazard",
+   "tier": 4
+  },
+  {
+   "answer": "Sad Sack",
+   "tier": 4
+  },
+  {
+   "answer": "Gil Thorp",
+   "tier": 4
+  },
+  {
+   "answer": "Bazooka Joe",
+   "tier": 3
+  },
+  {
+   "answer": "Tintin",
+   "aliases": [
+    "The Adventures of Tintin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Asterix",
+   "tier": 3
+  },
+  {
+   "answer": "Archie",
+   "tier": 3
+  },
+  {
+   "answer": "Bash Street Kids",
+   "tier": 3
+  },
+  {
+   "answer": "Minnie the Minx",
+   "tier": 3
+  },
+  {
+   "answer": "Desperate Dan",
+   "tier": 3
+  },
+  {
+   "answer": "Roger the Dodger",
+   "tier": 3
+  },
+  {
+   "answer": "Ally Sloper",
+   "aliases": [
+    "Ally Sloper's Half Holiday"
+   ],
+   "tier": 6,
+   "lore": "A scheming rogue who first appeared in the British magazine Judy in 1867, often called the first recurring comic strip character."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Comic",
+   "aliases": [
+    "Comic strip",
+    "Cartoon",
+    "Comic book",
+    "Manga"
+   ],
+   "reason": "Which strip? The deep wants a title."
+  },
+  {
+   "answer": "The Beano",
+   "aliases": [
+    "The Dandy",
+    "Mad",
+    "MAD Magazine"
+   ],
+   "reason": "A comic magazine. Which strip inside it?"
+  }
+ ],
+ "section": "Word play"
+}

@@ -1,0 +1,1717 @@
+{
+ "id": "chemistry-natural-disaster-types",
+ "text": "Name a type of natural disaster, or a famous one.",
+ "category": "science",
+ "flavor": "The ground shakes, the sky darkens, the water rises. The deep remembers every coast it has reclaimed.",
+ "rules": "Any kind of natural hazard that can cause a disaster, or a specific, well-known natural disaster by name, place or year.",
+ "answers": [
+  {
+   "answer": "Earthquake",
+   "aliases": [
+    "Earthquakes",
+    "Quake",
+    "Tremor",
+    "Seismic event"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tsunami",
+   "aliases": [
+    "Tidal wave",
+    "Tsunamis",
+    "Sunami"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Volcano",
+   "aliases": [
+    "Volcanic eruption",
+    "Eruption",
+    "Volcanoes",
+    "Volcanic"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hurricane",
+   "aliases": [
+    "Hurricanes"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tornado",
+   "aliases": [
+    "Tornadoes",
+    "Twister",
+    "Tornados"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Flood",
+   "aliases": [
+    "Floods",
+    "Flooding",
+    "Flash flood"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bushfire",
+   "aliases": [
+    "Wildfire",
+    "Forest fire",
+    "Grass fire"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cyclone",
+   "aliases": [
+    "Cyclones",
+    "Tropical cyclone"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Drought",
+   "aliases": [
+    "Droughts"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Typhoon",
+   "aliases": [
+    "Typhoons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Landslide",
+   "aliases": [
+    "Landslip",
+    "Rockslide",
+    "Rock fall"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Avalanche",
+   "aliases": [
+    "Snow avalanche"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mudslide",
+   "aliases": [
+    "Mudflow",
+    "Debris flow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blizzard",
+   "aliases": [
+    "Snowstorm"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Heatwave",
+   "aliases": [
+    "Extreme heat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hailstorm",
+   "aliases": [
+    "Hail"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sandstorm",
+   "aliases": [
+    "Dust storm",
+    "Haboob"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thunderstorm",
+   "aliases": [
+    "Supercell",
+    "Lightning",
+    "Lightning strike",
+    "Storm"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Storm surge",
+   "tier": 2
+  },
+  {
+   "answer": "Sinkhole",
+   "tier": 2
+  },
+  {
+   "answer": "Pandemic",
+   "aliases": [
+    "Epidemic",
+    "Plague"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Famine",
+   "tier": 2
+  },
+  {
+   "answer": "Lahar",
+   "tier": 2
+  },
+  {
+   "answer": "Pyroclastic flow",
+   "tier": 2
+  },
+  {
+   "answer": "Ice storm",
+   "tier": 2
+  },
+  {
+   "answer": "Cold snap",
+   "aliases": [
+    "Cold wave",
+    "Big freeze"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Waterspout",
+   "tier": 2
+  },
+  {
+   "answer": "Monsoon",
+   "aliases": [
+    "Monsoon floods"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Meteor strike",
+   "aliases": [
+    "Asteroid impact",
+    "Meteorite",
+    "Asteroid",
+    "Meteor",
+    "Comet impact"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Solar storm",
+   "aliases": [
+    "Geomagnetic storm",
+    "Solar flare"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rogue wave",
+   "tier": 2
+  },
+  {
+   "answer": "Limnic eruption",
+   "tier": 2
+  },
+  {
+   "answer": "Glacial lake outburst flood",
+   "aliases": [
+    "GLOF",
+    "Jökulhlaup"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pompeii",
+   "aliases": [
+    "Vesuvius",
+    "Eruption of Vesuvius",
+    "Mount Vesuvius",
+    "AD 79 eruption"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boxing Day tsunami",
+   "aliases": [
+    "2004 tsunami",
+    "Indian Ocean tsunami",
+    "2004 Indian Ocean earthquake",
+    "Sumatra earthquake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hurricane Katrina",
+   "aliases": [
+    "Katrina"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Black Saturday",
+   "aliases": [
+    "Black Saturday bushfires",
+    "2009 bushfires"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Black Summer",
+   "aliases": [
+    "2019-20 bushfires",
+    "2019 bushfires",
+    "2020 bushfires"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ash Wednesday",
+   "aliases": [
+    "Ash Wednesday bushfires",
+    "Ash Wednesday fires"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cyclone Tracy",
+   "aliases": [
+    "Tracy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Krakatoa",
+   "aliases": [
+    "Krakatau",
+    "1883 Krakatoa eruption"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mount St. Helens",
+   "aliases": [
+    "Mt St Helens"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tōhoku earthquake",
+   "aliases": [
+    "2011 Japan earthquake",
+    "2011 Japan tsunami",
+    "Fukushima",
+    "Great East Japan Earthquake",
+    "Tohoku tsunami"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Christchurch earthquake",
+   "aliases": [
+    "2011 Christchurch earthquake",
+    "Canterbury earthquake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "San Francisco earthquake",
+   "aliases": [
+    "1906 San Francisco earthquake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Newcastle earthquake",
+   "aliases": [
+    "1989 Newcastle earthquake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Haiti earthquake",
+   "aliases": [
+    "2010 Haiti earthquake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lisbon earthquake",
+   "aliases": [
+    "1755 Lisbon earthquake",
+    "Great Lisbon earthquake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brisbane floods",
+   "aliases": [
+    "2011 Brisbane floods",
+    "1974 Brisbane flood",
+    "Queensland floods",
+    "2022 floods"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dust Bowl",
+   "tier": 2
+  },
+  {
+   "answer": "Great Famine",
+   "aliases": [
+    "Irish Famine",
+    "Irish Potato Famine",
+    "Potato famine",
+    "An Gorta Mór"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Black Death",
+   "aliases": [
+    "Bubonic plague"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spanish flu",
+   "aliases": [
+    "1918 flu",
+    "1918 influenza pandemic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "COVID-19",
+   "aliases": [
+    "Covid",
+    "Coronavirus",
+    "Covid pandemic",
+    "COVID-19 pandemic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chicxulub",
+   "aliases": [
+    "Chicxulub impact",
+    "Dinosaur extinction",
+    "Asteroid that killed the dinosaurs",
+    "K-Pg extinction"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tunguska",
+   "aliases": [
+    "Tunguska event"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mount Tambora",
+   "aliases": [
+    "Tambora",
+    "1815 Tambora eruption",
+    "Year Without a Summer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hurricane Andrew",
+   "aliases": [
+    "Andrew"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hurricane Sandy",
+   "aliases": [
+    "Superstorm Sandy",
+    "Sandy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hurricane Harvey",
+   "aliases": [
+    "Harvey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hurricane Maria",
+   "aliases": [
+    "Maria"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hurricane Irma",
+   "aliases": [
+    "Irma"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hurricane Ian",
+   "tier": 3
+  },
+  {
+   "answer": "Hurricane Mitch",
+   "tier": 3
+  },
+  {
+   "answer": "Hurricane Camille",
+   "tier": 3
+  },
+  {
+   "answer": "Hurricane Helene",
+   "aliases": [
+    "Helene"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hurricane Milton",
+   "aliases": [
+    "Milton"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Galveston hurricane",
+   "aliases": [
+    "1900 Galveston hurricane"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Great Hurricane of 1780",
+   "tier": 3
+  },
+  {
+   "answer": "Hurricane Dorian",
+   "aliases": [
+    "Dorian"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hurricane Melissa",
+   "aliases": [
+    "Melissa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cyclone Yasi",
+   "aliases": [
+    "Yasi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cyclone Larry",
+   "aliases": [
+    "Larry"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cyclone Debbie",
+   "aliases": [
+    "Debbie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cyclone Alfred",
+   "aliases": [
+    "Alfred"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cyclone Gabrielle",
+   "aliases": [
+    "Gabrielle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cyclone Nargis",
+   "aliases": [
+    "Nargis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cyclone Idai",
+   "aliases": [
+    "Idai"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cyclone Pam",
+   "tier": 3
+  },
+  {
+   "answer": "Cyclone Winston",
+   "aliases": [
+    "Winston"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bhola cyclone",
+   "aliases": [
+    "1970 Bhola cyclone"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Typhoon Haiyan",
+   "aliases": [
+    "Haiyan",
+    "Yolanda",
+    "Super Typhoon Haiyan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Typhoon Tip",
+   "tier": 3
+  },
+  {
+   "answer": "Typhoon Vera",
+   "aliases": [
+    "Isewan typhoon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kamikaze typhoons",
+   "aliases": [
+    "Divine wind"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Joplin tornado",
+   "aliases": [
+    "2011 Joplin tornado"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tri-State Tornado",
+   "tier": 3
+  },
+  {
+   "answer": "Moore tornado",
+   "aliases": [
+    "2013 Moore tornado"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Super Outbreak",
+   "aliases": [
+    "1974 Super Outbreak",
+    "2011 Super Outbreak"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Daulatpur–Saturia tornado",
+   "tier": 3
+  },
+  {
+   "answer": "Great Kantō earthquake",
+   "aliases": [
+    "1923 Kanto earthquake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kobe earthquake",
+   "aliases": [
+    "Great Hanshin earthquake",
+    "1995 Kobe earthquake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Valdivia earthquake",
+   "aliases": [
+    "Great Chilean earthquake",
+    "1960 Chile earthquake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alaska earthquake",
+   "aliases": [
+    "Good Friday earthquake",
+    "1964 Alaska earthquake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Northridge earthquake",
+   "aliases": [
+    "Northridge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Loma Prieta earthquake",
+   "aliases": [
+    "Loma Prieta"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tangshan earthquake",
+   "aliases": [
+    "1976 Tangshan earthquake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sichuan earthquake",
+   "aliases": [
+    "Wenchuan earthquake",
+    "2008 Sichuan earthquake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shaanxi earthquake",
+   "aliases": [
+    "1556 Shaanxi earthquake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gorkha earthquake",
+   "aliases": [
+    "Nepal earthquake",
+    "2015 Nepal earthquake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kashmir earthquake",
+   "aliases": [
+    "2005 Kashmir earthquake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bam earthquake",
+   "aliases": [
+    "2003 Bam earthquake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Turkey-Syria earthquake",
+   "aliases": [
+    "2023 Turkey earthquake",
+    "Kahramanmaraş earthquake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Izmit earthquake",
+   "aliases": [
+    "1999 Izmit earthquake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Messina earthquake",
+   "aliases": [
+    "1908 Messina earthquake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mexico City earthquake",
+   "aliases": [
+    "1985 Mexico City earthquake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Armenian earthquake",
+   "aliases": [
+    "Spitak earthquake",
+    "1988 Armenian earthquake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gujarat earthquake",
+   "aliases": [
+    "Bhuj earthquake",
+    "2001 Gujarat earthquake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kaikōura earthquake",
+   "aliases": [
+    "2016 Kaikoura earthquake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Napier earthquake",
+   "aliases": [
+    "Hawke's Bay earthquake",
+    "1931 Napier earthquake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Meckering earthquake",
+   "tier": 3
+  },
+  {
+   "answer": "New Madrid earthquakes",
+   "aliases": [
+    "New Madrid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cascadia earthquake",
+   "aliases": [
+    "1700 Cascadia earthquake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Antioch earthquake",
+   "tier": 3
+  },
+  {
+   "answer": "Mount Pelée",
+   "aliases": [
+    "1902 Pelée eruption",
+    "Saint-Pierre"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nevado del Ruiz",
+   "aliases": [
+    "Armero",
+    "Armero tragedy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mount Pinatubo",
+   "aliases": [
+    "Pinatubo",
+    "1991 Pinatubo eruption"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eyjafjallajökull",
+   "aliases": [
+    "2010 Iceland eruption",
+    "Iceland ash cloud"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Laki",
+   "aliases": [
+    "Laki eruption",
+    "Skaftáreldar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hunga Tonga",
+   "aliases": [
+    "Hunga Tonga-Hunga Ha'apai",
+    "2022 Tonga eruption",
+    "Tonga eruption"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Whakaari",
+   "aliases": [
+    "White Island",
+    "White Island eruption"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tarawera",
+   "aliases": [
+    "Mount Tarawera",
+    "Pink and White Terraces"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mount Unzen",
+   "aliases": [
+    "Unzen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nyiragongo",
+   "tier": 3
+  },
+  {
+   "answer": "Kilauea",
+   "tier": 3
+  },
+  {
+   "answer": "Santorini eruption",
+   "aliases": [
+    "Minoan eruption",
+    "Thera eruption"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Toba",
+   "aliases": [
+    "Toba eruption",
+    "Toba catastrophe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yellowstone",
+   "aliases": [
+    "Yellowstone supervolcano"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lake Nyos",
+   "aliases": [
+    "Lake Nyos disaster"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mount Huascarán",
+   "aliases": [
+    "Huascarán",
+    "Yungay",
+    "Ancash earthquake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vargas tragedy",
+   "aliases": [
+    "Vargas mudslides"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thredbo landslide",
+   "aliases": [
+    "Thredbo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Frank Slide",
+   "tier": 3
+  },
+  {
+   "answer": "Lituya Bay megatsunami",
+   "aliases": [
+    "Lituya Bay"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Storegga Slide",
+   "aliases": [
+    "Storegga"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Galtür avalanche",
+   "tier": 3
+  },
+  {
+   "answer": "Wellington avalanche",
+   "aliases": [
+    "1910 Wellington avalanche"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Great Blizzard of 1888",
+   "aliases": [
+    "Blizzard of 1888"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Schoolhouse Blizzard",
+   "aliases": [
+    "Children's Blizzard"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "1931 China floods",
+   "aliases": [
+    "Yangtze flood",
+    "Yellow River flood",
+    "1931 floods"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Johnstown Flood",
+   "aliases": [
+    "Johnstown"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Great Mississippi Flood",
+   "aliases": [
+    "1927 Mississippi flood"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "North Sea flood",
+   "aliases": [
+    "1953 North Sea flood",
+    "Watersnoodramp"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "St. Elizabeth's flood",
+   "aliases": [
+    "St Elizabeth flood"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pakistan floods",
+   "aliases": [
+    "2010 Pakistan floods",
+    "2022 Pakistan floods"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gundagai flood",
+   "aliases": [
+    "1852 Gundagai flood"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lismore floods",
+   "aliases": [
+    "2022 Lismore floods",
+    "Northern Rivers floods"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Toowoomba flood",
+   "aliases": [
+    "Grantham flood",
+    "Lockyer Valley floods"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Valencia floods",
+   "aliases": [
+    "2024 Valencia floods",
+    "DANA"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Black Friday bushfires",
+   "aliases": [
+    "Black Friday",
+    "1939 bushfires"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Black Tuesday",
+   "aliases": [
+    "1967 Tasmanian fires",
+    "Black Tuesday bushfires"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Canberra bushfires",
+   "aliases": [
+    "2003 Canberra bushfires"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Peshtigo Fire",
+   "aliases": [
+    "Peshtigo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Camp Fire",
+   "aliases": [
+    "Paradise fire",
+    "2018 Camp Fire"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Maui wildfires",
+   "aliases": [
+    "Lahaina fire",
+    "2023 Lahaina fire"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Los Angeles wildfires",
+   "aliases": [
+    "2025 LA fires",
+    "Palisades Fire",
+    "Eaton Fire"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fort McMurray wildfire",
+   "aliases": [
+    "Fort McMurray fire"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Black Dragon fire",
+   "tier": 3
+  },
+  {
+   "answer": "Federation Drought",
+   "tier": 3
+  },
+  {
+   "answer": "Millennium Drought",
+   "aliases": [
+    "Big Dry"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "European heatwave",
+   "aliases": [
+    "2003 heatwave",
+    "2003 European heat wave"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chicago heat wave",
+   "aliases": [
+    "1995 Chicago heat wave"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Great Famine of 1315",
+   "aliases": [
+    "Great Famine 1315"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Plague of Justinian",
+   "aliases": [
+    "Justinianic Plague"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Antonine Plague",
+   "tier": 3
+  },
+  {
+   "answer": "Great Plague of London",
+   "aliases": [
+    "Great Plague",
+    "1665 plague"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Smallpox epidemic",
+   "aliases": [
+    "Smallpox"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cholera",
+   "aliases": [
+    "Cholera pandemic"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ebola",
+   "aliases": [
+    "Ebola epidemic",
+    "West African Ebola epidemic"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "HIV/AIDS",
+   "aliases": [
+    "AIDS pandemic",
+    "HIV"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Asian flu",
+   "aliases": [
+    "1957 flu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hong Kong flu",
+   "aliases": [
+    "1968 flu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Swine flu",
+   "aliases": [
+    "H1N1",
+    "2009 flu pandemic"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "SARS",
+   "aliases": [
+    "SARS outbreak"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Locust plague",
+   "aliases": [
+    "Locusts",
+    "Locust swarm"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mouse plague",
+   "aliases": [
+    "Mice plague"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Carrington Event",
+   "aliases": [
+    "1859 solar storm"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chelyabinsk meteor",
+   "aliases": [
+    "Chelyabinsk"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ice age",
+   "tier": 3
+  },
+  {
+   "answer": "Snowball Earth",
+   "tier": 3
+  },
+  {
+   "answer": "Permian extinction",
+   "aliases": [
+    "Great Dying",
+    "Permian-Triassic extinction"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mass extinction",
+   "aliases": [
+    "Extinction event"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "El Niño",
+   "aliases": [
+    "La Niña"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Derecho",
+   "tier": 3
+  },
+  {
+   "answer": "Microburst",
+   "tier": 3
+  },
+  {
+   "answer": "Bomb cyclone",
+   "aliases": [
+    "Explosive cyclogenesis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Polar vortex",
+   "tier": 3
+  },
+  {
+   "answer": "Firestorm",
+   "aliases": [
+    "Fire tornado",
+    "Firenado",
+    "Pyrocumulonimbus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Megadrought",
+   "tier": 3
+  },
+  {
+   "answer": "Megathrust earthquake",
+   "aliases": [
+    "Megaquake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Megatsunami",
+   "tier": 3
+  },
+  {
+   "answer": "Supervolcano",
+   "aliases": [
+    "Supervolcanic eruption"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Seiche",
+   "tier": 3
+  },
+  {
+   "answer": "King tide",
+   "tier": 3
+  },
+  {
+   "answer": "Coastal erosion",
+   "aliases": [
+    "Erosion"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Subsidence",
+   "aliases": [
+    "Land subsidence"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Liquefaction",
+   "aliases": [
+    "Soil liquefaction"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aftershock",
+   "tier": 3
+  },
+  {
+   "answer": "Dzud",
+   "aliases": [
+    "Zud"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Black blizzard",
+   "tier": 3
+  },
+  {
+   "answer": "Whiteout",
+   "tier": 3
+  },
+  {
+   "answer": "Dust devil",
+   "tier": 3
+  },
+  {
+   "answer": "Willy-willy",
+   "tier": 3
+  },
+  {
+   "answer": "Squall",
+   "aliases": [
+    "Squall line"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Flash drought",
+   "tier": 3
+  },
+  {
+   "answer": "Ruapehu lahar",
+   "aliases": [
+    "Tangiwai disaster",
+    "Tangiwai"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mount Lamington eruption",
+   "aliases": [
+    "Mount Lamington"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rabaul eruption",
+   "aliases": [
+    "1994 Rabaul eruption",
+    "1937 Rabaul eruption"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mount Agung eruption",
+   "aliases": [
+    "1963 Agung eruption"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mount Merapi eruption",
+   "aliases": [
+    "Merapi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mount Kelud",
+   "aliases": [
+    "Kelud",
+    "Kelut"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Taal",
+   "aliases": [
+    "Taal Volcano",
+    "Taal eruption"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mount Ontake eruption",
+   "aliases": [
+    "Ontake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Heimaey eruption",
+   "aliases": [
+    "Eldfell"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Montserrat eruption",
+   "aliases": [
+    "Soufrière Hills"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "La Soufrière",
+   "aliases": [
+    "St Vincent eruption"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cumbre Vieja",
+   "aliases": [
+    "La Palma eruption",
+    "2021 La Palma eruption"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mount Mazama",
+   "aliases": [
+    "Crater Lake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "1883 Ischia earthquake",
+   "aliases": [
+    "Casamicciola earthquake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "1693 Sicily earthquake",
+   "aliases": [
+    "Val di Noto earthquake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Basel earthquake",
+   "aliases": [
+    "1356 Basel earthquake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dover Straits earthquake",
+   "aliases": [
+    "1580 Dover Straits earthquake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Port Royal earthquake",
+   "aliases": [
+    "1692 Port Royal earthquake",
+    "Port Royal"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lake Monoun",
+   "tier": 4
+  },
+  {
+   "answer": "Burchardi flood",
+   "tier": 4
+  },
+  {
+   "answer": "Grote Mandrenke",
+   "aliases": [
+    "Saint Marcellus flood"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bristol Channel floods",
+   "aliases": [
+    "1607 Bristol Channel flood"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lynmouth flood",
+   "aliases": [
+    "Lynmouth"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Great Storm of 1703",
+   "aliases": [
+    "Great Storm 1703"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Great Storm of 1987",
+   "aliases": [
+    "Great Storm 1987",
+    "1987 storm"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sydney hailstorm",
+   "aliases": [
+    "1999 Sydney hailstorm"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cyclone Monica",
+   "aliases": [
+    "Monica"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cyclone Vance",
+   "aliases": [
+    "Vance"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cyclone Althea",
+   "aliases": [
+    "Althea"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cyclone Wanda",
+   "tier": 4
+  },
+  {
+   "answer": "Tennant Creek earthquake",
+   "aliases": [
+    "1988 Tennant Creek earthquakes"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kalgoorlie earthquake",
+   "aliases": [
+    "2010 Kalgoorlie earthquake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mansfield earthquake",
+   "aliases": [
+    "2021 Victorian earthquake",
+    "Woods Point earthquake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Katherine flood",
+   "aliases": [
+    "1998 Katherine flood"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Maitland flood",
+   "aliases": [
+    "1955 Hunter Valley flood",
+    "1955 Maitland flood"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cyclone Mahina",
+   "aliases": [
+    "Mahina",
+    "Bathurst Bay cyclone"
+   ],
+   "tier": 6,
+   "lore": "Cyclone Mahina struck Bathurst Bay on Cape York in 1899 with a storm surge said to be among the highest ever recorded. It is remembered as Australia's deadliest cyclone."
+  },
+  {
+   "answer": "Hekla",
+   "tier": 6,
+   "lore": "An Icelandic volcano that medieval Europeans believed was a gateway to the underworld. Its eruption in 1104 buried farms across a whole valley."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Disaster",
+   "aliases": [
+    "Natural disaster",
+    "Catastrophe",
+    "Weather",
+    "Climate change",
+    "Global warming",
+    "Rain",
+    "Wind",
+    "Snow"
+   ],
+   "reason": "Which disaster? The deep wants a kind or a name."
+  },
+  {
+   "answer": "Chernobyl",
+   "aliases": [
+    "Fukushima Daiichi",
+    "Bhopal",
+    "Titanic",
+    "Hindenburg",
+    "Exxon Valdez",
+    "Deepwater Horizon",
+    "Great Fire of London"
+   ],
+   "reason": "A disaster, but not a natural one. People caused it."
+  }
+ ],
+ "section": "Starters"
+}

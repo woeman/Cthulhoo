@@ -1,0 +1,36 @@
+id: finance-newsagent
+text: Name something you can buy at a newsagency.
+flavor: The newsagent in the drowned town still stacks his papers every morning. The headline never changes.
+rules: Anything commonly sold at an Australian newsagent or newsagency.
+section: Money in culture
+---
+1 Newspaper | Newspapers | The paper | Daily paper | Sunday paper
+1 Magazines | Magazine | Mags | Comics | Puzzle books | Crossword books
+1 Lotto | Lottery tickets | Lotto tickets | Powerball | Oz Lotto | Scratchies | Scratch cards | Instant scratchies
+1 Lollies | Chocolate | Chocolates | Snacks | Drinks | Chips | Gum
+1 Cards | Birthday cards | Greeting cards | Christmas cards | Postcards
+1 Stationery | Pens | Pencils | Notebooks | Exercise books | Folders | Paper
+2 Wrapping paper | Gift wrap | Gift bags | Ribbons | Sticky tape
+2 Stamps | Envelopes | Postage
+2 Books | Novels | Colouring books | Activity books | Kids' books
+2 Calendars | Diaries | Planners
+2 Pokemon cards | Trading cards | Footy cards | Stickers | Sticker albums
+2 Phone credit | Recharge cards | Gift cards | Prepaid cards | SIM cards
+2 Maps | Atlas | Road maps | Street directory | Street directories
+2 Printer ink | Ink cartridges | Batteries | USB sticks
+2 Opal card | Myki | Go card | Bus tickets | Transport cards | Top-ups
+2 Toys | Puzzles | Jigsaws | Games | Novelty items
+2 School supplies | School books | Textbooks | Calculators
+2 Party supplies | Balloons | Candles | Party hats
+2 Souvenirs | Tourist souvenirs | Fridge magnets
+2 Photocopying | Printing | Faxing | Passport photos
+2 Form guide | Racing guide | Racing form :: Newsagents sell the "form guide", a booklet of horse-racing details punters study before placing bets.
+2 TV guide | Crossword | Sudoku | Puzzle magazine
+2 Cigarette papers | Lighters | Matches
+2 Bill payments | Pay bills
+2 Craft supplies | Glue | Textas | Paint
+2 Frames | Photo frames | Albums | Scrapbooks
+2 Bottled water | Ice creams | Soft drink | Iced coffee
+3 Tattslotto | Tatts | Golden Casket | Gold Lotto
+6 Melways | Gregory's | UBD | Street directory book :: Melbourne's Melway street directory was first published in 1966; before phone maps nearly every car kept a copy in the glovebox.
+x Newsagent | Newspaper boy | Paperboy :: That's the shop or the person. Name what it sells.

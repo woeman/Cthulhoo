@@ -1,0 +1,38 @@
+id: finance-pay-a-deposit
+text: Name something people often pay a deposit for.
+flavor: The ferryman takes his deposit up front. One coin. You get it back when you return. Nobody has returned.
+rules: Anything people commonly pay a deposit, bond or down payment on before they get it or use it.
+section: Personal finance
+---
+1 House | Home | Buying a house | Home loan | Mortgage | Property
+1 Rent | Rental | Renting a house | Rental bond | Bond | Flat | Apartment
+1 Car | New car | Buying a car | Car loan
+1 Holiday | Trip | Travel | Flights | Cruise | Tour
+1 Hotel | Hotel room | Accommodation | Airbnb | Holiday house
+1 Wedding venue | Wedding | Venue | Function room | Party venue | Reception
+2 Cans | Bottles | Drink containers | Return and Earn | 10 cent refund | Container deposit | Container deposit scheme :: South Australia started paying refunds on drink cans and bottles in 1977, decades before the other states.
+2 Car hire | Rental car | Hire car | Campervan
+2 Furniture | Couch | Lay-by | Laybuy | Layby
+2 School | School camp | Excursion | Enrolment | Uni | Course
+2 Childcare | Daycare | Kindy
+2 Tickets | Concert tickets | Event tickets
+2 Builder | Renovation | Kitchen | Pool | Tradie
+2 Puppy | Kitten | Pet | Breeder
+2 Phone | New phone | Pre-order | Pre-orders | Video game pre-order
+2 Gym | Gym membership | Key card | Locker
+2 Wedding dress | Suit hire | Formal dress | Tux hire
+2 Photographer | DJ | Band | Caterer | Florist | Cake
+2 Boat | Caravan | Motorbike | Bike
+2 Equipment hire | Tool hire | Party hire | Jumping castle | Bouncy castle
+2 Utilities | Electricity connection | Internet | Gas connection | Electricity | Power connection
+2 Bank account | Term deposit | Savings account | Deposit money
+2 Library | Toy library | Library card
+2 Surgery | Dentist | Hospital | Braces | Orthodontist
+2 Tattoo | Tattoo appointment | Hairdresser | Salon appointment
+2 Keys | Key deposit | Swipe card | Remote
+2 Restaurant booking | Big table | Group booking | Christmas party | Restaurant | Restaurants
+2 Shopping trolley | Trolley coin | Trolley | Trolleys
+3 Earnest money :: Earnest money is a deposit showing a buyer is serious; if they back out for no good reason, they can lose it.
+3 Off the plan | Off-the-plan apartment
+6 Deposit on milk bottles | Glass milk bottles | Milk bottles :: Glass milk bottles were washed and refilled; in many places you paid a small deposit and got it back when you returned the empty.
+x Money | Bank | Deposit :: Name what the deposit is for.

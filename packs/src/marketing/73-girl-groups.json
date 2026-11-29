@@ -1,0 +1,554 @@
+{
+ "id": "marketing-girl-groups",
+ "text": "Name a girl group.",
+ "category": "culture",
+ "flavor": "Harmonies, matching moves and a chorus that sticks for days. Sirens sang in groups too.",
+ "rules": "Any pop, R&B or vocal group made up of women, from any country or decade.",
+ "answers": [
+  {
+   "answer": "Spice Girls",
+   "aliases": [
+    "Spice Gurls"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Destiny's Child",
+   "aliases": [
+    "Destiny Child"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Little Mix",
+   "tier": 1
+  },
+  {
+   "answer": "TLC",
+   "tier": 1
+  },
+  {
+   "answer": "The Supremes",
+   "aliases": [
+    "Diana Ross and the Supremes"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Girls Aloud",
+   "tier": 1
+  },
+  {
+   "answer": "Pussycat Dolls",
+   "aliases": [
+    "PCD"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bananarama",
+   "tier": 1
+  },
+  {
+   "answer": "BLACKPINK",
+   "tier": 1
+  },
+  {
+   "answer": "All Saints",
+   "tier": 1
+  },
+  {
+   "answer": "Sugababes",
+   "tier": 2
+  },
+  {
+   "answer": "Fifth Harmony",
+   "aliases": [
+    "5th Harmony",
+    "5H"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Saturdays",
+   "tier": 2
+  },
+  {
+   "answer": "Atomic Kitten",
+   "tier": 2
+  },
+  {
+   "answer": "En Vogue",
+   "tier": 2
+  },
+  {
+   "answer": "Salt-N-Pepa",
+   "aliases": [
+    "Salt and Pepa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bardot",
+   "tier": 2
+  },
+  {
+   "answer": "Scandal'us",
+   "aliases": [
+    "Scandalous"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Veronicas",
+   "tier": 2
+  },
+  {
+   "answer": "Wilson Phillips",
+   "tier": 2
+  },
+  {
+   "answer": "The Bangles",
+   "tier": 2
+  },
+  {
+   "answer": "The Go-Go's",
+   "tier": 2
+  },
+  {
+   "answer": "The Ronettes",
+   "tier": 2
+  },
+  {
+   "answer": "The Shirelles",
+   "tier": 2
+  },
+  {
+   "answer": "Martha and the Vandellas",
+   "aliases": [
+    "Martha Reeves and the Vandellas",
+    "The Vandellas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Andrews Sisters",
+   "tier": 2
+  },
+  {
+   "answer": "The Pointer Sisters",
+   "tier": 2
+  },
+  {
+   "answer": "Sister Sledge",
+   "tier": 2
+  },
+  {
+   "answer": "The Shangri-Las",
+   "tier": 2
+  },
+  {
+   "answer": "B*Witched",
+   "aliases": [
+    "Bewitched"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "TWICE",
+   "tier": 2
+  },
+  {
+   "answer": "Red Velvet",
+   "tier": 2
+  },
+  {
+   "answer": "Girls' Generation",
+   "aliases": [
+    "SNSD"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "NewJeans",
+   "tier": 2
+  },
+  {
+   "answer": "The Chicks",
+   "aliases": [
+    "Dixie Chicks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "HAIM",
+   "tier": 2
+  },
+  {
+   "answer": "t.A.T.u.",
+   "tier": 2
+  },
+  {
+   "answer": "The Weather Girls",
+   "tier": 2
+  },
+  {
+   "answer": "KATSEYE",
+   "tier": 2
+  },
+  {
+   "answer": "Girlfriend",
+   "tier": 3
+  },
+  {
+   "answer": "Young Divas",
+   "tier": 3
+  },
+  {
+   "answer": "Shakaya",
+   "tier": 3
+  },
+  {
+   "answer": "The Chantoozies",
+   "tier": 3
+  },
+  {
+   "answer": "Cheetah",
+   "tier": 3
+  },
+  {
+   "answer": "The Marvelettes",
+   "tier": 3
+  },
+  {
+   "answer": "The Chiffons",
+   "tier": 3
+  },
+  {
+   "answer": "The Crystals",
+   "tier": 3
+  },
+  {
+   "answer": "The Chordettes",
+   "tier": 3
+  },
+  {
+   "answer": "The McGuire Sisters",
+   "tier": 3
+  },
+  {
+   "answer": "The Beverley Sisters",
+   "tier": 3
+  },
+  {
+   "answer": "The Three Degrees",
+   "tier": 3
+  },
+  {
+   "answer": "The Emotions",
+   "tier": 3
+  },
+  {
+   "answer": "The Dixie Cups",
+   "tier": 3
+  },
+  {
+   "answer": "The Angels",
+   "tier": 3
+  },
+  {
+   "answer": "The Chantels",
+   "tier": 3
+  },
+  {
+   "answer": "The Cookies",
+   "tier": 3
+  },
+  {
+   "answer": "The Velvelettes",
+   "tier": 3
+  },
+  {
+   "answer": "The Ikettes",
+   "tier": 3
+  },
+  {
+   "answer": "Labelle",
+   "tier": 3
+  },
+  {
+   "answer": "Exposé",
+   "tier": 3
+  },
+  {
+   "answer": "Eternal",
+   "tier": 3
+  },
+  {
+   "answer": "Shakespears Sister",
+   "aliases": [
+    "Shakespeare's Sister"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mel and Kim",
+   "tier": 3
+  },
+  {
+   "answer": "The Nolans",
+   "tier": 3
+  },
+  {
+   "answer": "Mis-Teeq",
+   "tier": 3
+  },
+  {
+   "answer": "Honeyz",
+   "tier": 3
+  },
+  {
+   "answer": "Cleopatra",
+   "tier": 3
+  },
+  {
+   "answer": "Mutya Keisha Siobhan",
+   "aliases": [
+    "MKS"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stooshe",
+   "tier": 3
+  },
+  {
+   "answer": "Neon Jungle",
+   "tier": 3
+  },
+  {
+   "answer": "The Pipettes",
+   "tier": 3
+  },
+  {
+   "answer": "The Puppini Sisters",
+   "tier": 3
+  },
+  {
+   "answer": "3LW",
+   "tier": 3
+  },
+  {
+   "answer": "Xscape",
+   "tier": 3
+  },
+  {
+   "answer": "SWV",
+   "aliases": [
+    "Sisters With Voices"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Danity Kane",
+   "tier": 3
+  },
+  {
+   "answer": "Girlicious",
+   "tier": 3
+  },
+  {
+   "answer": "Cherish",
+   "tier": 3
+  },
+  {
+   "answer": "Total",
+   "tier": 3
+  },
+  {
+   "answer": "702",
+   "tier": 3
+  },
+  {
+   "answer": "Allure",
+   "tier": 3
+  },
+  {
+   "answer": "Blaque",
+   "tier": 3
+  },
+  {
+   "answer": "Dream",
+   "tier": 3
+  },
+  {
+   "answer": "M2M",
+   "tier": 3
+  },
+  {
+   "answer": "aespa",
+   "tier": 3
+  },
+  {
+   "answer": "ITZY",
+   "tier": 3
+  },
+  {
+   "answer": "Mamamoo",
+   "tier": 3
+  },
+  {
+   "answer": "2NE1",
+   "tier": 3
+  },
+  {
+   "answer": "Wonder Girls",
+   "tier": 3
+  },
+  {
+   "answer": "KARA",
+   "tier": 3
+  },
+  {
+   "answer": "(G)I-DLE",
+   "aliases": [
+    "i-dle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "IVE",
+   "tier": 3
+  },
+  {
+   "answer": "LE SSERAFIM",
+   "tier": 3
+  },
+  {
+   "answer": "Morning Musume",
+   "tier": 3
+  },
+  {
+   "answer": "Perfume",
+   "tier": 3
+  },
+  {
+   "answer": "AKB48",
+   "tier": 3
+  },
+  {
+   "answer": "BABYMETAL",
+   "tier": 3
+  },
+  {
+   "answer": "Puffy AmiYumi",
+   "aliases": [
+    "Puffy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Speed",
+   "tier": 3
+  },
+  {
+   "answer": "Arabesque",
+   "tier": 3
+  },
+  {
+   "answer": "Luv'",
+   "tier": 3
+  },
+  {
+   "answer": "Dolly Dots",
+   "tier": 3
+  },
+  {
+   "answer": "Parade",
+   "tier": 4
+  },
+  {
+   "answer": "Hepburn",
+   "tier": 4
+  },
+  {
+   "answer": "Precious",
+   "tier": 4
+  },
+  {
+   "answer": "Thunderbugs",
+   "tier": 4
+  },
+  {
+   "answer": "Girls Can't Catch",
+   "tier": 4
+  },
+  {
+   "answer": "Belle and the Devotions",
+   "tier": 4
+  },
+  {
+   "answer": "The Bobbettes",
+   "tier": 4
+  },
+  {
+   "answer": "The Toys",
+   "tier": 4
+  },
+  {
+   "answer": "The Jaynetts",
+   "tier": 4
+  },
+  {
+   "answer": "The Paris Sisters",
+   "tier": 4
+  },
+  {
+   "answer": "The Boswell Sisters",
+   "tier": 6,
+   "lore": "A trio of sisters from New Orleans who were stars of 1930s radio. Ella Fitzgerald named Connee Boswell as one of her early influences."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Girl group",
+   "aliases": [
+    "Group",
+    "Band",
+    "Choir"
+   ],
+   "reason": "Which group? The deep wants a name."
+  },
+  {
+   "answer": "S Club 7",
+   "aliases": [
+    "Bucks Fizz",
+    "ABBA",
+    "Fleetwood Mac",
+    "Steps",
+    "Hi-5"
+   ],
+   "reason": "A mixed group of men and women, not a girl group."
+  },
+  {
+   "answer": "Beyoncé",
+   "aliases": [
+    "Rihanna",
+    "Taylor Swift",
+    "Kylie Minogue",
+    "Delta Goodrem"
+   ],
+   "reason": "A solo singer, not a group."
+  },
+  {
+   "answer": "One Direction",
+   "aliases": [
+    "Backstreet Boys",
+    "BTS",
+    "Westlife"
+   ],
+   "reason": "A boy band, not a girl group."
+  }
+ ],
+ "section": "Brands"
+}

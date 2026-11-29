@@ -1,0 +1,691 @@
+{
+ "id": "chemistry-tropical-fruits",
+ "text": "Name a tropical fruit.",
+ "category": "food",
+ "flavor": "Sticky, sweet and heavy with the smell of the wet season. Some fruits stink. The deep stinks worse.",
+ "rules": "Any fruit grown mainly in the tropics or subtropics, by its common name.",
+ "answers": [
+  {
+   "answer": "Mango",
+   "aliases": [
+    "Mangoes",
+    "Mangos",
+    "Bowen mango",
+    "Kensington Pride",
+    "R2E2"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pineapple",
+   "aliases": [
+    "Pineapples",
+    "Pinapple",
+    "Ananas"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Banana",
+   "aliases": [
+    "Bananas",
+    "Lady finger banana",
+    "Cavendish",
+    "Plantain"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Papaya",
+   "aliases": [
+    "Pawpaw",
+    "Papayas",
+    "Red papaya"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Coconut",
+   "aliases": [
+    "Coconuts",
+    "Young coconut"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Passionfruit",
+   "aliases": [
+    "Passionfruits",
+    "Granadilla"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lychee",
+   "aliases": [
+    "Lychees",
+    "Litchi",
+    "Lichee",
+    "Lichi"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dragon fruit",
+   "aliases": [
+    "Pitaya",
+    "Pitahaya",
+    "Red dragon fruit"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Guava",
+   "aliases": [
+    "Guavas",
+    "Pink guava",
+    "Strawberry guava"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Durian",
+   "aliases": [
+    "Durians"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rambutan",
+   "aliases": [
+    "Rambutans"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mangosteen",
+   "aliases": [
+    "Mangosteens"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jackfruit",
+   "aliases": [
+    "Jackfruits"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Starfruit",
+   "aliases": [
+    "Carambola"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Longan",
+   "aliases": [
+    "Longans",
+    "Dragon's eye"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Custard apple",
+   "aliases": [
+    "Sugar apple",
+    "Sweetsop",
+    "Atemoya",
+    "Cherimoya"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Soursop",
+   "aliases": [
+    "Guanabana",
+    "Graviola"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Avocado",
+   "aliases": [
+    "Avocados",
+    "Avo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lime",
+   "aliases": [
+    "Limes",
+    "Finger lime",
+    "Calamansi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tamarind",
+   "tier": 2
+  },
+  {
+   "answer": "Date",
+   "aliases": [
+    "Dates",
+    "Medjool",
+    "Date palm"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Breadfruit",
+   "tier": 2
+  },
+  {
+   "answer": "Feijoa",
+   "aliases": [
+    "Pineapple guava"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sapodilla",
+   "aliases": [
+    "Chiku",
+    "Chikoo",
+    "Naseberry",
+    "Sapote"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Black sapote",
+   "aliases": [
+    "Chocolate pudding fruit",
+    "Chocolate fruit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mamey sapote",
+   "aliases": [
+    "Mamey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ackee",
+   "tier": 2
+  },
+  {
+   "answer": "Jabuticaba",
+   "tier": 2
+  },
+  {
+   "answer": "Acerola",
+   "aliases": [
+    "Barbados cherry"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Açaí",
+   "tier": 2
+  },
+  {
+   "answer": "Cacao",
+   "aliases": [
+    "Cacao fruit",
+    "Cocoa pod"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ice cream bean",
+   "tier": 2
+  },
+  {
+   "answer": "Salak",
+   "aliases": [
+    "Snake fruit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pomelo",
+   "aliases": [
+    "Pummelo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kakadu plum",
+   "tier": 2
+  },
+  {
+   "answer": "Cashew apple",
+   "aliases": [
+    "Cashew fruit",
+    "Cashew"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Langsat",
+   "aliases": [
+    "Lanzones",
+    "Duku"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Santol",
+   "tier": 3
+  },
+  {
+   "answer": "Pulasan",
+   "tier": 3
+  },
+  {
+   "answer": "Marang",
+   "tier": 3
+  },
+  {
+   "answer": "Cempedak",
+   "aliases": [
+    "Chempedak"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bilimbi",
+   "aliases": [
+    "Belimbing wuluh"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jambu",
+   "aliases": [
+    "Wax apple",
+    "Rose apple",
+    "Java apple",
+    "Water apple"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Malay apple",
+   "tier": 3
+  },
+  {
+   "answer": "Mamoncillo",
+   "aliases": [
+    "Spanish lime",
+    "Quenepa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lucuma",
+   "tier": 3
+  },
+  {
+   "answer": "Canistel",
+   "aliases": [
+    "Egg fruit"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Abiu",
+   "tier": 3
+  },
+  {
+   "answer": "Star apple",
+   "aliases": [
+    "Caimito"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Miracle fruit",
+   "aliases": [
+    "Miracle berry"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Noni",
+   "tier": 3
+  },
+  {
+   "answer": "Monstera deliciosa fruit",
+   "aliases": [
+    "Fruit salad fruit",
+    "Monstera fruit"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grumichama",
+   "tier": 3
+  },
+  {
+   "answer": "Pitanga",
+   "aliases": [
+    "Surinam cherry"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cupuaçu",
+   "tier": 3
+  },
+  {
+   "answer": "Camu camu",
+   "tier": 3
+  },
+  {
+   "answer": "Bacuri",
+   "tier": 3
+  },
+  {
+   "answer": "Buriti",
+   "tier": 3
+  },
+  {
+   "answer": "Peach palm",
+   "aliases": [
+    "Pejibaye"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rollinia",
+   "aliases": [
+    "Biribá"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ilama",
+   "tier": 3
+  },
+  {
+   "answer": "Pond apple",
+   "tier": 3
+  },
+  {
+   "answer": "Bael",
+   "aliases": [
+    "Wood apple"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kokum",
+   "tier": 3
+  },
+  {
+   "answer": "Amla",
+   "aliases": [
+    "Indian gooseberry"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jamun",
+   "aliases": [
+    "Java plum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Karonda",
+   "tier": 3
+  },
+  {
+   "answer": "Phalsa",
+   "tier": 3
+  },
+  {
+   "answer": "Mangaba",
+   "tier": 3
+  },
+  {
+   "answer": "Pequi",
+   "tier": 4
+  },
+  {
+   "answer": "Baobab fruit",
+   "aliases": [
+    "Baobab"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Marula",
+   "tier": 4
+  },
+  {
+   "answer": "Horned melon",
+   "aliases": [
+    "Kiwano"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lulo",
+   "aliases": [
+    "Naranjilla"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Giant granadilla",
+   "tier": 4
+  },
+  {
+   "answer": "Banana passionfruit",
+   "tier": 4
+  },
+  {
+   "answer": "Wampee",
+   "aliases": [
+    "Wampi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Carissa",
+   "aliases": [
+    "Natal plum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Safou",
+   "tier": 4
+  },
+  {
+   "answer": "Cocona",
+   "tier": 4
+  },
+  {
+   "answer": "Gac",
+   "tier": 4
+  },
+  {
+   "answer": "Mabolo",
+   "aliases": [
+    "Velvet apple"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sugar palm fruit",
+   "aliases": [
+    "Toddy palm",
+    "Palmyra palm",
+    "Nipa"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Coco plum",
+   "tier": 4
+  },
+  {
+   "answer": "Sea grape",
+   "tier": 4
+  },
+  {
+   "answer": "Yellow mombin",
+   "aliases": [
+    "Hog plum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ambarella",
+   "aliases": [
+    "June plum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Otaheite apple",
+   "tier": 4
+  },
+  {
+   "answer": "Red banana",
+   "tier": 4
+  },
+  {
+   "answer": "Blue Java banana",
+   "aliases": [
+    "Ice cream banana"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kiwifruit",
+   "tier": 2,
+   "aliases": [
+    "Kiwi"
+   ],
+   "lenient": [
+    {
+     "line": "Warm-climate fruit, if not strictly tropical. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Watermelon",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Warm-climate fruit, if not strictly tropical. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Rockmelon",
+   "tier": 2,
+   "aliases": [
+    "Cantaloupe",
+    "Melon",
+    "Honeydew"
+   ],
+   "lenient": [
+    {
+     "line": "Warm-climate fruit, if not strictly tropical. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Fig",
+   "tier": 2,
+   "aliases": [
+    "Figs"
+   ],
+   "lenient": [
+    {
+     "line": "Warm-climate fruit, if not strictly tropical. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Pomegranate",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Warm-climate fruit, if not strictly tropical. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Persimmon",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Warm-climate fruit, if not strictly tropical. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Loquat",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Warm-climate fruit, if not strictly tropical. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Tamarillo",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Warm-climate fruit, if not strictly tropical. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Keppel fruit",
+   "aliases": [
+    "Kepel"
+   ],
+   "tier": 6,
+   "lore": "A Javanese fruit once kept for royalty. Legend says eating it made the princesses of the palace smell of violets."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Fruit",
+   "aliases": [
+    "Tropical fruit",
+    "Fruits"
+   ],
+   "reason": "Which tropical fruit? The deep wants a name."
+  },
+  {
+   "answer": "Apple",
+   "aliases": [
+    "Pear",
+    "Cherry",
+    "Strawberry",
+    "Peach",
+    "Plum",
+    "Apricot",
+    "Grape",
+    "Blueberry"
+   ],
+   "reason": "A cool-climate fruit, not a tropical one. Which tropical fruit?"
+  }
+ ],
+ "section": "Starters"
+}

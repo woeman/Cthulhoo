@@ -1,0 +1,639 @@
+{
+ "id": "history-war-films",
+ "text": "Name a war film.",
+ "category": "culture",
+ "flavor": "Trenches, beaches and the long wait for orders. Many of these stories end at sea, and the sea remembers.",
+ "rules": "Any feature film set during a real war and centred on it, from any country or decade, by its title.",
+ "answers": [
+  {
+   "answer": "Saving Private Ryan",
+   "tier": 1
+  },
+  {
+   "answer": "Gallipoli",
+   "tier": 1
+  },
+  {
+   "answer": "Dunkirk",
+   "tier": 1
+  },
+  {
+   "answer": "1917",
+   "tier": 1
+  },
+  {
+   "answer": "Hacksaw Ridge",
+   "tier": 1
+  },
+  {
+   "answer": "Apocalypse Now",
+   "tier": 1
+  },
+  {
+   "answer": "Platoon",
+   "tier": 1
+  },
+  {
+   "answer": "Full Metal Jacket",
+   "tier": 1
+  },
+  {
+   "answer": "Pearl Harbor",
+   "tier": 1
+  },
+  {
+   "answer": "Schindler's List",
+   "tier": 1
+  },
+  {
+   "answer": "The Great Escape",
+   "tier": 2
+  },
+  {
+   "answer": "The Bridge on the River Kwai",
+   "tier": 2
+  },
+  {
+   "answer": "Black Hawk Down",
+   "tier": 2
+  },
+  {
+   "answer": "Fury",
+   "tier": 2
+  },
+  {
+   "answer": "Inglourious Basterds",
+   "aliases": [
+    "Inglorious Basterds"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Letters from Iwo Jima",
+   "tier": 2
+  },
+  {
+   "answer": "Flags of Our Fathers",
+   "tier": 2
+  },
+  {
+   "answer": "The Thin Red Line",
+   "tier": 2
+  },
+  {
+   "answer": "Enemy at the Gates",
+   "tier": 2
+  },
+  {
+   "answer": "Das Boot",
+   "tier": 2
+  },
+  {
+   "answer": "All Quiet on the Western Front",
+   "tier": 2
+  },
+  {
+   "answer": "Paths of Glory",
+   "tier": 2
+  },
+  {
+   "answer": "The Deer Hunter",
+   "tier": 2
+  },
+  {
+   "answer": "Good Morning, Vietnam",
+   "tier": 2
+  },
+  {
+   "answer": "Born on the Fourth of July",
+   "tier": 2
+  },
+  {
+   "answer": "We Were Soldiers",
+   "tier": 2
+  },
+  {
+   "answer": "The Hurt Locker",
+   "tier": 2
+  },
+  {
+   "answer": "American Sniper",
+   "tier": 2
+  },
+  {
+   "answer": "Zero Dark Thirty",
+   "tier": 2
+  },
+  {
+   "answer": "Lone Survivor",
+   "tier": 2
+  },
+  {
+   "answer": "Jarhead",
+   "tier": 2
+  },
+  {
+   "answer": "Braveheart",
+   "tier": 2
+  },
+  {
+   "answer": "Glory",
+   "tier": 2
+  },
+  {
+   "answer": "The Longest Day",
+   "tier": 2
+  },
+  {
+   "answer": "A Bridge Too Far",
+   "tier": 2
+  },
+  {
+   "answer": "Where Eagles Dare",
+   "tier": 2
+  },
+  {
+   "answer": "The Dirty Dozen",
+   "tier": 2
+  },
+  {
+   "answer": "Kelly's Heroes",
+   "tier": 2
+  },
+  {
+   "answer": "Patton",
+   "tier": 2
+  },
+  {
+   "answer": "Midway",
+   "tier": 2
+  },
+  {
+   "answer": "Tora! Tora! Tora!",
+   "tier": 2
+  },
+  {
+   "answer": "The Dam Busters",
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Britain",
+   "tier": 2
+  },
+  {
+   "answer": "Breaker Morant",
+   "tier": 2
+  },
+  {
+   "answer": "The Lighthorsemen",
+   "tier": 2
+  },
+  {
+   "answer": "Danger Close",
+   "tier": 2
+  },
+  {
+   "answer": "Kokoda",
+   "tier": 2
+  },
+  {
+   "answer": "Beneath Hill 60",
+   "tier": 2
+  },
+  {
+   "answer": "The Water Diviner",
+   "tier": 3
+  },
+  {
+   "answer": "War Horse",
+   "tier": 3
+  },
+  {
+   "answer": "Atonement",
+   "tier": 3
+  },
+  {
+   "answer": "Darkest Hour",
+   "tier": 3
+  },
+  {
+   "answer": "The Imitation Game",
+   "tier": 3
+  },
+  {
+   "answer": "The Pianist",
+   "tier": 3
+  },
+  {
+   "answer": "Life Is Beautiful",
+   "tier": 3
+  },
+  {
+   "answer": "The Boy in the Striped Pyjamas",
+   "aliases": [
+    "The Boy in the Striped Pajamas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jojo Rabbit",
+   "tier": 3
+  },
+  {
+   "answer": "Empire of the Sun",
+   "tier": 3
+  },
+  {
+   "answer": "Grave of the Fireflies",
+   "tier": 3
+  },
+  {
+   "answer": "Stalingrad",
+   "tier": 3
+  },
+  {
+   "answer": "Come and See",
+   "tier": 3
+  },
+  {
+   "answer": "Downfall",
+   "tier": 3
+  },
+  {
+   "answer": "The Battle of Algiers",
+   "tier": 3
+  },
+  {
+   "answer": "The Guns of Navarone",
+   "tier": 3
+  },
+  {
+   "answer": "Ice Cold in Alex",
+   "tier": 4
+  },
+  {
+   "answer": "The Cruel Sea",
+   "tier": 3
+  },
+  {
+   "answer": "In Which We Serve",
+   "tier": 4
+  },
+  {
+   "answer": "Sink the Bismarck!",
+   "tier": 3
+  },
+  {
+   "answer": "The Colditz Story",
+   "tier": 4
+  },
+  {
+   "answer": "A Matter of Life and Death",
+   "tier": 3
+  },
+  {
+   "answer": "Mrs. Miniver",
+   "tier": 4
+  },
+  {
+   "answer": "Sergeant York",
+   "tier": 3
+  },
+  {
+   "answer": "The Best Years of Our Lives",
+   "tier": 3
+  },
+  {
+   "answer": "From Here to Eternity",
+   "tier": 3
+  },
+  {
+   "answer": "Stalag 17",
+   "tier": 3
+  },
+  {
+   "answer": "The Bridges at Toko-Ri",
+   "tier": 4
+  },
+  {
+   "answer": "Run Silent, Run Deep",
+   "tier": 4
+  },
+  {
+   "answer": "Operation Petticoat",
+   "tier": 4
+  },
+  {
+   "answer": "The Sand Pebbles",
+   "tier": 4
+  },
+  {
+   "answer": "M*A*S*H",
+   "tier": 3
+  },
+  {
+   "answer": "Catch-22",
+   "tier": 3
+  },
+  {
+   "answer": "Hamburger Hill",
+   "tier": 3
+  },
+  {
+   "answer": "Casualties of War",
+   "tier": 3
+  },
+  {
+   "answer": "Rescue Dawn",
+   "tier": 3
+  },
+  {
+   "answer": "Coming Home",
+   "tier": 3
+  },
+  {
+   "answer": "The Killing Fields",
+   "tier": 3
+  },
+  {
+   "answer": "Three Kings",
+   "tier": 3
+  },
+  {
+   "answer": "Courage Under Fire",
+   "tier": 3
+  },
+  {
+   "answer": "Tears of the Sun",
+   "tier": 3
+  },
+  {
+   "answer": "Hotel Rwanda",
+   "tier": 3
+  },
+  {
+   "answer": "Beasts of No Nation",
+   "tier": 3
+  },
+  {
+   "answer": "Restrepo",
+   "tier": 3
+  },
+  {
+   "answer": "The Outpost",
+   "tier": 3
+  },
+  {
+   "answer": "Greyhound",
+   "tier": 3
+  },
+  {
+   "answer": "U-571",
+   "tier": 3
+  },
+  {
+   "answer": "K-19: The Widowmaker",
+   "aliases": [
+    "K-19"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Valkyrie",
+   "tier": 3
+  },
+  {
+   "answer": "Defiance",
+   "tier": 3
+  },
+  {
+   "answer": "Charlotte Gray",
+   "tier": 3
+  },
+  {
+   "answer": "Captain Corelli's Mandolin",
+   "tier": 3
+  },
+  {
+   "answer": "The English Patient",
+   "tier": 3
+  },
+  {
+   "answer": "Hope and Glory",
+   "tier": 3
+  },
+  {
+   "answer": "The Wind That Shakes the Barley",
+   "tier": 3
+  },
+  {
+   "answer": "Michael Collins",
+   "tier": 3
+  },
+  {
+   "answer": "Waterloo",
+   "tier": 3
+  },
+  {
+   "answer": "Zulu",
+   "tier": 3
+  },
+  {
+   "answer": "Lawrence of Arabia",
+   "tier": 3
+  },
+  {
+   "answer": "The Charge of the Light Brigade",
+   "tier": 3
+  },
+  {
+   "answer": "Master and Commander: The Far Side of the World",
+   "aliases": [
+    "Master and Commander"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Patriot",
+   "tier": 3
+  },
+  {
+   "answer": "Gettysburg",
+   "tier": 3
+  },
+  {
+   "answer": "Cold Mountain",
+   "tier": 3
+  },
+  {
+   "answer": "Lincoln",
+   "tier": 3
+  },
+  {
+   "answer": "The Last Samurai",
+   "tier": 3
+  },
+  {
+   "answer": "Kingdom of Heaven",
+   "tier": 3
+  },
+  {
+   "answer": "Napoleon",
+   "tier": 3
+  },
+  {
+   "answer": "Joyeux Noël",
+   "tier": 3
+  },
+  {
+   "answer": "They Shall Not Grow Old",
+   "tier": 3
+  },
+  {
+   "answer": "Journey's End",
+   "tier": 3
+  },
+  {
+   "answer": "Testament of Youth",
+   "tier": 3
+  },
+  {
+   "answer": "Passchendaele",
+   "tier": 4
+  },
+  {
+   "answer": "Wings",
+   "tier": 4
+  },
+  {
+   "answer": "Sergeant Stubby",
+   "tier": 4
+  },
+  {
+   "answer": "The Railway Man",
+   "tier": 3
+  },
+  {
+   "answer": "Unbroken",
+   "tier": 3
+  },
+  {
+   "answer": "Paradise Road",
+   "tier": 3
+  },
+  {
+   "answer": "Blood Oath",
+   "tier": 4
+  },
+  {
+   "answer": "The Odd Angry Shot",
+   "tier": 4
+  },
+  {
+   "answer": "Attack Force Z",
+   "tier": 4
+  },
+  {
+   "answer": "Forty Thousand Horsemen",
+   "tier": 3
+  },
+  {
+   "answer": "The Rats of Tobruk",
+   "tier": 4
+  },
+  {
+   "answer": "Battle of the Coral Sea",
+   "tier": 4
+  },
+  {
+   "answer": "Oppenheimer",
+   "tier": 3
+  },
+  {
+   "answer": "Warfare",
+   "tier": 3
+  },
+  {
+   "answer": "The Zone of Interest",
+   "tier": 3
+  },
+  {
+   "answer": "Operation Mincemeat",
+   "tier": 3
+  },
+  {
+   "answer": "The Ministry of Ungentlemanly Warfare",
+   "tier": 3
+  },
+  {
+   "answer": "Memphis Belle",
+   "tier": 3
+  },
+  {
+   "answer": "Twelve O'Clock High",
+   "tier": 4
+  },
+  {
+   "answer": "The Cranes Are Flying",
+   "tier": 4
+  },
+  {
+   "answer": "Ballad of a Soldier",
+   "tier": 4
+  },
+  {
+   "answer": "Ivan's Childhood",
+   "tier": 4
+  },
+  {
+   "answer": "The Tin Drum",
+   "tier": 4
+  },
+  {
+   "answer": "Merry Christmas, Mr. Lawrence",
+   "tier": 3
+  },
+  {
+   "answer": "Brotherhood",
+   "aliases": [
+    "Tae Guk Gi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Admiral: Roaring Currents",
+   "aliases": [
+    "Roaring Currents"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Big Parade",
+   "tier": 6,
+   "lore": "King Vidor's 1925 silent film about an American soldier in France in the First World War. It was one of the biggest earners of the silent era."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "War film",
+   "aliases": [
+    "War movie",
+    "War",
+    "Battle",
+    "Army"
+   ],
+   "reason": "Which film? The deep wants a title."
+  },
+  {
+   "answer": "Star Wars",
+   "aliases": [
+    "Top Gun",
+    "Independence Day",
+    "War of the Worlds",
+    "The Hunger Games"
+   ],
+   "reason": "A battle, but not a real war."
+  }
+ ],
+ "section": "World"
+}

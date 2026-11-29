@@ -1,0 +1,37 @@
+id: economics-summer-business
+text: Name a business that gets busier in summer.
+flavor: Summer never reaches the deep. But the beaches fill, the boats go out, and some come down to visit.
+rules: Any business, shop or service that sells more or gets busier during the summer months.
+section: Business
+---
+1 Ice cream shop | Ice cream | Gelato shop | Gelato | Ice cream van | Mr Whippy
+1 Beach shops | Surf shop | Swimwear shop | Swimwear | Boardies
+1 Pools | Swimming pool | Public pool | Aquatic centre | Pool shop | Pool cleaning
+1 Hotels | Motels | Caravan parks | Holiday rentals | Airbnb | Camping grounds | Resorts
+1 Airlines | Travel agents | Tourism | Tour operators | Travel
+1 Air conditioning | Aircon | Air conditioner installers | Fans | Electrical shops :: Willis Carrier built the first modern air conditioner in 1902, for a printing plant where damp air wrinkled the paper.
+2 Bottle shops | Bottle-o | Pubs | Bars | Beer gardens | Breweries
+2 Water parks | Theme parks | Wet'n'Wild | Adventure parks
+2 Fish and chips | Takeaway shops | Kiosks | Cafes | Beach kiosks
+2 Sunscreen | Chemists | Pharmacies | Hats
+2 Lifeguards | Surf schools | Surf lessons | Swimming lessons | Learn to swim
+2 Boat hire | Jet ski hire | Kayak hire | Paddleboard hire | Bike hire
+2 Ice | Bags of ice | Servos | Petrol stations
+2 Soft drink | Drinks | Water | Iced coffee | Slushies | Slurpees | Smoothies
+2 Bakeries | Christmas shops | Toy shops | Shopping centres | Boxing Day sales
+2 Barbecues | BBQ shops | Butchers | Seafood shops | Prawns | BBQ | Barbecue
+2 Fruit shops | Mangoes | Cherries | Watermelon | Stone fruit
+2 Lawn mowing | Gardeners | Landscapers | Garden centres | Nurseries
+2 Pest control | Fly spray | Mosquito repellent | Snake catchers
+2 Electricity companies | Power companies | Electricity | Energy companies
+2 Cricket | Cricket clubs | Tennis | Sports stores | Australian Open
+2 Outdoor cinemas | Festivals | Music festivals | Concerts | Moonlight cinema
+2 Car washes | Car hire | Caravan hire | Campervan hire | Car wash
+2 Fishing shops | Bait and tackle | Fishing charters | Fishing | Fishing tackle
+2 Firefighters | Rural fire service | Bushfire services
+2 Emergency departments | Hospitals | Doctors
+2 Beach hire | Umbrella hire | Deck chair hire
+2 Removalists | Real estate agents
+3 Christmas tree farms | Christmas tree sellers
+6 Ice works | Ice factory | Ice delivery | Iceman :: Before fridges, ice works made block ice and icemen delivered it to homes for the icebox. Summer was their busiest time.
+x Summer | Beach | Sun | Holidays :: Name a business.

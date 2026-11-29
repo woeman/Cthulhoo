@@ -1,0 +1,43 @@
+id: accounting-night-shift
+text: Name a job where people often work at night.
+flavor: The lighthouse keeper works nights. So does something else on the rocks below, though it isn't paid.
+rules: Any job where night shifts or overnight work are common.
+section: Starters
+---
+1 Nurse | Nurses | Doctor | Doctors | Hospital worker | Midwife
+1 Police officer | Police | Cop | Cops
+1 Security guard | Security | Night watchman | Bouncer | Crowd controller
+1 Baker | Bakers | Bakery worker
+1 Truck driver | Truckie | Delivery driver | Courier
+1 Taxi driver | Uber driver | Rideshare driver | Bus driver | Train driver
+2 Paramedic | Ambulance officer | Firefighter | Firie | Emergency services
+2 Bartender | Bar staff | Barman | Barmaid | Pub worker | Nightclub worker | DJ | Nightclub | Nightclub staff | Club worker
+2 Pilot | Flight attendant | Cabin crew | Air traffic controller
+2 Cleaner | Office cleaner | Janitor | Street sweeper | Garbage collector | Garbo
+2 Shelf stacker | Night filler | Supermarket night fill | Stock replenishment
+2 Factory worker | Shift worker | Mine worker | Miner | FIFO worker
+2 Petrol station attendant | Servo worker | Convenience store worker | 7-Eleven worker
+2 Hotel receptionist | Night manager | Night porter | Concierge | Receptionist
+2 Radio presenter | Radio host | News reader | Journalist
+2 Call centre worker | Customer support | Help desk | Call centre
+2 Chef | Cook | Kitchen hand | Waiter | Waitress
+2 Musician | Performer | Comedian | Actor | Stage crew
+2 Astronomer | Observatory worker | Stargazer
+2 Prison officer | Corrections officer | Guard | Prison guard | Jail guard
+2 Fisherman | Fisher | Prawn trawler | Fishing boat crew
+2 Dairy farmer | Farmer | Milking
+2 Newspaper printer | Printer | Paper delivery
+2 Road worker | Roadworks crew | Railway worker | Track worker
+2 Soldier | Sailor | Navy | Army
+2 Carer | Aged care worker | Disability support worker | Nanny
+2 Lifeline counsellor | Crisis counsellor | Helpline worker
+2 Vet | Emergency vet
+2 Pharmacist | 24-hour chemist
+2 Ship's crew | Port worker | Wharfie | Dock worker
+2 IT support | Systems administrator | Programmer
+2 Lighthouse keeper
+3 Night auditor :: Hotels employ a night auditor to balance the day's takings and check the books while guests sleep.
+3 Postal sorter | Mail sorter | Mail centre worker
+3 Lamplighter :: Lamplighters lit gas street lamps each evening with a long pole and put them out again at dawn.
+6 Knocker-up | Knocker upper :: Before alarm clocks were common, a knocker-up in industrial Britain was paid to tap on workers' windows with a long stick to wake them.
+x Sleeping | Night | Nightmares | Owl :: Name a job.

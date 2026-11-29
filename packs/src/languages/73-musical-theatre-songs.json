@@ -1,0 +1,805 @@
+{
+ "id": "languages-musical-theatre-songs",
+ "text": "Name a song from a stage musical.",
+ "category": "culture",
+ "flavor": "The orchestra swells, the spotlight finds you, and the whole theatre holds its breath. Sing out, down there.",
+ "rules": "Any song written for or famously sung in a stage musical, by its title. Songs from film versions of stage shows count.",
+ "answers": [
+  {
+   "answer": "Memory",
+   "tier": 1
+  },
+  {
+   "answer": "Defying Gravity",
+   "tier": 1
+  },
+  {
+   "answer": "I Dreamed a Dream",
+   "tier": 1
+  },
+  {
+   "answer": "Don't Cry for Me Argentina",
+   "tier": 1
+  },
+  {
+   "answer": "The Phantom of the Opera",
+   "tier": 1
+  },
+  {
+   "answer": "Do-Re-Mi",
+   "aliases": [
+    "Doe a Deer"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "My Favorite Things",
+   "aliases": [
+    "My Favourite Things"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tomorrow",
+   "tier": 1
+  },
+  {
+   "answer": "Summer Nights",
+   "tier": 1
+  },
+  {
+   "answer": "You're the One That I Want",
+   "tier": 1
+  },
+  {
+   "answer": "Music of the Night",
+   "tier": 2
+  },
+  {
+   "answer": "All I Ask of You",
+   "tier": 2
+  },
+  {
+   "answer": "One Day More",
+   "tier": 2
+  },
+  {
+   "answer": "On My Own",
+   "tier": 2
+  },
+  {
+   "answer": "Bring Him Home",
+   "tier": 2
+  },
+  {
+   "answer": "Do You Hear the People Sing?",
+   "tier": 2
+  },
+  {
+   "answer": "Master of the House",
+   "tier": 2
+  },
+  {
+   "answer": "Castle on a Cloud",
+   "tier": 2
+  },
+  {
+   "answer": "Popular",
+   "tier": 2
+  },
+  {
+   "answer": "For Good",
+   "tier": 2
+  },
+  {
+   "answer": "The Wizard and I",
+   "tier": 2
+  },
+  {
+   "answer": "Circle of Life",
+   "tier": 2
+  },
+  {
+   "answer": "Can You Feel the Love Tonight",
+   "tier": 2
+  },
+  {
+   "answer": "Hakuna Matata",
+   "tier": 2
+  },
+  {
+   "answer": "Greased Lightnin'",
+   "aliases": [
+    "Greased Lightning"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hopelessly Devoted to You",
+   "tier": 2
+  },
+  {
+   "answer": "Grease",
+   "tier": 2
+  },
+  {
+   "answer": "Edelweiss",
+   "tier": 2
+  },
+  {
+   "answer": "Climb Ev'ry Mountain",
+   "aliases": [
+    "Climb Every Mountain"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Sound of Music",
+   "tier": 2
+  },
+  {
+   "answer": "So Long, Farewell",
+   "tier": 2
+  },
+  {
+   "answer": "Maria",
+   "tier": 2
+  },
+  {
+   "answer": "Tonight",
+   "tier": 2
+  },
+  {
+   "answer": "America",
+   "tier": 2
+  },
+  {
+   "answer": "I Feel Pretty",
+   "tier": 2
+  },
+  {
+   "answer": "Somewhere",
+   "tier": 2
+  },
+  {
+   "answer": "Cabaret",
+   "tier": 2
+  },
+  {
+   "answer": "Oklahoma!",
+   "tier": 2
+  },
+  {
+   "answer": "Oh, What a Beautiful Mornin'",
+   "aliases": [
+    "Oh What a Beautiful Morning"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Seasons of Love",
+   "tier": 2
+  },
+  {
+   "answer": "The Time Warp",
+   "tier": 2
+  },
+  {
+   "answer": "Any Dream Will Do",
+   "tier": 2
+  },
+  {
+   "answer": "Jesus Christ Superstar",
+   "aliases": [
+    "Superstar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "I Don't Know How to Love Him",
+   "tier": 2
+  },
+  {
+   "answer": "It's a Hard Knock Life",
+   "aliases": [
+    "Hard Knock Life"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "My Shot",
+   "tier": 2
+  },
+  {
+   "answer": "The Room Where It Happens",
+   "tier": 2
+  },
+  {
+   "answer": "Waving Through a Window",
+   "tier": 2
+  },
+  {
+   "answer": "Revolting Children",
+   "tier": 2
+  },
+  {
+   "answer": "When I Grow Up",
+   "tier": 2
+  },
+  {
+   "answer": "Mamma Mia",
+   "tier": 3
+  },
+  {
+   "answer": "Dancing Queen",
+   "tier": 3
+  },
+  {
+   "answer": "Thank You for the Music",
+   "tier": 3
+  },
+  {
+   "answer": "Wouldn't It Be Loverly?",
+   "tier": 3
+  },
+  {
+   "answer": "I Could Have Danced All Night",
+   "tier": 3
+  },
+  {
+   "answer": "On the Street Where You Live",
+   "tier": 3
+  },
+  {
+   "answer": "The Rain in Spain",
+   "tier": 3
+  },
+  {
+   "answer": "Get Me to the Church on Time",
+   "tier": 3
+  },
+  {
+   "answer": "Singin' in the Rain",
+   "aliases": [
+    "Singing in the Rain"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Good Morning",
+   "tier": 3
+  },
+  {
+   "answer": "Hello, Dolly!",
+   "tier": 3
+  },
+  {
+   "answer": "Put On Your Sunday Clothes",
+   "tier": 3
+  },
+  {
+   "answer": "Before the Parade Passes By",
+   "tier": 3
+  },
+  {
+   "answer": "There's No Business Like Show Business",
+   "aliases": [
+    "No Business Like Show Business"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anything You Can Do",
+   "tier": 3
+  },
+  {
+   "answer": "Luck Be a Lady",
+   "tier": 3
+  },
+  {
+   "answer": "Sit Down, You're Rockin' the Boat",
+   "aliases": [
+    "Sit Down Youre Rocking the Boat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Guys and Dolls",
+   "tier": 3
+  },
+  {
+   "answer": "If I Were a Rich Man",
+   "tier": 3
+  },
+  {
+   "answer": "Matchmaker",
+   "tier": 3
+  },
+  {
+   "answer": "Sunrise, Sunset",
+   "tier": 3
+  },
+  {
+   "answer": "Tradition",
+   "tier": 3
+  },
+  {
+   "answer": "Some Enchanted Evening",
+   "tier": 3
+  },
+  {
+   "answer": "Bali Ha'i",
+   "tier": 3
+  },
+  {
+   "answer": "I'm Gonna Wash That Man Right Outa My Hair",
+   "tier": 3
+  },
+  {
+   "answer": "You'll Never Walk Alone",
+   "tier": 3
+  },
+  {
+   "answer": "Shall We Dance?",
+   "tier": 3
+  },
+  {
+   "answer": "Getting to Know You",
+   "tier": 3
+  },
+  {
+   "answer": "I Whistle a Happy Tune",
+   "tier": 3
+  },
+  {
+   "answer": "Ol' Man River",
+   "aliases": [
+    "Old Man River"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Send in the Clowns",
+   "tier": 3
+  },
+  {
+   "answer": "Being Alive",
+   "tier": 3
+  },
+  {
+   "answer": "Comedy Tonight",
+   "tier": 3
+  },
+  {
+   "answer": "Not While I'm Around",
+   "tier": 3
+  },
+  {
+   "answer": "Into the Woods",
+   "tier": 3
+  },
+  {
+   "answer": "Sunday",
+   "tier": 3
+  },
+  {
+   "answer": "Everything's Coming Up Roses",
+   "tier": 3
+  },
+  {
+   "answer": "Let Me Entertain You",
+   "tier": 3
+  },
+  {
+   "answer": "People",
+   "tier": 3
+  },
+  {
+   "answer": "Don't Rain on My Parade",
+   "tier": 3
+  },
+  {
+   "answer": "Big Spender",
+   "tier": 3
+  },
+  {
+   "answer": "If My Friends Could See Me Now",
+   "tier": 3
+  },
+  {
+   "answer": "Razzle Dazzle",
+   "tier": 3
+  },
+  {
+   "answer": "All That Jazz",
+   "tier": 3
+  },
+  {
+   "answer": "Cell Block Tango",
+   "tier": 3
+  },
+  {
+   "answer": "Mr. Cellophane",
+   "aliases": [
+    "Mister Cellophane"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Maybe This Time",
+   "tier": 3
+  },
+  {
+   "answer": "Aquarius",
+   "tier": 3
+  },
+  {
+   "answer": "Let the Sunshine In",
+   "tier": 3
+  },
+  {
+   "answer": "Hair",
+   "tier": 3
+  },
+  {
+   "answer": "Day by Day",
+   "tier": 3
+  },
+  {
+   "answer": "What I Did for Love",
+   "tier": 3
+  },
+  {
+   "answer": "One",
+   "tier": 3
+  },
+  {
+   "answer": "Gethsemane",
+   "tier": 3
+  },
+  {
+   "answer": "Everything's Alright",
+   "tier": 3
+  },
+  {
+   "answer": "King Herod's Song",
+   "tier": 3
+  },
+  {
+   "answer": "Jellicle Songs for Jellicle Cats",
+   "aliases": [
+    "Jellicle Cats"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Macavity",
+   "tier": 3
+  },
+  {
+   "answer": "Mr. Mistoffelees",
+   "tier": 3
+  },
+  {
+   "answer": "Love Changes Everything",
+   "tier": 3
+  },
+  {
+   "answer": "Tell Me on a Sunday",
+   "tier": 3
+  },
+  {
+   "answer": "Sunset Boulevard",
+   "tier": 3
+  },
+  {
+   "answer": "With One Look",
+   "tier": 3
+  },
+  {
+   "answer": "As If We Never Said Goodbye",
+   "tier": 3
+  },
+  {
+   "answer": "The Point of No Return",
+   "tier": 3
+  },
+  {
+   "answer": "Think of Me",
+   "tier": 3
+  },
+  {
+   "answer": "Angel of Music",
+   "tier": 3
+  },
+  {
+   "answer": "Masquerade",
+   "tier": 3
+  },
+  {
+   "answer": "Stars",
+   "tier": 3
+  },
+  {
+   "answer": "Empty Chairs at Empty Tables",
+   "tier": 3
+  },
+  {
+   "answer": "A Little Fall of Rain",
+   "tier": 3
+  },
+  {
+   "answer": "At the End of the Day",
+   "tier": 3
+  },
+  {
+   "answer": "The Last Night of the World",
+   "tier": 3
+  },
+  {
+   "answer": "One Night in Bangkok",
+   "tier": 3
+  },
+  {
+   "answer": "I Know Him So Well",
+   "tier": 3
+  },
+  {
+   "answer": "Dancing Through Life",
+   "tier": 3
+  },
+  {
+   "answer": "No Good Deed",
+   "tier": 3
+  },
+  {
+   "answer": "As Long as You're Mine",
+   "tier": 3
+  },
+  {
+   "answer": "What Is This Feeling?",
+   "tier": 3
+  },
+  {
+   "answer": "I'm Not That Girl",
+   "tier": 3
+  },
+  {
+   "answer": "Burn",
+   "tier": 3
+  },
+  {
+   "answer": "Helpless",
+   "tier": 3
+  },
+  {
+   "answer": "It's Quiet Uptown",
+   "tier": 3
+  },
+  {
+   "answer": "The Schuyler Sisters",
+   "tier": 3
+  },
+  {
+   "answer": "Who Lives, Who Dies, Who Tells Your Story",
+   "tier": 3
+  },
+  {
+   "answer": "You Will Be Found",
+   "tier": 3
+  },
+  {
+   "answer": "She Used to Be Mine",
+   "tier": 3
+  },
+  {
+   "answer": "Light",
+   "tier": 3
+  },
+  {
+   "answer": "Hello!",
+   "tier": 3
+  },
+  {
+   "answer": "I Believe",
+   "tier": 3
+  },
+  {
+   "answer": "Six",
+   "tier": 3
+  },
+  {
+   "answer": "Ex-Wives",
+   "tier": 3
+  },
+  {
+   "answer": "Heart of Stone",
+   "tier": 3
+  },
+  {
+   "answer": "Footloose",
+   "tier": 3
+  },
+  {
+   "answer": "Let It Go",
+   "tier": 3
+  },
+  {
+   "answer": "Love Is an Open Door",
+   "tier": 3
+  },
+  {
+   "answer": "For the First Time in Forever",
+   "tier": 3
+  },
+  {
+   "answer": "Seize the Day",
+   "tier": 3
+  },
+  {
+   "answer": "I Am the Very Model of a Modern Major-General",
+   "aliases": [
+    "Modern Major-General",
+    "Major-General's Song"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Three Little Maids from School",
+   "tier": 3
+  },
+  {
+   "answer": "Consider Yourself",
+   "tier": 3
+  },
+  {
+   "answer": "Food, Glorious Food",
+   "tier": 3
+  },
+  {
+   "answer": "As Long as He Needs Me",
+   "tier": 3
+  },
+  {
+   "answer": "You've Got to Pick a Pocket or Two",
+   "tier": 3
+  },
+  {
+   "answer": "I'd Do Anything",
+   "tier": 3
+  },
+  {
+   "answer": "Reviewing the Situation",
+   "tier": 3
+  },
+  {
+   "answer": "Seventy-Six Trombones",
+   "tier": 3
+  },
+  {
+   "answer": "Till There Was You",
+   "tier": 3
+  },
+  {
+   "answer": "Trouble",
+   "tier": 3
+  },
+  {
+   "answer": "Gee, Officer Krupke",
+   "aliases": [
+    "Officer Krupke"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tomorrow Belongs to Me",
+   "tier": 3
+  },
+  {
+   "answer": "I Am What I Am",
+   "tier": 3
+  },
+  {
+   "answer": "The Lambeth Walk",
+   "tier": 3
+  },
+  {
+   "answer": "Me and My Girl",
+   "tier": 3
+  },
+  {
+   "answer": "Chim Chim Cher-ee",
+   "tier": 3
+  },
+  {
+   "answer": "Supercalifragilisticexpialidocious",
+   "tier": 3
+  },
+  {
+   "answer": "Pure Imagination",
+   "tier": 3
+  },
+  {
+   "answer": "Electricity",
+   "tier": 3
+  },
+  {
+   "answer": "The Song of Purple Summer",
+   "tier": 3
+  },
+  {
+   "answer": "Mama Who Bore Me",
+   "tier": 3
+  },
+  {
+   "answer": "Sixteen Going on Seventeen",
+   "tier": 3
+  },
+  {
+   "answer": "Alexander Hamilton",
+   "tier": 3
+  },
+  {
+   "answer": "Non-Stop",
+   "tier": 3
+  },
+  {
+   "answer": "Close Every Door",
+   "tier": 3
+  },
+  {
+   "answer": "Satisfied",
+   "tier": 3
+  },
+  {
+   "answer": "Wait for It",
+   "tier": 3
+  },
+  {
+   "answer": "You'll Be Back",
+   "tier": 3
+  },
+  {
+   "answer": "Naughty",
+   "tier": 3
+  },
+  {
+   "answer": "Willkommen",
+   "tier": 3,
+   "aliases": [
+    "Wilkommen"
+   ]
+  },
+  {
+   "answer": "Mack the Knife",
+   "aliases": [
+    "Die Moritat von Mackie Messer"
+   ],
+   "tier": 6,
+   "lore": "Written by Kurt Weill and Bertolt Brecht for The Threepenny Opera in 1928, added late because the lead actor demanded an entrance song."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Song",
+   "aliases": [
+    "Musical",
+    "Show tune",
+    "Broadway",
+    "West End"
+   ],
+   "reason": "Which song? The deep wants a title."
+  },
+  {
+   "answer": "Les Misérables",
+   "aliases": [
+    "Wicked",
+    "Hamilton",
+    "Matilda",
+    "Phantom"
+   ],
+   "reason": "That is the musical. The deep wants one of its songs."
+  }
+ ],
+ "section": "Word play"
+}

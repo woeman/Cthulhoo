@@ -1,0 +1,685 @@
+{
+ "id": "marketing-thomas-and-friends",
+ "text": "Name a character from Thomas the Tank Engine.",
+ "category": "culture",
+ "flavor": "A cheeky blue engine puffs along the sea wall. Far below, a whistle answers from the wreck of a goods train.",
+ "rules": "Any named engine, vehicle, person or animal from Thomas and Friends or the Railway Series books. Pairs can be named one at a time.",
+ "answers": [
+  {
+   "answer": "Thomas",
+   "aliases": [
+    "Thomas the Tank Engine",
+    "Thomas the Tank",
+    "Thomas Tank Engine"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Percy",
+   "tier": 1
+  },
+  {
+   "answer": "Gordon",
+   "tier": 1
+  },
+  {
+   "answer": "James",
+   "tier": 1
+  },
+  {
+   "answer": "Henry",
+   "tier": 1
+  },
+  {
+   "answer": "Edward",
+   "tier": 1
+  },
+  {
+   "answer": "Toby",
+   "aliases": [
+    "Toby the Tram Engine"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Emily",
+   "tier": 1
+  },
+  {
+   "answer": "The Fat Controller",
+   "aliases": [
+    "Sir Topham Hatt",
+    "Topham Hatt",
+    "Mr Hatt"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Diesel",
+   "tier": 1
+  },
+  {
+   "answer": "Duck",
+   "aliases": [
+    "Montague"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Donald",
+   "aliases": [
+    "Donald and Douglas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Douglas",
+   "tier": 2
+  },
+  {
+   "answer": "Oliver",
+   "tier": 2
+  },
+  {
+   "answer": "Bill",
+   "aliases": [
+    "Bill and Ben"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ben",
+   "tier": 2
+  },
+  {
+   "answer": "Harold",
+   "aliases": [
+    "Harold the Helicopter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bertie",
+   "aliases": [
+    "Bertie the Bus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Terence",
+   "aliases": [
+    "Terence the Tractor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trevor",
+   "aliases": [
+    "Trevor the Traction Engine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Annie",
+   "aliases": [
+    "Annie and Clarabel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clarabel",
+   "tier": 2
+  },
+  {
+   "answer": "Henrietta",
+   "tier": 2
+  },
+  {
+   "answer": "Daisy",
+   "tier": 2
+  },
+  {
+   "answer": "Mavis",
+   "tier": 2
+  },
+  {
+   "answer": "BoCo",
+   "tier": 2
+  },
+  {
+   "answer": "Salty",
+   "tier": 2
+  },
+  {
+   "answer": "Harvey",
+   "tier": 2
+  },
+  {
+   "answer": "Arthur",
+   "tier": 2
+  },
+  {
+   "answer": "Murdoch",
+   "tier": 2
+  },
+  {
+   "answer": "Spencer",
+   "tier": 2
+  },
+  {
+   "answer": "Lady",
+   "tier": 2
+  },
+  {
+   "answer": "Diesel 10",
+   "aliases": [
+    "Diesel Ten"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Splatter",
+   "aliases": [
+    "Splatter and Dodge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dodge",
+   "tier": 2
+  },
+  {
+   "answer": "Rosie",
+   "tier": 2
+  },
+  {
+   "answer": "Molly",
+   "tier": 2
+  },
+  {
+   "answer": "Whiff",
+   "tier": 2
+  },
+  {
+   "answer": "Scruff",
+   "tier": 2
+  },
+  {
+   "answer": "Hiro",
+   "tier": 2
+  },
+  {
+   "answer": "Victor",
+   "tier": 2
+  },
+  {
+   "answer": "Kevin",
+   "tier": 2
+  },
+  {
+   "answer": "Charlie",
+   "tier": 2
+  },
+  {
+   "answer": "Paxton",
+   "tier": 2
+  },
+  {
+   "answer": "Stanley",
+   "tier": 2
+  },
+  {
+   "answer": "Flynn",
+   "tier": 2
+  },
+  {
+   "answer": "Belle",
+   "tier": 2
+  },
+  {
+   "answer": "Bash",
+   "aliases": [
+    "Bash and Dash"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dash",
+   "tier": 2
+  },
+  {
+   "answer": "Ferdinand",
+   "tier": 2
+  },
+  {
+   "answer": "Porter",
+   "tier": 2
+  },
+  {
+   "answer": "Nia",
+   "tier": 2
+  },
+  {
+   "answer": "Rebecca",
+   "tier": 2
+  },
+  {
+   "answer": "Cranky",
+   "aliases": [
+    "Cranky the Crane"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Butch",
+   "tier": 2
+  },
+  {
+   "answer": "Rocky",
+   "tier": 2
+  },
+  {
+   "answer": "Captain",
+   "tier": 2
+  },
+  {
+   "answer": "Troublesome Trucks",
+   "aliases": [
+    "Troublesome Truck"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Skarloey",
+   "tier": 2
+  },
+  {
+   "answer": "Rheneas",
+   "tier": 2
+  },
+  {
+   "answer": "Sir Handel",
+   "tier": 2
+  },
+  {
+   "answer": "Peter Sam",
+   "tier": 2
+  },
+  {
+   "answer": "Rusty",
+   "tier": 2
+  },
+  {
+   "answer": "Duncan",
+   "tier": 2
+  },
+  {
+   "answer": "Duke",
+   "tier": 2
+  },
+  {
+   "answer": "Flying Scotsman",
+   "tier": 2
+  },
+  {
+   "answer": "Jack",
+   "aliases": [
+    "Jack the Front Loader"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alfie",
+   "tier": 2
+  },
+  {
+   "answer": "Kelly",
+   "tier": 2
+  },
+  {
+   "answer": "Max",
+   "aliases": [
+    "Max and Monty"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Monty",
+   "tier": 2
+  },
+  {
+   "answer": "Bulgy",
+   "tier": 2
+  },
+  {
+   "answer": "Elizabeth",
+   "tier": 2
+  },
+  {
+   "answer": "Madge",
+   "tier": 2
+  },
+  {
+   "answer": "Jeremy",
+   "aliases": [
+    "Jeremy the Jet Plane"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Winston",
+   "tier": 2
+  },
+  {
+   "answer": "Neville",
+   "tier": 2
+  },
+  {
+   "answer": "Hector",
+   "tier": 2
+  },
+  {
+   "answer": "Bulstrode",
+   "tier": 2
+  },
+  {
+   "answer": "Den",
+   "aliases": [
+    "Den and Dart"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dart",
+   "tier": 3
+  },
+  {
+   "answer": "Norman",
+   "tier": 3
+  },
+  {
+   "answer": "Sidney",
+   "tier": 3
+  },
+  {
+   "answer": "Timothy",
+   "tier": 3
+  },
+  {
+   "answer": "Marion",
+   "tier": 3
+  },
+  {
+   "answer": "Gator",
+   "tier": 3
+  },
+  {
+   "answer": "Connor",
+   "tier": 3
+  },
+  {
+   "answer": "Caitlin",
+   "tier": 3
+  },
+  {
+   "answer": "Ryan",
+   "tier": 3
+  },
+  {
+   "answer": "Skiff",
+   "tier": 3
+  },
+  {
+   "answer": "Philip",
+   "tier": 3
+  },
+  {
+   "answer": "Glynn",
+   "tier": 3
+  },
+  {
+   "answer": "Hugo",
+   "tier": 3
+  },
+  {
+   "answer": "Isobel",
+   "tier": 3
+  },
+  {
+   "answer": "Byron",
+   "tier": 3
+  },
+  {
+   "answer": "Ned",
+   "tier": 3
+  },
+  {
+   "answer": "Patrick",
+   "tier": 3
+  },
+  {
+   "answer": "Toad",
+   "tier": 3
+  },
+  {
+   "answer": "S. C. Ruffey",
+   "tier": 3
+  },
+  {
+   "answer": "Freddie",
+   "aliases": [
+    "Fearless Freddie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mighty Mac",
+   "aliases": [
+    "Mighty and Mac"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Proteus",
+   "tier": 3
+  },
+  {
+   "answer": "Stepney",
+   "tier": 3
+  },
+  {
+   "answer": "City of Truro",
+   "tier": 3
+  },
+  {
+   "answer": "Bear",
+   "tier": 3
+  },
+  {
+   "answer": "Mike",
+   "tier": 3
+  },
+  {
+   "answer": "Rex",
+   "tier": 3
+  },
+  {
+   "answer": "Bert",
+   "tier": 3
+  },
+  {
+   "answer": "Arry",
+   "tier": 3
+  },
+  {
+   "answer": "Derek",
+   "tier": 3
+  },
+  {
+   "answer": "Pip",
+   "aliases": [
+    "Pip and Emma"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Emma",
+   "tier": 3
+  },
+  {
+   "answer": "Fergus",
+   "tier": 3
+  },
+  {
+   "answer": "Billy",
+   "tier": 3
+  },
+  {
+   "answer": "Dennis",
+   "tier": 3
+  },
+  {
+   "answer": "Millie",
+   "tier": 3
+  },
+  {
+   "answer": "Ashima",
+   "tier": 3
+  },
+  {
+   "answer": "Yong Bao",
+   "tier": 3
+  },
+  {
+   "answer": "Raul",
+   "tier": 3
+  },
+  {
+   "answer": "Axel",
+   "tier": 3
+  },
+  {
+   "answer": "Gina",
+   "tier": 3
+  },
+  {
+   "answer": "Carlos",
+   "tier": 3
+  },
+  {
+   "answer": "Shane",
+   "tier": 3
+  },
+  {
+   "answer": "Vinnie",
+   "tier": 3
+  },
+  {
+   "answer": "Frankie",
+   "tier": 3
+  },
+  {
+   "answer": "Hurricane",
+   "tier": 3
+  },
+  {
+   "answer": "Lady Hatt",
+   "tier": 3
+  },
+  {
+   "answer": "Big Mickey",
+   "tier": 3
+  },
+  {
+   "answer": "Carly",
+   "tier": 3
+  },
+  {
+   "answer": "Beresford",
+   "tier": 3
+  },
+  {
+   "answer": "Stephen",
+   "aliases": [
+    "The Rocket"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Merlin",
+   "tier": 3
+  },
+  {
+   "answer": "Bertram",
+   "tier": 3
+  },
+  {
+   "answer": "Luke",
+   "tier": 3
+  },
+  {
+   "answer": "Reg",
+   "tier": 3
+  },
+  {
+   "answer": "Ivo Hugh",
+   "tier": 4
+  },
+  {
+   "answer": "Old Slow Coach",
+   "tier": 4
+  },
+  {
+   "answer": "Wilbert",
+   "tier": 4
+  },
+  {
+   "answer": "Smudger",
+   "tier": 6,
+   "lore": "A rude narrow gauge engine who played up once too often and was taken off the rails and turned into a generator."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Train",
+   "aliases": [
+    "Engine",
+    "Tank engine",
+    "Steam engine",
+    "Locomotive",
+    "Carriage"
+   ],
+   "reason": "Which one? The deep wants a name."
+  },
+  {
+   "answer": "Sodor",
+   "aliases": [
+    "Island of Sodor",
+    "Knapford",
+    "Tidmouth",
+    "Vicarstown"
+   ],
+   "reason": "A place on the island, not a character."
+  },
+  {
+   "answer": "Ringo Starr",
+   "aliases": [
+    "Michael Angelis",
+    "Rev W Awdry",
+    "Reverend Awdry",
+    "Wilbert Awdry"
+   ],
+   "reason": "A narrator or the author, not a character."
+  },
+  {
+   "answer": "Ivor the Engine",
+   "aliases": [
+    "Tootle",
+    "The Little Engine That Could",
+    "Chuggington"
+   ],
+   "reason": "A famous engine, but from a different story."
+  }
+ ],
+ "section": "Brands"
+}

@@ -1,0 +1,37 @@
+id: finance-daily-prices
+text: Name something whose price changes every day.
+flavor: In the deep, the price of air goes up every minute you stay down. Nobody has ever haggled it lower.
+rules: Anything with a price that moves from day to day, or even minute to minute.
+section: Markets
+---
+1 Petrol | Fuel | Diesel | Petrol prices | Fuel prices
+1 Shares | Stocks | Share prices | Stock market | ASX
+1 Bitcoin | Crypto | Cryptocurrency | Ethereum
+1 Gold | Silver | Platinum | Precious metals
+1 Currency | Exchange rate | Dollar | Australian dollar | Euro | US dollar | Foreign currency
+1 Flights | Airfares | Plane tickets | Flight prices
+2 Oil | Crude oil | Brent | Barrel of oil
+2 Hotel rooms | Hotels | Accommodation | Airbnb
+2 Uber | Rideshare | Surge pricing | Taxi fares
+2 Electricity | Power | Wholesale electricity :: Australia's wholesale electricity price is set every five minutes in the national market.
+2 Fruit | Vegetables | Fish | Seafood | Fresh produce | Bananas | Avocados
+2 Wheat | Grain | Coffee beans | Cocoa | Sugar | Commodities | Coffee
+2 Cattle | Livestock | Sheep | Wool | Beef
+2 Iron ore | Coal | Copper | Lithium | Metals
+2 Interest rates | Bond yields | Bonds
+2 Concert tickets | Event tickets | Resale tickets | Dynamic pricing
+2 Houses | House prices | Property | Real estate
+2 Gas | Natural gas | LPG
+2 Bread | Milk | Groceries | Specials | Discounts
+2 Lobster | Market price | Crayfish | Oysters :: Restaurants often list lobster at "market price" because what they pay changes with each catch.
+2 Video game skins | In-game items | Steam market | Skins | Game skins
+2 Collectables | Trading cards | Pokemon cards | Sneakers | Rare sneakers
+2 Insurance | Car insurance quotes
+2 Amazon prices | Online prices | Online shopping
+2 Parking | Event parking | Airport parking
+2 Futures | Options | Derivatives | Index | Indices
+2 Flowers | Cut flowers | Roses | Tulips :: Dutch flower auctions still set the price of tulips and roses each morning.
+3 Spot price :: The spot price is today's price for buying a thing for delivery right now, as opposed to at a later date.
+3 Penny stocks | Meme stocks | GameStop
+6 Tulip mania | Tulip bulbs :: In 1637 the price of rare Dutch tulip bulbs crashed after soaring for months; "tulip mania" is history's most famous price bubble.
+x Price | Money | Cash | Inflation :: Name something whose price changes.

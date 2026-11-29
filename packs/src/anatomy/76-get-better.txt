@@ -1,0 +1,36 @@
+id: anatomy-get-better
+text: Name something people do to get better when they're sick.
+flavor: The ship's doctor still keeps his brown bottles. They cure everything, he says. Nobody is left to argue.
+rules: Any common remedy, treatment or habit people use to recover from an illness like a cold or flu.
+section: Medicine
+---
+1 Rest | Resting | Sleep | Sleeping | Stay in bed | Bed rest | Get some sleep
+1 Drink water | Water | Fluids | Drink fluids | Stay hydrated | Drinking water
+1 Medicine | Take medicine | Tablets | Pills | Panadol | Paracetamol | Nurofen | Ibuprofen | Cold and flu tablets
+1 Go to the doctor | See a doctor | Doctor | Visit the GP | GP | Telehealth
+1 Chicken soup | Chicken noodle soup | Soup | Hot soup | Broth | Pumpkin soup :: A 2000 lab study by US doctor Stephen Rennard found chicken soup slowed white blood cells linked to cold symptoms.
+1 Stay home | Stay home from school | Stay home from work | Day off | Sick day
+2 Lemon and honey | Honey | Hot lemon drink | Lemon tea | Honey and lemon
+2 Vitamin C | Oranges | Orange juice | Vitamins | Zinc | Multivitamin
+2 Cough syrup | Cough medicine | Cough lollies | Throat lozenges | Lozenges | Strepsils
+2 Tissues | Blow your nose | Nasal spray | Saline spray
+2 Steam | Hot shower | Steam inhalation | Vicks | Vapour rub | Vicks VapoRub
+2 Antibiotics | Prescription | Pharmacy | Chemist | Pharmacist
+2 Gargle salt water | Salt water gargle | Gargling | Mouthwash
+2 Hot drinks | Tea | Herbal tea | Ginger tea | Peppermint tea | Hot water
+2 Watch TV | Movies | Netflix | Cartoons | Read books
+2 Ice pack | Cold flannel | Cool cloth | Wet washer | Heat pack | Hot water bottle
+2 Blankets | Keep warm | Doona | Warm clothes
+2 Ginger | Garlic | Turmeric | Echinacea
+2 Eat healthy | Fruit | Vegetables | Toast | Plain food | Dry toast | Crackers
+2 Electrolytes | Hydralyte | Sports drinks | Gastrolyte | Ice blocks | Icy poles
+2 Wash your hands | Hand sanitiser
+2 Humidifier | Open a window | Fresh air
+2 Hospital | Emergency department | ER
+2 Lemonade | Flat lemonade | Ginger ale | Flat Coke
+2 Cuddles | Being looked after | Mum | Pets
+2 Wait it out | Time | Let it pass
+3 Placebo | Placebo effect :: Even a sugar pill can make people feel better if they believe it will work: the placebo effect.
+3 Bone broth | Congee | Jook | Rice porridge
+6 Mustard plaster | Mustard poultice | Poultice :: A mustard plaster, mustard paste spread on cloth and laid on the chest, was an old remedy meant to draw out a chesty cold.
+x Sick | Cold | Flu | Germs | Coughing :: That's being sick. Name how people get better.

@@ -1,0 +1,1039 @@
+{
+ "id": "languages-eurovision-acts",
+ "text": "Name a Eurovision Song Contest act or song.",
+ "category": "culture",
+ "flavor": "Wind machines, key changes and a scoreboard that takes all night. Even the deep gives douze points.",
+ "rules": "Any act that sang at the Eurovision Song Contest final or semi-final, or the song they sang there.",
+ "answers": [
+  {
+   "answer": "ABBA",
+   "aliases": [
+    "Waterloo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Céline Dion",
+   "aliases": [
+    "Ne partez pas sans moi"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Måneskin",
+   "aliases": [
+    "Zitti e buoni"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Loreen",
+   "aliases": [
+    "Euphoria",
+    "Tattoo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dami Im",
+   "aliases": [
+    "Sound of Silence"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Guy Sebastian",
+   "aliases": [
+    "Tonight Again"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Jessica Mauboy",
+   "aliases": [
+    "We Got Love",
+    "Sea of Flags"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Conchita Wurst",
+   "aliases": [
+    "Rise Like a Phoenix"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lordi",
+   "aliases": [
+    "Hard Rock Hallelujah"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Olivia Newton-John",
+   "aliases": [
+    "Long Live Love"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bucks Fizz",
+   "aliases": [
+    "Making Your Mind Up"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Johnny Logan",
+   "aliases": [
+    "What's Another Year",
+    "Hold Me Now"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Katrina and the Waves",
+   "aliases": [
+    "Love Shine a Light"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sandie Shaw",
+   "aliases": [
+    "Puppet on a String"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lulu",
+   "aliases": [
+    "Boom Bang-a-Bang"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cliff Richard",
+   "aliases": [
+    "Congratulations",
+    "Power to All Our Friends"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dana",
+   "aliases": [
+    "All Kinds of Everything"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brotherhood of Man",
+   "aliases": [
+    "Save Your Kisses for Me"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nicole",
+   "aliases": [
+    "Ein bißchen Frieden"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lena",
+   "aliases": [
+    "Satellite"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alexander Rybak",
+   "aliases": [
+    "Fairytale"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Netta",
+   "aliases": [
+    "Toy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Duncan Laurence",
+   "aliases": [
+    "Arcade"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kalush Orchestra",
+   "aliases": [
+    "Stefania"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nemo",
+   "aliases": [
+    "The Code"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "JJ",
+   "aliases": [
+    "Wasted Love"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Käärijä",
+   "aliases": [
+    "Cha Cha Cha"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mahmood",
+   "aliases": [
+    "Soldi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kate Miller-Heidke",
+   "aliases": [
+    "Zero Gravity"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Montaigne",
+   "aliases": [
+    "Technicolour"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Voyager",
+   "aliases": [
+    "Promise"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sheldon Riley",
+   "aliases": [
+    "Not the Same"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Isaiah Firebrace",
+   "aliases": [
+    "Don't Come Easy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Electric Fields",
+   "aliases": [
+    "One Milkali"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Go-Jo",
+   "aliases": [
+    "Milkshake Man"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sam Ryder",
+   "aliases": [
+    "Space Man"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mans Zelmerlöw",
+   "aliases": [
+    "Heroes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ruslana",
+   "aliases": [
+    "Wild Dances"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Verka Serduchka",
+   "aliases": [
+    "Dancing Lasha Tumbai"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ell & Nikki",
+   "aliases": [
+    "Running Scared"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Emmelie de Forest",
+   "aliases": [
+    "Only Teardrops"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Salvador Sobral",
+   "aliases": [
+    "Amar pelos dois"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jamala",
+   "aliases": [
+    "1944"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dima Bilan",
+   "aliases": [
+    "Believe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marija Šerifović",
+   "aliases": [
+    "Molitva"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Helena Paparizou",
+   "aliases": [
+    "My Number One"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sertab Erener",
+   "aliases": [
+    "Everyway That I Can"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dana International",
+   "aliases": [
+    "Diva"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jedward",
+   "aliases": [
+    "Lipstick",
+    "Waterline"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blue",
+   "aliases": [
+    "I Can"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bonnie Tyler",
+   "aliases": [
+    "Believe in Me"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Engelbert Humperdinck",
+   "aliases": [
+    "Love Will Set You Free"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Molly",
+   "aliases": [
+    "Children of the Universe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Electro Velvet",
+   "aliases": [
+    "Still in Love with You"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Joe and Jake",
+   "aliases": [
+    "You're Not Alone"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "SuRie",
+   "aliases": [
+    "Storm"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Michael Rice",
+   "aliases": [
+    "Bigger Than Us"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "James Newman",
+   "aliases": [
+    "Embers",
+    "My Last Breath"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mae Muller",
+   "aliases": [
+    "I Wrote a Song"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Olly Alexander",
+   "aliases": [
+    "Dizzy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Remember Monday",
+   "aliases": [
+    "What the Hell Just Happened?"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Daz Sampson",
+   "aliases": [
+    "Teenage Life"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Scooch",
+   "aliases": [
+    "Flying the Flag"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Andy Abraham",
+   "aliases": [
+    "Even If"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jade Ewen",
+   "aliases": [
+    "It's My Time"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gina G",
+   "aliases": [
+    "Ooh Aah... Just a Little Bit"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Love City Groove",
+   "tier": 3
+  },
+  {
+   "answer": "Precious",
+   "aliases": [
+    "Say It Again"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nicki French",
+   "aliases": [
+    "Don't Play That Song Again"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sonia",
+   "aliases": [
+    "Better the Devil You Know"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Michael Ball",
+   "aliases": [
+    "One Step Out of Time"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Samantha Janus",
+   "aliases": [
+    "A Message to Your Heart"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Frances Ruffelle",
+   "aliases": [
+    "We Will Be Free (Lonely Symphony)"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Scott Fitzgerald",
+   "aliases": [
+    "Go"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Black Lace",
+   "aliases": [
+    "Mary Ann"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Matt Monro",
+   "aliases": [
+    "I Love the Little Things"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mary Hopkin",
+   "aliases": [
+    "Knock, Knock Who's There?"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Shadows",
+   "aliases": [
+    "Let Me Be the One"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lynsey de Paul and Mike Moran",
+   "aliases": [
+    "Rock Bottom"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gigliola Cinquetti",
+   "aliases": [
+    "Non ho l'età"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Domenico Modugno",
+   "aliases": [
+    "Nel blu dipinto di blu",
+    "Volare"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Toto Cutugno",
+   "aliases": [
+    "Insieme: 1992"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Il Volo",
+   "aliases": [
+    "Grande amore"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Marco Mengoni",
+   "aliases": [
+    "Due vite"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Angelina Mango",
+   "aliases": [
+    "La noia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "France Gall",
+   "aliases": [
+    "Poupée de cire, poupée de son"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vicky Leandros",
+   "aliases": [
+    "Après toi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Séverine",
+   "aliases": [
+    "Un banc, un arbre, une rue"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anne-Marie David",
+   "aliases": [
+    "Tu te reconnaîtras"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Teach-In",
+   "aliases": [
+    "Ding-a-dong"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Izhar Cohen and the Alphabeta",
+   "aliases": [
+    "A-Ba-Ni-Bi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Milk and Honey",
+   "aliases": [
+    "Hallelujah"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Herreys",
+   "aliases": [
+    "Diggi-Loo Diggi-Ley"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bobbysocks!",
+   "aliases": [
+    "La det swinge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sandra Kim",
+   "aliases": [
+    "J'aime la vie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Carola",
+   "aliases": [
+    "Fångad av en stormvind"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Linda Martin",
+   "aliases": [
+    "Why Me?"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Niamh Kavanagh",
+   "aliases": [
+    "In Your Eyes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Paul Harrington and Charlie McGettigan",
+   "aliases": [
+    "Rock 'n' Roll Kids"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Secret Garden",
+   "aliases": [
+    "Nocturne"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eimear Quinn",
+   "aliases": [
+    "The Voice"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Riverdance",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "It began as the 1994 interval act, not an entry, but the deep is tapping its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Charlotte Nilsson",
+   "aliases": [
+    "Take Me to Your Heaven"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Olsen Brothers",
+   "aliases": [
+    "Fly on the Wings of Love"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tanel Padar and Dave Benton",
+   "aliases": [
+    "Everybody"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "t.A.T.u.",
+   "aliases": [
+    "Ne ver', ne boysia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ani Lorak",
+   "aliases": [
+    "Shady Lady"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sakis Rouvas",
+   "aliases": [
+    "Shake It",
+    "This Is Our Night"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eleni Foureira",
+   "aliases": [
+    "Fuego"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chanel",
+   "aliases": [
+    "SloMo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rosa Linn",
+   "aliases": [
+    "Snap"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "La Zarra",
+   "aliases": [
+    "Évidemment"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Barbara Pravi",
+   "aliases": [
+    "Voilà"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Go_A",
+   "aliases": [
+    "Shum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Little Big",
+   "aliases": [
+    "Uno"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Daði Freyr",
+   "aliases": [
+    "Think About Things"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hatari",
+   "aliases": [
+    "Hatrið mun sigra"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Selma",
+   "aliases": [
+    "All Out of Luck"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yohanna",
+   "aliases": [
+    "Is It True?"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Silvía Night",
+   "tier": 3
+  },
+  {
+   "answer": "Epic Sax Guy",
+   "aliases": [
+    "Sunstroke Project",
+    "Run Away"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Buranovskiye Babushki",
+   "aliases": [
+    "Party for Everybody",
+    "Russian grannies"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zdob și Zdub",
+   "aliases": [
+    "Trenulețul"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Baby Lasagna",
+   "aliases": [
+    "Rim Tim Tagi Dim"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Joost Klein",
+   "aliases": [
+    "Europapa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bambie Thug",
+   "aliases": [
+    "Doomsday Blue"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Silia Kapsis",
+   "aliases": [
+    "Liar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Slimane",
+   "aliases": [
+    "Mon amour"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Marina Satti",
+   "aliases": [
+    "Zari"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Teya & Salena",
+   "aliases": [
+    "Who the Hell Is Edgar?"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cornelia Jakobs",
+   "aliases": [
+    "Hold Me Closer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tusse",
+   "aliases": [
+    "Voices"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Roop",
+   "aliases": [
+    "Discoteque"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gjon's Tears",
+   "aliases": [
+    "Tout l'univers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mikolas Josef",
+   "aliases": [
+    "Lie to Me"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ilinca ft. Alex Florea",
+   "aliases": [
+    "Yodel It!"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Francesco Gabbani",
+   "aliases": [
+    "Occidentali's Karma"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sergey Lazarev",
+   "aliases": [
+    "You Are the Only One"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Polina Gagarina",
+   "aliases": [
+    "A Million Voices"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Common Linnets",
+   "aliases": [
+    "Calm After the Storm"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anouk",
+   "aliases": [
+    "Birds"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cascada",
+   "aliases": [
+    "Glorious"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lys Assia",
+   "aliases": [
+    "Refrain"
+   ],
+   "tier": 6,
+   "lore": "The Swiss singer who won the very first contest, held in Lugano in 1956. She was still trying to qualify for it in her late 80s."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Eurovision",
+   "aliases": [
+    "Song",
+    "Contest",
+    "Grand final",
+    "Douze points"
+   ],
+   "reason": "Which act or song? The deep wants a name."
+  },
+  {
+   "answer": "Taylor Swift",
+   "aliases": [
+    "Adele",
+    "Kylie Minogue",
+    "Elton John"
+   ],
+   "reason": "Never sang at Eurovision, as far as the deep has heard."
+  }
+ ],
+ "section": "World languages"
+}

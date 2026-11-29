@@ -1,0 +1,1113 @@
+{
+ "id": "accounting-party-foods",
+ "text": "Name a party food.",
+ "category": "food",
+ "flavor": "Platters on the table, napkins everywhere, a bowl of something orange. The deep's parties never end.",
+ "rules": "Any food commonly served at parties, from kids' birthday classics to cocktail-party bites and finger food.",
+ "answers": [
+  {
+   "answer": "Fairy bread",
+   "aliases": [
+    "Hundreds and thousands bread",
+    "Fairy bead"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sausage rolls",
+   "aliases": [
+    "Sausage roll",
+    "Sausies",
+    "Sausage rolls with sauce"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Party pies",
+   "aliases": [
+    "Party pie",
+    "Mini pies",
+    "Little pies",
+    "Mini meat pies"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Chips",
+   "aliases": [
+    "Crisps",
+    "Potato chips",
+    "Bowl of chips"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cocktail frankfurts",
+   "aliases": [
+    "Cheerios",
+    "Little boys",
+    "Cocktail sausages",
+    "Mini frankfurts",
+    "Cocktail franks",
+    "Saveloys",
+    "Savs",
+    "Frankfurts",
+    "Hot dogs"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pizza",
+   "aliases": [
+    "Pizza slices",
+    "Mini pizzas",
+    "Pizza bites"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cake",
+   "aliases": [
+    "Birthday cake",
+    "Cupcakes",
+    "Cupcake",
+    "Patty cakes"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Chocolate crackles",
+   "aliases": [
+    "Chocolate crackle",
+    "Choc crackles",
+    "Crackles"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lollies",
+   "aliases": [
+    "Lolly bags",
+    "Lolly",
+    "Candy",
+    "Sweets"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dip",
+   "aliases": [
+    "Dips",
+    "Chips and dip",
+    "French onion dip",
+    "Cob loaf",
+    "Cob loaf dip",
+    "Spinach cob"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cheese platter",
+   "aliases": [
+    "Cheese board",
+    "Cheese and crackers",
+    "Cheese and bikkies",
+    "Cheese"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crackers",
+   "aliases": [
+    "Jatz",
+    "Savoy",
+    "Water crackers",
+    "Cruskits",
+    "Shapes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spring rolls",
+   "aliases": [
+    "Mini spring rolls",
+    "Spring roll"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Samosas",
+   "aliases": [
+    "Samosa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dim sims",
+   "aliases": [
+    "Dim sim"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chicken wings",
+   "aliases": [
+    "Wings",
+    "Buffalo wings",
+    "Hot wings"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chicken nuggets",
+   "aliases": [
+    "Nuggets",
+    "Chicken tenders",
+    "Chicken strips"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Meatballs",
+   "aliases": [
+    "Cocktail meatballs",
+    "Swedish meatballs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sandwiches",
+   "aliases": [
+    "Finger sandwiches",
+    "Party sandwiches",
+    "Sandwich",
+    "Sangas",
+    "Ribbon sandwiches",
+    "Egg sandwiches"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wraps",
+   "aliases": [
+    "Pinwheels",
+    "Pinwheel sandwiches"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sliders",
+   "aliases": [
+    "Mini burgers",
+    "Slider"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vol-au-vents",
+   "aliases": [
+    "Vol-au-vent"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Devilled eggs",
+   "aliases": [
+    "Deviled eggs",
+    "Stuffed eggs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Prawn cocktail",
+   "aliases": [
+    "Prawns",
+    "Cocktail prawns"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Smoked salmon blinis",
+   "aliases": [
+    "Blinis",
+    "Blini"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bruschetta",
+   "tier": 2
+  },
+  {
+   "answer": "Arancini",
+   "aliases": [
+    "Arancini balls"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Quiches",
+   "aliases": [
+    "Mini quiches",
+    "Quiche",
+    "Quiche Lorraine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Frittata",
+   "aliases": [
+    "Mini frittatas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cheese and pineapple",
+   "aliases": [
+    "Cheese and pineapple on sticks",
+    "Cheese and pineapple hedgehog",
+    "Hedgehog"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cabanossi",
+   "aliases": [
+    "Kabana",
+    "Cabana",
+    "Salami",
+    "Cured meats",
+    "Charcuterie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grazing platter",
+   "aliases": [
+    "Antipasto",
+    "Antipasto platter",
+    "Grazing table"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Olives",
+   "aliases": [
+    "Marinated olives"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nuts",
+   "aliases": [
+    "Peanuts",
+    "Cashews",
+    "Mixed nuts",
+    "Beer nuts"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pretzels",
+   "tier": 2
+  },
+  {
+   "answer": "Popcorn",
+   "tier": 2
+  },
+  {
+   "answer": "Twisties",
+   "tier": 2
+  },
+  {
+   "answer": "Cheezels",
+   "tier": 2
+  },
+  {
+   "answer": "Burger Rings",
+   "tier": 2
+  },
+  {
+   "answer": "Smiths chips",
+   "tier": 2
+  },
+  {
+   "answer": "Doritos",
+   "aliases": [
+    "Corn chips",
+    "Tortilla chips",
+    "Nachos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Guacamole",
+   "aliases": [
+    "Guac"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Salsa",
+   "tier": 2
+  },
+  {
+   "answer": "Hummus",
+   "aliases": [
+    "Houmous"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tzatziki",
+   "tier": 2
+  },
+  {
+   "answer": "Veggie sticks",
+   "aliases": [
+    "Carrot sticks",
+    "Celery sticks",
+    "Crudités",
+    "Vegetable platter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fruit platter",
+   "aliases": [
+    "Fruit skewers",
+    "Fruit kebabs",
+    "Fruit salad",
+    "Watermelon",
+    "Watermelon slices"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jelly",
+   "aliases": [
+    "Jelly cups",
+    "Jelly oranges",
+    "Jelly slices",
+    "Jelly boats",
+    "Jello"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Honey joys",
+   "aliases": [
+    "Honey joy",
+    "Cornflake cookies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coconut ice",
+   "tier": 2
+  },
+  {
+   "answer": "Hedgehog slice",
+   "aliases": [
+    "Chocolate hedgehog"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lamingtons",
+   "aliases": [
+    "Lamington"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mini pavlovas",
+   "aliases": [
+    "Pavlova",
+    "Pav",
+    "Pavlovas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brownies",
+   "aliases": [
+    "Brownie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Slices",
+   "aliases": [
+    "Caramel slice",
+    "Vanilla slice"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chocolate",
+   "aliases": [
+    "Chocolates",
+    "Freddo",
+    "Freddo frogs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tim Tams",
+   "aliases": [
+    "Tim Tam"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Iced VoVos",
+   "tier": 2
+  },
+  {
+   "answer": "Mint slice",
+   "tier": 2
+  },
+  {
+   "answer": "Chocolate fountain",
+   "aliases": [
+    "Chocolate fondue",
+    "Fondue"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cake pops",
+   "aliases": [
+    "Cake pop"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rocky road",
+   "tier": 3
+  },
+  {
+   "answer": "Marshmallows",
+   "aliases": [
+    "Marshmallow",
+    "Toasted marshmallows"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ice cream",
+   "aliases": [
+    "Ice cream cones",
+    "Icy poles",
+    "Ice blocks",
+    "Zooper Doopers",
+    "Zooper Dooper",
+    "Ice pops"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Toffees",
+   "aliases": [
+    "Homemade toffees",
+    "Toffee"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cupcakes with sprinkles",
+   "aliases": [
+    "Fairy cakes",
+    "Butterfly cakes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Party mix",
+   "aliases": [
+    "Chex mix",
+    "Nibbles",
+    "Bhuja",
+    "Bombay mix",
+    "Snack mix"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pigs in blankets",
+   "aliases": [
+    "Pigs in a blanket"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Scotch eggs",
+   "aliases": [
+    "Scotch egg"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mini tacos",
+   "aliases": [
+    "Taco cups"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nachos platter",
+   "tier": 4
+  },
+  {
+   "answer": "Loaded potato skins",
+   "aliases": [
+    "Potato skins"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Potato wedges",
+   "aliases": [
+    "Wedges"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hot chips",
+   "aliases": [
+    "Fries",
+    "Chippies"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Garlic bread",
+   "tier": 4
+  },
+  {
+   "answer": "Cheese balls",
+   "aliases": [
+    "Cheese ball"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cheese puffs",
+   "aliases": [
+    "Gougères"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Croquettes",
+   "aliases": [
+    "Croquetas"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Empanadas",
+   "tier": 4
+  },
+  {
+   "answer": "Gyoza",
+   "aliases": [
+    "Dumplings",
+    "Dumpling"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Prawn crackers",
+   "aliases": [
+    "Prawn chips"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Prawn toast",
+   "tier": 4
+  },
+  {
+   "answer": "Sushi",
+   "aliases": [
+    "Sushi rolls",
+    "Hand rolls"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rice paper rolls",
+   "aliases": [
+    "Summer rolls"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Satay sticks",
+   "aliases": [
+    "Satay skewers",
+    "Chicken skewers",
+    "Skewers"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kebabs",
+   "aliases": [
+    "Lamb skewers"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Haloumi",
+   "aliases": [
+    "Halloumi",
+    "Haloumi fries"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Stuffed mushrooms",
+   "tier": 4
+  },
+  {
+   "answer": "Jalapeño poppers",
+   "tier": 4
+  },
+  {
+   "answer": "Mozzarella sticks",
+   "aliases": [
+    "Cheese sticks"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Onion rings",
+   "tier": 4
+  },
+  {
+   "answer": "Calamari",
+   "aliases": [
+    "Salt and pepper calamari"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Oysters",
+   "aliases": [
+    "Oysters Kilpatrick",
+    "Oysters natural"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ceviche",
+   "tier": 4
+  },
+  {
+   "answer": "Tartlets",
+   "aliases": [
+    "Pastry cases"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mini croissants",
+   "aliases": [
+    "Croissants"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cheese straws",
+   "tier": 4
+  },
+  {
+   "answer": "Puff pastry twists",
+   "aliases": [
+    "Cheese twists"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bacon-wrapped dates",
+   "aliases": [
+    "Devils on horseback",
+    "Bacon-wrapped prunes"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Asparagus rolls",
+   "tier": 4
+  },
+  {
+   "answer": "Celery boats",
+   "aliases": [
+    "Ants on a log"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Caprese skewers",
+   "aliases": [
+    "Bocconcini skewers"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Melon and prosciutto",
+   "aliases": [
+    "Prosciutto-wrapped melon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Stuffed peppers",
+   "aliases": [
+    "Peppadews"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dolmades",
+   "tier": 4
+  },
+  {
+   "answer": "Spanakopita",
+   "aliases": [
+    "Spinach triangles"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Falafel",
+   "aliases": [
+    "Falafel balls"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mini hot dogs",
+   "tier": 4
+  },
+  {
+   "answer": "Coleslaw",
+   "tier": 4
+  },
+  {
+   "answer": "Potato salad",
+   "tier": 4
+  },
+  {
+   "answer": "Pasta salad",
+   "tier": 4
+  },
+  {
+   "answer": "Rice salad",
+   "tier": 4
+  },
+  {
+   "answer": "Roast chicken",
+   "tier": 4
+  },
+  {
+   "answer": "Ham",
+   "aliases": [
+    "Glazed ham"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pulled pork",
+   "tier": 4
+  },
+  {
+   "answer": "Fried chicken",
+   "aliases": [
+    "KFC"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fish fingers",
+   "tier": 4
+  },
+  {
+   "answer": "Sausage sizzle",
+   "aliases": [
+    "Snags"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Toasties",
+   "tier": 4
+  },
+  {
+   "answer": "Garlic prawns",
+   "tier": 4
+  },
+  {
+   "answer": "Pâté",
+   "aliases": [
+    "Chicken liver pâté"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Terrine",
+   "tier": 4
+  },
+  {
+   "answer": "Fudge",
+   "tier": 4
+  },
+  {
+   "answer": "Truffles",
+   "tier": 4
+  },
+  {
+   "answer": "Rum balls",
+   "tier": 4
+  },
+  {
+   "answer": "Bliss balls",
+   "tier": 4
+  },
+  {
+   "answer": "Shortbread",
+   "tier": 4
+  },
+  {
+   "answer": "Gingerbread",
+   "tier": 4
+  },
+  {
+   "answer": "Macarons",
+   "aliases": [
+    "Macaroons"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Profiteroles",
+   "aliases": [
+    "Croquembouche"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Eclairs",
+   "tier": 4
+  },
+  {
+   "answer": "Cream puffs",
+   "tier": 4
+  },
+  {
+   "answer": "Trifle",
+   "tier": 4
+  },
+  {
+   "answer": "Cheesecake",
+   "tier": 4
+  },
+  {
+   "answer": "Tiramisu",
+   "tier": 4
+  },
+  {
+   "answer": "Mousse",
+   "aliases": [
+    "Chocolate mousse"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jelly slice",
+   "tier": 4
+  },
+  {
+   "answer": "Chocolate-dipped strawberries",
+   "aliases": [
+    "Chocolate strawberries"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jaffas",
+   "tier": 4
+  },
+  {
+   "answer": "Smarties",
+   "tier": 4
+  },
+  {
+   "answer": "Fantales",
+   "tier": 4
+  },
+  {
+   "answer": "Snakes",
+   "aliases": [
+    "Snakes Alive",
+    "Allen's snakes",
+    "Lolly snakes"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Musk sticks",
+   "tier": 4
+  },
+  {
+   "answer": "Milk bottles",
+   "tier": 4
+  },
+  {
+   "answer": "Freckles",
+   "tier": 4
+  },
+  {
+   "answer": "Hundreds and thousands biscuits",
+   "tier": 4
+  },
+  {
+   "answer": "Monte Carlos",
+   "tier": 4
+  },
+  {
+   "answer": "Scones",
+   "aliases": [
+    "Scones with jam and cream"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pikelets",
+   "tier": 4
+  },
+  {
+   "answer": "Cucumber sandwiches",
+   "tier": 4
+  },
+  {
+   "answer": "Egg and lettuce sandwiches",
+   "tier": 4
+  },
+  {
+   "answer": "Vegemite sandwiches",
+   "tier": 4
+  },
+  {
+   "answer": "Mini doughnuts",
+   "aliases": [
+    "Donut holes",
+    "Doughnuts"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cinnamon donuts",
+   "tier": 4
+  },
+  {
+   "answer": "Waffles",
+   "tier": 4
+  },
+  {
+   "answer": "Fairy floss",
+   "aliases": [
+    "Cotton candy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Toffee apples",
+   "tier": 4
+  },
+  {
+   "answer": "Choc chip cookies",
+   "aliases": [
+    "Cookies"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gummy bears",
+   "tier": 4
+  },
+  {
+   "answer": "Jelly beans",
+   "tier": 4
+  },
+  {
+   "answer": "Sherbet",
+   "aliases": [
+    "Wizz Fizz"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Chocolate cake",
+   "tier": 4
+  },
+  {
+   "answer": "Ice cream cake",
+   "tier": 4
+  },
+  {
+   "answer": "Caterpillar cake",
+   "aliases": [
+    "Colin the Caterpillar"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Duck cake",
+   "tier": 4
+  },
+  {
+   "answer": "Train cake",
+   "tier": 4
+  },
+  {
+   "answer": "Women's Weekly birthday cake",
+   "tier": 4,
+   "aliases": [
+    "Women's Weekly cake"
+   ]
+  },
+  {
+   "answer": "Angels on horseback",
+   "tier": 6,
+   "lore": "Oysters wrapped in bacon and grilled, a Victorian savoury. Swap the oysters for prunes or dates and they become devils."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Food",
+   "aliases": [
+    "Snacks",
+    "Party",
+    "Drinks",
+    "Soft drink",
+    "Cordial",
+    "Punch"
+   ],
+   "reason": "Which party food? The deep wants a name."
+  },
+  {
+   "answer": "Balloons",
+   "aliases": [
+    "Party hats",
+    "Pass the parcel",
+    "Candles"
+   ],
+   "reason": "Party things, not party food. Which food?"
+  }
+ ],
+ "section": "Starters"
+}

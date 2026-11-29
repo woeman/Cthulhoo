@@ -1,0 +1,2441 @@
+{
+ "id": "economics-sportswear-brands",
+ "text": "Name a sportswear or sports gear brand.",
+ "category": "sport",
+ "flavor": "Swooshes, stripes and a jumping cat. The deep has a pile of lost runners from every flood.",
+ "rules": "Any brand of sportswear, sports shoes or sporting equipment, by its name.",
+ "answers": [
+  {
+   "answer": "Nike",
+   "aliases": [
+    "Nikey",
+    "Nike Air",
+    "Nike Inc",
+    "Swoosh",
+    "Nike Golf",
+    "Nike Vapor",
+    "Nike Flight"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Adidas",
+   "aliases": [
+    "Addidas",
+    "Adiddas",
+    "Addias",
+    "Adidas Originals",
+    "Three Stripes",
+    "Adi",
+    "Adidas Hockey",
+    "Adidas Cricket",
+    "Adidas Freak",
+    "Adidas Boxing",
+    "Adidas Yeezy",
+    "Adidas Al Rihla",
+    "Al Rihla",
+    "Adidas Jabulani",
+    "Jabulani",
+    "Adidas Telstar",
+    "Telstar",
+    "Adidas Tango",
+    "Tango"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Puma",
+   "aliases": [
+    "Puma Suede",
+    "Puma Cricket",
+    "Puma Orbita"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Under Armour",
+   "aliases": [
+    "Under Armor",
+    "UA",
+    "Under Armour Curry",
+    "Under Armour Football",
+    "Under Armour Project Rock",
+    "Project Rock"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Reebok",
+   "aliases": [
+    "Rebok",
+    "Reebock",
+    "Reebok Hockey",
+    "Reebok Fitness"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Asics",
+   "aliases": [
+    "Ascis",
+    "Asics Gel",
+    "Gel-Kayano",
+    "Asics Tiger"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "New Balance",
+   "aliases": [
+    "NB",
+    "New Balance Cricket"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lululemon",
+   "aliases": [
+    "Lulu",
+    "Lululemon Athletica"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Converse",
+   "aliases": [
+    "Chuck Taylor",
+    "Chucks",
+    "Converse All Star",
+    "All Stars"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vans",
+   "aliases": [
+    "Vans Off the Wall"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fila",
+   "tier": 2
+  },
+  {
+   "answer": "Umbro",
+   "aliases": [
+    "Umbro England"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kappa",
+   "aliases": [
+    "Kappa Kombat",
+    "Kappa Italy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Le Coq Sportif",
+   "aliases": [
+    "Le Coq Sportiff",
+    "Le Coq Sportif France"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lotto",
+   "aliases": [
+    "Lotto Tennis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Diadora",
+   "tier": 2
+  },
+  {
+   "answer": "Mizuno",
+   "aliases": [
+    "Mizuno Wave",
+    "Mizuno Golf",
+    "Mizuno Baseball"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brooks",
+   "aliases": [
+    "Brooks Running"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saucony",
+   "aliases": [
+    "Saucony Kinvara",
+    "Saucony Originals"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hoka",
+   "aliases": [
+    "Hoka One One",
+    "Hoka One"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "On",
+   "aliases": [
+    "On Running",
+    "On Cloud"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Skechers",
+   "aliases": [
+    "Sketchers",
+    "Skechers USA"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Champion",
+   "aliases": [
+    "Champion Athleticwear",
+    "Champion Reverse Weave"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ellesse",
+   "tier": 2
+  },
+  {
+   "answer": "Lonsdale",
+   "aliases": [
+    "Lonsdale London"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Everlast",
+   "aliases": [
+    "Everlast Boxing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Slazenger",
+   "aliases": [
+    "Slazenger Wimbledon",
+    "Slazenger Cricket"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wilson",
+   "aliases": [
+    "Wilson Sporting Goods",
+    "Wilson Pro Staff",
+    "Wilson Staff",
+    "Wilson A2000",
+    "Wilson NBA"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spalding",
+   "aliases": [
+    "Spaulding",
+    "Spalding NBA",
+    "Spalding Netball"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Head",
+   "aliases": [
+    "Head Skis",
+    "Head Radical"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Babolat",
+   "aliases": [
+    "Babolat Pure Drive"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yonex",
+   "aliases": [
+    "Yonex Badminton"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dunlop",
+   "aliases": [
+    "Dunlop Fort",
+    "Dunlop Squash"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Prince",
+   "tier": 2
+  },
+  {
+   "answer": "Callaway",
+   "aliases": [
+    "Callaway Odyssey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "TaylorMade",
+   "tier": 2
+  },
+  {
+   "answer": "Titleist",
+   "tier": 2
+  },
+  {
+   "answer": "Ping",
+   "tier": 3
+  },
+  {
+   "answer": "Gray-Nicolls",
+   "aliases": [
+    "Grey Nicolls",
+    "Gray-Nichols",
+    "Grey-Nicholls"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kookaburra",
+   "aliases": [
+    "Kookaburra Hockey",
+    "Kookaburra Kahuna",
+    "Kookaburra AFL"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gunn & Moore",
+   "aliases": [
+    "GM"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Canterbury",
+   "aliases": [
+    "Canterbury of New Zealand",
+    "Canterbury CCC"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gilbert",
+   "aliases": [
+    "Gilbert Rugby",
+    "Gilbert Netball"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sherrin",
+   "aliases": [
+    "Sherrin Kangaroo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Steeden",
+   "aliases": [
+    "Steeden Rugby"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rip Curl",
+   "tier": 3
+  },
+  {
+   "answer": "Billabong",
+   "tier": 3
+  },
+  {
+   "answer": "Quiksilver",
+   "aliases": [
+    "Quicksilver",
+    "Quiksilver Roxy",
+    "Roxy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Speedo",
+   "aliases": [
+    "Speedo LZR",
+    "LZR Racer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Arena",
+   "tier": 3
+  },
+  {
+   "answer": "Zoggs",
+   "tier": 3
+  },
+  {
+   "answer": "Oakley",
+   "tier": 3
+  },
+  {
+   "answer": "Garmin",
+   "aliases": [
+    "Garmin Golf"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fitbit",
+   "tier": 3
+  },
+  {
+   "answer": "Patagonia",
+   "aliases": [
+    "Patagonia Worn Wear"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The North Face",
+   "tier": 3
+  },
+  {
+   "answer": "Columbia",
+   "tier": 3
+  },
+  {
+   "answer": "Kathmandu",
+   "tier": 3
+  },
+  {
+   "answer": "Salomon",
+   "aliases": [
+    "Salomon Skis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Merrell",
+   "aliases": [
+    "Merrell Trail Glove"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Arc'teryx",
+   "aliases": [
+    "Arcterix"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mountain Hardwear",
+   "tier": 3
+  },
+  {
+   "answer": "Rossignol",
+   "aliases": [
+    "Rossignol Skis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Burton",
+   "aliases": [
+    "Burton Snowboards"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Volcom",
+   "tier": 3
+  },
+  {
+   "answer": "Rawlings",
+   "aliases": [
+    "Rawlings Gold Glove"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Louisville Slugger",
+   "aliases": [
+    "Louisville"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Easton",
+   "aliases": [
+    "Easton Hockey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bauer",
+   "tier": 3
+  },
+  {
+   "answer": "CCM",
+   "tier": 3
+  },
+  {
+   "answer": "Gymshark",
+   "tier": 3
+  },
+  {
+   "answer": "Alo",
+   "aliases": [
+    "Alo Yoga"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sweaty Betty",
+   "tier": 3
+  },
+  {
+   "answer": "Castore",
+   "tier": 3
+  },
+  {
+   "answer": "ISC",
+   "tier": 3
+  },
+  {
+   "answer": "KooGa",
+   "tier": 3
+  },
+  {
+   "answer": "Macron",
+   "tier": 3
+  },
+  {
+   "answer": "Joma",
+   "tier": 3
+  },
+  {
+   "answer": "Hummel",
+   "aliases": [
+    "Hummel Denmark"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kelme",
+   "aliases": [
+    "Kelme Spain"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Penalty",
+   "tier": 3
+  },
+  {
+   "answer": "Mitre",
+   "aliases": [
+    "Mitre Delta",
+    "Mitre Ultimax"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Select",
+   "aliases": [
+    "Select Brillant"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Molten",
+   "aliases": [
+    "Molten Basketball"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mikasa",
+   "aliases": [
+    "Mikasa Volleyball"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Decathlon",
+   "tier": 3,
+   "aliases": [
+    "Domyos",
+    "Btwin",
+    "Kalenji",
+    "Tribord",
+    "Artengo",
+    "Kiprun"
+   ]
+  },
+  {
+   "answer": "Kipsta",
+   "tier": 3
+  },
+  {
+   "answer": "Quechua",
+   "tier": 3
+  },
+  {
+   "answer": "Rebel",
+   "aliases": [
+    "Rebel Sport"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A shop rather than a brand, but the deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Jordan",
+   "aliases": [
+    "Air Jordan",
+    "Jumpman"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Starter",
+   "tier": 4
+  },
+  {
+   "answer": "Russell Athletic",
+   "tier": 4
+  },
+  {
+   "answer": "Kswiss",
+   "tier": 4
+  },
+  {
+   "answer": "Dunlop Volley",
+   "aliases": [
+    "Volley"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bonds",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "More underwear than sportswear, but the deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Peak",
+   "aliases": [
+    "Peak Performance"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Anta",
+   "tier": 4
+  },
+  {
+   "answer": "Li-Ning",
+   "aliases": [
+    "Li-Ning Badminton"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Onitsuka Tiger",
+   "aliases": [
+    "Onitsuka",
+    "Tiger"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Karhu",
+   "tier": 4
+  },
+  {
+   "answer": "Inov-8",
+   "tier": 4
+  },
+  {
+   "answer": "Altra",
+   "aliases": [
+    "Altra Running"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Topo",
+   "tier": 4
+  },
+  {
+   "answer": "Dassler Brothers",
+   "aliases": [
+    "Gebrüder Dassler"
+   ],
+   "tier": 6,
+   "lore": "Adi and Rudolf Dassler's shoe firm in 1920s Bavaria. After a bitter feud the brothers split it in two, and the halves became Adidas and Puma."
+  },
+  {
+   "answer": "TYR",
+   "tier": 3
+  },
+  {
+   "answer": "Funkita",
+   "tier": 3
+  },
+  {
+   "answer": "Funky Trunks",
+   "tier": 3
+  },
+  {
+   "answer": "Jolyn",
+   "tier": 3
+  },
+  {
+   "answer": "Seafolly",
+   "tier": 3
+  },
+  {
+   "answer": "Maru",
+   "tier": 3
+  },
+  {
+   "answer": "Finis",
+   "tier": 3
+  },
+  {
+   "answer": "Aqua Sphere",
+   "tier": 3
+  },
+  {
+   "answer": "Huub",
+   "tier": 3
+  },
+  {
+   "answer": "Orca",
+   "tier": 3
+  },
+  {
+   "answer": "Zone3",
+   "tier": 3
+  },
+  {
+   "answer": "2XU",
+   "tier": 3,
+   "aliases": [
+    "Two XU"
+   ]
+  },
+  {
+   "answer": "Skins",
+   "tier": 3
+  },
+  {
+   "answer": "Compressport",
+   "tier": 3
+  },
+  {
+   "answer": "Zoot",
+   "tier": 3
+  },
+  {
+   "answer": "Castelli",
+   "tier": 3
+  },
+  {
+   "answer": "Rapha",
+   "tier": 3
+  },
+  {
+   "answer": "Assos",
+   "tier": 3
+  },
+  {
+   "answer": "Pearl Izumi",
+   "tier": 3
+  },
+  {
+   "answer": "Sportful",
+   "tier": 3
+  },
+  {
+   "answer": "Santini",
+   "tier": 3
+  },
+  {
+   "answer": "Specialized",
+   "tier": 3
+  },
+  {
+   "answer": "Trek",
+   "tier": 3
+  },
+  {
+   "answer": "Giant",
+   "tier": 3
+  },
+  {
+   "answer": "Cannondale",
+   "tier": 3
+  },
+  {
+   "answer": "Cervélo",
+   "tier": 3
+  },
+  {
+   "answer": "Pinarello",
+   "tier": 3
+  },
+  {
+   "answer": "Bianchi",
+   "tier": 3
+  },
+  {
+   "answer": "Shimano",
+   "tier": 3
+  },
+  {
+   "answer": "SRAM",
+   "tier": 3
+  },
+  {
+   "answer": "Campagnolo",
+   "tier": 3
+  },
+  {
+   "answer": "Fox Racing",
+   "tier": 3,
+   "aliases": [
+    "Fox"
+   ]
+  },
+  {
+   "answer": "Troy Lee Designs",
+   "tier": 3
+  },
+  {
+   "answer": "POC",
+   "tier": 3
+  },
+  {
+   "answer": "Giro",
+   "tier": 3
+  },
+  {
+   "answer": "Bell",
+   "tier": 3
+  },
+  {
+   "answer": "Kask",
+   "tier": 3
+  },
+  {
+   "answer": "Lazer",
+   "tier": 3
+  },
+  {
+   "answer": "Wahoo",
+   "tier": 3
+  },
+  {
+   "answer": "Polar",
+   "tier": 3
+  },
+  {
+   "answer": "Suunto",
+   "tier": 3
+  },
+  {
+   "answer": "Coros",
+   "tier": 3
+  },
+  {
+   "answer": "Whoop",
+   "tier": 3
+  },
+  {
+   "answer": "Newton Running",
+   "tier": 3
+  },
+  {
+   "answer": "Allbirds",
+   "tier": 3
+  },
+  {
+   "answer": "Veja",
+   "tier": 3
+  },
+  {
+   "answer": "Xtep",
+   "tier": 3
+  },
+  {
+   "answer": "361 Degrees",
+   "tier": 3,
+   "aliases": [
+    "361°"
+   ]
+  },
+  {
+   "answer": "Erke",
+   "tier": 3
+  },
+  {
+   "answer": "Qiaodan",
+   "tier": 3
+  },
+  {
+   "answer": "Bata",
+   "tier": 3
+  },
+  {
+   "answer": "Power",
+   "tier": 3
+  },
+  {
+   "answer": "North Star",
+   "tier": 3
+  },
+  {
+   "answer": "Gola",
+   "tier": 3
+  },
+  {
+   "answer": "Hi-Tec",
+   "tier": 3
+  },
+  {
+   "answer": "Ryka",
+   "tier": 3
+  },
+  {
+   "answer": "Avia",
+   "tier": 3
+  },
+  {
+   "answer": "Spira",
+   "tier": 3
+  },
+  {
+   "answer": "Etonic",
+   "tier": 3
+  },
+  {
+   "answer": "AND1",
+   "tier": 3
+  },
+  {
+   "answer": "Ewing",
+   "tier": 3,
+   "aliases": [
+    "Ewing Athletics"
+   ]
+  },
+  {
+   "answer": "Sergio Tacchini",
+   "tier": 3
+  },
+  {
+   "answer": "Fred Perry",
+   "tier": 3
+  },
+  {
+   "answer": "Lacoste",
+   "tier": 3
+  },
+  {
+   "answer": "Australian",
+   "tier": 3,
+   "aliases": [
+    "L'Alpina"
+   ]
+  },
+  {
+   "answer": "Admiral",
+   "tier": 3
+  },
+  {
+   "answer": "Bukta",
+   "tier": 3
+  },
+  {
+   "answer": "Patrick",
+   "tier": 3
+  },
+  {
+   "answer": "Le Tigre",
+   "tier": 3
+  },
+  {
+   "answer": "Salewa",
+   "tier": 3
+  },
+  {
+   "answer": "La Sportiva",
+   "tier": 3
+  },
+  {
+   "answer": "Scarpa",
+   "tier": 3
+  },
+  {
+   "answer": "Lowa",
+   "tier": 3
+  },
+  {
+   "answer": "Meindl",
+   "tier": 3
+  },
+  {
+   "answer": "Keen",
+   "tier": 3
+  },
+  {
+   "answer": "Teva",
+   "tier": 3
+  },
+  {
+   "answer": "Chaco",
+   "tier": 3
+  },
+  {
+   "answer": "Vivobarefoot",
+   "tier": 3
+  },
+  {
+   "answer": "Xero",
+   "tier": 3,
+   "aliases": [
+    "Xero Shoes"
+   ]
+  },
+  {
+   "answer": "Five Fingers",
+   "tier": 3,
+   "aliases": [
+    "Vibram FiveFingers",
+    "Vibram"
+   ]
+  },
+  {
+   "answer": "Dynafit",
+   "tier": 3
+  },
+  {
+   "answer": "Mammut",
+   "tier": 3
+  },
+  {
+   "answer": "Black Diamond",
+   "tier": 3
+  },
+  {
+   "answer": "Petzl",
+   "tier": 3
+  },
+  {
+   "answer": "Osprey",
+   "tier": 3
+  },
+  {
+   "answer": "Deuter",
+   "tier": 3
+  },
+  {
+   "answer": "Gregory",
+   "tier": 3
+  },
+  {
+   "answer": "Marmot",
+   "tier": 3
+  },
+  {
+   "answer": "Rab",
+   "tier": 3
+  },
+  {
+   "answer": "Montane",
+   "tier": 3
+  },
+  {
+   "answer": "Berghaus",
+   "tier": 3
+  },
+  {
+   "answer": "Jack Wolfskin",
+   "tier": 3
+  },
+  {
+   "answer": "Fjällräven",
+   "tier": 3
+  },
+  {
+   "answer": "Haglöfs",
+   "tier": 3
+  },
+  {
+   "answer": "Norrøna",
+   "tier": 3
+  },
+  {
+   "answer": "Helly Hansen",
+   "tier": 3
+  },
+  {
+   "answer": "Musto",
+   "tier": 3
+  },
+  {
+   "answer": "Henri Lloyd",
+   "tier": 3
+  },
+  {
+   "answer": "Gill",
+   "tier": 3
+  },
+  {
+   "answer": "Icebreaker",
+   "tier": 3
+  },
+  {
+   "answer": "Smartwool",
+   "tier": 3
+  },
+  {
+   "answer": "Macpac",
+   "tier": 3
+  },
+  {
+   "answer": "Mont",
+   "tier": 3,
+   "aliases": [
+    "Mont Adventure"
+   ]
+  },
+  {
+   "answer": "Mountain Designs",
+   "tier": 3
+  },
+  {
+   "answer": "Black Wolf",
+   "tier": 3
+  },
+  {
+   "answer": "One Planet",
+   "tier": 3
+  },
+  {
+   "answer": "Sea to Summit",
+   "tier": 3
+  },
+  {
+   "answer": "Darn Tough",
+   "tier": 3
+  },
+  {
+   "answer": "Injinji",
+   "tier": 3
+  },
+  {
+   "answer": "Swiftwick",
+   "tier": 3
+  },
+  {
+   "answer": "Balega",
+   "tier": 3
+  },
+  {
+   "answer": "Thorlos",
+   "tier": 3
+  },
+  {
+   "answer": "DC",
+   "tier": 3,
+   "aliases": [
+    "DC Shoes"
+   ]
+  },
+  {
+   "answer": "Element",
+   "tier": 3
+  },
+  {
+   "answer": "Etnies",
+   "tier": 3
+  },
+  {
+   "answer": "Emerica",
+   "tier": 3
+  },
+  {
+   "answer": "Globe",
+   "tier": 3
+  },
+  {
+   "answer": "Supra",
+   "tier": 3
+  },
+  {
+   "answer": "Santa Cruz",
+   "tier": 3,
+   "aliases": [
+    "Santa Cruz Skateboards"
+   ]
+  },
+  {
+   "answer": "Thrasher",
+   "tier": 3
+  },
+  {
+   "answer": "Independent",
+   "tier": 3,
+   "aliases": [
+    "Independent Trucks"
+   ]
+  },
+  {
+   "answer": "Spitfire",
+   "tier": 3
+  },
+  {
+   "answer": "Baker",
+   "tier": 3
+  },
+  {
+   "answer": "Zero",
+   "tier": 3
+  },
+  {
+   "answer": "Girl Skateboards",
+   "tier": 3
+  },
+  {
+   "answer": "Palace",
+   "tier": 3,
+   "aliases": [
+    "Palace Skateboards"
+   ]
+  },
+  {
+   "answer": "Supreme",
+   "tier": 3
+  },
+  {
+   "answer": "Hurley",
+   "tier": 3
+  },
+  {
+   "answer": "O'Neill",
+   "tier": 3,
+   "aliases": [
+    "O'Neills Irish"
+   ]
+  },
+  {
+   "answer": "Body Glove",
+   "tier": 3
+  },
+  {
+   "answer": "FCS",
+   "tier": 3
+  },
+  {
+   "answer": "Channel Islands",
+   "tier": 3
+  },
+  {
+   "answer": "Lost Surfboards",
+   "tier": 3
+  },
+  {
+   "answer": "JS Industries",
+   "tier": 3,
+   "aliases": [
+    "JS"
+   ]
+  },
+  {
+   "answer": "Firewire",
+   "tier": 3
+  },
+  {
+   "answer": "Haydenshapes",
+   "tier": 3
+  },
+  {
+   "answer": "Sharp Eye",
+   "tier": 3
+  },
+  {
+   "answer": "Dakine",
+   "tier": 3
+  },
+  {
+   "answer": "Reef",
+   "tier": 3
+  },
+  {
+   "answer": "Havaianas",
+   "tier": 3
+  },
+  {
+   "answer": "Mambo",
+   "tier": 3
+  },
+  {
+   "answer": "Town & Country",
+   "tier": 3,
+   "aliases": [
+    "T&C Surf Designs"
+   ]
+  },
+  {
+   "answer": "Hang Ten",
+   "tier": 3
+  },
+  {
+   "answer": "Ocean Pacific",
+   "tier": 3,
+   "aliases": [
+    "OP"
+   ]
+  },
+  {
+   "answer": "Stüssy",
+   "tier": 3
+  },
+  {
+   "answer": "Salty Crew",
+   "tier": 3
+  },
+  {
+   "answer": "Vissla",
+   "tier": 3
+  },
+  {
+   "answer": "Atomic",
+   "tier": 3
+  },
+  {
+   "answer": "Fischer",
+   "tier": 3
+  },
+  {
+   "answer": "K2",
+   "tier": 3
+  },
+  {
+   "answer": "Völkl",
+   "tier": 3
+  },
+  {
+   "answer": "Elan",
+   "tier": 3
+  },
+  {
+   "answer": "Blizzard",
+   "tier": 3
+  },
+  {
+   "answer": "Nordica",
+   "tier": 3
+  },
+  {
+   "answer": "Lange",
+   "tier": 3
+  },
+  {
+   "answer": "Tecnica",
+   "tier": 3
+  },
+  {
+   "answer": "Dalbello",
+   "tier": 3
+  },
+  {
+   "answer": "Line Skis",
+   "tier": 3
+  },
+  {
+   "answer": "Armada",
+   "tier": 3
+  },
+  {
+   "answer": "Faction",
+   "tier": 3
+  },
+  {
+   "answer": "Black Crows",
+   "tier": 3
+  },
+  {
+   "answer": "Spyder",
+   "tier": 3
+  },
+  {
+   "answer": "Kjus",
+   "tier": 3
+  },
+  {
+   "answer": "Descente",
+   "tier": 3
+  },
+  {
+   "answer": "Goldwin",
+   "tier": 3
+  },
+  {
+   "answer": "Bogner",
+   "tier": 3
+  },
+  {
+   "answer": "Moncler Grenoble",
+   "tier": 3
+  },
+  {
+   "answer": "Phenix",
+   "tier": 3
+  },
+  {
+   "answer": "Obermeyer",
+   "tier": 3
+  },
+  {
+   "answer": "Tecnifibre",
+   "tier": 3
+  },
+  {
+   "answer": "Pro Kennex",
+   "tier": 3
+  },
+  {
+   "answer": "Volkl Tennis",
+   "tier": 3
+  },
+  {
+   "answer": "Solinco",
+   "tier": 3
+  },
+  {
+   "answer": "Luxilon",
+   "tier": 3
+  },
+  {
+   "answer": "Penn",
+   "tier": 3
+  },
+  {
+   "answer": "K-Swiss Tennis",
+   "tier": 3
+  },
+  {
+   "answer": "Victor",
+   "tier": 3
+  },
+  {
+   "answer": "Carlton",
+   "tier": 3
+  },
+  {
+   "answer": "Forza",
+   "tier": 3
+  },
+  {
+   "answer": "Butterfly",
+   "tier": 3
+  },
+  {
+   "answer": "Stiga",
+   "tier": 3
+  },
+  {
+   "answer": "DHS",
+   "tier": 3
+  },
+  {
+   "answer": "Joola",
+   "tier": 3
+  },
+  {
+   "answer": "Donic",
+   "tier": 3
+  },
+  {
+   "answer": "Killerspin",
+   "tier": 3
+  },
+  {
+   "answer": "Cornilleau",
+   "tier": 3
+  },
+  {
+   "answer": "Selkirk",
+   "tier": 3
+  },
+  {
+   "answer": "Franklin",
+   "tier": 3
+  },
+  {
+   "answer": "Paddletek",
+   "tier": 3
+  },
+  {
+   "answer": "Harrow",
+   "tier": 3
+  },
+  {
+   "answer": "Grays",
+   "tier": 3
+  },
+  {
+   "answer": "Mercian",
+   "tier": 3
+  },
+  {
+   "answer": "Osaka",
+   "tier": 3
+  },
+  {
+   "answer": "Dita",
+   "tier": 3
+  },
+  {
+   "answer": "TK",
+   "tier": 3,
+   "aliases": [
+    "TK Hockey"
+   ]
+  },
+  {
+   "answer": "Ritual",
+   "tier": 3
+  },
+  {
+   "answer": "Gryphon",
+   "tier": 3
+  },
+  {
+   "answer": "Malik",
+   "tier": 3
+  },
+  {
+   "answer": "Brabo",
+   "tier": 3
+  },
+  {
+   "answer": "Byte",
+   "tier": 3
+  },
+  {
+   "answer": "Princess",
+   "tier": 3
+  },
+  {
+   "answer": "Cobra",
+   "tier": 3,
+   "aliases": [
+    "Cobra Golf"
+   ]
+  },
+  {
+   "answer": "Srixon",
+   "tier": 3
+  },
+  {
+   "answer": "Cleveland",
+   "tier": 3,
+   "aliases": [
+    "Cleveland Golf"
+   ]
+  },
+  {
+   "answer": "Odyssey",
+   "tier": 3
+  },
+  {
+   "answer": "Scotty Cameron",
+   "tier": 3
+  },
+  {
+   "answer": "Bettinardi",
+   "tier": 3
+  },
+  {
+   "answer": "PXG",
+   "tier": 3
+  },
+  {
+   "answer": "Honma",
+   "tier": 3
+  },
+  {
+   "answer": "Bridgestone Golf",
+   "tier": 3
+  },
+  {
+   "answer": "Ben Hogan",
+   "tier": 3
+  },
+  {
+   "answer": "MacGregor",
+   "tier": 3
+  },
+  {
+   "answer": "FootJoy",
+   "tier": 3
+  },
+  {
+   "answer": "Ecco Golf",
+   "tier": 3
+  },
+  {
+   "answer": "Galvin Green",
+   "tier": 3
+  },
+  {
+   "answer": "Peter Millar",
+   "tier": 3
+  },
+  {
+   "answer": "J Lindeberg",
+   "tier": 3
+  },
+  {
+   "answer": "Greyson",
+   "tier": 3
+  },
+  {
+   "answer": "Travis Mathew",
+   "tier": 3
+  },
+  {
+   "answer": "Bushnell",
+   "tier": 3
+  },
+  {
+   "answer": "Sun Mountain",
+   "tier": 3
+  },
+  {
+   "answer": "Vessel",
+   "tier": 3
+  },
+  {
+   "answer": "SG",
+   "tier": 3,
+   "aliases": [
+    "Sanspareils Greenlands"
+   ]
+  },
+  {
+   "answer": "SS",
+   "tier": 3,
+   "aliases": [
+    "Sareen Sports"
+   ]
+  },
+  {
+   "answer": "MRF",
+   "tier": 3
+  },
+  {
+   "answer": "Spartan",
+   "tier": 3
+  },
+  {
+   "answer": "Masuri",
+   "tier": 3
+  },
+  {
+   "answer": "Shrey",
+   "tier": 3
+  },
+  {
+   "answer": "Albion",
+   "tier": 3
+  },
+  {
+   "answer": "Aero",
+   "tier": 3
+  },
+  {
+   "answer": "Moonwalkr",
+   "tier": 3
+  },
+  {
+   "answer": "Duke's",
+   "tier": 3
+  },
+  {
+   "answer": "Readers",
+   "tier": 3
+  },
+  {
+   "answer": "Woodworm",
+   "tier": 3
+  },
+  {
+   "answer": "Hunts County",
+   "tier": 3
+  },
+  {
+   "answer": "Salix",
+   "tier": 3
+  },
+  {
+   "answer": "Newbery",
+   "tier": 3
+  },
+  {
+   "answer": "Chase",
+   "tier": 3
+  },
+  {
+   "answer": "Ton",
+   "tier": 3
+  },
+  {
+   "answer": "BAS",
+   "tier": 3,
+   "aliases": [
+    "BAS Vampire"
+   ]
+  },
+  {
+   "answer": "Sanspareil",
+   "tier": 3
+  },
+  {
+   "answer": "Marucci",
+   "tier": 3
+  },
+  {
+   "answer": "Victus",
+   "tier": 3
+  },
+  {
+   "answer": "Old Hickory",
+   "tier": 3
+  },
+  {
+   "answer": "Nokona",
+   "tier": 3
+  },
+  {
+   "answer": "Demarini",
+   "tier": 3
+  },
+  {
+   "answer": "Worth",
+   "tier": 3
+  },
+  {
+   "answer": "Riddell",
+   "tier": 3
+  },
+  {
+   "answer": "Schutt",
+   "tier": 3
+  },
+  {
+   "answer": "Xenith",
+   "tier": 3
+  },
+  {
+   "answer": "Cutters",
+   "tier": 3
+  },
+  {
+   "answer": "Shock Doctor",
+   "tier": 3
+  },
+  {
+   "answer": "Warrior",
+   "tier": 3,
+   "aliases": [
+    "Warrior Hockey"
+   ]
+  },
+  {
+   "answer": "Sherwood",
+   "tier": 3
+  },
+  {
+   "answer": "Graf",
+   "tier": 3
+  },
+  {
+   "answer": "True",
+   "tier": 3,
+   "aliases": [
+    "True Hockey"
+   ]
+  },
+  {
+   "answer": "Koho",
+   "tier": 3
+  },
+  {
+   "answer": "Brine",
+   "tier": 3
+  },
+  {
+   "answer": "STX",
+   "tier": 3
+  },
+  {
+   "answer": "Maverik",
+   "tier": 3
+  },
+  {
+   "answer": "Cascade",
+   "tier": 3
+  },
+  {
+   "answer": "ECD",
+   "tier": 3
+  },
+  {
+   "answer": "Title",
+   "tier": 3,
+   "aliases": [
+    "Title Boxing"
+   ]
+  },
+  {
+   "answer": "Cleto Reyes",
+   "tier": 3,
+   "aliases": [
+    "Reyes"
+   ]
+  },
+  {
+   "answer": "Winning",
+   "tier": 3
+  },
+  {
+   "answer": "Hayabusa",
+   "tier": 3
+  },
+  {
+   "answer": "Venum",
+   "tier": 3
+  },
+  {
+   "answer": "Twins",
+   "tier": 3,
+   "aliases": [
+    "Twins Special"
+   ]
+  },
+  {
+   "answer": "Fairtex",
+   "tier": 3
+  },
+  {
+   "answer": "Rival",
+   "tier": 3
+  },
+  {
+   "answer": "Ringside",
+   "tier": 3
+  },
+  {
+   "answer": "Sting",
+   "tier": 3
+  },
+  {
+   "answer": "Grant",
+   "tier": 3
+  },
+  {
+   "answer": "Hatton",
+   "tier": 3,
+   "aliases": [
+    "Hatton Boxing"
+   ]
+  },
+  {
+   "answer": "RDX",
+   "tier": 3
+  },
+  {
+   "answer": "Bad Boy",
+   "tier": 3
+  },
+  {
+   "answer": "Tapout",
+   "tier": 3
+  },
+  {
+   "answer": "Hardcore Training",
+   "tier": 3
+  },
+  {
+   "answer": "Rogue",
+   "tier": 3,
+   "aliases": [
+    "Rogue Fitness"
+   ]
+  },
+  {
+   "answer": "Eleiko",
+   "tier": 3
+  },
+  {
+   "answer": "Concept2",
+   "tier": 3
+  },
+  {
+   "answer": "Peloton",
+   "tier": 3
+  },
+  {
+   "answer": "Technogym",
+   "tier": 3
+  },
+  {
+   "answer": "Life Fitness",
+   "tier": 3
+  },
+  {
+   "answer": "Precor",
+   "tier": 3
+  },
+  {
+   "answer": "NordicTrack",
+   "tier": 3
+  },
+  {
+   "answer": "Bowflex",
+   "tier": 3
+  },
+  {
+   "answer": "Schwinn",
+   "tier": 3
+  },
+  {
+   "answer": "Hammer Strength",
+   "tier": 3
+  },
+  {
+   "answer": "Lifeline Fitness",
+   "tier": 3
+  },
+  {
+   "answer": "TRX",
+   "tier": 3
+  },
+  {
+   "answer": "Theraband",
+   "tier": 3
+  },
+  {
+   "answer": "Manduka",
+   "tier": 3
+  },
+  {
+   "answer": "Liforme",
+   "tier": 3
+  },
+  {
+   "answer": "Gaiam",
+   "tier": 3
+  },
+  {
+   "answer": "Jade Yoga",
+   "tier": 3
+  },
+  {
+   "answer": "Hyperice",
+   "tier": 3
+  },
+  {
+   "answer": "Theragun",
+   "tier": 3,
+   "aliases": [
+    "Therabody"
+   ]
+  },
+  {
+   "answer": "Rumble Roller",
+   "tier": 3
+  },
+  {
+   "answer": "Trigger Point",
+   "tier": 3
+  },
+  {
+   "answer": "Blackroll",
+   "tier": 3
+  },
+  {
+   "answer": "Ivy Park",
+   "tier": 3
+  },
+  {
+   "answer": "Yeezy",
+   "tier": 3
+  },
+  {
+   "answer": "Fear of God Essentials",
+   "tier": 3,
+   "aliases": [
+    "Fear of God"
+   ]
+  },
+  {
+   "answer": "Vuori",
+   "tier": 3
+  },
+  {
+   "answer": "Outdoor Voices",
+   "tier": 3
+  },
+  {
+   "answer": "Beyond Yoga",
+   "tier": 3
+  },
+  {
+   "answer": "Athleta",
+   "tier": 3
+  },
+  {
+   "answer": "Fabletics",
+   "tier": 3
+  },
+  {
+   "answer": "Girlfriend Collective",
+   "tier": 3
+  },
+  {
+   "answer": "P.E Nation",
+   "tier": 3
+  },
+  {
+   "answer": "LSKD",
+   "tier": 3
+  },
+  {
+   "answer": "Stax",
+   "tier": 3
+  },
+  {
+   "answer": "Ryderwear",
+   "tier": 3
+  },
+  {
+   "answer": "Rockwear",
+   "tier": 3
+  },
+  {
+   "answer": "Lorna Jane",
+   "tier": 3
+  },
+  {
+   "answer": "Running Bare",
+   "tier": 3
+  },
+  {
+   "answer": "Nimble",
+   "tier": 3
+  },
+  {
+   "answer": "Elle Sport",
+   "tier": 3,
+   "aliases": [
+    "Elle Sport Basic"
+   ]
+  },
+  {
+   "answer": "Bandier",
+   "tier": 3
+  },
+  {
+   "answer": "Varley",
+   "tier": 3
+  },
+  {
+   "answer": "Year of Ours",
+   "tier": 3
+  },
+  {
+   "answer": "Splits59",
+   "tier": 3
+  },
+  {
+   "answer": "Koral",
+   "tier": 3
+  },
+  {
+   "answer": "Tracksmith",
+   "tier": 3
+  },
+  {
+   "answer": "Satisfy",
+   "tier": 3
+  },
+  {
+   "answer": "Bandit",
+   "tier": 3
+  },
+  {
+   "answer": "Ciele",
+   "tier": 3
+  },
+  {
+   "answer": "Janji",
+   "tier": 3
+  },
+  {
+   "answer": "Soar",
+   "tier": 3,
+   "aliases": [
+    "Soar Running"
+   ]
+  },
+  {
+   "answer": "District Vision",
+   "tier": 3
+  },
+  {
+   "answer": "Represent 247",
+   "tier": 3
+  },
+  {
+   "answer": "YoungLA",
+   "tier": 3
+  },
+  {
+   "answer": "Alphalete",
+   "tier": 3
+  },
+  {
+   "answer": "Buffbunny",
+   "tier": 3
+  },
+  {
+   "answer": "NVGTN",
+   "tier": 3
+  },
+  {
+   "answer": "Echt",
+   "tier": 3
+  },
+  {
+   "answer": "Oner Active",
+   "tier": 3
+  },
+  {
+   "answer": "Bo+Tee",
+   "tier": 3,
+   "aliases": [
+    "Bo and Tee"
+   ]
+  },
+  {
+   "answer": "TALA",
+   "tier": 3
+  },
+  {
+   "answer": "Adanola",
+   "tier": 3
+  },
+  {
+   "answer": "Set Active",
+   "tier": 3
+  },
+  {
+   "answer": "Free People Movement",
+   "tier": 3,
+   "aliases": [
+    "FP Movement"
+   ]
+  },
+  {
+   "answer": "Aerie Offline",
+   "tier": 3,
+   "aliases": [
+    "Offline"
+   ]
+  },
+  {
+   "answer": "Old Navy Active",
+   "tier": 3
+  },
+  {
+   "answer": "Kmart Active",
+   "tier": 3,
+   "aliases": [
+    "Kmart Activewear"
+   ]
+  },
+  {
+   "answer": "Target Active",
+   "tier": 3
+  },
+  {
+   "answer": "Erreà",
+   "tier": 3
+  },
+  {
+   "answer": "Legea",
+   "tier": 3
+  },
+  {
+   "answer": "Givova",
+   "tier": 3
+  },
+  {
+   "answer": "Zeus",
+   "tier": 3
+  },
+  {
+   "answer": "Uhlsport",
+   "tier": 3
+  },
+  {
+   "answer": "Reusch",
+   "tier": 3
+  },
+  {
+   "answer": "Sells",
+   "tier": 3
+  },
+  {
+   "answer": "Stanno",
+   "tier": 3
+  },
+  {
+   "answer": "Craft",
+   "tier": 3
+  },
+  {
+   "answer": "Bjorn Borg",
+   "tier": 3
+  },
+  {
+   "answer": "BLK",
+   "tier": 3
+  },
+  {
+   "answer": "Classic Sportswear",
+   "tier": 3
+  },
+  {
+   "answer": "Kukri",
+   "tier": 3
+  },
+  {
+   "answer": "Samurai",
+   "tier": 3
+  },
+  {
+   "answer": "Rhino Rugby",
+   "tier": 3
+  },
+  {
+   "answer": "Burley",
+   "tier": 3,
+   "aliases": [
+    "Burley Sekem"
+   ]
+  },
+  {
+   "answer": "Baden",
+   "tier": 3
+  },
+  {
+   "answer": "Tachikara",
+   "tier": 3
+  },
+  {
+   "answer": "Gala",
+   "tier": 3
+  },
+  {
+   "answer": "Derbystar",
+   "tier": 3
+  },
+  {
+   "answer": "Topper",
+   "tier": 3
+  },
+  {
+   "answer": "Olympikus",
+   "tier": 3
+  },
+  {
+   "answer": "Athleta Brazil",
+   "tier": 3
+  },
+  {
+   "answer": "Charly",
+   "tier": 3
+  },
+  {
+   "answer": "Pirma",
+   "tier": 3
+  },
+  {
+   "answer": "Anaconda",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A shop that sells the gear, not a brand of it. The deep allows it, as it did for Rebel."
+    }
+   ]
+  },
+  {
+   "answer": "Paddy Pallin",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A shop that sells the gear, not a brand of it. The deep allows it, as it did for Rebel."
+    }
+   ]
+  },
+  {
+   "answer": "Intersport",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A shop that sells the gear, not a brand of it. The deep allows it, as it did for Rebel."
+    }
+   ]
+  },
+  {
+   "answer": "JD Sports",
+   "tier": 4,
+   "aliases": [
+    "JD"
+   ],
+   "lenient": [
+    {
+     "line": "A shop that sells the gear, not a brand of it. The deep allows it, as it did for Rebel."
+    }
+   ]
+  },
+  {
+   "answer": "Foot Locker",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A shop that sells the gear, not a brand of it. The deep allows it, as it did for Rebel."
+    }
+   ]
+  },
+  {
+   "answer": "Sports Direct",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A shop that sells the gear, not a brand of it. The deep allows it, as it did for Rebel."
+    }
+   ]
+  },
+  {
+   "answer": "Dick's Sporting Goods",
+   "tier": 4,
+   "aliases": [
+    "Dicks"
+   ],
+   "lenient": [
+    {
+     "line": "A shop that sells the gear, not a brand of it. The deep allows it, as it did for Rebel."
+    }
+   ]
+  },
+  {
+   "answer": "Platypus",
+   "tier": 4,
+   "aliases": [
+    "Platypus Shoes"
+   ],
+   "lenient": [
+    {
+     "line": "A shop that sells the gear, not a brand of it. The deep allows it, as it did for Rebel."
+    }
+   ]
+  },
+  {
+   "answer": "Hype DC",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A shop that sells the gear, not a brand of it. The deep allows it, as it did for Rebel."
+    }
+   ]
+  },
+  {
+   "answer": "Athlete's Foot",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A shop that sells the gear, not a brand of it. The deep allows it, as it did for Rebel."
+    }
+   ]
+  },
+  {
+   "answer": "Amart",
+   "tier": 4,
+   "aliases": [
+    "Amart Sports"
+   ],
+   "lenient": [
+    {
+     "line": "A shop that sells the gear, not a brand of it. The deep allows it, as it did for Rebel."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Shoes",
+   "aliases": [
+    "Sneakers",
+    "Runners",
+    "Trainers",
+    "Sportswear",
+    "Shop",
+    "Clothes",
+    "Brand"
+   ],
+   "reason": "Which brand? The deep wants a name."
+  }
+ ],
+ "section": "Business"
+}

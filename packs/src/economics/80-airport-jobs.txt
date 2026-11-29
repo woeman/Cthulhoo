@@ -1,0 +1,39 @@
+id: economics-airport-jobs
+text: Name a job at an airport.
+flavor: The flight was called hours ago. The gate is open. Something is still boarding, very slowly, from the water.
+rules: Any job done at or around an airport, in the terminal, on the runway or in the air.
+section: Business
+---
+1 Pilot | Pilots | Captain | Co-pilot | First officer
+1 Flight attendant | Cabin crew | Air hostess | Steward | Stewardess | Flight crew
+1 Security | Security guard | Security officer | Bag screener | Screening officer
+1 Check-in | Check-in staff | Check-in desk | Ground staff | Airline staff | Customer service
+1 Air traffic controller | Air traffic control | ATC
+1 Baggage handler | Bag handler | Ramp worker | Luggage handler
+2 Customs officer | Border Force officer | Immigration officer | Border officer | Biosecurity officer | Customs | Border Force | Immigration | Quarantine
+2 Mechanic | Aircraft engineer | Engineer | Aircraft maintenance engineer
+2 Cleaner | Cleaners | Plane cleaner | Toilet cleaner
+2 Shop assistant | Duty-free worker | Retail worker | Cashier
+2 Barista | Cafe worker | Chef | Waiter | Food court worker | Bartender
+2 Firefighter | Airport firefighter | Aviation firefighter | Paramedic
+2 Police | Federal police | AFP officer | Sniffer dog handler | Dog handler | Detector dog handler
+2 Refueller | Fuel worker | Tanker driver
+2 Taxi driver | Uber driver | Shuttle driver | Bus driver | Car park attendant | Valet
+2 Gate agent | Boarding staff | Gate staff
+2 Marshaller | Ramp marshal | Ground marshal | Person with the glowing wands
+2 Tug driver | Pushback driver | Tow tractor driver
+2 Caterer | Airline catering | Flight kitchen worker
+2 Information desk | Concierge | Lounge staff | Lounge host
+2 Car hire staff | Rental car agent | Currency exchange worker | Car hire | Car rental
+2 Cargo worker | Freight handler | Forklift driver | Courier | Cargo | Freight
+2 Weather forecaster | Meteorologist
+2 Manager | Airport manager | Operations manager | Duty manager
+2 Wheelchair assistant | Special assistance | Disability support
+2 Announcer | PA announcer | Gate announcer
+2 Electrician | Plumber | Builder | Runway maintenance | Lighting technician
+2 De-icer | De-icing crew
+2 Chaplain | First aid officer | Nurse | Doctor
+3 Load controller | Loadmaster | Load planner :: A load controller works out where bags and cargo go so the plane is balanced, because a badly balanced plane can't fly safely.
+3 Air marshal | Sky marshal :: Air security officers fly undercover on some flights, sitting among passengers.
+6 Bird controller | Wildlife officer | Bird scarer | Wildlife hazard officer :: Airports hire wildlife officers to scare birds off runways with noise, lights and dogs, because a bird strike can wreck a jet engine.
+x Passenger | Tourist | Plane | Suitcase :: Not a job. Name someone who works there.

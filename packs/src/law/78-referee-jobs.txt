@@ -1,0 +1,38 @@
+id: law-referee-jobs
+text: Name something a referee or umpire does during a game.
+flavor: The referee in the drowned stadium blows his whistle every hour. Nobody knows which game he's still watching.
+rules: Any job, call, signal or decision a referee, umpire or match official makes in any sport.
+section: Courts
+---
+1 Blow the whistle | Whistle | Blows whistle | Blowing the whistle
+1 Give a free kick | Free kick | Penalty | Award a penalty | Penalty kick | Free throw
+1 Send someone off | Red card | Send off | Sin bin | Yellow card | Give a card
+1 Make calls | Make decisions | Decide | Call it | Rule on it | Judge
+1 Keep time | Timekeeping | Stop the clock | Time | Start the game | End the game | Full time | Half time
+1 Call a foul | Foul | Fouls | Call fouls
+2 Give someone out | Out | Raise the finger | LBW | Call out
+2 Signal a goal | Signal a try | Goal | Try | Award a goal | Score
+2 Bounce the ball | Ball up | Throw the ball up | Centre bounce | Toss the coin | Coin toss
+2 Offside | Call offside | Flag | Wave the flag | Linesman
+2 Warn players | Warning | Caution | Talk to the captains
+2 Advantage | Play on | Play advantage
+2 Check the video | Video review | VAR | DRS | Send it upstairs | Bunker
+2 Count | Count the boxer | Count to ten | Counting
+2 Signal a wide | No ball | Wide | Signal a four | Signal a six | Four | Six
+2 Scrum | Call a scrum | Line-out | Throw in | Corner | Goal kick
+2 Check equipment | Check boots | Check the ball | Inspect the pitch
+2 Stop the fight | Break up fights | Separate players | Stop fights
+2 Run | Running | Keep up with play
+2 Enforce the rules | Apply the rules | Follow the rules | Know the rules
+2 Write a report | Report players | Match report | Report a player
+2 Shake hands | Talk to coaches | Talk to players
+2 Get yelled at | Get abused | Copping it | Cop abuse
+2 Step | Travel | Travelling | Double dribble | Held ball | Holding the ball
+2 Fault | Call faults | Let | Call a let | Line calls | Call it in | Call it out
+2 Mark | Give a mark | Pay a mark | 50-metre penalty | Fifty
+2 Stoppage time | Add injury time | Extra time | Added time
+2 Water break | Injury break | Stop for injuries | Call the trainer | Injury | Injuries | Stop play
+3 Hawk-Eye :: Hawk-Eye, ball-tracking cameras, now decides line calls in top tennis and checks LBWs in cricket.
+3 Hand signals | Signals :: Cricket umpires signal with their arms: one finger raised for out, both arms raised for six.
+6 Third umpire | TV umpire :: Test cricket's first TV-replay decision was in Durban in 1992, when the third umpire gave Sachin Tendulkar run out.
+x Score a goal | Play | Kick the ball | Win :: That's what players do.

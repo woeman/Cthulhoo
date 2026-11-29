@@ -1,0 +1,1918 @@
+{
+ "id": "history-famous-dogs",
+ "text": "Name a famous dog, real or fictional.",
+ "category": "misc",
+ "flavor": "Something howls on the shore when the tide is wrong. Good dogs know. Good dogs always know.",
+ "rules": "Any named dog from history, film, TV, books, cartoons or the news, by its name.",
+ "answers": [
+  {
+   "answer": "Scooby-Doo",
+   "aliases": [
+    "Scooby",
+    "Scoob",
+    "Scooby Dooby Doo",
+    "Scoobie Doo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Snoopy",
+   "aliases": [
+    "Snoopy dog"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lassie",
+   "aliases": [
+    "Lassie Come Home"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bluey",
+   "aliases": [
+    "Bluey Heeler",
+    "Bluey the dog"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pluto",
+   "aliases": [
+    "Pluto the dog",
+    "Pluto Pup"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Goofy",
+   "aliases": [
+    "Goofy dog",
+    "Dippy Dawg"
+   ],
+   "tier": 1,
+   "lore": "Goofy is a dog, though he wears a hat and drives a car. Pluto is the one on a lead."
+  },
+  {
+   "answer": "Red Dog",
+   "aliases": [
+    "Koko",
+    "Red Dog Pilbara",
+    "Tally Ho",
+    "Red Dog of the Pilbara",
+    "Koko the kelpie"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Clifford",
+   "aliases": [
+    "Clifford the Big Red Dog",
+    "Big Red Dog"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bingo Heeler",
+   "tier": 2,
+   "aliases": [
+    "Bingo"
+   ]
+  },
+  {
+   "answer": "Bandit",
+   "tier": 2,
+   "aliases": [
+    "Bandit Heeler",
+    "Bluey's dad"
+   ]
+  },
+  {
+   "answer": "Chilli",
+   "tier": 2,
+   "aliases": [
+    "Chilli Heeler",
+    "Bluey's mum"
+   ]
+  },
+  {
+   "answer": "Hachiko",
+   "aliases": [
+    "Hachi",
+    "Hachi: A Dog's Tale",
+    "Hachi the Akita"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Laika",
+   "aliases": [
+    "Space dog Laika",
+    "Muttnik",
+    "Kudryavka"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toto",
+   "aliases": [
+    "Toto from Oz"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Beethoven",
+   "aliases": [
+    "Beethoven the St Bernard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marley",
+   "aliases": [
+    "Marley and Me"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rin Tin Tin",
+   "aliases": [
+    "Rinty"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gromit",
+   "aliases": [
+    "Wallace and Gromit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Odie",
+   "aliases": [
+    "Odie from Garfield"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Santa's Little Helper",
+   "tier": 2
+  },
+  {
+   "answer": "Brian",
+   "aliases": [
+    "Brian Griffin",
+    "Brian from Family Guy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scrappy-Doo",
+   "aliases": [
+    "Scrappy",
+    "Scrappy Dappy Doo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hooch",
+   "aliases": [
+    "Turner and Hooch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Air Bud",
+   "aliases": [
+    "Buddy",
+    "Buddy the golden retriever"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Old Yeller",
+   "aliases": [
+    "Ol' Yeller"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pongo",
+   "tier": 2,
+   "aliases": [
+    "101 Dalmatians",
+    "Dalmatians",
+    "One Hundred and One Dalmatians",
+    "Pongo and Missis",
+    "Missis"
+   ]
+  },
+  {
+   "answer": "Perdita",
+   "tier": 2,
+   "aliases": [
+    "Perdy"
+   ]
+  },
+  {
+   "answer": "Lucky",
+   "tier": 2,
+   "aliases": [
+    "Lucky from Bluey"
+   ]
+  },
+  {
+   "answer": "Patch",
+   "tier": 2
+  },
+  {
+   "answer": "Rolly",
+   "tier": 2
+  },
+  {
+   "answer": "Penny",
+   "tier": 2
+  },
+  {
+   "answer": "Freckles",
+   "tier": 2
+  },
+  {
+   "answer": "Dug",
+   "aliases": [
+    "Dug from Up",
+    "Dug the dog"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bolt",
+   "aliases": [
+    "Bolt the dog"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Slinky",
+   "aliases": [
+    "Slinky Dog",
+    "Slink"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hound of the Baskervilles",
+   "aliases": [
+    "The Hound",
+    "Baskerville hound"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fang",
+   "aliases": [
+    "Fang the boarhound",
+    "Hagrid's dog"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fluffy",
+   "aliases": [
+    "Fluffy the three-headed dog"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cerberus",
+   "aliases": [
+    "Kerberos",
+    "Cerberos"
+   ],
+   "tier": 2,
+   "lore": "The three-headed hound of the underworld. The deep keeps him fed."
+  },
+  {
+   "answer": "Gnasher",
+   "aliases": [
+    "Gnipper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dogmatix",
+   "aliases": [
+    "Idefix"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snowy",
+   "aliases": [
+    "Milou",
+    "Tintin's dog"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spot",
+   "aliases": [
+    "Spot the Dog",
+    "Where's Spot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Muttley",
+   "tier": 2
+  },
+  {
+   "answer": "Droopy",
+   "aliases": [
+    "Droopy Dog"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Huckleberry Hound",
+   "aliases": [
+    "Huckleberry",
+    "Huck"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Courage",
+   "aliases": [
+    "Courage the Cowardly Dog"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jake",
+   "aliases": [
+    "Jake the Dog",
+    "Jake from Adventure Time"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blue",
+   "aliases": [
+    "Blue's Clues",
+    "Blue from Blue's Clues"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chase",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A Paw Patrol pup. The deep has watched more of it than it will admit."
+    }
+   ]
+  },
+  {
+   "answer": "Marshall",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A Paw Patrol pup. The deep has watched more of it than it will admit."
+    }
+   ]
+  },
+  {
+   "answer": "Skye",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A Paw Patrol pup. The deep has watched more of it than it will admit."
+    }
+   ]
+  },
+  {
+   "answer": "Rubble",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A Paw Patrol pup. The deep has watched more of it than it will admit."
+    }
+   ]
+  },
+  {
+   "answer": "Rocky",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A Paw Patrol pup. The deep has watched more of it than it will admit."
+    }
+   ]
+  },
+  {
+   "answer": "Zuma",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A Paw Patrol pup. The deep has watched more of it than it will admit."
+    }
+   ]
+  },
+  {
+   "answer": "Everest",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A Paw Patrol pup. The deep has watched more of it than it will admit."
+    }
+   ]
+  },
+  {
+   "answer": "Astro",
+   "aliases": [
+    "Astro Jetson"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "K-9",
+   "aliases": [
+    "K9 from Doctor Who"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wishbone",
+   "aliases": [
+    "Wishbone the dog"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eddie",
+   "aliases": [
+    "Moose",
+    "Eddie from Frasier"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Comet",
+   "aliases": [
+    "Comet Tanner"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Benji",
+   "aliases": [
+    "Benjy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lady",
+   "tier": 2,
+   "aliases": [
+    "Lady and the Tramp"
+   ]
+  },
+  {
+   "answer": "Tramp",
+   "tier": 2
+  },
+  {
+   "answer": "Bouncer",
+   "aliases": [
+    "Bouncer from Neighbours"
+   ],
+   "tier": 2,
+   "lore": "The dog of Neighbours, who once dreamed his own wedding in 1990."
+  },
+  {
+   "answer": "Napoleon",
+   "tier": 3
+  },
+  {
+   "answer": "Lafayette",
+   "tier": 3
+  },
+  {
+   "answer": "Nymeria",
+   "tier": 3,
+   "aliases": [
+    "Direwolves"
+   ]
+  },
+  {
+   "answer": "Ghost",
+   "tier": 3
+  },
+  {
+   "answer": "Grey Wind",
+   "tier": 3
+  },
+  {
+   "answer": "Summer",
+   "tier": 3
+  },
+  {
+   "answer": "Shaggydog",
+   "tier": 3
+  },
+  {
+   "answer": "Fala",
+   "tier": 2,
+   "aliases": [
+    "Murray the Outlaw of Falahill"
+   ]
+  },
+  {
+   "answer": "Checkers",
+   "tier": 2,
+   "aliases": [
+    "Checkers speech"
+   ]
+  },
+  {
+   "answer": "Millie",
+   "tier": 2
+  },
+  {
+   "answer": "Barney",
+   "tier": 2
+  },
+  {
+   "answer": "Bo",
+   "tier": 2,
+   "aliases": [
+    "Bo Obama",
+    "Sunny Obama"
+   ]
+  },
+  {
+   "answer": "Sunny",
+   "tier": 2
+  },
+  {
+   "answer": "Champ",
+   "tier": 2
+  },
+  {
+   "answer": "Major",
+   "tier": 2
+  },
+  {
+   "answer": "Buddy Clinton",
+   "tier": 2,
+   "aliases": [
+    "Buddy the Labrador"
+   ]
+  },
+  {
+   "answer": "Him and Her",
+   "tier": 2
+  },
+  {
+   "answer": "Rex Reagan",
+   "tier": 2,
+   "aliases": [
+    "Lucky Reagan"
+   ]
+  },
+  {
+   "answer": "Laddie Boy",
+   "tier": 2
+  },
+  {
+   "answer": "Shadow",
+   "tier": 3,
+   "aliases": [
+    "Homeward Bound"
+   ]
+  },
+  {
+   "answer": "Chance",
+   "tier": 3
+  },
+  {
+   "answer": "Toby",
+   "tier": 3
+  },
+  {
+   "answer": "Mr Pickles",
+   "tier": 3,
+   "aliases": [
+    "Kevin the dog"
+   ]
+  },
+  {
+   "answer": "Spike",
+   "aliases": [
+    "Spike Bulldog"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Krypto",
+   "aliases": [
+    "Krypto the Superdog"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ace",
+   "aliases": [
+    "Bat-Hound",
+    "Ace the Bat-Hound"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Max",
+   "tier": 3,
+   "aliases": [
+    "Max from Secret Life of Pets",
+    "Max the Grinch's dog"
+   ]
+  },
+  {
+   "answer": "Duke",
+   "tier": 3,
+   "aliases": [
+    "Secret Life of Pets"
+   ]
+  },
+  {
+   "answer": "Gidget",
+   "tier": 3
+  },
+  {
+   "answer": "Snowball",
+   "tier": 3
+  },
+  {
+   "answer": "Belka",
+   "tier": 2
+  },
+  {
+   "answer": "Strelka",
+   "tier": 2
+  },
+  {
+   "answer": "Balto",
+   "tier": 2
+  },
+  {
+   "answer": "Togo",
+   "tier": 2
+  },
+  {
+   "answer": "Greyfriars Bobby",
+   "aliases": [
+    "Bobby",
+    "Bobby of Greyfriars"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sergeant Stubby",
+   "aliases": [
+    "Stubby"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bum",
+   "aliases": [
+    "Bummer and Lazarus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gelert",
+   "aliases": [
+    "Beddgelert"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Argos",
+   "aliases": [
+    "Argus",
+    "Odysseus's dog"
+   ],
+   "tier": 2,
+   "lore": "Odysseus' old dog, who knew his master after twenty years, wagged his tail, and died."
+  },
+  {
+   "answer": "Nana",
+   "aliases": [
+    "Nana from Peter Pan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bullseye",
+   "tier": 2
+  },
+  {
+   "answer": "Cujo",
+   "aliases": [
+    "Cujo the St Bernard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "White Fang",
+   "tier": 2
+  },
+  {
+   "answer": "Buck",
+   "aliases": [
+    "Call of the Wild"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rowlf",
+   "aliases": [
+    "Rowlf the dog"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sparky",
+   "tier": 3
+  },
+  {
+   "answer": "Dogbert",
+   "tier": 3
+  },
+  {
+   "answer": "Underdog",
+   "tier": 2
+  },
+  {
+   "answer": "Deputy Dawg",
+   "tier": 3
+  },
+  {
+   "answer": "Hong Kong Phooey",
+   "aliases": [
+    "Penrod Pooch"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spuds MacKenzie",
+   "aliases": [
+    "Spuds"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nipper",
+   "aliases": [
+    "His Master's Voice",
+    "HMV dog"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Uggie",
+   "tier": 3
+  },
+  {
+   "answer": "Higgins",
+   "tier": 3
+  },
+  {
+   "answer": "Petey",
+   "aliases": [
+    "Pete the Pup"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Arfur",
+   "tier": 3
+  },
+  {
+   "answer": "Ein",
+   "tier": 3
+  },
+  {
+   "answer": "Rex",
+   "aliases": [
+    "Inspector Rex",
+    "Kommissar Rex",
+    "Rex the dog"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jock",
+   "tier": 3,
+   "aliases": [
+    "Si and Am"
+   ]
+  },
+  {
+   "answer": "Trusty",
+   "tier": 3
+  },
+  {
+   "answer": "Peg",
+   "tier": 3
+  },
+  {
+   "answer": "Copper",
+   "tier": 3,
+   "aliases": [
+    "The Fox and the Hound"
+   ]
+  },
+  {
+   "answer": "Chief",
+   "tier": 3
+  },
+  {
+   "answer": "Dodger",
+   "tier": 3,
+   "aliases": [
+    "Oliver & Company"
+   ]
+  },
+  {
+   "answer": "Francis",
+   "tier": 3
+  },
+  {
+   "answer": "Rita",
+   "tier": 3
+  },
+  {
+   "answer": "Einstein",
+   "tier": 3
+  },
+  {
+   "answer": "Tito",
+   "tier": 3
+  },
+  {
+   "answer": "Bruiser",
+   "aliases": [
+    "Bruiser Woods"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Frank",
+   "aliases": [
+    "Frank the pug",
+    "Men in Black dog"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mr Peabody",
+   "aliases": [
+    "Peabody",
+    "Sherman"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Boomer",
+   "tier": 3
+  },
+  {
+   "answer": "Rusty",
+   "tier": 3
+  },
+  {
+   "answer": "Rufus",
+   "tier": 3
+  },
+  {
+   "answer": "Stinky",
+   "tier": 3
+  },
+  {
+   "answer": "Satchel",
+   "tier": 3
+  },
+  {
+   "answer": "Butch",
+   "tier": 3
+  },
+  {
+   "answer": "Spike and Tyke",
+   "tier": 3
+  },
+  {
+   "answer": "Tyke",
+   "tier": 3
+  },
+  {
+   "answer": "Dinky Dog",
+   "tier": 3
+  },
+  {
+   "answer": "Precious Pupp",
+   "tier": 3
+  },
+  {
+   "answer": "Mutley",
+   "tier": 3
+  },
+  {
+   "answer": "Fred Basset",
+   "tier": 3
+  },
+  {
+   "answer": "Hairy Maclary",
+   "tier": 3
+  },
+  {
+   "answer": "Schnitzel von Krumm",
+   "tier": 3,
+   "aliases": [
+    "Hairy Maclary from Donaldson's Dairy"
+   ]
+  },
+  {
+   "answer": "Bottomley Potts",
+   "tier": 3
+  },
+  {
+   "answer": "Hercules Morse",
+   "tier": 3
+  },
+  {
+   "answer": "Muffin McLay",
+   "tier": 3
+  },
+  {
+   "answer": "Bitzer Maloney",
+   "tier": 3
+  },
+  {
+   "answer": "Scarface Claw",
+   "tier": 3
+  },
+  {
+   "answer": "Pickles",
+   "tier": 3,
+   "aliases": [
+    "Pickles the dog"
+   ]
+  },
+  {
+   "answer": "Station Jim",
+   "tier": 3
+  },
+  {
+   "answer": "Rags",
+   "tier": 3
+  },
+  {
+   "answer": "Smoky",
+   "tier": 3,
+   "aliases": [
+    "Smoky the Yorkie"
+   ]
+  },
+  {
+   "answer": "Chips",
+   "tier": 3,
+   "aliases": [
+    "Chips the war dog"
+   ]
+  },
+  {
+   "answer": "Gander",
+   "tier": 3
+  },
+  {
+   "answer": "Judy",
+   "tier": 3,
+   "aliases": [
+    "Judy the pointer"
+   ]
+  },
+  {
+   "answer": "Antis",
+   "tier": 3
+  },
+  {
+   "answer": "Bamse",
+   "tier": 3
+  },
+  {
+   "answer": "Nemo",
+   "tier": 3
+  },
+  {
+   "answer": "Cairo",
+   "tier": 3,
+   "aliases": [
+    "Cairo the SEAL dog"
+   ]
+  },
+  {
+   "answer": "Sallie",
+   "tier": 3
+  },
+  {
+   "answer": "Dorado",
+   "tier": 3
+  },
+  {
+   "answer": "Roselle",
+   "tier": 3
+  },
+  {
+   "answer": "Endal",
+   "tier": 3
+  },
+  {
+   "answer": "Mancs",
+   "tier": 3
+  },
+  {
+   "answer": "Barry",
+   "tier": 3,
+   "aliases": [
+    "Barry the St Bernard"
+   ]
+  },
+  {
+   "answer": "Jack the signal dog",
+   "tier": 3
+  },
+  {
+   "answer": "Horrie the Wog Dog",
+   "tier": 3
+  },
+  {
+   "answer": "Horrie",
+   "tier": 3
+  },
+  {
+   "answer": "Sarbi",
+   "tier": 3,
+   "aliases": [
+    "Sarbi the explosives dog"
+   ]
+  },
+  {
+   "answer": "Trooper Sarbi",
+   "tier": 3
+  },
+  {
+   "answer": "Kuga",
+   "tier": 3
+  },
+  {
+   "answer": "Oddball",
+   "tier": 3
+  },
+  {
+   "answer": "Bauer",
+   "tier": 3
+  },
+  {
+   "answer": "Boatswain",
+   "tier": 3
+  },
+  {
+   "answer": "Flush",
+   "tier": 3
+  },
+  {
+   "answer": "Pilot",
+   "tier": 3
+  },
+  {
+   "answer": "Tock",
+   "tier": 3
+  },
+  {
+   "answer": "Kashtanka",
+   "tier": 3
+  },
+  {
+   "answer": "Jip",
+   "tier": 3
+  },
+  {
+   "answer": "Diogenes",
+   "tier": 3
+  },
+  {
+   "answer": "Crab",
+   "tier": 3
+  },
+  {
+   "answer": "Montmorency",
+   "tier": 3
+  },
+  {
+   "answer": "Nero",
+   "tier": 3
+  },
+  {
+   "answer": "Lump",
+   "tier": 3
+  },
+  {
+   "answer": "Snuppy",
+   "tier": 3
+  },
+  {
+   "answer": "Tillamook Cheddar",
+   "tier": 3
+  },
+  {
+   "answer": "Terry",
+   "tier": 3,
+   "aliases": [
+    "Terry the Cairn"
+   ]
+  },
+  {
+   "answer": "Jiff",
+   "tier": 3
+  },
+  {
+   "answer": "Boo",
+   "tier": 3,
+   "aliases": [
+    "Boo the Pomeranian"
+   ]
+  },
+  {
+   "answer": "Doug the Pug",
+   "tier": 3,
+   "aliases": [
+    "Doug"
+   ]
+  },
+  {
+   "answer": "Tuna",
+   "tier": 3,
+   "aliases": [
+    "Tuna the chiweenie"
+   ]
+  },
+  {
+   "answer": "Marnie",
+   "tier": 3
+  },
+  {
+   "answer": "Bunsen",
+   "tier": 3
+  },
+  {
+   "answer": "Mishka",
+   "tier": 3
+  },
+  {
+   "answer": "Bobbie the Wonder Dog",
+   "aliases": [
+    "Bobbie"
+   ],
+   "tier": 6,
+   "lore": "In 1924 a collie lost on a road trip in Indiana walked home 2,500 miles across the Rockies to Silverton, Oregon, six months later."
+  },
+  {
+   "answer": "Peritas",
+   "tier": 6,
+   "lore": "Alexander the Great loved his dog Peritas so much that, legend says, he named a city in India after him."
+  },
+  {
+   "answer": "Owney the post office dog",
+   "tier": 6,
+   "lore": "A mutt who rode the US mail trains from 1888 and became the postal service's mascot. He toured the world and is now stuffed in the Smithsonian."
+  },
+  {
+   "answer": "Paw Patrol",
+   "tier": 2,
+   "aliases": [
+    "Ryder's pups"
+   ]
+  },
+  {
+   "answer": "Belka and Strelka",
+   "tier": 2
+  },
+  {
+   "answer": "Swansea Jack",
+   "tier": 2
+  },
+  {
+   "answer": "Owney",
+   "tier": 2
+  },
+  {
+   "answer": "Dog on the Tuckerbox",
+   "tier": 2
+  },
+  {
+   "answer": "Bob the Railway Dog",
+   "tier": 2
+  },
+  {
+   "answer": "Nemo the war dog",
+   "tier": 2
+  },
+  {
+   "answer": "Lucca",
+   "tier": 2,
+   "aliases": [
+    "Lucca the Marine dog"
+   ]
+  },
+  {
+   "answer": "Conan",
+   "tier": 2,
+   "aliases": [
+    "Conan the hero dog"
+   ]
+  },
+  {
+   "answer": "Gunner",
+   "tier": 2,
+   "aliases": [
+    "Gunner the kelpie"
+   ]
+  },
+  {
+   "answer": "Patsy Ann",
+   "tier": 2
+  },
+  {
+   "answer": "Major Biden",
+   "tier": 2,
+   "aliases": [
+    "Commander",
+    "Champ Biden"
+   ]
+  },
+  {
+   "answer": "Millie Bush",
+   "tier": 2,
+   "aliases": [
+    "Barney Bush",
+    "Miss Beazley"
+   ]
+  },
+  {
+   "answer": "Pushinka",
+   "tier": 2
+  },
+  {
+   "answer": "Liberty Ford",
+   "tier": 2,
+   "aliases": [
+    "Liberty"
+   ]
+  },
+  {
+   "answer": "Grits Carter",
+   "tier": 2
+  },
+  {
+   "answer": "King Tut",
+   "tier": 2
+  },
+  {
+   "answer": "Dash the King Charles",
+   "tier": 2
+  },
+  {
+   "answer": "Rufus Churchill",
+   "tier": 2
+  },
+  {
+   "answer": "Susan the corgi",
+   "tier": 2,
+   "aliases": [
+    "Willow",
+    "The Queen's corgis",
+    "Royal corgis",
+    "Corgis",
+    "Muick",
+    "Sandy",
+    "Candy",
+    "Vulcan"
+   ]
+  },
+  {
+   "answer": "Wellard",
+   "tier": 3
+  },
+  {
+   "answer": "Porthos",
+   "tier": 3
+  },
+  {
+   "answer": "Bullet",
+   "tier": 3,
+   "aliases": [
+    "Bullet the wonder dog"
+   ]
+  },
+  {
+   "answer": "Ruff Ruffman",
+   "tier": 3
+  },
+  {
+   "answer": "Buster",
+   "tier": 3,
+   "aliases": [
+    "Buster from Toy Story"
+   ]
+  },
+  {
+   "answer": "Zero",
+   "tier": 3,
+   "aliases": [
+    "Zero from Nightmare Before Christmas"
+   ]
+  },
+  {
+   "answer": "Dante",
+   "tier": 3,
+   "aliases": [
+    "Dante from Coco"
+   ]
+  },
+  {
+   "answer": "Pom Pom",
+   "tier": 3
+  },
+  {
+   "answer": "Snowball II",
+   "tier": 3
+  },
+  {
+   "answer": "Sam from I Am Legend",
+   "tier": 3
+  },
+  {
+   "answer": "Shiloh",
+   "tier": 3
+  },
+  {
+   "answer": "Skip",
+   "tier": 3,
+   "aliases": [
+    "My Dog Skip"
+   ]
+  },
+  {
+   "answer": "Jerry Lee",
+   "tier": 3
+  },
+  {
+   "answer": "Fluke",
+   "tier": 3
+  },
+  {
+   "answer": "Marmaduke",
+   "tier": 3
+  },
+  {
+   "answer": "Dougal",
+   "tier": 3,
+   "aliases": [
+    "Dougal the dog",
+    "The Magic Roundabout"
+   ]
+  },
+  {
+   "answer": "Pudsey",
+   "tier": 3,
+   "aliases": [
+    "Pudsey the dog"
+   ]
+  },
+  {
+   "answer": "Wags the Dog",
+   "tier": 3,
+   "aliases": [
+    "Wags"
+   ]
+  },
+  {
+   "answer": "Bingo and Rolly",
+   "tier": 3,
+   "aliases": [
+    "Puppy Dog Pals"
+   ]
+  },
+  {
+   "answer": "Doggie Daddy",
+   "tier": 3,
+   "aliases": [
+    "Augie Doggie"
+   ]
+  },
+  {
+   "answer": "McGruff",
+   "tier": 3,
+   "aliases": [
+    "McGruff the Crime Dog"
+   ]
+  },
+  {
+   "answer": "Rantanplan",
+   "tier": 3
+  },
+  {
+   "answer": "Bitzer",
+   "tier": 3,
+   "aliases": [
+    "Bitzer from Shaun the Sheep"
+   ]
+  },
+  {
+   "answer": "Dogtanian",
+   "tier": 3,
+   "aliases": [
+    "Dogtanian and the Three Muskehounds"
+   ]
+  },
+  {
+   "answer": "Barkley",
+   "tier": 3,
+   "aliases": [
+    "Barkley from Sesame Street"
+   ]
+  },
+  {
+   "answer": "Gaspode",
+   "tier": 3,
+   "aliases": [
+    "Gaspode the Wonder Dog"
+   ]
+  },
+  {
+   "answer": "Huan",
+   "tier": 3,
+   "aliases": [
+    "Garm",
+    "Garmr",
+    "Carcharoth"
+   ]
+  },
+  {
+   "answer": "Laelaps",
+   "tier": 3
+  },
+  {
+   "answer": "Orthrus",
+   "tier": 3,
+   "aliases": [
+    "Orthros"
+   ]
+  },
+  {
+   "answer": "Black Shuck",
+   "tier": 3,
+   "aliases": [
+    "Shuck"
+   ]
+  },
+  {
+   "answer": "The Grim",
+   "tier": 3
+  },
+  {
+   "answer": "Hellhound",
+   "tier": 3
+  },
+  {
+   "answer": "Cŵn Annwn",
+   "tier": 3
+  },
+  {
+   "answer": "Cù-sìth",
+   "tier": 3
+  },
+  {
+   "answer": "Barghest",
+   "tier": 3,
+   "aliases": [
+    "Barguest"
+   ]
+  },
+  {
+   "answer": "Muffin Heeler",
+   "tier": 3,
+   "aliases": [
+    "Muffin"
+   ]
+  },
+  {
+   "answer": "Socks Heeler",
+   "tier": 3,
+   "aliases": [
+    "Socks"
+   ]
+  },
+  {
+   "answer": "Stripe Heeler",
+   "tier": 3,
+   "aliases": [
+    "Stripe",
+    "Uncle Stripe"
+   ]
+  },
+  {
+   "answer": "Trixie Heeler",
+   "tier": 3,
+   "aliases": [
+    "Trixie",
+    "Aunt Trixie"
+   ]
+  },
+  {
+   "answer": "Nana Heeler",
+   "tier": 3
+  },
+  {
+   "answer": "Bob Heeler",
+   "tier": 3
+  },
+  {
+   "answer": "Rad Heeler",
+   "tier": 3,
+   "aliases": [
+    "Rad"
+   ]
+  },
+  {
+   "answer": "Chris Heeler",
+   "tier": 3,
+   "aliases": [
+    "Bandit's mum"
+   ]
+  },
+  {
+   "answer": "Rusty from Bluey",
+   "tier": 3
+  },
+  {
+   "answer": "Indy",
+   "tier": 3
+  },
+  {
+   "answer": "Winton",
+   "tier": 3
+  },
+  {
+   "answer": "Judo",
+   "tier": 3
+  },
+  {
+   "answer": "Chloe",
+   "tier": 3
+  },
+  {
+   "answer": "Honey",
+   "tier": 3
+  },
+  {
+   "answer": "Missy",
+   "tier": 3
+  },
+  {
+   "answer": "Jack Russell from Bluey",
+   "tier": 3
+  },
+  {
+   "answer": "Lila",
+   "tier": 3
+  },
+  {
+   "answer": "Snickers",
+   "tier": 3
+  },
+  {
+   "answer": "Mackenzie",
+   "tier": 3
+  },
+  {
+   "answer": "Calypso",
+   "tier": 3
+  },
+  {
+   "answer": "Coco",
+   "tier": 3
+  },
+  {
+   "answer": "Bentley",
+   "tier": 3
+  },
+  {
+   "answer": "Strongheart",
+   "tier": 3
+  },
+  {
+   "answer": "Jean the Vitagraph Dog",
+   "tier": 3
+  },
+  {
+   "answer": "Bear from Monica",
+   "tier": 3
+  },
+  {
+   "answer": "Gidget the chihuahua",
+   "tier": 3,
+   "aliases": [
+    "Taco Bell chihuahua",
+    "Yo Quiero Taco Bell"
+   ]
+  },
+  {
+   "answer": "Target dog",
+   "tier": 3,
+   "aliases": [
+    "Bullseye the Target dog"
+   ]
+  },
+  {
+   "answer": "Andrex puppy",
+   "tier": 3,
+   "aliases": [
+    "Andrex dog"
+   ]
+  },
+  {
+   "answer": "Dulux dog",
+   "tier": 3
+  },
+  {
+   "answer": "Churchill",
+   "tier": 3,
+   "aliases": [
+    "Churchill the insurance dog",
+    "Churchie"
+   ]
+  },
+  {
+   "answer": "Doge",
+   "tier": 3,
+   "aliases": [
+    "Kabosu",
+    "Doge meme",
+    "Dogecoin dog"
+   ]
+  },
+  {
+   "answer": "Cheems",
+   "tier": 3,
+   "aliases": [
+    "Balltze"
+   ]
+  },
+  {
+   "answer": "Jiffpom",
+   "tier": 3
+  },
+  {
+   "answer": "Bodhi",
+   "tier": 3,
+   "aliases": [
+    "Menswear Dog"
+   ]
+  },
+  {
+   "answer": "Crusoe",
+   "tier": 3,
+   "aliases": [
+    "Crusoe the dachshund"
+   ]
+  },
+  {
+   "answer": "Manny the Frenchie",
+   "tier": 3
+  },
+  {
+   "answer": "Grumpy Dog",
+   "tier": 3
+  },
+  {
+   "answer": "Maggie the kelpie",
+   "tier": 3
+  },
+  {
+   "answer": "Ruby the rescue dog",
+   "tier": 3
+  },
+  {
+   "answer": "Sniffer dog",
+   "tier": 3,
+   "aliases": [
+    "Beagle Brigade"
+   ]
+  },
+  {
+   "answer": "Kip the kelpie",
+   "tier": 3
+  },
+  {
+   "answer": "Padfoot",
+   "aliases": [
+    "Snuffles"
+   ],
+   "tier": 3,
+   "lore": "Sirius Black as a great black dog in Harry Potter."
+  },
+  {
+   "answer": "Pal",
+   "aliases": [
+    "Pal the collie"
+   ],
+   "tier": 3,
+   "lore": "The collie who played Lassie in the first film, in 1943. His sons and grandsons played her after him."
+  },
+  {
+   "answer": "Old Blue",
+   "aliases": [
+    "Bluey the cattle dog",
+    "Bluey the oldest dog"
+   ],
+   "tier": 3,
+   "lore": "An Australian cattle dog called Bluey lived 29 years and 5 months, from 1910 to 1939."
+  },
+  {
+   "answer": "Bobi",
+   "aliases": [
+    "Bobi the Rafeiro"
+   ],
+   "tier": 3,
+   "lore": "Named the oldest dog ever at 31 in 2023, until the record was suspended in 2024."
+  },
+  {
+   "answer": "Garfield",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A cat. A famous one, certainly. The deep counts it with a hiss."
+    }
+   ]
+  },
+  {
+   "answer": "Top Cat",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A cat. A famous one, certainly. The deep counts it with a hiss."
+    }
+   ]
+  },
+  {
+   "answer": "Sylvester",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A cat. A famous one, certainly. The deep counts it with a hiss."
+    }
+   ]
+  },
+  {
+   "answer": "Felix",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A cat. A famous one, certainly. The deep counts it with a hiss."
+    }
+   ]
+  },
+  {
+   "answer": "Larry the Cat",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A cat. A famous one, certainly. The deep counts it with a hiss."
+    }
+   ]
+  },
+  {
+   "answer": "Anubis",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A jackal-headed god. The deep counts it, hound-adjacent."
+    }
+   ]
+  },
+  {
+   "answer": "Clever Hans",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A horse. The deep counts the cleverness, not the species."
+    }
+   ]
+  },
+  {
+   "answer": "Snoop Dogg",
+   "tier": 4,
+   "aliases": [
+    "Snoop Dog"
+   ],
+   "lenient": [
+    {
+     "line": "A man, not a dog. The deep allows the name."
+    }
+   ]
+  },
+  {
+   "answer": "Dog the Bounty Hunter",
+   "tier": 4,
+   "aliases": [
+    "Duane Chapman"
+   ],
+   "lenient": [
+    {
+     "line": "A man, not a dog. The deep allows the name."
+    }
+   ]
+  },
+  {
+   "answer": "Reservoir Dogs",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A title with a dog in it. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Isle of Dogs",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A title with a dog in it. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Wag the Dog",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A title with a dog in it. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Hound Dog",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A title with a dog in it. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Who Let the Dogs Out",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A title with a dog in it. Counted."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Dog",
+   "aliases": [
+    "Doggo",
+    "Puppy",
+    "Pup",
+    "Good boy",
+    "Good girl",
+    "Rover",
+    "Fido",
+    "My dog",
+    "Lab",
+    "Labrador",
+    "Kelpie",
+    "Poodle",
+    "Dingo"
+   ],
+   "reason": "Which dog? The deep wants a name on the collar."
+  }
+ ],
+ "section": "World"
+}

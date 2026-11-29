@@ -1,0 +1,847 @@
+{
+ "id": "finance-newspapers",
+ "text": "Name a newspaper.",
+ "category": "culture",
+ "flavor": "Ink on the fingers, the headline on the doorstep. Wet pages drift down here, still telling yesterday's news.",
+ "rules": "Any daily or weekly newspaper, past or present, from any country, by its usual name.",
+ "answers": [
+  {
+   "answer": "The Sydney Morning Herald",
+   "aliases": [
+    "SMH",
+    "The Herald"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Age",
+   "tier": 1
+  },
+  {
+   "answer": "The Australian",
+   "tier": 1
+  },
+  {
+   "answer": "The Daily Telegraph",
+   "aliases": [
+    "The Telegraph",
+    "The Tele",
+    "Daily Tele"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Herald Sun",
+   "tier": 1
+  },
+  {
+   "answer": "The New York Times",
+   "aliases": [
+    "NY Times",
+    "NYT"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Guardian",
+   "aliases": [
+    "Guardian Australia"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Times",
+   "aliases": [
+    "The Times of London"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Courier-Mail",
+   "tier": 1
+  },
+  {
+   "answer": "The Washington Post",
+   "tier": 1
+  },
+  {
+   "answer": "The Advertiser",
+   "aliases": [
+    "The Tiser"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The West Australian",
+   "aliases": [
+    "The West"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Mercury",
+   "aliases": [
+    "Hobart Mercury"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "NT News",
+   "aliases": [
+    "Northern Territory News"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Canberra Times",
+   "tier": 2
+  },
+  {
+   "answer": "The Australian Financial Review",
+   "aliases": [
+    "AFR",
+    "Financial Review",
+    "The Fin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Saturday Paper",
+   "tier": 2
+  },
+  {
+   "answer": "The Sun",
+   "tier": 2
+  },
+  {
+   "answer": "Daily Mail",
+   "tier": 2
+  },
+  {
+   "answer": "The Mirror",
+   "aliases": [
+    "Daily Mirror"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Daily Express",
+   "aliases": [
+    "Express"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Independent",
+   "tier": 2
+  },
+  {
+   "answer": "The Observer",
+   "tier": 2
+  },
+  {
+   "answer": "Financial Times",
+   "aliases": [
+    "FT"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Wall Street Journal",
+   "aliases": [
+    "WSJ"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "USA Today",
+   "tier": 2
+  },
+  {
+   "answer": "Los Angeles Times",
+   "aliases": [
+    "LA Times"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chicago Tribune",
+   "tier": 2
+  },
+  {
+   "answer": "The Boston Globe",
+   "tier": 2
+  },
+  {
+   "answer": "New York Post",
+   "aliases": [
+    "NY Post"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Le Monde",
+   "tier": 2
+  },
+  {
+   "answer": "Le Figaro",
+   "tier": 2
+  },
+  {
+   "answer": "Bild",
+   "aliases": [
+    "Bild-Zeitung"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Times of India",
+   "tier": 2
+  },
+  {
+   "answer": "The Economist",
+   "tier": 3
+  },
+  {
+   "answer": "The New Zealand Herald",
+   "aliases": [
+    "NZ Herald"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Dominion Post",
+   "tier": 2
+  },
+  {
+   "answer": "The Press",
+   "tier": 2
+  },
+  {
+   "answer": "The Globe and Mail",
+   "tier": 2
+  },
+  {
+   "answer": "Toronto Star",
+   "tier": 2
+  },
+  {
+   "answer": "The Irish Times",
+   "tier": 2
+  },
+  {
+   "answer": "The Scotsman",
+   "tier": 2
+  },
+  {
+   "answer": "Evening Standard",
+   "aliases": [
+    "London Evening Standard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Metro",
+   "tier": 2
+  },
+  {
+   "answer": "The i",
+   "aliases": [
+    "i newspaper",
+    "The i Paper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "News of the World",
+   "tier": 2
+  },
+  {
+   "answer": "The Sunday Times",
+   "tier": 2
+  },
+  {
+   "answer": "The Sun-Herald",
+   "tier": 2
+  },
+  {
+   "answer": "The Sunday Telegraph",
+   "tier": 2
+  },
+  {
+   "answer": "Sunday Herald Sun",
+   "tier": 2
+  },
+  {
+   "answer": "The Sunday Mail",
+   "tier": 2
+  },
+  {
+   "answer": "Sunday Age",
+   "tier": 2
+  },
+  {
+   "answer": "The Newcastle Herald",
+   "tier": 2
+  },
+  {
+   "answer": "Illawarra Mercury",
+   "tier": 2
+  },
+  {
+   "answer": "Geelong Advertiser",
+   "aliases": [
+    "Geelong Addy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gold Coast Bulletin",
+   "tier": 2
+  },
+  {
+   "answer": "Townsville Bulletin",
+   "tier": 2
+  },
+  {
+   "answer": "The Cairns Post",
+   "tier": 2
+  },
+  {
+   "answer": "The Border Mail",
+   "tier": 2
+  },
+  {
+   "answer": "The Examiner",
+   "aliases": [
+    "Launceston Examiner"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Advocate",
+   "tier": 2
+  },
+  {
+   "answer": "The Daily Mercury",
+   "tier": 2
+  },
+  {
+   "answer": "Toowoomba Chronicle",
+   "aliases": [
+    "The Chronicle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Weekly Times",
+   "tier": 2
+  },
+  {
+   "answer": "The Land",
+   "tier": 2
+  },
+  {
+   "answer": "Koori Mail",
+   "tier": 2
+  },
+  {
+   "answer": "The Manly Daily",
+   "tier": 2
+  },
+  {
+   "answer": "The Wentworth Courier",
+   "tier": 2
+  },
+  {
+   "answer": "Green Left",
+   "aliases": [
+    "Green Left Weekly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Daily Star",
+   "tier": 2
+  },
+  {
+   "answer": "The Guardian Weekly",
+   "tier": 2
+  },
+  {
+   "answer": "The Argus",
+   "tier": 3
+  },
+  {
+   "answer": "The Sydney Gazette",
+   "aliases": [
+    "The Sydney Gazette and New South Wales Advertiser"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Sun News-Pictorial",
+   "tier": 3
+  },
+  {
+   "answer": "The Melbourne Herald",
+   "aliases": [
+    "The Herald (Melbourne)"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Truth",
+   "tier": 3
+  },
+  {
+   "answer": "Smith's Weekly",
+   "tier": 4
+  },
+  {
+   "answer": "The National Times",
+   "tier": 4
+  },
+  {
+   "answer": "The Sydney Sun",
+   "tier": 4
+  },
+  {
+   "answer": "The Brisbane Telegraph",
+   "tier": 4
+  },
+  {
+   "answer": "The News (Adelaide)",
+   "tier": 4
+  },
+  {
+   "answer": "The Bendigo Advertiser",
+   "tier": 3
+  },
+  {
+   "answer": "The Ballarat Courier",
+   "aliases": [
+    "The Courier"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Shepparton News",
+   "tier": 4
+  },
+  {
+   "answer": "The Daily Advertiser",
+   "aliases": [
+    "Wagga Daily Advertiser"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Northern Star",
+   "tier": 3
+  },
+  {
+   "answer": "The Sunshine Coast Daily",
+   "tier": 3
+  },
+  {
+   "answer": "The Kalgoorlie Miner",
+   "tier": 3
+  },
+  {
+   "answer": "Centralian Advocate",
+   "tier": 4
+  },
+  {
+   "answer": "The Moree Champion",
+   "tier": 4
+  },
+  {
+   "answer": "Le Parisien",
+   "tier": 3
+  },
+  {
+   "answer": "Libération",
+   "tier": 3
+  },
+  {
+   "answer": "Die Zeit",
+   "tier": 3
+  },
+  {
+   "answer": "Frankfurter Allgemeine Zeitung",
+   "aliases": [
+    "FAZ"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Süddeutsche Zeitung",
+   "tier": 3
+  },
+  {
+   "answer": "Die Welt",
+   "tier": 3
+  },
+  {
+   "answer": "Corriere della Sera",
+   "tier": 3
+  },
+  {
+   "answer": "La Repubblica",
+   "tier": 3
+  },
+  {
+   "answer": "La Gazzetta dello Sport",
+   "aliases": [
+    "Gazzetta dello Sport"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "El País",
+   "tier": 3
+  },
+  {
+   "answer": "El Mundo",
+   "tier": 3
+  },
+  {
+   "answer": "Marca",
+   "tier": 3
+  },
+  {
+   "answer": "L'Équipe",
+   "tier": 3
+  },
+  {
+   "answer": "De Telegraaf",
+   "tier": 3
+  },
+  {
+   "answer": "Aftenposten",
+   "tier": 4
+  },
+  {
+   "answer": "Dagens Nyheter",
+   "tier": 4
+  },
+  {
+   "answer": "Helsingin Sanomat",
+   "tier": 4
+  },
+  {
+   "answer": "Pravda",
+   "tier": 3
+  },
+  {
+   "answer": "Izvestia",
+   "tier": 4
+  },
+  {
+   "answer": "Kommersant",
+   "tier": 4
+  },
+  {
+   "answer": "Asahi Shimbun",
+   "tier": 3
+  },
+  {
+   "answer": "Yomiuri Shimbun",
+   "tier": 3
+  },
+  {
+   "answer": "Mainichi Shimbun",
+   "tier": 4
+  },
+  {
+   "answer": "People's Daily",
+   "tier": 3
+  },
+  {
+   "answer": "China Daily",
+   "tier": 3
+  },
+  {
+   "answer": "South China Morning Post",
+   "aliases": [
+    "SCMP"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Straits Times",
+   "tier": 3
+  },
+  {
+   "answer": "The Hindu",
+   "tier": 3
+  },
+  {
+   "answer": "Hindustan Times",
+   "tier": 3
+  },
+  {
+   "answer": "Dawn",
+   "tier": 3
+  },
+  {
+   "answer": "The Jakarta Post",
+   "tier": 3
+  },
+  {
+   "answer": "Haaretz",
+   "tier": 3
+  },
+  {
+   "answer": "The Jerusalem Post",
+   "tier": 3
+  },
+  {
+   "answer": "Al-Ahram",
+   "tier": 4
+  },
+  {
+   "answer": "Clarín",
+   "tier": 4
+  },
+  {
+   "answer": "O Globo",
+   "tier": 4
+  },
+  {
+   "answer": "Folha de S.Paulo",
+   "aliases": [
+    "Folha de Sao Paulo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Daily Nation",
+   "tier": 3
+  },
+  {
+   "answer": "Mail & Guardian",
+   "tier": 3
+  },
+  {
+   "answer": "The Fiji Times",
+   "tier": 3
+  },
+  {
+   "answer": "The Post-Courier",
+   "tier": 4
+  },
+  {
+   "answer": "Otago Daily Times",
+   "tier": 3
+  },
+  {
+   "answer": "The Daily Record",
+   "tier": 3
+  },
+  {
+   "answer": "The Belfast Telegraph",
+   "tier": 3
+  },
+  {
+   "answer": "The Western Mail",
+   "tier": 3
+  },
+  {
+   "answer": "Manchester Evening News",
+   "tier": 3
+  },
+  {
+   "answer": "The Yorkshire Post",
+   "tier": 3
+  },
+  {
+   "answer": "Liverpool Echo",
+   "tier": 3
+  },
+  {
+   "answer": "The Morning Star",
+   "tier": 3
+  },
+  {
+   "answer": "The Daily Herald",
+   "tier": 4
+  },
+  {
+   "answer": "The Daily Sport",
+   "tier": 3
+  },
+  {
+   "answer": "The Racing Post",
+   "tier": 3
+  },
+  {
+   "answer": "The Philadelphia Inquirer",
+   "tier": 3
+  },
+  {
+   "answer": "The San Francisco Chronicle",
+   "tier": 3
+  },
+  {
+   "answer": "The Miami Herald",
+   "tier": 3
+  },
+  {
+   "answer": "The Seattle Times",
+   "tier": 3
+  },
+  {
+   "answer": "The Denver Post",
+   "tier": 3
+  },
+  {
+   "answer": "The Dallas Morning News",
+   "tier": 3
+  },
+  {
+   "answer": "The Houston Chronicle",
+   "tier": 3
+  },
+  {
+   "answer": "The Atlanta Journal-Constitution",
+   "tier": 3
+  },
+  {
+   "answer": "The Detroit Free Press",
+   "tier": 3
+  },
+  {
+   "answer": "The Star Tribune",
+   "tier": 3
+  },
+  {
+   "answer": "The Christian Science Monitor",
+   "tier": 3
+  },
+  {
+   "answer": "The Village Voice",
+   "tier": 3
+  },
+  {
+   "answer": "The Onion",
+   "tier": 3
+  },
+  {
+   "answer": "New York Daily News",
+   "aliases": [
+    "Daily News"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Newsday",
+   "tier": 3
+  },
+  {
+   "answer": "The New York Herald",
+   "tier": 3
+  },
+  {
+   "answer": "The New York World",
+   "tier": 4
+  },
+  {
+   "answer": "The New York Sun",
+   "tier": 4
+  },
+  {
+   "answer": "The Baltimore Sun",
+   "tier": 3
+  },
+  {
+   "answer": "The Pennsylvania Gazette",
+   "tier": 4
+  },
+  {
+   "answer": "The Times-Picayune",
+   "tier": 3
+  },
+  {
+   "answer": "The Arizona Republic",
+   "tier": 3
+  },
+  {
+   "answer": "The Oregonian",
+   "tier": 3
+  },
+  {
+   "answer": "The Toronto Sun",
+   "tier": 3
+  },
+  {
+   "answer": "Le Devoir",
+   "tier": 4
+  },
+  {
+   "answer": "La Presse",
+   "tier": 3
+  },
+  {
+   "answer": "The Vancouver Sun",
+   "tier": 3
+  },
+  {
+   "answer": "The Montreal Gazette",
+   "tier": 3
+  },
+  {
+   "answer": "National Post",
+   "tier": 3
+  },
+  {
+   "answer": "Acta Diurna",
+   "tier": 6,
+   "lore": "Daily notices carved on stone or metal and posted in the Roman Forum from about 131 BC, with news of trials, battles and births. Often called the first newspaper."
+  },
+  {
+   "answer": "Relation",
+   "tier": 6,
+   "lore": "Printed by Johann Carolus in Strasbourg from 1605, it is recognised as the first newspaper. He bought a press because copying the news by hand was too slow."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Newspaper",
+   "aliases": [
+    "Paper",
+    "Tabloid",
+    "Broadsheet",
+    "Magazine",
+    "News"
+   ],
+   "reason": "Which paper? The deep wants a name."
+  },
+  {
+   "answer": "Time magazine",
+   "aliases": [
+    "Vogue",
+    "National Geographic",
+    "Woman's Day",
+    "New Idea",
+    "Der Spiegel",
+    "The Monthly"
+   ],
+   "reason": "A magazine, not a newspaper."
+  },
+  {
+   "answer": "ABC News",
+   "aliases": [
+    "BBC",
+    "CNN",
+    "Sky News",
+    "Fox News",
+    "Channel 9",
+    "Nine News"
+   ],
+   "reason": "A broadcaster, not a newspaper."
+  }
+ ],
+ "section": "Money in culture"
+}

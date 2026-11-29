@@ -1,0 +1,36 @@
+id: accounting-cafe-menu
+text: Name something you might order at an Australian cafe.
+flavor: The cafe on the old pier opens at dawn. The coffee is cold, the toast is wet, and the waiter waits forever.
+rules: Any food or drink commonly on the menu at an Australian cafe.
+section: Starters
+---
+1 Flat white | Latte | Cappuccino | Coffee | Long black | Short black | Espresso | Mocha | Macchiato | Piccolo
+1 Avocado toast | Smashed avo | Smashed avocado | Avo toast | Avocado on toast
+1 Bacon and eggs | Eggs Benedict | Eggs benny | Scrambled eggs | Poached eggs | Fried eggs | Eggs on toast | Big breakfast
+1 Toast | Raisin toast | Fruit toast | Sourdough | Toastie | Ham and cheese toastie | Cheese toastie
+1 Muffin | Muffins | Banana bread | Scones | Croissant | Croissants
+1 Hot chocolate | Chai latte | Chai | Tea | English breakfast | Green tea | Babyccino | Babycino
+2 Smoothie | Smoothies | Juice | Orange juice | Green juice | Milkshake | Thickshake | Iced coffee | Iced chocolate
+2 Pancakes | Hotcakes | French toast | Waffles
+2 Bacon and egg roll | Brekkie roll | Breakfast roll | Breakfast burrito | Egg and bacon roll
+2 Acai bowl | Smoothie bowl | Granola | Muesli | Porridge | Bircher muesli | Yoghurt
+2 Sandwich | Sandwiches | Wrap | Bagel | Focaccia | Panini | Club sandwich | BLT
+2 Cake | Slice | Caramel slice | Brownie | Lamington | Carrot cake | Cheesecake | Friand | Friands
+2 Salad | Caesar salad | Soup | Quiche | Frittata
+2 Burger | Chicken burger | Beef burger | Steak sandwich
+2 Fish and chips | Hot chips | Chips | Wedges
+2 Sausage roll | Pie | Meat pie | Pastries | Danish
+2 Mushrooms on toast | Beans on toast | Corn fritters | Zucchini fritters
+2 Iced latte | Cold brew | Affogato | Batch brew | Pour over | Filter coffee
+2 Oat milk | Almond milk | Soy milk | Soy latte | Oat latte
+2 Matcha | Matcha latte | Turmeric latte | Golden latte | Beetroot latte
+2 Halloumi | Shakshuka | Breakfast bowl | Nourish bowl | Poke bowl
+2 Cookies | Anzac biscuits | Biscotti | Macarons
+2 Chicken schnitzel | Schnitty | Parmy | Chicken parma
+2 Kombucha | Sparkling water | Soft drink | Lemonade
+2 Vegemite toast | Vegemite on toast | Jam on toast
+2 Ricotta hotcakes
+3 Long macchiato | Ristretto | Cortado
+3 Dirty chai | Spiced chai
+6 Magic :: A "magic" is a Melbourne coffee: a double ristretto topped with steamed milk, served in a small cup.
+x Menu | Waiter | Barista | Table | Bill :: Name something on the menu.

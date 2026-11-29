@@ -1,0 +1,1652 @@
+{
+ "id": "geography-famous-castles",
+ "text": "Name a famous castle.",
+ "category": "history",
+ "flavor": "Stone walls, a drawbridge, a dungeon below the waterline. Something still paces the battlements at night.",
+ "rules": "Any real castle, palace-fortress or citadel known as a castle, anywhere in the world, by its usual name.",
+ "answers": [
+  {
+   "answer": "Edinburgh Castle",
+   "aliases": [
+    "Edinburgh"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Windsor Castle",
+   "aliases": [
+    "Windsor"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Neuschwanstein",
+   "aliases": [
+    "Neuschwanstein Castle",
+    "Neuswanstein",
+    "Neuschwanstien"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tower of London",
+   "aliases": [
+    "The Tower"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bran Castle",
+   "aliases": [
+    "Dracula's Castle",
+    "Bran"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Himeji Castle",
+   "aliases": [
+    "Himeji",
+    "White Heron Castle"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Warwick Castle",
+   "aliases": [
+    "Warwick"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Balmoral",
+   "aliases": [
+    "Balmoral Castle"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Leeds Castle",
+   "tier": 1
+  },
+  {
+   "answer": "Stirling Castle",
+   "aliases": [
+    "Stirling"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eilean Donan",
+   "aliases": [
+    "Eilean Donan Castle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Urquhart Castle",
+   "aliases": [
+    "Urquhart"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dover Castle",
+   "aliases": [
+    "Dover"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Caernarfon Castle",
+   "aliases": [
+    "Caernarfon",
+    "Caernarvon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Conwy Castle",
+   "aliases": [
+    "Conwy",
+    "Conway Castle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Harlech Castle",
+   "aliases": [
+    "Harlech"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Beaumaris Castle",
+   "aliases": [
+    "Beaumaris"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cardiff Castle",
+   "tier": 2
+  },
+  {
+   "answer": "Alnwick Castle",
+   "aliases": [
+    "Alnwick",
+    "Hogwarts castle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bamburgh Castle",
+   "aliases": [
+    "Bamburgh"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hever Castle",
+   "aliases": [
+    "Hever"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bodiam Castle",
+   "aliases": [
+    "Bodiam"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Corfe Castle",
+   "aliases": [
+    "Corfe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Arundel Castle",
+   "aliases": [
+    "Arundel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tintagel Castle",
+   "aliases": [
+    "Tintagel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blarney Castle",
+   "aliases": [
+    "Blarney"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kilkenny Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Dublin Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Bunratty Castle",
+   "aliases": [
+    "Bunratty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blair Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Glamis Castle",
+   "aliases": [
+    "Glamis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dunnottar Castle",
+   "aliases": [
+    "Dunnottar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Castle Howard",
+   "tier": 3
+  },
+  {
+   "answer": "Château de Chambord",
+   "aliases": [
+    "Chambord"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Château de Chenonceau",
+   "aliases": [
+    "Chenonceau",
+    "Chenonceaux"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mont-Saint-Michel",
+   "tier": 2
+  },
+  {
+   "answer": "Carcassonne",
+   "aliases": [
+    "Cité de Carcassonne"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hohenzollern Castle",
+   "aliases": [
+    "Burg Hohenzollern",
+    "Hohenzollern"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Heidelberg Castle",
+   "aliases": [
+    "Heidelberg"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wartburg",
+   "tier": 3
+  },
+  {
+   "answer": "Eltz Castle",
+   "aliases": [
+    "Burg Eltz",
+    "Eltz"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Prague Castle",
+   "aliases": [
+    "Hradčany"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Malbork Castle",
+   "aliases": [
+    "Malbork",
+    "Marienburg"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wawel Castle",
+   "aliases": [
+    "Wawel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alhambra",
+   "tier": 2
+  },
+  {
+   "answer": "Alcázar of Segovia",
+   "aliases": [
+    "Segovia Alcazar",
+    "Alcazar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Castel Sant'Angelo",
+   "aliases": [
+    "Castle Sant'Angelo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kronborg",
+   "aliases": [
+    "Elsinore",
+    "Hamlet's castle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peleș Castle",
+   "aliases": [
+    "Peles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Corvin Castle",
+   "aliases": [
+    "Hunyad Castle",
+    "Hunedoara Castle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Osaka Castle",
+   "aliases": [
+    "Osaka"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Matsumoto Castle",
+   "aliases": [
+    "Matsumoto",
+    "Crow Castle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Edo Castle",
+   "aliases": [
+    "Tokyo Imperial Palace"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kremlin",
+   "aliases": [
+    "Moscow Kremlin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Casa Loma",
+   "tier": 3
+  },
+  {
+   "answer": "Hearst Castle",
+   "tier": 2
+  },
+  {
+   "answer": "Castillo de San Marcos",
+   "tier": 3
+  },
+  {
+   "answer": "Larnach Castle",
+   "aliases": [
+    "Larnach"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chillon Castle",
+   "aliases": [
+    "Château de Chillon",
+    "Chillon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lichtenstein Castle",
+   "aliases": [
+    "Schloss Lichtenstein"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Krak des Chevaliers",
+   "aliases": [
+    "Crac des Chevaliers",
+    "Krak"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kenilworth Castle",
+   "aliases": [
+    "Kenilworth"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lancaster Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Durham Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Rochester Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Pembroke Castle",
+   "aliases": [
+    "Pembroke"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Caerphilly Castle",
+   "aliases": [
+    "Caerphilly"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Raglan Castle",
+   "aliases": [
+    "Raglan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chepstow Castle",
+   "aliases": [
+    "Chepstow"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kidwelly Castle",
+   "aliases": [
+    "Kidwelly"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Carreg Cennen",
+   "tier": 3
+  },
+  {
+   "answer": "Castell Coch",
+   "tier": 3
+  },
+  {
+   "answer": "Powis Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Rhuddlan Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Criccieth Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Dunstanburgh Castle",
+   "aliases": [
+    "Dunstanburgh"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lindisfarne Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Richmond Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Scarborough Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Pontefract Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Conisbrough Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Bolton Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Skipton Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Lincoln Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Nottingham Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Belvoir Castle",
+   "aliases": [
+    "Belvoir"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ludlow Castle",
+   "aliases": [
+    "Ludlow"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Berkeley Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Sudeley Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Highclere Castle",
+   "aliases": [
+    "Highclere",
+    "Downton Abbey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Orford Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Framlingham Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Colchester Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Hedingham Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Pevensey Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Herstmonceux Castle",
+   "aliases": [
+    "Herstmonceux"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lewes Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Portchester Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Carisbrooke Castle",
+   "aliases": [
+    "Carisbrooke"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pendennis Castle",
+   "tier": 3
+  },
+  {
+   "answer": "St Michael's Mount",
+   "tier": 3
+  },
+  {
+   "answer": "Restormel Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Launceston Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Totnes Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Powderham Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Old Wardour Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Sherborne Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Lulworth Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Farnham Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Caerlaverock Castle",
+   "aliases": [
+    "Caerlaverock"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tantallon Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Dunrobin Castle",
+   "aliases": [
+    "Dunrobin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cawdor Castle",
+   "aliases": [
+    "Cawdor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Inveraray Castle",
+   "aliases": [
+    "Inveraray"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kilchurn Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Castle Stalker",
+   "tier": 3
+  },
+  {
+   "answer": "Duart Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Dunvegan Castle",
+   "aliases": [
+    "Dunvegan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Craigievar Castle",
+   "aliases": [
+    "Craigievar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Crathes Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Fyvie Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Doune Castle",
+   "aliases": [
+    "Doune"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blackness Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Linlithgow Palace",
+   "aliases": [
+    "Linlithgow"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Culzean Castle",
+   "aliases": [
+    "Culzean"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Floors Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Dunluce Castle",
+   "aliases": [
+    "Dunluce"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Carrickfergus Castle",
+   "aliases": [
+    "Carrickfergus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Trim Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Cahir Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Rock of Cashel",
+   "aliases": [
+    "Cashel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ashford Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Malahide Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Dunguaire Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Ross Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Château d'Amboise",
+   "aliases": [
+    "Amboise"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Château de Blois",
+   "aliases": [
+    "Blois"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Château de Villandry",
+   "aliases": [
+    "Villandry"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Château d'Ussé",
+   "aliases": [
+    "Usse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Château de Pierrefonds",
+   "aliases": [
+    "Pierrefonds"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Château Gaillard",
+   "tier": 3
+  },
+  {
+   "answer": "Château de Vincennes",
+   "aliases": [
+    "Vincennes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Château de Fontainebleau",
+   "aliases": [
+    "Fontainebleau"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Château d'If",
+   "tier": 3
+  },
+  {
+   "answer": "Haut-Koenigsbourg",
+   "aliases": [
+    "Château du Haut-Kœnigsbourg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Château de Chantilly",
+   "aliases": [
+    "Chantilly"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Palais des Papes",
+   "aliases": [
+    "Papal Palace"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hohensalzburg Fortress",
+   "aliases": [
+    "Hohensalzburg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Burg Kreuzenstein",
+   "aliases": [
+    "Kreuzenstein"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hochosterwitz",
+   "tier": 3
+  },
+  {
+   "answer": "Marksburg",
+   "tier": 3
+  },
+  {
+   "answer": "Reichsburg Cochem",
+   "aliases": [
+    "Cochem Castle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rheinstein Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Burg Rheinfels",
+   "aliases": [
+    "Rheinfels"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pfalzgrafenstein",
+   "tier": 3
+  },
+  {
+   "answer": "Schwerin Castle",
+   "aliases": [
+    "Schwerin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Moritzburg",
+   "tier": 3
+  },
+  {
+   "answer": "Linderhof",
+   "tier": 3
+  },
+  {
+   "answer": "Herrenchiemsee",
+   "tier": 3
+  },
+  {
+   "answer": "Hohenschwangau",
+   "tier": 3
+  },
+  {
+   "answer": "Colditz Castle",
+   "aliases": [
+    "Colditz"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Karlštejn",
+   "tier": 3
+  },
+  {
+   "answer": "Český Krumlov Castle",
+   "aliases": [
+    "Cesky Krumlov"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bojnice Castle",
+   "aliases": [
+    "Bojnice"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spiš Castle",
+   "aliases": [
+    "Spišský hrad"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Čachtice Castle",
+   "aliases": [
+    "Cachtice"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Buda Castle",
+   "aliases": [
+    "Buda"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Trakai Castle",
+   "aliases": [
+    "Trakai"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Turaida Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Tallinn Toompea",
+   "aliases": [
+    "Toompea"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Olavinlinna",
+   "aliases": [
+    "Olavinlinna Castle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kalmar Castle",
+   "aliases": [
+    "Kalmar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gripsholm",
+   "tier": 3
+  },
+  {
+   "answer": "Frederiksborg Castle",
+   "aliases": [
+    "Frederiksborg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Egeskov Castle",
+   "aliases": [
+    "Egeskov"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rosenborg Castle",
+   "aliases": [
+    "Rosenborg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Akershus Fortress",
+   "aliases": [
+    "Akershus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Muiderslot",
+   "tier": 3
+  },
+  {
+   "answer": "Gravensteen",
+   "tier": 3
+  },
+  {
+   "answer": "Castle of Vianden",
+   "aliases": [
+    "Vianden"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Castello Sforzesco",
+   "aliases": [
+    "Sforza Castle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Castel del Monte",
+   "tier": 3
+  },
+  {
+   "answer": "Castel Nuovo",
+   "aliases": [
+    "Maschio Angioino"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Castello Estense",
+   "tier": 3
+  },
+  {
+   "answer": "Castello di Miramare",
+   "aliases": [
+    "Miramare"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Castello Scaligero",
+   "aliases": [
+    "Sirmione Castle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rocca Calascio",
+   "tier": 3
+  },
+  {
+   "answer": "Castello di Gradara",
+   "aliases": [
+    "Gradara"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bellinzona castles",
+   "aliases": [
+    "Castelgrande"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Castillo de Coca",
+   "aliases": [
+    "Coca Castle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Castillo de Loarre",
+   "aliases": [
+    "Loarre"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Castillo de Peñafiel",
+   "aliases": [
+    "Penafiel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Castle of Montjuïc",
+   "aliases": [
+    "Montjuic Castle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bellver Castle",
+   "aliases": [
+    "Castell de Bellver"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alcázar of Seville",
+   "aliases": [
+    "Real Alcázar",
+    "Royal Alcazar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alcazaba of Málaga",
+   "aliases": [
+    "Alcazaba"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pena Palace",
+   "aliases": [
+    "Palácio da Pena"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Castle of the Moors",
+   "aliases": [
+    "Castelo dos Mouros"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "São Jorge Castle",
+   "aliases": [
+    "Castelo de São Jorge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Guimarães Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Kyrenia Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Kolossi Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Rumeli Hisarı",
+   "aliases": [
+    "Rumeli Fortress"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bodrum Castle",
+   "aliases": [
+    "Castle of St Peter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Palace of the Grand Master",
+   "aliases": [
+    "Grand Master's Palace Rhodes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kerak Castle",
+   "aliases": [
+    "Kerak",
+    "Al-Karak"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Citadel of Aleppo",
+   "aliases": [
+    "Aleppo Citadel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Qaitbay Citadel",
+   "aliases": [
+    "Fort Qaitbay"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cairo Citadel",
+   "aliases": [
+    "Saladin Citadel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mehrangarh",
+   "aliases": [
+    "Mehrangarh Fort"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Amber Fort",
+   "aliases": [
+    "Amer Fort"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Red Fort",
+   "aliases": [
+    "Lal Qila"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Golconda Fort",
+   "aliases": [
+    "Golconda"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chittorgarh",
+   "aliases": [
+    "Chittor Fort"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hikone Castle",
+   "aliases": [
+    "Hikone"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Matsue Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Inuyama Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Nagoya Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Kumamoto Castle",
+   "aliases": [
+    "Kumamoto"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hiroshima Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Nijo Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Shuri Castle",
+   "aliases": [
+    "Shuri"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hwaseong Fortress",
+   "aliases": [
+    "Hwaseong"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Boldt Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Bishop's Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Castillo San Felipe del Morro",
+   "aliases": [
+    "El Morro",
+    "Castillo del Morro"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chapultepec Castle",
+   "aliases": [
+    "Castillo de Chapultepec"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bled Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Ljubljana Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Clifford's Tower",
+   "aliases": [
+    "York Castle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Barnard Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Kryal Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Orava Castle",
+   "aliases": [
+    "Oravský hrad"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bouzov Castle",
+   "aliases": [
+    "Bouzov"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Burghausen Castle",
+   "aliases": [
+    "Burghausen"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hohenwerfen Castle",
+   "aliases": [
+    "Hohenwerfen"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Riegersburg",
+   "tier": 4
+  },
+  {
+   "answer": "Aggstein",
+   "tier": 4
+  },
+  {
+   "answer": "Trakošćan",
+   "tier": 4
+  },
+  {
+   "answer": "Château de Chaumont",
+   "aliases": [
+    "Chaumont-sur-Loire"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Château de Cheverny",
+   "aliases": [
+    "Cheverny"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Château de Montsoreau",
+   "aliases": [
+    "Montsoreau"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Château de Beynac",
+   "aliases": [
+    "Beynac"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Château de Foix",
+   "tier": 4
+  },
+  {
+   "answer": "Peyrepertuse",
+   "tier": 4
+  },
+  {
+   "answer": "Quéribus",
+   "tier": 4
+  },
+  {
+   "answer": "Château de Bonaguil",
+   "aliases": [
+    "Bonaguil"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Château de Suscinio",
+   "aliases": [
+    "Suscinio"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mir Castle",
+   "tier": 4
+  },
+  {
+   "answer": "Nesvizh Castle",
+   "aliases": [
+    "Nesvizh"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Khotyn Fortress",
+   "aliases": [
+    "Khotyn"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kamianets-Podilskyi Castle",
+   "aliases": [
+    "Kamianets-Podilskyi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Swallow's Nest",
+   "tier": 4
+  },
+  {
+   "answer": "Vyborg Castle",
+   "tier": 4
+  },
+  {
+   "answer": "Castle Tioram",
+   "aliases": [
+    "Tioram"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hermitage Castle",
+   "tier": 4
+  },
+  {
+   "answer": "Threave Castle",
+   "tier": 4
+  },
+  {
+   "answer": "Kisimul Castle",
+   "tier": 4
+  },
+  {
+   "answer": "Duntulm Castle",
+   "tier": 4
+  },
+  {
+   "answer": "Slains Castle",
+   "tier": 4
+  },
+  {
+   "answer": "Goodrich Castle",
+   "tier": 4
+  },
+  {
+   "answer": "Peveril Castle",
+   "tier": 4
+  },
+  {
+   "answer": "Beeston Castle",
+   "tier": 4
+  },
+  {
+   "answer": "Prudhoe Castle",
+   "tier": 4
+  },
+  {
+   "answer": "Warkworth Castle",
+   "tier": 4
+  },
+  {
+   "answer": "Raby Castle",
+   "tier": 4
+  },
+  {
+   "answer": "Middleham Castle",
+   "tier": 4
+  },
+  {
+   "answer": "Helmsley Castle",
+   "tier": 4
+  },
+  {
+   "answer": "Tattershall Castle",
+   "tier": 4
+  },
+  {
+   "answer": "Kirby Muxloe Castle",
+   "tier": 4
+  },
+  {
+   "answer": "Dolbadarn Castle",
+   "tier": 4
+  },
+  {
+   "answer": "Dolwyddelan Castle",
+   "tier": 4
+  },
+  {
+   "answer": "Penrhyn Castle",
+   "tier": 4
+  },
+  {
+   "answer": "Gwrych Castle",
+   "tier": 4
+  },
+  {
+   "answer": "Manorbier Castle",
+   "tier": 4
+  },
+  {
+   "answer": "Carew Castle",
+   "tier": 4
+  },
+  {
+   "answer": "Cilgerran Castle",
+   "tier": 4
+  },
+  {
+   "answer": "White Castle",
+   "tier": 4
+  },
+  {
+   "answer": "Montségur",
+   "aliases": [
+    "Château de Montségur"
+   ],
+   "tier": 6,
+   "lore": "A hilltop fortress in the Pyrenees, last stronghold of the Cathars. After a ten-month siege it fell in March 1244."
+  },
+  {
+   "answer": "Predjama Castle",
+   "aliases": [
+    "Predjama"
+   ],
+   "tier": 6,
+   "lore": "A Slovenian castle built into the mouth of a cave. Legend says the knight Erazem held out a long siege by sneaking food in through tunnels."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Castle",
+   "aliases": [
+    "Fortress",
+    "Fort",
+    "Keep",
+    "Moat",
+    "Drawbridge",
+    "Dungeon"
+   ],
+   "reason": "Which castle? The deep wants a name."
+  },
+  {
+   "answer": "Hogwarts",
+   "aliases": [
+    "Camelot",
+    "Winterfell",
+    "Castle Greyskull",
+    "Cinderella Castle",
+    "Sleeping Beauty Castle",
+    "Cair Paravel",
+    "Castle Black"
+   ],
+   "reason": "A castle from story or a theme park. Which real one?"
+  },
+  {
+   "answer": "Buckingham Palace",
+   "aliases": [
+    "Versailles",
+    "Palace of Versailles",
+    "Hampton Court",
+    "Kensington Palace"
+   ],
+   "reason": "A grand palace, but not a castle."
+  }
+ ],
+ "section": "World"
+}

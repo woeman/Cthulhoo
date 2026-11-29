@@ -1,0 +1,1241 @@
+{
+ "id": "economics-chicken-breeds",
+ "text": "Name a breed of chicken.",
+ "category": "nature",
+ "flavor": "Feathered descendants of dinosaurs, scratching in the yard. The deep remembers when they were much bigger.",
+ "rules": "Any breed of domestic chicken, by its name.",
+ "answers": [
+  {
+   "answer": "Rhode Island Red",
+   "aliases": [
+    "Rhode Island",
+    "RIR",
+    "Rhodie",
+    "Rhode Island red hen"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Leghorn",
+   "aliases": [
+    "White Leghorn",
+    "Brown Leghorn",
+    "Livorno",
+    "Foghorn Leghorn"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Silkie",
+   "aliases": [
+    "Silkies",
+    "Silky",
+    "Silkie bantam"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Australorp",
+   "aliases": [
+    "Black Australorp",
+    "Australian Orpington"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Plymouth Rock",
+   "aliases": [
+    "Barred Rock",
+    "Barred Plymouth Rock",
+    "White Rock",
+    "White Plymouth Rock",
+    "Rock"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Orpington",
+   "aliases": [
+    "Buff Orpington",
+    "Black Orpington",
+    "Blue Orpington",
+    "Lavender Orpington",
+    "Jubilee Orpington"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sussex",
+   "aliases": [
+    "Light Sussex",
+    "Speckled Sussex",
+    "Red Sussex",
+    "Coronation Sussex",
+    "Buff Sussex"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wyandotte",
+   "aliases": [
+    "Silver-laced Wyandotte",
+    "Gold-laced Wyandotte",
+    "Blue-laced red Wyandotte",
+    "Columbian Wyandotte",
+    "Partridge Wyandotte"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Isa Brown",
+   "aliases": [
+    "Isa Browns",
+    "ISA",
+    "Isa Brown hen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bantam",
+   "aliases": [
+    "Bantams"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pekin",
+   "aliases": [
+    "Pekin bantam"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brahma",
+   "aliases": [
+    "Light Brahma",
+    "Dark Brahma",
+    "Buff Brahma"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cochin",
+   "aliases": [
+    "Cochin bantam",
+    "Pekin Cochin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Polish",
+   "aliases": [
+    "Poland",
+    "Polish chicken",
+    "Polish crested",
+    "Polish frizzle",
+    "Tophat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Faverolles",
+   "aliases": [
+    "Salmon Faverolles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Araucana",
+   "aliases": [
+    "Rumpless Araucana"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ameraucana",
+   "aliases": [
+    "Easter Egger"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marans",
+   "aliases": [
+    "Cuckoo Marans",
+    "Black Copper Marans",
+    "French Marans",
+    "Copper Marans"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hamburg",
+   "tier": 2
+  },
+  {
+   "answer": "Ancona",
+   "tier": 2
+  },
+  {
+   "answer": "Minorca",
+   "tier": 2
+  },
+  {
+   "answer": "Andalusian",
+   "aliases": [
+    "Blue Andalusian"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sebright",
+   "tier": 2
+  },
+  {
+   "answer": "Frizzle",
+   "aliases": [
+    "Frizzled"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Barnevelder",
+   "tier": 2
+  },
+  {
+   "answer": "Welsummer",
+   "tier": 2
+  },
+  {
+   "answer": "Dorking",
+   "tier": 2
+  },
+  {
+   "answer": "Cornish",
+   "aliases": [
+    "Indian Game",
+    "Cornish Game",
+    "Cornish Cross",
+    "Cornish Rock",
+    "Cornish hen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Old English Game",
+   "aliases": [
+    "Game",
+    "Gamefowl",
+    "OEG",
+    "English Game"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Malay",
+   "tier": 2
+  },
+  {
+   "answer": "Aseel",
+   "aliases": [
+    "Asil",
+    "Asseel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shamo",
+   "tier": 3
+  },
+  {
+   "answer": "Belgian d'Uccle",
+   "aliases": [
+    "d'Uccle",
+    "Booted bantam",
+    "Mille Fleur",
+    "Millefleur d'Uccle",
+    "Barbu d'Uccle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Appenzeller",
+   "tier": 3
+  },
+  {
+   "answer": "Houdan",
+   "tier": 3
+  },
+  {
+   "answer": "La Flèche",
+   "tier": 3
+  },
+  {
+   "answer": "Crèvecœur",
+   "tier": 3
+  },
+  {
+   "answer": "Langshan",
+   "aliases": [
+    "Croad Langshan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "New Hampshire",
+   "aliases": [
+    "New Hampshire Red"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jersey Giant",
+   "tier": 3
+  },
+  {
+   "answer": "Delaware",
+   "tier": 3
+  },
+  {
+   "answer": "Dominique",
+   "tier": 3
+  },
+  {
+   "answer": "Buckeye",
+   "tier": 3
+  },
+  {
+   "answer": "Chantecler",
+   "tier": 3
+  },
+  {
+   "answer": "Naked Neck",
+   "aliases": [
+    "Turken"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Onagadori",
+   "aliases": [
+    "Yokohama"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Phoenix",
+   "tier": 3
+  },
+  {
+   "answer": "Serama",
+   "aliases": [
+    "Malaysian Serama"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Japanese bantam",
+   "aliases": [
+    "Chabo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lakenvelder",
+   "aliases": [
+    "Lakenfelder"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Campine",
+   "tier": 3
+  },
+  {
+   "answer": "Scots Dumpy",
+   "aliases": [
+    "Scots Grey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Derbyshire Redcap",
+   "tier": 3
+  },
+  {
+   "answer": "Ixworth",
+   "tier": 3
+  },
+  {
+   "answer": "Modern Game",
+   "tier": 3
+  },
+  {
+   "answer": "Transylvanian Naked Neck",
+   "tier": 3
+  },
+  {
+   "answer": "Hy-Line",
+   "aliases": [
+    "Lohmann Brown",
+    "Hy-Line Brown",
+    "Hy-Line W-36"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cobb",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A meat hybrid, not a true breed, but it is what most chicken is. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Ross",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A meat hybrid, not a true breed, but it is what most chicken is. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Broiler",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A meat hybrid, not a true breed, but it is what most chicken is. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Australian Game",
+   "tier": 3
+  },
+  {
+   "answer": "Australian Pit Game",
+   "tier": 3
+  },
+  {
+   "answer": "Rhode Island White",
+   "tier": 3
+  },
+  {
+   "answer": "Sicilian Buttercup",
+   "aliases": [
+    "Buttercup"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vorwerk",
+   "tier": 3
+  },
+  {
+   "answer": "Ayam Cemani",
+   "tier": 6,
+   "lore": "An Indonesian breed black all through: feathers, skin, beak, tongue, bones and organs. Only its blood is red. The deep approves of the look."
+  },
+  {
+   "answer": "Olive Egger",
+   "tier": 3
+  },
+  {
+   "answer": "Cream Legbar",
+   "tier": 3,
+   "aliases": [
+    "Legbar"
+   ]
+  },
+  {
+   "answer": "Crested Cream Legbar",
+   "tier": 3
+  },
+  {
+   "answer": "Bielefelder",
+   "tier": 3
+  },
+  {
+   "answer": "Swedish Flower Hen",
+   "tier": 3,
+   "aliases": [
+    "Skånsk blommehöna"
+   ]
+  },
+  {
+   "answer": "Swedish Black",
+   "tier": 3,
+   "aliases": [
+    "Svart Hona"
+   ]
+  },
+  {
+   "answer": "Icelandic chicken",
+   "tier": 3,
+   "aliases": [
+    "Icelandic"
+   ]
+  },
+  {
+   "answer": "Norwegian Jærhøns",
+   "tier": 3,
+   "aliases": [
+    "Jaerhon",
+    "Jærhøns"
+   ]
+  },
+  {
+   "answer": "Hedemora",
+   "tier": 3
+  },
+  {
+   "answer": "Ölandsk dvärghöna",
+   "tier": 3
+  },
+  {
+   "answer": "Dutch bantam",
+   "tier": 3,
+   "aliases": [
+    "Dutch"
+   ]
+  },
+  {
+   "answer": "Friesian",
+   "tier": 3
+  },
+  {
+   "answer": "Drenthe Fowl",
+   "tier": 3
+  },
+  {
+   "answer": "Brabanter",
+   "tier": 3
+  },
+  {
+   "answer": "Breda",
+   "tier": 3,
+   "aliases": [
+    "Breda fowl"
+   ]
+  },
+  {
+   "answer": "Kraienköppe",
+   "tier": 3,
+   "aliases": [
+    "Twentse"
+   ]
+  },
+  {
+   "answer": "Groninger Meeuwen",
+   "tier": 3
+  },
+  {
+   "answer": "Assendelfter",
+   "tier": 3
+  },
+  {
+   "answer": "Uilebaard",
+   "tier": 3,
+   "aliases": [
+    "Owlbeard"
+   ]
+  },
+  {
+   "answer": "Barbu d'Anvers",
+   "tier": 3,
+   "aliases": [
+    "Antwerp Belgian"
+   ]
+  },
+  {
+   "answer": "Barbu de Watermael",
+   "tier": 3
+  },
+  {
+   "answer": "Barbu de Grubbe",
+   "tier": 3
+  },
+  {
+   "answer": "Ardennaise",
+   "tier": 3
+  },
+  {
+   "answer": "Bresse",
+   "tier": 3,
+   "aliases": [
+    "Bresse Gauloise",
+    "Poulet de Bresse"
+   ]
+  },
+  {
+   "answer": "Gauloise",
+   "tier": 3
+  },
+  {
+   "answer": "Gâtinaise",
+   "tier": 3
+  },
+  {
+   "answer": "Mantes",
+   "tier": 3
+  },
+  {
+   "answer": "Caumont",
+   "tier": 3
+  },
+  {
+   "answer": "Bourbonnais",
+   "tier": 3
+  },
+  {
+   "answer": "Coucou de Rennes",
+   "tier": 3
+  },
+  {
+   "answer": "Pavlovskaya",
+   "tier": 3,
+   "aliases": [
+    "Pavlov chicken"
+   ]
+  },
+  {
+   "answer": "Orloff",
+   "tier": 3,
+   "aliases": [
+    "Russian Orloff"
+   ]
+  },
+  {
+   "answer": "Yurlov Crower",
+   "tier": 3
+  },
+  {
+   "answer": "Ukrainian Ushanka",
+   "tier": 3,
+   "aliases": [
+    "Ushanka"
+   ]
+  },
+  {
+   "answer": "Zagorsk Salmon",
+   "tier": 3,
+   "aliases": [
+    "Zagorsky"
+   ]
+  },
+  {
+   "answer": "Leningrad Calico",
+   "tier": 3
+  },
+  {
+   "answer": "Pushkin chicken",
+   "tier": 3
+  },
+  {
+   "answer": "Kulangi",
+   "tier": 3
+  },
+  {
+   "answer": "Brown Nera",
+   "tier": 3
+  },
+  {
+   "answer": "Sumatra",
+   "tier": 3
+  },
+  {
+   "answer": "Ayam Pelung",
+   "tier": 3,
+   "aliases": [
+    "Pelung"
+   ]
+  },
+  {
+   "answer": "Ayam Ketawa",
+   "tier": 3,
+   "aliases": [
+    "Laughing chicken"
+   ]
+  },
+  {
+   "answer": "Ayam Kampung",
+   "tier": 3,
+   "aliases": [
+    "Kampung chicken"
+   ]
+  },
+  {
+   "answer": "Ayam Bekisar",
+   "tier": 3
+  },
+  {
+   "answer": "Malines",
+   "tier": 3,
+   "aliases": [
+    "Mechelen",
+    "Coucou de Malines"
+   ]
+  },
+  {
+   "answer": "Bergische Kräher",
+   "tier": 3,
+   "aliases": [
+    "Bergische Crower"
+   ]
+  },
+  {
+   "answer": "Augsburger",
+   "tier": 3
+  },
+  {
+   "answer": "Sundheimer",
+   "tier": 3
+  },
+  {
+   "answer": "Westfälische Totleger",
+   "tier": 3,
+   "aliases": [
+    "Westphalian Totleger"
+   ]
+  },
+  {
+   "answer": "Ostfriesische Möwen",
+   "tier": 3,
+   "aliases": [
+    "East Frisian Gull"
+   ]
+  },
+  {
+   "answer": "Thüringer Barthühner",
+   "tier": 3
+  },
+  {
+   "answer": "Altsteirer",
+   "tier": 3
+  },
+  {
+   "answer": "Sulmtaler",
+   "tier": 3
+  },
+  {
+   "answer": "Styrian",
+   "tier": 3
+  },
+  {
+   "answer": "Appenzeller Spitzhauben",
+   "tier": 3,
+   "aliases": [
+    "Spitzhauben"
+   ]
+  },
+  {
+   "answer": "Appenzeller Barthühner",
+   "tier": 3
+  },
+  {
+   "answer": "Padovana",
+   "tier": 3,
+   "aliases": [
+    "Padovana chicken",
+    "Paduan"
+   ]
+  },
+  {
+   "answer": "Siciliana",
+   "tier": 3
+  },
+  {
+   "answer": "Valdarnese",
+   "tier": 3
+  },
+  {
+   "answer": "Livornese",
+   "tier": 3
+  },
+  {
+   "answer": "Mugellese",
+   "tier": 3
+  },
+  {
+   "answer": "Polverara",
+   "tier": 3
+  },
+  {
+   "answer": "Castellana Negra",
+   "tier": 3
+  },
+  {
+   "answer": "Penedesenca",
+   "tier": 3,
+   "aliases": [
+    "Penedesenca chicken"
+   ]
+  },
+  {
+   "answer": "Empordanesa",
+   "tier": 3
+  },
+  {
+   "answer": "Prat",
+   "tier": 3,
+   "aliases": [
+    "Prat chicken"
+   ]
+  },
+  {
+   "answer": "Euskal Oiloa",
+   "tier": 3
+  },
+  {
+   "answer": "Andaluza Azul",
+   "tier": 3
+  },
+  {
+   "answer": "Utrerana",
+   "tier": 3
+  },
+  {
+   "answer": "Murciana",
+   "tier": 3
+  },
+  {
+   "answer": "Asturian Painted Hen",
+   "tier": 3,
+   "aliases": [
+    "Pita Pinta"
+   ]
+  },
+  {
+   "answer": "Ga Dong Tao",
+   "tier": 3,
+   "aliases": [
+    "Dong Tao",
+    "Dragon chicken"
+   ]
+  },
+  {
+   "answer": "Ga Ho",
+   "tier": 3
+  },
+  {
+   "answer": "Long Yun",
+   "tier": 3
+  },
+  {
+   "answer": "Tibetan chicken",
+   "tier": 3
+  },
+  {
+   "answer": "Cochinchina",
+   "tier": 3
+  },
+  {
+   "answer": "Wenchang",
+   "tier": 3,
+   "aliases": [
+    "Wenchang chicken"
+   ]
+  },
+  {
+   "answer": "Beijing You",
+   "tier": 3
+  },
+  {
+   "answer": "Lushi chicken",
+   "tier": 3
+  },
+  {
+   "answer": "Xianju",
+   "tier": 3
+  },
+  {
+   "answer": "Black-boned chicken",
+   "tier": 3,
+   "aliases": [
+    "Black chicken",
+    "Wu gu ji"
+   ]
+  },
+  {
+   "answer": "Ohiki",
+   "tier": 3
+  },
+  {
+   "answer": "Minohiki",
+   "tier": 3
+  },
+  {
+   "answer": "Totenko",
+   "tier": 3
+  },
+  {
+   "answer": "Tomaru",
+   "tier": 3
+  },
+  {
+   "answer": "Koeyoshi",
+   "tier": 3
+  },
+  {
+   "answer": "Satsumadori",
+   "tier": 3
+  },
+  {
+   "answer": "Shokoku",
+   "tier": 3
+  },
+  {
+   "answer": "Kurokashiwa",
+   "tier": 3
+  },
+  {
+   "answer": "Uzurao",
+   "tier": 3
+  },
+  {
+   "answer": "Ukokkei",
+   "tier": 3
+  },
+  {
+   "answer": "Yakido",
+   "tier": 3
+  },
+  {
+   "answer": "Hinaidori",
+   "tier": 3
+  },
+  {
+   "answer": "Nagoya",
+   "tier": 3,
+   "aliases": [
+    "Nagoya Cochin",
+    "Nagoya Kochin"
+   ]
+  },
+  {
+   "answer": "Tosa Jidori",
+   "tier": 3
+  },
+  {
+   "answer": "Hinai Jidori",
+   "tier": 3
+  },
+  {
+   "answer": "Ehime Jidori",
+   "tier": 3
+  },
+  {
+   "answer": "Kosovo Longcrower",
+   "tier": 3
+  },
+  {
+   "answer": "Denizli",
+   "tier": 3,
+   "aliases": [
+    "Denizli longcrower"
+   ]
+  },
+  {
+   "answer": "Gerze",
+   "tier": 3
+  },
+  {
+   "answer": "Sultan",
+   "tier": 3,
+   "aliases": [
+    "Sultans"
+   ]
+  },
+  {
+   "answer": "Egyptian Fayoumi",
+   "tier": 3,
+   "aliases": [
+    "Fayoumi"
+   ]
+  },
+  {
+   "answer": "Dandarawi",
+   "tier": 3
+  },
+  {
+   "answer": "Kadaknath",
+   "tier": 3
+  },
+  {
+   "answer": "Kalahasthi",
+   "tier": 3
+  },
+  {
+   "answer": "Ghagus",
+   "tier": 3
+  },
+  {
+   "answer": "Busra",
+   "tier": 3
+  },
+  {
+   "answer": "Nicobari",
+   "tier": 3
+  },
+  {
+   "answer": "Tellicherry",
+   "tier": 3
+  },
+  {
+   "answer": "Punjab Brown",
+   "tier": 3
+  },
+  {
+   "answer": "Black Java",
+   "tier": 3,
+   "aliases": [
+    "Java"
+   ]
+  },
+  {
+   "answer": "Lamona",
+   "tier": 3
+  },
+  {
+   "answer": "Holland",
+   "tier": 3,
+   "aliases": [
+    "Hollands"
+   ]
+  },
+  {
+   "answer": "Iowa Blue",
+   "tier": 3
+  },
+  {
+   "answer": "Nankin",
+   "tier": 3,
+   "aliases": [
+    "Nankin bantam"
+   ]
+  },
+  {
+   "answer": "Rosecomb",
+   "tier": 3,
+   "aliases": [
+    "Rosecomb bantam"
+   ]
+  },
+  {
+   "answer": "Showgirl",
+   "tier": 3,
+   "aliases": [
+    "Showgirl chicken"
+   ]
+  },
+  {
+   "answer": "Bearded Silkie",
+   "tier": 3
+  },
+  {
+   "answer": "Australian Langshan",
+   "tier": 3
+  },
+  {
+   "answer": "Australian Lowline",
+   "tier": 3
+  },
+  {
+   "answer": "Lohmann",
+   "tier": 3,
+   "aliases": [
+    "Lohmann LSL",
+    "Lohmann White"
+   ]
+  },
+  {
+   "answer": "Bovans",
+   "tier": 3,
+   "aliases": [
+    "Bovans Brown",
+    "Bovans Goldline"
+   ]
+  },
+  {
+   "answer": "Hisex",
+   "tier": 3,
+   "aliases": [
+    "Hisex Brown"
+   ]
+  },
+  {
+   "answer": "Shaver",
+   "tier": 3,
+   "aliases": [
+    "Shaver Brown",
+    "Shaver White"
+   ]
+  },
+  {
+   "answer": "Babcock",
+   "tier": 3
+  },
+  {
+   "answer": "Dekalb",
+   "tier": 3,
+   "aliases": [
+    "Dekalb White"
+   ]
+  },
+  {
+   "answer": "Novogen",
+   "tier": 3
+  },
+  {
+   "answer": "Tetra",
+   "tier": 3,
+   "aliases": [
+    "Tetra brown"
+   ]
+  },
+  {
+   "answer": "Golden Comet",
+   "tier": 3,
+   "aliases": [
+    "Gold Comet"
+   ]
+  },
+  {
+   "answer": "Red Star",
+   "tier": 3,
+   "aliases": [
+    "Red Sex Link",
+    "Sex Link"
+   ]
+  },
+  {
+   "answer": "Black Star",
+   "tier": 3,
+   "aliases": [
+    "Black Sex Link"
+   ]
+  },
+  {
+   "answer": "Cinnamon Queen",
+   "tier": 3
+  },
+  {
+   "answer": "Calico Princess",
+   "tier": 3
+  },
+  {
+   "answer": "Production Red",
+   "tier": 3
+  },
+  {
+   "answer": "Freedom Ranger",
+   "tier": 3,
+   "aliases": [
+    "Freedom Rangers",
+    "Red Ranger"
+   ]
+  },
+  {
+   "answer": "Label Rouge",
+   "tier": 3
+  },
+  {
+   "answer": "Sasso",
+   "tier": 3
+  },
+  {
+   "answer": "Kabir",
+   "tier": 3
+  },
+  {
+   "answer": "Kuroiler",
+   "tier": 3
+  },
+  {
+   "answer": "Rainbow Rooster",
+   "tier": 3
+  },
+  {
+   "answer": "Cobb 500",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A meat hybrid, not a true breed, but it is what most chicken is. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Ross 308",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A meat hybrid, not a true breed, but it is what most chicken is. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Hubbard",
+   "tier": 3,
+   "aliases": [
+    "Hubbard broiler"
+   ],
+   "lenient": [
+    {
+     "line": "A meat hybrid, not a true breed, but it is what most chicken is. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Arbor Acres",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A meat hybrid, not a true breed, but it is what most chicken is. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Vencobb",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A meat hybrid, not a true breed, but it is what most chicken is. The deep allows it."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Chicken",
+   "aliases": [
+    "Chickens",
+    "Hen",
+    "Hens",
+    "Rooster",
+    "Cockerel",
+    "Chook",
+    "Chooks",
+    "Pullet",
+    "Chick"
+   ],
+   "reason": "Which breed? The deep wants a name."
+  },
+  {
+   "answer": "Turkey",
+   "aliases": [
+    "Duck",
+    "Goose",
+    "Quail",
+    "Pheasant",
+    "Emu",
+    "Ostrich",
+    "Peacock",
+    "Guinea fowl"
+   ],
+   "reason": "A bird of the farmyard, but not a chicken."
+  }
+ ],
+ "section": "Business"
+}

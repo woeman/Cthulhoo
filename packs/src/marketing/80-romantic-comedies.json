@@ -1,0 +1,699 @@
+{
+ "id": "marketing-romantic-comedies",
+ "text": "Name a romantic comedy film.",
+ "category": "culture",
+ "flavor": "A meet-cute, a misunderstanding and a dash through the airport. Even the deep loves a happy ending.",
+ "rules": "Any romantic comedy feature film, from any country or decade, by its title.",
+ "answers": [
+  {
+   "answer": "Notting Hill",
+   "tier": 1
+  },
+  {
+   "answer": "When Harry Met Sally...",
+   "tier": 1
+  },
+  {
+   "answer": "Love Actually",
+   "tier": 1
+  },
+  {
+   "answer": "Pretty Woman",
+   "tier": 1
+  },
+  {
+   "answer": "Four Weddings and a Funeral",
+   "aliases": [
+    "Four Weddings"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bridget Jones's Diary",
+   "aliases": [
+    "Bridget Jones",
+    "Bridget Jones Diary"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Crazy Rich Asians",
+   "tier": 1
+  },
+  {
+   "answer": "10 Things I Hate About You",
+   "aliases": [
+    "Ten Things I Hate About You"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Proposal",
+   "tier": 1
+  },
+  {
+   "answer": "Sleepless in Seattle",
+   "tier": 1
+  },
+  {
+   "answer": "You've Got Mail",
+   "tier": 2
+  },
+  {
+   "answer": "How to Lose a Guy in 10 Days",
+   "aliases": [
+    "How to Lose a Guy in Ten Days"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Holiday",
+   "tier": 2
+  },
+  {
+   "answer": "Mamma Mia!",
+   "tier": 2
+  },
+  {
+   "answer": "Clueless",
+   "tier": 2
+  },
+  {
+   "answer": "13 Going on 30",
+   "aliases": [
+    "Thirteen Going on Thirty"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Legally Blonde",
+   "tier": 2
+  },
+  {
+   "answer": "Hitch",
+   "tier": 2
+  },
+  {
+   "answer": "The Wedding Singer",
+   "tier": 2
+  },
+  {
+   "answer": "50 First Dates",
+   "aliases": [
+    "Fifty First Dates"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Groundhog Day",
+   "tier": 2
+  },
+  {
+   "answer": "Runaway Bride",
+   "tier": 2
+  },
+  {
+   "answer": "My Best Friend's Wedding",
+   "tier": 2
+  },
+  {
+   "answer": "Muriel's Wedding",
+   "tier": 2
+  },
+  {
+   "answer": "Strictly Ballroom",
+   "tier": 2
+  },
+  {
+   "answer": "The Princess Bride",
+   "tier": 2
+  },
+  {
+   "answer": "Pride and Prejudice",
+   "tier": 2
+  },
+  {
+   "answer": "Emma",
+   "tier": 2
+  },
+  {
+   "answer": "Sense and Sensibility",
+   "tier": 2
+  },
+  {
+   "answer": "About Time",
+   "tier": 2
+  },
+  {
+   "answer": "Crazy, Stupid, Love",
+   "tier": 2
+  },
+  {
+   "answer": "Friends with Benefits",
+   "tier": 2
+  },
+  {
+   "answer": "No Strings Attached",
+   "tier": 2
+  },
+  {
+   "answer": "Easy A",
+   "tier": 2
+  },
+  {
+   "answer": "She's the Man",
+   "tier": 2
+  },
+  {
+   "answer": "She's All That",
+   "tier": 2
+  },
+  {
+   "answer": "To All the Boys I've Loved Before",
+   "aliases": [
+    "To All the Boys"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Kissing Booth",
+   "tier": 2
+  },
+  {
+   "answer": "Set It Up",
+   "tier": 2
+  },
+  {
+   "answer": "Anyone but You",
+   "tier": 2
+  },
+  {
+   "answer": "Isn't It Romantic",
+   "tier": 2
+  },
+  {
+   "answer": "Always Be My Maybe",
+   "tier": 2
+  },
+  {
+   "answer": "The Big Sick",
+   "tier": 2
+  },
+  {
+   "answer": "Silver Linings Playbook",
+   "tier": 2
+  },
+  {
+   "answer": "500 Days of Summer",
+   "tier": 2
+  },
+  {
+   "answer": "La La Land",
+   "tier": 2
+  },
+  {
+   "answer": "Annie Hall",
+   "tier": 3
+  },
+  {
+   "answer": "Roman Holiday",
+   "tier": 3
+  },
+  {
+   "answer": "It Happened One Night",
+   "tier": 3
+  },
+  {
+   "answer": "The Philadelphia Story",
+   "tier": 3
+  },
+  {
+   "answer": "Bringing Up Baby",
+   "tier": 3
+  },
+  {
+   "answer": "His Girl Friday",
+   "tier": 3
+  },
+  {
+   "answer": "The Shop Around the Corner",
+   "tier": 3
+  },
+  {
+   "answer": "Breakfast at Tiffany's",
+   "tier": 3
+  },
+  {
+   "answer": "Some Like It Hot",
+   "tier": 3
+  },
+  {
+   "answer": "The Apartment",
+   "tier": 3
+  },
+  {
+   "answer": "Pillow Talk",
+   "tier": 3
+  },
+  {
+   "answer": "Sabrina",
+   "tier": 3
+  },
+  {
+   "answer": "Moonstruck",
+   "tier": 3
+  },
+  {
+   "answer": "Working Girl",
+   "tier": 3
+  },
+  {
+   "answer": "Big",
+   "tier": 3
+  },
+  {
+   "answer": "Splash",
+   "tier": 3
+  },
+  {
+   "answer": "Overboard",
+   "tier": 3
+  },
+  {
+   "answer": "Coming to America",
+   "tier": 3
+  },
+  {
+   "answer": "The Princess Diaries",
+   "tier": 3
+  },
+  {
+   "answer": "What Women Want",
+   "tier": 3
+  },
+  {
+   "answer": "Maid in Manhattan",
+   "tier": 3
+  },
+  {
+   "answer": "The Wedding Planner",
+   "tier": 3
+  },
+  {
+   "answer": "Two Weeks Notice",
+   "tier": 3
+  },
+  {
+   "answer": "Miss Congeniality",
+   "tier": 3
+  },
+  {
+   "answer": "Music and Lyrics",
+   "tier": 3
+  },
+  {
+   "answer": "27 Dresses",
+   "tier": 3
+  },
+  {
+   "answer": "The Ugly Truth",
+   "tier": 3
+  },
+  {
+   "answer": "Leap Year",
+   "tier": 3
+  },
+  {
+   "answer": "Valentine's Day",
+   "tier": 3
+  },
+  {
+   "answer": "New Year's Eve",
+   "tier": 3
+  },
+  {
+   "answer": "He's Just Not That Into You",
+   "tier": 3
+  },
+  {
+   "answer": "Bride Wars",
+   "tier": 3
+  },
+  {
+   "answer": "Ghosts of Girlfriends Past",
+   "tier": 3
+  },
+  {
+   "answer": "The Wedding Date",
+   "tier": 3
+  },
+  {
+   "answer": "Just Go with It",
+   "tier": 3
+  },
+  {
+   "answer": "Blended",
+   "tier": 3
+  },
+  {
+   "answer": "Forgetting Sarah Marshall",
+   "tier": 3
+  },
+  {
+   "answer": "Knocked Up",
+   "tier": 3
+  },
+  {
+   "answer": "There's Something About Mary",
+   "tier": 3
+  },
+  {
+   "answer": "Shallow Hal",
+   "tier": 3
+  },
+  {
+   "answer": "Along Came Polly",
+   "tier": 3
+  },
+  {
+   "answer": "Meet the Parents",
+   "tier": 3
+  },
+  {
+   "answer": "The Break-Up",
+   "tier": 3
+  },
+  {
+   "answer": "Bridesmaids",
+   "tier": 3
+  },
+  {
+   "answer": "Trainwreck",
+   "tier": 3
+  },
+  {
+   "answer": "Long Shot",
+   "tier": 3
+  },
+  {
+   "answer": "Palm Springs",
+   "tier": 3
+  },
+  {
+   "answer": "Ticket to Paradise",
+   "tier": 3
+  },
+  {
+   "answer": "Marry Me",
+   "tier": 3
+  },
+  {
+   "answer": "The Lost City",
+   "tier": 3
+  },
+  {
+   "answer": "Red, White & Royal Blue",
+   "tier": 3
+  },
+  {
+   "answer": "Love, Simon",
+   "tier": 3
+  },
+  {
+   "answer": "Fire Island",
+   "tier": 3
+  },
+  {
+   "answer": "Bros",
+   "tier": 3
+  },
+  {
+   "answer": "Something's Gotta Give",
+   "tier": 3
+  },
+  {
+   "answer": "It's Complicated",
+   "tier": 3
+  },
+  {
+   "answer": "The Intern",
+   "tier": 3
+  },
+  {
+   "answer": "Hope Springs",
+   "tier": 3
+  },
+  {
+   "answer": "Book Club",
+   "tier": 3
+  },
+  {
+   "answer": "Sweet Home Alabama",
+   "tier": 3
+  },
+  {
+   "answer": "Just Like Heaven",
+   "tier": 3
+  },
+  {
+   "answer": "Kate & Leopold",
+   "tier": 3
+  },
+  {
+   "answer": "Serendipity",
+   "tier": 3
+  },
+  {
+   "answer": "Ever After",
+   "tier": 3
+  },
+  {
+   "answer": "Enchanted",
+   "tier": 3
+  },
+  {
+   "answer": "Shakespeare in Love",
+   "tier": 3
+  },
+  {
+   "answer": "Bend It Like Beckham",
+   "tier": 3
+  },
+  {
+   "answer": "Bridget Jones: The Edge of Reason",
+   "aliases": [
+    "The Edge of Reason"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bridget Jones's Baby",
+   "tier": 3
+  },
+  {
+   "answer": "Bridget Jones: Mad About the Boy",
+   "aliases": [
+    "Mad About the Boy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Last Christmas",
+   "tier": 3
+  },
+  {
+   "answer": "Love Wedding Repeat",
+   "tier": 3
+  },
+  {
+   "answer": "Yesterday",
+   "tier": 3
+  },
+  {
+   "answer": "Wimbledon",
+   "tier": 3
+  },
+  {
+   "answer": "Say Anything...",
+   "tier": 3
+  },
+  {
+   "answer": "Pretty in Pink",
+   "tier": 3
+  },
+  {
+   "answer": "Sixteen Candles",
+   "tier": 3
+  },
+  {
+   "answer": "Can't Buy Me Love",
+   "tier": 3
+  },
+  {
+   "answer": "Never Been Kissed",
+   "tier": 3
+  },
+  {
+   "answer": "A Cinderella Story",
+   "tier": 3
+  },
+  {
+   "answer": "What a Girl Wants",
+   "tier": 3
+  },
+  {
+   "answer": "Picture Perfect",
+   "tier": 3
+  },
+  {
+   "answer": "The Truth About Cats & Dogs",
+   "tier": 3
+  },
+  {
+   "answer": "French Kiss",
+   "tier": 3
+  },
+  {
+   "answer": "Addicted to Love",
+   "tier": 3
+  },
+  {
+   "answer": "One Fine Day",
+   "tier": 3
+  },
+  {
+   "answer": "Only You",
+   "tier": 3
+  },
+  {
+   "answer": "While You Were Sleeping",
+   "tier": 3
+  },
+  {
+   "answer": "Forces of Nature",
+   "tier": 3
+  },
+  {
+   "answer": "The American President",
+   "tier": 3
+  },
+  {
+   "answer": "Down with Love",
+   "tier": 3
+  },
+  {
+   "answer": "Laws of Attraction",
+   "tier": 3
+  },
+  {
+   "answer": "Failure to Launch",
+   "tier": 3
+  },
+  {
+   "answer": "The Back-Up Plan",
+   "tier": 3
+  },
+  {
+   "answer": "Life as We Know It",
+   "tier": 3
+  },
+  {
+   "answer": "Something Borrowed",
+   "tier": 3
+  },
+  {
+   "answer": "Love, Rosie",
+   "tier": 3
+  },
+  {
+   "answer": "Plus One",
+   "tier": 3
+  },
+  {
+   "answer": "Happiest Season",
+   "tier": 3
+  },
+  {
+   "answer": "Holidate",
+   "tier": 3
+  },
+  {
+   "answer": "Falling Inn Love",
+   "tier": 3
+  },
+  {
+   "answer": "Your Place or Mine",
+   "tier": 3
+  },
+  {
+   "answer": "Top End Wedding",
+   "tier": 3
+  },
+  {
+   "answer": "Ali's Wedding",
+   "tier": 3
+  },
+  {
+   "answer": "Love Serenade",
+   "tier": 3
+  },
+  {
+   "answer": "Thank God He Met Lizzie",
+   "tier": 3
+  },
+  {
+   "answer": "Crocodile Dundee",
+   "tier": 3
+  },
+  {
+   "answer": "Amélie",
+   "tier": 3
+  },
+  {
+   "answer": "Chungking Express",
+   "tier": 3
+  },
+  {
+   "answer": "My Big Fat Greek Wedding",
+   "tier": 3
+  },
+  {
+   "answer": "Monsoon Wedding",
+   "tier": 3
+  },
+  {
+   "answer": "Dilwale Dulhania Le Jayenge",
+   "aliases": [
+    "DDLJ"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Trouble in Paradise",
+   "tier": 6,
+   "lore": "Ernst Lubitsch's 1932 comedy about two jewel thieves who fall in love in Venice. It was kept out of circulation for decades under Hollywood's Production Code."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Romcom",
+   "aliases": [
+    "Romantic comedy",
+    "Love story",
+    "Chick flick"
+   ],
+   "reason": "Which film? The deep wants a title."
+  },
+  {
+   "answer": "Titanic",
+   "aliases": [
+    "The Notebook",
+    "Romeo and Juliet",
+    "Casablanca",
+    "Twilight"
+   ],
+   "reason": "A romance, but not a comedy."
+  }
+ ],
+ "section": "Brands"
+}

@@ -1,0 +1,869 @@
+{
+ "id": "marketing-muppets",
+ "text": "Name a Muppet or Sesame Street character.",
+ "category": "culture",
+ "flavor": "Felt, ping-pong eyes and a frog with dreams. The deep once tried to book itself on the show.",
+ "rules": "Any Muppet from The Muppet Show, the Muppet films, Sesame Street or Fraggle Rock, by name.",
+ "answers": [
+  {
+   "answer": "Kermit",
+   "aliases": [
+    "Kermit the Frog",
+    "Kermie",
+    "Kermit Frog"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Miss Piggy",
+   "aliases": [
+    "Piggy",
+    "Ms Piggy",
+    "Miss Piggie"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fozzie Bear",
+   "aliases": [
+    "Fozzie",
+    "Fozzy",
+    "Fozzy Bear"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gonzo",
+   "aliases": [
+    "The Great Gonzo",
+    "Gonzo the Great"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Animal",
+   "tier": 1
+  },
+  {
+   "answer": "Big Bird",
+   "tier": 1
+  },
+  {
+   "answer": "Elmo",
+   "aliases": [
+    "Baby Elmo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cookie Monster",
+   "aliases": [
+    "Cookie"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Oscar the Grouch",
+   "aliases": [
+    "Oscar",
+    "The Grouch",
+    "Oscar Grouch"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bert",
+   "aliases": [
+    "Burt"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ernie",
+   "aliases": [
+    "Erni"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Swedish Chef",
+   "tier": 2
+  },
+  {
+   "answer": "Beaker",
+   "tier": 2
+  },
+  {
+   "answer": "Dr. Bunsen Honeydew",
+   "aliases": [
+    "Bunsen Honeydew",
+    "Bunsen",
+    "Honeydew"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Statler",
+   "aliases": [
+    "Waldorf",
+    "Statler and Waldorf"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rowlf",
+   "aliases": [
+    "Rowlf the Dog",
+    "Rolf",
+    "Rolf the Dog"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scooter",
+   "tier": 2
+  },
+  {
+   "answer": "Rizzo",
+   "aliases": [
+    "Rizzo the Rat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sam Eagle",
+   "aliases": [
+    "Sam the Eagle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pepe the King Prawn",
+   "aliases": [
+    "Pepe",
+    "Pepe the Prawn",
+    "King Prawn"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Camilla the Chicken",
+   "aliases": [
+    "Camilla"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dr. Teeth",
+   "aliases": [
+    "Dr. Teeth and the Electric Mayhem",
+    "Electric Mayhem"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Floyd Pepper",
+   "aliases": [
+    "Floyd"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Janice",
+   "tier": 2
+  },
+  {
+   "answer": "Zoot",
+   "tier": 2
+  },
+  {
+   "answer": "Lew Zealand",
+   "tier": 2
+  },
+  {
+   "answer": "Count von Count",
+   "aliases": [
+    "The Count"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grover",
+   "aliases": [
+    "Super Grover"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snuffleupagus",
+   "aliases": [
+    "Mr. Snuffleupagus",
+    "Snuffy",
+    "Aloysius Snuffleupagus",
+    "Snuffleupugus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Abby Cadabby",
+   "aliases": [
+    "Abby",
+    "Abby Kadabby"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Telly",
+   "aliases": [
+    "Telly Monster"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zoe",
+   "tier": 2
+  },
+  {
+   "answer": "Rosita",
+   "tier": 2
+  },
+  {
+   "answer": "Prairie Dawn",
+   "tier": 2
+  },
+  {
+   "answer": "Herry Monster",
+   "tier": 2
+  },
+  {
+   "answer": "Baby Bear",
+   "tier": 2
+  },
+  {
+   "answer": "Two-Headed Monster",
+   "tier": 2
+  },
+  {
+   "answer": "Guy Smiley",
+   "tier": 2
+  },
+  {
+   "answer": "Kermit's nephew Robin",
+   "aliases": [
+    "Robin the Frog",
+    "Robin",
+    "Robin Frog"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sweetums",
+   "tier": 2
+  },
+  {
+   "answer": "Crazy Harry",
+   "tier": 2
+  },
+  {
+   "answer": "Marvin Suggs",
+   "aliases": [
+    "Muppaphones"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Uncle Deadly",
+   "tier": 2
+  },
+  {
+   "answer": "Bobo the Bear",
+   "aliases": [
+    "Bobo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Constantine",
+   "tier": 2
+  },
+  {
+   "answer": "Walter",
+   "tier": 2
+  },
+  {
+   "answer": "Gobo",
+   "aliases": [
+    "Gobo Fraggle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Red Fraggle",
+   "aliases": [
+    "Red"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wembley",
+   "aliases": [
+    "Wembley Fraggle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mokey",
+   "aliases": [
+    "Mokey Fraggle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boober",
+   "aliases": [
+    "Boober Fraggle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Uncle Traveling Matt",
+   "aliases": [
+    "Traveling Matt",
+    "Uncle Travelling Matt",
+    "Travelling Matt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sprocket",
+   "tier": 2
+  },
+  {
+   "answer": "Doozers",
+   "tier": 2
+  },
+  {
+   "answer": "Gorgs",
+   "aliases": [
+    "Junior Gorg"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marjory the Trash Heap",
+   "aliases": [
+    "The Trash Heap",
+    "Marjorie the Trash Heap",
+    "Marjorie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hoots the Owl",
+   "aliases": [
+    "Hoots"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Forgetful Jones",
+   "tier": 3
+  },
+  {
+   "answer": "Sherlock Hemlock",
+   "tier": 3
+  },
+  {
+   "answer": "Mr. Johnson",
+   "aliases": [
+    "Fat Blue"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lefty",
+   "aliases": [
+    "Lefty the Salesman"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Slimey",
+   "aliases": [
+    "Slimey the Worm"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Murray Monster",
+   "aliases": [
+    "Murray"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Julia",
+   "tier": 3
+  },
+  {
+   "answer": "Dorothy",
+   "aliases": [
+    "Elmo's goldfish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bernice",
+   "tier": 3
+  },
+  {
+   "answer": "Barkley",
+   "tier": 3
+  },
+  {
+   "answer": "Gladys the Cow",
+   "tier": 3
+  },
+  {
+   "answer": "Mahna Mahna",
+   "aliases": [
+    "Manah Manah",
+    "Manamana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Snowths",
+   "tier": 3
+  },
+  {
+   "answer": "Beauregard",
+   "tier": 3
+  },
+  {
+   "answer": "Clifford",
+   "tier": 3
+  },
+  {
+   "answer": "Spamela Hamderson",
+   "tier": 3
+  },
+  {
+   "answer": "Mildred Huxtetter",
+   "tier": 3
+  },
+  {
+   "answer": "Pops",
+   "tier": 3
+  },
+  {
+   "answer": "Johnny Fiama",
+   "tier": 3
+  },
+  {
+   "answer": "Sal Minella",
+   "tier": 3
+  },
+  {
+   "answer": "Thog",
+   "tier": 3
+  },
+  {
+   "answer": "Wayne and Wanda",
+   "aliases": [
+    "Wayne",
+    "Wanda"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Newsman",
+   "tier": 3
+  },
+  {
+   "answer": "Link Hogthrob",
+   "aliases": [
+    "Dr. Strangepork",
+    "Pigs in Space",
+    "Captain Link Hogthrob"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Big Mean Carl",
+   "tier": 3
+  },
+  {
+   "answer": "Behemoth",
+   "tier": 3
+  },
+  {
+   "answer": "Andy and Randy Pig",
+   "tier": 3
+  },
+  {
+   "answer": "Wontkins",
+   "aliases": [
+    "Wilkins",
+    "Wilkins and Wontkins"
+   ],
+   "tier": 6,
+   "lore": "Jim Henson's puppets from 1950s coffee adverts. Wontkins refused Wilkins Coffee and got shot, flattened or blown up for it every time."
+  },
+  {
+   "answer": "Bean Bunny",
+   "tier": 3
+  },
+  {
+   "answer": "Lips",
+   "tier": 3
+  },
+  {
+   "answer": "Clueless Morgan",
+   "tier": 3
+  },
+  {
+   "answer": "Mean Mama",
+   "tier": 3
+  },
+  {
+   "answer": "Beautiful Day Monster",
+   "tier": 3
+  },
+  {
+   "answer": "Gorgon Heap",
+   "tier": 3
+  },
+  {
+   "answer": "Timmy Monster",
+   "tier": 3
+  },
+  {
+   "answer": "Dr. Phil van Neuter",
+   "tier": 3,
+   "aliases": [
+    "Phil van Neuter"
+   ]
+  },
+  {
+   "answer": "Bobby Benson",
+   "tier": 3
+  },
+  {
+   "answer": "Foo-Foo",
+   "tier": 3
+  },
+  {
+   "answer": "Yolanda Rat",
+   "tier": 3,
+   "aliases": [
+    "Yolanda"
+   ]
+  },
+  {
+   "answer": "Annie Sue",
+   "tier": 3
+  },
+  {
+   "answer": "Lubbock Lou",
+   "tier": 3
+  },
+  {
+   "answer": "Droop",
+   "tier": 3
+  },
+  {
+   "answer": "Polly Lobster",
+   "tier": 3
+  },
+  {
+   "answer": "Shakey Sanchez",
+   "tier": 3
+  },
+  {
+   "answer": "Frackles",
+   "tier": 3
+  },
+  {
+   "answer": "George the Janitor",
+   "tier": 3
+  },
+  {
+   "answer": "Hilda",
+   "tier": 3
+  },
+  {
+   "answer": "Skeeter",
+   "tier": 3
+  },
+  {
+   "answer": "Baby Piggy",
+   "tier": 3
+  },
+  {
+   "answer": "Baby Kermit",
+   "tier": 3
+  },
+  {
+   "answer": "Baby Fozzie",
+   "tier": 3
+  },
+  {
+   "answer": "Baby Gonzo",
+   "tier": 3
+  },
+  {
+   "answer": "Nanny",
+   "tier": 3
+  },
+  {
+   "answer": "Mr. Poodlepants",
+   "tier": 3
+  },
+  {
+   "answer": "Masterson Rat",
+   "tier": 3
+  },
+  {
+   "answer": "Seymour",
+   "tier": 3
+  },
+  {
+   "answer": "Gaffer",
+   "tier": 3
+  },
+  {
+   "answer": "Rubber Duckie",
+   "tier": 3,
+   "aliases": [
+    "Rubber Ducky"
+   ]
+  },
+  {
+   "answer": "Mr. Noodle",
+   "tier": 3
+  },
+  {
+   "answer": "Grundgetta",
+   "tier": 3
+  },
+  {
+   "answer": "Bruno the Trashman",
+   "tier": 3
+  },
+  {
+   "answer": "Honkers",
+   "tier": 3
+  },
+  {
+   "answer": "Biff",
+   "tier": 3
+  },
+  {
+   "answer": "Sully",
+   "tier": 3
+  },
+  {
+   "answer": "Roosevelt Franklin",
+   "tier": 3
+  },
+  {
+   "answer": "Little Bird",
+   "tier": 3
+  },
+  {
+   "answer": "Placido Flamingo",
+   "tier": 3
+  },
+  {
+   "answer": "Frazzle",
+   "tier": 3
+  },
+  {
+   "answer": "Louie",
+   "tier": 3
+  },
+  {
+   "answer": "Alice Snuffleupagus",
+   "tier": 3
+  },
+  {
+   "answer": "Granny Bird",
+   "tier": 3
+  },
+  {
+   "answer": "Papa Bear",
+   "tier": 3,
+   "aliases": [
+    "Mama Bear",
+    "Curly Bear"
+   ]
+  },
+  {
+   "answer": "Goldilocks",
+   "tier": 3
+  },
+  {
+   "answer": "Sonny Friendly",
+   "tier": 3
+  },
+  {
+   "answer": "Professor Hastings",
+   "tier": 3
+  },
+  {
+   "answer": "The Amazing Mumford",
+   "tier": 3,
+   "aliases": [
+    "Mumford"
+   ]
+  },
+  {
+   "answer": "Rocco",
+   "tier": 3
+  },
+  {
+   "answer": "Ji-Young",
+   "tier": 3
+  },
+  {
+   "answer": "Tamir",
+   "tier": 3
+  },
+  {
+   "answer": "Natasha",
+   "tier": 3
+  },
+  {
+   "answer": "Gonger",
+   "tier": 3
+  },
+  {
+   "answer": "Benny Rabbit",
+   "tier": 3
+  },
+  {
+   "answer": "Ingrid",
+   "tier": 3
+  },
+  {
+   "answer": "Humphrey",
+   "tier": 3
+  },
+  {
+   "answer": "Countess von Backwards",
+   "tier": 3
+  },
+  {
+   "answer": "Captain Vegetable",
+   "tier": 3
+  },
+  {
+   "answer": "Mae",
+   "tier": 3
+  },
+  {
+   "answer": "Cantus",
+   "tier": 3,
+   "aliases": [
+    "Cantus Minstrel"
+   ]
+  },
+  {
+   "answer": "Convincing John",
+   "tier": 3
+  },
+  {
+   "answer": "Ma Gorg",
+   "tier": 3,
+   "aliases": [
+    "Pa Gorg"
+   ]
+  },
+  {
+   "answer": "Philo and Gunge",
+   "tier": 3,
+   "aliases": [
+    "Philo",
+    "Gunge"
+   ]
+  },
+  {
+   "answer": "Large Marvin Fraggle",
+   "tier": 3
+  },
+  {
+   "answer": "Wingnut Doozer",
+   "tier": 3
+  },
+  {
+   "answer": "Cotterpin Doozer",
+   "tier": 3
+  },
+  {
+   "answer": "Flange Doozer",
+   "tier": 3
+  },
+  {
+   "answer": "Wrench Doozer",
+   "tier": 3
+  },
+  {
+   "answer": "Architect Doozer",
+   "tier": 3
+  },
+  {
+   "answer": "Doc",
+   "tier": 3
+  },
+  {
+   "answer": "Sidebottom",
+   "tier": 3
+  },
+  {
+   "answer": "Mudwell the Mudbunny",
+   "tier": 3
+  },
+  {
+   "answer": "The Inkspots",
+   "tier": 3
+  },
+  {
+   "answer": "Storyteller Fraggle",
+   "tier": 3
+  },
+  {
+   "answer": "Lou the Poo",
+   "tier": 3
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Muppet",
+   "aliases": [
+    "Muppets",
+    "Puppet",
+    "Jim Henson",
+    "Henson",
+    "Frank Oz",
+    "Sesame Street",
+    "Fraggle Rock",
+    "The Muppet Show"
+   ],
+   "reason": "Which character? The deep wants a name."
+  },
+  {
+   "answer": "Mickey Mouse",
+   "aliases": [
+    "Bugs Bunny",
+    "Barney",
+    "Teletubbies",
+    "Tinky Winky",
+    "Big Ted",
+    "Humphrey B. Bear"
+   ],
+   "reason": "A beloved character, but not a Muppet."
+  }
+ ],
+ "section": "Brands"
+}

@@ -1,0 +1,636 @@
+{
+ "id": "history-circus-acts",
+ "text": "Name a circus act or circus skill.",
+ "category": "culture",
+ "flavor": "Roll up, roll up. The tent sank long ago, but the show below the waves goes on every night.",
+ "rules": "Any act, skill, apparatus or performer you would see in a circus or sideshow. The performer and the act count as one.",
+ "answers": [
+  {
+   "answer": "Trapeze",
+   "aliases": [
+    "Trapeze artist",
+    "Flying trapeze",
+    "Trapese",
+    "Trapeeze"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Juggling",
+   "aliases": [
+    "Juggler",
+    "Juggle"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Clown",
+   "aliases": [
+    "Clowns",
+    "Clowning",
+    "Clown act"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tightrope",
+   "aliases": [
+    "Tightrope walker",
+    "Tightrope walking",
+    "High wire",
+    "Wire walking",
+    "Wire walker"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Acrobat",
+   "aliases": [
+    "Acrobatics",
+    "Acrobats"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lion tamer",
+   "aliases": [
+    "Lion taming",
+    "Lion act",
+    "Big cat act"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fire breathing",
+   "aliases": [
+    "Fire breather",
+    "Fire breathing act"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Unicycle",
+   "aliases": [
+    "Unicyclist",
+    "Unicycling"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ringmaster",
+   "tier": 1
+  },
+  {
+   "answer": "Stilt walker",
+   "aliases": [
+    "Stilts",
+    "Stilt walking"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Contortionist",
+   "aliases": [
+    "Contortion"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Human cannonball",
+   "aliases": [
+    "Cannonball",
+    "Cannon act"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trampoline",
+   "aliases": [
+    "Trampolining",
+    "Trampolinist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aerial silks",
+   "aliases": [
+    "Silks",
+    "Aerial silk",
+    "Tissu",
+    "Spanish web"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hula hoop",
+   "aliases": [
+    "Hula hooping",
+    "Hoops",
+    "Hoop act"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Plate spinning",
+   "aliases": [
+    "Plate spinner",
+    "Spinning plates"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sword swallowing",
+   "aliases": [
+    "Sword swallower"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Strongman",
+   "aliases": [
+    "Strongwoman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Magician",
+   "aliases": [
+    "Magic",
+    "Magic act",
+    "Magic tricks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fire eating",
+   "aliases": [
+    "Fire eater"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Knife throwing",
+   "aliases": [
+    "Knife thrower"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tumbling",
+   "aliases": [
+    "Tumbler",
+    "Tumblers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Elephant act",
+   "aliases": [
+    "Elephants",
+    "Performing elephants"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Horse riding",
+   "aliases": [
+    "Trick riding",
+    "Equestrian act",
+    "Bareback riding",
+    "Liberty horses",
+    "Horse act"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Human pyramid",
+   "aliases": [
+    "Pyramid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clown car",
+   "tier": 2
+  },
+  {
+   "answer": "Mime",
+   "aliases": [
+    "Mime artist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Escape artist",
+   "aliases": [
+    "Escapology",
+    "Escapologist",
+    "Straitjacket escape",
+    "Straight jacket escape"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Globe of death",
+   "aliases": [
+    "Wall of death",
+    "Motorbike globe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wheel of death",
+   "tier": 2
+  },
+  {
+   "answer": "Diabolo",
+   "tier": 2
+  },
+  {
+   "answer": "Devil sticks",
+   "aliases": [
+    "Devil stick",
+    "Flower sticks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Poi",
+   "aliases": [
+    "Fire poi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fire twirling",
+   "aliases": [
+    "Fire dancing",
+    "Fire spinning",
+    "Fire staff"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aerial hoop",
+   "aliases": [
+    "Lyra"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hand balancing",
+   "aliases": [
+    "Handstands",
+    "Hand balancer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Performing dogs",
+   "aliases": [
+    "Dog act"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Seal act",
+   "aliases": [
+    "Performing seals"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ventriloquist",
+   "aliases": [
+    "Ventriloquism"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fortune teller",
+   "aliases": [
+    "Fortune telling"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Balancing act",
+   "aliases": [
+    "Balancing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trick cycling",
+   "aliases": [
+    "Trick bike",
+    "BMX tricks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Skipping",
+   "aliases": [
+    "Jump rope",
+    "Skipping rope"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Whip cracking",
+   "aliases": [
+    "Whip act"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rope tricks",
+   "aliases": [
+    "Lasso",
+    "Trick roping"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cyr wheel",
+   "tier": 2
+  },
+  {
+   "answer": "German wheel",
+   "aliases": [
+    "Wheel gymnastics",
+    "Rhönrad"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chinese pole",
+   "aliases": [
+    "Chinese poles",
+    "Pole act"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bed of nails",
+   "aliases": [
+    "Fakir"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pie in the face",
+   "aliases": [
+    "Custard pie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Teeterboard",
+   "aliases": [
+    "Seesaw act"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Russian bar",
+   "tier": 3
+  },
+  {
+   "answer": "Russian swing",
+   "tier": 3
+  },
+  {
+   "answer": "Cloud swing",
+   "tier": 3
+  },
+  {
+   "answer": "Aerial straps",
+   "aliases": [
+    "Straps"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aerial rope",
+   "aliases": [
+    "Corde lisse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Slack rope",
+   "aliases": [
+    "Slackline",
+    "Slack wire"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rola bola",
+   "tier": 3
+  },
+  {
+   "answer": "Hand to hand",
+   "aliases": [
+    "Adagio"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cradle",
+   "aliases": [
+    "Aerial cradle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Catcher",
+   "aliases": [
+    "Flyer",
+    "Base"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Foot juggling",
+   "aliases": [
+    "Antipodism",
+    "Icarian games"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hoop diving",
+   "tier": 3
+  },
+  {
+   "answer": "Glass walking",
+   "aliases": [
+    "Walking on glass"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Quick change",
+   "aliases": [
+    "Quick-change act"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Equilibrist",
+   "aliases": [
+    "Equilibristics"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Funambulist",
+   "aliases": [
+    "Funambulism",
+    "Ropewalker",
+    "Rope walking"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Strongman lifts",
+   "aliases": [
+    "Teeth hanging",
+    "Iron jaw"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bubble act",
+   "aliases": [
+    "Bubble show"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hair hanging",
+   "tier": 3
+  },
+  {
+   "answer": "Pickpocket act",
+   "aliases": [
+    "Stage pickpocket"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cigar box juggling",
+   "aliases": [
+    "Cigar boxes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Club swinging",
+   "aliases": [
+    "Indian clubs",
+    "Juggling clubs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Roller skating act",
+   "aliases": [
+    "Rolling globe",
+    "Walking globe",
+    "Globe walking"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Swinging trapeze",
+   "tier": 3
+  },
+  {
+   "answer": "Static trapeze",
+   "tier": 3
+  },
+  {
+   "answer": "Double trapeze",
+   "tier": 3
+  },
+  {
+   "answer": "Banquine",
+   "tier": 4
+  },
+  {
+   "answer": "Perch",
+   "aliases": [
+    "Perch pole",
+    "Perch act"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Washington trapeze",
+   "tier": 4
+  },
+  {
+   "answer": "Flea circus",
+   "tier": 4
+  },
+  {
+   "answer": "Mind reading",
+   "aliases": [
+    "Mentalist",
+    "Mentalism"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ladder act",
+   "aliases": [
+    "Free ladder",
+    "Balancing ladder"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sway pole",
+   "aliases": [
+    "Sway poles"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Risley",
+   "aliases": [
+    "Risley act"
+   ],
+   "tier": 6,
+   "lore": "Foot juggling with a person instead of a prop: one acrobat lies down and spins a partner on their feet. Named after American performer Richard Risley."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Circus",
+   "aliases": [
+    "Big top",
+    "Tent",
+    "Circus tent",
+    "Ring",
+    "Popcorn",
+    "Fairy floss"
+   ],
+   "reason": "Part of the circus, but not an act. What happens in the ring?"
+  },
+  {
+   "answer": "Cirque du Soleil",
+   "aliases": [
+    "Circus Oz",
+    "Flying Fruit Fly Circus",
+    "Barnum and Bailey",
+    "Barnum"
+   ],
+   "reason": "A circus company, not an act. What do they perform?"
+  }
+ ],
+ "section": "World"
+}

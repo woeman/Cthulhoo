@@ -1,0 +1,839 @@
+{
+ "id": "ethics-angels",
+ "text": "Name an angel or archangel.",
+ "category": "myth",
+ "flavor": "Wings, fire and messages from on high. The deep has met the fallen ones on their way down.",
+ "rules": "Any named angel, archangel or fallen angel from Jewish, Christian or Islamic tradition, or a rank of angels.",
+ "answers": [
+  {
+   "answer": "Gabriel",
+   "aliases": [
+    "Archangel Gabriel",
+    "Jibril",
+    "Jibreel",
+    "St Gabriel",
+    "Jibrail",
+    "Gavriel",
+    "Gabrielle"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Michael",
+   "aliases": [
+    "Archangel Michael",
+    "Saint Michael",
+    "Mikail",
+    "St Michael",
+    "Michael the Archangel",
+    "Mikha'il",
+    "Mikhael",
+    "Mikael"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lucifer",
+   "aliases": [
+    "Satan",
+    "The Devil",
+    "Morning Star",
+    "Light-bearer",
+    "Lightbringer",
+    "Son of the morning",
+    "Old Nick",
+    "Prince of Darkness",
+    "Shaitan",
+    "Shaytan"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Raphael",
+   "aliases": [
+    "Archangel Raphael",
+    "St Raphael",
+    "Rafael"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Uriel",
+   "aliases": [
+    "Auriel",
+    "Oriel",
+    "Uryan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Metatron",
+   "aliases": [
+    "Metraton",
+    "Mitatron"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Azrael",
+   "aliases": [
+    "Angel of Death",
+    "Malak al-Mawt",
+    "Izrail",
+    "Azra'il",
+    "Death angel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Seraphim",
+   "aliases": [
+    "Seraph",
+    "Saraph",
+    "Serafim"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cherubim",
+   "aliases": [
+    "Cherub",
+    "Cherubs",
+    "Kerubim",
+    "Keruv"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Guardian angel",
+   "aliases": [
+    "Guardian angels",
+    "Custodian angel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thrones",
+   "aliases": [
+    "Ophanim",
+    "Ofanim",
+    "Erelim"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dominions",
+   "aliases": [
+    "Virtues",
+    "Powers",
+    "Principalities",
+    "Dominations",
+    "Lordships",
+    "Principality",
+    "Rulers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Archangels",
+   "aliases": [
+    "Archangel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Samael",
+   "aliases": [
+    "Sammael",
+    "Samiel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Raziel",
+   "tier": 2
+  },
+  {
+   "answer": "Israfil",
+   "aliases": [
+    "Israfel",
+    "Israfeel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sandalphon",
+   "aliases": [
+    "Sandalfon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jophiel",
+   "aliases": [
+    "Iophiel",
+    "Zophiel",
+    "Jofiel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chamuel",
+   "aliases": [
+    "Camael",
+    "Kamael"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zadkiel",
+   "aliases": [
+    "Tzadkiel",
+    "Zedekiel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ariel",
+   "tier": 2
+  },
+  {
+   "answer": "Haniel",
+   "aliases": [
+    "Hanael",
+    "Anael"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Remiel",
+   "aliases": [
+    "Jeremiel",
+    "Ramiel",
+    "Jerahmeel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Barachiel",
+   "aliases": [
+    "Barakiel",
+    "Baraqiel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Selaphiel",
+   "aliases": [
+    "Sealtiel",
+    "Salathiel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jegudiel",
+   "aliases": [
+    "Jehudiel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Abaddon",
+   "aliases": [
+    "Apollyon",
+    "Abbadon",
+    "Apolyon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Beelzebub",
+   "aliases": [
+    "Beelzebul",
+    "Baal Zebub",
+    "Lord of the Flies"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Belial",
+   "tier": 3
+  },
+  {
+   "answer": "Mammon",
+   "tier": 3
+  },
+  {
+   "answer": "Azazel",
+   "aliases": [
+    "Azazael",
+    "Azael"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Semyaza",
+   "aliases": [
+    "Shemyaza",
+    "Samyaza"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mastema",
+   "tier": 3
+  },
+  {
+   "answer": "Asmodeus",
+   "aliases": [
+    "Asmodai",
+    "Ashmedai"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Harut and Marut",
+   "aliases": [
+    "Harut",
+    "Marut"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Munkar and Nakir",
+   "aliases": [
+    "Munkar",
+    "Nakir"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Iblis",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Seen in Islam as a jinn who refused to bow, not quite an angel. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Clarence",
+   "aliases": [
+    "Clarence Odbody"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The angel from It's a Wonderful Life. The deep hears a bell ring."
+    }
+   ]
+  },
+  {
+   "answer": "Castiel",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An angel of TV or fiction. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Aziraphale",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An angel of TV or fiction. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Crowley",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An angel of TV or fiction. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Angel of Mons",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A legend of the First World War. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Angel Moroni",
+   "aliases": [
+    "Moroni"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Watchers",
+   "aliases": [
+    "Grigori",
+    "Irin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nephilim",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Half-angel giants rather than angels. The deep allows them."
+    }
+   ]
+  },
+  {
+   "answer": "Sariel",
+   "aliases": [
+    "Suriel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Phanuel",
+   "tier": 3
+  },
+  {
+   "answer": "Raguel",
+   "aliases": [
+    "Raguil",
+    "Rufael"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ridwan",
+   "tier": 3
+  },
+  {
+   "answer": "Malik",
+   "tier": 3
+  },
+  {
+   "answer": "Kokabiel",
+   "aliases": [
+    "Kokabel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Penemue",
+   "tier": 3
+  },
+  {
+   "answer": "Kiraman Katibin",
+   "aliases": [
+    "Kiraman Katibeen"
+   ],
+   "tier": 6,
+   "lore": "In Islam, two noble scribes who sit on each person's shoulders, one writing down good deeds, the other bad, until the Day of Judgement."
+  },
+  {
+   "answer": "Pravuil",
+   "tier": 3,
+   "aliases": [
+    "Vretil",
+    "Radueriel"
+   ]
+  },
+  {
+   "answer": "Sachiel",
+   "tier": 3
+  },
+  {
+   "answer": "Cassiel",
+   "tier": 3
+  },
+  {
+   "answer": "Cerviel",
+   "tier": 3
+  },
+  {
+   "answer": "Hadraniel",
+   "tier": 3
+  },
+  {
+   "answer": "Jehoel",
+   "tier": 3
+  },
+  {
+   "answer": "Lailah",
+   "tier": 3,
+   "aliases": [
+    "Laylah"
+   ]
+  },
+  {
+   "answer": "Muriel",
+   "tier": 3
+  },
+  {
+   "answer": "Nathanael",
+   "tier": 3,
+   "aliases": [
+    "Nathaniel"
+   ]
+  },
+  {
+   "answer": "Pahaliah",
+   "tier": 3
+  },
+  {
+   "answer": "Puriel",
+   "tier": 3
+  },
+  {
+   "answer": "Rikbiel",
+   "tier": 3
+  },
+  {
+   "answer": "Sachael",
+   "tier": 3
+  },
+  {
+   "answer": "Shamsiel",
+   "tier": 3
+  },
+  {
+   "answer": "Tabris",
+   "tier": 3
+  },
+  {
+   "answer": "Temeluchus",
+   "tier": 3
+  },
+  {
+   "answer": "Vehuel",
+   "tier": 3
+  },
+  {
+   "answer": "Zaphkiel",
+   "tier": 3
+  },
+  {
+   "answer": "Zagzagel",
+   "tier": 3
+  },
+  {
+   "answer": "Yehoel",
+   "tier": 3
+  },
+  {
+   "answer": "Zachariel",
+   "tier": 3
+  },
+  {
+   "answer": "Rampel",
+   "tier": 3
+  },
+  {
+   "answer": "Gadreel",
+   "tier": 3
+  },
+  {
+   "answer": "Arakiel",
+   "tier": 3,
+   "aliases": [
+    "Araqiel"
+   ]
+  },
+  {
+   "answer": "Armaros",
+   "tier": 3
+  },
+  {
+   "answer": "Kasdeya",
+   "tier": 3
+  },
+  {
+   "answer": "Yomiel",
+   "tier": 3
+  },
+  {
+   "answer": "Batarel",
+   "tier": 3
+  },
+  {
+   "answer": "Ananel",
+   "tier": 3
+  },
+  {
+   "answer": "Ezeqeel",
+   "tier": 3
+  },
+  {
+   "answer": "Satarel",
+   "tier": 3
+  },
+  {
+   "answer": "Shamshiel",
+   "tier": 3
+  },
+  {
+   "answer": "Duma",
+   "tier": 3,
+   "aliases": [
+    "Dumah"
+   ]
+  },
+  {
+   "answer": "Ithuriel",
+   "tier": 3
+  },
+  {
+   "answer": "Abdiel",
+   "tier": 3
+  },
+  {
+   "answer": "Zephon",
+   "tier": 3
+  },
+  {
+   "answer": "Mulciber",
+   "tier": 3
+  },
+  {
+   "answer": "Moloch",
+   "tier": 3
+  },
+  {
+   "answer": "Belphegor",
+   "tier": 3
+  },
+  {
+   "answer": "Astaroth",
+   "tier": 3
+  },
+  {
+   "answer": "Baal",
+   "tier": 3
+  },
+  {
+   "answer": "Mephistopheles",
+   "tier": 3,
+   "aliases": [
+    "Mephisto"
+   ]
+  },
+  {
+   "answer": "Satanael",
+   "tier": 3
+  },
+  {
+   "answer": "Angel of the Lord",
+   "tier": 3,
+   "aliases": [
+    "Malakh YHWH"
+   ]
+  },
+  {
+   "answer": "Destroying angel",
+   "tier": 3
+  },
+  {
+   "answer": "Angel of the Bottomless Pit",
+   "tier": 3
+  },
+  {
+   "answer": "Angel of Mercy",
+   "tier": 3
+  },
+  {
+   "answer": "Angel of Peace",
+   "tier": 3
+  },
+  {
+   "answer": "Recording angel",
+   "tier": 3
+  },
+  {
+   "answer": "Angel of the Annunciation",
+   "tier": 3
+  },
+  {
+   "answer": "Seven archangels",
+   "tier": 3
+  },
+  {
+   "answer": "Four Living Creatures",
+   "tier": 3,
+   "aliases": [
+    "Living creatures",
+    "Hayyot",
+    "Chayot"
+   ]
+  },
+  {
+   "answer": "Hashmallim",
+   "tier": 3,
+   "aliases": [
+    "Chashmallim"
+   ]
+  },
+  {
+   "answer": "Malakhim",
+   "tier": 3,
+   "aliases": [
+    "Malakim"
+   ]
+  },
+  {
+   "answer": "Bene Elohim",
+   "tier": 3,
+   "aliases": [
+    "Sons of God"
+   ]
+  },
+  {
+   "answer": "Elohim",
+   "tier": 3
+  },
+  {
+   "answer": "Arelim",
+   "tier": 3,
+   "aliases": [
+    "Aralim"
+   ]
+  },
+  {
+   "answer": "Ishim",
+   "tier": 3
+  },
+  {
+   "answer": "Powers and principalities",
+   "tier": 3
+  },
+  {
+   "answer": "Hamalat al-Arsh",
+   "tier": 3,
+   "aliases": [
+    "Throne-bearers"
+   ]
+  },
+  {
+   "answer": "Zabaniyah",
+   "tier": 3,
+   "aliases": [
+    "Zabaniya"
+   ]
+  },
+  {
+   "answer": "Amesha Spentas",
+   "tier": 3,
+   "aliases": [
+    "Amesha Spenta"
+   ]
+  },
+  {
+   "answer": "Vohu Manah",
+   "tier": 3
+  },
+  {
+   "answer": "Fravashi",
+   "tier": 3,
+   "aliases": [
+    "Fravashis"
+   ]
+  },
+  {
+   "answer": "Sraosha",
+   "tier": 3
+  },
+  {
+   "answer": "Spenta Mainyu",
+   "tier": 3
+  },
+  {
+   "answer": "Devas",
+   "tier": 3
+  },
+  {
+   "answer": "Apsaras",
+   "tier": 3
+  },
+  {
+   "answer": "Gandharvas",
+   "tier": 3
+  },
+  {
+   "answer": "Kinnara",
+   "tier": 3
+  },
+  {
+   "answer": "Malak Taus",
+   "tier": 3,
+   "aliases": [
+    "Melek Taus",
+    "Peacock Angel"
+   ]
+  },
+  {
+   "answer": "Tawûsî Melek",
+   "tier": 3,
+   "aliases": [
+    "Tawsi Melek"
+   ]
+  },
+  {
+   "answer": "Andrew the angel",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An angel of film, telly or books, or a lesser-known order. The deep allows it, halo slightly askew."
+    }
+   ]
+  },
+  {
+   "answer": "Seth",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An angel of film, telly or books, or a lesser-known order. The deep allows it, halo slightly askew."
+    }
+   ]
+  },
+  {
+   "answer": "Hafaza",
+   "tier": 3,
+   "aliases": [
+    "Hafazah"
+   ],
+   "lenient": [
+    {
+     "line": "An angel of film, telly or books, or a lesser-known order. The deep allows it, halo slightly askew."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Angel",
+   "aliases": [
+    "Angels",
+    "Heaven",
+    "Halo",
+    "Wings",
+    "God",
+    "Saint"
+   ],
+   "reason": "Which angel? The deep wants a name."
+  },
+  {
+   "answer": "Cupid",
+   "aliases": [
+    "Eros",
+    "Valkyrie",
+    "Fairy",
+    "Pegasus"
+   ],
+   "reason": "A winged being, but not an angel."
+  }
+ ],
+ "section": "Foundations"
+}

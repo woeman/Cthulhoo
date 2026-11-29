@@ -1,0 +1,384 @@
+{
+ "id": "languages-fictional-pigs",
+ "text": "Name a famous fictional pig.",
+ "category": "culture",
+ "flavor": "Pink, muddy and cheerful. Even the deep cannot resist jumping in puddles.",
+ "rules": "Any named pig, hog, boar or warthog from books, films, TV, games, comics or adverts. Groups of pigs count once.",
+ "answers": [
+  {
+   "answer": "Peppa Pig",
+   "aliases": [
+    "Peppa",
+    "Pepper Pig",
+    "Pepa Pig"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Babe",
+   "aliases": [
+    "Babe the pig",
+    "Babe the sheep pig"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Wilbur",
+   "aliases": [
+    "Wilbur the pig",
+    "Wilber"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Piglet",
+   "tier": 1
+  },
+  {
+   "answer": "Miss Piggy",
+   "aliases": [
+    "Piggy",
+    "Ms Piggy"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Porky Pig",
+   "aliases": [
+    "Porky",
+    "Porkey Pig"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Napoleon",
+   "tier": 1
+  },
+  {
+   "answer": "George Pig",
+   "aliases": [
+    "George"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Three Little Pigs",
+   "tier": 1
+  },
+  {
+   "answer": "Daddy Pig",
+   "tier": 2
+  },
+  {
+   "answer": "Mummy Pig",
+   "tier": 2,
+   "aliases": [
+    "Mommy Pig"
+   ]
+  },
+  {
+   "answer": "Granny Pig",
+   "tier": 2
+  },
+  {
+   "answer": "Grandpa Pig",
+   "tier": 2
+  },
+  {
+   "answer": "Cousin Chloé",
+   "tier": 2,
+   "aliases": [
+    "Chloe Pig"
+   ]
+  },
+  {
+   "answer": "Alexander",
+   "tier": 2,
+   "aliases": [
+    "Baby Alexander"
+   ]
+  },
+  {
+   "answer": "Uncle Pig",
+   "tier": 2
+  },
+  {
+   "answer": "Aunty Pig",
+   "tier": 2,
+   "aliases": [
+    "Auntie Pig"
+   ]
+  },
+  {
+   "answer": "Hamm",
+   "aliases": [
+    "Ham"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pumbaa",
+   "aliases": [
+    "Pumba",
+    "Pumbah"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snowball",
+   "tier": 2
+  },
+  {
+   "answer": "Old Major",
+   "tier": 2
+  },
+  {
+   "answer": "Squealer",
+   "tier": 2
+  },
+  {
+   "answer": "Olivia",
+   "aliases": [
+    "Olivia the pig"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pua",
+   "tier": 2
+  },
+  {
+   "answer": "Gub-Gub",
+   "tier": 2
+  },
+  {
+   "answer": "Spider-Ham",
+   "aliases": [
+    "Peter Porker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spider-Pig",
+   "aliases": [
+    "Plopper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Petunia Pig",
+   "aliases": [
+    "Petunia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Waddles",
+   "tier": 2
+  },
+  {
+   "answer": "Okja",
+   "tier": 2
+  },
+  {
+   "answer": "Pigsy",
+   "aliases": [
+    "Zhu Bajie",
+    "Zhu Wuneng"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "King Pig",
+   "aliases": [
+    "King Leonard",
+    "Leonard",
+    "Angry Birds pigs",
+    "Bad Piggies",
+    "Minion pigs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fifer Pig",
+   "tier": 2,
+   "aliases": [
+    "Fifer"
+   ]
+  },
+  {
+   "answer": "Fiddler Pig",
+   "tier": 2,
+   "aliases": [
+    "Fiddler"
+   ]
+  },
+  {
+   "answer": "Practical Pig",
+   "tier": 2
+  },
+  {
+   "answer": "Pinky and Perky",
+   "tier": 2,
+   "aliases": [
+    "Pinky"
+   ]
+  },
+  {
+   "answer": "Perky",
+   "tier": 2
+  },
+  {
+   "answer": "Mercy Watson",
+   "tier": 2
+  },
+  {
+   "answer": "Piggie",
+   "aliases": [
+    "Elephant and Piggie",
+    "Piggie Pig"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toot",
+   "tier": 3
+  },
+  {
+   "answer": "Puddle",
+   "tier": 3
+  },
+  {
+   "answer": "Toot and Puddle",
+   "tier": 3
+  },
+  {
+   "answer": "Poppleton",
+   "tier": 3
+  },
+  {
+   "answer": "Pigling Bland",
+   "tier": 3
+  },
+  {
+   "answer": "Pig-Wig",
+   "tier": 3
+  },
+  {
+   "answer": "Aunt Pettitoes",
+   "tier": 3
+  },
+  {
+   "answer": "Hamton J. Pig",
+   "aliases": [
+    "Hamton",
+    "Hampton Pig"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Link Hogthrob",
+   "tier": 3
+  },
+  {
+   "answer": "Dr. Julius Strangepork",
+   "tier": 3,
+   "aliases": [
+    "Julius Strangepork",
+    "Strangepork"
+   ]
+  },
+  {
+   "answer": "Arnold Ziffel",
+   "aliases": [
+    "Arnold the pig"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gordy",
+   "tier": 3
+  },
+  {
+   "answer": "Maxwell",
+   "aliases": [
+    "Maxwell the Geico pig"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hen Wen",
+   "tier": 3
+  },
+  {
+   "answer": "Bebop",
+   "tier": 3
+  },
+  {
+   "answer": "Percy Pig",
+   "tier": 3
+  },
+  {
+   "answer": "Minimus",
+   "tier": 4
+  },
+  {
+   "answer": "Pinkeye",
+   "tier": 4
+  },
+  {
+   "answer": "Empress of Blandings",
+   "aliases": [
+    "The Empress"
+   ],
+   "tier": 6,
+   "lore": "Lord Emsworth's beloved prize sow in P.G. Wodehouse's Blandings Castle stories, three times winner of the fat pigs medal at the Shropshire show."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Pig",
+   "aliases": [
+    "Hog",
+    "Sow",
+    "Boar",
+    "Swine",
+    "Oink"
+   ],
+   "reason": "Which pig? The deep wants a name."
+  },
+  {
+   "answer": "Pig the Pug",
+   "reason": "A very greedy pug dog named Pig, not an actual pig."
+  },
+  {
+   "answer": "Porkchop",
+   "reason": "Doug's dog, not a pig, despite the name."
+  },
+  {
+   "answer": "Kermit",
+   "aliases": [
+    "Kermit the Frog"
+   ],
+   "reason": "Miss Piggy's frog, not a pig."
+  },
+  {
+   "answer": "Suzy Sheep",
+   "aliases": [
+    "Rebecca Rabbit",
+    "Danny Dog",
+    "Pedro Pony"
+   ],
+   "reason": "One of Peppa's friends, but not a pig."
+  },
+  {
+   "answer": "Pig-Pen",
+   "reason": "A dusty boy from Peanuts, not a pig."
+  },
+  {
+   "answer": "Pinkie Pie",
+   "reason": "A pink pony, not a pig."
+  }
+ ],
+ "section": "Word play"
+}

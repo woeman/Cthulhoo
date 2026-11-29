@@ -1,0 +1,563 @@
+{
+ "id": "marketing-christmas-songs",
+ "text": "Name a Christmas song or carol.",
+ "category": "culture",
+ "flavor": "Sleigh bells in every shopping centre since October. The deep has been humming one carol for centuries.",
+ "rules": "Any Christmas carol, hymn or pop song about Christmas, by its title or its famous first line.",
+ "answers": [
+  {
+   "answer": "Jingle Bells",
+   "aliases": [
+    "Jingle Bell"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Silent Night",
+   "aliases": [
+    "Stille Nacht"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "White Christmas",
+   "aliases": [
+    "I'm Dreaming of a White Christmas"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "All I Want for Christmas Is You",
+   "aliases": [
+    "All I Want for Christmas"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rudolph the Red-Nosed Reindeer",
+   "aliases": [
+    "Rudolph",
+    "Rudolf the Red Nosed Reindeer"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Frosty the Snowman",
+   "aliases": [
+    "Frosty"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "We Wish You a Merry Christmas",
+   "tier": 1
+  },
+  {
+   "answer": "Deck the Halls",
+   "aliases": [
+    "Deck the Hall"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Last Christmas",
+   "tier": 1
+  },
+  {
+   "answer": "Joy to the World",
+   "tier": 2
+  },
+  {
+   "answer": "O Come, All Ye Faithful",
+   "aliases": [
+    "Adeste Fideles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hark! The Herald Angels Sing",
+   "aliases": [
+    "Hark the Herald"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "O Holy Night",
+   "aliases": [
+    "Oh Holy Night"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Away in a Manger",
+   "tier": 2
+  },
+  {
+   "answer": "The Twelve Days of Christmas",
+   "tier": 2
+  },
+  {
+   "answer": "Good King Wenceslas",
+   "tier": 2
+  },
+  {
+   "answer": "God Rest Ye Merry, Gentlemen",
+   "tier": 2
+  },
+  {
+   "answer": "O Little Town of Bethlehem",
+   "tier": 2
+  },
+  {
+   "answer": "Once in Royal David's City",
+   "tier": 2
+  },
+  {
+   "answer": "Little Drummer Boy",
+   "aliases": [
+    "Pa rum pum pum pum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Feliz Navidad",
+   "tier": 2
+  },
+  {
+   "answer": "Santa Claus Is Coming to Town",
+   "aliases": [
+    "Santa Claus Is Comin' to Town"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jingle Bell Rock",
+   "tier": 2
+  },
+  {
+   "answer": "Rockin' Around the Christmas Tree",
+   "aliases": [
+    "Rocking Around the Christmas Tree"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Let It Snow! Let It Snow! Let It Snow!",
+   "aliases": [
+    "Let It Snow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Winter Wonderland",
+   "aliases": [
+    "Walking in a Winter Wonderland"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Have Yourself a Merry Little Christmas",
+   "tier": 2
+  },
+  {
+   "answer": "The Christmas Song",
+   "aliases": [
+    "Chestnuts Roasting on an Open Fire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sleigh Ride",
+   "tier": 2
+  },
+  {
+   "answer": "Do They Know It's Christmas?",
+   "aliases": [
+    "Band Aid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fairytale of New York",
+   "tier": 2
+  },
+  {
+   "answer": "Merry Xmas Everybody",
+   "aliases": [
+    "Merry Christmas Everybody",
+    "Slade"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wonderful Christmastime",
+   "tier": 2
+  },
+  {
+   "answer": "Happy Xmas (War Is Over)",
+   "aliases": [
+    "So This Is Christmas",
+    "War Is Over"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mistletoe and Wine",
+   "tier": 2
+  },
+  {
+   "answer": "Santa Baby",
+   "tier": 2
+  },
+  {
+   "answer": "Here Comes Santa Claus",
+   "tier": 2
+  },
+  {
+   "answer": "It's Beginning to Look a Lot Like Christmas",
+   "tier": 2
+  },
+  {
+   "answer": "It's the Most Wonderful Time of the Year",
+   "aliases": [
+    "Most Wonderful Time of the Year"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blue Christmas",
+   "tier": 2
+  },
+  {
+   "answer": "I Saw Mommy Kissing Santa Claus",
+   "aliases": [
+    "I Saw Mummy Kissing Santa Claus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Step into Christmas",
+   "tier": 3
+  },
+  {
+   "answer": "Driving Home for Christmas",
+   "tier": 3
+  },
+  {
+   "answer": "Stay Another Day",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A sad song with sleigh bells in the video. The deep allows it for the coats."
+    }
+   ]
+  },
+  {
+   "answer": "Mary's Boy Child",
+   "tier": 3
+  },
+  {
+   "answer": "In the Bleak Midwinter",
+   "tier": 3
+  },
+  {
+   "answer": "The First Noel",
+   "aliases": [
+    "The First Nowell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "We Three Kings",
+   "aliases": [
+    "We Three Kings of Orient Are"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Angels We Have Heard on High",
+   "aliases": [
+    "Gloria in excelsis Deo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "It Came Upon the Midnight Clear",
+   "tier": 3
+  },
+  {
+   "answer": "Ding Dong Merrily on High",
+   "tier": 3
+  },
+  {
+   "answer": "Carol of the Bells",
+   "tier": 3
+  },
+  {
+   "answer": "Silver Bells",
+   "tier": 3
+  },
+  {
+   "answer": "O Christmas Tree",
+   "aliases": [
+    "O Tannenbaum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mele Kalikimaka",
+   "tier": 3
+  },
+  {
+   "answer": "Little Saint Nick",
+   "tier": 3
+  },
+  {
+   "answer": "Run Rudolph Run",
+   "tier": 3
+  },
+  {
+   "answer": "Grandma Got Run Over by a Reindeer",
+   "tier": 3
+  },
+  {
+   "answer": "You're a Mean One, Mr. Grinch",
+   "aliases": [
+    "Mr Grinch"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Underneath the Tree",
+   "tier": 3
+  },
+  {
+   "answer": "Mistletoe",
+   "tier": 3
+  },
+  {
+   "answer": "Christmas (Baby Please Come Home)",
+   "aliases": [
+    "Baby Please Come Home"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hallelujah Chorus",
+   "aliases": [
+    "Messiah",
+    "Hallelujah"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Six White Boomers",
+   "tier": 3
+  },
+  {
+   "answer": "Aussie Jingle Bells",
+   "aliases": [
+    "Dashing Through the Bush"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Christmas Where the Gum Trees Grow",
+   "tier": 3
+  },
+  {
+   "answer": "Christmas in Australia",
+   "tier": 3
+  },
+  {
+   "answer": "Santa Never Made It into Darwin",
+   "tier": 3
+  },
+  {
+   "answer": "How to Make Gravy",
+   "tier": 3
+  },
+  {
+   "answer": "Santa Claus Is Back in Town",
+   "tier": 3
+  },
+  {
+   "answer": "Holly Jolly Christmas",
+   "tier": 4
+  },
+  {
+   "answer": "Let It Go",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "From Frozen, not Christmas, but it is played everywhere in December. The deep shivers."
+    }
+   ]
+  },
+  {
+   "answer": "Walking in the Air",
+   "tier": 4
+  },
+  {
+   "answer": "Lonely This Christmas",
+   "tier": 4
+  },
+  {
+   "answer": "Do You Hear What I Hear?",
+   "tier": 4
+  },
+  {
+   "answer": "What Child Is This?",
+   "aliases": [
+    "Greensleeves"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Coventry Carol",
+   "tier": 4
+  },
+  {
+   "answer": "Gaudete",
+   "tier": 4
+  },
+  {
+   "answer": "The Holly and the Ivy",
+   "tier": 4
+  },
+  {
+   "answer": "Wassail",
+   "aliases": [
+    "Here We Come A-wassailing",
+    "Gloucestershire Wassail"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Christmas Wrapping",
+   "tier": 4
+  },
+  {
+   "answer": "Thank God It's Christmas",
+   "tier": 4
+  },
+  {
+   "answer": "Rockin' Robin",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "More robin than Christmas. The deep lets it hop in."
+    }
+   ]
+  },
+  {
+   "answer": "Christmas Lights",
+   "tier": 4
+  },
+  {
+   "answer": "8 Days of Christmas",
+   "tier": 4
+  },
+  {
+   "answer": "Christmas Tree Farm",
+   "tier": 4
+  },
+  {
+   "answer": "Cozy Little Christmas",
+   "tier": 4
+  },
+  {
+   "answer": "Personent hodie",
+   "tier": 3
+  },
+  {
+   "answer": "Il est né, le divin enfant",
+   "tier": 3
+  },
+  {
+   "answer": "Riu Riu Chiu",
+   "tier": 3
+  },
+  {
+   "answer": "Tomorrow Shall Be My Dancing Day",
+   "tier": 3
+  },
+  {
+   "answer": "Sussex Carol",
+   "aliases": [
+    "On Christmas Night All Christians Sing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cherry Tree Carol",
+   "tier": 3
+  },
+  {
+   "answer": "Lo, How a Rose E'er Blooming",
+   "aliases": [
+    "Es ist ein Ros entsprungen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Huron Carol",
+   "aliases": [
+    "'Twas in the Moon of Wintertime"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Boar's Head Carol",
+   "tier": 3
+  },
+  {
+   "answer": "Angels from the Realms of Glory",
+   "tier": 3
+  },
+  {
+   "answer": "Infant Holy, Infant Lowly",
+   "tier": 3
+  },
+  {
+   "answer": "Of the Father's Love Begotten",
+   "tier": 3
+  },
+  {
+   "answer": "Past Three O'Clock",
+   "tier": 3
+  },
+  {
+   "answer": "Torches",
+   "aliases": [
+    "Torches, Torches"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Corpus Christi Carol",
+   "aliases": [
+    "Lully, lulley"
+   ],
+   "tier": 6,
+   "lore": "A haunting 16th-century carol of a falcon, a hall and a bleeding knight. No one agrees on what it means."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Christmas",
+   "aliases": [
+    "Carol",
+    "Carols",
+    "Song",
+    "Songs",
+    "Hymn",
+    "Music",
+    "Carols by Candlelight",
+    "Christmas album"
+   ],
+   "reason": "Which song? The deep wants a title."
+  }
+ ],
+ "section": "Brands"
+}

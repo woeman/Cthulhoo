@@ -1,0 +1,885 @@
+{
+ "id": "history-opera-singers",
+ "text": "Name a famous opera singer.",
+ "category": "culture",
+ "flavor": "A high note can shatter glass. Down here, the pressure holds every aria in, waiting.",
+ "rules": "Any real professional opera singer, past or present, by surname or full name. Crossover singers count if they sang opera.",
+ "answers": [
+  {
+   "answer": "Luciano Pavarotti",
+   "aliases": [
+    "Pavarotti",
+    "Pavoratti",
+    "Pavorotti",
+    "Luciano Pavoratti"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Placido Domingo",
+   "aliases": [
+    "Domingo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "José Carreras",
+   "aliases": [
+    "Carreras",
+    "Carerras"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Maria Callas",
+   "aliases": [
+    "Callas",
+    "Calas"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Joan Sutherland",
+   "aliases": [
+    "Dame Joan Sutherland",
+    "Sutherland",
+    "La Stupenda"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Andrea Bocelli",
+   "aliases": [
+    "Bocelli",
+    "Bochelli",
+    "Boccelli"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Enrico Caruso",
+   "aliases": [
+    "Caruso"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kiri Te Kanawa",
+   "aliases": [
+    "Dame Kiri Te Kanawa",
+    "Te Kanawa",
+    "Kiri"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Montserrat Caballé",
+   "aliases": [
+    "Caballé"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Renée Fleming",
+   "aliases": [
+    "Fleming"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cecilia Bartoli",
+   "aliases": [
+    "Bartoli"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Anna Netrebko",
+   "aliases": [
+    "Netrebko"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jonas Kaufmann",
+   "aliases": [
+    "Kaufmann",
+    "Jonas Kaufman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bryn Terfel",
+   "aliases": [
+    "Terfel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dame Nellie Melba",
+   "aliases": [
+    "Nellie Melba",
+    "Melba"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jessye Norman",
+   "aliases": [
+    "Jessie Norman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Leontyne Price",
+   "aliases": [
+    "Price"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Beverly Sills",
+   "aliases": [
+    "Sills"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kathleen Battle",
+   "tier": 2
+  },
+  {
+   "answer": "Juan Diego Flórez",
+   "aliases": [
+    "Florez"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Roberto Alagna",
+   "aliases": [
+    "Alagna"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Angela Gheorghiu",
+   "aliases": [
+    "Gheorghiu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sarah Brightman",
+   "aliases": [
+    "Brightman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Katherine Jenkins",
+   "aliases": [
+    "Jenkins"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Russell Watson",
+   "tier": 2
+  },
+  {
+   "answer": "Lesley Garrett",
+   "aliases": [
+    "Garrett"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hayley Westenra",
+   "aliases": [
+    "Westenra"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yvonne Kenny",
+   "tier": 2
+  },
+  {
+   "answer": "Teddy Tahu Rhodes",
+   "aliases": [
+    "Tahu Rhodes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dmitri Hvorostovsky",
+   "aliases": [
+    "Hvorostovsky",
+    "Dmitri Khvorostovsky"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rolando Villazón",
+   "aliases": [
+    "Villazon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Renata Tebaldi",
+   "aliases": [
+    "Tebaldi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Feodor Chaliapin",
+   "aliases": [
+    "Chaliapin",
+    "Fyodor Chaliapin",
+    "Fyodor Shalyapin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jenny Lind",
+   "aliases": [
+    "The Swedish Nightingale"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Elīna Garanča",
+   "aliases": [
+    "Garanca"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mario Lanza",
+   "aliases": [
+    "Lanza"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Joyce DiDonato",
+   "aliases": [
+    "DiDonato"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marilyn Horne",
+   "tier": 3
+  },
+  {
+   "answer": "Frederica von Stade",
+   "aliases": [
+    "von Stade",
+    "Flicka"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Birgit Nilsson",
+   "aliases": [
+    "Nilsson"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kirsten Flagstad",
+   "aliases": [
+    "Flagstad"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lauritz Melchior",
+   "aliases": [
+    "Melchior"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jussi Björling",
+   "aliases": [
+    "Björling"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Beniamino Gigli",
+   "aliases": [
+    "Gigli"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tito Gobbi",
+   "aliases": [
+    "Gobbi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Franco Corelli",
+   "tier": 3
+  },
+  {
+   "answer": "Mirella Freni",
+   "aliases": [
+    "Freni"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ruggero Raimondi",
+   "aliases": [
+    "Raimondi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Samuel Ramey",
+   "aliases": [
+    "Ramey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thomas Hampson",
+   "aliases": [
+    "Hampson"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Simon Keenlyside",
+   "aliases": [
+    "Keenlyside"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dietrich Fischer-Dieskau",
+   "aliases": [
+    "Fischer-Dieskau"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Elisabeth Schwarzkopf",
+   "aliases": [
+    "Schwarzkopf"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lotte Lehmann",
+   "aliases": [
+    "Lehmann"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Marian Anderson",
+   "tier": 3
+  },
+  {
+   "answer": "Paul Robeson",
+   "aliases": [
+    "Robeson"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A mighty bass voice, far better known for concerts and Show Boat than opera. The deep lets it ring."
+    }
+   ]
+  },
+  {
+   "answer": "Janet Baker",
+   "aliases": [
+    "Dame Janet Baker"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kathleen Ferrier",
+   "aliases": [
+    "Ferrier"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sumi Jo",
+   "tier": 3
+  },
+  {
+   "answer": "Natalie Dessay",
+   "aliases": [
+    "Dessay"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Diana Damrau",
+   "aliases": [
+    "Damrau"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sondra Radvanovsky",
+   "aliases": [
+    "Radvanovsky"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pretty Yende",
+   "aliases": [
+    "Yende"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lisette Oropesa",
+   "aliases": [
+    "Oropesa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Javier Camarena",
+   "aliases": [
+    "Camarena"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pumeza Matshikiza",
+   "aliases": [
+    "Matshikiza"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lawrence Brownlee",
+   "aliases": [
+    "Brownlee"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Danielle de Niese",
+   "aliases": [
+    "de Niese"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Emma Matthews",
+   "tier": 3
+  },
+  {
+   "answer": "Cheryl Barker",
+   "tier": 3
+  },
+  {
+   "answer": "Deborah Riedel",
+   "tier": 3
+  },
+  {
+   "answer": "Jonathan Summers",
+   "tier": 3
+  },
+  {
+   "answer": "Rosario La Spina",
+   "aliases": [
+    "La Spina"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Joseph Calleja",
+   "aliases": [
+    "Calleja"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Piotr Beczała",
+   "aliases": [
+    "Beczala"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "René Pape",
+   "aliases": [
+    "Pape"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kristine Opolais",
+   "aliases": [
+    "Opolais"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sonya Yoncheva",
+   "aliases": [
+    "Yoncheva"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Erwin Schrott",
+   "aliases": [
+    "Schrott"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ildar Abdrazakov",
+   "aliases": [
+    "Abdrazakov"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anna Moffo",
+   "aliases": [
+    "Moffo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Victoria de los Ángeles",
+   "tier": 3
+  },
+  {
+   "answer": "Teresa Berganza",
+   "aliases": [
+    "Berganza"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alfredo Kraus",
+   "aliases": [
+    "Kraus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Carlo Bergonzi",
+   "aliases": [
+    "Bergonzi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Giuseppe Di Stefano",
+   "aliases": [
+    "Di Stefano"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mario del Monaco",
+   "aliases": [
+    "Del Monaco"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nicolai Gedda",
+   "aliases": [
+    "Gedda"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fritz Wunderlich",
+   "aliases": [
+    "Wunderlich"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hermann Prey",
+   "aliases": [
+    "Prey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rita Streich",
+   "tier": 3
+  },
+  {
+   "answer": "Grace Bumbry",
+   "aliases": [
+    "Bumbry"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shirley Verrett",
+   "aliases": [
+    "Verrett"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Barbara Hendricks",
+   "tier": 3
+  },
+  {
+   "answer": "Jon Vickers",
+   "aliases": [
+    "Vickers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ben Heppner",
+   "aliases": [
+    "Heppner"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Peter Dawson",
+   "tier": 3
+  },
+  {
+   "answer": "John Brownlee",
+   "tier": 3
+  },
+  {
+   "answer": "June Bronhill",
+   "aliases": [
+    "Bronhill"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Marjorie Lawrence",
+   "tier": 3
+  },
+  {
+   "answer": "Florence Austral",
+   "tier": 3
+  },
+  {
+   "answer": "Elizabeth Fretwell",
+   "tier": 3
+  },
+  {
+   "answer": "Adelina Patti",
+   "aliases": [
+    "Patti"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Amelita Galli-Curci",
+   "aliases": [
+    "Galli-Curci"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rosa Ponselle",
+   "aliases": [
+    "Ponselle"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Geraldine Farrar",
+   "aliases": [
+    "Farrar"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Maria Malibran",
+   "aliases": [
+    "Malibran"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Giuditta Pasta",
+   "aliases": [
+    "Pasta"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pauline Viardot",
+   "aliases": [
+    "Viardot"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Farinelli",
+   "aliases": [
+    "Carlo Broschi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Senesino",
+   "tier": 4
+  },
+  {
+   "answer": "Luisa Tetrazzini",
+   "aliases": [
+    "Tetrazzini"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ezio Pinza",
+   "aliases": [
+    "Pinza"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Titta Ruffo",
+   "aliases": [
+    "Ruffo"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lily Pons",
+   "aliases": [
+    "Pons"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Emma Calvé",
+   "aliases": [
+    "Calvé"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ernestine Schumann-Heink",
+   "aliases": [
+    "Schumann-Heink"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mattia Battistini",
+   "aliases": [
+    "Battistini"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Giovanni Battista Rubini",
+   "aliases": [
+    "Rubini"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jean de Reszke",
+   "aliases": [
+    "de Reszke"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Amy Castles",
+   "tier": 4
+  },
+  {
+   "answer": "Frances Alda",
+   "aliases": [
+    "Alda"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Francesco Tamagno",
+   "aliases": [
+    "Tamagno"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wilhelmine Schröder-Devrient",
+   "aliases": [
+    "Schroder-Devrient"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Faustina Bordoni",
+   "aliases": [
+    "Bordoni"
+   ],
+   "tier": 6,
+   "lore": "A star mezzo of Handel's London. In 1727 her rivalry with Francesca Cuzzoni ended in an onstage hair-pulling brawl before royalty."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Opera",
+   "aliases": [
+    "Soprano",
+    "Tenor",
+    "Baritone",
+    "Bass",
+    "Mezzo",
+    "Mezzo-soprano",
+    "Diva",
+    "Contralto",
+    "Countertenor"
+   ],
+   "reason": "A voice type, not a singer. Which singer?"
+  },
+  {
+   "answer": "The Three Tenors",
+   "reason": "A group of three famous singers. Name one of them."
+  },
+  {
+   "answer": "Mozart",
+   "aliases": [
+    "Verdi",
+    "Puccini",
+    "Wagner",
+    "Rossini"
+   ],
+   "reason": "A composer who wrote operas, not a singer."
+  },
+  {
+   "answer": "Susan Boyle",
+   "aliases": [
+    "Celine Dion",
+    "Adele",
+    "Freddie Mercury"
+   ],
+   "reason": "A great voice, but not an opera singer."
+  }
+ ],
+ "section": "World"
+}

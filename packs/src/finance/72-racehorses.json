@@ -1,0 +1,1504 @@
+{
+ "id": "finance-racehorses",
+ "text": "Name a famous racehorse.",
+ "category": "sport",
+ "flavor": "Thundering hooves and a photo finish. The deep once took a ship of thoroughbreds, and still hears them.",
+ "rules": "Any famous racehorse, thoroughbred or harness, from any era, by its racing name.",
+ "answers": [
+  {
+   "answer": "Phar Lap",
+   "aliases": [
+    "Far Lap"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Black Caviar",
+   "aliases": [
+    "Black Caviare"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Winx",
+   "aliases": [
+    "Winks"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Makybe Diva",
+   "aliases": [
+    "Makybie Diva"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Seabiscuit",
+   "aliases": [
+    "Seabisquit"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Secretariat",
+   "aliases": [
+    "Secretariet"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Red Rum",
+   "tier": 2
+  },
+  {
+   "answer": "Kingston Town",
+   "tier": 2
+  },
+  {
+   "answer": "Might and Power",
+   "tier": 2
+  },
+  {
+   "answer": "Sunline",
+   "tier": 2
+  },
+  {
+   "answer": "Northerly",
+   "tier": 2
+  },
+  {
+   "answer": "Takeover Target",
+   "tier": 2
+  },
+  {
+   "answer": "Octagonal",
+   "tier": 2
+  },
+  {
+   "answer": "Bernborough",
+   "tier": 2
+  },
+  {
+   "answer": "Tulloch",
+   "tier": 2
+  },
+  {
+   "answer": "Carbine",
+   "tier": 2
+  },
+  {
+   "answer": "Peter Pan",
+   "tier": 2
+  },
+  {
+   "answer": "Rain Lover",
+   "tier": 2
+  },
+  {
+   "answer": "Saintly",
+   "tier": 2
+  },
+  {
+   "answer": "Vintage Crop",
+   "tier": 2
+  },
+  {
+   "answer": "Media Puzzle",
+   "tier": 2
+  },
+  {
+   "answer": "Doriemus",
+   "tier": 2
+  },
+  {
+   "answer": "Verry Elleegant",
+   "tier": 2
+  },
+  {
+   "answer": "Gold Trip",
+   "tier": 2
+  },
+  {
+   "answer": "Without A Fight",
+   "tier": 2
+  },
+  {
+   "answer": "Knight's Choice",
+   "tier": 2
+  },
+  {
+   "answer": "Twilight Payment",
+   "tier": 2
+  },
+  {
+   "answer": "Cross Counter",
+   "tier": 2
+  },
+  {
+   "answer": "Rekindling",
+   "tier": 2
+  },
+  {
+   "answer": "Almandin",
+   "tier": 2
+  },
+  {
+   "answer": "Prince of Penzance",
+   "tier": 2
+  },
+  {
+   "answer": "Protectionist",
+   "tier": 2
+  },
+  {
+   "answer": "Fiorente",
+   "tier": 2
+  },
+  {
+   "answer": "Green Moon",
+   "tier": 2
+  },
+  {
+   "answer": "Dunaden",
+   "tier": 3
+  },
+  {
+   "answer": "Americain",
+   "tier": 3
+  },
+  {
+   "answer": "Shocking",
+   "tier": 3
+  },
+  {
+   "answer": "Viewed",
+   "tier": 3
+  },
+  {
+   "answer": "Efficient",
+   "tier": 3
+  },
+  {
+   "answer": "Delta Blues",
+   "tier": 3
+  },
+  {
+   "answer": "Ethereal",
+   "tier": 3
+  },
+  {
+   "answer": "Jezabeel",
+   "tier": 3
+  },
+  {
+   "answer": "Lord Kanaloa",
+   "tier": 3
+  },
+  {
+   "answer": "Nature Strip",
+   "tier": 3
+  },
+  {
+   "answer": "Lankan Rupee",
+   "tier": 3
+  },
+  {
+   "answer": "Chautauqua",
+   "tier": 3
+  },
+  {
+   "answer": "Lonhro",
+   "tier": 3
+  },
+  {
+   "answer": "Choisir",
+   "tier": 3
+  },
+  {
+   "answer": "So You Think",
+   "tier": 3
+  },
+  {
+   "answer": "Frankel",
+   "tier": 3
+  },
+  {
+   "answer": "Sea the Stars",
+   "tier": 3
+  },
+  {
+   "answer": "Galileo",
+   "tier": 3
+  },
+  {
+   "answer": "Nijinsky",
+   "tier": 3
+  },
+  {
+   "answer": "Mill Reef",
+   "tier": 3
+  },
+  {
+   "answer": "Brigadier Gerard",
+   "tier": 3
+  },
+  {
+   "answer": "Shergar",
+   "tier": 3
+  },
+  {
+   "answer": "Arkle",
+   "tier": 3
+  },
+  {
+   "answer": "Kauto Star",
+   "tier": 3
+  },
+  {
+   "answer": "Desert Orchid",
+   "tier": 3
+  },
+  {
+   "answer": "Best Mate",
+   "tier": 3
+  },
+  {
+   "answer": "Golden Miller",
+   "tier": 3
+  },
+  {
+   "answer": "Tiger Roll",
+   "tier": 3
+  },
+  {
+   "answer": "Dawn Run",
+   "tier": 3
+  },
+  {
+   "answer": "Man o' War",
+   "tier": 3
+  },
+  {
+   "answer": "War Admiral",
+   "tier": 3
+  },
+  {
+   "answer": "Citation",
+   "tier": 3
+  },
+  {
+   "answer": "Affirmed",
+   "tier": 3
+  },
+  {
+   "answer": "Seattle Slew",
+   "tier": 3
+  },
+  {
+   "answer": "American Pharoah",
+   "tier": 3
+  },
+  {
+   "answer": "Justify",
+   "tier": 3
+  },
+  {
+   "answer": "Zenyatta",
+   "tier": 3
+  },
+  {
+   "answer": "Rachel Alexandra",
+   "tier": 3
+  },
+  {
+   "answer": "Barbaro",
+   "tier": 3
+  },
+  {
+   "answer": "Eclipse",
+   "tier": 3
+  },
+  {
+   "answer": "Hyperion",
+   "tier": 3
+  },
+  {
+   "answer": "Ribot",
+   "tier": 3
+  },
+  {
+   "answer": "Sea-Bird",
+   "tier": 4
+  },
+  {
+   "answer": "Dancing Brave",
+   "tier": 4
+  },
+  {
+   "answer": "Dubai Millennium",
+   "tier": 4
+  },
+  {
+   "answer": "Enable",
+   "tier": 4
+  },
+  {
+   "answer": "Baaeed",
+   "tier": 4
+  },
+  {
+   "answer": "Flightline",
+   "tier": 4
+  },
+  {
+   "answer": "Cigar",
+   "tier": 4
+  },
+  {
+   "answer": "Deep Impact",
+   "tier": 4
+  },
+  {
+   "answer": "Orfevre",
+   "tier": 4
+  },
+  {
+   "answer": "Almond Eye",
+   "tier": 4
+  },
+  {
+   "answer": "Equinox",
+   "tier": 4
+  },
+  {
+   "answer": "Gunsynd",
+   "tier": 4
+  },
+  {
+   "answer": "Lexus",
+   "tier": 4
+  },
+  {
+   "answer": "Bart Cummings",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A trainer, not a horse. The deep lets him in, with twelve Melbourne Cups."
+    }
+   ]
+  },
+  {
+   "answer": "Gai Waterhouse",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A trainer or jockey, not a horse. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Chris Waller",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A trainer or jockey, not a horse. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Michelle Payne",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A trainer or jockey, not a horse. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Damien Oliver",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A trainer or jockey, not a horse. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Jamie Kah",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A trainer or jockey, not a horse. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Black Beauty",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A fictional horse, never raced, but the deep has a soft heart. Allowed."
+    }
+   ]
+  },
+  {
+   "answer": "Cardigan Bay",
+   "tier": 4
+  },
+  {
+   "answer": "Paleface Adios",
+   "tier": 4
+  },
+  {
+   "answer": "Blacks A Fake",
+   "tier": 4
+  },
+  {
+   "answer": "Lazarus",
+   "tier": 4
+  },
+  {
+   "answer": "Maori's Idol",
+   "tier": 4
+  },
+  {
+   "answer": "Archer",
+   "tier": 6,
+   "lore": "Winner of the first Melbourne Cup in 1861, and again in 1862. Legend says he walked some 800 km to Flemington from Nowra, though he probably came by steamer."
+  },
+  {
+   "answer": "Light Fingers",
+   "tier": 4
+  },
+  {
+   "answer": "Galilee",
+   "tier": 4
+  },
+  {
+   "answer": "Gala Supreme",
+   "tier": 4
+  },
+  {
+   "answer": "Think Big",
+   "tier": 4
+  },
+  {
+   "answer": "Van Der Hum",
+   "tier": 4
+  },
+  {
+   "answer": "Gold and Black",
+   "tier": 4
+  },
+  {
+   "answer": "Hyperno",
+   "tier": 4
+  },
+  {
+   "answer": "Kingston Rule",
+   "tier": 4
+  },
+  {
+   "answer": "Let's Elope",
+   "tier": 4
+  },
+  {
+   "answer": "Just A Dash",
+   "tier": 4
+  },
+  {
+   "answer": "Gurner's Lane",
+   "tier": 4
+  },
+  {
+   "answer": "Subzero",
+   "tier": 4
+  },
+  {
+   "answer": "Rogan Josh",
+   "tier": 4
+  },
+  {
+   "answer": "Better Loosen Up",
+   "tier": 4
+  },
+  {
+   "answer": "Bonecrusher",
+   "tier": 4
+  },
+  {
+   "answer": "Super Impose",
+   "tier": 4
+  },
+  {
+   "answer": "Rough Habit",
+   "tier": 4
+  },
+  {
+   "answer": "Sacred Kingdom",
+   "tier": 4
+  },
+  {
+   "answer": "Fields of Omagh",
+   "tier": 4
+  },
+  {
+   "answer": "Sky Heights",
+   "tier": 4
+  },
+  {
+   "answer": "Rubiton",
+   "tier": 4
+  },
+  {
+   "answer": "Manikato",
+   "tier": 4
+  },
+  {
+   "answer": "Todman",
+   "tier": 4
+  },
+  {
+   "answer": "Wenona Girl",
+   "tier": 4
+  },
+  {
+   "answer": "Tobin Bronze",
+   "tier": 4
+  },
+  {
+   "answer": "Dulcify",
+   "tier": 4
+  },
+  {
+   "answer": "Bletchingly",
+   "tier": 4
+  },
+  {
+   "answer": "Strawberry Road",
+   "tier": 4
+  },
+  {
+   "answer": "Pierro",
+   "tier": 4
+  },
+  {
+   "answer": "All Too Hard",
+   "tier": 4
+  },
+  {
+   "answer": "Atlantic Jewel",
+   "tier": 4
+  },
+  {
+   "answer": "Dissident",
+   "tier": 4
+  },
+  {
+   "answer": "Hartnell",
+   "tier": 4
+  },
+  {
+   "answer": "Pinatubo",
+   "tier": 4
+  },
+  {
+   "answer": "Anamoe",
+   "tier": 4
+  },
+  {
+   "answer": "Golden Sixty",
+   "tier": 4
+  },
+  {
+   "answer": "Romantic Warrior",
+   "tier": 4
+  },
+  {
+   "answer": "Beauty Generation",
+   "tier": 4
+  },
+  {
+   "answer": "Able Friend",
+   "tier": 4
+  },
+  {
+   "answer": "Silent Achiever",
+   "tier": 4
+  },
+  {
+   "answer": "Sepoy",
+   "tier": 4
+  },
+  {
+   "answer": "Redkirk Warrior",
+   "tier": 4
+  },
+  {
+   "answer": "Extreme Choice",
+   "tier": 4
+  },
+  {
+   "answer": "Shamus Award",
+   "tier": 4
+  },
+  {
+   "answer": "Pride of Dubai",
+   "tier": 4
+  },
+  {
+   "answer": "Vow and Declare",
+   "tier": 4
+  },
+  {
+   "answer": "Incentivise",
+   "tier": 4
+  },
+  {
+   "answer": "Mr Brightside",
+   "tier": 4
+  },
+  {
+   "answer": "Via Sistina",
+   "tier": 4
+  },
+  {
+   "answer": "Pride of Jenni",
+   "tier": 4
+  },
+  {
+   "answer": "Imperatriz",
+   "tier": 4
+  },
+  {
+   "answer": "Lunar Flare",
+   "tier": 4
+  },
+  {
+   "answer": "Kovalica",
+   "tier": 4
+  },
+  {
+   "answer": "Hayasugi",
+   "tier": 4
+  },
+  {
+   "answer": "Militarize",
+   "tier": 4
+  },
+  {
+   "answer": "Ka Ying Rising",
+   "tier": 4
+  },
+  {
+   "answer": "Bella Nipotina",
+   "tier": 4
+  },
+  {
+   "answer": "Joliestar",
+   "tier": 4
+  },
+  {
+   "answer": "Giga Kick",
+   "tier": 4
+  },
+  {
+   "answer": "I Wish I Win",
+   "tier": 4
+  },
+  {
+   "answer": "Eremein",
+   "tier": 4
+  },
+  {
+   "answer": "Classique Legend",
+   "tier": 4
+  },
+  {
+   "answer": "Yes Yes Yes",
+   "tier": 4
+  },
+  {
+   "answer": "Buckpasser",
+   "tier": 4
+  },
+  {
+   "answer": "Kelso",
+   "tier": 4
+  },
+  {
+   "answer": "Native Dancer",
+   "tier": 4
+  },
+  {
+   "answer": "Spectacular Bid",
+   "tier": 4
+  },
+  {
+   "answer": "Swaps",
+   "tier": 4
+  },
+  {
+   "answer": "Count Fleet",
+   "tier": 4
+  },
+  {
+   "answer": "Whirlaway",
+   "tier": 4
+  },
+  {
+   "answer": "Gallant Fox",
+   "tier": 4
+  },
+  {
+   "answer": "Omaha",
+   "tier": 4
+  },
+  {
+   "answer": "Sir Barton",
+   "tier": 4
+  },
+  {
+   "answer": "Assault",
+   "tier": 4
+  },
+  {
+   "answer": "Exterminator",
+   "tier": 4
+  },
+  {
+   "answer": "Forego",
+   "tier": 4
+  },
+  {
+   "answer": "Ruffian",
+   "tier": 4
+  },
+  {
+   "answer": "Personal Ensign",
+   "tier": 4
+  },
+  {
+   "answer": "Alydar",
+   "tier": 4
+  },
+  {
+   "answer": "John Henry",
+   "tier": 4
+  },
+  {
+   "answer": "Curlin",
+   "tier": 4
+  },
+  {
+   "answer": "Arrogate",
+   "tier": 4
+  },
+  {
+   "answer": "California Chrome",
+   "tier": 4
+  },
+  {
+   "answer": "Ghostzapper",
+   "tier": 4
+  },
+  {
+   "answer": "Smarty Jones",
+   "tier": 4
+  },
+  {
+   "answer": "Funny Cide",
+   "tier": 4
+  },
+  {
+   "answer": "Big Brown",
+   "tier": 4
+  },
+  {
+   "answer": "Rich Strike",
+   "tier": 4
+  },
+  {
+   "answer": "Mage",
+   "tier": 4
+  },
+  {
+   "answer": "Mystik Dan",
+   "tier": 4
+  },
+  {
+   "answer": "Sovereignty",
+   "tier": 4
+  },
+  {
+   "answer": "Silky Sullivan",
+   "tier": 4
+  },
+  {
+   "answer": "Northern Dancer",
+   "tier": 4
+  },
+  {
+   "answer": "Bold Ruler",
+   "tier": 4
+  },
+  {
+   "answer": "Nasrullah",
+   "tier": 4
+  },
+  {
+   "answer": "Sunday Silence",
+   "tier": 4
+  },
+  {
+   "answer": "Easy Goer",
+   "tier": 4
+  },
+  {
+   "answer": "Unbridled",
+   "tier": 4
+  },
+  {
+   "answer": "Go for Gin",
+   "tier": 4
+  },
+  {
+   "answer": "Lil E. Tee",
+   "tier": 4
+  },
+  {
+   "answer": "Nyquist",
+   "tier": 4
+  },
+  {
+   "answer": "Medina Spirit",
+   "tier": 4
+  },
+  {
+   "answer": "Country House",
+   "tier": 4
+  },
+  {
+   "answer": "Maximum Security",
+   "tier": 4
+  },
+  {
+   "answer": "Goldikova",
+   "tier": 4
+  },
+  {
+   "answer": "Treve",
+   "tier": 4
+  },
+  {
+   "answer": "Zarkava",
+   "tier": 4
+  },
+  {
+   "answer": "Dahlia",
+   "tier": 4
+  },
+  {
+   "answer": "Allez France",
+   "tier": 4
+  },
+  {
+   "answer": "Danedream",
+   "tier": 4
+  },
+  {
+   "answer": "Golden Horn",
+   "tier": 4
+  },
+  {
+   "answer": "Montjeu",
+   "tier": 4
+  },
+  {
+   "answer": "Sadler's Wells",
+   "tier": 4
+  },
+  {
+   "answer": "Shirley Heights",
+   "tier": 4
+  },
+  {
+   "answer": "Bustino",
+   "tier": 4
+  },
+  {
+   "answer": "Lammtarra",
+   "tier": 4
+  },
+  {
+   "answer": "Sinndar",
+   "tier": 4
+  },
+  {
+   "answer": "Dalakhani",
+   "tier": 4
+  },
+  {
+   "answer": "Wings of Eagles",
+   "tier": 4
+  },
+  {
+   "answer": "Adayar",
+   "tier": 4
+  },
+  {
+   "answer": "Desert Crown",
+   "tier": 4
+  },
+  {
+   "answer": "Auguste Rodin",
+   "tier": 4
+  },
+  {
+   "answer": "City of Troy",
+   "tier": 4
+  },
+  {
+   "answer": "Lambourn",
+   "tier": 4
+  },
+  {
+   "answer": "Kingman",
+   "tier": 4
+  },
+  {
+   "answer": "Roaring Lion",
+   "tier": 4
+  },
+  {
+   "answer": "Cracksman",
+   "tier": 4
+  },
+  {
+   "answer": "Thunder Snow",
+   "tier": 4
+  },
+  {
+   "answer": "Mishriff",
+   "tier": 4
+  },
+  {
+   "answer": "Contrail",
+   "tier": 4
+  },
+  {
+   "answer": "Gentildonna",
+   "tier": 4
+  },
+  {
+   "answer": "Kitasan Black",
+   "tier": 4
+  },
+  {
+   "answer": "Gold Ship",
+   "tier": 4
+  },
+  {
+   "answer": "Oguri Cap",
+   "tier": 4
+  },
+  {
+   "answer": "Symboli Rudolf",
+   "tier": 4
+  },
+  {
+   "answer": "Haru Urara",
+   "tier": 4
+  },
+  {
+   "answer": "Special Week",
+   "tier": 4
+  },
+  {
+   "answer": "El Condor Pasa",
+   "tier": 4
+  },
+  {
+   "answer": "Taiki Shuttle",
+   "tier": 4
+  },
+  {
+   "answer": "Do Deuce",
+   "tier": 4
+  },
+  {
+   "answer": "Panthalassa",
+   "tier": 4
+  },
+  {
+   "answer": "Ushba Tesoro",
+   "tier": 4
+  },
+  {
+   "answer": "Mill House",
+   "tier": 4
+  },
+  {
+   "answer": "L'Escargot",
+   "tier": 4
+  },
+  {
+   "answer": "Aldaniti",
+   "tier": 4
+  },
+  {
+   "answer": "Corbiere",
+   "tier": 4
+  },
+  {
+   "answer": "Rule The World",
+   "tier": 4
+  },
+  {
+   "answer": "Many Clouds",
+   "tier": 4
+  },
+  {
+   "answer": "One For Arthur",
+   "tier": 4
+  },
+  {
+   "answer": "Minella Times",
+   "tier": 4
+  },
+  {
+   "answer": "Noble Yeats",
+   "tier": 4
+  },
+  {
+   "answer": "Corach Rambler",
+   "tier": 4
+  },
+  {
+   "answer": "I Am Maximus",
+   "tier": 4
+  },
+  {
+   "answer": "Nick Rockett",
+   "tier": 4
+  },
+  {
+   "answer": "Mr Frisk",
+   "tier": 4
+  },
+  {
+   "answer": "Party Politics",
+   "tier": 4
+  },
+  {
+   "answer": "Earth Summit",
+   "tier": 4
+  },
+  {
+   "answer": "Bobbyjo",
+   "tier": 4
+  },
+  {
+   "answer": "Bindaree",
+   "tier": 4
+  },
+  {
+   "answer": "Monty's Pass",
+   "tier": 4
+  },
+  {
+   "answer": "Amberleigh House",
+   "tier": 4
+  },
+  {
+   "answer": "Hedgehunter",
+   "tier": 4
+  },
+  {
+   "answer": "Numbersixvalverde",
+   "tier": 4
+  },
+  {
+   "answer": "Silver Birch",
+   "tier": 4
+  },
+  {
+   "answer": "Comply or Die",
+   "tier": 4
+  },
+  {
+   "answer": "Mon Mome",
+   "tier": 4
+  },
+  {
+   "answer": "Don't Push It",
+   "tier": 4
+  },
+  {
+   "answer": "Ballabriggs",
+   "tier": 4
+  },
+  {
+   "answer": "Neptune Collonges",
+   "tier": 4
+  },
+  {
+   "answer": "Auroras Encore",
+   "tier": 4
+  },
+  {
+   "answer": "Pineau de Re",
+   "tier": 4
+  },
+  {
+   "answer": "Denman",
+   "tier": 4
+  },
+  {
+   "answer": "Sprinter Sacre",
+   "tier": 4
+  },
+  {
+   "answer": "Altior",
+   "tier": 4
+  },
+  {
+   "answer": "Istabraq",
+   "tier": 4
+  },
+  {
+   "answer": "Hurricane Fly",
+   "tier": 4
+  },
+  {
+   "answer": "Faugheen",
+   "tier": 4
+  },
+  {
+   "answer": "Annie Power",
+   "tier": 4
+  },
+  {
+   "answer": "Honeysuckle",
+   "tier": 4
+  },
+  {
+   "answer": "Constitution Hill",
+   "tier": 4
+  },
+  {
+   "answer": "Galopin des Champs",
+   "tier": 4
+  },
+  {
+   "answer": "Coneygree",
+   "tier": 4
+  },
+  {
+   "answer": "Native River",
+   "tier": 4
+  },
+  {
+   "answer": "Al Boum Photo",
+   "tier": 4
+  },
+  {
+   "answer": "Minella Indo",
+   "tier": 4
+  },
+  {
+   "answer": "A Plus Tard",
+   "tier": 4
+  },
+  {
+   "answer": "Long Run",
+   "tier": 4
+  },
+  {
+   "answer": "Imperial Call",
+   "tier": 4
+  },
+  {
+   "answer": "See More Business",
+   "tier": 4
+  },
+  {
+   "answer": "Florida Pearl",
+   "tier": 4
+  },
+  {
+   "answer": "Moscow Flyer",
+   "tier": 4
+  },
+  {
+   "answer": "Kicking King",
+   "tier": 4
+  },
+  {
+   "answer": "War of Attrition",
+   "tier": 4
+  },
+  {
+   "answer": "Imperial Commander",
+   "tier": 4
+  },
+  {
+   "answer": "Cue Card",
+   "tier": 4
+  },
+  {
+   "answer": "Thistlecrack",
+   "tier": 4
+  },
+  {
+   "answer": "Sizing John",
+   "tier": 4
+  },
+  {
+   "answer": "Synchronised",
+   "tier": 4
+  },
+  {
+   "answer": "Lord Windermere",
+   "tier": 4
+  },
+  {
+   "answer": "Bobs Worth",
+   "tier": 4
+  },
+  {
+   "answer": "Don Cossack",
+   "tier": 4
+  },
+  {
+   "answer": "Niatross",
+   "tier": 4
+  },
+  {
+   "answer": "Cam Fella",
+   "tier": 4
+  },
+  {
+   "answer": "Nihilator",
+   "tier": 4
+  },
+  {
+   "answer": "Smoken Up",
+   "tier": 4
+  },
+  {
+   "answer": "Christian Cullen",
+   "tier": 4
+  },
+  {
+   "answer": "Lord Module",
+   "tier": 4
+  },
+  {
+   "answer": "Westburn Grant",
+   "tier": 4
+  },
+  {
+   "answer": "Hondo Grattan",
+   "tier": 4
+  },
+  {
+   "answer": "Gammalite",
+   "tier": 4
+  },
+  {
+   "answer": "Popular Alm",
+   "tier": 4
+  },
+  {
+   "answer": "Caduceus",
+   "tier": 4
+  },
+  {
+   "answer": "Dancer's Hope",
+   "tier": 4
+  },
+  {
+   "answer": "Captain Sandy",
+   "tier": 4
+  },
+  {
+   "answer": "Merchant Navy",
+   "tier": 4
+  },
+  {
+   "answer": "Te Akau Shark",
+   "tier": 4
+  },
+  {
+   "answer": "Melody Belle",
+   "tier": 4
+  },
+  {
+   "answer": "Probabeel",
+   "tier": 4
+  },
+  {
+   "answer": "Sweynesse",
+   "tier": 4
+  },
+  {
+   "answer": "Horlicks",
+   "tier": 4
+  },
+  {
+   "answer": "Our Waverley Star",
+   "tier": 4
+  },
+  {
+   "answer": "Grey Way",
+   "tier": 4
+  },
+  {
+   "answer": "Ajax",
+   "tier": 4
+  },
+  {
+   "answer": "Vain",
+   "tier": 4
+  },
+  {
+   "answer": "Shannon",
+   "tier": 4
+  },
+  {
+   "answer": "Leilani",
+   "tier": 4
+  },
+  {
+   "answer": "Troy",
+   "tier": 4
+  },
+  {
+   "answer": "Grundy",
+   "tier": 4
+  },
+  {
+   "answer": "Workforce",
+   "tier": 4
+  },
+  {
+   "answer": "Camelot",
+   "tier": 4
+  },
+  {
+   "answer": "Authentic",
+   "tier": 4
+  },
+  {
+   "answer": "Masar",
+   "tier": 4
+  },
+  {
+   "answer": "Forever Young",
+   "tier": 4
+  },
+  {
+   "answer": "Silent Witness",
+   "tier": 4
+  },
+  {
+   "answer": "Hay List",
+   "tier": 4
+  },
+  {
+   "answer": "Crisp",
+   "tier": 4
+  },
+  {
+   "answer": "Papillon",
+   "tier": 4
+  },
+  {
+   "answer": "Kiwi",
+   "tier": 4
+  },
+  {
+   "answer": "Jeune",
+   "tier": 4
+  },
+  {
+   "answer": "Brew",
+   "tier": 4
+  },
+  {
+   "answer": "Mahogany",
+   "tier": 4
+  },
+  {
+   "answer": "Avantage",
+   "tier": 4
+  },
+  {
+   "answer": "Danehill",
+   "tier": 4
+  },
+  {
+   "answer": "Zabeel",
+   "tier": 4
+  },
+  {
+   "answer": "Sir Tristram",
+   "tier": 4
+  },
+  {
+   "answer": "Redoute's Choice",
+   "tier": 4
+  },
+  {
+   "answer": "Fastnet Rock",
+   "tier": 4
+  },
+  {
+   "answer": "Snitzel",
+   "tier": 4
+  },
+  {
+   "answer": "I Am Invincible",
+   "tier": 4
+  },
+  {
+   "answer": "Exceed and Excel",
+   "tier": 4
+  },
+  {
+   "answer": "Sixties Icon",
+   "tier": 4
+  },
+  {
+   "answer": "Home Affairs",
+   "tier": 4
+  },
+  {
+   "answer": "Private Eye",
+   "tier": 4
+  },
+  {
+   "answer": "Sunlight",
+   "tier": 4
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Horse",
+   "aliases": [
+    "Racehorse",
+    "Thoroughbred",
+    "Pony",
+    "Stallion",
+    "Mare",
+    "Filly",
+    "Colt",
+    "Melbourne Cup"
+   ],
+   "reason": "Which horse? The deep wants a name."
+  }
+ ],
+ "section": "Money in culture"
+}

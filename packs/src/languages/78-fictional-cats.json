@@ -1,0 +1,759 @@
+{
+ "id": "languages-fictional-cats",
+ "text": "Name a famous fictional cat.",
+ "category": "culture",
+ "flavor": "Nine lives, and every one ends up down here eventually. Something below is purring in the dark.",
+ "rules": "Any named cat from books, films, TV, comics, games, musicals or adverts. Big cats like lions and tigers count too.",
+ "answers": [
+  {
+   "answer": "Garfield",
+   "aliases": [
+    "Garfeild",
+    "Garfield the Cat"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tom",
+   "aliases": [
+    "Tom Cat",
+    "Tom from Tom and Jerry",
+    "Tom and Jerry"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sylvester",
+   "aliases": [
+    "Sylvester the Cat",
+    "Silvester",
+    "Sylvestor"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Felix the Cat",
+   "aliases": [
+    "Felix"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cheshire Cat",
+   "aliases": [
+    "Chesire Cat",
+    "Cheshire Puss"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Puss in Boots",
+   "aliases": [
+    "Puss",
+    "Puss n Boots"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Cat in the Hat",
+   "tier": 1
+  },
+  {
+   "answer": "Hello Kitty",
+   "aliases": [
+    "Kitty White"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Top Cat",
+   "aliases": [
+    "TC"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Simba",
+   "tier": 1
+  },
+  {
+   "answer": "Tigger",
+   "tier": 1
+  },
+  {
+   "answer": "Duchess",
+   "tier": 2
+  },
+  {
+   "answer": "Thomas O'Malley",
+   "aliases": [
+    "O'Malley",
+    "O'Malley the Alley Cat",
+    "Thomas O'Mally"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marie",
+   "tier": 2
+  },
+  {
+   "answer": "Toulouse",
+   "tier": 2
+  },
+  {
+   "answer": "Berlioz",
+   "tier": 2
+  },
+  {
+   "answer": "Lucifer",
+   "tier": 2
+  },
+  {
+   "answer": "Figaro",
+   "tier": 2
+  },
+  {
+   "answer": "Si",
+   "tier": 2
+  },
+  {
+   "answer": "Am",
+   "tier": 2
+  },
+  {
+   "answer": "Si and Am",
+   "tier": 2
+  },
+  {
+   "answer": "Dinah",
+   "tier": 2
+  },
+  {
+   "answer": "Oliver",
+   "tier": 2
+  },
+  {
+   "answer": "Sergeant Tibbs",
+   "aliases": [
+    "Sgt Tibbs",
+    "Tibbs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Salem",
+   "aliases": [
+    "Salem Saberhagen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crookshanks",
+   "tier": 2
+  },
+  {
+   "answer": "Mrs Norris",
+   "tier": 2
+  },
+  {
+   "answer": "Snowball",
+   "aliases": [
+    "Snowball II",
+    "Snowball Two"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scratchy",
+   "tier": 2
+  },
+  {
+   "answer": "Jess",
+   "aliases": [
+    "Postman Pat's cat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bagpuss",
+   "tier": 2
+  },
+  {
+   "answer": "Mog",
+   "aliases": [
+    "Mog the Forgetful Cat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pusheen",
+   "tier": 2
+  },
+  {
+   "answer": "Doraemon",
+   "tier": 2
+  },
+  {
+   "answer": "Meowth",
+   "tier": 2
+  },
+  {
+   "answer": "Jiji",
+   "tier": 2
+  },
+  {
+   "answer": "Catbus",
+   "aliases": [
+    "Nekobasu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Heathcliff",
+   "tier": 2
+  },
+  {
+   "answer": "Nermal",
+   "tier": 2
+  },
+  {
+   "answer": "Arlene",
+   "tier": 2
+  },
+  {
+   "answer": "Mr. Jinks",
+   "aliases": [
+    "Jinks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pete",
+   "aliases": [
+    "Peg Leg Pete",
+    "Pete the Disney cat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stimpy",
+   "tier": 2
+  },
+  {
+   "answer": "Gumball",
+   "aliases": [
+    "Gumball Watterson"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nicole Watterson",
+   "aliases": [
+    "Nicole"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pete the Cat",
+   "tier": 2
+  },
+  {
+   "answer": "Pink Panther",
+   "tier": 2
+  },
+  {
+   "answer": "Tony the Tiger",
+   "aliases": [
+    "Tony"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hobbes",
+   "aliases": [
+    "Calvin and Hobbes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shere Khan",
+   "aliases": [
+    "Shere Kahn",
+    "Sher Khan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bagheera",
+   "tier": 2
+  },
+  {
+   "answer": "Aslan",
+   "tier": 2
+  },
+  {
+   "answer": "Mufasa",
+   "tier": 2
+  },
+  {
+   "answer": "Nala",
+   "tier": 2
+  },
+  {
+   "answer": "Scar",
+   "tier": 2
+  },
+  {
+   "answer": "Sarabi",
+   "tier": 2
+  },
+  {
+   "answer": "Sarafina",
+   "tier": 2
+  },
+  {
+   "answer": "Kiara",
+   "tier": 2
+  },
+  {
+   "answer": "Kovu",
+   "tier": 2
+  },
+  {
+   "answer": "Zira",
+   "tier": 2
+  },
+  {
+   "answer": "Rajah",
+   "tier": 2
+  },
+  {
+   "answer": "Alex the Lion",
+   "aliases": [
+    "Alex"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tigress",
+   "tier": 2
+  },
+  {
+   "answer": "Diego",
+   "tier": 2
+  },
+  {
+   "answer": "Cowardly Lion",
+   "tier": 2
+  },
+  {
+   "answer": "Daniel Tiger",
+   "aliases": [
+    "Daniel Tiger's Neighbourhood"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snagglepuss",
+   "tier": 2
+  },
+  {
+   "answer": "Goose",
+   "aliases": [
+    "Goose the cat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mr. Bigglesworth",
+   "aliases": [
+    "Bigglesworth"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mr. Mistoffelees",
+   "aliases": [
+    "Mistoffelees",
+    "Mistofelees"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Macavity",
+   "tier": 2
+  },
+  {
+   "answer": "Grizabella",
+   "tier": 2
+  },
+  {
+   "answer": "Rum Tum Tugger",
+   "tier": 2,
+   "aliases": [
+    "Rum Tug Tugger"
+   ]
+  },
+  {
+   "answer": "Skimbleshanks",
+   "tier": 2
+  },
+  {
+   "answer": "Old Deuteronomy",
+   "tier": 2
+  },
+  {
+   "answer": "Luna",
+   "tier": 2
+  },
+  {
+   "answer": "Kitty Softpaws",
+   "tier": 2
+  },
+  {
+   "answer": "Splat the Cat",
+   "aliases": [
+    "Splat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "DJ Catnip",
+   "tier": 2
+  },
+  {
+   "answer": "Cakey Cat",
+   "tier": 2,
+   "aliases": [
+    "Cakey"
+   ]
+  },
+  {
+   "answer": "Kitty Fairy",
+   "tier": 2
+  },
+  {
+   "answer": "MerCat",
+   "tier": 2
+  },
+  {
+   "answer": "Pillow Cat",
+   "tier": 2
+  },
+  {
+   "answer": "Baby Box",
+   "tier": 2
+  },
+  {
+   "answer": "Carlita",
+   "tier": 2
+  },
+  {
+   "answer": "CatRat",
+   "tier": 2
+  },
+  {
+   "answer": "Slinky Malinki",
+   "tier": 2
+  },
+  {
+   "answer": "Scarface Claw",
+   "tier": 2
+  },
+  {
+   "answer": "Snowbell",
+   "tier": 2
+  },
+  {
+   "answer": "Lion-O",
+   "tier": 2
+  },
+  {
+   "answer": "Cheetara",
+   "tier": 2
+  },
+  {
+   "answer": "Chester Cheetah",
+   "aliases": [
+    "Chester"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tygra",
+   "tier": 3
+  },
+  {
+   "answer": "Panthro",
+   "tier": 3
+  },
+  {
+   "answer": "Jennyanydots",
+   "tier": 3
+  },
+  {
+   "answer": "Bustopher Jones",
+   "tier": 3
+  },
+  {
+   "answer": "Growltiger",
+   "tier": 3
+  },
+  {
+   "answer": "Gus the Theatre Cat",
+   "tier": 3,
+   "aliases": [
+    "Gus"
+   ]
+  },
+  {
+   "answer": "Mungojerrie",
+   "tier": 3
+  },
+  {
+   "answer": "Rumpleteazer",
+   "tier": 3,
+   "aliases": [
+    "Rumpelteazer"
+   ]
+  },
+  {
+   "answer": "Jellylorum",
+   "tier": 3
+  },
+  {
+   "answer": "Demeter",
+   "tier": 3
+  },
+  {
+   "answer": "Bombalurina",
+   "tier": 3
+  },
+  {
+   "answer": "Victoria",
+   "tier": 3
+  },
+  {
+   "answer": "Tom Kitten",
+   "tier": 3
+  },
+  {
+   "answer": "Miss Moppet",
+   "tier": 3
+  },
+  {
+   "answer": "Mittens",
+   "tier": 3
+  },
+  {
+   "answer": "Moppet",
+   "tier": 3
+  },
+  {
+   "answer": "Tabitha Twitchit",
+   "tier": 3
+  },
+  {
+   "answer": "Simpkin",
+   "tier": 3
+  },
+  {
+   "answer": "Artemis",
+   "tier": 3
+  },
+  {
+   "answer": "Azrael",
+   "tier": 3
+  },
+  {
+   "answer": "Sylvester Jr.",
+   "aliases": [
+    "Sylvester Junior"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Custard",
+   "tier": 3
+  },
+  {
+   "answer": "Mr. Tinkles",
+   "tier": 3
+  },
+  {
+   "answer": "Jonesy",
+   "tier": 3
+  },
+  {
+   "answer": "Richard Parker",
+   "tier": 3
+  },
+  {
+   "answer": "Baron",
+   "aliases": [
+    "Baron Humbert von Gikkingen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chi",
+   "aliases": [
+    "Chi's Sweet Home"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chococat",
+   "tier": 3
+  },
+  {
+   "answer": "Litten",
+   "tier": 3
+  },
+  {
+   "answer": "Sprigatito",
+   "tier": 3
+  },
+  {
+   "answer": "Skitty",
+   "tier": 3
+  },
+  {
+   "answer": "Glameow",
+   "tier": 3
+  },
+  {
+   "answer": "Purrloin",
+   "tier": 3
+  },
+  {
+   "answer": "Persian",
+   "tier": 3
+  },
+  {
+   "answer": "Espurr",
+   "tier": 3
+  },
+  {
+   "answer": "Meowscarada",
+   "tier": 3
+  },
+  {
+   "answer": "Incineroar",
+   "tier": 3
+  },
+  {
+   "answer": "Krazy Kat",
+   "tier": 3
+  },
+  {
+   "answer": "Courageous Cat",
+   "tier": 3
+  },
+  {
+   "answer": "Bill the Cat",
+   "tier": 3
+  },
+  {
+   "answer": "Sagwa",
+   "tier": 3
+  },
+  {
+   "answer": "Sebastian",
+   "tier": 3
+  },
+  {
+   "answer": "Kimba",
+   "aliases": [
+    "Kimba the White Lion"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pyewacket",
+   "tier": 3
+  },
+  {
+   "answer": "Mehitabel",
+   "tier": 4
+  },
+  {
+   "answer": "Behemoth",
+   "tier": 4
+  },
+  {
+   "answer": "Tobermory",
+   "tier": 6,
+   "lore": "In Saki's 1911 story, a cat taught to talk at a country house party shocks every guest by repeating what he has overheard."
+  },
+  {
+   "answer": "Grumpy Cat",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A real internet cat rather than a fictional one, but she starred in her own Christmas film. The deep allows it, grumpily."
+    }
+   ]
+  },
+  {
+   "answer": "Larry the Cat",
+   "aliases": [
+    "Larry"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A real cat, the Chief Mouser at 10 Downing Street, but famous enough to be a character. The deep lets him in."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Cat",
+   "aliases": [
+    "Kitten",
+    "Kitty",
+    "Moggy",
+    "Tabby",
+    "Lion",
+    "Tiger",
+    "Panther"
+   ],
+   "reason": "Which cat? The deep wants a name."
+  },
+  {
+   "answer": "Catwoman",
+   "aliases": [
+    "Cat Noir",
+    "Chat Noir"
+   ],
+   "reason": "A person in a cat costume, not a cat."
+  },
+  {
+   "answer": "Cats",
+   "reason": "A musical full of cats. Name one of them."
+  },
+  {
+   "answer": "Cat Stevens",
+   "reason": "A singer, not a cat."
+  },
+  {
+   "answer": "Jerry",
+   "aliases": [
+    "Jerry Mouse"
+   ],
+   "reason": "The mouse, not the cat. Who chases him?"
+  },
+  {
+   "answer": "Tweety",
+   "aliases": [
+    "Tweety Bird",
+    "Tweetie"
+   ],
+   "reason": "The bird Sylvester chases, not the cat."
+  }
+ ],
+ "section": "Word play"
+}

@@ -1,0 +1,40 @@
+id: accounting-vending-machine
+text: Name something you can buy from a vending machine.
+flavor: A vending machine still hums in the drowned station. It only takes coins nobody has minted in a century.
+rules: Anything sold from a coin, card or tap-to-pay vending machine, anywhere in the world.
+section: Starters
+---
+1 Chips | Crisps | Packet of chips | Smiths | Doritos | Pringles | Snacks
+1 Chocolate | Chocolate bar | Mars bar | Snickers | KitKat | Twix | Cadbury
+1 Soft drink | Coke | Coca-Cola | Pepsi | Fanta | Sprite | Can of drink | Cans | Soda | Drinks | Cold drinks
+1 Water | Bottled water | Water bottle | Mineral water | Sparkling water
+1 Lollies | Candy | Sweets | Mentos | Skittles | Gum | Chewing gum
+1 Coffee | Hot chocolate | Tea | Hot drinks | Cappuccino
+2 Juice | Orange juice | Apple juice | Iced tea | Iced coffee | Flavoured milk | Milk
+2 Energy drink | Red Bull | Monster | V | Sports drink | Gatorade | Powerade
+2 Biscuits | Cookies | Muesli bar | Muesli bars | Protein bar | Granola bar | Nuts | Crackers
+2 Sandwiches | Sandwich | Wraps | Salads | Fresh food
+2 Instant noodles | Cup noodles | Noodles | Soup | Hot food | Pies | Pizza
+2 Ice cream | Ice creams | Ice blocks | Frozen treats
+2 Tickets | Train tickets | Bus tickets | Opal card | Myki | Parking tickets | Parking
+2 Phone chargers | Chargers | Cables | Earphones | Headphones | Batteries | Electronics
+2 Toys | Capsule toys | Gashapon | Gumball | Gumballs | Bouncy balls | Stickers | Prize toys
+2 Condoms | Tampons | Pads | Sanitary products | Toiletries | Toothbrush | Toothpaste
+2 Masks | Face masks | Hand sanitiser | Sunscreen | Panadol | Painkillers
+2 Stamps | Postage stamps
+2 Newspapers | Magazines | Books | Book vending
+2 Flowers | Umbrellas | Socks | Ties
+2 Fishing bait | Bait | Worms
+2 Fresh eggs | Eggs | Fruit | Bananas | Apples | Bread | Rice
+2 Cigarettes | Tobacco
+2 Popcorn | Fairy floss | Cotton candy
+2 Photos | Photo booth | Passport photos
+2 Gold | Gold bars :: A few hotels and malls have had machines selling gold bars and coins, priced to the gold market each minute.
+2 Cupcakes | Cake | Cakes
+2 Hot chips | Fries | French fries
+2 Ramen | Oden | Corn soup | Hot cans :: Japan has more vending machines per person than anywhere; many sell hot cans of coffee and soup in winter.
+3 Cars | Car vending machine :: In the US, an online car dealer built glass "vending machine" towers where buyers collect cars with a big coin.
+3 Pizza vending machine | Fresh pizza
+3 Live crabs | Crabs | Lobster :: Some machines in China sell live hairy crabs, kept cold so they stay asleep.
+6 Holy water :: The first known vending machine, described by Hero of Alexandria in the 1st century AD, gave out holy water when a coin dropped in.
+x Money | Change | Coins | Vending machine :: That's how you pay. Name what comes out.

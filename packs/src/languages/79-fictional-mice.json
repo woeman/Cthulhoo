@@ -1,0 +1,499 @@
+{
+ "id": "languages-fictional-mice",
+ "text": "Name a famous fictional mouse.",
+ "category": "culture",
+ "flavor": "A tiny squeak from inside the hull. Even this far down, something small keeps nibbling the cheese.",
+ "rules": "Any named mouse from books, films, TV, comics, games, toys or nursery rhymes. Groups of mice count once.",
+ "answers": [
+  {
+   "answer": "Mickey Mouse",
+   "aliases": [
+    "Mickey",
+    "Micky Mouse",
+    "Mikey Mouse"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Minnie Mouse",
+   "aliases": [
+    "Minnie",
+    "Mini Mouse"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Jerry",
+   "aliases": [
+    "Jerry Mouse",
+    "Jerry from Tom and Jerry"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Stuart Little",
+   "aliases": [
+    "Stuart",
+    "Stewart Little"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Speedy Gonzales",
+   "aliases": [
+    "Speedy",
+    "Speedy Gonzalez"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mighty Mouse",
+   "aliases": [
+    "Super Mouse"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fievel",
+   "aliases": [
+    "Fievel Mousekewitz",
+    "Fievel Mouskewitz",
+    "Feivel"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Angelina Ballerina",
+   "aliases": [
+    "Angelina",
+    "Angelina Mouseling"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Despereaux",
+   "aliases": [
+    "Despereaux Tilling",
+    "Desperaux"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Geronimo Stilton",
+   "aliases": [
+    "Geronimo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gus",
+   "aliases": [
+    "Gus Gus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jaq",
+   "tier": 2
+  },
+  {
+   "answer": "Bernard",
+   "tier": 2
+  },
+  {
+   "answer": "Miss Bianca",
+   "aliases": [
+    "Bianca"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Basil",
+   "aliases": [
+    "Basil of Baker Street",
+    "The Great Mouse Detective"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dawson",
+   "aliases": [
+    "Dr Dawson",
+    "Dr. David Q. Dawson"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Reepicheep",
+   "tier": 2
+  },
+  {
+   "answer": "Mrs. Frisby",
+   "aliases": [
+    "Mrs. Brisby"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Maisy",
+   "aliases": [
+    "Maisy Mouse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Danger Mouse",
+   "aliases": [
+    "DM"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pinky",
+   "tier": 2
+  },
+  {
+   "answer": "The Brain",
+   "tier": 2
+  },
+  {
+   "answer": "Itchy",
+   "tier": 2
+  },
+  {
+   "answer": "Hunca Munca",
+   "tier": 2
+  },
+  {
+   "answer": "Tom Thumb",
+   "tier": 2
+  },
+  {
+   "answer": "Three Blind Mice",
+   "tier": 2
+  },
+  {
+   "answer": "Mouse from The Gruffalo",
+   "aliases": [
+    "The Gruffalo mouse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mouse from If You Give a Mouse a Cookie",
+   "aliases": [
+    "If You Give a Mouse a Cookie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Frederick",
+   "tier": 2
+  },
+  {
+   "answer": "Chuck E. Cheese",
+   "aliases": [
+    "Chuckie Cheese"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Timothy Q. Mouse",
+   "aliases": [
+    "Timothy Mouse",
+    "Timothy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tuffy",
+   "aliases": [
+    "Nibbles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pixie",
+   "tier": 2
+  },
+  {
+   "answer": "Dixie",
+   "tier": 2
+  },
+  {
+   "answer": "Pixie and Dixie",
+   "tier": 2
+  },
+  {
+   "answer": "Gadget Hackwrench",
+   "tier": 2,
+   "aliases": [
+    "Gadget"
+   ]
+  },
+  {
+   "answer": "Monterey Jack",
+   "tier": 2,
+   "aliases": [
+    "Monty"
+   ]
+  },
+  {
+   "answer": "Tanya",
+   "aliases": [
+    "Tanya Mousekewitz"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Morty and Ferdie",
+   "aliases": [
+    "Morty",
+    "Ferdie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Celestine",
+   "aliases": [
+    "Ernest and Celestine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Posy",
+   "tier": 2
+  },
+  {
+   "answer": "Ralph S. Mouse",
+   "aliases": [
+    "Ralph Mouse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Throttle",
+   "tier": 2
+  },
+  {
+   "answer": "Modo",
+   "tier": 2
+  },
+  {
+   "answer": "Vinnie",
+   "tier": 2
+  },
+  {
+   "answer": "Biker Mice from Mars",
+   "tier": 2
+  },
+  {
+   "answer": "Mouse from Alice in Wonderland",
+   "aliases": [
+    "Alice's Mouse",
+    "Mouse from Alice"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Timmy Willie",
+   "aliases": [
+    "Timmy Willy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Johnny Town-Mouse",
+   "tier": 2
+  },
+  {
+   "answer": "Mrs. Tittlemouse",
+   "tier": 2
+  },
+  {
+   "answer": "Appley Dapply",
+   "tier": 2
+  },
+  {
+   "answer": "Hickory Dickory Dock mouse",
+   "aliases": [
+    "Hickory Dickory Dock"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Matthias",
+   "tier": 3
+  },
+  {
+   "answer": "Martin the Warrior",
+   "aliases": [
+    "Martin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mariel",
+   "tier": 3
+  },
+  {
+   "answer": "Mattimeo",
+   "tier": 3
+  },
+  {
+   "answer": "Wilfred Toadflax",
+   "aliases": [
+    "Wilfred"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Primrose Woodmouse",
+   "aliases": [
+    "Primrose"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Poppy Eyebright",
+   "aliases": [
+    "Poppy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dusty Dogwood",
+   "aliases": [
+    "Dusty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mr Apple",
+   "tier": 3
+  },
+  {
+   "answer": "Lord Woodmouse",
+   "tier": 3
+  },
+  {
+   "answer": "Olivia Flaversham",
+   "aliases": [
+    "Olivia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alexander",
+   "tier": 3
+  },
+  {
+   "answer": "Lieam",
+   "tier": 3
+  },
+  {
+   "answer": "Kenzie",
+   "tier": 3
+  },
+  {
+   "answer": "Saxon",
+   "tier": 3
+  },
+  {
+   "answer": "Mouse Guard",
+   "tier": 3
+  },
+  {
+   "answer": "Tumtum and Nutmeg",
+   "aliases": [
+    "Tumtum",
+    "Nutmeg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brambly Hedge mice",
+   "aliases": [
+    "Brambly Hedge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Abner Mouse",
+   "aliases": [
+    "Abner"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Town Mouse and the Country Mouse",
+   "aliases": [
+    "Town Mouse",
+    "Country Mouse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Topo Gigio",
+   "tier": 6,
+   "lore": "An Italian puppet mouse who became a star of The Ed Sullivan Show in the 1960s, often signing off by asking Eddie for a goodnight kiss."
+  },
+  {
+   "answer": "Dormouse",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A dormouse is not quite a true mouse, but the sleepy one at Alice's tea party is close enough for the deep."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Mouse",
+   "aliases": [
+    "Mice",
+    "Rodent",
+    "Mousetrap",
+    "Cheese"
+   ],
+   "reason": "Which mouse? The deep wants a name."
+  },
+  {
+   "answer": "Remy",
+   "aliases": [
+    "Templeton",
+    "Splinter",
+    "Scabbers",
+    "Rizzo",
+    "Roland Rat",
+    "Ratigan"
+   ],
+   "reason": "A rat, not a mouse."
+  },
+  {
+   "answer": "Penfold",
+   "aliases": [
+    "Hamtaro"
+   ],
+   "reason": "A hamster, not a mouse."
+  },
+  {
+   "answer": "Chip",
+   "aliases": [
+    "Dale",
+    "Chip and Dale",
+    "Chip 'n' Dale"
+   ],
+   "reason": "Chipmunks, not mice."
+  },
+  {
+   "answer": "Tom",
+   "aliases": [
+    "Tom Cat"
+   ],
+   "reason": "The cat who chases the mouse, not the mouse."
+  }
+ ],
+ "section": "Word play"
+}

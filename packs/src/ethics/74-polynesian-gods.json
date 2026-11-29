@@ -1,0 +1,770 @@
+{
+ "id": "ethics-polynesian-gods",
+ "text": "Name a god, hero or spirit of Polynesian or Māori tradition.",
+ "category": "myth",
+ "flavor": "Voyagers who read the stars and swells, and the gods who rule the Pacific. The deep knows their songs.",
+ "rules": "Any god, demigod, ancestor or spirit from Polynesian, Māori or Hawaiian tradition, by any common spelling.",
+ "answers": [
+  {
+   "answer": "Māui",
+   "aliases": [
+    "Maui-tikitiki-a-Taranga",
+    "Mauitikitiki"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pele",
+   "aliases": [
+    "Madame Pele",
+    "Pelehonuamea"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tangaroa",
+   "aliases": [
+    "Tangaloa",
+    "Kanaloa",
+    "Ta'aroa",
+    "Tagaloa",
+    "Tangaroa-whakamau-tai"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tāne",
+   "aliases": [
+    "Tāne Mahuta",
+    "Kāne",
+    "Tane-nui-a-Rangi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rangi",
+   "aliases": [
+    "Ranginui",
+    "Rangi and Papa",
+    "Sky Father"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Papa",
+   "aliases": [
+    "Papatūānuku",
+    "Papahānaumoku"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tūmatauenga",
+   "aliases": [
+    "Tū",
+    "Ku"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rongo",
+   "aliases": [
+    "Lono",
+    "Rongo-mā-tāne",
+    "Ro'o"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tāwhirimātea",
+   "aliases": [
+    "Tawhiri"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Haumia",
+   "aliases": [
+    "Haumia-tiketike"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rūaumoko",
+   "aliases": [
+    "Ruaimoko"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hine-nui-te-pō",
+   "tier": 2
+  },
+  {
+   "answer": "Hina",
+   "aliases": [
+    "Sina",
+    "Ina",
+    "Hina-uri"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Te Fiti",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "The island goddess of Moana, drawn from Polynesian ideas. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Te Kā",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "The lava demon of Moana. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Moana",
+   "aliases": [
+    "Moana Waialiki"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "The heroine of the Disney film, a voyager not a goddess. The deep lets her sail in."
+    }
+   ]
+  },
+  {
+   "answer": "Kupe",
+   "tier": 2
+  },
+  {
+   "answer": "Taniwha",
+   "tier": 2
+  },
+  {
+   "answer": "Patupaiarehe",
+   "tier": 2
+  },
+  {
+   "answer": "Ponaturi",
+   "tier": 2
+  },
+  {
+   "answer": "Kahukura",
+   "tier": 2
+  },
+  {
+   "answer": "Rata",
+   "tier": 2
+  },
+  {
+   "answer": "Tāwhaki",
+   "aliases": [
+    "Kaha'i"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Whiro",
+   "tier": 3
+  },
+  {
+   "answer": "Uenuku",
+   "tier": 3
+  },
+  {
+   "answer": "Hine-titama",
+   "tier": 3
+  },
+  {
+   "answer": "Hine-ahu-one",
+   "tier": 3
+  },
+  {
+   "answer": "Rehua",
+   "tier": 3
+  },
+  {
+   "answer": "Io",
+   "tier": 3
+  },
+  {
+   "answer": "Poliahu",
+   "tier": 3
+  },
+  {
+   "answer": "Laka",
+   "tier": 3
+  },
+  {
+   "answer": "Hi'iaka",
+   "aliases": [
+    "Hi'iakaikapoliopele"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kamapua'a",
+   "tier": 3
+  },
+  {
+   "answer": "Menehune",
+   "tier": 3
+  },
+  {
+   "answer": "Nightmarchers",
+   "aliases": [
+    "Huaka'i pō"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kū-ka-ili-moku",
+   "tier": 3
+  },
+  {
+   "answer": "'Oro",
+   "tier": 3
+  },
+  {
+   "answer": "Hiro",
+   "tier": 3
+  },
+  {
+   "answer": "Tinirau",
+   "aliases": [
+    "Tinilau"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kae",
+   "tier": 3
+  },
+  {
+   "answer": "Tiki",
+   "tier": 3
+  },
+  {
+   "answer": "Ruatapu",
+   "tier": 3
+  },
+  {
+   "answer": "Paikea",
+   "aliases": [
+    "Whale Rider",
+    "Kahutia-te-rangi"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A Ngāti Porou ancestor who rode a whale. The deep remembers that whale."
+    }
+   ]
+  },
+  {
+   "answer": "Hinemoa",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Lovers of a famous Te Arawa story rather than gods. The deep allows them."
+    }
+   ]
+  },
+  {
+   "answer": "Tūtānekai",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Lovers of a famous Te Arawa story rather than gods. The deep allows them."
+    }
+   ]
+  },
+  {
+   "answer": "Hine-te-iwaiwa",
+   "tier": 3
+  },
+  {
+   "answer": "Mataora",
+   "aliases": [
+    "Niwareka"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Makemake",
+   "tier": 3
+  },
+  {
+   "answer": "Ngaro",
+   "tier": 3
+  },
+  {
+   "answer": "Ukupanipo",
+   "tier": 3
+  },
+  {
+   "answer": "Kamohoali'i",
+   "tier": 3
+  },
+  {
+   "answer": "Mahuika",
+   "aliases": [
+    "Mahu'ike",
+    "Mafuie",
+    "Mahuie"
+   ],
+   "tier": 6,
+   "lore": "The fire goddess who gave Māui her burning fingernails one by one, until he had tricked her out of nearly all of them and she set the world alight."
+  },
+  {
+   "answer": "Punga",
+   "tier": 4
+  },
+  {
+   "answer": "Ikatere",
+   "tier": 4
+  },
+  {
+   "answer": "Tū-te-wehiwehi",
+   "tier": 4
+  },
+  {
+   "answer": "Hine-moana",
+   "tier": 4
+  },
+  {
+   "answer": "Hine-te-ngaru-moana",
+   "tier": 4
+  },
+  {
+   "answer": "Hine-pū-te-hue",
+   "tier": 4
+  },
+  {
+   "answer": "Hine-tū-a-maunga",
+   "tier": 4
+  },
+  {
+   "answer": "Hine-rau-whārangi",
+   "tier": 4
+  },
+  {
+   "answer": "Hinewai",
+   "tier": 4
+  },
+  {
+   "answer": "Hine-i-te-repo",
+   "tier": 4
+  },
+  {
+   "answer": "Hine-raumati",
+   "tier": 4
+  },
+  {
+   "answer": "Hine-takurua",
+   "tier": 4
+  },
+  {
+   "answer": "Hine-kōrako",
+   "tier": 4
+  },
+  {
+   "answer": "Rākaihautū",
+   "tier": 4
+  },
+  {
+   "answer": "Toi",
+   "tier": 4
+  },
+  {
+   "answer": "Kahungunu",
+   "tier": 4
+  },
+  {
+   "answer": "Tama-te-kapua",
+   "tier": 4
+  },
+  {
+   "answer": "Ngātoro-i-rangi",
+   "tier": 4
+  },
+  {
+   "answer": "Ngahue",
+   "tier": 4
+  },
+  {
+   "answer": "Poutini",
+   "tier": 4
+  },
+  {
+   "answer": "Kiwa",
+   "tier": 4
+  },
+  {
+   "answer": "Parawhenuamea",
+   "tier": 4
+  },
+  {
+   "answer": "Hotunui",
+   "tier": 4
+  },
+  {
+   "answer": "Tūrongo",
+   "tier": 4
+  },
+  {
+   "answer": "Whakaotirangi",
+   "tier": 4
+  },
+  {
+   "answer": "Raukatauri",
+   "tier": 4
+  },
+  {
+   "answer": "Raukatamea",
+   "tier": 4
+  },
+  {
+   "answer": "Tamanuiterā",
+   "tier": 4
+  },
+  {
+   "answer": "Marama",
+   "tier": 4,
+   "aliases": [
+    "Rona"
+   ]
+  },
+  {
+   "answer": "Uru-te-ngangana",
+   "tier": 4
+  },
+  {
+   "answer": "Ihoiho",
+   "tier": 4
+  },
+  {
+   "answer": "Taranga",
+   "tier": 4
+  },
+  {
+   "answer": "Makeatutara",
+   "tier": 4
+  },
+  {
+   "answer": "Murirangawhenua",
+   "tier": 4
+  },
+  {
+   "answer": "Rohe",
+   "tier": 4
+  },
+  {
+   "answer": "Irawaru",
+   "tier": 4
+  },
+  {
+   "answer": "Tangotango",
+   "tier": 4
+  },
+  {
+   "answer": "Whaitiri",
+   "tier": 4
+  },
+  {
+   "answer": "Hema",
+   "tier": 4
+  },
+  {
+   "answer": "Karihi",
+   "tier": 4
+  },
+  {
+   "answer": "Wahieroa",
+   "tier": 4
+  },
+  {
+   "answer": "Hakawau",
+   "tier": 4
+  },
+  {
+   "answer": "Tūtewanawana",
+   "tier": 4
+  },
+  {
+   "answer": "Kāne-milo-hai",
+   "tier": 4
+  },
+  {
+   "answer": "Kāne-hekili",
+   "tier": 4
+  },
+  {
+   "answer": "Lono-makua",
+   "tier": 4
+  },
+  {
+   "answer": "Lono-i-ka-makahiki",
+   "tier": 4
+  },
+  {
+   "answer": "Kū-ʻula",
+   "tier": 4
+  },
+  {
+   "answer": "Ai'ai",
+   "tier": 4
+  },
+  {
+   "answer": "Hina-'opu-hala-ko'a",
+   "tier": 4
+  },
+  {
+   "answer": "Hinaikamalama",
+   "tier": 4
+  },
+  {
+   "answer": "Kapo",
+   "tier": 4
+  },
+  {
+   "answer": "Haumea",
+   "tier": 4
+  },
+  {
+   "answer": "Namaka",
+   "tier": 4
+  },
+  {
+   "answer": "Lilinoe",
+   "tier": 4
+  },
+  {
+   "answer": "Waiau",
+   "tier": 4
+  },
+  {
+   "answer": "Kahoupokane",
+   "tier": 4
+  },
+  {
+   "answer": "Ka'ahupahau",
+   "tier": 4
+  },
+  {
+   "answer": "Kanehunamoku",
+   "tier": 4
+  },
+  {
+   "answer": "Kapo'ulakina'u",
+   "tier": 4
+  },
+  {
+   "answer": "Wākea",
+   "tier": 4
+  },
+  {
+   "answer": "Ho'ohokukalani",
+   "tier": 4
+  },
+  {
+   "answer": "Hāloa",
+   "tier": 4
+  },
+  {
+   "answer": "Kalaipahoa",
+   "tier": 4
+  },
+  {
+   "answer": "Mo'o",
+   "tier": 4
+  },
+  {
+   "answer": "Kihawahine",
+   "tier": 4
+  },
+  {
+   "answer": "Mo'oinanea",
+   "tier": 4
+  },
+  {
+   "answer": "'Aumakua",
+   "tier": 4
+  },
+  {
+   "answer": "Lonopuha",
+   "tier": 4
+  },
+  {
+   "answer": "Kamaunuaniho",
+   "tier": 4
+  },
+  {
+   "answer": "'Ai-laau",
+   "tier": 4
+  },
+  {
+   "answer": "Kūkaʻōʻō",
+   "tier": 4
+  },
+  {
+   "answer": "Tagaloa-a-lagi",
+   "tier": 4,
+   "aliases": [
+    "Tagaloalagi"
+   ]
+  },
+  {
+   "answer": "Nafanua",
+   "tier": 4
+  },
+  {
+   "answer": "Saveasi'uleo",
+   "tier": 4
+  },
+  {
+   "answer": "Nifoloa",
+   "tier": 4
+  },
+  {
+   "answer": "Le Fe'e",
+   "tier": 4
+  },
+  {
+   "answer": "Ti'iti'i",
+   "tier": 4
+  },
+  {
+   "answer": "Tilafaiga",
+   "tier": 4,
+   "aliases": [
+    "Taema"
+   ]
+  },
+  {
+   "answer": "Sina and the eel",
+   "tier": 4,
+   "aliases": [
+    "Tuna"
+   ]
+  },
+  {
+   "answer": "Hikule'o",
+   "tier": 4
+  },
+  {
+   "answer": "Tangaloa 'Eitumatupu'a",
+   "tier": 4
+  },
+  {
+   "answer": "Maui Motu'a",
+   "tier": 4
+  },
+  {
+   "answer": "Maui Atalanga",
+   "tier": 4
+  },
+  {
+   "answer": "Maui Kisikisi",
+   "tier": 4
+  },
+  {
+   "answer": "Eitumatupua",
+   "tier": 4
+  },
+  {
+   "answer": "Ahoeitu",
+   "tier": 4
+  },
+  {
+   "answer": "Rongo-mai",
+   "tier": 4
+  },
+  {
+   "answer": "Tū-i-te-moana",
+   "tier": 4
+  },
+  {
+   "answer": "Hina-tahutahu",
+   "tier": 4
+  },
+  {
+   "answer": "Ro'o-te-roro'o",
+   "tier": 4
+  },
+  {
+   "answer": "Atea",
+   "tier": 4
+  },
+  {
+   "answer": "Tū'ere",
+   "tier": 4
+  },
+  {
+   "answer": "Taere",
+   "tier": 4
+  },
+  {
+   "answer": "Oro-tetefa",
+   "tier": 4
+  },
+  {
+   "answer": "Hotu Matu'a",
+   "tier": 4
+  },
+  {
+   "answer": "Aku-aku",
+   "tier": 4
+  },
+  {
+   "answer": "Kāne-i-kauila",
+   "tier": 4
+  },
+  {
+   "answer": "Whiro-te-tipua",
+   "tier": 4
+  },
+  {
+   "answer": "Uenuku-kopako",
+   "tier": 4
+  },
+  {
+   "answer": "Io-matua-kore",
+   "tier": 4
+  }
+ ],
+ "traps": [
+  {
+   "answer": "God",
+   "aliases": [
+    "Goddess",
+    "Spirit",
+    "Ancestor",
+    "Polynesia",
+    "Hawaii",
+    "Aotearoa",
+    "Haka",
+    "Tiki bar"
+   ],
+   "reason": "Which one? The deep wants a name."
+  },
+  {
+   "answer": "Zeus",
+   "aliases": [
+    "Thor",
+    "Ra",
+    "Vishnu",
+    "Amaterasu"
+   ],
+   "reason": "A god of somewhere else, not the Pacific."
+  }
+ ],
+ "section": "Foundations"
+}

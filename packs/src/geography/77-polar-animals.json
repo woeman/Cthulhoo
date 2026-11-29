@@ -1,0 +1,1084 @@
+{
+ "id": "geography-polar-animals",
+ "text": "Name an animal that lives in the Arctic or Antarctic.",
+ "category": "nature",
+ "flavor": "Life at the ends of the Earth, under ice and long night. The deep's coldest neighbours.",
+ "rules": "Any animal that lives in the Arctic or the Antarctic, on land, ice or sea, by its common name.",
+ "answers": [
+  {
+   "answer": "Polar bear",
+   "aliases": [
+    "Polar bears",
+    "Ice bear",
+    "White bear",
+    "Nanook",
+    "Nanuq"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Penguin",
+   "aliases": [
+    "Penguins",
+    "Emperor penguin",
+    "Adélie penguin",
+    "King penguin",
+    "Chinstrap penguin",
+    "Gentoo penguin",
+    "Pengiun",
+    "Pengwin",
+    "Macaroni penguin",
+    "Rockhopper penguin",
+    "Royal penguin",
+    "Southern rockhopper penguins",
+    "Gentoo",
+    "Chinstrap",
+    "Adelie",
+    "Emperor"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Seal",
+   "aliases": [
+    "Seals",
+    "Seal pup",
+    "Baby seal",
+    "Leopard seal",
+    "Harp seal",
+    "Weddell seal",
+    "Ringed seal",
+    "Bearded seal",
+    "Crabeater seal",
+    "Elephant seal",
+    "Southern elephant seal",
+    "Northern elephant seal",
+    "Ross seal",
+    "Grey seal",
+    "Harbour seal",
+    "Harbor seal",
+    "Common seal"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Walrus",
+   "aliases": [
+    "Walruses",
+    "Walrusses",
+    "Pacific walrus",
+    "Atlantic walrus"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Arctic fox",
+   "aliases": [
+    "Polar fox",
+    "White fox",
+    "Arctic foxes",
+    "Snow fox",
+    "Blue fox"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Reindeer",
+   "aliases": [
+    "Caribou",
+    "Barren-ground caribou"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Orca",
+   "aliases": [
+    "Killer whale"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Narwhal",
+   "aliases": [
+    "Narwhals",
+    "Narwhale",
+    "Unicorn whale",
+    "Unicorn of the sea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Beluga",
+   "aliases": [
+    "Beluga whale",
+    "White whale",
+    "Sea canary"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snowy owl",
+   "aliases": [
+    "Snow owl",
+    "Arctic owl"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Arctic hare",
+   "aliases": [
+    "Polar hare"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Musk ox",
+   "aliases": [
+    "Musk oxen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lemming",
+   "aliases": [
+    "Lemmings"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Arctic wolf",
+   "aliases": [
+    "White wolf",
+    "Wolf",
+    "Polar wolf",
+    "Tundra wolf"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wolverine",
+   "aliases": [
+    "Carcajou"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ermine",
+   "aliases": [
+    "Stoat",
+    "Short-tailed weasel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Krill",
+   "aliases": [
+    "Antarctic krill"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Albatross",
+   "aliases": [
+    "Wandering albatross",
+    "Albatrosses",
+    "Black-browed albatross",
+    "Grey-headed albatross",
+    "Light-mantled albatross",
+    "Royal albatross"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bowhead whale",
+   "aliases": [
+    "Bowhead",
+    "Greenland right whale"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blue whale",
+   "tier": 2
+  },
+  {
+   "answer": "Humpback whale",
+   "aliases": [
+    "Humpback"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Minke whale",
+   "aliases": [
+    "Minke"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Arctic tern",
+   "tier": 2
+  },
+  {
+   "answer": "Puffin",
+   "aliases": [
+    "Atlantic puffin",
+    "Horned puffin",
+    "Tufted puffin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snow goose",
+   "aliases": [
+    "Snow geese",
+    "Brent goose",
+    "Barnacle goose"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ptarmigan",
+   "aliases": [
+    "Rock ptarmigan",
+    "Willow ptarmigan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Skua",
+   "aliases": [
+    "South polar skua",
+    "Great skua",
+    "Jaeger",
+    "Pomarine skua"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Petrel",
+   "aliases": [
+    "Snow petrel",
+    "Giant petrel",
+    "Storm petrel",
+    "Wilson's storm petrel",
+    "Cape petrel",
+    "Fulmar",
+    "Northern fulmar",
+    "Southern fulmar",
+    "Prion",
+    "Southern giant petrel",
+    "Northern giant petrel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Greenland shark",
+   "aliases": [
+    "Sleeper shark"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Arctic char",
+   "aliases": [
+    "Arctic charr"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Icefish",
+   "aliases": [
+    "Antarctic icefish",
+    "Crocodile icefish",
+    "Blackfin icefish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Antarctic toothfish",
+   "aliases": [
+    "Toothfish",
+    "Patagonian toothfish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Arctic cod",
+   "aliases": [
+    "Polar cod"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sea spider",
+   "aliases": [
+    "Pycnogonid",
+    "Giant sea spider"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ice worm",
+   "tier": 3
+  },
+  {
+   "answer": "Springtail",
+   "tier": 3
+  },
+  {
+   "answer": "Tardigrade",
+   "aliases": [
+    "Water bear"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "They live almost everywhere, polar ice included. The deep salutes the tough little thing."
+    }
+   ]
+  },
+  {
+   "answer": "Sea butterfly",
+   "aliases": [
+    "Sea angel",
+    "Pteropod",
+    "Clione"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Colossal squid",
+   "tier": 3
+  },
+  {
+   "answer": "Sea star",
+   "aliases": [
+    "Starfish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Arctic ground squirrel",
+   "aliases": [
+    "Siksik"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dall sheep",
+   "tier": 3
+  },
+  {
+   "answer": "Moose",
+   "aliases": [
+    "Elk",
+    "Meese"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gyrfalcon",
+   "tier": 3
+  },
+  {
+   "answer": "Raven",
+   "aliases": [
+    "Common raven"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ivory gull",
+   "tier": 3
+  },
+  {
+   "answer": "Little auk",
+   "aliases": [
+    "Dovekie",
+    "Auk",
+    "Auks",
+    "Razorbill"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Guillemot",
+   "aliases": [
+    "Murre",
+    "Thick-billed murre",
+    "Common murre",
+    "Black guillemot"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eider",
+   "aliases": [
+    "Eider duck",
+    "Common eider",
+    "King eider",
+    "Spectacled eider",
+    "Steller's eider"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Snow bunting",
+   "tier": 3
+  },
+  {
+   "answer": "Arctic woolly bear moth",
+   "aliases": [
+    "Woolly bear"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sheathbill",
+   "aliases": [
+    "Snowy sheathbill"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cormorant",
+   "aliases": [
+    "Antarctic shag",
+    "Imperial shag",
+    "Blue-eyed shag"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sea lion",
+   "aliases": [
+    "Antarctic fur seal",
+    "Fur seal",
+    "Steller sea lion",
+    "Southern sea lion",
+    "Northern fur seal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ribbon seal",
+   "aliases": [
+    "Hooded seal",
+    "Spotted seal",
+    "Largha seal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hourglass dolphin",
+   "tier": 3
+  },
+  {
+   "answer": "Arctic jellyfish",
+   "aliases": [
+    "Lion's mane jellyfish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Belgica antarctica",
+   "aliases": [
+    "Antarctic midge"
+   ],
+   "tier": 6,
+   "lore": "A wingless midge, the largest animal that lives only on land in Antarctica, at about 6 mm long. It can survive being frozen solid."
+  },
+  {
+   "answer": "Sea otter",
+   "tier": 2
+  },
+  {
+   "answer": "Collared lemming",
+   "tier": 2
+  },
+  {
+   "answer": "Brown lemming",
+   "tier": 2
+  },
+  {
+   "answer": "Norway lemming",
+   "tier": 2
+  },
+  {
+   "answer": "Vole",
+   "tier": 2,
+   "aliases": [
+    "Tundra vole"
+   ]
+  },
+  {
+   "answer": "Arctic shrew",
+   "tier": 2
+  },
+  {
+   "answer": "Pika",
+   "tier": 2,
+   "aliases": [
+    "Collared pika"
+   ]
+  },
+  {
+   "answer": "Marmot",
+   "tier": 2,
+   "aliases": [
+    "Alaska marmot"
+   ]
+  },
+  {
+   "answer": "Red fox",
+   "tier": 2
+  },
+  {
+   "answer": "Svalbard reindeer",
+   "tier": 2
+  },
+  {
+   "answer": "Peary caribou",
+   "tier": 2
+  },
+  {
+   "answer": "Arctic loon",
+   "tier": 2,
+   "aliases": [
+    "Loon",
+    "Great northern diver",
+    "Red-throated loon"
+   ]
+  },
+  {
+   "answer": "Sandhill crane",
+   "tier": 2
+  },
+  {
+   "answer": "Tundra swan",
+   "tier": 2,
+   "aliases": [
+    "Whistling swan",
+    "Bewick's swan"
+   ]
+  },
+  {
+   "answer": "Whooper swan",
+   "tier": 2
+  },
+  {
+   "answer": "Long-tailed duck",
+   "tier": 2,
+   "aliases": [
+    "Oldsquaw"
+   ]
+  },
+  {
+   "answer": "Harlequin duck",
+   "tier": 2
+  },
+  {
+   "answer": "Brant",
+   "tier": 2
+  },
+  {
+   "answer": "Emperor goose",
+   "tier": 2
+  },
+  {
+   "answer": "Red phalarope",
+   "tier": 2,
+   "aliases": [
+    "Phalarope"
+   ]
+  },
+  {
+   "answer": "Sandpiper",
+   "tier": 2,
+   "aliases": [
+    "Purple sandpiper"
+   ]
+  },
+  {
+   "answer": "Knot",
+   "tier": 2,
+   "aliases": [
+    "Red knot"
+   ]
+  },
+  {
+   "answer": "Dunlin",
+   "tier": 2
+  },
+  {
+   "answer": "Golden plover",
+   "tier": 2
+  },
+  {
+   "answer": "Turnstone",
+   "tier": 2,
+   "aliases": [
+    "Ruddy turnstone"
+   ]
+  },
+  {
+   "answer": "Lapland longspur",
+   "tier": 2
+  },
+  {
+   "answer": "Redpoll",
+   "tier": 2,
+   "aliases": [
+    "Arctic redpoll",
+    "Hoary redpoll"
+   ]
+  },
+  {
+   "answer": "Glaucous gull",
+   "tier": 2
+  },
+  {
+   "answer": "Ross's gull",
+   "tier": 2
+  },
+  {
+   "answer": "Sabine's gull",
+   "tier": 2
+  },
+  {
+   "answer": "Kittiwake",
+   "tier": 2,
+   "aliases": [
+    "Black-legged kittiwake"
+   ]
+  },
+  {
+   "answer": "Herring gull",
+   "tier": 2
+  },
+  {
+   "answer": "Kelp gull",
+   "tier": 2
+  },
+  {
+   "answer": "Arctic gull",
+   "tier": 2
+  },
+  {
+   "answer": "Rough-legged hawk",
+   "tier": 2,
+   "aliases": [
+    "Rough-legged buzzard"
+   ]
+  },
+  {
+   "answer": "Peregrine falcon",
+   "tier": 2
+  },
+  {
+   "answer": "White-tailed eagle",
+   "tier": 2,
+   "aliases": [
+    "Sea eagle"
+   ]
+  },
+  {
+   "answer": "South Georgia pipit",
+   "tier": 2
+  },
+  {
+   "answer": "Sooty albatross",
+   "tier": 2
+  },
+  {
+   "answer": "Pintado petrel",
+   "tier": 2
+  },
+  {
+   "answer": "Blue petrel",
+   "tier": 2
+  },
+  {
+   "answer": "Diving petrel",
+   "tier": 2
+  },
+  {
+   "answer": "Shearwater",
+   "tier": 2,
+   "aliases": [
+    "Sooty shearwater"
+   ]
+  },
+  {
+   "answer": "Brunnich's guillemot",
+   "tier": 2
+  },
+  {
+   "answer": "Atlantic cod",
+   "tier": 2
+  },
+  {
+   "answer": "Capelin",
+   "tier": 2
+  },
+  {
+   "answer": "Arctic grayling",
+   "tier": 2
+  },
+  {
+   "answer": "Halibut",
+   "tier": 2,
+   "aliases": [
+    "Greenland halibut",
+    "Atlantic halibut"
+   ]
+  },
+  {
+   "answer": "Lumpsucker",
+   "tier": 2,
+   "aliases": [
+    "Lumpfish"
+   ]
+  },
+  {
+   "answer": "Sculpin",
+   "tier": 2
+  },
+  {
+   "answer": "Snailfish",
+   "tier": 2
+  },
+  {
+   "answer": "Eelpout",
+   "tier": 2
+  },
+  {
+   "answer": "Antarctic silverfish",
+   "tier": 2
+  },
+  {
+   "answer": "Dragonfish",
+   "tier": 2,
+   "aliases": [
+    "Antarctic dragonfish"
+   ]
+  },
+  {
+   "answer": "Plunderfish",
+   "tier": 2
+  },
+  {
+   "answer": "Notothenioid",
+   "tier": 2
+  },
+  {
+   "answer": "Mackerel icefish",
+   "tier": 2
+  },
+  {
+   "answer": "Arctic skate",
+   "tier": 2
+  },
+  {
+   "answer": "Grey whale",
+   "tier": 2,
+   "aliases": [
+    "Gray whale"
+   ]
+  },
+  {
+   "answer": "Fin whale",
+   "tier": 2
+  },
+  {
+   "answer": "Sei whale",
+   "tier": 2
+  },
+  {
+   "answer": "Sperm whale",
+   "tier": 2
+  },
+  {
+   "answer": "Southern right whale",
+   "tier": 2,
+   "aliases": [
+    "Right whale"
+   ]
+  },
+  {
+   "answer": "North Atlantic right whale",
+   "tier": 2
+  },
+  {
+   "answer": "Pilot whale",
+   "tier": 2
+  },
+  {
+   "answer": "Dolphin",
+   "tier": 2,
+   "aliases": [
+    "White-beaked dolphin",
+    "Commerson's dolphin"
+   ]
+  },
+  {
+   "answer": "Harbour porpoise",
+   "tier": 2,
+   "aliases": [
+    "Porpoise",
+    "Dall's porpoise"
+   ]
+  },
+  {
+   "answer": "Arnoux's beaked whale",
+   "tier": 2,
+   "aliases": [
+    "Beaked whale"
+   ]
+  },
+  {
+   "answer": "Copepod",
+   "tier": 2,
+   "aliases": [
+    "Copepods",
+    "Calanus"
+   ]
+  },
+  {
+   "answer": "Amphipod",
+   "tier": 2,
+   "aliases": [
+    "Amphipods"
+   ]
+  },
+  {
+   "answer": "Isopod",
+   "tier": 2,
+   "aliases": [
+    "Giant isopod",
+    "Antarctic isopod"
+   ]
+  },
+  {
+   "answer": "Sea anemone",
+   "tier": 2
+  },
+  {
+   "answer": "Sea cucumber",
+   "tier": 2,
+   "aliases": [
+    "Sea pig"
+   ]
+  },
+  {
+   "answer": "Sea urchin",
+   "tier": 2
+  },
+  {
+   "answer": "Brittle star",
+   "tier": 2
+  },
+  {
+   "answer": "Nemertean worm",
+   "tier": 2,
+   "aliases": [
+    "Ribbon worm",
+    "Giant ribbon worm"
+   ]
+  },
+  {
+   "answer": "Polychaete",
+   "tier": 2
+  },
+  {
+   "answer": "Glass sponge",
+   "tier": 2,
+   "aliases": [
+    "Sponge"
+   ]
+  },
+  {
+   "answer": "Soft coral",
+   "tier": 2
+  },
+  {
+   "answer": "Feather star",
+   "tier": 2
+  },
+  {
+   "answer": "Nudibranch",
+   "tier": 2
+  },
+  {
+   "answer": "Antarctic scallop",
+   "tier": 2
+  },
+  {
+   "answer": "Limpet",
+   "tier": 2,
+   "aliases": [
+    "Antarctic limpet"
+   ]
+  },
+  {
+   "answer": "Octopus",
+   "tier": 2,
+   "aliases": [
+    "Antarctic octopus"
+   ]
+  },
+  {
+   "answer": "Glacier squid",
+   "tier": 2
+  },
+  {
+   "answer": "Hooked squid",
+   "tier": 2
+  },
+  {
+   "answer": "Moon jellyfish",
+   "tier": 2
+  },
+  {
+   "answer": "Comb jelly",
+   "tier": 2,
+   "aliases": [
+    "Ctenophore"
+   ]
+  },
+  {
+   "answer": "Salp",
+   "tier": 2,
+   "aliases": [
+    "Salps"
+   ]
+  },
+  {
+   "answer": "Snow flea",
+   "tier": 2
+  },
+  {
+   "answer": "Arctic fritillary",
+   "tier": 2,
+   "aliases": [
+    "Butterfly"
+   ]
+  },
+  {
+   "answer": "Mite",
+   "tier": 2,
+   "aliases": [
+    "Antarctic mite"
+   ]
+  },
+  {
+   "answer": "Nematode",
+   "tier": 2
+  },
+  {
+   "answer": "Rotifer",
+   "tier": 2
+  },
+  {
+   "answer": "Snow scorpionfly",
+   "tier": 2
+  },
+  {
+   "answer": "Ice crawler",
+   "tier": 2
+  },
+  {
+   "answer": "Glacier flea",
+   "tier": 2
+  },
+  {
+   "answer": "Wingless midge",
+   "tier": 2
+  },
+  {
+   "answer": "Siberian husky",
+   "tier": 2,
+   "aliases": [
+    "Husky",
+    "Sled dog",
+    "Huskies"
+   ]
+  },
+  {
+   "answer": "Samoyed",
+   "tier": 2
+  },
+  {
+   "answer": "Malamute",
+   "tier": 2,
+   "aliases": [
+    "Alaskan malamute"
+   ]
+  },
+  {
+   "answer": "Greenland dog",
+   "tier": 2
+  },
+  {
+   "answer": "Inuit dog",
+   "tier": 2
+  },
+  {
+   "answer": "Arctic horse",
+   "tier": 2,
+   "aliases": [
+    "Yakutian horse"
+   ]
+  },
+  {
+   "answer": "Arctic mosquito",
+   "tier": 3,
+   "aliases": [
+    "Mosquito",
+    "Mosquitoes"
+   ]
+  },
+  {
+   "answer": "Grizzly bear",
+   "tier": 3,
+   "aliases": [
+    "Brown bear",
+    "Grizzly"
+   ]
+  },
+  {
+   "answer": "Arctic bumblebee",
+   "tier": 3,
+   "aliases": [
+    "Bumblebee"
+   ]
+  },
+  {
+   "answer": "Blackfly",
+   "tier": 3
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Animal",
+   "aliases": [
+    "Bird",
+    "Fish",
+    "Whale",
+    "Mammal"
+   ],
+   "reason": "Which animal? The deep wants a name."
+  },
+  {
+   "answer": "Mammoth",
+   "aliases": [
+    "Woolly mammoth",
+    "Sabre-tooth tiger",
+    "Yeti"
+   ],
+   "reason": "Long gone, or never was. Not a polar animal today."
+  }
+ ],
+ "section": "World"
+}

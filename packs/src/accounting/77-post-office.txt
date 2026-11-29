@@ -1,0 +1,37 @@
+id: accounting-post-office
+text: Name something you can do or buy at a post office.
+flavor: The drowned post office still sorts its mail. Every letter is addressed to someone who went into the water.
+rules: Any service or product commonly found at an Australian post office, today or in the past.
+section: Starters
+---
+1 Send a letter | Letters | Post a letter | Mail a letter | Mail
+1 Send a parcel | Parcels | Post a parcel | Packages | Send a package
+1 Buy stamps | Stamps | Postage stamps | Penny Black
+1 Envelopes | Buy envelopes | Padded bags | Satchels | Prepaid satchels | Boxes
+1 Pick up a parcel | Collect a parcel | Collect mail | Parcel collect
+1 Cards | Birthday cards | Greeting cards | Christmas cards | Postcards
+2 Pay bills | Bill payments | Pay a bill | Pay your electricity bill
+2 Passport | Apply for a passport | Passport photos | Passport interview
+2 PO box | Post office box | Rent a PO box | Mailbox | Post box
+2 Banking | Bank@Post | Withdraw cash | Deposit money | Check balance
+2 ID check | Identity check | Police check | Proof of identity
+2 Gift cards | Prepaid cards | Phone credit | SIM cards | Mobile phones | Recharge
+2 Stationery | Pens | Notebooks | Tape | Packing tape | Bubble wrap
+2 Money orders | Send money overseas | Western Union | Travel money | Foreign currency
+2 Lollies | Snacks | Drinks | Chocolates | Books | Toys | Magazines
+2 Mail redirection | Redirect mail | Mail hold | Hold mail | Change of address
+2 Express Post | Registered post | Tracked mail | Signature on delivery | Tracking | Track a parcel
+2 Returns | Return a parcel | Online returns
+2 Phone chargers | Cables | Electronics | Headphones
+2 Tax file number | Apply for a TFN | Licence renewal | Driver's licence
+2 Collector coins | Coin sets | Stamp collections | Philately
+2 International post | Send overseas | Airmail | Sea mail
+2 Photocopying | Printing | Faxing | Fax | Scanning
+2 Electoral enrolment | Enrol to vote
+2 Pension | Centrelink | Government forms
+2 Lockers | Parcel lockers | 24/7 parcel locker
+2 Job applications | Forms | Prepaid forms
+2 Christmas wrapping | Wrapping paper | Gift wrap
+3 Poste restante :: Poste restante means "mail remaining": a post office holds a letter until the traveller it's addressed to comes in to collect it.
+6 Dead letter office :: Letters with no good address or return address went to a dead letter office, where clerks opened them looking for a clue.
+x Postman | Postie | Mail van | Post office :: That works there. Name something you do or buy.
