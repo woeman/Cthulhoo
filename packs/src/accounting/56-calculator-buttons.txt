@@ -1,0 +1,43 @@
+id: accounting-calculator-buttons
+text: Name a button on a calculator.
+flavor: The ship's calculator still works. Somebody keeps pressing the same button. Nobody knows which.
+rules: Any key or button found on a common calculator, basic or scientific, by name or label.
+section: Tools
+---
+1 Equals | = | Equals button | Equal
+1 Plus | Add | + | Addition
+1 Minus | Subtract | - | Take away
+1 Times | Multiply | × | x
+1 Divide | Division | ÷
+1 Clear | C | AC | All clear | CE | Clear entry | Delete | DEL | Backspace
+2 Numbers | Number keys | Digits | One | Two | Three | Four | Five | Six | Seven | Eight | Nine | Zero | 0 | 1 | 7
+2 On | Off | Power | On button | Off button | ON/C | Shift
+2 Decimal point | Point | Dot | .
+2 Percent | Percentage | %
+2 Square root | Root | √
+2 Memory | M+ | M- | MR | MC | Memory recall | Memory clear | Memory plus | Memory minus
+2 Plus minus | Plus/minus | ± | +/- | Change sign | Negative
+2 Squared | x² | x squared | Power | x^y | Exponent | ^
+2 Sin | Cos | Tan | Sine | Cosine | Tangent | Inverse
+2 Pi | π
+2 Brackets | Parentheses | ( | )
+2 Log | Ln | Logarithm | Natural log
+2 EXP | EE | Times ten to the | Scientific notation | ×10^x
+2 Fraction | Fraction button | a b/c | S⇔D
+2 Mode | Setup | Menu
+2 Ans | Answer | Previous answer
+2 Factorial | x! | !
+2 1/x | Reciprocal | x⁻¹
+2 Degrees | Deg | Rad | Grad | Degrees minutes seconds
+2 Alpha | Store | STO | Recall | RCL
+2 Arrow keys | Left | Right | Replay
+2 Cube root | Cubed
+2 e | Euler's number | e^x
+2 Random | Ran# | Rand
+2 Tax | Tax+ | Tax- | GST button
+3 GT | Grand total :: The GT, or grand total, key on many desk calculators adds up every answer since you last cleared it.
+3 nCr | nPr | Combinations | Permutations
+3 Hyp | Hyperbolic
+3 Mark-up | MU
+6 Engineering notation | ENG :: The ENG key shows numbers in powers of ten that are multiples of three, matching kilo, mega and milli.
+x Calculator | Screen | Display | Solar | Buttons :: Which button? The deep is pressing all of them.

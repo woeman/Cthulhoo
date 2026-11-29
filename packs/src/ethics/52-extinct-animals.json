@@ -1,0 +1,1076 @@
+{
+ "id": "ethics-extinct-animals",
+ "text": "Name an extinct animal.",
+ "category": "nature",
+ "flavor": "Gone from the land and the air, but the deep keeps old bones. Some of them it keeps very well.",
+ "rules": "Any animal species or well-known kind that has died out completely, from dinosaurs to animals lost in modern times.",
+ "answers": [
+  {
+   "answer": "Dodo",
+   "aliases": [
+    "Dodos",
+    "Dodo bird"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tasmanian tiger",
+   "aliases": [
+    "Thylacine",
+    "Tassie tiger",
+    "Tasmanian wolf",
+    "Thylacines"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dinosaur",
+   "aliases": [
+    "Dinosaurs"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tyrannosaurus rex",
+   "aliases": [
+    "T. rex",
+    "Tyrannosaurus"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Woolly mammoth",
+   "aliases": [
+    "Mammoth",
+    "Wooly mammoth",
+    "Mammoths",
+    "Woolly mammoths"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sabre-toothed tiger",
+   "aliases": [
+    "Saber-toothed tiger",
+    "Sabretooth",
+    "Sabertooth",
+    "Smilodon",
+    "Sabre-toothed cat",
+    "Saber-toothed cat",
+    "Sabre tooth tiger",
+    "Saber tooth tiger"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Passenger pigeon",
+   "aliases": [
+    "Passenger pigeons"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Moa",
+   "aliases": [
+    "Moas",
+    "Giant moa"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Megalodon",
+   "aliases": [
+    "Megalodon shark",
+    "Meg"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Triceratops",
+   "tier": 1
+  },
+  {
+   "answer": "Velociraptor",
+   "aliases": [
+    "Raptor",
+    "Raptors"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stegosaurus",
+   "tier": 2
+  },
+  {
+   "answer": "Brachiosaurus",
+   "tier": 2
+  },
+  {
+   "answer": "Diplodocus",
+   "tier": 2
+  },
+  {
+   "answer": "Brontosaurus",
+   "aliases": [
+    "Apatosaurus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spinosaurus",
+   "tier": 2
+  },
+  {
+   "answer": "Pterodactyl",
+   "aliases": [
+    "Pterosaur",
+    "Pteranodon",
+    "Pterodactyls"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ankylosaurus",
+   "tier": 2
+  },
+  {
+   "answer": "Allosaurus",
+   "tier": 2
+  },
+  {
+   "answer": "Iguanodon",
+   "tier": 2
+  },
+  {
+   "answer": "Parasaurolophus",
+   "tier": 2
+  },
+  {
+   "answer": "Pachycephalosaurus",
+   "tier": 2
+  },
+  {
+   "answer": "Dilophosaurus",
+   "tier": 2
+  },
+  {
+   "answer": "Archaeopteryx",
+   "tier": 2
+  },
+  {
+   "answer": "Plesiosaur",
+   "aliases": [
+    "Plesiosaurus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ichthyosaur",
+   "aliases": [
+    "Ichthyosaurus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mosasaur",
+   "aliases": [
+    "Mosasaurus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trilobite",
+   "aliases": [
+    "Trilobites"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ammonite",
+   "aliases": [
+    "Ammonites"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Woolly rhinoceros",
+   "aliases": [
+    "Woolly rhino",
+    "Wooly rhino"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mastodon",
+   "aliases": [
+    "Mastodons",
+    "American mastodon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Giant ground sloth",
+   "aliases": [
+    "Ground sloth",
+    "Megatherium"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Irish elk",
+   "aliases": [
+    "Giant deer",
+    "Megaloceros"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cave bear",
+   "aliases": [
+    "Cave bears"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cave lion",
+   "tier": 2
+  },
+  {
+   "answer": "Dire wolf",
+   "aliases": [
+    "Dire wolves"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Glyptodon",
+   "tier": 2
+  },
+  {
+   "answer": "Diprotodon",
+   "aliases": [
+    "Giant wombat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Megalania",
+   "aliases": [
+    "Giant goanna"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thylacoleo",
+   "aliases": [
+    "Marsupial lion"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Procoptodon",
+   "aliases": [
+    "Giant short-faced kangaroo",
+    "Giant kangaroo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Genyornis",
+   "aliases": [
+    "Thunder bird",
+    "Mihirung"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Great auk",
+   "tier": 2
+  },
+  {
+   "answer": "Quagga",
+   "tier": 2
+  },
+  {
+   "answer": "Aurochs",
+   "aliases": [
+    "Auroch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Steller's sea cow",
+   "tier": 3
+  },
+  {
+   "answer": "Haast's eagle",
+   "aliases": [
+    "Harpagornis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Elephant bird",
+   "aliases": [
+    "Aepyornis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Carolina parakeet",
+   "tier": 3
+  },
+  {
+   "answer": "Heath hen",
+   "tier": 3
+  },
+  {
+   "answer": "Pyrenean ibex",
+   "aliases": [
+    "Bucardo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Western black rhinoceros",
+   "aliases": [
+    "Western black rhino"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Golden toad",
+   "tier": 3
+  },
+  {
+   "answer": "Caspian tiger",
+   "tier": 3
+  },
+  {
+   "answer": "Javan tiger",
+   "tier": 3
+  },
+  {
+   "answer": "Bali tiger",
+   "tier": 3
+  },
+  {
+   "answer": "Barbary lion",
+   "aliases": [
+    "Atlas lion"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tarpan",
+   "aliases": [
+    "Eurasian wild horse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pinta Island tortoise",
+   "aliases": [
+    "Lonesome George"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Toolache wallaby",
+   "tier": 3
+  },
+  {
+   "answer": "Pig-footed bandicoot",
+   "tier": 3
+  },
+  {
+   "answer": "Desert rat-kangaroo",
+   "tier": 3
+  },
+  {
+   "answer": "Paradise parrot",
+   "tier": 3
+  },
+  {
+   "answer": "Lesser stick-nest rat",
+   "aliases": [
+    "White-tipped stick-nest rat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gastric-brooding frog",
+   "aliases": [
+    "Platypus frog"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Huia",
+   "tier": 3
+  },
+  {
+   "answer": "Laughing owl",
+   "tier": 3
+  },
+  {
+   "answer": "Stephens Island wren",
+   "aliases": [
+    "Lyall's wren"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Labrador duck",
+   "tier": 3
+  },
+  {
+   "answer": "Sea mink",
+   "tier": 3
+  },
+  {
+   "answer": "Falkland Islands wolf",
+   "aliases": [
+    "Warrah",
+    "Falkland wolf"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Japanese wolf",
+   "aliases": [
+    "Honshu wolf"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Atlas bear",
+   "tier": 3
+  },
+  {
+   "answer": "Cave hyena",
+   "tier": 3
+  },
+  {
+   "answer": "Neanderthal",
+   "aliases": [
+    "Neanderthals",
+    "Homo neanderthalensis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Deinonychus",
+   "tier": 3
+  },
+  {
+   "answer": "Gallimimus",
+   "tier": 3
+  },
+  {
+   "answer": "Giganotosaurus",
+   "tier": 3
+  },
+  {
+   "answer": "Carnotaurus",
+   "tier": 3
+  },
+  {
+   "answer": "Compsognathus",
+   "tier": 3
+  },
+  {
+   "answer": "Oviraptor",
+   "tier": 3
+  },
+  {
+   "answer": "Protoceratops",
+   "tier": 3
+  },
+  {
+   "answer": "Argentinosaurus",
+   "tier": 3
+  },
+  {
+   "answer": "Edmontosaurus",
+   "tier": 3
+  },
+  {
+   "answer": "Baryonyx",
+   "tier": 3
+  },
+  {
+   "answer": "Therizinosaurus",
+   "tier": 3
+  },
+  {
+   "answer": "Utahraptor",
+   "tier": 3
+  },
+  {
+   "answer": "Microraptor",
+   "tier": 3
+  },
+  {
+   "answer": "Quetzalcoatlus",
+   "tier": 3
+  },
+  {
+   "answer": "Dimetrodon",
+   "tier": 3
+  },
+  {
+   "answer": "Elasmosaurus",
+   "tier": 3
+  },
+  {
+   "answer": "Liopleurodon",
+   "tier": 3
+  },
+  {
+   "answer": "Dunkleosteus",
+   "tier": 3
+  },
+  {
+   "answer": "Anomalocaris",
+   "tier": 3
+  },
+  {
+   "answer": "Sea scorpion",
+   "aliases": [
+    "Eurypterid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Meganeura",
+   "aliases": [
+    "Giant dragonfly"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Arthropleura",
+   "aliases": [
+    "Giant millipede"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Titanoboa",
+   "tier": 3
+  },
+  {
+   "answer": "Sarcosuchus",
+   "aliases": [
+    "SuperCroc"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Deinosuchus",
+   "tier": 3
+  },
+  {
+   "answer": "Gigantopithecus",
+   "tier": 3
+  },
+  {
+   "answer": "Muttaburrasaurus",
+   "tier": 4
+  },
+  {
+   "answer": "Australovenator",
+   "tier": 4
+  },
+  {
+   "answer": "Diamantinasaurus",
+   "tier": 4
+  },
+  {
+   "answer": "Kunbarrasaurus",
+   "aliases": [
+    "Minmi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Leaellynasaura",
+   "tier": 4
+  },
+  {
+   "answer": "Kronosaurus",
+   "tier": 4
+  },
+  {
+   "answer": "Wakaleo",
+   "tier": 4
+  },
+  {
+   "answer": "Zygomaturus",
+   "tier": 4
+  },
+  {
+   "answer": "Palorchestes",
+   "aliases": [
+    "Marsupial tapir"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sthenurus",
+   "tier": 4
+  },
+  {
+   "answer": "Bullockornis",
+   "aliases": [
+    "Demon duck of doom",
+    "Demon duck"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dromornis",
+   "tier": 4
+  },
+  {
+   "answer": "Quinkana",
+   "tier": 4
+  },
+  {
+   "answer": "Wonambi",
+   "tier": 4
+  },
+  {
+   "answer": "Meiolania",
+   "aliases": [
+    "Horned turtle"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Megalibgwilia",
+   "tier": 4
+  },
+  {
+   "answer": "Murrayglossus",
+   "tier": 4
+  },
+  {
+   "answer": "Phascolonus",
+   "tier": 4
+  },
+  {
+   "answer": "King Island emu",
+   "tier": 4
+  },
+  {
+   "answer": "Kangaroo Island emu",
+   "tier": 4
+  },
+  {
+   "answer": "Lord Howe swamphen",
+   "aliases": [
+    "White swamphen"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lord Howe pigeon",
+   "tier": 4
+  },
+  {
+   "answer": "Norfolk Island kaka",
+   "aliases": [
+    "Norfolk kākā"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lord Howe starling",
+   "tier": 4
+  },
+  {
+   "answer": "Robust white-eye",
+   "tier": 4
+  },
+  {
+   "answer": "Crescent nailtail wallaby",
+   "tier": 4
+  },
+  {
+   "answer": "Eastern hare-wallaby",
+   "tier": 4
+  },
+  {
+   "answer": "Broad-faced potoroo",
+   "tier": 4
+  },
+  {
+   "answer": "Christmas Island pipistrelle",
+   "tier": 4
+  },
+  {
+   "answer": "Maclear's rat",
+   "aliases": [
+    "Christmas Island rat"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lesser bilby",
+   "tier": 4
+  },
+  {
+   "answer": "Southern gastric-brooding frog",
+   "aliases": [
+    "Northern gastric-brooding frog"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sharp-snouted day frog",
+   "tier": 4
+  },
+  {
+   "answer": "Bushwren",
+   "tier": 4
+  },
+  {
+   "answer": "Piopio",
+   "tier": 4
+  },
+  {
+   "answer": "Adzebill",
+   "tier": 4
+  },
+  {
+   "answer": "New Zealand quail",
+   "aliases": [
+    "Koreke"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Upland moa",
+   "tier": 4
+  },
+  {
+   "answer": "Rodrigues solitaire",
+   "tier": 4
+  },
+  {
+   "answer": "Réunion ibis",
+   "tier": 4
+  },
+  {
+   "answer": "Mauritius blue pigeon",
+   "tier": 4
+  },
+  {
+   "answer": "Spotted green pigeon",
+   "tier": 4
+  },
+  {
+   "answer": "Choiseul pigeon",
+   "tier": 4
+  },
+  {
+   "answer": "Hawaii ʻōʻō",
+   "tier": 4
+  },
+  {
+   "answer": "Kauaʻi ʻōʻō",
+   "tier": 4
+  },
+  {
+   "answer": "Po'ouli",
+   "tier": 4
+  },
+  {
+   "answer": "Cuban macaw",
+   "tier": 4
+  },
+  {
+   "answer": "Bluebuck",
+   "aliases": [
+    "Blue antelope"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Schomburgk's deer",
+   "tier": 4
+  },
+  {
+   "answer": "Syrian wild ass",
+   "tier": 4
+  },
+  {
+   "answer": "Atlas wild ass",
+   "tier": 4
+  },
+  {
+   "answer": "Caribbean monk seal",
+   "tier": 4
+  },
+  {
+   "answer": "Japanese sea lion",
+   "tier": 4
+  },
+  {
+   "answer": "Rocky Mountain locust",
+   "tier": 4
+  },
+  {
+   "answer": "Xerces blue",
+   "tier": 4
+  },
+  {
+   "answer": "Chinese paddlefish",
+   "tier": 4
+  },
+  {
+   "answer": "Blackfin cisco",
+   "tier": 4
+  },
+  {
+   "answer": "Harelip sucker",
+   "tier": 4
+  },
+  {
+   "answer": "Ameca shiner",
+   "tier": 4
+  },
+  {
+   "answer": "Saint Helena giant earwig",
+   "aliases": [
+    "Giant earwig"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Round Island burrowing boa",
+   "tier": 4
+  },
+  {
+   "answer": "Navassa iguana",
+   "tier": 4
+  },
+  {
+   "answer": "Martinique giant rice rat",
+   "tier": 4
+  },
+  {
+   "answer": "Bulldog rat",
+   "tier": 4
+  },
+  {
+   "answer": "Hippopotamus of Madagascar",
+   "aliases": [
+    "Malagasy hippopotamus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Giant lemur",
+   "aliases": [
+    "Megaladapis",
+    "Archaeoindris"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cretan dwarf mammoth",
+   "aliases": [
+    "Dwarf elephant",
+    "Dwarf mammoth"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Columbian mammoth",
+   "aliases": [
+    "Steppe mammoth"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Short-faced bear",
+   "aliases": [
+    "Arctodus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "American lion",
+   "tier": 4
+  },
+  {
+   "answer": "Scimitar cat",
+   "aliases": [
+    "Homotherium"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Castoroides",
+   "aliases": [
+    "Giant beaver"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Doedicurus",
+   "tier": 4
+  },
+  {
+   "answer": "Macrauchenia",
+   "tier": 4
+  },
+  {
+   "answer": "Toxodon",
+   "tier": 4
+  },
+  {
+   "answer": "Paraceratherium",
+   "aliases": [
+    "Indricotherium"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Andrewsarchus",
+   "tier": 4
+  },
+  {
+   "answer": "Basilosaurus",
+   "tier": 4
+  },
+  {
+   "answer": "Ambulocetus",
+   "tier": 4
+  },
+  {
+   "answer": "Helicoprion",
+   "tier": 4
+  },
+  {
+   "answer": "Hallucigenia",
+   "tier": 4
+  },
+  {
+   "answer": "Opabinia",
+   "tier": 4
+  },
+  {
+   "answer": "Tiktaalik",
+   "tier": 4
+  },
+  {
+   "answer": "Lystrosaurus",
+   "tier": 4
+  },
+  {
+   "answer": "Hatzegopteryx",
+   "tier": 4
+  },
+  {
+   "answer": "Shonisaurus",
+   "tier": 4
+  },
+  {
+   "answer": "Mixosaurus",
+   "tier": 4
+  },
+  {
+   "answer": "Bramble Cay melomys",
+   "aliases": [
+    "Melomys"
+   ],
+   "tier": 6,
+   "lore": "A small rodent of one tiny Torres Strait island, thought to be the first mammal lost to rising seas. Declared extinct in 2016."
+  },
+  {
+   "answer": "Lake Pedder earthworm",
+   "tier": 6,
+   "lore": "A Tasmanian earthworm known from only a few specimens, lost when Lake Pedder was flooded for a dam in the 1970s."
+  },
+  {
+   "answer": "Baiji",
+   "aliases": [
+    "Yangtze river dolphin",
+    "Chinese river dolphin"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Not seen for years and feared gone, though not yet formally declared extinct. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Ivory-billed woodpecker",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Feared gone, though not yet formally declared extinct. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Eskimo curlew",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Feared gone, though not yet formally declared extinct. The deep lets it in."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Animal",
+   "aliases": [
+    "Fossil",
+    "Bones",
+    "Prehistoric animal"
+   ],
+   "reason": "Which extinct animal? The deep wants a name."
+  },
+  {
+   "answer": "Platypus",
+   "aliases": [
+    "Echidna",
+    "Coelacanth",
+    "Tuatara",
+    "Wombat"
+   ],
+   "reason": "Ancient-looking, but still alive. Which extinct animal?"
+  },
+  {
+   "answer": "Godzilla",
+   "aliases": [
+    "Dragon",
+    "Unicorn",
+    "Yeti",
+    "Bunyip",
+    "Nessie"
+   ],
+   "reason": "A creature from stories, never real. Which extinct animal?"
+  },
+  {
+   "answer": "Koala",
+   "aliases": [
+    "Panda",
+    "Giant panda",
+    "Tiger",
+    "Rhino",
+    "Orangutan",
+    "Snow leopard"
+   ],
+   "reason": "Endangered, but still with us. Which extinct animal?"
+  }
+ ],
+ "section": "Sustainability"
+}

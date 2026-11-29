@@ -1,0 +1,43 @@
+id: finance-banking-app
+text: Name something you can do on a banking app.
+flavor: The app glows on the seabed. It still sends notifications. Your balance is falling, gently, like silt.
+rules: Any task, check or feature you can use in a bank's phone app or online banking.
+section: Banking
+---
+1 Check your balance | Check balance | Balance | See your balance | Look at your balance | Check my balance
+1 Transfer money | Transfers | Transfer | Move money | Move money between accounts | Transfer between accounts
+1 Pay someone | Send money | Pay a friend | Pay people | Payments | Make a payment
+1 Pay bills | BPAY | B Pay | Pay a bill | Bill payments
+1 See transactions | Transaction history | Check transactions | View transactions | Look at spending | Statements | Download statements | View statements
+1 Lock your card | Freeze your card | Lock card | Freeze card | Block card | Cancel card | Report a lost card | Report stolen card
+2 PayID | Pay ID | Pay with a phone number | Osko
+2 Open a savings account | Open an account | Open a new account | New account
+2 Set up a budget | Budgeting | Budget | Spending tracker | Track spending | Spending categories
+2 Savings goals | Set a savings goal | Saving goal | Goals
+2 Round-ups | Round ups | Round up spare change | Roundups
+2 Scheduled payments | Recurring payments | Direct debits | Standing orders | Set up direct debit | Future payments
+2 Change your PIN | Change PIN | Reset PIN | Set a PIN
+2 Apply for a loan | Apply for a credit card | Apply for a home loan | Loans | Credit card application
+2 Digital wallet | Add card to Apple Pay | Apple Pay | Google Pay | Samsung Pay | Add to wallet
+2 Get notifications | Alerts | Push notifications | Low balance alerts | Payment alerts
+2 Chat with the bank | Live chat | Chat | Message the bank | Contact the bank | Help
+2 Find an ATM | ATM locator | Find a branch | Branch locator
+2 Deposit a cheque | Deposit cheques | Cheque deposit | Photograph a cheque
+2 Cardless cash | Get cash without a card | Cash withdrawal code
+2 Report a scam | Report fraud | Dispute a transaction | Dispute a charge | Chargeback
+2 Check your credit score | Credit score
+2 Pay a friend back | Split a bill | Split payments | Request money | Request a payment
+2 Change spending limits | Daily limit | Set a limit | Card limits | Gambling block | Block gambling
+2 Save receipts | Attach receipts | Receipts
+2 Activate a card | Activate a new card | Card activation
+2 Exchange currency | Travel money | Foreign currency | Travel card | Tell the bank you're travelling
+2 Buy shares | Trade shares | Invest | Investing | Share trading
+2 Update your details | Change address | Update address | Change phone number | Personal details
+2 Two-factor authentication | 2FA | Security code | Face ID | Fingerprint login | Log in | Login
+2 Pay with your phone | Tap to pay | Tap and pay | Contactless
+2 Check interest | Interest earned | Interest rate
+2 Virtual card | Digital card | Card number
+3 Consumer Data Right | Open Banking | CDR :: Australia's Consumer Data Right lets you tell your bank to share your data with another provider; banking was its first sector, in 2020.
+3 Confirmation of Payee | Name check | Payee check
+6 PayTo | Pay To :: PayTo, launched in Australia in 2022, lets you approve a business's regular payment agreements straight from your banking app.
+x Money | Bank | App | Phone | Online :: Name a task you can do on it.

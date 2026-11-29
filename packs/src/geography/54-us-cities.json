@@ -1,0 +1,987 @@
+{
+ "id": "geography-us-cities",
+ "text": "Name a city in the United States.",
+ "category": "geography",
+ "flavor": "Skyscrapers, freeways, neon in the fog. Far below, the sunken towns keep their own lights on.",
+ "rules": "Any city in the fifty US states or Washington DC, by its usual name or a well-known nickname.",
+ "answers": [
+  {
+   "answer": "New York",
+   "aliases": [
+    "New York City",
+    "NYC",
+    "NY",
+    "The Big Apple",
+    "Manhattan",
+    "New Yawk"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Los Angeles",
+   "aliases": [
+    "LA",
+    "Los Angelas",
+    "Los Angles"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Chicago",
+   "aliases": [
+    "Chi-town",
+    "The Windy City",
+    "Chicargo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Las Vegas",
+   "aliases": [
+    "Vegas",
+    "Las Vagas",
+    "Sin City"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "San Francisco",
+   "aliases": [
+    "SF",
+    "Frisco",
+    "San Fran"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Miami",
+   "tier": 1
+  },
+  {
+   "answer": "Washington DC",
+   "aliases": [
+    "Washington",
+    "DC"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Boston",
+   "tier": 1
+  },
+  {
+   "answer": "Seattle",
+   "tier": 1
+  },
+  {
+   "answer": "Houston",
+   "tier": 1
+  },
+  {
+   "answer": "Dallas",
+   "tier": 2
+  },
+  {
+   "answer": "Philadelphia",
+   "aliases": [
+    "Philly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "New Orleans",
+   "aliases": [
+    "NOLA",
+    "Nawlins",
+    "The Big Easy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Atlanta",
+   "aliases": [
+    "ATL"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Detroit",
+   "aliases": [
+    "Motor City",
+    "Motown"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "San Diego",
+   "tier": 2
+  },
+  {
+   "answer": "Phoenix",
+   "tier": 2
+  },
+  {
+   "answer": "Denver",
+   "tier": 2
+  },
+  {
+   "answer": "Nashville",
+   "tier": 2
+  },
+  {
+   "answer": "Orlando",
+   "tier": 2
+  },
+  {
+   "answer": "Honolulu",
+   "tier": 2
+  },
+  {
+   "answer": "Austin",
+   "tier": 2
+  },
+  {
+   "answer": "San Antonio",
+   "tier": 2
+  },
+  {
+   "answer": "Portland",
+   "tier": 2
+  },
+  {
+   "answer": "Minneapolis",
+   "tier": 2
+  },
+  {
+   "answer": "Baltimore",
+   "tier": 2
+  },
+  {
+   "answer": "Memphis",
+   "tier": 2
+  },
+  {
+   "answer": "Cleveland",
+   "tier": 2
+  },
+  {
+   "answer": "Pittsburgh",
+   "aliases": [
+    "Pittsburg"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "St. Louis",
+   "tier": 2
+  },
+  {
+   "answer": "Salt Lake City",
+   "aliases": [
+    "Salt Lake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Anchorage",
+   "tier": 2
+  },
+  {
+   "answer": "Kansas City",
+   "tier": 2
+  },
+  {
+   "answer": "Cincinnati",
+   "aliases": [
+    "Cincinatti"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Milwaukee",
+   "aliases": [
+    "Milwaukie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Indianapolis",
+   "aliases": [
+    "Indy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Charlotte",
+   "tier": 2
+  },
+  {
+   "answer": "Sacramento",
+   "tier": 2
+  },
+  {
+   "answer": "Buffalo",
+   "tier": 2
+  },
+  {
+   "answer": "Albuquerque",
+   "aliases": [
+    "Albuquerque NM",
+    "Albequerque",
+    "Alburquerque"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tucson",
+   "tier": 3
+  },
+  {
+   "answer": "El Paso",
+   "tier": 3
+  },
+  {
+   "answer": "Fort Worth",
+   "tier": 3
+  },
+  {
+   "answer": "Oklahoma City",
+   "aliases": [
+    "OKC"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tulsa",
+   "tier": 3
+  },
+  {
+   "answer": "Omaha",
+   "tier": 3
+  },
+  {
+   "answer": "Columbus",
+   "tier": 3
+  },
+  {
+   "answer": "Jacksonville",
+   "tier": 3
+  },
+  {
+   "answer": "Tampa",
+   "tier": 3
+  },
+  {
+   "answer": "St. Petersburg",
+   "aliases": [
+    "St Petersburg Florida"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fort Lauderdale",
+   "tier": 3
+  },
+  {
+   "answer": "Key West",
+   "tier": 3
+  },
+  {
+   "answer": "Savannah",
+   "tier": 3
+  },
+  {
+   "answer": "Charleston",
+   "tier": 3
+  },
+  {
+   "answer": "Raleigh",
+   "tier": 3
+  },
+  {
+   "answer": "Richmond",
+   "tier": 3
+  },
+  {
+   "answer": "Louisville",
+   "tier": 3
+  },
+  {
+   "answer": "Lexington",
+   "tier": 3
+  },
+  {
+   "answer": "Birmingham",
+   "tier": 3
+  },
+  {
+   "answer": "Montgomery",
+   "tier": 3
+  },
+  {
+   "answer": "Mobile",
+   "tier": 3
+  },
+  {
+   "answer": "Jackson",
+   "tier": 3
+  },
+  {
+   "answer": "Little Rock",
+   "tier": 3
+  },
+  {
+   "answer": "Baton Rouge",
+   "tier": 3
+  },
+  {
+   "answer": "Des Moines",
+   "tier": 3
+  },
+  {
+   "answer": "Topeka",
+   "tier": 3
+  },
+  {
+   "answer": "Wichita",
+   "tier": 3
+  },
+  {
+   "answer": "Lincoln",
+   "tier": 3
+  },
+  {
+   "answer": "Boise",
+   "tier": 3
+  },
+  {
+   "answer": "Spokane",
+   "tier": 3
+  },
+  {
+   "answer": "Tacoma",
+   "tier": 3
+  },
+  {
+   "answer": "Reno",
+   "tier": 3
+  },
+  {
+   "answer": "Henderson",
+   "tier": 3
+  },
+  {
+   "answer": "Oakland",
+   "tier": 3
+  },
+  {
+   "answer": "San Jose",
+   "tier": 3
+  },
+  {
+   "answer": "Fresno",
+   "tier": 3
+  },
+  {
+   "answer": "Long Beach",
+   "tier": 3
+  },
+  {
+   "answer": "Anaheim",
+   "tier": 3
+  },
+  {
+   "answer": "Santa Barbara",
+   "tier": 3
+  },
+  {
+   "answer": "Santa Monica",
+   "tier": 3
+  },
+  {
+   "answer": "Pasadena",
+   "tier": 3
+  },
+  {
+   "answer": "Palm Springs",
+   "tier": 3
+  },
+  {
+   "answer": "Berkeley",
+   "tier": 3
+  },
+  {
+   "answer": "Hollywood",
+   "tier": 3
+  },
+  {
+   "answer": "Beverly Hills",
+   "tier": 3
+  },
+  {
+   "answer": "Malibu",
+   "tier": 3
+  },
+  {
+   "answer": "Santa Fe",
+   "tier": 3
+  },
+  {
+   "answer": "Scottsdale",
+   "tier": 3
+  },
+  {
+   "answer": "Mesa",
+   "tier": 3
+  },
+  {
+   "answer": "Flagstaff",
+   "tier": 3
+  },
+  {
+   "answer": "Colorado Springs",
+   "tier": 3
+  },
+  {
+   "answer": "Aspen",
+   "tier": 3
+  },
+  {
+   "answer": "Boulder",
+   "tier": 3
+  },
+  {
+   "answer": "Cheyenne",
+   "tier": 3
+  },
+  {
+   "answer": "Billings",
+   "tier": 3
+  },
+  {
+   "answer": "Fargo",
+   "tier": 3
+  },
+  {
+   "answer": "Sioux Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Madison",
+   "tier": 3
+  },
+  {
+   "answer": "Green Bay",
+   "tier": 3
+  },
+  {
+   "answer": "St. Paul",
+   "tier": 3
+  },
+  {
+   "answer": "Duluth",
+   "tier": 3
+  },
+  {
+   "answer": "Chattanooga",
+   "tier": 3
+  },
+  {
+   "answer": "Knoxville",
+   "tier": 3
+  },
+  {
+   "answer": "Atlantic City",
+   "tier": 3
+  },
+  {
+   "answer": "Newark",
+   "tier": 3
+  },
+  {
+   "answer": "Jersey City",
+   "tier": 3
+  },
+  {
+   "answer": "Hoboken",
+   "tier": 3
+  },
+  {
+   "answer": "Princeton",
+   "tier": 3
+  },
+  {
+   "answer": "Providence",
+   "tier": 3
+  },
+  {
+   "answer": "Hartford",
+   "tier": 3
+  },
+  {
+   "answer": "New Haven",
+   "tier": 3
+  },
+  {
+   "answer": "Albany",
+   "tier": 3
+  },
+  {
+   "answer": "Rochester",
+   "tier": 3
+  },
+  {
+   "answer": "Syracuse",
+   "tier": 3
+  },
+  {
+   "answer": "Burlington",
+   "tier": 3
+  },
+  {
+   "answer": "Portland Maine",
+   "tier": 3
+  },
+  {
+   "answer": "Cambridge",
+   "tier": 3
+  },
+  {
+   "answer": "Salem",
+   "tier": 3
+  },
+  {
+   "answer": "Plymouth",
+   "tier": 3
+  },
+  {
+   "answer": "Annapolis",
+   "tier": 3
+  },
+  {
+   "answer": "Dover",
+   "tier": 3
+  },
+  {
+   "answer": "Wilmington",
+   "tier": 3
+  },
+  {
+   "answer": "Norfolk",
+   "tier": 3
+  },
+  {
+   "answer": "Virginia Beach",
+   "tier": 3
+  },
+  {
+   "answer": "Miami Beach",
+   "tier": 3
+  },
+  {
+   "answer": "Tallahassee",
+   "tier": 3
+  },
+  {
+   "answer": "Hilo",
+   "tier": 3
+  },
+  {
+   "answer": "Juneau",
+   "tier": 3
+  },
+  {
+   "answer": "Fairbanks",
+   "tier": 3
+  },
+  {
+   "answer": "Ann Arbor",
+   "tier": 3
+  },
+  {
+   "answer": "Flint",
+   "tier": 3
+  },
+  {
+   "answer": "Grand Rapids",
+   "tier": 3
+  },
+  {
+   "answer": "Akron",
+   "tier": 3
+  },
+  {
+   "answer": "Toledo",
+   "tier": 3
+  },
+  {
+   "answer": "Dayton",
+   "tier": 3
+  },
+  {
+   "answer": "Springfield",
+   "tier": 3
+  },
+  {
+   "answer": "Peoria",
+   "tier": 3
+  },
+  {
+   "answer": "Dearborn",
+   "tier": 3
+  },
+  {
+   "answer": "Harrisburg",
+   "tier": 3
+  },
+  {
+   "answer": "Scranton",
+   "tier": 3
+  },
+  {
+   "answer": "Gettysburg",
+   "tier": 3
+  },
+  {
+   "answer": "Roswell",
+   "tier": 3
+  },
+  {
+   "answer": "Tombstone",
+   "tier": 3
+  },
+  {
+   "answer": "Dodge City",
+   "tier": 3
+  },
+  {
+   "answer": "Deadwood",
+   "tier": 3
+  },
+  {
+   "answer": "Laredo",
+   "tier": 4
+  },
+  {
+   "answer": "Corpus Christi",
+   "tier": 4
+  },
+  {
+   "answer": "Amarillo",
+   "tier": 4
+  },
+  {
+   "answer": "Lubbock",
+   "tier": 4
+  },
+  {
+   "answer": "Galveston",
+   "tier": 4
+  },
+  {
+   "answer": "Waco",
+   "tier": 4
+  },
+  {
+   "answer": "Plano",
+   "tier": 4
+  },
+  {
+   "answer": "Bakersfield",
+   "tier": 4
+  },
+  {
+   "answer": "Stockton",
+   "tier": 4
+  },
+  {
+   "answer": "Riverside",
+   "tier": 4
+  },
+  {
+   "answer": "Modesto",
+   "tier": 4
+  },
+  {
+   "answer": "Chula Vista",
+   "tier": 4
+  },
+  {
+   "answer": "Eugene",
+   "tier": 4
+  },
+  {
+   "answer": "Olympia",
+   "tier": 4
+  },
+  {
+   "answer": "Bellingham",
+   "tier": 4
+  },
+  {
+   "answer": "Missoula",
+   "tier": 4
+  },
+  {
+   "answer": "Bozeman",
+   "tier": 4
+  },
+  {
+   "answer": "Helena",
+   "tier": 4
+  },
+  {
+   "answer": "Bismarck",
+   "tier": 4
+  },
+  {
+   "answer": "Rapid City",
+   "tier": 4
+  },
+  {
+   "answer": "Pierre",
+   "tier": 4
+  },
+  {
+   "answer": "Carson City",
+   "tier": 4
+  },
+  {
+   "answer": "Provo",
+   "tier": 4
+  },
+  {
+   "answer": "Ogden",
+   "tier": 4
+  },
+  {
+   "answer": "Santa Rosa",
+   "tier": 4
+  },
+  {
+   "answer": "Las Cruces",
+   "tier": 4
+  },
+  {
+   "answer": "Pensacola",
+   "tier": 4
+  },
+  {
+   "answer": "Gainesville",
+   "tier": 4
+  },
+  {
+   "answer": "Daytona Beach",
+   "tier": 4
+  },
+  {
+   "answer": "Naples",
+   "tier": 4
+  },
+  {
+   "answer": "Sarasota",
+   "tier": 4
+  },
+  {
+   "answer": "Asheville",
+   "tier": 4
+  },
+  {
+   "answer": "Durham",
+   "tier": 4
+  },
+  {
+   "answer": "Greensboro",
+   "tier": 4
+  },
+  {
+   "answer": "Winston-Salem",
+   "tier": 4
+  },
+  {
+   "answer": "Augusta",
+   "tier": 4
+  },
+  {
+   "answer": "Macon",
+   "tier": 4
+  },
+  {
+   "answer": "Huntsville",
+   "tier": 4
+  },
+  {
+   "answer": "Tuscaloosa",
+   "tier": 4
+  },
+  {
+   "answer": "Biloxi",
+   "tier": 4
+  },
+  {
+   "answer": "Shreveport",
+   "tier": 4
+  },
+  {
+   "answer": "Lafayette",
+   "tier": 4
+  },
+  {
+   "answer": "Evansville",
+   "tier": 4
+  },
+  {
+   "answer": "Fort Wayne",
+   "tier": 4
+  },
+  {
+   "answer": "South Bend",
+   "tier": 4
+  },
+  {
+   "answer": "Cedar Rapids",
+   "tier": 4
+  },
+  {
+   "answer": "Davenport",
+   "tier": 4
+  },
+  {
+   "answer": "Kalamazoo",
+   "tier": 4
+  },
+  {
+   "answer": "Lansing",
+   "tier": 4
+  },
+  {
+   "answer": "Erie",
+   "tier": 4
+  },
+  {
+   "answer": "Allentown",
+   "tier": 4
+  },
+  {
+   "answer": "Yonkers",
+   "tier": 4
+  },
+  {
+   "answer": "Ithaca",
+   "tier": 4
+  },
+  {
+   "answer": "Worcester",
+   "tier": 4
+  },
+  {
+   "answer": "Lowell",
+   "tier": 4
+  },
+  {
+   "answer": "Concord",
+   "tier": 4
+  },
+  {
+   "answer": "Manchester",
+   "tier": 4
+  },
+  {
+   "answer": "Montpelier",
+   "tier": 4
+  },
+  {
+   "answer": "Bangor",
+   "tier": 4
+  },
+  {
+   "answer": "Nantucket",
+   "tier": 4
+  },
+  {
+   "answer": "Bridgeport",
+   "tier": 4
+  },
+  {
+   "answer": "Stamford",
+   "tier": 4
+  },
+  {
+   "answer": "Trenton",
+   "tier": 4
+  },
+  {
+   "answer": "Camden",
+   "tier": 4
+  },
+  {
+   "answer": "Frankfort",
+   "tier": 4
+  },
+  {
+   "answer": "Charleston West Virginia",
+   "tier": 4
+  },
+  {
+   "answer": "Wheeling",
+   "tier": 4
+  },
+  {
+   "answer": "Huntington",
+   "tier": 4
+  },
+  {
+   "answer": "Truth or Consequences",
+   "tier": 6,
+   "lore": "A spa town in New Mexico that renamed itself in 1950 after a radio quiz show, to win a broadcast from the town."
+  },
+  {
+   "answer": "Kodiak",
+   "tier": 6,
+   "lore": "A fishing city on Alaska's Kodiak Island, home to one of the busiest fishing ports in the United States and to the huge Kodiak brown bear."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "City",
+   "aliases": [
+    "Town",
+    "America",
+    "USA",
+    "United States",
+    "Texas",
+    "California",
+    "Florida",
+    "Ohio",
+    "Alaska",
+    "Hawaii"
+   ],
+   "reason": "That is a state or a country. Which city?"
+  },
+  {
+   "answer": "Toronto",
+   "aliases": [
+    "Vancouver",
+    "Montreal",
+    "Ottawa",
+    "Calgary",
+    "Mexico City",
+    "Havana"
+   ],
+   "reason": "A city, but not in the United States."
+  },
+  {
+   "answer": "Gotham",
+   "aliases": [
+    "Gotham City",
+    "Metropolis",
+    "Hill Valley",
+    "Hawkins",
+    "Twin Peaks",
+    "Bikini Bottom"
+   ],
+   "reason": "A city from fiction. The deep wants one on the real map."
+  }
+ ],
+ "section": "World"
+}

@@ -1,0 +1,566 @@
+{
+ "id": "chemistry-planets",
+ "text": "Name a planet.",
+ "category": "science",
+ "flavor": "Eight worlds circle one small fire. The dark between them is not as empty as you were told.",
+ "rules": "Any planet or dwarf planet of our solar system, or a named planet of another star. Planets from fiction, moons and stars don't count.",
+ "answers": [
+  {
+   "answer": "Earth",
+   "aliases": [
+    "Terra",
+    "Tellus",
+    "Gaia",
+    "World",
+    "Blue Planet",
+    "Home",
+    "Planet Earth",
+    "Erth"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mars",
+   "aliases": [
+    "Red Planet",
+    "Marz"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Jupiter",
+   "aliases": [
+    "Jove",
+    "Jupitor",
+    "Juipter",
+    "Jupter"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Saturn",
+   "aliases": [
+    "Saturnus",
+    "Satern",
+    "Saturne",
+    "Ringed Planet"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Venus",
+   "aliases": [
+    "Morning Star",
+    "Evening Star",
+    "Venis",
+    "Venice"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mercury",
+   "aliases": [
+    "Mercurius",
+    "Mercery",
+    "Murcury"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Neptune",
+   "aliases": [
+    "Neptun",
+    "Neptunus",
+    "Neptoon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Uranus",
+   "aliases": [
+    "Ouranos",
+    "Urectum",
+    "Uranis",
+    "Georgium Sidus",
+    "Herschel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pluto",
+   "aliases": [
+    "Plouton"
+   ],
+   "tier": 2,
+   "openSecret": true
+  },
+  {
+   "answer": "Ceres",
+   "tier": 3
+  },
+  {
+   "answer": "Eris",
+   "aliases": [
+    "Xena"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Makemake",
+   "aliases": [
+    "Maki Maki"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Haumea",
+   "tier": 4
+  },
+  {
+   "answer": "Planet Nine",
+   "aliases": [
+    "Planet X",
+    "Ninth Planet",
+    "Nibiru"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sedna",
+   "tier": 5
+  },
+  {
+   "answer": "Quaoar",
+   "tier": 5
+  },
+  {
+   "answer": "Gonggong",
+   "tier": 5
+  },
+  {
+   "answer": "Orcus",
+   "tier": 5
+  },
+  {
+   "answer": "Salacia",
+   "tier": 5
+  },
+  {
+   "answer": "Varuna",
+   "tier": 5
+  },
+  {
+   "answer": "Ixion",
+   "tier": 5
+  },
+  {
+   "answer": "Vesta",
+   "tier": 5
+  },
+  {
+   "answer": "Pallas",
+   "tier": 5
+  },
+  {
+   "answer": "Hygiea",
+   "tier": 5
+  },
+  {
+   "answer": "Chiron",
+   "tier": 5
+  },
+  {
+   "answer": "Vulcan",
+   "tier": 5,
+   "lore": "A planet once thought to orbit inside Mercury, to explain a wobble in its path. Einstein's relativity explained the wobble instead."
+  },
+  {
+   "answer": "Theia",
+   "tier": 5
+  },
+  {
+   "answer": "Phaeton",
+   "aliases": [
+    "Phaethon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tyche",
+   "tier": 5
+  },
+  {
+   "answer": "Proxima Centauri b",
+   "aliases": [
+    "Proxima b",
+    "Proxima Centauri B planet"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "51 Pegasi b",
+   "aliases": [
+    "Dimidium",
+    "Bellerophon",
+    "51 Peg b"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kepler-452b",
+   "aliases": [
+    "Earth 2.0"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kepler-22b",
+   "tier": 5
+  },
+  {
+   "answer": "Kepler-186f",
+   "tier": 5
+  },
+  {
+   "answer": "Kepler-16b",
+   "tier": 5
+  },
+  {
+   "answer": "TRAPPIST-1e",
+   "tier": 5
+  },
+  {
+   "answer": "TRAPPIST-1d",
+   "tier": 5
+  },
+  {
+   "answer": "TRAPPIST-1f",
+   "tier": 5
+  },
+  {
+   "answer": "TRAPPIST-1b",
+   "tier": 5
+  },
+  {
+   "answer": "TRAPPIST-1c",
+   "tier": 5
+  },
+  {
+   "answer": "TRAPPIST-1g",
+   "tier": 5
+  },
+  {
+   "answer": "TRAPPIST-1h",
+   "tier": 5
+  },
+  {
+   "answer": "Gliese 581c",
+   "aliases": [
+    "Gliese 581g",
+    "Gliese 581d",
+    "Zarmina"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "HD 209458 b",
+   "aliases": [
+    "Osiris"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "HD 189733 b",
+   "tier": 5
+  },
+  {
+   "answer": "55 Cancri e",
+   "aliases": [
+    "Janssen"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "WASP-12b",
+   "tier": 5
+  },
+  {
+   "answer": "WASP-39b",
+   "aliases": [
+    "Bocaprins"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "K2-18b",
+   "tier": 5
+  },
+  {
+   "answer": "TOI-700 d",
+   "tier": 5
+  },
+  {
+   "answer": "LHS 1140 b",
+   "tier": 5
+  },
+  {
+   "answer": "Tau Ceti e",
+   "aliases": [
+    "Tau Ceti f"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fomalhaut b",
+   "aliases": [
+    "Dagon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Beta Pictoris b",
+   "tier": 5
+  },
+  {
+   "answer": "Poltergeist",
+   "aliases": [
+    "PSR B1257+12 c",
+    "Phobetor",
+    "Draugr"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Methuselah",
+   "aliases": [
+    "PSR B1620-26 b"
+   ],
+   "tier": 5,
+   "lore": "About 12.7 billion years old, nearly three times the age of Earth. It circles a pulsar and a white dwarf."
+  },
+  {
+   "answer": "Arion",
+   "tier": 5
+  },
+  {
+   "answer": "Smertrios",
+   "tier": 5
+  },
+  {
+   "answer": "Galileo",
+   "tier": 5
+  },
+  {
+   "answer": "Brahe",
+   "tier": 5
+  },
+  {
+   "answer": "Lipperhey",
+   "tier": 5
+  },
+  {
+   "answer": "Harriot",
+   "tier": 5
+  },
+  {
+   "answer": "Spe",
+   "tier": 5
+  },
+  {
+   "answer": "Arber",
+   "tier": 5
+  },
+  {
+   "answer": "Hypatia",
+   "tier": 5
+  },
+  {
+   "answer": "Quijote",
+   "tier": 5
+  },
+  {
+   "answer": "Dulcinea",
+   "tier": 5
+  },
+  {
+   "answer": "Rocinante",
+   "tier": 5
+  },
+  {
+   "answer": "Sancho",
+   "tier": 5
+  },
+  {
+   "answer": "Saffar",
+   "tier": 5
+  },
+  {
+   "answer": "Samh",
+   "tier": 5
+  },
+  {
+   "answer": "Majriti",
+   "tier": 5
+  },
+  {
+   "answer": "Taphao Thong",
+   "tier": 5
+  },
+  {
+   "answer": "Taphao Kaew",
+   "tier": 5
+  },
+  {
+   "answer": "Aegir",
+   "tier": 5
+  },
+  {
+   "answer": "Amateru",
+   "tier": 5
+  },
+  {
+   "answer": "Fortitudo",
+   "tier": 5
+  },
+  {
+   "answer": "Thestias",
+   "tier": 5
+  },
+  {
+   "answer": "Tadmor",
+   "tier": 5
+  },
+  {
+   "answer": "Meztli",
+   "tier": 5
+  },
+  {
+   "answer": "Ross 128 b",
+   "tier": 5
+  },
+  {
+   "answer": "Barnard's Star b",
+   "aliases": [
+    "Barnard b"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Epsilon Eridani b",
+   "tier": 5
+  },
+  {
+   "answer": "Varda",
+   "aliases": [
+    "2003 AZ84",
+    "2002 MS4",
+    "Gǃkúnǁʼhòmdímà",
+    "2007 OR10"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Farfarout",
+   "aliases": [
+    "2018 AG37",
+    "Farout",
+    "2018 VG18"
+   ],
+   "tier": 6,
+   "lore": "The most distant known body in the solar system when found, about 132 times as far from the Sun as Earth is."
+  },
+  {
+   "answer": "The Goblin",
+   "aliases": [
+    "2015 TG387",
+    "Leleakuhonua"
+   ],
+   "tier": 6,
+   "lore": "A small icy world found near Halloween 2015. Its orbit takes about 40,000 years and hints at something large and unseen beyond."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Planet",
+   "aliases": [
+    "Planets",
+    "Dwarf planet",
+    "Exoplanet",
+    "Gas giant"
+   ],
+   "reason": "Which one? The deep wants a name."
+  },
+  {
+   "answer": "Sun",
+   "aliases": [
+    "Sol",
+    "Sirius",
+    "North Star",
+    "Polaris",
+    "Alpha Centauri",
+    "Star"
+   ],
+   "reason": "A star, not a planet."
+  },
+  {
+   "answer": "Moon",
+   "aliases": [
+    "Luna",
+    "Titan",
+    "Europa",
+    "Ganymede",
+    "Io",
+    "Callisto",
+    "Triton",
+    "Enceladus",
+    "Phobos",
+    "Deimos",
+    "Charon"
+   ],
+   "reason": "A moon, not a planet."
+  },
+  {
+   "answer": "Krypton",
+   "aliases": [
+    "Tatooine",
+    "Arrakis",
+    "Dune",
+    "Pandora",
+    "Gallifrey",
+    "Alderaan",
+    "Hoth",
+    "Endor",
+    "Naboo",
+    "Cybertron",
+    "Namek",
+    "Coruscant",
+    "Mustafar"
+   ],
+   "reason": "A world of fiction. The deep wants a real one."
+  },
+  {
+   "answer": "Milky Way",
+   "aliases": [
+    "Andromeda",
+    "Galaxy",
+    "Halley's Comet",
+    "Comet",
+    "Asteroid",
+    "Asteroid belt",
+    "Black hole"
+   ],
+   "reason": "Not a planet."
+  }
+ ],
+ "decoys": [
+  "Goofy",
+  "Mickey",
+  "Minerva",
+  "Apollo",
+  "Zeus",
+  "Jupiter's",
+  "Mar",
+  "Sat"
+ ],
+ "section": "Starters"
+}

@@ -1,0 +1,1080 @@
+{
+ "id": "languages-school-subjects",
+ "text": "Name a subject taught at school.",
+ "category": "misc",
+ "flavor": "Every lesson you forgot is still down here, filed, waiting for a test nobody told you about.",
+ "rules": "Any subject or class taught at primary or high school in Australia or elsewhere, including senior electives and languages. Short names are fine.",
+ "answers": [
+  {
+   "answer": "Maths",
+   "aliases": [
+    "Mathematics",
+    "Math",
+    "Mathmatics",
+    "Arithmetic",
+    "Numeracy",
+    "Sums",
+    "General maths",
+    "Maths methods",
+    "Specialist maths",
+    "Mathematical methods",
+    "Further maths",
+    "Extension maths",
+    "Maths advanced",
+    "Maffs"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "English",
+   "aliases": [
+    "Literacy",
+    "English language",
+    "Reading",
+    "Writing",
+    "Spelling",
+    "Grammar",
+    "English literature",
+    "Literature",
+    "Lit",
+    "Handwriting",
+    "Phonics",
+    "Creative writing",
+    "EAL",
+    "ESL",
+    "Essential English",
+    "Comprehension",
+    "Language arts"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Science",
+   "aliases": [
+    "Sciences",
+    "General science",
+    "Sience",
+    "Scince",
+    "Integrated science",
+    "Combined science"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Art",
+   "aliases": [
+    "Visual arts",
+    "Visual art",
+    "Arts",
+    "Fine art",
+    "Painting",
+    "Drawing",
+    "Art and craft",
+    "Craft",
+    "Ceramics",
+    "Pottery",
+    "Photography",
+    "Studio arts",
+    "Visual communication",
+    "Vis com",
+    "Graphic design",
+    "Graphics",
+    "Art and design"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "PE",
+   "aliases": [
+    "Physical education",
+    "Phys ed",
+    "Sport",
+    "Sports",
+    "PDHPE",
+    "HPE",
+    "Health and physical education",
+    "Gym",
+    "Gym class",
+    "Physical ed",
+    "Games",
+    "Swimming",
+    "Outdoor ed",
+    "Outdoor education",
+    "Sport and recreation",
+    "Fitness",
+    "PDH"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "History",
+   "aliases": [
+    "Modern history",
+    "Ancient history",
+    "Australian history",
+    "Histroy",
+    "Hist",
+    "Humanities",
+    "HASS",
+    "HSIE",
+    "SOSE",
+    "Social studies",
+    "Society and culture",
+    "Studies of society and environment",
+    "Extension history"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Music",
+   "aliases": [
+    "Musik",
+    "Choir",
+    "Band",
+    "Singing",
+    "Music theory",
+    "Instrumental music",
+    "Orchestra",
+    "Music extension"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Geography",
+   "aliases": [
+    "Geo",
+    "Geog",
+    "Geografy",
+    "Geograpy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Drama",
+   "aliases": [
+    "Theatre",
+    "Theatre studies",
+    "Performing arts",
+    "Acting",
+    "Theater",
+    "Drama studies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chemistry",
+   "aliases": [
+    "Chem",
+    "Chemisty",
+    "Chemestry"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Biology",
+   "aliases": [
+    "Bio",
+    "Biol",
+    "Human biology",
+    "Human bio",
+    "Biolagy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Physics",
+   "aliases": [
+    "Phys",
+    "Fysics",
+    "Phisics"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "French",
+   "aliases": [
+    "Français"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Japanese",
+   "aliases": [
+    "Nihongo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Languages",
+   "aliases": [
+    "LOTE",
+    "Language",
+    "Foreign languages",
+    "Modern languages",
+    "Languages other than English"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Technology",
+   "aliases": [
+    "Design and technology",
+    "D&T",
+    "DT",
+    "Design tech",
+    "Tech",
+    "Technologies",
+    "Design",
+    "Technical studies",
+    "Industrial technology",
+    "Industrial arts",
+    "Materials technology",
+    "Product design",
+    "Systems engineering",
+    "Engineering",
+    "Engineering studies",
+    "STEM",
+    "Mechatronics",
+    "Robotics"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Woodwork",
+   "aliases": [
+    "Woodworking",
+    "Wood tech",
+    "Timber",
+    "Timber technology",
+    "Carpentry",
+    "Metalwork",
+    "Metal tech",
+    "Shop",
+    "Shop class",
+    "Manual arts",
+    "Tech drawing",
+    "Technical drawing",
+    "Automotive",
+    "Construction"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Home economics",
+   "aliases": [
+    "Home ec",
+    "Food technology",
+    "Food tech",
+    "Cooking",
+    "Cookery",
+    "Hospitality",
+    "Food studies",
+    "Domestic science",
+    "Home science",
+    "Food and nutrition",
+    "Textiles",
+    "Sewing",
+    "Needlework",
+    "Textiles and design",
+    "Fashion"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Computing",
+   "aliases": [
+    "IT",
+    "ICT",
+    "Computer science",
+    "Information technology",
+    "Digital technologies",
+    "Computers",
+    "Coding",
+    "Programming",
+    "Digitech",
+    "Software design",
+    "Information processes and technology",
+    "IPT",
+    "Informatics",
+    "Computer studies",
+    "Typing",
+    "Software development",
+    "Data science"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Religion",
+   "aliases": [
+    "RE",
+    "Religious education",
+    "Religious studies",
+    "Religion and society",
+    "Studies of religion",
+    "RS",
+    "Scripture",
+    "Divinity",
+    "Theology",
+    "Christian studies",
+    "Chapel",
+    "Bible studies",
+    "Catechism",
+    "Texts and traditions",
+    "Islamic studies",
+    "Jewish studies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Economics",
+   "aliases": [
+    "Eco",
+    "Econ",
+    "Economy",
+    "Ecos",
+    "Economics and business"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Business",
+   "aliases": [
+    "Business studies",
+    "Business management",
+    "Commerce",
+    "Bus man",
+    "Business and enterprise",
+    "Enterprise",
+    "Entrepreneurship",
+    "Marketing",
+    "Retail"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Legal studies",
+   "aliases": [
+    "Law",
+    "Legal",
+    "Civics",
+    "Civics and citizenship",
+    "Politics",
+    "Government",
+    "Australian politics",
+    "Global politics",
+    "Political studies",
+    "Citizenship",
+    "Legal Studs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Accounting",
+   "aliases": [
+    "Accountancy",
+    "Bookkeeping",
+    "Finance",
+    "Financial literacy",
+    "Money"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Psychology",
+   "aliases": [
+    "Psych",
+    "Sociology",
+    "Philosophy",
+    "Ethics",
+    "Philosophy and ethics",
+    "Critical thinking",
+    "Theory of knowledge",
+    "TOK",
+    "Anthropology"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Health",
+   "aliases": [
+    "Health education",
+    "Health and human development",
+    "HHD",
+    "Sex ed",
+    "Sex education",
+    "Personal development",
+    "PD",
+    "Wellbeing",
+    "Pastoral care",
+    "Life skills",
+    "Home group",
+    "Homeroom",
+    "Careers",
+    "Work studies",
+    "Child studies",
+    "Community and family studies",
+    "CAFS",
+    "Nutrition",
+    "First aid",
+    "Driver education",
+    "Driver's ed"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dance",
+   "aliases": [
+    "Dancing",
+    "Ballet",
+    "Media",
+    "Media studies",
+    "Film",
+    "Film studies",
+    "Film and television",
+    "Music theatre",
+    "Circus",
+    "Media arts"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Italian",
+   "aliases": [
+    "Italiano"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "German",
+   "aliases": [
+    "Deutsch"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chinese",
+   "aliases": [
+    "Mandarin",
+    "Mandarin Chinese",
+    "Cantonese"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Indonesian",
+   "aliases": [
+    "Bahasa Indonesia",
+    "Bahasa",
+    "Indo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spanish",
+   "aliases": [
+    "Español"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Latin",
+   "aliases": [
+    "Classics",
+    "Classical studies",
+    "Ancient Greek",
+    "Classical Greek",
+    "Greek",
+    "Classical civilisation"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Environmental science",
+   "aliases": [
+    "Earth science",
+    "Earth and environmental science",
+    "Geology",
+    "Marine science",
+    "Marine studies",
+    "Agriculture",
+    "Ag",
+    "Agricultural science",
+    "Ag science",
+    "Horticulture",
+    "Astronomy",
+    "Investigating science",
+    "Science extension",
+    "Earth and space science",
+    "Aquaculture",
+    "Animal studies"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Algebra",
+   "aliases": [
+    "Geometry",
+    "Calculus",
+    "Trigonometry",
+    "Trig",
+    "Statistics",
+    "Stats",
+    "Times tables",
+    "Fractions",
+    "Pre-calculus",
+    "Further mathematics"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Library",
+   "aliases": [
+    "Library lessons",
+    "Study period",
+    "Private study",
+    "Show and tell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Korean",
+   "tier": 4
+  },
+  {
+   "answer": "Arabic",
+   "tier": 4
+  },
+  {
+   "answer": "Hindi",
+   "tier": 4
+  },
+  {
+   "answer": "Vietnamese",
+   "tier": 4
+  },
+  {
+   "answer": "Modern Greek",
+   "tier": 4
+  },
+  {
+   "answer": "Hebrew",
+   "tier": 4
+  },
+  {
+   "answer": "Russian",
+   "tier": 4
+  },
+  {
+   "answer": "Portuguese",
+   "tier": 4
+  },
+  {
+   "answer": "Auslan",
+   "tier": 4
+  },
+  {
+   "answer": "Sign language",
+   "tier": 4
+  },
+  {
+   "answer": "Aboriginal languages",
+   "tier": 4
+  },
+  {
+   "answer": "Aboriginal studies",
+   "tier": 4
+  },
+  {
+   "answer": "Indigenous studies",
+   "tier": 4
+  },
+  {
+   "answer": "Māori",
+   "tier": 4
+  },
+  {
+   "answer": "Te reo Māori",
+   "tier": 4
+  },
+  {
+   "answer": "Te reo",
+   "tier": 4
+  },
+  {
+   "answer": "Welsh",
+   "tier": 4
+  },
+  {
+   "answer": "Irish",
+   "tier": 4
+  },
+  {
+   "answer": "Gaelic",
+   "tier": 4
+  },
+  {
+   "answer": "Afrikaans",
+   "tier": 4
+  },
+  {
+   "answer": "Punjabi",
+   "tier": 4
+  },
+  {
+   "answer": "Tamil",
+   "tier": 4
+  },
+  {
+   "answer": "Turkish",
+   "tier": 4
+  },
+  {
+   "answer": "Polish",
+   "tier": 4
+  },
+  {
+   "answer": "Dutch",
+   "tier": 4
+  },
+  {
+   "answer": "Swedish",
+   "tier": 4
+  },
+  {
+   "answer": "Thai",
+   "tier": 4
+  },
+  {
+   "answer": "Khmer",
+   "tier": 4
+  },
+  {
+   "answer": "Filipino",
+   "tier": 4
+  },
+  {
+   "answer": "Tagalog",
+   "tier": 4
+  },
+  {
+   "answer": "Sanskrit",
+   "tier": 4
+  },
+  {
+   "answer": "Esperanto",
+   "tier": 4
+  },
+  {
+   "answer": "Urdu",
+   "tier": 4
+  },
+  {
+   "answer": "Bengali",
+   "tier": 4
+  },
+  {
+   "answer": "Persian",
+   "tier": 4
+  },
+  {
+   "answer": "Croatian",
+   "tier": 4
+  },
+  {
+   "answer": "Serbian",
+   "tier": 4
+  },
+  {
+   "answer": "Macedonian",
+   "tier": 4
+  },
+  {
+   "answer": "Samoan",
+   "tier": 4
+  },
+  {
+   "answer": "Tongan",
+   "tier": 4
+  },
+  {
+   "answer": "Swahili",
+   "tier": 4
+  },
+  {
+   "answer": "Zulu",
+   "tier": 4
+  },
+  {
+   "answer": "Xhosa",
+   "tier": 4
+  },
+  {
+   "answer": "Malay",
+   "tier": 4
+  },
+  {
+   "answer": "Outdoor and environmental studies",
+   "tier": 4
+  },
+  {
+   "answer": "VET",
+   "tier": 4
+  },
+  {
+   "answer": "Vocational education",
+   "tier": 4
+  },
+  {
+   "answer": "Hairdressing",
+   "tier": 4
+  },
+  {
+   "answer": "Beauty",
+   "tier": 4
+  },
+  {
+   "answer": "Childcare",
+   "tier": 4
+  },
+  {
+   "answer": "Nursing",
+   "tier": 4
+  },
+  {
+   "answer": "Electrotechnology",
+   "tier": 4
+  },
+  {
+   "answer": "Plumbing",
+   "tier": 4
+  },
+  {
+   "answer": "Bricklaying",
+   "tier": 4
+  },
+  {
+   "answer": "Furniture making",
+   "tier": 4
+  },
+  {
+   "answer": "Jewellery",
+   "tier": 4
+  },
+  {
+   "answer": "Aviation",
+   "tier": 4
+  },
+  {
+   "answer": "Maritime studies",
+   "tier": 4
+  },
+  {
+   "answer": "Tourism",
+   "tier": 4
+  },
+  {
+   "answer": "Events",
+   "tier": 4
+  },
+  {
+   "answer": "Sport science",
+   "tier": 4
+  },
+  {
+   "answer": "Sports science",
+   "tier": 4
+  },
+  {
+   "answer": "Exercise science",
+   "tier": 4
+  },
+  {
+   "answer": "Sports coaching",
+   "tier": 4
+  },
+  {
+   "answer": "Journalism",
+   "tier": 4
+  },
+  {
+   "answer": "Debating",
+   "tier": 4
+  },
+  {
+   "answer": "Public speaking",
+   "tier": 4
+  },
+  {
+   "answer": "Speech",
+   "tier": 4
+  },
+  {
+   "answer": "Rhetoric",
+   "tier": 4
+  },
+  {
+   "answer": "Elocution",
+   "tier": 4
+  },
+  {
+   "answer": "Chess",
+   "tier": 4
+  },
+  {
+   "answer": "Mindfulness",
+   "tier": 4
+  },
+  {
+   "answer": "Meditation",
+   "tier": 4
+  },
+  {
+   "answer": "Yoga",
+   "tier": 4
+  },
+  {
+   "answer": "Gardening",
+   "tier": 4
+  },
+  {
+   "answer": "Bush skills",
+   "tier": 4
+  },
+  {
+   "answer": "Cadets",
+   "tier": 4
+  },
+  {
+   "answer": "Scouts",
+   "tier": 4
+  },
+  {
+   "answer": "Surfing",
+   "tier": 4
+  },
+  {
+   "answer": "Skiing",
+   "tier": 4
+  },
+  {
+   "answer": "Sailing",
+   "tier": 4
+  },
+  {
+   "answer": "Horse riding",
+   "tier": 4
+  },
+  {
+   "answer": "Equine studies",
+   "tier": 4
+  },
+  {
+   "answer": "Etiquette",
+   "tier": 4
+  },
+  {
+   "answer": "Deportment",
+   "tier": 4
+  },
+  {
+   "answer": "Penmanship",
+   "tier": 4
+  },
+  {
+   "answer": "Calligraphy",
+   "tier": 4
+  },
+  {
+   "answer": "Shorthand",
+   "tier": 4
+  },
+  {
+   "answer": "Logic",
+   "tier": 4
+  },
+  {
+   "answer": "Extension English",
+   "tier": 4
+  },
+  {
+   "answer": "English extension",
+   "tier": 4
+  },
+  {
+   "answer": "English as an additional language",
+   "tier": 4
+  },
+  {
+   "answer": "Research project",
+   "tier": 4
+  },
+  {
+   "answer": "Extended investigation",
+   "tier": 4
+  },
+  {
+   "answer": "Personal project",
+   "tier": 4
+  },
+  {
+   "answer": "General studies",
+   "tier": 4
+  },
+  {
+   "answer": "Modern studies",
+   "tier": 4
+  },
+  {
+   "answer": "Citizenship studies",
+   "tier": 4
+  },
+  {
+   "answer": "PSHE",
+   "tier": 4
+  },
+  {
+   "answer": "Tutor group",
+   "tier": 4
+  },
+  {
+   "answer": "Form",
+   "tier": 4
+  },
+  {
+   "answer": "Form class",
+   "tier": 4
+  },
+  {
+   "answer": "Guidance",
+   "tier": 4
+  },
+  {
+   "answer": "Peer support",
+   "tier": 4
+  },
+  {
+   "answer": "Religion and ethics",
+   "tier": 4
+  },
+  {
+   "answer": "World religions",
+   "tier": 4
+  },
+  {
+   "answer": "Comparative religion",
+   "tier": 4
+  },
+  {
+   "answer": "Bible",
+   "tier": 4
+  },
+  {
+   "answer": "Quran",
+   "tier": 4
+  },
+  {
+   "answer": "Torah",
+   "tier": 4
+  },
+  {
+   "answer": "Talmud",
+   "tier": 4
+  },
+  {
+   "answer": "Hebrew school",
+   "tier": 4
+  },
+  {
+   "answer": "Sunday school",
+   "tier": 4
+  },
+  {
+   "answer": "Sloyd",
+   "aliases": [
+    "Slöjd",
+    "Sloyd woodwork",
+    "Educational sloyd"
+   ],
+   "tier": 6,
+   "lore": "A Swedish system of handicraft lessons from the 1870s, still a school subject across the Nordic countries. Woodwork classes descend from it."
+  },
+  {
+   "answer": "Nature study",
+   "tier": 6,
+   "lore": "A fixture of Australian primary timetables for half a century: tadpoles in jars, pressed leaves and a weekly radio lesson."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Subject",
+   "aliases": [
+    "Subjects",
+    "School",
+    "Class",
+    "Lesson",
+    "Lessons",
+    "Education",
+    "Learning",
+    "Study"
+   ],
+   "reason": "Which subject? The deep wants a name."
+  },
+  {
+   "answer": "Teacher",
+   "aliases": [
+    "Principal",
+    "Student",
+    "Pencil",
+    "Book",
+    "Desk",
+    "Blackboard",
+    "Whiteboard",
+    "Uniform",
+    "Bell",
+    "Exam",
+    "Test",
+    "NAPLAN",
+    "HSC",
+    "VCE",
+    "ATAR",
+    "Report card"
+   ],
+   "reason": "Found at school, but not a subject."
+  },
+  {
+   "answer": "Recess",
+   "aliases": [
+    "Lunch",
+    "Lunchtime",
+    "Play time",
+    "Assembly",
+    "Detention",
+    "Home time",
+    "Nap time",
+    "Free period",
+    "Holidays"
+   ],
+   "reason": "Everyone's favourite, but not a subject."
+  },
+  {
+   "answer": "Defence Against the Dark Arts",
+   "aliases": [
+    "Potions",
+    "Transfiguration",
+    "Herbology",
+    "Divination",
+    "Charms"
+   ],
+   "reason": "Taught at one school in Scotland, where the teacher rarely lasts the year. Not on the surface curriculum."
+  }
+ ],
+ "decoys": [
+  "Mats",
+  "Arc",
+  "Pie",
+  "Musing",
+  "Dram",
+  "Histories"
+ ],
+ "section": "Word play"
+}

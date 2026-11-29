@@ -1,0 +1,50 @@
+id: law-emergency-services
+text: Name an emergency service.
+flavor: The distress flare went up in 1923. The deep is still waiting for someone to answer it.
+rules: Any emergency, rescue or disaster-response service, in Australia or elsewhere, government or volunteer.
+section: Starters
+---
+1 Police | Police force | Cops | Coppers | State police
+1 Ambulance | Paramedics | Ambos | Ambulance service
+1 Fire brigade | Firefighters | Fire service | Fire department | Firies | Fire and Rescue
+1 SES | State Emergency Service | Emergency Services
+1 Surf lifesavers | Lifesavers | Lifeguards | Surf Life Saving | Surf rescue | Lifesaving club
+1 000 | Triple zero | Emergency number
+2 911 | 999 | 112
+2 Australian Federal Police | AFP | Federal police
+2 Royal Flying Doctor Service | Flying Doctor | Flying doctors | RFDS :: John Flynn founded the Flying Doctor service; its first flight left Cloncurry, Queensland, in 1928.
+2 Rural Fire Service | RFS | CFA | Country Fire Authority | Bush fire brigade | CFS
+2 Marine Rescue | Volunteer Marine Rescue | Coast guard | Coastguard
+2 Water police
+2 Rescue helicopter | Westpac Rescue Helicopter | CareFlight | Air ambulance | LifeFlight
+2 Emergency department | ED | Emergency room | ER | Casualty | Hospital
+2 Search and rescue | Mountain rescue | Cave rescue | Bushwalking rescue
+2 Poisons Information Centre | Poisons hotline | 13 11 26
+2 Lifeline | Crisis line | Kids Helpline | Beyond Blue
+2 Bomb squad | Rescue squad | Tactical response | SWAT | Riot squad | Dog squad
+2 Wildlife rescue | WIRES | Animal rescue | Wildlife Victoria
+2 RSPCA
+2 Australian Defence Force | ADF | Defence Force | Army | Navy | Air Force | Military
+2 Red Cross | Australian Red Cross
+2 Salvation Army | Salvos | St Vincent de Paul | Vinnies
+2 St John Ambulance | First aid volunteers
+2 Rescue dogs | Search dogs | Sniffer dogs
+2 Mines rescue | Mine rescue
+2 Disaster relief | Emergency Management Australia | NEMA | Recovery centre
+2 Hazmat | Hazmat team | Chemical spill team
+2 Roadside assistance | NRMA | RACV | RACQ | RAA | RAC | Tow truck | Towing
+2 Gas emergency | Electricity emergency | Power company | Water company | Gas leak line
+2 AMSA | Australian Maritime Safety Authority | Rescue coordination centre | Air traffic control
+2 Crime Stoppers
+2 Police Assistance Line | 131 444
+2 Bureau of Meteorology | BOM | Weather warnings | Emergency alerts
+2 Snake catcher | Snake catchers | Bee removal
+2 Emergency plumber | Emergency electrician | Locksmith
+2 Lifeboat | Rescue boat | RNLI
+2 Healthdirect | Nurse on call | Doctor | GP | Nurse
+2 Interpol | FBI | Federal Bureau of Investigation
+3 Ambulance Victoria | NSW Ambulance | Queensland Ambulance Service
+3 Fire Rescue Victoria | Fire and Rescue NSW
+3 Emergency+ app | Emergency Plus :: Australia's Emergency+ app shows your GPS location so you can read it to the 000 operator.
+6 106 | Text relay emergency | National Relay Service :: People who are deaf or hard of hearing in Australia can reach emergency services on 106, a text-based relay number.
+x Emergency | Danger | Help | Accident :: That's why you call. Name who answers.

@@ -1,0 +1,1542 @@
+{
+ "id": "marketing-lollies",
+ "text": "Name a lolly or sweet.",
+ "category": "food",
+ "flavor": "Jelly, chew and sherbet that fizzes on the tongue. The deep keeps a jar of drowned mint leaves.",
+ "rules": "Any lolly, candy or sweet, by brand or common name. Chocolate bars count too.",
+ "answers": [
+  {
+   "answer": "Jelly Babies",
+   "aliases": [
+    "Jelly Baby",
+    "Jelly babys"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Snakes",
+   "aliases": [
+    "Snake",
+    "Jelly snakes",
+    "Allen's Snakes",
+    "Snakes Alive",
+    "Jelly snake",
+    "Lolly snakes"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Freddo",
+   "aliases": [
+    "Freddo Frog",
+    "Freddos",
+    "Freddo Frogs"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Redskins",
+   "aliases": [
+    "Redskin"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Minties",
+   "aliases": [
+    "Mintie"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mentos",
+   "aliases": [
+    "Mento"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gummy bears",
+   "aliases": [
+    "Gummi bears",
+    "Gummy bear",
+    "Jelly bears",
+    "Gummies",
+    "Gummy",
+    "Gummi"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Chupa Chups",
+   "aliases": [
+    "Lollipop",
+    "Lollipops",
+    "Lollypop",
+    "Chuppa Chups",
+    "Chupa Chup",
+    "Lollypops",
+    "Suckers",
+    "Sucker"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fantales",
+   "aliases": [
+    "Fantale",
+    "Fantails"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jaffas",
+   "aliases": [
+    "Jaffa",
+    "Jaffa balls"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clinkers",
+   "aliases": [
+    "Clinker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Milk Bottles",
+   "aliases": [
+    "Milk bottle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sherbet",
+   "tier": 2,
+   "aliases": [
+    "Sherbet cone",
+    "Sherbet bomb",
+    "Sherbet Bombs"
+   ]
+  },
+  {
+   "answer": "Wizz Fizz",
+   "tier": 2,
+   "aliases": [
+    "Wiz Fiz"
+   ]
+  },
+  {
+   "answer": "Musk sticks",
+   "aliases": [
+    "Musk stick",
+    "Musk"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bananas",
+   "aliases": [
+    "Allen's Bananas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Freckles",
+   "aliases": [
+    "Freckle",
+    "Hundreds and thousands"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chicos",
+   "tier": 2
+  },
+  {
+   "answer": "Cobbers",
+   "tier": 2
+  },
+  {
+   "answer": "Killer Pythons",
+   "aliases": [
+    "Killer Python"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Red Frogs",
+   "aliases": [
+    "Frogs",
+    "Allen's Red Frogs",
+    "Red frog"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Party Mix",
+   "aliases": [
+    "Allen's Party Mix"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pineapples",
+   "aliases": [
+    "Pineapple lollies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Strawberries and cream",
+   "tier": 2
+  },
+  {
+   "answer": "Raspberries",
+   "aliases": [
+    "Raspberry lollies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Teeth",
+   "aliases": [
+    "Lolly teeth",
+    "Jelly teeth",
+    "Fangs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spearmint leaves",
+   "tier": 2
+  },
+  {
+   "answer": "Marshmallow",
+   "aliases": [
+    "Marshmallows",
+    "Pascall marshmallows"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fairy floss",
+   "aliases": [
+    "Cotton candy",
+    "Candy floss"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rock candy",
+   "aliases": [
+    "Rock",
+    "Seaside rock"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Candy cane",
+   "aliases": [
+    "Candy canes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jelly beans",
+   "aliases": [
+    "Jelly bean",
+    "Jelly Belly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "M&M's",
+   "aliases": [
+    "Peanut M&M's"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Skittles",
+   "tier": 2
+  },
+  {
+   "answer": "Smarties",
+   "aliases": [
+    "Smartie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Starburst",
+   "aliases": [
+    "Opal Fruits",
+    "Starbursts"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Maltesers",
+   "aliases": [
+    "Malteser"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tic Tac",
+   "aliases": [
+    "Tic Tacs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Life Savers",
+   "tier": 2
+  },
+  {
+   "answer": "Fruit Tingles",
+   "tier": 3
+  },
+  {
+   "answer": "Polo",
+   "aliases": [
+    "Polo mints"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Altoids",
+   "tier": 3
+  },
+  {
+   "answer": "Werther's Original",
+   "aliases": [
+    "Werthers",
+    "Butterscotch"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Toffee",
+   "aliases": [
+    "Toffees"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Caramel",
+   "tier": 3,
+   "aliases": [
+    "Caramels"
+   ]
+  },
+  {
+   "answer": "Caramello Koala",
+   "tier": 3,
+   "aliases": [
+    "Caramel Koala",
+    "Caramello"
+   ]
+  },
+  {
+   "answer": "Fudge",
+   "tier": 3
+  },
+  {
+   "answer": "Nougat",
+   "tier": 3
+  },
+  {
+   "answer": "Turkish delight",
+   "tier": 3
+  },
+  {
+   "answer": "Liquorice",
+   "tier": 3,
+   "aliases": [
+    "Licorice",
+    "Black liquorice",
+    "Red liquorice"
+   ]
+  },
+  {
+   "answer": "Liquorice allsorts",
+   "tier": 3,
+   "aliases": [
+    "Allsorts"
+   ]
+  },
+  {
+   "answer": "Sour Patch Kids",
+   "tier": 3
+  },
+  {
+   "answer": "Sour Worms",
+   "tier": 3,
+   "aliases": [
+    "Jelly worms",
+    "Gummy worms"
+   ]
+  },
+  {
+   "answer": "Sour Straps",
+   "tier": 3,
+   "aliases": [
+    "Sour strap"
+   ]
+  },
+  {
+   "answer": "Warheads",
+   "tier": 3
+  },
+  {
+   "answer": "Nerds",
+   "tier": 3
+  },
+  {
+   "answer": "Pop Rocks",
+   "aliases": [
+    "Popping candy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Haribo",
+   "aliases": [
+    "Goldbears"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Twizzlers",
+   "tier": 3
+  },
+  {
+   "answer": "Jolly Ranchers",
+   "tier": 3
+  },
+  {
+   "answer": "Hubba Bubba",
+   "tier": 3
+  },
+  {
+   "answer": "Bubble gum",
+   "tier": 3,
+   "aliases": [
+    "Chewing gum",
+    "Gum"
+   ]
+  },
+  {
+   "answer": "Juicy Fruit",
+   "tier": 3
+  },
+  {
+   "answer": "Wrigley's",
+   "tier": 3
+  },
+  {
+   "answer": "Pez",
+   "tier": 3
+  },
+  {
+   "answer": "Chewits",
+   "tier": 3
+  },
+  {
+   "answer": "Wine Gums",
+   "tier": 3
+  },
+  {
+   "answer": "Fruit pastilles",
+   "aliases": [
+    "Rowntree's Fruit Pastilles"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dolly Mixtures",
+   "tier": 3
+  },
+  {
+   "answer": "Love Hearts",
+   "tier": 3
+  },
+  {
+   "answer": "Drumstick lollies",
+   "aliases": [
+    "Drumsticks"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Black Jacks",
+   "tier": 3
+  },
+  {
+   "answer": "Fruit Salads",
+   "tier": 3
+  },
+  {
+   "answer": "Gobstopper",
+   "aliases": [
+    "Gobstoppers",
+    "Jawbreaker",
+    "Jawbreakers",
+    "Everlasting Gobstopper"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Humbugs",
+   "aliases": [
+    "Humbug"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Barley sugar",
+   "tier": 3
+  },
+  {
+   "answer": "Pear drops",
+   "tier": 3
+  },
+  {
+   "answer": "Sherbet lemons",
+   "tier": 3
+  },
+  {
+   "answer": "Rhubarb and custard",
+   "tier": 3
+  },
+  {
+   "answer": "Cola bottles",
+   "aliases": [
+    "Fizzy cola bottles",
+    "Fizzy cola"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Peppermint crisp",
+   "tier": 3
+  },
+  {
+   "answer": "Chokito",
+   "tier": 3
+  },
+  {
+   "answer": "Cherry Ripe",
+   "tier": 3
+  },
+  {
+   "answer": "Violet Crumble",
+   "tier": 3
+  },
+  {
+   "answer": "Crunchie",
+   "tier": 3
+  },
+  {
+   "answer": "Picnic",
+   "tier": 3
+  },
+  {
+   "answer": "Mars",
+   "tier": 3
+  },
+  {
+   "answer": "Snickers",
+   "tier": 3
+  },
+  {
+   "answer": "Kit Kat",
+   "tier": 3
+  },
+  {
+   "answer": "Twix",
+   "tier": 3
+  },
+  {
+   "answer": "Milky Way",
+   "tier": 3
+  },
+  {
+   "answer": "Bounty",
+   "tier": 3
+  },
+  {
+   "answer": "Polly Waffle",
+   "tier": 3
+  },
+  {
+   "answer": "Golden Rough",
+   "tier": 3
+  },
+  {
+   "answer": "Aniseed balls",
+   "tier": 3
+  },
+  {
+   "answer": "Candy corn",
+   "tier": 3
+  },
+  {
+   "answer": "Peeps",
+   "tier": 3
+  },
+  {
+   "answer": "Tootsie Roll",
+   "tier": 3
+  },
+  {
+   "answer": "Reese's Pieces",
+   "aliases": [
+    "Reese's"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dum Dums",
+   "tier": 3
+  },
+  {
+   "answer": "Ring Pop",
+   "tier": 3
+  },
+  {
+   "answer": "Push Pop",
+   "tier": 4
+  },
+  {
+   "answer": "Kinder Surprise",
+   "aliases": [
+    "Kinder egg"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mochi",
+   "tier": 4
+  },
+  {
+   "answer": "Halva",
+   "tier": 4
+  },
+  {
+   "answer": "Gulab jamun",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "An Indian sweet. The deep has a sweet tooth."
+    }
+   ]
+  },
+  {
+   "answer": "Barfi",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "An Indian sweet. The deep has a sweet tooth."
+    }
+   ]
+  },
+  {
+   "answer": "Ladoo",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "An Indian sweet. The deep has a sweet tooth."
+    }
+   ]
+  },
+  {
+   "answer": "Jalebi",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "An Indian sweet. The deep has a sweet tooth."
+    }
+   ]
+  },
+  {
+   "answer": "Conversation lozenges",
+   "aliases": [
+    "Conversation hearts",
+    "Cupid whispers"
+   ],
+   "tier": 6,
+   "lore": "Victorian sweets stamped with messages like Do you love me? A Boston chemist, Daniel Chase, built a machine to print them in 1866."
+  },
+  {
+   "answer": "Natural Confectionery",
+   "tier": 3,
+   "aliases": [
+    "Natural Confectionery Company"
+   ]
+  },
+  {
+   "answer": "Pascall",
+   "tier": 3
+  },
+  {
+   "answer": "Allen's",
+   "tier": 3
+  },
+  {
+   "answer": "Kool Mints",
+   "tier": 3
+  },
+  {
+   "answer": "Steam Rollers",
+   "tier": 3
+  },
+  {
+   "answer": "Mintie roll",
+   "tier": 3
+  },
+  {
+   "answer": "Smith's Chips Lollies",
+   "tier": 3
+  },
+  {
+   "answer": "Sherbies",
+   "tier": 3
+  },
+  {
+   "answer": "Fizzers",
+   "tier": 3,
+   "aliases": [
+    "Fizzer"
+   ]
+  },
+  {
+   "answer": "Mega Fizzers",
+   "tier": 3
+  },
+  {
+   "answer": "Chomp",
+   "tier": 3
+  },
+  {
+   "answer": "Wonka Nerds",
+   "tier": 3
+  },
+  {
+   "answer": "Bertie Bott's",
+   "tier": 3,
+   "aliases": [
+    "Bertie Bott's Every Flavour Beans"
+   ]
+  },
+  {
+   "answer": "Golden Gaytime",
+   "tier": 3,
+   "aliases": [
+    "Gaytime"
+   ]
+  },
+  {
+   "answer": "Curly Wurly",
+   "tier": 3
+  },
+  {
+   "answer": "Crunchie bar",
+   "tier": 3
+  },
+  {
+   "answer": "Turkish Delight bar",
+   "tier": 3,
+   "aliases": [
+    "Fry's Turkish Delight"
+   ]
+  },
+  {
+   "answer": "Fry's Chocolate Cream",
+   "tier": 3
+  },
+  {
+   "answer": "Picnic bar",
+   "tier": 3
+  },
+  {
+   "answer": "Boost",
+   "tier": 3,
+   "aliases": [
+    "Boost bar"
+   ]
+  },
+  {
+   "answer": "Time Out",
+   "tier": 3
+  },
+  {
+   "answer": "Moro",
+   "tier": 3
+  },
+  {
+   "answer": "Lion bar",
+   "tier": 3
+  },
+  {
+   "answer": "Toblerone",
+   "tier": 3
+  },
+  {
+   "answer": "Milkybar",
+   "tier": 3
+  },
+  {
+   "answer": "Buttons",
+   "tier": 3,
+   "aliases": [
+    "Chocolate buttons"
+   ]
+  },
+  {
+   "answer": "Freddo Caramello",
+   "tier": 3
+  },
+  {
+   "answer": "Mars bar",
+   "tier": 3
+  },
+  {
+   "answer": "Snickers bar",
+   "tier": 3
+  },
+  {
+   "answer": "Twirl",
+   "tier": 3
+  },
+  {
+   "answer": "Flake",
+   "tier": 3
+  },
+  {
+   "answer": "Wispa",
+   "tier": 3
+  },
+  {
+   "answer": "Aero",
+   "tier": 3
+  },
+  {
+   "answer": "Rolo",
+   "tier": 3,
+   "aliases": [
+    "Rolos"
+   ]
+  },
+  {
+   "answer": "Galaxy",
+   "tier": 3
+  },
+  {
+   "answer": "Daim",
+   "tier": 3
+  },
+  {
+   "answer": "Crunch",
+   "tier": 3
+  },
+  {
+   "answer": "Lindt balls",
+   "tier": 3,
+   "aliases": [
+    "Lindor"
+   ]
+  },
+  {
+   "answer": "Ferrero Rocher",
+   "tier": 3,
+   "aliases": [
+    "Ferrero Roche",
+    "Rocher"
+   ]
+  },
+  {
+   "answer": "Kinder Bueno",
+   "tier": 3,
+   "aliases": [
+    "Bueno"
+   ]
+  },
+  {
+   "answer": "Hershey's Kisses",
+   "tier": 3,
+   "aliases": [
+    "Hershey's",
+    "Kisses"
+   ]
+  },
+  {
+   "answer": "Butterfinger",
+   "tier": 3
+  },
+  {
+   "answer": "Baby Ruth",
+   "tier": 3
+  },
+  {
+   "answer": "Almond Joy",
+   "tier": 3
+  },
+  {
+   "answer": "Mounds",
+   "tier": 3
+  },
+  {
+   "answer": "3 Musketeers",
+   "tier": 3,
+   "aliases": [
+    "Three Musketeers"
+   ]
+  },
+  {
+   "answer": "Whoppers",
+   "tier": 3
+  },
+  {
+   "answer": "Milk Duds",
+   "tier": 3
+  },
+  {
+   "answer": "Junior Mints",
+   "tier": 3
+  },
+  {
+   "answer": "York Peppermint Pattie",
+   "tier": 3,
+   "aliases": [
+    "Peppermint Pattie"
+   ]
+  },
+  {
+   "answer": "Jelly Tots",
+   "tier": 3
+  },
+  {
+   "answer": "Fruit Gums",
+   "tier": 3
+  },
+  {
+   "answer": "Midget Gems",
+   "tier": 3
+  },
+  {
+   "answer": "Sherbet Fountain",
+   "tier": 3
+  },
+  {
+   "answer": "Refreshers",
+   "tier": 3
+  },
+  {
+   "answer": "Parma Violets",
+   "tier": 3
+  },
+  {
+   "answer": "Swizzels",
+   "tier": 3,
+   "aliases": [
+    "Swizzels Matlow"
+   ]
+  },
+  {
+   "answer": "Jelly Belly beans",
+   "tier": 3
+  },
+  {
+   "answer": "Fruit Tella",
+   "tier": 3
+  },
+  {
+   "answer": "Chewy",
+   "tier": 3,
+   "aliases": [
+    "Chewies",
+    "Chuddy"
+   ]
+  },
+  {
+   "answer": "Mamba",
+   "tier": 3
+  },
+  {
+   "answer": "Hi-Chew",
+   "tier": 3
+  },
+  {
+   "answer": "Airheads",
+   "tier": 3
+  },
+  {
+   "answer": "Laffy Taffy",
+   "tier": 3
+  },
+  {
+   "answer": "Salt water taffy",
+   "tier": 3,
+   "aliases": [
+    "Taffy"
+   ]
+  },
+  {
+   "answer": "Now and Later",
+   "tier": 3
+  },
+  {
+   "answer": "Swedish Fish",
+   "tier": 3
+  },
+  {
+   "answer": "Mike and Ike",
+   "tier": 3
+  },
+  {
+   "answer": "Hot Tamales",
+   "tier": 3
+  },
+  {
+   "answer": "Lemonheads",
+   "tier": 3
+  },
+  {
+   "answer": "Red Vines",
+   "tier": 3
+  },
+  {
+   "answer": "Smarties US",
+   "tier": 3
+  },
+  {
+   "answer": "Sweet Tarts",
+   "tier": 3,
+   "aliases": [
+    "SweeTarts"
+   ]
+  },
+  {
+   "answer": "Runts",
+   "tier": 3
+  },
+  {
+   "answer": "Fun Dip",
+   "tier": 3
+  },
+  {
+   "answer": "Pixy Stix",
+   "tier": 3,
+   "aliases": [
+    "Pixie Sticks",
+    "Pixy Sticks"
+   ]
+  },
+  {
+   "answer": "Sugar Daddy",
+   "tier": 3
+  },
+  {
+   "answer": "Bit-O-Honey",
+   "tier": 3
+  },
+  {
+   "answer": "Necco Wafers",
+   "tier": 3
+  },
+  {
+   "answer": "Atomic Fireball",
+   "tier": 3,
+   "aliases": [
+    "Fireballs"
+   ]
+  },
+  {
+   "answer": "Big League Chew",
+   "tier": 3
+  },
+  {
+   "answer": "Bazooka",
+   "tier": 3,
+   "aliases": [
+    "Bazooka Joe"
+   ]
+  },
+  {
+   "answer": "Mint imperials",
+   "tier": 3,
+   "aliases": [
+    "Imperials"
+   ]
+  },
+  {
+   "answer": "Fisherman's Friend",
+   "tier": 3
+  },
+  {
+   "answer": "Strepsils",
+   "tier": 3
+  },
+  {
+   "answer": "Butter menthol",
+   "tier": 3,
+   "aliases": [
+    "Butter Menthols"
+   ]
+  },
+  {
+   "answer": "Soothers",
+   "tier": 3
+  },
+  {
+   "answer": "Victory V",
+   "tier": 3
+  },
+  {
+   "answer": "Murray Mints",
+   "tier": 3,
+   "aliases": [
+    "Murray Mint"
+   ]
+  },
+  {
+   "answer": "Everton mints",
+   "tier": 3
+  },
+  {
+   "answer": "Extra Strong Mints",
+   "tier": 3
+  },
+  {
+   "answer": "Mint humbugs",
+   "tier": 3
+  },
+  {
+   "answer": "Cough lollies",
+   "tier": 3,
+   "aliases": [
+    "Cough drops",
+    "Throat lozenges",
+    "Lozenges"
+   ]
+  },
+  {
+   "answer": "Fruit drops",
+   "tier": 3,
+   "aliases": [
+    "Boiled lollies",
+    "Boiled sweets",
+    "Hard candy"
+   ]
+  },
+  {
+   "answer": "Rock lollies",
+   "tier": 3
+  },
+  {
+   "answer": "Butterscotch drops",
+   "tier": 3
+  },
+  {
+   "answer": "Clove drops",
+   "tier": 3
+  },
+  {
+   "answer": "Cinnamon balls",
+   "tier": 3
+  },
+  {
+   "answer": "Acid drops",
+   "tier": 3
+  },
+  {
+   "answer": "Bulls eyes",
+   "tier": 3
+  },
+  {
+   "answer": "Mint balls",
+   "tier": 3
+  },
+  {
+   "answer": "Toffee apple",
+   "tier": 3,
+   "aliases": [
+    "Toffee apples",
+    "Candy apple",
+    "Caramel apple"
+   ]
+  },
+  {
+   "answer": "Honeycomb",
+   "tier": 3,
+   "aliases": [
+    "Hokey pokey",
+    "Cinder toffee"
+   ]
+  },
+  {
+   "answer": "Coconut ice",
+   "tier": 3
+  },
+  {
+   "answer": "Peanut brittle",
+   "tier": 3,
+   "aliases": [
+    "Brittle"
+   ]
+  },
+  {
+   "answer": "Praline",
+   "tier": 3,
+   "aliases": [
+    "Pralines"
+   ]
+  },
+  {
+   "answer": "Marzipan",
+   "tier": 3
+  },
+  {
+   "answer": "Truffles",
+   "tier": 3,
+   "aliases": [
+    "Truffle"
+   ]
+  },
+  {
+   "answer": "Fudge squares",
+   "tier": 3
+  },
+  {
+   "answer": "Rocky road",
+   "tier": 3
+  },
+  {
+   "answer": "Mint slice",
+   "tier": 3
+  },
+  {
+   "answer": "Peppermint creams",
+   "tier": 3
+  },
+  {
+   "answer": "Chocolate frogs",
+   "tier": 3,
+   "aliases": [
+    "Chocolate frog"
+   ]
+  },
+  {
+   "answer": "Easter eggs",
+   "tier": 3,
+   "aliases": [
+    "Easter egg"
+   ]
+  },
+  {
+   "answer": "Chocolate coins",
+   "tier": 3,
+   "aliases": [
+    "Gold coins"
+   ]
+  },
+  {
+   "answer": "Jelly rings",
+   "tier": 3,
+   "aliases": [
+    "Peach rings",
+    "Apple rings"
+   ]
+  },
+  {
+   "answer": "Jelly sharks",
+   "tier": 3,
+   "aliases": [
+    "Gummy sharks"
+   ]
+  },
+  {
+   "answer": "Jelly crocodiles",
+   "tier": 3,
+   "aliases": [
+    "Crocodiles"
+   ]
+  },
+  {
+   "answer": "Gummy frogs",
+   "tier": 3
+  },
+  {
+   "answer": "Sour Skittles",
+   "tier": 3
+  },
+  {
+   "answer": "Sour Patch",
+   "tier": 3
+  },
+  {
+   "answer": "Toxic Waste",
+   "tier": 3
+  },
+  {
+   "answer": "Cry Baby",
+   "tier": 3,
+   "aliases": [
+    "Cry Babies"
+   ]
+  },
+  {
+   "answer": "Wonka Bar",
+   "tier": 3
+  },
+  {
+   "answer": "Nerds Rope",
+   "tier": 3
+  },
+  {
+   "answer": "Rainbow straps",
+   "tier": 3,
+   "aliases": [
+    "Strap",
+    "Straps"
+   ]
+  },
+  {
+   "answer": "Bubble tape",
+   "tier": 3,
+   "aliases": [
+    "Hubba Bubba Bubble Tape"
+   ]
+  },
+  {
+   "answer": "Bubblicious",
+   "tier": 3
+  },
+  {
+   "answer": "Hubba Bubba gum",
+   "tier": 3
+  },
+  {
+   "answer": "Extra gum",
+   "tier": 3,
+   "aliases": [
+    "Extra"
+   ]
+  },
+  {
+   "answer": "Mint gum",
+   "tier": 3
+  },
+  {
+   "answer": "Chiclets",
+   "tier": 3
+  },
+  {
+   "answer": "Dentyne",
+   "tier": 3
+  },
+  {
+   "answer": "Trident",
+   "tier": 3
+  },
+  {
+   "answer": "Mochi balls",
+   "tier": 3
+  },
+  {
+   "answer": "Daifuku",
+   "tier": 3
+  },
+  {
+   "answer": "Hello Panda",
+   "tier": 3
+  },
+  {
+   "answer": "Pocky",
+   "tier": 3
+  },
+  {
+   "answer": "Botan rice candy",
+   "tier": 3,
+   "aliases": [
+    "White Rabbit",
+    "White Rabbit candy"
+   ]
+  },
+  {
+   "answer": "Haw flakes",
+   "tier": 3
+  },
+  {
+   "answer": "Lokum",
+   "tier": 3
+  },
+  {
+   "answer": "Halwa",
+   "tier": 3
+  },
+  {
+   "answer": "Baklava",
+   "tier": 3
+  },
+  {
+   "answer": "Kulfi",
+   "tier": 3
+  },
+  {
+   "answer": "Kaju katli",
+   "tier": 3
+  },
+  {
+   "answer": "Rasgulla",
+   "tier": 3
+  },
+  {
+   "answer": "Peda",
+   "tier": 3
+  },
+  {
+   "answer": "Brigadeiro",
+   "tier": 3,
+   "aliases": [
+    "Brigadeiros"
+   ]
+  },
+  {
+   "answer": "Dulce de leche",
+   "tier": 3
+  },
+  {
+   "answer": "Alfajor",
+   "tier": 3,
+   "aliases": [
+    "Alfajores"
+   ]
+  },
+  {
+   "answer": "Turrón",
+   "tier": 3
+  },
+  {
+   "answer": "Mazapán",
+   "tier": 3
+  },
+  {
+   "answer": "Pulparindo",
+   "tier": 3
+  },
+  {
+   "answer": "Duvalín",
+   "tier": 3
+  },
+  {
+   "answer": "Salmiak",
+   "tier": 3,
+   "aliases": [
+    "Salty liquorice",
+    "Salt liquorice"
+   ]
+  },
+  {
+   "answer": "Tyrkisk Peber",
+   "tier": 3
+  },
+  {
+   "answer": "Ga-Jol",
+   "tier": 3
+  },
+  {
+   "answer": "Kinder Joy",
+   "tier": 3
+  },
+  {
+   "answer": "Kinder",
+   "tier": 3
+  },
+  {
+   "answer": "Milka",
+   "tier": 3
+  },
+  {
+   "answer": "Haribo Starmix",
+   "tier": 3,
+   "aliases": [
+    "Starmix"
+   ]
+  },
+  {
+   "answer": "Tangfastics",
+   "tier": 3
+  },
+  {
+   "answer": "Maoam",
+   "tier": 3
+  },
+  {
+   "answer": "Flumps",
+   "tier": 3
+  },
+  {
+   "answer": "Foam bananas",
+   "tier": 3,
+   "aliases": [
+    "Foam shrimps",
+    "Shrimps"
+   ]
+  },
+  {
+   "answer": "Jelly Babies Bassetts",
+   "tier": 3,
+   "aliases": [
+    "Bassetts"
+   ]
+  },
+  {
+   "answer": "Lolly bag",
+   "aliases": [
+    "Party bag",
+    "Mixed lollies",
+    "Pick and mix",
+    "Pick n mix"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A bag of many lollies. The deep picks one for you."
+    }
+   ]
+  },
+  {
+   "answer": "Mint",
+   "aliases": [
+    "Mints"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A mint, near enough. The deep allows it."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Lolly",
+   "aliases": [
+    "Lollies",
+    "Candy",
+    "Sweets",
+    "Sweet",
+    "Chocolate",
+    "Sugar",
+    "Dessert"
+   ],
+   "reason": "Which lolly? The deep wants a name."
+  }
+ ],
+ "section": "Brands"
+}

@@ -1,0 +1,1086 @@
+{
+ "id": "history-things-in-a-castle",
+ "text": "Name something you would find in or around a castle.",
+ "category": "history",
+ "flavor": "A castle on the headland, its towers half in the sea. The dungeons flooded long ago.",
+ "rules": "Any part of a castle, or any person, animal or thing you would find in or around one, real or from stories.",
+ "answers": [
+  {
+   "answer": "King",
+   "aliases": [
+    "Kings",
+    "Kng"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Queen",
+   "aliases": [
+    "Queens"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Princess",
+   "aliases": [
+    "Princesses",
+    "Prince",
+    "Princes",
+    "Prinsess"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Knight",
+   "aliases": [
+    "Knights",
+    "Knight in armour",
+    "Nite",
+    "Kight"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tower",
+   "aliases": [
+    "Towers",
+    "Turret",
+    "Turrets",
+    "Tall tower",
+    "Tour"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Moat",
+   "aliases": [
+    "Moats",
+    "Mote"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Drawbridge",
+   "aliases": [
+    "Drawbridges",
+    "Bridge"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Throne",
+   "aliases": [
+    "Thrones",
+    "Throne room",
+    "Thrown"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dragon",
+   "aliases": [
+    "Dragons",
+    "Dragan"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dungeon",
+   "aliases": [
+    "Dungeons",
+    "Dungon",
+    "Prison",
+    "Jail",
+    "Cell",
+    "Cells"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Crown",
+   "aliases": [
+    "Crowns",
+    "Crown jewels",
+    "Tiara",
+    "Sceptre",
+    "Scepter",
+    "Orb",
+    "Jewels"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Armour",
+   "aliases": [
+    "Armor",
+    "Suit of armour",
+    "Suit of armor",
+    "Helmet",
+    "Chainmail",
+    "Shield",
+    "Shields",
+    "Breastplate",
+    "Gauntlet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sword",
+   "aliases": [
+    "Swords",
+    "Lance",
+    "Lances",
+    "Spear",
+    "Spears",
+    "Axe",
+    "Axes",
+    "Mace",
+    "Bow and arrow",
+    "Bow",
+    "Arrows",
+    "Crossbow",
+    "Crossbows",
+    "Longbow",
+    "Dagger"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wall",
+   "aliases": [
+    "Walls",
+    "Castle walls",
+    "Battlements",
+    "Ramparts",
+    "Stone walls",
+    "Stones",
+    "Bricks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gate",
+   "aliases": [
+    "Gates",
+    "Gatehouse",
+    "Portcullis",
+    "Big door",
+    "Door",
+    "Doors",
+    "Wooden door",
+    "Castle gate"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Guard",
+   "aliases": [
+    "Guards",
+    "Soldier",
+    "Soldiers",
+    "Archer",
+    "Archers",
+    "Sentry",
+    "Watchman",
+    "Gatekeeper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flag",
+   "aliases": [
+    "Flags",
+    "Banner",
+    "Banners",
+    "Coat of arms",
+    "Crest",
+    "Shield crest"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Horse",
+   "aliases": [
+    "Horses",
+    "Stable",
+    "Stables",
+    "Stallion",
+    "Pony",
+    "Carriage",
+    "Coach"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Great hall",
+   "aliases": [
+    "Hall",
+    "Banquet",
+    "Banquet hall",
+    "Feast",
+    "Feasts",
+    "Long table",
+    "Dining hall",
+    "Ballroom",
+    "Ball",
+    "Dance"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kitchen",
+   "aliases": [
+    "Kitchens",
+    "Cook",
+    "Cooks",
+    "Chef",
+    "Servants",
+    "Servant",
+    "Maid",
+    "Maids",
+    "Butler",
+    "Footman",
+    "Page",
+    "Squire",
+    "Jester",
+    "Court jester",
+    "Minstrel",
+    "Minstrels",
+    "Bard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bedroom",
+   "aliases": [
+    "Bedrooms",
+    "Four-poster bed",
+    "Bed",
+    "Royal bed",
+    "Chamber",
+    "Chambers",
+    "Bedchamber"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Staircase",
+   "aliases": [
+    "Stairs",
+    "Spiral staircase",
+    "Spiral stairs",
+    "Steps",
+    "Secret passage",
+    "Secret passages",
+    "Secret tunnel",
+    "Tunnel",
+    "Tunnels",
+    "Hidden door",
+    "Trapdoor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Window",
+   "aliases": [
+    "Windows",
+    "Stained glass",
+    "Stained glass window",
+    "Arrow slit",
+    "Arrow slits"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Torch",
+   "aliases": [
+    "Torches",
+    "Candle",
+    "Candles",
+    "Candlestick",
+    "Candlesticks",
+    "Chandelier",
+    "Chandeliers",
+    "Fireplace",
+    "Fire",
+    "Lantern"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tapestry",
+   "aliases": [
+    "Tapestries",
+    "Painting",
+    "Paintings",
+    "Portrait",
+    "Portraits",
+    "Rug",
+    "Rugs",
+    "Banners on the wall",
+    "Mirror",
+    "Magic mirror"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Treasure",
+   "aliases": [
+    "Treasury",
+    "Gold",
+    "Gold coins",
+    "Treasure chest",
+    "Chest",
+    "Chests",
+    "Silver",
+    "Goblet",
+    "Goblets",
+    "Chalice"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ghost",
+   "aliases": [
+    "Ghosts",
+    "Haunted room",
+    "Skeleton",
+    "Skeletons",
+    "Bats",
+    "Bat",
+    "Spiders",
+    "Cobwebs",
+    "Rats",
+    "Mice"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wizard",
+   "aliases": [
+    "Wizards",
+    "Sorcerer",
+    "Witch",
+    "Witches",
+    "Magician",
+    "Merlin",
+    "Evil queen",
+    "Evil stepmother",
+    "Fairy godmother",
+    "Fairy",
+    "Fairies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cinderella",
+   "tier": 2
+  },
+  {
+   "answer": "Snow White",
+   "tier": 2
+  },
+  {
+   "answer": "Sleeping Beauty",
+   "tier": 2,
+   "aliases": [
+    "Aurora"
+   ]
+  },
+  {
+   "answer": "Belle",
+   "tier": 2
+  },
+  {
+   "answer": "Beast",
+   "tier": 2,
+   "aliases": [
+    "Beauty and the Beast"
+   ]
+  },
+  {
+   "answer": "Rapunzel",
+   "tier": 2,
+   "aliases": [
+    "Rapunzel's tower"
+   ]
+  },
+  {
+   "answer": "Elsa",
+   "tier": 2
+  },
+  {
+   "answer": "Anna",
+   "tier": 2
+  },
+  {
+   "answer": "Shrek",
+   "tier": 2
+  },
+  {
+   "answer": "Fiona",
+   "tier": 2
+  },
+  {
+   "answer": "Lord Farquaad",
+   "tier": 2
+  },
+  {
+   "answer": "Prince Charming",
+   "tier": 2
+  },
+  {
+   "answer": "King Arthur",
+   "tier": 2
+  },
+  {
+   "answer": "Guinevere",
+   "tier": 2
+  },
+  {
+   "answer": "Lancelot",
+   "tier": 2,
+   "aliases": [
+    "Sir Lancelot"
+   ]
+  },
+  {
+   "answer": "Princess and the Pea",
+   "tier": 2
+  },
+  {
+   "answer": "Glass slipper",
+   "tier": 2
+  },
+  {
+   "answer": "Spinning wheel",
+   "tier": 2
+  },
+  {
+   "answer": "Poisoned apple",
+   "tier": 2
+  },
+  {
+   "answer": "Enchanted rose",
+   "tier": 2
+  },
+  {
+   "answer": "Cogsworth",
+   "tier": 2
+  },
+  {
+   "answer": "Lumière",
+   "tier": 2
+  },
+  {
+   "answer": "Mrs Potts",
+   "tier": 2
+  },
+  {
+   "answer": "Hogwarts",
+   "tier": 2
+  },
+  {
+   "answer": "Harry Potter",
+   "tier": 2
+  },
+  {
+   "answer": "Dumbledore",
+   "tier": 2
+  },
+  {
+   "answer": "Hagrid",
+   "tier": 2
+  },
+  {
+   "answer": "Moving staircases",
+   "tier": 2
+  },
+  {
+   "answer": "Sorting Hat",
+   "tier": 2
+  },
+  {
+   "answer": "Nearly Headless Nick",
+   "tier": 2
+  },
+  {
+   "answer": "Peeves",
+   "tier": 2
+  },
+  {
+   "answer": "Courtyard",
+   "aliases": [
+    "Courtyards",
+    "Garden",
+    "Gardens",
+    "Hedge maze",
+    "Maze",
+    "Fountain",
+    "Orchard",
+    "Well",
+    "Water well"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chapel",
+   "aliases": [
+    "Church",
+    "Library",
+    "Books",
+    "Scrolls",
+    "Map room",
+    "Study"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Catapult",
+   "aliases": [
+    "Catapults",
+    "Trebuchet",
+    "Battering ram",
+    "Siege tower",
+    "Cannon",
+    "Cannons",
+    "Boiling oil"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hill",
+   "aliases": [
+    "Hilltop",
+    "Mountain",
+    "Cliff",
+    "Clifftop",
+    "Lake",
+    "Forest",
+    "Village",
+    "Town",
+    "Peasants",
+    "Villagers",
+    "Farmers",
+    "Market"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dog",
+   "aliases": [
+    "Dogs",
+    "Hunting dogs",
+    "Hounds",
+    "Hawk",
+    "Falcon",
+    "Falcons",
+    "Cat",
+    "Owl"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trumpet",
+   "aliases": [
+    "Trumpets",
+    "Fanfare",
+    "Herald",
+    "Heralds",
+    "Drum",
+    "Drums",
+    "Lute",
+    "Harp",
+    "Music"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jousting",
+   "aliases": [
+    "Joust",
+    "Tournament",
+    "Tournaments",
+    "Sword fight",
+    "Sword fighting",
+    "Battle",
+    "Battles",
+    "Siege",
+    "War"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lady",
+   "tier": 2,
+   "aliases": [
+    "Ladies",
+    "Lady in waiting"
+   ]
+  },
+  {
+   "answer": "Duke",
+   "tier": 2
+  },
+  {
+   "answer": "Duchess",
+   "tier": 2
+  },
+  {
+   "answer": "Lord",
+   "tier": 2,
+   "aliases": [
+    "Lords"
+   ]
+  },
+  {
+   "answer": "Baron",
+   "tier": 2
+  },
+  {
+   "answer": "Count",
+   "tier": 2
+  },
+  {
+   "answer": "Countess",
+   "tier": 2
+  },
+  {
+   "answer": "Earl",
+   "tier": 2
+  },
+  {
+   "answer": "Nobles",
+   "tier": 2,
+   "aliases": [
+    "Royal court",
+    "Court"
+   ]
+  },
+  {
+   "answer": "Royal family",
+   "tier": 2
+  },
+  {
+   "answer": "Key",
+   "aliases": [
+    "Keys",
+    "Big keys",
+    "Lock",
+    "Locks",
+    "Chains",
+    "Shackles",
+    "Stocks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wine",
+   "aliases": [
+    "Ale",
+    "Mead",
+    "Bread",
+    "Roast pig",
+    "Turkey leg",
+    "Pie",
+    "Cheese",
+    "Meat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bell",
+   "aliases": [
+    "Bells",
+    "Bell tower",
+    "Clock tower"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Food storeroom",
+   "aliases": [
+    "Storeroom",
+    "Cellar",
+    "Wine cellar",
+    "Pantry",
+    "Barrels",
+    "Barrel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toilet",
+   "aliases": [
+    "Privy",
+    "Chamber pot",
+    "Bath",
+    "Wooden bath"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Keep",
+   "tier": 3,
+   "aliases": [
+    "Castle keep",
+    "Donjon"
+   ]
+  },
+  {
+   "answer": "Bailey",
+   "tier": 3,
+   "aliases": [
+    "Inner bailey",
+    "Outer bailey"
+   ]
+  },
+  {
+   "answer": "Motte",
+   "tier": 3,
+   "aliases": [
+    "Motte and bailey"
+   ]
+  },
+  {
+   "answer": "Barbican",
+   "tier": 3
+  },
+  {
+   "answer": "Curtain wall",
+   "tier": 3
+  },
+  {
+   "answer": "Bastion",
+   "tier": 3
+  },
+  {
+   "answer": "Crenellations",
+   "tier": 3,
+   "aliases": [
+    "Crenels"
+   ]
+  },
+  {
+   "answer": "Merlons",
+   "tier": 3
+  },
+  {
+   "answer": "Machicolations",
+   "tier": 3
+  },
+  {
+   "answer": "Postern",
+   "tier": 3,
+   "aliases": [
+    "Postern gate"
+   ]
+  },
+  {
+   "answer": "Sally port",
+   "tier": 3
+  },
+  {
+   "answer": "Parapet",
+   "tier": 3
+  },
+  {
+   "answer": "Wall walk",
+   "tier": 3,
+   "aliases": [
+    "Allure"
+   ]
+  },
+  {
+   "answer": "Buttress",
+   "tier": 3,
+   "aliases": [
+    "Buttresses"
+   ]
+  },
+  {
+   "answer": "Solar",
+   "tier": 3,
+   "aliases": [
+    "Solar room"
+   ]
+  },
+  {
+   "answer": "Oubliette",
+   "tier": 3
+  },
+  {
+   "answer": "Undercroft",
+   "tier": 3
+  },
+  {
+   "answer": "Windsor Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Edinburgh Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Neuschwanstein",
+   "tier": 3
+  },
+  {
+   "answer": "Tower of London",
+   "tier": 3
+  },
+  {
+   "answer": "Warwick Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Leeds Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Bran Castle",
+   "tier": 3,
+   "aliases": [
+    "Dracula's Castle"
+   ]
+  },
+  {
+   "answer": "Himeji Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Prague Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Château de Chambord",
+   "tier": 3,
+   "aliases": [
+    "Chambord"
+   ]
+  },
+  {
+   "answer": "Alcázar of Segovia",
+   "tier": 3
+  },
+  {
+   "answer": "Mont-Saint-Michel",
+   "tier": 3
+  },
+  {
+   "answer": "Balmoral",
+   "tier": 3
+  },
+  {
+   "answer": "Caernarfon Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Conwy Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Dover Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Bodiam Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Malbork Castle",
+   "tier": 3,
+   "aliases": [
+    "Malbork"
+   ]
+  },
+  {
+   "answer": "Beefeaters",
+   "tier": 3,
+   "aliases": [
+    "Yeoman Warders"
+   ]
+  },
+  {
+   "answer": "Ravens of the Tower",
+   "tier": 3,
+   "aliases": [
+    "Tower ravens"
+   ]
+  },
+  {
+   "answer": "Changing of the guard",
+   "tier": 3
+  },
+  {
+   "answer": "Steward",
+   "tier": 3,
+   "aliases": [
+    "Seneschal"
+   ]
+  },
+  {
+   "answer": "Chamberlain",
+   "tier": 3
+  },
+  {
+   "answer": "Constable",
+   "tier": 3
+  },
+  {
+   "answer": "Castellan",
+   "tier": 3
+  },
+  {
+   "answer": "Reeve",
+   "tier": 3
+  },
+  {
+   "answer": "Bailiff",
+   "tier": 3
+  },
+  {
+   "answer": "Falconer",
+   "tier": 3
+  },
+  {
+   "answer": "Blacksmith",
+   "tier": 3,
+   "aliases": [
+    "Smith"
+   ]
+  },
+  {
+   "answer": "Armourer",
+   "tier": 3,
+   "aliases": [
+    "Armorer"
+   ]
+  },
+  {
+   "answer": "Fletcher",
+   "tier": 3
+  },
+  {
+   "answer": "Scribe",
+   "tier": 3
+  },
+  {
+   "answer": "Chaplain",
+   "tier": 3
+  },
+  {
+   "answer": "Physician",
+   "tier": 3
+  },
+  {
+   "answer": "Alchemist",
+   "tier": 3
+  },
+  {
+   "answer": "Rushes",
+   "tier": 3,
+   "aliases": [
+    "Floor rushes"
+   ]
+  },
+  {
+   "answer": "Trestle table",
+   "tier": 3
+  },
+  {
+   "answer": "Hearth",
+   "tier": 3
+  },
+  {
+   "answer": "Spit",
+   "tier": 3,
+   "aliases": [
+    "Roasting spit"
+   ]
+  },
+  {
+   "answer": "Cauldron",
+   "tier": 3
+  },
+  {
+   "answer": "Trencher",
+   "tier": 3
+  },
+  {
+   "answer": "Tankard",
+   "tier": 3
+  },
+  {
+   "answer": "Pewter plates",
+   "tier": 3
+  },
+  {
+   "answer": "Gargoyle",
+   "tier": 3,
+   "aliases": [
+    "Gargoyles"
+   ]
+  },
+  {
+   "answer": "Heraldry",
+   "tier": 3
+  },
+  {
+   "answer": "Family crest",
+   "tier": 3
+  },
+  {
+   "answer": "Sigil",
+   "tier": 3
+  },
+  {
+   "answer": "Seal",
+   "tier": 3,
+   "aliases": [
+    "Royal seal"
+   ]
+  },
+  {
+   "answer": "Signet ring",
+   "tier": 3
+  },
+  {
+   "answer": "Wax seal",
+   "tier": 3
+  },
+  {
+   "answer": "Quill",
+   "tier": 3,
+   "aliases": [
+    "Quill pen"
+   ]
+  },
+  {
+   "answer": "Parchment",
+   "tier": 3
+  },
+  {
+   "answer": "Illuminated manuscript",
+   "tier": 3
+  },
+  {
+   "answer": "Garderobe",
+   "tier": 6,
+   "lore": "A castle toilet: a stone seat over a chute that dropped down the outside wall. Clothes were hung nearby, as the smell was said to keep moths off."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Spaceship",
+   "aliases": [
+    "Car",
+    "Skyscraper",
+    "Computer",
+    "TV"
+   ],
+   "reason": "That is far too modern for a castle."
+  }
+ ],
+ "section": "World"
+}

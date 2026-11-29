@@ -1,0 +1,662 @@
+{
+ "id": "marketing-toys",
+ "text": "Name a toy.",
+ "category": "misc",
+ "flavor": "Left in the attic, they wait. The ones with eyes keep watching the hatch.",
+ "rules": "Any toy or plaything, by its everyday name or a famous brand of toy. Board games, card games and video games don't count.",
+ "answers": [
+  {
+   "answer": "Teddy bear",
+   "aliases": [
+    "Teddy",
+    "Teddies",
+    "Teddy bears",
+    "Bear",
+    "Stuffed bear"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Doll",
+   "aliases": [
+    "Dolls",
+    "Baby doll",
+    "Rag doll"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lego",
+   "aliases": [
+    "Legos",
+    "Lego bricks",
+    "Building blocks",
+    "Blocks",
+    "Bricks"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Barbie",
+   "aliases": [
+    "Barbie doll",
+    "Barbies",
+    "Ken"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ball",
+   "aliases": [
+    "Balls",
+    "Football",
+    "Beach ball",
+    "Bouncy ball",
+    "Soccer ball"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Yo-yo",
+   "tier": 1
+  },
+  {
+   "answer": "Kite",
+   "aliases": [
+    "Kites"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Toy car",
+   "aliases": [
+    "Car",
+    "Cars",
+    "Matchbox car",
+    "Hot Wheels",
+    "Toy cars",
+    "Remote control car",
+    "RC car"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Skipping rope",
+   "aliases": [
+    "Jump rope"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spinning top",
+   "aliases": [
+    "Top",
+    "Beyblade"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Train set",
+   "aliases": [
+    "Toy train",
+    "Model train",
+    "Thomas the Tank Engine",
+    "Train",
+    "Trains",
+    "Train track"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Action figure",
+   "aliases": [
+    "Action figures",
+    "Action man",
+    "G.I. Joe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rubik's cube",
+   "aliases": [
+    "Rubix cube",
+    "Puzzle cube"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jigsaw",
+   "aliases": [
+    "Jigsaw puzzle",
+    "Puzzle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rocking horse",
+   "aliases": [
+    "Hobby horse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Slinky",
+   "tier": 2
+  },
+  {
+   "answer": "Frisbee",
+   "aliases": [
+    "Flying disc"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scooter",
+   "aliases": [
+    "Kick scooter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Skateboard",
+   "tier": 2
+  },
+  {
+   "answer": "Bike",
+   "aliases": [
+    "Bicycle",
+    "Tricycle",
+    "Trike",
+    "Balance bike"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Soft toy",
+   "aliases": [
+    "Plush toy",
+    "Plushie",
+    "Stuffed animal",
+    "Stuffed toy",
+    "Cuddly toy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Play-Doh",
+   "aliases": [
+    "Playdough",
+    "Plasticine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nerf gun",
+   "aliases": [
+    "Nerf",
+    "Water pistol",
+    "Water gun",
+    "Super Soaker",
+    "Cap gun",
+    "Toy gun"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marbles",
+   "aliases": [
+    "Marble"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jack-in-the-box",
+   "tier": 2
+  },
+  {
+   "answer": "Dollhouse",
+   "aliases": [
+    "Dolls' house"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bubbles",
+   "aliases": [
+    "Bubble wand",
+    "Bubble blower"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hula hoop",
+   "tier": 2
+  },
+  {
+   "answer": "Pogo stick",
+   "tier": 2
+  },
+  {
+   "answer": "Etch A Sketch",
+   "tier": 2
+  },
+  {
+   "answer": "Rattle",
+   "aliases": [
+    "Baby rattle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fidget spinner",
+   "aliases": [
+    "Pop It",
+    "Fidget toy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Furby",
+   "aliases": [
+    "Furbies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tamagotchi",
+   "tier": 2
+  },
+  {
+   "answer": "Trampoline",
+   "tier": 2
+  },
+  {
+   "answer": "Swing",
+   "aliases": [
+    "Slide",
+    "See-saw",
+    "Cubby house",
+    "Sandpit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bucket and spade",
+   "tier": 2
+  },
+  {
+   "answer": "Toy soldier",
+   "aliases": [
+    "Toy soldiers",
+    "Tin soldier",
+    "Army men"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Puppet",
+   "aliases": [
+    "Puppets",
+    "Hand puppet",
+    "Glove puppet",
+    "Sock puppet",
+    "Marionette"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Drone",
+   "aliases": [
+    "Remote control helicopter",
+    "Toy plane"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Magic 8 Ball",
+   "aliases": [
+    "Magic eight ball"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mr. Potato Head",
+   "tier": 3
+  },
+  {
+   "answer": "Cabbage Patch Kids",
+   "aliases": [
+    "Cabbage Patch doll"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Polly Pocket",
+   "aliases": [
+    "Sylvanian Families",
+    "Calico Critters",
+    "My Little Pony",
+    "Care Bears",
+    "Trolls",
+    "Troll doll"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bratz",
+   "aliases": [
+    "American Girl",
+    "Baby Born"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Transformers",
+   "aliases": [
+    "He-Man",
+    "Masters of the Universe",
+    "Power Rangers",
+    "Teenage Mutant Ninja Turtles",
+    "Ninja Turtles"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hot Wheels track",
+   "aliases": [
+    "Scalextric",
+    "Slot cars"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Meccano",
+   "aliases": [
+    "K'Nex",
+    "Duplo",
+    "Mega Bloks",
+    "Lincoln Logs",
+    "Magnatiles"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tonka truck",
+   "aliases": [
+    "Tonka",
+    "Toy truck",
+    "Dump truck"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kaleidoscope",
+   "tier": 3
+  },
+  {
+   "answer": "Spirograph",
+   "tier": 3
+  },
+  {
+   "answer": "Lite-Brite",
+   "aliases": [
+    "Light-Brite"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stretch Armstrong",
+   "tier": 3
+  },
+  {
+   "answer": "Silly Putty",
+   "aliases": [
+    "Slime"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Squishy",
+   "aliases": [
+    "Squishies",
+    "Stress ball"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Paper plane",
+   "aliases": [
+    "Paper aeroplane",
+    "Paper airplane"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Water balloon",
+   "aliases": [
+    "Balloon",
+    "Balloons"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pinwheel",
+   "aliases": [
+    "Windmill",
+    "Whirligig"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hoop and stick",
+   "tier": 3
+  },
+  {
+   "answer": "Jacks",
+   "aliases": [
+    "Knucklebones"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cup and ball",
+   "aliases": [
+    "Kendama",
+    "Bilboquet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Russian doll",
+   "aliases": [
+    "Matryoshka",
+    "Nesting dolls",
+    "Stacking cups"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shape sorter",
+   "tier": 3
+  },
+  {
+   "answer": "Toy kitchen",
+   "aliases": [
+    "Play kitchen",
+    "Tea set"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Doctor's kit",
+   "aliases": [
+    "Toy tool set"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Walkie-talkie",
+   "aliases": [
+    "Walkie talkies"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stilts",
+   "tier": 3
+  },
+  {
+   "answer": "Hopscotch",
+   "tier": 3
+  },
+  {
+   "answer": "Glow stick",
+   "aliases": [
+    "Glow sticks"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Snow globe",
+   "tier": 3
+  },
+  {
+   "answer": "Model kit",
+   "aliases": [
+    "Airfix"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bluey toys",
+   "aliases": [
+    "Bluey",
+    "LOL Surprise",
+    "Shopkins",
+    "Beanie Babies",
+    "Beanie Baby",
+    "Funko Pop",
+    "Squishmallow",
+    "Squishmallows",
+    "Labubu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pokemon cards",
+   "aliases": [
+    "Trading cards",
+    "Football cards",
+    "Hatchimals"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gyroscope",
+   "tier": 3
+  },
+  {
+   "answer": "Zoetrope",
+   "aliases": [
+    "Thaumatrope"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Diabolo",
+   "aliases": [
+    "Devil sticks"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Clackers",
+   "aliases": [
+    "Lik-Lak"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tickle Me Elmo",
+   "tier": 4
+  },
+  {
+   "answer": "Weebles",
+   "tier": 4
+  },
+  {
+   "answer": "Speak & Spell",
+   "tier": 4
+  },
+  {
+   "answer": "View-Master",
+   "tier": 4
+  },
+  {
+   "answer": "Newton's cradle",
+   "tier": 4
+  },
+  {
+   "answer": "Cootie catcher",
+   "aliases": [
+    "Chatterbox",
+    "Fortune teller"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bop It",
+   "tier": 4
+  },
+  {
+   "answer": "Pet Rock",
+   "tier": 4
+  },
+  {
+   "answer": "Ouija board",
+   "tier": 5,
+   "lore": "Sold as a parlour game from 1890, marked with the alphabet, YES, NO and GOOD BYE."
+  },
+  {
+   "answer": "Lawn darts",
+   "aliases": [
+    "Jarts"
+   ],
+   "tier": 6,
+   "lore": "Heavy pointed darts thrown at a ring on the lawn. The United States banned their sale in 1988 after children were hurt."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Monopoly",
+   "aliases": [
+    "Chess",
+    "Scrabble",
+    "Cluedo",
+    "Uno",
+    "Snakes and ladders"
+   ],
+   "reason": "A game with rules, not a toy. The deep wants a plaything."
+  },
+  {
+   "answer": "Minecraft",
+   "aliases": [
+    "Fortnite",
+    "Mario",
+    "PlayStation",
+    "Xbox",
+    "Nintendo"
+   ],
+   "reason": "A video game. The deep wants something to hold."
+  },
+  {
+   "answer": "Toy",
+   "aliases": [
+    "Toys",
+    "Plaything"
+   ],
+   "reason": "Which one? The deep wants a name."
+  }
+ ],
+ "section": "Brands"
+}

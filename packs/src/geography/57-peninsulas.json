@@ -1,0 +1,1059 @@
+{
+ "id": "geography-peninsulas",
+ "text": "Name a peninsula.",
+ "category": "geography",
+ "flavor": "Land reaching out into the water like a long finger, pointing at something far out in the deep.",
+ "rules": "Any named peninsula, cape region or headland large enough to be called a peninsula, anywhere in the world.",
+ "answers": [
+  {
+   "answer": "Iberian Peninsula",
+   "aliases": [
+    "Iberia",
+    "Iberian"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Arabian Peninsula",
+   "aliases": [
+    "Arabia"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Florida",
+   "tier": 1
+  },
+  {
+   "answer": "Italian Peninsula",
+   "aliases": [
+    "Italy",
+    "Apennine Peninsula"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Korean Peninsula",
+   "aliases": [
+    "Korea"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cape York",
+   "aliases": [
+    "Cape York Peninsula"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Balkan Peninsula",
+   "aliases": [
+    "Balkans"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Scandinavian Peninsula",
+   "aliases": [
+    "Scandinavia"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gallipoli",
+   "aliases": [
+    "Gallipoli Peninsula"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mornington Peninsula",
+   "aliases": [
+    "Mornington"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Malay Peninsula",
+   "tier": 2
+  },
+  {
+   "answer": "Indochina",
+   "aliases": [
+    "Indochinese Peninsula"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Indian subcontinent",
+   "aliases": [
+    "Indian Peninsula",
+    "Deccan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sinai",
+   "aliases": [
+    "Sinai Peninsula"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crimea",
+   "aliases": [
+    "Crimean Peninsula"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kamchatka",
+   "tier": 2
+  },
+  {
+   "answer": "Baja California",
+   "aliases": [
+    "Baja"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yucatán",
+   "aliases": [
+    "Yucatán Peninsula"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alaska Peninsula",
+   "tier": 2
+  },
+  {
+   "answer": "Antarctic Peninsula",
+   "tier": 2
+  },
+  {
+   "answer": "Jutland",
+   "aliases": [
+    "Jylland"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peloponnese",
+   "aliases": [
+    "Peloponnesus",
+    "Morea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Anatolia",
+   "aliases": [
+    "Asia Minor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kola Peninsula",
+   "aliases": [
+    "Kola"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Labrador Peninsula",
+   "aliases": [
+    "Labrador"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nova Scotia",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Cod",
+   "tier": 2
+  },
+  {
+   "answer": "Delmarva",
+   "aliases": [
+    "Delmarva Peninsula"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Michigan",
+   "aliases": [
+    "Upper Peninsula",
+    "Lower Peninsula",
+    "UP"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eyre Peninsula",
+   "tier": 2
+  },
+  {
+   "answer": "Yorke Peninsula",
+   "tier": 2
+  },
+  {
+   "answer": "Fleurieu Peninsula",
+   "tier": 2
+  },
+  {
+   "answer": "Bellarine Peninsula",
+   "aliases": [
+    "Bellarine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wilsons Promontory",
+   "aliases": [
+    "Wilsons Prom"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Arnhem Land",
+   "tier": 2
+  },
+  {
+   "answer": "Tasman Peninsula",
+   "tier": 2
+  },
+  {
+   "answer": "Coromandel",
+   "aliases": [
+    "Coromandel Peninsula"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Banks Peninsula",
+   "tier": 2
+  },
+  {
+   "answer": "Otago Peninsula",
+   "tier": 2
+  },
+  {
+   "answer": "Cornwall",
+   "tier": 2
+  },
+  {
+   "answer": "Wirral",
+   "tier": 2
+  },
+  {
+   "answer": "Shandong Peninsula",
+   "aliases": [
+    "Shandong"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Liaodong Peninsula",
+   "aliases": [
+    "Liaodong"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Leizhou Peninsula",
+   "tier": 3
+  },
+  {
+   "answer": "Kowloon",
+   "tier": 3
+  },
+  {
+   "answer": "Taimyr Peninsula",
+   "aliases": [
+    "Taymyr"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chukotka",
+   "aliases": [
+    "Chukchi Peninsula"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yamal Peninsula",
+   "aliases": [
+    "Yamal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kanin Peninsula",
+   "tier": 3
+  },
+  {
+   "answer": "Kii Peninsula",
+   "tier": 3
+  },
+  {
+   "answer": "Izu Peninsula",
+   "aliases": [
+    "Izu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Boso Peninsula",
+   "aliases": [
+    "Bōsō"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Noto Peninsula",
+   "tier": 3
+  },
+  {
+   "answer": "Oga Peninsula",
+   "tier": 3
+  },
+  {
+   "answer": "Shiretoko Peninsula",
+   "aliases": [
+    "Shiretoko"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bataan",
+   "tier": 3
+  },
+  {
+   "answer": "Bicol Peninsula",
+   "aliases": [
+    "Bicol"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zamboanga Peninsula",
+   "tier": 3
+  },
+  {
+   "answer": "Bird's Head Peninsula",
+   "aliases": [
+    "Vogelkop",
+    "Doberai"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Huon Peninsula",
+   "tier": 3
+  },
+  {
+   "answer": "Papuan Peninsula",
+   "tier": 3
+  },
+  {
+   "answer": "Kathiawar",
+   "tier": 3
+  },
+  {
+   "answer": "Jaffna Peninsula",
+   "aliases": [
+    "Jaffna"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Musandam",
+   "aliases": [
+    "Musandam Peninsula"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Qatar",
+   "tier": 3
+  },
+  {
+   "answer": "Al-Faw",
+   "aliases": [
+    "Faw Peninsula"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Horn of Africa",
+   "aliases": [
+    "Somali Peninsula"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cape Peninsula",
+   "tier": 3
+  },
+  {
+   "answer": "Cap Bon",
+   "tier": 3
+  },
+  {
+   "answer": "Chalkidiki",
+   "tier": 3,
+   "aliases": [
+    "Halkidiki"
+   ]
+  },
+  {
+   "answer": "Mount Athos",
+   "tier": 3,
+   "aliases": [
+    "Athos"
+   ]
+  },
+  {
+   "answer": "Kassandra",
+   "tier": 3
+  },
+  {
+   "answer": "Sithonia",
+   "tier": 3
+  },
+  {
+   "answer": "Mani",
+   "aliases": [
+    "Mani Peninsula"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Istria",
+   "aliases": [
+    "Istrian Peninsula"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pelješac",
+   "tier": 3
+  },
+  {
+   "answer": "Gargano",
+   "tier": 3
+  },
+  {
+   "answer": "Salento",
+   "aliases": [
+    "Heel of Italy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sorrento Peninsula",
+   "aliases": [
+    "Amalfi Coast"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Calabria",
+   "tier": 3
+  },
+  {
+   "answer": "Cotentin",
+   "aliases": [
+    "Cotentin Peninsula",
+    "Cherbourg Peninsula"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brittany",
+   "aliases": [
+    "Armorica"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Quiberon",
+   "tier": 3
+  },
+  {
+   "answer": "Crozon",
+   "tier": 3
+  },
+  {
+   "answer": "Gibraltar",
+   "tier": 3
+  },
+  {
+   "answer": "Setúbal",
+   "aliases": [
+    "Setubal Peninsula"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lizard",
+   "aliases": [
+    "Lizard Peninsula"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gower",
+   "aliases": [
+    "Gower Peninsula"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Llŷn",
+   "aliases": [
+    "Lleyn",
+    "Llyn Peninsula"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kintyre",
+   "aliases": [
+    "Mull of Kintyre"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Black Isle",
+   "tier": 3
+  },
+  {
+   "answer": "Ards Peninsula",
+   "aliases": [
+    "Ards"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dingle Peninsula",
+   "aliases": [
+    "Dingle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Iveragh",
+   "aliases": [
+    "Ring of Kerry",
+    "Iveragh Peninsula"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Beara",
+   "aliases": [
+    "Beara Peninsula"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Howth",
+   "tier": 3
+  },
+  {
+   "answer": "Inishowen",
+   "tier": 3
+  },
+  {
+   "answer": "Snæfellsnes",
+   "tier": 3
+  },
+  {
+   "answer": "Reykjanes",
+   "tier": 3
+  },
+  {
+   "answer": "Hel Peninsula",
+   "aliases": [
+    "Hel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Curonian Spit",
+   "tier": 3
+  },
+  {
+   "answer": "Darss",
+   "aliases": [
+    "Fischland-Darss-Zingst"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Absheron",
+   "aliases": [
+    "Absheron Peninsula",
+    "Apsheron"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Taman Peninsula",
+   "aliases": [
+    "Taman"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kerch Peninsula",
+   "aliases": [
+    "Kerch"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gaspé",
+   "aliases": [
+    "Gaspé Peninsula"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Avalon Peninsula",
+   "tier": 3
+  },
+  {
+   "answer": "Bruce Peninsula",
+   "tier": 3
+  },
+  {
+   "answer": "Niagara Peninsula",
+   "tier": 3
+  },
+  {
+   "answer": "Seward Peninsula",
+   "tier": 3
+  },
+  {
+   "answer": "Kenai Peninsula",
+   "aliases": [
+    "Kenai"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Olympic Peninsula",
+   "tier": 3
+  },
+  {
+   "answer": "Monterey Peninsula",
+   "tier": 3
+  },
+  {
+   "answer": "San Francisco Peninsula",
+   "tier": 3
+  },
+  {
+   "answer": "Palos Verdes",
+   "tier": 3
+  },
+  {
+   "answer": "Door Peninsula",
+   "aliases": [
+    "Door County"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Keweenaw",
+   "tier": 3
+  },
+  {
+   "answer": "Virginia Peninsula",
+   "tier": 3
+  },
+  {
+   "answer": "Cape May",
+   "tier": 3
+  },
+  {
+   "answer": "Point Reyes",
+   "tier": 3
+  },
+  {
+   "answer": "Nicoya Peninsula",
+   "aliases": [
+    "Nicoya"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Osa Peninsula",
+   "aliases": [
+    "Osa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Azuero Peninsula",
+   "tier": 3
+  },
+  {
+   "answer": "Paraguaná",
+   "tier": 3
+  },
+  {
+   "answer": "Guajira",
+   "aliases": [
+    "La Guajira"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Valdés Peninsula",
+   "aliases": [
+    "Península Valdés"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brunswick Peninsula",
+   "tier": 3
+  },
+  {
+   "answer": "Taitao Peninsula",
+   "tier": 3
+  },
+  {
+   "answer": "Samaná",
+   "tier": 3
+  },
+  {
+   "answer": "Zapata Peninsula",
+   "tier": 3
+  },
+  {
+   "answer": "Dampier Peninsula",
+   "tier": 3
+  },
+  {
+   "answer": "Peron Peninsula",
+   "tier": 3
+  },
+  {
+   "answer": "Burrup Peninsula",
+   "tier": 3
+  },
+  {
+   "answer": "Cobourg Peninsula",
+   "tier": 3
+  },
+  {
+   "answer": "Freycinet Peninsula",
+   "tier": 3
+  },
+  {
+   "answer": "Forestier Peninsula",
+   "tier": 3
+  },
+  {
+   "answer": "Mahia Peninsula",
+   "tier": 3
+  },
+  {
+   "answer": "Karikari Peninsula",
+   "tier": 3
+  },
+  {
+   "answer": "Aupouri Peninsula",
+   "tier": 3
+  },
+  {
+   "answer": "Kaikōura Peninsula",
+   "tier": 3
+  },
+  {
+   "answer": "Tilligerry Peninsula",
+   "aliases": [
+    "Tomaree Peninsula"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Barrenjoey",
+   "tier": 3
+  },
+  {
+   "answer": "Redcliffe Peninsula",
+   "tier": 3
+  },
+  {
+   "answer": "Kalaupapa Peninsula",
+   "aliases": [
+    "Kalaupapa"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hoo Peninsula",
+   "aliases": [
+    "Hoo"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dengie",
+   "aliases": [
+    "Dengie Peninsula"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Isle of Purbeck",
+   "aliases": [
+    "Purbeck"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Isle of Portland",
+   "aliases": [
+    "Portland"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Isle of Thanet",
+   "aliases": [
+    "Thanet"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Furness",
+   "tier": 4
+  },
+  {
+   "answer": "Cartmel",
+   "tier": 4
+  },
+  {
+   "answer": "Holderness",
+   "tier": 4
+  },
+  {
+   "answer": "Spurn",
+   "aliases": [
+    "Spurn Head"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rhins of Galloway",
+   "aliases": [
+    "Rhinns"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ardnamurchan",
+   "tier": 4
+  },
+  {
+   "answer": "Knoydart",
+   "tier": 4
+  },
+  {
+   "answer": "Applecross",
+   "tier": 4
+  },
+  {
+   "answer": "Mizen",
+   "aliases": [
+    "Mizen Peninsula"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sheep's Head",
+   "tier": 4
+  },
+  {
+   "answer": "Loop Head",
+   "tier": 4
+  },
+  {
+   "answer": "Mullet Peninsula",
+   "aliases": [
+    "The Mullet"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cooley Peninsula",
+   "aliases": [
+    "Cooley"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sörve",
+   "tier": 4
+  },
+  {
+   "answer": "Hanko",
+   "tier": 4
+  },
+  {
+   "answer": "Porkkala",
+   "tier": 4
+  },
+  {
+   "answer": "Skagen",
+   "aliases": [
+    "Grenen"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Djursland",
+   "tier": 4
+  },
+  {
+   "answer": "Stevns",
+   "tier": 4
+  },
+  {
+   "answer": "Varanger",
+   "tier": 4
+  },
+  {
+   "answer": "Fosen",
+   "tier": 4
+  },
+  {
+   "answer": "Stadlandet",
+   "aliases": [
+    "Stad"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Södertörn",
+   "tier": 4
+  },
+  {
+   "answer": "Ras Mohammed",
+   "tier": 4
+  },
+  {
+   "answer": "Mangyshlak",
+   "aliases": [
+    "Mangystau"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Satsuma Peninsula",
+   "aliases": [
+    "Satsuma"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ōsumi",
+   "aliases": [
+    "Osumi Peninsula"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Shimokita Peninsula",
+   "aliases": [
+    "Shimokita"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tsugaru Peninsula",
+   "aliases": [
+    "Tsugaru"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Oshima Peninsula",
+   "tier": 4
+  },
+  {
+   "answer": "Kunisaki",
+   "tier": 4
+  },
+  {
+   "answer": "Ca Mau",
+   "aliases": [
+    "Cà Mau Peninsula"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Boothia Peninsula",
+   "aliases": [
+    "Boothia"
+   ],
+   "tier": 6,
+   "lore": "The northernmost tip of mainland North America, in Canada's Arctic. James Clark Ross found the north magnetic pole on its west coast in 1831."
+  },
+  {
+   "answer": "Cape Chelyuskin",
+   "aliases": [
+    "Chelyuskin"
+   ],
+   "tier": 6,
+   "lore": "The northernmost point of mainland Eurasia, at the tip of Russia's Taimyr Peninsula. It was first reached overland in 1742."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Peninsula",
+   "aliases": [
+    "Cape",
+    "Headland",
+    "Point",
+    "Isthmus",
+    "Spit",
+    "Island",
+    "Coast"
+   ],
+   "reason": "Which peninsula? The deep wants a name."
+  },
+  {
+   "answer": "Tasmania",
+   "aliases": [
+    "Madagascar",
+    "Great Britain",
+    "Sri Lanka",
+    "Sicily",
+    "Greenland"
+   ],
+   "reason": "An island, cut off by the sea all round."
+  },
+  {
+   "answer": "Panama",
+   "aliases": [
+    "Isthmus of Panama",
+    "Suez"
+   ],
+   "reason": "A narrow neck of land between two seas, an isthmus rather than a peninsula."
+  }
+ ],
+ "section": "World"
+}

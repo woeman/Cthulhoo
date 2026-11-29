@@ -1,0 +1,1026 @@
+{
+ "id": "history-cathedrals",
+ "text": "Name a famous cathedral.",
+ "category": "history",
+ "flavor": "Stone vaults, coloured glass, a hush that swallows footsteps. The organ's lowest note reaches even here.",
+ "rules": "Any real cathedral or great church commonly called a cathedral, basilica or minster, by its name or its city.",
+ "answers": [
+  {
+   "answer": "Notre-Dame",
+   "aliases": [
+    "Notre-Dame de Paris",
+    "Notre Dame Cathedral"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "St Paul's Cathedral",
+   "aliases": [
+    "St Pauls"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Westminster Abbey",
+   "aliases": [
+    "Westminster"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "St Peter's Basilica",
+   "aliases": [
+    "St Peter's"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sagrada Família",
+   "aliases": [
+    "La Sagrada Familia"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "St Basil's Cathedral",
+   "aliases": [
+    "St Basil's"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hagia Sophia",
+   "aliases": [
+    "Aya Sofya",
+    "Saint Sophia"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Canterbury Cathedral",
+   "aliases": [
+    "Canterbury"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "St Mary's Cathedral Sydney",
+   "aliases": [
+    "St Mary's Cathedral",
+    "St Mary's"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Duomo",
+   "aliases": [
+    "Florence Cathedral",
+    "Santa Maria del Fiore",
+    "Il Duomo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Milan Cathedral",
+   "aliases": [
+    "Duomo di Milano",
+    "Milan Duomo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cologne Cathedral",
+   "aliases": [
+    "Kölner Dom",
+    "Cologne"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chartres Cathedral",
+   "aliases": [
+    "Chartres"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Reims Cathedral",
+   "aliases": [
+    "Rheims Cathedral",
+    "Reims"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Seville Cathedral",
+   "aliases": [
+    "Seville"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Santiago de Compostela Cathedral",
+   "aliases": [
+    "Santiago de Compostela"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "St Mark's Basilica",
+   "aliases": [
+    "St Marks",
+    "San Marco"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "St Vitus Cathedral",
+   "aliases": [
+    "St Vitus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "St Stephen's Cathedral",
+   "aliases": [
+    "Stephansdom",
+    "St Stephens"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Berlin Cathedral",
+   "aliases": [
+    "Berliner Dom"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "York Minster",
+   "aliases": [
+    "York"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Durham Cathedral",
+   "aliases": [
+    "Durham"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Salisbury Cathedral",
+   "aliases": [
+    "Salisbury"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Winchester Cathedral",
+   "aliases": [
+    "Winchester"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lincoln Cathedral",
+   "aliases": [
+    "Lincoln"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ely Cathedral",
+   "aliases": [
+    "Ely"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wells Cathedral",
+   "aliases": [
+    "Wells"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "St Giles' Cathedral",
+   "aliases": [
+    "St Giles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coventry Cathedral",
+   "aliases": [
+    "Coventry"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Liverpool Cathedral",
+   "tier": 2
+  },
+  {
+   "answer": "Westminster Cathedral",
+   "tier": 2
+  },
+  {
+   "answer": "St Patrick's Cathedral Dublin",
+   "aliases": [
+    "St Patrick's"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Christ Church Cathedral Dublin",
+   "aliases": [
+    "Christ Church Dublin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "St Patrick's Cathedral New York",
+   "aliases": [
+    "St Patrick's New York"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Washington National Cathedral",
+   "aliases": [
+    "National Cathedral"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "St Paul's Cathedral Melbourne",
+   "tier": 2
+  },
+  {
+   "answer": "St Andrew's Cathedral Sydney",
+   "aliases": [
+    "St Andrew's"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Christchurch Cathedral",
+   "aliases": [
+    "Cardboard Cathedral"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cathedral of Christ the Saviour",
+   "tier": 2
+  },
+  {
+   "answer": "Brasília Cathedral",
+   "tier": 2
+  },
+  {
+   "answer": "Metropolitan Cathedral Mexico City",
+   "aliases": [
+    "Mexico City Metropolitan Cathedral"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "St Patrick's Cathedral Melbourne",
+   "tier": 3
+  },
+  {
+   "answer": "St John's Cathedral Brisbane",
+   "tier": 3
+  },
+  {
+   "answer": "St Stephen's Cathedral Brisbane",
+   "tier": 3
+  },
+  {
+   "answer": "St Peter's Cathedral Adelaide",
+   "tier": 3
+  },
+  {
+   "answer": "St Francis Xavier Cathedral Adelaide",
+   "tier": 3
+  },
+  {
+   "answer": "St George's Cathedral Perth",
+   "tier": 3
+  },
+  {
+   "answer": "St Mary's Cathedral Perth",
+   "tier": 3
+  },
+  {
+   "answer": "St David's Cathedral Hobart",
+   "tier": 3
+  },
+  {
+   "answer": "Christ Church Cathedral Darwin",
+   "tier": 3
+  },
+  {
+   "answer": "St Saviour's Cathedral Goulburn",
+   "tier": 3
+  },
+  {
+   "answer": "Christ Church Cathedral Newcastle",
+   "tier": 3
+  },
+  {
+   "answer": "St Christopher's Cathedral Canberra",
+   "tier": 3
+  },
+  {
+   "answer": "Wellington Cathedral",
+   "aliases": [
+    "Wellington Cathedral of St Paul"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Holy Trinity Cathedral Auckland",
+   "tier": 3
+  },
+  {
+   "answer": "St Paul's Cathedral Dunedin",
+   "tier": 3
+  },
+  {
+   "answer": "Exeter Cathedral",
+   "aliases": [
+    "Exeter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gloucester Cathedral",
+   "aliases": [
+    "Gloucester"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Worcester Cathedral",
+   "aliases": [
+    "Worcester"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hereford Cathedral",
+   "aliases": [
+    "Hereford"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Norwich Cathedral",
+   "aliases": [
+    "Norwich"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Peterborough Cathedral",
+   "aliases": [
+    "Peterborough"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rochester Cathedral",
+   "aliases": [
+    "Rochester"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chichester Cathedral",
+   "aliases": [
+    "Chichester"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "St Albans Cathedral",
+   "aliases": [
+    "St Albans"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lichfield Cathedral",
+   "aliases": [
+    "Lichfield"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ripon Cathedral",
+   "aliases": [
+    "Ripon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Southwark Cathedral",
+   "aliases": [
+    "Southwark"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Truro Cathedral",
+   "aliases": [
+    "Truro"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Guildford Cathedral",
+   "aliases": [
+    "Guildford"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bath Abbey",
+   "tier": 3
+  },
+  {
+   "answer": "Beverley Minster",
+   "tier": 3
+  },
+  {
+   "answer": "Southwell Minster",
+   "tier": 3
+  },
+  {
+   "answer": "Tewkesbury Abbey",
+   "tier": 3
+  },
+  {
+   "answer": "Glasgow Cathedral",
+   "tier": 3
+  },
+  {
+   "answer": "St Magnus Cathedral",
+   "tier": 3
+  },
+  {
+   "answer": "St Andrews Cathedral",
+   "tier": 3
+  },
+  {
+   "answer": "Elgin Cathedral",
+   "tier": 3
+  },
+  {
+   "answer": "Dunblane Cathedral",
+   "tier": 3
+  },
+  {
+   "answer": "St Davids Cathedral",
+   "tier": 3
+  },
+  {
+   "answer": "Llandaff Cathedral",
+   "tier": 3
+  },
+  {
+   "answer": "St Anne's Cathedral Belfast",
+   "aliases": [
+    "Belfast Cathedral"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Armagh Cathedral",
+   "tier": 3
+  },
+  {
+   "answer": "St Fin Barre's Cathedral",
+   "aliases": [
+    "St Finbarr's"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rock of Cashel",
+   "tier": 3
+  },
+  {
+   "answer": "Amiens Cathedral",
+   "aliases": [
+    "Amiens"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rouen Cathedral",
+   "aliases": [
+    "Rouen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Strasbourg Cathedral",
+   "aliases": [
+    "Strasbourg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bourges Cathedral",
+   "tier": 3
+  },
+  {
+   "answer": "Beauvais Cathedral",
+   "tier": 3
+  },
+  {
+   "answer": "Laon Cathedral",
+   "tier": 3
+  },
+  {
+   "answer": "Albi Cathedral",
+   "tier": 3
+  },
+  {
+   "answer": "Sacré-Cœur",
+   "tier": 3
+  },
+  {
+   "answer": "Mont-Saint-Michel Abbey",
+   "aliases": [
+    "Mont Saint Michel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Basilica of Lourdes",
+   "aliases": [
+    "Lourdes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sainte-Chapelle",
+   "tier": 3
+  },
+  {
+   "answer": "Aachen Cathedral",
+   "aliases": [
+    "Aachen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Speyer Cathedral",
+   "tier": 3
+  },
+  {
+   "answer": "Ulm Minster",
+   "aliases": [
+    "Ulmer Münster"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Freiburg Minster",
+   "tier": 3
+  },
+  {
+   "answer": "Frauenkirche",
+   "aliases": [
+    "Dresden Frauenkirche"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bamberg Cathedral",
+   "tier": 3
+  },
+  {
+   "answer": "Magdeburg Cathedral",
+   "tier": 3
+  },
+  {
+   "answer": "Antwerp Cathedral",
+   "tier": 3
+  },
+  {
+   "answer": "Utrecht Cathedral",
+   "aliases": [
+    "Dom Church"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Burgos Cathedral",
+   "tier": 3
+  },
+  {
+   "answer": "León Cathedral",
+   "tier": 3
+  },
+  {
+   "answer": "Toledo Cathedral",
+   "tier": 3
+  },
+  {
+   "answer": "Mezquita",
+   "aliases": [
+    "Mosque-Cathedral of Córdoba",
+    "Cordoba Mezquita"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Salamanca Cathedral",
+   "tier": 3
+  },
+  {
+   "answer": "Palma Cathedral",
+   "aliases": [
+    "La Seu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lisbon Cathedral",
+   "aliases": [
+    "Sé de Lisboa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pisa Cathedral",
+   "tier": 3
+  },
+  {
+   "answer": "Siena Cathedral",
+   "tier": 3
+  },
+  {
+   "answer": "Orvieto Cathedral",
+   "tier": 3
+  },
+  {
+   "answer": "Monreale Cathedral",
+   "aliases": [
+    "Monreale"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "St John Lateran",
+   "aliases": [
+    "Archbasilica of St John Lateran",
+    "Lateran"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Santa Maria Maggiore",
+   "tier": 3
+  },
+  {
+   "answer": "St Paul Outside the Walls",
+   "tier": 3
+  },
+  {
+   "answer": "St John's Co-Cathedral",
+   "aliases": [
+    "St John's Valletta"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "St Sava",
+   "aliases": [
+    "Church of Saint Sava"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alexander Nevsky Cathedral",
+   "tier": 3
+  },
+  {
+   "answer": "St Isaac's Cathedral",
+   "aliases": [
+    "St Isaac's"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kazan Cathedral",
+   "tier": 3
+  },
+  {
+   "answer": "Church of the Savior on Blood",
+   "aliases": [
+    "Saviour on Spilled Blood"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dormition Cathedral",
+   "aliases": [
+    "Cathedral of the Dormition"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "St Sophia Cathedral Kyiv",
+   "aliases": [
+    "Saint Sophia Kyiv"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Matthias Church",
+   "tier": 3
+  },
+  {
+   "answer": "Esztergom Basilica",
+   "aliases": [
+    "Esztergom"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wawel Cathedral",
+   "tier": 3
+  },
+  {
+   "answer": "Uppsala Cathedral",
+   "tier": 3
+  },
+  {
+   "answer": "Nidaros Cathedral",
+   "aliases": [
+    "Nidaros"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Roskilde Cathedral",
+   "tier": 3
+  },
+  {
+   "answer": "Helsinki Cathedral",
+   "tier": 3
+  },
+  {
+   "answer": "Hallgrímskirkja",
+   "tier": 3
+  },
+  {
+   "answer": "Etchmiadzin Cathedral",
+   "aliases": [
+    "Etchmiadzin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Church of the Holy Sepulchre",
+   "aliases": [
+    "Holy Sepulchre"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Church of the Nativity",
+   "tier": 3
+  },
+  {
+   "answer": "St Joseph's Oratory",
+   "tier": 3
+  },
+  {
+   "answer": "Notre-Dame Basilica Montreal",
+   "aliases": [
+    "Notre-Dame de Montréal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Basilica of Guadalupe",
+   "aliases": [
+    "Our Lady of Guadalupe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grace Cathedral",
+   "tier": 3
+  },
+  {
+   "answer": "Cathedral of St John the Divine",
+   "aliases": [
+    "St John the Divine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Crystal Cathedral",
+   "aliases": [
+    "Christ Cathedral"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cathedral Basilica of St Louis",
+   "tier": 3
+  },
+  {
+   "answer": "Havana Cathedral",
+   "tier": 3
+  },
+  {
+   "answer": "Lima Cathedral",
+   "tier": 3
+  },
+  {
+   "answer": "Cusco Cathedral",
+   "tier": 3
+  },
+  {
+   "answer": "Buenos Aires Metropolitan Cathedral",
+   "tier": 3
+  },
+  {
+   "answer": "Las Lajas",
+   "aliases": [
+    "Las Lajas Sanctuary"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Salt Cathedral of Zipaquirá",
+   "aliases": [
+    "Salt Cathedral",
+    "Zipaquira"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Basilica of Our Lady of Peace",
+   "aliases": [
+    "Yamoussoukro Basilica"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bete Giyorgis",
+   "aliases": [
+    "Church of St George Lalibela",
+    "Lalibela"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Manila Cathedral",
+   "tier": 3
+  },
+  {
+   "answer": "Saigon Notre-Dame",
+   "aliases": [
+    "Notre-Dame Cathedral Saigon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Se Cathedral Goa",
+   "aliases": [
+    "Basilica of Bom Jesus",
+    "Bom Jesus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "St Thomas Cathedral Mumbai",
+   "tier": 3
+  },
+  {
+   "answer": "Seoul Myeongdong Cathedral",
+   "aliases": [
+    "Myeongdong Cathedral"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "St Mary's Cathedral Tokyo",
+   "tier": 3
+  },
+  {
+   "answer": "Old St Paul's",
+   "tier": 4
+  },
+  {
+   "answer": "Old Sarum",
+   "tier": 4
+  },
+  {
+   "answer": "St Asaph Cathedral",
+   "tier": 4
+  },
+  {
+   "answer": "Bangor Cathedral",
+   "tier": 4
+  },
+  {
+   "answer": "Kilkenny Cathedral",
+   "aliases": [
+    "St Canice's",
+    "St Canice's Cathedral"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Clonmacnoise",
+   "tier": 4
+  },
+  {
+   "answer": "Cefalù Cathedral",
+   "tier": 4
+  },
+  {
+   "answer": "Trani Cathedral",
+   "tier": 4
+  },
+  {
+   "answer": "Lund Cathedral",
+   "tier": 4
+  },
+  {
+   "answer": "Turku Cathedral",
+   "tier": 4
+  },
+  {
+   "answer": "Svetitskhoveli",
+   "tier": 4
+  },
+  {
+   "answer": "St Michael's Golden-Domed",
+   "aliases": [
+    "St Michael's Golden-Domed Monastery"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Garðar",
+   "aliases": [
+    "Gardar Cathedral",
+    "Igaliku"
+   ],
+   "tier": 6,
+   "lore": "The ruined Norse cathedral of Greenland at Igaliku, seat of a bishop from the 1120s. Its last bishop to live there died around 1378."
+  },
+  {
+   "answer": "Ani Cathedral",
+   "aliases": [
+    "Cathedral of Ani"
+   ],
+   "tier": 6,
+   "lore": "A domed cathedral finished around 1001 in the ghost city of Ani, Turkey. Its architect Trdat also helped repair Hagia Sophia's dome."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Cathedral",
+   "aliases": [
+    "Church",
+    "Chapel",
+    "Abbey",
+    "Basilica",
+    "Minster",
+    "Temple",
+    "Mosque"
+   ],
+   "reason": "Which cathedral? The deep wants a name."
+  },
+  {
+   "answer": "Taj Mahal",
+   "aliases": [
+    "Blue Mosque",
+    "Dome of the Rock",
+    "Angkor Wat",
+    "Parthenon"
+   ],
+   "reason": "A great place of worship or tomb, but not a cathedral."
+  },
+  {
+   "answer": "Sistine Chapel",
+   "reason": "A chapel in the Vatican, not a cathedral. Which basilica stands beside it?"
+  }
+ ],
+ "section": "World"
+}

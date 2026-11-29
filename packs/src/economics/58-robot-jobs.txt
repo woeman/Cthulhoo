@@ -1,0 +1,46 @@
+id: economics-robot-jobs
+text: Name a job that robots, machines or AI might take over.
+flavor: The machines down here work without rest. Some of them used to be people. The deep forgets which.
+rules: Any job or task that machines, robots, computers or AI already do, or might plausibly do, in place of people.
+section: Business
+---
+1 Checkout operator | Cashier | Checkout | Self-checkout | Supermarket checkout
+1 Truck driver | Drivers | Taxi driver | Uber driver | Bus driver | Driving | Self-driving cars | Train driver
+1 Factory worker | Factory workers | Assembly line | Car factory | Manufacturing
+1 Call centre | Customer service | Call centre worker | Chatbots | Telemarketer | Telemarketing
+1 Delivery | Delivery driver | Postie | Courier | Drones | Delivery drones
+1 Cleaner | Cleaning | Vacuuming | Robot vacuum | Roomba | Lawn mowing | Robot lawn mower
+2 Bank teller | Tellers | ATM
+2 Data entry | Typist | Admin | Receptionist | Secretary | Filing
+2 Translator | Translation | Interpreter
+2 Writer | Copywriter | Journalist | Writing | Essays
+2 Artist | Graphic designer | Illustrator | Art | Designer
+2 Accountant | Bookkeeper | Bookkeeping | Tax agent | Payroll | Auditor
+2 Waiter | Waitress | Food delivery robot | Restaurant robots | Cook | Chef | Fast food worker | Burger flipper
+2 Warehouse worker | Packing | Picking | Forklift driver | Amazon warehouse
+2 Farmer | Fruit picker | Picking fruit | Milking | Milking cows | Robotic milking | Harvesting | Tractor driver
+2 Miner | Mining | Haul truck driver | Autonomous trucks
+2 Pilot | Pilots | Air traffic controller
+2 Programmer | Coder | Software developer | Coding
+2 Lawyer | Paralegal | Legal research
+2 Doctor | Radiologist | Reading X-rays | Surgeon | Robot surgery
+2 Pharmacist | Pharmacy | Dispensing medicine
+2 Teacher | Tutor | Marking | Exam marking
+2 Security guard | Security | Guards | Surveillance
+2 Soldier | Soldiers | Drones in war
+2 Librarian
+2 Travel agent | Booking agent
+2 Stock trader | Traders | Trading | Financial analyst | Financial adviser
+2 Toll booth operator | Toll collector | Parking inspector | Ticket inspector | Ticket seller
+2 Lifeguard | Lifesaver | Shark spotter | Shark-spotting drones
+2 Weather forecaster | Forecasting
+2 Proofreader | Editor | Spell checker
+2 Painter | Car painting | Welder | Welding | Bricklayer | Bricklaying robot
+2 Photographer | Camera operator | Sports commentator
+2 Musician | Composer | Singer | DJ
+2 Real estate agent | Insurance agent | Salesperson | Sales
+2 Newsreader | News presenter | Voice actor | Voiceovers | Narrator
+3 Lift operator | Elevator operator | Switchboard operator | Telephone operator :: Lifts and phone exchanges once needed human operators; automatic lifts and exchanges replaced almost all of them in the 1900s.
+3 Coal miner | Underground miner
+6 Sheep shearer | Shearing | Sheep shearing :: Engineers at the University of Western Australia built Oracle, an experimental sheep-shearing robot, in the 1970s and 80s. Human shearers are still faster.
+x Robot | Robots | AI | Computer | Machine | Everyone | All jobs :: That's the thing taking the job. Name the job.

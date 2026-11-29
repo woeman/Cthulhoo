@@ -1,0 +1,1864 @@
+{
+ "id": "history-cold-war",
+ "text": "Name something from the Cold War.",
+ "category": "history",
+ "flavor": "Two great powers, a long nervous silence, fingers over buttons. Submarines prowled the dark, listening.",
+ "rules": "Any event, crisis, leader, spy, place, weapon, treaty, alliance or term tied to the Cold War, roughly 1947 to 1991.",
+ "answers": [
+  {
+   "answer": "Berlin Wall",
+   "aliases": [
+    "The Wall",
+    "Fall of the Berlin Wall"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cuban Missile Crisis",
+   "aliases": [
+    "October Crisis",
+    "Missile crisis"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Space Race",
+   "tier": 1
+  },
+  {
+   "answer": "Iron Curtain",
+   "tier": 1
+  },
+  {
+   "answer": "Nuclear weapons",
+   "aliases": [
+    "Nukes",
+    "Atomic bomb",
+    "Atom bomb",
+    "A-bomb",
+    "Nuclear bomb",
+    "Hydrogen bomb",
+    "H-bomb",
+    "Nuclear arms"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Arms race",
+   "aliases": [
+    "Nuclear arms race"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "USSR",
+   "aliases": [
+    "Soviet Union",
+    "Soviets",
+    "CCCP"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "KGB",
+   "tier": 1
+  },
+  {
+   "answer": "CIA",
+   "tier": 1
+  },
+  {
+   "answer": "Sputnik",
+   "aliases": [
+    "Sputnik 1"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Korean War",
+   "aliases": [
+    "Korea"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Vietnam War",
+   "aliases": [
+    "Vietnam"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "United States",
+   "aliases": [
+    "USA",
+    "America",
+    "US",
+    "United States of America"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "China",
+   "aliases": [
+    "People's Republic of China",
+    "PRC"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cuba",
+   "tier": 3
+  },
+  {
+   "answer": "Russia",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Strictly it was the Soviet Union back then, with Russia the biggest part. Close enough."
+    }
+   ]
+  },
+  {
+   "answer": "James Bond",
+   "tier": 3,
+   "aliases": [
+    "007"
+   ],
+   "lenient": [
+    {
+     "line": "Fiction from the era rather than history, but it breathed the same air. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "George Smiley",
+   "tier": 3,
+   "aliases": [
+    "Smiley"
+   ],
+   "lenient": [
+    {
+     "line": "Fiction from the era rather than history, but it breathed the same air. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Dr. Strangelove",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Fiction from the era rather than history, but it breathed the same air. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Rocky IV",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Fiction from the era rather than history, but it breathed the same air. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "The Spy Who Came in from the Cold",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Fiction from the era rather than history, but it breathed the same air. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Mutually assured destruction",
+   "aliases": [
+    "MAD"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Checkpoint Charlie",
+   "tier": 2
+  },
+  {
+   "answer": "Berlin Airlift",
+   "aliases": [
+    "Berlin Blockade"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "NATO",
+   "tier": 2
+  },
+  {
+   "answer": "Warsaw Pact",
+   "tier": 2
+  },
+  {
+   "answer": "Red Scare",
+   "aliases": [
+    "McCarthyism",
+    "Joseph McCarthy",
+    "McCarthy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Domino theory",
+   "tier": 3
+  },
+  {
+   "answer": "Containment",
+   "tier": 3
+  },
+  {
+   "answer": "Truman Doctrine",
+   "tier": 3
+  },
+  {
+   "answer": "Marshall Plan",
+   "tier": 2
+  },
+  {
+   "answer": "Bay of Pigs",
+   "aliases": [
+    "Bay of Pigs invasion"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "U-2 incident",
+   "aliases": [
+    "U-2",
+    "Gary Powers",
+    "Francis Gary Powers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hotline",
+   "aliases": [
+    "Red telephone",
+    "Moscow-Washington hotline",
+    "Red phone"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Duck and cover",
+   "tier": 3
+  },
+  {
+   "answer": "Fallout shelter",
+   "aliases": [
+    "Bomb shelter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Détente",
+   "tier": 3
+  },
+  {
+   "answer": "Glasnost",
+   "tier": 2
+  },
+  {
+   "answer": "Perestroika",
+   "tier": 2
+  },
+  {
+   "answer": "Mikhail Gorbachev",
+   "aliases": [
+    "Gorbachev",
+    "Gorby"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ronald Reagan",
+   "aliases": [
+    "Reagan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nikita Khrushchev",
+   "aliases": [
+    "Khrushchev",
+    "Kruschev",
+    "Krushchev"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "John F. Kennedy",
+   "aliases": [
+    "JFK",
+    "Kennedy",
+    "John Kennedy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Joseph Stalin",
+   "aliases": [
+    "Stalin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Harry Truman",
+   "aliases": [
+    "Truman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Richard Nixon",
+   "aliases": [
+    "Nixon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fidel Castro",
+   "aliases": [
+    "Castro"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Che Guevara",
+   "aliases": [
+    "Che"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mao Zedong",
+   "aliases": [
+    "Mao",
+    "Chairman Mao",
+    "Mao Tse-tung"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ho Chi Minh",
+   "tier": 3
+  },
+  {
+   "answer": "Leonid Brezhnev",
+   "aliases": [
+    "Brezhnev"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Margaret Thatcher",
+   "aliases": [
+    "Thatcher",
+    "Iron Lady"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lech Wałęsa",
+   "aliases": [
+    "Walesa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Solidarity",
+   "aliases": [
+    "Solidarność"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Prague Spring",
+   "tier": 3
+  },
+  {
+   "answer": "Hungarian Revolution",
+   "aliases": [
+    "1956 Hungarian uprising",
+    "Hungarian uprising"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yuri Gagarin",
+   "aliases": [
+    "Gagarin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Moon landing",
+   "aliases": [
+    "Apollo 11",
+    "Apollo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Star Wars",
+   "aliases": [
+    "Strategic Defense Initiative",
+    "SDI"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chernobyl",
+   "tier": 2
+  },
+  {
+   "answer": "Afghan war",
+   "aliases": [
+    "Soviet-Afghan War",
+    "Soviet war in Afghanistan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Proxy war",
+   "tier": 3
+  },
+  {
+   "answer": "East Germany",
+   "aliases": [
+    "GDR",
+    "DDR",
+    "German Democratic Republic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "West Germany",
+   "aliases": [
+    "FRG",
+    "BRD",
+    "Federal Republic of Germany"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stasi",
+   "tier": 2
+  },
+  {
+   "answer": "MI6",
+   "tier": 3
+  },
+  {
+   "answer": "Cambridge Five",
+   "aliases": [
+    "Kim Philby",
+    "Philby",
+    "Guy Burgess",
+    "Donald Maclean",
+    "Anthony Blunt",
+    "John Cairncross"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rosenbergs",
+   "aliases": [
+    "Julius Rosenberg",
+    "Ethel Rosenberg",
+    "Julius and Ethel Rosenberg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Petrov Affair",
+   "aliases": [
+    "Vladimir Petrov",
+    "Evdokia Petrov"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tear down this wall",
+   "tier": 3
+  },
+  {
+   "answer": "Ich bin ein Berliner",
+   "tier": 3
+  },
+  {
+   "answer": "Reykjavík Summit",
+   "tier": 3
+  },
+  {
+   "answer": "Yalta",
+   "aliases": [
+    "Yalta Conference"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Potsdam",
+   "aliases": [
+    "Potsdam Conference"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Iron Curtain speech",
+   "aliases": [
+    "Fulton speech"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Communism",
+   "aliases": [
+    "Communist",
+    "Communists",
+    "Reds"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Capitalism",
+   "tier": 2
+  },
+  {
+   "answer": "Superpower",
+   "aliases": [
+    "Superpowers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "ICBM",
+   "aliases": [
+    "Intercontinental ballistic missile"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Doomsday Clock",
+   "tier": 3
+  },
+  {
+   "answer": "Nuclear test",
+   "aliases": [
+    "Bikini Atoll",
+    "Castle Bravo",
+    "Maralinga",
+    "Monte Bello Islands"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tsar Bomba",
+   "tier": 3
+  },
+  {
+   "answer": "Polaris",
+   "aliases": [
+    "Trident",
+    "Minuteman",
+    "Titan missile",
+    "Pershing II",
+    "SS-20"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nuclear submarine",
+   "aliases": [
+    "Ballistic missile submarine",
+    "K-19",
+    "Typhoon class"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pine Gap",
+   "tier": 3
+  },
+  {
+   "answer": "Woomera",
+   "tier": 3
+  },
+  {
+   "answer": "ANZUS",
+   "aliases": [
+    "ANZUS Treaty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "SEATO",
+   "tier": 3
+  },
+  {
+   "answer": "CENTO",
+   "aliases": [
+    "Baghdad Pact"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Non-Aligned Movement",
+   "aliases": [
+    "Non-aligned"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Comecon",
+   "tier": 3
+  },
+  {
+   "answer": "Cominform",
+   "tier": 3
+  },
+  {
+   "answer": "Eastern Bloc",
+   "aliases": [
+    "Soviet Bloc",
+    "East Bloc"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Satellite state",
+   "aliases": [
+    "Satellite states"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Third World",
+   "tier": 3
+  },
+  {
+   "answer": "SALT",
+   "aliases": [
+    "SALT I",
+    "SALT II",
+    "Strategic Arms Limitation Talks"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "START",
+   "aliases": [
+    "START I",
+    "Strategic Arms Reduction Treaty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "INF Treaty",
+   "aliases": [
+    "Intermediate-Range Nuclear Forces Treaty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nuclear Non-Proliferation Treaty",
+   "aliases": [
+    "NPT",
+    "Non-Proliferation Treaty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Partial Test Ban Treaty",
+   "aliases": [
+    "Test Ban Treaty",
+    "Limited Test Ban Treaty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anti-Ballistic Missile Treaty",
+   "aliases": [
+    "ABM Treaty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Helsinki Accords",
+   "aliases": [
+    "Helsinki Final Act"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kitchen Debate",
+   "tier": 3
+  },
+  {
+   "answer": "Sino-Soviet split",
+   "tier": 3
+  },
+  {
+   "answer": "Ping-pong diplomacy",
+   "tier": 3
+  },
+  {
+   "answer": "Nixon in China",
+   "aliases": [
+    "Nixon visit to China"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Khrushchev shoe-banging",
+   "aliases": [
+    "Shoe banging",
+    "Shoe incident"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "We will bury you",
+   "tier": 3
+  },
+  {
+   "answer": "Secret Speech",
+   "aliases": [
+    "On the Cult of Personality"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Able Archer",
+   "aliases": [
+    "Able Archer 83"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stanislav Petrov",
+   "aliases": [
+    "Petrov incident",
+    "1983 false alarm"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vasili Arkhipov",
+   "aliases": [
+    "Arkhipov"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Korean Air Lines Flight 007",
+   "aliases": [
+    "KAL 007"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pueblo incident",
+   "aliases": [
+    "USS Pueblo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gulf of Tonkin incident",
+   "aliases": [
+    "Gulf of Tonkin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tet Offensive",
+   "aliases": [
+    "Tet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fall of Saigon",
+   "aliases": [
+    "Saigon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Khmer Rouge",
+   "aliases": [
+    "Pol Pot"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Iran-Contra affair",
+   "aliases": [
+    "Iran-Contra",
+    "Oliver North"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Contras",
+   "aliases": [
+    "Sandinistas",
+    "Nicaragua"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Operation Condor",
+   "tier": 3
+  },
+  {
+   "answer": "Grenada invasion",
+   "aliases": [
+    "Invasion of Grenada",
+    "Operation Urgent Fury"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Suez Crisis",
+   "aliases": [
+    "Suez"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Berlin Crisis",
+   "aliases": [
+    "Berlin crisis of 1961"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Malayan Emergency",
+   "tier": 3
+  },
+  {
+   "answer": "Konfrontasi",
+   "aliases": [
+    "Indonesia-Malaysia confrontation"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Greek Civil War",
+   "tier": 3
+  },
+  {
+   "answer": "Chinese Civil War",
+   "tier": 3
+  },
+  {
+   "answer": "Angolan Civil War",
+   "aliases": [
+    "Angola"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ogaden War",
+   "tier": 3
+  },
+  {
+   "answer": "Velvet Revolution",
+   "tier": 3
+  },
+  {
+   "answer": "Baltic Way",
+   "tier": 3
+  },
+  {
+   "answer": "Pan-European Picnic",
+   "tier": 3
+  },
+  {
+   "answer": "Romanian Revolution",
+   "aliases": [
+    "Ceaușescu",
+    "Nicolae Ceaușescu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tiananmen Square",
+   "aliases": [
+    "Tiananmen",
+    "Tiananmen protests"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "August coup",
+   "aliases": [
+    "1991 coup",
+    "Soviet coup attempt"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Boris Yeltsin",
+   "aliases": [
+    "Yeltsin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Erich Honecker",
+   "aliases": [
+    "Honecker"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Walter Ulbricht",
+   "aliases": [
+    "Ulbricht"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Willy Brandt",
+   "aliases": [
+    "Brandt",
+    "Ostpolitik"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Helmut Kohl",
+   "aliases": [
+    "Kohl"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Konrad Adenauer",
+   "aliases": [
+    "Adenauer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Josip Broz Tito",
+   "aliases": [
+    "Tito",
+    "Yugoslavia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Enver Hoxha",
+   "aliases": [
+    "Hoxha"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Imre Nagy",
+   "tier": 3
+  },
+  {
+   "answer": "Alexander Dubček",
+   "aliases": [
+    "Dubcek"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Václav Havel",
+   "aliases": [
+    "Havel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pope John Paul II",
+   "aliases": [
+    "John Paul II"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kim Il Sung",
+   "tier": 3
+  },
+  {
+   "answer": "Syngman Rhee",
+   "tier": 3
+  },
+  {
+   "answer": "Chiang Kai-shek",
+   "tier": 3
+  },
+  {
+   "answer": "Zhou Enlai",
+   "aliases": [
+    "Chou En-lai"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Deng Xiaoping",
+   "tier": 3
+  },
+  {
+   "answer": "Dwight Eisenhower",
+   "aliases": [
+    "Eisenhower",
+    "Ike"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lyndon Johnson",
+   "aliases": [
+    "LBJ",
+    "Lyndon B Johnson"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gerald Ford",
+   "tier": 3
+  },
+  {
+   "answer": "Jimmy Carter",
+   "aliases": [
+    "Carter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "George H. W. Bush",
+   "aliases": [
+    "George Bush Senior",
+    "Bush Senior"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Henry Kissinger",
+   "aliases": [
+    "Kissinger"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Foster Dulles",
+   "aliases": [
+    "Dulles",
+    "Allen Dulles"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "J. Edgar Hoover",
+   "aliases": [
+    "Edgar Hoover",
+    "Hoover"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Douglas MacArthur",
+   "aliases": [
+    "MacArthur"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Winston Churchill",
+   "aliases": [
+    "Churchill"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Clement Attlee",
+   "aliases": [
+    "Attlee"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Harold Macmillan",
+   "aliases": [
+    "Macmillan",
+    "Supermac"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Robert Menzies",
+   "aliases": [
+    "Menzies"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yuri Andropov",
+   "aliases": [
+    "Andropov"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Konstantin Chernenko",
+   "aliases": [
+    "Chernenko"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lavrentiy Beria",
+   "aliases": [
+    "Beria"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Andrei Gromyko",
+   "aliases": [
+    "Gromyko"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eduard Shevardnadze",
+   "aliases": [
+    "Shevardnadze"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Andrei Sakharov",
+   "aliases": [
+    "Sakharov"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aleksandr Solzhenitsyn",
+   "aliases": [
+    "Solzhenitsyn"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gulag",
+   "tier": 3
+  },
+  {
+   "answer": "Dissident",
+   "aliases": [
+    "Dissidents",
+    "Samizdat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Refusenik",
+   "aliases": [
+    "Refuseniks"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Defector",
+   "aliases": [
+    "Defection",
+    "Rudolf Nureyev",
+    "Nureyev"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bobby Fischer",
+   "aliases": [
+    "Boris Spassky",
+    "Fischer v Spassky",
+    "Match of the Century"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Miracle on Ice",
+   "tier": 3
+  },
+  {
+   "answer": "Olympic boycott",
+   "aliases": [
+    "1980 Olympic boycott",
+    "1984 Olympic boycott",
+    "Moscow Olympics boycott"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Laika",
+   "tier": 3
+  },
+  {
+   "answer": "Vostok 1",
+   "aliases": [
+    "Vostok"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Explorer 1",
+   "tier": 3
+  },
+  {
+   "answer": "Apollo-Soyuz",
+   "aliases": [
+    "Apollo-Soyuz Test Project"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "NASA",
+   "tier": 3
+  },
+  {
+   "answer": "Mir",
+   "tier": 3
+  },
+  {
+   "answer": "Valentina Tereshkova",
+   "aliases": [
+    "Tereshkova"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alexei Leonov",
+   "aliases": [
+    "Leonov"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wernher von Braun",
+   "aliases": [
+    "von Braun"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sergei Korolev",
+   "aliases": [
+    "Korolev"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lunokhod",
+   "tier": 3
+  },
+  {
+   "answer": "Vela incident",
+   "tier": 3
+  },
+  {
+   "answer": "Bomber gap",
+   "aliases": [
+    "Missile gap"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "SR-71 Blackbird",
+   "aliases": [
+    "SR-71",
+    "Blackbird"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "MiG",
+   "aliases": [
+    "MiG-15",
+    "MiG-21",
+    "MiG-29"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Espionage",
+   "aliases": [
+    "Spying",
+    "Spy",
+    "Spies",
+    "Double agent",
+    "Sleeper agent"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aldrich Ames",
+   "aliases": [
+    "Ames"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Robert Hanssen",
+   "aliases": [
+    "Hanssen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oleg Gordievsky",
+   "aliases": [
+    "Gordievsky"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oleg Penkovsky",
+   "aliases": [
+    "Penkovsky"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rudolf Abel",
+   "aliases": [
+    "Bridge of Spies",
+    "Glienicke Bridge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Klaus Fuchs",
+   "aliases": [
+    "Fuchs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alger Hiss",
+   "aliases": [
+    "Hiss"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Whittaker Chambers",
+   "tier": 3
+  },
+  {
+   "answer": "Hollywood Ten",
+   "aliases": [
+    "Hollywood blacklist",
+    "Blacklist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "HUAC",
+   "aliases": [
+    "House Un-American Activities Committee"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Venona",
+   "aliases": [
+    "Venona project"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Operation Gold",
+   "aliases": [
+    "Berlin Tunnel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gladio",
+   "aliases": [
+    "Operation Gladio"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Radio Free Europe",
+   "aliases": [
+    "Voice of America"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Propaganda",
+   "tier": 3
+  },
+  {
+   "answer": "Agent Orange",
+   "tier": 3
+  },
+  {
+   "answer": "Napalm",
+   "tier": 3
+  },
+  {
+   "answer": "Ho Chi Minh Trail",
+   "tier": 3
+  },
+  {
+   "answer": "DMZ",
+   "aliases": [
+    "Demilitarized Zone",
+    "38th parallel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Panmunjom",
+   "tier": 3
+  },
+  {
+   "answer": "Inchon",
+   "aliases": [
+    "Incheon",
+    "Battle of Inchon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kapyong",
+   "aliases": [
+    "Battle of Kapyong"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Long Tan",
+   "aliases": [
+    "Battle of Long Tan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Conscription",
+   "aliases": [
+    "National Service",
+    "Draft",
+    "Birthday ballot"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Moratorium",
+   "aliases": [
+    "Vietnam Moratorium",
+    "Anti-war protests"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brezhnev Doctrine",
+   "tier": 3
+  },
+  {
+   "answer": "Reagan Doctrine",
+   "tier": 3
+  },
+  {
+   "answer": "Eisenhower Doctrine",
+   "tier": 3
+  },
+  {
+   "answer": "Nixon Doctrine",
+   "aliases": [
+    "Guam Doctrine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Carter Doctrine",
+   "tier": 3
+  },
+  {
+   "answer": "Peaceful coexistence",
+   "tier": 3
+  },
+  {
+   "answer": "Brinkmanship",
+   "tier": 3
+  },
+  {
+   "answer": "Massive retaliation",
+   "tier": 3
+  },
+  {
+   "answer": "Deterrence",
+   "aliases": [
+    "Nuclear deterrence"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Second strike",
+   "tier": 3
+  },
+  {
+   "answer": "First strike",
+   "tier": 3
+  },
+  {
+   "answer": "Nuclear winter",
+   "tier": 3
+  },
+  {
+   "answer": "CND",
+   "aliases": [
+    "Campaign for Nuclear Disarmament"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Greenham Common",
+   "tier": 3
+  },
+  {
+   "answer": "Bunker",
+   "aliases": [
+    "Diefenbunker",
+    "Cheyenne Mountain",
+    "Burlington bunker"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "NORAD",
+   "tier": 3
+  },
+  {
+   "answer": "DEFCON",
+   "aliases": [
+    "DEFCON 2"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Strategic Air Command",
+   "aliases": [
+    "SAC"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Operation Ajax",
+   "aliases": [
+    "1953 Iranian coup"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Operation PBSuccess",
+   "aliases": [
+    "1954 Guatemalan coup"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Congo Crisis",
+   "aliases": [
+    "Patrice Lumumba",
+    "Lumumba"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Chilean coup",
+   "aliases": [
+    "Salvador Allende",
+    "Allende",
+    "Augusto Pinochet",
+    "Pinochet"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Taiwan Strait Crisis",
+   "aliases": [
+    "Quemoy",
+    "Matsu"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "East German uprising",
+   "aliases": [
+    "1953 uprising",
+    "June 17 uprising"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Poznań protests",
+   "aliases": [
+    "Poznan 1956"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Martial law in Poland",
+   "aliases": [
+    "Jaruzelski",
+    "Wojciech Jaruzelski"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gdańsk Shipyard",
+   "aliases": [
+    "Lenin Shipyard"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Charter 77",
+   "tier": 4
+  },
+  {
+   "answer": "Sinatra Doctrine",
+   "tier": 4
+  },
+  {
+   "answer": "Two plus Four",
+   "aliases": [
+    "Two Plus Four Treaty",
+    "German reunification",
+    "Reunification"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Belavezha Accords",
+   "aliases": [
+    "CIS"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Trabant",
+   "aliases": [
+    "Trabi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lada",
+   "tier": 4
+  },
+  {
+   "answer": "Ostalgie",
+   "tier": 4
+  },
+  {
+   "answer": "Tempelhof",
+   "aliases": [
+    "Candy bombers",
+    "Raisin bombers",
+    "Gail Halvorsen"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Teufelsberg",
+   "tier": 4
+  },
+  {
+   "answer": "Spandau",
+   "tier": 4
+  },
+  {
+   "answer": "Hohenschönhausen",
+   "tier": 4
+  },
+  {
+   "answer": "Mitrokhin Archive",
+   "aliases": [
+    "Vasili Mitrokhin",
+    "Mitrokhin"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gouzenko Affair",
+   "aliases": [
+    "Igor Gouzenko",
+    "Gouzenko"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Profumo affair",
+   "aliases": [
+    "John Profumo",
+    "Profumo"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Portland Spy Ring",
+   "tier": 4
+  },
+  {
+   "answer": "Bulgarian umbrella",
+   "aliases": [
+    "Georgi Markov",
+    "Markov"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "SMERSH",
+   "tier": 4
+  },
+  {
+   "answer": "GRU",
+   "tier": 4
+  },
+  {
+   "answer": "Iron Felix",
+   "aliases": [
+    "Felix Dzerzhinsky",
+    "Dzerzhinsky"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lubyanka",
+   "tier": 4
+  },
+  {
+   "answer": "Kyshtym disaster",
+   "aliases": [
+    "Kyshtym"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Semipalatinsk",
+   "aliases": [
+    "Polygon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Novaya Zemlya",
+   "tier": 4
+  },
+  {
+   "answer": "Thule",
+   "aliases": [
+    "Thule Air Base"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Palomares",
+   "aliases": [
+    "Palomares incident"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Goldsboro",
+   "aliases": [
+    "Goldsboro B-52 crash"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Operation Chrome Dome",
+   "aliases": [
+    "Chrome Dome"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "DEW Line",
+   "aliases": [
+    "Distant Early Warning Line"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Project Iceworm",
+   "aliases": [
+    "Camp Century"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Operation Paperclip",
+   "aliases": [
+    "Paperclip"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mercury Seven",
+   "tier": 4
+  },
+  {
+   "answer": "The Thing",
+   "aliases": [
+    "Great Seal bug"
+   ],
+   "tier": 6,
+   "lore": "A listening device hidden inside a carved wooden Great Seal given to the US ambassador in Moscow in 1945. Powered by radio waves alone, it went unnoticed for seven years."
+  },
+  {
+   "answer": "Ivy Bells",
+   "aliases": [
+    "Operation Ivy Bells"
+   ],
+   "tier": 6,
+   "lore": "A US Navy operation that tapped a Soviet undersea communications cable in the Sea of Okhotsk in the 1970s, using divers from a submarine."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "War",
+   "aliases": [
+    "World War",
+    "World War II",
+    "WW2",
+    "World War One",
+    "WW1"
+   ],
+   "reason": "A hot war, not the cold one."
+  },
+  {
+   "answer": "Cold",
+   "aliases": [
+    "Ice",
+    "Winter",
+    "Snow",
+    "Frozen"
+   ],
+   "reason": "A different sort of cold. The deep wants the history."
+  }
+ ],
+ "section": "World"
+}

@@ -1,0 +1,757 @@
+{
+ "id": "languages-cockney-rhyming-slang",
+ "text": "Give an example of Cockney rhyming slang.",
+ "category": "language",
+ "flavor": "Use your loaf and mind the frog and toad. Down here, a word means whatever it rhymes with.",
+ "rules": "Any rhyming slang phrase, Cockney or Australian, in full or in its short form. The meaning alone does not count.",
+ "answers": [
+  {
+   "answer": "Apples and pears",
+   "aliases": [
+    "Apples and pairs",
+    "Apples"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dog and bone",
+   "tier": 1
+  },
+  {
+   "answer": "Trouble and strife",
+   "aliases": [
+    "Trouble"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Plates of meat",
+   "aliases": [
+    "Plates",
+    "Plates o' meat"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Butcher's hook",
+   "aliases": [
+    "Butcher's",
+    "Have a butcher's",
+    "Take a butcher's"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Adam and Eve",
+   "aliases": [
+    "Would you Adam and Eve it"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Loaf of bread",
+   "aliases": [
+    "Loaf",
+    "Use your loaf"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Frog and toad",
+   "tier": 1
+  },
+  {
+   "answer": "Barnet Fair",
+   "aliases": [
+    "Barnet"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Whistle and flute",
+   "aliases": [
+    "Whistle"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Porky pies",
+   "aliases": [
+    "Porkies",
+    "Pork pies",
+    "Porky pie",
+    "Telling porkies"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rosie Lee",
+   "aliases": [
+    "Rosy Lee",
+    "Rosie"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Captain Cook",
+   "aliases": [
+    "Have a Captain Cook",
+    "Captain Cooks"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mince pies",
+   "aliases": [
+    "Minces"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boat race",
+   "aliases": [
+    "Boat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hampstead Heath",
+   "aliases": [
+    "Hampsteads"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "North and south",
+   "tier": 2
+  },
+  {
+   "answer": "Daisy roots",
+   "aliases": [
+    "Daisies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Syrup of figs",
+   "aliases": [
+    "Syrup"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jam jar",
+   "aliases": [
+    "Jam jars"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pen and ink",
+   "tier": 2
+  },
+  {
+   "answer": "Bread and honey",
+   "aliases": [
+    "Bread"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bees and honey",
+   "aliases": [
+    "Bees"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chalk Farm",
+   "aliases": [
+    "Chalk Farms"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dicky bird",
+   "aliases": [
+    "Dickie bird",
+    "Not a dicky bird"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tea leaf",
+   "aliases": [
+    "Tea leaves"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bubble and squeak",
+   "aliases": [
+    "Bubble"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cream crackered",
+   "aliases": [
+    "Cream crackers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jack Jones",
+   "aliases": [
+    "On your Jack",
+    "On your Jack Jones"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pete Tong",
+   "aliases": [
+    "It's all gone Pete Tong"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ruby Murray",
+   "aliases": [
+    "Ruby"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lionel Blairs",
+   "aliases": [
+    "Lionels"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hank Marvin",
+   "aliases": [
+    "Hank"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Half-inch",
+   "aliases": [
+    "Half-inched"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rabbit and pork",
+   "aliases": [
+    "Rabbit",
+    "Rabbiting on"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Joanna",
+   "tier": 2
+  },
+  {
+   "answer": "China plate",
+   "aliases": [
+    "China",
+    "Me old china"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sky rocket",
+   "aliases": [
+    "Sky"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Skin and blister",
+   "aliases": [
+    "Skin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Currant bun",
+   "aliases": [
+    "Currants"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Donkey's ears",
+   "aliases": [
+    "Donkey's years"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Taters in the mould",
+   "aliases": [
+    "Taters"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Round the houses",
+   "aliases": [
+    "Round me houses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Weasel and stoat",
+   "aliases": [
+    "Weasel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bacon and eggs",
+   "aliases": [
+    "Bacons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jimmy Riddle",
+   "aliases": [
+    "Jimmy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dead horse",
+   "tier": 2
+  },
+  {
+   "answer": "Joe Blake",
+   "aliases": [
+    "Joe Blakes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Noah's ark",
+   "aliases": [
+    "Noah's"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Steak and kidney",
+   "tier": 2
+  },
+  {
+   "answer": "Billy lids",
+   "aliases": [
+    "Billy lid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Reg Grundies",
+   "aliases": [
+    "Reginalds",
+    "Reg Grundys",
+    "Reggies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Barry Crocker",
+   "aliases": [
+    "Having a Barry Crocker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rubbity dub",
+   "aliases": [
+    "Rubbity",
+    "Rub-a-dub"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Raspberry tart",
+   "aliases": [
+    "Raspberry"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scooby Doo",
+   "aliases": [
+    "Scooby",
+    "Not a Scooby"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bugs Bunny",
+   "tier": 2
+  },
+  {
+   "answer": "Gregory Peck",
+   "aliases": [
+    "Gregory"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lady Godiva",
+   "aliases": [
+    "Lady Godivas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ayrton Senna",
+   "aliases": [
+    "Ayrton"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Deep sea diver",
+   "tier": 2
+  },
+  {
+   "answer": "Saucepan lids",
+   "aliases": [
+    "Saucepans"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sausage and mash",
+   "tier": 2
+  },
+  {
+   "answer": "Turtle doves",
+   "aliases": [
+    "Turtles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Almond rocks",
+   "aliases": [
+    "Almonds"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rhythm and blues",
+   "tier": 2
+  },
+  {
+   "answer": "Uncle Ted",
+   "tier": 2
+  },
+  {
+   "answer": "Barney Rubble",
+   "aliases": [
+    "Barney"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Richard the Third",
+   "aliases": [
+    "Richard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boracic lint",
+   "aliases": [
+    "Boracic",
+    "Brassic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Apple core",
+   "tier": 2
+  },
+  {
+   "answer": "Jam tart",
+   "tier": 2
+  },
+  {
+   "answer": "Loop the loop",
+   "tier": 2
+  },
+  {
+   "answer": "Kettle and hob",
+   "aliases": [
+    "Kettle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bird lime",
+   "aliases": [
+    "Doing bird"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bull and cow",
+   "tier": 3
+  },
+  {
+   "answer": "Duck and dive",
+   "tier": 3
+  },
+  {
+   "answer": "Two and eight",
+   "aliases": [
+    "In a two and eight"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Army and Navy",
+   "tier": 3
+  },
+  {
+   "answer": "Oxford scholar",
+   "aliases": [
+    "Oxford"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lump of lead",
+   "tier": 3
+  },
+  {
+   "answer": "Bag of fruit",
+   "tier": 3
+  },
+  {
+   "answer": "Mother Hubbard",
+   "tier": 3
+  },
+  {
+   "answer": "Iron tank",
+   "tier": 3
+  },
+  {
+   "answer": "Tom and Dick",
+   "tier": 3
+  },
+  {
+   "answer": "Al Capone",
+   "tier": 3
+  },
+  {
+   "answer": "Rock and roll",
+   "aliases": [
+    "On the rock and roll"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sexton Blake",
+   "tier": 3
+  },
+  {
+   "answer": "Tod Sloan",
+   "aliases": [
+    "On your tod"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Peckham Rye",
+   "aliases": [
+    "Peckham"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Salmon and trout",
+   "tier": 3
+  },
+  {
+   "answer": "Tin tack",
+   "aliases": [
+    "Given the tin tack"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Holy friar",
+   "tier": 3
+  },
+  {
+   "answer": "Mars bar",
+   "tier": 3
+  },
+  {
+   "answer": "Struggle and strife",
+   "tier": 3
+  },
+  {
+   "answer": "Cash and carried",
+   "tier": 3
+  },
+  {
+   "answer": "Fisherman's daughter",
+   "tier": 3
+  },
+  {
+   "answer": "Bo Peep",
+   "tier": 3
+  },
+  {
+   "answer": "Pat Malone",
+   "aliases": [
+    "On your Pat",
+    "On your Pat Malone"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mork and Mindy",
+   "tier": 3
+  },
+  {
+   "answer": "Cows and kisses",
+   "tier": 3
+  },
+  {
+   "answer": "Greengages",
+   "tier": 3
+  },
+  {
+   "answer": "Scapa Flow",
+   "aliases": [
+    "Scarper"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bushel and peck",
+   "tier": 3
+  },
+  {
+   "answer": "Ice cream freezer",
+   "tier": 3
+  },
+  {
+   "answer": "Nanny goat",
+   "tier": 3
+  },
+  {
+   "answer": "Jack and Jill",
+   "tier": 3
+  },
+  {
+   "answer": "Sherbet dab",
+   "tier": 3
+  },
+  {
+   "answer": "Hey diddle diddle",
+   "aliases": [
+    "On the hey diddle diddle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bob Hope",
+   "tier": 3
+  },
+  {
+   "answer": "Plates and dishes",
+   "tier": 3
+  },
+  {
+   "answer": "Grasshopper",
+   "aliases": [
+    "Grass"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bread and cheese",
+   "tier": 3
+  },
+  {
+   "answer": "Hounslow Heath",
+   "tier": 3
+  },
+  {
+   "answer": "Basin of gravy",
+   "tier": 3
+  },
+  {
+   "answer": "Chevy Chase",
+   "tier": 4
+  },
+  {
+   "answer": "Cain and Abel",
+   "tier": 4
+  },
+  {
+   "answer": "Sweeney Todd",
+   "aliases": [
+    "The Sweeney"
+   ],
+   "tier": 6,
+   "lore": "Rhymes with Flying Squad, a London police unit. The short form gave its name to the 1970s TV police drama The Sweeney."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Cockney",
+   "aliases": [
+    "Rhyming slang",
+    "Slang",
+    "Strine",
+    "Aussie slang"
+   ],
+   "reason": "Which phrase? The deep wants the slang itself."
+  },
+  {
+   "answer": "Stairs",
+   "aliases": [
+    "Phone",
+    "Wife",
+    "Feet",
+    "Look",
+    "Hair",
+    "Head",
+    "Eyes",
+    "Face",
+    "Teeth",
+    "Money",
+    "Lies",
+    "Tea",
+    "Road"
+   ],
+   "reason": "That is the meaning. The deep wants the rhyming slang for it."
+  },
+  {
+   "answer": "Raining cats and dogs",
+   "aliases": [
+    "Bob's your uncle",
+    "Fair dinkum",
+    "Chockers",
+    "Arvo"
+   ],
+   "reason": "Slang, but not rhyming slang."
+  }
+ ],
+ "section": "Word play"
+}

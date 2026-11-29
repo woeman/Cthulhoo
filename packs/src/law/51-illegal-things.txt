@@ -1,0 +1,44 @@
+id: law-illegal-things
+text: Name something that is against the law in Australia.
+flavor: The drowned court is in session. Every charge is read aloud. The water does not object.
+rules: Any act that is a crime or offence under Australian law, serious or minor, federal or in any state or territory.
+section: Starters
+---
+1 Stealing | Theft | Shoplifting | Robbery | Burglary | Break and enter | Breaking and entering
+1 Murder | Killing | Manslaughter | Homicide
+1 Speeding | Drink driving | Driving without a licence | Running a red light | Using your phone while driving | Texting and driving | Dangerous driving
+1 Drugs | Selling drugs | Drug dealing | Taking drugs | Possessing drugs | Drug possession
+1 Assault | Hitting someone | Fighting | Punching someone | Violence
+1 Vandalism | Graffiti | Property damage | Damaging property | Arson
+2 Fraud | Scams | Scamming | Identity theft | Tax evasion | Money laundering | Forgery | Counterfeiting
+2 Littering | Dumping rubbish | Illegal dumping
+2 Trespassing | Trespass
+2 Bribery | Corruption
+2 Kidnapping | Abduction
+2 Underage drinking | Buying alcohol under 18 | Selling alcohol to minors | Selling cigarettes to minors
+2 Smoking in a car with kids | Smoking near playgrounds | Smoking in restaurants | Vaping without a prescription
+2 Not wearing a seatbelt | No seatbelt | Not wearing a helmet | No bike helmet | Riding without a helmet
+2 Animal cruelty | Hurting animals | Dog fighting
+2 Hacking | Cybercrime | Piracy | Downloading movies illegally | Copyright infringement
+2 Carrying a knife | Carrying weapons | Owning an unlicensed gun | Guns without a licence
+2 Fare evasion | Not paying your fare | Not tapping on | Jumping the barriers
+2 Hoon driving | Burnouts | Street racing | Drag racing
+2 Jaywalking | Crossing against the lights | Crossing the road illegally
+2 Lying in court | Perjury
+2 Cyberbullying | Harassment | Stalking | Threats | Sending threats
+2 Discrimination | Racial discrimination | Wage theft | Underpaying workers
+2 Insider trading | Market manipulation
+2 Not voting | Failing to vote :: Voting in federal elections has been compulsory in Australia since 1924; not voting brings a fine.
+2 Taking native animals | Keeping a wild animal | Taking a koala | Feeding dingoes | Poaching
+2 Bringing food through customs | Smuggling | Importing fruit | Biosecurity breach
+2 Fishing without a licence | Taking undersized fish | Overfishing
+2 Lighting a fire on a total fire ban day | Lighting fires | Fire ban
+2 Parking in a disabled spot | Illegal parking | Double parking
+2 Using a drone near an airport | Flying drones over crowds
+2 Calling 000 as a prank | Hoax calls | Prank calls to 000
+2 Pretending to be a police officer | Impersonating police
+2 Tax fraud | Not paying tax | Not declaring income
+2 Selling fake goods | Fake designer bags
+3 Spitting | Spitting in public
+6 Pet rabbit in Queensland | Owning a pet rabbit in Queensland :: In Queensland it's illegal to keep a pet rabbit without a permit, to protect farms from wild rabbits; the fines can be huge.
+x Bad things | Crime | Crimes | Being naughty :: Name the crime.

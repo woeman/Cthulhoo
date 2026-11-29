@@ -1,0 +1,717 @@
+{
+ "id": "languages-oxymorons",
+ "text": "Name an oxymoron.",
+ "category": "language",
+ "flavor": "A cheerful gloom, a crowded loneliness. The deep is full of things that should not fit together.",
+ "rules": "Any phrase or word that joins two opposite or contradictory ideas, in its usual wording.",
+ "answers": [
+  {
+   "answer": "Jumbo shrimp",
+   "aliases": [
+    "Jumbo prawn",
+    "Jumbo prawns"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Deafening silence",
+   "aliases": [
+    "Deafening silences"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bittersweet",
+   "tier": 1
+  },
+  {
+   "answer": "Pretty ugly",
+   "tier": 1
+  },
+  {
+   "answer": "Open secret",
+   "tier": 1
+  },
+  {
+   "answer": "Act naturally",
+   "aliases": [
+    "Acting naturally"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Living dead",
+   "tier": 1
+  },
+  {
+   "answer": "Original copy",
+   "aliases": [
+    "Original copies"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Same difference",
+   "tier": 1
+  },
+  {
+   "answer": "Seriously funny",
+   "tier": 1
+  },
+  {
+   "answer": "Awfully good",
+   "tier": 1
+  },
+  {
+   "answer": "Small crowd",
+   "tier": 2
+  },
+  {
+   "answer": "Only choice",
+   "aliases": [
+    "Only option"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clearly confused",
+   "tier": 2
+  },
+  {
+   "answer": "Alone together",
+   "tier": 2
+  },
+  {
+   "answer": "Civil war",
+   "tier": 2
+  },
+  {
+   "answer": "Organised chaos",
+   "aliases": [
+    "Organized chaos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Virtual reality",
+   "tier": 2
+  },
+  {
+   "answer": "Minor miracle",
+   "tier": 2
+  },
+  {
+   "answer": "Old news",
+   "tier": 2
+  },
+  {
+   "answer": "Plastic glasses",
+   "aliases": [
+    "Plastic glass"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Found missing",
+   "tier": 2
+  },
+  {
+   "answer": "Cruel to be kind",
+   "aliases": [
+    "Cruel kindness"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Friendly fire",
+   "tier": 2
+  },
+  {
+   "answer": "Exact estimate",
+   "aliases": [
+    "Exact estimates"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Random order",
+   "tier": 2
+  },
+  {
+   "answer": "Working holiday",
+   "tier": 2
+  },
+  {
+   "answer": "Definitely maybe",
+   "tier": 2
+  },
+  {
+   "answer": "Almost exactly",
+   "tier": 2
+  },
+  {
+   "answer": "Terribly good",
+   "aliases": [
+    "Terribly nice"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Freezer burn",
+   "tier": 2
+  },
+  {
+   "answer": "Hot ice",
+   "aliases": [
+    "Dry ice"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Liquid gas",
+   "tier": 2
+  },
+  {
+   "answer": "Sweet sorrow",
+   "aliases": [
+    "Parting is such sweet sorrow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Living death",
+   "tier": 2
+  },
+  {
+   "answer": "Dark light",
+   "tier": 2
+  },
+  {
+   "answer": "Black light",
+   "tier": 2
+  },
+  {
+   "answer": "Wise fool",
+   "tier": 2
+  },
+  {
+   "answer": "Crash landing",
+   "tier": 2
+  },
+  {
+   "answer": "Controlled chaos",
+   "tier": 2
+  },
+  {
+   "answer": "Accidentally on purpose",
+   "tier": 2
+  },
+  {
+   "answer": "Advanced beginner",
+   "tier": 2
+  },
+  {
+   "answer": "Passive aggressive",
+   "tier": 2
+  },
+  {
+   "answer": "Constant change",
+   "tier": 2
+  },
+  {
+   "answer": "Growing smaller",
+   "tier": 2
+  },
+  {
+   "answer": "Even odds",
+   "tier": 2
+  },
+  {
+   "answer": "Clearly misunderstood",
+   "tier": 2
+  },
+  {
+   "answer": "Unbiased opinion",
+   "tier": 2
+  },
+  {
+   "answer": "Least favourite",
+   "aliases": [
+    "Least favorite"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Larger half",
+   "aliases": [
+    "Bigger half"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Silent scream",
+   "tier": 2
+  },
+  {
+   "answer": "Loud whisper",
+   "tier": 2
+  },
+  {
+   "answer": "Quiet riot",
+   "tier": 2
+  },
+  {
+   "answer": "Big baby",
+   "tier": 2
+  },
+  {
+   "answer": "Little giant",
+   "tier": 2
+  },
+  {
+   "answer": "Tiny giant",
+   "tier": 2
+  },
+  {
+   "answer": "Mini mansion",
+   "tier": 3
+  },
+  {
+   "answer": "Small fortune",
+   "tier": 3
+  },
+  {
+   "answer": "Cold sweat",
+   "tier": 3
+  },
+  {
+   "answer": "Cold fire",
+   "tier": 3
+  },
+  {
+   "answer": "Burning cold",
+   "tier": 3
+  },
+  {
+   "answer": "Icy hot",
+   "tier": 3
+  },
+  {
+   "answer": "Sad smile",
+   "tier": 3
+  },
+  {
+   "answer": "Happy tears",
+   "tier": 3
+  },
+  {
+   "answer": "Good grief",
+   "tier": 3
+  },
+  {
+   "answer": "Seriously kidding",
+   "tier": 3
+  },
+  {
+   "answer": "Genuine fake",
+   "aliases": [
+    "Genuine imitation",
+    "Faux real"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Real fake",
+   "tier": 3
+  },
+  {
+   "answer": "True lies",
+   "aliases": [
+    "True myth"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Honest thief",
+   "tier": 3
+  },
+  {
+   "answer": "Honest liar",
+   "tier": 3
+  },
+  {
+   "answer": "Wise guy",
+   "tier": 3
+  },
+  {
+   "answer": "Pleasant pain",
+   "tier": 3
+  },
+  {
+   "answer": "Sweet pain",
+   "tier": 3
+  },
+  {
+   "answer": "Military intelligence",
+   "tier": 3
+  },
+  {
+   "answer": "Business ethics",
+   "tier": 3
+  },
+  {
+   "answer": "Airline food",
+   "tier": 3
+  },
+  {
+   "answer": "Instant classic",
+   "tier": 3
+  },
+  {
+   "answer": "New classic",
+   "tier": 3
+  },
+  {
+   "answer": "Modern history",
+   "tier": 3
+  },
+  {
+   "answer": "Recent history",
+   "tier": 3
+  },
+  {
+   "answer": "Back to the future",
+   "tier": 3
+  },
+  {
+   "answer": "Paid volunteer",
+   "tier": 3
+  },
+  {
+   "answer": "Professional amateur",
+   "tier": 3
+  },
+  {
+   "answer": "Amateur expert",
+   "tier": 3
+  },
+  {
+   "answer": "Ill health",
+   "tier": 3
+  },
+  {
+   "answer": "Pre-board",
+   "tier": 3
+  },
+  {
+   "answer": "Vegetarian meatballs",
+   "aliases": [
+    "Vegetarian sausage",
+    "Vegan bacon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Boneless ribs",
+   "tier": 3
+  },
+  {
+   "answer": "Diet ice cream",
+   "tier": 3
+  },
+  {
+   "answer": "Tough love",
+   "tier": 3
+  },
+  {
+   "answer": "Love-hate",
+   "aliases": [
+    "Love-hate relationship"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Frenemy",
+   "aliases": [
+    "Frenemies"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sophomore",
+   "tier": 3
+  },
+  {
+   "answer": "Oxymoron",
+   "tier": 3
+  },
+  {
+   "answer": "Pianoforte",
+   "tier": 3
+  },
+  {
+   "answer": "Eloquent silence",
+   "tier": 3
+  },
+  {
+   "answer": "Darkness visible",
+   "tier": 3
+  },
+  {
+   "answer": "Cheerful pessimist",
+   "tier": 3
+  },
+  {
+   "answer": "Foolish wisdom",
+   "tier": 3
+  },
+  {
+   "answer": "Wisely foolish",
+   "tier": 3
+  },
+  {
+   "answer": "Mournful optimist",
+   "tier": 3
+  },
+  {
+   "answer": "Peacekeeping force",
+   "aliases": [
+    "Peacekeeper missile",
+    "Fighting for peace",
+    "War for peace"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Clean dirt",
+   "tier": 3
+  },
+  {
+   "answer": "Dry wine",
+   "tier": 3
+  },
+  {
+   "answer": "Liquid smoke",
+   "tier": 3
+  },
+  {
+   "answer": "Steel wool",
+   "tier": 3
+  },
+  {
+   "answer": "Rolling stop",
+   "aliases": [
+    "Rolling stops"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Walking dead",
+   "tier": 3
+  },
+  {
+   "answer": "Sleepwalk",
+   "aliases": [
+    "Sleepwalking"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "First annual",
+   "tier": 3
+  },
+  {
+   "answer": "Final draft",
+   "tier": 3
+  },
+  {
+   "answer": "Working vacation",
+   "tier": 3
+  },
+  {
+   "answer": "Strangely familiar",
+   "tier": 3
+  },
+  {
+   "answer": "Perfectly imperfect",
+   "tier": 3
+  },
+  {
+   "answer": "Beautifully ugly",
+   "tier": 3
+  },
+  {
+   "answer": "Terrible beauty",
+   "tier": 3
+  },
+  {
+   "answer": "Awfully nice",
+   "tier": 3
+  },
+  {
+   "answer": "Pretty awful",
+   "tier": 3
+  },
+  {
+   "answer": "Fine mess",
+   "tier": 3
+  },
+  {
+   "answer": "Mild panic",
+   "tier": 3
+  },
+  {
+   "answer": "Silent alarm",
+   "tier": 3
+  },
+  {
+   "answer": "Silent applause",
+   "tier": 3
+  },
+  {
+   "answer": "Elevated subway",
+   "tier": 3
+  },
+  {
+   "answer": "Uncrowned king",
+   "tier": 3
+  },
+  {
+   "answer": "Partially completed",
+   "tier": 3
+  },
+  {
+   "answer": "Partly finished",
+   "tier": 3
+  },
+  {
+   "answer": "Somewhat unique",
+   "tier": 3
+  },
+  {
+   "answer": "Almost perfect",
+   "tier": 3
+  },
+  {
+   "answer": "Original remake",
+   "aliases": [
+    "Original replica"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Live recording",
+   "tier": 3
+  },
+  {
+   "answer": "Fresh frozen",
+   "aliases": [
+    "Frozen fresh"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Uninvited guest",
+   "tier": 3
+  },
+  {
+   "answer": "Dull roar",
+   "tier": 3
+  },
+  {
+   "answer": "Joyful sorrow",
+   "tier": 3
+  },
+  {
+   "answer": "Loving hate",
+   "aliases": [
+    "O brawling love! O loving hate!"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Feather of lead",
+   "tier": 3
+  },
+  {
+   "answer": "Bright smoke",
+   "tier": 3
+  },
+  {
+   "answer": "Sick health",
+   "tier": 3
+  },
+  {
+   "answer": "Falsely true",
+   "aliases": [
+    "False truth"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Clearly ambiguous",
+   "tier": 3
+  },
+  {
+   "answer": "Precisely vague",
+   "aliases": [
+    "Vaguely precise"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Definite possibility",
+   "tier": 3
+  },
+  {
+   "answer": "Probable certainty",
+   "tier": 3
+  },
+  {
+   "answer": "Certain doubt",
+   "tier": 3
+  },
+  {
+   "answer": "Negative growth",
+   "tier": 3
+  },
+  {
+   "answer": "Sure bet",
+   "tier": 3
+  },
+  {
+   "answer": "New normal",
+   "tier": 3
+  },
+  {
+   "answer": "Festina lente",
+   "aliases": [
+    "Make haste slowly"
+   ],
+   "tier": 6,
+   "lore": "Latin for make haste slowly, a favourite motto of the emperor Augustus. Gold coins of his reign showed it as a crab and a butterfly."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Oxymoron example",
+   "aliases": [
+    "Contradiction",
+    "Paradox",
+    "Opposite",
+    "Opposites"
+   ],
+   "reason": "Which one? The deep wants an example."
+  },
+  {
+   "answer": "Hot and cold",
+   "aliases": [
+    "Black and white",
+    "Up and down",
+    "Night and day"
+   ],
+   "reason": "A pair of opposites, but not joined into one idea."
+  }
+ ],
+ "section": "Word play"
+}

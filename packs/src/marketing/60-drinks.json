@@ -1,0 +1,9753 @@
+{
+ "id": "marketing-drinks",
+ "text": "Name a drink.",
+ "category": "food",
+ "flavor": "Down here there is more water than anyone could drink. None of it is for drinking.",
+ "rules": "Any drink, hot or cold, with or without alcohol, by its everyday name, its kind or a well-known brand.",
+ "answers": [
+  {
+   "answer": "Water",
+   "aliases": [
+    "Tap water",
+    "Mineral water",
+    "Sparkling water",
+    "Soda water",
+    "Bottled water",
+    "H2O",
+    "Aqua"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Milk",
+   "aliases": [
+    "Chocolate milk",
+    "Flavoured milk",
+    "Strawberry milk",
+    "Iced chocolate",
+    "Hot chocolate",
+    "Milo",
+    "Cocoa"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Coffee",
+   "aliases": [
+    "Latte",
+    "Cappuccino",
+    "Flat white",
+    "Espresso",
+    "Long black",
+    "Iced coffee",
+    "Mocha",
+    "Expresso",
+    "Café solo",
+    "Caffè espresso",
+    "Shot of espresso",
+    "Single espresso",
+    "Single shot",
+    "Espresso shot",
+    "Shot of coffee",
+    "Coffee shot",
+    "Single shot espresso",
+    "Shot",
+    "Italian coffee",
+    "Caffè latte",
+    "Café latte",
+    "Oat latte",
+    "Oat milk latte",
+    "Soy latte",
+    "Skinny latte",
+    "Soy milk latte",
+    "Almond latte",
+    "Almond milk latte",
+    "Skim latte",
+    "Skim milk latte",
+    "Coconut latte",
+    "Coconut milk latte",
+    "Macadamia latte",
+    "Macadamia milk latte",
+    "Lactose free latte",
+    "Full cream latte",
+    "Decaf latte",
+    "Large latte",
+    "Small latte",
+    "Regular latte",
+    "Medium latte",
+    "Strong latte",
+    "Weak latte",
+    "Double shot latte",
+    "Extra hot latte",
+    "Hot latte",
+    "Takeaway latte",
+    "Half strength latte",
+    "Latty",
+    "Lattay",
+    "Latay",
+    "Lahtay",
+    "Three quarter latte",
+    "3/4 latte",
+    "Cappucino",
+    "Capuccino",
+    "Cappa",
+    "Wet cappuccino",
+    "Dry cappuccino",
+    "Caramel cappuccino",
+    "Soy cappuccino",
+    "Soy milk cappuccino",
+    "Oat cappuccino",
+    "Oat milk cappuccino",
+    "Almond cappuccino",
+    "Almond milk cappuccino",
+    "Skim cappuccino",
+    "Skim milk cappuccino",
+    "Skinny cappuccino",
+    "Coconut cappuccino",
+    "Coconut milk cappuccino",
+    "Macadamia cappuccino",
+    "Macadamia milk cappuccino",
+    "Lactose free cappuccino",
+    "Full cream cappuccino",
+    "Decaf cappuccino",
+    "Large cappuccino",
+    "Small cappuccino",
+    "Regular cappuccino",
+    "Medium cappuccino",
+    "Strong cappuccino",
+    "Weak cappuccino",
+    "Double shot cappuccino",
+    "Extra hot cappuccino",
+    "Hot cappuccino",
+    "Takeaway cappuccino",
+    "Half strength cappuccino",
+    "Cap",
+    "Soy cap",
+    "Skinny cap",
+    "Almond cap",
+    "Oat cap",
+    "Skim cap",
+    "Cuppachino",
+    "Cuppaccino",
+    "Capaccino",
+    "Mugaccino",
+    "Mugachino",
+    "Muggachino",
+    "Flattie",
+    "Soy flat white",
+    "Soy milk flat white",
+    "Oat flat white",
+    "Oat milk flat white",
+    "Almond flat white",
+    "Almond milk flat white",
+    "Skim flat white",
+    "Skim milk flat white",
+    "Skinny flat white",
+    "Coconut flat white",
+    "Coconut milk flat white",
+    "Macadamia flat white",
+    "Macadamia milk flat white",
+    "Lactose free flat white",
+    "Full cream flat white",
+    "Decaf flat white",
+    "Large flat white",
+    "Small flat white",
+    "Regular flat white",
+    "Medium flat white",
+    "Strong flat white",
+    "Weak flat white",
+    "Double shot flat white",
+    "Extra hot flat white",
+    "Hot flat white",
+    "Takeaway flat white",
+    "Half strength flat white",
+    "Flat",
+    "Flatty",
+    "Soy flattie",
+    "Oat flattie",
+    "Café mocha",
+    "Caffè mocha",
+    "Mochaccino",
+    "Mocha latte",
+    "Hot mocha",
+    "Mocha coffee",
+    "Mocha cappuccino",
+    "Soy mocha",
+    "Oat mocha",
+    "Almond mocha",
+    "Skim mocha",
+    "Skinny mocha",
+    "Decaf mocha",
+    "Large mocha",
+    "Small mocha",
+    "Strong mocha",
+    "Moka",
+    "Choc coffee",
+    "Chocolate coffee",
+    "Cocoa coffee",
+    "Hot chocolate with coffee",
+    "Hot chocolate with a shot",
+    "Coffee hot chocolate",
+    "Mocachino",
+    "Mochachino",
+    "Mocaccino",
+    "Moccachino",
+    "Milo coffee",
+    "Coffee Milo",
+    "Milo with a shot",
+    "Ice coffee",
+    "Iced",
+    "Café glacé",
+    "Cold coffee",
+    "Farmers Union Iced Coffee",
+    "Farmers Union",
+    "FUIC",
+    "Dare Iced Coffee",
+    "Dare",
+    "Ice Break",
+    "Oak Iced Coffee",
+    "Big M Iced Coffee",
+    "Barista Bros",
+    "Pauls Iced Coffee",
+    "Masters Iced Coffee",
+    "Norco Iced Coffee",
+    "Iced coffee milk",
+    "Carton iced coffee",
+    "Japanese iced coffee",
+    "Tall black"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tea",
+   "aliases": [
+    "Cup of tea",
+    "Cuppa",
+    "Green tea",
+    "Black tea",
+    "Iced tea",
+    "Chai",
+    "Herbal tea",
+    "Green",
+    "Chinese green tea",
+    "Japanese green tea",
+    "Lu cha",
+    "Black",
+    "Hong cha",
+    "Hong cha tea",
+    "Kocha",
+    "Masala chai",
+    "Chai tea",
+    "Chai latte",
+    "Masala tea",
+    "Indian chai",
+    "Cutting chai",
+    "Dirty chai",
+    "Masala chai tea",
+    "Chai latte tea",
+    "Indian chai tea",
+    "Cutting chai tea",
+    "Dirty chai tea",
+    "Herbal",
+    "Herbal infusion",
+    "Tisane",
+    "Infusion",
+    "Herb tea",
+    "Herbal infusion tea",
+    "Tisane tea",
+    "Infusion tea",
+    "Ice tea",
+    "Lemon iced tea",
+    "Peach iced tea",
+    "Arizona Iced Tea",
+    "Arizona Ice Tea",
+    "Arizona tea",
+    "Lipton Ice Tea",
+    "Lipton Iced Tea",
+    "Nestea Iced Tea"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Juice",
+   "aliases": [
+    "Orange juice",
+    "OJ",
+    "Apple juice",
+    "Fruit juice",
+    "Pineapple juice",
+    "Grape juice",
+    "Cranberry juice",
+    "Tomato juice",
+    "Juice box"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Coke",
+   "aliases": [
+    "Coca-Cola",
+    "Cola",
+    "Pepsi",
+    "Diet Coke",
+    "Coke Zero"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lemonade",
+   "aliases": [
+    "Sprite",
+    "7 Up",
+    "Fanta",
+    "Solo",
+    "Lift",
+    "Soft drink",
+    "Soda",
+    "Pop",
+    "Fizzy drink",
+    "Ginger beer",
+    "Ginger ale",
+    "Root beer",
+    "Dr Pepper",
+    "Creaming soda",
+    "Pasito",
+    "Lemon squash",
+    "Lemon Lime and Bitters",
+    "LLB",
+    "Passiona",
+    "Kirks",
+    "Sarsaparilla soft drink",
+    "Lemon lime bitters",
+    "Soda lime and bitters",
+    "Lime and bitters",
+    "Lemon lime and bitters with soda"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Beer",
+   "aliases": [
+    "Lager",
+    "Ale",
+    "Pint",
+    "Stubby",
+    "Schooner",
+    "Middy",
+    "Pot",
+    "Cold one",
+    "Brew",
+    "Coldie",
+    "Lager beer"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Wine",
+   "aliases": [
+    "Red wine",
+    "White wine",
+    "Rosé",
+    "Champagne",
+    "Prosecco",
+    "Sparkling wine",
+    "Bubbly",
+    "Goon",
+    "Rose tea",
+    "Rose petal tea",
+    "Rosebud tea"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Smoothie",
+   "aliases": [
+    "Smoothies",
+    "Milkshake",
+    "Thickshake",
+    "Frappe",
+    "Frappuccino",
+    "Greek frappé",
+    "Café frappé",
+    "Nescafé frappé",
+    "Frape",
+    "Caramel frappé",
+    "Frappa",
+    "Frappucino",
+    "Caramel Frappuccino",
+    "Mocha Frappuccino",
+    "Java Chip Frappuccino",
+    "Frap"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cordial",
+   "aliases": [
+    "Squash",
+    "Ribena",
+    "Kool-Aid",
+    "Tang"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Energy drink",
+   "aliases": [
+    "Red Bull",
+    "Monster",
+    "V",
+    "Mother",
+    "Gatorade",
+    "Powerade",
+    "Sports drink",
+    "Lucozade"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vodka",
+   "aliases": [
+    "Gin",
+    "Rum",
+    "Whisky",
+    "Whiskey",
+    "Tequila",
+    "Brandy",
+    "Bourbon",
+    "Scotch",
+    "Cognac",
+    "Spirits",
+    "Bundy",
+    "Bundaberg Rum",
+    "Vodka shot",
+    "Vodka shots",
+    "Mother's ruin",
+    "Ginebra",
+    "Ron",
+    "Rhum",
+    "Uisge beatha",
+    "Usquebaugh",
+    "Blanco tequila",
+    "Reposado",
+    "Añejo",
+    "Silver tequila",
+    "Gold tequila",
+    "Tequila blanco",
+    "Tequila reposado",
+    "Tequila añejo",
+    "Blanco",
+    "Plata",
+    "Joven",
+    "Extra añejo",
+    "Cristalino",
+    "Reposado tequila",
+    "Añejo tequila",
+    "Joven tequila",
+    "Tequila shot",
+    "Tequila shots",
+    "Weinbrand",
+    "Napoleon brandy",
+    "Grape brandy",
+    "Bourbon whiskey",
+    "Kentucky bourbon",
+    "Straight bourbon",
+    "Kentucky straight bourbon",
+    "Scotch whisky",
+    "Scottish whisky",
+    "Scotch ale",
+    "Wee heavy",
+    "Strong Scotch ale",
+    "Scotch beer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cocktail",
+   "aliases": [
+    "Mojito",
+    "Margarita",
+    "Martini",
+    "Pina colada",
+    "Cosmopolitan",
+    "Daiquiri",
+    "Bloody Mary",
+    "Negroni",
+    "Espresso martini",
+    "Mai tai",
+    "Long Island iced tea",
+    "Aperol spritz",
+    "Spritz",
+    "Espresso martini cocktail",
+    "Espresso tini",
+    "Coffee martini",
+    "Mohito",
+    "Strawberry mojito",
+    "Classic mojito",
+    "Moheeto",
+    "Mojeeto",
+    "Moheto",
+    "Mojitos",
+    "Passionfruit mojito",
+    "Mango mojito",
+    "Raspberry mojito",
+    "Frozen margarita",
+    "Strawberry margarita",
+    "Marg",
+    "Margs",
+    "Spicy margarita",
+    "Cadillac margarita",
+    "Classic margarita",
+    "Margarita on the rocks",
+    "Mango margarita",
+    "Watermelon margarita",
+    "Tequila margarita",
+    "Mezcal margarita",
+    "Margie",
+    "Margy",
+    "Margaritas",
+    "Chilli margarita",
+    "Chili margarita",
+    "Coconut margarita",
+    "Frozen marg",
+    "Dirty martini",
+    "Vodka martini",
+    "Dry martini",
+    "Gin martini",
+    "Vodkatini",
+    "Gin and French",
+    "Wet martini",
+    "Perfect martini",
+    "Classic martini",
+    "Extra dry martini",
+    "Shaken not stirred",
+    "Bond martini",
+    "James Bond martini",
+    "Colada",
+    "Piña colada cocktail",
+    "Pina",
+    "Cosmo",
+    "Daquiri",
+    "Daiquiry",
+    "Strawberry daiquiri",
+    "Frozen daiquiri",
+    "Banana daiquiri",
+    "Classic daiquiri",
+    "Rum daiquiri",
+    "Dakiri",
+    "Dackery",
+    "Dakery",
+    "Daquiry",
+    "Mango daiquiri",
+    "Bloody Marys",
+    "Bloody Marie",
+    "Long Island",
+    "Long Island Tea",
+    "LIIT",
+    "Long Island Ice Tea",
+    "Long Island Iced Teas",
+    "Expresso martini",
+    "Vodka espresso",
+    "Classic Negroni",
+    "Mezcal Negroni",
+    "Spritz Veneziano",
+    "Venetian spritz",
+    "Aperol spritzer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cider",
+   "aliases": [
+    "Apple cider",
+    "Pear cider"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kombucha",
+   "aliases": [
+    "Kefir",
+    "Booch",
+    "Kombucha tea",
+    "Booch tea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coconut water",
+   "tier": 2
+  },
+  {
+   "answer": "Bubble tea",
+   "aliases": [
+    "Boba",
+    "Boba tea",
+    "Pearl milk tea",
+    "Tapioca tea",
+    "Boba milk tea",
+    "Taro milk tea",
+    "Taro bubble tea",
+    "Brown sugar boba",
+    "Brown sugar milk tea",
+    "Tiger milk tea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Slushie",
+   "aliases": [
+    "Slushy",
+    "Slurpee",
+    "Frozen Coke",
+    "Icee"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Punch",
+   "aliases": [
+    "Fruit punch",
+    "Sangria",
+    "Mulled wine",
+    "Eggnog",
+    "Sangria blanca",
+    "White sangria",
+    "Red sangria",
+    "Glühwein",
+    "Vin chaud",
+    "Glögg",
+    "Vin brulé",
+    "Hot wine",
+    "Spiced wine",
+    "Rum punch",
+    "Bajan rum punch",
+    "Jamaican rum punch",
+    "Party punch",
+    "Punch bowl",
+    "Brandy eggnog",
+    "Rum eggnog"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sake",
+   "aliases": [
+    "Soju",
+    "Baijiu",
+    "Chinese white liquor",
+    "Chinese liquor",
+    "Shaojiu",
+    "Sorghum spirit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Port",
+   "aliases": [
+    "Sherry",
+    "Vermouth",
+    "Mead"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lassi",
+   "aliases": [
+    "Mango lassi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Horchata",
+   "tier": 3
+  },
+  {
+   "answer": "Yerba mate",
+   "aliases": [
+    "Mate",
+    "Chimarrão",
+    "Tereré",
+    "Yerba mate tea",
+    "Mate tea",
+    "Chimarrão tea",
+    "Tereré tea"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kvass",
+   "tier": 3,
+   "aliases": [
+    "Kvas",
+    "Kwas",
+    "Bread beer",
+    "Kvass beer",
+    "Kvas beer",
+    "Kwas beer"
+   ]
+  },
+  {
+   "answer": "Ayran",
+   "aliases": [
+    "Doogh"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Matcha",
+   "aliases": [
+    "Matcha latte",
+    "Maccha",
+    "Powdered green tea",
+    "Matcha tea",
+    "Maccha tea",
+    "Matcha latte tea"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Turmeric latte",
+   "aliases": [
+    "Golden milk",
+    "Dirty chai latte",
+    "Chai coffee",
+    "Coffee chai",
+    "Chai with coffee",
+    "Chai with a shot",
+    "Chai with espresso",
+    "Haldi doodh"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ovaltine",
+   "aliases": [
+    "Horlicks",
+    "Bournvita"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Irn-Bru",
+   "aliases": [
+    "Inca Kola",
+    "Tizer",
+    "Vimto",
+    "Mountain Dew",
+    "Tab",
+    "Fresca",
+    "Schweppes",
+    "Bundaberg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tonic water",
+   "aliases": [
+    "Tonic",
+    "Bitters",
+    "Angostura bitters",
+    "Angostura",
+    "Aromatic bitters"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Absinthe",
+   "aliases": [
+    "Ouzo",
+    "Sambuca",
+    "Grappa",
+    "Limoncello",
+    "Baileys",
+    "Kahlua",
+    "Schnapps",
+    "Jägermeister",
+    "Pastis",
+    "Raki",
+    "Baileys Irish Cream",
+    "White sambuca",
+    "Black sambuca",
+    "Molinari",
+    "Sambuca Romana",
+    "Opal Nera",
+    "Sambuca shot",
+    "Absinth",
+    "Green Fairy",
+    "La Fée Verte",
+    "Absinthe verte",
+    "Absinthe blanche",
+    "La Bleue",
+    "Schnaps",
+    "Schnap",
+    "Snaps",
+    "Kahlua coffee liqueur",
+    "Lemoncello",
+    "Lemon liqueur",
+    "Limoncino",
+    "Crema di limoncello",
+    "Limoncello cream",
+    "Jäger",
+    "Jaeger",
+    "Jäger shot",
+    "Ricard",
+    "Pastis 51",
+    "Lion's milk"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kava",
+   "tier": 3
+  },
+  {
+   "answer": "Tepache",
+   "aliases": [
+    "Agua fresca",
+    "Jamaica",
+    "Tamarind drink"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sarsaparilla",
+   "tier": 3
+  },
+  {
+   "answer": "Buttermilk",
+   "tier": 3
+  },
+  {
+   "answer": "Soy milk",
+   "aliases": [
+    "Almond milk",
+    "Oat milk",
+    "Rice milk",
+    "Coconut milk"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shandy",
+   "aliases": [
+    "Radler",
+    "Panaché",
+    "Lager shandy",
+    "Beer shandy",
+    "Shandygaff"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hot toddy",
+   "aliases": [
+    "Irish coffee",
+    "Grog",
+    "Irish",
+    "Whiskey coffee",
+    "Whisky coffee",
+    "Coffee with whiskey",
+    "Coffee with whisky",
+    "Jameson coffee",
+    "Gaelic coffee",
+    "Toddy",
+    "Hot whisky",
+    "Hot whiskey",
+    "Whisky toddy",
+    "Naval grog",
+    "Rum grog"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lemon water",
+   "aliases": [
+    "Lime cordial",
+    "Rose water",
+    "Barley water"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pulque",
+   "tier": 4
+  },
+  {
+   "answer": "Chicha",
+   "tier": 4,
+   "aliases": [
+    "Chicha de jora",
+    "Maize beer",
+    "Corn beer",
+    "Chicha beer",
+    "Chicha de jora beer"
+   ]
+  },
+  {
+   "answer": "Pocari Sweat",
+   "aliases": [
+    "Calpis",
+    "Yakult"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sassafras tea",
+   "aliases": [
+    "Rooibos",
+    "Yerba buena",
+    "Redbush",
+    "Bush tea",
+    "Rooibosch",
+    "Rooibos tea",
+    "Redbush tea",
+    "Rooibosch tea",
+    "Red tea"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Salep",
+   "aliases": [
+    "Sahlab"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Boza",
+   "tier": 4
+  },
+  {
+   "answer": "Tej",
+   "tier": 4
+  },
+  {
+   "answer": "Kumis",
+   "aliases": [
+    "Airag",
+    "Koumiss",
+    "Kumiss"
+   ],
+   "tier": 6,
+   "lore": "Mare's milk left to ferment into a mildly alcoholic drink, made on the steppes of Central Asia for thousands of years."
+  },
+  {
+   "answer": "Americano",
+   "tier": 4,
+   "aliases": [
+    "Caffè Americano",
+    "Café Americano",
+    "American coffee",
+    "Hot americano",
+    "Black americano"
+   ]
+  },
+  {
+   "answer": "Macchiato",
+   "tier": 4,
+   "aliases": [
+    "Espresso macchiato",
+    "Caffè macchiato",
+    "Short mac",
+    "Short macchiato",
+    "Mac",
+    "Makiato",
+    "Topped up mac"
+   ]
+  },
+  {
+   "answer": "Black coffee",
+   "tier": 4,
+   "aliases": [
+    "Coffee black",
+    "Black with one",
+    "Black with two",
+    "Black with sugar",
+    "Black no sugar"
+   ]
+  },
+  {
+   "answer": "Filter coffee",
+   "tier": 4,
+   "aliases": [
+    "Filter",
+    "Drip coffee",
+    "Brewed coffee",
+    "Drip",
+    "Batch brew",
+    "Batch"
+   ]
+  },
+  {
+   "answer": "Instant coffee",
+   "tier": 4,
+   "aliases": [
+    "Instant",
+    "Soluble coffee"
+   ]
+  },
+  {
+   "answer": "Cortado",
+   "tier": 4
+  },
+  {
+   "answer": "Café au lait",
+   "tier": 4,
+   "aliases": [
+    "Café misto",
+    "Caffè misto",
+    "Au lait",
+    "Misto"
+   ]
+  },
+  {
+   "answer": "Turkish coffee",
+   "tier": 4,
+   "aliases": [
+    "Türk kahvesi",
+    "Turkish",
+    "Ibrik coffee",
+    "Cezve coffee",
+    "Serbian coffee",
+    "Domaća kafa",
+    "Balkan coffee"
+   ]
+  },
+  {
+   "answer": "Cold brew",
+   "tier": 4,
+   "aliases": [
+    "Cold-brew coffee",
+    "Cold brewed coffee",
+    "Sweet cream cold brew",
+    "Vanilla sweet cream cold brew",
+    "Cold press",
+    "Cold press coffee",
+    "Cold foam cold brew"
+   ]
+  },
+  {
+   "answer": "Affogato",
+   "tier": 4,
+   "aliases": [
+    "Affogato al caffè",
+    "Afagato",
+    "Coffee with ice cream",
+    "Ice cream coffee",
+    "Espresso with ice cream",
+    "Ice cream with espresso",
+    "Coffee over ice cream"
+   ]
+  },
+  {
+   "answer": "Ristretto",
+   "tier": 4,
+   "aliases": [
+    "Café serré",
+    "Double ristretto"
+   ]
+  },
+  {
+   "answer": "Lungo",
+   "tier": 4,
+   "aliases": [
+    "Caffè lungo",
+    "Café allongé",
+    "Allongé"
+   ]
+  },
+  {
+   "answer": "Doppio",
+   "tier": 4,
+   "aliases": [
+    "Double espresso",
+    "Double shot"
+   ]
+  },
+  {
+   "answer": "Piccolo",
+   "tier": 4,
+   "aliases": [
+    "Piccolo latte"
+   ]
+  },
+  {
+   "answer": "Latte macchiato",
+   "tier": 4,
+   "aliases": [
+    "Vanilla macchiato",
+    "Hazelnut macchiato",
+    "Iced macchiato"
+   ]
+  },
+  {
+   "answer": "White coffee",
+   "tier": 4,
+   "aliases": [
+    "Coffee with milk",
+    "Milky coffee",
+    "White",
+    "Ipoh white coffee",
+    "Coffee with cream",
+    "Coffee and cream",
+    "Coffee and milk",
+    "Coffee with milk and sugar",
+    "White with one",
+    "White with two",
+    "White with sugar",
+    "White and one",
+    "White and two",
+    "Milk and two sugars",
+    "Milk and one sugar",
+    "Milk and sugar",
+    "Milk no sugar",
+    "Milk coffee"
+   ]
+  },
+  {
+   "answer": "Iced latte",
+   "tier": 4,
+   "aliases": [
+    "Iced oat latte",
+    "Iced vanilla latte"
+   ]
+  },
+  {
+   "answer": "Greek coffee",
+   "tier": 4,
+   "aliases": [
+    "Ellinikos",
+    "Cypriot coffee",
+    "Greek",
+    "Cypriot"
+   ]
+  },
+  {
+   "answer": "Vietnamese coffee",
+   "tier": 4,
+   "aliases": [
+    "Vietnamese iced coffee",
+    "Cà phê sữa đá",
+    "Cà phê đá",
+    "Cà phê phin",
+    "Ca phe",
+    "Viet coffee",
+    "Vietnamese drip coffee",
+    "Vietnamese drip",
+    "Phin coffee",
+    "Vietnamese",
+    "Viet"
+   ]
+  },
+  {
+   "answer": "Caramel macchiato",
+   "tier": 4,
+   "aliases": [
+    "Iced caramel macchiato"
+   ]
+  },
+  {
+   "answer": "Pumpkin spice latte",
+   "tier": 4,
+   "aliases": [
+    "PSL",
+    "Pumpkin spice",
+    "Pumpkin latte"
+   ]
+  },
+  {
+   "answer": "Red eye",
+   "tier": 4,
+   "aliases": [
+    "Shot in the dark"
+   ]
+  },
+  {
+   "answer": "Decaf",
+   "tier": 4,
+   "aliases": [
+    "Decaf coffee",
+    "Decaffeinated coffee",
+    "Decaffeinated"
+   ]
+  },
+  {
+   "answer": "Café con leche",
+   "tier": 4,
+   "aliases": [
+    "Café com leite"
+   ]
+  },
+  {
+   "answer": "Cafetière",
+   "tier": 4,
+   "aliases": [
+    "French press",
+    "Press pot",
+    "Plunger coffee",
+    "Cafetière coffee",
+    "French press coffee",
+    "Plunger",
+    "Coffee plunger"
+   ]
+  },
+  {
+   "answer": "Café crème",
+   "tier": 4,
+   "aliases": [
+    "Crème",
+    "Schümli",
+    "Schümlikaffee"
+   ]
+  },
+  {
+   "answer": "Pour-over",
+   "tier": 4,
+   "aliases": [
+    "Hand drip",
+    "V60",
+    "Chemex"
+   ]
+  },
+  {
+   "answer": "Moka pot coffee",
+   "tier": 4,
+   "aliases": [
+    "Moka pot",
+    "Stovetop espresso",
+    "Stovetop coffee",
+    "Moka coffee",
+    "Caffettiera",
+    "Stovetop",
+    "Bialetti"
+   ]
+  },
+  {
+   "answer": "Nitro cold brew",
+   "tier": 4,
+   "aliases": [
+    "Nitro coffee",
+    "Nitro"
+   ]
+  },
+  {
+   "answer": "Dalgona",
+   "tier": 4,
+   "aliases": [
+    "Dalgona coffee",
+    "Whipped coffee",
+    "Beaten coffee"
+   ]
+  },
+  {
+   "answer": "Bulletproof coffee",
+   "tier": 4,
+   "aliases": [
+    "Butter coffee",
+    "Keto coffee",
+    "Bulletproof"
+   ]
+  },
+  {
+   "answer": "Carajillo",
+   "tier": 4,
+   "aliases": [
+    "Café carajillo"
+   ]
+  },
+  {
+   "answer": "Arabic coffee",
+   "tier": 4,
+   "aliases": [
+    "Qahwa",
+    "Gahwa",
+    "Saudi coffee",
+    "Qahwa arabiya",
+    "Lebanese coffee",
+    "Arabic",
+    "Saudi",
+    "Lebanese"
+   ]
+  },
+  {
+   "answer": "Cuban coffee",
+   "tier": 4,
+   "aliases": [
+    "Café Cubano",
+    "Cafecito",
+    "Cuban espresso",
+    "Cuban",
+    "Cubano"
+   ]
+  },
+  {
+   "answer": "Egg coffee",
+   "tier": 4,
+   "aliases": [
+    "Cà phê trứng",
+    "Swedish egg coffee",
+    "Vietnamese egg coffee"
+   ]
+  },
+  {
+   "answer": "Kaapi",
+   "tier": 4,
+   "aliases": [
+    "Filter kaapi",
+    "South Indian filter coffee",
+    "Madras coffee",
+    "Mysore filter coffee",
+    "Indian filter coffee",
+    "Degree coffee",
+    "Kumbakonam degree coffee"
+   ]
+  },
+  {
+   "answer": "Caffè corretto",
+   "tier": 4,
+   "aliases": [
+    "Corretto",
+    "Espresso corretto",
+    "Sambuca coffee",
+    "Coffee with sambuca",
+    "Grappa coffee",
+    "Coffee with grappa"
+   ]
+  },
+  {
+   "answer": "Espresso con panna",
+   "tier": 4,
+   "aliases": [
+    "Con panna",
+    "Caffè con panna"
+   ]
+  },
+  {
+   "answer": "Vienna coffee",
+   "tier": 4,
+   "aliases": [
+    "Café Viennois",
+    "Viennese coffee",
+    "Vienna",
+    "Coffee with whipped cream",
+    "Whipped cream coffee",
+    "Cream coffee",
+    "Viennese",
+    "Viennois"
+   ]
+  },
+  {
+   "answer": "White mocha",
+   "tier": 4,
+   "aliases": [
+    "White chocolate mocha",
+    "White choc mocha"
+   ]
+  },
+  {
+   "answer": "Breve",
+   "tier": 4,
+   "aliases": [
+    "Caffè breve",
+    "Breve latte"
+   ]
+  },
+  {
+   "answer": "Black eye",
+   "tier": 4
+  },
+  {
+   "answer": "Dead eye",
+   "tier": 4
+  },
+  {
+   "answer": "Espresso tonic",
+   "tier": 4,
+   "aliases": [
+    "Coffee tonic"
+   ]
+  },
+  {
+   "answer": "Vanilla latte",
+   "tier": 4
+  },
+  {
+   "answer": "Caramel latte",
+   "tier": 4
+  },
+  {
+   "answer": "Iced mocha",
+   "tier": 4
+  },
+  {
+   "answer": "White Russian",
+   "tier": 4
+  },
+  {
+   "answer": "Coffee liqueur",
+   "tier": 4
+  },
+  {
+   "answer": "Iced Americano",
+   "tier": 4,
+   "aliases": [
+    "Iced long black",
+    "Iced black coffee",
+    "Iced black"
+   ]
+  },
+  {
+   "answer": "Short black",
+   "tier": 4
+  },
+  {
+   "answer": "Iced cappuccino",
+   "tier": 4,
+   "aliases": [
+    "Cappuccino freddo"
+   ]
+  },
+  {
+   "answer": "Peppermint mocha",
+   "tier": 4,
+   "aliases": [
+    "Mint mocha"
+   ]
+  },
+  {
+   "answer": "Baileys coffee",
+   "tier": 4,
+   "aliases": [
+    "Baileys and coffee",
+    "Irish cream coffee",
+    "Baileys latte",
+    "Irish cream latte",
+    "Coffee with Baileys",
+    "Coffee and Baileys",
+    "Baileys Irish coffee",
+    "Coffee with Irish cream"
+   ]
+  },
+  {
+   "answer": "Cortadito",
+   "tier": 5
+  },
+  {
+   "answer": "Café de olla",
+   "tier": 5
+  },
+  {
+   "answer": "Café bombón",
+   "tier": 5,
+   "aliases": [
+    "Café bonbon",
+    "Bombón"
+   ]
+  },
+  {
+   "answer": "Café con hielo",
+   "tier": 5
+  },
+  {
+   "answer": "Bicerin",
+   "tier": 5
+  },
+  {
+   "answer": "Marocchino",
+   "tier": 5,
+   "aliases": [
+    "Caffè marocchino"
+   ]
+  },
+  {
+   "answer": "Einspänner",
+   "tier": 5
+  },
+  {
+   "answer": "Wiener Melange",
+   "tier": 5,
+   "aliases": [
+    "Melange"
+   ]
+  },
+  {
+   "answer": "Shakerato",
+   "tier": 5,
+   "aliases": [
+    "Caffè shakerato",
+    "Shaken espresso",
+    "Iced shaken espresso",
+    "Brown sugar oat shaken espresso",
+    "Brown sugar oat milk shaken espresso",
+    "Iced brown sugar oatmilk shaken espresso"
+   ]
+  },
+  {
+   "answer": "Freddo espresso",
+   "tier": 5
+  },
+  {
+   "answer": "Freddo cappuccino",
+   "tier": 5
+  },
+  {
+   "answer": "Eiskaffee",
+   "tier": 5,
+   "aliases": [
+    "Eiscafé",
+    "Coffee float",
+    "Iced coffee with ice cream",
+    "Float"
+   ]
+  },
+  {
+   "answer": "Café liégeois",
+   "tier": 5,
+   "aliases": [
+    "Liégeois"
+   ]
+  },
+  {
+   "answer": "Espresso romano",
+   "tier": 5,
+   "aliases": [
+    "Caffè romano",
+    "Romano"
+   ]
+  },
+  {
+   "answer": "Galão",
+   "tier": 5
+  },
+  {
+   "answer": "Bica",
+   "tier": 5
+  },
+  {
+   "answer": "Cafezinho",
+   "tier": 5
+  },
+  {
+   "answer": "Noisette",
+   "tier": 5,
+   "aliases": [
+    "Café noisette"
+   ]
+  },
+  {
+   "answer": "Calypso coffee",
+   "tier": 5,
+   "aliases": [
+    "Jamaican coffee",
+    "Tia Maria coffee",
+    "Coffee with Tia Maria",
+    "Tia Maria and coffee",
+    "Calypso"
+   ]
+  },
+  {
+   "answer": "Scotch coffee",
+   "tier": 5,
+   "aliases": [
+    "Highland coffee",
+    "Gaelic"
+   ]
+  },
+  {
+   "answer": "Spanish coffee",
+   "tier": 5
+  },
+  {
+   "answer": "Mexican coffee",
+   "tier": 5,
+   "aliases": [
+    "Mexican"
+   ]
+  },
+  {
+   "answer": "Café royale",
+   "tier": 5,
+   "aliases": [
+    "Coffee royale",
+    "Café royal",
+    "Royal coffee",
+    "Royale"
+   ]
+  },
+  {
+   "answer": "Black Russian",
+   "tier": 5
+  },
+  {
+   "answer": "Yuanyang",
+   "tier": 5,
+   "aliases": [
+    "Yuenyeung",
+    "Kopi cham",
+    "Coffee with tea",
+    "Coffee tea",
+    "Tea coffee",
+    "Coffee and tea",
+    "Tea with coffee",
+    "Coffee milk tea",
+    "Coffee bubble tea",
+    "Coffee boba"
+   ]
+  },
+  {
+   "answer": "Kopi",
+   "tier": 5,
+   "aliases": [
+    "Kopi susu",
+    "Kopi peng",
+    "Kopi ais",
+    "Kopi tarik"
+   ]
+  },
+  {
+   "answer": "Thai iced coffee",
+   "tier": 5,
+   "aliases": [
+    "Oliang",
+    "Thai coffee",
+    "Thai ice coffee",
+    "Thai",
+    "Thai iced"
+   ]
+  },
+  {
+   "answer": "Cowboy coffee",
+   "tier": 5,
+   "aliases": [
+    "Cowboy"
+   ]
+  },
+  {
+   "answer": "Percolated coffee",
+   "tier": 5,
+   "aliases": [
+    "Percolator coffee",
+    "Percolator",
+    "Perc coffee",
+    "Perked coffee",
+    "Perc",
+    "Perked"
+   ]
+  },
+  {
+   "answer": "Gibraltar",
+   "tier": 5
+  },
+  {
+   "answer": "Magic",
+   "tier": 5
+  },
+  {
+   "answer": "Half-caf",
+   "tier": 5
+  },
+  {
+   "answer": "Double-double",
+   "tier": 5
+  },
+  {
+   "answer": "Chicory coffee",
+   "tier": 5,
+   "aliases": [
+    "Coffee and chicory",
+    "Café au lait with chicory",
+    "Chicory"
+   ]
+  },
+  {
+   "answer": "Coffee milkshake",
+   "tier": 5,
+   "aliases": [
+    "Coffee shake",
+    "Coffee frappe",
+    "Coffee thickshake",
+    "Coffee frape"
+   ]
+  },
+  {
+   "answer": "Gingerbread latte",
+   "tier": 5
+  },
+  {
+   "answer": "Spanish latte",
+   "tier": 5
+  },
+  {
+   "answer": "Hazelnut latte",
+   "tier": 5
+  },
+  {
+   "answer": "Iced flat white",
+   "tier": 5
+  },
+  {
+   "answer": "Frozen coffee",
+   "tier": 5,
+   "aliases": [
+    "Blended coffee",
+    "Ice blended",
+    "Coffee Coolatta",
+    "Coffee smoothie",
+    "Coffee slushie",
+    "Coffee slushy",
+    "Frozen latte"
+   ]
+  },
+  {
+   "answer": "Long macchiato",
+   "tier": 5,
+   "aliases": [
+    "Long mac",
+    "Long mac topped up",
+    "Topped up long mac",
+    "Long macchiato topped up"
+   ]
+  },
+  {
+   "answer": "Toffee nut latte",
+   "tier": 5
+  },
+  {
+   "answer": "Salted caramel latte",
+   "tier": 5
+  },
+  {
+   "answer": "Bosnian coffee",
+   "tier": 5,
+   "aliases": [
+    "Bosanska kahva",
+    "Bosnian"
+   ]
+  },
+  {
+   "answer": "Brandy coffee",
+   "tier": 5,
+   "aliases": [
+    "Coffee with brandy",
+    "Cognac coffee"
+   ]
+  },
+  {
+   "answer": "Kahlúa coffee",
+   "tier": 5,
+   "aliases": [
+    "Coffee with Kahlúa",
+    "Kahlua and coffee",
+    "Coffee and Kahlua"
+   ]
+  },
+  {
+   "answer": "AeroPress",
+   "tier": 5,
+   "aliases": [
+    "AeroPress coffee"
+   ]
+  },
+  {
+   "answer": "Dirty matcha",
+   "tier": 5,
+   "aliases": [
+    "Dirty matcha latte",
+    "Matcha coffee",
+    "Coffee matcha",
+    "Matcha espresso",
+    "Matcha with a shot"
+   ]
+  },
+  {
+   "answer": "Tinto",
+   "tier": 5,
+   "aliases": [
+    "Tintico"
+   ]
+  },
+  {
+   "answer": "Coffee milk",
+   "tier": 5,
+   "aliases": [
+    "Coffee flavoured milk",
+    "Coffee flavored milk"
+   ]
+  },
+  {
+   "answer": "Iced Capp",
+   "tier": 5,
+   "aliases": [
+    "Ice Capp"
+   ]
+  },
+  {
+   "answer": "Armenian coffee",
+   "tier": 5,
+   "aliases": [
+    "Soorj",
+    "Surj",
+    "Armenian"
+   ]
+  },
+  {
+   "answer": "B-52",
+   "tier": 5
+  },
+  {
+   "answer": "Mudslide",
+   "tier": 5
+  },
+  {
+   "answer": "Barraquito",
+   "tier": 5
+  },
+  {
+   "answer": "Café del tiempo",
+   "tier": 5
+  },
+  {
+   "answer": "Leche y leche",
+   "tier": 5
+  },
+  {
+   "answer": "Café manchado",
+   "tier": 5
+  },
+  {
+   "answer": "Pingado",
+   "tier": 5
+  },
+  {
+   "answer": "Meia de leite",
+   "tier": 5
+  },
+  {
+   "answer": "Garoto",
+   "tier": 5
+  },
+  {
+   "answer": "Kapuziner",
+   "tier": 5
+  },
+  {
+   "answer": "Fiaker",
+   "tier": 5
+  },
+  {
+   "answer": "Verlängerter",
+   "tier": 5
+  },
+  {
+   "answer": "Kleiner Brauner",
+   "tier": 5,
+   "aliases": [
+    "Brauner",
+    "Großer Brauner"
+   ]
+  },
+  {
+   "answer": "Kaisermelange",
+   "tier": 5
+  },
+  {
+   "answer": "Maria Theresia",
+   "tier": 5
+  },
+  {
+   "answer": "Franziskaner",
+   "tier": 5
+  },
+  {
+   "answer": "Rüdesheimer Kaffee",
+   "tier": 5,
+   "aliases": [
+    "Rüdesheimer coffee",
+    "Rüdesheimer"
+   ]
+  },
+  {
+   "answer": "Mazagran",
+   "tier": 5,
+   "aliases": [
+    "Coffee lemonade",
+    "Coffee with lemonade"
+   ]
+  },
+  {
+   "answer": "Caffè leccese",
+   "tier": 5,
+   "aliases": [
+    "Caffè in ghiaccio con latte di mandorla"
+   ]
+  },
+  {
+   "answer": "Moretta",
+   "tier": 5,
+   "aliases": [
+    "Moretta fanese"
+   ]
+  },
+  {
+   "answer": "Caffè freddo",
+   "tier": 5
+  },
+  {
+   "answer": "Keoke coffee",
+   "tier": 5,
+   "aliases": [
+    "Keoke"
+   ]
+  },
+  {
+   "answer": "Qishr",
+   "tier": 5
+  },
+  {
+   "answer": "Buna",
+   "tier": 5,
+   "aliases": [
+    "Jebena buna",
+    "Ethiopian coffee"
+   ]
+  },
+  {
+   "answer": "Cascara latte",
+   "tier": 5
+  },
+  {
+   "answer": "Siphon coffee",
+   "tier": 5,
+   "aliases": [
+    "Vacuum coffee",
+    "Syphon coffee",
+    "Siphon"
+   ]
+  },
+  {
+   "answer": "Cold drip",
+   "tier": 5,
+   "aliases": [
+    "Kyoto coffee",
+    "Dutch coffee",
+    "Kyoto-style cold drip"
+   ]
+  },
+  {
+   "answer": "Eggnog latte",
+   "tier": 5
+  },
+  {
+   "answer": "Mocha frappé",
+   "tier": 5
+  },
+  {
+   "answer": "Lágrima",
+   "tier": 5
+  },
+  {
+   "answer": "Café brûlot",
+   "tier": 5,
+   "aliases": [
+    "Café brûlot diabolique",
+    "Brûlot"
+   ]
+  },
+  {
+   "answer": "Café lechero",
+   "tier": 5
+  },
+  {
+   "answer": "Kopi joss",
+   "tier": 5,
+   "aliases": [
+    "Kopi jos"
+   ]
+  },
+  {
+   "answer": "Kopi tubruk",
+   "tier": 5
+  },
+  {
+   "answer": "Salt coffee",
+   "tier": 5,
+   "aliases": [
+    "Cà phê muối",
+    "Sea salt coffee",
+    "Salted coffee"
+   ]
+  },
+  {
+   "answer": "Coconut coffee",
+   "tier": 5,
+   "aliases": [
+    "Cà phê dừa"
+   ]
+  },
+  {
+   "answer": "Bạc xỉu",
+   "tier": 5
+  },
+  {
+   "answer": "Canned coffee",
+   "tier": 5,
+   "aliases": [
+    "Boss coffee",
+    "Suntory Boss",
+    "Georgia coffee",
+    "Coffee in a can",
+    "Can of coffee",
+    "Bottled coffee",
+    "Ready-to-drink coffee"
+   ]
+  },
+  {
+   "answer": "Mırra",
+   "tier": 5
+  },
+  {
+   "answer": "Kaffeost",
+   "tier": 5,
+   "aliases": [
+    "Kaffeeost",
+    "Coffee cheese",
+    "Cheese coffee"
+   ]
+  },
+  {
+   "answer": "Cardamom coffee",
+   "tier": 5
+  },
+  {
+   "answer": "Lavender latte",
+   "tier": 5
+  },
+  {
+   "answer": "Cinnamon dolce latte",
+   "tier": 5
+  },
+  {
+   "answer": "Honey latte",
+   "tier": 5
+  },
+  {
+   "answer": "Koffie verkeerd",
+   "tier": 5
+  },
+  {
+   "answer": "Triple-triple",
+   "tier": 5
+  },
+  {
+   "answer": "Café hafuch",
+   "tier": 5,
+   "aliases": [
+    "Hafuch"
+   ]
+  },
+  {
+   "answer": "Caffè ginseng",
+   "tier": 5,
+   "aliases": [
+    "Ginseng coffee",
+    "Caffè al ginseng"
+   ]
+  },
+  {
+   "answer": "Asiático",
+   "tier": 5,
+   "aliases": [
+    "Café asiático"
+   ]
+  },
+  {
+   "answer": "Colorado Bulldog",
+   "tier": 5
+  },
+  {
+   "answer": "Brave Bull",
+   "tier": 5
+  },
+  {
+   "answer": "Baby Guinness",
+   "tier": 5
+  },
+  {
+   "answer": "Triple espresso",
+   "tier": 5,
+   "aliases": [
+    "Triplo",
+    "Triple shot",
+    "Triple shot espresso"
+   ]
+  },
+  {
+   "answer": "Quad espresso",
+   "tier": 5,
+   "aliases": [
+    "Quad",
+    "Quad shot",
+    "Quadruple espresso",
+    "Quadruple shot",
+    "Four shots"
+   ]
+  },
+  {
+   "answer": "Pod coffee",
+   "tier": 5,
+   "aliases": [
+    "Capsule coffee",
+    "Coffee from a pod",
+    "Pod machine coffee"
+   ]
+  },
+  {
+   "answer": "Mushroom coffee",
+   "tier": 5,
+   "aliases": [
+    "Lion's mane coffee",
+    "Reishi coffee",
+    "Chaga coffee"
+   ]
+  },
+  {
+   "answer": "Protein coffee",
+   "tier": 5,
+   "aliases": [
+    "Proffee",
+    "Coffee with protein powder",
+    "Protein iced coffee"
+   ]
+  },
+  {
+   "answer": "Liqueur coffee",
+   "tier": 5,
+   "aliases": [
+    "Coffee with liqueur",
+    "Spiked coffee",
+    "Boozy coffee",
+    "Alcoholic coffee",
+    "Coffee with alcohol",
+    "Roman coffee",
+    "Russian coffee",
+    "Monk's coffee",
+    "Caribbean coffee",
+    "Rum coffee",
+    "Coffee with rum",
+    "Amaretto coffee",
+    "Frangelico coffee",
+    "Cointreau coffee",
+    "Grand Marnier coffee",
+    "Drambuie coffee",
+    "Galliano coffee"
+   ]
+  },
+  {
+   "answer": "Kahlúa and milk",
+   "tier": 5,
+   "aliases": [
+    "Kahlua milk",
+    "Kahlúa and cream",
+    "Tia Maria and milk",
+    "Sombrero"
+   ]
+  },
+  {
+   "answer": "Coffee stout",
+   "tier": 5,
+   "aliases": [
+    "Coffee beer",
+    "Espresso stout",
+    "Coffee porter"
+   ]
+  },
+  {
+   "answer": "Pistachio latte",
+   "tier": 5
+  },
+  {
+   "answer": "Biscoff latte",
+   "tier": 5,
+   "aliases": [
+    "Lotus Biscoff latte",
+    "Cookie butter latte"
+   ]
+  },
+  {
+   "answer": "Tiramisu latte",
+   "tier": 5
+  },
+  {
+   "answer": "Bumble coffee",
+   "tier": 5,
+   "aliases": [
+    "Bumblebee coffee",
+    "Orange juice coffee",
+    "Espresso and orange juice",
+    "Orange espresso"
+   ]
+  },
+  {
+   "answer": "Pharisäer",
+   "tier": 5,
+   "aliases": [
+    "Pharisee coffee"
+   ]
+  },
+  {
+   "answer": "Café touba",
+   "tier": 5,
+   "aliases": [
+    "Touba coffee",
+    "Touba"
+   ]
+  },
+  {
+   "answer": "Earl Grey",
+   "tier": 4,
+   "aliases": [
+    "Earl Gray",
+    "Earl Grey tea",
+    "Earl Gray tea",
+    "Earl Grey Cream",
+    "Cream Earl Grey",
+    "French Earl Grey",
+    "Russian Earl Grey"
+   ]
+  },
+  {
+   "answer": "English Breakfast",
+   "tier": 4,
+   "aliases": [
+    "Breakfast tea",
+    "Breakfast blend",
+    "English Breakfast tea",
+    "Breakfast blend tea"
+   ]
+  },
+  {
+   "answer": "Peppermint tea",
+   "tier": 4,
+   "aliases": [
+    "Peppermint",
+    "Mint tea",
+    "Mint"
+   ]
+  },
+  {
+   "answer": "Camomile",
+   "tier": 4,
+   "aliases": [
+    "Chamomile",
+    "Manzanilla",
+    "Camomile tea",
+    "Chamomile tea",
+    "Manzanilla tea"
+   ]
+  },
+  {
+   "answer": "Oolong",
+   "tier": 4,
+   "aliases": [
+    "Wulong",
+    "Oolong tea",
+    "Wulong tea"
+   ]
+  },
+  {
+   "answer": "White tea",
+   "tier": 4,
+   "aliases": [
+    "Bai cha"
+   ]
+  },
+  {
+   "answer": "Jasmine tea",
+   "tier": 4,
+   "aliases": [
+    "Jasmine",
+    "Jasmine green tea",
+    "Jasmine pearls",
+    "Dragon pearls",
+    "Jasmine dragon pearls",
+    "Jasmine pearls tea",
+    "Dragon pearls tea",
+    "Jasmine dragon pearls tea"
+   ]
+  },
+  {
+   "answer": "Darjeeling",
+   "tier": 4,
+   "aliases": [
+    "Darjeeling first flush",
+    "Darjeeling second flush",
+    "First flush",
+    "Second flush",
+    "Darjeeling tea",
+    "Darjeeling first flush tea",
+    "Darjeeling second flush tea",
+    "First flush tea",
+    "Second flush tea"
+   ]
+  },
+  {
+   "answer": "Assam",
+   "tier": 4,
+   "aliases": [
+    "Assam black",
+    "Assam tea",
+    "Assam black tea"
+   ]
+  },
+  {
+   "answer": "Lady Grey",
+   "tier": 4,
+   "aliases": [
+    "Lady Grey tea"
+   ]
+  },
+  {
+   "answer": "Lapsang souchong",
+   "tier": 4,
+   "aliases": [
+    "Lapsang",
+    "Souchong",
+    "Smoked tea",
+    "Zhengshan xiaozhong",
+    "Lapsang souchong tea",
+    "Lapsang tea",
+    "Souchong tea",
+    "Zhengshan xiaozhong tea"
+   ]
+  },
+  {
+   "answer": "Ceylon",
+   "tier": 4,
+   "aliases": [
+    "Sri Lankan tea",
+    "Ceylon tea"
+   ]
+  },
+  {
+   "answer": "Builder's tea",
+   "tier": 4,
+   "aliases": [
+    "Builder's brew",
+    "Builder's",
+    "Builder's brew tea"
+   ]
+  },
+  {
+   "answer": "Fruit tea",
+   "tier": 4,
+   "aliases": [
+    "Fruit infusion",
+    "Berry tea",
+    "Red berry tea",
+    "Forest fruits tea",
+    "Fruit infusion tea",
+    "Strawberry tea",
+    "Raspberry tea",
+    "Mango tea",
+    "Passion fruit tea",
+    "Apple and cinnamon",
+    "Summer fruits",
+    "Cherry tea"
+   ]
+  },
+  {
+   "answer": "Lemon tea",
+   "tier": 4,
+   "aliases": [
+    "Lemon",
+    "Tea with lemon",
+    "Honey and lemon",
+    "Honey lemon tea",
+    "Lemon and honey"
+   ]
+  },
+  {
+   "answer": "Ginger tea",
+   "tier": 4,
+   "aliases": [
+    "Ginger"
+   ]
+  },
+  {
+   "answer": "Lemon and ginger",
+   "tier": 4,
+   "aliases": [
+    "Ginger and lemon",
+    "Lemon ginger",
+    "Lemon and ginger tea",
+    "Ginger and lemon tea",
+    "Lemon ginger tea"
+   ]
+  },
+  {
+   "answer": "Gunpowder",
+   "tier": 4,
+   "aliases": [
+    "Gunpowder green",
+    "Pearl tea",
+    "Zhu cha",
+    "Gunpowder tea",
+    "Gunpowder green tea",
+    "Zhu cha tea",
+    "Pinhead gunpowder",
+    "Gunpowder pellet"
+   ]
+  },
+  {
+   "answer": "Sencha",
+   "tier": 4,
+   "aliases": [
+    "Sencha tea"
+   ]
+  },
+  {
+   "answer": "Genmaicha",
+   "tier": 4,
+   "aliases": [
+    "Popcorn tea",
+    "Brown rice tea",
+    "Rice tea",
+    "Genmaicha tea"
+   ]
+  },
+  {
+   "answer": "Pu-erh",
+   "tier": 4,
+   "aliases": [
+    "Pu'er",
+    "Ripe pu-erh",
+    "Raw pu-erh",
+    "Sheng pu-erh",
+    "Shou pu-erh",
+    "Pu-erh tea",
+    "Pu'er tea",
+    "Ripe pu-erh tea",
+    "Raw pu-erh tea",
+    "Sheng pu-erh tea",
+    "Shou pu-erh tea"
+   ]
+  },
+  {
+   "answer": "Irish Breakfast",
+   "tier": 4,
+   "aliases": [
+    "Irish Breakfast tea"
+   ]
+  },
+  {
+   "answer": "Milk tea",
+   "tier": 4,
+   "aliases": [
+    "Tea with milk"
+   ]
+  },
+  {
+   "answer": "Hibiscus",
+   "tier": 4,
+   "aliases": [
+    "Karkadé",
+    "Agua de jamaica",
+    "Bissap",
+    "Rosella",
+    "Hibiscus tea",
+    "Karkadé tea",
+    "Agua de jamaica tea",
+    "Bissap tea",
+    "Rosella tea",
+    "Sorrel",
+    "Sorrel tea"
+   ]
+  },
+  {
+   "answer": "Rosehip",
+   "tier": 4,
+   "aliases": [
+    "Rosehip tea"
+   ]
+  },
+  {
+   "answer": "Sweet tea",
+   "tier": 4,
+   "aliases": [
+    "Southern sweet tea"
+   ]
+  },
+  {
+   "answer": "Thai tea",
+   "tier": 4,
+   "aliases": [
+    "Thai iced tea",
+    "Cha yen",
+    "Thai milk tea",
+    "Cha yen tea"
+   ]
+  },
+  {
+   "answer": "Moroccan mint",
+   "tier": 4,
+   "aliases": [
+    "Maghrebi mint tea",
+    "Touareg tea",
+    "Atay",
+    "Moroccan mint tea",
+    "Atay tea"
+   ]
+  },
+  {
+   "answer": "Nettle",
+   "tier": 4,
+   "aliases": [
+    "Stinging nettle",
+    "Nettle tea",
+    "Stinging nettle tea"
+   ]
+  },
+  {
+   "answer": "Turkish tea",
+   "tier": 4,
+   "aliases": [
+    "Çay",
+    "Rize tea"
+   ]
+  },
+  {
+   "answer": "Peach tea",
+   "tier": 4,
+   "aliases": [
+    "Peach black tea",
+    "Peach green tea"
+   ]
+  },
+  {
+   "answer": "Keemun",
+   "tier": 4,
+   "aliases": [
+    "Qimen",
+    "Keemun black",
+    "Keemun tea",
+    "Qimen tea",
+    "Keemun black tea",
+    "Keemun Mao Feng"
+   ]
+  },
+  {
+   "answer": "Long Jing",
+   "tier": 4,
+   "aliases": [
+    "Dragon Well",
+    "Lung Ching",
+    "Long Jing tea",
+    "Dragon Well tea",
+    "Lung Ching tea"
+   ]
+  },
+  {
+   "answer": "Tieguanyin",
+   "tier": 4,
+   "aliases": [
+    "Iron Goddess",
+    "Iron Goddess of Mercy",
+    "Ti Kuan Yin",
+    "Tieguanyin tea",
+    "Iron Goddess tea",
+    "Iron Goddess of Mercy tea",
+    "Ti Kuan Yin tea"
+   ]
+  },
+  {
+   "answer": "Silver Needle",
+   "tier": 4,
+   "aliases": [
+    "Bai Hao Yin Zhen",
+    "Silver Tip",
+    "Silver Needles",
+    "Silver Needle tea",
+    "Bai Hao Yin Zhen tea",
+    "Silver Tip tea",
+    "Silver Needles tea"
+   ]
+  },
+  {
+   "answer": "White Peony",
+   "tier": 4,
+   "aliases": [
+    "Bai Mu Dan",
+    "Pai Mu Tan",
+    "White Peony tea",
+    "Bai Mu Dan tea",
+    "Pai Mu Tan tea"
+   ]
+  },
+  {
+   "answer": "Gyokuro",
+   "tier": 4,
+   "aliases": [
+    "Gyokuro tea"
+   ]
+  },
+  {
+   "answer": "Bancha",
+   "tier": 4,
+   "aliases": [
+    "Bancha tea"
+   ]
+  },
+  {
+   "answer": "Kukicha",
+   "tier": 4,
+   "aliases": [
+    "Twig tea",
+    "Stem tea",
+    "Kukicha tea"
+   ]
+  },
+  {
+   "answer": "Hojicha",
+   "tier": 4,
+   "aliases": [
+    "Houjicha",
+    "Roasted green tea",
+    "Hojicha tea",
+    "Houjicha tea"
+   ]
+  },
+  {
+   "answer": "Nilgiri",
+   "tier": 4,
+   "aliases": [
+    "Nilgiri tea"
+   ]
+  },
+  {
+   "answer": "Kenyan tea",
+   "tier": 4,
+   "aliases": [
+    "Kenya tea",
+    "Kenyan"
+   ]
+  },
+  {
+   "answer": "Yunnan",
+   "tier": 4,
+   "aliases": [
+    "Dian Hong",
+    "Yunnan black",
+    "Yunnan gold",
+    "Yunnan tea",
+    "Dian Hong tea",
+    "Yunnan black tea",
+    "Yunnan gold tea"
+   ]
+  },
+  {
+   "answer": "Formosa oolong",
+   "tier": 4,
+   "aliases": [
+    "Taiwanese oolong",
+    "Formosa",
+    "Formosa oolong tea",
+    "Taiwanese oolong tea",
+    "Formosa tea"
+   ]
+  },
+  {
+   "answer": "Milk oolong",
+   "tier": 4,
+   "aliases": [
+    "Jin Xuan",
+    "Milky oolong",
+    "Milk oolong tea",
+    "Jin Xuan tea",
+    "Milky oolong tea"
+   ]
+  },
+  {
+   "answer": "Orange pekoe",
+   "tier": 4,
+   "aliases": [
+    "Pekoe",
+    "Broken orange pekoe",
+    "Orange pekoe tea",
+    "Pekoe tea",
+    "Broken orange pekoe tea",
+    "Flowery orange pekoe",
+    "FOP",
+    "Golden flowery orange pekoe",
+    "GFOP",
+    "Tippy golden flowery orange pekoe",
+    "TGFOP",
+    "BOP",
+    "Ceylon orange pekoe"
+   ]
+  },
+  {
+   "answer": "Russian Caravan",
+   "tier": 4,
+   "aliases": [
+    "Caravan",
+    "Russian Caravan tea",
+    "Caravan tea"
+   ]
+  },
+  {
+   "answer": "Scottish Breakfast",
+   "tier": 4,
+   "aliases": [
+    "Scottish Breakfast tea",
+    "Scottish blend"
+   ]
+  },
+  {
+   "answer": "Yellow tea",
+   "tier": 4,
+   "aliases": [
+    "Huang cha",
+    "Huang cha tea"
+   ]
+  },
+  {
+   "answer": "Teh tarik",
+   "tier": 4,
+   "aliases": [
+    "Pulled tea"
+   ]
+  },
+  {
+   "answer": "Hong Kong milk tea",
+   "tier": 4,
+   "aliases": [
+    "Hong Kong-style milk tea",
+    "Pantyhose tea",
+    "Silk stocking tea"
+   ]
+  },
+  {
+   "answer": "Butter tea",
+   "tier": 4,
+   "aliases": [
+    "Po cha",
+    "Yak butter tea",
+    "Tibetan tea",
+    "Gur gur cha",
+    "Po cha tea",
+    "Gur gur cha tea"
+   ]
+  },
+  {
+   "answer": "Barley tea",
+   "tier": 4,
+   "aliases": [
+    "Mugicha",
+    "Boricha",
+    "Roasted barley tea",
+    "Mugicha tea",
+    "Boricha tea"
+   ]
+  },
+  {
+   "answer": "Ginseng tea",
+   "tier": 4,
+   "aliases": [
+    "Ginseng"
+   ]
+  },
+  {
+   "answer": "Chrysanthemum tea",
+   "tier": 4,
+   "aliases": [
+    "Chrysanthemum"
+   ]
+  },
+  {
+   "answer": "Spearmint",
+   "tier": 4,
+   "aliases": [
+    "Spearmint tea"
+   ]
+  },
+  {
+   "answer": "Fennel",
+   "tier": 4,
+   "aliases": [
+    "Fennel seed tea",
+    "Fennel tea"
+   ]
+  },
+  {
+   "answer": "Lemongrass",
+   "tier": 4,
+   "aliases": [
+    "Lemongrass tea"
+   ]
+  },
+  {
+   "answer": "Liquorice",
+   "tier": 4,
+   "aliases": [
+    "Licorice",
+    "Liquorice root",
+    "Licorice root",
+    "Liquorice tea",
+    "Licorice tea",
+    "Liquorice root tea",
+    "Licorice root tea"
+   ]
+  },
+  {
+   "answer": "Turmeric",
+   "tier": 4,
+   "aliases": [
+    "Turmeric tea"
+   ]
+  },
+  {
+   "answer": "Lavender",
+   "tier": 4,
+   "aliases": [
+    "Lavender tea"
+   ]
+  },
+  {
+   "answer": "Da Hong Pao",
+   "tier": 4,
+   "aliases": [
+    "Big Red Robe",
+    "Da Hong Pao tea",
+    "Big Red Robe tea"
+   ]
+  },
+  {
+   "answer": "Afternoon tea",
+   "tier": 4,
+   "aliases": [
+    "Afternoon blend",
+    "Afternoon blend tea"
+   ]
+  },
+  {
+   "answer": "Billy tea",
+   "tier": 4,
+   "aliases": [
+    "Swagman's tea"
+   ]
+  },
+  {
+   "answer": "Lemon verbena",
+   "tier": 5,
+   "aliases": [
+    "Verbena",
+    "Lemon verbena tea",
+    "Verbena tea"
+   ]
+  },
+  {
+   "answer": "Lemon balm",
+   "tier": 5,
+   "aliases": [
+    "Melissa",
+    "Lemon balm tea",
+    "Melissa tea"
+   ]
+  },
+  {
+   "answer": "Elderflower",
+   "tier": 5,
+   "aliases": [
+    "Elderflower tea"
+   ]
+  },
+  {
+   "answer": "Echinacea",
+   "tier": 5,
+   "aliases": [
+    "Echinacea tea"
+   ]
+  },
+  {
+   "answer": "Dandelion",
+   "tier": 5,
+   "aliases": [
+    "Dandelion root",
+    "Dandelion tea",
+    "Dandelion root tea"
+   ]
+  },
+  {
+   "answer": "Cinnamon",
+   "tier": 5,
+   "aliases": [
+    "Cinnamon tea"
+   ]
+  },
+  {
+   "answer": "Sage",
+   "tier": 5,
+   "aliases": [
+    "Sage tea"
+   ]
+  },
+  {
+   "answer": "Honeybush",
+   "tier": 5,
+   "aliases": [
+    "Honeybush tea"
+   ]
+  },
+  {
+   "answer": "Tulsi",
+   "tier": 5,
+   "aliases": [
+    "Holy basil",
+    "Tulsi tea",
+    "Holy basil tea"
+   ]
+  },
+  {
+   "answer": "Valerian",
+   "tier": 5,
+   "aliases": [
+    "Valerian tea"
+   ]
+  },
+  {
+   "answer": "Linden",
+   "tier": 5,
+   "aliases": [
+    "Lime flower",
+    "Lime blossom",
+    "Tilleul",
+    "Linden flower",
+    "Linden tea",
+    "Lime flower tea",
+    "Lime blossom tea",
+    "Tilleul tea",
+    "Linden flower tea"
+   ]
+  },
+  {
+   "answer": "Yuzu tea",
+   "tier": 5,
+   "aliases": [
+    "Yuja tea",
+    "Yuja-cha",
+    "Yuzu",
+    "Yuja-cha tea",
+    "Citron tea"
+   ]
+  },
+  {
+   "answer": "Butterfly pea",
+   "tier": 5,
+   "aliases": [
+    "Blue tea",
+    "Butterfly pea flower",
+    "Butterfly pea tea",
+    "Butterfly pea flower tea",
+    "Blue pea flower",
+    "Blue pea",
+    "Blue pea tea",
+    "Blue pea flower tea"
+   ]
+  },
+  {
+   "answer": "Lotus tea",
+   "tier": 5,
+   "aliases": [
+    "Lotus",
+    "Vietnamese lotus tea",
+    "Lotus leaf tea",
+    "Lotus flower tea",
+    "Trà sen"
+   ]
+  },
+  {
+   "answer": "Coca tea",
+   "tier": 5,
+   "aliases": [
+    "Mate de coca",
+    "Coca leaf tea",
+    "Mate de coca tea"
+   ]
+  },
+  {
+   "answer": "London Fog",
+   "tier": 5,
+   "aliases": [
+    "Earl Grey latte",
+    "London Fog tea",
+    "Earl Grey latte tea"
+   ]
+  },
+  {
+   "answer": "Kashmiri chai",
+   "tier": 5,
+   "aliases": [
+    "Noon chai",
+    "Pink tea",
+    "Sheer chai",
+    "Kashmiri chai tea",
+    "Noon chai tea",
+    "Sheer chai tea"
+   ]
+  },
+  {
+   "answer": "Kahwa",
+   "tier": 5,
+   "aliases": [
+    "Kashmiri kahwa",
+    "Kahwa tea",
+    "Kashmiri kahwa tea"
+   ]
+  },
+  {
+   "answer": "Dark tea",
+   "tier": 5,
+   "aliases": [
+    "Hei cha",
+    "Post-fermented tea"
+   ]
+  },
+  {
+   "answer": "Brick tea",
+   "tier": 5,
+   "aliases": [
+    "Tea brick",
+    "Compressed tea"
+   ]
+  },
+  {
+   "answer": "Golden Monkey",
+   "tier": 5,
+   "aliases": [
+    "Golden Monkey tea"
+   ]
+  },
+  {
+   "answer": "Bi Luo Chun",
+   "tier": 5,
+   "aliases": [
+    "Pi Lo Chun",
+    "Green Snail Spring",
+    "Bi Luo Chun tea",
+    "Pi Lo Chun tea",
+    "Green Snail Spring tea"
+   ]
+  },
+  {
+   "answer": "Huangshan Maofeng",
+   "tier": 5,
+   "aliases": [
+    "Mao Feng",
+    "Huangshan Maofeng tea",
+    "Mao Feng tea"
+   ]
+  },
+  {
+   "answer": "Shou Mei",
+   "tier": 5,
+   "aliases": [
+    "Sow Mee",
+    "Shou Mei tea",
+    "Sow Mee tea"
+   ]
+  },
+  {
+   "answer": "Dong Ding",
+   "tier": 5,
+   "aliases": [
+    "Tung Ting",
+    "Dong Ding tea",
+    "Tung Ting tea"
+   ]
+  },
+  {
+   "answer": "Alishan",
+   "tier": 5,
+   "aliases": [
+    "High mountain oolong",
+    "Alishan tea",
+    "High mountain oolong tea"
+   ]
+  },
+  {
+   "answer": "Wuyi rock tea",
+   "tier": 5,
+   "aliases": [
+    "Yancha",
+    "Rock tea",
+    "Wuyi oolong",
+    "Yancha tea",
+    "Wuyi oolong tea",
+    "Wuyi",
+    "Wuyi tea"
+   ]
+  },
+  {
+   "answer": "Phoenix Dan Cong",
+   "tier": 5,
+   "aliases": [
+    "Dan Cong",
+    "Phoenix oolong",
+    "Phoenix Dan Cong tea",
+    "Dan Cong tea",
+    "Phoenix oolong tea"
+   ]
+  },
+  {
+   "answer": "Chun Mee",
+   "tier": 5,
+   "aliases": [
+    "Precious eyebrows",
+    "Chun Mee tea",
+    "Precious eyebrows tea"
+   ]
+  },
+  {
+   "answer": "Nuwara Eliya",
+   "tier": 5,
+   "aliases": [
+    "Nuwara Eliya tea"
+   ]
+  },
+  {
+   "answer": "Shincha",
+   "tier": 5,
+   "aliases": [
+    "Shincha tea"
+   ]
+  },
+  {
+   "answer": "Prince of Wales",
+   "tier": 5,
+   "aliases": [
+    "Prince of Wales blend",
+    "Prince of Wales tea",
+    "Prince of Wales blend tea"
+   ]
+  },
+  {
+   "answer": "Apple tea",
+   "tier": 5,
+   "aliases": [
+    "Turkish apple tea"
+   ]
+  },
+  {
+   "answer": "Blackcurrant tea",
+   "tier": 5,
+   "aliases": [
+    "Blackcurrant"
+   ]
+  },
+  {
+   "answer": "Raspberry leaf",
+   "tier": 5,
+   "aliases": [
+    "Raspberry leaf tea"
+   ]
+  },
+  {
+   "answer": "Baozhong",
+   "tier": 5,
+   "aliases": [
+    "Pouchong",
+    "Wenshan Baozhong",
+    "Baozhong tea",
+    "Pouchong tea",
+    "Wenshan Baozhong tea"
+   ]
+  },
+  {
+   "answer": "Karak chai",
+   "tier": 5,
+   "aliases": [
+    "Karak",
+    "Karak tea",
+    "Karak chai tea"
+   ]
+  },
+  {
+   "answer": "Doodh patti",
+   "tier": 5,
+   "aliases": [
+    "Doodh pati",
+    "Dudh patti",
+    "Doodh patti tea",
+    "Doodh pati tea",
+    "Dudh patti tea"
+   ]
+  },
+  {
+   "answer": "Cheese tea",
+   "tier": 5,
+   "aliases": [
+    "Cheese foam tea",
+    "Milk foam tea"
+   ]
+  },
+  {
+   "answer": "Royal milk tea",
+   "tier": 5
+  },
+  {
+   "answer": "Blooming tea",
+   "tier": 5,
+   "aliases": [
+    "Flowering tea"
+   ]
+  },
+  {
+   "answer": "Lemon myrtle",
+   "tier": 5,
+   "aliases": [
+    "Lemon myrtle tea",
+    "Backhousia citriodora"
+   ]
+  },
+  {
+   "answer": "Australian Breakfast",
+   "tier": 5,
+   "aliases": [
+    "Australian Breakfast tea",
+    "Aussie Breakfast"
+   ]
+  },
+  {
+   "answer": "Liu Bao",
+   "tier": 5,
+   "aliases": [
+    "Liu Bao tea"
+   ]
+  },
+  {
+   "answer": "Fu brick",
+   "tier": 5,
+   "aliases": [
+    "Fu Zhuan",
+    "Fu brick tea",
+    "Fu Zhuan tea"
+   ]
+  },
+  {
+   "answer": "Tuocha",
+   "tier": 5,
+   "aliases": [
+    "Tuocha tea"
+   ]
+  },
+  {
+   "answer": "Jin Jun Mei",
+   "tier": 5,
+   "aliases": [
+    "Jin Jun Mei tea"
+   ]
+  },
+  {
+   "answer": "Shui Xian",
+   "tier": 5,
+   "aliases": [
+    "Water Sprite",
+    "Shui Hsien",
+    "Shui Xian tea",
+    "Water Sprite tea",
+    "Shui Hsien tea"
+   ]
+  },
+  {
+   "answer": "Rou Gui",
+   "tier": 5,
+   "aliases": [
+    "Rou Gui tea"
+   ]
+  },
+  {
+   "answer": "Huangjin Gui",
+   "tier": 5,
+   "aliases": [
+    "Huangjin Gui tea"
+   ]
+  },
+  {
+   "answer": "Tai Ping Hou Kui",
+   "tier": 5,
+   "aliases": [
+    "Tai Ping Hou Kui tea"
+   ]
+  },
+  {
+   "answer": "Lu'an Melon Seed",
+   "tier": 5,
+   "aliases": [
+    "Lu'an Guapian",
+    "Liu An Gua Pian",
+    "Lu'an Melon Seed tea",
+    "Lu'an Guapian tea",
+    "Liu An Gua Pian tea"
+   ]
+  },
+  {
+   "answer": "Xinyang Maojian",
+   "tier": 5,
+   "aliases": [
+    "Xinyang Maojian tea"
+   ]
+  },
+  {
+   "answer": "Anji Bai Cha",
+   "tier": 5,
+   "aliases": [
+    "Anji white",
+    "Anji Bai Cha tea",
+    "Anji white tea"
+   ]
+  },
+  {
+   "answer": "Gong Mei",
+   "tier": 5,
+   "aliases": [
+    "Gong Mei tea"
+   ]
+  },
+  {
+   "answer": "Junshan Yinzhen",
+   "tier": 5,
+   "aliases": [
+    "Junshan Yinzhen tea"
+   ]
+  },
+  {
+   "answer": "Huoshan Huangya",
+   "tier": 5,
+   "aliases": [
+    "Huoshan Huangya tea"
+   ]
+  },
+  {
+   "answer": "Kabusecha",
+   "tier": 5,
+   "aliases": [
+    "Kabusecha tea"
+   ]
+  },
+  {
+   "answer": "Tencha",
+   "tier": 5,
+   "aliases": [
+    "Tencha tea"
+   ]
+  },
+  {
+   "answer": "Konacha",
+   "tier": 5,
+   "aliases": [
+    "Konacha tea"
+   ]
+  },
+  {
+   "answer": "Fukamushi",
+   "tier": 5,
+   "aliases": [
+    "Fukamushi sencha",
+    "Fukamushi tea",
+    "Fukamushi sencha tea"
+   ]
+  },
+  {
+   "answer": "Tamaryokucha",
+   "tier": 5,
+   "aliases": [
+    "Tamaryokucha tea"
+   ]
+  },
+  {
+   "answer": "Kamairicha",
+   "tier": 5,
+   "aliases": [
+    "Kamairicha tea"
+   ]
+  },
+  {
+   "answer": "Kangra",
+   "tier": 5,
+   "aliases": [
+    "Kangra tea"
+   ]
+  },
+  {
+   "answer": "Sikkim",
+   "tier": 5,
+   "aliases": [
+    "Temi",
+    "Sikkim tea",
+    "Temi tea"
+   ]
+  },
+  {
+   "answer": "Nepal tea",
+   "tier": 5,
+   "aliases": [
+    "Nepalese tea",
+    "Ilam tea"
+   ]
+  },
+  {
+   "answer": "Uva",
+   "tier": 5
+  },
+  {
+   "answer": "Dimbula",
+   "tier": 5,
+   "aliases": [
+    "Dimbula tea"
+   ]
+  },
+  {
+   "answer": "Georgian tea",
+   "tier": 5
+  },
+  {
+   "answer": "Corn tea",
+   "tier": 5,
+   "aliases": [
+    "Oksusu-cha",
+    "Oksusu-cha tea"
+   ]
+  },
+  {
+   "answer": "Buckwheat tea",
+   "tier": 5,
+   "aliases": [
+    "Sobacha",
+    "Sobacha tea"
+   ]
+  },
+  {
+   "answer": "Osmanthus",
+   "tier": 5,
+   "aliases": [
+    "Osmanthus oolong",
+    "Osmanthus tea",
+    "Osmanthus oolong tea"
+   ]
+  },
+  {
+   "answer": "Moringa",
+   "tier": 5,
+   "aliases": [
+    "Moringa tea"
+   ]
+  },
+  {
+   "answer": "Guayusa",
+   "tier": 5,
+   "aliases": [
+    "Guayusa tea"
+   ]
+  },
+  {
+   "answer": "Yaupon",
+   "tier": 5,
+   "aliases": [
+    "Yaupon holly",
+    "Yaupon tea",
+    "Yaupon holly tea"
+   ]
+  },
+  {
+   "answer": "Labrador tea",
+   "tier": 5
+  },
+  {
+   "answer": "Kuding",
+   "tier": 5,
+   "aliases": [
+    "Kuding cha",
+    "Bitter nail tea",
+    "Kuding tea",
+    "Kuding cha tea"
+   ]
+  },
+  {
+   "answer": "Jiaogulan",
+   "tier": 5,
+   "aliases": [
+    "Jiaogulan tea",
+    "Gynostemma",
+    "Gynostemma tea"
+   ]
+  },
+  {
+   "answer": "Passionflower",
+   "tier": 5,
+   "aliases": [
+    "Passionflower tea"
+   ]
+  },
+  {
+   "answer": "St John's wort",
+   "tier": 5,
+   "aliases": [
+    "St John's wort tea"
+   ]
+  },
+  {
+   "answer": "Thyme",
+   "tier": 5,
+   "aliases": [
+    "Thyme tea"
+   ]
+  },
+  {
+   "answer": "Rosemary",
+   "tier": 5,
+   "aliases": [
+    "Rosemary tea"
+   ]
+  },
+  {
+   "answer": "Catnip",
+   "tier": 5,
+   "aliases": [
+    "Catnip tea"
+   ]
+  },
+  {
+   "answer": "Cascara",
+   "tier": 5,
+   "aliases": [
+    "Coffee cherry tea",
+    "Cascara tea"
+   ]
+  },
+  {
+   "answer": "Sun tea",
+   "tier": 5
+  },
+  {
+   "answer": "Pine needle tea",
+   "tier": 5
+  },
+  {
+   "answer": "Greek mountain tea",
+   "tier": 5,
+   "aliases": [
+    "Mountain tea",
+    "Sideritis",
+    "Ironwort",
+    "Sideritis tea",
+    "Ironwort tea"
+   ]
+  },
+  {
+   "answer": "Purple tea",
+   "tier": 5,
+   "aliases": [
+    "Kenyan purple tea"
+   ]
+  },
+  {
+   "answer": "Lishan",
+   "tier": 5,
+   "aliases": [
+    "Lishan oolong",
+    "Lishan tea",
+    "Lishan oolong tea"
+   ]
+  },
+  {
+   "answer": "Hyson",
+   "tier": 5,
+   "aliases": [
+    "Young Hyson",
+    "Hyson tea",
+    "Young Hyson tea"
+   ]
+  },
+  {
+   "answer": "Bohea",
+   "tier": 5,
+   "aliases": [
+    "Bohea tea"
+   ]
+  },
+  {
+   "answer": "Congou",
+   "tier": 5,
+   "aliases": [
+    "Congou tea"
+   ]
+  },
+  {
+   "answer": "GABA tea",
+   "tier": 5,
+   "aliases": [
+    "GABA oolong",
+    "Gabaron",
+    "GABA oolong tea",
+    "Gabaron tea"
+   ]
+  },
+  {
+   "answer": "Sun Moon Lake black tea",
+   "tier": 5,
+   "aliases": [
+    "Sun Moon Lake",
+    "Ruby 18",
+    "Hong Yu",
+    "Sun Moon Lake tea",
+    "Ruby 18 tea",
+    "Hong Yu tea"
+   ]
+  },
+  {
+   "answer": "Dooars",
+   "tier": 5,
+   "aliases": [
+    "Dooars tea"
+   ]
+  },
+  {
+   "answer": "Anise myrtle",
+   "tier": 5,
+   "aliases": [
+    "Aniseed myrtle",
+    "Anise myrtle tea",
+    "Syzygium anisatum"
+   ]
+  },
+  {
+   "answer": "River mint",
+   "tier": 5,
+   "aliases": [
+    "Native mint",
+    "River mint tea",
+    "Mentha australis"
+   ]
+  },
+  {
+   "answer": "Strawberry gum",
+   "tier": 5,
+   "aliases": [
+    "Strawberry gum tea",
+    "Eucalyptus olida"
+   ]
+  },
+  {
+   "answer": "Mānuka tea",
+   "tier": 5,
+   "aliases": [
+    "Mānuka",
+    "Leptospermum scoparium"
+   ]
+  },
+  {
+   "answer": "Kawakawa",
+   "tier": 5,
+   "aliases": [
+    "Kawakawa tea",
+    "Piper excelsum"
+   ]
+  },
+  {
+   "answer": "Australian Afternoon",
+   "tier": 5,
+   "aliases": [
+    "Australian Afternoon tea"
+   ]
+  },
+  {
+   "answer": "Queen Mary",
+   "tier": 5,
+   "aliases": [
+    "Queen Mary tea",
+    "Queen Mary blend"
+   ]
+  },
+  {
+   "answer": "Royal Blend",
+   "tier": 5
+  },
+  {
+   "answer": "Lady Londonderry",
+   "tier": 5
+  },
+  {
+   "answer": "CTC",
+   "tier": 5,
+   "aliases": [
+    "CTC tea",
+    "Crush, tear, curl"
+   ]
+  },
+  {
+   "answer": "Fannings",
+   "tier": 5,
+   "aliases": [
+    "Tea dust",
+    "Dust tea"
+   ]
+  },
+  {
+   "answer": "Bailin Gongfu",
+   "tier": 5,
+   "aliases": [
+    "Bai Lin Kung Fu"
+   ]
+  },
+  {
+   "answer": "Instant tea",
+   "tier": 5
+  },
+  {
+   "answer": "Cold brew tea",
+   "tier": 5,
+   "aliases": [
+    "Cold-brewed tea",
+    "Mizudashi",
+    "Mizudashi tea"
+   ]
+  },
+  {
+   "answer": "Suutei tsai",
+   "tier": 5,
+   "aliases": [
+    "Mongolian milk tea",
+    "Salt tea",
+    "Salted milk tea",
+    "Salty tea"
+   ]
+  },
+  {
+   "answer": "Irani chai",
+   "tier": 5,
+   "aliases": [
+    "Hyderabadi Irani chai"
+   ]
+  },
+  {
+   "answer": "Sulaimani",
+   "tier": 5,
+   "aliases": [
+    "Suleimani",
+    "Sulaimani chai",
+    "Sulaimani tea"
+   ]
+  },
+  {
+   "answer": "Adeni tea",
+   "tier": 5,
+   "aliases": [
+    "Adeni chai",
+    "Shai Adeni",
+    "Yemeni milk tea"
+   ]
+  },
+  {
+   "answer": "Persian tea",
+   "tier": 5,
+   "aliases": [
+    "Iranian tea"
+   ]
+  },
+  {
+   "answer": "Russian tea",
+   "tier": 5,
+   "aliases": [
+    "Samovar tea",
+    "Zavarka"
+   ]
+  },
+  {
+   "answer": "Rwandan tea",
+   "tier": 5,
+   "aliases": [
+    "Rwanda tea"
+   ]
+  },
+  {
+   "answer": "Malawi tea",
+   "tier": 5,
+   "aliases": [
+    "Malawian tea"
+   ]
+  },
+  {
+   "answer": "Vietnamese tea",
+   "tier": 5,
+   "aliases": [
+    "Vietnam tea"
+   ]
+  },
+  {
+   "answer": "Artichoke tea",
+   "tier": 5,
+   "aliases": [
+    "Trà atisô"
+   ]
+  },
+  {
+   "answer": "Mulberry leaf tea",
+   "tier": 5,
+   "aliases": [
+    "Mulberry tea"
+   ]
+  },
+  {
+   "answer": "Guava leaf tea",
+   "tier": 5,
+   "aliases": [
+    "Guava tea"
+   ]
+  },
+  {
+   "answer": "Pandan tea",
+   "tier": 5,
+   "aliases": [
+    "Pandan leaf tea"
+   ]
+  },
+  {
+   "answer": "Monkey-picked oolong",
+   "tier": 5,
+   "aliases": [
+    "Monkey-picked tea",
+    "Monkey picked",
+    "Monkey-picked tieguanyin",
+    "Monkey-picked oolong tea",
+    "Monkey-picked tieguanyin tea"
+   ]
+  },
+  {
+   "answer": "Oriental Beauty",
+   "tier": 5,
+   "aliases": [
+    "Bai Hao",
+    "Bai Hao oolong",
+    "Dongfang Meiren",
+    "Eastern Beauty",
+    "Oriental Beauty tea",
+    "Bai Hao tea",
+    "Bai Hao oolong tea",
+    "Dongfang Meiren tea",
+    "Eastern Beauty tea"
+   ]
+  },
+  {
+   "answer": "Old Fashioned",
+   "tier": 4,
+   "aliases": [
+    "Bourbon Old Fashioned",
+    "Whisky Old Fashioned",
+    "Whiskey Old Fashioned",
+    "Old Fashion",
+    "Rye Old Fashioned"
+   ]
+  },
+  {
+   "answer": "Sex on the Beach",
+   "tier": 4,
+   "aliases": [
+    "Sex on a Beach",
+    "Sex on Beach"
+   ]
+  },
+  {
+   "answer": "Gin and tonic",
+   "tier": 4,
+   "aliases": [
+    "G&T",
+    "Gin tonic",
+    "Gin tonica",
+    "Gin and tonic water",
+    "GT"
+   ]
+  },
+  {
+   "answer": "Pornstar Martini",
+   "tier": 4,
+   "aliases": [
+    "Passion fruit martini",
+    "Pornstar"
+   ]
+  },
+  {
+   "answer": "Manhattan",
+   "tier": 4,
+   "aliases": [
+    "Perfect Manhattan",
+    "Dry Manhattan",
+    "Rye Manhattan",
+    "Bourbon Manhattan"
+   ]
+  },
+  {
+   "answer": "Caipirinha",
+   "tier": 4,
+   "aliases": [
+    "Caipi"
+   ]
+  },
+  {
+   "answer": "Tequila Sunrise",
+   "tier": 4,
+   "aliases": [
+    "Sunrise"
+   ]
+  },
+  {
+   "answer": "Moscow Mule",
+   "tier": 4,
+   "aliases": [
+    "Mule",
+    "Vodka mule",
+    "Vodka and ginger beer"
+   ]
+  },
+  {
+   "answer": "Caucasian",
+   "tier": 4
+  },
+  {
+   "answer": "Cuba Libre",
+   "tier": 4,
+   "aliases": [
+    "Rum and Coke",
+    "Rum and Cola",
+    "Bacardi and Coke",
+    "Bacardi Coke",
+    "Rum Coke",
+    "Rum and Coca-Cola",
+    "Cuba Libra",
+    "Bundy and Coke",
+    "Bundy and cola",
+    "Bundy Coke",
+    "Bundaberg and Coke",
+    "Bundy rum and Coke",
+    "Spiced rum and Coke",
+    "Kraken and Coke",
+    "Captain and Coke",
+    "Captain Morgan and Coke",
+    "Sailor Jerry and Coke"
+   ]
+  },
+  {
+   "answer": "Screwdriver",
+   "tier": 4,
+   "aliases": [
+    "Vodka orange",
+    "Vodka and orange",
+    "Vodka and orange juice",
+    "Vodka OJ"
+   ]
+  },
+  {
+   "answer": "Whisky Sour",
+   "tier": 4,
+   "aliases": [
+    "Whiskey Sour",
+    "Sour",
+    "Bourbon sour",
+    "Scotch sour"
+   ]
+  },
+  {
+   "answer": "Mimosa",
+   "tier": 4,
+   "aliases": [
+    "Mimosa cocktail",
+    "Bottomless mimosa",
+    "Champagne and orange juice",
+    "Champagne and OJ"
+   ]
+  },
+  {
+   "answer": "Bellini",
+   "tier": 4,
+   "aliases": [
+    "Peach Bellini"
+   ]
+  },
+  {
+   "answer": "Pimm's",
+   "tier": 4,
+   "aliases": [
+    "Pimm's Cup",
+    "Pimm's No. 1",
+    "Pimm's No. 1 Cup"
+   ]
+  },
+  {
+   "answer": "Buck's Fizz",
+   "tier": 4
+  },
+  {
+   "answer": "Vodka tonic",
+   "tier": 4,
+   "aliases": [
+    "Vodka and tonic"
+   ]
+  },
+  {
+   "answer": "Jack and Coke",
+   "tier": 4,
+   "aliases": [
+    "Jack Coke",
+    "JD and Coke",
+    "Whiskey and Coke",
+    "Whisky and Coke",
+    "Whiskey Coke",
+    "Bourbon and Coke",
+    "Bourbon Coke",
+    "Jack and Coca-Cola",
+    "Scotch and Coke",
+    "Jack Daniels and Coke",
+    "Jim Beam and Coke",
+    "Beam and Coke",
+    "Beam and cola",
+    "Wild Turkey and Coke",
+    "Bourbon and cola",
+    "Whiskey and cola",
+    "Whisky and cola",
+    "Makers and Coke"
+   ]
+  },
+  {
+   "answer": "Pisco Sour",
+   "tier": 4
+  },
+  {
+   "answer": "Amaretto Sour",
+   "tier": 4
+  },
+  {
+   "answer": "Kir Royale",
+   "tier": 4,
+   "aliases": [
+    "Kir Royal"
+   ]
+  },
+  {
+   "answer": "Kir",
+   "tier": 4
+  },
+  {
+   "answer": "Sidecar",
+   "tier": 4
+  },
+  {
+   "answer": "Tom Collins",
+   "tier": 4,
+   "aliases": [
+    "Collins",
+    "Gin Collins"
+   ]
+  },
+  {
+   "answer": "Gimlet",
+   "tier": 4,
+   "aliases": [
+    "Vodka gimlet",
+    "Gin Gimlet"
+   ]
+  },
+  {
+   "answer": "Sazerac",
+   "tier": 4
+  },
+  {
+   "answer": "Mint Julep",
+   "tier": 4,
+   "aliases": [
+    "Julep"
+   ]
+  },
+  {
+   "answer": "Zombie",
+   "tier": 4,
+   "aliases": [
+    "Zombie punch"
+   ]
+  },
+  {
+   "answer": "Hurricane",
+   "tier": 4,
+   "aliases": [
+    "Hurricane cocktail"
+   ]
+  },
+  {
+   "answer": "Dark 'n' Stormy",
+   "tier": 4,
+   "aliases": [
+    "Dark and Stormy",
+    "Rum and ginger",
+    "Rum and ginger beer",
+    "Rum and ginger ale",
+    "Rum and dry",
+    "Bundy and dry",
+    "Bundy and ginger beer"
+   ]
+  },
+  {
+   "answer": "Paloma",
+   "tier": 4,
+   "aliases": [
+    "Tequila and grapefruit",
+    "Spicy Paloma"
+   ]
+  },
+  {
+   "answer": "Gin Fizz",
+   "tier": 4,
+   "aliases": [
+    "Fizz"
+   ]
+  },
+  {
+   "answer": "French 75",
+   "tier": 4
+  },
+  {
+   "answer": "Singapore Sling",
+   "tier": 4,
+   "aliases": [
+    "Sling"
+   ]
+  },
+  {
+   "answer": "Harvey Wallbanger",
+   "tier": 4
+  },
+  {
+   "answer": "Grasshopper",
+   "tier": 4
+  },
+  {
+   "answer": "Brandy Alexander",
+   "tier": 4,
+   "aliases": [
+    "Alexander"
+   ]
+  },
+  {
+   "answer": "Snowball",
+   "tier": 4
+  },
+  {
+   "answer": "Champagne cocktail",
+   "tier": 4
+  },
+  {
+   "answer": "Kamikaze",
+   "tier": 4
+  },
+  {
+   "answer": "Lemon Drop",
+   "tier": 4,
+   "aliases": [
+    "Lemon Drop Martini",
+    "Lemon drop shot"
+   ]
+  },
+  {
+   "answer": "Appletini",
+   "tier": 4,
+   "aliases": [
+    "Apple martini",
+    "Sour apple martini"
+   ]
+  },
+  {
+   "answer": "Blue Lagoon",
+   "tier": 4
+  },
+  {
+   "answer": "Woo Woo",
+   "tier": 4
+  },
+  {
+   "answer": "Fuzzy Navel",
+   "tier": 4
+  },
+  {
+   "answer": "Sea Breeze",
+   "tier": 4
+  },
+  {
+   "answer": "Rob Roy",
+   "tier": 4
+  },
+  {
+   "answer": "Rusty Nail",
+   "tier": 4
+  },
+  {
+   "answer": "Boulevardier",
+   "tier": 4
+  },
+  {
+   "answer": "Aviation",
+   "tier": 4
+  },
+  {
+   "answer": "Bramble",
+   "tier": 4
+  },
+  {
+   "answer": "Vesper",
+   "tier": 4,
+   "aliases": [
+    "Vesper martini"
+   ]
+  },
+  {
+   "answer": "Michelada",
+   "tier": 4
+  },
+  {
+   "answer": "Snakebite",
+   "tier": 4,
+   "aliases": [
+    "Snakebite and black"
+   ]
+  },
+  {
+   "answer": "Jägerbomb",
+   "tier": 4,
+   "aliases": [
+    "Jägerbomb shot"
+   ]
+  },
+  {
+   "answer": "Vodka Red Bull",
+   "tier": 4,
+   "aliases": [
+    "Vodka and Red Bull",
+    "Vodbull"
+   ]
+  },
+  {
+   "answer": "Negroni Sbagliato",
+   "tier": 4,
+   "aliases": [
+    "Sbagliato"
+   ]
+  },
+  {
+   "answer": "Tequila slammer",
+   "tier": 4,
+   "aliases": [
+    "Slammer"
+   ]
+  },
+  {
+   "answer": "Screaming orgasm",
+   "tier": 4
+  },
+  {
+   "answer": "Slippery nipple",
+   "tier": 4
+  },
+  {
+   "answer": "Midori sour",
+   "tier": 4
+  },
+  {
+   "answer": "Vodka soda",
+   "tier": 4,
+   "aliases": [
+    "Vodka and soda",
+    "Vodka lime and soda",
+    "Vodka lime soda",
+    "Vodka soda lime",
+    "Vodka lime",
+    "Vodka fresh lime",
+    "Vodka soda fresh lime",
+    "VLS"
+   ]
+  },
+  {
+   "answer": "Vodka Coke",
+   "tier": 4,
+   "aliases": [
+    "Vodka and Coke",
+    "Vodka and Coca-Cola",
+    "Vodka cola"
+   ]
+  },
+  {
+   "answer": "Highball",
+   "tier": 4,
+   "aliases": [
+    "Whisky highball",
+    "Whiskey highball",
+    "Japanese highball",
+    "Scotch and soda",
+    "Whisky and soda",
+    "Whiskey and soda",
+    "Whisky soda",
+    "Scotch soda",
+    "Highball cocktail"
+   ]
+  },
+  {
+   "answer": "Spritzer",
+   "tier": 4,
+   "aliases": [
+    "White wine spritzer",
+    "Wine spritzer",
+    "Wine and soda",
+    "Gespritzter"
+   ]
+  },
+  {
+   "answer": "Vodka lemonade",
+   "tier": 4,
+   "aliases": [
+    "Vodka and lemonade",
+    "Vodka lemon",
+    "Vodka squash",
+    "Vodka lemon squash",
+    "Vodka lemon lime"
+   ]
+  },
+  {
+   "answer": "Rum Runner",
+   "tier": 4
+  },
+  {
+   "answer": "Campari Spritz",
+   "tier": 4,
+   "aliases": [
+    "Campari spritzer"
+   ]
+  },
+  {
+   "answer": "Gin Sour",
+   "tier": 4
+  },
+  {
+   "answer": "Brandy Sour",
+   "tier": 4
+  },
+  {
+   "answer": "Dirty Shirley",
+   "tier": 4,
+   "aliases": [
+    "Dirty Shirley Temple"
+   ]
+  },
+  {
+   "answer": "Garibaldi",
+   "tier": 4,
+   "aliases": [
+    "Campari and orange",
+    "Campari orange",
+    "Campari and orange juice"
+   ]
+  },
+  {
+   "answer": "Campari Soda",
+   "tier": 4,
+   "aliases": [
+    "Campari and soda"
+   ]
+  },
+  {
+   "answer": "Malibu and pineapple",
+   "tier": 4,
+   "aliases": [
+    "Malibu pineapple",
+    "Malibu and pineapple juice",
+    "Rum and pineapple"
+   ]
+  },
+  {
+   "answer": "Archers and lemonade",
+   "tier": 4,
+   "aliases": [
+    "Peach schnapps and lemonade",
+    "Archers lemonade"
+   ]
+  },
+  {
+   "answer": "Pimm's and lemonade",
+   "tier": 4,
+   "aliases": [
+    "Pimms lemonade"
+   ]
+  },
+  {
+   "answer": "John Collins",
+   "tier": 5
+  },
+  {
+   "answer": "Ramos Gin Fizz",
+   "tier": 5,
+   "aliases": [
+    "Ramos Fizz",
+    "New Orleans Fizz",
+    "Ramos"
+   ]
+  },
+  {
+   "answer": "Bay Breeze",
+   "tier": 5
+  },
+  {
+   "answer": "Cape Codder",
+   "tier": 5,
+   "aliases": [
+    "Vodka cranberry",
+    "Vodka and cranberry",
+    "Vodka cran",
+    "Cape Cod"
+   ]
+  },
+  {
+   "answer": "Salty Dog",
+   "tier": 5
+  },
+  {
+   "answer": "Greyhound",
+   "tier": 5
+  },
+  {
+   "answer": "Godfather",
+   "tier": 5
+  },
+  {
+   "answer": "Stinger",
+   "tier": 5
+  },
+  {
+   "answer": "Last Word",
+   "tier": 5
+  },
+  {
+   "answer": "Corpse Reviver",
+   "tier": 5,
+   "aliases": [
+    "Corpse Reviver No. 2",
+    "Corpse Reviver 2"
+   ]
+  },
+  {
+   "answer": "Clover Club",
+   "tier": 5
+  },
+  {
+   "answer": "Hanky Panky",
+   "tier": 5
+  },
+  {
+   "answer": "Bee's Knees",
+   "tier": 5
+  },
+  {
+   "answer": "Southside",
+   "tier": 5
+  },
+  {
+   "answer": "Paper Plane",
+   "tier": 5
+  },
+  {
+   "answer": "Penicillin",
+   "tier": 5
+  },
+  {
+   "answer": "Jungle Bird",
+   "tier": 5
+  },
+  {
+   "answer": "Painkiller",
+   "tier": 5
+  },
+  {
+   "answer": "Mary Pickford",
+   "tier": 5
+  },
+  {
+   "answer": "El Presidente",
+   "tier": 5,
+   "aliases": [
+    "Presidente"
+   ]
+  },
+  {
+   "answer": "Hemingway Daiquiri",
+   "tier": 5,
+   "aliases": [
+    "Papa Doble",
+    "Hemingway special"
+   ]
+  },
+  {
+   "answer": "Planter's Punch",
+   "tier": 5
+  },
+  {
+   "answer": "Bahama Mama",
+   "tier": 5
+  },
+  {
+   "answer": "Blue Hawaii",
+   "tier": 5,
+   "aliases": [
+    "Blue Hawaiian"
+   ]
+  },
+  {
+   "answer": "Scorpion",
+   "tier": 5,
+   "aliases": [
+    "Scorpion bowl"
+   ]
+  },
+  {
+   "answer": "Suffering Bastard",
+   "tier": 5
+  },
+  {
+   "answer": "Vieux Carré",
+   "tier": 5
+  },
+  {
+   "answer": "Martinez",
+   "tier": 5
+  },
+  {
+   "answer": "Blood and Sand",
+   "tier": 5
+  },
+  {
+   "answer": "Death in the Afternoon",
+   "tier": 5
+  },
+  {
+   "answer": "Tom and Jerry",
+   "tier": 5
+  },
+  {
+   "answer": "Pink Lady",
+   "tier": 5
+  },
+  {
+   "answer": "White Lady",
+   "tier": 5
+  },
+  {
+   "answer": "Caipiroska",
+   "tier": 5,
+   "aliases": [
+    "Caipivodka",
+    "Caipiroshka",
+    "Capriosca",
+    "Caprioska"
+   ]
+  },
+  {
+   "answer": "Bloody Caesar",
+   "tier": 5,
+   "aliases": [
+    "Caesar"
+   ]
+  },
+  {
+   "answer": "Black Velvet",
+   "tier": 5
+  },
+  {
+   "answer": "Boilermaker",
+   "tier": 5,
+   "aliases": [
+    "Depth charge",
+    "Beer and a shot"
+   ]
+  },
+  {
+   "answer": "Hugo",
+   "tier": 5,
+   "aliases": [
+    "Hugo Spritz"
+   ]
+  },
+  {
+   "answer": "Rossini",
+   "tier": 5
+  },
+  {
+   "answer": "Tinto de verano",
+   "tier": 5
+  },
+  {
+   "answer": "Kalimotxo",
+   "tier": 5,
+   "aliases": [
+    "Calimocho",
+    "Kalimocho",
+    "Calimotxo"
+   ]
+  },
+  {
+   "answer": "Wassail",
+   "tier": 5
+  },
+  {
+   "answer": "Pink gin",
+   "tier": 5
+  },
+  {
+   "answer": "French Martini",
+   "tier": 5
+  },
+  {
+   "answer": "Tommy's Margarita",
+   "tier": 5
+  },
+  {
+   "answer": "Ranch water",
+   "tier": 5,
+   "aliases": [
+    "Tequila soda",
+    "Tequila lime soda",
+    "Tequila lime and soda",
+    "Tequila and soda"
+   ]
+  },
+  {
+   "answer": "Gibson",
+   "tier": 5
+  },
+  {
+   "answer": "Hot buttered rum",
+   "tier": 5
+  },
+  {
+   "answer": "Gin Rickey",
+   "tier": 5,
+   "aliases": [
+    "Rickey",
+    "Lime Rickey with gin",
+    "Gin and soda",
+    "Gin soda",
+    "Gin lime soda",
+    "Gin lime and soda"
+   ]
+  },
+  {
+   "answer": "Whiskey Smash",
+   "tier": 5,
+   "aliases": [
+    "Whisky Smash",
+    "Bourbon Smash",
+    "Smash"
+   ]
+  },
+  {
+   "answer": "Gold Rush",
+   "tier": 5
+  },
+  {
+   "answer": "New York Sour",
+   "tier": 5
+  },
+  {
+   "answer": "Gin Basil Smash",
+   "tier": 5,
+   "aliases": [
+    "Basil Smash",
+    "Gin Pesto"
+   ]
+  },
+  {
+   "answer": "Gin and It",
+   "tier": 5,
+   "aliases": [
+    "Gin and Italian",
+    "Gin It"
+   ]
+  },
+  {
+   "answer": "Gin and Juice",
+   "tier": 5
+  },
+  {
+   "answer": "Bloody Maria",
+   "tier": 5
+  },
+  {
+   "answer": "El Diablo",
+   "tier": 5,
+   "aliases": [
+    "Diablo"
+   ]
+  },
+  {
+   "answer": "Mexican Mule",
+   "tier": 5,
+   "aliases": [
+    "Tequila Mule"
+   ]
+  },
+  {
+   "answer": "Kentucky Mule",
+   "tier": 5,
+   "aliases": [
+    "Bourbon Mule",
+    "Whiskey Mule",
+    "Whisky Mule"
+   ]
+  },
+  {
+   "answer": "Irish Mule",
+   "tier": 5
+  },
+  {
+   "answer": "Lynchburg Lemonade",
+   "tier": 5
+  },
+  {
+   "answer": "Whisky Mac",
+   "tier": 5,
+   "aliases": [
+    "Whisky Macdonald",
+    "Whiskey Mac"
+   ]
+  },
+  {
+   "answer": "Seven and Seven",
+   "tier": 5,
+   "aliases": [
+    "Seven Seven"
+   ]
+  },
+  {
+   "answer": "Rye and ginger",
+   "tier": 5,
+   "aliases": [
+    "Whisky ginger",
+    "Whiskey ginger",
+    "Whisky and ginger",
+    "Whiskey and ginger",
+    "Whisky and ginger ale",
+    "Whiskey ginger ale",
+    "Rye and ginger ale",
+    "Scotch and dry",
+    "Bourbon and dry",
+    "Whisky and dry",
+    "Whiskey and dry",
+    "Canadian Club and dry",
+    "CC and dry",
+    "CC dry",
+    "Jameson and dry",
+    "Jim Beam and dry",
+    "Scotch and ginger",
+    "Whiskey and ginger ale"
+   ]
+  },
+  {
+   "answer": "Madras",
+   "tier": 5
+  },
+  {
+   "answer": "Mind Eraser",
+   "tier": 5
+  },
+  {
+   "answer": "Chocolate Martini",
+   "tier": 5,
+   "aliases": [
+    "Chocolatini"
+   ]
+  },
+  {
+   "answer": "Lychee Martini",
+   "tier": 5,
+   "aliases": [
+    "Lychee-tini"
+   ]
+  },
+  {
+   "answer": "Ti' Punch",
+   "tier": 5,
+   "aliases": [
+    "Petit Punch"
+   ]
+  },
+  {
+   "answer": "Rum Swizzle",
+   "tier": 5,
+   "aliases": [
+    "Swizzle",
+    "Bermuda Rum Swizzle",
+    "Rum swizzle Bermuda"
+   ]
+  },
+  {
+   "answer": "Goombay Smash",
+   "tier": 5
+  },
+  {
+   "answer": "Bushwacker",
+   "tier": 5,
+   "aliases": [
+    "Bushwhacker"
+   ]
+  },
+  {
+   "answer": "Jungle Juice",
+   "tier": 5,
+   "aliases": [
+    "Goon punch"
+   ]
+  },
+  {
+   "answer": "Lava Flow",
+   "tier": 5
+  },
+  {
+   "answer": "Dirty Banana",
+   "tier": 5
+  },
+  {
+   "answer": "Chilcano",
+   "tier": 5,
+   "aliases": [
+    "Chilcano de pisco"
+   ]
+  },
+  {
+   "answer": "Piscola",
+   "tier": 5,
+   "aliases": [
+    "Pisco and Coke",
+    "Pisco and cola"
+   ]
+  },
+  {
+   "answer": "Coquito",
+   "tier": 5
+  },
+  {
+   "answer": "Mulled cider",
+   "tier": 5,
+   "aliases": [
+    "Hot spiced cider",
+    "Spiced cider",
+    "Hot cider"
+   ]
+  },
+  {
+   "answer": "Milk Punch",
+   "tier": 5,
+   "aliases": [
+    "Brandy Milk Punch",
+    "Clarified Milk Punch",
+    "Bourbon Milk Punch"
+   ]
+  },
+  {
+   "answer": "Agua de Valencia",
+   "tier": 5
+  },
+  {
+   "answer": "Black and Tan",
+   "tier": 5,
+   "aliases": [
+    "Half and half"
+   ]
+  },
+  {
+   "answer": "Flaming Dr Pepper",
+   "tier": 5
+  },
+  {
+   "answer": "Washington Apple",
+   "tier": 5
+  },
+  {
+   "answer": "Buttery Nipple",
+   "tier": 5
+  },
+  {
+   "answer": "Alabama Slammer",
+   "tier": 5
+  },
+  {
+   "answer": "Irish Slammer",
+   "tier": 5,
+   "aliases": [
+    "Irish Car Bomb",
+    "Irish Bomb"
+   ]
+  },
+  {
+   "answer": "Brain Haemorrhage",
+   "tier": 5,
+   "aliases": [
+    "Brain Hemorrhage",
+    "Bloody Brain",
+    "Brain Tumour"
+   ]
+  },
+  {
+   "answer": "Jelly shots",
+   "tier": 5,
+   "aliases": [
+    "Jello shots",
+    "Jelly shot",
+    "Vodka jelly",
+    "Vodka jellies",
+    "Jello shot"
+   ]
+  },
+  {
+   "answer": "Sloe Gin Fizz",
+   "tier": 5
+  },
+  {
+   "answer": "Fernet and Coke",
+   "tier": 5,
+   "aliases": [
+    "Fernet con Coca",
+    "Fernet Cola",
+    "Fernet and Cola",
+    "Fernando"
+   ]
+  },
+  {
+   "answer": "Soju bomb",
+   "tier": 5,
+   "aliases": [
+    "Somaek",
+    "Somek",
+    "Poktanju",
+    "Soju beer bomb"
+   ]
+  },
+  {
+   "answer": "Sake bomb",
+   "tier": 5,
+   "aliases": [
+    "Sake bomber"
+   ]
+  },
+  {
+   "answer": "Chūhai",
+   "tier": 5,
+   "aliases": [
+    "Chu-hi",
+    "Shochu highball"
+   ]
+  },
+  {
+   "answer": "Long Beach Iced Tea",
+   "tier": 5,
+   "aliases": [
+    "Long Beach"
+   ]
+  },
+  {
+   "answer": "John Daly",
+   "tier": 5,
+   "aliases": [
+    "Spiked Arnold Palmer"
+   ]
+  },
+  {
+   "answer": "Navy Grog",
+   "tier": 5
+  },
+  {
+   "answer": "Fog Cutter",
+   "tier": 5
+  },
+  {
+   "answer": "Missionary's Downfall",
+   "tier": 5
+  },
+  {
+   "answer": "Brooklyn",
+   "tier": 5
+  },
+  {
+   "answer": "Bronx",
+   "tier": 5
+  },
+  {
+   "answer": "Tuxedo",
+   "tier": 5
+  },
+  {
+   "answer": "Pegu Club",
+   "tier": 5
+  },
+  {
+   "answer": "Monkey Gland",
+   "tier": 5
+  },
+  {
+   "answer": "Bobby Burns",
+   "tier": 5
+  },
+  {
+   "answer": "Widow's Kiss",
+   "tier": 5
+  },
+  {
+   "answer": "Sherry Cobbler",
+   "tier": 5,
+   "aliases": [
+    "Cobbler"
+   ]
+  },
+  {
+   "answer": "Brandy Crusta",
+   "tier": 5,
+   "aliases": [
+    "Crusta"
+   ]
+  },
+  {
+   "answer": "Sgroppino",
+   "tier": 5
+  },
+  {
+   "answer": "Fish House Punch",
+   "tier": 5
+  },
+  {
+   "answer": "Vampiro",
+   "tier": 5
+  },
+  {
+   "answer": "Twentieth Century",
+   "tier": 5,
+   "aliases": [
+    "20th Century"
+   ]
+  },
+  {
+   "answer": "Ward Eight",
+   "tier": 5
+  },
+  {
+   "answer": "Jack Rose",
+   "tier": 5
+  },
+  {
+   "answer": "Bijou",
+   "tier": 5
+  },
+  {
+   "answer": "Alaska",
+   "tier": 5
+  },
+  {
+   "answer": "Japanese Cocktail",
+   "tier": 5
+  },
+  {
+   "answer": "Rum Sour",
+   "tier": 5
+  },
+  {
+   "answer": "Boston Sour",
+   "tier": 5
+  },
+  {
+   "answer": "Trinidad Sour",
+   "tier": 5
+  },
+  {
+   "answer": "Pisco Punch",
+   "tier": 5
+  },
+  {
+   "answer": "Red Snapper",
+   "tier": 5
+  },
+  {
+   "answer": "Bloody Bull",
+   "tier": 5
+  },
+  {
+   "answer": "Tequila Sunset",
+   "tier": 5
+  },
+  {
+   "answer": "Batanga",
+   "tier": 5
+  },
+  {
+   "answer": "Matador",
+   "tier": 5
+  },
+  {
+   "answer": "Tequila Mockingbird",
+   "tier": 5
+  },
+  {
+   "answer": "Rosita",
+   "tier": 5
+  },
+  {
+   "answer": "Oaxaca Old Fashioned",
+   "tier": 5
+  },
+  {
+   "answer": "Naked and Famous",
+   "tier": 5
+  },
+  {
+   "answer": "Siesta",
+   "tier": 5
+  },
+  {
+   "answer": "Cantarito",
+   "tier": 5
+  },
+  {
+   "answer": "Charro Negro",
+   "tier": 5
+  },
+  {
+   "answer": "Yellow Bird",
+   "tier": 5
+  },
+  {
+   "answer": "Hand Grenade",
+   "tier": 5
+  },
+  {
+   "answer": "Chi-Chi",
+   "tier": 5
+  },
+  {
+   "answer": "Three Dots and a Dash",
+   "tier": 5
+  },
+  {
+   "answer": "Test Pilot",
+   "tier": 5
+  },
+  {
+   "answer": "Ancient Mariner",
+   "tier": 5
+  },
+  {
+   "answer": "Pearl Diver",
+   "tier": 5
+  },
+  {
+   "answer": "Dr. Funk",
+   "tier": 5
+  },
+  {
+   "answer": "Cobra's Fang",
+   "tier": 5
+  },
+  {
+   "answer": "Bacardi Cocktail",
+   "tier": 5
+  },
+  {
+   "answer": "Canchánchara",
+   "tier": 5
+  },
+  {
+   "answer": "Hotel Nacional",
+   "tier": 5
+  },
+  {
+   "answer": "Air Mail",
+   "tier": 5
+  },
+  {
+   "answer": "Queen's Park Swizzle",
+   "tier": 5
+  },
+  {
+   "answer": "Corn 'n' Oil",
+   "tier": 5,
+   "aliases": [
+    "Corn and Oil"
+   ]
+  },
+  {
+   "answer": "Batida",
+   "tier": 5
+  },
+  {
+   "answer": "Old Cuban",
+   "tier": 5
+  },
+  {
+   "answer": "Godmother",
+   "tier": 5
+  },
+  {
+   "answer": "Russian Spring Punch",
+   "tier": 5
+  },
+  {
+   "answer": "Breakfast Martini",
+   "tier": 5
+  },
+  {
+   "answer": "Gin Daisy",
+   "tier": 5
+  },
+  {
+   "answer": "Gin Sling",
+   "tier": 5
+  },
+  {
+   "answer": "Silver Fizz",
+   "tier": 5
+  },
+  {
+   "answer": "Golden Fizz",
+   "tier": 5
+  },
+  {
+   "answer": "Royal Fizz",
+   "tier": 5
+  },
+  {
+   "answer": "Casino",
+   "tier": 5
+  },
+  {
+   "answer": "Army & Navy",
+   "tier": 5
+  },
+  {
+   "answer": "Paradise",
+   "tier": 5
+  },
+  {
+   "answer": "Floradora",
+   "tier": 5
+  },
+  {
+   "answer": "Gin-Gin Mule",
+   "tier": 5
+  },
+  {
+   "answer": "Charlie Chaplin",
+   "tier": 5
+  },
+  {
+   "answer": "White Negroni",
+   "tier": 5
+  },
+  {
+   "answer": "Old Pal",
+   "tier": 5
+  },
+  {
+   "answer": "Milano-Torino",
+   "tier": 5
+  },
+  {
+   "answer": "Puccini",
+   "tier": 5
+  },
+  {
+   "answer": "Tintoretto",
+   "tier": 5
+  },
+  {
+   "answer": "Bicicletta",
+   "tier": 5
+  },
+  {
+   "answer": "Mamie Taylor",
+   "tier": 5
+  },
+  {
+   "answer": "Presbyterian",
+   "tier": 5
+  },
+  {
+   "answer": "Scotch Mist",
+   "tier": 5
+  },
+  {
+   "answer": "Algonquin",
+   "tier": 5
+  },
+  {
+   "answer": "Toronto",
+   "tier": 5
+  },
+  {
+   "answer": "Blinker",
+   "tier": 5
+  },
+  {
+   "answer": "Remember the Maine",
+   "tier": 5
+  },
+  {
+   "answer": "Brown Derby",
+   "tier": 5
+  },
+  {
+   "answer": "Seelbach",
+   "tier": 5
+  },
+  {
+   "answer": "Revolver",
+   "tier": 5
+  },
+  {
+   "answer": "Black Manhattan",
+   "tier": 5
+  },
+  {
+   "answer": "Affinity",
+   "tier": 5
+  },
+  {
+   "answer": "Atholl Brose",
+   "tier": 5
+  },
+  {
+   "answer": "Horse's Neck",
+   "tier": 5,
+   "aliases": [
+    "Brandy and dry",
+    "Brandy and ginger",
+    "Brandy and ginger ale"
+   ]
+  },
+  {
+   "answer": "Between the Sheets",
+   "tier": 5
+  },
+  {
+   "answer": "Champs-Élysées",
+   "tier": 5
+  },
+  {
+   "answer": "Brandy Old Fashioned",
+   "tier": 5
+  },
+  {
+   "answer": "B&B",
+   "tier": 5,
+   "aliases": [
+    "Benedictine and brandy",
+    "Brandy and Benedictine"
+   ]
+  },
+  {
+   "answer": "French Connection",
+   "tier": 5
+  },
+  {
+   "answer": "Brandy Daisy",
+   "tier": 5
+  },
+  {
+   "answer": "Golden Cadillac",
+   "tier": 5
+  },
+  {
+   "answer": "Pink Squirrel",
+   "tier": 5
+  },
+  {
+   "answer": "Toblerone",
+   "tier": 5
+  },
+  {
+   "answer": "Prairie Fire",
+   "tier": 5
+  },
+  {
+   "answer": "Pickleback",
+   "tier": 5
+  },
+  {
+   "answer": "Duck Fart",
+   "tier": 5
+  },
+  {
+   "answer": "Sloe Comfortable Screw",
+   "tier": 5,
+   "aliases": [
+    "Slow Comfortable Screw"
+   ]
+  },
+  {
+   "answer": "Negus",
+   "tier": 5
+  },
+  {
+   "answer": "Sangaree",
+   "tier": 5
+  },
+  {
+   "answer": "Hippocras",
+   "tier": 5,
+   "aliases": [
+    "Hypocras"
+   ]
+  },
+  {
+   "answer": "Claret Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Kir Impérial",
+   "tier": 5
+  },
+  {
+   "answer": "Poinsettia",
+   "tier": 5
+  },
+  {
+   "answer": "Lager top",
+   "tier": 5,
+   "aliases": [
+    "Lager tops"
+   ]
+  },
+  {
+   "answer": "Lager and lime",
+   "tier": 5
+  },
+  {
+   "answer": "Red eye beer",
+   "tier": 5
+  },
+  {
+   "answer": "Chelada",
+   "tier": 5
+  },
+  {
+   "answer": "Yorsh",
+   "tier": 5,
+   "aliases": [
+    "Yorsh cocktail",
+    "Ersh"
+   ]
+  },
+  {
+   "answer": "Bombardino",
+   "tier": 5
+  },
+  {
+   "answer": "Queimada",
+   "tier": 5
+  },
+  {
+   "answer": "Rebujito",
+   "tier": 5
+  },
+  {
+   "answer": "Feuerzangenbowle",
+   "tier": 5
+  },
+  {
+   "answer": "Lumumba",
+   "tier": 5
+  },
+  {
+   "answer": "Rompope",
+   "tier": 5
+  },
+  {
+   "answer": "Ponche crema",
+   "tier": 5
+  },
+  {
+   "answer": "Flip",
+   "tier": 5,
+   "aliases": [
+    "Egg flip",
+    "Brandy flip",
+    "Porto flip"
+   ]
+  },
+  {
+   "answer": "Terremoto",
+   "tier": 5
+  },
+  {
+   "answer": "Cola de mono",
+   "tier": 5
+  },
+  {
+   "answer": "Canelazo",
+   "tier": 5
+  },
+  {
+   "answer": "Saketini",
+   "tier": 5,
+   "aliases": [
+    "Sake martini",
+    "Sakitini"
+   ]
+  },
+  {
+   "answer": "Tokyo Tea",
+   "tier": 5
+  },
+  {
+   "answer": "Electric Lemonade",
+   "tier": 5
+  },
+  {
+   "answer": "Gin and Dubonnet",
+   "tier": 5,
+   "aliases": [
+    "Dubonnet and gin",
+    "Zaza"
+   ]
+  },
+  {
+   "answer": "Kentucky Buck",
+   "tier": 5
+  },
+  {
+   "answer": "Division Bell",
+   "tier": 5
+  },
+  {
+   "answer": "Benton's Old Fashioned",
+   "tier": 5
+  },
+  {
+   "answer": "Cable Car",
+   "tier": 5
+  },
+  {
+   "answer": "Final Ward",
+   "tier": 5
+  },
+  {
+   "answer": "Greenpoint",
+   "tier": 5
+  },
+  {
+   "answer": "Red Hook",
+   "tier": 5
+  },
+  {
+   "answer": "Little Italy",
+   "tier": 5
+  },
+  {
+   "answer": "Tipperary",
+   "tier": 5
+  },
+  {
+   "answer": "Earthquake",
+   "tier": 5,
+   "aliases": [
+    "Tremblement de terre"
+   ]
+  },
+  {
+   "answer": "Gloom Lifter",
+   "tier": 5
+  },
+  {
+   "answer": "Bosom Caresser",
+   "tier": 5
+  },
+  {
+   "answer": "Corpse Reviver No. 1",
+   "tier": 5,
+   "aliases": [
+    "Corpse Reviver 1"
+   ]
+  },
+  {
+   "answer": "Fallen Angel",
+   "tier": 5
+  },
+  {
+   "answer": "Morning Glory Fizz",
+   "tier": 5
+  },
+  {
+   "answer": "Diamond Fizz",
+   "tier": 5
+  },
+  {
+   "answer": "Coffee Cocktail",
+   "tier": 5
+  },
+  {
+   "answer": "El Floridita",
+   "tier": 5,
+   "aliases": [
+    "Floridita"
+   ]
+  },
+  {
+   "answer": "Cuban Manhattan",
+   "tier": 5
+  },
+  {
+   "answer": "Tequila Sour",
+   "tier": 5
+  },
+  {
+   "answer": "Chartreuse Swizzle",
+   "tier": 5
+  },
+  {
+   "answer": "Japanese Slipper",
+   "tier": 5
+  },
+  {
+   "answer": "Midori Splice",
+   "tier": 5,
+   "aliases": [
+    "Splice"
+   ]
+  },
+  {
+   "answer": "Illusion",
+   "tier": 5,
+   "aliases": [
+    "Midori Illusion",
+    "Illusion shaker",
+    "Illusion cocktail"
+   ]
+  },
+  {
+   "answer": "Fruit Tingle",
+   "tier": 5,
+   "aliases": [
+    "Fruit Tingles",
+    "Fruit Tingle cocktail"
+   ]
+  },
+  {
+   "answer": "QF",
+   "tier": 5,
+   "aliases": [
+    "Quick F",
+    "Quick Fuck"
+   ]
+  },
+  {
+   "answer": "Cocksucking Cowboy",
+   "tier": 5,
+   "aliases": [
+    "CS Cowboy"
+   ]
+  },
+  {
+   "answer": "Jam Donut",
+   "tier": 5,
+   "aliases": [
+    "Jam Doughnut",
+    "Jam donut shot"
+   ]
+  },
+  {
+   "answer": "Portagaff",
+   "tier": 5,
+   "aliases": [
+    "Portergaff",
+    "Portagaf",
+    "Portergaf",
+    "Stout and lemonade"
+   ]
+  },
+  {
+   "answer": "Diesel",
+   "tier": 5,
+   "aliases": [
+    "Beer and Coke",
+    "Lager and cola"
+   ]
+  },
+  {
+   "answer": "Skittle Bomb",
+   "tier": 5,
+   "aliases": [
+    "Skittle bombs"
+   ]
+  },
+  {
+   "answer": "Turbo Shandy",
+   "tier": 5
+  },
+  {
+   "answer": "Cheeky Vimto",
+   "tier": 5
+  },
+  {
+   "answer": "Purple Rain",
+   "tier": 5
+  },
+  {
+   "answer": "Venom",
+   "tier": 5
+  },
+  {
+   "answer": "Fishbowl",
+   "tier": 5,
+   "aliases": [
+    "Fishbowl cocktail"
+   ]
+  },
+  {
+   "answer": "Vodka Sunrise",
+   "tier": 5
+  },
+  {
+   "answer": "Vodka Raspberry",
+   "tier": 5,
+   "aliases": [
+    "Vodka and raspberry",
+    "Vodka raspberry lemonade",
+    "Vodka lemonade raspberry"
+   ]
+  },
+  {
+   "answer": "Vodka Pineapple",
+   "tier": 5,
+   "aliases": [
+    "Vodka and pineapple"
+   ]
+  },
+  {
+   "answer": "Vodka Collins",
+   "tier": 5
+  },
+  {
+   "answer": "Gin and lemonade",
+   "tier": 5,
+   "aliases": [
+    "Gin lemonade",
+    "Gin squash",
+    "Gin and squash",
+    "Gin and lemon"
+   ]
+  },
+  {
+   "answer": "Malibu and Coke",
+   "tier": 5,
+   "aliases": [
+    "Malibu Coke",
+    "Malibu and cola"
+   ]
+  },
+  {
+   "answer": "Southern Comfort and lemonade",
+   "tier": 5,
+   "aliases": [
+    "SoCo and lemonade",
+    "Southern and lemonade",
+    "SoCo lemonade",
+    "Southern Comfort and Coke",
+    "SoCo and Coke"
+   ]
+  },
+  {
+   "answer": "Midori and lemonade",
+   "tier": 5,
+   "aliases": [
+    "Midori lemonade"
+   ]
+  },
+  {
+   "answer": "Baileys and milk",
+   "tier": 5,
+   "aliases": [
+    "Baileys milk"
+   ]
+  },
+  {
+   "answer": "Brandy and Coke",
+   "tier": 5,
+   "aliases": [
+    "Brandy Coke",
+    "Brandy and cola",
+    "Klippies and Coke",
+    "Karate water"
+   ]
+  },
+  {
+   "answer": "Picante de la Casa",
+   "tier": 5,
+   "aliases": [
+    "Picante"
+   ]
+  },
+  {
+   "answer": "Limoncello Spritz",
+   "tier": 5
+  },
+  {
+   "answer": "Malibu Sunset",
+   "tier": 5
+  },
+  {
+   "answer": "Flirtini",
+   "tier": 5
+  },
+  {
+   "answer": "Lemon Meringue Martini",
+   "tier": 5
+  },
+  {
+   "answer": "Watermelon Martini",
+   "tier": 5
+  },
+  {
+   "answer": "Raspberry Martini",
+   "tier": 5
+  },
+  {
+   "answer": "Cucumber Martini",
+   "tier": 5
+  },
+  {
+   "answer": "Tiramisu Martini",
+   "tier": 5
+  },
+  {
+   "answer": "Kingston Negroni",
+   "tier": 5
+  },
+  {
+   "answer": "Monte Carlo",
+   "tier": 5
+  },
+  {
+   "answer": "De La Louisiane",
+   "tier": 5,
+   "aliases": [
+    "La Louisiane",
+    "Cocktail à la Louisiane"
+   ]
+  },
+  {
+   "answer": "Scofflaw",
+   "tier": 5
+  },
+  {
+   "answer": "Eastside",
+   "tier": 5
+  },
+  {
+   "answer": "Gin Mule",
+   "tier": 5,
+   "aliases": [
+    "London Mule",
+    "Gin and ginger beer"
+   ]
+  },
+  {
+   "answer": "Kentucky Maid",
+   "tier": 5
+  },
+  {
+   "answer": "Irish Maid",
+   "tier": 5
+  },
+  {
+   "answer": "AMF",
+   "tier": 5,
+   "aliases": [
+    "Adios",
+    "Adios Motherfucker",
+    "Adios MF",
+    "Blue Motorcycle"
+   ]
+  },
+  {
+   "answer": "Orgasm",
+   "tier": 5
+  },
+  {
+   "answer": "Blow Job",
+   "tier": 5,
+   "aliases": [
+    "Blow job shot"
+   ]
+  },
+  {
+   "answer": "Wet Pussy",
+   "tier": 5
+  },
+  {
+   "answer": "Cement Mixer",
+   "tier": 5
+  },
+  {
+   "answer": "Flaming Lamborghini",
+   "tier": 5,
+   "aliases": [
+    "Lamborghini"
+   ]
+  },
+  {
+   "answer": "B-53",
+   "tier": 5
+  },
+  {
+   "answer": "Melon Ball",
+   "tier": 5
+  },
+  {
+   "answer": "Jolly Rancher",
+   "tier": 5
+  },
+  {
+   "answer": "Green Tea Shot",
+   "tier": 5,
+   "aliases": [
+    "Green tea shots"
+   ]
+  },
+  {
+   "answer": "Liquid Cocaine",
+   "tier": 5
+  },
+  {
+   "answer": "Four Horsemen",
+   "tier": 5
+  },
+  {
+   "answer": "Three Wise Men",
+   "tier": 5
+  },
+  {
+   "answer": "Golden Dream",
+   "tier": 5
+  },
+  {
+   "answer": "Toasted Almond",
+   "tier": 5
+  },
+  {
+   "answer": "Nutty Irishman",
+   "tier": 5
+  },
+  {
+   "answer": "Irish Flag",
+   "tier": 5
+  },
+  {
+   "answer": "Springbokkie",
+   "tier": 5
+  },
+  {
+   "answer": "Chocolate Cake",
+   "tier": 5,
+   "aliases": [
+    "Chocolate cake shot"
+   ]
+  },
+  {
+   "answer": "Mauresque",
+   "tier": 5
+  },
+  {
+   "answer": "Monaco",
+   "tier": 5
+  },
+  {
+   "answer": "Lemon Sour",
+   "tier": 5
+  },
+  {
+   "answer": "Satan's Whiskers",
+   "tier": 5
+  },
+  {
+   "answer": "Blue Blazer",
+   "tier": 5
+  },
+  {
+   "answer": "Amaretto",
+   "tier": 4,
+   "aliases": [
+    "Disaronno",
+    "Amaretto di Saronno",
+    "Almond liqueur"
+   ]
+  },
+  {
+   "answer": "Irish whiskey",
+   "tier": 4,
+   "aliases": [
+    "Irish whisky"
+   ]
+  },
+  {
+   "answer": "Rye whiskey",
+   "tier": 4,
+   "aliases": [
+    "Rye",
+    "Rye whisky",
+    "American rye",
+    "Straight rye"
+   ]
+  },
+  {
+   "answer": "Single malt",
+   "tier": 4,
+   "aliases": [
+    "Single malt Scotch",
+    "Single malt whisky",
+    "Malt whisky",
+    "Malt"
+   ]
+  },
+  {
+   "answer": "Mezcal",
+   "tier": 4,
+   "aliases": [
+    "Mescal",
+    "Agave spirit",
+    "Mezcal joven",
+    "Joven mezcal"
+   ]
+  },
+  {
+   "answer": "Calvados",
+   "tier": 4
+  },
+  {
+   "answer": "Pisco",
+   "tier": 4
+  },
+  {
+   "answer": "Moonshine",
+   "tier": 4,
+   "aliases": [
+    "Hooch",
+    "White lightning",
+    "White dog",
+    "White whiskey",
+    "Unaged whiskey",
+    "New make spirit",
+    "New make"
+   ]
+  },
+  {
+   "answer": "Tia Maria",
+   "tier": 4
+  },
+  {
+   "answer": "Cointreau",
+   "tier": 4
+  },
+  {
+   "answer": "Grand Marnier",
+   "tier": 4,
+   "aliases": [
+    "Grand Marnier Cordon Rouge"
+   ]
+  },
+  {
+   "answer": "Triple sec",
+   "tier": 4,
+   "aliases": [
+    "Orange liqueur"
+   ]
+  },
+  {
+   "answer": "Southern Comfort",
+   "tier": 4,
+   "aliases": [
+    "SoCo"
+   ]
+  },
+  {
+   "answer": "Malibu",
+   "tier": 4,
+   "aliases": [
+    "Coconut rum",
+    "Coconut liqueur"
+   ]
+  },
+  {
+   "answer": "Campari",
+   "tier": 4
+  },
+  {
+   "answer": "Aperol",
+   "tier": 4
+  },
+  {
+   "answer": "Sloe gin",
+   "tier": 4,
+   "aliases": [
+    "Sloe"
+   ]
+  },
+  {
+   "answer": "Advocaat",
+   "tier": 4,
+   "aliases": [
+    "Advokaat",
+    "Warninks",
+    "Egg liqueur",
+    "Eggnog liqueur",
+    "Eierlikör",
+    "Verpoorten"
+   ]
+  },
+  {
+   "answer": "Peach schnapps",
+   "tier": 4,
+   "aliases": [
+    "Archers",
+    "Peach liqueur",
+    "Peachtree"
+   ]
+  },
+  {
+   "answer": "Dark rum",
+   "tier": 4,
+   "aliases": [
+    "Black rum",
+    "Brown rum"
+   ]
+  },
+  {
+   "answer": "White rum",
+   "tier": 4,
+   "aliases": [
+    "Light rum",
+    "Silver rum",
+    "Clear rum"
+   ]
+  },
+  {
+   "answer": "Spiced rum",
+   "tier": 4
+  },
+  {
+   "answer": "Irish cream",
+   "tier": 4,
+   "aliases": [
+    "Irish cream liqueur",
+    "Cream liqueur"
+   ]
+  },
+  {
+   "answer": "Fireball",
+   "tier": 4,
+   "aliases": [
+    "Fireball whisky",
+    "Cinnamon whisky",
+    "Fireball Cinnamon Whisky"
+   ]
+  },
+  {
+   "answer": "Armagnac",
+   "tier": 4
+  },
+  {
+   "answer": "Cachaça",
+   "tier": 4,
+   "aliases": [
+    "Pinga"
+   ]
+  },
+  {
+   "answer": "Curaçao",
+   "tier": 4,
+   "aliases": [
+    "Blue Curaçao",
+    "Orange curaçao"
+   ]
+  },
+  {
+   "answer": "Drambuie",
+   "tier": 4
+  },
+  {
+   "answer": "Frangelico",
+   "tier": 4,
+   "aliases": [
+    "Hazelnut liqueur"
+   ]
+  },
+  {
+   "answer": "Chartreuse",
+   "tier": 4,
+   "aliases": [
+    "Green Chartreuse",
+    "Yellow Chartreuse"
+   ]
+  },
+  {
+   "answer": "Bénédictine",
+   "tier": 4,
+   "aliases": [
+    "DOM Bénédictine",
+    "DOM"
+   ]
+  },
+  {
+   "answer": "Midori",
+   "tier": 4,
+   "aliases": [
+    "Melon liqueur"
+   ]
+  },
+  {
+   "answer": "Crème de menthe",
+   "tier": 4,
+   "aliases": [
+    "Mint liqueur"
+   ]
+  },
+  {
+   "answer": "Crème de cassis",
+   "tier": 4,
+   "aliases": [
+    "Cassis",
+    "Blackcurrant liqueur"
+   ]
+  },
+  {
+   "answer": "London dry gin",
+   "tier": 4,
+   "aliases": [
+    "London dry",
+    "London gin",
+    "Dry gin"
+   ]
+  },
+  {
+   "answer": "Herbal liqueur",
+   "tier": 4,
+   "aliases": [
+    "Herb liqueur",
+    "Kräuterlikör"
+   ]
+  },
+  {
+   "answer": "American whiskey",
+   "tier": 4,
+   "aliases": [
+    "American whisky"
+   ]
+  },
+  {
+   "answer": "Tennessee whiskey",
+   "tier": 4,
+   "aliases": [
+    "Tennessee whisky"
+   ]
+  },
+  {
+   "answer": "Japanese whisky",
+   "tier": 4,
+   "aliases": [
+    "Japanese whiskey"
+   ]
+  },
+  {
+   "answer": "Canadian whisky",
+   "tier": 4,
+   "aliases": [
+    "Canadian whiskey",
+    "Canadian rye"
+   ]
+  },
+  {
+   "answer": "Blended whisky",
+   "tier": 4,
+   "aliases": [
+    "Blended Scotch",
+    "Blended malt",
+    "Blended whiskey",
+    "Vatted malt",
+    "Blended malt whisky"
+   ]
+  },
+  {
+   "answer": "Poitín",
+   "tier": 4,
+   "aliases": [
+    "Poteen",
+    "Potcheen"
+   ]
+  },
+  {
+   "answer": "Golden rum",
+   "tier": 4,
+   "aliases": [
+    "Gold rum",
+    "Amber rum"
+   ]
+  },
+  {
+   "answer": "Navy rum",
+   "tier": 4
+  },
+  {
+   "answer": "Overproof rum",
+   "tier": 4,
+   "aliases": [
+    "Overproof",
+    "151 rum"
+   ]
+  },
+  {
+   "answer": "Rhum agricole",
+   "tier": 4,
+   "aliases": [
+    "Agricole",
+    "Agricole rum",
+    "Rum agricole"
+   ]
+  },
+  {
+   "answer": "Old Tom gin",
+   "tier": 4,
+   "aliases": [
+    "Old Tom"
+   ]
+  },
+  {
+   "answer": "Genever",
+   "tier": 4,
+   "aliases": [
+    "Jenever",
+    "Geneva",
+    "Dutch gin",
+    "Hollands",
+    "Oude genever",
+    "Jonge genever"
+   ]
+  },
+  {
+   "answer": "Rhubarb gin",
+   "tier": 4,
+   "aliases": [
+    "Flavoured gin",
+    "Flavored gin",
+    "Strawberry gin",
+    "Raspberry gin",
+    "Blood orange gin",
+    "Orange gin",
+    "Lemon gin",
+    "Cherry gin",
+    "Elderflower gin",
+    "Gooseberry gin",
+    "Blackberry gin",
+    "Rose gin",
+    "Parma violet gin",
+    "Pineapple gin",
+    "Passion fruit gin",
+    "Grapefruit gin"
+   ]
+  },
+  {
+   "answer": "Applejack",
+   "tier": 4
+  },
+  {
+   "answer": "Apple brandy",
+   "tier": 4,
+   "aliases": [
+    "Cider brandy",
+    "Somerset cider brandy"
+   ]
+  },
+  {
+   "answer": "Kirsch",
+   "tier": 4,
+   "aliases": [
+    "Kirschwasser",
+    "Cherry eau de vie"
+   ]
+  },
+  {
+   "answer": "Slivovitz",
+   "tier": 4,
+   "aliases": [
+    "Slivovice",
+    "Śliwowica",
+    "Šljivovica",
+    "Plum brandy",
+    "Slivovica",
+    "Zwetschgenwasser",
+    "Zwetschgenschnaps",
+    "Pflümli"
+   ]
+  },
+  {
+   "answer": "Pálinka",
+   "tier": 4
+  },
+  {
+   "answer": "Rakia",
+   "tier": 4,
+   "aliases": [
+    "Rakija",
+    "Rakiya"
+   ]
+  },
+  {
+   "answer": "Eau de vie",
+   "tier": 4,
+   "aliases": [
+    "Fruit brandy",
+    "Acquavite",
+    "Acquavita"
+   ]
+  },
+  {
+   "answer": "Aguardiente",
+   "tier": 4
+  },
+  {
+   "answer": "Arak",
+   "tier": 4
+  },
+  {
+   "answer": "Anisette",
+   "tier": 4,
+   "aliases": [
+    "Anise liqueur",
+    "Aniseed liqueur"
+   ]
+  },
+  {
+   "answer": "Pernod",
+   "tier": 4
+  },
+  {
+   "answer": "Akvavit",
+   "tier": 4,
+   "aliases": [
+    "Aquavit",
+    "Linie aquavit"
+   ]
+  },
+  {
+   "answer": "Shochu",
+   "tier": 4
+  },
+  {
+   "answer": "Bison grass vodka",
+   "tier": 4,
+   "aliases": [
+    "Żubrówka",
+    "Bison vodka"
+   ]
+  },
+  {
+   "answer": "Flavoured vodka",
+   "tier": 4,
+   "aliases": [
+    "Flavored vodka",
+    "Vanilla vodka",
+    "Citrus vodka",
+    "Lemon vodka",
+    "Cherry vodka",
+    "Raspberry vodka",
+    "Orange vodka",
+    "Strawberry vodka",
+    "Apple vodka",
+    "Peach vodka",
+    "Mango vodka",
+    "Coconut vodka",
+    "Caramel vodka",
+    "Salted caramel vodka",
+    "Whipped cream vodka",
+    "Chocolate vodka",
+    "Coffee vodka",
+    "Honey vodka",
+    "Blackcurrant vodka",
+    "Passion fruit vodka",
+    "Watermelon vodka",
+    "Cucumber vodka",
+    "Grapefruit vodka",
+    "Lime vodka",
+    "Blueberry vodka",
+    "Pineapple vodka"
+   ]
+  },
+  {
+   "answer": "Licor de café",
+   "tier": 4
+  },
+  {
+   "answer": "Amarula",
+   "tier": 4
+  },
+  {
+   "answer": "Galliano",
+   "tier": 4,
+   "aliases": [
+    "Galliano Vanilla",
+    "Galliano L'Autentico"
+   ]
+  },
+  {
+   "answer": "Fernet-Branca",
+   "tier": 4,
+   "aliases": [
+    "Fernet"
+   ]
+  },
+  {
+   "answer": "Amaro",
+   "tier": 4,
+   "aliases": [
+    "Amaro Nonino",
+    "Amaro Lucano"
+   ]
+  },
+  {
+   "answer": "Becherovka",
+   "tier": 4
+  },
+  {
+   "answer": "Chambord",
+   "tier": 4
+  },
+  {
+   "answer": "Maraschino",
+   "tier": 4,
+   "aliases": [
+    "Luxardo",
+    "Maraschino liqueur"
+   ]
+  },
+  {
+   "answer": "Cherry brandy",
+   "tier": 4,
+   "aliases": [
+    "Cherry liqueur"
+   ]
+  },
+  {
+   "answer": "Apricot brandy",
+   "tier": 4,
+   "aliases": [
+    "Apricot liqueur",
+    "Marillenschnaps",
+    "Marillenbrand",
+    "Barackpálinka"
+   ]
+  },
+  {
+   "answer": "Licor 43",
+   "tier": 4,
+   "aliases": [
+    "Cuarenta y Tres",
+    "Licor Cuarenta y Tres"
+   ]
+  },
+  {
+   "answer": "St-Germain",
+   "tier": 4,
+   "aliases": [
+    "Elderflower liqueur"
+   ]
+  },
+  {
+   "answer": "Crème de cacao",
+   "tier": 4,
+   "aliases": [
+    "Chocolate liqueur"
+   ]
+  },
+  {
+   "answer": "Grain whisky",
+   "tier": 5,
+   "aliases": [
+    "Grain whiskey",
+    "Single grain",
+    "Single grain whisky"
+   ]
+  },
+  {
+   "answer": "Corn whiskey",
+   "tier": 5,
+   "aliases": [
+    "Corn whisky",
+    "Corn liquor"
+   ]
+  },
+  {
+   "answer": "Islay whisky",
+   "tier": 5,
+   "aliases": [
+    "Islay",
+    "Islay malt",
+    "Islay Scotch"
+   ]
+  },
+  {
+   "answer": "Speyside whisky",
+   "tier": 5,
+   "aliases": [
+    "Speyside",
+    "Speyside malt"
+   ]
+  },
+  {
+   "answer": "Navy-strength gin",
+   "tier": 5,
+   "aliases": [
+    "Navy-strength"
+   ]
+  },
+  {
+   "answer": "Plymouth gin",
+   "tier": 5,
+   "aliases": [
+    "Plymouth"
+   ]
+  },
+  {
+   "answer": "Damson gin",
+   "tier": 5
+  },
+  {
+   "answer": "Demerara rum",
+   "tier": 5,
+   "aliases": [
+    "Demerara"
+   ]
+  },
+  {
+   "answer": "Jamaican rum",
+   "tier": 5
+  },
+  {
+   "answer": "Marc",
+   "tier": 5,
+   "aliases": [
+    "Marc de Bourgogne",
+    "Marc de Champagne",
+    "Pomace brandy"
+   ]
+  },
+  {
+   "answer": "Poire Williams",
+   "tier": 5,
+   "aliases": [
+    "Williamine",
+    "Pear brandy",
+    "Williams pear brandy",
+    "Williams"
+   ]
+  },
+  {
+   "answer": "Metaxa",
+   "tier": 5,
+   "aliases": [
+    "Metaxa 12"
+   ]
+  },
+  {
+   "answer": "Brandy de Jerez",
+   "tier": 5,
+   "aliases": [
+    "Spanish brandy"
+   ]
+  },
+  {
+   "answer": "Orujo",
+   "tier": 5,
+   "aliases": [
+    "Aguardiente de orujo"
+   ]
+  },
+  {
+   "answer": "Tsipouro",
+   "tier": 5
+  },
+  {
+   "answer": "Chacha",
+   "tier": 5
+  },
+  {
+   "answer": "Framboise",
+   "tier": 5,
+   "aliases": [
+    "Raspberry eau de vie",
+    "Himbeergeist"
+   ]
+  },
+  {
+   "answer": "Horilka",
+   "tier": 5
+  },
+  {
+   "answer": "Samogon",
+   "tier": 5
+  },
+  {
+   "answer": "Spirytus",
+   "tier": 5,
+   "aliases": [
+    "Spirytus rektyfikowany",
+    "Rectified spirit"
+   ]
+  },
+  {
+   "answer": "Grain alcohol",
+   "tier": 5,
+   "aliases": [
+    "Grain spirit",
+    "Neutral grain spirit",
+    "Neutral spirit"
+   ]
+  },
+  {
+   "answer": "Awamori",
+   "tier": 5
+  },
+  {
+   "answer": "Arrack",
+   "tier": 5,
+   "aliases": [
+    "Batavia arrack",
+    "Coconut arrack"
+   ]
+  },
+  {
+   "answer": "Sotol",
+   "tier": 5
+  },
+  {
+   "answer": "Mandarine Napoléon",
+   "tier": 5
+  },
+  {
+   "answer": "Strega",
+   "tier": 5,
+   "aliases": [
+    "Liquore Strega"
+   ]
+  },
+  {
+   "answer": "Averna",
+   "tier": 5
+  },
+  {
+   "answer": "Montenegro",
+   "tier": 5,
+   "aliases": [
+    "Amaro Montenegro"
+   ]
+  },
+  {
+   "answer": "Ramazzotti",
+   "tier": 5
+  },
+  {
+   "answer": "Cynar",
+   "tier": 5
+  },
+  {
+   "answer": "Unicum",
+   "tier": 5,
+   "aliases": [
+    "Zwack Unicum",
+    "Zwack"
+   ]
+  },
+  {
+   "answer": "Underberg",
+   "tier": 5
+  },
+  {
+   "answer": "Kümmel",
+   "tier": 5,
+   "aliases": [
+    "Caraway liqueur"
+   ]
+  },
+  {
+   "answer": "Krupnik",
+   "tier": 5,
+   "aliases": [
+    "Honey liqueur"
+   ]
+  },
+  {
+   "answer": "Brennivín",
+   "tier": 5,
+   "aliases": [
+    "Black Death"
+   ]
+  },
+  {
+   "answer": "Riga Black Balsam",
+   "tier": 5,
+   "aliases": [
+    "Black Balsam",
+    "Rīgas Melnais Balzams",
+    "Riga Balsam"
+   ]
+  },
+  {
+   "answer": "Génépi",
+   "tier": 5,
+   "aliases": [
+    "Génépy"
+   ]
+  },
+  {
+   "answer": "Mastiha",
+   "tier": 5,
+   "aliases": [
+    "Mastic liqueur",
+    "Masticha"
+   ]
+  },
+  {
+   "answer": "Nocino",
+   "tier": 5,
+   "aliases": [
+    "Walnut liqueur"
+   ]
+  },
+  {
+   "answer": "Crème de mûre",
+   "tier": 5,
+   "aliases": [
+    "Blackberry liqueur"
+   ]
+  },
+  {
+   "answer": "Crème de framboise",
+   "tier": 5,
+   "aliases": [
+    "Raspberry liqueur"
+   ]
+  },
+  {
+   "answer": "Crème de banane",
+   "tier": 5,
+   "aliases": [
+    "Banana liqueur"
+   ]
+  },
+  {
+   "answer": "Crème de violette",
+   "tier": 5,
+   "aliases": [
+    "Violet liqueur"
+   ]
+  },
+  {
+   "answer": "Cherry Heering",
+   "tier": 5,
+   "aliases": [
+    "Heering"
+   ]
+  },
+  {
+   "answer": "Passoã",
+   "tier": 5,
+   "aliases": [
+    "Passion fruit liqueur"
+   ]
+  },
+  {
+   "answer": "Pisang Ambon",
+   "tier": 5
+  },
+  {
+   "answer": "Ginjinha",
+   "tier": 5,
+   "aliases": [
+    "Ginja"
+   ]
+  },
+  {
+   "answer": "Patxaran",
+   "tier": 5,
+   "aliases": [
+    "Pacharán"
+   ]
+  },
+  {
+   "answer": "Umeshu",
+   "tier": 5,
+   "aliases": [
+    "Plum liqueur",
+    "Plum wine"
+   ]
+  },
+  {
+   "answer": "Glayva",
+   "tier": 5
+  },
+  {
+   "answer": "Irish Mist",
+   "tier": 5
+  },
+  {
+   "answer": "Goldschläger",
+   "tier": 5,
+   "aliases": [
+    "Cinnamon schnapps",
+    "Cinnamon liqueur"
+   ]
+  },
+  {
+   "answer": "Aftershock",
+   "tier": 5
+  },
+  {
+   "answer": "Sourz",
+   "tier": 5,
+   "aliases": [
+    "Apple Sourz",
+    "Sour apple schnapps"
+   ]
+  },
+  {
+   "answer": "RumChata",
+   "tier": 5
+  },
+  {
+   "answer": "Carolans",
+   "tier": 5
+  },
+  {
+   "answer": "Sheridan's",
+   "tier": 5
+  },
+  {
+   "answer": "Ginger liqueur",
+   "tier": 5,
+   "aliases": [
+    "King's Ginger",
+    "Domaine de Canton"
+   ]
+  },
+  {
+   "answer": "Peppermint schnapps",
+   "tier": 5,
+   "aliases": [
+    "Rumple Minze"
+   ]
+  },
+  {
+   "answer": "Korn",
+   "tier": 5,
+   "aliases": [
+    "Kornbrand",
+    "Doppelkorn"
+   ]
+  },
+  {
+   "answer": "Bathtub gin",
+   "tier": 5
+  },
+  {
+   "answer": "Gin liqueur",
+   "tier": 5
+  },
+  {
+   "answer": "Whisky liqueur",
+   "tier": 5,
+   "aliases": [
+    "Whiskey liqueur",
+    "Flavoured whisky",
+    "Honey whiskey",
+    "Apple whiskey",
+    "Peach whiskey"
+   ]
+  },
+  {
+   "answer": "Tequila Rose",
+   "tier": 5
+  },
+  {
+   "answer": "Highland whisky",
+   "tier": 5,
+   "aliases": [
+    "Highland",
+    "Highland malt",
+    "Highland Scotch"
+   ]
+  },
+  {
+   "answer": "Indian whisky",
+   "tier": 5,
+   "aliases": [
+    "Indian whiskey"
+   ]
+  },
+  {
+   "answer": "Fruit liqueur",
+   "tier": 5
+  },
+  {
+   "answer": "Fruit schnapps",
+   "tier": 5,
+   "aliases": [
+    "Apple schnapps",
+    "Cherry schnapps",
+    "Raspberry schnapps",
+    "Banana schnapps",
+    "Blackberry schnapps",
+    "Strawberry schnapps",
+    "Watermelon schnapps",
+    "Root beer schnapps"
+   ]
+  },
+  {
+   "answer": "Strawberry liqueur",
+   "tier": 5,
+   "aliases": [
+    "Crème de fraise",
+    "Crème de fraise des bois",
+    "Fraise"
+   ]
+  },
+  {
+   "answer": "Apple liqueur",
+   "tier": 5,
+   "aliases": [
+    "Green apple liqueur",
+    "Manzana verde",
+    "Licor de manzana"
+   ]
+  },
+  {
+   "answer": "Pear liqueur",
+   "tier": 5,
+   "aliases": [
+    "Poire liqueur"
+   ]
+  },
+  {
+   "answer": "Toffee liqueur",
+   "tier": 5,
+   "aliases": [
+    "Caramel liqueur",
+    "Salted caramel liqueur",
+    "Dooley's"
+   ]
+  },
+  {
+   "answer": "Rum liqueur",
+   "tier": 5,
+   "aliases": [
+    "Rum cream",
+    "Rum cream liqueur"
+   ]
+  },
+  {
+   "answer": "Flavoured rum",
+   "tier": 5,
+   "aliases": [
+    "Pineapple rum",
+    "Banana rum",
+    "Mango rum",
+    "Cherry rum",
+    "Honey rum",
+    "Vanilla rum",
+    "Raspberry rum",
+    "Passion fruit rum"
+   ]
+  },
+  {
+   "answer": "American single malt",
+   "tier": 5,
+   "aliases": [
+    "American single malt whisky"
+   ]
+  },
+  {
+   "answer": "Sour mash whiskey",
+   "tier": 5,
+   "aliases": [
+    "Sour mash"
+   ]
+  },
+  {
+   "answer": "Peated whisky",
+   "tier": 5,
+   "aliases": [
+    "Peated Scotch",
+    "Peated malt",
+    "Smoky whisky"
+   ]
+  },
+  {
+   "answer": "Aged rum",
+   "tier": 5,
+   "aliases": [
+    "Añejo rum",
+    "Rum añejo",
+    "Rhum vieux",
+    "Vintage rum"
+   ]
+  },
+  {
+   "answer": "Cuban rum",
+   "tier": 5,
+   "aliases": [
+    "Ron cubano"
+   ]
+  },
+  {
+   "answer": "Barbados rum",
+   "tier": 5,
+   "aliases": [
+    "Bajan rum"
+   ]
+  },
+  {
+   "answer": "Puerto Rican rum",
+   "tier": 5
+  },
+  {
+   "answer": "Bols",
+   "tier": 5
+  },
+  {
+   "answer": "De Kuyper",
+   "tier": 5
+  },
+  {
+   "answer": "Hpnotiq",
+   "tier": 5
+  },
+  {
+   "answer": "Alizé",
+   "tier": 5
+  },
+  {
+   "answer": "Skrewball",
+   "tier": 5,
+   "aliases": [
+    "Peanut butter whiskey"
+   ]
+  },
+  {
+   "answer": "Pineau des Charentes",
+   "tier": 5,
+   "aliases": [
+    "Pineau"
+   ]
+  },
+  {
+   "answer": "Nut liqueur",
+   "tier": 5
+  },
+  {
+   "answer": "Potato vodka",
+   "tier": 5
+  },
+  {
+   "answer": "Rice spirit",
+   "tier": 5,
+   "aliases": [
+    "Rice liquor"
+   ]
+  },
+  {
+   "answer": "Singani",
+   "tier": 5
+  },
+  {
+   "answer": "Tsikoudia",
+   "tier": 5
+  },
+  {
+   "answer": "Zivania",
+   "tier": 5
+  },
+  {
+   "answer": "Mirabelle",
+   "tier": 5
+  },
+  {
+   "answer": "Obstler",
+   "tier": 5
+  },
+  {
+   "answer": "Medronho",
+   "tier": 5
+  },
+  {
+   "answer": "Single pot still",
+   "tier": 5,
+   "aliases": [
+    "Pot still whiskey",
+    "Single pot still whiskey"
+   ]
+  },
+  {
+   "answer": "Wheat whiskey",
+   "tier": 5,
+   "aliases": [
+    "Wheat whisky"
+   ]
+  },
+  {
+   "answer": "Welsh whisky",
+   "tier": 5
+  },
+  {
+   "answer": "Pepper vodka",
+   "tier": 5,
+   "aliases": [
+    "Pertsovka",
+    "Chilli vodka",
+    "Chili vodka"
+   ]
+  },
+  {
+   "answer": "Bimber",
+   "tier": 5
+  },
+  {
+   "answer": "Okowita",
+   "tier": 5
+  },
+  {
+   "answer": "Clairin",
+   "tier": 5
+  },
+  {
+   "answer": "Charanda",
+   "tier": 5
+  },
+  {
+   "answer": "Guaro",
+   "tier": 5
+  },
+  {
+   "answer": "Raicilla",
+   "tier": 5
+  },
+  {
+   "answer": "Bacanora",
+   "tier": 5
+  },
+  {
+   "answer": "Feni",
+   "tier": 5,
+   "aliases": [
+    "Fenny"
+   ]
+  },
+  {
+   "answer": "Mahua",
+   "tier": 5
+  },
+  {
+   "answer": "Korenwijn",
+   "tier": 5
+  },
+  {
+   "answer": "Inländerrum",
+   "tier": 5,
+   "aliases": [
+    "Stroh",
+    "Stroh rum"
+   ]
+  },
+  {
+   "answer": "Lambanog",
+   "tier": 5
+  },
+  {
+   "answer": "Kaoliang",
+   "tier": 5,
+   "aliases": [
+    "Kinmen kaoliang",
+    "Sorghum liquor"
+   ]
+  },
+  {
+   "answer": "Gammel Dansk",
+   "tier": 5
+  },
+  {
+   "answer": "Izarra",
+   "tier": 5
+  },
+  {
+   "answer": "Suze",
+   "tier": 5
+  },
+  {
+   "answer": "Salers",
+   "tier": 5
+  },
+  {
+   "answer": "Amer Picon",
+   "tier": 5,
+   "aliases": [
+    "Picon",
+    "Picon bière"
+   ]
+  },
+  {
+   "answer": "Herbsaint",
+   "tier": 5
+  },
+  {
+   "answer": "Anís",
+   "tier": 5,
+   "aliases": [
+    "Anis del Mono",
+    "Anís seco"
+   ]
+  },
+  {
+   "answer": "Xtabentún",
+   "tier": 5
+  },
+  {
+   "answer": "Mastika",
+   "tier": 5
+  },
+  {
+   "answer": "Crème de noyaux",
+   "tier": 5,
+   "aliases": [
+    "Noyaux"
+   ]
+  },
+  {
+   "answer": "Crème de pêche",
+   "tier": 5
+  },
+  {
+   "answer": "Crème Yvette",
+   "tier": 5
+  },
+  {
+   "answer": "Parfait Amour",
+   "tier": 5
+  },
+  {
+   "answer": "Mirto",
+   "tier": 5
+  },
+  {
+   "answer": "Arancello",
+   "tier": 5
+  },
+  {
+   "answer": "Bärenjäger",
+   "tier": 5,
+   "aliases": [
+    "Bärenfang"
+   ]
+  },
+  {
+   "answer": "Kleiner Feigling",
+   "tier": 5
+  },
+  {
+   "answer": "Apfelkorn",
+   "tier": 5
+  },
+  {
+   "answer": "Tuaca",
+   "tier": 5
+  },
+  {
+   "answer": "Falernum",
+   "tier": 5,
+   "aliases": [
+    "Velvet Falernum"
+   ]
+  },
+  {
+   "answer": "Allspice dram",
+   "tier": 5,
+   "aliases": [
+    "Pimento dram"
+   ]
+  },
+  {
+   "answer": "Peychaud's",
+   "tier": 5,
+   "aliases": [
+    "Peychaud's bitters"
+   ]
+  },
+  {
+   "answer": "Mr Black",
+   "tier": 5
+  },
+  {
+   "answer": "Godiva liqueur",
+   "tier": 5,
+   "aliases": [
+    "Godiva"
+   ]
+  },
+  {
+   "answer": "Mozart",
+   "tier": 5,
+   "aliases": [
+    "Mozart chocolate liqueur"
+   ]
+  },
+  {
+   "answer": "Yukon Jack",
+   "tier": 5
+  },
+  {
+   "answer": "Pommeau",
+   "tier": 5
+  },
+  {
+   "answer": "Ratafia",
+   "tier": 5
+  },
+  {
+   "answer": "Nalewka",
+   "tier": 5
+  },
+  {
+   "answer": "Malört",
+   "tier": 5,
+   "aliases": [
+    "Jeppson's Malört"
+   ]
+  },
+  {
+   "answer": "Pelinkovac",
+   "tier": 5
+  },
+  {
+   "answer": "Țuică",
+   "tier": 5
+  },
+  {
+   "answer": "Borovička",
+   "tier": 5
+  },
+  {
+   "answer": "Mampoer",
+   "tier": 5
+  },
+  {
+   "answer": "Witblits",
+   "tier": 5
+  },
+  {
+   "answer": "Waragi",
+   "tier": 5
+  },
+  {
+   "answer": "Akpeteshie",
+   "tier": 5
+  },
+  {
+   "answer": "Ogogoro",
+   "tier": 5
+  },
+  {
+   "answer": "Chang'aa",
+   "tier": 5
+  },
+  {
+   "answer": "Arkhi",
+   "tier": 5
+  },
+  {
+   "answer": "Butterscotch schnapps",
+   "tier": 5,
+   "aliases": [
+    "Buttershots"
+   ]
+  },
+  {
+   "answer": "Lowland whisky",
+   "tier": 5,
+   "aliases": [
+    "Lowland",
+    "Lowland malt",
+    "Lowland Scotch"
+   ]
+  },
+  {
+   "answer": "Campbeltown whisky",
+   "tier": 5,
+   "aliases": [
+    "Campbeltown",
+    "Campbeltown malt"
+   ]
+  },
+  {
+   "answer": "English whisky",
+   "tier": 5,
+   "aliases": [
+    "English whiskey"
+   ]
+  },
+  {
+   "answer": "Wiśniówka",
+   "tier": 5
+  },
+  {
+   "answer": "Vanilla liqueur",
+   "tier": 5
+  },
+  {
+   "answer": "Chestnut liqueur",
+   "tier": 5,
+   "aliases": [
+    "Crème de châtaigne"
+   ]
+  },
+  {
+   "answer": "Pistachio liqueur",
+   "tier": 5,
+   "aliases": [
+    "Pistachio cream liqueur",
+    "Crema di pistacchio"
+   ]
+  },
+  {
+   "answer": "Rose liqueur",
+   "tier": 5,
+   "aliases": [
+    "Rosolio",
+    "Crème de rose"
+   ]
+  },
+  {
+   "answer": "Lychee liqueur",
+   "tier": 5,
+   "aliases": [
+    "Litchi liqueur"
+   ]
+  },
+  {
+   "answer": "Mango liqueur",
+   "tier": 5
+  },
+  {
+   "answer": "Pineapple liqueur",
+   "tier": 5
+  },
+  {
+   "answer": "Blueberry liqueur",
+   "tier": 5,
+   "aliases": [
+    "Crème de myrtille",
+    "Myrtille"
+   ]
+  },
+  {
+   "answer": "Cranberry liqueur",
+   "tier": 5
+  },
+  {
+   "answer": "Grapefruit liqueur",
+   "tier": 5,
+   "aliases": [
+    "Crème de pamplemousse",
+    "Pamplemousse"
+   ]
+  },
+  {
+   "answer": "Pomegranate liqueur",
+   "tier": 5,
+   "aliases": [
+    "Pama"
+   ]
+  },
+  {
+   "answer": "Brandy liqueur",
+   "tier": 5,
+   "aliases": [
+    "Cognac liqueur"
+   ]
+  },
+  {
+   "answer": "Vodka liqueur",
+   "tier": 5
+  },
+  {
+   "answer": "Tequila liqueur",
+   "tier": 5
+  },
+  {
+   "answer": "Taiwanese whisky",
+   "tier": 5
+  },
+  {
+   "answer": "Australian whisky",
+   "tier": 5,
+   "aliases": [
+    "Tasmanian whisky"
+   ]
+  },
+  {
+   "answer": "Mahón gin",
+   "tier": 5,
+   "aliases": [
+    "Gin de Mahón",
+    "Menorcan gin"
+   ]
+  },
+  {
+   "answer": "Steinhäger",
+   "tier": 5
+  },
+  {
+   "answer": "Armenian brandy",
+   "tier": 5,
+   "aliases": [
+    "Armenian cognac"
+   ]
+  },
+  {
+   "answer": "Cane spirit",
+   "tier": 5,
+   "aliases": [
+    "Cane liquor",
+    "Sugar cane spirit",
+    "Caña"
+   ]
+  },
+  {
+   "answer": "Blackstrap rum",
+   "tier": 5
+  },
+  {
+   "answer": "Erguotou",
+   "tier": 5
+  },
+  {
+   "answer": "Desi daru",
+   "tier": 5,
+   "aliases": [
+    "Country liquor",
+    "Desi sharab",
+    "Tharra"
+   ]
+  },
+  {
+   "answer": "Urrak",
+   "tier": 5
+  },
+  {
+   "answer": "Kasippu",
+   "tier": 5
+  },
+  {
+   "answer": "Habushu",
+   "tier": 5,
+   "aliases": [
+    "Habu sake",
+    "Habu snake liqueur"
+   ]
+  },
+  {
+   "answer": "Yuzushu",
+   "tier": 5,
+   "aliases": [
+    "Yuzu liqueur"
+   ]
+  },
+  {
+   "answer": "Lao-Lao",
+   "tier": 5
+  },
+  {
+   "answer": "Lao khao",
+   "tier": 5
+  },
+  {
+   "answer": "Rượu đế",
+   "tier": 5
+  },
+  {
+   "answer": "Mahia",
+   "tier": 5,
+   "aliases": [
+    "Mahya"
+   ]
+  },
+  {
+   "answer": "Boukha",
+   "tier": 5
+  },
+  {
+   "answer": "Zibib",
+   "tier": 5
+  },
+  {
+   "answer": "Kitron",
+   "tier": 5,
+   "aliases": [
+    "Citron liqueur"
+   ]
+  },
+  {
+   "answer": "Rakomelo",
+   "tier": 5
+  },
+  {
+   "answer": "Van der Hum",
+   "tier": 5
+  },
+  {
+   "answer": "Sodabi",
+   "tier": 5
+  },
+  {
+   "answer": "Kachasu",
+   "tier": 5
+  },
+  {
+   "answer": "Starka",
+   "tier": 5
+  },
+  {
+   "answer": "Goldwasser",
+   "tier": 5,
+   "aliases": [
+    "Danziger Goldwasser"
+   ]
+  },
+  {
+   "answer": "Kümmerling",
+   "tier": 5
+  },
+  {
+   "answer": "Killepitsch",
+   "tier": 5
+  },
+  {
+   "answer": "Berliner Luft",
+   "tier": 5
+  },
+  {
+   "answer": "Enzian",
+   "tier": 5,
+   "aliases": [
+    "Enzianschnaps"
+   ]
+  },
+  {
+   "answer": "Salmiakki",
+   "tier": 5,
+   "aliases": [
+    "Salmiakki Koskenkorva",
+    "Salmari",
+    "Salmiakkikossu",
+    "Salty liquorice liqueur"
+   ]
+  },
+  {
+   "answer": "Lakka",
+   "tier": 5,
+   "aliases": [
+    "Cloudberry liqueur",
+    "Lakkalikööri"
+   ]
+  },
+  {
+   "answer": "Minttu",
+   "tier": 5
+  },
+  {
+   "answer": "Swedish punsch",
+   "tier": 5,
+   "aliases": [
+    "Punsch",
+    "Arrack punsch",
+    "Caloric punsch"
+   ]
+  },
+  {
+   "answer": "Brännvin",
+   "tier": 5
+  },
+  {
+   "answer": "Get 27",
+   "tier": 5,
+   "aliases": [
+    "Pippermint",
+    "Pippermint Get",
+    "Get 31"
+   ]
+  },
+  {
+   "answer": "Guignolet",
+   "tier": 5
+  },
+  {
+   "answer": "Amaro del Capo",
+   "tier": 5,
+   "aliases": [
+    "Vecchio Amaro del Capo",
+    "Del Capo"
+   ]
+  },
+  {
+   "answer": "Braulio",
+   "tier": 5
+  },
+  {
+   "answer": "Branca Menta",
+   "tier": 5
+  },
+  {
+   "answer": "Marie Brizard",
+   "tier": 5
+  },
+  {
+   "answer": "Rock and rye",
+   "tier": 5
+  },
+  {
+   "answer": "Licor Beirão",
+   "tier": 5,
+   "aliases": [
+    "Beirão"
+   ]
+  },
+  {
+   "answer": "Damiana",
+   "tier": 5
+  },
+  {
+   "answer": "Cocuy",
+   "tier": 5
+  },
+  {
+   "answer": "Floc de Gascogne",
+   "tier": 5,
+   "aliases": [
+    "Floc"
+   ]
+  },
+  {
+   "answer": "Macvin",
+   "tier": 5,
+   "aliases": [
+    "Macvin du Jura"
+   ]
+  },
+  {
+   "answer": "Peach brandy",
+   "tier": 5
+  },
+  {
+   "answer": "Blackberry brandy",
+   "tier": 5
+  },
+  {
+   "answer": "Coffee brandy",
+   "tier": 5
+  },
+  {
+   "answer": "Bottled-in-bond",
+   "tier": 5,
+   "aliases": [
+    "Bonded whiskey",
+    "Bonded whisky",
+    "Bonded bourbon",
+    "Bottled-in-bond bourbon"
+   ]
+  },
+  {
+   "answer": "Lemon myrtle liqueur",
+   "tier": 5
+  },
+  {
+   "answer": "Wattleseed liqueur",
+   "tier": 5
+  },
+  {
+   "answer": "Macadamia liqueur",
+   "tier": 5,
+   "aliases": [
+    "Macadamia nut liqueur"
+   ]
+  },
+  {
+   "answer": "Australian gin",
+   "tier": 5
+  },
+  {
+   "answer": "Australian rum",
+   "tier": 5
+  },
+  {
+   "answer": "New Zealand whisky",
+   "tier": 5,
+   "aliases": [
+    "NZ whisky"
+   ]
+  },
+  {
+   "answer": "Australian brandy",
+   "tier": 5
+  },
+  {
+   "answer": "New Western gin",
+   "tier": 5,
+   "aliases": [
+    "New Western dry gin",
+    "Contemporary gin"
+   ]
+  },
+  {
+   "answer": "Barrel-aged gin",
+   "tier": 5,
+   "aliases": [
+    "Aged gin",
+    "Cask-aged gin",
+    "Yellow gin"
+   ]
+  },
+  {
+   "answer": "Shiraz gin",
+   "tier": 5,
+   "aliases": [
+    "Bloody Shiraz gin"
+   ]
+  },
+  {
+   "answer": "Select Aperitivo",
+   "tier": 5
+  },
+  {
+   "answer": "Cappelletti",
+   "tier": 5
+  },
+  {
+   "answer": "Alchermes",
+   "tier": 5,
+   "aliases": [
+    "Alkermes"
+   ]
+  },
+  {
+   "answer": "Sabra",
+   "tier": 5
+  },
+  {
+   "answer": "Centerbe",
+   "tier": 5
+  },
+  {
+   "answer": "Gentian liqueur",
+   "tier": 5,
+   "aliases": [
+    "Gentiane"
+   ]
+  },
+  {
+   "answer": "Lozovača",
+   "tier": 5,
+   "aliases": [
+    "Loza"
+   ]
+  },
+  {
+   "answer": "Travarica",
+   "tier": 5
+  },
+  {
+   "answer": "Horincă",
+   "tier": 5
+  },
+  {
+   "answer": "Tutovka",
+   "tier": 5,
+   "aliases": [
+    "Mulberry vodka"
+   ]
+  },
+  {
+   "answer": "Oghi",
+   "tier": 5
+  },
+  {
+   "answer": "Aragh sagi",
+   "tier": 5,
+   "aliases": [
+    "Aragh saghi"
+   ]
+  },
+  {
+   "answer": "Quetsch",
+   "tier": 5,
+   "aliases": [
+    "Quetsche"
+   ]
+  },
+  {
+   "answer": "Comiteco",
+   "tier": 5
+  },
+  {
+   "answer": "Pox",
+   "tier": 5
+  },
+  {
+   "answer": "Mezcal de pechuga",
+   "tier": 5,
+   "aliases": [
+    "Pechuga",
+    "Pechuga mezcal"
+   ]
+  },
+  {
+   "answer": "Stout",
+   "tier": 4,
+   "aliases": [
+    "Stout beer"
+   ]
+  },
+  {
+   "answer": "IPA",
+   "tier": 4,
+   "aliases": [
+    "IPA beer",
+    "India pale ale",
+    "American IPA",
+    "English IPA",
+    "American IPA beer",
+    "English IPA beer"
+   ]
+  },
+  {
+   "answer": "Pale ale",
+   "tier": 4,
+   "aliases": [
+    "American pale ale",
+    "APA",
+    "English pale ale",
+    "Pale"
+   ]
+  },
+  {
+   "answer": "Bitter",
+   "tier": 4,
+   "aliases": [
+    "Bitter ale",
+    "English bitter",
+    "Bitter beer",
+    "English bitter beer",
+    "Yorkshire bitter",
+    "Northern bitter"
+   ]
+  },
+  {
+   "answer": "Pilsner",
+   "tier": 4,
+   "aliases": [
+    "Pils",
+    "Pilsener",
+    "Pilsner lager",
+    "Bohemian pilsner",
+    "Czech pilsner",
+    "Czech pale lager",
+    "German pilsner",
+    "German pils",
+    "Italian pilsner",
+    "New Zealand pilsner",
+    "Pilsner beer",
+    "Pils beer",
+    "Pilsener beer",
+    "Pilsner lager beer",
+    "Bohemian pilsner beer",
+    "Czech pilsner beer",
+    "German pilsner beer",
+    "German pils beer",
+    "Italian pilsner beer",
+    "New Zealand pilsner beer",
+    "American pilsner",
+    "Světlý ležák",
+    "Ležák",
+    "Výčepní",
+    "Pilsen",
+    "Italian pils",
+    "NZ pilsner",
+    "NZ pils"
+   ]
+  },
+  {
+   "answer": "Porter",
+   "tier": 4,
+   "aliases": [
+    "London porter",
+    "English porter",
+    "Porter beer",
+    "London porter beer",
+    "English porter beer"
+   ]
+  },
+  {
+   "answer": "Wheat beer",
+   "tier": 4,
+   "aliases": [
+    "Wheat",
+    "Wheat ale",
+    "American wheat",
+    "American wheat beer"
+   ]
+  },
+  {
+   "answer": "Mild",
+   "tier": 4,
+   "aliases": [
+    "Mild ale",
+    "Dark mild",
+    "Light mild",
+    "English mild",
+    "Mild beer",
+    "Dark mild beer",
+    "Light mild beer",
+    "English mild beer",
+    "Dark mild ale"
+   ]
+  },
+  {
+   "answer": "Golden ale",
+   "tier": 4,
+   "aliases": [
+    "Golden",
+    "Summer ale",
+    "Golden beer",
+    "British golden ale",
+    "English golden ale"
+   ]
+  },
+  {
+   "answer": "Brown ale",
+   "tier": 4,
+   "aliases": [
+    "Brown",
+    "Nut brown ale",
+    "Northern brown ale",
+    "Southern brown ale",
+    "English brown ale",
+    "American brown ale",
+    "London brown ale",
+    "Brown beer",
+    "Nut brown"
+   ]
+  },
+  {
+   "answer": "Irish red ale",
+   "tier": 4,
+   "aliases": [
+    "Red ale",
+    "Irish red",
+    "Red",
+    "Red beer",
+    "Irish ale",
+    "Irish red beer"
+   ]
+  },
+  {
+   "answer": "Amber ale",
+   "tier": 4,
+   "aliases": [
+    "Amber",
+    "American amber ale",
+    "American amber",
+    "Amber beer",
+    "American amber beer"
+   ]
+  },
+  {
+   "answer": "Blonde ale",
+   "tier": 4,
+   "aliases": [
+    "Blonde",
+    "Blond ale",
+    "Blond",
+    "Blond beer",
+    "Blonde beer"
+   ]
+  },
+  {
+   "answer": "Light lager",
+   "tier": 4,
+   "aliases": [
+    "Light beer",
+    "Lite beer",
+    "American light lager",
+    "Light lager beer",
+    "American light lager beer"
+   ]
+  },
+  {
+   "answer": "Hefeweizen",
+   "tier": 4,
+   "aliases": [
+    "Hefe",
+    "Weissbier",
+    "Weizen",
+    "Weizenbier",
+    "Hefeweissbier",
+    "Weisse",
+    "Weiss",
+    "Bavarian wheat beer",
+    "German wheat beer",
+    "Hefeweizen beer",
+    "Hefe beer",
+    "Weizen beer",
+    "Weisse beer",
+    "Weiss beer"
+   ]
+  },
+  {
+   "answer": "Witbier",
+   "tier": 4,
+   "aliases": [
+    "Wit",
+    "White beer",
+    "Belgian white",
+    "Belgian wheat beer",
+    "Bière blanche",
+    "Blanche",
+    "Belgian witbier",
+    "Belgian white beer",
+    "Blanche beer"
+   ]
+  },
+  {
+   "answer": "Dunkel",
+   "tier": 4,
+   "aliases": [
+    "Munich dunkel",
+    "Dunkles",
+    "Dunkel lager",
+    "Munich dark",
+    "Dunkel beer",
+    "Munich dunkel beer",
+    "Dunkles beer",
+    "Dunkel lager beer",
+    "Munich dark beer"
+   ]
+  },
+  {
+   "answer": "Helles",
+   "tier": 4,
+   "aliases": [
+    "Munich helles",
+    "Hell",
+    "Helles lager",
+    "Münchner Hell",
+    "Helles beer",
+    "Munich helles beer",
+    "Hell beer",
+    "Helles lager beer",
+    "Münchner Hell beer"
+   ]
+  },
+  {
+   "answer": "Märzen",
+   "tier": 4,
+   "aliases": [
+    "Maerzen",
+    "Märzenbier",
+    "March beer",
+    "Märzen beer",
+    "Maerzen beer"
+   ]
+  },
+  {
+   "answer": "Oktoberfest beer",
+   "tier": 4,
+   "aliases": [
+    "Oktoberfest",
+    "Oktoberfestbier",
+    "Octoberfest",
+    "Oktoberfest lager",
+    "Octoberfest beer",
+    "Oktoberfest lager beer",
+    "Wiesn",
+    "Wiesnbier"
+   ]
+  },
+  {
+   "answer": "Bock",
+   "tier": 4,
+   "aliases": [
+    "Bockbier",
+    "Bock beer",
+    "Dunkles Bock",
+    "Dunkler Bock",
+    "Bok"
+   ]
+  },
+  {
+   "answer": "Kölsch",
+   "tier": 4,
+   "aliases": [
+    "Koelsch",
+    "Kölsch beer",
+    "Koelsch beer"
+   ]
+  },
+  {
+   "answer": "Saison",
+   "tier": 4,
+   "aliases": [
+    "Bière de saison",
+    "Saison beer"
+   ]
+  },
+  {
+   "answer": "Lambic",
+   "tier": 4,
+   "aliases": [
+    "Lambiek",
+    "Lambik",
+    "Fruit lambic",
+    "Lambic beer",
+    "Lambiek beer",
+    "Lambik beer",
+    "Fruit lambic beer",
+    "Pêche",
+    "Peach lambic",
+    "Blackcurrant lambic"
+   ]
+  },
+  {
+   "answer": "Sour beer",
+   "tier": 4,
+   "aliases": [
+    "Sour ale",
+    "Kettle sour",
+    "Fruited sour",
+    "Smoothie sour",
+    "Kettle sour beer",
+    "Fruited sour beer",
+    "Smoothie sour beer",
+    "Pastry sour",
+    "Fruit sour"
+   ]
+  },
+  {
+   "answer": "Barley wine",
+   "tier": 4,
+   "aliases": [
+    "Barley wine ale",
+    "English barley wine",
+    "American barley wine",
+    "Barley wine beer",
+    "English barley wine beer",
+    "American barley wine beer"
+   ]
+  },
+  {
+   "answer": "Imperial stout",
+   "tier": 4,
+   "aliases": [
+    "Russian imperial stout",
+    "RIS",
+    "Imperial Russian stout",
+    "Double stout",
+    "Imperial stout beer",
+    "Russian imperial stout beer",
+    "Imperial Russian stout beer",
+    "Double stout beer"
+   ]
+  },
+  {
+   "answer": "Milk stout",
+   "tier": 4,
+   "aliases": [
+    "Sweet stout",
+    "Cream stout",
+    "Milk stout beer",
+    "Sweet stout beer",
+    "Cream stout beer"
+   ]
+  },
+  {
+   "answer": "Oatmeal stout",
+   "tier": 4,
+   "aliases": [
+    "Oat stout",
+    "Oatmeal stout beer",
+    "Oat stout beer"
+   ]
+  },
+  {
+   "answer": "Dry stout",
+   "tier": 4,
+   "aliases": [
+    "Irish stout",
+    "Irish dry stout",
+    "Dry stout beer",
+    "Irish stout beer",
+    "Irish dry stout beer",
+    "Nitro stout"
+   ]
+  },
+  {
+   "answer": "Double IPA",
+   "tier": 4,
+   "aliases": [
+    "DIPA",
+    "Imperial IPA",
+    "IIPA",
+    "Double IPA beer",
+    "DIPA beer",
+    "Imperial IPA beer",
+    "IIPA beer"
+   ]
+  },
+  {
+   "answer": "New England IPA",
+   "tier": 4,
+   "aliases": [
+    "NEIPA",
+    "Hazy IPA",
+    "Hazy",
+    "Juicy IPA",
+    "East Coast IPA",
+    "Vermont IPA",
+    "New England IPA beer",
+    "NEIPA beer",
+    "Hazy IPA beer",
+    "Hazy beer",
+    "Juicy IPA beer",
+    "Vermont IPA beer"
+   ]
+  },
+  {
+   "answer": "Best bitter",
+   "tier": 4,
+   "aliases": [
+    "Best",
+    "Special bitter",
+    "Special bitter beer"
+   ]
+  },
+  {
+   "answer": "Extra special bitter",
+   "tier": 4,
+   "aliases": [
+    "ESB",
+    "Extra special",
+    "Strong bitter",
+    "Premium bitter",
+    "Extra special bitter beer",
+    "Extra special beer",
+    "Strong bitter beer",
+    "Premium bitter beer"
+   ]
+  },
+  {
+   "answer": "Fruit beer",
+   "tier": 4,
+   "aliases": [
+    "Fruit",
+    "Fruit lager",
+    "Fruit lager beer"
+   ]
+  },
+  {
+   "answer": "Dubbel",
+   "tier": 4,
+   "aliases": [
+    "Double",
+    "Belgian dubbel",
+    "Belgian double",
+    "Dubble",
+    "Dubbel beer",
+    "Double beer",
+    "Belgian dubbel beer",
+    "Belgian double beer",
+    "Dubble beer",
+    "Abbey dubbel",
+    "Trappist dubbel"
+   ]
+  },
+  {
+   "answer": "Tripel",
+   "tier": 4,
+   "aliases": [
+    "Belgian tripel",
+    "Triple",
+    "Belgian triple",
+    "Trippel",
+    "Tripel beer",
+    "Belgian tripel beer",
+    "Triple beer",
+    "Belgian triple beer",
+    "Trippel beer",
+    "Abbey tripel",
+    "Trappist tripel"
+   ]
+  },
+  {
+   "answer": "Quadrupel",
+   "tier": 4,
+   "aliases": [
+    "Belgian quad",
+    "Quadruple",
+    "Quadrupel beer",
+    "Quad beer",
+    "Belgian quad beer",
+    "Quadruple beer"
+   ]
+  },
+  {
+   "answer": "Belgian blonde",
+   "tier": 4,
+   "aliases": [
+    "Belgian blond",
+    "Belgian blonde ale",
+    "Belgian blond ale",
+    "Belgian blonde beer",
+    "Belgian blond beer"
+   ]
+  },
+  {
+   "answer": "Flanders red ale",
+   "tier": 4,
+   "aliases": [
+    "Flanders red",
+    "Flemish red",
+    "Flemish red ale",
+    "Flemish red-brown",
+    "Flanders red beer",
+    "Flemish red beer",
+    "Flemish red-brown beer"
+   ]
+  },
+  {
+   "answer": "Gueuze",
+   "tier": 4,
+   "aliases": [
+    "Geuze",
+    "Gueze",
+    "Oude geuze",
+    "Gueuze beer",
+    "Geuze beer",
+    "Gueze beer",
+    "Oude geuze beer"
+   ]
+  },
+  {
+   "answer": "Kriek",
+   "tier": 4,
+   "aliases": [
+    "Kriek lambic",
+    "Cherry lambic",
+    "Cherry beer",
+    "Kriekenbier",
+    "Kriek beer",
+    "Kriek lambic beer",
+    "Cherry lambic beer",
+    "Oude kriek"
+   ]
+  },
+  {
+   "answer": "Gose",
+   "tier": 4,
+   "aliases": [
+    "Leipziger Gose",
+    "Gose beer",
+    "Leipziger Gose beer"
+   ]
+  },
+  {
+   "answer": "Berliner Weisse",
+   "tier": 4,
+   "aliases": [
+    "Berliner weiss",
+    "Berliner",
+    "Berliner Weisse beer",
+    "Berliner weiss beer",
+    "Berliner beer"
+   ]
+  },
+  {
+   "answer": "Rauchbier",
+   "tier": 4,
+   "aliases": [
+    "Smoked beer",
+    "Smoked lager",
+    "Rauch",
+    "Bamberg smoked beer",
+    "Smoked lager beer",
+    "Rauch beer",
+    "Smoked"
+   ]
+  },
+  {
+   "answer": "Schwarzbier",
+   "tier": 4,
+   "aliases": [
+    "Black lager",
+    "Black beer",
+    "Schwarz",
+    "Black lager beer",
+    "Schwarz beer"
+   ]
+  },
+  {
+   "answer": "Altbier",
+   "tier": 4,
+   "aliases": [
+    "Alt",
+    "Düsseldorf altbier",
+    "Düsseldorfer Alt",
+    "Düsseldorfer Alt beer"
+   ]
+  },
+  {
+   "answer": "Doppelbock",
+   "tier": 4,
+   "aliases": [
+    "Double bock",
+    "Dopplebock",
+    "Doppelbock beer",
+    "Double bock beer",
+    "Dopplebock beer"
+   ]
+  },
+  {
+   "answer": "Weizenbock",
+   "tier": 4,
+   "aliases": [
+    "Wheat bock",
+    "Weizenbock beer",
+    "Wheat bock beer"
+   ]
+  },
+  {
+   "answer": "Dunkelweizen",
+   "tier": 4,
+   "aliases": [
+    "Dark wheat beer",
+    "Dunkles Weissbier",
+    "Dunkelweiss",
+    "Dark hefeweizen",
+    "Dunkelweizen beer",
+    "Dunkelweiss beer",
+    "Dark hefeweizen beer"
+   ]
+  },
+  {
+   "answer": "Kellerbier",
+   "tier": 4,
+   "aliases": [
+    "Keller",
+    "Zwickelbier",
+    "Zwickel",
+    "Cellar beer",
+    "Ungespundet",
+    "Keller beer",
+    "Zwickel beer",
+    "Ungespundet beer"
+   ]
+  },
+  {
+   "answer": "Festbier",
+   "tier": 4,
+   "aliases": [
+    "Fest beer"
+   ]
+  },
+  {
+   "answer": "Vienna lager",
+   "tier": 4,
+   "aliases": [
+    "Wiener lager",
+    "Viennese lager",
+    "Vienna lager beer",
+    "Vienna beer",
+    "Wiener lager beer",
+    "Viennese lager beer"
+   ]
+  },
+  {
+   "answer": "Pale lager",
+   "tier": 4,
+   "aliases": [
+    "International pale lager",
+    "Premium lager",
+    "Euro lager",
+    "Continental lager",
+    "European lager",
+    "Premium lager beer",
+    "Euro lager beer",
+    "Continental lager beer",
+    "European lager beer",
+    "Australian lager",
+    "International lager"
+   ]
+  },
+  {
+   "answer": "Dark lager",
+   "tier": 4,
+   "aliases": [
+    "International dark lager",
+    "Dark lager beer",
+    "International dark lager beer"
+   ]
+  },
+  {
+   "answer": "Amber lager",
+   "tier": 4,
+   "aliases": [
+    "Red lager",
+    "International amber lager",
+    "Amber lager beer",
+    "Red lager beer",
+    "International amber lager beer"
+   ]
+  },
+  {
+   "answer": "American lager",
+   "tier": 4,
+   "aliases": [
+    "American adjunct lager",
+    "Adjunct lager",
+    "Standard American lager",
+    "American pale lager",
+    "American lager beer",
+    "American adjunct lager beer",
+    "Adjunct lager beer",
+    "Standard American lager beer"
+   ]
+  },
+  {
+   "answer": "Baltic porter",
+   "tier": 4,
+   "aliases": [
+    "Baltic porter beer"
+   ]
+  },
+  {
+   "answer": "Black IPA",
+   "tier": 4,
+   "aliases": [
+    "Cascadian dark ale",
+    "India black ale",
+    "American black ale",
+    "Black IPA beer"
+   ]
+  },
+  {
+   "answer": "West Coast IPA",
+   "tier": 4,
+   "aliases": [
+    "West Coast"
+   ]
+  },
+  {
+   "answer": "Session IPA",
+   "tier": 4,
+   "aliases": [
+    "Session IPA beer"
+   ]
+  },
+  {
+   "answer": "Old ale",
+   "tier": 4,
+   "aliases": [
+    "Stock ale"
+   ]
+  },
+  {
+   "answer": "Strong ale",
+   "tier": 4,
+   "aliases": [
+    "English strong ale",
+    "British strong ale"
+   ]
+  },
+  {
+   "answer": "Scottish ale",
+   "tier": 4,
+   "aliases": [
+    "Scottish",
+    "Scottish light",
+    "Scottish heavy",
+    "Scottish export",
+    "Shilling ale",
+    "60 shilling",
+    "70 shilling",
+    "80 shilling",
+    "90 shilling",
+    "Heavy",
+    "60 shilling beer",
+    "70 shilling beer",
+    "80 shilling beer",
+    "90 shilling beer"
+   ]
+  },
+  {
+   "answer": "Winter warmer",
+   "tier": 4,
+   "aliases": [
+    "Winter ale",
+    "Winter beer",
+    "Winter warmer beer"
+   ]
+  },
+  {
+   "answer": "Christmas beer",
+   "tier": 4,
+   "aliases": [
+    "Christmas ale",
+    "Bière de Noël",
+    "Juleøl",
+    "Julöl",
+    "Holiday ale",
+    "Kerstbier",
+    "Weihnachtsbier",
+    "Juleøl beer",
+    "Julöl beer"
+   ]
+  },
+  {
+   "answer": "Cream ale",
+   "tier": 4
+  },
+  {
+   "answer": "California common",
+   "tier": 4,
+   "aliases": [
+    "Steam beer",
+    "California steam beer",
+    "Steam",
+    "California common beer"
+   ]
+  },
+  {
+   "answer": "Malt liquor",
+   "tier": 4,
+   "aliases": [
+    "Malt liquor beer"
+   ]
+  },
+  {
+   "answer": "Pumpkin ale",
+   "tier": 4,
+   "aliases": [
+    "Pumpkin beer",
+    "Pumpkin spice ale"
+   ]
+  },
+  {
+   "answer": "Breakfast stout",
+   "tier": 4,
+   "aliases": [
+    "Coffee stout beer",
+    "Espresso stout beer",
+    "Breakfast stout beer",
+    "Coffee porter beer"
+   ]
+  },
+  {
+   "answer": "Chocolate stout",
+   "tier": 4,
+   "aliases": [
+    "Chocolate porter",
+    "Chocolate stout beer",
+    "Chocolate porter beer"
+   ]
+  },
+  {
+   "answer": "Oyster stout",
+   "tier": 4,
+   "aliases": [
+    "Oyster stout beer"
+   ]
+  },
+  {
+   "answer": "Ordinary bitter",
+   "tier": 4,
+   "aliases": [
+    "Ordinary",
+    "Session bitter",
+    "Session bitter beer"
+   ]
+  },
+  {
+   "answer": "Spiced beer",
+   "tier": 4,
+   "aliases": [
+    "Spice beer",
+    "Spiced ale",
+    "Herb beer",
+    "Herb and spice beer"
+   ]
+  },
+  {
+   "answer": "Eisbock",
+   "tier": 5,
+   "aliases": [
+    "Ice bock",
+    "Eisbock beer",
+    "Ice bock beer"
+   ]
+  },
+  {
+   "answer": "Maibock",
+   "tier": 5,
+   "aliases": [
+    "Helles bock",
+    "Heller bock",
+    "Pale bock",
+    "Maibock beer",
+    "Helles bock beer",
+    "Heller bock beer"
+   ]
+  },
+  {
+   "answer": "Kristallweizen",
+   "tier": 5,
+   "aliases": [
+    "Kristallweissbier",
+    "Kristall",
+    "Filtered wheat beer",
+    "Kristallweizen beer",
+    "Kristall beer"
+   ]
+  },
+  {
+   "answer": "Dortmunder Export",
+   "tier": 5,
+   "aliases": [
+    "Dortmunder",
+    "Export",
+    "Export lager",
+    "German export",
+    "Dortmunder Export beer",
+    "Dortmunder beer",
+    "Export beer",
+    "Export lager beer",
+    "German export beer",
+    "Helles Exportbier"
+   ]
+  },
+  {
+   "answer": "Rye beer",
+   "tier": 5,
+   "aliases": [
+    "Roggenbier",
+    "Rye ale",
+    "Roggen",
+    "Roggen beer"
+   ]
+  },
+  {
+   "answer": "Oud bruin",
+   "tier": 5,
+   "aliases": [
+    "Flanders brown ale",
+    "Flanders brown",
+    "Old brown",
+    "Flemish brown ale",
+    "Oud bruin beer",
+    "Flanders brown beer",
+    "Old brown beer"
+   ]
+  },
+  {
+   "answer": "Frambozen",
+   "tier": 5,
+   "aliases": [
+    "Framboos",
+    "Raspberry lambic",
+    "Raspberry beer",
+    "Framboise beer",
+    "Frambozen beer",
+    "Framboos beer",
+    "Raspberry lambic beer"
+   ]
+  },
+  {
+   "answer": "Bière de garde",
+   "tier": 5
+  },
+  {
+   "answer": "Farmhouse ale",
+   "tier": 5,
+   "aliases": [
+    "Farmhouse beer",
+    "Farmhouse"
+   ]
+  },
+  {
+   "answer": "Belgian strong dark ale",
+   "tier": 5,
+   "aliases": [
+    "Belgian dark strong ale",
+    "Belgian strong dark",
+    "Belgian dark ale",
+    "Belgian strong ale",
+    "Belgian strong dark beer",
+    "Belgian dark"
+   ]
+  },
+  {
+   "answer": "Belgian strong golden ale",
+   "tier": 5,
+   "aliases": [
+    "Belgian golden strong ale",
+    "Belgian golden ale",
+    "Belgian strong golden",
+    "Belgian strong golden beer"
+   ]
+  },
+  {
+   "answer": "Belgian pale ale",
+   "tier": 5,
+   "aliases": [
+    "Spéciale belge",
+    "Belgian ale"
+   ]
+  },
+  {
+   "answer": "Belgian IPA",
+   "tier": 5,
+   "aliases": [
+    "Belgian IPA beer"
+   ]
+  },
+  {
+   "answer": "Triple IPA",
+   "tier": 5,
+   "aliases": [
+    "TIPA",
+    "Triple IPA beer",
+    "TIPA beer"
+   ]
+  },
+  {
+   "answer": "Brut IPA",
+   "tier": 5,
+   "aliases": [
+    "Brut IPA beer"
+   ]
+  },
+  {
+   "answer": "Milkshake IPA",
+   "tier": 5,
+   "aliases": [
+    "Milkshake IPA beer"
+   ]
+  },
+  {
+   "answer": "Rye IPA",
+   "tier": 5,
+   "aliases": [
+    "Rye India pale ale",
+    "Rye IPA beer"
+   ]
+  },
+  {
+   "answer": "Red IPA",
+   "tier": 5,
+   "aliases": [
+    "India red ale",
+    "Red IPA beer"
+   ]
+  },
+  {
+   "answer": "White IPA",
+   "tier": 5,
+   "aliases": [
+    "White IPA beer"
+   ]
+  },
+  {
+   "answer": "India pale lager",
+   "tier": 5,
+   "aliases": [
+    "IPL",
+    "Hoppy lager",
+    "Hoppy lager beer"
+   ]
+  },
+  {
+   "answer": "Mexican lager",
+   "tier": 5,
+   "aliases": [
+    "Mexican-style lager",
+    "Mexican pale lager",
+    "Mexican lager beer",
+    "Mexican-style lager beer"
+   ]
+  },
+  {
+   "answer": "American wild ale",
+   "tier": 5,
+   "aliases": [
+    "Wild ale",
+    "Wild beer",
+    "Brett beer",
+    "Brettanomyces beer"
+   ]
+  },
+  {
+   "answer": "Foreign extra stout",
+   "tier": 5,
+   "aliases": [
+    "Foreign stout",
+    "Foreign export stout",
+    "Export stout",
+    "Foreign extra stout beer",
+    "Foreign stout beer",
+    "Foreign export stout beer",
+    "Export stout beer"
+   ]
+  },
+  {
+   "answer": "Pastry stout",
+   "tier": 5,
+   "aliases": [
+    "Dessert stout",
+    "Pastry stout beer",
+    "Dessert stout beer"
+   ]
+  },
+  {
+   "answer": "American stout",
+   "tier": 5,
+   "aliases": [
+    "American stout beer"
+   ]
+  },
+  {
+   "answer": "Robust porter",
+   "tier": 5,
+   "aliases": [
+    "American porter",
+    "Robust porter beer",
+    "American porter beer"
+   ]
+  },
+  {
+   "answer": "Brown porter",
+   "tier": 5,
+   "aliases": [
+    "Brown porter beer"
+   ]
+  },
+  {
+   "answer": "Burton ale",
+   "tier": 5,
+   "aliases": [
+    "Burton",
+    "Burton beer"
+   ]
+  },
+  {
+   "answer": "Light ale",
+   "tier": 5
+  },
+  {
+   "answer": "Wheatwine",
+   "tier": 5,
+   "aliases": [
+    "Wheatwine beer"
+   ]
+  },
+  {
+   "answer": "Imperial red ale",
+   "tier": 5,
+   "aliases": [
+    "Imperial red",
+    "Double red ale",
+    "Imperial red beer"
+   ]
+  },
+  {
+   "answer": "Japanese rice lager",
+   "tier": 5,
+   "aliases": [
+    "Rice lager",
+    "Japanese lager",
+    "Japanese rice lager beer",
+    "Rice lager beer",
+    "Japanese lager beer"
+   ]
+  },
+  {
+   "answer": "Table beer",
+   "tier": 5,
+   "aliases": [
+    "Tafelbier",
+    "Bière de table"
+   ]
+  },
+  {
+   "answer": "Honey ale",
+   "tier": 5,
+   "aliases": [
+    "Honey beer"
+   ]
+  },
+  {
+   "answer": "Barrel-aged beer",
+   "tier": 5,
+   "aliases": [
+    "Barrel-aged",
+    "Wood-aged beer",
+    "Bourbon barrel-aged beer"
+   ]
+  },
+  {
+   "answer": "Belgian single",
+   "tier": 5,
+   "aliases": [
+    "Trappist single",
+    "Patersbier",
+    "Enkel",
+    "Belgian single beer",
+    "Trappist single beer",
+    "Enkel beer"
+   ]
+  },
+  {
+   "answer": "Irish extra stout",
+   "tier": 5,
+   "aliases": [
+    "Extra stout",
+    "Irish extra stout beer",
+    "Extra stout beer"
+   ]
+  },
+  {
+   "answer": "American strong ale",
+   "tier": 5
+  },
+  {
+   "answer": "Brown IPA",
+   "tier": 5,
+   "aliases": [
+    "Brown IPA beer"
+   ]
+  },
+  {
+   "answer": "Hazy pale ale",
+   "tier": 5,
+   "aliases": [
+    "Hazy pale",
+    "New England pale ale",
+    "NEPA",
+    "NEPA beer"
+   ]
+  },
+  {
+   "answer": "XPA",
+   "tier": 5,
+   "aliases": [
+    "Extra pale ale"
+   ]
+  },
+  {
+   "answer": "Strong lager",
+   "tier": 5,
+   "aliases": [
+    "Super lager",
+    "Super-strength lager",
+    "Strong lager beer",
+    "Super lager beer",
+    "Super-strength lager beer"
+   ]
+  },
+  {
+   "answer": "Australian pale ale",
+   "tier": 5,
+   "aliases": [
+    "Australian-style pale ale",
+    "Aussie pale ale"
+   ]
+  },
+  {
+   "answer": "Cold IPA",
+   "tier": 5,
+   "aliases": [
+    "Cold IPA beer"
+   ]
+  },
+  {
+   "answer": "Sour IPA",
+   "tier": 5,
+   "aliases": [
+    "Sour IPA beer"
+   ]
+  },
+  {
+   "answer": "Smoked porter",
+   "tier": 5,
+   "aliases": [
+    "Smoke porter",
+    "Smoked porter beer",
+    "Smoke porter beer"
+   ]
+  },
+  {
+   "answer": "Imperial porter",
+   "tier": 5,
+   "aliases": [
+    "Imperial porter beer"
+   ]
+  },
+  {
+   "answer": "Tropical stout",
+   "tier": 5,
+   "aliases": [
+    "Tropical stout beer"
+   ]
+  },
+  {
+   "answer": "Czech dark lager",
+   "tier": 5,
+   "aliases": [
+    "Tmavé",
+    "Tmavý ležák",
+    "Czech dark",
+    "Czech dark lager beer",
+    "Tmavé beer",
+    "Tmavý ležák beer",
+    "Czech dark beer"
+   ]
+  },
+  {
+   "answer": "Czech amber lager",
+   "tier": 5,
+   "aliases": [
+    "Polotmavé",
+    "Polotmavý ležák",
+    "Czech amber",
+    "Czech amber lager beer",
+    "Polotmavé beer",
+    "Polotmavý ležák beer",
+    "Czech amber beer"
+   ]
+  },
+  {
+   "answer": "Pre-Prohibition lager",
+   "tier": 5,
+   "aliases": [
+    "Classic American pilsner",
+    "Pre-Prohibition pilsner",
+    "Pre-Pro lager",
+    "Pre-Prohibition lager beer",
+    "Classic American pilsner beer",
+    "Pre-Prohibition pilsner beer",
+    "Pre-Pro lager beer"
+   ]
+  },
+  {
+   "answer": "Kentucky common",
+   "tier": 5,
+   "aliases": [
+    "Kentucky common beer"
+   ]
+  },
+  {
+   "answer": "Catharina sour",
+   "tier": 5,
+   "aliases": [
+    "Catharina",
+    "Catharina sour beer",
+    "Catharina beer"
+   ]
+  },
+  {
+   "answer": "Italian grape ale",
+   "tier": 5,
+   "aliases": [
+    "IGA",
+    "Grape ale"
+   ]
+  },
+  {
+   "answer": "Australian sparkling ale",
+   "tier": 5,
+   "aliases": [
+    "Sparkling ale"
+   ]
+  },
+  {
+   "answer": "Lichtenhainer",
+   "tier": 5,
+   "aliases": [
+    "Lichtenhainer beer"
+   ]
+  },
+  {
+   "answer": "Grodziskie",
+   "tier": 5,
+   "aliases": [
+    "Grätzer",
+    "Piwo Grodziskie",
+    "Grodzisz",
+    "Grodziskie beer",
+    "Grätzer beer",
+    "Piwo Grodziskie beer",
+    "Grodzisz beer"
+   ]
+  },
+  {
+   "answer": "Gruit",
+   "tier": 5,
+   "aliases": [
+    "Gruit ale"
+   ]
+  },
+  {
+   "answer": "Steinbier",
+   "tier": 5,
+   "aliases": [
+    "Stone beer"
+   ]
+  },
+  {
+   "answer": "Sorghum beer",
+   "tier": 5,
+   "aliases": [
+    "Umqombothi",
+    "Umqombothi beer",
+    "Sorghum",
+    "Opaque beer",
+    "Pito",
+    "Burukutu",
+    "Dolo",
+    "Merissa"
+   ]
+  },
+  {
+   "answer": "Faro",
+   "tier": 5,
+   "aliases": [
+    "Faro beer"
+   ]
+  },
+  {
+   "answer": "Grisette",
+   "tier": 5,
+   "aliases": [
+    "Grisette beer"
+   ]
+  },
+  {
+   "answer": "Bière brut",
+   "tier": 5,
+   "aliases": [
+    "Bière de Champagne",
+    "Champagne beer"
+   ]
+  },
+  {
+   "answer": "Landbier",
+   "tier": 5
+  },
+  {
+   "answer": "Sticke Alt",
+   "tier": 5,
+   "aliases": [
+    "Sticke",
+    "Sticke altbier",
+    "Sticke Alt beer",
+    "Sticke beer"
+   ]
+  },
+  {
+   "answer": "Small beer",
+   "tier": 5,
+   "aliases": [
+    "Small ale"
+   ]
+  },
+  {
+   "answer": "Gotlandsdricka",
+   "tier": 5,
+   "aliases": [
+    "Gotland ale",
+    "Gotlandsdricka beer"
+   ]
+  },
+  {
+   "answer": "Chilli beer",
+   "tier": 5,
+   "aliases": [
+    "Chili beer"
+   ]
+  },
+  {
+   "answer": "Dry beer",
+   "tier": 5,
+   "aliases": [
+    "Karakuchi",
+    "Karakuchi beer"
+   ]
+  },
+  {
+   "answer": "Ice beer",
+   "tier": 5,
+   "aliases": [
+    "Ice lager",
+    "Ice lager beer"
+   ]
+  },
+  {
+   "answer": "Wet hop ale",
+   "tier": 5,
+   "aliases": [
+    "Fresh hop ale",
+    "Harvest ale",
+    "Green hop beer",
+    "Wet hop beer"
+   ]
+  },
+  {
+   "answer": "Tella",
+   "tier": 5,
+   "aliases": [
+    "Talla",
+    "Tella beer",
+    "Talla beer"
+   ]
+  },
+  {
+   "answer": "Rice beer",
+   "tier": 5,
+   "aliases": [
+    "Handia",
+    "Hadia",
+    "Apong",
+    "Zutho",
+    "Handia beer",
+    "Hadia beer",
+    "Apong beer",
+    "Zutho beer"
+   ]
+  },
+  {
+   "answer": "Millet beer",
+   "tier": 5,
+   "aliases": [
+    "Tongba",
+    "Chhaang",
+    "Chhang",
+    "Pombe",
+    "Tongba beer",
+    "Chhaang beer",
+    "Chhang beer",
+    "Pombe beer"
+   ]
+  },
+  {
+   "answer": "Imperial pilsner",
+   "tier": 5,
+   "aliases": [
+    "Imperial pils",
+    "Imperial lager",
+    "Imperial pilsner beer",
+    "Imperial pils beer",
+    "Imperial lager beer"
+   ]
+  },
+  {
+   "answer": "Dinkelbier",
+   "tier": 5,
+   "aliases": [
+    "Spelt beer"
+   ]
+  },
+  {
+   "answer": "Leichtbier",
+   "tier": 5
+  },
+  {
+   "answer": "Rotbier",
+   "tier": 5
+  },
+  {
+   "answer": "Dampfbier",
+   "tier": 5
+  },
+  {
+   "answer": "Bière de Mars",
+   "tier": 5
+  },
+  {
+   "answer": "Broyhan",
+   "tier": 5,
+   "aliases": [
+    "Broyhan beer"
+   ]
+  },
+  {
+   "answer": "Adambier",
+   "tier": 5
+  },
+  {
+   "answer": "Mumme",
+   "tier": 5,
+   "aliases": [
+    "Braunschweiger Mumme",
+    "Mumme beer",
+    "Braunschweiger Mumme beer"
+   ]
+  },
+  {
+   "answer": "Koyt",
+   "tier": 5,
+   "aliases": [
+    "Kuit",
+    "Kuyt",
+    "Koyt beer",
+    "Kuit beer",
+    "Kuyt beer"
+   ]
+  },
+  {
+   "answer": "Norwegian farmhouse ale",
+   "tier": 5,
+   "aliases": [
+    "Kveik",
+    "Kveik ale",
+    "Kornøl",
+    "Maltøl",
+    "Stjørdalsøl",
+    "Kveik beer",
+    "Kornøl beer",
+    "Maltøl beer",
+    "Stjørdalsøl beer"
+   ]
+  },
+  {
+   "answer": "Happoshu",
+   "tier": 5,
+   "aliases": [
+    "Happoshu beer"
+   ]
+  },
+  {
+   "answer": "Banana beer",
+   "tier": 5,
+   "aliases": [
+    "Urwagwa",
+    "Mbege",
+    "Urwagwa beer",
+    "Mbege beer"
+   ]
+  },
+  {
+   "answer": "Braggot",
+   "tier": 5,
+   "aliases": [
+    "Bragot",
+    "Braggot beer",
+    "Bragot beer"
+   ]
+  },
+  {
+   "answer": "Dorada Pampeana",
+   "tier": 5,
+   "aliases": [
+    "Dorada Pampeana beer"
+   ]
+  },
+  {
+   "answer": "IPA Argenta",
+   "tier": 5,
+   "aliases": [
+    "IPA Argenta beer"
+   ]
+  },
+  {
+   "answer": "Pre-Prohibition porter",
+   "tier": 5,
+   "aliases": [
+    "Pre-Prohibition porter beer"
+   ]
+  },
+  {
+   "answer": "Pacific ale",
+   "tier": 5,
+   "aliases": [
+    "Pacific-style ale"
+   ]
+  },
+  {
+   "answer": "Tesgüino",
+   "tier": 5,
+   "aliases": [
+    "Tiswin"
+   ]
+  },
+  {
+   "answer": "Sahti",
+   "tier": 5,
+   "aliases": [
+    "Sahti beer"
+   ]
+  },
+  {
+   "answer": "Zoigl",
+   "tier": 5,
+   "aliases": [
+    "Zoiglbier",
+    "Zoigl beer"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Food",
+   "aliases": [
+    "Soup",
+    "Ice cream",
+    "Jelly"
+   ],
+   "reason": "Food, not a drink."
+  },
+  {
+   "answer": "Drink",
+   "aliases": [
+    "Drinks",
+    "Beverage",
+    "Liquid"
+   ],
+   "reason": "Which one? The deep wants a name."
+  },
+  {
+   "answer": "Petrol",
+   "aliases": [
+    "Oil",
+    "Bleach",
+    "Ink"
+   ],
+   "reason": "Not something anyone should drink."
+  }
+ ],
+ "section": "Brands"
+}

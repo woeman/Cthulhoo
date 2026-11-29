@@ -1,0 +1,43 @@
+id: accounting-shop-jobs
+text: Name a job in a shop or supermarket.
+flavor: The drowned supermarket is still staffed. The checkout beeps once an hour. Nobody is buying.
+rules: Any job or role done by people working in shops, supermarkets or shopping centres.
+section: Starters
+---
+1 Checkout operator | Cashier | Checkout | Check-out chick | Register | Till operator | Checkout person
+1 Shelf stacker | Stacking shelves | Shelf filler | Night filler | Restocker | Stocker | Filling shelves
+1 Manager | Store manager | Shop manager | Supervisor | Assistant manager | Department manager | Boss
+1 Shop assistant | Sales assistant | Retail assistant | Salesperson | Customer service | Shop worker
+1 Security guard | Security | Guard | Loss prevention
+1 Cleaner | Cleaning | Janitor
+2 Butcher | Baker | Deli worker | Deli | Bakery | Seafood counter | Fishmonger
+2 Trolley collector | Trolley pusher | Trolley boy | Collecting trolleys
+2 Online shopper | Personal shopper | Pick and pack | Order picker | Click and collect
+2 Delivery driver | Driver | Truck driver
+2 Visual merchandiser | Merchandiser | Window dresser | Display designer
+2 Buyer | Purchasing officer
+2 Florist | Fruit and veg | Produce worker | Greengrocer
+2 Pharmacist | Pharmacy assistant | Chemist
+2 Barista | Café worker | Food court worker
+2 Storeperson | Warehouse worker | Forklift driver | Receiving | Back dock
+2 Stocktaker | Stocktake | Inventory
+2 Service desk | Help desk | Returns | Customer service desk
+2 Self-checkout attendant | Self-serve assistant
+2 Accountant | Payroll | Bookkeeper | Admin
+2 HR | Human resources | Recruiter
+2 Area manager | Regional manager | Franchise owner | Owner
+2 Tech support | Genius Bar | IT
+2 Tailor | Dressmaker | Shoe repairer | Key cutter
+2 Mystery shopper :: Mystery shoppers are paid to shop like ordinary customers and then report back on service.
+2 Marketing | Advertising | Social media manager
+2 Optometrist | Hairdresser | Nail technician | Beauty therapist
+2 Car park attendant | Parking officer
+2 Santa | Easter bunny | Mascot
+2 Sign writer | Ticket writer | Price tagger | Labeller
+2 Apprentice | Trainee | Work experience student
+2 Bag packer | Packer | Bagger
+3 Category manager
+3 Planogram specialist | Space planner
+3 Shrinkage officer | Store detective
+6 Walker | Floor walker | Shopwalker :: A shopwalker once roamed the floor of big department stores in a suit, greeting customers and directing them to the right counter.
+x Customer | Shopper | Shoplifter :: They're in the shop, but they don't work there.

@@ -1,0 +1,48 @@
+id: law-sport-penalties
+text: Name something that gets a player penalised or sent off in sport.
+flavor: The drowned referee blows his whistle. Nothing comes out but bubbles. Name the offence anyway.
+rules: Any foul, offence or breach of the rules in any sport that leads to a penalty, free kick, card, suspension or dismissal.
+section: Foundations
+---
+1 Foul | Fouls | Fouling | Bad foul | Professional foul
+1 Handball | Touching the ball with your hand | Hand ball
+1 Offside | Off side | Being offside
+1 Tripping | Trip | Tripping someone
+1 Fighting | Punching | Hitting someone | Throwing punches | Brawl | Elbowing | Headbutt | Kicking someone
+1 Swearing at the referee | Arguing with the ref | Abusing the umpire | Dissent | Back-chat | Swearing at the ref | Swearing | Abusing the ref | Arguing with the referee
+2 High tackle | Head-high tackle | Tackling above the shoulders | Spear tackle | Dangerous tackle | Late tackle | Shoulder charge
+2 Holding | Holding the ball | Holding the man | Holding on
+2 Diving | Faking | Simulation | Staging | Faking an injury
+2 Red card | Yellow card | Two yellow cards | Sin bin | Sent off
+2 Pushing in the back | Push in the back | Pushing
+2 Throwing the ball | Throw | Illegal disposal | Throwing | Throwing it
+2 Stepping over the line | No ball | Overstepping | Foot fault | False start
+2 Too many players on the field | Too many on the field | Too many players
+2 Time wasting | Wasting time | Delay of game | Shot clock violation
+2 Double dribble | Travelling | Walking with the ball | Carrying | Three seconds
+2 Ball tampering | Sandpaper | Changing the ball :: In 2018, Australia's captain and vice-captain were banned for a year over ball tampering with sandpaper in Cape Town.
+2 Doping | Drugs | Failing a drug test | Taking steroids
+2 Match fixing | Spot fixing | Betting on games
+2 Obstruction | Blocking | Interference | Shepherding | Screening
+2 Slashing | High sticking | Hooking | Cross-checking | Icing | Boarding | Charging
+2 Unsportsmanlike conduct | Taunting | Sledging | Celebrating too much | Bad sportsmanship
+2 Biting | Spitting | Eye gouging | Hair pulling | Scratching
+2 Low blow | Hitting below the belt | Headlock | Head clash
+2 Interfering with play | Encroachment | Holding the opponent
+2 Hands in the ruck | Not releasing | Offside at the ruck | Lying on the ball
+2 Running too far | Running with the ball too far | Not bouncing it | Fifteen metres without bouncing
+2 Kicking it out on the full | Out on the full | Out of bounds | Ball out
+2 Touching the net | Net violation | Double hit | Lift
+2 Jumping the start | Breaking early | Early start | Jumping the gun
+2 Wrong uniform | Jewellery | Wearing jewellery | Wrong boots
+2 Bumping | Shoving | Rough play | Dangerous play | Reckless play
+2 Forward pass | Knock-on | Knock on
+2 Leg before wicket | LBW | Run out | Caught | Bowled | Stumped
+2 Hitting the ball twice | Double touch | Touching the ball twice
+2 Too many steps | Crossing the line | Leaving the court
+2 Contact | Too much contact | Unnecessary roughness
+3 Mankad :: Running out a batter who leaves the crease early is a "Mankad", after India's Vinoo Mankad, who did it to Australia's Bill Brown in 1947.
+3 Bodyline :: Bodyline was England's 1932–33 tactic of bowling fast at Australian batters' bodies; the laws were later changed to limit it.
+3 Third man in | Third player in
+6 Handling the ball in cricket | Obstructing the field :: Cricket had a dismissal called "handled the ball" until 2017; it was then folded into "obstructing the field".
+x Winning | Scoring | Goal | Try | Points :: That's rewarded, not penalised.

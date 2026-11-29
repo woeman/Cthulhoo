@@ -1,0 +1,1598 @@
+{
+ "id": "geography-famous-mountains",
+ "text": "Name a famous mountain.",
+ "category": "geography",
+ "flavor": "Snow on the summit, cloud on the ridge, a long way down on every side. The deep is a mountain upside down.",
+ "rules": "Any named mountain or peak, volcanoes included, but not a whole range.",
+ "answers": [
+  {
+   "answer": "Mount Everest",
+   "aliases": [
+    "Everest",
+    "Mt Everest",
+    "Sagarmatha",
+    "Chomolungma",
+    "Qomolangma",
+    "Mount Everist"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "K2",
+   "aliases": [
+    "Mount Godwin-Austen",
+    "Chhogori"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kilimanjaro",
+   "aliases": [
+    "Mount Kilimanjaro",
+    "Mt Kilimanjaro",
+    "Kilimanjiro",
+    "Kili"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mount Fuji",
+   "aliases": [
+    "Fuji",
+    "Mt Fuji",
+    "Fujisan",
+    "Fujiyama"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mount Kosciuszko",
+   "aliases": [
+    "Kosciuszko",
+    "Kosciusko",
+    "Mt Kosciuszko",
+    "Mount Kosciusko",
+    "Kozzie"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Matterhorn",
+   "aliases": [
+    "Monte Cervino",
+    "Mont Cervin"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mont Blanc",
+   "aliases": [
+    "Monte Bianco"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Uluru",
+   "aliases": [
+    "Ayers Rock"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mount Olympus",
+   "aliases": [
+    "Olympus",
+    "Mt Olympus"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Denali",
+   "aliases": [
+    "Mount McKinley",
+    "McKinley"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aconcagua",
+   "tier": 2
+  },
+  {
+   "answer": "Mount Elbrus",
+   "aliases": [
+    "Elbrus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vinson",
+   "aliases": [
+    "Mount Vinson",
+    "Vinson Massif"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Puncak Jaya",
+   "aliases": [
+    "Carstensz Pyramid",
+    "Carstensz"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mount Cook",
+   "aliases": [
+    "Aoraki",
+    "Aoraki Mount Cook",
+    "Mt Cook"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mount Kenya",
+   "tier": 2
+  },
+  {
+   "answer": "Mount Rainier",
+   "aliases": [
+    "Rainier",
+    "Tahoma"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mount St. Helens",
+   "aliases": [
+    "Mt St Helens",
+    "St Helens"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mount Rushmore",
+   "aliases": [
+    "Rushmore"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mount Whitney",
+   "aliases": [
+    "Whitney"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mount Etna",
+   "aliases": [
+    "Etna"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mount Vesuvius",
+   "aliases": [
+    "Vesuvius"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ben Nevis",
+   "tier": 2
+  },
+  {
+   "answer": "Snowdon",
+   "aliases": [
+    "Yr Wyddfa",
+    "Mount Snowdon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scafell Pike",
+   "aliases": [
+    "Scafell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Table Mountain",
+   "tier": 2
+  },
+  {
+   "answer": "Sugarloaf Mountain",
+   "aliases": [
+    "Sugarloaf",
+    "Pão de Açúcar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Corcovado",
+   "tier": 2
+  },
+  {
+   "answer": "Mount Sinai",
+   "aliases": [
+    "Sinai",
+    "Jabal Musa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mount Ararat",
+   "aliases": [
+    "Ararat",
+    "Agri Dagi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Annapurna",
+   "tier": 2
+  },
+  {
+   "answer": "Kangchenjunga",
+   "aliases": [
+    "Kanchenjunga",
+    "Kangchenjanga"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lhotse",
+   "tier": 2
+  },
+  {
+   "answer": "Makalu",
+   "tier": 2
+  },
+  {
+   "answer": "Cho Oyu",
+   "tier": 2
+  },
+  {
+   "answer": "Nanga Parbat",
+   "tier": 2
+  },
+  {
+   "answer": "Dhaulagiri",
+   "tier": 2
+  },
+  {
+   "answer": "Manaslu",
+   "tier": 2
+  },
+  {
+   "answer": "Eiger",
+   "tier": 2
+  },
+  {
+   "answer": "Jungfrau",
+   "tier": 2
+  },
+  {
+   "answer": "Mount Kailash",
+   "aliases": [
+    "Kailash"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mount Taranaki",
+   "aliases": [
+    "Taranaki",
+    "Mount Egmont",
+    "Egmont"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mount Ruapehu",
+   "aliases": [
+    "Ruapehu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mount Ngauruhoe",
+   "aliases": [
+    "Ngauruhoe",
+    "Mount Doom"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mount Wellington",
+   "aliases": [
+    "kunanyi",
+    "kunanyi Mount Wellington"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cradle Mountain",
+   "tier": 2
+  },
+  {
+   "answer": "Mount Buller",
+   "aliases": [
+    "Buller"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mount Hotham",
+   "aliases": [
+    "Hotham"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mount Warning",
+   "aliases": [
+    "Wollumbin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mount Tamborine",
+   "aliases": [
+    "Tamborine Mountain"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mount Hood",
+   "tier": 2
+  },
+  {
+   "answer": "Pikes Peak",
+   "tier": 2
+  },
+  {
+   "answer": "Half Dome",
+   "tier": 2
+  },
+  {
+   "answer": "El Capitan",
+   "tier": 2
+  },
+  {
+   "answer": "Mount Kinabalu",
+   "aliases": [
+    "Kinabalu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mount Pinatubo",
+   "aliases": [
+    "Pinatubo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Krakatoa",
+   "aliases": [
+    "Krakatau"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mount Tambora",
+   "aliases": [
+    "Tambora"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mount Zion",
+   "aliases": [
+    "Zion"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mount Tabor",
+   "aliases": [
+    "Tabor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mount of Olives",
+   "tier": 2
+  },
+  {
+   "answer": "Mount Erebus",
+   "aliases": [
+    "Erebus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mount Kirkpatrick",
+   "tier": 3
+  },
+  {
+   "answer": "Mount Logan",
+   "tier": 3
+  },
+  {
+   "answer": "Mount Robson",
+   "tier": 3
+  },
+  {
+   "answer": "Mount Saint Elias",
+   "aliases": [
+    "Mount St Elias"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mount Shasta",
+   "aliases": [
+    "Shasta"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mount Mitchell",
+   "tier": 3
+  },
+  {
+   "answer": "Mount Washington",
+   "tier": 3
+  },
+  {
+   "answer": "Mount Katahdin",
+   "aliases": [
+    "Katahdin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grand Teton",
+   "tier": 3
+  },
+  {
+   "answer": "Longs Peak",
+   "tier": 3
+  },
+  {
+   "answer": "Mount Elbert",
+   "tier": 3
+  },
+  {
+   "answer": "Mount Baker",
+   "tier": 3
+  },
+  {
+   "answer": "Mount Adams",
+   "tier": 3
+  },
+  {
+   "answer": "Mauna Kea",
+   "tier": 3
+  },
+  {
+   "answer": "Mauna Loa",
+   "tier": 3
+  },
+  {
+   "answer": "Kilauea",
+   "tier": 3
+  },
+  {
+   "answer": "Haleakalā",
+   "tier": 3
+  },
+  {
+   "answer": "Diamond Head",
+   "tier": 3
+  },
+  {
+   "answer": "Popocatépetl",
+   "aliases": [
+    "Popo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pico de Orizaba",
+   "aliases": [
+    "Citlaltépetl",
+    "Orizaba"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Iztaccíhuatl",
+   "tier": 3
+  },
+  {
+   "answer": "Chimborazo",
+   "tier": 3
+  },
+  {
+   "answer": "Cotopaxi",
+   "tier": 3
+  },
+  {
+   "answer": "Huascarán",
+   "tier": 3
+  },
+  {
+   "answer": "Ojos del Salado",
+   "tier": 3
+  },
+  {
+   "answer": "Illimani",
+   "tier": 3
+  },
+  {
+   "answer": "Fitz Roy",
+   "aliases": [
+    "Cerro Chaltén",
+    "Cerro Fitz Roy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cerro Torre",
+   "tier": 3
+  },
+  {
+   "answer": "Roraima",
+   "aliases": [
+    "Mount Roraima"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pico da Neblina",
+   "tier": 3
+  },
+  {
+   "answer": "Pico Duarte",
+   "tier": 3
+  },
+  {
+   "answer": "Blue Mountain Peak",
+   "tier": 3
+  },
+  {
+   "answer": "Mount Pelée",
+   "aliases": [
+    "Montagne Pelée"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mount Teide",
+   "aliases": [
+    "Teide",
+    "El Teide",
+    "Pico del Teide"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pico",
+   "aliases": [
+    "Mount Pico"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Monte Rosa",
+   "tier": 3
+  },
+  {
+   "answer": "Gran Paradiso",
+   "tier": 3
+  },
+  {
+   "answer": "Monte Viso",
+   "aliases": [
+    "Monviso"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dufourspitze",
+   "tier": 3
+  },
+  {
+   "answer": "Weisshorn",
+   "tier": 3
+  },
+  {
+   "answer": "Dom",
+   "tier": 3
+  },
+  {
+   "answer": "Mönch",
+   "tier": 3
+  },
+  {
+   "answer": "Piz Bernina",
+   "tier": 3
+  },
+  {
+   "answer": "Zugspitze",
+   "tier": 3
+  },
+  {
+   "answer": "Grossglockner",
+   "tier": 3
+  },
+  {
+   "answer": "Triglav",
+   "tier": 3
+  },
+  {
+   "answer": "Mount Parnassus",
+   "aliases": [
+    "Parnassus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mount Athos",
+   "aliases": [
+    "Athos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mount Ida",
+   "aliases": [
+    "Ida"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Musala",
+   "tier": 3
+  },
+  {
+   "answer": "Gerlach",
+   "aliases": [
+    "Gerlachovský štít"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rysy",
+   "tier": 3
+  },
+  {
+   "answer": "Mount Hekla",
+   "aliases": [
+    "Hekla"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eyjafjallajökull",
+   "aliases": [
+    "Eyjafjalla"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Galdhøpiggen",
+   "tier": 3
+  },
+  {
+   "answer": "Kebnekaise",
+   "tier": 3
+  },
+  {
+   "answer": "Aneto",
+   "tier": 3
+  },
+  {
+   "answer": "Mulhacén",
+   "tier": 3
+  },
+  {
+   "answer": "Montserrat",
+   "tier": 3
+  },
+  {
+   "answer": "Puy de Dôme",
+   "tier": 3
+  },
+  {
+   "answer": "Mont Ventoux",
+   "aliases": [
+    "Ventoux"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brocken",
+   "tier": 3
+  },
+  {
+   "answer": "Mount Stromboli",
+   "aliases": [
+    "Stromboli"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Carrauntoohil",
+   "aliases": [
+    "Carrantuohill"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Croagh Patrick",
+   "tier": 3
+  },
+  {
+   "answer": "Slieve Donard",
+   "tier": 3
+  },
+  {
+   "answer": "Helvellyn",
+   "tier": 3
+  },
+  {
+   "answer": "Skiddaw",
+   "tier": 3
+  },
+  {
+   "answer": "Pen y Fan",
+   "tier": 3
+  },
+  {
+   "answer": "Tryfan",
+   "tier": 3
+  },
+  {
+   "answer": "Cadair Idris",
+   "aliases": [
+    "Cader Idris"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Schiehallion",
+   "tier": 3
+  },
+  {
+   "answer": "Cairn Gorm",
+   "tier": 3
+  },
+  {
+   "answer": "Ben Macdui",
+   "tier": 3
+  },
+  {
+   "answer": "Ben Lomond",
+   "tier": 3
+  },
+  {
+   "answer": "Suilven",
+   "tier": 3
+  },
+  {
+   "answer": "Arthur's Seat",
+   "tier": 3
+  },
+  {
+   "answer": "Kazbek",
+   "aliases": [
+    "Mount Kazbek"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mount Damavand",
+   "aliases": [
+    "Damavand"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mount Hermon",
+   "aliases": [
+    "Hermon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mount Carmel",
+   "aliases": [
+    "Carmel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mount Nebo",
+   "aliases": [
+    "Nebo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jebel Toubkal",
+   "aliases": [
+    "Toubkal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mount Cameroon",
+   "tier": 3
+  },
+  {
+   "answer": "Ras Dashen",
+   "aliases": [
+    "Ras Dejen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mount Stanley",
+   "aliases": [
+    "Margherita Peak"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mount Meru",
+   "tier": 3
+  },
+  {
+   "answer": "Mount Nyiragongo",
+   "aliases": [
+    "Nyiragongo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thabana Ntlenyana",
+   "tier": 3
+  },
+  {
+   "answer": "Nanda Devi",
+   "tier": 3
+  },
+  {
+   "answer": "Kamet",
+   "tier": 3
+  },
+  {
+   "answer": "Ama Dablam",
+   "tier": 3
+  },
+  {
+   "answer": "Machapuchare",
+   "aliases": [
+    "Machhapuchchhre",
+    "Fishtail"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shishapangma",
+   "tier": 3
+  },
+  {
+   "answer": "Gasherbrum",
+   "tier": 3
+  },
+  {
+   "answer": "Broad Peak",
+   "tier": 3
+  },
+  {
+   "answer": "Rakaposhi",
+   "tier": 3
+  },
+  {
+   "answer": "Tirich Mir",
+   "tier": 3
+  },
+  {
+   "answer": "Ismoil Somoni",
+   "aliases": [
+    "Communism Peak",
+    "Pik Kommunizma"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lenin Peak",
+   "aliases": [
+    "Pik Lenin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Khan Tengri",
+   "tier": 3
+  },
+  {
+   "answer": "Jengish Chokusu",
+   "aliases": [
+    "Victory Peak",
+    "Pik Pobeda"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mount Tai",
+   "aliases": [
+    "Tai Shan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Huangshan",
+   "aliases": [
+    "Yellow Mountain",
+    "Mount Huang"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Emei Shan",
+   "aliases": [
+    "Mount Emei"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hua Shan",
+   "aliases": [
+    "Mount Hua"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mount Wutai",
+   "aliases": [
+    "Wutai Shan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yushan",
+   "aliases": [
+    "Jade Mountain"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hallasan",
+   "tier": 3
+  },
+  {
+   "answer": "Paektu",
+   "aliases": [
+    "Mount Paektu",
+    "Changbai",
+    "Baekdu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mount Apo",
+   "tier": 3
+  },
+  {
+   "answer": "Mount Mayon",
+   "aliases": [
+    "Mayon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mount Agung",
+   "aliases": [
+    "Agung"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mount Bromo",
+   "aliases": [
+    "Bromo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mount Merapi",
+   "aliases": [
+    "Merapi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mount Rinjani",
+   "aliases": [
+    "Rinjani"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Adam's Peak",
+   "aliases": [
+    "Sri Pada"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mount Wilhelm",
+   "tier": 3
+  },
+  {
+   "answer": "Mount Ossa",
+   "tier": 3
+  },
+  {
+   "answer": "Mount Townsend",
+   "tier": 3
+  },
+  {
+   "answer": "Mount Bogong",
+   "aliases": [
+    "Bogong"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mount Feathertop",
+   "aliases": [
+    "Feathertop"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mount Dandenong",
+   "tier": 3
+  },
+  {
+   "answer": "Mount Macedon",
+   "tier": 3
+  },
+  {
+   "answer": "Hanging Rock",
+   "tier": 3
+  },
+  {
+   "answer": "Federation Peak",
+   "tier": 3
+  },
+  {
+   "answer": "Frenchmans Cap",
+   "tier": 3
+  },
+  {
+   "answer": "Mount Barney",
+   "tier": 3
+  },
+  {
+   "answer": "Mount Bartle Frere",
+   "aliases": [
+    "Bartle Frere"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mount Kaputar",
+   "tier": 3
+  },
+  {
+   "answer": "Mount Coot-tha",
+   "aliases": [
+    "Coot-tha"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mount Lofty",
+   "tier": 3
+  },
+  {
+   "answer": "Mount Augustus",
+   "aliases": [
+    "Burringurrah"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bluff Knoll",
+   "tier": 3
+  },
+  {
+   "answer": "Mount Zeil",
+   "tier": 3
+  },
+  {
+   "answer": "Kata Tjuta",
+   "aliases": [
+    "The Olgas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mount Conner",
+   "tier": 3
+  },
+  {
+   "answer": "Pigeon House Mountain",
+   "aliases": [
+    "Didthul"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mount Gower",
+   "tier": 3
+  },
+  {
+   "answer": "Balls Pyramid",
+   "tier": 3
+  },
+  {
+   "answer": "Mount Aspiring",
+   "aliases": [
+    "Tititea"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mount Tongariro",
+   "aliases": [
+    "Tongariro"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mount Tasman",
+   "tier": 3
+  },
+  {
+   "answer": "Mount Victoria",
+   "tier": 3
+  },
+  {
+   "answer": "Rangitoto",
+   "tier": 3
+  },
+  {
+   "answer": "Mount Maunganui",
+   "aliases": [
+    "Mauao"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mount Eden",
+   "aliases": [
+    "Maungawhau"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Olympus Mons",
+   "aliases": [
+    "Mons Olympus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mount Tyree",
+   "tier": 4
+  },
+  {
+   "answer": "Mount Shinn",
+   "tier": 4
+  },
+  {
+   "answer": "Gunnbjørn Fjeld",
+   "tier": 4
+  },
+  {
+   "answer": "Mount Jackson",
+   "tier": 4
+  },
+  {
+   "answer": "Mount Sidley",
+   "tier": 4
+  },
+  {
+   "answer": "Mount Takahe",
+   "tier": 4
+  },
+  {
+   "answer": "Mount Terror",
+   "tier": 4
+  },
+  {
+   "answer": "Mount Lucania",
+   "tier": 4
+  },
+  {
+   "answer": "Mount Foraker",
+   "tier": 4
+  },
+  {
+   "answer": "Mount Hunter",
+   "tier": 4
+  },
+  {
+   "answer": "Mount Marcy",
+   "tier": 4
+  },
+  {
+   "answer": "Mount Saint Helena",
+   "tier": 4
+  },
+  {
+   "answer": "Mount Tamalpais",
+   "aliases": [
+    "Mount Tam"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mount Diablo",
+   "tier": 4
+  },
+  {
+   "answer": "Mount Monadnock",
+   "aliases": [
+    "Monadnock"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Stone Mountain",
+   "tier": 4
+  },
+  {
+   "answer": "Clingmans Dome",
+   "tier": 4
+  },
+  {
+   "answer": "Borah Peak",
+   "tier": 4
+  },
+  {
+   "answer": "Kings Peak",
+   "tier": 4
+  },
+  {
+   "answer": "Humphreys Peak",
+   "tier": 4
+  },
+  {
+   "answer": "Wheeler Peak",
+   "tier": 4
+  },
+  {
+   "answer": "Gannett Peak",
+   "tier": 4
+  },
+  {
+   "answer": "Granite Peak",
+   "tier": 4
+  },
+  {
+   "answer": "Harney Peak",
+   "aliases": [
+    "Black Elk Peak"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Devils Tower",
+   "aliases": [
+    "Bear Lodge"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mount Assiniboine",
+   "tier": 4
+  },
+  {
+   "answer": "Mount Edith Cavell",
+   "tier": 4
+  },
+  {
+   "answer": "Mount Columbia",
+   "tier": 4
+  },
+  {
+   "answer": "Tupungato",
+   "tier": 4
+  },
+  {
+   "answer": "Sajama",
+   "tier": 4
+  },
+  {
+   "answer": "Alpamayo",
+   "tier": 4
+  },
+  {
+   "answer": "Yerupajá",
+   "tier": 4
+  },
+  {
+   "answer": "Llullaillaco",
+   "tier": 4
+  },
+  {
+   "answer": "Monte Perdido",
+   "tier": 4
+  },
+  {
+   "answer": "Pic du Midi",
+   "tier": 4
+  },
+  {
+   "answer": "Barre des Écrins",
+   "tier": 4
+  },
+  {
+   "answer": "Grandes Jorasses",
+   "tier": 4
+  },
+  {
+   "answer": "Aiguille du Midi",
+   "tier": 4
+  },
+  {
+   "answer": "Dent Blanche",
+   "tier": 4
+  },
+  {
+   "answer": "Pilatus",
+   "tier": 4
+  },
+  {
+   "answer": "Rigi",
+   "tier": 4
+  },
+  {
+   "answer": "Säntis",
+   "tier": 4
+  },
+  {
+   "answer": "Titlis",
+   "tier": 4
+  },
+  {
+   "answer": "Marmolada",
+   "tier": 4
+  },
+  {
+   "answer": "Tre Cime",
+   "aliases": [
+    "Tre Cime di Lavaredo"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ortler",
+   "tier": 4
+  },
+  {
+   "answer": "Watzmann",
+   "tier": 4
+  },
+  {
+   "answer": "Dachstein",
+   "tier": 4
+  },
+  {
+   "answer": "Mount Lovćen",
+   "aliases": [
+    "Lovcen"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Olympus Cyprus",
+   "aliases": [
+    "Mount Olympus Troodos",
+    "Chionistra"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Aragats",
+   "tier": 4
+  },
+  {
+   "answer": "Uludağ",
+   "tier": 4
+  },
+  {
+   "answer": "Mount Erciyes",
+   "aliases": [
+    "Erciyes"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jabal Shams",
+   "tier": 4
+  },
+  {
+   "answer": "Jebel Musa",
+   "tier": 4
+  },
+  {
+   "answer": "Mount Elgon",
+   "aliases": [
+    "Elgon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mount Karisimbi",
+   "aliases": [
+    "Karisimbi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ol Doinyo Lengai",
+   "tier": 4
+  },
+  {
+   "answer": "Emi Koussi",
+   "tier": 4
+  },
+  {
+   "answer": "Mount Mulanje",
+   "aliases": [
+    "Sapitwa"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mount Yotei",
+   "aliases": [
+    "Yotei"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mount Tate",
+   "aliases": [
+    "Tateyama"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mount Kita",
+   "aliases": [
+    "Kitadake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mount Ontake",
+   "aliases": [
+    "Ontake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sakurajima",
+   "tier": 4
+  },
+  {
+   "answer": "Mount Aso",
+   "aliases": [
+    "Aso"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mount Unzen",
+   "aliases": [
+    "Unzen"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mount Takao",
+   "aliases": [
+    "Takao"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mount Hiei",
+   "aliases": [
+    "Hiei"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mount Koya",
+   "aliases": [
+    "Koyasan"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mount Bandai",
+   "aliases": [
+    "Bandai"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gangkhar Puensum",
+   "tier": 6,
+   "lore": "In Bhutan, perhaps the highest mountain never climbed, at about 7,570 m. Bhutan banned climbing peaks above 6,000 m in 1994, partly out of respect for local beliefs."
+  },
+  {
+   "answer": "Mount Thor",
+   "aliases": [
+    "Thor Peak"
+   ],
+   "tier": 6,
+   "lore": "A granite peak on Baffin Island with the greatest purely vertical drop on Earth: a sheer face of about 1,250 metres."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Mountain",
+   "aliases": [
+    "Mount",
+    "Peak",
+    "Hill",
+    "Summit",
+    "Volcano"
+   ],
+   "reason": "Which mountain? The deep wants a name."
+  },
+  {
+   "answer": "Himalayas",
+   "aliases": [
+    "Himalaya",
+    "Alps",
+    "Andes",
+    "Rockies",
+    "Rocky Mountains",
+    "Great Dividing Range",
+    "Snowy Mountains",
+    "Pyrenees",
+    "Urals",
+    "Atlas Mountains",
+    "Southern Alps"
+   ],
+   "reason": "A whole range. Which single peak?"
+  },
+  {
+   "answer": "Misty Mountain",
+   "aliases": [
+    "Lonely Mountain",
+    "Erebor",
+    "Mount Crumpit",
+    "Brokeback Mountain"
+   ],
+   "reason": "A mountain from story. Which one is real?"
+  }
+ ],
+ "section": "World"
+}

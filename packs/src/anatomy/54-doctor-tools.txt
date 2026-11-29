@@ -1,0 +1,48 @@
+id: anatomy-doctor-tools
+text: Name something a doctor uses.
+flavor: The ship's surgeon still makes rounds below deck. His bag is full of instruments. Some still shine.
+rules: Any tool, instrument, machine or supply that doctors or nurses commonly use to examine or treat patients.
+section: Medicine
+---
+1 Stethoscope | Stethescope | Steth
+1 Thermometer | Temperature gun | Ear thermometer
+1 Needle | Needles | Syringe | Injection | Injections | Vaccine | Jab
+1 Bandages | Bandage | Band-Aids | Bandaids | Plasters | Gauze | Dressings
+1 Blood pressure cuff | Blood pressure monitor | Blood pressure machine | Cuff
+1 Gloves | Rubber gloves | Medical gloves | Latex gloves | Mask | Masks | Face mask
+2 Scalpel | Scalpels | Surgical knife | Scissors | Forceps | Tweezers | Clamps
+2 Tongue depressor | Tongue stick | Paddle pop stick | Icy pole stick
+2 Otoscope | Ear light | Ear torch | Light | Torch | Penlight
+2 X-ray | X-ray machine | X-rays
+2 MRI | MRI machine | CT scan | CT scanner | Ultrasound | Scans
+2 Stretcher | Wheelchair | Crutches | Hospital bed | Bed
+2 Defibrillator | Defib | AED | Paddles | Shock paddles
+2 Prescription pad | Prescriptions | Computer | Medical records | Notes | Clipboard
+2 Medicine | Medicines | Tablets | Pills | Antibiotics | Drugs | Painkillers
+2 Reflex hammer | Little hammer | Knee hammer | Rubber hammer
+2 Stitches | Sutures | Thread | Staples | Steri-strips
+2 Drip | IV | IV drip | Cannula | Saline
+2 Oxygen mask | Oxygen | Ventilator | Breathing machine
+2 Scales | Weighing scales | Height chart | Tape measure
+2 Eye chart | Snellen chart | Eye test chart
+2 Pulse oximeter | Finger clip | Oximeter
+2 Heart monitor | ECG | EKG | Heart rate monitor
+2 Sling | Splint | Cast | Plaster cast | Neck brace
+2 Hand sanitiser | Antiseptic | Alcohol wipes | Swabs | Cotton wool | Cotton balls
+2 Microscope | Test tubes | Blood tests | Urine sample | Sample jars
+2 Gown | Scrubs | White coat | Lab coat
+2 Ice pack | Heat pack
+2 Glucose meter | Blood sugar tester | Finger prick
+2 Endoscope | Camera | Keyhole surgery tools | Laparoscope
+2 Spacer | Puffer | Inhaler | Nebuliser
+2 Speculum
+2 Anaesthetic | Gas | Laughing gas | Local anaesthetic
+2 Robot | Surgical robot | Da Vinci robot
+3 Ophthalmoscope | Eye light
+3 Tuning fork
+3 Sphygmomanometer :: The blood pressure cuff's full name, sphygmomanometer, mixes Greek for "pulse" with "measure".
+3 Laryngoscope
+3 Tourniquet
+3 Dermatoscope :: A dermatoscope is a lit magnifier doctors press against the skin to check moles for signs of melanoma.
+6 Pinard horn | Pinard stethoscope | Fetal stethoscope :: A Pinard horn is a wooden or metal trumpet midwives press to a pregnant belly to hear the baby's heartbeat; it dates from the 1890s.
+x Doctor | Nurse | Hospital | Patient :: Name what's in the bag.

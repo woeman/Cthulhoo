@@ -1,0 +1,246 @@
+{
+ "id": "geography-canadian-provinces",
+ "text": "Name a Canadian province or territory.",
+ "category": "geography",
+ "flavor": "Ten provinces, three territories, and a lot of cold water. The deep has a cousin under Hudson Bay.",
+ "rules": "Any of Canada's ten provinces or three territories, or a historical one, by name or common short form.",
+ "answers": [
+  {
+   "answer": "Ontario",
+   "aliases": [
+    "ON",
+    "Ont",
+    "Ontaria",
+    "Province of Ontario"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Quebec",
+   "aliases": [
+    "QC",
+    "Québec province",
+    "Province of Quebec",
+    "La Belle Province",
+    "Quebeck",
+    "Kebec",
+    "Quebek"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "British Columbia",
+   "aliases": [
+    "BC",
+    "Brit Columbia",
+    "British Colombia",
+    "Province of British Columbia"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Alberta",
+   "aliases": [
+    "AB",
+    "Alta",
+    "Albera"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nova Scotia",
+   "aliases": [
+    "NS",
+    "Nova Scocia",
+    "Nova Scotsia",
+    "Nouvelle-Écosse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Manitoba",
+   "aliases": [
+    "MB",
+    "Man.",
+    "Manatoba",
+    "Manitobah"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saskatchewan",
+   "aliases": [
+    "Sask",
+    "SK",
+    "Saskatchawan",
+    "Saskachewan",
+    "Saskatchewen",
+    "Saskatchwan",
+    "Saskachawan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "New Brunswick",
+   "aliases": [
+    "NB",
+    "Nouveau-Brunswick",
+    "New Brunswik"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Newfoundland and Labrador",
+   "aliases": [
+    "Newfoundland",
+    "Labrador",
+    "NL",
+    "Nfld",
+    "Newfie",
+    "The Rock",
+    "Newfoundland and Labador",
+    "Terre-Neuve-et-Labrador"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yukon",
+   "aliases": [
+    "Yukon Territory",
+    "YT",
+    "Yukon Territories"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Prince Edward Island",
+   "aliases": [
+    "PEI",
+    "PE",
+    "Prince Edward Isle",
+    "Île-du-Prince-Édouard",
+    "Prince Edwards Island"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Northwest Territories",
+   "aliases": [
+    "NWT",
+    "NT",
+    "Northwestern Territories",
+    "North West Territory"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nunavut",
+   "aliases": [
+    "NU",
+    "Nunavit",
+    "Nunavet",
+    "Nunuvut"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rupert's Land",
+   "tier": 6,
+   "lore": "A vast fur-trade territory owned by the Hudson's Bay Company, sold to Canada in 1870. Most of the prairie provinces were carved from it."
+  },
+  {
+   "answer": "Upper Canada",
+   "aliases": [
+    "Canada West"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Ontario's old name before 1867. The deep remembers the old maps. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Lower Canada",
+   "aliases": [
+    "Canada East"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Quebec's old name before 1867. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Acadia",
+   "aliases": [
+    "Acadie"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "The old French colony of the Maritimes, not a province. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Vancouver Island",
+   "aliases": [
+    "Cape Breton",
+    "Cape Breton Island"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "An island inside a province. The deep counts the province around it."
+    }
+   ]
+  },
+  {
+   "answer": "Dominion of Newfoundland",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A country of its own until 1949, now part of a province. Counted."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Toronto",
+   "aliases": [
+    "Montreal",
+    "Vancouver",
+    "Ottawa",
+    "Calgary",
+    "Edmonton",
+    "Winnipeg",
+    "Halifax"
+   ],
+   "reason": "A city, not a province. Which province is it in?"
+  },
+  {
+   "answer": "Alaska",
+   "aliases": [
+    "Greenland",
+    "Maine",
+    "Michigan",
+    "Washington"
+   ],
+   "reason": "Close to Canada, but not part of it."
+  },
+  {
+   "answer": "Canada",
+   "aliases": [
+    "Province",
+    "Territory",
+    "Maritimes",
+    "Prairies"
+   ],
+   "reason": "Which one? The deep wants a name."
+  }
+ ],
+ "section": "World"
+}

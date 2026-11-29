@@ -1,0 +1,510 @@
+{
+ "id": "marketing-game-shows",
+ "text": "Name a TV game show or quiz show.",
+ "category": "culture",
+ "flavor": "A spinning wheel, a buzzer and a host with perfect teeth. The deep's own quiz has a much longer final round.",
+ "rules": "Any television game show, quiz show or panel game, by its title.",
+ "answers": [
+  {
+   "answer": "Who Wants to Be a Millionaire?",
+   "aliases": [
+    "Millionaire"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Wheel of Fortune",
+   "tier": 1
+  },
+  {
+   "answer": "Family Feud",
+   "tier": 1
+  },
+  {
+   "answer": "Family Fortunes",
+   "tier": 1
+  },
+  {
+   "answer": "Jeopardy!",
+   "tier": 1
+  },
+  {
+   "answer": "The Price Is Right",
+   "tier": 1
+  },
+  {
+   "answer": "Deal or No Deal",
+   "tier": 1
+  },
+  {
+   "answer": "Hey Hey It's Saturday",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A variety show with Red Faces and more. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Sale of the Century",
+   "tier": 2
+  },
+  {
+   "answer": "The Chase",
+   "aliases": [
+    "The Chase Australia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hard Quiz",
+   "tier": 2
+  },
+  {
+   "answer": "Millionaire Hot Seat",
+   "aliases": [
+    "Hot Seat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pointless",
+   "tier": 2
+  },
+  {
+   "answer": "Countdown",
+   "tier": 2
+  },
+  {
+   "answer": "Letters and Numbers",
+   "tier": 2
+  },
+  {
+   "answer": "Mastermind",
+   "tier": 2
+  },
+  {
+   "answer": "University Challenge",
+   "tier": 2
+  },
+  {
+   "answer": "The Weakest Link",
+   "aliases": [
+    "You are the weakest link"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blockbusters",
+   "tier": 2
+  },
+  {
+   "answer": "Catchphrase",
+   "tier": 2
+  },
+  {
+   "answer": "The Crystal Maze",
+   "tier": 2
+  },
+  {
+   "answer": "Fort Boyard",
+   "tier": 2
+  },
+  {
+   "answer": "Gladiators",
+   "tier": 2
+  },
+  {
+   "answer": "Minute to Win It",
+   "tier": 2
+  },
+  {
+   "answer": "Wipeout",
+   "tier": 2
+  },
+  {
+   "answer": "Takeshi's Castle",
+   "tier": 2
+  },
+  {
+   "answer": "Ninja Warrior",
+   "aliases": [
+    "Australian Ninja Warrior",
+    "American Ninja Warrior",
+    "Sasuke"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Cube",
+   "tier": 2
+  },
+  {
+   "answer": "Tipping Point",
+   "tier": 2
+  },
+  {
+   "answer": "Eggheads",
+   "tier": 2
+  },
+  {
+   "answer": "Only Connect",
+   "tier": 2
+  },
+  {
+   "answer": "QI",
+   "tier": 2
+  },
+  {
+   "answer": "Taskmaster",
+   "tier": 2
+  },
+  {
+   "answer": "Spicks and Specks",
+   "tier": 2
+  },
+  {
+   "answer": "Talkin' 'Bout Your Generation",
+   "tier": 2
+  },
+  {
+   "answer": "Have You Been Paying Attention?",
+   "aliases": [
+    "HYBPA"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thank God You're Here",
+   "tier": 2
+  },
+  {
+   "answer": "Celebrity Name Game",
+   "aliases": [
+    "Name Game"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "1 vs 100",
+   "aliases": [
+    "One vs One Hundred"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Are You Smarter Than a 5th Grader?",
+   "aliases": [
+    "Are You Smarter Than a Fifth Grader"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Million Pound Drop",
+   "tier": 3
+  },
+  {
+   "answer": "The Million Dollar Drop",
+   "tier": 3
+  },
+  {
+   "answer": "Hollywood Squares",
+   "tier": 3
+  },
+  {
+   "answer": "Celebrity Squares",
+   "tier": 3
+  },
+  {
+   "answer": "The Newlywed Game",
+   "tier": 3
+  },
+  {
+   "answer": "The Dating Game",
+   "tier": 3
+  },
+  {
+   "answer": "Perfect Match",
+   "tier": 3
+  },
+  {
+   "answer": "Blind Date",
+   "tier": 3
+  },
+  {
+   "answer": "Supermarket Sweep",
+   "tier": 3
+  },
+  {
+   "answer": "Big Brother",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A reality show more than a game show, but someone wins. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Survivor",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A reality contest with a prize. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Temptation",
+   "tier": 3
+  },
+  {
+   "answer": "It's a Knockout",
+   "tier": 3
+  },
+  {
+   "answer": "Child's Play",
+   "aliases": [
+    "Celebrity Child's Play"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Krypton Factor",
+   "tier": 3
+  },
+  {
+   "answer": "Bullseye",
+   "tier": 3
+  },
+  {
+   "answer": "Blankety Blanks",
+   "tier": 3,
+   "aliases": [
+    "Blankety Blank"
+   ]
+  },
+  {
+   "answer": "The Match Game",
+   "tier": 3
+  },
+  {
+   "answer": "A Question of Sport",
+   "tier": 3
+  },
+  {
+   "answer": "Would I Lie to You?",
+   "tier": 3
+  },
+  {
+   "answer": "8 Out of 10 Cats",
+   "aliases": [
+    "8 Out of 10 Cats Does Countdown"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Never Mind the Buzzcocks",
+   "tier": 3
+  },
+  {
+   "answer": "Have I Got News for You",
+   "tier": 3
+  },
+  {
+   "answer": "Mock the Week",
+   "tier": 3
+  },
+  {
+   "answer": "Whose Line Is It Anyway?",
+   "tier": 4
+  },
+  {
+   "answer": "The Masked Singer",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A singing contest rather than a quiz, but there are guesses. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Shafted",
+   "tier": 4
+  },
+  {
+   "answer": "Golden Balls",
+   "tier": 4
+  },
+  {
+   "answer": "The Bank Job",
+   "tier": 4
+  },
+  {
+   "answer": "The Wall",
+   "tier": 4
+  },
+  {
+   "answer": "Tenable",
+   "tier": 4
+  },
+  {
+   "answer": "Impossible",
+   "tier": 4
+  },
+  {
+   "answer": "The 1% Club",
+   "tier": 4
+  },
+  {
+   "answer": "Lingo",
+   "tier": 4
+  },
+  {
+   "answer": "Press Your Luck",
+   "aliases": [
+    "Whammy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Beat the Chasers",
+   "tier": 4
+  },
+  {
+   "answer": "Who Dares Wins",
+   "tier": 4
+  },
+  {
+   "answer": "Hole in the Wall",
+   "tier": 4
+  },
+  {
+   "answer": "Squid Game: The Challenge",
+   "tier": 4
+  },
+  {
+   "answer": "The $64,000 Question",
+   "aliases": [
+    "The 64000 Dollar Question",
+    "Sixty-Four Thousand Dollar Question"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Twenty-One",
+   "tier": 3
+  },
+  {
+   "answer": "What's My Line?",
+   "tier": 3
+  },
+  {
+   "answer": "To Tell the Truth",
+   "tier": 3
+  },
+  {
+   "answer": "The Generation Game",
+   "tier": 3
+  },
+  {
+   "answer": "Bob's Full House",
+   "tier": 3
+  },
+  {
+   "answer": "3-2-1",
+   "aliases": [
+    "Three Two One",
+    "Dusty Bin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Going for Gold",
+   "tier": 3
+  },
+  {
+   "answer": "Fifteen to One",
+   "tier": 3
+  },
+  {
+   "answer": "Strike It Lucky",
+   "tier": 3
+  },
+  {
+   "answer": "Strike It Rich",
+   "tier": 3
+  },
+  {
+   "answer": "The Golden Shot",
+   "tier": 3
+  },
+  {
+   "answer": "Pick a Box",
+   "aliases": [
+    "Bob and Dolly Dyer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Man O Man",
+   "tier": 3
+  },
+  {
+   "answer": "The Mole",
+   "tier": 3
+  },
+  {
+   "answer": "Russian Roulette",
+   "tier": 3
+  },
+  {
+   "answer": "Card Sharks",
+   "tier": 3
+  },
+  {
+   "answer": "Play Your Cards Right",
+   "tier": 3
+  },
+  {
+   "answer": "Concentration",
+   "tier": 3
+  },
+  {
+   "answer": "Password",
+   "tier": 3
+  },
+  {
+   "answer": "Pyramid",
+   "tier": 3,
+   "aliases": [
+    "The $10,000 Pyramid"
+   ]
+  },
+  {
+   "answer": "Win, Lose or Draw",
+   "tier": 3
+  },
+  {
+   "answer": "Information Please",
+   "tier": 6,
+   "lore": "A 1938 American radio quiz where listeners sent questions to stump a panel of experts, and were paid if they won."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Game show",
+   "aliases": [
+    "Quiz",
+    "Quiz show",
+    "TV show",
+    "Show",
+    "Host",
+    "Buzzer",
+    "Prize",
+    "Contestant"
+   ],
+   "reason": "Which show? The deep wants a title."
+  }
+ ],
+ "section": "Promotion"
+}

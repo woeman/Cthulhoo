@@ -1,0 +1,1089 @@
+{
+ "id": "languages-internet-terms",
+ "text": "Name an internet term.",
+ "category": "science",
+ "flavor": "Signals racing through cables on the seafloor, billions every second. Some of them never arrive.",
+ "rules": "Any word, abbreviation or slang used about the internet, the web, email, networks or online life. Brand names do not count.",
+ "answers": [
+  {
+   "answer": "Website",
+   "aliases": [
+    "Site"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Email",
+   "aliases": [
+    "Electronic mail"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Wi-Fi",
+   "aliases": [
+    "Wireless"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Download",
+   "aliases": [
+    "Downloading"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Upload",
+   "aliases": [
+    "Uploading"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Browser",
+   "aliases": [
+    "Web browser"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Password",
+   "aliases": [
+    "Passwords"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Link",
+   "aliases": [
+    "Hyperlink",
+    "Links"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Search engine",
+   "tier": 1
+  },
+  {
+   "answer": "Social media",
+   "tier": 1
+  },
+  {
+   "answer": "URL",
+   "aliases": [
+    "Web address",
+    "Address"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Domain",
+   "aliases": [
+    "Domain name",
+    "Dot com",
+    ".com"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Homepage",
+   "tier": 2
+  },
+  {
+   "answer": "Webpage",
+   "aliases": [
+    "Page"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Server",
+   "aliases": [
+    "Web server"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Router",
+   "aliases": [
+    "Modem"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Broadband",
+   "aliases": [
+    "NBN"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bandwidth",
+   "tier": 2
+  },
+  {
+   "answer": "Streaming",
+   "aliases": [
+    "Stream"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cloud",
+   "aliases": [
+    "Cloud storage"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spam",
+   "aliases": [
+    "Junk mail"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Virus",
+   "aliases": [
+    "Computer virus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Malware",
+   "tier": 2
+  },
+  {
+   "answer": "Phishing",
+   "tier": 2
+  },
+  {
+   "answer": "Hacker",
+   "aliases": [
+    "Hacking",
+    "Hack"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Firewall",
+   "tier": 2
+  },
+  {
+   "answer": "Cookie",
+   "aliases": [
+    "Cookies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cache",
+   "tier": 2
+  },
+  {
+   "answer": "App",
+   "aliases": [
+    "Apps"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blog",
+   "aliases": [
+    "Blogger",
+    "Blogging"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vlog",
+   "aliases": [
+    "Vlogger"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Podcast",
+   "tier": 2
+  },
+  {
+   "answer": "Meme",
+   "aliases": [
+    "Memes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "GIF",
+   "tier": 2
+  },
+  {
+   "answer": "Emoji",
+   "aliases": [
+    "Emojis",
+    "Emoticon",
+    "Smiley"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hashtag",
+   "aliases": [
+    "#"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Selfie",
+   "tier": 2
+  },
+  {
+   "answer": "Viral",
+   "aliases": [
+    "Go viral",
+    "Gone viral"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Influencer",
+   "tier": 2
+  },
+  {
+   "answer": "Troll",
+   "aliases": [
+    "Trolling",
+    "Internet troll"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Online",
+   "aliases": [
+    "Offline"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Login",
+   "aliases": [
+    "Sign in",
+    "Log out",
+    "Sign up"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Username",
+   "aliases": [
+    "Handle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Profile",
+   "aliases": [
+    "Profile picture",
+    "Avatar",
+    "PFP"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Post",
+   "aliases": [
+    "Posts",
+    "Posting"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Like",
+   "aliases": [
+    "Likes",
+    "Thumbs up"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Comment",
+   "aliases": [
+    "Comments",
+    "Comment section"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Follow",
+   "aliases": [
+    "Follower",
+    "Followers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Share",
+   "aliases": [
+    "Reshare"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "HTML",
+   "tier": 3
+  },
+  {
+   "answer": "HTTP",
+   "aliases": [
+    "HTTPS"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "IP address",
+   "aliases": [
+    "IP"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "DNS",
+   "tier": 3
+  },
+  {
+   "answer": "ISP",
+   "aliases": [
+    "Internet service provider"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ethernet",
+   "tier": 3
+  },
+  {
+   "answer": "LAN",
+   "aliases": [
+    "WAN",
+    "Local area network"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "VPN",
+   "tier": 3
+  },
+  {
+   "answer": "Hotspot",
+   "aliases": [
+    "Mobile hotspot"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "4G",
+   "aliases": [
+    "5G",
+    "Mobile data"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fibre",
+   "aliases": [
+    "Fiber",
+    "Fibre optic",
+    "Fibre to the node",
+    "FTTP"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ping",
+   "tier": 3
+  },
+  {
+   "answer": "Lag",
+   "aliases": [
+    "Latency"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Buffering",
+   "aliases": [
+    "Buffer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Packet",
+   "aliases": [
+    "Data packet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Protocol",
+   "tier": 3
+  },
+  {
+   "answer": "TCP/IP",
+   "aliases": [
+    "TCP",
+    "IP protocol"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Data centre",
+   "aliases": [
+    "Data center"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Undersea cable",
+   "aliases": [
+    "Submarine cable"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hosting",
+   "aliases": [
+    "Web hosting"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Inbox",
+   "tier": 3
+  },
+  {
+   "answer": "Attachment",
+   "tier": 3
+  },
+  {
+   "answer": "CC",
+   "aliases": [
+    "BCC"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Reply all",
+   "tier": 3
+  },
+  {
+   "answer": "Subject line",
+   "tier": 3
+  },
+  {
+   "answer": "Forward",
+   "aliases": [
+    "Fwd"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Newsletter",
+   "aliases": [
+    "Mailing list"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Unsubscribe",
+   "tier": 3
+  },
+  {
+   "answer": "Two-factor authentication",
+   "aliases": [
+    "2FA",
+    "MFA"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Captcha",
+   "aliases": [
+    "reCAPTCHA"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Encryption",
+   "aliases": [
+    "Encrypted",
+    "End-to-end encryption"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ransomware",
+   "tier": 3
+  },
+  {
+   "answer": "Trojan",
+   "aliases": [
+    "Trojan horse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Worm",
+   "tier": 3
+  },
+  {
+   "answer": "Spyware",
+   "aliases": [
+    "Adware"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bot",
+   "aliases": [
+    "Bots",
+    "Botnet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "DDoS",
+   "aliases": [
+    "Denial of service"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Scam",
+   "aliases": [
+    "Scammer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Catfish",
+   "aliases": [
+    "Catfishing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Doxxing",
+   "aliases": [
+    "Doxing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cyberbullying",
+   "tier": 3
+  },
+  {
+   "answer": "Digital footprint",
+   "tier": 3
+  },
+  {
+   "answer": "Screen time",
+   "tier": 3
+  },
+  {
+   "answer": "Privacy settings",
+   "aliases": [
+    "Privacy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Clickbait",
+   "tier": 3
+  },
+  {
+   "answer": "Fake news",
+   "aliases": [
+    "Misinformation",
+    "Disinformation"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Algorithm",
+   "tier": 3
+  },
+  {
+   "answer": "Feed",
+   "aliases": [
+    "News feed"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Timeline",
+   "tier": 3
+  },
+  {
+   "answer": "Story",
+   "aliases": [
+    "Stories"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Reel",
+   "aliases": [
+    "Reels"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Livestream",
+   "aliases": [
+    "Going live"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Subscribe",
+   "aliases": [
+    "Subscriber",
+    "Subscribers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Unfollow",
+   "aliases": [
+    "Block",
+    "Mute"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "DM",
+   "aliases": [
+    "Direct message",
+    "PM",
+    "Private message"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tag",
+   "aliases": [
+    "Tagging"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mention",
+   "aliases": [
+    "At sign"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thread",
+   "tier": 3
+  },
+  {
+   "answer": "Forum",
+   "aliases": [
+    "Message board"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chat room",
+   "tier": 3
+  },
+  {
+   "answer": "Upvote",
+   "aliases": [
+    "Downvote"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Moderator",
+   "aliases": [
+    "Mod"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Netiquette",
+   "tier": 3
+  },
+  {
+   "answer": "Lurker",
+   "aliases": [
+    "Lurking"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Noob",
+   "aliases": [
+    "Newbie",
+    "N00b"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "LOL",
+   "tier": 3
+  },
+  {
+   "answer": "OMG",
+   "tier": 3
+  },
+  {
+   "answer": "BRB",
+   "tier": 3
+  },
+  {
+   "answer": "IRL",
+   "tier": 3
+  },
+  {
+   "answer": "TL;DR",
+   "tier": 3
+  },
+  {
+   "answer": "FOMO",
+   "tier": 3
+  },
+  {
+   "answer": "AFK",
+   "tier": 3
+  },
+  {
+   "answer": "IMO",
+   "aliases": [
+    "IMHO"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "FYI",
+   "tier": 3
+  },
+  {
+   "answer": "Rickroll",
+   "aliases": [
+    "Rickrolling"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spoiler",
+   "aliases": [
+    "Spoiler alert"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Unboxing",
+   "tier": 3
+  },
+  {
+   "answer": "Content creator",
+   "aliases": [
+    "Creator"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ratio",
+   "aliases": [
+    "Ratioed"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stan",
+   "tier": 3
+  },
+  {
+   "answer": "Cancel culture",
+   "aliases": [
+    "Cancelled"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Doomscrolling",
+   "tier": 3
+  },
+  {
+   "answer": "Binge-watch",
+   "aliases": [
+    "Binge watching"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wiki",
+   "tier": 3
+  },
+  {
+   "answer": "Search bar",
+   "aliases": [
+    "Address bar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tab",
+   "aliases": [
+    "Tabs",
+    "New tab"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bookmark",
+   "aliases": [
+    "Favourites"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pop-up",
+   "tier": 3
+  },
+  {
+   "answer": "Ad blocker",
+   "aliases": [
+    "Adblock"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Incognito",
+   "aliases": [
+    "Private browsing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Browser history",
+   "aliases": [
+    "History"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Refresh",
+   "aliases": [
+    "Reload"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Scroll",
+   "aliases": [
+    "Scrolling"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Click",
+   "aliases": [
+    "Clicking",
+    "Double click"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Error 404",
+   "aliases": [
+    "404",
+    "Page not found"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dark web",
+   "tier": 3
+  },
+  {
+   "answer": "Deep web",
+   "tier": 3
+  },
+  {
+   "answer": "World Wide Web",
+   "aliases": [
+    "WWW",
+    "The web"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Internet of things",
+   "aliases": [
+    "IoT"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Metaverse",
+   "tier": 3
+  },
+  {
+   "answer": "Cryptocurrency",
+   "aliases": [
+    "Crypto",
+    "Bitcoin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "NFT",
+   "tier": 3
+  },
+  {
+   "answer": "Blockchain",
+   "tier": 3
+  },
+  {
+   "answer": "Online shopping",
+   "aliases": [
+    "E-commerce"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Paywall",
+   "tier": 3
+  },
+  {
+   "answer": "Chatbot",
+   "tier": 3
+  },
+  {
+   "answer": "Generative AI",
+   "aliases": [
+    "AI chatbot"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Deepfake",
+   "aliases": [
+    "Deepfakes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "ARPANET",
+   "tier": 4
+  },
+  {
+   "answer": "Dial-up",
+   "tier": 4
+  },
+  {
+   "answer": "Bulletin board",
+   "aliases": [
+    "BBS"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Usenet",
+   "tier": 4
+  },
+  {
+   "answer": "Webring",
+   "tier": 4
+  },
+  {
+   "answer": "Information superhighway",
+   "tier": 4
+  },
+  {
+   "answer": "Cyberspace",
+   "tier": 4
+  },
+  {
+   "answer": "Netizen",
+   "tier": 4
+  },
+  {
+   "answer": "Flame war",
+   "aliases": [
+    "Flaming"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Slashdot effect",
+   "aliases": [
+    "Hug of death"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Godwin's law",
+   "tier": 4
+  },
+  {
+   "answer": "Poe's law",
+   "tier": 4
+  },
+  {
+   "answer": "Streisand effect",
+   "tier": 4
+  },
+  {
+   "answer": "Sock puppet",
+   "tier": 4
+  },
+  {
+   "answer": "Astroturfing",
+   "tier": 4
+  },
+  {
+   "answer": "Shadowban",
+   "tier": 4
+  },
+  {
+   "answer": "Eternal September",
+   "tier": 6,
+   "lore": "The idea that the internet's manners never recovered after AOL opened Usenet to the public in September 1993, a September that never ended."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Internet",
+   "aliases": [
+    "Computer",
+    "Phone",
+    "Laptop",
+    "Screen"
+   ],
+   "reason": "That is the thing itself. Which internet word?"
+  },
+  {
+   "answer": "Google",
+   "aliases": [
+    "Facebook",
+    "YouTube",
+    "Instagram",
+    "TikTok",
+    "Netflix",
+    "Amazon",
+    "Wikipedia",
+    "Snapchat"
+   ],
+   "reason": "A brand or site, not a general term."
+  }
+ ],
+ "section": "Word play"
+}

@@ -1,0 +1,1081 @@
+{
+ "id": "languages-dog-names",
+ "text": "Name a popular name for a pet dog.",
+ "category": "nature",
+ "flavor": "Called across the park at dusk, a name for a good dog. Down here, something answers to every name.",
+ "rules": "Any name people commonly give their pet dogs in Australia or elsewhere, including classic dog names and popular human names used for dogs.",
+ "answers": [
+  {
+   "answer": "Max",
+   "aliases": [
+    "Maxie",
+    "Maximus"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bella",
+   "aliases": [
+    "Bell"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Charlie",
+   "aliases": [
+    "Charley",
+    "Charli"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Buddy",
+   "aliases": [
+    "Bud"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lucy",
+   "aliases": [
+    "Lucie"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rex",
+   "tier": 1
+  },
+  {
+   "answer": "Fido",
+   "tier": 1
+  },
+  {
+   "answer": "Daisy",
+   "tier": 1
+  },
+  {
+   "answer": "Molly",
+   "aliases": [
+    "Mollie"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Coco",
+   "aliases": [
+    "Koko",
+    "Cocoa"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rover",
+   "tier": 2
+  },
+  {
+   "answer": "Spot",
+   "aliases": [
+    "Spotty"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lassie",
+   "tier": 2
+  },
+  {
+   "answer": "Bailey",
+   "aliases": [
+    "Baily"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Luna",
+   "tier": 2
+  },
+  {
+   "answer": "Ruby",
+   "tier": 2
+  },
+  {
+   "answer": "Rosie",
+   "aliases": [
+    "Rosy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Milo",
+   "aliases": [
+    "Mylo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Teddy",
+   "aliases": [
+    "Ted"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Archie",
+   "tier": 2
+  },
+  {
+   "answer": "Ollie",
+   "aliases": [
+    "Oliver"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oscar",
+   "tier": 2
+  },
+  {
+   "answer": "Toby",
+   "aliases": [
+    "Tobi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jack",
+   "tier": 2
+  },
+  {
+   "answer": "Jake",
+   "tier": 2
+  },
+  {
+   "answer": "Cooper",
+   "tier": 2
+  },
+  {
+   "answer": "Rocky",
+   "tier": 2
+  },
+  {
+   "answer": "Bear",
+   "aliases": [
+    "Bearsy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Duke",
+   "tier": 2
+  },
+  {
+   "answer": "Ralph",
+   "tier": 2
+  },
+  {
+   "answer": "Alfie",
+   "tier": 2
+  },
+  {
+   "answer": "Leo",
+   "tier": 2
+  },
+  {
+   "answer": "Lola",
+   "tier": 2
+  },
+  {
+   "answer": "Penny",
+   "tier": 2
+  },
+  {
+   "answer": "Maggie",
+   "tier": 2
+  },
+  {
+   "answer": "Sadie",
+   "tier": 2
+  },
+  {
+   "answer": "Stella",
+   "tier": 2
+  },
+  {
+   "answer": "Zoe",
+   "aliases": [
+    "Zoey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chloe",
+   "tier": 2
+  },
+  {
+   "answer": "Sophie",
+   "tier": 2
+  },
+  {
+   "answer": "Lily",
+   "aliases": [
+    "Lilly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Roxy",
+   "aliases": [
+    "Roxie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Honey",
+   "tier": 2
+  },
+  {
+   "answer": "Ginger",
+   "tier": 2
+  },
+  {
+   "answer": "Pepper",
+   "tier": 2
+  },
+  {
+   "answer": "Biscuit",
+   "tier": 2
+  },
+  {
+   "answer": "Bonnie",
+   "tier": 3
+  },
+  {
+   "answer": "Sasha",
+   "tier": 3
+  },
+  {
+   "answer": "Holly",
+   "tier": 3
+  },
+  {
+   "answer": "Millie",
+   "aliases": [
+    "Milly"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Willow",
+   "tier": 3
+  },
+  {
+   "answer": "Winnie",
+   "tier": 3
+  },
+  {
+   "answer": "Nala",
+   "tier": 3
+  },
+  {
+   "answer": "Bruno",
+   "tier": 2
+  },
+  {
+   "answer": "Buster",
+   "tier": 2
+  },
+  {
+   "answer": "Sam",
+   "aliases": [
+    "Sammy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Harley",
+   "tier": 3
+  },
+  {
+   "answer": "Diesel",
+   "tier": 3
+  },
+  {
+   "answer": "Zeus",
+   "tier": 3
+  },
+  {
+   "answer": "Tucker",
+   "tier": 3
+  },
+  {
+   "answer": "Tank",
+   "tier": 3
+  },
+  {
+   "answer": "Ziggy",
+   "tier": 3
+  },
+  {
+   "answer": "Murphy",
+   "tier": 3
+  },
+  {
+   "answer": "Louie",
+   "aliases": [
+    "Louis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Benji",
+   "aliases": [
+    "Benjy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Scooby",
+   "aliases": [
+    "Scooby-Doo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snoopy",
+   "tier": 2
+  },
+  {
+   "answer": "Lady",
+   "tier": 3
+  },
+  {
+   "answer": "Princess",
+   "tier": 2
+  },
+  {
+   "answer": "Patch",
+   "aliases": [
+    "Patches"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blue",
+   "aliases": [
+    "Bluey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Red",
+   "tier": 3
+  },
+  {
+   "answer": "Shadow",
+   "tier": 3
+  },
+  {
+   "answer": "Smokey",
+   "aliases": [
+    "Smoky"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lucky",
+   "tier": 2
+  },
+  {
+   "answer": "Scruffy",
+   "tier": 3
+  },
+  {
+   "answer": "Fluffy",
+   "tier": 3
+  },
+  {
+   "answer": "Bandit",
+   "tier": 3
+  },
+  {
+   "answer": "Sparky",
+   "tier": 3
+  },
+  {
+   "answer": "Ranger",
+   "tier": 3
+  },
+  {
+   "answer": "Champ",
+   "tier": 3
+  },
+  {
+   "answer": "Chief",
+   "tier": 3
+  },
+  {
+   "answer": "Boss",
+   "tier": 3
+  },
+  {
+   "answer": "Sarge",
+   "tier": 3
+  },
+  {
+   "answer": "Jessie",
+   "aliases": [
+    "Jess"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Abby",
+   "aliases": [
+    "Abbey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gracie",
+   "tier": 3
+  },
+  {
+   "answer": "Pippa",
+   "aliases": [
+    "Pip"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Poppy",
+   "tier": 2
+  },
+  {
+   "answer": "Peanut",
+   "tier": 3
+  },
+  {
+   "answer": "Nugget",
+   "tier": 3
+  },
+  {
+   "answer": "Muffin",
+   "tier": 3
+  },
+  {
+   "answer": "Cookie",
+   "tier": 3
+  },
+  {
+   "answer": "Pickles",
+   "tier": 3
+  },
+  {
+   "answer": "Waffles",
+   "tier": 3
+  },
+  {
+   "answer": "Mocha",
+   "tier": 3
+  },
+  {
+   "answer": "Hazel",
+   "tier": 3
+  },
+  {
+   "answer": "Marley",
+   "tier": 3
+  },
+  {
+   "answer": "Hugo",
+   "tier": 3
+  },
+  {
+   "answer": "Frankie",
+   "aliases": [
+    "Frank"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "George",
+   "tier": 3
+  },
+  {
+   "answer": "Henry",
+   "tier": 3
+  },
+  {
+   "answer": "Harry",
+   "tier": 3
+  },
+  {
+   "answer": "Freddie",
+   "aliases": [
+    "Fred"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bentley",
+   "tier": 3
+  },
+  {
+   "answer": "Gus",
+   "tier": 3
+  },
+  {
+   "answer": "Winston",
+   "tier": 3
+  },
+  {
+   "answer": "Otis",
+   "tier": 3
+  },
+  {
+   "answer": "Murray",
+   "tier": 3
+  },
+  {
+   "answer": "Banjo",
+   "tier": 3
+  },
+  {
+   "answer": "Ruffles",
+   "tier": 3
+  },
+  {
+   "answer": "Tilly",
+   "aliases": [
+    "Tillie"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mia",
+   "tier": 4
+  },
+  {
+   "answer": "Ellie",
+   "tier": 4
+  },
+  {
+   "answer": "Lulu",
+   "tier": 4
+  },
+  {
+   "answer": "Kiki",
+   "tier": 4
+  },
+  {
+   "answer": "Bindi",
+   "tier": 4
+  },
+  {
+   "answer": "Sheba",
+   "tier": 4
+  },
+  {
+   "answer": "Tess",
+   "aliases": [
+    "Tessa"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kira",
+   "aliases": [
+    "Kiara"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nova",
+   "tier": 4
+  },
+  {
+   "answer": "Ivy",
+   "tier": 4
+  },
+  {
+   "answer": "Olive",
+   "tier": 4
+  },
+  {
+   "answer": "Piper",
+   "tier": 4
+  },
+  {
+   "answer": "Maple",
+   "tier": 4
+  },
+  {
+   "answer": "Clover",
+   "tier": 4
+  },
+  {
+   "answer": "Juniper",
+   "tier": 4
+  },
+  {
+   "answer": "Mabel",
+   "tier": 4
+  },
+  {
+   "answer": "Dolly",
+   "tier": 4
+  },
+  {
+   "answer": "Betty",
+   "tier": 4
+  },
+  {
+   "answer": "Elsie",
+   "tier": 4
+  },
+  {
+   "answer": "Indie",
+   "aliases": [
+    "Indy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Remy",
+   "tier": 4
+  },
+  {
+   "answer": "Kobe",
+   "tier": 4
+  },
+  {
+   "answer": "Odie",
+   "tier": 4
+  },
+  {
+   "answer": "Rusty",
+   "tier": 4
+  },
+  {
+   "answer": "Dusty",
+   "tier": 4
+  },
+  {
+   "answer": "Sandy",
+   "tier": 4
+  },
+  {
+   "answer": "Goldie",
+   "tier": 4
+  },
+  {
+   "answer": "Brownie",
+   "tier": 4
+  },
+  {
+   "answer": "Blackie",
+   "tier": 4
+  },
+  {
+   "answer": "Snowy",
+   "tier": 4
+  },
+  {
+   "answer": "Ghost",
+   "tier": 4
+  },
+  {
+   "answer": "Storm",
+   "tier": 4
+  },
+  {
+   "answer": "Thunder",
+   "tier": 4
+  },
+  {
+   "answer": "Bolt",
+   "tier": 4
+  },
+  {
+   "answer": "Flash",
+   "tier": 4
+  },
+  {
+   "answer": "Rocket",
+   "tier": 4
+  },
+  {
+   "answer": "Dash",
+   "tier": 4
+  },
+  {
+   "answer": "Ace",
+   "tier": 4
+  },
+  {
+   "answer": "Hank",
+   "tier": 4
+  },
+  {
+   "answer": "Moose",
+   "tier": 4
+  },
+  {
+   "answer": "Rufus",
+   "tier": 4
+  },
+  {
+   "answer": "Barney",
+   "tier": 4
+  },
+  {
+   "answer": "Bingo",
+   "tier": 4
+  },
+  {
+   "answer": "Sully",
+   "tier": 4
+  },
+  {
+   "answer": "Simba",
+   "tier": 4
+  },
+  {
+   "answer": "Kona",
+   "tier": 4
+  },
+  {
+   "answer": "Koda",
+   "aliases": [
+    "Kodiak"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Thor",
+   "tier": 4
+  },
+  {
+   "answer": "Loki",
+   "tier": 4
+  },
+  {
+   "answer": "Apollo",
+   "tier": 4
+  },
+  {
+   "answer": "Atlas",
+   "tier": 4
+  },
+  {
+   "answer": "Ozzy",
+   "aliases": [
+    "Ozzie"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mack",
+   "aliases": [
+    "Mac"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bodhi",
+   "aliases": [
+    "Bodie"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Arlo",
+   "tier": 4
+  },
+  {
+   "answer": "Finn",
+   "tier": 4
+  },
+  {
+   "answer": "Jasper",
+   "tier": 4
+  },
+  {
+   "answer": "Rolo",
+   "tier": 4
+  },
+  {
+   "answer": "Taco",
+   "tier": 4
+  },
+  {
+   "answer": "Noodle",
+   "tier": 4
+  },
+  {
+   "answer": "Pumpkin",
+   "tier": 4
+  },
+  {
+   "answer": "Oreo",
+   "tier": 4
+  },
+  {
+   "answer": "Fudge",
+   "tier": 4
+  },
+  {
+   "answer": "Toffee",
+   "tier": 4
+  },
+  {
+   "answer": "Treacle",
+   "tier": 4
+  },
+  {
+   "answer": "Pudding",
+   "tier": 4
+  },
+  {
+   "answer": "Bubbles",
+   "tier": 4
+  },
+  {
+   "answer": "Jellybean",
+   "tier": 4
+  },
+  {
+   "answer": "Sausage",
+   "tier": 4
+  },
+  {
+   "answer": "Meatball",
+   "tier": 4
+  },
+  {
+   "answer": "Chewy",
+   "aliases": [
+    "Chewbacca"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Yoda",
+   "tier": 4
+  },
+  {
+   "answer": "Hooch",
+   "tier": 4
+  },
+  {
+   "answer": "Beethoven",
+   "tier": 4
+  },
+  {
+   "answer": "Marmaduke",
+   "tier": 4
+  },
+  {
+   "answer": "Clifford",
+   "tier": 4
+  },
+  {
+   "answer": "Pluto",
+   "tier": 4
+  },
+  {
+   "answer": "Goofy",
+   "tier": 4
+  },
+  {
+   "answer": "Gromit",
+   "tier": 4
+  },
+  {
+   "answer": "Toto",
+   "tier": 4
+  },
+  {
+   "answer": "Hachi",
+   "aliases": [
+    "Hachiko"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Red Dog",
+   "tier": 4
+  },
+  {
+   "answer": "Fang",
+   "tier": 4
+  },
+  {
+   "answer": "Snowball",
+   "tier": 4
+  },
+  {
+   "answer": "Spike",
+   "tier": 4
+  },
+  {
+   "answer": "Butch",
+   "tier": 4
+  },
+  {
+   "answer": "Killer",
+   "tier": 4
+  },
+  {
+   "answer": "Brutus",
+   "tier": 4
+  },
+  {
+   "answer": "Rambo",
+   "tier": 4
+  },
+  {
+   "answer": "Tyson",
+   "tier": 4
+  },
+  {
+   "answer": "Rocco",
+   "tier": 4
+  },
+  {
+   "answer": "Gizmo",
+   "tier": 4
+  },
+  {
+   "answer": "Pixie",
+   "tier": 4
+  },
+  {
+   "answer": "Peaches",
+   "tier": 4
+  },
+  {
+   "answer": "Sugar",
+   "tier": 4
+  },
+  {
+   "answer": "Candy",
+   "tier": 4
+  },
+  {
+   "answer": "Misty",
+   "tier": 4
+  },
+  {
+   "answer": "Angel",
+   "tier": 4
+  },
+  {
+   "answer": "Duchess",
+   "tier": 4
+  },
+  {
+   "answer": "Queenie",
+   "tier": 4
+  },
+  {
+   "answer": "Missy",
+   "tier": 4
+  },
+  {
+   "answer": "Trixie",
+   "tier": 4
+  },
+  {
+   "answer": "Sooty",
+   "tier": 4
+  },
+  {
+   "answer": "Smudge",
+   "tier": 4
+  },
+  {
+   "answer": "Freckles",
+   "tier": 4
+  },
+  {
+   "answer": "Dot",
+   "aliases": [
+    "Dotty"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Socks",
+   "tier": 4
+  },
+  {
+   "answer": "Mittens",
+   "tier": 4
+  },
+  {
+   "answer": "Bones",
+   "tier": 4
+  },
+  {
+   "answer": "Digger",
+   "tier": 4
+  },
+  {
+   "answer": "Scout",
+   "tier": 4
+  },
+  {
+   "answer": "Ringo",
+   "tier": 4
+  },
+  {
+   "answer": "Elvis",
+   "tier": 4
+  },
+  {
+   "answer": "Bowie",
+   "tier": 4
+  },
+  {
+   "answer": "Marlo",
+   "tier": 4
+  },
+  {
+   "answer": "Nipper",
+   "tier": 6,
+   "lore": "The dog in the His Master's Voice logo, head cocked at a gramophone. The real Nipper lived in Bristol in the 1880s."
+  },
+  {
+   "answer": "Pal",
+   "tier": 6,
+   "lore": "The collie who played Lassie in the first film, Lassie Come Home, in 1943. His sons and grandsons played her after him."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Dog",
+   "aliases": [
+    "Puppy",
+    "Pup",
+    "Doggo",
+    "Good boy",
+    "Good girl"
+   ],
+   "reason": "That is what it is, not its name. Which name?"
+  },
+  {
+   "answer": "Labrador",
+   "aliases": [
+    "Poodle",
+    "Beagle",
+    "Cavoodle",
+    "Staffy",
+    "Border collie"
+   ],
+   "reason": "A breed, not a name. Which name would you call?"
+  }
+ ],
+ "section": "Word play"
+}

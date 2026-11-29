@@ -1,0 +1,45 @@
+id: accounting-cafe-costs
+text: Name a cost of running a cafe.
+flavor: The cafe on the pier still opens every morning. The coffee is cold. The rent is due.
+rules: Any expense a cafe or small food business has to pay to keep running.
+section: The ledger
+---
+1 Rent | Lease | Rent for the shop
+1 Coffee beans | Coffee | Beans | Milk | Oat milk | Almond milk | Soy milk
+1 Wages | Staff | Paying staff | Baristas | Salaries | Pay | Employees
+1 Food | Ingredients | Groceries | Bread | Eggs | Bacon | Cakes | Avocados
+1 Electricity | Power | Power bill | Gas | Water | Utilities | Bills
+1 Coffee machine | Espresso machine | Grinder | Equipment
+2 Cups | Takeaway cups | Lids | Paper cups | Napkins | Straws | Packaging | Takeaway containers
+2 Insurance | Public liability insurance
+2 Superannuation | Super | Workers' compensation | Workers comp | Payroll tax
+2 Tax | GST | Income tax | BAS
+2 Cleaning | Cleaning products | Cleaners | Dishwasher | Washing up
+2 Repairs | Maintenance | Machine servicing | Fixing the coffee machine
+2 Furniture | Tables | Chairs | Fit-out | Decorations | Renovations
+2 Fridges | Ovens | Kitchen equipment | Toaster | Blender
+2 Licences | Permits | Food licence | Food business licence | Council fees | Health inspection
+2 Advertising | Marketing | Social media ads | Signs | Menus | Printing
+2 EFTPOS fees | Card fees | Merchant fees | Bank fees | Eftpos machine
+2 Accountant | Bookkeeper | Accounting software | Xero | MYOB | Point of sale | POS system | Software
+2 Internet | Wi-Fi | Phone | Phone bill
+2 Waste | Rubbish | Garbage | Bins | Waste collection | Recycling | Food waste
+2 Uber Eats fees | Delivery app fees | Commission | DoorDash fees | Menulog fees
+2 Sugar | Syrups | Chocolate | Tea | Chai | Hot chocolate | Spices
+2 Uniforms | Aprons
+2 Training | Barista training | Food safety training | RSA
+2 Loan repayments | Interest | Loans | Bank loan
+2 Pest control
+2 Music licence | Music | Spotify | Streaming licence
+2 Security | Alarm | Cameras
+2 Spoiled food | Wastage | Stock that goes off | Theft | Shrinkage
+2 Plants | Flowers | Décor
+2 Accounting fees | Legal fees | Lawyer
+2 Plumber | Electrician | Tradies
+2 Parking | Petrol | Delivery van
+2 Sick leave | Holiday pay | Penalty rates | Overtime
+3 Depreciation | Depreciation of equipment
+3 Outgoings | Council rates | Land tax
+3 Grease trap | Grease trap cleaning
+6 Footpath dining permit | Outdoor dining permit | Footway licence | Footpath licence :: Councils charge cafes a fee to put tables and chairs on the footpath; many call it an outdoor dining permit.
+x Customers | Profit | Sales | Money :: That's coming in, not going out.

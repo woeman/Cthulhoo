@@ -1,0 +1,779 @@
+{
+ "id": "marketing-reality-tv-shows",
+ "text": "Name a reality TV show.",
+ "category": "culture",
+ "flavor": "Cameras in every corner, confessions to the lens. Down here, something is always watching too.",
+ "rules": "Any reality, competition or fly-on-the-wall TV series, from any country, by its usual title.",
+ "answers": [
+  {
+   "answer": "Survivor",
+   "aliases": [
+    "Australian Survivor",
+    "Survivor Australia"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Big Brother",
+   "aliases": [
+    "Big Brother Australia",
+    "Celebrity Big Brother"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "MasterChef",
+   "aliases": [
+    "Masterchef Australia",
+    "Junior MasterChef",
+    "Celebrity MasterChef"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Bachelor",
+   "aliases": [
+    "The Bachelor Australia"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Block",
+   "tier": 1
+  },
+  {
+   "answer": "Married at First Sight",
+   "aliases": [
+    "MAFS",
+    "Married at 1st Sight",
+    "Married At First Site"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "I'm a Celebrity... Get Me Out of Here!",
+   "aliases": [
+    "I'm a Celebrity",
+    "I'm a Celeb"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Voice",
+   "aliases": [
+    "The Voice Australia"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Australian Idol",
+   "aliases": [
+    "Idol",
+    "American Idol",
+    "Pop Idol",
+    "Australian Idle"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "My Kitchen Rules",
+   "aliases": [
+    "MKR"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Bachelorette",
+   "tier": 2
+  },
+  {
+   "answer": "Bachelor in Paradise",
+   "tier": 2
+  },
+  {
+   "answer": "Love Island",
+   "aliases": [
+    "Love Island Australia",
+    "Love Island UK"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Amazing Race",
+   "aliases": [
+    "Amazing Race Australia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The X Factor",
+   "tier": 2
+  },
+  {
+   "answer": "Australia's Got Talent",
+   "aliases": [
+    "Got Talent",
+    "America's Got Talent",
+    "Britain's Got Talent",
+    "AGT",
+    "BGT"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Biggest Loser",
+   "tier": 2
+  },
+  {
+   "answer": "Dancing with the Stars",
+   "aliases": [
+    "DWTS",
+    "Strictly Come Dancing",
+    "Strictly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Keeping Up with the Kardashians",
+   "aliases": [
+    "The Kardashians",
+    "KUWTK"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gogglebox",
+   "aliases": [
+    "Gogglebox Australia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Great British Bake Off",
+   "aliases": [
+    "Bake Off",
+    "The Great British Baking Show",
+    "Great Australian Bake Off",
+    "GBBO"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lego Masters",
+   "aliases": [
+    "Lego Masters Australia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "House Rules",
+   "tier": 2
+  },
+  {
+   "answer": "The Apprentice",
+   "aliases": [
+    "Celebrity Apprentice"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shark Tank",
+   "aliases": [
+    "Dragons' Den"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "RuPaul's Drag Race",
+   "aliases": [
+    "Drag Race",
+    "RuPaul Drag Race"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Selling Sunset",
+   "tier": 2
+  },
+  {
+   "answer": "Real Housewives",
+   "aliases": [
+    "Real Housewives of Melbourne",
+    "Real Housewives of Sydney",
+    "Real Housewives of Beverly Hills",
+    "Real Housewives of New York",
+    "Real Housewives of Orange County",
+    "Real Housewives of Atlanta"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Border Security",
+   "aliases": [
+    "Border Security: Australia's Front Line",
+    "Border Patrol"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bondi Rescue",
+   "tier": 2
+  },
+  {
+   "answer": "RBT",
+   "aliases": [
+    "Random Breath Testing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Love Is Blind",
+   "tier": 2
+  },
+  {
+   "answer": "Too Hot to Handle",
+   "tier": 2
+  },
+  {
+   "answer": "The Traitors",
+   "aliases": [
+    "The Traitors Australia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Queer Eye",
+   "tier": 2
+  },
+  {
+   "answer": "Jersey Shore",
+   "tier": 2
+  },
+  {
+   "answer": "The Osbournes",
+   "tier": 2
+  },
+  {
+   "answer": "SAS Australia",
+   "aliases": [
+    "SAS: Who Dares Wins"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Farmer Wants a Wife",
+   "tier": 2
+  },
+  {
+   "answer": "Hell's Kitchen",
+   "tier": 2
+  },
+  {
+   "answer": "Kitchen Nightmares",
+   "aliases": [
+    "Ramsay's Kitchen Nightmares"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Mole",
+   "tier": 2
+  },
+  {
+   "answer": "Australian Ninja Warrior",
+   "aliases": [
+    "Ninja Warrior",
+    "American Ninja Warrior",
+    "Ninja Warrior Australia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Masked Singer",
+   "aliases": [
+    "The Masked Singer Australia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Top Gear",
+   "tier": 2
+  },
+  {
+   "answer": "Grand Designs",
+   "aliases": [
+    "Grand Designs Australia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ex on the Beach",
+   "tier": 2
+  },
+  {
+   "answer": "Geordie Shore",
+   "tier": 2
+  },
+  {
+   "answer": "Squid Game: The Challenge",
+   "tier": 2
+  },
+  {
+   "answer": "Hoarders",
+   "tier": 2
+  },
+  {
+   "answer": "Supernanny",
+   "tier": 2
+  },
+  {
+   "answer": "The Real World",
+   "aliases": [
+    "MTV Real World"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Hills",
+   "tier": 3
+  },
+  {
+   "answer": "Laguna Beach",
+   "tier": 3
+  },
+  {
+   "answer": "The Simple Life",
+   "tier": 3
+  },
+  {
+   "answer": "Project Runway",
+   "tier": 3
+  },
+  {
+   "answer": "America's Next Top Model",
+   "aliases": [
+    "Australia's Next Top Model",
+    "Next Top Model",
+    "ANTM"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Top Chef",
+   "tier": 3
+  },
+  {
+   "answer": "The Great Pottery Throw Down",
+   "tier": 3
+  },
+  {
+   "answer": "The Great British Sewing Bee",
+   "aliases": [
+    "Sewing Bee"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Australian Princess",
+   "tier": 3
+  },
+  {
+   "answer": "Beauty and the Geek",
+   "tier": 3
+  },
+  {
+   "answer": "The Renovators",
+   "tier": 3
+  },
+  {
+   "answer": "Changing Rooms",
+   "tier": 3
+  },
+  {
+   "answer": "Backyard Blitz",
+   "tier": 3
+  },
+  {
+   "answer": "Restaurant Revolution",
+   "tier": 3
+  },
+  {
+   "answer": "Zumbo's Just Desserts",
+   "tier": 3
+  },
+  {
+   "answer": "Undercover Boss",
+   "tier": 3
+  },
+  {
+   "answer": "Wife Swap",
+   "tier": 3
+  },
+  {
+   "answer": "Ramsay's Hotel Hell",
+   "aliases": [
+    "Hotel Hell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Below Deck",
+   "tier": 3
+  },
+  {
+   "answer": "Vanderpump Rules",
+   "tier": 3
+  },
+  {
+   "answer": "Duck Dynasty",
+   "tier": 3
+  },
+  {
+   "answer": "Deadliest Catch",
+   "tier": 3
+  },
+  {
+   "answer": "Ice Road Truckers",
+   "tier": 3
+  },
+  {
+   "answer": "Pawn Stars",
+   "tier": 3
+  },
+  {
+   "answer": "Storage Wars",
+   "tier": 3
+  },
+  {
+   "answer": "American Chopper",
+   "tier": 3
+  },
+  {
+   "answer": "Pimp My Ride",
+   "tier": 3
+  },
+  {
+   "answer": "MTV Cribs",
+   "aliases": [
+    "Cribs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Punk'd",
+   "tier": 3
+  },
+  {
+   "answer": "Fear Factor",
+   "tier": 3
+  },
+  {
+   "answer": "Total Wipeout",
+   "aliases": [
+    "Wipeout"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Only Way Is Essex",
+   "aliases": [
+    "TOWIE"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Made in Chelsea",
+   "tier": 3
+  },
+  {
+   "answer": "Love Island Games",
+   "tier": 3
+  },
+  {
+   "answer": "Temptation Island",
+   "tier": 3
+  },
+  {
+   "answer": "90 Day Fiancé",
+   "tier": 3
+  },
+  {
+   "answer": "Say Yes to the Dress",
+   "tier": 3
+  },
+  {
+   "answer": "Extreme Makeover: Home Edition",
+   "aliases": [
+    "Extreme Makeover"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Swan",
+   "tier": 3
+  },
+  {
+   "answer": "Ten Years Younger",
+   "tier": 3
+  },
+  {
+   "answer": "Dance Moms",
+   "tier": 3
+  },
+  {
+   "answer": "Toddlers & Tiaras",
+   "tier": 3
+  },
+  {
+   "answer": "Nailed It",
+   "tier": 3
+  },
+  {
+   "answer": "Is It Cake?",
+   "tier": 3
+  },
+  {
+   "answer": "Blown Away",
+   "tier": 3
+  },
+  {
+   "answer": "Alone",
+   "aliases": [
+    "Alone Australia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Race Around the World",
+   "tier": 3
+  },
+  {
+   "answer": "Taskmaster",
+   "aliases": [
+    "Taskmaster Australia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Circle",
+   "tier": 3
+  },
+  {
+   "answer": "Single's Inferno",
+   "tier": 3
+  },
+  {
+   "answer": "Physical: 100",
+   "tier": 3
+  },
+  {
+   "answer": "Beast Games",
+   "tier": 3
+  },
+  {
+   "answer": "Highway Patrol",
+   "tier": 3
+  },
+  {
+   "answer": "Gold Rush",
+   "tier": 3
+  },
+  {
+   "answer": "Outback Truckers",
+   "tier": 3
+  },
+  {
+   "answer": "Instant Hotel",
+   "tier": 3
+  },
+  {
+   "answer": "Snackmasters",
+   "tier": 3
+  },
+  {
+   "answer": "Dessert Masters",
+   "tier": 3
+  },
+  {
+   "answer": "Australian Spartan",
+   "tier": 3
+  },
+  {
+   "answer": "First Dates",
+   "aliases": [
+    "First Dates Australia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Location Location Location",
+   "tier": 3
+  },
+  {
+   "answer": "Escape to the Country",
+   "tier": 3
+  },
+  {
+   "answer": "Come Dine with Me",
+   "tier": 3
+  },
+  {
+   "answer": "Four in a Bed",
+   "tier": 3
+  },
+  {
+   "answer": "Dinner Date",
+   "tier": 3
+  },
+  {
+   "answer": "Embarrassing Bodies",
+   "tier": 3
+  },
+  {
+   "answer": "Benefits Street",
+   "tier": 3
+  },
+  {
+   "answer": "The Real Marigold Hotel",
+   "tier": 3
+  },
+  {
+   "answer": "The Family",
+   "tier": 4
+  },
+  {
+   "answer": "An American Family",
+   "tier": 4
+  },
+  {
+   "answer": "Popstars",
+   "tier": 4
+  },
+  {
+   "answer": "Making the Band",
+   "tier": 4
+  },
+  {
+   "answer": "Big Brother Uncut",
+   "aliases": [
+    "Big Brother Up Late"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Mole Australia",
+   "tier": 4
+  },
+  {
+   "answer": "Who Wants to Marry a Multi-Millionaire?",
+   "tier": 4
+  },
+  {
+   "answer": "The Joe Schmo Show",
+   "aliases": [
+    "Joe Schmo"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Joe Millionaire",
+   "tier": 4
+  },
+  {
+   "answer": "Paradise Hotel",
+   "tier": 4
+  },
+  {
+   "answer": "Flavor of Love",
+   "tier": 4
+  },
+  {
+   "answer": "Rock of Love",
+   "tier": 4
+  },
+  {
+   "answer": "The Anna Nicole Show",
+   "tier": 4
+  },
+  {
+   "answer": "Newlyweds: Nick and Jessica",
+   "aliases": [
+    "Newlyweds"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sylvania Waters",
+   "tier": 4
+  },
+  {
+   "answer": "Seven Up!",
+   "aliases": [
+    "Up series"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Driving School",
+   "tier": 4
+  },
+  {
+   "answer": "The Monastery",
+   "tier": 5
+  },
+  {
+   "answer": "Castaway 2000",
+   "tier": 5
+  },
+  {
+   "answer": "Space Cadets",
+   "tier": 5
+  },
+  {
+   "answer": "Shipwrecked",
+   "tier": 5
+  },
+  {
+   "answer": "Nummer 28",
+   "tier": 6,
+   "lore": "A 1991 Dutch student series that put strangers in a shared flat with cameras, often called the first modern reality show. Its makers later inspired Big Brother."
+  },
+  {
+   "answer": "Candid Camera",
+   "tier": 6,
+   "lore": "First aired on US radio as Candid Microphone in 1947, then on TV in 1948, catching ordinary people in pranks. Many call it the seed of all reality TV."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Reality TV",
+   "aliases": [
+    "Reality show",
+    "Reality",
+    "Game show",
+    "Talk show"
+   ],
+   "reason": "Which show? The deep wants a title."
+  },
+  {
+   "answer": "Neighbours",
+   "aliases": [
+    "Home and Away",
+    "Kath and Kim",
+    "Summer Heights High"
+   ],
+   "reason": "Scripted drama or comedy, not reality TV."
+  },
+  {
+   "answer": "Hey Hey It's Saturday",
+   "aliases": [
+    "Sale of the Century",
+    "Family Feud",
+    "Wheel of Fortune",
+    "Jeopardy"
+   ],
+   "reason": "A quiz or variety show, not reality TV."
+  }
+ ],
+ "section": "Promotion"
+}

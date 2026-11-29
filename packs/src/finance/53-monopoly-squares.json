@@ -1,0 +1,776 @@
+{
+ "id": "finance-monopoly-squares",
+ "text": "Name a square on a Monopoly board.",
+ "category": "misc",
+ "flavor": "Round and round the board you go, buying streets nobody can afford. Pass Go. Collect your doom.",
+ "rules": "Any square from the London, US or Australian board, including corners, stations, utilities, taxes and cards.",
+ "answers": [
+  {
+   "answer": "Go",
+   "aliases": [
+    "Pass Go",
+    "Collect 200",
+    "Go square",
+    "Start"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Jail",
+   "aliases": [
+    "Just Visiting",
+    "In Jail",
+    "Jail Just Visiting",
+    "Visiting Jail",
+    "Just visiting jail",
+    "Prison"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Free Parking",
+   "aliases": [
+    "Parking",
+    "Free parking space"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Go to Jail",
+   "aliases": [
+    "Go directly to Jail",
+    "Go directly to jail do not pass Go"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mayfair",
+   "aliases": [
+    "Mayfare",
+    "Mayfiar"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Park Lane",
+   "aliases": [
+    "Park Ln"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Boardwalk",
+   "aliases": [
+    "Boardwalk Avenue"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Chance",
+   "aliases": [
+    "Chance card"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Community Chest",
+   "aliases": [
+    "Community chest card",
+    "Chest"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Old Kent Road",
+   "aliases": [
+    "Old Kent Rd",
+    "Kent Road",
+    "Old Kent"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Whitechapel Road",
+   "aliases": [
+    "Whitechapel",
+    "Whitechapel Rd"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Angel Islington",
+   "aliases": [
+    "The Angel",
+    "Islington"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Euston Road",
+   "aliases": [
+    "Euston"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pentonville Road",
+   "aliases": [
+    "Pentonville"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pall Mall",
+   "aliases": [
+    "Pal Mal",
+    "Pall Mal",
+    "Pal Mall"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Whitehall",
+   "tier": 2
+  },
+  {
+   "answer": "Northumberland Avenue",
+   "aliases": [
+    "Northumberland Ave",
+    "Northumberland",
+    "Northumberland Av"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bow Street",
+   "aliases": [
+    "Bow St"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marlborough Street",
+   "aliases": [
+    "Marlborough St",
+    "Great Marlborough Street",
+    "Marlboro Street",
+    "Marlborough"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vine Street",
+   "aliases": [
+    "Vine St",
+    "Vine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Strand",
+   "aliases": [
+    "The Strand, London"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fleet Street",
+   "aliases": [
+    "Fleet St"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trafalgar Square",
+   "aliases": [
+    "Trafalgar",
+    "Trafalgar Sq"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Leicester Square",
+   "aliases": [
+    "Leicester Sq",
+    "Leicester"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coventry Street",
+   "aliases": [
+    "Coventry St",
+    "Coventry"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Piccadilly",
+   "aliases": [
+    "Piccadilly Circus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Regent Street",
+   "aliases": [
+    "Regent St",
+    "Regents Street",
+    "Regent"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oxford Street",
+   "aliases": [
+    "Oxford St",
+    "Oxford"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bond Street",
+   "aliases": [
+    "Bond St",
+    "New Bond Street",
+    "Bond"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kings Cross Station",
+   "aliases": [
+    "King's Cross",
+    "Kings X",
+    "King's Cross railway station"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marylebone Station",
+   "aliases": [
+    "Marylebone",
+    "Marlybone",
+    "Marlebone",
+    "Marylebone Stn"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fenchurch Street Station",
+   "aliases": [
+    "Fenchurch Street",
+    "Fenchurch St",
+    "Fenchurch",
+    "Fenchurch St Station"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Liverpool Street Station",
+   "aliases": [
+    "Liverpool Street",
+    "Liverpool St",
+    "Liverpool St Station"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Electric Company",
+   "aliases": [
+    "Electricity Company",
+    "Electric Co",
+    "Electricity",
+    "Electric company utility",
+    "Electricity Co"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Water Works",
+   "aliases": [
+    "Water Company",
+    "Water utility",
+    "Waterworks utility",
+    "Water"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Income Tax",
+   "aliases": [
+    "Tax",
+    "Pay income tax"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Super Tax",
+   "aliases": [
+    "Luxury Tax"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mediterranean Avenue",
+   "aliases": [
+    "Mediterranean Ave",
+    "Mediterranean",
+    "Meditteranean Avenue",
+    "Mediteranean Avenue",
+    "Mediterranian Avenue"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Baltic Avenue",
+   "aliases": [
+    "Baltic Ave",
+    "Baltic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oriental Avenue",
+   "aliases": [
+    "Oriental Ave",
+    "Oriental",
+    "Orient Avenue"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vermont Avenue",
+   "aliases": [
+    "Vermont Ave",
+    "Vermont"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Connecticut Avenue",
+   "aliases": [
+    "Connecticut Ave",
+    "Connecticut"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "St Charles Place",
+   "aliases": [
+    "St Charles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "States Avenue",
+   "aliases": [
+    "States Ave",
+    "States"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Virginia Avenue",
+   "aliases": [
+    "Virginia Ave",
+    "Virginia",
+    "Virgina Avenue"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "St James Place",
+   "aliases": [
+    "St James"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tennessee Avenue",
+   "aliases": [
+    "Tennessee Ave",
+    "Tennessee"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "New York Avenue",
+   "aliases": [
+    "New York Ave",
+    "New York"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kentucky Avenue",
+   "aliases": [
+    "Kentucky Ave",
+    "Kentucky",
+    "Kentuky Avenue"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Indiana Avenue",
+   "aliases": [
+    "Indiana Ave",
+    "Indiana"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Illinois Avenue",
+   "aliases": [
+    "Illinois Ave",
+    "Illinois",
+    "Illinios Avenue"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Atlantic Avenue",
+   "aliases": [
+    "Atlantic Ave",
+    "Atlantic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ventnor Avenue",
+   "aliases": [
+    "Ventnor Ave",
+    "Ventnor",
+    "Ventor Avenue",
+    "Vetnor Avenue"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pacific Avenue",
+   "aliases": [
+    "Pacific Ave",
+    "Pacific"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "North Carolina Avenue",
+   "aliases": [
+    "North Carolina Ave",
+    "North Carolina",
+    "N Carolina Avenue",
+    "NC Avenue"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pennsylvania Avenue",
+   "aliases": [
+    "Pennsylvania Ave",
+    "Pennsylvania",
+    "Pensylvania Avenue",
+    "Penn Avenue",
+    "Penn Ave"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Park Place",
+   "aliases": [
+    "Park Pl"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Reading Railroad",
+   "aliases": [
+    "Reading",
+    "Reading Railway",
+    "Reading Rail"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pennsylvania Railroad",
+   "aliases": [
+    "Penn Railroad",
+    "Pennsylvania Railway",
+    "Pennsylvania Rail",
+    "Penn Rail"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "B&O Railroad",
+   "aliases": [
+    "B&O",
+    "Baltimore and Ohio",
+    "Baltimore and Ohio Railroad",
+    "B&O Railway"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Short Line",
+   "aliases": [
+    "Short Line Railroad",
+    "Short Line Railway",
+    "Short Line Rail"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Railroad",
+   "aliases": [
+    "Railway station",
+    "Station",
+    "Train station",
+    "Railway"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Any of the four stations or railroads. Fair enough."
+    }
+   ]
+  },
+  {
+   "answer": "Toorak Road",
+   "aliases": [
+    "Toorak",
+    "Toorak Rd"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bondi",
+   "aliases": [
+    "Bondi Beach",
+    "Bondi Road"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Collins Street",
+   "aliases": [
+    "Collins St",
+    "Collins"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Point Piper",
+   "aliases": [
+    "Point Piper Sydney"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vaucluse",
+   "tier": 3
+  },
+  {
+   "answer": "Darling Point",
+   "tier": 3
+  },
+  {
+   "answer": "Kings Cross Sydney",
+   "aliases": [
+    "Elizabeth Bay"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Double Bay",
+   "aliases": [
+    "Double Bay Sydney"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mosman",
+   "aliases": [
+    "Mosman Sydney"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brighton",
+   "aliases": [
+    "Brighton Victoria"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Peppermint Grove",
+   "tier": 3
+  },
+  {
+   "answer": "St Kilda Road",
+   "aliases": [
+    "St Kilda Rd"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Central Station",
+   "aliases": [
+    "Central",
+    "Flinders Street Station",
+    "Flinders Street",
+    "Flinders St Station",
+    "Roma Street Station",
+    "Roma Street",
+    "Southern Cross Station",
+    "Spencer Street",
+    "Central Railway Station",
+    "Sydney Central"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rose Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Bellevue Hill",
+   "tier": 3
+  },
+  {
+   "answer": "Pymble",
+   "tier": 3
+  },
+  {
+   "answer": "Dalkeith",
+   "tier": 3
+  },
+  {
+   "answer": "Glen Osmond",
+   "tier": 3
+  },
+  {
+   "answer": "Hamilton",
+   "tier": 3
+  },
+  {
+   "answer": "Ascot",
+   "tier": 3
+  },
+  {
+   "answer": "Kooyong",
+   "tier": 3
+  },
+  {
+   "answer": "Hunters Hill",
+   "tier": 3,
+   "aliases": [
+    "Hunters Hill Sydney"
+   ]
+  },
+  {
+   "answer": "Vaucluse Road",
+   "tier": 3
+  },
+  {
+   "answer": "Rowe Street",
+   "tier": 3,
+   "aliases": [
+    "George Street",
+    "Pitt Street"
+   ]
+  },
+  {
+   "answer": "Martin Place",
+   "tier": 3
+  },
+  {
+   "answer": "Macquarie Street",
+   "tier": 3
+  },
+  {
+   "answer": "Martin Place Sydney",
+   "tier": 3
+  },
+  {
+   "answer": "Advance to Go",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A card, not a square. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Bank Error in Your Favour",
+   "tier": 3,
+   "aliases": [
+    "Bank error"
+   ],
+   "lenient": [
+    {
+     "line": "A card, not a square. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Get Out of Jail Free",
+   "tier": 3,
+   "aliases": [
+    "Get out of jail",
+    "Get out of jail free card"
+   ],
+   "lenient": [
+    {
+     "line": "A card, not a square. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Marvin Gardens",
+   "aliases": [
+    "Marven Gardens",
+    "Marvins Gardens"
+   ],
+   "tier": 6,
+   "lore": "The real Atlantic City place is Marven Gardens, with an e. The 1930s misspelling stuck, and Parker Brothers said sorry in 1995."
+  },
+  {
+   "answer": "Utility",
+   "aliases": [
+    "Utilities"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Either of the two utilities. Fair enough."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Monopoly",
+   "aliases": [
+    "Board",
+    "Property",
+    "House",
+    "Hotel",
+    "Street",
+    "Square",
+    "Money",
+    "Dice",
+    "Car",
+    "Top hat",
+    "Boot",
+    "Thimble",
+    "Iron",
+    "Dog",
+    "Battleship",
+    "Wheelbarrow"
+   ],
+   "reason": "Part of the game, but which square on the board?"
+  }
+ ],
+ "section": "Money in culture"
+}

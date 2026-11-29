@@ -1,0 +1,749 @@
+{
+ "id": "chemistry-smelly-things",
+ "text": "Name something that is smelly.",
+ "category": "misc",
+ "flavor": "Low tide, old bait and something rotting in the hold. Hold your nose and name the worst.",
+ "rules": "Anything with a strong smell, good or bad, that people would call smelly, by its everyday name.",
+ "answers": [
+  {
+   "answer": "Socks",
+   "aliases": [
+    "Smelly socks",
+    "Sock",
+    "Sox",
+    "Old socks",
+    "Dirty socks"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Feet",
+   "aliases": [
+    "Smelly feet",
+    "Foot",
+    "Stinky feet",
+    "Toes"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Shoes",
+   "aliases": [
+    "Smelly shoes",
+    "Sneakers",
+    "Runners",
+    "Joggers",
+    "Trainers",
+    "Old shoes",
+    "Football boots"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fart",
+   "aliases": [
+    "Farts",
+    "Farting",
+    "Tooting",
+    "Toot",
+    "Wind",
+    "Fluff",
+    "Trump",
+    "Bottom burp",
+    "Parp"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Poo",
+   "aliases": [
+    "Poop",
+    "Dog poo",
+    "Dog poop",
+    "Number two",
+    "Number twos",
+    "Turd",
+    "Pooh",
+    "Doo-doo",
+    "Cat poo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rubbish",
+   "aliases": [
+    "Garbage",
+    "Trash",
+    "Bin",
+    "Bins",
+    "Rubbish bin",
+    "Wheelie bin",
+    "Garbage truck",
+    "Rubish"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Skunk",
+   "aliases": [
+    "Skunks",
+    "Skunk spray",
+    "Scunk"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cheese",
+   "aliases": [
+    "Stinky cheese",
+    "Blue cheese",
+    "Smelly cheese",
+    "Old cheese",
+    "Chese"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Toilet",
+   "aliases": [
+    "Toilets",
+    "Loo",
+    "Dunny",
+    "Public toilet",
+    "Portaloo",
+    "Bathroom"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fish",
+   "aliases": [
+    "Old fish",
+    "Dead fish",
+    "Rotten fish",
+    "Fishy",
+    "Fish market",
+    "Bait",
+    "Prawn heads",
+    "Prawn shells"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Armpits",
+   "aliases": [
+    "Armpit",
+    "Sweaty armpits",
+    "BO",
+    "Body odour",
+    "Body odor",
+    "Sweat",
+    "Sweaty",
+    "Pits"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bad breath",
+   "aliases": [
+    "Morning breath",
+    "Dog breath",
+    "Garlic breath",
+    "Stinky breath",
+    "Halitosis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rotten eggs",
+   "aliases": [
+    "Rotten egg",
+    "Egg",
+    "Old eggs",
+    "Eggs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Garlic",
+   "aliases": [
+    "Onion",
+    "Onions",
+    "Raw onion"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Durian",
+   "aliases": [
+    "Durians",
+    "Jackfruit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sewer",
+   "aliases": [
+    "Sewage",
+    "Drains",
+    "Drain",
+    "Septic tank",
+    "Blocked drain"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Compost",
+   "aliases": [
+    "Compost bin",
+    "Compost heap",
+    "Worm farm",
+    "Manure",
+    "Cow poo",
+    "Horse poo",
+    "Fertiliser",
+    "Fertilizer",
+    "Blood and bone"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nappy",
+   "aliases": [
+    "Nappies",
+    "Dirty nappy",
+    "Diaper",
+    "Poopy nappy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wet dog",
+   "aliases": [
+    "Dog",
+    "Dogs",
+    "Dog bed",
+    "Smelly dog"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cat litter",
+   "aliases": [
+    "Litter box",
+    "Litter tray",
+    "Kitty litter",
+    "Cat wee"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wee",
+   "aliases": [
+    "Pee",
+    "Urine",
+    "Number one"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mould",
+   "aliases": [
+    "Mold",
+    "Mouldy food",
+    "Mouldy bread",
+    "Musty smell",
+    "Damp",
+    "Mildew"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gym bag",
+   "aliases": [
+    "Sports bag",
+    "Football bag",
+    "Sports uniform",
+    "Gym clothes",
+    "Gym",
+    "Change rooms",
+    "Locker room"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Perfume",
+   "aliases": [
+    "Perfumes",
+    "Cologne",
+    "Aftershave",
+    "Deodorant",
+    "Body spray",
+    "Lynx",
+    "Air freshener"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flowers",
+   "aliases": [
+    "Flower",
+    "Roses",
+    "Lavender",
+    "Jasmine",
+    "Frangipani",
+    "Lilies",
+    "Gardenia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coffee",
+   "aliases": [
+    "Fresh bread",
+    "Bakery",
+    "Baking",
+    "Popcorn",
+    "Bacon",
+    "Barbecue",
+    "BBQ",
+    "Cooking"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Petrol",
+   "aliases": [
+    "Gasoline",
+    "Diesel",
+    "Petrol station",
+    "Exhaust fumes",
+    "Car exhaust"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paint",
+   "aliases": [
+    "Wet paint",
+    "Nail polish",
+    "Nail polish remover",
+    "Markers",
+    "Textas",
+    "Permanent marker",
+    "Sharpie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Smoke",
+   "aliases": [
+    "Cigarettes",
+    "Cigarette smoke",
+    "Bushfire smoke",
+    "Campfire smoke",
+    "Burnt toast",
+    "Burning"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vinegar",
+   "aliases": [
+    "Pickles",
+    "Fish sauce",
+    "Kimchi",
+    "Sauerkraut",
+    "Curry",
+    "Spices",
+    "Blue vein cheese"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Seaweed",
+   "aliases": [
+    "Low tide",
+    "Mudflats",
+    "Mangroves",
+    "Swamp",
+    "Pond",
+    "Bog"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stink bug",
+   "aliases": [
+    "Stink bugs",
+    "Shield bug",
+    "Bed bugs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Farm",
+   "aliases": [
+    "Pig",
+    "Pigs",
+    "Pig pen",
+    "Pigsty",
+    "Chicken coop",
+    "Chook pen",
+    "Cows",
+    "Goat",
+    "Billy goat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bin truck",
+   "aliases": [
+    "Rubbish truck",
+    "Rubbish tip",
+    "Tip",
+    "Dump",
+    "Landfill"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Old milk",
+   "aliases": [
+    "Sour milk",
+    "Off milk",
+    "Gone-off milk",
+    "Spoiled milk",
+    "Expired milk"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sweaty clothes",
+   "aliases": [
+    "Dirty washing",
+    "Laundry basket",
+    "Dirty clothes",
+    "Undies",
+    "Underpants",
+    "Dirty undies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bleach",
+   "aliases": [
+    "Disinfectant",
+    "Chlorine",
+    "Pool",
+    "Cleaning products",
+    "Ammonia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gas",
+   "aliases": [
+    "Gas leak",
+    "Gas stove",
+    "Natural gas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hair",
+   "aliases": [
+    "Greasy hair",
+    "Unwashed hair",
+    "Smelly hair"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brussels sprouts",
+   "aliases": [
+    "Brussel sprouts",
+    "Cabbage",
+    "Broccoli",
+    "Cauliflower",
+    "Boiled cabbage"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vomit",
+   "aliases": [
+    "Vomit smell",
+    "Spew",
+    "Puke",
+    "Sick"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bat cave",
+   "aliases": [
+    "Bats",
+    "Fruit bats",
+    "Flying foxes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fox",
+   "aliases": [
+    "Foxes",
+    "Possum wee",
+    "Ferret",
+    "Ferrets",
+    "Tasmanian devil",
+    "Polecat",
+    "Wolverine",
+    "Stoat",
+    "Musk ox"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bin juice",
+   "aliases": [
+    "Rubbish juice",
+    "Garbage juice"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ear wax",
+   "aliases": [
+    "Belly button lint",
+    "Belly button"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Corpse flower",
+   "tier": 3,
+   "aliases": [
+    "Titan arum"
+   ]
+  },
+  {
+   "answer": "Rafflesia",
+   "tier": 3
+  },
+  {
+   "answer": "Stinkhorn",
+   "tier": 3,
+   "aliases": [
+    "Stinkhorn fungus"
+   ]
+  },
+  {
+   "answer": "Skunk cabbage",
+   "tier": 3
+  },
+  {
+   "answer": "Dead horse arum",
+   "tier": 3
+  },
+  {
+   "answer": "Limburger",
+   "tier": 3
+  },
+  {
+   "answer": "Epoisses",
+   "tier": 3
+  },
+  {
+   "answer": "Stinking Bishop",
+   "tier": 3
+  },
+  {
+   "answer": "Camembert",
+   "tier": 3
+  },
+  {
+   "answer": "Brie",
+   "tier": 3
+  },
+  {
+   "answer": "Gorgonzola",
+   "tier": 3
+  },
+  {
+   "answer": "Roquefort",
+   "tier": 3
+  },
+  {
+   "answer": "Parmesan",
+   "tier": 3
+  },
+  {
+   "answer": "Surströmming",
+   "tier": 3
+  },
+  {
+   "answer": "Natto",
+   "tier": 3
+  },
+  {
+   "answer": "Century egg",
+   "tier": 3,
+   "aliases": [
+    "Century eggs"
+   ]
+  },
+  {
+   "answer": "Stinky tofu",
+   "tier": 3
+  },
+  {
+   "answer": "Hakarl",
+   "tier": 3
+  },
+  {
+   "answer": "Kusaya",
+   "tier": 3
+  },
+  {
+   "answer": "Blue cheese dressing",
+   "tier": 3
+  },
+  {
+   "answer": "Hoopoe",
+   "tier": 3
+  },
+  {
+   "answer": "Hoatzin",
+   "tier": 3,
+   "aliases": [
+    "Stinkbird"
+   ]
+  },
+  {
+   "answer": "Bombardier beetle",
+   "tier": 3
+  },
+  {
+   "answer": "Millipede",
+   "tier": 3
+  },
+  {
+   "answer": "Musk turtle",
+   "tier": 3,
+   "aliases": [
+    "Stinkpot"
+   ]
+  },
+  {
+   "answer": "Stink badger",
+   "tier": 3
+  },
+  {
+   "answer": "Zorilla",
+   "tier": 3
+  },
+  {
+   "answer": "Sulphur",
+   "tier": 3,
+   "aliases": [
+    "Sulfur"
+   ]
+  },
+  {
+   "answer": "Hydrogen sulfide",
+   "tier": 3,
+   "aliases": [
+    "Hydrogen sulphide"
+   ]
+  },
+  {
+   "answer": "Methane",
+   "tier": 3
+  },
+  {
+   "answer": "Rotorua",
+   "tier": 3
+  },
+  {
+   "answer": "Mud pools",
+   "tier": 3
+  },
+  {
+   "answer": "Volcanic vents",
+   "tier": 3
+  },
+  {
+   "answer": "Whale blubber",
+   "tier": 3
+  },
+  {
+   "answer": "Guano",
+   "tier": 3,
+   "aliases": [
+    "Bird droppings",
+    "Seagull poo"
+   ]
+  },
+  {
+   "answer": "Seal colony",
+   "tier": 3
+  },
+  {
+   "answer": "Penguin colony",
+   "tier": 3
+  },
+  {
+   "answer": "Fish oil",
+   "tier": 3
+  },
+  {
+   "answer": "Cod liver oil",
+   "tier": 3
+  },
+  {
+   "answer": "Shrimp paste",
+   "tier": 3,
+   "aliases": [
+    "Belacan"
+   ]
+  },
+  {
+   "answer": "Anchovies",
+   "tier": 3
+  },
+  {
+   "answer": "Sardines",
+   "tier": 3
+  },
+  {
+   "answer": "Dried fish",
+   "tier": 3
+  },
+  {
+   "answer": "Bilge",
+   "aliases": [
+    "Bilge water"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thioacetone",
+   "tier": 6,
+   "lore": "A chemical so smelly that an 1889 lab test in Freiburg, Germany, made people faint and be sick all over town."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Nose",
+   "aliases": [
+    "Smell",
+    "Smells",
+    "Odour",
+    "Stink"
+   ],
+   "reason": "That is the smell or the sniffer, not a smelly thing."
+  }
+ ],
+ "section": "Starters"
+}
