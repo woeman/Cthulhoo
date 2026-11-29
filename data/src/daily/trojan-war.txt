@@ -4,38 +4,38 @@ category: myth
 flavor: A thousand ships, ten years and one very large wooden horse. Many of those ships are still down here.
 rules: Any hero, god, figure, place or object from the story of the Trojan War, in any of the old Greek tellings.
 ---
-1 Achilles
-1 Helen of Troy | Helen | Helen of Sparta
-1 Trojan Horse | Wooden horse | The horse
-1 Paris
-1 Hector
-1 Odysseus | Ulysses
-2 Agamemnon
-2 Menelaus
-2 Priam | King Priam
-2 Patroclus
-2 Ajax | Ajax the Great | Telamonian Ajax | Ajax the Lesser
-2 Cassandra
-2 Aeneas
-2 Andromache
-2 Hecuba
+1 Achilles | Achillies | Achilleus | Akhilleus | Achiles | Pelides | Son of Peleus
+1 Helen of Troy | Helen | Helen of Sparta | Helena | Helen of Argos | The face that launched a thousand ships
+1 Trojan Horse | Wooden horse | The horse | Wooden Horse of Troy | Horse of Troy | Gift horse
+1 Paris | Alexander | Alexandros | Prince Paris | Paris of Troy
+1 Hector | Hektor | Prince Hector | Hector of Troy
+1 Odysseus | Ulysses | Odyseus | Odysseas | Ulisses
+2 Agamemnon | King Agamemnon | Agamenon
+2 Menelaus | Menelaos | King Menelaus
+2 Priam | King Priam | Priamos | Priam of Troy
+2 Patroclus | Patroklos | Patrocles
+2 Ajax | Ajax the Great | Telamonian Ajax | Ajax the Lesser | Aias | Ajax Telamon | Locrian Ajax | Ajax the Less | Ajax son of Oileus | Oilean Ajax
+2 Cassandra | Kassandra | Alexandra
+2 Aeneas | Aineias | Enea | Aenaeas
+2 Andromache | Andromakhe
+2 Hecuba | Hekabe | Hecabe | Queen Hecuba
 2 Nestor
 2 Diomedes
-2 Iphigenia
-2 Clytemnestra
+2 Iphigenia | Iphigeneia | Iphigenie
+2 Clytemnestra | Clytaemnestra | Klytaimnestra
 2 Briseis
 2 Chryseis
 2~ Achilles' heel | Achilles heel :: His one weak spot. The deep allows it.
 2 Thetis
 2 Peleus
-2 Neoptolemus | Pyrrhus
-2 Philoctetes
-2 Laocoön | Laocoon
+2 Neoptolemus | Pyrrhus | Neoptolemos
+2 Philoctetes | Philoktetes | Bow of Heracles | Bow of Philoctetes
+2 Laocoön | Laocoon | Laokoon
 2 Sinon
 2 Troilus
 2 Polyxena
 2 Astyanax
-2 Penthesilea | Amazons
+2 Penthesilea | Amazons | Penthesileia | Amazon queen
 2 Memnon
 2 Sarpedon
 3 Glaucus
@@ -49,26 +49,26 @@ rules: Any hero, god, figure, place or object from the story of the Trojan War, 
 3 Teucer
 3 Automedon
 3 Antilochus
-3 Eris | Apple of Discord | Golden apple
+3 Eris | Apple of Discord | Golden apple | Strife | Golden Apple of Discord
 3 Judgement of Paris | Judgment of Paris
-3 Zeus
-3 Hera
-3 Athena | Athene | Pallas Athena
-3 Aphrodite
-3 Apollo
-3 Ares
-3 Poseidon
-3 Hermes
-3 Artemis
-3 Hephaestus | Shield of Achilles
+3 Zeus | Jupiter | Jove
+3 Hera | Juno
+3 Athena | Athene | Pallas Athena | Minerva
+3 Aphrodite | Venus
+3 Apollo | Phoebus | Phoebus Apollo
+3 Ares | Mars
+3 Poseidon | Neptune
+3 Hermes | Mercury
+3 Artemis | Diana
+3 Hephaestus | Shield of Achilles | Hephaistos | Vulcan | Armour of Achilles | Armor of Achilles
 3 Iris
-3 Troy | Ilium | Ilion
+3 Troy | Ilium | Ilion | Troia | Troja | Walls of Troy | Ilios | City of Troy
 3 Sparta
 3 Mycenae
 3 Aulis
-3 Scamander | Xanthus
+3 Scamander | Xanthus | Skamandros | River Scamander
 3 Myrmidons
-3 Palladium
+3 Palladium | Palladion
 3 Penelope
 3 Telemachus
 3~ Homer :: The poet, not a figure in the war. The deep lets him in all the same.
@@ -77,3 +77,8 @@ rules: Any hero, god, figure, place or object from the story of the Trojan War, 
 6 Thersites :: The ugliest man at Troy, who mocked the kings. Odysseus beat him with a sceptre, and Achilles later killed him for mocking his grief.
 x Hercules | Heracles | Perseus | Theseus | Jason | Medusa | Minotaur | Cyclops | Spartacus | Leonidas :: Greek, but not part of the Trojan War story.
 x War | Greek | Greeks | Trojan | Trojans | Ship | Ships | Sword | Shield :: Which one? The deep wants a name.
+# Widened 29 Nov 2026
+3+ Cycnus / Kyknos | Rhesus / Rhesos | Dolon | Euphorbus | Hippolochus | Pandarus' bow | Polydamas / Pulydamas | Paris' arrow | Agenor | Iphidamas | Coön | Polites | Lycaon | Asteropaios / Asteropaeus | Mentor | Mentes | Phoenix | Eudorus | Alcimus | Machaon | Podalirius | Thrasymedes | Meriones | Menestheus | Eurypylus | Tlepolemus | Nireus | Protesilaus / Protesilaos | Laodamia | Oenone | Corythus | Aesacus | Anchises | Ascanius / Iulus | Creusa | Laodice | Polydorus | Polymestor | Chryses | Briseus | Mynes | Lyrnessus | Tenedos | Tenes | Telephus | Mysia | Iphis | Diomede of Lesbos | Hesione | Laomedon | Tithonus | Eos | Ganymede | Tros | Ilus | Dardanus / Dardanians / Dardania | Teucrians | Mount Ida / Ida | Simois | Hellespont | Achaeans / Achaians | Danaans / Danaoi | Argives | Hellenes | Phrygians / Phrygia | Lycians / Lycia | Thracians | Paeonians | Ethiopians
+3+ Leda | Tyndareus | Castor and Pollux / Castor / Pollux / Dioscuri | Hermione | Orestes | Electra | Iphianassa | Chrysothemis | Aegisthus | Atreus | House of Atreus / Atreides / Atreidae | Thyestes | Pelops | Tantalus | Oath of Tyndareus | Thetis' wedding / Wedding of Peleus and Thetis | Chiron | Lycomedes | Deidamia | Scyros / Skyros | Achilles in drag / Achilles on Skyros | River Styx / Styx | Arms of Achilles / Judgement of Arms | Shield of Ajax | Trojan wall / Walls of Ilium | Scaean Gates / Scaean Gate | Skaian Gates | Pergamos / Pergamon citadel | Temple of Athena | Altar of Zeus | Funeral of Hector / Hector's funeral | Funeral games / Funeral games of Patroclus | Embassy to Achilles | Wrath of Achilles / Rage of Achilles | Ransom of Hector | Fall of Troy / Sack of Troy / Ilioupersis | Rape of Cassandra | Death of Achilles | Death of Hector | Death of Patroclus | Sacrifice of Iphigenia | Ten-year war | Epic Cycle | Cypria | Aethiopis | Little Iliad | Nostoi | Telegony | Aeneid | Trojan Women | Troilus and Cressida / Cressida / Criseyde
+3+ Aegis | Zeus's scales / Golden scales | Arrows of Apollo / Plague arrows | Plague of Apollo | Xanthus and Balius / Balius / Xanthus the horse | Pedasus | Horses of Rhesus | Spear of Achilles / Pelian spear / Pelian ash spear | Boar's tusk helmet | Nestor's cup / Cup of Nestor | Sceptre of Agamemnon | Apple inscribed To the Fairest / To the fairest / Kallisti | Mount Olympus / Olympus | White Island / Leuke | Lemnos | Lesbos | Thebe | Phthia | Ithaca | Pylos | Argos | Salamis | Crete | Locris | Euboea | Thessaly | Boeotia | Arcadia
+3 Catalogue of Ships | Thousand ships | A thousand ships
