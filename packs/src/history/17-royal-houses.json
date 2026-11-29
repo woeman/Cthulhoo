@@ -11,7 +11,8 @@
     "House of Tudor",
     "Tudor dynasty",
     "Tudor family",
-    "Welsh royal family"
+    "Welsh royal family",
+    "Tudor rose"
    ],
    "tier": 1,
    "lore": "Its rise began when Owen Tudor, a Welsh courtier, married Henry V's widow, quite possibly in secret.",
@@ -21,6 +22,12 @@
       "Welsh royal family"
      ],
      "line": "Welsh by descent, English by crown. The deep counts the Tudors."
+    },
+    {
+     "said": [
+      "Tudor rose"
+     ],
+     "line": "The Tudors' badge, red on white. The house counts."
     }
    ]
   },
@@ -34,7 +41,10 @@
     "Windsor family",
     "English royal family",
     "UK royal family",
-    "Royal Family of the United Kingdom"
+    "Royal Family of the United Kingdom",
+    "Windsor Castle",
+    "The Firm",
+    "Windsor knot"
    ],
    "tier": 1,
    "lore": "Adopted in 1917 in place of Saxe-Coburg and Gotha, which sounded far too German in wartime.",
@@ -47,6 +57,24 @@
       "Royal Family of the United Kingdom"
      ],
      "line": "Described, not named. The deep knows which family. Counted."
+    },
+    {
+     "said": [
+      "Windsor Castle"
+     ],
+     "line": "The castle came first: George V took the family's name from it in 1917. Counted."
+    },
+    {
+     "said": [
+      "The Firm"
+     ],
+     "line": "The Firm is the Windsors at work. Counted."
+    },
+    {
+     "said": [
+      "Windsor knot"
+     ],
+     "line": "A tie knot named after the Duke of Windsor. The house counts."
     }
    ]
   },
@@ -91,7 +119,10 @@
     "Philippine dynasty",
     "Hungarian royal family",
     "Czech royal family",
-    "Bohemian royal family"
+    "Bohemian royal family",
+    "Habsburg Spain",
+    "Habsburgs of Spain",
+    "Habsburgs of Austria"
    ],
    "tier": 1,
    "lore": "Generations of marrying cousins left the family with a famously jutting jaw."
@@ -128,9 +159,18 @@
     "Ming family",
     "Zhu dynasty",
     "House of Zhu",
-    "Zhu family"
+    "Zhu family",
+    "Ming vase"
    ],
-   "tier": 1
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Ming vase"
+     ],
+     "line": "A vase, but a Ming one. The dynasty counts."
+    }
+   ]
   },
   {
    "answer": "York",
@@ -139,9 +179,18 @@
     "Yorkists",
     "House of York",
     "York dynasty",
-    "York family"
+    "York family",
+    "Yorkshire"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Yorkshire"
+     ],
+     "line": "Yorkshire is the county; York was the house. Counted."
+    }
+   ]
   },
   {
    "answer": "Lancaster",
@@ -150,9 +199,18 @@
     "Lancastrians",
     "House of Lancaster",
     "Lancaster dynasty",
-    "Lancaster family"
+    "Lancaster family",
+    "Lancashire"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Lancashire"
+     ],
+     "line": "Lancashire is the county; Lancaster was the house. Counted."
+    }
+   ]
   },
   {
    "answer": "Hanover",
@@ -218,7 +276,10 @@
     "Spanish royal family",
     "House of Bourbon",
     "Bourbon dynasty",
-    "Bourbon family"
+    "Bourbon family",
+    "Two Sicilies",
+    "Bourbons of Naples",
+    "Bourbon kings"
    ],
    "tier": 2,
    "lore": "Its Spanish branch still reigns: Felipe VI is a Bourbon.",
@@ -334,9 +395,18 @@
    "aliases": [
     "House of Medici",
     "Medici dynasty",
-    "Medici family"
+    "Medici family",
+    "Medici bank"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Medici bank"
+     ],
+     "line": "The bank came first and the dukes after. The Medici count."
+    }
+   ]
   },
   {
    "answer": "Ptolemaic",
@@ -352,7 +422,8 @@
     "33rd Dynasty",
     "House of Ptolemaic",
     "Ptolemaic dynasty",
-    "Ptolemaic family"
+    "Ptolemaic family",
+    "Ptolemaic Egypt"
    ],
    "tier": 2,
    "lore": "Greek-speaking rulers of Egypt for nearly three centuries. Cleopatra was the first of them, it is said, to learn Egyptian."
@@ -660,7 +731,9 @@
     "Italian royal family",
     "House of Savoy",
     "Savoy dynasty",
-    "Savoy family"
+    "Savoy family",
+    "Casa Savoia",
+    "Casa di Savoia"
    ],
    "tier": 3
   },
@@ -793,7 +866,11 @@
     "House of Umayyad",
     "Umayyad dynasty",
     "Umayyad family",
-    "Umayyad Caliphate"
+    "Umayyad Caliphate",
+    "Ommayad",
+    "Omeyyad",
+    "Ommayads",
+    "Umayyid"
    ],
    "tier": 3
   },
@@ -915,7 +992,11 @@
     "House of Hashemite",
     "Hashemite dynasty",
     "Hashemite family",
-    "Iraqi royal family"
+    "Iraqi royal family",
+    "Hashim",
+    "House of Hashim",
+    "Banu Hashim",
+    "Hashimites"
    ],
    "tier": 3
   },
@@ -925,7 +1006,8 @@
     "Alawiyya dynasty",
     "Muhammad Ali",
     "House of Muhammad Ali",
-    "Egyptian royal family"
+    "Egyptian royal family",
+    "Alawiyya"
    ],
    "tier": 3
   },
@@ -938,7 +1020,10 @@
     "Moroccan royal family",
     "House of Alaouite",
     "Alaouite dynasty",
-    "Alaouite family"
+    "Alaouite family",
+    "Alawi",
+    "Alawite",
+    "Alawi dynasty"
    ],
    "tier": 3
   },
@@ -1048,7 +1133,9 @@
     "Yi family",
     "Lee family",
     "Korean royal family",
-    "Korean imperial family"
+    "Korean imperial family",
+    "Yi",
+    "Jeonju Yi clan"
    ],
    "tier": 3,
    "lore": "Korea's last dynasty, which ruled for more than five centuries, from 1392."
@@ -2089,9 +2176,18 @@
   {
    "answer": "Justinian dynasty",
    "aliases": [
-    "Justinianic dynasty"
+    "Justinianic dynasty",
+    "Justinian"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Justinian"
+     ],
+     "line": "Justinian was the emperor; his dynasty wears his name. Counted."
+    }
+   ]
   },
   {
    "answer": "Macedonian dynasty",
@@ -2107,9 +2203,25 @@
     "Parthian dynasty",
     "House of Arsacid",
     "Arsacid dynasty",
-    "Arsacid family"
+    "Arsacid family",
+    "Arsacids of Parthia",
+    "Parthian",
+    "Parthians",
+    "Parthian Empire",
+    "Parthian kings"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Parthian",
+      "Parthians",
+      "Parthian Empire",
+      "Parthian kings"
+     ],
+     "line": "Parthia's kings were the Arsacids, so the deep counts it."
+    }
+   ]
   },
   {
    "answer": "Antigonid",
@@ -2837,10 +2949,25 @@
     "Māori royal family",
     "Māori monarchy",
     "Te Wherowhero dynasty",
-    "Te Wherowhero family"
+    "Te Wherowhero family",
+    "Māori King",
+    "Māori Queen",
+    "King Movement"
    ],
    "tier": 4,
-   "lore": "In 2024 Ngā wai hono i te pō became the eighth Māori monarch since the first, her ancestor Pōtatau Te Wherowhero, in 1858."
+   "lore": "In 2024 Ngā wai hono i te pō became the eighth Māori monarch since the first, her ancestor Pōtatau Te Wherowhero, in 1858.",
+   "lenient": [
+    {
+     "said": [
+      "Māori King",
+      "Māori Queen",
+      "Māori monarchy",
+      "Māori King Movement",
+      "King Movement"
+     ],
+     "line": "One family has held the Māori throne since 1858, Pōtatau Te Wherowhero's. Counted."
+    }
+   ]
   },
   {
    "answer": "Peshwa",
@@ -2990,9 +3117,21 @@
     "House of Gwynedd",
     "House of Aberffraw",
     "Aberffraw dynasty",
-    "Aberffraw family"
+    "Aberffraw family",
+    "Gwynedd",
+    "Kings of Gwynedd"
    ],
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "said": [
+      "Gwynedd",
+      "House of Gwynedd",
+      "Kings of Gwynedd"
+     ],
+     "line": "Gwynedd was the kingdom; Aberffraw was its house. Counted."
+    }
+   ]
   },
   {
    "answer": "Dinefwr",
@@ -4260,7 +4399,9 @@
     "Sun Wu",
     "House of Eastern Wu",
     "Eastern Wu dynasty",
-    "Eastern Wu family"
+    "Eastern Wu family",
+    "Wu",
+    "Wu dynasty"
    ],
    "tier": 5
   },
@@ -6101,7 +6242,8 @@
    "answer": "House of Eric",
    "aliases": [
     "Eric dynasty",
-    "Erikska ätten"
+    "Erikska ätten",
+    "Erik dynasty"
    ],
    "tier": 5
   },
@@ -6395,6 +6537,25 @@
    "tier": 5
   },
   {
+   "answer": "Aksumite dynasty",
+   "aliases": [
+    "Aksumite",
+    "Axumite",
+    "Axumite dynasty",
+    "Kings of Aksum",
+    "Kings of Axum"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cakobau",
+   "aliases": [
+    "House of Cakobau",
+    "Cakobau dynasty"
+   ],
+   "tier": 5
+  },
+  {
    "answer": "Petrović-Njegoš",
    "aliases": [
     "House of Petrović-Njegoš",
@@ -6553,7 +6714,9 @@
     "Dynasty of Egypt",
     "Egyptian",
     "Ancient Egyptian dynasty",
-    "Pharaonic dynasty"
+    "Pharaonic dynasty",
+    "Egyptian pharaohs",
+    "Pharaohs of Egypt"
    ],
    "reason": "Egypt had more than thirty. Name one of them."
   },
@@ -6575,7 +6738,12 @@
     "Royal dynasty",
     "Imperial family",
     "Monarchy",
-    "Indian royal family"
+    "Indian royal family",
+    "Dynasty",
+    "French kings",
+    "English kings",
+    "Kings of England",
+    "Kings of France"
    ],
    "reason": "There are rather a lot of those. Name one of the families."
   },
@@ -6733,7 +6901,11 @@
     "Macbeth",
     "Meiji",
     "Meiji dynasty",
-    "Ranjit Singh"
+    "Ranjit Singh",
+    "Queen Elizabeth",
+    "Queen Elizabeth II",
+    "King Charles",
+    "King Charles III"
    ],
    "reason": "A monarch, not a house. Their family name would count."
   },
@@ -6785,7 +6957,8 @@
    "aliases": [
     "House of Pendragon",
     "Pendragons",
-    "Uther Pendragon"
+    "Uther Pendragon",
+    "King Arthur"
    ],
    "reason": "King Arthur's family belongs to legend."
   },
@@ -6821,9 +6994,37 @@
     "Mortimer",
     "Mortimers",
     "Cecil",
-    "Cecils"
+    "Cecils",
+    "Ibelin",
+    "House of Ibelin",
+    "Hamilton",
+    "House of Hamilton"
    ],
    "reason": "A great noble family, but one that never reigned."
+  },
+  {
+   "answer": "Han Solo",
+   "reason": "A smuggler from Star Wars, not a dynasty. The Han ruled China without him."
+  },
+  {
+   "answer": "Buckingham Palace",
+   "aliases": [
+    "Kensington Palace",
+    "Balmoral",
+    "Balmoral Castle",
+    "Sandringham",
+    "Versailles",
+    "Palace of Versailles",
+    "Forbidden City",
+    "Topkapı Palace",
+    "Hampton Court",
+    "Hampton Court Palace",
+    "Schönbrunn",
+    "Schönbrunn Palace",
+    "Neuschwanstein",
+    "Alhambra"
+   ],
+   "reason": "A palace, not a family. Name who lived in it."
   }
  ],
  "decoys": [

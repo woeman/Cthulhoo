@@ -67,6 +67,9 @@
   },
   {
    "answer": "Simlish",
+   "aliases": [
+    "Sim speak"
+   ],
    "tier": 2
   },
   {
@@ -101,6 +104,10 @@
   },
   {
    "answer": "Volapük",
+   "aliases": [
+    "Volapük Nulik",
+    "Reformed Volapük"
+   ],
    "tier": 3,
    "lore": "Devised in 1879 by Johann Martin Schleyer, a German priest who said God told him to in a dream."
   },
@@ -115,6 +122,9 @@
   },
   {
    "answer": "Nadsat",
+   "aliases": [
+    "Nadsat slang"
+   ],
    "tier": 3,
    "lore": "The teenage slang of A Clockwork Orange, much of it borrowed from Russian."
   },
@@ -280,10 +290,16 @@
   },
   {
    "answer": "Kryptonian",
+   "aliases": [
+    "Kryptonese"
+   ],
    "tier": 4
   },
   {
    "answer": "Gallifreyan",
+   "aliases": [
+    "Old High Gallifreyan"
+   ],
    "tier": 4
   },
   {
@@ -333,7 +349,9 @@
    "aliases": [
     "Philosophical language",
     "Wilkins's philosophical language",
-    "John Wilkins's language"
+    "John Wilkins's language",
+    "Wilkins' language",
+    "Wilkins's language"
    ],
    "tier": 5
   },
@@ -358,7 +376,8 @@
   {
    "answer": "Latino sine flexione",
    "aliases": [
-    "Interlingua de Peano"
+    "Interlingua de Peano",
+    "Peano's Interlingua"
    ],
    "tier": 5
   },
@@ -595,6 +614,9 @@
   },
   {
    "answer": "Furbish",
+   "aliases": [
+    "Furby language"
+   ],
    "tier": 5,
    "lore": "The language of Furby toys, which start out speaking it and slowly switch to English as if learning."
   },
@@ -670,6 +692,137 @@
    "tier": 5
   },
   {
+   "answer": "Rohirric",
+   "tier": 5
+  },
+  {
+   "answer": "Ilaksh",
+   "tier": 5
+  },
+  {
+   "answer": "Signuno",
+   "tier": 5
+  },
+  {
+   "answer": "Mundolinco",
+   "tier": 5
+  },
+  {
+   "answer": "Mondial",
+   "tier": 5
+  },
+  {
+   "answer": "Spokil",
+   "tier": 5
+  },
+  {
+   "answer": "Romanid",
+   "tier": 5
+  },
+  {
+   "answer": "Neo",
+   "tier": 5
+  },
+  {
+   "answer": "Uropi",
+   "tier": 5
+  },
+  {
+   "answer": "Arcaicam Esperantom",
+   "tier": 5
+  },
+  {
+   "answer": "Unish",
+   "tier": 5
+  },
+  {
+   "answer": "Ferengi",
+   "tier": 5
+  },
+  {
+   "answer": "Hardic",
+   "tier": 5
+  },
+  {
+   "answer": "Draconic",
+   "tier": 5
+  },
+  {
+   "answer": "Damin",
+   "tier": 5
+  },
+  {
+   "answer": "Lincos",
+   "aliases": [
+    "Lingua cosmica"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bolak",
+   "aliases": [
+    "Blue language",
+    "Langue bleue"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Old Tongue",
+   "tier": 5
+  },
+  {
+   "answer": "Droidspeak",
+   "tier": 5
+  },
+  {
+   "answer": "Cityspeak",
+   "aliases": [
+    "Blade Runner Cityspeak"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gungan",
+   "aliases": [
+    "Gunganese",
+    "Gungan Basic"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Heptapod B",
+   "aliases": [
+    "Heptapod",
+    "Heptapod A",
+    "Heptapod language"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Smurfish",
+   "aliases": [
+    "Smurf language",
+    "Smurf"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Australasian Signed English",
+   "aliases": [
+    "Signed English",
+    "Australian Signed English"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Key Word Sign",
+   "aliases": [
+    "Key Word Sign Australia",
+    "KWS"
+   ],
+   "tier": 5
+  },
+  {
    "answer": "Lingua Ignota",
    "aliases": [
     "Ignota lingua"
@@ -702,7 +855,10 @@
     "Gibberish",
     "Leet",
     "Leetspeak",
-    "Al Bhed"
+    "Al Bhed",
+    "Ubbese",
+    "Opposite language",
+    "1337"
    ],
    "reason": "A game or cipher played on another language, not a language of its own."
   },
@@ -713,7 +869,8 @@
     "Polari",
     "Thieves' cant",
     "Text speak",
-    "Slang"
+    "Slang",
+    "Cant"
    ],
    "reason": "Slang laid over English, not an invented language."
   },
@@ -732,7 +889,12 @@
     "Tok Pisin",
     "Bislama",
     "Pidgin English",
-    "Haitian Creole"
+    "Haitian Creole",
+    "Kriol",
+    "Australian Kriol",
+    "Torres Strait Creole",
+    "Yumplatok",
+    "Chinook Jargon"
    ],
    "reason": "Pidgins and creoles grow up naturally, not by design."
   },
@@ -759,7 +921,9 @@
    "aliases": [
     "Landsmål",
     "Rumantsch Grischun",
-    "Euskara Batua"
+    "Euskara Batua",
+    "Bokmål",
+    "Høgnorsk"
    ],
    "reason": "A written standard built from real dialects, not an invented language."
   },
@@ -793,7 +957,12 @@
     "Lisp",
     "Scratch",
     "Programming language",
-    "Code"
+    "Code",
+    "C",
+    "C#",
+    "Swift",
+    "Kotlin",
+    "PHP"
    ],
    "reason": "A programming language. Invented, but for computers, not people."
   },
@@ -814,7 +983,9 @@
    "answer": "Tengwar",
    "aliases": [
     "Cirth",
-    "Sarati"
+    "Sarati",
+    "Elvish script",
+    "Elvish alphabet"
    ],
    "reason": "Tolkien's Elvish alphabet, not a language."
   },
@@ -896,9 +1067,83 @@
   {
    "answer": "Lingua franca",
    "aliases": [
-    "Sabir"
+    "Sabir",
+    "Mediterranean Lingua Franca"
    ],
    "reason": "A trading tongue that grew up in Mediterranean ports, not one made on purpose."
+  },
+  {
+   "answer": "Doublethink",
+   "reason": "A habit of mind from Nineteen Eighty-Four, not a language. Newspeak would count."
+  },
+  {
+   "answer": "Strine",
+   "aliases": [
+    "Aussie English",
+    "Australian English",
+    "Strayan",
+    "Ocker"
+   ],
+   "reason": "Australian English, spelt the way it sounds. Real, not invented."
+  },
+  {
+   "answer": "Zamenhof",
+   "aliases": [
+    "L. L. Zamenhof",
+    "Ludwik Zamenhof",
+    "Tolkien",
+    "J. R. R. Tolkien",
+    "David J. Peterson",
+    "David Peterson",
+    "Marc Okrand",
+    "Paul Frommer",
+    "Schleyer",
+    "Johann Martin Schleyer"
+   ],
+   "reason": "A person who made languages, not a language. Name one they made."
+  },
+  {
+   "answer": "Shorthand",
+   "aliases": [
+    "Pitman",
+    "Pitman shorthand",
+    "Gregg shorthand",
+    "Teeline"
+   ],
+   "reason": "A quick way to write a language down, not a language of its own."
+  },
+  {
+   "answer": "Hangul",
+   "aliases": [
+    "Hangeul",
+    "Shavian",
+    "Shavian alphabet",
+    "Deseret alphabet",
+    "Deseret",
+    "Quikscript",
+    "Unifon",
+    "Initial Teaching Alphabet",
+    "ITA",
+    "Visible Speech",
+    "Cherokee syllabary",
+    "N'Ko",
+    "Adlam",
+    "Glagolitic",
+    "Cyrillic",
+    "Runes",
+    "Futhark",
+    "Ogham"
+   ],
+   "reason": "An alphabet invented for a real language, not a language itself."
+  },
+  {
+   "answer": "Babel fish",
+   "aliases": [
+    "Universal translator",
+    "Rosetta Stone",
+    "Duolingo"
+   ],
+   "reason": "A way across languages, not a language itself."
   }
  ],
  "section": "Languages",

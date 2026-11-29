@@ -375,7 +375,8 @@
     "Fall of Tobruk",
     "Rats of Tobruk",
     "Tobruk",
-    "Battle of Tobruk"
+    "Battle of Tobruk",
+    "Tobruk siege"
    ],
    "tier": 2
   },
@@ -1035,7 +1036,9 @@
    "answer": "Battle of the Seelow Heights",
    "aliases": [
     "Seelow Heights",
-    "Battle for the Seelow Heights"
+    "Battle for the Seelow Heights",
+    "Oder",
+    "Battle of the Oder"
    ],
    "tier": 4
   },
@@ -1132,7 +1135,9 @@
    "answer": "Battle of Cape Matapan",
    "aliases": [
     "Cape Matapan",
-    "Battle for Cape Matapan"
+    "Battle for Cape Matapan",
+    "Matapan",
+    "Battle of Matapan"
    ],
    "tier": 4
   },
@@ -1152,9 +1157,22 @@
    "aliases": [
     "Compass",
     "Battle of Sidi Barrani",
-    "Sidi Barrani"
+    "Sidi Barrani",
+    "Derna",
+    "Battle of Derna",
+    "Capture of Derna"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Derna",
+      "Battle of Derna",
+      "Capture of Derna"
+     ],
+     "line": "Derna fell to the Australians in Operation Compass, January 1941. The operation counts."
+    }
+   ]
   },
   {
    "answer": "Operation Crusader",
@@ -1338,7 +1356,8 @@
     "Korsun–Cherkassy Gap",
     "Battle of Korsun",
     "Battle of Korsun–Cherkassy",
-    "Battle of Cherkassy"
+    "Battle of Cherkassy",
+    "Korsun"
    ],
    "tier": 4
   },
@@ -1520,7 +1539,8 @@
     "Battle of Sanananda",
     "Battle of Buna–Gona–Sanananda",
     "Buna",
-    "Gona"
+    "Gona",
+    "Sanananda"
    ],
    "tier": 4
   },
@@ -1565,9 +1585,22 @@
     "Sydney Harbour",
     "Battle of Sydney Harbour",
     "Raid on Sydney Harbour",
-    "Bombing of Sydney Harbour"
+    "Bombing of Sydney Harbour",
+    "Midget submarines",
+    "Midget submarine attack",
+    "Midget subs"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Midget submarines",
+      "Midget submarine attack",
+      "Midget subs"
+     ],
+     "line": "The midget submarines made the attack, so it counts."
+    }
+   ]
   },
   {
    "answer": "Aleutian Islands campaign",
@@ -1689,7 +1722,8 @@
     "Bombing of Hamburg",
     "Hamburg firestorm",
     "Hamburg raids",
-    "Gomorrah"
+    "Gomorrah",
+    "Hamburg"
    ],
    "tier": 4
   },
@@ -1714,7 +1748,8 @@
     "Schweinfurt raid",
     "Regensburg raid",
     "Black Thursday",
-    "Raid on Schweinfurt"
+    "Raid on Schweinfurt",
+    "Schweinfurt"
    ],
    "tier": 4
   },
@@ -1811,7 +1846,13 @@
     "Battle of Balikpapan",
     "Balikpapan",
     "Battle of Labuan",
-    "Oboe operations"
+    "Oboe operations",
+    "Labuan",
+    "Battle of North Borneo",
+    "Borneo",
+    "Brunei",
+    "Brunei Bay",
+    "Battle of Brunei Bay"
    ],
    "tier": 4
   },
@@ -1863,6 +1904,57 @@
     "Marianas",
     "Mariana and Palau Islands",
     "Battle of Mariana and Palau Islands"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Crimean offensive",
+   "aliases": [
+    "Crimea",
+    "Crimean campaign",
+    "Battle of Crimea",
+    "Liberation of Crimea"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "East Prussian offensive",
+   "aliases": [
+    "East Prussia",
+    "East Prussian operation",
+    "Battle of East Prussia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Papuan campaign",
+   "aliases": [
+    "Papua",
+    "Papua campaign",
+    "Battle of Papua"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Battle for Australia",
+   "aliases": [
+    "Battle of Australia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Solomon Islands campaign",
+   "aliases": [
+    "Solomons campaign",
+    "Solomon Islands",
+    "Solomons"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Philippines campaign",
+   "aliases": [
+    "Liberation of the Philippines"
    ],
    "tier": 4
   },
@@ -2181,7 +2273,11 @@
    "aliases": [
     "Operation Exporter",
     "Syria–Lebanon",
-    "Battle of Syria–Lebanon"
+    "Battle of Syria–Lebanon",
+    "Syria",
+    "Syria campaign",
+    "Syrian campaign",
+    "Syria and Lebanon"
    ],
    "tier": 5
   },
@@ -2386,6 +2482,11 @@
   },
   {
    "answer": "Jassy–Kishinev offensive",
+   "aliases": [
+    "Iasi",
+    "Jassy",
+    "Battle of Iasi"
+   ],
    "tier": 5
   },
   {
@@ -2401,7 +2502,10 @@
    "aliases": [
     "Lake Balaton Offensive",
     "Unternehmen Frühlingserwachen",
-    "Spring Awakening"
+    "Spring Awakening",
+    "Lake Balaton",
+    "Balaton",
+    "Battle of Lake Balaton"
    ],
    "tier": 5
   },
@@ -2496,7 +2600,8 @@
     "Santa Cruz Islands",
     "Battle for the Santa Cruz Islands",
     "Battle of Santa Cruz",
-    "Battle of Santa Cruz Islands"
+    "Battle of Santa Cruz Islands",
+    "Santa Cruz"
    ],
    "tier": 5
   },
@@ -2563,25 +2668,54 @@
    "answer": "Battle of Timor",
    "aliases": [
     "Timor",
-    "Battle for Timor"
+    "Battle for Timor",
+    "Sparrow Force"
    ],
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "said": [
+      "Sparrow Force"
+     ],
+     "line": "Sparrow Force fought on Timor from 1942. The battle counts."
+    }
+   ]
   },
   {
    "answer": "Battle of Rabaul",
    "aliases": [
     "Rabaul",
-    "Battle for Rabaul"
+    "Battle for Rabaul",
+    "Lark Force"
    ],
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "said": [
+      "Lark Force"
+     ],
+     "line": "Lark Force defended Rabaul in January 1942. The battle counts."
+    }
+   ]
   },
   {
    "answer": "Battle of Sunda Strait",
    "aliases": [
     "Sunda Strait",
-    "Battle for Sunda Strait"
+    "Battle for Sunda Strait",
+    "HMAS Perth",
+    "USS Houston"
    ],
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "said": [
+      "HMAS Perth",
+      "USS Houston"
+     ],
+     "line": "Sunk in the Battle of Sunda Strait, March 1942. The battle counts."
+    }
+   ]
   },
   {
    "answer": "Indian Ocean raid",
@@ -2780,17 +2914,39 @@
    "answer": "Battle of Ambon",
    "aliases": [
     "Ambon",
-    "Battle for Ambon"
+    "Battle for Ambon",
+    "Gull Force"
    ],
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "said": [
+      "Gull Force"
+     ],
+     "line": "Gull Force was the Australian force that held Ambon in 1942. The battle counts."
+    }
+   ]
   },
   {
    "answer": "Battle of Muar",
    "aliases": [
     "Muar",
-    "Battle for Muar"
+    "Battle for Muar",
+    "Bakri",
+    "Battle of Bakri",
+    "Parit Sulong",
+    "Parit Sulong Bridge"
    ],
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "said": [
+      "Parit Sulong",
+      "Parit Sulong Bridge"
+     ],
+     "line": "The Battle of Muar ended at the Parit Sulong bridge in January 1942. Counted."
+    }
+   ]
   },
   {
    "answer": "Battle of Gemas",
@@ -2901,7 +3057,11 @@
     "Battle of Shaggy Ridge",
     "Shaggy Ridge",
     "Huon Peninsula",
-    "Battle of Huon Peninsula"
+    "Battle of Huon Peninsula",
+    "Sattelberg",
+    "Battle of Sattelberg",
+    "Scarlet Beach",
+    "Battle of Scarlet Beach"
    ],
    "tier": 5
   },
@@ -3022,7 +3182,9 @@
     "Battle of the Sangro",
     "Sangro",
     "Moro River",
-    "Battle of Moro River"
+    "Battle of Moro River",
+    "Sangro River",
+    "Battle of Sangro"
    ],
    "tier": 5
   },
@@ -3043,6 +3205,437 @@
     "Rapido River",
     "Rapido",
     "Battle for Rapido River"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Battle of Kock",
+   "aliases": [
+    "Kock"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Battle of Mokra",
+   "aliases": [
+    "Mokra"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Battle of Wizna",
+   "aliases": [
+    "Wizna",
+    "Polish Thermopylae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Siege of Modlin",
+   "aliases": [
+    "Modlin",
+    "Battle of Modlin"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Siege of Lwów",
+   "aliases": [
+    "Lwów",
+    "Siege of Lviv",
+    "Battle of Lwów",
+    "Battle of Lviv"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Battle of Mława",
+   "aliases": [
+    "Mława"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Battle of Tomaszów Lubelski",
+   "aliases": [
+    "Tomaszów Lubelski"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Battle of Hel",
+   "aliases": [
+    "Hel",
+    "Defence of Hel",
+    "Hel Peninsula"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Velikiye Luki offensive",
+   "aliases": [
+    "Velikiye Luki",
+    "Battle of Velikiye Luki",
+    "Velikie Luki"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mius Front",
+   "aliases": [
+    "Mius",
+    "Mius offensive",
+    "Mius River"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "East Pomeranian offensive",
+   "aliases": [
+    "East Pomerania",
+    "Pomeranian offensive",
+    "Battle of Kolberg",
+    "Kolberg"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Battle of Kaiapit",
+   "aliases": [
+    "Kaiapit"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Landing at Nadzab",
+   "aliases": [
+    "Nadzab",
+    "Battle of Nadzab"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aitape–Wewak campaign",
+   "aliases": [
+    "Aitape",
+    "Wewak",
+    "Battle of Wewak",
+    "Battle of Aitape"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "New Georgia campaign",
+   "aliases": [
+    "New Georgia",
+    "Battle of New Georgia",
+    "Munda Point",
+    "Battle of Munda Point"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Battle of Tulagi",
+   "aliases": [
+    "Tulagi",
+    "Battle of Tulagi and Gavutu–Tanambogo",
+    "Gavutu",
+    "Tanambogo"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Battle of Kula Gulf",
+   "aliases": [
+    "Kula Gulf"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Battle of Kolombangara",
+   "aliases": [
+    "Kolombangara"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Battle of Vella Lavella",
+   "aliases": [
+    "Vella Lavella"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Battle of Empress Augusta Bay",
+   "aliases": [
+    "Empress Augusta Bay"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Battle of Cape St. George",
+   "aliases": [
+    "Cape St. George"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Battle of Mindanao",
+   "aliases": [
+    "Mindanao",
+    "Mindanao campaign"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Battle of Ormoc Bay",
+   "aliases": [
+    "Ormoc Bay",
+    "Ormoc"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Battle off Cape Engaño",
+   "aliases": [
+    "Cape Engaño",
+    "Battle of Cape Engaño"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Battle of the Sibuyan Sea",
+   "aliases": [
+    "Sibuyan Sea",
+    "Battle of Sibuyan Sea"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Battle of Dutch Harbor",
+   "aliases": [
+    "Dutch Harbor",
+    "Dutch Harbour",
+    "Bombing of Dutch Harbor",
+    "Attack on Dutch Harbor"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Attack on Broome",
+   "aliases": [
+    "Broome",
+    "Raid on Broome",
+    "Bombing of Broome"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shelling of Newcastle",
+   "aliases": [
+    "Newcastle shelling",
+    "Bombardment of Newcastle",
+    "Shelling of Sydney",
+    "Shelling of Sydney and Newcastle"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Battle of Brigade Hill",
+   "aliases": [
+    "Brigade Hill",
+    "Mission Ridge",
+    "Mission Ridge–Brigade Hill",
+    "Battle of Mission Ridge–Brigade Hill"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Battle of Eora Creek",
+   "aliases": [
+    "Eora Creek"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Battle of Ioribaiwa",
+   "aliases": [
+    "Ioribaiwa",
+    "Ioribaiwa Ridge"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Battle of Oivi–Gorari",
+   "aliases": [
+    "Oivi–Gorari"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Siege of Giarabub",
+   "aliases": [
+    "Giarabub",
+    "Jarabub",
+    "Battle of Giarabub"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Battle of Tel el Eisa",
+   "aliases": [
+    "Tel el Eisa",
+    "Tell el Eisa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Battle of Damour",
+   "aliases": [
+    "Damour"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Battle of Merdjayoun",
+   "aliases": [
+    "Merdjayoun",
+    "Marjayoun",
+    "Battle of Marjayoun"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Battle of Vevi",
+   "aliases": [
+    "Vevi",
+    "Klidi Pass",
+    "Battle of Klidi Pass"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Battle of Pinios Gorge",
+   "aliases": [
+    "Pinios Gorge",
+    "Tempe Gorge",
+    "Battle of Tempe Gorge"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Battle of Rethymno",
+   "aliases": [
+    "Rethymno",
+    "Retimo",
+    "Battle of Retimo",
+    "Rethymnon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Battle of Maleme",
+   "aliases": [
+    "Maleme",
+    "Maleme airfield"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Battle of 42nd Street",
+   "aliases": [
+    "42nd Street",
+    "Forty-Second Street"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Battle of Galatas",
+   "aliases": [
+    "Galatas"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Battle of Orsogna",
+   "aliases": [
+    "Orsogna",
+    "Battles of Orsogna"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Battle of El Mreir",
+   "aliases": [
+    "El Mreir",
+    "Second Battle of Ruweisat Ridge"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dodecanese campaign",
+   "aliases": [
+    "Battle of Leros",
+    "Leros",
+    "Battle of Kos",
+    "Battle of Rhodes"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Battle of Thermopylae (1941)",
+   "aliases": [
+    "Thermopylae 1941",
+    "Thermopylae Line",
+    "Thermopylae",
+    "Battle of Thermopylae"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "said": [
+      "Thermopylae",
+      "Battle of Thermopylae"
+     ],
+     "line": "The Spartans held the pass in 480 BC; Anzacs held it again in April 1941. The deep counts the second stand."
+    }
+   ]
+  },
+  {
+   "answer": "Battle of Cape Spada",
+   "aliases": [
+    "Cape Spada",
+    "Battle off Cape Spada",
+    "Bartolomeo Colleoni",
+    "Sinking of the Bartolomeo Colleoni"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Battle of Kranji",
+   "aliases": [
+    "Kranji",
+    "Battle for Kranji"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Battle of the Litani River",
+   "aliases": [
+    "Litani River",
+    "Litani",
+    "Battle of Litani River",
+    "Battle of the Litani"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Battle of Damascus (1941)",
+   "aliases": [
+    "Damascus",
+    "Battle of Damascus",
+    "Fall of Damascus",
+    "Damascus 1941"
    ],
    "tier": 5
   },
@@ -3119,7 +3712,29 @@
     "Zeebrugge Raid",
     "Spring Offensive",
     "Hundred Days Offensive",
-    "Battle of Megiddo"
+    "Battle of Megiddo",
+    "Fromelles",
+    "Battle of Fromelles",
+    "Pozières",
+    "Battle of Pozières",
+    "Villers-Bretonneux",
+    "Battle of Villers-Bretonneux",
+    "Beersheba",
+    "Charge at Beersheba",
+    "Hamel",
+    "Battle of Hamel",
+    "Mont St Quentin",
+    "Mont Saint-Quentin",
+    "Battle of Mont St Quentin",
+    "Lone Pine",
+    "Battle of Lone Pine",
+    "The Nek",
+    "Battle of the Nek",
+    "Battle of Romani",
+    "Bullecourt",
+    "Battle of Bullecourt",
+    "Polygon Wood",
+    "Battle of Polygon Wood"
    ],
    "reason": "A battle of the First World War."
   },
@@ -3153,12 +3768,20 @@
     "Katyn massacre",
     "Katyn",
     "Lidice massacre",
-    "Oradour-sur-Glane massacre"
+    "Oradour-sur-Glane massacre",
+    "Auschwitz",
+    "Auschwitz-Birkenau"
    ],
    "reason": "An atrocity against the defenceless, not a battle."
   },
   {
    "answer": "Bataan Death March",
+   "aliases": [
+    "Sandakan Death Marches",
+    "Sandakan death march",
+    "Sandakan",
+    "Death march"
+   ],
    "reason": "A forced march of prisoners, not a battle."
   },
   {
@@ -3175,7 +3798,8 @@
     "Operation Herkules",
     "Operation Felix",
     "Operation Foxley",
-    "Operation Pike"
+    "Operation Pike",
+    "Brisbane Line"
    ],
    "reason": "A plan never carried out."
   },
@@ -3205,7 +3829,9 @@
    "aliases": [
     "Colditz",
     "Wooden Horse",
-    "Stalag Luft III"
+    "Stalag Luft III",
+    "Cowra breakout",
+    "Cowra POW breakout"
    ],
    "reason": "A breakout from a prison camp, not a battle."
   },
@@ -3242,6 +3868,9 @@
   },
   {
    "answer": "Blitzkrieg",
+   "aliases": [
+    "Lightning war"
+   ],
    "reason": "A way of fighting, not a battle."
   },
   {
@@ -3279,7 +3908,28 @@
     "Waterloo",
     "Battle of Hastings",
     "Battle of Trafalgar",
-    "Battle of Gettysburg"
+    "Battle of Gettysburg",
+    "Long Tan",
+    "Battle of Long Tan",
+    "Kapyong",
+    "Battle of Kapyong",
+    "Coral–Balmoral",
+    "Battle of Coral–Balmoral",
+    "Maryang San",
+    "Battle of Maryang San",
+    "Hastings",
+    "Trafalgar",
+    "Gettysburg",
+    "Crimean War",
+    "Charge of the Light Brigade",
+    "Light Brigade",
+    "Battle of Balaclava",
+    "Balaclava",
+    "Rorke's Drift",
+    "Battle of Isandlwana",
+    "Eureka Stockade",
+    "Battle of Agincourt",
+    "Agincourt"
    ],
    "reason": "From another war."
   },
@@ -3337,6 +3987,77 @@
     "A-bomb"
    ],
    "reason": "A bomber or a bomb, not a battle. Name the attack itself."
+  },
+  {
+   "answer": "Second World War",
+   "aliases": [
+    "World War Two",
+    "World War II",
+    "World War 2",
+    "WW2",
+    "WWII"
+   ],
+   "reason": "The whole war. Name one battle of it."
+  },
+  {
+   "answer": "First World War",
+   "aliases": [
+    "World War One",
+    "World War I",
+    "World War 1",
+    "WW1",
+    "WWI",
+    "Great War"
+   ],
+   "reason": "The war before. Name a battle of the Second."
+  },
+  {
+   "answer": "Rommel",
+   "aliases": [
+    "Erwin Rommel",
+    "Desert Fox",
+    "Montgomery",
+    "Bernard Montgomery",
+    "Monty",
+    "Patton",
+    "George Patton",
+    "MacArthur",
+    "Douglas MacArthur",
+    "Eisenhower",
+    "Zhukov",
+    "Adolf Hitler",
+    "Churchill",
+    "Winston Churchill",
+    "Blamey",
+    "Thomas Blamey",
+    "Slim",
+    "Bill Slim",
+    "Stalin",
+    "Roosevelt",
+    "Mussolini",
+    "Hirohito",
+    "Tojo",
+    "De Gaulle",
+    "Charles de Gaulle",
+    "Guderian",
+    "Nimitz"
+   ],
+   "reason": "A commander, not a battle. Name one he fought."
+  },
+  {
+   "answer": "Z Special Unit",
+   "aliases": [
+    "Z Special",
+    "Z Special Force"
+   ],
+   "reason": "A commando unit, not a battle. Name a raid it made."
+  },
+  {
+   "answer": "Changi Prison",
+   "aliases": [
+    "Changi POW camp"
+   ],
+   "reason": "A prison camp, not a battle."
   }
  ],
  "section": "World history",

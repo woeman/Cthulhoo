@@ -6,7 +6,7 @@ Rules: Any drink, hot or cold, with or without alcohol, by its everyday name, it
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (1234 answers)
+## Accepted now (1291 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -15,7 +15,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Water — Tap water | Mineral water | Sparkling water | Soda water | Bottled water | H2O | Aqua
 - Milk — Chocolate milk | Flavoured milk | Strawberry milk | Iced chocolate | Hot chocolate | Milo | Cocoa
 - Coffee — Latte | Cappuccino | Flat white | Espresso | Long black | Iced coffee | Mocha | Expresso | Café solo | Caffè espresso | Shot of espresso | Single espresso | Single shot | Espresso shot | Shot of coffee | Coffee shot | Single shot espresso | Shot | Italian coffee | Caffè latte | Café latte | Oat latte | Oat milk latte | Soy latte | Skinny latte | Soy milk latte | Almond latte | Almond milk latte | Skim latte | Skim milk latte | Coconut latte | Coconut milk latte | Macadamia latte | Macadamia milk latte | Lactose free latte | Full cream latte | Decaf latte | Large latte | Small latte | Regular latte | Medium latte | Strong latte | Weak latte | Double shot latte | Extra hot latte | Hot latte | Takeaway latte | Half strength latte | Latty | Lattay | Latay | Lahtay | Three quarter latte | 3/4 latte | Cappucino | Capuccino | Cappa | Wet cappuccino | Dry cappuccino | Caramel cappuccino | Soy cappuccino | Soy milk cappuccino | Oat cappuccino | Oat milk cappuccino | Almond cappuccino | Almond milk cappuccino | Skim cappuccino | Skim milk cappuccino | Skinny cappuccino | Coconut cappuccino | Coconut milk cappuccino | Macadamia cappuccino | Macadamia milk cappuccino | Lactose free cappuccino | Full cream cappuccino | Decaf cappuccino | Large cappuccino | Small cappuccino | Regular cappuccino | Medium cappuccino | Strong cappuccino | Weak cappuccino | Double shot cappuccino | Extra hot cappuccino | Hot cappuccino | Takeaway cappuccino | Half strength cappuccino | Cap | Soy cap | Skinny cap | Almond cap | Oat cap | Skim cap | Cuppachino | Cuppaccino | Capaccino | Mugaccino | Mugachino | Muggachino | Flattie | Soy flat white | Soy milk flat white | Oat flat white | Oat milk flat white | Almond flat white | Almond milk flat white | Skim flat white | Skim milk flat white | Skinny flat white | Coconut flat white | Coconut milk flat white | Macadamia flat white | Macadamia milk flat white | Lactose free flat white | Full cream flat white | Decaf flat white | Large flat white | Small flat white | Regular flat white | Medium flat white | Strong flat white | Weak flat white | Double shot flat white | Extra hot flat white | Hot flat white | Takeaway flat white | Half strength flat white | Flat | Flatty | Soy flattie | Oat flattie | Café mocha | Caffè mocha | Mochaccino | Mocha latte | Hot mocha | Mocha coffee | Mocha cappuccino | Soy mocha | Oat mocha | Almond mocha | Skim mocha | Skinny mocha | Decaf mocha | Large mocha | Small mocha | Strong mocha | Moka | Choc coffee | Chocolate coffee | Cocoa coffee | Hot chocolate with coffee | Hot chocolate with a shot | Coffee hot chocolate | Mocachino | Mochachino | Mocaccino | Moccachino | Milo coffee | Coffee Milo | Milo with a shot | Ice coffee | Iced | Café glacé | Cold coffee | Farmers Union Iced Coffee | Farmers Union | FUIC | Dare Iced Coffee | Dare | Ice Break | Oak Iced Coffee | Big M Iced Coffee | Barista Bros | Pauls Iced Coffee | Masters Iced Coffee | Norco Iced Coffee | Iced coffee milk | Carton iced coffee | Japanese iced coffee | Tall black
-- Tea — Cup of tea | Cuppa | Green tea | Black tea | Iced tea | Chai | Herbal tea | Green | Chinese green tea | Japanese green tea | Lu cha | Black | Hong cha | Hong cha tea | Kocha | Masala chai | Chai tea | Chai latte | Masala tea | Indian chai | Cutting chai | Dirty chai | Masala chai tea | Chai latte tea | Indian chai tea | Cutting chai tea | Dirty chai tea | Herbal | Herbal infusion | Tisane | Infusion | Herb tea | Herbal infusion tea | Tisane tea | Infusion tea | Ice tea | Lemon iced tea | Peach iced tea
+- Tea — Cup of tea | Cuppa | Green tea | Black tea | Iced tea | Chai | Herbal tea | Green | Chinese green tea | Japanese green tea | Lu cha | Black | Hong cha | Hong cha tea | Kocha | Masala chai | Chai tea | Chai latte | Masala tea | Indian chai | Cutting chai | Dirty chai | Masala chai tea | Chai latte tea | Indian chai tea | Cutting chai tea | Dirty chai tea | Herbal | Herbal infusion | Tisane | Infusion | Herb tea | Herbal infusion tea | Tisane tea | Infusion tea | Ice tea | Lemon iced tea | Peach iced tea | Arizona Iced Tea | Arizona Ice Tea | Arizona tea | Lipton Ice Tea | Lipton Iced Tea | Nestea Iced Tea
 - Juice — Orange juice | OJ | Apple juice | Fruit juice | Pineapple juice | Grape juice | Cranberry juice | Tomato juice | Juice box
 - Coke — Coca-Cola | Cola | Pepsi | Diet Coke | Coke Zero
 - Lemonade — Sprite | 7 Up | Fanta | Solo | Lift | Soft drink | Soda | Pop | Fizzy drink | Ginger beer | Ginger ale | Root beer | Dr Pepper | Creaming soda | Pasito | Lemon squash | Lemon Lime and Bitters | LLB | Passiona | Kirks | Sarsaparilla soft drink | Lemon lime bitters | Soda lime and bitters | Lime and bitters | Lemon lime and bitters with soda
@@ -27,7 +27,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Smoothie — Smoothies | Milkshake | Thickshake | Frappe | Frappuccino | Greek frappé | Café frappé | Nescafé frappé | Frape | Caramel frappé | Frappa | Frappucino | Caramel Frappuccino | Mocha Frappuccino | Java Chip Frappuccino | Frap
 - Cordial — Squash | Ribena | Kool-Aid | Tang
 - Energy drink — Red Bull | Monster | V | Mother | Gatorade | Powerade | Sports drink | Lucozade
-- Vodka — Gin | Rum | Whisky | Whiskey | Tequila | Brandy | Bourbon | Scotch | Cognac | Spirits | Bundy | Bundaberg Rum | Mother's ruin | Ginebra | Ron | Rhum | Uisge beatha | Usquebaugh | Blanco tequila | Reposado | Añejo | Silver tequila | Gold tequila | Tequila blanco | Tequila reposado | Tequila añejo | Blanco | Plata | Joven | Extra añejo | Cristalino | Weinbrand | Napoleon brandy | Bourbon whiskey | Kentucky bourbon | Straight bourbon | Kentucky straight bourbon | Scotch whisky | Scottish whisky | Scotch ale | Wee heavy | Strong Scotch ale | Scotch beer
+- Vodka — Gin | Rum | Whisky | Whiskey | Tequila | Brandy | Bourbon | Scotch | Cognac | Spirits | Bundy | Bundaberg Rum | Vodka shot | Vodka shots | Mother's ruin | Ginebra | Ron | Rhum | Uisge beatha | Usquebaugh | Blanco tequila | Reposado | Añejo | Silver tequila | Gold tequila | Tequila blanco | Tequila reposado | Tequila añejo | Blanco | Plata | Joven | Extra añejo | Cristalino | Reposado tequila | Añejo tequila | Joven tequila | Tequila shot | Tequila shots | Weinbrand | Napoleon brandy | Grape brandy | Bourbon whiskey | Kentucky bourbon | Straight bourbon | Kentucky straight bourbon | Scotch whisky | Scottish whisky | Scotch ale | Wee heavy | Strong Scotch ale | Scotch beer
 - Cocktail — Mojito | Margarita | Martini | Pina colada | Cosmopolitan | Daiquiri | Bloody Mary | Negroni | Espresso martini | Mai tai | Long Island iced tea | Aperol spritz | Spritz | Espresso martini cocktail | Espresso tini | Coffee martini | Mohito | Strawberry mojito | Classic mojito | Moheeto | Mojeeto | Moheto | Mojitos | Passionfruit mojito | Mango mojito | Raspberry mojito | Frozen margarita | Strawberry margarita | Marg | Margs | Spicy margarita | Cadillac margarita | Classic margarita | Margarita on the rocks | Mango margarita | Watermelon margarita | Tequila margarita | Mezcal margarita | Margie | Margy | Margaritas | Chilli margarita | Chili margarita | Coconut margarita | Frozen marg | Dirty martini | Vodka martini | Dry martini | Gin martini | Vodkatini | Gin and French | Wet martini | Perfect martini | Classic martini | Extra dry martini | Shaken not stirred | Bond martini | James Bond martini | Colada | Piña colada cocktail | Pina | Cosmo | Daquiri | Daiquiry | Strawberry daiquiri | Frozen daiquiri | Banana daiquiri | Classic daiquiri | Rum daiquiri | Dakiri | Dackery | Dakery | Daquiry | Mango daiquiri | Bloody Marys | Bloody Marie | Long Island | Long Island Tea | LIIT | Long Island Ice Tea | Long Island Iced Teas | Expresso martini | Vodka espresso | Classic Negroni | Mezcal Negroni | Spritz Veneziano | Venetian spritz | Aperol spritzer
 - Cider — Apple cider | Pear cider
 - Kombucha — Kefir | Booch | Kombucha tea | Booch tea
@@ -35,7 +35,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bubble tea — Boba | Boba tea | Pearl milk tea | Tapioca tea | Boba milk tea | Taro milk tea | Taro bubble tea | Brown sugar boba | Brown sugar milk tea | Tiger milk tea
 - Slushie — Slushy | Slurpee | Frozen Coke | Icee
 - Punch — Fruit punch | Sangria | Mulled wine | Eggnog | Sangria blanca | White sangria | Red sangria | Glühwein | Vin chaud | Glögg | Vin brulé | Hot wine | Spiced wine | Rum punch | Bajan rum punch | Jamaican rum punch | Party punch | Punch bowl | Brandy eggnog | Rum eggnog
-- Sake — Soju | Baijiu | Chinese white liquor | Chinese liquor | Shaojiu
+- Sake — Soju | Baijiu | Chinese white liquor | Chinese liquor | Shaojiu | Sorghum spirit
 - Port — Sherry | Vermouth | Mead
 
 ### Tier 3: known to fans (19)
@@ -46,11 +46,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kvass — Kvas | Kwas | Bread beer | Kvass beer | Kvas beer | Kwas beer
 - Ayran — Doogh
 - Matcha — Matcha latte | Maccha | Powdered green tea | Matcha tea | Maccha tea | Matcha latte tea
-- Turmeric latte — Golden milk | Dirty chai latte | Chai coffee | Coffee chai | Chai with coffee | Chai with a shot | Chai with espresso
+- Turmeric latte — Golden milk | Dirty chai latte | Chai coffee | Coffee chai | Chai with coffee | Chai with a shot | Chai with espresso | Haldi doodh
 - Ovaltine — Horlicks | Bournvita
 - Irn-Bru — Inca Kola | Tizer | Vimto | Mountain Dew | Tab | Fresca | Schweppes | Bundaberg
 - Tonic water — Tonic | Bitters | Angostura bitters | Angostura | Aromatic bitters
-- Absinthe — Ouzo | Sambuca | Grappa | Limoncello | Baileys | Kahlua | Schnapps | Jägermeister | Pastis | Raki | Baileys Irish Cream | White sambuca | Black sambuca | Molinari | Absinth | Green Fairy | La Fée Verte | Schnaps | Schnap | Snaps | Lemoncello | Lemon liqueur | Limoncino | Crema di limoncello | Limoncello cream | Jäger | Jaeger | Ricard | Pastis 51 | Lion's milk
+- Absinthe — Ouzo | Sambuca | Grappa | Limoncello | Baileys | Kahlua | Schnapps | Jägermeister | Pastis | Raki | Baileys Irish Cream | White sambuca | Black sambuca | Molinari | Sambuca Romana | Opal Nera | Sambuca shot | Absinth | Green Fairy | La Fée Verte | Absinthe verte | Absinthe blanche | La Bleue | Schnaps | Schnap | Snaps | Kahlua coffee liqueur | Lemoncello | Lemon liqueur | Limoncino | Crema di limoncello | Limoncello cream | Jäger | Jaeger | Jäger shot | Ricard | Pastis 51 | Lion's milk
 - Kava
 - Tepache — Agua fresca | Jamaica | Tamarind drink
 - Sarsaparilla
@@ -60,7 +60,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hot toddy — Irish coffee | Grog | Irish | Whiskey coffee | Whisky coffee | Coffee with whiskey | Coffee with whisky | Jameson coffee | Gaelic coffee | Toddy | Hot whisky | Hot whiskey | Whisky toddy | Naval grog | Rum grog
 - Lemon water — Lime cordial | Rose water | Barley water
 
-### Tier 4: obscure (352)
+### Tier 4: obscure (353)
 
 - Pulque
 - Chicha — Chicha de jora | Maize beer | Corn beer | Chicha beer | Chicha de jora beer
@@ -140,7 +140,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lemon tea — Lemon | Tea with lemon | Honey and lemon | Honey lemon tea | Lemon and honey
 - Ginger tea — Ginger
 - Lemon and ginger — Ginger and lemon | Lemon ginger | Lemon and ginger tea | Ginger and lemon tea | Lemon ginger tea
-- Gunpowder — Gunpowder green | Pearl tea | Zhu cha | Gunpowder tea | Gunpowder green tea | Zhu cha tea
+- Gunpowder — Gunpowder green | Pearl tea | Zhu cha | Gunpowder tea | Gunpowder green tea | Zhu cha tea | Pinhead gunpowder | Gunpowder pellet
 - Sencha — Sencha tea
 - Genmaicha — Popcorn tea | Brown rice tea | Rice tea | Genmaicha tea
 - Pu-erh — Pu'er | Ripe pu-erh | Raw pu-erh | Sheng pu-erh | Shou pu-erh | Pu-erh tea | Pu'er tea | Ripe pu-erh tea | Raw pu-erh tea | Sheng pu-erh tea | Shou pu-erh tea
@@ -154,7 +154,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Nettle — Stinging nettle | Nettle tea | Stinging nettle tea
 - Turkish tea — Çay | Rize tea
 - Peach tea — Peach black tea | Peach green tea
-- Keemun — Qimen | Keemun black | Keemun tea | Qimen tea | Keemun black tea
+- Keemun — Qimen | Keemun black | Keemun tea | Qimen tea | Keemun black tea | Keemun Mao Feng
 - Long Jing — Dragon Well | Lung Ching | Long Jing tea | Dragon Well tea | Lung Ching tea
 - Tieguanyin — Iron Goddess | Iron Goddess of Mercy | Ti Kuan Yin | Tieguanyin tea | Iron Goddess tea | Iron Goddess of Mercy tea | Ti Kuan Yin tea
 - Silver Needle — Bai Hao Yin Zhen | Silver Tip | Silver Needles | Silver Needle tea | Bai Hao Yin Zhen tea | Silver Tip tea | Silver Needles tea
@@ -168,9 +168,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Yunnan — Dian Hong | Yunnan black | Yunnan gold | Yunnan tea | Dian Hong tea | Yunnan black tea | Yunnan gold tea
 - Formosa oolong — Taiwanese oolong | Formosa | Formosa oolong tea | Taiwanese oolong tea | Formosa tea
 - Milk oolong — Jin Xuan | Milky oolong | Milk oolong tea | Jin Xuan tea | Milky oolong tea
-- Orange pekoe — Pekoe | Broken orange pekoe | Orange pekoe tea | Pekoe tea | Broken orange pekoe tea
+- Orange pekoe — Pekoe | Broken orange pekoe | Orange pekoe tea | Pekoe tea | Broken orange pekoe tea | Flowery orange pekoe | FOP | Golden flowery orange pekoe | GFOP | Tippy golden flowery orange pekoe | TGFOP | BOP | Ceylon orange pekoe
 - Russian Caravan — Caravan | Russian Caravan tea | Caravan tea
-- Scottish Breakfast — Scottish Breakfast tea
+- Scottish Breakfast — Scottish Breakfast tea | Scottish blend
 - Yellow tea — Huang cha | Huang cha tea
 - Teh tarik — Pulled tea
 - Hong Kong milk tea — Hong Kong-style milk tea | Pantyhose tea | Silk stocking tea
@@ -186,6 +186,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lavender — Lavender tea
 - Da Hong Pao — Big Red Robe | Da Hong Pao tea | Big Red Robe tea
 - Afternoon tea — Afternoon blend | Afternoon blend tea
+- Billy tea — Swagman's tea
 - Old Fashioned — Bourbon Old Fashioned | Whisky Old Fashioned | Whiskey Old Fashioned | Old Fashion | Rye Old Fashioned
 - Sex on the Beach — Sex on a Beach | Sex on Beach
 - Gin and tonic — G&T | Gin tonic | Gin tonica | Gin and tonic water | GT
@@ -266,33 +267,33 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Irish whiskey — Irish whisky
 - Rye whiskey — Rye | Rye whisky | American rye | Straight rye
 - Single malt — Single malt Scotch | Single malt whisky | Malt whisky | Malt
-- Mezcal — Mescal
+- Mezcal — Mescal | Agave spirit | Mezcal joven | Joven mezcal
 - Calvados
 - Pisco
 - Moonshine — Hooch | White lightning | White dog | White whiskey | Unaged whiskey | New make spirit | New make
 - Tia Maria
 - Cointreau
-- Grand Marnier
+- Grand Marnier — Grand Marnier Cordon Rouge
 - Triple sec — Orange liqueur
 - Southern Comfort — SoCo
 - Malibu — Coconut rum | Coconut liqueur
 - Campari
 - Aperol
-- Sloe gin
+- Sloe gin — Sloe
 - Advocaat — Advokaat | Warninks | Egg liqueur | Eggnog liqueur | Eierlikör | Verpoorten
 - Peach schnapps — Archers | Peach liqueur | Peachtree
 - Dark rum — Black rum | Brown rum
 - White rum — Light rum | Silver rum | Clear rum
 - Spiced rum
 - Irish cream — Irish cream liqueur | Cream liqueur
-- Fireball — Fireball whisky | Cinnamon whisky
+- Fireball — Fireball whisky | Cinnamon whisky | Fireball Cinnamon Whisky
 - Armagnac
 - Cachaça — Pinga
 - Curaçao — Blue Curaçao | Orange curaçao
 - Drambuie
 - Frangelico — Hazelnut liqueur
 - Chartreuse — Green Chartreuse | Yellow Chartreuse
-- Bénédictine — DOM Bénédictine
+- Bénédictine — DOM Bénédictine | DOM
 - Midori — Melon liqueur
 - Crème de menthe — Mint liqueur
 - Crème de cassis — Cassis | Blackcurrant liqueur
@@ -302,12 +303,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tennessee whiskey — Tennessee whisky
 - Japanese whisky — Japanese whiskey
 - Canadian whisky — Canadian whiskey | Canadian rye
-- Blended whisky — Blended Scotch | Blended malt | Blended whiskey
+- Blended whisky — Blended Scotch | Blended malt | Blended whiskey | Vatted malt | Blended malt whisky
 - Poitín — Poteen | Potcheen
 - Golden rum — Gold rum | Amber rum
 - Navy rum
 - Overproof rum — Overproof | 151 rum
-- Rhum agricole — Agricole | Agricole rum
+- Rhum agricole — Agricole | Agricole rum | Rum agricole
 - Old Tom gin — Old Tom
 - Genever — Jenever | Geneva | Dutch gin | Hollands | Oude genever | Jonge genever
 - Rhubarb gin — Flavoured gin | Flavored gin | Strawberry gin | Raspberry gin | Blood orange gin | Orange gin | Lemon gin | Cherry gin | Elderflower gin | Gooseberry gin | Blackberry gin | Rose gin | Parma violet gin | Pineapple gin | Passion fruit gin | Grapefruit gin
@@ -317,10 +318,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Slivovitz — Slivovice | Śliwowica | Šljivovica | Plum brandy | Slivovica | Zwetschgenwasser | Zwetschgenschnaps | Pflümli
 - Pálinka
 - Rakia — Rakija | Rakiya
-- Eau de vie — Fruit brandy
+- Eau de vie — Fruit brandy | Acquavite | Acquavita
 - Aguardiente
 - Arak
-- Anisette — Anise liqueur
+- Anisette — Anise liqueur | Aniseed liqueur
 - Pernod
 - Akvavit — Aquavit | Linie aquavit
 - Shochu
@@ -328,7 +329,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Flavoured vodka — Flavored vodka | Vanilla vodka | Citrus vodka | Lemon vodka | Cherry vodka | Raspberry vodka | Orange vodka | Strawberry vodka | Apple vodka | Peach vodka | Mango vodka | Coconut vodka | Caramel vodka | Salted caramel vodka | Whipped cream vodka | Chocolate vodka | Coffee vodka | Honey vodka | Blackcurrant vodka | Passion fruit vodka | Watermelon vodka | Cucumber vodka | Grapefruit vodka | Lime vodka | Blueberry vodka | Pineapple vodka
 - Licor de café
 - Amarula
-- Galliano
+- Galliano — Galliano Vanilla | Galliano L'Autentico
 - Fernet-Branca — Fernet
 - Amaro — Amaro Nonino | Amaro Lucano
 - Becherovka
@@ -415,7 +416,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ordinary bitter — Ordinary | Session bitter | Session bitter beer
 - Spiced beer — Spice beer | Spiced ale | Herb beer | Herb and spice beer
 
-### Tier 5: expert (840)
+### Tier 5: expert (896)
 
 - Cortadito
 - Café de olla
@@ -547,13 +548,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Valerian — Valerian tea
 - Linden — Lime flower | Lime blossom | Tilleul | Linden flower | Linden tea | Lime flower tea | Lime blossom tea | Tilleul tea | Linden flower tea
 - Yuzu tea — Yuja tea | Yuja-cha | Yuzu | Yuja-cha tea | Citron tea
-- Butterfly pea — Blue tea | Butterfly pea flower | Butterfly pea tea | Butterfly pea flower tea
+- Butterfly pea — Blue tea | Butterfly pea flower | Butterfly pea tea | Butterfly pea flower tea | Blue pea flower | Blue pea | Blue pea tea | Blue pea flower tea
 - Lotus tea — Lotus | Vietnamese lotus tea | Lotus leaf tea | Lotus flower tea | Trà sen
 - Coca tea — Mate de coca | Coca leaf tea | Mate de coca tea
 - London Fog — Earl Grey latte | London Fog tea | Earl Grey latte tea
 - Kashmiri chai — Noon chai | Pink tea | Sheer chai | Kashmiri chai tea | Noon chai tea | Sheer chai tea
 - Kahwa — Kashmiri kahwa | Kahwa tea | Kashmiri kahwa tea
-- Dark tea — Hei cha
+- Dark tea — Hei cha | Post-fermented tea
 - Brick tea — Tea brick | Compressed tea
 - Golden Monkey — Golden Monkey tea
 - Bi Luo Chun — Pi Lo Chun | Green Snail Spring | Bi Luo Chun tea | Pi Lo Chun tea | Green Snail Spring tea
@@ -561,7 +562,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Shou Mei — Sow Mee | Shou Mei tea | Sow Mee tea
 - Dong Ding — Tung Ting | Dong Ding tea | Tung Ting tea
 - Alishan — High mountain oolong | Alishan tea | High mountain oolong tea
-- Wuyi rock tea — Yancha | Rock tea | Wuyi oolong | Yancha tea | Wuyi oolong tea
+- Wuyi rock tea — Yancha | Rock tea | Wuyi oolong | Yancha tea | Wuyi oolong tea | Wuyi | Wuyi tea
 - Phoenix Dan Cong — Dan Cong | Phoenix oolong | Phoenix Dan Cong tea | Dan Cong tea | Phoenix oolong tea
 - Chun Mee — Precious eyebrows | Chun Mee tea | Precious eyebrows tea
 - Nuwara Eliya — Nuwara Eliya tea
@@ -576,6 +577,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cheese tea — Cheese foam tea | Milk foam tea
 - Royal milk tea
 - Blooming tea — Flowering tea
+- Lemon myrtle — Lemon myrtle tea | Backhousia citriodora
+- Australian Breakfast — Australian Breakfast tea | Aussie Breakfast
 - Liu Bao — Liu Bao tea
 - Fu brick — Fu Zhuan | Fu brick tea | Fu Zhuan tea
 - Tuocha — Tuocha tea
@@ -610,7 +613,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Yaupon — Yaupon holly | Yaupon tea | Yaupon holly tea
 - Labrador tea
 - Kuding — Kuding cha | Bitter nail tea | Kuding tea | Kuding cha tea
-- Jiaogulan — Jiaogulan tea
+- Jiaogulan — Jiaogulan tea | Gynostemma | Gynostemma tea
 - Passionflower — Passionflower tea
 - St John's wort — St John's wort tea
 - Thyme — Thyme tea
@@ -628,6 +631,33 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - GABA tea — GABA oolong | Gabaron | GABA oolong tea | Gabaron tea
 - Sun Moon Lake black tea — Sun Moon Lake | Ruby 18 | Hong Yu | Sun Moon Lake tea | Ruby 18 tea | Hong Yu tea
 - Dooars — Dooars tea
+- Anise myrtle — Aniseed myrtle | Anise myrtle tea | Syzygium anisatum
+- River mint — Native mint | River mint tea | Mentha australis
+- Strawberry gum — Strawberry gum tea | Eucalyptus olida
+- Mānuka tea — Mānuka | Leptospermum scoparium
+- Kawakawa — Kawakawa tea | Piper excelsum
+- Australian Afternoon — Australian Afternoon tea
+- Queen Mary — Queen Mary tea | Queen Mary blend
+- Royal Blend
+- Lady Londonderry
+- CTC — CTC tea | Crush, tear, curl
+- Fannings — Tea dust | Dust tea
+- Bailin Gongfu — Bai Lin Kung Fu
+- Instant tea
+- Cold brew tea — Cold-brewed tea | Mizudashi | Mizudashi tea
+- Suutei tsai — Mongolian milk tea | Salt tea | Salted milk tea | Salty tea
+- Irani chai — Hyderabadi Irani chai
+- Sulaimani — Suleimani | Sulaimani chai | Sulaimani tea
+- Adeni tea — Adeni chai | Shai Adeni | Yemeni milk tea
+- Persian tea — Iranian tea
+- Russian tea — Samovar tea | Zavarka
+- Rwandan tea — Rwanda tea
+- Malawi tea — Malawian tea
+- Vietnamese tea — Vietnam tea
+- Artichoke tea — Trà atisô
+- Mulberry leaf tea — Mulberry tea
+- Guava leaf tea — Guava tea
+- Pandan tea — Pandan leaf tea
 - Monkey-picked oolong — Monkey-picked tea | Monkey picked | Monkey-picked tieguanyin | Monkey-picked oolong tea | Monkey-picked tieguanyin tea
 - Oriental Beauty — Bai Hao | Bai Hao oolong | Dongfang Meiren | Eastern Beauty | Oriental Beauty tea | Bai Hao tea | Bai Hao oolong tea | Dongfang Meiren tea | Eastern Beauty tea
 - John Collins
@@ -940,7 +970,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lemon Sour
 - Satan's Whiskers
 - Blue Blazer
-- Grain whisky — Grain whiskey | Single grain
+- Grain whisky — Grain whiskey | Single grain | Single grain whisky
 - Corn whiskey — Corn whisky | Corn liquor
 - Islay whisky — Islay | Islay malt | Islay Scotch
 - Speyside whisky — Speyside | Speyside malt
@@ -950,7 +980,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Demerara rum — Demerara
 - Jamaican rum
 - Marc — Marc de Bourgogne | Marc de Champagne | Pomace brandy
-- Poire Williams — Williamine | Pear brandy | Williams pear brandy
+- Poire Williams — Williamine | Pear brandy | Williams pear brandy | Williams
 - Metaxa — Metaxa 12
 - Brandy de Jerez — Spanish brandy
 - Orujo — Aguardiente de orujo
@@ -1028,6 +1058,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Skrewball — Peanut butter whiskey
 - Pineau des Charentes — Pineau
 - Nut liqueur
+- Potato vodka
+- Rice spirit — Rice liquor
 - Singani
 - Tsikoudia
 - Zivania
@@ -1055,7 +1087,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Izarra
 - Suze
 - Salers
-- Amer Picon
+- Amer Picon — Picon | Picon bière
 - Herbsaint
 - Anís — Anis del Mono | Anís seco
 - Xtabentún
@@ -1066,7 +1098,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Parfait Amour
 - Mirto
 - Arancello
-- Bärenjäger
+- Bärenjäger — Bärenfang
 - Kleiner Feigling
 - Apfelkorn
 - Tuaca
@@ -1106,7 +1138,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Blueberry liqueur — Crème de myrtille | Myrtille
 - Cranberry liqueur
 - Grapefruit liqueur — Crème de pamplemousse | Pamplemousse
-- Pomegranate liqueur
+- Pomegranate liqueur — Pama
 - Brandy liqueur — Cognac liqueur
 - Vodka liqueur
 - Tequila liqueur
@@ -1160,6 +1192,31 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Peach brandy
 - Blackberry brandy
 - Coffee brandy
+- Bottled-in-bond — Bonded whiskey | Bonded whisky | Bonded bourbon | Bottled-in-bond bourbon
+- Lemon myrtle liqueur
+- Wattleseed liqueur
+- Macadamia liqueur — Macadamia nut liqueur
+- Australian gin
+- Australian rum
+- New Zealand whisky — NZ whisky
+- Australian brandy
+- New Western gin — New Western dry gin | Contemporary gin
+- Barrel-aged gin — Aged gin | Cask-aged gin | Yellow gin
+- Shiraz gin — Bloody Shiraz gin
+- Select Aperitivo
+- Cappelletti
+- Alchermes — Alkermes
+- Sabra
+- Centerbe
+- Gentian liqueur — Gentiane
+- Lozovača — Loza
+- Travarica
+- Horincă
+- Tutovka — Mulberry vodka
+- Oghi
+- Aragh sagi — Aragh saghi
+- Quetsch — Quetsche
+- Comiteco
 - Pox
 - Mezcal de pechuga — Pechuga | Pechuga mezcal
 - Eisbock — Ice bock | Eisbock beer | Ice bock beer

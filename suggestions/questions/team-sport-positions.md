@@ -6,7 +6,7 @@ Rules: Any named position or playing role in a team sport, from football and rug
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (298 answers)
+## Accepted now (305 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -32,11 +32,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Left-back — Left full-back
 - Right-back — Right full-back
 - Wing-back — Left wing-back | Right wing-back
-- Defensive midfielder — Holding midfielder | Defensive mid | Number six | DM | CDM | Destroyer | Ball-winning midfielder | Ball winner | Number 6 | No. 6
+- Defensive midfielder — Holding midfielder | Defensive mid | Number six | DM | CDM | Destroyer | Ball-winning midfielder | Ball winner | Number 6 | No. 6 | Water carrier
 - Attacking midfielder — Number ten | No. 10 | CAM | Attacking mid | Number 10
 - Centre-forward — Center forward | Number nine | No. 9 | Number 9
 - Playmaker
-- Centre — Center | Centreman | Centerman
+- Centre — Center | Centreman | Centerman | Midfield back | C
 - Wing — Wing three-quarter | Wingman
 - Prop — Prop forward
 - Hooker — Rake
@@ -58,7 +58,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Goal shooter — GS | Shooter
 - Goal attack — GA
 - Bowler — Strike bowler
-- Batsman — Batter | Bater | Batswoman | Top-order batsman | Middle-order batsman | Hitter
+- Batsman — Batter | Bater | Batswoman | Top-order batsman | Middle-order batsman | Hitter | Top order | Top-order batter | Middle order | Middle-order batter | Lower order | Lower-order batter
 - Slip — Slip cordon | The cordon | In the slips
 
 ### Tier 3: known to fans (92)
@@ -70,7 +70,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - False nine — False 9
 - Target man — Target striker
 - Libero
-- Half-back
+- Half-back — Halves
 - Left wing — Left winger | Outside left
 - Right wing — Right winger | Outside right
 - Attacker — Attack
@@ -94,7 +94,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Defensive end — DE
 - Defensive tackle — DT
 - Safety — Free safety | Strong safety
-- Kicker — Placekicker
+- Kicker — Placekicker | Goalkicker
 - Punter
 - Defensive back — DB | Defensive halfback
 - Nickelback — Nickel corner | Nickel cornerback
@@ -119,20 +119,20 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wing defence — Wing defense | WD
 - Goal defence — Goal defense | GD
 - Defenceman — Defenseman | D-man | Blueliner
-- Enforcer
+- Enforcer — Goon | Tough guy
 - Setter
 - Outside hitter — Left-side hitter | Outside spiker | Wing spiker
 - Opposite hitter — Opposite | Right-side hitter | Opposite spiker
 - Middle blocker — Middle hitter
 - All-rounder
 - Opener — Opening batsman | Opening batter | Opening bowler
-- Spin bowler — Spinner | Spiner | Slow bowler | Left-arm spinner | Left-arm orthodox spinner | Slow left-arm orthodox
-- Fast bowler — Pace bowler | Paceman | Quick bowler
+- Spin bowler — Spinner | Spiner | Slow bowler | Left-arm spinner | Left-arm orthodox spinner | Slow left-arm orthodox | Left-arm orthodox | SLA
+- Fast bowler — Pace bowler | Paceman | Quick bowler | Quick | Tearaway
 - Full-forward
 - Corner-forward
 - Half-forward
-- Centre half-forward
-- Centre half-back
+- Centre half-forward — CHF
+- Centre half-back — CHB
 - Ruckman — Ruck | Ruckwoman
 - Back pocket
 - Forward pocket
@@ -156,7 +156,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Silly mid-on
 - Silly mid-off
 
-### Tier 4: obscure (76)
+### Tier 4: obscure (77)
 
 - Inside forward — Inside left | Inside right
 - Wing-half — Left half | Right half
@@ -193,7 +193,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Driver
 - Nightwatchman
 - Tail-ender
-- Twelfth man — 12th man
+- Twelfth man — 12th man | Twelfth player
 - Seam bowler — Seamer | Swing bowler | Medium pacer
 - Lead
 - Vice-skip — Vice | Third | Mate
@@ -232,10 +232,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Key defender — Key position defender | Tall defender
 - Drag flicker
 - Finisher
-- Edge forward
+- Edge forward — Left edge | Right edge | Left edge forward | Right edge forward
 - Middle forward
+- Inside midfielder — Inside mid | Inside midfield
 
-### Tier 5: expert (83)
+### Tier 5: expert (89)
 
 - Mezzala
 - Enganche
@@ -250,7 +251,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - First home — 1st home
 - Second home — 2nd home
 - Third home — 3rd home
-- Hole set — Two-metre man | Two-meter man | 2-metre man | 2-meter man
+- Hole set — Two-metre man | Two-meter man | 2-metre man | 2-meter man | Holeman
 - Push athlete — Pusher | Side pusher
 - Domestique — Gregario | Super-domestique
 - Lead-out man — Lead-out rider
@@ -320,21 +321,27 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fixo
 - Hole defender — Two-metre defender | Two-meter defender | 2-metre defender | 2-meter defender
 - Serving specialist
+- Outside midfielder — Outside mid | Outside midfield
+- Loose man — Spare man | Loose man in defence
+- First drop — One drop | Number three batter | No. 3 batter
+- Lineout jumper — Jumper | Lineout forward
+- Inside back
+- Outside back
 
 ### Tier 6: rare jackpots (2)
 
 - Raumdeuter
 - Long stop
 
-## Refused on purpose (14)
+## Refused on purpose (16)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Captain | Skipper | Vice-captain — "A job, not a position. Captains can play anywhere."
-- Substitute | Sub | Reserve | Bench | Benchwarmer | Replacement | Interchange | Super-sub | Impact sub | Impact player | Substitute fielder — "Not a position, just a long wait on the bench."
-- Manager | Coach | Head coach | Offensive coordinator | Defensive coordinator | Physio | Kit man | Water boy | Mascot | Cheerleader | Ball boy | Ball girl | Chairman — "Off the field, not a playing position."
-- Referee | Umpire | Linesman | Assistant referee | Touch judge | Fourth official | VAR | Line judge | Third umpire | Timekeeper | 3rd umpire | 4th official — "Officials don't play."
-- Fan | Fans | Supporter | Ultras — "The loudest member of the team, but not on the pitch."
+- Substitute | Sub | Reserve | Bench | Benchwarmer | Replacement | Interchange | Super-sub | Impact sub | Impact player | Substitute fielder | Interchange player | Bench player | Concussion sub | Concussion substitute | Blood replacement — "Not a position, just a long wait on the bench."
+- Manager | Coach | Head coach | Offensive coordinator | Defensive coordinator | Physio | Kit man | Water boy | Mascot | Cheerleader | Ball boy | Ball girl | Chairman | Selector | Commentator | Stretcher bearer — "Off the field, not a playing position."
+- Referee | Umpire | Linesman | Assistant referee | Touch judge | Fourth official | VAR | Line judge | Third umpire | Timekeeper | 3rd umpire | 4th official | Video referee | Video ref | TMO | Television match official | Goal umpire | Boundary umpire | Field umpire | Goal judge — "Officials don't play."
+- Fan | Fans | Supporter | Ultras | Spectator — "The loudest member of the team, but not on the pitch."
 - Back four | Back five | Back three | Front three | Midfield three | Back line | Pack | Front five | Tight five | Backfield | Secondary | Bullpen | Battery — "A group of players, not one position."
 - Formation | 4-4-2 | 4-3-3 | Line-up | Starting eleven | Batting order | Rotation — "A shape for the whole team, not one position."
 - Offside | Offside trap — "A rule, not a position."
@@ -344,3 +351,5 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Jungler | Support | Tank | Carry | Mid laner | Top laner | Healer — "A role in a video game, not a position in a team sport."
 - Golden Snitch | Snitch | Quaffle | Bludger — "That's the ball, not a player."
 - Chinaman bowler | Chinaman — "That old name gives offence. The bowling is now called left-arm wrist spin."
+- Most valuable player | MVP | Star player | Marquee player | Designated player | Franchise player | Veteran — "A label for a player, not a place on the field."
+- Brownlow Medal | Brownlow | Brownlow Medallist | Best and fairest | Dally M | Dally M Medal | Clive Churchill Medal | Norm Smith Medal | Coleman Medal | Golden Boot | Ballon d'Or | Man of the match | Player of the match | Top scorer | Leading goalkicker — "A prize for playing well, not a position to play in."

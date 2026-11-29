@@ -6,7 +6,7 @@ Rules: Any named ship, boat or spacecraft from a novel, film, TV show, game, son
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (258 answers)
+## Accepted now (342 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -17,21 +17,21 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Enterprise — USS Enterprise | Starship Enterprise | Enterprise-D | Enterprise-E | Enterprise-A | NCC-1701
 - Millennium Falcon — Falcon | Millenium Falcon
 - Noah's Ark — Ark | Ark of Noah
-- Nautilus — Nemo's submarine | Captain Nemo's submarine
-- Jolly Roger — Captain Hook's ship | Hook's ship
+- Nautilus — Nemo's submarine | Captain Nemo's submarine | Twenty Thousand Leagues Under the Sea | 20,000 Leagues Under the Sea
+- Jolly Roger — Captain Hook's ship | Hook's ship | Peter Pan
 - Yellow Submarine
 
 ### Tier 2: common (17)
 
-- Argo — Argo Navis
-- Hispaniola
+- Argo — Argo Navis | Jason and the Argonauts | Argonauts
+- Hispaniola — Treasure Island
 - Pequod — Pequot
-- Red October — Krasny Oktyabr
-- Orca
-- Serenity
-- TARDIS
+- Red October — Krasny Oktyabr | The Hunt for Red October
+- Orca — Jaws
+- Serenity — Firefly
+- TARDIS — Doctor Who
 - Red Dwarf
-- Poseidon — SS Poseidon
+- Poseidon — SS Poseidon | The Poseidon Adventure
 - African Queen
 - Dawn Treader — Voyage of the Dawn Treader
 - Voyager — USS Voyager
@@ -54,7 +54,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Thousand Sunny — Sunny
 - Demeter
 - Unicorn — Licorne
-- Surprise — HMS Surprise
+- Surprise — HMS Surprise | Master and Commander | Master and Commander: The Far Side of the World
 - Caine — USS Caine
 - Jenny
 - Swallow
@@ -62,14 +62,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Event Horizon
 - Prometheus — USCSS Prometheus
 - Sulaco — USS Sulaco
-- Rocinante — Roci | Tachi | MCRN Tachi
+- Rocinante — Roci | Tachi | MCRN Tachi | The Expanse
 - Normandy — SSV Normandy | Normandy SR-2 | Normandy SR-1
 - Axiom
 - Milano
 - Billy o' Tea — Billy of Tea
 - Black Pig
 - HMS Pinafore — Pinafore
-- Minnow — SS Minnow
+- Minnow — SS Minnow | Gilligan's Island
 - Defiant — USS Defiant
 - Ghost
 - Pea-green boat — Owl and the Pussycat's boat | Owl and the Pussycat
@@ -85,24 +85,24 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Thunderbird 4
 - Sloop John B — John B
 
-### Tier 4: obscure (50)
+### Tier 4: obscure (51)
 
 - Walrus
 - Covenant
-- Liberator
+- Liberator — Blake's 7
 - Executor — Super Star Destroyer
 - Reliant — USS Reliant
 - Orville — USS Orville
 - NSEA Protector — Protector
-- Moya
+- Moya — Farscape
 - Jupiter 2 — Jupiter II
 - Stingray
-- Seaview
-- Proteus
+- Seaview — Voyage to the Bottom of the Sea
+- Proteus — Fantastic Voyage
 - Belafonte
 - Antonia Graza
 - Elizabeth Dane
-- Compass Rose
+- Compass Rose — The Cruel Sea
 - Sophie — HMS Sophie
 - Acheron
 - Patna
@@ -113,7 +113,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jackdaw
 - Ishimura — USG Ishimura
 - Planet Express Ship — Planet Express
-- Bebop
+- Bebop — Cowboy Bebop
 - Space Battleship Yamato — Yamato
 - Leonov — Alexei Leonov
 - Icarus — Icarus II
@@ -137,8 +137,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - SS Anne
 - Hail Mary — Project Hail Mary
 - Pushpaka Vimana — Pushpaka | Pushpak Vimana | Pushpak
+- Irish Rover
 
-### Tier 5: expert (139)
+### Tier 5: expert (222)
 
 - Hringhorni
 - Prydwen — Pridwen
@@ -279,6 +280,89 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bistromath
 - Halberd
 - Starship Mario
+- Indefatigable — HMS Indefatigable
+- Edinburgh Trader
+- Dying Gull
+- Morrigan
+- Aquila
+- Infinity — UNSC Infinity
+- Nadesico
+- Swordfish II — Swordfish
+- Lewis and Clark
+- Behemoth — Nauvoo
+- Judea
+- Sofala
+- Jeroboam
+- Bachelor
+- Delight
+- Town-Ho
+- Rose-bud — Bouton de Rose
+- Jungfrau
+- Jane Guy
+- Renown — HMS Renown
+- Witch of Endor
+- Saltash Castle — Saltash | HMS Saltash | HMS Saltash Castle
+- Bedford — USS Bedford | The Bedford Incident
+- Tankadère
+- Hammersley — HMAS Hammersley
+- HMAS Ambush
+- Benthic Explorer
+- Mary Deare — The Wreck of the Mary Deare
+- Equinox — USS Equinox
+- Protostar — USS Protostar
+- USS Shenzhou
+- Phantom II
+- Hound's Tooth
+- Havoc Marauder — Marauder
+- Profundity
+- Finalizer
+- Chimaera
+- Eravana
+- Naboo Royal Starship — Royal Starship | Amidala's ship | Queen Amidala's ship
+- Malevolence
+- Excalibur — USS Excalibur
+- Tempest
+- Destiny Ascension
+- In Amber Clad
+- Spirit of Fire
+- Shadow of Intent
+- Blackjack
+- Celsius
+- Fahrenheit
+- Kellion — USG Kellion
+- Betty
+- Talyn
+- Daedalus
+- Eclector
+- Argama
+- Archangel
+- Tiger Moth
+- Goliath
+- Leopard — HMS Leopard
+- Nutmeg of Consolation — Nutmeg
+- Boadicea — HMS Boadicea
+- Nerka — USS Nerka | Run Silent, Run Deep
+- Neversink
+- Justinian — HMS Justinian
+- Ten Cents
+- Lookfar
+- Epoch
+- Kestrel
+- Ellida
+- Te Waka a Māui — Māui's canoe | Canoe of Māui
+- Tainui
+- Te Arawa — Arawa
+- Aotea
+- Tākitimu — Tākitumu
+- Mataatua
+- Tokomaru
+- Kurahaupō
+- Horouta
+- Ama-no-Iwafune — Ame-no-Iwafune | Heavenly Rock Boat
+- Utnapishtim's boat — Utnapishtim's ark | Ark of Utnapishtim | Utnapishtim's ship
+- Bonnie Ship the Diamond
+- USS Scorpion — Scorpion | USS Sawfish | Sawfish
+- PT-73
 
 ### Tier 6: rare jackpots (3)
 
@@ -286,7 +370,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Skíðblaðnir — Skithblathnir
 - Naglfar — Naglfari
 
-## Refused on purpose (34)
+## Refused on purpose (39)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -299,7 +383,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Lusitania — "A real liner, sunk in 1915."
 - Mary Celeste | Marie Celeste — "A real ship, found adrift in 1872. Conan Doyle's story about her spelt it Marie."
 - Bounty | HMS Bounty — "A real ship, famous for its mutiny."
-- Golden Hind | Golden Hinde — "A real ship, Francis Drake's."
+- Golden Hind | Golden Hinde | Pelican — "A real ship, Francis Drake's."
 - Santa Maria | Niña | Pinta — "A real ship, one of Columbus's."
 - Beagle | HMS Beagle — "A real ship, which carried Darwin."
 - Kon-Tiki — "A real raft, sailed across the Pacific in 1947."
@@ -311,9 +395,9 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Apollo 11 | Challenger | Columbia | Space Shuttle | Soyuz | Sputnik | Voyager 1 | Voyager 2 | ISS | International Space Station | Mir | Hubble — "A real spacecraft. This list is for invented ones."
 - Bermuda Triangle | Atlantis — "A place with a reputation, not a ship."
 - Ghost ship | Phantom ship — "Which phantom? The sea keeps more than one."
-- Pirate ship | Ship | Boat | Galleon | Longship | Viking longship | Submarine | Spaceship | Starship | Rowing boat | Yacht | Ferry | Battleship | Sailing ship | Raft | Gondola | Steamboat | Tall ship | Man-of-war | Clipper | Frigate | Dragon boat | Flying saucer | UFO | Rocket — "A kind of ship. Name a particular one."
+- Pirate ship | Ship | Boat | Galleon | Longship | Viking longship | Submarine | Spaceship | Starship | Rowing boat | Yacht | Ferry | Battleship | Sailing ship | Raft | Gondola | Steamboat | Tall ship | Man-of-war | Clipper | Frigate | Dragon boat | Flying saucer | UFO | Rocket | Lifeboat | Schooner | Paddle steamer | Riverboat | Ocean liner | Cruise ship | Warship | Aircraft carrier | Trireme | Junk | Dhow | Catamaran | Hovercraft — "A kind of ship. Name a particular one."
 - Star Destroyer | X-wing | TIE fighter | Y-wing | Bird-of-Prey | Klingon Bird-of-Prey | Borg cube | Cylon Raider | Arwing — "A whole class of ship. Name a particular one."
-- Captain Nemo | Captain Hook | Jack Sparrow | Captain Jack Sparrow | Captain Ahab | Ahab | Long John Silver | Captain Kirk | Han Solo | Davy Jones | Captain Haddock | Captain Pugwash | Popeye | Sinbad | Jason | Odysseus | Noah | Charon | Ancient Mariner | Captain Picard | Nemo | Hook | Sparrow | Kirk | Picard — "A captain, not a ship. Name what they sailed."
+- Captain Nemo | Captain Hook | Jack Sparrow | Captain Jack Sparrow | Captain Ahab | Ahab | Long John Silver | Captain Kirk | Han Solo | Davy Jones | Captain Haddock | Captain Pugwash | Popeye | Sinbad | Jason | Odysseus | Noah | Charon | Ancient Mariner | Captain Picard | Nemo | Hook | Sparrow | Kirk | Picard | Edward Kenway | Captain Flint | Flint — "A captain, not a ship. Name what they sailed."
 - Kraken | Leviathan | Sea serpent — "A sea monster. It sinks ships rather than being one."
 - Davy Jones's Locker — "Not a ship. It's where ships end up."
 - Golden Fleece — "What the Argo sailed for, not a ship."
@@ -322,5 +406,10 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Rainbow Warrior — "A real ship, Greenpeace's, sunk by French agents in 1985."
 - Vasa | Wasa — "A real warship, which sank on her maiden voyage in 1628."
 - Queen Mary | RMS Queen Mary | Queen Mary 2 | QE2 | Queen Elizabeth 2 — "A real Cunard liner."
-- Starkiller Base | Thunderbird 5 — "A space station or a planet base, not a ship: it never goes anywhere."
+- Starkiller Base | Thunderbird 5 | Babylon 5 | Deep Space Nine | Deep Space 9 | DS9 | Citadel — "A space station or a planet base, not a ship: it never goes anywhere."
+- Batavia | Duyfken | Zeewijk | Zuytdorp | Vergulde Draeck | Gilt Dragon | Loch Ard | Admella | SS Admella | Cataraqui | Ly-ee-Moon | HMS Sirius | HMS Supply | Lady Penrhyn | Tom Thumb | HMAS Sydney | HMAS Perth | Centaur | AHS Centaur | Krait | MV Krait — "A real ship from Australia's history, not an invented one."
+- Carpathia | RMS Carpathia | Californian | SS Californian | Britannic | HMHS Britannic | Olympic | RMS Olympic — "A real liner, which picked up the Titanic's survivors."
+- Andrea Doria | Andrea Gail | Maersk Alabama | Ever Given | Bluebird | Bluebird K7 | USS Arizona | Arizona | USS Missouri | Missouri | HMS Hood — "A real ship. This list is for invented ones."
+- Ra II | Ra I | Tigris — "Real reed boats, sailed by Thor Heyerdahl after Kon-Tiki."
+- RRS Sir David Attenborough | Sir David Attenborough — "A real polar ship: the one the Boaty McBoatface vote was for."
 - Refused without a reason (near misses of real answers): Eagle

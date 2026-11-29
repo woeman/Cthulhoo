@@ -6,7 +6,7 @@ Rules: Any battle, siege, campaign or named military operation of 1939 to 1945, 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (335 answers)
+## Accepted now (391 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -44,7 +44,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Battle of France — Fall of France | Fall Gelb | Case Yellow | Fall Rot | Case Red | German invasion of France | Invasion of France | France 1940 | France | Battle for France
 - Invasion of Poland — September Campaign | Polish campaign | Fall Weiss | Case White | Polish Defensive War | German invasion of Poland | Soviet invasion of Poland | Poland | Battle of Poland
 - Operation Torch — Allied invasion of North Africa | North African landings | Torch
-- Siege of Tobruk — Fall of Tobruk | Rats of Tobruk | Tobruk | Battle of Tobruk
+- Siege of Tobruk — Fall of Tobruk | Rats of Tobruk | Tobruk | Battle of Tobruk | Tobruk siege
 - Battle of the River Plate — Graf Spee | Admiral Graf Spee | Battle of the Plate | River Plate | Battle for the River Plate
 - Sinking of the Bismarck — Bismarck | Operation Rheinübung | Hunt for the Bismarck | Last battle of the battleship Bismarck
 - Battle of Anzio — Operation Shingle | Anzio landings | Anzio | Battle for Anzio
@@ -105,7 +105,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bombing of Dresden — Dresden | Firebombing of Dresden | Operation Thunderclap | Raid on Dresden
 - Operation Valkyrie — Valkyrie | 20 July plot | July Plot | Bomb plot
 
-### Tier 4: obscure (105)
+### Tier 4: obscure (111)
 
 - Gold Beach — Gold
 - Sword Beach — Sword
@@ -119,7 +119,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Operation Plunder — Rhine crossing | Crossing of the Rhine | Plunder
 - Operation Varsity — Varsity
 - Ruhr Pocket — Battle of the Ruhr Pocket | Ruhr Gap
-- Battle of the Seelow Heights — Seelow Heights | Battle for the Seelow Heights
+- Battle of the Seelow Heights — Seelow Heights | Battle for the Seelow Heights | Oder | Battle of the Oder
 - Operation Fortitude — Fortitude
 - Operation Gunnerside — Heavy water sabotage | Vemork raid | Norwegian heavy water sabotage | Gunnerside
 - Operation Frankton — Cockleshell Heroes | Cockleshell raid | Frankton
@@ -130,9 +130,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Arctic convoys — Russian convoys | Arctic convoys of World War II
 - Convoy PQ 17 — PQ 17
 - Operation Pedestal — Pedestal convoy | Santa Marija convoy | Pedestal
-- Battle of Cape Matapan — Cape Matapan | Battle for Cape Matapan
+- Battle of Cape Matapan — Cape Matapan | Battle for Cape Matapan | Matapan | Battle of Matapan
 - Attack on Mers-el-Kébir — Operation Catapult | Battle of Mers-el-Kébir | Mers el Kebir | Raid on Mers-el-Kébir | Bombing of Mers-el-Kébir
-- Operation Compass — Compass | Battle of Sidi Barrani | Sidi Barrani
+- Operation Compass — Compass | Battle of Sidi Barrani | Sidi Barrani | Derna | Battle of Derna | Capture of Derna
 - Operation Crusader — Crusader | Battle of Sidi Rezegh | Sidi Rezegh
 - Battle of Gazala — Gazala | Battle for Gazala
 - Battle of Bir Hakeim — Bir Hakeim | Battle for Bir Hakeim
@@ -153,7 +153,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Operation Mars — Mars
 - Battles of Rzhev — Rzhev | Rzhev meat grinder | Battle of Rzhev
 - Battle of Prokhorovka — Prokhorovka | Battle for Prokhorovka
-- Korsun–Cherkassy Pocket — Battle of the Korsun–Cherkassy Pocket | Cherkassy Pocket | Korsun Pocket | Korsun–Cherkassy | Korsun–Cherkassy Gap | Battle of Korsun | Battle of Korsun–Cherkassy | Battle of Cherkassy
+- Korsun–Cherkassy Pocket — Battle of the Korsun–Cherkassy Pocket | Cherkassy Pocket | Korsun Pocket | Korsun–Cherkassy | Korsun–Cherkassy Gap | Battle of Korsun | Battle of Korsun–Cherkassy | Battle of Cherkassy | Korsun
 - Siege of Budapest — Battle of Budapest | Budapest
 - Vistula–Oder offensive — Vistula-Oder
 - Battle of Königsberg — Konigsberg | Siege of Königsberg | Battle for Königsberg
@@ -174,12 +174,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sinking of Prince of Wales and Repulse — Prince of Wales and Repulse | Battle off Kuantan | Sinking of HMS Prince of Wales
 - Battle of the Java Sea — Java Sea | Battle for the Java Sea | Battle of Java Sea
 - Battle of Milne Bay — Milne Bay | Battle for Milne Bay
-- Battle of Buna–Gona — Buna–Gona | Battle for Buna–Gona | Battle of Sanananda | Battle of Buna–Gona–Sanananda | Buna | Gona
+- Battle of Buna–Gona — Buna–Gona | Battle for Buna–Gona | Battle of Sanananda | Battle of Buna–Gona–Sanananda | Buna | Gona | Sanananda
 - Battle of the Bismarck Sea — Bismarck Sea | Battle for the Bismarck Sea
 - New Guinea campaign — New Guinea | Battle of New Guinea
 - Bougainville campaign — Bougainville | Battle of Bougainville
 - Operation Vengeance — Death of Yamamoto | Shooting down of Yamamoto | Vengeance
-- Attack on Sydney Harbour — Sydney Harbour attack | Attack on Sydney Harbor | Sydney Harbour | Battle of Sydney Harbour | Raid on Sydney Harbour | Bombing of Sydney Harbour
+- Attack on Sydney Harbour — Sydney Harbour attack | Attack on Sydney Harbor | Sydney Harbour | Battle of Sydney Harbour | Raid on Sydney Harbour | Bombing of Sydney Harbour | Midget submarines | Midget submarine attack | Midget subs
 - Aleutian Islands campaign — Aleutians campaign | Battle of the Aleutian Islands | Aleutians | Aleutian Islands | Battle of Aleutian Islands
 - Battle of Attu — Attu | Battle for Attu
 - Battle of the Admin Box — Admin Box | Battle of Ngakyedauk | Battle for the Admin Box
@@ -193,10 +193,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hundred Regiments Offensive
 - Operation Ichi-Go — Ichi-Go
 - Battle of Suomussalmi — Suomussalmi | Battle for Suomussalmi
-- Operation Gomorrah — Battle of Hamburg | Bombing of Hamburg | Hamburg firestorm | Hamburg raids | Gomorrah
+- Operation Gomorrah — Battle of Hamburg | Bombing of Hamburg | Hamburg firestorm | Hamburg raids | Gomorrah | Hamburg
 - Battle of the Ruhr — Battle for the Ruhr | Battle of Ruhr
 - Big Week — Operation Argument
-- Schweinfurt–Regensburg mission — Schweinfurt raid | Regensburg raid | Black Thursday | Raid on Schweinfurt
+- Schweinfurt–Regensburg mission — Schweinfurt raid | Regensburg raid | Black Thursday | Raid on Schweinfurt | Schweinfurt
 - Operation Tidal Wave — Ploiești raid | Raid on Ploiești | Ploiești | Tidal Wave
 - Siege of Warsaw — Siege of Warsaw 1939 | Defence of Warsaw | Battle of Warsaw 1939
 - Battle of the Bzura — Bzura | Battle for the Bzura | Battle of Bzura
@@ -206,14 +206,20 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Arakan campaign — Arakan campaign 1942–43 | First Arakan | Second Arakan | Battle of the Arakan | Arakan | Battle of Arakan
 - Sinking of HMAS Sydney — HMAS Sydney | HMAS Sydney and Kormoran | Sydney–Kormoran engagement | Kormoran
 - Operation Jaywick — Jaywick
-- Borneo campaign (1945) — Borneo campaign | Battle of Balikpapan | Balikpapan | Battle of Labuan | Oboe operations
+- Borneo campaign (1945) — Borneo campaign | Battle of Balikpapan | Balikpapan | Battle of Labuan | Oboe operations | Labuan | Battle of North Borneo | Borneo | Brunei | Brunei Bay | Battle of Brunei Bay
 - Battle of the St. Lawrence — Battle of the Gulf of St Lawrence | St. Lawrence | Battle for the St. Lawrence
 - Sinking of HMS Royal Oak — Royal Oak | HMS Royal Oak | Attack on Scapa Flow | Scapa Flow raid
 - Operation Millennium — Thousand-bomber raid | Bombing of Cologne | Cologne raid | Millennium
 - Operation Drumbeat — Operation Paukenschlag | Unternehmen Paukenschlag | Second Happy Time | Drumbeat
 - Mariana and Palau Islands campaign — Marianas campaign | Operation Forager | Battle of the Marianas | Marianas | Mariana and Palau Islands | Battle of Mariana and Palau Islands
+- Crimean offensive — Crimea | Crimean campaign | Battle of Crimea | Liberation of Crimea
+- East Prussian offensive — East Prussia | East Prussian operation | Battle of East Prussia
+- Papuan campaign — Papua | Papua campaign | Battle of Papua
+- Battle for Australia — Battle of Australia
+- Solomon Islands campaign — Solomons campaign | Solomon Islands | Solomons
+- Philippines campaign — Liberation of the Philippines
 
-### Tier 5: expert (141)
+### Tier 5: expert (191)
 
 - Merville Battery — Battle of Merville Gun Battery | Merville Gun Battery
 - Operation Tonga — British airborne landings in Normandy | Tonga
@@ -253,7 +259,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Battle of the Mareth Line — Mareth Line | Operation Pugilist | Battle for the Mareth Line
 - Battle of Keren — Keren | Battle for Keren
 - Anglo-Iraqi War
-- Syria–Lebanon campaign — Operation Exporter | Syria–Lebanon | Battle of Syria–Lebanon
+- Syria–Lebanon campaign — Operation Exporter | Syria–Lebanon | Battle of Syria–Lebanon | Syria | Syria campaign | Syrian campaign | Syria and Lebanon
 - Anglo-Soviet invasion of Iran — Operation Countenance | Invasion of Iran
 - Madagascar campaign — Battle of Madagascar | Operation Ironclad | Madagascar
 - Operation Diadem — Diadem
@@ -278,9 +284,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kholm Pocket — Kholm | Battle of the Kholm Pocket | Kholm Gap | Battle of Kholm
 - Kamenets-Podolsky Pocket — Kamenets-Podolsky | Battle of the Kamenets-Podolsky Pocket | Kamenets-Podolsky Gap
 - Battle of Narva — Narva | Battle for Narva
-- Jassy–Kishinev offensive
+- Jassy–Kishinev offensive — Iasi | Jassy | Battle of Iasi
 - Battle of Debrecen — Debrecen | Battle for Debrecen
-- Operation Spring Awakening — Lake Balaton Offensive | Unternehmen Frühlingserwachen | Spring Awakening
+- Operation Spring Awakening — Lake Balaton Offensive | Unternehmen Frühlingserwachen | Spring Awakening | Lake Balaton | Balaton | Battle of Lake Balaton
 - Siege of Breslau — Festung Breslau | Breslau | Battle of Breslau
 - Courland Pocket — Kurland Pocket | Courland | Battle of the Courland Pocket | Courland Gap | Battle of Courland | Battle of Kurland
 - Slovak National Uprising
@@ -292,7 +298,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Battle of Kollaa — Kollaa | Battle for Kollaa
 - Battle of Surigao Strait — Surigao Strait | Battle for Surigao Strait
 - Battle of the Eastern Solomons — Eastern Solomons | Battle for the Eastern Solomons
-- Battle of the Santa Cruz Islands — Santa Cruz Islands | Battle for the Santa Cruz Islands | Battle of Santa Cruz | Battle of Santa Cruz Islands
+- Battle of the Santa Cruz Islands — Santa Cruz Islands | Battle for the Santa Cruz Islands | Battle of Santa Cruz | Battle of Santa Cruz Islands | Santa Cruz
 - Battle of Cape Esperance — Cape Esperance | Battle for Cape Esperance
 - Battle of Tassafaronga — Tassafaronga | Battle for Tassafaronga
 - Battle of Edson's Ridge — Bloody Ridge | Battle of Bloody Ridge | Edson's Ridge | Battle for Edson's Ridge
@@ -300,9 +306,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Battle of Angaur — Angaur | Battle for Angaur
 - Battle of Makin — Makin | Battle for Makin
 - Battle of Eniwetok — Eniwetok | Battle for Eniwetok
-- Battle of Timor — Timor | Battle for Timor
-- Battle of Rabaul — Rabaul | Battle for Rabaul
-- Battle of Sunda Strait — Sunda Strait | Battle for Sunda Strait
+- Battle of Timor — Timor | Battle for Timor | Sparrow Force
+- Battle of Rabaul — Rabaul | Battle for Rabaul | Lark Force
+- Battle of Sunda Strait — Sunda Strait | Battle for Sunda Strait | HMAS Perth | USS Houston
 - Indian Ocean raid — Easter Sunday Raid | Operation C | Raid on Colombo
 - Battle of the Komandorski Islands — Komandorski Islands | Battle for the Komandorski Islands | Battle of Komandorski | Battle of Komandorski Islands | Battle of the Komandorskis
 - Operation Ten-Go — Sinking of the Yamato | Yamato | Ten-Go
@@ -325,8 +331,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Case Anton — Fall Anton | Operation Anton | Operation Attila | German occupation of Vichy France | Occupation of Vichy France
 - Operation Aerial — Operation Ariel | Sinking of the Lancastria | Lancastria | Evacuation from western France
 - Battle of Brest — Siege of Brest | Brest 1944 | Battle for Brest | Brest
-- Battle of Ambon — Ambon | Battle for Ambon
-- Battle of Muar — Muar | Battle for Muar
+- Battle of Ambon — Ambon | Battle for Ambon | Gull Force
+- Battle of Muar — Muar | Battle for Muar | Bakri | Battle of Bakri | Parit Sulong | Parit Sulong Bridge
 - Battle of Gemas — Gemas | Battle for Gemas
 - Battle of Kampar — Kampar | Battle for Kampar
 - Battle of Jitra — Jitra | Battle for Jitra
@@ -339,7 +345,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Salamaua–Lae campaign — Battle of Lae | Landing at Lae | Lae | Salamaua | Salamaua–Lae | Battle of Salamaua–Lae
 - Operation Rimau — Rimau
 - Battle of Wau — Wau | Battle for Wau
-- Huon Peninsula campaign — Battle of Finschhafen | Finschhafen | Battle of Shaggy Ridge | Shaggy Ridge | Huon Peninsula | Battle of Huon Peninsula
+- Huon Peninsula campaign — Battle of Finschhafen | Finschhafen | Battle of Shaggy Ridge | Shaggy Ridge | Huon Peninsula | Battle of Huon Peninsula | Sattelberg | Battle of Sattelberg | Scarlet Beach | Battle of Scarlet Beach
 - Battle of Minqar Qaim — Minqar Qaim | Battle for Minqar Qaim
 - First Battle of Ruweisat Ridge — Battle of Ruweisat Ridge | Ruweisat Ridge
 - Battle of Takrouna — Takrouna | Battle for Takrouna
@@ -353,9 +359,59 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Battle of Medenine — Medenine | Battle for Medenine
 - Battle of Mersa Matruh — Mersa Matruh | Battle for Mersa Matruh
 - Battle of Longstop Hill — Longstop Hill | Battle for Longstop Hill
-- Moro River campaign — Battle of the Moro River | Battle of the Sangro | Sangro | Moro River | Battle of Moro River
+- Moro River campaign — Battle of the Moro River | Battle of the Sangro | Sangro | Moro River | Battle of Moro River | Sangro River | Battle of Sangro
 - Battle of San Pietro Infine — Battle of San Pietro | San Pietro | San Pietro Infine | Battle for San Pietro Infine
 - Battle of Rapido River — Battle of the Rapido | Rapido River | Rapido | Battle for Rapido River
+- Battle of Kock — Kock
+- Battle of Mokra — Mokra
+- Battle of Wizna — Wizna | Polish Thermopylae
+- Siege of Modlin — Modlin | Battle of Modlin
+- Siege of Lwów — Lwów | Siege of Lviv | Battle of Lwów | Battle of Lviv
+- Battle of Mława — Mława
+- Battle of Tomaszów Lubelski — Tomaszów Lubelski
+- Battle of Hel — Hel | Defence of Hel | Hel Peninsula
+- Velikiye Luki offensive — Velikiye Luki | Battle of Velikiye Luki | Velikie Luki
+- Mius Front — Mius | Mius offensive | Mius River
+- East Pomeranian offensive — East Pomerania | Pomeranian offensive | Battle of Kolberg | Kolberg
+- Battle of Kaiapit — Kaiapit
+- Landing at Nadzab — Nadzab | Battle of Nadzab
+- Aitape–Wewak campaign — Aitape | Wewak | Battle of Wewak | Battle of Aitape
+- New Georgia campaign — New Georgia | Battle of New Georgia | Munda Point | Battle of Munda Point
+- Battle of Tulagi — Tulagi | Battle of Tulagi and Gavutu–Tanambogo | Gavutu | Tanambogo
+- Battle of Kula Gulf — Kula Gulf
+- Battle of Kolombangara — Kolombangara
+- Battle of Vella Lavella — Vella Lavella
+- Battle of Empress Augusta Bay — Empress Augusta Bay
+- Battle of Cape St. George — Cape St. George
+- Battle of Mindanao — Mindanao | Mindanao campaign
+- Battle of Ormoc Bay — Ormoc Bay | Ormoc
+- Battle off Cape Engaño — Cape Engaño | Battle of Cape Engaño
+- Battle of the Sibuyan Sea — Sibuyan Sea | Battle of Sibuyan Sea
+- Battle of Dutch Harbor — Dutch Harbor | Dutch Harbour | Bombing of Dutch Harbor | Attack on Dutch Harbor
+- Attack on Broome — Broome | Raid on Broome | Bombing of Broome
+- Shelling of Newcastle — Newcastle shelling | Bombardment of Newcastle | Shelling of Sydney | Shelling of Sydney and Newcastle
+- Battle of Brigade Hill — Brigade Hill | Mission Ridge | Mission Ridge–Brigade Hill | Battle of Mission Ridge–Brigade Hill
+- Battle of Eora Creek — Eora Creek
+- Battle of Ioribaiwa — Ioribaiwa | Ioribaiwa Ridge
+- Battle of Oivi–Gorari — Oivi–Gorari
+- Siege of Giarabub — Giarabub | Jarabub | Battle of Giarabub
+- Battle of Tel el Eisa — Tel el Eisa | Tell el Eisa
+- Battle of Damour — Damour
+- Battle of Merdjayoun — Merdjayoun | Marjayoun | Battle of Marjayoun
+- Battle of Vevi — Vevi | Klidi Pass | Battle of Klidi Pass
+- Battle of Pinios Gorge — Pinios Gorge | Tempe Gorge | Battle of Tempe Gorge
+- Battle of Rethymno — Rethymno | Retimo | Battle of Retimo | Rethymnon
+- Battle of Maleme — Maleme | Maleme airfield
+- Battle of 42nd Street — 42nd Street | Forty-Second Street
+- Battle of Galatas — Galatas
+- Battle of Orsogna — Orsogna | Battles of Orsogna
+- Battle of El Mreir — El Mreir | Second Battle of Ruweisat Ridge
+- Dodecanese campaign — Battle of Leros | Leros | Battle of Kos | Battle of Rhodes
+- Battle of Thermopylae (1941) — Thermopylae 1941 | Thermopylae Line | Thermopylae | Battle of Thermopylae
+- Battle of Cape Spada — Cape Spada | Battle off Cape Spada | Bartolomeo Colleoni | Sinking of the Bartolomeo Colleoni
+- Battle of Kranji — Kranji | Battle for Kranji
+- Battle of the Litani River — Litani River | Litani | Battle of Litani River | Battle of the Litani
+- Battle of Damascus (1941) — Damascus | Battle of Damascus | Fall of Damascus | Damascus 1941
 
 ### Tier 6: rare jackpots (3)
 
@@ -363,25 +419,25 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Battle of Los Angeles — Great Los Angeles Air Raid | Los Angeles air raid | Los Angeles | Battle for Los Angeles
 - Battle of Barking Creek — Barking Creek | Battle for Barking Creek
 
-## Refused on purpose (22)
+## Refused on purpose (27)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Battle of the Somme | Somme | Battle of Verdun | Verdun | Battle of Ypres | Ypres | Passchendaele | Battle of Passchendaele | Gallipoli | Gallipoli campaign | Battle of Gallipoli | Battle of Jutland | Jutland | Battle of the Marne | Marne | Battle of Tannenberg | Tannenberg | Battle of Mons | Mons | Battle of Loos | Battle of Cambrai | Cambrai | Battle of Amiens | Battle of Vimy Ridge | Vimy Ridge | Battle of Messines | Battle of Caporetto | Caporetto | Battles of the Isonzo | Brusilov Offensive | Battle of Beersheba | Battle of Belleau Wood | Meuse-Argonne offensive | Battle of Coronel | Battle of the Falkland Islands | Battle of Dogger Bank | Zeebrugge Raid | Spring Offensive | Hundred Days Offensive | Battle of Megiddo — "A battle of the First World War."
+- Battle of the Somme | Somme | Battle of Verdun | Verdun | Battle of Ypres | Ypres | Passchendaele | Battle of Passchendaele | Gallipoli | Gallipoli campaign | Battle of Gallipoli | Battle of Jutland | Jutland | Battle of the Marne | Marne | Battle of Tannenberg | Tannenberg | Battle of Mons | Mons | Battle of Loos | Battle of Cambrai | Cambrai | Battle of Amiens | Battle of Vimy Ridge | Vimy Ridge | Battle of Messines | Battle of Caporetto | Caporetto | Battles of the Isonzo | Brusilov Offensive | Battle of Beersheba | Battle of Belleau Wood | Meuse-Argonne offensive | Battle of Coronel | Battle of the Falkland Islands | Battle of Dogger Bank | Zeebrugge Raid | Spring Offensive | Hundred Days Offensive | Battle of Megiddo | Fromelles | Battle of Fromelles | Pozières | Battle of Pozières | Villers-Bretonneux | Battle of Villers-Bretonneux | Beersheba | Charge at Beersheba | Hamel | Battle of Hamel | Mont St Quentin | Mont Saint-Quentin | Battle of Mont St Quentin | Lone Pine | Battle of Lone Pine | The Nek | Battle of the Nek | Battle of Romani | Bullecourt | Battle of Bullecourt | Polygon Wood | Battle of Polygon Wood — "A battle of the First World War."
 - Winter War | Continuation War | Second Sino-Japanese War — "A war of its own, though its battles count."
 - Eastern Front | Western Front | Pacific War | Pacific theatre | European theatre | Mediterranean theatre — "A whole theatre of the war, not one battle."
-- Holocaust | Shoah | Kristallnacht | Nanjing Massacre | Nanking Massacre | Rape of Nanking | Katyn massacre | Katyn | Lidice massacre | Oradour-sur-Glane massacre — "An atrocity against the defenceless, not a battle."
-- Bataan Death March — "A forced march of prisoners, not a battle."
-- Operation Sea Lion | Sea Lion | Unternehmen Seelöwe | Operation Downfall | Downfall | Operation Olympic | Operation Coronet | Operation Unthinkable | Unthinkable | Operation Herkules | Operation Felix | Operation Foxley | Operation Pike — "A plan never carried out."
+- Holocaust | Shoah | Kristallnacht | Nanjing Massacre | Nanking Massacre | Rape of Nanking | Katyn massacre | Katyn | Lidice massacre | Oradour-sur-Glane massacre | Auschwitz | Auschwitz-Birkenau — "An atrocity against the defenceless, not a battle."
+- Bataan Death March | Sandakan Death Marches | Sandakan death march | Sandakan | Death march — "A forced march of prisoners, not a battle."
+- Operation Sea Lion | Sea Lion | Unternehmen Seelöwe | Operation Downfall | Downfall | Operation Olympic | Operation Coronet | Operation Unthinkable | Unthinkable | Operation Herkules | Operation Felix | Operation Foxley | Operation Pike | Brisbane Line — "A plan never carried out."
 - Manhattan Project — "A secret programme to build the bomb, not a battle."
 - Enigma | Enigma machine | Bletchley Park | Ultra | Breaking Enigma — "A war of codes, fought at desks rather than on a battlefield."
 - Operation Paperclip | Paperclip — "A hunt for German scientists after the fighting, not a battle."
-- The Great Escape | Colditz | Wooden Horse | Stalag Luft III — "A breakout from a prison camp, not a battle."
+- The Great Escape | Colditz | Wooden Horse | Stalag Luft III | Cowra breakout | Cowra POW breakout — "A breakout from a prison camp, not a battle."
 - Yalta Conference | Yalta | Potsdam Conference | Potsdam | Tehran Conference | Casablanca Conference | Munich Agreement | Munich | Atlantic Charter — "A conference, where the war's end was argued over, not fought."
 - VE Day | VJ Day | Victory in Europe Day | Victory over Japan Day — "A day of victory, not a battle."
 - Phoney War | Phony War | Sitzkrieg — "A long, uneasy lull, with barely any fighting in the West."
-- Blitzkrieg — "A way of fighting, not a battle."
-- Battle of Inchon | Inchon | Battle of Chosin Reservoir | Chosin Reservoir | Pork Chop Hill | Battle of Dien Bien Phu | Dien Bien Phu | Khe Sanh | Battle of Khe Sanh | Tet Offensive | Battle of Hue | Battle of Ia Drang | Hamburger Hill | Battle of Goose Green | Goose Green | Battle of Mount Tumbledown | Guernica | Bombing of Guernica | Battle of the Ebro | Battle of Jarama | Siege of Madrid | Operation Desert Storm | Desert Storm | Battle of Mogadishu | Black Hawk Down | Falklands War | Korean War | Vietnam War | Spanish Civil War | Battle of Waterloo | Waterloo | Battle of Hastings | Battle of Trafalgar | Battle of Gettysburg — "From another war."
+- Blitzkrieg | Lightning war — "A way of fighting, not a battle."
+- Battle of Inchon | Inchon | Battle of Chosin Reservoir | Chosin Reservoir | Pork Chop Hill | Battle of Dien Bien Phu | Dien Bien Phu | Khe Sanh | Battle of Khe Sanh | Tet Offensive | Battle of Hue | Battle of Ia Drang | Hamburger Hill | Battle of Goose Green | Goose Green | Battle of Mount Tumbledown | Guernica | Bombing of Guernica | Battle of the Ebro | Battle of Jarama | Siege of Madrid | Operation Desert Storm | Desert Storm | Battle of Mogadishu | Black Hawk Down | Falklands War | Korean War | Vietnam War | Spanish Civil War | Battle of Waterloo | Waterloo | Battle of Hastings | Battle of Trafalgar | Battle of Gettysburg | Long Tan | Battle of Long Tan | Kapyong | Battle of Kapyong | Coral–Balmoral | Battle of Coral–Balmoral | Maryang San | Battle of Maryang San | Hastings | Trafalgar | Gettysburg | Crimean War | Charge of the Light Brigade | Light Brigade | Battle of Balaclava | Balaclava | Rorke's Drift | Battle of Isandlwana | Eureka Stockade | Battle of Agincourt | Agincourt — "From another war."
 - Guns of Navarone | Navarone | Where Eagles Dare | Kelly's Heroes | Operation Kino | Inglourious Basterds | The Dirty Dozen | Saving Private Ryan — "A battle of fiction. Navarone was invented for the novel."
 - Bridge on the River Kwai | River Kwai | Battle of the River Kwai — "The film's raid is fiction, though the prisoners' railway bridge was real."
 - Battle of Brisbane — "A brawl between Allied servicemen in 1942, not a battle."
@@ -389,3 +445,8 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Christmas truce — "A truce of the First World War, not a battle."
 - Battle of Dresden — "A battle of the Napoleonic Wars, fought in 1813."
 - Enola Gay | Bockscar | Little Boy | Fat Man | Atomic bomb | Atom bomb | A-bomb — "A bomber or a bomb, not a battle. Name the attack itself."
+- Second World War | World War Two | World War II | World War 2 | WW2 | WWII — "The whole war. Name one battle of it."
+- First World War | World War One | World War I | World War 1 | WW1 | WWI | Great War — "The war before. Name a battle of the Second."
+- Rommel | Erwin Rommel | Desert Fox | Montgomery | Bernard Montgomery | Monty | Patton | George Patton | MacArthur | Douglas MacArthur | Eisenhower | Zhukov | Adolf Hitler | Churchill | Winston Churchill | Blamey | Thomas Blamey | Slim | Bill Slim | Stalin | Roosevelt | Mussolini | Hirohito | Tojo | De Gaulle | Charles de Gaulle | Guderian | Nimitz — "A commander, not a battle. Name one he fought."
+- Z Special Unit | Z Special | Z Special Force — "A commando unit, not a battle. Name a raid it made."
+- Changi Prison | Changi POW camp — "A prison camp, not a battle."

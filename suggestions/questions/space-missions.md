@@ -6,7 +6,7 @@ Rules: Any crewed or robotic spacecraft or mission from any agency or company, f
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (1473 answers)
+## Accepted now (1486 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -38,7 +38,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Skylab — Skylab space station | Skylab 1 | Skylab mission
 - Gemini — Project Gemini | Gemini programme | Gemini program | Gemini mission
 - Mercury — Project Mercury | Mercury programme | Mercury program | Mercury mission
-- Soyuz — Soyuz spacecraft | Soyuz capsule | Soyuz programme | Soyuz program | Soyuz mission
+- Soyuz — Soyuz spacecraft | Soyuz capsule | Soyuz programme | Soyuz program | Soyuz mission | Soyuz TMA
 - Viking — Viking programme | Viking program | Viking landers | Viking mission
 - Pioneer — Pioneer programme | Pioneer program | Pioneer mission
 - Voyager 2 — Mariner 12 | Voyager 2 mission
@@ -109,7 +109,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Spirit — Spirit rover | MER-A | Spirit mission
 - Sojourner — Sojourner rover | Sojourner mission
 - Mars Pathfinder — Pathfinder | Mars Pathfinder mission
-- Hayabusa — Hayabusa mission
+- Hayabusa — Hayabusa mission | Hayabusa capsule
 - Hayabusa2 — Hayabusa2 mission
 - Chandrayaan — Chandrayaan programme | Chandrayan | Chandrayaan mission
 - Mangalyaan — Mars Orbiter Mission | MOM | Mangalyan | Mangalyaan-1 | Mangalyaan mission
@@ -276,7 +276,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Columbus — Columbus module | Columbus laboratory | Columbus mission
 - Tianzhou — Tianzhou spacecraft | Tianzhou programme | Tianzhou program | Tianzhou cargo ship | Tianzhou mission
 
-### Tier 5: expert (1217)
+### Tier 5: expert (1230)
 
 - AS-201 — AS-201 mission
 - AS-202 — AS-202 mission
@@ -415,7 +415,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ohsumi — Ohsumi mission
 - Mio — Mercury Magnetospheric Orbiter | MMO | Mio mission
 - MASCOT — MASCOT mission
-- Himawari — Himawari mission
+- Himawari — Himawari mission | Himawari-8 | Himawari-9
 - Idefix — Idefix rover | Idefix mission
 - OMOTENASHI — OMOTENASHI mission
 - DESTINY+ — DESTINY+ mission
@@ -1495,17 +1495,30 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Starship SN15 — Starship SN15 mission
 - Progress MS-36 — Progress MS-36 mission
 - HTV-X2 — HTV-X2 mission
+- FedSat — FedSat-1
+- AUSSAT — Aussat 1 | AUSSAT-A1
+- Australis-OSCAR 5 — AO-5 | OSCAR 5
+- Binar — Binar-1
+- Kanyini
+- Waratah Seed — Waratah Seed-1
+- CUAVA-1 — CUAVA
+- Buccaneer
+- It's Business Time
+- Still Testing
+- Humanity Star
+- MethaneSAT
+- Vanguard TV3 — Kaputnik | Flopnik | Stayputnik
 
 ### Tier 6: rare jackpots (2)
 
 - Prospero — Prospero X-3 | Prospero mission
 - Kosmos 482 — Kosmos 482 mission
 
-## Refused on purpose (59)
+## Refused on purpose (62)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Saturn V | Saturn IB | Saturn I | Falcon 9 | Falcon Heavy | Space Launch System | SLS | Atlas V | Atlas | Titan II | Titan IV | Delta | Delta II | Delta IV Heavy | Ariane | Ariane 5 | Ariane 6 | Vega C | Proton-M | Energia | N1 | R-7 | Semyorka | Angara | Long March | Long March 5 | Chang Zheng | PSLV | GSLV | LVM3 | SSLV | H-IIA | H-IIB | H3 | Epsilon | Kuaizhou | Zhuque-3 | Nuri | Electron | Neutron | Vulcan | Vulcan Centaur | New Glenn | Terran 1 | Firefly Alpha | Minotaur | Pegasus | Black Arrow | Blue Streak | Redstone | Diamant | Scout | V-2 | Antares rocket | Saturn V rocket | Jupiter-C | Juno I | Falcon 1 | Vikram-S | Skylark — "A rocket, not the craft it carried."
+- Saturn V | Saturn IB | Saturn I | Falcon 9 | Falcon Heavy | Space Launch System | SLS | Atlas V | Atlas | Titan II | Titan IV | Delta | Delta II | Delta IV Heavy | Ariane | Ariane 5 | Ariane 6 | Vega C | Proton-M | Energia | N1 | R-7 | Semyorka | Angara | Long March | Long March 5 | Chang Zheng | PSLV | GSLV | LVM3 | SSLV | H-IIA | H-IIB | H3 | Epsilon | Kuaizhou | Zhuque-3 | Nuri | Electron | Neutron | Vulcan | Vulcan Centaur | New Glenn | Terran 1 | Firefly Alpha | Minotaur | Pegasus | Black Arrow | Blue Streak | Redstone | Diamant | Scout | V-2 | Antares rocket | Saturn V rocket | Jupiter-C | Juno I | Falcon 1 | Vikram-S | Skylark | Delta IV | Shavit — "A rocket, not the craft it carried."
 - Super Heavy | Super Heavy booster — "SpaceX's booster stage: a rocket, not a spacecraft."
 - Titan — "A moon of Saturn, and a family of rockets, but not a spacecraft."
 - Saturn — "A planet, and a family of rockets, but not a spacecraft."
@@ -1526,11 +1539,11 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Cygnus X-1 — "A black hole in the constellation of the Swan, not a spacecraft."
 - Axiom — "A space company. Name one of its missions."
 - Space Station Freedom — "Never built: its design became part of the International Space Station."
-- Ares III — "Fiction: the Mars mission in The Martian."
+- Ares III | The Martian — "Fiction: the Mars mission in The Martian."
 - Mercury Seven | Mercury 7 | Original Seven — "The astronauts, not a mission. Their capsules had names ending in 7."
-- Neil Armstrong | Armstrong | Buzz Aldrin | Aldrin | Michael Collins | Yuri Gagarin | Gagarin | Valentina Tereshkova | Tereshkova | Alexei Leonov | John Glenn | Alan Shepard | Sally Ride | Tim Peake | Helen Sharman | Chris Hadfield | Jim Lovell | Rakesh Sharma | Kalpana Chawla | Sunita Williams | Shubhanshu Shukla | Yang Liwei | Peggy Whitson | Mae Jemison | Elon Musk | Jeff Bezos | Richard Branson | Wernher von Braun | Sergei Korolev — "A person, not a mission. Name the craft."
+- Neil Armstrong | Armstrong | Buzz Aldrin | Aldrin | Michael Collins | Yuri Gagarin | Gagarin | Valentina Tereshkova | Tereshkova | Alexei Leonov | John Glenn | Alan Shepard | Sally Ride | Tim Peake | Helen Sharman | Chris Hadfield | Jim Lovell | Rakesh Sharma | Kalpana Chawla | Sunita Williams | Shubhanshu Shukla | Yang Liwei | Peggy Whitson | Mae Jemison | Elon Musk | Jeff Bezos | Richard Branson | Wernher von Braun | Sergei Korolev | Andy Thomas | Paul Scully-Power | Katherine Bennell-Pegg | Valeri Polyakov — "A person, not a mission. Name the craft."
 - Laika | Belka | Strelka | Belka and Strelka | Ham | Ham the chimp | Enos | Félicette | Albert II — "An animal astronaut, not the craft. Name what it flew in."
-- NASA | ESA | European Space Agency | Roscosmos | CNSA | ISRO | JAXA | UK Space Agency | Canadian Space Agency | SpaceX | Blue Origin | Virgin Galactic | Rocket Lab | Boeing | Northrop Grumman | Lockheed Martin | Axiom Space | Intuitive Machines | Astrobotic | Firefly Aerospace | ispace | Sierra Space | JPL | Jet Propulsion Laboratory | Mission Control | Houston — "A space agency or company, not a mission. Name one of its craft."
+- NASA | ESA | European Space Agency | Roscosmos | CNSA | ISRO | JAXA | UK Space Agency | Canadian Space Agency | SpaceX | Blue Origin | Virgin Galactic | Rocket Lab | Boeing | Northrop Grumman | Lockheed Martin | Axiom Space | Intuitive Machines | Astrobotic | Firefly Aerospace | ispace | Sierra Space | JPL | Jet Propulsion Laboratory | Mission Control | Houston | Australian Space Agency | Skykraft | Gilmour Space | Bigelow Aerospace — "A space agency or company, not a mission. Name one of its craft."
 - Cape Canaveral | Kennedy Space Center | Kennedy Space Centre | Cape Kennedy | Baikonur | Baikonur Cosmodrome | Plesetsk | Vostochny | Wenchang | Jiuquan | Sriharikota | Tanegashima | Kourou | Guiana Space Centre | Woomera | Starbase | Vandenberg | Wallops — "A launch site, not a mission."
 - Jodrell Bank | Arecibo | Very Large Telescope | Keck | Extremely Large Telescope | Square Kilometre Array | Vera Rubin Observatory | Rubin Observatory | Lovell Telescope | Hale Telescope | Mount Palomar | Royal Observatory — "A telescope on the ground, not in space."
 - SOFIA | Stratospheric Observatory for Infrared Astronomy — "A telescope flown in a jumbo jet, not a spacecraft."
@@ -1564,3 +1577,6 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Constellation programme | Constellation program | Project Constellation — "NASA's Moon plan of the 2000s, cancelled in 2010 before any crew flew. Its Orion capsule lives on."
 - Deep Space Nine | DS9 | Deep Space 9 — "Fiction: the space station in Star Trek."
 - X-33 | VentureStar | Dyna-Soar | X-20 | HOTOL — "A spaceplane cancelled before it ever flew."
+- Tidbinbilla | Canberra Deep Space Communication Complex | Honeysuckle Creek | Carnarvon Tracking Station | Deep Space Network | Goldstone — "A tracking station on the ground, talking to the craft, not a craft itself."
+- Interstellar — "Fiction: Christopher Nolan's 2014 film."
+- Arecibo message — "A radio message beamed from Earth in 1974, not a craft."

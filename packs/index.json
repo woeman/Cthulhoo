@@ -70,7 +70,7 @@
    "asOf": "2026-11-28",
    "file": "geography.json",
    "prompts": 50,
-   "answers": 8424
+   "answers": 8467
   },
   {
    "id": "languages",
@@ -82,7 +82,7 @@
    "asOf": "2026-11-28",
    "file": "languages.json",
    "prompts": 50,
-   "answers": 10309
+   "answers": 10334
   },
   {
    "id": "history",
@@ -94,7 +94,7 @@
    "asOf": "2026-11-28",
    "file": "history.json",
    "prompts": 50,
-   "answers": 11859
+   "answers": 11917
   },
   {
    "id": "accounting",

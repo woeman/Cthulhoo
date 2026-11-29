@@ -6,29 +6,29 @@ Rules: Any royal or imperial house, or any dynasty that ruled a state, from any 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (584 answers)
+## Accepted now (586 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (7)
 
-- Tudor — House of Tudor | Tudor dynasty | Tudor family | Welsh royal family
-- Windsor — Mountbatten-Windsor | British royal family | House of Windsor | Windsor dynasty | Windsor family | English royal family | UK royal family | Royal Family of the United Kingdom
+- Tudor — House of Tudor | Tudor dynasty | Tudor family | Welsh royal family | Tudor rose
+- Windsor — Mountbatten-Windsor | British royal family | House of Windsor | Windsor dynasty | Windsor family | English royal family | UK royal family | Royal Family of the United Kingdom | Windsor Castle | The Firm | Windsor knot
 - Stuart — Stewart | Stuarts | Stewarts | House of Stuart | Stuart dynasty | Stuart family | Scottish royal family
 - Plantagenet — Plantagenets | House of Plantagenet | Plantagenet dynasty | Plantagenet family
-- Habsburg — Hapsburg | Habsburg-Lorraine | Austrian Habsburgs | Spanish Habsburgs | House of Austria | Austrian imperial family | House of Habsburg | Habsburg dynasty | Habsburg family | Habsburg Empire | Austrian royal family | Philippine dynasty | Hungarian royal family | Czech royal family | Bohemian royal family
+- Habsburg — Hapsburg | Habsburg-Lorraine | Austrian Habsburgs | Spanish Habsburgs | House of Austria | Austrian imperial family | House of Habsburg | Habsburg dynasty | Habsburg family | Habsburg Empire | Austrian royal family | Philippine dynasty | Hungarian royal family | Czech royal family | Bohemian royal family | Habsburg Spain | Habsburgs of Spain | Habsburgs of Austria
 - Romanov — Romanoff | Romanov-Holstein-Gottorp | Holstein-Gottorp-Romanov | Russian imperial family | Russian royal family | House of Romanov | Romanov dynasty | Romanov family
-- Ming — Southern Ming | House of Ming | Ming dynasty | Ming family | Zhu dynasty | House of Zhu | Zhu family
+- Ming — Southern Ming | House of Ming | Ming dynasty | Ming family | Zhu dynasty | House of Zhu | Zhu family | Ming vase
 
 ### Tier 2: common (26)
 
-- York — Yorkist | Yorkists | House of York | York dynasty | York family
-- Lancaster — Lancastrian | Lancastrians | House of Lancaster | Lancaster dynasty | Lancaster family
+- York — Yorkist | Yorkists | House of York | York dynasty | York family | Yorkshire
+- Lancaster — Lancastrian | Lancastrians | House of Lancaster | Lancaster dynasty | Lancaster family | Lancashire
 - Hanover — Hanoverian | Hanoverians | Brunswick-Lüneburg | Brunswick | House of Hanover | Hanover dynasty | Hanover family | Hanoverian royal family
 - Normandy — Normans | Norman | Norman dynasty | Normandie | House of Normandy | Normandy dynasty | Normandy family
 - Wessex — Cerdicings | Cerdicing | West Saxon dynasty | House of Wessex | Wessex dynasty | Wessex family
 - Saxe-Coburg and Gotha — Saxe-Coburg | Saxe-Coburg-Gotha | Coburg | House of Belgium | Belgian royal family | House of Saxe-Coburg and Gotha | Saxe-Coburg and Gotha dynasty | Saxe-Coburg and Gotha family | Bulgarian royal family
-- Bourbon — Bourbons | Bourbon-Two Sicilies | Bourbon-Anjou | Spanish royal family | House of Bourbon | Bourbon dynasty | Bourbon family
+- Bourbon — Bourbons | Bourbon-Two Sicilies | Bourbon-Anjou | Spanish royal family | House of Bourbon | Bourbon dynasty | Bourbon family | Two Sicilies | Bourbons of Naples | Bourbon kings
 - Valois — Valois-Angoulême | Valois-Orléans | House of Valois | Valois dynasty | Valois family
 - Bonaparte — Bonapartes | Napoleonic dynasty | House of Bonaparte | Bonaparte dynasty | Bonaparte family | French imperial family
 - Capet — Capetian | Capetians | House of France | French royal family | House of Capet | Capet dynasty | Capet family
@@ -36,8 +36,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Merovingian — Merovingians | House of Merovingian | Merovingian dynasty | Merovingian family
 - Grimaldi — Monegasque princely family | Monaco royal family | House of Grimaldi | Grimaldi dynasty | Grimaldi family | Monegasque royal family
 - Hohenzollern — Hohenzollern-Sigmaringen | German imperial family | Prussian royal family | Romanian royal family | House of Hohenzollern | Hohenzollern dynasty | Hohenzollern family
-- Medici — House of Medici | Medici dynasty | Medici family
-- Ptolemaic — Ptolemies | Ptolemy | Lagid | Lagids | House of Ptolemy | Ptolemaic Kingdom | Ptolemaic period | Thirty-Third Dynasty | 33rd Dynasty | House of Ptolemaic | Ptolemaic dynasty | Ptolemaic family
+- Medici — House of Medici | Medici dynasty | Medici family | Medici bank
+- Ptolemaic — Ptolemies | Ptolemy | Lagid | Lagids | House of Ptolemy | Ptolemaic Kingdom | Ptolemaic period | Thirty-Third Dynasty | 33rd Dynasty | House of Ptolemaic | Ptolemaic dynasty | Ptolemaic family | Ptolemaic Egypt
 - Ottoman — Ottomans | House of Osman | Osmanoğlu | Osmanli | House of Ottoman | Ottoman dynasty | Ottoman family | Ottoman Empire | Ottoman imperial family | Ottoman royal family
 - Saud — House of Saud | Al Saud | Saudi royal family | Saud dynasty | Saud family
 - Mughal — Moghul | Mogul | Mughals | Moguls | Timurids of India | Gurkani | House of Mughal | Mughal dynasty | Mughal family | Mughal Empire | Mughal royal family | Mughal imperial family
@@ -66,7 +66,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bernadotte — Swedish royal family | House of Bernadotte | Bernadotte dynasty | Bernadotte family
 - Rurik — Rurikid | Rurikids | Rurikovich | House of Rurik | Rurik dynasty | Rurik family
 - Braganza — Bragança | Orléans-Braganza | Saxe-Coburg-Braganza | Portuguese royal family | Brazilian imperial family | House of Braganza | Braganza dynasty | Braganza family | Brazilian royal family
-- Savoy — Savoia | Italian royal family | House of Savoy | Savoy dynasty | Savoy family
+- Savoy — Savoia | Italian royal family | House of Savoy | Savoy dynasty | Savoy family | Casa Savoia | Casa di Savoia
 - Sforza — House of Sforza | Sforza dynasty | Sforza family
 - Julio-Claudian — Julio-Claudians | House of Julio-Claudian | Julio-Claudian dynasty | Julio-Claudian family | Julian dynasty | Julii Caesares
 - Flavian — Flavians | House of Flavian | Flavian dynasty | Flavian family
@@ -77,7 +77,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Seleucid — Seleucids | House of Seleucus | House of Seleucid | Seleucid dynasty | Seleucid family | Seleucid Empire
 - Sasanian — Sassanid | Sassanian | Sasanids | Sassanids | House of Sasan | House of Sasanian | Sasanian dynasty | Sasanian family | Sasanian Empire
 - House of David — Davidic line | Davidic dynasty | Line of David | Davidic
-- Umayyad — Umayyads | Omayyad | Banu Umayya | House of Umayyad | Umayyad dynasty | Umayyad family | Umayyad Caliphate
+- Umayyad — Umayyads | Omayyad | Banu Umayya | House of Umayyad | Umayyad dynasty | Umayyad family | Umayyad Caliphate | Ommayad | Omeyyad | Ommayads | Umayyid
 - Abbasid — Abbasids | House of Abbasid | Abbasid dynasty | Abbasid family | Abbasid Caliphate
 - Fatimid — Fatimids | House of Fatimid | Fatimid dynasty | Fatimid family | Fatimid Caliphate
 - Ayyubid — Ayyubids | House of Ayyubid | Ayyubid dynasty | Ayyubid family | Ayyubid Sultanate
@@ -87,9 +87,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Qajar — Kadjar | Qajars | House of Qajar | Qajar dynasty | Qajar family
 - Pahlavi — House of Pahlavi | Pahlavi dynasty | Pahlavi family | Iranian royal family | Iranian imperial family | Persian royal family | Persian imperial family
 - Timurid — Timurids | House of Timur | House of Timurid | Timurid dynasty | Timurid family | Timurid Empire
-- Hashemite — Hashemites | Hashimite | Jordanian royal family | House of Hashemite | Hashemite dynasty | Hashemite family | Iraqi royal family
-- Muhammad Ali dynasty — Alawiyya dynasty | Muhammad Ali | House of Muhammad Ali | Egyptian royal family
-- Alaouite — Alawite dynasty | Alaouites | Filali | Moroccan royal family | House of Alaouite | Alaouite dynasty | Alaouite family
+- Hashemite — Hashemites | Hashimite | Jordanian royal family | House of Hashemite | Hashemite dynasty | Hashemite family | Iraqi royal family | Hashim | House of Hashim | Banu Hashim | Hashimites
+- Muhammad Ali dynasty — Alawiyya dynasty | Muhammad Ali | House of Muhammad Ali | Egyptian royal family | Alawiyya
+- Alaouite — Alawite dynasty | Alaouites | Filali | Moroccan royal family | House of Alaouite | Alaouite dynasty | Alaouite family | Alawi | Alawite | Alawi dynasty
 - Maurya — Mauryan | Mauryas | Mauryan Empire | House of Maurya | Maurya dynasty | Maurya family | Maurya Empire
 - Gupta — Guptas | House of Gupta | Gupta dynasty | Gupta family | Gupta Empire
 - Chola — Cholas | House of Chola | Chola dynasty | Chola family | Chola Empire
@@ -98,7 +98,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sui — House of Sui | Sui dynasty | Sui family
 - Xia — Hsia | House of Xia | Xia dynasty | Xia family
 - Jin — Western Jin | Eastern Jin | Jurchen Jin | House of Jin | Jin dynasty | Jin family
-- Joseon — Chosŏn | Yi dynasty | House of Yi | Jeonju Yi | Korean Empire | House of Joseon | Joseon dynasty | Joseon family | Lee dynasty | House of Lee | Yi family | Lee family | Korean royal family | Korean imperial family
+- Joseon — Chosŏn | Yi dynasty | House of Yi | Jeonju Yi | Korean Empire | House of Joseon | Joseon dynasty | Joseon family | Lee dynasty | House of Lee | Yi family | Lee family | Korean royal family | Korean imperial family | Yi | Jeonju Yi clan
 - Goryeo — Koryo | House of Goryeo | Goryeo dynasty | Goryeo family | Wang dynasty | House of Wang | Wang
 - Silla — House of Silla | Silla dynasty | Silla family
 - Goguryeo — Koguryo | House of Goguryeo | Goguryeo dynasty | Goguryeo family
@@ -181,9 +181,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Severan — Severans | House of Severan | Severan dynasty | Severan family
 - Constantinian — Constantinians | Neo-Flavian | House of Constantinian | Constantinian dynasty | Constantinian family
 - Theodosian — Theodosians | House of Theodosian | Theodosian dynasty | Theodosian family
-- Justinian dynasty — Justinianic dynasty
+- Justinian dynasty — Justinianic dynasty | Justinian
 - Macedonian dynasty — Byzantine Macedonian dynasty
-- Arsacid — Arsacids | Parthian dynasty | House of Arsacid | Arsacid dynasty | Arsacid family
+- Arsacid — Arsacids | Parthian dynasty | House of Arsacid | Arsacid dynasty | Arsacid family | Arsacids of Parthia | Parthian | Parthians | Parthian Empire | Parthian kings
 - Antigonid — Antigonids | House of Antigonid | Antigonid dynasty | Antigonid family
 - Attalid — Attalids | House of Attalid | Attalid dynasty | Attalid family
 - Argead — Argeads | Temenid | Temenids | Thirty-Second Dynasty | 32nd Dynasty | House of Argead | Argead dynasty | Argead family | Macedonian | Macedonians
@@ -250,7 +250,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Assad — al-Assad | Assads | Assad family | al-Assad family | House of Assad | Assad dynasty
 - Somoza — Somozas | Somoza family | Somoza dynasty | House of Somoza
 - Duvalier — Duvaliers | Duvalier family | Duvalier dynasty | House of Duvalier
-- Te Wherowhero — House of Te Wherowhero | Pōtatau | Kīngitanga | Māori King Movement | Māori royal family | Māori monarchy | Te Wherowhero dynasty | Te Wherowhero family
+- Te Wherowhero — House of Te Wherowhero | Pōtatau | Kīngitanga | Māori King Movement | Māori royal family | Māori monarchy | Te Wherowhero dynasty | Te Wherowhero family | Māori King | Māori Queen | King Movement
 - Peshwa — Peshwas | Bhat family | Peshwa dynasty | House of Peshwa | Peshwa family
 - Malla — Malla dynasty | Mallas | Malla kings | House of Malla | Malla family
 - Travancore — Travancore royal family | Venad | Venad Swaroopam | House of Travancore | Travancore dynasty | Travancore family
@@ -262,11 +262,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Robertian — Robertians | Robertines | House of Robertian | Robertian dynasty | Robertian family
 - Sobieski — Sobieskis | House of Sobieski | Sobieski dynasty | Sobieski family
 
-### Tier 5: expert (341)
+### Tier 5: expert (343)
 
 - Knýtlinga — Jelling dynasty | House of Gorm | House of Knýtlinga | Knýtlinga dynasty | Knýtlinga family | House of Denmark
 - Alpin — Alpinid | House of Alpin | Alpin dynasty | Alpin family | MacAlpin | House of MacAlpin | MacAlpine
-- Aberffraw — House of Gwynedd | House of Aberffraw | Aberffraw dynasty | Aberffraw family
+- Aberffraw — House of Gwynedd | House of Aberffraw | Aberffraw dynasty | Aberffraw family | Gwynedd | Kings of Gwynedd
 - Dinefwr — House of Dinefwr | Dinefwr dynasty | Dinefwr family
 - Mathrafal — House of Mathrafal | Mathrafal dynasty | Mathrafal family
 - Iclingas — House of Iclingas | Iclingas dynasty | Iclingas family
@@ -393,7 +393,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Western Xia — Xi Xia | Tangut dynasty | House of Western Xia | Western Xia dynasty | Western Xia family
 - Xin — House of Xin | Xin dynasty | Xin family
 - Shu Han — Shu | House of Shu Han | Shu Han dynasty | Shu Han family
-- Eastern Wu — Sun Wu | House of Eastern Wu | Eastern Wu dynasty | Eastern Wu family
+- Eastern Wu — Sun Wu | House of Eastern Wu | Eastern Wu dynasty | Eastern Wu family | Wu | Wu dynasty
 - Liu Song — House of Liu Song | Liu Song dynasty | Liu Song family
 - Southern Qi — House of Southern Qi | Southern Qi dynasty | Southern Qi family
 - Liang — House of Liang | Liang dynasty | Liang family
@@ -575,7 +575,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Reuss — House of Reuss
 - Schwarzburg — House of Schwarzburg | Schwarzburg dynasty | Schwarzburg family
 - Waldeck — Waldeck-Pyrmont | House of Waldeck | Waldeck dynasty | Waldeck family
-- House of Eric — Eric dynasty | Erikska ätten
+- House of Eric — Eric dynasty | Erikska ätten | Erik dynasty
 - Bonde — Bonde family | House of Bonde | Bonde dynasty
 - Sture — Stures | Sture family | House of Sture | Sture dynasty
 - Hardrada — Hardrada dynasty | House of Hardrada | Hardrada family
@@ -605,6 +605,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hun family — Hun dynasty | Hun Sen family | Hun Sen dynasty
 - Bongo — Bongos | Bongo family | Bongo dynasty | Bongo Ondimba
 - Castro — Castros | Castro family | Castro brothers | Castro dynasty
+- Aksumite dynasty — Aksumite | Axumite | Axumite dynasty | Kings of Aksum | Kings of Axum
+- Cakobau — House of Cakobau | Cakobau dynasty
 
 ### Tier 6: rare jackpots (3)
 
@@ -612,16 +614,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sayfawa — Sayfuwa | Sefuwa | House of Sayfawa | Sayfawa dynasty | Sayfawa family
 - Kaanul — Snake dynasty | Snake Kingdom | House of Kaanul | Kaanul dynasty | Kaanul family
 
-## Refused on purpose (25)
+## Refused on purpose (27)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - House Stark | Lannister | House Lannister | Targaryen | House Targaryen | Baratheon | Tyrell | Martell | Greyjoy | Tully | Arryn | Bolton | Frey | Velaryon | Hightower | House of the Dragon | Atreides | House Atreides | Harkonnen | Corrino | Gryffindor | Slytherin | Hufflepuff | Ravenclaw | Carrington | Ewing | Roy family | Crawley | Bridgerton | Corleone | Skywalker | Elendil | Aragorn | House of Usher | Usher | House of Cards | House of Anubis | House of Lies | Addams Family — "A house of fiction, not of history."
 - Kennedy | Kennedys | Kennedy family | Rothschild | Rothschilds | Rothschild family | Bush family | Nehru–Gandhi family | Gandhi family | Rockefeller | Rockefellers | Vanderbilt | Kardashian | Kardashians | Murdoch | Trump family | Gucci | House of Gucci | Agnelli | Getty | Clinton family | Adams family | Kennedy dynasty | Bush dynasty | Trump dynasty | Clinton dynasty | Jackson family | Nehru | Gandhi | Nehru-Gandhi dynasty | Bhutto | Bhutto family | Sharif family | Marcos family — "A political or business family. It never ruled a state by right of birth."
 - Shah of Iran | Shah of Persia | Shahs of Iran | Caesar | Tsar | Czar | Kaiser | Sultan | Emperor | Caliph | Shogun | Maharaja | Pharaoh | King | Queen | Shah | Khan | Great Khan | Emir | Raja | Rajah | Rama | Nawab | Negus | Tlatoani | Khedive | Doge | Mansa | Kabaka — "A title, not a house. Name the family that held it."
-- Egyptian dynasty | Dynasty of Egypt | Egyptian | Ancient Egyptian dynasty | Pharaonic dynasty — "Egypt had more than thirty. Name one of them."
+- Egyptian dynasty | Dynasty of Egypt | Egyptian | Ancient Egyptian dynasty | Pharaonic dynasty | Egyptian pharaohs | Pharaohs of Egypt — "Egypt had more than thirty. Name one of them."
 - Chinese dynasty | Chinese | Chinese imperial family | Dynasty of China | Chinese royal family — "China had dozens. Name one of them."
-- Royal family | Royals | Royal house | Royal dynasty | Imperial family | Monarchy | Indian royal family — "There are rather a lot of those. Name one of the families."
+- Royal family | Royals | Royal house | Royal dynasty | Imperial family | Monarchy | Indian royal family | Dynasty | French kings | English kings | Kings of England | Kings of France — "There are rather a lot of those. Name one of the families."
 - Rashidun | Rashidun Caliphate | Rashidun caliphs — "Four caliphs who did not inherit the role, so not a dynasty."
 - Old Kingdom | Middle Kingdom | New Kingdom | Late Period | Intermediate Period | First Intermediate Period | Second Intermediate Period | Third Intermediate Period | Early Dynastic Period | Predynastic | Amarna Period — "An age of Egyptian history, not a dynasty."
 - Five Dynasties | Five Dynasties and Ten Kingdoms | Ten Kingdoms | Three Kingdoms | Warring States | Northern and Southern dynasties | Southern dynasties | Northern dynasties | Sixteen Kingdoms | Spring and Autumn | Spring and Autumn period — "An age of several dynasties, not one. Name one of them."
@@ -630,14 +632,16 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Wars of the Roses | War of the Roses | Cousins' War — "A war between two houses, not a house itself."
 - Spencer | Spencers | Spencer family | Middleton | Middletons | Bowes-Lyon | Markle | Boleyn | Boleyns | Seymour | Seymours | Parr | Teck — "A family that married into royalty but never reigned."
 - Dracula | Count Dracula | Vlad the Impaler | Vlad Dracula — "One prince of Wallachia, and a count in a novel. His family would count, under its own name."
-- Henry VIII | Elizabeth I | Elizabeth II | Queen Victoria | Victoria | Charles III | Napoleon | Charlemagne | Alexander the Great | Cleopatra | Genghis Khan | Louis XIV | Peter the Great | Tutankhamun | Ramesses II | Akbar | Ashoka | Kublai Khan | Lady Jane Grey | Montezuma | Moctezuma | Macbeth | Meiji | Meiji dynasty | Ranjit Singh — "A monarch, not a house. Their family name would count."
+- Henry VIII | Elizabeth I | Elizabeth II | Queen Victoria | Victoria | Charles III | Napoleon | Charlemagne | Alexander the Great | Cleopatra | Genghis Khan | Louis XIV | Peter the Great | Tutankhamun | Ramesses II | Akbar | Ashoka | Kublai Khan | Lady Jane Grey | Montezuma | Moctezuma | Macbeth | Meiji | Meiji dynasty | Ranjit Singh | Queen Elizabeth | Queen Elizabeth II | King Charles | King Charles III — "A monarch, not a house. Their family name would count."
 - House of Lords | House of Commons | Houses of Parliament | House of Representatives | House of Keys — "A chamber of Parliament, not a royal house."
 - House of Wisdom | Bayt al-Hikma — "A great library of medieval Baghdad, not a royal house."
 - House of Fraser | House of Chanel | House of Dior | House of Fun | House of Blues | House of Hearts — "Not that kind of house."
 - Protectorate | Commonwealth of England | Interregnum — "A regime, not a house. The family that ran it would count."
 - Malaysian royal family | Malay royal family — "Malaysia's king is chosen in turn from nine royal houses, so no one family is Malaysia's."
-- Pendragon | House of Pendragon | Pendragons | Uther Pendragon — "King Arthur's family belongs to legend."
+- Pendragon | House of Pendragon | Pendragons | Uther Pendragon | King Arthur — "King Arthur's family belongs to legend."
 - House of Atreus | Atreus | Atreidae — "A cursed house of Greek myth, not of history."
 - Tetrarchy | Tetrarchs — "Four co-emperors picked for the job, not one family."
-- Neville | Nevilles | Percy | Percys | Howard | Howards | Beaufort | Beauforts | Douglas | Douglases | Campbell | Campbells | Mortimer | Mortimers | Cecil | Cecils — "A great noble family, but one that never reigned."
+- Neville | Nevilles | Percy | Percys | Howard | Howards | Beaufort | Beauforts | Douglas | Douglases | Campbell | Campbells | Mortimer | Mortimers | Cecil | Cecils | Ibelin | House of Ibelin | Hamilton | House of Hamilton — "A great noble family, but one that never reigned."
+- Han Solo — "A smuggler from Star Wars, not a dynasty. The Han ruled China without him."
+- Buckingham Palace | Kensington Palace | Balmoral | Balmoral Castle | Sandringham | Versailles | Palace of Versailles | Forbidden City | Topkapı Palace | Hampton Court | Hampton Court Palace | Schönbrunn | Schönbrunn Palace | Neuschwanstein | Alhambra — "A palace, not a family. Name who lived in it."
 - Refused without a reason (near misses of real answers): Duck Dynasty
