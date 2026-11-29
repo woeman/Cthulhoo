@@ -3,7 +3,9 @@
 import { App as NativeApp } from '@capacitor/app';
 import { Directory, Filesystem } from '@capacitor/filesystem';
 import { Haptics } from '@capacitor/haptics';
+import { LocalNotifications } from '@capacitor/local-notifications';
 import { Share } from '@capacitor/share';
+import { REMINDER_DAYS, REMINDER_LINES, reminderTimes } from './reminder';
 
 export interface NativeShare {
   title?: string;
@@ -59,4 +61,44 @@ export function onBack(back: () => boolean): void {
   void NativeApp.addListener('backButton', () => {
     if (!back()) void NativeApp.minimizeApp().catch(() => {});
   });
+}
+
+// ------------------------------------------------------------ the daily reminder
+
+const REMINDER_IDS = Array.from({ length: REMINDER_DAYS }, (_, i) => ({ id: 7000 + i }));
+
+/** Asks the phone's leave to show notifications. True when it is given (or already was). */
+export async function askReminder(): Promise<boolean> {
+  try {
+    const now = await LocalNotifications.checkPermissions();
+    if (now.display === 'granted') return true;
+    return (await LocalNotifications.requestPermissions()).display === 'granted';
+  } catch {
+    return false;
+  }
+}
+
+/**
+ * Lays the next week's reminders afresh, or with `hour` null clears them. Called whenever
+ * the game is opened and when a dive ends, so a day already dived never rings.
+ */
+export async function planReminder(hour: number | null, doneToday: boolean): Promise<void> {
+  try {
+    await LocalNotifications.cancel({ notifications: REMINDER_IDS });
+    if (hour === null) return;
+    if ((await LocalNotifications.checkPermissions()).display !== 'granted') return;
+    const times = reminderTimes(new Date(), hour, doneToday);
+    await LocalNotifications.schedule({
+      notifications: times.map((at, i) => ({
+        id: REMINDER_IDS[i].id,
+        title: 'Cthulhoo',
+        body: REMINDER_LINES[at.getDay() % REMINDER_LINES.length],
+        schedule: { at, allowWhileIdle: true },
+        smallIcon: 'ic_stat_cthulhoo',
+        iconColor: '#58d3ea',
+      })),
+    });
+  } catch {
+    /* a reminder is a kindness, never a reason to stop the game */
+  }
 }

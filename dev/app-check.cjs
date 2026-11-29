@@ -72,6 +72,8 @@ const answersFor = (text) => {
     const buzzes = await page.locator('.sheet label.setting', { hasText: 'Vibration' }).count();
     if (buzzes) pass('Settings offers vibration.');
     else fail('Settings does not offer vibration.');
+    if (await page.locator('.sheet label.setting', { hasText: 'Daily reminder' }).count()) pass('Settings offers the daily reminder, off until asked for.');
+    else fail('Settings does not offer the daily reminder.');
     await sh('input keyevent KEYCODE_BACK');
     if (await until(page.waitForSelector('.sheet', { state: 'detached', timeout: 8000 })) && (await focus()).includes(PKG)) pass('The back button closes the sheet on top and the app stays open.');
     else fail(`The back button did not close the sheet (in front: ${await focus()}).`);

@@ -18,6 +18,9 @@ All of it hangs off `src/native/` (`NATIVE` is true only inside the app):
 - **Share and "download" use the phone's own share sheet** (the card, the class results, a
   teacher's question set).
 - **Vibration** uses the phone's haptics, so iPhones buzz too.
+- **A daily reminder**, off until switched on in Settings (`src/native/reminder.ts`): one
+  notification a day at the chosen hour, laid a week ahead by the phone itself, skipped on a day
+  already dived, and silent after a week away.
 - **Android's back button** closes the sheet on top; with nothing open the app steps aside
   without ending the dive.
 - Phones stay upright; tablets may turn.
@@ -75,4 +78,6 @@ Store builds are signed with keys only the owner holds; none is in this reposito
 
 - A link to a séance, cult or class opens the website, not the app (that needs a file at the
   root of the site's domain, which a `github.io/Cthulhoo` address cannot hold).
+- The stores ask for a privacy link: `public/privacy.html`, at
+  https://woeman.github.io/Cthulhoo/privacy.html once merged.
 - Store builds made and uploaded by a workflow: waits for the developer accounts.
