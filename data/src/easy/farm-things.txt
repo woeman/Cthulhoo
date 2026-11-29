@@ -1,0 +1,64 @@
+id: farm-things
+text: Name something you would find on a farm.
+category: nature
+flavor: Paddocks run down to the cliffs, and the farmer counts the sheep twice. One is always missing.
+rules: Any animal, machine, building, crop, tool or person you would find on a farm, by its everyday name.
+---
+1 Cow | Cows | Dairy cow | Bull | Bulls | Calf | Calves | Cattle | Heifer | Steer
+1 Sheep | Lamb | Lambs | Ewe | Ram | Shep
+1 Pig | Pigs | Piglet | Piglets | Hog | Sow | Boar
+1 Chicken | Chickens | Chook | Chooks | Hen | Hens | Rooster | Roosters | Chick | Chicks | Chiken
+1 Horse | Horses | Pony | Ponies | Foal | Mare | Stallion | Hoarse
+1 Tractor | Tractors | Tracter | Tracktor | John Deere
+1 Barn | Barns | Shed | Sheds | Hay shed | Machinery shed | Stable | Stables
+1 Farmer | Farmers | Grazier | Cocky | Cockie | Farm hand | Farmhand | Jackaroo | Jillaroo | Stockman
+1 Hay | Hay bale | Hay bales | Haybale | Straw | Bale | Bales | Round bale
+1 Fence | Fences | Gate | Gates | Barbed wire | Wire fence | Electric fence | Post and rail fence | Cattle grid | Cattle grate
+2 Goat | Goats | Kid | Billy goat | Nanny goat
+2 Duck | Ducks | Duckling | Ducklings | Goose | Geese | Turkey | Turkeys | Gosling
+2 Dog | Dogs | Sheepdog | Sheep dog | Farm dog | Kelpie | Border collie | Blue heeler | Cattle dog | Working dog
+2 Cat | Cats | Barn cat | Farm cat
+2 Donkey | Donkeys | Mule | Mules
+2 Alpaca | Alpacas | Llama | Llamas | Emu | Emus | Ostrich
+2 Rabbit | Rabbits | Bunnies | Mouse | Mice | Rat | Rats | Fox | Foxes
+2 Paddock | Paddocks | Field | Fields | Pasture | Meadow | Grass | Grassland
+2 Crops | Crop | Wheat | Barley | Oats | Corn | Maize | Canola | Rice | Cotton | Sugarcane | Sugar cane | Hay crop | Lucerne | Sorghum | Soybeans
+2 Vegetables | Veggies | Vegies | Potatoes | Carrots | Pumpkins | Cabbages | Lettuce | Tomatoes | Onions | Veggie patch | Vegetable garden
+2 Fruit trees | Orchard | Orchards | Apple tree | Apples | Oranges | Grapes | Vineyard | Strawberries | Bananas | Mangoes
+2 Silo | Silos | Grain silo | Grain bin
+2 Windmill | Windmills | Water tank | Tank | Tanks | Rainwater tank | Water trough | Trough | Troughs | Bore | Pump
+2 Dam | Dams | Pond | Creek | Billabong | Waterhole | Irrigation | Sprinklers | Channel
+2 Farmhouse | Farm house | House | Homestead | Verandah | Veranda | Porch
+2 Ute | Utes | Pick-up truck | Pickup | Truck | Trucks | Four-wheel drive | 4WD | Land Cruiser
+2 Quad bike | Quad | Quad bikes | Motorbike | Farm bike | Ag bike | Side-by-side | Buggy
+2 Harvester | Combine harvester | Header | Plough | Plow | Seeder | Baler | Hay baler | Slasher | Mower | Rotary hoe | Trailer | Spray rig | Irrigator
+2 Chicken coop | Coop | Hen house | Henhouse | Chook pen | Chook shed | Nest box | Nesting box
+2 Pig pen | Pigsty | Pig sty | Pigpen | Sty | Mud | Mud wallow
+2 Eggs | Egg | Fresh eggs | Egg basket
+2 Milk | Fresh milk | Milking | Milking shed | Dairy | Milking machine | Milk vat | Bucket | Milk bucket | Milking stool
+2 Shearing shed | Wool shed | Woolshed | Shearer | Shearers | Shearing | Wool | Fleece | Wool bale | Wool press
+2 Saddle | Saddles | Bridle | Reins | Horseshoe | Horseshoes | Stirrups | Halter | Horse float | Riding boots | Akubra | Cowboy hat | Hat
+2 Gumboots | Boots | Overalls | Work boots | Flannel shirt | Flanno | Drizabone | Driza-Bone | Raincoat
+2 Scarecrow | Scarecrows | Crow | Crows | Cockatoos | Galahs | Magpies | Birds | Kangaroos | Wombats
+2 Pitchfork | Pitch fork | Hay fork | Shovel | Spade | Rake | Hoe | Wheelbarrow | Barrow | Axe | Chainsaw | Fencing pliers | Post hole digger | Crowbar
+2 Dirt | Dust | Manure | Cow poo | Cow pats | Horse poo | Compost | Fertiliser | Fertilizer | Smell
+2 Feed | Animal feed | Chook food | Grain | Chaff | Pellets | Hay net | Feed bin | Lick block | Salt lick
+2 Bees | Beehive | Beehives | Hive | Honey | Beekeeper
+2 Flies | Fly | Blowflies | Mosquitoes | Ticks | Grasshoppers | Locusts | Caterpillars | Snakes | Snake | Brown snake | Spiders | Mice plague
+2 Cattle yard | Yards | Stockyard | Stock yard | Cattle crush | Crush | Pen | Pens | Holding pen | Loading ramp
+2 Sheep dip | Drench | Drenching | Ear tag | Ear tags | Branding iron | Brand | Mustering | Muster | Whip | Stock whip
+2 Vet | Vets | Veterinarian | Shearing contractor | Neighbours | Farm kids | Family
+2 Farmers market | Farm shop | Farm stall | Honesty box | Roadside stall
+2 Gum trees | Trees | Windbreak | Shelterbelt | Hill | Hills | Bush
+2 Sunrise | Early morning | Rooster crowing | Cock-a-doodle-doo
+2 Old MacDonald | Old MacDonald's farm | E-I-E-I-O | Babe | Charlotte's Web | Wilbur | Charlotte | Shaun the Sheep | Peppa Pig | Farmer Pickles | Animal Farm
+3+ Diesel tank / Fuel tank | Generator | Solar panels | Weather station / Rain gauge | Two-way radio / UHF radio | Satellite dish
+3+ Shearing handpiece / Handpiece | Blade shears | Crutching | Ringer / Gun shearer | Rouseabout / Roustabout | Wool classer
+3+ Dairy rotary / Rotary dairy | Herringbone dairy | Calf hutch | Calf feeder | Robotic milker | Vat
+3+ Hay loft / Hayloft | Granary | Smokehouse | Root cellar | Dairy shed | Cool room
+3+ Drone / Farm drone | GPS tractor / Self-driving tractor | Grain auger / Auger | Grain cart / Chaser bin | Sprayer | Boom spray | Disc plough | Harrow / Harrows | Cultivator | Roller
+3+ Weathervane / Weather vane | Rooster weathervane | Bell | Dinner bell
+3+ Guinea fowl / Guineafowl | Peacock / Peafowl | Quail | Pigeons | Doves | Pheasants | Water buffalo | Deer | Camels | Yak
+3+ Fodder / Silage | Silage bale / Silage wrap | Molasses | Lupins | Clover | Ryegrass | Saltbush
+6 Stump-jump plough :: An Australian invention from 1876. Its blades rode up and over hidden tree stumps instead of breaking, which let farmers plough rough new land.
+x Zoo | Lion | Elephant | Skyscraper | Penguin :: That belongs somewhere else. Name something on a farm.

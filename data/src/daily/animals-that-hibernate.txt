@@ -1,0 +1,96 @@
+id: animals-that-hibernate
+text: Name an animal that hibernates.
+category: nature
+flavor: Curled up somewhere cold and dark, heart slowed to almost nothing. Some sleepers wait out more than winter.
+rules: Any animal that hibernates or sinks into a long winter sleep or torpor, including reptiles and amphibians that brumate and insects that overwinter dormant.
+---
+1 Bear | Bears | Brown bear | Black bear | Grizzly bear | Grizzly | American black bear
+1 Hedgehog | Hedgehogs | Hedgie
+1 Bat | Bats | Little brown bat | Horseshoe bat | Microbat
+1 Squirrel | Ground squirrel | Squirrels | Arctic ground squirrel
+1 Dormouse | Dormice | Hazel dormouse | Edible dormouse
+1 Groundhog | Woodchuck | Groundhogs | Punxsutawney Phil
+1 Chipmunk | Chipmunks
+1 Tortoise | Tortoises
+1 Frog | Frogs | Wood frog | Toad | Toads | Common toad
+1 Snake | Snakes | Garter snake | Rattlesnake
+2 Echidna | Echidnas | Short-beaked echidna
+2 Pygmy possum | Mountain pygmy possum | Eastern pygmy possum | Pygmy possums
+2 Marmot | Marmots | Alpine marmot | Yellow-bellied marmot
+2 Bumblebee | Bumble bee | Bumblebee queen | Queen bumblebee
+2 Ladybird | Ladybug | Ladybirds | Ladybugs
+2 Butterfly | Butterflies | Mourning cloak | Peacock butterfly | Brimstone | Small tortoiseshell
+2 Turtle | Turtles | Painted turtle | Box turtle
+2 Lizard | Lizards
+2 Polar bear | Pregnant polar bear
+2 Badger | Badgers
+2 Skunk | Skunks
+2 Raccoon | Racoon | Raccoons
+2 Prairie dog | White-tailed prairie dog
+2 Hamster | Hamsters | Golden hamster | European hamster | Syrian hamster
+2 Jumping mouse | Meadow jumping mouse
+2 Snail | Snails | Garden snail
+2 Slug | Slugs
+2 Newt | Newts | Salamander | Salamanders
+2 Fat-tailed dwarf lemur | Dwarf lemur | Lemur
+2 Poorwill | Common poorwill
+2~ Hummingbird | Hummingbirds :: They drop into torpor on cold nights rather than all winter. The deep allows it.
+2 Bearded dragon | Beardie
+2 Blue-tongue lizard | Bluetongue | Blue tongue | Blue-tongued skink
+2 Alligator | Alligators | American alligator
+2 Carp | Crucian carp | Goldfish
+2 Wasp | Wasps | Queen wasp | Paper wasp
+2 Mosquito | Mosquitoes | House mosquito
+2 Earthworm | Worms
+3 Feathertail glider
+3 Dunnart | Fat-tailed dunnart
+3 Antechinus
+3 Gould's wattled bat | Wattled bat
+3 Long-eared bat | Brown long-eared bat
+3 Pipistrelle
+3 Noctule
+3 Daubenton's bat
+3 Big brown bat
+3 Bent-wing bat | Eastern bent-wing bat
+3 Garden dormouse
+3 Thirteen-lined ground squirrel
+3 Golden-mantled ground squirrel
+3 Richardson's ground squirrel | Gopher
+3 Columbian ground squirrel
+3 Bobak marmot | Himalayan marmot
+3 Hoary marmot
+3 Olympic marmot
+3 Alpine chipmunk | Eastern chipmunk | Siberian chipmunk
+3 Birch mouse
+3 Pocket mouse
+3 Mouse lemur | Grey mouse lemur
+3 Tenrec | Common tenrec
+3 Lesser hedgehog tenrec
+3 Long-eared hedgehog | Desert hedgehog
+3 Asiatic black bear | Moon bear
+3 Adder | European adder
+3 Copperhead
+3 Smooth snake
+4 Sand lizard
+4 Common lizard | Viviparous lizard
+4 Tuatara
+4 Snapping turtle
+4 Wood turtle
+4 Blanding's turtle
+4 Spadefoot toad
+4 Spring peeper
+4 Grey tree frog | Gray treefrog
+4 Chorus frog
+4 Great crested newt
+4 Fire salamander
+4 Comma butterfly
+4 Red admiral
+4 Woolly bear caterpillar | Woolly bear | Arctic woolly bear
+4 Honeybee | Honey bee
+4 Lacewing
+4 Harlequin ladybird
+6 Monito del monte :: A tiny Chilean marsupial that fattens its tail in autumn and hibernates through the cold months in a mossy nest.
+2~ Bogong moth | Bogong :: These moths rest through summer in alpine caves rather than winter. The deep lets them sleep here.
+x Animal | Hibernation | Sleep :: Which animal hibernates? The deep wants a name.
+x Koala | Sloth | Cat | Lion | Dog :: Sleeps a lot, but does not hibernate. Which animal hibernates?
+x Penguin | Emperor penguin | Swallow | Whale | Caribou :: Stays busy or migrates through winter instead. Which animal hibernates?

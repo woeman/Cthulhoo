@@ -1,0 +1,146 @@
+id: american-dishes
+text: Name an American dish.
+category: food
+flavor: Diners open all night, smoke from the pit, portions the size of a hubcap. Even the deep could not finish one.
+rules: Any dish strongly linked to the cooking of the United States, by its usual name.
+---
+1 Hamburger | Burger | Cheeseburger | Hamburgers | Burgers
+1 Hot dog | Hot dogs | Hotdog | Chili dog | Coney dog
+1 Apple pie | American apple pie
+1 Mac and cheese | Macaroni and cheese | Mac n cheese | Mac & cheese | Macaroni cheese
+1 Fried chicken | Southern fried chicken | Buttermilk fried chicken | Kentucky fried chicken
+1 Pancakes | Buttermilk pancakes | Flapjacks | Hotcakes | Pancake stack | Pancakes with maple syrup
+1 Buffalo wings | Hot wings | Chicken wings | Wings | Buffalo chicken wings
+1 Barbecue ribs | BBQ ribs | Ribs | Spare ribs | Baby back ribs
+1 Brownies | Brownie | Chocolate brownies
+1 Peanut butter and jelly | PB&J | PBJ | Peanut butter and jelly sandwich | Peanut butter and jam sandwich
+2 Clam chowder | New England clam chowder | Chowder | Manhattan clam chowder
+2 Gumbo
+2 Jambalaya
+2 Philly cheesesteak | Cheesesteak | Philly cheese steak
+2 New York cheesecake | Cheesecake
+2 Pecan pie
+2 Pumpkin pie
+2 Key lime pie
+2 Corn dog | Corn dogs
+2 Pulled pork | Pulled pork sandwich
+2 Brisket | Texas brisket | Smoked brisket
+2 Chili con carne | Chili | Chilli con carne | Texas chili
+2 Meatloaf | Meat loaf
+3 Pot roast
+3 Biscuits and gravy
+3 Grits | Shrimp and grits
+2 Cornbread | Corn bread
+3 Chicken and waffles
+2 Lobster roll
+2 Reuben sandwich | Reuben
+2 BLT | Bacon lettuce and tomato
+2 Club sandwich
+2 Sloppy Joe | Sloppy joes
+2 Grilled cheese | Grilled cheese sandwich
+2 Deep-dish pizza | Chicago deep dish | Deep dish pizza | New York pizza | New York-style pizza
+2 Bagel and lox | Bagels | Bagel | Lox
+2 Pastrami on rye | Pastrami sandwich | Pastrami
+3 Cobb salad
+3 Waldorf salad
+2 Baked beans | Boston baked beans
+2 Corn on the cob
+3 Clam bake | Clambake
+3 Crab cakes | Crab cake
+3 Po' boy | Po boy | Poboy
+3 Muffuletta
+3 Beignets | Beignet
+3 Fried green tomatoes
+3 Hush puppies | Hushpuppies
+3 Collard greens
+2 Turkey | Roast turkey | Thanksgiving turkey
+3 Cranberry sauce
+3 Sweet potato casserole | Candied yams
+3 Green bean casserole
+2 Chocolate chip cookies | Chocolate chip cookie | Cookies
+2 Donuts | Doughnuts | Donut | Doughnut
+2 S'mores | Smores
+2 Banana split | Sundae | Ice cream sundae
+2 Milkshake | Shake | Malt
+2 Tater tots | Tots
+2 French fries | Fries | Curly fries | Chili cheese fries
+2 Onion rings
+2 Nachos
+2 Burrito | Burritos | Mission burrito
+2 Hash browns | Hash brown
+2 Eggs Benedict
+2 Waffles | Belgian waffles
+3 Cioppino
+3 Étouffée | Etouffee | Crawfish étouffée
+3 Crawfish boil | Shrimp boil | Low country boil | Frogmore stew
+3 Red beans and rice
+3 Dirty rice
+3 Boudin
+3 Bananas Foster
+3 King cake
+3 Brunswick stew
+3 Burgoo
+3 Country ham
+3 Chicken fried steak | Country fried steak
+3 Nashville hot chicken | Hot chicken
+3 Chicken and dumplings
+3 Chicken pot pie | Pot pie
+3 Chicken à la King | Chicken a la King
+3 Tuna casserole | Tuna noodle casserole
+3 Tater tot hotdish | Hotdish
+3 Jell-O salad | Jello salad
+3 Ambrosia
+3 Deviled eggs
+3 Pigs in a blanket
+3 Corned beef hash
+3 Red flannel hash
+3 Scrapple
+3 Pork roll | Taylor ham
+3 Cincinnati chili
+3 Hot brown | Kentucky hot brown
+3 Loco moco
+3 Poke | Poke bowl
+3 Spam musubi
+3 Kalua pig | Kalua pork
+3 Frito pie
+3 Chimichanga
+3 Fajitas
+3 Navajo taco | Indian taco | Frybread
+3 Green chile stew
+3 Tamale pie
+3 Chopped cheese
+3 Italian beef
+3 Juicy Lucy | Jucy Lucy
+3 Fluffernutter
+4 Monte Cristo
+4 French dip
+4 Cuban sandwich | Cubano
+4 Fried catfish
+4 Dungeness crab
+4 Maryland crab | Steamed crabs
+4 Steamed clams | Steamers
+4 Clams casino
+4 Oysters Rockefeller
+4 Lobster Newburg
+3 Shrimp cocktail
+4 Succotash
+4 Johnnycake | Johnny cake
+4 Boston cream pie
+4 Whoopie pie
+4 Shoofly pie
+4 Chess pie
+4 Sweet potato pie
+3 Mississippi mud pie
+2 Red velvet cake
+4 German chocolate cake
+3 Pineapple upside-down cake
+4 Angel food cake
+3 Funnel cake
+3 Cobbler | Peach cobbler
+4 Blondies
+4 Rice Krispie treats | Rice Krispies treats
+4 Snickerdoodles
+6 Hoppin' John | Hoppin John :: Black-eyed peas cooked with rice and pork, eaten in the US South on New Year's Day for luck and money in the year ahead.
+x Food | American food | Fast food | McDonald's :: Which American dish? The deep wants a name.
+3 Spaghetti and meatballs | Spaghetti with meatballs | Spaghetti and meatball
+x Sushi | Fish and chips | Meat pie | Paella | Lasagne :: From another country's kitchen. Which American dish?
