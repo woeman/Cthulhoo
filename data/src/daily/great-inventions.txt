@@ -1,0 +1,186 @@
+id: great-inventions
+text: Name a famous invention.
+category: science
+flavor: A spark, a sketch, a clatter in a shed, and the world tilts. Down here, nobody has invented the light switch.
+rules: Any real invented device, machine, material or technique, ancient or modern, by its usual name.
+---
+1 Wheel | The wheel
+1 Light bulb | Lightbulb | Electric light | Incandescent light bulb
+1 Telephone | Phone
+1 Printing press | Printing | Movable type
+1 Computer | Computers
+1 Internet | World Wide Web | The web | WWW
+1 Aeroplane | Airplane | Plane | Aircraft
+1 Car | Automobile | Motor car
+1 Television | TV | Telly
+1 Steam engine
+2 Radio
+2 Telegraph | Morse code
+2 Camera | Photography
+2 Penicillin
+2 Vaccine | Vaccination | Smallpox vaccine
+2 Battery | Electric battery | Voltaic pile
+2 Paper
+2 Compass
+2 Gunpowder
+2 Clock | Mechanical clock
+2 Telescope
+2 Microscope
+2 Smartphone | Mobile phone | Cell phone | Mobile | iPhone
+2 Refrigerator | Fridge
+2 Microwave | Microwave oven
+2 Washing machine
+2 Bicycle | Bike
+2 Train | Locomotive | Steam locomotive | Railway
+2 Rocket | Rockets
+2 Satellite
+2 Nuclear power | Nuclear reactor | Atomic bomb
+2 Transistor
+2 Laser
+2 X-ray | X-ray machine | X-rays
+2 Plastic | Bakelite
+2 Glasses | Spectacles | Eyeglasses
+2 Black box flight recorder | Black box | Flight recorder
+2 Wi-Fi | WiFi
+2 Bionic ear | Cochlear implant
+2 Ultrasound | Ultrasound scanner
+2 Pacemaker
+2 Electric drill | Power drill
+2 Hills Hoist | Rotary clothesline
+2 Stump-jump plough | Stump jump plough
+2 Sewing machine
+2 Typewriter
+2 Calculator
+2 Phonograph | Gramophone | Record player
+2 Writing | Alphabet
+3 Plough | Plow
+3 Irrigation
+3+ Lever | Pulley | Wheel and axle
+3 Sundial
+3 Water wheel | Waterwheel
+3 Windmill
+3 Abacus
+3 Archimedes screw
+3 Aqueduct
+3 Concrete
+3 Glass
+3 Bessemer process
+3 Stirrup | Stirrups
+3 Crossbow
+3 Cannon
+3 Musket | Gun | Firearm | Rifle
+3 Spinning wheel
+3 Spinning jenny
+3 Power loom | Loom | Jacquard loom
+3 Cotton gin
+3 Combine harvester | Reaper | Mechanical reaper
+3 Tractor
+3 Barometer
+3 Thermometer
+3 Pendulum clock
+3 Chronometer | Marine chronometer
+3 Sextant
+3 Lightning rod
+3 Hot air balloon | Balloon
+3 Parachute
+3 Helicopter
+3 Jet engine
+3 Submarine
+3 Diving bell
+3 Aqualung | Scuba
+3 Hovercraft
+3 Steamship | Steamboat
+3 Internal combustion engine | Petrol engine
+3 Diesel engine
+3 Electric motor
+3 Dynamo | Generator
+3 Alternating current | AC
+3 Electric car
+3 Traffic lights | Traffic light
+3 Seatbelt | Seat belt
+3 Airbag
+3 Pneumatic tyre | Tyre | Tire
+3 Elevator | Lift
+3 Air conditioning | Air conditioner
+3 Vacuum cleaner
+3 Dishwasher
+3 Flushing toilet | Toilet | Flush toilet
+3 Tin can | Canning
+3 Pasteurisation | Pasteurization
+3 Anaesthetic | Anesthesia | Ether
+3 Stethoscope
+3 Insulin
+3 Antibiotics
+3 Aspirin
+3 Contact lens | Contact lenses
+3 Hearing aid
+3 Spray-on skin
+3 Polio vaccine
+3 Barcode | Bar code
+3 QR code
+3 Credit card | ATM | Cash machine
+3 Microchip | Integrated circuit | Chip
+3 Personal computer | PC | Laptop
+3 Mouse | Computer mouse
+3 Video game | Video games
+3 Email | E-mail
+3 GPS
+3 Radar
+3 Sonar
+3 Solar panel | Solar cell
+3 Wind turbine
+3 LED
+3 Fibre optics | Fiber optics | Optical fibre
+3 Touchscreen
+3 3D printer | 3D printing
+3 Drone
+3 Robot
+3 Artificial intelligence | AI
+3 Search engine | Google
+3 Velcro
+3 Zip | Zipper
+3 Pencil | Pen | Ballpoint pen | Biro
+3 Rubber | Eraser | Vulcanised rubber
+3 Dynamite
+3 Nylon
+3 Post-it note | Post-it | Sticky note
+3 Lego
+3 Rubik's Cube | Rubiks Cube
+3 Polaroid | Instant camera
+3 Film | Movie camera | Cinema | Cinematograph
+3 Cassette tape | Cassette
+3 CD | Compact disc
+3 Piano
+3 Ute | Coupe utility
+3 Esky
+3 Victa lawnmower | Lawn mower | Lawnmower
+3 Box kite
+3 Boomerang
+3 Woomera
+3 Wine cask | Goon bag | Cask wine
+3 Polymer banknote | Plastic money
+3 Refrigeration | Ice-making machine
+4 Antikythera mechanism
+4 Astrolabe
+4 Armillary sphere
+4 Seismoscope | Zhang Heng seismoscope
+4 Aeolipile | Hero's engine
+4 Water clock | Clepsydra
+4 Difference engine | Analytical engine
+4 Daguerreotype
+4 Telautograph
+4 Theremin
+4 Enigma machine | Enigma
+4 Colossus
+4 ENIAC
+4 Hollerith machine | Tabulating machine
+4 Davy lamp | Safety lamp
+4 Leyden jar
+4 Mechanical calculator | Pascaline
+4 Slide rule
+6 Coolgardie safe :: A cupboard cooled by water dripping through wet hessian, devised in the 1890s by Arthur McCormick on the hot WA goldfields before fridges reached the bush.
+6 Heron's vending machine | Holy water dispenser :: A coin-operated machine described by Hero of Alexandria in the first century AD: a dropped coin tipped a lever that let out holy water.
+x Invention | Inventor | Machine | Gadget | Device | Patent | Idea :: Which invention? The deep wants a name.
+x Fire | Electricity | Gravity | Lightning | Magnetism :: Found in nature and discovered, not invented.
+x Thomas Edison | Edison | Alexander Graham Bell | Nikola Tesla | Tesla :: An inventor, not an invention. What did they make?
+x Time machine | Teleporter | Lightsaber | Flux capacitor :: Not invented yet, outside of stories.

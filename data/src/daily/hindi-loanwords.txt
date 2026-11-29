@@ -1,0 +1,134 @@
+id: hindi-loanwords
+text: Name an English word borrowed from Hindi, Urdu or another language of India.
+category: language
+flavor: Words sailed home in the holds of ships from the subcontinent. A few sank and drifted down here.
+rules: Any English word that came from Hindi, Urdu, Sanskrit, Tamil, Bengali, Telugu or another Indian language, even via Persian or Portuguese.
+---
+1 Shampoo
+1 Pyjamas | Pajamas | Pyjama | Pajama | PJs
+1 Jungle
+1 Bungalow
+1 Yoga
+1 Guru
+1 Karma
+1 Avatar
+1 Curry
+1 Chutney
+2 Bandana | Bandanna
+2 Loot
+2 Thug
+2 Cot
+2 Khaki | Kharki
+2 Dinghy
+2 Bangle
+2 Cushy
+2 Pukka | Pucka
+2 Verandah | Veranda
+2 Juggernaut
+2 Mantra
+2 Nirvana
+2 Pundit
+2 Yogi
+2 Mango
+2 Cheetah
+2 Mongoose
+2 Catamaran
+2 Chai | Chai tea
+2 Naan | Nan bread | Naan bread
+2 Chapati | Chapatti | Chappati
+2 Samosa
+2 Dhal | Dal | Daal | Dahl
+2 Ghee
+2 Tandoori
+2 Masala
+2 Biryani | Biriyani
+2 Korma
+2 Pakora
+2 Raita
+2 Lassi
+2 Roti
+2 Poppadom | Poppadum | Papadum | Pappadum | Papad
+2 Tikka
+2 Paneer
+2 Chakra
+2 Swami
+2 Ashram
+2 Maharaja | Maharajah
+2 Raj
+2 Sari | Saree
+2 Blighty
+2 Chit
+2 Dungarees
+3 Dekko
+3 Kedgeree
+3 Mulligatawny
+3 Toddy
+3 Mynah | Myna | Mynah bird
+3 Jute
+3 Chintz | Chintzy
+3 Cummerbund
+3 Rajah | Raja
+3 Sahib
+3 Mogul | Mughal
+3 Nabob
+3 Cheroot
+3 Teak
+3 Coir
+3 Copra
+3 Betel
+3 Polo
+3 Tom-tom | Tom tom | Tomtom
+3 Shawl
+3 Sitar
+3 Tabla
+3 Raga
+3 Dharma
+3 Mahatma
+3 Bindi
+3 Mehndi | Mehendi
+3 Langur
+3 Gaur
+3 Lakh
+3 Crore
+3 Basmati
+3 Jalebi
+3 Kulfi
+3 Gulab jamun
+3 Dosa
+3 Idli
+3 Vada | Wada
+3 Candy
+3 Sugar
+3 Orange
+3 Pepper
+3 Ginger
+3~ Vindaloo :: The name came from a Portuguese dish brought to Goa, but it reached English through India. The deep lets it burn.
+3~ Calico :: Named after the Indian port of Calicut rather than borrowed from a language. The deep weaves it in.
+3~ Jodhpurs :: Named after the city of Jodhpur rather than borrowed from a word. The deep saddles up anyway.
+3~ Cashmere :: Named after Kashmir, a region rather than a word. The deep wraps up in it all the same.
+3~ Doolally :: Army slang from Deolali, a camp town in India, rather than a borrowed word. The deep is a bit doolally too.
+4 Gymkhana
+4 Pashmina
+4 Puttee | Puttees
+4 Seersucker
+4 Lacquer | Lac
+4 Charpoy
+4 Godown
+4 Punkah
+4 Howdah
+4 Chowkidar
+4 Mahout
+4 Wallah | Wala
+4 Bhaji | Onion bhaji
+4 Brinjal
+5 Chukka | Chukker
+5 Dhoti
+5 Chela
+5 Shikar
+5 Tussore | Tussah
+5 Cowrie | Cowry
+6 Bandicoot :: From Telugu pandi-kokku, 'pig-rat', a big Indian rodent. Settlers in Australia later gave the name to our little marsupials.
+x Hindi | Urdu | Sanskrit | Tamil | Bengali | India :: A language or place, not a borrowed word. Which word?
+x Ketchup | Kowtow | Tea :: From Chinese, not a language of India.
+x Tsunami | Karaoke | Emoji :: From Japanese, not a language of India.
+x Safari :: From Swahili, not a language of India.

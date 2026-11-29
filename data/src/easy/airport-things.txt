@@ -1,0 +1,56 @@
+id: airport-things
+text: Name something you would find at an airport.
+category: misc
+flavor: Planes rumble out over the bay at dusk. From the seabed they look like slow, bright fish.
+rules: Any person, place, machine or thing you would find at an airport, by its everyday name.
+---
+1 Plane | Planes | Aeroplane | Aeroplanes | Airplane | Airplanes | Jet | Jets | Aircraft | Jumbo jet | Plain | Aeroplain
+1 Pilot | Pilots | Captain | Co-pilot | Copilot | First officer
+1 Suitcase | Suitcases | Luggage | Baggage | Bags | Bag | Case | Suit case | Lugage | Carry-on | Carry on | Hand luggage | Cabin bag
+1 Runway | Runways | Run way | Airstrip | Tarmac
+1 Flight attendant | Flight attendants | Air hostess | Hostess | Steward | Stewardess | Cabin crew | Crew | Air steward
+1 Passport | Passports | Pasport | Passport control
+1 Ticket | Tickets | Boarding pass | Boarding passes | Plane ticket | E-ticket
+1 Security | Security check | Security guard | Security guards | Metal detector | Scanner | X-ray machine | Body scanner | Bag scanner | Airport security
+1 Check-in | Check in | Check-in desk | Check-in counter | Bag drop | Kiosk | Self check-in
+1 Control tower | Air traffic control | Tower | Air traffic controller | Air traffic controllers | ATC
+2 Gate | Gates | Departure gate | Boarding gate | Aerobridge | Air bridge | Jet bridge | Jetway | Stairs | Boarding stairs
+2 Baggage claim | Baggage carousel | Carousel | Luggage carousel | Conveyor belt | Baggage belt | Lost luggage | Baggage reclaim
+2 Departures board | Departure board | Arrivals board | Flight board | Screens | Flight information | Timetable | Departures | Arrivals
+2 Terminal | Terminals | International terminal | Domestic terminal | Lounge | Lounges | Qantas Club | Departure lounge | Waiting area
+2 Duty free | Duty-free | Duty free shop | Shops | Shopping | Newsagent | Bookshop | Souvenir shop | Souvenirs
+2 Cafe | Cafes | Coffee | Coffee shop | Food court | Restaurant | Restaurants | McDonald's | Hungry Jack's | Bar | Vending machine | Snacks
+2 Toilets | Toilet | Bathroom | Restroom | Loos | Baby change room | Showers
+2 Trolley | Trolleys | Luggage trolley | Baggage trolley | Cart | Carts
+2 Escalator | Escalators | Travelator | Moving walkway | Travelators | Lift | Lifts | Elevator
+2 Customs | Customs officer | Border force | Immigration | Border control | SmartGate | Passport scanner | Visa
+2 Sniffer dog | Sniffer dogs | Beagle | Detector dog | Drug dog | Police dog | Police | Federal police | Police officer
+2 Helicopter | Helicopters | Cargo plane | Private jet | Small plane | Light aircraft | Seaplane | Glider | A380 | Airbus | Boeing | 747 | Dreamliner
+2 Airline | Airlines | Qantas | Virgin | Virgin Australia | Jetstar | Rex | Emirates | Singapore Airlines | Air New Zealand | Cathay Pacific
+2 Fuel truck | Fuel tanker | Baggage train | Tug | Tow tractor | Pushback tug | Catering truck | Fire truck | Airport fire engine | Bus | Shuttle bus | Shuttle
+2 Ground crew | Baggage handler | Baggage handlers | Marshaller | Marshal | Ramp worker | Engineer | Engineers | Mechanic | Cleaners | Cleaner
+2 Hangar | Hangars | Hanger | Workshop | Maintenance hangar
+2 Windsock | Wind sock | Runway lights | Landing lights | Radar | Beacon | Taxiway | Apron | Helipad
+2 Taxi | Taxis | Taxi rank | Uber | Car park | Parking | Long-term parking | Drop-off zone | Kiss and drop | Pick-up zone | Airport train | Skybus | Bus stop | Hire car | Rental car | Car hire
+2 Families | People | Travellers | Travelers | Tourists | Business people | Backpackers | Crowds | Queue | Queues | Line | Lines
+2 Hugs | Hugging | Crying | Goodbyes | Hellos | Welcome sign | Name sign | Balloons | Flowers | Reunion
+2 Neck pillow | Travel pillow | Headphones | Earphones | Eye mask | Book | Magazine | Phone | Phone charger | Charging station | Laptop | Tablet | iPad
+2 Passport photo | Visa papers | Arrival card | Incoming passenger card | Customs form | Tag | Luggage tag | Bag tag | Name tag | Sticker
+2 Scales | Luggage scales | Weighing scales | Overweight bag | Excess baggage | Liquids bag | Clear bag | Tray | Trays | Plastic tray | Boarding call | Announcement | Announcements | Loudspeaker
+2 Delay | Delays | Delayed flight | Cancelled flight | Cancellation | Late flight | Waiting
+2 Window | Windows | Big windows | Viewing deck | Observation deck | Plane spotting | Plane spotters
+2 Money exchange | Currency exchange | ATM | Travelex | Money changer
+2 Chairs | Seats | Seat | Benches | Rows of seats
+2 Wheelchair | Wheelchairs | Pram | Prams | Stroller | Strollers | Buggy
+2 Airport hotel | Hotel | Hotels | Motel
+2 Trolley collector | Information desk | Help desk | Lost and found | Lost property | Customer service
+2 Birds | Birds on the runway | Seagulls | Pigeons | Sparrows | Ibis
+3+ Air marshal | Duty manager | Bird scarer / Bird control / Falconer
+3+ Jet blast | Jet blast deflector / Blast fence | Instrument landing system / ILS | VOR | Approach lights | PAPI lights / PAPI | Arresting gear
+3+ Black box / Flight recorder | Cockpit | Galley | Overhead locker / Overhead bin / Overhead lockers | Life jacket | Oxygen mask | Tray table | Sick bag / Airsick bag
+3+ Toblerone | Frequent flyer card | Priority lane / Fast track
+3+ Quarantine / Biosecurity | Biosecurity bin / Amnesty bin
+3+ De-icing truck / De-icer | Snow plough | Runway sweeper
+3+ Kingsford Smith / Sydney Airport | Tullamarine / Melbourne Airport | Heathrow | JFK | LAX | Dubai Airport | Haneda | Narita | Brisbane Airport | Perth Airport
+6 Rain Vortex | HSBC Rain Vortex | Jewel waterfall :: The world's tallest indoor waterfall, about 40 metres high, pours from a glass roof at Jewel Changi Airport in Singapore.
+x Train station | Bus station | Harbour :: That is a different place to travel from. Name something at an airport.

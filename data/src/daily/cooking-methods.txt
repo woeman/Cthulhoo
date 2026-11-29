@@ -1,0 +1,105 @@
+id: cooking-methods
+text: Name a way of cooking food.
+category: food
+flavor: Boiled, baked, fried or grilled, every cook has a favourite. The deep cooks slowly, under pressure.
+rules: Any method or technique for cooking or preparing food with heat, or a common way of preparing food without it, such as curing or pickling.
+---
+1 Boiling | Boil | Boiled
+1 Frying | Fry | Fried | Pan frying | Pan-frying | Pan fry | Shallow frying
+1 Baking | Bake | Baked
+1 Roasting | Roast | Roasted | Oven roasting
+1 Grilling | Grill | Grilled
+1 Barbecuing | Barbecue | BBQ | Barbecued | Barbie
+1 Steaming | Steam | Steamed
+1 Microwaving | Microwave | Nuking | Zapping
+1 Deep frying | Deep fry | Deep-fried | Deep-frying | Deep fried
+1 Stir-frying | Stir fry | Stir-fry | Stir frying | Wok frying
+2 Simmering | Simmer | Simmered
+2 Poaching | Poach | Poached
+2 Stewing | Stew | Stewed
+2 Braising | Braise | Braised
+2 Toasting | Toast | Toasted
+2 Sautéing | Sauteing | Sauté | Saute | Sautéed | Sauteed
+2 Broiling | Broil | Broiled
+2 Smoking | Smoke | Smoked | Hot smoking | Cold smoking
+2 Slow cooking | Slow cooker | Slow-cooking | Crockpot | Crock pot
+2 Pressure cooking | Pressure cooker | Instant Pot
+2 Air frying | Air fryer | Air-frying | Air fry
+2 Sous vide | Sous-vide | Water bath
+2 Blanching | Blanch | Blanched
+2 Searing | Sear | Seared | Pan searing
+2 Char-grilling | Chargrilling | Chargrill | Char-grill | Charring
+2 Rotisserie | Spit roasting | Spit-roast | Spit roast | On a spit
+2 Casseroling | Casserole
+2 Flambé | Flambe | Flambéing | Flaming
+2 Caramelising | Caramelizing | Caramelise | Caramelize
+2 Coddling | Coddled
+2 Scrambling | Scrambled
+2 Sweating | Sweat
+2 Reducing | Reduction | Reduce
+2 Basting | Baste
+2 Pickling | Pickle | Pickled
+2 Curing | Cured | Salting | Salt curing
+2 Fermenting | Fermentation | Fermented
+2 Drying | Dried | Dehydrating | Sun drying
+2 Marinating | Marinade | Marinate
+2~ Raw | Eating raw | Ceviche :: No heat at all, but it is a way to serve food. The deep allows it.
+2 Campfire cooking | Open fire | Cooking over a fire | Campfire
+2 Camp oven | Dutch oven cooking
+2 Hāngī | Hangi | Earth oven | Pit roasting | Umu | Lovo | Imu
+2 Tandoor | Tandoori
+2 Wood-fired | Wood fired oven | Wood-fire oven | Pizza oven
+2 Griddling | Griddle | Hotplate | Flat-top
+2 Panini press | Toastie | Jaffle | Sandwich press
+2 Clay pot cooking | Claypot
+2 Foil cooking | En papillote | Parcel | Foil parcel
+3 Confit
+3 Brining | Brine | Brined
+3 Glazing | Glaze
+3 Gratin | Au gratin | Gratinating
+3 Parboiling | Parboil | Par-boil
+3 Double boiling | Double boiler | Bain-marie | Bain marie
+3 Tempering | Tadka | Tarka
+3 Dry frying | Dry fry | Dry roasting | Toasting spices
+3 Blackening | Blackened
+3 Torching | Blowtorch | Brûlée | Brulee
+3 Salt baking | Salt crust | Salt-crust baking
+3 Plank grilling | Cedar plank
+3 Shallow poaching
+3 Butter poaching | Beurre monté
+3 Oil poaching
+3 Pan roasting
+3 Reverse searing | Reverse sear
+3 Low and slow
+3 Red cooking | Red braising | Hong shao
+3 Velveting
+3 Twice cooking | Twice-cooked
+3 Jugging | Jugged
+3 Potting | Potted
+3 Rendering | Render
+3 Freeze drying | Freeze-drying
+3 Canning | Bottling | Preserving
+3 Candying | Candied
+3 Puffing | Popping
+3 Nixtamalisation | Nixtamalization
+4 Ageing | Dry ageing | Dry-aging | Aging
+4 Smoking with tea | Tea smoking
+4 Hot stone cooking | Stone grilling
+4 Teppanyaki
+4 Robatayaki | Robata
+4 Tempura
+4 Shabu-shabu | Hot pot | Hotpot
+4 Fondue
+4 Braai
+4 Asado
+4 Churrasco
+4 Barbacoa
+4 Coal roasting | Ash baking | In the coals
+4 Solar cooking | Solar oven
+4 Induction
+4 Convection | Fan forced | Fan-forced
+4 Dum | Dum pukht
+6 Curanto :: A Chilean feast from the island of Chiloé: shellfish, meat and potatoes layered over hot stones in a pit and covered with giant nalca leaves.
+4 Haybox cooking | Haybox | Thermal cooking
+x Cooking | Cook | Food | Kitchen | Oven | Stove | Pan :: Which way of cooking? The deep wants a method.
+x Chopping | Slicing | Dicing | Peeling | Mixing | Whisking :: Preparation, not cooking. Which way of cooking?

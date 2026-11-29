@@ -1,0 +1,151 @@
+id: asian-animals
+text: Name an animal that lives in Asia.
+category: nature
+flavor: From Himalayan snows to mangrove coasts, the biggest continent hides a lot. So does the sea below it.
+rules: Any animal native to Asia and living there in the wild, by its everyday name.
+---
+1 Panda | Giant panda | Pandas | Panda bear
+1 Tiger | Tigers | Bengal tiger | Siberian tiger | Sumatran tiger | Amur tiger
+1 Elephant | Asian elephant | Indian elephant | Elephants
+1 Orangutan | Orang-utan | Orangutans | Orangutang
+1 Komodo dragon | Komodo | Komodo dragons
+1 Red panda | Red pandas | Lesser panda | Firefox
+1 Snow leopard | Snow leopards
+1 Monkey | Monkeys | Macaque | Rhesus monkey | Japanese macaque | Snow monkey
+1 Yak | Yaks
+1 Camel | Bactrian camel | Camels
+2 King cobra | Cobra | Indian cobra
+2 Python | Reticulated python | Burmese python
+2 Peacock | Peafowl | Indian peafowl | Peahen | Green peafowl
+2 Rhinoceros | Rhino | Indian rhino | Javan rhino | Sumatran rhino | One-horned rhino
+2 Gibbon | Gibbons | Siamang
+2 Sun bear
+2 Sloth bear
+2 Asiatic black bear | Moon bear
+2 Water buffalo | Buffalo | Carabao
+2 Mongoose
+2 Slow loris | Loris
+2 Tarsier
+2 Proboscis monkey
+2 Golden snub-nosed monkey | Snub-nosed monkey
+2 Pangolin | Pangolins
+2 Crane | Red-crowned crane | Japanese crane
+2 Pheasant | Golden pheasant
+2 Hornbill | Hornbills | Great hornbill
+2 Gharial | Gavial
+2 Saltwater crocodile | Saltie | Mugger crocodile | Mugger | Crocodile
+2 Leopard | Clouded leopard | Amur leopard
+2 Wolf | Indian wolf | Grey wolf
+2 Dhole | Asian wild dog | Red dog
+2 Binturong | Bearcat
+2 Flying fox | Fruit bat | Bat
+2 Tapir | Malayan tapir
+2 Takin
+2 Muntjac | Barking deer
+2 Sika deer | Sika
+2 Mandarin duck
+3 Asiatic lion | Asian lion | Gir lion
+3 Asian golden cat
+3 Fishing cat
+3 Marbled cat
+3 Leopard cat
+3 Pallas's cat | Manul | Pallas cat
+3 Caracal
+3 Lynx | Eurasian lynx
+3 Striped hyena
+3 Golden jackal
+3 Raccoon dog | Tanuki
+3 Corsac fox
+3 Tibetan fox
+3 Red fox
+3 Bengal fox
+3 Malayan civet | Palm civet | Civet
+3 Linsang
+3 Otter | Smooth-coated otter | Small-clawed otter
+3 Sable
+3 Wolverine
+3 Yellow-throated marten
+3 Honey badger | Ratel
+3 Hog badger
+3 Gaur | Indian bison
+3 Banteng
+3 Anoa
+3 Tamaraw
+3 Nilgai | Blue bull
+3 Blackbuck
+3 Chinkara | Indian gazelle
+3 Chital | Spotted deer
+3 Sambar | Sambar deer
+3 Barasingha | Swamp deer
+3 Musk deer
+3 Chinese water deer | Water deer
+3 Père David's deer | Milu
+3 Mouse deer | Chevrotain
+3 Saola
+3 Saiga
+3 Mongolian gazelle
+3 Tibetan antelope | Chiru
+3 Markhor
+3 Ibex | Siberian ibex
+3 Argali
+3 Bharal | Blue sheep
+3 Serow
+3 Goral
+3 Wild boar | Bearded pig
+3 Babirusa
+3 Przewalski's horse | Takhi
+3 Kiang
+3 Onager | Kulan | Asiatic wild ass
+3 Pika
+3 Marmot | Himalayan marmot
+3 Giant squirrel | Indian giant squirrel
+3 Flying squirrel
+3 Colugo | Flying lemur
+3 Treeshrew | Tree shrew
+3 Hedgehog | Long-eared hedgehog
+3 Moonrat
+3 Langur | Hanuman langur | Grey langur
+3 Douc | Red-shanked douc
+4 Lion-tailed macaque
+4 Hoolock gibbon
+4 Bornean orangutan | Sumatran orangutan
+3 Dugong
+4 Irrawaddy dolphin
+4 Ganges river dolphin
+4 Baiji
+4 Finless porpoise
+4 Chinese giant salamander | Giant salamander
+4 Japanese giant salamander
+4 Chinese alligator
+4 Monitor lizard | Water monitor
+4 Tokay gecko
+4 Flying dragon | Draco
+4 Flying snake
+4 Russell's viper
+4 Krait | Banded krait
+4 Pit viper
+4 Starred tortoise | Indian star tortoise
+4 Softshell turtle
+4 Arowana | Asian arowana
+4 Mudskipper
+3 Koi | Carp
+4 Atlas moth
+4 Giant hornet | Asian giant hornet
+4 Orchid mantis
+4 Birdwing butterfly
+4 Great Indian bustard
+4 Indian roller
+4 Sarus crane
+4 Black-necked crane
+4 Crested ibis
+4 Philippine eagle
+4 Himalayan monal | Monal
+4 Satyr tragopan | Tragopan
+4 Junglefowl | Red junglefowl
+4 Asian koel | Koel
+3 Myna | Common myna | Mynah
+4 Bulbul
+3 Kingfisher
+6 Kouprey :: A wild forest ox of Cambodia, first described only in 1937. None has been reliably seen for decades.
+x Animal | Wildlife | Jungle animal :: Which Asian animal? The deep wants a name.
+x Kangaroo | Koala | Giraffe | Zebra | Hippo | Llama | Penguin :: That one does not live wild in Asia. Which Asian animal?

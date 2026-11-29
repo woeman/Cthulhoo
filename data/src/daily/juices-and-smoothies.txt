@@ -1,0 +1,97 @@
+id: juices-and-smoothies
+text: Name a juice or smoothie flavour.
+category: food
+flavor: Squeezed, pressed or blitzed with ice on a hot morning. The deep's own juice is salty and very cold.
+rules: Any fruit or vegetable juice, or a smoothie or juice-bar blend, by its main flavour or usual name.
+---
+1 Orange juice | Orange | OJ | Fresh orange juice | Orange juce
+1 Apple juice | Apple | Cloudy apple juice
+1 Pineapple juice | Pineapple
+1 Tomato juice | Tomato
+1 Banana smoothie | Banana | Banana shake
+1 Strawberry smoothie | Strawberry | Strawberry banana smoothie | Strawberry and banana
+1 Mango smoothie | Mango | Mango lassi | Mango juice | Lassi
+1 Berry smoothie | Mixed berry | Mixed berry smoothie | Berry blast | Berries
+1 Watermelon juice | Watermelon
+1 Carrot juice | Carrot
+2 Grapefruit juice | Grapefruit
+2 Lemon juice | Lemon | Lemonade
+2 Lime juice | Lime | Limeade
+2 Grape juice | Grape | Red grape juice | White grape juice
+2 Cranberry juice | Cranberry
+2 Blackcurrant juice | Blackcurrant | Ribena
+2 Pear juice | Pear
+2 Peach juice | Peach | Peach nectar | Apricot nectar | Apricot
+2 Passionfruit | Passion fruit juice | Passionfruit juice
+3 Guava juice | Guava
+3 Lychee juice | Lychee
+2 Coconut water | Coconut | Coconut milk smoothie
+2 Pomegranate juice | Pomegranate
+2 Blueberry smoothie | Blueberry
+2 Raspberry smoothie | Raspberry
+2 Cherry juice | Cherry | Sour cherry juice | Tart cherry juice
+3 Plum juice | Prune juice | Prune
+3 Kiwi | Kiwifruit smoothie | Kiwi juice
+3 Papaya | Pawpaw | Papaya smoothie
+2 Green smoothie | Green juice | Green machine
+2 Kale | Kale smoothie | Kale juice
+2 Spinach | Spinach smoothie
+2 Celery juice | Celery
+2 Beetroot juice | Beetroot | Beet juice
+2 Cucumber juice | Cucumber
+2 Ginger | Ginger shot | Apple and ginger | Carrot and ginger
+3 Turmeric | Turmeric shot
+3 Wheatgrass | Wheatgrass shot
+2 ACE juice | Apple carrot and celery | Apple carrot celery
+2 Tropical | Tropical juice | Tropical smoothie | Tropical blend
+2 Orange and mango | Orange mango
+2 Apple and blackcurrant | Apple and mango
+2 Pineapple and coconut | Piña colada smoothie | Pina colada
+2 Acai | Açaí | Acai smoothie | Acai bowl
+2 Peanut butter smoothie | Peanut butter | Peanut butter and banana
+2 Chocolate smoothie | Chocolate banana | Choc banana
+2 Protein shake | Protein smoothie
+3 Breakfast smoothie | Oat smoothie | Weet-Bix smoothie
+3 Vanilla smoothie | Vanilla
+3 Coffee smoothie | Iced coffee smoothie | Mocha smoothie
+3 Date smoothie | Date and banana
+2 Avocado smoothie | Avocado
+3 Matcha smoothie | Matcha
+3 Sugarcane juice | Sugar cane juice | Sugarcane
+3 Aloe vera juice | Aloe vera
+3 Noni juice
+3 Sea buckthorn juice
+3 Goji juice
+3 Rhubarb juice
+3 Quince
+3 Feijoa
+3 Dragon fruit smoothie | Dragon fruit | Pitaya | Pink pitaya
+3 Jackfruit
+3 Soursop | Guanabana
+3 Tamarind juice | Tamarind
+3 Calamansi juice | Calamansi
+3 Yuzu juice | Yuzu
+3 Blood orange juice | Blood orange
+3 Mandarin juice | Mandarin | Tangerine
+3 Pomelo juice
+3 Persimmon
+3 Nectarine
+3 Melon | Rockmelon | Cantaloupe | Honeydew
+3 Gooseberry | Amla juice
+3 Mulberry
+3 Blackberry
+3 Boysenberry
+3 Aronia juice | Chokeberry
+3 Cucumber mint | Cucumber and mint
+3 Watermelon mint | Watermelon and mint
+3 Sorrel drink
+3 Kokum | Sol kadhi
+3 Birch sap
+3 Maple water
+3 Cactus water | Prickly pear juice
+3 Spirulina smoothie | Spirulina | Blue spirulina
+3 Moringa
+3 Hibiscus | Agua de jamaica | Jamaica
+6 Mauby :: A Caribbean drink brewed from the bitter bark of the mauby tree with sugar and spices. It is an acquired taste, sweet then sharply bitter.
+x Juice | Smoothie | Drink | Cordial | Soft drink | Water :: Which flavour? The deep wants a name.
+x Coke | Pepsi | Fanta | Sprite | Solo :: A soft drink, not a juice. Which juice or smoothie?

@@ -1,0 +1,173 @@
+id: film-directors
+text: Name a famous film director.
+category: culture
+flavor: Lights, camera, action, and cut. Somewhere below, a director is still waiting for the perfect take.
+rules: Any director of feature films, past or present, from any country, by name.
+---
+1 Steven Spielberg | Spielberg
+1 Alfred Hitchcock | Hitchcock
+1 Quentin Tarantino | Tarantino
+1 Christopher Nolan | Nolan
+1 James Cameron
+1 Martin Scorsese | Scorsese
+1 Peter Jackson
+1 Baz Luhrmann | Baz
+1 George Lucas
+1 Tim Burton
+2 Stanley Kubrick | Kubrick
+2 Francis Ford Coppola | Coppola
+2 Ridley Scott
+2 Sofia Coppola
+2 Greta Gerwig
+2 Wes Anderson
+2 David Fincher
+2 Denis Villeneuve
+2 Guillermo del Toro | Guillermo Del Toro
+2 Jordan Peele
+2 Taika Waititi
+2 George Miller
+2 Peter Weir
+2 Jane Campion
+2 Bong Joon-ho | Bong Joon Ho
+2 Hayao Miyazaki | Miyazaki
+2 Akira Kurosawa | Kurosawa
+2 Orson Welles
+2 Charlie Chaplin
+2 Ron Howard
+2 Clint Eastwood
+2 Kathryn Bigelow
+2 Spike Lee
+3 Michael Bay
+2 J. J. Abrams | JJ Abrams | J.J. Abrams
+2 Ang Lee
+2 Danny Boyle
+3 Guy Ritchie
+3 Sam Raimi
+3 Zack Snyder
+2 The Coen brothers | Coen brothers | Joel Coen | Ethan Coen
+3 Robert Zemeckis
+2 Phillip Noyce
+2 Gillian Armstrong
+3 Fred Schepisi
+3 Bruce Beresford
+3 P. J. Hogan | PJ Hogan
+3 Rob Sitch
+3 Warwick Thornton
+3 Rachel Perkins
+3 Ivan Sen
+3 Rolf de Heer
+3 David Michôd | David Michod
+3 Justin Kurzel
+3 Jennifer Kent
+3 Danny and Michael Philippou | Philippou brothers | Danny Philippou | Michael Philippou
+3 James Wan
+3 Leigh Whannell
+4 Kriv Stenders
+3 Ted Kotcheff
+3 Scott Hicks
+3 John Hillcoat
+4 Cate Shortland
+4 Shannon Murphy
+3 Garth Davis
+4 Ray Lawrence
+4 Paul Cox
+3 Stephan Elliott
+4 Stephen Johnson
+4 Wayne Blair
+4 Ken G. Hall | Ken G Hall
+4 Charles Chauvel
+3 Billy Wilder
+3 John Ford
+3 Howard Hawks
+3 Frank Capra
+3 Fritz Lang
+4 F. W. Murnau | FW Murnau
+3 Sergei Eisenstein
+4 D. W. Griffith | DW Griffith
+3 Ingmar Bergman
+3 Federico Fellini | Fellini
+4 Michelangelo Antonioni
+4 Luchino Visconti
+3 Vittorio De Sica
+3 Roberto Rossellini
+3 Sergio Leone
+3 Bernardo Bertolucci
+4 Pier Paolo Pasolini
+3 Jean-Luc Godard | Godard
+3 François Truffaut | Francois Truffaut | Truffaut
+3 Agnès Varda | Agnes Varda
+3 Jean Renoir
+3 Luis Buñuel | Luis Bunuel
+3 Pedro Almodóvar | Pedro Almodovar
+3 Andrei Tarkovsky
+3 Satyajit Ray
+3 Yasujirō Ozu | Yasujiro Ozu | Ozu
+3 Wong Kar-wai
+3 Zhang Yimou
+3 Park Chan-wook
+3 Hirokazu Kore-eda
+3 Krzysztof Kieślowski | Krzysztof Kieslowski
+3 Werner Herzog
+3 Wim Wenders
+4 Rainer Werner Fassbinder
+3 Michael Haneke
+3 Lars von Trier
+3 David Lean
+4 Carol Reed
+3 Powell and Pressburger | Michael Powell | Emeric Pressburger
+3 Ken Loach
+3 Mike Leigh
+3 Terry Gilliam
+3 Steve McQueen
+3 Sam Mendes
+3 Edgar Wright
+3 Richard Curtis
+3 Paul Thomas Anderson
+3 Wes Craven
+3 John Carpenter
+3 David Cronenberg
+3 David Lynch
+3 Brian De Palma
+3 Oliver Stone
+3 Sidney Lumet
+3 Mike Nichols
+3 Robert Altman
+4 John Cassavetes
+3 Terrence Malick
+3 Tony Scott
+3 John Hughes
+3 Rob Reiner
+3 Nora Ephron
+3 Penny Marshall
+3 Chris Columbus
+3 John Lasseter
+3 Brad Bird
+3 Pete Docter
+3 Richard Linklater
+3 Spike Jonze
+3 Michel Gondry
+3 Darren Aronofsky
+3 Alfonso Cuarón | Alfonso Cuaron
+3 Alejandro González Iñárritu | Alejandro Gonzalez Inarritu | Inarritu
+3 Chloé Zhao | Chloe Zhao
+3 Ava DuVernay
+3 Barry Jenkins
+3 Ryan Coogler
+3 Damien Chazelle
+3 Ari Aster
+3 Robert Eggers
+3 Yorgos Lanthimos
+3 Céline Sciamma | Celine Sciamma
+3 Patty Jenkins
+3 Jon Favreau
+3 Russo brothers | Anthony Russo | Joe Russo
+3 James Gunn
+3 Matthew Vaughn
+3 Luc Besson
+3 Jean-Pierre Jeunet
+3 Kenneth Branagh
+3 Ben Affleck
+3 Bradley Cooper
+6 Alice Guy-Blaché | Alice Guy Blache | Alice Guy :: A Frenchwoman who directed La Fée aux Choux in 1896, among the first fiction films. She later ran her own studio in New Jersey.
+x Director | Film director | Producer | Hollywood :: Who? The deep wants a name.
+x Tom Cruise | Leonardo DiCaprio | Meryl Streep | Nicole Kidman | Hugh Jackman :: An actor, not a director.

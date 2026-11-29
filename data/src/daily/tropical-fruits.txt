@@ -1,0 +1,100 @@
+id: tropical-fruits
+text: Name a tropical fruit.
+category: food
+flavor: Sticky, sweet and heavy with the smell of the wet season. Some fruits stink. The deep stinks worse.
+rules: Any fruit grown mainly in the tropics or subtropics, by its common name.
+---
+1 Mango | Mangoes | Mangos | Bowen mango | Kensington Pride | R2E2
+1 Pineapple | Pineapples | Pinapple | Ananas
+1 Banana | Bananas | Lady finger banana | Cavendish | Plantain
+1 Papaya | Pawpaw | Paw paw | Papayas | Red papaya
+1 Coconut | Coconuts | Young coconut
+1 Passionfruit | Passion fruit | Passionfruits | Granadilla
+1 Lychee | Lychees | Litchi | Lichee | Lichi
+1 Dragon fruit | Pitaya | Pitahaya | Dragonfruit | Red dragon fruit
+1 Guava | Guavas | Pink guava | Strawberry guava
+2 Durian | Durians
+2 Rambutan | Rambutans
+2 Mangosteen | Mangosteens
+2 Jackfruit | Jack fruit | Jackfruits
+2 Starfruit | Star fruit | Carambola
+2 Longan | Longans | Dragon's eye
+2 Custard apple | Sugar apple | Sweetsop | Atemoya | Cherimoya
+2 Soursop | Guanabana | Graviola
+2 Avocado | Avocados | Avo
+2 Lime | Limes | Finger lime | Calamansi
+2 Tamarind
+2 Date | Dates | Medjool | Date palm
+2 Breadfruit
+2 Feijoa | Pineapple guava
+2 Sapodilla | Chiku | Chikoo | Naseberry | Sapote
+2 Black sapote | Chocolate pudding fruit | Chocolate fruit
+2 Mamey sapote | Mamey
+2 Ackee
+2 Jabuticaba
+2 Acerola | Barbados cherry
+2 Açaí | Acai
+2 Cacao | Cacao fruit | Cocoa pod
+2 Ice cream bean
+2 Salak | Snake fruit
+2 Pomelo | Pummelo
+2 Kakadu plum
+2 Cashew apple | Cashew fruit | Cashew
+3 Langsat | Lanzones | Duku
+3 Santol
+3 Pulasan
+3 Marang
+3 Cempedak | Chempedak
+3 Bilimbi | Belimbing wuluh
+3 Jambu | Wax apple | Rose apple | Java apple | Water apple
+3 Malay apple
+3 Mamoncillo | Spanish lime | Quenepa
+3 Lucuma
+3 Canistel | Egg fruit | Eggfruit
+3 Abiu
+3 Star apple | Caimito
+3 Miracle fruit | Miracle berry
+3 Noni
+3 Monstera deliciosa fruit | Fruit salad fruit | Monstera fruit
+3 Grumichama
+3 Pitanga | Surinam cherry
+3 Cupuaçu | Cupuacu
+3 Camu camu
+3 Bacuri
+3 Buriti
+3 Peach palm | Pejibaye
+3 Rollinia | Biribá | Biriba
+3 Ilama
+3 Pond apple
+3 Bael | Wood apple
+3 Kokum
+3 Amla | Indian gooseberry
+3 Jamun | Java plum
+3 Karonda
+3 Phalsa
+3 Mangaba
+4 Pequi
+4 Baobab fruit | Baobab
+4 Marula
+4 Horned melon | Kiwano
+4 Lulo | Naranjilla
+4 Giant granadilla
+4 Banana passionfruit
+4 Wampee | Wampi
+4 Carissa | Natal plum
+4 Safou
+4 Cocona
+4 Gac
+4 Mabolo | Velvet apple
+4 Sugar palm fruit | Toddy palm | Palmyra palm | Nipa
+4 Coco plum
+4 Sea grape
+4 Yellow mombin | Hog plum
+4 Ambarella | June plum
+4 Otaheite apple
+4 Red banana
+4 Blue Java banana | Ice cream banana
+2+~ Kiwifruit / Kiwi / Kiwi fruit | Watermelon | Rockmelon / Cantaloupe / Melon / Honeydew | Fig / Figs | Pomegranate | Persimmon | Loquat | Tamarillo :: Warm-climate fruit, if not strictly tropical. The deep lets it in.
+6 Keppel fruit | Kepel :: A Javanese fruit once kept for royalty. Legend says eating it made the princesses of the palace smell of violets.
+x Fruit | Tropical fruit | Fruits :: Which tropical fruit? The deep wants a name.
+x Apple | Pear | Cherry | Strawberry | Peach | Plum | Apricot | Grape | Blueberry :: A cool-climate fruit, not a tropical one. Which tropical fruit?

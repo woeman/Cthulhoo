@@ -1,0 +1,179 @@
+id: middle-eastern-cities
+text: Name a city in the Middle East.
+category: geography
+flavor: Minarets at dawn, spice in the souk, a desert wind off the dunes. Old cities sleep on older ones.
+rules: Any city, living or ancient, in the Middle East, from Egypt and Turkey east to Iran and south to Yemen, by its local or English name.
+---
+1 Dubai | Dubay
+1 Jerusalem | Al-Quds
+1 Baghdad
+1 Tehran | Teheran
+1 Istanbul | Constantinople | Byzantium
+1 Cairo
+1 Mecca | Makkah
+1 Riyadh
+1 Abu Dhabi
+1 Doha
+2 Damascus
+2 Beirut
+2 Amman
+2 Tel Aviv | Tel Aviv-Yafo
+2 Ankara
+2 Kuwait City | Kuwait
+2 Muscat
+2 Manama
+2 Sana'a | Sanaa | Sana
+2 Medina | Madinah
+2 Jeddah | Jiddah | Jedda
+2 Petra
+2 Bethlehem
+2 Nazareth
+2 Haifa
+2 Jericho
+2 Gaza | Gaza City
+2 Aleppo
+2 Mosul
+2 Basra | Basrah
+2 Isfahan | Esfahan
+2 Shiraz
+2 Tabriz
+2 Mashhad
+2 Izmir | Smyrna
+2 Antalya
+2 Alexandria
+2 Aqaba
+2 Eilat
+2 Sharjah
+2 Ramallah
+2 Hebron
+3 Jaffa | Yafo
+3 Acre | Akko
+3 Tiberias
+3 Beersheba | Be'er Sheva
+3 Ashdod
+3 Netanya
+3 Nablus
+3 Jenin
+3 Khan Yunis | Khan Younis
+3 Rafah
+3 Tyre | Sour
+3 Sidon | Saida
+3 Byblos | Jbeil
+3 Tripoli Lebanon | Tripoli
+3 Baalbek
+3 Homs
+3 Hama
+3 Latakia
+3 Palmyra | Tadmur
+3 Raqqa
+3 Deir ez-Zor
+3 Irbid
+3 Zarqa
+3 Madaba
+3 Jerash
+3 Wadi Musa
+3 Erbil | Arbil
+3 Kirkuk
+3 Sulaymaniyah
+3 Najaf
+3 Karbala
+3 Fallujah
+3 Samarra
+3 Babylon
+3 Nineveh
+3 Ur
+3 Qom
+3 Yazd
+3 Kerman
+3 Bandar Abbas
+3 Kish
+3 Ahvaz
+3 Hamadan
+3 Kermanshah
+3 Persepolis
+3 Bursa
+3 Konya
+3 Adana
+3 Gaziantep
+3 Trabzon
+3 Edirne
+3 Bodrum
+3 Ephesus
+3 Troy
+3 Göreme | Goreme
+3 Diyarbakır | Diyarbakir
+3 Şanlıurfa | Sanliurfa | Urfa
+3 Van
+3 Taif
+3 Dammam
+3 Khobar | Al Khobar
+3 Dhahran
+3 Tabuk
+3 Abha
+3 NEOM
+3 Al Ain
+3 Ras Al Khaimah
+3 Ajman
+3 Fujairah
+3 Umm Al Quwain
+3 Salalah
+3 Nizwa
+3 Sohar
+3 Aden
+3 Taiz
+3 Hodeidah
+3 Mukalla
+3 Shibam
+3 Muharraq
+3 Al Wakrah
+3 Lusail
+3 Port Said
+3 Suez
+3 Luxor
+3 Aswan
+3 Nicosia
+3 Limassol
+3 Larnaca
+3 Paphos
+4 Safed | Tzfat
+4 Masada
+4 Qumran
+4 Zahle
+4 Daraa
+4 Bosra
+4 Salt
+4 Ma'an
+4 Karak
+4 Dohuk
+4 Ramadi
+4 Tikrit
+4 Nasiriyah
+4 Rasht
+4 Tus
+4 Nishapur
+4 Kashan
+4 Bushehr
+4 Abadan
+4 Sardis
+4 Antakya | Antioch
+4 Mersin
+4 Kayseri
+4 Malatya
+4 Mardin
+4 Erzurum
+4 Sinop
+4 Hail
+4 Al-Ula | AlUla
+4 Najran
+4 Hofuf
+4 Khasab
+4 Sur
+4 Marib
+4 Zabid
+4 Famagusta
+4 Kyrenia
+6 Çatalhöyük | Catalhoyuk | Catal Huyuk :: Not a city today but a vast Stone Age town in Turkey, over 9,000 years old. Its people entered their mudbrick houses through holes in the roof.
+6 Mari | Tell Hariri :: A great Bronze Age city on the Euphrates in Syria. Its royal palace held some 25,000 clay tablets that tell of its kings, trade and diplomacy.
+x City | Town | Middle East | Arabia | Persia | Mesopotamia | Saudi Arabia | Iran | Iraq | Israel | Turkey :: That is a country or a region. Which city?
+x Agrabah | Atlantis :: A city from story. The deep wants one on the map.
+x Tashkent | Samarkand | Bukhara | Almaty :: A Central Asian city, beyond the Middle East.

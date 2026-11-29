@@ -1,0 +1,86 @@
+id: animal-homes
+text: Name a kind of animal home.
+category: nature
+flavor: A nest, a burrow, a hole in a hollow log. Everything needs somewhere to hide, even down here.
+rules: Any word for a place an animal lives, sleeps, breeds or shelters, wild or kept by people.
+---
+1 Nest | Nests | Bird's nest | Birds nest
+1 Burrow | Burrows
+1 Hive | Beehive | Bee hive | Hives
+1 Den | Dens
+1 Kennel | Dog kennel | Doghouse | Dog house
+1 Web | Spider web | Spiderweb | Cobweb
+1 Stable | Stables
+1 Hole | Holes
+1 Cave | Caves
+1 Shell | Shells
+2 Lair | Lairs
+2 Warren | Rabbit warren
+2 Sett | Badger sett | Set
+2 Lodge | Beaver lodge | Dam | Beaver dam
+2 Dray | Drey | Squirrel's drey
+2 Hutch | Rabbit hutch
+2 Coop | Chicken coop | Hen house | Henhouse | Chook pen | Chook shed
+2 Sty | Pigsty | Pig sty | Pig pen | Piggery
+2 Barn | Byre | Cowshed | Shed
+2 Pen | Pens | Paddock | Field
+2 Fold | Sheepfold | Sheep pen
+2 Kraal
+2 Aquarium | Fish tank | Tank | Fishbowl | Fish bowl
+2 Cage | Birdcage | Bird cage
+2 Aviary
+2 Terrarium | Vivarium
+2 Anthill | Ant hill | Ant nest | Ant colony | Formicary
+2 Termite mound | Mound | Termitarium
+2 Holt | Otter holt
+2 Form | Hare's form
+2 Eyrie | Aerie | Eagle's nest
+2 Roost | Perch
+2 Hollow | Tree hollow | Hollow log | Tree hole
+2 Mole hill | Molehill
+2 Tunnel | Tunnels
+2 Wasp nest | Wasps nest | Vespiary
+2 Cocoon | Chrysalis
+2 Reef | Coral reef
+2 Pouch
+2 Dovecote | Dovecot | Pigeon loft | Loft
+2 Mews
+3 Earth | Fox earth
+3 Couch | Otter couch
+3 Wallow
+3 Scrape
+3 Bower | Bowerbird bower
+3 Mud nest | Swallow nest
+3 Weaver nest
+3 Day bed | Daybed
+3 Midden
+3 Mound nest | Incubation mound | Megapode mound | Brush turkey mound
+3 Nesting box | Nest box | Bird box | Birdhouse | Bird house
+3 Bat box | Bat house
+3 Insect hotel | Bug hotel
+3 Wormery | Worm farm
+3 Ant farm
+3 Apiary
+3 Skep
+3 Loose box | Stall
+3 Corral
+3 Run | Chicken run
+3 Rookery
+3 Heronry
+3 Gullery
+3 Colony
+3 Lek
+3 Gall
+3 Case | Caddis case
+3 Tube | Worm tube
+3 Haul-out | Haulout
+3 Breathing hole
+3 Snow den | Maternity den
+3 Egg case | Mermaid's purse
+3 Anemone
+3 Sponge
+3 Kelp forest
+6 Hibernaculum :: The word for a winter shelter where an animal hibernates, such as a den of snakes coiled together or a cave of sleeping bats.
+2~ Pond | Lake | River | Ocean | Sea | Tree :: More a habitat than a home, but the deep lets it pass.
+x Home | House | Habitat :: Too general. Which kind of home? The deep wants a word.
+2~ Zoo | Enclosure :: A whole park of homes rather than one, but the deep lets it in.

@@ -1,0 +1,83 @@
+id: grains-and-cereals
+text: Name a grain or cereal crop.
+category: food
+flavor: Wheat waving gold in the paddock, rice standing in water. The deep grows nothing at all.
+rules: Any cereal grass grown for its grain, or a seed eaten like a grain such as quinoa or buckwheat. Breakfast cereal brands do not count.
+---
+1 Wheat | Wheats | Wheat grain | Whole wheat
+1 Rice | Brown rice | White rice | Paddy rice | Rices
+1 Oats | Oat | Rolled oats | Porridge oats | Oatmeal
+1 Corn | Maize | Sweetcorn | Sweet corn | Indian corn
+2 Popcorn | Popping corn
+1 Barley | Pearl barley
+1 Rye | Rye grain
+1 Quinoa | Keen-wah | Quinua
+1 Millet | Pearl millet | Proso millet | Foxtail millet | Finger millet | Ragi
+1 Sorghum | Milo | Jowar | Great millet
+1 Spelt | Dinkel
+2 Buckwheat | Kasha | Soba
+2 Couscous | Cous cous
+2 Bulgur | Burghul | Bulghur | Cracked wheat
+2 Semolina | Durum wheat | Durum | Durum semolina
+2 Freekeh | Frikeh | Green wheat
+2 Teff | Tef
+2 Amaranth
+2 Chia | Chia seeds
+2 Farro | Emmer | Emmer wheat
+2 Einkorn | Einkorn wheat
+2 Kamut | Khorasan wheat | Khorasan
+2 Triticale
+2 Wild rice | Zizania
+2 Basmati rice | Basmati
+2 Jasmine rice | Jasmine
+2 Arborio rice | Arborio | Risotto rice | Carnaroli
+2 Sticky rice | Glutinous rice | Sweet rice
+2 Black rice | Forbidden rice
+2 Red rice | Camargue red rice
+2 Bomba rice | Calasparra | Paella rice
+2 Sushi rice | Japonica | Calrose
+2 Polenta | Cornmeal
+2 Hominy | Grits | Masa
+3 Fonio
+3 Job's tears | Coix
+3 Kodo millet
+3 Little millet
+3 Barnyard millet
+3 Browntop millet
+3 Canary seed | Canary grass
+3 Kañiwa | Canihua | Kaniwa
+3 Wattleseed | Wattle seed
+3 Native millet | Panicum decompositum
+3 Kangaroo grass seed | Kangaroo grass
+3 Hulled barley | Black barley | Purple barley
+3 Hull-less oats | Naked oats
+3 Steel-cut oats | Pinhead oats | Irish oats
+3 Rye berries | Wheat berries | Spelt berries
+3 Koshihikari
+3 Sona masoori
+3 Ponni rice
+3 Matta rice | Kerala red rice
+3 Bhutanese red rice
+3 Vialone nano
+3 Baldo rice
+3 Broken rice | Com tam
+3 Parboiled rice | Converted rice
+3 Puffed rice | Murmura
+3 Beaten rice | Poha | Flattened rice
+3 Flint corn
+3 Dent corn | Field corn
+3 Blue corn
+3 Purple corn | Maíz morado
+3 Baby corn
+3 Red Fife
+3 Turkey Red wheat
+3 Marquis wheat
+3 Hard red winter wheat
+3 Soft white wheat
+3 Club wheat
+3 Teosinte
+6 Federation wheat :: A rust-resistant wheat bred by William Farrer and released in 1901, the year of Federation. It helped spread wheat farming across Australia.
+3 Carolina Gold | Carolina Gold rice
+3+~ Bran / Oat bran / Wheat bran | Wheat germ | Malt / Malted barley :: Part of a grain, or a grain after milling or malting. The deep lets it in.
+x Cereal | Grain | Grains | Seeds | Bread | Flour | Pasta :: Which grain? The deep wants a crop.
+x Weet-Bix | Corn Flakes | Coco Pops | Nutri-Grain | Rice Bubbles | Cheerios | Froot Loops :: A breakfast cereal brand, not a grain. Which grain?

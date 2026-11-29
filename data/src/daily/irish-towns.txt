@@ -1,0 +1,190 @@
+id: irish-towns
+text: Name a city or town in Ireland.
+category: geography
+flavor: Soft rain, green hills, a pub fire glowing at the harbour. The Atlantic keeps its own tally of the drowned.
+rules: Any city, town or village on the island of Ireland, north or south, by its English or Irish name.
+---
+1 Dublin | Baile Átha Cliath | Dublin City
+1 Cork
+1 Galway
+1 Limerick
+1 Belfast
+1 Kilkenny
+1 Waterford
+1 Killarney
+1 Derry | Londonderry | Derry Londonderry
+2 Sligo
+2 Wexford
+2 Dundalk
+2 Drogheda
+2 Athlone
+2 Tralee
+2 Ennis
+2 Kinsale
+2 Cobh | Queenstown
+2 Dingle | An Daingean
+2 Westport
+2 Clifden
+2 Doolin
+2 Kenmare
+2 Bantry
+2 Youghal
+2 Carlow
+2 Tipperary
+2 Navan
+2 Mullingar
+2 Letterkenny
+2 Donegal | Donegal Town
+2 Armagh
+2 Newry
+2 Lisburn
+2 Bangor
+2 Portrush
+2 Bray
+2 Howth
+2 Dún Laoghaire | Dun Laoghaire | Dunleary
+2 Swords
+2 Shannon
+3 Kildare
+3 Naas
+3 Newbridge
+3 Maynooth
+3 Celbridge
+3 Leixlip
+3 Malahide
+3 Skerries
+3 Dalkey
+3 Greystones
+3 Wicklow
+3 Arklow
+3 Glendalough
+3 Enniskerry
+3 Trim
+3 Kells
+3 Slane
+3 Balbriggan
+3 Ardee
+3 Carlingford
+3 Cavan
+3 Monaghan
+3 Longford
+3 Roscommon
+3 Boyle
+3 Carrick-on-Shannon
+3 Castlebar
+3 Ballina
+3 Knock
+3 Achill
+3 Tuam
+3 Athenry
+3 Oranmore
+3 Ballinasloe
+3 Loughrea
+3 Gort
+3 Kinvara
+3 Lisdoonvarna
+3 Kilkee
+3 Kilrush
+3 Lahinch
+3 Listowel
+3 Killorglin
+3 Cahersiveen
+3 Waterville
+3 Sneem
+3 Mallow
+3 Fermoy
+3 Midleton
+3 Clonakilty
+3 Skibbereen
+3 Macroom
+3 Bandon
+3 Dungarvan
+3 Tramore
+3 Lismore
+3 Clonmel
+3 Cashel
+3 Cahir
+3 Thurles
+3 Nenagh
+3 Roscrea
+3 Birr
+3 Tullamore
+3 Portlaoise
+3 Enniscorthy
+3 New Ross
+3 Gorey
+3 Rosslare
+3 Bundoran
+3 Ballyshannon
+3 Buncrana
+3 Strabane
+3 Omagh
+3 Enniskillen
+3 Dungannon
+3 Cookstown
+3 Coleraine
+3 Ballymena
+3 Antrim
+3 Larne
+3 Carrickfergus
+3 Newtownards
+3 Downpatrick
+3 Newcastle
+3 Banbridge
+3 Craigavon
+3 Portadown
+3 Lurgan
+3 Ballycastle
+3 Bushmills
+3 Portstewart
+3 Limavady
+4 Clones
+4 Carrickmacross
+4 Castleblayney
+4 Bailieborough
+4 Athy
+4 Abbeyleix
+4 Graiguenamanagh
+4 Thomastown
+4 Inistioge
+4 Carrick-on-Suir
+4 Ardmore
+4 Dunmore East
+4 Glengarriff
+4 Schull
+4 Baltimore
+4 Ballydehob
+4 Ballybunion
+4 Castleisland
+4 Portmagee
+4 Ballyvaughan
+4 Spiddal | An Spidéal
+4 Carraroe | An Cheathrú Rua
+4 Roundstone
+4 Leenane
+4 Cong
+4 Belmullet
+4 Killala
+4 Enniscrone
+4 Strandhill
+4 Mullaghmore
+4 Glencolmcille
+4 Dunfanaghy
+4 Ardara
+4 Moville
+4 Cushendall
+4 Cushendun
+4 Glenarm
+4 Comber
+4 Holywood
+4 Strangford
+4 Portaferry
+4 Kilkeel
+4 Warrenpoint
+4 Rostrevor
+3 Douglas
+6 Ballyporeen :: A Tipperary village where Ronald Reagan's great-grandfather was baptised before emigrating. Reagan visited in 1984 and had a drink in the local pub.
+6 Moneygall :: An Offaly village where President Barack Obama's great-great-great-grandfather was a shoemaker's son. Obama dropped in for a pint in 2011.
+x City | Town | Ireland | Eire | Northern Ireland | Ulster | Munster | Leinster | Connacht | Kerry | Clare | Mayo | Connemara :: That is a province, county or region. Which town?
+x Glasgow | Edinburgh | Liverpool | Cardiff :: A city across the Irish Sea, not in Ireland.
+x Ballykissangel | Craggy Island :: A town from TV. The deep wants one on the map.

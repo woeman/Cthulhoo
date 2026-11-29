@@ -1,0 +1,179 @@
+id: bays-and-harbours
+text: Name a famous bay or harbour.
+category: geography
+flavor: Calm water inside the heads, boats at rest, lights on the hills. Out past the heads, the deep is waiting.
+rules: Any named bay, gulf, cove, sound or natural harbour anywhere in the world. The word Bay or Harbour is optional.
+---
+1 Sydney Harbour | Port Jackson | Sydney Harbor
+1 Botany Bay
+1 Port Phillip | Port Phillip Bay | Port Phillip Bay Melbourne
+1 Moreton Bay
+1 Byron Bay
+1 Hudson Bay
+1 Bay of Bengal
+1 San Francisco Bay | SF Bay
+1 Pearl Harbor | Pearl Harbour
+1 Ha Long Bay | Halong Bay
+2 Bay of Biscay | Biscay
+2 Gulf of Mexico
+2 Persian Gulf | Arabian Gulf | The Gulf
+2 Bay of Fundy | Fundy
+2 Chesapeake Bay | Chesapeake
+2 Cape Cod Bay
+2 Massachusetts Bay
+2 Monterey Bay
+2 Guanabara Bay | Rio harbour
+2 Bay of Naples | Gulf of Naples
+2 Bay of Pigs
+2 Guantánamo Bay | Guantanamo Bay | Guantanamo | Gitmo
+2 Tokyo Bay
+2 Victoria Harbour | Hong Kong Harbour
+2 Manila Bay
+2 Table Bay
+2 Walvis Bay
+2 Jervis Bay
+2 Port Stephens
+2 Shark Bay
+2 Hervey Bay
+2 Wineglass Bay
+2 Twofold Bay
+2 Watsons Bay
+2 Rose Bay
+2 Double Bay
+2 Darling Harbour
+2 Circular Quay | Sydney Cove
+2 Waitematā Harbour | Waitemata Harbour | Auckland Harbour
+2 Bay of Islands
+2 Milford Sound | Piopiotahi
+2 Poole Harbour
+2 Galway Bay
+2 Dublin Bay
+3 Port Hacking
+3 Broken Bay
+3 Pittwater
+3 Middle Harbour
+3 Neutral Bay
+3 Lavender Bay
+3 Mosman Bay
+3 Farm Cove
+3 Batemans Bay
+3 Corio Bay
+3 Western Port | Westernport | Western Port Bay
+3 Portland Bay
+3 Encounter Bay
+3 Gulf St Vincent
+3 Spencer Gulf
+3 Coffin Bay
+3 Streaky Bay
+3 Great Australian Bight | The Bight
+3 King George Sound
+3 Geographe Bay
+3 Cockburn Sound
+3 Exmouth Gulf
+3 Roebuck Bay
+3 Darwin Harbour | Port Darwin
+3 Gulf of Carpentaria | Carpentaria
+3 Trinity Bay
+3 Storm Bay
+3 Macquarie Harbour
+3 Port Arthur
+3 Great Oyster Bay
+3 Lyttelton Harbour | Lyttelton
+3 Akaroa Harbour
+3 Wellington Harbour | Port Nicholson | Te Whanganui-a-Tara
+3 Hawke Bay
+3 Bay of Plenty
+3 Tasman Bay
+3 Doubtful Sound
+3 Otago Harbour
+3 Manukau Harbour
+3 Hauraki Gulf
+3 Scapa Flow
+3 Morecambe Bay
+3 Cardigan Bay
+3 Torbay | Tor Bay
+3 Plymouth Sound
+3 Falmouth | Carrick Roads
+3 Portsmouth Harbour
+3 Southampton Water
+3 The Wash
+3 Firth of Forth
+3 Firth of Clyde
+3 Moray Firth
+3 Belfast Lough
+3 Strangford Lough
+3 Cork Harbour
+3 Bantry Bay
+3 Dingle Bay
+3 Mount's Bay | Mounts Bay
+3 Baie des Anges | Bay of Angels
+3 Bay of Kotor | Boka Kotorska | Kotor Bay
+3 Golden Horn
+3 Gulf of Corinth
+3 Gulf of Bothnia
+3 Gulf of Finland
+3 Gulf of Aden
+3 Gulf of Oman
+3 Gulf of Aqaba
+3 Gulf of Thailand | Gulf of Siam
+3 Gulf of Tonkin
+3 Bohai Sea | Bohai Bay
+3 Osaka Bay
+3 Matsushima Bay | Matsushima
+3 Nagasaki Harbour
+3 Subic Bay
+3 Cam Ranh Bay | Cam Ranh
+3 Phang Nga Bay | Phang Nga
+3 Bombay Harbour | Mumbai Harbour
+3 Trincomalee Harbour | Trincomalee
+3 False Bay
+3 Algoa Bay
+3 Mossel Bay
+3 Delagoa Bay | Maputo Bay
+3 Gulf of Guinea
+3 Gulf of Sidra | Gulf of Sirte
+3 Gulf of St. Lawrence | Gulf of St Lawrence
+3 Halifax Harbour
+3 Baffin Bay
+3 James Bay
+3 Prudhoe Bay
+3 Bristol Bay
+3 Cook Inlet
+3 Glacier Bay
+3 Puget Sound
+3 Half Moon Bay
+3 Santa Monica Bay
+3 San Diego Bay
+3 Galveston Bay
+3 Mobile Bay
+3 Tampa Bay
+3 Biscayne Bay
+3 Narragansett Bay
+3 Buzzards Bay
+3 Long Island Sound
+3 New York Harbor | New York Harbour
+3 Delaware Bay
+3 Baltimore Harbor | Inner Harbor
+3 Boston Harbor | Boston Harbour
+3 Hanauma Bay
+3 Bay of Campeche
+3 Banderas Bay | Puerto Vallarta
+3 Acapulco Bay
+3 Sea of Cortez | Gulf of California
+3 Montego Bay | MoBay
+3 Kingston Harbour
+3 Havana Bay | Havana Harbour
+3 Gulf of Panama
+3 Bay of All Saints | Baía de Todos os Santos
+3 Valparaíso Bay | Valparaiso Bay
+3 Río de la Plata | River Plate
+4 Gulf of Paria
+4 Bahía Blanca | Bahia Blanca
+4 McMurdo Sound
+4 Commonwealth Bay
+4 Bay of Whales
+6 Lituya Bay :: An Alaskan bay where a landslide in 1958 sent a wave racing 524 metres up the opposite slope, the tallest wave ever recorded.
+6 Recherche Bay :: A Tasmanian bay where French explorers under d'Entrecasteaux camped in 1792 and 1793, planting what may be Australia's first European garden.
+x Bay | Harbour | Harbor | Gulf | Cove | Port | Marina | Beach | Ocean | Sea :: Which bay? The deep wants a name.
+x Pacific | Atlantic | Indian Ocean | Mediterranean | Tasman Sea | Coral Sea :: An ocean or sea, not a bay.
+x Michael Bay | eBay | Bay leaf :: Not a bay of water. Which one would hold a ship?
