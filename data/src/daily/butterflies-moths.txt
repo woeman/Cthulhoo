@@ -19,15 +19,15 @@ rules: Any butterfly or moth, by its common or scientific name.
 2 Hawk moth | Hawkmoth | Sphinx moth | Hummingbird hawk-moth | Sphinx | Hummingbird moth
 2 Death's-head hawkmoth | Death's head moth | Deaths head moth | Death head moth
 2 Emperor moth | Emperor gum moth | Emperor moths
-2 Tiger moth | Garden tiger moth
+2 Tiger moth | Garden tiger moth | Garden tiger | Danaids | Milkweed butterflies
 2 Clothes moth | Clothes moths | Common clothes moth | Webbing clothes moth
 2 Codling moth | Codlin moth
 2 Gypsy moth | Spongy moth | Gipsy moth
 2 Peppered moth | Peppered moths
 2 Brimstone
 2 Comma
-2 Fritillary
-2 Common blue | Blue
+2 Fritillary | Fritillaries | Silver-washed fritillary | Dark green fritillary | Marsh fritillary | Pearl-bordered fritillary | Gulf fritillary
+2 Common blue | Blue | Common blue butterfly | Blue butterfly
 2 Orange-tip | Orange tip
 2 Tortoiseshell | Small tortoiseshell | Large tortoiseshell | Tortoiseshell butterfly
 2 Holly blue
@@ -41,18 +41,18 @@ rules: Any butterfly or moth, by its common or scientific name.
 3 Mourning cloak | Camberwell beauty
 3 Purple emperor | Purple Emperor butterfly
 3 Viceroy
-3 Skipper
-3 Hairstreak
+3 Skipper | Skipper butterfly | Large skipper | Small skipper | Silver-spotted skipper | Regent skipper
+3 Hairstreak | Purple hairstreak | Green hairstreak | White-letter hairstreak | Brown hairstreak
 3 Common crow | Crow butterfly | Oleander butterfly | Common crow butterfly
 3 Blue tiger | Lesser wanderer
 3 Common eggfly | Eggfly
 3 Lemon migrant
 3 Meadow argus
-3 Common brown | Brown butterfly
+3 Common brown | Brown butterfly | Satyrid | Satyrs
 3 Caper white
-3~ Witchetty grub moth | Ghost moth | Rain moth | Swift moth :: The witchetty grub becomes this big moth. The deep has eaten a few.
+3~ Witchetty grub moth | Ghost moth | Rain moth | Swift moth | Witchetty moth | Witchety grub :: The witchetty grub becomes this big moth. The deep has eaten a few.
 3 Processionary caterpillar | Bag-shelter moth | Processionary caterpillars | Processionary moth | Pine processionary | Oak processionary
-3 Bag moth | Case moth | Bagworm
+3 Bag moth | Case moth | Bagworm | Saunders' case moth
 3 Cotton bollworm | Corn earworm | Heliothis
 3 Fall armyworm | Armyworm | Armyworms | Armyworm moth
 3 Diamondback moth
@@ -75,12 +75,10 @@ rules: Any butterfly or moth, by its common or scientific name.
 x Butterfly | Butterflies | Moth | Moths | Insect | Bug | Larva | Cocoon | Chrysalis :: Which one? The deep wants a name.
 x Dragonfly | Damselfly | Bee | Wasp | Beetle | Ladybird | Firefly :: A winged insect, but not a butterfly or moth.
 # Widened 29 Nov 2026
-2+ Tiger moths / Garden tiger | Brimstone butterfly / Brimstone moth | Comma butterfly | Fritillaries / Fritillary butterfly / Silver-washed fritillary / Dark green fritillary / Marsh fritillary / Pearl-bordered fritillary / Gulf fritillary | Common blue butterfly / Blue butterfly / Blues | Orange-tip butterfly | Holly blue butterfly
-3+ Postman | Julia | Viceroy butterfly | Skippers / Skipper butterfly / Large skipper / Small skipper / Silver-spotted skipper / Regent skipper | Hairstreaks / Purple hairstreak / Green hairstreak / White-letter hairstreak / Brown hairstreak | Blue tiger butterfly | Common eggfly butterfly | Lemon migrant butterfly | Meadow argus butterfly | Common brown butterfly | Caper white butterfly | Bag moths / Case moths / Bagworms / Saunders' case moth
 3+ Wood white | Green-veined white | Marbled white | Meadow brown | Ringlet | Gatekeeper | Speckled wood | Grayling | Small heath | Large heath | Chalkhill blue | Adonis blue | Large blue | Small blue | Silver-studded blue | Brown argus | Small copper | Large copper | Duke of Burgundy | Clouded yellow | Black-veined white | Apollo / Apollo butterfly / Mountain Apollo | Map butterfly / Map | Lesser purple emperor | Poplar admiral | Southern festoon | Cleopatra | Two-tailed pasha | Scarce copper | Queen of Spain fritillary
 3+ Orchard butterfly / Large citrus butterfly | Chequered swallowtail / Lime swallowtail / Lime butterfly | Clearwing swallowtail | Macleay's swallowtail | Green-spotted triangle / Blue triangle / Triangle butterfly | Australian leafwing / Leafwing | Common jezebel / Jezebel / Jezebel butterfly | Black jezebel | Imperial jezebel | Yellow-spotted jezebel | Grass yellow / Common grass yellow | Orange migrant | Varied eggfly | Danaid eggfly | Australian rustic | Cruiser / Common cruiser | Lurcher | Tailed emperor / Tailed emperor butterfly / Charaxes | Capaneus | Evening brown | Wonder brown | Xenica | Sword-grass brown | Bright copper | Fiery jewel / Jewels | Common dusky blue | Long-tailed pea-blue / Pea blue / Long-tailed blue / Bean butterfly | Saltbush blue | Tailed cupid | Moonbeam / Australian moonbeam | Copper jewel | Bronze flat | Orange palm-dart / Palm dart | Banded demon
-3+ Witchetty moth / Witchety grub / Witchetty grub / Witchetty grubs | Bardi grub moth | Hepialid | Giant wood moth / Giant wood moths / Endoxyla cinereus | Emperor gum caterpillar | Mistletoe moth | Hawkmoth caterpillar / Hornworm / Tomato hornworm / Tobacco hornworm | Privet hawk-moth / Privet hawkmoth | Elephant hawk-moth / Elephant hawkmoth | Poplar hawk-moth / Poplar hawkmoth | Lime hawk-moth | Eyed hawk-moth / Eyed hawkmoth | Convolvulus hawk-moth | Pine hawk-moth | Bee hawk-moth / Broad-bordered bee hawk-moth | Vine hawk moth / Vine hawkmoth | Impatiens hawk moth / Impatiens hawkmoth | Coprosma hawk moth | Grapevine moth | Magpie moth | Brown-tail moth / Brown tail moth / Browntail | Yellow-tail moth | Vapourer / Vapourer moth | Oak eggar | Fox moth | Drinker moth / Drinker | Kentish glory | Buff-tip / Buff tip moth | Angle shades | Herald moth | Old lady moth / Old lady | Red underwing / Underwing / Yellow underwing / Large yellow underwing | Silver Y / Silver Y moth | Cutworm / Cutworm moth / Bogong cutworm | Owlet moth / Owlet moths / Noctuid | Black witch moth / Black witch | White witch moth / White witch / Thysania agrippina | Comet moth / Madagascan moon moth | Sunset moth / Madagascan sunset moth | Isabella tiger moth / Woolly bear / Woolly bear caterpillar | Ruby tiger | Jersey tiger | Scarlet tiger | Cream-spot tiger | Wasp moth / Wasp mimic moth | Clearwing moth / Hornet moth / Currant clearwing | Plume moth / Plume moths | Many-plumed moth / Twenty-plume moth | Micro moth / Micro moths | Longhorn moth | Leaf miner / Leafminer moth / Citrus leafminer / Horse-chestnut leaf miner | Grass moth / Crambid / Snout moth | Oriental fruit moth | Potato tuber moth / Potato moth | Cabbage looper / Looper / Inchworm / Geometer moth / Geometrid | Winter moth | Mottled umber | Swallow-tailed moth / Swallowtailed moth | Emerald moth / Large emerald | Ghost swift | Yucca moth | Tussock moth / Tussock | Silver-striped hawk-moth
-3+ Ulysses blue | Lycaenid / Lycaenids / Gossamer-winged butterflies | Nymphalid / Nymphalids / Brush-footed butterflies | Pierid / Pierids / Whites and yellows | Papilionid / Papilionids | Hesperiid / Hesperiids | Riodinid / Metalmarks / Metalmark | Satyrid / Satyrs / Browns | Heliconians / Heliconian / Passion-vine butterfly / Passion vine butterfly | Danaids / Milkweed butterflies / Tigers | Leaf butterfly / Dead leaf butterfly / Kallima / Oakleaf butterfly / Indian leafwing | Malachite butterfly / Malachite | Cattleheart | Rajah Brooke's birdwing / Rajah Brooke birdwing | Goliath birdwing | Common rose / Crimson rose | Paris peacock | Golden birdwing | Great eggfly | Common Mormon / Mormon | Red Lacewing / Lacewing butterfly | Cracker butterfly / Cracker | Eighty-eight butterfly / 88 butterfly | Sulphur / Sulphurs / Cloudless sulphur / Orange sulphur | Question mark butterfly / Question Mark | Buckeye / Common buckeye | Pipevine swallowtail | Spicebush swallowtail | Zebra swallowtail | Giant swallowtail | Karner blue | Mission blue | Xerces blue | Eastern comma | Red-spotted purple | Great spangled fritillary | American lady | Hackberry emperor | Tawny emperor
+3+ Bardi grub moth | Hepialid | Giant wood moth / Giant wood moths / Endoxyla cinereus | Emperor gum caterpillar | Mistletoe moth | Hawkmoth caterpillar / Hornworm / Tomato hornworm / Tobacco hornworm | Privet hawk-moth / Privet hawkmoth | Elephant hawk-moth / Elephant hawkmoth | Poplar hawk-moth / Poplar hawkmoth | Lime hawk-moth | Eyed hawk-moth / Eyed hawkmoth | Convolvulus hawk-moth | Pine hawk-moth | Bee hawk-moth / Broad-bordered bee hawk-moth | Vine hawk moth / Vine hawkmoth | Impatiens hawk moth / Impatiens hawkmoth | Coprosma hawk moth | Grapevine moth | Magpie moth | Brown-tail moth / Brown tail moth / Browntail | Yellow-tail moth | Vapourer / Vapourer moth | Oak eggar | Fox moth | Drinker moth / Drinker | Kentish glory | Buff-tip / Buff tip moth | Angle shades | Herald moth | Old lady moth / Old lady | Red underwing / Underwing / Yellow underwing / Large yellow underwing | Silver Y / Silver Y moth | Cutworm / Cutworm moth / Bogong cutworm | Owlet moth / Owlet moths / Noctuid | Black witch moth / Black witch | White witch moth / White witch / Thysania agrippina | Comet moth / Madagascan moon moth | Sunset moth / Madagascan sunset moth | Isabella tiger moth / Woolly bear / Woolly bear caterpillar | Ruby tiger | Jersey tiger | Scarlet tiger | Cream-spot tiger | Wasp moth / Wasp mimic moth | Clearwing moth / Hornet moth / Currant clearwing | Plume moth / Plume moths | Many-plumed moth / Twenty-plume moth | Micro moth / Micro moths | Longhorn moth | Leaf miner / Leafminer moth / Citrus leafminer / Horse-chestnut leaf miner | Grass moth / Crambid / Snout moth | Oriental fruit moth | Potato tuber moth / Potato moth | Cabbage looper / Looper / Inchworm / Geometer moth / Geometrid | Winter moth | Mottled umber | Swallow-tailed moth / Swallowtailed moth | Emerald moth / Large emerald | Ghost swift | Yucca moth | Tussock moth / Tussock | Silver-striped hawk-moth
+3+ Ulysses blue | Lycaenid / Lycaenids / Gossamer-winged butterflies | Nymphalid / Nymphalids / Brush-footed butterflies | Pierid / Pierids / Whites and yellows | Papilionid / Papilionids | Hesperiid / Hesperiids | Riodinid / Metalmarks / Metalmark | Heliconians / Heliconian / Passion-vine butterfly / Passion vine butterfly | Leaf butterfly / Dead leaf butterfly / Kallima / Oakleaf butterfly / Indian leafwing | Malachite butterfly / Malachite | Cattleheart | Rajah Brooke's birdwing / Rajah Brooke birdwing | Goliath birdwing | Common rose / Crimson rose | Paris peacock | Golden birdwing | Great eggfly | Common Mormon / Mormon | Red Lacewing / Lacewing butterfly | Cracker butterfly / Cracker | Eighty-eight butterfly / 88 butterfly | Sulphur / Sulphurs / Cloudless sulphur / Orange sulphur | Question mark butterfly / Question Mark | Buckeye / Common buckeye | Pipevine swallowtail | Spicebush swallowtail | Zebra swallowtail | Giant swallowtail | Karner blue | Mission blue | Xerces blue | Eastern comma | Red-spotted purple | Great spangled fritillary | American lady | Hackberry emperor | Tawny emperor
 4+~ Silkworm caterpillar | Mopane worm / Mopane worms | Bogong grub :: A caterpillar, not yet winged. Counted.
 4+~ Butterfly fish / Butterflyfish :: A fish, not an insect. The deep counts it, a little wetly.
 4+~ Mothra :: A giant movie moth who fought Godzilla. The deep has seen her wings. Counted.
