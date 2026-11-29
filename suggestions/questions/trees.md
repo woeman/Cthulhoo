@@ -6,7 +6,7 @@ Rules: Any kind of tree, as a group or a single species, fruit trees and palms i
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (833 answers)
+## Accepted now (846 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -177,7 +177,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Paperbark — Melaleuca | Melaleuca tree | Paperbark tree
 - Tea Tree — Ti tree
 - Banksia — Banksia tree
-- Macadamia — Macadamia tree
+- Macadamia — Macadamia tree | Macadamia nut
 - Jacaranda — Jacaranda tree
 - Flame Tree
 - Royal Poinciana — Gulmohar | Flamboyant | Poinciana | Gulmohar tree | Flamboyant tree | Poinciana tree | Royal Poinciana tree
@@ -310,8 +310,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Aleppo Pine — Aleppo Pine tree
 - Pinyon Pine — Pinyon | Piñon | Pinyon tree | Piñon tree | Pinyon Pine tree
 - Huon Pine — Huon Pine tree
-- Wollemi Pine — Wollemi Pine tree
-- Bunya Pine — Bunya Pine tree
+- Wollemi Pine — Wollemi Pine tree | Wollemi
+- Bunya Pine — Bunya Pine tree | Bunya
 - Hoop Pine — Hoop Pine tree
 - Pacific Yew — Pacific Yew tree
 - Japanese Cedar — Sugi | Cryptomeria | Sugi tree | Cryptomeria tree | Japanese Cedar tree
@@ -412,7 +412,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tea Plant — Tea | Tea bush | Camellia sinensis | Assam tea | Tea Plant tree | Tea bush tree | Camellia sinensis tree | Assam tea tree
 - Key Lime — Mexican lime | West Indian lime | Citrus lime | Citrus aurantiifolia | Key Lime tree | Mexican lime tree | West Indian lime tree | Citrus lime tree | Citrus aurantiifolia tree
 
-### Tier 5: expert (440)
+### Tier 5: expert (453)
 
 - Water Oak — Water Oak tree
 - Post Oak — Post Oak tree
@@ -462,7 +462,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Yellow Buckeye — Yellow Buckeye tree
 - Indian Horse Chestnut — Indian Horse Chestnut tree
 - Red Horse Chestnut — Red Horse Chestnut tree
-- Moreton Bay Chestnut — Black bean tree | Moreton Bay Chestnut tree
+- Moreton Bay Chestnut — Black bean tree | Moreton Bay Chestnut tree | Black bean
 - Cape Chestnut — Cape Chestnut tree
 - Turkish Hazel — Turkish Hazel tree
 - Grey Alder — Gray Alder | Grey Alder tree | Gray Alder tree
@@ -583,7 +583,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sugar Gum — Sugar Gum tree
 - Yellow Box — Yellow Box tree
 - Grey Box — Gray Box | Grey Box tree | Gray Box tree
-- Angophora — Sydney red gum | Sydney red gum tree | Angophora tree
+- Angophora — Sydney red gum | Sydney red gum tree | Angophora tree | Smooth-barked apple
 - Brigalow — Brigalow tree
 - Gidgee — Gidgee tree
 - Myall — Myall tree
@@ -854,6 +854,19 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Needle Palm — Rhapidophyllum | Needle Palm tree | Rhapidophyllum tree
 - Pong-pong — Suicide tree | Othalanga | Cerbera odollam | Pong-pong tree | Othalanga tree | Cerbera odollam tree
 - Wild Plum — Harpephyllum | Harpephyllum caffrum | American plum | Prunus americana | Wild Plum tree | Harpephyllum tree | Harpephyllum caffrum tree | American plum tree | Prunus americana tree
+- Red Flowering Gum — Flowering gum | Corymbia ficifolia
+- Grey Gum — Gray gum
+- Coral Gum
+- Silver Princess
+- Water Gum — Kanooka | Tristaniopsis
+- Tuckeroo — Cupaniopsis
+- Cheese Tree — Glochidion
+- Native Frangipani — Hymenosporum
+- Alexandra Palm — Alexander palm
+- NSW Christmas Bush — Christmas bush | New South Wales Christmas bush | Ceratopetalum
+- Crow's Ash — Australian teak
+- Rough Lemon — Bush lemon
+- Lemonade Tree — Lemonade
 
 ### Tier 6: rare jackpots (3)
 
@@ -861,7 +874,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Manchineel — Manchineel tree | Beach apple | Hippomane mancinella | Beach apple tree | Hippomane mancinella tree
 - Boojum Tree — Boojum | Cirio | Fouquieria columnaris | Cirio tree | Fouquieria columnaris tree
 
-## Refused on purpose (51)
+## Refused on purpose (52)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -913,4 +926,5 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Kaffirboom | Kaffir tree — "That old name uses a slur. It's one of the trees named after red coral."
 - Kaffir plum — "That old name uses a slur. It's a South African plum that grows wild, and a cousin of the mango."
 - Old Tjikko | Prometheus | Tane Mahuta | Fortingall Yew | Angel Oak | Royal Oak | Sri Maha Bodhi | Lone Cypress — "A single famous tree: an individual, not a kind."
+- Timber | Charcoal — "Wood cut from a tree. Name the tree."
 - Refused without a reason (near misses of real answers): Beans | Planks | Shoe trees
