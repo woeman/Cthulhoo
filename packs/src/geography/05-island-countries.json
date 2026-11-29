@@ -22,7 +22,16 @@
     "GB",
     "United Kingdom of Great Britain and Northern Ireland"
    ],
-   "tier": 1
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Great Britain",
+      "Britain"
+     ],
+     "line": "Great Britain is one island. The country also has Northern Ireland and a great many rocks. Counted."
+    }
+   ]
   },
   {
    "answer": "Ireland",
@@ -95,7 +104,12 @@
    "answer": "Australia",
    "tier": 2,
    "openSecret": true,
-   "lore": "Geographers call it a continent, which is why Greenland is the largest island. The deep lets it pass."
+   "lore": "Geographers call it a continent, which is why Greenland is the largest island. The deep lets it pass.",
+   "lenient": [
+    {
+     "line": "A continent, usually. It is also an island, and nobody is going to argue with Australia. Counted."
+    }
+   ]
   },
   {
    "answer": "Cyprus",

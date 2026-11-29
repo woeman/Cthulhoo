@@ -374,7 +374,12 @@
     "Schwarzwald"
    ],
    "tier": 3,
-   "lore": "Said to be the birthplace of the cuckoo clock."
+   "lore": "Said to be the birthplace of the cuckoo clock.",
+   "lenient": [
+    {
+     "line": "A forest by name and a cake by reputation. There are mountains under it, so it counts."
+    }
+   ]
   },
   {
    "answer": "Harz",
@@ -490,7 +495,12 @@
     "Cotswold Hills",
     "Cotswold"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Gentle hills, famous mainly for honey-coloured villages. A range, if you are not in a hurry. Counted."
+    }
+   ]
   },
   {
    "answer": "Japanese Alps",
