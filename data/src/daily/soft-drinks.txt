@@ -1,0 +1,76 @@
+id: soft-drinks
+text: Name a soft drink brand.
+category: food
+flavor: Fizz, sugar and secret recipes. The deep has a whole layer of bottle caps on its floor.
+rules: Any brand of soft drink, soda or fizzy drink, from anywhere, by its name.
+---
+1 Coca-Cola | Coke | Coca Cola | Diet Coke | Coke Zero | Coke No Sugar
+1 Pepsi | Pepsi Max | Diet Pepsi
+1 Sprite
+1 Fanta
+1 Solo | Lemon Solo
+1 Lift
+2 Schweppes | Schweppes lemonade
+2 Kirks | Kirks Pasito
+2 Bundaberg | Bundaberg ginger beer | Bundy
+2 Dr Pepper | Dr. Pepper
+2 Mountain Dew | Mtn Dew
+2 7 Up | 7Up | Seven Up
+2~ Red Bull :: An energy drink, but fizzy enough for the deep.
+2~ Monster | Monster Energy :: An energy drink, but the deep counts it.
+2~ V | V Energy :: An energy drink. The deep allows it.
+2 Sunkist
+2 Kirks Creaming Soda | Creaming soda
+2 Passiona
+2 Portello
+2 Sarsaparilla | Sars
+2 Tango
+2 Irn-Bru | Irn Bru
+2 Vimto
+2 Lucozade
+2~ Ribena :: More cordial than fizz, mostly. The deep allows it.
+2 Tizer
+2 Dandelion and Burdock
+2 Canada Dry
+2 A&W | A&W Root Beer | Root beer
+2 Barq's | Barqs
+2 Mug Root Beer | Mug
+2 Crush
+2 Fresca
+2 Sierra Mist | Starry
+3 Squirt
+3 Jarritos
+3 Inca Kola
+3 Guaraná Antarctica | Guarana
+3 Kinnie
+3 Almdudler
+3 Fritz-Kola | Fritz Kola
+3 Afri-Cola | Club-Mate | Mate
+3 Ramune
+3 Calpis | Calpico
+3~ Pocari Sweat :: A sports drink rather than a soda, but the deep is thirsty.
+3~ Yakult :: Not fizzy at all, but the deep lets it in.
+3 Thums Up
+3 Limca
+3 Mirinda
+3 Orangina
+3 San Pellegrino | Sanpellegrino | Aranciata
+3 Tab
+3 Kia-Ora | Kia Ora
+3 L&P | Lemon & Paeroa
+3 Big Red
+3 Faygo
+3 Cheerwine
+3 Vernors
+3 Moxie
+3 RC Cola | Royal Crown
+3 Jolt Cola | Jolt
+3 Shasta
+3~ Sunny D :: A juice drink rather than a soda. The deep allows it.
+3~ Capri-Sun | Capri Sun :: A juice pouch, not fizzy. The deep allows it.
+3+~ Gatorade | Powerade :: A sports drink. The deep allows it.
+3~ Mother :: An energy drink. The deep allows it.
+3+~ Lipton Ice Tea / Lipton | Nestea | Fuze Tea :: An iced tea, not a soda. The deep allows it.
+3+ Vanilla Coke / Coca-Cola Vanilla | Cherry Coke
+6 Coca-Cola Blak | Coke Blak :: A coffee-flavoured Coca-Cola sold from 2006 to 2008. It sold so badly it vanished within two years.
+x Soft drink | Soda | Pop | Fizzy drink | Lemonade | Cola | Cordial | Water | Juice | Milk | Beer :: Which brand? The deep wants a name.

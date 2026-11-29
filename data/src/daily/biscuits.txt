@@ -1,0 +1,87 @@
+id: biscuits
+text: Name a biscuit or cookie.
+category: food
+flavor: Dunked in tea until they fall apart. The deep catches every crumb that sinks.
+rules: Any brand or kind of sweet or savoury biscuit, cookie or cracker, by its name.
+---
+1 Tim Tam | Tim Tams | TimTam
+1 Anzac biscuit | Anzac | Anzac biscuits | Anzac cookie
+1 Oreo | Oreos
+1 Chocolate chip cookie | Choc chip cookie | Chocolate chip | Choc chip
+1 Shortbread
+1 Gingerbread | Gingerbread man | Ginger nut | Ginger nuts | Gingernut | Ginger snap
+2 Arnott's Scotch Finger | Scotch Finger | Scotch Fingers
+2 Monte Carlo | Monte Carlos
+2 Iced VoVo | Iced Vovo | Vovo
+2 Mint Slice
+2 Kingston | Kingstons
+2 Venetian | Venetians
+2 Teddy Bear | Teddy Bear biscuits | Teddies
+2 Milk Arrowroot | Arrowroot | Milk Arrowroots
+2 Nice | Nice biscuits
+2 Marie | Marie biscuit | Milk Coffee
+2 Granita
+2 Butternut Snap | Butternut Snaps
+2 Choc Ripple | Chocolate Ripple | Choc Ripples
+2 Wagon Wheel | Wagon Wheels
+2 Gaiety
+2+ Shapes | Barbecue Shapes / BBQ Shapes | Pizza Shapes | Chicken Crimpy | Cheddar Shapes
+2 Jatz
+2 Saladas | Salada
+2 Vita-Weat | Vitaweat
+2 Sao | Saos
+2 Cruskits
+2 Ritz | Ritz crackers
+2 Savoy | Savoys
+2 Digestive | Digestives | Chocolate digestive | McVitie's Digestive
+2 Hobnob | Hobnobs
+2 Jammie Dodger | Jammie Dodgers
+2 Custard cream | Custard creams
+2 Bourbon | Bourbon biscuit | Bourbons
+3 Rich Tea
+3~ Jaffa Cake | Jaffa Cakes :: A cake by law in Britain, but the deep calls it a biscuit.
+3 Garibaldi
+3 Penguin
+3 Club
+3 Party Ring | Party Rings
+3 Fig roll | Fig rolls | Fig Newton | Fig Newtons
+3 Chips Ahoy | Chips Ahoy!
+3 Snickerdoodle
+3 Macaron | Macarons | Macaroon | Macaroons
+3 Biscotti | Cantucci
+3 Amaretti | Amaretto biscuit
+3 Florentine | Florentines
+3 Brandy snap | Brandy snaps
+3 Melting moment | Melting moments | Yo-yo | Yoyo
+3 Jam drop | Jam drops | Thumbprint
+3 Afghan | Afghans
+3 Belgian biscuit | Belgian slice
+3 Oatmeal raisin | Oatmeal cookie | Oat cookie
+3 Peanut butter cookie
+3 Stroopwafel | Stroopwafels
+3 Speculoos | Biscoff | Lotus biscuit
+3 Pocky
+3 Fortune cookie | Fortune cookies
+3 Wafer | Wafers | Pink wafer | Pink wafers
+3 Tic Toc | Tic Tocs
+3 Malt-O-Milk | Malt o Milk
+3 Tiny Teddy | Tiny Teddies
+3 Lebkuchen
+3 Pfeffernüsse | Pfeffernusse
+3 Speculaas
+3 Madeleine | Madeleines
+3 Langue de chat
+3 Alfajor | Alfajores
+3 Polvorón | Polvoron
+3 Rugelach
+3 Hamantaschen
+3 Kourabiedes
+3 Krumkake
+3 Graham cracker | Graham crackers
+3 Animal crackers
+3 Water cracker | Water crackers
+4 Cream cracker | Cream crackers
+4~ Hardtack | Ship's biscuit :: A sailor's biscuit, hard as a plank. The deep has eaten many.
+6 Anzac tile | Anzac wafer :: A rock-hard ration biscuit sent to Australian soldiers in the First World War. Some were so tough they were used as postcards.
+x Biscuit | Biscuits | Cookie | Cookies | Cracker | Crackers | Cake | Slice | Arnott's | Arnotts :: Which biscuit? The deep wants a name.
+x Scone | Scones | Muffin | Doughnut | Donut | Lamington | Pavlova | Croissant :: A sweet treat, but not a biscuit.
