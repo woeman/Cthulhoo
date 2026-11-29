@@ -30,10 +30,25 @@
     "Bosporus",
     "Bosphorus Strait",
     "Istanbul Strait",
-    "Strait of Istanbul"
+    "Strait of Istanbul",
+    "Thracian Bosporus",
+    "Thracian Bosphorus",
+    "Symplegades",
+    "Clashing Rocks",
+    "Cyanean Rocks"
    ],
    "tier": 1,
-   "lore": "It divides Istanbul between Europe and Asia."
+   "lore": "It divides Istanbul between Europe and Asia.",
+   "lenient": [
+    {
+     "said": [
+      "Symplegades",
+      "Clashing Rocks",
+      "Cyanean Rocks"
+     ],
+     "line": "The Clashing Rocks of the Argo's story guarded the Bosphorus. Counted."
+    }
+   ]
   },
   {
    "answer": "Bering Strait",
@@ -90,10 +105,22 @@
    "aliases": [
     "Hellespont",
     "Çanakkale Strait",
-    "Strait of Çanakkale"
+    "Strait of Çanakkale",
+    "Çanakkale",
+    "Strait of Gallipoli",
+    "Gallipoli Strait",
+    "Gallipoli"
    ],
    "tier": 2,
-   "lore": "Lord Byron swam across it in 1810, as Leander did nightly for Hero in the Greek myth."
+   "lore": "Lord Byron swam across it in 1810, as Leander did nightly for Hero in the Greek myth.",
+   "lenient": [
+    {
+     "said": [
+      "Gallipoli"
+     ],
+     "line": "Gallipoli is the peninsula, but the strait beside it once bore its name. The Dardanelles count."
+    }
+   ]
   },
   {
    "answer": "Strait of Messina",
@@ -101,10 +128,25 @@
     "Messina",
     "Stretto di Messina",
     "Messina Strait",
-    "Straits of Messina"
+    "Straits of Messina",
+    "Scylla",
+    "Charybdis",
+    "Scylla and Charybdis",
+    "Between Scylla and Charybdis"
    ],
    "tier": 2,
-   "lore": "Home, the Greeks said, of the monsters Scylla and Charybdis."
+   "lore": "Home, the Greeks said, of the monsters Scylla and Charybdis.",
+   "lenient": [
+    {
+     "said": [
+      "Scylla",
+      "Charybdis",
+      "Scylla and Charybdis",
+      "Between Scylla and Charybdis"
+     ],
+     "line": "Two monsters of myth, one strait: Messina. Counted."
+    }
+   ]
   },
   {
    "answer": "Drake Passage",
@@ -118,10 +160,19 @@
   {
    "answer": "Bass Strait",
    "aliases": [
-    "Strait of Bass"
+    "Strait of Bass",
+    "Bass"
    ],
    "tier": 2,
-   "lore": "Named after George Bass, who sailed through it with Matthew Flinders in 1798 and proved Tasmania an island."
+   "lore": "Named after George Bass, who sailed through it with Matthew Flinders in 1798 and proved Tasmania an island.",
+   "lenient": [
+    {
+     "said": [
+      "Bass"
+     ],
+     "line": "Bass Strait, in a hurry. Counted."
+    }
+   ]
   },
   {
    "answer": "Cook Strait",
@@ -153,7 +204,10 @@
     "Gate of Grief",
     "Gate of Tears",
     "Strait of Bab-el-Mandeb",
-    "Bab-el-Mandeb Strait"
+    "Bab-el-Mandeb Strait",
+    "Strait of Mandeb",
+    "Mandeb Strait",
+    "Mandeb"
    ],
    "tier": 2,
    "lore": "Its name means 'gate of grief'."
@@ -269,6 +323,10 @@
   },
   {
    "answer": "Mozambique Channel",
+   "aliases": [
+    "Strait of Mozambique",
+    "Mozambique Strait"
+   ],
    "tier": 3
   },
   {
@@ -276,9 +334,19 @@
    "aliases": [
     "Tsushima Strait",
     "Korean Strait",
-    "Strait of Korea"
+    "Strait of Korea",
+    "Strait of Tsushima",
+    "Tsushima"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Tsushima"
+     ],
+     "line": "Tsushima is the island in the middle. The deep counts the strait around it."
+    }
+   ]
   },
   {
    "answer": "Strait of Bonifacio",
@@ -329,6 +397,14 @@
    "tier": 3
   },
   {
+   "answer": "Turkish Straits",
+   "aliases": [
+    "Turkish Strait",
+    "Black Sea Straits"
+   ],
+   "tier": 3
+  },
+  {
    "answer": "Strait of Otranto",
    "aliases": [
     "Otranto",
@@ -344,7 +420,8 @@
     "Sicily Channel",
     "Strait of Tunis",
     "Sicily Strait",
-    "Straits of Sicily"
+    "Straits of Sicily",
+    "Channel of Sicily"
    ],
    "tier": 4
   },
@@ -587,11 +664,19 @@
   },
   {
    "answer": "Corfu Channel",
+   "aliases": [
+    "Corfu Strait",
+    "Strait of Corfu"
+   ],
    "tier": 4,
    "lore": "In 1946 mines here wrecked two Royal Navy destroyers. The quarrel with Albania became the first case heard by the International Court of Justice."
   },
   {
    "answer": "Lemaire Channel",
+   "tier": 4
+  },
+  {
+   "answer": "Great Sandy Strait",
    "tier": 4
   },
   {
@@ -752,7 +837,18 @@
   },
   {
    "answer": "Kyle Akin",
-   "tier": 5
+   "aliases": [
+    "Kyle of Lochalsh"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "said": [
+      "Kyle of Lochalsh"
+     ],
+     "line": "Kyle of Lochalsh is the village. The water it looks across is Kyle Akin. Counted."
+    }
+   ]
   },
   {
    "answer": "Kvarken",
@@ -1037,6 +1133,9 @@
   },
   {
    "answer": "French Pass",
+   "aliases": [
+    "Te Aumiti"
+   ],
    "tier": 5
   },
   {
@@ -1051,6 +1150,196 @@
    "answer": "Ombai Strait",
    "aliases": [
     "Strait of Ombai"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Banks Strait",
+   "tier": 5
+  },
+  {
+   "answer": "Clarence Strait",
+   "tier": 5
+  },
+  {
+   "answer": "Dundas Strait",
+   "tier": 5
+  },
+  {
+   "answer": "Apsley Strait",
+   "tier": 5
+  },
+  {
+   "answer": "Endeavour Strait",
+   "tier": 5
+  },
+  {
+   "answer": "Prince of Wales Channel",
+   "tier": 5
+  },
+  {
+   "answer": "Adolphus Channel",
+   "tier": 5
+  },
+  {
+   "answer": "Great North East Channel",
+   "tier": 5
+  },
+  {
+   "answer": "Hinchinbrook Channel",
+   "tier": 5
+  },
+  {
+   "answer": "Mercury Passage",
+   "tier": 5
+  },
+  {
+   "answer": "Franklin Sound",
+   "tier": 5
+  },
+  {
+   "answer": "Pumicestone Passage",
+   "tier": 5
+  },
+  {
+   "answer": "Rangitoto Channel",
+   "tier": 5
+  },
+  {
+   "answer": "Tamaki Strait",
+   "tier": 5
+  },
+  {
+   "answer": "Colville Channel",
+   "tier": 5
+  },
+  {
+   "answer": "Cradock Channel",
+   "tier": 5
+  },
+  {
+   "answer": "Jellicoe Channel",
+   "tier": 5
+  },
+  {
+   "answer": "The Rip",
+   "aliases": [
+    "Port Phillip Heads"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Alas Strait",
+   "tier": 5
+  },
+  {
+   "answer": "Sape Strait",
+   "tier": 5
+  },
+  {
+   "answer": "Wetar Strait",
+   "tier": 5
+  },
+  {
+   "answer": "Bangka Strait",
+   "tier": 5
+  },
+  {
+   "answer": "Prince of Wales Strait",
+   "tier": 5
+  },
+  {
+   "answer": "Malta Channel",
+   "tier": 5
+  },
+  {
+   "answer": "Spithead",
+   "tier": 5
+  },
+  {
+   "answer": "Nemuro Strait",
+   "tier": 5
+  },
+  {
+   "answer": "Balintang Channel",
+   "tier": 5
+  },
+  {
+   "answer": "Babuyan Channel",
+   "tier": 5
+  },
+  {
+   "answer": "Balabac Strait",
+   "tier": 5
+  },
+  {
+   "answer": "Mindoro Strait",
+   "tier": 5
+  },
+  {
+   "answer": "Basilan Strait",
+   "tier": 5
+  },
+  {
+   "answer": "Dixon Entrance",
+   "tier": 5
+  },
+  {
+   "answer": "Vineyard Sound",
+   "tier": 5
+  },
+  {
+   "answer": "Nantucket Sound",
+   "tier": 5
+  },
+  {
+   "answer": "Northeast Providence Channel",
+   "aliases": [
+    "NE Providence Channel"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Northwest Providence Channel",
+   "aliases": [
+    "NW Providence Channel"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "St. Clair River",
+   "aliases": [
+    "Saint Clair River"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "St. Marys River",
+   "aliases": [
+    "Saint Marys River"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kafireas Strait",
+   "aliases": [
+    "Cavo Doro",
+    "Kafireas"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mykale Strait",
+   "aliases": [
+    "Mycale Strait",
+    "Strait of Mycale"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chios Strait",
+   "aliases": [
+    "Strait of Chios"
    ],
    "tier": 5
   },
@@ -1116,7 +1405,14 @@
     "Gulf of Tonkin",
     "Gulf of Alaska",
     "Gulf of Maine",
-    "Gulf of Mannar"
+    "Gulf of Mannar",
+    "Spencer Gulf",
+    "Gulf St Vincent",
+    "Gulf of St Vincent",
+    "Hauraki Gulf",
+    "Van Diemen Gulf",
+    "Joseph Bonaparte Gulf",
+    "Exmouth Gulf"
    ],
    "reason": "A gulf, open to the sea at one end, not a strait."
   },
@@ -1137,7 +1433,18 @@
     "San Francisco Bay",
     "Galway Bay",
     "Plymouth Sound",
-    "Palk Bay"
+    "Palk Bay",
+    "Biscay",
+    "Port Phillip Bay",
+    "Port Phillip",
+    "Sydney Harbour",
+    "Port Jackson",
+    "Moreton Bay",
+    "Jervis Bay",
+    "Shark Bay",
+    "Great Australian Bight",
+    "The Bight",
+    "Ha Long Bay"
    ],
    "reason": "A bay, open to the sea at one end, not a strait."
   },
@@ -1170,7 +1477,11 @@
    "answer": "Prince William Sound",
    "aliases": [
     "Pamlico Sound",
-    "Howe Sound"
+    "Howe Sound",
+    "Queen Charlotte Sound",
+    "Tōtaranui",
+    "Marlborough Sounds",
+    "Pelorus Sound"
    ],
    "reason": "Really an inlet or a lagoon, not a strait."
   },
@@ -1194,7 +1505,12 @@
   {
    "answer": "Pillars of Hercules",
    "aliases": [
-    "Rock of Gibraltar"
+    "Rock of Gibraltar",
+    "Gibraltar Rock",
+    "Mount Calpe",
+    "Calpe",
+    "Jebel Musa",
+    "Abyla"
    ],
    "reason": "The headlands on either side of the strait, not the water between."
   },
@@ -1257,7 +1573,19 @@
     "Baltic Sea",
     "Red Sea",
     "Black Sea",
-    "Caribbean Sea"
+    "Caribbean Sea",
+    "Tasman Sea",
+    "Coral Sea",
+    "Arafura Sea",
+    "Timor Sea",
+    "Sea of Azov",
+    "Azov",
+    "Mediterranean",
+    "Mediterranean Sea",
+    "Caribbean",
+    "Salish Sea",
+    "Solomon Sea",
+    "Bismarck Sea"
    ],
    "reason": "A sea, not a strait."
   },
@@ -1288,9 +1616,65 @@
   {
    "answer": "Strait",
    "aliases": [
-    "Passage"
+    "Passage",
+    "Straight",
+    "Straights"
    ],
    "reason": "That's just the word. There are dozens, so name one."
+  },
+  {
+   "answer": "Cape Horn",
+   "aliases": [
+    "Cape of Good Hope",
+    "Cape York",
+    "Cape York Peninsula",
+    "Wilsons Promontory",
+    "Land's End",
+    "Cape Cod",
+    "Cape Hatteras",
+    "North Cape",
+    "Cape Reinga",
+    "Cape Byron",
+    "Cape Leeuwin"
+   ],
+   "reason": "A headland: land sticking out into the sea, not water running through it."
+  },
+  {
+   "answer": "Torres Strait Islands",
+   "aliases": [
+    "Thursday Island",
+    "Waiben",
+    "Bass Strait Islands",
+    "Flinders Island",
+    "King Island",
+    "Furneaux Group",
+    "Kangaroo Island",
+    "Magnetic Island",
+    "Hinchinbrook Island",
+    "K'gari",
+    "Fraser Island",
+    "Bribie Island",
+    "Maria Island",
+    "Kapiti Island",
+    "D'Urville Island"
+   ],
+   "reason": "Land in or beside a strait, not the water itself."
+  },
+  {
+   "answer": "Gallipoli Peninsula",
+   "aliases": [
+    "Gelibolu",
+    "Anzac Cove"
+   ],
+   "reason": "Land on the Gallipoli peninsula, not water. The Dardanelles would count."
+  },
+  {
+   "answer": "The Straits Times",
+   "reason": "Singapore's newspaper, not a strait."
+  },
+  {
+   "answer": "Straits Settlements",
+   "reason": "A British colony named for the Strait of Malacca. The strait would count."
   }
  ],
  "decoys": [

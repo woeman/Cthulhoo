@@ -13,12 +13,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 ### Tier 1: what most people say (11)
 
 - It
-- The Shining
+- The Shining — Redrum
 - Carrie — Carrie White
 - Misery
 - Pet Sematary — Pet Cemetery | Pet Semetary
 - The Stand — The Stand: The Complete and Uncut Edition | The Stand: Complete and Uncut | The Stand Uncut
-- Cujo
+- Cujo — Cujo the dog
 - Christine
 - 'Salem's Lot — Salem
 - The Green Mile
@@ -76,7 +76,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Black House
 - The Eyes of the Dragon
 - Sleeping Beauties
-- Lisey's Story
+- Lisey's Story — Lisey
 - Four Past Midnight
 - Nightmares & Dreamscapes
 - Everything's Eventual
@@ -172,11 +172,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - My Pretty Pony
 - People, Places and Things
 
-## Refused on purpose (38)
+## Refused on purpose (48)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Children of the Corn | The Lawnmower Man | Quitters, Inc. | Gray Matter | Grey Matter | The Boogeyman | Trucks | The Mangler | Graveyard Shift | Sometimes They Come Back | Survivor Type | The Raft | The Monkey | The Jaunt | 1408 | The Man in the Black Suit | Lunch at the Gotham Cafe | Autopsy Room Four | Battleground | Word Processor of the Gods | Mrs. Todd's Shortcut | Uncle Otto's Truck | Gramma | The Reach | Rainy Season | The Night Flier | Chattery Teeth | Crouch End | Home Delivery | The Cat from Hell | The Ledge | Strawberry Spring | The Man Who Loved Flowers | One for the Road | The Last Rung on the Ladder | Night Surf | I Am the Doorway | Here There Be Tygers | Beachworld | The Reaper's Image | The Wedding Gig | Cain Rose Up | Suffer the Little Children | The End of the Whole Mess | The House on Maple Street | Popsy | Dedication | Sneakers | It Grows on You | The Doctor's Case | The Gingerbread Girl | Premium Harmony | Morality | Summer Thunder | Obits | The Dune | Mute | Harvey's Dream | Stationary Bike | Rest Stop | Herman Wouk Is Still Alive | Mister Yummy | The Little Green God of Agony | The Fifth Step | Willie the Weirdo | Red Screen | The Turbulence Expert | The Answer Man | Two Talented Bastids | The Dreamers | The Things They Left Behind | The Woman in the Room | Big Wheels | Morning Deliveries | The Moving Finger | Blind Willie | Why We're in Vietnam | Heavenly Shades of Night Are Falling | Finn | On Slide Inn Road | Willa | Under the Weather — "A short story, not a book. It's in one of his collections."
+- Children of the Corn | The Lawnmower Man | Quitters, Inc. | Gray Matter | Grey Matter | The Boogeyman | Trucks | The Mangler | Graveyard Shift | Sometimes They Come Back | Survivor Type | The Raft | The Monkey | The Jaunt | 1408 | The Man in the Black Suit | Lunch at the Gotham Cafe | Autopsy Room Four | Battleground | Word Processor of the Gods | Mrs. Todd's Shortcut | Uncle Otto's Truck | Gramma | The Reach | Rainy Season | The Night Flier | Chattery Teeth | Crouch End | Home Delivery | The Cat from Hell | The Ledge | Strawberry Spring | The Man Who Loved Flowers | One for the Road | The Last Rung on the Ladder | Night Surf | I Am the Doorway | Here There Be Tygers | Beachworld | The Reaper's Image | The Wedding Gig | Cain Rose Up | Suffer the Little Children | The End of the Whole Mess | The House on Maple Street | Popsy | Dedication | Sneakers | It Grows on You | The Doctor's Case | The Gingerbread Girl | Premium Harmony | Morality | Summer Thunder | Obits | The Dune | Mute | Harvey's Dream | Stationary Bike | Rest Stop | Herman Wouk Is Still Alive | Mister Yummy | The Little Green God of Agony | The Fifth Step | Willie the Weirdo | Red Screen | The Turbulence Expert | The Answer Man | Two Talented Bastids | The Dreamers | The Things They Left Behind | The Woman in the Room | Big Wheels | Morning Deliveries | The Moving Finger | Blind Willie | Why We're in Vietnam | Heavenly Shades of Night Are Falling | Finn | On Slide Inn Road | Willa | Under the Weather | N. | I Know What You Need | Nona | The Man Who Would Not Shake Hands | The Ten O'Clock People | L.T.'s Theory of Pets | The Road Virus Heads North | That Feeling, You Can Only Say What It Is in French | All That You Love Will Be Carried Away | Ayana | A Very Tight Place | Graduation Afternoon | Batman and Robin Have an Altercation | The Death of Jack Hamilton | In the Deathroom | Luckey Quarter | Sorry, Right Number | You Know They Got a Hell of a Band — "A short story, not a book. It's in one of his collections."
 - Jerusalem's Lot — "A short story in his first collection. A famous novel takes its name from the same town."
 - Stand by Me — "The 1986 film. King's novella has a plainer, grimmer title."
 - It Chapter Two | It 2 — "The second film. The novel is one doorstop of a book."
@@ -206,11 +206,21 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Bird Box — "Josh Malerman's."
 - World War Z — "Max Brooks's."
 - The Secret Garden — "Frances Hodgson Burnett's. King's novella opens with a window first."
-- Coraline — "Neil Gaiman's."
+- Coraline | American Gods | Neverwhere | The Graveyard Book | The Sandman — "Neil Gaiman's."
 - Jaws — "Peter Benchley's."
 - The Amityville Horror — "Jay Anson's."
 - Tabitha King — "His wife, a novelist in her own right."
 - NOS4A2 | Heart-Shaped Box | Horns | The Black Phone | Locke & Key — "Joe Hill's. King's son writes under his own name."
 - It Chapter One — "The 2017 film's title. The book is just It."
 - The Night of the Tiger — "A short story, never gathered into one of his books."
+- Here's Johnny — "Jack Nicholson's ad-lib in Kubrick's film. It isn't in the book."
+- Derry | Derry, Maine | Maine | Bangor | Bangor, Maine — "A place in King's books or life, not a book. Name one set there."
+- Dean Koontz | Koontz | Clive Barker | Anne Rice | Peter Straub | James Herbert | Shirley Jackson | Bram Stoker | Mary Shelley | H. P. Lovecraft | Lovecraft | Edgar Allan Poe | R. L. Stine | Neil Gaiman | Thomas Harris | Ira Levin | William Peter Blatty | Peter Benchley | Josh Malerman | Adam Nevill | Susan Hill | Richard Matheson | Robert Bloch | Max Brooks | Nick Cutter | Ramsey Campbell — "Another author, not a book. Name one of King's."
+- The Call of Cthulhu | At the Mountains of Madness | The Shadow over Innsmouth | The Dunwich Horror | The Colour Out of Space | The Color Out of Space | The Whisperer in Darkness | Necronomicon | Cthulhu — "Lovecraft's, not King's. The deep knows it well."
+- The Tell-Tale Heart | The Fall of the House of Usher | The Pit and the Pendulum | The Masque of the Red Death — "Edgar Allan Poe's, not King's."
+- Goosebumps | Fear Street — "R. L. Stine's, not King's."
+- The Hellbound Heart | Books of Blood | Hellraiser | Weaveworld | Imajica — "Clive Barker's, not King's."
+- The Woman in Black — "Susan Hill's, not King's."
+- The Troop — "Nick Cutter's, not King's, though King said it scared the hell out of him."
+- The Ritual — "Adam Nevill's, not King's."
 - Refused without a reason (near misses of real answers): The Cannibals

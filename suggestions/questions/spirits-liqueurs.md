@@ -6,23 +6,23 @@ Rules: Any type of spirit, such as gin or rum, and any liqueur, by type or by br
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (325 answers)
+## Accepted now (353 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (12)
 
-- Vodka
+- Vodka — Vodka shot | Vodka shots
 - Gin — Mother's ruin | Ginebra
 - Rum — Ron | Rhum
 - Whisky — Whiskey | Uisge beatha | Usquebaugh
-- Tequila — Blanco tequila | Reposado | Añejo | Silver tequila | Gold tequila | Tequila blanco | Tequila reposado | Tequila añejo | Blanco | Plata | Joven | Extra añejo | Cristalino
-- Brandy — Weinbrand | Napoleon brandy
+- Tequila — Blanco tequila | Reposado | Añejo | Silver tequila | Gold tequila | Tequila blanco | Tequila reposado | Tequila añejo | Blanco | Plata | Joven | Extra añejo | Cristalino | Reposado tequila | Añejo tequila | Joven tequila | Tequila shot | Tequila shots
+- Brandy — Weinbrand | Napoleon brandy | Grape brandy
 - Cognac
 - Baileys — Baileys Irish Cream
 - Amaretto — Disaronno | Amaretto di Saronno | Almond liqueur
-- Sambuca — White sambuca | Black sambuca | Molinari
-- Absinthe — Absinth | Green Fairy | La Fée Verte
+- Sambuca — White sambuca | Black sambuca | Molinari | Sambuca Romana | Opal Nera | Sambuca shot
+- Absinthe — Absinth | Green Fairy | La Fée Verte | Absinthe verte | Absinthe blanche | La Bleue
 - Schnapps — Schnaps | Schnap | Snaps
 
 ### Tier 2: common (32)
@@ -32,33 +32,33 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Irish whiskey — Irish whisky | Irish
 - Rye whiskey — Rye | Rye whisky | American rye | Straight rye
 - Single malt — Single malt Scotch | Single malt whisky | Malt whisky | Malt
-- Mezcal — Mescal
+- Mezcal — Mescal | Agave spirit | Mezcal joven | Joven mezcal
 - Ouzo
 - Grappa
 - Calvados
 - Pisco
 - Soju
 - Moonshine — Hooch | White lightning | White dog | White whiskey | Unaged whiskey | New make spirit | New make
-- Kahlúa
+- Kahlúa — Kahlua coffee liqueur
 - Tia Maria
 - Cointreau
-- Grand Marnier
+- Grand Marnier — Grand Marnier Cordon Rouge
 - Triple sec — Orange liqueur
 - Limoncello — Lemoncello | Lemon liqueur | Limoncino | Crema di limoncello | Limoncello cream
-- Jägermeister — Jäger | Jaeger
+- Jägermeister — Jäger | Jaeger | Jäger shot
 - Southern Comfort — SoCo
 - Malibu — Coconut rum | Coconut liqueur
 - Campari
 - Aperol
 - Pimm's — Pimm's No. 1 | Pimm's No. 1 Cup | Pimm's Cup
-- Sloe gin
+- Sloe gin — Sloe
 - Advocaat — Advokaat | Warninks | Egg liqueur | Eggnog liqueur | Eierlikör | Verpoorten
 - Peach schnapps — Archers | Peach liqueur | Peachtree
 - Dark rum — Black rum | Brown rum
 - White rum — Light rum | Silver rum | Clear rum
 - Spiced rum
 - Irish cream — Irish cream liqueur | Cream liqueur
-- Fireball — Fireball whisky | Cinnamon whisky
+- Fireball — Fireball whisky | Cinnamon whisky | Fireball Cinnamon Whisky
 
 ### Tier 3: known to fans (57)
 
@@ -68,7 +68,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Drambuie
 - Frangelico — Hazelnut liqueur
 - Chartreuse — Green Chartreuse | Yellow Chartreuse
-- Bénédictine — DOM Bénédictine
+- Bénédictine — DOM Bénédictine | DOM
 - Midori — Melon liqueur
 - Crème de menthe — Mint liqueur
 - Crème de cassis — Cassis | Blackcurrant liqueur
@@ -79,12 +79,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tennessee whiskey — Tennessee whisky
 - Japanese whisky — Japanese whiskey
 - Canadian whisky — Canadian whiskey | Canadian rye
-- Blended whisky — Blended Scotch | Blended malt | Blended whiskey
+- Blended whisky — Blended Scotch | Blended malt | Blended whiskey | Vatted malt | Blended malt whisky
 - Poitín — Poteen | Potcheen
 - Golden rum — Gold rum | Amber rum
 - Navy rum
 - Overproof rum — Overproof | 151 rum
-- Rhum agricole — Agricole | Agricole rum
+- Rhum agricole — Agricole | Agricole rum | Rum agricole
 - Old Tom gin — Old Tom
 - Genever — Jenever | Geneva | Dutch gin | Hollands | Oude genever | Jonge genever
 - Pink gin — Rhubarb gin | Flavoured gin | Flavored gin | Strawberry gin | Raspberry gin | Blood orange gin | Orange gin | Lemon gin | Cherry gin | Elderflower gin | Gooseberry gin | Blackberry gin | Rose gin | Parma violet gin | Pineapple gin | Passion fruit gin | Grapefruit gin
@@ -94,20 +94,20 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Slivovitz — Slivovice | Śliwowica | Šljivovica | Plum brandy | Slivovica | Zwetschgenwasser | Zwetschgenschnaps | Pflümli
 - Pálinka
 - Rakia — Rakija | Rakiya
-- Eau de vie — Fruit brandy
+- Eau de vie — Fruit brandy | Acquavite | Acquavita
 - Aguardiente
 - Arak
 - Raki — Lion's milk
-- Anisette — Anise liqueur
+- Anisette — Anise liqueur | Aniseed liqueur
 - Pernod
 - Akvavit — Aquavit | Linie aquavit
-- Baijiu — Chinese white liquor | Chinese liquor | Shaojiu
+- Baijiu — Chinese white liquor | Chinese liquor | Shaojiu | Sorghum spirit
 - Shochu
 - Bison grass vodka — Żubrówka | Bison vodka
 - Flavoured vodka — Flavored vodka | Vanilla vodka | Citrus vodka | Lemon vodka | Cherry vodka | Raspberry vodka | Orange vodka | Strawberry vodka | Apple vodka | Peach vodka | Mango vodka | Coconut vodka | Caramel vodka | Salted caramel vodka | Whipped cream vodka | Chocolate vodka | Coffee vodka | Honey vodka | Blackcurrant vodka | Passion fruit vodka | Watermelon vodka | Cucumber vodka | Grapefruit vodka | Lime vodka | Blueberry vodka | Pineapple vodka
 - Coffee liqueur — Licor de café
 - Amarula
-- Galliano
+- Galliano — Galliano Vanilla | Galliano L'Autentico
 - Fernet-Branca — Fernet
 - Amaro — Amaro Nonino | Amaro Lucano
 - Becherovka
@@ -120,9 +120,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Crème de cacao — Chocolate liqueur
 - Angostura bitters — Angostura | Bitters | Aromatic bitters
 
-### Tier 4: obscure (88)
+### Tier 4: obscure (91)
 
-- Grain whisky — Grain whiskey | Single grain
+- Grain whisky — Grain whiskey | Single grain | Single grain whisky
 - Corn whiskey — Corn whisky | Corn liquor
 - Islay whisky — Islay | Islay malt | Islay Scotch
 - Speyside whisky — Speyside | Speyside malt
@@ -132,7 +132,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Demerara rum — Demerara
 - Jamaican rum
 - Marc — Marc de Bourgogne | Marc de Champagne | Pomace brandy
-- Poire Williams — Williamine | Pear brandy | Williams pear brandy
+- Poire Williams — Williamine | Pear brandy | Williams pear brandy | Williams
 - Metaxa — Metaxa 12
 - Brandy de Jerez — Spanish brandy
 - Orujo — Aguardiente de orujo
@@ -210,8 +210,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Skrewball — Peanut butter whiskey
 - Pineau des Charentes — Pineau
 - Nut liqueur
+- B&B — Bénédictine and brandy
+- Potato vodka
+- Rice spirit — Rice liquor
 
-### Tier 5: expert (134)
+### Tier 5: expert (159)
 
 - Singani
 - Tsikoudia
@@ -240,7 +243,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Izarra
 - Suze
 - Salers
-- Amer Picon
+- Amer Picon — Picon | Picon bière
 - Herbsaint
 - Anís — Anis del Mono | Anís seco
 - Xtabentún
@@ -253,7 +256,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Arancello
 - Rompope
 - Ponche crema
-- Bärenjäger
+- Bärenjäger — Bärenfang
 - Kleiner Feigling
 - Apfelkorn
 - Tuaca
@@ -293,7 +296,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Blueberry liqueur — Crème de myrtille | Myrtille
 - Cranberry liqueur
 - Grapefruit liqueur — Crème de pamplemousse | Pamplemousse
-- Pomegranate liqueur
+- Pomegranate liqueur — Pama
 - Brandy liqueur — Cognac liqueur
 - Vodka liqueur
 - Tequila liqueur
@@ -347,22 +350,47 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Peach brandy
 - Blackberry brandy
 - Coffee brandy
+- Bottled-in-bond — Bonded whiskey | Bonded whisky | Bonded bourbon | Bottled-in-bond bourbon
+- Lemon myrtle liqueur
+- Wattleseed liqueur
+- Macadamia liqueur — Macadamia nut liqueur
+- Australian gin
+- Australian rum
+- New Zealand whisky — NZ whisky
+- Australian brandy
+- New Western gin — New Western dry gin | Contemporary gin
+- Barrel-aged gin — Aged gin | Cask-aged gin | Yellow gin
+- Shiraz gin — Bloody Shiraz gin
+- Select Aperitivo
+- Cappelletti
+- Alchermes — Alkermes
+- Sabra
+- Centerbe
+- Gentian liqueur — Gentiane
+- Lozovača — Loza
+- Travarica
+- Horincă
+- Tutovka — Mulberry vodka
+- Oghi
+- Aragh sagi — Aragh saghi
+- Quetsch — Quetsche
+- Comiteco
 
 ### Tier 6: rare jackpots (2)
 
 - Pox
 - Mezcal de pechuga — Pechuga | Pechuga mezcal
 
-## Refused on purpose (20)
+## Refused on purpose (23)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Spirit | Spirits | Liquor | Booze | Alcohol | Hard liquor | Shot | Shots | Ethanol — "Which spirit?"
 - Liqueur | Liqueurs | Likör — "Which liqueur?"
-- Martini — "A cocktail, or a brand of vermouth: neither is a spirit."
-- Mojito | Margarita | Cosmopolitan | Daiquiri | Piña colada | Negroni | Old Fashioned | Manhattan | Long Island Iced Tea | Bloody Mary | Gin and tonic | G&T | Cuba libre | Mai Tai | Sex on the Beach | Espresso Martini | Aperol Spritz | Spritz | White Russian | Black Russian | Tom Collins | Moscow Mule | Caipirinha | Pisco sour | Whisky sour | Sidecar | Snowball | Hot toddy | Eggnog | Grog | Punch | Rum punch | Sangria | Mimosa | Bellini | Kir | Kir Royale | Jägerbomb | Irish coffee | Mint julep | Zombie | Hurricane | Sloe gin fizz | Tequila Sunrise | Screwdriver | Singapore Sling | Rusty Nail | B-52 | Baby Guinness | Grasshopper | Brandy Alexander | Gimlet | Paloma | Dark 'n' Stormy | Rum and Coke | Vodka tonic | Whisky and Coke | Jack and Coke | Sazerac | Aviation | Last Word | Boulevardier | French 75 | Vesper | Gibson | Caipiroska | Pornstar martini | Amaretto sour | Whisky mac | Mudslide | Godfather | Rob Roy | Bramble | Sea Breeze | Woo Woo | Hugo — "A cocktail, not a spirit."
+- Martini | Martini cocktail | Dry martini | Vodka martini — "A cocktail, or a brand of vermouth: neither is a spirit."
+- Mojito | Margarita | Cosmopolitan | Daiquiri | Piña colada | Negroni | Old Fashioned | Manhattan | Long Island Iced Tea | Bloody Mary | Gin and tonic | G&T | Cuba libre | Mai Tai | Sex on the Beach | Espresso Martini | Aperol Spritz | Spritz | White Russian | Black Russian | Tom Collins | Moscow Mule | Caipirinha | Pisco sour | Whisky sour | Sidecar | Snowball | Hot toddy | Eggnog | Grog | Punch | Rum punch | Sangria | Mimosa | Bellini | Kir | Kir Royale | Jägerbomb | Irish coffee | Mint julep | Zombie | Hurricane | Sloe gin fizz | Tequila Sunrise | Screwdriver | Singapore Sling | Rusty Nail | B-52 | Baby Guinness | Grasshopper | Brandy Alexander | Gimlet | Paloma | Dark 'n' Stormy | Rum and Coke | Vodka tonic | Whisky and Coke | Jack and Coke | Sazerac | Aviation | Last Word | Boulevardier | French 75 | Vesper | Gibson | Caipiroska | Pornstar martini | Amaretto sour | Whisky mac | Mudslide | Godfather | Rob Roy | Bramble | Sea Breeze | Woo Woo | Hugo | Cocktail | Cocktails | Mixed drink | Shooter | Shooters | Sake bomb | Soju bomb | Kalimotxo | Calimocho — "A cocktail, not a spirit."
 - Port | Sherry | Madeira | Marsala | Vermouth | Dry vermouth | Sweet vermouth | Lillet | Dubonnet | Cinzano | Noilly Prat | Cocchi Americano | Punt e Mes | Byrrh | Buckfast | Tonic wine | Ginger wine | Stone's | Stone's Ginger Wine | Amontillado | Fino | Oloroso | Manzanilla | Cream sherry | Pedro Ximénez | Tawny port | Ruby port | MD 20/20 | Mad Dog 20/20 | Commandaria | Mavrodaphne | Banyuls — "A fortified wine, not a spirit or a liqueur."
-- Sake | Beer | Wine | Cider | Mead | Perry | Pulque | Makgeolli | Kombucha | Palm wine | Champagne | Prosecco | Huangjiu | Shaoxing wine | Lager | Ale | Stout | Porter | Guinness | IPA | Pilsner | Rosé | Rosé wine | Red wine | White wine | Cava | Rice wine | Chicha | Kumis | Kvass | Tej | Palm toddy | Nihonshu | Tepache | Mulled wine | Glühwein — "Fermented, not distilled, so not a spirit."
+- Sake | Beer | Wine | Cider | Mead | Perry | Pulque | Makgeolli | Kombucha | Palm wine | Champagne | Prosecco | Huangjiu | Shaoxing wine | Lager | Ale | Stout | Porter | Guinness | IPA | Pilsner | Rosé | Rosé wine | Red wine | White wine | Cava | Rice wine | Chicha | Kumis | Kvass | Tej | Palm toddy | Nihonshu | Tepache | Mulled wine | Glühwein | Toddy | Coconut toddy | Malt liquor | Hot sake — "Fermented, not distilled, so not a spirit."
 - Alcopop | Hard seltzer | WKD | Smirnoff Ice | Bacardi Breezer | Premix | Canned cocktail | Ready to drink | White Claw | VK | Four Loko | Mike's Hard Lemonade | Strong Zero | Chuhai | Reef | Truly — "A ready-mixed drink, not a spirit."
 - Smirnoff | Absolut | Grey Goose | Cîroc | Belvedere | Stolichnaya | Stoli | Russian Standard | Ketel One | Tito's | Finlandia | Skyy | Chopin | Glen's | Wyborowa | Sobieski | Koskenkorva | Eristoff | Beluga | Svedka | New Amsterdam | Smirnov | Pinnacle | Crystal Head | Nemiroff — "A brand of vodka, not a type."
 - Gordon's | Tanqueray | Bombay Sapphire | Bombay | Hendrick's | Beefeater | Sipsmith | Monkey 47 | The Botanist | Roku | Whitley Neill | Brockmans | Edinburgh Gin | Warner's | Malfy — "A brand of gin, not a type."
@@ -377,3 +405,6 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Grenadine | Orgeat | Simple syrup | Sugar syrup | Lime cordial | Rose's — "A syrup, not a liqueur."
 - Tonic | Tonic water | Soda water | Ginger ale | Lemonade | Coke | Cola | Ginger beer — "A mixer, not a spirit."
 - Torres | Fundador | Ararat | Emperador | Asbach | Asbach Uralt | St-Rémy | Three Barrels | E&J | Christian Brothers | Paul Masson | Mansion House | Honey Bee | Vecchia Romagna | Stock 84 — "A brand of brandy, not a type."
+- Goon bag | Goon sack | Cask wine | Box wine | Chateau Cardboard — "Cask wine. Fermented, not distilled, and the deep has standards."
+- Bundaberg Rum | Bundaberg | Bundy Rum | Bundy Red | Bundaberg Red — "Queensland's favourite rum, but a brand, not a type. Rum would count."
+- Four Pillars | Four Pillars Gin | Archie Rose | Sullivans Cove | Starward | Hellyers Road | Limeburners | Lark Distillery | Lark Whisky | Never Never | Brookie's | Manly Spirits | Melbourne Gin Company | St Agnes | Beenleigh | Inner Circle | Cardrona | Scapegrace | Bass & Flinders | Hartshorn — "An Australian or New Zealand brand, not a type of spirit. Name what's in the bottle."

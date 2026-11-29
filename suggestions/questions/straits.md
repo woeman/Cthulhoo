@@ -6,7 +6,7 @@ Rules: Any named strait, plus the channels, sounds and passages that do a strait
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (162 answers)
+## Accepted now (205 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -14,7 +14,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - English Channel — The Channel | La Manche
 - Strait of Gibraltar — Gibraltar | Gibraltar Strait | Straits of Gibraltar
-- Bosphorus — Bosporus | Bosphorus Strait | Istanbul Strait | Strait of Istanbul
+- Bosphorus — Bosporus | Bosphorus Strait | Istanbul Strait | Strait of Istanbul | Thracian Bosporus | Thracian Bosphorus | Symplegades | Clashing Rocks | Cyanean Rocks
 - Bering Strait — Bering | Strait of Bering
 - Strait of Hormuz — Hormuz | Ormuz | Hormuz Strait | Straits of Hormuz
 
@@ -23,18 +23,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Strait of Dover — Dover | Pas de Calais | Dover Strait | Straits of Dover
 - Strait of Magellan — Magellan | Magellan Strait | Straits of Magellan
 - Strait of Malacca — Malacca | Melaka Strait | Malacca Strait | Straits of Malacca
-- Dardanelles — Hellespont | Çanakkale Strait | Strait of Çanakkale
-- Strait of Messina — Messina | Stretto di Messina | Messina Strait | Straits of Messina
+- Dardanelles — Hellespont | Çanakkale Strait | Strait of Çanakkale | Çanakkale | Strait of Gallipoli | Gallipoli Strait | Gallipoli
+- Strait of Messina — Messina | Stretto di Messina | Messina Strait | Straits of Messina | Scylla | Charybdis | Scylla and Charybdis | Between Scylla and Charybdis
 - Drake Passage — Drake Strait | Sea of Hoces
-- Bass Strait — Strait of Bass
+- Bass Strait — Strait of Bass | Bass
 - Cook Strait — Raukawa | Te Moana-o-Raukawa | Strait of Cook
 - Torres Strait — Torres | Strait of Torres
 - Solent
-- Bab-el-Mandeb — Bab al-Mandab | Gate of Grief | Gate of Tears | Strait of Bab-el-Mandeb | Bab-el-Mandeb Strait
+- Bab-el-Mandeb — Bab al-Mandab | Gate of Grief | Gate of Tears | Strait of Bab-el-Mandeb | Bab-el-Mandeb Strait | Strait of Mandeb | Mandeb Strait | Mandeb
 - Taiwan Strait — Formosa Strait | Strait of Taiwan
 - Menai Strait — Menai | Afon Menai | Strait of Menai
 
-### Tier 3: known to fans (21)
+### Tier 3: known to fans (22)
 
 - Kerch Strait — Kerch | Cimmerian Bosporus | Strait of Kerch
 - Golden Gate — Golden Gate Strait
@@ -48,8 +48,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - North Channel — Straits of Moyle | Sea of Moyle
 - St George's Channel — Saint George's Channel
 - Pentland Firth
-- Mozambique Channel
-- Korea Strait — Tsushima Strait | Korean Strait | Strait of Korea
+- Mozambique Channel — Strait of Mozambique | Mozambique Strait
+- Korea Strait — Tsushima Strait | Korean Strait | Strait of Korea | Strait of Tsushima | Tsushima
 - Strait of Bonifacio — Bonifacio | Bonifacio Strait | Straits of Bonifacio
 - Beagle Channel
 - Sunda Strait — Strait of Sunda
@@ -57,11 +57,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Straits of Mackinac — Mackinac | Mackinac Strait | Mackinac Straits | Strait of Mackinac
 - Singapore Strait — Strait of Singapore
 - Long Island Sound
+- Turkish Straits — Turkish Strait | Black Sea Straits
 
-### Tier 4: obscure (40)
+### Tier 4: obscure (41)
 
 - Strait of Otranto — Otranto | Otranto Strait | Straits of Otranto
-- Strait of Sicily — Sicilian Channel | Sicily Channel | Strait of Tunis | Sicily Strait | Straits of Sicily
+- Strait of Sicily — Sicilian Channel | Sicily Channel | Strait of Tunis | Sicily Strait | Straits of Sicily | Channel of Sicily
 - Lombok Strait — Strait of Lombok
 - Makassar Strait — Strait of Makassar
 - Palk Strait — Palk | Strait of Palk
@@ -98,10 +99,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ten Degree Channel
 - Nine Degree Channel
 - Eight Degree Channel
-- Corfu Channel
+- Corfu Channel — Corfu Strait | Strait of Corfu
 - Lemaire Channel
+- Great Sandy Strait
 
-### Tier 5: expert (81)
+### Tier 5: expert (122)
 
 - Le Maire Strait — Le Maire | Strait of Le Maire
 - Qiongzhou Strait — Hainan Strait | Strait of Qiongzhou
@@ -128,7 +130,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sound of Sleat
 - Sound of Jura
 - Sound of Harris
-- Kyle Akin
+- Kyle Akin — Kyle of Lochalsh
 - Kvarken — Quark | Merenkurkku
 - Irbe Strait — Strait of Irbe
 - Strait of Gubal — Gubal | Gubal Strait | Straits of Gubal
@@ -180,30 +182,71 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Zanzibar Channel
 - Whitsunday Passage
 - D'Entrecasteaux Channel
-- French Pass
+- French Pass — Te Aumiti
 - Tory Channel
 - Verde Island Passage
 - Ombai Strait — Strait of Ombai
+- Banks Strait
+- Clarence Strait
+- Dundas Strait
+- Apsley Strait
+- Endeavour Strait
+- Prince of Wales Channel
+- Adolphus Channel
+- Great North East Channel
+- Hinchinbrook Channel
+- Mercury Passage
+- Franklin Sound
+- Pumicestone Passage
+- Rangitoto Channel
+- Tamaki Strait
+- Colville Channel
+- Cradock Channel
+- Jellicoe Channel
+- The Rip — Port Phillip Heads
+- Alas Strait
+- Sape Strait
+- Wetar Strait
+- Bangka Strait
+- Prince of Wales Strait
+- Malta Channel
+- Spithead
+- Nemuro Strait
+- Balintang Channel
+- Babuyan Channel
+- Balabac Strait
+- Mindoro Strait
+- Basilan Strait
+- Dixon Entrance
+- Vineyard Sound
+- Nantucket Sound
+- Northeast Providence Channel — NE Providence Channel
+- Northwest Providence Channel — NW Providence Channel
+- St. Clair River — Saint Clair River
+- St. Marys River — Saint Marys River
+- Kafireas Strait — Cavo Doro | Kafireas
+- Mykale Strait — Mycale Strait | Strait of Mycale
+- Chios Strait — Strait of Chios
 
 ### Tier 6: rare jackpots (2)
 
 - Corryvreckan — Gulf of Corryvreckan | Strait of Corryvreckan | Corryvreckan Whirlpool
 - Euripus Strait — Euripus | Evripos | Euripos | Strait of Euripus
 
-## Refused on purpose (26)
+## Refused on purpose (31)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Suez Canal | Panama Canal | Kiel Canal | Corinth Canal | Manchester Ship Canal | Erie Canal | Grand Canal | Caledonian Canal | Canal du Midi | Welland Canal | Saint Lawrence Seaway — "A canal, dug by people, not a strait."
-- Gulf of Mexico | Gulf of America | Persian Gulf | Arabian Gulf | Gulf of Aden | Gulf of Oman | Gulf of Aqaba | Gulf of Suez | Gulf of Finland | Gulf of Bothnia | Gulf of Riga | Gulf of Thailand | Gulf of Guinea | Gulf of California | Gulf of Carpentaria | Gulf of Saint Lawrence | Gulf of Paria | Gulf of Corinth | Gulf of Tonkin | Gulf of Alaska | Gulf of Maine | Gulf of Mannar — "A gulf, open to the sea at one end, not a strait."
-- Bay of Biscay | Bay of Bengal | Hudson Bay | Baffin Bay | Bay of Fundy | Chesapeake Bay | Botany Bay | Bay of Naples | Bay of Pigs | Cardigan Bay | Morecambe Bay | Tokyo Bay | San Francisco Bay | Galway Bay | Plymouth Sound | Palk Bay — "A bay, open to the sea at one end, not a strait."
+- Gulf of Mexico | Gulf of America | Persian Gulf | Arabian Gulf | Gulf of Aden | Gulf of Oman | Gulf of Aqaba | Gulf of Suez | Gulf of Finland | Gulf of Bothnia | Gulf of Riga | Gulf of Thailand | Gulf of Guinea | Gulf of California | Gulf of Carpentaria | Gulf of Saint Lawrence | Gulf of Paria | Gulf of Corinth | Gulf of Tonkin | Gulf of Alaska | Gulf of Maine | Gulf of Mannar | Spencer Gulf | Gulf St Vincent | Gulf of St Vincent | Hauraki Gulf | Van Diemen Gulf | Joseph Bonaparte Gulf | Exmouth Gulf — "A gulf, open to the sea at one end, not a strait."
+- Bay of Biscay | Bay of Bengal | Hudson Bay | Baffin Bay | Bay of Fundy | Chesapeake Bay | Botany Bay | Bay of Naples | Bay of Pigs | Cardigan Bay | Morecambe Bay | Tokyo Bay | San Francisco Bay | Galway Bay | Plymouth Sound | Palk Bay | Biscay | Port Phillip Bay | Port Phillip | Sydney Harbour | Port Jackson | Moreton Bay | Jervis Bay | Shark Bay | Great Australian Bight | The Bight | Ha Long Bay — "A bay, open to the sea at one end, not a strait."
 - Firth of Forth | Moray Firth | Firth of Clyde | Solway Firth | Firth of Tay | Thames Estuary | Severn Estuary | Humber | Humber Estuary | River Plate | Río de la Plata | The Wash — "An estuary, not a strait."
 - Bristol Channel — "An inlet, open to the sea at one end, not a strait."
 - Puget Sound — "A deep inlet, open to the sea at one end. Its strait would count."
-- Prince William Sound | Pamlico Sound | Howe Sound — "Really an inlet or a lagoon, not a strait."
+- Prince William Sound | Pamlico Sound | Howe Sound | Queen Charlotte Sound | Tōtaranui | Marlborough Sounds | Pelorus Sound — "Really an inlet or a lagoon, not a strait."
 - Milford Sound | Doubtful Sound | Piopiotahi — "A fjord, open to the sea at one end, not a strait."
 - Northwest Passage | Northeast Passage | Northern Sea Route | Inside Passage — "A route that threads through many straits, not a strait itself."
-- Pillars of Hercules | Rock of Gibraltar — "The headlands on either side of the strait, not the water between."
+- Pillars of Hercules | Rock of Gibraltar | Gibraltar Rock | Mount Calpe | Calpe | Jebel Musa | Abyla — "The headlands on either side of the strait, not the water between."
 - Isthmus of Panama | Isthmus of Suez | Isthmus of Corinth | Isthmus of Kra | Isthmus — "The opposite of a strait: a neck of land between two seas."
 - Channel Tunnel | Eurotunnel — "A tunnel beneath the water, not the water itself."
 - Channel Islands — "Islands in the Channel, not a channel."
@@ -212,10 +255,15 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Strait of Anián | Anian Strait — "A half-legendary strait on old maps. The real one was sailed by Dezhnev in 1648, and later named after Bering."
 - Dire Straits — "A band, named after a tight spot rather than a stretch of sea."
 - Adam's Bridge | Ram Setu | Rama's Bridge — "A chain of shoals and islets between India and Sri Lanka, not a strait."
-- Irish Sea | Celtic Sea | North Sea | Baltic Sea | Red Sea | Black Sea | Caribbean Sea — "A sea, not a strait."
+- Irish Sea | Celtic Sea | North Sea | Baltic Sea | Red Sea | Black Sea | Caribbean Sea | Tasman Sea | Coral Sea | Arafura Sea | Timor Sea | Sea of Azov | Azov | Mediterranean | Mediterranean Sea | Caribbean | Salish Sea | Solomon Sea | Bismarck Sea — "A sea, not a strait."
 - Scapa Flow — "A great natural harbour in Orkney, not a strait."
 - Niagara River — "A river, waterfall and all, not a strait."
 - Shatt al-Arab | Arvand Rud — "A river, formed where the Tigris and Euphrates meet, not a strait."
 - Hudson River | Thames | River Thames | Mississippi — "A river, and a real one, not a strait."
-- Strait | Passage — "That's just the word. There are dozens, so name one."
+- Strait | Passage | Straight | Straights — "That's just the word. There are dozens, so name one."
+- Cape Horn | Cape of Good Hope | Cape York | Cape York Peninsula | Wilsons Promontory | Land's End | Cape Cod | Cape Hatteras | North Cape | Cape Reinga | Cape Byron | Cape Leeuwin — "A headland: land sticking out into the sea, not water running through it."
+- Torres Strait Islands | Thursday Island | Waiben | Bass Strait Islands | Flinders Island | King Island | Furneaux Group | Kangaroo Island | Magnetic Island | Hinchinbrook Island | K'gari | Fraser Island | Bribie Island | Maria Island | Kapiti Island | D'Urville Island — "Land in or beside a strait, not the water itself."
+- Gallipoli Peninsula | Gelibolu | Anzac Cove — "Land on the Gallipoli peninsula, not water. The Dardanelles would count."
+- The Straits Times — "Singapore's newspaper, not a strait."
+- Straits Settlements — "A British colony named for the Strait of Malacca. The strait would count."
 - Refused without a reason (near misses of real answers): Iran | Tirana

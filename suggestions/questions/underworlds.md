@@ -6,16 +6,16 @@ Rules: Any realm of the dead, heaven, hell or paradise from myth, folklore or re
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (200 answers)
+## Accepted now (212 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (8)
 
 - Heaven — Kingdom of Heaven | Heavens | Pearly Gates | Heavenly Kingdom | Kingdom come | Gates of Heaven | Kingdom of God | Heaven's gate | Glory | Gloryland | Shamayim | Caelum | Himmel | Cielo | Tengoku | Tiantang | Cheonguk | Thiên đường
-- Hell — Inferno | Hellfire | Fire and brimstone | Gates of Hell | Nine circles of hell | Circles of Hell | Pit of Hell | The Pit | Perdition | Hellmouth | Mouth of Hell | Infernus | Hölle | Enfer | Peklo | Pekel | Pakao
-- Purgatory — Purgatorio | Mount Purgatory | Purgatorium
-- Hades — House of Hades | Realm of Hades | Aides | Haides | Greek underworld
+- Hell — Inferno | Hellfire | Fire and brimstone | Gates of Hell | Nine circles of hell | Circles of Hell | Pit of Hell | The Pit | Perdition | Hellmouth | Mouth of Hell | Infernus | Hölle | Enfer | Peklo | Pekel | Pakao | Dante's Inferno | Dante's Hell | Nine Circles
+- Purgatory — Purgatorio | Mount Purgatory | Purgatorium | Purgatory Mountain | Mountain of Purgatory
+- Hades — House of Hades | Realm of Hades | Aides | Haides | Greek underworld | Hadestown | Hades realm
 - Valhalla — Valhöll | Walhalla | Hall of the Slain | Valhall | Odin's hall | Hall of Odin | Viking heaven | Norse heaven
 - Elysium — Elysian Fields | Elysian Plain | Elysion | Fields of Elysium | Champs Élysées | Greek heaven
 - Paradise — Paradiso | Earthly Paradise
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 2: common (20)
 
-- Tartarus — Tartaros | Fields of Punishment | Greek hell
+- Tartarus — Tartaros | Fields of Punishment | Greek hell | Tantalus
 - Asphodel Meadows — Asphodel Fields | Fields of Asphodel | Asphodel Plain | Asphodel | Plain of Asphodel
 - Hel — Helheim | Hel's realm | Hela | Helheimr | Éljúðnir | Hel's hall | Norse underworld | Norse hell
 - Duat — Tuat | Dwat | Amduat | Egyptian underworld | Kingdom of Osiris | Realm of Osiris
@@ -32,10 +32,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mictlan — Chicunamictlan | Aztec underworld | Mictlan Opochcalocan
 - Sheol — Sheoul
 - Gehenna — Gehinnom | Gehinom | Gehenom | Valley of Hinnom | Gei Hinnom | Jewish hell
-- Jannah — Janna | Jannat | Al-Jannah | Behesht | Jennet | Cennet | Islamic paradise | Islamic heaven
+- Jannah — Janna | Jannat | Al-Jannah | Behesht | Jennet | Cennet | Islamic paradise | Islamic heaven | Jannat al-Khuld
 - Jahannam — Jahanam | Jehannam | Jahannum | Jahannem | Cehennem | Johannam | An-Nar | Al-Nar | Islamic hell | Dozakh | Duzakh
 - Naraka — Narakam | Niraya | Narakaloka | Narka | Naraku | Hell realm | Naraka realm | Hindu hell | Buddhist hell
-- Svarga — Swarga | Swarg | Svarg | Svargaloka | Swargalok | Swarglok | Indraloka | Amaravati | Devaloka | Indra's heaven | Deva realm | God realm | Surag | Hindu heaven
+- Svarga — Swarga | Swarg | Svarg | Svargaloka | Swargalok | Swarglok | Indraloka | Amaravati | Devaloka | Indra's heaven | Deva realm | God realm | Surag | Hindu heaven | Heaven realm
 - Yomi — Yomi-no-kuni | Yomotsu-kuni | Land of Yomi | Japanese underworld
 - Tír na nÓg — Land of Youth | Tír na hÓige | Land of the Young | Country of the Young
 - Avalon — Isle of Avalon | Ynys Afallon | Insula Avallonis | Isle of Apples | Avallon
@@ -51,9 +51,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fólkvangr — Folkvang | Fólkvangar | Sessrúmnir | Freyja's field | Freyja's hall
 - Niflheim — Niflhel | Niflheimr | Nifelheim | Niflheimur
 - Annwn — Annwfn | Annwyn | Annwvyn | Welsh otherworld
-- Mag Mell — Magh Meall | Plain of Delight | Mag Meld | Moy Mell | Tír na mBeo | Land of the Living
-- Otherworld — Celtic Otherworld | Irish Otherworld | Fairyland | Elfland | Elfame | Elphame | Faerie | Land of Faerie | Fairy realm
-- Irkalla — Kur | Arallu | Kigal | Kurnugi | Kurnugea | Ersetu | Land of No Return | Mesopotamian underworld | Babylonian underworld | Sumerian underworld
+- Mag Mell — Magh Meall | Plain of Delight | Mag Meld | Moy Mell | Tír na mBeo | Land of the Living | Mag Mor
+- Otherworld — Celtic Otherworld | Irish Otherworld | Fairyland | Elfland | Elfame | Elphame | Faerie | Land of Faerie | Fairy realm | Sídhe
+- Irkalla — Kur | Arallu | Kigal | Kurnugi | Kurnugea | Ersetu | Land of No Return | Mesopotamian underworld | Babylonian underworld | Sumerian underworld | Arali
 - Abraham's bosom — Bosom of Abraham | Abraham's side
 - Lake of fire — Lake of fire and brimstone | Lake of burning sulphur | Lake of burning sulfur
 - Seventh heaven — Seven heavens | Arabot | Araboth
@@ -62,7 +62,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Vaikuntha — Vaikunth | Vaikunta | Vaikuntham | Vishnuloka | Vaikunth Dham
 - Patala — Pathala | Paatal | Patal Lok | Patalaloka | Paatal Lok | Patal
 - Pure Land — Sukhavati | Western Paradise | Gokuraku | Jodo | Land of Bliss | Western Pure Land | Amitabha's Pure Land | Jile Shijie | Jile Jingtu | Land of Ultimate Bliss | Gokuraku Jōdo
-- Bardo — Bardo state | Intermediate state | Antarabhava
+- Bardo — Bardo state | Intermediate state | Antarabhava | Tibetan Bardo
 - Diyu — Ti-yu | Chinese hell | Ten Courts of Hell | Ten Courts of Yama | Yinjian | Difu | Eighteen levels of hell | Eighteen Hells | Chinese underworld
 - Huangquan — Yellow Springs | Huang-ch'üan | Nine Springs | Jiuquan
 - Jigoku — Japanese hell
@@ -75,7 +75,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Davy Jones's Locker — Davy Jones' Locker | Davy Jones | Davey Jones's Locker
 - Moksha — Mukti | Kaivalya
 
-### Tier 4: obscure (54)
+### Tier 4: obscure (55)
 
 - Avernus — Lake Avernus | Averno
 - Orcus — Orkos
@@ -100,7 +100,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sach Khand — Realm of Truth
 - Avīci — Avichi | Abi | Abi Jigoku
 - Tushita — Tusita | Tosotsuten | Tushita heaven
-- Preta realm — Realm of hungry ghosts | Preta-loka | Gaki-dō | Hungry ghost realm
+- Preta realm — Realm of hungry ghosts | Preta-loka | Gaki-dō | Hungry ghost realm | Preta | Pretas | Hungry ghosts | Hungry ghost | Gaki
 - Meido — Meifu
 - Tokoyo — Tokoyo no Kuni | Eternal Land
 - Youdu — Yu-tu | Dark Capital | Youdu City
@@ -131,8 +131,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hy-Brasil — Brasil Island | O'Brasil
 - Penglai — Mount Penglai | Hōrai
 - Astral plane — Astral realm | Astral world
+- Te Rēinga — Rēinga | Te Rerenga Wairua | Rerenga Wairua | Cape Reinga
 
-### Tier 5: expert (88)
+### Tier 5: expert (99)
 
 - Leuke — White Island | Leuce
 - Field of Offerings — Sekhet-Hetepet | Sekhet Hetep | Field of Hetep
@@ -185,7 +186,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sindri — Sindri's hall | Hall of Sindri | Niðafjöll | Niðavellir
 - Devachan
 - Abhá Kingdom — Kingdom of Abha
-- Cocytus — Kokytos | Cocito | Judecca | Giudecca
+- Cocytus — Kokytos | Cocito | Judecca | Giudecca | Caina | Antenora | Ptolomea | Tolomea
 - Asura realm — Asuraloka | Shuradō | Titan realm | Demigod realm
 - Kamaloka
 - Atala
@@ -222,20 +223,31 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jannat al-Ma'wa — Jannatul Mawa | Garden of Refuge
 - Jannat an-Na'im — Jannatul Naeem | Jannat al-Naim | Gardens of Delight
 - Dar as-Salam — Dar al-Salam | Darussalam | Abode of Peace | Home of Peace
+- Kibu
+- Salefe'e
+- Bulu
+- Murimuria
+- Mosima
+- Urdhva Loka
+- Adho Loka
+- Ildathach — Tír Ildathach | Many-Coloured Land | Many-Colored Land
+- Rohutu — Rohutu Noanoa
+- Tlillan-Tlapallan
+- Waieruwar
 
 ### Tier 6: rare jackpots (2)
 
 - Tech Duinn — House of Donn | Teach Duinn | Tech nDuinn | Teach Dhoinn | Donn's house | Bull Rock
 - Hamistagan — Hamestagan | Hammistagan | Misvan Gatu | Hamistakan
 
-## Refused on purpose (28)
+## Refused on purpose (40)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Afterlife | Life after death | Underworld | Netherworld | Land of the dead | Realm of the dead | World of the dead | Next world | Beyond | Great beyond | Other side | Hereafter | Spirit realm | Kingdom of the dead | Land of the ancestors | Ancestral realm | Lower world | Spirit land | City of the dead — "Which one? Name a particular afterlife."
-- Anubis | Osiris | Pluto | Persephone | Yama | Ereshkigal | Nergal | Mictlantecuhtli | Charon | Cerberus | Meng Po | Yanluo | Izanami | Grim Reaper | Death | Satan | Lucifer | Devil | Thanatos | Odin | Freyja | Arawn | Donn | Tuoni | Sedna | Saint Peter | Minos | Ammit | Valkyrie | Angel of Death | Azrael | Malik | Shinigami | Enma | Hine-nui-te-pō | Shiva | Ankou | Dis Pater | Baron Samedi | Hermes | Hecate | Supay | Ah Puch | Veles | Morana | Erlik | Mot | Santa Muerte | Yamraj | Yamaraja | King Yama | Yanluo Wang | Yan Wang | Enma Daiō | Reaper | Psychopomp — "Someone, not somewhere. Name the realm itself."
-- Styx | River Styx | Lethe | Acheron | Phlegethon | Sanzu River | Vaitarani | Gjöll | Hubur | Wangchuan | River of Forgetfulness | Naihe River | Sanzu-no-kawa | Smorodina — "A river of the dead, rather than the realm it runs through."
-- Chinvat Bridge | Chinvat | As-Sirat | Sirat | Naihe Bridge | Gjallarbrú | Kalinov Bridge | Kalinov most — "A bridge the dead must cross, rather than the realm itself."
+- Afterlife | Life after death | Underworld | Netherworld | Land of the dead | Realm of the dead | World of the dead | Next world | Beyond | Great beyond | Other side | Hereafter | Spirit realm | Kingdom of the dead | Land of the ancestors | Ancestral realm | Lower world | Spirit land | City of the dead | Afterworld — "Which one? Name a particular afterlife."
+- Anubis | Osiris | Pluto | Persephone | Yama | Ereshkigal | Nergal | Mictlantecuhtli | Charon | Cerberus | Meng Po | Yanluo | Izanami | Grim Reaper | Death | Satan | Lucifer | Devil | Thanatos | Odin | Freyja | Arawn | Donn | Tuoni | Sedna | Saint Peter | Minos | Ammit | Valkyrie | Angel of Death | Azrael | Malik | Shinigami | Enma | Hine-nui-te-pō | Shiva | Ankou | Dis Pater | Baron Samedi | Hermes | Hecate | Supay | Ah Puch | Veles | Morana | Erlik | Mot | Santa Muerte | Yamraj | Yamaraja | King Yama | Yanluo Wang | Yan Wang | Enma Daiō | Reaper | Psychopomp | Hunahpu | Xbalanque | Hero Twins | Beelzebub | Mephistopheles | Mephisto | Demon | Demons | Ghost | Ghosts | Hypnos | Nyx | Rhadamanthus | Aeacus | Orpheus | Eurydice | Sisyphus | Danaids | Tityos | Garmr | Modgud | Ngurunderi — "Someone, not somewhere. Name the realm itself."
+- Styx | River Styx | Lethe | Acheron | Phlegethon | Sanzu River | Vaitarani | Gjöll | Hubur | Wangchuan | River of Forgetfulness | Naihe River | Sanzu-no-kawa | Smorodina | Sanzu — "A river of the dead, rather than the realm it runs through."
+- Chinvat Bridge | Chinvat | As-Sirat | Sirat | Naihe Bridge | Gjallarbrú | Kalinov Bridge | Kalinov most | Bridge of Helplessness | Bridge of Forgetfulness — "A bridge the dead must cross, rather than the realm itself."
 - Ragnarök | Judgement Day | Day of Judgement | Last Judgement | Apocalypse | Rapture | End of days | Qiyamah — "An end of days, rather than a place."
 - Reincarnation | Samsara | Rebirth | Transmigration | Metempsychosis — "Coming back, rather than going somewhere."
 - Six Realms | Six paths | Rokudō — "All six at once, and two of them are the world of the living. Name one of the others."
@@ -244,8 +256,8 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Cemetery | Graveyard | Grave | Tomb | Necropolis | Catacombs | Crypt | Mausoleum | Valley of the Kings | Pyramids — "Where the dead are laid, rather than where they go."
 - The Good Place | The Bad Place | Medium Place — "Invented for the TV series of that name."
 - Sovngarde — "Invented for the Skyrim video game."
-- Valinor | Undying Lands | Halls of Mandos | Mandos | Middle-earth — "Invented by Tolkien for his Middle-earth books."
-- Aslan's Country | Narnia — "Invented by C. S. Lewis for his Narnia books."
+- Valinor | Undying Lands | Halls of Mandos | Mandos | Middle-earth | Mordor | Mines of Moria | Paths of the Dead | Barrow-downs — "Invented by Tolkien for his Middle-earth books."
+- Aslan's Country | Narnia | Shadowlands — "Invented by C. S. Lewis for his Narnia books."
 - Nangiyala | Nangilima — "Invented by Astrid Lindgren for The Brothers Lionheart."
 - R'lyeh | Dreamlands | K'n-yan | N'kai | Yuggoth | Kadath — "From H. P. Lovecraft's stories, not from any myth or religion."
 - Olympus | Mount Olympus | Takamagahara — "Where the gods live, rather than the dead."
@@ -257,4 +269,16 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Shadow Realm — "Invented for Yu-Gi-Oh!"
 - Sto-vo-kor | Gre'thor — "Invented for Star Trek, as the Klingon afterlife."
 - Neverland — "Invented by J. M. Barrie for Peter Pan."
+- Popol Vuh | Garuda Purana — "A sacred text that maps the afterlife, not the place itself. Name a realm in it."
+- Yggdrasil | World Tree — "The world tree, not a world of the dead. Hel lies beneath its roots."
+- Ginnungagap — "The void before creation, not a home for the dead."
+- The Upside Down — "Invented for Stranger Things."
+- Phantom Zone — "Invented for the Superman comics."
+- The Sunken Place — "Invented for the film Get Out."
+- Silent Hill — "Invented for the Silent Hill games."
+- Azkaban | Hogsmeade — "Invented for the Harry Potter books."
+- Wonderland — "Invented by Lewis Carroll for Alice."
+- Land of Oz | Oz | Emerald City — "Invented by L. Frank Baum."
+- Land of the Remembered — "Invented for Pixar's Coco, though the Day of the Dead is real."
+- Undertale — "A video game. Its Underground was invented for it."
 - Refused without a reason (near misses of real answers): Tokyo | Hawaii | Luke

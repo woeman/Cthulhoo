@@ -6,7 +6,7 @@ Rules: Any language made up on purpose: for the world, for fiction or as an expe
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (118 answers)
+## Accepted now (143 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - High Valyrian — Valyrian
 - Na'vi
 - Newspeak
-- Simlish
+- Simlish — Sim speak
 - Parseltongue
 - Minionese — Minion | Minion language | Minions | Minion speak
 
@@ -31,10 +31,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Sindarin — Grey-elven | Grey Elvish | Noldorin
 - Toki Pona
-- Volapük
+- Volapük — Volapük Nulik | Reformed Volapük
 - Ido
 - Lojban
-- Nadsat
+- Nadsat — Nadsat slang
 - Dovahzul — Dragon language | Dragon tongue | Thu'um
 - Huttese
 - Vulcan — Golic Vulcan | Vulcanian
@@ -58,24 +58,24 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mando'a — Mandalorian
 - Shyriiwook — Wookiee | Wookieespeak | Wookiee language
 - Atlantean
-- Kryptonian
-- Gallifreyan
+- Kryptonian — Kryptonese
+- Gallifreyan — Old High Gallifreyan
 - Hylian
 - Chakobsa — Fremen
 - Interslavic — Medžuslovjansky
 
-### Tier 5: expert (73)
+### Tier 5: expert (98)
 
 - Lingua Franca Nova — Elefen | LFN
 - Kotava
 - Balaibalan
 - Ro
 - aUI
-- Real Character — Philosophical language | Wilkins's philosophical language | John Wilkins's language
+- Real Character — Philosophical language | Wilkins's philosophical language | John Wilkins's language | Wilkins' language | Wilkins's language
 - Ars signorum — Dalgarno's language
 - Characteristica universalis — Universal characteristic
 - Idiom Neutral
-- Latino sine flexione — Interlingua de Peano
+- Latino sine flexione — Interlingua de Peano | Peano's Interlingua
 - Slovio
 - Sambahsa
 - Globasa
@@ -123,7 +123,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - R'lyehian
 - Aklo
 - Tamarian
-- Furbish
+- Furbish — Furby language
 - Astapori Valyrian — Low Valyrian
 - Galactic Basic
 - Jawaese — Jawa
@@ -139,6 +139,31 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Gnommish
 - Logopandecteision
 - Pandunia
+- Rohirric
+- Ilaksh
+- Signuno
+- Mundolinco
+- Mondial
+- Spokil
+- Romanid
+- Neo
+- Uropi
+- Arcaicam Esperantom
+- Unish
+- Ferengi
+- Hardic
+- Draconic
+- Damin
+- Lincos — Lingua cosmica
+- Bolak — Blue language | Langue bleue
+- Old Tongue
+- Droidspeak
+- Cityspeak — Blade Runner Cityspeak
+- Gungan — Gunganese | Gungan Basic
+- Heptapod B — Heptapod | Heptapod A | Heptapod language
+- Smurfish — Smurf language | Smurf
+- Australasian Signed English — Signed English | Australian Signed English
+- Key Word Sign — Key Word Sign Australia | KWS
 
 ### Tier 6: rare jackpots (3)
 
@@ -146,23 +171,23 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kobaïan
 - Utopian
 
-## Refused on purpose (26)
+## Refused on purpose (32)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Pig Latin | Ubbi Dubbi | Verlan | Back slang | Javanais | Double Dutch | Tutnese | Opish | Gibberish | Leet | Leetspeak | Al Bhed — "A game or cipher played on another language, not a language of its own."
-- Rhyming slang | Cockney rhyming slang | Polari | Thieves' cant | Text speak | Slang — "Slang laid over English, not an invented language."
+- Pig Latin | Ubbi Dubbi | Verlan | Back slang | Javanais | Double Dutch | Tutnese | Opish | Gibberish | Leet | Leetspeak | Al Bhed | Ubbese | Opposite language | 1337 — "A game or cipher played on another language, not a language of its own."
+- Rhyming slang | Cockney rhyming slang | Polari | Thieves' cant | Text speak | Slang | Cant — "Slang laid over English, not an invented language."
 - Cockney — "A real dialect of London, not an invented one."
 - Shelta — "A real language of Irish Travellers, not an invented one."
-- Pidgin | Creole | Tok Pisin | Bislama | Pidgin English | Haitian Creole — "Pidgins and creoles grow up naturally, not by design."
+- Pidgin | Creole | Tok Pisin | Bislama | Pidgin English | Haitian Creole | Kriol | Australian Kriol | Torres Strait Creole | Yumplatok | Chinook Jargon — "Pidgins and creoles grow up naturally, not by design."
 - Spanglish | Franglais | Hinglish | Denglisch | Taglish | Singlish — "A natural mix of two languages, not an invented one."
 - Hebrew | Modern Hebrew — "Revived, not invented: Hebrew has been read and prayed in for about three thousand years."
-- Nynorsk | Landsmål | Rumantsch Grischun | Euskara Batua — "A written standard built from real dialects, not an invented language."
+- Nynorsk | Landsmål | Rumantsch Grischun | Euskara Batua | Bokmål | Høgnorsk — "A written standard built from real dialects, not an invented language."
 - Latin — "Real, if dead: the Romans spoke it."
 - Sanskrit | Ancient Greek | Old English | Sumerian — "A real language that grew up naturally, not an invented one."
-- Python | Java | JavaScript | C++ | HTML | COBOL | Fortran | BASIC | Rust | Ruby | Perl | SQL | Lisp | Scratch | Programming language | Code — "A programming language. Invented, but for computers, not people."
+- Python | Java | JavaScript | C++ | HTML | COBOL | Fortran | BASIC | Rust | Ruby | Perl | SQL | Lisp | Scratch | Programming language | Code | C | C# | Swift | Kotlin | PHP — "A programming language. Invented, but for computers, not people."
 - Morse code | Morse | Binary | Semaphore | Braille | Enigma | Cipher | Pigpen — "A code for spelling out letters, not a language."
-- Tengwar | Cirth | Sarati — "Tolkien's Elvish alphabet, not a language."
+- Tengwar | Cirth | Sarati | Elvish script | Elvish alphabet — "Tolkien's Elvish alphabet, not a language."
 - Aurebesh — "The Star Wars alphabet, not a language."
 - Sign language — "Which one? Most grew up naturally, but a few were designed."
 - British Sign Language | BSL | American Sign Language | ASL | Auslan | Nicaraguan Sign Language — "A natural language that grew up among deaf people, not an invented one."
@@ -175,4 +200,10 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Doublespeak — "Evasive talk, not a language. The word blends two of Orwell's coinages."
 - Wingdings — "A font of symbols, not a language."
 - Conlang | Constructed language | Artificial language | Invented language | Fictional language | Made-up language | Auxiliary language | International language | Universal language — "Which one? Name a particular language."
-- Lingua franca | Sabir — "A trading tongue that grew up in Mediterranean ports, not one made on purpose."
+- Lingua franca | Sabir | Mediterranean Lingua Franca — "A trading tongue that grew up in Mediterranean ports, not one made on purpose."
+- Doublethink — "A habit of mind from Nineteen Eighty-Four, not a language. Newspeak would count."
+- Strine | Aussie English | Australian English | Strayan | Ocker — "Australian English, spelt the way it sounds. Real, not invented."
+- Zamenhof | L. L. Zamenhof | Ludwik Zamenhof | Tolkien | J. R. R. Tolkien | David J. Peterson | David Peterson | Marc Okrand | Paul Frommer | Schleyer | Johann Martin Schleyer — "A person who made languages, not a language. Name one they made."
+- Shorthand | Pitman | Pitman shorthand | Gregg shorthand | Teeline — "A quick way to write a language down, not a language of its own."
+- Hangul | Hangeul | Shavian | Shavian alphabet | Deseret alphabet | Deseret | Quikscript | Unifon | Initial Teaching Alphabet | ITA | Visible Speech | Cherokee syllabary | N'Ko | Adlam | Glagolitic | Cyrillic | Runes | Futhark | Ogham — "An alphabet invented for a real language, not a language itself."
+- Babel fish | Universal translator | Rosetta Stone | Duolingo — "A way across languages, not a language itself."

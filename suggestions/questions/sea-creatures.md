@@ -6,7 +6,7 @@ Rules: Any animal that lives in the sea or the ocean, by its everyday name or it
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (2073 answers)
+## Accepted now (2079 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -15,7 +15,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Shark — Sharks | Great white | Great white shark | White shark | Hammerhead | Tiger shark | Bull shark | Shark fish | White pointer | Carcharodon | Carcharodon carcharias | Hammerhead Shark | Sphyrna | Galeocerdo | Galeocerdo cuvier | Zambezi shark | Carcharhinus leucas | White death | Great white pointer | Sphyrnidae | Tiger | Bull | Lake Nicaragua shark | Nicaragua shark | Bullie | River whaler
 - Whale — Whales | Blue whale | Humpback | Humpback whale | Sperm whale | Blue | Sibbald's rorqual | Sulphur-bottom | Sulphur-bottom whale | Balaenoptera musculus | Blue wail | Migaloo | Megaptera novaeangliae | Megaptera | Humphrey | Humpy | Humpie | Cachalot | Moby Dick | Sperm | Physeter macrocephalus | Spermaceti whale | Mocha Dick | Moby | Monstro | Physeter
 - Dolphin — Dolphins | Bottlenose dolphin | Porpoise | Delfin | Delphin | Dolfin | Dholphin | Olphin | Bottle-nosed Dolphin | Common Bottlenose Dolphin | Flipper | Bottlenose | Tursiops truncatus | Tursiops | Fungie | Moko | Monkey Mia dolphin | Port River dolphin | Bunbury dolphin | Porpoises | Porpus | Porpose
-- Octopus — Octopuses | Octopi | Octopusses | Octopodes | Octopod | Devil fish | Pulpo | Polpo | Tako | Octopoda | Occy | Occie | Baby octopus
+- Octopus — Octopuses | Octopi | Octopusses | Octopodes | Octopod | Devil fish | Pulpo | Polpo | Tako | Octopoda | Occy | Occie | Baby octopus | Moscardini | Pieuvre | Poulpe | Wheke
 - Fish — Fishes
 - Jellyfish — Jellies | Box jellyfish | Bluebottle | Portuguese man o' war | Man o' war | Stinger
 - Crab — Crabs | Hermit crab | Mud crab | Blue swimmer | Carb | True crab | Brachyuran | Kekda | Hermit | Common hermit crab | Pagurus | Pagurus bernhardus | Paguridae | Paguroidea | Mangrove crab | Giant mud crab | Scylla | Scylla serrata | Muddy | Muddie | Muddies | Blue Swimmer Crab | Flower crab | Blue manna crab | Portunus pelagicus | Portunus armatus | Blue manna
@@ -26,7 +26,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Seal — Seals | Fur seal | Elephant seal | Leopard seal | Southern elephant seal | Northern elephant seal
 - Sea lion — Sea lions
 - Turtle — Sea turtle | Turtles | Green turtle | Leatherback | Loggerhead | Hawksbill
-- Squid — Squids | Giant squid | Calamari | Calamar | Ika | Teuthid | Teuthida | Calamaris | Kalamari | Calamary | Architeuthis | Architeuthis dux
+- Squid — Squids | Giant squid | Calamari | Calamar | Ika | Teuthid | Teuthida | Calamaris | Kalamari | Calamary | Calamari squid | Sotong | Pusit | Chipirones | Puntillitas | Ojingeo | Ngū | Architeuthis | Architeuthis dux
 - Lobster — Lobsters | Crayfish | Rock lobster | Crays | Clawed lobster | True lobster | Homarus | Nephropidae | Nephropid | Crawfish | Crawdad | Crawdaddy | Mudbug | Freshwater crayfish | Freshwater lobster | Écrevisse | Cambarus | Procambarus | Cherax | Orconectes | Faxonius | Spiny Lobster | Sea crayfish | Palinurid | Palinurus | Panulirus | Langosta | Langouste
 - Prawn — Prawns | Shrimp | Shrimps | Ebi | Camarones | Camaron | Caridean | Jumbo shrimp | Jhinga | Jheenga | Chingri | Udang | Gamba | Gambas | Penaeid | Penaeus | Penaeidae
 - Orca — Killer whale | Orcas | Willy | Free Willy | Shamu | Keiko | Tilikum | Orca whale | Orcinus orca | Killer | Old Tom | Lolita | Tokitae | Tahlequah | Luna | Springer | Corky | Killers of Eden | Eden killer whales | Southern resident | Southern resident killer whale | Transient orca | Bigg's killer whale | Type D orca | Ross Sea killer whale
@@ -353,7 +353,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Argonaut — Argonauta | Paper Nautilus | Argonauta argo | Greater argonaut | Knobbed argonaut
 - Emperor nautilus
 - Flamboyant Cuttlefish — Metasepia | Metasepia pfefferi
-- Bobtail Squid — Sepiolid | Dumpling squid
+- Bobtail Squid — Sepiolid | Dumpling squid | Sepiola
 - Firefly Squid — Sparkling Enope Squid | Hotaru-ika | Watasenia | Watasenia scintillans
 - Common Octopus — Octopus vulgaris
 - Common Cuttlefish — Sepia officinalis | European cuttlefish
@@ -456,7 +456,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Headless Chicken Monster — Headless chicken fish | Swimming sea cucumber | Enypniastes | Headless chicken | Pink see-through fantasia
 - Giant Phantom Jelly — Stygiomedusa | Phantom jellyfish
 
-### Tier 5: expert (1638)
+### Tier 5: expert (1644)
 
 - Immortal jellyfish — Turritopsis
 - Brill
@@ -1639,17 +1639,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Semirostrum
 - Spade-toothed Whale — Spade-toothed Beaked Whale | Bahamonde's beaked whale
 - Livyatan — Livyatan melvillei | Leviathan whale
-- Bigfin Squid — Magnapinna | Elbow squid
+- Bigfin Squid — Magnapinna | Elbow squid | Long-arm squid | Long-armed squid | Bigfin
 - Caribbean Reef Squid — Sepioteuthis sepioidea | Reef squid
-- Market Squid — Opalescent Squid | Doryteuthis opalescens | California market squid
+- Market Squid — Opalescent Squid | Doryteuthis opalescens | California market squid | Opalescent inshore squid
 - Japanese Flying Squid — Todarodes | Todarodes pacificus | Japanese common squid | Flying squid
-- Hawaiian Bobtail Squid — Euprymna scolopes
+- Hawaiian Bobtail Squid — Euprymna scolopes | Euprymna
 - Coconut Octopus — Veined Octopus | Amphioctopus | Amphioctopus marginatus
 - Seven-arm Octopus — Seven-armed Octopus | Haliphron
 - Blanket Octopus — Tremoctopus
-- Wonderpus — Wunderpus photogenicus
+- Wonderpus — Wunderpus photogenicus | Wunderpus
 - Larger Pacific Striped Octopus
-- Algae Octopus
+- Algae Octopus — Abdopus | Abdopus aculeatus
 - California Two-spot Octopus — Two-spot octopus | Octopus bimaculoides
 - Day Octopus — Octopus cyanea | Big blue octopus | Cyane's octopus
 - Giant Cuttlefish — Australian Giant Cuttlefish | Sepia apama | Giant Australian cuttlefish
@@ -1679,7 +1679,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Neon Flying Squid — Ommastrephes
 - Nautiloid — Nautiloids
 - Maori Octopus — Macroctopus
-- Curled Octopus — Horned Octopus | Lesser Octopus | Eledone cirrhosa
+- Curled Octopus — Horned Octopus | Lesser Octopus | Eledone cirrhosa | Eledone
 - Coleoid — Coleoidea | Coleoids
 - Cirrate Octopus — Cirrate | Cirrina | Finned octopus
 - Caribbean Reef Octopus — Octopus briareus
@@ -1687,6 +1687,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Longfin Inshore Squid — Doryteuthis pealeii | Loligo pealeii
 - Broadclub Cuttlefish — Sepia latimanus
 - Striped Pyjama Squid — Pyjama squid | Sepioloidea lineolata
+- Pygmy Octopus — Pygmy octopuses
 - Stauroteuthis
 - Chiroteuthis
 - Promachoteuthis
@@ -1798,9 +1799,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Football Octopus — Ocythoe tuberculata | Tuberculate pelagic octopus
 - Star-sucker Pygmy Octopus — Octopus wolfi | Star-sucker pygmy
 - Robust Clubhook Squid — Onykia robusta
-- Giant Warty Squid — Kondakovia longimana | Longarm octopus squid
+- Giant Warty Squid — Kondakovia longimana | Longarm octopus squid | Kondakovia
 - Antarctic Flying Squid — Todarodes filippovae
 - Luminous Bay Squid — Uroteuthis noctiluca
+- Sepioteuthis
+- Decapodiform — Decapodiformes | Ten-armed cephalopod
+- Titanites
+- Ancyloceras
+- Acanthoteuthis
+- Helicocranchia
 - Ram's Horn Squid — Spirula
 - Dana Octopus Squid — Taningia | Taningia danae
 - Blue King Crab — Paralithodes platypus
@@ -1982,7 +1989,6 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ribbon sawtail fish
 - Endeavour dogfish — Harrisson's dogfish | Harrisson's deepsea dogfish | Southern dogfish | Deepwater dogfish | Deep-sea dogfish
 - Seal shark
-- Helicocranchia
 - Big Red Jelly — Tiburonia | Big red jellyfish | Big red
 - Deepstaria
 - Helmet Jellyfish — Helmet jelly | Periphylla | Santa's hat jellyfish | Santa hat jellyfish

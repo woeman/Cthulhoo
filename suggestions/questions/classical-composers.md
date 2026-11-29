@@ -6,85 +6,85 @@ Rules: Any composer of Western classical music, from medieval chant to living co
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (1015 answers)
+## Accepted now (1073 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (14)
 
-- Wolfgang Amadeus Mozart — Mozart | Amadeus | W. A. Mozart | Wolfgang Mozart | Amadeus Mozart
-- Ludwig van Beethoven — Beethoven
-- Johann Sebastian Bach — Bach | J. S. Bach
-- George Frideric Handel — Handel | Haendel | Georg Friedrich Händel | George Frederick Handel | George Handel | Georg Händel | G. F. Handel
-- Antonio Vivaldi — Vivaldi
-- Pyotr Ilyich Tchaikovsky — Tchaikovsky | Tchaikowsky | Tschaikowsky | Chaikovsky | Peter Tchaikovsky | Piotr Tchaikovsky
-- Frédéric Chopin — Chopin
-- Joseph Haydn — Haydn | Franz Joseph Haydn
-- Franz Schubert — Schubert
-- Johannes Brahms — Brahms
-- Richard Wagner — Wagner
-- Claude Debussy — Debussy
-- Edward Elgar — Elgar | Sir Edward Elgar
-- Giuseppe Verdi — Verdi
+- Wolfgang Amadeus Mozart — Mozart | Amadeus | W. A. Mozart | Wolfgang Mozart | Amadeus Mozart | Eine kleine Nachtmusik | The Magic Flute | Die Zauberflöte | The Marriage of Figaro | Don Giovanni | Così fan tutte | Rondo alla Turca
+- Ludwig van Beethoven — Beethoven | Moonlight Sonata | Für Elise | Ode to Joy | Eroica | Fidelio | Emperor Concerto
+- Johann Sebastian Bach — Bach | J. S. Bach | Brandenburg Concertos | Toccata and Fugue in D minor | Air on the G String | Goldberg Variations | St Matthew Passion
+- George Frideric Handel — Handel | Haendel | Georg Friedrich Händel | George Frederick Handel | George Handel | Georg Händel | G. F. Handel | Hallelujah Chorus | Water Music | Zadok the Priest | Music for the Royal Fireworks
+- Antonio Vivaldi — Vivaldi | The Four Seasons
+- Pyotr Ilyich Tchaikovsky — Tchaikovsky | Tchaikowsky | Tschaikowsky | Chaikovsky | Peter Tchaikovsky | Piotr Tchaikovsky | Swan Lake | The Nutcracker | 1812 Overture | Dance of the Sugar Plum Fairy
+- Frédéric Chopin — Chopin | Minute Waltz
+- Joseph Haydn — Haydn | Franz Joseph Haydn | Surprise Symphony
+- Franz Schubert — Schubert | Unfinished Symphony | Trout Quintet
+- Johannes Brahms — Brahms | Hungarian Dances | A German Requiem | Ein deutsches Requiem
+- Richard Wagner — Wagner | Ride of the Valkyries | The Ring Cycle | Der Ring des Nibelungen | The Ring of the Nibelung | Tristan und Isolde | Lohengrin | Parsifal | Tannhäuser
+- Claude Debussy — Debussy | Clair de lune
+- Edward Elgar — Elgar | Sir Edward Elgar | Enigma Variations | Pomp and Circumstance | Land of Hope and Glory
+- Giuseppe Verdi — Verdi | La traviata | Rigoletto | Nabucco | Il trovatore | La donna è mobile
 
 ### Tier 2: common (40)
 
-- Franz Liszt — Liszt | Ferenc Liszt
-- Felix Mendelssohn — Felix Mendelssohn Bartholdy | Mendelssohn | Mendelssohn Bartholdy
+- Franz Liszt — Liszt | Ferenc Liszt | Hungarian Rhapsody | Liebestraum
+- Felix Mendelssohn — Felix Mendelssohn Bartholdy | Mendelssohn | Mendelssohn Bartholdy | Fingal's Cave | The Hebrides
 - Robert Schumann — R. Schumann | Schumann
-- Antonín Dvořák — Dvořák
-- Edvard Grieg — Grieg
-- Sergei Rachmaninoff — Rachmaninov | Sergei Rachmaninov | Rakhmaninov | Sergey Rachmaninoff | Rachmaninoff
-- Gustav Mahler — Mahler
-- Hector Berlioz — Berlioz
-- Georges Bizet — Bizet
-- Giacomo Puccini — Puccini
-- Gioachino Rossini — Gioacchino Rossini | Rossini
-- Igor Stravinsky — Stravinsky
-- Sergei Prokofiev — Prokofieff | Sergey Prokofiev | Prokofiev
+- Antonín Dvořák — Dvořák | New World Symphony | From the New World
+- Edvard Grieg — Grieg | Peer Gynt | In the Hall of the Mountain King
+- Sergei Rachmaninoff — Rachmaninov | Sergei Rachmaninov | Rakhmaninov | Sergey Rachmaninoff | Rachmaninoff | Rhapsody on a Theme of Paganini
+- Gustav Mahler — Mahler | Das Lied von der Erde
+- Hector Berlioz — Berlioz | Symphonie fantastique
+- Georges Bizet — Bizet | Carmen | The Pearl Fishers
+- Giacomo Puccini — Puccini | La bohème | Tosca | Madama Butterfly | Madame Butterfly | Turandot | Nessun dorma
+- Gioachino Rossini — Gioacchino Rossini | Rossini | The Barber of Seville | William Tell Overture
+- Igor Stravinsky — Stravinsky | The Rite of Spring | The Firebird | Petrushka
+- Sergei Prokofiev — Prokofieff | Sergey Prokofiev | Prokofiev | Peter and the Wolf | Dance of the Knights
 - Dmitri Shostakovich — Shostakovitch | Dmitry Shostakovich | Shostakovich
-- Maurice Ravel — Ravel
-- Erik Satie — Satie
-- Gustav Holst — Holst
-- Ralph Vaughan Williams — Vaughan Williams | RVW
-- Henry Purcell — Purcell
-- Johann Pachelbel — Pachelbel
-- Jean Sibelius — Sibelius
-- George Gershwin — Gershwin
-- Aaron Copland — Copland
+- Maurice Ravel — Ravel | Boléro
+- Erik Satie — Satie | Gymnopédies | Gymnopédie
+- Gustav Holst — Holst | The Planets
+- Ralph Vaughan Williams — Vaughan Williams | RVW | The Lark Ascending
+- Henry Purcell — Purcell | Dido and Aeneas
+- Johann Pachelbel — Pachelbel | Canon in D | Pachelbel's Canon
+- Jean Sibelius — Sibelius | Finlandia
+- George Gershwin — Gershwin | Rhapsody in Blue | An American in Paris | Porgy and Bess
+- Aaron Copland — Copland | Appalachian Spring | Fanfare for the Common Man
 - Leonard Bernstein — Bernstein
-- Johann Strauss II — Johann Strauss | Johann Strauss Jr | Strauss II | Johann Strauss the Younger | Johann Strauss Junior | Strauss Jr | The Waltz King | Strauss
-- Richard Strauss — R. Strauss
-- Camille Saint-Saëns — Saint-Saens
+- Johann Strauss II — Johann Strauss | Johann Strauss Jr | Strauss II | Johann Strauss the Younger | Johann Strauss Junior | Strauss Jr | The Waltz King | Strauss | The Blue Danube
+- Richard Strauss — R. Strauss | Also sprach Zarathustra
+- Camille Saint-Saëns — Saint-Saens | Danse macabre | The Carnival of the Animals
 - Gabriel Fauré — Faure
-- Modest Mussorgsky — Moussorgsky | Musorgsky | Mussorgsky
-- Nikolai Rimsky-Korsakov — Rimsky-Korsakoff | Rimsky | Rimsky-Korsakov
+- Modest Mussorgsky — Moussorgsky | Musorgsky | Mussorgsky | Pictures at an Exhibition | Night on Bald Mountain | Night on Bare Mountain
+- Nikolai Rimsky-Korsakov — Rimsky-Korsakoff | Rimsky | Rimsky-Korsakov | Flight of the Bumblebee | Scheherazade
 - Niccolò Paganini — Nicolo Paganini | Paganini
 - Claudio Monteverdi — Monteverdi
-- Benjamin Britten — Britten | Lord Britten
+- Benjamin Britten — Britten | Lord Britten | Peter Grimes | War Requiem | The Young Person's Guide to the Orchestra
 - Béla Bartók — Bartók
 - Arnold Schoenberg — Schönberg | Arnold Schönberg | Schoenberg
-- Philip Glass — Glass
+- Philip Glass — Glass | Einstein on the Beach | Koyaanisqatsi
 - John Williams — Williams
 - Hans Zimmer — Zimmer | Hans Zimmerman
 - Anton Bruckner — Bruckner
-- John Cage — Cage
+- John Cage — Cage | 4′33″ | Four Thirty-Three
 
 ### Tier 3: known to fans (78)
 
 - Leoš Janáček — Janáček
-- Bedřich Smetana — Smetana
+- Bedřich Smetana — Smetana | The Moldau | Má vlast
 - Alexander Borodin — Borodin
 - Mikhail Glinka — Glinka
 - Alexander Scriabin — Skryabin | Scriabine | Scriabin
 - Alexander Glazunov — Glazunov
-- Aram Khachaturian — Khachaturian
+- Aram Khachaturian — Khachaturian | Sabre Dance
 - Jules Massenet — Massenet
 - Charles Gounod — Gounod
-- Jacques Offenbach — Offenbach
-- Léo Delibes — Delibes
+- Jacques Offenbach — Offenbach | Orpheus in the Underworld | Can-can | The Tales of Hoffmann
+- Léo Delibes — Delibes | Coppélia | Lakmé | Flower Duet
 - César Franck — Franck
-- Paul Dukas — Dukas
+- Paul Dukas — Dukas | The Sorcerer's Apprentice
 - Francis Poulenc — Poulenc
 - Olivier Messiaen — Messiaen
 - Pierre Boulez — Boulez
@@ -92,32 +92,32 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Gaetano Donizetti — Donizetti
 - Vincenzo Bellini — Bellini
 - Ottorino Respighi — Respighi
-- Pietro Mascagni — Mascagni
-- Ruggero Leoncavallo — Leoncavallo
+- Pietro Mascagni — Mascagni | Cavalleria rusticana
+- Ruggero Leoncavallo — Leoncavallo | Pagliacci
 - Isaac Albéniz — Albéniz
 - Enrique Granados — Granados
 - Manuel de Falla — de Falla | Falla
-- Joaquín Rodrigo — Rodrigo
+- Joaquín Rodrigo — Rodrigo | Concierto de Aranjuez
 - Carl Nielsen — Nielsen
 - Max Bruch — Bruch
 - Engelbert Humperdinck — Humperdinck
 - Carl Maria von Weber — Weber
 - Giacomo Meyerbeer — Meyerbeer
 - Franz von Suppé — Suppe
-- Franz Lehár — Lehár
+- Franz Lehár — Lehár | The Merry Widow
 - Erich Wolfgang Korngold — Korngold
 - Paul Hindemith — Hindemith
 - Kurt Weill — Weill
-- Carl Orff — Orff
+- Carl Orff — Orff | Carmina Burana | O Fortuna
 - Karlheinz Stockhausen — Stockhausen
 - Alban Berg — Berg
 - György Ligeti — Ligeti
 - Zoltán Kodály — Kodály
-- Arvo Pärt — Pärt
-- Henryk Górecki — Górecki
+- Arvo Pärt — Pärt | Spiegel im Spiegel
+- Henryk Górecki — Górecki | Symphony of Sorrowful Songs
 - Steve Reich — Reich
 - Charles Ives — Ives
-- Samuel Barber — Barber
+- Samuel Barber — Barber | Adagio for Strings
 - Scott Joplin — Joplin
 - John Philip Sousa — Sousa
 - Heitor Villa-Lobos — Villa-Lobos
@@ -134,16 +134,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Luigi Boccherini — Boccherini
 - Clara Schumann — Clara Wieck
 - Hildegard of Bingen — Hildegard | Hildegard von Bingen
-- Thomas Tallis — Tallis
+- Thomas Tallis — Tallis | Spem in alium
 - William Byrd — Byrd
 - Giovanni Pierluigi da Palestrina — Palestrina
-- Arthur Sullivan — Sullivan
+- Arthur Sullivan — Sullivan | Gilbert and Sullivan | The Mikado | HMS Pinafore | The Pirates of Penzance
 - Hubert Parry — Sir Hubert Parry | Parry
 - Frederick Delius — Delius
 - William Walton — Walton
 - Michael Tippett — Tippett
 - Samuel Coleridge-Taylor — Coleridge-Taylor
-- Karl Jenkins — Jenkins | Sir Karl Jenkins
+- Karl Jenkins — Jenkins | Sir Karl Jenkins | The Armed Man
 - John Rutter — Rutter
 - Ludovico Einaudi — Einaudi
 - Michael Nyman — Nyman
@@ -252,7 +252,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Orlande de Lassus — Orlando di Lasso | Lasso | Lassus
 - Carlo Gesualdo — Gesualdo
 - Giovanni Gabrieli — Gabrieli
-- Gregorio Allegri — Allegri
+- Gregorio Allegri — Allegri | Miserere
 - Heinrich Schütz — Schütz
 - Heinrich Ignaz Franz Biber — Biber
 - Girolamo Frescobaldi — Frescobaldi
@@ -293,7 +293,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Randy Newman — Newman
 - Ferde Grofé — Grofé
 
-### Tier 5: expert (741)
+### Tier 5: expert (799)
 
 - Léonin — Leoninus
 - Pérotin — Perotinus
@@ -403,9 +403,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Étienne Méhul — Méhul
 - André Grétry — Grétry
 - François-Joseph Gossec — Gossec
-- Daniel Auber
+- Daniel Auber — Auber | Daniel-François Auber
 - Fromental Halévy — Halévy
-- Adolphe Adam
+- Adolphe Adam — Giselle
 - Ambroise Thomas
 - Ferdinand Hérold — Hérold
 - Louise Farrenc — Farrenc
@@ -438,7 +438,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Emmerich Kálmán — Kálmán
 - Robert Stolz — Stolz
 - Oscar Straus
-- Johann Strauss I — Johann Strauss Sr | Johann Strauss the Elder | Strauss I
+- Johann Strauss I — Johann Strauss Sr | Johann Strauss the Elder | Strauss I | Radetzky March
 - Josef Strauss
 - Eduard Strauss
 - Joseph Lanner — Lanner
@@ -1036,6 +1036,64 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ahn Eak-tai
 - Duke Ellington — Ellington
 - Herbie Hancock — Hancock
+- Richard Mills
+- Ross Harris
+- William Barton
+- Klaus Badelt — Badelt
+- John Antill — Antill
+- Don Banks
+- Nigel Butterley — Butterley
+- Stuart Greenbaum — Greenbaum
+- Anthony Ritchie
+- Gillian Whitehead
+- Brenton Broadstock — Broadstock
+- Larry Sitsky — Sitsky
+- Graeme Koehne — Koehne
+- Matthew Hindson — Hindson
+- Andrew Schultz
+- Gordon Kerry
+- Moya Henderson
+- Anne Boyd
+- Jack Body
+- Lyell Cresswell
+- Eve de Castro-Robinson
+- Salina Fisher
+- Dulcie Holland
+- Barry Conyngham — Conyngham
+- Paul Stanhope
+- Christopher Gordon
+- Joseph Twist
+- Kate Moore
+- Iain Grandage — Grandage
+- Paul Grabowsky — Grabowsky
+- Roger Smalley
+- Lisa Gerrard
+- David Hirschfelder — Hirschfelder
+- Antony Partos
+- Burkhard Dallwitz — Dallwitz
+- Nerida Tyson-Chew
+- Guy Gross
+- Nick Cave
+- Warren Ellis
+- Cezary Skubiszewski — Skubiszewski
+- Andrew Ford
+- Elliott Gyger
+- James Ledger
+- Lachlan Skipworth
+- Katy Abbott
+- Anne Cawrse
+- Holly Harrison
+- Ella Macens
+- Jessica Wells
+- Natalie Williams
+- Christopher Willcock
+- Robert Davidson
+- Paul Dean
+- Ian Munro
+- Lisa Illean
+- Iva Davies
+- Richard Tognetti — Tognetti
+- Nannerl Mozart — Maria Anna Mozart | Nannerl | Mozart's sister | Marianne Mozart
 
 ### Tier 6: rare jackpots (3)
 
@@ -1043,7 +1101,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kaikhosru Sorabji — Sorabji
 - Moondog — Louis Hardin
 
-## Refused on purpose (13)
+## Refused on purpose (15)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -1060,3 +1118,5 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Tim Rice | Sir Tim Rice — "A lyricist: the tunes were by others."
 - Mike Oldfield — "A rock musician, not a classical composer."
 - Prince — "A pop star, not a classical composer."
+- Classical music | Classical | Opera | Symphony | Concerto | Sonata | Baroque | Romantic | Orchestra | Chamber music | String quartet | Oratorio | Cantata | Fugue | Overture | Nocturne — "A kind of music, not a composer. Name someone who wrote some."
+- Conductor | Composer | Pianist | Violinist | Cellist | Organist | Maestro | Soloist | Soprano | Baritone — "A job, not a name. Name someone who did it."
