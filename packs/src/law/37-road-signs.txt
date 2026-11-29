@@ -1,0 +1,59 @@
+id: law-road-signs
+text: Name a road sign you might see in Australia.
+flavor: The sign says "Road ends in water". Beneath it, a smaller sign: "Keep going".
+rules: Any common road or traffic sign in Australia, by what it says or shows.
+section: Starters
+---
+1 Stop | Stop sign
+1 Give way | Give way sign | Yield
+1 Speed limit | Speed sign | 50 | 60 | 80 | 100 | 110 | 40
+1 Kangaroo sign | Kangaroos | Roo sign | Kangaroo crossing | Wildlife crossing | Animal crossing
+1 No parking | No stopping | Parking | Clearway
+1 One way | One way street
+2 Pedestrian crossing | Zebra crossing | Children crossing | Kids crossing
+2 Roundabout | Roundabout ahead
+2 No U-turn | No U turn | U-turn permitted
+2 No entry | Do not enter | Wrong way | Go back you're going the wrong way
+2 Keep left | Keep right
+2 Road works | Roadworks | Workers ahead | Men at work | Detour
+2 Slippery when wet | Slippery road
+2 Speed camera | Safety camera | Red light camera
+2 Traffic lights | Signals ahead
+2 Merge | Merge left | Form one lane | Lane ends
+2 Railway crossing | Level crossing | Train crossing
+2 Emu sign | Koala sign | Wombat sign | Cattle sign | Cow sign | Camel sign | Crocodile sign
+2 Bus lane | Bus stop | Transit lane | T2 | T3
+2 Bicycle lane | Bike lane | Cyclists
+2 School zone | School crossing
+2 Dead end | No through road | Cul-de-sac
+2 Hospital | H sign
+2 Toll | Toll road | E-toll
+2 Floodway | Road subject to flooding | Flooding | Do not drive through floodwater
+2 Steep descent | Steep hill | Low gear
+2 Sharp curve | Curve ahead | Bend | Winding road
+2 Narrow bridge | Single lane bridge
+2 Falling rocks | Rockfall
+2 Fatigue zone | Stop revive survive | Test your tiredness :: "Stop. Revive. Survive." signs urge drivers to take breaks on long trips.
+2 Rest area | Next services | Fuel | Petrol
+2 Truck turning | Heavy vehicles
+2 Loading zone
+2 Disabled parking | Accessible parking
+2 Tourist drive | Brown sign | Tourist sign
+2 Fire danger rating | Fire danger sign
+2 Road closed
+2 Dip | Bump | Speed hump
+2 Crest | Hidden driveway
+2 No overtaking | Overtaking lane
+2 Left lane must turn left | Turn left | No right turn | No left turn
+2 Distance sign | Kilometres to | Sydney 100
+2 Unsealed road | Gravel road | Loose stones
+2 Livestock | Stock crossing | Unfenced road
+2 Snow chains | Ice
+2 Low clearance | Height limit
+2 Cattle grid
+2 Ferry
+3 Drink-driving signs | RBT | Random breath testing
+3 Hook turn :: Melbourne's "hook turn" signs tell drivers to turn right from the left lane, to stay clear of trams.
+3 Shared zone
+3 Bridge load limit
+6 Cassowary crossing :: Far north Queensland's "Cassowary crossing" signs warn of the endangered bird, which can be hurt or killed by cars.

@@ -1,0 +1,44 @@
+id: law-call-000
+text: Name a situation where you should call triple zero (000).
+flavor: Call 000 for fire, police or ambulance. For the thing in the water, there is no number.
+rules: Any emergency where you should call 000 in Australia for police, fire or an ambulance.
+section: Starters
+---
+1 Fire | House fire | Building on fire | Bushfire | Car fire
+1 Car crash | Car accident | Crash | Accident
+1 Someone not breathing | Not breathing | Stopped breathing | Choking
+1 Heart attack | Chest pain | Cardiac arrest
+1 Break-in | Burglary | Robbery | Intruder | Someone breaking in
+1 Someone unconscious | Unconscious | Passed out | Collapsed | Unresponsive
+1 Serious injury | Bad injury | Bleeding badly | Heavy bleeding | Broken bone
+2 Stroke :: Signs of a stroke: face drooping, arms weak, speech slurred. F.A.S.T.: Face, Arms, Speech, Time.
+2 Drowning | Someone drowning | Swimmer in trouble
+2 Assault | Someone being attacked | Fight | Violence | Domestic violence
+2 Overdose | Drug overdose | Poisoning
+2 Seizure | Fit | Epileptic fit
+2 Snake bite | Spider bite | Funnel-web bite
+2 Allergic reaction | Anaphylaxis | Severe allergic reaction
+2 Severe asthma attack | Asthma attack | Can't breathe
+2 Gas leak | Smell of gas
+2 Crime in progress | Crime happening now | Someone stealing
+2 Missing child | Lost child | Child missing
+2 Someone threatening suicide | Suicide | Danger to themselves
+2 Burns | Severe burns
+2 Electrocution | Electric shock | Fallen power lines
+2 Flood | Trapped in floodwater | Car in floodwater
+2 Someone trapped | Trapped in a car | Stuck in a lift
+2 Kidnapping | Abduction
+2 Gunshots | Shooting | Someone with a gun | Weapon
+2 Diabetic emergency | Hypo
+2 Birth | Baby coming | Labour | Giving birth
+2 Head injury | Hit your head
+2 Lost in the bush | Lost hiking
+2 Dangerous driver | Drunk driver | Drink driver
+2 Chemical spill | Hazardous materials | Hazmat
+2 Explosion
+2 Heatstroke | Hypothermia
+2 Boat sinking | Capsized boat | Overboard
+3 112 | 106 :: 112 also reaches emergency services from a mobile in Australia, and 106 is the text relay number.
+3 Emergency+ app | Emergency Plus
+6 Box jellyfish sting | Box jellyfish | Irukandji :: A box jellyfish sting can kill within minutes. Douse it with vinegar and call 000.
+x Lost phone | Noisy neighbours | Parking dispute | Lost cat | Power outage | Pizza is late :: That is not an emergency. Use the police assistance line, 131 444, or another service.
