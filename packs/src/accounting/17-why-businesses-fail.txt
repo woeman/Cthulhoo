@@ -1,0 +1,48 @@
+id: accounting-why-businesses-fail
+text: Name a reason a business might fail.
+flavor: Most businesses sink slowly. A few go down all at once, with all hands.
+rules: Any common cause of a business closing, going broke or collapsing.
+section: Starters
+---
+1 Running out of cash | No cash | Cash flow | Cash flow problems | Poor cash flow | Ran out of money | No money | Lack of cash
+1 Too much debt | Debt | Debts | Unpaid debts | Can't pay debts | Insolvency | Bankruptcy | Going bankrupt
+1 Not enough customers | No customers | Lack of customers | Low sales | Poor sales | No sales | Lack of demand | No demand
+1 Competition | Competitors | Too much competition | Stronger competitors | Undercut by competitors | Amazon
+1 Bad management | Poor management | Mismanagement | Bad leadership | Bad decisions | Poor planning | No business plan
+2 High costs | Costs too high | Rising costs | Overheads | Expensive rent | Rent | High rent | Rent increases
+2 Bad location | Poor location | Wrong location
+2 Bad product | Poor quality | Product nobody wants | Bad service | Poor customer service
+2 Fraud | Theft | Embezzlement | Staff theft | Scams | Scammed
+2 Recession | Economic downturn | Bad economy | Depression | Global financial crisis | GFC | Interest rate rises | Interest rates | Inflation
+2 Pandemic | COVID | Covid-19 | Lockdowns | Covid lockdowns
+2 Natural disaster | Fire | Bushfire | Flood | Floods | Cyclone | Drought | Storm
+2 Growing too fast | Overexpansion | Over-expansion | Expanding too quickly | Overtrading
+2 Pricing | Prices too high | Prices too low | Wrong prices | Underpricing | Poor pricing
+2 Poor marketing | No marketing | Bad marketing | Nobody knew about it
+2 Partners falling out | Partner disputes | Disputes | Divorce | Family fights | Owner burnout | Burnout | Owner illness | Death of the owner
+2 Lawsuits | Legal action | Being sued | Fines | Regulation | New laws | Losing a licence
+2 Bad debts | Customers not paying | Unpaid invoices | Late payments
+2 Technology change | Disruption | New technology | Being disrupted | Obsolete | Not keeping up | Failure to innovate | Online shopping
+2 Losing a big customer | One big customer | Key customer leaving | Losing a contract
+2 Supplier problems | Supply chain | Supply shortages | Supplier went bust
+2 Scandal | Bad reputation | Bad reviews | Bad publicity | Product recall | Recall
+2 Poor record keeping | Bad bookkeeping | No accounts | Not paying tax | Tax debt | ATO debt | Unpaid tax
+2 Staff problems | Can't find staff | Staff shortages | Losing key staff | Strikes | Industrial action
+2 Change in tastes | Fashion change | Trends | Fads | Fad ended
+2 Cyber attack | Hacking | Ransomware | Data breach
+2 Exchange rates | Currency changes | Tariffs | Trade war | Sanctions | War
+2 Too much stock | Overstocking | Inventory problems | Dead stock
+2 Over-reliance on loans | Too much borrowing | High interest | Loan called in
+2 Bad luck | Timing | Bad timing
+2 Not adapting | Stubbornness | Ignoring customers | Ignoring feedback
+3 Kodak moment | Kodak | Blockbuster | Nokia :: Kodak built one of the first digital cameras in 1975, then shelved it to protect film sales. It filed for bankruptcy in 2012.
+3 Lack of capital | Undercapitalisation | Under-capitalisation
+3 Margin squeeze | Thin margins | Low margins | No profit | Losses
+3 Succession | No successor | No one to take over
+3 Phoenixing | Phoenix activity :: Phoenixing is when owners shut a company to dodge its debts, then start the same business under a new name. It's illegal in Australia.
+3 Liquidation | Administration | Receivership | Voluntary administration | Wound up
+4 Hubris | Arrogance | Overconfidence | Ego
+4 Founder's syndrome
+5 Black swan | Black swan event
+6 Tulip mania | Speculative bubble | Bubble | Dotcom crash | Dot-com bubble :: When the dot-com bubble burst in 2000 to 2002, hundreds of internet companies vanished. Pets.com lasted under a year after floating.
+x Too much profit | Too many customers :: A lovely problem, but rarely fatal.

@@ -1,0 +1,66 @@
+id: law-court-words
+text: Name a word or phrase you might hear said in court.
+flavor: Every word said in this court echoes for a century. The judge has asked everyone to keep it short.
+rules: Anything a judge, lawyer, clerk, juror or witness might say out loud in a courtroom, real or on TV.
+section: Courts
+---
+1 Objection | I object
+1 Sustained | Objection sustained
+1 Overruled | Objection overruled
+1 Guilty | Not guilty | We find the defendant guilty | We find the defendant not guilty
+1 Your Honour | Your Honor | Your Worship
+1 All rise | Please rise | Court rise | Stand up
+1 Order in the court | Order! | Order | Silence in court
+1 I swear | I do | So help me God | The truth, the whole truth and nothing but the truth | Do you swear to tell the truth
+1 Case closed | I rest my case | The defence rests | The prosecution rests | We rest
+1 Verdict | Has the jury reached a verdict
+1 Innocent until proven guilty | Presumed innocent
+2 Beyond reasonable doubt | Beyond a reasonable doubt | Reasonable doubt
+2 Members of the jury | Ladies and gentlemen of the jury
+2 How do you plead | I plead guilty | I plead not guilty | Plea
+2 Adjourned | Court is adjourned | We'll adjourn | Recess | Short adjournment
+2 No further questions | Nothing further | Nothing further, Your Honour
+2 Approach the bench | May I approach | May I approach the witness
+2 Leading the witness | Leading question | Counsel is leading the witness
+2 Hearsay | That's hearsay
+2 Badgering the witness | Badgering
+2 Strike that from the record | Strike that | Let the record show | For the record
+2 Exhibit A | Mark that as an exhibit | I tender this document | Tender
+2 You may step down | You're excused | The witness is excused
+2 Call your first witness | I call | The prosecution calls | The defence calls
+2 Contempt of court | You're in contempt | I'll hold you in contempt
+2 Bail is granted | Bail refused | Bail denied | Bail
+2 Sentenced | I sentence you | Sentencing
+2 Mistrial | Hung jury | The jury is hung
+2 Cross-examine | Cross-examination | Your witness | Re-examination | Examination in chief
+2 Irrelevant | Relevance | Objection, relevance | Speculation | Objection, speculation | Argumentative
+2 Withdrawn | Question withdrawn | I'll withdraw that
+2 Sidebar | In chambers | My chambers
+2 Counsel | My learned friend | My friend :: Australian and British barristers call their opponent "my learned friend", even in the middle of a bitter fight.
+2 If it please the court | May it please the court | If the court pleases | May it please Your Honour
+2 Acquitted | Not guilty on all counts | Case dismissed | Charges dismissed | Dismissed
+2 The accused | The defendant | The plaintiff | The applicant | The respondent
+2 Prosecution | The Crown | The Crown case | The People
+2 Defence | Defense | For the defence
+2 In the matter of | The matter of | Calling the matter of
+2 Answer the question | Please answer the question | Just answer yes or no | Yes or no
+2 I don't recall | I can't recall | I don't remember | I have no recollection
+2 Take the stand | Please take the stand | Step into the witness box
+2 Stand down
+2 Lawyer up | I want a lawyer | I want my lawyer | Right to remain silent | You have the right to remain silent
+2 Reasonable person
+2 Burden of proof | On the balance of probabilities | Balance of probabilities
+2 Reserved judgment | Judgment reserved | I'll reserve my decision
+2 Mr Foreman | Madam Foreperson | Foreperson
+2 The Crown versus | R v | Regina | Rex
+2 Appeal | We'll appeal | Leave to appeal
+2 Jury, you are dismissed | Jury discharged | Thank you for your service
+2 Affirm | I solemnly affirm | Do you solemnly affirm
+6 Oyez | Oyez, oyez, oyez | Hear ye | Hear ye, hear ye :: "Oyez" ("hear ye"), from Law French, is called three times to open some courts, including the US Supreme Court.
+3 The court is now in session | Court is in session
+3 Remanded in custody | Remanded
+3 Nolle prosequi | Nolle
+3 Give the jury a direction | Jury directions | Directions
+3 Leave of the court | With leave | With respect | With the greatest respect :: "With the greatest respect" from a barrister to a judge usually means "you are completely wrong".
+3 Take it as read
+3 As Your Honour pleases | As the court pleases

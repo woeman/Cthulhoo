@@ -105,8 +105,8 @@
    "order": 9,
    "asOf": "2026-11-28",
    "file": "accounting.json",
-   "prompts": 9,
-   "answers": 561
+   "prompts": 29,
+   "answers": 1623
   },
   {
    "id": "marketing",
@@ -117,8 +117,8 @@
    "order": 10,
    "asOf": "2026-11-28",
    "file": "marketing.json",
-   "prompts": 10,
-   "answers": 1538
+   "prompts": 30,
+   "answers": 4369
   },
   {
    "id": "law",
@@ -129,8 +129,8 @@
    "order": 11,
    "asOf": "2026-11-28",
    "file": "law.json",
-   "prompts": 9,
-   "answers": 791
+   "prompts": 30,
+   "answers": 2066
   },
   {
    "id": "psychology",

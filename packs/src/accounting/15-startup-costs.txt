@@ -1,0 +1,51 @@
+id: accounting-startup-costs
+text: Name a cost of starting a new business.
+flavor: Every venture begins with a cost. Some begin with a sacrifice.
+rules: Any common expense of setting up a new business before or as it opens.
+section: Starters
+---
+1 Rent | Bond | Lease | Premises | Office space | Shop rent | Rental bond
+1 Equipment | Tools | Machinery | Computers | Laptop | Furniture
+1 Stock | Inventory | Supplies | Raw materials | Ingredients | Products
+1 Marketing | Advertising | Ads | Promotion | Launch party | Grand opening
+1 Website | Domain name | Web design | Online store | Shopify | Hosting | App
+1 Wages | Staff | Hiring | Employees | Salaries | Recruitment
+2 Registration | Business registration | Registering a business name | Business name | ABN registration | Company registration | ASIC fees | Registering a company :: Registering a company with ASIC costs a few hundred dollars. An ABN is free.
+2 Licences | Permits | Licence fees | Council permits | Liquor licence | Food licence | Trade licence
+2 Insurance | Public liability | Public liability insurance | Business insurance | Professional indemnity
+2 Fit-out | Fitout | Shop fit-out | Renovations | Signage | Sign | Shop sign | Shopfitting
+2 Legal fees | Lawyer | Solicitor | Contracts | Legal advice
+2 Accountant | Accounting fees | Bookkeeper | Tax advice
+2 Logo | Branding | Logo design | Brand design | Graphic design
+2 Software | Accounting software | Xero | MYOB | Subscriptions | POS system | Point of sale | Cash register | EFTPOS machine | Card reader | Square
+2 Phone | Internet | Phone line | NBN | Mobile
+2 Business cards | Stationery | Printing | Flyers
+2 Vehicle | Van | Ute | Car | Truck | Food truck
+2 Utilities | Electricity | Water | Gas | Power connection
+2 Training | Courses | Certifications | Qualifications | Food safety certificate | RSA
+2 Trademark | Trademark registration | Patent | IP protection
+2 Franchise fee | Franchise | Buying a franchise
+2 Market research | Research | Feasibility study | Business plan
+2 Security | Alarm | CCTV | Locks | Security system
+2 Packaging | Bags | Boxes | Labels
+2 Bank fees | Account fees | Merchant fees | Loan fees | Interest
+2 Uniforms | Work clothes | Safety gear | PPE
+2 Consultants | Business coach | Mentor | Advisers
+2 Office supplies | Stationery supplies | Printer | Ink
+2 Cleaning | Cleaning supplies
+2 Shipping | Freight | Postage
+2 Deposits | Security deposit | Utility deposit
+2 Photography | Product photos | Photoshoot
+2 Professional memberships | Industry association | Memberships
+2 Working capital | Cash buffer | Emergency fund | Float | Cash float | Till float
+2 Your own time | Opportunity cost | Lost wages | Quitting your job :: Opportunity cost is what you give up. For many founders, it's the salary they stop earning.
+2 Pest control | Inspections | Building inspection | Health inspection
+3 Stamp duty | Duty | Transfer duty
+3 Goodwill | Buying an existing business | Key money
+3 Patents search | Prototyping | Prototype | Samples | Tooling | Moulds | Sample | Saples | Samles
+3 Bank guarantee
+4 Liquor licence application | Development application | DA | Council approval
+4 Music licence | APRA | OneMusic :: Cafés, gyms and shops that play music need a licence. In Australia it comes from OneMusic, run by APRA AMCOS and PPCA.
+5 Incorporation | Constitution | Company constitution
+6 Shelf company :: A shelf company is a ready-made company, registered and left "on the shelf" so a buyer can start trading at once.
+x Profit | Revenue | Sales | Income :: That's what you hope to earn, not what it costs.

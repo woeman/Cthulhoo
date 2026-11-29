@@ -1,0 +1,69 @@
+id: accounting-audit-terms
+text: Name a word or idea from auditing.
+flavor: The auditor goes down into the vaults with a lamp and a list. Not every auditor comes back up.
+rules: Any common term, step, opinion or idea used in financial auditing.
+section: The profession
+---
+1 Audit | Auditor | Auditors | Auditing
+1 Audit report | Auditor's report | Report
+1 Internal audit | Internal auditor | External audit | External auditor
+1 Sample | Sampling | Audit sampling | Statistical sampling
+1 Evidence | Audit evidence
+2 Unqualified opinion | Clean opinion | Unmodified opinion | Clean audit | Clean report
+2 Qualified opinion | Qualified | Qualification | Modified opinion
+2 Adverse opinion | Adverse
+2 Disclaimer of opinion | Disclaimer
+2 Emphasis of matter
+2 Going concern | Going concern doubt :: If auditors doubt a company can keep trading for the next year, they must say so. It is often a sign of trouble.
+2 Materiality | Material misstatement | Misstatement | Material
+2 Risk assessment | Audit risk | Inherent risk | Control risk | Detection risk
+2 Internal controls | Controls | Control testing | Test of controls | Internal control
+2 Substantive testing | Substantive procedures | Tests of detail | Analytical procedures | Analytical review
+2 Vouching | Tracing
+2 Confirmation | Bank confirmation | Debtors circularisation | Circularisation | Third-party confirmation
+2 Stocktake | Inventory count | Stock count | Attending the stocktake
+2 Working papers | Audit file | Audit documentation | Workpapers
+2 Audit trail
+2 Independence | Auditor independence | Rotation | Partner rotation
+2 Professional scepticism | Professional skepticism | Scepticism | Skepticism
+2 Fraud | Fraud risk | Fraud triangle :: The fraud triangle says fraud needs three things: pressure, opportunity and a way to rationalise it.
+2 Segregation of duties | Separation of duties
+2 Management letter | Management representation letter | Representation letter
+2 Key audit matters | KAM | KAMs
+2 Audit committee
+2 Engagement letter | Engagement
+2 Audit partner | Engagement partner | Audit manager | Audit senior | Graduate auditor
+2 ASA | Australian Auditing Standards | ISA | International Standards on Auditing | AUASB
+2 Compliance audit | Performance audit | Forensic audit | Tax audit | ATO audit | Special audit | IT audit | Operational audit
+2 Auditor-General | Australian National Audit Office | ANAO | Audit office
+2 Big Four | Deloitte | PwC | EY | KPMG
+2 Review | Review engagement | Assurance | Reasonable assurance | Limited assurance
+2 Walkthrough | Walk-through
+2 Cut-off | Cutoff testing | Cut-off testing
+2 Existence | Completeness | Accuracy | Valuation | Rights and obligations | Occurrence | Assertions | Audit assertions
+2 Error | Errors | Irregularities | Anomalies
+2 Exceptions | Exception
+2 Recalculation | Reperformance | Re-performance | Inspection | Observation | Inquiry | Enquiry
+2 Planning | Audit plan | Audit strategy | Fieldwork | Completion
+2 Population | Sample size
+2 Data analytics | CAATs | Computer-assisted audit techniques
+2 Whistleblower | Whistleblowing | Hotline
+2 Expectation gap | Audit expectation gap
+3 Ticking and bashing | Tick and bash
+3 Benford's Law :: Benford's Law says that in many real sets of numbers, 1 is the first digit about 30% of the time. Faked figures often don't follow it.
+3 Subsequent events | Events after the reporting period
+3 Related parties | Related party transactions
+3 Peer review | Quality control | Quality review | Hot review | Cold review | EQR
+3 Opinion shopping
+3 Lowballing
+3 Round-tripping
+3 Lapping :: Lapping is a fraud where a clerk steals one customer's payment and covers it with the next customer's, round and round.
+3 Kiting | Cheque kiting | Check kiting
+3 Ghost employees | Ghost employee | Fictitious employees
+3 Teeming and lading
+3 Window dressing | Channel stuffing
+4 Haphazard sampling | Monetary unit sampling | MUS | Systematic sampling
+4 Petty cash count | Surprise count
+5 Comfort letter | Letter of comfort
+6 Exchequer | Court of Exchequer | Auditor of the Exchequer :: England's Exchequer, from the 1100s, counted money on a chequered cloth like a chessboard. That's where the name comes from.
+x Taxman | Tax office | Accountant :: Related, but that's not a word from auditing itself.

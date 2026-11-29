@@ -1,0 +1,60 @@
+id: law-evidence
+text: Name a type of evidence that could be used in court.
+flavor: The only evidence is a wet footprint leading down into the sea. It is facing the wrong way.
+rules: Any kind of evidence, or any thing that might be tendered as evidence, in a criminal or civil case.
+section: Courts
+---
+1 Fingerprints | Fingerprint | Prints | Fingerprint evidence
+1 DNA | DNA evidence | DNA sample | Genetic evidence
+1 Eyewitness | Witness | Witness statement | Eyewitness testimony | Testimony | Witness testimony
+1 CCTV | Security camera footage | CCTV footage | Video | Video footage | Footage
+1 Photos | Photographs | Photo | Pictures
+1 Weapon | Murder weapon | Knife | Gun
+1 Blood | Blood stains | Bloodstains | Blood sample
+1 Confession | Admission | Confessions
+1 Text messages | Texts | Messages | Emails | Phone records | Social media posts
+2 Documents | Contract | Written records | Letters | Receipts | Records
+2 Hair | Hair sample | Fibres | Fibers | Fibre evidence
+2 Footprints | Shoe prints | Tyre tracks | Tire tracks
+2 Expert evidence | Expert witness | Expert opinion | Expert testimony
+2 Circumstantial evidence | Circumstantial
+2 Direct evidence
+2 Hearsay | Hearsay evidence
+2 Character evidence | Character reference | Character witness
+2 Alibi
+2 Bodycam footage | Body-worn camera | Police body camera | Dashcam | Dashcam footage
+2 Mobile phone location | Phone location | Cell tower data | GPS data | Location data | Phone pings
+2 Bank records | Bank statements | Financial records
+2 Autopsy | Post-mortem | Autopsy report | Coroner's report
+2 Medical records | Medical report | Doctor's report
+2 Toxicology | Toxicology report | Blood test | Drug test | Breath test | Breathalyser reading
+2 Ballistics | Bullet | Bullets | Shell casings | Cartridge cases
+2 Gunshot residue | GSR
+2 Saliva | Spit | Sweat | Skin cells | Bodily fluids
+2 Teeth marks | Bite marks | Dental records
+2 Handwriting | Handwriting analysis | Signature
+2 Audio recording | Recording | Phone tap | Wiretap | Voice recording
+2 Police interview | Record of interview | ERISP :: In NSW, a recorded police interview is an ERISP: an Electronically Recorded Interview with a Suspected Person.
+2 Real evidence | Physical evidence | Physical object
+2 Documentary evidence
+2 Forensic evidence | Forensics
+2 Computer records | Hard drive | Metadata | Browser history | Search history
+2 Paint chips | Glass fragments | Soil | Pollen
+2 Diary | Journal
+2 Tattoos | Scars | Distinguishing marks
+2 Identification parade | Line-up | Lineup | Photo board
+2 Victim impact statement
+2 Affidavit | Statutory declaration | Sworn statement
+2 Tendency evidence | Coincidence evidence | Similar fact evidence
+3 Opinion evidence
+3 Exculpatory evidence | Inculpatory evidence
+3 Dying declaration :: A "dying declaration", words spoken by someone who knew they were about to die, was an old exception to the hearsay rule.
+3 Res gestae
+3 Smell | Odour | Sniffer dog | Drug dog | Cadaver dog
+3 Insect evidence | Forensic entomology | Maggots | Blowflies :: Forensic entomologists date a death by the age of the blowfly maggots on a body.
+3 Diatoms :: Diatoms, tiny algae, found in a drowned person's bone marrow show they were alive when they went into the water.
+3 Polygraph | Lie detector :: Polygraph results are not admissible as evidence in Australian courts.
+3 Facial recognition
+3 Earprints | Ear prints | Lip prints
+4 Gait analysis | Walking style
+6 Luminol :: Luminol glows blue when it reacts with the iron in blood, revealing stains that have been scrubbed away.

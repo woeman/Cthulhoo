@@ -1,0 +1,63 @@
+id: law-fines
+text: Name something you can be fined for in Australia.
+flavor: The fine is due at the bottom of the trench. Late fees are charged in years.
+rules: Any offence or rule-breaking that usually ends in a fine or an on-the-spot penalty notice, rather than jail.
+section: Starters
+---
+1 Speeding | Speeding fine | Speed camera
+1 Parking | Parking fine | Parking ticket | Illegal parking | Overstaying a parking meter
+1 Littering | Dropping rubbish | Throwing rubbish | Litter
+1 Not wearing a seatbelt | No seatbelt
+1 Using a phone while driving | Phone while driving | Mobile phone | Using your phone while driving | Texting while driving | Phone driving
+1 Running a red light | Red light
+1 Fare evasion | Not paying for the train | Not tapping on | Not touching on | Not paying your fare | Riding without a ticket | No ticket | No Opal | No Myki | Not paying for public transport | Not paying for the bus | Not paying for the tram
+1 No helmet | Riding without a helmet | Not wearing a bike helmet
+2 Jaywalking
+2 Smoking in a no-smoking area | Smoking where it's banned | Smoking near a playground | Smoking in a car with kids | Vaping | Smoking | Smoking in public
+2 Not voting | Failing to vote :: Voting is compulsory in Australia. Skip a federal election without a good reason and the penalty is $20.
+2 Dog off leash | Unleashed dog | Not picking up dog poo | Dog poo | Unregistered dog | Dog not registered
+2 Drink driving | Low-range drink driving
+2 Graffiti | Tagging | Vandalism
+2 Swearing in public | Offensive language | Swearing
+2 Public drunkenness | Drinking in public | Drinking in an alcohol-free zone | Public drinking | Drinking in the street
+2 Noise | Loud music | Noisy party | Barking dog | Excessive noise
+2 Unregistered car | Unregistered vehicle | No rego
+2 Late tax return | Not lodging a tax return | Lodging late
+2 Late library books | Overdue library books :: Many Australian councils have scrapped library late fines, because they mostly kept children away.
+2 Not wearing a mask | Breaching COVID rules
+2 Fishing without a licence | Fishing licence | Undersize fish | Over the bag limit | Taking too many fish
+2 Illegal dumping | Dumping rubbish
+2 Burning off | Lighting a fire on a total fire ban day | Total fire ban | Campfire
+2 Unlicensed driving | Driving without a licence
+2 Tailgating
+2 Unsecured load
+2 Carrying a knife | Knife
+2 Not keeping your pool fenced | Pool fence
+2 Selling alcohol to minors | Underage drinking | Fake ID
+2 Taking shells from a national park | Picking plants in a national park | Feeding wildlife
+2 Bringing fruit into another state | Fruit fly zone | Quarantine | Bringing food into Australia | Not declaring food | Bringing fruit into Australia | Bringing fruit | Biosecurity :: Undeclared food at an Australian airport can cost you an on-the-spot fine of several thousand dollars.
+2 Driving in a bus lane | Bus lane | Transit lane | T2 lane
+2 Watering on the wrong day | Water restrictions | Breaking water restrictions
+2 Not having a smoke alarm | No smoke alarm
+2 Unregistered boat | Boating without a licence | No life jacket | Not wearing a life jacket
+2 Feet on train seats | Feet on the seat :: Putting your feet on a train seat in NSW or Victoria can earn an on-the-spot fine.
+2 Spitting | Spitting in public
+2 Public urination | Weeing in public
+2 Busking without a permit | Busking
+3 Riding an e-scooter on the footpath | E-scooter | Illegal e-scooter
+3 Overloaded trailer | Unsafe trailer
+3 Flying a drone near an airport | Drone | Drone too close to people
+3 Bald tyres | Unroadworthy car | Defect notice
+3 Not dipping high beam | High beam
+3 Number plate obscured | Dirty number plate
+3 Selling cigarettes to minors
+3 Failing to wear a seatbelt as a passenger
+3 Unsafe U-turn | U-turn
+3 Hooning | Burnout | Excessive noise from a car
+3 Animal cruelty
+3 Unpaid tolls | Toll | Not paying a toll
+3 Releasing helium balloons | Balloon release :: Releasing helium balloons is banned in Queensland and several other states, because they kill birds and turtles.
+3 Not registering a cat | Unregistered cat | Cat curfew
+4 Cigarette butt | Throwing a cigarette butt from a car
+6 Leaving your car unlocked | Leaving keys in the car | Leaving the window down :: In Victoria and NSW, leaving a parked car unlocked with a window open or keys inside can earn a fine.
+x Murder | Robbery | Armed robbery | Kidnapping :: That one ends in jail, not just a fine.

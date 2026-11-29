@@ -1,0 +1,59 @@
+id: law-punishments
+text: Name a punishment or sentence a court can give, now or in history.
+flavor: The sentence handed down in the deep is always the same: a very long time, somewhere very wet.
+rules: Any sentence, penalty or punishment a court can order today, or once ordered in the past.
+section: Courts
+---
+1 Prison | Jail | Gaol | Imprisonment | Prison sentence | Jail time | Custodial sentence | Locked up
+1 Fine | Fines | Monetary penalty
+1 Community service | Community work | Community service order
+1 Death penalty | Capital punishment | Execution | Death sentence :: Australia's last execution was Ronald Ryan's hanging in Melbourne in 1967. NSW was the last state to abolish the death penalty, in 1985.
+1 Life imprisonment | Life sentence | Life | Life in prison | Life without parole
+1 Losing your licence | Licence suspension | Disqualified from driving | Licence disqualification | Licence cancelled
+1 Hanging | The gallows | Hanged
+2 Good behaviour bond | Bond | Good behaviour order
+2 Suspended sentence | Suspended jail sentence
+2 Probation | Supervision order | Supervised release
+2 Parole :: Parole isn't the sentence itself. It's release before the end of a jail term, under supervision and conditions.
+2 Home detention | House arrest | Electronic monitoring | Ankle bracelet | Ankle monitor
+2 Community correction order | CCO | Intensive correction order | ICO
+2 Curfew
+2 Demerit points | Losing points
+2 Compensation order | Restitution | Paying the victim back | Reparation
+2 Caution | Warning | Police caution | Formal warning
+2 No conviction recorded | Dismissal | Conviction not recorded | Section 10 dismissal
+2 Transportation | Transported to Australia | Penal transportation | Sent to Australia :: Britain transported about 162,000 convicts to Australia between 1788 and 1868.
+2 Stocks | The stocks | Pillory :: The pillory locked a person's head and hands in place, so the crowd could pelt them with rotten food.
+2 Flogging | Whipping | Lashes | The lash | Cat o' nine tails | Birching | Caning
+2 Banishment | Exile
+2 Deportation | Visa cancellation
+2 Forfeiture | Asset confiscation | Confiscation | Proceeds of crime order
+2 Firing squad | Shooting
+2 Electric chair | Lethal injection | Gas chamber
+2 Beheading | Guillotine | Decapitation
+2 Hard labour | Chain gang | Penal servitude
+2 Solitary confinement | Solitary
+2 Youth detention | Juvenile detention | Juvie | Borstal | Reformatory
+2 Ducking stool :: The ducking stool plunged a "scold" into a river or pond, tied to a chair on a long beam.
+2 Burning at the stake | Burned at the stake
+2 Drawn and quartered | Hanged, drawn and quartered
+2 Stoning
+2 Branding
+2 Debtors' prison | Debtors prison
+2 Periodic detention | Weekend detention :: Weekend detention, serving a jail term on weekends while keeping a job, ran in NSW until 2010.
+2 Mandatory treatment | Drug court | Rehabilitation | Rehab | Diversion
+2 Apology order | Public apology
+2 Disqualification from being a director | Banned as a director | Director ban
+2 Cumulative sentence | Concurrent sentence
+2 Indefinite detention | Preventive detention | Continuing detention order
+2 Prison hulks | Hulks :: Prison hulks were rotting old warships moored on the Thames, packed with convicts waiting to be shipped to Australia.
+3 Outlawry | Outlawed | Declared an outlaw :: Ned Kelly and his gang were declared outlaws in 1878, meaning anyone could shoot them on sight.
+3 Gibbet | Gibbeting
+3 Breaking on the wheel | The wheel
+3 Pressing | Peine forte et dure :: Peine forte et dure, piling heavy weights on someone who refused to plead, was used in England until 1772.
+3 Scold's bridle | Branks
+3 Treadmill | Treadwheel
+3 Attainder | Bill of attainder
+3 Penal colony | Norfolk Island | Port Arthur | Moreton Bay
+4 Benefit of clergy :: Benefit of clergy let anyone who could read a Bible verse (the "neck verse") escape hanging for some crimes.
+6 Ticket of leave :: A ticket of leave let a well-behaved Australian convict work for wages and live where they chose before their sentence ended.
