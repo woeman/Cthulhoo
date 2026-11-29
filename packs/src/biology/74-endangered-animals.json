@@ -1,0 +1,1571 @@
+{
+ "id": "biology-endangered-animals",
+ "text": "Name an endangered animal.",
+ "category": "nature",
+ "flavor": "Creatures on the edge, counted one by one. The deep has taken many already; it would rather not take more.",
+ "rules": "Any animal listed as threatened, endangered or critically endangered, worldwide or in Australia, by its common name.",
+ "answers": [
+  {
+   "answer": "Tiger",
+   "aliases": [
+    "Tigers",
+    "Bengal tiger",
+    "Sumatran tiger",
+    "Amur tiger",
+    "Siberian tiger",
+    "Malayan tiger",
+    "Indochinese tiger",
+    "South China tiger",
+    "Tigre"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Giant panda",
+   "aliases": [
+    "Panda",
+    "Panda bear"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Orangutan",
+   "aliases": [
+    "Orangutans",
+    "Bornean orangutan",
+    "Sumatran orangutan",
+    "Orangutang"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rhino",
+   "aliases": [
+    "Rhinoceros",
+    "Black rhino",
+    "White rhino",
+    "Javan rhino",
+    "Sumatran rhino",
+    "Northern white rhino",
+    "Indian rhino",
+    "Greater one-horned rhinoceros",
+    "Rhinocerous"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Elephant",
+   "aliases": [
+    "African elephant",
+    "Asian elephant",
+    "Elephants",
+    "African forest elephant",
+    "Forest elephant",
+    "Bornean elephant",
+    "Indian elephant"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Koala",
+   "aliases": [
+    "Koalas"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gorilla",
+   "aliases": [
+    "Mountain gorilla",
+    "Western gorilla",
+    "Eastern gorilla",
+    "Western lowland gorilla",
+    "Eastern lowland gorilla",
+    "Cross River gorilla",
+    "Silverback"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snow leopard",
+   "tier": 2
+  },
+  {
+   "answer": "Polar bear",
+   "tier": 2
+  },
+  {
+   "answer": "Blue whale",
+   "tier": 2
+  },
+  {
+   "answer": "Sea turtle",
+   "aliases": [
+    "Hawksbill turtle",
+    "Green turtle",
+    "Leatherback",
+    "Loggerhead",
+    "Turtle",
+    "Green sea turtle",
+    "Hawksbill",
+    "Leatherback turtle",
+    "Loggerhead turtle",
+    "Kemp's ridley",
+    "Olive ridley",
+    "Flatback turtle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chimpanzee",
+   "aliases": [
+    "Chimp",
+    "Bonobo",
+    "Pygmy chimpanzee"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Red panda",
+   "tier": 2
+  },
+  {
+   "answer": "Pangolin",
+   "aliases": [
+    "Pangolins",
+    "Chinese pangolin",
+    "Scaly anteater"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vaquita",
+   "tier": 2
+  },
+  {
+   "answer": "Amur leopard",
+   "aliases": [
+    "Leopard",
+    "Far Eastern leopard",
+    "Arabian leopard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cheetah",
+   "tier": 2
+  },
+  {
+   "answer": "Tasmanian devil",
+   "tier": 2
+  },
+  {
+   "answer": "Bilby",
+   "aliases": [
+    "Greater bilby"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cassowary",
+   "tier": 2
+  },
+  {
+   "answer": "Numbat",
+   "tier": 2
+  },
+  {
+   "answer": "Northern hairy-nosed wombat",
+   "aliases": [
+    "Hairy-nosed wombat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Leadbeater's possum",
+   "aliases": [
+    "Fairy possum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kakapo",
+   "tier": 2
+  },
+  {
+   "answer": "Axolotl",
+   "tier": 2
+  },
+  {
+   "answer": "Sumatran elephant",
+   "tier": 2
+  },
+  {
+   "answer": "Red wolf",
+   "aliases": [
+    "Ethiopian wolf"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "African wild dog",
+   "aliases": [
+    "Painted dog",
+    "Hunting dog",
+    "Painted wolf",
+    "Cape hunting dog",
+    "Wild dog"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lion",
+   "tier": 2
+  },
+  {
+   "answer": "Grevy's zebra",
+   "tier": 2
+  },
+  {
+   "answer": "Okapi",
+   "tier": 2
+  },
+  {
+   "answer": "Bactrian camel",
+   "aliases": [
+    "Wild camel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saola",
+   "tier": 2
+  },
+  {
+   "answer": "Gharial",
+   "tier": 2
+  },
+  {
+   "answer": "Philippine eagle",
+   "tier": 3
+  },
+  {
+   "answer": "Whooping crane",
+   "tier": 3
+  },
+  {
+   "answer": "California condor",
+   "aliases": [
+    "Condor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kiwi",
+   "tier": 3
+  },
+  {
+   "answer": "Hector's dolphin",
+   "aliases": [
+    "Maui dolphin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "North Atlantic right whale",
+   "aliases": [
+    "Right whale",
+    "Southern right whale"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sei whale",
+   "aliases": [
+    "Fin whale"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dugong",
+   "tier": 3
+  },
+  {
+   "answer": "Manatee",
+   "tier": 3
+  },
+  {
+   "answer": "Hawaiian monk seal",
+   "aliases": [
+    "Mediterranean monk seal",
+    "Monk seal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Great white shark",
+   "aliases": [
+    "Whale shark",
+    "Hammerhead",
+    "Scalloped hammerhead",
+    "Hammerhead shark",
+    "Great hammerhead"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coral",
+   "aliases": [
+    "Staghorn coral",
+    "Elkhorn coral"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Platypus",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Listed as near threatened, and endangered in South Australia. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Spotted-tailed quoll",
+   "aliases": [
+    "Northern quoll",
+    "Quoll"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mountain pygmy possum",
+   "tier": 3
+  },
+  {
+   "answer": "Gouldian finch",
+   "tier": 3
+  },
+  {
+   "answer": "Regent honeyeater",
+   "tier": 3
+  },
+  {
+   "answer": "Orange-bellied parrot",
+   "tier": 3
+  },
+  {
+   "answer": "Swift parrot",
+   "tier": 3
+  },
+  {
+   "answer": "Night parrot",
+   "tier": 3
+  },
+  {
+   "answer": "Western swamp tortoise",
+   "tier": 3
+  },
+  {
+   "answer": "Southern corroboree frog",
+   "aliases": [
+    "Corroboree frog",
+    "Northern corroboree frog"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grey nurse shark",
+   "tier": 3
+  },
+  {
+   "answer": "Bridled nailtail wallaby",
+   "aliases": [
+    "Nailtail wallaby"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gilbert's potoroo",
+   "tier": 3
+  },
+  {
+   "answer": "Mahogany glider",
+   "tier": 3
+  },
+  {
+   "answer": "Black-flanked rock-wallaby",
+   "aliases": [
+    "Yellow-footed rock-wallaby",
+    "Rock wallaby"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Malleefowl",
+   "tier": 3
+  },
+  {
+   "answer": "Carnaby's cockatoo",
+   "tier": 3
+  },
+  {
+   "answer": "Eastern bristlebird",
+   "tier": 3
+  },
+  {
+   "answer": "Plains-wanderer",
+   "tier": 3
+  },
+  {
+   "answer": "Spotted handfish",
+   "aliases": [
+    "Handfish",
+    "Red handfish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Murray cod",
+   "tier": 3
+  },
+  {
+   "answer": "Golden lion tamarin",
+   "tier": 3
+  },
+  {
+   "answer": "Hyacinth macaw",
+   "aliases": [
+    "Spix's macaw"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Iberian lynx",
+   "tier": 3
+  },
+  {
+   "answer": "European mink",
+   "tier": 3
+  },
+  {
+   "answer": "Hirola",
+   "tier": 3
+  },
+  {
+   "answer": "Addax",
+   "tier": 3
+  },
+  {
+   "answer": "Kemp's ridley sea turtle",
+   "tier": 3
+  },
+  {
+   "answer": "Bornean pygmy elephant",
+   "tier": 3
+  },
+  {
+   "answer": "Black-footed ferret",
+   "tier": 3
+  },
+  {
+   "answer": "Mexican wolf",
+   "tier": 3
+  },
+  {
+   "answer": "Pygmy hippopotamus",
+   "aliases": [
+    "Pygmy hippo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Proboscis monkey",
+   "tier": 3
+  },
+  {
+   "answer": "Tapanuli orangutan",
+   "tier": 3
+  },
+  {
+   "answer": "Yangtze finless porpoise",
+   "aliases": [
+    "Finless porpoise"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chinese giant salamander",
+   "aliases": [
+    "Giant salamander"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sunda pangolin",
+   "tier": 3
+  },
+  {
+   "answer": "Asiatic lion",
+   "tier": 3
+  },
+  {
+   "answer": "Lord Howe Island stick insect",
+   "aliases": [
+    "Tree lobster"
+   ],
+   "tier": 6,
+   "lore": "Thought extinct after rats reached Lord Howe in 1918, a few were found in 2001 on Ball's Pyramid, a sea stack, living under one bush."
+  },
+  {
+   "answer": "Lemur",
+   "tier": 4,
+   "aliases": [
+    "Ring-tailed lemur"
+   ]
+  },
+  {
+   "answer": "Aye-aye",
+   "tier": 4
+  },
+  {
+   "answer": "Indri",
+   "tier": 4
+  },
+  {
+   "answer": "Sifaka",
+   "tier": 4,
+   "aliases": [
+    "Silky sifaka"
+   ]
+  },
+  {
+   "answer": "Cotton-top tamarin",
+   "tier": 4
+  },
+  {
+   "answer": "Snub-nosed monkey",
+   "tier": 4,
+   "aliases": [
+    "Golden snub-nosed monkey"
+   ]
+  },
+  {
+   "answer": "Tonkin snub-nosed monkey",
+   "tier": 4
+  },
+  {
+   "answer": "Siamang",
+   "tier": 4
+  },
+  {
+   "answer": "Gibbon",
+   "tier": 4,
+   "aliases": [
+    "Hainan gibbon",
+    "Lar gibbon"
+   ]
+  },
+  {
+   "answer": "Slow loris",
+   "tier": 4
+  },
+  {
+   "answer": "Tarsier",
+   "tier": 4
+  },
+  {
+   "answer": "Drill",
+   "tier": 4
+  },
+  {
+   "answer": "Mandrill",
+   "tier": 4
+  },
+  {
+   "answer": "Barbary macaque",
+   "tier": 4
+  },
+  {
+   "answer": "Celebes crested macaque",
+   "tier": 4,
+   "aliases": [
+    "Crested black macaque"
+   ]
+  },
+  {
+   "answer": "Muriqui",
+   "tier": 4
+  },
+  {
+   "answer": "Spider monkey",
+   "tier": 4
+  },
+  {
+   "answer": "Howler monkey",
+   "tier": 4
+  },
+  {
+   "answer": "Galápagos tortoise",
+   "tier": 4
+  },
+  {
+   "answer": "Radiated tortoise",
+   "tier": 4
+  },
+  {
+   "answer": "Ploughshare tortoise",
+   "tier": 4
+  },
+  {
+   "answer": "Komodo dragon",
+   "tier": 4
+  },
+  {
+   "answer": "Chinese alligator",
+   "tier": 4
+  },
+  {
+   "answer": "Philippine crocodile",
+   "tier": 4
+  },
+  {
+   "answer": "Cuban crocodile",
+   "tier": 4
+  },
+  {
+   "answer": "Orinoco crocodile",
+   "tier": 4
+  },
+  {
+   "answer": "Siamese crocodile",
+   "tier": 4
+  },
+  {
+   "answer": "Tuatara",
+   "tier": 4
+  },
+  {
+   "answer": "Olm",
+   "tier": 4
+  },
+  {
+   "answer": "Hellbender",
+   "tier": 4
+  },
+  {
+   "answer": "Golden mantella",
+   "tier": 4
+  },
+  {
+   "answer": "Panamanian golden frog",
+   "tier": 4
+  },
+  {
+   "answer": "Baiji",
+   "tier": 4,
+   "aliases": [
+    "Yangtze river dolphin"
+   ]
+  },
+  {
+   "answer": "Irrawaddy dolphin",
+   "tier": 4
+  },
+  {
+   "answer": "Ganges river dolphin",
+   "tier": 4
+  },
+  {
+   "answer": "Amazon river dolphin",
+   "tier": 4,
+   "aliases": [
+    "Boto",
+    "Pink river dolphin"
+   ]
+  },
+  {
+   "answer": "Sperm whale",
+   "tier": 4
+  },
+  {
+   "answer": "Steller sea lion",
+   "tier": 4
+  },
+  {
+   "answer": "Australian sea lion",
+   "tier": 4
+  },
+  {
+   "answer": "Galápagos penguin",
+   "tier": 4
+  },
+  {
+   "answer": "African penguin",
+   "tier": 4
+  },
+  {
+   "answer": "Yellow-eyed penguin",
+   "tier": 4,
+   "aliases": [
+    "Hoiho"
+   ]
+  },
+  {
+   "answer": "Emperor penguin",
+   "tier": 4
+  },
+  {
+   "answer": "Takahē",
+   "tier": 4
+  },
+  {
+   "answer": "Kea",
+   "tier": 4
+  },
+  {
+   "answer": "Kākā",
+   "tier": 4
+  },
+  {
+   "answer": "Kiwi bird",
+   "tier": 4,
+   "aliases": [
+    "North Island brown kiwi",
+    "Rowi",
+    "Little spotted kiwi"
+   ]
+  },
+  {
+   "answer": "Black robin",
+   "tier": 4
+  },
+  {
+   "answer": "Black stilt",
+   "tier": 4,
+   "aliases": [
+    "Kakī"
+   ]
+  },
+  {
+   "answer": "Mauritius kestrel",
+   "tier": 4
+  },
+  {
+   "answer": "Pink pigeon",
+   "tier": 4
+  },
+  {
+   "answer": "Lear's macaw",
+   "tier": 4
+  },
+  {
+   "answer": "Great green macaw",
+   "tier": 4
+  },
+  {
+   "answer": "Kākāriki",
+   "tier": 4,
+   "aliases": [
+    "Orange-fronted parakeet"
+   ]
+  },
+  {
+   "answer": "Bali myna",
+   "tier": 4,
+   "aliases": [
+    "Bali starling"
+   ]
+  },
+  {
+   "answer": "Javan hawk-eagle",
+   "tier": 4
+  },
+  {
+   "answer": "Harpy eagle",
+   "tier": 4
+  },
+  {
+   "answer": "Steller's sea eagle",
+   "tier": 4
+  },
+  {
+   "answer": "Spoon-billed sandpiper",
+   "tier": 4
+  },
+  {
+   "answer": "Christmas Island frigatebird",
+   "tier": 4
+  },
+  {
+   "answer": "Albatross",
+   "tier": 4,
+   "aliases": [
+    "Wandering albatross",
+    "Amsterdam albatross"
+   ]
+  },
+  {
+   "answer": "Shoebill",
+   "tier": 4
+  },
+  {
+   "answer": "Northern bald ibis",
+   "tier": 4,
+   "aliases": [
+    "Bald ibis"
+   ]
+  },
+  {
+   "answer": "Crested ibis",
+   "tier": 4
+  },
+  {
+   "answer": "Red-crowned crane",
+   "tier": 4
+  },
+  {
+   "answer": "Siberian crane",
+   "tier": 4
+  },
+  {
+   "answer": "Kagu",
+   "tier": 4
+  },
+  {
+   "answer": "Helmeted hornbill",
+   "tier": 4
+  },
+  {
+   "answer": "Great Indian bustard",
+   "tier": 4
+  },
+  {
+   "answer": "Bengal florican",
+   "tier": 4
+  },
+  {
+   "answer": "Vulture",
+   "tier": 4,
+   "aliases": [
+    "White-backed vulture",
+    "Hooded vulture",
+    "Rüppell's vulture"
+   ]
+  },
+  {
+   "answer": "Andean condor",
+   "tier": 4
+  },
+  {
+   "answer": "Saiga",
+   "tier": 4,
+   "aliases": [
+    "Saiga antelope"
+   ]
+  },
+  {
+   "answer": "Scimitar oryx",
+   "tier": 4,
+   "aliases": [
+    "Scimitar-horned oryx"
+   ]
+  },
+  {
+   "answer": "Arabian oryx",
+   "tier": 4
+  },
+  {
+   "answer": "Dama gazelle",
+   "tier": 4
+  },
+  {
+   "answer": "Mountain bongo",
+   "tier": 4,
+   "aliases": [
+    "Bongo"
+   ]
+  },
+  {
+   "answer": "Tamaraw",
+   "tier": 4
+  },
+  {
+   "answer": "Anoa",
+   "tier": 4
+  },
+  {
+   "answer": "Banteng",
+   "tier": 4
+  },
+  {
+   "answer": "Gaur",
+   "tier": 4
+  },
+  {
+   "answer": "Wild water buffalo",
+   "tier": 4
+  },
+  {
+   "answer": "Przewalski's horse",
+   "tier": 4,
+   "aliases": [
+    "Przewalski horse",
+    "Takhi"
+   ]
+  },
+  {
+   "answer": "Mountain zebra",
+   "tier": 4
+  },
+  {
+   "answer": "Wild ass",
+   "tier": 4,
+   "aliases": [
+    "African wild ass",
+    "Somali wild ass"
+   ]
+  },
+  {
+   "answer": "Hippopotamus",
+   "tier": 4,
+   "aliases": [
+    "Hippo"
+   ]
+  },
+  {
+   "answer": "Giraffe",
+   "tier": 4,
+   "aliases": [
+    "Reticulated giraffe"
+   ]
+  },
+  {
+   "answer": "Mountain tapir",
+   "tier": 4,
+   "aliases": [
+    "Malayan tapir",
+    "Tapir"
+   ]
+  },
+  {
+   "answer": "Sun bear",
+   "tier": 4
+  },
+  {
+   "answer": "Sloth bear",
+   "tier": 4
+  },
+  {
+   "answer": "Asiatic black bear",
+   "tier": 4,
+   "aliases": [
+    "Moon bear"
+   ]
+  },
+  {
+   "answer": "Spectacled bear",
+   "tier": 4,
+   "aliases": [
+    "Andean bear"
+   ]
+  },
+  {
+   "answer": "Clouded leopard",
+   "tier": 4
+  },
+  {
+   "answer": "Fishing cat",
+   "tier": 4
+  },
+  {
+   "answer": "Flat-headed cat",
+   "tier": 4
+  },
+  {
+   "answer": "Asiatic cheetah",
+   "tier": 4
+  },
+  {
+   "answer": "Dhole",
+   "tier": 4
+  },
+  {
+   "answer": "Darwin's fox",
+   "tier": 4
+  },
+  {
+   "answer": "Island fox",
+   "tier": 4
+  },
+  {
+   "answer": "Sea otter",
+   "tier": 4
+  },
+  {
+   "answer": "Giant otter",
+   "tier": 4
+  },
+  {
+   "answer": "Fossa",
+   "tier": 4
+  },
+  {
+   "answer": "Hispaniolan solenodon",
+   "tier": 4,
+   "aliases": [
+    "Solenodon"
+   ]
+  },
+  {
+   "answer": "Golden-rumped elephant shrew",
+   "tier": 4
+  },
+  {
+   "answer": "Riverine rabbit",
+   "tier": 4
+  },
+  {
+   "answer": "Volcano rabbit",
+   "tier": 4
+  },
+  {
+   "answer": "Pygmy rabbit",
+   "tier": 4
+  },
+  {
+   "answer": "Kangaroo rat",
+   "tier": 4
+  },
+  {
+   "answer": "Vancouver Island marmot",
+   "tier": 4
+  },
+  {
+   "answer": "Bumblebee bat",
+   "tier": 4,
+   "aliases": [
+    "Kitti's hog-nosed bat"
+   ]
+  },
+  {
+   "answer": "Flying fox",
+   "tier": 4,
+   "aliases": [
+    "Spectacled flying fox",
+    "Grey-headed flying fox"
+   ]
+  },
+  {
+   "answer": "Ghost bat",
+   "tier": 4
+  },
+  {
+   "answer": "Southern bent-wing bat",
+   "tier": 4
+  },
+  {
+   "answer": "Christmas Island flying fox",
+   "tier": 4
+  },
+  {
+   "answer": "Woylie",
+   "tier": 4,
+   "aliases": [
+    "Brush-tailed bettong"
+   ]
+  },
+  {
+   "answer": "Northern bettong",
+   "tier": 4
+  },
+  {
+   "answer": "Burrowing bettong",
+   "tier": 4,
+   "aliases": [
+    "Boodie"
+   ]
+  },
+  {
+   "answer": "Western quoll",
+   "tier": 4,
+   "aliases": [
+    "Chuditch"
+   ]
+  },
+  {
+   "answer": "Eastern quoll",
+   "tier": 4
+  },
+  {
+   "answer": "Greater glider",
+   "tier": 4
+  },
+  {
+   "answer": "Western ringtail possum",
+   "tier": 4
+  },
+  {
+   "answer": "Long-footed potoroo",
+   "tier": 4
+  },
+  {
+   "answer": "Quokka",
+   "tier": 4
+  },
+  {
+   "answer": "Golden bandicoot",
+   "tier": 4
+  },
+  {
+   "answer": "Eastern barred bandicoot",
+   "tier": 4
+  },
+  {
+   "answer": "Western barred bandicoot",
+   "tier": 4
+  },
+  {
+   "answer": "Dibbler",
+   "tier": 4
+  },
+  {
+   "answer": "Julia Creek dunnart",
+   "tier": 4
+  },
+  {
+   "answer": "Kangaroo Island dunnart",
+   "tier": 4
+  },
+  {
+   "answer": "Sandhill dunnart",
+   "tier": 4
+  },
+  {
+   "answer": "Brush-tailed rock-wallaby",
+   "tier": 4
+  },
+  {
+   "answer": "Proserpine rock-wallaby",
+   "tier": 4
+  },
+  {
+   "answer": "Banded hare-wallaby",
+   "tier": 4,
+   "aliases": [
+    "Mala"
+   ]
+  },
+  {
+   "answer": "Rufous hare-wallaby",
+   "tier": 4
+  },
+  {
+   "answer": "Tree kangaroo",
+   "tier": 4,
+   "aliases": [
+    "Lumholtz's tree-kangaroo",
+    "Bennett's tree-kangaroo",
+    "Goodfellow's tree-kangaroo"
+   ]
+  },
+  {
+   "answer": "Christmas Island shrew",
+   "tier": 4
+  },
+  {
+   "answer": "Smoky mouse",
+   "tier": 4
+  },
+  {
+   "answer": "Pookila",
+   "tier": 4,
+   "aliases": [
+    "New Holland mouse"
+   ]
+  },
+  {
+   "answer": "Heath mouse",
+   "tier": 4
+  },
+  {
+   "answer": "Golden-shouldered parrot",
+   "tier": 4
+  },
+  {
+   "answer": "Western ground parrot",
+   "tier": 4
+  },
+  {
+   "answer": "Princess parrot",
+   "tier": 4
+  },
+  {
+   "answer": "Glossy black cockatoo",
+   "tier": 4
+  },
+  {
+   "answer": "Red-tailed black cockatoo",
+   "tier": 4
+  },
+  {
+   "answer": "Baudin's cockatoo",
+   "tier": 4
+  },
+  {
+   "answer": "Gang-gang cockatoo",
+   "tier": 4
+  },
+  {
+   "answer": "Superb parrot",
+   "tier": 4
+  },
+  {
+   "answer": "Southern cassowary",
+   "tier": 4
+  },
+  {
+   "answer": "Helmeted honeyeater",
+   "tier": 4
+  },
+  {
+   "answer": "Eungella honeyeater",
+   "tier": 4
+  },
+  {
+   "answer": "Painted honeyeater",
+   "tier": 4
+  },
+  {
+   "answer": "Black-throated finch",
+   "tier": 4
+  },
+  {
+   "answer": "Star finch",
+   "tier": 4
+  },
+  {
+   "answer": "Hooded plover",
+   "tier": 4
+  },
+  {
+   "answer": "Eastern curlew",
+   "tier": 4,
+   "aliases": [
+    "Far eastern curlew"
+   ]
+  },
+  {
+   "answer": "Australasian bittern",
+   "tier": 4
+  },
+  {
+   "answer": "Red goshawk",
+   "tier": 4
+  },
+  {
+   "answer": "Mallee emu-wren",
+   "tier": 4
+  },
+  {
+   "answer": "Western bristlebird",
+   "tier": 4
+  },
+  {
+   "answer": "Noisy scrub-bird",
+   "tier": 4
+  },
+  {
+   "answer": "Coxen's fig parrot",
+   "tier": 4
+  },
+  {
+   "answer": "Lord Howe woodhen",
+   "tier": 4
+  },
+  {
+   "answer": "Norfolk Island green parrot",
+   "tier": 4
+  },
+  {
+   "answer": "Christmas Island hawk-owl",
+   "tier": 4
+  },
+  {
+   "answer": "Abbott's booby",
+   "tier": 4
+  },
+  {
+   "answer": "Grey-headed albatross",
+   "tier": 4
+  },
+  {
+   "answer": "Trout cod",
+   "tier": 4
+  },
+  {
+   "answer": "Macquarie perch",
+   "tier": 4
+  },
+  {
+   "answer": "Australian lungfish",
+   "tier": 4,
+   "aliases": [
+    "Queensland lungfish"
+   ]
+  },
+  {
+   "answer": "Speartooth shark",
+   "tier": 4
+  },
+  {
+   "answer": "Sawfish",
+   "tier": 4,
+   "aliases": [
+    "Largetooth sawfish",
+    "Green sawfish"
+   ]
+  },
+  {
+   "answer": "Manta ray",
+   "tier": 4,
+   "aliases": [
+    "Giant manta ray"
+   ]
+  },
+  {
+   "answer": "Angel shark",
+   "tier": 4
+  },
+  {
+   "answer": "Shortfin mako",
+   "tier": 4,
+   "aliases": [
+    "Mako shark"
+   ]
+  },
+  {
+   "answer": "Oceanic whitetip shark",
+   "tier": 4,
+   "aliases": [
+    "Whitetip shark"
+   ]
+  },
+  {
+   "answer": "Basking shark",
+   "tier": 4
+  },
+  {
+   "answer": "Bluefin tuna",
+   "tier": 4,
+   "aliases": [
+    "Southern bluefin tuna",
+    "Atlantic bluefin tuna"
+   ]
+  },
+  {
+   "answer": "European eel",
+   "tier": 4
+  },
+  {
+   "answer": "Sturgeon",
+   "tier": 4,
+   "aliases": [
+    "Beluga sturgeon",
+    "Chinese sturgeon",
+    "Lake sturgeon"
+   ]
+  },
+  {
+   "answer": "Paddlefish",
+   "tier": 4
+  },
+  {
+   "answer": "Mekong giant catfish",
+   "tier": 4
+  },
+  {
+   "answer": "Humphead wrasse",
+   "tier": 4,
+   "aliases": [
+    "Napoleon wrasse"
+   ]
+  },
+  {
+   "answer": "Seahorse",
+   "tier": 4
+  },
+  {
+   "answer": "Totoaba",
+   "tier": 4
+  },
+  {
+   "answer": "Devils Hole pupfish",
+   "tier": 4,
+   "aliases": [
+    "Pupfish"
+   ]
+  },
+  {
+   "answer": "Coelacanth",
+   "tier": 4
+  },
+  {
+   "answer": "Gooty sapphire tarantula",
+   "tier": 4
+  },
+  {
+   "answer": "Monarch butterfly",
+   "tier": 4
+  },
+  {
+   "answer": "Rusty patched bumblebee",
+   "tier": 4
+  },
+  {
+   "answer": "Queen Alexandra's birdwing",
+   "tier": 4
+  },
+  {
+   "answer": "Richmond birdwing",
+   "tier": 4
+  },
+  {
+   "answer": "Bogong moth",
+   "tier": 4
+  },
+  {
+   "answer": "Giant Gippsland earthworm",
+   "tier": 4
+  },
+  {
+   "answer": "Blue-throated macaw",
+   "tier": 4
+  },
+  {
+   "answer": "Grauer's gorilla",
+   "tier": 4
+  },
+  {
+   "answer": "Tibetan antelope",
+   "tier": 4,
+   "aliases": [
+    "Chiru"
+   ]
+  },
+  {
+   "answer": "Javan leopard",
+   "tier": 4
+  },
+  {
+   "answer": "Sri Lankan leopard",
+   "tier": 4
+  },
+  {
+   "answer": "Persian leopard",
+   "tier": 4
+  },
+  {
+   "answer": "Hedgehog",
+   "tier": 4
+  },
+  {
+   "answer": "Puffin",
+   "tier": 4,
+   "aliases": [
+    "Atlantic puffin"
+   ]
+  },
+  {
+   "answer": "Turtle dove",
+   "tier": 4
+  },
+  {
+   "answer": "Grey parrot",
+   "tier": 4,
+   "aliases": [
+    "African grey parrot"
+   ]
+  },
+  {
+   "answer": "Lesser prairie chicken",
+   "tier": 4
+  },
+  {
+   "answer": "Greater sage-grouse",
+   "tier": 4
+  },
+  {
+   "answer": "Florida panther",
+   "tier": 4
+  },
+  {
+   "answer": "Grizzly bear",
+   "tier": 4
+  },
+  {
+   "answer": "Gopher tortoise",
+   "tier": 4
+  },
+  {
+   "answer": "Desert tortoise",
+   "tier": 4
+  },
+  {
+   "answer": "Bog turtle",
+   "tier": 4
+  },
+  {
+   "answer": "Pallid sturgeon",
+   "tier": 4
+  },
+  {
+   "answer": "Hawaiian crow",
+   "tier": 4,
+   "aliases": [
+    "ʻAlalā"
+   ]
+  },
+  {
+   "answer": "Nene",
+   "tier": 4,
+   "aliases": [
+    "Hawaiian goose"
+   ]
+  },
+  {
+   "answer": "Kiwikiu",
+   "tier": 4
+  },
+  {
+   "answer": "Puaiohi",
+   "tier": 4
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Dodo",
+   "aliases": [
+    "Thylacine",
+    "Tasmanian tiger",
+    "Woolly mammoth",
+    "Mammoth",
+    "Passenger pigeon",
+    "Dinosaur",
+    "Quagga"
+   ],
+   "reason": "Not endangered any more: it is gone for good."
+  },
+  {
+   "answer": "Animal",
+   "aliases": [
+    "Endangered",
+    "Extinct",
+    "Species",
+    "Wildlife"
+   ],
+   "reason": "Which animal? The deep wants a name."
+  }
+ ],
+ "section": "Ecology"
+}

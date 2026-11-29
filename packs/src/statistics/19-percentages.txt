@@ -1,0 +1,55 @@
+id: statistics-percentages
+text: Name something that is often given as a percentage.
+flavor: Battery: 3%. Oxygen: 3%. The diver checks again. Both readings are falling.
+rules: Any everyday figure commonly shown as a percentage (a number out of 100).
+section: Stats in life
+---
+1 Phone battery | Battery | Battery life | Battery level | Charge
+1 Test score | Test results | Marks | Exam results | Grade | Score | Mark
+1 Discount | Sale | Percent off | 50% off | Discounts | Sales
+1 Chance of rain | Rain chance | Weather | Probability of rain
+1 Interest rate | Interest | Interest rates | Cash rate | Mortgage rate
+1 Download progress | Loading | Loading bar | Progress bar | Download | Downloading | Upload
+2 Tax | GST | Tax rate | Income tax | Sales tax
+2 Tip | Tips | Tipping | Service charge
+2 Humidity | Relative humidity
+2 Alcohol content | ABV | Alcohol percentage | Alcohol volume
+2 Unemployment rate | Unemployment | Jobless rate
+2 Inflation | Inflation rate | Price rises | CPI
+2 Votes | Vote share | Election results | Two-party preferred | Polls | Approval rating | Opinion polls
+2 Body fat | Body fat percentage
+2 Attendance | School attendance | Attendance rate
+2 Cocoa | Cocoa content | Dark chocolate | 70% dark chocolate
+2 Fat content | Milk fat | Fat-free | 99% fat free | Reduced fat | Juice content | Fruit juice | Meat content | Juice | Milk | Fruit content
+2 Daily intake | Percentage daily intake | % DI | Nutrition label
+2 Win rate | Win percentage | Winning percentage | Shooting percentage | Goal accuracy | Free throw percentage | Pass completion
+2 Profit | Profit margin | Markup | Margin | Return | Returns | Growth
+2 Population growth | Growth rate | Birth rate
+2 Commission | Fees | Superannuation | Super rate | Super guarantee | Pay rise | Wage growth
+2 Progress | Completion | Percent done | Completion rate
+2 Pass rate | Fail rate | Success rate
+2 Brightness | Volume | Screen brightness | Speaker volume
+2 Wool | Cotton | Polyester | Fabric content | 100% cotton | Clothing labels
+2 Ink level | Printer ink | Toner
+2 Storage | Phone storage | Disk space | Memory used | CPU usage | Data used | Data
+3 Vaccination rate | Immunisation rate | Vaccine effectiveness | Efficacy
+3 Rotten Tomatoes | Tomatometer | Review score | Approval score
+3 Literacy rate | Graduation rate | Retention rate | Dropout rate
+3 Occupancy rate | Vacancy rate | Rental vacancy
+3 Recycling rate | Renewable energy share | Renewables | Renewable energy | Renewable energy percentage
+3 Cloud cover | Moon illumination | Moon phase
+3 Accuracy | Error rate | Confidence | Confidence level | 95% confidence
+3 Market share | Share of the market
+3 Gradient | Slope | Grade of a road | Road gradient
+3 Water content | Water in the body | 60% water | Moisture
+3 Blood oxygen | Oxygen saturation | SpO2 | O2 sats
+3 Ownership | Stake | Shareholding | Equity
+3 Ozone | Carbon dioxide | Oxygen in the air | 21% oxygen
+3 Purity | Gold purity | Pure | 99.9% pure | Bacteria killed | Kills 99.9% of germs
+3 Percentile | Rank | ATAR
+3 Off-peak discount | Concession | Seniors discount
+4 Relative risk | Risk reduction | Survival rate
+4 Duty cycle | Efficiency | Energy efficiency
+4 Opacity | Transparency | Tint | Window tint
+6 Albedo | Reflectivity :: The share of sunlight a surface bounces back: fresh snow reflects about 80 to 90 per cent, open ocean less than 10.
+x Temperature | Speed | Height :: Those come in units, not percentages.

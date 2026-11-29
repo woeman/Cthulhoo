@@ -1,0 +1,2138 @@
+{
+ "id": "statistics-card-games",
+ "text": "Name a card game.",
+ "category": "misc",
+ "flavor": "Down here the cards are soft with salt, and whoever deals has been dealing for a very long time.",
+ "rules": "Any game played mainly with cards: traditional and gambling games, patience, party games, trading card and digital card games, special packs like Uno's included. Board, tile and dice games don't count.",
+ "answers": [
+  {
+   "answer": "Poker",
+   "aliases": [
+    "Poker card game",
+    "Poka"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Blackjack",
+   "aliases": [
+    "Twenty-one",
+    "21"
+   ],
+   "tier": 1,
+   "lore": "Legend says it is named after a bonus once paid for a hand of the ace of spades and a black jack."
+  },
+  {
+   "answer": "Snap",
+   "aliases": [
+    "Animal Snap"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rummy",
+   "aliases": [
+    "Rum",
+    "Rhummy",
+    "Rummie"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bridge",
+   "aliases": [
+    "Contract bridge",
+    "Duplicate bridge",
+    "Rubber bridge",
+    "Auction bridge"
+   ],
+   "tier": 1,
+   "lore": "Contract bridge was devised by Harold Vanderbilt on a cruise ship in 1925."
+  },
+  {
+   "answer": "Patience",
+   "aliases": [
+    "Solitaire",
+    "Windows Solitaire",
+    "Patience card game",
+    "Microsoft solitaire"
+   ],
+   "tier": 1,
+   "lore": "Microsoft put it in Windows 3.0 in 1990, partly to teach people to use a mouse by dragging the cards about."
+  },
+  {
+   "answer": "Uno",
+   "aliases": [
+    "Uno Flip",
+    "Uno No Mercy",
+    "Uno Attack"
+   ],
+   "tier": 1,
+   "lore": "Invented in 1971 by Merle Robbins, an Ohio barber, to settle a family argument over the rules of Crazy Eights."
+  },
+  {
+   "answer": "Go Fish",
+   "aliases": [
+    "Go Fishing",
+    "Fish"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Whist",
+   "aliases": [
+    "Partnership whist",
+    "Short whist",
+    "Long whist"
+   ],
+   "tier": 2,
+   "lore": "Phileas Fogg plays it all the way round the world in Jules Verne's Around the World in Eighty Days."
+  },
+  {
+   "answer": "Hearts",
+   "tier": 2
+  },
+  {
+   "answer": "Spades",
+   "tier": 2
+  },
+  {
+   "answer": "Gin rummy",
+   "aliases": [
+    "Gin",
+    "Gin rum",
+    "Oklahoma gin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Canasta",
+   "aliases": [
+    "Kanasta"
+   ],
+   "tier": 2,
+   "lore": "Invented in Uruguay in 1939. Its name is Spanish for basket."
+  },
+  {
+   "answer": "Cribbage",
+   "aliases": [
+    "Crib",
+    "Cribbage board"
+   ],
+   "tier": 2,
+   "lore": "Said to have been invented by the poet Sir John Suckling in the 1630s.",
+   "lenient": [
+    {
+     "said": [
+      "Cribbage board"
+     ],
+     "line": "That's the board. The game you peg on it counts."
+    }
+   ]
+  },
+  {
+   "answer": "Pontoon",
+   "aliases": [
+    "Vingt-et-un",
+    "Vingt-un",
+    "Van John"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Baccarat",
+   "aliases": [
+    "Baccara",
+    "Bacarat",
+    "Mini baccarat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Texas hold 'em",
+   "aliases": [
+    "Hold 'em",
+    "Ultimate Texas hold 'em",
+    "Hold em poker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Old Maid",
+   "aliases": [
+    "Babanuki"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Happy Families",
+   "tier": 2
+  },
+  {
+   "answer": "Cheat",
+   "aliases": [
+    "I Doubt It",
+    "Bullshit",
+    "BS",
+    "Bluff"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Bullshit",
+      "BS"
+     ],
+     "line": "The ruder name for Cheat, the one played at the back of the bus. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "War",
+   "aliases": [
+    "Battle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crazy Eights",
+   "aliases": [
+    "Crazy 8s",
+    "Crazy 8",
+    "Crazy eight",
+    "Eights"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Concentration",
+   "aliases": [
+    "Pairs",
+    "Memory",
+    "Pelmanism",
+    "Matching pairs",
+    "Match",
+    "Pexeso"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Top Trumps",
+   "aliases": [
+    "Trumps"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Exploding Kittens",
+   "tier": 2
+  },
+  {
+   "answer": "Cards Against Humanity",
+   "aliases": [
+    "CAH"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Magic: The Gathering",
+   "aliases": [
+    "Magic",
+    "MTG",
+    "MTG Arena",
+    "Magic Arena"
+   ],
+   "tier": 2,
+   "lore": "Designed by Richard Garfield, a maths professor, and released in 1993: the first trading card game."
+  },
+  {
+   "answer": "Pokémon Trading Card Game",
+   "aliases": [
+    "Pokémon TCG",
+    "Pokémon cards",
+    "Pokémon",
+    "Pokémon TCG Pocket",
+    "Pokemon card game",
+    "Pokemon TCG Live"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yu-Gi-Oh!",
+   "aliases": [
+    "Yu-Gi-Oh Trading Card Game",
+    "Duel Links",
+    "Master Duel",
+    "Yu-Gi-Oh! Duel Links",
+    "Yu-Gi-Oh! Master Duel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Euchre",
+   "aliases": [
+    "Euker",
+    "Bid euchre"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Klondike",
+   "aliases": [
+    "Klondike solitaire",
+    "Klondike patience"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spider solitaire",
+   "aliases": [
+    "Spider",
+    "Spider patience"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "FreeCell",
+   "aliases": [
+    "FreeCell solitaire"
+   ],
+   "tier": 3,
+   "lore": "Of the 32,000 deals in Microsoft's original FreeCell, only one, number 11982, can't be won."
+  },
+  {
+   "answer": "Solo whist",
+   "aliases": [
+    "Solo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Knockout whist",
+   "aliases": [
+    "Knockout"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oh Hell",
+   "aliases": [
+    "Oh Well",
+    "Oh Heck",
+    "Nomination whist",
+    "Blackout",
+    "Up and down the river",
+    "Contract whist",
+    "Estimation whist",
+    "Judgement",
+    "Kachuful",
+    "Kachufool",
+    "Blob"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pinochle",
+   "aliases": [
+    "Pinocle",
+    "Penuchle",
+    "Binocle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bezique",
+   "aliases": [
+    "Bésigue"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Skat",
+   "tier": 3
+  },
+  {
+   "answer": "Napoleon",
+   "aliases": [
+    "Nap"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cassino",
+   "aliases": [
+    "Casino",
+    "Royal casino"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brag",
+   "aliases": [
+    "Three card brag",
+    "3 card brag"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Omaha",
+   "aliases": [
+    "Omaha hold 'em",
+    "Omaha poker",
+    "Pot-limit Omaha",
+    "PLO"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Seven-card stud",
+   "aliases": [
+    "7 card stud",
+    "Stud poker",
+    "Stud"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Five-card draw",
+   "aliases": [
+    "5 card draw",
+    "Draw poker"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Strip poker",
+   "tier": 3
+  },
+  {
+   "answer": "Chemin de fer",
+   "aliases": [
+    "Chemmy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Beggar-my-neighbour",
+   "aliases": [
+    "Beggar my neighbor",
+    "Beggar your neighbour",
+    "Beggar thy neighbour",
+    "Strip Jack Naked",
+    "Beat your neighbour out of doors"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Slapjack",
+   "tier": 3
+  },
+  {
+   "answer": "Egyptian Ratscrew",
+   "aliases": [
+    "ERS",
+    "Egyptian War"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spoons",
+   "tier": 3
+  },
+  {
+   "answer": "Spit",
+   "tier": 3
+  },
+  {
+   "answer": "Speed",
+   "tier": 3
+  },
+  {
+   "answer": "Racing Demon",
+   "aliases": [
+    "Nertz",
+    "Pounce",
+    "Race patience",
+    "Nerts"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sevens",
+   "aliases": [
+    "Fan Tan",
+    "Parliament",
+    "Card dominoes",
+    "Badam Satti",
+    "Badam Saat",
+    "Satte pe satta"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "President",
+   "aliases": [
+    "Scum",
+    "Arsehole",
+    "Asshole",
+    "President and Scum",
+    "Daifugō",
+    "Daihinmin",
+    "Kings and peasants",
+    "Capitalism"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Arsehole",
+      "Asshole",
+      "Scum"
+     ],
+     "line": "The ruder name for President. The deep has made you president anyway. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Palace",
+   "aliases": [
+    "Shithead",
+    "Karma",
+    "Shed"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Shithead"
+     ],
+     "line": "The ruder name for Palace. The deep has pretended not to hear it. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Switch",
+   "aliases": [
+    "Two-Four-Jack",
+    "Last Card"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Skip-Bo",
+   "tier": 3
+  },
+  {
+   "answer": "Phase 10",
+   "tier": 3
+  },
+  {
+   "answer": "Monopoly Deal",
+   "aliases": [
+    "Monopoly card game"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dobble",
+   "aliases": [
+    "Spot It!"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tarot",
+   "aliases": [
+    "Tarock",
+    "Tarocchi",
+    "Tarocco",
+    "French tarot",
+    "Tarok",
+    "Tarot cards"
+   ],
+   "tier": 3,
+   "lore": "Tarot packs were invented in 15th-century Italy for a trick-taking game. Telling fortunes with them came some 300 years later."
+  },
+  {
+   "answer": "Hearthstone",
+   "tier": 3
+  },
+  {
+   "answer": "52 Pickup",
+   "aliases": [
+    "Fifty-two pickup",
+    "52 card pickup"
+   ],
+   "tier": 3,
+   "lore": "Less a game than a prank: the dealer flings the whole pack in the air, and you pick it up."
+  },
+  {
+   "answer": "Five Hundred",
+   "aliases": [
+    "500"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kalooki",
+   "aliases": [
+    "Kaluki",
+    "Kalookie",
+    "Kaloochi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Newmarket",
+   "aliases": [
+    "Michigan",
+    "Boodle",
+    "Stops"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ring of Fire",
+   "aliases": [
+    "Kings",
+    "King's Cup",
+    "Circle of Death"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Piquet",
+   "aliases": [
+    "Picquet"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Écarté",
+   "tier": 4
+  },
+  {
+   "answer": "Schafkopf",
+   "aliases": [
+    "Sheepshead"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Doppelkopf",
+   "aliases": [
+    "Doko"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jass",
+   "aliases": [
+    "Jassen",
+    "Schieber"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Klaverjas",
+   "aliases": [
+    "Klaverjassen",
+    "Klabberjass",
+    "Clobyosh"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Belote",
+   "aliases": [
+    "Belot"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Briscola",
+   "aliases": [
+    "Brisca",
+    "Briskula"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Scopa",
+   "aliases": [
+    "Scopone"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rook",
+   "tier": 4
+  },
+  {
+   "answer": "Pitch",
+   "aliases": [
+    "Setback",
+    "High-low-jack",
+    "Auction pitch"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bid whist",
+   "tier": 4
+  },
+  {
+   "answer": "Black Maria",
+   "aliases": [
+    "Black Lady"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Durak",
+   "aliases": [
+    "Fool"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mau-Mau",
+   "tier": 4
+  },
+  {
+   "answer": "Mao",
+   "tier": 4
+  },
+  {
+   "answer": "Chase the Ace",
+   "aliases": [
+    "Ranter-go-round",
+    "Screw your neighbour",
+    "Cuckoo"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kemps",
+   "tier": 4
+  },
+  {
+   "answer": "Golf",
+   "aliases": [
+    "Golf solitaire",
+    "Six-card golf"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Demon",
+   "aliases": [
+    "Canfield",
+    "Demon patience"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pyramid",
+   "aliases": [
+    "Pyramid solitaire",
+    "Pyramid patience"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Clock patience",
+   "aliases": [
+    "Clock",
+    "Clock solitaire"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "TriPeaks",
+   "aliases": [
+    "Three Peaks"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rummy 500",
+   "aliases": [
+    "500 rum",
+    "Five hundred rummy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Contract rummy",
+   "aliases": [
+    "Liverpool rummy",
+    "Shanghai rummy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hand and Foot",
+   "tier": 4
+  },
+  {
+   "answer": "Indian rummy",
+   "aliases": [
+    "Paplu",
+    "13 card rummy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Punto banco",
+   "tier": 4
+  },
+  {
+   "answer": "Five-card stud",
+   "aliases": [
+    "5 card stud"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Three card poker",
+   "aliases": [
+    "3 card poker"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Caribbean stud",
+   "aliases": [
+    "Caribbean stud poker"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Video poker",
+   "tier": 4
+  },
+  {
+   "answer": "Faro",
+   "aliases": [
+    "Pharaoh",
+    "Faro bank",
+    "Pharo"
+   ],
+   "tier": 4,
+   "lore": "The Wild West's favourite gambling game. Playing it was called bucking the tiger."
+  },
+  {
+   "answer": "Three-card monte",
+   "aliases": [
+    "Find the lady",
+    "Three-card trick",
+    "Monte"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Truco",
+   "aliases": [
+    "Truc",
+    "Truque"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tichu",
+   "tier": 4
+  },
+  {
+   "answer": "Big Two",
+   "aliases": [
+    "Big Deuce",
+    "Pusoy Dos",
+    "Choi Dai Di",
+    "Cho Dai Di",
+    "Deuces"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dou dizhu",
+   "aliases": [
+    "Fight the Landlord",
+    "Landlord"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tiến lên",
+   "aliases": [
+    "Thirteen",
+    "Viet 13"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Teen Patti",
+   "aliases": [
+    "Flush",
+    "Flash",
+    "Teen patti gold"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hanafuda",
+   "aliases": [
+    "Flower cards",
+    "Hwatu",
+    "Hanafuda cards"
+   ],
+   "tier": 4,
+   "lore": "Nintendo was founded in Kyoto in 1889 to make these flower cards."
+  },
+  {
+   "answer": "Apples to Apples",
+   "tier": 4
+  },
+  {
+   "answer": "Mille Bornes",
+   "tier": 4
+  },
+  {
+   "answer": "Love Letter",
+   "tier": 4
+  },
+  {
+   "answer": "Sushi Go!",
+   "aliases": [
+    "Sushi Go Party"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Coup",
+   "tier": 4
+  },
+  {
+   "answer": "Dominion",
+   "tier": 4
+  },
+  {
+   "answer": "Fluxx",
+   "tier": 4
+  },
+  {
+   "answer": "Munchkin",
+   "tier": 4
+  },
+  {
+   "answer": "Hanabi",
+   "tier": 4
+  },
+  {
+   "answer": "Codenames",
+   "tier": 4
+  },
+  {
+   "answer": "Taboo",
+   "tier": 4
+  },
+  {
+   "answer": "Set",
+   "tier": 4
+  },
+  {
+   "answer": "Match Attax",
+   "aliases": [
+    "Match Attacks"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Marvel Snap",
+   "tier": 4
+  },
+  {
+   "answer": "Gwent",
+   "tier": 4,
+   "lore": "Began as a card game inside the video game The Witcher 3, and was then made into a real one."
+  },
+  {
+   "answer": "Disney Lorcana",
+   "aliases": [
+    "Lorcana"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Exploding Snap",
+   "tier": 4
+  },
+  {
+   "answer": "Whot",
+   "tier": 4
+  },
+  {
+   "answer": "Higher or lower",
+   "aliases": [
+    "Play Your Cards Right",
+    "Hi-lo"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Play Your Cards Right"
+     ],
+     "line": "That is the game show. The game it played is higher or lower. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Kings in the Corner",
+   "aliases": [
+    "Kings Corner"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Werewolf",
+   "aliases": [
+    "Mafia",
+    "Ultimate Werewolf",
+    "One Night Ultimate Werewolf"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Double Solitaire",
+   "aliases": [
+    "Double Klondike"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Screw the Dealer",
+   "aliases": [
+    "Fuck the dealer",
+    "F the dealer",
+    "Frick the dealer"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "AFL Teamcoach",
+   "aliases": [
+    "Teamcoach",
+    "Teamcoach cards",
+    "AFL Teamcoach cards"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "German whist",
+   "tier": 5
+  },
+  {
+   "answer": "Minnesota whist",
+   "tier": 5
+  },
+  {
+   "answer": "Twenty-five",
+   "aliases": [
+    "Forty-fives",
+    "Forty-five",
+    "45s"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spoil Five",
+   "aliases": [
+    "Spoil 5"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "All Fours",
+   "aliases": [
+    "Seven Up",
+    "Old Sledge"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ombre",
+   "aliases": [
+    "Hombre",
+    "L'Hombre"
+   ],
+   "tier": 5,
+   "lore": "Alexander Pope's mock-epic poem of 1714 plays out a whole hand of it, trick by trick."
+  },
+  {
+   "answer": "Quadrille",
+   "tier": 5
+  },
+  {
+   "answer": "Boston",
+   "tier": 5
+  },
+  {
+   "answer": "Loo",
+   "aliases": [
+    "Lanterloo"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Primero",
+   "aliases": [
+    "Primera"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gleek",
+   "tier": 5
+  },
+  {
+   "answer": "Basset",
+   "aliases": [
+    "Bassette"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Commerce",
+   "tier": 5
+  },
+  {
+   "answer": "Speculation",
+   "tier": 5
+  },
+  {
+   "answer": "Put",
+   "tier": 5
+  },
+  {
+   "answer": "Pope Joan",
+   "tier": 5
+  },
+  {
+   "answer": "Lansquenet",
+   "aliases": [
+    "Landsknecht"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tressette",
+   "aliases": [
+    "Tresette"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mus",
+   "tier": 5
+  },
+  {
+   "answer": "Tute",
+   "tier": 5
+  },
+  {
+   "answer": "Chinchón",
+   "tier": 5
+  },
+  {
+   "answer": "Escoba",
+   "tier": 5
+  },
+  {
+   "answer": "Sueca",
+   "tier": 5
+  },
+  {
+   "answer": "Bisca",
+   "tier": 5
+  },
+  {
+   "answer": "Cuarenta",
+   "tier": 5
+  },
+  {
+   "answer": "Preferans",
+   "aliases": [
+    "Preference"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ulti",
+   "tier": 5
+  },
+  {
+   "answer": "Guandan",
+   "tier": 5
+  },
+  {
+   "answer": "Shengji",
+   "aliases": [
+    "Tractor",
+    "Upgrade",
+    "Eighty points",
+    "80 points"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rang",
+   "aliases": [
+    "Court piece",
+    "Rung",
+    "Coat piece"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Twenty-nine",
+   "aliases": [
+    "29"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bhabhi",
+   "aliases": [
+    "Bhabi",
+    "Get Away"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Andar Bahar",
+   "aliases": [
+    "Katti",
+    "Mangatha"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Koi-Koi",
+   "tier": 5
+  },
+  {
+   "answer": "Go-Stop",
+   "aliases": [
+    "Godori"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Oicho-Kabu",
+   "tier": 5
+  },
+  {
+   "answer": "Karuta",
+   "aliases": [
+    "Uta-garuta",
+    "Hyakunin Isshu"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pishti",
+   "aliases": [
+    "Pişti"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Basra",
+   "aliases": [
+    "Bastra"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Trex",
+   "aliases": [
+    "Trix"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Baloot",
+   "aliases": [
+    "Balut"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tarneeb",
+   "tier": 5
+  },
+  {
+   "answer": "Hokm",
+   "aliases": [
+    "Hokum"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pasur",
+   "aliases": [
+    "Pasoor",
+    "Chahar Barg"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Omi",
+   "tier": 5
+  },
+  {
+   "answer": "Samba",
+   "tier": 5
+  },
+  {
+   "answer": "Bolivia",
+   "tier": 5
+  },
+  {
+   "answer": "Buraco",
+   "aliases": [
+    "Burraco"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Scala 40",
+   "aliases": [
+    "Scala quaranta"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Machiavelli",
+   "tier": 5
+  },
+  {
+   "answer": "Tonk",
+   "aliases": [
+    "Tunk"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Conquian",
+   "tier": 5
+  },
+  {
+   "answer": "Panguingue",
+   "aliases": [
+    "Pan"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pig",
+   "tier": 5
+  },
+  {
+   "answer": "Donkey",
+   "tier": 5
+  },
+  {
+   "answer": "Snip Snap Snorem",
+   "aliases": [
+    "Snip-snap-snorum"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Go Boom",
+   "tier": 5
+  },
+  {
+   "answer": "Authors",
+   "tier": 5
+  },
+  {
+   "answer": "Sleeping Queens",
+   "tier": 5
+  },
+  {
+   "answer": "Spite and Malice",
+   "aliases": [
+    "Cat and Mouse"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Accordion",
+   "tier": 5
+  },
+  {
+   "answer": "Forty Thieves",
+   "aliases": [
+    "Napoleon at St Helena",
+    "Big Forty"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yukon",
+   "tier": 5
+  },
+  {
+   "answer": "Scorpion",
+   "tier": 5
+  },
+  {
+   "answer": "Baker's Dozen",
+   "tier": 5
+  },
+  {
+   "answer": "La Belle Lucie",
+   "aliases": [
+    "Belle Lucie"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Calculation",
+   "tier": 5
+  },
+  {
+   "answer": "Beleaguered Castle",
+   "tier": 5
+  },
+  {
+   "answer": "Miss Milligan",
+   "tier": 5
+  },
+  {
+   "answer": "Aces Up",
+   "aliases": [
+    "Idiot's Delight",
+    "Firing Squad"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sir Tommy",
+   "aliases": [
+    "Old Patience"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gaps",
+   "aliases": [
+    "Montana"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Russian solitaire",
+   "tier": 5
+  },
+  {
+   "answer": "Pai gow poker",
+   "aliases": [
+    "Pai gow"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Let It Ride",
+   "tier": 5
+  },
+  {
+   "answer": "Razz",
+   "tier": 5
+  },
+  {
+   "answer": "Badugi",
+   "tier": 5
+  },
+  {
+   "answer": "Casino war",
+   "tier": 5
+  },
+  {
+   "answer": "Red dog",
+   "aliases": [
+    "In-between",
+    "Acey-deucey",
+    "Yablon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Trente et quarante",
+   "aliases": [
+    "Rouge et noir"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spanish 21",
+   "tier": 5
+  },
+  {
+   "answer": "Chinese poker",
+   "aliases": [
+    "Open-face Chinese poker"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pineapple",
+   "tier": 5
+  },
+  {
+   "answer": "Mississippi stud",
+   "tier": 5
+  },
+  {
+   "answer": "Bang!",
+   "tier": 5
+  },
+  {
+   "answer": "The Mind",
+   "tier": 5
+  },
+  {
+   "answer": "Dutch Blitz",
+   "tier": 5
+  },
+  {
+   "answer": "Rack-O",
+   "tier": 5
+  },
+  {
+   "answer": "Pit",
+   "tier": 5
+  },
+  {
+   "answer": "Flinch",
+   "tier": 5
+  },
+  {
+   "answer": "Bohnanza",
+   "tier": 5
+  },
+  {
+   "answer": "6 nimmt!",
+   "aliases": [
+    "Six nimmt",
+    "Take 5",
+    "Category 5"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lost Cities",
+   "tier": 5
+  },
+  {
+   "answer": "The Crew",
+   "tier": 5
+  },
+  {
+   "answer": "Star Realms",
+   "tier": 5
+  },
+  {
+   "answer": "Unstable Unicorns",
+   "tier": 5
+  },
+  {
+   "answer": "What Do You Meme?",
+   "tier": 5
+  },
+  {
+   "answer": "Dixit",
+   "tier": 5
+  },
+  {
+   "answer": "Saboteur",
+   "tier": 5
+  },
+  {
+   "answer": "Citadels",
+   "tier": 5
+  },
+  {
+   "answer": "7 Wonders",
+   "aliases": [
+    "Seven Wonders"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Race for the Galaxy",
+   "tier": 5
+  },
+  {
+   "answer": "Legends of Runeterra",
+   "aliases": [
+    "Runeterra"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Flesh and Blood",
+   "tier": 5
+  },
+  {
+   "answer": "One Piece Card Game",
+   "aliases": [
+    "One Piece TCG"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Digimon Card Game",
+   "aliases": [
+    "Digimon TCG",
+    "Digimon cards"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Star Wars: Unlimited",
+   "tier": 5
+  },
+  {
+   "answer": "Netrunner",
+   "aliases": [
+    "Android: Netrunner"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vampire: The Eternal Struggle",
+   "aliases": [
+    "VTES",
+    "Jyhad"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Legend of the Five Rings",
+   "aliases": [
+    "L5R"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cardfight!! Vanguard",
+   "aliases": [
+    "Vanguard"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Weiss Schwarz",
+   "tier": 5
+  },
+  {
+   "answer": "Duel Masters",
+   "tier": 5
+  },
+  {
+   "answer": "Force of Will",
+   "tier": 5
+  },
+  {
+   "answer": "Shadowverse",
+   "tier": 5
+  },
+  {
+   "answer": "KeyForge",
+   "tier": 5
+  },
+  {
+   "answer": "Riftbound",
+   "tier": 5
+  },
+  {
+   "answer": "Gundam Card Game",
+   "aliases": [
+    "Gundam TCG"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Altered",
+   "tier": 5
+  },
+  {
+   "answer": "Sorcery: Contested Realm",
+   "aliases": [
+    "Sorcery TCG"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Balatro",
+   "tier": 5
+  },
+  {
+   "answer": "Slay the Spire",
+   "tier": 5
+  },
+  {
+   "answer": "Sabacc",
+   "tier": 5,
+   "lore": "In Star Wars, Han Solo won the Millennium Falcon from Lando Calrissian at this game."
+  },
+  {
+   "answer": "Mendikot",
+   "aliases": [
+    "Mendicot",
+    "Mindi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dehla Pakad",
+   "tier": 5
+  },
+  {
+   "answer": "3-2-5",
+   "aliases": [
+    "Teen Do Paanch",
+    "Teen Do Panch"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Seep",
+   "aliases": [
+    "Sweep"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Triple Triad",
+   "tier": 5
+  },
+  {
+   "answer": "Pazaak",
+   "tier": 5
+  },
+  {
+   "answer": "Queen's Blood",
+   "tier": 5
+  },
+  {
+   "answer": "Caravan",
+   "tier": 5
+  },
+  {
+   "answer": "Fizzbin",
+   "tier": 5
+  },
+  {
+   "answer": "Cripple Mr Onion",
+   "tier": 5
+  },
+  {
+   "answer": "Inscryption",
+   "tier": 5
+  },
+  {
+   "answer": "Seotda",
+   "tier": 5
+  },
+  {
+   "answer": "Likha",
+   "aliases": [
+    "Leekha"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Matatu",
+   "tier": 5
+  },
+  {
+   "answer": "Thunee",
+   "tier": 5
+  },
+  {
+   "answer": "110",
+   "aliases": [
+    "One Hundred and Ten"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Scotch whist",
+   "aliases": [
+    "Catch the Ten"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kaiser",
+   "tier": 5
+  },
+  {
+   "answer": "Rummoli",
+   "tier": 5
+  },
+  {
+   "answer": "Tarabish",
+   "tier": 5
+  },
+  {
+   "answer": "Watten",
+   "tier": 5
+  },
+  {
+   "answer": "Sixty-six",
+   "aliases": [
+    "Sechsundsechzig"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Schnapsen",
+   "tier": 5
+  },
+  {
+   "answer": "Thousand",
+   "aliases": [
+    "Tysiacha"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tongits",
+   "tier": 5
+  },
+  {
+   "answer": "Pusoy",
+   "tier": 5
+  },
+  {
+   "answer": "Lucky 9",
+   "tier": 5
+  },
+  {
+   "answer": "Dragon Tiger",
+   "tier": 5
+  },
+  {
+   "answer": "Ride the bus",
+   "aliases": [
+    "Bus driver"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wizard",
+   "tier": 5
+  },
+  {
+   "answer": "Skull King",
+   "tier": 5
+  },
+  {
+   "answer": "Skyjo",
+   "tier": 5
+  },
+  {
+   "answer": "Flip 7",
+   "tier": 5
+  },
+  {
+   "answer": "Taco Cat Goat Cheese Pizza",
+   "aliases": [
+    "Taco cat"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rat-a-Tat Cat",
+   "tier": 5
+  },
+  {
+   "answer": "Dos",
+   "tier": 5
+  },
+  {
+   "answer": "Lowball",
+   "tier": 5
+  },
+  {
+   "answer": "Guts",
+   "tier": 5
+  },
+  {
+   "answer": "Indian poker",
+   "tier": 5
+  },
+  {
+   "answer": "Bourré",
+   "tier": 5
+  },
+  {
+   "answer": "Smear",
+   "tier": 5
+  },
+  {
+   "answer": "Ninety-nine",
+   "tier": 5
+  },
+  {
+   "answer": "Monte Carlo",
+   "tier": 5
+  },
+  {
+   "answer": "Joking Hazard",
+   "tier": 5
+  },
+  {
+   "answer": "Dragon Ball Super Card Game",
+   "aliases": [
+    "Fusion World"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Union Arena",
+   "tier": 5
+  },
+  {
+   "answer": "Grand Archive",
+   "tier": 5
+  },
+  {
+   "answer": "Final Fantasy Trading Card Game",
+   "aliases": [
+    "FFTCG"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sergeant Major",
+   "aliases": [
+    "3-5-8",
+    "Three five eight"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zheng Shangyou",
+   "tier": 5
+  },
+  {
+   "answer": "The Resistance",
+   "aliases": [
+    "The Resistance: Avalon",
+    "Avalon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Karnöffel",
+   "aliases": [
+    "Karnoeffel",
+    "Karniffel"
+   ],
+   "tier": 6,
+   "lore": "First recorded in a 1426 ordinance at Nördlingen in Bavaria: the oldest European card game we can name that is still played."
+  },
+  {
+   "answer": "Ganjifa",
+   "aliases": [
+    "Ganjifeh",
+    "Ganjapa",
+    "Ganjifa cards"
+   ],
+   "tier": 6,
+   "lore": "The card game of Mughal India and Persia, played with round, hand-painted cards in packs of eight suits or more."
+  },
+  {
+   "answer": "Bouillotte",
+   "tier": 6,
+   "lore": "A French gambling game so loved in the early 1800s that the lamp made to light its tables is still called a bouillotte lamp."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Cards",
+   "aliases": [
+    "Card game",
+    "Playing cards",
+    "Deck of cards",
+    "Pack of cards",
+    "Deck",
+    "Trading cards",
+    "Trading card game",
+    "TCG",
+    "CCG",
+    "Collectible card game",
+    "Casino games",
+    "Trick-taking"
+   ],
+   "reason": "Which game? The deep wants its name."
+  },
+  {
+   "answer": "Ace of spades",
+   "aliases": [
+    "Ace",
+    "Queen",
+    "Trump card",
+    "Wild card"
+   ],
+   "reason": "A card, not a game."
+  },
+  {
+   "answer": "Royal flush",
+   "aliases": [
+    "Full house",
+    "Straight flush",
+    "Straight",
+    "Four of a kind",
+    "Three of a kind",
+    "Dead man's hand"
+   ],
+   "reason": "A winning hand at poker, not a game."
+  },
+  {
+   "answer": "Mahjong",
+   "aliases": [
+    "Mahjongg",
+    "Mahjong solitaire",
+    "Dominoes",
+    "Rummikub",
+    "Mexican Train",
+    "Scrabble",
+    "Bananagrams"
+   ],
+   "reason": "Played with tiles, not cards."
+  },
+  {
+   "answer": "Monopoly",
+   "aliases": [
+    "Cluedo",
+    "Clue",
+    "Ticket to Ride",
+    "Catan",
+    "Settlers of Catan",
+    "Trivial Pursuit",
+    "Risk",
+    "Chess",
+    "Snakes and ladders",
+    "Ludo",
+    "Backgammon",
+    "Draughts",
+    "Checkers",
+    "Pandemic",
+    "Wingspan"
+   ],
+   "reason": "A board game, even if cards come into it."
+  },
+  {
+   "answer": "Bingo",
+   "aliases": [
+    "Lotto",
+    "Keno",
+    "Scratchcard",
+    "Lottery",
+    "Scratchies"
+   ],
+   "reason": "Played on a printed card, but a numbers game, not a card game."
+  },
+  {
+   "answer": "Yahtzee",
+   "aliases": [
+    "Craps",
+    "Liar's dice",
+    "Farkle",
+    "Dice",
+    "Perudo"
+   ],
+   "reason": "Played with dice."
+  },
+  {
+   "answer": "Roulette",
+   "aliases": [
+    "Slots",
+    "Slot machine",
+    "Fruit machine",
+    "Pachinko",
+    "Pokies",
+    "Poker machine"
+   ],
+   "reason": "A gambling game, but played on a wheel."
+  },
+  {
+   "answer": "Tarot reading",
+   "aliases": [
+    "Tarot card reading",
+    "Fortune telling",
+    "Cartomancy",
+    "Oracle cards"
+   ],
+   "reason": "Fortune-telling, not a game, though the packs it uses were made for one."
+  },
+  {
+   "answer": "Card trick",
+   "aliases": [
+    "Magic trick",
+    "Sleight of hand",
+    "Shuffling",
+    "House of cards",
+    "Card castle"
+   ],
+   "reason": "A trick or a feat, not a game."
+  },
+  {
+   "answer": "Panini stickers",
+   "aliases": [
+    "Football stickers",
+    "Sticker album",
+    "Baseball cards",
+    "Cigarette cards",
+    "Football cards",
+    "Footy cards",
+    "NRL cards",
+    "AFL cards"
+   ],
+   "reason": "Collected and swapped, but not played."
+  },
+  {
+   "answer": "Credit card",
+   "aliases": [
+    "Debit card",
+    "Business card",
+    "Birthday card",
+    "Christmas card",
+    "Red card",
+    "Yellow card",
+    "Green card",
+    "Report card",
+    "SIM card",
+    "Library card"
+   ],
+   "reason": "Accepted almost everywhere, but not here."
+  },
+  {
+   "answer": "Pokémon Go",
+   "reason": "A phone game for catching monsters, not a card game."
+  },
+  {
+   "answer": "Two-up",
+   "reason": "Played by tossing coins, not cards."
+  }
+ ],
+ "section": "Probability"
+}

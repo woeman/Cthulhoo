@@ -1,0 +1,543 @@
+{
+ "id": "biology-animal-homes",
+ "text": "Name a kind of animal home.",
+ "category": "nature",
+ "flavor": "A nest, a burrow, a hole in a hollow log. Everything needs somewhere to hide, even down here.",
+ "rules": "Any word for a place an animal lives, sleeps, breeds or shelters, wild or kept by people.",
+ "answers": [
+  {
+   "answer": "Nest",
+   "aliases": [
+    "Nests",
+    "Bird's nest"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Burrow",
+   "aliases": [
+    "Burrows"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hive",
+   "aliases": [
+    "Beehive",
+    "Hives"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Den",
+   "aliases": [
+    "Dens"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kennel",
+   "aliases": [
+    "Dog kennel",
+    "Doghouse"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Web",
+   "aliases": [
+    "Spider web",
+    "Cobweb"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Stable",
+   "aliases": [
+    "Stables"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hole",
+   "aliases": [
+    "Holes"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cave",
+   "aliases": [
+    "Caves"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Shell",
+   "aliases": [
+    "Shells"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lair",
+   "aliases": [
+    "Lairs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Warren",
+   "aliases": [
+    "Rabbit warren"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sett",
+   "aliases": [
+    "Badger sett",
+    "Set"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lodge",
+   "aliases": [
+    "Beaver lodge",
+    "Dam",
+    "Beaver dam"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dray",
+   "aliases": [
+    "Drey",
+    "Squirrel's drey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hutch",
+   "aliases": [
+    "Rabbit hutch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coop",
+   "aliases": [
+    "Chicken coop",
+    "Hen house",
+    "Chook pen",
+    "Chook shed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sty",
+   "aliases": [
+    "Pigsty",
+    "Pig pen",
+    "Piggery"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Barn",
+   "aliases": [
+    "Byre",
+    "Cowshed",
+    "Shed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pen",
+   "aliases": [
+    "Pens",
+    "Paddock",
+    "Field"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fold",
+   "aliases": [
+    "Sheepfold",
+    "Sheep pen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kraal",
+   "tier": 2
+  },
+  {
+   "answer": "Aquarium",
+   "aliases": [
+    "Fish tank",
+    "Tank",
+    "Fishbowl"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cage",
+   "aliases": [
+    "Birdcage"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aviary",
+   "tier": 2
+  },
+  {
+   "answer": "Terrarium",
+   "aliases": [
+    "Vivarium"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Anthill",
+   "aliases": [
+    "Ant nest",
+    "Ant colony",
+    "Formicary"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Termite mound",
+   "aliases": [
+    "Mound",
+    "Termitarium"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Holt",
+   "aliases": [
+    "Otter holt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Form",
+   "aliases": [
+    "Hare's form"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eyrie",
+   "aliases": [
+    "Aerie",
+    "Eagle's nest"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Roost",
+   "aliases": [
+    "Perch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hollow",
+   "aliases": [
+    "Tree hollow",
+    "Hollow log",
+    "Tree hole"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mole hill",
+   "tier": 2
+  },
+  {
+   "answer": "Tunnel",
+   "aliases": [
+    "Tunnels"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wasp nest",
+   "aliases": [
+    "Wasps nest",
+    "Vespiary"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cocoon",
+   "aliases": [
+    "Chrysalis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Reef",
+   "aliases": [
+    "Coral reef"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pouch",
+   "tier": 2
+  },
+  {
+   "answer": "Dovecote",
+   "aliases": [
+    "Dovecot",
+    "Pigeon loft",
+    "Loft"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mews",
+   "tier": 2
+  },
+  {
+   "answer": "Earth",
+   "aliases": [
+    "Fox earth"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Couch",
+   "aliases": [
+    "Otter couch"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wallow",
+   "tier": 3
+  },
+  {
+   "answer": "Scrape",
+   "tier": 3
+  },
+  {
+   "answer": "Bower",
+   "aliases": [
+    "Bowerbird bower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mud nest",
+   "aliases": [
+    "Swallow nest"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Weaver nest",
+   "tier": 3
+  },
+  {
+   "answer": "Day bed",
+   "tier": 3
+  },
+  {
+   "answer": "Midden",
+   "tier": 3
+  },
+  {
+   "answer": "Mound nest",
+   "aliases": [
+    "Incubation mound",
+    "Megapode mound",
+    "Brush turkey mound"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nesting box",
+   "aliases": [
+    "Nest box",
+    "Bird box",
+    "Birdhouse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bat box",
+   "aliases": [
+    "Bat house"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Insect hotel",
+   "aliases": [
+    "Bug hotel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wormery",
+   "aliases": [
+    "Worm farm"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ant farm",
+   "tier": 3
+  },
+  {
+   "answer": "Apiary",
+   "tier": 3
+  },
+  {
+   "answer": "Skep",
+   "tier": 3
+  },
+  {
+   "answer": "Loose box",
+   "aliases": [
+    "Stall"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Corral",
+   "tier": 3
+  },
+  {
+   "answer": "Run",
+   "aliases": [
+    "Chicken run"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rookery",
+   "tier": 3
+  },
+  {
+   "answer": "Heronry",
+   "tier": 3
+  },
+  {
+   "answer": "Gullery",
+   "tier": 3
+  },
+  {
+   "answer": "Colony",
+   "tier": 3
+  },
+  {
+   "answer": "Lek",
+   "tier": 3
+  },
+  {
+   "answer": "Gall",
+   "tier": 3
+  },
+  {
+   "answer": "Case",
+   "aliases": [
+    "Caddis case"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tube",
+   "aliases": [
+    "Worm tube"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Haul-out",
+   "tier": 3
+  },
+  {
+   "answer": "Breathing hole",
+   "tier": 3
+  },
+  {
+   "answer": "Snow den",
+   "aliases": [
+    "Maternity den"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Egg case",
+   "aliases": [
+    "Mermaid's purse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anemone",
+   "tier": 3
+  },
+  {
+   "answer": "Sponge",
+   "tier": 3
+  },
+  {
+   "answer": "Kelp forest",
+   "tier": 3
+  },
+  {
+   "answer": "Hibernaculum",
+   "tier": 6,
+   "lore": "The word for a winter shelter where an animal hibernates, such as a den of snakes coiled together or a cave of sleeping bats."
+  },
+  {
+   "answer": "Pond",
+   "aliases": [
+    "Lake",
+    "River",
+    "Ocean",
+    "Sea",
+    "Tree"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "More a habitat than a home, but the deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Zoo",
+   "aliases": [
+    "Enclosure"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A whole park of homes rather than one, but the deep lets it in."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Home",
+   "aliases": [
+    "House",
+    "Habitat"
+   ],
+   "reason": "Too general. Which kind of home? The deep wants a word."
+  }
+ ],
+ "section": "Ecology"
+}

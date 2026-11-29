@@ -1,0 +1,67 @@
+id: statistics-statisticians
+text: Name a famous statistician or pioneer of data and probability.
+flavor: One statistician counted the drowned for forty years. He never found the average. He found the edge.
+rules: Any real person famous for work in statistics, probability, data analysis or showing data in charts.
+section: People
+---
+1 Florence Nightingale | Nightingale
+1 Blaise Pascal | Pascal
+1 Thomas Bayes | Bayes | Reverend Bayes
+1 Carl Friedrich Gauss | Gauss
+3 Nate Silver
+2 Pierre de Fermat | Fermat
+2 Ronald Fisher | R. A. Fisher | Fisher | Sir Ronald Fisher
+2 Karl Pearson | Pearson
+2 Francis Galton | Galton
+2 Pierre-Simon Laplace | Laplace
+2 Jacob Bernoulli | Bernoulli | Daniel Bernoulli | Johann Bernoulli | Bernoullis
+2 John Tukey | Tukey
+2 Hans Rosling | Rosling
+2 Edward Tufte | Tufte
+2 W. E. B. Du Bois | Du Bois | W.E.B. Du Bois
+2 John Snow | Dr John Snow :: In 1854 Snow mapped London's cholera deaths and traced them to a water pump on Broad Street.
+2 William Playfair | Playfair :: Playfair invented the bar chart, the line graph and the pie chart around 1786 to 1801.
+2 Adolphe Quetelet | Quetelet :: Quetelet invented the body mass index in the 1830s.
+2 Abraham de Moivre | De Moivre
+2 Andrey Kolmogorov | Kolmogorov
+2 Jerzy Neyman | Neyman | Egon Pearson
+2 W. Edwards Deming | Deming
+2 Gerolamo Cardano | Cardano
+2 David Spiegelhalter | Spiegelhalter
+2 Bill James | Billy Beane | Moneyball
+2 John Graunt | Graunt :: Graunt studied London's weekly death lists in 1662, one of the first works of statistics.
+2 Charles Joseph Minard | Minard
+2 Siméon Denis Poisson | Simeon Poisson | Poisson
+2 Pafnuty Chebyshev | Chebyshev | Tchebychev
+2 Andrey Markov | Markov
+2 Bradley Efron | Efron
+2 David Cox | Sir David Cox
+3 Gertrude Cox | Grace Wahba | Florence Nightingale David | F. N. David
+3 George Box
+3 Harold Hotelling | Hotelling
+3 Prasanta Chandra Mahalanobis | Mahalanobis
+3 C. R. Rao | Calyampudi Radhakrishna Rao | Rao
+3 Jerome Cornfield | Cornfield | Richard Doll | Austin Bradford Hill | Bradford Hill
+3 Charles Spearman | Spearman | Maurice Kendall | Kendall
+3 Abraham Wald | Wald :: Wald studied returning WWII bombers and saw that the places with no bullet holes needed armour: survivorship bias.
+3 George Gallup | Gallup
+3 Hans Hollerith | Herman Hollerith | Hollerith :: Hollerith's punch-card machines counted the 1890 US census.
+3 Thomas Malthus | Malthus | William Farr | Farr
+3 Ada Lovelace | Lovelace | Alan Turing | Turing
+3 Daniel Kahneman | Kahneman | Amos Tversky | Tversky
+3 Hadley Wickham | Wickham | Leland Wilkinson | Wilkinson
+3 John Nash | Nash | John von Neumann | Von Neumann
+3 Nassim Nicholas Taleb | Taleb
+3 Timothy Coghlan | Coghlan | Knibbs | George Knibbs :: Knibbs ran Australia's first national census in 1911.
+3 E. J. G. Pitman | Edwin Pitman | Pitman :: Edwin Pitman, who taught at the University of Tasmania, was one of Australia's great mathematical statisticians.
+3 Mary Eleanor Spear | Spear :: Spear drew an early form of the box plot, her "range bar", in 1952.
+4 Johann Peter Süssmilch | Süssmilch | Sussmilch
+4 Gottfried Achenwall | Achenwall :: Achenwall gave "statistics" its name in the 1700s, meaning facts about the state.
+4 John Arbuthnot | Arbuthnot
+4 Francis Ysidro Edgeworth | Edgeworth
+4 Frank Anscombe | Anscombe
+4 Ludwig Boltzmann | Boltzmann | James Clerk Maxwell | Maxwell
+5 Udny Yule | George Udny Yule | Yule
+5 Ladislaus Bortkiewicz | Bortkiewicz :: He showed that Prussian soldiers killed by horse kicks followed the Poisson distribution.
+6 William Sealy Gosset | Gosset | Student | W. S. Gosset :: Gosset worked at the Guinness brewery in Dublin and published the t-test in 1908 under the pen name "Student".
+x Albert Einstein | Isaac Newton :: Great scientists, but not famous for statistics.

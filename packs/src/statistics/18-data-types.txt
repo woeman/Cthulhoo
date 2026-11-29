@@ -1,0 +1,47 @@
+id: statistics-data-types
+text: Name a type of data or variable.
+flavor: Some data is numerical. Some is categorical. The data from the trench is neither, and it whispers.
+rules: Any term for a kind of data, variable or level of measurement used in statistics.
+section: Data
+---
+1 Numerical | Numerical data | Numeric | Numbers | Number data
+1 Categorical | Categorical data | Categories
+1 Qualitative | Qualitative data
+1 Quantitative | Quantitative data
+1 Discrete | Discrete data | Discrete variable
+1 Continuous | Continuous data | Continuous variable
+2 Nominal | Nominal data | Nominal scale
+2 Ordinal | Ordinal data | Ordinal scale | Ranked data | Ranks
+2 Interval | Interval data | Interval scale
+2 Ratio | Ratio data | Ratio scale
+2 Primary data | Primary
+2 Secondary data | Secondary
+2 Independent variable | Independent | Explanatory variable | Predictor | Input variable
+2 Dependent variable | Dependent | Response variable | Outcome variable | Output variable
+2 Controlled variable | Control variable | Constant | Fixed variable
+2 Binary | Binary data | Yes/no | Yes or no | Dichotomous | True or false | Boolean
+2 Univariate | Bivariate | Multivariate
+2 Time series | Time-series data | Data over time
+2 Raw data | Raw | Grouped data | Ungrouped data
+2 Sample data | Population data | Sample | Population
+3 Cross-sectional data | Panel data | Longitudinal data | Cross sectional | Cross-sectional
+3 Text data | Text | Strings | Words | Open-ended responses
+3 Spatial data | Geographic data | Location data | GPS data
+3 Big data | Metadata | Structured data | Unstructured data
+3 Personal data | Sensitive data | Private data | Identifiable data | Anonymous data | De-identified data
+3 Count data | Counts | Frequency | Frequencies
+3 Paired data | Matched data | Dependent samples
+3 Confounding variable | Lurking variable | Extraneous variable | Mediator | Moderator
+3 Dummy variable | Indicator variable
+3 Latent variable | Hidden variable | Observed variable
+3 Random variable | Discrete random variable | Continuous random variable
+3 Images | Audio | Video | Image data | Sound data
+3 Experimental data | Observational data | Observational | Experimental
+3 Missing data | Missing values | Null | NA
+3 Outliers | Anomalies
+4 Censored data | Truncated data | Survival data
+4 Compositional data | Proportions data
+4 Hierarchical data | Nested data | Multilevel data
+4 Ordered categorical | Polytomous | Multinomial
+6 Circular data | Directional data | Angular data | Circular statistics :: Data like compass bearings or times of day, where 359 degrees sits right beside 1 degree, so even the mean needs special maths.
+x Big | Small | Good | Bad :: Describing the data, not naming its type.

@@ -1,0 +1,49 @@
+id: biology-seed-dispersal
+text: Name a way that plants spread their seeds.
+flavor: The shoreline weed's seeds ride the tide, then the wind, then your boots. They're in your house now.
+rules: Any way seeds, spores or fruit are carried away from the parent plant, or a plant famous for how it spreads them.
+section: Plants
+---
+1 Wind | Blowing in the wind | Carried by the wind | Air
+1 Animals | Animal | Carried by animals | Animal fur | Stuck to fur | Fur | Sticking to animals | Stuck to animals
+1 Birds | Bird | Birds eating fruit | Eaten by birds | Bird poo | Bird droppings
+1 Water | Rivers | Floating | Ocean | Sea | Rain | Floods | Tides
+1 Dandelion | Dandelions | Dandelion clocks | Blowing dandelions
+1 People | Humans | Gardeners | Planting | Farmers | Sowing
+2 Eaten and pooed out | Poo | Droppings | Dung | Through an animal's gut | Eating fruit | Eaten | Being eaten | Eaten by animals
+2 Exploding pods | Explosion | Bursting pods | Popping | Seed pods | Pods
+2 Burrs | Hooks | Velcro | Sticky seeds | Clinging | Hitchhiking | Stuck to clothes | Stuck to socks
+2 Coconut | Coconuts | Floating coconuts
+2 Helicopter seeds | Maple seeds | Samaras | Spinning seeds | Whirlybirds | Winged seeds | Wings
+2 Parachutes | Fluffy seeds | Fluff | Down | Cotton | Thistle | Thistledown
+2 Squirrels | Burying | Buried nuts | Caching | Forgetting nuts | Jays | Acorns
+2 Ants | Carried by ants
+2 Fire | Bushfire | Smoke | Heat :: Banksias and many gums wait for fire to release their seeds.
+2 Gravity | Falling | Dropping | Rolling | Falling fruit | Apples falling
+2 Runners | Bulbs | Tubers | Cuttings | Suckers | Rhizomes | Spreading roots :: These spread the plant without seeds, but we'll allow it.
+2 Spores | Ferns | Mushrooms | Moss
+2 Cars | Tyres | Mud on shoes | Boots | Vehicles | Trucks | Machinery
+2 Bats | Fruit bats | Flying foxes
+2 Fish | Turtles | Elephants | Monkeys | Cassowary :: Cassowaries spread the seeds of over 200 rainforest plants.
+2 Trade | Ships | Planes | Shipping | Imports | Weeds
+3 Tumbleweed | Tumbleweeds | Rolling plants
+3 Squirting cucumber | Touch-me-not | Impatiens | Gorse | Lupins | Wattle pods | Wisteria
+3 Mangroves | Mangrove propagules | Seedlings that float
+3 Mistletoe | Mistletoebird | Sticky seeds on branches
+3 Self-dispersal | Ballistic dispersal | Ballochory | Autochory
+3 Anemochory | Hydrochory | Zoochory | Endozoochory | Epizoochory
+3 Sycamore | Ash | Elm | Liquidambar | Pine cones | Cones
+3 Kangaroos | Emus | Wombats | Cows | Horses | Dogs | Sheep
+3 Birds' feet | Mud on birds' feet | Waterbirds
+3 Hoarding | Scatter-hoarding | Rodents | Mice | Rats | Agoutis
+3 Wind-pollinated | Pollen :: That's spreading pollen, but we'll let it through.
+3 Rain splash | Splash cups | Raindrops
+3 Sandbox tree | Dynamite tree | Hura crepitans
+3 Bindi-eye | Bindii | Cobbler's pegs | Doublegee | Three-corner jack | Caltrop | Devil's claw | Grapple plant
+4 Dispersal by snails | Slugs | Earthworms | Snails | Snail
+4 Ocean currents | Drift seeds | Sea beans | Sea heart
+4 Elaiosomes | Ant food | Fatty tags
+4 Cleistogamy | Geocarpy | Peanuts bury themselves | Burying their own seeds
+4 Ichthyochory | Saurochory | Chiropterochory | Ornithochory
+6 Myrmecochory :: Ants carry seeds with tasty fatty tags back to their nests and leave the seed to sprout; many Australian wattles rely on it.
+x Bees | Butterflies :: They help flowers make seeds, but they don't carry the seeds away.

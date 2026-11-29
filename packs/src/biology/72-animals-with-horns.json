@@ -1,0 +1,677 @@
+{
+ "id": "biology-animals-with-horns",
+ "text": "Name an animal with horns.",
+ "category": "nature",
+ "flavor": "Curled, spiked, twisted or straight, worn for battle and for show. Some things in the deep wear horns too.",
+ "rules": "Any real animal that grows horns or antlers, including beetles, lizards and fish with horn-like spikes. Tusks do not count.",
+ "answers": [
+  {
+   "answer": "Cow",
+   "aliases": [
+    "Cows",
+    "Bull",
+    "Bulls",
+    "Cattle",
+    "Ox",
+    "Oxen",
+    "Steer"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Goat",
+   "aliases": [
+    "Goats",
+    "Billy goat",
+    "Nanny goat",
+    "Mountain goat"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rhino",
+   "aliases": [
+    "Rhinoceros",
+    "Rhinos",
+    "White rhino",
+    "Black rhino",
+    "Indian rhino"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Deer",
+   "aliases": [
+    "Stag",
+    "Stags",
+    "Reindeer",
+    "Caribou",
+    "Moose",
+    "Elk",
+    "Red deer"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ram",
+   "aliases": [
+    "Sheep",
+    "Rams",
+    "Bighorn sheep",
+    "Bighorn"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Buffalo",
+   "aliases": [
+    "Water buffalo",
+    "Cape buffalo",
+    "African buffalo",
+    "Bison"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Antelope",
+   "aliases": [
+    "Antelopes"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Yak",
+   "aliases": [
+    "Yaks"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Giraffe",
+   "aliases": [
+    "Giraffes"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ibex",
+   "aliases": [
+    "Alpine ibex",
+    "Nubian ibex"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gazelle",
+   "aliases": [
+    "Gazelles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Impala",
+   "tier": 2
+  },
+  {
+   "answer": "Kudu",
+   "aliases": [
+    "Greater kudu",
+    "Lesser kudu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oryx",
+   "aliases": [
+    "Gemsbok",
+    "Arabian oryx",
+    "Scimitar-horned oryx"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wildebeest",
+   "aliases": [
+    "Gnu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Springbok",
+   "tier": 2
+  },
+  {
+   "answer": "Eland",
+   "tier": 2
+  },
+  {
+   "answer": "Okapi",
+   "tier": 2
+  },
+  {
+   "answer": "Markhor",
+   "tier": 2
+  },
+  {
+   "answer": "Musk ox",
+   "tier": 2
+  },
+  {
+   "answer": "Chameleon",
+   "aliases": [
+    "Jackson's chameleon",
+    "Three-horned chameleon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Horned lizard",
+   "aliases": [
+    "Horny toad",
+    "Horned toad"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thorny devil",
+   "aliases": [
+    "Thorny dragon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rhinoceros beetle",
+   "aliases": [
+    "Hercules beetle",
+    "Atlas beetle",
+    "Horned beetle",
+    "Unicorn beetle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stag beetle",
+   "tier": 2
+  },
+  {
+   "answer": "Dung beetle",
+   "aliases": [
+    "Horned dung beetle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Highland cow",
+   "aliases": [
+    "Highland cattle",
+    "Hairy coo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Longhorn",
+   "aliases": [
+    "Texas longhorn",
+    "Longhorn cattle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zebu",
+   "aliases": [
+    "Brahman",
+    "Brahman cattle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Watusi",
+   "aliases": [
+    "Ankole cattle",
+    "Ankole-Watusi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gaur",
+   "aliases": [
+    "Indian bison"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pronghorn",
+   "aliases": [
+    "Pronghorn antelope"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chamois",
+   "tier": 2
+  },
+  {
+   "answer": "Mouflon",
+   "aliases": [
+    "Mouflon sheep"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Argali",
+   "tier": 2
+  },
+  {
+   "answer": "Dall sheep",
+   "tier": 2
+  },
+  {
+   "answer": "Barbary sheep",
+   "aliases": [
+    "Aoudad"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blackbuck",
+   "tier": 2
+  },
+  {
+   "answer": "Nyala",
+   "tier": 2
+  },
+  {
+   "answer": "Bongo",
+   "tier": 2
+  },
+  {
+   "answer": "Sable antelope",
+   "aliases": [
+    "Sable"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Waterbuck",
+   "tier": 2
+  },
+  {
+   "answer": "Hartebeest",
+   "tier": 2
+  },
+  {
+   "answer": "Addax",
+   "tier": 2
+  },
+  {
+   "answer": "Takin",
+   "tier": 2
+  },
+  {
+   "answer": "Saiga",
+   "aliases": [
+    "Saiga antelope"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Horned viper",
+   "aliases": [
+    "Saharan horned viper",
+    "Rhinoceros viper",
+    "Sand viper"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Horned frog",
+   "aliases": [
+    "Pacman frog",
+    "Argentine horned frog"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Unicornfish",
+   "tier": 3
+  },
+  {
+   "answer": "Longhorn cowfish",
+   "aliases": [
+    "Cowfish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jacob sheep",
+   "aliases": [
+    "Four-horned sheep"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Four-horned antelope",
+   "aliases": [
+    "Chousingha"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tibetan antelope",
+   "aliases": [
+    "Chiru"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mountain nyala",
+   "tier": 3
+  },
+  {
+   "answer": "Sitatunga",
+   "tier": 3
+  },
+  {
+   "answer": "Lechwe",
+   "tier": 3
+  },
+  {
+   "answer": "Bushbuck",
+   "tier": 3
+  },
+  {
+   "answer": "Duiker",
+   "tier": 3
+  },
+  {
+   "answer": "Dik-dik",
+   "tier": 3
+  },
+  {
+   "answer": "Klipspringer",
+   "tier": 3
+  },
+  {
+   "answer": "Steenbok",
+   "tier": 3
+  },
+  {
+   "answer": "Gerenuk",
+   "tier": 3
+  },
+  {
+   "answer": "Topi",
+   "tier": 3
+  },
+  {
+   "answer": "Blesbok",
+   "tier": 3
+  },
+  {
+   "answer": "Bontebok",
+   "tier": 3
+  },
+  {
+   "answer": "Roan antelope",
+   "tier": 3
+  },
+  {
+   "answer": "Reedbuck",
+   "tier": 3
+  },
+  {
+   "answer": "Oribi",
+   "tier": 3
+  },
+  {
+   "answer": "Hirola",
+   "tier": 3
+  },
+  {
+   "answer": "Nilgai",
+   "tier": 3
+  },
+  {
+   "answer": "Serow",
+   "tier": 3
+  },
+  {
+   "answer": "Goral",
+   "tier": 3
+  },
+  {
+   "answer": "Tahr",
+   "aliases": [
+    "Himalayan tahr"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bharal",
+   "aliases": [
+    "Blue sheep"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Urial",
+   "tier": 3
+  },
+  {
+   "answer": "Snow sheep",
+   "tier": 3
+  },
+  {
+   "answer": "Anoa",
+   "tier": 3
+  },
+  {
+   "answer": "Tamaraw",
+   "tier": 3
+  },
+  {
+   "answer": "Banteng",
+   "tier": 3
+  },
+  {
+   "answer": "Kouprey",
+   "tier": 3
+  },
+  {
+   "answer": "Saola",
+   "tier": 3
+  },
+  {
+   "answer": "Wisent",
+   "aliases": [
+    "European bison"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Aurochs",
+   "tier": 4
+  },
+  {
+   "answer": "Gayal",
+   "aliases": [
+    "Mithun"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fallow deer",
+   "tier": 4
+  },
+  {
+   "answer": "Sika deer",
+   "tier": 4
+  },
+  {
+   "answer": "Sambar",
+   "tier": 4
+  },
+  {
+   "answer": "Chital",
+   "tier": 4
+  },
+  {
+   "answer": "Muntjac",
+   "tier": 4
+  },
+  {
+   "answer": "Roe deer",
+   "tier": 4
+  },
+  {
+   "answer": "White-tailed deer",
+   "tier": 4
+  },
+  {
+   "answer": "Mule deer",
+   "tier": 4
+  },
+  {
+   "answer": "Wapiti",
+   "tier": 4
+  },
+  {
+   "answer": "Père David's deer",
+   "tier": 4
+  },
+  {
+   "answer": "Barasingha",
+   "tier": 4
+  },
+  {
+   "answer": "Rusa deer",
+   "tier": 4
+  },
+  {
+   "answer": "Pudu",
+   "tier": 4
+  },
+  {
+   "answer": "Triceratops",
+   "tier": 4
+  },
+  {
+   "answer": "Styracosaurus",
+   "tier": 4
+  },
+  {
+   "answer": "Carnotaurus",
+   "tier": 4
+  },
+  {
+   "answer": "Ankylosaurus",
+   "tier": 4
+  },
+  {
+   "answer": "Woolly rhinoceros",
+   "tier": 4
+  },
+  {
+   "answer": "Irish elk",
+   "tier": 4
+  },
+  {
+   "answer": "Rhinoceros iguana",
+   "tier": 4
+  },
+  {
+   "answer": "Elasmotherium",
+   "tier": 6,
+   "lore": "An extinct giant rhino of the Eurasian steppes, nicknamed the Siberian unicorn for the single huge horn it is thought to have carried."
+  },
+  {
+   "answer": "Great horned owl",
+   "tier": 3,
+   "aliases": [
+    "Horned owl"
+   ],
+   "lenient": [
+    {
+     "line": "Feathery tufts or a spike rather than true horns, but the name says horned. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Horned puffin",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Feathery tufts or a spike rather than true horns, but the name says horned. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Horned lark",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Feathery tufts or a spike rather than true horns, but the name says horned. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Horned grebe",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Feathery tufts or a spike rather than true horns, but the name says horned. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Horned screamer",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Feathery tufts or a spike rather than true horns, but the name says horned. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Horned guan",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Feathery tufts or a spike rather than true horns, but the name says horned. The deep allows it."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Unicorn",
+   "aliases": [
+    "Minotaur",
+    "Dragon",
+    "Devil",
+    "Satyr"
+   ],
+   "reason": "A creature from myth, not a real animal. Which real animal has horns?"
+  },
+  {
+   "answer": "Elephant",
+   "aliases": [
+    "Walrus",
+    "Warthog",
+    "Boar"
+   ],
+   "reason": "Tusks, not horns. Which animal has horns?"
+  },
+  {
+   "answer": "Horse",
+   "aliases": [
+    "Pig",
+    "Dog",
+    "Cat",
+    "Kangaroo"
+   ],
+   "reason": "No horns on that one. Which animal has horns?"
+  }
+ ],
+ "section": "Animals"
+}

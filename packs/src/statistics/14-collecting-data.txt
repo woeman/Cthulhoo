@@ -1,0 +1,53 @@
+id: statistics-collecting-data
+text: Name a way to collect data or choose a sample.
+flavor: To sample the trench, lower a bucket on a rope. Count what comes back. Don't count what doesn't let go.
+rules: Any method for gathering data or picking who or what to study, from surveys to sampling methods.
+section: Data
+---
+1 Survey | Surveys | Online survey | Paper survey | Internet survey | Internet | Internet research
+1 Questionnaire | Questionnaires | Form | Google Form | Google Forms
+1 Interview | Interviews | Asking people | Ask people | Phone interview
+1 Observation | Observing | Watching | Observe
+1 Experiment | Experiments | Testing | Test | Trial | Lab experiment
+1 Random sample | Random sampling | Simple random sample | Simple random sampling | Pick at random | Random selection
+2 Census | Count everyone | Population census
+2 Poll | Polls | Opinion poll | Exit poll | Straw poll | Show of hands | Vote | Voting
+2 Tally | Tally chart | Tally marks | Counting | Count
+2 Measuring | Measurement | Measure | Taking measurements | Ruler | Stopwatch | Timing
+2 Stratified sampling | Stratified sample | Stratified random sample
+2 Systematic sampling | Systematic sample | Every tenth person | Every nth
+2 Cluster sampling | Cluster sample
+2 Convenience sampling | Convenience sample | Opportunity sample | Asking friends
+2 Quota sampling | Quota sample
+2 Focus group | Focus groups | Group discussion
+2 Sensors | Data logger | Data logging | Thermometer readings | Weather station | Fitness tracker | Smartwatch
+2 Records | Existing records | Secondary data | Published data | Government data | Database | Internet research | Looking it up | Research
+2 Case study | Case studies
+2 Voluntary sample | Self-selected sample | Volunteer sample | Online poll | Phone-in
+2 Snowball sampling | Snowball sample | Referral sampling | Chain sampling
+2 Clinical trial | Randomised controlled trial | RCT | Double-blind trial | Blind trial | Placebo trial
+2 Longitudinal study | Cohort study | Panel study | Following people over time
+3 Cross-sectional study | Cross-sectional survey | Snapshot | Cross sectional | Cross-sectional
+3 Purposive sampling | Judgement sampling | Judgmental sampling | Expert sampling
+3 Multistage sampling | Multi-stage sampling | Two-stage sampling | Multistage | Multi-stage
+3 Quadrat | Quadrats | Quadrat sampling | Transect | Line transect | Belt transect
+3 Diary study | Diary | Time-use diary | Logbook | Journal
+3 Web scraping | Scraping | Cookies | Tracking | Website analytics | Google Analytics | App data | Clicks
+3 A/B testing | A/B test | Split test
+3 Mystery shopper | Mystery shopping
+3 Satellite images | Remote sensing | Drone survey | Aerial photos | Camera traps | Trail camera
+3 Sample survey | Household survey | Labour Force Survey | Door-to-door survey | Doorknocking
+3 Phone survey | Robocall | Random digit dialling | Text survey | SMS survey
+3 Self-report | Self-reporting | Rating scale | Likert scale
+3 Natural experiment | Quasi-experiment | Field experiment | Pilot study | Pilot
+3 Bootstrapping | Bootstrap | Resampling | Jackknife
+3 Citizen science | Bird count | Aussie Backyard Bird Count | Crowdsourcing
+3 Matched pairs | Control group | Controlled experiment | Matched sample
+3 Ethnography | Participant observation | Field notes | Fieldwork
+3 Meta-analysis | Systematic review | Literature review
+4 Delphi method | Delphi technique
+4 Reservoir sampling | Importance sampling | Monte Carlo sampling
+4 Acceptance sampling | Quality control sampling | Lot sampling
+4 Respondent-driven sampling | Time-location sampling
+6 Capture-recapture | Capture recapture | Mark and recapture | Mark-recapture | Tag and release | Lincoln-Petersen | Lincoln index | Petersen method :: Ecologists estimate a population by tagging animals, letting them go, then counting how many tagged ones turn up in a second catch.
+x Guessing | Making it up :: That's not collecting data.

@@ -1,0 +1,2339 @@
+{
+ "id": "biology-spiders",
+ "text": "Name a spider.",
+ "category": "nature",
+ "flavor": "Eight eyes, eight legs, and all the patience in the world. It has been waiting in that corner for you.",
+ "rules": "Any spider, living or extinct, as a group or a single species: tarantulas, widows, wolf spiders and the rest. Other arachnids, such as scorpions, ticks and harvestmen, don't count.",
+ "answers": [
+  {
+   "answer": "Tarantula",
+   "aliases": [
+    "Theraphosid",
+    "Theraphosidae",
+    "Tarantula spider",
+    "Aphonopelma",
+    "Tarranchula"
+   ],
+   "tier": 1,
+   "lore": "The name first belonged to a wolf spider from Taranto in Italy, whose bite was blamed for a frenzied dancing sickness."
+  },
+  {
+   "answer": "Black Widow",
+   "aliases": [
+    "Hourglass spider",
+    "Black Widow spider"
+   ],
+   "tier": 1,
+   "lore": "Females sometimes eat the male after mating, though far less often than the name suggests."
+  },
+  {
+   "answer": "Wolf Spider",
+   "aliases": [
+    "Lycosid",
+    "Lycosidae",
+    "Lycosa"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "House Spider",
+   "aliases": [
+    "Common house spider",
+    "Domestic house spider",
+    "Barn funnel weaver",
+    "Tegenaria"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Money Spider",
+   "aliases": [
+    "Dwarf spider",
+    "Erigone"
+   ],
+   "tier": 1,
+   "lore": "Said to bring money if one runs across you. Some drift for miles through the air on threads of silk."
+  },
+  {
+   "answer": "Cellar Spider",
+   "aliases": [
+    "Daddy long-legs",
+    "Daddy long-legs spider",
+    "Long-bodied cellar spider",
+    "Skull spider",
+    "Pholcid",
+    "Pholcus",
+    "Pholcus phalangioides",
+    "Pholcidae"
+   ],
+   "tier": 1,
+   "lore": "Legend says it has deadly venom but fangs too short to bite. Neither part is true.",
+   "lenient": [
+    {
+     "said": [
+      "Daddy long-legs"
+     ],
+     "line": "Depends who you ask: a spider here, a crane fly in Britain. Today the deep says spider. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Jumping Spider",
+   "aliases": [
+    "Jumper",
+    "Salticid",
+    "Salticidae"
+   ],
+   "tier": 1,
+   "lore": "It can leap many times its own length, and has some of the sharpest eyes of any small animal."
+  },
+  {
+   "answer": "Huntsman Spider",
+   "aliases": [
+    "Huntsman",
+    "Giant crab spider",
+    "Sparassid",
+    "Brown huntsman",
+    "Golden huntsman"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Funnel-web Spider",
+   "aliases": [
+    "Funnel-web",
+    "Australian funnel-web",
+    "Atracid",
+    "Atrax",
+    "Hadronyche",
+    "Atracidae"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Redback Spider",
+   "aliases": [
+    "Redback",
+    "Australian black widow",
+    "Latrodectus hasselti",
+    "Australian redback",
+    "Australian redback spider"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Garden Spider",
+   "aliases": [
+    "European garden spider",
+    "Cross spider",
+    "Cross orb-weaver",
+    "Diadem spider",
+    "Crowned orb-weaver",
+    "Araneus diadematus"
+   ],
+   "tier": 1,
+   "lore": "It often eats its web at the end of the day and spins a fresh one."
+  },
+  {
+   "answer": "Brown Recluse",
+   "aliases": [
+    "Fiddleback",
+    "Fiddleback spider",
+    "Violin spider",
+    "Loxosceles reclusa",
+    "Brown Recluse spider"
+   ],
+   "tier": 1,
+   "lore": "Shy and seldom seen, it carries a violin shape on its back, which earns it the name fiddleback."
+  },
+  {
+   "answer": "Goliath Birdeater",
+   "aliases": [
+    "Goliath",
+    "Goliath bird-eating spider",
+    "Goliath tarantula",
+    "Goliath spider",
+    "Theraphosa blondi",
+    "Goliath Birdeater spider",
+    "Goliath Birdeater tarantula"
+   ],
+   "tier": 2,
+   "lore": "The heaviest spider on Earth, weighing up to about 175 g. Despite its name, it rarely eats birds."
+  },
+  {
+   "answer": "Sydney Funnel-web",
+   "aliases": [
+    "Atrax robustus",
+    "Sydney Funnel-web spider"
+   ],
+   "tier": 2,
+   "lore": "Its venom is far deadlier to humans and other primates than to cats or dogs. No one has died of a bite since antivenom arrived in 1981."
+  },
+  {
+   "answer": "Orb-weaver",
+   "aliases": [
+    "Orb-web spider",
+    "Araneid",
+    "Orb-weaver spider",
+    "Orb spider",
+    "Araneidae",
+    "Araneus",
+    "Orb-weaving spider"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trapdoor Spider",
+   "aliases": [
+    "Trapdoor",
+    "Ctenizid",
+    "Idiopidae"
+   ],
+   "tier": 2,
+   "lore": "Waits in a burrow under a silk-hinged lid. One in Australia, known as Number 16, lived to the age of 43."
+  },
+  {
+   "answer": "Crab Spider",
+   "aliases": [
+    "Flower spider",
+    "Thomisid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Water Spider",
+   "aliases": [
+    "Diving bell spider",
+    "Argyroneta"
+   ],
+   "tier": 2,
+   "lore": "Spends almost its whole life underwater, breathing from a bubble of air held in a silk 'diving bell'."
+  },
+  {
+   "answer": "Peacock Spider",
+   "aliases": [
+    "Peacock jumping spider",
+    "Maratus",
+    "Maratus volans"
+   ],
+   "tier": 2,
+   "lore": "Males raise colourful flaps and dance to court females, who may eat a poor dancer."
+  },
+  {
+   "answer": "Zebra Spider",
+   "aliases": [
+    "Zebra jumping spider",
+    "Salticus scenicus",
+    "Zebra jumper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "False Widow",
+   "aliases": [
+    "False black widow",
+    "Steatoda",
+    "False Widow spider"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brazilian Wandering Spider",
+   "aliases": [
+    "Wandering spider",
+    "Armed spider",
+    "Armadeira",
+    "Phoneutria",
+    "Ctenidae",
+    "Ctenid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Banana Spider",
+   "tier": 2
+  },
+  {
+   "answer": "Bird-eating Spider",
+   "aliases": [
+    "Birdeater",
+    "Bird spider"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Widow Spider",
+   "aliases": [
+    "Widow",
+    "Latrodectus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Recluse Spider",
+   "aliases": [
+    "Recluse",
+    "Loxosceles",
+    "Sicariid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mexican Red-knee Tarantula",
+   "aliases": [
+    "Mexican red-knee",
+    "Red-kneed tarantula",
+    "Brachypelma smithi",
+    "Brachypelma hamorii",
+    "Mexican Red-knee Tarantula spider",
+    "Redknee",
+    "Brachypelma"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chilean Rose Tarantula",
+   "aliases": [
+    "Chilean rose",
+    "Rose hair tarantula",
+    "Rose-haired tarantula",
+    "Grammostola rosea",
+    "Chilean Rose Tarantula spider",
+    "Chilean rose hair",
+    "Rosehair",
+    "Grammostola"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Golden Silk Orb-weaver",
+   "aliases": [
+    "Golden orb-weaver",
+    "Golden silk spider",
+    "Giant wood spider",
+    "Nephila",
+    "Trichonephila",
+    "Golden Silk Orb-weaver spider",
+    "Australian golden orb-weaver",
+    "Golden orb",
+    "Golden orb spider",
+    "Giant golden orb-weaver"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Giant House Spider",
+   "aliases": [
+    "Giant European house spider",
+    "Eratigena atrica"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mouse Spider",
+   "aliases": [
+    "Missulena",
+    "Scotophaeus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "White-tailed Spider",
+   "aliases": [
+    "White-tail spider",
+    "White-tail",
+    "Lampona"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spitting Spider",
+   "aliases": [
+    "Scytodes",
+    "Scytodid"
+   ],
+   "tier": 3,
+   "lore": "Catches prey by spitting a mix of venom and glue that pins it to the ground."
+  },
+  {
+   "answer": "Raft Spider",
+   "aliases": [
+    "Dolomedes fimbriatus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fishing Spider",
+   "aliases": [
+    "Dock spider",
+    "Dolomedes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cave Spider",
+   "aliases": [
+    "European cave spider",
+    "Meta menardi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cobweb Spider",
+   "aliases": [
+    "Comb-footed spider",
+    "Tangle-web spider",
+    "Theridiid",
+    "Theridiidae",
+    "Cobweb weaver"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hobo Spider",
+   "aliases": [
+    "Hobo",
+    "Eratigena agrestis",
+    "Aggressive house spider",
+    "Tegenaria agrestis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yellow Sac Spider",
+   "aliases": [
+    "Cheiracanthium"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brown Widow",
+   "aliases": [
+    "Brown button spider",
+    "Grey widow",
+    "Latrodectus geometricus",
+    "Gray widow",
+    "Brown Widow spider"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wasp Spider",
+   "aliases": [
+    "Argiope bruennichi"
+   ],
+   "tier": 3,
+   "lore": "First found in England in 1922, and spreading north as the climate warms."
+  },
+  {
+   "answer": "Joro Spider",
+   "aliases": [
+    "Joro",
+    "Jorogumo",
+    "Trichonephila clavata"
+   ],
+   "tier": 3,
+   "lore": "From East Asia, it reached Georgia in the US around 2013 and has spread across the south-east."
+  },
+  {
+   "answer": "Yellow Garden Spider",
+   "aliases": [
+    "Black and yellow garden spider",
+    "Writing spider",
+    "Zipper spider",
+    "Corn spider",
+    "Golden garden spider",
+    "Argiope aurantia",
+    "Black-and-yellow argiope",
+    "Yellow argiope"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "St Andrew's Cross Spider",
+   "aliases": [
+    "Argiope keyserlingi",
+    "St Andrew's cross"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lynx Spider",
+   "aliases": [
+    "Oxyopid",
+    "Oxyopidae"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nursery Web Spider",
+   "aliases": [
+    "Pisaura mirabilis",
+    "Pisaurid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ogre-faced Spider",
+   "aliases": [
+    "Net-casting spider",
+    "Gladiator spider",
+    "Deinopis",
+    "Deinopid"
+   ],
+   "tier": 3,
+   "lore": "Holds a net between its front legs and throws it over passing prey. Its huge eyes see well in the dark."
+  },
+  {
+   "answer": "Baboon Spider",
+   "aliases": [
+    "Baboon tarantula",
+    "African tarantula",
+    "Pterinochilus",
+    "Harpactirinae"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Black House Spider",
+   "aliases": [
+    "Window spider",
+    "Badumna insignis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grass Spider",
+   "aliases": [
+    "Agelenopsis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Funnel Weaver",
+   "aliases": [
+    "Agelenid",
+    "Funnel Weaver spider"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Woodlouse Spider",
+   "aliases": [
+    "Woodlouse hunter",
+    "Sowbug killer",
+    "Dysdera",
+    "Dysderid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Six-eyed Sand Spider",
+   "aliases": [
+    "Sand spider",
+    "Six-eyed crab spider",
+    "Sicarius"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bold Jumping Spider",
+   "aliases": [
+    "Bold jumper",
+    "Daring jumping spider",
+    "Phidippus audax",
+    "Phidippus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spiny Orb-weaver",
+   "aliases": [
+    "Spiny-backed orb-weaver",
+    "Kite spider",
+    "Smiley face spider",
+    "Gasteracantha",
+    "Spiny Orb-weaver spider",
+    "Spiny spider"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Giant Huntsman",
+   "aliases": [
+    "Giant huntsman spider",
+    "Heteropoda maxima"
+   ],
+   "tier": 3,
+   "lore": "The largest spider in the world by leg span, about 30 cm across. It was found in caves in Laos and described in 2001."
+  },
+  {
+   "answer": "Noble False Widow",
+   "aliases": [
+    "Steatoda nobilis",
+    "Noble False Widow spider"
+   ],
+   "tier": 3,
+   "lore": "Probably reached England from Madeira or the Canary Islands in the 1870s. It is now spreading across Britain and Ireland."
+  },
+  {
+   "answer": "Goldenrod Crab Spider",
+   "aliases": [
+    "Flower crab spider",
+    "Misumena vatia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Barn Spider",
+   "aliases": [
+    "Barn orb-weaver",
+    "Araneus cavaticus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pinktoe Tarantula",
+   "aliases": [
+    "Pinktoe",
+    "Pink-toed tarantula",
+    "Avicularia",
+    "Pinktoe Tarantula spider"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Greenbottle Blue Tarantula",
+   "aliases": [
+    "Greenbottle blue",
+    "GBB",
+    "Chromatopelma",
+    "Greenbottle Blue Tarantula spider",
+    "Chromatopelma cyaneopubescens"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gooty Sapphire Tarantula",
+   "aliases": [
+    "Gooty sapphire",
+    "Peacock tarantula",
+    "Metallic tarantula",
+    "Poecilotheria metallica",
+    "Gooty Sapphire Tarantula spider",
+    "Gooty tarantula"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spiderling",
+   "aliases": [
+    "Baby spider",
+    "Baby spiders"
+   ],
+   "tier": 3,
+   "lore": "Many leave home by ballooning, riding the wind on threads of silk, sometimes far out to sea."
+  },
+  {
+   "answer": "Argiope",
+   "aliases": [
+    "Argiope spider",
+    "Signature spider"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mygalomorph",
+   "aliases": [
+    "Mygalomorphae",
+    "Mygalomorph spider"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sheet Weaver",
+   "aliases": [
+    "Sheet-web spider",
+    "Sheetweb weaver",
+    "Linyphiid",
+    "Sheet Weaver spider",
+    "Hammock spider"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ground Spider",
+   "aliases": [
+    "Gnaphosid"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sac Spider",
+   "aliases": [
+    "Clubionid",
+    "Clubiona"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Long-jawed Orb-weaver",
+   "aliases": [
+    "Long-jawed spider",
+    "Stretch spider",
+    "Tetragnatha",
+    "Tetragnathid",
+    "Long-jawed Orb-weaver spider"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Purseweb Spider",
+   "aliases": [
+    "Atypus",
+    "Atypid",
+    "Atypidae"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tube-web Spider",
+   "aliases": [
+    "Green-fanged tube-web spider",
+    "Segestria",
+    "Segestria florentina"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lace-web Spider",
+   "aliases": [
+    "Lace weaver",
+    "Amaurobius",
+    "Amaurobiid",
+    "Lace weaver spider"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ladybird Spider",
+   "aliases": [
+    "Ladybug spider",
+    "Eresus"
+   ],
+   "tier": 4,
+   "lore": "Thought extinct in Britain until a few were found in Dorset in 1980."
+  },
+  {
+   "answer": "Pirate Spider",
+   "aliases": [
+    "Mimetid",
+    "Mimetidae"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Assassin Spider",
+   "aliases": [
+    "Pelican spider",
+    "Archaeid"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cardinal Spider",
+   "aliases": [
+    "Tegenaria parietina"
+   ],
+   "tier": 4,
+   "lore": "Legend says it was named after Cardinal Wolsey, who was frightened by them at Hampton Court."
+  },
+  {
+   "answer": "Marbled Orb-weaver",
+   "aliases": [
+    "Pumpkin spider",
+    "Araneus marmoreus",
+    "Marbled Orb-weaver spider"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cucumber Spider",
+   "aliases": [
+    "Cucumber green spider",
+    "Araniella"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Banded Garden Spider",
+   "aliases": [
+    "Banded argiope",
+    "Argiope trifasciata"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Garden Orb-weaver",
+   "aliases": [
+    "Australian garden orb-weaver",
+    "Eriophora",
+    "Hortophora",
+    "Garden Orb-weaver spider",
+    "Garden orb"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jewel Spider",
+   "aliases": [
+    "Christmas spider",
+    "Austracantha",
+    "Christmas jewel spider"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Darwin's Bark Spider",
+   "aliases": [
+    "Caerostris darwini"
+   ],
+   "tier": 4,
+   "lore": "Spins the toughest silk known. Its bridge threads can span 25 m across rivers in Madagascar, holding up the largest orb webs of all."
+  },
+  {
+   "answer": "Bolas Spider",
+   "aliases": [
+    "Mastophora"
+   ],
+   "tier": 4,
+   "lore": "Swings a single sticky thread with a blob on the end, giving off a scent like a female moth to lure males."
+  },
+  {
+   "answer": "Bird-dropping Spider",
+   "aliases": [
+    "Celaenia",
+    "Bird dung spider"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "American House Spider",
+   "aliases": [
+    "Parasteatoda tepidariorum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cupboard Spider",
+   "aliases": [
+    "Brown house spider",
+    "Steatoda grossa"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Red Widow",
+   "aliases": [
+    "Latrodectus bishopi",
+    "Red Widow spider"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Western Black Widow",
+   "aliases": [
+    "Latrodectus hesperus",
+    "Western Black Widow spider"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Southern Black Widow",
+   "aliases": [
+    "Latrodectus mactans",
+    "Southern Black Widow spider"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Northern Black Widow",
+   "aliases": [
+    "Latrodectus variolus",
+    "Northern Black Widow spider"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Chilean Recluse",
+   "aliases": [
+    "Loxosceles laeta",
+    "Chilean Recluse spider"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Green Lynx Spider",
+   "aliases": [
+    "Peucetia viridans",
+    "Green lynx"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fen Raft Spider",
+   "aliases": [
+    "Great raft spider",
+    "Dolomedes plantarius"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tarantula Wolf Spider",
+   "aliases": [
+    "Lycosa tarantula",
+    "Apulian tarantula"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Carolina Wolf Spider",
+   "aliases": [
+    "Hogna carolinensis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Regal Jumping Spider",
+   "aliases": [
+    "Regal jumper",
+    "Phidippus regius"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Portia Spider",
+   "aliases": [
+    "Portia",
+    "Fringed jumping spider"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Golden Wheel Spider",
+   "aliases": [
+    "Wheel spider",
+    "Cartwheeling spider",
+    "Carparachne"
+   ],
+   "tier": 4,
+   "lore": "Escapes wasps by curling up and cartwheeling down the dunes of the Namib Desert."
+  },
+  {
+   "answer": "Red-headed Mouse Spider",
+   "aliases": [
+    "Missulena occatoria"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Happy-face Spider",
+   "aliases": [
+    "Theridion grallator"
+   ],
+   "tier": 4,
+   "lore": "A tiny Hawaiian spider whose markings often look like a smiling face."
+  },
+  {
+   "answer": "Ornamental Tarantula",
+   "aliases": [
+    "Indian ornamental",
+    "Poecilotheria",
+    "Ornamental Tarantula spider",
+    "Indian ornamental tarantula"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cobalt Blue Tarantula",
+   "aliases": [
+    "Cobalt blue",
+    "Thai cobalt",
+    "Cobalt Blue Tarantula spider",
+    "Cyriopagopus lividus",
+    "Haplopelma lividum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "King Baboon Spider",
+   "aliases": [
+    "King baboon",
+    "Pelinobius",
+    "King Baboon tarantula"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Orange Baboon Tarantula",
+   "aliases": [
+    "Orange baboon",
+    "OBT",
+    "Orange bitey thing",
+    "Orange Baboon Tarantula spider",
+    "Pterinochilus murinus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Brazilian Black Tarantula",
+   "aliases": [
+    "Brazilian black",
+    "Grammostola pulchra",
+    "Brazilian Black Tarantula spider"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Salmon Pink Birdeater",
+   "aliases": [
+    "Brazilian salmon pink",
+    "Salmon pink",
+    "Lasiodora parahybana",
+    "Salmon Pink Birdeater spider",
+    "Salmon Pink Birdeater tarantula"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Costa Rican Zebra Tarantula",
+   "aliases": [
+    "Costa Rican zebra",
+    "Striped-knee tarantula",
+    "Costa Rican Zebra Tarantula spider",
+    "Zebra tarantula",
+    "Aphonopelma seemanni"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Curly Hair Tarantula",
+   "aliases": [
+    "Curlyhair",
+    "Honduran curly hair",
+    "Curly Hair Tarantula spider"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Antilles Pinktoe",
+   "aliases": [
+    "Martinique pinktoe",
+    "Martinique tree spider",
+    "Caribena versicolor",
+    "Antilles Pinktoe spider",
+    "Antilles Pinktoe tarantula"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Chaco Golden Knee",
+   "aliases": [
+    "Golden knee",
+    "Grammostola pulchripes",
+    "Chaco Golden Knee spider",
+    "Chaco Golden Knee tarantula"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Brazilian White-knee Tarantula",
+   "aliases": [
+    "Brazilian whiteknee",
+    "Giant white knee",
+    "Acanthoscurria geniculata",
+    "Brazilian White-knee Tarantula spider"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Arizona Blonde Tarantula",
+   "aliases": [
+    "Arizona blond",
+    "Desert blonde tarantula",
+    "Aphonopelma chalcodes",
+    "Arizona Blonde Tarantula spider"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Texas Brown Tarantula",
+   "aliases": [
+    "Texas brown",
+    "Missouri tarantula",
+    "Aphonopelma hentzi",
+    "Texas Brown Tarantula spider"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Katipo",
+   "aliases": [
+    "Katipo spider"
+   ],
+   "tier": 4,
+   "lore": "A New Zealand relative of the redback. Its name is often said to mean 'night stinger' in Māori."
+  },
+  {
+   "answer": "Button Spider",
+   "aliases": [
+    "Black button spider"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bark Spider",
+   "aliases": [
+    "Caerostris"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pantropical Huntsman",
+   "aliases": [
+    "Cane spider",
+    "Heteropoda venatoria",
+    "Pantropical Huntsman spider"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Whistling Spider",
+   "aliases": [
+    "Barking spider",
+    "Australian tarantula",
+    "Selenocosmia",
+    "Queensland whistling tarantula",
+    "Queensland whistling spider"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Green Huntsman Spider",
+   "aliases": [
+    "Green huntsman",
+    "Micrommata virescens"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Orchard Orb-weaver",
+   "aliases": [
+    "Orchard spider",
+    "Leucauge venusta",
+    "Orchard Orb-weaver spider"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Araneomorph",
+   "aliases": [
+    "Araneomorphae",
+    "True spider",
+    "Araneomorph spider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Segmented Spider",
+   "aliases": [
+    "Liphistius",
+    "Mesothelae",
+    "Liphistiid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cork-lid Trapdoor Spider",
+   "aliases": [
+    "Cork-lid trapdoor"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Brush-footed Trapdoor Spider",
+   "aliases": [
+    "Brushed trapdoor spider",
+    "Barychelid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wishbone Spider",
+   "aliases": [
+    "Black wishbone spider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Curtain-web Spider",
+   "aliases": [
+    "Diplurid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Velvet Spider",
+   "aliases": [
+    "Eresid",
+    "Stegodyphus",
+    "Community nest spider",
+    "Social velvet spider",
+    "Eresidae",
+    "Social spider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hackled Orb-weaver",
+   "aliases": [
+    "Uloborid",
+    "Cribellate orb-weaver",
+    "Hackled Orb-weaver spider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Feather-legged Spider",
+   "aliases": [
+    "Uloborus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dewdrop Spider",
+   "aliases": [
+    "Argyrodes"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ghost Spider",
+   "aliases": [
+    "Anyphaenid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wall Spider",
+   "aliases": [
+    "Oecobius",
+    "Oecobiidae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Flattie",
+   "aliases": [
+    "Wall crab spider",
+    "Flatty",
+    "Selenopid",
+    "Flattie spider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Crevice Weaver",
+   "aliases": [
+    "Filistatid",
+    "Crevice Weaver spider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Southern House Spider",
+   "aliases": [
+    "Kukulcania"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Grey House Spider",
+   "aliases": [
+    "Badumna longinqua",
+    "Gray House Spider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mesh-web Spider",
+   "aliases": [
+    "Mesh-web weaver",
+    "Dictynid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Running Crab Spider",
+   "aliases": [
+    "Philodromid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Trashline Orb-weaver",
+   "aliases": [
+    "Cyclosa",
+    "Trashline Orb-weaver spider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tent-web Spider",
+   "aliases": [
+    "Cyrtophora",
+    "Tent spider",
+    "Tropical tent spider",
+    "Tropical tent-web spider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spined Micrathena",
+   "aliases": [
+    "Micrathena",
+    "Spined Micrathena spider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Leaf-curling Spider",
+   "aliases": [
+    "Phonognatha"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Silver Argiope",
+   "aliases": [
+    "Argiope argentata",
+    "Silver Argiope spider",
+    "Silver garden spider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Four-spot Orb-weaver",
+   "aliases": [
+    "Four-spotted orb-weaver",
+    "Araneus quadratus",
+    "Four-spot Orb-weaver spider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Walnut Orb-weaver",
+   "aliases": [
+    "Nuctenea umbratica",
+    "Walnut Orb-weaver spider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Missing Sector Orb-weaver",
+   "aliases": [
+    "Zygiella x-notata",
+    "Missing Sector Orb-weaver spider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Candy-striped Spider",
+   "aliases": [
+    "Enoplognatha ovata"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Labyrinth Spider",
+   "aliases": [
+    "Agelena labyrinthica"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rabbit Hutch Spider",
+   "aliases": [
+    "Steatoda bipunctata"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mediterranean Black Widow",
+   "aliases": [
+    "European black widow",
+    "Malmignatte",
+    "Latrodectus tredecimguttatus",
+    "Mediterranean Black Widow spider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Karakurt",
+   "aliases": [
+    "Steppe widow",
+    "Latrodectus lugubris",
+    "Karakurt spider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mediterranean Recluse",
+   "aliases": [
+    "Loxosceles rufescens",
+    "Mediterranean Recluse spider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dark Fishing Spider",
+   "aliases": [
+    "Dolomedes tenebrosus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Six-spotted Fishing Spider",
+   "aliases": [
+    "Dolomedes triton"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rabid Wolf Spider",
+   "aliases": [
+    "Rabidosa rabida"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Deserta Grande Wolf Spider",
+   "aliases": [
+    "Hogna ingens"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Thin-legged Wolf Spider",
+   "aliases": [
+    "Pardosa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ant-mimic Jumping Spider",
+   "aliases": [
+    "Ant-mimicking spider",
+    "Myrmarachne",
+    "Ant-mimic spider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tan Jumping Spider",
+   "aliases": [
+    "Platycryptus undatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Johnson Jumper",
+   "aliases": [
+    "Phidippus johnsoni",
+    "Johnson Jumper spider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mount Everest Jumping Spider",
+   "aliases": [
+    "Himalayan jumping spider",
+    "Everest spider",
+    "Euophrys omnisuperstes"
+   ],
+   "tier": 5,
+   "lore": "Found at 6,700 m on Everest, among the highest-living animals on Earth. Its name means 'standing above everything'."
+  },
+  {
+   "answer": "Social Huntsman",
+   "aliases": [
+    "Flat huntsman",
+    "Delena cancerides",
+    "Social Huntsman spider",
+    "Delena"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Badge Huntsman",
+   "aliases": [
+    "Neosparassus",
+    "Badge Huntsman spider",
+    "Shield huntsman"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dancing White Lady Spider",
+   "aliases": [
+    "Leucorchestris arenicola"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eastern Mouse Spider",
+   "aliases": [
+    "Missulena bradleyi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Northern Tree Funnel-web",
+   "aliases": [
+    "Hadronyche formidabilis",
+    "Northern Tree Funnel-web spider",
+    "Tree funnel-web",
+    "Tree-dwelling funnel-web"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Blue Mountains Funnel-web",
+   "aliases": [
+    "Hadronyche versuta",
+    "Blue Mountains Funnel-web spider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Newcastle Funnel-web",
+   "aliases": [
+    "Big Boy",
+    "Atrax christenseni",
+    "Newcastle Funnel-web spider"
+   ],
+   "tier": 5,
+   "lore": "Named a species of its own in 2025. It is bigger than its Sydney cousin, hence the nickname Big Boy."
+  },
+  {
+   "answer": "Two-tailed Spider",
+   "aliases": [
+    "Hersiliid",
+    "Tree trunk spider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spruce-fir Moss Spider",
+   "aliases": [
+    "Microhexura montivaga"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mexican Fireleg",
+   "aliases": [
+    "Brachypelma boehmei",
+    "Mexican Fireleg spider",
+    "Mexican Fireleg tarantula"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mexican Redleg",
+   "aliases": [
+    "Brachypelma emilia",
+    "Mexican Redleg spider",
+    "Mexican Redleg tarantula"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pumpkin Patch Tarantula",
+   "aliases": [
+    "Pumpkin patch",
+    "Pumpkin Patch Tarantula spider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pink Zebra Beauty",
+   "aliases": [
+    "Eupalaestrus campestratus",
+    "Pink Zebra Beauty spider",
+    "Pink Zebra Beauty tarantula"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Venezuelan Suntiger",
+   "aliases": [
+    "Suntiger",
+    "Psalmopoeus irminia",
+    "Venezuelan Suntiger spider",
+    "Venezuelan Suntiger tarantula"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Togo Starburst",
+   "aliases": [
+    "Togo starburst baboon",
+    "Togo Starburst spider",
+    "Togo Starburst tarantula"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mongolarachne",
+   "aliases": [
+    "Nephila jurassica",
+    "Mongolarachne jurassica",
+    "Mongolarachne spider"
+   ],
+   "tier": 5,
+   "lore": "The largest known fossil spider, from about 165 million years ago in China. It was first named as a golden orb-weaver."
+  },
+  {
+   "answer": "Ant Spider",
+   "aliases": [
+    "Ant-eating spider",
+    "Zodariid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Goblin Spider",
+   "aliases": [
+    "Oonopid",
+    "Oonopidae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Prowling Spider",
+   "aliases": [
+    "Miturgid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Comb-tailed Spider",
+   "aliases": [
+    "Hahniid",
+    "Hahniidae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Brown Trapdoor Spider",
+   "aliases": [
+    "Brown trapdoor"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Golden Trapdoor Spider",
+   "aliases": [
+    "Euoplos"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Marbled Cellar Spider",
+   "aliases": [
+    "Holocnemus pluchei"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bridge Spider",
+   "aliases": [
+    "Bridge orb-weaver",
+    "Larinioides sclopetarius"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Furrow Orb-weaver",
+   "aliases": [
+    "Larinioides cornutus",
+    "Furrow Orb-weaver spider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spotted Orb-weaver",
+   "aliases": [
+    "Hentz orb-weaver",
+    "Neoscona crucifera",
+    "Spotted Orb-weaver spider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Arabesque Orb-weaver",
+   "aliases": [
+    "Neoscona arabesca",
+    "Arabesque Orb-weaver spider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shamrock Orb-weaver",
+   "aliases": [
+    "Shamrock spider",
+    "Araneus trifolium",
+    "Shamrock Orb-weaver spider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Basilica Orb-weaver",
+   "aliases": [
+    "Mecynogea lemniscata",
+    "Basilica Orb-weaver spider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Arrowhead Orb-weaver",
+   "aliases": [
+    "Arrowhead spider",
+    "Verrucosa arenata",
+    "Arrowhead Orb-weaver spider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lichen Huntsman",
+   "aliases": [
+    "Pandercetes",
+    "Lichen Huntsman spider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rain Spider",
+   "aliases": [
+    "Palystes"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Parson Spider",
+   "aliases": [
+    "Herpyllus ecclesiasticus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Red-legged Purseweb Spider",
+   "aliases": [
+    "Sphodros rufipes"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Magnolia Green Jumper",
+   "aliases": [
+    "Lyssomanes viridis",
+    "Magnolia Green Jumper spider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Heavy Jumper",
+   "aliases": [
+    "Hyllus",
+    "Heavy Jumper spider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fencepost Jumping Spider",
+   "aliases": [
+    "Fencepost jumper",
+    "Marpissa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pantropical Jumping Spider",
+   "aliases": [
+    "Plexippus paykulli"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sun Jumper",
+   "aliases": [
+    "Heliophanus",
+    "Sun Jumper spider",
+    "Copper sun jumper"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Common Crab Spider",
+   "aliases": [
+    "Xysticus cristatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lesser Garden Spider",
+   "aliases": [
+    "Autumn spider",
+    "Metellina segmentata"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Scorpion-tailed Spider",
+   "aliases": [
+    "Arachnura",
+    "Tailed spider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wrap-around Spider",
+   "aliases": [
+    "Dolophones"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Two-spined Spider",
+   "aliases": [
+    "Poecilopachys"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Magnificent Spider",
+   "aliases": [
+    "Ordgarius magnificus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Trinidad Chevron",
+   "aliases": [
+    "Trinidad Chevron spider",
+    "Trinidad Chevron tarantula"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Feather Leg Baboon",
+   "aliases": [
+    "Stromatopelma",
+    "Feather Leg Baboon spider",
+    "Feather Leg Baboon tarantula"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Horned Baboon Spider",
+   "aliases": [
+    "Horned Baboon tarantula"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Indian Violet Tarantula",
+   "aliases": [
+    "Chilobrachys fimbriatus",
+    "Indian Violet Tarantula spider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Brazilian Red and White Tarantula",
+   "aliases": [
+    "Nhandu chromatus",
+    "Brazilian Red and White Tarantula spider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Brazilian Blue Tarantula",
+   "aliases": [
+    "Pterinopelma sazimai",
+    "Brazilian Blue Tarantula spider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Skeleton Tarantula",
+   "aliases": [
+    "Ephebopus murinus",
+    "Skeleton Tarantula spider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Singapore Blue Tarantula",
+   "aliases": [
+    "Singapore blue",
+    "Omothymus violaceopes",
+    "Singapore Blue Tarantula spider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Malaysian Earthtiger",
+   "aliases": [
+    "Malaysian Earthtiger spider",
+    "Malaysian Earthtiger tarantula"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chinese Bird Spider",
+   "aliases": [
+    "Chinese earth tiger",
+    "Cyriopagopus",
+    "Chinese Bird tarantula"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mexican Red Rump",
+   "aliases": [
+    "Tliltocatl vagans",
+    "Mexican Red Rump spider",
+    "Mexican Red Rump tarantula"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Goliath Pinkfoot",
+   "aliases": [
+    "Theraphosa apophysis",
+    "Goliath Pinkfoot spider",
+    "Goliath Pinkfoot tarantula"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Burgundy Goliath",
+   "aliases": [
+    "Theraphosa stirmi",
+    "Burgundy Goliath spider",
+    "Burgundy Goliath tarantula"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Colombian Giant Tarantula",
+   "aliases": [
+    "Megaphobema robustum",
+    "Colombian Giant Tarantula spider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Southern Tree Funnel-web",
+   "aliases": [
+    "Hadronyche cerberea",
+    "Southern Tree Funnel-web spider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Banded Huntsman",
+   "aliases": [
+    "Holconia",
+    "Banded Huntsman spider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Grey Wall Jumper",
+   "aliases": [
+    "Wall jumping spider",
+    "Menemerus",
+    "Menemerus bivittatus",
+    "Gray Wall Jumper",
+    "Grey Wall Jumper spider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Stripe-legged Spider",
+   "aliases": [
+    "False wolf spider",
+    "Zoropsis spinimana",
+    "Zoropsis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bowl and Doily Spider",
+   "aliases": [
+    "Frontinella pyramitela"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Filmy Dome Spider",
+   "aliases": [
+    "Neriene radiata"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Triangulate Cobweb Spider",
+   "aliases": [
+    "Steatoda triangulosa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Star-bellied Orb-weaver",
+   "aliases": [
+    "Acanthepeira stellata",
+    "Star-bellied Orb-weaver spider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Victorian Funnel-web",
+   "aliases": [
+    "Hadronyche modesta",
+    "Victorian Funnel-web spider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Garden Wolf Spider",
+   "aliases": [
+    "Tasmanicosa godeffroyi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Grey Huntsman",
+   "aliases": [
+    "Gray Huntsman",
+    "Grey Huntsman spider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Skeletorus",
+   "aliases": [
+    "Maratus sceletus",
+    "Skeletorus peacock spider",
+    "Skeletorus spider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Socotra Island Blue Baboon",
+   "aliases": [
+    "Socotra blue baboon",
+    "Monocentropus balfouri",
+    "Socotra Island Blue Baboon spider",
+    "Socotra Island Blue Baboon tarantula"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mexican Flame Knee",
+   "aliases": [
+    "Brachypelma auratum",
+    "Mexican Flame Knee spider",
+    "Mexican Flame Knee tarantula"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Southern Sydney Funnel-web",
+   "aliases": [
+    "Atrax montanus",
+    "Southern Sydney Funnel-web spider"
+   ],
+   "tier": 5,
+   "lore": "Split from the Sydney funnel-web in 2025, under a scientific name first given in 1914."
+  },
+  {
+   "answer": "Toowoomba Funnel-web",
+   "aliases": [
+    "Darling Downs funnel-web",
+    "Fraser Island funnel-web",
+    "K'gari funnel-web",
+    "Hadronyche infensa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Port Macquarie Funnel-web",
+   "aliases": [
+    "Hadronyche macquariensis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mirror Spider",
+   "aliases": [
+    "Sequined spider",
+    "Sequinned spider",
+    "Thwaitesia",
+    "Thwaitesia argentiopunctata"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spotted Ground Swift Spider",
+   "aliases": [
+    "Ground swift spider",
+    "Swift spider",
+    "Nyssus",
+    "Nyssus coloripes"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Flic-flac Spider",
+   "aliases": [
+    "Moroccan flic-flac spider",
+    "Cebrennus rechenbergi"
+   ],
+   "tier": 6,
+   "lore": "A Moroccan desert spider that escapes danger by doing handsprings across the sand. It inspired a robot."
+  },
+  {
+   "answer": "Bagheera kiplingi",
+   "aliases": [
+    "Vegetarian spider",
+    "Vegetarian jumping spider",
+    "Kipling's jumping spider",
+    "Bagheera kiplingi spider"
+   ],
+   "tier": 6,
+   "lore": "The only known spider that is mostly vegetarian. It is named after the panther in The Jungle Book."
+  },
+  {
+   "answer": "Sparklemuffin",
+   "aliases": [
+    "Sparklemuffin peacock spider",
+    "Maratus jactatus",
+    "Sparklemuffin spider"
+   ],
+   "tier": 6,
+   "lore": "A peacock spider described in 2015. The student who found it nicknamed it Sparklemuffin, and the name stuck."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Spider",
+   "aliases": [
+    "Makdi",
+    "Makri",
+    "Araneaes"
+   ],
+   "reason": "That's the question. Which spider?"
+  },
+  {
+   "answer": "Arachnid",
+   "aliases": [
+    "Arachnida"
+   ],
+   "reason": "The whole class, scorpions and ticks included. Name a spider."
+  },
+  {
+   "answer": "Scorpion",
+   "aliases": [
+    "Pseudoscorpion",
+    "Book scorpion",
+    "Emperor scorpion",
+    "Deathstalker",
+    "Vinegaroon",
+    "Whip scorpion"
+   ],
+   "reason": "An arachnid, but not a spider."
+  },
+  {
+   "answer": "Tick",
+   "aliases": [
+    "Deer tick",
+    "Dog tick",
+    "Sheep tick"
+   ],
+   "reason": "An arachnid, but not a spider."
+  },
+  {
+   "answer": "Mites",
+   "aliases": [
+    "Spider mite",
+    "Red spider mite",
+    "Dust mite",
+    "Chigger",
+    "Harvest mite",
+    "Varroa mite",
+    "Velvet mite"
+   ],
+   "reason": "An arachnid, but not a spider, even the ones called spider mites."
+  },
+  {
+   "answer": "Harvestman",
+   "aliases": [
+    "Harvestmen",
+    "Harvest spider",
+    "Opilionid",
+    "Opiliones",
+    "Granddaddy long legs",
+    "Grandaddy longlegs"
+   ],
+   "reason": "An arachnid with one round body and no silk. Not a spider."
+  },
+  {
+   "answer": "Camel spider",
+   "aliases": [
+    "Solifuge",
+    "Sun spiders",
+    "Wind scorpion",
+    "Solpugid"
+   ],
+   "reason": "A solifuge: an eight-legged arachnid, but no spider at all, whatever the legends say."
+  },
+  {
+   "answer": "Whip spider",
+   "aliases": [
+    "Tailless whip scorpion",
+    "Amblypygid"
+   ],
+   "reason": "An amblypygid: a flat cousin of the spiders that spins no silk."
+  },
+  {
+   "answer": "Sea spider",
+   "aliases": [
+    "Pycnogonid"
+   ],
+   "reason": "A pycnogonid: a sea creature with long legs, but no spider."
+  },
+  {
+   "answer": "Spider crab",
+   "aliases": [
+    "Japanese spider crab"
+   ],
+   "reason": "A crab, not a spider."
+  },
+  {
+   "answer": "Spider monkey",
+   "reason": "A monkey, not a spider."
+  },
+  {
+   "answer": "Spider plant",
+   "aliases": [
+    "Spider lily",
+    "Spider orchid"
+   ],
+   "reason": "A houseplant, not a spider."
+  },
+  {
+   "answer": "Spider beetle",
+   "aliases": [
+    "Spider wasp",
+    "Spider-hunting wasp",
+    "Tarantula hawk"
+   ],
+   "reason": "An insect, not a spider."
+  },
+  {
+   "answer": "Crane fly",
+   "aliases": [
+    "Leatherjacket",
+    "Daddy long legs fly"
+   ],
+   "reason": "An insect, though in Britain it's called a daddy long-legs too."
+  },
+  {
+   "answer": "Insect",
+   "aliases": [
+    "Bug"
+   ],
+   "reason": "Spiders aren't insects: they have eight legs, not six."
+  },
+  {
+   "answer": "Spider-Man",
+   "aliases": [
+    "Peter Parker",
+    "Spider-Woman",
+    "Miles Morales",
+    "Spider-Gwen"
+   ],
+   "reason": "A superhero. Bitten by a spider, but not one himself."
+  },
+  {
+   "answer": "Charlotte",
+   "aliases": [
+    "Charlotte's Web",
+    "Charlotte A. Cavatica"
+   ],
+   "reason": "A spider from Charlotte's Web, not a species. Name what kind she was."
+  },
+  {
+   "answer": "Shelob",
+   "aliases": [
+    "Aragog",
+    "Ungoliant",
+    "Mosag",
+    "Incy Wincy",
+    "Itsy Bitsy",
+    "Anansi",
+    "Arachne",
+    "Boris the Spider",
+    "Miss Spider",
+    "Incy Wincy Spider",
+    "Itsy Bitsy Spider"
+   ],
+   "reason": "A spider of story or myth, not a real species."
+  },
+  {
+   "answer": "Megarachne",
+   "reason": "Once hailed as the biggest spider ever, this fossil turned out to be a sea scorpion."
+  },
+  {
+   "answer": "Ariados",
+   "aliases": [
+    "Spinarak",
+    "Joltik",
+    "Galvantula",
+    "Dewpider",
+    "Araquanid",
+    "Tarountulas",
+    "Spidops"
+   ],
+   "reason": "A Pokémon, not a spider of this world."
+  },
+  {
+   "answer": "Tarantellas",
+   "reason": "A whirling Italian dance. Legend says it cured a tarantula's bite."
+  },
+  {
+   "answer": "Web",
+   "aliases": [
+    "Cobweb",
+    "Spider web",
+    "Spider silk"
+   ],
+   "reason": "The silk, not the spinner. Name the spider."
+  }
+ ],
+ "section": "Animals"
+}

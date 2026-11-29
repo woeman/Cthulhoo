@@ -1,0 +1,6809 @@
+{
+ "id": "statistics-units",
+ "text": "Name a unit of measurement.",
+ "category": "science",
+ "flavor": "Fathoms, leagues, aeons. The deep measures everything. Name a way to measure it back.",
+ "rules": "Any unit for measuring something: length, mass, time, temperature, energy, data and so on. Prefixed units such as the kilometre count.",
+ "answers": [
+  {
+   "answer": "Metre",
+   "aliases": [
+    "Meter",
+    "Meeter",
+    "Meetre",
+    "Lineal metre",
+    "Linear metre",
+    "Running metre",
+    "M"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kilogram",
+   "aliases": [
+    "Kilo",
+    "kg",
+    "Kilogramme",
+    "Kgs"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Inch",
+   "aliases": [
+    "Inches",
+    "In"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Foot",
+   "aliases": [
+    "Feet",
+    "ft"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mile",
+   "aliases": [
+    "Miles",
+    "Statute mile",
+    "Land mile",
+    "Mi"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Litre",
+   "aliases": [
+    "Liter",
+    "Leeter",
+    "Leetre",
+    "L"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Second",
+   "aliases": [
+    "sec",
+    "secs",
+    "S"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gram",
+   "aliases": [
+    "Gramme",
+    "G"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pound",
+   "aliases": [
+    "lb",
+    "lbs"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kilometre",
+   "aliases": [
+    "Kilometer",
+    "km",
+    "Klick",
+    "Click",
+    "Klicks",
+    "Kays",
+    "Kay",
+    "K's",
+    "kms"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Centimetre",
+   "aliases": [
+    "Centimeter",
+    "cm",
+    "cms"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Yard",
+   "aliases": [
+    "yd",
+    "yds"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ounce",
+   "aliases": [
+    "oz"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gallon",
+   "aliases": [
+    "gal",
+    "Imperial gallon",
+    "US gallon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pint",
+   "aliases": [
+    "Imperial pint",
+    "US pint"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Minute",
+   "aliases": [
+    "min",
+    "mins"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hour",
+   "aliases": [
+    "hr",
+    "hrs",
+    "H"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ton",
+   "aliases": [
+    "Short ton",
+    "Long ton"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Celsius",
+   "aliases": [
+    "Centigrade",
+    "Degree Celsius",
+    "Degrees Celsius",
+    "Degree centigrade",
+    "Degrees centigrade",
+    "Centigrad",
+    "C",
+    "Degree C",
+    "Degrees C",
+    "Deg C"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fahrenheit",
+   "aliases": [
+    "Degree Fahrenheit",
+    "Degrees Fahrenheit",
+    "Farenheight",
+    "Farenhite",
+    "Farenhight",
+    "F",
+    "Degree F",
+    "Degrees F",
+    "Deg F"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kelvin",
+   "aliases": [
+    "Degree Kelvin",
+    "Degrees Kelvin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Millimetre",
+   "aliases": [
+    "Millimeter",
+    "mm"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Millilitre",
+   "aliases": [
+    "Milliliter",
+    "ml",
+    "Mls"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stone",
+   "tier": 2
+  },
+  {
+   "answer": "Volt",
+   "aliases": [
+    "V"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Watt",
+   "aliases": [
+    "Wat",
+    "W"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Joule",
+   "aliases": [
+    "Jool",
+    "J"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Newton",
+   "aliases": [
+    "Nuton",
+    "N"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ampere",
+   "aliases": [
+    "Amp",
+    "A"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Calorie",
+   "aliases": [
+    "Kilocalorie",
+    "kcal",
+    "Small calorie",
+    "Gram calorie",
+    "Calory",
+    "Cal",
+    "Cals"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Degree",
+   "aliases": [
+    "Degrees",
+    "Deg"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Light-year",
+   "aliases": [
+    "ly"
+   ],
+   "tier": 2,
+   "openSecret": true,
+   "lore": "A distance, not a time, despite the name: about 9.46 trillion kilometres."
+  },
+  {
+   "answer": "Hertz",
+   "aliases": [
+    "Hz",
+    "Cycles per second",
+    "Cycle per second",
+    "Hurts"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ohm",
+   "tier": 3
+  },
+  {
+   "answer": "Pascal",
+   "aliases": [
+    "Pa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Decibel",
+   "aliases": [
+    "dB"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Acre",
+   "aliases": [
+    "Aker"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hectare",
+   "aliases": [
+    "Ha"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Knot",
+   "tier": 3
+  },
+  {
+   "answer": "Nautical mile",
+   "aliases": [
+    "Sea mile",
+    "nmi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Byte",
+   "aliases": [
+    "Octet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bit",
+   "tier": 3
+  },
+  {
+   "answer": "Megabyte",
+   "aliases": [
+    "MB",
+    "Meg",
+    "Megs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gigabyte",
+   "aliases": [
+    "GB",
+    "Gig",
+    "Gigs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kilobyte",
+   "aliases": [
+    "KB"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Terabyte",
+   "aliases": [
+    "TB"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Horsepower",
+   "aliases": [
+    "hp",
+    "Brake horsepower",
+    "bhp",
+    "Metric horsepower",
+    "Pferdestärke",
+    "PS"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mole",
+   "aliases": [
+    "Mol"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fathom",
+   "tier": 3,
+   "lore": "Six feet, once the span of a sailor's outstretched arms. The sea is still measured in it."
+  },
+  {
+   "answer": "Furlong",
+   "tier": 3
+  },
+  {
+   "answer": "Quart",
+   "aliases": [
+    "qt"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Day",
+   "tier": 3
+  },
+  {
+   "answer": "Week",
+   "tier": 3
+  },
+  {
+   "answer": "Year",
+   "aliases": [
+    "yr",
+    "yrs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Carat",
+   "aliases": [
+    "Karat",
+    "ct"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Parsec",
+   "aliases": [
+    "Pc"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Astronomical unit",
+   "aliases": [
+    "AU"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cup",
+   "aliases": [
+    "Metric cup"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Teaspoon",
+   "aliases": [
+    "tsp",
+    "Teaspoonful"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tablespoon",
+   "aliases": [
+    "tbsp"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mach",
+   "aliases": [
+    "Mach number"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tonne",
+   "aliases": [
+    "Metric ton",
+    "Metric tonne",
+    "T"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kilowatt",
+   "aliases": [
+    "kW"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kilowatt-hour",
+   "aliases": [
+    "kWh"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Milligram",
+   "aliases": [
+    "mg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Millisecond",
+   "tier": 3
+  },
+  {
+   "answer": "Month",
+   "aliases": [
+    "Months"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Square metre",
+   "aliases": [
+    "Square meter",
+    "m2",
+    "sq m",
+    "Metre squared",
+    "Meter squared",
+    "Metres squared",
+    "Meters squared"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Square foot",
+   "aliases": [
+    "Square feet",
+    "sq ft"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Square mile",
+   "aliases": [
+    "Square miles"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Square kilometre",
+   "aliases": [
+    "Square kilometer",
+    "km2",
+    "sq km"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cubic metre",
+   "aliases": [
+    "Cubic meter",
+    "m3"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cubic centimetre",
+   "aliases": [
+    "Cubic centimeter",
+    "cc",
+    "cm3",
+    "ccs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Miles per hour",
+   "aliases": [
+    "mph",
+    "Mile per hour"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kilometres per hour",
+   "aliases": [
+    "Kilometers per hour",
+    "Kilometre per hour",
+    "km/h",
+    "kph",
+    "Kays an hour",
+    "Ks an hour",
+    "Ks per hour",
+    "Kays per hour"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Metres per second",
+   "aliases": [
+    "Meters per second",
+    "Metre per second",
+    "m/s"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Revolutions per minute",
+   "aliases": [
+    "Revolution per minute",
+    "rpm"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fluid ounce",
+   "aliases": [
+    "fl oz"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Megahertz",
+   "aliases": [
+    "MHz"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gigahertz",
+   "aliases": [
+    "GHz"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kilojoule",
+   "aliases": [
+    "kJ",
+    "Killajoule"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Decilitre",
+   "aliases": [
+    "Deciliter",
+    "dl"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Centilitre",
+   "aliases": [
+    "Centiliter",
+    "cl"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Megapixel",
+   "aliases": [
+    "Megapixels",
+    "MP"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gas mark",
+   "aliases": [
+    "Regulo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lumen",
+   "aliases": [
+    "Lm"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lux",
+   "aliases": [
+    "Lx"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tesla",
+   "tier": 4
+  },
+  {
+   "answer": "Coulomb",
+   "tier": 4
+  },
+  {
+   "answer": "Farad",
+   "tier": 4
+  },
+  {
+   "answer": "Henry",
+   "tier": 4
+  },
+  {
+   "answer": "Weber",
+   "aliases": [
+    "Wb"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Siemens",
+   "aliases": [
+    "Mho"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Candela",
+   "aliases": [
+    "Cd"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Becquerel",
+   "aliases": [
+    "Bq"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gray",
+   "aliases": [
+    "Gy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sievert",
+   "aliases": [
+    "Sv"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Radian",
+   "tier": 4
+  },
+  {
+   "answer": "Bar",
+   "tier": 4
+  },
+  {
+   "answer": "Atmosphere",
+   "aliases": [
+    "atm",
+    "Standard atmosphere"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "PSI",
+   "aliases": [
+    "Pounds per square inch"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ångström",
+   "tier": 4
+  },
+  {
+   "answer": "Micron",
+   "aliases": [
+    "Micrometre",
+    "Micrometer"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cubit",
+   "tier": 4
+  },
+  {
+   "answer": "Hand",
+   "aliases": [
+    "Hands high",
+    "hh"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Barrel",
+   "tier": 4
+  },
+  {
+   "answer": "Bushel",
+   "tier": 4
+  },
+  {
+   "answer": "Hundredweight",
+   "aliases": [
+    "cwt",
+    "Long hundredweight",
+    "Short hundredweight"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "League",
+   "aliases": [
+    "Lieue",
+    "Nautical league",
+    "Sea league",
+    "Marine league"
+   ],
+   "tier": 4,
+   "lore": "Jules Verne's Nautilus went 20,000 leagues under the sea. That is a distance travelled, not a depth."
+  },
+  {
+   "answer": "Chain",
+   "tier": 4
+  },
+  {
+   "answer": "Electronvolt",
+   "aliases": [
+    "eV"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Torr",
+   "tier": 4
+  },
+  {
+   "answer": "Dram",
+   "aliases": [
+    "Drachm",
+    "Drachma"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Grain",
+   "tier": 4
+  },
+  {
+   "answer": "Troy ounce",
+   "tier": 4
+  },
+  {
+   "answer": "Erg",
+   "tier": 4
+  },
+  {
+   "answer": "Dyne",
+   "tier": 4
+  },
+  {
+   "answer": "Gauss",
+   "tier": 4
+  },
+  {
+   "answer": "Curie",
+   "tier": 4
+  },
+  {
+   "answer": "Roentgen",
+   "aliases": [
+    "Röntgen"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rad",
+   "tier": 4
+  },
+  {
+   "answer": "Rem",
+   "tier": 4
+  },
+  {
+   "answer": "Scoville",
+   "aliases": [
+    "SHU",
+    "Scoville heat unit"
+   ],
+   "tier": 4,
+   "lore": "Measures chilli heat by how far a pepper must be diluted before the burn disappears."
+  },
+  {
+   "answer": "Pixel",
+   "tier": 4
+  },
+  {
+   "answer": "Baud",
+   "tier": 4
+  },
+  {
+   "answer": "Microgram",
+   "aliases": [
+    "mcg"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nanometre",
+   "aliases": [
+    "Nanometer",
+    "nm"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nanosecond",
+   "tier": 4
+  },
+  {
+   "answer": "Microsecond",
+   "tier": 4
+  },
+  {
+   "answer": "Megawatt",
+   "tier": 4
+  },
+  {
+   "answer": "Gigawatt",
+   "tier": 4
+  },
+  {
+   "answer": "Petabyte",
+   "aliases": [
+    "PB"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Decade",
+   "tier": 4
+  },
+  {
+   "answer": "Century",
+   "tier": 4
+  },
+  {
+   "answer": "Millennium",
+   "tier": 4
+  },
+  {
+   "answer": "Fortnight",
+   "tier": 4
+  },
+  {
+   "answer": "Kilolitre",
+   "aliases": [
+    "Kiloliter",
+    "kL"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Microlitre",
+   "aliases": [
+    "Microliter"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hectolitre",
+   "aliases": [
+    "Hectoliter"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Megalitre",
+   "aliases": [
+    "Megaliter"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Terawatt",
+   "aliases": [
+    "TW"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Milliwatt",
+   "aliases": [
+    "mW"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gradian",
+   "aliases": [
+    "Grad",
+    "Gon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Milligray",
+   "tier": 4
+  },
+  {
+   "answer": "Sone",
+   "tier": 4
+  },
+  {
+   "answer": "Toise",
+   "tier": 4
+  },
+  {
+   "answer": "Slug",
+   "tier": 4
+  },
+  {
+   "answer": "Therm",
+   "tier": 4
+  },
+  {
+   "answer": "Kilohertz",
+   "aliases": [
+    "kHz"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Terahertz",
+   "aliases": [
+    "THz"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kilobit",
+   "tier": 4
+  },
+  {
+   "answer": "Megabit",
+   "tier": 4
+  },
+  {
+   "answer": "Gigabit",
+   "tier": 4
+  },
+  {
+   "answer": "Terabit",
+   "tier": 4
+  },
+  {
+   "answer": "Kibibyte",
+   "aliases": [
+    "KiB"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mebibyte",
+   "aliases": [
+    "MiB"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gibibyte",
+   "aliases": [
+    "GiB"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kilovolt",
+   "aliases": [
+    "kV"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Millivolt",
+   "aliases": [
+    "mV"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Milliamp",
+   "aliases": [
+    "Milliampere",
+    "mA"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Microamp",
+   "aliases": [
+    "Microampere"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kilohm",
+   "aliases": [
+    "Kiloohm"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Megohm",
+   "aliases": [
+    "Megaohm"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Microfarad",
+   "tier": 4
+  },
+  {
+   "answer": "Nanofarad",
+   "tier": 4
+  },
+  {
+   "answer": "Picofarad",
+   "tier": 4
+  },
+  {
+   "answer": "Megajoule",
+   "aliases": [
+    "MJ"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gigajoule",
+   "aliases": [
+    "GJ"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Watt-hour",
+   "aliases": [
+    "Wh"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Megawatt-hour",
+   "aliases": [
+    "MWh"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gigawatt-hour",
+   "aliases": [
+    "GWh"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Terawatt-hour",
+   "aliases": [
+    "TWh"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kiloton",
+   "aliases": [
+    "Kilotonne"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Megaton",
+   "aliases": [
+    "Megatonne"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gigaton",
+   "aliases": [
+    "Gigatonne"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Megapascal",
+   "aliases": [
+    "MPa"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gigapascal",
+   "aliases": [
+    "GPa"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kilonewton",
+   "aliases": [
+    "kN"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Millisievert",
+   "aliases": [
+    "mSv"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Microsievert",
+   "tier": 4
+  },
+  {
+   "answer": "Millimole",
+   "aliases": [
+    "mmol"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Decimetre",
+   "aliases": [
+    "Decimeter"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Picometre",
+   "aliases": [
+    "Picometer"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nanogram",
+   "aliases": [
+    "ng"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Arcminute",
+   "aliases": [
+    "Arcmin",
+    "Minute of arc"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Arcsecond",
+   "aliases": [
+    "Arcsec",
+    "Second of arc"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kiloparsec",
+   "aliases": [
+    "kpc"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Square inch",
+   "aliases": [
+    "Square inches"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Square yard",
+   "aliases": [
+    "Square yards"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cubic foot",
+   "aliases": [
+    "Cubic feet"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cubic inch",
+   "aliases": [
+    "Cubic inches"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cubic yard",
+   "tier": 4
+  },
+  {
+   "answer": "Dots per inch",
+   "aliases": [
+    "dpi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Beats per minute",
+   "aliases": [
+    "bpm"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Frames per second",
+   "aliases": [
+    "fps"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Miles per gallon",
+   "aliases": [
+    "mpg"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ampere-hour",
+   "aliases": [
+    "Amp-hour",
+    "Ah"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Milliampere-hour",
+   "aliases": [
+    "mAh",
+    "Milliamp-hour"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tog",
+   "aliases": [
+    "Tog rating"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Denier",
+   "tier": 4
+  },
+  {
+   "answer": "Dioptre",
+   "aliases": [
+    "Diopter"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Parts per million",
+   "aliases": [
+    "ppm",
+    "Part per million"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bits per second",
+   "aliases": [
+    "bps",
+    "Bit per second"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Megabits per second",
+   "aliases": [
+    "Mbps",
+    "Megabit per second",
+    "Mb/s"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pound-force",
+   "aliases": [
+    "lbf",
+    "Pounds-force"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kilogram-force",
+   "aliases": [
+    "kgf",
+    "Kilopond",
+    "Kilogramme-force"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Volt-ampere",
+   "aliases": [
+    "VA",
+    "Volt-amp"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Man-hour",
+   "aliases": [
+    "Person-hour",
+    "Working hour"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "International unit",
+   "aliases": [
+    "IU",
+    "International units"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "G-force",
+   "aliases": [
+    "Standard gravity",
+    "Gee"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Feet per second",
+   "aliases": [
+    "Foot per second",
+    "ft/s"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Square centimetre",
+   "aliases": [
+    "Square centimeter",
+    "cm2",
+    "sq cm"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dessertspoon",
+   "aliases": [
+    "dsp"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jigger",
+   "tier": 4
+  },
+  {
+   "answer": "Molar",
+   "aliases": [
+    "Molarity",
+    "Moles per litre",
+    "Mole per litre",
+    "Moles per liter"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pixels per inch",
+   "aliases": [
+    "ppi",
+    "Pixel per inch"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "FLOPS",
+   "aliases": [
+    "Flop",
+    "Floating point operations per second"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Katal",
+   "tier": 5
+  },
+  {
+   "answer": "Steradian",
+   "tier": 5
+  },
+  {
+   "answer": "Peck",
+   "tier": 5
+  },
+  {
+   "answer": "Gill",
+   "tier": 5
+  },
+  {
+   "answer": "Pennyweight",
+   "tier": 5
+  },
+  {
+   "answer": "BTU",
+   "aliases": [
+    "British thermal unit"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Poise",
+   "tier": 5
+  },
+  {
+   "answer": "Stokes",
+   "tier": 5
+  },
+  {
+   "answer": "Maxwell",
+   "tier": 5
+  },
+  {
+   "answer": "Rankine",
+   "aliases": [
+    "Degree Rankine",
+    "Degrees Rankine"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Réaumur",
+   "tier": 5
+  },
+  {
+   "answer": "Dalton",
+   "aliases": [
+    "Atomic mass unit",
+    "amu",
+    "Unified atomic mass unit"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Planck length",
+   "tier": 5
+  },
+  {
+   "answer": "Planck time",
+   "tier": 5
+  },
+  {
+   "answer": "Jiffy",
+   "tier": 5,
+   "lore": "A real unit. In electronics it is often one tick of a mains-powered clock, a 50th or 60th of a second."
+  },
+  {
+   "answer": "Shake",
+   "tier": 5,
+   "lore": "Ten nanoseconds, named after 'two shakes of a lamb's tail'. Used in nuclear physics."
+  },
+  {
+   "answer": "Hogshead",
+   "tier": 5,
+   "lore": "A large cask. A hogshead of beer is 54 imperial gallons."
+  },
+  {
+   "answer": "Firkin",
+   "tier": 5
+  },
+  {
+   "answer": "Kilderkin",
+   "tier": 5
+  },
+  {
+   "answer": "Tun",
+   "tier": 5
+  },
+  {
+   "answer": "Rood",
+   "tier": 5
+  },
+  {
+   "answer": "Rod",
+   "aliases": [
+    "Pole",
+    "Perch"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Link",
+   "tier": 5
+  },
+  {
+   "answer": "Ell",
+   "tier": 5
+  },
+  {
+   "answer": "Cable",
+   "aliases": [
+    "Cable length",
+    "Cable's length"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Span",
+   "tier": 5
+  },
+  {
+   "answer": "Barleycorn",
+   "tier": 5
+  },
+  {
+   "answer": "Mil",
+   "aliases": [
+    "Thou"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Point",
+   "aliases": [
+    "Compass point"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pica",
+   "tier": 5
+  },
+  {
+   "answer": "Em",
+   "tier": 5
+  },
+  {
+   "answer": "Jansky",
+   "tier": 5
+  },
+  {
+   "answer": "Nit",
+   "tier": 5
+  },
+  {
+   "answer": "Sol",
+   "tier": 5
+  },
+  {
+   "answer": "Megaparsec",
+   "tier": 5
+  },
+  {
+   "answer": "Light-second",
+   "tier": 5
+  },
+  {
+   "answer": "Aeon",
+   "aliases": [
+    "Eon"
+   ],
+   "tier": 5,
+   "lore": "To astronomers, a billion years. To geologists, the longest division of Earth's history. Long enough to wait for anything."
+  },
+  {
+   "answer": "Exabyte",
+   "tier": 5
+  },
+  {
+   "answer": "Zettabyte",
+   "tier": 5
+  },
+  {
+   "answer": "Yottabyte",
+   "tier": 5
+  },
+  {
+   "answer": "Nibble",
+   "tier": 5,
+   "lore": "Half a byte: four bits."
+  },
+  {
+   "answer": "Pinch",
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A measure cooks swear by and never agree on. The deep counts it, give or take."
+    }
+   ]
+  },
+  {
+   "answer": "Dash",
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A measure cooks swear by and never agree on. The deep counts it, give or take."
+    }
+   ]
+  },
+  {
+   "answer": "Picosecond",
+   "tier": 5
+  },
+  {
+   "answer": "Femtosecond",
+   "tier": 5
+  },
+  {
+   "answer": "Millimetre of mercury",
+   "aliases": [
+    "mmHg",
+    "Millimeter of mercury"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hectopascal",
+   "aliases": [
+    "Millibar",
+    "hPa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kilopascal",
+   "aliases": [
+    "kPa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Calorie (food)",
+   "aliases": [
+    "Food calorie",
+    "Large calorie"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gigaparsec",
+   "tier": 5
+  },
+  {
+   "answer": "Zeptosecond",
+   "tier": 5
+  },
+  {
+   "answer": "Attosecond",
+   "tier": 5
+  },
+  {
+   "answer": "Yoctosecond",
+   "tier": 5
+  },
+  {
+   "answer": "Quettabyte",
+   "tier": 5
+  },
+  {
+   "answer": "Ronnabyte",
+   "tier": 5
+  },
+  {
+   "answer": "Tebibyte",
+   "tier": 5
+  },
+  {
+   "answer": "Femtometre",
+   "aliases": [
+    "Femtometer",
+    "Fermi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hectometre",
+   "aliases": [
+    "Hectometer"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Decametre",
+   "aliases": [
+    "Decameter",
+    "Dekametre"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Decagram",
+   "aliases": [
+    "Dekagram"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hectogram",
+   "tier": 5
+  },
+  {
+   "answer": "Picogram",
+   "tier": 5
+  },
+  {
+   "answer": "Kiloelectronvolt",
+   "aliases": [
+    "keV"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Megaelectronvolt",
+   "aliases": [
+    "MeV"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gigaelectronvolt",
+   "aliases": [
+    "GeV"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Teraelectronvolt",
+   "aliases": [
+    "TeV"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Millikelvin",
+   "tier": 5
+  },
+  {
+   "answer": "Nanokelvin",
+   "tier": 5
+  },
+  {
+   "answer": "Millicurie",
+   "tier": 5
+  },
+  {
+   "answer": "Centipoise",
+   "aliases": [
+    "cP"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Centistokes",
+   "tier": 5
+  },
+  {
+   "answer": "Solar mass",
+   "aliases": [
+    "Solar masses"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Solar radius",
+   "tier": 5
+  },
+  {
+   "answer": "Earth mass",
+   "tier": 5
+  },
+  {
+   "answer": "Jupiter mass",
+   "tier": 5
+  },
+  {
+   "answer": "Light-minute",
+   "tier": 5
+  },
+  {
+   "answer": "Megaannum",
+   "aliases": [
+    "Megayear",
+    "Myr"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gigaannum",
+   "aliases": [
+    "Gigayear",
+    "Gyr"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bel",
+   "tier": 5
+  },
+  {
+   "answer": "Neper",
+   "tier": 5
+  },
+  {
+   "answer": "Phon",
+   "tier": 5
+  },
+  {
+   "answer": "Oersted",
+   "tier": 5
+  },
+  {
+   "answer": "Gilbert",
+   "tier": 5
+  },
+  {
+   "answer": "Galileo",
+   "tier": 5
+  },
+  {
+   "answer": "Shannon",
+   "tier": 5
+  },
+  {
+   "answer": "Hartley",
+   "aliases": [
+    "Ban"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rutherford",
+   "tier": 5
+  },
+  {
+   "answer": "Hartree",
+   "tier": 5
+  },
+  {
+   "answer": "Rydberg",
+   "tier": 5
+  },
+  {
+   "answer": "Foot-pound",
+   "aliases": [
+    "Foot-pounds",
+    "ft lb"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Poundal",
+   "tier": 5
+  },
+  {
+   "answer": "Kip",
+   "tier": 5
+  },
+  {
+   "answer": "Scruple",
+   "tier": 5
+  },
+  {
+   "answer": "Minim",
+   "tier": 5
+  },
+  {
+   "answer": "Cord",
+   "tier": 5
+  },
+  {
+   "answer": "Acre-foot",
+   "tier": 5
+  },
+  {
+   "answer": "Are",
+   "tier": 5
+  },
+  {
+   "answer": "Dunam",
+   "tier": 5
+  },
+  {
+   "answer": "Rømer",
+   "aliases": [
+    "Roemer"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Delisle",
+   "tier": 5
+  },
+  {
+   "answer": "Inch of mercury",
+   "aliases": [
+    "Inches of mercury"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Foot-candle",
+   "tier": 5
+  },
+  {
+   "answer": "Lustrum",
+   "tier": 5
+  },
+  {
+   "answer": "Quintal",
+   "tier": 5
+  },
+  {
+   "answer": "Tael",
+   "tier": 5
+  },
+  {
+   "answer": "Catty",
+   "aliases": [
+    "Jin"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Picul",
+   "tier": 5
+  },
+  {
+   "answer": "Maund",
+   "tier": 5
+  },
+  {
+   "answer": "Verst",
+   "tier": 5
+  },
+  {
+   "answer": "Tsubo",
+   "tier": 5
+  },
+  {
+   "answer": "Light-hour",
+   "tier": 5
+  },
+  {
+   "answer": "Light-day",
+   "tier": 5
+  },
+  {
+   "answer": "Pace",
+   "aliases": [
+    "Passus",
+    "Roman pace"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Roman mile",
+   "aliases": [
+    "Mille passus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Stadion",
+   "aliases": [
+    "Stade",
+    "Stadium",
+    "Stadia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Digit",
+   "tier": 5
+  },
+  {
+   "answer": "Palm",
+   "tier": 5
+  },
+  {
+   "answer": "Finger",
+   "tier": 5
+  },
+  {
+   "answer": "Arshin",
+   "tier": 5
+  },
+  {
+   "answer": "Sazhen",
+   "tier": 5
+  },
+  {
+   "answer": "Vershok",
+   "tier": 5
+  },
+  {
+   "answer": "Li",
+   "tier": 5
+  },
+  {
+   "answer": "Chi",
+   "tier": 5
+  },
+  {
+   "answer": "Shaku",
+   "tier": 5
+  },
+  {
+   "answer": "Bohr radius",
+   "tier": 5
+  },
+  {
+   "answer": "Earth radius",
+   "tier": 5
+  },
+  {
+   "answer": "Lunar distance",
+   "tier": 5
+  },
+  {
+   "answer": "Twip",
+   "tier": 5
+  },
+  {
+   "answer": "Didot point",
+   "aliases": [
+    "Didot"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cicero",
+   "tier": 5
+  },
+  {
+   "answer": "Agate",
+   "tier": 5
+  },
+  {
+   "answer": "En",
+   "tier": 5
+  },
+  {
+   "answer": "Siriometer",
+   "tier": 5
+  },
+  {
+   "answer": "Beard-second",
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "How far a beard grows in one second. Physicists use it and pretend not to be joking. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Talent",
+   "tier": 5
+  },
+  {
+   "answer": "Mina",
+   "tier": 5
+  },
+  {
+   "answer": "Shekel",
+   "tier": 5
+  },
+  {
+   "answer": "Troy pound",
+   "tier": 5
+  },
+  {
+   "answer": "Planck mass",
+   "tier": 5
+  },
+  {
+   "answer": "Momme",
+   "tier": 5
+  },
+  {
+   "answer": "Arroba",
+   "tier": 5
+  },
+  {
+   "answer": "Moment",
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A real unit: ninety seconds, to a medieval clockwatcher. The deep assumes you knew. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Olympiad",
+   "tier": 5
+  },
+  {
+   "answer": "Kiloannum",
+   "aliases": [
+    "Kiloyear",
+    "kyr"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sidereal day",
+   "tier": 5
+  },
+  {
+   "answer": "Sidereal year",
+   "tier": 5
+  },
+  {
+   "answer": "Tropical year",
+   "aliases": [
+    "Solar year"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lunar month",
+   "aliases": [
+    "Synodic month"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Biennium",
+   "tier": 5
+  },
+  {
+   "answer": "Triennium",
+   "tier": 5
+  },
+  {
+   "answer": "Quinquennium",
+   "tier": 5
+  },
+  {
+   "answer": "Era",
+   "tier": 5
+  },
+  {
+   "answer": "Epoch",
+   "tier": 5
+  },
+  {
+   "answer": "Kalpa",
+   "tier": 5
+  },
+  {
+   "answer": "Yuga",
+   "tier": 5
+  },
+  {
+   "answer": "Galactic year",
+   "aliases": [
+    "Cosmic year"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sennight",
+   "tier": 5
+  },
+  {
+   "answer": "Twelvemonth",
+   "tier": 5
+  },
+  {
+   "answer": "Ton of TNT",
+   "aliases": [
+    "Tonne of TNT",
+    "Tons of TNT"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tonne of oil equivalent",
+   "aliases": [
+    "Ton of oil equivalent"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Barrel of oil equivalent",
+   "aliases": [
+    "BOE"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Foe",
+   "aliases": [
+    "Bethe"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Inch-pound",
+   "tier": 5
+  },
+  {
+   "answer": "Horsepower-hour",
+   "tier": 5
+  },
+  {
+   "answer": "Thermie",
+   "tier": 5
+  },
+  {
+   "answer": "Kilovolt-ampere",
+   "aliases": [
+    "kVA"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Var",
+   "aliases": [
+    "Volt-ampere reactive"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ton of refrigeration",
+   "aliases": [
+    "Refrigeration ton"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Decibel-milliwatt",
+   "aliases": [
+    "dBm"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sthène",
+   "tier": 5
+  },
+  {
+   "answer": "Ton-force",
+   "tier": 5
+  },
+  {
+   "answer": "Technical atmosphere",
+   "tier": 5
+  },
+  {
+   "answer": "Inch of water",
+   "tier": 5
+  },
+  {
+   "answer": "Centimetre of water",
+   "aliases": [
+    "Centimeter of water"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pieze",
+   "tier": 5
+  },
+  {
+   "answer": "Faraday",
+   "tier": 5
+  },
+  {
+   "answer": "Statcoulomb",
+   "tier": 5
+  },
+  {
+   "answer": "Statvolt",
+   "tier": 5
+  },
+  {
+   "answer": "Statampere",
+   "tier": 5
+  },
+  {
+   "answer": "Abampere",
+   "aliases": [
+    "Biot"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Abcoulomb",
+   "tier": 5
+  },
+  {
+   "answer": "Abvolt",
+   "tier": 5
+  },
+  {
+   "answer": "Abohm",
+   "tier": 5
+  },
+  {
+   "answer": "Franklin",
+   "tier": 5
+  },
+  {
+   "answer": "Ampere-turn",
+   "tier": 5
+  },
+  {
+   "answer": "Phot",
+   "tier": 5
+  },
+  {
+   "answer": "Stilb",
+   "tier": 5
+  },
+  {
+   "answer": "Lambert",
+   "tier": 5
+  },
+  {
+   "answer": "Foot-lambert",
+   "tier": 5
+  },
+  {
+   "answer": "Candlepower",
+   "aliases": [
+    "International candle",
+    "Candle"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Talbot",
+   "tier": 5
+  },
+  {
+   "answer": "Mired",
+   "tier": 5
+  },
+  {
+   "answer": "Banana equivalent dose",
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "The radiation in one banana. Invented to calm people down. The deep is very calm. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Millirem",
+   "tier": 5
+  },
+  {
+   "answer": "Pebibyte",
+   "aliases": [
+    "PiB"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Exbibyte",
+   "aliases": [
+    "EiB"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zebibyte",
+   "aliases": [
+    "ZiB"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yobibyte",
+   "aliases": [
+    "YiB"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kibibit",
+   "tier": 5
+  },
+  {
+   "answer": "Mebibit",
+   "tier": 5
+  },
+  {
+   "answer": "Gibibit",
+   "tier": 5
+  },
+  {
+   "answer": "Nat",
+   "aliases": [
+    "Nepit"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Trit",
+   "tier": 5
+  },
+  {
+   "answer": "Qubit",
+   "tier": 5
+  },
+  {
+   "answer": "Kilobits per second",
+   "aliases": [
+    "kbps",
+    "Kilobit per second"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gigabits per second",
+   "aliases": [
+    "Gbps",
+    "Gigabit per second"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Megabytes per second",
+   "aliases": [
+    "Megabyte per second"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Teraflops",
+   "aliases": [
+    "Teraflop"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Petaflops",
+   "aliases": [
+    "Petaflop"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gigaflops",
+   "aliases": [
+    "Gigaflop"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Exaflops",
+   "aliases": [
+    "Exaflop"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Voxel",
+   "tier": 5
+  },
+  {
+   "answer": "Revolutions per second",
+   "aliases": [
+    "rps",
+    "Revolution per second"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Radians per second",
+   "aliases": [
+    "Radian per second"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Milliradian",
+   "aliases": [
+    "mrad"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Turn",
+   "aliases": [
+    "Revolution",
+    "Full turn"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Quadrant",
+   "tier": 5
+  },
+  {
+   "answer": "Milliarcsecond",
+   "tier": 5
+  },
+  {
+   "answer": "Square degree",
+   "tier": 5
+  },
+  {
+   "answer": "Inches per second",
+   "aliases": [
+    "Inch per second"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Furlongs per fortnight",
+   "aliases": [
+    "Furlong per fortnight"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Metres per second squared",
+   "aliases": [
+    "Meters per second squared",
+    "Metre per second squared",
+    "m/s2"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Square millimetre",
+   "aliases": [
+    "Square millimeter",
+    "mm2",
+    "sq mm"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Centiare",
+   "tier": 5
+  },
+  {
+   "answer": "Section",
+   "tier": 5
+  },
+  {
+   "answer": "Hide",
+   "tier": 5
+  },
+  {
+   "answer": "Virgate",
+   "tier": 5
+  },
+  {
+   "answer": "Carucate",
+   "tier": 5
+  },
+  {
+   "answer": "Oxgang",
+   "aliases": [
+    "Bovate"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Morgen",
+   "tier": 5
+  },
+  {
+   "answer": "Arpent",
+   "tier": 5
+  },
+  {
+   "answer": "Bigha",
+   "tier": 5
+  },
+  {
+   "answer": "Kanal",
+   "tier": 5
+  },
+  {
+   "answer": "Marla",
+   "tier": 5
+  },
+  {
+   "answer": "Feddan",
+   "tier": 5
+  },
+  {
+   "answer": "Rai",
+   "tier": 5
+  },
+  {
+   "answer": "Mu",
+   "tier": 5
+  },
+  {
+   "answer": "Tatami",
+   "tier": 5
+  },
+  {
+   "answer": "Circular mil",
+   "tier": 5
+  },
+  {
+   "answer": "Shed",
+   "tier": 5
+  },
+  {
+   "answer": "Cubic millimetre",
+   "aliases": [
+    "Cubic millimeter",
+    "mm3"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cubic kilometre",
+   "aliases": [
+    "Cubic kilometer",
+    "km3"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cubic decimetre",
+   "aliases": [
+    "Cubic decimeter",
+    "dm3"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fluid dram",
+   "aliases": [
+    "Fluid drachm",
+    "Fluidram"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Drop",
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A measure cooks swear by and never agree on. The deep counts it, give or take."
+    }
+   ]
+  },
+  {
+   "answer": "Smidgen",
+   "aliases": [
+    "Smidge"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A measure cooks swear by and never agree on. The deep counts it, give or take."
+    }
+   ]
+  },
+  {
+   "answer": "Board foot",
+   "aliases": [
+    "Super foot",
+    "Superficial foot",
+    "Super feet"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "TEU",
+   "aliases": [
+    "Twenty-foot equivalent unit"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pottle",
+   "tier": 5
+  },
+  {
+   "answer": "Puncheon",
+   "tier": 5
+  },
+  {
+   "answer": "Tierce",
+   "tier": 5
+  },
+  {
+   "answer": "Rundlet",
+   "tier": 5
+  },
+  {
+   "answer": "Magnum",
+   "tier": 5
+  },
+  {
+   "answer": "Jeroboam",
+   "tier": 5
+  },
+  {
+   "answer": "Rehoboam",
+   "tier": 5
+  },
+  {
+   "answer": "Methuselah",
+   "tier": 5
+  },
+  {
+   "answer": "Salmanazar",
+   "tier": 5
+  },
+  {
+   "answer": "Balthazar",
+   "tier": 5
+  },
+  {
+   "answer": "Nebuchadnezzar",
+   "tier": 5
+  },
+  {
+   "answer": "Standard drink",
+   "tier": 5
+  },
+  {
+   "answer": "Unit of alcohol",
+   "aliases": [
+    "Alcohol unit",
+    "Units of alcohol"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chaldron",
+   "tier": 5
+  },
+  {
+   "answer": "Litres per 100 kilometres",
+   "aliases": [
+    "Liters per 100 kilometers",
+    "L/100 km",
+    "Litres per hundred kilometres",
+    "Litres per 100 km",
+    "Litres per hundred",
+    "Litres per 100k"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Reyn",
+   "tier": 5
+  },
+  {
+   "answer": "Pascal-second",
+   "tier": 5
+  },
+  {
+   "answer": "Molal",
+   "aliases": [
+    "Molality"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Parts per billion",
+   "aliases": [
+    "ppb",
+    "Part per billion"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Svedberg",
+   "tier": 5
+  },
+  {
+   "answer": "Debye",
+   "tier": 5
+  },
+  {
+   "answer": "Darcy",
+   "tier": 5
+  },
+  {
+   "answer": "Einstein",
+   "tier": 5
+  },
+  {
+   "answer": "Langley",
+   "tier": 5
+  },
+  {
+   "answer": "Clo",
+   "tier": 5
+  },
+  {
+   "answer": "Tex",
+   "tier": 5
+  },
+  {
+   "answer": "Decitex",
+   "aliases": [
+    "dtex"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Erlang",
+   "tier": 5
+  },
+  {
+   "answer": "Mel",
+   "tier": 5
+  },
+  {
+   "answer": "Cent",
+   "tier": 5
+  },
+  {
+   "answer": "Octave",
+   "tier": 5
+  },
+  {
+   "answer": "Semitone",
+   "tier": 5
+  },
+  {
+   "answer": "Brix",
+   "aliases": [
+    "Degrees Brix",
+    "Degree Brix"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Baumé",
+   "aliases": [
+    "Degrees Baumé"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gauge",
+   "aliases": [
+    "AWG"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dobson unit",
+   "aliases": [
+    "DU"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hounsfield unit",
+   "aliases": [
+    "HU"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Millihelen",
+   "aliases": [
+    "Helen"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "Beauty, measured in ships launched. No laboratory keeps the standard. Counted anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Mickey",
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A real unit: the smallest movement a mouse can report. The deep assumes you knew. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Eötvös",
+   "tier": 5
+  },
+  {
+   "answer": "Kayser",
+   "tier": 5
+  },
+  {
+   "answer": "Solar luminosity",
+   "tier": 5
+  },
+  {
+   "answer": "Planck temperature",
+   "tier": 5
+  },
+  {
+   "answer": "Quectometre",
+   "aliases": [
+    "Quectometer"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rontometre",
+   "aliases": [
+    "Rontometer"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yoctometre",
+   "aliases": [
+    "Yoctometer"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zeptometre",
+   "aliases": [
+    "Zeptometer"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Attometre",
+   "aliases": [
+    "Attometer"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Megametre",
+   "aliases": [
+    "Megameter"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gigametre",
+   "aliases": [
+    "Gigameter"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Terametre",
+   "aliases": [
+    "Terameter"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Petametre",
+   "aliases": [
+    "Petameter"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Exametre",
+   "aliases": [
+    "Exameter"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zettametre",
+   "aliases": [
+    "Zettameter"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yottametre",
+   "aliases": [
+    "Yottameter"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ronnametre",
+   "aliases": [
+    "Ronnameter"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Quettametre",
+   "aliases": [
+    "Quettameter"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Quectogram",
+   "aliases": [
+    "Quectogramme"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rontogram",
+   "aliases": [
+    "Rontogramme"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yoctogram",
+   "aliases": [
+    "Yoctogramme"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zeptogram",
+   "aliases": [
+    "Zeptogramme"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Attogram",
+   "aliases": [
+    "Attogramme"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Femtogram",
+   "aliases": [
+    "Femtogramme"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Centigram",
+   "aliases": [
+    "Centigramme"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Decigram",
+   "aliases": [
+    "Decigramme"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Megagram",
+   "aliases": [
+    "Megagramme"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gigagram",
+   "aliases": [
+    "Gigagramme"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Teragram",
+   "aliases": [
+    "Teragramme"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Petagram",
+   "aliases": [
+    "Petagramme"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Exagram",
+   "aliases": [
+    "Exagramme"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zettagram",
+   "aliases": [
+    "Zettagramme"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yottagram",
+   "aliases": [
+    "Yottagramme"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ronnagram",
+   "aliases": [
+    "Ronnagramme"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Quettagram",
+   "aliases": [
+    "Quettagramme"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Quectosecond",
+   "tier": 5
+  },
+  {
+   "answer": "Rontosecond",
+   "tier": 5
+  },
+  {
+   "answer": "Centisecond",
+   "tier": 5
+  },
+  {
+   "answer": "Decisecond",
+   "tier": 5
+  },
+  {
+   "answer": "Decasecond",
+   "aliases": [
+    "Dekasecond"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hectosecond",
+   "tier": 5
+  },
+  {
+   "answer": "Kilosecond",
+   "tier": 5
+  },
+  {
+   "answer": "Megasecond",
+   "tier": 5
+  },
+  {
+   "answer": "Gigasecond",
+   "tier": 5
+  },
+  {
+   "answer": "Terasecond",
+   "tier": 5
+  },
+  {
+   "answer": "Petasecond",
+   "tier": 5
+  },
+  {
+   "answer": "Exasecond",
+   "tier": 5
+  },
+  {
+   "answer": "Zettasecond",
+   "tier": 5
+  },
+  {
+   "answer": "Yottasecond",
+   "tier": 5
+  },
+  {
+   "answer": "Ronnasecond",
+   "tier": 5
+  },
+  {
+   "answer": "Quettasecond",
+   "tier": 5
+  },
+  {
+   "answer": "Quectolitre",
+   "aliases": [
+    "Quectoliter"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rontolitre",
+   "aliases": [
+    "Rontoliter"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yoctolitre",
+   "aliases": [
+    "Yoctoliter"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zeptolitre",
+   "aliases": [
+    "Zeptoliter"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Attolitre",
+   "aliases": [
+    "Attoliter"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Femtolitre",
+   "aliases": [
+    "Femtoliter"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Picolitre",
+   "aliases": [
+    "Picoliter"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nanolitre",
+   "aliases": [
+    "Nanoliter"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gigalitre",
+   "aliases": [
+    "Gigaliter",
+    "GL"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Teralitre",
+   "aliases": [
+    "Teraliter"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Petalitre",
+   "aliases": [
+    "Petaliter"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Exalitre",
+   "aliases": [
+    "Exaliter"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zettalitre",
+   "aliases": [
+    "Zettaliter"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yottalitre",
+   "aliases": [
+    "Yottaliter"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ronnalitre",
+   "aliases": [
+    "Ronnaliter"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Quettalitre",
+   "aliases": [
+    "Quettaliter"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Quectoampere",
+   "aliases": [
+    "Quectoamp"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rontoampere",
+   "aliases": [
+    "Rontoamp"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yoctoampere",
+   "aliases": [
+    "Yoctoamp"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zeptoampere",
+   "aliases": [
+    "Zeptoamp"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Attoampere",
+   "aliases": [
+    "Attoamp"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Femtoampere",
+   "aliases": [
+    "Femtoamp"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Picoampere",
+   "aliases": [
+    "Picoamp"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nanoampere",
+   "aliases": [
+    "Nanoamp"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Centiampere",
+   "aliases": [
+    "Centiamp"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Deciampere",
+   "aliases": [
+    "Deciamp"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Decaampere",
+   "aliases": [
+    "Decaamp",
+    "Dekaampere"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hectoampere",
+   "aliases": [
+    "Hectoamp"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kiloampere",
+   "aliases": [
+    "Kiloamp"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Megaampere",
+   "aliases": [
+    "Megaamp"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gigaampere",
+   "aliases": [
+    "Gigaamp"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Teraampere",
+   "aliases": [
+    "Teraamp"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Petaampere",
+   "aliases": [
+    "Petaamp"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Exaampere",
+   "aliases": [
+    "Exaamp"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zettaampere",
+   "aliases": [
+    "Zettaamp"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yottaampere",
+   "aliases": [
+    "Yottaamp"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ronnaampere",
+   "aliases": [
+    "Ronnaamp"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Quettaampere",
+   "aliases": [
+    "Quettaamp"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Quectokelvin",
+   "tier": 5
+  },
+  {
+   "answer": "Rontokelvin",
+   "tier": 5
+  },
+  {
+   "answer": "Yoctokelvin",
+   "tier": 5
+  },
+  {
+   "answer": "Zeptokelvin",
+   "tier": 5
+  },
+  {
+   "answer": "Attokelvin",
+   "tier": 5
+  },
+  {
+   "answer": "Femtokelvin",
+   "tier": 5
+  },
+  {
+   "answer": "Picokelvin",
+   "tier": 5
+  },
+  {
+   "answer": "Microkelvin",
+   "tier": 5
+  },
+  {
+   "answer": "Centikelvin",
+   "tier": 5
+  },
+  {
+   "answer": "Decikelvin",
+   "tier": 5
+  },
+  {
+   "answer": "Decakelvin",
+   "aliases": [
+    "Dekakelvin"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hectokelvin",
+   "tier": 5
+  },
+  {
+   "answer": "Kilokelvin",
+   "tier": 5
+  },
+  {
+   "answer": "Megakelvin",
+   "tier": 5
+  },
+  {
+   "answer": "Gigakelvin",
+   "tier": 5
+  },
+  {
+   "answer": "Terakelvin",
+   "tier": 5
+  },
+  {
+   "answer": "Petakelvin",
+   "tier": 5
+  },
+  {
+   "answer": "Exakelvin",
+   "tier": 5
+  },
+  {
+   "answer": "Zettakelvin",
+   "tier": 5
+  },
+  {
+   "answer": "Yottakelvin",
+   "tier": 5
+  },
+  {
+   "answer": "Ronnakelvin",
+   "tier": 5
+  },
+  {
+   "answer": "Quettakelvin",
+   "tier": 5
+  },
+  {
+   "answer": "Quectomole",
+   "tier": 5
+  },
+  {
+   "answer": "Rontomole",
+   "tier": 5
+  },
+  {
+   "answer": "Yoctomole",
+   "tier": 5
+  },
+  {
+   "answer": "Zeptomole",
+   "tier": 5
+  },
+  {
+   "answer": "Attomole",
+   "tier": 5
+  },
+  {
+   "answer": "Femtomole",
+   "tier": 5
+  },
+  {
+   "answer": "Picomole",
+   "tier": 5
+  },
+  {
+   "answer": "Nanomole",
+   "tier": 5
+  },
+  {
+   "answer": "Micromole",
+   "tier": 5
+  },
+  {
+   "answer": "Centimole",
+   "tier": 5
+  },
+  {
+   "answer": "Decimole",
+   "tier": 5
+  },
+  {
+   "answer": "Decamole",
+   "aliases": [
+    "Dekamole"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hectomole",
+   "tier": 5
+  },
+  {
+   "answer": "Kilomole",
+   "tier": 5
+  },
+  {
+   "answer": "Megamole",
+   "tier": 5
+  },
+  {
+   "answer": "Gigamole",
+   "tier": 5
+  },
+  {
+   "answer": "Teramole",
+   "tier": 5
+  },
+  {
+   "answer": "Petamole",
+   "tier": 5
+  },
+  {
+   "answer": "Examole",
+   "tier": 5
+  },
+  {
+   "answer": "Zettamole",
+   "tier": 5
+  },
+  {
+   "answer": "Yottamole",
+   "tier": 5
+  },
+  {
+   "answer": "Ronnamole",
+   "tier": 5
+  },
+  {
+   "answer": "Quettamole",
+   "tier": 5
+  },
+  {
+   "answer": "Quectocandela",
+   "tier": 5
+  },
+  {
+   "answer": "Rontocandela",
+   "tier": 5
+  },
+  {
+   "answer": "Yoctocandela",
+   "tier": 5
+  },
+  {
+   "answer": "Zeptocandela",
+   "tier": 5
+  },
+  {
+   "answer": "Attocandela",
+   "tier": 5
+  },
+  {
+   "answer": "Femtocandela",
+   "tier": 5
+  },
+  {
+   "answer": "Picocandela",
+   "tier": 5
+  },
+  {
+   "answer": "Nanocandela",
+   "tier": 5
+  },
+  {
+   "answer": "Microcandela",
+   "tier": 5
+  },
+  {
+   "answer": "Millicandela",
+   "tier": 5
+  },
+  {
+   "answer": "Centicandela",
+   "tier": 5
+  },
+  {
+   "answer": "Decicandela",
+   "tier": 5
+  },
+  {
+   "answer": "Decacandela",
+   "aliases": [
+    "Dekacandela"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hectocandela",
+   "tier": 5
+  },
+  {
+   "answer": "Kilocandela",
+   "tier": 5
+  },
+  {
+   "answer": "Megacandela",
+   "tier": 5
+  },
+  {
+   "answer": "Gigacandela",
+   "tier": 5
+  },
+  {
+   "answer": "Teracandela",
+   "tier": 5
+  },
+  {
+   "answer": "Petacandela",
+   "tier": 5
+  },
+  {
+   "answer": "Exacandela",
+   "tier": 5
+  },
+  {
+   "answer": "Zettacandela",
+   "tier": 5
+  },
+  {
+   "answer": "Yottacandela",
+   "tier": 5
+  },
+  {
+   "answer": "Ronnacandela",
+   "tier": 5
+  },
+  {
+   "answer": "Quettacandela",
+   "tier": 5
+  },
+  {
+   "answer": "Quectohertz",
+   "tier": 5
+  },
+  {
+   "answer": "Rontohertz",
+   "tier": 5
+  },
+  {
+   "answer": "Yoctohertz",
+   "tier": 5
+  },
+  {
+   "answer": "Zeptohertz",
+   "tier": 5
+  },
+  {
+   "answer": "Attohertz",
+   "tier": 5
+  },
+  {
+   "answer": "Femtohertz",
+   "tier": 5
+  },
+  {
+   "answer": "Picohertz",
+   "tier": 5
+  },
+  {
+   "answer": "Nanohertz",
+   "tier": 5
+  },
+  {
+   "answer": "Microhertz",
+   "tier": 5
+  },
+  {
+   "answer": "Millihertz",
+   "tier": 5
+  },
+  {
+   "answer": "Centihertz",
+   "tier": 5
+  },
+  {
+   "answer": "Decihertz",
+   "tier": 5
+  },
+  {
+   "answer": "Decahertz",
+   "aliases": [
+    "Dekahertz"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hectohertz",
+   "tier": 5
+  },
+  {
+   "answer": "Petahertz",
+   "tier": 5
+  },
+  {
+   "answer": "Exahertz",
+   "tier": 5
+  },
+  {
+   "answer": "Zettahertz",
+   "tier": 5
+  },
+  {
+   "answer": "Yottahertz",
+   "tier": 5
+  },
+  {
+   "answer": "Ronnahertz",
+   "tier": 5
+  },
+  {
+   "answer": "Quettahertz",
+   "tier": 5
+  },
+  {
+   "answer": "Quectonewton",
+   "tier": 5
+  },
+  {
+   "answer": "Rontonewton",
+   "tier": 5
+  },
+  {
+   "answer": "Yoctonewton",
+   "tier": 5
+  },
+  {
+   "answer": "Zeptonewton",
+   "tier": 5
+  },
+  {
+   "answer": "Attonewton",
+   "tier": 5
+  },
+  {
+   "answer": "Femtonewton",
+   "tier": 5
+  },
+  {
+   "answer": "Piconewton",
+   "tier": 5
+  },
+  {
+   "answer": "Nanonewton",
+   "tier": 5
+  },
+  {
+   "answer": "Micronewton",
+   "tier": 5
+  },
+  {
+   "answer": "Millinewton",
+   "tier": 5
+  },
+  {
+   "answer": "Centinewton",
+   "tier": 5
+  },
+  {
+   "answer": "Decinewton",
+   "tier": 5
+  },
+  {
+   "answer": "Decanewton",
+   "aliases": [
+    "Dekanewton"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hectonewton",
+   "tier": 5
+  },
+  {
+   "answer": "Meganewton",
+   "tier": 5
+  },
+  {
+   "answer": "Giganewton",
+   "tier": 5
+  },
+  {
+   "answer": "Teranewton",
+   "tier": 5
+  },
+  {
+   "answer": "Petanewton",
+   "tier": 5
+  },
+  {
+   "answer": "Exanewton",
+   "tier": 5
+  },
+  {
+   "answer": "Zettanewton",
+   "tier": 5
+  },
+  {
+   "answer": "Yottanewton",
+   "tier": 5
+  },
+  {
+   "answer": "Ronnanewton",
+   "tier": 5
+  },
+  {
+   "answer": "Quettanewton",
+   "tier": 5
+  },
+  {
+   "answer": "Quectopascal",
+   "tier": 5
+  },
+  {
+   "answer": "Rontopascal",
+   "tier": 5
+  },
+  {
+   "answer": "Yoctopascal",
+   "tier": 5
+  },
+  {
+   "answer": "Zeptopascal",
+   "tier": 5
+  },
+  {
+   "answer": "Attopascal",
+   "tier": 5
+  },
+  {
+   "answer": "Femtopascal",
+   "tier": 5
+  },
+  {
+   "answer": "Picopascal",
+   "tier": 5
+  },
+  {
+   "answer": "Nanopascal",
+   "tier": 5
+  },
+  {
+   "answer": "Micropascal",
+   "tier": 5
+  },
+  {
+   "answer": "Millipascal",
+   "tier": 5
+  },
+  {
+   "answer": "Centipascal",
+   "tier": 5
+  },
+  {
+   "answer": "Decipascal",
+   "tier": 5
+  },
+  {
+   "answer": "Decapascal",
+   "aliases": [
+    "Dekapascal"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Terapascal",
+   "tier": 5
+  },
+  {
+   "answer": "Petapascal",
+   "tier": 5
+  },
+  {
+   "answer": "Exapascal",
+   "tier": 5
+  },
+  {
+   "answer": "Zettapascal",
+   "tier": 5
+  },
+  {
+   "answer": "Yottapascal",
+   "tier": 5
+  },
+  {
+   "answer": "Ronnapascal",
+   "tier": 5
+  },
+  {
+   "answer": "Quettapascal",
+   "tier": 5
+  },
+  {
+   "answer": "Quectojoule",
+   "tier": 5
+  },
+  {
+   "answer": "Rontojoule",
+   "tier": 5
+  },
+  {
+   "answer": "Yoctojoule",
+   "tier": 5
+  },
+  {
+   "answer": "Zeptojoule",
+   "tier": 5
+  },
+  {
+   "answer": "Attojoule",
+   "tier": 5
+  },
+  {
+   "answer": "Femtojoule",
+   "tier": 5
+  },
+  {
+   "answer": "Picojoule",
+   "tier": 5
+  },
+  {
+   "answer": "Nanojoule",
+   "tier": 5
+  },
+  {
+   "answer": "Microjoule",
+   "tier": 5
+  },
+  {
+   "answer": "Millijoule",
+   "tier": 5
+  },
+  {
+   "answer": "Centijoule",
+   "tier": 5
+  },
+  {
+   "answer": "Decijoule",
+   "tier": 5
+  },
+  {
+   "answer": "Decajoule",
+   "aliases": [
+    "Dekajoule"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hectojoule",
+   "tier": 5
+  },
+  {
+   "answer": "Terajoule",
+   "tier": 5
+  },
+  {
+   "answer": "Petajoule",
+   "tier": 5
+  },
+  {
+   "answer": "Exajoule",
+   "tier": 5
+  },
+  {
+   "answer": "Zettajoule",
+   "tier": 5
+  },
+  {
+   "answer": "Yottajoule",
+   "tier": 5
+  },
+  {
+   "answer": "Ronnajoule",
+   "tier": 5
+  },
+  {
+   "answer": "Quettajoule",
+   "tier": 5
+  },
+  {
+   "answer": "Quectowatt",
+   "tier": 5
+  },
+  {
+   "answer": "Rontowatt",
+   "tier": 5
+  },
+  {
+   "answer": "Yoctowatt",
+   "tier": 5
+  },
+  {
+   "answer": "Zeptowatt",
+   "tier": 5
+  },
+  {
+   "answer": "Attowatt",
+   "tier": 5
+  },
+  {
+   "answer": "Femtowatt",
+   "tier": 5
+  },
+  {
+   "answer": "Picowatt",
+   "tier": 5
+  },
+  {
+   "answer": "Nanowatt",
+   "tier": 5
+  },
+  {
+   "answer": "Microwatt",
+   "tier": 5
+  },
+  {
+   "answer": "Centiwatt",
+   "tier": 5
+  },
+  {
+   "answer": "Deciwatt",
+   "tier": 5
+  },
+  {
+   "answer": "Decawatt",
+   "aliases": [
+    "Dekawatt"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hectowatt",
+   "tier": 5
+  },
+  {
+   "answer": "Petawatt",
+   "tier": 5
+  },
+  {
+   "answer": "Exawatt",
+   "tier": 5
+  },
+  {
+   "answer": "Zettawatt",
+   "tier": 5
+  },
+  {
+   "answer": "Yottawatt",
+   "tier": 5
+  },
+  {
+   "answer": "Ronnawatt",
+   "tier": 5
+  },
+  {
+   "answer": "Quettawatt",
+   "tier": 5
+  },
+  {
+   "answer": "Quectocoulomb",
+   "tier": 5
+  },
+  {
+   "answer": "Rontocoulomb",
+   "tier": 5
+  },
+  {
+   "answer": "Yoctocoulomb",
+   "tier": 5
+  },
+  {
+   "answer": "Zeptocoulomb",
+   "tier": 5
+  },
+  {
+   "answer": "Attocoulomb",
+   "tier": 5
+  },
+  {
+   "answer": "Femtocoulomb",
+   "tier": 5
+  },
+  {
+   "answer": "Picocoulomb",
+   "tier": 5
+  },
+  {
+   "answer": "Nanocoulomb",
+   "tier": 5
+  },
+  {
+   "answer": "Microcoulomb",
+   "tier": 5
+  },
+  {
+   "answer": "Millicoulomb",
+   "tier": 5
+  },
+  {
+   "answer": "Centicoulomb",
+   "tier": 5
+  },
+  {
+   "answer": "Decicoulomb",
+   "tier": 5
+  },
+  {
+   "answer": "Decacoulomb",
+   "aliases": [
+    "Dekacoulomb"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hectocoulomb",
+   "tier": 5
+  },
+  {
+   "answer": "Kilocoulomb",
+   "tier": 5
+  },
+  {
+   "answer": "Megacoulomb",
+   "tier": 5
+  },
+  {
+   "answer": "Gigacoulomb",
+   "tier": 5
+  },
+  {
+   "answer": "Teracoulomb",
+   "tier": 5
+  },
+  {
+   "answer": "Petacoulomb",
+   "tier": 5
+  },
+  {
+   "answer": "Exacoulomb",
+   "tier": 5
+  },
+  {
+   "answer": "Zettacoulomb",
+   "tier": 5
+  },
+  {
+   "answer": "Yottacoulomb",
+   "tier": 5
+  },
+  {
+   "answer": "Ronnacoulomb",
+   "tier": 5
+  },
+  {
+   "answer": "Quettacoulomb",
+   "tier": 5
+  },
+  {
+   "answer": "Quectovolt",
+   "tier": 5
+  },
+  {
+   "answer": "Rontovolt",
+   "tier": 5
+  },
+  {
+   "answer": "Yoctovolt",
+   "tier": 5
+  },
+  {
+   "answer": "Zeptovolt",
+   "tier": 5
+  },
+  {
+   "answer": "Attovolt",
+   "tier": 5
+  },
+  {
+   "answer": "Femtovolt",
+   "tier": 5
+  },
+  {
+   "answer": "Picovolt",
+   "tier": 5
+  },
+  {
+   "answer": "Nanovolt",
+   "tier": 5
+  },
+  {
+   "answer": "Microvolt",
+   "tier": 5
+  },
+  {
+   "answer": "Centivolt",
+   "tier": 5
+  },
+  {
+   "answer": "Decivolt",
+   "tier": 5
+  },
+  {
+   "answer": "Decavolt",
+   "aliases": [
+    "Dekavolt"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hectovolt",
+   "tier": 5
+  },
+  {
+   "answer": "Megavolt",
+   "tier": 5
+  },
+  {
+   "answer": "Gigavolt",
+   "tier": 5
+  },
+  {
+   "answer": "Teravolt",
+   "tier": 5
+  },
+  {
+   "answer": "Petavolt",
+   "tier": 5
+  },
+  {
+   "answer": "Exavolt",
+   "tier": 5
+  },
+  {
+   "answer": "Zettavolt",
+   "tier": 5
+  },
+  {
+   "answer": "Yottavolt",
+   "tier": 5
+  },
+  {
+   "answer": "Ronnavolt",
+   "tier": 5
+  },
+  {
+   "answer": "Quettavolt",
+   "tier": 5
+  },
+  {
+   "answer": "Quectofarad",
+   "tier": 5
+  },
+  {
+   "answer": "Rontofarad",
+   "tier": 5
+  },
+  {
+   "answer": "Yoctofarad",
+   "tier": 5
+  },
+  {
+   "answer": "Zeptofarad",
+   "tier": 5
+  },
+  {
+   "answer": "Attofarad",
+   "tier": 5
+  },
+  {
+   "answer": "Femtofarad",
+   "tier": 5
+  },
+  {
+   "answer": "Millifarad",
+   "tier": 5
+  },
+  {
+   "answer": "Centifarad",
+   "tier": 5
+  },
+  {
+   "answer": "Decifarad",
+   "tier": 5
+  },
+  {
+   "answer": "Decafarad",
+   "aliases": [
+    "Dekafarad"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hectofarad",
+   "tier": 5
+  },
+  {
+   "answer": "Kilofarad",
+   "tier": 5
+  },
+  {
+   "answer": "Megafarad",
+   "tier": 5
+  },
+  {
+   "answer": "Gigafarad",
+   "tier": 5
+  },
+  {
+   "answer": "Terafarad",
+   "tier": 5
+  },
+  {
+   "answer": "Petafarad",
+   "tier": 5
+  },
+  {
+   "answer": "Exafarad",
+   "tier": 5
+  },
+  {
+   "answer": "Zettafarad",
+   "tier": 5
+  },
+  {
+   "answer": "Yottafarad",
+   "tier": 5
+  },
+  {
+   "answer": "Ronnafarad",
+   "tier": 5
+  },
+  {
+   "answer": "Quettafarad",
+   "tier": 5
+  },
+  {
+   "answer": "Quectoohm",
+   "tier": 5
+  },
+  {
+   "answer": "Rontoohm",
+   "tier": 5
+  },
+  {
+   "answer": "Yoctoohm",
+   "tier": 5
+  },
+  {
+   "answer": "Zeptoohm",
+   "tier": 5
+  },
+  {
+   "answer": "Attoohm",
+   "tier": 5
+  },
+  {
+   "answer": "Femtoohm",
+   "tier": 5
+  },
+  {
+   "answer": "Picoohm",
+   "tier": 5
+  },
+  {
+   "answer": "Nanoohm",
+   "tier": 5
+  },
+  {
+   "answer": "Microohm",
+   "tier": 5
+  },
+  {
+   "answer": "Milliohm",
+   "tier": 5
+  },
+  {
+   "answer": "Centiohm",
+   "tier": 5
+  },
+  {
+   "answer": "Deciohm",
+   "tier": 5
+  },
+  {
+   "answer": "Decaohm",
+   "aliases": [
+    "Dekaohm"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hectoohm",
+   "tier": 5
+  },
+  {
+   "answer": "Gigaohm",
+   "tier": 5
+  },
+  {
+   "answer": "Teraohm",
+   "tier": 5
+  },
+  {
+   "answer": "Petaohm",
+   "tier": 5
+  },
+  {
+   "answer": "Exaohm",
+   "tier": 5
+  },
+  {
+   "answer": "Zettaohm",
+   "tier": 5
+  },
+  {
+   "answer": "Yottaohm",
+   "tier": 5
+  },
+  {
+   "answer": "Ronnaohm",
+   "tier": 5
+  },
+  {
+   "answer": "Quettaohm",
+   "tier": 5
+  },
+  {
+   "answer": "Quectosiemens",
+   "tier": 5
+  },
+  {
+   "answer": "Rontosiemens",
+   "tier": 5
+  },
+  {
+   "answer": "Yoctosiemens",
+   "tier": 5
+  },
+  {
+   "answer": "Zeptosiemens",
+   "tier": 5
+  },
+  {
+   "answer": "Attosiemens",
+   "tier": 5
+  },
+  {
+   "answer": "Femtosiemens",
+   "tier": 5
+  },
+  {
+   "answer": "Picosiemens",
+   "tier": 5
+  },
+  {
+   "answer": "Nanosiemens",
+   "tier": 5
+  },
+  {
+   "answer": "Microsiemens",
+   "tier": 5
+  },
+  {
+   "answer": "Millisiemens",
+   "tier": 5
+  },
+  {
+   "answer": "Centisiemens",
+   "tier": 5
+  },
+  {
+   "answer": "Decisiemens",
+   "tier": 5
+  },
+  {
+   "answer": "Decasiemens",
+   "aliases": [
+    "Dekasiemens"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hectosiemens",
+   "tier": 5
+  },
+  {
+   "answer": "Kilosiemens",
+   "tier": 5
+  },
+  {
+   "answer": "Megasiemens",
+   "tier": 5
+  },
+  {
+   "answer": "Gigasiemens",
+   "tier": 5
+  },
+  {
+   "answer": "Terasiemens",
+   "tier": 5
+  },
+  {
+   "answer": "Petasiemens",
+   "tier": 5
+  },
+  {
+   "answer": "Exasiemens",
+   "tier": 5
+  },
+  {
+   "answer": "Zettasiemens",
+   "tier": 5
+  },
+  {
+   "answer": "Yottasiemens",
+   "tier": 5
+  },
+  {
+   "answer": "Ronnasiemens",
+   "tier": 5
+  },
+  {
+   "answer": "Quettasiemens",
+   "tier": 5
+  },
+  {
+   "answer": "Quectoweber",
+   "tier": 5
+  },
+  {
+   "answer": "Rontoweber",
+   "tier": 5
+  },
+  {
+   "answer": "Yoctoweber",
+   "tier": 5
+  },
+  {
+   "answer": "Zeptoweber",
+   "tier": 5
+  },
+  {
+   "answer": "Attoweber",
+   "tier": 5
+  },
+  {
+   "answer": "Femtoweber",
+   "tier": 5
+  },
+  {
+   "answer": "Picoweber",
+   "tier": 5
+  },
+  {
+   "answer": "Nanoweber",
+   "tier": 5
+  },
+  {
+   "answer": "Microweber",
+   "tier": 5
+  },
+  {
+   "answer": "Milliweber",
+   "tier": 5
+  },
+  {
+   "answer": "Centiweber",
+   "tier": 5
+  },
+  {
+   "answer": "Deciweber",
+   "tier": 5
+  },
+  {
+   "answer": "Decaweber",
+   "aliases": [
+    "Dekaweber"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hectoweber",
+   "tier": 5
+  },
+  {
+   "answer": "Kiloweber",
+   "tier": 5
+  },
+  {
+   "answer": "Megaweber",
+   "tier": 5
+  },
+  {
+   "answer": "Gigaweber",
+   "tier": 5
+  },
+  {
+   "answer": "Teraweber",
+   "tier": 5
+  },
+  {
+   "answer": "Petaweber",
+   "tier": 5
+  },
+  {
+   "answer": "Exaweber",
+   "tier": 5
+  },
+  {
+   "answer": "Zettaweber",
+   "tier": 5
+  },
+  {
+   "answer": "Yottaweber",
+   "tier": 5
+  },
+  {
+   "answer": "Ronnaweber",
+   "tier": 5
+  },
+  {
+   "answer": "Quettaweber",
+   "tier": 5
+  },
+  {
+   "answer": "Quectotesla",
+   "tier": 5
+  },
+  {
+   "answer": "Rontotesla",
+   "tier": 5
+  },
+  {
+   "answer": "Yoctotesla",
+   "tier": 5
+  },
+  {
+   "answer": "Zeptotesla",
+   "tier": 5
+  },
+  {
+   "answer": "Attotesla",
+   "tier": 5
+  },
+  {
+   "answer": "Femtotesla",
+   "tier": 5
+  },
+  {
+   "answer": "Picotesla",
+   "tier": 5
+  },
+  {
+   "answer": "Nanotesla",
+   "tier": 5
+  },
+  {
+   "answer": "Microtesla",
+   "tier": 5
+  },
+  {
+   "answer": "Millitesla",
+   "tier": 5
+  },
+  {
+   "answer": "Centitesla",
+   "tier": 5
+  },
+  {
+   "answer": "Decitesla",
+   "tier": 5
+  },
+  {
+   "answer": "Decatesla",
+   "aliases": [
+    "Dekatesla"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hectotesla",
+   "tier": 5
+  },
+  {
+   "answer": "Kilotesla",
+   "tier": 5
+  },
+  {
+   "answer": "Megatesla",
+   "tier": 5
+  },
+  {
+   "answer": "Gigatesla",
+   "tier": 5
+  },
+  {
+   "answer": "Teratesla",
+   "tier": 5
+  },
+  {
+   "answer": "Petatesla",
+   "tier": 5
+  },
+  {
+   "answer": "Exatesla",
+   "tier": 5
+  },
+  {
+   "answer": "Zettatesla",
+   "tier": 5
+  },
+  {
+   "answer": "Yottatesla",
+   "tier": 5
+  },
+  {
+   "answer": "Ronnatesla",
+   "tier": 5
+  },
+  {
+   "answer": "Quettatesla",
+   "tier": 5
+  },
+  {
+   "answer": "Quectohenry",
+   "tier": 5
+  },
+  {
+   "answer": "Rontohenry",
+   "tier": 5
+  },
+  {
+   "answer": "Yoctohenry",
+   "tier": 5
+  },
+  {
+   "answer": "Zeptohenry",
+   "tier": 5
+  },
+  {
+   "answer": "Attohenry",
+   "tier": 5
+  },
+  {
+   "answer": "Femtohenry",
+   "tier": 5
+  },
+  {
+   "answer": "Picohenry",
+   "tier": 5
+  },
+  {
+   "answer": "Nanohenry",
+   "tier": 5
+  },
+  {
+   "answer": "Microhenry",
+   "tier": 5
+  },
+  {
+   "answer": "Millihenry",
+   "tier": 5
+  },
+  {
+   "answer": "Centihenry",
+   "tier": 5
+  },
+  {
+   "answer": "Decihenry",
+   "tier": 5
+  },
+  {
+   "answer": "Decahenry",
+   "aliases": [
+    "Dekahenry"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hectohenry",
+   "tier": 5
+  },
+  {
+   "answer": "Kilohenry",
+   "tier": 5
+  },
+  {
+   "answer": "Megahenry",
+   "tier": 5
+  },
+  {
+   "answer": "Gigahenry",
+   "tier": 5
+  },
+  {
+   "answer": "Terahenry",
+   "tier": 5
+  },
+  {
+   "answer": "Petahenry",
+   "tier": 5
+  },
+  {
+   "answer": "Exahenry",
+   "tier": 5
+  },
+  {
+   "answer": "Zettahenry",
+   "tier": 5
+  },
+  {
+   "answer": "Yottahenry",
+   "tier": 5
+  },
+  {
+   "answer": "Ronnahenry",
+   "tier": 5
+  },
+  {
+   "answer": "Quettahenry",
+   "tier": 5
+  },
+  {
+   "answer": "Quectolumen",
+   "tier": 5
+  },
+  {
+   "answer": "Rontolumen",
+   "tier": 5
+  },
+  {
+   "answer": "Yoctolumen",
+   "tier": 5
+  },
+  {
+   "answer": "Zeptolumen",
+   "tier": 5
+  },
+  {
+   "answer": "Attolumen",
+   "tier": 5
+  },
+  {
+   "answer": "Femtolumen",
+   "tier": 5
+  },
+  {
+   "answer": "Picolumen",
+   "tier": 5
+  },
+  {
+   "answer": "Nanolumen",
+   "tier": 5
+  },
+  {
+   "answer": "Microlumen",
+   "tier": 5
+  },
+  {
+   "answer": "Millilumen",
+   "tier": 5
+  },
+  {
+   "answer": "Centilumen",
+   "tier": 5
+  },
+  {
+   "answer": "Decilumen",
+   "tier": 5
+  },
+  {
+   "answer": "Decalumen",
+   "aliases": [
+    "Dekalumen"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hectolumen",
+   "tier": 5
+  },
+  {
+   "answer": "Kilolumen",
+   "tier": 5
+  },
+  {
+   "answer": "Megalumen",
+   "tier": 5
+  },
+  {
+   "answer": "Gigalumen",
+   "tier": 5
+  },
+  {
+   "answer": "Teralumen",
+   "tier": 5
+  },
+  {
+   "answer": "Petalumen",
+   "tier": 5
+  },
+  {
+   "answer": "Exalumen",
+   "tier": 5
+  },
+  {
+   "answer": "Zettalumen",
+   "tier": 5
+  },
+  {
+   "answer": "Yottalumen",
+   "tier": 5
+  },
+  {
+   "answer": "Ronnalumen",
+   "tier": 5
+  },
+  {
+   "answer": "Quettalumen",
+   "tier": 5
+  },
+  {
+   "answer": "Quectolux",
+   "tier": 5
+  },
+  {
+   "answer": "Rontolux",
+   "tier": 5
+  },
+  {
+   "answer": "Yoctolux",
+   "tier": 5
+  },
+  {
+   "answer": "Zeptolux",
+   "tier": 5
+  },
+  {
+   "answer": "Attolux",
+   "tier": 5
+  },
+  {
+   "answer": "Femtolux",
+   "tier": 5
+  },
+  {
+   "answer": "Picolux",
+   "tier": 5
+  },
+  {
+   "answer": "Nanolux",
+   "tier": 5
+  },
+  {
+   "answer": "Microlux",
+   "tier": 5
+  },
+  {
+   "answer": "Millilux",
+   "tier": 5
+  },
+  {
+   "answer": "Centilux",
+   "tier": 5
+  },
+  {
+   "answer": "Decilux",
+   "tier": 5
+  },
+  {
+   "answer": "Decalux",
+   "aliases": [
+    "Dekalux"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hectolux",
+   "tier": 5
+  },
+  {
+   "answer": "Kilolux",
+   "tier": 5
+  },
+  {
+   "answer": "Megalux",
+   "tier": 5
+  },
+  {
+   "answer": "Gigalux",
+   "tier": 5
+  },
+  {
+   "answer": "Teralux",
+   "tier": 5
+  },
+  {
+   "answer": "Petalux",
+   "tier": 5
+  },
+  {
+   "answer": "Exalux",
+   "tier": 5
+  },
+  {
+   "answer": "Zettalux",
+   "tier": 5
+  },
+  {
+   "answer": "Yottalux",
+   "tier": 5
+  },
+  {
+   "answer": "Ronnalux",
+   "tier": 5
+  },
+  {
+   "answer": "Quettalux",
+   "tier": 5
+  },
+  {
+   "answer": "Quectobecquerel",
+   "tier": 5
+  },
+  {
+   "answer": "Rontobecquerel",
+   "tier": 5
+  },
+  {
+   "answer": "Yoctobecquerel",
+   "tier": 5
+  },
+  {
+   "answer": "Zeptobecquerel",
+   "tier": 5
+  },
+  {
+   "answer": "Attobecquerel",
+   "tier": 5
+  },
+  {
+   "answer": "Femtobecquerel",
+   "tier": 5
+  },
+  {
+   "answer": "Picobecquerel",
+   "tier": 5
+  },
+  {
+   "answer": "Nanobecquerel",
+   "tier": 5
+  },
+  {
+   "answer": "Microbecquerel",
+   "tier": 5
+  },
+  {
+   "answer": "Millibecquerel",
+   "tier": 5
+  },
+  {
+   "answer": "Centibecquerel",
+   "tier": 5
+  },
+  {
+   "answer": "Decibecquerel",
+   "tier": 5
+  },
+  {
+   "answer": "Decabecquerel",
+   "aliases": [
+    "Dekabecquerel"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hectobecquerel",
+   "tier": 5
+  },
+  {
+   "answer": "Kilobecquerel",
+   "tier": 5
+  },
+  {
+   "answer": "Megabecquerel",
+   "tier": 5
+  },
+  {
+   "answer": "Gigabecquerel",
+   "tier": 5
+  },
+  {
+   "answer": "Terabecquerel",
+   "tier": 5
+  },
+  {
+   "answer": "Petabecquerel",
+   "tier": 5
+  },
+  {
+   "answer": "Exabecquerel",
+   "tier": 5
+  },
+  {
+   "answer": "Zettabecquerel",
+   "tier": 5
+  },
+  {
+   "answer": "Yottabecquerel",
+   "tier": 5
+  },
+  {
+   "answer": "Ronnabecquerel",
+   "tier": 5
+  },
+  {
+   "answer": "Quettabecquerel",
+   "tier": 5
+  },
+  {
+   "answer": "Quectogray",
+   "tier": 5
+  },
+  {
+   "answer": "Rontogray",
+   "tier": 5
+  },
+  {
+   "answer": "Yoctogray",
+   "tier": 5
+  },
+  {
+   "answer": "Zeptogray",
+   "tier": 5
+  },
+  {
+   "answer": "Attogray",
+   "tier": 5
+  },
+  {
+   "answer": "Femtogray",
+   "tier": 5
+  },
+  {
+   "answer": "Picogray",
+   "tier": 5
+  },
+  {
+   "answer": "Nanogray",
+   "tier": 5
+  },
+  {
+   "answer": "Microgray",
+   "tier": 5
+  },
+  {
+   "answer": "Centigray",
+   "tier": 5
+  },
+  {
+   "answer": "Decigray",
+   "tier": 5
+  },
+  {
+   "answer": "Decagray",
+   "aliases": [
+    "Dekagray"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hectogray",
+   "tier": 5
+  },
+  {
+   "answer": "Megagray",
+   "tier": 5
+  },
+  {
+   "answer": "Gigagray",
+   "tier": 5
+  },
+  {
+   "answer": "Teragray",
+   "tier": 5
+  },
+  {
+   "answer": "Petagray",
+   "tier": 5
+  },
+  {
+   "answer": "Exagray",
+   "tier": 5
+  },
+  {
+   "answer": "Zettagray",
+   "tier": 5
+  },
+  {
+   "answer": "Yottagray",
+   "tier": 5
+  },
+  {
+   "answer": "Ronnagray",
+   "tier": 5
+  },
+  {
+   "answer": "Quettagray",
+   "tier": 5
+  },
+  {
+   "answer": "Quectosievert",
+   "tier": 5
+  },
+  {
+   "answer": "Rontosievert",
+   "tier": 5
+  },
+  {
+   "answer": "Yoctosievert",
+   "tier": 5
+  },
+  {
+   "answer": "Zeptosievert",
+   "tier": 5
+  },
+  {
+   "answer": "Attosievert",
+   "tier": 5
+  },
+  {
+   "answer": "Femtosievert",
+   "tier": 5
+  },
+  {
+   "answer": "Picosievert",
+   "tier": 5
+  },
+  {
+   "answer": "Nanosievert",
+   "tier": 5
+  },
+  {
+   "answer": "Centisievert",
+   "tier": 5
+  },
+  {
+   "answer": "Decisievert",
+   "tier": 5
+  },
+  {
+   "answer": "Decasievert",
+   "aliases": [
+    "Dekasievert"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hectosievert",
+   "tier": 5
+  },
+  {
+   "answer": "Kilosievert",
+   "tier": 5
+  },
+  {
+   "answer": "Megasievert",
+   "tier": 5
+  },
+  {
+   "answer": "Gigasievert",
+   "tier": 5
+  },
+  {
+   "answer": "Terasievert",
+   "tier": 5
+  },
+  {
+   "answer": "Petasievert",
+   "tier": 5
+  },
+  {
+   "answer": "Exasievert",
+   "tier": 5
+  },
+  {
+   "answer": "Zettasievert",
+   "tier": 5
+  },
+  {
+   "answer": "Yottasievert",
+   "tier": 5
+  },
+  {
+   "answer": "Ronnasievert",
+   "tier": 5
+  },
+  {
+   "answer": "Quettasievert",
+   "tier": 5
+  },
+  {
+   "answer": "Quectokatal",
+   "tier": 5
+  },
+  {
+   "answer": "Rontokatal",
+   "tier": 5
+  },
+  {
+   "answer": "Yoctokatal",
+   "tier": 5
+  },
+  {
+   "answer": "Zeptokatal",
+   "tier": 5
+  },
+  {
+   "answer": "Attokatal",
+   "tier": 5
+  },
+  {
+   "answer": "Femtokatal",
+   "tier": 5
+  },
+  {
+   "answer": "Picokatal",
+   "tier": 5
+  },
+  {
+   "answer": "Nanokatal",
+   "tier": 5
+  },
+  {
+   "answer": "Microkatal",
+   "tier": 5
+  },
+  {
+   "answer": "Millikatal",
+   "tier": 5
+  },
+  {
+   "answer": "Centikatal",
+   "tier": 5
+  },
+  {
+   "answer": "Decikatal",
+   "tier": 5
+  },
+  {
+   "answer": "Decakatal",
+   "aliases": [
+    "Dekakatal"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hectokatal",
+   "tier": 5
+  },
+  {
+   "answer": "Kilokatal",
+   "tier": 5
+  },
+  {
+   "answer": "Megakatal",
+   "tier": 5
+  },
+  {
+   "answer": "Gigakatal",
+   "tier": 5
+  },
+  {
+   "answer": "Terakatal",
+   "tier": 5
+  },
+  {
+   "answer": "Petakatal",
+   "tier": 5
+  },
+  {
+   "answer": "Exakatal",
+   "tier": 5
+  },
+  {
+   "answer": "Zettakatal",
+   "tier": 5
+  },
+  {
+   "answer": "Yottakatal",
+   "tier": 5
+  },
+  {
+   "answer": "Ronnakatal",
+   "tier": 5
+  },
+  {
+   "answer": "Quettakatal",
+   "tier": 5
+  },
+  {
+   "answer": "Quectoelectronvolt",
+   "tier": 5
+  },
+  {
+   "answer": "Rontoelectronvolt",
+   "tier": 5
+  },
+  {
+   "answer": "Yoctoelectronvolt",
+   "tier": 5
+  },
+  {
+   "answer": "Zeptoelectronvolt",
+   "tier": 5
+  },
+  {
+   "answer": "Attoelectronvolt",
+   "tier": 5
+  },
+  {
+   "answer": "Femtoelectronvolt",
+   "tier": 5
+  },
+  {
+   "answer": "Picoelectronvolt",
+   "tier": 5
+  },
+  {
+   "answer": "Nanoelectronvolt",
+   "tier": 5
+  },
+  {
+   "answer": "Microelectronvolt",
+   "tier": 5
+  },
+  {
+   "answer": "Millielectronvolt",
+   "tier": 5
+  },
+  {
+   "answer": "Centielectronvolt",
+   "tier": 5
+  },
+  {
+   "answer": "Decielectronvolt",
+   "tier": 5
+  },
+  {
+   "answer": "Decaelectronvolt",
+   "aliases": [
+    "Dekaelectronvolt"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hectoelectronvolt",
+   "tier": 5
+  },
+  {
+   "answer": "Petaelectronvolt",
+   "tier": 5
+  },
+  {
+   "answer": "Exaelectronvolt",
+   "tier": 5
+  },
+  {
+   "answer": "Zettaelectronvolt",
+   "tier": 5
+  },
+  {
+   "answer": "Yottaelectronvolt",
+   "tier": 5
+  },
+  {
+   "answer": "Ronnaelectronvolt",
+   "tier": 5
+  },
+  {
+   "answer": "Quettaelectronvolt",
+   "tier": 5
+  },
+  {
+   "answer": "Quectobar",
+   "tier": 5
+  },
+  {
+   "answer": "Rontobar",
+   "tier": 5
+  },
+  {
+   "answer": "Yoctobar",
+   "tier": 5
+  },
+  {
+   "answer": "Zeptobar",
+   "tier": 5
+  },
+  {
+   "answer": "Attobar",
+   "tier": 5
+  },
+  {
+   "answer": "Femtobar",
+   "tier": 5
+  },
+  {
+   "answer": "Picobar",
+   "tier": 5
+  },
+  {
+   "answer": "Nanobar",
+   "tier": 5
+  },
+  {
+   "answer": "Microbar",
+   "tier": 5
+  },
+  {
+   "answer": "Centibar",
+   "tier": 5
+  },
+  {
+   "answer": "Decibar",
+   "tier": 5
+  },
+  {
+   "answer": "Decabar",
+   "aliases": [
+    "Dekabar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hectobar",
+   "tier": 5
+  },
+  {
+   "answer": "Kilobar",
+   "tier": 5
+  },
+  {
+   "answer": "Megabar",
+   "tier": 5
+  },
+  {
+   "answer": "Gigabar",
+   "tier": 5
+  },
+  {
+   "answer": "Terabar",
+   "tier": 5
+  },
+  {
+   "answer": "Petabar",
+   "tier": 5
+  },
+  {
+   "answer": "Exabar",
+   "tier": 5
+  },
+  {
+   "answer": "Zettabar",
+   "tier": 5
+  },
+  {
+   "answer": "Yottabar",
+   "tier": 5
+  },
+  {
+   "answer": "Ronnabar",
+   "tier": 5
+  },
+  {
+   "answer": "Quettabar",
+   "tier": 5
+  },
+  {
+   "answer": "Quectocalorie",
+   "tier": 5
+  },
+  {
+   "answer": "Rontocalorie",
+   "tier": 5
+  },
+  {
+   "answer": "Yoctocalorie",
+   "tier": 5
+  },
+  {
+   "answer": "Zeptocalorie",
+   "tier": 5
+  },
+  {
+   "answer": "Attocalorie",
+   "tier": 5
+  },
+  {
+   "answer": "Femtocalorie",
+   "tier": 5
+  },
+  {
+   "answer": "Picocalorie",
+   "tier": 5
+  },
+  {
+   "answer": "Nanocalorie",
+   "tier": 5
+  },
+  {
+   "answer": "Microcalorie",
+   "tier": 5
+  },
+  {
+   "answer": "Millicalorie",
+   "tier": 5
+  },
+  {
+   "answer": "Centicalorie",
+   "tier": 5
+  },
+  {
+   "answer": "Decicalorie",
+   "tier": 5
+  },
+  {
+   "answer": "Decacalorie",
+   "aliases": [
+    "Dekacalorie"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hectocalorie",
+   "tier": 5
+  },
+  {
+   "answer": "Megacalorie",
+   "tier": 5
+  },
+  {
+   "answer": "Gigacalorie",
+   "tier": 5
+  },
+  {
+   "answer": "Teracalorie",
+   "tier": 5
+  },
+  {
+   "answer": "Petacalorie",
+   "tier": 5
+  },
+  {
+   "answer": "Exacalorie",
+   "tier": 5
+  },
+  {
+   "answer": "Zettacalorie",
+   "tier": 5
+  },
+  {
+   "answer": "Yottacalorie",
+   "tier": 5
+  },
+  {
+   "answer": "Ronnacalorie",
+   "tier": 5
+  },
+  {
+   "answer": "Quettacalorie",
+   "tier": 5
+  },
+  {
+   "answer": "Quectocurie",
+   "tier": 5
+  },
+  {
+   "answer": "Rontocurie",
+   "tier": 5
+  },
+  {
+   "answer": "Yoctocurie",
+   "tier": 5
+  },
+  {
+   "answer": "Zeptocurie",
+   "tier": 5
+  },
+  {
+   "answer": "Attocurie",
+   "tier": 5
+  },
+  {
+   "answer": "Femtocurie",
+   "tier": 5
+  },
+  {
+   "answer": "Picocurie",
+   "tier": 5
+  },
+  {
+   "answer": "Nanocurie",
+   "tier": 5
+  },
+  {
+   "answer": "Microcurie",
+   "tier": 5
+  },
+  {
+   "answer": "Centicurie",
+   "tier": 5
+  },
+  {
+   "answer": "Decicurie",
+   "tier": 5
+  },
+  {
+   "answer": "Decacurie",
+   "aliases": [
+    "Dekacurie"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hectocurie",
+   "tier": 5
+  },
+  {
+   "answer": "Kilocurie",
+   "tier": 5
+  },
+  {
+   "answer": "Megacurie",
+   "tier": 5
+  },
+  {
+   "answer": "Gigacurie",
+   "tier": 5
+  },
+  {
+   "answer": "Teracurie",
+   "tier": 5
+  },
+  {
+   "answer": "Petacurie",
+   "tier": 5
+  },
+  {
+   "answer": "Exacurie",
+   "tier": 5
+  },
+  {
+   "answer": "Zettacurie",
+   "tier": 5
+  },
+  {
+   "answer": "Yottacurie",
+   "tier": 5
+  },
+  {
+   "answer": "Ronnacurie",
+   "tier": 5
+  },
+  {
+   "answer": "Quettacurie",
+   "tier": 5
+  },
+  {
+   "answer": "Quectogauss",
+   "tier": 5
+  },
+  {
+   "answer": "Rontogauss",
+   "tier": 5
+  },
+  {
+   "answer": "Yoctogauss",
+   "tier": 5
+  },
+  {
+   "answer": "Zeptogauss",
+   "tier": 5
+  },
+  {
+   "answer": "Attogauss",
+   "tier": 5
+  },
+  {
+   "answer": "Femtogauss",
+   "tier": 5
+  },
+  {
+   "answer": "Picogauss",
+   "tier": 5
+  },
+  {
+   "answer": "Nanogauss",
+   "tier": 5
+  },
+  {
+   "answer": "Microgauss",
+   "tier": 5
+  },
+  {
+   "answer": "Milligauss",
+   "tier": 5
+  },
+  {
+   "answer": "Centigauss",
+   "tier": 5
+  },
+  {
+   "answer": "Decigauss",
+   "tier": 5
+  },
+  {
+   "answer": "Decagauss",
+   "aliases": [
+    "Dekagauss"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hectogauss",
+   "tier": 5
+  },
+  {
+   "answer": "Kilogauss",
+   "tier": 5
+  },
+  {
+   "answer": "Megagauss",
+   "tier": 5
+  },
+  {
+   "answer": "Gigagauss",
+   "tier": 5
+  },
+  {
+   "answer": "Teragauss",
+   "tier": 5
+  },
+  {
+   "answer": "Petagauss",
+   "tier": 5
+  },
+  {
+   "answer": "Exagauss",
+   "tier": 5
+  },
+  {
+   "answer": "Zettagauss",
+   "tier": 5
+  },
+  {
+   "answer": "Yottagauss",
+   "tier": 5
+  },
+  {
+   "answer": "Ronnagauss",
+   "tier": 5
+  },
+  {
+   "answer": "Quettagauss",
+   "tier": 5
+  },
+  {
+   "answer": "Quectoparsec",
+   "tier": 5
+  },
+  {
+   "answer": "Rontoparsec",
+   "tier": 5
+  },
+  {
+   "answer": "Yoctoparsec",
+   "tier": 5
+  },
+  {
+   "answer": "Zeptoparsec",
+   "tier": 5
+  },
+  {
+   "answer": "Attoparsec",
+   "tier": 5
+  },
+  {
+   "answer": "Femtoparsec",
+   "tier": 5
+  },
+  {
+   "answer": "Picoparsec",
+   "tier": 5
+  },
+  {
+   "answer": "Nanoparsec",
+   "tier": 5
+  },
+  {
+   "answer": "Microparsec",
+   "tier": 5
+  },
+  {
+   "answer": "Milliparsec",
+   "tier": 5
+  },
+  {
+   "answer": "Centiparsec",
+   "tier": 5
+  },
+  {
+   "answer": "Deciparsec",
+   "tier": 5
+  },
+  {
+   "answer": "Decaparsec",
+   "aliases": [
+    "Dekaparsec"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hectoparsec",
+   "tier": 5
+  },
+  {
+   "answer": "Teraparsec",
+   "tier": 5
+  },
+  {
+   "answer": "Petaparsec",
+   "tier": 5
+  },
+  {
+   "answer": "Exaparsec",
+   "tier": 5
+  },
+  {
+   "answer": "Zettaparsec",
+   "tier": 5
+  },
+  {
+   "answer": "Yottaparsec",
+   "tier": 5
+  },
+  {
+   "answer": "Ronnaparsec",
+   "tier": 5
+  },
+  {
+   "answer": "Quettaparsec",
+   "tier": 5
+  },
+  {
+   "answer": "Decatonne",
+   "aliases": [
+    "Dekatonne"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hectotonne",
+   "tier": 5
+  },
+  {
+   "answer": "Teratonne",
+   "tier": 5
+  },
+  {
+   "answer": "Petatonne",
+   "tier": 5
+  },
+  {
+   "answer": "Exatonne",
+   "tier": 5
+  },
+  {
+   "answer": "Zettatonne",
+   "tier": 5
+  },
+  {
+   "answer": "Yottatonne",
+   "tier": 5
+  },
+  {
+   "answer": "Ronnatonne",
+   "tier": 5
+  },
+  {
+   "answer": "Quettatonne",
+   "tier": 5
+  },
+  {
+   "answer": "Decabit",
+   "aliases": [
+    "Dekabit"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hectobit",
+   "tier": 5
+  },
+  {
+   "answer": "Petabit",
+   "tier": 5
+  },
+  {
+   "answer": "Exabit",
+   "tier": 5
+  },
+  {
+   "answer": "Zettabit",
+   "tier": 5
+  },
+  {
+   "answer": "Yottabit",
+   "tier": 5
+  },
+  {
+   "answer": "Ronnabit",
+   "tier": 5
+  },
+  {
+   "answer": "Quettabit",
+   "tier": 5
+  },
+  {
+   "answer": "Decabyte",
+   "aliases": [
+    "Dekabyte"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hectobyte",
+   "tier": 5
+  },
+  {
+   "answer": "Dactyl",
+   "aliases": [
+    "Daktylos",
+    "Dactylos",
+    "Dactylus"
+   ],
+   "tier": 5,
+   "lore": "A finger's breadth in ancient Greece: sixteen to the foot."
+  },
+  {
+   "answer": "Schooner",
+   "aliases": [
+    "Schooners",
+    "Schooner of beer"
+   ],
+   "tier": 5,
+   "lore": "A beer glass of 425 millilitres across most of Australia: three quarters of a pint. South Australia's is smaller.",
+   "lenient": [
+    {
+     "line": "A unit kept honest by every publican in the country. The deep will not argue with a schooner. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Middy",
+   "aliases": [
+    "Middies",
+    "Pot",
+    "Pot of beer"
+   ],
+   "tier": 5,
+   "lore": "285 millilitres of beer, half an imperial pint. What Sydney calls a middy, Melbourne and Brisbane call a pot.",
+   "lenient": [
+    {
+     "line": "Same glass, different name in every state. No way to run a unit. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Shot",
+   "aliases": [
+    "Shots",
+    "Nip"
+   ],
+   "tier": 5,
+   "lore": "A measure of spirits: 30 millilitres in Australia, where it is also called a nip, and about 44 in the United States."
+  },
+  {
+   "answer": "Stubby",
+   "aliases": [
+    "Stubbie",
+    "Stubbies"
+   ],
+   "tier": 5,
+   "lore": "A short 375-millilitre beer bottle. The Darwin stubby, built for a thirstier climate, holds two litres.",
+   "lenient": [
+    {
+     "line": "A bottle, strictly, not a unit. Everyone knows how much is in it, though. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Longneck",
+   "aliases": [
+    "Tallie",
+    "Tallies",
+    "King brown"
+   ],
+   "tier": 5,
+   "lore": "A 750-millilitre beer bottle, twice a stubby. Queenslanders call it a tallie; Western Australians, a king brown.",
+   "lenient": [
+    {
+     "line": "A bottle with a long neck, as advertised. People do measure evenings in them. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Sydharb",
+   "aliases": [
+    "Sydney Harbour",
+    "Sydney Harbours",
+    "Sydarb"
+   ],
+   "tier": 5,
+   "lore": "The water in Sydney Harbour, about 500 gigalitres. Australians really do size dams and floods in it.",
+   "lenient": [
+    {
+     "line": "Used with a straight face by people who manage dams. The deep reserves judgment. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Square",
+   "aliases": [
+    "Squares",
+    "Building square"
+   ],
+   "tier": 5,
+   "lore": "One hundred square feet. Australian builders and estate agents still size houses in squares."
+  },
+  {
+   "answer": "Tad",
+   "tier": 5,
+   "lore": "A quarter of a teaspoon, on the novelty measuring spoons that also give you a dash, a pinch and a smidgen.",
+   "lenient": [
+    {
+     "line": "A measure cooks swear by and never agree on. The deep counts it, give or take."
+    }
+   ]
+  },
+  {
+   "answer": "Hair's breadth",
+   "aliases": [
+    "Hairbreadth"
+   ],
+   "tier": 5,
+   "lore": "Once a formal measure: a forty-eighth of an inch. Now mostly the distance by which things are missed."
+  },
+  {
+   "answer": "Quarter",
+   "aliases": [
+    "Quarters"
+   ],
+   "tier": 5,
+   "lore": "A quarter of a hundredweight: 28 pounds, or two stone. A quarter of grain was eight bushels."
+  },
+  {
+   "answer": "Bale",
+   "aliases": [
+    "Bales",
+    "Wool bale",
+    "Bale of wool"
+   ],
+   "tier": 5,
+   "lore": "Australian wool is sold by the bale: a pressed pack of up to 204 kilograms. Cotton and hay come in bales too."
+  },
+  {
+   "answer": "Fifth",
+   "tier": 5,
+   "lore": "A fifth of a US gallon, about 757 millilitres: the standard American spirits bottle until 1980."
+  },
+  {
+   "answer": "Nipperkin",
+   "tier": 5,
+   "lore": "An eighth of a pint or thereabouts: a very small measure of beer or spirits."
+  },
+  {
+   "answer": "Pin",
+   "tier": 5,
+   "lore": "The smallest beer cask: four and a half gallons, or 36 pints."
+  },
+  {
+   "answer": "Sheppey",
+   "tier": 5,
+   "lore": "From The Meaning of Liff: the closest distance at which sheep remain picturesque, about seven eighths of a mile.",
+   "lenient": [
+    {
+     "line": "Nothing official has ever been measured in it. The deep is not official either. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Warhol",
+   "tier": 5,
+   "lore": "Fifteen minutes of fame. A kilowarhol is about ten days of it.",
+   "lenient": [
+    {
+     "line": "Nothing official has ever been measured in it. The deep is not official either. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Wheaton",
+   "tier": 5,
+   "lore": "Half a million followers on Twitter, the number the actor Wil Wheaton once had.",
+   "lenient": [
+    {
+     "line": "Nothing official has ever been measured in it. The deep is not official either. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Go",
+   "tier": 5,
+   "lore": "A Japanese measure of about 180 millilitres: one serving of sake, or one cup of rice."
+  },
+  {
+   "answer": "Sho",
+   "tier": 5,
+   "lore": "Ten go, about 1.8 litres: the size of a large sake bottle."
+  },
+  {
+   "answer": "Sun",
+   "tier": 5,
+   "lore": "The Japanese inch: about 3.03 centimetres, a tenth of a shaku."
+  },
+  {
+   "answer": "Koku",
+   "tier": 5,
+   "lore": "About 180 litres of rice, reckoned enough to feed one person for a year. Feudal Japan measured its lords' wealth in koku."
+  },
+  {
+   "answer": "Ri",
+   "tier": 5,
+   "lore": "A Japanese league of about 3.9 kilometres."
+  },
+  {
+   "answer": "Cun",
+   "aliases": [
+    "Tsun"
+   ],
+   "tier": 5,
+   "lore": "The Chinese inch, a tenth of a chi: about 3.3 centimetres."
+  },
+  {
+   "answer": "Pyeong",
+   "tier": 5,
+   "lore": "A Korean measure of floor area, about 3.3 square metres. Flats in Seoul are still advertised in it."
+  },
+  {
+   "answer": "Tola",
+   "tier": 5,
+   "lore": "About 11.7 grams. Gold is still sold by the tola across South Asia."
+  },
+  {
+   "answer": "Fanega",
+   "tier": 5,
+   "lore": "A Spanish measure of grain, about 55 litres, and also the land it took to sow one."
+  },
+  {
+   "answer": "Obol",
+   "tier": 5,
+   "lore": "An ancient Greek weight, a sixth of a drachma: about 0.7 grams."
+  },
+  {
+   "answer": "Nail",
+   "tier": 5,
+   "lore": "An old cloth measure of two and a quarter inches, a sixteenth of a yard."
+  },
+  {
+   "answer": "Shackle",
+   "tier": 5,
+   "lore": "A length of anchor chain: 15 fathoms, or 27.4 metres."
+  },
+  {
+   "answer": "Okta",
+   "aliases": [
+    "Oktas"
+   ],
+   "tier": 5,
+   "lore": "An eighth of the sky. Weather observers count cloud cover in oktas, from 0 for clear to 8 for overcast."
+  },
+  {
+   "answer": "Township",
+   "tier": 5,
+   "lore": "In North American land surveys, a square six miles on a side: 36 square miles."
+  },
+  {
+   "answer": "Proof",
+   "aliases": [
+    "Degrees proof",
+    "Alcohol proof",
+    "Percent proof"
+   ],
+   "tier": 5,
+   "lore": "How strong a spirit is. In America proof is twice the percentage of alcohol; the old British scale put pure alcohol at 175."
+  },
+  {
+   "answer": "Per cent",
+   "aliases": [
+    "Percentage",
+    "Percentage point"
+   ],
+   "tier": 5,
+   "lore": "One part in a hundred. It has no dimension, but it measures nearly everything."
+  },
+  {
+   "answer": "Per mille",
+   "aliases": [
+    "Per mil",
+    "Promille"
+   ],
+   "tier": 5,
+   "lore": "One part in a thousand. Blood alcohol is often given in it."
+  },
+  {
+   "answer": "Basis point",
+   "aliases": [
+    "Basis points"
+   ],
+   "tier": 5,
+   "lore": "A hundredth of one per cent. Central banks move interest rates 25 of them at a time."
+  },
+  {
+   "answer": "Newton metre",
+   "aliases": [
+    "Newton meter",
+    "Newton metres"
+   ],
+   "tier": 5,
+   "lore": "The unit of torque: one newton pushing on the end of a one-metre spanner."
+  },
+  {
+   "answer": "Pound-foot",
+   "aliases": [
+    "lb ft",
+    "Pound-feet"
+   ],
+   "tier": 5,
+   "lore": "Torque in imperial: one pound of force on the end of a one-foot lever."
+  },
+  {
+   "answer": "Kilometres per litre",
+   "aliases": [
+    "km/L",
+    "Kilometers per liter",
+    "Kilometres per liter",
+    "kpl"
+   ],
+   "tier": 5,
+   "lore": "Fuel economy the direct way round: how far one litre takes you."
+  },
+  {
+   "answer": "International Bitterness Unit",
+   "aliases": [
+    "IBU",
+    "IBUs",
+    "Bitterness unit",
+    "International bitterness units"
+   ],
+   "tier": 5,
+   "lore": "How bitter a beer is: one unit is one milligram of hop acid in a litre."
+  },
+  {
+   "answer": "Grams per square metre",
+   "aliases": [
+    "GSM",
+    "g/m2",
+    "Grammage",
+    "Grams per square meter"
+   ],
+   "tier": 5,
+   "lore": "How paper and cloth are weighed. Office paper is 80; a good T-shirt is about 180."
+  },
+  {
+   "answer": "Stere",
+   "tier": 5,
+   "lore": "A cubic metre, used for stacked firewood."
+  },
+  {
+   "answer": "Kilowatt peak",
+   "aliases": [
+    "kWp"
+   ],
+   "tier": 5,
+   "lore": "A solar panel's rated output in full sun."
+  },
+  {
+   "answer": "Tinnie",
+   "aliases": [
+    "Tinny",
+    "Tinnies"
+   ],
+   "tier": 5,
+   "lore": "A 375-millilitre can of beer: the stubby, tinned.",
+   "lenient": [
+    {
+     "line": "A can, not a unit. But every Australian knows it holds 375 millilitres, which is more than most units manage. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Smoot",
+   "tier": 6,
+   "lore": "The height of Oliver Smoot, used by MIT students in 1958 to measure a bridge: 364.4 smoots, plus or minus an ear."
+  },
+  {
+   "answer": "Sverdrup",
+   "tier": 6,
+   "lore": "A unit of ocean current: one million cubic metres of water every second."
+  },
+  {
+   "answer": "Barn",
+   "tier": 6,
+   "lore": "A tiny area used in nuclear physics, from the joke that a uranium nucleus was as easy to hit as a barn door."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Richter scale",
+   "aliases": [
+    "Richter",
+    "Beaufort scale",
+    "Beaufort",
+    "Mohs scale",
+    "pH",
+    "pH scale",
+    "Fujita scale",
+    "Enhanced Fujita scale",
+    "Saffir-Simpson scale",
+    "Moment magnitude scale",
+    "Fujita",
+    "Rockwell",
+    "Rockwell scale",
+    "UV index",
+    "AQI",
+    "Air quality index",
+    "SPF",
+    "BMI",
+    "Body mass index",
+    "IQ"
+   ],
+   "reason": "A scale rather than a unit. The deep is a pedant."
+  },
+  {
+   "answer": "Banana",
+   "aliases": [
+    "Bananas",
+    "Banana for scale",
+    "Football pitch",
+    "Football field",
+    "Olympic swimming pool",
+    "Double-decker bus",
+    "Blue whale",
+    "Size of Wales",
+    "Olympic pool",
+    "Footy field",
+    "Elephant",
+    "Jumbo jet",
+    "Wales",
+    "Tasmania",
+    "Library of Congress",
+    "Hiroshima"
+   ],
+   "reason": "Only for scale."
+  },
+  {
+   "answer": "Dozen",
+   "aliases": [
+    "Gross",
+    "Score",
+    "Baker's dozen",
+    "Half-dozen",
+    "Half a dozen",
+    "Pair",
+    "Brace",
+    "Crore",
+    "Slab",
+    "Carton",
+    "Six pack"
+   ],
+   "reason": "A number, not a measurement."
+  },
+  {
+   "answer": "Ruler",
+   "aliases": [
+    "Tape measure",
+    "Thermometer",
+    "Scales",
+    "Barometer",
+    "Clock",
+    "Stopwatch",
+    "Speedometer",
+    "Odometer",
+    "Protractor",
+    "Measuring tape",
+    "Measuring jug",
+    "Yardstick",
+    "Metre stick",
+    "Metre rule"
+   ],
+   "reason": "That measures things. It is not what they're measured in."
+  },
+  {
+   "answer": "Length",
+   "aliases": [
+    "Weight",
+    "Distance",
+    "Temperature",
+    "Volume",
+    "Energy",
+    "Pressure",
+    "Height",
+    "Density",
+    "Frequency",
+    "Velocity",
+    "Torque",
+    "Depth",
+    "Acceleration",
+    "Current",
+    "Resistance",
+    "Brightness",
+    "Loudness"
+   ],
+   "reason": "That's what gets measured. Name a unit that measures it."
+  },
+  {
+   "answer": "Unit of measurement",
+   "aliases": [
+    "Units of measurement",
+    "Measurement",
+    "SI unit",
+    "SI units",
+    "Unit of measure",
+    "Unit f measurement",
+    "Units f measurement"
+   ],
+   "reason": "That's the category itself. Name a particular one."
+  },
+  {
+   "answer": "Metric system",
+   "aliases": [
+    "Metric",
+    "Imperial",
+    "Imperial system",
+    "Imperial units",
+    "SI",
+    "International System of Units",
+    "US customary units",
+    "CGS",
+    "MKS"
+   ],
+   "reason": "A whole system of units. Name one of them."
+  }
+ ],
+ "section": "Data"
+}

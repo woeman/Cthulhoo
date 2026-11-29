@@ -193,3 +193,9 @@ easy: finance-monthly-bills, finance-tipped-jobs, finance-garage-sale, finance-p
 easy: history-old-toys, history-before-electricity, history-messages-before-phones
 easy: law-helmet-activities, law-crossing-the-road, law-sun-and-surf-safety, law-cinema-rules
 easy: psychology-catching-things, psychology-thinking-hard, psychology-makes-you-sleepy, psychology-grabs-attention
+# new packs: statistics and biology, 30 Nov 2026
+easy: statistics-graph-types, statistics-probability-words, statistics-survey-topics, statistics-census-questions, statistics-sports-stats, statistics-random-things, statistics-dice-games
+easy: statistics-big-numbers, statistics-famous-numbers, statistics-things-counted, statistics-weather-forecast, statistics-deck-of-cards, statistics-percentages, statistics-lucky-numbers
+easy: statistics-every-four-years, statistics-nutrition-label, statistics-trends-over-time, statistics-parts-of-a-graph, statistics-stats-jobs
+easy: biology-needs-to-survive, biology-photosynthesis, biology-biologists, biology-adaptations, biology-food-webs, biology-microbes
+easy: biology-metamorphosis, biology-seed-dispersal, biology-egg-layers, biology-glowing-life, biology-famous-science-animals

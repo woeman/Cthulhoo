@@ -1,0 +1,4098 @@
+{
+ "id": "biology-fungi",
+ "text": "Name a mushroom or other fungus.",
+ "category": "nature",
+ "flavor": "It was here before the trees, and it will be here after. It is already in the walls.",
+ "rules": "Any fungus, wild or cultivated, as a group or a single species: mushrooms, moulds, rusts and the rest. Lichens count too, being mostly fungus; slime moulds and water moulds, such as potato blight, don't.",
+ "answers": [
+  {
+   "answer": "Button Mushroom",
+   "aliases": [
+    "Button",
+    "White mushroom",
+    "White button mushroom",
+    "Common mushroom",
+    "Cultivated mushroom",
+    "Champignon",
+    "Champignon de Paris",
+    "Agaricus bisporus",
+    "Paris mushroom"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Portobello",
+   "aliases": [
+    "Portabella",
+    "Portobella",
+    "Portabello",
+    "Flat mushroom",
+    "Open cap mushroom",
+    "Portobello fungus",
+    "Portobello mushroom"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Shiitake",
+   "aliases": [
+    "Shitake",
+    "Black forest mushroom",
+    "Chinese black mushroom",
+    "Xianggu",
+    "Lentinula edodes",
+    "Lentinus edodes",
+    "Shiitake fungus",
+    "Shiitake mushroom"
+   ],
+   "tier": 1,
+   "lore": "Grown on logs in China for about a thousand years."
+  },
+  {
+   "answer": "Oyster Mushroom",
+   "aliases": [
+    "Oyster",
+    "Pearl oyster",
+    "Grey oyster",
+    "Tree oyster",
+    "Hiratake",
+    "Dhingri",
+    "Pleurotus",
+    "Pleurotus ostreatus",
+    "Gray oyster"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Chanterelle",
+   "aliases": [
+    "Girolle",
+    "Golden chanterelle",
+    "Pfifferling",
+    "Cantharellus",
+    "Cantharellus cibarius",
+    "Chanterelle fungus",
+    "Chanterelle mushroom",
+    "Finferli",
+    "Kantarell",
+    "Pacific golden chanterelle",
+    "Cantharellus formosus"
+   ],
+   "tier": 1,
+   "lore": "Often smells faintly of apricots."
+  },
+  {
+   "answer": "Porcini",
+   "aliases": [
+    "Porcino",
+    "Cep",
+    "Cepe",
+    "Penny bun",
+    "King bolete",
+    "Boletus edulis",
+    "Steinpilz",
+    "Porcini fungus",
+    "Porcini mushroom",
+    "Cep mushroom",
+    "Cèpe de Bordeaux"
+   ],
+   "tier": 1,
+   "lore": "Italian for 'piglets'. In Britain it is also called the penny bun, for its round brown cap."
+  },
+  {
+   "answer": "Morel",
+   "aliases": [
+    "Morille",
+    "Gucchi",
+    "Guchhi",
+    "Sponge mushroom",
+    "Morchella",
+    "Morel fungus",
+    "Morel mushroom",
+    "Morrell",
+    "Morell"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Truffle",
+   "aliases": [
+    "Truffe",
+    "Tartufo",
+    "Tuber",
+    "Truffle fungus"
+   ],
+   "tier": 1,
+   "lore": "Found underground with trained dogs, and traditionally with pigs, which tend to eat the prize."
+  },
+  {
+   "answer": "Fly Agaric",
+   "aliases": [
+    "Fly amanita",
+    "Amanita muscaria",
+    "Fly Agaric fungus",
+    "Fly Agaric mushroom"
+   ],
+   "tier": 1,
+   "lore": "The red-and-white toadstool of fairy tales. Poisonous to people, though reindeer are said to seek it out."
+  },
+  {
+   "answer": "Death Cap",
+   "aliases": [
+    "Amanita phalloides",
+    "Death Cap fungus",
+    "Death Cap mushroom"
+   ],
+   "tier": 1,
+   "lore": "Behind most deaths from mushroom poisoning. Cooking does not destroy its toxins."
+  },
+  {
+   "answer": "Magic Mushroom",
+   "aliases": [
+    "Psilocybe",
+    "Psilocybin",
+    "Psilocybin mushroom",
+    "Shroom",
+    "Shrooms",
+    "Psychedelic mushroom",
+    "Hallucinogenic mushroom",
+    "Mushies",
+    "Magic mushies",
+    "Magic truffle"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Yeast",
+   "aliases": [
+    "Yeast fungus",
+    "Wild yeast"
+   ],
+   "tier": 1,
+   "openSecret": true
+  },
+  {
+   "answer": "Mould",
+   "aliases": [
+    "Mold",
+    "Mould fungus"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Chestnut Mushroom",
+   "aliases": [
+    "Cremini",
+    "Crimini",
+    "Baby bella",
+    "Baby portobello",
+    "Brown mushroom",
+    "Brown cap mushroom",
+    "Swiss brown",
+    "Brown button"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Field Mushroom",
+   "aliases": [
+    "Meadow mushroom",
+    "Agaricus campestris",
+    "Rosé des prés",
+    "Prataiolo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Enoki",
+   "aliases": [
+    "Enokitake",
+    "Golden needle mushroom",
+    "Enoki fungus",
+    "Enoki mushroom"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Maitake",
+   "aliases": [
+    "Hen of the woods",
+    "Sheep's head",
+    "Ram's head",
+    "Grifola frondosa",
+    "Maitake fungus",
+    "Maitake mushroom"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "King Oyster",
+   "aliases": [
+    "King trumpet",
+    "French horn mushroom",
+    "Eryngii",
+    "Eringi",
+    "Pleurotus eryngii",
+    "King Oyster fungus",
+    "King Oyster mushroom"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Matsutake",
+   "aliases": [
+    "Pine mushroom",
+    "Tricholoma matsutake",
+    "Matsutake fungus",
+    "Matsutake mushroom",
+    "American matsutake",
+    "White matsutake",
+    "Tricholoma magnivelare",
+    "Tricholoma murrillianum",
+    "Songi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wood Ear",
+   "aliases": [
+    "Black fungus",
+    "Cloud ear",
+    "Tree ear",
+    "Kikurage",
+    "Auricularia",
+    "Wood Ear fungus",
+    "Wood Ear mushroom",
+    "Ear fungus",
+    "Mu er",
+    "Mook yee"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lion's Mane",
+   "aliases": [
+    "Monkey head mushroom",
+    "Pom pom mushroom",
+    "Bearded tooth",
+    "Hericium erinaceus",
+    "Hericium",
+    "Lion's Mane fungus",
+    "Lion's Mane mushroom",
+    "Monkey head",
+    "Monkey's head",
+    "Hou tou gu",
+    "Houtou",
+    "Yamabushitake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Reishi",
+   "aliases": [
+    "Lingzhi",
+    "Ganoderma",
+    "Ganoderma lucidum",
+    "Reishi fungus",
+    "Reishi mushroom",
+    "Lacquered bracket",
+    "Varnish shelf",
+    "Hemlock varnish shelf",
+    "Hemlock reishi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cordyceps",
+   "aliases": [
+    "Cordyceps militaris",
+    "Scarlet caterpillar club",
+    "Cordyceps fungus",
+    "Cordyceps mushroom"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chicken of the Woods",
+   "aliases": [
+    "Sulphur shelf",
+    "Chicken mushroom",
+    "Chicken fungus",
+    "Laetiporus",
+    "Laetiporus sulphureus",
+    "Sulfur shelf",
+    "Laetiporus sulfureus",
+    "Chicken of the Woods fungus",
+    "Chicken of the Woods mushroom"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Puffball",
+   "aliases": [
+    "Puffball fungus",
+    "Puffball mushroom"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Giant Puffball",
+   "aliases": [
+    "Calvatia gigantea",
+    "Giant Puffball fungus",
+    "Giant Puffball mushroom"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shaggy Ink Cap",
+   "aliases": [
+    "Shaggy mane",
+    "Lawyer's wig",
+    "Coprinus comatus",
+    "Coprinus",
+    "Shaggy Ink Cap fungus",
+    "Shaggy Ink Cap mushroom"
+   ],
+   "tier": 2,
+   "lore": "As it ripens it dissolves into black ink, which was once used for writing."
+  },
+  {
+   "answer": "Honey Fungus",
+   "aliases": [
+    "Honey mushroom",
+    "Bootlace fungus",
+    "Armillaria",
+    "Chiodini"
+   ],
+   "tier": 2,
+   "lore": "Spreads underground by black 'bootlaces'. Its threads can glow faintly in rotting wood, a light called foxfire."
+  },
+  {
+   "answer": "Stinkhorn",
+   "aliases": [
+    "Common stinkhorn",
+    "Phallus impudicus",
+    "Stinkhorn fungus",
+    "Stinkhorn mushroom"
+   ],
+   "tier": 2,
+   "lore": "Smells of rotting meat, which draws flies to carry off its spores."
+  },
+  {
+   "answer": "Parasol Mushroom",
+   "aliases": [
+    "Parasol",
+    "Macrolepiota procera",
+    "Coulemelle",
+    "Mazza di tamburo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Destroying Angel",
+   "aliases": [
+    "Death angel",
+    "Amanita virosa",
+    "Amanita bisporigera",
+    "Amanita ocreata",
+    "Destroying Angel fungus",
+    "Destroying Angel mushroom"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Liberty Cap",
+   "aliases": [
+    "Psilocybe semilanceata",
+    "Liberty Cap fungus",
+    "Liberty Cap mushroom"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Black Truffle",
+   "aliases": [
+    "Périgord truffle",
+    "Perigord black truffle",
+    "French black truffle",
+    "Tuber melanosporum",
+    "Black Truffle fungus",
+    "Tartufo nero",
+    "Truffe noire",
+    "Tasmanian truffle",
+    "Australian truffle"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Tasmanian truffle",
+      "Australian truffle"
+     ],
+     "line": "Tasmania and Western Australia grow the Périgord truffle by the tonne. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "White Truffle",
+   "aliases": [
+    "Alba truffle",
+    "Piedmont truffle",
+    "Italian white truffle",
+    "Tuber magnatum",
+    "White Truffle fungus",
+    "Tartufo bianco"
+   ],
+   "tier": 2,
+   "lore": "One of the costliest foods on Earth. A single white truffle of about 1.5 kg sold for $330,000 in 2007."
+  },
+  {
+   "answer": "Bolete",
+   "aliases": [
+    "Boletus",
+    "Bolete fungus",
+    "Bolete mushroom"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bracket Fungus",
+   "aliases": [
+    "Bracket",
+    "Polypore",
+    "Shelf fungus",
+    "Conk",
+    "Shelf mushroom"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Penicillium",
+   "aliases": [
+    "Penicillin mould",
+    "Penicillin fungus",
+    "Green mould",
+    "Blue mould",
+    "Penicillium notatum",
+    "Penicillium chrysogenum",
+    "Penicillium rubens",
+    "Penicillin mold",
+    "Green mold",
+    "Blue mold",
+    "Penicillium fungus",
+    "Penicillin",
+    "Penicillins"
+   ],
+   "tier": 2,
+   "lore": "In 1928 a mould spoiled a dish in Alexander Fleming's lab and killed the bacteria around it. That was the start of penicillin."
+  },
+  {
+   "answer": "Baker's Yeast",
+   "aliases": [
+    "Brewer's yeast",
+    "Bread yeast",
+    "Wine yeast",
+    "Ale yeast",
+    "Champagne yeast",
+    "Sake yeast",
+    "Distiller's yeast",
+    "Nutritional yeast",
+    "Dried yeast",
+    "Saccharomyces",
+    "Saccharomyces cerevisiae",
+    "Baker's Yeast fungus"
+   ],
+   "tier": 2,
+   "lore": "The yeast behind bread, beer and wine. In 1996 it became the first organism with a nucleus to have its whole genome read."
+  },
+  {
+   "answer": "Bread Mould",
+   "aliases": [
+    "Black bread mould",
+    "Tempeh mould",
+    "Rhizopus",
+    "Rhizopus stolonifer",
+    "Rhizopus oligosporus",
+    "Bread Mold",
+    "Black bread mold",
+    "Tempeh mold",
+    "Bread Mould fungus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Black Mould",
+   "aliases": [
+    "Toxic black mould",
+    "Stachybotrys",
+    "Stachybotrys chartarum",
+    "Black Mold",
+    "Toxic black mold",
+    "Black Mould fungus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mildew",
+   "aliases": [
+    "Mildew fungus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rust",
+   "aliases": [
+    "Rust fungus",
+    "Rose rust",
+    "Leek rust",
+    "Hollyhock rust",
+    "Mint rust",
+    "Bean rust",
+    "Pear rust",
+    "Plum rust",
+    "Crown rust",
+    "Corn rust",
+    "Common rust",
+    "Fuchsia rust",
+    "Pelargonium rust",
+    "Geranium rust",
+    "Asparagus rust",
+    "Oat rust",
+    "Sunflower rust"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lichen",
+   "aliases": [
+    "Lichen fungus",
+    "Crustose lichen",
+    "Foliose lichen",
+    "Fruticose lichen"
+   ],
+   "tier": 2,
+   "lore": "Not one organism but a partnership: a fungus farming algae or bacteria inside itself."
+  },
+  {
+   "answer": "Turkey Tail",
+   "aliases": [
+    "Trametes versicolor",
+    "Coriolus",
+    "Turkey Tail fungus",
+    "Turkey Tail mushroom"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jelly Ear",
+   "aliases": [
+    "Judas's ear",
+    "Judas ear",
+    "Auricularia auricula-judae",
+    "Jelly Ear fungus",
+    "Jelly Ear mushroom"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Horse Mushroom",
+   "aliases": [
+    "Agaricus arvensis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ink Cap",
+   "aliases": [
+    "Common ink cap",
+    "Inky cap",
+    "Common inky cap",
+    "Tippler's bane",
+    "Coprinopsis atramentaria",
+    "Ink Cap fungus",
+    "Ink Cap mushroom"
+   ],
+   "tier": 3,
+   "lore": "Eaten with alcohol, it can cause sickness and a racing heart, which earned it the name tippler's bane."
+  },
+  {
+   "answer": "Earthstar",
+   "aliases": [
+    "Geastrum",
+    "Earthstar fungus",
+    "Earthstar mushroom"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bird's Nest Fungus",
+   "aliases": [
+    "Bird's nest",
+    "Nidulariaceae"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Witches' Butter",
+   "aliases": [
+    "Witch's butter",
+    "Tremella mesenterica",
+    "Witches' Butter fungus",
+    "Witches' Butter mushroom"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jelly Fungus",
+   "aliases": [
+    "Jelly fungi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Straw Mushroom",
+   "aliases": [
+    "Paddy straw mushroom",
+    "Volvariella volvacea"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Beech Mushroom",
+   "aliases": [
+    "Shimeji",
+    "Bunashimeji",
+    "Hon-shimeji",
+    "Brown beech mushroom",
+    "White beech mushroom",
+    "Hypsizygus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nameko",
+   "aliases": [
+    "Pholiota nameko",
+    "Nameko fungus",
+    "Nameko mushroom"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Black Trumpet",
+   "aliases": [
+    "Horn of plenty",
+    "Trumpet of death",
+    "Trompette de la mort",
+    "Black chanterelle",
+    "Craterellus cornucopioides",
+    "Black Trumpet fungus",
+    "Black Trumpet mushroom"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hedgehog Mushroom",
+   "aliases": [
+    "Hedgehog",
+    "Hedgehog fungus",
+    "Wood hedgehog",
+    "Pied de mouton",
+    "Sweet tooth",
+    "Hydnum repandum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blewit",
+   "aliases": [
+    "Wood blewit",
+    "Field blewit",
+    "Pied bleu",
+    "Lepista nuda",
+    "Blewit fungus",
+    "Blewit mushroom",
+    "Blue legs",
+    "Blue leg",
+    "Blue foot",
+    "Lepista saeva",
+    "Lepista personata",
+    "Clitocybe nuda"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "St George's Mushroom",
+   "aliases": [
+    "St George's",
+    "Calocybe gambosa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shaggy Parasol",
+   "aliases": [
+    "Chlorophyllum rhacodes",
+    "Shaggy Parasol fungus",
+    "Shaggy Parasol mushroom"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saffron Milk Cap",
+   "aliases": [
+    "Red pine mushroom",
+    "Niscalo",
+    "Lactarius deliciosus",
+    "Saffron Milk Cap fungus",
+    "Saffron Milk Cap mushroom",
+    "Rovelló",
+    "Rovellon",
+    "Ryzhik",
+    "Delicious milk cap"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lobster Mushroom",
+   "aliases": [
+    "Hypomyces lactifluorum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cauliflower Fungus",
+   "aliases": [
+    "Wood cauliflower",
+    "Cauliflower mushroom",
+    "Sparassis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Beefsteak Fungus",
+   "aliases": [
+    "Ox tongue",
+    "Fistulina hepatica"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dryad's Saddle",
+   "aliases": [
+    "Pheasant back",
+    "Pheasant's back mushroom",
+    "Polyporus squamosus",
+    "Dryad's Saddle fungus",
+    "Dryad's Saddle mushroom"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bay Bolete",
+   "aliases": [
+    "Imleria badia",
+    "Bay Bolete fungus",
+    "Bay Bolete mushroom"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Slippery Jack",
+   "aliases": [
+    "Suillus",
+    "Suillus luteus",
+    "Slippery Jack fungus",
+    "Slippery Jack mushroom"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Devil's Bolete",
+   "aliases": [
+    "Satan's bolete",
+    "Rubroboletus satanas",
+    "Devil's Bolete fungus",
+    "Devil's Bolete mushroom"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Russula",
+   "aliases": [
+    "Brittlegill",
+    "Russula fungus",
+    "Russula mushroom"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Sickener",
+   "aliases": [
+    "Russula emetica",
+    "The Sickener fungus",
+    "The Sickener mushroom"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Milk Cap",
+   "aliases": [
+    "Lactarius",
+    "Milk Cap fungus",
+    "Milk Cap mushroom",
+    "Lactifluus",
+    "Milky cap"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Amethyst Deceiver",
+   "aliases": [
+    "Laccaria amethystina",
+    "Amethyst Deceiver fungus",
+    "Amethyst Deceiver mushroom"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Velvet Shank",
+   "aliases": [
+    "Velvet foot",
+    "Flammulina velutipes",
+    "Velvet Shank fungus",
+    "Velvet Shank mushroom",
+    "Winter mushroom",
+    "Winter fungus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fairy Ring Champignon",
+   "aliases": [
+    "Fairy ring mushroom",
+    "Scotch bonnet",
+    "Mousseron",
+    "Marasmius oreades",
+    "Fairy Ring Champignon fungus",
+    "Fairy Ring Champignon mushroom",
+    "Fairy ring",
+    "Fairy circle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blusher",
+   "aliases": [
+    "Amanita rubescens",
+    "Blusher fungus",
+    "Blusher mushroom"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Caesar's Mushroom",
+   "aliases": [
+    "Caesar's amanita",
+    "Amanita caesarea",
+    "Ovolo",
+    "Ovolo buono",
+    "Oronge",
+    "Kaiserling"
+   ],
+   "tier": 3,
+   "lore": "Prized in ancient Rome. The emperor Claudius is said to have died from a poisoned dish of his favourite mushrooms."
+  },
+  {
+   "answer": "Panther Cap",
+   "aliases": [
+    "Amanita pantherina",
+    "Panther Cap fungus",
+    "Panther Cap mushroom",
+    "Panther amanita",
+    "Panther mushroom"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Amanita",
+   "aliases": [
+    "Amanita fungus",
+    "Amanita mushroom"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jack-o'-lantern Mushroom",
+   "aliases": [
+    "Jack-o'-lantern",
+    "Omphalotus"
+   ],
+   "tier": 3,
+   "lore": "Its gills glow a faint green in the dark."
+  },
+  {
+   "answer": "Bleeding Tooth Fungus",
+   "aliases": [
+    "Strawberries and cream",
+    "Devil's tooth",
+    "Hydnellum peckii"
+   ],
+   "tier": 3,
+   "lore": "Young caps ooze bright red drops, which is why it is also called strawberries and cream."
+  },
+  {
+   "answer": "Dead Man's Fingers",
+   "aliases": [
+    "Xylaria polymorpha",
+    "Dead Man's Fingers fungus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "King Alfred's Cakes",
+   "aliases": [
+    "Cramp balls",
+    "Daldinia concentrica",
+    "King Alfred's Cakes fungus"
+   ],
+   "tier": 3,
+   "lore": "Named after the legend of the king who let a woman's cakes burn. It looks just like them."
+  },
+  {
+   "answer": "Scarlet Elf Cup",
+   "aliases": [
+    "Scarlet elf cap",
+    "Sarcoscypha",
+    "Scarlet Elf Cup fungus",
+    "Scarlet Elf Cup mushroom",
+    "Ruby elf cup",
+    "Sarcoscypha coccinea",
+    "Sarcoscypha austriaca"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Orange Peel Fungus",
+   "aliases": [
+    "Orange peel",
+    "Aleuria aurantia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coral Fungus",
+   "aliases": [
+    "Clavaria",
+    "Ramaria"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Birch Polypore",
+   "aliases": [
+    "Razor strop",
+    "Birch bracket",
+    "Fomitopsis betulina",
+    "Piptoporus betulinus",
+    "Birch Polypore fungus",
+    "Birch Polypore mushroom"
+   ],
+   "tier": 3,
+   "lore": "Ötzi the Iceman carried pieces of it 5,300 years ago, perhaps as medicine."
+  },
+  {
+   "answer": "Tinder Fungus",
+   "aliases": [
+    "Hoof fungus",
+    "Amadou",
+    "Tinder conk",
+    "Fomes fomentarius",
+    "Tinder polypore",
+    "Horse's hoof fungus",
+    "Horse hoof fungus",
+    "Ice man fungus"
+   ],
+   "tier": 3,
+   "lore": "Used for thousands of years to start fires and carry embers. Ötzi the Iceman had some in his kit."
+  },
+  {
+   "answer": "Chaga",
+   "aliases": [
+    "Inonotus obliquus",
+    "Clinker polypore",
+    "Chaga fungus",
+    "Chaga mushroom"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sulphur Tuft",
+   "aliases": [
+    "Hypholoma fasciculare",
+    "Sulfur Tuft",
+    "Sulphur Tuft fungus",
+    "Sulphur Tuft mushroom"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Deadly Webcap",
+   "aliases": [
+    "Cortinarius rubellus",
+    "Deadly Webcap fungus",
+    "Deadly Webcap mushroom"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "False Morel",
+   "aliases": [
+    "Brain mushroom",
+    "Beefsteak morel",
+    "Gyromitra",
+    "Gyromitra esculenta",
+    "False Morel fungus",
+    "False Morel mushroom"
+   ],
+   "tier": 3,
+   "lore": "Looks like a morel, but contains a toxin that the body turns into a chemical used in rocket fuel."
+  },
+  {
+   "answer": "Earthball",
+   "aliases": [
+    "Common earthball",
+    "Scleroderma citrinum",
+    "Earthball fungus",
+    "Earthball mushroom",
+    "Pigskin poison puffball",
+    "Poison puffball"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Summer Truffle",
+   "aliases": [
+    "Black summer truffle",
+    "Tuber aestivum",
+    "Summer Truffle fungus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Psilocybe cubensis",
+   "aliases": [
+    "Golden teacher",
+    "Cubensis",
+    "Psilocybe cubensis fungus",
+    "Psilocybe cubensis mushroom",
+    "Gold top",
+    "Gold tops",
+    "Golden top",
+    "Golden tops"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ergot",
+   "aliases": [
+    "Claviceps",
+    "Claviceps purpurea",
+    "Ergot fungus"
+   ],
+   "tier": 3,
+   "lore": "A grain fungus behind outbreaks of madness and gangrene in the Middle Ages. LSD was first made from it in 1938."
+  },
+  {
+   "answer": "Smut",
+   "aliases": [
+    "Ustilago",
+    "Smut fungus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Corn Smut",
+   "aliases": [
+    "Huitlacoche",
+    "Cuitlacoche",
+    "Maize smut",
+    "Mexican truffle",
+    "Ustilago maydis",
+    "Corn Smut fungus"
+   ],
+   "tier": 3,
+   "lore": "A maize disease in most places, but in Mexico a delicacy called huitlacoche."
+  },
+  {
+   "answer": "Wheat Rust",
+   "aliases": [
+    "Stem rust",
+    "Black stem rust",
+    "Wheat stem rust",
+    "Puccinia graminis",
+    "Puccinia",
+    "Wheat Rust fungus",
+    "Ug99"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grey Mould",
+   "aliases": [
+    "Botrytis",
+    "Botrytis cinerea",
+    "Noble rot",
+    "Gray Mold",
+    "Grey Mould fungus"
+   ],
+   "tier": 3,
+   "lore": "On ripe grapes it is called noble rot, which shrivels them into the sweet wines of Sauternes and Tokaji."
+  },
+  {
+   "answer": "Powdery Mildew",
+   "aliases": [
+    "Erysiphe",
+    "Powdery Mildew fungus",
+    "Oidium",
+    "Rose mildew",
+    "Oak mildew",
+    "Apple mildew",
+    "American gooseberry mildew",
+    "Podosphaera",
+    "Golovinomyces"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aspergillus",
+   "aliases": [
+    "Aspergillus fungus",
+    "Aspergillosis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Koji",
+   "aliases": [
+    "Koji mould",
+    "Aspergillus oryzae",
+    "Koji mold",
+    "Koji fungus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Candida",
+   "aliases": [
+    "Thrush",
+    "Yeast infection",
+    "Candida albicans",
+    "Candida fungus",
+    "Candidiasis",
+    "Oral thrush"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Athlete's Foot Fungus",
+   "aliases": [
+    "Athlete's foot",
+    "Tinea",
+    "Ringworm",
+    "Ringworm fungus",
+    "Jock itch",
+    "Nail fungus",
+    "Toenail fungus",
+    "Onychomycosis",
+    "Trichophyton",
+    "Dermatophyte",
+    "Tinea pedis",
+    "Fungal nail infection",
+    "Microsporum",
+    "Epidermophyton"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chytrid",
+   "aliases": [
+    "Chytrid fungus",
+    "Bd",
+    "Batrachochytrium",
+    "Batrachochytrium dendrobatidis",
+    "Chytridiomycota",
+    "Chytridiomycete",
+    "Chytridiomycosis",
+    "Amphibian chytrid"
+   ],
+   "tier": 3,
+   "lore": "Has helped wipe out about 90 species of frogs and other amphibians, the worst toll of any wildlife disease on record."
+  },
+  {
+   "answer": "Dutch Elm Disease",
+   "aliases": [
+    "Dutch elm fungus",
+    "Ophiostoma",
+    "Dutch Elm Disease fungus"
+   ],
+   "tier": 3,
+   "lore": "Spread by bark beetles, it killed about 25 million of Britain's elms from the late 1960s."
+  },
+  {
+   "answer": "Ash Dieback",
+   "aliases": [
+    "Chalara",
+    "Chalara ash dieback",
+    "Hymenoscyphus fraxineus",
+    "Ash Dieback fungus"
+   ],
+   "tier": 3,
+   "lore": "Found in Britain in 2012, it is expected to kill most of the country's ash trees."
+  },
+  {
+   "answer": "Zombie-ant Fungus",
+   "aliases": [
+    "Zombie fungus",
+    "Ophiocordyceps",
+    "Ophiocordyceps unilateralis"
+   ],
+   "tier": 3,
+   "lore": "It takes over an ant, makes it climb and clamp its jaws onto a leaf, then grows a stalk out of its head."
+  },
+  {
+   "answer": "Blue Cheese Mould",
+   "aliases": [
+    "Penicillium roqueforti",
+    "Roquefort mould",
+    "Stilton mould",
+    "Blue Cheese Mold",
+    "Roquefort mold",
+    "Stilton mold",
+    "Blue Cheese Mould fungus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dry Rot",
+   "aliases": [
+    "Dry rot fungus",
+    "Serpula lacrymans"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Reindeer Lichen",
+   "aliases": [
+    "Reindeer moss",
+    "Caribou moss",
+    "Cladonia rangiferina",
+    "Reindeer Lichen fungus"
+   ],
+   "tier": 3,
+   "lore": "Despite its other name, reindeer moss, it is a lichen, and a winter staple for reindeer."
+  },
+  {
+   "answer": "Old Man's Beard",
+   "aliases": [
+    "Beard lichen",
+    "Usnea",
+    "Old Man's Beard fungus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Agaricus",
+   "aliases": [
+    "Agaricus fungus",
+    "Agaricus mushroom"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gilled Mushroom",
+   "aliases": [
+    "Agaric",
+    "Agaricales",
+    "Gill fungus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sac Fungus",
+   "aliases": [
+    "Sac fungi",
+    "Ascomycete",
+    "Ascomycetes",
+    "Ascomycota"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Club Fungus",
+   "aliases": [
+    "Club fungi",
+    "Basidiomycete",
+    "Basidiomycetes",
+    "Basidiomycota"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cup Fungus",
+   "aliases": [
+    "Cup fungi",
+    "Elf cup",
+    "Peziza"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tooth Fungus",
+   "aliases": [
+    "Tooth fungi",
+    "Toothed fungus",
+    "Hydnoid fungus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mycorrhizal Fungus",
+   "aliases": [
+    "Mycorrhiza",
+    "Mycorrhizae",
+    "Mycorrhizas",
+    "Mycorrhizal fungi",
+    "Arbuscular mycorrhiza",
+    "Glomeromycota",
+    "Wood wide web"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Wood wide web"
+     ],
+     "line": "The network under the forest is mycorrhizal fungus with a pun for a name. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Webcap",
+   "aliases": [
+    "Cortinarius",
+    "Webcap fungus",
+    "Webcap mushroom"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Waxcap",
+   "aliases": [
+    "Hygrocybe",
+    "Waxcap fungus",
+    "Waxcap mushroom"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pink Oyster",
+   "aliases": [
+    "Pleurotus djamor",
+    "Pink Oyster fungus",
+    "Pink Oyster mushroom"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Golden Oyster",
+   "aliases": [
+    "Pleurotus citrinopileatus",
+    "Golden Oyster fungus",
+    "Golden Oyster mushroom"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Black Morel",
+   "aliases": [
+    "Morchella elata",
+    "Black Morel fungus",
+    "Black Morel mushroom"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Yellow Morel",
+   "aliases": [
+    "Common morel",
+    "Morchella esculenta",
+    "Yellow Morel fungus",
+    "Yellow Morel mushroom"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Burgundy Truffle",
+   "aliases": [
+    "Tuber uncinatum",
+    "Burgundy Truffle fungus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Desert Truffle",
+   "aliases": [
+    "Terfezia",
+    "Kama",
+    "Desert Truffle fungus",
+    "Kalahari truffle",
+    "Kalaharituber",
+    "Terfez",
+    "Terfas",
+    "Tirmania"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Trumpet Chanterelle",
+   "aliases": [
+    "Winter chanterelle",
+    "Yellowfoot",
+    "Funnel chanterelle",
+    "Craterellus tubaeformis",
+    "Trumpet Chanterelle fungus",
+    "Trumpet Chanterelle mushroom"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "False Chanterelle",
+   "aliases": [
+    "Hygrophoropsis aurantiaca",
+    "False Chanterelle fungus",
+    "False Chanterelle mushroom"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Birch Bolete",
+   "aliases": [
+    "Brown birch bolete",
+    "Scaber stalk",
+    "Leccinum",
+    "Birch Bolete fungus",
+    "Birch Bolete mushroom"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Orange Birch Bolete",
+   "aliases": [
+    "Leccinum versipelle",
+    "Orange Birch Bolete fungus",
+    "Orange Birch Bolete mushroom"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Charcoal Burner",
+   "aliases": [
+    "Russula cyanoxantha",
+    "Charcoal Burner fungus",
+    "Charcoal Burner mushroom"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Deceiver",
+   "aliases": [
+    "Laccaria laccata",
+    "Deceiver fungus",
+    "Deceiver mushroom",
+    "Laccaria"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Clouded Agaric",
+   "aliases": [
+    "Clouded funnel",
+    "Clitocybe nebularis",
+    "Clouded Agaric fungus",
+    "Clouded Agaric mushroom"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Trooping Funnel",
+   "aliases": [
+    "Monk's head",
+    "Infundibulicybe geotropa",
+    "Trooping Funnel fungus",
+    "Trooping Funnel mushroom"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Grisette",
+   "aliases": [
+    "Amanita vaginata",
+    "Grisette fungus",
+    "Grisette mushroom"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tawny Grisette",
+   "aliases": [
+    "Amanita fulva",
+    "Tawny Grisette fungus",
+    "Tawny Grisette mushroom"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "False Death Cap",
+   "aliases": [
+    "Citron amanita",
+    "Amanita citrina",
+    "False Death Cap fungus",
+    "False Death Cap mushroom"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ghost Fungus",
+   "aliases": [
+    "Omphalotus nidiformis",
+    "Ghost mushroom",
+    "Ghost mushrooms"
+   ],
+   "tier": 4,
+   "lore": "An Australian mushroom that glows pale green at night."
+  },
+  {
+   "answer": "Indigo Milk Cap",
+   "aliases": [
+    "Blue milk cap",
+    "Lactarius indigo",
+    "Indigo Milk Cap fungus",
+    "Indigo Milk Cap mushroom"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Veiled Lady",
+   "aliases": [
+    "Bamboo fungus",
+    "Bamboo pith",
+    "Long net stinkhorn",
+    "Phallus indusiatus",
+    "Veiled Lady fungus",
+    "Veiled Lady mushroom"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Octopus Stinkhorn",
+   "aliases": [
+    "Devil's fingers",
+    "Clathrus archeri",
+    "Octopus Stinkhorn fungus",
+    "Octopus Stinkhorn mushroom"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Basket Stinkhorn",
+   "aliases": [
+    "Latticed stinkhorn",
+    "Red cage",
+    "Clathrus ruber",
+    "Basket Stinkhorn fungus",
+    "Basket Stinkhorn mushroom"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Candlesnuff Fungus",
+   "aliases": [
+    "Candlesnuff",
+    "Stag's horn fungus",
+    "Xylaria hypoxylon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Earth Tongue",
+   "aliases": [
+    "Geoglossum",
+    "Earth Tongue fungus",
+    "Earth Tongue mushroom"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Yellow Brain",
+   "aliases": [
+    "Golden jelly fungus",
+    "Yellow brain fungus",
+    "Yellow Brain mushroom"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Snow Fungus",
+   "aliases": [
+    "Silver ear",
+    "White jelly fungus",
+    "Yin er",
+    "Tremella fuciformis",
+    "Tremella",
+    "White fungus",
+    "Bai mu er",
+    "Silver ear fungus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Artist's Bracket",
+   "aliases": [
+    "Artist's conk",
+    "Ganoderma applanatum",
+    "Artist's Bracket fungus",
+    "Artist's Bracket mushroom"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Giant Polypore",
+   "aliases": [
+    "Black-staining polypore",
+    "Meripilus giganteus",
+    "Meripilus",
+    "Giant Polypore fungus",
+    "Giant Polypore mushroom"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Porcelain Fungus",
+   "aliases": [
+    "Porcelain mushroom",
+    "Poached egg fungus",
+    "Mucidula mucida",
+    "Oudemansiella mucida"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Deer Mushroom",
+   "aliases": [
+    "Deer shield",
+    "Fawn mushroom",
+    "Pluteus cervinus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Brick Cap",
+   "aliases": [
+    "Brick tuft",
+    "Hypholoma lateritium",
+    "Brick Cap fungus",
+    "Brick Cap mushroom"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fool's Webcap",
+   "aliases": [
+    "Cortinarius orellanus",
+    "Fool's Webcap fungus",
+    "Fool's Webcap mushroom"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Funeral Bell",
+   "aliases": [
+    "Deadly galerina",
+    "Autumn galerina",
+    "Deadly skullcap",
+    "Autumn skullcap",
+    "Galerina",
+    "Galerina marginata",
+    "Funeral Bell fungus",
+    "Funeral Bell mushroom"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fool's Funnel",
+   "aliases": [
+    "Ivory funnel",
+    "Clitocybe rivulosa",
+    "Clitocybe dealbata",
+    "Fool's Funnel fungus",
+    "Fool's Funnel mushroom"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Yellow Stainer",
+   "aliases": [
+    "Agaricus xanthodermus",
+    "Yellow Stainer fungus",
+    "Yellow Stainer mushroom"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Common Puffball",
+   "aliases": [
+    "Warted puffball",
+    "Devil's snuff-box",
+    "Lycoperdon perlatum",
+    "Common Puffball fungus",
+    "Common Puffball mushroom"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Brown Roll-rim",
+   "aliases": [
+    "Poison pax",
+    "Paxillus involutus",
+    "Brown Roll-rim fungus",
+    "Brown Roll-rim mushroom"
+   ],
+   "tier": 4,
+   "lore": "Once eaten widely in Europe, until it was found that eating it over the years can trigger a deadly reaction."
+  },
+  {
+   "answer": "Split Gill",
+   "aliases": [
+    "Schizophyllum",
+    "Schizophyllum commune",
+    "Split Gill fungus",
+    "Split Gill mushroom"
+   ],
+   "tier": 4,
+   "lore": "Has thousands of sexes, more than 20,000 by most counts, so almost any two can mate."
+  },
+  {
+   "answer": "Magpie Inkcap",
+   "aliases": [
+    "Coprinopsis picacea",
+    "Magpie Inkcap fungus",
+    "Magpie Inkcap mushroom"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bonnet",
+   "aliases": [
+    "Mycena",
+    "Bonnet fungus",
+    "Bonnet mushroom"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Wine Cap",
+   "aliases": [
+    "King stropharia",
+    "Garden giant",
+    "Burgundy mushroom",
+    "Stropharia rugosoannulata",
+    "Wine Cap fungus",
+    "Wine Cap mushroom"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pioppino",
+   "aliases": [
+    "Black poplar mushroom",
+    "Velvet pioppino",
+    "Cyclocybe aegerita",
+    "Pioppino fungus",
+    "Pioppino mushroom",
+    "Poplar fieldcap",
+    "Poplar mushroom",
+    "Agrocybe aegerita"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Prince",
+   "aliases": [
+    "Agaricus augustus",
+    "The Prince fungus",
+    "The Prince mushroom"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Termite Mushroom",
+   "aliases": [
+    "Termitomyces",
+    "Termitomyces titanicus",
+    "Jizong",
+    "Omajowa",
+    "Omajova",
+    "Termitomyces schimperi",
+    "Termite fungus"
+   ],
+   "tier": 4,
+   "lore": "Farmed by termites in their mounds. One African kind can grow a cap a metre across, the largest of any edible mushroom."
+  },
+  {
+   "answer": "Camembert Mould",
+   "aliases": [
+    "Penicillium camemberti",
+    "Brie mould",
+    "White cheese mould",
+    "Camembert Mold",
+    "Brie mold",
+    "White cheese mold",
+    "Camembert Mould fungus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lager Yeast",
+   "aliases": [
+    "Saccharomyces pastorianus",
+    "Bottom-fermenting yeast",
+    "Lager Yeast fungus"
+   ],
+   "tier": 4,
+   "lore": "A hybrid of ale yeast and a wild cousin, which was tracked down in 2011 living on southern beech trees in Patagonia."
+  },
+  {
+   "answer": "Brettanomyces",
+   "aliases": [
+    "Brett",
+    "Brettanomyces fungus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Neurospora",
+   "aliases": [
+    "Red bread mould",
+    "Neurospora crassa",
+    "Red bread mold",
+    "Neurospora fungus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Trichoderma",
+   "aliases": [
+    "Trichoderma fungus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Alternaria",
+   "aliases": [
+    "Alternaria fungus",
+    "Early blight",
+    "Alternaria solani"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cladosporium",
+   "aliases": [
+    "Cladosporium fungus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mucor",
+   "aliases": [
+    "Pin mould",
+    "Mucormycosis",
+    "Mucorales",
+    "Pin mold",
+    "Mucor fungus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cryptococcus",
+   "aliases": [
+    "Cryptococcus fungus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Candida auris",
+   "aliases": [
+    "Candida auris fungus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Caterpillar Fungus",
+   "aliases": [
+    "Yartsa gunbu",
+    "Himalayan Viagra",
+    "Keera jadi",
+    "Ophiocordyceps sinensis",
+    "Cordyceps sinensis",
+    "Yarsagumba",
+    "Yarchagumba",
+    "Dong chong xia cao"
+   ],
+   "tier": 4,
+   "lore": "Grows out of caterpillars in Himalayan meadows, and has sold for more than its weight in gold."
+  },
+  {
+   "answer": "Sooty Mould",
+   "aliases": [
+    "Sooty Mold",
+    "Sooty Mould fungus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Coffee Rust",
+   "aliases": [
+    "Coffee leaf rust",
+    "Hemileia vastatrix",
+    "Coffee Rust fungus"
+   ],
+   "tier": 4,
+   "lore": "Wiped out the coffee farms of Ceylon in the 1870s, so the island turned to growing tea instead."
+  },
+  {
+   "answer": "Cedar-apple Rust",
+   "aliases": [
+    "Gymnosporangium",
+    "Cedar-apple Rust fungus",
+    "Cedar rust",
+    "Juniper rust"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fusarium",
+   "aliases": [
+    "Fusarium wilt",
+    "Panama disease",
+    "Fusarium fungus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Chestnut Blight",
+   "aliases": [
+    "Cryphonectria parasitica",
+    "Chestnut Blight fungus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Black Spot",
+   "aliases": [
+    "Rose black spot",
+    "Diplocarpon rosae",
+    "Black Spot fungus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "White-nose Syndrome",
+   "aliases": [
+    "White-nose fungus",
+    "Pseudogymnoascus destructans",
+    "White-nose Syndrome fungus",
+    "Geomyces destructans",
+    "Pseudogymnoascus"
+   ],
+   "tier": 4,
+   "lore": "Has killed millions of North American bats since it was found in New York in 2006."
+  },
+  {
+   "answer": "Wet Rot",
+   "aliases": [
+    "Cellar fungus",
+    "Coniophora puteana",
+    "Wet Rot fungus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Armillaria ostoyae",
+   "aliases": [
+    "Humongous fungus",
+    "Dark honey fungus",
+    "Armillaria ostoyae fungus",
+    "Armillaria ostoyae mushroom"
+   ],
+   "tier": 4,
+   "lore": "One in Oregon's Malheur National Forest covers almost 10 square kilometres, making it one of the largest living things on Earth."
+  },
+  {
+   "answer": "Cladonia",
+   "aliases": [
+    "Cladonia fungus",
+    "Devil's matchsticks",
+    "Matchstick lichen"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Iceland Moss",
+   "aliases": [
+    "Iceland lichen",
+    "Cetraria islandica",
+    "Iceland Moss fungus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Oakmoss",
+   "aliases": [
+    "Evernia prunastri",
+    "Oakmoss fungus",
+    "Evernia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Map Lichen",
+   "aliases": [
+    "Rhizocarpon geographicum",
+    "Map Lichen fungus"
+   ],
+   "tier": 4,
+   "lore": "Grows so slowly on rocks that it is used to date when glaciers retreated."
+  },
+  {
+   "answer": "British Soldier Lichen",
+   "aliases": [
+    "British soldiers",
+    "Cladonia cristatella",
+    "British Soldier Lichen fungus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pixie Cup Lichen",
+   "aliases": [
+    "Pixie cups",
+    "Pixie cup",
+    "Cup lichen",
+    "Pixie Cup Lichen fungus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tree Lungwort",
+   "aliases": [
+    "Lungwort",
+    "Lungwort lichen",
+    "Lung lichen",
+    "Lobaria pulmonaria",
+    "Tree Lungwort fungus",
+    "Lobaria"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rock Tripe",
+   "aliases": [
+    "Umbilicaria",
+    "Rock Tripe fungus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sunburst Lichen",
+   "aliases": [
+    "Common orange lichen",
+    "Yellow scale",
+    "Xanthoria",
+    "Xanthoria parietina",
+    "Sunburst Lichen fungus",
+    "Orange lichen",
+    "Yellow wall lichen",
+    "Golden shield lichen",
+    "Maritime sunburst lichen"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Milky Mushroom",
+   "aliases": [
+    "Milky white mushroom",
+    "Calocybe indica"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Blue Oyster",
+   "aliases": [
+    "Blue Oyster fungus",
+    "Blue Oyster mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Phoenix Oyster",
+   "aliases": [
+    "Indian oyster",
+    "Pleurotus pulmonarius",
+    "Phoenix Oyster fungus",
+    "Phoenix Oyster mushroom",
+    "Lung oyster"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Abalone Mushroom",
+   "aliases": [
+    "Pleurotus cystidiosus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Angel Wings",
+   "aliases": [
+    "Pleurocybella porrigens",
+    "Angel Wings fungus",
+    "Angel Wings mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Common Funnel",
+   "aliases": [
+    "Clitocybe gibba",
+    "Common Funnel fungus",
+    "Common Funnel mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dapperling",
+   "aliases": [
+    "Lepiota",
+    "Dapperling fungus",
+    "Dapperling mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Deadly Dapperling",
+   "aliases": [
+    "Lepiota brunneoincarnata",
+    "Deadly Dapperling fungus",
+    "Deadly Dapperling mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Plantpot Dapperling",
+   "aliases": [
+    "Flowerpot parasol",
+    "Yellow houseplant mushroom",
+    "Houseplant mushroom",
+    "Leucocoprinus birnbaumii",
+    "Plantpot Dapperling fungus",
+    "Plantpot Dapperling mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Green-spored Parasol",
+   "aliases": [
+    "False parasol",
+    "Vomiter",
+    "Chlorophyllum molybdites",
+    "Green-spored Parasol fungus",
+    "Green-spored Parasol mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Conecap",
+   "aliases": [
+    "Conocybe",
+    "Dunce cap",
+    "Milky conecap",
+    "Conocybe apala",
+    "Conecap fungus",
+    "Conecap mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Brown Mottlegill",
+   "aliases": [
+    "Mower's mushroom",
+    "Lawnmower's mushroom",
+    "Haymaker's mushroom",
+    "Panaeolina foenisecii",
+    "Panaeolus foenisecii",
+    "Brown Mottlegill fungus",
+    "Brown Mottlegill mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Poison Pie",
+   "aliases": [
+    "Hebeloma crustuliniforme",
+    "Poison Pie fungus",
+    "Poison Pie mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fibrecap",
+   "aliases": [
+    "Fibercap",
+    "Inocybe",
+    "Fibrecap fungus",
+    "Fibrecap mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Poison Fire Coral",
+   "aliases": [
+    "Podostroma cornu-damae",
+    "Trichoderma cornu-damae",
+    "Poison Fire Coral fungus",
+    "Poison Fire Coral mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Stump Puffball",
+   "aliases": [
+    "Apioperdon pyriforme",
+    "Stump Puffball fungus",
+    "Stump Puffball mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pestle Puffball",
+   "aliases": [
+    "Lycoperdon excipuliforme",
+    "Pestle Puffball fungus",
+    "Pestle Puffball mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Terracotta Hedgehog",
+   "aliases": [
+    "Hydnum rufescens",
+    "Terracotta Hedgehog fungus",
+    "Terracotta Hedgehog mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hawk Wing",
+   "aliases": [
+    "Shingled hedgehog",
+    "Scaly tooth",
+    "Sarcodon imbricatus",
+    "Hawk Wing fungus",
+    "Hawk Wing mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dog Stinkhorn",
+   "aliases": [
+    "Mutinus caninus",
+    "Dog Stinkhorn fungus",
+    "Dog Stinkhorn mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Agarikon",
+   "aliases": [
+    "Laricifomes officinalis",
+    "Agarikon fungus",
+    "Agarikon mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shaggy Bracket",
+   "aliases": [
+    "Inonotus hispidus",
+    "Shaggy Bracket fungus",
+    "Shaggy Bracket mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Blushing Bracket",
+   "aliases": [
+    "Daedaleopsis confragosa",
+    "Blushing Bracket fungus",
+    "Blushing Bracket mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Oak Mazegill",
+   "aliases": [
+    "Daedalea quercina",
+    "Oak Mazegill fungus",
+    "Oak Mazegill mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hairy Curtain Crust",
+   "aliases": [
+    "Stereum",
+    "Stereum hirsutum",
+    "Hairy Curtain Crust fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Crust Fungus",
+   "aliases": [
+    "Crust fungi",
+    "Corticioid fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tripe Fungus",
+   "aliases": [
+    "Auricularia mesenterica"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yellow Stagshorn",
+   "aliases": [
+    "Calocera viscosa",
+    "Yellow Stagshorn fungus",
+    "Yellow Stagshorn mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Green Elfcup",
+   "aliases": [
+    "Green wood cup",
+    "Chlorociboria",
+    "Green Elfcup fungus",
+    "Green Elfcup mushroom"
+   ],
+   "tier": 5,
+   "lore": "The blue-green wood it stains was prized for the inlaid boxes known as Tunbridge ware."
+  },
+  {
+   "answer": "Lemon Disco",
+   "aliases": [
+    "Bisporella citrina",
+    "Calycina citrina",
+    "Lemon Disco fungus",
+    "Lemon Disco mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Elfin Saddle",
+   "aliases": [
+    "Helvella",
+    "Elfin Saddle fungus",
+    "Elfin Saddle mushroom",
+    "White saddle",
+    "Black saddle",
+    "Helvella crispa",
+    "Helvella lacunosa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bitter Oyster",
+   "aliases": [
+    "Panellus stipticus",
+    "Bitter Oyster fungus",
+    "Bitter Oyster mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bleeding Bonnet",
+   "aliases": [
+    "Mycena haematopus",
+    "Bleeding Bonnet fungus",
+    "Bleeding Bonnet mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lilac Bonnet",
+   "aliases": [
+    "Mycena pura",
+    "Lilac Bonnet fungus",
+    "Lilac Bonnet mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fairy Inkcap",
+   "aliases": [
+    "Fairies' bonnets",
+    "Coprinellus disseminatus",
+    "Fairy Inkcap fungus",
+    "Fairy Inkcap mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Glistening Inkcap",
+   "aliases": [
+    "Mica cap",
+    "Coprinellus micaceus",
+    "Glistening Inkcap fungus",
+    "Glistening Inkcap mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shaggy Scalycap",
+   "aliases": [
+    "Pholiota squarrosa",
+    "Shaggy Scalycap fungus",
+    "Shaggy Scalycap mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sheathed Woodtuft",
+   "aliases": [
+    "Kuehneromyces mutabilis",
+    "Sheathed Woodtuft fungus",
+    "Sheathed Woodtuft mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rooting Shank",
+   "aliases": [
+    "Hymenopellis radicata",
+    "Rooting Shank fungus",
+    "Rooting Shank mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Weeping Widow",
+   "aliases": [
+    "Lacrymaria lacrymabunda",
+    "Weeping Widow fungus",
+    "Weeping Widow mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wood Mushroom",
+   "aliases": [
+    "Agaricus sylvicola"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Almond Mushroom",
+   "aliases": [
+    "Agaricus subrufescens",
+    "Agaricus blazei",
+    "Himematsutake",
+    "Royal sun agaricus",
+    "Sun mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bear's Head Tooth",
+   "aliases": [
+    "Hericium americanum",
+    "Bear's Head Tooth fungus",
+    "Bear's Head Tooth mushroom",
+    "Bear's head",
+    "Bear's head fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Coral Tooth",
+   "aliases": [
+    "Hericium coralloides",
+    "Coral Tooth fungus",
+    "Coral Tooth mushroom",
+    "Comb tooth",
+    "Comb tooth fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Larch Bolete",
+   "aliases": [
+    "Suillus grevillei",
+    "Larch Bolete fungus",
+    "Larch Bolete mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Old Man of the Woods",
+   "aliases": [
+    "Strobilomyces",
+    "Strobilomyces strobilaceus",
+    "Old Man of the Woods fungus",
+    "Old Man of the Woods mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bitter Bolete",
+   "aliases": [
+    "Tylopilus felleus",
+    "Bitter Bolete fungus",
+    "Bitter Bolete mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Scarletina Bolete",
+   "aliases": [
+    "Neoboletus luridiformis",
+    "Boletus luridiformis",
+    "Scarletina Bolete fungus",
+    "Scarletina Bolete mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cinnabar Chanterelle",
+   "aliases": [
+    "Cantharellus cinnabarinus",
+    "Cinnabar Chanterelle fungus",
+    "Cinnabar Chanterelle mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Candy Cap",
+   "aliases": [
+    "Lactarius rubidus",
+    "Candy Cap fungus",
+    "Candy Cap mushroom"
+   ],
+   "tier": 5,
+   "lore": "Smells so strongly of maple syrup that it is used to flavour biscuits and ice cream."
+  },
+  {
+   "answer": "Shrimp of the Woods",
+   "aliases": [
+    "Aborted entoloma",
+    "Entoloma abortivum",
+    "Shrimp of the Woods fungus",
+    "Shrimp of the Woods mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fried Chicken Mushroom",
+   "aliases": [
+    "Lyophyllum decastes"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pink Waxcap",
+   "aliases": [
+    "Ballerina waxcap",
+    "Ballerina",
+    "Porpolomopsis calyptriformis",
+    "Pink Waxcap fungus",
+    "Pink Waxcap mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Parrot Waxcap",
+   "aliases": [
+    "Gliophorus psittacinus",
+    "Hygrocybe psittacina",
+    "Parrot Waxcap fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Scarlet Waxcap",
+   "aliases": [
+    "Hygrocybe coccinea",
+    "Scarlet Waxcap fungus",
+    "Scarlet Waxcap mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sky-blue Mushroom",
+   "aliases": [
+    "Werewere-kokako",
+    "Blue pinkgill",
+    "Entoloma hochstetteri"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Darwin's Fungus",
+   "aliases": [
+    "Cyttaria",
+    "Cyttaria darwinii",
+    "Llao llao",
+    "Pan de indio"
+   ],
+   "tier": 5,
+   "lore": "Charles Darwin found it in Tierra del Fuego on the voyage of the Beagle, and noted that the people there ate it raw."
+  },
+  {
+   "answer": "Chinese Truffle",
+   "aliases": [
+    "Tuber indicum",
+    "Chinese Truffle fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Oregon Truffle",
+   "aliases": [
+    "Oregon white truffle",
+    "Oregon Truffle fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bianchetto Truffle",
+   "aliases": [
+    "Bianchetto",
+    "Whitish truffle",
+    "Tuber borchii",
+    "Bianchetto Truffle fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pecan Truffle",
+   "aliases": [
+    "Tuber lyonii",
+    "Pecan Truffle fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "False Truffle",
+   "aliases": [
+    "Hart's truffle",
+    "Elaphomyces",
+    "Rhizopogon",
+    "False Truffle fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fission Yeast",
+   "aliases": [
+    "Schizosaccharomyces pombe",
+    "Fission Yeast fungus",
+    "Schizosaccharomyces"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Saccharomyces eubayanus",
+   "aliases": [
+    "Saccharomyces eubayanus fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Saccharomyces boulardii",
+   "aliases": [
+    "Boulardii",
+    "Saccharomyces boulardii fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Torula Yeast",
+   "aliases": [
+    "Torula",
+    "Candida utilis",
+    "Cyberlindnera jadinii",
+    "Torula Yeast fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pichia",
+   "aliases": [
+    "Pichia pastoris",
+    "Komagataella",
+    "Pichia fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aspergillus flavus",
+   "aliases": [
+    "Aspergillus flavus fungus"
+   ],
+   "tier": 5,
+   "lore": "Some have blamed it for the legendary curse on those who opened Tutankhamun's tomb."
+  },
+  {
+   "answer": "Aspergillus niger",
+   "aliases": [
+    "Aspergillus niger fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aspergillus fumigatus",
+   "aliases": [
+    "Aspergillus fumigatus fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Valley Fever Fungus",
+   "aliases": [
+    "Coccidioides",
+    "Valley fever",
+    "Coccidioidomycosis",
+    "Coccidioides immitis",
+    "Coccidioides posadasii"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Histoplasma",
+   "aliases": [
+    "Histoplasmosis",
+    "Histoplasma fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pneumocystis",
+   "aliases": [
+    "Pneumocystis jirovecii",
+    "Pneumocystis fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sporothrix",
+   "aliases": [
+    "Sporotrichosis",
+    "Rose gardener's disease",
+    "Sporothrix fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Malassezia",
+   "aliases": [
+    "Dandruff fungus",
+    "Malassezia fungus",
+    "Tinea versicolor",
+    "Pityriasis versicolor"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zygomycete",
+   "aliases": [
+    "Zygomycota",
+    "Zygomycetes",
+    "Zygomycete fungus",
+    "Mucoromycota"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Microsporidia",
+   "aliases": [
+    "Microsporidian",
+    "Nosema",
+    "Microsporidia fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pilobolus",
+   "aliases": [
+    "Hat thrower",
+    "Hat thrower fungus",
+    "Pilobolus crystallinus",
+    "Pilobolus fungus"
+   ],
+   "tier": 5,
+   "lore": "It grows on dung and fires its spore caps off at up to 20,000 g, one of the fastest accelerations in nature."
+  },
+  {
+   "answer": "Artillery Fungus",
+   "aliases": [
+    "Sphaerobolus",
+    "Shotgun fungus",
+    "Cannonball fungus",
+    "Sphaerobolus stellatus"
+   ],
+   "tier": 5,
+   "lore": "Fires its spore balls several metres, leaving tar-like spots on houses and cars that are very hard to clean off."
+  },
+  {
+   "answer": "Massospora",
+   "aliases": [
+    "Cicada fungus",
+    "Massospora cicadina",
+    "Massospora fungus"
+   ],
+   "tier": 5,
+   "lore": "Infects cicadas, eats away their rear ends and doses them with drugs, so they keep on flying and trying to mate."
+  },
+  {
+   "answer": "Entomophthora",
+   "aliases": [
+    "Zombie fly fungus",
+    "Entomophthora muscae",
+    "Entomophthora fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Beauveria",
+   "aliases": [
+    "White muscardine",
+    "Beauveria bassiana",
+    "Beauveria fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Metarhizium",
+   "aliases": [
+    "Green muscardine",
+    "Metarhizium fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vegetable Caterpillar",
+   "aliases": [
+    "Awheto",
+    "Ophiocordyceps robertsii",
+    "Cordyceps robertsii",
+    "Vegetable Caterpillar fungus"
+   ],
+   "tier": 5,
+   "lore": "A New Zealand caterpillar taken over by a fungus. Māori burned it to make pigment for tā moko tattoos."
+  },
+  {
+   "answer": "Snake Fungal Disease",
+   "aliases": [
+    "Ophidiomyces",
+    "Ophidiomyces ophiodiicola",
+    "Snake Fungal Disease fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chalkbrood",
+   "aliases": [
+    "Ascosphaera",
+    "Ascosphaera apis",
+    "Chalkbrood fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "White Pine Blister Rust",
+   "aliases": [
+    "Blister rust",
+    "Cronartium ribicola",
+    "White Pine Blister Rust fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Myrtle Rust",
+   "aliases": [
+    "Austropuccinia psidii",
+    "Myrtle Rust fungus",
+    "Guava rust",
+    "Eucalyptus rust",
+    "Puccinia psidii"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yellow Rust",
+   "aliases": [
+    "Stripe rust",
+    "Puccinia striiformis",
+    "Yellow Rust fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Brown Rust",
+   "aliases": [
+    "Leaf rust",
+    "Puccinia triticina",
+    "Brown Rust fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Soybean Rust",
+   "aliases": [
+    "Phakopsora pachyrhizi",
+    "Soybean Rust fungus",
+    "Asian soybean rust"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bunt",
+   "aliases": [
+    "Stinking smut",
+    "Tilletia",
+    "Bunt fungus",
+    "Karnal bunt",
+    "Common bunt",
+    "Tilletia indica"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Loose Smut",
+   "aliases": [
+    "Ustilago tritici",
+    "Ustilago nuda",
+    "Loose Smut fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rice Blast",
+   "aliases": [
+    "Magnaporthe oryzae",
+    "Rice Blast fungus",
+    "Wheat blast",
+    "Blast fungus",
+    "Pyricularia oryzae",
+    "Magnaporthe"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Apple Scab",
+   "aliases": [
+    "Venturia inaequalis",
+    "Apple Scab fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Silver Leaf",
+   "aliases": [
+    "Chondrostereum purpureum",
+    "Silver Leaf fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Coral Spot",
+   "aliases": [
+    "Nectria cinnabarina",
+    "Coral Spot fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tar Spot",
+   "aliases": [
+    "Rhytisma acerinum",
+    "Tar Spot fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Peach Leaf Curl",
+   "aliases": [
+    "Leaf curl",
+    "Taphrina",
+    "Taphrina deformans",
+    "Peach Leaf Curl fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Brown Rot",
+   "aliases": [
+    "Monilinia",
+    "Brown Rot fungus",
+    "Blossom wilt"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Box Blight",
+   "aliases": [
+    "Calonectria",
+    "Cylindrocladium",
+    "Box Blight fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Black Sigatoka",
+   "aliases": [
+    "Sigatoka",
+    "Black leaf streak",
+    "Black Sigatoka fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Oak Wilt",
+   "aliases": [
+    "Bretziella fagacearum",
+    "Oak Wilt fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Take-all",
+   "aliases": [
+    "Take-all disease",
+    "Gaeumannomyces",
+    "Take-all fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Septoria",
+   "aliases": [
+    "Septoria leaf blotch",
+    "Zymoseptoria",
+    "Septoria fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rhizoctonia",
+   "aliases": [
+    "Rhizoctonia fungus",
+    "Brown patch"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sclerotinia",
+   "aliases": [
+    "White mould",
+    "Sclerotinia sclerotiorum",
+    "White mold",
+    "Sclerotinia fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Anthracnose",
+   "aliases": [
+    "Colletotrichum",
+    "Anthracnose fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Verticillium Wilt",
+   "aliases": [
+    "Verticillium",
+    "Verticillium Wilt fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Snow Mould",
+   "aliases": [
+    "Snow Mold",
+    "Snow Mould fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fusarium venenatum",
+   "aliases": [
+    "Quorn fungus",
+    "Mycoprotein fungus",
+    "Fusarium venenatum fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Batrachochytrium salamandrivorans",
+   "aliases": [
+    "Bsal",
+    "Salamander chytrid",
+    "Batrachochytrium salamandrivorans fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Prototaxites",
+   "aliases": [
+    "Prototaxites fungus"
+   ],
+   "tier": 5,
+   "lore": "Trunks up to 8 m tall stood on land about 400 million years ago. Taken for a rotting conifer, then an alga, then a giant fungus; a 2026 study argues it was none of these."
+  },
+  {
+   "answer": "Manna Lichen",
+   "aliases": [
+    "Lecanora esculenta",
+    "Manna Lichen fungus"
+   ],
+   "tier": 5,
+   "lore": "Wind can carry it across deserts in drifts. Some have suggested it was the manna of the Bible."
+  },
+  {
+   "answer": "Wolf Lichen",
+   "aliases": [
+    "Letharia vulpina",
+    "Wolf Lichen fungus"
+   ],
+   "tier": 5,
+   "lore": "Once used in Scandinavia to poison wolves."
+  },
+  {
+   "answer": "Dog Lichen",
+   "aliases": [
+    "Peltigera",
+    "Dog Lichen fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Orchil",
+   "aliases": [
+    "Litmus lichen",
+    "Roccella",
+    "Orchil fungus"
+   ],
+   "tier": 5,
+   "lore": "Lichens like this gave cloth dyes, and litmus, the paper that tests for acid."
+  },
+  {
+   "answer": "Script Lichen",
+   "aliases": [
+    "Graphis scripta",
+    "Script Lichen fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Horsehair Lichen",
+   "aliases": [
+    "Bryoria",
+    "Horsehair Lichen fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Parmelia",
+   "aliases": [
+    "Shield lichen",
+    "Parmelia sulcata",
+    "Parmelia fungus",
+    "Crottle",
+    "Crotal",
+    "Parmelia saxatilis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pestalotiopsis",
+   "aliases": [
+    "Pestalotiopsis fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Winter Truffle",
+   "aliases": [
+    "Tuber brumale",
+    "Winter Truffle fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Basket Fungus",
+   "aliases": [
+    "White basket fungus",
+    "Ileodictyon",
+    "Ileodictyon cibarium",
+    "Tūtae kēhua",
+    "Tūtae whatitiri"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Black Knot",
+   "aliases": [
+    "Apiosporina morbosa",
+    "Dibotryon morbosum",
+    "Black Knot fungus",
+    "Black Knot mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Orange Pore Fungus",
+   "aliases": [
+    "Favolaschia calocera",
+    "Orange ping-pong bat"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fieldcap",
+   "aliases": [
+    "Agrocybe",
+    "Spring fieldcap",
+    "Agrocybe praecox",
+    "Fieldcap fungus",
+    "Fieldcap mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cortinarius caperatus",
+   "aliases": [
+    "Gypsy mushroom",
+    "Wrinkled cortinarius",
+    "Rozites caperatus",
+    "Rozites caperata",
+    "Cortinarius caperatus fungus",
+    "Cortinarius caperatus mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lace Lichen",
+   "aliases": [
+    "Ramalina",
+    "Ramalina menziesii",
+    "Lace Lichen fungus"
+   ],
+   "tier": 5,
+   "lore": "California's state lichen since 2015. It hangs from oaks in sheets like torn lace."
+  },
+  {
+   "answer": "Monascus",
+   "aliases": [
+    "Red yeast",
+    "Monascus purpureus",
+    "Red rice mould",
+    "Red rice mold",
+    "Monascus fungus",
+    "Monascus mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Poria",
+   "aliases": [
+    "Fu ling",
+    "Tuckahoe",
+    "Hoelen",
+    "Wolfiporia",
+    "Wolfiporia cocos",
+    "Wolfiporia extensa",
+    "Poria cocos",
+    "Poria fungus",
+    "Poria mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tsukiyotake",
+   "aliases": [
+    "Moonlight mushroom",
+    "Omphalotus japonicus",
+    "Lampteromyces japonicus",
+    "Tsukiyotake fungus",
+    "Tsukiyotake mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Barometer Earthstar",
+   "aliases": [
+    "Hygroscopic earthstar",
+    "False earthstar",
+    "Astraeus",
+    "Astraeus hygrometricus",
+    "Rugda",
+    "Rugra",
+    "Barometer Earthstar fungus",
+    "Barometer Earthstar mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Native Bread",
+   "aliases": [
+    "Laccocephalum mylittae",
+    "Polyporus mylittae",
+    "Native Bread fungus",
+    "Native Bread mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Anemone Stinkhorn",
+   "aliases": [
+    "Starfish fungus",
+    "Starfish stinkhorn",
+    "Aseroe",
+    "Aseroe rubra",
+    "Anemone Stinkhorn fungus",
+    "Anemone Stinkhorn mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Devil's Cigar",
+   "aliases": [
+    "Texas star",
+    "Chorioactis",
+    "Chorioactis geaster",
+    "Devil's Cigar fungus",
+    "Devil's Cigar mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Plums and Custard",
+   "aliases": [
+    "Tricholomopsis rutilans",
+    "Plums and Custard fungus",
+    "Plums and Custard mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hare's Ear",
+   "aliases": [
+    "Otidea onotica",
+    "Otidea",
+    "Hare's Ear fungus",
+    "Hare's Ear mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wrinkled Peach",
+   "aliases": [
+    "Netted rhodotus",
+    "Rhodotus palmatus",
+    "Wrinkled Peach fungus",
+    "Wrinkled Peach mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Collared Earthstar",
+   "aliases": [
+    "Saucered earthstar",
+    "Geastrum triplex",
+    "Collared Earthstar fungus",
+    "Collared Earthstar mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jelly Baby",
+   "aliases": [
+    "Leotia lubrica",
+    "Leotia",
+    "Jelly Baby fungus",
+    "Jelly Baby mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Devil's Urn",
+   "aliases": [
+    "Urnula craterium",
+    "Devil's Urn fungus",
+    "Devil's Urn mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Half-free Morel",
+   "aliases": [
+    "Semifree morel",
+    "Morchella punctipes",
+    "Morchella semilibera",
+    "Half-free Morel fungus",
+    "Half-free Morel mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wavy Cap",
+   "aliases": [
+    "Psilocybe cyanescens",
+    "Wavy Cap fungus",
+    "Wavy Cap mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Panaeolus",
+   "aliases": [
+    "Mottlegill",
+    "Blue meanie",
+    "Panaeolus cyanescens",
+    "Panaeolus fungus",
+    "Panaeolus mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Miller",
+   "aliases": [
+    "Sweetbread mushroom",
+    "Clitopilus prunulus",
+    "The Miller fungus",
+    "The Miller mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Blackening Waxcap",
+   "aliases": [
+    "Witch's hat",
+    "Conical waxcap",
+    "Hygrocybe conica",
+    "Blackening Waxcap fungus",
+    "Blackening Waxcap mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aniseed Funnel",
+   "aliases": [
+    "Aniseed toadstool",
+    "Aniseed mushroom",
+    "Clitocybe odora",
+    "Aniseed Funnel fungus",
+    "Aniseed Funnel mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Verdigris Agaric",
+   "aliases": [
+    "Verdigris roundhead",
+    "Stropharia aeruginosa",
+    "Verdigris Agaric fungus",
+    "Verdigris Agaric mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spectacular Rustgill",
+   "aliases": [
+    "Laughing gym",
+    "Laughing jim",
+    "Big laughing gym",
+    "Gymnopilus",
+    "Gymnopilus junonius",
+    "Spectacular Rustgill fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eyelash Fungus",
+   "aliases": [
+    "Eyelash cup",
+    "Common eyelash",
+    "Scutellinia",
+    "Scutellinia scutellata"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Black Bulgar",
+   "aliases": [
+    "Rubber buttons",
+    "Black jelly drops",
+    "Bulgaria inquinans",
+    "Black Bulgar fungus",
+    "Black Bulgar mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Weeping Milk Cap",
+   "aliases": [
+    "Fishy milkcap",
+    "Voluminous-latex milky",
+    "Lactifluus volemus",
+    "Lactarius volemus",
+    "Weeping Milk Cap fungus",
+    "Weeping Milk Cap mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ugly Milk Cap",
+   "aliases": [
+    "Lactarius turpis",
+    "Lactarius necator",
+    "Ugly Milk Cap fungus",
+    "Ugly Milk Cap mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lurid Bolete",
+   "aliases": [
+    "Suillellus luridus",
+    "Boletus luridus",
+    "Lurid Bolete fungus",
+    "Lurid Bolete mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pig's Ear",
+   "aliases": [
+    "Violet chanterelle",
+    "Gomphus clavatus",
+    "Pig's Ear fungus",
+    "Pig's Ear mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Elm Oyster",
+   "aliases": [
+    "Elm mushroom",
+    "Hypsizygus ulmarius",
+    "Elm Oyster fungus",
+    "Elm Oyster mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Branched Oyster",
+   "aliases": [
+    "Pleurotus cornucopiae",
+    "Branched Oyster fungus",
+    "Branched Oyster mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Funnel",
+   "aliases": [
+    "Funnel cap",
+    "Funnel mushroom",
+    "Clitocybe",
+    "Funnel fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pinkgill",
+   "aliases": [
+    "Entoloma",
+    "Pinkgill fungus",
+    "Pinkgill mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Knight",
+   "aliases": [
+    "Knight mushroom",
+    "Tricholoma",
+    "Grey knight",
+    "Yellow knight",
+    "Man on horseback",
+    "Tricholoma equestre",
+    "Gray knight",
+    "Knight fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Brittlestem",
+   "aliases": [
+    "Psathyrella",
+    "Brittlestem fungus",
+    "Brittlestem mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Geotrichum",
+   "aliases": [
+    "Geotrichum candidum",
+    "Geotrichum fungus",
+    "Geotrichum mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Blastomyces",
+   "aliases": [
+    "Blastomycosis",
+    "Blastomyces dermatitidis",
+    "Blastomyces fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Imperfect Fungi",
+   "aliases": [
+    "Fungi imperfecti",
+    "Imperfect fungus",
+    "Deuteromycete",
+    "Deuteromycetes",
+    "Deuteromycota",
+    "Imperfect Fungi fungus",
+    "Imperfect Fungi mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "White Rot",
+   "aliases": [
+    "White rot fungus",
+    "White-rot fungi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dollar Spot",
+   "aliases": [
+    "Clarireedia",
+    "Sclerotinia homoeocarpa",
+    "Dollar Spot fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Red Thread",
+   "aliases": [
+    "Laetisaria fuciformis",
+    "Red Thread fungus",
+    "Red Thread mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sooty Bark Disease",
+   "aliases": [
+    "Cryptostroma",
+    "Cryptostroma corticale",
+    "Sooty Bark Disease fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dothistroma Needle Blight",
+   "aliases": [
+    "Red band needle blight",
+    "Dothistroma",
+    "Dothistroma septosporum",
+    "Dothistroma Needle Blight fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rapid Ohia Death",
+   "aliases": [
+    "Ceratocystis",
+    "Ceratocystis lukuohia",
+    "Rapid Ohia Death fungus",
+    "Rapid Ohia Death mushroom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rim Lichen",
+   "aliases": [
+    "Lecanora",
+    "Rim Lichen fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Scarlet bracket",
+   "aliases": [
+    "Pycnoporus",
+    "Pycnoporus coccineus",
+    "Scarlet bracket fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Beech orange",
+   "aliases": [
+    "Cyttaria gunnii",
+    "Myrtle orange"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Orange jelly fungus",
+   "aliases": [
+    "Orange jelly",
+    "Dacryopinax spathularia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pestalotiopsis microspora",
+   "aliases": [
+    "Plastic-eating fungus",
+    "Pestalotiopsis microspora fungus"
+   ],
+   "tier": 6,
+   "lore": "Found by Yale students in the Ecuadorian Amazon, it can live on polyurethane plastic alone, even without air."
+  },
+  {
+   "answer": "Cladosporium sphaerospermum",
+   "aliases": [
+    "Chernobyl fungus",
+    "Radiotrophic fungus",
+    "Cladosporium sphaerospermum fungus"
+   ],
+   "tier": 6,
+   "lore": "Found growing in Chernobyl's ruined reactor. It may feed on radiation, and was tested as a radiation shield on the ISS."
+  },
+  {
+   "answer": "Ourasphaira",
+   "aliases": [
+    "Ourasphaira giraldae",
+    "Ourasphaira fungus"
+   ],
+   "tier": 6,
+   "lore": "Fossils described from Arctic Canada in 2019 suggest it lived about a billion years ago, among the oldest fungi known."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Mushroom",
+   "aliases": [
+    "Fungus",
+    "Fungi",
+    "Funghi"
+   ],
+   "reason": "That's the question. Which one?"
+  },
+  {
+   "answer": "Toadstool",
+   "reason": "A name for any mushroom, usually a poisonous one. Which one?"
+  },
+  {
+   "answer": "Wild mushrooms",
+   "aliases": [
+    "Edible mushroom",
+    "Poisonous mushroom",
+    "Poison mushroom",
+    "Glowing mushroom",
+    "Bioluminescent mushroom",
+    "Bioluminescent fungus"
+   ],
+   "reason": "That's a description, not a kind. Which one?"
+  },
+  {
+   "answer": "Foxfire",
+   "aliases": [
+    "Fairy fire"
+   ],
+   "reason": "The glow of some fungi in rotting wood, not a fungus itself. Name one that glows."
+  },
+  {
+   "answer": "Moss",
+   "aliases": [
+    "Spanish moss",
+    "Sphagnum",
+    "Liverwort",
+    "Fern",
+    "Brackens",
+    "Club moss",
+    "Peyote",
+    "Ayahuasca"
+   ],
+   "reason": "A plant, not a fungus."
+  },
+  {
+   "answer": "Algae",
+   "aliases": [
+    "Alga",
+    "Seaweed",
+    "Kelp",
+    "Pond scum",
+    "Irish moss",
+    "Sea moss",
+    "Noris",
+    "Kombu",
+    "Wakame"
+   ],
+   "reason": "Algae, not a fungus, though lichens keep some inside them."
+  },
+  {
+   "answer": "Slime mould",
+   "aliases": [
+    "Slime mold",
+    "Dog vomit slime mould",
+    "Dog vomit slime mold",
+    "Physarum",
+    "Physarum polycephalum",
+    "Myxomycete",
+    "Wolf's milk"
+   ],
+   "reason": "Once filed with the fungi, but really an amoeba-like protist."
+  },
+  {
+   "answer": "Potato blight",
+   "aliases": [
+    "Late blight",
+    "Phytophthora",
+    "Phytophthora infestans",
+    "Jarrah dieback",
+    "Phytophthora dieback",
+    "Phytophthora cinnamomi"
+   ],
+   "reason": "A water mould, not a true fungus, though it was long thought to be one."
+  },
+  {
+   "answer": "Water mould",
+   "aliases": [
+    "Water mold",
+    "Oomycete",
+    "Downy mildew",
+    "Sudden oak death",
+    "Sudden larch death",
+    "Pythium",
+    "Saprolegnia",
+    "Aphanomyces",
+    "Crayfish plague",
+    "White blister"
+   ],
+   "reason": "Looks like a fungus, but it's an oomycete, closer to brown seaweeds."
+  },
+  {
+   "answer": "Clubroot",
+   "aliases": [
+    "Plasmodiophora"
+   ],
+   "reason": "Long blamed on a fungus, but caused by a single-celled parasite of another kingdom."
+  },
+  {
+   "answer": "Bacteria",
+   "aliases": [
+    "Bacterium",
+    "E. coli",
+    "Salmonella",
+    "Lactobacillus",
+    "Streptomyces",
+    "Actinomycete",
+    "Cyanobacteria",
+    "Blue-green algae",
+    "Fire blight",
+    "Natto"
+   ],
+   "reason": "A bacterium, not a fungus."
+  },
+  {
+   "answer": "Mycelium",
+   "aliases": [
+    "Mycelia",
+    "Hyphae",
+    "Hypha",
+    "Spore",
+    "Spores",
+    "Fruiting body",
+    "Gills",
+    "Cap",
+    "Stipe",
+    "Stalk",
+    "Stem"
+   ],
+   "reason": "Part of a fungus, not a kind of one. Name the whole thing."
+  },
+  {
+   "answer": "Jew's ear",
+   "reason": "That old name is now avoided as offensive. Call it the jelly ear."
+  },
+  {
+   "answer": "Quorn",
+   "aliases": [
+    "Mycoprotein",
+    "Tempeh",
+    "Miso",
+    "Soy sauce",
+    "Red yeast rice",
+    "Mushroom soup"
+   ],
+   "reason": "A food made with a fungus, not the fungus itself."
+  },
+  {
+   "answer": "Marmite",
+   "aliases": [
+    "Vegemite",
+    "Yeast extract"
+   ],
+   "reason": "A spread made from yeast, not a fungus in itself."
+  },
+  {
+   "answer": "Kombucha",
+   "aliases": [
+    "SCOBY",
+    "Kefir",
+    "Sourdough starter",
+    "Sourdough"
+   ],
+   "reason": "A living mix of yeasts and bacteria, not one fungus."
+  },
+  {
+   "answer": "Blue cheese",
+   "aliases": [
+    "Stilton",
+    "Roquefort",
+    "Gorgonzola",
+    "Danish Blue",
+    "Camembert",
+    "Brie"
+   ],
+   "reason": "A cheese, not a fungus, though a mould ripens it."
+  },
+  {
+   "answer": "Antibiotic",
+   "reason": "A drug, not a fungus. Name the mould the first one came from."
+  },
+  {
+   "answer": "LSD",
+   "reason": "A drug, not a fungus, though it was first made from one."
+  },
+  {
+   "answer": "Toad",
+   "aliases": [
+    "Toadette",
+    "Toadsworth",
+    "Captain Toad",
+    "Super Mushroom",
+    "1-Up Mushroom",
+    "Mega Mushroom",
+    "Goomba",
+    "Toad from Mario"
+   ],
+   "reason": "A character from the Mario games, not a fungus."
+  },
+  {
+   "answer": "Clicker",
+   "aliases": [
+    "Bloater"
+   ],
+   "reason": "An infected monster from The Last of Us. The real fungus behind it counts, though."
+  },
+  {
+   "answer": "Parasect",
+   "aliases": [
+    "Shroomish",
+    "Breloom",
+    "Foongus",
+    "Amoonguss",
+    "Morelull",
+    "Shiinotic",
+    "Brute Bonnet",
+    "Toedscool",
+    "Toedscruel"
+   ],
+   "reason": "A Pokémon, not a fungus of this world."
+  },
+  {
+   "answer": "Mi-go",
+   "aliases": [
+    "Fungi from Yuggoth",
+    "Yuggoth"
+   ],
+   "reason": "A creature from H. P. Lovecraft's stories, not a real fungus."
+  },
+  {
+   "answer": "Fungus the Bogeyman",
+   "reason": "A bogeyman from Raymond Briggs's book, not a fungus."
+  },
+  {
+   "answer": "Mushroom cloud",
+   "reason": "A nuclear explosion, not a fungus."
+  },
+  {
+   "answer": "Chocolate truffle",
+   "reason": "A sweet, named for its likeness to the fungus."
+  },
+  {
+   "answer": "Muscimol",
+   "aliases": [
+    "Ibotenic acid"
+   ],
+   "reason": "A drug found in some mushrooms, not a fungus in itself."
+  },
+  {
+   "answer": "Ghost pipe",
+   "aliases": [
+    "Indian pipe",
+    "Ghost plant",
+    "Corpse plant",
+    "Monotropa",
+    "Snow plant"
+   ],
+   "reason": "A pale flowering plant that feeds off fungi, not a fungus itself."
+  },
+  {
+   "answer": "Litmus",
+   "reason": "A dye made from lichens, not a lichen itself. Name the lichen."
+  }
+ ],
+ "section": "Microbes and fungi"
+}

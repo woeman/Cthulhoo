@@ -1,0 +1,47 @@
+id: biology-classification
+text: Name a level or group used to classify living things.
+flavor: They named the thing in the trench: kingdom Animalia, phylum unknown. It named them back.
+rules: Any level in biological classification (kingdom, genus and so on) or any big group living things are sorted into.
+section: Living things
+---
+1 Kingdom | Kingdoms | KPCOFGS | Kingdom phylum class order family genus species
+1 Species
+1 Genus | Genera
+1 Family | Families
+1 Mammals | Mammal | Mammalia
+1 Animals | Animal kingdom | Animalia
+2 Phylum | Phyla | Division
+2 Class | Classes
+2 Order | Orders
+2 Domain | Domains | Superkingdom
+2 Plants | Plant kingdom | Plantae
+2 Fungi | Fungus | Fungi kingdom
+2 Bacteria | Monera | Prokaryotes | Prokaryote
+2 Archaea | Archaebacteria
+2 Protists | Protista | Protoctista | Protozoa
+2 Eukaryotes | Eukaryota | Eukaryote
+2 Vertebrates | Vertebrate | Invertebrates | Invertebrate
+2 Reptiles | Reptilia | Amphibians | Amphibia | Birds | Aves | Fish | Fishes | Insects | Insecta | Arachnids | Arachnida | Crustaceans | Molluscs
+2 Subspecies | Breed | Variety | Strain | Race
+2 Chordates | Chordata | Arthropods | Arthropoda | Mollusca | Cnidaria | Annelida | Echinoderms | Echinodermata
+2 Marsupials | Monotremes | Placentals | Placental mammals
+2 Primates | Carnivores | Carnivora | Rodents | Rodentia | Cetaceans
+3 Clade | Clades | Cladistics | Cladogram
+3 Subphylum | Superclass | Subclass | Superorder | Suborder | Superfamily | Subfamily | Subgenus
+3 Tribe | Subtribe
+3 Taxon | Taxa | Taxonomy | Rank
+3 Flowering plants | Angiosperms | Gymnosperms | Conifers | Ferns | Mosses | Monocots | Dicots | Eudicots
+3 Viruses :: Viruses aren't usually counted as living, but scientists do classify them.
+3 Binomial name | Scientific name | Latin name | Binomial nomenclature
+3 Homo sapiens | Hominids | Hominidae | Great apes | Homo
+3 Population | Community | Ecosystem
+3 Cohort | Section | Series
+3 Ring species | Cryptic species | Morph | Form
+3 Hybrid | Hybrids
+4 Infraclass | Parvorder | Legion | Magnorder
+4 Lineage | Monophyletic group | Paraphyletic | Polyphyletic | Outgroup
+4 Holotype | Type specimen | Type species
+4 Linnaean taxonomy | Linnaeus | Linnaean ranks
+5 Superdomain | Empire | Realm :: "Realm" is now the top rank for viruses.
+6 Infraorder :: A rank between suborder and family; in many schemes whales and dolphins form the infraorder Cetacea.
+x Herd | Flock | Pack :: Those are groups of animals, not ranks for classifying them.

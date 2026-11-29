@@ -1,0 +1,42 @@
+id: statistics-probability-words
+text: Give a word or phrase that describes how likely something is.
+flavor: Will you reach the bottom? Unlikely. Will the bottom reach you? Certain.
+rules: Any word or phrase on the scale of chance, from impossible to certain, including ways of writing chances like odds or percentages.
+section: Probability
+---
+1 Certain | Definite | Definitely | Sure | Guaranteed | 100% | Will happen | Absolutely
+1 Impossible | Never | No chance | Zero chance | 0% | Can't happen | Won't happen | Not possible
+1 Likely | Probably | Probable | Very likely | Most likely | Quite likely
+1 Unlikely | Improbable | Very unlikely | Not likely | Doubtful | Unlikely to happen
+1 Even chance | Fifty-fifty | 50/50 | 50-50 | Half and half | Even | Evens | Equal chance | Toss-up | Coin flip
+1 Possible | Possibly | Maybe | Might | Could happen | Perhaps
+2 Chance | A good chance | A slim chance | Slim | Some chance | Small chance | Fat chance
+2 Odds | Long odds | Short odds | Odds-on | Odds on | Against the odds
+2 Rare | Rarely | Uncommon | Seldom | Hardly ever | Almost never
+2 Common | Often | Usually | Frequently | Almost always | Always | Most of the time | Sometimes
+2 One in a million | Million to one | A million to one | One in a hundred | One in a thousand | Once in a blue moon
+2 Percentage | Percent | Per cent | Fraction | Decimal | Ratio | Proportion
+2 Probability | Likelihood | Likeliness | Risk | Chances
+2 Highly likely | Highly unlikely | Extremely unlikely | Almost certain | Almost impossible | Near certain | Virtually certain | Nearly impossible
+2 No way | Not a hope | Not a chance | Buckley's | Buckley's chance | Buckleys | Snowball's chance | Snowball's chance in hell | Pigs might fly | When pigs fly | Hell freezes over
+2 Lucky | Luck | Luck of the draw | Random | Chance event | Pot luck | Hit and miss | Hit or miss
+2 Inevitable | Bound to happen | Sure thing | Dead cert | Dead certainty | Safe bet | Sure bet | Foregone conclusion
+2 Long shot | Outside chance | Dark horse | Roughie | Outsider | Underdog
+2 Favourite | Favorite | Hot favourite | Odds-on favourite
+3 Plausible | Implausible | Conceivable | Feasible | Credible
+3 Unpredictable | Uncertain | Uncertainty | Iffy | Touch and go | Up in the air | Could go either way
+3 Freak | Fluke | Freak event | Flukey | Black swan
+3 Even money | Evens money | Even-money
+3 Odds against | Odds for | Bookies' odds | Betting odds
+3 Expected | Unexpected | Surprising | Predictable | Foreseeable
+3 Remote | Remote chance | Remote possibility | Off chance | On the off chance | Negligible
+3 Low risk | High risk | Risky | Safe | Dicey | Chancy
+3 Prospect | Prospects | Forecast | Prediction
+3 Every chance | Good odds | Strong chance | Fair chance | Decent chance | Sporting chance | Fighting chance
+4 Nigh on certain | Nigh impossible | Next to impossible | Next to nothing
+4 Statistically significant | Significant | Insignificant | P-value
+4 Bayesian | Prior | Posterior | Conditional probability
+4 Equiprobable | Equally likely | Mutually exclusive | Independent | Complementary
+5 Almost surely | Almost never in probability | With probability one
+6 Moral certainty :: An old legal and philosophical phrase for something so likely that you may act as if it were sure, even without full proof.
+x Yes | No :: Those are answers, not chances.

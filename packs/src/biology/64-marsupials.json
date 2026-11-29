@@ -1,0 +1,2072 @@
+{
+ "id": "biology-marsupials",
+ "text": "Name a marsupial.",
+ "category": "nature",
+ "flavor": "Every one of them carries its young in a pocket of the dark.",
+ "rules": "Any marsupial, living or extinct, as a group or a single species.",
+ "answers": [
+  {
+   "answer": "Kangaroo",
+   "aliases": [
+    "Roo",
+    "Kangaroos",
+    "Kanga",
+    "Kangas",
+    "Joey",
+    "Joeys",
+    "Kangaru",
+    "Kangoroo",
+    "Kangarroo",
+    "Kanguroo",
+    "Gangaroo",
+    "Kangooroo",
+    "Känguru",
+    "Kangourou",
+    "Canguro",
+    "Canguru",
+    "Boomer",
+    "Flyer",
+    "Old man kangaroo",
+    "Old man roo",
+    "Big roo",
+    "Skippy",
+    "Skippy the bush kangaroo",
+    "Kangro"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Joey",
+      "Joeys"
+     ],
+     "line": "A joey is any baby marsupial. The deep has assumed a kangaroo. Counted."
+    },
+    {
+     "said": [
+      "Skippy"
+     ],
+     "line": "One kangaroo from one television show. The deep counts his species."
+    },
+    {
+     "said": [
+      "Boomer",
+      "Flyer"
+     ],
+     "line": "That is what you call a male or a female, not a species. The deep counts the kangaroo."
+    }
+   ]
+  },
+  {
+   "answer": "Koala",
+   "aliases": [
+    "Koala bear",
+    "Native bear",
+    "Kaola",
+    "Phascolarctos",
+    "Phascolarctos cinereus",
+    "Koaler",
+    "Kowalla"
+   ],
+   "tier": 1,
+   "lore": "Sleeps up to 20 hours a day, saving energy on a diet of tough, toxic leaves.",
+   "lenient": [
+    {
+     "said": [
+      "Native bear"
+     ],
+     "line": "Not a bear, whatever the colonists called it. The deep counts the koala."
+    }
+   ]
+  },
+  {
+   "answer": "Wombat",
+   "aliases": [
+    "Vombatus",
+    "Vombatidae",
+    "Vombatid"
+   ],
+   "tier": 1,
+   "lore": "Produces cube-shaped droppings."
+  },
+  {
+   "answer": "Wallaby",
+   "aliases": [
+    "Wallabee",
+    "Wallabie",
+    "Wallabees",
+    "Wallabi",
+    "Wallabys",
+    "Wolaby",
+    "Wallerby"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Opossum",
+   "aliases": [
+    "Opposum",
+    "Opposums",
+    "American opossum",
+    "Didelphid",
+    "Didelphidae"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tasmanian Devil",
+   "aliases": [
+    "Devil",
+    "Taz",
+    "Tassie Devil",
+    "Tas devil",
+    "Sarcophilus",
+    "Sarcophilus harrisii",
+    "Tazzy devil",
+    "Tazzie devil"
+   ],
+   "tier": 1,
+   "lore": "Has one of the strongest bites for its size of any living mammal.",
+   "lenient": [
+    {
+     "said": [
+      "Taz"
+     ],
+     "line": "That is the cartoon, who spins. The real one mostly screams. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Possum",
+   "aliases": [
+    "Australian possum",
+    "Posom"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sugar Glider",
+   "aliases": [
+    "Glider",
+    "Gliders",
+    "Gliding possum",
+    "Petaurus",
+    "Petaurus breviceps"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Quokka",
+   "aliases": [
+    "Kwokka",
+    "Setonix",
+    "Setonix brachyurus",
+    "Quoker",
+    "Quokker",
+    "Quaka"
+   ],
+   "tier": 2,
+   "openSecret": true,
+   "lore": "Famous for its 'smile' and for posing in selfies on Rottnest Island."
+  },
+  {
+   "answer": "Thylacine",
+   "aliases": [
+    "Tasmanian Tiger",
+    "Tasmanian Wolf",
+    "Marsupial Wolf",
+    "Tassie Tiger",
+    "Thylacinus",
+    "Thylacinus cynocephalus",
+    "Marsupial tiger",
+    "Tassie wolf"
+   ],
+   "tier": 2,
+   "lore": "The last known one died in Hobart Zoo in 1936. Sightings have never quite stopped."
+  },
+  {
+   "answer": "Bandicoot",
+   "aliases": [
+    "Crash Bandicoot",
+    "Peramelid",
+    "Peramelidae",
+    "Bandicute",
+    "Bandycute"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Numbat",
+   "aliases": [
+    "Banded Anteater",
+    "Walpurti",
+    "Myrmecobius",
+    "Myrmecobius fasciatus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bilby",
+   "aliases": [
+    "Rabbit-eared Bandicoot",
+    "Greater Bilby",
+    "Bilbie",
+    "Dalgyte",
+    "Easter bilby",
+    "Macrotis",
+    "Macrotis lagotis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wallaroo",
+   "aliases": [
+    "Euro",
+    "Common wallaroo",
+    "Eastern wallaroo",
+    "Hill kangaroo",
+    "Osphranter",
+    "Osphranter robustus",
+    "Wallaru"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tree Kangaroo",
+   "aliases": [
+    "Tree roo",
+    "Dendrolagus",
+    "Tree kanga"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Quoll",
+   "aliases": [
+    "Native Cat",
+    "Dasyure",
+    "Dasyurus",
+    "Kwoll"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grey Kangaroo",
+   "aliases": [
+    "Gray Kangaroo",
+    "Grey roo",
+    "Gray roo",
+    "Grey kanga"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Red Kangaroo",
+   "aliases": [
+    "Big red",
+    "Red roo",
+    "Osphranter rufus",
+    "Macropus rufus",
+    "Blue flyer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eastern Grey Kangaroo",
+   "aliases": [
+    "Eastern Gray Kangaroo",
+    "Eastern grey",
+    "Great grey kangaroo",
+    "Forester",
+    "Forester kangaroo",
+    "Macropus giganteus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Western Grey Kangaroo",
+   "aliases": [
+    "Western Gray Kangaroo",
+    "Western grey",
+    "Mallee kangaroo",
+    "Black-faced kangaroo",
+    "Sooty kangaroo",
+    "Kangaroo Island kangaroo",
+    "Macropus fuliginosus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pademelon",
+   "aliases": [
+    "Thylogale"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Potoroo",
+   "aliases": [
+    "Potorous"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bettong",
+   "aliases": [
+    "Bettongia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rat-kangaroo",
+   "aliases": [
+    "Potoroid",
+    "Potoroidae"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dunnart",
+   "aliases": [
+    "Sminthopsis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Antechinus",
+   "tier": 3
+  },
+  {
+   "answer": "Phascogale",
+   "tier": 3
+  },
+  {
+   "answer": "Cuscus",
+   "aliases": [
+    "Couscous",
+    "Cuscuses"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ringtail Possum",
+   "aliases": [
+    "Ringtail",
+    "Ring-tailed possum",
+    "Pseudocheirid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brushtail Possum",
+   "aliases": [
+    "Common Brushtail Possum",
+    "Brushtail",
+    "Brush-tailed possum",
+    "Trichosurus",
+    "Trichosurus vulpecula"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pygmy Possum",
+   "aliases": [
+    "Cercartetus",
+    "Burramyid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Honey Possum",
+   "aliases": [
+    "Noolbenger",
+    "Tarsipes",
+    "Tarsipes rostratus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Feathertail Glider",
+   "aliases": [
+    "Feather-tailed glider",
+    "Pygmy glider",
+    "Flying mouse",
+    "Acrobates",
+    "Acrobates pygmaeus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Greater Glider",
+   "aliases": [
+    "Southern greater glider",
+    "Central greater glider",
+    "Northern greater glider",
+    "Petauroides"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Squirrel Glider",
+   "aliases": [
+    "Petaurus norfolcensis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Marsupial Mole",
+   "aliases": [
+    "Notoryctes"
+   ],
+   "tier": 3,
+   "lore": "Blind and earless, it 'swims' through desert sand, which collapses behind it."
+  },
+  {
+   "answer": "Virginia Opossum",
+   "aliases": [
+    "North American opossum",
+    "Virginian opossum",
+    "Didelphis",
+    "Didelphis virginiana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Diprotodon",
+   "aliases": [
+    "Giant wombat",
+    "Diprotodon optatum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thylacoleo",
+   "aliases": [
+    "Marsupial Lion",
+    "Thylacoleo carnifex"
+   ],
+   "tier": 3,
+   "lore": "The marsupial lion, with the most powerful bite of any known mammal for its size."
+  },
+  {
+   "answer": "Procoptodon",
+   "aliases": [
+    "Giant short-faced kangaroo",
+    "Short-faced kangaroo",
+    "Procoptodon goliah"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rock-wallaby",
+   "aliases": [
+    "Petrogale"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Swamp Wallaby",
+   "aliases": [
+    "Black wallaby",
+    "Black-tailed wallaby",
+    "Wallabia",
+    "Wallabia bicolor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hairy-nosed Wombat",
+   "aliases": [
+    "Lasiorhinus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Red-necked Wallaby",
+   "aliases": [
+    "Bennett's Wallaby",
+    "Notamacropus rufogriseus",
+    "Macropus rufogriseus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Macropod",
+   "aliases": [
+    "Macropods",
+    "Macropus",
+    "Macropodid",
+    "Macropodidae"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Marsupial Mouse",
+   "aliases": [
+    "Marsupial Mice"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Antilopine Kangaroo",
+   "aliases": [
+    "Antilopine wallaroo",
+    "Antelope kangaroo",
+    "Osphranter antilopinus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Spotted-tailed Quoll",
+   "aliases": [
+    "Tiger Quoll",
+    "Spot-tailed Quoll",
+    "Tiger cat",
+    "Dasyurus maculatus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Eastern Quoll",
+   "aliases": [
+    "Dasyurus viverrinus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Northern Quoll",
+   "aliases": [
+    "Dasyurus hallucatus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Chuditch",
+   "aliases": [
+    "Western Quoll",
+    "Dasyurus geoffroii"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bridled Nail-tail Wallaby",
+   "aliases": [
+    "Flashjack",
+    "Onychogalea fraenata"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Parma Wallaby",
+   "aliases": [
+    "White-throated wallaby",
+    "Notamacropus parma"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tammar Wallaby",
+   "aliases": [
+    "Tammar",
+    "Dama wallaby",
+    "Notamacropus eugenii"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Agile Wallaby",
+   "aliases": [
+    "Sandy wallaby",
+    "Notamacropus agilis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hare-wallaby",
+   "aliases": [
+    "Lagorchestes"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Water Opossum",
+   "aliases": [
+    "Yapok",
+    "Yapock",
+    "Chironectes",
+    "Chironectes minimus"
+   ],
+   "tier": 4,
+   "lore": "The only aquatic marsupial. The male has a pouch too, to tuck himself away while swimming."
+  },
+  {
+   "answer": "Shrew Opossum",
+   "aliases": [
+    "Caenolestid",
+    "Caenolestes"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mouse Opossum",
+   "aliases": [
+    "Murine opossum",
+    "Marmosa"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Woolly Opossum",
+   "aliases": [
+    "Caluromys"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Four-eyed Opossum",
+   "aliases": [
+    "Philander"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Short-tailed Opossum",
+   "aliases": [
+    "Monodelphis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lumholtz's Tree-kangaroo",
+   "aliases": [
+    "Dendrolagus lumholtzi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Goodfellow's Tree-kangaroo",
+   "aliases": [
+    "Ornate tree-kangaroo",
+    "Dendrolagus goodfellowi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dingiso",
+   "aliases": [
+    "Bondegezou",
+    "Dendrolagus mbaiso"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Northern Hairy-nosed Wombat",
+   "aliases": [
+    "Yaminon",
+    "Lasiorhinus krefftii"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Southern Hairy-nosed Wombat",
+   "aliases": [
+    "Lasiorhinus latifrons"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Common Wombat",
+   "aliases": [
+    "Bare-nosed wombat",
+    "Coarse-haired wombat",
+    "Vombatus ursinus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Leadbeater's Possum",
+   "aliases": [
+    "Fairy possum",
+    "Gymnobelideus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mountain Pygmy Possum",
+   "aliases": [
+    "Burramys"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Scaly-tailed Possum",
+   "aliases": [
+    "Wyulda"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Striped Possum",
+   "aliases": [
+    "Dactylopsila"
+   ],
+   "tier": 4,
+   "lore": "Uses one extra-long finger to fish grubs out of wood, like the aye-aye."
+  },
+  {
+   "answer": "Spotted Cuscus",
+   "aliases": [
+    "Common spotted cuscus",
+    "Spilocuscus",
+    "Spilocuscus maculatus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bear Cuscus",
+   "aliases": [
+    "Sulawesi bear cuscus",
+    "Ailurops"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Long-nosed Bandicoot",
+   "aliases": [
+    "Perameles",
+    "Perameles nasuta"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kowari",
+   "aliases": [
+    "Dasyuroides",
+    "Dasyuroides byrnei"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mulgara",
+   "aliases": [
+    "Dasycercus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kultarr",
+   "aliases": [
+    "Antechinomys"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Planigale",
+   "tier": 4
+  },
+  {
+   "answer": "Ningaui",
+   "tier": 4
+  },
+  {
+   "answer": "Zygomaturus",
+   "tier": 4
+  },
+  {
+   "answer": "Palorchestes",
+   "aliases": [
+    "Marsupial tapir"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Toolache Wallaby",
+   "aliases": [
+    "Grey's wallaby",
+    "Notamacropus greyi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Eastern Barred Bandicoot",
+   "aliases": [
+    "Perameles gunnii"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Common Opossum",
+   "aliases": [
+    "Black-eared opossum",
+    "Southern opossum",
+    "Didelphis marsupialis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Phalanger",
+   "aliases": [
+    "Phalangers",
+    "Phalangerid",
+    "Phalangeridae"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dasyurid",
+   "aliases": [
+    "Dasyurids",
+    "Dasyuridae",
+    "Carnivorous marsupial"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nail-tail Wallaby",
+   "aliases": [
+    "Onychogalea"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Black Wallaroo",
+   "aliases": [
+    "Bernard's wallaroo",
+    "Osphranter bernardus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Yellow-footed Rock-wallaby",
+   "aliases": [
+    "Ring-tailed rock-wallaby",
+    "Petrogale xanthopus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Brush-tailed Rock-wallaby",
+   "aliases": [
+    "Petrogale penicillata"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Whiptail Wallaby",
+   "aliases": [
+    "Whip-tailed wallaby",
+    "Pretty-face wallaby",
+    "Pretty-faced wallaby",
+    "Notamacropus parryi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tasmanian Pademelon",
+   "aliases": [
+    "Red-bellied pademelon",
+    "Rufous-bellied pademelon",
+    "Thylogale billardierii"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Red-legged Pademelon",
+   "aliases": [
+    "Thylogale stigmatica"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Red-necked Pademelon",
+   "aliases": [
+    "Thylogale thetis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Long-nosed Potoroo",
+   "aliases": [
+    "Potorous tridactylus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rufous Bettong",
+   "aliases": [
+    "Rufous rat-kangaroo",
+    "Aepyprymnus",
+    "Aepyprymnus rufescens"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Common Ringtail Possum",
+   "aliases": [
+    "Common ringtail",
+    "Pseudocheirus peregrinus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Western Ringtail Possum",
+   "aliases": [
+    "Ngwayir",
+    "Pseudocheirus occidentalis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mountain Brushtail Possum",
+   "aliases": [
+    "Bobuck",
+    "Short-eared possum",
+    "Short-eared brushtail possum",
+    "Trichosurus cunninghami"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Eastern Pygmy Possum",
+   "aliases": [
+    "Cercartetus nanus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Brown Antechinus",
+   "aliases": [
+    "Antechinus stuartii"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gray Short-tailed Opossum",
+   "aliases": [
+    "Grey short-tailed opossum",
+    "Laboratory opossum",
+    "Monodelphis domestica"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "White-eared Opossum",
+   "aliases": [
+    "Didelphis albiventris"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Southern Brown Bandicoot",
+   "aliases": [
+    "Quenda",
+    "Brown bandicoot",
+    "Isoodon obesulus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Northern Brown Bandicoot",
+   "aliases": [
+    "Isoodon macrourus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Southern Marsupial Mole",
+   "aliases": [
+    "Itjaritjari",
+    "Notoryctes typhlops"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dibbler",
+   "aliases": [
+    "Parantechinus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Woylie",
+   "aliases": [
+    "Brush-tailed Bettong"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Boodie",
+   "aliases": [
+    "Burrowing Bettong"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Musky Rat-kangaroo",
+   "aliases": [
+    "Hypsiprymnodon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Long-footed Potoroo",
+   "tier": 5
+  },
+  {
+   "answer": "Gilbert's Potoroo",
+   "tier": 5
+  },
+  {
+   "answer": "Rufous Hare-wallaby",
+   "aliases": [
+    "Mala",
+    "Lagorchestes hirsutus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Banded Hare-wallaby",
+   "tier": 5
+  },
+  {
+   "answer": "Crescent Nail-tail Wallaby",
+   "tier": 5
+  },
+  {
+   "answer": "Desert Rat-kangaroo",
+   "tier": 5
+  },
+  {
+   "answer": "Mahogany Glider",
+   "aliases": [
+    "Petaurus gracilis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yellow-bellied Glider",
+   "aliases": [
+    "Fluffy glider",
+    "Petaurus australis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lemuroid Ringtail Possum",
+   "tier": 5
+  },
+  {
+   "answer": "Green Ringtail Possum",
+   "tier": 5
+  },
+  {
+   "answer": "Rock Ringtail Possum",
+   "aliases": [
+    "Rock-haunting possum",
+    "Rock possum",
+    "Wogoit"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lesser Bilby",
+   "aliases": [
+    "Yallara"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Western Barred Bandicoot",
+   "aliases": [
+    "Marl"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Golden Bandicoot",
+   "aliases": [
+    "Isoodon auratus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wambenger",
+   "aliases": [
+    "Brush-tailed Phascogale",
+    "Tuan"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mardo",
+   "aliases": [
+    "Yellow-footed Antechinus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dusky Antechinus",
+   "tier": 5
+  },
+  {
+   "answer": "Fat-tailed Dunnart",
+   "tier": 5
+  },
+  {
+   "answer": "Kangaroo Island Dunnart",
+   "tier": 5
+  },
+  {
+   "answer": "Julia Creek Dunnart",
+   "tier": 5
+  },
+  {
+   "answer": "Red-tailed Phascogale",
+   "tier": 5
+  },
+  {
+   "answer": "Wongai Ningaui",
+   "tier": 5
+  },
+  {
+   "answer": "Nimbadon",
+   "tier": 5
+  },
+  {
+   "answer": "Wynyardia",
+   "tier": 5
+  },
+  {
+   "answer": "Ekaltadeta",
+   "aliases": [
+    "Killer kangaroo",
+    "Killer rat-kangaroo"
+   ],
+   "tier": 5,
+   "lore": "A rat-kangaroo of ancient Queensland with teeth for meat. Its finders nicknamed it the killer kangaroo."
+  },
+  {
+   "answer": "Propleopus",
+   "tier": 5
+  },
+  {
+   "answer": "Sthenurus",
+   "tier": 5
+  },
+  {
+   "answer": "Simosthenurus",
+   "tier": 5
+  },
+  {
+   "answer": "Protemnodon",
+   "tier": 5
+  },
+  {
+   "answer": "Phascolonus",
+   "tier": 5
+  },
+  {
+   "answer": "Warrendja",
+   "tier": 5
+  },
+  {
+   "answer": "Ngapakaldia",
+   "tier": 5
+  },
+  {
+   "answer": "Yalkaparidon",
+   "tier": 5
+  },
+  {
+   "answer": "Northern Nail-tail Wallaby",
+   "aliases": [
+    "Sandy nail-tail wallaby",
+    "Onychogalea unguifera"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Black-footed Rock-wallaby",
+   "aliases": [
+    "Black-flanked rock-wallaby",
+    "Warru",
+    "Petrogale lateralis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Allied Rock-wallaby",
+   "tier": 5
+  },
+  {
+   "answer": "Mareeba Rock-wallaby",
+   "tier": 5
+  },
+  {
+   "answer": "Proserpine Rock-wallaby",
+   "tier": 5
+  },
+  {
+   "answer": "Purple-necked Rock-wallaby",
+   "tier": 5
+  },
+  {
+   "answer": "Short-eared Rock-wallaby",
+   "tier": 5
+  },
+  {
+   "answer": "Godman's Rock-wallaby",
+   "tier": 5
+  },
+  {
+   "answer": "Cape York Rock-wallaby",
+   "tier": 5
+  },
+  {
+   "answer": "Herbert's Rock-wallaby",
+   "tier": 5
+  },
+  {
+   "answer": "Unadorned Rock-wallaby",
+   "tier": 5
+  },
+  {
+   "answer": "Rothschild's Rock-wallaby",
+   "tier": 5
+  },
+  {
+   "answer": "Monjon",
+   "aliases": [
+    "Petrogale burbidgei"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nabarlek",
+   "aliases": [
+    "Little rock-wallaby",
+    "Petrogale concinna"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spectacled Hare-wallaby",
+   "tier": 5
+  },
+  {
+   "answer": "Eastern Hare-wallaby",
+   "tier": 5
+  },
+  {
+   "answer": "Central Hare-wallaby",
+   "tier": 5
+  },
+  {
+   "answer": "Dusky Pademelon",
+   "aliases": [
+    "Thylogale brunii"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Brown's Pademelon",
+   "tier": 5
+  },
+  {
+   "answer": "Calaby's Pademelon",
+   "tier": 5
+  },
+  {
+   "answer": "Mountain Pademelon",
+   "tier": 5
+  },
+  {
+   "answer": "Forest Wallaby",
+   "aliases": [
+    "Dorcopsis",
+    "New Guinean forest wallaby"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lesser Forest Wallaby",
+   "aliases": [
+    "Dorcopsulus",
+    "Macleay's dorcopsis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Western Brush Wallaby",
+   "aliases": [
+    "Black-gloved wallaby",
+    "Notamacropus irma"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Black-striped Wallaby",
+   "aliases": [
+    "Notamacropus dorsalis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Matschie's Tree-kangaroo",
+   "aliases": [
+    "Huon tree-kangaroo",
+    "Dendrolagus matschiei"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bennett's Tree-kangaroo",
+   "aliases": [
+    "Dendrolagus bennettianus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Doria's Tree-kangaroo",
+   "tier": 5
+  },
+  {
+   "answer": "Grizzled Tree-kangaroo",
+   "tier": 5
+  },
+  {
+   "answer": "Lowlands Tree-kangaroo",
+   "tier": 5
+  },
+  {
+   "answer": "Tenkile",
+   "aliases": [
+    "Scott's tree-kangaroo",
+    "Dendrolagus scottae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Golden-mantled Tree-kangaroo",
+   "tier": 5
+  },
+  {
+   "answer": "Seri's Tree-kangaroo",
+   "tier": 5
+  },
+  {
+   "answer": "Wondiwoi Tree-kangaroo",
+   "tier": 5
+  },
+  {
+   "answer": "Ursine Tree-kangaroo",
+   "tier": 5
+  },
+  {
+   "answer": "Northern Bettong",
+   "aliases": [
+    "Bettongia tropica"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tasmanian Bettong",
+   "aliases": [
+    "Eastern bettong",
+    "Bettongia gaimardi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nullarbor Dwarf Bettong",
+   "tier": 5
+  },
+  {
+   "answer": "Broad-faced Potoroo",
+   "tier": 5
+  },
+  {
+   "answer": "Northern Brushtail Possum",
+   "aliases": [
+    "Trichosurus arnhemensis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Northern Common Cuscus",
+   "aliases": [
+    "Phalanger orientalis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Southern Common Cuscus",
+   "aliases": [
+    "Phalanger mimicus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ground Cuscus",
+   "aliases": [
+    "Phalanger gymnotis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Silky Cuscus",
+   "tier": 5
+  },
+  {
+   "answer": "Mountain Cuscus",
+   "tier": 5
+  },
+  {
+   "answer": "Black-spotted Cuscus",
+   "tier": 5
+  },
+  {
+   "answer": "Sulawesi Dwarf Cuscus",
+   "tier": 5
+  },
+  {
+   "answer": "Herbert River Ringtail Possum",
+   "tier": 5
+  },
+  {
+   "answer": "Daintree River Ringtail Possum",
+   "tier": 5
+  },
+  {
+   "answer": "Coppery Ringtail Possum",
+   "tier": 5
+  },
+  {
+   "answer": "Plush-coated Ringtail Possum",
+   "tier": 5
+  },
+  {
+   "answer": "Moss-forest Ringtail Possum",
+   "tier": 5
+  },
+  {
+   "answer": "Krefft's Glider",
+   "aliases": [
+    "Petaurus notatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Savanna Glider",
+   "aliases": [
+    "Petaurus ariel"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Northern Glider",
+   "aliases": [
+    "Petaurus abidi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Feather-tailed Possum",
+   "aliases": [
+    "Distoechurus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Western Pygmy Possum",
+   "tier": 5
+  },
+  {
+   "answer": "Little Pygmy Possum",
+   "tier": 5
+  },
+  {
+   "answer": "Long-tailed Pygmy Possum",
+   "tier": 5
+  },
+  {
+   "answer": "New Guinea Quoll",
+   "aliases": [
+    "New Guinean quoll",
+    "Dasyurus albopunctatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bronze Quoll",
+   "aliases": [
+    "Dasyurus spartacus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Crest-tailed Mulgara",
+   "aliases": [
+    "Ampurta",
+    "Dasycercus cristicauda"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Brush-tailed Mulgara",
+   "aliases": [
+    "Dasycercus blythi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kaluta",
+   "aliases": [
+    "Little red kaluta",
+    "Dasykaluta"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Agile Antechinus",
+   "tier": 5
+  },
+  {
+   "answer": "Swamp Antechinus",
+   "tier": 5
+  },
+  {
+   "answer": "Silver-headed Antechinus",
+   "tier": 5
+  },
+  {
+   "answer": "Black-tailed Antechinus",
+   "tier": 5
+  },
+  {
+   "answer": "Fawn Antechinus",
+   "tier": 5
+  },
+  {
+   "answer": "Buff-footed Antechinus",
+   "tier": 5
+  },
+  {
+   "answer": "Subtropical Antechinus",
+   "tier": 5
+  },
+  {
+   "answer": "Atherton Antechinus",
+   "tier": 5
+  },
+  {
+   "answer": "Cinnamon Antechinus",
+   "tier": 5
+  },
+  {
+   "answer": "False Antechinus",
+   "aliases": [
+    "Pseudantechinus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fat-tailed False Antechinus",
+   "tier": 5
+  },
+  {
+   "answer": "Northern Brush-tailed Phascogale",
+   "tier": 5
+  },
+  {
+   "answer": "Long-tailed Planigale",
+   "tier": 5
+  },
+  {
+   "answer": "Common Planigale",
+   "tier": 5
+  },
+  {
+   "answer": "Narrow-nosed Planigale",
+   "tier": 5
+  },
+  {
+   "answer": "Paucident Planigale",
+   "tier": 5
+  },
+  {
+   "answer": "Pilbara Ningaui",
+   "tier": 5
+  },
+  {
+   "answer": "Southern Ningaui",
+   "tier": 5
+  },
+  {
+   "answer": "Common Dunnart",
+   "tier": 5
+  },
+  {
+   "answer": "Stripe-faced Dunnart",
+   "tier": 5
+  },
+  {
+   "answer": "White-footed Dunnart",
+   "tier": 5
+  },
+  {
+   "answer": "Sandhill Dunnart",
+   "tier": 5
+  },
+  {
+   "answer": "Little Long-tailed Dunnart",
+   "tier": 5
+  },
+  {
+   "answer": "Hairy-footed Dunnart",
+   "tier": 5
+  },
+  {
+   "answer": "Grey-bellied Dunnart",
+   "tier": 5
+  },
+  {
+   "answer": "Red-cheeked Dunnart",
+   "tier": 5
+  },
+  {
+   "answer": "Long-tailed Dunnart",
+   "tier": 5
+  },
+  {
+   "answer": "Ooldea Dunnart",
+   "tier": 5
+  },
+  {
+   "answer": "Chestnut Dunnart",
+   "tier": 5
+  },
+  {
+   "answer": "Gilbert's Dunnart",
+   "tier": 5
+  },
+  {
+   "answer": "Carpentarian Dunnart",
+   "tier": 5
+  },
+  {
+   "answer": "Slender-tailed Dunnart",
+   "tier": 5
+  },
+  {
+   "answer": "Speckled Dasyure",
+   "aliases": [
+    "Neophascogale"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Three-striped Dasyure",
+   "aliases": [
+    "Myoictis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Short-furred Dasyure",
+   "aliases": [
+    "Murexia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Broad-striped Dasyure",
+   "tier": 5
+  },
+  {
+   "answer": "Desert Bandicoot",
+   "tier": 5
+  },
+  {
+   "answer": "Spiny Bandicoot",
+   "aliases": [
+    "Echymipera"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mouse Bandicoot",
+   "aliases": [
+    "Microperoryctes"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Striped Bandicoot",
+   "tier": 5
+  },
+  {
+   "answer": "Giant Bandicoot",
+   "tier": 5
+  },
+  {
+   "answer": "Raffray's Bandicoot",
+   "tier": 5
+  },
+  {
+   "answer": "Rufous Spiny Bandicoot",
+   "tier": 5
+  },
+  {
+   "answer": "Seram Bandicoot",
+   "tier": 5
+  },
+  {
+   "answer": "Northern Marsupial Mole",
+   "aliases": [
+    "Kakarratul",
+    "Notoryctes caurinus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Big-eared Opossum",
+   "aliases": [
+    "Didelphis aurita"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Andean White-eared Opossum",
+   "tier": 5
+  },
+  {
+   "answer": "Guianan White-eared Opossum",
+   "tier": 5
+  },
+  {
+   "answer": "Gray Four-eyed Opossum",
+   "aliases": [
+    "Grey four-eyed opossum",
+    "Philander opossum"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Brown Four-eyed Opossum",
+   "aliases": [
+    "Metachirus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lutrine Opossum",
+   "aliases": [
+    "Little water opossum",
+    "Thick-tailed opossum",
+    "Lutreolina"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bare-tailed Woolly Opossum",
+   "tier": 5
+  },
+  {
+   "answer": "Black-shouldered Opossum",
+   "aliases": [
+    "Caluromysiops"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bushy-tailed Opossum",
+   "aliases": [
+    "Glironia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mexican Mouse Opossum",
+   "tier": 5
+  },
+  {
+   "answer": "Robinson's Mouse Opossum",
+   "tier": 5
+  },
+  {
+   "answer": "Woolly Mouse Opossum",
+   "tier": 5
+  },
+  {
+   "answer": "Slender Opossum",
+   "aliases": [
+    "Marmosops"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fat-tailed Opossum",
+   "aliases": [
+    "Fat-tailed mouse opossum",
+    "Thylamys"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Elegant Fat-tailed Opossum",
+   "tier": 5
+  },
+  {
+   "answer": "Gracile Opossum",
+   "aliases": [
+    "Gracilinanus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Patagonian Opossum",
+   "aliases": [
+    "Lestodelphys"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Long-nosed Shrew Opossum",
+   "aliases": [
+    "Chilean shrew opossum",
+    "Rhyncholestes"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Incan Shrew Opossum",
+   "aliases": [
+    "Peruvian shrew opossum",
+    "Lestoros"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wakaleo",
+   "tier": 5
+  },
+  {
+   "answer": "Priscileo",
+   "tier": 5
+  },
+  {
+   "answer": "Microleo",
+   "tier": 5
+  },
+  {
+   "answer": "Nimbacinus",
+   "tier": 5
+  },
+  {
+   "answer": "Litokoala",
+   "tier": 5
+  },
+  {
+   "answer": "Ramsayia",
+   "tier": 5
+  },
+  {
+   "answer": "Euowenia",
+   "tier": 5
+  },
+  {
+   "answer": "Euryzygoma",
+   "tier": 5
+  },
+  {
+   "answer": "Hulitherium",
+   "tier": 5
+  },
+  {
+   "answer": "Maokopia",
+   "tier": 5
+  },
+  {
+   "answer": "Neohelos",
+   "tier": 5
+  },
+  {
+   "answer": "Silvabestius",
+   "tier": 5
+  },
+  {
+   "answer": "Borungaboodie",
+   "tier": 5
+  },
+  {
+   "answer": "Bohra",
+   "tier": 5
+  },
+  {
+   "answer": "Balbaroo",
+   "tier": 5
+  },
+  {
+   "answer": "Nambaroo",
+   "tier": 5
+  },
+  {
+   "answer": "Ganguroo",
+   "tier": 5
+  },
+  {
+   "answer": "Djarthia",
+   "tier": 5
+  },
+  {
+   "answer": "Argyrolagus",
+   "tier": 5
+  },
+  {
+   "answer": "Pig-footed Bandicoot",
+   "aliases": [
+    "Chaeropus"
+   ],
+   "tier": 6,
+   "lore": "A small bandicoot that ran on hoof-like toes. It vanished from the desert during the 20th century."
+  },
+  {
+   "answer": "Monito del Monte",
+   "aliases": [
+    "Dromiciops",
+    "Colocolo opossum"
+   ],
+   "tier": 6,
+   "lore": "A tiny South American marsupial more closely related to Australia's marsupials than to the opossums next door."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Platypus",
+   "reason": "A monotreme, a mammal that lays eggs. Not a marsupial."
+  },
+  {
+   "answer": "Echidna",
+   "aliases": [
+    "Spiny anteater"
+   ],
+   "reason": "A monotreme, an egg-laying mammal. Not a marsupial."
+  },
+  {
+   "answer": "Kangaroo rat",
+   "aliases": [
+    "Kangaroo mouse"
+   ],
+   "reason": "A North American rodent. It only borrows the name."
+  },
+  {
+   "answer": "Flying squirrel",
+   "reason": "A rodent. The sugar glider is its marsupial lookalike."
+  },
+  {
+   "answer": "Drop bear",
+   "reason": "A legend Australians tell tourists. Probably."
+  },
+  {
+   "answer": "Dingo",
+   "reason": "A wild dog, not a marsupial."
+  },
+  {
+   "answer": "Rabbit",
+   "aliases": [
+    "Hare"
+   ],
+   "reason": "A placental mammal, and an invader in Australia."
+  },
+  {
+   "answer": "Raccoon",
+   "reason": "A placental mammal, though it raids the same bins as the opossum."
+  },
+  {
+   "answer": "Kiwi",
+   "reason": "A flightless bird, not a marsupial."
+  },
+  {
+   "answer": "Thylacosmilus",
+   "aliases": [
+    "Marsupial sabretooth",
+    "Marsupial saber-tooth"
+   ],
+   "reason": "A sabre-toothed sparassodont: a close cousin of the marsupials, not quite one of them."
+  },
+  {
+   "answer": "Marsupial",
+   "aliases": [
+    "Marsupials",
+    "Marsupialia",
+    "Metatheria"
+   ],
+   "reason": "That's the whole group. Name one of them."
+  },
+  {
+   "answer": "Marsupial frog",
+   "aliases": [
+    "Pouched frog"
+   ],
+   "reason": "A frog that carries its eggs in a pouch. Not a marsupial."
+  },
+  {
+   "answer": "Seahorse",
+   "reason": "The father carries the young in a pouch, but it's a fish."
+  },
+  {
+   "answer": "Bandicoot rat",
+   "reason": "An Asian rat that only borrows the name."
+  },
+  {
+   "answer": "Hopping mouse",
+   "reason": "An Australian rodent. It hops, but has no pouch."
+  },
+  {
+   "answer": "Flying fox",
+   "aliases": [
+    "Fruit bat"
+   ],
+   "reason": "A fruit bat, not a marsupial, though Australia has plenty of them."
+  },
+  {
+   "answer": "Megalania",
+   "reason": "A giant lizard of Ice Age Australia, not a marsupial."
+  },
+  {
+   "answer": "Emu",
+   "aliases": [
+    "Emus"
+   ],
+   "reason": "A bird. It shares Australia's coat of arms with the kangaroo, but not the pouch."
+  },
+  {
+   "answer": "Kookaburra",
+   "reason": "A bird. No pouch, though it laughs as if it knew better."
+  },
+  {
+   "answer": "Cockatoo",
+   "aliases": [
+    "Galah",
+    "Cassowary",
+    "Lyrebird",
+    "Magpie"
+   ],
+   "reason": "A bird. Feathers, yes. Pouch, no."
+  },
+  {
+   "answer": "Crocodile",
+   "aliases": [
+    "Croc",
+    "Saltie",
+    "Goanna",
+    "Frill-necked lizard",
+    "Blue-tongue lizard",
+    "Snake"
+   ],
+   "reason": "A reptile. Australia has plenty of those too."
+  }
+ ],
+ "section": "Animals"
+}

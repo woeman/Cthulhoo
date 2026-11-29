@@ -1,0 +1,9 @@
+{
+  "id": "biology",
+  "name": "Biology",
+  "title": "The Living Abyss",
+  "blurb": "Cells, plants, animals, ecosystems, genes and the long road of evolution.",
+  "group": "Science",
+  "order": 14,
+  "asOf": "2026-11-30"
+}

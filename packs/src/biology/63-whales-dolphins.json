@@ -1,0 +1,1488 @@
+{
+ "id": "biology-whales-dolphins",
+ "text": "Name a whale, dolphin or porpoise.",
+ "category": "nature",
+ "flavor": "They sing across whole oceans. Not every song is meant for us.",
+ "rules": "Any cetacean, living or extinct, as a group or a single species.",
+ "answers": [
+  {
+   "answer": "Blue Whale",
+   "aliases": [
+    "Blue",
+    "Sibbald's rorqual",
+    "Sulphur-bottom",
+    "Sulphur-bottom whale",
+    "Balaenoptera musculus",
+    "Blue wail"
+   ],
+   "tier": 1,
+   "lore": "The largest animal known to have ever lived. Its tongue alone can weigh as much as an elephant."
+  },
+  {
+   "answer": "Killer Whale",
+   "aliases": [
+    "Orca",
+    "Willy",
+    "Free Willy",
+    "Shamu",
+    "Keiko",
+    "Tilikum",
+    "Orca whale",
+    "Orcinus orca",
+    "Killer",
+    "Old Tom",
+    "Lolita",
+    "Tokitae",
+    "Tahlequah",
+    "Luna",
+    "Springer",
+    "Corky",
+    "Killers of Eden",
+    "Eden killer whales",
+    "Southern resident",
+    "Southern resident killer whale",
+    "Transient orca",
+    "Bigg's killer whale",
+    "Type D orca",
+    "Ross Sea killer whale",
+    "Killa whale",
+    "Old Tom the killer whale"
+   ],
+   "tier": 1,
+   "lore": "Not a whale at all, but the largest dolphin.",
+   "lenient": [
+    {
+     "said": [
+      "Willy",
+      "Free Willy"
+     ],
+     "line": "That is one whale from one film. The deep counts the whole species on his behalf."
+    },
+    {
+     "said": [
+      "Shamu"
+     ],
+     "line": "A stage name, worn by several orcas at one theme park. The deep counts the species."
+    },
+    {
+     "said": [
+      "Keiko",
+      "Tilikum",
+      "Lolita",
+      "Tokitae",
+      "Tahlequah",
+      "Luna",
+      "Springer",
+      "Corky",
+      "Old Tom",
+      "Old Tom the killer whale"
+     ],
+     "line": "{said} is one orca with a name, not a species. The deep counts all of them through it."
+    },
+    {
+     "said": [
+      "Killers of Eden"
+     ],
+     "line": "One pod of orcas that helped the whalers at Eden. A gang, not a species. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Humpback Whale",
+   "aliases": [
+    "Humpback",
+    "Migaloo",
+    "Megaptera novaeangliae",
+    "Megaptera",
+    "Humphrey",
+    "Humpy",
+    "Humpie"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Migaloo",
+      "Humphrey"
+     ],
+     "line": "{said} is one whale with a name and a fan club. The deep counts the species."
+    }
+   ]
+  },
+  {
+   "answer": "Dolphin",
+   "aliases": [
+    "Dolphins",
+    "Delfin",
+    "Delphin",
+    "Dolfin",
+    "Dholphin",
+    "Olphin"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sperm Whale",
+   "aliases": [
+    "Cachalot",
+    "Moby Dick",
+    "Sperm",
+    "Physeter macrocephalus",
+    "Spermaceti whale",
+    "Mocha Dick",
+    "Moby",
+    "Monstro",
+    "Physeter"
+   ],
+   "tier": 1,
+   "lore": "Dives more than 2 km into the dark to hunt giant squid.",
+   "lenient": [
+    {
+     "said": [
+      "Moby Dick",
+      "Moby"
+     ],
+     "line": "One whale, white and fictional. You named a character. The deep counts the species."
+    },
+    {
+     "said": [
+      "Mocha Dick"
+     ],
+     "line": "One real whale, famous for fighting back against whalers. The deep counts its species, admiringly."
+    },
+    {
+     "said": [
+      "Monstro"
+     ],
+     "line": "The whale that swallowed Pinocchio. The deep counts the species and spits out the puppet."
+    }
+   ]
+  },
+  {
+   "answer": "Whale",
+   "aliases": [
+    "Whales"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Beluga",
+   "aliases": [
+    "Beluga Whale",
+    "White Whale",
+    "Sea Canary",
+    "Belukha",
+    "Delphinapterus leucas",
+    "Hvaldimir",
+    "Belooga",
+    "Baby beluga",
+    "Delphinapterus"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Hvaldimir"
+     ],
+     "line": "One beluga in a harness, suspected of spying. The deep counts the species and denies everything."
+    }
+   ]
+  },
+  {
+   "answer": "Narwhal",
+   "aliases": [
+    "Narwhale",
+    "Unicorn of the sea",
+    "Narwal",
+    "Monodon monoceros",
+    "Unicorn whale",
+    "Monodon"
+   ],
+   "tier": 2,
+   "lore": "Its 'horn' is a tooth that grows through its upper lip, sometimes three metres long."
+  },
+  {
+   "answer": "Bottlenose Dolphin",
+   "aliases": [
+    "Bottle-nosed Dolphin",
+    "Common Bottlenose Dolphin",
+    "Flipper",
+    "Bottlenose",
+    "Tursiops truncatus",
+    "Tursiops",
+    "Fungie",
+    "Moko",
+    "Monkey Mia dolphin",
+    "Port River dolphin",
+    "Bunbury dolphin",
+    "Opo",
+    "Opo the dolphin",
+    "Winter the dolphin"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Flipper"
+     ],
+     "line": "A television star, played by several dolphins in turn. The deep counts the species."
+    },
+    {
+     "said": [
+      "Fungie",
+      "Moko",
+      "Opo",
+      "Opo the dolphin"
+     ],
+     "line": "{said} is one friendly dolphin who liked people. The deep counts the species."
+    },
+    {
+     "said": [
+      "Winter the dolphin"
+     ],
+     "line": "One dolphin with a prosthetic tail and two films to her name. The deep counts the species."
+    }
+   ]
+  },
+  {
+   "answer": "Grey Whale",
+   "aliases": [
+    "Gray Whale",
+    "Grey",
+    "Gray",
+    "Eschrichtius robustus",
+    "Devil fish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Minke Whale",
+   "aliases": [
+    "Minke",
+    "Common Minke Whale",
+    "Lesser rorqual",
+    "Little piked whale",
+    "Piked whale",
+    "Balaenoptera acutorostrata"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fin Whale",
+   "aliases": [
+    "Finback",
+    "Finback Whale",
+    "Fin",
+    "Razorback",
+    "Common rorqual",
+    "Herring whale",
+    "Balaenoptera physalus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Right Whale",
+   "aliases": [
+    "Eubalaena"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bowhead Whale",
+   "aliases": [
+    "Greenland Right Whale",
+    "Bowhead",
+    "Greenland whale",
+    "Arctic whale",
+    "Polar whale",
+    "Arctic right whale",
+    "Balaena mysticetus",
+    "Balaena"
+   ],
+   "tier": 2,
+   "lore": "Can live for more than 200 years. Some alive today may have been born before Lovecraft was."
+  },
+  {
+   "answer": "Pilot Whale",
+   "aliases": [
+    "Blackfish",
+    "Pothead Whale",
+    "Pilot",
+    "Globicephala",
+    "Caaing whale",
+    "Ca'ing whale"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Porpoise",
+   "aliases": [
+    "Porpoises",
+    "Porpus",
+    "Porpose"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Harbour Porpoise",
+   "aliases": [
+    "Harbor Porpoise",
+    "Common Porpoise",
+    "Phocoena phocoena",
+    "Puffing pig",
+    "Herring hog",
+    "Mereswine",
+    "Phocoena"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pink River Dolphin",
+   "aliases": [
+    "Amazon River Dolphin",
+    "Boto",
+    "Amazon Dolphin",
+    "Pink Dolphin",
+    "Inia geoffrensis",
+    "Inia",
+    "Bouto",
+    "Bufeo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "River Dolphin",
+   "tier": 2
+  },
+  {
+   "answer": "Sei Whale",
+   "aliases": [
+    "Sei",
+    "Coalfish whale",
+    "Pollack whale",
+    "Rudolphi's rorqual",
+    "Balaenoptera borealis",
+    "Say whale"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Baleen Whale",
+   "aliases": [
+    "Baleen",
+    "Mysticete",
+    "Mysticeti"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toothed Whale",
+   "aliases": [
+    "Odontocete",
+    "Odontoceti",
+    "Toothed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Leviathan",
+   "tier": 2,
+   "openSecret": true,
+   "lore": "Technically right: a fossil sperm whale was first named Leviathan in 2010, until it turned out a mastodon already had the name."
+  },
+  {
+   "answer": "Beaked Whale",
+   "aliases": [
+    "Ziphiid",
+    "Mesoplodon",
+    "Mesoplodont whale"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cuvier's Beaked Whale",
+   "aliases": [
+    "Goose-beaked Whale",
+    "Cuvier's whale",
+    "Cuvier's",
+    "Ziphius cavirostris",
+    "Ziphius"
+   ],
+   "tier": 3,
+   "lore": "Holds the record for the deepest and longest dives of any mammal: almost 3,000 m, and over three hours."
+  },
+  {
+   "answer": "Bryde's Whale",
+   "aliases": [
+    "Tropical Whale",
+    "Bryde's",
+    "Balaenoptera brydei"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pygmy Sperm Whale",
+   "aliases": [
+    "Kogia breviceps",
+    "Kogia",
+    "Pygmy sperm"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dwarf Sperm Whale",
+   "aliases": [
+    "Kogia sima"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spinner Dolphin",
+   "aliases": [
+    "Spinner",
+    "Long-snouted spinner dolphin",
+    "Stenella longirostris",
+    "Stenella"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Common Dolphin",
+   "aliases": [
+    "Short-beaked Common Dolphin",
+    "Long-beaked Common Dolphin",
+    "Saddleback dolphin",
+    "Delphinus delphis",
+    "Delphinus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Risso's Dolphin",
+   "aliases": [
+    "Grampus",
+    "Risso's",
+    "Grey grampus",
+    "Grampus griseus",
+    "Pelorus Jack"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Pelorus Jack"
+     ],
+     "line": "One dolphin who escorted ships in New Zealand for over twenty years. The deep counts his species."
+    }
+   ]
+  },
+  {
+   "answer": "Dusky Dolphin",
+   "aliases": [
+    "Dusky",
+    "Lagenorhynchus obscurus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hector's Dolphin",
+   "aliases": [
+    "Hector's",
+    "Upokohue",
+    "Cephalorhynchus hectori",
+    "Cephalorhynchus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Maui Dolphin",
+   "aliases": [
+    "Popoto"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Irrawaddy Dolphin",
+   "aliases": [
+    "Irrawaddy",
+    "Orcaella brevirostris",
+    "Pesut",
+    "Mahakam river dolphin",
+    "Orcaella"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vaquita",
+   "aliases": [
+    "Gulf of California Porpoise",
+    "Phocoena sinus",
+    "Cochito",
+    "Panda of the sea"
+   ],
+   "tier": 3,
+   "lore": "The world's rarest marine mammal. Only around ten are thought to survive."
+  },
+  {
+   "answer": "False Killer Whale",
+   "aliases": [
+    "Pseudorca",
+    "Pseudorca crassidens",
+    "False killer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pygmy Killer Whale",
+   "aliases": [
+    "Slender blackfish",
+    "Feresa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Melon-headed Whale",
+   "aliases": [
+    "Electra dolphin",
+    "Many-toothed blackfish",
+    "Little killer whale",
+    "Peponocephala"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spotted Dolphin",
+   "tier": 3
+  },
+  {
+   "answer": "Striped Dolphin",
+   "aliases": [
+    "Striped",
+    "Euphrosyne dolphin",
+    "Blue-white dolphin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "White-sided Dolphin",
+   "tier": 3
+  },
+  {
+   "answer": "White-beaked Dolphin",
+   "aliases": [
+    "Squidhound",
+    "Lagenorhynchus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Commerson's Dolphin",
+   "aliases": [
+    "Commerson's",
+    "Skunk dolphin",
+    "Panda dolphin",
+    "Piebald dolphin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dall's Porpoise",
+   "aliases": [
+    "Dall's",
+    "Phocoenoides dalli"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Finless Porpoise",
+   "aliases": [
+    "Neophocaena",
+    "East Asian finless porpoise"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Baiji",
+   "aliases": [
+    "Yangtze River Dolphin",
+    "Chinese River Dolphin",
+    "Baiji dolphin",
+    "Yangtze dolphin",
+    "Lipotes",
+    "Lipotes vexillifer",
+    "Whitefin dolphin",
+    "Goddess of the Yangtze"
+   ],
+   "tier": 3,
+   "lore": "The Yangtze river dolphin, declared functionally extinct in 2006."
+  },
+  {
+   "answer": "Ganges River Dolphin",
+   "aliases": [
+    "Susu",
+    "South Asian River Dolphin",
+    "Ganges dolphin",
+    "Shushuk",
+    "Gangetic dolphin",
+    "Platanista"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Indus River Dolphin",
+   "aliases": [
+    "Indus dolphin",
+    "Bhulan",
+    "Platanista minor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Humpback Dolphin",
+   "aliases": [
+    "Hump-backed dolphin",
+    "Sousa",
+    "Tin Can Bay dolphin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rough-toothed Dolphin",
+   "aliases": [
+    "Steno bredanensis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fraser's Dolphin",
+   "aliases": [
+    "Fraser's",
+    "Sarawak dolphin",
+    "Shortsnout dolphin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Right Whale Dolphin",
+   "tier": 3
+  },
+  {
+   "answer": "Pygmy Right Whale",
+   "aliases": [
+    "Caperea",
+    "Caperea marginata",
+    "Pygmy right"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Omura's Whale",
+   "aliases": [
+    "Omura's"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rice's Whale",
+   "aliases": [
+    "Rice's",
+    "Balaenoptera ricei"
+   ],
+   "tier": 3,
+   "lore": "Recognised as a species only in 2021. Fewer than a hundred are thought to remain."
+  },
+  {
+   "answer": "Basilosaurus",
+   "tier": 3
+  },
+  {
+   "answer": "Ambulocetus",
+   "tier": 3,
+   "lore": "A 'walking whale' that lived on land and in water about 50 million years ago."
+  },
+  {
+   "answer": "Pakicetus",
+   "tier": 3
+  },
+  {
+   "answer": "North Atlantic Right Whale",
+   "aliases": [
+    "Northern Right Whale",
+    "Atlantic right whale",
+    "Eubalaena glacialis",
+    "Black right whale"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Southern Right Whale",
+   "aliases": [
+    "Eubalaena australis",
+    "Southern right"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rorqual",
+   "tier": 3
+  },
+  {
+   "answer": "Oceanic dolphin",
+   "aliases": [
+    "Delphinid",
+    "Delphinidae"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Baird's Beaked Whale",
+   "aliases": [
+    "Baird's whale",
+    "Baird's",
+    "Giant beaked whale",
+    "North Pacific bottlenose whale",
+    "Berardius"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Northern Bottlenose Whale",
+   "aliases": [
+    "Bottlenose whale",
+    "Hyperoodon ampullatus",
+    "Hyperoodon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Blainville's Beaked Whale",
+   "aliases": [
+    "Dense-beaked Whale",
+    "Blainville's whale",
+    "Blainville's"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gervais' Beaked Whale",
+   "aliases": [
+    "Gervais' whale",
+    "Gervais'",
+    "Antillean beaked whale",
+    "Gulf Stream beaked whale"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sowerby's Beaked Whale",
+   "aliases": [
+    "Sowerby's whale",
+    "Sowerby's",
+    "North Sea beaked whale"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Strap-toothed Whale",
+   "aliases": [
+    "Layard's beaked whale",
+    "Layard's whale",
+    "Strap-toothed beaked whale"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tucuxi",
+   "aliases": [
+    "Sotalia fluviatilis",
+    "Grey river dolphin",
+    "Sotalia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Guiana Dolphin",
+   "aliases": [
+    "Costero",
+    "Sotalia guianensis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Australian Snubfin Dolphin",
+   "aliases": [
+    "Snubfin",
+    "Snubfin dolphin",
+    "Orcaella heinsohni",
+    "Snubby"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Atlantic Humpback Dolphin",
+   "aliases": [
+    "Cameroon dolphin",
+    "Sousa teuszii"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Indo-Pacific Humpback Dolphin",
+   "aliases": [
+    "Chinese White Dolphin",
+    "Sousa chinensis",
+    "Hong Kong pink dolphin"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Chilean Dolphin",
+   "aliases": [
+    "Black dolphin"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Peale's Dolphin",
+   "aliases": [
+    "Peale's",
+    "Black-chinned dolphin"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hourglass Dolphin",
+   "aliases": [
+    "Hourglass"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Clymene Dolphin",
+   "aliases": [
+    "Clymene",
+    "Short-snouted spinner dolphin",
+    "Helmet dolphin"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Franciscana",
+   "aliases": [
+    "La Plata Dolphin",
+    "Toninha",
+    "Pontoporia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Antarctic Minke Whale",
+   "aliases": [
+    "Southern minke whale",
+    "Balaenoptera bonaerensis",
+    "Antarctic minke"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Atlantic Spotted Dolphin",
+   "tier": 4
+  },
+  {
+   "answer": "Pantropical Spotted Dolphin",
+   "tier": 4
+  },
+  {
+   "answer": "Heaviside's Dolphin",
+   "aliases": [
+    "Heaviside's",
+    "Benguela dolphin"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Long-finned Pilot Whale",
+   "aliases": [
+    "Globicephala melas"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Short-finned Pilot Whale",
+   "aliases": [
+    "Globicephala macrorhynchus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "North Pacific Right Whale",
+   "aliases": [
+    "Pacific right whale",
+    "Japanese right whale",
+    "Eubalaena japonica"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Atlantic White-sided Dolphin",
+   "tier": 4
+  },
+  {
+   "answer": "Pacific White-sided Dolphin",
+   "tier": 4
+  },
+  {
+   "answer": "Northern Right Whale Dolphin",
+   "tier": 4
+  },
+  {
+   "answer": "Southern Right Whale Dolphin",
+   "tier": 4
+  },
+  {
+   "answer": "Indo-Pacific Bottlenose Dolphin",
+   "aliases": [
+    "Tursiops aduncus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dorudon",
+   "tier": 4
+  },
+  {
+   "answer": "Squalodon",
+   "tier": 4
+  },
+  {
+   "answer": "Wholphin",
+   "aliases": [
+    "Wolphin"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Narluga",
+   "tier": 4
+  },
+  {
+   "answer": "Pygmy blue whale",
+   "tier": 4
+  },
+  {
+   "answer": "Dwarf minke whale",
+   "aliases": [
+    "Dwarf minke"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Archaeocete",
+   "aliases": [
+    "Archaeoceti"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Arnoux's Beaked Whale",
+   "aliases": [
+    "Arnoux's whale",
+    "Arnoux's",
+    "Southern four-toothed whale"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Southern Bottlenose Whale",
+   "aliases": [
+    "Antarctic bottlenose whale",
+    "Hyperoodon planifrons"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Longman's Beaked Whale",
+   "aliases": [
+    "Longman's whale",
+    "Tropical bottlenose whale",
+    "Indo-Pacific beaked whale"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shepherd's Beaked Whale",
+   "aliases": [
+    "Shepherd's whale",
+    "Tasman beaked whale",
+    "Tasmacetus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "True's Beaked Whale",
+   "aliases": [
+    "True's whale"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gray's Beaked Whale",
+   "aliases": [
+    "Gray's whale",
+    "Scamperdown whale",
+    "Southern beaked whale"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hector's Beaked Whale",
+   "aliases": [
+    "Hector's whale"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Andrews' Beaked Whale",
+   "aliases": [
+    "Andrews' whale",
+    "Bowdoin's beaked whale",
+    "Splaytooth beaked whale"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hubbs' Beaked Whale",
+   "aliases": [
+    "Hubbs' whale",
+    "Arch-beaked whale"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ginkgo-toothed Beaked Whale",
+   "aliases": [
+    "Ginkgo-toothed whale",
+    "Japanese beaked whale"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Stejneger's Beaked Whale",
+   "aliases": [
+    "Stejneger's whale",
+    "Bering Sea beaked whale",
+    "Sabre-toothed whale"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pygmy Beaked Whale",
+   "aliases": [
+    "Peruvian beaked whale",
+    "Bandolero beaked whale",
+    "Lesser beaked whale"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Deraniyagala's Beaked Whale",
+   "aliases": [
+    "Deraniyagala's whale"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Perrin's Beaked Whale",
+   "aliases": [
+    "Perrin's whale"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ramari's Beaked Whale",
+   "aliases": [
+    "Ramari's whale"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Burrunan Dolphin",
+   "aliases": [
+    "Tursiops australis",
+    "Burrunan"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Araguaian River Dolphin",
+   "tier": 5
+  },
+  {
+   "answer": "Bolivian River Dolphin",
+   "tier": 5
+  },
+  {
+   "answer": "Burmeister's Porpoise",
+   "aliases": [
+    "Burmeister's",
+    "Black porpoise"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spectacled Porpoise",
+   "tier": 5
+  },
+  {
+   "answer": "Eden's Whale",
+   "aliases": [
+    "Eden's",
+    "Balaenoptera edeni"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rodhocetus",
+   "tier": 5
+  },
+  {
+   "answer": "Maiacetus",
+   "tier": 5
+  },
+  {
+   "answer": "Perucetus",
+   "tier": 5
+  },
+  {
+   "answer": "Cetotherium",
+   "tier": 5
+  },
+  {
+   "answer": "Odobenocetops",
+   "tier": 5
+  },
+  {
+   "answer": "Kentriodon",
+   "tier": 5
+  },
+  {
+   "answer": "Aetiocetus",
+   "tier": 5
+  },
+  {
+   "answer": "Janjucetus",
+   "tier": 5
+  },
+  {
+   "answer": "Mammalodon",
+   "tier": 5
+  },
+  {
+   "answer": "Llanocetus",
+   "tier": 5
+  },
+  {
+   "answer": "Zygorhiza",
+   "tier": 5
+  },
+  {
+   "answer": "Remingtonocetus",
+   "tier": 5
+  },
+  {
+   "answer": "Protocetus",
+   "tier": 5
+  },
+  {
+   "answer": "Georgiacetus",
+   "tier": 5
+  },
+  {
+   "answer": "Brygmophyseter",
+   "tier": 5
+  },
+  {
+   "answer": "Zygophyseter",
+   "tier": 5
+  },
+  {
+   "answer": "Acrophyseter",
+   "tier": 5
+  },
+  {
+   "answer": "Indian Ocean humpback dolphin",
+   "aliases": [
+    "Sousa plumbea"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Australian humpback dolphin",
+   "aliases": [
+    "Sousa sahulensis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tamanend's bottlenose dolphin",
+   "aliases": [
+    "Tursiops erebennus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sato's beaked whale",
+   "aliases": [
+    "Berardius minimus",
+    "Kurotsuchi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Narrow-ridged finless porpoise",
+   "aliases": [
+    "Yangtze finless porpoise"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Indo-Pacific finless porpoise",
+   "tier": 5
+  },
+  {
+   "answer": "52-hertz whale",
+   "aliases": [
+    "52 Blue",
+    "Loneliest whale",
+    "World's loneliest whale"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "One whale, never seen, heard singing at a pitch nobody answers. Not a species. The deep relates. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Kutchicetus",
+   "tier": 5
+  },
+  {
+   "answer": "Indocetus",
+   "tier": 5
+  },
+  {
+   "answer": "Ichthyolestes",
+   "tier": 5
+  },
+  {
+   "answer": "Nalacetus",
+   "tier": 5
+  },
+  {
+   "answer": "Himalayacetus",
+   "tier": 5
+  },
+  {
+   "answer": "Peregocetus",
+   "tier": 5
+  },
+  {
+   "answer": "Phiomicetus",
+   "tier": 5
+  },
+  {
+   "answer": "Ankylorhiza",
+   "tier": 5
+  },
+  {
+   "answer": "Eurhinodelphis",
+   "tier": 5
+  },
+  {
+   "answer": "Parapontoporia",
+   "tier": 5
+  },
+  {
+   "answer": "Piscobalaena",
+   "tier": 5
+  },
+  {
+   "answer": "Herpetocetus",
+   "tier": 5
+  },
+  {
+   "answer": "Scaldicetus",
+   "tier": 5
+  },
+  {
+   "answer": "Albicetus",
+   "tier": 5
+  },
+  {
+   "answer": "Eobalaenoptera",
+   "tier": 5
+  },
+  {
+   "answer": "Waipatia",
+   "tier": 5
+  },
+  {
+   "answer": "Simocetus",
+   "tier": 5
+  },
+  {
+   "answer": "Coronodon",
+   "tier": 5
+  },
+  {
+   "answer": "Mystacodon",
+   "tier": 5
+  },
+  {
+   "answer": "Eocetus",
+   "tier": 5
+  },
+  {
+   "answer": "Chrysocetus",
+   "tier": 5
+  },
+  {
+   "answer": "Cynthiacetus",
+   "tier": 5
+  },
+  {
+   "answer": "Saghacetus",
+   "tier": 5
+  },
+  {
+   "answer": "Semirostrum",
+   "tier": 5
+  },
+  {
+   "answer": "Spade-toothed Whale",
+   "aliases": [
+    "Spade-toothed Beaked Whale",
+    "Bahamonde's beaked whale"
+   ],
+   "tier": 6,
+   "lore": "Possibly the rarest whale on Earth. No one has knowingly seen a living one."
+  },
+  {
+   "answer": "Livyatan",
+   "aliases": [
+    "Livyatan melvillei",
+    "Leviathan whale"
+   ],
+   "tier": 6,
+   "lore": "An extinct sperm whale with teeth over 30 cm long, named after the biblical Leviathan and Herman Melville."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Whale shark",
+   "reason": "A shark, the largest fish in the sea, but not a whale."
+  },
+  {
+   "answer": "Manatee",
+   "aliases": [
+    "Dugong",
+    "Sea cow",
+    "Steller's sea cow"
+   ],
+   "reason": "A sea cow, more closely related to elephants."
+  },
+  {
+   "answer": "Seal",
+   "aliases": [
+    "Sea lion",
+    "Walrus",
+    "Elephant seal",
+    "Leopard seal"
+   ],
+   "reason": "A pinniped, not a cetacean."
+  },
+  {
+   "answer": "Mahi-mahi",
+   "aliases": [
+    "Dolphinfish",
+    "Dorado"
+   ],
+   "reason": "A fish sometimes called the dolphinfish. Not a dolphin."
+  },
+  {
+   "answer": "Megalodon",
+   "reason": "A shark that probably ate whales."
+  },
+  {
+   "answer": "Shark",
+   "aliases": [
+    "Basking shark",
+    "Great white shark",
+    "Great white",
+    "Fish",
+    "Swordfish",
+    "Marlin",
+    "Stingray",
+    "Manta ray"
+   ],
+   "reason": "A fish. Cetaceans breathe air."
+  },
+  {
+   "answer": "Hippopotamus",
+   "aliases": [
+    "Hippo"
+   ],
+   "reason": "The whales' closest living relative, but not a cetacean."
+  },
+  {
+   "answer": "Ichthyosaur",
+   "aliases": [
+    "Mosasaur",
+    "Mosasaurus",
+    "Plesiosaur",
+    "Pliosaur",
+    "Liopleurodon"
+   ],
+   "reason": "A sea reptile from the age of dinosaurs, not a cetacean."
+  },
+  {
+   "answer": "Cetacean",
+   "aliases": [
+    "Cetacea"
+   ],
+   "reason": "That's the whole group. Name one of its members."
+  },
+  {
+   "answer": "Penguin",
+   "aliases": [
+    "Platypus",
+    "Sea otter",
+    "Otter",
+    "Turtle",
+    "Sea turtle",
+    "Polar bear",
+    "Octopus",
+    "Squid",
+    "Giant squid",
+    "Jellyfish",
+    "Krill",
+    "Plankton"
+   ],
+   "reason": "It lives in the sea, but it is no cetacean."
+  },
+  {
+   "answer": "Jonah's whale",
+   "aliases": [
+    "Jonah",
+    "Jonah and the whale"
+   ],
+   "reason": "The Book of Jonah says only 'a great fish'. Name a kind the deep can check."
+  },
+  {
+   "answer": "Whale of a time",
+   "reason": "Clearly. Now name a whale."
+  }
+ ],
+ "section": "Animals"
+}

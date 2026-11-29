@@ -1,0 +1,3396 @@
+{
+ "id": "biology-amphibians",
+ "text": "Name an amphibian.",
+ "category": "nature",
+ "flavor": "It lives two lives, one beneath the water and one above it. It remembers both.",
+ "rules": "Any amphibian, living or extinct, as a group or a single species: frogs, toads, newts, salamanders and the rest, tadpoles included. Reptiles such as lizards and turtles don't count.",
+ "answers": [
+  {
+   "answer": "Frog",
+   "aliases": [
+    "Anuran",
+    "Anura",
+    "Salientia",
+    "Batrachian",
+    "Mendhak",
+    "Mendak",
+    "Froggy",
+    "Puddock",
+    "Froggie"
+   ],
+   "tier": 1,
+   "lore": "Many drink not through their mouths but by soaking up water through a patch of skin on the belly."
+  },
+  {
+   "answer": "Toad",
+   "aliases": [
+    "True toad",
+    "Bufonid",
+    "Bufo",
+    "Hoptoad"
+   ],
+   "tier": 1,
+   "lore": "Touching one won't give you warts, but many can ooze poison from glands behind their eyes."
+  },
+  {
+   "answer": "Newt",
+   "aliases": [
+    "Eft"
+   ],
+   "tier": 1,
+   "lore": "Can regrow lost legs and tails, and even parts of their eyes and hearts."
+  },
+  {
+   "answer": "Salamander",
+   "aliases": [
+    "Salamandra",
+    "Caudate",
+    "Caudata",
+    "Urodele",
+    "Urodela",
+    "Salamandrid",
+    "Spring lizard",
+    "Spring lizards"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Spring lizard",
+      "Spring lizards"
+     ],
+     "line": "Not a lizard, whatever they call it in the Appalachians. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Axolotl",
+   "aliases": [
+    "Mexican walking fish",
+    "Mexican axolotl",
+    "Ajolote",
+    "Ambystoma mexicanum",
+    "Axolotl salamander"
+   ],
+   "tier": 1,
+   "openSecret": true,
+   "lore": "Stays a gilled, swimming larva all its life and can regrow lost limbs. It appears on Mexico's 50-peso note.",
+   "lenient": [
+    {
+     "said": [
+      "Mexican walking fish"
+     ],
+     "line": "Not a fish, and it barely walks. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Bullfrog",
+   "aliases": [
+    "American bullfrog",
+    "North American bullfrog",
+    "Lithobates catesbeianus",
+    "Rana catesbeiana"
+   ],
+   "tier": 1,
+   "lore": "Introduced around the world, it will eat almost anything that fits in its mouth, other bullfrogs included."
+  },
+  {
+   "answer": "Tree Frog",
+   "aliases": [
+    "Tree toad",
+    "Hylid",
+    "Hyla"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Poison Dart Frog",
+   "aliases": [
+    "Poison arrow frog",
+    "Dart frog",
+    "Poison frog",
+    "Dendrobatid",
+    "Dendrobates",
+    "Ranitomeya"
+   ],
+   "tier": 1,
+   "lore": "Its poison comes from the ants and mites it eats, so frogs raised in captivity are harmless."
+  },
+  {
+   "answer": "Cane Toad",
+   "aliases": [
+    "Marine toad",
+    "Giant toad",
+    "Rhinella marina",
+    "Bufo marinus",
+    "Rhinella"
+   ],
+   "tier": 1,
+   "lore": "Brought to Australia in 1935 to control beetles in the sugar cane, it failed at that and has spread across the north."
+  },
+  {
+   "answer": "Common Frog",
+   "aliases": [
+    "European common frog",
+    "Grass frog",
+    "Brown frog",
+    "Rana temporaria"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tadpole",
+   "aliases": [
+    "Polliwog",
+    "Pollywog",
+    "Poliwog"
+   ],
+   "tier": 2,
+   "lore": "Breathes through gills, and absorbs its own tail as it turns into a frog or toad."
+  },
+  {
+   "answer": "Caecilian",
+   "aliases": [
+    "Gymnophiona",
+    "Gymnophionan",
+    "Apoda",
+    "Apodan"
+   ],
+   "tier": 2,
+   "lore": "Legless and nearly blind, it burrows like a worm. It is the least known of the three living groups of amphibians."
+  },
+  {
+   "answer": "Red-eyed Tree Frog",
+   "aliases": [
+    "Red-eyed leaf frog",
+    "Agalychnis callidryas",
+    "Agalychnis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "White's Tree Frog",
+   "aliases": [
+    "Australian green tree frog",
+    "Green tree frog",
+    "Dumpy tree frog",
+    "Litoria caerulea",
+    "Ranoidea caerulea",
+    "Dumpy frog"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Common Toad",
+   "aliases": [
+    "European toad",
+    "Bufo bufo"
+   ],
+   "tier": 2,
+   "lore": "Returns each spring to the pond where it was born, and volunteers carry them across roads on the way."
+  },
+  {
+   "answer": "Natterjack Toad",
+   "aliases": [
+    "Natterjack",
+    "Epidalea calamita",
+    "Bufo calamita"
+   ],
+   "tier": 2,
+   "lore": "Runs rather than hops, and its rasping chorus can be heard more than a kilometre away."
+  },
+  {
+   "answer": "American Toad",
+   "aliases": [
+    "Anaxyrus americanus",
+    "Bufo americanus",
+    "Anaxyrus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Great Crested Newt",
+   "aliases": [
+    "Crested newt",
+    "Warty newt",
+    "Northern crested newt",
+    "GCN",
+    "Triturus cristatus",
+    "Triturus"
+   ],
+   "tier": 2,
+   "lore": "Strictly protected in Britain, where finding one in a pond can hold up building work."
+  },
+  {
+   "answer": "Smooth Newt",
+   "aliases": [
+    "Common newt",
+    "Lissotriton vulgaris",
+    "Triturus vulgaris",
+    "Lissotriton"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fire Salamander",
+   "aliases": [
+    "Common fire salamander",
+    "European fire salamander",
+    "Salamandra salamandra"
+   ],
+   "tier": 2,
+   "lore": "Its name comes from the old belief that salamanders could live in fire, perhaps because they crawled out of burning logs."
+  },
+  {
+   "answer": "Tiger Salamander",
+   "aliases": [
+    "Eastern tiger salamander",
+    "Barred tiger salamander",
+    "Western tiger salamander",
+    "Ambystoma tigrinum",
+    "Ambystoma mavortium"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hellbender",
+   "aliases": [
+    "Ozark hellbender",
+    "Eastern hellbender",
+    "Snot otter",
+    "Lasagna lizard",
+    "Allegheny alligator",
+    "Mud devil",
+    "Cryptobranchus",
+    "Cryptobranchus alleganiensis",
+    "Devil dog",
+    "Mud dog",
+    "Grampus",
+    "Hellbender salamander"
+   ],
+   "tier": 2,
+   "lore": "Nicknamed the snot otter and the lasagna lizard, it breathes mostly through its wrinkled skin.",
+   "lenient": [
+    {
+     "said": [
+      "Snot otter",
+      "Lasagna lizard"
+     ],
+     "line": "A real nickname. It is neither an otter nor a lizard. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Mudpuppy",
+   "aliases": [
+    "Waterdog",
+    "Necturus",
+    "Necturus maculosus",
+    "Mudpuppy salamander"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Olm",
+   "aliases": [
+    "Proteus",
+    "Proteus anguinus",
+    "Human fish",
+    "Blind cave salamander",
+    "Olm salamander"
+   ],
+   "tier": 2,
+   "lore": "Locals in Slovenia once took olms for baby dragons. One was found to have stayed in the same spot for seven years."
+  },
+  {
+   "answer": "Giant Salamander",
+   "aliases": [
+    "Cryptobranchid",
+    "Andrias"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chinese Giant Salamander",
+   "aliases": [
+    "Wawa yu",
+    "Baby fish",
+    "Andrias davidianus"
+   ],
+   "tier": 2,
+   "lore": "Among the largest amphibians alive. Its cry is said to sound like a baby's, hence its Chinese name, 'baby fish'."
+  },
+  {
+   "answer": "Goliath Frog",
+   "aliases": [
+    "Giant slippery frog",
+    "Conraua goliath",
+    "Conraua"
+   ],
+   "tier": 2,
+   "lore": "The largest frog alive, weighing up to about 3 kg. Some move heavy stones to build ponds for their eggs."
+  },
+  {
+   "answer": "Glass Frog",
+   "aliases": [
+    "Centrolenid",
+    "Centrolenidae",
+    "Hyalinobatrachium"
+   ],
+   "tier": 2,
+   "lore": "Its belly is see-through. While it sleeps, it packs most of its red blood cells into its liver to become nearly invisible."
+  },
+  {
+   "answer": "Golden Poison Frog",
+   "aliases": [
+    "Golden dart frog",
+    "Golden poison dart frog",
+    "Phyllobates",
+    "Phyllobates terribilis"
+   ],
+   "tier": 2,
+   "lore": "Perhaps the most poisonous animal on Earth: one carries enough toxin to kill about ten people."
+  },
+  {
+   "answer": "Leopard Frog",
+   "aliases": [
+    "Northern leopard frog",
+    "Meadow frog",
+    "Lithobates pipiens",
+    "Rana pipiens",
+    "Lithobates"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wood Frog",
+   "aliases": [
+    "Lithobates sylvaticus",
+    "Rana sylvatica"
+   ],
+   "tier": 2,
+   "lore": "Freezes solid in winter, its heart stopped, and thaws back to life in spring."
+  },
+  {
+   "answer": "Spring Peeper",
+   "aliases": [
+    "Peeper",
+    "Pseudacris crucifer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pacman Frog",
+   "aliases": [
+    "Horned frog",
+    "Ornate horned frog",
+    "Argentine horned frog",
+    "Cranwell's horned frog",
+    "Chacoan horned frog",
+    "Brazilian horned frog",
+    "Amazon horned frog",
+    "Ceratophrys",
+    "Ceratophrys ornata"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "African Clawed Frog",
+   "aliases": [
+    "Clawed frog",
+    "African clawed toad",
+    "Clawed toad",
+    "Platanna",
+    "Xenopus",
+    "Xenopus laevis"
+   ],
+   "tier": 2,
+   "lore": "Once used as a pregnancy test: injected with a pregnant woman's urine, a female would lay eggs."
+  },
+  {
+   "answer": "Golden Toad",
+   "aliases": [
+    "Monteverde golden toad",
+    "Monteverde toad",
+    "Incilius periglenes",
+    "Bufo periglenes"
+   ],
+   "tier": 2,
+   "lore": "Bright orange and found only near Monteverde in Costa Rica, it has not been seen since 1989."
+  },
+  {
+   "answer": "Fire-bellied Toad",
+   "aliases": [
+    "Fire-bellied frog",
+    "Oriental fire-bellied toad",
+    "European fire-bellied toad",
+    "Bombina",
+    "Bombina orientalis",
+    "Bombina bombina"
+   ],
+   "tier": 2,
+   "lore": "When threatened, it arches its back to flash its bright red belly, a pose called the unken reflex."
+  },
+  {
+   "answer": "Surinam Toad",
+   "aliases": [
+    "Suriname toad",
+    "Pipa",
+    "Pipa pipa"
+   ],
+   "tier": 2,
+   "lore": "The female's eggs sink into the skin of her back, and the young later emerge from it as tiny toads."
+  },
+  {
+   "answer": "Flying Frog",
+   "aliases": [
+    "Gliding frog",
+    "Rhacophorus",
+    "Rhacophorid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Palmate Newt",
+   "aliases": [
+    "Lissotriton helveticus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alpine Newt",
+   "aliases": [
+    "Ichthyosaura alpestris",
+    "Triturus alpestris"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Iberian Ribbed Newt",
+   "aliases": [
+    "Sharp-ribbed newt",
+    "Spanish ribbed newt",
+    "Ribbed newt",
+    "Pleurodeles",
+    "Pleurodeles waltl"
+   ],
+   "tier": 3,
+   "lore": "Under attack, it pushes its sharp ribs out through its skin as poison-tipped spines."
+  },
+  {
+   "answer": "Eastern Newt",
+   "aliases": [
+    "Red-spotted newt",
+    "Red eft",
+    "Notophthalmus",
+    "Notophthalmus viridescens"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "California Newt",
+   "aliases": [
+    "Taricha",
+    "Taricha torosa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rough-skinned Newt",
+   "aliases": [
+    "Roughskin newt",
+    "Taricha granulosa"
+   ],
+   "tier": 3,
+   "lore": "Some carry enough poison to kill several people, and the garter snakes that eat them have evolved to resist it."
+  },
+  {
+   "answer": "Fire-bellied Newt",
+   "aliases": [
+    "Cynops"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Japanese Giant Salamander",
+   "aliases": [
+    "Hanzaki",
+    "Andrias japonicus",
+    "Osanshouo",
+    "Oosanshouuo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spotted Salamander",
+   "aliases": [
+    "Yellow-spotted salamander",
+    "Ambystoma maculatum"
+   ],
+   "tier": 3,
+   "lore": "Its eggs hold green algae, making it one of the few vertebrates known to host a photosynthetic partner."
+  },
+  {
+   "answer": "Mole Salamander",
+   "aliases": [
+    "Ambystoma",
+    "Ambystomatid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lungless Salamander",
+   "aliases": [
+    "Plethodontid",
+    "Plethodon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Siren",
+   "aliases": [
+    "Sirenid",
+    "Greater siren",
+    "Lesser siren",
+    "Mud eel",
+    "Siren lacertina",
+    "Siren intermedia",
+    "Siren salamander"
+   ],
+   "tier": 3,
+   "lore": "Has tiny front legs and no back legs at all, and can wait out droughts sealed in a cocoon of slime."
+  },
+  {
+   "answer": "Amphiuma",
+   "aliases": [
+    "Amphiumid",
+    "Congo eel",
+    "Ditch eel",
+    "Two-toed amphiuma",
+    "Three-toed amphiuma",
+    "Congo snake",
+    "Amphiuma means"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Edible Frog",
+   "aliases": [
+    "Pelophylax esculentus",
+    "Rana esculenta"
+   ],
+   "tier": 3,
+   "lore": "Not a true species but a hybrid of the pool frog and the marsh frog, which keeps going by mating with one of its parents."
+  },
+  {
+   "answer": "Pool Frog",
+   "aliases": [
+    "Pelophylax lessonae",
+    "Rana lessonae"
+   ],
+   "tier": 3,
+   "lore": "Died out in Britain in the 1990s, and was brought back to Norfolk from Sweden in 2005."
+  },
+  {
+   "answer": "Marsh Frog",
+   "aliases": [
+    "Laughing frog",
+    "Pelophylax ridibundus",
+    "Rana ridibunda"
+   ],
+   "tier": 3,
+   "lore": "Brought to Kent in 1935, it now fills Romney Marsh with its loud, laughing calls."
+  },
+  {
+   "answer": "Midwife Toad",
+   "aliases": [
+    "Common midwife toad",
+    "Alytes",
+    "Alytes obstetricans"
+   ],
+   "tier": 3,
+   "lore": "The male carries the eggs wrapped around his back legs until they are ready to hatch."
+  },
+  {
+   "answer": "Yellow-bellied Toad",
+   "aliases": [
+    "Bombina variegata"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "European Green Toad",
+   "aliases": [
+    "Green toad",
+    "Bufotes viridis",
+    "Bufo viridis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Western Toad",
+   "aliases": [
+    "Boreal toad",
+    "Anaxyrus boreas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Colorado River Toad",
+   "aliases": [
+    "Sonoran Desert toad",
+    "Incilius alvarius",
+    "Bufo alvarius"
+   ],
+   "tier": 3,
+   "lore": "Its skin glands make a powerful psychedelic, and in 2022 the US National Park Service asked people to stop licking it."
+  },
+  {
+   "answer": "Spadefoot Toad",
+   "aliases": [
+    "Spadefoot",
+    "Common spadefoot",
+    "Garlic toad",
+    "Western spadefoot",
+    "Eastern spadefoot",
+    "Iberian spadefoot",
+    "Couch's spadefoot",
+    "Scaphiopus",
+    "Spea",
+    "Pelobates",
+    "Plains spadefoot"
+   ],
+   "tier": 3,
+   "lore": "In the desert it can stay buried for most of the year, then race from egg to toadlet within a couple of weeks after rain."
+  },
+  {
+   "answer": "African Bullfrog",
+   "aliases": [
+    "Pixie frog",
+    "Giant bullfrog",
+    "African giant bullfrog",
+    "Pyxicephalus",
+    "Pyxicephalus adspersus"
+   ],
+   "tier": 3,
+   "lore": "Males guard their tadpoles fiercely and will dig channels to free them from drying pools."
+  },
+  {
+   "answer": "Indian Bullfrog",
+   "aliases": [
+    "Tiger frog",
+    "Indus Valley bullfrog",
+    "Hoplobatrachus tigerinus"
+   ],
+   "tier": 3,
+   "lore": "In the breeding season males turn bright yellow and puff out blue vocal sacs."
+  },
+  {
+   "answer": "Green Frog",
+   "aliases": [
+    "Bronze frog",
+    "Lithobates clamitans",
+    "Rana clamitans"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "European Tree Frog",
+   "aliases": [
+    "Common tree frog",
+    "Hyla arborea"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grey Tree Frog",
+   "aliases": [
+    "Cope's grey tree frog",
+    "Hyla versicolor",
+    "Hyla chrysoscelis",
+    "Gray Tree Frog",
+    "Cope's gray tree frog",
+    "Dryophytes",
+    "Dryophytes versicolor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "American Green Tree Frog",
+   "aliases": [
+    "Hyla cinerea"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pacific Tree Frog",
+   "aliases": [
+    "Pacific chorus frog",
+    "Pseudacris regilla"
+   ],
+   "tier": 3,
+   "lore": "Its call is the 'ribbit' heard in countless Hollywood films, wherever they are set."
+  },
+  {
+   "answer": "Cuban Tree Frog",
+   "aliases": [
+    "Osteopilus septentrionalis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chorus Frog",
+   "aliases": [
+    "Boreal chorus frog",
+    "Western chorus frog",
+    "Pseudacris"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Strawberry Poison Frog",
+   "aliases": [
+    "Strawberry dart frog",
+    "Blue jeans frog",
+    "Oophaga pumilio",
+    "Strawberry poison dart frog",
+    "Oophaga"
+   ],
+   "tier": 3,
+   "lore": "Mothers carry each tadpole up to a pool of water in a plant and feed it unfertilised eggs."
+  },
+  {
+   "answer": "Blue Poison Dart Frog",
+   "aliases": [
+    "Blue dart frog",
+    "Blue poison frog",
+    "Okopipi",
+    "Dendrobates azureus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mantella",
+   "aliases": [
+    "Golden mantella",
+    "Mantella aurantiaca",
+    "Mantella frog",
+    "Painted mantella"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tomato Frog",
+   "aliases": [
+    "Madagascar tomato frog",
+    "Dyscophus",
+    "Dyscophus antongilii"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Desert Rain Frog",
+   "aliases": [
+    "Breviceps macrops"
+   ],
+   "tier": 3,
+   "lore": "A round little frog of the coastal dunes of Namibia and South Africa, famous online for a squeak like a dog's toy."
+  },
+  {
+   "answer": "Coqui",
+   "aliases": [
+    "Common coqui",
+    "Eleutherodactylus coqui",
+    "Coqui frog"
+   ],
+   "tier": 3,
+   "lore": "Named for its two-note call, it is a symbol of Puerto Rico, but in Hawaii it is a noisy pest."
+  },
+  {
+   "answer": "Wallace's Flying Frog",
+   "aliases": [
+    "Rhacophorus nigropalmatus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Purple Frog",
+   "aliases": [
+    "Mahabali frog",
+    "Pignose frog",
+    "Pig-nosed frog",
+    "Indian purple frog",
+    "Nasikabatrachus",
+    "Nasikabatrachus sahyadrensis"
+   ],
+   "tier": 3,
+   "lore": "Spends almost its whole life underground in India's Western Ghats, surfacing for only about two weeks a year to breed."
+  },
+  {
+   "answer": "Hairy Frog",
+   "aliases": [
+    "Horror frog",
+    "Wolverine frog",
+    "Trichobatrachus",
+    "Trichobatrachus robustus"
+   ],
+   "tier": 3,
+   "lore": "When threatened, it breaks the bones in its toes and pushes them out through its skin as claws."
+  },
+  {
+   "answer": "Gastric-brooding Frog",
+   "aliases": [
+    "Platypus frog",
+    "Southern gastric-brooding frog",
+    "Northern gastric-brooding frog",
+    "Rheobatrachus",
+    "Rheobatrachus silus"
+   ],
+   "tier": 3,
+   "lore": "The female swallowed her eggs and gave birth to froglets through her mouth. It has not been seen since the 1980s."
+  },
+  {
+   "answer": "Darwin's Frog",
+   "aliases": [
+    "Rhinoderma",
+    "Rhinoderma darwinii"
+   ],
+   "tier": 3,
+   "lore": "Found by Charles Darwin in Chile. The male raises the tadpoles in his throat pouch, then spits out tiny frogs."
+  },
+  {
+   "answer": "Corroboree Frog",
+   "aliases": [
+    "Southern corroboree frog",
+    "Northern corroboree frog",
+    "Pseudophryne corroboree",
+    "Corroboree"
+   ],
+   "tier": 3,
+   "lore": "Makes its own poison, rather than taking it from its food as poison dart frogs do."
+  },
+  {
+   "answer": "Panamanian Golden Frog",
+   "aliases": [
+    "Golden frog",
+    "Atelopus zeteki"
+   ],
+   "tier": 3,
+   "lore": "Waves its arms to signal over the noise of rushing streams. It is thought to be extinct in the wild."
+  },
+  {
+   "answer": "Harlequin Toad",
+   "aliases": [
+    "Harlequin frog",
+    "Stubfoot toad",
+    "Atelopus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lake Titicaca Water Frog",
+   "aliases": [
+    "Titicaca water frog",
+    "Scrotum frog",
+    "Telmatobius culeus",
+    "Telmatobius"
+   ],
+   "tier": 3,
+   "lore": "Rarely needs to surface: its loose, baggy skin soaks up oxygen from the cold lake water."
+  },
+  {
+   "answer": "African Dwarf Frog",
+   "aliases": [
+    "Dwarf clawed frog",
+    "Hymenochirus",
+    "Dwarf frog"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "True Frog",
+   "aliases": [
+    "Ranid",
+    "Ranidae",
+    "Rana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Froglet",
+   "aliases": [
+    "Toadlet",
+    "Crinia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Marbled Newt",
+   "aliases": [
+    "Triturus marmoratus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Japanese Fire-bellied Newt",
+   "aliases": [
+    "Japanese newt",
+    "Cynops pyrrhogaster"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Chinese Fire-bellied Newt",
+   "aliases": [
+    "Oriental fire-bellied newt",
+    "Cynops orientalis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Crocodile Newt",
+   "aliases": [
+    "Himalayan newt",
+    "Tylototriton",
+    "Indian newt"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Emperor Newt",
+   "aliases": [
+    "Mandarin newt",
+    "Mandarin salamander",
+    "Tylototriton shanjing"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Paddle-tail Newt",
+   "aliases": [
+    "Paddle-tailed newt",
+    "Paramesotriton"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kaiser's Spotted Newt",
+   "aliases": [
+    "Emperor spotted newt",
+    "Neurergus kaiseri"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "South China Giant Salamander",
+   "aliases": [
+    "Andrias sligoi"
+   ],
+   "tier": 4,
+   "lore": "Named as a species of its own in 2019, it may be the largest amphibian on Earth."
+  },
+  {
+   "answer": "Alpine Salamander",
+   "aliases": [
+    "Salamandra atra"
+   ],
+   "tier": 4,
+   "lore": "Gives birth to live young after a pregnancy that can last three years or more."
+  },
+  {
+   "answer": "Siberian Salamander",
+   "aliases": [
+    "Salamandrella",
+    "Salamandrella keyserlingii"
+   ],
+   "tier": 4,
+   "lore": "Can survive being frozen in winter at −35 °C, and by some accounts at temperatures as low as −50 °C."
+  },
+  {
+   "answer": "Marbled Salamander",
+   "aliases": [
+    "Ambystoma opacum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Blue-spotted Salamander",
+   "aliases": [
+    "Ambystoma laterale"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Long-toed Salamander",
+   "aliases": [
+    "Ambystoma macrodactylum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Red Salamander",
+   "aliases": [
+    "Pseudotriton ruber"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Red-backed Salamander",
+   "aliases": [
+    "Eastern red-backed salamander",
+    "Redback salamander",
+    "Plethodon cinereus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Slimy Salamander",
+   "aliases": [
+    "Plethodon glutinosus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dusky Salamander",
+   "aliases": [
+    "Desmognathus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cave Salamander",
+   "aliases": [
+    "Eurycea lucifuga"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Texas Blind Salamander",
+   "aliases": [
+    "Eurycea rathbuni",
+    "Typhlomolge"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ensatina",
+   "aliases": [
+    "Ensatina eschscholtzii",
+    "Ensatina salamander"
+   ],
+   "tier": 4,
+   "lore": "A ring species: its forms circle California's Central Valley, and where the two ends of the ring meet, they barely interbreed."
+  },
+  {
+   "answer": "Pacific Giant Salamander",
+   "aliases": [
+    "Coastal giant salamander",
+    "California giant salamander",
+    "Dicamptodon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ringed Caecilian",
+   "aliases": [
+    "Siphonops annulatus",
+    "Siphonops"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mexican Burrowing Caecilian",
+   "aliases": [
+    "Dermophis mexicanus",
+    "Dermophis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rubber Eel",
+   "aliases": [
+    "Typhlonectes",
+    "Typhlonectes natans"
+   ],
+   "tier": 4,
+   "lore": "Sold in pet shops as the rubber eel, it is really a caecilian that lives in water."
+  },
+  {
+   "answer": "Moor Frog",
+   "aliases": [
+    "Rana arvalis"
+   ],
+   "tier": 4,
+   "lore": "Males turn sky blue for a few days in the breeding season."
+  },
+  {
+   "answer": "Agile Frog",
+   "aliases": [
+    "Rana dalmatina"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Painted Frog",
+   "aliases": [
+    "Discoglossus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Parsley Frog",
+   "aliases": [
+    "Pelodytes",
+    "Pelodytes punctatus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Southern Leopard Frog",
+   "aliases": [
+    "Lithobates sphenocephalus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pickerel Frog",
+   "aliases": [
+    "Lithobates palustris"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Red-legged Frog",
+   "aliases": [
+    "California red-legged frog",
+    "Northern red-legged frog",
+    "Rana draytonii",
+    "Rana aurora"
+   ],
+   "tier": 4,
+   "lore": "Thought to be the frog of Mark Twain's story The Celebrated Jumping Frog of Calaveras County."
+  },
+  {
+   "answer": "Cricket Frog",
+   "aliases": [
+    "Northern cricket frog",
+    "Acris"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fowler's Toad",
+   "aliases": [
+    "Anaxyrus fowleri"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Asian Common Toad",
+   "aliases": [
+    "Asian toad",
+    "Black-spined toad",
+    "Common Indian toad",
+    "Duttaphrynus melanostictus",
+    "Indian toad"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kihansi Spray Toad",
+   "aliases": [
+    "Nectophrynoides asperginis"
+   ],
+   "tier": 4,
+   "lore": "Lived only in the spray of waterfalls in one Tanzanian gorge. When a dam cut the spray, it survived only in zoos."
+  },
+  {
+   "answer": "Budgett's Frog",
+   "aliases": [
+    "Hippo frog",
+    "Lepidobatrachus",
+    "Lepidobatrachus laevis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Asian Horned Frog",
+   "aliases": [
+    "Malayan horned frog",
+    "Asian horned toad",
+    "Long-nosed horned frog",
+    "Malayan leaf frog",
+    "Megophrys",
+    "Megophrys nasuta"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rain Frog",
+   "aliases": [
+    "Black rain frog",
+    "Cape rain frog",
+    "Breviceps"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Malabar Gliding Frog",
+   "aliases": [
+    "Malabar flying frog",
+    "Rhacophorus malabaricus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Turtle Frog",
+   "aliases": [
+    "Myobatrachus gouldii"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Water-holding Frog",
+   "aliases": [
+    "Cyclorana",
+    "Cyclorana platycephala"
+   ],
+   "tier": 4,
+   "lore": "Waits out drought underground in a cocoon, swollen with water. Aboriginal Australians dug it up as a source of water."
+  },
+  {
+   "answer": "Banjo Frog",
+   "aliases": [
+    "Pobblebonk",
+    "Eastern banjo frog",
+    "Limnodynastes dumerilii",
+    "Northern banjo frog"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mossy Frog",
+   "aliases": [
+    "Vietnamese mossy frog",
+    "Theloderma corticale"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bornean Flat-headed Frog",
+   "aliases": [
+    "Lungless frog",
+    "Barbourula kalimantanensis"
+   ],
+   "tier": 4,
+   "lore": "In 2008 it became the first frog known to have no lungs. It breathes through its skin."
+  },
+  {
+   "answer": "Reed Frog",
+   "aliases": [
+    "Painted reed frog",
+    "Hyperolius"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Narrow-mouthed Frog",
+   "aliases": [
+    "Narrowmouth toad",
+    "Microhylid",
+    "Microhylidae"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Asian Painted Frog",
+   "aliases": [
+    "Banded bullfrog",
+    "Chubby frog",
+    "Kaloula",
+    "Kaloula pulchra"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Leaf Frog",
+   "aliases": [
+    "Monkey frog",
+    "Phyllomedusa"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Waxy Monkey Frog",
+   "aliases": [
+    "Phyllomedusa sauvagii"
+   ],
+   "tier": 4,
+   "lore": "Wipes a waxy coat over its skin to keep from drying out in the sun."
+  },
+  {
+   "answer": "Giant Monkey Frog",
+   "aliases": [
+    "Giant leaf frog",
+    "Kambo",
+    "Phyllomedusa bicolor",
+    "Kambo frog"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Amazon Milk Frog",
+   "aliases": [
+    "Milk frog",
+    "Mission golden-eyed tree frog",
+    "Trachycephalus resinifictrix"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Foam-nest Frog",
+   "aliases": [
+    "Grey foam-nest tree frog",
+    "Foam-nest tree frog",
+    "Chiromantis",
+    "Chiromantis xerampelina",
+    "Gray foam-nest tree frog"
+   ],
+   "tier": 4,
+   "lore": "Groups whip up a nest of foam on a branch over water, and the tadpoles drop out into the pool below."
+  },
+  {
+   "answer": "Tailed Frog",
+   "aliases": [
+    "Coastal tailed frog",
+    "Ascaphus"
+   ],
+   "tier": 4,
+   "lore": "The male's 'tail' is really a mating organ, so eggs are fertilised inside the female, safe from fast mountain streams."
+  },
+  {
+   "answer": "Crab-eating Frog",
+   "aliases": [
+    "Mangrove frog",
+    "Fejervarya cancrivora"
+   ],
+   "tier": 4,
+   "lore": "One of very few amphibians that can live in salty water, in the mangroves of South-east Asia."
+  },
+  {
+   "answer": "Paradoxical Frog",
+   "aliases": [
+    "Shrinking frog",
+    "Pseudis paradoxa"
+   ],
+   "tier": 4,
+   "lore": "Its tadpole can be three or four times longer than the adult frog it shrinks into."
+  },
+  {
+   "answer": "Mexican Burrowing Toad",
+   "aliases": [
+    "Rhinophrynus dorsalis"
+   ],
+   "tier": 4,
+   "lore": "Pokes its tongue straight out to slurp up termites, rather than flipping it out as other frogs do."
+  },
+  {
+   "answer": "Dyeing Poison Frog",
+   "aliases": [
+    "Dyeing dart frog",
+    "Dendrobates tinctorius"
+   ],
+   "tier": 4,
+   "lore": "Legend says rubbing it on young parrots changed the colour of their feathers."
+  },
+  {
+   "answer": "Green and Black Poison Frog",
+   "aliases": [
+    "Green and black dart frog",
+    "Dendrobates auratus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Phantasmal Poison Frog",
+   "aliases": [
+    "Phantasmal dart frog",
+    "Epipedobates tricolor"
+   ],
+   "tier": 4,
+   "lore": "Its toxin, a painkiller far stronger than morphine, set off a search for new pain drugs."
+  },
+  {
+   "answer": "Yellow-banded Poison Frog",
+   "aliases": [
+    "Bumblebee poison frog",
+    "Yellow-headed poison frog",
+    "Dendrobates leucomelas",
+    "Bumblebee dart frog",
+    "Bumblebee poison dart frog"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mountain Chicken",
+   "aliases": [
+    "Mountain chicken frog",
+    "Giant ditch frog",
+    "Leptodactylus fallax"
+   ],
+   "tier": 4,
+   "lore": "A giant frog of Dominica and Montserrat, once eaten as a national dish and now critically endangered."
+  },
+  {
+   "answer": "Marsupial Frog",
+   "aliases": [
+    "Gastrotheca"
+   ],
+   "tier": 4,
+   "lore": "The female carries her eggs in a pouch on her back until they hatch."
+  },
+  {
+   "answer": "Green and Golden Bell Frog",
+   "aliases": [
+    "Green and gold bell frog",
+    "Litoria aurea",
+    "Golden bell frog",
+    "Bell frog"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "New Zealand Frog",
+   "aliases": [
+    "Leiopelma",
+    "Leiopelmatid",
+    "Pepeketua"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Water Frog",
+   "aliases": [
+    "Pelophylax",
+    "European water frog"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Brook Salamander",
+   "aliases": [
+    "Eurycea"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Temnospondyl",
+   "aliases": [
+    "Temnospondyli"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Eryops",
+   "tier": 4
+  },
+  {
+   "answer": "Diplocaulus",
+   "tier": 4,
+   "lore": "Had a boomerang-shaped head, perhaps to help it glide through the water."
+  },
+  {
+   "answer": "Ichthyostega",
+   "tier": 4,
+   "lore": "Once hailed as the first four-legged animal. It had seven toes on each back foot."
+  },
+  {
+   "answer": "Italian Crested Newt",
+   "aliases": [
+    "Triturus carnifex"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Danube Crested Newt",
+   "aliases": [
+    "Triturus dobrogicus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Banded Newt",
+   "aliases": [
+    "Ommatotriton"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Carpathian Newt",
+   "aliases": [
+    "Lissotriton montandoni"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pyrenean Brook Newt",
+   "aliases": [
+    "Calotriton asper",
+    "Pyrenean newt"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Black-spotted Newt",
+   "aliases": [
+    "Notophthalmus meridionalis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Striped Newt",
+   "aliases": [
+    "Notophthalmus perstriatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Red-bellied Newt",
+   "aliases": [
+    "Taricha rivularis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Japanese Sword-tailed Newt",
+   "aliases": [
+    "Sword-tailed newt",
+    "Cynops ensicauda"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hong Kong Newt",
+   "aliases": [
+    "Paramesotriton hongkongensis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Golden-striped Salamander",
+   "aliases": [
+    "Chioglossa lusitanica"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spectacled Salamander",
+   "aliases": [
+    "Salamandrina"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lycian Salamander",
+   "aliases": [
+    "Luschan's salamander",
+    "Lyciasalamandra"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hynobius",
+   "aliases": [
+    "Asian salamander",
+    "Hynobiid",
+    "Korean salamander"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Clouded Salamander",
+   "aliases": [
+    "Aneides ferreus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Arboreal Salamander",
+   "aliases": [
+    "Aneides lugubris"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wandering Salamander",
+   "aliases": [
+    "Aneides vagrans"
+   ],
+   "tier": 5,
+   "lore": "Lives high in California's redwoods and can steer like a skydiver if it falls."
+  },
+  {
+   "answer": "Jefferson Salamander",
+   "aliases": [
+    "Ambystoma jeffersonianum"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "California Tiger Salamander",
+   "aliases": [
+    "Ambystoma californiense"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Flatwoods Salamander",
+   "aliases": [
+    "Ambystoma cingulatum"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lake Patzcuaro Salamander",
+   "aliases": [
+    "Achoque",
+    "Ambystoma dumerilii"
+   ],
+   "tier": 5,
+   "lore": "Nuns in the town of Pátzcuaro breed it to save it from extinction, and make a cough syrup from it."
+  },
+  {
+   "answer": "Two-lined Salamander",
+   "aliases": [
+    "Eurycea bislineata"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tennessee Cave Salamander",
+   "aliases": [
+    "Gyrinophilus palleucus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Grotto Salamander",
+   "aliases": [
+    "Eurycea spelaea"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spring Salamander",
+   "aliases": [
+    "Gyrinophilus porphyriticus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Four-toed Salamander",
+   "aliases": [
+    "Hemidactylium scutatum"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Green Salamander",
+   "aliases": [
+    "Aneides aeneus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Seal Salamander",
+   "aliases": [
+    "Desmognathus monticola"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pygmy Salamander",
+   "aliases": [
+    "Desmognathus wrighti"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Slender Salamander",
+   "aliases": [
+    "Batrachoseps"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mushroom-tongue Salamander",
+   "aliases": [
+    "Mushroom-tongued salamander",
+    "Bolitoglossa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Thorius",
+   "aliases": [
+    "Minute salamander"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Torrent Salamander",
+   "aliases": [
+    "Rhyacotriton"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "European Cave Salamander",
+   "aliases": [
+    "Speleomantes",
+    "Hydromantes"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dwarf Siren",
+   "aliases": [
+    "Pseudobranchus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Taita African Caecilian",
+   "aliases": [
+    "Boulengerula taitana"
+   ],
+   "tier": 5,
+   "lore": "Its babies feed by peeling off and eating their mother's skin, which she grows extra thick for them."
+  },
+  {
+   "answer": "Chikila",
+   "aliases": [
+    "Chikilidae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ichthyophis",
+   "tier": 5
+  },
+  {
+   "answer": "Mink Frog",
+   "aliases": [
+    "Lithobates septentrionalis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mountain Yellow-legged Frog",
+   "aliases": [
+    "Rana muscosa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Foothill Yellow-legged Frog",
+   "aliases": [
+    "Rana boylii"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cascades Frog",
+   "aliases": [
+    "Rana cascadae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Columbia Spotted Frog",
+   "aliases": [
+    "Rana luteiventris"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Oregon Spotted Frog",
+   "aliases": [
+    "Rana pretiosa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pig Frog",
+   "aliases": [
+    "Lithobates grylio"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Carpenter Frog",
+   "aliases": [
+    "Lithobates virgatipes"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Crawfish Frog",
+   "aliases": [
+    "Lithobates areolatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gopher Frog",
+   "aliases": [
+    "Dusky gopher frog",
+    "Mississippi gopher frog",
+    "Lithobates capito"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Barking Tree Frog",
+   "aliases": [
+    "Hyla gratiosa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Squirrel Tree Frog",
+   "aliases": [
+    "Hyla squirella"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pine Barrens Tree Frog",
+   "aliases": [
+    "Hyla andersonii"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Canyon Tree Frog",
+   "aliases": [
+    "Hyla arenicolor"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Japanese Tree Frog",
+   "aliases": [
+    "Dryophytes japonicus",
+    "Hyla japonica"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Iberian Frog",
+   "aliases": [
+    "Rana iberica"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spiny Toad",
+   "aliases": [
+    "Bufo spinosus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Woodhouse's Toad",
+   "aliases": [
+    "Anaxyrus woodhousii"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Great Plains Toad",
+   "aliases": [
+    "Anaxyrus cognatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Oak Toad",
+   "aliases": [
+    "Anaxyrus quercicus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wyoming Toad",
+   "aliases": [
+    "Anaxyrus baxteri"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Houston Toad",
+   "aliases": [
+    "Anaxyrus houstonensis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yosemite Toad",
+   "aliases": [
+    "Anaxyrus canorus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Puerto Rican Crested Toad",
+   "aliases": [
+    "Peltophryne lemur"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Helmeted Water Toad",
+   "aliases": [
+    "Calyptocephalella",
+    "Calyptocephalella gayi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Black-legged Poison Frog",
+   "aliases": [
+    "Phyllobates bicolor"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mimic Poison Frog",
+   "aliases": [
+    "Ranitomeya imitator"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lemur Leaf Frog",
+   "aliases": [
+    "Agalychnis lemur"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Crucifix Frog",
+   "aliases": [
+    "Holy Cross toad",
+    "Notaden bennettii",
+    "Holy cross frog",
+    "Catholic frog",
+    "Crucifix toad"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sunset Frog",
+   "aliases": [
+    "Spicospina flammocaerulea"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Magnificent Tree Frog",
+   "aliases": [
+    "Litoria splendida"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rocket Frog",
+   "aliases": [
+    "Litoria nasuta"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Motorbike Frog",
+   "aliases": [
+    "Litoria moorei"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Growling Grass Frog",
+   "aliases": [
+    "Southern bell frog",
+    "Litoria raniformis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Baw Baw Frog",
+   "aliases": [
+    "Philoria frosti"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Giant Barred Frog",
+   "aliases": [
+    "Mixophyes iteratus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bubbling Kassina",
+   "aliases": [
+    "Kassina senegalensis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Banana Frog",
+   "aliases": [
+    "Afrixalus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Arum Lily Frog",
+   "aliases": [
+    "Hyperolius horstockii"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Madagascar Rainbow Frog",
+   "aliases": [
+    "Scaphiophryne gottlebei",
+    "Rainbow frog"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chinese Edible Frog",
+   "aliases": [
+    "Hoplobatrachus rugulosus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Indian Skipper Frog",
+   "aliases": [
+    "Skipper frog",
+    "Euphlyctis cyanophlyctis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Common Indian Tree Frog",
+   "aliases": [
+    "Polypedates maculatus",
+    "Indian tree frog"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bornean Tree-hole Frog",
+   "aliases": [
+    "Metaphrynella sundana"
+   ],
+   "tier": 5,
+   "lore": "Calls from water-filled holes in trees, changing its pitch until the hole rings loudest."
+  },
+  {
+   "answer": "Sambas Stream Toad",
+   "aliases": [
+    "Bornean rainbow toad",
+    "Rainbow toad",
+    "Ansonia latidisca"
+   ],
+   "tier": 5,
+   "lore": "Rediscovered in Borneo in 2011, after 87 years without a sighting."
+  },
+  {
+   "answer": "Archey's Frog",
+   "aliases": [
+    "Leiopelma archeyi"
+   ],
+   "tier": 5,
+   "lore": "One of New Zealand's ancient frogs. It skips the tadpole stage, and the male carries the froglets on his back."
+  },
+  {
+   "answer": "Hochstetter's Frog",
+   "aliases": [
+    "Leiopelma hochstetteri"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hamilton's Frog",
+   "aliases": [
+    "Maud Island frog",
+    "Leiopelma hamiltoni"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Seychelles Frog",
+   "aliases": [
+    "Gardiner's Seychelles frog",
+    "Sechellophryne gardineri",
+    "Sooglossus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ghost Frog",
+   "aliases": [
+    "Table Mountain ghost frog",
+    "Heleophryne"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shovel-nosed Frog",
+   "aliases": [
+    "Hemisus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Concave-eared Torrent Frog",
+   "aliases": [
+    "Odorrana tormota",
+    "Amolops tormotus"
+   ],
+   "tier": 5,
+   "lore": "Calls in ultrasound, pitched above the roar of the streams it lives beside."
+  },
+  {
+   "answer": "Torrent Frog",
+   "aliases": [
+    "Amolops"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Indian Dancing Frog",
+   "aliases": [
+    "Dancing frog",
+    "Micrixalus"
+   ],
+   "tier": 5,
+   "lore": "Males wave their legs at rivals, because the roar of the waterfalls drowns out their calls."
+  },
+  {
+   "answer": "Hula Painted Frog",
+   "aliases": [
+    "Latonia nigriventer",
+    "Discoglossus nigriventer"
+   ],
+   "tier": 5,
+   "lore": "Declared extinct in 1996, until one turned up in Israel's Hula Valley in 2011."
+  },
+  {
+   "answer": "Rabbs' Fringe-limbed Treefrog",
+   "aliases": [
+    "Rabbs' tree frog",
+    "Ecnomiohyla rabborum"
+   ],
+   "tier": 5,
+   "lore": "The last known one died at a botanical garden in Atlanta in 2016."
+  },
+  {
+   "answer": "Flea Toad",
+   "aliases": [
+    "Brazilian flea toad",
+    "Brachycephalus pulex",
+    "Serra Bonita flea toad"
+   ],
+   "tier": 5,
+   "lore": "Males average about 7 mm long. A study in 2024 named it the smallest vertebrate known."
+  },
+  {
+   "answer": "Pumpkin Toadlet",
+   "aliases": [
+    "Brachycephalus",
+    "Saddleback toad",
+    "Spix's saddleback toad"
+   ],
+   "tier": 5,
+   "lore": "So small that it cannot hear its own mating calls. Its bones glow under ultraviolet light."
+  },
+  {
+   "answer": "Lissamphibian",
+   "aliases": [
+    "Lissamphibia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Labyrinthodont",
+   "aliases": [
+    "Labyrinthodontia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lepospondyl",
+   "aliases": [
+    "Lepospondyli"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Prionosuchus",
+   "tier": 5,
+   "lore": "Perhaps the largest amphibian ever, a crocodile-like hunter that some estimates put at 9 m long."
+  },
+  {
+   "answer": "Mastodonsaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Metoposaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Koolasuchus",
+   "tier": 5
+  },
+  {
+   "answer": "Gerobatrachus",
+   "aliases": [
+    "Frogamander",
+    "Gerobatrachus hottoni"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Triadobatrachus",
+   "tier": 5
+  },
+  {
+   "answer": "Acanthostega",
+   "tier": 5
+  },
+  {
+   "answer": "Cacops",
+   "tier": 5
+  },
+  {
+   "answer": "Climbing Salamander",
+   "aliases": [
+    "Aneides"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Red Hills Salamander",
+   "aliases": [
+    "Phaeognathus hubrichti"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Northwestern Salamander",
+   "aliases": [
+    "Ambystoma gracile"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Small-mouthed Salamander",
+   "aliases": [
+    "Smallmouth salamander",
+    "Ambystoma texanum"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Majorcan Midwife Toad",
+   "aliases": [
+    "Mallorcan midwife toad",
+    "Ferreret",
+    "Alytes muletensis",
+    "Balearic midwife toad"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Atretochoana",
+   "aliases": [
+    "Atretochoana eiselti"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bhupathy's Purple Frog",
+   "aliases": [
+    "Nasikabatrachus bhupathi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Greenhouse Frog",
+   "aliases": [
+    "Eleutherodactylus planirostris"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bird-voiced Tree Frog",
+   "aliases": [
+    "Hyla avivoca"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "River Frog",
+   "aliases": [
+    "Lithobates heckscheri"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Southern Toad",
+   "aliases": [
+    "Anaxyrus terrestris"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gulf Coast Toad",
+   "aliases": [
+    "Incilius nebulifer",
+    "Incilius valliceps"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Red-spotted Toad",
+   "aliases": [
+    "Anaxyrus punctatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Arroyo Toad",
+   "aliases": [
+    "Anaxyrus californicus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Guttural Toad",
+   "aliases": [
+    "Sclerophrys gutturalis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Smoky Jungle Frog",
+   "aliases": [
+    "Leptodactylus pentadactylus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rococo Toad",
+   "aliases": [
+    "Rhinella diptycha",
+    "Rhinella schneideri"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gladiator Frog",
+   "aliases": [
+    "Rosenberg's tree frog",
+    "Boana rosenbergi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Túngara Frog",
+   "aliases": [
+    "Engystomops pustulosus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Polka-dot Tree Frog",
+   "aliases": [
+    "Boana punctata",
+    "Hypsiboas punctatus"
+   ],
+   "tier": 5,
+   "lore": "In 2017 it became the first frog found to glow naturally, shining green under ultraviolet light."
+  },
+  {
+   "answer": "Dainty Green Tree Frog",
+   "aliases": [
+    "Litoria gracilenta"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Striped Marsh Frog",
+   "aliases": [
+    "Limnodynastes peronii",
+    "Brown striped frog",
+    "Brown-striped marsh frog"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Brown Tree Frog",
+   "aliases": [
+    "Southern brown tree frog",
+    "Ewing's tree frog",
+    "Litoria ewingii",
+    "Whistling tree frog"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Peron's Tree Frog",
+   "aliases": [
+    "Emerald-spotted tree frog",
+    "Litoria peronii"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "White-lipped Tree Frog",
+   "aliases": [
+    "Giant tree frog",
+    "Litoria infrafrenata",
+    "Nyctimystes infrafrenatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Seymouria",
+   "tier": 5
+  },
+  {
+   "answer": "Andrias scheuchzeri",
+   "aliases": [
+    "Homo diluvii testis"
+   ],
+   "tier": 5,
+   "lore": "Its fossil was described in 1726 as a man drowned in Noah's Flood, until Cuvier showed it was a giant salamander."
+  },
+  {
+   "answer": "Puddle Frog",
+   "aliases": [
+    "Phrynobatrachus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Clown Tree Frog",
+   "aliases": [
+    "Dendropsophus leucophyllatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Golden Tree Frog",
+   "aliases": [
+    "Phytotriades auratus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Asian Grass Frog",
+   "aliases": [
+    "Rice frog",
+    "Rice field frog",
+    "Indian cricket frog",
+    "Fejervarya limnocharis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Black Salamander",
+   "aliases": [
+    "Aneides flavipunctatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Greek Stream Frog",
+   "aliases": [
+    "Rana graeca"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Balkan Crested Newt",
+   "aliases": [
+    "Triturus ivanbureschi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jiangxi Giant Salamander",
+   "aliases": [
+    "Andrias jiangxiensis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Common Eastern Froglet",
+   "aliases": [
+    "Crinia signifera"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spotted Marsh Frog",
+   "aliases": [
+    "Spotted grass frog",
+    "Limnodynastes tasmaniensis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sandhill Frog",
+   "aliases": [
+    "Arenophryne rotunda"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ornate Burrowing Frog",
+   "aliases": [
+    "Platyplectrum ornatum"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Giant Burrowing Frog",
+   "aliases": [
+    "Heleioporus australiacus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bleating Tree Frog",
+   "aliases": [
+    "Litoria dentata"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tusked Frog",
+   "aliases": [
+    "Adelotus brevis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Red-crowned Toadlet",
+   "aliases": [
+    "Pseudophryne australis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Stony Creek Frog",
+   "aliases": [
+    "Litoria wilcoxii"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Desert Tree Frog",
+   "aliases": [
+    "Naked tree frog",
+    "Litoria rubella"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wallum Froglet",
+   "aliases": [
+    "Crinia tinnula"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Moaning Frog",
+   "aliases": [
+    "Heleioporus eyrei"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spotted Tree Frog",
+   "aliases": [
+    "Litoria spenceri"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Booroolong Frog",
+   "aliases": [
+    "Litoria booroolongensis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Armoured Mist Frog",
+   "aliases": [
+    "Litoria lorica",
+    "Armored Mist Frog"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Indian Burrowing Frog",
+   "aliases": [
+    "Sphaerotheca breviceps"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ornate Narrow-mouthed Frog",
+   "aliases": [
+    "Ornate microhylid",
+    "Microhyla ornata"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Indian Balloon Frog",
+   "aliases": [
+    "Uperodon globulosus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Malabar Tree Toad",
+   "aliases": [
+    "Pedostibes tuberculosus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Night Frog",
+   "aliases": [
+    "Nyctibatrachus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fungoid Frog",
+   "aliases": [
+    "Hydrophylax malabaricus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bicoloured Frog",
+   "aliases": [
+    "Clinotarsus curtipes",
+    "Bicolored Frog"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Western Leopard Toad",
+   "aliases": [
+    "Sclerophrys pantherina"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Raucous Toad",
+   "aliases": [
+    "Sclerophrys capensis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Red Toad",
+   "aliases": [
+    "Schismaderma carens"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Banded Rubber Frog",
+   "aliases": [
+    "Rubber frog",
+    "Phrynomantis bifasciatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Micro Frog",
+   "aliases": [
+    "Microbatrachella capensis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cape Platanna",
+   "aliases": [
+    "Xenopus gilli"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Squeaker Frog",
+   "aliases": [
+    "Arthroleptis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kajika Frog",
+   "aliases": [
+    "Kajika",
+    "Buergeria buergeri"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Japanese Brown Frog",
+   "aliases": [
+    "Rana japonica"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Black-spotted Pond Frog",
+   "aliases": [
+    "Pelophylax nigromaculatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Daruma Pond Frog",
+   "aliases": [
+    "Pelophylax porosus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Japanese Toad",
+   "aliases": [
+    "Bufo japonicus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Malayan Giant Frog",
+   "aliases": [
+    "Limnonectes blythii"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fanged Frog",
+   "aliases": [
+    "Limnonectes"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Four-lined Tree Frog",
+   "aliases": [
+    "Polypedates leucomystax"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "River Toad",
+   "aliases": [
+    "Phrynoidis asper"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Corsican Fire Salamander",
+   "aliases": [
+    "Salamandra corsica"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Near Eastern Fire Salamander",
+   "aliases": [
+    "Salamandra infraimmaculata"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sardinian Brook Salamander",
+   "aliases": [
+    "Euproctus platycephalus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Corsican Brook Newt",
+   "aliases": [
+    "Euproctus montanus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Montseny Brook Newt",
+   "aliases": [
+    "Calotriton arnoldi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Italian Agile Frog",
+   "aliases": [
+    "Rana latastei"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Balkan Frog",
+   "aliases": [
+    "Pelophylax kurtmuelleri"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Macedonian Crested Newt",
+   "aliases": [
+    "Triturus macedonicus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Anatolian Crested Newt",
+   "aliases": [
+    "Triturus anatolicus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bosca's Newt",
+   "aliases": [
+    "Lissotriton boscai"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pygmy Marbled Newt",
+   "aliases": [
+    "Triturus pygmaeus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Albanerpeton",
+   "aliases": [
+    "Albanerpetontid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eocaecilia",
+   "tier": 5
+  },
+  {
+   "answer": "Vieraella",
+   "tier": 5
+  },
+  {
+   "answer": "Gerrothorax",
+   "tier": 5
+  },
+  {
+   "answer": "Cyclotosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Paracyclotosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Archegosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Sclerocephalus",
+   "tier": 5
+  },
+  {
+   "answer": "Trematosaurus",
+   "tier": 5
+  },
+  {
+   "answer": "Crassigyrinus",
+   "tier": 5
+  },
+  {
+   "answer": "Proterogyrinus",
+   "tier": 5
+  },
+  {
+   "answer": "Brachycephalus dacnis",
+   "tier": 5,
+   "lore": "A Brazilian flea toad described in 2024, one of the smallest vertebrates known, less than 7 mm long."
+  },
+  {
+   "answer": "Brazilian Gold Frog",
+   "aliases": [
+    "Flea frog",
+    "Izecksohn's toad",
+    "Brachycephalus didactylus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Litoria",
+   "tier": 5,
+   "lore": "The big genus of Australian and New Guinean tree frogs, the green tree frog among them."
+  },
+  {
+   "answer": "Pseudophryne",
+   "tier": 5,
+   "lore": "The Australian toadlets, the corroboree frogs among them."
+  },
+  {
+   "answer": "Limnodynastes",
+   "tier": 5,
+   "lore": "The Australian marsh frogs and banjo frogs."
+  },
+  {
+   "answer": "Barking Marsh Frog",
+   "aliases": [
+    "Barking frog",
+    "Limnodynastes fletcheri"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sandpaper Frog",
+   "aliases": [
+    "Lechriodus fletcheri"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Blue Mountains Tree Frog",
+   "aliases": [
+    "Litoria citropa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Leaf Green Tree Frog",
+   "aliases": [
+    "Litoria phyllochroa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Heath Frog",
+   "aliases": [
+    "Litoria littlejohni"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eastern Dwarf Tree Frog",
+   "aliases": [
+    "Dwarf tree frog",
+    "Litoria fallax"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Smooth Toadlet",
+   "aliases": [
+    "Uperoleia laevigata"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tasmanian Froglet",
+   "aliases": [
+    "Crinia tasmaniensis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tasmanian Tree Frog",
+   "aliases": [
+    "Burrows's tree frog",
+    "Litoria burrowsae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Alpine Tree Frog",
+   "aliases": [
+    "Litoria verreauxii alpina"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Trilling Frog",
+   "aliases": [
+    "Neobatrachus centralis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Southern Day Frog",
+   "aliases": [
+    "Mount Glorious day frog",
+    "Taudactylus diurnus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kroombit Tinkerfrog",
+   "aliases": [
+    "Taudactylus pleione"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mini",
+   "aliases": [
+    "Mini mum",
+    "Mini scule",
+    "Mini ature"
+   ],
+   "tier": 6,
+   "lore": "A genus of tiny Madagascan frogs described in 2019, with species called Mini mum, Mini scule and Mini ature."
+  },
+  {
+   "answer": "Paedophryne amauensis",
+   "aliases": [
+    "Paedophryne"
+   ],
+   "tier": 6,
+   "lore": "Described from Papua New Guinea in 2012, about 7.7 mm long, and hailed as the world's smallest vertebrate until a Brazilian flea toad measured smaller in 2024."
+  },
+  {
+   "answer": "Beelzebufo",
+   "aliases": [
+    "Beelzebufo ampinga",
+    "Devil frog",
+    "Devil toad"
+   ],
+   "tier": 6,
+   "lore": "A giant frog that lived among the dinosaurs of Madagascar 70 million years ago. Its name means devil toad."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Amphibian",
+   "reason": "That's the question. Which one?"
+  },
+  {
+   "answer": "Lizard",
+   "aliases": [
+    "Reptile",
+    "Gecko",
+    "Iguana",
+    "Chameleon",
+    "Skink",
+    "Anole",
+    "Monitor lizard",
+    "Komodo dragon",
+    "Bearded dragon",
+    "Water dragon",
+    "Leopard gecko",
+    "Crested gecko",
+    "Basilisk",
+    "Gila monster",
+    "Snake",
+    "Turtle",
+    "Tortoise",
+    "Terrapin",
+    "Crocodile",
+    "Alligator",
+    "Caiman",
+    "Gharial",
+    "Dinosaur",
+    "Saltie",
+    "Saltwater crocodile",
+    "Saltwater croc",
+    "Freshie",
+    "Freshwater crocodile",
+    "Goanna",
+    "Blue-tongue lizard",
+    "Bluetongue",
+    "Shingleback",
+    "Eastern water dragon",
+    "Frill-necked lizard",
+    "Frilled lizard",
+    "Thorny devil",
+    "Perentie",
+    "Sea snake",
+    "Long-necked turtle",
+    "Snake-necked turtle"
+   ],
+   "reason": "A reptile, not an amphibian."
+  },
+  {
+   "answer": "Slow worm",
+   "aliases": [
+    "Blindworm",
+    "Glass lizard",
+    "Legless lizard",
+    "Worm lizard",
+    "Amphisbaena",
+    "Amphisbaenian"
+   ],
+   "reason": "A legless reptile, not an amphibian."
+  },
+  {
+   "answer": "Tuatara",
+   "reason": "A reptile from New Zealand, the last of an ancient line, not an amphibian."
+  },
+  {
+   "answer": "Horned toad",
+   "aliases": [
+    "Horned lizard",
+    "Horny toad"
+   ],
+   "reason": "A lizard, despite the name."
+  },
+  {
+   "answer": "Mudskipper",
+   "aliases": [
+    "Lungfish",
+    "Walking catfish",
+    "Bichir",
+    "Snakehead",
+    "Queensland lungfish",
+    "Australian lungfish",
+    "Neoceratodus"
+   ],
+   "reason": "A fish, not an amphibian, however long it spends out of water."
+  },
+  {
+   "answer": "Toadfish",
+   "aliases": [
+    "Frogfish",
+    "Conger eels",
+    "Eel",
+    "Coelacanth"
+   ],
+   "reason": "A fish, not an amphibian."
+  },
+  {
+   "answer": "Tiktaalik",
+   "reason": "A fish with fins on the way to becoming legs, not yet an amphibian."
+  },
+  {
+   "answer": "Frogmouth",
+   "aliases": [
+    "Tawny frogmouth",
+    "Penguin",
+    "Ducks",
+    "Mopoke",
+    "Morepork"
+   ],
+   "reason": "A bird, not an amphibian."
+  },
+  {
+   "answer": "Crab",
+   "aliases": [
+    "Crayfish",
+    "Lobster",
+    "Yabby",
+    "Yabbie",
+    "Yabbies",
+    "Redclaw",
+    "Marron",
+    "Gilgie",
+    "Koonac",
+    "Murray crayfish",
+    "Moreton Bay bug",
+    "Prawn",
+    "Shrimp"
+   ],
+   "reason": "A crustacean, not an amphibian, though some live both in water and on land."
+  },
+  {
+   "answer": "Froghopper",
+   "aliases": [
+    "Spittlebug"
+   ],
+   "reason": "An insect, not an amphibian."
+  },
+  {
+   "answer": "Tadpole shrimp",
+   "aliases": [
+    "Triops"
+   ],
+   "reason": "A crustacean, not an amphibian, whatever its name."
+  },
+  {
+   "answer": "Toad lily",
+   "aliases": [
+    "Toadflax",
+    "Frogbit",
+    "Frog orchid"
+   ],
+   "reason": "A plant, not an amphibian."
+  },
+  {
+   "answer": "Toadstool",
+   "reason": "A fungus, not an amphibian."
+  },
+  {
+   "answer": "Platypus",
+   "aliases": [
+    "Duck-billed platypus",
+    "Otter",
+    "Beaver",
+    "Hippopotamus",
+    "Hippo",
+    "Seals",
+    "Water vole",
+    "Capybara"
+   ],
+   "reason": "A mammal at home in water and on land, but not an amphibian."
+  },
+  {
+   "answer": "Earthworm",
+   "aliases": [
+    "Worm",
+    "Leech"
+   ],
+   "reason": "A worm, not an amphibian, though some amphibians look like one."
+  },
+  {
+   "answer": "Slug",
+   "aliases": [
+    "Snail"
+   ],
+   "reason": "A mollusc, not an amphibian, however slimy."
+  },
+  {
+   "answer": "Kermit",
+   "aliases": [
+    "Kermit the Frog",
+    "Mr Toad",
+    "Toad of Toad Hall",
+    "Pepe the Frog",
+    "Michigan J. Frog",
+    "Froggers",
+    "Jeremy Fisher",
+    "Mr Jeremy Fisher",
+    "Frog prince",
+    "Prince Naveen",
+    "Crazy Frog",
+    "Hypnotoad",
+    "Keroppi",
+    "Slippy Toad",
+    "Gill-man",
+    "Creature from the Black Lagoon",
+    "Princess Tiana"
+   ],
+   "reason": "A character, not a species. Name a real one."
+  },
+  {
+   "answer": "Chocolate frog",
+   "aliases": [
+    "Freddo",
+    "Freddo Frog"
+   ],
+   "reason": "A sweet, not an amphibian."
+  },
+  {
+   "answer": "Froakie",
+   "aliases": [
+    "Frogadier",
+    "Greninja",
+    "Poliwags",
+    "Poliwhirl",
+    "Poliwrath",
+    "Politoed",
+    "Wooper",
+    "Quagsire",
+    "Clodsire",
+    "Mudkip",
+    "Marshtomp",
+    "Swampert",
+    "Croagunk",
+    "Toxicroak",
+    "Tympoles",
+    "Palpitoad",
+    "Seismitoad"
+   ],
+   "reason": "A Pokémon, not an amphibian of this world."
+  },
+  {
+   "answer": "Deep One",
+   "aliases": [
+    "Deep Ones",
+    "Dagon",
+    "Father Dagon",
+    "Mother Hydra"
+   ],
+   "reason": "A creature from H. P. Lovecraft's stories, not a real amphibian."
+  },
+  {
+   "answer": "Tsathoggua",
+   "reason": "A toad-like god from Clark Ashton Smith's stories, borrowed by H. P. Lovecraft. Not a real amphibian."
+  },
+  {
+   "answer": "Tetrapod",
+   "reason": "Too broad. Amphibians are tetrapods, but so are you."
+  },
+  {
+   "answer": "Amphibious vehicle",
+   "aliases": [
+    "Hovercraft",
+    "Duck boat",
+    "DUKW"
+   ],
+   "reason": "A vehicle, not an animal."
+  },
+  {
+   "answer": "Frogman",
+   "reason": "A diver, not an amphibian."
+  },
+  {
+   "answer": "Frogspawn",
+   "aliases": [
+    "Toadspawn"
+   ],
+   "reason": "Eggs. Name what hatches out of them."
+  },
+  {
+   "answer": "Toad in the hole",
+   "aliases": [
+    "Frogs' legs",
+    "Frog legs"
+   ],
+   "reason": "A dish, not an animal."
+  },
+  {
+   "answer": "Innsmouth",
+   "aliases": [
+    "The Shadow over Innsmouth",
+    "Innsmouth look"
+   ],
+   "reason": "Lovecraft's fishing town, where people take on a frog-like look as they age. Not a species."
+  },
+  {
+   "answer": "Bunyip",
+   "reason": "A creature of Aboriginal legend that haunts billabongs, not a species in any field guide."
+  }
+ ],
+ "section": "Animals"
+}

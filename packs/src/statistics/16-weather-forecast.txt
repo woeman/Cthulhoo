@@ -1,0 +1,50 @@
+id: statistics-weather-forecast
+text: Name something a weather forecast tells you.
+flavor: Tomorrow: fog off the coast, a high of nothing, and a 100% chance of something rising from the water.
+rules: Any reading, figure, warning or prediction commonly given in an Australian weather forecast.
+section: Stats in life
+---
+1 Temperature | Temp | Maximum temperature | Max | Minimum temperature | Min | High | Low | Highs and lows | Degrees | How hot | How cold
+1 Chance of rain | Rain | Rainfall | Rain chance | Chance of showers | Showers | Probability of rain | Will it rain | Precipitation
+1 Wind | Wind speed | Wind direction | Gusts | Windy | Wind gusts
+1 Sunny | Sunshine | Sun | Clear skies | Fine
+1 Cloudy | Clouds | Cloud cover | Overcast | Partly cloudy | Mostly sunny
+1 Storms | Thunderstorms | Storm | Lightning | Thunder | Storm warning
+2 UV index | UV | UV rating | Sun protection times | SunSmart times
+2 Humidity | Relative humidity | Muggy | Humid | Humidity percentage
+2 Sunrise | Sunset | Sunrise and sunset times | First light | Last light | Daylight hours
+2 Snow | Snowfall | Frost | Ice | Sleet | Hail
+2 Fog | Mist | Haze | Smoke haze | Visibility
+2 Fire danger | Fire danger rating | Fire weather | Total fire ban | Fire ban | Bushfire risk
+2 Heatwave | Heat wave | Heat warning | Extreme heat
+2 Tides | Tide times | High tide | Low tide | Swell | Waves | Surf | Marine forecast | Sea conditions | Wave height
+2 Cyclone | Cyclone warning | Tropical cyclone | Hurricane | Typhoon
+2 Flood warning | Flooding | Floods | Flood watch
+2 Air pressure | Pressure | Barometric pressure | Hectopascals | hPa | Highs | Low pressure system | High pressure system | Isobars
+2 Cold front | Fronts | Warm front | Change | Southerly change | Southerly buster | Cool change
+2 Feels like | Apparent temperature | Wind chill | Heat index
+2 Weather map | Synoptic chart | Radar | Rain radar | Satellite image
+2 Pollen count | Pollen | Hay fever | Thunderstorm asthma | Air quality | AQI
+2 Dew point | Dew
+3 Severe weather warning | Warnings | Weather warning | Strong wind warning | Gale warning | Damaging winds
+3 Seven-day forecast | 7-day forecast | Week ahead | Long-range forecast | Outlook | Seasonal outlook
+3 Moon phase | Moonrise | Moonset | Full moon
+3 El Niño | El Nino | La Niña | La Nina | ENSO | Indian Ocean Dipole
+3 Drought | Dry spell | Rainfall deficiency
+3 Average temperature | Above average | Below average | Records | Record temperature | Hottest day | Coldest night
+3 Millimetres of rain | mm of rain | Rainfall totals | Rain gauge
+3 Dust storm | Dust | Sandstorm
+3 Bureau of Meteorology | BOM | The Bureau | Weatherzone | Weather app
+3 Sheep graziers' warning | Graziers' warning | Livestock warning
+3 Road weather | Black ice | Driving conditions
+3 Snow depth | Ski conditions | Snow report
+3 Uncertainty | Confidence | Forecast confidence | Likely | Possible
+3 Solar radiation | Sunshine hours | Hours of sunshine
+3 Evaporation | Soil moisture | Frost risk
+4 Wet-bulb temperature | Wet bulb | WBGT
+4 Space weather | Aurora forecast | Aurora | Solar storm | Geomagnetic storm | Aurora australis
+4 Freezing level | Snow level | Cloud base | Ceiling
+4 Lightning strikes | Lightning tracker | Thunderstorm cells | Supercells
+5 Okta | Oktas | Cloud oktas
+6 Ensemble forecast :: Forecasters run the weather model dozens of times with tiny changes; the share of runs that bring rain helps set the "chance of rain".
+x Horoscope | Star sign :: That's a different kind of forecast.

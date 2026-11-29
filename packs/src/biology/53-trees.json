@@ -1,0 +1,8333 @@
+{
+ "id": "biology-trees",
+ "text": "Name a tree.",
+ "category": "nature",
+ "flavor": "Rings within rings, one for every year they have watched you. They are very patient.",
+ "rules": "Any kind of tree, as a group or a single species, fruit trees and palms included, but not famous single trees. Shrubs that can grow into small trees count; bamboo is a grass and the banana a giant herb, so they don't.",
+ "answers": [
+  {
+   "answer": "Oak",
+   "aliases": [
+    "Oaks",
+    "Quercus",
+    "Oaks tree",
+    "Quercus tree",
+    "Oak tree"
+   ],
+   "tier": 1,
+   "lore": "More than 2,300 kinds of wildlife have been found living on Britain's native oaks."
+  },
+  {
+   "answer": "Pine",
+   "aliases": [
+    "Pine tree",
+    "Pinus",
+    "Pinus tree"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Maple",
+   "aliases": [
+    "Acer",
+    "Acer tree",
+    "Maple tree"
+   ],
+   "tier": 1,
+   "lore": "Maple syrup is boiled down from the tree's sap, and it takes about 40 litres of sap to make one."
+  },
+  {
+   "answer": "Birch",
+   "aliases": [
+    "Betula",
+    "Betula tree",
+    "Birch tree"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Willow",
+   "aliases": [
+    "Salix",
+    "Sallow",
+    "Salix tree",
+    "Sallow tree",
+    "Willow tree"
+   ],
+   "tier": 1,
+   "lore": "Its bark gave us salicylic acid, the forerunner of aspirin."
+  },
+  {
+   "answer": "Ash",
+   "aliases": [
+    "Common ash",
+    "European ash",
+    "Common ash tree",
+    "European ash tree",
+    "Ash tree",
+    "Fraxinus",
+    "Fraxinus excelsior",
+    "Fraxinus tree",
+    "Fraxinus excelsior tree"
+   ],
+   "tier": 1,
+   "lore": "In Norse myth, the world tree Yggdrasil is an ash."
+  },
+  {
+   "answer": "Elm",
+   "aliases": [
+    "Ulmus",
+    "Ulmus tree",
+    "Elm tree"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Beech",
+   "aliases": [
+    "Common beech",
+    "European beech",
+    "Common beech tree",
+    "European beech tree",
+    "Beech tree",
+    "Fagus",
+    "Fagus sylvatica",
+    "Beech hedge",
+    "Fagus tree",
+    "Fagus sylvatica tree"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fir",
+   "aliases": [
+    "Fir tree",
+    "Abies",
+    "Christmas tree",
+    "Xmas tree",
+    "Abies tree"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Christmas tree",
+      "Xmas tree"
+     ],
+     "line": "A Christmas tree is any tree with tinsel on. The deep assumes a fir. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Spruce",
+   "aliases": [
+    "Spruce tree",
+    "Picea",
+    "Picea tree"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cedar",
+   "aliases": [
+    "Cedars",
+    "Cedars tree",
+    "Cedar tree",
+    "Cedrus",
+    "Cedrus tree"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Palm",
+   "aliases": [
+    "Palms",
+    "Palms tree",
+    "Palm tree"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Apple",
+   "aliases": [
+    "Apple tree",
+    "Malus",
+    "Malus tree"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cherry",
+   "aliases": [
+    "Cherry tree",
+    "Prunus",
+    "Prunus tree"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Redwood",
+   "aliases": [
+    "Redwoods",
+    "Redwoods tree",
+    "Redwood tree"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sycamore",
+   "aliases": [
+    "Sycamore maple",
+    "Sycamore maple tree",
+    "Sycamore tree",
+    "Helicopter tree",
+    "Acer pseudoplatanus",
+    "Acer pseudoplatanus tree"
+   ],
+   "tier": 2,
+   "lore": "In Britain, a maple whose winged seeds spin down like helicopters. In America the name means a plane tree, with peeling, patchy bark.",
+   "lenient": [
+    {
+     "said": [
+      "Helicopter tree"
+     ],
+     "line": "Named for its spinning seeds. Children everywhere approve. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Chestnut",
+   "aliases": [
+    "Chestnut tree"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Horse Chestnut",
+   "aliases": [
+    "Conker tree",
+    "Horse-chestnut tree",
+    "Aesculus",
+    "Aesculus hippocastanum",
+    "Aesculus tree",
+    "Aesculus hippocastanum tree"
+   ],
+   "tier": 2,
+   "lore": "Its shiny brown seeds are the conkers of the playground game.",
+   "lenient": [
+    {
+     "said": [
+      "Conker tree"
+     ],
+     "line": "Named for the conkers. The deep has played. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Poplar",
+   "aliases": [
+    "Poplar tree",
+    "Populus",
+    "Populus tree"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aspen",
+   "aliases": [
+    "Aspen tree"
+   ],
+   "tier": 2,
+   "lore": "Pando, a single aspen in Utah, is one clone of some 47,000 trunks joined at the root."
+  },
+  {
+   "answer": "Hazel",
+   "aliases": [
+    "Filbert",
+    "Hazelnut",
+    "Filbert tree",
+    "Hazelnut tree",
+    "Hazel tree",
+    "Cobnut",
+    "Cob",
+    "Common hazel",
+    "Kentish cob",
+    "Corylus",
+    "Hazel bush",
+    "Cobnut tree",
+    "Common hazel tree",
+    "Kentish cob tree",
+    "Corylus tree"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Cobnut",
+      "Filbert",
+      "Cob",
+      "Kentish cob"
+     ],
+     "line": "That is the nut. The deep counts the tree it fell from."
+    }
+   ]
+  },
+  {
+   "answer": "Holly",
+   "aliases": [
+    "Common holly",
+    "English holly",
+    "Common holly tree",
+    "English holly tree",
+    "Holly tree",
+    "Holly bush"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yew",
+   "aliases": [
+    "English yew",
+    "Common yew",
+    "European yew",
+    "English yew tree",
+    "Common yew tree",
+    "European yew tree",
+    "Yew tree",
+    "Taxus",
+    "Taxus baccata",
+    "Yew hedge",
+    "Taxus tree",
+    "Taxus baccata tree"
+   ],
+   "tier": 2,
+   "lore": "Many churchyard yews are thought to be older than the churches beside them, and almost every part of the tree is poisonous."
+  },
+  {
+   "answer": "Hawthorn",
+   "aliases": [
+    "May tree",
+    "Whitethorn",
+    "Quickthorn",
+    "May",
+    "Whitethorn tree",
+    "Quickthorn tree",
+    "Hawthorn tree",
+    "Crataegus",
+    "Crataegus tree"
+   ],
+   "tier": 2,
+   "lore": "Also called the may tree, after the month in which it blossoms."
+  },
+  {
+   "answer": "Rowan",
+   "aliases": [
+    "Rowan tree",
+    "Sorbus",
+    "Sorbus aucuparia",
+    "Sorbus tree",
+    "Sorbus aucuparia tree"
+   ],
+   "tier": 2,
+   "lore": "In Scottish folklore, a rowan by the door kept witches away."
+  },
+  {
+   "answer": "Alder",
+   "aliases": [
+    "Common alder",
+    "Black alder",
+    "Common alder tree",
+    "Black alder tree",
+    "Alder tree",
+    "Alnus",
+    "Alnus tree"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Larch",
+   "aliases": [
+    "Larch tree",
+    "Larix",
+    "Larix tree"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lime",
+   "aliases": [
+    "Linden",
+    "Lime tree",
+    "Linden tree",
+    "Common lime",
+    "Common lime tree",
+    "Tilia",
+    "Tilia tree"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cypress",
+   "aliases": [
+    "Cyprus",
+    "Cyprus tree",
+    "Cypress tree",
+    "Cupressus",
+    "Cupressus tree"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sequoia",
+   "aliases": [
+    "Sequoia tree"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Giant Sequoia",
+   "aliases": [
+    "Wellingtonia",
+    "Sierra redwood",
+    "Giant redwood",
+    "Wellingtonia tree",
+    "Sierra redwood tree",
+    "Giant redwood tree",
+    "Giant Sequoia tree",
+    "Sequoiadendron",
+    "Sequoiadendron giganteum",
+    "Sequoiadendron tree",
+    "Sequoiadendron giganteum tree"
+   ],
+   "tier": 2,
+   "lore": "The largest tree on Earth by volume. The biggest, General Sherman, weighs nearly 2,000 tonnes."
+  },
+  {
+   "answer": "Baobab",
+   "aliases": [
+    "Upside-down tree",
+    "Monkey bread tree",
+    "Baobab tree",
+    "Adansonia",
+    "Adansonia digitata",
+    "Tree of life",
+    "Adansonia tree",
+    "Adansonia digitata tree",
+    "Tree of life tree"
+   ],
+   "tier": 2,
+   "openSecret": true,
+   "lore": "Stores thousands of litres of water in its swollen trunk, and some living baobabs are more than 1,000 years old."
+  },
+  {
+   "answer": "Eucalyptus",
+   "aliases": [
+    "Gum",
+    "Gum tree",
+    "Eucalypt",
+    "Eucalypts",
+    "Eucalypt tree",
+    "Eucalypts tree",
+    "Eucalyptus tree"
+   ],
+   "tier": 2,
+   "lore": "Koalas eat almost nothing else, though its oily leaves are toxic to most animals."
+  },
+  {
+   "answer": "Magnolia",
+   "aliases": [
+    "Magnolia tree"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Walnut",
+   "aliases": [
+    "Walnut tree",
+    "Common walnut",
+    "English walnut",
+    "Persian walnut",
+    "Juglans",
+    "Juglans regia",
+    "Akhrot",
+    "Common walnut tree",
+    "English walnut tree",
+    "Persian walnut tree",
+    "Juglans tree",
+    "Juglans regia tree",
+    "Akhrot tree"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pear",
+   "aliases": [
+    "Pear tree",
+    "Pyrus",
+    "Pyrus tree"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Plum",
+   "aliases": [
+    "Plum tree",
+    "Japanese plum",
+    "European plum",
+    "Victoria plum",
+    "Prunus domestica",
+    "Japanese plum tree",
+    "European plum tree",
+    "Victoria plum tree",
+    "Prunus domestica tree"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peach",
+   "aliases": [
+    "Peach tree"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Orange",
+   "aliases": [
+    "Orange tree",
+    "Sweet orange",
+    "Blood orange",
+    "Navel orange",
+    "Valencia orange",
+    "Citrus sinensis",
+    "Sweet orange tree",
+    "Blood orange tree",
+    "Navel orange tree",
+    "Valencia orange tree",
+    "Citrus sinensis tree"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lemon",
+   "aliases": [
+    "Lemon tree",
+    "Citrus limon",
+    "Meyer lemon",
+    "Citrus limon tree",
+    "Meyer lemon tree"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Olive",
+   "aliases": [
+    "Olive tree",
+    "Wild olive",
+    "Olea",
+    "Olea europaea",
+    "Wild olive tree",
+    "Olea tree",
+    "Olea europaea tree"
+   ],
+   "tier": 2,
+   "lore": "Some olive trees around the Mediterranean are thought to be more than 2,000 years old."
+  },
+  {
+   "answer": "Fig",
+   "aliases": [
+    "Fig tree",
+    "Common fig",
+    "Ficus",
+    "Ficus carica",
+    "Anjeer",
+    "Common fig tree",
+    "Ficus tree",
+    "Ficus carica tree",
+    "Anjeer tree"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mango",
+   "aliases": [
+    "Mango tree",
+    "Aam",
+    "Mangifera",
+    "Mangifera indica",
+    "Mangifera tree",
+    "Mangifera indica tree"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Banyan",
+   "aliases": [
+    "Banyan tree",
+    "Bargad",
+    "Indian banyan",
+    "Ficus benghalensis",
+    "Vat",
+    "Vata",
+    "Bargad tree",
+    "Indian banyan tree",
+    "Ficus benghalensis tree",
+    "Vata tree"
+   ],
+   "tier": 2,
+   "lore": "Drops roots from its branches that thicken into new trunks. One in India spreads across almost two hectares."
+  },
+  {
+   "answer": "Coconut Palm",
+   "aliases": [
+    "Coconut",
+    "Coconut tree",
+    "Coconut Palm tree",
+    "Nariyal",
+    "Cocos nucifera",
+    "Coco palm",
+    "Nariyal tree",
+    "Cocos nucifera tree",
+    "Coco palm tree"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Date Palm",
+   "aliases": [
+    "Date",
+    "Date tree",
+    "Date Palm tree",
+    "Khajur",
+    "Phoenix dactylifera",
+    "Khajur tree",
+    "Phoenix dactylifera tree"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Monkey Puzzle",
+   "aliases": [
+    "Chile pine",
+    "Araucaria",
+    "Chile pine tree",
+    "Araucaria tree",
+    "Monkey Puzzle tree",
+    "Monkey tree"
+   ],
+   "tier": 2,
+   "lore": "Named after a Victorian quip that climbing it would puzzle a monkey."
+  },
+  {
+   "answer": "Silver Birch",
+   "aliases": [
+    "Silver Birch tree",
+    "Betula pendula",
+    "Betula pendula tree"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Weeping Willow",
+   "aliases": [
+    "Babylon willow",
+    "Babylon willow tree",
+    "Weeping Willow tree"
+   ],
+   "tier": 2,
+   "lore": "Named Salix babylonica after a psalm about the willows of Babylon, which were probably poplars."
+  },
+  {
+   "answer": "Douglas Fir",
+   "aliases": [
+    "Oregon pine",
+    "Oregon pine tree",
+    "Douglas-fir tree"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scots Pine",
+   "aliases": [
+    "Scotch pine",
+    "Scotch pine tree",
+    "Scots Pine tree",
+    "Pinus sylvestris",
+    "Pinus sylvestris tree"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Japanese Maple",
+   "aliases": [
+    "Acer palmatum",
+    "Acer palmatum tree",
+    "Japanese Maple tree"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cherry Blossom",
+   "aliases": [
+    "Japanese cherry",
+    "Sakura",
+    "Flowering cherry",
+    "Cherry blossom tree",
+    "Japanese cherry tree",
+    "Sakura tree",
+    "Flowering cherry tree"
+   ],
+   "tier": 2,
+   "lore": "Japan's weather forecasters track the blossom as it opens, south to north, across the country each spring."
+  },
+  {
+   "answer": "Mahogany",
+   "aliases": [
+    "Mahogany tree",
+    "Swietenia",
+    "Honduras mahogany",
+    "Big-leaf mahogany",
+    "West Indian mahogany",
+    "Swietenia tree",
+    "Honduras mahogany tree",
+    "Big-leaf mahogany tree",
+    "West Indian mahogany tree"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Acacia",
+   "aliases": [
+    "Acacia tree"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ginkgo",
+   "aliases": [
+    "Gingko",
+    "Ginko",
+    "Maidenhair tree",
+    "Gingko tree",
+    "Ginko tree",
+    "Ginkgo tree",
+    "Ginkgo biloba",
+    "Ginkgo biloba tree"
+   ],
+   "tier": 2,
+   "lore": "Its family is over 200 million years old, and six ginkgos in Hiroshima survived the atomic bomb."
+  },
+  {
+   "answer": "Leyland Cypress",
+   "aliases": [
+    "Leylandii",
+    "Leyland",
+    "Leylandii tree",
+    "Leyland tree",
+    "Leyland Cypress tree",
+    "Leylandii hedge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Conifer",
+   "aliases": [
+    "Conifer tree"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sweet Chestnut",
+   "aliases": [
+    "Spanish chestnut",
+    "Spanish chestnut tree",
+    "Sweet Chestnut tree",
+    "European chestnut",
+    "Castanea",
+    "European chestnut tree",
+    "Castanea tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sugar Maple",
+   "aliases": [
+    "Rock maple",
+    "Hard maple",
+    "Rock maple tree",
+    "Hard maple tree",
+    "Sugar Maple tree",
+    "Acer saccharum",
+    "Acer saccharum tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Teak",
+   "aliases": [
+    "Teak tree",
+    "Sagwan",
+    "Sagaun",
+    "Tectona",
+    "Tectona grandis",
+    "Sagwan tree",
+    "Sagaun tree",
+    "Tectona tree",
+    "Tectona grandis tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ebony",
+   "aliases": [
+    "Ebony tree",
+    "Diospyros",
+    "Diospyros tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rubber Tree",
+   "aliases": [
+    "Para rubber tree",
+    "Hevea",
+    "Hevea tree",
+    "Rubber",
+    "Hevea brasiliensis",
+    "Hevea brasiliensis tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Avocado",
+   "aliases": [
+    "Avocado pear",
+    "Avocado pear tree",
+    "Avocado tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hornbeam",
+   "aliases": [
+    "Hornbeam tree",
+    "Common hornbeam",
+    "European hornbeam",
+    "Carpinus",
+    "Common hornbeam tree",
+    "European hornbeam tree",
+    "Carpinus tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Plane",
+   "aliases": [
+    "Plane tree",
+    "Platanus",
+    "Platanus tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "London Plane",
+   "aliases": [
+    "London Plane tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Field Maple",
+   "aliases": [
+    "Field Maple tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Norway Maple",
+   "aliases": [
+    "Norway Maple tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Red Maple",
+   "aliases": [
+    "Red Maple tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Silver Maple",
+   "aliases": [
+    "Silver Maple tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Box Elder",
+   "aliases": [
+    "Ash-leaved maple",
+    "Manitoba maple",
+    "Boxelder tree",
+    "Ash-leaved maple tree",
+    "Manitoba maple tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "English Oak",
+   "aliases": [
+    "Common oak",
+    "Pedunculate oak",
+    "Common oak tree",
+    "Pedunculate oak tree",
+    "English Oak tree",
+    "Quercus robur",
+    "Quercus robur tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sessile Oak",
+   "aliases": [
+    "Durmast oak",
+    "Durmast oak tree",
+    "Sessile Oak tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Red Oak",
+   "aliases": [
+    "Northern red oak",
+    "Northern red oak tree",
+    "Red Oak tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "White Oak",
+   "aliases": [
+    "White Oak tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Live Oak",
+   "aliases": [
+    "Southern live oak",
+    "Southern live oak tree",
+    "Live Oak tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cork Oak",
+   "aliases": [
+    "Cork Oak tree",
+    "Cork",
+    "Cork tree"
+   ],
+   "tier": 3,
+   "lore": "Its bark is stripped for cork every nine years or so, and grows back."
+  },
+  {
+   "answer": "Holm Oak",
+   "aliases": [
+    "Evergreen oak",
+    "Holly oak",
+    "Ilex",
+    "Evergreen oak tree",
+    "Holly oak tree",
+    "Ilex tree",
+    "Holm Oak tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Copper Beech",
+   "aliases": [
+    "Purple beech",
+    "Purple beech tree",
+    "Copper Beech tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Black Poplar",
+   "aliases": [
+    "Black Poplar tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lombardy Poplar",
+   "aliases": [
+    "Lombardy Poplar tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "White Poplar",
+   "aliases": [
+    "Abele",
+    "Abele tree",
+    "White Poplar tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Quaking Aspen",
+   "aliases": [
+    "Trembling aspen",
+    "Trembling aspen tree",
+    "Quaking Aspen tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cottonwood",
+   "aliases": [
+    "Cottonwood tree",
+    "Eastern cottonwood",
+    "Populus deltoides",
+    "Eastern cottonwood tree",
+    "Populus deltoides tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pussy Willow",
+   "aliases": [
+    "Pussy Willow tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "White Willow",
+   "aliases": [
+    "Cricket bat willow",
+    "Cricket bat willow tree",
+    "White Willow tree"
+   ],
+   "tier": 3,
+   "lore": "Cricket bats are made from one variety of it, the cricket bat willow."
+  },
+  {
+   "answer": "Paper Birch",
+   "aliases": [
+    "Canoe birch",
+    "White birch",
+    "Canoe birch tree",
+    "White birch tree",
+    "Paper Birch tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Downy Birch",
+   "aliases": [
+    "Downy Birch tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wych Elm",
+   "aliases": [
+    "Scots elm",
+    "Witch elm",
+    "Scots elm tree",
+    "Witch elm tree",
+    "Wych Elm tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "English Elm",
+   "aliases": [
+    "English Elm tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "American Elm",
+   "aliases": [
+    "American Elm tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Whitebeam",
+   "aliases": [
+    "Whitebeam tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mountain Ash",
+   "aliases": [
+    "Mountain Ash tree",
+    "Eucalyptus regnans",
+    "Swamp gum",
+    "Eucalyptus regnans tree",
+    "Swamp gum tree"
+   ],
+   "tier": 3,
+   "lore": "In Britain, another name for the rowan. In Australia, a eucalyptus, and the tallest flowering plant on Earth."
+  },
+  {
+   "answer": "Crab Apple",
+   "aliases": [
+    "Wild apple",
+    "Crabapple tree",
+    "Wild apple tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wild Cherry",
+   "aliases": [
+    "Gean",
+    "Mazzard",
+    "Sweet cherry",
+    "Gean tree",
+    "Mazzard tree",
+    "Sweet cherry tree",
+    "Wild Cherry tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blackthorn",
+   "aliases": [
+    "Sloe",
+    "Sloe tree",
+    "Blackthorn tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Elder",
+   "aliases": [
+    "Elderberry",
+    "Elderflower",
+    "Elderberry tree",
+    "Elderflower tree",
+    "Elder tree",
+    "Elder bush"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dogwood",
+   "aliases": [
+    "Flowering dogwood",
+    "Flowering dogwood tree",
+    "Dogwood tree",
+    "Cornus",
+    "Cornus tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Box",
+   "aliases": [
+    "Boxwood",
+    "Boxwood tree",
+    "Box tree",
+    "Buxus",
+    "Buxus tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bay",
+   "aliases": [
+    "Bay laurel",
+    "Sweet bay",
+    "Bay laurel tree",
+    "Sweet bay tree",
+    "Bay tree",
+    "Laurus",
+    "Laurus nobilis",
+    "Bay bush",
+    "Laurus tree",
+    "Laurus nobilis tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Laurel",
+   "aliases": [
+    "Laurel tree",
+    "Laurel hedge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Laburnum",
+   "aliases": [
+    "Golden chain tree",
+    "Golden rain",
+    "Laburnum tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sweet Gum",
+   "aliases": [
+    "Liquidambar",
+    "Sweetgum tree",
+    "Liquidambar tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tulip Tree",
+   "aliases": [
+    "Tulip poplar",
+    "Yellow poplar",
+    "Tulip poplar tree",
+    "Yellow poplar tree",
+    "Liriodendron",
+    "Liriodendron tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Black Walnut",
+   "aliases": [
+    "Black Walnut tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hickory",
+   "aliases": [
+    "Hickory tree",
+    "Carya",
+    "Carya tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pecan",
+   "aliases": [
+    "Pecan tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Almond",
+   "aliases": [
+    "Almond tree",
+    "Badam",
+    "Badam tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Apricot",
+   "aliases": [
+    "Apricot tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pomegranate",
+   "aliases": [
+    "Pomegranate tree",
+    "Anar",
+    "Punica",
+    "Anar tree",
+    "Punica tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mulberry",
+   "aliases": [
+    "Mulberry tree",
+    "Shahtoot",
+    "Morus",
+    "Shahtoot tree",
+    "Morus tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Persimmon",
+   "aliases": [
+    "Persimmon tree",
+    "Kaki",
+    "Sharon fruit",
+    "Japanese persimmon",
+    "Diospyros kaki",
+    "Kaki persimmon",
+    "Kaki tree",
+    "Sharon fruit tree",
+    "Japanese persimmon tree",
+    "Diospyros kaki tree",
+    "Kaki persimmon tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grapefruit",
+   "aliases": [
+    "Grapefruit tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mandarin",
+   "aliases": [
+    "Mandarin tree",
+    "Mandarin orange",
+    "Citrus reticulata",
+    "Mandarin orange tree",
+    "Citrus reticulata tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Citrus",
+   "aliases": [
+    "Citrus tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Catalpa",
+   "aliases": [
+    "Indian bean tree",
+    "Catalpa tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Black Locust",
+   "aliases": [
+    "False acacia",
+    "Robinia",
+    "Locust",
+    "False acacia tree",
+    "Robinia tree",
+    "Locust tree",
+    "Black Locust tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Honey Locust",
+   "aliases": [
+    "Honeylocust tree",
+    "Gleditsia",
+    "Gleditsia tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Redbud",
+   "aliases": [
+    "Eastern redbud",
+    "Eastern redbud tree",
+    "Redbud tree",
+    "Cercis",
+    "Cercis tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sassafras",
+   "aliases": [
+    "Sassafras tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Buckeye",
+   "aliases": [
+    "Ohio buckeye",
+    "Ohio buckeye tree",
+    "Buckeye tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hemlock",
+   "aliases": [
+    "Hemlock tree",
+    "Tsuga",
+    "Tsuga tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Western Red Cedar",
+   "aliases": [
+    "Giant arborvitae",
+    "Giant arborvitae tree",
+    "Western Red Cedar tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Red Cedar",
+   "aliases": [
+    "Australian red cedar",
+    "Australian red cedar tree",
+    "Red Cedar tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cedar of Lebanon",
+   "aliases": [
+    "Lebanon cedar",
+    "Lebanese cedar",
+    "Lebanon cedar tree",
+    "Lebanese cedar tree",
+    "Cedar of Lebanon tree"
+   ],
+   "tier": 3,
+   "lore": "The tree on the flag of Lebanon."
+  },
+  {
+   "answer": "Atlas Cedar",
+   "aliases": [
+    "Blue atlas cedar",
+    "Blue atlas cedar tree",
+    "Atlas Cedar tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Deodar",
+   "aliases": [
+    "Deodar cedar",
+    "Himalayan cedar",
+    "Deodar cedar tree",
+    "Himalayan cedar tree",
+    "Deodar tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coast Redwood",
+   "aliases": [
+    "California redwood",
+    "California redwood tree",
+    "Coast Redwood tree",
+    "Sequoia sempervirens",
+    "Sequoia sempervirens tree"
+   ],
+   "tier": 3,
+   "lore": "The tallest trees on Earth. The tallest known, named Hyperion, stands over 115 m."
+  },
+  {
+   "answer": "Dawn Redwood",
+   "aliases": [
+    "Dawn Redwood tree",
+    "Metasequoia",
+    "Metasequoia tree"
+   ],
+   "tier": 3,
+   "lore": "Known only from fossils until living trees were found in China in the 1940s."
+  },
+  {
+   "answer": "Bristlecone Pine",
+   "aliases": [
+    "Great Basin bristlecone pine",
+    "Bristlecone",
+    "Great Basin bristlecone pine tree",
+    "Bristlecone tree",
+    "Bristlecone Pine tree"
+   ],
+   "tier": 3,
+   "lore": "Some are nearly 5,000 years old, among the oldest living things on Earth."
+  },
+  {
+   "answer": "Ponderosa Pine",
+   "aliases": [
+    "Ponderosa",
+    "Western yellow pine",
+    "Ponderosa tree",
+    "Western yellow pine tree",
+    "Ponderosa Pine tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lodgepole Pine",
+   "aliases": [
+    "Lodgepole Pine tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Monterey Pine",
+   "aliases": [
+    "Radiata pine",
+    "Radiata",
+    "Radiata pine tree",
+    "Radiata tree",
+    "Monterey Pine tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stone Pine",
+   "aliases": [
+    "Umbrella pine",
+    "Italian stone pine",
+    "Parasol pine",
+    "Umbrella pine tree",
+    "Italian stone pine tree",
+    "Parasol pine tree",
+    "Stone Pine tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "White Pine",
+   "aliases": [
+    "Eastern white pine",
+    "Weymouth pine",
+    "Eastern white pine tree",
+    "Weymouth pine tree",
+    "White Pine tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Norfolk Island Pine",
+   "aliases": [
+    "Norfolk pine",
+    "Norfolk pine tree",
+    "Norfolk Island Pine tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Norway Spruce",
+   "aliases": [
+    "Norway Spruce tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sitka Spruce",
+   "aliases": [
+    "Sitka Spruce tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blue Spruce",
+   "aliases": [
+    "Colorado blue spruce",
+    "Colorado spruce",
+    "Colorado blue spruce tree",
+    "Colorado spruce tree",
+    "Blue Spruce tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Balsam Fir",
+   "aliases": [
+    "Balsam Fir tree",
+    "Balsam",
+    "Balsam tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nordmann Fir",
+   "aliases": [
+    "Caucasian fir",
+    "Caucasian fir tree",
+    "Nordmann Fir tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "European Larch",
+   "aliases": [
+    "Common larch",
+    "Common larch tree",
+    "European Larch tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Italian Cypress",
+   "aliases": [
+    "Mediterranean cypress",
+    "Mediterranean cypress tree",
+    "Italian Cypress tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bald Cypress",
+   "aliases": [
+    "Swamp cypress",
+    "Swamp cypress tree",
+    "Bald Cypress tree",
+    "Taxodium",
+    "Taxodium tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Arborvitae",
+   "aliases": [
+    "Thuja",
+    "Northern white cedar",
+    "White cedar",
+    "Thuja tree",
+    "Northern white cedar tree",
+    "White cedar tree",
+    "Arborvitae tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Juniper",
+   "aliases": [
+    "Common juniper",
+    "Common juniper tree",
+    "Juniper tree",
+    "Juniperus",
+    "Juniperus tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kauri",
+   "aliases": [
+    "Kauri pine",
+    "Kauri pine tree",
+    "Kauri tree",
+    "Queensland kauri",
+    "Agathis",
+    "Agathis australis",
+    "Queensland kauri tree",
+    "Agathis tree",
+    "Agathis australis tree"
+   ],
+   "tier": 3,
+   "lore": "Tāne Mahuta, the largest kauri alive, may be 2,000 years old."
+  },
+  {
+   "answer": "Pohutukawa",
+   "aliases": [
+    "New Zealand Christmas tree",
+    "Pōhutukawa tree"
+   ],
+   "tier": 3,
+   "lore": "New Zealand's Christmas tree, covered in crimson blossom in December."
+  },
+  {
+   "answer": "Blue Gum",
+   "aliases": [
+    "Tasmanian blue gum",
+    "Southern blue gum",
+    "Tasmanian blue gum tree",
+    "Southern blue gum tree",
+    "Blue Gum tree",
+    "Eucalyptus globulus",
+    "Eucalyptus globulus tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "River Red Gum",
+   "aliases": [
+    "Red gum",
+    "Red gum tree",
+    "River Red Gum tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ghost Gum",
+   "aliases": [
+    "Ghost Gum tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wattle",
+   "aliases": [
+    "Wattle tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Golden Wattle",
+   "aliases": [
+    "Golden Wattle tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mimosa",
+   "aliases": [
+    "Persian silk tree",
+    "Silk tree",
+    "Albizia",
+    "Albizia tree",
+    "Mimosa tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bottlebrush",
+   "aliases": [
+    "Bottlebrush tree",
+    "Callistemon",
+    "Callistemon tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Paperbark",
+   "aliases": [
+    "Melaleuca",
+    "Melaleuca tree",
+    "Paperbark tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tea Tree",
+   "aliases": [
+    "Ti tree"
+   ],
+   "tier": 3,
+   "lore": "Tea tree oil comes from an Australian paperbark, not from the plant that gives us tea."
+  },
+  {
+   "answer": "Banksia",
+   "aliases": [
+    "Banksia tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Macadamia",
+   "aliases": [
+    "Macadamia tree",
+    "Macadamia nut"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jacaranda",
+   "aliases": [
+    "Jacaranda tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Flame Tree",
+   "tier": 3
+  },
+  {
+   "answer": "Royal Poinciana",
+   "aliases": [
+    "Gulmohar",
+    "Flamboyant",
+    "Poinciana",
+    "Gulmohar tree",
+    "Flamboyant tree",
+    "Poinciana tree",
+    "Royal Poinciana tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Frangipani",
+   "aliases": [
+    "Plumeria",
+    "Plumeria tree",
+    "Frangipani tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Neem",
+   "aliases": [
+    "Indian lilac",
+    "Margosa",
+    "Indian lilac tree",
+    "Margosa tree",
+    "Neem tree",
+    "Azadirachta",
+    "Azadirachta indica",
+    "Nimba",
+    "Azadirachta tree",
+    "Azadirachta indica tree",
+    "Nimba tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sacred Fig",
+   "aliases": [
+    "Peepal",
+    "Pipal",
+    "Peepul",
+    "Bodhi tree",
+    "Bo tree",
+    "Ficus religiosa",
+    "Peepal tree",
+    "Pipal tree",
+    "Peepul tree",
+    "Ficus religiosa tree",
+    "Sacred Fig tree",
+    "Bodhi",
+    "Pipul",
+    "Ashvattha",
+    "Pipul tree",
+    "Ashvattha tree"
+   ],
+   "tier": 3,
+   "lore": "The Buddha is said to have found enlightenment while sitting beneath one."
+  },
+  {
+   "answer": "Jackfruit",
+   "aliases": [
+    "Jack tree",
+    "Kathal",
+    "Kathal tree",
+    "Jackfruit tree",
+    "Panas",
+    "Artocarpus",
+    "Panas tree",
+    "Artocarpus tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tamarind",
+   "aliases": [
+    "Imli",
+    "Imli tree",
+    "Tamarind tree",
+    "Tamarindus",
+    "Puli",
+    "Tamarindus tree",
+    "Puli tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sandalwood",
+   "aliases": [
+    "Chandan",
+    "Chandan tree",
+    "Sandalwood tree",
+    "Santalum",
+    "Santalum tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rosewood",
+   "aliases": [
+    "Rosewood tree",
+    "Dalbergia",
+    "Dalbergia tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Moringa",
+   "aliases": [
+    "Drumstick tree",
+    "Horseradish tree",
+    "Moringa tree",
+    "Drumstick",
+    "Sahjan",
+    "Sehjan",
+    "Murungai",
+    "Sahjan tree",
+    "Sehjan tree",
+    "Murungai tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lychee",
+   "aliases": [
+    "Litchi",
+    "Lichee",
+    "Litchi tree",
+    "Lichee tree",
+    "Lychee tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Durian",
+   "aliases": [
+    "Durian tree"
+   ],
+   "tier": 3,
+   "lore": "Its smell is so strong that it is banned on many trains and in many hotels in South-East Asia."
+  },
+  {
+   "answer": "Breadfruit",
+   "aliases": [
+    "Breadfruit tree",
+    "Ulu"
+   ],
+   "tier": 3,
+   "lore": "HMS Bounty was carrying breadfruit plants when its crew mutinied in 1789."
+  },
+  {
+   "answer": "Guava",
+   "aliases": [
+    "Guava tree",
+    "Amrood",
+    "Amrud",
+    "Psidium",
+    "Amrood tree",
+    "Amrud tree",
+    "Psidium tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brazil Nut",
+   "aliases": [
+    "Brazil Nut tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Balsa",
+   "aliases": [
+    "Balsa tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cinnamon",
+   "aliases": [
+    "Cinnamon tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nutmeg",
+   "aliases": [
+    "Nutmeg tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cocoa",
+   "aliases": [
+    "Cacao",
+    "Cacao tree",
+    "Cocoa tree",
+    "Theobroma",
+    "Theobroma cacao",
+    "Theobroma tree",
+    "Theobroma cacao tree"
+   ],
+   "tier": 3,
+   "lore": "The Aztecs used its seeds as money."
+  },
+  {
+   "answer": "Coffee",
+   "aliases": [
+    "Coffee plant",
+    "Coffee bush",
+    "Coffee plant tree",
+    "Coffee bush tree",
+    "Coffee tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oil Palm",
+   "aliases": [
+    "African oil palm",
+    "African oil palm tree",
+    "Oil Palm tree",
+    "Elaeis",
+    "Palm oil tree",
+    "Elaeis tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Carob",
+   "aliases": [
+    "Locust bean",
+    "St John's bread",
+    "Locust bean tree",
+    "St John's bread tree",
+    "Carob tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Joshua Tree",
+   "tier": 3,
+   "lore": "Legend says Mormon settlers named it, seeing its branches as the arms of Joshua raised in prayer."
+  },
+  {
+   "answer": "Mesquite",
+   "aliases": [
+    "Mesquite tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mangrove",
+   "aliases": [
+    "Mangroves",
+    "Mangroves tree",
+    "Mangrove tree",
+    "Red mangrove",
+    "Black mangrove",
+    "White mangrove",
+    "Rhizophora",
+    "Avicennia",
+    "Red mangrove tree",
+    "Black mangrove tree",
+    "White mangrove tree",
+    "Rhizophora tree",
+    "Avicennia tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tree Fern",
+   "aliases": [
+    "Soft tree fern",
+    "Man fern",
+    "Soft tree fern tree",
+    "Man fern tree",
+    "Tree Fern tree",
+    "Fern tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Crape Myrtle",
+   "aliases": [
+    "Crepe myrtle",
+    "Crepe myrtle tree",
+    "Crape Myrtle tree",
+    "Lagerstroemia",
+    "Lagerstroemia tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kapok",
+   "aliases": [
+    "Ceiba",
+    "Silk-cotton tree",
+    "Cotton tree",
+    "Kapok tree",
+    "Ceiba tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Turkey Oak",
+   "aliases": [
+    "Turkey Oak tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Scarlet Oak",
+   "aliases": [
+    "Scarlet Oak tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pin Oak",
+   "aliases": [
+    "Pin Oak tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bur Oak",
+   "aliases": [
+    "Bur Oak tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Black Oak",
+   "aliases": [
+    "Black Oak tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Silky Oak",
+   "aliases": [
+    "Silk oak",
+    "Silk oak tree",
+    "Silky Oak tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "She-oak",
+   "aliases": [
+    "Beefwood",
+    "Sheoak tree",
+    "Beefwood tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Paperbark Maple",
+   "aliases": [
+    "Paperbark Maple tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bigleaf Maple",
+   "aliases": [
+    "Bigleaf Maple tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "River Birch",
+   "aliases": [
+    "River Birch tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Yellow Birch",
+   "aliases": [
+    "Yellow Birch tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Himalayan Birch",
+   "aliases": [
+    "Jacquemontii",
+    "Jacquemontii tree",
+    "Himalayan Birch tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Crack Willow",
+   "aliases": [
+    "Crack Willow tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Goat Willow",
+   "aliases": [
+    "Great sallow",
+    "Great sallow tree",
+    "Goat Willow tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Osier",
+   "aliases": [
+    "Basket willow",
+    "Basket willow tree",
+    "Osier tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Balsam Poplar",
+   "aliases": [
+    "Balsam Poplar tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "White Ash",
+   "aliases": [
+    "White Ash tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Green Ash",
+   "aliases": [
+    "Green Ash tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dutch Elm",
+   "aliases": [
+    "Dutch Elm tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Chinese Elm",
+   "aliases": [
+    "Lacebark elm",
+    "Lacebark elm tree",
+    "Chinese Elm tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Siberian Elm",
+   "aliases": [
+    "Siberian Elm tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Slippery Elm",
+   "aliases": [
+    "Red elm",
+    "Red elm tree",
+    "Slippery Elm tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Field Elm",
+   "aliases": [
+    "Field Elm tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Zelkova",
+   "aliases": [
+    "Zelkova tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "American Beech",
+   "aliases": [
+    "American Beech tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Southern Beech",
+   "aliases": [
+    "Nothofagus",
+    "Nothofagus tree",
+    "Southern Beech tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "American Chestnut",
+   "aliases": [
+    "American Chestnut tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hop Hornbeam",
+   "aliases": [
+    "Hophornbeam tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Red Alder",
+   "aliases": [
+    "Red Alder tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Small-leaved Lime",
+   "aliases": [
+    "Small-leaved linden",
+    "Small-leaved linden tree",
+    "Small-leaved Lime tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Large-leaved Lime",
+   "aliases": [
+    "Large-leaved linden",
+    "Large-leaved linden tree",
+    "Large-leaved Lime tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Basswood",
+   "aliases": [
+    "American linden",
+    "American linden tree",
+    "Basswood tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Oriental Plane",
+   "aliases": [
+    "Chinar",
+    "Chinar tree",
+    "Oriental Plane tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "American Sycamore",
+   "aliases": [
+    "Buttonwood",
+    "American plane",
+    "Buttonwood tree",
+    "American plane tree",
+    "American Sycamore tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Wild Service Tree",
+   "aliases": [
+    "Chequer tree",
+    "Chequers",
+    "Chequers tree",
+    "Wild service"
+   ],
+   "tier": 4,
+   "lore": "Its berries, called chequers, may have given many old English pubs their name."
+  },
+  {
+   "answer": "Service Tree",
+   "aliases": [
+    "True service tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bird Cherry",
+   "aliases": [
+    "Bird Cherry tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Black Cherry",
+   "aliases": [
+    "Wild black cherry",
+    "Rum cherry",
+    "Wild black cherry tree",
+    "Rum cherry tree",
+    "Black Cherry tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cherry Plum",
+   "aliases": [
+    "Myrobalan",
+    "Myrobalan tree",
+    "Cherry Plum tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Damson",
+   "aliases": [
+    "Damson tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Medlar",
+   "aliases": [
+    "Medlar tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Quince",
+   "aliases": [
+    "Quince tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nectarine",
+   "aliases": [
+    "Nectarine tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Loquat",
+   "aliases": [
+    "Loquat tree",
+    "Japanese medlar",
+    "Eriobotrya",
+    "Japanese medlar tree",
+    "Eriobotrya tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jujube",
+   "aliases": [
+    "Chinese date",
+    "Ber",
+    "Chinese date tree",
+    "Jujube tree",
+    "Ziziphus",
+    "Ziziphus tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tangerine",
+   "aliases": [
+    "Tangerine tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kumquat",
+   "aliases": [
+    "Cumquat",
+    "Cumquat tree",
+    "Kumquat tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pomelo",
+   "aliases": [
+    "Pummelo",
+    "Shaddock",
+    "Pummelo tree",
+    "Shaddock tree",
+    "Pomelo tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Spindle",
+   "aliases": [
+    "Spindle tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Buckthorn",
+   "aliases": [
+    "Buckthorn tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sea Buckthorn",
+   "aliases": [
+    "Sea Buckthorn tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cherry Laurel",
+   "aliases": [
+    "Cherry Laurel tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Witch Hazel",
+   "aliases": [
+    "Witch Hazel tree",
+    "Hamamelis",
+    "Hamamelis tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sumac",
+   "aliases": [
+    "Sumach",
+    "Stag's horn sumac",
+    "Staghorn sumac",
+    "Sumach tree",
+    "Stag's horn sumac tree",
+    "Staghorn sumac tree",
+    "Sumac tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tamarisk",
+   "aliases": [
+    "Salt cedar",
+    "Salt cedar tree",
+    "Tamarisk tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Oleander",
+   "aliases": [
+    "Oleander tree",
+    "Oleander bush"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lilac",
+   "aliases": [
+    "Lilac tree",
+    "Syringa",
+    "Lilac bush",
+    "Syringa tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rhododendron",
+   "aliases": [
+    "Tree rhododendron",
+    "Burans",
+    "Tree rhododendron tree",
+    "Burans tree",
+    "Rhododendron tree",
+    "Rhododendron bush"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Privet",
+   "aliases": [
+    "Tree privet",
+    "Glossy privet",
+    "Tree privet tree",
+    "Glossy privet tree",
+    "Privet tree",
+    "Ligustrum",
+    "Privet hedge",
+    "Ligustrum tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Myrtle",
+   "aliases": [
+    "Myrtle tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Judas Tree",
+   "tier": 4
+  },
+  {
+   "answer": "Strawberry Tree",
+   "aliases": [
+    "Arbutus",
+    "Arbutus tree"
+   ],
+   "tier": 4,
+   "lore": "A bear eating its fruit appears on the coat of arms of Madrid."
+  },
+  {
+   "answer": "Madrone",
+   "aliases": [
+    "Madrona",
+    "Pacific madrone",
+    "Madrona tree",
+    "Pacific madrone tree",
+    "Madrone tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Southern Magnolia",
+   "aliases": [
+    "Bull bay",
+    "Bull bay tree",
+    "Southern Magnolia tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Butternut",
+   "aliases": [
+    "Butternut tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Shagbark Hickory",
+   "aliases": [
+    "Shagbark",
+    "Shagbark tree",
+    "Shagbark Hickory tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pistachio",
+   "aliases": [
+    "Pistachio tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cashew",
+   "aliases": [
+    "Cashew tree",
+    "Kaju",
+    "Kaju tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Shea",
+   "aliases": [
+    "Shea tree",
+    "Karité",
+    "Karité tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Osage Orange",
+   "aliases": [
+    "Hedge apple",
+    "Bois d'arc",
+    "Hedge apple tree",
+    "Bois d'arc tree",
+    "Osage Orange tree",
+    "Osage",
+    "Bodark",
+    "Bodock",
+    "Osage tree",
+    "Bodark tree",
+    "Bodock tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hackberry",
+   "aliases": [
+    "Hackberry tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pawpaw",
+   "aliases": [
+    "Pawpaw tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Serviceberry",
+   "aliases": [
+    "Juneberry",
+    "Shadbush",
+    "Saskatoon",
+    "Juneberry tree",
+    "Shadbush tree",
+    "Saskatoon tree",
+    "Serviceberry tree",
+    "Amelanchier",
+    "Snowy mespilus",
+    "Amelanchier tree",
+    "Snowy mespilus tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ironwood",
+   "aliases": [
+    "Ironwood tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tupelo",
+   "aliases": [
+    "Black gum",
+    "Black tupelo",
+    "Sour gum",
+    "Nyssa",
+    "Black gum tree",
+    "Black tupelo tree",
+    "Sour gum tree",
+    "Nyssa tree",
+    "Tupelo tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tamarack",
+   "aliases": [
+    "American larch",
+    "Hackmatack",
+    "American larch tree",
+    "Hackmatack tree",
+    "Tamarack tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Japanese Larch",
+   "aliases": [
+    "Japanese Larch tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Eastern Hemlock",
+   "aliases": [
+    "Eastern Hemlock tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Western Hemlock",
+   "aliases": [
+    "Western Hemlock tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Eastern Red Cedar",
+   "aliases": [
+    "Eastern Red Cedar tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lawson Cypress",
+   "aliases": [
+    "Port Orford cedar",
+    "Port Orford cedar tree",
+    "Lawson Cypress tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Monterey Cypress",
+   "aliases": [
+    "Monterey Cypress tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "White Spruce",
+   "aliases": [
+    "White Spruce tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Black Spruce",
+   "aliases": [
+    "Black Spruce tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Engelmann Spruce",
+   "aliases": [
+    "Engelmann Spruce tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Noble Fir",
+   "aliases": [
+    "Noble Fir tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Grand Fir",
+   "aliases": [
+    "Grand Fir tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fraser Fir",
+   "aliases": [
+    "Fraser Fir tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Silver Fir",
+   "aliases": [
+    "Silver Fir tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sugar Pine",
+   "aliases": [
+    "Sugar Pine tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jack Pine",
+   "aliases": [
+    "Jack Pine tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Loblolly Pine",
+   "aliases": [
+    "Loblolly Pine tree",
+    "Loblolly",
+    "Loblolly tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Longleaf Pine",
+   "aliases": [
+    "Longleaf Pine tree",
+    "Longleaf",
+    "Longleaf tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Red Pine",
+   "aliases": [
+    "Red Pine tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Black Pine",
+   "aliases": [
+    "Austrian pine",
+    "Austrian pine tree",
+    "Black Pine tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Corsican Pine",
+   "aliases": [
+    "Corsican Pine tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Maritime Pine",
+   "aliases": [
+    "Cluster pine",
+    "Cluster pine tree",
+    "Maritime Pine tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Aleppo Pine",
+   "aliases": [
+    "Aleppo Pine tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pinyon Pine",
+   "aliases": [
+    "Pinyon",
+    "Piñon",
+    "Pinyon tree",
+    "Piñon tree",
+    "Pinyon Pine tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Huon Pine",
+   "aliases": [
+    "Huon Pine tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Wollemi Pine",
+   "aliases": [
+    "Wollemi Pine tree",
+    "Wollemi"
+   ],
+   "tier": 4,
+   "lore": "Unknown to science until 1994, when canyoners abseiling into a remote gorge north-west of Sydney found a grove of it. Fewer than 60 adult trees grow wild."
+  },
+  {
+   "answer": "Bunya Pine",
+   "aliases": [
+    "Bunya Pine tree",
+    "Bunya"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hoop Pine",
+   "aliases": [
+    "Hoop Pine tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pacific Yew",
+   "aliases": [
+    "Pacific Yew tree"
+   ],
+   "tier": 4,
+   "lore": "Its bark gave taxol, a drug now used to treat cancer."
+  },
+  {
+   "answer": "Japanese Cedar",
+   "aliases": [
+    "Sugi",
+    "Cryptomeria",
+    "Sugi tree",
+    "Cryptomeria tree",
+    "Japanese Cedar tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hinoki",
+   "aliases": [
+    "Hinoki cypress",
+    "Hinoki cypress tree",
+    "Hinoki tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Camphor",
+   "aliases": [
+    "Camphor laurel",
+    "Camphor laurel tree",
+    "Camphor tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Paulownia",
+   "aliases": [
+    "Empress tree",
+    "Foxglove tree",
+    "Princess tree",
+    "Paulownia tree",
+    "Royal paulownia",
+    "Royal paulownia tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tree of Heaven",
+   "aliases": [
+    "Ailanthus",
+    "Ailanthus tree",
+    "Tree of Heaven tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Katsura",
+   "aliases": [
+    "Katsura tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "White Mulberry",
+   "aliases": [
+    "White Mulberry tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Black Mulberry",
+   "aliases": [
+    "Black Mulberry tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Longan",
+   "aliases": [
+    "Longan tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mangosteen",
+   "aliases": [
+    "Mangosteen tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rambutan",
+   "aliases": [
+    "Rambutan tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Starfruit",
+   "aliases": [
+    "Carambola",
+    "Carambola tree",
+    "Starfruit tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Papaya",
+   "aliases": [
+    "Papaw",
+    "Papaw tree",
+    "Papaya tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Soursop",
+   "aliases": [
+    "Graviola",
+    "Guanabana",
+    "Graviola tree",
+    "Guanabana tree",
+    "Soursop tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Custard Apple",
+   "aliases": [
+    "Sugar apple",
+    "Sweetsop",
+    "Sitaphal",
+    "Sugar apple tree",
+    "Sweetsop tree",
+    "Sitaphal tree",
+    "Custard Apple tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cherimoya",
+   "aliases": [
+    "Cherimoya tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sapodilla",
+   "aliases": [
+    "Chikoo",
+    "Chiku",
+    "Chicle",
+    "Chikoo tree",
+    "Chiku tree",
+    "Chicle tree",
+    "Sapodilla tree"
+   ],
+   "tier": 4,
+   "lore": "Its sap, chicle, was chewed by the Maya, and was the base of chewing gum until synthetic rubbers took over."
+  },
+  {
+   "answer": "Ackee",
+   "aliases": [
+    "Akee",
+    "Akee tree",
+    "Ackee tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Clove",
+   "aliases": [
+    "Clove tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Allspice",
+   "aliases": [
+    "Pimento",
+    "Pimento tree",
+    "Allspice tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Agarwood",
+   "aliases": [
+    "Oud",
+    "Aloeswood",
+    "Aloeswood tree",
+    "Agarwood tree",
+    "Aquilaria",
+    "Aquilaria tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Frankincense",
+   "aliases": [
+    "Boswellia",
+    "Boswellia tree",
+    "Frankincense tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Myrrh",
+   "aliases": [
+    "Myrrh tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cinchona",
+   "aliases": [
+    "Quinine tree",
+    "Cinchona tree",
+    "Quinine"
+   ],
+   "tier": 4,
+   "lore": "Its bark gave the world quinine, the first effective treatment for malaria."
+  },
+  {
+   "answer": "Lignum Vitae",
+   "aliases": [
+    "Guaiacum",
+    "Guaiacum tree",
+    "Lignum Vitae tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Brazilwood",
+   "aliases": [
+    "Pau-brasil",
+    "Pernambuco",
+    "Pau-brasil tree",
+    "Pernambuco tree",
+    "Brazilwood tree"
+   ],
+   "tier": 4,
+   "lore": "Brazil is named after it, for the red dye its wood once yielded."
+  },
+  {
+   "answer": "Gumbo Limbo",
+   "aliases": [
+    "Tourist tree",
+    "Gumbo Limbo tree"
+   ],
+   "tier": 4,
+   "lore": "Nicknamed the tourist tree, for its red, peeling bark."
+  },
+  {
+   "answer": "Palo Verde",
+   "aliases": [
+    "Palo Verde tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rainbow Eucalyptus",
+   "aliases": [
+    "Rainbow gum",
+    "Mindanao gum",
+    "Rainbow gum tree",
+    "Mindanao gum tree",
+    "Rainbow Eucalyptus tree"
+   ],
+   "tier": 4,
+   "lore": "Its bark peels away in strips to show green, blue, purple, orange and red beneath."
+  },
+  {
+   "answer": "Snow Gum",
+   "aliases": [
+    "Snow Gum tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Scribbly Gum",
+   "aliases": [
+    "Scribbly Gum tree"
+   ],
+   "tier": 4,
+   "lore": "The scribbles on its bark are tunnels left by the larvae of a tiny moth."
+  },
+  {
+   "answer": "Lemon-scented Gum",
+   "aliases": [
+    "Lemon gum",
+    "Lemon gum tree",
+    "Lemon-scented Gum tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jarrah",
+   "aliases": [
+    "Jarrah tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Karri",
+   "aliases": [
+    "Karri tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ironbark",
+   "aliases": [
+    "Ironbark tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Stringybark",
+   "aliases": [
+    "Stringybark tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mallee",
+   "aliases": [
+    "Mallee tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Coolibah",
+   "aliases": [
+    "Coolibah tree"
+   ],
+   "tier": 4,
+   "lore": "The tree the swagman camped beneath in 'Waltzing Matilda'."
+  },
+  {
+   "answer": "Silver Wattle",
+   "aliases": [
+    "Silver Wattle tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Blackwood",
+   "aliases": [
+    "Tasmanian blackwood",
+    "Tasmanian blackwood tree",
+    "Blackwood tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mulga",
+   "aliases": [
+    "Mulga tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Koa",
+   "aliases": [
+    "Acacia koa",
+    "Acacia koa tree",
+    "Koa tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Moreton Bay Fig",
+   "aliases": [
+    "Moreton Bay Fig tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Strangler Fig",
+   "aliases": [
+    "Strangler Fig tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Weeping Fig",
+   "aliases": [
+    "Ficus benjamina",
+    "Benjamin fig",
+    "Ficus benjamina tree",
+    "Benjamin fig tree",
+    "Weeping Fig tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rubber Fig",
+   "aliases": [
+    "Rubber plant",
+    "Ficus elastica",
+    "Indian rubber tree",
+    "Rubber plant tree",
+    "Ficus elastica tree",
+    "Rubber Fig tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lilly Pilly",
+   "aliases": [
+    "Lilli pilli",
+    "Lillypilly tree",
+    "Lilli pilli tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Boab",
+   "aliases": [
+    "Australian baobab",
+    "Australian baobab tree",
+    "Boab tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Casuarina",
+   "aliases": [
+    "Australian pine",
+    "Ironwood pine",
+    "Australian pine tree",
+    "Ironwood pine tree",
+    "Casuarina tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Grass Tree",
+   "aliases": [
+    "Xanthorrhoea",
+    "Xanthorrhoea tree",
+    "Balga",
+    "Yacca",
+    "Yakka",
+    "Balga tree",
+    "Yacca tree",
+    "Yakka tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rimu",
+   "aliases": [
+    "Rimu tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Totara",
+   "aliases": [
+    "Tōtara tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kahikatea",
+   "aliases": [
+    "Kahikatea tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kowhai",
+   "aliases": [
+    "Kōwhai tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Manuka",
+   "aliases": [
+    "Mānuka tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cabbage Tree",
+   "aliases": [
+    "Ti kouka",
+    "Cordyline",
+    "Ti kouka tree",
+    "Cordyline tree",
+    "Torbay palm",
+    "Cornish palm",
+    "Torquay palm",
+    "Torbay palm tree",
+    "Cornish palm tree",
+    "Torquay palm tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Silver Fern",
+   "aliases": [
+    "Ponga",
+    "Punga",
+    "Ponga tree",
+    "Punga tree",
+    "Silver Fern tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Umbrella Thorn",
+   "aliases": [
+    "Umbrella thorn acacia",
+    "Umbrella acacia",
+    "Umbrella thorn acacia tree",
+    "Umbrella acacia tree",
+    "Umbrella Thorn tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fever Tree",
+   "aliases": [
+    "Fever tree acacia",
+    "Fever tree acacia tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Camel Thorn",
+   "aliases": [
+    "Giraffe thorn",
+    "Camelthorn tree",
+    "Giraffe thorn tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Marula",
+   "aliases": [
+    "Marula tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mopane",
+   "aliases": [
+    "Mopane tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sausage Tree",
+   "aliases": [
+    "Kigelia",
+    "Kigelia tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Yellowwood",
+   "aliases": [
+    "Real yellowwood",
+    "Outeniqua yellowwood",
+    "Real yellowwood tree",
+    "Outeniqua yellowwood tree",
+    "Yellowwood tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dragon Tree",
+   "aliases": [
+    "Dracaena draco",
+    "Dracaena draco tree",
+    "Dracaena",
+    "Dracaena tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dragon's Blood Tree",
+   "aliases": [
+    "Socotra dragon tree"
+   ],
+   "tier": 4,
+   "lore": "Bleeds a red resin, sold as dragon's blood since ancient times, and grows wild only on the island of Socotra."
+  },
+  {
+   "answer": "Argan",
+   "aliases": [
+    "Argan tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sal",
+   "aliases": [
+    "Sal tree",
+    "Shorea",
+    "Shorea tree",
+    "Saal",
+    "Shorea robusta",
+    "Saal tree",
+    "Shorea robusta tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sheesham",
+   "aliases": [
+    "Shisham",
+    "Indian rosewood",
+    "Shisham tree",
+    "Indian rosewood tree",
+    "Sheesham tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Palash",
+   "aliases": [
+    "Flame of the forest",
+    "Dhak",
+    "Butea",
+    "Flame of the forest tree",
+    "Dhak tree",
+    "Butea tree",
+    "Palash tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Golden Shower Tree",
+   "aliases": [
+    "Amaltas",
+    "Indian laburnum",
+    "Cassia fistula",
+    "Golden shower",
+    "Amaltas tree",
+    "Indian laburnum tree",
+    "Cassia fistula tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ashoka",
+   "aliases": [
+    "Ashok",
+    "Asoka",
+    "Ashok tree",
+    "Asoka tree",
+    "Ashoka tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jamun",
+   "aliases": [
+    "Java plum",
+    "Black plum",
+    "Jambolan",
+    "Java plum tree",
+    "Black plum tree",
+    "Jambolan tree",
+    "Jamun tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Curry Tree",
+   "aliases": [
+    "Curry leaf tree",
+    "Curry leaf"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Amla",
+   "aliases": [
+    "Indian gooseberry",
+    "Amalaki",
+    "Indian gooseberry tree",
+    "Amalaki tree",
+    "Amla tree",
+    "Aonla",
+    "Phyllanthus emblica",
+    "Aonla tree",
+    "Phyllanthus emblica tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Red Silk Cotton Tree",
+   "aliases": [
+    "Semal",
+    "Simal",
+    "Bombax",
+    "Semal tree",
+    "Simal tree",
+    "Bombax tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rain Tree",
+   "aliases": [
+    "Monkeypod",
+    "Saman",
+    "Monkeypod tree",
+    "Saman tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Coral Tree",
+   "aliases": [
+    "Erythrina",
+    "Indian coral tree",
+    "Erythrina tree",
+    "Lucky bean tree",
+    "Erythrina lysistemon",
+    "Erythrina lysistemon tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Areca Palm",
+   "aliases": [
+    "Betel nut palm",
+    "Betel palm",
+    "Areca",
+    "Betel nut palm tree",
+    "Betel palm tree",
+    "Areca tree",
+    "Areca Palm tree",
+    "Supari",
+    "Areca nut",
+    "Betel nut",
+    "Supari tree",
+    "Areca nut tree",
+    "Betel nut tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Royal Palm",
+   "aliases": [
+    "Cuban royal palm",
+    "Cuban royal palm tree",
+    "Royal Palm tree",
+    "Roystonea",
+    "Roystonea tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sago Palm",
+   "aliases": [
+    "Sago Palm tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fan Palm",
+   "aliases": [
+    "California fan palm",
+    "California fan palm tree",
+    "Fan Palm tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cabbage Palm",
+   "aliases": [
+    "Sabal palm",
+    "Cabbage palmetto",
+    "Sabal palm tree",
+    "Cabbage palmetto tree",
+    "Cabbage Palm tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Palmetto",
+   "aliases": [
+    "Saw palmetto",
+    "Saw palmetto tree",
+    "Palmetto tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Double Coconut",
+   "aliases": [
+    "Coco de mer",
+    "Coco de mer tree",
+    "Double Coconut tree"
+   ],
+   "tier": 4,
+   "lore": "Has the largest seed of any plant, and grows wild only in the Seychelles."
+  },
+  {
+   "answer": "Chinaberry",
+   "aliases": [
+    "Bead tree",
+    "Persian lilac",
+    "Melia",
+    "Melia azedarach",
+    "Texas umbrella tree",
+    "Chinaberry tree",
+    "Persian lilac tree",
+    "Melia tree",
+    "Melia azedarach tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Makrut Lime",
+   "aliases": [
+    "Makrut",
+    "Citrus hystrix",
+    "Thai lime",
+    "Kieffer lime",
+    "Mauritius papeda",
+    "Lime leaf tree",
+    "Makrut Lime tree",
+    "Makrut tree",
+    "Citrus hystrix tree",
+    "Thai lime tree",
+    "Kieffer lime tree",
+    "Mauritius papeda tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sour Cherry",
+   "aliases": [
+    "Morello",
+    "Morello cherry",
+    "Tart cherry",
+    "Prunus cerasus",
+    "Sour Cherry tree",
+    "Morello tree",
+    "Morello cherry tree",
+    "Tart cherry tree",
+    "Prunus cerasus tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Yoshino Cherry",
+   "aliases": [
+    "Somei-yoshino",
+    "Tokyo cherry",
+    "Prunus yedoensis",
+    "Yoshino Cherry tree",
+    "Somei-yoshino tree",
+    "Tokyo cherry tree",
+    "Prunus yedoensis tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bradford Pear",
+   "aliases": [
+    "Callery pear",
+    "Ornamental pear",
+    "Pyrus calleryana",
+    "Cleveland pear",
+    "Bradford Pear tree",
+    "Callery pear tree",
+    "Ornamental pear tree",
+    "Pyrus calleryana tree",
+    "Cleveland pear tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pepper Tree",
+   "aliases": [
+    "Peruvian pepper tree",
+    "California pepper tree",
+    "Peppercorn tree",
+    "Schinus molle",
+    "Pirul",
+    "Schinus molle tree",
+    "Pirul tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Brush Box",
+   "aliases": [
+    "Lophostemon",
+    "Queensland box",
+    "Brush Box tree",
+    "Lophostemon tree",
+    "Queensland box tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Orchid Tree",
+   "aliases": [
+    "Kachnar",
+    "Bauhinia",
+    "Mountain ebony",
+    "Hong Kong orchid tree",
+    "Kachnar tree",
+    "Bauhinia tree",
+    "Mountain ebony tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Feijoa",
+   "aliases": [
+    "Pineapple guava",
+    "Guavasteen",
+    "Acca sellowiana",
+    "Feijoa tree",
+    "Pineapple guava tree",
+    "Guavasteen tree",
+    "Acca sellowiana tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Asian Pear",
+   "aliases": [
+    "Nashi",
+    "Nashi pear",
+    "Sand pear",
+    "Apple pear",
+    "Pyrus pyrifolia",
+    "Asian Pear tree",
+    "Nashi tree",
+    "Nashi pear tree",
+    "Sand pear tree",
+    "Apple pear tree",
+    "Pyrus pyrifolia tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tea Plant",
+   "aliases": [
+    "Tea",
+    "Tea bush",
+    "Camellia sinensis",
+    "Assam tea",
+    "Tea Plant tree",
+    "Tea bush tree",
+    "Camellia sinensis tree",
+    "Assam tea tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Key Lime",
+   "aliases": [
+    "Mexican lime",
+    "West Indian lime",
+    "Citrus lime",
+    "Citrus aurantiifolia",
+    "Key Lime tree",
+    "Mexican lime tree",
+    "West Indian lime tree",
+    "Citrus lime tree",
+    "Citrus aurantiifolia tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Water Oak",
+   "aliases": [
+    "Water Oak tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Post Oak",
+   "aliases": [
+    "Post Oak tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Blackjack Oak",
+   "aliases": [
+    "Blackjack Oak tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Willow Oak",
+   "aliases": [
+    "Willow Oak tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chestnut Oak",
+   "aliases": [
+    "Chestnut Oak tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Swamp White Oak",
+   "aliases": [
+    "Swamp White Oak tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Valley Oak",
+   "aliases": [
+    "California white oak",
+    "California white oak tree",
+    "Valley Oak tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Coast Live Oak",
+   "aliases": [
+    "Coast Live Oak tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Blue Oak",
+   "aliases": [
+    "Blue Oak tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Garry Oak",
+   "aliases": [
+    "Oregon white oak",
+    "Oregon white oak tree",
+    "Garry Oak tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kermes Oak",
+   "aliases": [
+    "Kermes Oak tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mongolian Oak",
+   "aliases": [
+    "Mongolian Oak tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hungarian Oak",
+   "aliases": [
+    "Hungarian Oak tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pyrenean Oak",
+   "aliases": [
+    "Pyrenean Oak tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Downy Oak",
+   "aliases": [
+    "Downy Oak tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tanoak",
+   "aliases": [
+    "Tanbark oak",
+    "Tanbark oak tree",
+    "Tanoak tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Desert Oak",
+   "aliases": [
+    "Desert Oak tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vine Maple",
+   "aliases": [
+    "Vine Maple tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Striped Maple",
+   "aliases": [
+    "Striped Maple tree",
+    "Moosewood",
+    "Goosefoot maple",
+    "Moosewood tree",
+    "Goosefoot maple tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Amur Maple",
+   "aliases": [
+    "Amur Maple tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Black Maple",
+   "aliases": [
+    "Black Maple tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Trident Maple",
+   "aliases": [
+    "Trident Maple tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Snakebark Maple",
+   "aliases": [
+    "Snake-bark maple tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Montpellier Maple",
+   "aliases": [
+    "Montpellier Maple tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sweet Birch",
+   "aliases": [
+    "Black birch",
+    "Cherry birch",
+    "Black birch tree",
+    "Cherry birch tree",
+    "Sweet Birch tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Grey Willow",
+   "aliases": [
+    "Gray Willow",
+    "Grey Willow tree",
+    "Gray Willow tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Black Willow",
+   "aliases": [
+    "Black Willow tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bay Willow",
+   "aliases": [
+    "Bay Willow tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Corkscrew Willow",
+   "aliases": [
+    "Contorted willow",
+    "Twisted willow",
+    "Contorted willow tree",
+    "Twisted willow tree",
+    "Corkscrew Willow tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Grey Poplar",
+   "aliases": [
+    "Gray Poplar",
+    "Grey Poplar tree",
+    "Gray Poplar tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Black Ash",
+   "aliases": [
+    "Black Ash tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Manna Ash",
+   "aliases": [
+    "Flowering ash",
+    "Flowering ash tree",
+    "Manna Ash tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Narrow-leaved Ash",
+   "aliases": [
+    "Narrow-leaved Ash tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rock Elm",
+   "aliases": [
+    "Rock Elm tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cedar Elm",
+   "aliases": [
+    "Cedar Elm tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Winged Elm",
+   "aliases": [
+    "Winged Elm tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Myrtle Beech",
+   "aliases": [
+    "Myrtle Beech tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Antarctic Beech",
+   "aliases": [
+    "Antarctic Beech tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Red Beech",
+   "aliases": [
+    "Red Beech tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Silver Beech",
+   "aliases": [
+    "Silver Beech tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Oriental Beech",
+   "aliases": [
+    "Oriental Beech tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Weeping Beech",
+   "aliases": [
+    "Weeping Beech tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chinese Chestnut",
+   "aliases": [
+    "Chinese Chestnut tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Japanese Chestnut",
+   "aliases": [
+    "Japanese Chestnut tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Red Buckeye",
+   "aliases": [
+    "Red Buckeye tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yellow Buckeye",
+   "aliases": [
+    "Yellow Buckeye tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Indian Horse Chestnut",
+   "aliases": [
+    "Indian Horse Chestnut tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Red Horse Chestnut",
+   "aliases": [
+    "Red Horse Chestnut tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Moreton Bay Chestnut",
+   "aliases": [
+    "Black bean tree",
+    "Moreton Bay Chestnut tree",
+    "Black bean"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cape Chestnut",
+   "aliases": [
+    "Cape Chestnut tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Turkish Hazel",
+   "aliases": [
+    "Turkish Hazel tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Grey Alder",
+   "aliases": [
+    "Gray Alder",
+    "Grey Alder tree",
+    "Gray Alder tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Italian Alder",
+   "aliases": [
+    "Italian Alder tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Silver Lime",
+   "aliases": [
+    "Silver Lime tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Greengage",
+   "aliases": [
+    "Greengage tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mirabelle",
+   "aliases": [
+    "Mirabelle tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Satsuma",
+   "aliases": [
+    "Satsuma tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Clementine",
+   "aliases": [
+    "Clementine tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yuzu",
+   "aliases": [
+    "Yuzu tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bergamot",
+   "aliases": [
+    "Bergamot tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Citron",
+   "aliases": [
+    "Etrog",
+    "Etrog tree",
+    "Citron tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Alder Buckthorn",
+   "aliases": [
+    "Alder Buckthorn tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Portugal Laurel",
+   "aliases": [
+    "Portugal Laurel tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wayfaring Tree",
+   "tier": 5
+  },
+  {
+   "answer": "Smoke Tree",
+   "aliases": [
+    "Cotinus",
+    "Cotinus tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Camellia",
+   "aliases": [
+    "Camellia tree",
+    "Camellia bush"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hibiscus",
+   "aliases": [
+    "Hibiscus tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chaste Tree",
+   "aliases": [
+    "Vitex",
+    "Chasteberry",
+    "Vitex tree",
+    "Chasteberry tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Midland Hawthorn",
+   "aliases": [
+    "Midland Hawthorn tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Glastonbury Thorn",
+   "aliases": [
+    "Holy thorn",
+    "Holy thorn tree",
+    "Glastonbury Thorn tree"
+   ],
+   "tier": 5,
+   "lore": "Legend says it grew from the staff of Joseph of Arimathea. It flowers at Christmas as well as in spring."
+  },
+  {
+   "answer": "Saucer Magnolia",
+   "aliases": [
+    "Saucer Magnolia tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cucumber Tree",
+   "aliases": [
+    "Cucumber magnolia",
+    "Cucumber magnolia tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pignut",
+   "aliases": [
+    "Pignut tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bitternut",
+   "aliases": [
+    "Bitternut tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Candlenut",
+   "aliases": [
+    "Candlenut tree",
+    "Kukui",
+    "Aleurites",
+    "Kukui tree",
+    "Aleurites tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kola",
+   "aliases": [
+    "Cola",
+    "Kola nut",
+    "Cola tree",
+    "Kola nut tree",
+    "Kola tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sugarberry",
+   "aliases": [
+    "Sugarberry tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kentucky Coffeetree",
+   "aliases": [
+    "Kentucky coffee",
+    "Gymnocladus",
+    "Gymnocladus tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sourwood",
+   "aliases": [
+    "Sourwood tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Water Tupelo",
+   "aliases": [
+    "Water Tupelo tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kousa Dogwood",
+   "aliases": [
+    "Kousa Dogwood tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pacific Dogwood",
+   "aliases": [
+    "Pacific Dogwood tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "American Holly",
+   "aliases": [
+    "American Holly tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yaupon",
+   "aliases": [
+    "Yaupon tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yerba Mate",
+   "aliases": [
+    "Yerba maté tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pond Cypress",
+   "aliases": [
+    "Pond Cypress tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Arizona Cypress",
+   "aliases": [
+    "Arizona Cypress tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Incense Cedar",
+   "aliases": [
+    "Incense Cedar tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Alaska Cedar",
+   "aliases": [
+    "Nootka cypress",
+    "Yellow cedar",
+    "Nootka cypress tree",
+    "Yellow cedar tree",
+    "Alaska Cedar tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cyprus Cedar",
+   "aliases": [
+    "Cyprus Cedar tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Western Larch",
+   "aliases": [
+    "Western Larch tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Golden Larch",
+   "aliases": [
+    "Golden Larch tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Serbian Spruce",
+   "aliases": [
+    "Serbian Spruce tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Red Spruce",
+   "aliases": [
+    "Red Spruce tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "White Fir",
+   "aliases": [
+    "White Fir tree",
+    "Concolor fir",
+    "Concolor",
+    "Abies concolor",
+    "Concolor fir tree",
+    "Concolor tree",
+    "Abies concolor tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Korean Fir",
+   "aliases": [
+    "Korean Fir tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Subalpine Fir",
+   "aliases": [
+    "Subalpine Fir tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Greek Fir",
+   "aliases": [
+    "Greek Fir tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spanish Fir",
+   "aliases": [
+    "Spanish Fir tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Slash Pine",
+   "aliases": [
+    "Slash Pine tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pitch Pine",
+   "aliases": [
+    "Pitch Pine tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Whitebark Pine",
+   "aliases": [
+    "Whitebark Pine tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Limber Pine",
+   "aliases": [
+    "Limber Pine tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Torrey Pine",
+   "aliases": [
+    "Torrey Pine tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Swiss Pine",
+   "aliases": [
+    "Arolla pine",
+    "Arolla pine tree",
+    "Swiss Pine tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mountain Pine",
+   "aliases": [
+    "Mugo pine",
+    "Mugo pine tree",
+    "Mountain Pine tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chir Pine",
+   "aliases": [
+    "Chir",
+    "Chir tree",
+    "Chir Pine tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Blue Pine",
+   "aliases": [
+    "Bhutan pine",
+    "Himalayan pine",
+    "Bhutan pine tree",
+    "Himalayan pine tree",
+    "Blue Pine tree",
+    "Kail",
+    "Kail tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Japanese Red Pine",
+   "aliases": [
+    "Japanese Red Pine tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Japanese White Pine",
+   "aliases": [
+    "Japanese White Pine tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lacebark Pine",
+   "aliases": [
+    "Lacebark Pine tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Canary Island Pine",
+   "aliases": [
+    "Canary Island Pine tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "King Billy Pine",
+   "aliases": [
+    "King Billy Pine tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Celery-top Pine",
+   "aliases": [
+    "Celery pine",
+    "Celery pine tree",
+    "Celery-top Pine tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Irish Yew",
+   "aliases": [
+    "Irish Yew tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Japanese Umbrella Pine",
+   "aliases": [
+    "Sciadopitys",
+    "Sciadopitys tree",
+    "Japanese Umbrella Pine tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chinese Fir",
+   "aliases": [
+    "Chinese Fir tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chinese Tallow",
+   "aliases": [
+    "Chinese Tallow tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dove Tree",
+   "aliases": [
+    "Handkerchief tree",
+    "Ghost tree",
+    "Davidia",
+    "Davidia tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lacquer Tree",
+   "tier": 5
+  },
+  {
+   "answer": "Tung Tree",
+   "aliases": [
+    "Tung"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Japanese Pagoda Tree",
+   "aliases": [
+    "Pagoda tree",
+    "Scholar tree",
+    "Sophora",
+    "Sophora tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Osmanthus",
+   "aliases": [
+    "Sweet olive",
+    "Sweet olive tree",
+    "Osmanthus tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Red Mulberry",
+   "aliases": [
+    "Red Mulberry tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wood Apple",
+   "aliases": [
+    "Elephant apple",
+    "Elephant apple tree",
+    "Wood Apple tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bael",
+   "aliases": [
+    "Bengal quince",
+    "Stone apple",
+    "Bengal quince tree",
+    "Stone apple tree",
+    "Bael tree",
+    "Bel",
+    "Bilva",
+    "Aegle marmelos",
+    "Bilva tree",
+    "Aegle marmelos tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mamey",
+   "aliases": [
+    "Mamey sapote",
+    "Mamey sapote tree",
+    "Mamey tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Annatto",
+   "aliases": [
+    "Achiote",
+    "Lipstick tree",
+    "Achiote tree",
+    "Annatto tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Calabash Tree",
+   "tier": 5
+  },
+  {
+   "answer": "Silk Floss Tree",
+   "aliases": [
+    "Floss silk tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Star Anise",
+   "aliases": [
+    "Star Anise tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Satinwood",
+   "aliases": [
+    "Satinwood tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cocobolo",
+   "aliases": [
+    "Cocobolo tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sapele",
+   "aliases": [
+    "Sapele tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Iroko",
+   "aliases": [
+    "Iroko tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wenge",
+   "aliases": [
+    "Wenge tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Okoume",
+   "aliases": [
+    "Okoume tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Purpleheart",
+   "aliases": [
+    "Purpleheart tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Greenheart",
+   "aliases": [
+    "Greenheart tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zebrawood",
+   "aliases": [
+    "Zebrawood tree",
+    "Zebrano",
+    "Zebrano tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Padauk",
+   "aliases": [
+    "Padouk",
+    "Padouk tree",
+    "Padauk tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bubinga",
+   "aliases": [
+    "Bubinga tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Meranti",
+   "aliases": [
+    "Lauan",
+    "Lauan tree",
+    "Meranti tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yellow Meranti",
+   "aliases": [
+    "Yellow Meranti tree"
+   ],
+   "tier": 5,
+   "lore": "One in Borneo, named Menara, is the tallest tropical tree known, at over 100 m."
+  },
+  {
+   "answer": "Tualang",
+   "aliases": [
+    "Tualang tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dipterocarp",
+   "aliases": [
+    "Dipterocarp tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spanish Cedar",
+   "aliases": [
+    "Spanish Cedar tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pau d'Arco",
+   "aliases": [
+    "Ipe",
+    "Lapacho",
+    "Lapacho tree",
+    "Pau d'Arco tree",
+    "Trumpet tree",
+    "Tabebuia",
+    "Pink trumpet tree",
+    "Handroanthus",
+    "Tabebuia tree",
+    "Handroanthus tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Quebracho",
+   "aliases": [
+    "Quebracho tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Guanacaste",
+   "aliases": [
+    "Guanacaste tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ceibo",
+   "aliases": [
+    "Cockspur coral tree",
+    "Ceibo tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cecropia",
+   "aliases": [
+    "Cecropia tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cannonball Tree",
+   "tier": 5,
+   "lore": "Its fruits, round and heavy as cannonballs, hang from its trunk and fall with a thud."
+  },
+  {
+   "answer": "Jabuticaba",
+   "aliases": [
+    "Brazilian grape tree",
+    "Jabuticaba tree"
+   ],
+   "tier": 5,
+   "lore": "Its grape-like fruits grow straight out of its trunk."
+  },
+  {
+   "answer": "Upas Tree",
+   "aliases": [
+    "Upas",
+    "Antiaris",
+    "Antiaris tree"
+   ],
+   "tier": 5,
+   "lore": "Legend once said its fumes killed everything for miles around. Its sap really was used to poison darts."
+  },
+  {
+   "answer": "Desert Willow",
+   "aliases": [
+    "Desert Willow tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spotted Gum",
+   "aliases": [
+    "Spotted Gum tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Marri",
+   "aliases": [
+    "Marri tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wandoo",
+   "aliases": [
+    "Wandoo tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tuart",
+   "aliases": [
+    "Tuart tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bloodwood",
+   "aliases": [
+    "Bloodwood tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Messmate",
+   "aliases": [
+    "Messmate tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Blackbutt",
+   "aliases": [
+    "Blackbutt tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tallowwood",
+   "aliases": [
+    "Tallowwood tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Flooded Gum",
+   "aliases": [
+    "Flooded Gum tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Manna Gum",
+   "aliases": [
+    "Ribbon gum",
+    "Ribbon gum tree",
+    "Manna Gum tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sugar Gum",
+   "aliases": [
+    "Sugar Gum tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yellow Box",
+   "aliases": [
+    "Yellow Box tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Grey Box",
+   "aliases": [
+    "Gray Box",
+    "Grey Box tree",
+    "Gray Box tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Angophora",
+   "aliases": [
+    "Sydney red gum",
+    "Sydney red gum tree",
+    "Angophora tree",
+    "Smooth-barked apple"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Brigalow",
+   "aliases": [
+    "Brigalow tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gidgee",
+   "aliases": [
+    "Gidgee tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Myall",
+   "aliases": [
+    "Myall tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Black Wattle",
+   "aliases": [
+    "Black Wattle tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cootamundra Wattle",
+   "aliases": [
+    "Cootamundra Wattle tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Port Jackson Fig",
+   "aliases": [
+    "Port Jackson Fig tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sycamore Fig",
+   "aliases": [
+    "Fig-mulberry",
+    "Fig-mulberry tree",
+    "Sycamore Fig tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Grevillea",
+   "aliases": [
+    "Grevillea tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kurrajong",
+   "aliases": [
+    "Kurrajong tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Illawarra Flame Tree",
+   "tier": 5
+  },
+  {
+   "answer": "Queensland Bottle Tree",
+   "aliases": [
+    "Bottle tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Quandong",
+   "aliases": [
+    "Quandong tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Matai",
+   "aliases": [
+    "Matai tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Miro",
+   "aliases": [
+    "Miro tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rata",
+   "aliases": [
+    "Northern rata",
+    "Rātā tree",
+    "Northern rata tree",
+    "Southern rata",
+    "Southern rata tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kanuka",
+   "aliases": [
+    "Kānuka tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Puriri",
+   "aliases": [
+    "Pūriri tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Karaka",
+   "aliases": [
+    "Karaka tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tawa",
+   "aliases": [
+    "Tawa tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rewarewa",
+   "aliases": [
+    "Rewarewa tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Titoki",
+   "aliases": [
+    "Titoki tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nikau Palm",
+   "aliases": [
+    "Nīkau",
+    "Nīkau tree",
+    "Nikau Palm tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mamaku",
+   "aliases": [
+    "Black tree fern",
+    "Black tree fern tree",
+    "Mamaku tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tree Fuchsia",
+   "aliases": [
+    "Kotukutuku",
+    "Kotukutuku tree",
+    "Tree Fuchsia tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Whistling Thorn",
+   "aliases": [
+    "Whistling Thorn tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sweet Thorn",
+   "aliases": [
+    "Sweet Thorn tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Knob Thorn",
+   "aliases": [
+    "Knob Thorn tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "African Mahogany",
+   "aliases": [
+    "African Mahogany tree",
+    "Khaya",
+    "Khaya tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Stinkwood",
+   "aliases": [
+    "Stinkwood tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Silver Tree",
+   "tier": 5
+  },
+  {
+   "answer": "Leadwood",
+   "aliases": [
+    "Leadwood tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jackalberry",
+   "aliases": [
+    "African ebony",
+    "African ebony tree",
+    "Jackalberry tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Candelabra Tree",
+   "aliases": [
+    "Euphorbia ingens",
+    "Euphorbia ingens tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Quiver Tree",
+   "aliases": [
+    "Kokerboom",
+    "Kokerboom tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Grandidier's Baobab",
+   "aliases": [
+    "Grandidier's Baobab tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "African Tulip Tree",
+   "aliases": [
+    "Spathodea",
+    "Fountain tree",
+    "Spathodea tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Arjuna",
+   "aliases": [
+    "Arjuna tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kadam",
+   "aliases": [
+    "Kadamba",
+    "Kadamba tree",
+    "Kadam tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mahua",
+   "aliases": [
+    "Mahua tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Babul",
+   "aliases": [
+    "Babool",
+    "Gum arabic tree",
+    "Babool tree",
+    "Babul tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Khejri",
+   "aliases": [
+    "Khejari",
+    "Ghaf",
+    "Khejari tree",
+    "Ghaf tree",
+    "Khejri tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Karanj",
+   "aliases": [
+    "Pongamia",
+    "Indian beech",
+    "Pongamia tree",
+    "Indian beech tree",
+    "Karanj tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Champak",
+   "aliases": [
+    "Champa",
+    "Champaca",
+    "Champa tree",
+    "Champaca tree",
+    "Champak tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Indian Almond",
+   "aliases": [
+    "Tropical almond",
+    "Country almond",
+    "Tropical almond tree",
+    "Country almond tree",
+    "Indian Almond tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Red Sanders",
+   "aliases": [
+    "Red sandalwood",
+    "Red sandalwood tree",
+    "Red Sanders tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Terebinth",
+   "aliases": [
+    "Turpentine tree",
+    "Terebinth tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mastic Tree",
+   "tier": 5
+  },
+  {
+   "answer": "Windmill Palm",
+   "aliases": [
+    "Chusan palm",
+    "Chusan palm tree",
+    "Windmill Palm tree",
+    "Trachycarpus",
+    "Trachycarpus tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Washingtonia",
+   "aliases": [
+    "Mexican fan palm",
+    "Mexican fan palm tree",
+    "Washingtonia tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Canary Island Date Palm",
+   "aliases": [
+    "Canary Island Date Palm tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Palmyra Palm",
+   "aliases": [
+    "Toddy palm",
+    "Palmyra",
+    "Toddy palm tree",
+    "Palmyra tree",
+    "Palmyra Palm tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sugar Palm",
+   "aliases": [
+    "Sugar Palm tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Raffia Palm",
+   "aliases": [
+    "Raffia Palm tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Talipot Palm",
+   "aliases": [
+    "Talipot Palm tree"
+   ],
+   "tier": 5,
+   "lore": "Flowers just once, after decades, with the largest flower cluster of any plant, and then dies."
+  },
+  {
+   "answer": "Nipa Palm",
+   "aliases": [
+    "Nipa Palm tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Peach Palm",
+   "aliases": [
+    "Peach Palm tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Acai Palm",
+   "aliases": [
+    "Açaí palm tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Doum Palm",
+   "aliases": [
+    "Doum Palm tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Carnauba",
+   "aliases": [
+    "Carnauba tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bismarck Palm",
+   "aliases": [
+    "Bismarck Palm tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Queen Palm",
+   "aliases": [
+    "Queen Palm tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kentia Palm",
+   "aliases": [
+    "Kentia",
+    "Howea",
+    "Kentia tree",
+    "Howea tree",
+    "Kentia Palm tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fishtail Palm",
+   "aliases": [
+    "Fishtail Palm tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chilean Wine Palm",
+   "aliases": [
+    "Chilean Wine Palm tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jelly Palm",
+   "aliases": [
+    "Jelly Palm tree",
+    "Pindo palm",
+    "Butia",
+    "Pindo palm tree",
+    "Butia tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Quindio Wax Palm",
+   "aliases": [
+    "Wax palm",
+    "Quindío wax palm tree",
+    "Wax palm tree"
+   ],
+   "tier": 5,
+   "lore": "The tallest palm in the world, up to 60 m, and the national tree of Colombia."
+  },
+  {
+   "answer": "Dwarf Fan Palm",
+   "aliases": [
+    "European fan palm",
+    "European fan palm tree",
+    "Dwarf Fan Palm tree",
+    "Chamaerops",
+    "Chamaerops tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Traveller's Palm",
+   "aliases": [
+    "Ravenala",
+    "Ravenala tree",
+    "Traveller's Palm tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Screw Pine",
+   "aliases": [
+    "Pandanus",
+    "Pandan",
+    "Pandanus tree",
+    "Pandan tree",
+    "Screw Pine tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ponytail Palm",
+   "aliases": [
+    "Elephant's foot",
+    "Elephant's foot tree",
+    "Ponytail Palm tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yucca",
+   "aliases": [
+    "Yucca tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cycad",
+   "aliases": [
+    "Cycads",
+    "Cycads tree",
+    "Cycad tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Money Tree",
+   "aliases": [
+    "Pachira",
+    "Guiana chestnut",
+    "Pachira tree",
+    "Guiana chestnut tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tree Heath",
+   "aliases": [
+    "Tree heather",
+    "Briar",
+    "Tree heather tree",
+    "Briar tree",
+    "Tree Heath tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tamarillo",
+   "aliases": [
+    "Tree tomato",
+    "Tree tomato tree",
+    "Tamarillo tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Blue Mahoe",
+   "aliases": [
+    "Blue Mahoe tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fringe Tree",
+   "aliases": [
+    "Chionanthus",
+    "White fringetree",
+    "Chionanthus tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Umbrella Tree",
+   "aliases": [
+    "Schefflera",
+    "Queensland umbrella tree",
+    "Octopus tree",
+    "Schefflera tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Coulter Pine",
+   "aliases": [
+    "Big-cone pine",
+    "Coulter Pine tree",
+    "Big-cone pine tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shellbark Hickory",
+   "aliases": [
+    "Kingnut",
+    "Big shellbark",
+    "Shellbark Hickory tree",
+    "Kingnut tree",
+    "Big shellbark tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Southern Red Oak",
+   "aliases": [
+    "Spanish oak",
+    "Quercus falcata",
+    "Southern Red Oak tree",
+    "Spanish oak tree",
+    "Quercus falcata tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Western White Pine",
+   "aliases": [
+    "Idaho white pine",
+    "Silver pine",
+    "Western White Pine tree",
+    "Idaho white pine tree",
+    "Silver pine tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Black Beech",
+   "aliases": [
+    "Fuscospora solandri",
+    "Black Beech tree",
+    "Fuscospora solandri tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bakul",
+   "aliases": [
+    "Maulsari",
+    "Spanish cherry",
+    "Mimusops",
+    "Bakul tree",
+    "Maulsari tree",
+    "Spanish cherry tree",
+    "Mimusops tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Quillay",
+   "aliases": [
+    "Soapbark",
+    "Soapbark tree",
+    "Quillaja",
+    "Quillay tree",
+    "Quillaja tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Star Apple",
+   "aliases": [
+    "Caimito",
+    "Chrysophyllum cainito",
+    "Star Apple tree",
+    "Caimito tree",
+    "Chrysophyllum cainito tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ume",
+   "aliases": [
+    "Japanese apricot",
+    "Chinese plum",
+    "Mei",
+    "Plum blossom",
+    "Prunus mume",
+    "Ume tree",
+    "Japanese apricot tree",
+    "Chinese plum tree",
+    "Plum blossom tree",
+    "Prunus mume tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Christ's Thorn",
+   "aliases": [
+    "Sidr",
+    "Lote tree",
+    "Ziziphus spina-christi",
+    "Nabq",
+    "Christ's Thorn tree",
+    "Sidr tree",
+    "Ziziphus spina-christi tree",
+    "Nabq tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Date Plum",
+   "aliases": [
+    "Lotus tree",
+    "Caucasian persimmon",
+    "Diospyros lotus",
+    "Date Plum tree",
+    "Caucasian persimmon tree",
+    "Diospyros lotus tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Amur Cork Tree",
+   "aliases": [
+    "Phellodendron",
+    "Phellodendron tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gray Pine",
+   "aliases": [
+    "Grey pine",
+    "Foothill pine",
+    "Ghost pine",
+    "Pinus sabiniana",
+    "Gray Pine tree",
+    "Grey pine tree",
+    "Foothill pine tree",
+    "Ghost pine tree",
+    "Pinus sabiniana tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bullace",
+   "aliases": [
+    "Bullace plum",
+    "Prunus insititia",
+    "Bullace tree",
+    "Bullace plum tree",
+    "Prunus insititia tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wild Pear",
+   "aliases": [
+    "Common pear",
+    "European wild pear",
+    "Pyrus pyraster",
+    "Wild Pear tree",
+    "Common pear tree",
+    "European wild pear tree",
+    "Pyrus pyraster tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Plymouth Pear",
+   "aliases": [
+    "Pyrus cordata",
+    "Plymouth Pear tree",
+    "Pyrus cordata tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cornelian Cherry",
+   "aliases": [
+    "Cornus mas",
+    "Cornelian cherry dogwood",
+    "Cornelian Cherry tree",
+    "Cornus mas tree",
+    "Cornelian cherry dogwood tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Guelder Rose",
+   "aliases": [
+    "Viburnum opulus",
+    "Snowball tree",
+    "Water elder",
+    "Cranberry bush",
+    "Guelder Rose tree",
+    "Viburnum opulus tree",
+    "Water elder tree",
+    "Cranberry bush tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Persian Ironwood",
+   "aliases": [
+    "Parrotia",
+    "Parrotia persica",
+    "Persian Ironwood tree",
+    "Parrotia tree",
+    "Parrotia persica tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Caucasian Wingnut",
+   "aliases": [
+    "Wingnut",
+    "Pterocarya",
+    "Caucasian Wingnut tree",
+    "Wingnut tree",
+    "Pterocarya tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Golden Rain Tree",
+   "aliases": [
+    "Koelreuteria",
+    "Pride of India",
+    "Chinese rain tree",
+    "Koelreuteria tree",
+    "Pride of India tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Swedish Whitebeam",
+   "aliases": [
+    "Sorbus intermedia",
+    "Swedish Whitebeam tree",
+    "Sorbus intermedia tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cornish Elm",
+   "aliases": [
+    "Cornish Elm tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "European White Elm",
+   "aliases": [
+    "Fluttering elm",
+    "Ulmus laevis",
+    "European White Elm tree",
+    "Fluttering elm tree",
+    "Ulmus laevis tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hybrid Larch",
+   "aliases": [
+    "Dunkeld larch",
+    "Hybrid Larch tree",
+    "Dunkeld larch tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tibetan Cherry",
+   "aliases": [
+    "Birch-bark cherry",
+    "Prunus serrula",
+    "Tibetan Cherry tree",
+    "Birch-bark cherry tree",
+    "Prunus serrula tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Weeping Cherry",
+   "aliases": [
+    "Higan cherry",
+    "Weeping Cherry tree",
+    "Higan cherry tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Photinia",
+   "aliases": [
+    "Red robin",
+    "Photinia serratifolia",
+    "Photinia tree",
+    "Red robin tree",
+    "Photinia serratifolia tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pittosporum",
+   "aliases": [
+    "Kohuhu",
+    "Tarata",
+    "Lemonwood",
+    "Pittosporum tree",
+    "Kohuhu tree",
+    "Tarata tree",
+    "Lemonwood tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Russian Olive",
+   "aliases": [
+    "Oleaster",
+    "Elaeagnus angustifolia",
+    "Russian Olive tree",
+    "Oleaster tree",
+    "Elaeagnus angustifolia tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chokecherry",
+   "aliases": [
+    "Prunus virginiana",
+    "Chokecherry tree",
+    "Prunus virginiana tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pin Cherry",
+   "aliases": [
+    "Fire cherry",
+    "Pin Cherry tree",
+    "Fire cherry tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chinkapin Oak",
+   "aliases": [
+    "Chinquapin oak",
+    "Yellow chestnut oak",
+    "Chinkapin Oak tree",
+    "Chinquapin oak tree",
+    "Yellow chestnut oak tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chinquapin",
+   "aliases": [
+    "Chinkapin",
+    "Allegheny chinquapin",
+    "Golden chinquapin",
+    "Chinquapin tree",
+    "Chinkapin tree",
+    "Allegheny chinquapin tree",
+    "Golden chinquapin tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shumard Oak",
+   "aliases": [
+    "Shumard Oak tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Laurel Oak",
+   "aliases": [
+    "Swamp laurel oak",
+    "Laurel Oak tree",
+    "Swamp laurel oak tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gambel Oak",
+   "aliases": [
+    "Quercus gambelii",
+    "Gambel Oak tree",
+    "Quercus gambelii tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Canyon Live Oak",
+   "aliases": [
+    "Maul oak",
+    "Goldcup oak",
+    "Canyon Live Oak tree",
+    "Maul oak tree",
+    "Goldcup oak tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sawtooth Oak",
+   "aliases": [
+    "Sawtooth Oak tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Overcup Oak",
+   "aliases": [
+    "Overcup Oak tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Freeman Maple",
+   "aliases": [
+    "Autumn Blaze maple",
+    "Freeman Maple tree",
+    "Autumn Blaze maple tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mountain Maple",
+   "aliases": [
+    "Mountain Maple tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Grey Birch",
+   "aliases": [
+    "Gray birch",
+    "Wire birch",
+    "Grey Birch tree",
+    "Gray birch tree",
+    "Wire birch tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mockernut Hickory",
+   "aliases": [
+    "Mockernut",
+    "White hickory",
+    "Mockernut Hickory tree",
+    "Mockernut tree",
+    "White hickory tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bigtooth Aspen",
+   "aliases": [
+    "Big-toothed aspen",
+    "Largetooth aspen",
+    "Bigtooth Aspen tree",
+    "Big-toothed aspen tree",
+    "Largetooth aspen tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Black Cottonwood",
+   "aliases": [
+    "Western balsam poplar",
+    "California poplar",
+    "Black Cottonwood tree",
+    "Western balsam poplar tree",
+    "California poplar tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Blue Ash",
+   "aliases": [
+    "Blue Ash tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Oregon Ash",
+   "aliases": [
+    "Oregon Ash tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shortleaf Pine",
+   "aliases": [
+    "Shortleaf yellow pine",
+    "Shortleaf Pine tree",
+    "Shortleaf yellow pine tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Virginia Pine",
+   "aliases": [
+    "Scrub pine",
+    "Jersey pine",
+    "Virginia Pine tree",
+    "Scrub pine tree",
+    "Jersey pine tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jeffrey Pine",
+   "aliases": [
+    "Jeffrey Pine tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Foxtail Pine",
+   "aliases": [
+    "Foxtail Pine tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Knobcone Pine",
+   "aliases": [
+    "Knobcone Pine tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bishop Pine",
+   "aliases": [
+    "Bishop Pine tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Red Fir",
+   "aliases": [
+    "California red fir",
+    "Silvertip fir",
+    "Red Fir tree",
+    "California red fir tree",
+    "Silvertip fir tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pacific Silver Fir",
+   "aliases": [
+    "Amabilis fir",
+    "Lovely fir",
+    "Pacific Silver Fir tree",
+    "Amabilis fir tree",
+    "Lovely fir tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mountain Hemlock",
+   "aliases": [
+    "Mountain Hemlock tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Atlantic White Cedar",
+   "aliases": [
+    "Atlantic white cypress",
+    "Swamp cedar",
+    "Chamaecyparis thyoides",
+    "Atlantic White Cedar tree",
+    "Atlantic white cypress tree",
+    "Swamp cedar tree",
+    "Chamaecyparis thyoides tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "California Bay",
+   "aliases": [
+    "California bay laurel",
+    "California laurel",
+    "Oregon myrtle",
+    "Myrtlewood",
+    "Pepperwood",
+    "Umbellularia",
+    "California Bay tree",
+    "California bay laurel tree",
+    "California laurel tree",
+    "Oregon myrtle tree",
+    "Myrtlewood tree",
+    "Pepperwood tree",
+    "Umbellularia tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "California Buckeye",
+   "aliases": [
+    "California Buckeye tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Elephant Tree",
+   "aliases": [
+    "Bursera microphylla",
+    "Torote",
+    "Bursera microphylla tree",
+    "Torote tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Catclaw Acacia",
+   "aliases": [
+    "Catclaw",
+    "Gregg's catclaw",
+    "Senegalia greggii",
+    "Catclaw Acacia tree",
+    "Catclaw tree",
+    "Gregg's catclaw tree",
+    "Senegalia greggii tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mountain Mahogany",
+   "aliases": [
+    "Cercocarpus",
+    "Mountain Mahogany tree",
+    "Cercocarpus tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Manzanita",
+   "aliases": [
+    "Arctostaphylos",
+    "Manzanita tree",
+    "Arctostaphylos tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sea Grape",
+   "aliases": [
+    "Coccoloba",
+    "Sea Grape tree",
+    "Coccoloba tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sweetbay Magnolia",
+   "aliases": [
+    "Magnolia virginiana",
+    "Sweetbay Magnolia tree",
+    "Magnolia virginiana tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Star Magnolia",
+   "aliases": [
+    "Magnolia stellata",
+    "Star Magnolia tree",
+    "Magnolia stellata tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Carolina Silverbell",
+   "aliases": [
+    "Silverbell",
+    "Halesia",
+    "Snowdrop tree",
+    "Carolina Silverbell tree",
+    "Silverbell tree",
+    "Halesia tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Franklinia",
+   "aliases": [
+    "Franklin tree",
+    "Franklinia alatamaha",
+    "Franklinia tree",
+    "Franklinia alatamaha tree"
+   ],
+   "tier": 5,
+   "lore": "Last confirmed in the wild in 1803. Every one alive comes from seeds William Bartram collected, and it is named after Benjamin Franklin."
+  },
+  {
+   "answer": "Poison Sumac",
+   "aliases": [
+    "Thunderwood",
+    "Toxicodendron vernix",
+    "Poison Sumac tree",
+    "Thunderwood tree",
+    "Toxicodendron vernix tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Poisonwood",
+   "aliases": [
+    "Metopium",
+    "Poisonwood tree",
+    "Metopium tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chinese Pistache",
+   "aliases": [
+    "Pistacia chinensis",
+    "Chinese Pistache tree",
+    "Pistacia chinensis tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Brazilian Pepper",
+   "aliases": [
+    "Brazilian peppertree",
+    "Christmasberry",
+    "Florida holly",
+    "Schinus terebinthifolia",
+    "Christmasberry tree",
+    "Florida holly tree",
+    "Schinus terebinthifolia tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fiddle-leaf Fig",
+   "aliases": [
+    "Ficus lyrata",
+    "Fiddle-leaved fig",
+    "Fiddle-leaf Fig tree",
+    "Ficus lyrata tree",
+    "Fiddle-leaved fig tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Alpine Ash",
+   "aliases": [
+    "Eucalyptus delegatensis",
+    "Alpine Ash tree",
+    "Eucalyptus delegatensis tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sydney Blue Gum",
+   "aliases": [
+    "Eucalyptus saligna",
+    "Sydney Blue Gum tree",
+    "Eucalyptus saligna tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Salmon Gum",
+   "aliases": [
+    "Salmon Gum tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cider Gum",
+   "aliases": [
+    "Eucalyptus gunnii",
+    "Cider Gum tree",
+    "Eucalyptus gunnii tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Swamp Mahogany",
+   "aliases": [
+    "Swamp messmate",
+    "Eucalyptus robusta",
+    "Swamp Mahogany tree",
+    "Swamp messmate tree",
+    "Eucalyptus robusta tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tingle",
+   "aliases": [
+    "Red tingle",
+    "Yellow tingle",
+    "Eucalyptus jacksonii",
+    "Tingle tree",
+    "Red tingle tree",
+    "Yellow tingle tree",
+    "Eucalyptus jacksonii tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Turpentine",
+   "aliases": [
+    "Syncarpia",
+    "Syncarpia tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Peppermint Tree",
+   "aliases": [
+    "WA peppermint",
+    "Willow myrtle",
+    "Agonis",
+    "Agonis flexuosa",
+    "WA peppermint tree",
+    "Willow myrtle tree",
+    "Agonis tree",
+    "Agonis flexuosa tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Western Australian Christmas Tree",
+   "aliases": [
+    "Moodjar",
+    "Nuytsia",
+    "WA Christmas tree",
+    "Moodjar tree",
+    "Nuytsia tree"
+   ],
+   "tier": 5,
+   "lore": "A parasite as big as a tree: its roots tap the roots of other plants, and have even been found clamped onto underground cables."
+  },
+  {
+   "answer": "Cypress Pine",
+   "aliases": [
+    "Callitris",
+    "White cypress pine",
+    "Black cypress pine",
+    "Cypress Pine tree",
+    "Callitris tree",
+    "White cypress pine tree",
+    "Black cypress pine tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Leatherwood",
+   "aliases": [
+    "Eucryphia lucida",
+    "Leatherwood tree",
+    "Eucryphia lucida tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pencil Pine",
+   "aliases": [
+    "Athrotaxis",
+    "Pencil Pine tree",
+    "Athrotaxis tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lemon Myrtle",
+   "aliases": [
+    "Lemon ironwood",
+    "Backhousia",
+    "Lemon Myrtle tree",
+    "Lemon ironwood tree",
+    "Backhousia tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Finger Lime",
+   "aliases": [
+    "Caviar lime",
+    "Citrus australasica",
+    "Finger Lime tree",
+    "Caviar lime tree",
+    "Citrus australasica tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kakadu Plum",
+   "aliases": [
+    "Gubinge",
+    "Billygoat plum",
+    "Terminalia ferdinandiana",
+    "Kakadu Plum tree",
+    "Gubinge tree",
+    "Billygoat plum tree",
+    "Terminalia ferdinandiana tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Native Cherry",
+   "aliases": [
+    "Cherry ballart",
+    "Exocarpos",
+    "Native Cherry tree",
+    "Cherry ballart tree",
+    "Exocarpos tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Belah",
+   "aliases": [
+    "Belah tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "River Oak",
+   "aliases": [
+    "River she-oak",
+    "River Oak tree",
+    "River she-oak tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Buloke",
+   "aliases": [
+    "Bull oak",
+    "Buloke tree",
+    "Bull oak tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wilga",
+   "aliases": [
+    "Wilga tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Waratah",
+   "aliases": [
+    "Telopea",
+    "Waratah tree",
+    "Telopea tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bangalow Palm",
+   "aliases": [
+    "King palm",
+    "Piccabeen palm",
+    "Archontophoenix",
+    "Bangalow Palm tree",
+    "King palm tree",
+    "Piccabeen palm tree",
+    "Archontophoenix tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cabbage Tree Palm",
+   "aliases": [
+    "Livistona",
+    "Cabbage Tree Palm tree",
+    "Livistona tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Coachwood",
+   "aliases": [
+    "Coachwood tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lacebark",
+   "aliases": [
+    "Houhere",
+    "Lacebark tree",
+    "Hoheria",
+    "Brachychiton discolor",
+    "Houhere tree",
+    "Hoheria tree",
+    "Brachychiton discolor tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kamahi",
+   "aliases": [
+    "Weinmannia",
+    "Kamahi tree",
+    "Weinmannia tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kohekohe",
+   "aliases": [
+    "Kohekohe tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Taraire",
+   "aliases": [
+    "Taraire tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hinau",
+   "aliases": [
+    "Elaeocarpus dentatus",
+    "Hinau tree",
+    "Elaeocarpus dentatus tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ngaio",
+   "aliases": [
+    "Ngaio tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lancewood",
+   "aliases": [
+    "Horoeka",
+    "Pseudopanax",
+    "Lancewood tree",
+    "Horoeka tree",
+    "Pseudopanax tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Five Finger",
+   "aliases": [
+    "Whauwhaupaku",
+    "Five Finger tree",
+    "Whauwhaupaku tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ribbonwood",
+   "aliases": [
+    "Manatu",
+    "Plagianthus",
+    "Ribbonwood tree",
+    "Manatu tree",
+    "Plagianthus tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kawakawa",
+   "aliases": [
+    "Piper excelsum",
+    "Macropiper",
+    "Kawakawa tree",
+    "Piper excelsum tree",
+    "Macropiper tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pukatea",
+   "aliases": [
+    "Pukatea tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tanekaha",
+   "aliases": [
+    "Phyllocladus trichomanoides",
+    "Tanekaha tree",
+    "Phyllocladus trichomanoides tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mountain Beech",
+   "aliases": [
+    "Fuscospora cliffortioides",
+    "Mountain Beech tree",
+    "Fuscospora cliffortioides tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hard Beech",
+   "aliases": [
+    "Fuscospora truncata",
+    "Hard Beech tree",
+    "Fuscospora truncata tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wheki",
+   "aliases": [
+    "Rough tree fern",
+    "Dicksonia squarrosa",
+    "Wheki tree",
+    "Rough tree fern tree",
+    "Dicksonia squarrosa tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Akeake",
+   "aliases": [
+    "Hopbush",
+    "Dodonaea",
+    "Akeake tree",
+    "Hopbush tree",
+    "Dodonaea tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mahoe",
+   "aliases": [
+    "Whiteywood",
+    "Melicytus",
+    "Mahoe tree",
+    "Whiteywood tree",
+    "Melicytus tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tendu",
+   "aliases": [
+    "Kendu",
+    "Coromandel ebony",
+    "Diospyros melanoxylon",
+    "Tendu tree",
+    "Kendu tree",
+    "Coromandel ebony tree",
+    "Diospyros melanoxylon tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kusum",
+   "aliases": [
+    "Ceylon oak",
+    "Lac tree",
+    "Schleichera",
+    "Kusum tree",
+    "Ceylon oak tree",
+    "Schleichera tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Siris",
+   "aliases": [
+    "Shirish",
+    "Woman's tongue tree",
+    "Albizia lebbeck",
+    "Frywood",
+    "Siris tree",
+    "Shirish tree",
+    "Albizia lebbeck tree",
+    "Frywood tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Parijat",
+   "aliases": [
+    "Harsingar",
+    "Night jasmine",
+    "Night-flowering jasmine",
+    "Coral jasmine",
+    "Nyctanthes",
+    "Parijat tree",
+    "Harsingar tree",
+    "Night jasmine tree",
+    "Night-flowering jasmine tree",
+    "Coral jasmine tree",
+    "Nyctanthes tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rudraksha",
+   "aliases": [
+    "Elaeocarpus ganitrus",
+    "Rudraksha tree",
+    "Elaeocarpus ganitrus tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Khair",
+   "aliases": [
+    "Catechu",
+    "Black cutch",
+    "Acacia catechu",
+    "Senegalia catechu",
+    "Khair tree",
+    "Catechu tree",
+    "Black cutch tree",
+    "Acacia catechu tree",
+    "Senegalia catechu tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gular",
+   "aliases": [
+    "Cluster fig",
+    "Ficus racemosa",
+    "Udumbara",
+    "Gular tree",
+    "Cluster fig tree",
+    "Ficus racemosa tree",
+    "Udumbara tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kokum",
+   "aliases": [
+    "Garcinia indica",
+    "Kokum tree",
+    "Garcinia indica tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Saptaparni",
+   "aliases": [
+    "Devil's tree",
+    "Blackboard tree",
+    "Alstonia scholaris",
+    "Chhatim",
+    "Saptaparni tree",
+    "Alstonia scholaris tree",
+    "Chhatim tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Henna",
+   "aliases": [
+    "Mehndi",
+    "Mehendi",
+    "Lawsonia",
+    "Henna tree",
+    "Mehndi tree",
+    "Mehendi tree",
+    "Lawsonia tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Msasa",
+   "aliases": [
+    "Brachystegia",
+    "Msasa tree",
+    "Brachystegia tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kiaat",
+   "aliases": [
+    "Mukwa",
+    "Muninga",
+    "Wild teak",
+    "Pterocarpus angolensis",
+    "Kiaat tree",
+    "Mukwa tree",
+    "Muninga tree",
+    "Wild teak tree",
+    "Pterocarpus angolensis tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shepherd's Tree",
+   "aliases": [
+    "Witgat",
+    "Boscia",
+    "Witgat tree",
+    "Boscia tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Milkwood",
+   "aliases": [
+    "White milkwood",
+    "Sideroxylon inerme",
+    "Milkwood tree",
+    "White milkwood tree",
+    "Sideroxylon inerme tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Monkey Orange",
+   "aliases": [
+    "Strychnos spinosa",
+    "Monkey Orange tree",
+    "Strychnos spinosa tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ana Tree",
+   "aliases": [
+    "Winter thorn",
+    "Apple-ring acacia",
+    "Faidherbia",
+    "Faidherbia albida",
+    "Winter thorn tree",
+    "Apple-ring acacia tree",
+    "Faidherbia tree",
+    "Faidherbia albida tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tamboti",
+   "aliases": [
+    "Spirostachys",
+    "Tamboti tree",
+    "Spirostachys tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Obeche",
+   "aliases": [
+    "Ayous",
+    "Wawa",
+    "Triplochiton",
+    "Obeche tree",
+    "Ayous tree",
+    "Wawa tree",
+    "Triplochiton tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Afrormosia",
+   "aliases": [
+    "Assamela",
+    "Pericopsis",
+    "Afrormosia tree",
+    "Assamela tree",
+    "Pericopsis tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "African Blackwood",
+   "aliases": [
+    "Mpingo",
+    "Grenadilla",
+    "Dalbergia melanoxylon",
+    "African Blackwood tree",
+    "Mpingo tree",
+    "Grenadilla tree",
+    "Dalbergia melanoxylon tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Montezuma Cypress",
+   "aliases": [
+    "Ahuehuete",
+    "Sabino",
+    "Mexican swamp cypress",
+    "Taxodium mucronatum",
+    "Montezuma Cypress tree",
+    "Ahuehuete tree",
+    "Sabino tree",
+    "Mexican swamp cypress tree",
+    "Taxodium mucronatum tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Alerce",
+   "aliases": [
+    "Patagonian cypress",
+    "Fitzroya",
+    "Lahuan",
+    "Alerce tree",
+    "Patagonian cypress tree",
+    "Fitzroya tree",
+    "Lahuan tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lenga",
+   "aliases": [
+    "Lenga beech",
+    "Nothofagus pumilio",
+    "Lenga tree",
+    "Lenga beech tree",
+    "Nothofagus pumilio tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Coigue",
+   "aliases": [
+    "Coihue",
+    "Nothofagus dombeyi",
+    "Coigue tree",
+    "Coihue tree",
+    "Nothofagus dombeyi tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Palo Santo",
+   "aliases": [
+    "Bursera graveolens",
+    "Holy wood",
+    "Palo Santo tree",
+    "Bursera graveolens tree",
+    "Holy wood tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Parana Pine",
+   "aliases": [
+    "Brazilian pine",
+    "Araucaria angustifolia",
+    "Parana Pine tree",
+    "Brazilian pine tree",
+    "Araucaria angustifolia tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Moriche Palm",
+   "aliases": [
+    "Buriti",
+    "Aguaje",
+    "Mauritia",
+    "Moriche Palm tree",
+    "Buriti tree",
+    "Aguaje tree",
+    "Mauritia tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Babassu",
+   "aliases": [
+    "Babassu palm",
+    "Attalea speciosa",
+    "Babassu tree",
+    "Babassu palm tree",
+    "Attalea speciosa tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tagua",
+   "aliases": [
+    "Ivory nut palm",
+    "Vegetable ivory",
+    "Phytelephas",
+    "Tagua tree",
+    "Ivory nut palm tree",
+    "Vegetable ivory tree",
+    "Phytelephas tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bay Rum Tree",
+   "aliases": [
+    "West Indian bay",
+    "Pimenta racemosa",
+    "West Indian bay tree",
+    "Pimenta racemosa tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rose Apple",
+   "aliases": [
+    "Syzygium jambos",
+    "Jambu",
+    "Rose Apple tree",
+    "Syzygium jambos tree",
+    "Jambu tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wax Apple",
+   "aliases": [
+    "Java apple",
+    "Water apple",
+    "Chomphu",
+    "Syzygium samarangense",
+    "Wax Apple tree",
+    "Java apple tree",
+    "Water apple tree",
+    "Chomphu tree",
+    "Syzygium samarangense tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Malay Apple",
+   "aliases": [
+    "Mountain apple",
+    "Syzygium malaccense",
+    "Malay Apple tree",
+    "Mountain apple tree",
+    "Syzygium malaccense tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Acerola",
+   "aliases": [
+    "Barbados cherry",
+    "West Indian cherry",
+    "Acerola tree",
+    "Barbados cherry tree",
+    "West Indian cherry tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pitanga",
+   "aliases": [
+    "Surinam cherry",
+    "Brazilian cherry",
+    "Eugenia uniflora",
+    "Pitanga tree",
+    "Surinam cherry tree",
+    "Brazilian cherry tree",
+    "Eugenia uniflora tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lucuma",
+   "aliases": [
+    "Pouteria lucuma",
+    "Lucuma tree",
+    "Pouteria lucuma tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cupuacu",
+   "aliases": [
+    "Theobroma grandiflorum",
+    "Cupuacu tree",
+    "Theobroma grandiflorum tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Snakewood",
+   "aliases": [
+    "Letterwood",
+    "Brosimum guianense",
+    "Snakewood tree",
+    "Letterwood tree",
+    "Brosimum guianense tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Caribbean Pine",
+   "aliases": [
+    "Caribbean Pine tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Japanese Black Pine",
+   "aliases": [
+    "Pinus thunbergii",
+    "Kuromatsu",
+    "Japanese Black Pine tree",
+    "Pinus thunbergii tree",
+    "Kuromatsu tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Korean Pine",
+   "aliases": [
+    "Pinus koraiensis",
+    "Korean Pine tree",
+    "Pinus koraiensis tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Siberian Larch",
+   "aliases": [
+    "Siberian Larch tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Siberian Pine",
+   "aliases": [
+    "Siberian cedar",
+    "Kedr",
+    "Siberian Pine tree",
+    "Siberian cedar tree",
+    "Kedr tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chinese Parasol Tree",
+   "aliases": [
+    "Firmiana",
+    "Wutong",
+    "Firmiana tree",
+    "Wutong tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Calamansi",
+   "aliases": [
+    "Calamondin",
+    "Kalamansi",
+    "Philippine lime",
+    "Calamansi tree",
+    "Calamondin tree",
+    "Kalamansi tree",
+    "Philippine lime tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Langsat",
+   "aliases": [
+    "Lanzones",
+    "Duku",
+    "Lansium",
+    "Langsat tree",
+    "Lanzones tree",
+    "Duku tree",
+    "Lansium tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Narra",
+   "aliases": [
+    "Angsana",
+    "Amboyna",
+    "Pterocarpus indicus",
+    "Narra tree",
+    "Angsana tree",
+    "Amboyna tree",
+    "Pterocarpus indicus tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ylang-ylang",
+   "aliases": [
+    "Cananga",
+    "Perfume tree",
+    "Ylang-ylang tree",
+    "Cananga tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gutta-percha",
+   "aliases": [
+    "Palaquium",
+    "Palaquium gutta",
+    "Gutta-percha tree",
+    "Palaquium tree",
+    "Palaquium gutta tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bilimbi",
+   "aliases": [
+    "Tree sorrel",
+    "Averrhoa bilimbi",
+    "Bilimbi tree",
+    "Tree sorrel tree",
+    "Averrhoa bilimbi tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Noni",
+   "aliases": [
+    "Indian mulberry",
+    "Morinda",
+    "Great morinda",
+    "Noni tree",
+    "Indian mulberry tree",
+    "Morinda tree",
+    "Great morinda tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tembusu",
+   "aliases": [
+    "Fagraea",
+    "Tembusu tree",
+    "Fagraea tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ohia",
+   "aliases": [
+    "Ohia lehua",
+    "Lehua",
+    "Metrosideros polymorpha",
+    "Ohia tree",
+    "Ohia lehua tree",
+    "Lehua tree",
+    "Metrosideros polymorpha tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kamani",
+   "aliases": [
+    "Tamanu",
+    "Alexandrian laurel",
+    "Calophyllum",
+    "Kamani tree",
+    "Tamanu tree",
+    "Alexandrian laurel tree",
+    "Calophyllum tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wiliwili",
+   "aliases": [
+    "Wiliwili tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cajeput",
+   "aliases": [
+    "Cajuput",
+    "Melaleuca cajuputi",
+    "Cajeput tree",
+    "Cajuput tree",
+    "Melaleuca cajuputi tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Strychnine Tree",
+   "aliases": [
+    "Nux vomica",
+    "Strychnos nux-vomica",
+    "Nux vomica tree",
+    "Strychnos nux-vomica tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Torreya",
+   "aliases": [
+    "Nutmeg yew",
+    "Kaya",
+    "Stinking cedar",
+    "Torreya tree",
+    "Nutmeg yew tree",
+    "Kaya tree",
+    "Stinking cedar tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Plum Yew",
+   "aliases": [
+    "Cephalotaxus",
+    "Plum Yew tree",
+    "Cephalotaxus tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Podocarp",
+   "aliases": [
+    "Podocarpus",
+    "Plum pine",
+    "Podocarp tree",
+    "Podocarpus tree",
+    "Plum pine tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cassia",
+   "aliases": [
+    "Chinese cinnamon",
+    "Cinnamomum cassia",
+    "Cassia bark",
+    "Cassia tree",
+    "Chinese cinnamon tree",
+    "Cinnamomum cassia tree",
+    "Cassia bark tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Khat",
+   "aliases": [
+    "Qat",
+    "Catha edulis",
+    "Khat tree",
+    "Catha edulis tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Poinsettia",
+   "aliases": [
+    "Euphorbia pulcherrima",
+    "Poinsettia tree",
+    "Euphorbia pulcherrima tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Persian Lime",
+   "aliases": [
+    "Tahiti lime",
+    "Bearss lime",
+    "Seedless lime",
+    "Persian Lime tree",
+    "Tahiti lime tree",
+    "Bearss lime tree",
+    "Seedless lime tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bitter Orange",
+   "aliases": [
+    "Seville orange",
+    "Sour orange",
+    "Citrus aurantium",
+    "Bitter Orange tree",
+    "Seville orange tree",
+    "Sour orange tree",
+    "Citrus aurantium tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tangelo",
+   "aliases": [
+    "Ugli",
+    "Ugli fruit",
+    "Minneola",
+    "Tangelo tree",
+    "Ugli tree",
+    "Ugli fruit tree",
+    "Minneola tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bottle Palm",
+   "aliases": [
+    "Hyophorbe",
+    "Bottle Palm tree",
+    "Hyophorbe tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Foxtail Palm",
+   "aliases": [
+    "Wodyetia",
+    "Foxtail Palm tree",
+    "Wodyetia tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lipstick Palm",
+   "aliases": [
+    "Sealing wax palm",
+    "Red sealing wax palm",
+    "Cyrtostachys",
+    "Lipstick Palm tree",
+    "Sealing wax palm tree",
+    "Red sealing wax palm tree",
+    "Cyrtostachys tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pygmy Date Palm",
+   "aliases": [
+    "Dwarf date palm",
+    "Phoenix roebelenii",
+    "Pygmy Date Palm tree",
+    "Dwarf date palm tree",
+    "Phoenix roebelenii tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Majesty Palm",
+   "aliases": [
+    "Ravenea",
+    "Majesty Palm tree",
+    "Ravenea tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Golden Cane Palm",
+   "aliases": [
+    "Butterfly palm",
+    "Dypsis lutescens",
+    "Yellow palm",
+    "Golden Cane Palm tree",
+    "Butterfly palm tree",
+    "Dypsis lutescens tree",
+    "Yellow palm tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Christmas Palm",
+   "aliases": [
+    "Manila palm",
+    "Adonidia",
+    "Christmas Palm tree",
+    "Manila palm tree",
+    "Adonidia tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Triangle Palm",
+   "aliases": [
+    "Dypsis decaryi",
+    "Triangle Palm tree",
+    "Dypsis decaryi tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Needle Palm",
+   "aliases": [
+    "Rhapidophyllum",
+    "Needle Palm tree",
+    "Rhapidophyllum tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pong-pong",
+   "aliases": [
+    "Suicide tree",
+    "Othalanga",
+    "Cerbera odollam",
+    "Pong-pong tree",
+    "Othalanga tree",
+    "Cerbera odollam tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wild Plum",
+   "aliases": [
+    "Harpephyllum",
+    "Harpephyllum caffrum",
+    "American plum",
+    "Prunus americana",
+    "Wild Plum tree",
+    "Harpephyllum tree",
+    "Harpephyllum caffrum tree",
+    "American plum tree",
+    "Prunus americana tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Red Flowering Gum",
+   "aliases": [
+    "Flowering gum",
+    "Corymbia ficifolia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Grey Gum",
+   "aliases": [
+    "Gray gum"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Coral Gum",
+   "tier": 5
+  },
+  {
+   "answer": "Silver Princess",
+   "tier": 5
+  },
+  {
+   "answer": "Water Gum",
+   "aliases": [
+    "Kanooka",
+    "Tristaniopsis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tuckeroo",
+   "aliases": [
+    "Cupaniopsis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cheese Tree",
+   "aliases": [
+    "Glochidion"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Native Frangipani",
+   "aliases": [
+    "Hymenosporum"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Alexandra Palm",
+   "aliases": [
+    "Alexander palm"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "NSW Christmas Bush",
+   "aliases": [
+    "Christmas bush",
+    "New South Wales Christmas bush",
+    "Ceratopetalum"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Crow's Ash",
+   "aliases": [
+    "Australian teak"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rough Lemon",
+   "aliases": [
+    "Bush lemon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lemonade Tree",
+   "aliases": [
+    "Lemonade"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sandbox Tree",
+   "aliases": [
+    "Hura crepitans",
+    "Dynamite tree",
+    "Monkey no-climb",
+    "Hura crepitans tree",
+    "Monkey no-climb tree"
+   ],
+   "tier": 6,
+   "lore": "Its ripe seed pods explode with a bang, flinging seeds at more than 200 km/h."
+  },
+  {
+   "answer": "Manchineel",
+   "aliases": [
+    "Manchineel tree",
+    "Beach apple",
+    "Hippomane mancinella",
+    "Beach apple tree",
+    "Hippomane mancinella tree"
+   ],
+   "tier": 6,
+   "lore": "Its little apples are poisonous, and even rain dripping from its leaves can blister the skin."
+  },
+  {
+   "answer": "Boojum Tree",
+   "aliases": [
+    "Boojum",
+    "Cirio",
+    "Fouquieria columnaris",
+    "Cirio tree",
+    "Fouquieria columnaris tree"
+   ],
+   "tier": 6,
+   "lore": "Named in 1922 after the Boojum in Lewis Carroll's poem The Hunting of the Snark."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Trees",
+   "reason": "That's the question. Name one."
+  },
+  {
+   "answer": "Bamboo",
+   "aliases": [
+    "Bamboos"
+   ],
+   "reason": "A giant grass, not a tree, however tall it grows."
+  },
+  {
+   "answer": "Banana plant",
+   "aliases": [
+    "Bananas",
+    "Banana trees",
+    "Plantains"
+   ],
+   "reason": "A giant herb. Its trunk is just tightly rolled leaves."
+  },
+  {
+   "answer": "Pineapple",
+   "aliases": [
+    "Pineapple tree"
+   ],
+   "reason": "Grows on a low, spiky plant, not on a tree."
+  },
+  {
+   "answer": "Cactus",
+   "aliases": [
+    "Cacti",
+    "Saguaro",
+    "Prickly pear"
+   ],
+   "reason": "A cactus, however tall it stands."
+  },
+  {
+   "answer": "Rose",
+   "aliases": [
+    "Roses",
+    "Rose bush"
+   ],
+   "reason": "A shrub or a climber, never a tree."
+  },
+  {
+   "answer": "Lavender",
+   "aliases": [
+    "Rosemary",
+    "Sage",
+    "Thyme"
+   ],
+   "reason": "A small shrub, never a tree."
+  },
+  {
+   "answer": "Heather",
+   "reason": "A low shrub of the moors. A Mediterranean cousin grows into a small tree, but heather never does."
+  },
+  {
+   "answer": "Gorse",
+   "aliases": [
+    "Furze",
+    "Whin"
+   ],
+   "reason": "A spiny shrub of heaths and hillsides, never a tree."
+  },
+  {
+   "answer": "Bramble",
+   "aliases": [
+    "Blackberry",
+    "Raspberry",
+    "Gooseberry",
+    "Blueberry",
+    "Blackcurrant"
+   ],
+   "reason": "A thorny tangle or a soft-fruit bush, not a tree."
+  },
+  {
+   "answer": "Ivy",
+   "aliases": [
+    "Wisteria",
+    "Clematis",
+    "Honeysuckle"
+   ],
+   "reason": "A climber that grows on trees, not one itself."
+  },
+  {
+   "answer": "Mistletoe",
+   "reason": "A parasite that lives on trees, not a tree itself."
+  },
+  {
+   "answer": "Ferns",
+   "aliases": [
+    "Bracken"
+   ],
+   "reason": "A low plant of the forest floor. Only a few of its kind grow trunks."
+  },
+  {
+   "answer": "Bonsai",
+   "aliases": [
+    "Bonzai",
+    "Topiary"
+   ],
+   "reason": "A way of growing a tree small, not a kind of tree."
+  },
+  {
+   "answer": "Evergreen",
+   "aliases": [
+    "Evergreens",
+    "Deciduous",
+    "Broadleaf",
+    "Hardwood",
+    "Softwood",
+    "Fruit tree",
+    "Nut tree",
+    "Shade tree"
+   ],
+   "reason": "That describes many kinds of tree. Name one."
+  },
+  {
+   "answer": "Shrub",
+   "aliases": [
+    "Bush",
+    "Hedge"
+   ],
+   "reason": "Too vague. Name a kind that grows into a tree."
+  },
+  {
+   "answer": "Sapling",
+   "aliases": [
+    "Seedling"
+   ],
+   "reason": "A young tree of some kind. Name the kind."
+  },
+  {
+   "answer": "Forest",
+   "aliases": [
+    "Woods",
+    "Woodland",
+    "Jungle",
+    "Rainforest",
+    "Orchard"
+   ],
+   "reason": "Many trees. Name one kind."
+  },
+  {
+   "answer": "Acorn",
+   "aliases": [
+    "Conkers",
+    "Pine cone"
+   ],
+   "reason": "A seed or a cone, not a tree. Name the tree it comes from."
+  },
+  {
+   "answer": "Yggdrasil",
+   "aliases": [
+    "World tree"
+   ],
+   "reason": "The world tree of Norse myth, said to be an ash."
+  },
+  {
+   "answer": "Tree of Knowledge",
+   "reason": "A symbol of myth and faith, not a species."
+  },
+  {
+   "answer": "Whomping Willow",
+   "reason": "A violent tree at Hogwarts, from Harry Potter."
+  },
+  {
+   "answer": "Ent",
+   "aliases": [
+    "Ents",
+    "Treebeard"
+   ],
+   "reason": "A walking tree from The Lord of the Rings."
+  },
+  {
+   "answer": "Groot",
+   "reason": "A tree-like hero from Marvel's comics."
+  },
+  {
+   "answer": "Truffula",
+   "aliases": [
+    "Truffula tree"
+   ],
+   "reason": "A tufty tree from Dr Seuss's The Lorax."
+  },
+  {
+   "answer": "Family tree",
+   "reason": "A tree of ancestors, not of wood."
+  },
+  {
+   "answer": "General Sherman",
+   "reason": "A single tree, the largest on Earth: an individual, not a kind."
+  },
+  {
+   "answer": "Hyperion",
+   "reason": "A single redwood, the tallest tree known: an individual, not a kind."
+  },
+  {
+   "answer": "Methuselah",
+   "reason": "A single ancient pine in California: an individual, not a kind."
+  },
+  {
+   "answer": "Major Oak",
+   "reason": "A single great oak in Sherwood Forest: an individual, not a kind."
+  },
+  {
+   "answer": "Pando",
+   "reason": "A single vast aspen in Utah, joined at the root: an individual, not a kind."
+  },
+  {
+   "answer": "Swiss cheese plant",
+   "aliases": [
+    "Monstera"
+   ],
+   "reason": "A climbing houseplant, not a tree."
+  },
+  {
+   "answer": "Sunflower",
+   "reason": "A very tall flower, not a tree."
+  },
+  {
+   "answer": "Cotton",
+   "aliases": [
+    "Cotton plant"
+   ],
+   "reason": "A shrub grown for the fluff around its seeds."
+  },
+  {
+   "answer": "Kelp",
+   "aliases": [
+    "Seaweed",
+    "Giant kelp"
+   ],
+   "reason": "A seaweed, however tall its forests grow."
+  },
+  {
+   "answer": "Vines",
+   "aliases": [
+    "Grape",
+    "Grapes",
+    "Grape vine",
+    "Kiwi",
+    "Kiwifruit",
+    "Passion fruit",
+    "Bougainvillea",
+    "Jasmine"
+   ],
+   "reason": "A climbing vine, not a tree."
+  },
+  {
+   "answer": "Sugar cane",
+   "reason": "A giant grass, like bamboo, not a tree."
+  },
+  {
+   "answer": "Aloes",
+   "aliases": [
+    "Aloe vera"
+   ],
+   "reason": "A succulent. Only a few of its tree-sized cousins count, and they go by other names."
+  },
+  {
+   "answer": "Lichens",
+   "reason": "A fungus and an alga living as one, not a tree."
+  },
+  {
+   "answer": "Clover",
+   "aliases": [
+    "Shamrock"
+   ],
+   "reason": "A low meadow plant, not a tree."
+  },
+  {
+   "answer": "Árbol del Tule",
+   "aliases": [
+    "Tule trees",
+    "Tree of Tule"
+   ],
+   "reason": "A single vast cypress in Mexico, the stoutest trunk on Earth: an individual, not a kind."
+  },
+  {
+   "answer": "Sycamore Gap",
+   "aliases": [
+    "Sycamore Gap tree",
+    "Robin Hood tree"
+   ],
+   "reason": "A single famous sycamore on Hadrian's Wall, felled in 2023: an individual, not a kind."
+  },
+  {
+   "answer": "Kaffir lime",
+   "aliases": [
+    "Kaffir lime tree",
+    "Kaffir"
+   ],
+   "reason": "That old name uses a slur from southern Africa. Cooks now call it by its Thai name."
+  },
+  {
+   "answer": "Digger pine",
+   "reason": "That old name is a slur against California's native peoples. It's now named for its grey-green needles."
+  },
+  {
+   "answer": "Blackboy",
+   "aliases": [
+    "Blackboy tree"
+   ],
+   "reason": "That old name is now seen as racist. Its usual name comes from its grassy crown of leaves."
+  },
+  {
+   "answer": "Kaffirboom",
+   "aliases": [
+    "Kaffir tree"
+   ],
+   "reason": "That old name uses a slur. It's one of the trees named after red coral."
+  },
+  {
+   "answer": "Kaffir plum",
+   "reason": "That old name uses a slur. It's a South African plum that grows wild, and a cousin of the mango."
+  },
+  {
+   "answer": "Old Tjikko",
+   "aliases": [
+    "Prometheus",
+    "Tane Mahuta",
+    "Fortingall Yew",
+    "Angel Oak",
+    "Royal Oak",
+    "Sri Maha Bodhi",
+    "Lone Cypress"
+   ],
+   "reason": "A single famous tree: an individual, not a kind."
+  },
+  {
+   "answer": "Timber",
+   "aliases": [
+    "Charcoal"
+   ],
+   "reason": "Wood cut from a tree. Name the tree."
+  }
+ ],
+ "decoys": [
+  "Beans",
+  "Planks",
+  "Shoe trees"
+ ],
+ "section": "Plants"
+}
