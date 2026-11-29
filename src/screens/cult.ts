@@ -15,6 +15,7 @@ import { glyphSvg } from './seance/art';
 import { capitalise, listNames, relayId, shareLink, shortMetres, weekCells, weekSpan, WEEKDAYS, type DayCell } from './seance/model';
 import { dropStore, loadName, readJson, saveName, shareButton, signEl, sitterStyle, writeStore } from './seance/parts';
 import type { CultDeps, SeanceEnv } from './seance/types';
+import { siteHref } from '../native';
 
 export const CULT_KEY = 'cthulhoo.v1.cult';
 
@@ -283,7 +284,7 @@ class CultPanel {
   private head(sign: string): HTMLElement {
     const share = shareButton(
       'Share the sign',
-      () => ({ title: 'The Cult', text: `Join my cult in Cthulhoo. The sign is ${sign}.`, url: shareLink(location.href, sign, 'cult') }),
+      () => ({ title: 'The Cult', text: `Join my cult in Cthulhoo. The sign is ${sign}.`, url: shareLink(siteHref(), sign, 'cult') }),
       () => this.click(),
       this.env.announce,
     );

@@ -1,0 +1,21 @@
+{
+  "appId": "io.github.woeman.cthulhoo",
+  "appName": "Cthulhoo",
+  "webDir": "dist",
+  "backgroundColor": "#e7ddc6",
+  "android": {
+    "backgroundColor": "#e7ddc6"
+  },
+  "ios": {
+    "backgroundColor": "#e7ddc6",
+    "contentInset": "never"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": true,
+      "launchShowDuration": 600,
+      "backgroundColor": "#061420",
+      "showSpinner": false
+    }
+  }
+}

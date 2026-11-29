@@ -15,9 +15,10 @@ import { listNames, shareLink } from '../seance/model';
 import { CandleRow, shareButton, signEl, unsaidList } from '../seance/parts';
 import { Scene, uniq, type Ctx } from '../seance/scene';
 import { answerList, boutLine, classStandings, lanternsEl, MODE_COPY, pickRow, plural, questionOf, tableBoard, tableName, tableRows, tableStyle, type Choice, type PickRow } from './parts';
+import { siteHref } from '../../native';
 
 /** The game's own address with the class's sign on it: what the QR code holds. */
-export const classLink = (sign: string): string => shareLink(location.href, sign, 'class');
+export const classLink = (sign: string): string => shareLink(siteHref(), sign, 'class');
 
 const linkText = (sign: string) => classLink(sign).replace(/^https?:\/\//, '');
 

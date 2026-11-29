@@ -12,6 +12,7 @@ import { cardinal, capitalise, configLine, seatsOf, shareLink, tablesOf } from '
 import { choiceRow, markEl, SeanceTable, shareButton, signEl, tableSeats } from './parts';
 import { Scene, uniq, type Ctx } from './scene';
 import type { Seat } from './types';
+import { siteHref } from '../../native';
 
 export interface LobbyActions {
   /** `topics` are the names of the ticked topics, for the circle to read: none for the whole daily deep. */
@@ -20,12 +21,12 @@ export interface LobbyActions {
 }
 
 /** The way to the séance, said plainly: the address with its sign. */
-const linkText = (sign: string) => shareLink(location.href, sign).replace(/^https?:\/\//, '');
+const linkText = (sign: string) => shareLink(siteHref(), sign).replace(/^https?:\/\//, '');
 
 export const shareData = (sign: string) => ({
   title: 'The Séance',
   text: `Sit with us at a séance in Cthulhoo. The sign is ${sign}.`,
-  url: shareLink(location.href, sign),
+  url: shareLink(siteHref(), sign),
 });
 
 /** The lobby's table: a hand for everyone sitting, dimmer for those who stepped away. */

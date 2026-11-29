@@ -4,6 +4,7 @@ import { totalDepth } from './scoring';
 import { omenById } from './omens';
 import { paletteAt, tierColor } from '../../art/js/depth.js';
 import { sealImageSrc, wordmarkImageSrc } from '../ui/art';
+import { NATIVE, SITE_URL, bridge } from '../native';
 
 // The share text (an emoji sounding line) and a portrait share card drawn on a
 // canvas in the house style: a sounding chart from bone paper to black water.
@@ -17,6 +18,7 @@ export function emojiRow(theme: ThemeCopy, rec: DayRecord): string {
 }
 
 export function shareUrl(): string {
+  if (NATIVE) return SITE_URL;
   try {
     const u = new URL(location.href);
     if (u.protocol !== 'http:' && u.protocol !== 'https:') return '';
@@ -384,6 +386,12 @@ export async function shareDive(theme: ThemeCopy, rec: DayRecord, withImage: boo
   const text = shareText(theme, rec, career);
   const blob = withImage ? await renderCard(theme, rec, career) : null;
   const file = blob ? new File([blob], `cthulhoo-${rec.practice ? 'practice' : rec.day}.png`, { type: 'image/png' }) : null;
+  if (NATIVE) {
+    // The phone app: its own share sheet, card and words together.
+    const out = await (await bridge()).share({ text, file: blob ? { name: file!.name, blob } : undefined });
+    if (out !== 'failed') return out;
+    if (blob) return { card: blob };
+  }
   const nav = navigator as Navigator & { canShare?: (d: ShareData) => boolean };
   try {
     if (file && nav.share && nav.canShare?.({ files: [file] })) {

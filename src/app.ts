@@ -41,6 +41,7 @@ import { CENSUS_MIN, airLine, censusLine, censusRows, censusWait, diversSaid, ou
 import { relayId } from './screens/seance/model';
 import { collectRelics, reliquaryBody, reliquaryNote } from './screens/reliquary';
 import { ARTIFACT } from './env';
+import { NATIVE, SITE_URL, freshFirst } from './native';
 import { applyDepth } from '../art/js/depth.js';
 
 // The camera always sits a little below the score depth, so the first question
@@ -134,7 +135,7 @@ export class App {
   private riddles: RiddleDeck = loadRiddleDeck();
   private theme: ThemeCopy = this.bank.theme;
   /** The daily categories and the class packs: what a dive or a party can be asked about. */
-  private topics = new TopicBook(this.bank, this.theme, packFetcher(document.baseURI));
+  private topics = new TopicBook(this.bank, this.theme, NATIVE ? freshFirst(packFetcher(SITE_URL, 5000), packFetcher(document.baseURI)) : packFetcher(document.baseURI));
   /** The topics of the practice dive in hand, for another like it. */
   private diveTopics: string[] | null = null;
   /** The day whose morrow's questions have been fetched ahead. */
@@ -1669,7 +1670,7 @@ export class App {
       h('img', { class: 'card-preview', src: url, alt: `Sounding chart of the dive: ${fmtMetres(total)} metres, ${place}` }),
       h('p', { class: 'flavor' }, 'Press and hold the card to save or share it. On a computer, ', h('span', { class: 'nowrap' }, 'right-click'), ' it.'),
     ];
-    const actions = ARTIFACT
+    const actions = ARTIFACT || NATIVE
       ? undefined
       : [h('a', { class: 'btn primary', href: url, download: `cthulhoo-${rec.practice ? 'practice' : rec.day}.png`, html: `${ICONS.image}<span>Download the card</span>` })];
     this.sheet('Your sounding chart', body, { actions, onClose: () => window.setTimeout(() => URL.revokeObjectURL(url), 400) });
@@ -2171,14 +2172,14 @@ export class App {
       this.music.setEnabled(music.checked);
     });
     // Only phones that can vibrate are offered vibration.
-    const canBuzz = typeof navigator.vibrate === 'function';
+    const canBuzz = NATIVE || typeof navigator.vibrate === 'function';
     this.sheet('Settings', [
       h('label', { class: 'setting' }, h('span', {}, 'Sound'), sound),
       h('label', { class: 'setting' }, h('span', {}, 'Music'), music),
       h('label', { class: 'setting' }, h('span', {}, 'Volume'), vol),
       h('label', { class: 'setting' }, h('span', {}, 'Reduce motion'), motion),
       canBuzz ? h('label', { class: 'setting' }, h('span', {}, 'Vibration'), haptics) : null,
-      h('p', { class: 'flavor' }, 'No sound on an iPhone? Check the silent switch. Everything you play is kept only in this browser.'),
+      h('p', { class: 'flavor' }, 'No sound on an iPhone? Check the silent switch. Everything you play is kept only ' + (NATIVE ? 'on this phone.' : 'in this browser.')),
       ...this.disputesSection(),
     ]);
   }

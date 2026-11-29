@@ -79,12 +79,19 @@ export function cleanPack(raw: unknown, info: Pick<PackInfo, 'id' | 'name' | 'as
 /** Fetches a published file under packs/ as JSON. Rejects when it is not there. */
 export type PackFetcher = (file: string) => Promise<unknown>;
 
-export function packFetcher(base: string): PackFetcher {
+export function packFetcher(base: string, ms = 0): PackFetcher {
   return async (file) => {
-    // Revalidate each time: a pack fix must not wait on the browser's own cache.
-    const res = await fetch(new URL(`packs/${file}`, base), { cache: 'no-cache' });
-    if (!res.ok) throw new Error(`packs/${file}: ${res.status}`);
-    return res.json();
+    // The phone app gives the website only so long before it reads its own copy.
+    const stop = new AbortController();
+    const timer = ms > 0 ? setTimeout(() => stop.abort(), ms) : undefined;
+    try {
+      // Revalidate each time: a pack fix must not wait on the browser's own cache.
+      const res = await fetch(new URL(`packs/${file}`, base), { cache: 'no-cache', signal: stop.signal });
+      if (!res.ok) throw new Error(`packs/${file}: ${res.status}`);
+      return await res.json();
+    } finally {
+      clearTimeout(timer);
+    }
   };
 }
 

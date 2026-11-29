@@ -11,6 +11,7 @@ import type { Voice } from '../../party/types';
 import { candleSvg, glyphSvg, tableSvg } from './art';
 import { burnt, columnScale, sameWords, seatAngle, seatOf, SEATS, secondsLeft, tableWords, tintOf, voiceNote, type SeatState, type Standing, type TableSeat } from './model';
 import type { Seat } from './types';
+import { NATIVE, bridge } from '../../native';
 
 // ------------------------------------------------------------------ storage
 
@@ -628,6 +629,10 @@ export type ShareOutcome = 'shared' | 'copied' | 'shown' | 'cancelled';
 export async function shareLinkText(title: string, text: string, url: string): Promise<ShareOutcome> {
   const nav = navigator as Navigator & { share?: (d: ShareData) => Promise<void>; canShare?: (d: ShareData) => boolean };
   const data: ShareData = { title, text, url };
+  if (NATIVE) {
+    const out = await (await bridge()).share(data);
+    if (out !== 'failed') return out;
+  }
   if (typeof nav.share === 'function' && (!nav.canShare || nav.canShare(data))) {
     try {
       await nav.share(data);

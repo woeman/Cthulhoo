@@ -3,6 +3,7 @@ import placeholderBank from '../content/placeholder-bank.json';
 import { PROMPTS_PER_DAY } from './daily';
 import { PLACEHOLDER_THEME, buildTheme } from './theme';
 import type { AnswerDef, BankDay, PromptDef, PromptMeta, ThemeCopy, TrapDef } from './types';
+import { NATIVE, SITE_URL, freshFirst } from '../native';
 
 // The daily bank is every JSON file in data/ at the repo root with a "prompts"
 // or "days" array; data/theme.json supplies the copy. The build
@@ -170,7 +171,7 @@ export const BANK_FETCH_MS = 12_000;
  * a copy the browser kept is good until the list changes. With no line to the
  * surface, or one too slow, any copy the browser still holds is taken.
  */
-export function bankFetcher(base: string): BankFetcher {
+export function bankFetcher(base: string, ms = BANK_FETCH_MS): BankFetcher {
   // The service worker keeps each question it sees fetched, for a dive with no line to the surface.
   // It never saw what was fetched before it had the page in hand: on a first visit it installs after
   // the day's questions are here, and on the first visit after the game is published anew the page is
@@ -190,12 +191,14 @@ export function bankFetcher(base: string): BankFetcher {
     };
     // The clock runs until the whole list has arrived, not only its first bytes.
     const stop = new AbortController();
-    const timer = setTimeout(() => stop.abort(), BANK_FETCH_MS);
+    const timer = setTimeout(() => stop.abort(), ms);
     try {
       const got = await read(await fetch(url, { signal: stop.signal }));
       if (worker) asked.add(url.href);
       return got;
-    } catch {
+    } catch (e) {
+      // Only a page's own files can be asked of the browser's cache (the phone app also asks the website).
+      if (typeof location !== 'undefined' && url.origin !== location.origin) throw e;
       return await read(await fetch(url, { cache: 'only-if-cached', mode: 'same-origin' }));
     } finally {
       clearTimeout(timer);
@@ -300,8 +303,17 @@ export function wholeBank(prompts: PromptDef[], days: BankDay[] = []): Omit<Bank
   };
 }
 
+/**
+ * Fetches from beside the page. Inside the phone app the website is asked first, briefly, so a
+ * list widened on the site since the app was built is the one played; the app's own copy otherwise.
+ */
+function pageFetcher(): BankFetcher {
+  const beside = bankFetcher(document.baseURI);
+  return NATIVE ? freshFirst(bankFetcher(SITE_URL, 5000), beside) : beside;
+}
+
 /** The bank the build made. In a page, questions are fetched from beside it; elsewhere only bundled ones can be had. */
-export function loadBank(fetchJson: BankFetcher | null = typeof document === 'undefined' ? null : bankFetcher(document.baseURI)): Bank {
+export function loadBank(fetchJson: BankFetcher | null = typeof document === 'undefined' ? null : pageFetcher()): Bank {
   const theme = built.theme ? buildTheme(built.theme) : PLACEHOLDER_THEME;
   return { ...makeBank({ index: built.prompts, days: built.days, bundled: built.bundled, fallback: placeholderBank, fetchJson }), theme };
 }
