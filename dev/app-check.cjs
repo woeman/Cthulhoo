@@ -116,8 +116,12 @@ const answersFor = (text) => {
     await until(page.waitForSelector('.sheet', { state: 'detached', timeout: 3000 }));
   };
 
-  // ---- a whole dive, unsaved and uncounted (?fresh), so the census never hears of it
-  await page.goto(`${new URL(facts.href).origin}/?fresh`);
+  // ---- a whole dive, unsaved and uncounted (?fresh), so the census never hears of it.
+  // The emulator has no graphics card: drawing the moving deep in software at full size takes
+  // seconds a frame once the keyboard opens, which starves the page (and this check) of time.
+  // ?scale=0.25 draws it at a quarter of the size, which a software GPU keeps up with. A real
+  // phone draws it with its own GPU and picks its own size.
+  await page.goto(`${new URL(facts.href).origin}/?fresh&scale=0.25`);
   await tap(page.getByRole('button', { name: /Begin the descent/ }).first(), 60000);
   const howTo = page.locator('.sheet').getByRole('button', { name: /Begin the descent/ });
   if (await until(howTo.waitFor({ timeout: 5000 }))) await tap(howTo);
