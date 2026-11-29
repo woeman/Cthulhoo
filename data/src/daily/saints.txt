@@ -1,0 +1,113 @@
+id: saints
+text: Name a saint.
+category: myth
+flavor: Martyrs, healers and patrons of lost things. Sailors have prayed to a few of them on the way down.
+rules: Any saint recognised by a Christian church, by name with or without Saint or St.
+---
+1 Saint Patrick | St Patrick | Patrick
+1 Saint Nicholas | St Nicholas | Nicholas
+1 Saint Peter | St Peter | Peter | Simon Peter
+1 Saint Paul | St Paul | Paul
+1 Saint George | St George | George
+1 Saint Francis of Assisi | St Francis | Francis of Assisi | Saint Francis
+1 Saint Valentine | St Valentine | Valentine
+2 Saint Andrew | St Andrew | Andrew
+2 Saint David | St David | David | Dewi Sant
+2 Saint John | St John | John the Apostle | John the Evangelist
+2 Saint John the Baptist | John the Baptist
+2 Saint Joseph | St Joseph | Joseph
+2 Mary | Virgin Mary | Saint Mary | Our Lady | Mary, mother of Jesus | Blessed Virgin
+2 Saint Mary MacKillop | Mary MacKillop | MacKillop | St Mary of the Cross
+2 Mother Teresa | Saint Teresa of Calcutta | Teresa of Calcutta
+2 Joan of Arc | Saint Joan | Jeanne d'Arc
+2 Saint Christopher | St Christopher | Christopher
+2 Saint Anthony | St Anthony | Anthony of Padua | Anthony the Great
+2 Saint Augustine | Augustine of Hippo | Augustine
+2 Saint Thomas Aquinas | Thomas Aquinas | Aquinas
+2 Saint Thomas | Doubting Thomas | Thomas the Apostle
+2 Saint Matthew | Matthew
+2 Saint Mark | Mark
+2 Saint Luke | Luke
+2 Saint Stephen | Stephen
+2 Saint James | James
+2 Saint Jude | Jude
+2 Saint Bartholomew | Bartholomew
+2 Saint Philip | Philip
+2 Saint Simon | Simon
+2 Saint Matthias | Matthias
+2 Mary Magdalene | Saint Mary Magdalene
+2 Saint Benedict | Benedict
+2 Saint Bernadette | Bernadette
+2 Saint Teresa of Ávila | Teresa of Avila
+2 Saint Thérèse of Lisieux | Therese of Lisieux | The Little Flower
+2 Saint Catherine | Catherine of Siena | Catherine of Alexandria
+3 Saint Bridget | Saint Brigid | Brigid of Kildare
+3 Saint Columba | Columba
+3 Saint Swithin | St Swithun | Swithin
+3 Saint Cecilia | Cecilia
+3 Saint Agnes | Agnes
+3 Saint Lucy | Santa Lucia | Lucia
+3 Saint Barbara | Barbara
+3 Saint Sebastian | Sebastian
+3 Saint Lawrence | Lawrence
+3 Saint Jerome | Jerome
+3 Saint Ambrose | Ambrose
+3 Saint Gregory | Gregory the Great
+3 Saint Basil | Basil
+3 Saint Cyril | Saint Methodius | Cyril and Methodius
+3 Saint Boniface | Boniface
+3 Saint Bede | Venerable Bede | Bede
+3 Saint Cuthbert | Cuthbert
+3 Saint Aidan | Aidan
+3 Saint Alban | Alban
+3 Saint Thomas Becket | Thomas Becket | Becket
+3 Saint Thomas More | Thomas More
+3 Saint Edward the Confessor | Edward the Confessor
+3 Saint Dunstan | Dunstan
+3 Saint Hilda | Hilda
+3 Saint Ignatius of Loyola | Ignatius Loyola | Ignatius
+3 Saint Francis Xavier | Francis Xavier
+3 Saint Dominic | Dominic
+3 Saint Clare | Clare of Assisi
+3 Saint Vincent de Paul | Vincent de Paul
+3 Saint Padre Pio | Padre Pio | Pio
+3 Saint John Paul II | Pope John Paul II | John Paul II
+3 Saint Maximilian Kolbe | Maximilian Kolbe | Kolbe
+3 Saint Josephine Bakhita | Bakhita
+3 Saint Kateri Tekakwitha | Kateri Tekakwitha
+3 Saint Juan Diego | Juan Diego
+3 Saint Rose of Lima | Rose of Lima
+3 Saint Martin of Tours | Martin of Tours
+3 Saint Martin de Porres | Martin de Porres
+3 Saint Wenceslas | Good King Wenceslas | Wenceslaus
+3 Saint Olaf | Olaf
+3 Saint Stanislaus | Stanislaus
+3 Saint Casimir | Casimir
+3 Saint Elizabeth of Hungary
+3 Saint Hildegard | Hildegard of Bingen
+3 Saint Gertrude
+3 Saint Ursula
+3 Saint Denis | Saint Dionysius
+3 Saint Genevieve
+3 Saint Bernard | Bernard of Clairvaux
+3 Saint Blaise
+4 Saint Erasmus | Saint Elmo | St Elmo
+4 Saint Brendan | Brendan the Navigator
+4 Saint Kevin | Kevin of Glendalough
+4 Saint Columbanus | Columbanus
+4 Saint Kilian
+4 Saint Ninian
+4 Saint Mungo | Kentigern
+4 Saint Margaret of Scotland
+4 Saint Piran
+4 Saint Petroc
+4 Saint Monica
+4 Saint Anne | Saint Ann | Anne
+4 Saint Joachim | Joachim
+4 Saint Elizabeth | Elizabeth
+4 Saint Mary of Egypt
+4 Saint Simeon Stylites | Simeon Stylites
+4 Saint Expedite | Expeditus
+6 Saint Drogo | Drogo :: The patron saint of ugly people, and of coffee. Struck by a disfiguring illness, he lived for decades as a hermit.
+x Saint | Saints | Holy | Pope | Bishop | Priest | Nun | Monk | Martyr | Angel :: Which saint? The deep wants a name.
+x Jesus | Christ | God | Buddha | Muhammad :: Holy, but not usually called a saint.
