@@ -1,0 +1,1320 @@
+{
+ "id": "biology-plant-parts",
+ "text": "Name a part of a plant.",
+ "category": "science",
+ "flavor": "Root, shoot and flower, reaching up for a sun it will never see down here. The deep grows kelp instead.",
+ "rules": "Any part or structure of a plant or flower, from root to seed.",
+ "answers": [
+  {
+   "answer": "Leaf",
+   "aliases": [
+    "Leaves",
+    "Leaflet",
+    "Foliage"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Root",
+   "aliases": [
+    "Roots",
+    "Root system",
+    "Rootlet"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Stem",
+   "aliases": [
+    "Stems",
+    "Stalk",
+    "Stem of a plant",
+    "Main stem"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Flower",
+   "aliases": [
+    "Flowers",
+    "Bloom",
+    "Blossom",
+    "Floret"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Seed",
+   "aliases": [
+    "Seeds",
+    "Seedling",
+    "Pip",
+    "Pips"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Petal",
+   "aliases": [
+    "Petals",
+    "Petals of a flower"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fruit",
+   "aliases": [
+    "Berry",
+    "Berries"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Branch",
+   "aliases": [
+    "Branches",
+    "Twig",
+    "Twigs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trunk",
+   "tier": 2
+  },
+  {
+   "answer": "Bark",
+   "aliases": [
+    "Outer bark",
+    "Inner bark"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thorn",
+   "aliases": [
+    "Thorns",
+    "Prickle",
+    "Spine",
+    "Spines",
+    "Barb"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bud",
+   "aliases": [
+    "Buds",
+    "Flower bud",
+    "Leaf bud"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pollen",
+   "aliases": [
+    "Pollen grain"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stamen",
+   "aliases": [
+    "Stamens",
+    "Androecium"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pistil",
+   "aliases": [
+    "Carpel",
+    "Gynoecium"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stigma",
+   "aliases": [
+    "Stigmata"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Style",
+   "tier": 2
+  },
+  {
+   "answer": "Ovary",
+   "aliases": [
+    "Ovaries"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Anther",
+   "aliases": [
+    "Anthers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Filament",
+   "tier": 2
+  },
+  {
+   "answer": "Sepal",
+   "aliases": [
+    "Sepals",
+    "Sepals of a flower"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nectar",
+   "aliases": [
+    "Nectary",
+    "Nectaries",
+    "Nectar gland"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shoot",
+   "aliases": [
+    "Shoots",
+    "New growth"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bulb",
+   "aliases": [
+    "Bulbs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tuber",
+   "aliases": [
+    "Tubers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vein",
+   "aliases": [
+    "Veins",
+    "Leaf vein",
+    "Venation"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chlorophyll",
+   "tier": 2
+  },
+  {
+   "answer": "Chloroplast",
+   "aliases": [
+    "Chloroplasts",
+    "Plastid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stomata",
+   "aliases": [
+    "Stoma",
+    "Stomates"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Xylem",
+   "aliases": [
+    "Xylem vessels",
+    "Vessels",
+    "Tracheids"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Phloem",
+   "aliases": [
+    "Sieve tubes",
+    "Companion cells"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cuticle",
+   "aliases": [
+    "Waxy cuticle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Node",
+   "aliases": [
+    "Internode"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Root hair",
+   "aliases": [
+    "Root hairs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Taproot",
+   "tier": 3
+  },
+  {
+   "answer": "Rhizome",
+   "aliases": [
+    "Rhizomes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Runner",
+   "aliases": [
+    "Stolon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Corm",
+   "tier": 3
+  },
+  {
+   "answer": "Tendril",
+   "aliases": [
+    "Tendrils"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cotyledon",
+   "aliases": [
+    "Seed leaf",
+    "Seed leaves",
+    "Dicotyledon",
+    "Monocotyledon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Embryo",
+   "tier": 3
+  },
+  {
+   "answer": "Seed coat",
+   "aliases": [
+    "Testa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Endosperm",
+   "tier": 3
+  },
+  {
+   "answer": "Ovule",
+   "tier": 3
+  },
+  {
+   "answer": "Receptacle",
+   "tier": 3
+  },
+  {
+   "answer": "Pedicel",
+   "aliases": [
+    "Peduncle",
+    "Flower stalk"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Petiole",
+   "aliases": [
+    "Leaf stalk"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blade",
+   "aliases": [
+    "Lamina",
+    "Leaf blade"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Midrib",
+   "tier": 3
+  },
+  {
+   "answer": "Axil",
+   "aliases": [
+    "Axillary bud",
+    "Leaf axil"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Terminal bud",
+   "aliases": [
+    "Apical bud",
+    "Apical meristem"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cambium",
+   "aliases": [
+    "Vascular cambium",
+    "Cork cambium"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pith",
+   "aliases": [
+    "Albedo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cortex",
+   "tier": 3
+  },
+  {
+   "answer": "Epidermis",
+   "aliases": [
+    "Upper epidermis",
+    "Lower epidermis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Guard cells",
+   "tier": 3
+  },
+  {
+   "answer": "Palisade layer",
+   "aliases": [
+    "Spongy layer",
+    "Mesophyll",
+    "Palisade cells",
+    "Palisade mesophyll",
+    "Spongy mesophyll"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Calyx",
+   "aliases": [
+    "Calyxes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Corolla",
+   "tier": 3
+  },
+  {
+   "answer": "Bract",
+   "tier": 3
+  },
+  {
+   "answer": "Spathe",
+   "aliases": [
+    "Spadix"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Catkin",
+   "tier": 3
+  },
+  {
+   "answer": "Cone",
+   "aliases": [
+    "Pine cone",
+    "Fir cone"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spore",
+   "aliases": [
+    "Spores"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Frond",
+   "tier": 3
+  },
+  {
+   "answer": "Needle",
+   "aliases": [
+    "Needles",
+    "Pine needles"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sap",
+   "tier": 3
+  },
+  {
+   "answer": "Resin",
+   "tier": 3
+  },
+  {
+   "answer": "Germ",
+   "tier": 3
+  },
+  {
+   "answer": "Husk",
+   "aliases": [
+    "Hull",
+    "Shell",
+    "Pod",
+    "Pods",
+    "Seed pod"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kernel",
+   "tier": 3
+  },
+  {
+   "answer": "Pit",
+   "aliases": [
+    "Stone",
+    "Pits"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rind",
+   "aliases": [
+    "Peel",
+    "Skin",
+    "Zest"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Flesh",
+   "aliases": [
+    "Pulp"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Core",
+   "aliases": [
+    "Apple core"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Heartwood",
+   "aliases": [
+    "Sapwood"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tree ring",
+   "aliases": [
+    "Growth ring",
+    "Rings",
+    "Annual rings"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Leaf scar",
+   "aliases": [
+    "Lenticel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ligule",
+   "aliases": [
+    "Stipule"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aerial root",
+   "aliases": [
+    "Prop root",
+    "Pneumatophore"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Haustorium",
+   "tier": 3
+  },
+  {
+   "answer": "Pappus",
+   "tier": 3
+  },
+  {
+   "answer": "Burr",
+   "aliases": [
+    "Bur"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Velamen",
+   "tier": 6,
+   "lore": "A spongy coat on the roots of many orchids that soaks up rain and dew from the air like blotting paper. It makes the roots look silvery white."
+  },
+  {
+   "answer": "Meristem",
+   "tier": 3,
+   "aliases": [
+    "Meristems"
+   ]
+  },
+  {
+   "answer": "Root cap",
+   "tier": 3
+  },
+  {
+   "answer": "Root tip",
+   "tier": 3
+  },
+  {
+   "answer": "Root nodule",
+   "tier": 3,
+   "aliases": [
+    "Nodules"
+   ]
+  },
+  {
+   "answer": "Lateral root",
+   "tier": 3
+  },
+  {
+   "answer": "Fibrous roots",
+   "tier": 3,
+   "aliases": [
+    "Fibrous root"
+   ]
+  },
+  {
+   "answer": "Adventitious root",
+   "tier": 3,
+   "aliases": [
+    "Adventitious roots"
+   ]
+  },
+  {
+   "answer": "Buttress root",
+   "tier": 3,
+   "aliases": [
+    "Buttress roots"
+   ]
+  },
+  {
+   "answer": "Storage root",
+   "tier": 3
+  },
+  {
+   "answer": "Tuberous root",
+   "tier": 3
+  },
+  {
+   "answer": "Rootstock",
+   "tier": 3
+  },
+  {
+   "answer": "Crown",
+   "tier": 3
+  },
+  {
+   "answer": "Canopy",
+   "tier": 3
+  },
+  {
+   "answer": "Limb",
+   "tier": 3
+  },
+  {
+   "answer": "Bough",
+   "tier": 3
+  },
+  {
+   "answer": "Sprig",
+   "tier": 3
+  },
+  {
+   "answer": "Spur",
+   "tier": 3
+  },
+  {
+   "answer": "Sucker",
+   "tier": 3,
+   "aliases": [
+    "Suckers"
+   ]
+  },
+  {
+   "answer": "Water shoot",
+   "tier": 3
+  },
+  {
+   "answer": "Offset",
+   "tier": 3
+  },
+  {
+   "answer": "Pup",
+   "tier": 3
+  },
+  {
+   "answer": "Bulbil",
+   "tier": 3
+  },
+  {
+   "answer": "Plantlet",
+   "tier": 3
+  },
+  {
+   "answer": "Cladode",
+   "tier": 3
+  },
+  {
+   "answer": "Phylloclade",
+   "tier": 3
+  },
+  {
+   "answer": "Scape",
+   "tier": 3
+  },
+  {
+   "answer": "Rachis",
+   "tier": 3
+  },
+  {
+   "answer": "Inflorescence",
+   "tier": 3
+  },
+  {
+   "answer": "Raceme",
+   "tier": 3
+  },
+  {
+   "answer": "Panicle",
+   "tier": 3
+  },
+  {
+   "answer": "Umbel",
+   "tier": 3
+  },
+  {
+   "answer": "Spike",
+   "tier": 3
+  },
+  {
+   "answer": "Spikelet",
+   "tier": 3
+  },
+  {
+   "answer": "Capitulum",
+   "tier": 3,
+   "aliases": [
+    "Flower head"
+   ]
+  },
+  {
+   "answer": "Disc florets",
+   "tier": 3,
+   "aliases": [
+    "Ray florets"
+   ]
+  },
+  {
+   "answer": "Cyme",
+   "tier": 3
+  },
+  {
+   "answer": "Corymb",
+   "tier": 3
+  },
+  {
+   "answer": "Tepal",
+   "tier": 3,
+   "aliases": [
+    "Tepals"
+   ]
+  },
+  {
+   "answer": "Perianth",
+   "tier": 3
+  },
+  {
+   "answer": "Hypanthium",
+   "tier": 3
+  },
+  {
+   "answer": "Nectar guide",
+   "tier": 3
+  },
+  {
+   "answer": "Anther sac",
+   "tier": 3
+  },
+  {
+   "answer": "Pollen sac",
+   "tier": 3
+  },
+  {
+   "answer": "Pollen tube",
+   "tier": 3
+  },
+  {
+   "answer": "Micropyle",
+   "tier": 3
+  },
+  {
+   "answer": "Funicle",
+   "tier": 3
+  },
+  {
+   "answer": "Placenta",
+   "tier": 3
+  },
+  {
+   "answer": "Locule",
+   "tier": 3
+  },
+  {
+   "answer": "Septum",
+   "tier": 3
+  },
+  {
+   "answer": "Hilum",
+   "tier": 3
+  },
+  {
+   "answer": "Radicle",
+   "tier": 3
+  },
+  {
+   "answer": "Plumule",
+   "tier": 3
+  },
+  {
+   "answer": "Hypocotyl",
+   "tier": 3
+  },
+  {
+   "answer": "Epicotyl",
+   "tier": 3
+  },
+  {
+   "answer": "Coleoptile",
+   "tier": 3
+  },
+  {
+   "answer": "Coleorhiza",
+   "tier": 3
+  },
+  {
+   "answer": "Scutellum",
+   "tier": 3
+  },
+  {
+   "answer": "Aleurone layer",
+   "tier": 3
+  },
+  {
+   "answer": "Bran",
+   "tier": 3
+  },
+  {
+   "answer": "Awn",
+   "tier": 3
+  },
+  {
+   "answer": "Glume",
+   "tier": 3
+  },
+  {
+   "answer": "Lemma",
+   "tier": 3
+  },
+  {
+   "answer": "Palea",
+   "tier": 3
+  },
+  {
+   "answer": "Chaff",
+   "tier": 3
+  },
+  {
+   "answer": "Ear",
+   "tier": 3,
+   "aliases": [
+    "Ear of corn",
+    "Cob"
+   ]
+  },
+  {
+   "answer": "Silk",
+   "tier": 3,
+   "aliases": [
+    "Corn silk"
+   ]
+  },
+  {
+   "answer": "Tassel",
+   "tier": 3
+  },
+  {
+   "answer": "Pericarp",
+   "tier": 3
+  },
+  {
+   "answer": "Exocarp",
+   "tier": 3
+  },
+  {
+   "answer": "Mesocarp",
+   "tier": 3
+  },
+  {
+   "answer": "Endocarp",
+   "tier": 3
+  },
+  {
+   "answer": "Aril",
+   "tier": 3
+  },
+  {
+   "answer": "Elaiosome",
+   "tier": 3
+  },
+  {
+   "answer": "Caruncle",
+   "tier": 3
+  },
+  {
+   "answer": "Samara",
+   "tier": 3,
+   "aliases": [
+    "Helicopter seed",
+    "Wing"
+   ]
+  },
+  {
+   "answer": "Achene",
+   "tier": 3
+  },
+  {
+   "answer": "Nut",
+   "tier": 3,
+   "aliases": [
+    "Nutshell"
+   ]
+  },
+  {
+   "answer": "Drupe",
+   "tier": 3
+  },
+  {
+   "answer": "Pome",
+   "tier": 3
+  },
+  {
+   "answer": "Legume",
+   "tier": 3
+  },
+  {
+   "answer": "Capsule",
+   "tier": 3
+  },
+  {
+   "answer": "Silique",
+   "tier": 3
+  },
+  {
+   "answer": "Follicle",
+   "tier": 3
+  },
+  {
+   "answer": "Caryopsis",
+   "tier": 3
+  },
+  {
+   "answer": "Hip",
+   "tier": 3,
+   "aliases": [
+    "Rose hip"
+   ]
+  },
+  {
+   "answer": "Flavedo",
+   "tier": 3
+  },
+  {
+   "answer": "Juice vesicles",
+   "tier": 3
+  },
+  {
+   "answer": "Cell wall",
+   "tier": 3
+  },
+  {
+   "answer": "Cellulose",
+   "tier": 3
+  },
+  {
+   "answer": "Lignin",
+   "tier": 3
+  },
+  {
+   "answer": "Vacuole",
+   "tier": 3
+  },
+  {
+   "answer": "Central vacuole",
+   "tier": 3
+  },
+  {
+   "answer": "Starch grain",
+   "tier": 3,
+   "aliases": [
+    "Starch"
+   ]
+  },
+  {
+   "answer": "Chromoplast",
+   "tier": 3
+  },
+  {
+   "answer": "Amyloplast",
+   "tier": 3
+  },
+  {
+   "answer": "Plasmodesmata",
+   "tier": 3
+  },
+  {
+   "answer": "Collenchyma",
+   "tier": 3
+  },
+  {
+   "answer": "Sclerenchyma",
+   "tier": 3
+  },
+  {
+   "answer": "Parenchyma",
+   "tier": 3
+  },
+  {
+   "answer": "Endodermis",
+   "tier": 3
+  },
+  {
+   "answer": "Casparian strip",
+   "tier": 3
+  },
+  {
+   "answer": "Pericycle",
+   "tier": 3
+  },
+  {
+   "answer": "Vascular bundle",
+   "tier": 3,
+   "aliases": [
+    "Vascular bundles"
+   ]
+  },
+  {
+   "answer": "Vascular tissue",
+   "tier": 3
+  },
+  {
+   "answer": "Ground tissue",
+   "tier": 3
+  },
+  {
+   "answer": "Dermal tissue",
+   "tier": 3
+  },
+  {
+   "answer": "Hypodermis",
+   "tier": 3
+  },
+  {
+   "answer": "Bundle sheath",
+   "tier": 3
+  },
+  {
+   "answer": "Cork",
+   "tier": 3
+  },
+  {
+   "answer": "Phellem",
+   "tier": 3
+  },
+  {
+   "answer": "Resin duct",
+   "tier": 3,
+   "aliases": [
+    "Resin canal"
+   ]
+  },
+  {
+   "answer": "Latex",
+   "tier": 3
+  },
+  {
+   "answer": "Gum",
+   "tier": 3
+  },
+  {
+   "answer": "Wax",
+   "tier": 3
+  },
+  {
+   "answer": "Trichome",
+   "tier": 3,
+   "aliases": [
+    "Trichomes",
+    "Leaf hairs",
+    "Hairs"
+   ]
+  },
+  {
+   "answer": "Glandular hairs",
+   "tier": 3
+  },
+  {
+   "answer": "Stinging hairs",
+   "tier": 3
+  },
+  {
+   "answer": "Aerenchyma",
+   "tier": 3
+  },
+  {
+   "answer": "Mycorrhiza",
+   "tier": 3,
+   "aliases": [
+    "Mycorrhizae"
+   ]
+  },
+  {
+   "answer": "Pseudobulb",
+   "tier": 3
+  },
+  {
+   "answer": "Keiki",
+   "tier": 3
+  },
+  {
+   "answer": "Climbing roots",
+   "tier": 3
+  },
+  {
+   "answer": "Holdfast",
+   "tier": 3
+  },
+  {
+   "answer": "Phyllode",
+   "tier": 3
+  },
+  {
+   "answer": "Ocrea",
+   "tier": 3
+  },
+  {
+   "answer": "Pulvinus",
+   "tier": 3
+  },
+  {
+   "answer": "Sheath",
+   "tier": 3,
+   "aliases": [
+    "Leaf sheath"
+   ]
+  },
+  {
+   "answer": "Auricle",
+   "tier": 3
+  },
+  {
+   "answer": "Leaf margin",
+   "tier": 3,
+   "aliases": [
+    "Margin"
+   ]
+  },
+  {
+   "answer": "Leaf tip",
+   "tier": 3,
+   "aliases": [
+    "Apex"
+   ]
+  },
+  {
+   "answer": "Leaf base",
+   "tier": 3
+  },
+  {
+   "answer": "Serration",
+   "tier": 3
+  },
+  {
+   "answer": "Lobe",
+   "tier": 3,
+   "aliases": [
+    "Lobes"
+   ]
+  },
+  {
+   "answer": "Sinus",
+   "tier": 3
+  },
+  {
+   "answer": "Petiolule",
+   "tier": 3
+  },
+  {
+   "answer": "Sapling",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More a plant product or kind than a part of one, but the deep lets it grow."
+    }
+   ]
+  },
+  {
+   "answer": "Clove",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More a plant product or kind than a part of one, but the deep lets it grow."
+    }
+   ]
+  },
+  {
+   "answer": "Garlic clove",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More a plant product or kind than a part of one, but the deep lets it grow."
+    }
+   ]
+  },
+  {
+   "answer": "Acorn",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More a plant product or kind than a part of one, but the deep lets it grow."
+    }
+   ]
+  },
+  {
+   "answer": "Conker",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More a plant product or kind than a part of one, but the deep lets it grow."
+    }
+   ]
+  },
+  {
+   "answer": "Gumnut",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More a plant product or kind than a part of one, but the deep lets it grow."
+    }
+   ]
+  },
+  {
+   "answer": "Wattle",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More a plant product or kind than a part of one, but the deep lets it grow."
+    }
+   ]
+  },
+  {
+   "answer": "Thistle down",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More a plant product or kind than a part of one, but the deep lets it grow."
+    }
+   ]
+  },
+  {
+   "answer": "Dandelion clock",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More a plant product or kind than a part of one, but the deep lets it grow."
+    }
+   ]
+  },
+  {
+   "answer": "Wood",
+   "tier": 3,
+   "aliases": [
+    "Timber"
+   ]
+  },
+  {
+   "answer": "Grain",
+   "tier": 3
+  },
+  {
+   "answer": "Wheat germ",
+   "tier": 3
+  },
+  {
+   "answer": "Flower spur",
+   "tier": 3
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Plant",
+   "aliases": [
+    "Plants",
+    "Tree",
+    "Bush",
+    "Shrub",
+    "Grass",
+    "Weed",
+    "Garden",
+    "Soil",
+    "Water",
+    "Sunlight"
+   ],
+   "reason": "Which part? The deep wants a name."
+  }
+ ],
+ "section": "Plants"
+}

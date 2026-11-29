@@ -1,0 +1,9 @@
+{
+  "id": "statistics",
+  "name": "Statistics",
+  "title": "The Census of the Drowned",
+  "blurb": "Data, graphs, averages, chance and the people who counted everything.",
+  "group": "Science",
+  "order": 13,
+  "asOf": "2026-11-30"
+}

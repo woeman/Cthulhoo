@@ -1,0 +1,48 @@
+id: biology-metamorphosis
+text: Name an animal that goes through metamorphosis as it grows up.
+flavor: The larvae that wash ashore after storms look like nothing at all. Nobody has waited to see what they become.
+rules: Any animal whose body changes form dramatically as it grows (complete or incomplete metamorphosis, or a larva that changes shape).
+section: Animals
+---
+1 Butterfly | Butterflies | Caterpillar | Caterpillars
+1 Frog | Frogs | Tadpole | Tadpoles
+1 Moth | Moths | Silkworm | Silk moth
+1 Beetle | Beetles | Ladybird | Ladybug | Ladybirds
+1 Bee | Bees | Honeybee | Wasp | Wasps
+1 Mosquito | Mosquitoes | Fly | Flies | Housefly | Maggot | Maggots
+2 Toad | Toads | Cane toad
+2 Dragonfly | Dragonflies | Damselfly | Damselflies | Nymph
+2 Ant | Ants
+2 Salamander | Salamanders | Newt | Newts
+2 Cicada | Cicadas
+2 Grasshopper | Grasshoppers | Locust | Locusts | Cricket | Crickets
+2 Flea | Fleas
+2 Cockroach | Cockroaches | Termite | Termites | Praying mantis | Mantis
+2 Jellyfish | Jellyfishes :: Jellyfish start as polyps and change into swimming medusae.
+2 Starfish | Sea star | Sea urchin | Sea urchins
+2 Crab | Crabs | Lobster | Lobsters | Prawn | Prawns | Shrimp | Barnacle | Barnacles
+2 Christmas beetle | Dung beetle | Weevil | Firefly | Fireflies
+2 Mealworm | Mealworms | Witchetty grub | Grubs | Grub | Larvae | Larva
+3 Eel | Eels | Glass eel | Elver
+3 Lamprey | Lampreys
+3 Sea squirt | Sea squirts | Tunicate | Ascidian
+3 Mayfly | Mayflies | Stonefly | Caddisfly | Caddis fly | Lacewing
+3 Ant lion | Antlion | Doodlebug
+3 Bogong moth | Emperor gum moth | Hawk moth | Atlas moth
+3 Monarch butterfly | Ulysses butterfly | Cairns birdwing | Wanderer butterfly
+3 Coral | Corals | Sea anemone | Polyp
+3 Sea slug | Nudibranch | Snail | Sea snail | Mussel | Oyster | Clam
+3 Bugs | Aphids | Stink bug | True bugs | Shield bug | Water boatman
+3 Sawfly | Sawflies | Spitfire grub
+3 Caecilian | Caecilians
+3 Tiger moth | Woolly bear | Processionary caterpillar
+3 Gall wasp | Fig wasp | Ichneumon wasp | Parasitoid wasp
+4 Leptocephalus | Leptocephali | Eel larva
+4 Sea cucumber | Brittle star | Feather star | Crinoid
+4 Horseshoe crab | Mantis shrimp | Copepod | Krill
+4 Hellbender | Olm | Mudpuppy | Siren
+4 Strepsiptera | Twisted-wing parasite | Scale insect | Mealybug
+5 Bot fly | Botfly | Tsetse fly | Hoverfly | Drone fly | Rat-tailed maggot
+6 Flounder | Flatfish | Sole | Halibut | Plaice | Turbot :: Young flounder swim upright like other fish, then one eye moves across the head as they turn to lie flat on the seabed.
+x Axolotl :: Axolotls famously don't metamorphose: they keep their gills and stay larva-like all their lives.
+x Human | Dog | Cat | Bird :: These grow bigger but keep the same basic body shape.

@@ -1,0 +1,1141 @@
+{
+ "id": "biology-wild-cats",
+ "text": "Name a species of wild cat.",
+ "category": "nature",
+ "flavor": "They see in the dark and walk without sound. We are not the only hunters of the night.",
+ "rules": "Any wild member of the cat family, big or small, living or extinct. Famous subspecies count too. Domestic breeds don't.",
+ "answers": [
+  {
+   "answer": "Lion",
+   "aliases": [
+    "African Lion",
+    "White Lion",
+    "Lioness",
+    "Panthera leo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tiger",
+   "aliases": [
+    "White Tiger",
+    "Tigress",
+    "Panthera tigris",
+    "Golden tiger",
+    "Tyger",
+    "Toger",
+    "Tiiger"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Leopard",
+   "aliases": [
+    "Panther",
+    "Black Panther",
+    "Black Leopard",
+    "Panthera pardus",
+    "Melanistic leopard",
+    "Leapord",
+    "Lepord",
+    "Pantha"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Black Panther"
+     ],
+     "line": "A black panther is a leopard or jaguar in a dark coat. Also a superhero. The deep counts the leopard."
+    }
+   ]
+  },
+  {
+   "answer": "Cheetah",
+   "aliases": [
+    "Acinonyx jubatus",
+    "Hunting leopard",
+    "Chita"
+   ],
+   "tier": 1,
+   "lore": "Cannot roar, but can chirp like a bird."
+  },
+  {
+   "answer": "Jaguar",
+   "aliases": [
+    "Black Jaguar",
+    "Panthera onca",
+    "Melanistic jaguar"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Puma",
+   "aliases": [
+    "Cougar",
+    "Mountain Lion",
+    "Catamount",
+    "Puma concolor",
+    "Pooma"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lynx",
+   "aliases": [
+    "Links"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snow Leopard",
+   "aliases": [
+    "Ounce",
+    "Irbis",
+    "Panthera uncia",
+    "Uncia uncia"
+   ],
+   "tier": 2,
+   "lore": "Cannot roar either. It makes a soft puffing 'chuff' instead."
+  },
+  {
+   "answer": "Bobcat",
+   "aliases": [
+    "Lynx rufus",
+    "Bay lynx",
+    "Red lynx"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ocelot",
+   "aliases": [
+    "Leopardus pardalis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Caracal",
+   "aliases": [
+    "Caracal caracal",
+    "Desert lynx",
+    "Persian lynx",
+    "African lynx"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clouded Leopard",
+   "aliases": [
+    "Neofelis nebulosa"
+   ],
+   "tier": 2,
+   "lore": "Has the longest canine teeth, for its size, of any living cat."
+  },
+  {
+   "answer": "Serval",
+   "aliases": [
+    "Leptailurus serval"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pallas's Cat",
+   "aliases": [
+    "Manul",
+    "Pallas cat",
+    "Otocolobus manul"
+   ],
+   "tier": 2,
+   "openSecret": true,
+   "lore": "The manul: a fluffy, furious cat of the Asian steppe whose round pupils give it a permanent glare."
+  },
+  {
+   "answer": "Wildcat",
+   "aliases": [
+    "Felis silvestris"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sand Cat",
+   "aliases": [
+    "Felis margarita",
+    "Sand dune cat",
+    "Desert cat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fishing Cat",
+   "aliases": [
+    "Prionailurus viverrinus"
+   ],
+   "tier": 3,
+   "lore": "Dives into water after fish, with partly webbed paws."
+  },
+  {
+   "answer": "Iberian Lynx",
+   "aliases": [
+    "Spanish Lynx",
+    "Pardel Lynx",
+    "Lynx pardinus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Canada Lynx",
+   "aliases": [
+    "Lynx canadensis",
+    "Canadian lynx"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eurasian Lynx",
+   "aliases": [
+    "Lynx lynx",
+    "European lynx",
+    "Northern lynx",
+    "Siberian lynx",
+    "Balkan lynx",
+    "Carpathian lynx"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Margay",
+   "aliases": [
+    "Leopardus wiedii",
+    "Tree ocelot"
+   ],
+   "tier": 3,
+   "lore": "Can run down trees head-first, turning its ankles like a squirrel."
+  },
+  {
+   "answer": "Jaguarundi",
+   "aliases": [
+    "Eyra",
+    "Herpailurus yagouaroundi",
+    "Puma yagouaroundi",
+    "Otter cat",
+    "Weasel cat"
+   ],
+   "tier": 3,
+   "lore": "Looks more like an otter than a cat."
+  },
+  {
+   "answer": "Black-footed Cat",
+   "aliases": [
+    "Small-spotted Cat",
+    "Felis nigripes",
+    "Anthill tiger"
+   ],
+   "tier": 3,
+   "lore": "Africa's smallest cat, and among the most successful hunters of any cat."
+  },
+  {
+   "answer": "Jungle Cat",
+   "aliases": [
+    "Swamp Cat",
+    "Reed Cat",
+    "Felis chaus",
+    "Swamp lynx"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Leopard Cat",
+   "aliases": [
+    "Asian Leopard Cat",
+    "Prionailurus bengalensis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Smilodon",
+   "aliases": [
+    "Sabre-toothed tiger",
+    "Saber-toothed tiger",
+    "Sabre-toothed cat",
+    "Sabretooth",
+    "Smilodon fatalis",
+    "Smilodon populator",
+    "Sabertooth cat"
+   ],
+   "tier": 3,
+   "lore": "Its sabre teeth grew almost 30 cm long.",
+   "lenient": [
+    {
+     "said": [
+      "Sabre-toothed tiger",
+      "Saber-toothed tiger"
+     ],
+     "line": "Not a tiger, and no relation. The teeth were real, though. The deep counts Smilodon."
+    }
+   ]
+  },
+  {
+   "answer": "Cave Lion",
+   "aliases": [
+    "Panthera spelaea",
+    "Eurasian cave lion",
+    "European cave lion"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "American Lion",
+   "aliases": [
+    "Panthera atrox",
+    "North American lion",
+    "American cave lion"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bengal Tiger",
+   "aliases": [
+    "Royal Bengal Tiger",
+    "Indian Tiger",
+    "Bengal",
+    "Panthera tigris tigris"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Siberian Tiger",
+   "aliases": [
+    "Amur Tiger",
+    "Korean Tiger",
+    "Manchurian Tiger",
+    "Ussuri Tiger",
+    "Siberian",
+    "Panthera tigris altaica"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Asiatic Lion",
+   "aliases": [
+    "Indian Lion",
+    "Persian Lion",
+    "Gir lion",
+    "Panthera leo persica"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Amur Leopard",
+   "aliases": [
+    "Far Eastern leopard",
+    "Manchurian leopard",
+    "Korean leopard",
+    "Panthera pardus orientalis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sumatran Tiger",
+   "aliases": [
+    "Panthera tigris sumatrae"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Scottish Wildcat",
+   "aliases": [
+    "Highland tiger"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "African Leopard",
+   "tier": 3
+  },
+  {
+   "answer": "Indian Leopard",
+   "tier": 3
+  },
+  {
+   "answer": "King Cheetah",
+   "aliases": [
+    "King cheetahs"
+   ],
+   "tier": 3,
+   "lore": "A cheetah with blotches and stripes for spots, from a rare recessive gene. First noticed in Zimbabwe in 1926."
+  },
+  {
+   "answer": "Rusty-spotted Cat",
+   "aliases": [
+    "Prionailurus rubiginosus"
+   ],
+   "tier": 4,
+   "lore": "The smallest wild cat, small enough to sit in your cupped hands."
+  },
+  {
+   "answer": "Flat-headed Cat",
+   "aliases": [
+    "Prionailurus planiceps"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Asian Golden Cat",
+   "aliases": [
+    "Temminck's Cat",
+    "Golden cat",
+    "Catopuma temminckii",
+    "Fire cat"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "African Golden Cat",
+   "aliases": [
+    "Caracal aurata",
+    "Profelis aurata"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Marbled Cat",
+   "aliases": [
+    "Pardofelis marmorata"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Geoffroy's Cat",
+   "aliases": [
+    "Leopardus geoffroyi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Oncilla",
+   "aliases": [
+    "Northern Tiger Cat",
+    "Tigrina",
+    "Little Spotted Cat",
+    "Leopardus tigrinus",
+    "Tiger cat"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pampas Cat",
+   "aliases": [
+    "Colocolo",
+    "Leopardus colocola"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bay Cat",
+   "aliases": [
+    "Bornean Bay Cat",
+    "Borneo Bay Cat",
+    "Catopuma badia",
+    "Bornean red cat",
+    "Bornean cat"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sunda Clouded Leopard",
+   "aliases": [
+    "Bornean Clouded Leopard",
+    "Neofelis diardi",
+    "Diard's cat"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Homotherium",
+   "aliases": [
+    "Scimitar cat",
+    "Scimitar-toothed cat",
+    "Homotherium serum",
+    "Homotherium latidens"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Caspian Tiger",
+   "aliases": [
+    "Hyrcanian tiger",
+    "Turanian tiger",
+    "Persian tiger",
+    "Panthera tigris virgata"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Barbary Lion",
+   "aliases": [
+    "Atlas Lion",
+    "North African lion",
+    "Nubian lion",
+    "Egyptian lion"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Javan Tiger",
+   "tier": 4
+  },
+  {
+   "answer": "Bali Tiger",
+   "aliases": [
+    "Balinese tiger"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Malayan Tiger",
+   "tier": 4
+  },
+  {
+   "answer": "Arabian Leopard",
+   "tier": 4
+  },
+  {
+   "answer": "Persian Leopard",
+   "aliases": [
+    "Caucasian leopard",
+    "Anatolian leopard",
+    "Iranian leopard"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "African Wildcat",
+   "aliases": [
+    "Felis lybica",
+    "Near Eastern wildcat"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "European Wildcat",
+   "tier": 4
+  },
+  {
+   "answer": "South China Tiger",
+   "aliases": [
+    "Amoy tiger",
+    "Chinese tiger",
+    "Panthera tigris amoyensis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Indochinese Tiger",
+   "aliases": [
+    "Corbett's tiger",
+    "Panthera tigris corbetti"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Florida Panther",
+   "aliases": [
+    "Puma concolor coryi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Asiatic Cheetah",
+   "aliases": [
+    "Iranian Cheetah",
+    "Indian cheetah",
+    "Persian cheetah"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dinofelis",
+   "tier": 4
+  },
+  {
+   "answer": "Javan Leopard",
+   "tier": 4
+  },
+  {
+   "answer": "Sri Lankan Leopard",
+   "aliases": [
+    "Ceylon leopard"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Saharan Cheetah",
+   "aliases": [
+    "Northwest African cheetah",
+    "Acinonyx jubatus hecki"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Masai Lion",
+   "aliases": [
+    "Maasai lion",
+    "East African lion"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tsavo Lion",
+   "tier": 4
+  },
+  {
+   "answer": "Eastern Cougar",
+   "aliases": [
+    "Eastern puma",
+    "Eastern mountain lion",
+    "Eastern panther"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Chinese Mountain Cat",
+   "aliases": [
+    "Felis bieti",
+    "Chinese desert cat"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sunda Leopard Cat",
+   "aliases": [
+    "Prionailurus javanensis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Southern Tiger Cat",
+   "aliases": [
+    "Leopardus guttulus",
+    "Southern oncilla"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Miracinonyx",
+   "aliases": [
+    "American Cheetah"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cape Lion",
+   "tier": 5
+  },
+  {
+   "answer": "Iriomote Cat",
+   "aliases": [
+    "Iriomote wildcat"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tsushima Leopard Cat",
+   "aliases": [
+    "Tsushima cat"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Asiatic Wildcat",
+   "aliases": [
+    "Asian wildcat",
+    "Indian desert cat",
+    "Steppe wildcat",
+    "Steppe cat"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Xenosmilus",
+   "tier": 5
+  },
+  {
+   "answer": "Megantereon",
+   "tier": 5
+  },
+  {
+   "answer": "Machairodus",
+   "tier": 5
+  },
+  {
+   "answer": "European Jaguar",
+   "aliases": [
+    "Panthera gombaszoegensis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Proailurus",
+   "tier": 5
+  },
+  {
+   "answer": "Pseudaelurus",
+   "tier": 5
+  },
+  {
+   "answer": "Amphimachairodus",
+   "tier": 5
+  },
+  {
+   "answer": "Ngandong Tiger",
+   "aliases": [
+    "Panthera tigris soloensis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Panthera blytheae",
+   "tier": 5
+  },
+  {
+   "answer": "Issoire Lynx",
+   "aliases": [
+    "Lynx issiodorensis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Northeast African Cheetah",
+   "aliases": [
+    "Sudan cheetah",
+    "Acinonyx jubatus soemmeringii"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Southeast African Cheetah",
+   "aliases": [
+    "South African cheetah"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Giant Cheetah",
+   "aliases": [
+    "Acinonyx pardinensis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Transvaal Lion",
+   "aliases": [
+    "Southeast African lion",
+    "Kruger lion"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Katanga Lion",
+   "aliases": [
+    "Southwest African lion",
+    "Angolan lion",
+    "Kalahari lion"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "West African Lion",
+   "aliases": [
+    "Senegal lion"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ethiopian Lion",
+   "aliases": [
+    "Addis Ababa lion",
+    "Abyssinian lion"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Congo Lion",
+   "aliases": [
+    "Northeast Congo lion",
+    "Central African lion"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mosbach Lion",
+   "aliases": [
+    "Panthera fossilis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Indochinese Leopard",
+   "aliases": [
+    "Panthera pardus delacouri"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "North Chinese Leopard",
+   "aliases": [
+    "North China leopard",
+    "Panthera pardus japonensis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zanzibar Leopard",
+   "tier": 5
+  },
+  {
+   "answer": "Pantanal Cat",
+   "aliases": [
+    "Leopardus braccatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Caucasian Wildcat",
+   "tier": 5
+  },
+  {
+   "answer": "Southern African Wildcat",
+   "aliases": [
+    "Felis lybica cafra"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Corsican Cat-fox",
+   "aliases": [
+    "Ghjattu-volpe",
+    "Cat-fox",
+    "Corsican wildcat"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Amur Leopard Cat",
+   "tier": 5
+  },
+  {
+   "answer": "Martelli's Cat",
+   "aliases": [
+    "Felis lunensis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Owen's Panther",
+   "aliases": [
+    "Puma pardoides"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Longdan Tiger",
+   "aliases": [
+    "Panthera zdanskyi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Trinil Tiger",
+   "aliases": [
+    "Panthera tigris trinilensis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Metailurus",
+   "tier": 5
+  },
+  {
+   "answer": "Paramachairodus",
+   "tier": 5
+  },
+  {
+   "answer": "Promegantereon",
+   "tier": 5
+  },
+  {
+   "answer": "Nimravides",
+   "tier": 5
+  },
+  {
+   "answer": "Lokotunjailurus",
+   "tier": 5
+  },
+  {
+   "answer": "Adelphailurus",
+   "tier": 5
+  },
+  {
+   "answer": "Rhizosmilodon",
+   "tier": 5
+  },
+  {
+   "answer": "Yoshi",
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A real fossil cat, despite sharing a name with a green dinosaur who eats everything. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Styriofelis",
+   "tier": 5
+  },
+  {
+   "answer": "Miopanthera",
+   "tier": 5
+  },
+  {
+   "answer": "Andean Mountain Cat",
+   "aliases": [
+    "Andean Cat",
+    "Leopardus jacobita"
+   ],
+   "tier": 6,
+   "lore": "One of the rarest cats on Earth, living high in the Andes where few people have ever seen one."
+  },
+  {
+   "answer": "Kodkod",
+   "aliases": [
+    "Guiña",
+    "Guigna",
+    "Leopardus guigna"
+   ],
+   "tier": 6,
+   "lore": "The smallest cat in the Americas, hiding in the forests of Chile and Argentina."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Liger",
+   "aliases": [
+    "Tigon",
+    "Tiglon",
+    "Litigon",
+    "Tiliger"
+   ],
+   "reason": "A lion-tiger hybrid, born only in captivity."
+  },
+  {
+   "answer": "Hyena",
+   "reason": "Not a cat, though closer to cats than to dogs."
+  },
+  {
+   "answer": "Fossa",
+   "reason": "A Madagascan predator that looks like a cat but isn't one."
+  },
+  {
+   "answer": "Civet",
+   "aliases": [
+    "Genet",
+    "Binturong",
+    "Linsang",
+    "Palm civet",
+    "African civet",
+    "Mongoose",
+    "Ringtail",
+    "Ringtail cat",
+    "Cacomistle",
+    "Bearcat",
+    "Meerkat",
+    "Meercat",
+    "Polecat"
+   ],
+   "reason": "Cat-like, but not a cat."
+  },
+  {
+   "answer": "Sphynx",
+   "aliases": [
+    "Siamese",
+    "Persian",
+    "Maine Coon",
+    "Savannah",
+    "Tabby",
+    "Ragdoll",
+    "British Shorthair",
+    "Russian Blue",
+    "Scottish Fold",
+    "Abyssinian",
+    "Burmese",
+    "Birman",
+    "Norwegian Forest Cat",
+    "Exotic Shorthair",
+    "Devon Rex",
+    "Cornish Rex",
+    "Himalayan",
+    "American Shorthair",
+    "Oriental Shorthair",
+    "Turkish Van",
+    "Turkish Angora",
+    "Bombay",
+    "Egyptian Mau",
+    "Ragamuffin",
+    "Somali",
+    "Balinese",
+    "Tonkinese",
+    "Ocicat",
+    "Chartreux",
+    "Singapura",
+    "Korat",
+    "Japanese Bobtail",
+    "American Curl",
+    "Selkirk Rex",
+    "LaPerm",
+    "Munchkin",
+    "Havana Brown",
+    "Snowshoe",
+    "Burmilla",
+    "Nebelung",
+    "Toyger",
+    "Chausie",
+    "Pixie-bob",
+    "American Bobtail",
+    "Kurilian Bobtail",
+    "Peterbald",
+    "Donskoy",
+    "British Longhair",
+    "Cymric",
+    "Javanese",
+    "Colorpoint Shorthair",
+    "Oriental Longhair",
+    "Serengeti",
+    "Highlander",
+    "Minskin",
+    "Bambino",
+    "Dwelf",
+    "Ukrainian Levkoy",
+    "Australian Mist",
+    "Asian",
+    "Tiffanie",
+    "European Shorthair",
+    "Exotic Longhair",
+    "Scottish Straight",
+    "Neva Masquerade",
+    "American Wirehair",
+    "Minuet",
+    "German Rex",
+    "Chantilly-Tiffany",
+    "Thai",
+    "Arabian Mau",
+    "Aegean",
+    "Cyprus",
+    "Brazilian Shorthair",
+    "Ural Rex",
+    "Sokoke",
+    "Ojos Azules",
+    "Mekong Bobtail",
+    "York Chocolate",
+    "Bohemian Rex",
+    "Tennessee Rex",
+    "Kinkalow",
+    "Lambkin",
+    "Skookum",
+    "Safari",
+    "Mandalay",
+    "Raas",
+    "Toybob",
+    "Suphalak",
+    "Sam Sawet",
+    "Foldex",
+    "Kanaani",
+    "Anatolian",
+    "Ussuri",
+    "Seychellois",
+    "Dragon Li",
+    "Karelian Bobtail",
+    "Lykoi",
+    "Khao Manee",
+    "Bengal cat",
+    "Bengal kitten"
+   ],
+   "reason": "A domestic breed, not a wild cat."
+  },
+  {
+   "answer": "Thylacine",
+   "aliases": [
+    "Tasmanian Tiger",
+    "Thylacosmilus",
+    "Marsupial lion",
+    "Thylacoleo",
+    "Tiger quoll",
+    "Native cat"
+   ],
+   "reason": "A marsupial, not a cat."
+  },
+  {
+   "answer": "Wampus cat",
+   "reason": "A cat of Appalachian folklore. Unconfirmed."
+  },
+  {
+   "answer": "Panthera",
+   "reason": "A genus: lions, tigers, leopards, jaguars and snow leopards. Name one."
+  },
+  {
+   "answer": "Kellas Cat",
+   "reason": "A Highland hybrid of a housecat and a native cat, not a species."
+  },
+  {
+   "answer": "Cat",
+   "reason": "The whole family. Name one kind of wild cat."
+  },
+  {
+   "answer": "Big cat",
+   "reason": "A whole group: lions, tigers and the rest. Name one."
+  },
+  {
+   "answer": "Domestic cat",
+   "aliases": [
+    "House cat",
+    "Pet cat",
+    "Moggy",
+    "Moggie",
+    "Felis catus",
+    "Kitten",
+    "Tomcat"
+   ],
+   "reason": "Tame, not wild. Name a wild one."
+  },
+  {
+   "answer": "Feral cat",
+   "reason": "A house cat gone wild, not a wild species."
+  },
+  {
+   "answer": "Sea lion",
+   "reason": "A seal, not a cat."
+  },
+  {
+   "answer": "Leopon",
+   "aliases": [
+    "Jaglion",
+    "Pumapard",
+    "Jagulep"
+   ],
+   "reason": "A hybrid, born only in captivity."
+  },
+  {
+   "answer": "Barbourofelis",
+   "aliases": [
+    "Hoplophoneus",
+    "Nimravus",
+    "Dinictis",
+    "Eusmilus",
+    "Nimravid",
+    "False sabre-toothed cat"
+   ],
+   "reason": "A false sabre-tooth: cat-like, but from a different family."
+  }
+ ],
+ "section": "Animals"
+}

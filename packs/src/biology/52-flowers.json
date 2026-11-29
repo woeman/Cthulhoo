@@ -1,0 +1,4927 @@
+{
+ "id": "biology-flowers",
+ "text": "Name a flower.",
+ "category": "nature",
+ "flavor": "They open at dawn, they close at dusk, and they turn to watch you as you pass.",
+ "rules": "Any plant grown or known for its flowers, garden or wild, as a group or a single kind, blossoming trees and shrubs included. Vegetables don't count, even those that are really flower buds.",
+ "answers": [
+  {
+   "answer": "Rose",
+   "aliases": [
+    "Roses",
+    "Gulab",
+    "Red rose",
+    "White rose",
+    "Yellow rose",
+    "Pink rose",
+    "Rose flower",
+    "Rose bush",
+    "Rosa",
+    "Tea rose",
+    "Hybrid tea",
+    "Hybrid tea rose",
+    "Floribunda",
+    "Climbing rose",
+    "Rambling rose",
+    "Rambler rose",
+    "Peace rose",
+    "Shrub rose",
+    "Miniature rose",
+    "Blue rose",
+    "Black rose",
+    "Rosebud"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Hybrid tea"
+     ],
+     "line": "Not a tea, and not for drinking. A kind of rose. Counted."
+    },
+    {
+     "said": [
+      "Rosebud"
+     ],
+     "line": "A rose that hasn't bothered opening yet. Or a sled. The deep counts the rose."
+    }
+   ]
+  },
+  {
+   "answer": "Tulip",
+   "aliases": [
+    "Tulips",
+    "Tulip flower"
+   ],
+   "tier": 1,
+   "lore": "During the Dutch tulip mania of 1637, a single rare bulb is said to have sold for more than a house."
+  },
+  {
+   "answer": "Daisy",
+   "aliases": [
+    "Common daisy",
+    "English daisy",
+    "Lawn daisy",
+    "Bellis",
+    "Daisy flower"
+   ],
+   "tier": 1,
+   "lore": "Its name comes from 'day's eye', because it opens at dawn and closes at dusk."
+  },
+  {
+   "answer": "Sunflower",
+   "aliases": [
+    "Surajmukhi",
+    "Helianthus"
+   ],
+   "tier": 1,
+   "lore": "Young flower heads follow the sun across the sky. Once grown, they settle facing east."
+  },
+  {
+   "answer": "Daffodil",
+   "aliases": [
+    "Daffs",
+    "Daffodil flower"
+   ],
+   "tier": 1,
+   "lore": "The national flower of Wales, worn on St David's Day."
+  },
+  {
+   "answer": "Lily",
+   "aliases": [
+    "Lilies",
+    "Lilium",
+    "Lily flower",
+    "Asiatic lily",
+    "Oriental lily",
+    "Casa Blanca lily",
+    "Trumpet lily",
+    "Orange lily",
+    "White lily"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Orchid",
+   "aliases": [
+    "Orchid flower",
+    "Orkid",
+    "Orchidaceae",
+    "Black orchid"
+   ],
+   "tier": 1,
+   "lore": "One of the largest families of flowering plants, with around 28,000 species."
+  },
+  {
+   "answer": "Carnation",
+   "aliases": [
+    "Carnation flower",
+    "Green carnation",
+    "Red carnation",
+    "White carnation",
+    "Pink carnation"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Poppy",
+   "aliases": [
+    "Red poppy",
+    "Poppies",
+    "Poppy flower",
+    "Papaver"
+   ],
+   "tier": 1,
+   "lore": "Bloomed across the battlefields of Flanders during the First World War, and became a symbol of remembrance."
+  },
+  {
+   "answer": "Lavender",
+   "aliases": [
+    "English lavender",
+    "French lavender",
+    "Lavandula",
+    "Lavender flower"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bluebell",
+   "aliases": [
+    "Common bluebell",
+    "English bluebell",
+    "Wild hyacinth",
+    "Spanish bluebell",
+    "Bluebell flower"
+   ],
+   "tier": 1,
+   "lore": "About half of the world's bluebells grow in Britain."
+  },
+  {
+   "answer": "Marigold",
+   "aliases": [
+    "French marigold",
+    "African marigold",
+    "Genda",
+    "Cempasuchil",
+    "Tagetes",
+    "Marigold flower",
+    "Flor de muerto"
+   ],
+   "tier": 1,
+   "lore": "In Mexico, its orange petals are said to guide the dead home on the Day of the Dead."
+  },
+  {
+   "answer": "Iris",
+   "aliases": [
+    "Iris flower"
+   ],
+   "tier": 1,
+   "lore": "Named after the Greek goddess of the rainbow."
+  },
+  {
+   "answer": "Dandelion",
+   "aliases": [
+    "Taraxacum",
+    "Dandelion flower"
+   ],
+   "tier": 1,
+   "lore": "Its name comes from the French 'dent de lion', lion's tooth, after its jagged leaves."
+  },
+  {
+   "answer": "Buttercup",
+   "aliases": [
+    "Meadow buttercup",
+    "Creeping buttercup",
+    "Buttercup flower"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Violet",
+   "aliases": [
+    "Violet flower"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pansy",
+   "aliases": [
+    "Pansies",
+    "Pansy flower"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chrysanthemum",
+   "aliases": [
+    "Mum",
+    "Mums",
+    "Chrysanth",
+    "Chrysanthemum flower",
+    "Mum flower",
+    "Kiku",
+    "Chrysanthemum morifolium"
+   ],
+   "tier": 2,
+   "lore": "A symbol of Japan's emperor, whose seat is called the Chrysanthemum Throne.",
+   "lenient": [
+    {
+     "said": [
+      "Mums",
+      "Mum flower"
+     ],
+     "line": "Short for chrysanthemum, which is fair, given the spelling. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Hyacinth",
+   "aliases": [
+    "Hyacinth flower"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lotus",
+   "aliases": [
+    "Sacred lotus",
+    "Indian lotus",
+    "Kamal",
+    "Nelumbo",
+    "Lotus flower"
+   ],
+   "tier": 2,
+   "lore": "A seed of the sacred lotus has sprouted after some 1,300 years in the ground."
+  },
+  {
+   "answer": "Jasmine",
+   "aliases": [
+    "Jasmin",
+    "Jessamine",
+    "Chameli",
+    "Common jasmine",
+    "Jasmine flower",
+    "Jasminum"
+   ],
+   "tier": 2,
+   "lore": "Jasmine tea is scented by laying fresh jasmine flowers among the tea leaves."
+  },
+  {
+   "answer": "Hibiscus",
+   "aliases": [
+    "Gudhal",
+    "Rose mallow",
+    "Chinese hibiscus",
+    "Hibiscus flower",
+    "Bunga raya",
+    "China rose",
+    "Hibiscus rosa-sinensis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peony",
+   "aliases": [
+    "Paeony",
+    "Paeonia",
+    "Peony flower",
+    "Tree peony",
+    "Mudan",
+    "Moutan",
+    "Peonie",
+    "Paeonia suffruticosa"
+   ],
+   "tier": 2,
+   "lore": "Named after Paeon, physician to the Greek gods."
+  },
+  {
+   "answer": "Geranium",
+   "aliases": [
+    "Pelargonium",
+    "Geranium flower"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Begonia",
+   "aliases": [
+    "Begonia flower"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Petunia",
+   "aliases": [
+    "Petunia flower"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Primrose",
+   "aliases": [
+    "Common primrose",
+    "Primrose flower"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snowdrop",
+   "aliases": [
+    "Galanthus",
+    "Snowdrop flower"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crocus",
+   "aliases": [
+    "Croci",
+    "Crocus flower"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Forget-me-not",
+   "aliases": [
+    "Myosotis",
+    "Forget-me-not flower"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Foxglove",
+   "aliases": [
+    "Digitalis",
+    "Foxglove flower"
+   ],
+   "tier": 2,
+   "lore": "The source of digitalis, a heart medicine, and poisonous to eat."
+  },
+  {
+   "answer": "Magnolia",
+   "aliases": [
+    "Magnolia flower"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lilac",
+   "aliases": [
+    "Common lilac",
+    "Syringa",
+    "Lilac flower"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hydrangea",
+   "aliases": [
+    "Hortensia",
+    "Hydrangea flower",
+    "Ajisai"
+   ],
+   "tier": 2,
+   "lore": "Many turn blue in acid soil and pink in alkaline soil."
+  },
+  {
+   "answer": "Azalea",
+   "aliases": [
+    "Azalea flower"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dahlia",
+   "aliases": [
+    "Dahlia flower"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fuchsia",
+   "aliases": [
+    "Fuschia",
+    "Fushia",
+    "Fuchsia flower"
+   ],
+   "tier": 2,
+   "lore": "The colour is named after the flower, and the flower after the botanist Leonhart Fuchs."
+  },
+  {
+   "answer": "Cherry Blossom",
+   "aliases": [
+    "Sakura",
+    "Japanese cherry",
+    "Blossom",
+    "Spring blossom"
+   ],
+   "tier": 2,
+   "lore": "Washington's famous cherry trees were a gift from the city of Tokyo in 1912."
+  },
+  {
+   "answer": "Lily of the Valley",
+   "aliases": [
+    "May lily",
+    "Convallaria",
+    "Lily of the Valley flower"
+   ],
+   "tier": 2,
+   "lore": "A favourite of royal wedding bouquets, and poisonous in every part."
+  },
+  {
+   "answer": "Sweet Pea",
+   "aliases": [
+    "Lathyrus",
+    "Sweet Pea flower"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snapdragon",
+   "aliases": [
+    "Antirrhinum",
+    "Snapdragon flower"
+   ],
+   "tier": 2,
+   "lore": "Squeeze the sides of the flower and its 'jaws' open and shut."
+  },
+  {
+   "answer": "Water Lily",
+   "aliases": [
+    "Nymphaea",
+    "Water Lily flower",
+    "Pond lily",
+    "Shapla",
+    "Nuphar",
+    "Spatterdock"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Edelweiss",
+   "aliases": [
+    "Edelweiss flower"
+   ],
+   "tier": 2,
+   "openSecret": true,
+   "lore": "A real Alpine flower, though the song from The Sound of Music was written for the show, not a folk tune."
+  },
+  {
+   "answer": "Tiger Lily",
+   "aliases": [
+    "Tiger Lily flower"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Honeysuckle",
+   "aliases": [
+    "Woodbine",
+    "Lonicera",
+    "Honeysuckle flower"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Heather",
+   "aliases": [
+    "Ling",
+    "Calluna",
+    "Scottish heather",
+    "Heather flower"
+   ],
+   "tier": 2,
+   "lore": "White heather is said to bring good luck."
+  },
+  {
+   "answer": "Thistle",
+   "aliases": [
+    "Scottish thistle",
+    "Spear thistle",
+    "Thistle flower"
+   ],
+   "tier": 2,
+   "lore": "Legend says a Norse raider trod on one barefoot and cried out, warning the Scots, which is why it became Scotland's emblem."
+  },
+  {
+   "answer": "Bird of Paradise",
+   "aliases": [
+    "Strelitzia",
+    "Crane flower",
+    "Bird of Paradise flower"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Narcissus",
+   "aliases": [
+    "Narcissi",
+    "Paperwhite",
+    "Jonquil",
+    "Narcissus flower",
+    "Chinese sacred lily"
+   ],
+   "tier": 2,
+   "lore": "Named, in Greek myth, after a youth who fell in love with his own reflection."
+  },
+  {
+   "answer": "Cornflower",
+   "aliases": [
+    "Bachelor's button",
+    "Bachelor's buttons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gardenia",
+   "aliases": [
+    "Cape jasmine",
+    "Gardenia flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gerbera",
+   "aliases": [
+    "Gerbera daisy",
+    "Barberton daisy",
+    "Gerbera flower",
+    "Transvaal daisy",
+    "Gerbera jamesonii"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Freesia",
+   "aliases": [
+    "Freesia flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gladiolus",
+   "aliases": [
+    "Gladioli",
+    "Gladiola",
+    "Sword lily",
+    "Gladiolus flower",
+    "Glads",
+    "Glad",
+    "Gladdies",
+    "Gladdie"
+   ],
+   "tier": 3,
+   "lore": "Named from the Latin for a small sword, after its blade-shaped leaves."
+  },
+  {
+   "answer": "Aster",
+   "aliases": [
+    "Aster flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zinnia",
+   "aliases": [
+    "Zinnia flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cosmos",
+   "aliases": [
+    "Cosmos flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nasturtium",
+   "aliases": [
+    "Indian cress",
+    "Tropaeolum",
+    "Nasturtium flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sweet William",
+   "aliases": [
+    "Dianthus barbatus",
+    "Sweet William flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wallflower",
+   "aliases": [
+    "Erysimum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lupin",
+   "aliases": [
+    "Lupine",
+    "Lupin flower",
+    "Lupinus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Delphinium",
+   "aliases": [
+    "Delphinium flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hollyhock",
+   "aliases": [
+    "Alcea",
+    "Hollyhock flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Larkspur",
+   "aliases": [
+    "Consolida",
+    "Larkspur flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anemone",
+   "aliases": [
+    "Windflower",
+    "Anemone flower",
+    "Anenome",
+    "Anemonie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ranunculus",
+   "aliases": [
+    "Persian buttercup",
+    "Ranunculus flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Clematis",
+   "aliases": [
+    "Clematis flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bougainvillea",
+   "aliases": [
+    "Bougainvillaea",
+    "Paper flower",
+    "Bougainvillea flower"
+   ],
+   "tier": 3,
+   "lore": "Its bright 'petals' are really papery leaves around three tiny white flowers."
+  },
+  {
+   "answer": "Poinsettia",
+   "aliases": [
+    "Christmas star",
+    "Euphorbia pulcherrima",
+    "Poinsettia flower"
+   ],
+   "tier": 3,
+   "lore": "Its red 'petals' are really leaves. The true flowers are the tiny yellow buds in the middle."
+  },
+  {
+   "answer": "Amaryllis",
+   "aliases": [
+    "Hippeastrum",
+    "Amaryllis flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Camellia",
+   "aliases": [
+    "Camelia",
+    "Camellia flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rhododendron",
+   "aliases": [
+    "Rhododendron flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wisteria",
+   "aliases": [
+    "Wistaria",
+    "Wisteria flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Morning Glory",
+   "aliases": [
+    "Ipomoea",
+    "Morning Glory flower",
+    "Asagao"
+   ],
+   "tier": 3,
+   "lore": "Its flowers open at dawn and wilt by the afternoon."
+  },
+  {
+   "answer": "Clover",
+   "aliases": [
+    "Red clover",
+    "White clover",
+    "Clover flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gorse",
+   "aliases": [
+    "Furze",
+    "Whin",
+    "Gorse flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cowslip",
+   "aliases": [
+    "Cowslip flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Corn Poppy",
+   "aliases": [
+    "Field poppy",
+    "Common poppy",
+    "Flanders poppy",
+    "Remembrance poppy",
+    "Corn Poppy flower",
+    "Anzac poppy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Opium Poppy",
+   "aliases": [
+    "Breadseed poppy",
+    "Opium Poppy flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "California Poppy",
+   "aliases": [
+    "Californian poppy",
+    "Golden poppy",
+    "Eschscholzia",
+    "California Poppy flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oxeye Daisy",
+   "aliases": [
+    "Moon daisy",
+    "Marguerite",
+    "Dog daisy",
+    "Oxeye Daisy flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shasta Daisy",
+   "aliases": [
+    "Shasta Daisy flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Michaelmas Daisy",
+   "aliases": [
+    "New York aster",
+    "Michaelmas Daisy flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "African Daisy",
+   "aliases": [
+    "Osteospermum",
+    "Cape daisy",
+    "African Daisy flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "African Violet",
+   "aliases": [
+    "Saintpaulia",
+    "African Violet flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Viola",
+   "aliases": [
+    "Viola flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Calla Lily",
+   "aliases": [
+    "Calla",
+    "Arum lily",
+    "Zantedeschia",
+    "Calla Lily flower",
+    "Arum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Peace Lily",
+   "aliases": [
+    "Spathiphyllum",
+    "Peace Lily flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stargazer Lily",
+   "aliases": [
+    "Stargazer",
+    "Stargazer Lily flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Day Lily",
+   "aliases": [
+    "Hemerocallis",
+    "Day Lily flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Busy Lizzie",
+   "aliases": [
+    "Impatiens",
+    "Busy Lizzy",
+    "Balsam",
+    "Busy Lizzie flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cyclamen",
+   "aliases": [
+    "Sowbread",
+    "Cyclamen flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Primula",
+   "aliases": [
+    "Primula flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Polyanthus",
+   "aliases": [
+    "Polyanthus flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stock",
+   "aliases": [
+    "Stocks",
+    "Gillyflower",
+    "Matthiola",
+    "Stock flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alstroemeria",
+   "aliases": [
+    "Peruvian lily",
+    "Lily of the Incas",
+    "Alstroemeria flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Agapanthus",
+   "aliases": [
+    "African lily",
+    "Lily of the Nile",
+    "Agapanthus flower",
+    "Aggies",
+    "Aggie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Allium",
+   "aliases": [
+    "Ornamental onion",
+    "Allium flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Red Hot Poker",
+   "aliases": [
+    "Kniphofia",
+    "Torch lily",
+    "Red Hot Poker flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Protea",
+   "aliases": [
+    "Sugarbush",
+    "Protea flower"
+   ],
+   "tier": 3,
+   "lore": "Named after Proteus, the shape-shifting Greek god, because proteas vary so much."
+  },
+  {
+   "answer": "Waratah",
+   "aliases": [
+    "Telopea",
+    "Waratah flower"
+   ],
+   "tier": 3,
+   "lore": "The emblem of New South Wales. Its name comes from the Eora people of Sydney."
+  },
+  {
+   "answer": "Kangaroo Paw",
+   "aliases": [
+    "Anigozanthos",
+    "Kangaroo Paw flower",
+    "Red and green kangaroo paw"
+   ],
+   "tier": 3,
+   "lore": "The emblem of Western Australia, with furry flowers shaped like a kangaroo's paw."
+  },
+  {
+   "answer": "Frangipani",
+   "aliases": [
+    "Plumeria",
+    "Temple tree",
+    "Dok champa",
+    "Frangipani flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jacaranda",
+   "aliases": [
+    "Jacaranda flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wattle",
+   "aliases": [
+    "Golden wattle",
+    "Mimosa",
+    "Wattle flower",
+    "Silver wattle",
+    "Acacia dealbata",
+    "Acacia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bottlebrush",
+   "aliases": [
+    "Callistemon",
+    "Bottlebrush flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Passionflower",
+   "aliases": [
+    "Passiflora",
+    "Passionfruit flower",
+    "Maypop"
+   ],
+   "tier": 3,
+   "lore": "Named by missionaries who saw the story of the Crucifixion in its parts."
+  },
+  {
+   "answer": "Gentian",
+   "aliases": [
+    "Gentiana",
+    "Gentian flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hellebore",
+   "aliases": [
+    "Christmas rose",
+    "Lenten rose",
+    "Helleborus",
+    "Hellebore flower",
+    "Winter rose"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lisianthus",
+   "aliases": [
+    "Eustoma",
+    "Prairie gentian",
+    "Lisianthus flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gypsophila",
+   "aliases": [
+    "Baby's breath",
+    "Gypsophila flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Statice",
+   "aliases": [
+    "Sea lavender",
+    "Limonium",
+    "Statice flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Scabious",
+   "aliases": [
+    "Pincushion flower",
+    "Scabiosa",
+    "Scabious flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Phlox",
+   "aliases": [
+    "Phlox flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Verbena",
+   "aliases": [
+    "Vervain",
+    "Verbena flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Salvia",
+   "aliases": [
+    "Sage",
+    "Ornamental sage",
+    "Salvia flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lobelia",
+   "aliases": [
+    "Lobelia flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alyssum",
+   "aliases": [
+    "Sweet alyssum",
+    "Alyssum flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aubrieta",
+   "aliases": [
+    "Aubretia",
+    "Aubrietia",
+    "Rock cress",
+    "Aubrieta flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Calendula",
+   "aliases": [
+    "Pot marigold",
+    "English marigold",
+    "Calendula flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coneflower",
+   "aliases": [
+    "Echinacea",
+    "Purple coneflower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Black-eyed Susan",
+   "aliases": [
+    "Rudbeckia",
+    "Black-eyed Susan flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Goldenrod",
+   "aliases": [
+    "Solidago",
+    "Goldenrod flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bluebonnet",
+   "aliases": [
+    "Texas bluebonnet",
+    "Bluebonnet flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Columbine",
+   "aliases": [
+    "Aquilegia",
+    "Granny's bonnet",
+    "Columbine flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bleeding Heart",
+   "aliases": [
+    "Dicentra",
+    "Lady in the bath",
+    "Bleeding Heart flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yarrow",
+   "aliases": [
+    "Achillea",
+    "Milfoil",
+    "Yarrow flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chamomile",
+   "aliases": [
+    "Camomile",
+    "Roman chamomile",
+    "German chamomile",
+    "Chamomile flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Elderflower",
+   "aliases": [
+    "Elder"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Meadowsweet",
+   "aliases": [
+    "Meadowsweet flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cow Parsley",
+   "aliases": [
+    "Queen Anne's lace",
+    "Wild chervil",
+    "Cow Parsley flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Red Campion",
+   "aliases": [
+    "Red Campion flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Speedwell",
+   "aliases": [
+    "Veronica",
+    "Germander speedwell",
+    "Speedwell flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Harebell",
+   "aliases": [
+    "Scottish bluebell",
+    "Bluebell of Scotland",
+    "Harebell flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Celandine",
+   "aliases": [
+    "Lesser celandine",
+    "Greater celandine",
+    "Celandine flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wood Anemone",
+   "aliases": [
+    "Wood Anemone flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bee Orchid",
+   "aliases": [
+    "Bee Orchid flower"
+   ],
+   "tier": 3,
+   "lore": "Its flower looks like a bee, to lure in male bees, though in Britain it mostly pollinates itself."
+  },
+  {
+   "answer": "Moth Orchid",
+   "aliases": [
+    "Phalaenopsis",
+    "Moth Orchid flower",
+    "Anggrek bulan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rafflesia",
+   "aliases": [
+    "Corpse lily",
+    "Monster flower",
+    "Rafflesia flower",
+    "Stinking corpse lily"
+   ],
+   "tier": 3,
+   "lore": "The largest single flower on Earth, up to a metre across, and it smells of rotting meat."
+  },
+  {
+   "answer": "Titan Arum",
+   "aliases": [
+    "Corpse flower",
+    "Corpse plant",
+    "Amorphophallus",
+    "Titan Arum flower"
+   ],
+   "tier": 3,
+   "lore": "Its flower spike can tower over 3 m and reeks of rotting flesh, but it blooms only once every few years."
+  },
+  {
+   "answer": "Pinks",
+   "aliases": [
+    "Dianthus",
+    "Pink",
+    "Garden pinks",
+    "Pinks flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Evening Primrose",
+   "aliases": [
+    "Oenothera",
+    "Evening Primrose flower"
+   ],
+   "tier": 3,
+   "lore": "Its flowers open in the evening, sometimes quickly enough to watch."
+  },
+  {
+   "answer": "Grape Hyacinth",
+   "aliases": [
+    "Muscari",
+    "Grape Hyacinth flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hawthorn",
+   "aliases": [
+    "May blossom",
+    "May",
+    "Hawthorn blossom",
+    "Hawthorn flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Orange Blossom",
+   "tier": 3
+  },
+  {
+   "answer": "Lady's Slipper",
+   "aliases": [
+    "Lady's slipper orchid",
+    "Slipper orchid",
+    "Moccasin flower",
+    "Lady's Slipper flower"
+   ],
+   "tier": 3,
+   "lore": "Thought extinct in Britain until a single wild plant was found in Yorkshire in 1930. Its site was kept secret and guarded."
+  },
+  {
+   "answer": "Hops",
+   "aliases": [
+    "Hop",
+    "Hops flower"
+   ],
+   "tier": 3,
+   "lore": "Its cone-like flowers give beer its bitterness."
+  },
+  {
+   "answer": "Forsythia",
+   "aliases": [
+    "Golden bells",
+    "Forsythia flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "St John's Wort",
+   "aliases": [
+    "Hypericum",
+    "Tutsan",
+    "St John's Wort flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Monkshood",
+   "aliases": [
+    "Aconitum",
+    "Aconite",
+    "Wolfsbane",
+    "Monkshood flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saffron Crocus",
+   "aliases": [
+    "Saffron",
+    "Saffron Crocus flower"
+   ],
+   "tier": 4,
+   "lore": "Each flower gives just three threads of saffron, the world's most expensive spice."
+  },
+  {
+   "answer": "Tuberose",
+   "aliases": [
+    "Rajnigandha",
+    "Polianthes",
+    "Tuberose flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Moonflower",
+   "aliases": [
+    "Moonvine"
+   ],
+   "tier": 4,
+   "lore": "Opens at dusk and blooms through the night."
+  },
+  {
+   "answer": "Snowflake",
+   "aliases": [
+    "Summer snowflake",
+    "Spring snowflake",
+    "Loddon lily",
+    "Leucojum",
+    "Snowflake flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Apple Blossom",
+   "tier": 4
+  },
+  {
+   "answer": "Plum Blossom",
+   "aliases": [
+    "Ume",
+    "Mei",
+    "Plum flower",
+    "Meihua",
+    "Chinese plum blossom",
+    "Japanese apricot"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Peach Blossom",
+   "tier": 4
+  },
+  {
+   "answer": "Heliotrope",
+   "aliases": [
+    "Cherry pie",
+    "Heliotrope flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Crocosmia",
+   "aliases": [
+    "Montbretia",
+    "Crocosmia flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nerine",
+   "aliases": [
+    "Guernsey lily",
+    "Nerine flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gazania",
+   "aliases": [
+    "Treasure flower",
+    "Gazania flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Clivia",
+   "aliases": [
+    "Bush lily",
+    "Natal lily",
+    "Clivia flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "King Protea",
+   "aliases": [
+    "King Protea flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Banksia",
+   "aliases": [
+    "Banksia flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sturt's Desert Pea",
+   "aliases": [
+    "Sturt's Desert Pea flower",
+    "Desert pea",
+    "Sturt pea",
+    "Swainsona"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Flannel Flower",
+   "tier": 4
+  },
+  {
+   "answer": "Paper Daisy",
+   "aliases": [
+    "Strawflower",
+    "Everlasting daisy",
+    "Everlasting",
+    "Paper Daisy flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Grevillea",
+   "aliases": [
+    "Spider flower",
+    "Grevillea flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Red Spider Lily",
+   "aliases": [
+    "Higanbana",
+    "Lycoris",
+    "Hurricane lily",
+    "Red Spider Lily flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Spider Lily",
+   "aliases": [
+    "Hymenocallis",
+    "Spider Lily flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Easter Lily",
+   "aliases": [
+    "Easter Lily flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Madonna Lily",
+   "aliases": [
+    "Madonna Lily flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Blue Lotus",
+   "aliases": [
+    "Blue water lily",
+    "Egyptian lotus",
+    "Blue Lotus flower",
+    "Nil manel",
+    "Nymphaea nouchali",
+    "Blue star water lily"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bearded Iris",
+   "aliases": [
+    "German iris",
+    "Bearded Iris flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Flag Iris",
+   "aliases": [
+    "Yellow flag",
+    "Yellow iris",
+    "Flag",
+    "Flag Iris flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sweet Violet",
+   "aliases": [
+    "English violet",
+    "Sweet Violet flower",
+    "Parma violet"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dog Violet",
+   "aliases": [
+    "Common dog violet",
+    "Dog Violet flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Arabian Jasmine",
+   "aliases": [
+    "Mogra",
+    "Sampaguita",
+    "Melati",
+    "Arabian Jasmine flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Winter Jasmine",
+   "aliases": [
+    "Winter Jasmine flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Star Jasmine",
+   "aliases": [
+    "Confederate jasmine",
+    "Trachelospermum",
+    "Star Jasmine flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Parijat",
+   "aliases": [
+    "Night-flowering jasmine",
+    "Harsingar",
+    "Coral jasmine",
+    "Shiuli",
+    "Parijat flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ixora",
+   "aliases": [
+    "Jungle geranium",
+    "Flame of the woods",
+    "Ixora flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Allamanda",
+   "aliases": [
+    "Golden trumpet",
+    "Allamanda flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mandevilla",
+   "aliases": [
+    "Dipladenia",
+    "Mandevilla flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Oleander",
+   "aliases": [
+    "Kaner",
+    "Nerium",
+    "Oleander flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ylang-ylang",
+   "aliases": [
+    "Cananga",
+    "Ylang-ylang flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Plumbago",
+   "aliases": [
+    "Leadwort",
+    "Plumbago flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lantana",
+   "aliases": [
+    "Lantana flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Periwinkle",
+   "aliases": [
+    "Vinca",
+    "Madagascar periwinkle",
+    "Sadabahar",
+    "Periwinkle flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bindweed",
+   "aliases": [
+    "Convolvulus",
+    "Bindweed flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Celosia",
+   "aliases": [
+    "Cockscomb",
+    "Plume flower",
+    "Celosia flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Love-lies-bleeding",
+   "aliases": [
+    "Amaranthus",
+    "Amaranth",
+    "Love-lies-bleeding flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Four O'Clock",
+   "aliases": [
+    "Marvel of Peru",
+    "Mirabilis",
+    "Four O'Clock flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Love-in-a-mist",
+   "aliases": [
+    "Nigella",
+    "Love-in-a-mist flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Candytuft",
+   "aliases": [
+    "Iberis",
+    "Candytuft flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Astilbe",
+   "aliases": [
+    "False goat's beard",
+    "Astilbe flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bergenia",
+   "aliases": [
+    "Elephant's ears",
+    "Bergenia flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bellflower",
+   "aliases": [
+    "Campanula"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Canterbury Bells",
+   "aliases": [
+    "Canterbury Bells flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Penstemon",
+   "aliases": [
+    "Beardtongue",
+    "Penstemon flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Blanket Flower",
+   "aliases": [
+    "Gaillardia",
+    "Indian blanket",
+    "Firewheel"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Coreopsis",
+   "aliases": [
+    "Tickseed",
+    "Coreopsis flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Helenium",
+   "aliases": [
+    "Sneezeweed",
+    "Helenium flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Globe Thistle",
+   "aliases": [
+    "Echinops",
+    "Globe Thistle flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sea Holly",
+   "aliases": [
+    "Eryngium",
+    "Sea Holly flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Knapweed",
+   "aliases": [
+    "Common knapweed",
+    "Hardheads",
+    "Knapweed flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cuckooflower",
+   "aliases": [
+    "Lady's smock"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ragged Robin",
+   "aliases": [
+    "Ragged Robin flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Herb Robert",
+   "aliases": [
+    "Herb Robert flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cranesbill",
+   "aliases": [
+    "Hardy geranium",
+    "Wild geranium",
+    "Cranesbill flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bird's-foot Trefoil",
+   "aliases": [
+    "Eggs and bacon",
+    "Bird's-foot Trefoil flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Self-heal",
+   "aliases": [
+    "Prunella",
+    "Self-heal flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bugle",
+   "aliases": [
+    "Ajuga",
+    "Bugle flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Viper's Bugloss",
+   "aliases": [
+    "Echium",
+    "Viper's Bugloss flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Toadflax",
+   "aliases": [
+    "Linaria",
+    "Toadflax flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mallow",
+   "aliases": [
+    "Common mallow",
+    "Malva",
+    "Mallow flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rose of Sharon",
+   "aliases": [
+    "Mugunghwa",
+    "Hibiscus syriacus",
+    "Rose of Sharon flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rosebay Willowherb",
+   "aliases": [
+    "Fireweed",
+    "Willowherb",
+    "Rosebay Willowherb flower",
+    "Rosebay"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Purple Loosestrife",
+   "aliases": [
+    "Loosestrife",
+    "Lythrum",
+    "Purple Loosestrife flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Thrift",
+   "aliases": [
+    "Sea pink",
+    "Armeria",
+    "Thrift flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ramsons",
+   "aliases": [
+    "Wild garlic",
+    "Bear's garlic",
+    "Ramsons flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Marsh Marigold",
+   "aliases": [
+    "Kingcup",
+    "Caltha",
+    "Marsh Marigold flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Coltsfoot",
+   "aliases": [
+    "Coltsfoot flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Wood Sorrel",
+   "aliases": [
+    "Oxalis",
+    "Wood Sorrel flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dog Rose",
+   "aliases": [
+    "Wild rose",
+    "Briar rose",
+    "Rosa canina",
+    "Dog Rose flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Damask Rose",
+   "aliases": [
+    "Damask Rose flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "English Rose",
+   "aliases": [
+    "David Austin rose",
+    "English Rose flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pasqueflower",
+   "aliases": [
+    "Pulsatilla"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fritillary",
+   "aliases": [
+    "Snake's head fritillary",
+    "Snakeshead",
+    "Fritillaria",
+    "Chequered lily",
+    "Fritillary flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ghost Orchid",
+   "aliases": [
+    "Ghost Orchid flower"
+   ],
+   "tier": 4,
+   "lore": "Two leafless orchids share the name: one of Florida's swamps, made famous by The Orchid Thief, and one of Britain's rarest plants."
+  },
+  {
+   "answer": "Cymbidium",
+   "aliases": [
+    "Boat orchid",
+    "Cymbidium flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Winter Aconite",
+   "aliases": [
+    "Eranthis",
+    "Winter Aconite flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Star of Bethlehem",
+   "aliases": [
+    "Ornithogalum",
+    "Star of Bethlehem flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Anthurium",
+   "aliases": [
+    "Flamingo flower",
+    "Flamingo lily",
+    "Anthurium flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Heliconia",
+   "aliases": [
+    "Lobster claw",
+    "False bird of paradise",
+    "Heliconia flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bromeliad",
+   "aliases": [
+    "Bromeliad flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Blue Poppy",
+   "aliases": [
+    "Himalayan blue poppy",
+    "Meconopsis",
+    "Blue Poppy flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Welsh Poppy",
+   "aliases": [
+    "Welsh Poppy flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Oriental Poppy",
+   "aliases": [
+    "Oriental Poppy flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Saxifrage",
+   "aliases": [
+    "Saxifraga",
+    "Saxifrage flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Indian Paintbrush",
+   "aliases": [
+    "Paintbrush",
+    "Castilleja",
+    "Indian Paintbrush flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mountain Laurel",
+   "aliases": [
+    "Kalmia",
+    "Mountain Laurel flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mock Orange",
+   "aliases": [
+    "Philadelphus",
+    "Mock Orange flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dogwood",
+   "aliases": [
+    "Flowering dogwood",
+    "Dogwood blossom",
+    "Dogwood flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bee Balm",
+   "aliases": [
+    "Monarda",
+    "Bergamot",
+    "Oswego tea",
+    "Bee Balm flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Milkweed",
+   "aliases": [
+    "Asclepias",
+    "Butterfly weed",
+    "Milkweed flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Trillium",
+   "aliases": [
+    "Wake-robin",
+    "Trillium flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Queen of the Night",
+   "aliases": [
+    "Night-blooming cereus",
+    "Nishagandhi",
+    "Kadupul",
+    "Queen of the Night flower"
+   ],
+   "tier": 4,
+   "lore": "Opens its large, scented flowers for a single night, and they wilt by dawn."
+  },
+  {
+   "answer": "Datura",
+   "aliases": [
+    "Thorn apple",
+    "Jimsonweed",
+    "Devil's trumpet",
+    "Datura flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Angel's Trumpet",
+   "aliases": [
+    "Brugmansia",
+    "Angel's Trumpet flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Butterfly Pea",
+   "aliases": [
+    "Aparajita",
+    "Blue pea",
+    "Clitoria",
+    "Butterfly Pea flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Golden Shower",
+   "aliases": [
+    "Golden shower tree",
+    "Amaltas",
+    "Indian laburnum",
+    "Ratchaphruek",
+    "Cassia fistula",
+    "Golden Shower flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gulmohar",
+   "aliases": [
+    "Royal poinciana",
+    "Flamboyant",
+    "Flame tree",
+    "Delonix",
+    "Gulmohar flower",
+    "Poinciana",
+    "Delonix regia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Palash",
+   "aliases": [
+    "Flame of the forest",
+    "Dhak",
+    "Tesu",
+    "Butea",
+    "Palash flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Christmas Cactus",
+   "aliases": [
+    "Schlumbergera",
+    "Thanksgiving cactus",
+    "Christmas Cactus flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Canna",
+   "aliases": [
+    "Canna lily",
+    "Canna flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Broom",
+   "aliases": [
+    "Common broom",
+    "Scotch broom",
+    "Broom flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Heath",
+   "aliases": [
+    "Erica",
+    "Winter heath",
+    "Heath flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Buddleia",
+   "aliases": [
+    "Buddleja",
+    "Butterfly bush",
+    "Buddleia flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Monkey Flower",
+   "aliases": [
+    "Mimulus",
+    "Monkey musk",
+    "Erythranthe"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Honesty",
+   "aliases": [
+    "Lunaria",
+    "Lunaria annua",
+    "Silver dollar plant",
+    "Honesty flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Blackthorn",
+   "aliases": [
+    "Blackthorn blossom",
+    "Sloe blossom",
+    "Prunus spinosa",
+    "Blackthorn flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Almond Blossom",
+   "aliases": [
+    "Almond flower",
+    "Almond tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Daphne",
+   "aliases": [
+    "Winter daphne",
+    "Mezereon",
+    "Daphne odora",
+    "Daphne flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Viburnum",
+   "aliases": [
+    "Snowball bush",
+    "Snowball tree",
+    "Laurustinus",
+    "Viburnum flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Weigela",
+   "aliases": [
+    "Weigela flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Spiraea",
+   "aliases": [
+    "Spirea",
+    "Bridal wreath",
+    "Spiraea flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ceanothus",
+   "aliases": [
+    "California lilac",
+    "Californian lilac",
+    "Ceanothus flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rock Rose",
+   "aliases": [
+    "Cistus",
+    "Rock Rose flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Flowering Currant",
+   "aliases": [
+    "Ribes",
+    "Ribes sanguineum",
+    "Red flowering currant",
+    "Flowering Currant flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Flowering Quince",
+   "aliases": [
+    "Japonica",
+    "Japanese quince",
+    "Chaenomeles",
+    "Flowering Quince flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Witch Hazel",
+   "aliases": [
+    "Hamamelis",
+    "Witch Hazel flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Potentilla",
+   "aliases": [
+    "Cinquefoil",
+    "Shrubby cinquefoil",
+    "Potentilla flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lavatera",
+   "aliases": [
+    "Tree mallow",
+    "Lavatera flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Desert Rose",
+   "aliases": [
+    "Adenium",
+    "Adenium obesum",
+    "Impala lily",
+    "Desert Rose flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bauhinia",
+   "aliases": [
+    "Orchid tree",
+    "Hong Kong orchid tree",
+    "Kachnar",
+    "Bauhinia blakeana",
+    "Bauhinia flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ageratum",
+   "aliases": [
+    "Floss flower",
+    "Ageratum flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cleome",
+   "aliases": [
+    "Cleome hassleriana",
+    "Cleome flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Geum",
+   "aliases": [
+    "Avens",
+    "Water avens",
+    "Wood avens",
+    "Herb Bennet",
+    "Geum flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lady's Mantle",
+   "aliases": [
+    "Alchemilla",
+    "Alchemilla mollis",
+    "Lady's Mantle flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mullein",
+   "aliases": [
+    "Verbascum",
+    "Great mullein",
+    "Aaron's rod",
+    "Hag taper",
+    "Mullein flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kalanchoe",
+   "aliases": [
+    "Flaming Katy",
+    "Kalanchoe blossfeldiana",
+    "Kalanchoe flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gloxinia",
+   "aliases": [
+    "Sinningia",
+    "Gloxinia flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bells of Ireland",
+   "aliases": [
+    "Moluccella",
+    "Shell flower",
+    "Bells of Ireland flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Giant Water Lily",
+   "aliases": [
+    "Victoria amazonica",
+    "Victoria lily",
+    "Amazon water lily",
+    "Victoria water lily",
+    "Giant Water Lily flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Scarlet Pimpernel",
+   "aliases": [
+    "Pimpernel",
+    "Poor man's weatherglass",
+    "Anagallis",
+    "Scarlet Pimpernel flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Vetch",
+   "aliases": [
+    "Tufted vetch",
+    "Bush vetch",
+    "Common vetch",
+    "Vicia",
+    "Vetch flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Himalayan Balsam",
+   "aliases": [
+    "Policeman's helmet",
+    "Jumping Jack",
+    "Impatiens glandulifera",
+    "Himalayan Balsam flower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gymea lily",
+   "aliases": [
+    "Gymea",
+    "Doryanthes",
+    "Doryanthes excelsa",
+    "Giant spear lily"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Manuka",
+   "aliases": [
+    "Manuka flower",
+    "Leptospermum",
+    "Tea tree",
+    "Tea tree flower",
+    "New Zealand tea tree"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kakabeak",
+   "aliases": [
+    "Kōwhai ngutukākā",
+    "Clianthus",
+    "Clianthus puniceus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pigface",
+   "aliases": [
+    "Pig's face",
+    "Carpobrotus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gum blossom",
+   "aliases": [
+    "Gum flower",
+    "Eucalyptus flower",
+    "Eucalyptus blossom",
+    "Flowering gum",
+    "Red flowering gum",
+    "Gum tree flower",
+    "Tasmanian blue gum",
+    "Blue gum"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Tasmanian blue gum",
+      "Blue gum"
+     ],
+     "line": "A tree first, but its blossom is Tasmania's floral emblem. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Oxlip",
+   "aliases": [
+    "Oxlip flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Crown Imperial",
+   "aliases": [
+    "Crown Imperial flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Glory-of-the-snow",
+   "aliases": [
+    "Chionodoxa",
+    "Glory-of-the-snow flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Scilla",
+   "aliases": [
+    "Squill",
+    "Siberian squill",
+    "Scilla flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Torch Ginger",
+   "aliases": [
+    "Torch Ginger flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ginger Lily",
+   "aliases": [
+    "Hedychium",
+    "Butterfly ginger",
+    "Ginger Lily flower",
+    "Mariposa",
+    "White ginger lily"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Flame Lily",
+   "aliases": [
+    "Gloriosa",
+    "Glory lily",
+    "Fire lily",
+    "Flame Lily flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Water Hyacinth",
+   "aliases": [
+    "Water Hyacinth flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Iceland Poppy",
+   "aliases": [
+    "Iceland Poppy flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Matilija Poppy",
+   "aliases": [
+    "Fried egg plant",
+    "Matilija Poppy flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yellow Horned Poppy",
+   "aliases": [
+    "Horned poppy",
+    "Yellow Horned Poppy flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Alpenrose",
+   "aliases": [
+    "Alpine rose",
+    "Alpenrose flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mountain Avens",
+   "aliases": [
+    "Dryas",
+    "Mountain Avens flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bloodroot",
+   "aliases": [
+    "Bloodroot flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Virginia Bluebells",
+   "aliases": [
+    "Mertensia",
+    "Virginia Bluebells flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hepatica",
+   "aliases": [
+    "Liverleaf",
+    "Hepatica flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Catmint",
+   "aliases": [
+    "Nepeta",
+    "Catnip",
+    "Catmint flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gaura",
+   "aliases": [
+    "Whirling butterflies",
+    "Gaura flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Agastache",
+   "aliases": [
+    "Giant hyssop",
+    "Agastache flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Blazing Star",
+   "aliases": [
+    "Liatris",
+    "Gayfeather",
+    "Blazing Star flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Joe-Pye Weed",
+   "aliases": [
+    "Joe-Pye Weed flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jack-in-the-pulpit",
+   "aliases": [
+    "Jack-in-the-pulpit flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bitterroot",
+   "aliases": [
+    "Lewisia",
+    "Bitterroot flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sego Lily",
+   "aliases": [
+    "Sego Lily flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cherokee Rose",
+   "aliases": [
+    "Cherokee Rose flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Carolina Jessamine",
+   "aliases": [
+    "Yellow jessamine",
+    "Carolina jasmine",
+    "Carolina Jessamine flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mayflower",
+   "aliases": [
+    "Trailing arbutus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Neelakurinji",
+   "aliases": [
+    "Kurinji",
+    "Neelakurinji flower"
+   ],
+   "tier": 5,
+   "lore": "Blooms just once every 12 years, turning the hills of southern India blue."
+  },
+  {
+   "answer": "Brahma Kamal",
+   "aliases": [
+    "Brahma Kamal flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kanakambaram",
+   "aliases": [
+    "Firecracker flower",
+    "Crossandra",
+    "Kanakambaram flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Night-blooming Jessamine",
+   "aliases": [
+    "Raat ki rani",
+    "Rat ki rani",
+    "Lady of the night",
+    "Cestrum",
+    "Night-blooming Jessamine flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bakul",
+   "aliases": [
+    "Spanish cherry",
+    "Maulsari",
+    "Mimusops",
+    "Bakul flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Champak",
+   "aliases": [
+    "Champa",
+    "Champaca",
+    "Champak flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Martagon Lily",
+   "aliases": [
+    "Turk's cap lily",
+    "Martagon",
+    "Martagon Lily flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Regal Lily",
+   "aliases": [
+    "Regal Lily flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Foxtail Lily",
+   "aliases": [
+    "Eremurus",
+    "Desert candle",
+    "Foxtail Lily flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Toad Lily",
+   "aliases": [
+    "Tricyrtis",
+    "Toad Lily flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mount Cook Lily",
+   "aliases": [
+    "Mount Cook buttercup",
+    "Mount Cook Lily flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Belladonna Lily",
+   "aliases": [
+    "Naked lady",
+    "Naked ladies",
+    "Amaryllis belladonna",
+    "Jersey lily",
+    "Belladonna Lily flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Glacier Lily",
+   "aliases": [
+    "Avalanche lily",
+    "Trout lily",
+    "Dog's tooth violet",
+    "Glacier Lily flower",
+    "Erythronium"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Blood Lily",
+   "aliases": [
+    "Haemanthus",
+    "Scadoxus",
+    "Blood Lily flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ixia",
+   "aliases": [
+    "Corn lily",
+    "Ixia flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Watsonia",
+   "aliases": [
+    "Bugle lily",
+    "Watsonia flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pincushion Protea",
+   "aliases": [
+    "Leucospermum",
+    "Pincushion Protea flower",
+    "Pincushion"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Namaqualand Daisy",
+   "aliases": [
+    "Dimorphotheca",
+    "Namaqualand Daisy flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Livingstone Daisy",
+   "aliases": [
+    "Mesembryanthemum",
+    "Livingstone Daisy flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Christmas Bush",
+   "aliases": [
+    "NSW Christmas bush",
+    "Christmas Bush flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pink Heath",
+   "aliases": [
+    "Common heath",
+    "Pink Heath flower",
+    "Epacris",
+    "Epacris impressa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Geraldton Wax",
+   "aliases": [
+    "Waxflower",
+    "Geraldton Wax flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Royal Bluebell",
+   "aliases": [
+    "Royal Bluebell flower",
+    "Wahlenbergia",
+    "Wahlenbergia gloriosa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sturt's Desert Rose",
+   "aliases": [
+    "Sturt's Desert Rose flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cooktown Orchid",
+   "aliases": [
+    "Cooktown Orchid flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Common Spotted Orchid",
+   "aliases": [
+    "Common Spotted Orchid flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Early Purple Orchid",
+   "aliases": [
+    "Early Purple Orchid flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pyramidal Orchid",
+   "aliases": [
+    "Pyramidal Orchid flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Military Orchid",
+   "aliases": [
+    "Military Orchid flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Monkey Orchid",
+   "aliases": [
+    "Monkey Orchid flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fly Orchid",
+   "aliases": [
+    "Fly Orchid flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lizard Orchid",
+   "aliases": [
+    "Lizard Orchid flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Flying Duck Orchid",
+   "aliases": [
+    "Flying Duck Orchid flower"
+   ],
+   "tier": 5,
+   "lore": "Its flower looks just like a duck in flight."
+  },
+  {
+   "answer": "Naked Man Orchid",
+   "aliases": [
+    "Naked Man Orchid flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dove Orchid",
+   "aliases": [
+    "Holy Ghost orchid",
+    "Dove Orchid flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cattleya",
+   "aliases": [
+    "Corsage orchid",
+    "Cattleya flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dendrobium",
+   "aliases": [
+    "Dendrobium flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vanda",
+   "aliases": [
+    "Vanda flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Oncidium",
+   "aliases": [
+    "Dancing lady orchid",
+    "Oncidium flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vanda Miss Joaquim",
+   "aliases": [
+    "Miss Joaquim",
+    "Papilionanthe Miss Joaquim",
+    "Vanda Miss Joaquim flower"
+   ],
+   "tier": 5,
+   "lore": "Singapore's national flower, a hybrid orchid first noticed in a Singapore garden in 1893."
+  },
+  {
+   "answer": "Jade Vine",
+   "aliases": [
+    "Emerald vine",
+    "Jade Vine flower"
+   ],
+   "tier": 5,
+   "lore": "Its claw-shaped flowers are a rare turquoise, and they are pollinated by bats."
+  },
+  {
+   "answer": "Black Bat Flower",
+   "aliases": [
+    "Bat flower",
+    "Tacca"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kowhai",
+   "aliases": [
+    "Kowhai flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pohutukawa",
+   "aliases": [
+    "Pohutukawa flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cantua",
+   "aliases": [
+    "Kantuta",
+    "Flower of the Incas",
+    "Cantua flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Copihue",
+   "aliases": [
+    "Chilean bellflower",
+    "Copihue flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Crown Anemone",
+   "aliases": [
+    "Kalanit",
+    "Poppy anemone",
+    "Crown Anemone flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Black Iris",
+   "aliases": [
+    "Black Iris flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Japanese Iris",
+   "aliases": [
+    "Japanese Iris flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Siberian Iris",
+   "aliases": [
+    "Siberian Iris flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dutch Iris",
+   "aliases": [
+    "Dutch Iris flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tansy",
+   "aliases": [
+    "Tansy flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Feverfew",
+   "aliases": [
+    "Feverfew flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mayweed",
+   "aliases": [
+    "Scentless mayweed",
+    "Mayweed flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Corn Marigold",
+   "aliases": [
+    "Corn Marigold flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Corncockle",
+   "aliases": [
+    "Corncockle flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pheasant's Eye",
+   "aliases": [
+    "Pheasant's Eye flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Meadow Cranesbill",
+   "aliases": [
+    "Meadow Cranesbill flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bloody Cranesbill",
+   "aliases": [
+    "Bloody Cranesbill flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Stitchwort",
+   "aliases": [
+    "Greater stitchwort",
+    "Stitchwort flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "White Campion",
+   "aliases": [
+    "White Campion flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sea Campion",
+   "aliases": [
+    "Sea Campion flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bladder Campion",
+   "aliases": [
+    "Bladder Campion flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sea Aster",
+   "aliases": [
+    "Sea Aster flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lords-and-ladies",
+   "aliases": [
+    "Cuckoo pint",
+    "Wild arum",
+    "Lords-and-ladies flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Musk Mallow",
+   "aliases": [
+    "Musk Mallow flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yellow Rattle",
+   "aliases": [
+    "Yellow Rattle flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ragwort",
+   "aliases": [
+    "Common ragwort",
+    "Ragwort flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bell Heather",
+   "aliases": [
+    "Bell Heather flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Butterbur",
+   "aliases": [
+    "Butterbur flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dead-nettle",
+   "aliases": [
+    "White dead-nettle",
+    "Red dead-nettle",
+    "Lamium",
+    "Dead-nettle flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sneezewort",
+   "aliases": [
+    "Sneezewort flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Teasel",
+   "aliases": [
+    "Teasel flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chicory",
+   "aliases": [
+    "Chicory flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Borage",
+   "aliases": [
+    "Starflower",
+    "Borage flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Comfrey",
+   "aliases": [
+    "Comfrey flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Woodruff",
+   "aliases": [
+    "Sweet woodruff",
+    "Woodruff flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sweet Cicely",
+   "aliases": [
+    "Sweet Cicely flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lady's Bedstraw",
+   "aliases": [
+    "Lady's Bedstraw flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bogbean",
+   "aliases": [
+    "Buckbean",
+    "Bogbean flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Water Forget-me-not",
+   "aliases": [
+    "Water Forget-me-not flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Traveller's Joy",
+   "aliases": [
+    "Old man's beard",
+    "Wild clematis",
+    "Traveller's Joy flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wild Pansy",
+   "aliases": [
+    "Heartsease",
+    "Johnny jump up",
+    "Wild Pansy flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wild Daffodil",
+   "aliases": [
+    "Lent lily",
+    "Wild Daffodil flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hebe",
+   "aliases": [
+    "Hebe flower",
+    "Koromiko"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Stonecrop",
+   "aliases": [
+    "Sedum",
+    "Stonecrop flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ice Plant",
+   "aliases": [
+    "Ice Plant flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Portulaca",
+   "aliases": [
+    "Moss rose",
+    "Portulaca flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nemesia",
+   "aliases": [
+    "Nemesia flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cineraria",
+   "aliases": [
+    "Cineraria flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Schizanthus",
+   "aliases": [
+    "Poor man's orchid",
+    "Butterfly flower",
+    "Schizanthus flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Clarkia",
+   "aliases": [
+    "Godetia",
+    "Clarkia flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Million Bells",
+   "aliases": [
+    "Calibrachoa",
+    "Million Bells flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bacopa",
+   "aliases": [
+    "Bacopa flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Diascia",
+   "aliases": [
+    "Twinspur",
+    "Diascia flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Angel's Fishing Rod",
+   "aliases": [
+    "Dierama",
+    "Wandflower",
+    "Angel's Fishing Rod flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Obedient Plant",
+   "aliases": [
+    "Physostegia",
+    "Obedient Plant flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spiderwort",
+   "aliases": [
+    "Tradescantia",
+    "Spiderwort flower",
+    "Inch plant",
+    "Wandering dude",
+    "Tradescantia zebrina"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Foamflower",
+   "aliases": [
+    "Tiarella"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lungwort",
+   "aliases": [
+    "Pulmonaria",
+    "Lungwort flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Japanese Anemone",
+   "aliases": [
+    "Japanese Anemone flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "China Aster",
+   "aliases": [
+    "China Aster flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Everlasting Pea",
+   "aliases": [
+    "Everlasting Pea flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mexican Sunflower",
+   "aliases": [
+    "Tithonia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Flax",
+   "aliases": [
+    "Blue flax",
+    "Linseed",
+    "Flax flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chinese Lantern Lily",
+   "aliases": [
+    "Sandersonia",
+    "Chinese Lantern Lily flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Flowering Tobacco",
+   "aliases": [
+    "Nicotiana",
+    "Jasmine tobacco",
+    "Flowering Tobacco flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sweet Rocket",
+   "aliases": [
+    "Dame's violet",
+    "Dame's rocket",
+    "Sweet Rocket flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chocolate Cosmos",
+   "aliases": [
+    "Chocolate Cosmos flower"
+   ],
+   "tier": 5,
+   "lore": "Smells of chocolate, and is thought to be extinct in the wild."
+  },
+  {
+   "answer": "Clove",
+   "aliases": [
+    "Cloves",
+    "Clove tree",
+    "Syzygium aromaticum",
+    "Clove flower"
+   ],
+   "tier": 5,
+   "lore": "Each clove is a flower bud, picked and dried just before it opens."
+  },
+  {
+   "answer": "Balloon Flower",
+   "aliases": [
+    "Platycodon",
+    "Chinese bellflower",
+    "Doraji",
+    "Kikyo"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Japanese Rose",
+   "aliases": [
+    "Rosa rugosa",
+    "Rugosa rose",
+    "Ramanas rose",
+    "Beach rose",
+    "Japanese Rose flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bear's Breeches",
+   "aliases": [
+    "Acanthus",
+    "Acanthus mollis",
+    "Bear's Breeches flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fan Flower",
+   "aliases": [
+    "Scaevola",
+    "Fairy fan-flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pear Blossom",
+   "tier": 5
+  },
+  {
+   "answer": "Crape Jasmine",
+   "aliases": [
+    "Chandni",
+    "Pinwheel flower",
+    "Tabernaemontana",
+    "East Indian rosebay",
+    "Crape Jasmine flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lime Blossom",
+   "aliases": [
+    "Linden blossom",
+    "Linden flower",
+    "Lime flower",
+    "Tilia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Guelder Rose",
+   "aliases": [
+    "Viburnum opulus",
+    "Water elder",
+    "Cranberry bush",
+    "Guelder Rose flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Deutzia",
+   "aliases": [
+    "Deutzia flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sun Rose",
+   "aliases": [
+    "Helianthemum",
+    "Sun Rose flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Escallonia",
+   "aliases": [
+    "Escallonia flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kerria",
+   "aliases": [
+    "Japanese kerria",
+    "Kerria japonica",
+    "Kerria flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wintersweet",
+   "aliases": [
+    "Chimonanthus",
+    "Wintersweet flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mahonia",
+   "aliases": [
+    "Oregon grape",
+    "Oregon grape holly",
+    "Mahonia flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pieris",
+   "aliases": [
+    "Lily of the valley shrub",
+    "Andromeda",
+    "Pieris flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Osmanthus",
+   "aliases": [
+    "Sweet osmanthus",
+    "Fragrant olive",
+    "Sweet olive",
+    "Guihua",
+    "Osmanthus flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Boronia",
+   "aliases": [
+    "Brown boronia",
+    "Red boronia",
+    "Boronia flower",
+    "Native rose"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Correa",
+   "aliases": [
+    "Native fuchsia",
+    "Australian fuchsia",
+    "Correa flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gomphrena",
+   "aliases": [
+    "Globe amaranth",
+    "Gomphrena flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Blue Daisy",
+   "aliases": [
+    "Felicia",
+    "Kingfisher daisy",
+    "Blue marguerite",
+    "Blue Daisy flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Swan River Daisy",
+   "aliases": [
+    "Brachyscome",
+    "Brachycome",
+    "Swan River Daisy flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pentas",
+   "aliases": [
+    "Egyptian star cluster",
+    "Star cluster",
+    "Pentas flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Baby Blue Eyes",
+   "aliases": [
+    "Nemophila",
+    "Baby Blue Eyes flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Poached Egg Plant",
+   "aliases": [
+    "Limnanthes",
+    "Meadowfoam",
+    "Poached Egg Plant flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Snow-in-summer",
+   "aliases": [
+    "Cerastium",
+    "Snow-in-summer flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Phacelia",
+   "aliases": [
+    "Fiddleneck",
+    "Purple tansy",
+    "Lacy phacelia",
+    "Phacelia flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Heuchera",
+   "aliases": [
+    "Coral bells",
+    "Alumroot",
+    "Heuchera flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Auricula",
+   "aliases": [
+    "Primula auricula",
+    "Bear's ear",
+    "Auricula flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Astrantia",
+   "aliases": [
+    "Masterwort",
+    "Astrantia flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Meadow Rue",
+   "aliases": [
+    "Thalictrum",
+    "Meadow Rue flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lychnis",
+   "aliases": [
+    "Maltese cross",
+    "Rose campion",
+    "Jerusalem cross",
+    "Lychnis flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fleabane",
+   "aliases": [
+    "Erigeron",
+    "Mexican fleabane",
+    "Seaside daisy",
+    "Fleabane flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Brunnera",
+   "aliases": [
+    "Siberian bugloss",
+    "Great forget-me-not",
+    "Brunnera flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Epimedium",
+   "aliases": [
+    "Barrenwort",
+    "Bishop's hat",
+    "Horny goat weed",
+    "Epimedium flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hosta",
+   "aliases": [
+    "Plantain lily",
+    "Funkia",
+    "Hosta flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cape Primrose",
+   "aliases": [
+    "Streptocarpus",
+    "Cape Primrose flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hoya",
+   "aliases": [
+    "Wax plant",
+    "Porcelain flower",
+    "Hoya flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Stephanotis",
+   "aliases": [
+    "Madagascar jasmine",
+    "Stephanotis flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bouvardia",
+   "aliases": [
+    "Bouvardia flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Black-eyed Susan Vine",
+   "aliases": [
+    "Thunbergia",
+    "Thunbergia alata",
+    "Black-eyed Susan Vine flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Trumpet Vine",
+   "aliases": [
+    "Trumpet creeper",
+    "Campsis",
+    "Trumpet Vine flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rangoon Creeper",
+   "aliases": [
+    "Madhumalti",
+    "Quisqualis",
+    "Combretum indicum",
+    "Rangoon Creeper flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Red Ginger",
+   "aliases": [
+    "Alpinia purpurata",
+    "Ostrich plume",
+    "Red Ginger flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Painted Daisy",
+   "aliases": [
+    "Pyrethrum",
+    "Tanacetum coccineum",
+    "Painted Daisy flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Christmas Bells",
+   "aliases": [
+    "Blandfordia",
+    "Christmas Bells flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kidney Vetch",
+   "aliases": [
+    "Woundwort",
+    "Anthyllis",
+    "Kidney Vetch flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sow Thistle",
+   "aliases": [
+    "Sow Thistle flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hawkweed",
+   "aliases": [
+    "Fox and cubs",
+    "Orange hawkweed",
+    "Hawkweed flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Agrimony",
+   "aliases": [
+    "Church steeples",
+    "Agrimony flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tormentil",
+   "aliases": [
+    "Tormentil flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Garlic Mustard",
+   "aliases": [
+    "Jack-by-the-hedge",
+    "Hedge garlic",
+    "Garlic Mustard flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yellow Archangel",
+   "aliases": [
+    "Yellow Archangel flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Betony",
+   "aliases": [
+    "Bishopswort",
+    "Wood betony",
+    "Betony flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eyebright",
+   "aliases": [
+    "Euphrasia",
+    "Eyebright flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Butterwort",
+   "aliases": [
+    "Pinguicula",
+    "Butterwort flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bog Asphodel",
+   "aliases": [
+    "Bog Asphodel flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Water Crowfoot",
+   "aliases": [
+    "Water Crowfoot flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Flowering Rush",
+   "aliases": [
+    "Butomus",
+    "Flowering Rush flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hogweed",
+   "aliases": [
+    "Common hogweed",
+    "Cow parsnip",
+    "Hogweed flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Giant Hogweed",
+   "aliases": [
+    "Heracleum mantegazzianum",
+    "Giant Hogweed flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wild Carrot",
+   "aliases": [
+    "Daucus carota",
+    "Bird's nest",
+    "Wild Carrot flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shooting Star",
+   "aliases": [
+    "Dodecatheon",
+    "Primula meadia",
+    "Shooting Star flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spring Beauty",
+   "aliases": [
+    "Claytonia",
+    "Spring Beauty flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dutchman's Breeches",
+   "aliases": [
+    "Dicentra cucullaria",
+    "Dutchman's Breeches flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mayapple",
+   "aliases": [
+    "American mandrake",
+    "Podophyllum",
+    "Mayapple flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ironweed",
+   "aliases": [
+    "Vernonia",
+    "Ironweed flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mariposa Lily",
+   "aliases": [
+    "Calochortus",
+    "Sego",
+    "Mariposa Lily flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Prairie Rose",
+   "aliases": [
+    "Wild prairie rose",
+    "Rosa arkansana",
+    "Prairie Rose flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Saguaro Blossom",
+   "aliases": [
+    "Saguaro flower",
+    "Saguaro cactus blossom",
+    "Saguaro"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yucca",
+   "aliases": [
+    "Yucca flower",
+    "Soapweed"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Crinum",
+   "aliases": [
+    "Crinum lily",
+    "Swamp lily",
+    "Cape lily",
+    "Crinum flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Amazon Lily",
+   "aliases": [
+    "Eucharis",
+    "Amazon Lily flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rain Lily",
+   "aliases": [
+    "Zephyranthes",
+    "Zephyr lily",
+    "Fairy lily",
+    "Rain Lily flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pineapple Lily",
+   "aliases": [
+    "Eucomis",
+    "Pineapple Lily flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tiger Flower",
+   "aliases": [
+    "Tigridia",
+    "Mexican shell flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Camassia",
+   "aliases": [
+    "Camas",
+    "Quamash",
+    "Camassia flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Harlequin Flower",
+   "aliases": [
+    "Sparaxis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chincherinchee",
+   "aliases": [
+    "Ornithogalum thyrsoides",
+    "Chincherinchee flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Disa",
+   "aliases": [
+    "Pride of Table Mountain",
+    "Red disa",
+    "Disa flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cabbage Rose",
+   "aliases": [
+    "Rosa centifolia",
+    "Provence rose",
+    "Centifolia",
+    "Cabbage Rose flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sweet Briar",
+   "aliases": [
+    "Eglantine",
+    "Eglantine rose",
+    "Rosa rubiginosa",
+    "Sweet Briar flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Apothecary's Rose",
+   "aliases": [
+    "Rosa gallica",
+    "Gallica rose",
+    "Red rose of Lancaster",
+    "French rose",
+    "Apothecary's Rose flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kadamba",
+   "aliases": [
+    "Kadam",
+    "Neolamarckia",
+    "Kadamba flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Juhi",
+   "aliases": [
+    "Jasminum auriculatum",
+    "Juhi flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kewra",
+   "aliases": [
+    "Kewda",
+    "Fragrant screw pine",
+    "Pandanus odorifer",
+    "Kewra flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Orange Jasmine",
+   "aliases": [
+    "Kamini",
+    "Murraya",
+    "Murraya paniculata",
+    "Orange Jasmine flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ashoka",
+   "aliases": [
+    "Ashoka flower",
+    "Ashok",
+    "Saraca"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ceibo",
+   "aliases": [
+    "Seibo",
+    "Cockspur coral tree",
+    "Erythrina crista-galli",
+    "Ceibo flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Monja Blanca",
+   "aliases": [
+    "White nun orchid",
+    "Lycaste skinneri",
+    "Monja Blanca flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hakea",
+   "aliases": [
+    "Pincushion hakea",
+    "Hakea flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Leschenaultia",
+   "aliases": [
+    "Lechenaultia",
+    "Blue leschenaultia",
+    "Leschenaultia flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fringed Lily",
+   "aliases": [
+    "Thysanotus",
+    "Fringed Lily flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Billy Buttons",
+   "aliases": [
+    "Craspedia",
+    "Billy balls",
+    "Woollyheads",
+    "Billy Buttons flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rata",
+   "aliases": [
+    "Northern rata",
+    "Southern rata"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Native violet",
+   "aliases": [
+    "Australian native violet",
+    "Ivy-leaved violet",
+    "Viola hederacea"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dryandra",
+   "tier": 5
+  },
+  {
+   "answer": "Renga renga lily",
+   "aliases": [
+    "Rengarenga",
+    "Renga lily",
+    "Arthropodium",
+    "Arthropodium cirratum"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kotukutuku",
+   "aliases": [
+    "Tree fuchsia",
+    "New Zealand fuchsia",
+    "Fuchsia excorticata"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Puawananga",
+   "aliases": [
+    "Clematis paniculata",
+    "New Zealand clematis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Harakeke",
+   "aliases": [
+    "NZ flax",
+    "New Zealand flax",
+    "Phormium",
+    "Harakeke flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rewarewa",
+   "aliases": [
+    "New Zealand honeysuckle",
+    "Knightia",
+    "Knightia excelsa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mountain daisy",
+   "aliases": [
+    "Celmisia",
+    "New Zealand mountain daisy"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Skeleton Flower",
+   "aliases": [
+    "Diphylleia grayi",
+    "Diphylleia"
+   ],
+   "tier": 6,
+   "lore": "Its white petals turn as clear as glass when it rains, and go white again as they dry."
+  },
+  {
+   "answer": "Middlemist Red",
+   "aliases": [
+    "Middlemist's Red",
+    "Middlemist camellia",
+    "Middlemist",
+    "Middlemist Red flower"
+   ],
+   "tier": 6,
+   "lore": "Brought to Britain in 1804, it is one of the rarest flowers on Earth: for years only two plants were known, in London and New Zealand."
+  },
+  {
+   "answer": "Queen of the Andes",
+   "aliases": [
+    "Puya raimondii",
+    "Puya",
+    "Queen of the Andes flower"
+   ],
+   "tier": 6,
+   "lore": "May live 80 years or more before flowering just once, on a spike of thousands of blooms taller than a house. Then it dies."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Flower",
+   "aliases": [
+    "Flowers",
+    "Blooms"
+   ],
+   "reason": "That's the question. Name one."
+  },
+  {
+   "answer": "Wildflowers",
+   "aliases": [
+    "Perennial",
+    "Annual",
+    "Biennial",
+    "Bedding plant"
+   ],
+   "reason": "That covers thousands of flowers. Name one."
+  },
+  {
+   "answer": "Bouquet",
+   "aliases": [
+    "Corsage",
+    "Garland",
+    "Wreath",
+    "Buttonhole",
+    "Lei",
+    "Nosegay"
+   ],
+   "reason": "A bunch of flowers. Name one of them."
+  },
+  {
+   "answer": "Petal",
+   "aliases": [
+    "Petals",
+    "Stems",
+    "Pollen",
+    "Nectar",
+    "Stamen",
+    "Pistil",
+    "Sepal",
+    "Buds"
+   ],
+   "reason": "Part of a flower. Name the whole thing."
+  },
+  {
+   "answer": "Bulbs",
+   "aliases": [
+    "Seed",
+    "Seeds",
+    "Corm",
+    "Tuber"
+   ],
+   "reason": "Plant it and see. Then name the flower."
+  },
+  {
+   "answer": "Ferns",
+   "aliases": [
+    "Bracken"
+   ],
+   "reason": "A fern never flowers. It grows from spores."
+  },
+  {
+   "answer": "Mosss",
+   "aliases": [
+    "Mosses"
+   ],
+   "reason": "A moss never flowers. It grows from spores."
+  },
+  {
+   "answer": "Mushroom",
+   "aliases": [
+    "Mushrooms",
+    "Toadstool",
+    "Fungus",
+    "Lichen"
+   ],
+   "reason": "A fungus, not a plant, and it never flowers."
+  },
+  {
+   "answer": "Grass",
+   "aliases": [
+    "Grasses",
+    "Bamboo",
+    "Wheat"
+   ],
+   "reason": "It does flower, but nobody grows it for that."
+  },
+  {
+   "answer": "Weed",
+   "aliases": [
+    "Weeds"
+   ],
+   "reason": "A flower in the wrong place. Name it."
+  },
+  {
+   "answer": "Cauliflower",
+   "aliases": [
+    "Broccoli",
+    "Romanesco",
+    "Artichoke",
+    "Globe artichoke"
+   ],
+   "reason": "A vegetable. Its head is a mass of flower buds that never get the chance to open."
+  },
+  {
+   "answer": "Holly",
+   "aliases": [
+    "Mistletoe",
+    "Ivy"
+   ],
+   "reason": "Known for its berries and leaves, not its flowers."
+  },
+  {
+   "answer": "Shamrock",
+   "reason": "Ireland's emblem, worn for its leaves rather than its flowers."
+  },
+  {
+   "answer": "Venus flytrap",
+   "aliases": [
+    "Flytrap",
+    "Pitcher plant",
+    "Sundew"
+   ],
+   "reason": "Grown for its traps, not its small flowers."
+  },
+  {
+   "answer": "Mandrake",
+   "reason": "Famed for its forked root and the legend that it screams, not for its flowers."
+  },
+  {
+   "answer": "Triffid",
+   "reason": "A walking, stinging plant from John Wyndham's novel."
+  },
+  {
+   "answer": "Audrey II",
+   "aliases": [
+    "Audrey 2",
+    "Audrey Two"
+   ],
+   "reason": "The man-eating plant from Little Shop of Horrors."
+  },
+  {
+   "answer": "Piranha Plant",
+   "reason": "A biting plant from the Super Mario games."
+  },
+  {
+   "answer": "Fire Flower",
+   "reason": "A power-up from the Super Mario games."
+  },
+  {
+   "answer": "Athelas",
+   "aliases": [
+    "Kingsfoil",
+    "Elanor",
+    "Simbelmynë"
+   ],
+   "reason": "A plant from Tolkien's Middle-earth."
+  },
+  {
+   "answer": "Tudor rose",
+   "aliases": [
+    "Fleur-de-lis",
+    "Fleur-de-lys"
+   ],
+   "reason": "A heraldic badge, not a flower you can grow."
+  },
+  {
+   "answer": "Kaffir lily",
+   "reason": "That old name uses a slur, and gardeners have dropped it. Most often it meant a flower named after a duchess of Northumberland."
+  },
+  {
+   "answer": "Lily pad",
+   "reason": "The floating leaf. Name the flower."
+  },
+  {
+   "answer": "Cotton",
+   "reason": "Grown for the fluff around its seeds, not its flowers."
+  },
+  {
+   "answer": "Pine cone",
+   "aliases": [
+    "Conifer"
+   ],
+   "reason": "A cone, not a flower: conifers never bloom."
+  },
+  {
+   "answer": "Seaweed",
+   "aliases": [
+    "Kelp",
+    "Algae"
+   ],
+   "reason": "An alga. It never flowers."
+  },
+  {
+   "answer": "Basil",
+   "aliases": [
+    "Mint",
+    "Parsley",
+    "Coriander",
+    "Oregano"
+   ],
+   "reason": "A herb grown for its leaves."
+  },
+  {
+   "answer": "Rose hip",
+   "reason": "The fruit of a rose, left behind after the flower has gone."
+  },
+  {
+   "answer": "Cactus",
+   "aliases": [
+    "Cacti",
+    "Succulent",
+    "Succulents"
+   ],
+   "reason": "Most are grown for their shape and spines. Name one known for its flowers."
+  },
+  {
+   "answer": "Philodendron",
+   "aliases": [
+    "Pothos",
+    "Spider plant",
+    "Snake plant",
+    "Rubber plant",
+    "Aspidistra",
+    "Jade plant",
+    "Money plant",
+    "Swiss cheese plant",
+    "Monstera",
+    "Fiddle leaf fig",
+    "Croton",
+    "Coleus"
+   ],
+   "reason": "A houseplant grown for its leaves, not its flowers."
+  },
+  {
+   "answer": "Leek",
+   "aliases": [
+    "Leeks"
+   ],
+   "reason": "A vegetable, and an emblem of Wales. The Welsh flower is the other one, worn on St David's Day."
+  },
+  {
+   "answer": "Wandering Jew",
+   "reason": "That old name is now avoided as antisemitic. Gardeners name it after a small unit of length instead."
+  },
+  {
+   "answer": "Fynbos",
+   "reason": "A whole kind of Cape heathland, full of flowers. Name one."
+  },
+  {
+   "answer": "Pine tree",
+   "aliases": [
+    "Fir",
+    "Spruce",
+    "Cedar"
+   ],
+   "reason": "A conifer: it bears cones, never flowers."
+  }
+ ],
+ "section": "Plants"
+}

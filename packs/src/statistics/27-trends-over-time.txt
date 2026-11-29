@@ -1,0 +1,51 @@
+id: statistics-trends-over-time
+text: Name something that changes over time and is often shown on a line graph.
+flavor: The old pier's tide gauge shows the sea rising, year after year. Nobody has checked what's rising with it.
+rules: Any quantity commonly tracked over time: prices, populations, temperatures, records and so on.
+section: Graphs
+---
+1 Temperature | Temperatures | Global temperature | Average temperature | Daily temperature | Weather | Global warming | Climate change | Climate
+1 Population | World population | Population growth | Australia's population
+1 Stock market | Share prices | Stock prices | ASX 200 | Share market | Shares | Stocks
+1 Prices | Petrol prices | Fuel prices | House prices | Grocery prices | Cost of living
+1 Height | Child's height | Growth | Weight | Baby weight | Growth chart | Age
+1 Rainfall | Rain | Monthly rainfall
+2 Inflation | CPI | Consumer Price Index
+2 Interest rates | Cash rate | Mortgage rates
+2 Unemployment | Unemployment rate | Jobs
+2 Sea level | Sea levels | Sea level rise
+2 Carbon dioxide | CO2 | Carbon dioxide levels | Greenhouse gases | Emissions | Carbon emissions
+2 Exchange rate | Australian dollar | Dollar | Currency
+2 Sales | Profits | Revenue | Company profits | Business growth
+2 Cryptocurrency | Bitcoin | Bitcoin price | Crypto prices
+2 Covid cases | Infection rates | Flu cases | Cases | Disease cases
+2 Tides | Tide heights
+2 Website visitors | Views | Followers | Subscribers | Downloads
+2 Electricity use | Power use | Energy use | Water use | Dam levels
+2 Life expectancy | Birth rate | Death rate | Fertility rate
+2 Heart rate | Blood pressure | Blood sugar | Glucose
+2 Test scores | Grades | School results | NAPLAN results
+2 Polls | Opinion polls | Approval rating | Voting intention
+2 GDP | Economic growth | Gross domestic product
+2 Wages | Average wage | Income | Salaries
+2 Arctic sea ice | Sea ice | Glacier size | Ice sheets
+2 World records | 100 metre record | Mile record | Marathon record
+2 Traffic | Traffic volume | Passenger numbers | Tourism | Tourist numbers
+2 Sunrise times | Daylight hours | Day length
+3 Moore's law | Transistor count | Computer speed | Internet speed
+3 Solar output | Sunspots | Sunspot cycle
+3 Air pollution | Air quality | Ozone | Ozone hole
+3 Housing affordability | Rent prices | Rents
+3 Animal populations | Koala numbers | Whale numbers | Bird numbers | Fish stocks
+3 Crime rates | Crime rate | Road deaths | Road toll
+3 Box office | Album sales | Streams | Chart positions | TV ratings
+3 Earth's magnetic field | Day length on Earth | Continental drift
+3 Reef cover | Coral cover | Coral bleaching
+3 Battery level | Phone battery | Storage used | Battery
+3 Smoking rates | Obesity rates | Vaccination rates | Obesity | Smoking
+3 Ladder positions | Team rankings | ATP rankings
+3 Groundwater | River levels | River height | Flood levels
+4 Hockey stick graph | Hockey stick
+4 Doubling time | Exponential growth | Logistic growth | S-curve
+4 Seismograph | Earthquake readings | Seismogram | Earthquakes
+6 Keeling Curve | Keeling curve | Mauna Loa | Mauna Loa readings | Mauna Loa CO2 :: The record of carbon dioxide at Mauna Loa in Hawaii, measured since 1958: it climbs every year, with a yearly wiggle as plants grow and die.

@@ -1,0 +1,49 @@
+id: statistics-random-things
+text: Name something that gives a random result.
+flavor: Roll the bone dice. Whatever lands face up, the sea takes that many.
+rules: Any object, game, method or machine used to get a random or chance result.
+section: Probability
+---
+1 Dice | Die | Rolling dice | Roll a die | Roll the dice | Six-sided die | D6 | D20 | Twenty-sided die
+1 Coin | Coin toss | Flipping a coin | Coin flip | Heads or tails | Toss a coin
+1 Spinner | Spinning wheel | Wheel | Prize wheel | Wheel of fortune | Spin the wheel | Spin the bottle
+1 Shuffling cards | Shuffle | Cards | Deck of cards | Pick a card | Drawing a card | Shuffled deck
+1 Lottery | Lotto | Lotto balls | Powerball | Lottery draw | Ball machine | Keno
+1 Raffle | Raffle tickets | Raffle draw | Lucky draw | Prize draw
+2 Random number generator | RNG | Random number | Computer random number | Rand function | Random function | Excel RAND | Pick a number | Picking a number
+2 Drawing names from a hat | Names in a hat | Pulling names out of a hat | Hat | Names from a hat | Name from a hat
+2 Drawing straws | Short straw | Straws
+2 Rock paper scissors | Paper scissors rock | Scissors paper rock | Rock, paper, scissors
+2 Magic 8 Ball | Magic 8-Ball | Eight ball | Fortune teller | Cootie catcher | Chatterbox
+2 Roulette | Roulette wheel
+2 Bingo | Bingo balls | Tombola
+2 Shuffle on music | Shuffle play | Random playlist | Spotify shuffle | Shuffle mode
+2 Scratchies | Scratch card | Scratch-its | Scratchie | Instant lottery
+2 Eeny, meeny, miny, moe | Eeny meeny miny mo | Eenie meenie | Counting out rhyme | Ip dip
+2 Lucky dip | Mystery box | Lucky bag | Blind box | Loot box | Gacha | Mystery bag
+2 Claw machine | Crane game | Prize claw | Plinko | Pachinko | Pinball
+2 Random seating | Random draw | Ballot | Ballot draw | Draw from a box | Random selection
+2 Radioactive decay | Atoms decaying | Static noise
+2 Picking a number | Pick a number between 1 and 10 | Guess a number
+2 Daisy petals | Loves me, loves me not | He loves me, he loves me not
+2 Fortune cookie | Tarot cards | Tarot | Tea leaves
+3 Random sample | Random sampling | Simple random sample
+3 Two-up | Two up | Pennies
+3 Pokies | Poker machine | Slot machine | Slots | One-armed bandit
+3 Random name picker | Wheel of names | Classroom name picker | Random team generator | Popsicle sticks | Paddle-pop sticks
+3 Random.org | Atmospheric noise
+3 Dreidel | Teetotum | Spinning top | Put and take top
+3 Knucklebones | Astragali | Casting sticks | Cowrie shells
+3 Monte Carlo method | Monte Carlo simulation | Simulation | Monte Carlo
+3 Draft lottery | NBA draft lottery | Tie-breaker draw | Coin toss at the cricket | Toss | The toss
+3 Penalty shootout | Sudden death
+3 Genetic mutation | Mutations | Which parent's genes you get | Genetics
+3 Brownian motion | Quantum randomness | Quantum
+3 Shuffle algorithm | Fisher-Yates shuffle | Riffle shuffle | Seven shuffles
+4 Galton board | Bean machine | Quincunx
+4 I Ching | Yarrow stalks | Coin oracle
+4 Sortition | Lot | Casting lots | Drawing lots | Lots
+4 Hardware random number generator | Dice-O-Matic | ERNIE | Premium bond machine
+5 Kleroterion | Allotment machine
+6 Lava lamps | Lava lamp wall | Wall of Entropy | LavaRand :: Cloudflare films a wall of about 100 lava lamps in its San Francisco office to help make random numbers that keep websites secure.
+x Clock | Calendar | Calculator :: These always give the same answer.

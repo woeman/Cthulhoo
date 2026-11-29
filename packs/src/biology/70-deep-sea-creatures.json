@@ -1,0 +1,3092 @@
+{
+ "id": "biology-deep-sea-creatures",
+ "text": "Name a creature of the deep sea.",
+ "category": "nature",
+ "flavor": "The sunlight never reaches them, so they make their own. Some use it to lure you closer.",
+ "rules": "Any creature that lives or hunts mainly below about 200 metres, from the twilight zone down to the trenches. Deep-diving whales and seals count; visitors from the shallows don't.",
+ "answers": [
+  {
+   "answer": "Anglerfish",
+   "aliases": [
+    "Anglefish",
+    "Angler",
+    "Deep-sea anglerfish",
+    "Deep sea angler",
+    "Sea devil",
+    "Ceratioid",
+    "Fish with a light",
+    "Fish with a light on its head",
+    "Fish with the light",
+    "Fish with a lantern",
+    "Finding Nemo anglerfish"
+   ],
+   "tier": 1,
+   "lore": "In some kinds the tiny male bites onto the female and fuses with her for life, until he is little more than part of her."
+  },
+  {
+   "answer": "Giant Squid",
+   "aliases": [
+    "Architeuthis"
+   ],
+   "tier": 1,
+   "lore": "Has eyes as big as dinner plates. It was first filmed alive in its own dark world only in 2012."
+  },
+  {
+   "answer": "Colossal Squid",
+   "aliases": [
+    "Mesonychoteuthis"
+   ],
+   "tier": 1,
+   "lore": "The heaviest invertebrate known. In 2025 a young one was filmed alive in the wild for the first time."
+  },
+  {
+   "answer": "Blobfish",
+   "aliases": [
+    "Psychrolutes",
+    "Smooth-head blobfish",
+    "Mr Blobby",
+    "Mister Blobby",
+    "Blob sculpin",
+    "Western blobfish",
+    "Mr Blobby the blobfish"
+   ],
+   "tier": 1,
+   "openSecret": true,
+   "lore": "Only a blob once hauled up. At home, 600 m down, the pressure holds it in an ordinary fishy shape.",
+   "lenient": [
+    {
+     "said": [
+      "Mr Blobby",
+      "Mister Blobby",
+      "Mr Blobby the blobfish"
+     ],
+     "line": "Mr Blobby is one pickled blobfish in a jar at the Australian Museum. The deep counts his whole species. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Gulper Eel",
+   "aliases": [
+    "Pelican eel",
+    "Pelican gulper",
+    "Umbrella-mouth gulper",
+    "Gulper",
+    "Eurypharynx"
+   ],
+   "tier": 1,
+   "lore": "Its hinged mouth is far bigger than the rest of it, and the tip of its tail glows pink."
+  },
+  {
+   "answer": "Vampire Squid",
+   "aliases": [
+    "Vampyroteuthis",
+    "Vampire squid from hell",
+    "Vampyroteuthis infernalis"
+   ],
+   "tier": 1,
+   "lore": "When threatened it turns itself inside out, pulling its webbed arms over its body like a cloak."
+  },
+  {
+   "answer": "Giant Isopod",
+   "aliases": [
+    "Bathynomus",
+    "Giant deep-sea isopod",
+    "Isopod",
+    "Bathynomus giganteus",
+    "Giant slater",
+    "Giant woodlouse",
+    "Giant pill bug",
+    "Giant roly poly",
+    "Giant sea louse"
+   ],
+   "tier": 1,
+   "lore": "A deep-sea cousin of the woodlouse, as big as a shoe. One in a Japanese aquarium went more than five years without eating."
+  },
+  {
+   "answer": "Dumbo Octopus",
+   "aliases": [
+    "Dumbo",
+    "Grimpoteuthis"
+   ],
+   "tier": 1,
+   "lore": "Swims by flapping ear-like fins. Some have been seen almost 7,000 m down, deeper than any other octopus."
+  },
+  {
+   "answer": "Giant Tube Worm",
+   "aliases": [
+    "Tube worm",
+    "Riftia",
+    "Riftia pachyptila"
+   ],
+   "tier": 1,
+   "lore": "Has no mouth and no gut. Bacteria inside it turn chemicals from volcanic vents into food."
+  },
+  {
+   "answer": "Sperm Whale",
+   "aliases": [
+    "Cachalot",
+    "Physeter",
+    "Physeter macrocephalus",
+    "Moby Dick"
+   ],
+   "tier": 1,
+   "lore": "Dives more than 2 km into the dark to hunt squid, holding its breath for over an hour.",
+   "lenient": [
+    {
+     "said": [
+      "Moby Dick"
+     ],
+     "line": "One whale, white, fictional, and written by Herman Melville. You named a character. The deep counts the species."
+    }
+   ]
+  },
+  {
+   "answer": "Viperfish",
+   "aliases": [
+    "Sloane's viperfish",
+    "Chauliodus"
+   ],
+   "tier": 2,
+   "lore": "Its fangs are too long to fit inside its mouth, so they curve back up past its eyes."
+  },
+  {
+   "answer": "Fangtooth",
+   "aliases": [
+    "Fangtooth fish",
+    "Common fangtooth",
+    "Ogrefish",
+    "Anoplogaster"
+   ],
+   "tier": 2,
+   "lore": "Has the largest teeth, for its size, of any fish in the sea."
+  },
+  {
+   "answer": "Lanternfish",
+   "aliases": [
+    "Myctophid"
+   ],
+   "tier": 2,
+   "lore": "Every night, countless lanternfish rise towards the surface to feed, in the largest migration on Earth."
+  },
+  {
+   "answer": "Hatchetfish",
+   "aliases": [
+    "Marine hatchetfish",
+    "Deep-sea hatchetfish",
+    "Argyropelecus",
+    "Silver hatchetfish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Barreleye",
+   "aliases": [
+    "Barreleye fish",
+    "Spookfish",
+    "Macropinna",
+    "Pacific barreleye",
+    "Fish with a see-through head",
+    "See-through head fish",
+    "Transparent head fish"
+   ],
+   "tier": 2,
+   "lore": "Has a see-through head, and inside it two bright green eyes that swivel to look straight up."
+  },
+  {
+   "answer": "Dragonfish",
+   "aliases": [
+    "Black dragonfish",
+    "Barbeled dragonfish",
+    "Deep-sea dragonfish",
+    "Stomiid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oarfish",
+   "aliases": [
+    "Giant oarfish",
+    "King of herrings",
+    "Regalecus",
+    "Doomsday fish",
+    "Earthquake fish",
+    "Messenger from the Sea God's Palace"
+   ],
+   "tier": 2,
+   "lore": "The longest bony fish, up to 8 m long. In Japanese folklore, one washing ashore warns of an earthquake."
+  },
+  {
+   "answer": "Coelacanth",
+   "aliases": [
+    "Latimeria",
+    "Living fossil",
+    "Old fourlegs",
+    "Dinofish"
+   ],
+   "tier": 2,
+   "lore": "Thought extinct for 66 million years, until a museum curator spotted one in a South African catch in 1938."
+  },
+  {
+   "answer": "Frilled Shark",
+   "aliases": [
+    "Frill shark",
+    "Chlamydoselachus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Goblin Shark",
+   "aliases": [
+    "Goblin",
+    "Mitsukurina"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Greenland Shark",
+   "aliases": [
+    "Greenland sleeper",
+    "Gurry shark",
+    "Grey shark",
+    "Somniosus microcephalus"
+   ],
+   "tier": 2,
+   "lore": "May live for around 400 years. Parasites often trail from its eyes, but its retinas still work, showing little sign of age."
+  },
+  {
+   "answer": "Yeti Crab",
+   "aliases": [
+    "Kiwa",
+    "Yeti lobster",
+    "Hoff crab"
+   ],
+   "tier": 2,
+   "lore": "Farms bacteria on its hairy arms, waving them in the warm vent water to feed its crop."
+  },
+  {
+   "answer": "Japanese Spider Crab",
+   "aliases": [
+    "Giant spider crab",
+    "Spider crab",
+    "Taka-ashi-gani"
+   ],
+   "tier": 2,
+   "lore": "Has the longest legs of any arthropod, spanning almost 4 m from claw to claw."
+  },
+  {
+   "answer": "Sea Pig",
+   "aliases": [
+    "Scotoplanes"
+   ],
+   "tier": 2,
+   "lore": "A sea cucumber that walks the abyssal mud on stubby legs, sometimes in herds of hundreds."
+  },
+  {
+   "answer": "Zombie Worm",
+   "aliases": [
+    "Osedax",
+    "Bone-eating worm",
+    "Bone-eating snot-flower",
+    "Boneworm",
+    "Bone-eating snot-flower worm"
+   ],
+   "tier": 2,
+   "lore": "Has no mouth or gut. It bores into the bones of dead whales; one kind is named the bone-eating snot-flower."
+  },
+  {
+   "answer": "Nautilus",
+   "aliases": [
+    "Chambered nautilus",
+    "Nautilus pompilius",
+    "Palau nautilus",
+    "Bellybutton nautilus",
+    "Crusty nautilus",
+    "Allonautilus"
+   ],
+   "tier": 2,
+   "lore": "Sinks by day and rises at night, adjusting the gas in its shell like a submarine."
+  },
+  {
+   "answer": "Black Swallower",
+   "aliases": [
+    "Great swallower",
+    "Chiasmodon",
+    "Swallower"
+   ],
+   "tier": 3,
+   "lore": "Can swallow fish more than twice its own length and ten times its weight."
+  },
+  {
+   "answer": "Stoplight Loosejaw",
+   "aliases": [
+    "Loosejaw",
+    "Malacosteus",
+    "Stoplight fish",
+    "Rat-trap fish"
+   ],
+   "tier": 3,
+   "lore": "Shines a red light most deep-sea animals cannot see, and senses it with a pigment made from chlorophyll."
+  },
+  {
+   "answer": "Bristlemouth",
+   "aliases": [
+    "Cyclothone"
+   ],
+   "tier": 3,
+   "lore": "Perhaps the most numerous backboned animal on Earth, counted in the hundreds of trillions."
+  },
+  {
+   "answer": "Snailfish",
+   "aliases": [
+    "Liparid",
+    "Deepest fish"
+   ],
+   "tier": 3,
+   "lore": "One filmed 8,336 m down in a trench off Japan in 2022 is the deepest fish ever seen."
+  },
+  {
+   "answer": "Tripod Fish",
+   "aliases": [
+    "Tripod spiderfish",
+    "Bathypterois",
+    "Spiderfish",
+    "Abyssal spiderfish"
+   ],
+   "tier": 3,
+   "lore": "Stands on the seabed on three stilt-like fins, facing into the current, waiting for food to drift by."
+  },
+  {
+   "answer": "Rattail",
+   "aliases": [
+    "Grenadier",
+    "Macrourid",
+    "Abyssal grenadier",
+    "Giant grenadier",
+    "Whiptail",
+    "Pacific grenadier"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Orange Roughy",
+   "aliases": [
+    "Roughy",
+    "Slimehead",
+    "Deep sea perch",
+    "Red roughy",
+    "Roughie"
+   ],
+   "tier": 3,
+   "lore": "Can live for more than 200 years."
+  },
+  {
+   "answer": "Patagonian Toothfish",
+   "aliases": [
+    "Chilean sea bass",
+    "Toothfish",
+    "Mero"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Chilean sea bass"
+     ],
+     "line": "A name invented so restaurants could charge more for it. The fish underneath is real. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Hagfish",
+   "aliases": [
+    "Slime eel"
+   ],
+   "tier": 3,
+   "lore": "Can turn a bucket of water to slime in seconds, then ties itself in a knot to wipe itself clean."
+  },
+  {
+   "answer": "Chimaera",
+   "aliases": [
+    "Chimera",
+    "Ghost shark",
+    "Ratfish",
+    "Rabbitfish",
+    "Elephant fish",
+    "Elephant shark",
+    "Australian ghostshark"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Megamouth Shark",
+   "aliases": [
+    "Megamouth",
+    "Megachasma"
+   ],
+   "tier": 3,
+   "lore": "Unknown to science until 1976, when one tangled in a ship's sea anchor off Hawaii."
+  },
+  {
+   "answer": "Cookiecutter Shark",
+   "aliases": [
+    "Cookiecutter",
+    "Cigar shark",
+    "Isistius"
+   ],
+   "tier": 3,
+   "lore": "Bites neat round plugs out of whales, seals and even submarines."
+  },
+  {
+   "answer": "Sixgill Shark",
+   "aliases": [
+    "Bluntnose sixgill",
+    "Sixgill",
+    "Cow shark",
+    "Hexanchus",
+    "Bluntnose sixgill shark",
+    "Hexanchus griseus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lantern Shark",
+   "aliases": [
+    "Etmopterus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sleeper Shark",
+   "aliases": [
+    "Somniosus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Humpback Anglerfish",
+   "aliases": [
+    "Black seadevil",
+    "Humpback angler",
+    "Melanocetus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Snipe Eel",
+   "aliases": [
+    "Nemichthys"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Opah",
+   "aliases": [
+    "Moonfish",
+    "Lampris"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Monkfish",
+   "aliases": [
+    "Goosefish",
+    "Lophius"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pompeii Worm",
+   "aliases": [
+    "Alvinella"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Glass Squid",
+   "aliases": [
+    "Cranchiid",
+    "Taonius",
+    "Galiteuthis",
+    "Megalocranchia",
+    "Cranchiid squid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bigfin Squid",
+   "aliases": [
+    "Magnapinna"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Firefly Squid",
+   "aliases": [
+    "Sparkling enope squid",
+    "Hotaru-ika",
+    "Watasenia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Strawberry Squid",
+   "aliases": [
+    "Cock-eyed squid",
+    "Histioteuthis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Humboldt Squid",
+   "aliases": [
+    "Jumbo squid",
+    "Red devil"
+   ],
+   "tier": 3,
+   "lore": "Hunts in packs and flashes red and white, which earned it the name red devil."
+  },
+  {
+   "answer": "Atolla Jellyfish",
+   "aliases": [
+    "Atolla",
+    "Coronate jellyfish",
+    "Alarm jellyfish",
+    "Crown jellyfish",
+    "Crown jelly"
+   ],
+   "tier": 3,
+   "lore": "When attacked it flashes a ring of blue lights, like a burglar alarm, to call in something bigger."
+  },
+  {
+   "answer": "Siphonophore",
+   "aliases": [
+    "Hula skirt siphonophore",
+    "Erenna"
+   ],
+   "tier": 3,
+   "lore": "Not one animal but a colony of clones. One seen off Western Australia in 2020 may have been 45 m long."
+  },
+  {
+   "answer": "Deep-sea Coral",
+   "aliases": [
+    "Cold-water coral",
+    "Deep-water coral",
+    "Lophelia",
+    "Gorgonian",
+    "Gorgonians",
+    "Sea fan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sea Lily",
+   "aliases": [
+    "Crinoid",
+    "Stalked crinoid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Venus's Flower Basket",
+   "aliases": [
+    "Venus flower basket",
+    "Euplectella"
+   ],
+   "tier": 3,
+   "lore": "A pair of shrimp often live trapped inside for life. In Japan it was once given as a wedding gift."
+  },
+  {
+   "answer": "Glass Sponge",
+   "aliases": [
+    "Hexactinellid"
+   ],
+   "tier": 3,
+   "lore": "Builds a skeleton of silica, like glass. One giant was estimated to be about 11,000 years old."
+  },
+  {
+   "answer": "Scaly-foot Snail",
+   "aliases": [
+    "Scaly-foot gastropod",
+    "Volcano snail",
+    "Sea pangolin",
+    "Chrysomallon"
+   ],
+   "tier": 3,
+   "lore": "Armours its foot with scales of iron sulphide, minerals it builds from the vent water around it."
+  },
+  {
+   "answer": "Vent Shrimp",
+   "aliases": [
+    "Rimicaris",
+    "Eyeless shrimp",
+    "Blind shrimp",
+    "Hydrothermal vent shrimp"
+   ],
+   "tier": 3,
+   "lore": "Has no proper eyes, but a light-sensing patch on its back that may see the faint glow of the vents."
+  },
+  {
+   "answer": "Squat Lobster",
+   "aliases": [
+    "Munidopsis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sea Spider",
+   "aliases": [
+    "Pycnogonid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Phronima",
+   "aliases": [
+    "Pram bug"
+   ],
+   "tier": 3,
+   "lore": "Hollows out a jelly-like salp and lives inside it like a barrel. It is often said to have inspired Alien."
+  },
+  {
+   "answer": "Cuvier's Beaked Whale",
+   "aliases": [
+    "Goose-beaked whale",
+    "Ziphius",
+    "Ziphius cavirostris"
+   ],
+   "tier": 3,
+   "lore": "Holds the record for the deepest and longest dives of any mammal: almost 3,000 m, and over three hours."
+  },
+  {
+   "answer": "Beaked Whale",
+   "aliases": [
+    "Mesoplodon",
+    "Ziphiid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Elephant Seal",
+   "aliases": [
+    "Southern elephant seal",
+    "Northern elephant seal"
+   ],
+   "tier": 3,
+   "lore": "Spends most of its life underwater, diving past 2,000 m and holding its breath for up to two hours."
+  },
+  {
+   "answer": "Headless Chicken Monster",
+   "aliases": [
+    "Headless chicken fish",
+    "Swimming sea cucumber",
+    "Enypniastes",
+    "Headless chicken",
+    "Pink see-through fantasia"
+   ],
+   "tier": 3,
+   "lore": "A swimming sea cucumber, named for its looks. It glides over the seabed on webbed veils."
+  },
+  {
+   "answer": "Telescope Octopus",
+   "aliases": [
+    "Amphitretus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Giant Phantom Jelly",
+   "aliases": [
+    "Stygiomedusa",
+    "Phantom jellyfish"
+   ],
+   "tier": 3,
+   "lore": "Its four ribbon-like arms trail for 10 m. It has been seen only about a hundred times in a century."
+  },
+  {
+   "answer": "Football Fish",
+   "aliases": [
+    "Himantolophus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Triplewart Seadevil",
+   "aliases": [
+    "Cryptopsaras"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hairy Angler",
+   "aliases": [
+    "Caulophryne",
+    "Fanfin seadevil",
+    "Fanfin angler",
+    "Fanfin",
+    "Hairy seadevil"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sabretooth Fish",
+   "aliases": [
+    "Sabretooth",
+    "Evermannella",
+    "Sabertooth Fish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Daggertooth",
+   "aliases": [
+    "Anotopterus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lancetfish",
+   "aliases": [
+    "Longnose lancetfish",
+    "Alepisaurus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Telescopefish",
+   "aliases": [
+    "Gigantura"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Snaggletooth",
+   "aliases": [
+    "Astronesthes"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Barracudina",
+   "tier": 4
+  },
+  {
+   "answer": "Whalefish",
+   "aliases": [
+    "Cetomimid",
+    "Tapetail",
+    "Bignose fish"
+   ],
+   "tier": 4,
+   "lore": "For decades its larvae, males and females were thought to be three different families of fish."
+  },
+  {
+   "answer": "Deep-sea Lizardfish",
+   "aliases": [
+    "Bathysaurus",
+    "Lizardfish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cusk Eel",
+   "aliases": [
+    "Abyssobrotula",
+    "Ophidiid",
+    "Abyssobrotula galatheae",
+    "Brotula",
+    "Cusk"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Eelpout",
+   "aliases": [
+    "Zoarcid",
+    "Vent eelpout"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Greenland Halibut",
+   "aliases": [
+    "Greenland turbot",
+    "Black halibut"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sablefish",
+   "aliases": [
+    "Black cod"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hoki",
+   "aliases": [
+    "Blue grenadier",
+    "Blue hake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Black Scabbardfish",
+   "aliases": [
+    "Black scabbard",
+    "Espada",
+    "Scabbardfish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Escolar",
+   "aliases": [
+    "Walu"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Oilfish",
+   "tier": 4
+  },
+  {
+   "answer": "Dealfish",
+   "aliases": [
+    "Ribbonfish",
+    "Trachipterus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sea Toad",
+   "aliases": [
+    "Coffinfish",
+    "Chaunax"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Deep-sea Batfish",
+   "aliases": [
+    "Ogcocephalid"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Antarctic Toothfish",
+   "tier": 4
+  },
+  {
+   "answer": "Mariana Snailfish",
+   "aliases": [
+    "Hadal snailfish",
+    "Pseudoliparis",
+    "Kermadec snailfish",
+    "Mariana hadal snailfish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pacific Blackdragon",
+   "aliases": [
+    "Black dragon",
+    "Ribbon sawtail fish",
+    "Idiacanthus"
+   ],
+   "tier": 4,
+   "lore": "Its larvae carry their eyes at the ends of long stalks, sometimes a third as long as their bodies."
+  },
+  {
+   "answer": "Pacific Sleeper Shark",
+   "tier": 4
+  },
+  {
+   "answer": "Gulper Shark",
+   "aliases": [
+    "Endeavour dogfish",
+    "Harrisson's dogfish",
+    "Harrisson's deepsea dogfish",
+    "Southern dogfish",
+    "Deepwater dogfish",
+    "Deep-sea dogfish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kitefin Shark",
+   "aliases": [
+    "Kitefin",
+    "Seal shark",
+    "Dalatias"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Viper Dogfish",
+   "aliases": [
+    "Viper shark"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Portuguese Dogfish",
+   "aliases": [
+    "Portuguese shark"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Velvet Belly Lanternshark",
+   "aliases": [
+    "Velvet belly"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dwarf Lanternshark",
+   "tier": 4
+  },
+  {
+   "answer": "Cockatoo Squid",
+   "tier": 4
+  },
+  {
+   "answer": "Piglet Squid",
+   "aliases": [
+    "Helicocranchia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ram's Horn Squid",
+   "aliases": [
+    "Spirula"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dana Octopus Squid",
+   "aliases": [
+    "Taningia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Glass Octopus",
+   "aliases": [
+    "Vitreledonella"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Seven-arm Octopus",
+   "aliases": [
+    "Seven-armed octopus",
+    "Haliphron"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Flapjack Octopus",
+   "aliases": [
+    "Opisthoteuthis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Whiplash Squid",
+   "aliases": [
+    "Mastigoteuthis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cirrate Octopus",
+   "aliases": [
+    "Cirrate",
+    "Finned octopus",
+    "Cirroteuthis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jewel Squid",
+   "tier": 4
+  },
+  {
+   "answer": "Big Red Jelly",
+   "aliases": [
+    "Tiburonia",
+    "Big red jellyfish",
+    "Big red"
+   ],
+   "tier": 4,
+   "lore": "Nearly a metre across, with thick arms instead of tentacles. It was only described in 2003."
+  },
+  {
+   "answer": "Deepstaria",
+   "tier": 4
+  },
+  {
+   "answer": "Helmet Jellyfish",
+   "aliases": [
+    "Helmet jelly",
+    "Periphylla",
+    "Santa's hat jellyfish",
+    "Santa hat jellyfish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Black Coral",
+   "aliases": [
+    "Antipatharian"
+   ],
+   "tier": 4,
+   "lore": "Some colonies are over 4,000 years old, among the oldest living animals known."
+  },
+  {
+   "answer": "Venus Flytrap Anemone",
+   "aliases": [
+    "Flytrap anemone"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Carnivorous Sponge",
+   "aliases": [
+    "Chondrocladia",
+    "Death-ball sponge"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Harp Sponge",
+   "aliases": [
+    "Chondrocladia lyra"
+   ],
+   "tier": 4,
+   "lore": "A sponge that hunts, snagging tiny animals on the hooked threads of its harp-shaped branches."
+  },
+  {
+   "answer": "Giant Larvacean",
+   "aliases": [
+    "Larvacean",
+    "Bathochordaeus"
+   ],
+   "tier": 4,
+   "lore": "Builds a house of mucus up to a metre wide, and abandons it when it clogs."
+  },
+  {
+   "answer": "Predatory Tunicate",
+   "aliases": [
+    "Megalodicopia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hydrothermal Vent Crab",
+   "aliases": [
+    "Vent crab",
+    "Bythograea"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Golden King Crab",
+   "aliases": [
+    "Brown king crab"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Deep-sea Red Crab",
+   "aliases": [
+    "Chaceon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Supergiant Amphipod",
+   "aliases": [
+    "Giant amphipod",
+    "Alicella"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Giant Sea Spider",
+   "tier": 4
+  },
+  {
+   "answer": "Giant Ostracod",
+   "aliases": [
+    "Gigantocypris"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pygmy Sperm Whale",
+   "tier": 4
+  },
+  {
+   "answer": "Dwarf Sperm Whale",
+   "tier": 4
+  },
+  {
+   "answer": "Northern Bottlenose Whale",
+   "aliases": [
+    "Bottlenose whale"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pilot Whale",
+   "aliases": [
+    "Long-finned pilot whale",
+    "Short-finned pilot whale",
+    "Blackfish",
+    "Pothead whale",
+    "Globicephala"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Narwhal",
+   "aliases": [
+    "Unicorn whale",
+    "Unicorn of the sea",
+    "Monodon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bearded Seadevil",
+   "aliases": [
+    "Linophryne",
+    "Netdevil"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Swordfish",
+   "aliases": [
+    "Broadbill",
+    "Xiphias",
+    "Xiphias gladius"
+   ],
+   "tier": 4,
+   "lore": "By day it hunts hundreds of metres down, heating its eyes and brain to see in the cold dark."
+  },
+  {
+   "answer": "Deep-sea Skate",
+   "aliases": [
+    "Bathyraja",
+    "Deepwater skate"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bigeye Thresher",
+   "aliases": [
+    "Bigeye thresher shark",
+    "Alopias superciliosus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Deep-water Catshark",
+   "aliases": [
+    "Catshark",
+    "Apristurus",
+    "Pentanchid"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pyrosome",
+   "aliases": [
+    "Sea pickle",
+    "Pyrosoma"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pink ling",
+   "aliases": [
+    "Ling",
+    "Pink cusk-eel"
+   ],
+   "tier": 4,
+   "lore": "Sold at the fish shop as ling, and trawled from as deep as a kilometre down off southern Australia."
+  },
+  {
+   "answer": "Blue-eye trevalla",
+   "aliases": [
+    "Blue-eye",
+    "Blue-eye cod",
+    "Deep sea trevalla",
+    "Blue-eye trevally",
+    "Bluenose"
+   ],
+   "tier": 4,
+   "lore": "A favourite of Australian fish shops, hooked on the continental slope a few hundred metres down."
+  },
+  {
+   "answer": "Tasmanian giant crab",
+   "aliases": [
+    "Giant crab",
+    "Giant Tasmanian crab",
+    "Tasmanian king crab",
+    "Giant deepwater crab"
+   ],
+   "tier": 4,
+   "lore": "One of the heaviest crabs in the world, well over ten kilograms, from the edge of the shelf south of Australia."
+  },
+  {
+   "answer": "Scampi",
+   "aliases": [
+    "Langoustine",
+    "Langoustines",
+    "Norway lobster",
+    "Dublin Bay prawn",
+    "Deep-sea scampi"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Scampi"
+     ],
+     "line": "Mostly known crumbed with chips. It does live hundreds of metres down, so it counts."
+    }
+   ]
+  },
+  {
+   "answer": "Wolftrap Angler",
+   "aliases": [
+    "Lasiognathus",
+    "Wolftrap seadevil"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Whipnose Angler",
+   "aliases": [
+    "Whipnose",
+    "Gigantactis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ghostly Seadevil",
+   "aliases": [
+    "Haplophryne"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dreamer",
+   "aliases": [
+    "Oneirodes"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bigscale",
+   "aliases": [
+    "Ridgehead",
+    "Melamphaid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cutthroat Eel",
+   "aliases": [
+    "Synaphobranchid",
+    "Arrowtooth eel"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Deep-sea Spiny Eel",
+   "aliases": [
+    "Notacanth",
+    "Notacanthid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Halosaur",
+   "tier": 5
+  },
+  {
+   "answer": "Slickhead",
+   "aliases": [
+    "Alepocephalid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tubeshoulder",
+   "tier": 5
+  },
+  {
+   "answer": "Pearleye",
+   "tier": 5
+  },
+  {
+   "answer": "Waryfish",
+   "tier": 5
+  },
+  {
+   "answer": "Crestfish",
+   "aliases": [
+    "Lophotus",
+    "Unicorn crestfish"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tube-eye",
+   "aliases": [
+    "Thread-tail",
+    "Stylephorus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Flabby Whalefish",
+   "tier": 5
+  },
+  {
+   "answer": "Red Velvet Whalefish",
+   "aliases": [
+    "Red whalefish"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Scaly Dragonfish",
+   "tier": 5
+  },
+  {
+   "answer": "Lightfish",
+   "tier": 5
+  },
+  {
+   "answer": "Deep-sea Smelt",
+   "aliases": [
+    "Bathylagid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Greeneye",
+   "tier": 5
+  },
+  {
+   "answer": "Alfonsino",
+   "aliases": [
+    "Splendid alfonsino",
+    "Beryx",
+    "Imperador"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Oreo",
+   "aliases": [
+    "Oreo dory",
+    "Smooth oreo",
+    "Black oreo",
+    "Oreo dories",
+    "Spiky oreo",
+    "Warty oreo"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pelagic Armourhead",
+   "aliases": [
+    "Pelagic Armorhead"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Thornyhead",
+   "aliases": [
+    "Shortspine thornyhead",
+    "Idiot fish"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Roundnose Grenadier",
+   "tier": 5
+  },
+  {
+   "answer": "Pacific Viperfish",
+   "tier": 5
+  },
+  {
+   "answer": "Fathead Sculpin",
+   "tier": 5
+  },
+  {
+   "answer": "Snake Mackerel",
+   "tier": 5
+  },
+  {
+   "answer": "Whiptail Gulper",
+   "aliases": [
+    "Saccopharynx"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ninja Lanternshark",
+   "aliases": [
+    "Etmopterus benchleyi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pocket Shark",
+   "aliases": [
+    "Mollisquama"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Prickly Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Bramble Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Angular Roughshark",
+   "aliases": [
+    "Roughshark"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Birdbeak Dogfish",
+   "tier": 5
+  },
+  {
+   "answer": "Crocodile Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Smalltooth Sand Tiger",
+   "tier": 5
+  },
+  {
+   "answer": "Lollipop Catshark",
+   "tier": 5
+  },
+  {
+   "answer": "Longnose Chimaera",
+   "tier": 5
+  },
+  {
+   "answer": "Ghost Octopus",
+   "aliases": [
+    "Casper",
+    "Casper octopus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vent Octopus",
+   "aliases": [
+    "Vulcanoctopus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chiroteuthis",
+   "tier": 5
+  },
+  {
+   "answer": "Octopoteuthis",
+   "tier": 5
+  },
+  {
+   "answer": "Apolemia",
+   "tier": 5
+  },
+  {
+   "answer": "Giant Siphonophore",
+   "aliases": [
+    "Praya",
+    "Praya dubia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Flying Spaghetti Monster",
+   "aliases": [
+    "Bathyphysa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Darth Vader Jellyfish",
+   "aliases": [
+    "Bathykorus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Red Paper Lantern Jellyfish",
+   "aliases": [
+    "Benthocodon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Firework Jellyfish",
+   "aliases": [
+    "Halitrephes"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Crossota",
+   "tier": 5
+  },
+  {
+   "answer": "Bamboo Coral",
+   "tier": 5
+  },
+  {
+   "answer": "Bubblegum Coral",
+   "aliases": [
+    "Paragorgia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ping-pong Tree Sponge",
+   "tier": 5
+  },
+  {
+   "answer": "Brisingid Starfish",
+   "aliases": [
+    "Brisingid",
+    "Brisingida"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Acanthephyra",
+   "tier": 5
+  },
+  {
+   "answer": "Hirondellea",
+   "aliases": [
+    "Hadal amphipod"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Blind Lobster",
+   "aliases": [
+    "Polychelid",
+    "Deep-sea blind lobster"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vent Mussel",
+   "aliases": [
+    "Bathymodiolus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Giant White Clam",
+   "aliases": [
+    "Calyptogena",
+    "Vent clam"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Methane Ice Worm",
+   "aliases": [
+    "Ice worm",
+    "Hesiocaeca"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Squidworm",
+   "aliases": [
+    "Teuthidodrilus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Deep-sea Acorn Worm",
+   "aliases": [
+    "Acorn worm",
+    "Enteropneust"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Baird's Beaked Whale",
+   "tier": 5
+  },
+  {
+   "answer": "Blainville's Beaked Whale",
+   "aliases": [
+    "Dense-beaked whale",
+    "Mesoplodon densirostris"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bigeye Tuna",
+   "aliases": [
+    "Thunnus obesus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hooded Seal",
+   "aliases": [
+    "Cystophora cristata"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Weddell Seal",
+   "aliases": [
+    "Leptonychotes weddellii"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Risso's Dolphin",
+   "aliases": [
+    "Grampus",
+    "Grampus griseus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spade-toothed Whale",
+   "aliases": [
+    "Spade-toothed beaked whale",
+    "Mesoplodon traversii"
+   ],
+   "tier": 5,
+   "lore": "The rarest whale known, never seen alive. One washed up in New Zealand in 2024, and was the first ever dissected."
+  },
+  {
+   "answer": "Strap-toothed Whale",
+   "aliases": [
+    "Strap-toothed beaked whale",
+    "Layard's beaked whale"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Southern Bottlenose Whale",
+   "aliases": [
+    "Hyperoodon planifrons"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Arnoux's Beaked Whale",
+   "aliases": [
+    "Southern four-toothed whale"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sato's Beaked Whale",
+   "aliases": [
+    "Berardius minimus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sowerby's Beaked Whale",
+   "aliases": [
+    "North Sea beaked whale"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gervais' Beaked Whale",
+   "aliases": [
+    "Antillean beaked whale",
+    "Gulf Stream beaked whale"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "True's Beaked Whale",
+   "tier": 5
+  },
+  {
+   "answer": "Gray's Beaked Whale",
+   "aliases": [
+    "Scamperdown whale"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hector's Beaked Whale",
+   "tier": 5
+  },
+  {
+   "answer": "Andrews' Beaked Whale",
+   "tier": 5
+  },
+  {
+   "answer": "Hubbs' Beaked Whale",
+   "tier": 5
+  },
+  {
+   "answer": "Ginkgo-toothed Beaked Whale",
+   "tier": 5
+  },
+  {
+   "answer": "Stejneger's Beaked Whale",
+   "aliases": [
+    "Bering Sea beaked whale"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pygmy Beaked Whale",
+   "aliases": [
+    "Peruvian beaked whale"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Deraniyagala's Beaked Whale",
+   "tier": 5
+  },
+  {
+   "answer": "Perrin's Beaked Whale",
+   "tier": 5
+  },
+  {
+   "answer": "Ramari's Beaked Whale",
+   "tier": 5
+  },
+  {
+   "answer": "Longman's Beaked Whale",
+   "aliases": [
+    "Tropical bottlenose whale",
+    "Indopacetus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shepherd's Beaked Whale",
+   "aliases": [
+    "Tasman beaked whale",
+    "Tasmacetus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pygmy Shark",
+   "aliases": [
+    "Euprotomicrus bispinatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spined Pygmy Shark",
+   "aliases": [
+    "Squaliolus laticaudus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Taillight Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Largetooth Cookiecutter Shark",
+   "aliases": [
+    "Isistius plutodus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bigeye Sand Tiger",
+   "aliases": [
+    "Odontaspis noronhai"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Great Lanternshark",
+   "aliases": [
+    "Etmopterus princeps"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Smooth Lanternshark",
+   "tier": 5
+  },
+  {
+   "answer": "Blackbelly Lanternshark",
+   "aliases": [
+    "Etmopterus lucifer"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Splendid Lanternshark",
+   "tier": 5
+  },
+  {
+   "answer": "Bigeye Sixgill Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Sharpnose Sevengill Shark",
+   "aliases": [
+    "Sharpnose sevengill",
+    "Heptranchias perlo"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rough Longnose Dogfish",
+   "tier": 5
+  },
+  {
+   "answer": "Velvet Dogfish",
+   "aliases": [
+    "Zameus squamulosus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Smallmouth Velvet Dogfish",
+   "tier": 5
+  },
+  {
+   "answer": "Black Dogfish",
+   "aliases": [
+    "Centroscyllium fabricii"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ornate Dogfish",
+   "tier": 5
+  },
+  {
+   "answer": "Roughskin Dogfish",
+   "tier": 5
+  },
+  {
+   "answer": "Granular Dogfish",
+   "tier": 5
+  },
+  {
+   "answer": "Combtooth Dogfish",
+   "tier": 5
+  },
+  {
+   "answer": "Bareskin Dogfish",
+   "tier": 5
+  },
+  {
+   "answer": "Leafscale Gulper Shark",
+   "aliases": [
+    "Centrophorus squamosus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Little Gulper Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Dwarf Gulper Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Pygmy Ribbontail Catshark",
+   "aliases": [
+    "Eridacnis radcliffei"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ghost Catshark",
+   "tier": 5
+  },
+  {
+   "answer": "Bahamas Sawshark",
+   "aliases": [
+    "Pristiophorus schroederi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Little Sleeper Shark",
+   "aliases": [
+    "Somniosus rostratus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Southern Sleeper Shark",
+   "aliases": [
+    "Somniosus antarcticus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bumpy Snailfish",
+   "aliases": [
+    "Careproctus colliculi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dark Snailfish",
+   "aliases": [
+    "Careproctus yanceyi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sleek Snailfish",
+   "aliases": [
+    "Paraliparis em"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Australasian Narrow-nosed Spookfish",
+   "aliases": [
+    "Narrow-nosed spookfish",
+    "Harriotta avia"
+   ],
+   "tier": 5,
+   "lore": "A ghost shark, a deep-water cousin of the sharks, named in 2024 from the waters off New Zealand."
+  },
+  {
+   "answer": "Bathynomus vaderi",
+   "aliases": [
+    "Darth Vader isopod",
+    "Darth Vader sea bug"
+   ],
+   "tier": 5,
+   "lore": "A supergiant isopod from the South China Sea, named in 2025 after Darth Vader, whose helmet its head resembles."
+  },
+  {
+   "answer": "Black-eyed Squid",
+   "aliases": [
+    "Gonatus",
+    "Gonatus onyx",
+    "Gonatid"
+   ],
+   "tier": 5,
+   "lore": "Unusually for a squid, the mother cradles her eggs in her arms for months until they hatch."
+  },
+  {
+   "answer": "Graneledone",
+   "aliases": [
+    "Graneledone boreopacifica"
+   ],
+   "tier": 5,
+   "lore": "One was watched guarding her eggs 1,400 m down for 53 months, the longest brooding known of any animal."
+  },
+  {
+   "answer": "Pearl Octopus",
+   "aliases": [
+    "Muusoctopus",
+    "Muusoctopus robustus"
+   ],
+   "tier": 5,
+   "lore": "Thousands gather to brood at warm springs 3,200 m down off California, a place called the Octopus Garden."
+  },
+  {
+   "answer": "Stauroteuthis",
+   "aliases": [
+    "Glowing sucker octopus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cycloteuthis",
+   "tier": 5
+  },
+  {
+   "answer": "Brachioteuthis",
+   "tier": 5
+  },
+  {
+   "answer": "Bolitaena",
+   "tier": 5
+  },
+  {
+   "answer": "Japetella",
+   "tier": 5
+  },
+  {
+   "answer": "Promachoteuthis",
+   "tier": 5
+  },
+  {
+   "answer": "Lepidoteuthis",
+   "tier": 5
+  },
+  {
+   "answer": "Grimalditeuthis",
+   "tier": 5
+  },
+  {
+   "answer": "Joubiniteuthis",
+   "tier": 5
+  },
+  {
+   "answer": "Bathyteuthis",
+   "tier": 5
+  },
+  {
+   "answer": "Lycoteuthis",
+   "tier": 5
+  },
+  {
+   "answer": "Pyroteuthis",
+   "tier": 5
+  },
+  {
+   "answer": "Enoploteuthis",
+   "tier": 5
+  },
+  {
+   "answer": "Batoteuthis",
+   "tier": 5
+  },
+  {
+   "answer": "Neoteuthis",
+   "tier": 5
+  },
+  {
+   "answer": "Pholidoteuthis",
+   "tier": 5
+  },
+  {
+   "answer": "Krøyer's Deep Sea Anglerfish",
+   "aliases": [
+    "Ceratias",
+    "Ceratias holboelli"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Umbellula",
+   "aliases": [
+    "Deep-sea sea pen",
+    "Deep sea pen"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shortraker Rockfish",
+   "aliases": [
+    "Sebastes borealis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rougheye Rockfish",
+   "aliases": [
+    "Sebastes aleutianus"
+   ],
+   "tier": 5,
+   "lore": "Among the longest-lived fish known: one was aged at 205 years."
+  },
+  {
+   "answer": "Blue ling",
+   "tier": 5
+  },
+  {
+   "answer": "Gemfish",
+   "aliases": [
+    "King barracouta"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ribaldo",
+   "aliases": [
+    "Common mora",
+    "Deep-sea cod"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Royal red prawn",
+   "aliases": [
+    "Royal red",
+    "Royal red shrimp"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Scarlet prawn",
+   "aliases": [
+    "Carabinero",
+    "Carabineros",
+    "Scarlet shrimp",
+    "Cardinal prawn"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Faceless cusk",
+   "aliases": [
+    "Faceless fish",
+    "Faceless cusk eel",
+    "Typhlonus nasus"
+   ],
+   "tier": 5,
+   "lore": "Trawled from four kilometres down off eastern Australia in 2017, the first seen in those waters since 1873."
+  },
+  {
+   "answer": "King dory",
+   "tier": 5
+  },
+  {
+   "answer": "Mirror dory",
+   "tier": 5
+  },
+  {
+   "answer": "Hapuku",
+   "aliases": [
+    "Hapuka",
+    "New Zealand groper"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wreckfish",
+   "aliases": [
+    "Bass groper",
+    "Bass grouper",
+    "Stone bass",
+    "Polyprion"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Frostfish",
+   "aliases": [
+    "Silver scabbardfish",
+    "Southern frostfish"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ocean perch",
+   "aliases": [
+    "Bigeye ocean perch",
+    "Pacific ocean perch",
+    "Redfish"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Deepwater flathead",
+   "aliases": [
+    "Deep-sea flathead"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Prickly dogfish",
+   "tier": 5
+  },
+  {
+   "answer": "False catshark",
+   "tier": 5
+  },
+  {
+   "answer": "Sixgill stingray",
+   "tier": 5
+  },
+  {
+   "answer": "Icefish",
+   "aliases": [
+    "Crocodile icefish",
+    "White-blooded fish",
+    "Antarctic icefish"
+   ],
+   "tier": 5,
+   "lore": "The only animals with a backbone and no red blood cells. Their blood runs clear in the cold of the Southern Ocean."
+  },
+  {
+   "answer": "Pomfret",
+   "aliases": [
+    "Ray's bream",
+    "Atlantic pomfret",
+    "Bigscale pomfret"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Atlantic halibut",
+   "aliases": [
+    "Halibut",
+    "Pacific halibut"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sawtooth eel",
+   "tier": 5
+  },
+  {
+   "answer": "Bony-eared assfish",
+   "aliases": [
+    "Assfish"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bloodybelly comb jelly",
+   "aliases": [
+    "Blood-belly comb jelly"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Stubby squid",
+   "aliases": [
+    "Bobtail squid",
+    "Googly-eyed squid",
+    "North Pacific bobtail squid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gummy squirrel",
+   "tier": 5
+  },
+  {
+   "answer": "Arrow worm",
+   "aliases": [
+    "Arrow worms",
+    "Chaetognath"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Beard worm",
+   "aliases": [
+    "Beard worms",
+    "Pogonophoran"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Elvis worm",
+   "aliases": [
+    "Elvis worms",
+    "Scale worm",
+    "Scale worms",
+    "Glitter worm"
+   ],
+   "tier": 5,
+   "lore": "Deep-sea scale worms named in 2020 for their shimmering, sequin-like scales."
+  },
+  {
+   "answer": "Gossamer worm",
+   "aliases": [
+    "Tomopteris"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Green bomber worm",
+   "aliases": [
+    "Green bomber",
+    "Bomber worm",
+    "Swima"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pigbutt worm",
+   "aliases": [
+    "Flying buttocks"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pancake urchin",
+   "aliases": [
+    "Leather urchin",
+    "Tam o' Shanter urchin"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Precious coral",
+   "aliases": [
+    "Red coral",
+    "Pink coral"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gold coral",
+   "tier": 5
+  },
+  {
+   "answer": "Cosmic jellyfish",
+   "aliases": [
+    "Cosmic jelly"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dinner plate jelly",
+   "aliases": [
+    "Dinner plate jellyfish",
+    "Solmissus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dandelion siphonophore",
+   "aliases": [
+    "Dandelion animal"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pearlside",
+   "aliases": [
+    "Pearlsides"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Flashlight fish",
+   "aliases": [
+    "Splitfin flashlightfish"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jellynose fish",
+   "aliases": [
+    "Jellynose",
+    "Tadpole fish",
+    "Ateleopus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Grideye fish",
+   "aliases": [
+    "Grideye",
+    "Ipnops"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ocean sunfish",
+   "aliases": [
+    "Sunfish",
+    "Mola mola",
+    "Mola"
+   ],
+   "tier": 5,
+   "lore": "It basks at the surface to warm up between dives of several hundred metres, where it hunts jellies.",
+   "lenient": [
+    {
+     "line": "Famous for sunbathing at the surface. It does dive for food, so the deep grudgingly counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Stargazer",
+   "aliases": [
+    "Stargazers",
+    "Giant stargazer"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bar cod",
+   "aliases": [
+    "Banded rockcod",
+    "Bar rockcod"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Greeneye spurdog",
+   "aliases": [
+    "Greeneye dogfish",
+    "Green-eyed dogfish"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Silky jelly",
+   "aliases": [
+    "Silky medusa",
+    "Colobonema"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gibberfish",
+   "tier": 5
+  },
+  {
+   "answer": "Pricklefish",
+   "tier": 5
+  },
+  {
+   "answer": "Hammerjaw",
+   "tier": 5
+  },
+  {
+   "answer": "Bobtail snipe eel",
+   "aliases": [
+    "Bobtail eel"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Snubnosed eel",
+   "aliases": [
+    "Snubnose eel",
+    "Pugnose eel"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Duckbill eel",
+   "aliases": [
+    "Witch eel"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Longneck eel",
+   "tier": 5
+  },
+  {
+   "answer": "Ethereal snailfish",
+   "tier": 5
+  },
+  {
+   "answer": "Deep-sea sole",
+   "tier": 5
+  },
+  {
+   "answer": "Tonguefish",
+   "tier": 5
+  },
+  {
+   "answer": "Armoured searobin",
+   "aliases": [
+    "Armored searobin",
+    "Armoured gurnard"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Brownsnout Spookfish",
+   "aliases": [
+    "Dolichopteryx"
+   ],
+   "tier": 6,
+   "lore": "The only backboned animal known to focus light with a mirror instead of a lens. Each eye is split in two."
+  },
+  {
+   "answer": "Xenophyophore",
+   "aliases": [
+    "Syringammina"
+   ],
+   "tier": 6,
+   "lore": "A single cell up to 20 cm across, among the largest cells on Earth. They carpet parts of the abyssal plains."
+  },
+  {
+   "answer": "Sea Daisy",
+   "aliases": [
+    "Xyloplax"
+   ],
+   "tier": 6,
+   "lore": "Found in 1986 on sunken wood a kilometre down: a starfish relative shaped like a small daisy, with no arms at all."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Deep-sea fish",
+   "aliases": [
+    "Deep sea creature",
+    "Deep sea animal",
+    "Deep sea monster",
+    "Deep sea shark",
+    "Deep sea squid",
+    "Deep sea octopus",
+    "Deep sea jellyfish",
+    "Deep sea crabs",
+    "Deep sea shrimp",
+    "Deep sea worm",
+    "Deep sea eel",
+    "Abyssal fish",
+    "Glowing fish",
+    "Bioluminescent fish"
+   ],
+   "reason": "There are thousands of those. Name one."
+  },
+  {
+   "answer": "Octopus",
+   "aliases": [
+    "Octopi",
+    "Giant octopus",
+    "Giant Pacific octopus",
+    "Common octopus",
+    "Blue-ringed octopus",
+    "Mimic octopus",
+    "Blanket octopus"
+   ],
+   "reason": "Octopuses live at every depth. Name one of the deep ones."
+  },
+  {
+   "answer": "Squid",
+   "reason": "Squid live at every depth. Name one of the deep ones."
+  },
+  {
+   "answer": "Jellyfish",
+   "aliases": [
+    "Jelly"
+   ],
+   "reason": "Most drift near the surface. Name one of the deep ones."
+  },
+  {
+   "answer": "Shark",
+   "aliases": [
+    "Gummy shark",
+    "Sawshark",
+    "Piked dogfish",
+    "Spiny dogfish",
+    "Spurdog",
+    "Dogfish",
+    "Sevengill shark",
+    "Flake",
+    "Wobbegong",
+    "Port Jackson shark",
+    "Grey nurse shark",
+    "Gray nurse shark",
+    "Bronze whaler",
+    "Reef shark",
+    "Blacktip reef shark",
+    "Nurse shark",
+    "Lemon shark"
+   ],
+   "reason": "Most sharks hunt nearer the surface. Name one of the deep ones."
+  },
+  {
+   "answer": "Whale",
+   "aliases": [
+    "Blue whale",
+    "Humpback whale",
+    "Killer whale",
+    "Orca",
+    "Grey whale",
+    "Gray whale",
+    "Minke whale",
+    "Right whale",
+    "Bowhead whale",
+    "Fin whale",
+    "Sei whale",
+    "Bryde's whale",
+    "Beluga",
+    "Humpback",
+    "Southern right whale",
+    "Beluga whale"
+   ],
+   "reason": "Most whales feed near the surface. Name one that dives deep."
+  },
+  {
+   "answer": "Seal",
+   "aliases": [
+    "Sea lion",
+    "Walrus",
+    "Fur seal",
+    "Leopard seal",
+    "Australian sea lion",
+    "Monk seal"
+   ],
+   "reason": "Most seals feed in the shallows. Name one that dives deep."
+  },
+  {
+   "answer": "Crab",
+   "aliases": [
+    "Shrimp",
+    "Prawn",
+    "Lobster",
+    "Eel",
+    "Worm",
+    "Starfish",
+    "Sea star",
+    "Brittle star",
+    "Sea cucumber",
+    "Sea urchin",
+    "Sea anemone",
+    "Anemone",
+    "Sponge",
+    "Snail",
+    "Clam",
+    "Comb jelly",
+    "Ctenophore",
+    "Spiny lobster",
+    "Rock lobster",
+    "King crab",
+    "Red king crab",
+    "Snow crab",
+    "Feather star",
+    "Basket star",
+    "Sea pen",
+    "Amphipod",
+    "Copepod",
+    "Skate",
+    "Mussel",
+    "Mussels",
+    "Tiger prawn",
+    "King prawn",
+    "Banana prawn",
+    "Bristle worm",
+    "Bobbit worm",
+    "Ribbon worm",
+    "Spoon worm",
+    "Peanut worm",
+    "Urchin",
+    "Barnacle",
+    "Barnacles",
+    "Sea snail",
+    "Clams",
+    "Scallop",
+    "Scallops",
+    "Sea sponge",
+    "Plankton",
+    "Zooplankton"
+   ],
+   "reason": "They live at every depth. Name one of the deep ones."
+  },
+  {
+   "answer": "Fish",
+   "aliases": [
+    "Whitefish",
+    "Ugly fish",
+    "Weird fish"
+   ],
+   "reason": "That covers a lot of water. Name a deep one."
+  },
+  {
+   "answer": "Coral",
+   "aliases": [
+    "Coral reef",
+    "Brain coral"
+   ],
+   "reason": "Reef corals need sunlight. Name one of the cold, dark kinds."
+  },
+  {
+   "answer": "Clownfish",
+   "aliases": [
+    "Nemo",
+    "Dory",
+    "Blue tang",
+    "Seahorse",
+    "Pufferfish",
+    "Lionfish",
+    "Parrotfish",
+    "Sea turtle",
+    "Turtle",
+    "Sea otter",
+    "Octopus Paul",
+    "Pipefishs",
+    "Hogfishs",
+    "Ponyfish",
+    "Bonefish",
+    "Milkfish",
+    "Ladyfish",
+    "Weakfish",
+    "Cuttlefish",
+    "Slipper lobster",
+    "Spotted handfish",
+    "Flounder",
+    "Spanish dancer",
+    "Nudibranch",
+    "Sea slug",
+    "Sea hare",
+    "Loggerhead turtle",
+    "Green turtle",
+    "Hawksbill turtle",
+    "Leafy sea dragon",
+    "Weedy sea dragon",
+    "Sea dragon",
+    "Giant cuttlefish",
+    "Crown-of-thorns starfish",
+    "Blue groper",
+    "Eastern blue groper",
+    "Barramundi",
+    "Snapper",
+    "Flathead",
+    "Bream",
+    "Whiting",
+    "Mullet",
+    "Kingfish",
+    "Yellowtail kingfish",
+    "Mulloway",
+    "Leatherjacket",
+    "Stonefish",
+    "Oyster",
+    "Oysters",
+    "Abalone",
+    "Pipi",
+    "Pipis",
+    "Moreton Bay bug",
+    "Balmain bug",
+    "Mud crab",
+    "Blue swimmer crab",
+    "Soldier crab"
+   ],
+   "reason": "A creature of the sunlit shallows."
+  },
+  {
+   "answer": "Manta ray",
+   "aliases": [
+    "Stingray",
+    "Ray",
+    "Eagle ray",
+    "Manta",
+    "Electric ray",
+    "Torpedo ray"
+   ],
+   "reason": "Rays keep mostly to the shallows and the upper ocean."
+  },
+  {
+   "answer": "Great white shark",
+   "aliases": [
+    "Great white",
+    "Hammerhead shark",
+    "Hammerhead",
+    "Tiger shark",
+    "Bull shark",
+    "Whale shark",
+    "Basking shark",
+    "Thresher shark",
+    "Thresher",
+    "Common thresher",
+    "Oceanic whitetip",
+    "Porbeagle",
+    "Salmon shark",
+    "Jaws",
+    "White shark",
+    "White pointer",
+    "Mako shark",
+    "Shortfin mako",
+    "Blue shark"
+   ],
+   "reason": "Dives deep at times, but hunts near the surface."
+  },
+  {
+   "answer": "Moray eel",
+   "aliases": [
+    "Moray"
+   ],
+   "reason": "A reef eel of the shallows."
+  },
+  {
+   "answer": "Electric eel",
+   "reason": "A freshwater fish of South America, and not an eel at all."
+  },
+  {
+   "answer": "Box jellyfish",
+   "aliases": [
+    "Portuguese man o' war",
+    "Man o' war",
+    "Moon jellyfish",
+    "Lion's mane jellyfish",
+    "Bluebottle",
+    "Irukandji",
+    "Sea wasp",
+    "Marine stinger"
+   ],
+   "reason": "A drifter of the surface and the shallows."
+  },
+  {
+   "answer": "Dolphin",
+   "aliases": [
+    "Porpoise",
+    "Manatee",
+    "Dugong",
+    "Bottlenose dolphin",
+    "Otter",
+    "Sea snake",
+    "Crocodile",
+    "Saltwater crocodile",
+    "Polar bear"
+   ],
+   "reason": "Never strays far from the air above."
+  },
+  {
+   "answer": "Emperor penguin",
+   "aliases": [
+    "Penguin",
+    "King penguin",
+    "Little penguin",
+    "Fairy penguin"
+   ],
+   "reason": "Dives to 500 m, but lives on the ice and in the upper ocean."
+  },
+  {
+   "answer": "Leatherback turtle",
+   "aliases": [
+    "Leatherback"
+   ],
+   "reason": "Dives past 1,000 m now and then, but lives mostly near the surface."
+  },
+  {
+   "answer": "Tuna",
+   "aliases": [
+    "Barracudas",
+    "Marlin",
+    "Mackerel",
+    "Sailfishs",
+    "Bluefish",
+    "Garfishs",
+    "Salmon",
+    "Flying fish",
+    "Bluefin tuna",
+    "Yellowfin tuna",
+    "Southern bluefin tuna"
+   ],
+   "reason": "A hunter of the upper ocean."
+  },
+  {
+   "answer": "Frogfish",
+   "reason": "An anglerfish, but one of shallow reefs."
+  },
+  {
+   "answer": "Red-lipped batfish",
+   "reason": "A Galápagos oddity of fairly shallow water."
+  },
+  {
+   "answer": "Megalodon",
+   "aliases": [
+    "The Meg",
+    "Megalodon shark"
+   ],
+   "reason": "Extinct, and a hunter of warm coastal seas. The films moved it to the deep."
+  },
+  {
+   "answer": "Kraken",
+   "reason": "A myth, probably born of the giant squid. Name the real thing."
+  },
+  {
+   "answer": "Leviathan",
+   "reason": "A sea monster of the Bible. Name a real one."
+  },
+  {
+   "answer": "Cthulhu",
+   "aliases": [
+    "Great Cthulhu",
+    "Dagon",
+    "Father Dagon",
+    "Mother Hydra",
+    "Shoggoth"
+   ],
+   "reason": "Asleep in the deep, but invented by H. P. Lovecraft for his stories."
+  },
+  {
+   "answer": "Deep One",
+   "aliases": [
+    "Deep Ones"
+   ],
+   "reason": "A creature from H. P. Lovecraft's stories, not the real deep."
+  },
+  {
+   "answer": "Bloop",
+   "reason": "A loud, deep sound heard in 1997, later traced to breaking ice. Not a creature."
+  },
+  {
+   "answer": "SpongeBob",
+   "aliases": [
+    "SpongeBob SquarePants",
+    "Patrick Star",
+    "Squidward",
+    "Mr Krabs",
+    "Sandy Cheeks",
+    "Gary the Snail",
+    "Patrick"
+   ],
+   "reason": "Lives in Bikini Bottom, under a tropical lagoon."
+  },
+  {
+   "answer": "Sea pansy",
+   "reason": "A soft coral of sandy coastal shallows, not the deep."
+  },
+  {
+   "answer": "Crayfish",
+   "aliases": [
+    "Crawfish",
+    "Crawdad",
+    "Yabby",
+    "Freshwater crayfish",
+    "Marron"
+   ],
+   "reason": "Freshwater crayfish live in rivers and lakes, and sea crayfish on coastal reefs. Not the deep."
+  },
+  {
+   "answer": "Angelfishs",
+   "reason": "A fish of sunlit reefs and rivers. Did you mean the anglerfish?"
+  },
+  {
+   "answer": "Goldfish",
+   "aliases": [
+    "Catfish",
+    "Tigerfish",
+    "Leaf fish",
+    "Carp",
+    "Pike",
+    "Trout",
+    "Perch",
+    "Piranha"
+   ],
+   "reason": "A fish of rivers and lakes, not the deep sea."
+  },
+  {
+   "answer": "Batfish",
+   "reason": "Some batfish live deep and some on shallow reefs. Name one of the deep ones."
+  },
+  {
+   "answer": "Rockfish",
+   "reason": "Some rockfish live deep, but most keep to reefs and the shelf. Name one of the deep ones."
+  },
+  {
+   "answer": "Krill",
+   "aliases": [
+    "Antarctic krill"
+   ],
+   "reason": "Swarms mostly in the upper ocean, where whales come to feed."
+  },
+  {
+   "answer": "Conger eel",
+   "aliases": [
+    "Conger"
+   ],
+   "reason": "An eel of rocky coasts and wrecks, mostly in shallow water."
+  },
+  {
+   "answer": "Mermaid",
+   "aliases": [
+    "Mermaids",
+    "Merman",
+    "Siren",
+    "Sirens",
+    "Sea monster",
+    "Sea monsters",
+    "Loch Ness monster",
+    "Nessie",
+    "Scylla",
+    "Charybdis",
+    "Davy Jones",
+    "Godzilla",
+    "Poseidon",
+    "Neptune",
+    "Aquaman",
+    "Ariel",
+    "Ursula"
+   ],
+   "reason": "A creature of stories, not of the deep."
+  },
+  {
+   "answer": "Sea serpent",
+   "aliases": [
+    "Sea serpents"
+   ],
+   "reason": "A sailor's tale, most likely born of the oarfish. Name the real thing."
+  },
+  {
+   "answer": "Seaweed",
+   "aliases": [
+    "Kelp",
+    "Giant kelp",
+    "Algae",
+    "Phytoplankton",
+    "Seagrass"
+   ],
+   "reason": "A plant of the sunlit shallows. Nothing green grows in the dark."
+  },
+  {
+   "answer": "Mosasaur",
+   "aliases": [
+    "Mosasaurus",
+    "Plesiosaur",
+    "Plesiosaurus",
+    "Ichthyosaur",
+    "Liopleurodon",
+    "Dunkleosteus",
+    "Trilobite",
+    "Ammonite",
+    "Dinosaur"
+   ],
+   "reason": "Extinct for millions of years. The deep wants a living creature."
+  },
+  {
+   "answer": "Submarine",
+   "aliases": [
+    "Submersible",
+    "Titanic",
+    "Shipwreck",
+    "Diver",
+    "Scuba diver",
+    "James Cameron"
+   ],
+   "reason": "It visits the deep. It doesn't live there."
+  },
+  {
+   "answer": "Mariana Trench",
+   "aliases": [
+    "Challenger Deep",
+    "Hydrothermal vent",
+    "Black smoker",
+    "Abyss",
+    "Midnight zone",
+    "Twilight zone",
+    "Whale fall",
+    "Marine snow",
+    "Bioluminescence",
+    "Seamount"
+   ],
+   "reason": "A place in the deep, not a creature of it."
+  }
+ ],
+ "section": "Ecology"
+}

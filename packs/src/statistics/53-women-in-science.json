@@ -1,0 +1,1584 @@
+{
+ "id": "statistics-women-in-science",
+ "text": "Name a famous woman in science or maths.",
+ "category": "science",
+ "flavor": "They counted stars, cracked codes and split atoms, often unthanked. The deep has a long memory.",
+ "rules": "Any woman known for her work in science, medicine, maths or engineering, past or present, by name.",
+ "answers": [
+  {
+   "answer": "Marie Curie",
+   "aliases": [
+    "Curie",
+    "Madame Curie",
+    "Marie Skłodowska-Curie",
+    "Marie Currie",
+    "Maria Skłodowska",
+    "Marie Sklodowska",
+    "Mme Curie",
+    "Marie Curry"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ada Lovelace",
+   "aliases": [
+    "Lovelace",
+    "Augusta Ada King",
+    "Ada Byron",
+    "Countess of Lovelace",
+    "Ada King",
+    "Lady Lovelace"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rosalind Franklin",
+   "aliases": [
+    "Franklin",
+    "Rosalind Frankin",
+    "Rosaline Franklin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jane Goodall",
+   "aliases": [
+    "Goodall",
+    "Dame Jane Goodall",
+    "Jane Goodal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Florence Nightingale",
+   "aliases": [
+    "Nightingale",
+    "Lady with the Lamp",
+    "Florence Nightengale"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Katherine Johnson",
+   "aliases": [
+    "Katherine Johnston",
+    "Katharine Johnson",
+    "Katherine Goble"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grace Hopper",
+   "aliases": [
+    "Admiral Grace Hopper",
+    "Grace Murray Hopper",
+    "Amazing Grace",
+    "Rear Admiral Grace Hopper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hedy Lamarr",
+   "aliases": [
+    "Lamarr",
+    "Hedy Lamar",
+    "Hedwig Kiesler"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rachel Carson",
+   "aliases": [
+    "Carson",
+    "Rachael Carson"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mary Anning",
+   "aliases": [
+    "Anning"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lise Meitner",
+   "aliases": [
+    "Meitner",
+    "Lisa Meitner"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Emmy Noether",
+   "aliases": [
+    "Noether",
+    "Emmy Nöther",
+    "Amalie Noether"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dorothy Hodgkin",
+   "aliases": [
+    "Dorothy Crowfoot Hodgkin",
+    "Hodgkin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Barbara McClintock",
+   "aliases": [
+    "McClintock"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jennifer Doudna",
+   "aliases": [
+    "Doudna"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Valentina Tereshkova",
+   "aliases": [
+    "Tereshkova",
+    "Valentina Tereshkova cosmonaut"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sally Ride",
+   "aliases": [
+    "Ride",
+    "Sally Kristen Ride"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mae Jemison",
+   "aliases": [
+    "Jemison"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dian Fossey",
+   "aliases": [
+    "Fossey",
+    "Diane Fossey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Henrietta Swan Leavitt",
+   "aliases": [
+    "Henrietta Leavitt",
+    "Leavitt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Caroline Herschel",
+   "aliases": [
+    "Caroline Hershel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cecilia Payne",
+   "aliases": [
+    "Cecilia Payne-Gaposchkin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vera Rubin",
+   "aliases": [
+    "Rubin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jocelyn Bell Burnell",
+   "aliases": [
+    "Jocelyn Bell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chien-Shiung Wu",
+   "aliases": [
+    "C. S. Wu",
+    "Wu Chien-Shiung",
+    "Madame Wu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gertrude Elion",
+   "aliases": [
+    "Elion",
+    "Trudy Elion",
+    "Gertrude B. Elion"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tu Youyou",
+   "tier": 2
+  },
+  {
+   "answer": "Elizabeth Blackburn",
+   "aliases": [
+    "Blackburn",
+    "Liz Blackburn"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fiona Wood",
+   "aliases": [
+    "Dr Fiona Wood",
+    "Spray-on skin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Katalin Karikó",
+   "aliases": [
+    "Kariko",
+    "Kati Kariko"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Emmanuelle Charpentier",
+   "aliases": [
+    "Charpentier"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Donna Strickland",
+   "aliases": [
+    "Strickland"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Andrea Ghez",
+   "aliases": [
+    "Ghez"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Maryam Mirzakhani",
+   "aliases": [
+    "Mirzakhani",
+    "Maryam Mirzakani"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hypatia",
+   "tier": 3
+  },
+  {
+   "answer": "Sophie Germain",
+   "aliases": [
+    "Germain"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mary Somerville",
+   "aliases": [
+    "Somerville"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Irène Joliot-Curie",
+   "aliases": [
+    "Irene Curie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gerty Cori",
+   "aliases": [
+    "Cori",
+    "Gerty Theresa Cori"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rita Levi-Montalcini",
+   "aliases": [
+    "Levi-Montalcini"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Françoise Barré-Sinoussi",
+   "aliases": [
+    "Barre-Sinoussi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Margaret Hamilton",
+   "aliases": [
+    "Margaret Hamilton NASA"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dorothy Vaughan",
+   "tier": 3,
+   "aliases": [
+    "Dorothy Vaughn"
+   ]
+  },
+  {
+   "answer": "Mary Jackson",
+   "tier": 3
+  },
+  {
+   "answer": "Elizabeth Garrett Anderson",
+   "tier": 3
+  },
+  {
+   "answer": "Elizabeth Blackwell",
+   "aliases": [
+    "Dr Elizabeth Blackwell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mary Seacole",
+   "aliases": [
+    "Seacole"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nettie Stevens",
+   "tier": 3
+  },
+  {
+   "answer": "Annie Jump Cannon",
+   "tier": 3
+  },
+  {
+   "answer": "Maria Mitchell",
+   "tier": 3
+  },
+  {
+   "answer": "Williamina Fleming",
+   "tier": 3
+  },
+  {
+   "answer": "Ruby Payne-Scott",
+   "tier": 3
+  },
+  {
+   "answer": "Penny Sackett",
+   "tier": 3
+  },
+  {
+   "answer": "Michelle Simmons",
+   "tier": 3
+  },
+  {
+   "answer": "Suzanne Cory",
+   "tier": 3
+  },
+  {
+   "answer": "Ida Freund",
+   "tier": 3
+  },
+  {
+   "answer": "Ellen Ochoa",
+   "tier": 3
+  },
+  {
+   "answer": "Peggy Whitson",
+   "tier": 3
+  },
+  {
+   "answer": "Eileen Collins",
+   "tier": 3
+  },
+  {
+   "answer": "Shirley Ann Jackson",
+   "tier": 3
+  },
+  {
+   "answer": "Temple Grandin",
+   "aliases": [
+    "Grandin",
+    "Mary Temple Grandin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gladys West",
+   "tier": 3
+  },
+  {
+   "answer": "Rosalind Picard",
+   "tier": 3
+  },
+  {
+   "answer": "Fei-Fei Li",
+   "tier": 3
+  },
+  {
+   "answer": "Joan Clarke",
+   "tier": 3
+  },
+  {
+   "answer": "Kathleen Lonsdale",
+   "tier": 3
+  },
+  {
+   "answer": "Inge Lehmann",
+   "tier": 3
+  },
+  {
+   "answer": "Marie Tharp",
+   "tier": 3
+  },
+  {
+   "answer": "Stephanie Kwolek",
+   "tier": 3
+  },
+  {
+   "answer": "Patricia Bath",
+   "tier": 3
+  },
+  {
+   "answer": "Virginia Apgar",
+   "aliases": [
+    "Apgar score"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hildegard of Bingen",
+   "tier": 3
+  },
+  {
+   "answer": "Émilie du Châtelet",
+   "aliases": [
+    "Du Chatelet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Maria Gaetana Agnesi",
+   "aliases": [
+    "Agnesi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sofia Kovalevskaya",
+   "aliases": [
+    "Kovalevskaya",
+    "Sofya Kovalevskaya",
+    "Sonya Kovalevsky"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mary Cartwright",
+   "tier": 3
+  },
+  {
+   "answer": "Karen Uhlenbeck",
+   "tier": 3
+  },
+  {
+   "answer": "Hattie Alexander",
+   "tier": 3
+  },
+  {
+   "answer": "Alice Ball",
+   "tier": 3
+  },
+  {
+   "answer": "Lillian Gilbreth",
+   "tier": 3
+  },
+  {
+   "answer": "Edith Clarke",
+   "tier": 3
+  },
+  {
+   "answer": "Wang Zhenyi",
+   "tier": 6,
+   "lore": "A Qing dynasty astronomer who, in the 1700s, used a lamp, a mirror and a round table to show how eclipses work. She died at 29."
+  },
+  {
+   "answer": "Margaret Mead",
+   "tier": 2
+  },
+  {
+   "answer": "Jane Cooke Wright",
+   "tier": 2
+  },
+  {
+   "answer": "Elizabeth Fulhame",
+   "tier": 2
+  },
+  {
+   "answer": "Margaret Burbidge",
+   "tier": 2
+  },
+  {
+   "answer": "Beatrice Tinsley",
+   "tier": 2
+  },
+  {
+   "answer": "Vera Gede",
+   "tier": 2
+  },
+  {
+   "answer": "Jane Marcet",
+   "tier": 2
+  },
+  {
+   "answer": "Marie-Anne Paulze Lavoisier",
+   "tier": 2,
+   "aliases": [
+    "Marie-Anne Lavoisier"
+   ]
+  },
+  {
+   "answer": "Anna Atkins",
+   "tier": 2
+  },
+  {
+   "answer": "Marianne North",
+   "tier": 2
+  },
+  {
+   "answer": "Maria Sibylla Merian",
+   "tier": 2,
+   "aliases": [
+    "Merian"
+   ]
+  },
+  {
+   "answer": "Mary Leakey",
+   "tier": 2
+  },
+  {
+   "answer": "Lynn Margulis",
+   "tier": 2
+  },
+  {
+   "answer": "Esther Lederberg",
+   "tier": 2
+  },
+  {
+   "answer": "Rosalyn Yalow",
+   "tier": 2,
+   "aliases": [
+    "Rosalyn Sussman Yalow"
+   ]
+  },
+  {
+   "answer": "May-Britt Moser",
+   "tier": 2
+  },
+  {
+   "answer": "Ada Yonath",
+   "tier": 2
+  },
+  {
+   "answer": "Carol Greider",
+   "tier": 2
+  },
+  {
+   "answer": "Linda Buck",
+   "tier": 2
+  },
+  {
+   "answer": "Christiane Nüsslein-Volhard",
+   "tier": 2
+  },
+  {
+   "answer": "Frances Arnold",
+   "tier": 2
+  },
+  {
+   "answer": "Anne L'Huillier",
+   "tier": 2,
+   "aliases": [
+    "Anne L'Huiller"
+   ]
+  },
+  {
+   "answer": "Claudia Goldin",
+   "tier": 2
+  },
+  {
+   "answer": "Elinor Ostrom",
+   "tier": 2
+  },
+  {
+   "answer": "Esther Duflo",
+   "tier": 2
+  },
+  {
+   "answer": "Wangari Maathai",
+   "tier": 2
+  },
+  {
+   "answer": "Jane Lubchenco",
+   "tier": 2
+  },
+  {
+   "answer": "Sylvia Earle",
+   "tier": 2
+  },
+  {
+   "answer": "Eugenie Clark",
+   "tier": 2,
+   "aliases": [
+    "Shark Lady"
+   ]
+  },
+  {
+   "answer": "Biruté Galdikas",
+   "tier": 2
+  },
+  {
+   "answer": "Cynthia Moss",
+   "tier": 2
+  },
+  {
+   "answer": "Joy Adamson",
+   "tier": 2
+  },
+  {
+   "answer": "Louise Leakey",
+   "tier": 2
+  },
+  {
+   "answer": "Meave Leakey",
+   "tier": 2
+  },
+  {
+   "answer": "Ruth Benedict",
+   "tier": 2
+  },
+  {
+   "answer": "Marie Stopes",
+   "tier": 2
+  },
+  {
+   "answer": "Sophia Jex-Blake",
+   "tier": 2
+  },
+  {
+   "answer": "Constance Stone",
+   "tier": 2
+  },
+  {
+   "answer": "Lilian Cooper",
+   "tier": 2
+  },
+  {
+   "answer": "Dame Jean Macnamara",
+   "tier": 2,
+   "aliases": [
+    "Jean Macnamara"
+   ]
+  },
+  {
+   "answer": "Elizabeth Kenny",
+   "tier": 2,
+   "aliases": [
+    "Sister Kenny"
+   ]
+  },
+  {
+   "answer": "Isobel Bennett",
+   "tier": 2
+  },
+  {
+   "answer": "Georgina Sweet",
+   "tier": 2
+  },
+  {
+   "answer": "Ida Brown",
+   "tier": 2
+  },
+  {
+   "answer": "Dorothy Hill",
+   "tier": 2
+  },
+  {
+   "answer": "Pauline Ladiges",
+   "tier": 2
+  },
+  {
+   "answer": "Nancy Millis",
+   "tier": 2
+  },
+  {
+   "answer": "Marilyn Renfree",
+   "tier": 2
+  },
+  {
+   "answer": "Emma Johnston",
+   "tier": 2
+  },
+  {
+   "answer": "Tanya Monro",
+   "tier": 2
+  },
+  {
+   "answer": "Lisa Harvey-Smith",
+   "tier": 2
+  },
+  {
+   "answer": "Veena Sahajwalla",
+   "tier": 2
+  },
+  {
+   "answer": "Cathy Foley",
+   "tier": 2
+  },
+  {
+   "answer": "Amanda Barnard",
+   "tier": 2
+  },
+  {
+   "answer": "Jenny Graves",
+   "tier": 2,
+   "aliases": [
+    "Jennifer Graves"
+   ]
+  },
+  {
+   "answer": "Ingrid Scheffer",
+   "tier": 2
+  },
+  {
+   "answer": "Ruth Bishop",
+   "tier": 2
+  },
+  {
+   "answer": "Frances Separovic",
+   "tier": 2
+  },
+  {
+   "answer": "Nancy Grace Roman",
+   "tier": 2
+  },
+  {
+   "answer": "Jill Tarter",
+   "tier": 2
+  },
+  {
+   "answer": "Carolyn Porco",
+   "tier": 2
+  },
+  {
+   "answer": "Carolyn Shoemaker",
+   "tier": 2
+  },
+  {
+   "answer": "Annie Easley",
+   "tier": 2
+  },
+  {
+   "answer": "Christine Darden",
+   "tier": 2
+  },
+  {
+   "answer": "Mary Golda Ross",
+   "tier": 2
+  },
+  {
+   "answer": "Valerie Thomas",
+   "tier": 2
+  },
+  {
+   "answer": "Radia Perlman",
+   "tier": 2
+  },
+  {
+   "answer": "Frances Allen",
+   "tier": 2,
+   "aliases": [
+    "Fran Allen"
+   ]
+  },
+  {
+   "answer": "Barbara Liskov",
+   "tier": 2
+  },
+  {
+   "answer": "Adele Goldberg",
+   "tier": 2
+  },
+  {
+   "answer": "Shafi Goldwasser",
+   "tier": 2
+  },
+  {
+   "answer": "Jean Bartik",
+   "tier": 2,
+   "aliases": [
+    "Betty Jean Jennings"
+   ]
+  },
+  {
+   "answer": "Kathleen Booth",
+   "tier": 2
+  },
+  {
+   "answer": "Mary Kenneth Keller",
+   "tier": 2
+  },
+  {
+   "answer": "Karen Spärck Jones",
+   "tier": 2
+  },
+  {
+   "answer": "Evelyn Boyd Granville",
+   "tier": 2
+  },
+  {
+   "answer": "Joan Feynman",
+   "tier": 2
+  },
+  {
+   "answer": "Hertha Ayrton",
+   "tier": 2
+  },
+  {
+   "answer": "Madam C. J. Walker",
+   "tier": 2
+  },
+  {
+   "answer": "Aglaonice",
+   "tier": 2
+  },
+  {
+   "answer": "Trotula",
+   "tier": 2,
+   "aliases": [
+    "Trota of Salerno"
+   ]
+  },
+  {
+   "answer": "Merit-Ptah",
+   "tier": 2
+  },
+  {
+   "answer": "Tapputi",
+   "tier": 2
+  },
+  {
+   "answer": "En Hedu'anna",
+   "tier": 2
+  },
+  {
+   "answer": "Maria the Jewess",
+   "tier": 2,
+   "aliases": [
+    "Mary the Jewess"
+   ]
+  },
+  {
+   "answer": "Theano",
+   "tier": 2
+  },
+  {
+   "answer": "Fatima al-Fihri",
+   "tier": 2
+  },
+  {
+   "answer": "Laura Bassi",
+   "tier": 2
+  },
+  {
+   "answer": "Maria Winkelmann",
+   "tier": 2
+  },
+  {
+   "answer": "Elena Cornaro Piscopia",
+   "tier": 2
+  },
+  {
+   "answer": "Mary Agnes Chase",
+   "tier": 2
+  },
+  {
+   "answer": "Florence Bascom",
+   "tier": 2
+  },
+  {
+   "answer": "Alice Hamilton",
+   "tier": 2
+  },
+  {
+   "answer": "Florence Sabin",
+   "tier": 2
+  },
+  {
+   "answer": "Mary Putnam Jacobi",
+   "tier": 2
+  },
+  {
+   "answer": "Rebecca Lee Crumpler",
+   "tier": 2
+  },
+  {
+   "answer": "Mary Edwards Walker",
+   "tier": 2
+  },
+  {
+   "answer": "Antonia Novello",
+   "tier": 2
+  },
+  {
+   "answer": "Helen Taussig",
+   "tier": 2
+  },
+  {
+   "answer": "Leta Hollingworth",
+   "tier": 2
+  },
+  {
+   "answer": "Mamie Phipps Clark",
+   "tier": 2
+  },
+  {
+   "answer": "Mary Whiton Calkins",
+   "tier": 2
+  },
+  {
+   "answer": "Margaret Floy Washburn",
+   "tier": 2
+  },
+  {
+   "answer": "Karen Horney",
+   "tier": 2
+  },
+  {
+   "answer": "Anna Freud",
+   "tier": 2
+  },
+  {
+   "answer": "Melanie Klein",
+   "tier": 2
+  },
+  {
+   "answer": "Mary Ainsworth",
+   "tier": 2
+  },
+  {
+   "answer": "Elisabeth Kübler-Ross",
+   "tier": 2
+  },
+  {
+   "answer": "Virginia Johnson",
+   "tier": 2
+  },
+  {
+   "answer": "Jane Wright",
+   "tier": 2
+  },
+  {
+   "answer": "Antonia Maury",
+   "tier": 2
+  },
+  {
+   "answer": "Annie Maunder",
+   "tier": 2
+  },
+  {
+   "answer": "Margaret Lindsay Huggins",
+   "tier": 2
+  },
+  {
+   "answer": "Agnes Clerke",
+   "tier": 2
+  },
+  {
+   "answer": "Mary Proctor",
+   "tier": 2
+  },
+  {
+   "answer": "Maria Cunitz",
+   "tier": 2
+  },
+  {
+   "answer": "Elisabeth Hevelius",
+   "tier": 2
+  },
+  {
+   "answer": "Hu Hesheng",
+   "tier": 2
+  },
+  {
+   "answer": "Xie Xide",
+   "tier": 2
+  },
+  {
+   "answer": "Tessy Thomas",
+   "tier": 2
+  },
+  {
+   "answer": "Asima Chatterjee",
+   "tier": 2
+  },
+  {
+   "answer": "Janaki Ammal",
+   "tier": 2,
+   "aliases": [
+    "E. K. Janaki Ammal"
+   ]
+  },
+  {
+   "answer": "Anandibai Joshi",
+   "tier": 2
+  },
+  {
+   "answer": "Kamala Sohonie",
+   "tier": 2
+  },
+  {
+   "answer": "Gagandeep Kang",
+   "tier": 2
+  },
+  {
+   "answer": "Shakuntala Devi",
+   "tier": 2
+  },
+  {
+   "answer": "Ritu Karidhal",
+   "tier": 2
+  },
+  {
+   "answer": "Rana el Kaliouby",
+   "tier": 2
+  },
+  {
+   "answer": "Samira Moussa",
+   "tier": 2
+  },
+  {
+   "answer": "Hannah Fry",
+   "tier": 2
+  },
+  {
+   "answer": "Sara Seager",
+   "tier": 2
+  },
+  {
+   "answer": "Maggie Aderin-Pocock",
+   "tier": 2
+  },
+  {
+   "answer": "Alice Roberts",
+   "tier": 2
+  },
+  {
+   "answer": "Jo Dunkley",
+   "tier": 2
+  },
+  {
+   "answer": "Sabine Hossenfelder",
+   "tier": 2
+  },
+  {
+   "answer": "Lisa Randall",
+   "tier": 2
+  },
+  {
+   "answer": "Janna Levin",
+   "tier": 2
+  },
+  {
+   "answer": "Katie Bouman",
+   "tier": 2,
+   "aliases": [
+    "Katherine Bouman"
+   ]
+  },
+  {
+   "answer": "Tabetha Boyajian",
+   "tier": 2,
+   "aliases": [
+    "Tabby's star"
+   ]
+  },
+  {
+   "answer": "Natalie Batalha",
+   "tier": 2
+  },
+  {
+   "answer": "Heidi Hammel",
+   "tier": 2
+  },
+  {
+   "answer": "Margaret Geller",
+   "tier": 2
+  },
+  {
+   "answer": "Sandra Faber",
+   "tier": 2
+  },
+  {
+   "answer": "Wendy Freedman",
+   "tier": 2
+  },
+  {
+   "answer": "Frances Kelsey",
+   "tier": 2
+  },
+  {
+   "answer": "Dorothy Horstmann",
+   "tier": 2
+  },
+  {
+   "answer": "Isabel Morgan",
+   "tier": 2
+  },
+  {
+   "answer": "Pearl Kendrick",
+   "tier": 2
+  },
+  {
+   "answer": "Grace Eldering",
+   "tier": 2
+  },
+  {
+   "answer": "June Almeida",
+   "tier": 2
+  },
+  {
+   "answer": "Sarah Gilbert",
+   "tier": 2,
+   "aliases": [
+    "Dame Sarah Gilbert"
+   ]
+  },
+  {
+   "answer": "Kizzmekia Corbett",
+   "tier": 2
+  },
+  {
+   "answer": "Özlem Türeci",
+   "tier": 2
+  },
+  {
+   "answer": "Carolyn Bertozzi",
+   "tier": 2
+  },
+  {
+   "answer": "Marie Maynard Daly",
+   "tier": 2
+  },
+  {
+   "answer": "Marguerite Perey",
+   "tier": 2
+  },
+  {
+   "answer": "Harriet Brooks",
+   "tier": 2
+  },
+  {
+   "answer": "Ida Noddack",
+   "tier": 2
+  },
+  {
+   "answer": "Clara Immerwahr",
+   "tier": 2
+  },
+  {
+   "answer": "Agnes Pockels",
+   "tier": 2
+  },
+  {
+   "answer": "Edith Humphrey",
+   "tier": 2
+  },
+  {
+   "answer": "Martha Chase",
+   "tier": 2
+  },
+  {
+   "answer": "Mary-Claire King",
+   "tier": 2
+  },
+  {
+   "answer": "Janet Rowley",
+   "tier": 2
+  },
+  {
+   "answer": "Elizabeth Stern",
+   "tier": 2
+  },
+  {
+   "answer": "Rachel Fuller Brown",
+   "tier": 2
+  },
+  {
+   "answer": "Elizabeth Lee Hazen",
+   "tier": 2
+  },
+  {
+   "answer": "Mary Sherman Morgan",
+   "tier": 2
+  },
+  {
+   "answer": "Yvonne Brill",
+   "tier": 2
+  },
+  {
+   "answer": "Edith Flanigen",
+   "tier": 2
+  },
+  {
+   "answer": "Ellen Swallow Richards",
+   "tier": 2
+  },
+  {
+   "answer": "Emily Roebling",
+   "tier": 2
+  },
+  {
+   "answer": "Beatrice Shilling",
+   "tier": 2
+  },
+  {
+   "answer": "Henrietta Vansittart",
+   "tier": 2
+  },
+  {
+   "answer": "Sarah Guppy",
+   "tier": 2
+  },
+  {
+   "answer": "Elsie Eaves",
+   "tier": 2
+  },
+  {
+   "answer": "Kate Gleason",
+   "tier": 2
+  },
+  {
+   "answer": "Olive Dennis",
+   "tier": 2
+  },
+  {
+   "answer": "Mária Telkes",
+   "tier": 2
+  },
+  {
+   "answer": "Dorothy Garrod",
+   "tier": 2
+  },
+  {
+   "answer": "Gertrude Caton-Thompson",
+   "tier": 2
+  },
+  {
+   "answer": "Kathleen Kenyon",
+   "tier": 2
+  },
+  {
+   "answer": "Zelia Nuttall",
+   "tier": 2
+  },
+  {
+   "answer": "Joy Buolamwini",
+   "tier": 2
+  },
+  {
+   "answer": "Timnit Gebru",
+   "tier": 2
+  },
+  {
+   "answer": "Daphne Koller",
+   "tier": 2
+  },
+  {
+   "answer": "Cynthia Breazeal",
+   "tier": 2
+  },
+  {
+   "answer": "Ayanna Howard",
+   "tier": 2
+  },
+  {
+   "answer": "Regina Barzilay",
+   "tier": 2
+  },
+  {
+   "answer": "Kathleen Antonelli",
+   "tier": 2
+  },
+  {
+   "answer": "Ruth Teitelbaum",
+   "tier": 2
+  },
+  {
+   "answer": "Marlyn Meltzer",
+   "tier": 2
+  },
+  {
+   "answer": "Frances Spence",
+   "tier": 2
+  },
+  {
+   "answer": "Betty Holberton",
+   "tier": 2
+  },
+  {
+   "answer": "Lynn Conway",
+   "tier": 2
+  },
+  {
+   "answer": "Sophie Wilson",
+   "tier": 2
+  },
+  {
+   "answer": "Mary Lee Woods",
+   "tier": 2
+  },
+  {
+   "answer": "Stephanie Shirley",
+   "tier": 2,
+   "aliases": [
+    "Dame Stephanie Shirley"
+   ]
+  },
+  {
+   "answer": "Wendy Hall",
+   "tier": 2
+  },
+  {
+   "answer": "Sue Black",
+   "tier": 2
+  },
+  {
+   "answer": "Virginia Henderson",
+   "tier": 2
+  },
+  {
+   "answer": "Florence Wald",
+   "tier": 2
+  },
+  {
+   "answer": "Cicely Saunders",
+   "tier": 2
+  },
+  {
+   "answer": "Mary Breckinridge# Widened 29 Nov 2026",
+   "tier": 2
+  },
+  {
+   "answer": "Hilde Mangold",
+   "tier": 3
+  },
+  {
+   "answer": "Kalpana Chawla",
+   "tier": 3
+  },
+  {
+   "answer": "Sunita Williams",
+   "tier": 3
+  },
+  {
+   "answer": "Christina Koch",
+   "tier": 3
+  },
+  {
+   "answer": "Jessica Meir",
+   "tier": 3
+  },
+  {
+   "answer": "Kathryn Sullivan",
+   "tier": 3
+  },
+  {
+   "answer": "Shannon Lucid",
+   "tier": 3
+  },
+  {
+   "answer": "Judith Resnik",
+   "tier": 3
+  },
+  {
+   "answer": "Helen Sharman",
+   "tier": 3
+  },
+  {
+   "answer": "Samantha Cristoforetti",
+   "tier": 3
+  },
+  {
+   "answer": "Chiaki Mukai",
+   "tier": 3
+  },
+  {
+   "answer": "Svetlana Savitskaya",
+   "tier": 3
+  },
+  {
+   "answer": "Stephanie Wilson",
+   "tier": 3
+  },
+  {
+   "answer": "Tracy Caldwell Dyson",
+   "tier": 3
+  },
+  {
+   "answer": "Anne McClain",
+   "tier": 3
+  },
+  {
+   "answer": "Jessica Watkins",
+   "tier": 3
+  },
+  {
+   "answer": "Kayla Barron",
+   "tier": 3
+  },
+  {
+   "answer": "Wang Yaping",
+   "tier": 3
+  },
+  {
+   "answer": "Liu Yang",
+   "tier": 3
+  },
+  {
+   "answer": "Mary Anderson",
+   "tier": 3
+  },
+  {
+   "answer": "Margaret Knight",
+   "tier": 3
+  },
+  {
+   "answer": "Josephine Cochrane",
+   "tier": 3
+  },
+  {
+   "answer": "Marion Donovan",
+   "tier": 3
+  },
+  {
+   "answer": "Bette Nesmith Graham",
+   "tier": 3
+  },
+  {
+   "answer": "Beulah Louise Henry",
+   "tier": 3
+  },
+  {
+   "answer": "Martha Coston",
+   "tier": 3
+  },
+  {
+   "answer": "Tabitha Babbitt",
+   "tier": 3
+  },
+  {
+   "answer": "Sarah Boone",
+   "tier": 3
+  },
+  {
+   "answer": "Edith Cavell",
+   "tier": 3
+  },
+  {
+   "answer": "Clara Barton",
+   "tier": 3
+  },
+  {
+   "answer": "Dorothea Dix",
+   "tier": 3
+  },
+  {
+   "answer": "Clara Maass",
+   "tier": 3
+  },
+  {
+   "answer": "Lillian Wald",
+   "tier": 3
+  },
+  {
+   "answer": "Linda Richards",
+   "tier": 3
+  },
+  {
+   "answer": "Mary Eliza Mahoney",
+   "tier": 3
+  },
+  {
+   "answer": "Lucy Osburn",
+   "tier": 3
+  },
+  {
+   "answer": "Vivian Bullwinkel",
+   "tier": 3
+  },
+  {
+   "answer": "Helen Caldicott",
+   "tier": 3
+  },
+  {
+   "answer": "Ruth Sanger",
+   "tier": 3
+  },
+  {
+   "answer": "Tessa Wheeler",
+   "tier": 3
+  },
+  {
+   "answer": "Emily Calandrelli",
+   "tier": 3
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Scientist",
+   "aliases": [
+    "Science",
+    "Doctor",
+    "Nurse",
+    "Engineer",
+    "Mathematician",
+    "Astronaut"
+   ],
+   "reason": "Which woman? The deep wants a name."
+  },
+  {
+   "answer": "Albert Einstein",
+   "aliases": [
+    "Isaac Newton",
+    "Charles Darwin",
+    "Stephen Hawking",
+    "Nikola Tesla"
+   ],
+   "reason": "A great scientist, but not a woman."
+  }
+ ],
+ "section": "People"
+}

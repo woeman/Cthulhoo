@@ -1,0 +1,2811 @@
+{
+ "id": "statistics-sports-trophies",
+ "text": "Name a sports trophy.",
+ "category": "sport",
+ "flavor": "Every cup in the cabinet has been lifted by the living. One, in the deep, has never been claimed.",
+ "rules": "Any named trophy, cup, shield, plate or belt in sport, plus famous prizes like the Green Jacket. Name the trophy, not the league or event: the Super Bowl's trophy counts, the game itself doesn't.",
+ "answers": [
+  {
+   "answer": "FIFA World Cup Trophy",
+   "aliases": [
+    "World Cup",
+    "Wold Cup",
+    "World Cup trophy",
+    "FIFA World Cup"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "FA Cup",
+   "aliases": [
+    "Football Association Challenge Cup",
+    "Emirates FA Cup"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Stanley Cup",
+   "aliases": [
+    "Lord Stanley's Cup",
+    "Lord Stanley's Mug",
+    "Dominion Hockey Challenge Cup",
+    "Stanley",
+    "NHL trophy",
+    "NHL cup",
+    "NHL championship trophy"
+   ],
+   "tier": 1,
+   "lore": "The winners' names are engraved on it, and every member of the winning team gets a day with the Cup."
+  },
+  {
+   "answer": "The Ashes",
+   "aliases": [
+    "Ashes urn",
+    "The urn",
+    "Women's Ashes"
+   ],
+   "tier": 1,
+   "lore": "The urn is said to hold the ashes of a burnt bail, after England's defeat by Australia at The Oval in 1882."
+  },
+  {
+   "answer": "Claret Jug",
+   "aliases": [
+    "Golf Champion Trophy",
+    "Open Championship trophy",
+    "The Open trophy",
+    "British Open trophy"
+   ],
+   "tier": 1,
+   "lore": "First awarded in 1873. Before that, the Open's champions won a red leather belt."
+  },
+  {
+   "answer": "Webb Ellis Cup",
+   "aliases": [
+    "William Webb Ellis Cup",
+    "Webb Ellis",
+    "Rugby World Cup",
+    "Rugby World Cup trophy",
+    "William Webb Ellis Trophy",
+    "Webb Ellis Trophy",
+    "Bill"
+   ],
+   "tier": 1,
+   "lore": "Named after William Webb Ellis, who is said to have picked up the ball and run with it at Rugby School in 1823."
+  },
+  {
+   "answer": "Vince Lombardi Trophy",
+   "aliases": [
+    "Lombardi Trophy",
+    "Lombardi",
+    "Super Bowl trophy",
+    "Vince Lombardi",
+    "NFL trophy",
+    "NFL championship trophy"
+   ],
+   "tier": 1,
+   "lore": "A silver football in kicking position, made by Tiffany."
+  },
+  {
+   "answer": "Ryder Cup",
+   "tier": 1,
+   "lore": "Given by Samuel Ryder, a St Albans seed merchant. The golfer on the lid is said to be his coach, Abe Mitchell."
+  },
+  {
+   "answer": "Davis Cup",
+   "tier": 1,
+   "lore": "Commissioned in 1900 by Dwight Davis, a Harvard student who later became the US Secretary of War."
+  },
+  {
+   "answer": "Green Jacket",
+   "aliases": [
+    "Masters green jacket"
+   ],
+   "tier": 1,
+   "lore": "Masters champions take it home for a year. After that it stays at Augusta."
+  },
+  {
+   "answer": "European Cup",
+   "aliases": [
+    "European Champion Clubs' Cup",
+    "Big Ears",
+    "Old Big Ears",
+    "Champions League trophy",
+    "UEFA Champions League trophy",
+    "Champions League cup",
+    "UEFA Champions League cup"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "America's Cup",
+   "aliases": [
+    "Auld Mug",
+    "Hundred Guinea Cup"
+   ],
+   "tier": 1,
+   "lore": "Named after the schooner America, which won it in 1851. It is the oldest trophy in international sport."
+  },
+  {
+   "answer": "Jules Rimet Trophy",
+   "aliases": [
+    "Jules Rimet",
+    "Jules Rimet Cup"
+   ],
+   "tier": 2,
+   "lore": "Stolen in England in 1966 and found under a hedge by a dog called Pickles. Stolen again in Brazil in 1983, it has never been recovered."
+  },
+  {
+   "answer": "League Cup",
+   "aliases": [
+    "EFL Cup",
+    "Carabao Cup",
+    "Football League Cup",
+    "Milk Cup",
+    "Littlewoods Cup",
+    "Rumbelows Cup",
+    "Coca-Cola Cup",
+    "Worthington Cup",
+    "Carling Cup",
+    "Capital One Cup"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Community Shield",
+   "aliases": [
+    "Charity Shield",
+    "FA Community Shield",
+    "FA Charity Shield"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "UEFA Cup",
+   "aliases": [
+    "Europa League trophy",
+    "UEFA Europa League trophy",
+    "Europa League cup"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Copa América",
+   "tier": 2
+  },
+  {
+   "answer": "Copa Libertadores",
+   "aliases": [
+    "Libertadores"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Copa del Rey",
+   "aliases": [
+    "King's Cup"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Premier League trophy",
+   "aliases": [
+    "Premiership trophy",
+    "EPL trophy",
+    "Prem trophy",
+    "Premier League cup",
+    "English Premier League trophy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Calcutta Cup",
+   "tier": 2,
+   "lore": "Made in 1878 from the melted-down silver rupees of the disbanded Calcutta Football Club."
+  },
+  {
+   "answer": "Bledisloe Cup",
+   "aliases": [
+    "Bledisloe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Heineken Cup",
+   "aliases": [
+    "Champions Cup",
+    "Heineken Champions Cup",
+    "Investec Champions Cup",
+    "European Rugby Champions Cup"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Challenge Cup",
+   "aliases": [
+    "Rugby League Challenge Cup"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Larry O'Brien Trophy",
+   "aliases": [
+    "Larry O'Brien",
+    "Larry O'Brien Championship Trophy",
+    "NBA championship trophy",
+    "O'Brien Trophy",
+    "NBA trophy",
+    "NBA Finals trophy",
+    "NBA champions trophy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Heisman Trophy",
+   "aliases": [
+    "Heisman",
+    "Heisman Memorial Trophy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wanamaker Trophy",
+   "aliases": [
+    "Wanamaker",
+    "Rodman Wanamaker Trophy",
+    "PGA Championship trophy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Solheim Cup",
+   "tier": 2
+  },
+  {
+   "answer": "Billie Jean King Cup",
+   "aliases": [
+    "Fed Cup",
+    "Federation Cup",
+    "BJK Cup"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Venus Rosewater Dish",
+   "aliases": [
+    "Rosewater Dish",
+    "Wimbledon trophy",
+    "Venus Rosewater",
+    "Wimbledon plate",
+    "Wimbledon dish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lonsdale Belt",
+   "aliases": [
+    "Lonsdale",
+    "Lonsdale Challenge Belt"
+   ],
+   "tier": 2,
+   "lore": "First won in 1909, by Freddie Welsh. Win four British title fights at the same weight and it's yours to keep."
+  },
+  {
+   "answer": "Melbourne Cup",
+   "tier": 2
+  },
+  {
+   "answer": "Cheltenham Gold Cup",
+   "aliases": [
+    "Gold Cup"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sam Maguire Cup",
+   "aliases": [
+    "Sam Maguire",
+    "Sam"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Liam MacCarthy Cup",
+   "aliases": [
+    "Liam MacCarthy",
+    "Liam McCarthy Cup",
+    "Liam McCarthy",
+    "Liam"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yellow jersey",
+   "aliases": [
+    "Maillot jaune"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ballon d'Or",
+   "tier": 2
+  },
+  {
+   "answer": "Golden Boot",
+   "aliases": [
+    "Golden Shoe",
+    "European Golden Shoe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cricket World Cup trophy",
+   "aliases": [
+    "Cricket World Cup",
+    "ICC Cricket World Cup",
+    "Prudential Cup"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cup Winners' Cup",
+   "aliases": [
+    "European Cup Winners' Cup",
+    "UEFA Cup Winners' Cup"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "UEFA Super Cup",
+   "tier": 3
+  },
+  {
+   "answer": "Intercontinental Cup",
+   "aliases": [
+    "Toyota Cup",
+    "FIFA Intercontinental Cup"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "FIFA Club World Cup",
+   "aliases": [
+    "Club World Cup",
+    "Club World Cup trophy",
+    "FIFA Club World Cup trophy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Henri Delaunay Trophy",
+   "aliases": [
+    "Henri Delaunay",
+    "Henri Delaunay Cup",
+    "European Championship trophy",
+    "Euros trophy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Africa Cup of Nations",
+   "aliases": [
+    "AFCON",
+    "African Cup of Nations",
+    "AFCON trophy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "CONCACAF Gold Cup",
+   "tier": 3
+  },
+  {
+   "answer": "Confederations Cup",
+   "aliases": [
+    "FIFA Confederations Cup",
+    "King Fahd Cup"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Scottish Cup",
+   "aliases": [
+    "Scottish FA Cup"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "DFB-Pokal",
+   "aliases": [
+    "German Cup",
+    "DFB Cup"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coppa Italia",
+   "tier": 3
+  },
+  {
+   "answer": "Coupe de France",
+   "tier": 3
+  },
+  {
+   "answer": "FIFA Women's World Cup trophy",
+   "aliases": [
+    "Women's World Cup"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Six Nations Trophy",
+   "aliases": [
+    "Six Nations Championship trophy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Currie Cup",
+   "tier": 3
+  },
+  {
+   "answer": "Ranfurly Shield",
+   "aliases": [
+    "Ranfurly",
+    "Log o' Wood",
+    "Log of Wood"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grey Cup",
+   "tier": 3
+  },
+  {
+   "answer": "Commissioner's Trophy",
+   "aliases": [
+    "World Series trophy",
+    "MLB trophy",
+    "MLB championship trophy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Conn Smythe Trophy",
+   "aliases": [
+    "Conn Smythe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Walker Cup",
+   "tier": 3
+  },
+  {
+   "answer": "Curtis Cup",
+   "tier": 3
+  },
+  {
+   "answer": "Presidents Cup",
+   "tier": 3
+  },
+  {
+   "answer": "FedEx Cup",
+   "tier": 3
+  },
+  {
+   "answer": "Hopman Cup",
+   "tier": 3
+  },
+  {
+   "answer": "Laver Cup",
+   "tier": 3
+  },
+  {
+   "answer": "Coupe des Mousquetaires",
+   "aliases": [
+    "Musketeers' Cup",
+    "Musketeers Trophy",
+    "French Open trophy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gentlemen's Singles Trophy",
+   "aliases": [
+    "Wimbledon Cup"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Border–Gavaskar Trophy",
+   "aliases": [
+    "BGT"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ranji Trophy",
+   "tier": 3
+  },
+  {
+   "answer": "Sheffield Shield",
+   "tier": 3
+  },
+  {
+   "answer": "Champions Trophy",
+   "aliases": [
+    "ICC Champions Trophy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "T20 World Cup trophy",
+   "aliases": [
+    "T20 World Cup",
+    "ICC T20 World Cup",
+    "World T20"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ascot Gold Cup",
+   "tier": 3
+  },
+  {
+   "answer": "Borg-Warner Trophy",
+   "aliases": [
+    "Borg-Warner",
+    "Indy 500 trophy",
+    "Indianapolis 500 trophy"
+   ],
+   "tier": 3,
+   "lore": "The Indianapolis 500 trophy, with the sculpted face of every winner on it."
+  },
+  {
+   "answer": "Thomas Cup",
+   "tier": 3
+  },
+  {
+   "answer": "Uber Cup",
+   "tier": 3
+  },
+  {
+   "answer": "Crystal Globe",
+   "aliases": [
+    "Big Crystal Globe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sid Waddell Trophy",
+   "aliases": [
+    "Sid Waddell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Maglia rosa",
+   "aliases": [
+    "Pink jersey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cy Young Award",
+   "aliases": [
+    "Cy Young"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gold Glove",
+   "aliases": [
+    "Rawlings Gold Glove",
+    "Gold Glove Award"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Golden Glove",
+   "tier": 3
+  },
+  {
+   "answer": "Golden Ball",
+   "tier": 3
+  },
+  {
+   "answer": "AFL premiership cup",
+   "aliases": [
+    "Premiership cup",
+    "AFL trophy",
+    "AFL Cup",
+    "AFL premiership trophy",
+    "AFL Grand Final trophy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Little Brown Jug",
+   "tier": 3,
+   "lore": "Michigan left its water jug behind at Minnesota in 1903. The two have played for it since 1909."
+  },
+  {
+   "answer": "Meisterschale",
+   "aliases": [
+    "Bundesliga trophy",
+    "Salad bowl",
+    "Salatschüssel"
+   ],
+   "tier": 3,
+   "lore": "Germany's league trophy is a silver dish, nicknamed the salad bowl.",
+   "lenient": [
+    {
+     "said": [
+      "Salad bowl",
+      "Salatschüssel"
+     ],
+     "line": "Its nickname, for the shape. The deep would not put lettuce in it. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Super League trophy",
+   "tier": 3
+  },
+  {
+   "answer": "Brownlow Medal",
+   "aliases": [
+    "Brownlow"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Scudetto",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A shield sewn onto next season's shirt, not a trophy you can lift. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Asia Cup",
+   "aliases": [
+    "Asia Cup trophy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "MLS Cup",
+   "aliases": [
+    "Philip F. Anschutz Trophy",
+    "Anschutz Trophy",
+    "MLS trophy",
+    "Major League Soccer trophy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bill Russell Trophy",
+   "aliases": [
+    "Bill Russell NBA Finals MVP Award"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Scottish League Cup",
+   "aliases": [
+    "Premier Sports Cup",
+    "Viaplay Cup"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Welsh Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Irish Cup",
+   "tier": 4
+  },
+  {
+   "answer": "FAI Cup",
+   "tier": 4
+  },
+  {
+   "answer": "EFL Trophy",
+   "aliases": [
+    "Football League Trophy",
+    "Papa John's Trophy",
+    "Johnstone's Paint Trophy",
+    "Freight Rover Trophy",
+    "Associate Members' Cup",
+    "Checkatrade Trophy",
+    "Jersey Mike's Trophy",
+    "Vertu Trophy",
+    "Bristol Street Motors Trophy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "FA Trophy",
+   "tier": 4
+  },
+  {
+   "answer": "FA Vase",
+   "tier": 4
+  },
+  {
+   "answer": "Intertoto Cup",
+   "aliases": [
+    "UEFA Intertoto Cup"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fairs Cup",
+   "aliases": [
+    "Inter-Cities Fairs Cup"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Copa Sudamericana",
+   "aliases": [
+    "Sudamericana"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "AFC Asian Cup",
+   "aliases": [
+    "Asian Cup"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Women's FA Cup",
+   "aliases": [
+    "Adobe Women's FA Cup"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "European Challenge Cup",
+   "aliases": [
+    "EPCR Challenge Cup",
+    "Amlin Challenge Cup"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Triple Crown",
+   "aliases": [
+    "Triple Crown trophy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "State of Origin Shield",
+   "aliases": [
+    "Origin Shield",
+    "State of Origin trophy",
+    "Origin trophy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Provan-Summons Trophy",
+   "aliases": [
+    "NRL premiership trophy",
+    "NRL trophy",
+    "Provan-Summons",
+    "NRL Grand Final trophy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lance Todd Trophy",
+   "tier": 4
+  },
+  {
+   "answer": "Presidents' Trophy",
+   "tier": 4
+  },
+  {
+   "answer": "Hart Trophy",
+   "aliases": [
+    "Hart Memorial Trophy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Vezina Trophy",
+   "aliases": [
+    "Vezina"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Norris Trophy",
+   "aliases": [
+    "James Norris Memorial Trophy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Art Ross Trophy",
+   "tier": 4
+  },
+  {
+   "answer": "Memorial Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Spengler Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Gagarin Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Michael Jordan Trophy",
+   "aliases": [
+    "NBA MVP trophy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "NBA Cup",
+   "aliases": [
+    "Emirates NBA Cup"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Naismith Trophy",
+   "aliases": [
+    "James Naismith Trophy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Silver Slugger",
+   "aliases": [
+    "Silver Slugger Award"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Seve Trophy",
+   "tier": 4
+  },
+  {
+   "answer": "Vardon Trophy",
+   "aliases": [
+    "Harry Vardon Trophy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Masters Trophy",
+   "aliases": [
+    "Augusta trophy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Wightman Cup",
+   "tier": 4
+  },
+  {
+   "answer": "United Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Norman Brookes Challenge Cup",
+   "aliases": [
+    "Norman Brookes Cup",
+    "Australian Open trophy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Daphne Akhurst Memorial Cup",
+   "aliases": [
+    "Daphne Akhurst Cup"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Coupe Suzanne Lenglen",
+   "aliases": [
+    "Suzanne Lenglen Cup"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "World Test Championship mace",
+   "aliases": [
+    "Test Championship mace",
+    "Test mace",
+    "WTC mace"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Frank Worrell Trophy",
+   "aliases": [
+    "Worrell Trophy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Basil D'Oliveira Trophy",
+   "aliases": [
+    "D'Oliveira Trophy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Anderson–Tendulkar Trophy",
+   "aliases": [
+    "Tendulkar–Anderson Trophy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Wisden Trophy",
+   "tier": 4
+  },
+  {
+   "answer": "Richards–Botham Trophy",
+   "tier": 4
+  },
+  {
+   "answer": "Plunket Shield",
+   "tier": 4
+  },
+  {
+   "answer": "Gillette Cup",
+   "tier": 4
+  },
+  {
+   "answer": "NatWest Trophy",
+   "tier": 4
+  },
+  {
+   "answer": "Benson & Hedges Cup",
+   "tier": 4
+  },
+  {
+   "answer": "One-Day Cup",
+   "aliases": [
+    "Royal London Cup",
+    "Metro Bank One Day Cup"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "IPL trophy",
+   "tier": 4
+  },
+  {
+   "answer": "Dubai World Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Breeders' Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Tourist Trophy",
+   "aliases": [
+    "Isle of Man TT",
+    "RAC Tourist Trophy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Grand Challenge Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Admiral's Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Louis Vuitton Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Phil Taylor Trophy",
+   "tier": 4
+  },
+  {
+   "answer": "WBC belt",
+   "aliases": [
+    "WBC championship belt"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ring Magazine belt",
+   "aliases": [
+    "The Ring belt"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "UFC belt",
+   "aliases": [
+    "UFC championship belt"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Christy Ring Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Brendan Martin Cup",
+   "tier": 4
+  },
+  {
+   "answer": "O'Duffy Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Camanachd Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Swaythling Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Sudirman Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Green jersey",
+   "aliases": [
+    "Maillot vert"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Polka dot jersey",
+   "aliases": [
+    "King of the Mountains jersey",
+    "Maillot à pois"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rainbow jersey",
+   "aliases": [
+    "Rainbow stripes"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sports Personality of the Year trophy",
+   "aliases": [
+    "Sports Personality of the Year",
+    "SPOTY",
+    "BBC Sports Personality of the Year"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Puskás Award",
+   "aliases": [
+    "Puskás"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hexagoal",
+   "aliases": [
+    "Ligue 1 trophy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Norm Smith Medal",
+   "aliases": [
+    "Norm Smith"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dally M Medal",
+   "aliases": [
+    "Dally M"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "U.S. Open Trophy",
+   "tier": 4
+  },
+  {
+   "answer": "Coppa Campioni d'Italia",
+   "aliases": [
+    "Serie A trophy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Golden Boy",
+   "aliases": [
+    "Golden Boy Award"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "WBA belt",
+   "aliases": [
+    "WBA championship belt"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "WBO belt",
+   "aliases": [
+    "WBO championship belt"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "IBF belt",
+   "aliases": [
+    "IBF championship belt"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Walter Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Supporters' Shield",
+   "tier": 4
+  },
+  {
+   "answer": "U.S. Open Cup",
+   "aliases": [
+    "Lamar Hunt U.S. Open Cup"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Conference League trophy",
+   "aliases": [
+    "UEFA Conference League trophy",
+    "Europa Conference League trophy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nations League trophy",
+   "aliases": [
+    "UEFA Nations League trophy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "La Liga trophy",
+   "tier": 4
+  },
+  {
+   "answer": "Ballon d'Or Féminin",
+   "aliases": [
+    "Women's Ballon d'Or"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Durand Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Santosh Trophy",
+   "tier": 4
+  },
+  {
+   "answer": "Pichichi Trophy",
+   "aliases": [
+    "Pichichi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kobe Bryant Trophy",
+   "tier": 4
+  },
+  {
+   "answer": "Northern Star Award",
+   "aliases": [
+    "Lou Marsh Trophy",
+    "Lou Marsh Award"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Emperor's Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Red jersey",
+   "aliases": [
+    "Maillot rojo"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "White jersey",
+   "aliases": [
+    "Maillot blanc",
+    "Maglia bianca"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Australia Cup",
+   "aliases": [
+    "FFA Cup",
+    "Australia Cup trophy"
+   ],
+   "tier": 4,
+   "lore": "Australian football's knockout cup, called the FFA Cup until 2022."
+  },
+  {
+   "answer": "J. J. Giltinan Shield",
+   "aliases": [
+    "Giltinan Shield"
+   ],
+   "tier": 4,
+   "lore": "Rugby league's prize for the minor premiers, the team top of the ladder."
+  },
+  {
+   "answer": "Allan Border Medal",
+   "aliases": [
+    "AB Medal"
+   ],
+   "tier": 4,
+   "lore": "Australian cricket's player of the year award."
+  },
+  {
+   "answer": "Netball World Cup trophy",
+   "aliases": [
+    "Netball World Cup"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Golden Slipper",
+   "aliases": [
+    "Golden Slipper Stakes"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A race more than a trophy, though the name sounds like one. The deep is being lenient."
+    }
+   ]
+  },
+  {
+   "answer": "Anglo-Italian Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Full Members' Cup",
+   "aliases": [
+    "Simod Cup",
+    "Zenith Data Systems Cup"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Texaco Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Watney Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Mitropa Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Cook Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Millennium Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Centenary Quaich",
+   "tier": 5
+  },
+  {
+   "answer": "Giuseppe Garibaldi Trophy",
+   "aliases": [
+    "Garibaldi Trophy"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Doddie Weir Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Auld Alliance Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Freedom Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Mandela Challenge Plate",
+   "aliases": [
+    "Mandela Plate"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hopetoun Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Lansdowne Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Puma Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Tom Richards Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Paul Barrière Trophy",
+   "aliases": [
+    "Rugby League World Cup trophy",
+    "Rugby League World Cup"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Harry Sunderland Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Man of Steel",
+   "tier": 5
+  },
+  {
+   "answer": "Calder Trophy",
+   "aliases": [
+    "Calder Memorial Trophy"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lady Byng Trophy",
+   "aliases": [
+    "Lady Byng Memorial Trophy"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Selke Trophy",
+   "aliases": [
+    "Frank J. Selke Trophy"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rocket Richard Trophy",
+   "aliases": [
+    "Maurice Richard Trophy"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Clarence S. Campbell Bowl",
+   "aliases": [
+    "Campbell Bowl"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Prince of Wales Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "William M. Jennings Trophy",
+   "aliases": [
+    "Jennings Trophy"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "King Clancy Memorial Trophy",
+   "aliases": [
+    "King Clancy Trophy"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bill Masterton Memorial Trophy",
+   "aliases": [
+    "Masterton Trophy"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Allan Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Calder Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Kelly Cup",
+   "tier": 5
+  },
+  {
+   "answer": "George Halas Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Lamar Hunt Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Pete Rozelle Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Paul Bunyan's Axe",
+   "tier": 5
+  },
+  {
+   "answer": "Old Oaken Bucket",
+   "tier": 5
+  },
+  {
+   "answer": "Jeweled Shillelagh",
+   "tier": 5
+  },
+  {
+   "answer": "Commander-in-Chief's Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Territorial Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Outland Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Bronko Nagurski Trophy",
+   "aliases": [
+    "Nagurski Trophy"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Walter A. Brown Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Maurice Podoloff Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Eddie Gottlieb Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Wilt Chamberlain Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Hakeem Olajuwon Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "John Havlicek Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Jerry West Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "George Mikan Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Red Auerbach Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Twyman–Stokes Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Bob Cousy Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Oscar Robertson Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Larry Bird Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Magic Johnson Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Eisenhower Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Espirito Santo Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "ATP Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Pataudi Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Anthony de Mello Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Chappell–Hadlee Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Trans-Tasman Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Benaud–Qadir Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Warne–Muralitharan Trophy",
+   "aliases": [
+    "Warne–Murali Trophy"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Freedom Trophy",
+   "aliases": [
+    "Gandhi–Mandela Trophy"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Duleep Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Irani Cup",
+   "aliases": [
+    "Irani Trophy"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vijay Hazare Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Syed Mushtaq Ali Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Quaid-e-Azam Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Bob Willis Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Japan Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Caulfield Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Cox Plate",
+   "tier": 5
+  },
+  {
+   "answer": "Harley J. Earl Trophy",
+   "aliases": [
+    "Harley Earl Trophy",
+    "Daytona 500 trophy"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lorenzo Bandini Trophy",
+   "aliases": [
+    "Bandini Trophy"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gordon Bennett Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Peter Brock Trophy",
+   "aliases": [
+    "Brock Trophy",
+    "Bathurst trophy",
+    "Bathurst 1000 trophy"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Diamond Challenge Sculls",
+   "aliases": [
+    "Diamond Sculls"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ladies' Challenge Plate",
+   "tier": 5
+  },
+  {
+   "answer": "Wingfield Sculls",
+   "tier": 5
+  },
+  {
+   "answer": "Val Barker Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Delaney Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Anglo-Celt Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Bob O'Keeffe Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Nestor Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Tommy Moore Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Andy Merrigan Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Joe McDonagh Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Nicky Rackard Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Lory Meagher Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Tailteann Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Sigerson Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Fitzgibbon Cup",
+   "tier": 5
+  },
+  {
+   "answer": "McClelland Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "MacRobertson Shield",
+   "tier": 5
+  },
+  {
+   "answer": "Corbillon Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Constellation Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Hamilton-Russell Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Clive Churchill Medal",
+   "tier": 5
+  },
+  {
+   "answer": "Coleman Medal",
+   "tier": 5
+  },
+  {
+   "answer": "Emirates Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Leagues Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Vare Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Palmer Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Recopa Sudamericana",
+   "aliases": [
+    "Recopa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eredivisie trophy",
+   "tier": 5
+  },
+  {
+   "answer": "FA Youth Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Supercopa de España",
+   "aliases": [
+    "Spanish Super Cup"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Supercoppa Italiana",
+   "aliases": [
+    "Italian Super Cup"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Trophée des Champions",
+   "aliases": [
+    "French Super Cup"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Coupe de la Ligue",
+   "aliases": [
+    "French League Cup"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "KNVB Cup",
+   "aliases": [
+    "KNVB Beker",
+    "Dutch Cup"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Taça de Portugal",
+   "aliases": [
+    "Portuguese Cup"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Copa do Brasil",
+   "tier": 5
+  },
+  {
+   "answer": "IFA Shield",
+   "tier": 5
+  },
+  {
+   "answer": "Subroto Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Chatham Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Scottish Challenge Cup",
+   "aliases": [
+    "SPFL Trust Trophy"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kopa Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Yashin Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Gerd Müller Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Zamora Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Joan Gamper Trophy",
+   "aliases": [
+    "Gamper Trophy"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Deodhar Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Cooch Behar Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Nidahas Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Rose Bowl",
+   "tier": 5
+  },
+  {
+   "answer": "Marsh One-Day Cup",
+   "aliases": [
+    "Marsh Cup"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Logan Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Shell Shield",
+   "tier": 5
+  },
+  {
+   "answer": "Sir Garfield Sobers Trophy",
+   "aliases": [
+    "Sobers Trophy"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rachael Heyhoe Flint Trophy",
+   "aliases": [
+    "Heyhoe Flint Trophy"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "John R. Wooden Award",
+   "aliases": [
+    "Wooden Award"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Walter Payton Man of the Year Award",
+   "aliases": [
+    "Walter Payton Man of the Year"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ed Thorp Memorial Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Maxwell Award",
+   "tier": 5
+  },
+  {
+   "answer": "Walter Camp Award",
+   "tier": 5
+  },
+  {
+   "answer": "Butkus Award",
+   "tier": 5
+  },
+  {
+   "answer": "Davey O'Brien Award",
+   "tier": 5
+  },
+  {
+   "answer": "Biletnikoff Award",
+   "tier": 5
+  },
+  {
+   "answer": "Stanford Axe",
+   "tier": 5
+  },
+  {
+   "answer": "Victory Bell",
+   "tier": 5
+  },
+  {
+   "answer": "Paul Bunyan Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Cy-Hawk Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Golden Hat",
+   "tier": 5
+  },
+  {
+   "answer": "Apple Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Hank Aaron Award",
+   "tier": 5
+  },
+  {
+   "answer": "Roberto Clemente Award",
+   "tier": 5
+  },
+  {
+   "answer": "William Harridge Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Warren C. Giles Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Golden Spikes Award",
+   "tier": 5
+  },
+  {
+   "answer": "St Andrews Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Clarkson Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Avco World Trophy",
+   "aliases": [
+    "Avco Cup"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "J. Ross Robertson Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Ted Lindsay Award",
+   "aliases": [
+    "Lester B. Pearson Award"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hobey Baker Award",
+   "tier": 5
+  },
+  {
+   "answer": "Jack Adams Award",
+   "tier": 5
+  },
+  {
+   "answer": "Vanier Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Brier Tankard",
+   "tier": 5
+  },
+  {
+   "answer": "Mann Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Minto Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Woodlawn Vase",
+   "tier": 5
+  },
+  {
+   "answer": "August Belmont Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Kentucky Derby Trophy",
+   "aliases": [
+    "Kentucky Derby cup"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Saudi Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Hong Kong Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Goodwood Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Northumberland Plate",
+   "tier": 5
+  },
+  {
+   "answer": "King's Plate",
+   "aliases": [
+    "Queen's Plate"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Westchester Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Cowdray Park Gold Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Coronation Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Aga Khan Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "King George V Gold Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Jules Verne Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Prada Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Schneider Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Vanderbilt Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Hawthorn Memorial Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Segrave Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Paul Hunter Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Ray Reardon Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Eric Bristow Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Laureus World Sports Award",
+   "aliases": [
+    "Laureus",
+    "Laureus Award"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "ESPY Award",
+   "aliases": [
+    "ESPY"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hickok Belt",
+   "tier": 5
+  },
+  {
+   "answer": "Khel Ratna",
+   "aliases": [
+    "Major Dhyan Chand Khel Ratna",
+    "Rajiv Gandhi Khel Ratna"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Arjuna Award",
+   "tier": 5
+  },
+  {
+   "answer": "Sultan Azlan Shah Cup",
+   "aliases": [
+    "Azlan Shah Cup"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Beighton Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Nehru Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Paris–Roubaix cobblestone",
+   "aliases": [
+    "Roubaix cobblestone",
+    "Paris–Roubaix trophy"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Leigh Matthews Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Johan Cruyff Shield",
+   "aliases": [
+    "Johan Cruijff Schaal"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Taça da Liga",
+   "aliases": [
+    "Portuguese League Cup"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "CONCACAF Champions Cup",
+   "tier": 5
+  },
+  {
+   "answer": "SheBelieves Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Algarve Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Isobel Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Ed Chynoweth Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Lester Patrick Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Kareem Abdul-Jabbar Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Jackie Robinson Award",
+   "tier": 5
+  },
+  {
+   "answer": "Eclipse Award",
+   "tier": 5
+  },
+  {
+   "answer": "Maglia ciclamino",
+   "aliases": [
+    "Cyclamen jersey",
+    "Purple jersey"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Maglia azzurra",
+   "aliases": [
+    "Blue jersey"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Thames Challenge Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Temple Challenge Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Princess Elizabeth Challenge Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Stewards' Challenge Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Visitors' Challenge Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Silver Goblets",
+   "aliases": [
+    "Silver Goblets and Nickalls' Challenge Cup"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Remenham Challenge Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Prince Philip Challenge Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Queen Mother Challenge Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Fawley Challenge Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Wyfold Challenge Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Britannia Challenge Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Princess Royal Challenge Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Muhammad Ali Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Dr McKenna Cup",
+   "aliases": [
+    "McKenna Cup"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "O'Byrne Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Walsh Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Tommy Murphy Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Railway Cup",
+   "aliases": [
+    "Railway Cups"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tewaaraton Award",
+   "aliases": [
+    "Tewaaraton Trophy"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Diamond Trophy",
+   "aliases": [
+    "Diamond League trophy"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "James E. Sullivan Award",
+   "aliases": [
+    "Sullivan Award"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shute Shield",
+   "tier": 5
+  },
+  {
+   "answer": "Wally Lewis Medal",
+   "tier": 5
+  },
+  {
+   "answer": "Jock McHale Medal",
+   "tier": 5
+  },
+  {
+   "answer": "Magarey Medal",
+   "tier": 5
+  },
+  {
+   "answer": "Sandover Medal",
+   "tier": 5
+  },
+  {
+   "answer": "Melrose Cup",
+   "tier": 5
+  },
+  {
+   "answer": "Hillary Shield",
+   "tier": 5
+  },
+  {
+   "answer": "Dave Gallaher Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Prince William Cup",
+   "tier": 5
+  },
+  {
+   "answer": "James Bevan Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Ella-Mobbs Trophy",
+   "tier": 5
+  },
+  {
+   "answer": "Trophée des Bicentenaires",
+   "tier": 5
+  },
+  {
+   "answer": "Baskerville Shield",
+   "tier": 5
+  },
+  {
+   "answer": "Tattersall Cup",
+   "aliases": [
+    "Tattersall's Cup",
+    "Sydney to Hobart trophy",
+    "Sydney Hobart trophy",
+    "Sydney to Hobart cup"
+   ],
+   "tier": 5,
+   "lore": "The Sydney to Hobart's prize for the overall winner on handicap."
+  },
+  {
+   "answer": "J. H. Illingworth Trophy",
+   "aliases": [
+    "Illingworth Trophy"
+   ],
+   "tier": 5,
+   "lore": "The Sydney to Hobart's prize for the first boat across the line."
+  },
+  {
+   "answer": "John Eales Medal",
+   "tier": 5,
+   "lore": "The Wallabies' player of the year award."
+  },
+  {
+   "answer": "Commonwealth Bank Trophy",
+   "tier": 5,
+   "lore": "Australia's netball league bore the trophy's name from 1997 to 2007."
+  },
+  {
+   "answer": "Grand National trophy",
+   "aliases": [
+    "Grand National cup"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "A-League Championship trophy",
+   "aliases": [
+    "A-League trophy",
+    "A-Leagues trophy",
+    "A-League Championship",
+    "A-League Grand Final trophy"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Big Bash trophy",
+   "aliases": [
+    "BBL trophy",
+    "Big Bash League trophy",
+    "KFC BBL trophy",
+    "WBBL trophy"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Super Netball trophy",
+   "aliases": [
+    "Suncorp Super Netball trophy",
+    "Super Netball Championship trophy"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "NBL Championship trophy",
+   "aliases": [
+    "NBL trophy",
+    "NBL Grand Final trophy"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "WNBL Championship trophy",
+   "aliases": [
+    "WNBL trophy",
+    "WNBL Grand Final trophy"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "AFLW premiership cup",
+   "aliases": [
+    "AFLW trophy",
+    "AFLW premiership trophy",
+    "AFLW cup",
+    "AFLW Grand Final trophy"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "NRLW premiership trophy",
+   "aliases": [
+    "NRLW trophy",
+    "NRLW Grand Final trophy",
+    "NRLW premiership cup"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Super Rugby trophy",
+   "aliases": [
+    "Super Rugby Pacific trophy"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Trofeo Senza Fine",
+   "aliases": [
+    "Endless Trophy",
+    "Giro trophy",
+    "Giro d'Italia trophy"
+   ],
+   "tier": 5,
+   "lore": "The Giro d'Italia's spiral of gold, made to look as if it never ends."
+  },
+  {
+   "answer": "The Everest",
+   "aliases": [
+    "Everest trophy"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A Randwick horse race with a mountain's name and the richest purse on turf. The trophy is an afterthought. The deep is being lenient."
+    }
+   ]
+  },
+  {
+   "answer": "Doggett's Coat and Badge",
+   "tier": 6,
+   "lore": "First rowed on the Thames in 1715. The winner still gets a waterman's red coat with a silver badge."
+  },
+  {
+   "answer": "Floyd of Rosedale",
+   "tier": 6,
+   "lore": "A bronze pig, cast after a real prize hog was won in a bet between the governors of Iowa and Minnesota in 1935."
+  },
+  {
+   "answer": "Challenge Belt",
+   "aliases": [
+    "Open Championship belt"
+   ],
+   "tier": 6,
+   "lore": "The Open's first prize, a red leather belt. Young Tom Morris kept it for good after winning three in a row."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Champions League",
+   "aliases": [
+    "UEFA Champions League",
+    "Europa League",
+    "UEFA Europa League",
+    "Conference League",
+    "Europa Conference League",
+    "UEFA Conference League",
+    "Nations League",
+    "UEFA Nations League"
+   ],
+   "reason": "That's the competition. Its trophy has a name of its own."
+  },
+  {
+   "answer": "Premier League",
+   "aliases": [
+    "La Liga",
+    "Serie A",
+    "Bundesliga",
+    "Ligue 1",
+    "Super League",
+    "NRL",
+    "AFL",
+    "Eredivisie",
+    "Premiership",
+    "Six Nations",
+    "Six Nations Championship",
+    "MLS",
+    "Major League Soccer",
+    "NFL",
+    "NBA",
+    "NHL",
+    "MLB",
+    "IPL",
+    "Super Rugby",
+    "A-League",
+    "A-Leagues",
+    "Big Bash",
+    "Big Bash League",
+    "BBL",
+    "WBBL",
+    "NBL",
+    "WNBL",
+    "Super Netball",
+    "Suncorp Super Netball",
+    "AFLW",
+    "NRLW"
+   ],
+   "reason": "That's the league. Name its trophy."
+  },
+  {
+   "answer": "Super Bowl",
+   "reason": "That's the game. Its trophy is named after a famous coach."
+  },
+  {
+   "answer": "World Series",
+   "reason": "That's the series. Its trophy has a plainer name."
+  },
+  {
+   "answer": "NBA Finals",
+   "aliases": [
+    "NBA Championship"
+   ],
+   "reason": "That's the series. Its trophy is named after a former commissioner."
+  },
+  {
+   "answer": "The Open",
+   "aliases": [
+    "Open Championship",
+    "British Open"
+   ],
+   "reason": "That's the championship. Its winner gets a jug."
+  },
+  {
+   "answer": "The Masters",
+   "aliases": [
+    "Augusta"
+   ],
+   "reason": "That's the tournament. Its winner gets a jacket."
+  },
+  {
+   "answer": "Wimbledon",
+   "reason": "That's the tournament. Its trophies have names of their own."
+  },
+  {
+   "answer": "Tour de France",
+   "aliases": [
+    "Giro d'Italia",
+    "Vuelta a España"
+   ],
+   "reason": "That's the race. Its leader wears a jersey."
+  },
+  {
+   "answer": "Olympic gold medal",
+   "aliases": [
+    "Olympic gold",
+    "Gold medal",
+    "Olympic medal",
+    "Silver medal",
+    "Bronze medal",
+    "Medal"
+   ],
+   "reason": "A medal, not a trophy."
+  },
+  {
+   "answer": "Olympics",
+   "aliases": [
+    "Olympic Games",
+    "Commonwealth Games",
+    "Paralympics"
+   ],
+   "reason": "The Olympics hand out medals, not trophies."
+  },
+  {
+   "answer": "Grand Slam",
+   "aliases": [
+    "Golden Slam",
+    "Treble",
+    "Double",
+    "Quadruple"
+   ],
+   "reason": "A clean sweep, not a trophy."
+  },
+  {
+   "answer": "Wooden spoon",
+   "reason": "A booby prize for coming last, and not a real trophy."
+  },
+  {
+   "answer": "Championship ring",
+   "aliases": [
+    "Super Bowl ring",
+    "World Series ring",
+    "NBA ring"
+   ],
+   "reason": "Every champion gets one. Name a trophy."
+  },
+  {
+   "answer": "WWE Championship",
+   "aliases": [
+    "WWE belt",
+    "WWE title",
+    "Intercontinental Championship"
+   ],
+   "reason": "A prop in a scripted show, however shiny."
+  },
+  {
+   "answer": "Oscar",
+   "aliases": [
+    "Academy Award",
+    "BAFTA",
+    "Emmy",
+    "Grammy",
+    "Golden Globe",
+    "Palme d'Or"
+   ],
+   "reason": "That's for films. The deep doesn't do acting."
+  },
+  {
+   "answer": "Trophy",
+   "aliases": [
+    "Cup",
+    "Plate",
+    "Shield",
+    "Belt",
+    "Trophy cabinet"
+   ],
+   "reason": "Name one in particular."
+  },
+  {
+   "answer": "Holy Grail",
+   "reason": "A legend, not a sports trophy."
+  },
+  {
+   "answer": "Lanterne rouge",
+   "reason": "The name for the last rider home, not a prize."
+  },
+  {
+   "answer": "State of Origin",
+   "aliases": [
+    "State of Origin series",
+    "Origin"
+   ],
+   "reason": "That's the series. Its winners lift a shield."
+  },
+  {
+   "answer": "Grand Final",
+   "aliases": [
+    "NRL Grand Final",
+    "AFL Grand Final",
+    "AFLW Grand Final"
+   ],
+   "reason": "That's the match. Name the trophy its winners lift."
+  },
+  {
+   "answer": "Bathurst 1000",
+   "aliases": [
+    "Bathurst",
+    "The Great Race"
+   ],
+   "reason": "That's the race. Its winners take home a trophy named after Peter Brock."
+  },
+  {
+   "answer": "Kentucky Derby",
+   "aliases": [
+    "Grand National",
+    "Indianapolis 500",
+    "Indy 500",
+    "Daytona 500"
+   ],
+   "reason": "That's the race. Name the trophy its winner takes home."
+  },
+  {
+   "answer": "Grand Final trophy",
+   "reason": "Which grand final? The AFL and the NRL each lift a trophy of their own."
+  }
+ ],
+ "section": "Stats in life"
+}

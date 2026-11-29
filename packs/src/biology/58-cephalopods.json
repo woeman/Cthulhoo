@@ -1,0 +1,1549 @@
+{
+ "id": "biology-cephalopods",
+ "text": "Name a cephalopod.",
+ "category": "nature",
+ "flavor": "Eight arms, three hearts, blue blood. The deep's favourite children.",
+ "rules": "Any octopus, squid, cuttlefish or nautilus counts, living or extinct, as a group or a named kind.",
+ "answers": [
+  {
+   "answer": "Octopus",
+   "aliases": [
+    "Octopuses",
+    "Octopi",
+    "Octopodes",
+    "Octopod",
+    "Devil fish",
+    "Pulpo",
+    "Polpo",
+    "Tako",
+    "Octopoda",
+    "Occy",
+    "Occie",
+    "Baby octopus",
+    "Moscardini",
+    "Pieuvre",
+    "Poulpe",
+    "Wheke"
+   ],
+   "tier": 1,
+   "lore": "Three hearts, blue blood, and most of its neurons are in its arms.",
+   "lenient": [
+    {
+     "said": [
+      "Baby octopus"
+     ],
+     "line": "Off a menu, the deep suspects, with lemon. Counted, all the same."
+    },
+    {
+     "said": [
+      "Moscardini",
+      "Pieuvre",
+      "Poulpe",
+      "Wheke"
+     ],
+     "line": "Octopus by another name. Eight arms in any language. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Squid",
+   "aliases": [
+    "Squids",
+    "Calamar",
+    "Ika",
+    "Teuthid",
+    "Teuthida",
+    "Calamari",
+    "Calamaris",
+    "Kalamari",
+    "Calamary",
+    "Calamari squid",
+    "Sotong",
+    "Pusit",
+    "Chipirones",
+    "Puntillitas",
+    "Ojingeo",
+    "Ngū"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Calamari",
+      "Calamaris",
+      "Kalamari",
+      "Calamary"
+     ],
+     "line": "That is a squid after a chef has finished with it. The deep counts the animal."
+    },
+    {
+     "said": [
+      "Sotong",
+      "Pusit",
+      "Chipirones",
+      "Puntillitas",
+      "Ojingeo",
+      "Ngū"
+     ],
+     "line": "Squid by another name, on another menu. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Cuttlefish",
+   "aliases": [
+    "Cuttle",
+    "Sepia",
+    "Inkfish",
+    "Cuttlebone",
+    "Sepiida"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Cuttlebone"
+     ],
+     "line": "That is the bit you give a budgie. The deep counts the animal it came out of."
+    }
+   ]
+  },
+  {
+   "answer": "Nautilus",
+   "aliases": [
+    "Nautiluses",
+    "Pearly nautilus"
+   ],
+   "tier": 2,
+   "lore": "Its lineage has survived some 500 million years, and it can have about 90 tentacles."
+  },
+  {
+   "answer": "Giant Squid",
+   "aliases": [
+    "Architeuthis",
+    "Architeuthis dux"
+   ],
+   "tier": 2,
+   "lore": "A legend for centuries, first photographed alive only in 2004."
+  },
+  {
+   "answer": "Vampire Squid",
+   "aliases": [
+    "Vampyroteuthis",
+    "Vampire Squid from Hell",
+    "Vampyroteuthis infernalis",
+    "Vampyromorph"
+   ],
+   "tier": 2,
+   "lore": "Neither vampire nor squid. It drifts in the oxygen-starved dark, eating the falling debris of dead things."
+  },
+  {
+   "answer": "Colossal Squid",
+   "aliases": [
+    "Mesonychoteuthis",
+    "Mesonychoteuthis hamiltoni",
+    "Antarctic cranch squid"
+   ],
+   "tier": 2,
+   "lore": "The heaviest invertebrate on Earth, with the largest eyes of any known animal."
+  },
+  {
+   "answer": "Blue-ringed Octopus",
+   "aliases": [
+    "Hapalochlaena",
+    "Hapalochlaena lunulata",
+    "Blue ring",
+    "Blue ringed",
+    "Blue ring octopus",
+    "Blue ringer"
+   ],
+   "tier": 2,
+   "lore": "Small enough to sit in your palm. Venomous enough to kill you."
+  },
+  {
+   "answer": "Giant Pacific Octopus",
+   "aliases": [
+    "Enteroctopus",
+    "North Pacific Giant Octopus",
+    "Giant Octopus",
+    "Enteroctopus dofleini",
+    "GPO"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dumbo Octopus",
+   "aliases": [
+    "Dumbo",
+    "Grimpoteuthis"
+   ],
+   "tier": 3,
+   "lore": "Lives deeper than any other octopus, flapping fins that look like elephant ears."
+  },
+  {
+   "answer": "Mimic Octopus",
+   "aliases": [
+    "Thaumoctopus",
+    "Thaumoctopus mimicus"
+   ],
+   "tier": 3,
+   "lore": "Impersonates lionfish, sea snakes and flatfish to stay alive."
+  },
+  {
+   "answer": "Humboldt Squid",
+   "aliases": [
+    "Jumbo Squid",
+    "Red Devil",
+    "Dosidicus",
+    "Dosidicus gigas",
+    "Jumbo flying squid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Argonaut",
+   "aliases": [
+    "Argonauta",
+    "Paper Nautilus",
+    "Argonauta argo",
+    "Greater argonaut",
+    "Knobbed argonaut"
+   ],
+   "tier": 3,
+   "lore": "The female builds a paper-thin shell for her eggs and rides in it like a boat."
+  },
+  {
+   "answer": "Chambered Nautilus",
+   "aliases": [
+    "Nautilus pompilius",
+    "Emperor nautilus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Flamboyant Cuttlefish",
+   "aliases": [
+    "Metasepia",
+    "Metasepia pfefferi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bobtail Squid",
+   "aliases": [
+    "Sepiolid",
+    "Dumpling squid",
+    "Sepiola"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Firefly Squid",
+   "aliases": [
+    "Sparkling Enope Squid",
+    "Hotaru-ika",
+    "Watasenia",
+    "Watasenia scintillans"
+   ],
+   "tier": 3,
+   "lore": "Each spring, millions crowd into Japan's Toyama Bay and turn the water electric blue."
+  },
+  {
+   "answer": "Common Octopus",
+   "aliases": [
+    "Octopus vulgaris"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Common Cuttlefish",
+   "aliases": [
+    "Sepia officinalis",
+    "European cuttlefish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Glass Squid",
+   "aliases": [
+    "Cranchiid",
+    "Cranchiid Squid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ammonite",
+   "aliases": [
+    "Ammonoid"
+   ],
+   "tier": 3,
+   "lore": "Shelled cousins of the octopus that vanished along with the dinosaurs."
+  },
+  {
+   "answer": "Belemnite",
+   "aliases": [
+    "Belemnoid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bigfin Squid",
+   "aliases": [
+    "Magnapinna",
+    "Elbow squid",
+    "Long-arm squid",
+    "Long-armed squid",
+    "Bigfin"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Caribbean Reef Squid",
+   "aliases": [
+    "Sepioteuthis sepioidea",
+    "Reef squid"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Market Squid",
+   "aliases": [
+    "Opalescent Squid",
+    "Doryteuthis opalescens",
+    "California market squid",
+    "Opalescent inshore squid"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Japanese Flying Squid",
+   "aliases": [
+    "Todarodes",
+    "Todarodes pacificus",
+    "Japanese common squid",
+    "Flying squid"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hawaiian Bobtail Squid",
+   "aliases": [
+    "Euprymna scolopes",
+    "Euprymna"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Coconut Octopus",
+   "aliases": [
+    "Veined Octopus",
+    "Amphioctopus",
+    "Amphioctopus marginatus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Seven-arm Octopus",
+   "aliases": [
+    "Seven-armed Octopus",
+    "Haliphron"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Blanket Octopus",
+   "aliases": [
+    "Tremoctopus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Wonderpus",
+   "aliases": [
+    "Wunderpus photogenicus",
+    "Wunderpus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Larger Pacific Striped Octopus",
+   "tier": 4
+  },
+  {
+   "answer": "Algae Octopus",
+   "aliases": [
+    "Abdopus",
+    "Abdopus aculeatus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "California Two-spot Octopus",
+   "aliases": [
+    "Two-spot octopus",
+    "Octopus bimaculoides"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Day Octopus",
+   "aliases": [
+    "Octopus cyanea",
+    "Big blue octopus",
+    "Cyane's octopus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Giant Cuttlefish",
+   "aliases": [
+    "Australian Giant Cuttlefish",
+    "Sepia apama",
+    "Giant Australian cuttlefish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pharaoh Cuttlefish",
+   "aliases": [
+    "Sepia pharaonis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pygmy Squid",
+   "aliases": [
+    "Idiosepius"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Stubby Squid",
+   "aliases": [
+    "Rossia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Strawberry Squid",
+   "aliases": [
+    "Cock-eyed Squid",
+    "Histioteuthis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jewel Squid",
+   "tier": 4
+  },
+  {
+   "answer": "Cockatoo Squid",
+   "tier": 4
+  },
+  {
+   "answer": "Piglet Squid",
+   "aliases": [
+    "Banded piglet squid"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Diamond Squid",
+   "aliases": [
+    "Thysanoteuthis",
+    "Diamondback squid"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Glass Octopus",
+   "aliases": [
+    "Vitreledonella"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Flapjack Octopus",
+   "aliases": [
+    "Opisthoteuthis",
+    "Adorabilis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Telescope Octopus",
+   "aliases": [
+    "Amphitretus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Atlantic Pygmy Octopus",
+   "tier": 4
+  },
+  {
+   "answer": "Palau Nautilus",
+   "aliases": [
+    "Nautilus belauensis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Crusty Nautilus",
+   "aliases": [
+    "Allonautilus",
+    "Allonautilus scrobiculatus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Orthoceras",
+   "aliases": [
+    "Orthocone",
+    "Orthocerid"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cameroceras",
+   "tier": 4
+  },
+  {
+   "answer": "European Squid",
+   "aliases": [
+    "Loligo",
+    "Loligo vulgaris",
+    "Common squid"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Arrow Squid",
+   "aliases": [
+    "Nototodarus",
+    "Sea arrow",
+    "Gould's squid",
+    "Gould's arrow squid"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Southern Blue-ringed Octopus",
+   "tier": 4
+  },
+  {
+   "answer": "Greater Blue-ringed Octopus",
+   "tier": 4
+  },
+  {
+   "answer": "East Pacific Red Octopus",
+   "aliases": [
+    "Red Octopus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Southern Keeled Octopus",
+   "tier": 4
+  },
+  {
+   "answer": "Whiplash Squid",
+   "aliases": [
+    "Mastigoteuthis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Neon Flying Squid",
+   "aliases": [
+    "Ommastrephes"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nautiloid",
+   "aliases": [
+    "Nautiloids"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Maori Octopus",
+   "aliases": [
+    "Macroctopus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Curled Octopus",
+   "aliases": [
+    "Horned Octopus",
+    "Lesser Octopus",
+    "Eledone cirrhosa",
+    "Eledone"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Coleoid",
+   "aliases": [
+    "Coleoidea",
+    "Coleoids"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cirrate Octopus",
+   "aliases": [
+    "Cirrate",
+    "Cirrina",
+    "Finned octopus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Caribbean Reef Octopus",
+   "aliases": [
+    "Octopus briareus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bigfin Reef Squid",
+   "aliases": [
+    "Sepioteuthis lessoniana",
+    "Oval squid",
+    "Northern calamari",
+    "Northern calamari squid"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Longfin Inshore Squid",
+   "aliases": [
+    "Doryteuthis pealeii",
+    "Loligo pealeii"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Broadclub Cuttlefish",
+   "aliases": [
+    "Sepia latimanus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Striped Pyjama Squid",
+   "aliases": [
+    "Pyjama squid",
+    "Sepioloidea lineolata"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pygmy Octopus",
+   "aliases": [
+    "Pygmy octopuses"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Stauroteuthis",
+   "tier": 5
+  },
+  {
+   "answer": "Chiroteuthis",
+   "tier": 5
+  },
+  {
+   "answer": "Promachoteuthis",
+   "tier": 5
+  },
+  {
+   "answer": "Taonius",
+   "tier": 5
+  },
+  {
+   "answer": "Galiteuthis",
+   "tier": 5
+  },
+  {
+   "answer": "Megalocranchia",
+   "tier": 5
+  },
+  {
+   "answer": "Japetella",
+   "tier": 5
+  },
+  {
+   "answer": "Bolitaena",
+   "tier": 5
+  },
+  {
+   "answer": "Cirroteuthis",
+   "tier": 5
+  },
+  {
+   "answer": "Octopoteuthis",
+   "tier": 5
+  },
+  {
+   "answer": "Onykia",
+   "aliases": [
+    "Moroteuthis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gonatus",
+   "tier": 5
+  },
+  {
+   "answer": "Lolliguncula",
+   "tier": 5
+  },
+  {
+   "answer": "Illex",
+   "tier": 5
+  },
+  {
+   "answer": "Lycoteuthis",
+   "tier": 5
+  },
+  {
+   "answer": "Pyroteuthis",
+   "tier": 5
+  },
+  {
+   "answer": "Abralia",
+   "tier": 5
+  },
+  {
+   "answer": "Enoploteuthis",
+   "tier": 5
+  },
+  {
+   "answer": "Joubiniteuthis",
+   "tier": 5
+  },
+  {
+   "answer": "Batoteuthis",
+   "tier": 5
+  },
+  {
+   "answer": "Cycloteuthis",
+   "tier": 5
+  },
+  {
+   "answer": "Neoteuthis",
+   "tier": 5
+  },
+  {
+   "answer": "Brachioteuthis",
+   "tier": 5
+  },
+  {
+   "answer": "Pholidoteuthis",
+   "tier": 5
+  },
+  {
+   "answer": "Lepidoteuthis",
+   "tier": 5
+  },
+  {
+   "answer": "Psychroteuthis",
+   "tier": 5
+  },
+  {
+   "answer": "Baculites",
+   "tier": 5
+  },
+  {
+   "answer": "Endoceras",
+   "aliases": [
+    "Endocerid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tusoteuthis",
+   "tier": 5
+  },
+  {
+   "answer": "Ghost Octopus",
+   "aliases": [
+    "Casper Octopus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bellybutton Nautilus",
+   "aliases": [
+    "Nautilus macromphalus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Graneledone",
+   "aliases": [
+    "Graneledone boreopacifica"
+   ],
+   "tier": 5,
+   "lore": "One deep-sea female guarded her eggs for 53 months, the longest brooding known of any animal."
+  },
+  {
+   "answer": "Vent Octopus",
+   "aliases": [
+    "Vulcanoctopus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Black-eyed Squid",
+   "aliases": [
+    "Gonatus onyx"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pearl Octopus",
+   "aliases": [
+    "Muusoctopus robustus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mexican Four-eyed Octopus",
+   "aliases": [
+    "Octopus maya"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Long-armed Octopus",
+   "aliases": [
+    "Long-arm octopus",
+    "Octopus minor",
+    "Nakji"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Webfoot Octopus",
+   "aliases": [
+    "Ocellated octopus",
+    "Amphioctopus fangsiao",
+    "Iidako"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Starry Night Octopus",
+   "aliases": [
+    "Callistoctopus luteus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ornate Octopus",
+   "aliases": [
+    "Callistoctopus ornatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gloomy Octopus",
+   "aliases": [
+    "Common Sydney octopus",
+    "Octopus tetricus",
+    "Sydney octopus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Atlantic White-spotted Octopus",
+   "aliases": [
+    "Callistoctopus macropus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Musky Octopus",
+   "aliases": [
+    "Eledone moschata"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mototi Octopus",
+   "tier": 5
+  },
+  {
+   "answer": "Hairy Octopus",
+   "tier": 5
+  },
+  {
+   "answer": "Pale Octopus",
+   "tier": 5
+  },
+  {
+   "answer": "Lesser Pacific Striped Octopus",
+   "tier": 5
+  },
+  {
+   "answer": "Northern Shortfin Squid",
+   "aliases": [
+    "Illex illecebrosus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Argentine Shortfin Squid",
+   "aliases": [
+    "Illex argentinus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hooked Squid",
+   "aliases": [
+    "Onychoteuthis",
+    "Clubhook squid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Veined Squid",
+   "aliases": [
+    "Loligo forbesii"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spear Squid",
+   "aliases": [
+    "Heterololigo bleekeri"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Swordtip Squid",
+   "aliases": [
+    "Uroteuthis edulis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mitre Squid",
+   "aliases": [
+    "Uroteuthis chinensis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Patagonian Squid",
+   "aliases": [
+    "Doryteuthis gahi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chokka Squid",
+   "aliases": [
+    "Chokka",
+    "Loligo reynaudii"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Southern Calamari",
+   "aliases": [
+    "Sepioteuthis australis",
+    "Southern calamari squid",
+    "Southern reef squid",
+    "Southern calamary"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Southern Dumpling Squid",
+   "aliases": [
+    "Euprymna tasmanica"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dwarf Cuttlefish",
+   "aliases": [
+    "Sepia bandensis",
+    "Stumpy-spined cuttlefish"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Golden Cuttlefish",
+   "aliases": [
+    "Sepia esculenta"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hooded Cuttlefish",
+   "aliases": [
+    "Sepia prashadi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Elegant Cuttlefish",
+   "aliases": [
+    "Sepia elegans"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pink Cuttlefish",
+   "aliases": [
+    "Sepia orbignyana"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Paintpot Cuttlefish",
+   "aliases": [
+    "Metasepia tullbergi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mourning Cuttlefish",
+   "aliases": [
+    "Sepia plangon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Reaper Cuttlefish",
+   "aliases": [
+    "Sepia mestus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "White-patch Nautilus",
+   "aliases": [
+    "Nautilus stenomphalus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Goniatite",
+   "aliases": [
+    "Goniatites"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ceratite",
+   "aliases": [
+    "Ceratites"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dactylioceras",
+   "tier": 5
+  },
+  {
+   "answer": "Hildoceras",
+   "tier": 5
+  },
+  {
+   "answer": "Asteroceras",
+   "tier": 5
+  },
+  {
+   "answer": "Promicroceras",
+   "tier": 5
+  },
+  {
+   "answer": "Parapuzosia",
+   "tier": 5
+  },
+  {
+   "answer": "Nipponites",
+   "tier": 5
+  },
+  {
+   "answer": "Scaphites",
+   "tier": 5
+  },
+  {
+   "answer": "Turrilites",
+   "tier": 5
+  },
+  {
+   "answer": "Hamites",
+   "tier": 5
+  },
+  {
+   "answer": "Didymoceras",
+   "tier": 5
+  },
+  {
+   "answer": "Placenticeras",
+   "tier": 5
+  },
+  {
+   "answer": "Pachydiscus",
+   "tier": 5
+  },
+  {
+   "answer": "Perisphinctes",
+   "tier": 5
+  },
+  {
+   "answer": "Harpoceras",
+   "tier": 5
+  },
+  {
+   "answer": "Arietites",
+   "tier": 5
+  },
+  {
+   "answer": "Psiloceras",
+   "tier": 5
+  },
+  {
+   "answer": "Clymenia",
+   "tier": 5
+  },
+  {
+   "answer": "Lituites",
+   "tier": 5
+  },
+  {
+   "answer": "Aturia",
+   "tier": 5
+  },
+  {
+   "answer": "Michelinoceras",
+   "tier": 5
+  },
+  {
+   "answer": "Actinoceras",
+   "tier": 5
+  },
+  {
+   "answer": "Plectronoceras",
+   "tier": 5
+  },
+  {
+   "answer": "Belemnoteuthis",
+   "tier": 5
+  },
+  {
+   "answer": "Passaloteuthis",
+   "tier": 5
+  },
+  {
+   "answer": "Megateuthis",
+   "tier": 5
+  },
+  {
+   "answer": "Hibolithes",
+   "tier": 5
+  },
+  {
+   "answer": "Vampyronassa",
+   "tier": 5
+  },
+  {
+   "answer": "Proteroctopus",
+   "tier": 5
+  },
+  {
+   "answer": "Pohlsepia",
+   "tier": 5
+  },
+  {
+   "answer": "Palaeoctopus",
+   "tier": 5
+  },
+  {
+   "answer": "Keuppia",
+   "tier": 5
+  },
+  {
+   "answer": "Styletoctopus",
+   "tier": 5
+  },
+  {
+   "answer": "Syllipsimopodi",
+   "tier": 5
+  },
+  {
+   "answer": "Plesioteuthis",
+   "tier": 5
+  },
+  {
+   "answer": "Trachyteuthis",
+   "tier": 5
+  },
+  {
+   "answer": "Phragmoteuthis",
+   "tier": 5
+  },
+  {
+   "answer": "Sand Octopus",
+   "aliases": [
+    "Southern sand octopus",
+    "Octopus kaurna"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Southern Bottletail Squid",
+   "aliases": [
+    "Bottletail squid",
+    "Sepiadarium austrinum"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hammer Octopus",
+   "aliases": [
+    "Octopus australis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Football Octopus",
+   "aliases": [
+    "Ocythoe tuberculata",
+    "Tuberculate pelagic octopus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Star-sucker Pygmy Octopus",
+   "aliases": [
+    "Octopus wolfi",
+    "Star-sucker pygmy"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Robust Clubhook Squid",
+   "aliases": [
+    "Onykia robusta"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Giant Warty Squid",
+   "aliases": [
+    "Kondakovia longimana",
+    "Longarm octopus squid",
+    "Kondakovia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Antarctic Flying Squid",
+   "aliases": [
+    "Todarodes filippovae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Luminous Bay Squid",
+   "aliases": [
+    "Uroteuthis noctiluca"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sepioteuthis",
+   "tier": 5
+  },
+  {
+   "answer": "Decapodiform",
+   "aliases": [
+    "Decapodiformes",
+    "Ten-armed cephalopod"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Titanites",
+   "tier": 5
+  },
+  {
+   "answer": "Ancyloceras",
+   "tier": 5
+  },
+  {
+   "answer": "Acanthoteuthis",
+   "tier": 5
+  },
+  {
+   "answer": "Helicocranchia",
+   "tier": 5
+  },
+  {
+   "answer": "Ram's Horn Squid",
+   "aliases": [
+    "Spirula"
+   ],
+   "tier": 6,
+   "lore": "Lives head-down in the deep. Its coiled shell washes up on beaches worldwide, but the animal is almost never seen alive."
+  },
+  {
+   "answer": "Dana Octopus Squid",
+   "aliases": [
+    "Taningia",
+    "Taningia danae"
+   ],
+   "tier": 6,
+   "lore": "Carries the largest known light organs of any animal, on the tips of two arms, and flashes them in the dark."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Kraken",
+   "reason": "A myth, probably born of the giant squid. Name the real thing."
+  },
+  {
+   "answer": "Cthulhu",
+   "aliases": [
+    "Great Cthulhu"
+   ],
+   "reason": "Octopus-headed, admittedly, but invented by H. P. Lovecraft in 1928."
+  },
+  {
+   "answer": "Jellyfish",
+   "aliases": [
+    "Man o' war",
+    "Portuguese man o' war",
+    "Box jellyfish",
+    "Bluebottle",
+    "Irukandji",
+    "Sea wasp"
+   ],
+   "reason": "A cnidarian, no relation. Cephalopods have brains."
+  },
+  {
+   "answer": "Starfish",
+   "aliases": [
+    "Sea star",
+    "Sea cucumber",
+    "Sea urchin"
+   ],
+   "reason": "An echinoderm, not a mollusc, and it has no brain."
+  },
+  {
+   "answer": "Sea anemone",
+   "aliases": [
+    "Anemone",
+    "Coral"
+   ],
+   "reason": "A cnidarian, not a cephalopod."
+  },
+  {
+   "answer": "Squidward",
+   "aliases": [
+    "Squidward Tentacles",
+    "Squidward Q. Tentacles"
+   ],
+   "reason": "An octopus, actually, despite the name. But fictional."
+  },
+  {
+   "answer": "Ursula",
+   "reason": "A sea witch, part octopus, and fictional."
+  },
+  {
+   "answer": "Doctor Octopus",
+   "aliases": [
+    "Doc Ock"
+   ],
+   "reason": "A comic-book villain with mechanical arms."
+  },
+  {
+   "answer": "Sea slug",
+   "aliases": [
+    "Nudibranch",
+    "Snail",
+    "Slug",
+    "Conch",
+    "Abalone",
+    "Limpet",
+    "Whelk",
+    "Periwinkle",
+    "Sea hare",
+    "Cowrie",
+    "Sea snail",
+    "Sea snails",
+    "Cone snail"
+   ],
+   "reason": "A mollusc, but a gastropod, not a cephalopod."
+  },
+  {
+   "answer": "Sea butterfly",
+   "aliases": [
+    "Pteropod",
+    "Sea angel"
+   ],
+   "reason": "A tiny swimming sea snail, not a cephalopod."
+  },
+  {
+   "answer": "Cephalopod",
+   "aliases": [
+    "Cephalopoda"
+   ],
+   "reason": "The whole class. Name one kind."
+  },
+  {
+   "answer": "Mollusc",
+   "aliases": [
+    "Mollusk",
+    "Mollusca"
+   ],
+   "reason": "A whole phylum, snails and clams too. Name a cephalopod."
+  },
+  {
+   "answer": "Clam",
+   "aliases": [
+    "Oyster",
+    "Mussel",
+    "Scallop",
+    "Cockle",
+    "Bivalve",
+    "Pipi",
+    "Pippi"
+   ],
+   "reason": "A bivalve mollusc, not a cephalopod."
+  },
+  {
+   "answer": "Crab",
+   "aliases": [
+    "Lobster",
+    "Shrimp",
+    "Prawn",
+    "Krill",
+    "Crayfish",
+    "Yabby",
+    "Yabbie",
+    "Marron",
+    "Moreton Bay bug",
+    "Balmain bug"
+   ],
+   "reason": "A crustacean, not a cephalopod."
+  },
+  {
+   "answer": "Squidworm",
+   "reason": "A worm of the deep, despite the name."
+  },
+  {
+   "answer": "Salt and pepper squid",
+   "aliases": [
+    "Salt and pepper calamari",
+    "Calamari rings",
+    "Fried calamari",
+    "Crumbed calamari",
+    "Squid rings",
+    "Takoyaki",
+    "Grilled octopus",
+    "Squid ink pasta"
+   ],
+   "reason": "That is dinner. The deep is appalled."
+  },
+  {
+   "answer": "Paul the Octopus",
+   "aliases": [
+    "Paul",
+    "Octopus Paul",
+    "Paul the Psychic Octopus",
+    "Psychic octopus"
+   ],
+   "reason": "A famous octopus, not a kind of one. He picked football winners in 2010."
+  },
+  {
+   "answer": "Lusca",
+   "aliases": [
+    "Akkorokamui",
+    "Pacific Northwest tree octopus"
+   ],
+   "reason": "A legend or a hoax with an octopus somewhere in it. Name a real one."
+  },
+  {
+   "answer": "Inky the octopus",
+   "aliases": [
+    "Inky"
+   ],
+   "reason": "One real octopus, who escaped a New Zealand aquarium down a drainpipe in 2016. Name a kind."
+  },
+  {
+   "answer": "Otto the octopus",
+   "aliases": [
+    "Otto"
+   ],
+   "reason": "One real octopus, famous for short-circuiting his aquarium's lights. Name a kind."
+  },
+  {
+   "answer": "Hank",
+   "aliases": [
+    "Hank the septopus",
+    "Septopus"
+   ],
+   "reason": "Finding Dory's septopus, and fictional. Name a real kind."
+  },
+  {
+   "answer": "Blooper",
+   "aliases": [
+    "Bloopers",
+    "Inkling",
+    "Inklings",
+    "Octoling",
+    "Octolings"
+   ],
+   "reason": "A video-game squid, and fictional."
+  },
+  {
+   "answer": "Squid Game",
+   "reason": "A TV show. No squid were harmed."
+  },
+  {
+   "answer": "Davy Jones",
+   "reason": "A pirate captain with an octopus for a face, and fictional."
+  },
+  {
+   "answer": "Tentacle",
+   "aliases": [
+    "Tentacles",
+    "Ink",
+    "Siphon",
+    "Beak",
+    "Mantle",
+    "Sucker",
+    "Suckers",
+    "Ink sac",
+    "Chromatophore",
+    "Chromatophores"
+   ],
+   "reason": "Part of a cephalopod, not a kind of one."
+  },
+  {
+   "answer": "Chiton",
+   "aliases": [
+    "Chitons",
+    "Tusk shell",
+    "Tusk shells",
+    "Scaphopod"
+   ],
+   "reason": "A mollusc, but not a cephalopod."
+  }
+ ],
+ "section": "Animals"
+}

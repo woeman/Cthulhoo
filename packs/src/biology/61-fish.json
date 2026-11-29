@@ -1,0 +1,7496 @@
+{
+ "id": "biology-fish",
+ "text": "Name a fish.",
+ "category": "nature",
+ "flavor": "We crawled out of the water a long time ago. They are still waiting for us to come back.",
+ "rules": "Any fish of sea or fresh water, living or extinct, as a group or a single species. Sharks and rays count; animals that are only called fish, like the starfish, don't.",
+ "answers": [
+  {
+   "answer": "Salmon",
+   "aliases": [
+    "Grilse",
+    "Salmon fish",
+    "Smoked salmon",
+    "Lox",
+    "Gravlax",
+    "Gravadlax",
+    "Sake",
+    "Pacific salmon",
+    "Parr",
+    "Kelt",
+    "Alevin"
+   ],
+   "tier": 1,
+   "lore": "Finds its way home to the stream where it hatched, partly by smell, after years at sea.",
+   "lenient": [
+    {
+     "said": [
+      "Lox",
+      "Gravlax",
+      "Gravadlax"
+     ],
+     "line": "{said} is salmon on a plate, cured. The deep counts the fish it used to be."
+    }
+   ]
+  },
+  {
+   "answer": "Cod",
+   "aliases": [
+    "Codfish",
+    "Atlantic cod",
+    "Saltfish",
+    "Bacalao",
+    "Bacalhau",
+    "Baccalà",
+    "Stockfish",
+    "Klippfisk",
+    "Clipfish",
+    "Lutefisk",
+    "Cabillaud",
+    "Morue",
+    "Tara"
+   ],
+   "tier": 1,
+   "lore": "Fortunes were built on it, and between 1958 and 1976 Britain and Iceland fought three Cod Wars over it.",
+   "lenient": [
+    {
+     "said": [
+      "Saltfish",
+      "Bacalao",
+      "Bacalhau",
+      "Baccalà",
+      "Stockfish",
+      "Lutefisk",
+      "Klippfisk",
+      "Clipfish"
+     ],
+     "line": "{said} is cod after it has been salted or dried. The deep counts the fish before the kitchen got it."
+    }
+   ]
+  },
+  {
+   "answer": "Tuna",
+   "aliases": [
+    "Tunny",
+    "Maguro",
+    "Tuna fish",
+    "Toro",
+    "Otoro"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Toro",
+      "Otoro"
+     ],
+     "line": "That is the fatty belly, on a sushi menu. The deep counts the whole tuna."
+    }
+   ]
+  },
+  {
+   "answer": "Trout",
+   "aliases": [
+    "Trout fish"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Goldfish",
+   "tier": 1,
+   "lore": "The three-second memory is a myth. Goldfish can remember things for months."
+  },
+  {
+   "answer": "Shark",
+   "aliases": [
+    "Sharks",
+    "Shark fish"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Haddock",
+   "aliases": [
+    "Finnan haddie",
+    "Haddock fish",
+    "Arbroath smokie",
+    "Smokie"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Finnan haddie",
+      "Arbroath smokie",
+      "Smokie"
+     ],
+     "line": "That is haddock after the smokehouse. The deep counts the fish."
+    }
+   ]
+  },
+  {
+   "answer": "Carp",
+   "aliases": [
+    "Common carp",
+    "Carps",
+    "Carp fish",
+    "Ghost carp",
+    "Cyprinus carpio"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Clownfish",
+   "aliases": [
+    "Clowfish",
+    "Anemonefish",
+    "Clown anemonefish",
+    "Ocellaris",
+    "Ocellaris clownfish",
+    "False percula",
+    "Percula",
+    "Percula clownfish",
+    "Orange clownfish"
+   ],
+   "tier": 1,
+   "lore": "All are born male. When a group's female dies, the largest male turns into a female and takes her place."
+  },
+  {
+   "answer": "Mackerel",
+   "aliases": [
+    "Atlantic mackerel",
+    "Saba",
+    "Mackerel fish"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Catfish",
+   "tier": 1
+  },
+  {
+   "answer": "Pike",
+   "aliases": [
+    "Northern pike",
+    "Jack pike",
+    "Pike fish"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bass",
+   "aliases": [
+    "Bass fish"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Swordfish",
+   "aliases": [
+    "Broadbill"
+   ],
+   "tier": 1,
+   "lore": "Warms its eyes and brain with a special heater organ, to see sharply in cold, dark water."
+  },
+  {
+   "answer": "Herring",
+   "aliases": [
+    "Kipper",
+    "Bloater",
+    "Atlantic herring",
+    "Silver darling",
+    "Herring fish",
+    "Sild",
+    "Red herring",
+    "Rollmop",
+    "Matjes",
+    "Buckling",
+    "Pacific herring",
+    "Nishin"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Kipper",
+      "Bloater",
+      "Rollmop",
+      "Buckling",
+      "Matjes"
+     ],
+     "line": "{said} is a herring after the kitchen got to it. The deep counts the fish."
+    }
+   ]
+  },
+  {
+   "answer": "Sardine",
+   "aliases": [
+    "Sardines",
+    "Sardine fish",
+    "Pacific sardine",
+    "Iwashi",
+    "Mathi",
+    "Chaala",
+    "Oil sardine",
+    "Indian oil sardine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Anchovy",
+   "aliases": [
+    "Anchovie",
+    "Anchovies",
+    "Anchovy fish",
+    "Northern anchovy",
+    "Boquerones",
+    "Nethili",
+    "Kozhuva"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Plaice",
+   "aliases": [
+    "European plaice",
+    "Pleuronectes platessa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sole",
+   "aliases": [
+    "Common sole",
+    "Sole fish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Halibut",
+   "aliases": [
+    "Atlantic halibut",
+    "Pacific halibut",
+    "Halibut fish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hake",
+   "aliases": [
+    "European hake",
+    "Cape hake",
+    "Hake fish",
+    "Merluza",
+    "Merlu",
+    "Merluzzo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pollock",
+   "aliases": [
+    "Pollack",
+    "Alaska pollock",
+    "Walleye pollock",
+    "Atlantic pollock",
+    "Pollock fish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flounder",
+   "aliases": [
+    "European flounder",
+    "Platichthys flesus",
+    "Hirame",
+    "Karei"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sea Bass",
+   "aliases": [
+    "European sea bass",
+    "Branzino",
+    "Loup de mer",
+    "Lubina",
+    "Spigola",
+    "Suzuki"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Perch",
+   "aliases": [
+    "European perch",
+    "Perch fish",
+    "Redfin",
+    "Redfin perch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Minnow",
+   "tier": 2
+  },
+  {
+   "answer": "Guppy",
+   "aliases": [
+    "Guppy fish",
+    "Guppie",
+    "Poecilia reticulata"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Piranha",
+   "aliases": [
+    "Red-bellied piranha",
+    "Pirahna",
+    "Piranha fish"
+   ],
+   "tier": 2,
+   "lore": "Its fearsome name owes much to Theodore Roosevelt, who watched a feeding frenzy that was reportedly staged for him."
+  },
+  {
+   "answer": "Eel",
+   "aliases": [
+    "Eels",
+    "Elver",
+    "Glass eel",
+    "Eel fish"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Elver"
+     ],
+     "line": "A baby eel. The deep counts it, all grown up."
+    }
+   ]
+  },
+  {
+   "answer": "Seahorse",
+   "tier": 2,
+   "openSecret": true,
+   "lore": "The male gives birth, from a pouch on his belly."
+  },
+  {
+   "answer": "Pufferfish",
+   "aliases": [
+    "Puffer",
+    "Blowfish",
+    "Fugu",
+    "Globefish",
+    "Balloonfish"
+   ],
+   "tier": 2,
+   "lore": "Eaten in Japan as fugu. Its liver and ovaries can kill, so chefs need a special licence to prepare it."
+  },
+  {
+   "answer": "Marlin",
+   "aliases": [
+    "Marlin fish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Barracuda",
+   "aliases": [
+    "Barracuda fish",
+    "Cuda",
+    "Great barracuda"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stingray",
+   "tier": 2
+  },
+  {
+   "answer": "Ray",
+   "aliases": [
+    "Rays"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Great White Shark",
+   "aliases": [
+    "Great white",
+    "White shark",
+    "White pointer",
+    "Carcharodon",
+    "Carcharodon carcharias"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Whale Shark",
+   "aliases": [
+    "Rhincodon",
+    "Rhincodon typus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Angelfish",
+   "aliases": [
+    "Freshwater angelfish",
+    "Marine angelfish",
+    "Scalare"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Koi",
+   "aliases": [
+    "Koi carp",
+    "Nishikigoi",
+    "Koi fish"
+   ],
+   "tier": 2,
+   "lore": "Can live for decades. A koi named Hanako was said to be over 200 years old when she died in 1977."
+  },
+  {
+   "answer": "Tilapia",
+   "aliases": [
+    "St Peter's fish",
+    "Tilapia fish",
+    "Nile tilapia",
+    "Mozambique tilapia",
+    "Red tilapia",
+    "Oreochromis"
+   ],
+   "tier": 2,
+   "lore": "Often sold as St Peter's fish, after the Gospel story of a fish found with a coin in its mouth."
+  },
+  {
+   "answer": "Sturgeon",
+   "aliases": [
+    "Sturgeon fish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Monkfish",
+   "aliases": [
+    "Goosefish",
+    "Lophius",
+    "Lotte",
+    "Anko"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snapper",
+   "aliases": [
+    "Squire",
+    "Snapper fish",
+    "Pink snapper",
+    "Tamure",
+    "Pagrus auratus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rainbow Trout",
+   "aliases": [
+    "Rainbow",
+    "Steelhead",
+    "Steelhead trout"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Moray Eel",
+   "aliases": [
+    "Moray"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Electric Eel",
+   "aliases": [
+    "Electric knifefish"
+   ],
+   "tier": 2,
+   "lore": "Not a true eel but a knifefish, and it can deliver a shock of over 800 volts."
+  },
+  {
+   "answer": "Neon Tetra",
+   "aliases": [
+    "Neon",
+    "Neon Tetra fish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Megalodon",
+   "aliases": [
+    "Otodus megalodon",
+    "Otodus",
+    "Carcharocles",
+    "Carcharocles megalodon",
+    "Meg"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flying Fish",
+   "tier": 2,
+   "lore": "Can glide for hundreds of metres. One was filmed staying airborne for 45 seconds."
+  },
+  {
+   "answer": "Hammerhead Shark",
+   "aliases": [
+    "Hammerhead",
+    "Sphyrna"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Manta Ray",
+   "aliases": [
+    "Manta",
+    "Giant manta",
+    "Oceanic manta",
+    "Reef manta",
+    "Mobula birostris"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Turbot",
+   "tier": 3
+  },
+  {
+   "answer": "Whiting",
+   "aliases": [
+    "Whiting fish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coley",
+   "aliases": [
+    "Saithe",
+    "Coalfish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ling",
+   "aliases": [
+    "Common ling"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bream",
+   "aliases": [
+    "Common bream",
+    "Bronze bream",
+    "Bream fish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Roach",
+   "tier": 3
+  },
+  {
+   "answer": "Tench",
+   "tier": 3
+  },
+  {
+   "answer": "Chub",
+   "tier": 3
+  },
+  {
+   "answer": "Dace",
+   "tier": 3
+  },
+  {
+   "answer": "Barbel",
+   "tier": 3
+  },
+  {
+   "answer": "Stickleback",
+   "aliases": [
+    "Three-spined stickleback",
+    "Tiddler"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grayling",
+   "tier": 3
+  },
+  {
+   "answer": "Char",
+   "aliases": [
+    "Charr"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Arctic Char",
+   "aliases": [
+    "Arctic charr",
+    "Torgoch"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zander",
+   "aliases": [
+    "Pikeperch",
+    "Sander"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wels Catfish",
+   "aliases": [
+    "Wels",
+    "Sheatfish"
+   ],
+   "tier": 3,
+   "lore": "Some in France have learned to lunge out of the river to snatch pigeons from the bank."
+  },
+  {
+   "answer": "Channel Catfish",
+   "aliases": [
+    "Channel cat",
+    "Ictalurus punctatus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brown Trout",
+   "tier": 3
+  },
+  {
+   "answer": "Sea Trout",
+   "aliases": [
+    "Sewin",
+    "Peal",
+    "Salmon trout",
+    "Finnock"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brook Trout",
+   "aliases": [
+    "Brookie",
+    "Brook char",
+    "Brook charr",
+    "Salvelinus fontinalis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lake Trout",
+   "aliases": [
+    "Laker",
+    "Mackinaw",
+    "Togue"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cutthroat Trout",
+   "aliases": [
+    "Cutthroat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Atlantic Salmon",
+   "tier": 3
+  },
+  {
+   "answer": "Sockeye Salmon",
+   "aliases": [
+    "Sockeye",
+    "Red salmon",
+    "Blueback"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chinook Salmon",
+   "aliases": [
+    "Chinook",
+    "King salmon",
+    "Spring salmon",
+    "Tyee"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coho Salmon",
+   "aliases": [
+    "Coho",
+    "Silver salmon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bluefin Tuna",
+   "aliases": [
+    "Atlantic bluefin",
+    "Southern bluefin tuna",
+    "Bluefin",
+    "Thunnus thynnus"
+   ],
+   "tier": 3,
+   "lore": "Keeps its muscles warmer than the sea around it. One sold for over 330 million yen in Tokyo in 2019."
+  },
+  {
+   "answer": "Yellowfin Tuna",
+   "aliases": [
+    "Yellowfin",
+    "Ahi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Skipjack Tuna",
+   "aliases": [
+    "Skipjack",
+    "Katsuo",
+    "Aku"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Albacore",
+   "aliases": [
+    "Albacore tuna",
+    "Longfin tuna"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bonito",
+   "tier": 3
+  },
+  {
+   "answer": "Sprat",
+   "aliases": [
+    "Brisling"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pilchard",
+   "tier": 3
+  },
+  {
+   "answer": "Whitebait",
+   "tier": 3
+  },
+  {
+   "answer": "Shad",
+   "aliases": [
+    "Allis shad",
+    "Twaite shad",
+    "American shad"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Smelt",
+   "aliases": [
+    "Sparling",
+    "Rainbow smelt"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hilsa",
+   "aliases": [
+    "Ilish",
+    "Hilsa shad",
+    "Hilsa fish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pomfret",
+   "aliases": [
+    "Silver pomfret",
+    "Black pomfret",
+    "Paplet",
+    "Pomfret fish",
+    "Rupchanda",
+    "Avoli"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rohu",
+   "aliases": [
+    "Rui",
+    "Rohu carp",
+    "Rohu fish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mahseer",
+   "aliases": [
+    "Golden mahseer",
+    "Mahseer fish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bombay Duck",
+   "aliases": [
+    "Bombil",
+    "Bummalo",
+    "Loitta"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pangasius",
+   "aliases": [
+    "Basa",
+    "Basa fish",
+    "Swai",
+    "Swai fish",
+    "Tra",
+    "Iridescent shark",
+    "Pangasius fish",
+    "Pangas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Snakehead",
+   "aliases": [
+    "Murrel",
+    "Snakehead fish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Barramundi",
+   "aliases": [
+    "Barra",
+    "Asian sea bass",
+    "Bhetki",
+    "Bekti",
+    "Giant perch",
+    "Barramundi fish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Murray Cod",
+   "tier": 3
+  },
+  {
+   "answer": "Flathead",
+   "aliases": [
+    "Dusky flathead"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grouper",
+   "aliases": [
+    "Grouper fish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Goliath Grouper",
+   "tier": 3
+  },
+  {
+   "answer": "Red Snapper",
+   "aliases": [
+    "Huachinango"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mullet",
+   "aliases": [
+    "Grey mullet",
+    "Striped mullet",
+    "Flathead mullet",
+    "Mullet fish",
+    "Thick-lipped grey mullet",
+    "Thin-lipped grey mullet",
+    "Golden grey mullet",
+    "Flathead grey mullet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Red Mullet",
+   "aliases": [
+    "Surmullet",
+    "Rouget"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gurnard",
+   "aliases": [
+    "Red gurnard",
+    "Grey gurnard",
+    "Tub gurnard",
+    "Sea robin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wrasse",
+   "tier": 3
+  },
+  {
+   "answer": "Blenny",
+   "aliases": [
+    "Montagu's blenny"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Goby",
+   "aliases": [
+    "Gobies",
+    "Rock goby",
+    "Black goby",
+    "Common goby",
+    "Painted goby"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mudskipper",
+   "tier": 3,
+   "lore": "Spends much of its life out of water, skipping across the mud on its fins."
+  },
+  {
+   "answer": "John Dory",
+   "aliases": [
+    "Dory"
+   ],
+   "tier": 3,
+   "lore": "The dark spot on each side is said to be the thumbprint of Saint Peter."
+  },
+  {
+   "answer": "Dogfish",
+   "aliases": [
+    "Rock salmon",
+    "Huss",
+    "Lesser spotted dogfish",
+    "Rock eel",
+    "Small-spotted catshark",
+    "Lesser-spotted catshark",
+    "Scyliorhinus canicula",
+    "Dogfish shark"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Conger Eel",
+   "aliases": [
+    "Conger",
+    "Anago"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lamprey",
+   "aliases": [
+    "Lampreys"
+   ],
+   "tier": 3,
+   "lore": "King Henry I is said to have died after eating 'a surfeit of lampreys'."
+  },
+  {
+   "answer": "Hagfish",
+   "aliases": [
+    "Slime eel"
+   ],
+   "tier": 3,
+   "lore": "Can turn a bucket of water to slime in seconds, then ties itself in a knot to wipe itself clean."
+  },
+  {
+   "answer": "Lungfish",
+   "tier": 3,
+   "lore": "Can survive for years out of water, sealed in a cocoon of dried mucus in the mud."
+  },
+  {
+   "answer": "Coelacanth",
+   "aliases": [
+    "Latimeria",
+    "West Indian Ocean coelacanth",
+    "Latimeria chalumnae",
+    "Gombessa"
+   ],
+   "tier": 3,
+   "lore": "Thought extinct for 66 million years, until a museum curator spotted one in a South African catch in 1938."
+  },
+  {
+   "answer": "Blobfish",
+   "aliases": [
+    "Psychrolutes",
+    "Smooth-head blobfish"
+   ],
+   "tier": 3,
+   "lore": "Voted the world's ugliest animal in 2013. It only looks like that once it has been hauled up."
+  },
+  {
+   "answer": "Anglerfish",
+   "aliases": [
+    "Anglefish",
+    "Angler",
+    "Deep-sea anglerfish",
+    "Deep sea angler",
+    "Sea devil",
+    "Ceratioid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stonefish",
+   "tier": 3,
+   "lore": "The most venomous fish known, and almost invisible against the rocks."
+  },
+  {
+   "answer": "Lionfish",
+   "aliases": [
+    "Turkeyfish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Scorpionfish",
+   "aliases": [
+    "Rascasse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sailfish",
+   "tier": 3
+  },
+  {
+   "answer": "Mahi-mahi",
+   "aliases": [
+    "Mahi",
+    "Dorado",
+    "Dolphinfish",
+    "Mahi-mahi fish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Parrotfish",
+   "tier": 3
+  },
+  {
+   "answer": "Butterflyfish",
+   "tier": 3
+  },
+  {
+   "answer": "Triggerfish",
+   "tier": 3
+  },
+  {
+   "answer": "Boxfish",
+   "aliases": [
+    "Spotted boxfish",
+    "Yellow boxfish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Surgeonfish",
+   "tier": 3
+  },
+  {
+   "answer": "Tang",
+   "tier": 3
+  },
+  {
+   "answer": "Blue Tang",
+   "aliases": [
+    "Regal tang",
+    "Palette surgeonfish",
+    "Hippo tang"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Remora",
+   "aliases": [
+    "Suckerfish",
+    "Sharksucker"
+   ],
+   "tier": 3,
+   "lore": "Rides on sharks and whales, holding on with a sucker that evolved from a fin."
+  },
+  {
+   "answer": "Sea Dragon",
+   "tier": 3
+  },
+  {
+   "answer": "Leafy Seadragon",
+   "tier": 3
+  },
+  {
+   "answer": "Pipefish",
+   "aliases": [
+    "Snake pipefish",
+    "Greater pipefish",
+    "Worm pipefish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ocean Sunfish",
+   "aliases": [
+    "Mola",
+    "Mola mola"
+   ],
+   "tier": 3,
+   "lore": "Among the heaviest bony fish, and a female can carry 300 million eggs, more than any other backboned animal."
+  },
+  {
+   "answer": "Sunfish",
+   "aliases": [
+    "Sunny"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Largemouth Bass",
+   "aliases": [
+    "Bigmouth bass",
+    "Black bass",
+    "Bucketmouth",
+    "Largemouth",
+    "Micropterus salmoides"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Smallmouth Bass",
+   "aliases": [
+    "Smallie",
+    "Bronzeback",
+    "Smallmouth",
+    "Micropterus dolomieu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Striped Bass",
+   "aliases": [
+    "Striper"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bluegill",
+   "tier": 3
+  },
+  {
+   "answer": "Crappie",
+   "aliases": [
+    "Calico bass",
+    "Papermouth",
+    "White crappie",
+    "Black crappie",
+    "Sac-a-lait"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Walleye",
+   "aliases": [
+    "Walleyed pike"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Muskellunge",
+   "aliases": [
+    "Musky",
+    "Muskie",
+    "Maskinonge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gar",
+   "tier": 3
+  },
+  {
+   "answer": "Alligator Gar",
+   "tier": 3
+  },
+  {
+   "answer": "Paddlefish",
+   "aliases": [
+    "Spoonbill",
+    "Polyodon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bluefish",
+   "aliases": [
+    "Tailor",
+    "Elf"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Snook",
+   "aliases": [
+    "Robalo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tarpon",
+   "aliases": [
+    "Tarpon fish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bonefish",
+   "tier": 3
+  },
+  {
+   "answer": "Amberjack",
+   "aliases": [
+    "Greater amberjack",
+    "Kampachi",
+    "Kanpachi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yellowtail",
+   "aliases": [
+    "Yellowtail kingfish",
+    "Hamachi",
+    "Buri",
+    "Japanese amberjack"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Trevally",
+   "tier": 3
+  },
+  {
+   "answer": "Kingfish",
+   "tier": 3
+  },
+  {
+   "answer": "Wahoo",
+   "aliases": [
+    "Ono"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rockfish",
+   "tier": 3
+  },
+  {
+   "answer": "Redfish",
+   "aliases": [
+    "Norway haddock",
+    "Golden redfish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tiger Shark",
+   "aliases": [
+    "Galeocerdo",
+    "Galeocerdo cuvier"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bull Shark",
+   "aliases": [
+    "Zambezi shark",
+    "Carcharhinus leucas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Basking Shark",
+   "aliases": [
+    "Basking",
+    "Cetorhinus",
+    "Cetorhinus maximus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mako Shark",
+   "aliases": [
+    "Mako",
+    "Isurus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nurse Shark",
+   "aliases": [
+    "Ginglymostoma"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thresher Shark",
+   "aliases": [
+    "Thresher",
+    "Alopias"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Skate",
+   "aliases": [
+    "Common skate",
+    "Skate wing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eagle Ray",
+   "tier": 3
+  },
+  {
+   "answer": "Electric Ray",
+   "aliases": [
+    "Torpedo ray",
+    "Numbfish",
+    "Torpedo",
+    "Atlantic torpedo",
+    "Pacific electric ray",
+    "Marbled electric ray",
+    "Lesser electric ray"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sawfish",
+   "tier": 3
+  },
+  {
+   "answer": "Cichlid",
+   "aliases": [
+    "Cichlid fish",
+    "African cichlid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tetra",
+   "aliases": [
+    "Tetra fish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Betta",
+   "aliases": [
+    "Siamese fighting fish",
+    "Fighting fish",
+    "Beta",
+    "Beta fish",
+    "Betta fish"
+   ],
+   "tier": 3,
+   "lore": "The males build floating nests of bubbles for their eggs, and guard them fiercely."
+  },
+  {
+   "answer": "Discus",
+   "aliases": [
+    "Discus fish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oscar",
+   "aliases": [
+    "Oscar fish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Molly",
+   "aliases": [
+    "Molly fish",
+    "Black molly",
+    "Sailfin molly",
+    "Dalmatian molly"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Platy",
+   "aliases": [
+    "Platy fish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Danio",
+   "aliases": [
+    "Danio fish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zebrafish",
+   "aliases": [
+    "Zebra danio"
+   ],
+   "tier": 3,
+   "lore": "Can regrow damaged heart tissue, which makes it a favourite of laboratories."
+  },
+  {
+   "answer": "Barb",
+   "tier": 3
+  },
+  {
+   "answer": "Gourami",
+   "aliases": [
+    "Gourami fish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pleco",
+   "aliases": [
+    "Plec",
+    "Plecostomus",
+    "Sailfin pleco",
+    "Suckermouth catfish",
+    "Pleco fish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Loach",
+   "tier": 3
+  },
+  {
+   "answer": "Archerfish",
+   "tier": 3,
+   "lore": "Knocks insects off overhanging leaves by spitting jets of water at them."
+  },
+  {
+   "answer": "Arowana",
+   "aliases": [
+    "Asian arowana",
+    "Silver arowana",
+    "Arowana fish",
+    "Bonytongue",
+    "Osteoglossum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Arapaima",
+   "aliases": [
+    "Pirarucu",
+    "Arapaima fish"
+   ],
+   "tier": 3,
+   "lore": "One of the largest freshwater fish, and it must come up to gulp air every few minutes."
+  },
+  {
+   "answer": "Pacu",
+   "tier": 3
+  },
+  {
+   "answer": "Mirror Carp",
+   "tier": 3
+  },
+  {
+   "answer": "Grass Carp",
+   "aliases": [
+    "White amur",
+    "Ctenopharyngodon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Flatfish",
+   "tier": 3
+  },
+  {
+   "answer": "Oarfish",
+   "aliases": [
+    "King of herrings",
+    "Giant oarfish",
+    "Regalecus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Orange Roughy",
+   "aliases": [
+    "Slimehead",
+    "Roughy",
+    "Red roughy",
+    "Deep sea perch"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nile Perch",
+   "aliases": [
+    "Lake Victoria perch",
+    "Lates niloticus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Whitefish",
+   "aliases": [
+    "Lake whitefish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Garfish",
+   "aliases": [
+    "Garpike"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dover Sole",
+   "tier": 3
+  },
+  {
+   "answer": "Lemon Sole",
+   "tier": 3
+  },
+  {
+   "answer": "Sea Bream",
+   "aliases": [
+    "Gilt-head bream",
+    "Dorade",
+    "Dorada",
+    "Porgy",
+    "Red sea bream",
+    "Tai",
+    "Gilthead",
+    "Gilthead seabream",
+    "Blackspot seabream",
+    "Red bream",
+    "Daurade",
+    "Orata",
+    "Madai"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blue Marlin",
+   "tier": 3
+  },
+  {
+   "answer": "Viperfish",
+   "aliases": [
+    "Sloane's viperfish",
+    "Pacific viperfish",
+    "Chauliodus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fangtooth",
+   "aliases": [
+    "Fangtooth fish",
+    "Common fangtooth",
+    "Ogrefish",
+    "Anoplogaster"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gulper Eel",
+   "aliases": [
+    "Pelican eel",
+    "Pelican gulper",
+    "Umbrella-mouth gulper",
+    "Gulper",
+    "Eurypharynx",
+    "Whiptail gulper",
+    "Saccopharynx"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lanternfish",
+   "aliases": [
+    "Myctophid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Beluga Sturgeon",
+   "aliases": [
+    "Beluga",
+    "Huso",
+    "Great sturgeon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Greenland Shark",
+   "aliases": [
+    "Gurry shark",
+    "Grey shark",
+    "Greenland sleeper",
+    "Somniosus microcephalus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bony Fish",
+   "aliases": [
+    "Osteichthyes",
+    "Osteichthyan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brill",
+   "tier": 4
+  },
+  {
+   "answer": "Dab",
+   "aliases": [
+    "Common dab",
+    "Limanda limanda"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rudd",
+   "tier": 4
+  },
+  {
+   "answer": "Gudgeon",
+   "tier": 4
+  },
+  {
+   "answer": "Bleak",
+   "tier": 4
+  },
+  {
+   "answer": "Ide",
+   "aliases": [
+    "Orfe",
+    "Golden orfe"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ruffe",
+   "aliases": [
+    "Pope"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Burbot",
+   "aliases": [
+    "Eelpout",
+    "Freshwater cod"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pacific Cod",
+   "tier": 4
+  },
+  {
+   "answer": "Blue Whiting",
+   "tier": 4
+  },
+  {
+   "answer": "Megrim",
+   "tier": 4
+  },
+  {
+   "answer": "Fluke",
+   "aliases": [
+    "Summer flounder"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Greenland Halibut",
+   "aliases": [
+    "Greenland turbot",
+    "Black halibut"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tonguefish",
+   "aliases": [
+    "Tongue sole"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pink Salmon",
+   "aliases": [
+    "Humpback salmon",
+    "Humpy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Chum Salmon",
+   "aliases": [
+    "Chum",
+    "Dog salmon",
+    "Keta",
+    "Keta salmon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Golden Trout",
+   "tier": 4
+  },
+  {
+   "answer": "Bull Trout",
+   "tier": 4
+  },
+  {
+   "answer": "Dolly Varden",
+   "tier": 4
+  },
+  {
+   "answer": "Huchen",
+   "aliases": [
+    "Danube salmon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Taimen",
+   "aliases": [
+    "Siberian taimen"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cisco",
+   "aliases": [
+    "Lake herring",
+    "Tullibee"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bigeye Tuna",
+   "aliases": [
+    "Bigeye",
+    "Thunnus obesus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Menhaden",
+   "tier": 4
+  },
+  {
+   "answer": "Alewife",
+   "tier": 4
+  },
+  {
+   "answer": "Capelin",
+   "aliases": [
+    "Shishamo"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sand Eel",
+   "aliases": [
+    "Sand lance",
+    "Launce",
+    "Lesser sand eel",
+    "Greater sand eel"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Catla",
+   "aliases": [
+    "Katla",
+    "Catla fish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Spanish Mackerel",
+   "aliases": [
+    "Seer fish",
+    "Surmai",
+    "Narrow-barred Spanish mackerel",
+    "Seer",
+    "Vanjaram",
+    "Neymeen"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Indian Mackerel",
+   "aliases": [
+    "Bangda",
+    "Ayala",
+    "Ayila"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "King Mackerel",
+   "tier": 4
+  },
+  {
+   "answer": "Horse Mackerel",
+   "aliases": [
+    "Scad",
+    "Jack mackerel",
+    "Aji",
+    "Maasbanker"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ribbonfish",
+   "aliases": [
+    "Hairtail",
+    "Cutlassfish",
+    "Belt fish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Threadfin",
+   "aliases": [
+    "Indian threadfin",
+    "Rawas",
+    "Indian salmon",
+    "Threadfin salmon",
+    "King threadfin",
+    "Blue threadfin",
+    "Paradise threadfin",
+    "Mango fish",
+    "Topse"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Walking Catfish",
+   "aliases": [
+    "Magur"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Goonch",
+   "tier": 4
+  },
+  {
+   "answer": "Mekong Giant Catfish",
+   "aliases": [
+    "Giant Mekong catfish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Blue Catfish",
+   "aliases": [
+    "Blue cat",
+    "Ictalurus furcatus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Flathead Catfish",
+   "aliases": [
+    "Flathead cat",
+    "Mudcat",
+    "Shovelhead",
+    "Yellow cat",
+    "Pylodictis olivaris"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Redtail Catfish",
+   "tier": 4
+  },
+  {
+   "answer": "Bullhead",
+   "aliases": [
+    "Miller's thumb",
+    "Bullhead catfish",
+    "Brown bullhead",
+    "Yellow bullhead",
+    "Black bullhead",
+    "Horned pout"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sculpin",
+   "aliases": [
+    "Fathead sculpin"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lumpsucker",
+   "aliases": [
+    "Lumpfish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Weever",
+   "aliases": [
+    "Weever fish",
+    "Lesser weever",
+    "Greater weever"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dragonet",
+   "tier": 4
+  },
+  {
+   "answer": "Mandarinfish",
+   "aliases": [
+    "Mandarin dragonet"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Butterfish",
+   "aliases": [
+    "Gunnel"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Wolffish",
+   "aliases": [
+    "Atlantic wolffish",
+    "Seawolf",
+    "Rock turbot",
+    "Anarhichas lupus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Wolf Eel",
+   "tier": 4
+  },
+  {
+   "answer": "Garden Eel",
+   "tier": 4
+  },
+  {
+   "answer": "Ribbon Eel",
+   "tier": 4
+  },
+  {
+   "answer": "Japanese Eel",
+   "aliases": [
+    "Unagi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "European Eel",
+   "tier": 4
+  },
+  {
+   "answer": "American Eel",
+   "tier": 4
+  },
+  {
+   "answer": "Sea Lamprey",
+   "tier": 4
+  },
+  {
+   "answer": "Chimaera",
+   "aliases": [
+    "Chimera",
+    "Ratfish",
+    "Ghost shark",
+    "Longnose chimaera"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Australian Lungfish",
+   "aliases": [
+    "Queensland lungfish",
+    "Neoceratodus",
+    "Neoceratodus forsteri"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bichir",
+   "aliases": [
+    "Dinosaur eel"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bowfin",
+   "aliases": [
+    "Choupique",
+    "Grinnel",
+    "Mudfish",
+    "Amia calva"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Longnose Gar",
+   "tier": 4
+  },
+  {
+   "answer": "Yellow Perch",
+   "tier": 4
+  },
+  {
+   "answer": "Pickerel",
+   "aliases": [
+    "Chain pickerel"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sauger",
+   "tier": 4
+  },
+  {
+   "answer": "White Bass",
+   "tier": 4
+  },
+  {
+   "answer": "Black Sea Bass",
+   "tier": 4
+  },
+  {
+   "answer": "Peacock Bass",
+   "aliases": [
+    "Tucunaré"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pumpkinseed",
+   "tier": 4
+  },
+  {
+   "answer": "Red Drum",
+   "aliases": [
+    "Channel bass",
+    "Redfish drum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Black Drum",
+   "tier": 4
+  },
+  {
+   "answer": "Croaker",
+   "aliases": [
+    "Corvina",
+    "Corbina"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Drum",
+   "aliases": [
+    "Freshwater drum",
+    "Gaspergou",
+    "Aplodinotus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Weakfish",
+   "tier": 4
+  },
+  {
+   "answer": "Spotted Seatrout",
+   "aliases": [
+    "Speckled trout",
+    "Speck"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Totoaba",
+   "tier": 4
+  },
+  {
+   "answer": "Meagre",
+   "tier": 4
+  },
+  {
+   "answer": "Mulloway",
+   "aliases": [
+    "Kob",
+    "Kabeljou",
+    "Dusky kob",
+    "Argyrosomus japonicus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Permit",
+   "tier": 4
+  },
+  {
+   "answer": "Pompano",
+   "aliases": [
+    "Florida pompano"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cobia",
+   "aliases": [
+    "Lemonfish",
+    "Rachycentron"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Giant Trevally",
+   "aliases": [
+    "GT",
+    "Ulua"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jack",
+   "aliases": [
+    "Crevalle jack",
+    "Jack crevalle",
+    "Crevalle",
+    "Caranx hippos"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pilot Fish",
+   "tier": 4
+  },
+  {
+   "answer": "Tilefish",
+   "tier": 4
+  },
+  {
+   "answer": "Lingcod",
+   "tier": 4
+  },
+  {
+   "answer": "Sablefish",
+   "aliases": [
+    "Black cod"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Garibaldi",
+   "tier": 4
+  },
+  {
+   "answer": "Hogfish",
+   "tier": 4
+  },
+  {
+   "answer": "Sheepshead",
+   "tier": 4
+  },
+  {
+   "answer": "Red Emperor",
+   "aliases": [
+    "Emperor red snapper"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Coral Trout",
+   "aliases": [
+    "Coral grouper",
+    "Plectropomus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Blue Groper",
+   "tier": 4
+  },
+  {
+   "answer": "Gummy Shark",
+   "aliases": [
+    "Flake",
+    "Gummy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Australian Salmon",
+   "aliases": [
+    "Kahawai"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Leatherjacket",
+   "tier": 4
+  },
+  {
+   "answer": "King George Whiting",
+   "tier": 4
+  },
+  {
+   "answer": "Blue Cod",
+   "tier": 4
+  },
+  {
+   "answer": "Hoki",
+   "aliases": [
+    "Blue grenadier",
+    "Blue hake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Snoek",
+   "aliases": [
+    "Barracouta"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Opah",
+   "aliases": [
+    "Moonfish"
+   ],
+   "tier": 4,
+   "lore": "The first fish found to be fully warm-blooded, warming itself with its own flapping fins."
+  },
+  {
+   "answer": "Patagonian Toothfish",
+   "aliases": [
+    "Chilean sea bass",
+    "Toothfish",
+    "Mero"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Escolar",
+   "aliases": [
+    "Walu"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Halfbeak",
+   "tier": 4
+  },
+  {
+   "answer": "Saury",
+   "aliases": [
+    "Pacific saury",
+    "Sanma"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Needlefish",
+   "tier": 4
+  },
+  {
+   "answer": "Flashlight Fish",
+   "tier": 4
+  },
+  {
+   "answer": "Squirrelfish",
+   "tier": 4
+  },
+  {
+   "answer": "Hawkfish",
+   "tier": 4
+  },
+  {
+   "answer": "Goatfish",
+   "tier": 4
+  },
+  {
+   "answer": "Rabbitfish",
+   "tier": 4
+  },
+  {
+   "answer": "Unicornfish",
+   "tier": 4
+  },
+  {
+   "answer": "Moorish Idol",
+   "tier": 4
+  },
+  {
+   "answer": "Damselfish",
+   "aliases": [
+    "Damsel"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cowfish",
+   "aliases": [
+    "Longhorn cowfish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Porcupinefish",
+   "aliases": [
+    "Porcupine puffer",
+    "Porcupine pufferfish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Filefish",
+   "aliases": [
+    "Orange-spotted filefish",
+    "Harlequin filefish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Picasso Triggerfish",
+   "aliases": [
+    "Lagoon triggerfish",
+    "Huma huma",
+    "Blackbar triggerfish",
+    "Rhinecanthus aculeatus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Emperor Angelfish",
+   "tier": 4
+  },
+  {
+   "answer": "Yellow Tang",
+   "tier": 4
+  },
+  {
+   "answer": "Royal Gramma",
+   "aliases": [
+    "Fairy basslet",
+    "Gramma loreto"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cleaner Wrasse",
+   "tier": 4
+  },
+  {
+   "answer": "Humphead Wrasse",
+   "aliases": [
+    "Napoleon wrasse",
+    "Maori wrasse"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ballan Wrasse",
+   "tier": 4
+  },
+  {
+   "answer": "Cuckoo Wrasse",
+   "tier": 4
+  },
+  {
+   "answer": "Giant Grouper",
+   "aliases": [
+    "Queensland grouper"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nassau Grouper",
+   "tier": 4
+  },
+  {
+   "answer": "Yellowtail Snapper",
+   "tier": 4
+  },
+  {
+   "answer": "Grunt",
+   "tier": 4
+  },
+  {
+   "answer": "Batfish",
+   "aliases": [
+    "Deep-sea batfish",
+    "Ogcocephalid"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Red-lipped Batfish",
+   "tier": 4
+  },
+  {
+   "answer": "Frogfish",
+   "tier": 4
+  },
+  {
+   "answer": "Toadfish",
+   "aliases": [
+    "Oyster toadfish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Stargazer",
+   "tier": 4
+  },
+  {
+   "answer": "Lizardfish",
+   "tier": 4
+  },
+  {
+   "answer": "Weedy Seadragon",
+   "tier": 4
+  },
+  {
+   "answer": "Pygmy Seahorse",
+   "tier": 4
+  },
+  {
+   "answer": "Trumpetfish",
+   "tier": 4
+  },
+  {
+   "answer": "Hatchetfish",
+   "aliases": [
+    "Marine hatchetfish",
+    "Deep-sea hatchetfish",
+    "Argyropelecus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Barreleye",
+   "aliases": [
+    "Spookfish",
+    "Barreleye fish",
+    "Pacific barreleye",
+    "Macropinna"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dragonfish",
+   "aliases": [
+    "Scaly dragonfish",
+    "Black dragonfish",
+    "Barbeled dragonfish",
+    "Deep-sea dragonfish",
+    "Stomiid"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Black Swallower",
+   "aliases": [
+    "Great swallower",
+    "Chiasmodon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Grenadier",
+   "aliases": [
+    "Rattail",
+    "Roundnose grenadier",
+    "Macrourid"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tripod Fish",
+   "aliases": [
+    "Tripod spiderfish",
+    "Spiderfish",
+    "Bathypterois"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Snailfish",
+   "aliases": [
+    "Sea snail",
+    "Striped seasnail",
+    "Liparis",
+    "Liparid",
+    "Mariana snailfish",
+    "Hadal snailfish",
+    "Pseudoliparis",
+    "Bumpy snailfish",
+    "Dark snailfish",
+    "Sleek snailfish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cookiecutter Shark",
+   "aliases": [
+    "Cookiecutter",
+    "Isistius"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Goblin Shark",
+   "aliases": [
+    "Goblin",
+    "Mitsukurina"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Frilled Shark",
+   "aliases": [
+    "Frill shark",
+    "Chlamydoselachus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Megamouth Shark",
+   "aliases": [
+    "Megamouth",
+    "Megachasma"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Wobbegong",
+   "aliases": [
+    "Carpet shark",
+    "Wobbegong shark",
+    "Wobby",
+    "Orectolobus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Angel Shark",
+   "tier": 4
+  },
+  {
+   "answer": "Blacktip Reef Shark",
+   "aliases": [
+    "Blacktip reef"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Whitetip Reef Shark",
+   "aliases": [
+    "Whitetip reef"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Oceanic Whitetip Shark",
+   "aliases": [
+    "Oceanic whitetip",
+    "Whitetip",
+    "Carcharhinus longimanus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sand Tiger Shark",
+   "aliases": [
+    "Sand tiger",
+    "Grey nurse shark",
+    "Ragged-tooth shark",
+    "Raggie",
+    "Carcharias taurus",
+    "Grey nurse"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Porbeagle",
+   "aliases": [
+    "Porbeagle shark"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tope",
+   "aliases": [
+    "Tope shark",
+    "School shark",
+    "Soupfin shark",
+    "Soupfin"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Blue Shark",
+   "aliases": [
+    "Prionace",
+    "Prionace glauca"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lemon Shark",
+   "aliases": [
+    "Negaprion"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Leopard Shark",
+   "tier": 4
+  },
+  {
+   "answer": "Zebra Shark",
+   "tier": 4
+  },
+  {
+   "answer": "Catshark",
+   "tier": 4
+  },
+  {
+   "answer": "Spiny Dogfish",
+   "aliases": [
+    "Spurdog",
+    "Piked dogfish",
+    "Squalus acanthias"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Thornback Ray",
+   "aliases": [
+    "Roker",
+    "Thornback",
+    "Raja clavata"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Guitarfish",
+   "tier": 4
+  },
+  {
+   "answer": "Devil Ray",
+   "aliases": [
+    "Mobula",
+    "Devilfish",
+    "Giant devil ray"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cownose Ray",
+   "aliases": [
+    "Cownose",
+    "Rhinoptera"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Spotted Eagle Ray",
+   "tier": 4
+  },
+  {
+   "answer": "Corydoras",
+   "aliases": [
+    "Cory",
+    "Corydoras catfish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Clown Loach",
+   "tier": 4
+  },
+  {
+   "answer": "Kuhli Loach",
+   "tier": 4
+  },
+  {
+   "answer": "Stone Loach",
+   "tier": 4
+  },
+  {
+   "answer": "Swordtail",
+   "tier": 4
+  },
+  {
+   "answer": "Tiger Barb",
+   "tier": 4
+  },
+  {
+   "answer": "Killifish",
+   "tier": 4
+  },
+  {
+   "answer": "Mosquitofish",
+   "aliases": [
+    "Gambusia",
+    "Western mosquitofish",
+    "Eastern mosquitofish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rainbowfish",
+   "tier": 4
+  },
+  {
+   "answer": "Silver Dollar",
+   "tier": 4
+  },
+  {
+   "answer": "Cardinal Tetra",
+   "tier": 4
+  },
+  {
+   "answer": "Rasbora",
+   "tier": 4
+  },
+  {
+   "answer": "Dwarf Gourami",
+   "tier": 4
+  },
+  {
+   "answer": "Kissing Gourami",
+   "tier": 4
+  },
+  {
+   "answer": "Paradise Fish",
+   "tier": 4
+  },
+  {
+   "answer": "Jack Dempsey",
+   "tier": 4
+  },
+  {
+   "answer": "Flowerhorn",
+   "tier": 4
+  },
+  {
+   "answer": "Bristlenose Pleco",
+   "aliases": [
+    "Bristlenose"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Elephantnose Fish",
+   "aliases": [
+    "Elephantfish",
+    "Peters' elephantnose",
+    "Mormyrid",
+    "Gnathonemus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Knifefish",
+   "aliases": [
+    "Clown knifefish",
+    "Chital",
+    "Chitol",
+    "Chitala",
+    "Clown featherback"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bala Shark",
+   "aliases": [
+    "Silver shark"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Candiru",
+   "aliases": [
+    "Toothpick fish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tigerfish",
+   "tier": 4
+  },
+  {
+   "answer": "Goliath Tigerfish",
+   "tier": 4
+  },
+  {
+   "answer": "Crucian Carp",
+   "aliases": [
+    "Crucian"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Silver Carp",
+   "tier": 4
+  },
+  {
+   "answer": "Bighead Carp",
+   "tier": 4
+  },
+  {
+   "answer": "Asian Carp",
+   "tier": 4
+  },
+  {
+   "answer": "Shubunkin",
+   "tier": 4
+  },
+  {
+   "answer": "Fantail",
+   "tier": 4
+  },
+  {
+   "answer": "Oranda",
+   "tier": 4
+  },
+  {
+   "answer": "Medaka",
+   "aliases": [
+    "Japanese rice fish",
+    "Ricefish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Milkfish",
+   "aliases": [
+    "Bangus",
+    "Poomeen"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Shiner",
+   "aliases": [
+    "Golden shiner"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fathead Minnow",
+   "tier": 4
+  },
+  {
+   "answer": "Darter",
+   "tier": 4
+  },
+  {
+   "answer": "Pupfish",
+   "tier": 4
+  },
+  {
+   "answer": "Sucker",
+   "aliases": [
+    "White sucker"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cardinalfish",
+   "tier": 4
+  },
+  {
+   "answer": "Dunkleosteus",
+   "tier": 4,
+   "lore": "An armoured fish of 360 million years ago with one of the most powerful bites of any fish."
+  },
+  {
+   "answer": "Helicoprion",
+   "tier": 4
+  },
+  {
+   "answer": "Four-eyed Fish",
+   "aliases": [
+    "Anableps"
+   ],
+   "tier": 4,
+   "lore": "Each eye is split in two, so it can see above and below the waterline at once."
+  },
+  {
+   "answer": "Black Marlin",
+   "tier": 4
+  },
+  {
+   "answer": "Striped Marlin",
+   "tier": 4
+  },
+  {
+   "answer": "Spearfish",
+   "tier": 4
+  },
+  {
+   "answer": "Pikeminnow",
+   "aliases": [
+    "Northern pikeminnow"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sterlet",
+   "tier": 4
+  },
+  {
+   "answer": "White Sturgeon",
+   "tier": 4
+  },
+  {
+   "answer": "Grey Triggerfish",
+   "aliases": [
+    "Gray triggerfish",
+    "Balistes capriscus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Clown Triggerfish",
+   "aliases": [
+    "Balistoides conspicillum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cartilaginous Fish",
+   "aliases": [
+    "Chondrichthyes",
+    "Chondrichthyan"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ray-finned Fish",
+   "aliases": [
+    "Actinopterygii",
+    "Actinopterygian"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lobe-finned Fish",
+   "aliases": [
+    "Sarcopterygii",
+    "Sarcopterygian"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jawless Fish",
+   "aliases": [
+    "Agnatha",
+    "Agnathan",
+    "Cyclostome"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Great Hammerhead",
+   "aliases": [
+    "Great Hammerhead Shark"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sevengill Shark",
+   "aliases": [
+    "Sevengill",
+    "Broadnose Sevengill Shark"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Saw Shark",
+   "aliases": [
+    "Pristiophorus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bonnethead Shark",
+   "aliases": [
+    "Bonnethead",
+    "Bonnet Shark"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Blacktip Shark",
+   "aliases": [
+    "Blacktip",
+    "Common blacktip shark",
+    "Carcharhinus limbatus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Copper Shark",
+   "aliases": [
+    "Narrowtooth Shark",
+    "Bronze Whaler",
+    "Bronzie"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Shortfin Mako",
+   "aliases": [
+    "Shortfin mako shark",
+    "Isurus oxyrinchus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pyjama Shark",
+   "aliases": [
+    "Pyjama Catshark",
+    "Striped Catshark",
+    "Pajama Shark"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nursehound",
+   "aliases": [
+    "Bull huss",
+    "Greater spotted dogfish",
+    "Large-spotted dogfish",
+    "Scyliorhinus stellaris"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Humpback Anglerfish",
+   "aliases": [
+    "Black seadevil",
+    "Humpback angler",
+    "Melanocetus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Black Scabbardfish",
+   "aliases": [
+    "Black scabbard",
+    "Espada",
+    "Aphanopus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Alfonsino",
+   "aliases": [
+    "Splendid alfonsino",
+    "Kinmedai",
+    "Beryx"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Black Bream",
+   "aliases": [
+    "Spondyliosoma cantharus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tompot Blenny",
+   "aliases": [
+    "Tompot",
+    "Parablennius gattorugine"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Blonde Ray",
+   "aliases": [
+    "Raja brachyura"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Undulate Ray",
+   "aliases": [
+    "Raja undulata"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Flapper Skate",
+   "aliases": [
+    "Dipturus intermedius"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rock Bass",
+   "aliases": [
+    "Ambloplites rupestris"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "White Perch",
+   "aliases": [
+    "Morone americana"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Russian Sturgeon",
+   "aliases": [
+    "Osetra",
+    "Ossetra",
+    "Oscietra",
+    "Acipenser gueldenstaedtii"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mangrove Snapper",
+   "aliases": [
+    "Gray snapper",
+    "Grey snapper",
+    "Lutjanus griseus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gag Grouper",
+   "aliases": [
+    "Gag",
+    "Mycteroperca microlepis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Little Tunny",
+   "aliases": [
+    "False albacore",
+    "Albie",
+    "Euthynnus alletteratus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Giant Sea Bass",
+   "aliases": [
+    "Stereolepis gigas"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Yellowfin Bream",
+   "aliases": [
+    "Acanthopagrus australis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mangrove Jack",
+   "aliases": [
+    "Lutjanus argentimaculatus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Elephant Shark",
+   "aliases": [
+    "Australian ghost shark",
+    "Plough-nose chimaera",
+    "Callorhinchus",
+    "Callorhinchus milii"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Icefish",
+   "aliases": [
+    "Crocodile icefish",
+    "Channichthyid"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Stinging Catfish",
+   "aliases": [
+    "Singhi",
+    "Shingi",
+    "Heteropneustes fossilis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "African Lungfish",
+   "aliases": [
+    "Protopterus",
+    "Marbled lungfish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Indonesian Coelacanth",
+   "aliases": [
+    "Latimeria menadoensis",
+    "Raja laut"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Freshwater Stingray",
+   "aliases": [
+    "River stingray",
+    "Motoro",
+    "Polka dot stingray",
+    "Potamotrygon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Powder Blue Tang",
+   "aliases": [
+    "Acanthurus leucosternon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Queen Angelfish",
+   "aliases": [
+    "Holacanthus ciliaris"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Giant Moray",
+   "aliases": [
+    "Gymnothorax javanicus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Humphead Parrotfish",
+   "aliases": [
+    "Bumphead parrotfish",
+    "Bolbometopon muricatum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Spiny Eel",
+   "aliases": [
+    "Fire eel",
+    "Tyre track eel",
+    "Mastacembelid"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Swamp Eel",
+   "aliases": [
+    "Asian swamp eel",
+    "Rice eel",
+    "Monopterus albus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Knightia",
+   "tier": 4
+  },
+  {
+   "answer": "Pouting",
+   "aliases": [
+    "Bib"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Poor Cod",
+   "tier": 5
+  },
+  {
+   "answer": "Tusk",
+   "aliases": [
+    "Cusk",
+    "Torsk",
+    "Brosme"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rockling",
+   "aliases": [
+    "Five-bearded rockling",
+    "Three-bearded rockling",
+    "Shore rockling"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tomcod",
+   "tier": 5
+  },
+  {
+   "answer": "Witch",
+   "aliases": [
+    "Witch sole",
+    "Witch flounder",
+    "Grey sole",
+    "Torbay sole"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Topknot",
+   "tier": 5
+  },
+  {
+   "answer": "Hogchoker",
+   "tier": 5
+  },
+  {
+   "answer": "Winter Flounder",
+   "tier": 5
+  },
+  {
+   "answer": "Starry Flounder",
+   "tier": 5
+  },
+  {
+   "answer": "Masu Salmon",
+   "aliases": [
+    "Masu",
+    "Cherry salmon",
+    "Yamame",
+    "Oncorhynchus masou"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kokanee",
+   "tier": 5
+  },
+  {
+   "answer": "Marble Trout",
+   "tier": 5
+  },
+  {
+   "answer": "Apache Trout",
+   "tier": 5
+  },
+  {
+   "answer": "Gila Trout",
+   "tier": 5
+  },
+  {
+   "answer": "Ferox Trout",
+   "aliases": [
+    "Ferox"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lenok",
+   "tier": 5
+  },
+  {
+   "answer": "Inconnu",
+   "aliases": [
+    "Sheefish"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vendace",
+   "tier": 5
+  },
+  {
+   "answer": "Powan",
+   "tier": 5
+  },
+  {
+   "answer": "Pollan",
+   "tier": 5
+  },
+  {
+   "answer": "Schelly",
+   "aliases": [
+    "Skelly"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gwyniad",
+   "tier": 5
+  },
+  {
+   "answer": "Ayu",
+   "aliases": [
+    "Sweetfish"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eulachon",
+   "aliases": [
+    "Candlefish",
+    "Hooligan"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mrigal",
+   "tier": 5
+  },
+  {
+   "answer": "Pearl Spot",
+   "aliases": [
+    "Karimeen",
+    "Green chromide"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ghol",
+   "tier": 5
+  },
+  {
+   "answer": "Vundu",
+   "tier": 5
+  },
+  {
+   "answer": "Kapenta",
+   "tier": 5
+  },
+  {
+   "answer": "Tambaqui",
+   "aliases": [
+    "Cachama"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Golden Dorado",
+   "tier": 5
+  },
+  {
+   "answer": "Payara",
+   "aliases": [
+    "Vampire fish"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Glass Catfish",
+   "tier": 5
+  },
+  {
+   "answer": "Upside-down Catfish",
+   "tier": 5
+  },
+  {
+   "answer": "Banjo Catfish",
+   "tier": 5
+  },
+  {
+   "answer": "Electric Catfish",
+   "tier": 5
+  },
+  {
+   "answer": "Madtom",
+   "tier": 5
+  },
+  {
+   "answer": "Black Ghost Knifefish",
+   "aliases": [
+    "Black ghost",
+    "Ghost knifefish",
+    "Apteronotus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ropefish",
+   "aliases": [
+    "Reedfish"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Leaf Fish",
+   "tier": 5
+  },
+  {
+   "answer": "Climbing Perch",
+   "tier": 5
+  },
+  {
+   "answer": "Glassfish",
+   "tier": 5
+  },
+  {
+   "answer": "Pencilfish",
+   "tier": 5
+  },
+  {
+   "answer": "Harlequin Rasbora",
+   "tier": 5
+  },
+  {
+   "answer": "White Cloud Mountain Minnow",
+   "tier": 5
+  },
+  {
+   "answer": "Cherry Barb",
+   "tier": 5
+  },
+  {
+   "answer": "Rosy Barb",
+   "tier": 5
+  },
+  {
+   "answer": "Pearl Gourami",
+   "tier": 5
+  },
+  {
+   "answer": "Giant Gourami",
+   "tier": 5
+  },
+  {
+   "answer": "Convict Cichlid",
+   "tier": 5
+  },
+  {
+   "answer": "Firemouth Cichlid",
+   "tier": 5
+  },
+  {
+   "answer": "Kribensis",
+   "aliases": [
+    "Krib"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Peacock Cichlid",
+   "tier": 5
+  },
+  {
+   "answer": "Otocinclus",
+   "aliases": [
+    "Oto",
+    "Otto",
+    "Dwarf sucker"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bumblebee Goby",
+   "tier": 5
+  },
+  {
+   "answer": "Red-tailed Black Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Rainbow Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Weather Loach",
+   "aliases": [
+    "Weatherfish"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spined Loach",
+   "tier": 5
+  },
+  {
+   "answer": "Bitterling",
+   "tier": 5
+  },
+  {
+   "answer": "Nase",
+   "tier": 5
+  },
+  {
+   "answer": "Vimba",
+   "tier": 5
+  },
+  {
+   "answer": "Asp",
+   "aliases": [
+    "Aspius"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sunbleak",
+   "aliases": [
+    "Moderlieschen"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Topmouth Gudgeon",
+   "tier": 5
+  },
+  {
+   "answer": "Black Carp",
+   "tier": 5
+  },
+  {
+   "answer": "Leather Carp",
+   "tier": 5
+  },
+  {
+   "answer": "Comet Goldfish",
+   "aliases": [
+    "Comet"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ryukin",
+   "tier": 5
+  },
+  {
+   "answer": "Black Moor",
+   "aliases": [
+    "Moor goldfish"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bubble Eye",
+   "aliases": [
+    "Bubble-eye goldfish"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shanny",
+   "tier": 5
+  },
+  {
+   "answer": "Sand Goby",
+   "tier": 5
+  },
+  {
+   "answer": "Round Goby",
+   "tier": 5
+  },
+  {
+   "answer": "Sea Scorpion",
+   "aliases": [
+    "Father lasher",
+    "Bull rout",
+    "Long-spined sea scorpion",
+    "Short-spined sea scorpion"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Corkwing",
+   "aliases": [
+    "Corkwing wrasse"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dentex",
+   "tier": 5
+  },
+  {
+   "answer": "Bogue",
+   "tier": 5
+  },
+  {
+   "answer": "Comber",
+   "tier": 5
+  },
+  {
+   "answer": "Wreckfish",
+   "aliases": [
+    "Stone bass",
+    "Hapuku"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Smooth-hound",
+   "tier": 5
+  },
+  {
+   "answer": "Bamboo Shark",
+   "aliases": [
+    "Chiloscyllium"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Epaulette Shark",
+   "aliases": [
+    "Epaulette",
+    "Walking shark",
+    "Hemiscyllium"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Port Jackson Shark",
+   "aliases": [
+    "Port Jackson"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Horn Shark",
+   "aliases": [
+    "Heterodontus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sixgill Shark",
+   "aliases": [
+    "Sixgill",
+    "Bluntnose sixgill",
+    "Cow shark",
+    "Bluntnose sixgill shark",
+    "Hexanchus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lantern Shark",
+   "aliases": [
+    "Etmopterus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Grey Reef Shark",
+   "aliases": [
+    "Gray Reef Shark"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Silky Shark",
+   "aliases": [
+    "Silky"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Blue-spotted Ray",
+   "aliases": [
+    "Bluespotted ribbontail ray"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shovelnose Ray",
+   "tier": 5
+  },
+  {
+   "answer": "Wedgefish",
+   "tier": 5
+  },
+  {
+   "answer": "Butterfly Ray",
+   "tier": 5
+  },
+  {
+   "answer": "Giant Freshwater Stingray",
+   "tier": 5
+  },
+  {
+   "answer": "Brook Lamprey",
+   "tier": 5
+  },
+  {
+   "answer": "River Lamprey",
+   "tier": 5
+  },
+  {
+   "answer": "Spotted Gar",
+   "tier": 5
+  },
+  {
+   "answer": "Mooneye",
+   "tier": 5
+  },
+  {
+   "answer": "Goldeye",
+   "tier": 5
+  },
+  {
+   "answer": "Buffalo Fish",
+   "aliases": [
+    "Bigmouth buffalo"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tautog",
+   "aliases": [
+    "Blackfish"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Scup",
+   "tier": 5
+  },
+  {
+   "answer": "Grunion",
+   "tier": 5
+  },
+  {
+   "answer": "Opaleye",
+   "tier": 5
+  },
+  {
+   "answer": "Cabezon",
+   "tier": 5
+  },
+  {
+   "answer": "Greenling",
+   "tier": 5
+  },
+  {
+   "answer": "Atka Mackerel",
+   "aliases": [
+    "Hokke"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chub Mackerel",
+   "tier": 5
+  },
+  {
+   "answer": "Rainbow Runner",
+   "tier": 5
+  },
+  {
+   "answer": "Queenfish",
+   "tier": 5
+  },
+  {
+   "answer": "Lookdown",
+   "tier": 5
+  },
+  {
+   "answer": "Ladyfish",
+   "aliases": [
+    "Ten-pounder"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ballyhoo",
+   "tier": 5
+  },
+  {
+   "answer": "Houndfish",
+   "tier": 5
+  },
+  {
+   "answer": "Pinecone Fish",
+   "aliases": [
+    "Pineapple fish"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ponyfish",
+   "tier": 5
+  },
+  {
+   "answer": "Soldierfish",
+   "tier": 5
+  },
+  {
+   "answer": "Banggai Cardinalfish",
+   "tier": 5
+  },
+  {
+   "answer": "Dottyback",
+   "tier": 5
+  },
+  {
+   "answer": "Jawfish",
+   "tier": 5
+  },
+  {
+   "answer": "Bannerfish",
+   "tier": 5
+  },
+  {
+   "answer": "Fusilier",
+   "tier": 5
+  },
+  {
+   "answer": "Anthias",
+   "aliases": [
+    "Lyretail anthias",
+    "Sea goldie",
+    "Pseudanthias"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chromis",
+   "tier": 5
+  },
+  {
+   "answer": "Sergeant Major",
+   "tier": 5
+  },
+  {
+   "answer": "Porkfish",
+   "tier": 5
+  },
+  {
+   "answer": "Spangled Emperor",
+   "tier": 5
+  },
+  {
+   "answer": "Sooty Grunter",
+   "tier": 5
+  },
+  {
+   "answer": "Golden Perch",
+   "aliases": [
+    "Callop",
+    "Yellowbelly",
+    "Macquaria ambigua"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Silver Perch",
+   "tier": 5
+  },
+  {
+   "answer": "Australian Bass",
+   "tier": 5
+  },
+  {
+   "answer": "Saratoga",
+   "aliases": [
+    "Jardini"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dhufish",
+   "aliases": [
+    "West Australian dhufish"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Luderick",
+   "tier": 5
+  },
+  {
+   "answer": "Morwong",
+   "tier": 5
+  },
+  {
+   "answer": "Tarakihi",
+   "tier": 5
+  },
+  {
+   "answer": "Kingklip",
+   "tier": 5
+  },
+  {
+   "answer": "Oilfish",
+   "tier": 5
+  },
+  {
+   "answer": "Snake Mackerel",
+   "tier": 5
+  },
+  {
+   "answer": "Ghost Pipefish",
+   "tier": 5
+  },
+  {
+   "answer": "Cornetfish",
+   "tier": 5
+  },
+  {
+   "answer": "Shrimpfish",
+   "aliases": [
+    "Razorfish"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Snipefish",
+   "tier": 5
+  },
+  {
+   "answer": "Clingfish",
+   "tier": 5
+  },
+  {
+   "answer": "Plainfin Midshipman",
+   "aliases": [
+    "Midshipman"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Flying Gurnard",
+   "tier": 5
+  },
+  {
+   "answer": "Lancetfish",
+   "aliases": [
+    "Longnose lancetfish",
+    "Alepisaurus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bristlemouth",
+   "aliases": [
+    "Cyclothone"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Stoplight Loosejaw",
+   "aliases": [
+    "Loosejaw",
+    "Malacosteus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Whalefish",
+   "aliases": [
+    "Flabby whalefish",
+    "Red velvet whalefish",
+    "Cetomimid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Brownsnout Spookfish",
+   "aliases": [
+    "Dolichopteryx"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Leedsichthys",
+   "tier": 5,
+   "lore": "Perhaps the largest bony fish ever: a gentle Jurassic filter-feeder some 16 m long."
+  },
+  {
+   "answer": "Xiphactinus",
+   "tier": 5
+  },
+  {
+   "answer": "Hyneria",
+   "tier": 5
+  },
+  {
+   "answer": "Tiktaalik",
+   "tier": 5,
+   "lore": "A fish with wrists and a neck, from 375 million years ago, caught partway in the move onto land."
+  },
+  {
+   "answer": "Cladoselache",
+   "tier": 5
+  },
+  {
+   "answer": "Cephalaspis",
+   "tier": 5
+  },
+  {
+   "answer": "Eusthenopteron",
+   "tier": 5
+  },
+  {
+   "answer": "Stethacanthus",
+   "aliases": [
+    "Ironing-board shark"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mawsonia",
+   "tier": 5
+  },
+  {
+   "answer": "Placoderm",
+   "aliases": [
+    "Placoderms"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mummichog",
+   "tier": 5
+  },
+  {
+   "answer": "Topminnow",
+   "tier": 5
+  },
+  {
+   "answer": "Dogtooth Tuna",
+   "aliases": [
+    "Dogtooth"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Blackfin Tuna",
+   "aliases": [
+    "Blackfin"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "White Marlin",
+   "tier": 5
+  },
+  {
+   "answer": "Trunkfish",
+   "tier": 5
+  },
+  {
+   "answer": "Ocean Perch",
+   "aliases": [
+    "Atlantic redfish",
+    "Rose fish"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lake Sturgeon",
+   "tier": 5
+  },
+  {
+   "answer": "Reef Triggerfish",
+   "aliases": [
+    "Rectangular triggerfish",
+    "Wedgetail triggerfish",
+    "Rhinecanthus rectangulus",
+    "Humuhumu"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Queen Triggerfish",
+   "aliases": [
+    "Balistes vetula"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Titan Triggerfish",
+   "aliases": [
+    "Giant triggerfish",
+    "Moustache triggerfish",
+    "Balistoides viridescens",
+    "Mustache triggerfish"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Niger Triggerfish",
+   "aliases": [
+    "Red-toothed triggerfish",
+    "Redtooth triggerfish",
+    "Odonus niger"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Undulated Triggerfish",
+   "aliases": [
+    "Orange-lined triggerfish",
+    "Orangestriped triggerfish",
+    "Balistapus undulatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Blue Triggerfish",
+   "aliases": [
+    "Yellow-spotted triggerfish",
+    "Pseudobalistes fuscus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Scamp",
+   "aliases": [
+    "Scamp grouper",
+    "Mycteroperca phenax"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Waryfish",
+   "aliases": [
+    "Scopelosaurus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Teleost",
+   "aliases": [
+    "Teleostei"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Elasmobranch",
+   "aliases": [
+    "Elasmobranchii"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Acanthodian",
+   "aliases": [
+    "Spiny shark",
+    "Acanthodii"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ostracoderm",
+   "tier": 5
+  },
+  {
+   "answer": "Dusky Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Sandbar Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Salmon Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Swell Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Sleeper Shark",
+   "aliases": [
+    "Somniosus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gulper Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Scalloped Hammerhead",
+   "tier": 5
+  },
+  {
+   "answer": "Smooth Hammerhead",
+   "tier": 5
+  },
+  {
+   "answer": "Winghead Shark",
+   "aliases": [
+    "Winghead"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Galápagos Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Caribbean Reef Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Spinner Shark",
+   "aliases": [
+    "Carcharhinus brevipinna"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Longfin Mako",
+   "aliases": [
+    "Longfin mako shark"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bigeye Thresher",
+   "tier": 5
+  },
+  {
+   "answer": "Pelagic Thresher",
+   "tier": 5
+  },
+  {
+   "answer": "Crocodile Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Kitefin Shark",
+   "aliases": [
+    "Kitefin"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Requiem Shark",
+   "aliases": [
+    "Carcharhinus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cretoxyrhina",
+   "aliases": [
+    "Ginsu shark"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hybodus",
+   "tier": 5
+  },
+  {
+   "answer": "Silvertip Shark",
+   "aliases": [
+    "Silvertip"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bullhead Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Mackerel Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Puffadder Shyshark",
+   "tier": 5
+  },
+  {
+   "answer": "Draughtsboard Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Viper Dogfish",
+   "aliases": [
+    "Viper shark"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dwarf Lanternshark",
+   "tier": 5
+  },
+  {
+   "answer": "Pygmy Shark",
+   "aliases": [
+    "Euprotomicrus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Velvet Belly Lanternshark",
+   "tier": 5
+  },
+  {
+   "answer": "Prickly Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Bramble Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Angular Roughshark",
+   "tier": 5
+  },
+  {
+   "answer": "Mandarin Dogfish",
+   "tier": 5
+  },
+  {
+   "answer": "Speartooth Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Ganges Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Pondicherry Shark",
+   "tier": 5
+  },
+  {
+   "answer": "River Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Northern River Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Borneo Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Daggernose Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Blacknose Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Atlantic Sharpnose Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Milk Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Spadenose Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Sicklefin Lemon Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Weasel Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Hooktooth Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Snaggletooth Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Tawny Nurse Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Blind Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Necklace Carpetshark",
+   "tier": 5
+  },
+  {
+   "answer": "Collared Carpetshark",
+   "tier": 5
+  },
+  {
+   "answer": "Tasselled Wobbegong",
+   "tier": 5
+  },
+  {
+   "answer": "Ornate Wobbegong",
+   "tier": 5
+  },
+  {
+   "answer": "Japanese Angelshark",
+   "tier": 5
+  },
+  {
+   "answer": "Pacific Sleeper Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Portuguese Dogfish",
+   "tier": 5
+  },
+  {
+   "answer": "Birdbeak Dogfish",
+   "tier": 5
+  },
+  {
+   "answer": "Taillight Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Largetooth Cookiecutter Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Spined Pygmy Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Bigeye Sand Tiger",
+   "tier": 5
+  },
+  {
+   "answer": "Smalltooth Sand Tiger",
+   "tier": 5
+  },
+  {
+   "answer": "Southern Sawshark",
+   "tier": 5
+  },
+  {
+   "answer": "Sixgill Sawshark",
+   "tier": 5
+  },
+  {
+   "answer": "Japanese Sawshark",
+   "tier": 5
+  },
+  {
+   "answer": "Longnose Sawshark",
+   "tier": 5
+  },
+  {
+   "answer": "Great Lanternshark",
+   "tier": 5
+  },
+  {
+   "answer": "Brown-banded Bamboo Shark",
+   "tier": 5
+  },
+  {
+   "answer": "White-spotted Bamboo Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Coral Catshark",
+   "tier": 5
+  },
+  {
+   "answer": "Squalicorax",
+   "aliases": [
+    "Crow Shark"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Xenacanthus",
+   "aliases": [
+    "Xenacanth"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Orthacanthus",
+   "tier": 5
+  },
+  {
+   "answer": "Ptychodus",
+   "tier": 5
+  },
+  {
+   "answer": "Houndshark",
+   "tier": 5
+  },
+  {
+   "answer": "Graceful Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Lost Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Pigeye Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Bignose Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Night Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Smalltail Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Finetooth Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Whitecheek Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Creek Whaler",
+   "tier": 5
+  },
+  {
+   "answer": "Australian Blacktip Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Hardnose Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Spot-tail Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Sliteye Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Broadfin Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Whitenose Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Bigeye Sixgill Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Sharpnose Sevengill Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Rough Longnose Dogfish",
+   "tier": 5
+  },
+  {
+   "answer": "Velvet Dogfish",
+   "tier": 5
+  },
+  {
+   "answer": "Black Dogfish",
+   "tier": 5
+  },
+  {
+   "answer": "Smallmouth Velvet Dogfish",
+   "tier": 5
+  },
+  {
+   "answer": "Ornate Dogfish",
+   "tier": 5
+  },
+  {
+   "answer": "Shortnose Spurdog",
+   "tier": 5
+  },
+  {
+   "answer": "Cuban Dogfish",
+   "tier": 5
+  },
+  {
+   "answer": "Roughskin Dogfish",
+   "tier": 5
+  },
+  {
+   "answer": "Leafscale Gulper Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Little Gulper Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Granular Dogfish",
+   "tier": 5
+  },
+  {
+   "answer": "Combtooth Dogfish",
+   "tier": 5
+  },
+  {
+   "answer": "Dwarf Gulper Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Smooth Lanternshark",
+   "tier": 5
+  },
+  {
+   "answer": "Blackbelly Lanternshark",
+   "tier": 5
+  },
+  {
+   "answer": "Splendid Lanternshark",
+   "tier": 5
+  },
+  {
+   "answer": "Pygmy Ribbontail Catshark",
+   "tier": 5
+  },
+  {
+   "answer": "Ghost Catshark",
+   "tier": 5
+  },
+  {
+   "answer": "Lollipop Catshark",
+   "tier": 5
+  },
+  {
+   "answer": "Shy Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Bareskin Dogfish",
+   "tier": 5
+  },
+  {
+   "answer": "Barbeled Houndshark",
+   "tier": 5
+  },
+  {
+   "answer": "Whiskery Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Sicklefin Weasel Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Arabian Carpetshark",
+   "tier": 5
+  },
+  {
+   "answer": "Indonesian Speckled Carpetshark",
+   "tier": 5
+  },
+  {
+   "answer": "Hooded Carpetshark",
+   "tier": 5
+  },
+  {
+   "answer": "Sawback Angelshark",
+   "tier": 5
+  },
+  {
+   "answer": "Ornate Angelshark",
+   "tier": 5
+  },
+  {
+   "answer": "Pacific Angelshark",
+   "tier": 5
+  },
+  {
+   "answer": "Bahamas Sawshark",
+   "tier": 5
+  },
+  {
+   "answer": "Tropical Sawshark",
+   "tier": 5
+  },
+  {
+   "answer": "Little Sleeper Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Southern Sleeper Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Ninja Lanternshark",
+   "aliases": [
+    "Etmopterus benchleyi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pocket Shark",
+   "aliases": [
+    "Mollisquama"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Snipe Eel",
+   "aliases": [
+    "Nemichthys"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Barracudina",
+   "tier": 5
+  },
+  {
+   "answer": "Slickhead",
+   "aliases": [
+    "Alepocephalid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dealfish",
+   "aliases": [
+    "Trachipterus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Football Fish",
+   "aliases": [
+    "Himantolophus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Triplewart Seadevil",
+   "aliases": [
+    "Cryptopsaras"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hairy Angler",
+   "aliases": [
+    "Fanfin seadevil",
+    "Fanfin angler",
+    "Caulophryne"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bearded Seadevil",
+   "aliases": [
+    "Netdevil",
+    "Linophryne"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wolftrap Angler",
+   "aliases": [
+    "Wolftrap seadevil",
+    "Lasiognathus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Whipnose Angler",
+   "aliases": [
+    "Whipnose",
+    "Gigantactis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ghostly Seadevil",
+   "aliases": [
+    "Haplophryne"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dreamer",
+   "aliases": [
+    "Oneirodes"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Krøyer's Deep Sea Anglerfish",
+   "aliases": [
+    "Ceratias",
+    "Ceratias holboelli"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sabretooth Fish",
+   "aliases": [
+    "Sabertooth fish",
+    "Evermannella"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Daggertooth",
+   "aliases": [
+    "Anotopterus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Telescopefish",
+   "aliases": [
+    "Gigantura"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Snaggletooth",
+   "aliases": [
+    "Astronesthes"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Deep-sea Lizardfish",
+   "aliases": [
+    "Bathysaurus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cusk Eel",
+   "aliases": [
+    "Abyssal cusk-eel",
+    "Abyssobrotula",
+    "Ophidiid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sea Toad",
+   "aliases": [
+    "Coffinfish",
+    "Chaunax"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Antarctic Toothfish",
+   "aliases": [
+    "Dissostichus mawsoni"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pacific Blackdragon",
+   "aliases": [
+    "Black dragon",
+    "Idiacanthus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bigscale",
+   "aliases": [
+    "Ridgehead",
+    "Melamphaid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cutthroat Eel",
+   "aliases": [
+    "Synaphobranchid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Deep-sea Spiny Eel",
+   "aliases": [
+    "Notacanth",
+    "Notacanthid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Halosaur",
+   "tier": 5
+  },
+  {
+   "answer": "Tubeshoulder",
+   "tier": 5
+  },
+  {
+   "answer": "Pearleye",
+   "tier": 5
+  },
+  {
+   "answer": "Crestfish",
+   "aliases": [
+    "Lophotus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tube-eye",
+   "aliases": [
+    "Thread-tail",
+    "Stylephorus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lightfish",
+   "tier": 5
+  },
+  {
+   "answer": "Deep-sea Smelt",
+   "aliases": [
+    "Bathylagid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Greeneye",
+   "tier": 5
+  },
+  {
+   "answer": "Oreo Dory",
+   "aliases": [
+    "Oreo",
+    "Smooth oreo",
+    "Black oreo"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pelagic Armourhead",
+   "aliases": [
+    "Pelagic armorhead"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Thornyhead",
+   "aliases": [
+    "Shortspine thornyhead",
+    "Idiot fish",
+    "Kichiji"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Viviparous Eelpout",
+   "aliases": [
+    "Zoarces",
+    "Zoarcid",
+    "Vent eelpout"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Australasian Narrow-nosed Spookfish",
+   "aliases": [
+    "Narrow-nosed spookfish",
+    "Harriotta avia"
+   ],
+   "tier": 5,
+   "lore": "A ghost shark, a deep-water cousin of the sharks, named in 2024 from the waters off New Zealand."
+  },
+  {
+   "answer": "Pandora",
+   "aliases": [
+    "Common pandora",
+    "Pagellus erythrinus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Salema",
+   "aliases": [
+    "Saupe",
+    "Dream fish",
+    "Sarpa salpa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Boarfish",
+   "aliases": [
+    "Capros aper"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ray's Bream",
+   "aliases": [
+    "Atlantic pomfret",
+    "Brama brama"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Goldsinny",
+   "aliases": [
+    "Goldsinny wrasse",
+    "Ctenolabrus rupestris"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rock Cook",
+   "aliases": [
+    "Rock cook wrasse",
+    "Centrolabrus exoletus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pogge",
+   "aliases": [
+    "Hooknose",
+    "Armed bullhead",
+    "Agonus cataphractus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Scaldfish",
+   "aliases": [
+    "Arnoglossus laterna"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Solenette",
+   "aliases": [
+    "Buglossidium luteum"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sand Smelt",
+   "aliases": [
+    "Atherina presbyter"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Houting",
+   "aliases": [
+    "Coregonus oxyrinchus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spotted Ray",
+   "aliases": [
+    "Raja montagui"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Small-eyed Ray",
+   "aliases": [
+    "Painted ray",
+    "Raja microocellata"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cuckoo Ray",
+   "aliases": [
+    "Leucoraja naevus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Starry Ray",
+   "aliases": [
+    "Starry skate",
+    "Thorny skate",
+    "Amblyraja radiata"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Blue Skate",
+   "aliases": [
+    "Dipturus batis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Silver Bream",
+   "aliases": [
+    "White bream",
+    "Blicca bjoerkna"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Norway Pout",
+   "aliases": [
+    "Trisopterus esmarkii"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "American Plaice",
+   "aliases": [
+    "Long rough dab",
+    "Hippoglossoides platessoides"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spotted Bass",
+   "aliases": [
+    "Kentucky bass",
+    "Micropterus punctulatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Warmouth",
+   "aliases": [
+    "Lepomis gulosus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Redear Sunfish",
+   "aliases": [
+    "Shellcracker",
+    "Lepomis microlophus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Green Sunfish",
+   "aliases": [
+    "Lepomis cyanellus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Longear Sunfish",
+   "aliases": [
+    "Lepomis megalotis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hybrid Striped Bass",
+   "aliases": [
+    "Wiper",
+    "Sunshine bass",
+    "Palmetto bass"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yellow Bass",
+   "aliases": [
+    "Morone mississippiensis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Saugeye",
+   "tier": 5
+  },
+  {
+   "answer": "Tiger Muskie",
+   "aliases": [
+    "Tiger muskellunge"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Splake",
+   "tier": 5
+  },
+  {
+   "answer": "Tiger Trout",
+   "tier": 5
+  },
+  {
+   "answer": "Shovelnose Sturgeon",
+   "aliases": [
+    "Sand sturgeon",
+    "Scaphirhynchus platorynchus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pallid Sturgeon",
+   "aliases": [
+    "Scaphirhynchus albus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Green Sturgeon",
+   "aliases": [
+    "Acipenser medirostris"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Atlantic Sturgeon",
+   "aliases": [
+    "Acipenser oxyrinchus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Starry Sturgeon",
+   "aliases": [
+    "Sevruga",
+    "Stellate sturgeon",
+    "Acipenser stellatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kaluga",
+   "aliases": [
+    "Huso dauricus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chinese Paddlefish",
+   "aliases": [
+    "Chinese swordfish",
+    "Psephurus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chinese Sturgeon",
+   "aliases": [
+    "Acipenser sinensis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Quillback",
+   "aliases": [
+    "Carpiodes cyprinus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "River Carpsucker",
+   "aliases": [
+    "Carpsucker"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Redhorse",
+   "aliases": [
+    "Redhorse sucker",
+    "Moxostoma"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Stoneroller",
+   "aliases": [
+    "Central stoneroller",
+    "Campostoma"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Creek Chub",
+   "aliases": [
+    "Semotilus atromaculatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fallfish",
+   "aliases": [
+    "Semotilus corporalis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Emerald Shiner",
+   "aliases": [
+    "Notropis atherinoides"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bluntnose Minnow",
+   "aliases": [
+    "Pimephales notatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Banded Killifish",
+   "aliases": [
+    "Fundulus diaphanus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spot",
+   "aliases": [
+    "Spot croaker",
+    "Leiostomus xanthurus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pinfish",
+   "aliases": [
+    "Lagodon rhomboides"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pigfish",
+   "aliases": [
+    "Orthopristis chrysoptera"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mutton Snapper",
+   "aliases": [
+    "Lutjanus analis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lane Snapper",
+   "aliases": [
+    "Lutjanus synagris"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vermilion Snapper",
+   "aliases": [
+    "Beeliner",
+    "Rhomboplites aurorubens"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cubera Snapper",
+   "aliases": [
+    "Lutjanus cyanopterus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Red Grouper",
+   "aliases": [
+    "Epinephelus morio"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Black Grouper",
+   "aliases": [
+    "Mycteroperca bonaci"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Warsaw Grouper",
+   "aliases": [
+    "Hyporthodus nigritus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tripletail",
+   "aliases": [
+    "Lobotes surinamensis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Almaco Jack",
+   "aliases": [
+    "Seriola rivoliana"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cero",
+   "aliases": [
+    "Cero mackerel",
+    "Scomberomorus regalis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Opakapaka",
+   "aliases": [
+    "Crimson jobfish",
+    "Pristipomoides filamentosus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Onaga",
+   "aliases": [
+    "Ruby snapper",
+    "Long-tail red snapper",
+    "Etelis coruscans"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Green Jobfish",
+   "aliases": [
+    "Uku",
+    "Aprion virescens"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yelloweye Rockfish",
+   "aliases": [
+    "Sebastes ruberrimus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rougheye Rockfish",
+   "aliases": [
+    "Sebastes aleutianus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bocaccio",
+   "aliases": [
+    "Sebastes paucispinis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vermilion Rockfish",
+   "aliases": [
+    "Sebastes miniatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pacific Ocean Perch",
+   "aliases": [
+    "Sebastes alutus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "California Halibut",
+   "aliases": [
+    "Paralichthys californicus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Petrale Sole",
+   "aliases": [
+    "Petrale"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rex Sole",
+   "tier": 5
+  },
+  {
+   "answer": "English Sole",
+   "tier": 5
+  },
+  {
+   "answer": "Yellowtail Flounder",
+   "tier": 5
+  },
+  {
+   "answer": "Windowpane Flounder",
+   "aliases": [
+    "Windowpane"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Arrowtooth Flounder",
+   "tier": 5
+  },
+  {
+   "answer": "Kelp Bass",
+   "aliases": [
+    "Paralabrax clathratus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "White Seabass",
+   "aliases": [
+    "Atractoscion nobilis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Surfperch",
+   "aliases": [
+    "Pile perch",
+    "Embiotocid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Halfmoon",
+   "aliases": [
+    "Medialuna californiensis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "California Sheephead",
+   "aliases": [
+    "Semicossyphus pulcher"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bat Ray",
+   "aliases": [
+    "Myliobatis californica"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gizzard Shad",
+   "aliases": [
+    "Kohada",
+    "Konoshiro",
+    "Dorosoma"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Japanese Whiting",
+   "aliases": [
+    "Kisu",
+    "Sillago japonica"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Desert Pupfish",
+   "aliases": [
+    "Cyprinodon macularius"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fringehead",
+   "aliases": [
+    "Onespot fringehead",
+    "Yellowfin fringehead"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Irish Lord",
+   "aliases": [
+    "Red Irish lord",
+    "Hemilepidotus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kelp Greenling",
+   "aliases": [
+    "Hexagrammos decagrammus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spotted Ratfish",
+   "aliases": [
+    "Hydrolagus colliei"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sea Raven",
+   "aliases": [
+    "Hemitripterus americanus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tarwhine",
+   "aliases": [
+    "Rhabdosargus sarba"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jungle Perch",
+   "aliases": [
+    "Kuhlia rupestris"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sweetlips",
+   "aliases": [
+    "Plectorhinchus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nannygai",
+   "aliases": [
+    "Centroberyx affinis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Trout Cod",
+   "aliases": [
+    "Maccullochella macquariensis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Macquarie Perch",
+   "aliases": [
+    "Macquaria australasica"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Estuary Perch",
+   "aliases": [
+    "Percalates colonorum"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eel-tailed Catfish",
+   "aliases": [
+    "Tandan",
+    "Tandanus tandanus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spangled Perch",
+   "aliases": [
+    "Spangled grunter",
+    "Leiopotherapon unicolor"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Barramundi Cod",
+   "aliases": [
+    "Humpback grouper",
+    "Panther grouper",
+    "Cromileptes altivelis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Baldchin Groper",
+   "aliases": [
+    "Choerodon rubescens"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pearl Perch",
+   "aliases": [
+    "Glaucosoma scapulare"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Teraglin",
+   "tier": 5
+  },
+  {
+   "answer": "Dart",
+   "aliases": [
+    "Swallowtail dart",
+    "Trachinotus botla"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tommy Ruff",
+   "aliases": [
+    "Australian herring",
+    "Arripis georgianus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Blue Mackerel",
+   "aliases": [
+    "Slimy mackerel",
+    "Scomber australasicus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Old Wife",
+   "aliases": [
+    "Enoplosus armatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rig",
+   "aliases": [
+    "Spotted estuary smooth-hound",
+    "Mustelus lenticulatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Warehou",
+   "aliases": [
+    "Blue warehou",
+    "Seriolella brama"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gemfish",
+   "aliases": [
+    "Rexea solandri"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Red Cod",
+   "aliases": [
+    "Pseudophycis bachus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bluenose",
+   "aliases": [
+    "Bluenose warehou",
+    "Hyperoglyphe antarctica"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Blue Moki",
+   "aliases": [
+    "Moki",
+    "Latridopsis ciliaris"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Inanga",
+   "aliases": [
+    "Galaxias maculatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kokopu",
+   "aliases": [
+    "Giant kokopu",
+    "Banded kokopu"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Galaxias",
+   "aliases": [
+    "Galaxiid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "New Zealand Grayling",
+   "aliases": [
+    "Upokororo",
+    "Prototroctes oxyrhynchus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Galjoen",
+   "aliases": [
+    "Dichistius capensis"
+   ],
+   "tier": 5,
+   "lore": "South Africa's national fish."
+  },
+  {
+   "answer": "Geelbek",
+   "aliases": [
+    "Cape salmon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Red Roman",
+   "aliases": [
+    "Chrysoblephus laticeps"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Steenbras",
+   "aliases": [
+    "White steenbras",
+    "Red steenbras"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Musselcracker",
+   "aliases": [
+    "Black musselcracker",
+    "White musselcracker",
+    "Poenskop"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Carpenter",
+   "aliases": [
+    "Argyrozona argyrozona"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Stumpnose",
+   "aliases": [
+    "White stumpnose",
+    "Red stumpnose"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Garrick",
+   "aliases": [
+    "Leervis",
+    "Lichia amia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Antarctic Silverfish",
+   "aliases": [
+    "Pleuragramma"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Arctic Cod",
+   "aliases": [
+    "Polar cod",
+    "Boreogadus saida"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Notothen",
+   "aliases": [
+    "Antarctic cod",
+    "Nototheniid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Handfish",
+   "aliases": [
+    "Red handfish",
+    "Spotted handfish",
+    "Brachionichthyid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ruby Seadragon",
+   "aliases": [
+    "Phyllopteryx dewysea"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sargassum Fish",
+   "aliases": [
+    "Histrio histrio"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Stingaree",
+   "aliases": [
+    "Urolophid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Banjo Shark",
+   "aliases": [
+    "Fiddler ray",
+    "Banjo ray",
+    "Trygonorrhina"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Coffin Ray",
+   "aliases": [
+    "Hypnos monopterygius"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tengra",
+   "aliases": [
+    "Tangra",
+    "Mystus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pabda",
+   "aliases": [
+    "Ompok pabda"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wallago",
+   "aliases": [
+    "Boal",
+    "Wallago attu"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Threadfin Bream",
+   "aliases": [
+    "Pink perch",
+    "Rani",
+    "Rani fish",
+    "Nemipterus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mojarra",
+   "aliases": [
+    "Silver biddy",
+    "Gerreid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Giant Snakehead",
+   "aliases": [
+    "Channa micropeltes"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chambo",
+   "aliases": [
+    "Oreochromis karongae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mbuna",
+   "tier": 5
+  },
+  {
+   "answer": "Dagaa",
+   "aliases": [
+    "Omena",
+    "Mukene",
+    "Rastrineobola argentea"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "South American Lungfish",
+   "aliases": [
+    "Lepidosiren"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Whipray",
+   "aliases": [
+    "Leopard whipray",
+    "Himantura"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Short-tail Stingray",
+   "aliases": [
+    "Smooth stingray",
+    "Bathytoshia brevicaudata"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Southern Stingray",
+   "aliases": [
+    "Hypanus americanus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Round Stingray",
+   "aliases": [
+    "Urobatis halleri"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yellow Stingray",
+   "aliases": [
+    "Urobatis jamaicensis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Smalltooth Sawfish",
+   "aliases": [
+    "Pristis pectinata"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Largetooth Sawfish",
+   "aliases": [
+    "Freshwater sawfish",
+    "Pristis pristis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Green Sawfish",
+   "aliases": [
+    "Pristis zijsron"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bowmouth Guitarfish",
+   "aliases": [
+    "Shark ray",
+    "Rhina ancylostoma"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Munk's Devil Ray",
+   "aliases": [
+    "Munk's pygmy devil ray",
+    "Mobula munkiana"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spinetail Devil Ray",
+   "aliases": [
+    "Spinetail mobula",
+    "Mobula mobular"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Barndoor Skate",
+   "aliases": [
+    "Dipturus laevis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Little Skate",
+   "aliases": [
+    "Leucoraja erinacea"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Winter Skate",
+   "aliases": [
+    "Leucoraja ocellata"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Clearnose Skate",
+   "aliases": [
+    "Rostroraja eglanteria"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Big Skate",
+   "aliases": [
+    "Beringraja binoculata"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Longnose Skate",
+   "tier": 5
+  },
+  {
+   "answer": "Lionhead Goldfish",
+   "aliases": [
+    "Lionhead"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ranchu",
+   "tier": 5
+  },
+  {
+   "answer": "Pearlscale",
+   "aliases": [
+    "Pearlscale goldfish"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Telescope Goldfish",
+   "aliases": [
+    "Telescope eye",
+    "Panda moor",
+    "Demekin"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Celestial Eye Goldfish",
+   "aliases": [
+    "Celestial eye",
+    "Stargazer goldfish"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Veiltail",
+   "aliases": [
+    "Veiltail goldfish"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wakin",
+   "tier": 5
+  },
+  {
+   "answer": "Pompom Goldfish",
+   "aliases": [
+    "Pompom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Maroon Clownfish",
+   "aliases": [
+    "Premnas biaculeatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tomato Clownfish",
+   "aliases": [
+    "Amphiprion frenatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sailfin Tang",
+   "aliases": [
+    "Zebrasoma veliferum"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Achilles Tang",
+   "aliases": [
+    "Acanthurus achilles"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Naso Tang",
+   "aliases": [
+    "Orangespine unicornfish"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Purple Tang",
+   "aliases": [
+    "Zebrasoma xanthurum"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Convict Tang",
+   "aliases": [
+    "Manini",
+    "Acanthurus triostegus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Foxface",
+   "aliases": [
+    "Foxface rabbitfish",
+    "Siganus vulpinus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fire Goby",
+   "aliases": [
+    "Firefish",
+    "Fire dartfish",
+    "Nemateleotris magnifica"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Coral Beauty",
+   "aliases": [
+    "Centropyge bispinosa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Flame Angelfish",
+   "aliases": [
+    "Centropyge loricula"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "French Angelfish",
+   "aliases": [
+    "Pomacanthus paru"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dwarf Angelfish",
+   "aliases": [
+    "Pygmy angelfish",
+    "Centropyge"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Regal Angelfish",
+   "aliases": [
+    "Royal angelfish",
+    "Pygoplites diacanthus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Copperband Butterflyfish",
+   "aliases": [
+    "Chelmon rostratus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Raccoon Butterflyfish",
+   "aliases": [
+    "Chaetodon lunula"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Six-line Wrasse",
+   "aliases": [
+    "Pseudocheilinus hexataenia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fairy Wrasse",
+   "aliases": [
+    "Cirrhilabrus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pajama Cardinalfish",
+   "aliases": [
+    "Pyjama cardinalfish",
+    "Polka-dot cardinalfish",
+    "Sphaeramia nematoptera"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yellow Watchman Goby",
+   "aliases": [
+    "Watchman goby",
+    "Cryptocentrus cinctus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Humbug Damselfish",
+   "aliases": [
+    "Humbug",
+    "Three-stripe damselfish",
+    "Dascyllus aruanus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Domino Damselfish",
+   "aliases": [
+    "Domino",
+    "Dascyllus trimaculatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Blue Devil Damselfish",
+   "aliases": [
+    "Blue devil",
+    "Chrysiptera cyanea"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lawnmower Blenny",
+   "aliases": [
+    "Salarias fasciatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Harlequin Tuskfish",
+   "aliases": [
+    "Tuskfish",
+    "Choerodon fasciatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Snowflake Moray",
+   "aliases": [
+    "Echidna nebulosa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zebra Moray",
+   "aliases": [
+    "Gymnomuraena zebra"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dragon Moray",
+   "aliases": [
+    "Enchelycore pardalis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dogface Puffer",
+   "aliases": [
+    "Arothron nigropunctatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pea Puffer",
+   "aliases": [
+    "Dwarf puffer",
+    "Carinotetraodon travancoricus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Figure-eight Puffer",
+   "aliases": [
+    "Tetraodon biocellatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mbu Puffer",
+   "aliases": [
+    "Giant freshwater puffer",
+    "Tetraodon mbu"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yellowhead Jawfish",
+   "aliases": [
+    "Opistognathus aurifrons"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Flame Hawkfish",
+   "aliases": [
+    "Neocirrhites armatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Longnose Hawkfish",
+   "aliases": [
+    "Oxycirrhites typus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Basslet",
+   "tier": 5
+  },
+  {
+   "answer": "Pearlfish",
+   "aliases": [
+    "Carapid",
+    "Carapus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Potato Cod",
+   "aliases": [
+    "Potato grouper",
+    "Epinephelus tukula"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Peacock Grouper",
+   "aliases": [
+    "Roi",
+    "Cephalopholis argus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spadefish",
+   "aliases": [
+    "Atlantic spadefish",
+    "Chaetodipterus faber"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sweeper",
+   "aliases": [
+    "Glassy sweeper",
+    "Pempheris"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Crocodilefish",
+   "aliases": [
+    "Cymbacephalus beauforti"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Leaf Scorpionfish",
+   "aliases": [
+    "Paperfish",
+    "Taenianotus triacanthus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Seamoth",
+   "aliases": [
+    "Pegasid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Peacock Flounder",
+   "aliases": [
+    "Flowery flounder",
+    "Bothus mancus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "German Blue Ram",
+   "aliases": [
+    "Ram cichlid",
+    "Blue ram",
+    "Mikrogeophagus ramirezi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Apistogramma",
+   "aliases": [
+    "Apisto",
+    "Dwarf cichlid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Severum",
+   "aliases": [
+    "Banded cichlid",
+    "Heros severus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Green Terror",
+   "aliases": [
+    "Andinoacara rivulatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Texas Cichlid",
+   "aliases": [
+    "Rio Grande cichlid",
+    "Herichthys cyanoguttatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jewel Cichlid",
+   "aliases": [
+    "Hemichromis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Frontosa",
+   "aliases": [
+    "Cyphotilapia frontosa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Electric Yellow Cichlid",
+   "aliases": [
+    "Electric yellow",
+    "Labidochromis caeruleus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Endler's Livebearer",
+   "aliases": [
+    "Endler",
+    "Endler guppy",
+    "Poecilia wingei"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Siamese Algae Eater",
+   "aliases": [
+    "Crossocheilus oblongus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chinese Algae Eater",
+   "aliases": [
+    "Gyrinocheilus aymonieri"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Flying Fox",
+   "aliases": [
+    "Epalzeorhynchos kalopterus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hillstream Loach",
+   "aliases": [
+    "Sewellia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Headstander",
+   "aliases": [
+    "Striped headstander",
+    "Anostomus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tiger Shovelnose Catfish",
+   "aliases": [
+    "Tiger shovelnose",
+    "Pseudoplatystoma"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Piraiba",
+   "aliases": [
+    "Brachyplatystoma filamentosum"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Trahira",
+   "aliases": [
+    "Hoplias malabaricus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Featherback",
+   "aliases": [
+    "Notopterid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Giant Barb",
+   "aliases": [
+    "Siamese giant carp",
+    "Catlocarpio siamensis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Panda Cory",
+   "aliases": [
+    "Panda corydoras",
+    "Corydoras panda"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zebra Pleco",
+   "aliases": [
+    "Hypancistrus zebra"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Freshwater Butterflyfish",
+   "aliases": [
+    "African butterflyfish",
+    "Pantodon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sacabambaspis",
+   "tier": 5
+  },
+  {
+   "answer": "Edestus",
+   "tier": 5
+  },
+  {
+   "answer": "Bothriolepis",
+   "tier": 5
+  },
+  {
+   "answer": "Coccosteus",
+   "tier": 5
+  },
+  {
+   "answer": "Pterichthyodes",
+   "tier": 5
+  },
+  {
+   "answer": "Titanichthys",
+   "tier": 5
+  },
+  {
+   "answer": "Materpiscis",
+   "tier": 5
+  },
+  {
+   "answer": "Entelognathus",
+   "tier": 5
+  },
+  {
+   "answer": "Climatius",
+   "tier": 5
+  },
+  {
+   "answer": "Pteraspis",
+   "tier": 5
+  },
+  {
+   "answer": "Drepanaspis",
+   "tier": 5
+  },
+  {
+   "answer": "Arandaspis",
+   "tier": 5
+  },
+  {
+   "answer": "Hemicyclaspis",
+   "tier": 5
+  },
+  {
+   "answer": "Birkenia",
+   "tier": 5
+  },
+  {
+   "answer": "Haikouichthys",
+   "tier": 5
+  },
+  {
+   "answer": "Myllokunmingia",
+   "tier": 5
+  },
+  {
+   "answer": "Guiyu",
+   "tier": 5
+  },
+  {
+   "answer": "Psarolepis",
+   "tier": 5
+  },
+  {
+   "answer": "Panderichthys",
+   "tier": 5
+  },
+  {
+   "answer": "Elpistostege",
+   "tier": 5
+  },
+  {
+   "answer": "Gogonasus",
+   "tier": 5
+  },
+  {
+   "answer": "Rhizodus",
+   "tier": 5
+  },
+  {
+   "answer": "Ceratodus",
+   "tier": 5
+  },
+  {
+   "answer": "Onchopristis",
+   "tier": 5
+  },
+  {
+   "answer": "Lepidotes",
+   "tier": 5
+  },
+  {
+   "answer": "Dapedium",
+   "tier": 5
+  },
+  {
+   "answer": "Gyrodus",
+   "tier": 5
+  },
+  {
+   "answer": "Pachycormus",
+   "tier": 5
+  },
+  {
+   "answer": "Aspidorhynchus",
+   "tier": 5
+  },
+  {
+   "answer": "Saurichthys",
+   "tier": 5
+  },
+  {
+   "answer": "Leptolepis",
+   "tier": 5
+  },
+  {
+   "answer": "Bonnerichthys",
+   "tier": 5
+  },
+  {
+   "answer": "Enchodus",
+   "tier": 5
+  },
+  {
+   "answer": "Gillicus",
+   "tier": 5
+  },
+  {
+   "answer": "Priscacara",
+   "tier": 5
+  },
+  {
+   "answer": "Mioplosus",
+   "tier": 5
+  },
+  {
+   "answer": "Diplomystus",
+   "tier": 5
+  },
+  {
+   "answer": "Megapiranha",
+   "tier": 5
+  },
+  {
+   "answer": "Blackspotted Croaker",
+   "aliases": [
+    "Protonibea diacanthus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Humuhumunukunukuapuaa",
+   "tier": 6,
+   "lore": "Hawaii's state fish, a triggerfish whose name is said to mean 'triggerfish with a snout like a pig'."
+  },
+  {
+   "answer": "Sarcastic Fringehead",
+   "aliases": [
+    "Neoclinus blanchardi"
+   ],
+   "tier": 6,
+   "lore": "Defends its burrow by flaring a huge, gaudy mouth at intruders, then wrestling them mouth to mouth."
+  },
+  {
+   "answer": "Devils Hole Pupfish",
+   "tier": 6,
+   "lore": "Lives in one flooded cave pool in the Nevada desert, among the smallest ranges of any backboned animal."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Fish",
+   "aliases": [
+    "Fishes"
+   ],
+   "reason": "That's the question. Name one."
+  },
+  {
+   "answer": "Tropical fish",
+   "aliases": [
+    "Freshwater fish",
+    "Saltwater fish",
+    "Oily fish",
+    "Coarse fish",
+    "Game fish",
+    "Bait fish",
+    "Reef fish",
+    "Round fish",
+    "Pond fish",
+    "Sport fish",
+    "Deep-sea fish",
+    "Marine fish",
+    "Aquarium fish",
+    "Cold-water fish"
+   ],
+   "reason": "There are thousands of those. Name one."
+  },
+  {
+   "answer": "Jellyfish",
+   "aliases": [
+    "Portuguese man o' war",
+    "Man o' war",
+    "Box jellyfish"
+   ],
+   "reason": "A cnidarian, not a fish. It has no bones and no brain."
+  },
+  {
+   "answer": "Starfish",
+   "aliases": [
+    "Sea star",
+    "Brittle star"
+   ],
+   "reason": "An echinoderm, not a fish, which is why marine biologists call it a sea star."
+  },
+  {
+   "answer": "Cuttlefish",
+   "aliases": [
+    "Cuttle"
+   ],
+   "reason": "A mollusc, a cousin of the octopus."
+  },
+  {
+   "answer": "Octopus",
+   "aliases": [
+    "Squids",
+    "Nautilus",
+    "Calamari",
+    "Tako",
+    "Ika"
+   ],
+   "reason": "A mollusc, all arms and no bones."
+  },
+  {
+   "answer": "Shellfish",
+   "aliases": [
+    "Oyster",
+    "Mussel",
+    "Clam",
+    "Scallop",
+    "Cockle",
+    "Whelk",
+    "Winkle",
+    "Hotate",
+    "Limpet",
+    "Abalone",
+    "Conch",
+    "Razor clam"
+   ],
+   "reason": "Molluscs and crustaceans, not fish, whatever the menu says."
+  },
+  {
+   "answer": "Crayfish",
+   "aliases": [
+    "Crawfish",
+    "Crawdad",
+    "Yabby"
+   ],
+   "reason": "A freshwater crustacean, a small cousin of the lobster."
+  },
+  {
+   "answer": "Lobster",
+   "aliases": [
+    "Crabs",
+    "Shrimp",
+    "Prawns",
+    "Langoustine",
+    "Scampi",
+    "Krill",
+    "Sea louse",
+    "Fish louse",
+    "Mantis shrimp",
+    "Barnacle",
+    "Copepod",
+    "Sea slater",
+    "Ebi",
+    "Amaebi"
+   ],
+   "reason": "A crustacean, not a fish."
+  },
+  {
+   "answer": "Silverfish",
+   "reason": "A small, wingless insect that lives in damp corners of houses."
+  },
+  {
+   "answer": "Whale",
+   "aliases": [
+    "Blue whale",
+    "Killer whale",
+    "Orcas",
+    "Humpback whale",
+    "Sperm whale",
+    "Narwhal"
+   ],
+   "reason": "A mammal. It breathes air and feeds its young on milk."
+  },
+  {
+   "answer": "Dolphin",
+   "aliases": [
+    "Porpoise",
+    "Bottlenose dolphin"
+   ],
+   "reason": "A mammal, though it swims like a fish. The fish that anglers call dolphin goes by a longer name."
+  },
+  {
+   "answer": "Seal",
+   "aliases": [
+    "Sea lion",
+    "Walrus",
+    "Otters",
+    "Sea otter",
+    "Manatee",
+    "Dugong"
+   ],
+   "reason": "A mammal, and it eats fish."
+  },
+  {
+   "answer": "Sea turtle",
+   "aliases": [
+    "Turtle",
+    "Sea snake",
+    "Crocodile",
+    "Tortoise",
+    "Terrapin",
+    "Alligator",
+    "Sea krait",
+    "Water snake",
+    "Marine iguana",
+    "Cobra",
+    "Crush",
+    "Squirts"
+   ],
+   "reason": "A reptile, not a fish."
+  },
+  {
+   "answer": "Penguin",
+   "reason": "A bird that swims like a fish."
+  },
+  {
+   "answer": "Axolotl",
+   "aliases": [
+    "Mexican walking fish",
+    "Mudpuppy",
+    "Waterdog"
+   ],
+   "reason": "Nicknamed the Mexican walking fish, but an amphibian."
+  },
+  {
+   "answer": "Tadpole",
+   "reason": "A young frog or toad, not a fish."
+  },
+  {
+   "answer": "Amphibian",
+   "aliases": [
+    "Frogs",
+    "Toads",
+    "Newts",
+    "Salamanders",
+    "Congo eels",
+    "Amphiuma",
+    "Hellbender",
+    "Olm",
+    "Siren",
+    "Caecilian",
+    "Giant salamander"
+   ],
+   "reason": "An amphibian starts life in the water, but it isn't a fish."
+  },
+  {
+   "answer": "Sea cucumber",
+   "aliases": [
+    "Sea urchin",
+    "Sand dollar",
+    "Uni",
+    "Sea biscuit",
+    "Feather star"
+   ],
+   "reason": "An echinoderm, a cousin of the starfish."
+  },
+  {
+   "answer": "Sea anemone",
+   "aliases": [
+    "Anemone",
+    "Coral"
+   ],
+   "reason": "A cnidarian, a cousin of the jellyfish."
+  },
+  {
+   "answer": "Sea slug",
+   "aliases": [
+    "Nudibranch",
+    "Sea angel",
+    "Sea butterfly"
+   ],
+   "reason": "A mollusc, not a fish."
+  },
+  {
+   "answer": "Lancelet",
+   "aliases": [
+    "Amphioxus"
+   ],
+   "reason": "A fish-shaped cousin of the backboned animals, but not a fish."
+  },
+  {
+   "answer": "Sea monkey",
+   "aliases": [
+    "Sea monkeys",
+    "Brine shrimp"
+   ],
+   "reason": "A brine shrimp sold in a packet."
+  },
+  {
+   "answer": "Ichthyosaur",
+   "aliases": [
+    "Ichthyosaurus",
+    "Mosasaur",
+    "Mosasaurus",
+    "Plesiosaur"
+   ],
+   "reason": "A marine reptile that only looked like a fish."
+  },
+  {
+   "answer": "Fish finger",
+   "aliases": [
+    "Fish fingers",
+    "Fish stick",
+    "Fish sticks",
+    "Fish and chips",
+    "Fishcake"
+   ],
+   "reason": "Fish, technically, but breaded, and not a species."
+  },
+  {
+   "answer": "Mermaid",
+   "aliases": [
+    "Merman"
+   ],
+   "reason": "Half fish, if you believe the stories."
+  },
+  {
+   "answer": "Squawfish",
+   "reason": "That old name is a slur, retired in 1998. The fish is now named for a pike and a minnow."
+  },
+  {
+   "answer": "Beluga whale",
+   "reason": "A whale, which is a mammal. The fish of that name is a sturgeon."
+  },
+  {
+   "answer": "Kingfisher",
+   "aliases": [
+    "Osprey",
+    "Heron",
+    "Cormorant",
+    "Gannet",
+    "Puffin",
+    "Pelican",
+    "Fish eagle",
+    "Fish owl"
+   ],
+   "reason": "A bird that catches fish, not a fish."
+  },
+  {
+   "answer": "Loan shark",
+   "aliases": [
+    "Card shark",
+    "Pool shark"
+   ],
+   "reason": "Dangerous, but not a fish."
+  },
+  {
+   "answer": "Baby shark",
+   "aliases": [
+    "Baby Shark song"
+   ],
+   "reason": "A song, not a species. Name the shark."
+  },
+  {
+   "answer": "Sea mouse",
+   "aliases": [
+    "Bristle worm",
+    "Ragworm",
+    "Lugworm",
+    "Bobbit worm",
+    "Fireworm"
+   ],
+   "reason": "A bristly sea worm, not a fish."
+  },
+  {
+   "answer": "Horseshoe crab",
+   "reason": "Closer kin to spiders than to crabs, and not a fish."
+  },
+  {
+   "answer": "Sea squirt",
+   "aliases": [
+    "Tunicate",
+    "Ascidian",
+    "Sea pork"
+   ],
+   "reason": "A filter-feeder fixed to rocks. Its young look a little like tadpoles, but it isn't a fish."
+  },
+  {
+   "answer": "Caviar",
+   "aliases": [
+    "Roe",
+    "Fish roe",
+    "Cod roe",
+    "Fish eggs",
+    "Ikura",
+    "Tobiko",
+    "Masago",
+    "Taramasalata",
+    "Bottarga"
+   ],
+   "reason": "Eggs, not a fish. Name the fish that laid them."
+  },
+  {
+   "answer": "Sushi",
+   "aliases": [
+    "Sashimi",
+    "Seafood",
+    "Fish pie",
+    "Surimi",
+    "Crab stick",
+    "Kedgeree"
+   ],
+   "reason": "A dish, not a species. Name the fish in it."
+  },
+  {
+   "answer": "Magikarp",
+   "aliases": [
+    "Gyarados",
+    "Goldeen",
+    "Seaking",
+    "Feebas",
+    "Carvanha",
+    "Sharpedo",
+    "Qwilfish",
+    "Relicanth",
+    "Basculin",
+    "Wishiwashi",
+    "Arrokuda",
+    "Barraskewda",
+    "Finneon",
+    "Lumineon",
+    "Remoraid",
+    "Chinchou",
+    "Lanturn",
+    "Mantine",
+    "Luvdisc",
+    "Stunfisk",
+    "Bruxish",
+    "Huntail",
+    "Gorebyss"
+   ],
+   "reason": "A Pokémon, not a fish of this world."
+  },
+  {
+   "answer": "Acanthostega",
+   "aliases": [
+    "Ichthyostega",
+    "Tulerpeton"
+   ],
+   "reason": "An early four-legged animal with toes, counted with the tetrapods rather than the fish."
+  },
+  {
+   "answer": "Jewfish",
+   "aliases": [
+    "Jewie",
+    "Black jewfish"
+   ],
+   "reason": "That name was dropped in America in 2001 as offensive. The Atlantic giant is now named for a biblical giant, and Australia's goes by an Aboriginal word for 'the greatest one'."
+  },
+  {
+   "answer": "Jaws",
+   "reason": "Fictional. A great white, if you want the species."
+  },
+  {
+   "answer": "Finding Nemo",
+   "aliases": [
+    "Nemos"
+   ],
+   "reason": "A film. Nemo is a clownfish, if you want the species."
+  },
+  {
+   "answer": "Fry",
+   "aliases": [
+    "Fingerling"
+   ],
+   "reason": "A young fish, not a kind of fish. Name the fish."
+  }
+ ],
+ "section": "Animals"
+}

@@ -1,0 +1,52 @@
+id: statistics-misleading-stats
+text: Name a way a graph or statistic can be misleading.
+flavor: The tourist brochure for the trench says 0% of visitors complained. It doesn't say how many came back.
+rules: Any trick, mistake or bias that makes a graph, survey or statistic give the wrong idea.
+section: Graphs
+---
+1 Small sample | Small sample size | Not enough people | Too few people | Sample too small | Tiny sample
+1 Biased sample | Bias | Sampling bias | Unrepresentative sample | Selection bias | Biased survey | Biased
+1 Axis doesn't start at zero | Truncated axis | Cut-off axis | Broken axis | Y-axis not starting at zero | Starting the axis above zero | Misleading axis | Axis | Misleading scale | Wrong scale
+1 Leading questions | Leading question | Loaded question | Biased questions | Loaded questions
+1 Cherry-picking | Cherry picking | Picking the best data | Leaving out data | Hiding data | Selective data
+1 Correlation is not causation | Correlation not causation | Confusing correlation and causation | Correlation vs causation | False cause
+2 No labels | Missing labels | Unlabelled axes | No title | No units | No scale | Missing scale
+2 Uneven scale | Uneven intervals | Stretched scale | Squashed scale | Inconsistent scale | Changing scale | Log scale
+2 3D graphs | 3D pie chart | 3D chart | Distorted pictures | Pictograms the wrong size | Misleading pictures | Wrong graph | Wrong type of graph | Misleading colours | Colours | Exaggerating | Exaggeration
+2 Wrong average | Using the mean instead of the median | Misleading average | Average hides outliers | Outliers
+2 Percentages without numbers | No base number | Relative risk | Percentage of what | Percent increase | Big percentage of a small number
+2 Fake data | Made-up numbers | Lying | Fabrication | Fake statistics | Made up statistics
+2 Out of date data | Old data | Outdated statistics
+2 Pie chart that doesn't add to 100 | Doesn't add up to 100% | Over 100%
+2 Survivorship bias | Survivor bias
+2 Voluntary response | Self-selection | Self-selected sample | Online poll | Phone-in poll
+2 Wrong graph type | Wrong chart | Pie chart for time | Bad chart choice
+2 Too much data | Clutter | Chart junk | Chartjunk | Busy graph
+2 Rounding | Rounding errors | Too many decimal places | False precision
+2 Context missing | No context | Out of context | Missing context | Taken out of context
+2 Confounding | Confounding variable | Lurking variable | Third variable | Hidden variable
+2 Sponsor bias | Funding bias | Paid study | Conflict of interest | Industry-funded
+2 Double counting | Counting twice | Mixing up totals
+3 P-hacking | Data dredging | Data fishing | Significance chasing | Multiple comparisons
+3 Base rate fallacy | Base rate neglect | Prosecutor's fallacy
+3 Gambler's fallacy | Hot hand fallacy | Law of small numbers
+3 Regression to the mean | Regression toward the mean
+3 Non-response bias | Response bias | Social desirability bias | People lying in surveys | Recall bias
+3 Publication bias | File drawer problem | Only good results published
+3 Extrapolation | Extrapolating | Projecting a trend too far | Trend lines
+3 Dual axes | Two y-axes | Double axis | Two different scales
+3 Cumulative graphs | Cumulative chart | Always going up
+3 Ecological fallacy | Aggregation bias
+3 Observer bias | Experimenter bias | Confirmation bias | Hawthorne effect | Placebo effect
+3 Look-elsewhere effect | Texas sharpshooter fallacy | Texas sharpshooter
+3 Goodhart's law | Campbell's law | Gaming the numbers | Teaching to the test
+3 Big numbers without per-person rates | Not per capita | Raw numbers | Per capita
+3 Cropped time range | Cherry-picked dates | Start and end points | Starting at a peak
+3 Colour tricks | Misleading colours | Colour scale | Red for bad
+4 Berkson's paradox | Collider bias | Collider
+4 Anscombe's quartet | Datasaurus | Datasaurus Dozen
+4 Mean world syndrome | Availability bias | Availability heuristic
+4 Precision bias | Spurious precision | Overfitting | Overfit model
+5 Moving the goalposts | Shifting baseline
+6 Simpson's paradox | Simpson paradox | Simpsons paradox | Berkeley admissions :: A trend can reverse when groups are combined: Berkeley's 1973 admissions looked biased against women until each department was checked separately.
+x Colourful | Pretty | Neat :: Good-looking graphs can still be honest.

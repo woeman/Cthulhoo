@@ -1,0 +1,52 @@
+id: statistics-graph-types
+text: Name a type of graph or chart.
+flavor: The drowned town's census is a pie chart. Every slice is the same colour: the colour of deep water.
+rules: Any kind of graph, chart, plot or diagram used to show data.
+section: Graphs
+---
+1 Bar graph | Bar chart | Column graph | Column chart | Bar | Bars | Bar graphs | Horizontal bar chart | Vertical bar chart
+1 Pie chart | Pie graph | Pie | Pie charts
+1 Line graph | Line chart | Line | Line graphs | Line plot
+1 Pictograph | Pictogram | Picture graph | Picture chart
+1 Scatter plot | Scatter graph | Scatterplot | Scatter diagram | Scatter chart | Scattergram | XY graph | Line of best fit | Trend line
+1 Histogram | Histograms
+2 Table | Data table | Frequency table | Tally chart | Tally | Two-way table
+2 Dot plot | Dot plots | Dot chart | Line plot of dots
+2 Stem and leaf plot | Stem-and-leaf | Stem and leaf | Stem plot | Back-to-back stem plot
+2 Box plot | Box and whisker plot | Box-and-whisker | Box and whisker | Boxplot | Whisker plot
+2 Venn diagram | Venn
+2 Flow chart | Flowchart | Flow diagram
+2 Map | Heat map | Heatmap | Choropleth map | Choropleth | Dot map | Weather map
+2 Area graph | Area chart | Stacked area chart
+2 Stacked bar chart | Stacked bar graph | Divided bar graph | Segmented bar graph | Side-by-side bar chart | Grouped bar chart | Stacked bar | Sector graph | Double bar graph | Segmented bar | Divided bar
+2 Doughnut chart | Donut chart | Ring chart
+2 Timeline | Time series graph | Time series plot | Time-series
+2 Tree diagram | Probability tree | Decision tree | Tree map | Treemap
+2 Infographic | Infographics
+2 Bubble chart | Bubble graph | Bubble plot
+2 Gantt chart | Gantt
+2 Organisation chart | Org chart | Family tree | Organizational chart
+2 Radar chart | Spider chart | Star chart | Web chart | Spider web chart
+3 Frequency polygon | Polygon graph
+3 Cumulative frequency graph | Ogive | Cumulative frequency curve | Cumulative frequency polygon
+3 Pareto chart | Pareto diagram
+3 Waterfall chart | Bridge chart
+3 Funnel chart | Pyramid chart | Population pyramid | Age pyramid
+3 Sankey diagram | Sankey | Flow map
+3 Candlestick chart | Candlestick | OHLC chart | Stock chart
+3 Violin plot | Density plot | Kernel density plot | Ridgeline plot
+3 Mosaic plot | Marimekko chart | Mekko chart | Waffle chart
+3 Network diagram | Network graph | Mind map | Concept map | Spider diagram
+3 Sparkline | Sparklines
+3 Bullet graph | Gauge chart | Speedometer chart | Dial chart
+3 Normal curve | Bell curve | Normal distribution curve | Distribution curve | Gaussian curve
+3 Residual plot | Q-Q plot | QQ plot | Normal probability plot
+3 Control chart | Run chart | Shewhart chart
+4 Streamgraph | Stream graph | Chord diagram | Alluvial diagram
+4 Parallel coordinates | Parallel coordinates plot | Contour plot | Contour map | Isoline map
+4 Forest plot | Funnel plot | Manhattan plot | Volcano plot
+4 Nomogram | Ternary plot | Polar chart | Polar area chart | Polar area
+4 Cartogram | Hexbin map | Hexagon map
+5 Chernoff faces | Minard's map | Minard map | Napoleon's march
+6 Nightingale rose | Nightingale rose diagram | Rose diagram | Coxcomb | Coxcomb chart :: Florence Nightingale drew "rose" charts in 1858 to show that more soldiers in the Crimean War died of disease than of wounds.
+x Graph paper | Axis | Axes :: That's what a graph is drawn on, not a kind of graph.
