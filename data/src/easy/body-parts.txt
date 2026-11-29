@@ -11,7 +11,8 @@ pool: bones, organs, brain-parts, anatomy-muscles, anatomy-blood-vessels, anatom
 2+ Forearm | Armpit | Bicep | Tricep
 4+ Underarm | Biceps | Triceps
 1 Leg | Legs | Lower leg | Upper leg | Pins
-2+ Thigh | Calf | Shin | Hamstring | Quad
+2+ Thigh | Shin | Hamstring | Quad
+2 Calf | Claf
 1 Hand | Hands | Palm | Fist | Paw | Mitt | Knuckle | Knuckles | Back of the hand
 1 Foot | Feet | Sole | Heel | Arch | Instep | Ball of the foot | Tootsies | Foots
 1 Eye | Eyes | Eyeball | Eyeballs | Peepers | Eye socket
@@ -21,7 +22,7 @@ pool: bones, organs, brain-parts, anatomy-muscles, anatomy-blood-vessels, anatom
 1 Ear | Ears | Lugs | Lugholes | Earhole | Inner ear
 3+ Earlobe | Eardrum | Cochlea
 1 Mouth | Gob | Cakehole | Trap | Kisser
-2 Lips | Lip
+2 Lips | Lip | Libs
 2 Tongue | Tung
 3+ Gums | Palate | Uvula | Tonsils | Taste buds | Roof of the mouth
 1 Heart | Ticker | Hart
@@ -41,7 +42,7 @@ pool: bones, organs, brain-parts, anatomy-muscles, anatomy-blood-vessels, anatom
 2 Neck | Nape | Scruff
 2 Throat | Windpipe | Trachea | Gullet
 3+ Adam's apple | Larynx | Voice box | Vocal cords | Oesophagus | Esophagus | Jugular
-2 Back | Lower back | Small of the back | Lumbar
+2 Back | Lower back | Small of the back | Lumbar | Bcak
 2 Spine | Backbone | Spinal cord | Spinal column | Vertebra | Vertebrae
 3 Tailbone | Coccyx
 2 Chest | Torso | Trunk | Pecs | Thorax | Upper body
@@ -59,7 +60,7 @@ pool: bones, organs, brain-parts, anatomy-muscles, anatomy-blood-vessels, anatom
 2 Skin | Flesh | Epidermis | Dermis
 4+ Pores | Freckle | Mole
 2 Bum | Bottom | Butt | Buttocks | Backside | Behind | Rear | Arse | Ass | Bum cheeks | Tush | Derriere | Rump | Glutes | Gluteus maximus | Booty | Posterior | Buttock | Date | Khyber | Fanny | Tail | Seat | Bot bot
-2 Lungs | Lung
+2 Lungs | Lung | Lings | Lugns
 4+ Bronchi | Alveoli | Diaphragm
 2 Wrist | Wrists | Rist
 2 Ankle | Ankles | Ancle

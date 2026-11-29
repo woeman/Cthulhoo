@@ -120,16 +120,6 @@
    "tier": 2
   },
   {
-   "answer": "Calf",
-   "tier": 2,
-   "aliases": [
-    "Calves",
-    "Calf muscle",
-    "Gastrocnemius",
-    "Triceps surae"
-   ]
-  },
-  {
    "answer": "Shin",
    "tier": 2
   },
@@ -150,6 +140,17 @@
     "Quadriceps femoris",
     "Thigh muscle"
    ]
+  },
+  {
+   "answer": "Calf",
+   "aliases": [
+    "Claf",
+    "Calves",
+    "Calf muscle",
+    "Gastrocnemius",
+    "Triceps surae"
+   ],
+   "tier": 2
   },
   {
    "answer": "Hand",
@@ -324,7 +325,8 @@
   {
    "answer": "Lips",
    "aliases": [
-    "Lip"
+    "Lip",
+    "Libs"
    ],
    "tier": 2
   },
@@ -645,7 +647,8 @@
    "aliases": [
     "Lower back",
     "Small of the back",
-    "Lumbar"
+    "Lumbar",
+    "Bcak"
    ],
    "tier": 2
   },
@@ -985,7 +988,9 @@
   {
    "answer": "Lungs",
    "aliases": [
-    "Lung"
+    "Lung",
+    "Lings",
+    "Lugns"
    ],
    "tier": 2
   },
