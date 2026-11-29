@@ -1,0 +1,435 @@
+{
+ "id": "anatomy-venomous-australian-animals",
+ "text": "Name a venomous Australian animal.",
+ "category": "nature",
+ "flavor": "Fangs, stings and spines in every bush and rock pool. The deep is flattered by the competition.",
+ "rules": "Any venomous animal found in Australia or its waters, land or sea, by its common or scientific name.",
+ "answers": [
+  {
+   "answer": "Redback spider",
+   "aliases": [
+    "Redback",
+    "Redbacks"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Funnel-web spider",
+   "aliases": [
+    "Funnel web",
+    "Sydney funnel-web"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Box jellyfish",
+   "aliases": [
+    "Box jelly",
+    "Sea wasp",
+    "Chironex"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Inland taipan",
+   "aliases": [
+    "Taipan",
+    "Fierce snake",
+    "Coastal taipan"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Eastern brown snake",
+   "aliases": [
+    "Brown snake",
+    "Eastern brown"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Blue-ringed octopus",
+   "aliases": [
+    "Blue-ring"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stonefish",
+   "aliases": [
+    "Reef stonefish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Irukandji",
+   "aliases": [
+    "Irukandji jellyfish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Platypus",
+   "tier": 2
+  },
+  {
+   "answer": "Tiger snake",
+   "tier": 2
+  },
+  {
+   "answer": "Death adder",
+   "aliases": [
+    "Common death adder"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Red-bellied black snake",
+   "aliases": [
+    "Red belly black snake",
+    "Red-bellied black"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mulga snake",
+   "aliases": [
+    "King brown",
+    "King brown snake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Copperhead",
+   "aliases": [
+    "Lowland copperhead"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bluebottle",
+   "aliases": [
+    "Portuguese man o' war",
+    "Portuguese man-of-war",
+    "Man o' war"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cone snail",
+   "aliases": [
+    "Cone shell",
+    "Geographer cone"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sea snake",
+   "aliases": [
+    "Sea snakes",
+    "Olive sea snake",
+    "Beaked sea snake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stingray",
+   "aliases": [
+    "Stingrays",
+    "Ray"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bull ant",
+   "aliases": [
+    "Bull ants",
+    "Jack jumper",
+    "Jack jumper ant",
+    "Inchman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scorpion",
+   "aliases": [
+    "Scorpions"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Centipede",
+   "aliases": [
+    "Centipedes",
+    "Giant centipede"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "White-tailed spider",
+   "aliases": [
+    "White tail spider",
+    "White-tail"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mouse spider",
+   "tier": 2
+  },
+  {
+   "answer": "Huntsman",
+   "aliases": [
+    "Huntsman spider"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wolf spider",
+   "tier": 2
+  },
+  {
+   "answer": "Bees",
+   "aliases": [
+    "Honey bee",
+    "European honey bee"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paper wasp",
+   "aliases": [
+    "Wasps",
+    "European wasp"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gympie-Gympie",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A stinging tree, not an animal, but its sting is legendary. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Lionfish",
+   "aliases": [
+    "Firefish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scorpionfish",
+   "aliases": [
+    "Butterfly cod"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Crown-of-thorns starfish",
+   "aliases": [
+    "Crown of thorns"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fire coral",
+   "tier": 3
+  },
+  {
+   "answer": "Stinging hydroid",
+   "tier": 3
+  },
+  {
+   "answer": "Rough-scaled snake",
+   "tier": 3
+  },
+  {
+   "answer": "Small-eyed snake",
+   "tier": 3
+  },
+  {
+   "answer": "Black whip snake",
+   "aliases": [
+    "Whip snake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Western brown snake",
+   "aliases": [
+    "Gwardar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dugite",
+   "tier": 3
+  },
+  {
+   "answer": "Speckled brown snake",
+   "tier": 3
+  },
+  {
+   "answer": "Broad-headed snake",
+   "tier": 3
+  },
+  {
+   "answer": "Stephens' banded snake",
+   "tier": 3
+  },
+  {
+   "answer": "Pale-headed snake",
+   "tier": 3
+  },
+  {
+   "answer": "Bandy-bandy",
+   "tier": 3
+  },
+  {
+   "answer": "Ringed brown snake",
+   "tier": 3
+  },
+  {
+   "answer": "Spotted black snake",
+   "aliases": [
+    "Blue-bellied black snake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Collett's snake",
+   "tier": 3
+  },
+  {
+   "answer": "Brown widow",
+   "tier": 3
+  },
+  {
+   "answer": "Trapdoor spider",
+   "tier": 3
+  },
+  {
+   "answer": "Saddleback caterpillar",
+   "aliases": [
+    "Itchy grub",
+    "Processionary caterpillar",
+    "Bag-shelter moth"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Stinging hairs rather than true venom. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Slender stingray",
+   "tier": 3
+  },
+  {
+   "answer": "Catfish",
+   "aliases": [
+    "Striped catfish",
+    "Estuary catfish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stinging fish",
+   "aliases": [
+    "Bullrout",
+    "Fortescue"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sea anemone",
+   "tier": 3
+  },
+  {
+   "answer": "Tick",
+   "aliases": [
+    "Paralysis tick",
+    "Ticks"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Golden orb weaver",
+   "tier": 3
+  },
+  {
+   "answer": "St Andrew's Cross spider",
+   "tier": 3
+  },
+  {
+   "answer": "Daddy long legs",
+   "aliases": [
+    "Daddy long-legs spider"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jumping spider",
+   "aliases": [
+    "Peacock spider"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Black house spider",
+   "aliases": [
+    "Black house"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Garden orb weaver",
+   "aliases": [
+    "Orb weaver"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Morbakka",
+   "aliases": [
+    "Morbakka jellyfish",
+    "Moreton Bay stinger",
+    "Fire jelly"
+   ],
+   "tier": 6,
+   "lore": "A large Irukandji-type jellyfish of Queensland waters, its sting can cause the same agonising Irukandji syndrome. Locals call it the fire jelly."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Snake",
+   "aliases": [
+    "Snakes",
+    "Spider",
+    "Spiders",
+    "Jellyfish",
+    "Fish",
+    "Insect",
+    "Bug"
+   ],
+   "reason": "Which one? The deep wants a name."
+  },
+  {
+   "answer": "Saltwater crocodile",
+   "aliases": [
+    "Crocodile",
+    "Croc",
+    "Shark",
+    "Great white",
+    "Cassowary",
+    "Dropbear"
+   ],
+   "reason": "Deadly, but not venomous."
+  }
+ ],
+ "section": "Medicine"
+}

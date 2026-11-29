@@ -1,0 +1,310 @@
+{
+ "id": "anatomy-cell-parts",
+ "text": "Name a part of a cell.",
+ "category": "science",
+ "flavor": "Tiny rooms in a tiny city, each with a job. The deep's cells are mostly ink.",
+ "rules": "Any organelle or structure found inside or around a living cell, plant or animal.",
+ "answers": [
+  {
+   "answer": "Nucleus",
+   "aliases": [
+    "Nuclei"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mitochondria",
+   "aliases": [
+    "Mitochondrion",
+    "Powerhouse of the cell"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cell membrane",
+   "aliases": [
+    "Plasma membrane",
+    "Membrane"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cytoplasm",
+   "tier": 1
+  },
+  {
+   "answer": "Cell wall",
+   "tier": 1
+  },
+  {
+   "answer": "Chloroplast",
+   "aliases": [
+    "Chloroplasts"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ribosome",
+   "aliases": [
+    "Ribosomes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vacuole",
+   "aliases": [
+    "Vacuoles",
+    "Central vacuole"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Golgi apparatus",
+   "aliases": [
+    "Golgi body",
+    "Golgi",
+    "Golgi complex"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Endoplasmic reticulum",
+   "aliases": [
+    "ER",
+    "Rough ER",
+    "Smooth ER",
+    "Rough endoplasmic reticulum",
+    "Smooth endoplasmic reticulum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lysosome",
+   "aliases": [
+    "Lysosomes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "DNA",
+   "aliases": [
+    "Chromosomes",
+    "Chromosome",
+    "Genes",
+    "Chromatin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nucleolus",
+   "tier": 2
+  },
+  {
+   "answer": "Nuclear membrane",
+   "aliases": [
+    "Nuclear envelope"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cytoskeleton",
+   "tier": 2
+  },
+  {
+   "answer": "Centriole",
+   "aliases": [
+    "Centrioles",
+    "Centrosome"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flagellum",
+   "aliases": [
+    "Flagella"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cilia",
+   "aliases": [
+    "Cilium"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vesicle",
+   "aliases": [
+    "Vesicles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peroxisome",
+   "aliases": [
+    "Peroxisomes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cytosol",
+   "tier": 3
+  },
+  {
+   "answer": "Microtubules",
+   "aliases": [
+    "Microtubule"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Microfilaments",
+   "aliases": [
+    "Actin filaments"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Intermediate filaments",
+   "tier": 3
+  },
+  {
+   "answer": "Nuclear pore",
+   "aliases": [
+    "Nuclear pores"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Plasmodesmata",
+   "aliases": [
+    "Plasmodesma"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Plastid",
+   "aliases": [
+    "Plastids",
+    "Chromoplast",
+    "Leucoplast",
+    "Amyloplast"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thylakoid",
+   "aliases": [
+    "Thylakoids",
+    "Grana",
+    "Stroma"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cristae",
+   "aliases": [
+    "Matrix"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pili",
+   "aliases": [
+    "Pilus",
+    "Fimbriae"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Capsule",
+   "tier": 3
+  },
+  {
+   "answer": "Plasmid",
+   "aliases": [
+    "Plasmids"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nucleoid",
+   "tier": 3
+  },
+  {
+   "answer": "Glycocalyx",
+   "tier": 3
+  },
+  {
+   "answer": "Microvilli",
+   "aliases": [
+    "Microvillus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Endosome",
+   "aliases": [
+    "Phagosome",
+    "Contractile vacuole"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tonoplast",
+   "tier": 3
+  },
+  {
+   "answer": "RNA",
+   "aliases": [
+    "mRNA",
+    "Messenger RNA"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mesosome",
+   "tier": 3
+  },
+  {
+   "answer": "Pseudopod",
+   "aliases": [
+    "Pseudopodia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eyespot",
+   "aliases": [
+    "Stigma"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vault",
+   "aliases": [
+    "Vaults",
+    "Vault organelle"
+   ],
+   "tier": 6,
+   "lore": "Barrel-shaped particles found in many cells in 1986 and named for the arched ceilings of cathedrals. What they do is still a mystery."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Cell",
+   "aliases": [
+    "Cells",
+    "Atom",
+    "Molecule",
+    "Protein",
+    "Tissue",
+    "Organ",
+    "Blood",
+    "Bacteria"
+   ],
+   "reason": "Which part of a cell? The deep wants a name."
+  }
+ ],
+ "section": "Cells and tissues"
+}
