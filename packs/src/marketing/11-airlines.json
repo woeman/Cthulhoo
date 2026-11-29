@@ -1,0 +1,7240 @@
+{
+ "id": "marketing-airlines",
+ "text": "Name an airline.",
+ "category": "misc",
+ "flavor": "Every night the departures board lists one more flight, and nobody can ever find its gate.",
+ "rules": "Any airline that carries or once carried passengers or cargo, from any country and any era, long-gone ones included. Aircraft makers, airports and alliances don't count.",
+ "answers": [
+  {
+   "answer": "British Airways",
+   "aliases": [
+    "BA",
+    "British Air",
+    "British Airlines",
+    "British Airways World Cargo",
+    "BA World Cargo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ryanair",
+   "aliases": [
+    "Ranair",
+    "Ryanair UK",
+    "Ryanair Airlines",
+    "Ryanair Airways"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "easyJet",
+   "aliases": [
+    "easyJet Europe",
+    "easyJet Switzerland",
+    "easyJet UK",
+    "easyJet Airlines",
+    "easyJet Airways",
+    "easyJet Air"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Virgin Atlantic",
+   "aliases": [
+    "Virgin Atlantic Airways",
+    "Virgin Atlantic Airlines",
+    "Virgin",
+    "Virgin Airlines",
+    "Virgin Air",
+    "Virgin Airways"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Emirates",
+   "aliases": [
+    "Fly Emirates",
+    "Emirates Airline",
+    "Emirates SkyCargo",
+    "Emirates Airways",
+    "Emirates Air"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lufthansa",
+   "aliases": [
+    "Deutsche Lufthansa",
+    "Lufthansa Airlines",
+    "Lufthansa German Airlines",
+    "Lufthansa CityLine",
+    "Lufthansa Airways",
+    "Lufthansa Air"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Air France",
+   "aliases": [
+    "Air France Cargo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "KLM",
+   "aliases": [
+    "KLM Royal Dutch Airlines",
+    "Royal Dutch Airlines",
+    "KLM Airlines",
+    "Koninklijke Luchtvaart Maatschappij",
+    "KLM Cityhopper",
+    "KLM Cargo",
+    "KLM Air",
+    "KLM Airways"
+   ],
+   "tier": 1,
+   "lore": "Founded in 1919, it is the oldest airline still flying under its original name."
+  },
+  {
+   "answer": "American Airlines",
+   "aliases": [
+    "American",
+    "AA",
+    "American Air",
+    "American Airlines Cargo",
+    "American Airways"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Delta",
+   "aliases": [
+    "Delta Air Lines",
+    "Delta Connection",
+    "Delta Cargo",
+    "Delta Airways",
+    "Delta Air",
+    "Dela",
+    "Delat"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "United",
+   "aliases": [
+    "United Airlines",
+    "United Express",
+    "United Airlines Cargo",
+    "United Airways",
+    "United Air"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Qantas",
+   "aliases": [
+    "Qantas Airways",
+    "Qantas Airlines",
+    "Qantas Empire Airways",
+    "Qantas Air"
+   ],
+   "tier": 1,
+   "lore": "Its name began as an acronym: Queensland and Northern Territory Aerial Services."
+  },
+  {
+   "answer": "Jet2",
+   "aliases": [
+    "Jet2.com",
+    "Jet2holidays",
+    "Channel Express",
+    "Jet2 Airlines",
+    "Jet2 Airways",
+    "Jet2 Air"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "TUI Airways",
+   "aliases": [
+    "TUI",
+    "TUI fly",
+    "Thomson",
+    "Thomson Airways",
+    "Thomsonfly",
+    "TUI Airlines"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aer Lingus",
+   "aliases": [
+    "Aer Lingus Regional"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wizz Air",
+   "aliases": [
+    "Wizz",
+    "Wiz Air",
+    "Wizz Air Abu Dhabi",
+    "Wizz Air UK",
+    "Wizz Airlines",
+    "Wizz Airways"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Norwegian",
+   "aliases": [
+    "Norwegian Air",
+    "Norwegian Air Shuttle",
+    "Norwegian Air International",
+    "Norwegian Airlines",
+    "Norwegian Airways"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Qatar Airways",
+   "aliases": [
+    "Qatar",
+    "Qatar Airways Cargo",
+    "Qatar Air",
+    "Qatar Airlines",
+    "Qatar Cargo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Etihad",
+   "aliases": [
+    "Etihad Airways",
+    "Etihad Airlines",
+    "Etihad Cargo",
+    "Etihad Air"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Singapore Airlines",
+   "aliases": [
+    "SIA",
+    "Singapore Air",
+    "Singapore Airlines Cargo",
+    "Singapore",
+    "Singapore Airways"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cathay Pacific",
+   "aliases": [
+    "Cathay",
+    "Cathay Pacific Airways",
+    "Cathay Pacific Airlines",
+    "Cathay Airlines",
+    "Cathay Airways"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Southwest",
+   "aliases": [
+    "Southwest Airlines",
+    "Southwest Airways",
+    "Southwest Air"
+   ],
+   "tier": 2,
+   "lore": "Legend says its founders sketched their first routes, a triangle of Texan cities, on a cocktail napkin."
+  },
+  {
+   "answer": "JetBlue",
+   "aliases": [
+    "JetBlue Airways",
+    "JetBlue Airlines",
+    "JetBlue Air"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alaska Airlines",
+   "aliases": [
+    "Alaska Air",
+    "Alaska",
+    "Alaska Airways"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hawaiian Airlines",
+   "aliases": [
+    "Hawaiian",
+    "Hawaiian Air",
+    "Hawaiian Airways"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spirit",
+   "aliases": [
+    "Spirit Airlines",
+    "Spirit Air",
+    "Spirit Airways"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Air Canada",
+   "aliases": [
+    "Trans-Canada Air Lines",
+    "TCA",
+    "Tango",
+    "Zip"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Tango",
+      "Zip"
+     ],
+     "line": "{said} was a cheap offshoot of Air Canada. The deep counts the parent."
+    }
+   ]
+  },
+  {
+   "answer": "Iberia",
+   "aliases": [
+    "Iberia Airlines",
+    "Iberia Airways",
+    "Iberia Air"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aeroflot",
+   "aliases": [
+    "Aeroflot Russian Airlines",
+    "Aeroflot Soviet Airlines"
+   ],
+   "tier": 2,
+   "lore": "In Soviet times it was by far the largest airline in the world."
+  },
+  {
+   "answer": "Turkish Airlines",
+   "aliases": [
+    "Turkish",
+    "THY",
+    "Turkish Cargo",
+    "Türk Hava Yolları",
+    "Turkish Air",
+    "Turkish Airways"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Air India",
+   "aliases": [
+    "Tata Airlines",
+    "Air India International"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Japan Airlines",
+   "aliases": [
+    "JAL",
+    "Japan Airways",
+    "JAL Airlines",
+    "JAL Airways",
+    "Japan Air"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "ANA",
+   "aliases": [
+    "All Nippon Airways",
+    "All Nippon",
+    "ANA Airlines",
+    "ANA Air",
+    "ANA Airways"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thai Airways",
+   "aliases": [
+    "Thai",
+    "Thai Airways International",
+    "Thai Airlines",
+    "Thai Air"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Malaysia Airlines",
+   "aliases": [
+    "MAS",
+    "Malaysian Airlines",
+    "Malaysian Airline System",
+    "Malaysia Airways"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Air New Zealand",
+   "aliases": [
+    "Air NZ",
+    "Tasman Empire Airways",
+    "Tasman Empire Airways Limited",
+    "Air New Zealand Link"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Virgin Australia",
+   "aliases": [
+    "Virgin Blue",
+    "Virgin Australia Regional Airlines",
+    "V Australia",
+    "Pacific Blue",
+    "Virgin Australia Airlines",
+    "Virgin Australia Airways"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pan Am",
+   "aliases": [
+    "Pan American",
+    "Pan American World Airways",
+    "Pan American Airways",
+    "Pan American Airlines",
+    "Pan Am Airlines",
+    "Pan Am Airways",
+    "Pan Am Air"
+   ],
+   "tier": 2,
+   "lore": "In 1968 it began taking names for future flights to the Moon. More than 90,000 people signed up."
+  },
+  {
+   "answer": "TWA",
+   "aliases": [
+    "Trans World Airlines",
+    "Transcontinental & Western Air",
+    "TWA Airlines",
+    "TWA Air",
+    "TWA Airways"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flybe",
+   "aliases": [
+    "Jersey European",
+    "Jersey European Airways",
+    "British European",
+    "Flybe Airlines",
+    "Flybe Airways",
+    "Flybe Air"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Monarch",
+   "aliases": [
+    "Monarch Airlines",
+    "Monarch Airways",
+    "Monarch Air"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thomas Cook Airlines",
+   "aliases": [
+    "Thomas Cook",
+    "JMC",
+    "JMC Air",
+    "JMC Airlines",
+    "Thomas Cook Airways"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alitalia",
+   "aliases": [
+    "Alitalia Linee Aeree Italiane",
+    "Alitalia Airlines",
+    "Alitalia Airways",
+    "Alitalia Air"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Swissair",
+   "aliases": [
+    "Swissair Airlines",
+    "Swissair Airways"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Swiss",
+   "aliases": [
+    "Swiss International Air Lines",
+    "Swiss International",
+    "Swiss Air Lines",
+    "Swiss Airways"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Icelandair",
+   "aliases": [
+    "Icelandair Cargo",
+    "Flugfélag Íslands",
+    "Flugleiðir",
+    "Icelandair Airlines",
+    "Icelandair Airways"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Finnair",
+   "aliases": [
+    "Finair",
+    "Aero O/Y",
+    "Finnair Airlines",
+    "Finnair Airways"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "SAS",
+   "aliases": [
+    "Scandinavian Airlines",
+    "Scandinavian Airlines System",
+    "Scandinavian",
+    "SAS Airlines"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "El Al",
+   "aliases": [
+    "El Al Israel Airlines",
+    "El Al Cargo",
+    "El Al Airlines",
+    "El Al Airways",
+    "El Al Air"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "EgyptAir",
+   "aliases": [
+    "Misrair",
+    "Misr Airwork",
+    "United Arab Airlines",
+    "EgyptAir Airlines",
+    "EgyptAir Airways"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vueling",
+   "aliases": [
+    "Vueling Airlines",
+    "Vueling Airways",
+    "Vueling Air"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Loganair",
+   "aliases": [
+    "Loganair Airlines",
+    "Loganair Airways"
+   ],
+   "tier": 2,
+   "lore": "It flies the world's shortest scheduled flight, Westray to Papa Westray in Orkney, which takes about a minute and a half."
+  },
+  {
+   "answer": "BOAC",
+   "aliases": [
+    "British Overseas Airways Corporation",
+    "BOAC Airlines",
+    "BOAC Airways",
+    "BOAC Air"
+   ],
+   "tier": 2,
+   "lore": "In 1952 it became the first airline to fly passengers by jet, on the de Havilland Comet."
+  },
+  {
+   "answer": "Jetstar",
+   "aliases": [
+    "Jetstar Airways",
+    "Jetstar Asia",
+    "Jetstar Airlines"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "AirAsia",
+   "aliases": [
+    "AirAsia X",
+    "Thai AirAsia",
+    "Indonesia AirAsia",
+    "AirAsia Philippines",
+    "Philippines AirAsia",
+    "AirAsia Malaysia",
+    "AirAsia Cambodia",
+    "AirAsia Japan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Korean Air",
+   "aliases": [
+    "Korean Airlines",
+    "KAL",
+    "Korean Air Cargo",
+    "Korean Airways"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Austrian",
+   "aliases": [
+    "Austrian Airlines",
+    "AUA",
+    "Austrian Airways",
+    "Austrian Air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brussels Airlines",
+   "aliases": [
+    "SN Brussels Airlines",
+    "Brussels Airways"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "TAP Air Portugal",
+   "aliases": [
+    "TAP",
+    "TAP Portugal",
+    "Air Portugal",
+    "TAP Air Portugal Airlines",
+    "TAP Air Portugal Airways"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "ITA Airways",
+   "aliases": [
+    "ITA",
+    "Italia Trasporto Aereo",
+    "ITA Airlines"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aegean",
+   "aliases": [
+    "Aegean Airlines",
+    "Aegean Airways",
+    "Aegean Air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "LOT",
+   "aliases": [
+    "LOT Polish Airlines",
+    "Polish Airlines",
+    "LOT Airlines"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Air Baltic",
+   "tier": 3
+  },
+  {
+   "answer": "Transavia",
+   "aliases": [
+    "Transavia Airlines",
+    "Transavia Airways",
+    "Transavia Air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eurowings",
+   "aliases": [
+    "Eurowings Airlines",
+    "Eurowings Airways",
+    "Eurowings Air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Condor",
+   "aliases": [
+    "Condor Airlines",
+    "Condor Airways",
+    "Condor Air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Air Europa",
+   "tier": 3
+  },
+  {
+   "answer": "Volotea",
+   "aliases": [
+    "Volotea Airlines",
+    "Volotea Airways",
+    "Volotea Air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Croatia Airlines",
+   "aliases": [
+    "Croatia Airways"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Air Serbia",
+   "aliases": [
+    "Jat Airways"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pegasus",
+   "aliases": [
+    "Pegasus Airlines",
+    "Pegasus Airways",
+    "Pegasus Air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "SunExpress",
+   "aliases": [
+    "SunExpress Airlines",
+    "SunExpress Airways",
+    "SunExpress Air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Air Malta",
+   "tier": 3
+  },
+  {
+   "answer": "Cyprus Airways",
+   "aliases": [
+    "Cyprus Airlines"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Luxair",
+   "aliases": [
+    "Luxair Airlines",
+    "Luxair Airways"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Olympic",
+   "aliases": [
+    "Olympic Airways",
+    "Olympic Airlines",
+    "Olympic Air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sabena",
+   "aliases": [
+    "Sabena Belgian World Airlines",
+    "Sabena Airlines",
+    "Sabena Airways",
+    "Sabena Air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Air Berlin",
+   "tier": 3
+  },
+  {
+   "answer": "Germanwings",
+   "aliases": [
+    "Germanwings Airlines",
+    "Germanwings Airways",
+    "Germanwings Air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "WOW air",
+   "aliases": [
+    "WOW",
+    "WOW Airlines"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Play",
+   "aliases": [
+    "Fly Play",
+    "Play Airlines",
+    "Play Airways",
+    "Play Air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Laker Airways",
+   "aliases": [
+    "Laker",
+    "Skytrain",
+    "Laker Skytrain",
+    "Laker Airlines",
+    "Laker Air"
+   ],
+   "tier": 3,
+   "lore": "Freddie Laker's Skytrain of 1977 sold cheap walk-on seats across the Atlantic, a forerunner of today's budget airlines.",
+   "lenient": [
+    {
+     "said": [
+      "Skytrain"
+     ],
+     "line": "Skytrain was the cheap ticket, not the airline. The deep flew Laker. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "British Caledonian",
+   "aliases": [
+    "BCal",
+    "British Caledonian Airlines",
+    "British Caledonian Airways"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dan-Air",
+   "aliases": [
+    "Dan-Air Airlines",
+    "Dan-Air Airways"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "British Midland",
+   "aliases": [
+    "bmi",
+    "British Midland International",
+    "British Midland Airlines",
+    "British Midland Airways",
+    "British Midland Air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "bmibaby",
+   "aliases": [
+    "bmibaby Airlines",
+    "bmibaby Airways",
+    "bmibaby Air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Go",
+   "aliases": [
+    "Go Fly"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Buzz",
+   "aliases": [
+    "Ryanair Sun",
+    "Buzz Airlines",
+    "Buzz Airways",
+    "Buzz Air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "BEA",
+   "aliases": [
+    "British European Airways",
+    "BEA Airlines"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Imperial Airways",
+   "aliases": [
+    "Imperial Airlines"
+   ],
+   "tier": 3,
+   "lore": "Britain's first national airline, from 1924 to 1939. Its flying boats carried mail across the Empire."
+  },
+  {
+   "answer": "Aurigny",
+   "aliases": [
+    "Aurigny Air Services",
+    "Aurigny Airlines",
+    "Aurigny Airways",
+    "Aurigny Air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jet Airways",
+   "aliases": [
+    "Jet Airlines",
+    "Jet Air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kingfisher Airlines",
+   "aliases": [
+    "Kingfisher",
+    "Kingfisher Airways"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "IndiGo",
+   "aliases": [
+    "Indigo Airlines",
+    "IndiGo Airways",
+    "IndiGo Air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "SpiceJet",
+   "aliases": [
+    "SpiceJet Airlines",
+    "SpiceJet Airways",
+    "SpiceJet Air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vistara",
+   "aliases": [
+    "Vistara Airlines",
+    "Vistara Airways",
+    "Vistara Air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cebu Pacific",
+   "aliases": [
+    "Cebu Pacific Air",
+    "Cebu Pacific Airlines",
+    "Cebu Pacific Airways"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Philippine Airlines",
+   "aliases": [
+    "PAL",
+    "Philippine Airways"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vietnam Airlines",
+   "aliases": [
+    "Vietnam Airways"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "VietJet",
+   "aliases": [
+    "VietJet Air",
+    "Thai VietJet",
+    "Vietjet Thailand",
+    "VietJet Airlines",
+    "VietJet Airways"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Garuda Indonesia",
+   "aliases": [
+    "Garuda",
+    "Garuda Indonesia Airlines",
+    "Garuda Indonesia Airways",
+    "Garuda Airlines",
+    "Garuda Airways",
+    "Garuda Air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lion Air",
+   "aliases": [
+    "Lion Airlines",
+    "Lion Airways"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Asiana",
+   "aliases": [
+    "Asiana Airlines",
+    "Asiana Air",
+    "Asiana Airways"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "China Airlines",
+   "aliases": [
+    "China Airlines Cargo",
+    "China Airways",
+    "China Air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "EVA Air",
+   "aliases": [
+    "EVA",
+    "EVA Airways",
+    "EVA Air Cargo",
+    "EVA Airlines"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Air China",
+   "aliases": [
+    "Air China Cargo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "China Eastern",
+   "aliases": [
+    "China Eastern Airlines",
+    "China Eastern Airways"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "China Southern",
+   "aliases": [
+    "China Southern Airlines",
+    "China Southern Airways"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hainan Airlines",
+   "aliases": [
+    "Hainan",
+    "Hainan Airways"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "HK Express",
+   "aliases": [
+    "Hong Kong Express",
+    "HK Express Airlines",
+    "HK Express Airways",
+    "HK Express Air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Scoot",
+   "aliases": [
+    "Scoot Airlines",
+    "Scoot Airways",
+    "Scoot Air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tigerair",
+   "aliases": [
+    "Tiger Airways",
+    "Tigerair Airlines",
+    "Tigerair Airways"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Peach",
+   "aliases": [
+    "Peach Aviation",
+    "Peach Airlines",
+    "Peach Airways",
+    "Peach Air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gulf Air",
+   "aliases": [
+    "Gulf Airlines",
+    "Gulf Airways"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oman Air",
+   "aliases": [
+    "Oman Airlines",
+    "Oman Airways"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kuwait Airways",
+   "aliases": [
+    "Kuwait Airlines"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saudia",
+   "aliases": [
+    "Saudi Arabian Airlines",
+    "Saudi Airlines",
+    "Saudi Arabian",
+    "Saudi",
+    "Saudia Cargo",
+    "Saudia Airways",
+    "Saudia Air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Royal Jordanian",
+   "aliases": [
+    "Royal Jordanian Airlines",
+    "Royal Jordanian Airways"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Middle East Airlines",
+   "aliases": [
+    "MEA",
+    "Middle East Airways"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Royal Air Maroc",
+   "aliases": [
+    "RAM",
+    "Royal Air Maroc Airlines",
+    "Royal Air Maroc Airways"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kenya Airways",
+   "aliases": [
+    "Kenya Airlines",
+    "Kenya Air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ethiopian Airlines",
+   "aliases": [
+    "Ethiopian",
+    "Ethiopian Cargo",
+    "Ethiopian Air",
+    "Ethiopian Airways"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "South African Airways",
+   "aliases": [
+    "SAA",
+    "South African Airlines"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Air Mauritius",
+   "tier": 3
+  },
+  {
+   "answer": "LATAM",
+   "aliases": [
+    "LATAM Airlines",
+    "LATAM Cargo",
+    "LATAM Brasil",
+    "LATAM Airways",
+    "LATAM Air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Avianca",
+   "aliases": [
+    "Avianca Airlines",
+    "Avianca Cargo",
+    "Avianca Airways",
+    "Avianca Air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Copa Airlines",
+   "aliases": [
+    "Copa",
+    "Copa Airways"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aeroméxico",
+   "aliases": [
+    "Aeronaves de México"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mexicana",
+   "aliases": [
+    "Mexicana de Aviación",
+    "Mexicana Airlines",
+    "Mexicana Airways",
+    "Mexicana Air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Volaris",
+   "aliases": [
+    "Volaris Airlines",
+    "Volaris Airways",
+    "Volaris Air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aerolíneas Argentinas",
+   "tier": 3
+  },
+  {
+   "answer": "GOL",
+   "aliases": [
+    "Gol Linhas Aéreas",
+    "Gol Airlines",
+    "Gol Transportes Aéreos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Azul",
+   "aliases": [
+    "Azul Brazilian Airlines",
+    "Azul Airlines",
+    "Azul Linhas Aéreas",
+    "Azul Airways",
+    "Azul Air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Varig",
+   "aliases": [
+    "Varig Airlines",
+    "Varig Airways",
+    "Varig Air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Air Jamaica",
+   "aliases": [
+    "Air Jamaica Express"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Caribbean Airlines",
+   "aliases": [
+    "Caribbean Airways"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "WestJet",
+   "aliases": [
+    "WestJet Airlines",
+    "WestJet Encore",
+    "WestJet Airways",
+    "WestJet Air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Air Transat",
+   "aliases": [
+    "Transat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Porter",
+   "aliases": [
+    "Porter Airlines",
+    "Porter Airways",
+    "Porter Air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Canadian Airlines",
+   "aliases": [
+    "Canadian Airlines International",
+    "Canadian",
+    "Canadian Airways"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Frontier",
+   "aliases": [
+    "Frontier Airlines",
+    "Frontier Airways",
+    "Frontier Air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Allegiant",
+   "aliases": [
+    "Allegiant Air",
+    "Allegiant Airlines",
+    "Allegiant Airways"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sun Country",
+   "aliases": [
+    "Sun Country Airlines",
+    "Sun Country Airways",
+    "Sun Country Air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Continental",
+   "aliases": [
+    "Continental Airlines",
+    "Continental Express",
+    "Continental Micronesia",
+    "Continental Airways",
+    "Continental Air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Northwest",
+   "aliases": [
+    "Northwest Airlines",
+    "Northwest Orient",
+    "Northwest Airways",
+    "Northwest Air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "US Airways",
+   "aliases": [
+    "USAir"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eastern Air Lines",
+   "aliases": [
+    "Eastern",
+    "Eastern Air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Braniff",
+   "aliases": [
+    "Braniff International",
+    "Braniff International Airways",
+    "Braniff Airlines",
+    "Braniff Airways",
+    "Braniff Air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Virgin America",
+   "aliases": [
+    "Virgin America Airlines",
+    "Virgin America Airways"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "AirTran",
+   "aliases": [
+    "AirTran Airways"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "People Express",
+   "aliases": [
+    "PEOPLExpress",
+    "People Express Airlines",
+    "People Express Airways"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "FedEx",
+   "aliases": [
+    "FedEx Express",
+    "Federal Express",
+    "FedEx Air",
+    "FedEx Airlines",
+    "FedEx Airways"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "UPS Airlines",
+   "aliases": [
+    "UPS",
+    "UPS Air",
+    "United Parcel Service",
+    "UPS Air Cargo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "DHL",
+   "aliases": [
+    "DHL Aviation",
+    "DHL Air",
+    "European Air Transport",
+    "DHL Airways",
+    "DHL Air UK",
+    "DHL Airlines"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ansett",
+   "aliases": [
+    "Ansett Australia",
+    "Ansett Airlines",
+    "Ansett Airways",
+    "Ansett Air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fiji Airways",
+   "aliases": [
+    "Air Pacific",
+    "Fiji Link",
+    "Fiji Airlines"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rex",
+   "aliases": [
+    "Regional Express",
+    "Rex Airlines"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Air Arabia",
+   "aliases": [
+    "Air Arabia Abu Dhabi",
+    "Air Arabia Egypt",
+    "Air Arabia Maroc"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "flydubai",
+   "aliases": [
+    "flydubai Airlines",
+    "flydubai Airways",
+    "flydubai Air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cubana",
+   "aliases": [
+    "Cubana de Aviación",
+    "Cubana Airlines",
+    "Cubana Airways",
+    "Cubana Air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bahamasair",
+   "aliases": [
+    "Bahamasair Airlines",
+    "Bahamasair Airways"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Iberia Express",
+   "aliases": [
+    "Iberia Express Airlines",
+    "Iberia Express Airways",
+    "Iberia Express Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Air Dolomiti",
+   "tier": 4
+  },
+  {
+   "answer": "Neos",
+   "aliases": [
+    "Neos Airlines",
+    "Neos Airways",
+    "Neos Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Malév",
+   "aliases": [
+    "Malev Hungarian Airlines",
+    "Malév Airlines",
+    "Malév Airways",
+    "Malév Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Czech Airlines",
+   "aliases": [
+    "ČSA",
+    "Czech Airways",
+    "Czech Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Smartwings",
+   "aliases": [
+    "Travel Service",
+    "Smartwings Airlines",
+    "Smartwings Airways",
+    "Smartwings Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tarom",
+   "aliases": [
+    "Tarom Airlines",
+    "Tarom Airways",
+    "Tarom Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bulgaria Air",
+   "aliases": [
+    "Bulgaria Airlines",
+    "Bulgaria Airways"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Belavia",
+   "aliases": [
+    "Belavia Belarusian Airlines",
+    "Belavia Airlines",
+    "Belavia Airways",
+    "Belavia Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ukraine International Airlines",
+   "aliases": [
+    "UIA",
+    "Ukraine International",
+    "Ukraine International Airways",
+    "Ukraine International Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "S7 Airlines",
+   "aliases": [
+    "S7",
+    "Siberia Airlines",
+    "Sibir"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pobeda",
+   "aliases": [
+    "Pobeda Airlines",
+    "Pobeda Airways",
+    "Pobeda Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rossiya",
+   "aliases": [
+    "Rossiya Airlines",
+    "Rossiya Airways",
+    "Rossiya Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "UTair",
+   "aliases": [
+    "UTair Airlines",
+    "UTair Airways"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "AJet",
+   "aliases": [
+    "AnadoluJet",
+    "AJet Airlines",
+    "AJet Airways",
+    "AJet Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Corendon",
+   "aliases": [
+    "Corendon Airlines",
+    "Corendon Airways",
+    "Corendon Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "KM Malta Airlines",
+   "aliases": [
+    "KM Malta",
+    "KM Malta Airways",
+    "KM Malta Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Corsair",
+   "aliases": [
+    "Corsair International",
+    "Corsair Airlines",
+    "Corsair Airways"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "French Bee",
+   "aliases": [
+    "French Bee Airlines",
+    "French Bee Airways",
+    "French Bee Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "HOP!",
+   "aliases": [
+    "Air France Hop",
+    "HOP! Airlines",
+    "HOP! Airways",
+    "HOP! Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Air Inter",
+   "tier": 4
+  },
+  {
+   "answer": "Widerøe",
+   "aliases": [
+    "Widerøe Airlines",
+    "Widerøe Airways",
+    "Widerøe Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Braathens",
+   "aliases": [
+    "Braathens SAFE",
+    "Braathens Airlines",
+    "Braathens Airways",
+    "Braathens Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sterling",
+   "aliases": [
+    "Sterling Airlines",
+    "Sterling Airways",
+    "Sterling Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Maersk Air",
+   "aliases": [
+    "Maersk Airlines",
+    "Maersk Airways"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Adria Airways",
+   "aliases": [
+    "Adria Airlines",
+    "Adria Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "JAT",
+   "aliases": [
+    "JAT Yugoslav Airlines",
+    "Yugoslav Airlines",
+    "JAT Airlines"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Norse Atlantic",
+   "aliases": [
+    "Norse",
+    "Norse Atlantic Airways",
+    "Norse Atlantic Airlines",
+    "Norse Atlantic Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "BA CityFlyer",
+   "aliases": [
+    "CityFlyer",
+    "CityFlyer Express",
+    "BA CityFlyer Airlines",
+    "BA CityFlyer Airways",
+    "BA CityFlyer Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Titan Airways",
+   "aliases": [
+    "Titan Airlines",
+    "Titan Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Eastern Airways",
+   "aliases": [
+    "Air Kilroe"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Air UK",
+   "tier": 4
+  },
+  {
+   "answer": "Air Europe",
+   "tier": 4
+  },
+  {
+   "answer": "Britannia Airways",
+   "aliases": [
+    "Britannia",
+    "Britannia Airlines",
+    "Britannia Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "XL Airways",
+   "aliases": [
+    "XL"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Flyglobespan",
+   "aliases": [
+    "Globespan",
+    "Flyglobespan Airlines",
+    "Flyglobespan Airways",
+    "Flyglobespan Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "First Choice Airways",
+   "aliases": [
+    "First Choice Airlines",
+    "First Choice Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "CityJet",
+   "aliases": [
+    "CityJet Airlines",
+    "CityJet Airways",
+    "CityJet Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Breeze Airways",
+   "aliases": [
+    "Breeze",
+    "Breeze Airlines",
+    "Breeze Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Avelo",
+   "aliases": [
+    "Avelo Airlines",
+    "Avelo Airways",
+    "Avelo Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "SkyWest",
+   "aliases": [
+    "SkyWest Airlines",
+    "SkyWest Airways",
+    "SkyWest Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Republic Airways",
+   "aliases": [
+    "Republic Airlines",
+    "Republic",
+    "Republic Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Envoy",
+   "aliases": [
+    "Envoy Air",
+    "American Eagle",
+    "Envoy Airlines",
+    "Envoy Airways"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Horizon Air",
+   "aliases": [
+    "Horizon",
+    "Horizon Airlines",
+    "Horizon Airways"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mesa Airlines",
+   "aliases": [
+    "Mesa",
+    "Mesa Airways",
+    "Mesa Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "ExpressJet",
+   "aliases": [
+    "ExpressJet Airlines",
+    "ExpressJet Airways",
+    "ExpressJet Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Piedmont Airlines",
+   "aliases": [
+    "Piedmont",
+    "Piedmont Airways",
+    "Piedmont Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pacific Southwest Airlines",
+   "aliases": [
+    "PSA",
+    "PSA Airlines",
+    "Pacific Southwest",
+    "Pacific Southwest Airways",
+    "Pacific Southwest Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Western Airlines",
+   "aliases": [
+    "Western",
+    "Western Air Express",
+    "Western Airways"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ozark Air Lines",
+   "aliases": [
+    "Ozark",
+    "Ozark Airways",
+    "Ozark Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "National Airlines",
+   "aliases": [
+    "National Airways",
+    "National Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Air Florida",
+   "tier": 4
+  },
+  {
+   "answer": "Midway Airlines",
+   "aliases": [
+    "Midway",
+    "Midway Airways",
+    "Midway Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "ATA Airlines",
+   "aliases": [
+    "ATA",
+    "American Trans Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Aloha Airlines",
+   "aliases": [
+    "Aloha",
+    "Aloha Airways",
+    "Aloha Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "ValuJet",
+   "aliases": [
+    "ValuJet Airlines",
+    "ValuJet Airways",
+    "ValuJet Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "America West",
+   "aliases": [
+    "America West Airlines",
+    "America West Airways",
+    "America West Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Flying Tiger Line",
+   "aliases": [
+    "Flying Tigers",
+    "Flying Tiger Line Airlines",
+    "Flying Tiger Line Airways",
+    "Flying Tiger Line Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Air America",
+   "tier": 4
+  },
+  {
+   "answer": "Comair",
+   "aliases": [
+    "Comair Airlines",
+    "Comair Airways"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Atlas Air",
+   "aliases": [
+    "Atlas Airlines",
+    "Atlas Air Worldwide",
+    "Atlas Airways"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kalitta Air",
+   "aliases": [
+    "Kalitta",
+    "Kalitta Airlines",
+    "Kalitta Airways"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Polar Air Cargo",
+   "aliases": [
+    "Polar Air",
+    "Polar"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "ABX Air",
+   "aliases": [
+    "Airborne Express",
+    "ABX Airlines"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cargolux",
+   "aliases": [
+    "Cargolux Airlines",
+    "Cargolux Airlines International",
+    "Cargolux Airways",
+    "Cargolux Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lufthansa Cargo",
+   "aliases": [
+    "Lufthansa Cargo Airlines",
+    "Lufthansa Cargo Airways",
+    "Lufthansa Cargo Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Volga-Dnepr",
+   "aliases": [
+    "Volga-Dnepr Airlines",
+    "Volga-Dnepr Airways",
+    "Volga-Dnepr Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Antonov Airlines",
+   "aliases": [
+    "Antonov",
+    "Antonov Airways",
+    "Antonov Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Amazon Air",
+   "aliases": [
+    "Amazon Prime Air",
+    "Prime Air",
+    "Amazon",
+    "Amazon Airlines",
+    "Amazon Airways"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Martinair",
+   "aliases": [
+    "Martinair Holland",
+    "Martinair Cargo",
+    "Martinair Airlines",
+    "Martinair Airways"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "NetJets",
+   "aliases": [
+    "NetJets Airlines",
+    "NetJets Airways",
+    "NetJets Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Swoop",
+   "aliases": [
+    "Swoop Airlines",
+    "Swoop Airways",
+    "Swoop Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lynx Air",
+   "aliases": [
+    "Lynx Airlines",
+    "Lynx Airways"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sunwing",
+   "aliases": [
+    "Sunwing Airlines",
+    "Sunwing Airways",
+    "Sunwing Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Flair Airlines",
+   "aliases": [
+    "Flair",
+    "Flair Airways"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Canada 3000",
+   "aliases": [
+    "Canada 3000 Airlines",
+    "Canada 3000 Airways",
+    "Canada 3000 Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "CP Air",
+   "aliases": [
+    "Canadian Pacific Air Lines",
+    "Canadian Pacific"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Wardair",
+   "aliases": [
+    "Wardair Canada",
+    "Wardair Airlines",
+    "Wardair Airways"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jetsgo",
+   "aliases": [
+    "Jetsgo Airways",
+    "Jetsgo Airlines",
+    "Jetsgo Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Air Canada Rouge",
+   "aliases": [
+    "Rouge"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jazz",
+   "aliases": [
+    "Air Canada Jazz",
+    "Air Canada Express",
+    "Jazz Aviation",
+    "Jazz Airlines",
+    "Jazz Airways",
+    "Jazz Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Harbour Air",
+   "aliases": [
+    "Harbour Airlines",
+    "Harbour Airways"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "SilkAir",
+   "aliases": [
+    "SilkAir Airlines",
+    "SilkAir Airways"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cathay Dragon",
+   "aliases": [
+    "Dragonair",
+    "Cathay Dragon Airlines",
+    "Cathay Dragon Airways",
+    "Cathay Dragon Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hong Kong Airlines",
+   "aliases": [
+    "Hong Kong Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Zipair",
+   "aliases": [
+    "Zipair Tokyo",
+    "Zipair Airlines",
+    "Zipair Airways"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Skymark",
+   "aliases": [
+    "Skymark Airlines",
+    "Skymark Airways",
+    "Skymark Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jeju Air",
+   "aliases": [
+    "Jeju Airlines",
+    "Jeju Airways"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jin Air",
+   "aliases": [
+    "Jin Airlines",
+    "Jin Airways"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "T'way Air",
+   "aliases": [
+    "Tway",
+    "Trinity Airways",
+    "Trinity Air",
+    "T'way Airlines",
+    "T'way Airways"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Air Busan",
+   "tier": 4
+  },
+  {
+   "answer": "Air Seoul",
+   "tier": 4
+  },
+  {
+   "answer": "Air Premia",
+   "tier": 4
+  },
+  {
+   "answer": "Starlux",
+   "aliases": [
+    "Starlux Airlines",
+    "Starlux Airways",
+    "Starlux Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Xiamen Airlines",
+   "aliases": [
+    "XiamenAir",
+    "Xiamen Airways"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sichuan Airlines",
+   "aliases": [
+    "Sichuan Airways",
+    "Sichuan Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Shenzhen Airlines",
+   "aliases": [
+    "Shenzhen Airways",
+    "Shenzhen Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Spring Airlines",
+   "aliases": [
+    "Spring Airways",
+    "Spring Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Shanghai Airlines",
+   "aliases": [
+    "Shanghai Airways",
+    "Shanghai Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Air Macau",
+   "tier": 4
+  },
+  {
+   "answer": "Bangkok Airways",
+   "aliases": [
+    "Bangkok Air",
+    "Bangkok Airlines"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nok Air",
+   "aliases": [
+    "Nok Airlines",
+    "Nok Airways"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Thai Smile",
+   "aliases": [
+    "Thai Smile Airlines",
+    "Thai Smile Airways",
+    "Thai Smile Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bamboo Airways",
+   "aliases": [
+    "Bamboo Airlines",
+    "Bamboo Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Firefly",
+   "aliases": [
+    "Firefly Airlines",
+    "Firefly Airways",
+    "Firefly Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Batik Air",
+   "aliases": [
+    "Batik Air Malaysia",
+    "Malindo Air",
+    "Malindo",
+    "Batik Airlines",
+    "Batik Airways"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Citilink",
+   "aliases": [
+    "Citilink Airlines",
+    "Citilink Airways",
+    "Citilink Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Royal Brunei",
+   "aliases": [
+    "Royal Brunei Airlines",
+    "Royal Brunei Airways",
+    "Royal Brunei Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Biman Bangladesh",
+   "aliases": [
+    "Biman",
+    "Biman Bangladesh Airlines",
+    "Biman Bangladesh Airways",
+    "Biman Bangladesh Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "SriLankan Airlines",
+   "aliases": [
+    "SriLankan",
+    "Air Lanka",
+    "SriLankan Airways",
+    "SriLankan Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "PIA",
+   "aliases": [
+    "Pakistan International Airlines",
+    "Pakistan International",
+    "PIA Airlines"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Akasa Air",
+   "aliases": [
+    "Akasa",
+    "Akasa Airlines",
+    "Akasa Airways"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Air India Express",
+   "aliases": [
+    "AirAsia India",
+    "AIX Connect",
+    "Air India Express Connect"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Go First",
+   "aliases": [
+    "GoAir",
+    "Go First Air",
+    "Go First Airlines",
+    "Go First Airways"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Air Deccan",
+   "tier": 4
+  },
+  {
+   "answer": "Indian Airlines",
+   "aliases": [
+    "Indian Airways",
+    "Indian Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Druk Air",
+   "aliases": [
+    "Royal Bhutan Airlines",
+    "Druk Airlines",
+    "Druk Airways"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nepal Airlines",
+   "aliases": [
+    "Royal Nepal Airlines",
+    "Nepal Airways",
+    "Nepal Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Air Astana",
+   "aliases": [
+    "Astana"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Uzbekistan Airways",
+   "aliases": [
+    "Uzbekistan Airlines",
+    "Uzbekistan Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Azerbaijan Airlines",
+   "aliases": [
+    "AZAL",
+    "Azerbaijan Airways",
+    "Azerbaijan Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jazeera Airways",
+   "aliases": [
+    "Jazeera Airlines",
+    "Jazeera Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "SalamAir",
+   "aliases": [
+    "SalamAir Airlines",
+    "SalamAir Airways"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "flynas",
+   "aliases": [
+    "flynas Air",
+    "flynas Airlines",
+    "flynas Airways"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "flyadeal",
+   "aliases": [
+    "flyadeal Airlines",
+    "flyadeal Airways",
+    "flyadeal Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Riyadh Air",
+   "aliases": [
+    "Riyadh Airlines",
+    "Riyadh Airways"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Iran Air",
+   "aliases": [
+    "Iran Airlines",
+    "Iran Airways"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mahan Air",
+   "aliases": [
+    "Mahan Airlines",
+    "Mahan Airways"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Iraqi Airways",
+   "aliases": [
+    "Iraqi Airlines",
+    "Iraqi Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Syrian Air",
+   "aliases": [
+    "Syrian Airlines",
+    "Syrian Airways"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tunisair",
+   "aliases": [
+    "Tunisair Airlines",
+    "Tunisair Airways"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Air Algérie",
+   "tier": 4
+  },
+  {
+   "answer": "Mango",
+   "aliases": [
+    "Mango Airlines",
+    "Mango Airways",
+    "Mango Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kulula",
+   "aliases": [
+    "Kulula.com",
+    "Kulula Airlines",
+    "Kulula Airways",
+    "Kulula Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "FlySafair",
+   "aliases": [
+    "FlySafair Airlines",
+    "FlySafair Airways"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Airlink",
+   "tier": 4
+  },
+  {
+   "answer": "RwandAir",
+   "aliases": [
+    "RwandAir Airlines",
+    "RwandAir Airways"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Air Tanzania",
+   "tier": 4
+  },
+  {
+   "answer": "Uganda Airlines",
+   "aliases": [
+    "Uganda Airways",
+    "Uganda Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Air Seychelles",
+   "tier": 4
+  },
+  {
+   "answer": "Air Namibia",
+   "tier": 4
+  },
+  {
+   "answer": "Air Zimbabwe",
+   "aliases": [
+    "Air Zim"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Arik Air",
+   "aliases": [
+    "Arik Airlines",
+    "Arik Airways"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Air Peace",
+   "tier": 4
+  },
+  {
+   "answer": "Nigeria Airways",
+   "aliases": [
+    "Nigeria Airlines",
+    "Nigeria Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "TAAG Angola",
+   "aliases": [
+    "TAAG",
+    "TAAG Angola Airlines",
+    "TAAG Angola Airways",
+    "TAAG Angola Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fastjet",
+   "aliases": [
+    "Fastjet Airlines",
+    "Fastjet Airways",
+    "Fastjet Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Air Afrique",
+   "tier": 4
+  },
+  {
+   "answer": "Bonza",
+   "aliases": [
+    "Bonza Airlines",
+    "Bonza Airways",
+    "Bonza Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Australian Airlines",
+   "aliases": [
+    "Trans Australia Airlines",
+    "TAA",
+    "Australian Airways",
+    "Australian Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tigerair Australia",
+   "aliases": [
+    "Tigerair Australia Airlines",
+    "Tigerair Australia Airways"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Air Niugini",
+   "tier": 4
+  },
+  {
+   "answer": "Air Vanuatu",
+   "tier": 4
+  },
+  {
+   "answer": "Air Tahiti Nui",
+   "tier": 4
+  },
+  {
+   "answer": "Aircalin",
+   "aliases": [
+    "Air Calédonie International"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "QantasLink",
+   "aliases": [
+    "QantasLink Airlines",
+    "QantasLink Airways",
+    "QantasLink Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "LAN",
+   "aliases": [
+    "LAN Airlines",
+    "LAN Chile"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "TAM",
+   "aliases": [
+    "TAM Airlines",
+    "TAM Linhas Aéreas"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Interjet",
+   "aliases": [
+    "Interjet Airlines",
+    "Interjet Airways",
+    "Interjet Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Viva Aerobus",
+   "aliases": [
+    "Viva Aerobus Airlines",
+    "Viva Aerobus Airways",
+    "Viva Aerobus Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "VASP",
+   "aliases": [
+    "VASP Airlines",
+    "VASP Airways",
+    "VASP Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Transbrasil",
+   "aliases": [
+    "Transbrasil Airlines",
+    "Transbrasil Airways",
+    "Transbrasil Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Flybondi",
+   "aliases": [
+    "Flybondi Airlines",
+    "Flybondi Airways",
+    "Flybondi Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "JetSMART",
+   "aliases": [
+    "JetSMART Airways",
+    "JetSMART Airlines",
+    "JetSMART Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sky Airline",
+   "tier": 4
+  },
+  {
+   "answer": "Viva Air",
+   "aliases": [
+    "Viva Air Colombia",
+    "Viva Airlines",
+    "Viva Airways"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Conviasa",
+   "aliases": [
+    "Conviasa Airlines",
+    "Conviasa Airways",
+    "Conviasa Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "BWIA",
+   "aliases": [
+    "British West Indian Airways",
+    "BWIA West Indies Airways",
+    "BWIA Airlines",
+    "BWIA Airways",
+    "BWIA Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "LIAT",
+   "aliases": [
+    "Leeward Islands Air Transport",
+    "LIAT Airlines",
+    "LIAT Airways",
+    "LIAT Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cayman Airways",
+   "aliases": [
+    "Cayman Airlines",
+    "Cayman Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lauda Air",
+   "aliases": [
+    "Lauda",
+    "Laudamotion",
+    "Lauda Europe",
+    "Lauda Airlines",
+    "Lauda Airways"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Level",
+   "aliases": [
+    "Level Europe",
+    "Fly Level",
+    "Level Airlines",
+    "Level Airways",
+    "Level Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Edelweiss Air",
+   "aliases": [
+    "Edelweiss",
+    "Edelweiss Airlines",
+    "Edelweiss Airways"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "LTU",
+   "aliases": [
+    "LTU International",
+    "LTU Airlines"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Interflug",
+   "aliases": [
+    "Interflug Airlines",
+    "Interflug Airways",
+    "Interflug Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Binter Canarias",
+   "aliases": [
+    "Binter",
+    "Binter Canarias Airlines",
+    "Binter Canarias Airways",
+    "Binter Canarias Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Spanair",
+   "aliases": [
+    "Spanair Airlines",
+    "Spanair Airways"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Azores Airlines",
+   "aliases": [
+    "SATA",
+    "SATA Internacional",
+    "SATA Air Açores",
+    "Azores Airways",
+    "Azores Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Transaero",
+   "aliases": [
+    "Transaero Airlines",
+    "Transaero Airways",
+    "Transaero Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "TACA",
+   "aliases": [
+    "TACA Airlines",
+    "Grupo TACA",
+    "TACA Airways",
+    "TACA Air"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Air One",
+   "tier": 5
+  },
+  {
+   "answer": "Meridiana",
+   "aliases": [
+    "Air Italy",
+    "Meridiana fly",
+    "Alisarda",
+    "Meridiana Airlines",
+    "Meridiana Airways",
+    "Meridiana Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Air Moldova",
+   "tier": 5
+  },
+  {
+   "answer": "Ural Airlines",
+   "aliases": [
+    "Ural Airways",
+    "Ural Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Air Corsica",
+   "tier": 5
+  },
+  {
+   "answer": "La Compagnie",
+   "aliases": [
+    "La Compagnie Airlines",
+    "La Compagnie Airways",
+    "La Compagnie Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "UTA",
+   "aliases": [
+    "Union de Transports Aériens",
+    "UTA Airlines"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aigle Azur",
+   "aliases": [
+    "Aigle Azur Airlines",
+    "Aigle Azur Airways",
+    "Aigle Azur Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cimber",
+   "aliases": [
+    "Cimber Sterling",
+    "Cimber Airways",
+    "Cimber Airlines",
+    "Cimber Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Atlantic Airways",
+   "aliases": [
+    "Atlantic Airlines",
+    "Atlantic Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Air Greenland",
+   "tier": 5
+  },
+  {
+   "answer": "Estonian Air",
+   "aliases": [
+    "Estonian Airlines",
+    "Estonian Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nordica",
+   "aliases": [
+    "Nordica Airlines",
+    "Nordica Airways",
+    "Nordica Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "flyLAL",
+   "aliases": [
+    "flyLAL Airlines",
+    "flyLAL Air",
+    "flyLAL Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Montenegro Airlines",
+   "aliases": [
+    "Montenegro Airways",
+    "Montenegro Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Air Lituanica",
+   "aliases": [
+    "Lituanica"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "airBaltic Training",
+   "tier": 5
+  },
+  {
+   "answer": "Blue Air",
+   "aliases": [
+    "Blue Air Romania",
+    "Blue Airlines",
+    "Blue Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bees Airlines",
+   "aliases": [
+    "Bees",
+    "Bees Airways",
+    "Bees Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Air Albania",
+   "tier": 5
+  },
+  {
+   "answer": "Smartlynx",
+   "aliases": [
+    "SmartLynx Airlines",
+    "Smartlynx Airways",
+    "Smartlynx Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Braathens Regional",
+   "aliases": [
+    "BRA",
+    "Braathens Regional Airlines",
+    "Braathens Regional Aviation",
+    "Malmö Aviation",
+    "Braathens Regional Airways",
+    "Braathens Regional Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Isles of Scilly Skybus",
+   "aliases": [
+    "Skybus",
+    "Scillonian Skybus",
+    "Isles of Scilly Skybus Airlines",
+    "Isles of Scilly Skybus Airways",
+    "Isles of Scilly Skybus Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hebridean Air Services",
+   "aliases": [
+    "Hebridean Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Blue Islands",
+   "aliases": [
+    "Blue Islands Airlines",
+    "Blue Islands Airways",
+    "Blue Islands Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Court Line",
+   "aliases": [
+    "Court Line Aviation",
+    "Court Line Airlines",
+    "Court Line Airways",
+    "Court Line Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Excel Airways",
+   "aliases": [
+    "Sabre Airways",
+    "Excel Airlines",
+    "Excel Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Astraeus",
+   "aliases": [
+    "Astraeus Airlines",
+    "Astraeus Airways",
+    "Astraeus Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zoom Airlines",
+   "aliases": [
+    "Zoom Airways",
+    "Zoom Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "MyTravel Airways",
+   "aliases": [
+    "Airtours",
+    "Airtours International",
+    "MyTravel Airlines",
+    "MyTravel Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Air 2000",
+   "tier": 5
+  },
+  {
+   "answer": "KLM UK",
+   "aliases": [
+    "KLM UK Airlines",
+    "KLM UK Airways",
+    "KLM UK Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "BA Connect",
+   "aliases": [
+    "BA Connect Airlines",
+    "BA Connect Airways",
+    "BA Connect Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Air Southwest",
+   "tier": 5
+  },
+  {
+   "answer": "Scot Airways",
+   "aliases": [
+    "Scot Airlines",
+    "Scot Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Highland Airways",
+   "aliases": [
+    "Highland Airlines",
+    "Highland Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aer Arann",
+   "tier": 5
+  },
+  {
+   "answer": "Stobart Air",
+   "aliases": [
+    "Stobart Airlines",
+    "Stobart Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Emerald Airlines",
+   "aliases": [
+    "Emerald Airways",
+    "Emerald Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Global Airlines",
+   "aliases": [
+    "Global Airways",
+    "Global Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Endeavor Air",
+   "aliases": [
+    "Endeavor",
+    "Endeavor Airlines",
+    "Endeavor Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cape Air",
+   "aliases": [
+    "Cape Airlines",
+    "Cape Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Contour Airlines",
+   "aliases": [
+    "Contour",
+    "Contour Airways",
+    "Contour Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Silver Airways",
+   "aliases": [
+    "Silver Airlines",
+    "Silver Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Air Wisconsin",
+   "tier": 5
+  },
+  {
+   "answer": "Reno Air",
+   "aliases": [
+    "Reno Airlines",
+    "Reno Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kiwi International",
+   "aliases": [
+    "Kiwi International Air Lines",
+    "Kiwi International Airways",
+    "Kiwi International Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vanguard Airlines",
+   "aliases": [
+    "Vanguard Airways",
+    "Vanguard Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Independence Air",
+   "aliases": [
+    "Independence Airlines",
+    "Independence Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tower Air",
+   "aliases": [
+    "Tower Airlines",
+    "Tower Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Midwest Airlines",
+   "aliases": [
+    "Midwest Express",
+    "Midwest Airways",
+    "Midwest Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Trump Shuttle",
+   "aliases": [
+    "Trump Airlines",
+    "Trump Shuttle Airlines",
+    "Trump Shuttle Airways",
+    "Trump Shuttle Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Song",
+   "aliases": [
+    "Song Airlines",
+    "Song Airways",
+    "Song Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ted",
+   "aliases": [
+    "Ted Airlines",
+    "Ted Airways",
+    "Ted Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Southern Airways",
+   "aliases": [
+    "Southern Airways Express",
+    "Southern Airlines"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "North Central Airlines",
+   "aliases": [
+    "North Central Airways",
+    "North Central Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Texas International",
+   "aliases": [
+    "Texas International Airlines",
+    "Texas International Airways",
+    "Texas International Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hughes Airwest",
+   "aliases": [
+    "Air West",
+    "Hughes Airwest Airlines",
+    "Hughes Airwest Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mohawk Airlines",
+   "aliases": [
+    "Mohawk",
+    "Mohawk Airways",
+    "Mohawk Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Allegheny Airlines",
+   "aliases": [
+    "Allegheny",
+    "Allegheny Airways",
+    "Allegheny Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Capital Airlines",
+   "aliases": [
+    "Capital Airways",
+    "Capital Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Northeast Airlines",
+   "aliases": [
+    "Northeast Airways",
+    "Northeast Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ravn Alaska",
+   "aliases": [
+    "Ravn",
+    "Ravn Alaska Airlines",
+    "Ravn Alaska Airways",
+    "Ravn Alaska Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "PenAir",
+   "aliases": [
+    "PenAir Airlines",
+    "PenAir Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Era Alaska",
+   "aliases": [
+    "Era Aviation",
+    "Era Alaska Airlines",
+    "Era Alaska Airways",
+    "Era Alaska Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wien Air Alaska",
+   "aliases": [
+    "Wien"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Reeve Aleutian",
+   "aliases": [
+    "Reeve Aleutian Airways",
+    "Reeve Aleutian Airlines",
+    "Reeve Aleutian Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Amerijet",
+   "aliases": [
+    "Amerijet Airlines",
+    "Amerijet Airways",
+    "Amerijet Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Western Global",
+   "aliases": [
+    "Western Global Airlines",
+    "Western Global Airways",
+    "Western Global Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "AirBridgeCargo",
+   "tier": 5
+  },
+  {
+   "answer": "Cathay Cargo",
+   "aliases": [
+    "Cathay Cargo Airlines",
+    "Cathay Cargo Airways",
+    "Cathay Cargo Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nippon Cargo Airlines",
+   "aliases": [
+    "Nippon Cargo Airways",
+    "Nippon Cargo Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "China Cargo Airlines",
+   "aliases": [
+    "China Cargo Airways",
+    "China Cargo Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SF Airlines",
+   "tier": 5
+  },
+  {
+   "answer": "Air Hong Kong",
+   "tier": 5
+  },
+  {
+   "answer": "Silk Way",
+   "aliases": [
+    "Silk Way Airlines",
+    "Silk Way West",
+    "Silk Way Airways",
+    "Silk Way Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "MNG Airlines",
+   "tier": 5
+  },
+  {
+   "answer": "ASL Airlines",
+   "aliases": [
+    "Air Contractors",
+    "ASL Airlines Ireland",
+    "ASL Airlines France",
+    "Europe Airpost"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "West Atlantic",
+   "aliases": [
+    "West Atlantic Airlines",
+    "West Atlantic Airways",
+    "West Atlantic Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Evergreen International",
+   "aliases": [
+    "Evergreen International Airlines",
+    "Evergreen",
+    "Evergreen International Airways",
+    "Evergreen International Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Southern Air",
+   "tier": 5
+  },
+  {
+   "answer": "Kitty Hawk",
+   "aliases": [
+    "Kitty Hawk Aircargo",
+    "Kitty Hawk Airlines",
+    "Kitty Hawk Airways",
+    "Kitty Hawk Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Flexjet",
+   "aliases": [
+    "Flexjet Airlines",
+    "Flexjet Airways",
+    "Flexjet Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "VistaJet",
+   "aliases": [
+    "VistaJet Air",
+    "VistaJet Airlines",
+    "VistaJet Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "JSX",
+   "aliases": [
+    "JSX Airlines"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wheels Up",
+   "aliases": [
+    "Wheels Up Airlines",
+    "Wheels Up Airways",
+    "Wheels Up Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pacific Western",
+   "aliases": [
+    "Pacific Western Airlines",
+    "PWA",
+    "Pacific Western Airways",
+    "Pacific Western Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Canadian North",
+   "aliases": [
+    "Canadian North Airlines",
+    "Canadian North Airways",
+    "Canadian North Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "First Air",
+   "aliases": [
+    "First Airlines",
+    "First Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Air North",
+   "tier": 5
+  },
+  {
+   "answer": "Air Inuit",
+   "tier": 5
+  },
+  {
+   "answer": "PAL Airlines",
+   "aliases": [
+    "Provincial Airlines"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Calm Air",
+   "aliases": [
+    "Calm Airlines",
+    "Calm Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pacific Coastal",
+   "aliases": [
+    "Pacific Coastal Airlines",
+    "Pacific Coastal Airways",
+    "Pacific Coastal Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Central Mountain Air",
+   "aliases": [
+    "Central Mountain Airlines",
+    "Central Mountain Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spring Japan",
+   "aliases": [
+    "Spring Japan Airlines",
+    "Spring Japan Airways",
+    "Spring Japan Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jetstar Japan",
+   "aliases": [
+    "Jetstar Japan Airlines",
+    "Jetstar Japan Airways",
+    "Jetstar Japan Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eastar Jet",
+   "aliases": [
+    "Eastar Jet Airlines",
+    "Eastar Jet Airways",
+    "Eastar Jet Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mandarin Airlines",
+   "aliases": [
+    "Mandarin Airways",
+    "Mandarin Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Juneyao Air",
+   "aliases": [
+    "Juneyao Airlines",
+    "Juneyao Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shandong Airlines",
+   "aliases": [
+    "Shandong Airways",
+    "Shandong Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tigerair Taiwan",
+   "aliases": [
+    "Tigerair Taiwan Airlines",
+    "Tigerair Taiwan Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Thai Lion Air",
+   "aliases": [
+    "Thai Lion Airlines",
+    "Thai Lion Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "US-Bangla",
+   "aliases": [
+    "US-Bangla Airways",
+    "US-Bangla Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Airblue",
+   "tier": 5
+  },
+  {
+   "answer": "JetLite",
+   "aliases": [
+    "JetLite Airlines",
+    "JetLite Airways",
+    "JetLite Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Air Sahara",
+   "aliases": [
+    "Sahara Airlines"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bhutan Airlines",
+   "aliases": [
+    "Bhutan Airways",
+    "Bhutan Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Buddha Air",
+   "aliases": [
+    "Buddha Airlines",
+    "Buddha Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Myanmar Airways International",
+   "tier": 5
+  },
+  {
+   "answer": "Lao Airlines",
+   "aliases": [
+    "Lao Airways",
+    "Lao Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cambodia Angkor Air",
+   "aliases": [
+    "Air Cambodia",
+    "Cambodia Angkor Airlines",
+    "Cambodia Angkor Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "MIAT",
+   "aliases": [
+    "MIAT Mongolian Airlines",
+    "Mongolian Airlines",
+    "MIAT Airlines",
+    "MIAT Airways",
+    "MIAT Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Georgian Airways",
+   "aliases": [
+    "Georgian Airlines",
+    "Georgian Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yemenia",
+   "aliases": [
+    "Yemen Airways",
+    "Yemenia Airlines",
+    "Yemenia Airways",
+    "Yemenia Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Israir",
+   "aliases": [
+    "Israir Airlines",
+    "Israir Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Arkia",
+   "aliases": [
+    "Arkia Airlines",
+    "Arkia Airways",
+    "Arkia Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nile Air",
+   "aliases": [
+    "Nile Airlines",
+    "Nile Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Libyan Airlines",
+   "aliases": [
+    "Libyan Arab Airlines",
+    "Libyan Airways",
+    "Libyan Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Afriqiyah",
+   "aliases": [
+    "Afriqiyah Airlines",
+    "Afriqiyah Airways",
+    "Afriqiyah Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lift",
+   "aliases": [
+    "Lift Airline",
+    "Lift Airlines",
+    "Lift Airways",
+    "Lift Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Air Madagascar",
+   "aliases": [
+    "Madagascar Airlines"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Air Botswana",
+   "tier": 5
+  },
+  {
+   "answer": "Ibom Air",
+   "aliases": [
+    "Ibom Airlines",
+    "Ibom Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "ASKY",
+   "aliases": [
+    "ASKY Airlines",
+    "ASKY Airways",
+    "ASKY Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Air Côte d'Ivoire",
+   "aliases": [
+    "Air Ivoire"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Air Sénégal",
+   "tier": 5
+  },
+  {
+   "answer": "LAM Mozambique",
+   "aliases": [
+    "LAM",
+    "LAM Mozambique Airlines",
+    "LAM Mozambique Airways",
+    "LAM Mozambique Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Precision Air",
+   "aliases": [
+    "Precision Airlines",
+    "Precision Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ghana Airways",
+   "aliases": [
+    "Ghana Airlines",
+    "Ghana Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cameroon Airlines",
+   "aliases": [
+    "Cameroon Airways",
+    "Cameroon Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Air Malawi",
+   "tier": 5
+  },
+  {
+   "answer": "Zambia Airways",
+   "aliases": [
+    "Zambia Airlines",
+    "Zambia Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "East-West Airlines",
+   "aliases": [
+    "East West",
+    "East-West Airways",
+    "East-West Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Compass Airlines",
+   "aliases": [
+    "Compass Airways",
+    "Compass Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Impulse Airlines",
+   "aliases": [
+    "Impulse Airways",
+    "Impulse Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Solomon Airlines",
+   "aliases": [
+    "Solomon Airways",
+    "Solomon Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Air Tahiti",
+   "tier": 5
+  },
+  {
+   "answer": "Air Rarotonga",
+   "tier": 5
+  },
+  {
+   "answer": "Nauru Airlines",
+   "aliases": [
+    "Our Airline",
+    "Air Nauru",
+    "Nauru Airways",
+    "Nauru Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Samoa Airways",
+   "aliases": [
+    "Air Samoa",
+    "Samoa Airlines",
+    "Samoa Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Polynesian Airlines",
+   "aliases": [
+    "Polynesian Airways",
+    "Polynesian Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sounds Air",
+   "aliases": [
+    "Sounds Airlines",
+    "Sounds Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Air Chathams",
+   "tier": 5
+  },
+  {
+   "answer": "Alliance Airlines",
+   "aliases": [
+    "Alliance Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Air Kiribati",
+   "tier": 5
+  },
+  {
+   "answer": "Air Austral",
+   "tier": 5
+  },
+  {
+   "answer": "Air Caraïbes",
+   "tier": 5
+  },
+  {
+   "answer": "Aeroméxico Connect",
+   "tier": 5
+  },
+  {
+   "answer": "Magnicharters",
+   "aliases": [
+    "Magnicharters Airlines",
+    "Magnicharters Airways",
+    "Magnicharters Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Austral",
+   "aliases": [
+    "Austral Líneas Aéreas",
+    "Austral Airlines",
+    "Austral Airways",
+    "Austral Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "LADE",
+   "aliases": [
+    "LADE Airlines",
+    "LADE Airways",
+    "LADE Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Satena",
+   "aliases": [
+    "Satena Airlines",
+    "Satena Airways",
+    "Satena Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wingo",
+   "aliases": [
+    "Wingo Airlines",
+    "Wingo Airways",
+    "Wingo Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Laser Airlines",
+   "aliases": [
+    "Laser",
+    "Laser Airways",
+    "Laser Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Avior",
+   "aliases": [
+    "Avior Airlines",
+    "Avior Airways",
+    "Avior Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aeropostal",
+   "tier": 5
+  },
+  {
+   "answer": "BoA",
+   "aliases": [
+    "Boliviana de Aviación",
+    "BoA Airlines",
+    "BoA Airways",
+    "BoA Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lloyd Aéreo Boliviano",
+   "aliases": [
+    "LAB",
+    "Lloyd Aéreo Boliviano Airlines",
+    "Lloyd Aéreo Boliviano Airways",
+    "Lloyd Aéreo Boliviano Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Amaszonas",
+   "aliases": [
+    "Amaszonas Airlines",
+    "Amaszonas Airways",
+    "Amaszonas Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Star Perú",
+   "aliases": [
+    "Star Perú Airlines",
+    "Star Perú Airways",
+    "Star Perú Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Faucett",
+   "aliases": [
+    "Faucett Perú",
+    "Faucett Airlines",
+    "Faucett Airways",
+    "Faucett Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ecuatoriana",
+   "aliases": [
+    "Ecuatoriana Airlines",
+    "Ecuatoriana Airways",
+    "Ecuatoriana Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "TAME",
+   "aliases": [
+    "TAME Ecuador",
+    "TAME Airlines",
+    "TAME Airways",
+    "TAME Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aerogal",
+   "tier": 5
+  },
+  {
+   "answer": "interCaribbean",
+   "aliases": [
+    "Air Turks and Caicos",
+    "InterCaribbean Airways",
+    "interCaribbean Airlines",
+    "interCaribbean Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Winair",
+   "aliases": [
+    "Winair Airlines",
+    "Winair Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Arajet",
+   "aliases": [
+    "Arajet Airlines",
+    "Arajet Airways",
+    "Arajet Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Surinam Airways",
+   "aliases": [
+    "Surinam Airlines",
+    "Surinam Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aruba Airlines",
+   "aliases": [
+    "Aruba Airways",
+    "Aruba Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Insel Air",
+   "aliases": [
+    "Insel Airlines",
+    "Insel Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aeroitalia",
+   "tier": 5
+  },
+  {
+   "answer": "Marabu",
+   "aliases": [
+    "Marabu Airlines",
+    "Marabu Airways",
+    "Marabu Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Discover Airlines",
+   "aliases": [
+    "Discover",
+    "Discover Airways",
+    "Discover Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lufthansa City Airlines",
+   "aliases": [
+    "Lufthansa City",
+    "Lufthansa City Airways",
+    "Lufthansa City Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fly91",
+   "aliases": [
+    "Fly91 Airlines",
+    "Fly91 Airways",
+    "Fly91 Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Parata Air",
+   "aliases": [
+    "Fly Gangwon",
+    "Parata Airlines",
+    "Parata Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jambojet",
+   "aliases": [
+    "Jambojet Airlines",
+    "Jambojet Airways",
+    "Jambojet Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aquila Airways",
+   "aliases": [
+    "Aquila Airlines",
+    "Aquila Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "British Eagle",
+   "aliases": [
+    "British Eagle International Airlines",
+    "British Eagle Airlines",
+    "British Eagle Airways",
+    "British Eagle Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "British United Airways",
+   "aliases": [
+    "BUA",
+    "British United Airlines",
+    "British United Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Caledonian Airways",
+   "aliases": [
+    "British Airtours",
+    "Caledonian Airlines",
+    "Caledonian Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Manx Airlines",
+   "aliases": [
+    "Manx Airways",
+    "Manx Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cambrian Airways",
+   "aliases": [
+    "Cambrian Airlines",
+    "Cambrian Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Silver City Airways",
+   "aliases": [
+    "Silver City Airlines",
+    "Silver City Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Railway Air Services",
+   "tier": 5
+  },
+  {
+   "answer": "Aircraft Transport and Travel",
+   "tier": 5
+  },
+  {
+   "answer": "Instone Air Line",
+   "aliases": [
+    "Instone"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Handley Page Transport",
+   "aliases": [
+    "Handley Page Transport Airlines",
+    "Handley Page Transport Airways",
+    "Handley Page Transport Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Daimler Airway",
+   "aliases": [
+    "Daimler Airway Airlines",
+    "Daimler Airway Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Channel Airways",
+   "aliases": [
+    "Channel Airlines",
+    "Channel Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Invicta International Airlines",
+   "aliases": [
+    "Invicta",
+    "Invicta International Airways",
+    "Invicta International Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Brymon Airways",
+   "aliases": [
+    "Brymon",
+    "Brymon Airlines",
+    "Brymon Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Debonair",
+   "aliases": [
+    "Debonair Airways",
+    "Debonair Airlines"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Silverjet",
+   "aliases": [
+    "Silverjet Airlines",
+    "Silverjet Airways",
+    "Silverjet Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "flybmi",
+   "aliases": [
+    "bmi regional",
+    "flybmi Airlines",
+    "flybmi Airways",
+    "flybmi Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "BA Euroflyer",
+   "aliases": [
+    "BA Euroflyer Airlines",
+    "BA Euroflyer Airways",
+    "BA Euroflyer Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Malta Air",
+   "aliases": [
+    "Malta Airlines",
+    "Malta Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "BKS Air Transport",
+   "aliases": [
+    "BKS"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Air Anglia",
+   "tier": 5
+  },
+  {
+   "answer": "British Island Airways",
+   "aliases": [
+    "British Island Airlines",
+    "British Island Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Air Wales",
+   "tier": 5
+  },
+  {
+   "answer": "EuroManx",
+   "aliases": [
+    "EuroManx Airlines",
+    "EuroManx Airways",
+    "EuroManx Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Air Atlantique",
+   "tier": 5
+  },
+  {
+   "answer": "Niki",
+   "aliases": [
+    "Flyniki",
+    "Niki Airlines",
+    "Niki Airways",
+    "Niki Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Helvetic Airways",
+   "aliases": [
+    "Helvetic",
+    "Helvetic Airlines",
+    "Helvetic Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Crossair",
+   "aliases": [
+    "Crossair Airlines",
+    "Crossair Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hapag-Lloyd Express",
+   "aliases": [
+    "HLX",
+    "Hapag-Lloyd Express Airlines",
+    "Hapag-Lloyd Express Airways",
+    "Hapag-Lloyd Express Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hapag-Lloyd Flug",
+   "aliases": [
+    "Hapagfly",
+    "Hapag-Lloyd Flug Airlines",
+    "Hapag-Lloyd Flug Airways",
+    "Hapag-Lloyd Flug Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "dba",
+   "aliases": [
+    "Deutsche BA",
+    "dba Airlines",
+    "dba Airways",
+    "dba Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Germania",
+   "aliases": [
+    "Germania Airlines",
+    "Germania Airways",
+    "Germania Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Air Liberté",
+   "tier": 5
+  },
+  {
+   "answer": "AOM French Airlines",
+   "aliases": [
+    "AOM",
+    "Air Outre Mer",
+    "AOM French Airways",
+    "AOM French Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Air Lib",
+   "tier": 5
+  },
+  {
+   "answer": "Air Littoral",
+   "tier": 5
+  },
+  {
+   "answer": "Brit Air",
+   "aliases": [
+    "Brit Airlines",
+    "Brit Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "ArkeFly",
+   "aliases": [
+    "ArkeFly Airlines",
+    "ArkeFly Airways",
+    "ArkeFly Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "VLM Airlines",
+   "aliases": [
+    "VLM"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Air Belgium",
+   "tier": 5
+  },
+  {
+   "answer": "TUI fly Belgium",
+   "aliases": [
+    "Jetairfly",
+    "TUI fly Belgium Airlines",
+    "TUI fly Belgium Airways",
+    "TUI fly Belgium Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Air Nostrum",
+   "tier": 5
+  },
+  {
+   "answer": "Iberojet",
+   "aliases": [
+    "Iberojet Airlines",
+    "Iberojet Airways",
+    "Iberojet Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Evelop",
+   "aliases": [
+    "Evelop Airlines",
+    "Evelop Airways",
+    "Evelop Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Plus Ultra",
+   "aliases": [
+    "Plus Ultra Líneas Aéreas",
+    "Plus Ultra Airlines",
+    "Plus Ultra Airways",
+    "Plus Ultra Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "World2Fly",
+   "aliases": [
+    "World2Fly Airlines",
+    "World2Fly Airways",
+    "World2Fly Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wamos Air",
+   "aliases": [
+    "Wamos",
+    "Pullmantur Air",
+    "Wamos Airlines",
+    "Wamos Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Air Madrid",
+   "tier": 5
+  },
+  {
+   "answer": "Clickair",
+   "aliases": [
+    "Clickair Airlines",
+    "Clickair Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hi Fly",
+   "aliases": [
+    "Hi Fly Airlines",
+    "Hi Fly Airways",
+    "Hi Fly Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "euroAtlantic Airways",
+   "aliases": [
+    "euroAtlantic",
+    "euroAtlantic Airlines",
+    "euroAtlantic Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Blue Panorama",
+   "aliases": [
+    "Blue Panorama Airlines",
+    "Blue Panorama Airways",
+    "Blue Panorama Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sky Express",
+   "aliases": [
+    "Sky Express Airlines",
+    "Sky Express Airways",
+    "Sky Express Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ellinair",
+   "aliases": [
+    "Ellinair Airlines",
+    "Ellinair Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cobalt",
+   "aliases": [
+    "Cobalt Air",
+    "Cobalt Airlines",
+    "Cobalt Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eurocypria",
+   "aliases": [
+    "Eurocypria Airlines",
+    "Eurocypria Airways",
+    "Eurocypria Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "TUS Airways",
+   "aliases": [
+    "TUS",
+    "TUS Airlines"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Air Montenegro",
+   "tier": 5
+  },
+  {
+   "answer": "B&H Airlines",
+   "aliases": [
+    "B&H",
+    "BH Airlines",
+    "Air Bosna",
+    "B&H Airways",
+    "B&H Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "MAT Macedonian Airlines",
+   "aliases": [
+    "MAT",
+    "Macedonian Airlines",
+    "MAT Macedonian Airways",
+    "MAT Macedonian Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Albanian Airlines",
+   "aliases": [
+    "Albanian Airways",
+    "Albanian Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Balkan Bulgarian Airlines",
+   "aliases": [
+    "Balkan",
+    "Balkan Airlines",
+    "Balkan Bulgarian Airways",
+    "Balkan Bulgarian Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "HiSky",
+   "aliases": [
+    "HiSky Airlines",
+    "HiSky Airways",
+    "HiSky Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Animawings",
+   "aliases": [
+    "Animawings Airlines",
+    "Animawings Airways",
+    "Animawings Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Enter Air",
+   "aliases": [
+    "Enter Airlines",
+    "Enter Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SmallPlanet Airlines",
+   "aliases": [
+    "SmallPlanet",
+    "SmallPlanet Airways",
+    "SmallPlanet Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Windrose Airlines",
+   "aliases": [
+    "Windrose",
+    "Windrose Airways",
+    "Windrose Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SkyUp",
+   "aliases": [
+    "SkyUp Airlines",
+    "SkyUp Airways",
+    "SkyUp Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "AeroSvit",
+   "aliases": [
+    "Aerosvit Ukrainian Airlines"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Azur Air",
+   "aliases": [
+    "Azur Airlines",
+    "Azur Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Red Wings",
+   "aliases": [
+    "Red Wings Airlines",
+    "Red Wings Airways",
+    "Red Wings Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nordwind",
+   "aliases": [
+    "Nordwind Airlines",
+    "Nordwind Airways",
+    "Nordwind Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yakutia",
+   "aliases": [
+    "Yakutia Airlines",
+    "Yakutia Airways",
+    "Yakutia Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aurora",
+   "aliases": [
+    "Aurora Airlines",
+    "Aurora Airways",
+    "Aurora Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Metrojet",
+   "aliases": [
+    "Kogalymavia",
+    "Kolavia",
+    "Metrojet Airlines",
+    "Metrojet Airways",
+    "Metrojet Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Iceland Express",
+   "aliases": [
+    "Iceland Express Airlines",
+    "Iceland Express Airways",
+    "Iceland Express Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Loftleiðir",
+   "aliases": [
+    "Icelandic Airlines",
+    "Loftleiðir Airlines",
+    "Loftleiðir Airways",
+    "Loftleiðir Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Air Atlanta Icelandic",
+   "aliases": [
+    "Air Atlanta"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Niceair",
+   "aliases": [
+    "Niceair Airlines",
+    "Niceair Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Blue1",
+   "aliases": [
+    "Blue1 Airlines",
+    "Blue1 Airways",
+    "Blue1 Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Linjeflyg",
+   "aliases": [
+    "Linjeflyg Airlines",
+    "Linjeflyg Airways",
+    "Linjeflyg Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Novair",
+   "aliases": [
+    "Novair Airlines",
+    "Novair Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jet Time",
+   "aliases": [
+    "Jet Time Airlines",
+    "Jet Time Airways",
+    "Jet Time Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sun-Air",
+   "aliases": [
+    "Sun-Air of Scandinavia",
+    "Sun-Air Airlines",
+    "Sun-Air Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nordic Regional Airlines",
+   "aliases": [
+    "Norra",
+    "Flybe Nordic",
+    "Nordic Regional Airways",
+    "Nordic Regional Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Onur Air",
+   "aliases": [
+    "Onur Airlines",
+    "Onur Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Atlasglobal",
+   "aliases": [
+    "Atlasjet",
+    "Atlasglobal Airlines",
+    "Atlasglobal Airways",
+    "Atlasglobal Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Freebird Airlines",
+   "aliases": [
+    "Freebird",
+    "Freebird Airways",
+    "Freebird Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Swiftair",
+   "aliases": [
+    "iAero Airways",
+    "iAero",
+    "Swiftair Airlines",
+    "Swiftair Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cham Wings",
+   "aliases": [
+    "Cham Wings Airlines",
+    "Cham Wings Airways",
+    "Cham Wings Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Iran Aseman Airlines",
+   "aliases": [
+    "Aseman",
+    "Iran Aseman Airways",
+    "Iran Aseman Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kish Air",
+   "aliases": [
+    "Kish Airlines",
+    "Kish Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Qeshm Air",
+   "aliases": [
+    "Qeshm Airlines",
+    "Qeshm Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Caspian Airlines",
+   "aliases": [
+    "Caspian",
+    "Caspian Airways",
+    "Caspian Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sun d'Or",
+   "aliases": [
+    "Sun d'Or Airlines",
+    "Sun d'Or Airways",
+    "Sun d'Or Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Air Sinai",
+   "tier": 5
+  },
+  {
+   "answer": "Air Cairo",
+   "tier": 5
+  },
+  {
+   "answer": "Nouvelair",
+   "aliases": [
+    "Nouvelair Airlines",
+    "Nouvelair Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Air Congo",
+   "tier": 5
+  },
+  {
+   "answer": "Congo Airways",
+   "aliases": [
+    "Congo Airlines",
+    "Congo Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hewa Bora Airways",
+   "aliases": [
+    "Hewa Bora",
+    "Hewa Bora Airlines",
+    "Hewa Bora Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Daallo Airlines",
+   "aliases": [
+    "Daallo",
+    "Daallo Airways",
+    "Daallo Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jubba Airways",
+   "aliases": [
+    "Jubba Airlines",
+    "Jubba Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sudan Airways",
+   "aliases": [
+    "Sudan Airlines",
+    "Sudan Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eritrean Airlines",
+   "aliases": [
+    "Eritrean Airways",
+    "Eritrean Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Proflight Zambia",
+   "aliases": [
+    "Proflight",
+    "Proflight Zambia Airlines",
+    "Proflight Zambia Airways",
+    "Proflight Zambia Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bellview Airlines",
+   "aliases": [
+    "Bellview",
+    "Bellview Airways",
+    "Bellview Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aero Contractors",
+   "tier": 5
+  },
+  {
+   "answer": "Dana Air",
+   "aliases": [
+    "Dana Airlines",
+    "Dana Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Overland Airways",
+   "aliases": [
+    "Overland Airlines",
+    "Overland Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Max Air",
+   "aliases": [
+    "Max Airlines",
+    "Max Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "United Nigeria Airlines",
+   "aliases": [
+    "United Nigeria",
+    "United Nigeria Airways",
+    "United Nigeria Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Green Africa Airways",
+   "aliases": [
+    "Green Africa",
+    "Green Africa Airlines",
+    "Green Africa Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "1Time",
+   "aliases": [
+    "1time Airline",
+    "1Time Airlines",
+    "1Time Airways",
+    "1Time Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "CemAir",
+   "aliases": [
+    "CemAir Airlines",
+    "CemAir Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SA Express",
+   "aliases": [
+    "South African Express",
+    "SA Express Airlines",
+    "SA Express Airways",
+    "SA Express Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Camair-Co",
+   "aliases": [
+    "Camair-Co Airlines",
+    "Camair-Co Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Air Burkina",
+   "tier": 5
+  },
+  {
+   "answer": "Air Mali",
+   "tier": 5
+  },
+  {
+   "answer": "Airkenya",
+   "aliases": [
+    "Airkenya Express"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nordair",
+   "aliases": [
+    "Nordair Airlines",
+    "Nordair Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Quebecair",
+   "aliases": [
+    "Quebecair Airlines",
+    "Quebecair Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eastern Provincial Airways",
+   "aliases": [
+    "EPA",
+    "Eastern Provincial Airlines",
+    "Eastern Provincial Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Canada Jetlines",
+   "aliases": [
+    "Canada Jetlines Airlines",
+    "Canada Jetlines Airways",
+    "Canada Jetlines Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nationair",
+   "aliases": [
+    "Nationair Airlines",
+    "Nationair Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Harmony Airways",
+   "aliases": [
+    "Harmony Airlines",
+    "Harmony Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Royal Airlines",
+   "aliases": [
+    "Royal Aviation",
+    "Royal Airways",
+    "Royal Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "CanJet",
+   "aliases": [
+    "CanJet Airlines",
+    "CanJet Airways",
+    "CanJet Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Roots Air",
+   "aliases": [
+    "Roots Airlines",
+    "Roots Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Air Ontario",
+   "tier": 5
+  },
+  {
+   "answer": "Air BC",
+   "tier": 5
+  },
+  {
+   "answer": "Time Air",
+   "aliases": [
+    "Time Airlines",
+    "Time Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Air Nova",
+   "tier": 5
+  },
+  {
+   "answer": "Pascan Aviation",
+   "aliases": [
+    "Pascan",
+    "Pascan Aviation Airlines",
+    "Pascan Aviation Airways",
+    "Pascan Aviation Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Air Creebec",
+   "tier": 5
+  },
+  {
+   "answer": "Perimeter Aviation",
+   "aliases": [
+    "Perimeter",
+    "Perimeter Aviation Airlines",
+    "Perimeter Aviation Airways",
+    "Perimeter Aviation Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "AirCal",
+   "aliases": [
+    "Air California"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Muse Air",
+   "aliases": [
+    "Muse Airlines",
+    "Muse Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "New York Air",
+   "aliases": [
+    "New York Airlines",
+    "New York Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Western Pacific Airlines",
+   "aliases": [
+    "Western Pacific Airways",
+    "Western Pacific Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "MarkAir",
+   "aliases": [
+    "MarkAir Airlines",
+    "MarkAir Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mesaba Airlines",
+   "aliases": [
+    "Mesaba",
+    "Mesaba Airways",
+    "Mesaba Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pinnacle Airlines",
+   "aliases": [
+    "Pinnacle",
+    "Pinnacle Airways",
+    "Pinnacle Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Colgan Air",
+   "aliases": [
+    "Colgan Airlines",
+    "Colgan Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Atlantic Southeast Airlines",
+   "aliases": [
+    "ASA",
+    "Atlantic Southeast Airways",
+    "Atlantic Southeast Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chautauqua Airlines",
+   "aliases": [
+    "Chautauqua Airways",
+    "Chautauqua Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shuttle America",
+   "aliases": [
+    "Shuttle America Airlines",
+    "Shuttle America Airways",
+    "Shuttle America Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Trans States Airlines",
+   "aliases": [
+    "Trans States Airways",
+    "Trans States Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "GoJet Airlines",
+   "aliases": [
+    "GoJet",
+    "GoJet Airways",
+    "GoJet Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "CommutAir",
+   "aliases": [
+    "CommutAir Airlines",
+    "CommutAir Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mokulele Airlines",
+   "aliases": [
+    "Mokulele",
+    "Mokulele Airways",
+    "Mokulele Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Morris Air",
+   "aliases": [
+    "Morris Airlines",
+    "Morris Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "World Airways",
+   "aliases": [
+    "World Airlines",
+    "World Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Arrow Air",
+   "aliases": [
+    "Arrow Airlines",
+    "Arrow Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Emery Worldwide",
+   "aliases": [
+    "Emery Worldwide Airlines",
+    "Emery Worldwide Airways",
+    "Emery Worldwide Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Seaboard World Airlines",
+   "aliases": [
+    "Seaboard World Airways",
+    "Seaboard World Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Air Transport International",
+   "tier": 5
+  },
+  {
+   "answer": "Miami Air International",
+   "aliases": [
+    "Miami Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Omni Air International",
+   "aliases": [
+    "Omni Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "North American Airlines",
+   "aliases": [
+    "North American Airways",
+    "North American Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ryan International Airlines",
+   "aliases": [
+    "Ryan International Airways",
+    "Ryan International Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Global Crossing Airlines",
+   "aliases": [
+    "GlobalX",
+    "Global Crossing Airways",
+    "Global Crossing Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Surf Air",
+   "aliases": [
+    "Surf Airlines",
+    "Surf Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Northern Air Cargo",
+   "tier": 5
+  },
+  {
+   "answer": "Ameriflight",
+   "aliases": [
+    "Ameriflight Airlines",
+    "Ameriflight Airways",
+    "Ameriflight Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kenmore Air",
+   "aliases": [
+    "Kenmore Airlines",
+    "Kenmore Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chalk's Ocean Airways",
+   "aliases": [
+    "Chalk's",
+    "Chalk's International Airlines",
+    "Chalk's Ocean Airlines",
+    "Chalk's Ocean Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Varney Air Lines",
+   "aliases": [
+    "Varney Airways",
+    "Varney Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Transcontinental Air Transport",
+   "tier": 5
+  },
+  {
+   "answer": "Panagra",
+   "aliases": [
+    "Pan American-Grace Airways",
+    "Panagra Airlines",
+    "Panagra Airways",
+    "Panagra Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tradewind Aviation",
+   "aliases": [
+    "Tradewind Aviation Airlines",
+    "Tradewind Aviation Airways",
+    "Tradewind Aviation Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Seaborne Airlines",
+   "aliases": [
+    "Seaborne Airways",
+    "Seaborne Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Great Lakes Airlines",
+   "aliases": [
+    "Great Lakes Airways",
+    "Great Lakes Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eos Airlines",
+   "aliases": [
+    "Eos",
+    "Eos Airways",
+    "Eos Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "MAXjet Airways",
+   "aliases": [
+    "MAXjet",
+    "MAXjet Airlines",
+    "MAXjet Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Western Air",
+   "tier": 5
+  },
+  {
+   "answer": "PAWA Dominicana",
+   "aliases": [
+    "PAWA Dominicana Airlines",
+    "PAWA Dominicana Airways",
+    "PAWA Dominicana Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sunrise Airways",
+   "aliases": [
+    "Sunrise Airlines",
+    "Sunrise Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Air Antilles",
+   "tier": 5
+  },
+  {
+   "answer": "Divi Divi Air",
+   "aliases": [
+    "Divi Divi Airlines",
+    "Divi Divi Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aerocaribbean",
+   "tier": 5
+  },
+  {
+   "answer": "Air Panama",
+   "tier": 5
+  },
+  {
+   "answer": "LACSA",
+   "aliases": [
+    "LACSA Airlines",
+    "LACSA Airways",
+    "LACSA Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aviateca",
+   "aliases": [
+    "Aviateca Airlines",
+    "Aviateca Airways",
+    "Aviateca Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SAHSA",
+   "aliases": [
+    "SAHSA Airlines",
+    "SAHSA Airways",
+    "SAHSA Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sansa",
+   "aliases": [
+    "Sansa Airlines",
+    "Sansa Airways",
+    "Sansa Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nature Air",
+   "aliases": [
+    "Nature Airlines",
+    "Nature Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "La Costeña",
+   "aliases": [
+    "La Costeña Airlines",
+    "La Costeña Airways",
+    "La Costeña Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "TAG Airlines",
+   "tier": 5
+  },
+  {
+   "answer": "Aeromar",
+   "tier": 5
+  },
+  {
+   "answer": "Aviacsa",
+   "aliases": [
+    "Aviacsa Airlines",
+    "Aviacsa Airways",
+    "Aviacsa Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aero California",
+   "tier": 5
+  },
+  {
+   "answer": "TAR Aerolíneas",
+   "aliases": [
+    "TAR Aerolíneas Airlines",
+    "TAR Aerolíneas Airways",
+    "TAR Aerolíneas Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SAETA",
+   "aliases": [
+    "SAETA Airlines",
+    "SAETA Airways",
+    "SAETA Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ultra Air",
+   "aliases": [
+    "Ultra Airlines",
+    "Ultra Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "EasyFly",
+   "aliases": [
+    "EasyFly Airlines",
+    "EasyFly Airways",
+    "EasyFly Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Avianca Brasil",
+   "aliases": [
+    "Avianca Brasil Airlines",
+    "Avianca Brasil Airways",
+    "Avianca Brasil Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Voepass",
+   "aliases": [
+    "Passaredo",
+    "Voepass Linhas Aéreas",
+    "Voepass Airlines",
+    "Voepass Airways",
+    "Voepass Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "MAP Linhas Aéreas",
+   "aliases": [
+    "MAP",
+    "MAP Linhas Aéreas Airlines",
+    "MAP Linhas Aéreas Airways",
+    "MAP Linhas Aéreas Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "TRIP Linhas Aéreas",
+   "aliases": [
+    "TRIP",
+    "TRIP Linhas Aéreas Airlines",
+    "TRIP Linhas Aéreas Airways",
+    "TRIP Linhas Aéreas Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Webjet",
+   "aliases": [
+    "Webjet Airlines",
+    "Webjet Airways",
+    "Webjet Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cruzeiro do Sul",
+   "aliases": [
+    "Cruzeiro do Sul Airlines",
+    "Cruzeiro do Sul Airways",
+    "Cruzeiro do Sul Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Panair do Brasil",
+   "aliases": [
+    "Panair",
+    "Panair do Brasil Airlines",
+    "Panair do Brasil Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "LAPA",
+   "aliases": [
+    "LAPA Airlines",
+    "LAPA Airways",
+    "LAPA Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Southern Winds",
+   "aliases": [
+    "Southern Winds Airlines",
+    "Southern Winds Airways",
+    "Southern Winds Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Andes Líneas Aéreas",
+   "aliases": [
+    "Andes Líneas Aéreas Airlines",
+    "Andes Líneas Aéreas Airways",
+    "Andes Líneas Aéreas Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "AeroPerú",
+   "tier": 5
+  },
+  {
+   "answer": "Peruvian Airlines",
+   "aliases": [
+    "Peruvian Airways",
+    "Peruvian Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "LC Perú",
+   "aliases": [
+    "LC Perú Airlines",
+    "LC Perú Airways",
+    "LC Perú Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Viasa",
+   "aliases": [
+    "Viasa Airlines",
+    "Viasa Airways",
+    "Viasa Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Avensa",
+   "aliases": [
+    "Avensa Airlines",
+    "Avensa Airways",
+    "Avensa Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Santa Bárbara Airlines",
+   "aliases": [
+    "Santa Bárbara Airways",
+    "Santa Bárbara Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Estelar",
+   "aliases": [
+    "Estelar Airlines",
+    "Estelar Airways",
+    "Estelar Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rutaca",
+   "aliases": [
+    "Rutaca Airlines",
+    "Rutaca Airways",
+    "Rutaca Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "AeroSur",
+   "tier": 5
+  },
+  {
+   "answer": "EcoJet",
+   "aliases": [
+    "EcoJet Airlines",
+    "EcoJet Airways",
+    "EcoJet Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pluna",
+   "aliases": [
+    "Pluna Airlines",
+    "Pluna Airways",
+    "Pluna Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Paranair",
+   "aliases": [
+    "Paranair Airlines",
+    "Paranair Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "AeroUnión",
+   "tier": 5
+  },
+  {
+   "answer": "TransAsia Airways",
+   "aliases": [
+    "TransAsia Airlines",
+    "TransAsia Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Greater Bay Airlines",
+   "aliases": [
+    "Greater Bay Airways",
+    "Greater Bay Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "UNI Air",
+   "aliases": [
+    "UNI Airlines"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Far Eastern Air Transport",
+   "tier": 5
+  },
+  {
+   "answer": "Loong Air",
+   "aliases": [
+    "Loong Airlines",
+    "Loong Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tibet Airlines",
+   "aliases": [
+    "Tibet Airways",
+    "Tibet Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chengdu Airlines",
+   "aliases": [
+    "Chengdu Airways",
+    "Chengdu Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lucky Air",
+   "aliases": [
+    "Lucky Airlines",
+    "Lucky Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "West Air",
+   "aliases": [
+    "West Airlines",
+    "West Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Beijing Capital Airlines",
+   "aliases": [
+    "Beijing Capital Airways",
+    "Beijing Capital Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Okay Airways",
+   "aliases": [
+    "Okay Airlines",
+    "Okay Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "9 Air",
+   "tier": 5
+  },
+  {
+   "answer": "China Postal Airlines",
+   "aliases": [
+    "China Postal Airways",
+    "China Postal Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "YTO Cargo Airlines",
+   "aliases": [
+    "YTO Cargo Airways",
+    "YTO Cargo Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "JD Airlines",
+   "tier": 5
+  },
+  {
+   "answer": "CAAC",
+   "aliases": [
+    "Civil Aviation Administration of China",
+    "CAAC Airlines",
+    "CAAC Airways",
+    "CAAC Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "CNAC",
+   "aliases": [
+    "China National Aviation Corporation",
+    "CNAC Airlines",
+    "CNAC Airways",
+    "CNAC Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Air Do",
+   "tier": 5
+  },
+  {
+   "answer": "Solaseed Air",
+   "aliases": [
+    "Solaseed Airlines",
+    "Solaseed Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "StarFlyer",
+   "aliases": [
+    "StarFlyer Airlines",
+    "StarFlyer Airways",
+    "StarFlyer Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fuji Dream Airlines",
+   "aliases": [
+    "Fuji Dream Airways",
+    "Fuji Dream Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ibex Airlines",
+   "aliases": [
+    "Ibex Airways",
+    "Ibex Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "J-Air",
+   "aliases": [
+    "J-Air Airlines",
+    "J-Air Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Japan Transocean Air",
+   "aliases": [
+    "Japan Transocean Airlines",
+    "Japan Transocean Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hokkaido Air System",
+   "tier": 5
+  },
+  {
+   "answer": "Vanilla Air",
+   "aliases": [
+    "Vanilla Airlines",
+    "Vanilla Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Air Japan",
+   "tier": 5
+  },
+  {
+   "answer": "Toki Air",
+   "aliases": [
+    "Toki Airlines",
+    "Toki Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Japan Air System",
+   "tier": 5
+  },
+  {
+   "answer": "Japan Asia Airways",
+   "aliases": [
+    "Japan Asia Airlines",
+    "Japan Asia Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aero K",
+   "tier": 5
+  },
+  {
+   "answer": "Air Incheon",
+   "tier": 5
+  },
+  {
+   "answer": "PAL Express",
+   "aliases": [
+    "Air Philippines",
+    "Airphil Express",
+    "PAL Express Airlines",
+    "PAL Express Airways",
+    "PAL Express Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cebgo",
+   "aliases": [
+    "Cebgo Airlines",
+    "Cebgo Airways",
+    "Cebgo Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "AirSWIFT",
+   "tier": 5
+  },
+  {
+   "answer": "Orient Thai Airlines",
+   "aliases": [
+    "Orient Thai Airways",
+    "Orient Thai Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "One-Two-Go",
+   "aliases": [
+    "One-Two-Go Airlines",
+    "One-Two-Go Airways",
+    "One-Two-Go Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vietravel Airlines",
+   "aliases": [
+    "Vietravel Airways",
+    "Vietravel Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sun PhuQuoc Airways",
+   "aliases": [
+    "Sun PhuQuoc Airlines",
+    "Sun PhuQuoc Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pacific Airlines",
+   "aliases": [
+    "Jetstar Pacific",
+    "Pacific Airways",
+    "Pacific Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "MASwings",
+   "aliases": [
+    "MASwings Airlines",
+    "MASwings Airways",
+    "MASwings Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Raya Airways",
+   "aliases": [
+    "Raya Airlines",
+    "Raya Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "MYAirline",
+   "aliases": [
+    "MYAirline Airlines",
+    "MYAirline Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wings Air",
+   "aliases": [
+    "Wings Airlines",
+    "Wings Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sriwijaya Air",
+   "aliases": [
+    "Sriwijaya Airlines",
+    "Sriwijaya Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Super Air Jet",
+   "tier": 5
+  },
+  {
+   "answer": "TransNusa",
+   "aliases": [
+    "TransNusa Airlines",
+    "TransNusa Airways",
+    "TransNusa Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pelita Air",
+   "aliases": [
+    "Pelita Airlines",
+    "Pelita Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Merpati",
+   "aliases": [
+    "Merpati Nusantara Airlines",
+    "Merpati Airlines",
+    "Merpati Airways",
+    "Merpati Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Adam Air",
+   "aliases": [
+    "Adam Airlines",
+    "Adam Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mandala Airlines",
+   "aliases": [
+    "Mandala Airways",
+    "Mandala Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Myanmar National Airlines",
+   "aliases": [
+    "Myanmar National Airways",
+    "Myanmar National Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Air KBZ",
+   "tier": 5
+  },
+  {
+   "answer": "US-Bangla Airlines",
+   "tier": 5
+  },
+  {
+   "answer": "NovoAir",
+   "aliases": [
+    "NovoAir Airlines",
+    "NovoAir Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "GMG Airlines",
+   "tier": 5
+  },
+  {
+   "answer": "Regent Airways",
+   "aliases": [
+    "Regent Airlines",
+    "Regent Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mihin Lanka",
+   "aliases": [
+    "Mihin Lanka Airlines",
+    "Mihin Lanka Airways",
+    "Mihin Lanka Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cinnamon Air",
+   "aliases": [
+    "Cinnamon Airlines",
+    "Cinnamon Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "FitsAir",
+   "aliases": [
+    "FitsAir Airlines",
+    "FitsAir Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Maldivian",
+   "aliases": [
+    "Maldivian Airlines",
+    "Maldivian Airways",
+    "Maldivian Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Manta Air",
+   "aliases": [
+    "Manta Airlines",
+    "Manta Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Trans Maldivian Airways",
+   "aliases": [
+    "Trans Maldivian Airlines",
+    "Trans Maldivian Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yeti Airlines",
+   "aliases": [
+    "Yeti Airways",
+    "Yeti Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shree Airlines",
+   "aliases": [
+    "Shree Airways",
+    "Shree Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tara Air",
+   "aliases": [
+    "Tara Airlines",
+    "Tara Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Himalaya Airlines",
+   "aliases": [
+    "Himalaya Airways",
+    "Himalaya Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Saurya Airlines",
+   "aliases": [
+    "Saurya Airways",
+    "Saurya Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hunnu Air",
+   "aliases": [
+    "Hunnu Airlines",
+    "Hunnu Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Alliance Air",
+   "tier": 5
+  },
+  {
+   "answer": "Star Air",
+   "aliases": [
+    "Star Airlines",
+    "Star Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Flybig",
+   "aliases": [
+    "Flybig Airlines",
+    "Flybig Airways",
+    "Flybig Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Paramount Airways",
+   "aliases": [
+    "Paramount Airlines",
+    "Paramount Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "ModiLuft",
+   "aliases": [
+    "ModiLuft Airlines",
+    "ModiLuft Airways",
+    "ModiLuft Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Damania Airways",
+   "aliases": [
+    "Damania Airlines",
+    "Damania Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vayudoot",
+   "aliases": [
+    "Vayudoot Airlines",
+    "Vayudoot Airways",
+    "Vayudoot Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "TruJet",
+   "aliases": [
+    "TruJet Airlines",
+    "TruJet Airways",
+    "TruJet Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SereneAir",
+   "aliases": [
+    "SereneAir Airlines",
+    "SereneAir Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "AirSial",
+   "tier": 5
+  },
+  {
+   "answer": "Fly Jinnah",
+   "aliases": [
+    "Fly Jinnah Airlines",
+    "Fly Jinnah Airways",
+    "Fly Jinnah Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shaheen Air",
+   "aliases": [
+    "Shaheen Airlines",
+    "Shaheen Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "FlyArystan",
+   "aliases": [
+    "FlyArystan Airlines",
+    "FlyArystan Airways",
+    "FlyArystan Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SCAT Airlines",
+   "aliases": [
+    "SCAT",
+    "SCAT Airways",
+    "SCAT Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Qazaq Air",
+   "aliases": [
+    "Qazaq Airlines",
+    "Qazaq Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Somon Air",
+   "aliases": [
+    "Somon Airlines",
+    "Somon Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tajik Air",
+   "aliases": [
+    "Tajik Airlines",
+    "Tajik Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Turkmenistan Airlines",
+   "aliases": [
+    "Turkmenistan Airways",
+    "Turkmenistan Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Air Manas",
+   "tier": 5
+  },
+  {
+   "answer": "Buta Airways",
+   "aliases": [
+    "Buta Airlines",
+    "Buta Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Armenia Airways",
+   "aliases": [
+    "Armenia Airlines",
+    "Armenia Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fly Arna",
+   "aliases": [
+    "Fly Arna Airlines",
+    "Fly Arna Airways",
+    "Fly Arna Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ariana Afghan Airlines",
+   "aliases": [
+    "Ariana",
+    "Ariana Afghan Airways",
+    "Ariana Afghan Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kam Air",
+   "aliases": [
+    "Kam Airlines",
+    "Kam Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Malayan Airways",
+   "aliases": [
+    "Malayan Airlines",
+    "Malayan Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Malaysia-Singapore Airlines",
+   "aliases": [
+    "Malaysia-Singapore Airways",
+    "Malaysia-Singapore Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Air Siam",
+   "tier": 5
+  },
+  {
+   "answer": "Hong Kong Airways",
+   "tier": 5
+  },
+  {
+   "answer": "NAC",
+   "aliases": [
+    "National Airways Corporation",
+    "NAC Airlines"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mount Cook Airline",
+   "aliases": [
+    "Mount Cook"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ansett New Zealand",
+   "aliases": [
+    "Ansett New Zealand Airlines",
+    "Ansett New Zealand Airways",
+    "Ansett New Zealand Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Origin Pacific Airways",
+   "aliases": [
+    "Origin Pacific Airlines",
+    "Origin Pacific Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Freedom Air",
+   "aliases": [
+    "Freedom Airlines",
+    "Freedom Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Air Nelson",
+   "tier": 5
+  },
+  {
+   "answer": "Kendell Airlines",
+   "aliases": [
+    "Kendell Airways",
+    "Kendell Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hazelton Airlines",
+   "aliases": [
+    "Hazelton Airways",
+    "Hazelton Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "OzJet",
+   "aliases": [
+    "OzJet Airlines",
+    "OzJet Airways",
+    "OzJet Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Australian National Airways",
+   "aliases": [
+    "Australian National Airlines",
+    "Australian National Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "MacRobertson Miller Airlines",
+   "aliases": [
+    "MacRobertson Miller Airways",
+    "MacRobertson Miller Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Connellan Airways",
+   "aliases": [
+    "Connellan Airlines",
+    "Connellan Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Skytrans",
+   "aliases": [
+    "Skytrans Airlines",
+    "Skytrans Airways",
+    "Skytrans Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Network Aviation",
+   "aliases": [
+    "Network Aviation Airlines",
+    "Network Aviation Airways",
+    "Network Aviation Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Link Airways",
+   "aliases": [
+    "Link Airlines",
+    "Link Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fly Corporate",
+   "aliases": [
+    "Fly Corporate Airlines",
+    "Fly Corporate Airways",
+    "Fly Corporate Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Air Fiji",
+   "tier": 5
+  },
+  {
+   "answer": "PNG Air",
+   "aliases": [
+    "PNG Airlines"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Air Marshall Islands",
+   "tier": 5
+  },
+  {
+   "answer": "Air Calédonie",
+   "tier": 5
+  },
+  {
+   "answer": "Virgin Express",
+   "aliases": [
+    "Virgin Express Airlines",
+    "Virgin Express Airways",
+    "Virgin Express Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Virgin Nigeria",
+   "aliases": [
+    "Virgin Nigeria Airlines",
+    "Virgin Nigeria Airways",
+    "Virgin Nigeria Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Virgin Samoa",
+   "aliases": [
+    "Polynesian Blue",
+    "Virgin Samoa Airlines",
+    "Virgin Samoa Airways",
+    "Virgin Samoa Air"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "DELAG",
+   "aliases": [
+    "Deutsche Luftschiffahrts-AG",
+    "DELAG Airlines",
+    "DELAG Airways",
+    "DELAG Air"
+   ],
+   "tier": 5,
+   "lore": "The world's first airline, founded in 1909. It flew its passengers in Zeppelins."
+  },
+  {
+   "answer": "Aéropostale",
+   "aliases": [
+    "Compagnie générale aéropostale",
+    "Ligne Aéropostale"
+   ],
+   "tier": 6,
+   "lore": "The French airmail line of the 1920s whose pilots included Antoine de Saint-Exupéry, author of The Little Prince."
+  },
+  {
+   "answer": "Air Koryo",
+   "aliases": [
+    "Air Koryo North Korea"
+   ],
+   "tier": 6,
+   "lore": "North Korea's state airline, for years the only one in the world that Skytrax rated at a single star."
+  },
+  {
+   "answer": "St. Petersburg–Tampa Airboat Line",
+   "aliases": [
+    "Airboat Line",
+    "Tampa Airboat Line"
+   ],
+   "tier": 6,
+   "lore": "The first scheduled airline in the United States, flying boats across Tampa Bay in 1914. Its first ticket sold at auction for $400."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Airline",
+   "aliases": [
+    "Airlines",
+    "Budget airline",
+    "Low-cost airline",
+    "Flag carrier",
+    "Charter flights"
+   ],
+   "reason": "Which airline? The deep wants its name."
+  },
+  {
+   "answer": "Boeing",
+   "aliases": [
+    "Airbus",
+    "Embraer",
+    "Bombardier",
+    "Lockheed",
+    "Lockheed Martin",
+    "McDonnell Douglas",
+    "Douglas",
+    "Cessna",
+    "Learjet",
+    "Gulfstream",
+    "de Havilland",
+    "ATR",
+    "Sukhoi",
+    "Tupolev",
+    "Ilyushin",
+    "Fokker",
+    "Rolls-Royce",
+    "Piper",
+    "Beechcraft",
+    "Dassault",
+    "Antonov Design Bureau"
+   ],
+   "reason": "An aircraft maker, not an airline."
+  },
+  {
+   "answer": "Concorde",
+   "aliases": [
+    "Jumbo jet",
+    "Boeing 747",
+    "Airbus A380",
+    "Dreamliner"
+   ],
+   "reason": "An aircraft, flown by British Airways and Air France."
+  },
+  {
+   "answer": "Heathrow",
+   "aliases": [
+    "Gatwick",
+    "Stansted",
+    "Luton",
+    "JFK",
+    "LAX",
+    "O'Hare",
+    "Changi",
+    "Schiphol",
+    "Charles de Gaulle",
+    "Dubai International",
+    "Heathrow Airport",
+    "Manchester Airport"
+   ],
+   "reason": "An airport, not an airline."
+  },
+  {
+   "answer": "Star Alliance",
+   "aliases": [
+    "Oneworld",
+    "SkyTeam"
+   ],
+   "reason": "An alliance of airlines. Name one of its members."
+  },
+  {
+   "answer": "IAG",
+   "aliases": [
+    "International Airlines Group",
+    "Air France-KLM",
+    "Lufthansa Group",
+    "Virgin Group"
+   ],
+   "reason": "A holding group. Name one of its airlines."
+  },
+  {
+   "answer": "Skyscanner",
+   "aliases": [
+    "Expedia",
+    "Booking.com",
+    "Trailfinders",
+    "lastminute.com",
+    "Kayak",
+    "Trivago",
+    "Google Flights"
+   ],
+   "reason": "A booking site, not an airline."
+  },
+  {
+   "answer": "RAF",
+   "aliases": [
+    "Royal Air Force",
+    "US Air Force",
+    "Luftwaffe",
+    "Red Arrows",
+    "Air Force One"
+   ],
+   "reason": "Military flying, not an airline."
+  },
+  {
+   "answer": "Oceanic Airlines",
+   "aliases": [
+    "Oceanic",
+    "Ajira Airways"
+   ],
+   "reason": "Fictional: it flies only in films and on television, Lost among them."
+  },
+  {
+   "answer": "Virgin Galactic",
+   "reason": "A space-tourism company, not an airline."
+  },
+  {
+   "answer": "National Express",
+   "reason": "A coach company. It keeps to the roads."
+  }
+ ],
+ "section": "Brands"
+}

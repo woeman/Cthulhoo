@@ -1,0 +1,67 @@
+id: law-renting
+text: Name a word or rule that comes up when you rent a home.
+flavor: The lease on the drowned house never ends. The landlord is very understanding about the damp.
+rules: Any term, document, person, payment or right that comes up in renting a home in Australia.
+section: Contracts
+---
+1 Rent | Weekly rent | Rent payment | Paying rent
+1 Bond | Rental bond | Security deposit | Deposit
+1 Lease | Rental agreement | Tenancy agreement | Residential tenancy agreement
+1 Landlord | Owner | Lessor
+1 Tenant | Renter | Lessee | Tenants
+1 Real estate agent | Property manager | Agent | Real estate
+1 Inspection | Routine inspection | Rental inspection | Open for inspection
+1 Repairs | Maintenance | Urgent repairs
+1 Pets | Pet bond | Pet policy | Keeping a pet
+2 Condition report | Entry condition report | Exit condition report | Ingoing report
+2 Rent increase | Rent rise | Rent review
+2 Notice to vacate | Termination notice | Eviction | Eviction notice | Notice to leave
+2 Breaking a lease | Break lease | Break fee | Lease break fee
+2 Fixed term | Fixed-term lease | Periodic lease | Periodic tenancy | Month to month | Rolling lease
+2 Subletting | Sublet | Sublease
+2 Flatmate | Housemate | Roommate | Share house | Boarder | Lodger
+2 Bond refund | Getting your bond back | Bond claim
+2 Rental Bond Board | RTA | Residential Tenancies Authority | Bond authority | Fair Trading
+2 Tribunal | NCAT | VCAT | QCAT | Tenancy tribunal
+2 Rent arrears | Arrears | Late rent | Behind on rent
+2 Wear and tear | Fair wear and tear
+2 Quiet enjoyment :: "Quiet enjoyment" isn't about noise. It's a tenant's right to live in the home without the landlord interfering.
+2 Smoke alarms | Smoke alarm
+2 Water bills | Water usage | Utilities | Electricity | Gas | Internet
+2 Rent receipt | Rent ledger
+2 Rental application | Application | References | Rental history | Rental resume
+2 Lease renewal | Renewal
+2 Mould | Damp | Mold
+2 Keys | Locks | Changing the locks
+2 Furnished | Unfurnished
+2 Strata | Body corporate | Owners corporation | By-laws
+2 Notice of entry | Right of entry | 24 hours' notice
+2 Minimum standards | Minimum housing standards
+2 Rent bidding | Rent auction :: Rent bidding (being asked to offer more than the advertised rent) is now banned in several Australian states.
+2 No-grounds eviction | No grounds eviction | No-cause eviction
+2 Holding deposit | Holding fee
+2 Rent in advance | Two weeks in advance | Rent upfront
+2 Pest control | Cockroaches | Pests
+2 Gardening | Lawns | Mowing | Garden
+2 Cleaning | End of lease clean | Bond clean | Bond cleaning | Vacate clean
+2 Curtains | Blinds | Hanging pictures | Picture hooks | Nails in walls
+2 Rental assistance | Commonwealth Rent Assistance | Rent Assistance
+2 Public housing | Social housing | Housing commission | Community housing
+2 Guarantor
+2 Head lease | Head tenant
+2 Joint tenancy | Co-tenant | Co-tenants
+2 Ingoing | Vacating | Moving out | Moving in
+2 Notice period
+2 Rent reduction | Rent relief
+2 Breach notice | Breach of agreement | Breach
+2 Domestic violence termination | DV termination
+2 Air conditioning | Heating
+2 Minor modifications | Modifications
+3 Rent abatement
+3 Tenancy database | Blacklist | TICA :: Tenancy databases record renters' past breaches. Landlords check them, and a listing must now be removed after three years.
+3 Key money
+3 Retaliatory eviction
+3 Holding over :: "Holding over" is staying on in a property after the lease has ended, usually turning it into a periodic tenancy.
+3 Distress for rent
+4 Peppercorn rent :: A peppercorn rent is a token payment, like one peppercorn a year, just to make the lease legally binding.
+6 Leasehold | Ground rent :: Ground rent is the old charge on leasehold land. In Canberra, nearly all land is leased from the Commonwealth.

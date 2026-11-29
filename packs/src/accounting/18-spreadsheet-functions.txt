@@ -1,0 +1,84 @@
+id: accounting-spreadsheet-functions
+text: Name a function or formula in Excel or Google Sheets.
+flavor: The cells go on forever, column after column, row after row, down into the dark.
+rules: Any built-in function in Excel or Google Sheets, written with or without the brackets.
+section: Tools
+---
+1 SUM | =SUM | SUM()
+1 AVERAGE | AVG | Average | Mean
+1 IF | IF statement | IF function
+1 COUNT
+1 MAX | Maximum
+1 MIN | Minimum
+2 VLOOKUP | V lookup | Vertical lookup
+2 HLOOKUP | H lookup
+2 XLOOKUP | X lookup
+2 INDEX
+2 MATCH | INDEX MATCH | Index match
+2 COUNTIF | COUNTIFS | Count if
+2 SUMIF | SUMIFS | Sum if
+2 AVERAGEIF | AVERAGEIFS
+2 COUNTA
+2 COUNTBLANK
+2 ROUND | ROUNDUP | ROUNDDOWN | Round up | Round down
+2 TODAY | NOW | Date | DATE
+2 CONCATENATE | CONCAT | Concat | TEXTJOIN | Join
+2 LEFT | RIGHT | MID
+2 LEN | Length
+2 TRIM
+2 UPPER | LOWER | PROPER
+2 IFERROR | IFNA | ISERROR | ISBLANK | ISNUMBER
+2 AND | OR | NOT
+2 PMT :: PMT works out the repayment on a loan, given the interest rate, number of periods and amount borrowed.
+2 NPV | Net present value
+2 IRR | XIRR | Internal rate of return
+2 FV | PV | Future value | Present value
+2 RATE | NPER
+2 SUMPRODUCT
+2 FILTER
+2 SORT | SORTBY
+2 UNIQUE
+2 SEQUENCE
+2 RAND | RANDBETWEEN | Random
+2 ABS | Absolute
+2 SQRT | Square root
+2 POWER | EXP | LN | LOG
+2 MEDIAN | MODE
+2 STDEV | STDEV.S | STDEV.P | VAR | Standard deviation
+2 PERCENTILE | QUARTILE | RANK
+2 LARGE | SMALL
+2 CORREL | SLOPE | INTERCEPT | FORECAST | TREND
+2 PIVOT | Pivot table | Pivot tables | PivotTable
+2 TEXT | VALUE
+2 FIND | SEARCH | SUBSTITUTE | REPLACE
+2 YEAR | MONTH | DAY | WEEKDAY | WEEKNUM
+2 EOMONTH | EDATE | NETWORKDAYS | WORKDAY | DATEDIF | DAYS
+2 INT | MOD | TRUNC
+2 OFFSET | INDIRECT | ROW | COLUMN | ROWS | COLUMNS
+2 TRANSPOSE
+2 CHOOSE | SWITCH | IFS
+2 LET | LAMBDA
+2 GOOGLEFINANCE | IMPORTRANGE | QUERY | ARRAYFORMULA | GOOGLETRANSLATE | IMAGE | SPARKLINE
+2 HYPERLINK
+2 SLN | DB | DDB | SYD | Depreciation function
+2 PI
+2 PRODUCT
+2 SUBTOTAL | AGGREGATE
+2 CEILING | FLOOR | MROUND
+2 FREQUENCY
+2 CONVERT
+2 CHAR | CODE | CLEAN
+3 DSUM | DCOUNT | DAVERAGE | Database functions
+3 GETPIVOTDATA
+3 CUMIPMT | CUMPRINC | IPMT | PPMT
+3 MIRR | XNPV | EFFECT | NOMINAL
+3 MMULT | MINVERSE | MDETERM
+3 TEXTSPLIT | TEXTBEFORE | TEXTAFTER
+3 REGEXMATCH | REGEXEXTRACT | REGEXREPLACE
+3 ROMAN | ARABIC
+3 BAHTTEXT :: BAHTTEXT turns a number into Thai words with "baht" on the end. It has been in Excel for decades.
+4 FACT | COMBIN | PERMUT
+4 WEBSERVICE | FILTERXML
+5 DOLLARDE | DOLLARFR :: DOLLARDE converts old-style fractional share prices, like 12 and 3/8 dollars, into decimals.
+6 CUBEVALUE | CUBEMEMBER | CUBESET :: The CUBE functions pull figures from big business databases into Excel. Few people ever need them.
+x Bold | Italic | Copy | Paste | Undo | Save :: That's a command or button, not a function.

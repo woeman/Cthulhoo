@@ -1,0 +1,54 @@
+id: accounting-reasons-to-borrow
+text: Name a reason a person or business might borrow money.
+flavor: Everyone borrows from the deep eventually. The interest is paid in years.
+rules: Any common reason to take out a loan, use credit or borrow money.
+section: Starters
+---
+1 Buy a house | House | Home | Buying a home | Mortgage | Home loan | Property | Buy property | Investment property
+1 Buy a car | Car | Car loan | New car | Vehicle | Buying a car
+1 Start a business | Business | Starting a business | Business loan | Startup
+1 Study | University | Uni | Education | HECS | Study loan | Student loan | School fees | Tuition
+1 Holiday | Travel | Overseas trip | Trip | Vacation
+1 Emergency | Emergencies | Unexpected bills | Medical bills | Hospital | Surgery | Medical emergency
+2 Renovations | Renovate | Home improvements | Building | Extension | New kitchen | Pool | Build a house | Construction
+2 Wedding | Weddings | Engagement ring
+2 Pay off debt | Debt consolidation | Consolidate debts | Refinance | Refinancing
+2 Equipment | Buy equipment | Machinery | Tools | Trucks | Tractor
+2 Stock | Inventory | Buy stock | Working capital | Cash flow | Pay suppliers | Pay wages | Payroll
+2 Expand | Expansion | Grow the business | Growth | New store | New branch | New factory | Open a new shop
+2 Buy another company | Takeover | Acquisition | Merger | Buy a business | Buy a franchise
+2 Invest | Investing | Shares | Buy shares | Margin loan | Leverage | Gearing
+2 Furniture | Appliances | Whitegoods | TV | Fridge | Washing machine | Electronics | Phone | Laptop | Computer
+2 Bills | Pay bills | Rent | Pay rent | Living costs | Cost of living | Groceries | Food
+2 Pay tax | Tax bill | Tax debt
+2 Funeral | Funerals
+2 IVF | Fertility treatment | Having a baby | Baby
+2 Divorce | Legal fees | Lawyer
+2 Dental work | Braces | Cosmetic surgery
+2 Christmas | Christmas presents | Gifts | Presents
+2 Gambling | Gambling debts
+2 Help family | Help a friend | Lend to family | Family emergency
+2 Boat | Caravan | Motorbike | Jet ski
+2 Solar panels | Green loan | Electric car | Batteries
+2 Research | Research and development | R&D | New product | Develop a product
+2 Marketing | Advertising campaign
+2 Buy land | Land | Farm | Buy a farm
+2 Bridging | Bridging loan | Bridging finance
+2 Government spending | Deficit | Infrastructure | War | Wars | Roads | Hospitals | Schools
+2 Shopping | Shopping spree | Clothes | Fashion | Afterpay
+2 Concert tickets | Tickets | Festival
+2 Pets | Vet bills
+2 Moving | Moving house | Relocation | Bond | Rental bond
+2 Buy out a partner | Buyout | Leveraged buyout | LBO
+2 Pay dividends | Share buyback | Buyback
+2 Survive a crisis | Downturn | Pandemic | COVID | Drought
+2 Car repairs | Repairs
+3 Arbitrage | Carry trade
+3 Tax deduction | Negative gearing :: Negative gearing lets Australians borrow to buy investment property and deduct losses from other income. It's hotly debated.
+3 Bail | Bail money
+3 Ransom
+3 Rent-to-own
+4 Pay for a war | War bonds :: Australians bought war bonds and war savings certificates to lend money to the government in both world wars.
+5 Margin call
+6 Buy a football club :: Some of the world's biggest football clubs were bought with borrowed money, leaving the club itself to pay off the debt.
+x Because you're rich | Free money :: If you had plenty, you wouldn't need to borrow.

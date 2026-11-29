@@ -1,0 +1,58 @@
+id: accounting-checkout-items
+text: Name something you would find at a shop checkout.
+flavor: The register rings. The receipt prints. The thing behind the counter smiles with too many teeth.
+rules: Anything commonly found at or near a supermarket or shop checkout: equipment, people or the small things for sale there.
+section: Starters
+---
+1 Cash register | Register | Till | Checkout | Cash drawer | POS | Point of sale
+1 EFTPOS machine | EFTPOS | Card reader | Card machine | Eftpos terminal | Tap machine | Square reader
+1 Scanner | Barcode scanner | Scanner gun | Scales | Barcode | Barcodes
+1 Receipt | Receipts | Receipt printer | Docket
+1 Cashier | Checkout operator | Shop assistant | Staff | Worker
+1 Chocolate | Chocolate bars | Lollies | Lolly | Sweets | Gum | Chewing gum | Mints | Tic Tacs | Mentos | Candy
+2 Bags | Shopping bags | Plastic bags | Reusable bags | Green bags | Paper bags | Bag
+2 Conveyor belt | Belt | Divider | Checkout divider | Next customer bar
+2 Magazines | Magazine | Gossip magazines | Newspapers | Women's Weekly | TV Week | Puzzle books
+2 Self-checkout | Self checkout | Self-serve | Self service | Unexpected item in the bagging area | Bagging area :: Self-checkout machines are famous for one complaint: "Unexpected item in the bagging area".
+2 Drinks | Fridge | Drinks fridge | Cold drinks | Energy drinks | Water
+2 Batteries | Lighters | Phone chargers | Phone cards
+2 Gift cards | Gift card stand | iTunes cards | Prepaid cards | Phone recharge
+2 Queue | Line | Queue barrier | Lane | Express lane | 12 items or less | 12 items or fewer
+2 Trolley | Trolleys | Basket | Baskets | Shopping basket | Shopping trolley | Baket | Bascket
+2 Price checker | Price check | Price gun | Price tags
+2 Loyalty card | Flybuys | Everyday Rewards | Rewards card | Points
+2 Charity tin | Donation box | Charity box | Round up for charity | Coin collection tin
+2 Lip balm | Hand sanitiser | Tissues | Painkillers | Panadol
+2 Cigarettes | Tobacco | Smokes | Cigarette cabinet | Tobacco cabinet
+2 Lotto | Lotto tickets | Scratchies | Scratchie | Instant scratchies
+2 Coins | Cash | Change | Notes | Money | Float | Coin tray
+2 Security tag remover | Security tags | Anti-theft gates | Security gates | Security guard | CCTV | Camera | Mirror
+2 Snacks | Chips | Muesli bars | Protein bars | Nuts | Jerky
+2 Hot food | Pies | Sausage rolls | Hot chips | Pie warmer | Hot dogs | Slurpee | Slushie | Coffee machine
+2 Ice | Ice cream freezer | Ice cream
+2 Bag hooks | Bag stand | Bag carousel
+2 Sign | Signs | Opening hours sign | Card surcharge sign | Lane light | Lane number | Light
+2 Pen | Pens | Signature pad
+2 Phone | Phone stand | Phone holder
+2 Scale | Weighing scale | Produce scale
+2 Keychains | Souvenirs | Novelty items | Toys | Small toys | Kinder Surprise
+2 Sunglasses | Sunscreen | Reading glasses
+2 Hand basket stand | Basket stack
+2 Shelf talkers | Specials sign | Promotion
+2 Cash out | Cashout | Cash out machine
+2 Customer display | Screen | Display screen
+2 Shopping list | Coupons | Vouchers | Catalogue | Catalogues
+2 Bouncy balls | Gumball machine | Lolly machine
+2 Plastic cutlery | Napkins | Straws
+3 Impulse buys | Impulse purchases | Impulse items :: Shops put chocolate and magazines at the checkout because shoppers stuck in a queue make impulse buys.
+3 Customer service desk | Service desk | Returns counter
+3 Counterfeit pen | Note checker | UV light
+3 Shrink wrap | Bag sealer
+3 Microwave
+3 Supervisor | Manager | Duty manager | Supervisor key
+3 Void key | Void button | Override
+4 Bell | Service bell | Counter bell
+4 Spike | Receipt spike
+5 Penny tray | Take a penny leave a penny | Take a coin leave a coin
+6 Mechanical cash register | NCR register | Brass register :: The old brass cash registers rang a bell when the drawer opened, so the owner could hear every sale. That's where "ka-ching" comes from.
+x Pharmacist | Butcher | Baker :: They're in the shop, but not usually at the checkout.

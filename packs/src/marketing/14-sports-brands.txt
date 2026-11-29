@@ -1,0 +1,97 @@
+id: marketing-sports-brands
+text: Name a sportswear or sports equipment brand.
+flavor: The swoosh, the stripes, the leaping cat. Down here, the shoes still wait by the shore for their owners.
+rules: Any brand best known for sports clothing, shoes or gear.
+section: Brands
+---
+1 Nike
+1 Adidas | adidas
+1 Puma
+1 Reebok
+1 Under Armour | UnderArmour
+1 Asics | ASICS
+2 New Balance
+2 Converse
+2 Vans
+2 Skechers
+2 Fila | FILA
+2 Lululemon | lululemon
+2 Kappa
+2 Umbro
+2 Mizuno
+2 Brooks
+2 Saucony
+2 Hoka | Hoka One One | HOKA
+2 On | On Running | On Cloud
+2 Champion
+2 The North Face | North Face
+2 Patagonia
+2 Columbia
+2 Salomon
+2 Speedo :: Speedo began in Sydney in 1914 as MacRae Knitting Mills. The name came from a 1928 slogan, "Speed on in your Speedos".
+2 Rip Curl
+2 Billabong
+2 Quiksilver
+2 Kookaburra :: Kookaburra, a Melbourne firm since 1890, makes the red cricket balls used in most Test cricket around the world.
+2 Gray-Nicolls | Gray Nicolls
+2 Gilbert
+2 Sherrin :: Sherrin has made the official AFL football since the 1880s, when Tom Sherrin started stitching them in Melbourne.
+2 Steeden
+2 Wilson
+2 Spalding
+2 Head
+2 Babolat
+2 Yonex
+2 Slazenger
+2 Dunlop
+2 Callaway
+2 TaylorMade | Taylor Made
+2 Titleist
+2 Ping
+2 Rossignol
+2 Burton
+2 Oakley
+2 Canterbury | Canterbury of New Zealand
+2 Kathmandu
+2 Macpac
+2 Lorna Jane
+2 Gymshark
+2 Le Coq Sportif
+2 Lotto
+2 Diadora
+2 Joma
+2 Hummel
+2 Ellesse
+2 Russell Athletic
+2 Jordan | Air Jordan | Jordans
+2 Rebel | Rebel Sport
+2 Decathlon
+2 Arc'teryx | Arcteryx
+2 Garmin
+2 Fitbit
+2 Everlast
+2 Venum
+2 Bauer
+2 CCM
+2 Rawlings
+2 Easton
+2 Specialized
+2 Trek
+2 Giant
+2 Shimano
+2 Ironman
+3 Kayano | Gel-Kayano
+3 Volley | Dunlop Volley :: The Dunlop Volley, first made in 1939, became an Aussie classic worn by tennis stars, tradies and backyard cricketers alike.
+3 KT Tape | Rockstar
+3 Castore
+3 ISC
+3 Classic Sportswear
+3 BLK
+3 2XU :: 2XU, the compression sportswear brand, was founded in Melbourne in 2005. The name stands for "two times you".
+3 Ryderwear
+3 Body Glove
+4 Onitsuka Tiger | Onitsuka :: Asics grew out of Onitsuka Tiger, founded in Kobe in 1949. Nike's founders first sold Onitsuka shoes before making their own.
+5 Blue Ribbon Sports :: Nike started in 1964 as Blue Ribbon Sports, selling Japanese running shoes out of a car boot.
+6 Gebrüder Dassler | Dassler Brothers :: Adidas and Puma were one shoe company until two German brothers, Adi and Rudolf Dassler, split in 1948. Their town still remembers the feud.
+x Sportsgirl | Sportscraft :: Despite the name, that's a fashion label, not sportswear.
+3 Skins :: Skins, the compression sportswear brand, was founded in Australia in 1996.

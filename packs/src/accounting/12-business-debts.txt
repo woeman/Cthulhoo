@@ -1,0 +1,52 @@
+id: accounting-business-debts
+text: Name something a business might owe, a liability.
+flavor: Every debt is a chain, and chains pull downward.
+rules: Anything a business commonly owes to others and must pay or settle later.
+section: The ledger
+---
+1 Loan | Loans | Bank loan | Business loan | Debt | Debts | Borrowings
+1 Accounts payable | Creditors | Payables | Trade creditors | Bills | Unpaid bills | Money owed to suppliers
+1 Tax | Tax payable | Income tax payable | Company tax | Taxes owing | Tax owing
+1 Wages | Wages payable | Salaries payable | Unpaid wages | Accrued wages
+1 Mortgage | Mortgages | Mortgage payable
+1 Credit card | Credit card debt | Business credit card
+2 GST | GST payable | GST owing | BAS | BAS payable
+2 PAYG withholding | PAYG | Tax withheld
+2 Superannuation | Super | Super payable | Super guarantee | Superannuation payable | Unpaid super
+2 Overdraft | Bank overdraft
+2 Rent | Rent owing | Rent payable | Accrued rent
+2 Lease | Leases | Lease liability | Lease liabilities | Finance lease | Car lease | Hire purchase
+2 Annual leave | Leave owing | Employee leave | Long service leave | Provision for leave | Employee entitlements | Provisions
+2 Bonds | Debentures | Corporate bonds | Notes
+2 Dividends payable | Dividends | Dividends owing
+2 Interest | Interest payable | Accrued interest
+2 Unearned revenue | Deferred revenue | Income received in advance | Customer deposits | Deposits | Prepayments from customers | Gift cards | Gift vouchers | Unredeemed gift cards
+2 Accrued expenses | Accruals | Accrued liabilities
+2 Payroll tax | Payroll tax payable
+2 Electricity bill | Utilities | Phone bill | Bills owing
+2 Line of credit | Credit line | Trade credit
+2 Loans from owners | Director's loan | Loan from director | Shareholder loan | Owner loan
+2 Provision for warranties | Warranties | Warranty claims | Refunds owing | Returns
+2 Lawsuits | Legal claims | Damages | Fines | Penalties | Court costs | Settlements
+2 Fringe benefits tax | FBT
+2 Workers' compensation | Workers comp | WorkCover premiums
+2 Insurance premiums | Insurance owing
+2 Equipment finance | Asset finance | Chattel mortgage | Vendor finance
+2 Invoice finance | Factoring | Debtor finance
+2 Supplier credit | Store credit
+2 Buy now pay later | Afterpay | Zip
+2 Loyalty points | Frequent flyer points | Points owed | Reward points :: Airlines record frequent flyer points as a liability, since they owe flights for them. Qantas owes billions in points.
+2 Customs duty | Duties | Stamp duty | Land tax | Council rates
+2 Redundancy | Redundancy pay | Termination payments
+2 Make good | Make-good provision | Restoration provision | Rehabilitation | Mine rehabilitation
+2 Deferred tax liability | Deferred tax
+2 Convertible notes | Convertible bonds
+3 Contingent liabilities | Contingent liability | Guarantees | Bank guarantee
+3 Pension obligations | Defined benefit obligation
+3 Unclaimed money | Unclaimed wages | Unpresented cheques
+3 Bills of exchange | Promissory notes | Commercial paper
+3 Margin loan | Margin call
+3 Payday loan | Loan shark
+5 Rehabilitation bond | Environmental bond
+6 Perpetual bonds | Consols :: Britain borrowed with "consols" from 1751. Some of that debt, dating back to the South Sea Bubble, was only repaid in 2015.
+x Cash | Equipment | Buildings | Stock :: That's an asset, something the business owns, not owes.

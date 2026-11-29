@@ -1,0 +1,65 @@
+id: accounting-business-insurance
+text: Name a type of insurance a person or business can buy.
+flavor: Every ship is insured. The insurers simply never expected so many to come here.
+rules: Any common kind of insurance cover for people, homes, vehicles or businesses.
+section: Starters
+---
+1 Car insurance | Car | Motor insurance | Vehicle insurance | Comprehensive | Comprehensive car insurance | Third party | Third party property | CTP | Green slip
+1 Home insurance | Home | House insurance | Building insurance | Buildings insurance | Home and contents
+1 Contents insurance | Contents | Renters insurance
+1 Health insurance | Private health | Private health insurance | Medical insurance | Hospital cover | Extras cover | Extras
+1 Life insurance | Life | Life cover | Death cover
+1 Travel insurance | Travel
+2 Income protection | Income protection insurance | Salary continuance
+2 Public liability | Public liability insurance | Liability | General liability
+2 Professional indemnity | PI insurance | Malpractice insurance | Errors and omissions | Indemnity insurance
+2 Workers' compensation | Workers comp | WorkCover | Workers compensation | iCare
+2 Pet insurance | Pet
+2 Landlord insurance | Landlord
+2 TPD | Total and permanent disability | Disability insurance
+2 Trauma insurance | Critical illness insurance | Trauma cover
+2 Business interruption | Business interruption insurance | Loss of profits
+2 Cyber insurance | Cyber liability | Cyber cover
+2 Product liability | Product recall insurance | Recall insurance
+2 Funeral insurance | Funeral cover | Funeral plan
+2 Boat insurance | Marine insurance | Cargo insurance | Hull insurance
+2 Motorcycle insurance | Bike insurance | Caravan insurance
+2 Mortgage insurance | Lenders mortgage insurance | LMI | Mortgage protection
+2 Flood insurance | Flood cover | Storm cover | Bushfire cover | Cyclone cover
+2 Crop insurance | Farm insurance | Livestock insurance
+2 Key person insurance | Key man insurance
+2 Directors and officers | D&O | Management liability
+2 Event insurance | Wedding insurance
+2 Equipment insurance | Machinery breakdown | Tool insurance
+2 Fidelity insurance | Theft insurance | Employee theft
+2 Phone insurance | Gadget insurance | AppleCare | Extended warranty
+2 Credit card insurance | Loan protection | Consumer credit insurance
+2 Rental car insurance | Excess cover | Excess insurance | Rental excess
+2 Home warranty | Builders warranty | Home building compensation
+2 Dental insurance | Optical | Ambulance cover | Ambulance insurance
+2 Strata insurance | Body corporate insurance
+2 Reinsurance :: Insurers buy insurance too. Reinsurance spreads the risk of a giant disaster across companies worldwide.
+2 Sports insurance | Sports injury insurance
+2 Trade credit insurance | Credit insurance
+2 Political risk insurance
+2 Kidnap and ransom | K&R
+2 Terrorism insurance
+2 Art insurance | Jewellery insurance | Valuables insurance
+2 Fire insurance | Fire
+2 Earthquake insurance
+2 Hail insurance
+2 Glass insurance | Plate glass
+2 Commercial vehicle insurance | Fleet insurance | Truck insurance
+2 Unemployment insurance
+2 Accident insurance | Personal accident
+3 Parametric insurance :: Parametric insurance pays out automatically when something measurable happens, like wind passing a set speed, without counting the damage.
+3 Catastrophe bonds | Cat bonds
+3 Title insurance
+3 Bloodstock insurance | Racehorse insurance
+3 Hole-in-one insurance :: Golf clubs buy hole-in-one insurance so they can offer a car as a prize without risking having to pay for it.
+3 Weather insurance | Rain insurance | Pluvius
+3 Wedding cancellation
+4 Body part insurance | Legs insurance | Voice insurance :: Some performers insure body parts. Mariah Carey's legs and Bruce Springsteen's voice are said to have been insured.
+5 Alien abduction insurance :: Novelty policies for alien abduction have been sold, mostly as a joke. Claims are rare.
+6 Lloyd's of London | Lloyd's | Bottomry | Respondentia :: Bottomry was an old loan on a ship's hull, repaid only if the voyage succeeded. Lloyd's of London grew out of insuring such voyages.
+x Tax | Superannuation | Savings :: Useful, but not a kind of insurance.

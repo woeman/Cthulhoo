@@ -1,0 +1,56 @@
+id: accounting-car-costs
+text: Name a cost of owning a car.
+flavor: The car rusts on the sea floor now, but the rego reminder still comes.
+rules: Any common cost of buying, running or keeping a car in Australia.
+section: Starters
+---
+1 Petrol | Fuel | Gas | Diesel | Fuel costs | Filling up | Charging | Electricity
+1 Insurance | Car insurance | Comprehensive insurance | Third party insurance
+1 Rego | Registration | Car registration | Car rego
+1 Servicing | Service | Car service | Maintenance | Mechanic | Repairs | Fixing it
+1 Tyres | Tires | New tyres | Tyre rotation | Wheel alignment
+1 Car loan | Loan | Finance | Repayments | Car repayments | Interest | Lease | Novated lease
+2 CTP | Green slip | Compulsory third party | Pink slip | Blue slip
+2 Parking | Parking fees | Parking fines | Parking tickets | Car park
+2 Tolls | Toll | E-tag | E-toll | Linkt | Toll roads | Toll fines
+2 Depreciation | Losing value | Resale value
+2 Car wash | Washing | Cleaning | Detailing | Car detailing
+2 Oil change | Oil | Engine oil | Coolant | Brake fluid | Windscreen washer fluid
+2 Battery | Car battery | New battery
+2 Brakes | Brake pads | Brake discs | Rotors
+2 Roadside assistance | NRMA | RACV | RACQ | RAA | RAC | RACT | AANT | Roadside
+2 Fines | Speeding fines | Speeding tickets | Red light camera | Demerit points | Camera fines
+2 Licence | Driver's licence | Drivers licence | Licence renewal | Driving lessons | Learner's permit
+2 Windscreen | Windscreen repair | Chips | Windscreen replacement
+2 Smash repairs | Panel beating | Dents | Scratches | Accident repairs | Excess | Insurance excess
+2 Accessories | Car accessories | Seat covers | Floor mats | Phone holder | Dashcam | Dash cam | Tow bar | Roof racks | Tint | Window tinting
+2 Car seat | Baby seat | Booster seat
+2 Stamp duty | Transfer fee | Transfer of registration
+2 Garage | Carport | Storage
+2 Air freshener | Air fresheners
+2 Wipers | Wiper blades
+2 Pink slip inspection | Roadworthy | Roadworthy certificate | RWC | Safety certificate | Inspection
+2 Air conditioning | Aircon regas | Air con
+2 Spare tyre | Jack
+2 Lights | Bulbs | Headlights | Globes
+2 Timing belt | Clutch | Gearbox | Transmission | Engine | Suspension | Shock absorbers | Exhaust | Muffler | Radiator | Alternator | Spark plugs | Filters | Air filter
+2 Fuel additives | AdBlue
+2 Car audio | Sound system | Stereo | Speakers
+2 Towing | Tow truck
+2 GPS | Navigation | Sat nav
+2 Logbook service | Dealer servicing
+2 Number plates | Personalised plates | Custom plates
+2 Charger | Home charger | Charging cable | EV charging
+2 Breakdown | Breakdowns
+2 Tax | Luxury car tax | GST | Fringe benefits tax | FBT
+2 Speed cameras | Mobile phone camera fines
+2 Hail damage | Hail
+3 Opportunity cost :: The money spent on a car could have been saved or invested. Economists call what you give up the opportunity cost.
+3 Financing fees | Establishment fee | Balloon payment
+3 Extended warranty | Warranty
+3 Car club | Car sharing
+3 Paint protection | Rust proofing | Rust protection | Rust
+4 Kangaroo damage | Roo bar | Bull bar | Roo strike :: Roo strikes cause thousands of insurance claims each year in Australia, which is why many country cars wear bull bars.
+5 Car registration stickers | Rego sticker :: Most states stopped putting rego stickers on windscreens in the 2010s. Cameras check registration now.
+6 Wheel clamping | Clamping | Towaway fees | Impound fees | Impound :: Cars towed away in Sydney or Melbourne can cost hundreds of dollars to get back from the pound.
+x Bus fare | Train ticket | Bike :: That's a cost of not owning a car.

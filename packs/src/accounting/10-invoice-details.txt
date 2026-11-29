@@ -1,0 +1,45 @@
+id: accounting-invoice-details
+text: Name something you would find on an invoice or tax invoice.
+flavor: The invoice arrived by tide, damp and very late. The amount owing had grown.
+rules: Any detail, line or figure commonly printed on a business invoice in Australia.
+section: Recording
+---
+1 Total | Total amount | Amount due | Total due | Amount owing | Balance due | Grand total | Total payable | Amount | Price total
+1 Date | Invoice date | Issue date | Date of issue
+1 Invoice number | Invoice no | Invoice # | Reference number | Reference | Invoice ID | Invoice num | Invoice numbr | Invoice n
+1 GST | Goods and services tax | GST amount | Tax | Tax amount
+1 ABN | Australian Business Number
+2 Due date | Payment due | Pay by | Payment terms | Terms | Net 30 | 30 days | 14 days | Due on receipt
+2 Business name | Company name | Supplier name | Seller | Trading name | From | Name | Names
+2 Customer name | Client name | Bill to | Billed to | Buyer | To | Customer details
+2 Address | Business address | Billing address | Delivery address | Shipping address
+2 Description | Item description | Items | Goods | Services | Line items | Products | Item
+2 Quantity | Qty | Units | Hours
+2 Unit price | Price | Rate | Hourly rate | Price each | Cost
+2 Subtotal | Sub-total | Sub total
+2 Bank details | BSB | Account number | Account name | Bank account | Payment details | How to pay
+2 Logo | Company logo | Letterhead
+2 Phone number | Email | Contact details | Website | Phone
+2 Tax invoice | The words "Tax invoice" | Heading :: In Australia, an invoice for $82.50 or more including GST must show the words "Tax invoice" for the buyer to claim the GST back.
+2 Discount | Discounts | Early payment discount | Less discount
+2 Shipping | Delivery | Freight | Postage | Delivery fee
+2 Purchase order number | PO number | Order number | PO
+2 Late fee | Late payment fee | Interest on overdue | Penalty
+2 BPAY | Biller code | BPAY reference | PayID | Pay online | Credit card payment | QR code
+2 Notes | Comments | Thank you | Thanks for your business | Message
+2 Signature | Authorised by
+2 Customer number | Customer ID | Client number
+2 Credit card surcharge | Surcharge | Card fee
+2 Deposit | Deposit paid | Amount paid | Payments received | Balance
+2 Currency | AUD | Dollars
+3 GST-free items | GST free | Input taxed | Exempt
+3 ACN | Australian Company Number
+3 Job number | Project name | Job reference
+3 Payment remittance | Remittance advice | Remittance slip | Tear-off slip
+3 Retention | Retention amount
+3 Tax rate | 10% | Tax code
+3 Invoice status | Paid | Unpaid | Overdue | Draft | Stamp | Paid stamp
+4 eInvoice | e-invoicing | Peppol :: Peppol e-invoicing lets businesses send invoices straight from one accounting system to another, with no paper or PDF.
+5 RCTI | Recipient-created tax invoice :: A recipient-created tax invoice is made by the buyer, not the seller. Farmers selling livestock or grain often receive them.
+6 Common seal | Company seal | Embossed seal :: Australian companies once had to stamp documents with a common seal. Since 1998 it has been optional.
+x Receipt | Quote | Invoice :: That's a document in itself. What's printed on the invoice?
