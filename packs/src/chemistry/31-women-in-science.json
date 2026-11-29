@@ -1,0 +1,484 @@
+{
+ "id": "chemistry-women-in-science",
+ "text": "Name a famous woman in science or maths.",
+ "category": "science",
+ "flavor": "They counted stars, cracked codes and split atoms, often unthanked. The deep has a long memory.",
+ "rules": "Any woman known for her work in science, medicine, maths or engineering, past or present, by name.",
+ "answers": [
+  {
+   "answer": "Marie Curie",
+   "aliases": [
+    "Curie",
+    "Madame Curie",
+    "Marie Skłodowska-Curie"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ada Lovelace",
+   "aliases": [
+    "Lovelace",
+    "Augusta Ada King"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rosalind Franklin",
+   "aliases": [
+    "Franklin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jane Goodall",
+   "aliases": [
+    "Goodall"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Florence Nightingale",
+   "aliases": [
+    "Nightingale"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Katherine Johnson",
+   "tier": 2
+  },
+  {
+   "answer": "Grace Hopper",
+   "aliases": [
+    "Admiral Grace Hopper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hedy Lamarr",
+   "aliases": [
+    "Lamarr"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rachel Carson",
+   "aliases": [
+    "Carson"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mary Anning",
+   "aliases": [
+    "Anning"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lise Meitner",
+   "aliases": [
+    "Meitner"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Emmy Noether",
+   "aliases": [
+    "Noether"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dorothy Hodgkin",
+   "aliases": [
+    "Dorothy Crowfoot Hodgkin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Barbara McClintock",
+   "aliases": [
+    "McClintock"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jennifer Doudna",
+   "aliases": [
+    "Doudna"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Valentina Tereshkova",
+   "aliases": [
+    "Tereshkova"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sally Ride",
+   "aliases": [
+    "Ride"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mae Jemison",
+   "aliases": [
+    "Jemison"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dian Fossey",
+   "aliases": [
+    "Fossey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Henrietta Swan Leavitt",
+   "aliases": [
+    "Henrietta Leavitt",
+    "Leavitt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Caroline Herschel",
+   "tier": 2
+  },
+  {
+   "answer": "Cecilia Payne",
+   "aliases": [
+    "Cecilia Payne-Gaposchkin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vera Rubin",
+   "aliases": [
+    "Rubin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jocelyn Bell Burnell",
+   "aliases": [
+    "Jocelyn Bell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chien-Shiung Wu",
+   "aliases": [
+    "C. S. Wu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gertrude Elion",
+   "aliases": [
+    "Elion"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tu Youyou",
+   "tier": 2
+  },
+  {
+   "answer": "Elizabeth Blackburn",
+   "aliases": [
+    "Blackburn"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fiona Wood",
+   "tier": 2
+  },
+  {
+   "answer": "Katalin Karikó",
+   "aliases": [
+    "Kariko"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Emmanuelle Charpentier",
+   "aliases": [
+    "Charpentier"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Donna Strickland",
+   "aliases": [
+    "Strickland"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Andrea Ghez",
+   "aliases": [
+    "Ghez"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Maryam Mirzakhani",
+   "aliases": [
+    "Mirzakhani"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hypatia",
+   "tier": 3
+  },
+  {
+   "answer": "Sophie Germain",
+   "aliases": [
+    "Germain"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mary Somerville",
+   "aliases": [
+    "Somerville"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Irène Joliot-Curie",
+   "tier": 3
+  },
+  {
+   "answer": "Gerty Cori",
+   "aliases": [
+    "Cori"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rita Levi-Montalcini",
+   "tier": 3
+  },
+  {
+   "answer": "Françoise Barré-Sinoussi",
+   "aliases": [
+    "Barre-Sinoussi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Margaret Hamilton",
+   "tier": 3
+  },
+  {
+   "answer": "Dorothy Vaughan",
+   "tier": 3
+  },
+  {
+   "answer": "Mary Jackson",
+   "tier": 3
+  },
+  {
+   "answer": "Elizabeth Garrett Anderson",
+   "tier": 3
+  },
+  {
+   "answer": "Elizabeth Blackwell",
+   "tier": 3
+  },
+  {
+   "answer": "Mary Seacole",
+   "aliases": [
+    "Seacole"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nettie Stevens",
+   "tier": 3
+  },
+  {
+   "answer": "Annie Jump Cannon",
+   "tier": 3
+  },
+  {
+   "answer": "Maria Mitchell",
+   "tier": 3
+  },
+  {
+   "answer": "Williamina Fleming",
+   "tier": 3
+  },
+  {
+   "answer": "Ruby Payne-Scott",
+   "tier": 3
+  },
+  {
+   "answer": "Penny Sackett",
+   "tier": 3
+  },
+  {
+   "answer": "Michelle Simmons",
+   "tier": 3
+  },
+  {
+   "answer": "Suzanne Cory",
+   "tier": 3
+  },
+  {
+   "answer": "Ida Freund",
+   "tier": 3
+  },
+  {
+   "answer": "Ellen Ochoa",
+   "tier": 3
+  },
+  {
+   "answer": "Peggy Whitson",
+   "tier": 3
+  },
+  {
+   "answer": "Eileen Collins",
+   "tier": 3
+  },
+  {
+   "answer": "Shirley Ann Jackson",
+   "tier": 3
+  },
+  {
+   "answer": "Temple Grandin",
+   "aliases": [
+    "Grandin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gladys West",
+   "tier": 3
+  },
+  {
+   "answer": "Rosalind Picard",
+   "tier": 3
+  },
+  {
+   "answer": "Fei-Fei Li",
+   "tier": 3
+  },
+  {
+   "answer": "Joan Clarke",
+   "tier": 3
+  },
+  {
+   "answer": "Kathleen Lonsdale",
+   "tier": 3
+  },
+  {
+   "answer": "Inge Lehmann",
+   "tier": 3
+  },
+  {
+   "answer": "Marie Tharp",
+   "tier": 3
+  },
+  {
+   "answer": "Stephanie Kwolek",
+   "tier": 3
+  },
+  {
+   "answer": "Patricia Bath",
+   "tier": 3
+  },
+  {
+   "answer": "Virginia Apgar",
+   "aliases": [
+    "Apgar score"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hildegard of Bingen",
+   "tier": 3
+  },
+  {
+   "answer": "Émilie du Châtelet",
+   "tier": 3
+  },
+  {
+   "answer": "Maria Gaetana Agnesi",
+   "aliases": [
+    "Agnesi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sofia Kovalevskaya",
+   "aliases": [
+    "Kovalevskaya"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mary Cartwright",
+   "tier": 3
+  },
+  {
+   "answer": "Karen Uhlenbeck",
+   "tier": 3
+  },
+  {
+   "answer": "Hattie Alexander",
+   "tier": 3
+  },
+  {
+   "answer": "Alice Ball",
+   "tier": 3
+  },
+  {
+   "answer": "Lillian Gilbreth",
+   "tier": 3
+  },
+  {
+   "answer": "Edith Clarke",
+   "tier": 3
+  },
+  {
+   "answer": "Wang Zhenyi",
+   "tier": 6,
+   "lore": "A Qing dynasty astronomer who, in the 1700s, used a lamp, a mirror and a round table to show how eclipses work. She died at 29."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Scientist",
+   "aliases": [
+    "Science",
+    "Doctor",
+    "Nurse",
+    "Engineer",
+    "Mathematician",
+    "Astronaut"
+   ],
+   "reason": "Which woman? The deep wants a name."
+  },
+  {
+   "answer": "Albert Einstein",
+   "aliases": [
+    "Isaac Newton",
+    "Charles Darwin",
+    "Stephen Hawking",
+    "Nikola Tesla"
+   ],
+   "reason": "A great scientist, but not a woman."
+  }
+ ],
+ "section": "History of chemistry"
+}

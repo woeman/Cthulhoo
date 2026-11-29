@@ -1,0 +1,412 @@
+{
+ "id": "ethics-energy-sources",
+ "text": "Name a source of energy.",
+ "category": "science",
+ "flavor": "Coal, sun, wind and atoms split in half. The deep still runs on the oldest one: pressure and darkness.",
+ "rules": "Any fuel or source used to make power or heat, renewable or not.",
+ "answers": [
+  {
+   "answer": "Solar",
+   "aliases": [
+    "Solar power",
+    "Solar energy",
+    "Sun",
+    "Sunlight",
+    "Solar panels"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Wind",
+   "aliases": [
+    "Wind power",
+    "Wind energy",
+    "Wind turbines",
+    "Wind farm"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Coal",
+   "tier": 1
+  },
+  {
+   "answer": "Nuclear",
+   "aliases": [
+    "Nuclear power",
+    "Nuclear energy",
+    "Nuclear fission",
+    "Fission",
+    "Uranium"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Oil",
+   "aliases": [
+    "Petroleum",
+    "Crude oil",
+    "Petrol",
+    "Gasoline",
+    "Diesel"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gas",
+   "aliases": [
+    "Natural gas",
+    "LNG",
+    "Methane"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hydro",
+   "aliases": [
+    "Hydroelectric",
+    "Hydroelectricity",
+    "Hydropower",
+    "Water",
+    "Dams"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Geothermal",
+   "aliases": [
+    "Geothermal energy",
+    "Geothermal power"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tidal",
+   "aliases": [
+    "Tidal power",
+    "Tidal energy",
+    "Tides"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wave",
+   "aliases": [
+    "Wave power",
+    "Wave energy",
+    "Waves"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Biomass",
+   "aliases": [
+    "Biofuel",
+    "Biofuels",
+    "Bioenergy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wood",
+   "aliases": [
+    "Firewood",
+    "Timber",
+    "Logs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hydrogen",
+   "aliases": [
+    "Green hydrogen",
+    "Fuel cell",
+    "Hydrogen fuel cell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nuclear fusion",
+   "aliases": [
+    "Fusion"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ethanol",
+   "aliases": [
+    "Bioethanol"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Biodiesel",
+   "tier": 2
+  },
+  {
+   "answer": "Biogas",
+   "tier": 2
+  },
+  {
+   "answer": "Batteries",
+   "aliases": [
+    "Battery"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Food",
+   "aliases": [
+    "Calories"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kerosene",
+   "aliases": [
+    "Paraffin",
+    "Jet fuel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "LPG",
+   "aliases": [
+    "Propane",
+    "Butane",
+    "Autogas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Charcoal",
+   "tier": 2
+  },
+  {
+   "answer": "Peat",
+   "tier": 2
+  },
+  {
+   "answer": "Muscle power",
+   "aliases": [
+    "Human power",
+    "Pedal power",
+    "Elbow grease"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Animal power",
+   "aliases": [
+    "Horses",
+    "Oxen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coal seam gas",
+   "aliases": [
+    "Fracking",
+    "Shale gas",
+    "Coal seam"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oil sands",
+   "aliases": [
+    "Tar sands",
+    "Shale oil"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thorium",
+   "tier": 3
+  },
+  {
+   "answer": "Plutonium",
+   "tier": 3
+  },
+  {
+   "answer": "Lignite",
+   "aliases": [
+    "Brown coal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anthracite",
+   "aliases": [
+    "Black coal",
+    "Coke"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dung",
+   "aliases": [
+    "Cow dung",
+    "Manure"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tallow",
+   "tier": 3
+  },
+  {
+   "answer": "Landfill gas",
+   "tier": 3
+  },
+  {
+   "answer": "Waste-to-energy",
+   "aliases": [
+    "Rubbish",
+    "Garbage",
+    "Incineration"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ocean thermal energy",
+   "aliases": [
+    "OTEC"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Osmotic power",
+   "aliases": [
+    "Blue energy",
+    "Salinity gradient"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pumped hydro",
+   "aliases": [
+    "Snowy 2.0"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Concentrated solar",
+   "aliases": [
+    "Solar thermal",
+    "CSP"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Solar hot water",
+   "tier": 3
+  },
+  {
+   "answer": "Heat pump",
+   "tier": 3
+  },
+  {
+   "answer": "Static electricity",
+   "tier": 3
+  },
+  {
+   "answer": "Lightning",
+   "tier": 3
+  },
+  {
+   "answer": "Compressed air",
+   "tier": 3
+  },
+  {
+   "answer": "Flywheel",
+   "tier": 3
+  },
+  {
+   "answer": "Dark energy",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A cosmic mystery, not something we can plug into. The deep lets you dream."
+    }
+   ]
+  },
+  {
+   "answer": "Hamster wheel",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Small, furry and unreliable. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Piezoelectricity",
+   "aliases": [
+    "Piezoelectric"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Radioisotope",
+   "aliases": [
+    "RTG",
+    "Radioisotope thermoelectric generator"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Methane hydrate",
+   "aliases": [
+    "Fire ice"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Algae fuel",
+   "aliases": [
+    "Algae"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bagasse",
+   "aliases": [
+    "Sugar cane"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ammonia",
+   "tier": 3
+  },
+  {
+   "answer": "Whale oil",
+   "aliases": [
+    "Sperm oil",
+    "Spermaceti"
+   ],
+   "tier": 6,
+   "lore": "Oil from whales lit the lamps of the 1800s and sent whalers to every ocean. The deep remembers what it cost the whales."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Energy",
+   "aliases": [
+    "Power",
+    "Electricity",
+    "Fuel",
+    "Power station",
+    "Power plant",
+    "Grid",
+    "Renewable",
+    "Renewables",
+    "Fossil fuel",
+    "Fossil fuels"
+   ],
+   "reason": "Which source? The deep wants a name."
+  }
+ ],
+ "section": "Sustainability"
+}

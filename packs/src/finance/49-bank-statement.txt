@@ -1,0 +1,53 @@
+id: finance-bank-statement
+text: Name something you would see on a bank statement.
+flavor: Your statement arrives soaked through. One transaction reads "R'lyeh Pty Ltd". You do not remember it.
+rules: Anything printed on a bank or credit card statement: figures, details, words or types of transaction.
+section: Banking
+---
+1 Balance | Opening balance | Closing balance | Account balance | Available balance
+1 Transactions | Purchases | Spending | Payments
+1 Date | Dates | Transaction date | Statement date
+1 Deposits | Credits | Money in | Income
+1 Withdrawals | Debits | Money out
+1 Account number | Account no
+1 Name | Your name | Account name | Account holder
+2 BSB | BSB number | Branch number
+2 Address | Your address
+2 Bank name | Bank logo | Logo
+2 Interest | Interest paid | Interest charged | Interest earned
+2 Fees | Account fees | Bank fees | Charges | Monthly fee | ATM fees
+2 Statement period | Period | From and to dates
+2 Shop names | Merchant | Merchant names | Store names | Descriptions | Description
+2 Salary | Pay | Wages | Pay day
+2 Transfers | Transfer | Transfer in | Transfer out | Internal transfer
+2 ATM withdrawal | Cash withdrawal | ATM
+2 Direct debits | Direct debit | Recurring payments | Subscriptions | Netflix | Spotify
+2 EFTPOS | EFTPOS purchase | Card purchase | Visa purchase | Debit card purchase
+2 Refund | Refunds | Reversal
+2 Total | Totals | Total debits | Total credits
+2 Page number | Page | Pages
+2 Overdraft | Overdrawn | Overdraft limit
+2 Minimum payment | Minimum repayment | Amount due | Due date | Payment due date
+2 Credit limit | Available credit | Limit
+2 Card number | Last four digits
+2 BPAY | BPAY payment | Biller code
+2 PayID | Osko | Fast payment
+2 Reference | Reference number | Receipt number
+2 Customer number | Customer ID | Client number
+2 Contact details | Phone number | Website | Help line
+2 Foreign transaction fee | International transaction fee | Currency conversion
+2 Dishonour fee | Declined payment | Bounced payment | Failed payment
+2 Annual fee
+2 Tax file number | TFN | TFN withheld
+2 Cheque | Cheque deposit | Cheque number
+2 Cash advance
+2 Rewards points | Points
+2 Pending | Pending transactions
+3 Carried forward | Brought forward | Balance carried forward
+3 Fine print | Terms and conditions | Disclaimer
+3 Scam warning | Fraud warning
+3 Barcode | QR code
+3 Australian credit licence | AFSL | ABN | Australian credit licence number
+3 Comparison rate | Annual percentage rate | APR | Purchase rate
+3 Running balance
+6 Dr and Cr :: "Dr" and "Cr" mark debits and credits. They come from the Latin "debere" and "credere": to owe, and to trust.

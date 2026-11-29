@@ -1,0 +1,408 @@
+{
+ "id": "languages-scary-words",
+ "text": "Give a word that means scary or frightening.",
+ "category": "language",
+ "flavor": "Eerie, uncanny, blood-curdling. The deep collects these words; it is described by most of them.",
+ "rules": "Any adjective meaning scary, frightening, creepy or horrifying.",
+ "answers": [
+  {
+   "answer": "Scary",
+   "tier": 1
+  },
+  {
+   "answer": "Frightening",
+   "tier": 1
+  },
+  {
+   "answer": "Creepy",
+   "tier": 1
+  },
+  {
+   "answer": "Spooky",
+   "tier": 1
+  },
+  {
+   "answer": "Terrifying",
+   "tier": 1
+  },
+  {
+   "answer": "Horrifying",
+   "tier": 1
+  },
+  {
+   "answer": "Eerie",
+   "tier": 1
+  },
+  {
+   "answer": "Petrifying",
+   "tier": 2
+  },
+  {
+   "answer": "Chilling",
+   "tier": 2
+  },
+  {
+   "answer": "Spine-chilling",
+   "tier": 2
+  },
+  {
+   "answer": "Hair-raising",
+   "tier": 2
+  },
+  {
+   "answer": "Bloodcurdling",
+   "tier": 2
+  },
+  {
+   "answer": "Ghastly",
+   "tier": 2
+  },
+  {
+   "answer": "Gruesome",
+   "tier": 2
+  },
+  {
+   "answer": "Grisly",
+   "tier": 2
+  },
+  {
+   "answer": "Macabre",
+   "tier": 2
+  },
+  {
+   "answer": "Sinister",
+   "tier": 2
+  },
+  {
+   "answer": "Menacing",
+   "tier": 2
+  },
+  {
+   "answer": "Ominous",
+   "tier": 2
+  },
+  {
+   "answer": "Uncanny",
+   "tier": 2
+  },
+  {
+   "answer": "Unnerving",
+   "tier": 2
+  },
+  {
+   "answer": "Unsettling",
+   "tier": 2
+  },
+  {
+   "answer": "Disturbing",
+   "tier": 2
+  },
+  {
+   "answer": "Alarming",
+   "tier": 2
+  },
+  {
+   "answer": "Daunting",
+   "tier": 2
+  },
+  {
+   "answer": "Intimidating",
+   "tier": 2
+  },
+  {
+   "answer": "Fearsome",
+   "tier": 2
+  },
+  {
+   "answer": "Fearful",
+   "tier": 2
+  },
+  {
+   "answer": "Dreadful",
+   "tier": 2
+  },
+  {
+   "answer": "Horrible",
+   "aliases": [
+    "Horrid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Horrific",
+   "tier": 2
+  },
+  {
+   "answer": "Horrendous",
+   "tier": 2
+  },
+  {
+   "answer": "Hideous",
+   "tier": 2
+  },
+  {
+   "answer": "Monstrous",
+   "tier": 2
+  },
+  {
+   "answer": "Nightmarish",
+   "tier": 2
+  },
+  {
+   "answer": "Haunting",
+   "tier": 2
+  },
+  {
+   "answer": "Ghostly",
+   "tier": 2
+  },
+  {
+   "answer": "Ghoulish",
+   "tier": 3
+  },
+  {
+   "answer": "Spectral",
+   "tier": 3
+  },
+  {
+   "answer": "Weird",
+   "tier": 3
+  },
+  {
+   "answer": "Freaky",
+   "tier": 3
+  },
+  {
+   "answer": "Hellish",
+   "tier": 3
+  },
+  {
+   "answer": "Demonic",
+   "tier": 3
+  },
+  {
+   "answer": "Diabolical",
+   "tier": 3
+  },
+  {
+   "answer": "Fiendish",
+   "tier": 3
+  },
+  {
+   "answer": "Unholy",
+   "tier": 3
+  },
+  {
+   "answer": "Morbid",
+   "tier": 3
+  },
+  {
+   "answer": "Grim",
+   "tier": 3
+  },
+  {
+   "answer": "Dire",
+   "tier": 3
+  },
+  {
+   "answer": "Grotesque",
+   "tier": 3
+  },
+  {
+   "answer": "Shocking",
+   "tier": 3
+  },
+  {
+   "answer": "Startling",
+   "tier": 3
+  },
+  {
+   "answer": "Harrowing",
+   "tier": 3
+  },
+  {
+   "answer": "Bone-chilling",
+   "tier": 3
+  },
+  {
+   "answer": "Heart-stopping",
+   "tier": 3
+  },
+  {
+   "answer": "Nerve-racking",
+   "aliases": [
+    "Nerve-wracking"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Scarifying",
+   "tier": 3
+  },
+  {
+   "answer": "Formidable",
+   "tier": 3
+  },
+  {
+   "answer": "Appalling",
+   "tier": 3
+  },
+  {
+   "answer": "Awful",
+   "tier": 3
+  },
+  {
+   "answer": "Terrible",
+   "tier": 3
+  },
+  {
+   "answer": "Baleful",
+   "tier": 3
+  },
+  {
+   "answer": "Malevolent",
+   "tier": 3
+  },
+  {
+   "answer": "Malignant",
+   "tier": 3
+  },
+  {
+   "answer": "Threatening",
+   "tier": 3
+  },
+  {
+   "answer": "Foreboding",
+   "tier": 3
+  },
+  {
+   "answer": "Portentous",
+   "tier": 3
+  },
+  {
+   "answer": "Unearthly",
+   "tier": 3
+  },
+  {
+   "answer": "Otherworldly",
+   "tier": 3
+  },
+  {
+   "answer": "Lurid",
+   "tier": 3
+  },
+  {
+   "answer": "Shivery",
+   "tier": 3
+  },
+  {
+   "answer": "Skin-crawling",
+   "tier": 3
+  },
+  {
+   "answer": "Spine-tingling",
+   "tier": 3
+  },
+  {
+   "answer": "Gory",
+   "tier": 3
+  },
+  {
+   "answer": "Bloody",
+   "tier": 3
+  },
+  {
+   "answer": "Abominable",
+   "tier": 3
+  },
+  {
+   "answer": "Abhorrent",
+   "tier": 3
+  },
+  {
+   "answer": "Repulsive",
+   "tier": 3
+  },
+  {
+   "answer": "Revolting",
+   "tier": 3
+  },
+  {
+   "answer": "Repellent",
+   "tier": 3
+  },
+  {
+   "answer": "Cthulhuesque",
+   "tier": 4
+  },
+  {
+   "answer": "Lovecraftian",
+   "tier": 4
+  },
+  {
+   "answer": "Eldritch",
+   "tier": 4
+  },
+  {
+   "answer": "Squamous",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Lovecraft's favourite words, meaning scaly and wrinkled. The deep is both."
+    }
+   ]
+  },
+  {
+   "answer": "Rugose",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Lovecraft's favourite words, meaning scaly and wrinkled. The deep is both."
+    }
+   ]
+  },
+  {
+   "answer": "Terrific",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "It once meant terrifying, before it meant great. The deep remembers."
+    }
+   ]
+  },
+  {
+   "answer": "Awesome",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "It once meant full of awe and dread. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Creepy-crawly",
+   "tier": 4
+  },
+  {
+   "answer": "Cyclopean",
+   "tier": 6,
+   "lore": "Built of huge rough stones, as if by the Cyclopes. Lovecraft used it so often for R'lyeh's walls that it came to mean vast and terrifying."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Fear",
+   "aliases": [
+    "Scared",
+    "Afraid",
+    "Frightened",
+    "Terrified",
+    "Horror",
+    "Monster",
+    "Ghost"
+   ],
+   "reason": "That describes the one who is scared, or the thing itself. Which word means scary?"
+  }
+ ],
+ "section": "Word play"
+}

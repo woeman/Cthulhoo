@@ -1,0 +1,408 @@
+{
+ "id": "geography-waterfalls",
+ "text": "Name a famous waterfall.",
+ "category": "geography",
+ "flavor": "Rivers that throw themselves off cliffs. Every drop of it ends up with the deep in the end.",
+ "rules": "Any named waterfall or falls in the world.",
+ "answers": [
+  {
+   "answer": "Niagara Falls",
+   "aliases": [
+    "Niagara",
+    "Horseshoe Falls"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Victoria Falls",
+   "aliases": [
+    "Mosi-oa-Tunya"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Angel Falls",
+   "aliases": [
+    "Kerepakupai Merú",
+    "Salto Ángel"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Iguazu Falls",
+   "aliases": [
+    "Iguaçu Falls",
+    "Iguazu",
+    "Iguassu Falls"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yosemite Falls",
+   "tier": 2
+  },
+  {
+   "answer": "Jim Jim Falls",
+   "tier": 2
+  },
+  {
+   "answer": "Wallaman Falls",
+   "tier": 2
+  },
+  {
+   "answer": "Wentworth Falls",
+   "tier": 2
+  },
+  {
+   "answer": "Russell Falls",
+   "tier": 2
+  },
+  {
+   "answer": "Twin Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Florence Falls",
+   "tier": 2
+  },
+  {
+   "answer": "Wangi Falls",
+   "tier": 2
+  },
+  {
+   "answer": "Mitchell Falls",
+   "tier": 2
+  },
+  {
+   "answer": "Ellenborough Falls",
+   "tier": 3
+  },
+  {
+   "answer": "MacKenzie Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Steavenson Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Gullfoss",
+   "tier": 2
+  },
+  {
+   "answer": "Skógafoss",
+   "tier": 2
+  },
+  {
+   "answer": "Seljalandsfoss",
+   "tier": 2
+  },
+  {
+   "answer": "Dettifoss",
+   "tier": 2
+  },
+  {
+   "answer": "Godafoss",
+   "tier": 3
+  },
+  {
+   "answer": "Rhine Falls",
+   "tier": 2
+  },
+  {
+   "answer": "Plitvice Falls",
+   "aliases": [
+    "Plitvice Lakes",
+    "Plitvice"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Krka",
+   "aliases": [
+    "Skradinski Buk"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kaieteur Falls",
+   "tier": 2
+  },
+  {
+   "answer": "Gocta Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Tugela Falls",
+   "tier": 2
+  },
+  {
+   "answer": "Sutherland Falls",
+   "tier": 2
+  },
+  {
+   "answer": "Huka Falls",
+   "tier": 2
+  },
+  {
+   "answer": "Bridal Veil Falls",
+   "aliases": [
+    "Bridalveil Fall"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Havasu Falls",
+   "tier": 2
+  },
+  {
+   "answer": "Multnomah Falls",
+   "tier": 2
+  },
+  {
+   "answer": "Shoshone Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Dunn's River Falls",
+   "tier": 2
+  },
+  {
+   "answer": "Kegon Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Nachi Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Detian Falls",
+   "aliases": [
+    "Ban Gioc Falls",
+    "Ban Gioc–Detian Falls"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hukou Waterfall",
+   "tier": 3
+  },
+  {
+   "answer": "Jog Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Dudhsagar Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Khone Falls",
+   "aliases": [
+    "Khone Phapheng"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kuang Si Falls",
+   "tier": 2
+  },
+  {
+   "answer": "Erawan Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Murchison Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Blue Nile Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Ouzoud Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Reichenbach Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Trümmelbach Falls",
+   "aliases": [
+    "Trummelbach"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Staubbach Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Kjosfossen",
+   "tier": 3
+  },
+  {
+   "answer": "Vøringsfossen",
+   "tier": 3
+  },
+  {
+   "answer": "Seven Sisters",
+   "aliases": [
+    "De Syv Søstrene"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aysgarth Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Swallow Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Pistyll Rhaeadr",
+   "tier": 3
+  },
+  {
+   "answer": "Steall Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Torc Waterfall",
+   "tier": 3
+  },
+  {
+   "answer": "Powerscourt Waterfall",
+   "tier": 3
+  },
+  {
+   "answer": "Montmorency Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Takakkaw Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Della Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Ruby Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Burney Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Akaka Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Wailua Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Hopetoun Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Purling Brook Falls",
+   "tier": 2
+  },
+  {
+   "answer": "Curtis Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Millaa Millaa Falls",
+   "tier": 2
+  },
+  {
+   "answer": "Josephine Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Barron Falls",
+   "tier": 2
+  },
+  {
+   "answer": "Fitzroy Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Minnamurra Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Belmore Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Somersby Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Ebor Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Dangar Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Apsley Falls",
+   "tier": 3
+  },
+  {
+   "answer": "King George Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Horizontal Falls",
+   "tier": 2
+  },
+  {
+   "answer": "Edith Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Trentham Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Denmark Strait cataract",
+   "aliases": [
+    "Denmark Strait"
+   ],
+   "tier": 6,
+   "lore": "The biggest waterfall on Earth is under the sea, where cold water off Greenland pours about 3.5 km down beneath the warmer Atlantic. The deep's own."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Waterfall",
+   "aliases": [
+    "Falls",
+    "Cascade",
+    "Rapids",
+    "River",
+    "Cataract"
+   ],
+   "reason": "Which falls? The deep wants a name."
+  },
+  {
+   "answer": "Amazon",
+   "aliases": [
+    "Nile",
+    "Zambezi",
+    "Lake Victoria",
+    "Grand Canyon"
+   ],
+   "reason": "A river, lake or landmark, not a waterfall."
+  }
+ ],
+ "section": "World"
+}

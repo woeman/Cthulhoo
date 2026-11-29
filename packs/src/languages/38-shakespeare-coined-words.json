@@ -1,0 +1,495 @@
+{
+ "id": "languages-shakespeare-coined-words",
+ "text": "Name a word or phrase that Shakespeare coined or made famous.",
+ "category": "language",
+ "flavor": "The bard gave us bedroom, swagger and a wild-goose chase. The deep gave him a shipwreck or two.",
+ "rules": "Any word or phrase first recorded in, or made famous by, Shakespeare's plays and poems.",
+ "answers": [
+  {
+   "answer": "To be or not to be",
+   "tier": 1
+  },
+  {
+   "answer": "Break the ice",
+   "tier": 1
+  },
+  {
+   "answer": "Wild-goose chase",
+   "tier": 1
+  },
+  {
+   "answer": "All that glitters is not gold",
+   "aliases": [
+    "All that glisters is not gold"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Green-eyed monster",
+   "tier": 1
+  },
+  {
+   "answer": "Bedroom",
+   "tier": 2
+  },
+  {
+   "answer": "Swagger",
+   "tier": 2
+  },
+  {
+   "answer": "Lonely",
+   "tier": 2
+  },
+  {
+   "answer": "Eyeball",
+   "tier": 2
+  },
+  {
+   "answer": "Fashionable",
+   "tier": 2
+  },
+  {
+   "answer": "Gossip",
+   "tier": 2
+  },
+  {
+   "answer": "Assassination",
+   "tier": 2
+  },
+  {
+   "answer": "Bandit",
+   "tier": 2
+  },
+  {
+   "answer": "Puking",
+   "tier": 2
+  },
+  {
+   "answer": "Zany",
+   "tier": 2
+  },
+  {
+   "answer": "Laughable",
+   "tier": 2
+  },
+  {
+   "answer": "Majestic",
+   "tier": 2
+  },
+  {
+   "answer": "Obscene",
+   "tier": 2
+  },
+  {
+   "answer": "Gloomy",
+   "tier": 2
+  },
+  {
+   "answer": "Hint",
+   "tier": 2
+  },
+  {
+   "answer": "Dauntless",
+   "tier": 2
+  },
+  {
+   "answer": "Domineering",
+   "tier": 2
+  },
+  {
+   "answer": "Excitement",
+   "tier": 2
+  },
+  {
+   "answer": "Fancy-free",
+   "tier": 2
+  },
+  {
+   "answer": "Lacklustre",
+   "aliases": [
+    "Lackluster"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Leapfrog",
+   "tier": 2
+  },
+  {
+   "answer": "Moonbeam",
+   "tier": 2
+  },
+  {
+   "answer": "Multitudinous",
+   "tier": 2
+  },
+  {
+   "answer": "Outbreak",
+   "tier": 2
+  },
+  {
+   "answer": "Premeditated",
+   "tier": 2
+  },
+  {
+   "answer": "Radiance",
+   "tier": 2
+  },
+  {
+   "answer": "Bloodstained",
+   "tier": 2
+  },
+  {
+   "answer": "Countless",
+   "tier": 2
+  },
+  {
+   "answer": "Critic",
+   "tier": 2
+  },
+  {
+   "answer": "Dishearten",
+   "tier": 2
+  },
+  {
+   "answer": "Elbow",
+   "tier": 3
+  },
+  {
+   "answer": "Generous",
+   "tier": 3
+  },
+  {
+   "answer": "Hobnob",
+   "tier": 3
+  },
+  {
+   "answer": "Inaudible",
+   "tier": 3
+  },
+  {
+   "answer": "Madcap",
+   "tier": 3
+  },
+  {
+   "answer": "Mimic",
+   "tier": 3
+  },
+  {
+   "answer": "Negotiate",
+   "tier": 3
+  },
+  {
+   "answer": "Rant",
+   "tier": 3
+  },
+  {
+   "answer": "Scuffle",
+   "tier": 3
+  },
+  {
+   "answer": "Skim milk",
+   "tier": 3
+  },
+  {
+   "answer": "Torture",
+   "tier": 3
+  },
+  {
+   "answer": "Uncomfortable",
+   "tier": 3
+  },
+  {
+   "answer": "Unreal",
+   "tier": 3
+  },
+  {
+   "answer": "Worthless",
+   "tier": 3
+  },
+  {
+   "answer": "Addiction",
+   "tier": 3
+  },
+  {
+   "answer": "Arch-villain",
+   "tier": 3
+  },
+  {
+   "answer": "Champion",
+   "tier": 3
+  },
+  {
+   "answer": "Cold-blooded",
+   "tier": 3
+  },
+  {
+   "answer": "Bated breath",
+   "aliases": [
+    "With bated breath"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Heart of gold",
+   "tier": 3
+  },
+  {
+   "answer": "Fair play",
+   "tier": 3
+  },
+  {
+   "answer": "Foul play",
+   "tier": 3
+  },
+  {
+   "answer": "Good riddance",
+   "tier": 3
+  },
+  {
+   "answer": "In a pickle",
+   "tier": 3
+  },
+  {
+   "answer": "Set your teeth on edge",
+   "tier": 3
+  },
+  {
+   "answer": "Too much of a good thing",
+   "tier": 3
+  },
+  {
+   "answer": "Love is blind",
+   "tier": 3
+  },
+  {
+   "answer": "Wear your heart on your sleeve",
+   "tier": 3
+  },
+  {
+   "answer": "Vanish into thin air",
+   "aliases": [
+    "Into thin air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dead as a doornail",
+   "tier": 3
+  },
+  {
+   "answer": "Kill with kindness",
+   "tier": 3
+  },
+  {
+   "answer": "Laughing stock",
+   "tier": 3
+  },
+  {
+   "answer": "One fell swoop",
+   "aliases": [
+    "In one fell swoop"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brave new world",
+   "tier": 3
+  },
+  {
+   "answer": "Forever and a day",
+   "tier": 3
+  },
+  {
+   "answer": "Neither here nor there",
+   "tier": 3
+  },
+  {
+   "answer": "Off with his head",
+   "tier": 3
+  },
+  {
+   "answer": "Knock knock! Who's there?",
+   "aliases": [
+    "Knock knock"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The world's your oyster",
+   "aliases": [
+    "The world is your oyster"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sorry sight",
+   "tier": 3
+  },
+  {
+   "answer": "Seen better days",
+   "tier": 3
+  },
+  {
+   "answer": "Lie low",
+   "tier": 3
+  },
+  {
+   "answer": "Elbow room",
+   "tier": 3
+  },
+  {
+   "answer": "Fight fire with fire",
+   "tier": 3
+  },
+  {
+   "answer": "Eaten out of house and home",
+   "tier": 3
+  },
+  {
+   "answer": "Fair is foul",
+   "tier": 3
+  },
+  {
+   "answer": "Something wicked this way comes",
+   "tier": 3
+  },
+  {
+   "answer": "Star-crossed lovers",
+   "aliases": [
+    "Star-crossed"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "What's in a name",
+   "tier": 3
+  },
+  {
+   "answer": "A rose by any other name",
+   "tier": 3
+  },
+  {
+   "answer": "Parting is such sweet sorrow",
+   "tier": 4
+  },
+  {
+   "answer": "Et tu, Brute",
+   "tier": 4
+  },
+  {
+   "answer": "Beware the Ides of March",
+   "aliases": [
+    "Ides of March"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Friends, Romans, countrymen",
+   "tier": 4
+  },
+  {
+   "answer": "Now is the winter of our discontent",
+   "tier": 4
+  },
+  {
+   "answer": "A horse, a horse, my kingdom for a horse",
+   "tier": 4
+  },
+  {
+   "answer": "Double, double toil and trouble",
+   "tier": 4
+  },
+  {
+   "answer": "Out, damned spot",
+   "tier": 4
+  },
+  {
+   "answer": "Exit, pursued by a bear",
+   "tier": 4
+  },
+  {
+   "answer": "The lady doth protest too much",
+   "tier": 4
+  },
+  {
+   "answer": "Brevity is the soul of wit",
+   "tier": 4
+  },
+  {
+   "answer": "Method in the madness",
+   "aliases": [
+    "Method in my madness"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Something is rotten in the state of Denmark",
+   "tier": 4
+  },
+  {
+   "answer": "Alas, poor Yorick",
+   "tier": 4
+  },
+  {
+   "answer": "Full fathom five",
+   "tier": 4
+  },
+  {
+   "answer": "Sea change",
+   "tier": 4
+  },
+  {
+   "answer": "Such stuff as dreams are made on",
+   "tier": 4
+  },
+  {
+   "answer": "Salad days",
+   "tier": 4
+  },
+  {
+   "answer": "The be-all and the end-all",
+   "aliases": [
+    "Be-all and end-all"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Primrose path",
+   "tier": 4
+  },
+  {
+   "answer": "Pomp and circumstance",
+   "tier": 4
+  },
+  {
+   "answer": "Milk of human kindness",
+   "tier": 4
+  },
+  {
+   "answer": "Cruel to be kind",
+   "tier": 4
+  },
+  {
+   "answer": "Honorificabilitudinitatibus",
+   "tier": 6,
+   "lore": "The longest word in Shakespeare, said by Costard in Love's Labour's Lost. It means the state of being able to achieve honours."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Shakespeare",
+   "aliases": [
+    "Hamlet",
+    "Macbeth",
+    "Romeo",
+    "Juliet",
+    "Play",
+    "Sonnet",
+    "Bard"
+   ],
+   "reason": "A play, a person or the bard himself. Which word or phrase?"
+  }
+ ],
+ "section": "Borrowed words"
+}

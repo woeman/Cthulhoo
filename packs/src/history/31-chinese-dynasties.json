@@ -1,0 +1,449 @@
+{
+ "id": "history-chinese-dynasties",
+ "text": "Name a Chinese dynasty.",
+ "category": "history",
+ "flavor": "Mandates of heaven given and taken away. The deep keeps the jade seals of every one.",
+ "rules": "Any dynasty or era of imperial China, from legend to the Qing, by its usual name.",
+ "answers": [
+  {
+   "answer": "Ming",
+   "aliases": [
+    "Ming dynasty"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Qing",
+   "aliases": [
+    "Qing dynasty",
+    "Ching",
+    "Manchu",
+    "Manchu dynasty",
+    "Ching dynasty"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Han",
+   "aliases": [
+    "Han dynasty"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tang",
+   "aliases": [
+    "Tang dynasty"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Song",
+   "aliases": [
+    "Song dynasty",
+    "Sung",
+    "Sung dynasty"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Qin",
+   "aliases": [
+    "Qin dynasty",
+    "Chin",
+    "Qin Shi Huang"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Yuan",
+   "aliases": [
+    "Yuan dynasty",
+    "Mongol dynasty",
+    "Kublai Khan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zhou",
+   "aliases": [
+    "Zhou dynasty",
+    "Chou",
+    "Chou dynasty",
+    "Western Zhou",
+    "Eastern Zhou"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shang",
+   "aliases": [
+    "Shang dynasty",
+    "Yin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Xia",
+   "aliases": [
+    "Xia dynasty",
+    "Hsia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sui",
+   "aliases": [
+    "Sui dynasty"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jin",
+   "aliases": [
+    "Jin dynasty",
+    "Western Jin",
+    "Eastern Jin",
+    "Chin dynasty"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Northern Song",
+   "tier": 2
+  },
+  {
+   "answer": "Southern Song",
+   "tier": 2
+  },
+  {
+   "answer": "Western Han",
+   "tier": 2,
+   "aliases": [
+    "Former Han"
+   ]
+  },
+  {
+   "answer": "Eastern Han",
+   "tier": 2,
+   "aliases": [
+    "Later Han"
+   ]
+  },
+  {
+   "answer": "Three Kingdoms",
+   "tier": 2,
+   "aliases": [
+    "Three Kingdoms period"
+   ]
+  },
+  {
+   "answer": "Wei",
+   "tier": 2,
+   "aliases": [
+    "Cao Wei"
+   ]
+  },
+  {
+   "answer": "Shu",
+   "tier": 2,
+   "aliases": [
+    "Shu Han"
+   ]
+  },
+  {
+   "answer": "Wu",
+   "tier": 2,
+   "aliases": [
+    "Eastern Wu"
+   ]
+  },
+  {
+   "answer": "Warring States",
+   "tier": 2,
+   "aliases": [
+    "Warring States period"
+   ]
+  },
+  {
+   "answer": "Spring and Autumn",
+   "tier": 2,
+   "aliases": [
+    "Spring and Autumn period"
+   ]
+  },
+  {
+   "answer": "Republic of China",
+   "aliases": [
+    "ROC",
+    "People's Republic",
+    "PRC",
+    "Communist China"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "No dynasty, though some say otherwise. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Liao",
+   "tier": 3,
+   "aliases": [
+    "Khitan"
+   ]
+  },
+  {
+   "answer": "Jurchen Jin",
+   "tier": 3,
+   "aliases": [
+    "Later Jin"
+   ]
+  },
+  {
+   "answer": "Western Xia",
+   "tier": 3,
+   "aliases": [
+    "Tangut"
+   ]
+  },
+  {
+   "answer": "Xin",
+   "tier": 3,
+   "aliases": [
+    "Xin dynasty",
+    "Wang Mang"
+   ]
+  },
+  {
+   "answer": "Northern Wei",
+   "tier": 3,
+   "aliases": [
+    "Tuoba Wei"
+   ]
+  },
+  {
+   "answer": "Eastern Wei",
+   "tier": 3
+  },
+  {
+   "answer": "Western Wei",
+   "tier": 3
+  },
+  {
+   "answer": "Northern Qi",
+   "tier": 3
+  },
+  {
+   "answer": "Northern Zhou",
+   "tier": 3
+  },
+  {
+   "answer": "Liu Song",
+   "tier": 3
+  },
+  {
+   "answer": "Southern Qi",
+   "tier": 3
+  },
+  {
+   "answer": "Liang",
+   "tier": 3,
+   "aliases": [
+    "Liang dynasty"
+   ]
+  },
+  {
+   "answer": "Chen",
+   "tier": 3,
+   "aliases": [
+    "Chen dynasty"
+   ]
+  },
+  {
+   "answer": "Five Dynasties",
+   "tier": 3,
+   "aliases": [
+    "Five Dynasties and Ten Kingdoms"
+   ]
+  },
+  {
+   "answer": "Later Liang",
+   "tier": 3
+  },
+  {
+   "answer": "Later Tang",
+   "tier": 3
+  },
+  {
+   "answer": "Later Zhou",
+   "tier": 3
+  },
+  {
+   "answer": "Wu Zhou",
+   "tier": 3,
+   "aliases": [
+    "Zhou of Wu Zetian"
+   ]
+  },
+  {
+   "answer": "Shun",
+   "tier": 3
+  },
+  {
+   "answer": "Southern Ming",
+   "tier": 3
+  },
+  {
+   "answer": "Northern and Southern dynasties",
+   "tier": 3,
+   "aliases": [
+    "Six Dynasties"
+   ]
+  },
+  {
+   "answer": "Sixteen Kingdoms",
+   "tier": 3
+  },
+  {
+   "answer": "Nanzhao",
+   "tier": 3
+  },
+  {
+   "answer": "Dali",
+   "tier": 3
+  },
+  {
+   "answer": "Southern Tang",
+   "tier": 3
+  },
+  {
+   "answer": "Wuyue",
+   "tier": 3
+  },
+  {
+   "answer": "Former Shu",
+   "tier": 3
+  },
+  {
+   "answer": "Later Shu",
+   "tier": 3
+  },
+  {
+   "answer": "Min",
+   "tier": 3
+  },
+  {
+   "answer": "Southern Han",
+   "tier": 3
+  },
+  {
+   "answer": "Chu",
+   "tier": 3
+  },
+  {
+   "answer": "Jingnan",
+   "tier": 3
+  },
+  {
+   "answer": "Northern Han",
+   "tier": 3
+  },
+  {
+   "answer": "Former Qin",
+   "tier": 3
+  },
+  {
+   "answer": "Later Qin",
+   "tier": 3
+  },
+  {
+   "answer": "Western Qin",
+   "tier": 3
+  },
+  {
+   "answer": "Cheng Han",
+   "tier": 3
+  },
+  {
+   "answer": "Northern Liang",
+   "tier": 3
+  },
+  {
+   "answer": "Western Liang",
+   "tier": 3
+  },
+  {
+   "answer": "Former Yan",
+   "tier": 3
+  },
+  {
+   "answer": "Later Yan",
+   "tier": 3
+  },
+  {
+   "answer": "Han Zhao",
+   "tier": 3
+  },
+  {
+   "answer": "Later Zhao",
+   "tier": 3
+  },
+  {
+   "answer": "Dai",
+   "tier": 3
+  },
+  {
+   "answer": "Hongxian",
+   "aliases": [
+    "Empire of China 1915",
+    "Yuan Shikai"
+   ],
+   "tier": 6,
+   "lore": "In 1915 the president Yuan Shikai declared himself emperor of a new dynasty, Hongxian. It lasted 83 days."
+  },
+  {
+   "answer": "Taiping Heavenly Kingdom",
+   "aliases": [
+    "Taiping",
+    "Heavenly Kingdom"
+   ],
+   "tier": 6,
+   "lore": "Hong Xiuquan, who believed himself Jesus' younger brother, ruled much of southern China from Nanjing (1851 to 1864) in a war that killed some 20 million."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Dynasty",
+   "aliases": [
+    "Emperor",
+    "Empire",
+    "China",
+    "Chinese",
+    "Chinese empire",
+    "Mandate of Heaven",
+    "Imperial China"
+   ],
+   "reason": "Which dynasty? The deep wants it by name."
+  },
+  {
+   "answer": "Joseon",
+   "aliases": [
+    "Goryeo",
+    "Tokugawa",
+    "Edo",
+    "Meiji",
+    "Mughal",
+    "Nguyen",
+    "Ly dynasty",
+    "Tran dynasty",
+    "Habsburg",
+    "Tudor",
+    "Romanov"
+   ],
+   "reason": "A dynasty, but not a Chinese one."
+  }
+ ],
+ "section": "World"
+}

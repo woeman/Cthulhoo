@@ -1,0 +1,1155 @@
+{
+ "id": "history-gold-rushes",
+ "text": "Name a gold rush.",
+ "category": "history",
+ "flavor": "Men dug until their hands bled for the yellow metal. Some dug deeper still, and found something else.",
+ "rules": "Any famous gold rush, by the place it happened or its usual name.",
+ "answers": [
+  {
+   "answer": "California",
+   "tier": 1,
+   "aliases": [
+    "California Gold Rush",
+    "Californian gold rush"
+   ]
+  },
+  {
+   "answer": "49ers",
+   "tier": 1
+  },
+  {
+   "answer": "Forty-Niners",
+   "tier": 1
+  },
+  {
+   "answer": "Sutter's Mill",
+   "tier": 1
+  },
+  {
+   "answer": "Gold Rush of 1849",
+   "tier": 1,
+   "aliases": [
+    "1849"
+   ]
+  },
+  {
+   "answer": "Victoria",
+   "tier": 1,
+   "aliases": [
+    "Victorian gold rush"
+   ]
+  },
+  {
+   "answer": "Ballarat",
+   "tier": 1,
+   "aliases": [
+    "Ballarat gold rush"
+   ]
+  },
+  {
+   "answer": "Bendigo",
+   "tier": 1,
+   "aliases": [
+    "Bendigo gold rush"
+   ]
+  },
+  {
+   "answer": "Eureka",
+   "tier": 1,
+   "aliases": [
+    "Eureka Stockade"
+   ]
+  },
+  {
+   "answer": "Klondike",
+   "tier": 1,
+   "aliases": [
+    "Klondike Gold Rush"
+   ]
+  },
+  {
+   "answer": "Yukon",
+   "tier": 1,
+   "aliases": [
+    "Yukon Gold Rush"
+   ]
+  },
+  {
+   "answer": "Dawson City",
+   "tier": 1
+  },
+  {
+   "answer": "Bonanza Creek",
+   "tier": 1
+  },
+  {
+   "answer": "Kalgoorlie",
+   "tier": 1,
+   "aliases": [
+    "Kalgoorlie gold rush",
+    "Western Australian gold rush",
+    "WA gold rush"
+   ]
+  },
+  {
+   "answer": "Coolgardie",
+   "tier": 1
+  },
+  {
+   "answer": "Golden Mile",
+   "tier": 1
+  },
+  {
+   "answer": "Paddy Hannan",
+   "tier": 1
+  },
+  {
+   "answer": "Hannan's",
+   "tier": 1
+  },
+  {
+   "answer": "Bathurst",
+   "tier": 1
+  },
+  {
+   "answer": "Ophir",
+   "tier": 1
+  },
+  {
+   "answer": "New South Wales gold rush",
+   "tier": 1,
+   "aliases": [
+    "NSW gold rush"
+   ]
+  },
+  {
+   "answer": "Hill End",
+   "tier": 1
+  },
+  {
+   "answer": "Sofala",
+   "tier": 1
+  },
+  {
+   "answer": "Turon",
+   "tier": 1
+  },
+  {
+   "answer": "Lewis Ponds Creek",
+   "tier": 1
+  },
+  {
+   "answer": "Witwatersrand",
+   "tier": 2,
+   "aliases": [
+    "Witwatersrand Gold Rush"
+   ]
+  },
+  {
+   "answer": "Johannesburg",
+   "tier": 2
+  },
+  {
+   "answer": "Joburg",
+   "tier": 2
+  },
+  {
+   "answer": "Rand",
+   "tier": 2
+  },
+  {
+   "answer": "Transvaal gold rush",
+   "tier": 2
+  },
+  {
+   "answer": "Egoli",
+   "tier": 2
+  },
+  {
+   "answer": "Otago",
+   "tier": 2,
+   "aliases": [
+    "Otago Gold Rush",
+    "Central Otago"
+   ]
+  },
+  {
+   "answer": "Gabriels Gully",
+   "tier": 2
+  },
+  {
+   "answer": "Arrowtown",
+   "tier": 2
+  },
+  {
+   "answer": "Dunstan",
+   "tier": 2
+  },
+  {
+   "answer": "West Coast NZ",
+   "tier": 2,
+   "aliases": [
+    "West Coast gold rush"
+   ]
+  },
+  {
+   "answer": "Hokitika",
+   "tier": 2
+  },
+  {
+   "answer": "Westland gold rush",
+   "tier": 2
+  },
+  {
+   "answer": "Thames",
+   "tier": 2
+  },
+  {
+   "answer": "Coromandel",
+   "tier": 2
+  },
+  {
+   "answer": "Thames goldfield",
+   "tier": 2
+  },
+  {
+   "answer": "Gympie",
+   "tier": 2,
+   "aliases": [
+    "Gympie gold rush",
+    "Queensland gold rush"
+   ]
+  },
+  {
+   "answer": "Palmer River",
+   "tier": 2,
+   "aliases": [
+    "Palmer River gold rush"
+   ]
+  },
+  {
+   "answer": "Charters Towers",
+   "tier": 2
+  },
+  {
+   "answer": "Mount Morgan",
+   "tier": 2,
+   "aliases": [
+    "Mt Morgan"
+   ]
+  },
+  {
+   "answer": "Canoona",
+   "tier": 2
+  },
+  {
+   "answer": "Croydon Queensland",
+   "tier": 2
+  },
+  {
+   "answer": "Pikes Peak",
+   "aliases": [
+    "Colorado Gold Rush",
+    "Pikes Peak Gold Rush",
+    "Pikes Peak or Bust",
+    "Cherry Creek",
+    "Denver"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Black Hills",
+   "aliases": [
+    "Black Hills Gold Rush",
+    "Deadwood",
+    "Dakota gold rush"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fraser Canyon",
+   "tier": 2,
+   "aliases": [
+    "Fraser River",
+    "Fraser Canyon Gold Rush"
+   ]
+  },
+  {
+   "answer": "Cariboo",
+   "tier": 2,
+   "aliases": [
+    "Cariboo Gold Rush"
+   ]
+  },
+  {
+   "answer": "Barkerville",
+   "tier": 2
+  },
+  {
+   "answer": "British Columbia gold rush",
+   "tier": 2
+  },
+  {
+   "answer": "Georgia",
+   "aliases": [
+    "Georgia Gold Rush",
+    "Dahlonega",
+    "Carolina gold rush",
+    "Reed Gold Mine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alaska",
+   "tier": 2
+  },
+  {
+   "answer": "Nome",
+   "tier": 2,
+   "aliases": [
+    "Nome Gold Rush"
+   ]
+  },
+  {
+   "answer": "Fairbanks",
+   "tier": 2
+  },
+  {
+   "answer": "Juneau",
+   "tier": 2
+  },
+  {
+   "answer": "Fortymile",
+   "tier": 2
+  },
+  {
+   "answer": "Circle City",
+   "tier": 2
+  },
+  {
+   "answer": "Brazil",
+   "aliases": [
+    "Minas Gerais",
+    "Minas Gerais gold rush",
+    "Brazilian Gold Rush",
+    "Ouro Preto"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tierra del Fuego",
+   "aliases": [
+    "Tierra del Fuego gold rush",
+    "Julius Popper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Siberia",
+   "tier": 2,
+   "aliases": [
+    "Siberian gold rush"
+   ]
+  },
+  {
+   "answer": "Lena",
+   "tier": 2,
+   "aliases": [
+    "Lena goldfields"
+   ]
+  },
+  {
+   "answer": "Kolyma",
+   "tier": 2
+  },
+  {
+   "answer": "Yakutia",
+   "tier": 2
+  },
+  {
+   "answer": "Aldan",
+   "tier": 2
+  },
+  {
+   "answer": "Amazon",
+   "aliases": [
+    "Serra Pelada",
+    "Garimpo",
+    "Garimpeiros",
+    "Yanomami gold rush"
+   ],
+   "tier": 2,
+   "lore": "A gold rush of the 1980s that drew 100,000 men into one open pit in the Brazilian jungle."
+  },
+  {
+   "answer": "Montana",
+   "tier": 2
+  },
+  {
+   "answer": "Bannack",
+   "tier": 2
+  },
+  {
+   "answer": "Virginia City",
+   "tier": 2
+  },
+  {
+   "answer": "Alder Gulch",
+   "tier": 2,
+   "aliases": [
+    "Last Chance Gulch"
+   ]
+  },
+  {
+   "answer": "Helena",
+   "tier": 2
+  },
+  {
+   "answer": "Idaho",
+   "aliases": [
+    "Boise Basin",
+    "Orofino",
+    "Idaho City",
+    "Clearwater"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nevada",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Comstock was more silver than gold. The deep is not fussy about metals."
+    }
+   ]
+  },
+  {
+   "answer": "Comstock Lode",
+   "tier": 2,
+   "aliases": [
+    "Comstock"
+   ],
+   "lenient": [
+    {
+     "line": "Comstock was more silver than gold. The deep is not fussy about metals."
+    }
+   ]
+  },
+  {
+   "answer": "Virginia City Nevada",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Comstock was more silver than gold. The deep is not fussy about metals."
+    }
+   ]
+  },
+  {
+   "answer": "Goldfield",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Comstock was more silver than gold. The deep is not fussy about metals."
+    }
+   ]
+  },
+  {
+   "answer": "Tonopah",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Comstock was more silver than gold. The deep is not fussy about metals."
+    }
+   ]
+  },
+  {
+   "answer": "Washoe",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Comstock was more silver than gold. The deep is not fussy about metals."
+    }
+   ]
+  },
+  {
+   "answer": "Australian gold rush",
+   "tier": 2,
+   "aliases": [
+    "Australian gold rushes"
+   ]
+  },
+  {
+   "answer": "Victorian goldfields",
+   "tier": 2,
+   "aliases": [
+    "Goldfields"
+   ]
+  },
+  {
+   "answer": "The diggings",
+   "tier": 2
+  },
+  {
+   "answer": "Arltunga",
+   "tier": 2
+  },
+  {
+   "answer": "Tennant Creek",
+   "tier": 2,
+   "aliases": [
+    "Pine Creek",
+    "Halls Creek"
+   ]
+  },
+  {
+   "answer": "Kimberley gold rush",
+   "tier": 2
+  },
+  {
+   "answer": "Murchison",
+   "tier": 2
+  },
+  {
+   "answer": "Cue",
+   "tier": 2
+  },
+  {
+   "answer": "Mount Magnet",
+   "tier": 2
+  },
+  {
+   "answer": "Leonora",
+   "tier": 2
+  },
+  {
+   "answer": "Gwalia",
+   "tier": 2
+  },
+  {
+   "answer": "Kanowna",
+   "tier": 2
+  },
+  {
+   "answer": "Southern Cross",
+   "tier": 2
+  },
+  {
+   "answer": "Norseman",
+   "tier": 2
+  },
+  {
+   "answer": "Lake Darlot",
+   "tier": 2
+  },
+  {
+   "answer": "Pilbara gold rush",
+   "tier": 2
+  },
+  {
+   "answer": "Nullagine",
+   "tier": 2
+  },
+  {
+   "answer": "Marble Bar",
+   "tier": 2
+  },
+  {
+   "answer": "Beechworth",
+   "tier": 2
+  },
+  {
+   "answer": "Castlemaine",
+   "tier": 2
+  },
+  {
+   "answer": "Mount Alexander",
+   "tier": 2
+  },
+  {
+   "answer": "Forest Creek",
+   "tier": 2
+  },
+  {
+   "answer": "Maldon",
+   "tier": 2
+  },
+  {
+   "answer": "Clunes",
+   "tier": 2
+  },
+  {
+   "answer": "Daylesford",
+   "tier": 2
+  },
+  {
+   "answer": "Creswick",
+   "tier": 2
+  },
+  {
+   "answer": "Ararat",
+   "tier": 2
+  },
+  {
+   "answer": "Stawell",
+   "tier": 2
+  },
+  {
+   "answer": "Maryborough",
+   "tier": 2
+  },
+  {
+   "answer": "Dunolly",
+   "tier": 2
+  },
+  {
+   "answer": "Walhalla",
+   "tier": 2
+  },
+  {
+   "answer": "Omeo",
+   "tier": 2
+  },
+  {
+   "answer": "Bright",
+   "tier": 2
+  },
+  {
+   "answer": "Buckland",
+   "tier": 2
+  },
+  {
+   "answer": "Chiltern",
+   "tier": 2
+  },
+  {
+   "answer": "Rutherglen",
+   "tier": 2
+  },
+  {
+   "answer": "St Arnaud",
+   "tier": 2
+  },
+  {
+   "answer": "Inglewood",
+   "tier": 2
+  },
+  {
+   "answer": "Talbot",
+   "tier": 2
+  },
+  {
+   "answer": "Avoca",
+   "tier": 2
+  },
+  {
+   "answer": "Heathcote",
+   "tier": 2
+  },
+  {
+   "answer": "McIvor",
+   "tier": 2
+  },
+  {
+   "answer": "Rushworth",
+   "tier": 2
+  },
+  {
+   "answer": "Whroo",
+   "tier": 2
+  },
+  {
+   "answer": "Gulgong",
+   "tier": 2
+  },
+  {
+   "answer": "Young",
+   "tier": 2
+  },
+  {
+   "answer": "Grenfell",
+   "tier": 2
+  },
+  {
+   "answer": "Forbes",
+   "tier": 2
+  },
+  {
+   "answer": "Araluen",
+   "tier": 2
+  },
+  {
+   "answer": "Kiandra",
+   "tier": 2
+  },
+  {
+   "answer": "Adelong",
+   "tier": 2
+  },
+  {
+   "answer": "Tambaroora",
+   "tier": 2
+  },
+  {
+   "answer": "Hargraves",
+   "tier": 2
+  },
+  {
+   "answer": "Wellington",
+   "tier": 2
+  },
+  {
+   "answer": "Nundle",
+   "tier": 2
+  },
+  {
+   "answer": "Hillgrove",
+   "tier": 2
+  },
+  {
+   "answer": "Wyalong",
+   "tier": 2
+  },
+  {
+   "answer": "Temora",
+   "tier": 2
+  },
+  {
+   "answer": "Peak Hill",
+   "tier": 2
+  },
+  {
+   "answer": "Cobar",
+   "tier": 2
+  },
+  {
+   "answer": "Mount Drysdale",
+   "tier": 2
+  },
+  {
+   "answer": "Tasmania gold rush",
+   "tier": 2
+  },
+  {
+   "answer": "Beaconsfield",
+   "tier": 2
+  },
+  {
+   "answer": "Lefroy",
+   "tier": 2
+  },
+  {
+   "answer": "Mathinna",
+   "tier": 2
+  },
+  {
+   "answer": "Mount Lyell",
+   "tier": 2
+  },
+  {
+   "answer": "Waratah",
+   "tier": 2
+  },
+  {
+   "answer": "Pieman River",
+   "tier": 2
+  },
+  {
+   "answer": "Echunga",
+   "aliases": [
+    "South Australian gold rush",
+    "Barossa goldfields",
+    "Jupiter Creek",
+    "Teetulpa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ghana",
+   "aliases": [
+    "Gold Coast",
+    "Ashanti",
+    "Gold Coast colony"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Gold gave the coast its colonial name. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Barberton",
+   "tier": 2
+  },
+  {
+   "answer": "Pilgrim's Rest",
+   "tier": 2
+  },
+  {
+   "answer": "Lydenburg",
+   "tier": 2
+  },
+  {
+   "answer": "De Kaap",
+   "tier": 2
+  },
+  {
+   "answer": "Kolar",
+   "aliases": [
+    "Kolar Gold Fields",
+    "Wynaad gold rush",
+    "Wayanad"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ireland",
+   "aliases": [
+    "Wicklow gold rush",
+    "Croghan Kinsella",
+    "Gold Mines River"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scotland",
+   "tier": 2
+  },
+  {
+   "answer": "Kildonan",
+   "tier": 2,
+   "aliases": [
+    "Kildonan gold rush"
+   ]
+  },
+  {
+   "answer": "Helmsdale",
+   "tier": 2
+  },
+  {
+   "answer": "Sutherland gold rush",
+   "tier": 2
+  },
+  {
+   "answer": "Baile an Or",
+   "tier": 2
+  },
+  {
+   "answer": "Wales",
+   "aliases": [
+    "Dolgellau",
+    "Clogau",
+    "Welsh gold",
+    "Dolaucothi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Finnish Lapland",
+   "aliases": [
+    "Lapland gold rush",
+    "Ivalo",
+    "Lemmenjoki",
+    "Tankavaara"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Choco",
+   "aliases": [
+    "Colombia gold rush"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "El Dorado",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A legend that sent men to their deaths in the jungle. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Bitcoin",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A gold rush in spirit only. The deep is generous with metaphors."
+    }
+   ]
+  },
+  {
+   "answer": "Crypto gold rush",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A gold rush in spirit only. The deep is generous with metaphors."
+    }
+   ]
+  },
+  {
+   "answer": "Dot-com boom",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A gold rush in spirit only. The deep is generous with metaphors."
+    }
+   ]
+  },
+  {
+   "answer": "AI gold rush",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A gold rush in spirit only. The deep is generous with metaphors."
+    }
+   ]
+  },
+  {
+   "answer": "Kumara",
+   "tier": 3
+  },
+  {
+   "answer": "Ross",
+   "tier": 3
+  },
+  {
+   "answer": "Reefton",
+   "tier": 3
+  },
+  {
+   "answer": "Waihi",
+   "tier": 3
+  },
+  {
+   "answer": "Karangahake",
+   "tier": 3
+  },
+  {
+   "answer": "Kuaotunu",
+   "tier": 3
+  },
+  {
+   "answer": "Collingwood NZ",
+   "tier": 3,
+   "aliases": [
+    "Aorere"
+   ]
+  },
+  {
+   "answer": "Wakamarina",
+   "tier": 3
+  },
+  {
+   "answer": "Nevis",
+   "tier": 3
+  },
+  {
+   "answer": "Skippers",
+   "tier": 3
+  },
+  {
+   "answer": "Macetown",
+   "tier": 3
+  },
+  {
+   "answer": "Waipori",
+   "tier": 3
+  },
+  {
+   "answer": "Tuapeka",
+   "tier": 3
+  },
+  {
+   "answer": "Lawrence",
+   "tier": 3
+  },
+  {
+   "answer": "Shotover",
+   "tier": 3
+  },
+  {
+   "answer": "Blue Spur",
+   "tier": 3
+  },
+  {
+   "answer": "Atlin",
+   "tier": 3
+  },
+  {
+   "answer": "Porcupine",
+   "tier": 3
+  },
+  {
+   "answer": "Kirkland Lake",
+   "tier": 3
+  },
+  {
+   "answer": "Timmins",
+   "tier": 3
+  },
+  {
+   "answer": "Red Lake",
+   "tier": 3
+  },
+  {
+   "answer": "Cassiar",
+   "tier": 3
+  },
+  {
+   "answer": "Omineca",
+   "tier": 3
+  },
+  {
+   "answer": "Wild Horse Creek",
+   "tier": 3
+  },
+  {
+   "answer": "Big Bend",
+   "tier": 3
+  },
+  {
+   "answer": "Leech River",
+   "tier": 3
+  },
+  {
+   "answer": "Rock Creek",
+   "tier": 3
+  },
+  {
+   "answer": "Stikine",
+   "tier": 3
+  },
+  {
+   "answer": "Peace River",
+   "tier": 3
+  },
+  {
+   "answer": "Chilcotin",
+   "tier": 3
+  },
+  {
+   "answer": "Coeur d'Alene",
+   "tier": 3,
+   "aliases": [
+    "Coeur d'Alene rush"
+   ]
+  },
+  {
+   "answer": "Tombstone",
+   "tier": 3
+  },
+  {
+   "answer": "Cripple Creek",
+   "tier": 3
+  },
+  {
+   "answer": "Leadville",
+   "tier": 3
+  },
+  {
+   "answer": "Bodie",
+   "tier": 3
+  },
+  {
+   "answer": "Rhyolite",
+   "tier": 3
+  },
+  {
+   "answer": "Oro Grande",
+   "tier": 3
+  },
+  {
+   "answer": "Gila",
+   "tier": 3
+  },
+  {
+   "answer": "Kern River",
+   "tier": 3
+  },
+  {
+   "answer": "Gold Beach",
+   "tier": 3
+  },
+  {
+   "answer": "Scott Bar",
+   "tier": 3
+  },
+  {
+   "answer": "Trinity",
+   "tier": 3
+  },
+  {
+   "answer": "Klamath",
+   "tier": 3
+  },
+  {
+   "answer": "Siskiyou",
+   "tier": 3
+  },
+  {
+   "answer": "Florence",
+   "tier": 3
+  },
+  {
+   "answer": "Wind River",
+   "tier": 3,
+   "aliases": [
+    "South Pass"
+   ]
+  },
+  {
+   "answer": "Atlantic City Wyoming",
+   "tier": 3
+  },
+  {
+   "answer": "Rogue River",
+   "tier": 3,
+   "aliases": [
+    "Jacksonville"
+   ]
+  },
+  {
+   "answer": "Bald Mountain",
+   "tier": 3
+  },
+  {
+   "answer": "Lambing Flat",
+   "aliases": [
+    "Burrangong"
+   ],
+   "tier": 6,
+   "lore": "At Lambing Flat, now Young NSW, miners rioted against Chinese diggers in 1861. The riots helped bring about Australia's first laws limiting Chinese migration."
+  },
+  {
+   "answer": "Welcome Stranger",
+   "aliases": [
+    "Moliagul"
+   ],
+   "tier": 6,
+   "lore": "In 1869 two Cornish miners at Moliagul, Victoria, dug up the Welcome Stranger, the largest alluvial gold nugget ever found: 72 kg of gold, just 3 cm underground."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Gold",
+   "aliases": [
+    "Gold rush",
+    "Rush",
+    "Mining",
+    "Mine",
+    "Gold mine",
+    "Panning",
+    "Nugget",
+    "Prospecting",
+    "Digger",
+    "Diggers",
+    "Miner",
+    "Fossicking"
+   ],
+   "reason": "Which rush? The deep wants a place or a year."
+  }
+ ],
+ "section": "World"
+}

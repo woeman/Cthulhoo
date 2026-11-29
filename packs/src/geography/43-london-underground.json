@@ -1,0 +1,1898 @@
+{
+ "id": "geography-london-underground",
+ "text": "Name a London Underground station.",
+ "category": "geography",
+ "flavor": "Tunnels bored through the old London clay, and somewhere beneath them, older tunnels still.",
+ "rules": "Any station on the London Underground today, by its current name or an old one. Stations served only by the Overground, DLR, Elizabeth line, trams or main-line trains don't count, and nor do closed ones.",
+ "answers": [
+  {
+   "answer": "King's Cross St Pancras",
+   "aliases": [
+    "King's Cross",
+    "St Pancras",
+    "London King's Cross",
+    "London St Pancras",
+    "KX",
+    "King's X",
+    "St Pancras International"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "St Pancras International"
+     ],
+     "line": "That's the main-line station upstairs. The Tube below it counts."
+    }
+   ]
+  },
+  {
+   "answer": "Oxford Circus",
+   "tier": 1
+  },
+  {
+   "answer": "Piccadilly Circus",
+   "aliases": [
+    "Piccadilly"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Baker Street",
+   "aliases": [
+    "Baker St",
+    "221B Baker Street"
+   ],
+   "tier": 1,
+   "lore": "One of the first stations of all, opened in 1863 on the world's first underground railway.",
+   "lenient": [
+    {
+     "said": [
+      "221B Baker Street"
+     ],
+     "line": "That's Sherlock Holmes's front door. The station is just down the road. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Victoria",
+   "aliases": [
+    "London Victoria"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Waterloo",
+   "aliases": [
+    "London Waterloo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Paddington",
+   "aliases": [
+    "London Paddington",
+    "Bishop's Road"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Liverpool Street",
+   "aliases": [
+    "London Liverpool Street",
+    "Bishopsgate",
+    "Liverpool St"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Leicester Square",
+   "aliases": [
+    "Leicester Sq",
+    "Lester Sq",
+    "Lester Square"
+   ],
+   "tier": 1,
+   "lore": "The shortest hop on the network is from here to Covent Garden, about 260 m."
+  },
+  {
+   "answer": "Covent Garden",
+   "tier": 1
+  },
+  {
+   "answer": "Euston",
+   "aliases": [
+    "London Euston"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bank",
+   "tier": 1
+  },
+  {
+   "answer": "London Bridge",
+   "tier": 1
+  },
+  {
+   "answer": "Westminster",
+   "aliases": [
+    "Westminster Bridge"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tottenham Court Road",
+   "aliases": [
+    "Oxford Street",
+    "TCR",
+    "Tottenham",
+    "Tottenham Court Rd",
+    "Oxford St"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Elephant & Castle",
+   "aliases": [
+    "Elephant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bond Street",
+   "aliases": [
+    "Bond St"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Green Park",
+   "aliases": [
+    "Dover Street"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marble Arch",
+   "tier": 2
+  },
+  {
+   "answer": "Holborn",
+   "tier": 2
+  },
+  {
+   "answer": "Charing Cross",
+   "aliases": [
+    "London Charing Cross",
+    "Trafalgar Square",
+    "Strand",
+    "Charing X",
+    "Charring X"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Embankment",
+   "aliases": [
+    "Charing Cross Embankment"
+   ],
+   "tier": 2,
+   "lore": "An old recording of 'Mind the gap' still plays here, kept for a widow who missed her late husband's voice."
+  },
+  {
+   "answer": "Knightsbridge",
+   "tier": 2
+  },
+  {
+   "answer": "South Kensington",
+   "aliases": [
+    "Kensington",
+    "South Ken"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Earl's Court",
+   "aliases": [
+    "Earls Ct"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Notting Hill Gate",
+   "aliases": [
+    "Notting Hill"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Camden Town",
+   "aliases": [
+    "Camden"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Angel",
+   "aliases": [
+    "Angel Islington"
+   ],
+   "tier": 2,
+   "lore": "Home to one of the longest escalators on the Underground, about 60 m long."
+  },
+  {
+   "answer": "Old Street",
+   "aliases": [
+    "Old St"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Moorgate",
+   "aliases": [
+    "Moorgate Street"
+   ],
+   "tier": 2,
+   "lore": "Scene of the 1975 crash, when a train ran into the end of the tunnel and 43 people died."
+  },
+  {
+   "answer": "Monument",
+   "aliases": [
+    "Eastcheap"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tower Hill",
+   "tier": 2
+  },
+  {
+   "answer": "St Paul's",
+   "aliases": [
+    "Post Office",
+    "St Paul's Cathedral"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "St Paul's Cathedral"
+     ],
+     "line": "That's the cathedral. Its station is plain St Paul's. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Brixton",
+   "tier": 2
+  },
+  {
+   "answer": "Clapham Common",
+   "aliases": [
+    "Clapham"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wimbledon",
+   "tier": 2
+  },
+  {
+   "answer": "Hammersmith",
+   "tier": 2
+  },
+  {
+   "answer": "Shepherd's Bush",
+   "tier": 2
+  },
+  {
+   "answer": "Wembley Park",
+   "aliases": [
+    "Wembley"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stratford",
+   "tier": 2
+  },
+  {
+   "answer": "Canary Wharf",
+   "tier": 2
+  },
+  {
+   "answer": "Mornington Crescent",
+   "tier": 2,
+   "openSecret": true,
+   "lore": "Also a game on Radio 4's I'm Sorry I Haven't a Clue, whose rules have never been explained."
+  },
+  {
+   "answer": "Highbury & Islington",
+   "aliases": [
+    "Highbury",
+    "Islington"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Finsbury Park",
+   "tier": 2
+  },
+  {
+   "answer": "Arsenal",
+   "aliases": [
+    "Gillespie Road"
+   ],
+   "tier": 2,
+   "lore": "Called Gillespie Road until 1932, when the football club persuaded the railway to rename it."
+  },
+  {
+   "answer": "Russell Square",
+   "tier": 2
+  },
+  {
+   "answer": "Marylebone",
+   "aliases": [
+    "London Marylebone",
+    "Great Central"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Edgware Road",
+   "aliases": [
+    "Edgware Rd"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sloane Square",
+   "tier": 2
+  },
+  {
+   "answer": "Vauxhall",
+   "tier": 2
+  },
+  {
+   "answer": "Oval",
+   "aliases": [
+    "Kennington Oval"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blackfriars",
+   "aliases": [
+    "London Blackfriars"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aldgate",
+   "tier": 2
+  },
+  {
+   "answer": "Whitechapel",
+   "tier": 2
+  },
+  {
+   "answer": "Mile End",
+   "tier": 2
+  },
+  {
+   "answer": "Farringdon",
+   "aliases": [
+    "Farringdon Street"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hyde Park Corner",
+   "aliases": [
+    "Hyde Park"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "St James's Park",
+   "tier": 2
+  },
+  {
+   "answer": "Swiss Cottage",
+   "tier": 2
+  },
+  {
+   "answer": "Golders Green",
+   "tier": 2
+  },
+  {
+   "answer": "Richmond",
+   "tier": 2
+  },
+  {
+   "answer": "Ealing Broadway",
+   "aliases": [
+    "Ealing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cannon Street",
+   "aliases": [
+    "London Cannon Street",
+    "Cannon St"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Heathrow Terminals 2 & 3",
+   "aliases": [
+    "Heathrow Terminal 2",
+    "Heathrow Terminal 3",
+    "Heathrow Central",
+    "Heathrow Terminals 1, 2, 3",
+    "Heathrow T2",
+    "Heathrow T3",
+    "Heathrow Terminal 1",
+    "Heathrow T1",
+    "Heathrow",
+    "Heathrow Airport"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lancaster Gate",
+   "tier": 2
+  },
+  {
+   "answer": "Barbican",
+   "aliases": [
+    "Aldersgate",
+    "Aldersgate Street"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Euston Square",
+   "aliases": [
+    "Gower Street",
+    "Euston Sq"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Goodge Street",
+   "aliases": [
+    "Goodge St"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Warren Street",
+   "aliases": [
+    "Euston Road",
+    "Warren St"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Holland Park",
+   "tier": 3
+  },
+  {
+   "answer": "Queensway",
+   "aliases": [
+    "Queen's Road"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "High Street Kensington",
+   "aliases": [
+    "Kensington High Street",
+    "High St Kensington",
+    "High St Ken",
+    "High Street Ken"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gloucester Road",
+   "aliases": [
+    "Gloucester Rd"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pimlico",
+   "tier": 3
+  },
+  {
+   "answer": "Temple",
+   "tier": 3
+  },
+  {
+   "answer": "Chancery Lane",
+   "tier": 3
+  },
+  {
+   "answer": "White City",
+   "tier": 3
+  },
+  {
+   "answer": "Kew Gardens",
+   "aliases": [
+    "Kew"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wembley Central",
+   "tier": 3
+  },
+  {
+   "answer": "North Greenwich",
+   "tier": 3
+  },
+  {
+   "answer": "Battersea Power Station",
+   "aliases": [
+    "Battersea"
+   ],
+   "tier": 3,
+   "lore": "Opened in 2021, along with Nine Elms, on an extension of the Northern line."
+  },
+  {
+   "answer": "Hampstead",
+   "tier": 3,
+   "lore": "The deepest station on the Underground, almost 60 m below the surface."
+  },
+  {
+   "answer": "Highgate",
+   "tier": 3
+  },
+  {
+   "answer": "Archway",
+   "tier": 3
+  },
+  {
+   "answer": "Seven Sisters",
+   "tier": 3
+  },
+  {
+   "answer": "Bethnal Green",
+   "tier": 3,
+   "lore": "In 1943 a crush on its stairs killed 173 people sheltering from an air raid."
+  },
+  {
+   "answer": "Kennington",
+   "aliases": [
+    "Kenington"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Borough",
+   "tier": 3
+  },
+  {
+   "answer": "Southwark",
+   "tier": 3
+  },
+  {
+   "answer": "Mansion House",
+   "tier": 3
+  },
+  {
+   "answer": "Aldgate East",
+   "tier": 3
+  },
+  {
+   "answer": "Regent's Park",
+   "tier": 3
+  },
+  {
+   "answer": "Great Portland Street",
+   "aliases": [
+    "Portland Road",
+    "Great Portland St"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bayswater",
+   "tier": 3
+  },
+  {
+   "answer": "Heathrow Terminal 4",
+   "aliases": [
+    "Heathrow T4"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Heathrow Terminal 5",
+   "aliases": [
+    "Heathrow T5"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fulham Broadway",
+   "aliases": [
+    "Walham Green",
+    "Fulham"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Putney Bridge",
+   "aliases": [
+    "Putney"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Parsons Green",
+   "tier": 3
+  },
+  {
+   "answer": "West Brompton",
+   "tier": 3
+  },
+  {
+   "answer": "West Kensington",
+   "tier": 3
+  },
+  {
+   "answer": "Barons Court",
+   "tier": 3
+  },
+  {
+   "answer": "Turnham Green",
+   "tier": 3
+  },
+  {
+   "answer": "Acton Town",
+   "aliases": [
+    "Mill Hill Park",
+    "Acton"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ladbroke Grove",
+   "tier": 3
+  },
+  {
+   "answer": "Warwick Avenue",
+   "tier": 3
+  },
+  {
+   "answer": "Maida Vale",
+   "tier": 3
+  },
+  {
+   "answer": "Queen's Park",
+   "tier": 3
+  },
+  {
+   "answer": "Kilburn",
+   "tier": 3
+  },
+  {
+   "answer": "West Hampstead",
+   "tier": 3
+  },
+  {
+   "answer": "Finchley Road",
+   "aliases": [
+    "Finchley",
+    "Finchley Rd"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "St John's Wood",
+   "tier": 3,
+   "lore": "The nearest Tube to the zebra crossing on the cover of the Beatles' Abbey Road."
+  },
+  {
+   "answer": "Chalk Farm",
+   "tier": 3
+  },
+  {
+   "answer": "Belsize Park",
+   "tier": 3
+  },
+  {
+   "answer": "Kentish Town",
+   "tier": 3
+  },
+  {
+   "answer": "Tufnell Park",
+   "tier": 3
+  },
+  {
+   "answer": "Holloway Road",
+   "aliases": [
+    "Holloway Rd"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Caledonian Road",
+   "aliases": [
+    "Caledonian Rd"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Manor House",
+   "tier": 3
+  },
+  {
+   "answer": "Turnpike Lane",
+   "tier": 3
+  },
+  {
+   "answer": "Wood Green",
+   "tier": 3
+  },
+  {
+   "answer": "Arnos Grove",
+   "tier": 3
+  },
+  {
+   "answer": "Southgate",
+   "tier": 3
+  },
+  {
+   "answer": "Cockfosters",
+   "tier": 3
+  },
+  {
+   "answer": "Tottenham Hale",
+   "tier": 3
+  },
+  {
+   "answer": "Walthamstow Central",
+   "aliases": [
+    "Walthamstow",
+    "Hoe Street"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Leyton",
+   "aliases": [
+    "Low Leyton"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Leytonstone",
+   "tier": 3
+  },
+  {
+   "answer": "West Ham",
+   "tier": 3
+  },
+  {
+   "answer": "Upton Park",
+   "tier": 3
+  },
+  {
+   "answer": "East Ham",
+   "tier": 3
+  },
+  {
+   "answer": "Barking",
+   "tier": 3
+  },
+  {
+   "answer": "Upminster",
+   "tier": 3
+  },
+  {
+   "answer": "Canning Town",
+   "tier": 3
+  },
+  {
+   "answer": "Canada Water",
+   "tier": 3
+  },
+  {
+   "answer": "Bermondsey",
+   "tier": 3
+  },
+  {
+   "answer": "Lambeth North",
+   "aliases": [
+    "Kennington Road",
+    "Westminster Bridge Road",
+    "Lambeth"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stockwell",
+   "tier": 3
+  },
+  {
+   "answer": "Clapham North",
+   "aliases": [
+    "Clapham Road"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Clapham South",
+   "tier": 3
+  },
+  {
+   "answer": "Balham",
+   "tier": 3
+  },
+  {
+   "answer": "Tooting Bec",
+   "aliases": [
+    "Trinity Road"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tooting Broadway",
+   "aliases": [
+    "Tooting"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Morden",
+   "tier": 3
+  },
+  {
+   "answer": "Southfields",
+   "tier": 3
+  },
+  {
+   "answer": "East Putney",
+   "tier": 3
+  },
+  {
+   "answer": "Edgware",
+   "tier": 3
+  },
+  {
+   "answer": "High Barnet",
+   "aliases": [
+    "Barnet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "East Finchley",
+   "tier": 3
+  },
+  {
+   "answer": "Finchley Central",
+   "aliases": [
+    "Church End",
+    "Finchley Church End"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brent Cross",
+   "aliases": [
+    "Brent"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stanmore",
+   "tier": 3
+  },
+  {
+   "answer": "Harrow-on-the-Hill",
+   "aliases": [
+    "Harrow"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Uxbridge",
+   "tier": 3
+  },
+  {
+   "answer": "Ealing Common",
+   "tier": 3
+  },
+  {
+   "answer": "Epping",
+   "tier": 3
+  },
+  {
+   "answer": "Woodford",
+   "tier": 3
+  },
+  {
+   "answer": "Amersham",
+   "tier": 3,
+   "lore": "The highest station on the Underground, about 150 m above sea level."
+  },
+  {
+   "answer": "Watford",
+   "tier": 3
+  },
+  {
+   "answer": "Gunnersbury",
+   "aliases": [
+    "Brentford Road"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blackhorse Road",
+   "aliases": [
+    "Blackhorse Rd"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bounds Green",
+   "tier": 4
+  },
+  {
+   "answer": "Bow Road",
+   "aliases": [
+    "Bow Rd",
+    "Bow"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bromley-by-Bow",
+   "tier": 4
+  },
+  {
+   "answer": "Burnt Oak",
+   "tier": 4
+  },
+  {
+   "answer": "Chigwell",
+   "tier": 4
+  },
+  {
+   "answer": "Chiswick Park",
+   "aliases": [
+    "Acton Green"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Chorleywood",
+   "tier": 4
+  },
+  {
+   "answer": "Colindale",
+   "tier": 4
+  },
+  {
+   "answer": "Colliers Wood",
+   "tier": 4
+  },
+  {
+   "answer": "Dagenham East",
+   "aliases": [
+    "Dagenham"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dollis Hill",
+   "tier": 4
+  },
+  {
+   "answer": "East Acton",
+   "tier": 4
+  },
+  {
+   "answer": "Gants Hill",
+   "tier": 4
+  },
+  {
+   "answer": "Goldhawk Road",
+   "aliases": [
+    "Goldhawk Rd"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Greenford",
+   "tier": 4
+  },
+  {
+   "answer": "Hainault",
+   "tier": 4
+  },
+  {
+   "answer": "Hanger Lane",
+   "tier": 4
+  },
+  {
+   "answer": "Harlesden",
+   "tier": 4
+  },
+  {
+   "answer": "Harrow & Wealdstone",
+   "aliases": [
+    "Wealdstone"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hatton Cross",
+   "tier": 4
+  },
+  {
+   "answer": "Hendon Central",
+   "tier": 4
+  },
+  {
+   "answer": "Hornchurch",
+   "tier": 4
+  },
+  {
+   "answer": "Hounslow Central",
+   "aliases": [
+    "Heston Hounslow",
+    "Hounslow"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hounslow East",
+   "tier": 4
+  },
+  {
+   "answer": "Hounslow West",
+   "aliases": [
+    "Hounslow Barracks"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kensal Green",
+   "tier": 4
+  },
+  {
+   "answer": "Kensington (Olympia)",
+   "aliases": [
+    "Olympia",
+    "Addison Road",
+    "Kensington Addison Road"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kingsbury",
+   "tier": 4
+  },
+  {
+   "answer": "Latimer Road",
+   "aliases": [
+    "Latimer Rd"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Loughton",
+   "tier": 4
+  },
+  {
+   "answer": "Mill Hill East",
+   "tier": 4
+  },
+  {
+   "answer": "Moor Park",
+   "aliases": [
+    "Sandy Lodge"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Neasden",
+   "tier": 4
+  },
+  {
+   "answer": "Newbury Park",
+   "tier": 4
+  },
+  {
+   "answer": "Nine Elms",
+   "tier": 4
+  },
+  {
+   "answer": "North Acton",
+   "tier": 4
+  },
+  {
+   "answer": "Northfields",
+   "tier": 4
+  },
+  {
+   "answer": "Northwood",
+   "tier": 4
+  },
+  {
+   "answer": "Oakwood",
+   "aliases": [
+    "Enfield West"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Park Royal",
+   "tier": 4
+  },
+  {
+   "answer": "Pinner",
+   "tier": 4
+  },
+  {
+   "answer": "Plaistow",
+   "tier": 4
+  },
+  {
+   "answer": "Ravenscourt Park",
+   "aliases": [
+    "Shaftesbury Road"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rayners Lane",
+   "tier": 4
+  },
+  {
+   "answer": "Redbridge",
+   "tier": 4
+  },
+  {
+   "answer": "Rickmansworth",
+   "tier": 4
+  },
+  {
+   "answer": "Royal Oak",
+   "tier": 4
+  },
+  {
+   "answer": "Ruislip",
+   "tier": 4
+  },
+  {
+   "answer": "Shepherd's Bush Market",
+   "tier": 4
+  },
+  {
+   "answer": "Snaresbrook",
+   "tier": 4
+  },
+  {
+   "answer": "South Ealing",
+   "tier": 4
+  },
+  {
+   "answer": "South Harrow",
+   "tier": 4
+  },
+  {
+   "answer": "South Wimbledon",
+   "tier": 4
+  },
+  {
+   "answer": "South Woodford",
+   "aliases": [
+    "George Lane"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Stamford Brook",
+   "tier": 4
+  },
+  {
+   "answer": "Stepney Green",
+   "tier": 4
+  },
+  {
+   "answer": "Theydon Bois",
+   "tier": 4
+  },
+  {
+   "answer": "Totteridge & Whetstone",
+   "aliases": [
+    "Totteridge",
+    "Whetstone"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Wanstead",
+   "tier": 4
+  },
+  {
+   "answer": "Westbourne Park",
+   "tier": 4
+  },
+  {
+   "answer": "Willesden Green",
+   "tier": 4
+  },
+  {
+   "answer": "Willesden Junction",
+   "tier": 4
+  },
+  {
+   "answer": "Wimbledon Park",
+   "tier": 4
+  },
+  {
+   "answer": "Wood Lane",
+   "tier": 4
+  },
+  {
+   "answer": "Ruislip Manor",
+   "tier": 5
+  },
+  {
+   "answer": "Ruislip Gardens",
+   "tier": 5
+  },
+  {
+   "answer": "Sudbury Hill",
+   "tier": 5
+  },
+  {
+   "answer": "Sudbury Town",
+   "tier": 5
+  },
+  {
+   "answer": "North Harrow",
+   "tier": 5
+  },
+  {
+   "answer": "West Harrow",
+   "tier": 5
+  },
+  {
+   "answer": "Northwood Hills",
+   "tier": 5
+  },
+  {
+   "answer": "South Kenton",
+   "tier": 5
+  },
+  {
+   "answer": "North Ealing",
+   "tier": 5
+  },
+  {
+   "answer": "Woodside Park",
+   "aliases": [
+    "Torrington Park"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "West Finchley",
+   "tier": 5
+  },
+  {
+   "answer": "Upminster Bridge",
+   "tier": 5
+  },
+  {
+   "answer": "Becontree",
+   "aliases": [
+    "Gale Street"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Upney",
+   "tier": 5
+  },
+  {
+   "answer": "Dagenham Heathway",
+   "tier": 5
+  },
+  {
+   "answer": "Grange Hill",
+   "tier": 5
+  },
+  {
+   "answer": "Fairlop",
+   "tier": 5
+  },
+  {
+   "answer": "Barkingside",
+   "tier": 5
+  },
+  {
+   "answer": "Croxley",
+   "aliases": [
+    "Croxley Green"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chalfont & Latimer",
+   "aliases": [
+    "Chalfont",
+    "Chalfont Road"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Alperton",
+   "tier": 5
+  },
+  {
+   "answer": "Perivale",
+   "tier": 5
+  },
+  {
+   "answer": "Boston Manor",
+   "aliases": [
+    "Boston Road"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "North Wembley",
+   "tier": 5
+  },
+  {
+   "answer": "Preston Road",
+   "aliases": [
+    "Preston Rd"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Northwick Park",
+   "tier": 5
+  },
+  {
+   "answer": "Canons Park",
+   "tier": 5
+  },
+  {
+   "answer": "Queensbury",
+   "tier": 5
+  },
+  {
+   "answer": "Kenton",
+   "tier": 5
+  },
+  {
+   "answer": "Ickenham",
+   "tier": 5
+  },
+  {
+   "answer": "Hillingdon",
+   "tier": 5
+  },
+  {
+   "answer": "West Ruislip",
+   "tier": 5
+  },
+  {
+   "answer": "South Ruislip",
+   "aliases": [
+    "Northolt Junction"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eastcote",
+   "tier": 5
+  },
+  {
+   "answer": "Elm Park",
+   "tier": 5
+  },
+  {
+   "answer": "Stonebridge Park",
+   "tier": 5
+  },
+  {
+   "answer": "Kilburn Park",
+   "tier": 5
+  },
+  {
+   "answer": "West Acton",
+   "tier": 5
+  },
+  {
+   "answer": "Northolt",
+   "tier": 5
+  },
+  {
+   "answer": "Osterley",
+   "tier": 5
+  },
+  {
+   "answer": "Debden",
+   "aliases": [
+    "Chigwell Lane"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Buckhurst Hill",
+   "tier": 5
+  },
+  {
+   "answer": "Roding Valley",
+   "tier": 6,
+   "lore": "Regularly the least-used station on the whole Underground."
+  },
+  {
+   "answer": "Chesham",
+   "tier": 6,
+   "lore": "The farthest station from central London, some 40 km out, at the end of a single-track branch."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Chiswick",
+   "reason": "A main-line station. Only one Chiswick station is on the Tube, and it has a longer name."
+  },
+  {
+   "answer": "Bakerloo",
+   "aliases": [
+    "Bakerloo line",
+    "Central line",
+    "Circle line",
+    "Circle",
+    "District line",
+    "District",
+    "Hammersmith & City line",
+    "Hammersmith & City",
+    "Jubilee line",
+    "Jubilee",
+    "Metropolitan line",
+    "Metropolitan",
+    "Northern line",
+    "Northern",
+    "Piccadilly line",
+    "Victoria line",
+    "Waterloo & City line",
+    "Waterloo & City",
+    "Elizabeth line",
+    "Elizabeth",
+    "Crossrail"
+   ],
+   "reason": "That's a line, not a station."
+  },
+  {
+   "answer": "Lioness line",
+   "aliases": [
+    "Lioness",
+    "Mildmay line",
+    "Mildmay",
+    "Windrush line",
+    "Windrush",
+    "Weaver line",
+    "Weaver",
+    "Suffragette line",
+    "Suffragette",
+    "Liberty line",
+    "Liberty"
+   ],
+   "reason": "One of the Overground's lines, named in 2024. Not a station, and not the Tube."
+  },
+  {
+   "answer": "Overground",
+   "aliases": [
+    "London Overground",
+    "DLR",
+    "Docklands Light Railway",
+    "Tube",
+    "Underground",
+    "London Underground",
+    "Tramlink"
+   ],
+   "reason": "That's a whole network. Name a station on the Tube."
+  },
+  {
+   "answer": "White Hart Lane",
+   "reason": "An Overground station, beside Tottenham's stadium."
+  },
+  {
+   "answer": "Crystal Palace",
+   "reason": "An Overground and main-line station. No Tube line goes there."
+  },
+  {
+   "answer": "Clapham Junction",
+   "reason": "One of the busiest railway junctions in Britain, but there's no Tube."
+  },
+  {
+   "answer": "Fenchurch Street",
+   "aliases": [
+    "London Fenchurch Street"
+   ],
+   "reason": "A Monopoly favourite, but a main-line terminus with no Tube."
+  },
+  {
+   "answer": "Abbey Road",
+   "reason": "A DLR station in east London, far from the Beatles' zebra crossing."
+  },
+  {
+   "answer": "Shoreditch",
+   "reason": "Closed in 2006. The Overground's Shoreditch High Street replaced it."
+  },
+  {
+   "answer": "Wapping",
+   "aliases": [
+    "Rotherhithe",
+    "Surrey Quays",
+    "Surrey Docks",
+    "Shadwell",
+    "New Cross",
+    "New Cross Gate"
+   ],
+   "reason": "On the Tube until 2007, when its line was handed over to the Overground."
+  },
+  {
+   "answer": "Hackney",
+   "reason": "The Overground serves Hackney. The Tube barely touches it."
+  },
+  {
+   "answer": "Dalston Junction",
+   "aliases": [
+    "Hoxton",
+    "Haggerston",
+    "Dalston Kingsland",
+    "Dalston",
+    "Canonbury",
+    "Honor Oak Park",
+    "Forest Hill",
+    "Sydenham",
+    "Penge West",
+    "Anerley",
+    "Norwood Junction",
+    "Denmark Hill",
+    "Clapham High Street",
+    "Wandsworth Road",
+    "Hackney Central",
+    "Hackney Wick",
+    "Homerton",
+    "Hackney Downs",
+    "London Fields",
+    "Cambridge Heath",
+    "Camden Road",
+    "Caledonian Road & Barnsbury",
+    "Gospel Oak",
+    "Hampstead Heath",
+    "Finchley Road & Frognal",
+    "South Hampstead",
+    "Kilburn High Road",
+    "Brondesbury",
+    "Brondesbury Park",
+    "Kensal Rise",
+    "Acton Central",
+    "South Acton",
+    "Imperial Wharf",
+    "Kentish Town West",
+    "Watford High Street",
+    "Bushey",
+    "Carpenders Park",
+    "Hatch End",
+    "Headstone Lane",
+    "Leytonstone High Road",
+    "Leyton Midland Road",
+    "Walthamstow Queen's Road",
+    "South Tottenham",
+    "Harringay Green Lanes",
+    "Crouch Hill",
+    "Upper Holloway",
+    "Woodgrange Park",
+    "Wanstead Park",
+    "Barking Riverside",
+    "Chingford",
+    "Highams Park",
+    "Wood Street",
+    "St James Street",
+    "Clapton",
+    "Rectory Road",
+    "Stoke Newington",
+    "Stamford Hill",
+    "Bruce Grove",
+    "Silver Street",
+    "Edmonton Green",
+    "Southbury",
+    "Turkey Street",
+    "Theobalds Grove",
+    "Cheshunt",
+    "Enfield Town",
+    "Bush Hill Park",
+    "Emerson Park",
+    "Shoreditch High Street",
+    "Queens Road Peckham",
+    "Peckham Rye",
+    "Peckham"
+   ],
+   "reason": "An Overground station, not the Underground."
+  },
+  {
+   "answer": "Cutty Sark",
+   "aliases": [
+    "Island Gardens",
+    "Mudchute",
+    "Crossharbour",
+    "South Quay",
+    "Heron Quays",
+    "West India Quay",
+    "Westferry",
+    "Limehouse",
+    "Tower Gateway",
+    "Poplar",
+    "All Saints",
+    "Langdon Park",
+    "Devons Road",
+    "Bow Church",
+    "Pudding Mill Lane",
+    "Stratford High Street",
+    "Beckton",
+    "Gallions Reach",
+    "Cyprus",
+    "Beckton Park",
+    "Royal Albert",
+    "Prince Regent",
+    "Royal Victoria",
+    "West Silvertown",
+    "Pontoon Dock",
+    "London City Airport",
+    "King George V",
+    "Woolwich Arsenal",
+    "Star Lane",
+    "Stratford International",
+    "Elverson Road",
+    "Deptford Bridge",
+    "East India",
+    "Blackwall",
+    "Greenwich",
+    "Lewisham",
+    "City Airport"
+   ],
+   "reason": "A DLR station, not the Underground."
+  },
+  {
+   "answer": "Custom House",
+   "aliases": [
+    "Woolwich",
+    "Abbey Wood",
+    "Ilford",
+    "Romford",
+    "Shenfield",
+    "Maryland",
+    "Forest Gate",
+    "Manor Park",
+    "Seven Kings",
+    "Goodmayes",
+    "Chadwell Heath",
+    "Gidea Park",
+    "Harold Wood",
+    "Brentwood",
+    "Southall",
+    "Hanwell",
+    "West Ealing",
+    "Acton Main Line",
+    "Hayes & Harlington",
+    "West Drayton",
+    "Iver",
+    "Langley",
+    "Slough",
+    "Burnham",
+    "Taplow",
+    "Maidenhead",
+    "Twyford",
+    "Reading"
+   ],
+   "reason": "An Elizabeth line station, not the Underground."
+  },
+  {
+   "answer": "City Thameslink",
+   "aliases": [
+    "Battersea Park",
+    "Queenstown Road",
+    "Waterloo East",
+    "Wandsworth Town",
+    "Wandsworth Common",
+    "Kingston",
+    "Surbiton",
+    "Twickenham",
+    "Sutton",
+    "Bromley South",
+    "Hampton Court",
+    "Wembley Stadium",
+    "Hendon",
+    "Cricklewood",
+    "Mill Hill Broadway",
+    "New Barnet",
+    "Alexandra Palace",
+    "Tulse Hill",
+    "Herne Hill",
+    "Catford",
+    "Gatwick Airport",
+    "Stansted Airport",
+    "Luton Airport",
+    "Brent Cross West",
+    "Gatwick",
+    "Stansted"
+   ],
+   "reason": "A main-line station with no Tube."
+  },
+  {
+   "answer": "East Croydon",
+   "aliases": [
+    "West Croydon",
+    "Croydon",
+    "Morden Road",
+    "Mitcham",
+    "Therapia Lane",
+    "Sandilands",
+    "Elmers End",
+    "Beckenham Junction",
+    "New Addington",
+    "Woodside",
+    "Lloyd Park"
+   ],
+   "reason": "A tram stop or main-line station. No Tube reaches it."
+  },
+  {
+   "answer": "Watford Junction",
+   "reason": "A main-line and Overground station, not the Tube's."
+  },
+  {
+   "answer": "Aldwych",
+   "aliases": [
+    "Strand (Aldwych)"
+   ],
+   "reason": "Closed in 1994. Its platforms are now hired out for filming."
+  },
+  {
+   "answer": "British Museum",
+   "reason": "Closed in 1933. Legend says an Egyptian ghost haunts it."
+  },
+  {
+   "answer": "Down Street",
+   "reason": "Closed in 1932. Churchill's War Cabinet sheltered there during the Blitz."
+  },
+  {
+   "answer": "York Road",
+   "reason": "Closed in 1932."
+  },
+  {
+   "answer": "Brompton Road",
+   "reason": "Closed in 1934."
+  },
+  {
+   "answer": "City Road",
+   "reason": "Closed in 1922."
+  },
+  {
+   "answer": "South Kentish Town",
+   "reason": "Closed in 1924."
+  },
+  {
+   "answer": "King William Street",
+   "reason": "Closed in 1900, only ten years after it opened."
+  },
+  {
+   "answer": "Lord's",
+   "aliases": [
+    "Marlborough Road"
+   ],
+   "reason": "Closed in 1939."
+  },
+  {
+   "answer": "Blake Hall",
+   "reason": "Closed in 1981."
+  },
+  {
+   "answer": "Verney Junction",
+   "reason": "The Metropolitan's farthest outpost, closed in 1936."
+  },
+  {
+   "answer": "Brill",
+   "reason": "Closed in 1935."
+  },
+  {
+   "answer": "North End",
+   "aliases": [
+    "Bull & Bush"
+   ],
+   "reason": "Built, then abandoned before it ever opened."
+  },
+  {
+   "answer": "Mark Lane",
+   "reason": "Closed in 1967, replaced by Tower Hill next door."
+  },
+  {
+   "answer": "Ongar",
+   "aliases": [
+    "North Weald"
+   ],
+   "reason": "Closed in 1994, when the far end of the Central line was cut back."
+  },
+  {
+   "answer": "Aylesbury",
+   "reason": "Off the Underground since 1961. Main-line trains still run there."
+  },
+  {
+   "answer": "Walford East",
+   "reason": "Fictional: the EastEnders stop."
+  },
+  {
+   "answer": "Tower Bridge",
+   "reason": "A bridge. The nearest Tube is Tower Hill."
+  },
+  {
+   "answer": "Big Ben",
+   "reason": "A bell, not a station. Try Westminster."
+  },
+  {
+   "answer": "Old Kent Road",
+   "aliases": [
+    "Park Lane",
+    "Mayfair",
+    "Pall Mall",
+    "Whitehall",
+    "Fleet Street",
+    "Regent Street",
+    "Northumberland Avenue",
+    "Vine Street",
+    "Marlborough Street",
+    "Coventry Street",
+    "Pentonville Road",
+    "Whitechapel Road"
+   ],
+   "reason": "On the Monopoly board, but not a Tube station."
+  },
+  {
+   "answer": "Buckingham Palace",
+   "reason": "A palace. Try Green Park, or St James's Park."
+  },
+  {
+   "answer": "Bank and Monument",
+   "aliases": [
+    "Bank Monument",
+    "Monument and Bank"
+   ],
+   "reason": "Two stations joined by tunnels. Name one of them."
+  },
+  {
+   "answer": "Tower of London",
+   "reason": "A castle. The nearest Tube is Tower Hill."
+  },
+  {
+   "answer": "Grand Central",
+   "reason": "New York's terminal, not London's."
+  },
+  {
+   "answer": "Central",
+   "reason": "The Central line has plenty of stations, but none called just Central."
+  }
+ ],
+ "decoys": [
+  "Liverpool"
+ ],
+ "section": "World"
+}

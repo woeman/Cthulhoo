@@ -1,0 +1,1427 @@
+{
+ "id": "finance-billionaires",
+ "text": "Name a billionaire, living or dead.",
+ "category": "misc",
+ "flavor": "Gold enough to fill a vault, a yacht, a rocket. Still they want more. The deep understands.",
+ "rules": "Anyone whose wealth reached a billion US dollars in today's money, by full name or surname.",
+ "answers": [
+  {
+   "answer": "Elon Musk",
+   "aliases": [
+    "Musk",
+    "Elon",
+    "Elon Reeve Musk"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Jeff Bezos",
+   "aliases": [
+    "Bezos",
+    "Jeffrey Bezos",
+    "Jeff Bezoz"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bill Gates",
+   "aliases": [
+    "Gates",
+    "William Gates",
+    "William Henry Gates"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mark Zuckerberg",
+   "aliases": [
+    "Zuckerberg",
+    "Zuck",
+    "Mark Zuckerburg",
+    "Zuckerburg"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Warren Buffett",
+   "aliases": [
+    "Buffett",
+    "Warren Buffet",
+    "Buffet",
+    "Oracle of Omaha"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Donald Trump",
+   "aliases": [
+    "Trump",
+    "Donald J Trump",
+    "The Donald"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gina Rinehart",
+   "aliases": [
+    "Rinehart",
+    "Georgina Rinehart",
+    "Gina Reinhart",
+    "Reinhart",
+    "Gina Rhinehart"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Larry Ellison",
+   "aliases": [
+    "Ellison",
+    "Lawrence Ellison"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Larry Page",
+   "aliases": [
+    "Page",
+    "Lawrence Page"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sergey Brin",
+   "aliases": [
+    "Brin",
+    "Sergei Brin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Steve Ballmer",
+   "aliases": [
+    "Ballmer",
+    "Steve Balmer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bernard Arnault",
+   "aliases": [
+    "Arnault",
+    "Bernard Arnaud"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jensen Huang",
+   "aliases": [
+    "Huang"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Michael Bloomberg",
+   "aliases": [
+    "Bloomberg",
+    "Mike Bloomberg"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Richard Branson",
+   "aliases": [
+    "Branson",
+    "Sir Richard Branson"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oprah Winfrey",
+   "aliases": [
+    "Oprah",
+    "Winfrey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kanye West",
+   "aliases": [
+    "Ye",
+    "Kanye"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jay-Z",
+   "aliases": [
+    "Shawn Carter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rihanna",
+   "aliases": [
+    "Robyn Fenty",
+    "Riri"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Taylor Swift",
+   "aliases": [
+    "Swift",
+    "Taylor Swfit",
+    "Tay Tay"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kim Kardashian",
+   "aliases": [
+    "Kardashian",
+    "Kim K",
+    "Kylie Jenner",
+    "Jenner"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Michael Jordan",
+   "aliases": [
+    "Jordan",
+    "MJ"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "George Lucas",
+   "aliases": [
+    "Lucas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Steven Spielberg",
+   "aliases": [
+    "Spielberg"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "J K Rowling",
+   "aliases": [
+    "Rowling",
+    "Joanne Rowling"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mark Cuban",
+   "aliases": [
+    "Cuban"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jack Ma",
+   "aliases": [
+    "Ma Yun"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mukesh Ambani",
+   "aliases": [
+    "Ambani",
+    "Gautam Adani",
+    "Adani"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Carlos Slim",
+   "aliases": [
+    "Slim",
+    "Carlos Slim Helu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Amancio Ortega",
+   "aliases": [
+    "Ortega"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Andrew Forrest",
+   "aliases": [
+    "Twiggy Forrest",
+    "Twiggy",
+    "Forrest",
+    "Andrew Twiggy Forrest"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clive Palmer",
+   "aliases": [
+    "Palmer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kerry Packer",
+   "aliases": [
+    "Packer",
+    "James Packer",
+    "Frank Packer",
+    "Packers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rupert Murdoch",
+   "aliases": [
+    "Murdoch",
+    "Lachlan Murdoch",
+    "Keith Murdoch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Anthony Pratt",
+   "aliases": [
+    "Pratt",
+    "Richard Pratt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Frank Lowy",
+   "aliases": [
+    "Lowy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Harry Triguboff",
+   "aliases": [
+    "Triguboff",
+    "High-Rise Harry"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mike Cannon-Brookes",
+   "aliases": [
+    "Cannon-Brookes",
+    "Scott Farquhar",
+    "Farquhar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Melanie Perkins",
+   "aliases": [
+    "Perkins",
+    "Cliff Obrecht",
+    "Obrecht"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lindsay Fox",
+   "aliases": [
+    "Fox",
+    "Linfox"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gerry Harvey",
+   "aliases": [
+    "Harvey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Solomon Lew",
+   "aliases": [
+    "Lew"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kerry Stokes",
+   "aliases": [
+    "Stokes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "John D Rockefeller",
+   "aliases": [
+    "Rockefeller",
+    "John Rockefeller",
+    "JD Rockefeller",
+    "Rockerfeller"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Andrew Carnegie",
+   "aliases": [
+    "Carnegie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Henry Ford",
+   "aliases": [
+    "Ford"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cornelius Vanderbilt",
+   "aliases": [
+    "Vanderbilt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "J P Morgan",
+   "aliases": [
+    "John Pierpont Morgan",
+    "Morgan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Howard Hughes",
+   "aliases": [
+    "Hughes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "William Randolph Hearst",
+   "aliases": [
+    "Hearst"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mansa Musa",
+   "aliases": [
+    "Musa",
+    "Musa I"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Walton",
+   "aliases": [
+    "Sam Walton",
+    "Alice Walton",
+    "Jim Walton",
+    "Rob Walton",
+    "Waltons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Koch",
+   "aliases": [
+    "Charles Koch",
+    "David Koch",
+    "Koch brothers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Steve Jobs",
+   "aliases": [
+    "Jobs",
+    "Laurene Powell Jobs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tim Cook",
+   "aliases": [
+    "Cook"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peter Thiel",
+   "aliases": [
+    "Thiel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "George Soros",
+   "aliases": [
+    "Soros"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sheldon Adelson",
+   "aliases": [
+    "Adelson"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ralph Lauren",
+   "aliases": [
+    "Lauren"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Phil Knight",
+   "aliases": [
+    "Knight"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Michael Dell",
+   "aliases": [
+    "Dell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paul Allen",
+   "aliases": [
+    "Allen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jack Dorsey",
+   "aliases": [
+    "Dorsey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sam Altman",
+   "aliases": [
+    "Altman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Masayoshi Son",
+   "aliases": [
+    "Son"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ken Griffin",
+   "aliases": [
+    "Griffin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jim Simons",
+   "aliases": [
+    "Simons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ray Dalio",
+   "aliases": [
+    "Dalio"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stephen Schwarzman",
+   "aliases": [
+    "Schwarzman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Carl Icahn",
+   "aliases": [
+    "Icahn"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Roman Abramovich",
+   "aliases": [
+    "Abramovich"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alisher Usmanov",
+   "tier": 3,
+   "aliases": [
+    "Usmanov"
+   ]
+  },
+  {
+   "answer": "Oleg Deripaska",
+   "tier": 3,
+   "aliases": [
+    "Deripaska"
+   ]
+  },
+  {
+   "answer": "Vladimir Potanin",
+   "tier": 3,
+   "aliases": [
+    "Potanin"
+   ]
+  },
+  {
+   "answer": "Mikhail Prokhorov",
+   "tier": 3,
+   "aliases": [
+    "Prokhorov"
+   ]
+  },
+  {
+   "answer": "Li Ka-shing",
+   "aliases": [
+    "Ka-shing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zhang Yiming",
+   "tier": 3,
+   "aliases": [
+    "Yiming"
+   ]
+  },
+  {
+   "answer": "Ma Huateng",
+   "tier": 3
+  },
+  {
+   "answer": "Pony Ma",
+   "tier": 3
+  },
+  {
+   "answer": "Colin Huang",
+   "tier": 3
+  },
+  {
+   "answer": "Zhong Shanshan",
+   "tier": 3
+  },
+  {
+   "answer": "Lakshmi Mittal",
+   "tier": 3,
+   "aliases": [
+    "Mittal"
+   ]
+  },
+  {
+   "answer": "Ratan Tata",
+   "tier": 3,
+   "aliases": [
+    "Tata"
+   ]
+  },
+  {
+   "answer": "Azim Premji",
+   "tier": 3,
+   "aliases": [
+    "Premji"
+   ]
+  },
+  {
+   "answer": "Shiv Nadar",
+   "tier": 3
+  },
+  {
+   "answer": "Cyrus Poonawalla",
+   "tier": 3,
+   "aliases": [
+    "Poonawalla"
+   ]
+  },
+  {
+   "answer": "Francoise Bettencourt Meyers",
+   "aliases": [
+    "Bettencourt",
+    "Liliane Bettencourt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dietrich Mateschitz",
+   "aliases": [
+    "Mateschitz"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ingvar Kamprad",
+   "aliases": [
+    "Kamprad"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stefan Persson",
+   "aliases": [
+    "Persson",
+    "Markus Persson",
+    "Notch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Giorgio Armani",
+   "tier": 3,
+   "aliases": [
+    "Armani"
+   ]
+  },
+  {
+   "answer": "Miuccia Prada",
+   "tier": 3,
+   "aliases": [
+    "Prada"
+   ]
+  },
+  {
+   "answer": "Leonardo Del Vecchio",
+   "tier": 3,
+   "aliases": [
+    "Del Vecchio"
+   ]
+  },
+  {
+   "answer": "James Dyson",
+   "aliases": [
+    "Dyson",
+    "Jim Ratcliffe",
+    "Ratcliffe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bill Ackman",
+   "tier": 3,
+   "aliases": [
+    "Ackman"
+   ]
+  },
+  {
+   "answer": "John Paulson",
+   "tier": 3,
+   "aliases": [
+    "Paulson"
+   ]
+  },
+  {
+   "answer": "David Tepper",
+   "tier": 3,
+   "aliases": [
+    "Tepper"
+   ]
+  },
+  {
+   "answer": "Steve Cohen",
+   "tier": 3,
+   "aliases": [
+    "Cohen"
+   ]
+  },
+  {
+   "answer": "Dustin Moskovitz",
+   "aliases": [
+    "Moskovitz",
+    "Eduardo Saverin",
+    "Saverin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Changpeng Zhao",
+   "tier": 3,
+   "aliases": [
+    "CZ"
+   ]
+  },
+  {
+   "answer": "Brian Armstrong",
+   "tier": 3
+  },
+  {
+   "answer": "Winklevoss",
+   "tier": 3,
+   "aliases": [
+    "Winklevoss twins"
+   ]
+  },
+  {
+   "answer": "Sam Bankman-Fried",
+   "tier": 3,
+   "aliases": [
+    "SBF",
+    "Bankman-Fried"
+   ]
+  },
+  {
+   "answer": "Mackenzie Scott",
+   "aliases": [
+    "MacKenzie Bezos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Melinda French Gates",
+   "aliases": [
+    "Melinda Gates"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Abigail Johnson",
+   "aliases": [
+    "Johnson",
+    "Ned Johnson"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ted Turner",
+   "tier": 3,
+   "aliases": [
+    "Turner"
+   ]
+  },
+  {
+   "answer": "Barry Diller",
+   "tier": 3,
+   "aliases": [
+    "Diller"
+   ]
+  },
+  {
+   "answer": "David Geffen",
+   "tier": 3,
+   "aliases": [
+    "Geffen"
+   ]
+  },
+  {
+   "answer": "Haim Saban",
+   "tier": 3,
+   "aliases": [
+    "Saban"
+   ]
+  },
+  {
+   "answer": "Tyler Perry",
+   "tier": 3,
+   "aliases": [
+    "Perry"
+   ]
+  },
+  {
+   "answer": "Jerry Seinfeld",
+   "tier": 3,
+   "aliases": [
+    "Seinfeld"
+   ]
+  },
+  {
+   "answer": "Magic Johnson",
+   "tier": 3
+  },
+  {
+   "answer": "Selena Gomez",
+   "tier": 3,
+   "aliases": [
+    "Gomez"
+   ]
+  },
+  {
+   "answer": "Tiger Woods",
+   "tier": 3,
+   "aliases": [
+    "Woods"
+   ]
+  },
+  {
+   "answer": "LeBron James",
+   "tier": 3,
+   "aliases": [
+    "LeBron"
+   ]
+  },
+  {
+   "answer": "Peter Jackson",
+   "tier": 3
+  },
+  {
+   "answer": "Paul McCartney",
+   "tier": 3,
+   "aliases": [
+    "McCartney"
+   ]
+  },
+  {
+   "answer": "Andrew Lloyd Webber",
+   "tier": 3,
+   "aliases": [
+    "Lloyd Webber"
+   ]
+  },
+  {
+   "answer": "Bruce Springsteen",
+   "tier": 3,
+   "aliases": [
+    "Springsteen"
+   ]
+  },
+  {
+   "answer": "Jimmy Buffett",
+   "tier": 3
+  },
+  {
+   "answer": "Elizabeth Holmes",
+   "tier": 3,
+   "aliases": [
+    "Holmes"
+   ]
+  },
+  {
+   "answer": "Travis Kalanick",
+   "tier": 3,
+   "aliases": [
+    "Kalanick"
+   ]
+  },
+  {
+   "answer": "Adam Neumann",
+   "tier": 3,
+   "aliases": [
+    "Neumann"
+   ]
+  },
+  {
+   "answer": "Mark Shuttleworth",
+   "tier": 3,
+   "aliases": [
+    "Shuttleworth"
+   ]
+  },
+  {
+   "answer": "Patrick Soon-Shiong",
+   "tier": 3,
+   "aliases": [
+    "Soon-Shiong"
+   ]
+  },
+  {
+   "answer": "Johann Rupert",
+   "tier": 3,
+   "aliases": [
+    "Rupert"
+   ]
+  },
+  {
+   "answer": "Nicky Oppenheimer",
+   "tier": 3,
+   "aliases": [
+    "Oppenheimer"
+   ]
+  },
+  {
+   "answer": "Aliko Dangote",
+   "tier": 3,
+   "aliases": [
+    "Dangote"
+   ]
+  },
+  {
+   "answer": "Mo Ibrahim",
+   "tier": 3,
+   "aliases": [
+    "Ibrahim"
+   ]
+  },
+  {
+   "answer": "Naguib Sawiris",
+   "tier": 3,
+   "aliases": [
+    "Sawiris"
+   ]
+  },
+  {
+   "answer": "Isabel dos Santos",
+   "tier": 3,
+   "aliases": [
+    "Dos Santos"
+   ]
+  },
+  {
+   "answer": "Graeme Hart",
+   "aliases": [
+    "Hart",
+    "Christopher Chandler",
+    "Chandler",
+    "Richard Chandler"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jack Cowin",
+   "tier": 3,
+   "aliases": [
+    "Cowin"
+   ]
+  },
+  {
+   "answer": "John Gandel",
+   "tier": 3,
+   "aliases": [
+    "Gandel"
+   ]
+  },
+  {
+   "answer": "Lang Walker",
+   "tier": 3,
+   "aliases": [
+    "Walker"
+   ]
+  },
+  {
+   "answer": "Andrew Bassat",
+   "tier": 3,
+   "aliases": [
+    "Bassat",
+    "Paul Bassat"
+   ]
+  },
+  {
+   "answer": "Huang Xiangmo",
+   "tier": 3
+  },
+  {
+   "answer": "Chris Ellison",
+   "tier": 3
+  },
+  {
+   "answer": "Bob Ell",
+   "tier": 3,
+   "aliases": [
+    "Ell"
+   ]
+  },
+  {
+   "answer": "Angela Bennett",
+   "tier": 3,
+   "aliases": [
+    "Bennett"
+   ]
+  },
+  {
+   "answer": "Hancock",
+   "tier": 3,
+   "aliases": [
+    "Lang Hancock"
+   ]
+  },
+  {
+   "answer": "Michael Hintze",
+   "tier": 3,
+   "aliases": [
+    "Hintze"
+   ]
+  },
+  {
+   "answer": "Katie Page",
+   "tier": 3
+  },
+  {
+   "answer": "Ian Malouf",
+   "tier": 3,
+   "aliases": [
+    "Malouf"
+   ]
+  },
+  {
+   "answer": "Bruce Mathieson",
+   "tier": 3,
+   "aliases": [
+    "Mathieson"
+   ]
+  },
+  {
+   "answer": "David Teoh",
+   "tier": 3,
+   "aliases": [
+    "Teoh"
+   ]
+  },
+  {
+   "answer": "Vivek Ramaswamy",
+   "tier": 3
+  },
+  {
+   "answer": "Larry Fink",
+   "aliases": [
+    "Fink",
+    "Jamie Dimon",
+    "Dimon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hetty Green",
+   "aliases": [
+    "Witch of Wall Street"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jakob Fugger",
+   "aliases": [
+    "Fugger",
+    "Jacob Fugger",
+    "Fugger the Rich"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nathan Rothschild",
+   "aliases": [
+    "Rothschild",
+    "Mayer Amschel Rothschild",
+    "Rothschilds",
+    "James de Rothschild"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Marcus Crassus",
+   "aliases": [
+    "Crassus",
+    "Marcus Licinius Crassus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cecil Rhodes",
+   "aliases": [
+    "Rhodes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Jacob Astor",
+   "aliases": [
+    "Astor",
+    "Astors"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stephen Girard",
+   "tier": 3,
+   "aliases": [
+    "Girard"
+   ]
+  },
+  {
+   "answer": "Andrew Mellon",
+   "tier": 3,
+   "aliases": [
+    "Mellon"
+   ]
+  },
+  {
+   "answer": "Henry Clay Frick",
+   "tier": 3,
+   "aliases": [
+    "Frick"
+   ]
+  },
+  {
+   "answer": "Jay Gould",
+   "tier": 3,
+   "aliases": [
+    "Gould"
+   ]
+  },
+  {
+   "answer": "Leland Stanford",
+   "tier": 3,
+   "aliases": [
+    "Stanford"
+   ]
+  },
+  {
+   "answer": "Marshall Field",
+   "tier": 3
+  },
+  {
+   "answer": "James Fisk",
+   "tier": 3
+  },
+  {
+   "answer": "Russell Sage",
+   "tier": 3
+  },
+  {
+   "answer": "Getty",
+   "tier": 3,
+   "aliases": [
+    "J Paul Getty",
+    "Paul Getty",
+    "Jean Paul Getty"
+   ]
+  },
+  {
+   "answer": "H L Hunt",
+   "tier": 3,
+   "aliases": [
+    "Hunt"
+   ]
+  },
+  {
+   "answer": "Daniel Ludwig",
+   "tier": 3,
+   "aliases": [
+    "Ludwig"
+   ]
+  },
+  {
+   "answer": "Calouste Gulbenkian",
+   "tier": 3,
+   "aliases": [
+    "Gulbenkian"
+   ]
+  },
+  {
+   "answer": "Aristotle Onassis",
+   "tier": 3,
+   "aliases": [
+    "Onassis"
+   ]
+  },
+  {
+   "answer": "Stavros Niarchos",
+   "tier": 3,
+   "aliases": [
+    "Niarchos"
+   ]
+  },
+  {
+   "answer": "Musa Keita",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A ruler's fortune is hard to sum up, but historians call him one of the richest who ever lived."
+    }
+   ]
+  },
+  {
+   "answer": "Augustus",
+   "tier": 3,
+   "aliases": [
+    "Caesar Augustus",
+    "Emperor Augustus"
+   ],
+   "lenient": [
+    {
+     "line": "A ruler's fortune is hard to sum up, but historians call him one of the richest who ever lived."
+    }
+   ]
+  },
+  {
+   "answer": "Akbar",
+   "tier": 3,
+   "aliases": [
+    "Akbar the Great"
+   ],
+   "lenient": [
+    {
+     "line": "A ruler's fortune is hard to sum up, but historians call him one of the richest who ever lived."
+    }
+   ]
+  },
+  {
+   "answer": "Basil II",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A ruler's fortune is hard to sum up, but historians call him one of the richest who ever lived."
+    }
+   ]
+  },
+  {
+   "answer": "Alan Rufus",
+   "tier": 3,
+   "aliases": [
+    "Alan the Red"
+   ],
+   "lenient": [
+    {
+     "line": "A ruler's fortune is hard to sum up, but historians call him one of the richest who ever lived."
+    }
+   ]
+  },
+  {
+   "answer": "William de Warenne",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A ruler's fortune is hard to sum up, but historians call him one of the richest who ever lived."
+    }
+   ]
+  },
+  {
+   "answer": "Zhao Kuangyin",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A ruler's fortune is hard to sum up, but historians call him one of the richest who ever lived."
+    }
+   ]
+  },
+  {
+   "answer": "Shah Jahan",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A ruler's fortune is hard to sum up, but historians call him one of the richest who ever lived."
+    }
+   ]
+  },
+  {
+   "answer": "Genghis Khan",
+   "tier": 3,
+   "aliases": [
+    "Kublai Khan"
+   ],
+   "lenient": [
+    {
+     "line": "A ruler's fortune is hard to sum up, but historians call him one of the richest who ever lived."
+    }
+   ]
+  },
+  {
+   "answer": "Ibn Saud",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A ruler's fortune is hard to sum up, but historians call him one of the richest who ever lived."
+    }
+   ]
+  },
+  {
+   "answer": "Tsar Nicholas II",
+   "tier": 3,
+   "aliases": [
+    "Nicholas II"
+   ],
+   "lenient": [
+    {
+     "line": "A ruler's fortune is hard to sum up, but historians call him one of the richest who ever lived."
+    }
+   ]
+  },
+  {
+   "answer": "Sidney Myer",
+   "tier": 3,
+   "aliases": [
+    "Myer"
+   ]
+  },
+  {
+   "answer": "Robert Holmes a Court",
+   "tier": 3,
+   "aliases": [
+    "Holmes a Court"
+   ]
+  },
+  {
+   "answer": "Alan Bond",
+   "tier": 3,
+   "aliases": [
+    "Bond"
+   ]
+  },
+  {
+   "answer": "Peter Abeles",
+   "tier": 3,
+   "aliases": [
+    "Abeles"
+   ]
+  },
+  {
+   "answer": "Rose Hancock",
+   "tier": 3,
+   "aliases": [
+    "Rose Porteous",
+    "Porteous"
+   ]
+  },
+  {
+   "answer": "Osman Ali Khan",
+   "aliases": [
+    "Nizam of Hyderabad",
+    "Mir Osman Ali Khan",
+    "Nizam"
+   ],
+   "tier": 6,
+   "lore": "The last Nizam of Hyderabad, once the world's richest man, used the 184-carat Jacob Diamond as a paperweight and wore tattered clothes."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Billionaire",
+   "aliases": [
+    "Rich person",
+    "Millionaire",
+    "Rich",
+    "Me",
+    "My boss",
+    "Scrooge McDuck",
+    "Scrooge",
+    "Richie Rich",
+    "Mr Burns",
+    "Montgomery Burns",
+    "Bruce Wayne",
+    "Tony Stark",
+    "Lex Luthor",
+    "Smaug"
+   ],
+   "reason": "Rich beyond dreams, but not real. The deep counts only true fortunes."
+  },
+  {
+   "answer": "The Queen",
+   "aliases": [
+    "King Charles",
+    "Queen Elizabeth",
+    "Prince William",
+    "Prince Harry"
+   ],
+   "reason": "The royal fortune is mostly the Crown's, not theirs, so the deep cannot tally it."
+  }
+ ],
+ "section": "People"
+}

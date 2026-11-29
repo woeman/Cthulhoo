@@ -1,0 +1,399 @@
+{
+ "id": "ethics-sporting-scandals",
+ "text": "Name a famous sporting scandal or cheating case.",
+ "category": "sport",
+ "flavor": "Sandpaper, steroids and an underarm ball. Sport's darker pages, and the deep keeps the whole book.",
+ "rules": "Any well-known scandal, cheating case or controversy in sport, by its name or the people at its centre.",
+ "answers": [
+  {
+   "answer": "Sandpapergate",
+   "aliases": [
+    "Ball tampering",
+    "Sandpaper scandal",
+    "Cape Town ball tampering"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Underarm bowling",
+   "aliases": [
+    "Underarm incident",
+    "Underarm"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lance Armstrong",
+   "aliases": [
+    "Armstrong doping",
+    "Armstrong"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hand of God",
+   "aliases": [
+    "Maradona's Hand of God"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Essendon supplements saga",
+   "aliases": [
+    "Essendon",
+    "Essendon drugs scandal",
+    "Supplements saga"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ben Johnson",
+   "aliases": [
+    "Seoul 1988",
+    "Ben Johnson doping"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Russian doping",
+   "aliases": [
+    "Russian doping scandal",
+    "Sochi doping",
+    "State-sponsored doping"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Black Sox",
+   "aliases": [
+    "Black Sox scandal",
+    "1919 World Series"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tonya Harding",
+   "aliases": [
+    "Nancy Kerrigan",
+    "Harding–Kerrigan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Deflategate",
+   "aliases": [
+    "Tom Brady deflated balls"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spygate",
+   "tier": 2
+  },
+  {
+   "answer": "Crashgate",
+   "aliases": [
+    "Singapore Grand Prix crash",
+    "Nelson Piquet Jr"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bloodgate",
+   "aliases": [
+    "Harlequins Bloodgate"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bountygate",
+   "aliases": [
+    "Saints bounty scandal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Houston Astros sign stealing",
+   "aliases": [
+    "Astros cheating scandal",
+    "Sign-stealing scandal",
+    "Trash can banging"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hansie Cronje",
+   "aliases": [
+    "Cronje match fixing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pakistan spot fixing",
+   "aliases": [
+    "Spot fixing",
+    "Lord's 2010"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Match fixing",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A kind of scandal rather than one case. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Calciopoli",
+   "tier": 2
+  },
+  {
+   "answer": "FIFA corruption",
+   "aliases": [
+    "FIFAgate",
+    "Sepp Blatter",
+    "2015 FIFA scandal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Salt Lake City bribery",
+   "aliases": [
+    "Salt Lake City Olympics bribery"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "East German doping",
+   "aliases": [
+    "East German doping programme",
+    "GDR doping"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marion Jones",
+   "tier": 2
+  },
+  {
+   "answer": "BALCO",
+   "aliases": [
+    "Barry Bonds",
+    "Victor Conte"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alex Rodriguez",
+   "aliases": [
+    "A-Rod",
+    "Biogenesis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pete Rose",
+   "aliases": [
+    "Pete Rose betting"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Maria Sharapova",
+   "aliases": [
+    "Meldonium"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mo Farah Nike Oregon Project",
+   "aliases": [
+    "Alberto Salazar",
+    "Nike Oregon Project"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Festina affair",
+   "aliases": [
+    "Festina",
+    "Tour de France doping"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Operación Puerto",
+   "tier": 3
+  },
+  {
+   "answer": "Floyd Landis",
+   "tier": 3
+  },
+  {
+   "answer": "Shane Warne drug ban",
+   "aliases": [
+    "Warne diuretic"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Melbourne Storm salary cap",
+   "aliases": [
+    "Storm salary cap",
+    "Salary cap breach"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Canterbury Bulldogs salary cap",
+   "aliases": [
+    "Bulldogs salary cap"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bodyline",
+   "tier": 3
+  },
+  {
+   "answer": "Monkeygate",
+   "aliases": [
+    "Harbhajan Singh",
+    "Andrew Symonds"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mike Tyson ear bite",
+   "aliases": [
+    "Tyson bites Holyfield",
+    "Ear bite",
+    "Bite fight"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zidane headbutt",
+   "aliases": [
+    "Zinedine Zidane",
+    "Materazzi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Luis Suárez bite",
+   "aliases": [
+    "Suarez bite",
+    "Luis Suarez"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thierry Henry handball",
+   "aliases": [
+    "Henry handball"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Santiago",
+   "tier": 3
+  },
+  {
+   "answer": "Rosie Ruiz",
+   "aliases": [
+    "Boston Marathon cheat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ryan Lochte",
+   "aliases": [
+    "Lochtegate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ben Stokes Bristol",
+   "aliases": [
+    "Stokes brawl"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kevin Pietersen texts",
+   "aliases": [
+    "KP textgate",
+    "Textgate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mohammad Amir",
+   "tier": 3
+  },
+  {
+   "answer": "Mohammad Asif",
+   "tier": 3
+  },
+  {
+   "answer": "Salman Butt",
+   "tier": 3
+  },
+  {
+   "answer": "IPL spot-fixing",
+   "aliases": [
+    "IPL betting"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tour de France 1904",
+   "aliases": [
+    "Maurice Garin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "1904 Olympic marathon",
+   "aliases": [
+    "Fred Lorz",
+    "Thomas Hicks"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spanish Paralympic basketball",
+   "aliases": [
+    "Sydney 2000 Paralympics basketball"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Boris Onishchenko",
+   "aliases": [
+    "Rigged épée"
+   ],
+   "tier": 6,
+   "lore": "A Soviet fencer at the 1976 Olympics whose épée had a hidden switch to score points at will. He was caught, sent home and nicknamed Disonischenko."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Scandal",
+   "aliases": [
+    "Cheating",
+    "Cheat",
+    "Doping",
+    "Drugs",
+    "Steroids",
+    "Bribery",
+    "Corruption"
+   ],
+   "reason": "Which scandal? The deep wants a name."
+  }
+ ],
+ "section": "Cases"
+}

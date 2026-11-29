@@ -1,0 +1,583 @@
+{
+ "id": "languages-onomatopoeia",
+ "text": "Give a word that sounds like what it means.",
+ "category": "language",
+ "flavor": "Every word here makes a noise when you say it. The deep, for its part, prefers silence.",
+ "rules": "Any onomatopoeia: a word that imitates the sound it names, like bang or sizzle.",
+ "answers": [
+  {
+   "answer": "Bang",
+   "tier": 1
+  },
+  {
+   "answer": "Boom",
+   "tier": 1
+  },
+  {
+   "answer": "Buzz",
+   "tier": 1
+  },
+  {
+   "answer": "Splash",
+   "tier": 1
+  },
+  {
+   "answer": "Pop",
+   "tier": 1
+  },
+  {
+   "answer": "Crash",
+   "tier": 1
+  },
+  {
+   "answer": "Woof",
+   "tier": 1
+  },
+  {
+   "answer": "Meow",
+   "aliases": [
+    "Miaow",
+    "Mew"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Moo",
+   "tier": 1
+  },
+  {
+   "answer": "Quack",
+   "tier": 1
+  },
+  {
+   "answer": "Sizzle",
+   "tier": 2
+  },
+  {
+   "answer": "Hiss",
+   "tier": 2
+  },
+  {
+   "answer": "Click",
+   "tier": 2
+  },
+  {
+   "answer": "Clap",
+   "tier": 2
+  },
+  {
+   "answer": "Ding",
+   "aliases": [
+    "Ding dong",
+    "Dong"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Drip",
+   "aliases": [
+    "Drip drop"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thud",
+   "tier": 2
+  },
+  {
+   "answer": "Thump",
+   "tier": 2
+  },
+  {
+   "answer": "Whoosh",
+   "aliases": [
+    "Swoosh"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zoom",
+   "tier": 2
+  },
+  {
+   "answer": "Zap",
+   "tier": 2
+  },
+  {
+   "answer": "Slurp",
+   "tier": 2
+  },
+  {
+   "answer": "Gulp",
+   "aliases": [
+    "Glug"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gurgle",
+   "tier": 2
+  },
+  {
+   "answer": "Burp",
+   "aliases": [
+    "Belch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hiccup",
+   "tier": 2
+  },
+  {
+   "answer": "Achoo",
+   "aliases": [
+    "Atishoo",
+    "Sneeze"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cough",
+   "tier": 2
+  },
+  {
+   "answer": "Snore",
+   "aliases": [
+    "Zzz"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tick",
+   "aliases": [
+    "Tock",
+    "Tick-tock"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Knock",
+   "aliases": [
+    "Knock knock"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ring",
+   "tier": 2
+  },
+  {
+   "answer": "Beep",
+   "tier": 2
+  },
+  {
+   "answer": "Honk",
+   "tier": 2
+  },
+  {
+   "answer": "Toot",
+   "tier": 2
+  },
+  {
+   "answer": "Vroom",
+   "tier": 2
+  },
+  {
+   "answer": "Crunch",
+   "tier": 2
+  },
+  {
+   "answer": "Munch",
+   "tier": 2
+  },
+  {
+   "answer": "Chomp",
+   "tier": 2
+  },
+  {
+   "answer": "Crackle",
+   "tier": 2
+  },
+  {
+   "answer": "Snap",
+   "tier": 2
+  },
+  {
+   "answer": "Rustle",
+   "tier": 2
+  },
+  {
+   "answer": "Murmur",
+   "tier": 2
+  },
+  {
+   "answer": "Mumble",
+   "tier": 2
+  },
+  {
+   "answer": "Whisper",
+   "tier": 2
+  },
+  {
+   "answer": "Whistle",
+   "tier": 2
+  },
+  {
+   "answer": "Hum",
+   "tier": 2
+  },
+  {
+   "answer": "Roar",
+   "tier": 2
+  },
+  {
+   "answer": "Growl",
+   "tier": 2
+  },
+  {
+   "answer": "Grunt",
+   "tier": 2
+  },
+  {
+   "answer": "Oink",
+   "tier": 3
+  },
+  {
+   "answer": "Baa",
+   "tier": 3
+  },
+  {
+   "answer": "Neigh",
+   "tier": 3
+  },
+  {
+   "answer": "Cluck",
+   "tier": 3
+  },
+  {
+   "answer": "Cock-a-doodle-doo",
+   "tier": 3
+  },
+  {
+   "answer": "Tweet",
+   "aliases": [
+    "Cheep",
+    "Chirp"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hoot",
+   "aliases": [
+    "Twit-twoo",
+    "Tu-whit tu-whoo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ribbit",
+   "aliases": [
+    "Croak"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Squeak",
+   "tier": 3
+  },
+  {
+   "answer": "Squawk",
+   "tier": 3
+  },
+  {
+   "answer": "Caw",
+   "tier": 3
+  },
+  {
+   "answer": "Coo",
+   "tier": 3
+  },
+  {
+   "answer": "Purr",
+   "tier": 3
+  },
+  {
+   "answer": "Howl",
+   "tier": 3
+  },
+  {
+   "answer": "Bark",
+   "tier": 3
+  },
+  {
+   "answer": "Yap",
+   "aliases": [
+    "Yelp"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Whimper",
+   "tier": 3
+  },
+  {
+   "answer": "Wham",
+   "tier": 3
+  },
+  {
+   "answer": "Bam",
+   "tier": 3
+  },
+  {
+   "answer": "Pow",
+   "tier": 3,
+   "aliases": [
+    "Kapow"
+   ]
+  },
+  {
+   "answer": "Biff",
+   "tier": 3
+  },
+  {
+   "answer": "Boff",
+   "tier": 3
+  },
+  {
+   "answer": "Wallop",
+   "tier": 3
+  },
+  {
+   "answer": "Kaboom",
+   "tier": 3
+  },
+  {
+   "answer": "Thwack",
+   "tier": 3
+  },
+  {
+   "answer": "Whack",
+   "tier": 3
+  },
+  {
+   "answer": "Smack",
+   "tier": 3
+  },
+  {
+   "answer": "Slap",
+   "tier": 3
+  },
+  {
+   "answer": "Splat",
+   "tier": 3
+  },
+  {
+   "answer": "Plop",
+   "tier": 3
+  },
+  {
+   "answer": "Splosh",
+   "aliases": [
+    "Sploosh"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Squelch",
+   "tier": 3
+  },
+  {
+   "answer": "Fizz",
+   "tier": 3
+  },
+  {
+   "answer": "Clang",
+   "tier": 3
+  },
+  {
+   "answer": "Clank",
+   "tier": 3
+  },
+  {
+   "answer": "Clatter",
+   "tier": 3
+  },
+  {
+   "answer": "Jingle",
+   "aliases": [
+    "Jangle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tinkle",
+   "tier": 3
+  },
+  {
+   "answer": "Boing",
+   "tier": 3
+  },
+  {
+   "answer": "Twang",
+   "tier": 3
+  },
+  {
+   "answer": "Whirr",
+   "aliases": [
+    "Whir"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rumble",
+   "tier": 3
+  },
+  {
+   "answer": "Screech",
+   "tier": 3
+  },
+  {
+   "answer": "Shriek",
+   "tier": 3
+  },
+  {
+   "answer": "Wail",
+   "tier": 3
+  },
+  {
+   "answer": "Bleep",
+   "tier": 3
+  },
+  {
+   "answer": "Clip-clop",
+   "tier": 3
+  },
+  {
+   "answer": "Choo-choo",
+   "tier": 3
+  },
+  {
+   "answer": "Ka-ching",
+   "aliases": [
+    "Cha-ching"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Plink",
+   "aliases": [
+    "Plonk"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pitter-patter",
+   "tier": 3
+  },
+  {
+   "answer": "Rat-a-tat",
+   "aliases": [
+    "Rat-a-tat-tat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Flutter",
+   "tier": 3
+  },
+  {
+   "answer": "Flap",
+   "tier": 3
+  },
+  {
+   "answer": "Swish",
+   "tier": 3
+  },
+  {
+   "answer": "Zip",
+   "tier": 3
+  },
+  {
+   "answer": "Zing",
+   "tier": 3
+  },
+  {
+   "answer": "Ping",
+   "tier": 3
+  },
+  {
+   "answer": "Ahem",
+   "tier": 3
+  },
+  {
+   "answer": "Shush",
+   "aliases": [
+    "Shh",
+    "Hush"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yawn",
+   "tier": 3
+  },
+  {
+   "answer": "Sniff",
+   "tier": 3
+  },
+  {
+   "answer": "Sob",
+   "tier": 3
+  },
+  {
+   "answer": "Blub",
+   "tier": 4
+  },
+  {
+   "answer": "Brrr",
+   "tier": 4
+  },
+  {
+   "answer": "Mwah",
+   "tier": 4
+  },
+  {
+   "answer": "Uh-oh",
+   "tier": 4
+  },
+  {
+   "answer": "Thunk",
+   "tier": 4
+  },
+  {
+   "answer": "Kerplunk",
+   "tier": 4
+  },
+  {
+   "answer": "Bloop",
+   "tier": 4
+  },
+  {
+   "answer": "Clunk",
+   "tier": 4
+  },
+  {
+   "answer": "Susurrus",
+   "tier": 6,
+   "lore": "A soft whispering or rustling sound, from the Latin for hum. Poets love it for the wind in leaves, or the sea on sand."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Sound",
+   "aliases": [
+    "Noise",
+    "Onomatopoeia",
+    "Word"
+   ],
+   "reason": "Which word? The deep wants to hear it."
+  }
+ ],
+ "section": "Word play"
+}

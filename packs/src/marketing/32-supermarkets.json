@@ -1,0 +1,1500 @@
+{
+ "id": "marketing-supermarkets",
+ "text": "Name a supermarket chain.",
+ "category": "misc",
+ "flavor": "Fluorescent light, cold aisles, a trolley with one bad wheel. The deep does its weekly shop.",
+ "rules": "Any chain of supermarkets or grocery stores, past or present, anywhere in the world.",
+ "answers": [
+  {
+   "answer": "Woolworths",
+   "aliases": [
+    "Woolies",
+    "Woolworths Supermarkets",
+    "Woollies",
+    "Woolworth",
+    "Woolworths Metro",
+    "Countdown"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Coles",
+   "aliases": [
+    "Coles Supermarkets",
+    "Coles Express",
+    "Coles Local",
+    "Coles Myer",
+    "G J Coles"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Aldi",
+   "aliases": [
+    "Aldi Sud",
+    "Aldi Nord"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "IGA",
+   "tier": 1
+  },
+  {
+   "answer": "Independent Grocers",
+   "tier": 1,
+   "aliases": [
+    "Independent Grocers of Australia"
+   ]
+  },
+  {
+   "answer": "Supa IGA",
+   "tier": 1,
+   "aliases": [
+    "IGA Xpress"
+   ]
+  },
+  {
+   "answer": "Friendly Grocer",
+   "tier": 1
+  },
+  {
+   "answer": "Foodland",
+   "tier": 1
+  },
+  {
+   "answer": "IGA Plus Liquor",
+   "tier": 1
+  },
+  {
+   "answer": "Tesco",
+   "aliases": [
+    "Tesco Extra",
+    "Tesco Express",
+    "Tesco Metro"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Walmart",
+   "aliases": [
+    "Walmart Supercenter",
+    "Asda"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Costco",
+   "aliases": [
+    "Costco Wholesale",
+    "Price Club"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sainsbury's",
+   "aliases": [
+    "Sainsbury",
+    "J Sainsbury"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lidl",
+   "tier": 2
+  },
+  {
+   "answer": "Harris Farm",
+   "aliases": [
+    "Harris Farm Markets",
+    "Harris Farms"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Foodworks",
+   "tier": 2
+  },
+  {
+   "answer": "Drakes",
+   "aliases": [
+    "Drakes Supermarkets",
+    "Drakes Supermarket"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spar",
+   "aliases": [
+    "Eurospar",
+    "Interspar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kmart",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A department store, though the deep has bought milk there."
+    }
+   ]
+  },
+  {
+   "answer": "Target",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A department store, though the deep has bought milk there."
+    }
+   ]
+  },
+  {
+   "answer": "Big W",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A department store, though the deep has bought milk there."
+    }
+   ]
+  },
+  {
+   "answer": "Franklins",
+   "aliases": [
+    "Franklins No Frills",
+    "No Frills"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bi-Lo",
+   "tier": 2
+  },
+  {
+   "answer": "Jewel",
+   "aliases": [
+    "Jewel Food Stores",
+    "Jewel Osco"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kroger",
+   "tier": 4
+  },
+  {
+   "answer": "Ralphs",
+   "tier": 4
+  },
+  {
+   "answer": "Fred Meyer",
+   "tier": 4
+  },
+  {
+   "answer": "Harris Teeter",
+   "tier": 4
+  },
+  {
+   "answer": "Fry's",
+   "tier": 4
+  },
+  {
+   "answer": "Smith's",
+   "tier": 4
+  },
+  {
+   "answer": "King Soopers",
+   "tier": 4
+  },
+  {
+   "answer": "Dillons",
+   "tier": 4
+  },
+  {
+   "answer": "Whole Foods",
+   "aliases": [
+    "Whole Foods Market"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trader Joe's",
+   "aliases": [
+    "Trader Joe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Safeway",
+   "tier": 4
+  },
+  {
+   "answer": "Albertsons",
+   "tier": 4
+  },
+  {
+   "answer": "Vons",
+   "tier": 4
+  },
+  {
+   "answer": "Shaw's",
+   "tier": 4
+  },
+  {
+   "answer": "Acme",
+   "tier": 4
+  },
+  {
+   "answer": "Jewel Osco Albertsons",
+   "tier": 4
+  },
+  {
+   "answer": "Randalls",
+   "tier": 4
+  },
+  {
+   "answer": "Tom Thumb",
+   "tier": 4
+  },
+  {
+   "answer": "Pavilions",
+   "tier": 4
+  },
+  {
+   "answer": "Publix",
+   "aliases": [
+    "Publix Super Markets"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Morrisons",
+   "aliases": [
+    "Wm Morrisons",
+    "Morrisons Daily"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Waitrose",
+   "aliases": [
+    "Waitrose & Partners",
+    "John Lewis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marks & Spencer",
+   "aliases": [
+    "M&S",
+    "Marks & Sparks",
+    "Marks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Iceland",
+   "aliases": [
+    "Iceland Foods"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Co-op",
+   "aliases": [
+    "Co-operative",
+    "Co-op Food",
+    "Migros",
+    "Coop Switzerland"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pak'nSave",
+   "tier": 2
+  },
+  {
+   "answer": "New World",
+   "tier": 2
+  },
+  {
+   "answer": "Four Square",
+   "tier": 2
+  },
+  {
+   "answer": "Carrefour",
+   "aliases": [
+    "Carrefour Market",
+    "Carrefour Express"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Auchan",
+   "tier": 4
+  },
+  {
+   "answer": "Leclerc",
+   "tier": 4,
+   "aliases": [
+    "E.Leclerc"
+   ]
+  },
+  {
+   "answer": "Intermarche",
+   "tier": 4
+  },
+  {
+   "answer": "Casino",
+   "tier": 4
+  },
+  {
+   "answer": "Monoprix",
+   "tier": 4
+  },
+  {
+   "answer": "Franprix",
+   "tier": 4
+  },
+  {
+   "answer": "Super U",
+   "tier": 4
+  },
+  {
+   "answer": "Hyper U",
+   "tier": 4
+  },
+  {
+   "answer": "Systeme U",
+   "tier": 4
+  },
+  {
+   "answer": "Edeka",
+   "tier": 4
+  },
+  {
+   "answer": "Rewe",
+   "tier": 4
+  },
+  {
+   "answer": "Kaufland",
+   "tier": 4
+  },
+  {
+   "answer": "Netto",
+   "tier": 4
+  },
+  {
+   "answer": "Penny",
+   "tier": 4
+  },
+  {
+   "answer": "Real",
+   "tier": 4
+  },
+  {
+   "answer": "Norma",
+   "tier": 4
+  },
+  {
+   "answer": "Tegut",
+   "tier": 4
+  },
+  {
+   "answer": "Globus",
+   "tier": 4
+  },
+  {
+   "answer": "Mercadona",
+   "tier": 4
+  },
+  {
+   "answer": "Dia",
+   "tier": 4
+  },
+  {
+   "answer": "Eroski",
+   "tier": 4
+  },
+  {
+   "answer": "Alcampo",
+   "tier": 4
+  },
+  {
+   "answer": "Consum",
+   "tier": 4
+  },
+  {
+   "answer": "Hipercor",
+   "tier": 4
+  },
+  {
+   "answer": "El Corte Ingles",
+   "tier": 4
+  },
+  {
+   "answer": "Albert Heijn",
+   "tier": 4,
+   "aliases": [
+    "AH"
+   ]
+  },
+  {
+   "answer": "Jumbo",
+   "tier": 4
+  },
+  {
+   "answer": "Plus",
+   "tier": 4
+  },
+  {
+   "answer": "Dirk",
+   "tier": 4
+  },
+  {
+   "answer": "Hoogvliet",
+   "tier": 4
+  },
+  {
+   "answer": "Delhaize",
+   "tier": 4
+  },
+  {
+   "answer": "Colruyt",
+   "tier": 4
+  },
+  {
+   "answer": "Esselunga",
+   "tier": 4
+  },
+  {
+   "answer": "Conad",
+   "tier": 4
+  },
+  {
+   "answer": "Coop Italia",
+   "tier": 4
+  },
+  {
+   "answer": "Pam",
+   "tier": 4
+  },
+  {
+   "answer": "Despar",
+   "tier": 4
+  },
+  {
+   "answer": "Eurospin",
+   "tier": 4
+  },
+  {
+   "answer": "Penny Market",
+   "tier": 4
+  },
+  {
+   "answer": "Loblaws",
+   "tier": 3,
+   "aliases": [
+    "Loblaw"
+   ]
+  },
+  {
+   "answer": "No Frills Canada",
+   "tier": 3
+  },
+  {
+   "answer": "Sobeys",
+   "tier": 3
+  },
+  {
+   "answer": "Metro",
+   "tier": 3
+  },
+  {
+   "answer": "Real Canadian Superstore",
+   "tier": 3,
+   "aliases": [
+    "Superstore"
+   ]
+  },
+  {
+   "answer": "FreshCo",
+   "tier": 3
+  },
+  {
+   "answer": "Save-On-Foods",
+   "tier": 3
+  },
+  {
+   "answer": "Safeway Canada",
+   "tier": 3,
+   "aliases": [
+    "IGA Canada"
+   ]
+  },
+  {
+   "answer": "Woolworths South Africa",
+   "tier": 3
+  },
+  {
+   "answer": "Pick n Pay",
+   "tier": 3
+  },
+  {
+   "answer": "Checkers",
+   "tier": 3
+  },
+  {
+   "answer": "Shoprite",
+   "tier": 3
+  },
+  {
+   "answer": "Spar South Africa",
+   "tier": 3
+  },
+  {
+   "answer": "Boxer",
+   "tier": 3
+  },
+  {
+   "answer": "OK Foods",
+   "tier": 3
+  },
+  {
+   "answer": "Game",
+   "tier": 3
+  },
+  {
+   "answer": "Seven Eleven",
+   "tier": 3,
+   "aliases": [
+    "7-Eleven"
+   ],
+   "lenient": [
+    {
+     "line": "A corner shop, not quite a supermarket. Accepted all the same."
+    }
+   ]
+  },
+  {
+   "answer": "Lawson",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A corner shop, not quite a supermarket. Accepted all the same."
+    }
+   ]
+  },
+  {
+   "answer": "FamilyMart",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A corner shop, not quite a supermarket. Accepted all the same."
+    }
+   ]
+  },
+  {
+   "answer": "Circle K",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A corner shop, not quite a supermarket. Accepted all the same."
+    }
+   ]
+  },
+  {
+   "answer": "Ministop",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A corner shop, not quite a supermarket. Accepted all the same."
+    }
+   ]
+  },
+  {
+   "answer": "Am Pm",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A corner shop, not quite a supermarket. Accepted all the same."
+    }
+   ]
+  },
+  {
+   "answer": "On the Run",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A corner shop, not quite a supermarket. Accepted all the same."
+    }
+   ]
+  },
+  {
+   "answer": "OTR",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A corner shop, not quite a supermarket. Accepted all the same."
+    }
+   ]
+  },
+  {
+   "answer": "Night Owl",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A corner shop, not quite a supermarket. Accepted all the same."
+    }
+   ]
+  },
+  {
+   "answer": "Aeon",
+   "tier": 4
+  },
+  {
+   "answer": "Ito-Yokado",
+   "tier": 4
+  },
+  {
+   "answer": "Seiyu",
+   "tier": 4
+  },
+  {
+   "answer": "Life",
+   "tier": 4
+  },
+  {
+   "answer": "Maruetsu",
+   "tier": 4
+  },
+  {
+   "answer": "Summit",
+   "tier": 4
+  },
+  {
+   "answer": "Gyomu Super",
+   "tier": 4
+  },
+  {
+   "answer": "OK Store",
+   "tier": 4
+  },
+  {
+   "answer": "Don Quijote",
+   "tier": 4
+  },
+  {
+   "answer": "Donki",
+   "tier": 4,
+   "aliases": [
+    "Don Don Donki"
+   ]
+  },
+  {
+   "answer": "Fairprice",
+   "tier": 4,
+   "aliases": [
+    "NTUC FairPrice"
+   ]
+  },
+  {
+   "answer": "Cold Storage",
+   "tier": 4
+  },
+  {
+   "answer": "Giant",
+   "tier": 4
+  },
+  {
+   "answer": "Sheng Siong",
+   "tier": 4
+  },
+  {
+   "answer": "Wellcome",
+   "tier": 4
+  },
+  {
+   "answer": "ParknShop",
+   "tier": 4
+  },
+  {
+   "answer": "Lotte Mart",
+   "tier": 4,
+   "aliases": [
+    "E-Mart"
+   ]
+  },
+  {
+   "answer": "Homeplus",
+   "tier": 4
+  },
+  {
+   "answer": "Big C",
+   "tier": 4
+  },
+  {
+   "answer": "Tops",
+   "tier": 4
+  },
+  {
+   "answer": "Lotus's",
+   "tier": 4
+  },
+  {
+   "answer": "Tesco Lotus",
+   "tier": 4
+  },
+  {
+   "answer": "Hypermart",
+   "tier": 4
+  },
+  {
+   "answer": "Hero",
+   "tier": 4
+  },
+  {
+   "answer": "Alfamart",
+   "tier": 4
+  },
+  {
+   "answer": "Indomaret",
+   "tier": 4
+  },
+  {
+   "answer": "Robinsons",
+   "tier": 4
+  },
+  {
+   "answer": "SM Supermarket",
+   "tier": 4
+  },
+  {
+   "answer": "Puregold",
+   "tier": 4
+  },
+  {
+   "answer": "Reliance Fresh",
+   "tier": 4
+  },
+  {
+   "answer": "DMart",
+   "tier": 4
+  },
+  {
+   "answer": "Big Bazaar",
+   "tier": 4
+  },
+  {
+   "answer": "More",
+   "tier": 4
+  },
+  {
+   "answer": "Spencer's",
+   "tier": 4
+  },
+  {
+   "answer": "Nature's Basket",
+   "tier": 4
+  },
+  {
+   "answer": "Lulu",
+   "tier": 4,
+   "aliases": [
+    "LuLu Hypermarket"
+   ]
+  },
+  {
+   "answer": "Carrefour UAE",
+   "tier": 4
+  },
+  {
+   "answer": "Spinneys",
+   "tier": 4
+  },
+  {
+   "answer": "Choithrams",
+   "tier": 4
+  },
+  {
+   "answer": "Panda",
+   "tier": 4
+  },
+  {
+   "answer": "Danube",
+   "tier": 4
+  },
+  {
+   "answer": "Tamimi",
+   "tier": 4
+  },
+  {
+   "answer": "Food Lion",
+   "tier": 4
+  },
+  {
+   "answer": "Giant Eagle",
+   "tier": 4
+  },
+  {
+   "answer": "Hannaford",
+   "tier": 4
+  },
+  {
+   "answer": "Stop & Shop",
+   "tier": 4
+  },
+  {
+   "answer": "Wegmans",
+   "tier": 4
+  },
+  {
+   "answer": "H-E-B",
+   "tier": 4
+  },
+  {
+   "answer": "Meijer",
+   "tier": 4
+  },
+  {
+   "answer": "Hy-Vee",
+   "tier": 4
+  },
+  {
+   "answer": "Winn-Dixie",
+   "tier": 4
+  },
+  {
+   "answer": "Price Chopper",
+   "tier": 4
+  },
+  {
+   "answer": "Market Basket",
+   "tier": 4
+  },
+  {
+   "answer": "Food 4 Less",
+   "tier": 4
+  },
+  {
+   "answer": "WinCo",
+   "tier": 4
+  },
+  {
+   "answer": "Sprouts",
+   "tier": 4
+  },
+  {
+   "answer": "Aldi US",
+   "tier": 4
+  },
+  {
+   "answer": "Lidl US",
+   "tier": 4
+  },
+  {
+   "answer": "Save A Lot",
+   "tier": 4
+  },
+  {
+   "answer": "Grocery Outlet",
+   "tier": 4
+  },
+  {
+   "answer": "Stater Bros",
+   "tier": 4
+  },
+  {
+   "answer": "Raley's",
+   "tier": 4
+  },
+  {
+   "answer": "Bashas",
+   "tier": 4
+  },
+  {
+   "answer": "Smart & Final",
+   "tier": 4
+  },
+  {
+   "answer": "Sam's Club",
+   "tier": 4
+  },
+  {
+   "answer": "BJ's",
+   "tier": 4
+  },
+  {
+   "answer": "Target supermarket",
+   "tier": 4
+  },
+  {
+   "answer": "Dollar General",
+   "tier": 4,
+   "aliases": [
+    "Family Dollar"
+   ]
+  },
+  {
+   "answer": "Food City",
+   "tier": 4
+  },
+  {
+   "answer": "Ingles",
+   "tier": 4
+  },
+  {
+   "answer": "Weis",
+   "tier": 4
+  },
+  {
+   "answer": "Schnucks",
+   "tier": 4
+  },
+  {
+   "answer": "Dierbergs",
+   "tier": 4
+  },
+  {
+   "answer": "Lowes Foods",
+   "tier": 4
+  },
+  {
+   "answer": "Harris Teeter US",
+   "tier": 4
+  },
+  {
+   "answer": "Fresh Market",
+   "tier": 4
+  },
+  {
+   "answer": "Erewhon",
+   "tier": 4
+  },
+  {
+   "answer": "Gelson's",
+   "tier": 4
+  },
+  {
+   "answer": "Bristol Farms",
+   "tier": 4
+  },
+  {
+   "answer": "Asda Living",
+   "tier": 4
+  },
+  {
+   "answer": "Budgens",
+   "tier": 4
+  },
+  {
+   "answer": "Londis",
+   "tier": 4
+  },
+  {
+   "answer": "Nisa",
+   "tier": 4
+  },
+  {
+   "answer": "Costcutter",
+   "tier": 4
+  },
+  {
+   "answer": "Premier",
+   "tier": 4
+  },
+  {
+   "answer": "One Stop",
+   "tier": 4
+  },
+  {
+   "answer": "Booths",
+   "tier": 4
+  },
+  {
+   "answer": "Farmfoods",
+   "tier": 4
+  },
+  {
+   "answer": "Heron Foods",
+   "tier": 4
+  },
+  {
+   "answer": "B&M",
+   "tier": 4
+  },
+  {
+   "answer": "Home Bargains",
+   "tier": 4
+  },
+  {
+   "answer": "Ocado",
+   "tier": 4
+  },
+  {
+   "answer": "Spar UK",
+   "tier": 4
+  },
+  {
+   "answer": "Dunnes",
+   "tier": 4,
+   "aliases": [
+    "Dunnes Stores"
+   ]
+  },
+  {
+   "answer": "SuperValu",
+   "tier": 4
+  },
+  {
+   "answer": "Centra",
+   "tier": 4
+  },
+  {
+   "answer": "Musgrave",
+   "tier": 4
+  },
+  {
+   "answer": "Tesco Ireland",
+   "tier": 4
+  },
+  {
+   "answer": "Romeo's",
+   "tier": 3,
+   "aliases": [
+    "Romeo's Foodland"
+   ]
+  },
+  {
+   "answer": "Ritchies",
+   "tier": 3,
+   "aliases": [
+    "Ritchies IGA"
+   ]
+  },
+  {
+   "answer": "Supabarn",
+   "tier": 3
+  },
+  {
+   "answer": "Spudshed",
+   "tier": 3
+  },
+  {
+   "answer": "Farmer Jack's",
+   "tier": 3
+  },
+  {
+   "answer": "Leo's",
+   "tier": 3,
+   "aliases": [
+    "Leos Fine Food"
+   ]
+  },
+  {
+   "answer": "Foodary",
+   "tier": 3
+  },
+  {
+   "answer": "Fresh Provisions",
+   "tier": 3
+  },
+  {
+   "answer": "Thomas Dux",
+   "tier": 3
+  },
+  {
+   "answer": "About Life",
+   "tier": 3
+  },
+  {
+   "answer": "Macro",
+   "tier": 3,
+   "aliases": [
+    "Macro Wholefoods"
+   ]
+  },
+  {
+   "answer": "Romeos Retail",
+   "tier": 3
+  },
+  {
+   "answer": "Croydon",
+   "tier": 3
+  },
+  {
+   "answer": "Campbells",
+   "tier": 3,
+   "aliases": [
+    "Campbells Wholesale"
+   ]
+  },
+  {
+   "answer": "Metcash",
+   "tier": 3
+  },
+  {
+   "answer": "Supa Valu",
+   "tier": 3
+  },
+  {
+   "answer": "Amazon Fresh",
+   "tier": 3,
+   "aliases": [
+    "Amazon Go"
+   ],
+   "lenient": [
+    {
+     "line": "An online grocer. The deep has had it delivered."
+    }
+   ]
+  },
+  {
+   "answer": "Ocado Retail",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An online grocer. The deep has had it delivered."
+    }
+   ]
+  },
+  {
+   "answer": "Instacart",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An online grocer. The deep has had it delivered."
+    }
+   ]
+  },
+  {
+   "answer": "Milkrun",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An online grocer. The deep has had it delivered."
+    }
+   ]
+  },
+  {
+   "answer": "Voly",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An online grocer. The deep has had it delivered."
+    }
+   ]
+  },
+  {
+   "answer": "Woolworths Online",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An online grocer. The deep has had it delivered."
+    }
+   ]
+  },
+  {
+   "answer": "Coles Online",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An online grocer. The deep has had it delivered."
+    }
+   ]
+  },
+  {
+   "answer": "Jack the Slasher",
+   "tier": 3
+  },
+  {
+   "answer": "Purity",
+   "tier": 3
+  },
+  {
+   "answer": "Safeway Australia",
+   "tier": 3
+  },
+  {
+   "answer": "Foodtown",
+   "tier": 3
+  },
+  {
+   "answer": "Dick Smith",
+   "tier": 3
+  },
+  {
+   "answer": "Payless",
+   "tier": 3
+  },
+  {
+   "answer": "Flemings",
+   "tier": 3
+  },
+  {
+   "answer": "Shoeys",
+   "tier": 3
+  },
+  {
+   "answer": "Cut Price",
+   "tier": 3
+  },
+  {
+   "answer": "4 Square Australia",
+   "tier": 3
+  },
+  {
+   "answer": "Tuckerbag",
+   "tier": 3
+  },
+  {
+   "answer": "Clancy's",
+   "tier": 3
+  },
+  {
+   "answer": "Bilo Australia",
+   "tier": 3
+  },
+  {
+   "answer": "Jack's",
+   "tier": 3
+  },
+  {
+   "answer": "Jewel Australia",
+   "tier": 3
+  },
+  {
+   "answer": "Half Case Warehouse",
+   "tier": 3
+  },
+  {
+   "answer": "Pick 'n' Pay Australia",
+   "tier": 3
+  },
+  {
+   "answer": "Action",
+   "tier": 3,
+   "aliases": [
+    "Action Supermarkets"
+   ]
+  },
+  {
+   "answer": "Food For Less",
+   "tier": 3
+  },
+  {
+   "answer": "Festival",
+   "tier": 3
+  },
+  {
+   "answer": "Halfway",
+   "tier": 3
+  },
+  {
+   "answer": "Ritters",
+   "tier": 3
+  },
+  {
+   "answer": "Moore's",
+   "tier": 3
+  },
+  {
+   "answer": "Pacific Supermarket",
+   "tier": 3
+  },
+  {
+   "answer": "Coles New World",
+   "tier": 3
+  },
+  {
+   "answer": "New World Australia",
+   "tier": 3
+  },
+  {
+   "answer": "Sabre",
+   "tier": 3
+  },
+  {
+   "answer": "Sainsbury's Savacentre",
+   "tier": 3,
+   "aliases": [
+    "Savacentre"
+   ]
+  },
+  {
+   "answer": "Safeway UK",
+   "tier": 3
+  },
+  {
+   "answer": "Somerfield",
+   "tier": 3
+  },
+  {
+   "answer": "Kwik Save",
+   "tier": 3
+  },
+  {
+   "answer": "Gateway",
+   "tier": 3
+  },
+  {
+   "answer": "Fine Fare",
+   "tier": 3
+  },
+  {
+   "answer": "Presto",
+   "tier": 3
+  },
+  {
+   "answer": "Hillards",
+   "tier": 3
+  },
+  {
+   "answer": "Bejam",
+   "tier": 3
+  },
+  {
+   "answer": "Liptons",
+   "tier": 3
+  },
+  {
+   "answer": "International Stores",
+   "tier": 3
+  },
+  {
+   "answer": "Victor Value",
+   "tier": 3
+  },
+  {
+   "answer": "Wm Low",
+   "tier": 3
+  },
+  {
+   "answer": "Mace",
+   "tier": 3
+  },
+  {
+   "answer": "VG",
+   "tier": 3
+  },
+  {
+   "answer": "Spar 1960s",
+   "tier": 3
+  },
+  {
+   "answer": "Netto UK",
+   "tier": 3
+  },
+  {
+   "answer": "A&P",
+   "tier": 3
+  },
+  {
+   "answer": "Great Atlantic & Pacific Tea Company",
+   "tier": 3,
+   "aliases": [
+    "Great Atlantic and Pacific"
+   ]
+  },
+  {
+   "answer": "Grand Union",
+   "tier": 3
+  },
+  {
+   "answer": "Pathmark",
+   "tier": 3
+  },
+  {
+   "answer": "Winn-Dixie US",
+   "tier": 3
+  },
+  {
+   "answer": "Kmart Supercenter",
+   "tier": 3,
+   "aliases": [
+    "Super Kmart"
+   ]
+  },
+  {
+   "answer": "Jitney Jungle",
+   "tier": 3
+  },
+  {
+   "answer": "Bohack",
+   "tier": 3
+  },
+  {
+   "answer": "Red Owl",
+   "tier": 3
+  },
+  {
+   "answer": "Bi-Rite",
+   "tier": 3
+  },
+  {
+   "answer": "Dominick's",
+   "tier": 3
+  },
+  {
+   "answer": "Eagle Food Centers",
+   "tier": 3
+  },
+  {
+   "answer": "Kash n' Karry",
+   "tier": 3
+  },
+  {
+   "answer": "Piggly Wiggly",
+   "tier": 6,
+   "lore": "In 1916 Clarence Saunders opened Piggly Wiggly in Memphis, the first self-service grocery: shoppers took their own goods off the shelves. He patented it."
+  },
+  {
+   "answer": "King Kullen",
+   "aliases": [
+    "Michael Cullen"
+   ],
+   "tier": 6,
+   "lore": "Michael Cullen's King Kullen opened in Queens in 1930 and is often called America's first true supermarket: pile it high, sell it cheap."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Supermarket",
+   "aliases": [
+    "Grocery",
+    "Grocer",
+    "Shop",
+    "Store",
+    "Corner shop",
+    "Milk bar",
+    "Deli",
+    "Market",
+    "Greengrocer",
+    "Butcher",
+    "Bakery",
+    "Servo",
+    "Petrol station"
+   ],
+   "reason": "Which chain? The deep wants a name over the door."
+  },
+  {
+   "answer": "Bunnings",
+   "aliases": [
+    "Officeworks",
+    "JB Hi-Fi",
+    "Harvey Norman",
+    "Myer",
+    "David Jones",
+    "Ikea",
+    "Chemist Warehouse",
+    "Priceline",
+    "Dan Murphy's",
+    "BWS",
+    "Liquorland",
+    "Amazon"
+   ],
+   "reason": "A chain, but not one that sells your weekly groceries."
+  }
+ ],
+ "section": "Brands"
+}

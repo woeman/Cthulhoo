@@ -1,0 +1,511 @@
+{
+ "id": "ethics-endangered-animals",
+ "text": "Name an endangered animal.",
+ "category": "nature",
+ "flavor": "Creatures on the edge, counted one by one. The deep has taken many already; it would rather not take more.",
+ "rules": "Any animal listed as threatened, endangered or critically endangered, worldwide or in Australia, by its common name.",
+ "answers": [
+  {
+   "answer": "Tiger",
+   "aliases": [
+    "Tigers",
+    "Bengal tiger",
+    "Sumatran tiger",
+    "Amur tiger",
+    "Siberian tiger"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Giant panda",
+   "aliases": [
+    "Panda"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Orangutan",
+   "aliases": [
+    "Orangutans",
+    "Bornean orangutan",
+    "Sumatran orangutan"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rhino",
+   "aliases": [
+    "Rhinoceros",
+    "Black rhino",
+    "White rhino",
+    "Javan rhino",
+    "Sumatran rhino",
+    "Northern white rhino"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Elephant",
+   "aliases": [
+    "African elephant",
+    "Asian elephant",
+    "Elephants"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Koala",
+   "aliases": [
+    "Koalas"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gorilla",
+   "aliases": [
+    "Mountain gorilla",
+    "Western gorilla",
+    "Eastern gorilla"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snow leopard",
+   "tier": 2
+  },
+  {
+   "answer": "Polar bear",
+   "tier": 2
+  },
+  {
+   "answer": "Blue whale",
+   "tier": 2
+  },
+  {
+   "answer": "Sea turtle",
+   "aliases": [
+    "Hawksbill turtle",
+    "Green turtle",
+    "Leatherback",
+    "Loggerhead",
+    "Turtle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chimpanzee",
+   "aliases": [
+    "Chimp",
+    "Bonobo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Red panda",
+   "tier": 2
+  },
+  {
+   "answer": "Pangolin",
+   "aliases": [
+    "Pangolins"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vaquita",
+   "tier": 2
+  },
+  {
+   "answer": "Amur leopard",
+   "aliases": [
+    "Leopard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cheetah",
+   "tier": 2
+  },
+  {
+   "answer": "Tasmanian devil",
+   "tier": 2
+  },
+  {
+   "answer": "Bilby",
+   "aliases": [
+    "Greater bilby"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cassowary",
+   "tier": 2
+  },
+  {
+   "answer": "Numbat",
+   "tier": 2
+  },
+  {
+   "answer": "Northern hairy-nosed wombat",
+   "aliases": [
+    "Hairy-nosed wombat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Leadbeater's possum",
+   "aliases": [
+    "Fairy possum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kakapo",
+   "tier": 2
+  },
+  {
+   "answer": "Axolotl",
+   "tier": 2
+  },
+  {
+   "answer": "Sumatran elephant",
+   "tier": 2
+  },
+  {
+   "answer": "Red wolf",
+   "aliases": [
+    "Ethiopian wolf"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "African wild dog",
+   "aliases": [
+    "Painted dog",
+    "Hunting dog"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lion",
+   "tier": 2
+  },
+  {
+   "answer": "Grevy's zebra",
+   "tier": 2
+  },
+  {
+   "answer": "Okapi",
+   "tier": 2
+  },
+  {
+   "answer": "Bactrian camel",
+   "aliases": [
+    "Wild camel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saola",
+   "tier": 2
+  },
+  {
+   "answer": "Gharial",
+   "tier": 2
+  },
+  {
+   "answer": "Philippine eagle",
+   "tier": 3
+  },
+  {
+   "answer": "Whooping crane",
+   "tier": 3
+  },
+  {
+   "answer": "California condor",
+   "aliases": [
+    "Condor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kiwi",
+   "tier": 3
+  },
+  {
+   "answer": "Hector's dolphin",
+   "aliases": [
+    "Maui dolphin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "North Atlantic right whale",
+   "aliases": [
+    "Right whale"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sei whale",
+   "aliases": [
+    "Fin whale"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dugong",
+   "tier": 3
+  },
+  {
+   "answer": "Manatee",
+   "tier": 3
+  },
+  {
+   "answer": "Hawaiian monk seal",
+   "aliases": [
+    "Mediterranean monk seal",
+    "Monk seal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Great white shark",
+   "aliases": [
+    "Whale shark",
+    "Hammerhead",
+    "Scalloped hammerhead"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coral",
+   "aliases": [
+    "Staghorn coral",
+    "Elkhorn coral"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Platypus",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Listed as near threatened, and endangered in South Australia. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Spotted-tailed quoll",
+   "aliases": [
+    "Northern quoll",
+    "Quoll"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mountain pygmy possum",
+   "tier": 3
+  },
+  {
+   "answer": "Gouldian finch",
+   "tier": 3
+  },
+  {
+   "answer": "Regent honeyeater",
+   "tier": 3
+  },
+  {
+   "answer": "Orange-bellied parrot",
+   "tier": 3
+  },
+  {
+   "answer": "Swift parrot",
+   "tier": 3
+  },
+  {
+   "answer": "Night parrot",
+   "tier": 3
+  },
+  {
+   "answer": "Western swamp tortoise",
+   "tier": 3
+  },
+  {
+   "answer": "Southern corroboree frog",
+   "aliases": [
+    "Corroboree frog"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grey nurse shark",
+   "tier": 3
+  },
+  {
+   "answer": "Bridled nailtail wallaby",
+   "aliases": [
+    "Nailtail wallaby"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gilbert's potoroo",
+   "tier": 3
+  },
+  {
+   "answer": "Mahogany glider",
+   "tier": 3
+  },
+  {
+   "answer": "Black-flanked rock-wallaby",
+   "aliases": [
+    "Yellow-footed rock-wallaby",
+    "Rock wallaby"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Malleefowl",
+   "tier": 3
+  },
+  {
+   "answer": "Carnaby's cockatoo",
+   "tier": 3
+  },
+  {
+   "answer": "Eastern bristlebird",
+   "tier": 3
+  },
+  {
+   "answer": "Plains-wanderer",
+   "tier": 3
+  },
+  {
+   "answer": "Spotted handfish",
+   "aliases": [
+    "Handfish",
+    "Red handfish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Murray cod",
+   "tier": 3
+  },
+  {
+   "answer": "Golden lion tamarin",
+   "tier": 3
+  },
+  {
+   "answer": "Hyacinth macaw",
+   "aliases": [
+    "Spix's macaw"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Iberian lynx",
+   "tier": 3
+  },
+  {
+   "answer": "European mink",
+   "tier": 3
+  },
+  {
+   "answer": "Hirola",
+   "tier": 3
+  },
+  {
+   "answer": "Addax",
+   "tier": 3
+  },
+  {
+   "answer": "Kemp's ridley sea turtle",
+   "tier": 3
+  },
+  {
+   "answer": "Bornean pygmy elephant",
+   "tier": 3
+  },
+  {
+   "answer": "Black-footed ferret",
+   "tier": 3
+  },
+  {
+   "answer": "Mexican wolf",
+   "tier": 3
+  },
+  {
+   "answer": "Pygmy hippopotamus",
+   "aliases": [
+    "Pygmy hippo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Proboscis monkey",
+   "tier": 3
+  },
+  {
+   "answer": "Tapanuli orangutan",
+   "tier": 3
+  },
+  {
+   "answer": "Yangtze finless porpoise",
+   "aliases": [
+    "Finless porpoise"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chinese giant salamander",
+   "aliases": [
+    "Giant salamander"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sunda pangolin",
+   "tier": 3
+  },
+  {
+   "answer": "Asiatic lion",
+   "tier": 3
+  },
+  {
+   "answer": "Lord Howe Island stick insect",
+   "aliases": [
+    "Tree lobster"
+   ],
+   "tier": 6,
+   "lore": "Thought extinct after rats reached Lord Howe in 1918, a few were found in 2001 on Ball's Pyramid, a sea stack, living under one bush."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Dodo",
+   "aliases": [
+    "Thylacine",
+    "Tasmanian tiger",
+    "Woolly mammoth",
+    "Mammoth",
+    "Passenger pigeon",
+    "Dinosaur",
+    "Quagga"
+   ],
+   "reason": "Not endangered any more: it is gone for good."
+  },
+  {
+   "answer": "Animal",
+   "aliases": [
+    "Endangered",
+    "Extinct",
+    "Species",
+    "Wildlife"
+   ],
+   "reason": "Which animal? The deep wants a name."
+  }
+ ],
+ "section": "Sustainability"
+}

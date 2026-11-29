@@ -1,0 +1,542 @@
+{
+ "id": "geography-famous-bridges",
+ "text": "Name a famous bridge.",
+ "category": "geography",
+ "flavor": "Iron and stone flung across the water. The deep looks up at them all and waits for one to blink.",
+ "rules": "Any notable bridge in the world, by its name.",
+ "answers": [
+  {
+   "answer": "Golden Gate Bridge",
+   "aliases": [
+    "Golden Gate"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sydney Harbour Bridge",
+   "aliases": [
+    "Harbour Bridge",
+    "The Coathanger",
+    "Sydney Harbor Bridge"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tower Bridge",
+   "tier": 1
+  },
+  {
+   "answer": "Brooklyn Bridge",
+   "tier": 1
+  },
+  {
+   "answer": "London Bridge",
+   "tier": 1
+  },
+  {
+   "answer": "Ponte Vecchio",
+   "tier": 2
+  },
+  {
+   "answer": "Rialto Bridge",
+   "aliases": [
+    "Rialto",
+    "Ponte di Rialto"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bridge of Sighs",
+   "aliases": [
+    "Ponte dei Sospiri"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Charles Bridge",
+   "aliases": [
+    "Karlův most"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Forth Bridge",
+   "aliases": [
+    "Forth Rail Bridge",
+    "Forth Road Bridge",
+    "Queensferry Crossing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pont Neuf",
+   "tier": 2
+  },
+  {
+   "answer": "Story Bridge",
+   "tier": 2
+  },
+  {
+   "answer": "West Gate Bridge",
+   "tier": 2
+  },
+  {
+   "answer": "Bolte Bridge",
+   "tier": 2
+  },
+  {
+   "answer": "Anzac Bridge",
+   "tier": 2
+  },
+  {
+   "answer": "Tasman Bridge",
+   "tier": 2
+  },
+  {
+   "answer": "Auckland Harbour Bridge",
+   "tier": 2
+  },
+  {
+   "answer": "Millau Viaduct",
+   "aliases": [
+    "Millau"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Øresund Bridge",
+   "aliases": [
+    "The Bridge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Akashi Kaikyō Bridge",
+   "aliases": [
+    "Akashi Bridge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rainbow Bridge",
+   "tier": 2
+  },
+  {
+   "answer": "Mackinac Bridge",
+   "tier": 2
+  },
+  {
+   "answer": "Verrazzano-Narrows Bridge",
+   "aliases": [
+    "Verrazano Bridge",
+    "Verrazzano Bridge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "George Washington Bridge",
+   "tier": 2
+  },
+  {
+   "answer": "Manhattan Bridge",
+   "tier": 2
+  },
+  {
+   "answer": "Williamsburg Bridge",
+   "tier": 2
+  },
+  {
+   "answer": "Bay Bridge",
+   "aliases": [
+    "San Francisco–Oakland Bay Bridge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chesapeake Bay Bridge",
+   "tier": 2
+  },
+  {
+   "answer": "Tacoma Narrows Bridge",
+   "aliases": [
+    "Galloping Gertie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hoover Dam Bridge",
+   "tier": 2
+  },
+  {
+   "answer": "Seven Mile Bridge",
+   "tier": 2
+  },
+  {
+   "answer": "Lake Pontchartrain Causeway",
+   "tier": 2
+  },
+  {
+   "answer": "Confederation Bridge",
+   "tier": 2
+  },
+  {
+   "answer": "Capilano Suspension Bridge",
+   "aliases": [
+    "Capilano"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lions Gate Bridge",
+   "tier": 2
+  },
+  {
+   "answer": "Quebec Bridge",
+   "tier": 2
+  },
+  {
+   "answer": "Clifton Suspension Bridge",
+   "tier": 2
+  },
+  {
+   "answer": "Menai Suspension Bridge",
+   "aliases": [
+    "Menai Bridge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Humber Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "Severn Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "Millennium Bridge",
+   "aliases": [
+    "Wobbly Bridge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Westminster Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "Waterloo Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "Iron Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "Pont du Gard",
+   "tier": 3
+  },
+  {
+   "answer": "Pont Alexandre III",
+   "tier": 3
+  },
+  {
+   "answer": "Pont des Arts",
+   "tier": 3
+  },
+  {
+   "answer": "Stari Most",
+   "aliases": [
+    "Mostar Bridge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Széchenyi Chain Bridge",
+   "aliases": [
+    "Chain Bridge",
+    "Szechenyi Bridge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Galata Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "Bosphorus Bridge",
+   "aliases": [
+    "15 July Martyrs Bridge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bridge on the River Kwai",
+   "aliases": [
+    "River Kwai Bridge",
+    "Death Railway Bridge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Helix Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "Gateshead Millennium Bridge",
+   "aliases": [
+    "Tyne Bridge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Erasmus Bridge",
+   "aliases": [
+    "Erasmusbrug"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ponte Sant'Angelo",
+   "aliases": [
+    "Sant'Angelo Bridge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Khaju Bridge",
+   "aliases": [
+    "Si-o-se-pol"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Danyang–Kunshan Grand Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "Hong Kong–Zhuhai–Macau Bridge",
+   "aliases": [
+    "HZMB"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zhangjiajie Glass Bridge",
+   "aliases": [
+    "Glass Bridge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Golden Bridge",
+   "aliases": [
+    "Cầu Vàng",
+    "Hands Bridge",
+    "Ba Na Hills Bridge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Howrah Bridge",
+   "aliases": [
+    "Rabindra Setu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sundial Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "Royal Gorge Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "New River Gorge Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "Living root bridges",
+   "aliases": [
+    "Root bridge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rakotzbrücke",
+   "aliases": [
+    "Devil's Bridge",
+    "Rakotz Bridge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Puente de la Mujer",
+   "tier": 3
+  },
+  {
+   "answer": "Rio–Niterói Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "Vasco da Gama Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "25 de Abril Bridge",
+   "aliases": [
+    "Ponte 25 de Abril"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ponte Morandi",
+   "aliases": [
+    "Morandi Bridge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kintai Bridge",
+   "aliases": [
+    "Kintaikyo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shinkyo Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "Bridge of the Gods",
+   "tier": 3
+  },
+  {
+   "answer": "Stone Arch Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "Eads Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "Hell Gate Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "Hampden Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "Grafton Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "Pyrmont Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "Gladesville Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "Iron Cove Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "Princes Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "Richmond Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "Ross Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "Spiky Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "Kurilpa Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "Goodwill Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "Victoria Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "Captain Cook Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "Gateway Bridge",
+   "tier": 3,
+   "aliases": [
+    "Sir Leo Hielscher Bridges"
+   ]
+  },
+  {
+   "answer": "Tom Ugly's Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "Lennox Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "Lansdowne Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "Hornibrook Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "Hawkesbury River Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "Batman Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "Bifröst",
+   "tier": 6,
+   "lore": "The burning rainbow bridge of Norse myth, joining the world of men to Asgard, watched by the god Heimdall. It is fated to break at Ragnarök."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Suspension bridge",
+   "aliases": [
+    "Viaduct",
+    "Aqueduct",
+    "Overpass",
+    "Tunnel",
+    "Channel Tunnel",
+    "Chunnel"
+   ],
+   "reason": "Which bridge? The deep wants a name."
+  },
+  {
+   "answer": "Golden Gate Park",
+   "aliases": [
+    "Harbour Tunnel",
+    "Sydney Opera House",
+    "Opera House",
+    "Statue of Liberty",
+    "Eiffel Tower"
+   ],
+   "reason": "A landmark, but not a bridge."
+  }
+ ],
+ "section": "World"
+}

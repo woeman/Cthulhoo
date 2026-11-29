@@ -1,0 +1,336 @@
+{
+ "id": "geography-famous-canals",
+ "text": "Name a famous canal.",
+ "category": "geography",
+ "flavor": "Rivers drawn with a ruler. Water that goes where it is told, mostly. The deep has opinions about locks.",
+ "rules": "Any notable man-made canal or ship canal, by its name.",
+ "answers": [
+  {
+   "answer": "Suez Canal",
+   "aliases": [
+    "Suez"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Panama Canal",
+   "aliases": [
+    "Panama"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Grand Canal",
+   "aliases": [
+    "Grand Canal of China",
+    "Beijing-Hangzhou Grand Canal",
+    "Venice Grand Canal",
+    "Canal Grande"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Erie Canal",
+   "aliases": [
+    "Erie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kiel Canal",
+   "aliases": [
+    "Kiel",
+    "Nord-Ostsee-Kanal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Corinth Canal",
+   "aliases": [
+    "Corinth"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Manchester Ship Canal",
+   "tier": 2
+  },
+  {
+   "answer": "Canal du Midi",
+   "aliases": [
+    "Midi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rideau Canal",
+   "aliases": [
+    "Rideau"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Welland Canal",
+   "aliases": [
+    "Welland"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Caledonian Canal",
+   "aliases": [
+    "Caledonian"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Göta Canal",
+   "aliases": [
+    "Göta"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bridgewater Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Grand Union Canal",
+   "aliases": [
+    "Grand Union"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Leeds and Liverpool Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Kennet and Avon Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Llangollen Canal",
+   "aliases": [
+    "Pontcysyllte Aqueduct"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Forth and Clyde Canal",
+   "aliases": [
+    "Union Canal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Regent's Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Canal Saint-Martin",
+   "aliases": [
+    "Canal St Martin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Herengracht",
+   "aliases": [
+    "Prinsengracht",
+    "Keizersgracht",
+    "Singel",
+    "Amsterdam canals"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "North Sea Canal",
+   "aliases": [
+    "Noordzeekanaal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cape Cod Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Love Canal",
+   "tier": 3
+  },
+  {
+   "answer": "Chicago Sanitary and Ship Canal",
+   "aliases": [
+    "Illinois and Michigan Canal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Houston Ship Channel",
+   "tier": 3
+  },
+  {
+   "answer": "Saint Lawrence Seaway",
+   "aliases": [
+    "St Lawrence Seaway"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "White Sea–Baltic Canal",
+   "aliases": [
+    "White Sea Canal",
+    "Belomorkanal"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Volga–Don Canal",
+   "tier": 4
+  },
+  {
+   "answer": "Moscow Canal",
+   "tier": 4
+  },
+  {
+   "answer": "Rhine–Main–Danube Canal",
+   "aliases": [
+    "Main-Danube Canal"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mittelland Canal",
+   "aliases": [
+    "Mittellandkanal"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Chesapeake and Delaware Canal",
+   "tier": 4
+  },
+  {
+   "answer": "Canal de Briare",
+   "tier": 4
+  },
+  {
+   "answer": "Canal de Bourgogne",
+   "aliases": [
+    "Burgundy Canal"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Grand Canal Dublin",
+   "tier": 4
+  },
+  {
+   "answer": "Royal Canal",
+   "tier": 4
+  },
+  {
+   "answer": "Karakum Canal",
+   "tier": 4
+  },
+  {
+   "answer": "Gold Coast canals",
+   "tier": 4
+  },
+  {
+   "answer": "Indira Gandhi Canal",
+   "tier": 4
+  },
+  {
+   "answer": "Danube–Black Sea Canal",
+   "tier": 4
+  },
+  {
+   "answer": "Albert Canal",
+   "tier": 4
+  },
+  {
+   "answer": "Venice",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A city of canals rather than one canal. The deep floats it through."
+    }
+   ]
+  },
+  {
+   "answer": "Amsterdam",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A city of canals rather than one canal. The deep floats it through."
+    }
+   ]
+  },
+  {
+   "answer": "Bruges",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A city of canals rather than one canal. The deep floats it through."
+    }
+   ]
+  },
+  {
+   "answer": "Birmingham",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A city of canals rather than one canal. The deep floats it through."
+    }
+   ]
+  },
+  {
+   "answer": "Falkirk Wheel",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A boat lift joining two canals, not a canal itself. The deep goes round with it."
+    }
+   ]
+  },
+  {
+   "answer": "Canal of the Pharaohs",
+   "aliases": [
+    "Necho's Canal",
+    "Ancient Suez Canal"
+   ],
+   "tier": 6,
+   "lore": "Pharaohs dug a canal from the Nile to the Red Sea, finished under the Persian king Darius around 500 BC, a forerunner of Suez."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Canal",
+   "aliases": [
+    "Waterway",
+    "Lock",
+    "River",
+    "Channel",
+    "Narrowboat",
+    "Barge"
+   ],
+   "reason": "Which canal? The deep wants a name."
+  },
+  {
+   "answer": "Thames",
+   "aliases": [
+    "Nile",
+    "Mississippi",
+    "Rhine",
+    "Danube",
+    "Amazon",
+    "Murray",
+    "English Channel"
+   ],
+   "reason": "A river or a strait, not a man-made canal."
+  }
+ ],
+ "section": "World"
+}

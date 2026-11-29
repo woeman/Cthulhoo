@@ -1,0 +1,586 @@
+{
+ "id": "geography-indian-cities",
+ "text": "Name a city in India.",
+ "category": "geography",
+ "flavor": "Spice markets, temple bells and a billion stories. The deep hears the Ganges arriving, every day.",
+ "rules": "Any city in India, by its current or former name.",
+ "answers": [
+  {
+   "answer": "Mumbai",
+   "aliases": [
+    "Bombay"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Delhi",
+   "aliases": [
+    "New Delhi"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kolkata",
+   "aliases": [
+    "Calcutta"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Chennai",
+   "aliases": [
+    "Madras"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bangalore",
+   "aliases": [
+    "Bengaluru"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hyderabad",
+   "tier": 2
+  },
+  {
+   "answer": "Agra",
+   "tier": 2
+  },
+  {
+   "answer": "Jaipur",
+   "tier": 2
+  },
+  {
+   "answer": "Goa",
+   "aliases": [
+    "Panaji",
+    "Panjim"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Varanasi",
+   "aliases": [
+    "Benares",
+    "Banaras"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pune",
+   "aliases": [
+    "Poona"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ahmedabad",
+   "tier": 2
+  },
+  {
+   "answer": "Amritsar",
+   "tier": 2
+  },
+  {
+   "answer": "Kochi",
+   "aliases": [
+    "Cochin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mysore",
+   "aliases": [
+    "Mysuru"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lucknow",
+   "tier": 3
+  },
+  {
+   "answer": "Kanpur",
+   "tier": 3
+  },
+  {
+   "answer": "Udaipur",
+   "tier": 3
+  },
+  {
+   "answer": "Jodhpur",
+   "tier": 3
+  },
+  {
+   "answer": "Jaisalmer",
+   "tier": 3
+  },
+  {
+   "answer": "Chandigarh",
+   "tier": 3
+  },
+  {
+   "answer": "Shimla",
+   "aliases": [
+    "Simla"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Darjeeling",
+   "tier": 3
+  },
+  {
+   "answer": "Rishikesh",
+   "tier": 3
+  },
+  {
+   "answer": "Haridwar",
+   "tier": 3
+  },
+  {
+   "answer": "Pondicherry",
+   "aliases": [
+    "Puducherry"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Madurai",
+   "tier": 3
+  },
+  {
+   "answer": "Coimbatore",
+   "tier": 3
+  },
+  {
+   "answer": "Thiruvananthapuram",
+   "aliases": [
+    "Trivandrum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Visakhapatnam",
+   "aliases": [
+    "Vizag"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bhopal",
+   "tier": 3
+  },
+  {
+   "answer": "Indore",
+   "tier": 3
+  },
+  {
+   "answer": "Nagpur",
+   "tier": 3
+  },
+  {
+   "answer": "Patna",
+   "tier": 3
+  },
+  {
+   "answer": "Surat",
+   "tier": 3
+  },
+  {
+   "answer": "Vadodara",
+   "aliases": [
+    "Baroda"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Srinagar",
+   "tier": 3
+  },
+  {
+   "answer": "Leh",
+   "tier": 3
+  },
+  {
+   "answer": "Gurgaon",
+   "aliases": [
+    "Gurugram"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Noida",
+   "tier": 3
+  },
+  {
+   "answer": "Guwahati",
+   "tier": 3
+  },
+  {
+   "answer": "Bhubaneswar",
+   "tier": 3
+  },
+  {
+   "answer": "Mangalore",
+   "aliases": [
+    "Mangaluru"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ooty",
+   "aliases": [
+    "Ootacamandalam",
+    "Udhagamandalam"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Allahabad",
+   "aliases": [
+    "Prayagraj"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ranchi",
+   "tier": 3
+  },
+  {
+   "answer": "Raipur",
+   "tier": 3
+  },
+  {
+   "answer": "Dehradun",
+   "tier": 3
+  },
+  {
+   "answer": "Mathura",
+   "aliases": [
+    "Vrindavan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bodh Gaya",
+   "aliases": [
+    "Gaya"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hampi",
+   "tier": 3
+  },
+  {
+   "answer": "Nashik",
+   "tier": 4
+  },
+  {
+   "answer": "Aurangabad",
+   "tier": 4,
+   "aliases": [
+    "Chhatrapati Sambhajinagar"
+   ]
+  },
+  {
+   "answer": "Rajkot",
+   "tier": 4
+  },
+  {
+   "answer": "Ludhiana",
+   "tier": 4
+  },
+  {
+   "answer": "Jalandhar",
+   "tier": 4
+  },
+  {
+   "answer": "Meerut",
+   "tier": 4
+  },
+  {
+   "answer": "Ghaziabad",
+   "tier": 4
+  },
+  {
+   "answer": "Faridabad",
+   "tier": 4
+  },
+  {
+   "answer": "Jabalpur",
+   "tier": 4
+  },
+  {
+   "answer": "Gwalior",
+   "tier": 4
+  },
+  {
+   "answer": "Kota",
+   "tier": 4
+  },
+  {
+   "answer": "Ajmer",
+   "tier": 4
+  },
+  {
+   "answer": "Pushkar",
+   "tier": 4
+  },
+  {
+   "answer": "Bikaner",
+   "tier": 4
+  },
+  {
+   "answer": "Tirupati",
+   "tier": 4
+  },
+  {
+   "answer": "Vijayawada",
+   "tier": 4
+  },
+  {
+   "answer": "Guntur",
+   "tier": 4
+  },
+  {
+   "answer": "Warangal",
+   "tier": 4
+  },
+  {
+   "answer": "Kozhikode",
+   "tier": 4,
+   "aliases": [
+    "Calicut"
+   ]
+  },
+  {
+   "answer": "Thrissur",
+   "tier": 4
+  },
+  {
+   "answer": "Alappuzha",
+   "tier": 4,
+   "aliases": [
+    "Alleppey"
+   ]
+  },
+  {
+   "answer": "Kollam",
+   "tier": 4
+  },
+  {
+   "answer": "Salem",
+   "tier": 4
+  },
+  {
+   "answer": "Tiruchirappalli",
+   "tier": 4,
+   "aliases": [
+    "Trichy"
+   ]
+  },
+  {
+   "answer": "Thanjavur",
+   "tier": 4,
+   "aliases": [
+    "Tanjore"
+   ]
+  },
+  {
+   "answer": "Kanchipuram",
+   "tier": 4
+  },
+  {
+   "answer": "Hubli",
+   "tier": 4
+  },
+  {
+   "answer": "Belgaum",
+   "tier": 4,
+   "aliases": [
+    "Belagavi"
+   ]
+  },
+  {
+   "answer": "Shillong",
+   "tier": 4
+  },
+  {
+   "answer": "Gangtok",
+   "tier": 4
+  },
+  {
+   "answer": "Imphal",
+   "tier": 4
+  },
+  {
+   "answer": "Aizawl",
+   "tier": 4
+  },
+  {
+   "answer": "Kohima",
+   "tier": 4
+  },
+  {
+   "answer": "Agartala",
+   "tier": 4
+  },
+  {
+   "answer": "Itanagar",
+   "tier": 4
+  },
+  {
+   "answer": "Port Blair",
+   "tier": 4
+  },
+  {
+   "answer": "Jamshedpur",
+   "tier": 4
+  },
+  {
+   "answer": "Dhanbad",
+   "tier": 4
+  },
+  {
+   "answer": "Cuttack",
+   "tier": 4
+  },
+  {
+   "answer": "Puri",
+   "tier": 4
+  },
+  {
+   "answer": "Konark",
+   "tier": 4
+  },
+  {
+   "answer": "Siliguri",
+   "tier": 4
+  },
+  {
+   "answer": "Howrah",
+   "tier": 4
+  },
+  {
+   "answer": "Durgapur",
+   "tier": 4
+  },
+  {
+   "answer": "Asansol",
+   "tier": 4
+  },
+  {
+   "answer": "Jammu",
+   "tier": 4
+  },
+  {
+   "answer": "Manali",
+   "tier": 4
+  },
+  {
+   "answer": "Dharamshala",
+   "tier": 4,
+   "aliases": [
+    "McLeod Ganj"
+   ]
+  },
+  {
+   "answer": "Mussoorie",
+   "tier": 4
+  },
+  {
+   "answer": "Nainital",
+   "tier": 4
+  },
+  {
+   "answer": "Khajuraho",
+   "tier": 4
+  },
+  {
+   "answer": "Ujjain",
+   "tier": 4
+  },
+  {
+   "answer": "Dwarka",
+   "tier": 4
+  },
+  {
+   "answer": "Somnath",
+   "tier": 4
+  },
+  {
+   "answer": "Porbandar",
+   "tier": 4
+  },
+  {
+   "answer": "Bhuj",
+   "tier": 4
+  },
+  {
+   "answer": "Kolhapur",
+   "tier": 4
+  },
+  {
+   "answer": "Solapur",
+   "tier": 4
+  },
+  {
+   "answer": "Aligarh",
+   "tier": 4
+  },
+  {
+   "answer": "Bareilly",
+   "tier": 4
+  },
+  {
+   "answer": "Gorakhpur",
+   "tier": 4
+  },
+  {
+   "answer": "Ayodhya",
+   "tier": 4
+  },
+  {
+   "answer": "Fatehpur Sikri",
+   "tier": 6,
+   "lore": "Akbar built it as his Mughal capital in the 1570s, then left it about fourteen years later, possibly because the water ran short. It stands almost whole."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "India",
+   "aliases": [
+    "Kerala",
+    "Rajasthan",
+    "Punjab",
+    "Bengal",
+    "Kashmir",
+    "Tamil Nadu",
+    "Gujarat",
+    "Maharashtra",
+    "Uttar Pradesh",
+    "Bihar",
+    "Assam",
+    "Ganges",
+    "Himalayas"
+   ],
+   "reason": "A state, region or river, not a city."
+  },
+  {
+   "answer": "Karachi",
+   "aliases": [
+    "Lahore",
+    "Islamabad",
+    "Dhaka",
+    "Kathmandu",
+    "Colombo"
+   ],
+   "reason": "A great city, but not in India."
+  }
+ ],
+ "section": "World"
+}

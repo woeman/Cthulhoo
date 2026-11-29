@@ -1,0 +1,278 @@
+{
+ "id": "economics-hyperinflation",
+ "text": "Name a country that suffered hyperinflation.",
+ "category": "geography",
+ "flavor": "Wheelbarrows of banknotes for a loaf of bread. The deep has notes with more zeros than it has fathoms.",
+ "rules": "Any country or state where prices once ran out of control, at or near the classic 50% a month, then or in the past.",
+ "answers": [
+  {
+   "answer": "Zimbabwe",
+   "aliases": [
+    "Rhodesia"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Germany",
+   "aliases": [
+    "Weimar Germany",
+    "Weimar Republic",
+    "Weimar"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Venezuela",
+   "tier": 1
+  },
+  {
+   "answer": "Argentina",
+   "tier": 2
+  },
+  {
+   "answer": "Hungary",
+   "tier": 2
+  },
+  {
+   "answer": "Yugoslavia",
+   "aliases": [
+    "Serbia",
+    "FR Yugoslavia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brazil",
+   "tier": 2
+  },
+  {
+   "answer": "Peru",
+   "tier": 3
+  },
+  {
+   "answer": "Bolivia",
+   "tier": 3
+  },
+  {
+   "answer": "Nicaragua",
+   "tier": 3
+  },
+  {
+   "answer": "Poland",
+   "tier": 3
+  },
+  {
+   "answer": "Austria",
+   "tier": 3
+  },
+  {
+   "answer": "Greece",
+   "tier": 3
+  },
+  {
+   "answer": "China",
+   "aliases": [
+    "Republic of China"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Russia",
+   "aliases": [
+    "Soviet Union",
+    "USSR"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lebanon",
+   "tier": 3
+  },
+  {
+   "answer": "Ukraine",
+   "tier": 4
+  },
+  {
+   "answer": "Armenia",
+   "tier": 4
+  },
+  {
+   "answer": "Georgia",
+   "tier": 4
+  },
+  {
+   "answer": "Belarus",
+   "tier": 4
+  },
+  {
+   "answer": "Turkmenistan",
+   "tier": 4
+  },
+  {
+   "answer": "Sudan",
+   "tier": 4
+  },
+  {
+   "answer": "Zaire",
+   "aliases": [
+    "Democratic Republic of the Congo",
+    "DR Congo",
+    "DRC",
+    "Congo"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Angola",
+   "tier": 4
+  },
+  {
+   "answer": "Chile",
+   "tier": 4
+  },
+  {
+   "answer": "Bulgaria",
+   "tier": 4
+  },
+  {
+   "answer": "Taiwan",
+   "tier": 4
+  },
+  {
+   "answer": "North Korea",
+   "tier": 4
+  },
+  {
+   "answer": "South Sudan",
+   "tier": 4
+  },
+  {
+   "answer": "Somalia",
+   "tier": 4
+  },
+  {
+   "answer": "Syria",
+   "tier": 4
+  },
+  {
+   "answer": "Azerbaijan",
+   "tier": 4
+  },
+  {
+   "answer": "Kazakhstan",
+   "tier": 4
+  },
+  {
+   "answer": "Kyrgyzstan",
+   "tier": 4
+  },
+  {
+   "answer": "Tajikistan",
+   "tier": 4
+  },
+  {
+   "answer": "Uzbekistan",
+   "tier": 4
+  },
+  {
+   "answer": "Moldova",
+   "tier": 4
+  },
+  {
+   "answer": "Bosnia",
+   "tier": 4,
+   "aliases": [
+    "Bosnia and Herzegovina"
+   ]
+  },
+  {
+   "answer": "Croatia",
+   "tier": 4
+  },
+  {
+   "answer": "Philippines",
+   "tier": 5
+  },
+  {
+   "answer": "France",
+   "tier": 5
+  },
+  {
+   "answer": "Confederate States",
+   "aliases": [
+    "Confederacy",
+    "Confederate States of America"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "United States",
+   "aliases": [
+    "USA",
+    "America"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Turkey",
+   "tier": 3,
+   "aliases": [
+    "Türkiye"
+   ],
+   "lenient": [
+    {
+     "line": "Very high inflation, though not quite hyper. The deep rounds up."
+    }
+   ]
+  },
+  {
+   "answer": "Iran",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Very high inflation, though not quite hyper. The deep rounds up."
+    }
+   ]
+  },
+  {
+   "answer": "Israel",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Very high inflation, though not quite hyper. The deep rounds up."
+    }
+   ]
+  },
+  {
+   "answer": "Free City of Danzig",
+   "aliases": [
+    "Danzig",
+    "Gdansk"
+   ],
+   "tier": 6,
+   "lore": "Danzig's money collapsed with the German mark in 1923, so the little free city swapped it for its own new gulden that October."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Inflation",
+   "aliases": [
+    "Hyperinflation",
+    "Money",
+    "Banknote",
+    "Wheelbarrow",
+    "Recession",
+    "Depression"
+   ],
+   "reason": "Which country? The deep wants a name."
+  },
+  {
+   "answer": "Switzerland",
+   "aliases": [
+    "Norway"
+   ],
+   "reason": "Prices there have stayed tame. The deep has never seen it."
+  }
+ ],
+ "section": "Policy"
+}

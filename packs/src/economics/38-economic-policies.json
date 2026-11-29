@@ -1,0 +1,1077 @@
+{
+ "id": "economics-economic-policies",
+ "text": "Name a famous economic plan or policy.",
+ "category": "history",
+ "flavor": "Grand schemes to tame the tides of money. The tides, as always, had other plans.",
+ "rules": "Any named national economic programme, reform or doctrine from history, such as the New Deal.",
+ "answers": [
+  {
+   "answer": "New Deal",
+   "aliases": [
+    "Roosevelt's New Deal",
+    "Green New Deal"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Marshall Plan",
+   "aliases": [
+    "European Recovery Program",
+    "European Recovery Programme"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Five-Year Plan",
+   "aliases": [
+    "Five-Year Plans",
+    "First Five-Year Plan"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Great Leap Forward",
+   "tier": 1
+  },
+  {
+   "answer": "Reaganomics",
+   "aliases": [
+    "Reagan economics",
+    "Trickle-down",
+    "Trickle down economics",
+    "Supply-side economics",
+    "Supply side"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Thatcherism",
+   "aliases": [
+    "Thatcher's reforms",
+    "Privatisation",
+    "Privatization"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Perestroika",
+   "aliases": [
+    "Glasnost"
+   ],
+   "tier": 2,
+   "lore": "Glasnost was openness more than economics, but the two came as a pair."
+  },
+  {
+   "answer": "New Economic Policy",
+   "aliases": [
+    "NEP",
+    "Lenin's New Economic Policy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "War Communism",
+   "tier": 2
+  },
+  {
+   "answer": "Abenomics",
+   "aliases": [
+    "Three arrows"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brexit",
+   "aliases": [
+    "Leaving the EU"
+   ],
+   "tier": 2,
+   "lore": "More politics than plan, but its price has been counted to the penny."
+  },
+  {
+   "answer": "Austerity",
+   "aliases": [
+    "Austerity measures",
+    "Age of Austerity"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Quantitative easing",
+   "aliases": [
+    "QE",
+    "Money printing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "GST",
+   "aliases": [
+    "Goods and Services Tax",
+    "Introduction of the GST",
+    "VAT",
+    "Value added tax"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Floating the dollar",
+   "aliases": [
+    "Floating of the dollar",
+    "Float the dollar",
+    "Dollar float",
+    "Floating the Australian dollar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Accord",
+   "aliases": [
+    "Prices and Incomes Accord"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "WorkChoices",
+   "tier": 2
+  },
+  {
+   "answer": "National Competition Policy",
+   "aliases": [
+    "Hilmer reforms",
+    "Competition policy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Superannuation Guarantee",
+   "aliases": [
+    "Compulsory super",
+    "Super guarantee",
+    "Compulsory superannuation"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Medicare",
+   "aliases": [
+    "Medibank"
+   ],
+   "tier": 2,
+   "lore": "Health more than money, but it moved billions. The deep counts it."
+  },
+  {
+   "answer": "JobKeeper",
+   "aliases": [
+    "JobSeeker",
+    "Coronavirus Supplement"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Carbon tax",
+   "aliases": [
+    "Carbon pricing",
+    "Emissions trading scheme",
+    "ETS",
+    "Carbon Pollution Reduction Scheme",
+    "CPRS"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mining tax",
+   "aliases": [
+    "Resource Super Profits Tax",
+    "RSPT",
+    "Minerals Resource Rent Tax",
+    "MRRT"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "White Australia Policy",
+   "tier": 2
+  },
+  {
+   "answer": "Protectionism",
+   "tier": 2
+  },
+  {
+   "answer": "Tariff wall",
+   "tier": 2
+  },
+  {
+   "answer": "Australian Settlement",
+   "tier": 2,
+   "aliases": [
+    "Deakinite settlement"
+   ]
+  },
+  {
+   "answer": "Federation tariff",
+   "tier": 2
+  },
+  {
+   "answer": "Harvester Judgement",
+   "tier": 2,
+   "aliases": [
+    "Harvester judgment"
+   ]
+  },
+  {
+   "answer": "Basic wage",
+   "tier": 2
+  },
+  {
+   "answer": "Stimulus package",
+   "aliases": [
+    "Stimulus",
+    "Kevin 07 stimulus",
+    "Rudd stimulus",
+    "Stimulus cheques",
+    "Pink batts",
+    "Home Insulation Program",
+    "Building the Education Revolution",
+    "BER"
+   ],
+   "tier": 2,
+   "lore": "The 2009 cash splash. The deep got its $900 too."
+  },
+  {
+   "answer": "Gold standard",
+   "tier": 2
+  },
+  {
+   "answer": "Bretton Woods",
+   "tier": 2,
+   "aliases": [
+    "Bretton Woods system"
+   ]
+  },
+  {
+   "answer": "Nixon shock",
+   "tier": 2
+  },
+  {
+   "answer": "End of the gold standard",
+   "tier": 2
+  },
+  {
+   "answer": "Bimetallism",
+   "tier": 2
+  },
+  {
+   "answer": "Silver standard",
+   "tier": 2
+  },
+  {
+   "answer": "Keynesianism",
+   "tier": 2,
+   "aliases": [
+    "Keynesian economics",
+    "Keynesian"
+   ],
+   "lenient": [
+    {
+     "line": "More doctrine than plan, but nations lived by it. The deep accepts it."
+    }
+   ]
+  },
+  {
+   "answer": "Monetarism",
+   "tier": 2,
+   "aliases": [
+    "Monetarist"
+   ],
+   "lenient": [
+    {
+     "line": "More doctrine than plan, but nations lived by it. The deep accepts it."
+    }
+   ]
+  },
+  {
+   "answer": "Laissez-faire",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "More doctrine than plan, but nations lived by it. The deep accepts it."
+    }
+   ]
+  },
+  {
+   "answer": "Free trade",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "More doctrine than plan, but nations lived by it. The deep accepts it."
+    }
+   ]
+  },
+  {
+   "answer": "Mercantilism",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "More doctrine than plan, but nations lived by it. The deep accepts it."
+    }
+   ]
+  },
+  {
+   "answer": "Neoliberalism",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "More doctrine than plan, but nations lived by it. The deep accepts it."
+    }
+   ]
+  },
+  {
+   "answer": "Rogernomics",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "More doctrine than plan, but nations lived by it. The deep accepts it."
+    }
+   ]
+  },
+  {
+   "answer": "Washington Consensus",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "More doctrine than plan, but nations lived by it. The deep accepts it."
+    }
+   ]
+  },
+  {
+   "answer": "Shock therapy",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "More doctrine than plan, but nations lived by it. The deep accepts it."
+    }
+   ]
+  },
+  {
+   "answer": "Import substitution",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "More doctrine than plan, but nations lived by it. The deep accepts it."
+    }
+   ]
+  },
+  {
+   "answer": "ISI",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "More doctrine than plan, but nations lived by it. The deep accepts it."
+    }
+   ]
+  },
+  {
+   "answer": "Corn Laws",
+   "tier": 2,
+   "aliases": [
+    "Repeal of the Corn Laws"
+   ]
+  },
+  {
+   "answer": "Navigation Acts",
+   "tier": 2,
+   "aliases": [
+    "Townshend Acts"
+   ]
+  },
+  {
+   "answer": "Stamp Act",
+   "tier": 2,
+   "aliases": [
+    "Sugar Act",
+    "Tea Act"
+   ]
+  },
+  {
+   "answer": "Smoot-Hawley Tariff",
+   "tier": 2,
+   "aliases": [
+    "Smoot-Hawley",
+    "Hawley-Smoot"
+   ]
+  },
+  {
+   "answer": "Dawes Plan",
+   "tier": 2,
+   "aliases": [
+    "Young Plan"
+   ]
+  },
+  {
+   "answer": "Treaty of Versailles reparations",
+   "tier": 2,
+   "aliases": [
+    "Reparations"
+   ]
+  },
+  {
+   "answer": "Morgenthau Plan",
+   "tier": 2
+  },
+  {
+   "answer": "Lend-Lease",
+   "tier": 2
+  },
+  {
+   "answer": "Four Modernizations",
+   "tier": 2,
+   "aliases": [
+    "Four Modernisations"
+   ]
+  },
+  {
+   "answer": "Reform and opening up",
+   "tier": 2,
+   "aliases": [
+    "Reform and Opening"
+   ]
+  },
+  {
+   "answer": "Gaige Kaifang",
+   "tier": 2
+  },
+  {
+   "answer": "Deng's reforms",
+   "tier": 2
+  },
+  {
+   "answer": "Open Door Policy",
+   "tier": 2
+  },
+  {
+   "answer": "Special Economic Zones",
+   "tier": 2
+  },
+  {
+   "answer": "Belt and Road",
+   "tier": 2,
+   "aliases": [
+    "Belt and Road Initiative",
+    "One Belt One Road",
+    "BRI"
+   ]
+  },
+  {
+   "answer": "Made in China 2025",
+   "tier": 2
+  },
+  {
+   "answer": "Common prosperity",
+   "tier": 2
+  },
+  {
+   "answer": "Doi Moi",
+   "tier": 2
+  },
+  {
+   "answer": "Juche",
+   "aliases": [
+    "Songun"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Collectivisation",
+   "aliases": [
+    "Collectivization",
+    "Dekulakisation",
+    "Dekulakization",
+    "Holodomor"
+   ],
+   "tier": 2,
+   "lore": "A policy that starved millions. The deep remembers its toll."
+  },
+  {
+   "answer": "Square Deal",
+   "tier": 2,
+   "aliases": [
+    "Fair Deal"
+   ]
+  },
+  {
+   "answer": "Great Society",
+   "tier": 2
+  },
+  {
+   "answer": "War on Poverty",
+   "tier": 2
+  },
+  {
+   "answer": "New Frontier",
+   "tier": 2,
+   "aliases": [
+    "New Freedom"
+   ]
+  },
+  {
+   "answer": "Inflation Reduction Act",
+   "tier": 2,
+   "aliases": [
+    "CHIPS Act"
+   ]
+  },
+  {
+   "answer": "Bidenomics",
+   "tier": 2
+  },
+  {
+   "answer": "Obamacare",
+   "tier": 2
+  },
+  {
+   "answer": "Affordable Care Act",
+   "tier": 2,
+   "aliases": [
+    "American Recovery and Reinvestment Act"
+   ]
+  },
+  {
+   "answer": "TARP",
+   "tier": 2,
+   "aliases": [
+    "Troubled Asset Relief Program"
+   ]
+  },
+  {
+   "answer": "Beveridge Report",
+   "tier": 2
+  },
+  {
+   "answer": "Welfare state",
+   "tier": 2
+  },
+  {
+   "answer": "National Health Service",
+   "tier": 2
+  },
+  {
+   "answer": "NHS",
+   "tier": 2
+  },
+  {
+   "answer": "Butskellism",
+   "tier": 2
+  },
+  {
+   "answer": "Big Bang",
+   "tier": 2
+  },
+  {
+   "answer": "Right to Buy",
+   "tier": 2
+  },
+  {
+   "answer": "Poll tax",
+   "tier": 2
+  },
+  {
+   "answer": "Community charge",
+   "tier": 2
+  },
+  {
+   "answer": "Wirtschaftswunder",
+   "tier": 2
+  },
+  {
+   "answer": "Economic miracle",
+   "tier": 2,
+   "aliases": [
+    "German economic miracle"
+   ]
+  },
+  {
+   "answer": "Social market economy",
+   "tier": 2
+  },
+  {
+   "answer": "Agenda 2010",
+   "tier": 2
+  },
+  {
+   "answer": "Hartz reforms",
+   "tier": 2,
+   "aliases": [
+    "Hartz IV"
+   ]
+  },
+  {
+   "answer": "Colbertism",
+   "aliases": [
+    "Dirigisme",
+    "Trente Glorieuses",
+    "Plan Monnet",
+    "Monnet Plan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "License Raj",
+   "tier": 2,
+   "aliases": [
+    "Licence Raj"
+   ]
+  },
+  {
+   "answer": "Liberalisation 1991",
+   "tier": 2,
+   "aliases": [
+    "1991 reforms"
+   ]
+  },
+  {
+   "answer": "Manmohanomics",
+   "tier": 2
+  },
+  {
+   "answer": "Demonetisation",
+   "tier": 2,
+   "aliases": [
+    "Demonetization"
+   ]
+  },
+  {
+   "answer": "Make in India",
+   "tier": 2
+  },
+  {
+   "answer": "Green Revolution",
+   "tier": 2,
+   "aliases": [
+    "White Revolution"
+   ]
+  },
+  {
+   "answer": "Operation Flood",
+   "tier": 2
+  },
+  {
+   "answer": "Euro",
+   "tier": 2,
+   "aliases": [
+    "Introduction of the euro"
+   ]
+  },
+  {
+   "answer": "Maastricht Treaty",
+   "tier": 2
+  },
+  {
+   "answer": "Single market",
+   "tier": 2
+  },
+  {
+   "answer": "Common Agricultural Policy",
+   "tier": 2,
+   "aliases": [
+    "CAP"
+   ]
+  },
+  {
+   "answer": "European single market",
+   "tier": 2
+  },
+  {
+   "answer": "Stability and Growth Pact",
+   "tier": 2
+  },
+  {
+   "answer": "Meiji Restoration",
+   "tier": 2,
+   "aliases": [
+    "Meiji reforms"
+   ]
+  },
+  {
+   "answer": "Income Doubling Plan",
+   "tier": 2
+  },
+  {
+   "answer": "Plaza Accord",
+   "tier": 2,
+   "aliases": [
+    "Louvre Accord"
+   ]
+  },
+  {
+   "answer": "Lost Decade",
+   "tier": 2
+  },
+  {
+   "answer": "Peronism",
+   "tier": 2
+  },
+  {
+   "answer": "Justicialism",
+   "tier": 2
+  },
+  {
+   "answer": "Convertibility plan",
+   "tier": 2,
+   "aliases": [
+    "Convertibility",
+    "Plan Austral",
+    "Plano Real",
+    "Real Plan",
+    "Cruzado Plan"
+   ]
+  },
+  {
+   "answer": "Chicago Boys",
+   "tier": 2
+  },
+  {
+   "answer": "Bolsa Familia",
+   "tier": 2
+  },
+  {
+   "answer": "Mahathir's New Economic Policy",
+   "tier": 2,
+   "aliases": [
+    "Bumiputera policy",
+    "Look East Policy"
+   ]
+  },
+  {
+   "answer": "Vision 2020",
+   "tier": 2,
+   "aliases": [
+    "Saudi Vision 2030",
+    "Vision 2030"
+   ]
+  },
+  {
+   "answer": "Agenda 2063",
+   "tier": 2
+  },
+  {
+   "answer": "Ujamaa",
+   "tier": 2
+  },
+  {
+   "answer": "African socialism",
+   "tier": 2
+  },
+  {
+   "answer": "Harambee",
+   "tier": 2
+  },
+  {
+   "answer": "Black Economic Empowerment",
+   "tier": 2,
+   "aliases": [
+    "BEE"
+   ]
+  },
+  {
+   "answer": "Reconstruction and Development Programme",
+   "tier": 2,
+   "aliases": [
+    "RDP"
+   ]
+  },
+  {
+   "answer": "GEAR",
+   "tier": 2
+  },
+  {
+   "answer": "Josephine reforms",
+   "tier": 3
+  },
+  {
+   "answer": "Physiocracy",
+   "tier": 3
+  },
+  {
+   "answer": "Cameralism",
+   "tier": 3
+  },
+  {
+   "answer": "Enclosure",
+   "tier": 3,
+   "aliases": [
+    "Enclosures",
+    "Enclosure Acts"
+   ]
+  },
+  {
+   "answer": "Poor Laws",
+   "tier": 3,
+   "aliases": [
+    "Poor Law"
+   ]
+  },
+  {
+   "answer": "Speenhamland",
+   "tier": 3
+  },
+  {
+   "answer": "Factory Acts",
+   "tier": 3
+  },
+  {
+   "answer": "Mines Act",
+   "tier": 3
+  },
+  {
+   "answer": "Ten Hours Act",
+   "tier": 3
+  },
+  {
+   "answer": "Bank Charter Act",
+   "tier": 3
+  },
+  {
+   "answer": "Peel's Act",
+   "tier": 3
+  },
+  {
+   "answer": "Statute of Labourers",
+   "tier": 3
+  },
+  {
+   "answer": "Elizabethan Poor Law",
+   "tier": 3
+  },
+  {
+   "answer": "Inclosure Acts",
+   "tier": 3
+  },
+  {
+   "answer": "Wang Anshi reforms",
+   "tier": 3,
+   "aliases": [
+    "Wang Anshi's New Policies"
+   ]
+  },
+  {
+   "answer": "Qin standardisation",
+   "tier": 3
+  },
+  {
+   "answer": "Salt and iron monopoly",
+   "tier": 3
+  },
+  {
+   "answer": "Equal-field system",
+   "tier": 3,
+   "aliases": [
+    "Equal field"
+   ]
+  },
+  {
+   "answer": "Single whip reform",
+   "tier": 3,
+   "aliases": [
+    "Single Whip"
+   ]
+  },
+  {
+   "answer": "Lex Frumentaria",
+   "tier": 3,
+   "aliases": [
+    "Grain dole"
+   ]
+  },
+  {
+   "answer": "Lycurgan reforms",
+   "tier": 3
+  },
+  {
+   "answer": "Gracchan reforms",
+   "tier": 3,
+   "aliases": [
+    "Gracchi"
+   ]
+  },
+  {
+   "answer": "Stolypin reforms",
+   "tier": 3
+  },
+  {
+   "answer": "Emancipation of the serfs",
+   "tier": 3
+  },
+  {
+   "answer": "Witte system",
+   "tier": 3
+  },
+  {
+   "answer": "Kosygin reform",
+   "tier": 3
+  },
+  {
+   "answer": "Liberman reforms",
+   "tier": 3
+  },
+  {
+   "answer": "Goulash communism",
+   "tier": 3
+  },
+  {
+   "answer": "Titoism",
+   "tier": 3
+  },
+  {
+   "answer": "Self-management",
+   "tier": 3
+  },
+  {
+   "answer": "Stakhanovite movement",
+   "tier": 3,
+   "aliases": [
+    "Stakhanovism"
+   ]
+  },
+  {
+   "answer": "NEPmen",
+   "tier": 3
+  },
+  {
+   "answer": "Soldier Settlement Scheme",
+   "tier": 3
+  },
+  {
+   "answer": "Snowy Mountains Scheme",
+   "tier": 3
+  },
+  {
+   "answer": "Snowy scheme",
+   "tier": 3
+  },
+  {
+   "answer": "Closer Settlement",
+   "tier": 3
+  },
+  {
+   "answer": "Selection Acts",
+   "tier": 3
+  },
+  {
+   "answer": "Robertson Land Acts",
+   "tier": 3
+  },
+  {
+   "answer": "Wakefield scheme",
+   "tier": 3
+  },
+  {
+   "answer": "Torrens title",
+   "tier": 3
+  },
+  {
+   "answer": "Ten Pound Poms",
+   "tier": 3,
+   "aliases": [
+    "Assisted Passage Scheme"
+   ]
+  },
+  {
+   "answer": "Rum Hospital deal",
+   "tier": 3
+  },
+  {
+   "answer": "Holey dollar",
+   "tier": 3
+  },
+  {
+   "answer": "Volcker shock",
+   "tier": 3
+  },
+  {
+   "answer": "Greenspan put",
+   "tier": 3
+  },
+  {
+   "answer": "Operation Twist",
+   "tier": 3
+  },
+  {
+   "answer": "Rubin Doctrine",
+   "tier": 3
+  },
+  {
+   "answer": "Clintonomics",
+   "tier": 3
+  },
+  {
+   "answer": "Paygo",
+   "tier": 3
+  },
+  {
+   "answer": "Gramm-Rudman",
+   "tier": 3
+  },
+  {
+   "answer": "Glass-Steagall",
+   "tier": 3
+  },
+  {
+   "answer": "Gramm-Leach-Bliley",
+   "tier": 3
+  },
+  {
+   "answer": "Dodd-Frank",
+   "tier": 3
+  },
+  {
+   "answer": "Sarbanes-Oxley",
+   "tier": 3
+  },
+  {
+   "answer": "Humphrey-Hawkins",
+   "tier": 3
+  },
+  {
+   "answer": "Edict on Maximum Prices",
+   "aliases": [
+    "Diocletian's Edict on Prices",
+    "Edict of Diocletian"
+   ],
+   "tier": 6,
+   "lore": "In 301 AD Diocletian fixed the price of over 1,000 goods, from lion to lettuce, on pain of death. Goods vanished from the markets."
+  },
+  {
+   "answer": "Seisachtheia",
+   "aliases": [
+    "Solon's reforms",
+    "Shaking-off of burdens"
+   ],
+   "tier": 6,
+   "lore": "Around 594 BC the Athenian Solon cancelled debts and freed those enslaved for them: \"the shaking-off of burdens\"."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Policy",
+   "aliases": [
+    "Plan",
+    "Economics",
+    "Budget",
+    "Tax",
+    "Taxes",
+    "Tariff",
+    "Tariffs",
+    "Inflation",
+    "Recession",
+    "Depression",
+    "Interest rates",
+    "Capitalism",
+    "Communism",
+    "Socialism"
+   ],
+   "reason": "An idea, but not one named plan. Which policy?"
+  }
+ ],
+ "section": "Policy"
+}

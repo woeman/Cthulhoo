@@ -1,0 +1,499 @@
+{
+ "id": "chemistry-famous-equations",
+ "text": "Name a famous equation or formula.",
+ "category": "science",
+ "flavor": "A few symbols that hold up the world. The deep has an equation too, but it has never been solved.",
+ "rules": "Any well-known equation, formula or identity from maths, science or finance, by its name or by writing it.",
+ "answers": [
+  {
+   "answer": "E=mc²",
+   "aliases": [
+    "Mass-energy equivalence"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pythagorean theorem",
+   "aliases": [
+    "Pythagoras' theorem",
+    "Pythagoras",
+    "a²+b²=c²",
+    "a^2+b^2=c^2"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Area of a circle",
+   "aliases": [
+    "πr²",
+    "pi r squared"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "F=ma",
+   "aliases": [
+    "Newton's second law"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Quadratic formula",
+   "aliases": [
+    "Quadratic equation"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Circumference of a circle",
+   "aliases": [
+    "2πr",
+    "Pi d",
+    "πd"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Speed equals distance over time",
+   "aliases": [
+    "Speed = distance / time",
+    "s=d/t"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "V=IR",
+   "aliases": [
+    "Ohm's law"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Euler's identity",
+   "aliases": [
+    "e^iπ + 1 = 0",
+    "Euler's formula"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Compound interest",
+   "aliases": [
+    "Compound interest formula"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Simple interest",
+   "aliases": [
+    "I=PRT"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pi",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A number rather than an equation, but the deep can never resist it."
+    }
+   ]
+  },
+  {
+   "answer": "Golden ratio",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A number rather than an equation. The deep lets the spiral in."
+    }
+   ]
+  },
+  {
+   "answer": "Phi",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A number rather than an equation. The deep lets the spiral in."
+    }
+   ]
+  },
+  {
+   "answer": "Schrödinger equation",
+   "aliases": [
+    "Schrödinger's equation"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Maxwell's equations",
+   "tier": 2
+  },
+  {
+   "answer": "Newton's law of universal gravitation",
+   "aliases": [
+    "Law of gravitation",
+    "F=Gm1m2/r²"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ideal gas law",
+   "aliases": [
+    "PV=nRT"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Photosynthesis equation",
+   "aliases": [
+    "Photosynthesis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Respiration equation",
+   "aliases": [
+    "Respiration"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Density = mass / volume",
+   "aliases": [
+    "Density formula",
+    "D=m/V"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kinetic energy",
+   "aliases": [
+    "½mv²",
+    "KE=½mv²"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Potential energy",
+   "aliases": [
+    "mgh",
+    "PE=mgh"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Work = force × distance",
+   "aliases": [
+    "W=Fd"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Power = work / time",
+   "aliases": [
+    "P=VI"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Black–Scholes",
+   "aliases": [
+    "Black Scholes formula",
+    "Black–Scholes equation"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Einstein field equations",
+   "aliases": [
+    "Field equations"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dirac equation",
+   "tier": 2
+  },
+  {
+   "answer": "Navier–Stokes equations",
+   "aliases": [
+    "Navier-Stokes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bayes' theorem",
+   "tier": 2
+  },
+  {
+   "answer": "Fourier transform",
+   "tier": 2
+  },
+  {
+   "answer": "Wave equation",
+   "tier": 2
+  },
+  {
+   "answer": "Heat equation",
+   "tier": 3
+  },
+  {
+   "answer": "Drake equation",
+   "tier": 3
+  },
+  {
+   "answer": "Fermat's Last Theorem",
+   "tier": 3
+  },
+  {
+   "answer": "Euler's polyhedron formula",
+   "aliases": [
+    "V−E+F=2"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Second law of thermodynamics",
+   "aliases": [
+    "Entropy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Planck's equation",
+   "aliases": [
+    "E=hf",
+    "E=hν"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "de Broglie equation",
+   "aliases": [
+    "λ=h/p"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hubble's law",
+   "aliases": [
+    "v=H0d"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Logistic equation",
+   "tier": 3
+  },
+  {
+   "answer": "Lotka–Volterra equations",
+   "aliases": [
+    "Predator-prey equations"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fibonacci sequence",
+   "aliases": [
+    "Fibonacci"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fisher equation",
+   "tier": 3
+  },
+  {
+   "answer": "Quantity theory of money",
+   "aliases": [
+    "MV=PT",
+    "MV = PY",
+    "Equation of exchange"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "GDP = C + I + G + (X − M)",
+   "aliases": [
+    "GDP formula",
+    "C+I+G+NX",
+    "Expenditure approach"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Accounting equation",
+   "aliases": [
+    "Assets = Liabilities + Equity",
+    "A = L + E"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rule of 72",
+   "tier": 3
+  },
+  {
+   "answer": "Present value",
+   "aliases": [
+    "Net present value",
+    "NPV",
+    "Future value"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Capital asset pricing model",
+   "aliases": [
+    "CAPM"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kelly criterion",
+   "tier": 3
+  },
+  {
+   "answer": "Tsiolkovsky rocket equation",
+   "aliases": [
+    "Rocket equation"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Boltzmann's entropy formula",
+   "aliases": [
+    "S = k log W"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shannon's entropy",
+   "aliases": [
+    "Information entropy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lorentz transformation",
+   "tier": 3
+  },
+  {
+   "answer": "Sine rule",
+   "aliases": [
+    "Cosine rule",
+    "SOH CAH TOA",
+    "Trigonometry"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gradient",
+   "aliases": [
+    "y=mx+c",
+    "y = mx + b",
+    "Equation of a line"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Volume of a sphere",
+   "aliases": [
+    "4/3πr³"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Euler–Lagrange equation",
+   "tier": 3
+  },
+  {
+   "answer": "Cauchy–Riemann equations",
+   "tier": 3
+  },
+  {
+   "answer": "Riemann hypothesis",
+   "aliases": [
+    "Riemann zeta function"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mandelbrot set",
+   "aliases": [
+    "z²+c"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stefan–Boltzmann law",
+   "tier": 4
+  },
+  {
+   "answer": "Hardy–Weinberg equation",
+   "aliases": [
+    "p²+2pq+q²=1"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Henderson–Hasselbalch equation",
+   "tier": 4
+  },
+  {
+   "answer": "Nernst equation",
+   "tier": 4
+  },
+  {
+   "answer": "Arrhenius equation",
+   "tier": 4
+  },
+  {
+   "answer": "Michaelis–Menten equation",
+   "tier": 4
+  },
+  {
+   "answer": "BMI",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A health formula. The deep's BMI is off the chart, but it counts."
+    }
+   ]
+  },
+  {
+   "answer": "Body mass index",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A health formula. The deep's BMI is off the chart, but it counts."
+    }
+   ]
+  },
+  {
+   "answer": "Ramanujan's 1729",
+   "aliases": [
+    "1729",
+    "Hardy–Ramanujan number",
+    "Taxicab number"
+   ],
+   "tier": 6,
+   "lore": "Hardy took taxi 1729 and called it dull. Ramanujan said no, it is the smallest number that is the sum of two cubes in two different ways."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Equation",
+   "aliases": [
+    "Formula",
+    "Maths",
+    "Algebra",
+    "Calculus",
+    "Number",
+    "Sum"
+   ],
+   "reason": "Which equation? The deep wants a name."
+  }
+ ],
+ "section": "History of chemistry"
+}

@@ -1,0 +1,49 @@
+id: geography-natural-disasters
+text: Name a type of natural disaster.
+flavor: The earth shakes, the sea stands up, the sky catches fire. Something below is turning in its sleep.
+rules: Any kind of natural disaster or extreme natural event.
+section: Starters
+---
+1 Earthquake | Earthquakes | Quake
+1 Tsunami | Tidal wave
+1 Bushfire | Bushfires | Wildfire | Fire | Forest fire | Grass fire
+1 Flood | Floods | Flooding | Flash flood
+1 Cyclone | Hurricane | Typhoon | Tropical cyclone
+1 Volcano | Volcanic eruption | Eruption | Lava
+1 Tornado | Twister | Whirlwind
+2 Drought
+2 Landslide | Mudslide | Rockslide | Landslip
+2 Avalanche
+2 Blizzard | Snowstorm
+2 Heatwave | Heat wave | Extreme heat
+2 Hailstorm | Hail
+2 Thunderstorm | Storm | Lightning | Severe storm | Supercell
+2 Sandstorm | Dust storm | Duststorm
+2 Sinkhole
+2 Storm surge
+2 Ice storm | Freeze | Cold snap | Frost
+2 Pandemic | Plague | Epidemic
+2 Famine
+2 Meteor | Asteroid | Meteorite | Comet | Asteroid strike
+2 Solar flare | Solar storm | Geomagnetic storm
+2 Locust plague | Locusts | Mouse plague | Mice plague
+2 Coastal erosion | Erosion
+2 King tide
+2 Waterspout
+2 Monsoon
+2 Firestorm | Fire tornado | Firenado
+2 Rogue wave | Freak wave
+2 Megadrought
+2 Pyroclastic flow
+2 Glacier collapse | Glacial lake outburst | Iceberg
+2 Ash cloud | Volcanic ash
+2 Microburst | Downburst
+2 Algal bloom | Red tide | Blue-green algae
+3 Lahar :: A lahar is a deadly mudflow of volcanic ash and water. One buried the town of Armero in Colombia in 1985.
+3 Limnic eruption :: In a limnic eruption a lake suddenly releases carbon dioxide. Lake Nyos in Cameroon killed about 1,700 people this way in 1986.
+3 Derecho
+3 Polar vortex
+3 Jökulhlaup | Jokulhlaup
+3 Dust devil
+3 Haboob
+6 Seiche :: A seiche is a standing wave that sloshes back and forth across a lake or bay. The 2011 Japan earthquake set off seiches in Norway's fjords.

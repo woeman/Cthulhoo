@@ -1,0 +1,481 @@
+{
+ "id": "geography-japanese-cities",
+ "text": "Name a city in Japan.",
+ "category": "geography",
+ "flavor": "Neon, temples and bullet trains along a restless coast. The deep feels every tremor under these islands.",
+ "rules": "Any city in Japan, by its English or Japanese name.",
+ "answers": [
+  {
+   "answer": "Tokyo",
+   "aliases": [
+    "Edo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kyoto",
+   "tier": 1
+  },
+  {
+   "answer": "Osaka",
+   "tier": 1
+  },
+  {
+   "answer": "Hiroshima",
+   "tier": 1
+  },
+  {
+   "answer": "Nagasaki",
+   "tier": 2
+  },
+  {
+   "answer": "Yokohama",
+   "tier": 2
+  },
+  {
+   "answer": "Sapporo",
+   "tier": 2
+  },
+  {
+   "answer": "Kobe",
+   "tier": 2
+  },
+  {
+   "answer": "Nagoya",
+   "tier": 2
+  },
+  {
+   "answer": "Nara",
+   "tier": 2
+  },
+  {
+   "answer": "Fukuoka",
+   "aliases": [
+    "Hakata"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sendai",
+   "tier": 3
+  },
+  {
+   "answer": "Kawasaki",
+   "tier": 3
+  },
+  {
+   "answer": "Okinawa",
+   "aliases": [
+    "Naha"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kanazawa",
+   "tier": 3
+  },
+  {
+   "answer": "Fukushima",
+   "tier": 3
+  },
+  {
+   "answer": "Hakodate",
+   "tier": 3
+  },
+  {
+   "answer": "Nikko",
+   "tier": 3
+  },
+  {
+   "answer": "Kamakura",
+   "tier": 3
+  },
+  {
+   "answer": "Hakone",
+   "tier": 3
+  },
+  {
+   "answer": "Himeji",
+   "tier": 3
+  },
+  {
+   "answer": "Saitama",
+   "tier": 3
+  },
+  {
+   "answer": "Chiba",
+   "tier": 3
+  },
+  {
+   "answer": "Kitakyushu",
+   "tier": 3
+  },
+  {
+   "answer": "Niigata",
+   "tier": 3
+  },
+  {
+   "answer": "Shizuoka",
+   "tier": 3
+  },
+  {
+   "answer": "Hamamatsu",
+   "tier": 3
+  },
+  {
+   "answer": "Okayama",
+   "tier": 3
+  },
+  {
+   "answer": "Kumamoto",
+   "tier": 3
+  },
+  {
+   "answer": "Kagoshima",
+   "tier": 3
+  },
+  {
+   "answer": "Matsuyama",
+   "tier": 3
+  },
+  {
+   "answer": "Takayama",
+   "tier": 3
+  },
+  {
+   "answer": "Nagano",
+   "tier": 3
+  },
+  {
+   "answer": "Kawaguchi",
+   "tier": 3
+  },
+  {
+   "answer": "Kawaguchiko",
+   "tier": 3
+  },
+  {
+   "answer": "Beppu",
+   "tier": 3
+  },
+  {
+   "answer": "Yokosuka",
+   "tier": 3
+  },
+  {
+   "answer": "Ise",
+   "tier": 3
+  },
+  {
+   "answer": "Narita",
+   "tier": 3
+  },
+  {
+   "answer": "Kure",
+   "tier": 3
+  },
+  {
+   "answer": "Aomori",
+   "tier": 4
+  },
+  {
+   "answer": "Akita",
+   "tier": 4
+  },
+  {
+   "answer": "Morioka",
+   "tier": 4
+  },
+  {
+   "answer": "Yamagata",
+   "tier": 4
+  },
+  {
+   "answer": "Mito",
+   "tier": 4
+  },
+  {
+   "answer": "Utsunomiya",
+   "tier": 4
+  },
+  {
+   "answer": "Maebashi",
+   "tier": 4
+  },
+  {
+   "answer": "Takasaki",
+   "tier": 4
+  },
+  {
+   "answer": "Kofu",
+   "tier": 4
+  },
+  {
+   "answer": "Gifu",
+   "tier": 4
+  },
+  {
+   "answer": "Tsu",
+   "tier": 4
+  },
+  {
+   "answer": "Otsu",
+   "tier": 4
+  },
+  {
+   "answer": "Wakayama",
+   "tier": 4
+  },
+  {
+   "answer": "Tottori",
+   "tier": 4
+  },
+  {
+   "answer": "Matsue",
+   "tier": 4
+  },
+  {
+   "answer": "Yamaguchi",
+   "tier": 4
+  },
+  {
+   "answer": "Shimonoseki",
+   "tier": 4
+  },
+  {
+   "answer": "Tokushima",
+   "tier": 4
+  },
+  {
+   "answer": "Takamatsu",
+   "tier": 4
+  },
+  {
+   "answer": "Kochi",
+   "tier": 4
+  },
+  {
+   "answer": "Saga",
+   "tier": 4
+  },
+  {
+   "answer": "Oita",
+   "tier": 4
+  },
+  {
+   "answer": "Miyazaki",
+   "tier": 4
+  },
+  {
+   "answer": "Sasebo",
+   "tier": 4
+  },
+  {
+   "answer": "Toyama",
+   "tier": 4
+  },
+  {
+   "answer": "Fukui",
+   "tier": 4
+  },
+  {
+   "answer": "Hachioji",
+   "tier": 4
+  },
+  {
+   "answer": "Funabashi",
+   "tier": 4
+  },
+  {
+   "answer": "Sakai",
+   "tier": 4
+  },
+  {
+   "answer": "Amagasaki",
+   "tier": 4
+  },
+  {
+   "answer": "Nishinomiya",
+   "tier": 4
+  },
+  {
+   "answer": "Kurashiki",
+   "tier": 4
+  },
+  {
+   "answer": "Fukuyama",
+   "tier": 4
+  },
+  {
+   "answer": "Toyota",
+   "tier": 4
+  },
+  {
+   "answer": "Okazaki",
+   "tier": 4
+  },
+  {
+   "answer": "Iwaki",
+   "tier": 4
+  },
+  {
+   "answer": "Koriyama",
+   "tier": 4
+  },
+  {
+   "answer": "Asahikawa",
+   "tier": 4
+  },
+  {
+   "answer": "Obihiro",
+   "tier": 4
+  },
+  {
+   "answer": "Kushiro",
+   "tier": 4
+  },
+  {
+   "answer": "Otaru",
+   "tier": 4
+  },
+  {
+   "answer": "Yokkaichi",
+   "tier": 4
+  },
+  {
+   "answer": "Suzuka",
+   "tier": 4
+  },
+  {
+   "answer": "Uji",
+   "tier": 4
+  },
+  {
+   "answer": "Hiraizumi",
+   "tier": 4
+  },
+  {
+   "answer": "Matsumoto",
+   "tier": 4
+  },
+  {
+   "answer": "Karuizawa",
+   "tier": 4
+  },
+  {
+   "answer": "Atami",
+   "tier": 4
+  },
+  {
+   "answer": "Ito",
+   "tier": 4
+  },
+  {
+   "answer": "Shinjuku",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A district of Tokyo rather than a city of its own. The deep has been lost in it too."
+    }
+   ]
+  },
+  {
+   "answer": "Shibuya",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A district of Tokyo rather than a city of its own. The deep has been lost in it too."
+    }
+   ]
+  },
+  {
+   "answer": "Akihabara",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A district of Tokyo rather than a city of its own. The deep has been lost in it too."
+    }
+   ]
+  },
+  {
+   "answer": "Ginza",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A district of Tokyo rather than a city of its own. The deep has been lost in it too."
+    }
+   ]
+  },
+  {
+   "answer": "Harajuku",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A district of Tokyo rather than a city of its own. The deep has been lost in it too."
+    }
+   ]
+  },
+  {
+   "answer": "Asakusa",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A district of Tokyo rather than a city of its own. The deep has been lost in it too."
+    }
+   ]
+  },
+  {
+   "answer": "Roppongi",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A district of Tokyo rather than a city of its own. The deep has been lost in it too."
+    }
+   ]
+  },
+  {
+   "answer": "Ikebukuro",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A district of Tokyo rather than a city of its own. The deep has been lost in it too."
+    }
+   ]
+  },
+  {
+   "answer": "Hashima",
+   "aliases": [
+    "Gunkanjima",
+    "Battleship Island"
+   ],
+   "tier": 6,
+   "lore": "An island once packed with coal miners, the most crowded place on Earth in 1959. Abandoned in 1974, its concrete husk still stands off Nagasaki."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Japan",
+   "aliases": [
+    "Honshu",
+    "Hokkaido",
+    "Kyushu",
+    "Shikoku",
+    "Mount Fuji",
+    "Fuji"
+   ],
+   "reason": "An island or mountain, not a city."
+  },
+  {
+   "answer": "Seoul",
+   "aliases": [
+    "Busan",
+    "Beijing",
+    "Shanghai",
+    "Taipei",
+    "Bangkok"
+   ],
+   "reason": "A fine city, but not in Japan."
+  }
+ ],
+ "section": "World"
+}

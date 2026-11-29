@@ -1,0 +1,401 @@
+{
+ "id": "history-trojan-war",
+ "text": "Name a person, god or thing from the Trojan War.",
+ "category": "myth",
+ "flavor": "A thousand ships, ten years and one very large wooden horse. Many of those ships are still down here.",
+ "rules": "Any hero, god, figure, place or object from the story of the Trojan War, in any of the old Greek tellings.",
+ "answers": [
+  {
+   "answer": "Achilles",
+   "tier": 1
+  },
+  {
+   "answer": "Helen of Troy",
+   "aliases": [
+    "Helen",
+    "Helen of Sparta"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Trojan Horse",
+   "aliases": [
+    "Wooden horse",
+    "The horse"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Paris",
+   "tier": 1
+  },
+  {
+   "answer": "Hector",
+   "tier": 1
+  },
+  {
+   "answer": "Odysseus",
+   "aliases": [
+    "Ulysses"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Agamemnon",
+   "tier": 2
+  },
+  {
+   "answer": "Menelaus",
+   "tier": 2
+  },
+  {
+   "answer": "Priam",
+   "aliases": [
+    "King Priam"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Patroclus",
+   "tier": 2
+  },
+  {
+   "answer": "Ajax",
+   "aliases": [
+    "Ajax the Great",
+    "Telamonian Ajax",
+    "Ajax the Lesser"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cassandra",
+   "tier": 2
+  },
+  {
+   "answer": "Aeneas",
+   "tier": 2
+  },
+  {
+   "answer": "Andromache",
+   "tier": 2
+  },
+  {
+   "answer": "Hecuba",
+   "tier": 2
+  },
+  {
+   "answer": "Nestor",
+   "tier": 2
+  },
+  {
+   "answer": "Diomedes",
+   "tier": 2
+  },
+  {
+   "answer": "Iphigenia",
+   "tier": 2
+  },
+  {
+   "answer": "Clytemnestra",
+   "tier": 2
+  },
+  {
+   "answer": "Briseis",
+   "tier": 2
+  },
+  {
+   "answer": "Chryseis",
+   "tier": 2
+  },
+  {
+   "answer": "Achilles' heel",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "His one weak spot. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Thetis",
+   "tier": 2
+  },
+  {
+   "answer": "Peleus",
+   "tier": 2
+  },
+  {
+   "answer": "Neoptolemus",
+   "aliases": [
+    "Pyrrhus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Philoctetes",
+   "tier": 2
+  },
+  {
+   "answer": "Laocoön",
+   "tier": 2
+  },
+  {
+   "answer": "Sinon",
+   "tier": 2
+  },
+  {
+   "answer": "Troilus",
+   "tier": 2
+  },
+  {
+   "answer": "Polyxena",
+   "tier": 2
+  },
+  {
+   "answer": "Astyanax",
+   "tier": 2
+  },
+  {
+   "answer": "Penthesilea",
+   "aliases": [
+    "Amazons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Memnon",
+   "tier": 2
+  },
+  {
+   "answer": "Sarpedon",
+   "tier": 2
+  },
+  {
+   "answer": "Glaucus",
+   "tier": 3
+  },
+  {
+   "answer": "Pandarus",
+   "tier": 3
+  },
+  {
+   "answer": "Calchas",
+   "tier": 3
+  },
+  {
+   "answer": "Palamedes",
+   "tier": 3
+  },
+  {
+   "answer": "Antenor",
+   "tier": 3
+  },
+  {
+   "answer": "Deiphobus",
+   "tier": 3
+  },
+  {
+   "answer": "Helenus",
+   "tier": 3
+  },
+  {
+   "answer": "Idomeneus",
+   "tier": 3
+  },
+  {
+   "answer": "Teucer",
+   "tier": 3
+  },
+  {
+   "answer": "Automedon",
+   "tier": 3
+  },
+  {
+   "answer": "Antilochus",
+   "tier": 3
+  },
+  {
+   "answer": "Eris",
+   "aliases": [
+    "Apple of Discord",
+    "Golden apple"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Judgement of Paris",
+   "aliases": [
+    "Judgment of Paris"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zeus",
+   "tier": 3
+  },
+  {
+   "answer": "Hera",
+   "tier": 3
+  },
+  {
+   "answer": "Athena",
+   "aliases": [
+    "Athene",
+    "Pallas Athena"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aphrodite",
+   "tier": 3
+  },
+  {
+   "answer": "Apollo",
+   "tier": 3
+  },
+  {
+   "answer": "Ares",
+   "tier": 3
+  },
+  {
+   "answer": "Poseidon",
+   "tier": 3
+  },
+  {
+   "answer": "Hermes",
+   "tier": 3
+  },
+  {
+   "answer": "Artemis",
+   "tier": 3
+  },
+  {
+   "answer": "Hephaestus",
+   "aliases": [
+    "Shield of Achilles"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Iris",
+   "tier": 3
+  },
+  {
+   "answer": "Troy",
+   "aliases": [
+    "Ilium",
+    "Ilion"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sparta",
+   "tier": 3
+  },
+  {
+   "answer": "Mycenae",
+   "tier": 3
+  },
+  {
+   "answer": "Aulis",
+   "tier": 3
+  },
+  {
+   "answer": "Scamander",
+   "aliases": [
+    "Xanthus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Myrmidons",
+   "tier": 3
+  },
+  {
+   "answer": "Palladium",
+   "tier": 3
+  },
+  {
+   "answer": "Penelope",
+   "tier": 3
+  },
+  {
+   "answer": "Telemachus",
+   "tier": 3
+  },
+  {
+   "answer": "Homer",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The poet, not a figure in the war. The deep lets him in all the same."
+    }
+   ]
+  },
+  {
+   "answer": "Iliad",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The poem rather than a person. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Odyssey",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The poem rather than a person. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Brad Pitt",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "He played Achilles in the 2004 film Troy. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Thersites",
+   "tier": 6,
+   "lore": "The ugliest man at Troy, who mocked the kings. Odysseus beat him with a sceptre, and Achilles later killed him for mocking his grief."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Hercules",
+   "aliases": [
+    "Heracles",
+    "Perseus",
+    "Theseus",
+    "Jason",
+    "Medusa",
+    "Minotaur",
+    "Cyclops",
+    "Spartacus",
+    "Leonidas"
+   ],
+   "reason": "Greek, but not part of the Trojan War story."
+  },
+  {
+   "answer": "War",
+   "aliases": [
+    "Greek",
+    "Greeks",
+    "Trojan",
+    "Trojans",
+    "Ship",
+    "Ships",
+    "Sword",
+    "Shield"
+   ],
+   "reason": "Which one? The deep wants a name."
+  }
+ ],
+ "section": "World"
+}

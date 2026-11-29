@@ -1,0 +1,875 @@
+{
+ "id": "finance-insurance-types",
+ "text": "Name a type of insurance.",
+ "category": "misc",
+ "flavor": "Pay a little every month against the day the sea rises. The sea always rises.",
+ "rules": "Any kind of insurance cover, by what it protects against or what it is called in the trade.",
+ "answers": [
+  {
+   "answer": "Car insurance",
+   "tier": 1
+  },
+  {
+   "answer": "Car",
+   "tier": 1
+  },
+  {
+   "answer": "Motor insurance",
+   "tier": 1,
+   "aliases": [
+    "Motor"
+   ]
+  },
+  {
+   "answer": "Auto insurance",
+   "tier": 1,
+   "aliases": [
+    "Auto"
+   ]
+  },
+  {
+   "answer": "Vehicle insurance",
+   "tier": 1
+  },
+  {
+   "answer": "Comprehensive",
+   "tier": 1,
+   "aliases": [
+    "Comprehensive car insurance",
+    "Comprehensive insurance"
+   ]
+  },
+  {
+   "answer": "Fully comp",
+   "tier": 1
+  },
+  {
+   "answer": "Third party",
+   "tier": 1,
+   "aliases": [
+    "Third party property",
+    "Third party fire and theft",
+    "Third party insurance"
+   ]
+  },
+  {
+   "answer": "Home insurance",
+   "tier": 1,
+   "aliases": [
+    "Home"
+   ]
+  },
+  {
+   "answer": "House insurance",
+   "tier": 1,
+   "aliases": [
+    "House"
+   ]
+  },
+  {
+   "answer": "Building insurance",
+   "tier": 1,
+   "aliases": [
+    "Buildings insurance",
+    "Buildings"
+   ]
+  },
+  {
+   "answer": "Homeowners insurance",
+   "tier": 1,
+   "aliases": [
+    "Home and contents"
+   ]
+  },
+  {
+   "answer": "Health insurance",
+   "tier": 1,
+   "aliases": [
+    "Health"
+   ]
+  },
+  {
+   "answer": "Private health",
+   "tier": 1,
+   "aliases": [
+    "Private health insurance"
+   ]
+  },
+  {
+   "answer": "Medical insurance",
+   "tier": 1,
+   "aliases": [
+    "Medical"
+   ]
+  },
+  {
+   "answer": "Hospital cover",
+   "tier": 1,
+   "aliases": [
+    "Extras cover",
+    "Extras",
+    "Hospital insurance"
+   ]
+  },
+  {
+   "answer": "Life insurance",
+   "tier": 1,
+   "aliases": [
+    "Life",
+    "Life cover",
+    "Life assurance"
+   ]
+  },
+  {
+   "answer": "Term life",
+   "tier": 1,
+   "aliases": [
+    "Term life insurance"
+   ]
+  },
+  {
+   "answer": "Whole life",
+   "tier": 1,
+   "aliases": [
+    "Whole of life"
+   ]
+  },
+  {
+   "answer": "Death cover",
+   "tier": 1
+  },
+  {
+   "answer": "Travel insurance",
+   "aliases": [
+    "Travel",
+    "Holiday insurance"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Contents insurance",
+   "aliases": [
+    "Contents",
+    "Home contents"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pet insurance",
+   "aliases": [
+    "Pet",
+    "Pets",
+    "Dog insurance",
+    "Cat insurance"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Income protection",
+   "aliases": [
+    "Income protection insurance",
+    "Salary continuance",
+    "Disability income"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Landlord insurance",
+   "tier": 3,
+   "aliases": [
+    "Landlord",
+    "Landlords insurance"
+   ]
+  },
+  {
+   "answer": "Rental property insurance",
+   "tier": 3,
+   "aliases": [
+    "Renters insurance"
+   ]
+  },
+  {
+   "answer": "Tenant insurance",
+   "tier": 3,
+   "aliases": [
+    "Tenants insurance"
+   ]
+  },
+  {
+   "answer": "CTP",
+   "aliases": [
+    "Compulsory third party",
+    "Green slip",
+    "Pink slip",
+    "Compulsory Third Party insurance",
+    "CTP insurance"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Funeral insurance",
+   "aliases": [
+    "Funeral",
+    "Funeral cover",
+    "Funeral plan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dental insurance",
+   "aliases": [
+    "Dental",
+    "Dental cover"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Business insurance",
+   "aliases": [
+    "Business",
+    "Commercial insurance",
+    "Small business insurance",
+    "Business interruption",
+    "Business interruption insurance"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Public liability",
+   "aliases": [
+    "Public liability insurance",
+    "Liability",
+    "Liability insurance",
+    "General liability",
+    "Third party liability"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Professional indemnity",
+   "tier": 3,
+   "aliases": [
+    "Professional indemnity insurance",
+    "PI"
+   ]
+  },
+  {
+   "answer": "PI insurance",
+   "tier": 3
+  },
+  {
+   "answer": "Indemnity",
+   "tier": 3
+  },
+  {
+   "answer": "Malpractice",
+   "tier": 3,
+   "aliases": [
+    "Malpractice insurance"
+   ]
+  },
+  {
+   "answer": "Errors and omissions",
+   "tier": 3,
+   "aliases": [
+    "E&O"
+   ]
+  },
+  {
+   "answer": "Workers compensation",
+   "aliases": [
+    "Workers comp",
+    "Workcover",
+    "Workers compensation insurance",
+    "Employers liability"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flood insurance",
+   "aliases": [
+    "Flood",
+    "Flood cover"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fire insurance",
+   "aliases": [
+    "Fire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Earthquake insurance",
+   "aliases": [
+    "Earthquake",
+    "Earthquake cover"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Storm insurance",
+   "tier": 3,
+   "aliases": [
+    "Storm"
+   ]
+  },
+  {
+   "answer": "Cyclone insurance",
+   "tier": 3
+  },
+  {
+   "answer": "Hurricane insurance",
+   "tier": 3
+  },
+  {
+   "answer": "Natural disaster",
+   "tier": 3,
+   "aliases": [
+    "Natural disaster insurance"
+   ]
+  },
+  {
+   "answer": "Bushfire insurance",
+   "tier": 3
+  },
+  {
+   "answer": "Theft insurance",
+   "aliases": [
+    "Theft",
+    "Burglary insurance",
+    "Burglary"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Total and permanent disability",
+   "aliases": [
+    "TPD",
+    "Total permanent disability",
+    "Disability insurance",
+    "Disability"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trauma insurance",
+   "aliases": [
+    "Trauma",
+    "Critical illness",
+    "Critical illness insurance",
+    "Recovery insurance"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mortgage insurance",
+   "aliases": [
+    "Lenders mortgage insurance",
+    "LMI",
+    "Mortgage protection",
+    "Mortgage protection insurance",
+    "Mortgage"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boat insurance",
+   "tier": 3,
+   "aliases": [
+    "Boat"
+   ]
+  },
+  {
+   "answer": "Marine insurance",
+   "tier": 3,
+   "aliases": [
+    "Marine"
+   ]
+  },
+  {
+   "answer": "Hull insurance",
+   "tier": 3
+  },
+  {
+   "answer": "Cargo insurance",
+   "tier": 3,
+   "aliases": [
+    "Cargo"
+   ]
+  },
+  {
+   "answer": "Motorcycle insurance",
+   "aliases": [
+    "Motorbike insurance",
+    "Motorcycle",
+    "Motorbike",
+    "Bike insurance",
+    "Bicycle insurance"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Caravan insurance",
+   "aliases": [
+    "Caravan",
+    "RV insurance"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Unemployment insurance",
+   "aliases": [
+    "Unemployment",
+    "Redundancy insurance"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Accident insurance",
+   "aliases": [
+    "Accident",
+    "Personal accident",
+    "Personal accident insurance",
+    "Sickness and accident"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Car hire insurance",
+   "aliases": [
+    "Rental car insurance",
+    "Rental car excess",
+    "Hire car excess",
+    "Excess insurance"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gap insurance",
+   "aliases": [
+    "Gap cover"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cyber insurance",
+   "aliases": [
+    "Cyber",
+    "Cyber liability"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crop insurance",
+   "tier": 3,
+   "aliases": [
+    "Crop"
+   ]
+  },
+  {
+   "answer": "Farm insurance",
+   "tier": 3,
+   "aliases": [
+    "Farm"
+   ]
+  },
+  {
+   "answer": "Livestock insurance",
+   "tier": 3,
+   "aliases": [
+    "Livestock"
+   ]
+  },
+  {
+   "answer": "Hail insurance",
+   "tier": 3,
+   "aliases": [
+    "Hail"
+   ]
+  },
+  {
+   "answer": "Wedding insurance",
+   "aliases": [
+    "Wedding",
+    "Event insurance",
+    "Event cancellation",
+    "Cancellation insurance"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Phone insurance",
+   "tier": 3,
+   "aliases": [
+    "Mobile phone insurance"
+   ]
+  },
+  {
+   "answer": "Gadget insurance",
+   "tier": 3
+  },
+  {
+   "answer": "Device insurance",
+   "tier": 3
+  },
+  {
+   "answer": "Extended warranty",
+   "tier": 3,
+   "aliases": [
+    "Warranty"
+   ]
+  },
+  {
+   "answer": "AppleCare",
+   "tier": 3
+  },
+  {
+   "answer": "Key person insurance",
+   "aliases": [
+    "Keyman insurance",
+    "Key person"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Directors and officers",
+   "aliases": [
+    "D&O",
+    "Directors and officers insurance"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Product liability",
+   "aliases": [
+    "Product liability insurance",
+    "Product recall insurance",
+    "Product recall"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Strata insurance",
+   "aliases": [
+    "Strata",
+    "Body corporate insurance",
+    "Condo insurance"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Long-term care",
+   "aliases": [
+    "Long term care insurance",
+    "Aged care insurance",
+    "Nursing home insurance",
+    "Care insurance"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Annuity",
+   "tier": 3,
+   "aliases": [
+    "Annuities"
+   ]
+  },
+  {
+   "answer": "Endowment",
+   "tier": 3,
+   "aliases": [
+    "Endowment policy"
+   ]
+  },
+  {
+   "answer": "Universal life",
+   "tier": 3
+  },
+  {
+   "answer": "Variable life",
+   "tier": 3
+  },
+  {
+   "answer": "Whole life policy",
+   "tier": 3
+  },
+  {
+   "answer": "Reinsurance",
+   "aliases": [
+    "Retrocession"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Credit insurance",
+   "tier": 3
+  },
+  {
+   "answer": "Trade credit insurance",
+   "tier": 3
+  },
+  {
+   "answer": "Consumer credit insurance",
+   "tier": 3
+  },
+  {
+   "answer": "Payment protection",
+   "tier": 3
+  },
+  {
+   "answer": "PPI",
+   "tier": 3
+  },
+  {
+   "answer": "Payment protection insurance",
+   "tier": 3,
+   "aliases": [
+    "Loan protection"
+   ]
+  },
+  {
+   "answer": "Credit card insurance",
+   "tier": 3
+  },
+  {
+   "answer": "Title insurance",
+   "aliases": [
+    "Title"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Legal expenses insurance",
+   "aliases": [
+    "Legal insurance",
+    "Legal cover"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sports insurance",
+   "aliases": [
+    "Ski insurance",
+    "Golf insurance",
+    "Snow sports cover"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fidelity insurance",
+   "tier": 3,
+   "aliases": [
+    "Fidelity bond",
+    "Fidelity guarantee"
+   ]
+  },
+  {
+   "answer": "Crime insurance",
+   "tier": 3
+  },
+  {
+   "answer": "Surety",
+   "tier": 3,
+   "aliases": [
+    "Surety bond"
+   ]
+  },
+  {
+   "answer": "Builders warranty",
+   "tier": 3,
+   "aliases": [
+    "Home warranty",
+    "Home building compensation"
+   ]
+  },
+  {
+   "answer": "Construction insurance",
+   "tier": 3
+  },
+  {
+   "answer": "Contract works",
+   "tier": 3,
+   "aliases": [
+    "Contractors all risk",
+    "Builders risk"
+   ]
+  },
+  {
+   "answer": "Aviation insurance",
+   "aliases": [
+    "Aviation",
+    "Aircraft insurance",
+    "Space insurance",
+    "Satellite insurance"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Terrorism insurance",
+   "tier": 3,
+   "aliases": [
+    "Terrorism"
+   ]
+  },
+  {
+   "answer": "Political risk",
+   "tier": 3,
+   "aliases": [
+    "Political risk insurance",
+    "War risk",
+    "War risk insurance"
+   ]
+  },
+  {
+   "answer": "Kidnap and ransom",
+   "tier": 3,
+   "aliases": [
+    "K&R",
+    "Kidnap insurance",
+    "Ransom insurance"
+   ]
+  },
+  {
+   "answer": "Environmental insurance",
+   "aliases": [
+    "Pollution insurance",
+    "Pollution liability"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Parametric insurance",
+   "aliases": [
+    "Catastrophe bond",
+    "Cat bond",
+    "Weather insurance",
+    "Rain insurance"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Medicare",
+   "aliases": [
+    "NHS",
+    "Social insurance",
+    "National insurance",
+    "Social security"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Public cover, paid through tax. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Self insurance",
+   "tier": 3
+  },
+  {
+   "answer": "Captive insurance",
+   "tier": 3,
+   "aliases": [
+    "Captive"
+   ]
+  },
+  {
+   "answer": "Mutual insurance",
+   "tier": 3
+  },
+  {
+   "answer": "Takaful",
+   "tier": 3
+  },
+  {
+   "answer": "Lloyd's",
+   "tier": 3,
+   "aliases": [
+    "Lloyd's of London"
+   ]
+  },
+  {
+   "answer": "Body part insurance",
+   "aliases": [
+    "Leg insurance",
+    "Voice insurance",
+    "Hand insurance",
+    "Celebrity body part insurance"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alien abduction insurance",
+   "aliases": [
+    "Abduction insurance",
+    "Ghost insurance",
+    "Zombie insurance"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pluvius insurance",
+   "aliases": [
+    "Pluvius",
+    "Hole in one insurance",
+    "Prize indemnity"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Respondentia",
+   "aliases": [
+    "General average",
+    "Jettison"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tontine",
+   "tier": 6,
+   "lore": "A pool where each member pays in and the last survivors share the lot. Named after Lorenzo de Tonti, banned in many places as a motive for murder."
+  },
+  {
+   "answer": "Bottomry",
+   "aliases": [
+    "Bottomry bond",
+    "Sea loan"
+   ],
+   "tier": 6,
+   "lore": "Ancient Greek merchants borrowed against their ship at sky-high interest. If the ship sank, the debt sank with it: insurance's ancestor."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Insurance",
+   "aliases": [
+    "Cover",
+    "A policy",
+    "Premium",
+    "Excess",
+    "Claim",
+    "Insurer",
+    "Underwriter",
+    "Broker",
+    "Allianz",
+    "AAMI",
+    "NRMA",
+    "Budget Direct",
+    "Suncorp",
+    "QBE",
+    "Medibank",
+    "Bupa",
+    "HCF",
+    "NIB",
+    "Youi",
+    "RACV",
+    "RACQ",
+    "GIO"
+   ],
+   "reason": "That is the insurer or the paperwork. Which kind of cover?"
+  }
+ ],
+ "section": "Insurance"
+}

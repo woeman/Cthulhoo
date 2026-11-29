@@ -1,0 +1,430 @@
+{
+ "id": "languages-maori-words",
+ "text": "Give a Māori word used in New Zealand English.",
+ "category": "language",
+ "flavor": "Kia ora from across the Tasman. The deep knows Tangaroa well; they share a neighbourhood.",
+ "rules": "Any word from te reo Māori that is used in everyday New Zealand English, with or without macrons.",
+ "answers": [
+  {
+   "answer": "Kia ora",
+   "tier": 1
+  },
+  {
+   "answer": "Haka",
+   "tier": 1
+  },
+  {
+   "answer": "Kiwi",
+   "tier": 1
+  },
+  {
+   "answer": "Aotearoa",
+   "tier": 1
+  },
+  {
+   "answer": "Hāngī",
+   "tier": 1
+  },
+  {
+   "answer": "Whānau",
+   "tier": 1
+  },
+  {
+   "answer": "Kai",
+   "tier": 2
+  },
+  {
+   "answer": "Marae",
+   "tier": 2
+  },
+  {
+   "answer": "Pākehā",
+   "tier": 2
+  },
+  {
+   "answer": "Mana",
+   "tier": 2
+  },
+  {
+   "answer": "Tapu",
+   "tier": 2
+  },
+  {
+   "answer": "Koha",
+   "tier": 2
+  },
+  {
+   "answer": "Aroha",
+   "tier": 2
+  },
+  {
+   "answer": "Waka",
+   "tier": 2
+  },
+  {
+   "answer": "Wairua",
+   "tier": 2
+  },
+  {
+   "answer": "Whare",
+   "tier": 2
+  },
+  {
+   "answer": "Puku",
+   "tier": 2
+  },
+  {
+   "answer": "Ka pai",
+   "tier": 2
+  },
+  {
+   "answer": "Kia kaha",
+   "tier": 2
+  },
+  {
+   "answer": "Haere mai",
+   "aliases": [
+    "Haere rā"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mōrena",
+   "tier": 2
+  },
+  {
+   "answer": "Tēnā koe",
+   "aliases": [
+    "Tēnā koutou"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tangi",
+   "aliases": [
+    "Tangihanga"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hui",
+   "tier": 2
+  },
+  {
+   "answer": "Iwi",
+   "tier": 2
+  },
+  {
+   "answer": "Hapū",
+   "tier": 2
+  },
+  {
+   "answer": "Tamariki",
+   "tier": 2
+  },
+  {
+   "answer": "Mokopuna",
+   "tier": 2
+  },
+  {
+   "answer": "Kaumātua",
+   "tier": 2
+  },
+  {
+   "answer": "Tikanga",
+   "tier": 2
+  },
+  {
+   "answer": "Kaitiaki",
+   "aliases": [
+    "Kaitiakitanga"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Manaakitanga",
+   "tier": 2
+  },
+  {
+   "answer": "Whakapapa",
+   "tier": 2
+  },
+  {
+   "answer": "Whenua",
+   "tier": 2
+  },
+  {
+   "answer": "Moana",
+   "tier": 2
+  },
+  {
+   "answer": "Maunga",
+   "tier": 2
+  },
+  {
+   "answer": "Awa",
+   "tier": 3
+  },
+  {
+   "answer": "Roto",
+   "tier": 3
+  },
+  {
+   "answer": "Puke",
+   "tier": 3
+  },
+  {
+   "answer": "Kūmara",
+   "tier": 3
+  },
+  {
+   "answer": "Pāua",
+   "tier": 3
+  },
+  {
+   "answer": "Kina",
+   "tier": 3
+  },
+  {
+   "answer": "Pipi",
+   "aliases": [
+    "Pipis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tuatua",
+   "tier": 3
+  },
+  {
+   "answer": "Tuna",
+   "tier": 3
+  },
+  {
+   "answer": "Kererū",
+   "tier": 3
+  },
+  {
+   "answer": "Tūī",
+   "tier": 3
+  },
+  {
+   "answer": "Kea",
+   "tier": 3
+  },
+  {
+   "answer": "Kākāpō",
+   "tier": 3
+  },
+  {
+   "answer": "Kākā",
+   "tier": 3
+  },
+  {
+   "answer": "Pūkeko",
+   "tier": 3
+  },
+  {
+   "answer": "Weka",
+   "tier": 3
+  },
+  {
+   "answer": "Moa",
+   "tier": 3
+  },
+  {
+   "answer": "Takahē",
+   "tier": 3
+  },
+  {
+   "answer": "Tuatara",
+   "tier": 3
+  },
+  {
+   "answer": "Pōhutukawa",
+   "tier": 3
+  },
+  {
+   "answer": "Kauri",
+   "tier": 3
+  },
+  {
+   "answer": "Rimu",
+   "tier": 3
+  },
+  {
+   "answer": "Tōtara",
+   "tier": 3
+  },
+  {
+   "answer": "Kōwhai",
+   "tier": 3
+  },
+  {
+   "answer": "Mānuka",
+   "tier": 3
+  },
+  {
+   "answer": "Harakeke",
+   "aliases": [
+    "Flax"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ponga",
+   "tier": 3
+  },
+  {
+   "answer": "Pounamu",
+   "aliases": [
+    "Greenstone"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Moko",
+   "aliases": [
+    "Tā moko",
+    "Moko kauae"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Poi",
+   "tier": 3
+  },
+  {
+   "answer": "Taonga",
+   "tier": 3
+  },
+  {
+   "answer": "Tiki",
+   "aliases": [
+    "Hei-tiki"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mere",
+   "tier": 3
+  },
+  {
+   "answer": "Taiaha",
+   "tier": 3
+  },
+  {
+   "answer": "Pā",
+   "tier": 3
+  },
+  {
+   "answer": "Wharenui",
+   "tier": 3
+  },
+  {
+   "answer": "Karakia",
+   "tier": 3
+  },
+  {
+   "answer": "Waiata",
+   "tier": 3
+  },
+  {
+   "answer": "Pōwhiri",
+   "tier": 3
+  },
+  {
+   "answer": "Hongi",
+   "tier": 3
+  },
+  {
+   "answer": "Kapa haka",
+   "tier": 3
+  },
+  {
+   "answer": "Rangatira",
+   "tier": 3
+  },
+  {
+   "answer": "Ariki",
+   "tier": 3
+  },
+  {
+   "answer": "Tohunga",
+   "tier": 3
+  },
+  {
+   "answer": "Taniwha",
+   "tier": 4
+  },
+  {
+   "answer": "Pūrākau",
+   "tier": 4
+  },
+  {
+   "answer": "Hīkoi",
+   "tier": 4
+  },
+  {
+   "answer": "Mahi",
+   "tier": 4
+  },
+  {
+   "answer": "Ako",
+   "tier": 4
+  },
+  {
+   "answer": "Kōrero",
+   "tier": 4
+  },
+  {
+   "answer": "Ngā mihi",
+   "tier": 4
+  },
+  {
+   "answer": "Puha",
+   "tier": 4
+  },
+  {
+   "answer": "Rewena",
+   "aliases": [
+    "Rēwena bread"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tangata whenua",
+   "tier": 4
+  },
+  {
+   "answer": "Kaupapa",
+   "tier": 4
+  },
+  {
+   "answer": "Wānanga",
+   "tier": 4
+  },
+  {
+   "answer": "Kōhanga reo",
+   "tier": 4
+  },
+  {
+   "answer": "Matariki",
+   "tier": 6,
+   "lore": "The Māori name for the Pleiades, whose rising in midwinter marks the Māori new year. Since 2022 it has been a public holiday in New Zealand."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "New Zealand",
+   "aliases": [
+    "NZ",
+    "Maori",
+    "Language",
+    "Word"
+   ],
+   "reason": "Which word? The deep wants the kupu."
+  }
+ ],
+ "section": "Our region"
+}

@@ -1,0 +1,1340 @@
+{
+ "id": "history-nobel-peace-laureates",
+ "text": "Name a winner of the Nobel Peace Prize.",
+ "category": "history",
+ "flavor": "A mistaken obituary called him a merchant of death, the story goes. So he endowed a prize for peace.",
+ "rules": "Any winner of the Nobel Peace Prize from 1901 to 2026, people and organisations alike. A surname is enough, and a shared one counts as the better-known winner; nominees who never won don't count.",
+ "answers": [
+  {
+   "answer": "Nelson Mandela",
+   "aliases": [
+    "Mandela",
+    "Madiba"
+   ],
+   "tier": 1,
+   "lore": "He shared the 1993 prize with F. W. de Klerk, the president who had freed him."
+  },
+  {
+   "answer": "Barack Obama",
+   "aliases": [
+    "Obama",
+    "President Obama"
+   ],
+   "tier": 1,
+   "lore": "Nominations for his 2009 prize closed less than two weeks after he took office."
+  },
+  {
+   "answer": "Malala Yousafzai",
+   "aliases": [
+    "Malala",
+    "Yousafzai"
+   ],
+   "tier": 1,
+   "lore": "The youngest laureate ever, aged 17 when she won in 2014."
+  },
+  {
+   "answer": "Martin Luther King Jr.",
+   "aliases": [
+    "Martin Luther King",
+    "Martin Luther King Junior",
+    "MLK",
+    "Dr King",
+    "Dr Martin Luther King",
+    "Luther King",
+    "MLK Jr",
+    "MLK Junior",
+    "King"
+   ],
+   "tier": 1,
+   "lore": "At 35, in 1964, he was the youngest peace laureate at the time."
+  },
+  {
+   "answer": "Mother Teresa",
+   "aliases": [
+    "Teresa",
+    "Saint Teresa of Calcutta",
+    "Mother Theresa",
+    "Mother Teresa of Calcutta",
+    "Saint Teresa",
+    "Agnes Gonxha Bojaxhiu",
+    "Saint Mother Teresa",
+    "Mother Teresa of Kolkata",
+    "Teresa of Calcutta",
+    "Teresa of Kolkata",
+    "Saint Teresa of Kolkata"
+   ],
+   "tier": 1,
+   "lore": "She asked for the winners' banquet to be cancelled and its cost given to the poor."
+  },
+  {
+   "answer": "Dalai Lama",
+   "aliases": [
+    "Tenzin Gyatso",
+    "14th Dalai Lama",
+    "Fourteenth Dalai Lama",
+    "His Holiness the Dalai Lama",
+    "Lhamo Thondup",
+    "Lhamo Dhondup",
+    "Dalai Lama XIV"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Desmond Tutu",
+   "aliases": [
+    "Tutu",
+    "Archbishop Tutu",
+    "Archbishop Desmond Tutu",
+    "Bishop Tutu",
+    "Bishop Desmond Tutu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jimmy Carter",
+   "aliases": [
+    "Carter",
+    "James Carter",
+    "President Carter"
+   ],
+   "tier": 2,
+   "lore": "He won in 2002, more than twenty years after leaving the White House."
+  },
+  {
+   "answer": "Al Gore",
+   "aliases": [
+    "Gore",
+    "Albert Gore"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mikhail Gorbachev",
+   "aliases": [
+    "Gorbachev",
+    "Gorby"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kofi Annan",
+   "aliases": [
+    "Annan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aung San Suu Kyi",
+   "aliases": [
+    "Suu Kyi",
+    "Daw Aung San Suu Kyi"
+   ],
+   "tier": 2,
+   "lore": "Under house arrest, she could not collect it. Her sons accepted it for her in 1991."
+  },
+  {
+   "answer": "Henry Kissinger",
+   "aliases": [
+    "Kissinger"
+   ],
+   "tier": 2,
+   "lore": "His co-laureate turned the prize down, saying there was not yet peace in Vietnam."
+  },
+  {
+   "answer": "Theodore Roosevelt",
+   "aliases": [
+    "Teddy Roosevelt",
+    "T. Roosevelt",
+    "Theodore 'Teddy' Roosevelt",
+    "Roosevelt"
+   ],
+   "tier": 2,
+   "lore": "The first American laureate, for helping to end the Russo-Japanese War in 1905."
+  },
+  {
+   "answer": "Woodrow Wilson",
+   "aliases": [
+    "Wilson",
+    "President Wilson",
+    "Thomas Woodrow Wilson"
+   ],
+   "tier": 2,
+   "lore": "Honoured for founding the League of Nations, which his own country never joined."
+  },
+  {
+   "answer": "Yasser Arafat",
+   "aliases": [
+    "Arafat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lech Wałęsa",
+   "aliases": [
+    "Wałęsa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Elie Wiesel",
+   "aliases": [
+    "Wiesel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "International Committee of the Red Cross",
+   "aliases": [
+    "Red Cross",
+    "ICRC",
+    "International Red Cross",
+    "CICR",
+    "Comité international de la Croix-Rouge",
+    "Croix-Rouge",
+    "International Red Cross Committee"
+   ],
+   "tier": 2,
+   "lore": "The only three-time winner: in 1917, 1944 and 1963."
+  },
+  {
+   "answer": "European Union",
+   "aliases": [
+    "EU"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "United Nations",
+   "aliases": [
+    "UN",
+    "United Nations Organization"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Amnesty International",
+   "aliases": [
+    "Amnesty"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Anwar Sadat",
+   "aliases": [
+    "Sadat",
+    "Anwar el-Sadat",
+    "Anwar al-Sadat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Menachem Begin",
+   "aliases": [
+    "Begin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shimon Peres",
+   "aliases": [
+    "Peres"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yitzhak Rabin",
+   "aliases": [
+    "Rabin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "F. W. de Klerk",
+   "aliases": [
+    "de Klerk",
+    "Frederik de Klerk",
+    "Frederik Willem de Klerk"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Willy Brandt",
+   "aliases": [
+    "Brandt"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Andrei Sakharov",
+   "aliases": [
+    "Sakharov"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Albert Schweitzer",
+   "aliases": [
+    "Schweitzer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Linus Pauling",
+   "aliases": [
+    "Pauling"
+   ],
+   "tier": 3,
+   "lore": "The only person to win two unshared Nobel Prizes: Chemistry in 1954 and Peace in 1962."
+  },
+  {
+   "answer": "Dag Hammarskjöld",
+   "aliases": [
+    "Hammarskjöld"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wangari Maathai",
+   "aliases": [
+    "Maathai"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Hume",
+   "aliases": [
+    "Hume"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "David Trimble",
+   "aliases": [
+    "Trimble"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Austen Chamberlain",
+   "aliases": [
+    "Sir Austen Chamberlain",
+    "Chamberlain"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "George C. Marshall",
+   "aliases": [
+    "George Marshall",
+    "Marshall",
+    "General Marshall"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lester B. Pearson",
+   "aliases": [
+    "Lester Pearson",
+    "Pearson",
+    "Mike Pearson"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fridtjof Nansen",
+   "aliases": [
+    "Nansen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Muhammad Yunus",
+   "aliases": [
+    "Yunus",
+    "Mohammad Yunus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Juan Manuel Santos",
+   "aliases": [
+    "Santos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Abiy Ahmed",
+   "aliases": [
+    "Abiy",
+    "Abiy Ahmed Ali"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Liu Xiaobo",
+   "aliases": [
+    "Liu"
+   ],
+   "tier": 3,
+   "lore": "In prison when he won in 2010, he was represented in Oslo by an empty chair."
+  },
+  {
+   "answer": "Rigoberta Menchú",
+   "aliases": [
+    "Menchú"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shirin Ebadi",
+   "aliases": [
+    "Ebadi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ellen Johnson Sirleaf",
+   "aliases": [
+    "Sirleaf",
+    "Johnson Sirleaf",
+    "Ellen Sirleaf"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nadia Murad",
+   "aliases": [
+    "Murad"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Henry Dunant",
+   "aliases": [
+    "Dunant",
+    "Jean-Henri Dunant",
+    "Henri Dunant"
+   ],
+   "tier": 3,
+   "lore": "Founder of the Red Cross and a winner of the first prize, in 1901, after years of poverty."
+  },
+  {
+   "answer": "María Corina Machado",
+   "aliases": [
+    "Machado",
+    "Corina Machado"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Médecins Sans Frontières",
+   "aliases": [
+    "Doctors Without Borders",
+    "MSF",
+    "Doctors Without Frontiers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "UNICEF",
+   "aliases": [
+    "United Nations Children's Fund",
+    "UN Children's Fund",
+    "United Nations International Children's Emergency Fund",
+    "UN International Children's Emergency Fund",
+    "United Nations Children's Emergency Fund",
+    "UN Children's Emergency Fund"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "UNHCR",
+   "aliases": [
+    "UN Refugee Agency",
+    "United Nations High Commissioner for Refugees",
+    "UN High Commissioner for Refugees",
+    "Office of the UN High Commissioner for Refugees",
+    "Office of the United Nations High Commissioner for Refugees",
+    "United Nations Refugee Agency",
+    "UN Refugees Agency"
+   ],
+   "tier": 3,
+   "lore": "The UN's refugee agency has won twice, in 1954 and 1981."
+  },
+  {
+   "answer": "World Food Programme",
+   "aliases": [
+    "World Food Program",
+    "WFP",
+    "UN World Food Programme",
+    "United Nations World Food Programme",
+    "United Nations World Food Program"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nihon Hidankyo",
+   "aliases": [
+    "Hidankyo",
+    "Japan Confederation of A- and H-Bomb Sufferers Organizations",
+    "Japan Confederation of A- and H-Bomb Sufferers Organisations",
+    "Hibakusha",
+    "Japan Confederation of A- and H-Bomb Sufferers",
+    "Japanese atomic bomb survivors"
+   ],
+   "tier": 3,
+   "lore": "A movement of survivors of Hiroshima and Nagasaki, honoured in 2024."
+  },
+  {
+   "answer": "Navi Pillay",
+   "aliases": [
+    "Pillay",
+    "Navanethem Pillay"
+   ],
+   "tier": 3,
+   "lore": "A former UN human rights chief, and the first non-white woman to sit on South Africa's High Court."
+  },
+  {
+   "answer": "Kailash Satyarthi",
+   "aliases": [
+    "Satyarthi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mohamed ElBaradei",
+   "aliases": [
+    "ElBaradei",
+    "Baradei",
+    "Mohamed Mostafa ElBaradei"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Leymah Gbowee",
+   "aliases": [
+    "Gbowee"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tawakkol Karman",
+   "aliases": [
+    "Karman",
+    "Tawakel Karman"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Denis Mukwege",
+   "aliases": [
+    "Mukwege"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Maria Ressa",
+   "aliases": [
+    "Ressa"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dmitry Muratov",
+   "aliases": [
+    "Muratov",
+    "Dmitri Muratov"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Narges Mohammadi",
+   "aliases": [
+    "Mohammadi"
+   ],
+   "tier": 4,
+   "lore": "In prison in Iran when she won in 2023. Her teenage twins accepted it for her in Oslo."
+  },
+  {
+   "answer": "Jody Williams",
+   "tier": 4
+  },
+  {
+   "answer": "Betty Williams",
+   "aliases": [
+    "Williams"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mairead Corrigan",
+   "aliases": [
+    "Mairead Maguire",
+    "Mairead Corrigan Maguire",
+    "Corrigan",
+    "Maguire"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Joseph Rotblat",
+   "aliases": [
+    "Rotblat",
+    "Sir Joseph Rotblat"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "José Ramos-Horta",
+   "aliases": [
+    "Ramos-Horta",
+    "Horta"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kim Dae-jung",
+   "aliases": [
+    "Kim",
+    "DJ"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Martti Ahtisaari",
+   "aliases": [
+    "Ahtisaari"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Óscar Arias",
+   "aliases": [
+    "Arias",
+    "Oscar Arias Sánchez"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Alva Myrdal",
+   "aliases": [
+    "Myrdal"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Seán MacBride",
+   "aliases": [
+    "MacBride"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Eisaku Satō",
+   "aliases": [
+    "Satō"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lê Đức Thọ",
+   "tier": 4,
+   "lore": "The only person ever to decline the Peace Prize."
+  },
+  {
+   "answer": "Norman Borlaug",
+   "aliases": [
+    "Borlaug"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "René Cassin",
+   "aliases": [
+    "Cassin"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Albert Lutuli",
+   "aliases": [
+    "Luthuli",
+    "Albert Luthuli",
+    "Lutuli",
+    "Chief Albert Luthuli"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Philip Noel-Baker",
+   "aliases": [
+    "Noel-Baker"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ralph Bunche",
+   "aliases": [
+    "Bunche"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cordell Hull",
+   "aliases": [
+    "Hull"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Carl von Ossietzky",
+   "aliases": [
+    "Ossietzky",
+    "von Ossietzky"
+   ],
+   "tier": 4,
+   "lore": "He won while a prisoner of the Nazis. Hitler then banned Germans from accepting any Nobel Prize."
+  },
+  {
+   "answer": "Arthur Henderson",
+   "aliases": [
+    "Henderson"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Norman Angell",
+   "aliases": [
+    "Sir Norman Angell",
+    "Angell"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jane Addams",
+   "aliases": [
+    "Addams"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Frank B. Kellogg",
+   "aliases": [
+    "Frank Kellogg",
+    "Kellogg"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Aristide Briand",
+   "aliases": [
+    "Briand"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gustav Stresemann",
+   "aliases": [
+    "Stresemann"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Charles G. Dawes",
+   "aliases": [
+    "Charles Dawes",
+    "Dawes"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Elihu Root",
+   "aliases": [
+    "Root"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bertha von Suttner",
+   "aliases": [
+    "Suttner",
+    "von Suttner"
+   ],
+   "tier": 4,
+   "lore": "She was briefly Alfred Nobel's secretary, and is said to have inspired the Peace Prize."
+  },
+  {
+   "answer": "International Atomic Energy Agency",
+   "aliases": [
+    "IAEA"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Intergovernmental Panel on Climate Change",
+   "aliases": [
+    "IPCC",
+    "International Panel on Climate Change",
+    "UN climate panel",
+    "UN Intergovernmental Panel on Climate Change"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Grameen Bank",
+   "aliases": [
+    "Grameen"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "International Campaign to Abolish Nuclear Weapons",
+   "aliases": [
+    "ICAN"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "International Campaign to Ban Landmines",
+   "aliases": [
+    "ICBL"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Organisation for the Prohibition of Chemical Weapons",
+   "aliases": [
+    "OPCW",
+    "Organization for the Prohibition of Chemical Weapons"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tunisian National Dialogue Quartet",
+   "aliases": [
+    "National Dialogue Quartet",
+    "Tunisian Quartet",
+    "Tunisian Dialogue Quartet",
+    "National Dialogue Quartet of Tunisia",
+    "Tunisian National Dialogue"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "UN Peacekeeping Forces",
+   "aliases": [
+    "UN Peacekeepers",
+    "United Nations Peacekeeping Forces",
+    "Blue Helmets",
+    "UN Peacekeeping",
+    "Peacekeepers",
+    "United Nations peacekeepers"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "International Labour Organization",
+   "aliases": [
+    "ILO",
+    "International Labour Organisation",
+    "International Labor Organization",
+    "International Labour Office"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Quakers",
+   "aliases": [
+    "Friends Service Council",
+    "American Friends Service Committee",
+    "AFSC",
+    "Religious Society of Friends",
+    "Society of Friends",
+    "Quaker"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Memorial",
+   "aliases": [
+    "Memorial International",
+    "Memorial Society",
+    "Memorial Human Rights Centre",
+    "Memorial Human Rights Center",
+    "Memorial Human Rights Defence Centre"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pugwash Conferences",
+   "aliases": [
+    "Pugwash Conferences on Science and World Affairs",
+    "Pugwash"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Carlos Belo",
+   "aliases": [
+    "Carlos Filipe Ximenes Belo",
+    "Bishop Belo",
+    "Belo",
+    "Ximenes Belo"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ales Bialiatski",
+   "aliases": [
+    "Bialiatski",
+    "Ales Byalyatski",
+    "Ales Bialiatsky"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Adolfo Pérez Esquivel",
+   "aliases": [
+    "Pérez Esquivel",
+    "Esquivel"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Alfonso García Robles",
+   "aliases": [
+    "García Robles"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Georges Pire",
+   "aliases": [
+    "Dominique Pire",
+    "Father Pire",
+    "Pire"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Léon Jouhaux",
+   "aliases": [
+    "Jouhaux"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "John Boyd Orr",
+   "aliases": [
+    "Boyd Orr",
+    "Lord Boyd Orr",
+    "Orr"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Emily Greene Balch",
+   "aliases": [
+    "Emily Balch",
+    "Balch"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "John Mott",
+   "aliases": [
+    "John R. Mott",
+    "Mott"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Robert Cecil",
+   "aliases": [
+    "Lord Cecil",
+    "Viscount Cecil",
+    "Viscount Cecil of Chelwood",
+    "Cecil"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nicholas Murray Butler",
+   "aliases": [
+    "Murray Butler",
+    "Butler"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nathan Söderblom",
+   "aliases": [
+    "Söderblom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ferdinand Buisson",
+   "aliases": [
+    "Buisson"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hjalmar Branting",
+   "aliases": [
+    "Branting"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Christian Lange",
+   "aliases": [
+    "Christian Lous Lange",
+    "Lange"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Léon Bourgeois",
+   "aliases": [
+    "Bourgeois"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Henri La Fontaine",
+   "aliases": [
+    "La Fontaine"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tobias Asser",
+   "aliases": [
+    "Asser"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Alfred Fried",
+   "aliases": [
+    "Alfred Hermann Fried",
+    "Fried"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Auguste Beernaert",
+   "aliases": [
+    "Beernaert"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Paul d'Estournelles de Constant",
+   "aliases": [
+    "d'Estournelles de Constant",
+    "d'Estournelles",
+    "Paul Henri d'Estournelles de Constant",
+    "Estournelles de Constant"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Klas Pontus Arnoldson",
+   "aliases": [
+    "Arnoldson",
+    "K. P. Arnoldson"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fredrik Bajer",
+   "aliases": [
+    "Bajer"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ernesto Teodoro Moneta",
+   "aliases": [
+    "Moneta",
+    "Ernesto Moneta"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Louis Renault",
+   "aliases": [
+    "Renault"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Randal Cremer",
+   "aliases": [
+    "William Randal Cremer",
+    "Cremer"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Élie Ducommun",
+   "aliases": [
+    "Ducommun"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Charles Albert Gobat",
+   "aliases": [
+    "Albert Gobat",
+    "Gobat"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Frédéric Passy",
+   "aliases": [
+    "Passy"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Center for Civil Liberties",
+   "aliases": [
+    "Centre for Civil Liberties",
+    "CCL",
+    "Ukrainian Center for Civil Liberties",
+    "Ukrainian Centre for Civil Liberties"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "League of Red Cross Societies",
+   "aliases": [
+    "IFRC",
+    "International Federation of Red Cross and Red Crescent Societies",
+    "Red Crescent",
+    "League of Red Cross and Red Crescent Societies",
+    "International Federation of Red Cross",
+    "International Federation of Red Cross Societies",
+    "League of Red Cross",
+    "League of the Red Cross",
+    "Red Cross and Red Crescent"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "International Physicians for the Prevention of Nuclear War",
+   "aliases": [
+    "IPPNW",
+    "Physicians for the Prevention of Nuclear War"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Institute of International Law",
+   "aliases": [
+    "Institut de Droit International"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "International Peace Bureau",
+   "aliases": [
+    "Permanent International Peace Bureau",
+    "IPB",
+    "Bureau International de la Paix",
+    "Bureau International Permanent de la Paix"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ludwig Quidde",
+   "aliases": [
+    "Quidde"
+   ],
+   "tier": 6,
+   "lore": "His 1894 study of Caligula was read as a mocking portrait of Kaiser Wilhelm II. It wrecked his academic career."
+  },
+  {
+   "answer": "Carlos Saavedra Lamas",
+   "aliases": [
+    "Saavedra Lamas"
+   ],
+   "tier": 6,
+   "lore": "Latin America's first laureate, honoured in 1936 for helping to end the Chaco War."
+  },
+  {
+   "answer": "Nansen International Office for Refugees",
+   "aliases": [
+    "Nansen Office",
+    "Nansen International Office",
+    "Nansen Office for Refugees",
+    "Nansen Refugee Office",
+    "Nansen International Refugee Office"
+   ],
+   "tier": 6,
+   "lore": "It carried on Fridtjof Nansen's passports for stateless refugees. Stravinsky and Chagall both travelled on them."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Mahatma Gandhi",
+   "aliases": [
+    "Gandhi",
+    "Mohandas Gandhi",
+    "Mahatma",
+    "Mohandas Karamchand Gandhi",
+    "Ghandi",
+    "Mahatma Ghandi",
+    "Bapu"
+   ],
+   "reason": "Never a winner: an omission the Nobel Committee has since publicly regretted."
+  },
+  {
+   "answer": "Greta Thunberg",
+   "aliases": [
+    "Thunberg",
+    "Donald Trump",
+    "Trump",
+    "Volodymyr Zelenskyy",
+    "Zelenskyy",
+    "Zelensky",
+    "Eleanor Roosevelt",
+    "Greta"
+   ],
+   "reason": "Nominated, but never a winner."
+  },
+  {
+   "answer": "Franklin D. Roosevelt",
+   "aliases": [
+    "FDR",
+    "Franklin Roosevelt",
+    "Franklin Delano Roosevelt"
+   ],
+   "reason": "Not Franklin. The Roosevelt who won was Theodore."
+  },
+  {
+   "answer": "Neville Chamberlain",
+   "reason": "Not Neville, though the family did win one."
+  },
+  {
+   "answer": "Gunnar Myrdal",
+   "reason": "His Nobel was for economics. His wife's was the peace prize."
+  },
+  {
+   "answer": "Aung San",
+   "reason": "Her father, the general. She was the one who won."
+  },
+  {
+   "answer": "Martin Luther",
+   "reason": "The reformer died centuries before the prize. Add King."
+  },
+  {
+   "answer": "Winston Churchill",
+   "aliases": [
+    "Churchill"
+   ],
+   "reason": "He did win a Nobel Prize, but for Literature, in 1953."
+  },
+  {
+   "answer": "Marie Curie",
+   "aliases": [
+    "Curie"
+   ],
+   "reason": "She won two Nobel Prizes, for Physics and Chemistry, but not for peace."
+  },
+  {
+   "answer": "Albert Einstein",
+   "aliases": [
+    "Einstein"
+   ],
+   "reason": "His Nobel was for Physics."
+  },
+  {
+   "answer": "Alfred Nobel",
+   "aliases": [
+    "Nobel"
+   ],
+   "reason": "He founded the prizes, but never won one."
+  },
+  {
+   "answer": "Bono",
+   "aliases": [
+    "Bob Geldof",
+    "Geldof",
+    "John Lennon",
+    "Princess Diana",
+    "Diana",
+    "Pope Francis",
+    "Pope John Paul II",
+    "Václav Havel",
+    "Havel",
+    "Oskar Schindler",
+    "Raoul Wallenberg",
+    "Ronald Reagan",
+    "Tony Blair",
+    "Bill Clinton",
+    "George Mitchell",
+    "Gerry Adams",
+    "Steve Biko",
+    "Clinton",
+    "Blair",
+    "Reagan",
+    "Biko",
+    "Schindler",
+    "Wallenberg",
+    "Lennon",
+    "John Paul II",
+    "Pope John Paul",
+    "Pope Benedict XVI",
+    "Pope Leo XIV",
+    "Angela Merkel",
+    "Merkel",
+    "Alexei Navalny",
+    "Navalny",
+    "Ban Ki-moon",
+    "Rosa Parks",
+    "Florence Nightingale"
+   ],
+   "reason": "Never a winner of the Peace Prize."
+  },
+  {
+   "answer": "World Health Organization",
+   "aliases": [
+    "WHO",
+    "World Health Organisation",
+    "Greenpeace",
+    "Oxfam",
+    "NATO",
+    "Save the Children",
+    "UNRWA",
+    "International Criminal Court",
+    "UNESCO",
+    "WWF",
+    "League of Nations",
+    "World Bank"
+   ],
+   "reason": "Never a winner of the Peace Prize."
+  },
+  {
+   "answer": "Rabindranath Tagore",
+   "aliases": [
+    "Tagore"
+   ],
+   "reason": "His Nobel was for Literature, in 1913."
+  },
+  {
+   "answer": "Aleksandr Solzhenitsyn",
+   "aliases": [
+    "Solzhenitsyn",
+    "Alexander Solzhenitsyn"
+   ],
+   "reason": "His Nobel was for Literature, in 1970."
+  }
+ ],
+ "section": "World"
+}

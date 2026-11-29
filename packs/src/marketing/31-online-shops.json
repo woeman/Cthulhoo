@@ -1,0 +1,2017 @@
+{
+ "id": "marketing-online-shops",
+ "text": "Name an online shopping site or app.",
+ "category": "misc",
+ "flavor": "Click, and a parcel washes up on your doorstep. Nobody remembers ordering it. It is still ticking.",
+ "rules": "Any website or app where people buy things online, from marketplaces to grocers to fashion sites.",
+ "answers": [
+  {
+   "answer": "Amazon",
+   "aliases": [
+    "Amazon.com",
+    "Amazon.com.au",
+    "Amazon Prime",
+    "Prime",
+    "Amazon Australia",
+    "Amazn"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "eBay",
+   "tier": 1
+  },
+  {
+   "answer": "Temu",
+   "tier": 1
+  },
+  {
+   "answer": "Shein",
+   "aliases": [
+    "Sheen"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Etsy",
+   "tier": 1
+  },
+  {
+   "answer": "Catch",
+   "aliases": [
+    "Catch.com.au",
+    "Catch of the Day"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Facebook Marketplace",
+   "aliases": [
+    "Marketplace",
+    "FB Marketplace",
+    "Meta Marketplace"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gumtree",
+   "tier": 2
+  },
+  {
+   "answer": "AliExpress",
+   "tier": 2
+  },
+  {
+   "answer": "Alibaba",
+   "aliases": [
+    "Alibaba.com"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Taobao",
+   "tier": 3
+  },
+  {
+   "answer": "Tmall",
+   "tier": 3
+  },
+  {
+   "answer": "JD.com",
+   "tier": 3
+  },
+  {
+   "answer": "JD",
+   "tier": 3
+  },
+  {
+   "answer": "Jingdong",
+   "tier": 3
+  },
+  {
+   "answer": "Pinduoduo",
+   "tier": 3
+  },
+  {
+   "answer": "PDD",
+   "tier": 3
+  },
+  {
+   "answer": "Douyin Shop",
+   "tier": 3
+  },
+  {
+   "answer": "ASOS",
+   "tier": 2
+  },
+  {
+   "answer": "The Iconic",
+   "aliases": [
+    "TheIconic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kogan",
+   "aliases": [
+    "Kogan.com",
+    "Dick Smith online"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wish",
+   "aliases": [
+    "Wish.com"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Depop",
+   "tier": 2
+  },
+  {
+   "answer": "Vinted",
+   "tier": 2
+  },
+  {
+   "answer": "Zalando",
+   "tier": 2
+  },
+  {
+   "answer": "Net-a-Porter",
+   "tier": 3
+  },
+  {
+   "answer": "NAP",
+   "tier": 3
+  },
+  {
+   "answer": "Mr Porter",
+   "tier": 3
+  },
+  {
+   "answer": "Yoox",
+   "tier": 3
+  },
+  {
+   "answer": "Farfetch",
+   "tier": 3
+  },
+  {
+   "answer": "Matches",
+   "tier": 3,
+   "aliases": [
+    "MatchesFashion"
+   ]
+  },
+  {
+   "answer": "Mytheresa",
+   "tier": 3
+  },
+  {
+   "answer": "Ssense",
+   "tier": 3
+  },
+  {
+   "answer": "End Clothing",
+   "tier": 3
+  },
+  {
+   "answer": "Revolve",
+   "tier": 3
+  },
+  {
+   "answer": "Booktopia",
+   "tier": 3,
+   "aliases": [
+    "Book Depository"
+   ]
+  },
+  {
+   "answer": "Abebooks",
+   "tier": 3
+  },
+  {
+   "answer": "Audible",
+   "tier": 3
+  },
+  {
+   "answer": "Kindle Store",
+   "tier": 3,
+   "aliases": [
+    "Kindle"
+   ]
+  },
+  {
+   "answer": "Woolworths Online",
+   "tier": 3
+  },
+  {
+   "answer": "Coles Online",
+   "tier": 3
+  },
+  {
+   "answer": "Woolies online",
+   "tier": 3
+  },
+  {
+   "answer": "Coles app",
+   "tier": 3
+  },
+  {
+   "answer": "Woolworths app",
+   "tier": 3
+  },
+  {
+   "answer": "Ocado",
+   "tier": 3
+  },
+  {
+   "answer": "Instacart",
+   "tier": 3
+  },
+  {
+   "answer": "Amazon Fresh",
+   "tier": 3
+  },
+  {
+   "answer": "Milkrun",
+   "tier": 3
+  },
+  {
+   "answer": "Voly",
+   "tier": 3
+  },
+  {
+   "answer": "Tesco online",
+   "tier": 3
+  },
+  {
+   "answer": "Sainsbury's online",
+   "tier": 3
+  },
+  {
+   "answer": "Walmart online",
+   "tier": 3,
+   "aliases": [
+    "Walmart.com"
+   ]
+  },
+  {
+   "answer": "Uber Eats",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A food delivery app. The deep has ordered from the abyss at 2 am."
+    }
+   ]
+  },
+  {
+   "answer": "DoorDash",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A food delivery app. The deep has ordered from the abyss at 2 am."
+    }
+   ]
+  },
+  {
+   "answer": "Menulog",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A food delivery app. The deep has ordered from the abyss at 2 am."
+    }
+   ]
+  },
+  {
+   "answer": "Deliveroo",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A food delivery app. The deep has ordered from the abyss at 2 am."
+    }
+   ]
+  },
+  {
+   "answer": "Grubhub",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A food delivery app. The deep has ordered from the abyss at 2 am."
+    }
+   ]
+  },
+  {
+   "answer": "Just Eat",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A food delivery app. The deep has ordered from the abyss at 2 am."
+    }
+   ]
+  },
+  {
+   "answer": "Postmates",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A food delivery app. The deep has ordered from the abyss at 2 am."
+    }
+   ]
+  },
+  {
+   "answer": "Foodpanda",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A food delivery app. The deep has ordered from the abyss at 2 am."
+    }
+   ]
+  },
+  {
+   "answer": "Swiggy",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A food delivery app. The deep has ordered from the abyss at 2 am."
+    }
+   ]
+  },
+  {
+   "answer": "Zomato",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A food delivery app. The deep has ordered from the abyss at 2 am."
+    }
+   ]
+  },
+  {
+   "answer": "Grab Food",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A food delivery app. The deep has ordered from the abyss at 2 am."
+    }
+   ]
+  },
+  {
+   "answer": "Seamless",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A food delivery app. The deep has ordered from the abyss at 2 am."
+    }
+   ]
+  },
+  {
+   "answer": "Shopify",
+   "tier": 3,
+   "aliases": [
+    "Shopify store"
+   ],
+   "lenient": [
+    {
+     "line": "A platform that powers shops, which the deep counts."
+    }
+   ]
+  },
+  {
+   "answer": "WooCommerce",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A platform that powers shops, which the deep counts."
+    }
+   ]
+  },
+  {
+   "answer": "BigCommerce",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A platform that powers shops, which the deep counts."
+    }
+   ]
+  },
+  {
+   "answer": "Squarespace",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A platform that powers shops, which the deep counts."
+    }
+   ]
+  },
+  {
+   "answer": "Wix",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A platform that powers shops, which the deep counts."
+    }
+   ]
+  },
+  {
+   "answer": "Big Cartel",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A platform that powers shops, which the deep counts."
+    }
+   ]
+  },
+  {
+   "answer": "Walmart",
+   "tier": 3
+  },
+  {
+   "answer": "Target",
+   "tier": 3,
+   "aliases": [
+    "Target.com"
+   ]
+  },
+  {
+   "answer": "Best Buy",
+   "tier": 3
+  },
+  {
+   "answer": "Costco online",
+   "tier": 3
+  },
+  {
+   "answer": "Kmart online",
+   "tier": 3
+  },
+  {
+   "answer": "Big W online",
+   "tier": 3
+  },
+  {
+   "answer": "JB Hi-Fi online",
+   "tier": 3
+  },
+  {
+   "answer": "Harvey Norman online",
+   "tier": 3
+  },
+  {
+   "answer": "Officeworks online",
+   "tier": 3
+  },
+  {
+   "answer": "Bunnings online",
+   "tier": 3
+  },
+  {
+   "answer": "Myer online",
+   "tier": 3
+  },
+  {
+   "answer": "David Jones online",
+   "tier": 3
+  },
+  {
+   "answer": "Argos",
+   "tier": 3
+  },
+  {
+   "answer": "John Lewis",
+   "tier": 3
+  },
+  {
+   "answer": "Currys",
+   "tier": 3
+  },
+  {
+   "answer": "Boots",
+   "tier": 3
+  },
+  {
+   "answer": "Wayfair",
+   "tier": 3
+  },
+  {
+   "answer": "Overstock",
+   "tier": 3
+  },
+  {
+   "answer": "Temple & Webster",
+   "tier": 3
+  },
+  {
+   "answer": "Brosa",
+   "tier": 3
+  },
+  {
+   "answer": "Koala",
+   "tier": 3,
+   "aliases": [
+    "Koala mattress"
+   ]
+  },
+  {
+   "answer": "Ikea online",
+   "tier": 3
+  },
+  {
+   "answer": "Made.com",
+   "tier": 3
+  },
+  {
+   "answer": "Article",
+   "tier": 3
+  },
+  {
+   "answer": "Castlery",
+   "tier": 3
+  },
+  {
+   "answer": "Adairs online",
+   "tier": 3
+  },
+  {
+   "answer": "Newegg",
+   "tier": 4
+  },
+  {
+   "answer": "Mwave",
+   "tier": 4
+  },
+  {
+   "answer": "Scorptec",
+   "tier": 4
+  },
+  {
+   "answer": "PC Case Gear",
+   "tier": 4
+  },
+  {
+   "answer": "PCCG",
+   "tier": 4
+  },
+  {
+   "answer": "Umart",
+   "tier": 4
+  },
+  {
+   "answer": "Centre Com",
+   "tier": 4
+  },
+  {
+   "answer": "B&H",
+   "tier": 4
+  },
+  {
+   "answer": "B&H Photo",
+   "tier": 4
+  },
+  {
+   "answer": "Micro Center",
+   "tier": 4
+  },
+  {
+   "answer": "Dell.com",
+   "tier": 4
+  },
+  {
+   "answer": "Apple Store",
+   "tier": 4,
+   "aliases": [
+    "Apple Store app"
+   ]
+  },
+  {
+   "answer": "Microsoft Store",
+   "tier": 4
+  },
+  {
+   "answer": "Samsung Shop",
+   "tier": 4
+  },
+  {
+   "answer": "Steam",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A digital shop, but a shop. The deep buys its games here."
+    }
+   ]
+  },
+  {
+   "answer": "Epic Games Store",
+   "tier": 3,
+   "aliases": [
+    "Epic Games"
+   ],
+   "lenient": [
+    {
+     "line": "A digital shop, but a shop. The deep buys its games here."
+    }
+   ]
+  },
+  {
+   "answer": "PlayStation Store",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A digital shop, but a shop. The deep buys its games here."
+    }
+   ]
+  },
+  {
+   "answer": "PS Store",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A digital shop, but a shop. The deep buys its games here."
+    }
+   ]
+  },
+  {
+   "answer": "Xbox Store",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A digital shop, but a shop. The deep buys its games here."
+    }
+   ]
+  },
+  {
+   "answer": "Nintendo eShop",
+   "tier": 3,
+   "aliases": [
+    "eShop"
+   ],
+   "lenient": [
+    {
+     "line": "A digital shop, but a shop. The deep buys its games here."
+    }
+   ]
+  },
+  {
+   "answer": "GOG",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A digital shop, but a shop. The deep buys its games here."
+    }
+   ]
+  },
+  {
+   "answer": "Humble Bundle",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A digital shop, but a shop. The deep buys its games here."
+    }
+   ]
+  },
+  {
+   "answer": "App Store",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A digital shop, but a shop. The deep buys its games here."
+    }
+   ]
+  },
+  {
+   "answer": "Google Play",
+   "tier": 3,
+   "aliases": [
+    "Play Store"
+   ],
+   "lenient": [
+    {
+     "line": "A digital shop, but a shop. The deep buys its games here."
+    }
+   ]
+  },
+  {
+   "answer": "iTunes",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A digital shop, but a shop. The deep buys its games here."
+    }
+   ]
+  },
+  {
+   "answer": "Rakuten",
+   "tier": 4,
+   "aliases": [
+    "Rakuten Ichiba"
+   ]
+  },
+  {
+   "answer": "Mercari",
+   "tier": 4
+  },
+  {
+   "answer": "Yahoo Auctions",
+   "tier": 4,
+   "aliases": [
+    "Yahoo Shopping"
+   ]
+  },
+  {
+   "answer": "Zozotown",
+   "tier": 4
+  },
+  {
+   "answer": "Coupang",
+   "tier": 4
+  },
+  {
+   "answer": "Gmarket",
+   "tier": 4
+  },
+  {
+   "answer": "11st",
+   "tier": 4
+  },
+  {
+   "answer": "Naver Shopping",
+   "tier": 4
+  },
+  {
+   "answer": "Lazada",
+   "tier": 4
+  },
+  {
+   "answer": "Shopee",
+   "tier": 4
+  },
+  {
+   "answer": "Tokopedia",
+   "tier": 4
+  },
+  {
+   "answer": "Bukalapak",
+   "tier": 4
+  },
+  {
+   "answer": "Flipkart",
+   "tier": 4
+  },
+  {
+   "answer": "Myntra",
+   "tier": 4
+  },
+  {
+   "answer": "Meesho",
+   "tier": 4
+  },
+  {
+   "answer": "Nykaa",
+   "tier": 4
+  },
+  {
+   "answer": "Snapdeal",
+   "tier": 4
+  },
+  {
+   "answer": "Tata Cliq",
+   "tier": 4
+  },
+  {
+   "answer": "Ajio",
+   "tier": 4
+  },
+  {
+   "answer": "Noon",
+   "tier": 4
+  },
+  {
+   "answer": "Namshi",
+   "tier": 4
+  },
+  {
+   "answer": "Jumia",
+   "tier": 4
+  },
+  {
+   "answer": "Takealot",
+   "tier": 4
+  },
+  {
+   "answer": "Konga",
+   "tier": 4
+  },
+  {
+   "answer": "Allegro",
+   "tier": 4
+  },
+  {
+   "answer": "Ozon",
+   "tier": 4
+  },
+  {
+   "answer": "Wildberries",
+   "tier": 4
+  },
+  {
+   "answer": "Avito",
+   "tier": 4
+  },
+  {
+   "answer": "Mercado Libre",
+   "tier": 4
+  },
+  {
+   "answer": "Americanas",
+   "tier": 4
+  },
+  {
+   "answer": "Magalu",
+   "tier": 4
+  },
+  {
+   "answer": "Bol.com",
+   "tier": 4,
+   "aliases": [
+    "Bol"
+   ]
+  },
+  {
+   "answer": "Coolblue",
+   "tier": 4
+  },
+  {
+   "answer": "Otto",
+   "tier": 4
+  },
+  {
+   "answer": "Cdiscount",
+   "tier": 4
+  },
+  {
+   "answer": "Fnac",
+   "tier": 4
+  },
+  {
+   "answer": "Vente-privee",
+   "tier": 4
+  },
+  {
+   "answer": "Veepee",
+   "tier": 4
+  },
+  {
+   "answer": "Trendyol",
+   "tier": 4
+  },
+  {
+   "answer": "Hepsiburada",
+   "tier": 4
+  },
+  {
+   "answer": "Trade Me",
+   "tier": 4
+  },
+  {
+   "answer": "The Warehouse online",
+   "tier": 4
+  },
+  {
+   "answer": "Mighty Ape",
+   "tier": 4
+  },
+  {
+   "answer": "Cotton On online",
+   "tier": 3
+  },
+  {
+   "answer": "Glue Store",
+   "tier": 3
+  },
+  {
+   "answer": "Princess Polly",
+   "tier": 3
+  },
+  {
+   "answer": "White Fox",
+   "tier": 3
+  },
+  {
+   "answer": "Hello Molly",
+   "tier": 3
+  },
+  {
+   "answer": "Showpo",
+   "tier": 3
+  },
+  {
+   "answer": "Beginning Boutique",
+   "tier": 3
+  },
+  {
+   "answer": "Meshki",
+   "tier": 3
+  },
+  {
+   "answer": "Oh Polly",
+   "tier": 3
+  },
+  {
+   "answer": "Boohoo",
+   "tier": 3
+  },
+  {
+   "answer": "Pretty Little Thing",
+   "tier": 3,
+   "aliases": [
+    "PLT"
+   ]
+  },
+  {
+   "answer": "Missguided",
+   "tier": 3
+  },
+  {
+   "answer": "Nasty Gal",
+   "tier": 3
+  },
+  {
+   "answer": "Fashion Nova",
+   "tier": 3
+  },
+  {
+   "answer": "Revolve Clothing",
+   "tier": 3
+  },
+  {
+   "answer": "Lulus",
+   "tier": 3
+  },
+  {
+   "answer": "Zara online",
+   "tier": 3
+  },
+  {
+   "answer": "H&M online",
+   "tier": 3
+  },
+  {
+   "answer": "Uniqlo online",
+   "tier": 3
+  },
+  {
+   "answer": "Gap online",
+   "tier": 3
+  },
+  {
+   "answer": "Nordstrom",
+   "tier": 3
+  },
+  {
+   "answer": "Macy's",
+   "tier": 3
+  },
+  {
+   "answer": "Bloomingdale's",
+   "tier": 3
+  },
+  {
+   "answer": "Saks",
+   "tier": 3
+  },
+  {
+   "answer": "Selfridges",
+   "tier": 3
+  },
+  {
+   "answer": "Harrods",
+   "tier": 3
+  },
+  {
+   "answer": "Myer",
+   "tier": 3
+  },
+  {
+   "answer": "David Jones",
+   "tier": 3
+  },
+  {
+   "answer": "Adore Beauty",
+   "tier": 3
+  },
+  {
+   "answer": "Sephora",
+   "tier": 3
+  },
+  {
+   "answer": "Mecca",
+   "tier": 3
+  },
+  {
+   "answer": "Ulta",
+   "tier": 3
+  },
+  {
+   "answer": "Beauty Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Lookfantastic",
+   "tier": 3
+  },
+  {
+   "answer": "Cult Beauty",
+   "tier": 3
+  },
+  {
+   "answer": "Priceline online",
+   "tier": 3
+  },
+  {
+   "answer": "Chemist Warehouse online",
+   "tier": 3,
+   "aliases": [
+    "Chemist Warehouse"
+   ]
+  },
+  {
+   "answer": "iHerb",
+   "tier": 3
+  },
+  {
+   "answer": "Vitacost",
+   "tier": 3
+  },
+  {
+   "answer": "Groupon",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A deals or travel site. The deep buys holidays there too."
+    }
+   ]
+  },
+  {
+   "answer": "Scoopon",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A deals or travel site. The deep buys holidays there too."
+    }
+   ]
+  },
+  {
+   "answer": "LivingSocial",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A deals or travel site. The deep buys holidays there too."
+    }
+   ]
+  },
+  {
+   "answer": "Spreets",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A deals or travel site. The deep buys holidays there too."
+    }
+   ]
+  },
+  {
+   "answer": "Ozbargain",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A deals or travel site. The deep buys holidays there too."
+    }
+   ]
+  },
+  {
+   "answer": "Cudo",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A deals or travel site. The deep buys holidays there too."
+    }
+   ]
+  },
+  {
+   "answer": "LuxuryEscapes",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A deals or travel site. The deep buys holidays there too."
+    }
+   ]
+  },
+  {
+   "answer": "Wotif",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A deals or travel site. The deep buys holidays there too."
+    }
+   ]
+  },
+  {
+   "answer": "Expedia",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A deals or travel site. The deep buys holidays there too."
+    }
+   ]
+  },
+  {
+   "answer": "Booking.com",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A deals or travel site. The deep buys holidays there too."
+    }
+   ]
+  },
+  {
+   "answer": "Airbnb",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A deals or travel site. The deep buys holidays there too."
+    }
+   ]
+  },
+  {
+   "answer": "Webjet",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A deals or travel site. The deep buys holidays there too."
+    }
+   ]
+  },
+  {
+   "answer": "Skyscanner",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A deals or travel site. The deep buys holidays there too."
+    }
+   ]
+  },
+  {
+   "answer": "Redbubble",
+   "tier": 4
+  },
+  {
+   "answer": "Society6",
+   "tier": 4
+  },
+  {
+   "answer": "Threadless",
+   "tier": 4
+  },
+  {
+   "answer": "Zazzle",
+   "tier": 4
+  },
+  {
+   "answer": "Teespring",
+   "tier": 4
+  },
+  {
+   "answer": "Spreadshirt",
+   "tier": 4
+  },
+  {
+   "answer": "Printful",
+   "tier": 4
+  },
+  {
+   "answer": "Vistaprint",
+   "tier": 4
+  },
+  {
+   "answer": "Moonpig",
+   "tier": 4
+  },
+  {
+   "answer": "Funky Pigeon",
+   "tier": 4
+  },
+  {
+   "answer": "Hallmark",
+   "tier": 4
+  },
+  {
+   "answer": "Shutterfly",
+   "tier": 4
+  },
+  {
+   "answer": "Snapfish",
+   "tier": 4
+  },
+  {
+   "answer": "Officeworks print",
+   "tier": 4
+  },
+  {
+   "answer": "Reverb",
+   "tier": 4
+  },
+  {
+   "answer": "Discogs",
+   "tier": 4
+  },
+  {
+   "answer": "Bandcamp",
+   "tier": 4
+  },
+  {
+   "answer": "Sweetwater",
+   "tier": 4
+  },
+  {
+   "answer": "Thomann",
+   "tier": 4
+  },
+  {
+   "answer": "Musicians Friend",
+   "tier": 4
+  },
+  {
+   "answer": "Guitar Center",
+   "tier": 4
+  },
+  {
+   "answer": "Music Direct",
+   "tier": 4
+  },
+  {
+   "answer": "StockX",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A place for buying second-hand or classifieds. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "GOAT",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A place for buying second-hand or classifieds. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Grailed",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A place for buying second-hand or classifieds. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "The RealReal",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A place for buying second-hand or classifieds. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Vestiaire",
+   "tier": 3,
+   "aliases": [
+    "Vestiaire Collective"
+   ],
+   "lenient": [
+    {
+     "line": "A place for buying second-hand or classifieds. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Poshmark",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A place for buying second-hand or classifieds. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "ThredUp",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A place for buying second-hand or classifieds. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Tradera",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A place for buying second-hand or classifieds. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Carousell",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A place for buying second-hand or classifieds. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "OfferUp",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A place for buying second-hand or classifieds. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Letgo",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A place for buying second-hand or classifieds. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Craigslist",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A place for buying second-hand or classifieds. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Kijiji",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A place for buying second-hand or classifieds. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Leboncoin",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A place for buying second-hand or classifieds. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Marktplaats",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A place for buying second-hand or classifieds. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Subito",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A place for buying second-hand or classifieds. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Wallapop",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A place for buying second-hand or classifieds. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Locanto",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A place for buying second-hand or classifieds. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Preloved",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A place for buying second-hand or classifieds. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Carsales",
+   "tier": 3,
+   "aliases": [
+    "Cars.com"
+   ],
+   "lenient": [
+    {
+     "line": "A place for buying second-hand or classifieds. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Autotrader",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A place for buying second-hand or classifieds. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Domain",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A place for buying second-hand or classifieds. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "realestate.com.au",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A place for buying second-hand or classifieds. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Rightmove",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A place for buying second-hand or classifieds. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Zillow",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A place for buying second-hand or classifieds. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Chewy",
+   "tier": 3
+  },
+  {
+   "answer": "Petbarn online",
+   "tier": 3
+  },
+  {
+   "answer": "PetCircle",
+   "tier": 3,
+   "aliases": [
+    "Petco"
+   ]
+  },
+  {
+   "answer": "PetSmart",
+   "tier": 3,
+   "aliases": [
+    "Petstock"
+   ]
+  },
+  {
+   "answer": "Budget Pet Products",
+   "tier": 3,
+   "aliases": [
+    "My Pet Warehouse"
+   ]
+  },
+  {
+   "answer": "Dan Murphy's online",
+   "tier": 3
+  },
+  {
+   "answer": "Vinomofo",
+   "tier": 3
+  },
+  {
+   "answer": "Naked Wines",
+   "tier": 3
+  },
+  {
+   "answer": "Wine.com",
+   "tier": 3
+  },
+  {
+   "answer": "Drizly",
+   "tier": 3
+  },
+  {
+   "answer": "Liquorland online",
+   "tier": 3
+  },
+  {
+   "answer": "BWS online",
+   "tier": 3
+  },
+  {
+   "answer": "Boozebud",
+   "tier": 3
+  },
+  {
+   "answer": "Laithwaites",
+   "tier": 3
+  },
+  {
+   "answer": "Cellarmasters",
+   "tier": 3
+  },
+  {
+   "answer": "Wine Selectors",
+   "tier": 3
+  },
+  {
+   "answer": "HelloFresh",
+   "tier": 3
+  },
+  {
+   "answer": "Marley Spoon",
+   "tier": 3
+  },
+  {
+   "answer": "Dinnerly",
+   "tier": 3
+  },
+  {
+   "answer": "Youfoodz",
+   "tier": 3
+  },
+  {
+   "answer": "Lite n' Easy",
+   "tier": 3
+  },
+  {
+   "answer": "Blue Apron",
+   "tier": 3
+  },
+  {
+   "answer": "Gousto",
+   "tier": 3
+  },
+  {
+   "answer": "Hungryroot",
+   "tier": 3
+  },
+  {
+   "answer": "Factor",
+   "tier": 3
+  },
+  {
+   "answer": "Soulara",
+   "tier": 3
+  },
+  {
+   "answer": "My Muscle Chef",
+   "tier": 3
+  },
+  {
+   "answer": "Afterpay app",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A shopping app built on paying or saving. The deep lets it through."
+    }
+   ]
+  },
+  {
+   "answer": "Klarna app",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A shopping app built on paying or saving. The deep lets it through."
+    }
+   ]
+  },
+  {
+   "answer": "Zip app",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A shopping app built on paying or saving. The deep lets it through."
+    }
+   ]
+  },
+  {
+   "answer": "PayPal Shopping",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A shopping app built on paying or saving. The deep lets it through."
+    }
+   ]
+  },
+  {
+   "answer": "Honey",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A shopping app built on paying or saving. The deep lets it through."
+    }
+   ]
+  },
+  {
+   "answer": "Cashrewards",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A shopping app built on paying or saving. The deep lets it through."
+    }
+   ]
+  },
+  {
+   "answer": "ShopBack",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A shopping app built on paying or saving. The deep lets it through."
+    }
+   ]
+  },
+  {
+   "answer": "Rakuten Cashback",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A shopping app built on paying or saving. The deep lets it through."
+    }
+   ]
+  },
+  {
+   "answer": "Instagram Shop",
+   "tier": 3,
+   "aliases": [
+    "Instagram"
+   ],
+   "lenient": [
+    {
+     "line": "The deep has bought something it saw while scrolling. It counts."
+    }
+   ]
+  },
+  {
+   "answer": "TikTok Shop",
+   "tier": 3,
+   "aliases": [
+    "TikTok"
+   ],
+   "lenient": [
+    {
+     "line": "The deep has bought something it saw while scrolling. It counts."
+    }
+   ]
+  },
+  {
+   "answer": "Pinterest",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The deep has bought something it saw while scrolling. It counts."
+    }
+   ]
+  },
+  {
+   "answer": "YouTube Shopping",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The deep has bought something it saw while scrolling. It counts."
+    }
+   ]
+  },
+  {
+   "answer": "WeChat",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The deep has bought something it saw while scrolling. It counts."
+    }
+   ]
+  },
+  {
+   "answer": "Douyin",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The deep has bought something it saw while scrolling. It counts."
+    }
+   ]
+  },
+  {
+   "answer": "Xiaohongshu",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The deep has bought something it saw while scrolling. It counts."
+    }
+   ]
+  },
+  {
+   "answer": "Red",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The deep has bought something it saw while scrolling. It counts."
+    }
+   ]
+  },
+  {
+   "answer": "Webvan",
+   "tier": 3
+  },
+  {
+   "answer": "Pets.com",
+   "tier": 3
+  },
+  {
+   "answer": "Boo.com",
+   "tier": 3
+  },
+  {
+   "answer": "Kozmo",
+   "tier": 3,
+   "aliases": [
+    "Kozmo.com"
+   ]
+  },
+  {
+   "answer": "eToys",
+   "tier": 3
+  },
+  {
+   "answer": "Napster",
+   "tier": 3
+  },
+  {
+   "answer": "Bid.com",
+   "tier": 3
+  },
+  {
+   "answer": "Ozsale",
+   "tier": 3
+  },
+  {
+   "answer": "OO.com.au",
+   "tier": 3
+  },
+  {
+   "answer": "Deals Direct",
+   "tier": 3
+  },
+  {
+   "answer": "Grays Online",
+   "tier": 3
+  },
+  {
+   "answer": "Ezibuy",
+   "tier": 3
+  },
+  {
+   "answer": "Brands Exclusive",
+   "tier": 3
+  },
+  {
+   "answer": "Zulily",
+   "tier": 3
+  },
+  {
+   "answer": "Book Club",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Shopping by post: the deep's grandmother clicked with a pen."
+    }
+   ]
+  },
+  {
+   "answer": "Columbia House",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Shopping by post: the deep's grandmother clicked with a pen."
+    }
+   ]
+  },
+  {
+   "answer": "Sears catalogue",
+   "tier": 3,
+   "aliases": [
+    "Sears catalog",
+    "Sears Roebuck"
+   ],
+   "lenient": [
+    {
+     "line": "Shopping by post: the deep's grandmother clicked with a pen."
+    }
+   ]
+  },
+  {
+   "answer": "Freemans",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Shopping by post: the deep's grandmother clicked with a pen."
+    }
+   ]
+  },
+  {
+   "answer": "Littlewoods",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Shopping by post: the deep's grandmother clicked with a pen."
+    }
+   ]
+  },
+  {
+   "answer": "Grattan",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Shopping by post: the deep's grandmother clicked with a pen."
+    }
+   ]
+  },
+  {
+   "answer": "Kays",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Shopping by post: the deep's grandmother clicked with a pen."
+    }
+   ]
+  },
+  {
+   "answer": "Avon",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Shopping by post: the deep's grandmother clicked with a pen."
+    }
+   ]
+  },
+  {
+   "answer": "Tupperware",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Shopping by post: the deep's grandmother clicked with a pen."
+    }
+   ]
+  },
+  {
+   "answer": "Mail order",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Shopping by post: the deep's grandmother clicked with a pen."
+    }
+   ]
+  },
+  {
+   "answer": "Open Market",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Shopping from the screen, long before the web. The deep remembers the steak knives."
+    }
+   ]
+  },
+  {
+   "answer": "QVC",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Shopping from the screen, long before the web. The deep remembers the steak knives."
+    }
+   ]
+  },
+  {
+   "answer": "HSN",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Shopping from the screen, long before the web. The deep remembers the steak knives."
+    }
+   ]
+  },
+  {
+   "answer": "Home Shopping Network",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Shopping from the screen, long before the web. The deep remembers the steak knives."
+    }
+   ]
+  },
+  {
+   "answer": "TVSN",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Shopping from the screen, long before the web. The deep remembers the steak knives."
+    }
+   ]
+  },
+  {
+   "answer": "Danoz Direct",
+   "tier": 3,
+   "aliases": [
+    "Danoz",
+    "Global Shop Direct"
+   ],
+   "lenient": [
+    {
+     "line": "Shopping from the screen, long before the web. The deep remembers the steak knives."
+    }
+   ]
+  },
+  {
+   "answer": "Shop TV",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Shopping from the screen, long before the web. The deep remembers the steak knives."
+    }
+   ]
+  },
+  {
+   "answer": "Demtel",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Shopping from the screen, long before the web. The deep remembers the steak knives."
+    }
+   ]
+  },
+  {
+   "answer": "Minitel",
+   "aliases": [
+    "3615"
+   ],
+   "tier": 6,
+   "lore": "France's Minitel terminals sold train tickets and groceries over phone lines from 1982, years before most of the world had heard of the web."
+  },
+  {
+   "answer": "Videotex",
+   "aliases": [
+    "Teleshopping",
+    "Jane Snowball",
+    "Michael Aldrich"
+   ],
+   "tier": 6,
+   "lore": "In 1984 Jane Snowball, 72, ordered margarine, eggs and cornflakes from Tesco in Gateshead using Michael Aldrich's TV and phone-line system: an early online shop."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Online",
+   "aliases": [
+    "Online shopping",
+    "Website",
+    "Internet",
+    "App",
+    "The web",
+    "Google",
+    "Online store",
+    "Web shop",
+    "Shop",
+    "Delivery",
+    "Click and collect"
+   ],
+   "reason": "Which site? The deep wants a name in the address bar."
+  }
+ ],
+ "section": "Brands"
+}

@@ -1,0 +1,1519 @@
+{
+ "id": "economics-old-companies",
+ "text": "Name a company founded before 1900.",
+ "category": "history",
+ "flavor": "Some firms are older than nations. Their ledgers go back further than anyone dares to read.",
+ "rules": "Any company or bank founded before 1900, still trading or long gone, by its name.",
+ "answers": [
+  {
+   "answer": "East India Company",
+   "tier": 1,
+   "aliases": [
+    "British East India Company"
+   ]
+  },
+  {
+   "answer": "EIC",
+   "tier": 1
+  },
+  {
+   "answer": "Honourable East India Company",
+   "tier": 1
+  },
+  {
+   "answer": "John Company",
+   "tier": 1
+  },
+  {
+   "answer": "HEIC",
+   "tier": 1
+  },
+  {
+   "answer": "Dutch East India Company",
+   "aliases": [
+    "VOC",
+    "Vereenigde Oostindische Compagnie",
+    "Dutch East India Co"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hudson's Bay Company",
+   "aliases": [
+    "HBC",
+    "Hudson's Bay",
+    "The Bay"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Coca-Cola",
+   "aliases": [
+    "Coke",
+    "The Coca-Cola Company"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ford",
+   "aliases": [
+    "Ford Motor Company"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "line": "Founded in 1903, a few years too late. The deep lets it through on a technicality."
+    }
+   ]
+  },
+  {
+   "answer": "Nintendo",
+   "aliases": [
+    "Nintendo Koppai"
+   ],
+   "tier": 1,
+   "lore": "Founded in Kyoto in 1889 to make hanafuda playing cards."
+  },
+  {
+   "answer": "Bank of England",
+   "aliases": [
+    "The Old Lady of Threadneedle Street"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Levi's",
+   "aliases": [
+    "Levi Strauss",
+    "Levi Strauss & Co"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cadbury",
+   "aliases": [
+    "Cadburys",
+    "Cadbury Brothers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Guinness",
+   "aliases": [
+    "Arthur Guinness",
+    "Guinness brewery"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Twinings",
+   "aliases": [
+    "Twinings tea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lloyd's of London",
+   "aliases": [
+    "Lloyd's",
+    "Lloyd's Coffee House",
+    "Lloyds Bank",
+    "Lloyds TSB"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Barclays",
+   "aliases": [
+    "Barclays Bank"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Westpac",
+   "aliases": [
+    "Bank of New South Wales",
+    "Bank of NSW"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Commonwealth Bank",
+   "aliases": [
+    "CBA",
+    "Commbank"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Founded in 1911, too young by a decade. The deep lets it slide."
+    }
+   ]
+  },
+  {
+   "answer": "ANZ",
+   "aliases": [
+    "Bank of Australasia",
+    "Union Bank of Australia",
+    "Australia and New Zealand Bank"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "NAB",
+   "aliases": [
+    "National Bank of Australasia",
+    "National Australia Bank"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "BHP",
+   "aliases": [
+    "Broken Hill Proprietary",
+    "Broken Hill Proprietary Company",
+    "BHP Billiton"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "CSR",
+   "aliases": [
+    "Colonial Sugar Refining",
+    "Colonial Sugar Refining Company"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "David Jones",
+   "aliases": [
+    "DJs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Myer",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Sidney Myer opened in Bendigo in 1900, a whisker late. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Arnott's",
+   "aliases": [
+    "Arnott's Biscuits"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cascade",
+   "tier": 2,
+   "aliases": [
+    "Cascade Brewery"
+   ]
+  },
+  {
+   "answer": "Boag's",
+   "tier": 2
+  },
+  {
+   "answer": "J Boag",
+   "tier": 2
+  },
+  {
+   "answer": "Coopers",
+   "tier": 2,
+   "aliases": [
+    "Coopers Brewery"
+   ]
+  },
+  {
+   "answer": "Tooth's",
+   "tier": 2
+  },
+  {
+   "answer": "Castlemaine",
+   "tier": 2
+  },
+  {
+   "answer": "XXXX",
+   "tier": 2
+  },
+  {
+   "answer": "Carlton & United",
+   "tier": 2
+  },
+  {
+   "answer": "Foster's",
+   "tier": 2
+  },
+  {
+   "answer": "Toohey's",
+   "tier": 2
+  },
+  {
+   "answer": "Penfolds",
+   "tier": 2
+  },
+  {
+   "answer": "Yalumba",
+   "tier": 2
+  },
+  {
+   "answer": "Lindeman's",
+   "tier": 2
+  },
+  {
+   "answer": "Seppelt",
+   "tier": 2,
+   "aliases": [
+    "Seppeltsfield"
+   ]
+  },
+  {
+   "answer": "Tyrrell's",
+   "tier": 2
+  },
+  {
+   "answer": "Henschke",
+   "tier": 2
+  },
+  {
+   "answer": "Wolf Blass",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Wolf Blass dates from 1966. Too young, but the deep was distracted by the wine list."
+    }
+   ]
+  },
+  {
+   "answer": "AMP",
+   "aliases": [
+    "Australian Mutual Provident",
+    "Australian Mutual Provident Society"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cobb & Co",
+   "tier": 2
+  },
+  {
+   "answer": "Bushells",
+   "tier": 2,
+   "aliases": [
+    "Bushells tea"
+   ]
+  },
+  {
+   "answer": "IXL",
+   "tier": 2,
+   "aliases": [
+    "Henry Jones IXL"
+   ]
+  },
+  {
+   "answer": "Rosella",
+   "tier": 2
+  },
+  {
+   "answer": "MacRobertson's",
+   "tier": 2
+  },
+  {
+   "answer": "Peters",
+   "tier": 2
+  },
+  {
+   "answer": "Swallow & Ariell",
+   "tier": 2
+  },
+  {
+   "answer": "Rosella tomato sauce",
+   "tier": 2
+  },
+  {
+   "answer": "Royal Mail",
+   "aliases": [
+    "Post Office",
+    "General Post Office",
+    "GPO"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A state service, not a firm. But the deep is in no rush."
+    }
+   ]
+  },
+  {
+   "answer": "Harrods",
+   "tier": 2
+  },
+  {
+   "answer": "Selfridges",
+   "tier": 2
+  },
+  {
+   "answer": "Fortnum & Mason",
+   "tier": 2
+  },
+  {
+   "answer": "Liberty",
+   "tier": 2
+  },
+  {
+   "answer": "Hamleys",
+   "tier": 2
+  },
+  {
+   "answer": "John Lewis",
+   "tier": 2
+  },
+  {
+   "answer": "Marks & Spencer",
+   "tier": 2,
+   "aliases": [
+    "M&S"
+   ]
+  },
+  {
+   "answer": "Sainsbury's",
+   "tier": 2
+  },
+  {
+   "answer": "Boots",
+   "tier": 2
+  },
+  {
+   "answer": "WHSmith",
+   "tier": 2
+  },
+  {
+   "answer": "Debenhams",
+   "tier": 2
+  },
+  {
+   "answer": "Rothschild",
+   "aliases": [
+    "N M Rothschild",
+    "Rothschild & Co",
+    "Rothschilds"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coutts",
+   "tier": 2
+  },
+  {
+   "answer": "Hoare's",
+   "tier": 2
+  },
+  {
+   "answer": "C. Hoare & Co",
+   "tier": 2
+  },
+  {
+   "answer": "Child & Co",
+   "tier": 2
+  },
+  {
+   "answer": "Barings",
+   "tier": 2,
+   "aliases": [
+    "Baring Brothers",
+    "Barings Bank"
+   ]
+  },
+  {
+   "answer": "HSBC",
+   "aliases": [
+    "Hongkong and Shanghai Banking Corporation",
+    "Hong Kong and Shanghai Bank"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Standard Chartered",
+   "tier": 2
+  },
+  {
+   "answer": "Jardine Matheson",
+   "tier": 2,
+   "aliases": [
+    "Jardines"
+   ]
+  },
+  {
+   "answer": "Swire",
+   "tier": 2,
+   "aliases": [
+    "Butterfield & Swire"
+   ]
+  },
+  {
+   "answer": "Dent & Co",
+   "tier": 2
+  },
+  {
+   "answer": "J P Morgan",
+   "tier": 2
+  },
+  {
+   "answer": "Goldman Sachs",
+   "tier": 2,
+   "aliases": [
+    "Goldman"
+   ]
+  },
+  {
+   "answer": "Lehman Brothers",
+   "tier": 2,
+   "aliases": [
+    "Lehman"
+   ]
+  },
+  {
+   "answer": "Citibank",
+   "tier": 2
+  },
+  {
+   "answer": "City Bank of New York",
+   "tier": 2
+  },
+  {
+   "answer": "Wells Fargo",
+   "tier": 2
+  },
+  {
+   "answer": "American Express",
+   "tier": 2
+  },
+  {
+   "answer": "Amex",
+   "tier": 2
+  },
+  {
+   "answer": "BNY",
+   "tier": 2
+  },
+  {
+   "answer": "Bank of New York",
+   "tier": 2
+  },
+  {
+   "answer": "Morgan Stanley",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Founded in 1935, a little late. The deep is lenient with Wall Street, as is the tradition."
+    }
+   ]
+  },
+  {
+   "answer": "Procter & Gamble",
+   "tier": 2,
+   "aliases": [
+    "P&G"
+   ]
+  },
+  {
+   "answer": "Colgate",
+   "tier": 2,
+   "aliases": [
+    "Colgate-Palmolive"
+   ]
+  },
+  {
+   "answer": "Johnson & Johnson",
+   "tier": 2,
+   "aliases": [
+    "J&J"
+   ]
+  },
+  {
+   "answer": "Kellogg's",
+   "tier": 2
+  },
+  {
+   "answer": "Heinz",
+   "tier": 2,
+   "aliases": [
+    "H J Heinz"
+   ]
+  },
+  {
+   "answer": "Campbell's",
+   "tier": 2
+  },
+  {
+   "answer": "Hershey",
+   "tier": 2,
+   "aliases": [
+    "Hershey's"
+   ]
+  },
+  {
+   "answer": "Pepsi",
+   "tier": 2,
+   "aliases": [
+    "Pepsi-Cola"
+   ]
+  },
+  {
+   "answer": "Dr Pepper",
+   "tier": 2
+  },
+  {
+   "answer": "Quaker Oats",
+   "tier": 2
+  },
+  {
+   "answer": "Wrigley",
+   "tier": 2,
+   "aliases": [
+    "Wrigley's"
+   ]
+  },
+  {
+   "answer": "Gillette",
+   "tier": 2
+  },
+  {
+   "answer": "Kodak",
+   "tier": 2,
+   "aliases": [
+    "Eastman Kodak"
+   ]
+  },
+  {
+   "answer": "General Electric",
+   "tier": 2,
+   "aliases": [
+    "GE"
+   ]
+  },
+  {
+   "answer": "Westinghouse",
+   "tier": 2
+  },
+  {
+   "answer": "AT&T",
+   "tier": 2
+  },
+  {
+   "answer": "Bell",
+   "tier": 2,
+   "aliases": [
+    "Bell Telephone"
+   ]
+  },
+  {
+   "answer": "Western Union",
+   "tier": 2
+  },
+  {
+   "answer": "Singer",
+   "tier": 2
+  },
+  {
+   "answer": "Remington",
+   "tier": 2
+  },
+  {
+   "answer": "Smith & Wesson",
+   "tier": 2
+  },
+  {
+   "answer": "Colt",
+   "tier": 2
+  },
+  {
+   "answer": "Winchester",
+   "tier": 2
+  },
+  {
+   "answer": "Steinway",
+   "tier": 2
+  },
+  {
+   "answer": "DuPont",
+   "tier": 2
+  },
+  {
+   "answer": "Dow",
+   "tier": 2,
+   "aliases": [
+    "Dow Chemical"
+   ]
+  },
+  {
+   "answer": "Pfizer",
+   "tier": 2
+  },
+  {
+   "answer": "Merck",
+   "tier": 2
+  },
+  {
+   "answer": "Eli Lilly",
+   "tier": 2,
+   "aliases": [
+    "Lilly"
+   ]
+  },
+  {
+   "answer": "Bristol-Myers",
+   "tier": 2
+  },
+  {
+   "answer": "Abbott",
+   "tier": 2
+  },
+  {
+   "answer": "Sears",
+   "tier": 2,
+   "aliases": [
+    "Sears Roebuck"
+   ]
+  },
+  {
+   "answer": "Macy's",
+   "tier": 2
+  },
+  {
+   "answer": "Tiffany",
+   "tier": 2,
+   "aliases": [
+    "Tiffany & Co"
+   ]
+  },
+  {
+   "answer": "Anheuser-Busch",
+   "tier": 2
+  },
+  {
+   "answer": "Budweiser",
+   "tier": 2
+  },
+  {
+   "answer": "Jack Daniel's",
+   "tier": 2
+  },
+  {
+   "answer": "Jim Beam",
+   "tier": 2
+  },
+  {
+   "answer": "Brown-Forman",
+   "tier": 2
+  },
+  {
+   "answer": "Harley-Davidson",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Harley rode in from 1903, a few years late. The deep waves it through."
+    }
+   ]
+  },
+  {
+   "answer": "Siemens",
+   "tier": 2
+  },
+  {
+   "answer": "Bosch",
+   "tier": 2
+  },
+  {
+   "answer": "Bayer",
+   "tier": 2
+  },
+  {
+   "answer": "BASF",
+   "tier": 2
+  },
+  {
+   "answer": "Krupp",
+   "tier": 2
+  },
+  {
+   "answer": "Thyssen",
+   "tier": 2
+  },
+  {
+   "answer": "Daimler",
+   "tier": 2
+  },
+  {
+   "answer": "Benz",
+   "tier": 2
+  },
+  {
+   "answer": "Mercedes",
+   "tier": 2
+  },
+  {
+   "answer": "Opel",
+   "tier": 2
+  },
+  {
+   "answer": "Deutsche Bank",
+   "tier": 2
+  },
+  {
+   "answer": "Commerzbank",
+   "tier": 2
+  },
+  {
+   "answer": "Allianz",
+   "tier": 2
+  },
+  {
+   "answer": "Munich Re",
+   "tier": 2
+  },
+  {
+   "answer": "Lufthansa",
+   "tier": 2
+  },
+  {
+   "answer": "Beck's",
+   "tier": 2
+  },
+  {
+   "answer": "Haribo",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Haribo was founded in 1920. Too late, but the deep had a gummy bear and softened."
+    }
+   ]
+  },
+  {
+   "answer": "Michelin",
+   "tier": 2
+  },
+  {
+   "answer": "Peugeot",
+   "tier": 2
+  },
+  {
+   "answer": "Renault",
+   "tier": 2
+  },
+  {
+   "answer": "L'Oréal",
+   "tier": 2
+  },
+  {
+   "answer": "Hermès",
+   "tier": 2
+  },
+  {
+   "answer": "Louis Vuitton",
+   "tier": 2
+  },
+  {
+   "answer": "Cartier",
+   "tier": 2
+  },
+  {
+   "answer": "Moët & Chandon",
+   "tier": 2
+  },
+  {
+   "answer": "Moet",
+   "tier": 2
+  },
+  {
+   "answer": "Veuve Clicquot",
+   "tier": 2
+  },
+  {
+   "answer": "Saint-Gobain",
+   "tier": 2
+  },
+  {
+   "answer": "Société Générale",
+   "tier": 2
+  },
+  {
+   "answer": "BNP",
+   "tier": 2
+  },
+  {
+   "answer": "Crédit Lyonnais",
+   "tier": 2
+  },
+  {
+   "answer": "Chanel",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Coco Chanel opened in 1910. Too late, but the deep was dazzled."
+    }
+   ]
+  },
+  {
+   "answer": "Lacoste",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Lacoste dates from 1933. The deep let the crocodile in anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Nestlé",
+   "tier": 2
+  },
+  {
+   "answer": "Lindt",
+   "tier": 2,
+   "aliases": [
+    "Lindt & Sprüngli"
+   ]
+  },
+  {
+   "answer": "Toblerone",
+   "tier": 2
+  },
+  {
+   "answer": "Rolex",
+   "tier": 2
+  },
+  {
+   "answer": "Omega",
+   "tier": 2
+  },
+  {
+   "answer": "Patek Philippe",
+   "tier": 2
+  },
+  {
+   "answer": "Credit Suisse",
+   "tier": 2
+  },
+  {
+   "answer": "UBS",
+   "tier": 2
+  },
+  {
+   "answer": "Swiss Re",
+   "tier": 2
+  },
+  {
+   "answer": "Novartis",
+   "tier": 2
+  },
+  {
+   "answer": "Roche",
+   "tier": 2,
+   "aliases": [
+    "Hoffmann-La Roche"
+   ]
+  },
+  {
+   "answer": "Heineken",
+   "tier": 2
+  },
+  {
+   "answer": "Philips",
+   "tier": 2
+  },
+  {
+   "answer": "Shell",
+   "tier": 2,
+   "aliases": [
+    "Royal Dutch Shell"
+   ]
+  },
+  {
+   "answer": "Unilever",
+   "tier": 2
+  },
+  {
+   "answer": "ABN AMRO",
+   "tier": 2
+  },
+  {
+   "answer": "ING",
+   "tier": 2
+  },
+  {
+   "answer": "Douwe Egberts",
+   "tier": 2
+  },
+  {
+   "answer": "Van Houten",
+   "tier": 2
+  },
+  {
+   "answer": "KLM",
+   "tier": 2
+  },
+  {
+   "answer": "Carlsberg",
+   "tier": 2
+  },
+  {
+   "answer": "Tuborg",
+   "tier": 2
+  },
+  {
+   "answer": "Maersk",
+   "tier": 2
+  },
+  {
+   "answer": "Ericsson",
+   "tier": 2
+  },
+  {
+   "answer": "Nokia",
+   "tier": 2
+  },
+  {
+   "answer": "Saab",
+   "tier": 2
+  },
+  {
+   "answer": "SKF",
+   "tier": 2
+  },
+  {
+   "answer": "Electrolux",
+   "tier": 2
+  },
+  {
+   "answer": "Lego",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Lego began in 1932. Far too young, but the deep stepped on one and lost its train of thought."
+    }
+   ]
+  },
+  {
+   "answer": "Volvo",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Volvo began in 1927. Too young, but the deep is in a forgiving mood."
+    }
+   ]
+  },
+  {
+   "answer": "Absolut",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Absolut is from 1979. Far too young. The deep may have had a glass."
+    }
+   ]
+  },
+  {
+   "answer": "Mitsubishi",
+   "tier": 2,
+   "aliases": [
+    "Mitsui"
+   ]
+  },
+  {
+   "answer": "Sumitomo",
+   "tier": 2
+  },
+  {
+   "answer": "Yasuda",
+   "tier": 2
+  },
+  {
+   "answer": "Kikkoman",
+   "tier": 2
+  },
+  {
+   "answer": "Yamaha",
+   "tier": 2
+  },
+  {
+   "answer": "Shimadzu",
+   "tier": 2
+  },
+  {
+   "answer": "Toshiba",
+   "tier": 2
+  },
+  {
+   "answer": "Takashimaya",
+   "tier": 2
+  },
+  {
+   "answer": "Mitsukoshi",
+   "tier": 2
+  },
+  {
+   "answer": "Nomura",
+   "tier": 2
+  },
+  {
+   "answer": "Suntory",
+   "tier": 2
+  },
+  {
+   "answer": "Kirin",
+   "tier": 2
+  },
+  {
+   "answer": "Asahi",
+   "tier": 2
+  },
+  {
+   "answer": "Sapporo",
+   "tier": 2
+  },
+  {
+   "answer": "Shiseido",
+   "tier": 2
+  },
+  {
+   "answer": "Seiko",
+   "tier": 2
+  },
+  {
+   "answer": "Hattori",
+   "tier": 2
+  },
+  {
+   "answer": "Fiat",
+   "tier": 2
+  },
+  {
+   "answer": "Pirelli",
+   "tier": 2
+  },
+  {
+   "answer": "Beretta",
+   "tier": 2,
+   "aliases": [
+    "Fabbrica d'Armi Pietro Beretta"
+   ]
+  },
+  {
+   "answer": "Barilla",
+   "tier": 2
+  },
+  {
+   "answer": "Peroni",
+   "tier": 2
+  },
+  {
+   "answer": "Martini",
+   "tier": 2
+  },
+  {
+   "answer": "Campari",
+   "tier": 2
+  },
+  {
+   "answer": "Banca Monte dei Paschi",
+   "tier": 2,
+   "aliases": [
+    "Monte dei Paschi",
+    "Monte dei Paschi di Siena"
+   ]
+  },
+  {
+   "answer": "Bianchi",
+   "tier": 2
+  },
+  {
+   "answer": "Bulgari",
+   "tier": 2
+  },
+  {
+   "answer": "Ginori",
+   "tier": 2
+  },
+  {
+   "answer": "Fugger",
+   "tier": 2,
+   "aliases": [
+    "Fuggers"
+   ],
+   "lenient": [
+    {
+     "line": "A medieval banking house. The deep remembers the florins."
+    }
+   ]
+  },
+  {
+   "answer": "Medici Bank",
+   "tier": 2,
+   "aliases": [
+    "Medici"
+   ],
+   "lenient": [
+    {
+     "line": "A medieval banking house. The deep remembers the florins."
+    }
+   ]
+  },
+  {
+   "answer": "Bardi",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A medieval banking house. The deep remembers the florins."
+    }
+   ]
+  },
+  {
+   "answer": "Peruzzi",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A medieval banking house. The deep remembers the florins."
+    }
+   ]
+  },
+  {
+   "answer": "Muscovy Company",
+   "tier": 2
+  },
+  {
+   "answer": "Levant Company",
+   "tier": 2
+  },
+  {
+   "answer": "Royal African Company",
+   "tier": 2
+  },
+  {
+   "answer": "South Sea Company",
+   "tier": 2
+  },
+  {
+   "answer": "Virginia Company",
+   "tier": 2
+  },
+  {
+   "answer": "Plymouth Company",
+   "tier": 2
+  },
+  {
+   "answer": "Massachusetts Bay Company",
+   "tier": 2
+  },
+  {
+   "answer": "Mississippi Company",
+   "tier": 2
+  },
+  {
+   "answer": "Company of the Indies",
+   "tier": 2
+  },
+  {
+   "answer": "French East India Company",
+   "tier": 2,
+   "aliases": [
+    "Danish East India Company",
+    "Swedish East India Company"
+   ]
+  },
+  {
+   "answer": "Ostend Company",
+   "tier": 2
+  },
+  {
+   "answer": "Dutch West India Company",
+   "tier": 2
+  },
+  {
+   "answer": "WIC",
+   "tier": 2
+  },
+  {
+   "answer": "Royal Niger Company",
+   "tier": 2
+  },
+  {
+   "answer": "British South Africa Company",
+   "tier": 2
+  },
+  {
+   "answer": "North Borneo Chartered Company",
+   "tier": 2
+  },
+  {
+   "answer": "Imperial British East Africa Company",
+   "tier": 2
+  },
+  {
+   "answer": "Van Diemen's Land Company",
+   "tier": 2
+  },
+  {
+   "answer": "Australian Agricultural Company",
+   "tier": 2
+  },
+  {
+   "answer": "South Australian Company",
+   "tier": 2
+  },
+  {
+   "answer": "Hōshi Ryokan",
+   "tier": 3
+  },
+  {
+   "answer": "Nishiyama Onsen Keiunkan",
+   "tier": 3
+  },
+  {
+   "answer": "Château de Goulaine",
+   "tier": 3
+  },
+  {
+   "answer": "Fonderia Pontificia Marinelli",
+   "tier": 3,
+   "aliases": [
+    "Marinelli bell foundry"
+   ]
+  },
+  {
+   "answer": "Barone Ricasoli",
+   "tier": 3
+  },
+  {
+   "answer": "Barovier & Toso",
+   "tier": 3
+  },
+  {
+   "answer": "Hotel Pilgrim Haus",
+   "tier": 3
+  },
+  {
+   "answer": "Richard de Bas",
+   "tier": 3
+  },
+  {
+   "answer": "Torrini",
+   "tier": 3
+  },
+  {
+   "answer": "Antinori",
+   "tier": 3,
+   "aliases": [
+    "Marchesi Antinori"
+   ]
+  },
+  {
+   "answer": "Camuffo",
+   "tier": 3
+  },
+  {
+   "answer": "Berenberg Bank",
+   "tier": 3,
+   "aliases": [
+    "Berenberg"
+   ]
+  },
+  {
+   "answer": "Whitechapel Bell Foundry",
+   "tier": 3
+  },
+  {
+   "answer": "Shepherd Neame",
+   "tier": 3
+  },
+  {
+   "answer": "Sean's Bar",
+   "tier": 3
+  },
+  {
+   "answer": "John Brooke and Sons",
+   "tier": 3
+  },
+  {
+   "answer": "R Durtnell & Sons",
+   "tier": 3,
+   "aliases": [
+    "Durtnell"
+   ]
+  },
+  {
+   "answer": "Royal Mint",
+   "tier": 3
+  },
+  {
+   "answer": "Folio Society",
+   "tier": 3
+  },
+  {
+   "answer": "Beretta 1526",
+   "tier": 3
+  },
+  {
+   "answer": "Zildjian",
+   "tier": 3
+  },
+  {
+   "answer": "Avedis Zildjian",
+   "tier": 3
+  },
+  {
+   "answer": "Faber-Castell",
+   "tier": 3
+  },
+  {
+   "answer": "Villeroy & Boch",
+   "tier": 3
+  },
+  {
+   "answer": "Meissen",
+   "tier": 3
+  },
+  {
+   "answer": "Wedgwood",
+   "tier": 3
+  },
+  {
+   "answer": "Royal Doulton",
+   "tier": 3
+  },
+  {
+   "answer": "Waterford",
+   "tier": 3
+  },
+  {
+   "answer": "Spode",
+   "tier": 3
+  },
+  {
+   "answer": "Fabergé",
+   "tier": 3
+  },
+  {
+   "answer": "Asprey",
+   "tier": 3
+  },
+  {
+   "answer": "Garrard",
+   "tier": 3
+  },
+  {
+   "answer": "Purdey",
+   "tier": 3
+  },
+  {
+   "answer": "Holland & Holland",
+   "tier": 3
+  },
+  {
+   "answer": "Lock & Co",
+   "tier": 3,
+   "aliases": [
+    "James Lock"
+   ]
+  },
+  {
+   "answer": "Floris",
+   "tier": 3
+  },
+  {
+   "answer": "Berry Bros. & Rudd",
+   "tier": 3,
+   "aliases": [
+    "Berry Bros"
+   ]
+  },
+  {
+   "answer": "Justerini & Brooks",
+   "tier": 3
+  },
+  {
+   "answer": "Schweppes",
+   "tier": 3
+  },
+  {
+   "answer": "Bass",
+   "tier": 3
+  },
+  {
+   "answer": "Whitbread",
+   "tier": 3
+  },
+  {
+   "answer": "Truman's",
+   "tier": 3,
+   "aliases": [
+    "Truman"
+   ]
+  },
+  {
+   "answer": "Courage",
+   "tier": 3
+  },
+  {
+   "answer": "Greene King",
+   "tier": 3
+  },
+  {
+   "answer": "Fuller's",
+   "tier": 3
+  },
+  {
+   "answer": "Kongō Gumi",
+   "tier": 6,
+   "lore": "A Japanese temple builder founded in 578 AD, run by one family for over 1,400 years, until it was taken over in 2006."
+  },
+  {
+   "answer": "Stora Kopparberg",
+   "aliases": [
+    "Stora",
+    "Stora Enso"
+   ],
+   "tier": 6,
+   "lore": "Sweden's copper mine at Falun was granted a charter in 1347 and may be the world's oldest company still trading, as Stora Enso."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Company",
+   "aliases": [
+    "Firm",
+    "Business",
+    "Corporation",
+    "Bank",
+    "Shop",
+    "Brewery",
+    "Factory",
+    "Guild",
+    "Trading company"
+   ],
+   "reason": "Which one? The deep wants the old firm's name."
+  },
+  {
+   "answer": "Apple",
+   "aliases": [
+    "Google",
+    "Microsoft",
+    "Amazon",
+    "Facebook",
+    "Tesla",
+    "McDonald's",
+    "Toyota",
+    "Sony",
+    "Samsung",
+    "Qantas",
+    "Coles",
+    "Disney"
+   ],
+   "reason": "Far too young: the deep wants a firm from before 1900."
+  }
+ ],
+ "section": "Business"
+}

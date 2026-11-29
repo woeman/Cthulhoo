@@ -1,0 +1,48 @@
+id: finance-interest
+text: Name something that earns or charges interest.
+flavor: Interest compounds in the dark. Leave it long enough and it grows teeth.
+rules: Any account, loan, debt or investment that pays or charges interest.
+section: Banking
+---
+1 Savings account | Savings | Bank account | High-interest savings | Online saver | Bonus saver
+1 Credit card | Credit cards
+1 Home loan | Mortgage | House loan
+1 Car loan | Vehicle loan | Car finance
+1 Personal loan | Loan | Loans | Bank loan
+1 Term deposit | Fixed deposit | TD | Certificate of deposit | CD
+2 Bonds | Bond | Government bonds | Treasury bonds | Corporate bonds | Treasuries
+2 Overdraft
+2 Business loan
+2 Student loan | Private student loan
+2 Payday loan | Payday loans | Short-term loan :: Australian small payday loans charge capped fees rather than a normal interest rate.
+2 Store card | Store credit card | Myer card | David Jones card
+2 Line of credit | Credit line
+2 Margin loan
+2 Reverse mortgage
+2 Investment loan | Investment property loan
+2 Kids account | Youth account | Kids savings account | Dollarmites
+2 Cash management account | Cash account | CMA
+2 Hybrid securities | Hybrids
+2 Notes | Promissory note | Promissory notes
+2 Debt | Debts | Unpaid tax | Tax debt | ATO debt
+2 Late bill | Overdue bill | Unpaid bill
+2 Pawn shop | Pawn loan | Pawnbroker | Cash Converters
+2 Christmas club account | Christmas club
+2 Peer-to-peer lending | P2P lending
+2 Crypto staking | Staking | Crypto savings
+2 Loan shark | Loan sharks
+3 Debentures | Debenture :: A debenture is a loan to a company that pays a fixed rate of interest.
+3 Repo | Repurchase agreement
+3 Commercial paper
+3 Interbank loan | Cash rate | Overnight loan
+3 Annuity | Annuities
+3 Mortgage-backed securities | MBS
+3 Gilts
+3 Car lease | Novated lease | Lease
+3 Balloon payment
+3 Bridging loan
+3 Superannuation | Super
+x HECS | HELP | HECS-HELP | HECS debt :: HECS-HELP debts charge no interest. They are indexed to inflation instead.
+x Afterpay | Zip | Buy now pay later | BNPL :: Buy now pay later charges no interest. It makes its money from late fees and shops.
+x Offset account | Mortgage offset :: An offset account earns no interest. It cuts the interest charged on your home loan instead.
+6 Consols :: Consols were British government bonds with no end date. They paid interest from 1751 until the last were repaid in 2015.

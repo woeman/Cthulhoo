@@ -1,0 +1,650 @@
+{
+ "id": "languages-aussie-slang",
+ "text": "Give a word of Australian slang.",
+ "category": "language",
+ "flavor": "Arvo, brekkie and a cold one in the esky. The deep has been called a few things by Aussie fishermen.",
+ "rules": "Any word or short phrase of Australian slang or Strine, with its usual spelling or a close one.",
+ "answers": [
+  {
+   "answer": "G'day",
+   "aliases": [
+    "Gidday"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mate",
+   "aliases": [
+    "Maaate"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Arvo",
+   "tier": 1
+  },
+  {
+   "answer": "Brekkie",
+   "aliases": [
+    "Brekky"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Barbie",
+   "aliases": [
+    "Barby"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Thongs",
+   "aliases": [
+    "Thong"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Esky",
+   "tier": 1
+  },
+  {
+   "answer": "Servo",
+   "tier": 1
+  },
+  {
+   "answer": "Ute",
+   "tier": 2
+  },
+  {
+   "answer": "Bogan",
+   "tier": 2
+  },
+  {
+   "answer": "Fair dinkum",
+   "aliases": [
+    "Dinkum",
+    "Dinky-di"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "No worries",
+   "aliases": [
+    "No wukkas",
+    "No wuckin furries"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stubby",
+   "aliases": [
+    "Stubbie",
+    "Stubby holder",
+    "Stubbies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sanger",
+   "aliases": [
+    "Sanga",
+    "Snag",
+    "Sausage sizzle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Footy",
+   "tier": 2
+  },
+  {
+   "answer": "Bottle-o",
+   "aliases": [
+    "Bottle shop",
+    "Bottlo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Maccas",
+   "tier": 2
+  },
+  {
+   "answer": "Avo",
+   "tier": 2
+  },
+  {
+   "answer": "Cuppa",
+   "tier": 2
+  },
+  {
+   "answer": "Chook",
+   "tier": 2
+  },
+  {
+   "answer": "Mozzie",
+   "aliases": [
+    "Mozzies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sunnies",
+   "tier": 2
+  },
+  {
+   "answer": "Togs",
+   "tier": 2
+  },
+  {
+   "answer": "Cossie",
+   "tier": 2,
+   "aliases": [
+    "Cozzie"
+   ]
+  },
+  {
+   "answer": "Bathers",
+   "tier": 2
+  },
+  {
+   "answer": "Swimmers",
+   "tier": 2
+  },
+  {
+   "answer": "Daggy",
+   "aliases": [
+    "Dag"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Drongo",
+   "tier": 2
+  },
+  {
+   "answer": "Galah",
+   "tier": 2
+  },
+  {
+   "answer": "Stoked",
+   "tier": 2
+  },
+  {
+   "answer": "Heaps",
+   "tier": 2
+  },
+  {
+   "answer": "Ripper",
+   "tier": 2,
+   "aliases": [
+    "Rippa"
+   ]
+  },
+  {
+   "answer": "Beaut",
+   "tier": 2,
+   "aliases": [
+    "You beauty"
+   ]
+  },
+  {
+   "answer": "Strewth",
+   "tier": 2,
+   "aliases": [
+    "Struth"
+   ]
+  },
+  {
+   "answer": "Crikey",
+   "tier": 2
+  },
+  {
+   "answer": "Stone the crows",
+   "tier": 2
+  },
+  {
+   "answer": "Hooroo",
+   "tier": 2
+  },
+  {
+   "answer": "Ta-ta",
+   "tier": 2
+  },
+  {
+   "answer": "See ya later",
+   "tier": 2
+  },
+  {
+   "answer": "Ta",
+   "tier": 2
+  },
+  {
+   "answer": "Reckon",
+   "tier": 2
+  },
+  {
+   "answer": "She'll be right",
+   "aliases": [
+    "She'll be apples"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bludger",
+   "aliases": [
+    "Dole bludger"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dunny",
+   "tier": 2
+  },
+  {
+   "answer": "Doona",
+   "tier": 2
+  },
+  {
+   "answer": "Tinny",
+   "aliases": [
+    "Tinnie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Slab",
+   "tier": 2
+  },
+  {
+   "answer": "Goon",
+   "aliases": [
+    "Goon bag"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tradie",
+   "tier": 3
+  },
+  {
+   "answer": "Sparky",
+   "tier": 3
+  },
+  {
+   "answer": "Chippy",
+   "tier": 3
+  },
+  {
+   "answer": "Brickie",
+   "tier": 3
+  },
+  {
+   "answer": "Truckie",
+   "tier": 3
+  },
+  {
+   "answer": "Postie",
+   "tier": 3
+  },
+  {
+   "answer": "Garbo",
+   "tier": 3
+  },
+  {
+   "answer": "Ambo",
+   "tier": 3
+  },
+  {
+   "answer": "Rellies",
+   "aliases": [
+    "Rello"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Uni",
+   "tier": 3
+  },
+  {
+   "answer": "Defo",
+   "tier": 3
+  },
+  {
+   "answer": "Devo",
+   "aliases": [
+    "Devastated"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cark it",
+   "aliases": [
+    "Carked it"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chuck a sickie",
+   "aliases": [
+    "Sickie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chuck a U-ey",
+   "aliases": [
+    "U-ey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chockers",
+   "aliases": [
+    "Chock-a-block"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dead set",
+   "tier": 3
+  },
+  {
+   "answer": "Deadset legend",
+   "aliases": [
+    "Legend"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ankle biter",
+   "aliases": [
+    "Ankle biters"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Billabong",
+   "tier": 3
+  },
+  {
+   "answer": "Bush",
+   "tier": 3
+  },
+  {
+   "answer": "Outback",
+   "tier": 3
+  },
+  {
+   "answer": "Back of Bourke",
+   "tier": 3
+  },
+  {
+   "answer": "Woop Woop",
+   "tier": 3
+  },
+  {
+   "answer": "Beyond the black stump",
+   "tier": 3
+  },
+  {
+   "answer": "Cobber",
+   "tier": 3
+  },
+  {
+   "answer": "Digger",
+   "tier": 3
+  },
+  {
+   "answer": "Larrikin",
+   "tier": 3
+  },
+  {
+   "answer": "Sheila",
+   "tier": 3
+  },
+  {
+   "answer": "Bloke",
+   "tier": 3
+  },
+  {
+   "answer": "Fossick",
+   "tier": 3
+  },
+  {
+   "answer": "Grog",
+   "tier": 3
+  },
+  {
+   "answer": "Hard yakka",
+   "aliases": [
+    "Yakka"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Knackered",
+   "tier": 3
+  },
+  {
+   "answer": "Stuffed",
+   "tier": 3
+  },
+  {
+   "answer": "Buggered",
+   "tier": 3
+  },
+  {
+   "answer": "Spewin",
+   "aliases": [
+    "Spewing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Toey",
+   "tier": 3
+  },
+  {
+   "answer": "Ocker",
+   "tier": 3
+  },
+  {
+   "answer": "Yobbo",
+   "aliases": [
+    "Yob"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wowser",
+   "tier": 3
+  },
+  {
+   "answer": "Whinge",
+   "aliases": [
+    "Whinger"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mexican",
+   "tier": 3
+  },
+  {
+   "answer": "Banana bender",
+   "tier": 3
+  },
+  {
+   "answer": "Sandgroper",
+   "tier": 3
+  },
+  {
+   "answer": "Cockroach",
+   "tier": 3
+  },
+  {
+   "answer": "Croweater",
+   "tier": 3
+  },
+  {
+   "answer": "Taswegian",
+   "aliases": [
+    "Tassie",
+    "Tazzie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rack off",
+   "tier": 3
+  },
+  {
+   "answer": "Hit the frog and toad",
+   "tier": 3
+  },
+  {
+   "answer": "Flat out like a lizard drinking",
+   "tier": 3
+  },
+  {
+   "answer": "Not my bowl of rice",
+   "tier": 3
+  },
+  {
+   "answer": "Dog's breakfast",
+   "tier": 3
+  },
+  {
+   "answer": "Bob's your uncle",
+   "tier": 3
+  },
+  {
+   "answer": "Bush telly",
+   "tier": 3
+  },
+  {
+   "answer": "Budgie smugglers",
+   "tier": 3
+  },
+  {
+   "answer": "Fang it",
+   "tier": 3
+  },
+  {
+   "answer": "Hoon",
+   "tier": 3
+  },
+  {
+   "answer": "Hoons",
+   "tier": 3
+  },
+  {
+   "answer": "Grouse",
+   "tier": 3
+  },
+  {
+   "answer": "Spit the dummy",
+   "tier": 3
+  },
+  {
+   "answer": "Wag",
+   "aliases": [
+    "Wagging"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pash",
+   "tier": 3
+  },
+  {
+   "answer": "Pozzy",
+   "aliases": [
+    "Possie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sav",
+   "aliases": [
+    "Savs",
+    "Saveloy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Choccy",
+   "tier": 4
+  },
+  {
+   "answer": "Biccy",
+   "aliases": [
+    "Bikkie"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Chunder",
+   "tier": 4
+  },
+  {
+   "answer": "Cactus",
+   "tier": 4
+  },
+  {
+   "answer": "Stickybeak",
+   "tier": 4
+  },
+  {
+   "answer": "Shonky",
+   "tier": 4
+  },
+  {
+   "answer": "Ridgy-didge",
+   "tier": 4
+  },
+  {
+   "answer": "Bodgy",
+   "tier": 4
+  },
+  {
+   "answer": "Sook",
+   "aliases": [
+    "Sooky"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dobber",
+   "aliases": [
+    "Dob",
+    "Dob in"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bonzer",
+   "aliases": [
+    "Bonza"
+   ],
+   "tier": 6,
+   "lore": "Old Aussie for excellent, recorded from about 1904. Some think it comes from bonanza, a rich vein of gold. Few people under eighty say it now."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Australia",
+   "aliases": [
+    "Aussie",
+    "Kangaroo",
+    "Koala",
+    "Vegemite",
+    "Slang"
+   ],
+   "reason": "Which word? The deep wants the slang."
+  }
+ ],
+ "section": "Our region"
+}

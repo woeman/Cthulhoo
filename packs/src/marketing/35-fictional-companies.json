@@ -1,0 +1,1175 @@
+{
+ "id": "marketing-fictional-companies",
+ "text": "Name a fictional company.",
+ "category": "misc",
+ "flavor": "Their towers stand only in stories, yet their shares still trade in the dark below the waves.",
+ "rules": "Any made-up company, corporation, shop or brand from film, TV, books, comics or games.",
+ "answers": [
+  {
+   "answer": "Acme",
+   "aliases": [
+    "Acme Corporation",
+    "Acme Corp"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Wayne Enterprises",
+   "aliases": [
+    "Wayne Industries",
+    "Wayne Corp",
+    "Wayne Tech"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Stark Industries",
+   "aliases": [
+    "Stark Enterprises",
+    "Stark Tech"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Wonka",
+   "aliases": [
+    "Wonka Industries",
+    "Willy Wonka's Chocolate Factory",
+    "Wonka Chocolate Factory",
+    "Wonka Factory",
+    "Wonka's"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Umbrella Corporation",
+   "aliases": [
+    "Umbrella",
+    "Umbrella Corp"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dunder Mifflin",
+   "aliases": [
+    "Dunder Mifflin Paper Company"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Monsters Inc",
+   "aliases": [
+    "Monsters Incorporated"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Krusty Krab",
+   "aliases": [
+    "Chum Bucket"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Los Pollos Hermanos",
+   "aliases": [
+    "Pollos Hermanos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cyberdyne",
+   "aliases": [
+    "Cyberdyne Systems",
+    "Skynet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Weyland-Yutani",
+   "aliases": [
+    "Weyland Corp",
+    "Weyland Corporation",
+    "The Company"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tyrell Corporation",
+   "aliases": [
+    "Tyrell",
+    "Tyrell Corp"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oscorp",
+   "aliases": [
+    "Oscorp Industries"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "LexCorp",
+   "tier": 2
+  },
+  {
+   "answer": "Initech",
+   "tier": 2
+  },
+  {
+   "answer": "Vandelay Industries",
+   "aliases": [
+    "Vandelay"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bluth Company",
+   "aliases": [
+    "Bluth's Original Frozen Banana Stand",
+    "Bluth's Frozen Bananas",
+    "Banana stand"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Waystar Royco",
+   "aliases": [
+    "Waystar",
+    "Royco"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pied Piper",
+   "aliases": [
+    "Hooli"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Soylent",
+   "aliases": [
+    "Soylent Corporation",
+    "Soylent Green"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gringotts",
+   "aliases": [
+    "Gringotts Wizarding Bank",
+    "Gringotts Bank"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oceanic Airlines",
+   "aliases": [
+    "Oceanic",
+    "Oceanic 815"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Duff",
+   "aliases": [
+    "Duff Beer",
+    "Duff Brewery"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kwik-E-Mart",
+   "tier": 2
+  },
+  {
+   "answer": "Springfield Nuclear Power Plant",
+   "aliases": [
+    "Springfield Nuclear",
+    "Burns' power plant",
+    "Burns Nuclear Plant",
+    "Power plant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Moe's Tavern",
+   "aliases": [
+    "Moe's"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Buy n Large",
+   "aliases": [
+    "BnL"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Planet Express",
+   "tier": 2
+  },
+  {
+   "answer": "Mom's Friendly Robot Company",
+   "aliases": [
+    "MomCorp",
+    "Mom's"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sterling Cooper",
+   "aliases": [
+    "Sterling Cooper Draper Pryce",
+    "SCDP",
+    "Sterling Cooper & Partners"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wolfram & Hart",
+   "tier": 2
+  },
+  {
+   "answer": "Massive Dynamic",
+   "tier": 2
+  },
+  {
+   "answer": "Lacuna",
+   "aliases": [
+    "Lacuna Inc"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Abstergo",
+   "aliases": [
+    "Abstergo Industries"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aperture Science",
+   "aliases": [
+    "Aperture",
+    "Black Mesa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shinra",
+   "aliases": [
+    "Shinra Electric Power Company",
+    "Shinra Company",
+    "Shinra Corp"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vault-Tec",
+   "aliases": [
+    "Nuka-Cola",
+    "RobCo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tricell",
+   "aliases": [
+    "Arasaka",
+    "Militech",
+    "Kang Tao",
+    "Biotechnica"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Encom",
+   "tier": 2
+  },
+  {
+   "answer": "OCP",
+   "aliases": [
+    "Omni Consumer Products"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "InGen",
+   "aliases": [
+    "International Genetic Technologies",
+    "Biosyn"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rekall",
+   "aliases": [
+    "Rekall Inc"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nakatomi",
+   "aliases": [
+    "Nakatomi Corporation",
+    "Nakatomi Trading",
+    "Nakatomi Plaza"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blue Sun",
+   "aliases": [
+    "Blue Sun Corporation"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wernham Hogg",
+   "aliases": [
+    "Wernham Hogg Paper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Prestige Worldwide",
+   "aliases": [
+    "Prestige Worldwide Wide Wide Wide"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Strickland Propane",
+   "aliases": [
+    "Strickland"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paddy's Pub",
+   "aliases": [
+    "Paddy's Irish Pub"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Central Perk",
+   "aliases": [
+    "Central Perk Café"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bubba Gump",
+   "aliases": [
+    "Bubba Gump Shrimp",
+    "Bubba Gump Shrimp Company",
+    "Bubba Gump Shrimp Co"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mooby's",
+   "tier": 2
+  },
+  {
+   "answer": "Big Kahuna Burger",
+   "aliases": [
+    "Big Kahuna"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pizza Planet",
+   "tier": 2
+  },
+  {
+   "answer": "Al's Toy Barn",
+   "tier": 2
+  },
+  {
+   "answer": "Lunar Industries",
+   "aliases": [
+    "Sarang"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bada Bing",
+   "aliases": [
+    "Satriale's",
+    "Satriale's Pork Store"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Globex",
+   "aliases": [
+    "Globex Corporation"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ollivanders",
+   "tier": 2
+  },
+  {
+   "answer": "Zonko's",
+   "tier": 2
+  },
+  {
+   "answer": "Weasleys' Wizard Wheezes",
+   "tier": 2
+  },
+  {
+   "answer": "Honeydukes",
+   "tier": 2
+  },
+  {
+   "answer": "Borgin and Burkes",
+   "tier": 2
+  },
+  {
+   "answer": "Flourish and Blotts",
+   "tier": 2
+  },
+  {
+   "answer": "Madam Malkin's",
+   "tier": 2
+  },
+  {
+   "answer": "The Leaky Cauldron",
+   "tier": 2
+  },
+  {
+   "answer": "Three Broomsticks",
+   "tier": 2
+  },
+  {
+   "answer": "Daily Prophet",
+   "tier": 2
+  },
+  {
+   "answer": "Daily Planet",
+   "aliases": [
+    "Daily Bugle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spacely Sprockets",
+   "aliases": [
+    "Spacely Space Sprockets",
+    "Cogswell Cogs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Slate Rock and Gravel",
+   "aliases": [
+    "Slate Rock and Gravel Company",
+    "Bedrock Quarry"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sirius Cybernetics Corporation",
+   "aliases": [
+    "Sirius Cybernetics"
+   ],
+   "tier": 6,
+   "lore": "In Douglas Adams' Hitchhiker's Guide, its complaints division covered the major land masses of three planets. \"Share and Enjoy.\""
+  },
+  {
+   "answer": "Yoyodyne",
+   "aliases": [
+    "Yoyodyne Propulsion Systems"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mega-Lo-Mart",
+   "tier": 3
+  },
+  {
+   "answer": "Rich Industries",
+   "aliases": [
+    "Richie Rich Industries"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "McDowell's",
+   "tier": 2
+  },
+  {
+   "answer": "Wonka Bar",
+   "aliases": [
+    "Everlasting Gobstopper"
+   ],
+   "tier": 2,
+   "lore": "A Wonka sweet, which is close enough to Wonka himself."
+  },
+  {
+   "answer": "Ghostbusters",
+   "aliases": [
+    "Ghostbusters Inc"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cheers",
+   "aliases": [
+    "Cheers bar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kim's Convenience",
+   "tier": 3,
+   "aliases": [
+    "Rose Apparel",
+    "Rosebud Motel",
+    "Rose Video"
+   ]
+  },
+  {
+   "answer": "Bob's Burgers",
+   "tier": 3
+  },
+  {
+   "answer": "Jimmy Pesto's",
+   "tier": 3
+  },
+  {
+   "answer": "Pawnee Parks",
+   "tier": 3
+  },
+  {
+   "answer": "Paunch Burger",
+   "tier": 3
+  },
+  {
+   "answer": "Gryzzl",
+   "tier": 3
+  },
+  {
+   "answer": "Very Good Building Company",
+   "tier": 3
+  },
+  {
+   "answer": "Sweetums",
+   "tier": 3
+  },
+  {
+   "answer": "Ajax",
+   "aliases": [
+    "Ajax Corporation",
+    "Ajax Liquor Store"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "ZorgIndustries",
+   "aliases": [
+    "Zorg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spectre",
+   "tier": 2
+  },
+  {
+   "answer": "Quantum",
+   "tier": 2
+  },
+  {
+   "answer": "Octopus",
+   "tier": 2
+  },
+  {
+   "answer": "Universal Exports",
+   "tier": 2,
+   "aliases": [
+    "Universal Export"
+   ]
+  },
+  {
+   "answer": "Hudsucker Industries",
+   "aliases": [
+    "Hudsucker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dharma Initiative",
+   "aliases": [
+    "Dharma",
+    "Hanso Foundation",
+    "Widmore Industries",
+    "Mr Cluck's Chicken Shack"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gekko & Co",
+   "tier": 2
+  },
+  {
+   "answer": "Bluestar Airlines",
+   "tier": 2,
+   "aliases": [
+    "Bluestar"
+   ]
+  },
+  {
+   "answer": "Stratton Oakmont",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Stratton Oakmont was horribly real. The deep accepts it, with a stern look at Jordan Belfort."
+    }
+   ]
+  },
+  {
+   "answer": "Benthic Petroleum",
+   "tier": 2
+  },
+  {
+   "answer": "Tyrell Systems",
+   "tier": 2
+  },
+  {
+   "answer": "Veidt Enterprises",
+   "tier": 2
+  },
+  {
+   "answer": "Pym Technologies",
+   "tier": 2
+  },
+  {
+   "answer": "Hammer Industries",
+   "tier": 2
+  },
+  {
+   "answer": "Roxxon",
+   "tier": 2
+  },
+  {
+   "answer": "Kord Industries",
+   "tier": 2
+  },
+  {
+   "answer": "Queen Consolidated",
+   "tier": 2
+  },
+  {
+   "answer": "Merdeka Oil",
+   "tier": 2
+  },
+  {
+   "answer": "Rand Corporation",
+   "tier": 2
+  },
+  {
+   "answer": "Alchemax",
+   "tier": 2
+  },
+  {
+   "answer": "Damage Control",
+   "tier": 2
+  },
+  {
+   "answer": "AIM",
+   "tier": 2,
+   "aliases": [
+    "Advanced Idea Mechanics"
+   ]
+  },
+  {
+   "answer": "HYDRA",
+   "tier": 2
+  },
+  {
+   "answer": "SHIELD",
+   "tier": 2
+  },
+  {
+   "answer": "Very Big Corporation of America",
+   "aliases": [
+    "VBCA"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mr Sparkle",
+   "tier": 2
+  },
+  {
+   "answer": "Ah! Fudge",
+   "tier": 2
+  },
+  {
+   "answer": "Buzz Cola",
+   "tier": 2
+  },
+  {
+   "answer": "Krusty-O's",
+   "tier": 2,
+   "aliases": [
+    "Krusty Burger"
+   ]
+  },
+  {
+   "answer": "Lard Lad",
+   "tier": 2,
+   "aliases": [
+    "Lard Lad Donuts"
+   ]
+  },
+  {
+   "answer": "Try-N-Save",
+   "tier": 2
+  },
+  {
+   "answer": "Leftorium",
+   "tier": 2
+  },
+  {
+   "answer": "Android's Dungeon",
+   "tier": 2
+  },
+  {
+   "answer": "Frying Dutchman",
+   "tier": 2
+  },
+  {
+   "answer": "Fawlty Towers",
+   "tier": 2
+  },
+  {
+   "answer": "Grace Brothers",
+   "tier": 2
+  },
+  {
+   "answer": "Are You Being Served",
+   "tier": 2
+  },
+  {
+   "answer": "Trotters Independent Traders",
+   "tier": 2,
+   "aliases": [
+    "Trotters Independent Trading"
+   ]
+  },
+  {
+   "answer": "TITCO",
+   "tier": 2
+  },
+  {
+   "answer": "Nelson Mandela House",
+   "tier": 2
+  },
+  {
+   "answer": "Wonder Corp",
+   "aliases": [
+    "Kingsman",
+    "Kingsman tailors",
+    "Valentine Corp"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pendant Publishing",
+   "tier": 2
+  },
+  {
+   "answer": "Kramerica",
+   "tier": 2,
+   "aliases": [
+    "Kramerica Industries"
+   ]
+  },
+  {
+   "answer": "Vandelay Imports",
+   "tier": 2
+  },
+  {
+   "answer": "Monk's Café",
+   "tier": 2
+  },
+  {
+   "answer": "J. Peterman",
+   "tier": 2,
+   "aliases": [
+    "Peterman"
+   ]
+  },
+  {
+   "answer": "Brawndo",
+   "aliases": [
+    "Brawndo The Thirst Mutilator"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Roy Industries",
+   "aliases": [
+    "Rapture",
+    "Ryan Industries",
+    "Fontaine Futuristics",
+    "Sinclair Solutions"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kwik Stop",
+   "aliases": [
+    "Quick Stop",
+    "Quick Stop Groceries",
+    "RST Video",
+    "Mooby"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dalmatian Plantation",
+   "aliases": [
+    "Cruella's",
+    "House of DeVil",
+    "De Vil"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Walley World",
+   "aliases": [
+    "Wally World"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bates Motel",
+   "tier": 2
+  },
+  {
+   "answer": "Overlook Hotel",
+   "tier": 2,
+   "aliases": [
+    "Overlook",
+    "Hotel California",
+    "Grand Budapest Hotel",
+    "Grand Budapest",
+    "Dolphin Hotel"
+   ]
+  },
+  {
+   "answer": "Continental",
+   "tier": 2
+  },
+  {
+   "answer": "Hotel Transylvania",
+   "tier": 2
+  },
+  {
+   "answer": "Shady Pines",
+   "aliases": [
+    "Shady Pines Retirement Home"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Summer Bay Diner",
+   "tier": 2
+  },
+  {
+   "answer": "Summer Bay Surf Club",
+   "tier": 2
+  },
+  {
+   "answer": "Bayside Diner",
+   "tier": 2
+  },
+  {
+   "answer": "Lassiters",
+   "tier": 2,
+   "aliases": [
+    "Lassiters Hotel"
+   ]
+  },
+  {
+   "answer": "The Waterhole",
+   "tier": 2
+  },
+  {
+   "answer": "Scarlet Bar",
+   "tier": 2
+  },
+  {
+   "answer": "Harold's Store",
+   "tier": 2
+  },
+  {
+   "answer": "Grease Monkeys",
+   "tier": 2
+  },
+  {
+   "answer": "Erinsborough High",
+   "tier": 2
+  },
+  {
+   "answer": "Nation Building Authority",
+   "aliases": [
+    "NBA"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Arkham Asylum",
+   "tier": 4
+  },
+  {
+   "answer": "Ace Chemicals",
+   "tier": 4
+  },
+  {
+   "answer": "Gotham Gazette",
+   "tier": 4
+  },
+  {
+   "answer": "Iceberg Lounge",
+   "tier": 4
+  },
+  {
+   "answer": "Kord Omniversal",
+   "tier": 4
+  },
+  {
+   "answer": "Wayne Foundation",
+   "tier": 4
+  },
+  {
+   "answer": "Ferris Aircraft",
+   "tier": 4
+  },
+  {
+   "answer": "Ellingson Mineral",
+   "tier": 4
+  },
+  {
+   "answer": "Gattaca",
+   "tier": 4
+  },
+  {
+   "answer": "Tessier-Ashpool",
+   "tier": 4
+  },
+  {
+   "answer": "Hosaka",
+   "tier": 4
+  },
+  {
+   "answer": "Maas Biolabs",
+   "tier": 4
+  },
+  {
+   "answer": "Sense/Net",
+   "tier": 4
+  },
+  {
+   "answer": "Ono-Sendai",
+   "tier": 4
+  },
+  {
+   "answer": "Mitsubishi-Genentech",
+   "tier": 4
+  },
+  {
+   "answer": "Brown & Brown",
+   "tier": 4
+  },
+  {
+   "answer": "Sternwood",
+   "tier": 4
+  },
+  {
+   "answer": "Duke & Duke",
+   "tier": 4,
+   "aliases": [
+    "Duke & Duke Commodity Brokers"
+   ]
+  },
+  {
+   "answer": "Randolph and Mortimer",
+   "tier": 4
+  },
+  {
+   "answer": "Clifford Bros",
+   "tier": 4
+  },
+  {
+   "answer": "Teldar Paper",
+   "tier": 4
+  },
+  {
+   "answer": "Rio Grande Pictures",
+   "tier": 4
+  },
+  {
+   "answer": "Kinderhook",
+   "tier": 4
+  },
+  {
+   "answer": "Spishak",
+   "tier": 4
+  },
+  {
+   "answer": "Gizmonic Institute",
+   "tier": 4
+  },
+  {
+   "answer": "Gizmonics",
+   "tier": 4
+  },
+  {
+   "answer": "Cybertron",
+   "tier": 4
+  },
+  {
+   "answer": "Sentinel Services",
+   "tier": 4
+  },
+  {
+   "answer": "Primatech",
+   "tier": 4
+  },
+  {
+   "answer": "Pembrook",
+   "tier": 4
+  },
+  {
+   "answer": "Initrode",
+   "tier": 4
+  },
+  {
+   "answer": "Chotchkie's",
+   "tier": 4
+  },
+  {
+   "answer": "Flingers",
+   "tier": 4
+  },
+  {
+   "answer": "Penetrode",
+   "tier": 4
+  },
+  {
+   "answer": "Intertrode",
+   "tier": 4
+  },
+  {
+   "answer": "Ultor",
+   "tier": 4,
+   "aliases": [
+    "Ultor Corp"
+   ]
+  },
+  {
+   "answer": "Ingsoc",
+   "tier": 4
+  },
+  {
+   "answer": "Ministry of Truth",
+   "tier": 4
+  },
+  {
+   "answer": "Central Services",
+   "tier": 4
+  },
+  {
+   "answer": "Department of Records",
+   "tier": 4
+  },
+  {
+   "answer": "Shimazu",
+   "tier": 4
+  },
+  {
+   "answer": "Tai Yong Medical",
+   "tier": 4
+  },
+  {
+   "answer": "Sarif Industries",
+   "tier": 4
+  },
+  {
+   "answer": "Versalife",
+   "tier": 4
+  },
+  {
+   "answer": "Page Industries",
+   "tier": 4
+  },
+  {
+   "answer": "Jenson",
+   "tier": 4
+  },
+  {
+   "answer": "Fraser Industries",
+   "tier": 4
+  },
+  {
+   "answer": "Spacer's Choice",
+   "tier": 4
+  },
+  {
+   "answer": "Auntie Cleo's",
+   "tier": 4
+  },
+  {
+   "answer": "Halcyon Holdings",
+   "tier": 4
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Corporation",
+   "aliases": [
+    "Corp",
+    "Business",
+    "Firm",
+    "Megacorp",
+    "Evil corporation",
+    "Startup",
+    "Shop",
+    "Brand",
+    "Factory"
+   ],
+   "reason": "Which one? The deep wants a name on the letterhead."
+  },
+  {
+   "answer": "Apple",
+   "aliases": [
+    "Google",
+    "Microsoft",
+    "Amazon",
+    "Enron",
+    "Tesla",
+    "Coca-Cola",
+    "McDonald's",
+    "Nike",
+    "Disney",
+    "Pixar",
+    "Marvel",
+    "Warner Bros"
+   ],
+   "reason": "That one is all too real. The deep wants an invented company."
+  }
+ ],
+ "section": "Brands"
+}

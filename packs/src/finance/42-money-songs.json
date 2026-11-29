@@ -1,0 +1,441 @@
+{
+ "id": "finance-money-songs",
+ "text": "Name a song about money.",
+ "category": "culture",
+ "flavor": "The jukebox in the drowned bar still plays, if you feed it a coin. It only knows songs about coins.",
+ "rules": "Any song whose main subject is money, wealth, being rich or being broke, by its title.",
+ "answers": [
+  {
+   "answer": "Money",
+   "aliases": [
+    "Money Pink Floyd",
+    "Pink Floyd Money"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Money, Money, Money",
+   "aliases": [
+    "Money Money Money ABBA"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Price Tag",
+   "tier": 1
+  },
+  {
+   "answer": "Can't Buy Me Love",
+   "tier": 1
+  },
+  {
+   "answer": "Material Girl",
+   "tier": 1
+  },
+  {
+   "answer": "Gold Digger",
+   "tier": 1
+  },
+  {
+   "answer": "Billionaire",
+   "tier": 1
+  },
+  {
+   "answer": "Money for Nothing",
+   "tier": 2
+  },
+  {
+   "answer": "Bills, Bills, Bills",
+   "tier": 2
+  },
+  {
+   "answer": "Rich Girl",
+   "tier": 2
+  },
+  {
+   "answer": "If I Had $1000000",
+   "aliases": [
+    "If I Had a Million Dollars",
+    "If I Had 1000000 Dollars",
+    "Million Dollars"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Money (That's What I Want)",
+   "aliases": [
+    "That's What I Want"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mo Money Mo Problems",
+   "aliases": [
+    "More Money More Problems"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "C.R.E.A.M.",
+   "aliases": [
+    "Cash Rules Everything Around Me"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Taxman",
+   "tier": 2
+  },
+  {
+   "answer": "For the Love of Money",
+   "tier": 2
+  },
+  {
+   "answer": "Rich Man's World",
+   "aliases": [
+    "Money Money Money Rich Man's World"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "If I Were a Rich Man",
+   "tier": 2
+  },
+  {
+   "answer": "Diamonds Are a Girl's Best Friend",
+   "tier": 2
+  },
+  {
+   "answer": "Money Talks",
+   "tier": 2
+  },
+  {
+   "answer": "Dirty Cash",
+   "aliases": [
+    "Dirty Cash Money Talks"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pay Me My Money Down",
+   "tier": 2
+  },
+  {
+   "answer": "Sixteen Tons",
+   "tier": 2
+  },
+  {
+   "answer": "Brother, Can You Spare a Dime",
+   "tier": 2
+  },
+  {
+   "answer": "Shut Up and Take My Money",
+   "tier": 2
+  },
+  {
+   "answer": "Rent",
+   "aliases": [
+    "Seasons of Love"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Rent is the musical and the song. The deep pays it either way."
+    }
+   ]
+  },
+  {
+   "answer": "Cheap Thrills",
+   "tier": 2
+  },
+  {
+   "answer": "Royals",
+   "tier": 2
+  },
+  {
+   "answer": "Thrift Shop",
+   "tier": 2
+  },
+  {
+   "answer": "7 Rings",
+   "aliases": [
+    "Seven Rings"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bank Account",
+   "tier": 2
+  },
+  {
+   "answer": "Money Trees",
+   "tier": 2
+  },
+  {
+   "answer": "Bodak Yellow",
+   "tier": 2
+  },
+  {
+   "answer": "Rich Flex",
+   "tier": 2
+  },
+  {
+   "answer": "Bad and Boujee",
+   "tier": 3
+  },
+  {
+   "answer": "Started from the Bottom",
+   "tier": 3
+  },
+  {
+   "answer": "Pay Day",
+   "tier": 3
+  },
+  {
+   "answer": "Working for the Weekend",
+   "aliases": [
+    "Workin' for the Weekend"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "9 to 5",
+   "aliases": [
+    "Nine to Five"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Take This Job and Shove It",
+   "tier": 3
+  },
+  {
+   "answer": "She Works Hard for the Money",
+   "tier": 2
+  },
+  {
+   "answer": "Get Rich or Die Tryin'",
+   "tier": 2
+  },
+  {
+   "answer": "Money Maker",
+   "tier": 3
+  },
+  {
+   "answer": "Money Talks AC/DC",
+   "tier": 3
+  },
+  {
+   "answer": "Bank Robber",
+   "tier": 3
+  },
+  {
+   "answer": "Opportunities",
+   "aliases": [
+    "Opportunities (Let's Make Lots of Money)",
+    "Let's Make Lots of Money"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Common People",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "About class more than cash, but it all comes down to money in the end."
+    }
+   ]
+  },
+  {
+   "answer": "Gimme the Loot",
+   "tier": 2
+  },
+  {
+   "answer": "Lotto",
+   "aliases": [
+    "Lottery"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pennies from Heaven",
+   "tier": 3
+  },
+  {
+   "answer": "We're in the Money",
+   "tier": 3
+  },
+  {
+   "answer": "Big Spender",
+   "aliases": [
+    "Hey Big Spender"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hard Times",
+   "tier": 3
+  },
+  {
+   "answer": "Money Honey",
+   "tier": 2
+  },
+  {
+   "answer": "Easy Money",
+   "tier": 3
+  },
+  {
+   "answer": "Blood Money",
+   "tier": 3
+  },
+  {
+   "answer": "Dead Presidents",
+   "tier": 2
+  },
+  {
+   "answer": "Hard Knock Life",
+   "aliases": [
+    "Hard Knock Life (Ghetto Anthem)"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fast Car",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "About wanting out of being broke. The deep has been there."
+    }
+   ]
+  },
+  {
+   "answer": "Big Yellow Taxi",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Paradise paved for a parking lot: a song about what money costs. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Born in the USA",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "More about hard times than money. The deep lets it pass, like a closed factory."
+    }
+   ]
+  },
+  {
+   "answer": "Allentown",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "More about hard times than money. The deep lets it pass, like a closed factory."
+    }
+   ]
+  },
+  {
+   "answer": "My Hometown",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "More about hard times than money. The deep lets it pass, like a closed factory."
+    }
+   ]
+  },
+  {
+   "answer": "Mercedes Benz",
+   "aliases": [
+    "Oh Lord Won't You Buy Me a Mercedes Benz"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Money Changes Everything",
+   "tier": 3
+  },
+  {
+   "answer": "Cash Machine",
+   "tier": 3
+  },
+  {
+   "answer": "Mo Money",
+   "tier": 3
+  },
+  {
+   "answer": "All About the Benjamins",
+   "tier": 3
+  },
+  {
+   "answer": "Ka-Ching!",
+   "tier": 3
+  },
+  {
+   "answer": "Bling Bling",
+   "tier": 3
+  },
+  {
+   "answer": "Get Money",
+   "tier": 3
+  },
+  {
+   "answer": "Paid in Full",
+   "tier": 3
+  },
+  {
+   "answer": "Rich Kids",
+   "tier": 3
+  },
+  {
+   "answer": "Wall Street Shuffle",
+   "tier": 3
+  },
+  {
+   "answer": "Lottery Ticket",
+   "tier": 3
+  },
+  {
+   "answer": "Free Money",
+   "tier": 3
+  },
+  {
+   "answer": "Penny Lane",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Named for a street, not a coin. The deep lets it in on a technicality."
+    }
+   ]
+  },
+  {
+   "answer": "Coin-Operated Boy",
+   "tier": 3
+  },
+  {
+   "answer": "Hard Times Come Again No More",
+   "aliases": [
+    "Hard Times Come Again"
+   ],
+   "tier": 6,
+   "lore": "Stephen Foster's 1854 plea for the poor. Its writer died in a New York charity ward ten years later with 38 cents in his pocket."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Song",
+   "aliases": [
+    "Music",
+    "Money song",
+    "Rap",
+    "Hip hop",
+    "Pop",
+    "Jingle",
+    "Theme song",
+    "Anthem"
+   ],
+   "reason": "Which song? The deep wants a title."
+  }
+ ],
+ "section": "Money in culture"
+}

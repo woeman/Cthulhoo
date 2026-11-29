@@ -1,0 +1,434 @@
+{
+ "id": "languages-yiddish-loanwords",
+ "text": "Name a word English has borrowed from Yiddish.",
+ "category": "language",
+ "flavor": "Chutzpah, schmooze and a little kvetching. The deep has been called a schlemiel, and it took it well.",
+ "rules": "Any English word that came from Yiddish, with any common spelling.",
+ "answers": [
+  {
+   "answer": "Chutzpah",
+   "aliases": [
+    "Chutzpa",
+    "Hutzpah"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Glitch",
+   "tier": 1
+  },
+  {
+   "answer": "Schmooze",
+   "aliases": [
+    "Shmooze"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Klutz",
+   "tier": 1
+  },
+  {
+   "answer": "Kosher",
+   "tier": 1
+  },
+  {
+   "answer": "Bagel",
+   "aliases": [
+    "Bagels"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Oy vey",
+   "aliases": [
+    "Oy",
+    "Oy vey iz mir"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kvetch",
+   "tier": 2
+  },
+  {
+   "answer": "Schmuck",
+   "aliases": [
+    "Shmuck"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Schlep",
+   "aliases": [
+    "Shlep",
+    "Schlepp"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spiel",
+   "tier": 2
+  },
+  {
+   "answer": "Mensch",
+   "tier": 2
+  },
+  {
+   "answer": "Maven",
+   "aliases": [
+    "Mavin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nosh",
+   "tier": 2
+  },
+  {
+   "answer": "Shtick",
+   "aliases": [
+    "Schtick"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tchotchke",
+   "aliases": [
+    "Chotchke",
+    "Tsatske"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Schmaltz",
+   "aliases": [
+    "Schmaltzy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kitsch",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "That one is German, though Yiddish speakers used it too. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Zilch",
+   "tier": 2
+  },
+  {
+   "answer": "Shmear",
+   "aliases": [
+    "Schmear"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lox",
+   "tier": 2
+  },
+  {
+   "answer": "Pastrami",
+   "tier": 2
+  },
+  {
+   "answer": "Latke",
+   "aliases": [
+    "Latkes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blintz",
+   "aliases": [
+    "Blintzes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Knish",
+   "tier": 2
+  },
+  {
+   "answer": "Kibitz",
+   "aliases": [
+    "Kibbitz"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Meshuga",
+   "aliases": [
+    "Meshugga",
+    "Meshuggener"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nebbish",
+   "tier": 2
+  },
+  {
+   "answer": "Nudnik",
+   "tier": 2
+  },
+  {
+   "answer": "Putz",
+   "tier": 2
+  },
+  {
+   "answer": "Schlemiel",
+   "aliases": [
+    "Shlemiel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Schlimazel",
+   "aliases": [
+    "Shlimazel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Schnoz",
+   "aliases": [
+    "Schnozz",
+    "Schnozzle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shmutz",
+   "aliases": [
+    "Schmutz"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shalom",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Hebrew more than Yiddish, but Yiddish speakers use it too. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Mazel tov",
+   "aliases": [
+    "Mazal tov"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yenta",
+   "aliases": [
+    "Yente"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bubbe",
+   "tier": 3,
+   "aliases": [
+    "Bubbie",
+    "Bubby"
+   ]
+  },
+  {
+   "answer": "Zayde",
+   "tier": 3
+  },
+  {
+   "answer": "Gelt",
+   "tier": 3
+  },
+  {
+   "answer": "Ganef",
+   "aliases": [
+    "Gonif"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gesundheit",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "German really, but American Jews spread it. The deep says bless you."
+    }
+   ]
+  },
+  {
+   "answer": "Glitzy",
+   "aliases": [
+    "Glitz"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bupkis",
+   "aliases": [
+    "Bubkes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dreck",
+   "tier": 3
+  },
+  {
+   "answer": "Fress",
+   "tier": 3
+  },
+  {
+   "answer": "Kvell",
+   "tier": 3
+  },
+  {
+   "answer": "Kishkes",
+   "tier": 3
+  },
+  {
+   "answer": "Megillah",
+   "aliases": [
+    "Whole megillah"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mishmash",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Older than Yiddish, but Yiddish gave it a boost. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Mitzvah",
+   "tier": 3
+  },
+  {
+   "answer": "Nu",
+   "tier": 3
+  },
+  {
+   "answer": "Plotz",
+   "tier": 3
+  },
+  {
+   "answer": "Schlock",
+   "tier": 3
+  },
+  {
+   "answer": "Schmatte",
+   "aliases": [
+    "Shmatte"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Schmo",
+   "aliases": [
+    "Shmo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Schvitz",
+   "aliases": [
+    "Shvitz"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shamus",
+   "tier": 3
+  },
+  {
+   "answer": "Shlub",
+   "aliases": [
+    "Schlub"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shtetl",
+   "tier": 3
+  },
+  {
+   "answer": "Shul",
+   "tier": 3
+  },
+  {
+   "answer": "Shmendrik",
+   "tier": 3
+  },
+  {
+   "answer": "Tush",
+   "aliases": [
+    "Tushie",
+    "Tuchus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Verklempt",
+   "tier": 3
+  },
+  {
+   "answer": "Yarmulke",
+   "tier": 3
+  },
+  {
+   "answer": "Bialy",
+   "tier": 3
+  },
+  {
+   "answer": "Challah",
+   "tier": 3
+  },
+  {
+   "answer": "Gefilte fish",
+   "tier": 3
+  },
+  {
+   "answer": "Kugel",
+   "tier": 3
+  },
+  {
+   "answer": "Rugelach",
+   "tier": 3
+  },
+  {
+   "answer": "Klezmer",
+   "tier": 4
+  },
+  {
+   "answer": "Fartootst",
+   "aliases": [
+    "Farblondzhet"
+   ],
+   "tier": 6,
+   "lore": "Yiddish for muddled and befuddled, or utterly lost. A few New Yorkers still use them, usually about the subway."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Yiddish word",
+   "aliases": [
+    "Hebrew",
+    "Jewish",
+    "German"
+   ],
+   "reason": "Which word? The deep wants an example."
+  }
+ ],
+ "section": "Borrowed words"
+}

@@ -1,0 +1,537 @@
+{
+ "id": "chemistry-scientific-laws",
+ "text": "Name a scientific law, principle or theory.",
+ "category": "science",
+ "flavor": "The rules the universe never breaks, mostly. The deep has a few exceptions it keeps quiet about.",
+ "rules": "Any named law, principle, theory or effect from physics, chemistry, biology or astronomy.",
+ "answers": [
+  {
+   "answer": "Newton's laws of motion",
+   "aliases": [
+    "Newton's laws",
+    "Laws of motion",
+    "Newton's first law",
+    "Newton's second law",
+    "Newton's third law",
+    "F=ma"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gravity",
+   "aliases": [
+    "Law of gravity",
+    "Law of universal gravitation",
+    "Gravitation",
+    "Newton's law of gravity"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Theory of relativity",
+   "aliases": [
+    "Relativity",
+    "General relativity",
+    "Special relativity",
+    "E=mc2"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Evolution",
+   "aliases": [
+    "Theory of evolution",
+    "Natural selection",
+    "Survival of the fittest",
+    "Darwinism"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Big Bang",
+   "aliases": [
+    "Big Bang theory"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Archimedes' principle",
+   "aliases": [
+    "Eureka"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ohm's law",
+   "tier": 2
+  },
+  {
+   "answer": "Boyle's law",
+   "tier": 2
+  },
+  {
+   "answer": "Charles's law",
+   "aliases": [
+    "Charles' law"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hooke's law",
+   "tier": 2
+  },
+  {
+   "answer": "Laws of thermodynamics",
+   "aliases": [
+    "Thermodynamics",
+    "First law of thermodynamics",
+    "Second law of thermodynamics",
+    "Entropy",
+    "Conservation of energy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kepler's laws",
+   "aliases": [
+    "Kepler's laws of planetary motion",
+    "Kepler's law"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bernoulli's principle",
+   "aliases": [
+    "Bernoulli principle",
+    "Bernoulli's law"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pascal's law",
+   "aliases": [
+    "Pascal's principle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Heisenberg's uncertainty principle",
+   "aliases": [
+    "Uncertainty principle",
+    "Heisenberg"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Quantum theory",
+   "aliases": [
+    "Quantum mechanics",
+    "Quantum physics"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Plate tectonics",
+   "aliases": [
+    "Continental drift"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Germ theory",
+   "aliases": [
+    "Germ theory of disease"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cell theory",
+   "tier": 2
+  },
+  {
+   "answer": "Atomic theory",
+   "tier": 2
+  },
+  {
+   "answer": "Conservation of mass",
+   "aliases": [
+    "Law of conservation of mass"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Conservation of momentum",
+   "tier": 2
+  },
+  {
+   "answer": "Doppler effect",
+   "aliases": [
+    "Doppler"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Murphy's law",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "More a law of life than of science. The deep finds it holds every single time."
+    }
+   ]
+  },
+  {
+   "answer": "Snell's law",
+   "aliases": [
+    "Law of refraction"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coulomb's law",
+   "tier": 2
+  },
+  {
+   "answer": "Avogadro's law",
+   "aliases": [
+    "Avogadro's number",
+    "Avogadro"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mendel's laws",
+   "aliases": [
+    "Mendelian inheritance",
+    "Law of segregation",
+    "Law of independent assortment"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hubble's law",
+   "aliases": [
+    "Hubble–Lemaître law"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pauli exclusion principle",
+   "aliases": [
+    "Exclusion principle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Le Chatelier's principle",
+   "aliases": [
+    "Le Chatelier"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Faraday's law",
+   "aliases": [
+    "Faraday's law of induction"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lenz's law",
+   "tier": 3
+  },
+  {
+   "answer": "Gay-Lussac's law",
+   "tier": 3
+  },
+  {
+   "answer": "Dalton's law",
+   "aliases": [
+    "Dalton's atomic theory"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Henry's law",
+   "tier": 3
+  },
+  {
+   "answer": "Moore's law",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An observation about computer chips, not a law of nature. The deep lets it in anyway."
+    }
+   ]
+  },
+  {
+   "answer": "String theory",
+   "tier": 3
+  },
+  {
+   "answer": "Chaos theory",
+   "aliases": [
+    "Butterfly effect"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Occam's razor",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A rule of thumb for thinking rather than a law of nature. The deep keeps it simple and lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Hardy–Weinberg principle",
+   "aliases": [
+    "Hardy-Weinberg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stefan–Boltzmann law",
+   "aliases": [
+    "Stefan-Boltzmann"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wien's law",
+   "tier": 3
+  },
+  {
+   "answer": "Planck's law",
+   "aliases": [
+    "Planck constant"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hund's rule",
+   "aliases": [
+    "Aufbau principle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bragg's law",
+   "tier": 3
+  },
+  {
+   "answer": "Kirchhoff's laws",
+   "tier": 3
+  },
+  {
+   "answer": "Ampère's law",
+   "tier": 3
+  },
+  {
+   "answer": "Gauss's law",
+   "tier": 3
+  },
+  {
+   "answer": "Maxwell's equations",
+   "tier": 3
+  },
+  {
+   "answer": "Fick's law",
+   "tier": 3
+  },
+  {
+   "answer": "Graham's law",
+   "tier": 3
+  },
+  {
+   "answer": "Raoult's law",
+   "tier": 3
+  },
+  {
+   "answer": "Beer–Lambert law",
+   "aliases": [
+    "Beer's law"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Steno's laws",
+   "aliases": [
+    "Law of superposition",
+    "Superposition"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Uniformitarianism",
+   "tier": 3
+  },
+  {
+   "answer": "Gaia hypothesis",
+   "aliases": [
+    "Gaia theory"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Endosymbiotic theory",
+   "tier": 3
+  },
+  {
+   "answer": "Inverse-square law",
+   "tier": 3
+  },
+  {
+   "answer": "Superconductivity",
+   "tier": 3
+  },
+  {
+   "answer": "Photoelectric effect",
+   "tier": 3
+  },
+  {
+   "answer": "Greenhouse effect",
+   "tier": 3
+  },
+  {
+   "answer": "Coriolis effect",
+   "tier": 3
+  },
+  {
+   "answer": "Tyndall effect",
+   "tier": 3
+  },
+  {
+   "answer": "Placebo effect",
+   "tier": 3
+  },
+  {
+   "answer": "Dunning–Kruger effect",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A finding of psychology, not physics. The deep is sure it knows enough to let it in."
+    }
+   ]
+  },
+  {
+   "answer": "Copernican principle",
+   "aliases": [
+    "Heliocentrism",
+    "Heliocentric theory"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anthropic principle",
+   "tier": 3
+  },
+  {
+   "answer": "Equivalence principle",
+   "tier": 3
+  },
+  {
+   "answer": "Mach's principle",
+   "tier": 3
+  },
+  {
+   "answer": "Huygens' principle",
+   "tier": 3
+  },
+  {
+   "answer": "Fermat's principle",
+   "aliases": [
+    "Principle of least time"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bode's law",
+   "aliases": [
+    "Titius–Bode law"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Benford's law",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A law of numbers rather than nature. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Zipf's law",
+   "tier": 4
+  },
+  {
+   "answer": "Allen's rule",
+   "aliases": [
+    "Bergmann's rule"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Haeckel's law",
+   "aliases": [
+    "Recapitulation theory"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lamarckism",
+   "aliases": [
+    "Lamarck"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Spontaneous generation",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A theory long since disproved. The deep, being very old, remembers when people believed it."
+    }
+   ]
+  },
+  {
+   "answer": "Phlogiston",
+   "aliases": [
+    "Phlogiston theory"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "An old theory of fire, long since burnt out. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Stigler's law",
+   "aliases": [
+    "Stigler's law of eponymy"
+   ],
+   "tier": 6,
+   "lore": "No discovery is named after whoever found it first. Stephen Stigler said the idea was really Robert Merton's, proving it."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Law",
+   "aliases": [
+    "Theory",
+    "Principle",
+    "Science",
+    "Physics",
+    "Chemistry",
+    "Biology",
+    "Hypothesis",
+    "Experiment",
+    "Fact"
+   ],
+   "reason": "Which one? The deep wants a name."
+  }
+ ],
+ "section": "History of chemistry"
+}

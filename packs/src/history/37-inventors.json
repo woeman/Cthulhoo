@@ -1,0 +1,1400 @@
+{
+ "id": "history-inventors",
+ "text": "Name a famous inventor.",
+ "category": "history",
+ "flavor": "Machines that should never have been built, built by people who could not stop themselves.",
+ "rules": "Anyone best known for inventing something, by full name or surname.",
+ "answers": [
+  {
+   "answer": "Thomas Edison",
+   "aliases": [
+    "Edison",
+    "Thomas Alva Edison",
+    "Tom Edison"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Nikola Tesla",
+   "aliases": [
+    "Tesla"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Alexander Graham Bell",
+   "aliases": [
+    "Graham Bell",
+    "Bell",
+    "Alexander Bell"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Leonardo da Vinci",
+   "aliases": [
+    "Da Vinci",
+    "Leonardo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Wright brothers",
+   "aliases": [
+    "Wright",
+    "Orville Wright",
+    "Wilbur Wright",
+    "Wrights",
+    "Orville and Wilbur Wright"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Benjamin Franklin",
+   "aliases": [
+    "Franklin",
+    "Ben Franklin"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "James Watt",
+   "aliases": [
+    "Watt"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Henry Ford",
+   "aliases": [
+    "Ford"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Johannes Gutenberg",
+   "aliases": [
+    "Gutenberg",
+    "Johann Gutenberg"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Guglielmo Marconi",
+   "aliases": [
+    "Marconi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "John Logie Baird",
+   "aliases": [
+    "Logie Baird",
+    "Baird"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tim Berners-Lee",
+   "aliases": [
+    "Berners-Lee"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Steve Jobs",
+   "aliases": [
+    "Jobs",
+    "Steve Wozniak",
+    "Wozniak",
+    "Woz"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Archimedes",
+   "tier": 2
+  },
+  {
+   "answer": "Galileo",
+   "aliases": [
+    "Galileo Galilei"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Isaac Newton",
+   "aliases": [
+    "Newton"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alfred Nobel",
+   "aliases": [
+    "Nobel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Karl Benz",
+   "aliases": [
+    "Benz",
+    "Carl Benz",
+    "Bertha Benz"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gottlieb Daimler",
+   "aliases": [
+    "Daimler",
+    "Rudolf Diesel",
+    "Diesel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "George Stephenson",
+   "aliases": [
+    "Stephenson",
+    "Robert Stephenson"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Richard Trevithick",
+   "aliases": [
+    "Trevithick"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Isambard Kingdom Brunel",
+   "aliases": [
+    "Brunel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Samuel Morse",
+   "aliases": [
+    "Morse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eli Whitney",
+   "aliases": [
+    "Whitney"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Louis Braille",
+   "aliases": [
+    "Braille"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Louis Pasteur",
+   "aliases": [
+    "Pasteur"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alexander Fleming",
+   "aliases": [
+    "Fleming"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marie Curie",
+   "aliases": [
+    "Curie",
+    "Madame Curie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Charles Babbage",
+   "aliases": [
+    "Babbage"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ada Lovelace",
+   "aliases": [
+    "Lovelace"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alan Turing",
+   "aliases": [
+    "Turing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "James Dyson",
+   "aliases": [
+    "Dyson"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Elon Musk",
+   "aliases": [
+    "Musk"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bill Gates",
+   "aliases": [
+    "Gates"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mark Zuckerberg",
+   "aliases": [
+    "Zuckerberg"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hedy Lamarr",
+   "aliases": [
+    "Lamarr"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grace Hopper",
+   "aliases": [
+    "Hopper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wilhelm Röntgen",
+   "aliases": [
+    "Wilhelm Roentgen",
+    "Roentgen",
+    "Röntgen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Michael Faraday",
+   "aliases": [
+    "Faraday"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alessandro Volta",
+   "aliases": [
+    "Volta"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Joseph Swan",
+   "aliases": [
+    "Swan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hiram Maxim",
+   "aliases": [
+    "Maxim"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Samuel Colt",
+   "aliases": [
+    "Colt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Richard Gatling",
+   "aliases": [
+    "Gatling"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mikhail Kalashnikov",
+   "aliases": [
+    "Kalashnikov"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "J Robert Oppenheimer",
+   "aliases": [
+    "Robert Oppenheimer",
+    "Oppenheimer"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "More physicist than inventor, but the bomb was his doing. The deep shudders and allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Lewis Latimer",
+   "tier": 2
+  },
+  {
+   "answer": "Garrett Morgan",
+   "tier": 2
+  },
+  {
+   "answer": "George Washington Carver",
+   "tier": 2,
+   "aliases": [
+    "Carver"
+   ]
+  },
+  {
+   "answer": "Madam C J Walker",
+   "tier": 2
+  },
+  {
+   "answer": "Granville Woods",
+   "tier": 2
+  },
+  {
+   "answer": "Elijah McCoy",
+   "tier": 2,
+   "aliases": [
+    "McCoy",
+    "The real McCoy"
+   ]
+  },
+  {
+   "answer": "Philo Farnsworth",
+   "aliases": [
+    "Farnsworth"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Percy Spencer",
+   "aliases": [
+    "Spencer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Willis Carrier",
+   "aliases": [
+    "Carrier"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "King Camp Gillette",
+   "aliases": [
+    "Gillette"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Levi Strauss",
+   "aliases": [
+    "Strauss"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Charles Goodyear",
+   "aliases": [
+    "Goodyear"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "John Boyd Dunlop",
+   "aliases": [
+    "Dunlop"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Robert Bosch",
+   "aliases": [
+    "Bosch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Elmer Sperry",
+   "aliases": [
+    "Sperry"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Joseph-Marie Jacquard",
+   "aliases": [
+    "Jacquard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Louis Daguerre",
+   "tier": 2,
+   "aliases": [
+    "Daguerre"
+   ]
+  },
+  {
+   "answer": "Nicéphore Niépce",
+   "tier": 2
+  },
+  {
+   "answer": "Niepce",
+   "tier": 2
+  },
+  {
+   "answer": "William Fox Talbot",
+   "tier": 2,
+   "aliases": [
+    "Fox Talbot"
+   ]
+  },
+  {
+   "answer": "George Eastman",
+   "tier": 2,
+   "aliases": [
+    "Eastman"
+   ]
+  },
+  {
+   "answer": "Lumière brothers",
+   "aliases": [
+    "Lumière",
+    "Auguste Lumière",
+    "Louis Lumière"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Montgolfier brothers",
+   "aliases": [
+    "Montgolfier",
+    "Montgolfiers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Igor Sikorsky",
+   "aliases": [
+    "Sikorsky"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Frank Whittle",
+   "aliases": [
+    "Whittle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Robert Goddard",
+   "aliases": [
+    "Goddard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wernher von Braun",
+   "aliases": [
+    "Von Braun"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bi Sheng",
+   "tier": 2
+  },
+  {
+   "answer": "Zhang Heng",
+   "tier": 2
+  },
+  {
+   "answer": "Shen Kuo",
+   "tier": 2
+  },
+  {
+   "answer": "Su Song",
+   "tier": 2
+  },
+  {
+   "answer": "Ibn al-Haytham",
+   "aliases": [
+    "Alhazen",
+    "Abbas ibn Firnas",
+    "Ibn Firnas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Heron of Alexandria",
+   "aliases": [
+    "Hero of Alexandria",
+    "Hero",
+    "Heron",
+    "Ctesibius"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blaise Pascal",
+   "aliases": [
+    "Pascal",
+    "Gottfried Leibniz",
+    "Leibniz"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Christiaan Huygens",
+   "tier": 2,
+   "aliases": [
+    "Huygens"
+   ]
+  },
+  {
+   "answer": "Antonie van Leeuwenhoek",
+   "tier": 2,
+   "aliases": [
+    "Van Leeuwenhoek",
+    "Leeuwenhoek"
+   ]
+  },
+  {
+   "answer": "Robert Hooke",
+   "tier": 2,
+   "aliases": [
+    "Hooke"
+   ]
+  },
+  {
+   "answer": "Evangelista Torricelli",
+   "tier": 2,
+   "aliases": [
+    "Torricelli"
+   ]
+  },
+  {
+   "answer": "Daniel Gabriel Fahrenheit",
+   "tier": 2,
+   "aliases": [
+    "Fahrenheit"
+   ]
+  },
+  {
+   "answer": "Anders Celsius",
+   "tier": 2,
+   "aliases": [
+    "Celsius"
+   ]
+  },
+  {
+   "answer": "John Harrison",
+   "aliases": [
+    "Harrison"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "James Hargreaves",
+   "tier": 2,
+   "aliases": [
+    "Hargreaves"
+   ]
+  },
+  {
+   "answer": "Richard Arkwright",
+   "tier": 2,
+   "aliases": [
+    "Arkwright"
+   ]
+  },
+  {
+   "answer": "Samuel Crompton",
+   "tier": 2,
+   "aliases": [
+    "Crompton"
+   ]
+  },
+  {
+   "answer": "Edmund Cartwright",
+   "tier": 2,
+   "aliases": [
+    "Cartwright"
+   ]
+  },
+  {
+   "answer": "John Kay",
+   "tier": 2,
+   "aliases": [
+    "Kay"
+   ]
+  },
+  {
+   "answer": "Thomas Newcomen",
+   "tier": 2,
+   "aliases": [
+    "Newcomen"
+   ]
+  },
+  {
+   "answer": "Abraham Darby",
+   "tier": 2,
+   "aliases": [
+    "Darby"
+   ]
+  },
+  {
+   "answer": "Henry Bessemer",
+   "tier": 2,
+   "aliases": [
+    "Bessemer"
+   ]
+  },
+  {
+   "answer": "Joseph Lister",
+   "tier": 2,
+   "aliases": [
+    "Lister"
+   ]
+  },
+  {
+   "answer": "Edward Jenner",
+   "tier": 2,
+   "aliases": [
+    "Jenner"
+   ]
+  },
+  {
+   "answer": "René Laennec",
+   "tier": 2,
+   "aliases": [
+    "Laennec"
+   ]
+  },
+  {
+   "answer": "Willem Einthoven",
+   "tier": 2,
+   "aliases": [
+    "Einthoven"
+   ]
+  },
+  {
+   "answer": "Thomas Crapper",
+   "aliases": [
+    "Crapper ::"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alexander Cumming",
+   "tier": 2
+  },
+  {
+   "answer": "John Harington",
+   "tier": 2,
+   "aliases": [
+    "Harington"
+   ]
+  },
+  {
+   "answer": "Martin Cooper",
+   "tier": 2,
+   "aliases": [
+    "Cooper"
+   ]
+  },
+  {
+   "answer": "Steve Sasson",
+   "tier": 2
+  },
+  {
+   "answer": "Douglas Engelbart",
+   "tier": 2,
+   "aliases": [
+    "Engelbart"
+   ]
+  },
+  {
+   "answer": "Jack Kilby",
+   "tier": 2,
+   "aliases": [
+    "Kilby"
+   ]
+  },
+  {
+   "answer": "Robert Noyce",
+   "tier": 2,
+   "aliases": [
+    "Noyce"
+   ]
+  },
+  {
+   "answer": "Gordon Moore",
+   "tier": 2,
+   "aliases": [
+    "Moore"
+   ]
+  },
+  {
+   "answer": "Vint Cerf",
+   "tier": 2,
+   "aliases": [
+    "Cerf"
+   ]
+  },
+  {
+   "answer": "Bob Kahn",
+   "tier": 2
+  },
+  {
+   "answer": "Linus Torvalds",
+   "tier": 2,
+   "aliases": [
+    "Torvalds"
+   ]
+  },
+  {
+   "answer": "Dennis Ritchie",
+   "tier": 2
+  },
+  {
+   "answer": "Ken Thompson",
+   "tier": 2
+  },
+  {
+   "answer": "Shigeru Miyamoto",
+   "tier": 2,
+   "aliases": [
+    "Miyamoto"
+   ]
+  },
+  {
+   "answer": "Gunpei Yokoi",
+   "tier": 2,
+   "aliases": [
+    "Yokoi"
+   ]
+  },
+  {
+   "answer": "Akio Morita",
+   "tier": 2,
+   "aliases": [
+    "Morita"
+   ]
+  },
+  {
+   "answer": "Soichiro Honda",
+   "tier": 2
+  },
+  {
+   "answer": "Honda",
+   "tier": 2
+  },
+  {
+   "answer": "Kiichiro Toyoda",
+   "tier": 2,
+   "aliases": [
+    "Toyoda",
+    "Sakichi Toyoda"
+   ]
+  },
+  {
+   "answer": "Momofuku Ando",
+   "tier": 2,
+   "aliases": [
+    "Ando"
+   ]
+  },
+  {
+   "answer": "Ruth Handler",
+   "tier": 2,
+   "aliases": [
+    "Handler"
+   ]
+  },
+  {
+   "answer": "Josephine Cochrane",
+   "tier": 2,
+   "aliases": [
+    "Cochrane"
+   ]
+  },
+  {
+   "answer": "Mary Anderson",
+   "tier": 2
+  },
+  {
+   "answer": "Margaret Knight",
+   "tier": 2
+  },
+  {
+   "answer": "Stephanie Kwolek",
+   "tier": 2,
+   "aliases": [
+    "Kwolek"
+   ]
+  },
+  {
+   "answer": "Bette Nesmith Graham",
+   "tier": 2
+  },
+  {
+   "answer": "Marion Donovan",
+   "tier": 2
+  },
+  {
+   "answer": "Patricia Bath",
+   "tier": 2
+  },
+  {
+   "answer": "Ann Tsukamoto",
+   "tier": 2
+  },
+  {
+   "answer": "Frances Gabe",
+   "tier": 2
+  },
+  {
+   "answer": "Laszlo Biro",
+   "aliases": [
+    "Biro",
+    "Ladislao Biro"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ole Kirk Christiansen",
+   "aliases": [
+    "Christiansen",
+    "Godtfred Kirk Christiansen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fred Hollows",
+   "aliases": [
+    "Hollows"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An eye surgeon rather than an inventor, though his cheap lenses changed millions of lives. The deep sees the point."
+    }
+   ]
+  },
+  {
+   "answer": "David Unaipon",
+   "aliases": [
+    "Unaipon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lawrence Hargrave",
+   "aliases": [
+    "Hargrave"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "John Ridley",
+   "aliases": [
+    "Ridley",
+    "Hugh Victor McKay",
+    "McKay",
+    "Sunshine Harvester"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alfred Traeger",
+   "aliases": [
+    "Traeger",
+    "Pedal radio"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Graeme Clark",
+   "aliases": [
+    "Clark",
+    "Bionic ear",
+    "Cochlear implant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "David Warren",
+   "aliases": [
+    "Warren",
+    "Black box",
+    "Flight recorder"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lance Hill",
+   "aliases": [
+    "Hills Hoist",
+    "Hill"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Edward Hallstrom",
+   "aliases": [
+    "Hallstrom"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ian Frazer",
+   "aliases": [
+    "Frazer",
+    "Jian Zhou",
+    "Zhou",
+    "HPV vaccine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Howard Florey",
+   "aliases": [
+    "Florey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mervyn Victor Richardson",
+   "aliases": [
+    "Victa",
+    "Richardson"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "John O'Sullivan",
+   "aliases": [
+    "O'Sullivan",
+    "WiFi"
+   ],
+   "tier": 2,
+   "lore": "CSIRO's team, with John O'Sullivan, patented a key piece of Wi-Fi. The deep connects."
+  },
+  {
+   "answer": "Ralph Sarich",
+   "aliases": [
+    "Sarich",
+    "Orbital engine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Arthur James Arnot",
+   "aliases": [
+    "Arnot",
+    "Electric drill"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Henry Sutton",
+   "aliases": [
+    "Sutton"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Louis Brennan",
+   "aliases": [
+    "Brennan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mark Oliphant",
+   "aliases": [
+    "Oliphant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "John Hopps",
+   "aliases": [
+    "Hopps",
+    "Pacemaker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hermann Hollerith",
+   "tier": 3,
+   "aliases": [
+    "Hollerith"
+   ]
+  },
+  {
+   "answer": "John Atanasoff",
+   "tier": 3
+  },
+  {
+   "answer": "Konrad Zuse",
+   "tier": 3,
+   "aliases": [
+    "Zuse"
+   ]
+  },
+  {
+   "answer": "Tommy Flowers",
+   "tier": 3
+  },
+  {
+   "answer": "J Presper Eckert",
+   "tier": 3
+  },
+  {
+   "answer": "John Mauchly",
+   "tier": 3
+  },
+  {
+   "answer": "John von Neumann",
+   "tier": 3,
+   "aliases": [
+    "von Neumann"
+   ]
+  },
+  {
+   "answer": "Claude Shannon",
+   "tier": 3,
+   "aliases": [
+    "Shannon"
+   ]
+  },
+  {
+   "answer": "William Shockley",
+   "tier": 3,
+   "aliases": [
+    "Shockley"
+   ]
+  },
+  {
+   "answer": "John Bardeen",
+   "tier": 3,
+   "aliases": [
+    "Bardeen"
+   ]
+  },
+  {
+   "answer": "Walter Brattain",
+   "tier": 3
+  },
+  {
+   "answer": "Charles Kao",
+   "tier": 3
+  },
+  {
+   "answer": "Willard Boyle",
+   "tier": 3
+  },
+  {
+   "answer": "George Smith",
+   "tier": 3
+  },
+  {
+   "answer": "Rudolf Hell",
+   "tier": 3
+  },
+  {
+   "answer": "Paul Nipkow",
+   "tier": 3
+  },
+  {
+   "answer": "Karl Ferdinand Braun",
+   "tier": 3,
+   "aliases": [
+    "Braun"
+   ]
+  },
+  {
+   "answer": "Reginald Fessenden",
+   "tier": 3,
+   "aliases": [
+    "Fessenden"
+   ]
+  },
+  {
+   "answer": "Lee de Forest",
+   "tier": 3,
+   "aliases": [
+    "De Forest"
+   ]
+  },
+  {
+   "answer": "Edwin Armstrong",
+   "tier": 3
+  },
+  {
+   "answer": "Ernst Alexanderson",
+   "tier": 3
+  },
+  {
+   "answer": "Valdemar Poulsen",
+   "tier": 3
+  },
+  {
+   "answer": "Emile Berliner",
+   "tier": 3,
+   "aliases": [
+    "Berliner"
+   ]
+  },
+  {
+   "answer": "Oberlin Smith",
+   "tier": 3
+  },
+  {
+   "answer": "Fritz Pfleumer",
+   "tier": 3
+  },
+  {
+   "answer": "Denis Papin",
+   "tier": 3,
+   "aliases": [
+    "Papin"
+   ]
+  },
+  {
+   "answer": "Thomas Savery",
+   "tier": 3,
+   "aliases": [
+    "Savery"
+   ]
+  },
+  {
+   "answer": "Nicolas-Joseph Cugnot",
+   "tier": 3,
+   "aliases": [
+    "Cugnot"
+   ]
+  },
+  {
+   "answer": "John Fitch",
+   "tier": 3
+  },
+  {
+   "answer": "Robert Fulton",
+   "tier": 3,
+   "aliases": [
+    "Fulton"
+   ]
+  },
+  {
+   "answer": "William Murdoch",
+   "tier": 3
+  },
+  {
+   "answer": "Humphry Davy",
+   "tier": 3,
+   "aliases": [
+    "Davy"
+   ]
+  },
+  {
+   "answer": "Joseph Bramah",
+   "tier": 3,
+   "aliases": [
+    "Bramah"
+   ]
+  },
+  {
+   "answer": "Henry Maudslay",
+   "tier": 3,
+   "aliases": [
+    "Maudslay"
+   ]
+  },
+  {
+   "answer": "Joseph Whitworth",
+   "tier": 3
+  },
+  {
+   "answer": "Elisha Otis",
+   "tier": 3,
+   "aliases": [
+    "Otis"
+   ]
+  },
+  {
+   "answer": "Walter Hunt",
+   "tier": 3
+  },
+  {
+   "answer": "Elias Howe",
+   "tier": 3,
+   "aliases": [
+    "Howe"
+   ]
+  },
+  {
+   "answer": "Isaac Singer",
+   "tier": 3,
+   "aliases": [
+    "Singer"
+   ]
+  },
+  {
+   "answer": "Cyrus McCormick",
+   "tier": 3,
+   "aliases": [
+    "McCormick"
+   ]
+  },
+  {
+   "answer": "John Deere",
+   "tier": 3,
+   "aliases": [
+    "Deere"
+   ]
+  },
+  {
+   "answer": "Joseph Glidden",
+   "tier": 3,
+   "aliases": [
+    "Glidden"
+   ]
+  },
+  {
+   "answer": "Christopher Sholes",
+   "tier": 3,
+   "aliases": [
+    "Sholes"
+   ]
+  },
+  {
+   "answer": "Ottmar Mergenthaler",
+   "tier": 3
+  },
+  {
+   "answer": "Linn Boyd Benton",
+   "tier": 3
+  },
+  {
+   "answer": "Nathaniel Wyeth",
+   "tier": 3
+  },
+  {
+   "answer": "Wallace Carothers",
+   "tier": 3,
+   "aliases": [
+    "Carothers"
+   ]
+  },
+  {
+   "answer": "Roy Plunkett",
+   "tier": 3
+  },
+  {
+   "answer": "Leo Baekeland",
+   "tier": 3,
+   "aliases": [
+    "Baekeland"
+   ]
+  },
+  {
+   "answer": "Alexander Parkes",
+   "tier": 3,
+   "aliases": [
+    "Parkes"
+   ]
+  },
+  {
+   "answer": "John Wesley Hyatt",
+   "tier": 3
+  },
+  {
+   "answer": "Fritz Haber",
+   "tier": 3,
+   "aliases": [
+    "Haber"
+   ]
+  },
+  {
+   "answer": "Carl Bosch",
+   "tier": 3
+  },
+  {
+   "answer": "Cai Lun",
+   "tier": 6,
+   "lore": "A court eunuch of the Han dynasty who in 105 AD presented the emperor with paper made of bark, hemp, rags and old fishing nets."
+  },
+  {
+   "answer": "Ismail al-Jazari",
+   "aliases": [
+    "Al-Jazari"
+   ],
+   "tier": 6,
+   "lore": "A 12th-century engineer from Mesopotamia whose Book of Knowledge of Ingenious Mechanical Devices drew a crankshaft, water clocks and a robot band."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Inventor",
+   "aliases": [
+    "Scientist",
+    "Engineer",
+    "Genius",
+    "Mad scientist",
+    "Invention",
+    "Patent"
+   ],
+   "reason": "Who? The deep wants a name on the patent."
+  },
+  {
+   "answer": "Doc Brown",
+   "aliases": [
+    "Emmett Brown",
+    "Q",
+    "Wallace",
+    "Willy Wonka",
+    "Wonka",
+    "Tony Stark",
+    "Professor Frink",
+    "Dr Frankenstein",
+    "Victor Frankenstein",
+    "Caractacus Potts",
+    "Inspector Gadget",
+    "Gyro Gearloose"
+   ],
+   "reason": "A fictional tinkerer. The deep wants one who really built something."
+  }
+ ],
+ "section": "World"
+}

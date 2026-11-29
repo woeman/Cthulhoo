@@ -1,0 +1,564 @@
+{
+ "id": "psychology-statistics-terms",
+ "text": "Name a term from statistics.",
+ "category": "science",
+ "flavor": "Means, medians and lies, damned lies. The deep is an outlier, and proud of it.",
+ "rules": "Any word or phrase used in statistics or probability, by its usual name.",
+ "answers": [
+  {
+   "answer": "Mean",
+   "aliases": [
+    "Average",
+    "Arithmetic mean"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Median",
+   "tier": 1
+  },
+  {
+   "answer": "Mode",
+   "tier": 1
+  },
+  {
+   "answer": "Range",
+   "tier": 1
+  },
+  {
+   "answer": "Standard deviation",
+   "aliases": [
+    "SD",
+    "Std dev"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Percentage",
+   "aliases": [
+    "Percent"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Variance",
+   "tier": 2
+  },
+  {
+   "answer": "Probability",
+   "tier": 2
+  },
+  {
+   "answer": "Correlation",
+   "aliases": [
+    "Correlation coefficient"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Outlier",
+   "tier": 2
+  },
+  {
+   "answer": "Sample",
+   "aliases": [
+    "Sampling",
+    "Sample size"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Population",
+   "tier": 2
+  },
+  {
+   "answer": "Normal distribution",
+   "aliases": [
+    "Bell curve",
+    "Gaussian distribution",
+    "Gaussian"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Percentile",
+   "aliases": [
+    "Quartile",
+    "Interquartile range",
+    "IQR",
+    "Decile"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Regression",
+   "aliases": [
+    "Linear regression",
+    "Line of best fit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hypothesis",
+   "aliases": [
+    "Null hypothesis",
+    "Hypothesis test",
+    "Alternative hypothesis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "P-value",
+   "tier": 2
+  },
+  {
+   "answer": "Confidence interval",
+   "tier": 2
+  },
+  {
+   "answer": "Margin of error",
+   "tier": 2
+  },
+  {
+   "answer": "Bias",
+   "aliases": [
+    "Sampling bias",
+    "Selection bias"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Histogram",
+   "tier": 2
+  },
+  {
+   "answer": "Bar chart",
+   "aliases": [
+    "Bar graph"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pie chart",
+   "tier": 2
+  },
+  {
+   "answer": "Scatter plot",
+   "aliases": [
+    "Scatter graph"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Box plot",
+   "aliases": [
+    "Box and whisker plot",
+    "Box-and-whisker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Frequency",
+   "aliases": [
+    "Frequency table"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Data",
+   "aliases": [
+    "Dataset"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Variable",
+   "aliases": [
+    "Independent variable",
+    "Dependent variable"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Causation",
+   "aliases": [
+    "Correlation is not causation"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Statistical significance",
+   "aliases": [
+    "Significance",
+    "Significant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Random sample",
+   "aliases": [
+    "Randomisation",
+    "Randomization"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Control group",
+   "tier": 2
+  },
+  {
+   "answer": "Skew",
+   "aliases": [
+    "Skewness",
+    "Skewed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Distribution",
+   "tier": 2
+  },
+  {
+   "answer": "Standard error",
+   "tier": 2
+  },
+  {
+   "answer": "Z-score",
+   "tier": 2
+  },
+  {
+   "answer": "T-test",
+   "aliases": [
+    "Student's t-test"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chi-squared",
+   "aliases": [
+    "Chi-square",
+    "Chi squared test"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Weighted average",
+   "aliases": [
+    "Weighted mean"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Index",
+   "aliases": [
+    "Index number"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Trend",
+   "tier": 3
+  },
+  {
+   "answer": "Moving average",
+   "tier": 3
+  },
+  {
+   "answer": "Expected value",
+   "aliases": [
+    "Expectation"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Odds",
+   "tier": 3
+  },
+  {
+   "answer": "Survey",
+   "aliases": [
+    "Census",
+    "Poll"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bayes' theorem",
+   "aliases": [
+    "Bayesian"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Central limit theorem",
+   "tier": 3
+  },
+  {
+   "answer": "Law of large numbers",
+   "tier": 3
+  },
+  {
+   "answer": "Kurtosis",
+   "tier": 3
+  },
+  {
+   "answer": "Binomial distribution",
+   "aliases": [
+    "Binomial"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Poisson distribution",
+   "aliases": [
+    "Poisson"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Degrees of freedom",
+   "tier": 3
+  },
+  {
+   "answer": "Type I error",
+   "aliases": [
+    "False positive"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Type II error",
+   "aliases": [
+    "False negative"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Covariance",
+   "tier": 3
+  },
+  {
+   "answer": "R-squared",
+   "aliases": [
+    "Coefficient of determination"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "ANOVA",
+   "aliases": [
+    "Analysis of variance"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Geometric mean",
+   "tier": 3
+  },
+  {
+   "answer": "Harmonic mean",
+   "tier": 3
+  },
+  {
+   "answer": "Stem and leaf plot",
+   "aliases": [
+    "Stem-and-leaf"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cumulative frequency",
+   "aliases": [
+    "Ogive"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stratified sampling",
+   "aliases": [
+    "Cluster sampling",
+    "Systematic sampling",
+    "Quota sampling",
+    "Convenience sampling"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Simpson's paradox",
+   "tier": 3
+  },
+  {
+   "answer": "Regression to the mean",
+   "tier": 3
+  },
+  {
+   "answer": "Survivorship bias",
+   "tier": 3
+  },
+  {
+   "answer": "Confounding variable",
+   "aliases": [
+    "Confounder",
+    "Lurking variable"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Placebo",
+   "tier": 3
+  },
+  {
+   "answer": "Double-blind",
+   "aliases": [
+    "Blind trial",
+    "Randomised controlled trial",
+    "RCT"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Monte Carlo",
+   "aliases": [
+    "Monte Carlo simulation"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bootstrapping",
+   "aliases": [
+    "Bootstrap"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Markov chain",
+   "tier": 3
+  },
+  {
+   "answer": "Random variable",
+   "tier": 3
+  },
+  {
+   "answer": "Conditional probability",
+   "tier": 3
+  },
+  {
+   "answer": "Independent events",
+   "aliases": [
+    "Mutually exclusive"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Uniform distribution",
+   "tier": 3
+  },
+  {
+   "answer": "Exponential distribution",
+   "tier": 3
+  },
+  {
+   "answer": "Log-normal distribution",
+   "aliases": [
+    "Lognormal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Student's t-distribution",
+   "aliases": [
+    "T-distribution"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Overfitting",
+   "tier": 3
+  },
+  {
+   "answer": "Multicollinearity",
+   "tier": 3
+  },
+  {
+   "answer": "Heteroskedasticity",
+   "aliases": [
+    "Heteroscedasticity"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Autocorrelation",
+   "tier": 3
+  },
+  {
+   "answer": "Time series",
+   "tier": 3
+  },
+  {
+   "answer": "Seasonally adjusted",
+   "aliases": [
+    "Seasonal adjustment"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Interpolation",
+   "aliases": [
+    "Extrapolation"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sigma",
+   "aliases": [
+    "Six sigma"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gini coefficient",
+   "tier": 3
+  },
+  {
+   "answer": "Likelihood",
+   "aliases": [
+    "Maximum likelihood"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Prior",
+   "aliases": [
+    "Posterior"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Student",
+   "aliases": [
+    "William Sealy Gosset",
+    "Gosset"
+   ],
+   "tier": 6,
+   "lore": "The t-test's inventor, William Gosset, worked for Guinness, which barred staff from publishing. So he signed his papers Student."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Maths",
+   "aliases": [
+    "Mathematics",
+    "Number",
+    "Numbers",
+    "Graph",
+    "Chart",
+    "Table",
+    "Calculator",
+    "Spreadsheet",
+    "Excel"
+   ],
+   "reason": "Which term? The deep wants a word from statistics."
+  }
+ ],
+ "section": "Research methods"
+}

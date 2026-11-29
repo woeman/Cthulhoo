@@ -1,0 +1,448 @@
+{
+ "id": "chemistry-glowing-things",
+ "text": "Name something that glows in the dark.",
+ "category": "science",
+ "flavor": "Phosphor, foxfire and the lights of the abyss. Down here, everything that lives makes its own light.",
+ "rules": "Any living thing, substance or object that gives off its own light in the dark, glows after charging, or is known for glowing.",
+ "answers": [
+  {
+   "answer": "Firefly",
+   "aliases": [
+    "Fireflies",
+    "Lightning bug",
+    "Lightning bugs"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Glow-worm",
+   "aliases": [
+    "Glowworms"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Glow stick",
+   "aliases": [
+    "Glow sticks",
+    "Light stick"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Stars",
+   "aliases": [
+    "Star",
+    "Glow-in-the-dark stars",
+    "Glow stars"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Moon",
+   "tier": 1,
+   "lenient": [
+    {
+     "line": "It only reflects the sun, but the deep has gazed at it for ages. Allowed."
+    }
+   ]
+  },
+  {
+   "answer": "Anglerfish",
+   "aliases": [
+    "Angler"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jellyfish",
+   "aliases": [
+    "Jelly",
+    "Comb jelly",
+    "Ctenophore"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bioluminescent plankton",
+   "aliases": [
+    "Plankton",
+    "Dinoflagellates",
+    "Sea sparkle",
+    "Noctiluca",
+    "Bioluminescence"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Glowing mushrooms",
+   "aliases": [
+    "Ghost fungus",
+    "Ghost mushroom",
+    "Foxfire",
+    "Bioluminescent fungi",
+    "Mushrooms"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Luminous watch",
+   "aliases": [
+    "Watch hands",
+    "Watch",
+    "Clock face",
+    "Luminous dial"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Phosphorus",
+   "tier": 2
+  },
+  {
+   "answer": "Radium",
+   "tier": 2
+  },
+  {
+   "answer": "Tritium",
+   "tier": 2
+  },
+  {
+   "answer": "Uranium glass",
+   "aliases": [
+    "Vaseline glass"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scorpions",
+   "aliases": [
+    "Scorpion"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lava",
+   "aliases": [
+    "Magma"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Embers",
+   "aliases": [
+    "Coals",
+    "Hot coals"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cat's eyes",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "They only reflect light, but the deep is not here to argue."
+    }
+   ]
+  },
+  {
+   "answer": "Exit sign",
+   "aliases": [
+    "Exit signs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Light switch",
+   "aliases": [
+    "Light switches"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Glow paint",
+   "aliases": [
+    "Luminous paint",
+    "Glow-in-the-dark paint"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Highlighter",
+   "aliases": [
+    "Highlighters",
+    "Fluorescent"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Phone",
+   "aliases": [
+    "Phone screen",
+    "Screen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Night light",
+   "tier": 2
+  },
+  {
+   "answer": "Candle",
+   "aliases": [
+    "Candles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Torch",
+   "aliases": [
+    "Flashlight"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Neon",
+   "aliases": [
+    "Neon sign",
+    "Neon light"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aurora",
+   "aliases": [
+    "Northern lights",
+    "Southern lights",
+    "Aurora australis",
+    "Aurora borealis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lightning",
+   "tier": 2
+  },
+  {
+   "answer": "Comets",
+   "aliases": [
+    "Comet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ghost",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "The deep has seen a few glowing ones, so it counts."
+    }
+   ]
+  },
+  {
+   "answer": "Ghosts",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "The deep has seen a few glowing ones, so it counts."
+    }
+   ]
+  },
+  {
+   "answer": "Will-o'-the-wisp",
+   "aliases": [
+    "Ignis fatuus",
+    "Marsh gas",
+    "Min Min light"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Squid",
+   "aliases": [
+    "Vampire squid",
+    "Firefly squid",
+    "Hawaiian bobtail squid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lanternfish",
+   "tier": 3
+  },
+  {
+   "answer": "Dragonfish",
+   "aliases": [
+    "Black dragonfish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Deep sea fish",
+   "aliases": [
+    "Viperfish",
+    "Hatchetfish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Krill",
+   "tier": 3
+  },
+  {
+   "answer": "Sharks",
+   "aliases": [
+    "Lantern shark",
+    "Cookiecutter shark"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Click beetle",
+   "tier": 3
+  },
+  {
+   "answer": "Millipede",
+   "tier": 3
+  },
+  {
+   "answer": "Sea pens",
+   "aliases": [
+    "Sea pen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coral",
+   "tier": 3
+  },
+  {
+   "answer": "Ostracods",
+   "aliases": [
+    "Sea fireflies"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Glowing tonic water",
+   "aliases": [
+    "Tonic water",
+    "Quinine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Teeth under UV light",
+   "aliases": [
+    "Teeth"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Glofish",
+   "tier": 3
+  },
+  {
+   "answer": "Cherenkov radiation",
+   "aliases": [
+    "Nuclear reactor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Luminol",
+   "tier": 3
+  },
+  {
+   "answer": "Glow-in-the-dark toys",
+   "aliases": [
+    "Glow toys",
+    "Glow bracelet",
+    "Glow necklace"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fluorescent rocks",
+   "aliases": [
+    "Fluorite",
+    "Willemite",
+    "Calcite"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Platypus",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Their fur glows under UV light, not in pure dark. The deep was surprised too."
+    }
+   ]
+  },
+  {
+   "answer": "Wombats",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Their fur glows under UV light, not in pure dark. The deep was surprised too."
+    }
+   ]
+  },
+  {
+   "answer": "Waitomo Caves",
+   "aliases": [
+    "Glowworm caves",
+    "Waitomo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mosquito Bay",
+   "aliases": [
+    "Bioluminescent bay",
+    "Vaadhoo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fire",
+   "aliases": [
+    "Flame",
+    "Campfire"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Light bulb",
+   "aliases": [
+    "Bulb",
+    "LED"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Railroad worm",
+   "aliases": [
+    "Phrixothrix"
+   ],
+   "tier": 6,
+   "lore": "A beetle larva of South America with green lights along its sides and a red headlamp, the only known creature to make red light on land."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Light",
+   "aliases": [
+    "Dark",
+    "Darkness",
+    "Glow",
+    "Shine",
+    "Night",
+    "Sun"
+   ],
+   "reason": "Which thing? The deep wants a name."
+  }
+ ],
+ "section": "Reactions"
+}

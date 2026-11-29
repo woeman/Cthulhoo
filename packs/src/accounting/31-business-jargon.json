@@ -1,0 +1,554 @@
+{
+ "id": "accounting-business-jargon",
+ "text": "Name a piece of office or business jargon.",
+ "category": "language",
+ "flavor": "Circle back, touch base, take it offline. The deep has been asked to align its synergies.",
+ "rules": "Any buzzword or stock phrase from offices and business-speak, in a few words.",
+ "answers": [
+  {
+   "answer": "Synergy",
+   "aliases": [
+    "Synergies"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Circle back",
+   "aliases": [
+    "Circling back"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Touch base",
+   "tier": 1
+  },
+  {
+   "answer": "Think outside the box",
+   "aliases": [
+    "Outside the box"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Low-hanging fruit",
+   "tier": 1
+  },
+  {
+   "answer": "Win-win",
+   "tier": 1
+  },
+  {
+   "answer": "Deep dive",
+   "tier": 2
+  },
+  {
+   "answer": "Take it offline",
+   "aliases": [
+    "Offline"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Move the needle",
+   "tier": 2
+  },
+  {
+   "answer": "Paradigm shift",
+   "aliases": [
+    "Paradigm"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Leverage",
+   "tier": 2
+  },
+  {
+   "answer": "Bandwidth",
+   "tier": 2
+  },
+  {
+   "answer": "Going forward",
+   "aliases": [
+    "Moving forward"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "At the end of the day",
+   "tier": 2
+  },
+  {
+   "answer": "Blue-sky thinking",
+   "aliases": [
+    "Blue sky"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Drill down",
+   "tier": 2
+  },
+  {
+   "answer": "Reach out",
+   "aliases": [
+    "Reaching out"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ping",
+   "aliases": [
+    "Ping me"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Loop in",
+   "aliases": [
+    "Keep me in the loop",
+    "In the loop"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "On the same page",
+   "tier": 2
+  },
+  {
+   "answer": "Run it up the flagpole",
+   "tier": 2
+  },
+  {
+   "answer": "Boil the ocean",
+   "tier": 2
+  },
+  {
+   "answer": "Pivot",
+   "tier": 2
+  },
+  {
+   "answer": "Disrupt",
+   "aliases": [
+    "Disruptor",
+    "Disruption"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Value add",
+   "aliases": [
+    "Added value"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Best practice",
+   "tier": 2
+  },
+  {
+   "answer": "Core competency",
+   "aliases": [
+    "Core competencies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Key takeaway",
+   "aliases": [
+    "Takeaways"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Action item",
+   "aliases": [
+    "Action items",
+    "Actionable"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Deliverables",
+   "aliases": [
+    "Deliverable"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stakeholders",
+   "aliases": [
+    "Stakeholder"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Buy-in",
+   "tier": 2
+  },
+  {
+   "answer": "Bottom line",
+   "tier": 2
+  },
+  {
+   "answer": "Ballpark",
+   "aliases": [
+    "Ballpark figure"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Quick win",
+   "aliases": [
+    "Quick wins"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Game changer",
+   "tier": 3
+  },
+  {
+   "answer": "Wheelhouse",
+   "tier": 3
+  },
+  {
+   "answer": "Hard stop",
+   "tier": 3
+  },
+  {
+   "answer": "Helicopter view",
+   "tier": 3,
+   "aliases": [
+    "30,000-foot view"
+   ]
+  },
+  {
+   "answer": "Big picture",
+   "tier": 3
+  },
+  {
+   "answer": "Granular",
+   "tier": 3
+  },
+  {
+   "answer": "Holistic",
+   "tier": 3
+  },
+  {
+   "answer": "Scalable",
+   "aliases": [
+    "Scale"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Streamline",
+   "tier": 3
+  },
+  {
+   "answer": "Empower",
+   "aliases": [
+    "Empowerment"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ideate",
+   "aliases": [
+    "Ideation"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Learnings",
+   "tier": 3
+  },
+  {
+   "answer": "Onboarding",
+   "aliases": [
+    "Onboard"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Offboarding",
+   "tier": 3
+  },
+  {
+   "answer": "Headcount",
+   "tier": 3
+  },
+  {
+   "answer": "Right-sizing",
+   "tier": 3
+  },
+  {
+   "answer": "Downsizing",
+   "tier": 3
+  },
+  {
+   "answer": "Restructure",
+   "aliases": [
+    "Restructuring"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sunset",
+   "aliases": [
+    "Sunsetting"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pain point",
+   "aliases": [
+    "Pain points"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Elevator pitch",
+   "tier": 3
+  },
+  {
+   "answer": "Thought leader",
+   "aliases": [
+    "Thought leadership"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Value proposition",
+   "tier": 3
+  },
+  {
+   "answer": "Mission-critical",
+   "tier": 3
+  },
+  {
+   "answer": "Ducks in a row",
+   "tier": 3
+  },
+  {
+   "answer": "Herding cats",
+   "tier": 3
+  },
+  {
+   "answer": "Moving the goalposts",
+   "tier": 3
+  },
+  {
+   "answer": "Run the numbers",
+   "tier": 3
+  },
+  {
+   "answer": "Push the envelope",
+   "tier": 3
+  },
+  {
+   "answer": "Hit the ground running",
+   "tier": 3
+  },
+  {
+   "answer": "Peel the onion",
+   "tier": 3
+  },
+  {
+   "answer": "Drink the Kool-Aid",
+   "tier": 3
+  },
+  {
+   "answer": "Eat your own dog food",
+   "aliases": [
+    "Dogfooding"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Secret sauce",
+   "tier": 3
+  },
+  {
+   "answer": "Skin in the game",
+   "tier": 3
+  },
+  {
+   "answer": "Table this",
+   "tier": 3
+  },
+  {
+   "answer": "Put a pin in it",
+   "tier": 3
+  },
+  {
+   "answer": "Park it",
+   "tier": 3,
+   "aliases": [
+    "Parking lot"
+   ]
+  },
+  {
+   "answer": "Let's unpack that",
+   "aliases": [
+    "Unpack"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Per my last email",
+   "tier": 3
+  },
+  {
+   "answer": "Hope this email finds you well",
+   "tier": 3
+  },
+  {
+   "answer": "Quick question",
+   "tier": 3
+  },
+  {
+   "answer": "Quick chat",
+   "tier": 3
+  },
+  {
+   "answer": "Quick sync",
+   "tier": 3
+  },
+  {
+   "answer": "Sync up",
+   "aliases": [
+    "Sync"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Workshop it",
+   "aliases": [
+    "Workshop"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bake it in",
+   "aliases": [
+    "Baked in"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cascade",
+   "tier": 4
+  },
+  {
+   "answer": "Tiger team",
+   "tier": 4
+  },
+  {
+   "answer": "Agile",
+   "tier": 4
+  },
+  {
+   "answer": "Scrum",
+   "tier": 4
+  },
+  {
+   "answer": "Sprint",
+   "tier": 4
+  },
+  {
+   "answer": "Stand-up",
+   "tier": 4
+  },
+  {
+   "answer": "Growth hacking",
+   "tier": 4
+  },
+  {
+   "answer": "Hustle",
+   "tier": 4
+  },
+  {
+   "answer": "Side hustle",
+   "tier": 4
+  },
+  {
+   "answer": "Unicorn",
+   "tier": 4
+  },
+  {
+   "answer": "Burn rate",
+   "tier": 4
+  },
+  {
+   "answer": "Runway",
+   "tier": 4
+  },
+  {
+   "answer": "North star",
+   "tier": 4
+  },
+  {
+   "answer": "Flywheel",
+   "tier": 4
+  },
+  {
+   "answer": "Moat",
+   "tier": 4
+  },
+  {
+   "answer": "Ecosystem",
+   "tier": 4
+  },
+  {
+   "answer": "Omnichannel",
+   "tier": 4
+  },
+  {
+   "answer": "Customer journey",
+   "tier": 4
+  },
+  {
+   "answer": "Thought shower",
+   "tier": 4
+  },
+  {
+   "answer": "Brainstorm",
+   "tier": 4
+  },
+  {
+   "answer": "Blamestorming",
+   "tier": 4
+  },
+  {
+   "answer": "Bleeding edge",
+   "tier": 4
+  },
+  {
+   "answer": "Cutting edge",
+   "tier": 4
+  },
+  {
+   "answer": "Mushroom management",
+   "tier": 6,
+   "lore": "Keeping staff in the dark and feeding them manure. The phrase dates back to at least the 1970s. The deep runs its own department this way."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Jargon",
+   "aliases": [
+    "Buzzword",
+    "Business",
+    "Office",
+    "Meeting",
+    "Email",
+    "Boss"
+   ],
+   "reason": "Which phrase? The deep wants the words."
+  }
+ ],
+ "section": "The profession"
+}

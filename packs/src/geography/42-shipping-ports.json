@@ -1,0 +1,680 @@
+{
+ "id": "geography-shipping-ports",
+ "text": "Name a major cargo port.",
+ "category": "geography",
+ "flavor": "Cranes like iron herons, ships stacked with boxes. Every so often a container falls overboard to the deep.",
+ "rules": "Any port known for container, bulk or other cargo shipping, by the port or its city.",
+ "answers": [
+  {
+   "answer": "Shanghai",
+   "tier": 1
+  },
+  {
+   "answer": "Singapore",
+   "tier": 1
+  },
+  {
+   "answer": "Rotterdam",
+   "tier": 1
+  },
+  {
+   "answer": "Hong Kong",
+   "tier": 2
+  },
+  {
+   "answer": "Los Angeles",
+   "aliases": [
+    "LA",
+    "Port of Los Angeles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Long Beach",
+   "tier": 2
+  },
+  {
+   "answer": "Hamburg",
+   "tier": 2
+  },
+  {
+   "answer": "Antwerp",
+   "aliases": [
+    "Antwerpen",
+    "Antwerp-Bruges"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dubai",
+   "aliases": [
+    "Jebel Ali"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shenzhen",
+   "aliases": [
+    "Yantian"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Busan",
+   "aliases": [
+    "Pusan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sydney",
+   "aliases": [
+    "Port Botany",
+    "Botany Bay"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Melbourne",
+   "tier": 2
+  },
+  {
+   "answer": "New York",
+   "aliases": [
+    "New Jersey",
+    "Newark",
+    "Port Elizabeth"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ningbo",
+   "aliases": [
+    "Ningbo-Zhoushan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Guangzhou",
+   "aliases": [
+    "Canton"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Qingdao",
+   "tier": 3
+  },
+  {
+   "answer": "Tianjin",
+   "tier": 3
+  },
+  {
+   "answer": "Xiamen",
+   "tier": 3
+  },
+  {
+   "answer": "Kaohsiung",
+   "tier": 3
+  },
+  {
+   "answer": "Port Klang",
+   "aliases": [
+    "Klang"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Felixstowe",
+   "tier": 3
+  },
+  {
+   "answer": "Southampton",
+   "tier": 3
+  },
+  {
+   "answer": "Bremerhaven",
+   "aliases": [
+    "Bremen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Le Havre",
+   "tier": 3
+  },
+  {
+   "answer": "Marseille",
+   "aliases": [
+    "Marseilles"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Valencia",
+   "tier": 3
+  },
+  {
+   "answer": "Algeciras",
+   "tier": 3
+  },
+  {
+   "answer": "Piraeus",
+   "tier": 3
+  },
+  {
+   "answer": "Genoa",
+   "tier": 3
+  },
+  {
+   "answer": "Brisbane",
+   "tier": 3
+  },
+  {
+   "answer": "Fremantle",
+   "aliases": [
+    "Perth"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Port Hedland",
+   "tier": 3
+  },
+  {
+   "answer": "Newcastle",
+   "tier": 3
+  },
+  {
+   "answer": "Tokyo",
+   "tier": 3
+  },
+  {
+   "answer": "Yokohama",
+   "tier": 3
+  },
+  {
+   "answer": "Kobe",
+   "tier": 3
+  },
+  {
+   "answer": "Osaka",
+   "tier": 3
+  },
+  {
+   "answer": "Nagoya",
+   "tier": 3
+  },
+  {
+   "answer": "Auckland",
+   "tier": 3
+  },
+  {
+   "answer": "Tauranga",
+   "tier": 3
+  },
+  {
+   "answer": "Vancouver",
+   "tier": 3
+  },
+  {
+   "answer": "Savannah",
+   "tier": 3
+  },
+  {
+   "answer": "Houston",
+   "tier": 3
+  },
+  {
+   "answer": "Seattle",
+   "aliases": [
+    "Tacoma"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oakland",
+   "tier": 3
+  },
+  {
+   "answer": "Santos",
+   "tier": 3
+  },
+  {
+   "answer": "Durban",
+   "tier": 3
+  },
+  {
+   "answer": "Mumbai",
+   "aliases": [
+    "Bombay",
+    "Nhava Sheva",
+    "Jawaharlal Nehru Port",
+    "JNPT"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Colombo",
+   "tier": 3
+  },
+  {
+   "answer": "Jeddah",
+   "tier": 3
+  },
+  {
+   "answer": "Port Said",
+   "tier": 3
+  },
+  {
+   "answer": "Mombasa",
+   "tier": 3
+  },
+  {
+   "answer": "Lagos",
+   "aliases": [
+    "Apapa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Liverpool",
+   "tier": 3
+  },
+  {
+   "answer": "London",
+   "aliases": [
+    "Tilbury",
+    "London Gateway"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "St Petersburg",
+   "tier": 3
+  },
+  {
+   "answer": "Gdansk",
+   "tier": 3
+  },
+  {
+   "answer": "Istanbul",
+   "aliases": [
+    "Ambarli"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Haifa",
+   "tier": 3
+  },
+  {
+   "answer": "New Orleans",
+   "tier": 3
+  },
+  {
+   "answer": "Montreal",
+   "tier": 3
+  },
+  {
+   "answer": "Halifax",
+   "tier": 3
+  },
+  {
+   "answer": "Manila",
+   "tier": 3
+  },
+  {
+   "answer": "Jakarta",
+   "aliases": [
+    "Tanjung Priok"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ho Chi Minh City",
+   "aliases": [
+    "Saigon",
+    "Cat Lai"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Laem Chabang",
+   "aliases": [
+    "Bangkok"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tanjung Pelepas",
+   "tier": 4
+  },
+  {
+   "answer": "Tangier Med",
+   "tier": 4,
+   "aliases": [
+    "Tanger Med",
+    "Tangier"
+   ]
+  },
+  {
+   "answer": "Salalah",
+   "tier": 4
+  },
+  {
+   "answer": "Gioia Tauro",
+   "tier": 4
+  },
+  {
+   "answer": "Mundra",
+   "tier": 4
+  },
+  {
+   "answer": "Karachi",
+   "tier": 4
+  },
+  {
+   "answer": "Chittagong",
+   "tier": 4
+  },
+  {
+   "answer": "Callao",
+   "tier": 4
+  },
+  {
+   "answer": "Buenos Aires",
+   "tier": 4
+  },
+  {
+   "answer": "Cartagena",
+   "tier": 4
+  },
+  {
+   "answer": "Balboa",
+   "tier": 4
+  },
+  {
+   "answer": "Colon",
+   "tier": 4
+  },
+  {
+   "answer": "Manzanillo",
+   "tier": 4
+  },
+  {
+   "answer": "Prince Rupert",
+   "tier": 4
+  },
+  {
+   "answer": "Corpus Christi",
+   "tier": 4
+  },
+  {
+   "answer": "Novorossiysk",
+   "tier": 4
+  },
+  {
+   "answer": "Dampier",
+   "tier": 4
+  },
+  {
+   "answer": "Gladstone",
+   "tier": 4
+  },
+  {
+   "answer": "Hay Point",
+   "tier": 4
+  },
+  {
+   "answer": "Port Kembla",
+   "tier": 4
+  },
+  {
+   "answer": "Geelong",
+   "tier": 4
+  },
+  {
+   "answer": "Adelaide",
+   "tier": 4
+  },
+  {
+   "answer": "Darwin",
+   "tier": 4
+  },
+  {
+   "answer": "Townsville",
+   "tier": 4
+  },
+  {
+   "answer": "Lyttelton",
+   "tier": 4
+  },
+  {
+   "answer": "Dalian",
+   "tier": 4
+  },
+  {
+   "answer": "Lianyungang",
+   "tier": 4
+  },
+  {
+   "answer": "Rizhao",
+   "tier": 4
+  },
+  {
+   "answer": "Tangshan",
+   "tier": 4
+  },
+  {
+   "answer": "Yingkou",
+   "tier": 4
+  },
+  {
+   "answer": "Incheon",
+   "tier": 4
+  },
+  {
+   "answer": "Gwangyang",
+   "tier": 4
+  },
+  {
+   "answer": "Khalifa Port",
+   "tier": 4,
+   "aliases": [
+    "Abu Dhabi"
+   ]
+  },
+  {
+   "answer": "Dammam",
+   "tier": 4
+  },
+  {
+   "answer": "Sohar",
+   "tier": 4
+  },
+  {
+   "answer": "Djibouti",
+   "tier": 4
+  },
+  {
+   "answer": "Dar es Salaam",
+   "tier": 4
+  },
+  {
+   "answer": "Tema",
+   "tier": 4
+  },
+  {
+   "answer": "Abidjan",
+   "tier": 4
+  },
+  {
+   "answer": "Dakar",
+   "tier": 4
+  },
+  {
+   "answer": "Cape Town",
+   "tier": 4
+  },
+  {
+   "answer": "Port Elizabeth South Africa",
+   "tier": 4
+  },
+  {
+   "answer": "Ngqura",
+   "tier": 4
+  },
+  {
+   "answer": "Gothenburg",
+   "tier": 4
+  },
+  {
+   "answer": "Aarhus",
+   "tier": 4
+  },
+  {
+   "answer": "Zeebrugge",
+   "tier": 4
+  },
+  {
+   "answer": "Dunkirk",
+   "tier": 4
+  },
+  {
+   "answer": "Barcelona",
+   "tier": 4
+  },
+  {
+   "answer": "Trieste",
+   "tier": 4
+  },
+  {
+   "answer": "Koper",
+   "tier": 4
+  },
+  {
+   "answer": "Constanta",
+   "tier": 4
+  },
+  {
+   "answer": "Odessa",
+   "tier": 4
+  },
+  {
+   "answer": "Riga",
+   "tier": 4
+  },
+  {
+   "answer": "Klaipeda",
+   "tier": 4
+  },
+  {
+   "answer": "Bilbao",
+   "tier": 4
+  },
+  {
+   "answer": "Lisbon",
+   "tier": 4
+  },
+  {
+   "answer": "Sines",
+   "tier": 4
+  },
+  {
+   "answer": "Baltimore",
+   "tier": 4
+  },
+  {
+   "answer": "Norfolk",
+   "tier": 4
+  },
+  {
+   "answer": "Charleston",
+   "tier": 4
+  },
+  {
+   "answer": "Jacksonville",
+   "tier": 4
+  },
+  {
+   "answer": "Miami",
+   "tier": 4
+  },
+  {
+   "answer": "Philadelphia",
+   "tier": 4
+  },
+  {
+   "answer": "Portland",
+   "tier": 4
+  },
+  {
+   "answer": "Anchorage",
+   "tier": 4
+  },
+  {
+   "answer": "Veracruz",
+   "tier": 4
+  },
+  {
+   "answer": "Lazaro Cardenas",
+   "tier": 4
+  },
+  {
+   "answer": "Kingston",
+   "tier": 4
+  },
+  {
+   "answer": "Freeport",
+   "tier": 4
+  },
+  {
+   "answer": "Montevideo",
+   "tier": 4
+  },
+  {
+   "answer": "Valparaiso",
+   "tier": 4
+  },
+  {
+   "answer": "San Antonio",
+   "tier": 4
+  },
+  {
+   "answer": "South Louisiana",
+   "aliases": [
+    "Port of South Louisiana"
+   ],
+   "tier": 6,
+   "lore": "It stretches 54 miles along the Mississippi between New Orleans and Baton Rouge, one of the busiest bulk ports in the Americas by tonnage."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Port",
+   "aliases": [
+    "Harbour",
+    "Harbor",
+    "Dock",
+    "Docks",
+    "Wharf",
+    "Container",
+    "Ship"
+   ],
+   "reason": "Which port? The deep wants a name."
+  },
+  {
+   "answer": "Suez Canal",
+   "aliases": [
+    "Panama Canal",
+    "Suez",
+    "Panama",
+    "Strait of Malacca",
+    "Strait of Hormuz"
+   ],
+   "reason": "A busy shipping route, but not a port."
+  }
+ ],
+ "section": "World"
+}

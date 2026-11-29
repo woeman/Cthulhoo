@@ -1,0 +1,522 @@
+{
+ "id": "languages-spanish-loanwords",
+ "text": "Name a word English has borrowed from Spanish.",
+ "category": "language",
+ "flavor": "Siestas, fiestas and a stampede of borrowed words. The deep has a flotilla of them from sunken galleons.",
+ "rules": "Any English word taken from Spanish, or through Spanish from the languages of the Americas.",
+ "answers": [
+  {
+   "answer": "Fiesta",
+   "tier": 1
+  },
+  {
+   "answer": "Siesta",
+   "tier": 1
+  },
+  {
+   "answer": "Patio",
+   "tier": 1
+  },
+  {
+   "answer": "Tornado",
+   "tier": 1
+  },
+  {
+   "answer": "Plaza",
+   "tier": 1
+  },
+  {
+   "answer": "Mosquito",
+   "tier": 1
+  },
+  {
+   "answer": "Tortilla",
+   "tier": 1
+  },
+  {
+   "answer": "Taco",
+   "tier": 1
+  },
+  {
+   "answer": "Salsa",
+   "tier": 1
+  },
+  {
+   "answer": "Armada",
+   "tier": 2
+  },
+  {
+   "answer": "Flotilla",
+   "tier": 2
+  },
+  {
+   "answer": "Guerrilla",
+   "tier": 2
+  },
+  {
+   "answer": "Hurricane",
+   "tier": 2
+  },
+  {
+   "answer": "Barbecue",
+   "tier": 2
+  },
+  {
+   "answer": "Canoe",
+   "tier": 2
+  },
+  {
+   "answer": "Hammock",
+   "tier": 2
+  },
+  {
+   "answer": "Tobacco",
+   "tier": 2
+  },
+  {
+   "answer": "Tomato",
+   "tier": 2
+  },
+  {
+   "answer": "Potato",
+   "tier": 2
+  },
+  {
+   "answer": "Chocolate",
+   "tier": 2
+  },
+  {
+   "answer": "Avocado",
+   "tier": 2
+  },
+  {
+   "answer": "Chilli",
+   "aliases": [
+    "Chili"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vanilla",
+   "tier": 2
+  },
+  {
+   "answer": "Banana",
+   "tier": 2
+  },
+  {
+   "answer": "Cockroach",
+   "tier": 2
+  },
+  {
+   "answer": "Alligator",
+   "tier": 2
+  },
+  {
+   "answer": "Cargo",
+   "tier": 2
+  },
+  {
+   "answer": "Embargo",
+   "tier": 2
+  },
+  {
+   "answer": "Renegade",
+   "tier": 2
+  },
+  {
+   "answer": "Desperado",
+   "tier": 2
+  },
+  {
+   "answer": "Bonanza",
+   "tier": 2
+  },
+  {
+   "answer": "Rodeo",
+   "tier": 2
+  },
+  {
+   "answer": "Lasso",
+   "tier": 2
+  },
+  {
+   "answer": "Ranch",
+   "tier": 2
+  },
+  {
+   "answer": "Corral",
+   "tier": 2
+  },
+  {
+   "answer": "Stampede",
+   "tier": 2
+  },
+  {
+   "answer": "Mustang",
+   "tier": 2
+  },
+  {
+   "answer": "Bronco",
+   "tier": 2
+  },
+  {
+   "answer": "Buckaroo",
+   "tier": 2
+  },
+  {
+   "answer": "Canyon",
+   "tier": 2
+  },
+  {
+   "answer": "Mesa",
+   "tier": 2
+  },
+  {
+   "answer": "Sierra",
+   "tier": 2
+  },
+  {
+   "answer": "Savannah",
+   "tier": 2
+  },
+  {
+   "answer": "Cafeteria",
+   "tier": 2
+  },
+  {
+   "answer": "Macho",
+   "tier": 3
+  },
+  {
+   "answer": "Machismo",
+   "tier": 3
+  },
+  {
+   "answer": "Aficionado",
+   "tier": 3
+  },
+  {
+   "answer": "Bravado",
+   "tier": 3
+  },
+  {
+   "answer": "Vigilante",
+   "tier": 3
+  },
+  {
+   "answer": "Junta",
+   "tier": 3
+  },
+  {
+   "answer": "Incommunicado",
+   "tier": 3
+  },
+  {
+   "answer": "Adios",
+   "tier": 3
+  },
+  {
+   "answer": "Amigo",
+   "tier": 3
+  },
+  {
+   "answer": "Hombre",
+   "tier": 3
+  },
+  {
+   "answer": "Señor",
+   "tier": 3
+  },
+  {
+   "answer": "Señorita",
+   "tier": 3
+  },
+  {
+   "answer": "Gringo",
+   "tier": 3
+  },
+  {
+   "answer": "Loco",
+   "tier": 3
+  },
+  {
+   "answer": "Nada",
+   "tier": 3
+  },
+  {
+   "answer": "Pronto",
+   "tier": 3
+  },
+  {
+   "answer": "Savvy",
+   "tier": 3
+  },
+  {
+   "answer": "Mañana",
+   "tier": 3
+  },
+  {
+   "answer": "Bodega",
+   "tier": 3
+  },
+  {
+   "answer": "Cantina",
+   "tier": 3
+  },
+  {
+   "answer": "Burrito",
+   "tier": 3
+  },
+  {
+   "answer": "Nacho",
+   "aliases": [
+    "Nachos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Guacamole",
+   "tier": 3
+  },
+  {
+   "answer": "Jalapeño",
+   "tier": 3
+  },
+  {
+   "answer": "Paella",
+   "tier": 3
+  },
+  {
+   "answer": "Tapas",
+   "tier": 3
+  },
+  {
+   "answer": "Sherry",
+   "tier": 3
+  },
+  {
+   "answer": "Margarita",
+   "tier": 3
+  },
+  {
+   "answer": "Piña colada",
+   "tier": 3
+  },
+  {
+   "answer": "Chorizo",
+   "tier": 3
+  },
+  {
+   "answer": "Churro",
+   "tier": 3
+  },
+  {
+   "answer": "Breeze",
+   "tier": 3
+  },
+  {
+   "answer": "Galleon",
+   "tier": 3
+  },
+  {
+   "answer": "Matador",
+   "tier": 3
+  },
+  {
+   "answer": "Toreador",
+   "tier": 3
+  },
+  {
+   "answer": "Conquistador",
+   "tier": 3
+  },
+  {
+   "answer": "Flamenco",
+   "tier": 3
+  },
+  {
+   "answer": "Tango",
+   "tier": 3
+  },
+  {
+   "answer": "Cha-cha",
+   "tier": 3
+  },
+  {
+   "answer": "Mambo",
+   "tier": 3
+  },
+  {
+   "answer": "Rumba",
+   "tier": 3
+  },
+  {
+   "answer": "Conga",
+   "tier": 3
+  },
+  {
+   "answer": "Macarena",
+   "tier": 3
+  },
+  {
+   "answer": "Guitar",
+   "tier": 3
+  },
+  {
+   "answer": "Castanets",
+   "tier": 3
+  },
+  {
+   "answer": "Poncho",
+   "tier": 3
+  },
+  {
+   "answer": "Sombrero",
+   "tier": 3
+  },
+  {
+   "answer": "Bolero",
+   "tier": 3
+  },
+  {
+   "answer": "Mantilla",
+   "tier": 3
+  },
+  {
+   "answer": "Albino",
+   "tier": 3
+  },
+  {
+   "answer": "Alcove",
+   "tier": 3
+  },
+  {
+   "answer": "Algebra",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "From Arabic, by way of Spanish. The deep accepts the route."
+    }
+   ]
+  },
+  {
+   "answer": "Alcohol",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "From Arabic, partly through Spanish. The deep accepts it."
+    }
+   ]
+  },
+  {
+   "answer": "Booby",
+   "tier": 3
+  },
+  {
+   "answer": "Caramba",
+   "aliases": [
+    "Ay caramba"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Plantain",
+   "tier": 3
+  },
+  {
+   "answer": "Papaya",
+   "tier": 3
+  },
+  {
+   "answer": "Cocoa",
+   "tier": 3
+  },
+  {
+   "answer": "Coyote",
+   "tier": 3
+  },
+  {
+   "answer": "Puma",
+   "tier": 3
+  },
+  {
+   "answer": "Jaguar",
+   "tier": 3
+  },
+  {
+   "answer": "Llama",
+   "tier": 3
+  },
+  {
+   "answer": "Condor",
+   "tier": 3
+  },
+  {
+   "answer": "Chinchilla",
+   "tier": 3
+  },
+  {
+   "answer": "Iguana",
+   "tier": 3
+  },
+  {
+   "answer": "Armadillo",
+   "tier": 4
+  },
+  {
+   "answer": "Barracuda",
+   "tier": 4
+  },
+  {
+   "answer": "Tuna",
+   "tier": 4
+  },
+  {
+   "answer": "Anchovy",
+   "tier": 4
+  },
+  {
+   "answer": "Mango",
+   "tier": 4
+  },
+  {
+   "answer": "Platinum",
+   "tier": 4
+  },
+  {
+   "answer": "Stevedore",
+   "tier": 4
+  },
+  {
+   "answer": "Escapade",
+   "tier": 4
+  },
+  {
+   "answer": "Peccadillo",
+   "tier": 4
+  },
+  {
+   "answer": "Silo",
+   "tier": 4
+  },
+  {
+   "answer": "Hoosegow",
+   "tier": 6,
+   "lore": "Old American slang for a jail, from the Spanish juzgado, a court. Cowboys of the Old West heard it from Mexican neighbours."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Spanish",
+   "aliases": [
+    "Spain",
+    "Español",
+    "Word",
+    "Mexico"
+   ],
+   "reason": "Which word? The deep wants an example."
+  }
+ ],
+ "section": "Borrowed words"
+}

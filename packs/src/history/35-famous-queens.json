@@ -1,0 +1,1131 @@
+{
+ "id": "history-famous-queens",
+ "text": "Name a famous queen or empress.",
+ "category": "history",
+ "flavor": "Crowned heads beneath the waves still wear their jewels. They expect to be addressed correctly.",
+ "rules": "Any queen, empress or other female monarch from history, or a famous queen consort, by name and number or by nickname.",
+ "answers": [
+  {
+   "answer": "Elizabeth II",
+   "aliases": [
+    "Queen Elizabeth II",
+    "Queen Elizabeth",
+    "Elizabeth the Second",
+    "The Queen",
+    "Elizabeth Windsor",
+    "Lilibet"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Elizabeth I",
+   "aliases": [
+    "Queen Elizabeth I",
+    "Elizabeth the First",
+    "Virgin Queen",
+    "Gloriana",
+    "Good Queen Bess",
+    "Elizabeth Tudor"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Victoria",
+   "aliases": [
+    "Queen Victoria"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cleopatra",
+   "aliases": [
+    "Cleopatra VII"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Marie Antoinette",
+   "aliases": [
+    "Antoinette"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mary Queen of Scots",
+   "aliases": [
+    "Mary Stuart",
+    "Mary Stewart"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Catherine the Great",
+   "aliases": [
+    "Catherine II",
+    "Ekaterina"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boudicca",
+   "aliases": [
+    "Boadicea",
+    "Boudica",
+    "Buddug"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nefertiti",
+   "tier": 2
+  },
+  {
+   "answer": "Hatshepsut",
+   "tier": 2
+  },
+  {
+   "answer": "Mary I",
+   "aliases": [
+    "Bloody Mary",
+    "Mary Tudor",
+    "Queen Mary I"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Anne Boleyn",
+   "aliases": [
+    "Boleyn"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Catherine of Aragon",
+   "aliases": [
+    "Katherine of Aragon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jane Seymour",
+   "tier": 2
+  },
+  {
+   "answer": "Anne of Cleves",
+   "tier": 2
+  },
+  {
+   "answer": "Catherine Howard",
+   "tier": 2,
+   "aliases": [
+    "Katherine Howard"
+   ]
+  },
+  {
+   "answer": "Catherine Parr",
+   "tier": 2,
+   "aliases": [
+    "Katherine Parr"
+   ]
+  },
+  {
+   "answer": "Lady Jane Grey",
+   "aliases": [
+    "Jane Grey",
+    "Nine Days' Queen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Queen Anne",
+   "aliases": [
+    "Anne",
+    "Anne of Great Britain"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mary II",
+   "aliases": [
+    "William and Mary"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Isabella of Castile",
+   "aliases": [
+    "Isabella I",
+    "Isabella",
+    "Isabella the Catholic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eleanor of Aquitaine",
+   "aliases": [
+    "Eleanor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Queen Camilla",
+   "aliases": [
+    "Camilla",
+    "Camilla Parker Bowles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Queen Mother",
+   "aliases": [
+    "Queen Elizabeth the Queen Mother",
+    "Elizabeth Bowes-Lyon",
+    "Queen Mum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Queen Mary",
+   "aliases": [
+    "Mary of Teck"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Queen Alexandra",
+   "aliases": [
+    "Alexandra of Denmark"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wu Zetian",
+   "aliases": [
+    "Empress Wu",
+    "Wu Zhao"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Empress Dowager Cixi",
+   "aliases": [
+    "Cixi",
+    "Tzu Hsi",
+    "Empress Cixi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Theodora",
+   "aliases": [
+    "Empress Theodora"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Maria Theresa",
+   "aliases": [
+    "Maria Theresia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Josephine",
+   "aliases": [
+    "Empress Josephine",
+    "Joséphine de Beauharnais",
+    "Josephine Bonaparte"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Queen of Sheba",
+   "aliases": [
+    "Sheba",
+    "Makeda",
+    "Bilqis"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A queen of legend more than record. The deep bows anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Zenobia",
+   "aliases": [
+    "Septimia Zenobia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Margrethe II",
+   "aliases": [
+    "Queen Margrethe",
+    "Margrethe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Beatrix",
+   "tier": 2,
+   "aliases": [
+    "Queen Beatrix"
+   ]
+  },
+  {
+   "answer": "Juliana",
+   "tier": 2,
+   "aliases": [
+    "Queen Juliana"
+   ]
+  },
+  {
+   "answer": "Wilhelmina",
+   "tier": 2,
+   "aliases": [
+    "Queen Wilhelmina"
+   ]
+  },
+  {
+   "answer": "Maxima",
+   "tier": 2,
+   "aliases": [
+    "Queen Maxima"
+   ]
+  },
+  {
+   "answer": "Queen Mary of Denmark",
+   "aliases": [
+    "Mary Donaldson",
+    "Princess Mary",
+    "Crown Princess Mary",
+    "Queen Mary Donaldson"
+   ],
+   "tier": 2,
+   "lore": "Tasmania's own, crowned Queen of Denmark in 2024."
+  },
+  {
+   "answer": "Rania",
+   "aliases": [
+    "Queen Rania",
+    "Noor",
+    "Queen Noor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Liliuokalani",
+   "aliases": [
+    "Queen Liliuokalani"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Salote Tupou III",
+   "aliases": [
+    "Queen Salote",
+    "Sālote"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nzinga",
+   "aliases": [
+    "Njinga",
+    "Queen Nzinga",
+    "Njinga Mbande",
+    "Ana Nzinga"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ranavalona",
+   "aliases": [
+    "Ranavalona I",
+    "Ranavalona III"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tamar",
+   "aliases": [
+    "Tamar of Georgia",
+    "Queen Tamar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Christina",
+   "aliases": [
+    "Christina of Sweden",
+    "Queen Christina"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Margaret of Anjou",
+   "aliases": [
+    "Margaret",
+    "Margaret I of Denmark",
+    "Margaret of Denmark"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Matilda",
+   "aliases": [
+    "Empress Matilda",
+    "Empress Maud",
+    "Maud"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eleanor of Castile",
+   "tier": 2
+  },
+  {
+   "answer": "Isabella of France",
+   "tier": 2
+  },
+  {
+   "answer": "She-Wolf of France",
+   "tier": 2
+  },
+  {
+   "answer": "Philippa of Hainault",
+   "tier": 2
+  },
+  {
+   "answer": "Elizabeth Woodville",
+   "tier": 2
+  },
+  {
+   "answer": "Elizabeth of York",
+   "tier": 2
+  },
+  {
+   "answer": "Anne Neville",
+   "tier": 2
+  },
+  {
+   "answer": "Henrietta Maria",
+   "tier": 2
+  },
+  {
+   "answer": "Catherine of Braganza",
+   "tier": 2
+  },
+  {
+   "answer": "Caroline of Ansbach",
+   "tier": 2
+  },
+  {
+   "answer": "Charlotte",
+   "tier": 2
+  },
+  {
+   "answer": "Queen Charlotte",
+   "tier": 2
+  },
+  {
+   "answer": "Caroline of Brunswick",
+   "tier": 2
+  },
+  {
+   "answer": "Adelaide",
+   "tier": 2
+  },
+  {
+   "answer": "Queen Adelaide",
+   "tier": 2
+  },
+  {
+   "answer": "Catherine de' Medici",
+   "aliases": [
+    "Marie de' Medici",
+    "Anne of Austria",
+    "Anne of Brittany",
+    "Blanche of Castile"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mumtaz Mahal",
+   "tier": 2
+  },
+  {
+   "answer": "Nur Jahan",
+   "tier": 2
+  },
+  {
+   "answer": "Rani of Jhansi",
+   "tier": 2
+  },
+  {
+   "answer": "Lakshmibai",
+   "tier": 2,
+   "aliases": [
+    "Rani Lakshmibai"
+   ]
+  },
+  {
+   "answer": "Razia Sultana",
+   "tier": 2,
+   "aliases": [
+    "Razia"
+   ]
+  },
+  {
+   "answer": "Ahilyabai Holkar",
+   "tier": 2
+  },
+  {
+   "answer": "Empress Elisabeth",
+   "aliases": [
+    "Sisi",
+    "Sissi",
+    "Elisabeth of Austria"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alexandra Feodorovna",
+   "tier": 2,
+   "aliases": [
+    "Tsarina Alexandra",
+    "Empress Alexandra"
+   ]
+  },
+  {
+   "answer": "Elizabeth of Russia",
+   "tier": 2,
+   "aliases": [
+    "Empress Elizabeth",
+    "Anna of Russia"
+   ]
+  },
+  {
+   "answer": "Catherine I",
+   "tier": 2
+  },
+  {
+   "answer": "Himiko",
+   "tier": 2
+  },
+  {
+   "answer": "Empress Suiko",
+   "tier": 2,
+   "aliases": [
+    "Suiko",
+    "Empress Jingū"
+   ]
+  },
+  {
+   "answer": "Jingu",
+   "tier": 2
+  },
+  {
+   "answer": "Empress Shotoku",
+   "tier": 2
+  },
+  {
+   "answer": "Masako",
+   "tier": 2,
+   "aliases": [
+    "Empress Masako"
+   ]
+  },
+  {
+   "answer": "Michiko",
+   "tier": 2
+  },
+  {
+   "answer": "Seondeok",
+   "tier": 2,
+   "aliases": [
+    "Queen Seondeok"
+   ]
+  },
+  {
+   "answer": "Jindeok",
+   "tier": 2
+  },
+  {
+   "answer": "Myeongseong",
+   "tier": 2,
+   "aliases": [
+    "Empress Myeongseong"
+   ]
+  },
+  {
+   "answer": "Queen Min",
+   "tier": 2
+  },
+  {
+   "answer": "Artemisia",
+   "tier": 2,
+   "aliases": [
+    "Artemisia I of Caria"
+   ]
+  },
+  {
+   "answer": "Olympias",
+   "tier": 2
+  },
+  {
+   "answer": "Arsinoe",
+   "tier": 2
+  },
+  {
+   "answer": "Berenice",
+   "tier": 2
+  },
+  {
+   "answer": "Tiye",
+   "tier": 2
+  },
+  {
+   "answer": "Nefertari",
+   "tier": 2
+  },
+  {
+   "answer": "Ahhotep",
+   "tier": 2
+  },
+  {
+   "answer": "Sobekneferu",
+   "tier": 2
+  },
+  {
+   "answer": "Twosret",
+   "tier": 2
+  },
+  {
+   "answer": "Ankhesenamun",
+   "tier": 2
+  },
+  {
+   "answer": "Dido",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A queen of myth or story. The deep lets her keep her crown."
+    }
+   ]
+  },
+  {
+   "answer": "Elissa",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A queen of myth or story. The deep lets her keep her crown."
+    }
+   ]
+  },
+  {
+   "answer": "Semiramis",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A queen of myth or story. The deep lets her keep her crown."
+    }
+   ]
+  },
+  {
+   "answer": "Penthesilea",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A queen of myth or story. The deep lets her keep her crown."
+    }
+   ]
+  },
+  {
+   "answer": "Hippolyta",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A queen of myth or story. The deep lets her keep her crown."
+    }
+   ]
+  },
+  {
+   "answer": "Guinevere",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A queen of myth or story. The deep lets her keep her crown."
+    }
+   ]
+  },
+  {
+   "answer": "Titania",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A queen of myth or story. The deep lets her keep her crown."
+    }
+   ]
+  },
+  {
+   "answer": "Queen Mab",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A queen of myth or story. The deep lets her keep her crown."
+    }
+   ]
+  },
+  {
+   "answer": "Snow Queen",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A queen of myth or story. The deep lets her keep her crown."
+    }
+   ]
+  },
+  {
+   "answer": "Queen of Hearts",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A queen of myth or story. The deep lets her keep her crown."
+    }
+   ]
+  },
+  {
+   "answer": "Red Queen",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A queen of myth or story. The deep lets her keep her crown."
+    }
+   ]
+  },
+  {
+   "answer": "White Queen",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A queen of myth or story. The deep lets her keep her crown."
+    }
+   ]
+  },
+  {
+   "answer": "Elsa",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A queen of myth or story. The deep lets her keep her crown."
+    }
+   ]
+  },
+  {
+   "answer": "Queen Amidala",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A queen of myth or story. The deep lets her keep her crown."
+    }
+   ]
+  },
+  {
+   "answer": "Padmé",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A queen of myth or story. The deep lets her keep her crown."
+    }
+   ]
+  },
+  {
+   "answer": "Queen Latifah",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A queen in name only. The deep is amused, and lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Freddie Mercury",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A queen in name only. The deep is amused, and lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Beyoncé",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A queen in name only. The deep is amused, and lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Queen B",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A queen in name only. The deep is amused, and lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Queen Bey",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A queen in name only. The deep is amused, and lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Aretha Franklin",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A queen in name only. The deep is amused, and lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Queen of Soul",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A queen in name only. The deep is amused, and lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Elizabeth Taylor",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A queen in name only. The deep is amused, and lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Madonna",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A queen in name only. The deep is amused, and lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Queen of Pop",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A queen in name only. The deep is amused, and lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Emma of Normandy",
+   "tier": 3
+  },
+  {
+   "answer": "Edith of Wessex",
+   "tier": 3
+  },
+  {
+   "answer": "Margaret of Scotland",
+   "tier": 3,
+   "aliases": [
+    "Saint Margaret"
+   ]
+  },
+  {
+   "answer": "Joan of Navarre",
+   "tier": 3
+  },
+  {
+   "answer": "Berengaria",
+   "tier": 3
+  },
+  {
+   "answer": "Isabella of Angoulême",
+   "tier": 3
+  },
+  {
+   "answer": "Eleanor of Provence",
+   "tier": 3
+  },
+  {
+   "answer": "Catherine of Valois",
+   "tier": 3
+  },
+  {
+   "answer": "Anne of Bohemia",
+   "tier": 3
+  },
+  {
+   "answer": "Mary of Modena",
+   "tier": 3
+  },
+  {
+   "answer": "Sophia Dorothea",
+   "tier": 3
+  },
+  {
+   "answer": "Sophia of Hanover",
+   "tier": 3
+  },
+  {
+   "answer": "Urraca",
+   "tier": 3
+  },
+  {
+   "answer": "Juana la Loca",
+   "tier": 3,
+   "aliases": [
+    "Joanna of Castile",
+    "Joanna the Mad"
+   ]
+  },
+  {
+   "answer": "Maria I of Portugal",
+   "tier": 3
+  },
+  {
+   "answer": "Maria II of Portugal",
+   "tier": 3
+  },
+  {
+   "answer": "Isabella II",
+   "tier": 3
+  },
+  {
+   "answer": "Ulrika Eleonora",
+   "tier": 3
+  },
+  {
+   "answer": "Hedwig of Poland",
+   "tier": 3,
+   "aliases": [
+    "Jadwiga"
+   ]
+  },
+  {
+   "answer": "Anna Jagiellon",
+   "tier": 3
+  },
+  {
+   "answer": "Elisabeth Christine",
+   "tier": 3
+  },
+  {
+   "answer": "Louise of Prussia",
+   "tier": 3
+  },
+  {
+   "answer": "Hortense",
+   "tier": 3
+  },
+  {
+   "answer": "Marie Louise",
+   "tier": 3
+  },
+  {
+   "answer": "Eugénie",
+   "tier": 3,
+   "aliases": [
+    "Empress Eugénie"
+   ]
+  },
+  {
+   "answer": "Carlota",
+   "tier": 3,
+   "aliases": [
+    "Empress Carlota"
+   ]
+  },
+  {
+   "answer": "Leopoldina",
+   "tier": 3,
+   "aliases": [
+    "Maria Leopoldina"
+   ]
+  },
+  {
+   "answer": "Isabel of Brazil",
+   "tier": 3
+  },
+  {
+   "answer": "Amina",
+   "tier": 3,
+   "aliases": [
+    "Queen Amina of Zazzau"
+   ]
+  },
+  {
+   "answer": "Yaa Asantewaa",
+   "tier": 3
+  },
+  {
+   "answer": "Nandi",
+   "tier": 3
+  },
+  {
+   "answer": "Mantatisi",
+   "tier": 3
+  },
+  {
+   "answer": "Ndete Yalla",
+   "tier": 3
+  },
+  {
+   "answer": "Amanirenas",
+   "tier": 3
+  },
+  {
+   "answer": "Amanishakheto",
+   "tier": 3
+  },
+  {
+   "answer": "Candace",
+   "tier": 3,
+   "aliases": [
+    "Kandake"
+   ]
+  },
+  {
+   "answer": "Taytu Betul",
+   "tier": 3
+  },
+  {
+   "answer": "Zewditu",
+   "tier": 3
+  },
+  {
+   "answer": "Mentewab",
+   "tier": 3
+  },
+  {
+   "answer": "Hind al-Hirah",
+   "tier": 3
+  },
+  {
+   "answer": "Lü Zhi",
+   "tier": 3,
+   "aliases": [
+    "Empress Lü"
+   ]
+  },
+  {
+   "answer": "Empress Dowager Dou",
+   "tier": 3
+  },
+  {
+   "answer": "Xiaozhuang",
+   "tier": 3
+  },
+  {
+   "answer": "Ci'an",
+   "tier": 3
+  },
+  {
+   "answer": "Trưng Sisters",
+   "tier": 3
+  },
+  {
+   "answer": "Lady Triệu",
+   "tier": 3
+  },
+  {
+   "answer": "Ratu Shima",
+   "tier": 3
+  },
+  {
+   "answer": "Tribhuwana Wijayatunggadewi",
+   "tier": 3
+  },
+  {
+   "answer": "Suhita",
+   "tier": 3
+  },
+  {
+   "answer": "Sultanah Safiatuddin",
+   "tier": 3
+  },
+  {
+   "answer": "Rudrama Devi",
+   "tier": 3
+  },
+  {
+   "answer": "Durgavati",
+   "tier": 3,
+   "aliases": [
+    "Rani Durgavati"
+   ]
+  },
+  {
+   "answer": "Chand Bibi",
+   "tier": 3
+  },
+  {
+   "answer": "Velu Nachiyar",
+   "tier": 3
+  },
+  {
+   "answer": "Kittur Chennamma",
+   "tier": 3
+  },
+  {
+   "answer": "Didda",
+   "tier": 3
+  },
+  {
+   "answer": "Prabhavatigupta",
+   "tier": 3
+  },
+  {
+   "answer": "Neferusobek",
+   "tier": 6,
+   "lore": "Ruling around 1800 BC, she is the first woman confirmed to have reigned in Egypt as pharaoh in her own right, centuries before Hatshepsut."
+  },
+  {
+   "answer": "Æthelflæd",
+   "aliases": [
+    "Ethelfleda",
+    "Lady of the Mercians"
+   ],
+   "tier": 6,
+   "lore": "Alfred the Great's daughter, she ruled Mercia from 911, built fortified towns and drove the Vikings out of Derby and Leicester."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Empress",
+   "aliases": [
+    "Princess",
+    "Princess Diana",
+    "Diana",
+    "Princess Di",
+    "Kate Middleton",
+    "Princess Kate",
+    "Catherine Princess of Wales",
+    "Meghan Markle",
+    "Meghan",
+    "Princess Anne",
+    "Princess Margaret",
+    "Pharaoh",
+    "King"
+   ],
+   "reason": "A princess or a title, not a queen who reigned. Which queen?"
+  }
+ ],
+ "section": "World"
+}

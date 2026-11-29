@@ -1,0 +1,838 @@
+{
+ "id": "accounting-business-acronyms",
+ "text": "Name an acronym or abbreviation used in business.",
+ "category": "language",
+ "flavor": "KPIs, ROI and a meeting about the meeting. The deep has only one acronym: RIP.",
+ "rules": "Any acronym or abbreviation common in business, work, finance or the office, by its letters or what they stand for.",
+ "answers": [
+  {
+   "answer": "CEO",
+   "aliases": [
+    "Chief Executive Officer"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "ASAP",
+   "aliases": [
+    "As soon as possible"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "HR",
+   "aliases": [
+    "Human resources"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "GST",
+   "aliases": [
+    "Goods and services tax"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ltd",
+   "aliases": [
+    "Limited"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pty Ltd",
+   "aliases": [
+    "Pty",
+    "Proprietary limited"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Inc",
+   "aliases": [
+    "Incorporated"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "CFO",
+   "aliases": [
+    "Chief Financial Officer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "COO",
+   "aliases": [
+    "Chief Operating Officer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "CTO",
+   "aliases": [
+    "Chief Technology Officer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "CMO",
+   "aliases": [
+    "Chief Marketing Officer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "KPI",
+   "aliases": [
+    "Key performance indicator",
+    "KPIs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "ROI",
+   "aliases": [
+    "Return on investment"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "B2B",
+   "aliases": [
+    "Business to business"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "B2C",
+   "aliases": [
+    "Business to consumer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "IPO",
+   "aliases": [
+    "Initial public offering"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "GDP",
+   "aliases": [
+    "Gross domestic product"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "VAT",
+   "aliases": [
+    "Value added tax"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "ABN",
+   "aliases": [
+    "Australian Business Number"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "ACN",
+   "aliases": [
+    "Australian Company Number"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "TFN",
+   "aliases": [
+    "Tax file number"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "ATO",
+   "aliases": [
+    "Australian Taxation Office"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "ASX",
+   "aliases": [
+    "Australian Securities Exchange"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "ASIC",
+   "aliases": [
+    "Australian Securities and Investments Commission"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "ACCC",
+   "tier": 2
+  },
+  {
+   "answer": "EOFY",
+   "aliases": [
+    "End of financial year"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "EOD",
+   "aliases": [
+    "End of day"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "COB",
+   "aliases": [
+    "Close of business"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "OOO",
+   "aliases": [
+    "Out of office"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "FYI",
+   "aliases": [
+    "For your information"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "TBC",
+   "aliases": [
+    "To be confirmed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "TBA",
+   "aliases": [
+    "To be announced"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "ETA",
+   "aliases": [
+    "Estimated time of arrival"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "RSVP",
+   "tier": 2
+  },
+  {
+   "answer": "AGM",
+   "aliases": [
+    "Annual general meeting"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "PR",
+   "aliases": [
+    "Public relations"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "IT",
+   "aliases": [
+    "Information technology"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "R&D",
+   "aliases": [
+    "Research and development"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "P&L",
+   "aliases": [
+    "Profit and loss"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "EBITDA",
+   "tier": 3
+  },
+  {
+   "answer": "EBIT",
+   "tier": 3
+  },
+  {
+   "answer": "EPS",
+   "aliases": [
+    "Earnings per share"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "P/E",
+   "aliases": [
+    "PE ratio",
+    "Price to earnings"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "NPV",
+   "aliases": [
+    "Net present value"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "IRR",
+   "aliases": [
+    "Internal rate of return"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "CAGR",
+   "tier": 3
+  },
+  {
+   "answer": "YoY",
+   "aliases": [
+    "Year on year"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "QoQ",
+   "aliases": [
+    "Quarter on quarter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "YTD",
+   "aliases": [
+    "Year to date"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "MTD",
+   "tier": 3
+  },
+  {
+   "answer": "FY",
+   "aliases": [
+    "Financial year"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Q1",
+   "tier": 3
+  },
+  {
+   "answer": "Q2",
+   "tier": 3
+  },
+  {
+   "answer": "Q3",
+   "tier": 3
+  },
+  {
+   "answer": "Q4",
+   "tier": 3
+  },
+  {
+   "answer": "SWOT",
+   "aliases": [
+    "SWOT analysis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "SMART",
+   "aliases": [
+    "SMART goals"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "OKR",
+   "aliases": [
+    "OKRs",
+    "Objectives and key results"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "USP",
+   "aliases": [
+    "Unique selling point",
+    "Unique selling proposition"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "CRM",
+   "aliases": [
+    "Customer relationship management"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "ERP",
+   "aliases": [
+    "Enterprise resource planning"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "SaaS",
+   "aliases": [
+    "Software as a service"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "SME",
+   "aliases": [
+    "SMEs",
+    "Small and medium enterprises"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "MVP",
+   "aliases": [
+    "Minimum viable product"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "SEO",
+   "aliases": [
+    "Search engine optimisation"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "PPC",
+   "aliases": [
+    "Pay per click"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "CTA",
+   "aliases": [
+    "Call to action"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "CSR",
+   "aliases": [
+    "Corporate social responsibility"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "ESG",
+   "aliases": [
+    "Environmental, social and governance"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "NDA",
+   "aliases": [
+    "Non-disclosure agreement"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "MOU",
+   "aliases": [
+    "Memorandum of understanding"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "SLA",
+   "aliases": [
+    "Service level agreement"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "RFP",
+   "tier": 3,
+   "aliases": [
+    "Request for proposal"
+   ]
+  },
+  {
+   "answer": "RFQ",
+   "tier": 3
+  },
+  {
+   "answer": "RFT",
+   "tier": 3,
+   "aliases": [
+    "Request for tender"
+   ]
+  },
+  {
+   "answer": "PO",
+   "aliases": [
+    "Purchase order"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "COGS",
+   "aliases": [
+    "Cost of goods sold"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "AR",
+   "tier": 3,
+   "aliases": [
+    "Accounts receivable"
+   ]
+  },
+  {
+   "answer": "AP",
+   "tier": 3,
+   "aliases": [
+    "Accounts payable"
+   ]
+  },
+  {
+   "answer": "GAAP",
+   "tier": 3
+  },
+  {
+   "answer": "IFRS",
+   "tier": 3
+  },
+  {
+   "answer": "CPA",
+   "tier": 3
+  },
+  {
+   "answer": "CA",
+   "tier": 3,
+   "aliases": [
+    "Chartered accountant"
+   ]
+  },
+  {
+   "answer": "MBA",
+   "tier": 3
+  },
+  {
+   "answer": "WFH",
+   "aliases": [
+    "Work from home"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "PTO",
+   "aliases": [
+    "Paid time off"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "KYC",
+   "aliases": [
+    "Know your customer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "AML",
+   "aliases": [
+    "Anti-money laundering"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "FMCG",
+   "aliases": [
+    "Fast-moving consumer goods"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "M&A",
+   "aliases": [
+    "Mergers and acquisitions"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "LBO",
+   "aliases": [
+    "Leveraged buyout"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "VC",
+   "aliases": [
+    "Venture capital"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Private equity",
+   "tier": 3
+  },
+  {
+   "answer": "AUM",
+   "aliases": [
+    "Assets under management"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "NFP",
+   "tier": 3,
+   "aliases": [
+    "Not for profit"
+   ]
+  },
+  {
+   "answer": "NGO",
+   "tier": 3
+  },
+  {
+   "answer": "JV",
+   "aliases": [
+    "Joint venture"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "OHS",
+   "tier": 4
+  },
+  {
+   "answer": "WHS",
+   "tier": 4,
+   "aliases": [
+    "Work health and safety"
+   ]
+  },
+  {
+   "answer": "PAYG",
+   "aliases": [
+    "Pay as you go"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "FBT",
+   "aliases": [
+    "Fringe benefits tax"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "CGT",
+   "aliases": [
+    "Capital gains tax"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "BAS",
+   "aliases": [
+    "Business activity statement"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "SMSF",
+   "aliases": [
+    "Self-managed super fund"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "RBA",
+   "aliases": [
+    "Reserve Bank of Australia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "CPI",
+   "aliases": [
+    "Consumer price index"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "FOMO",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "More internet slang than business, but markets run on it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "TL;DR",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Internet slang rather than business, but every inbox needs it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "AOB",
+   "aliases": [
+    "Any other business"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "WIP",
+   "aliases": [
+    "Work in progress"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "LOL",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Texting slang, not business. The deep laughed and let it in."
+    }
+   ]
+  },
+  {
+   "answer": "BYOD",
+   "aliases": [
+    "Bring your own device"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "SOP",
+   "aliases": [
+    "Standard operating procedure"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "SKU",
+   "aliases": [
+    "Stock keeping unit"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "RRP",
+   "aliases": [
+    "Recommended retail price"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "POS",
+   "aliases": [
+    "Point of sale"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "EFTPOS",
+   "tier": 4
+  },
+  {
+   "answer": "BNPL",
+   "aliases": [
+    "Buy now pay later"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "LTV",
+   "tier": 4,
+   "aliases": [
+    "Lifetime value"
+   ]
+  },
+  {
+   "answer": "CAC",
+   "tier": 4,
+   "aliases": [
+    "Customer acquisition cost"
+   ]
+  },
+  {
+   "answer": "NPS",
+   "aliases": [
+    "Net promoter score"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "ARR",
+   "tier": 4
+  },
+  {
+   "answer": "MRR",
+   "tier": 4
+  },
+  {
+   "answer": "Quango",
+   "tier": 6,
+   "lore": "A quasi-autonomous non-governmental organisation: a body paid for by government but run at arm's length. The word was coined in the 1960s."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Acronym",
+   "aliases": [
+    "Abbreviation",
+    "Business",
+    "Office",
+    "Meeting",
+    "Email"
+   ],
+   "reason": "Which one? The deep wants the letters."
+  }
+ ],
+ "section": "The profession"
+}

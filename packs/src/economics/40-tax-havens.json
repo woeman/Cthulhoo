@@ -1,0 +1,290 @@
+{
+ "id": "economics-tax-havens",
+ "text": "Name a place known as a tax haven.",
+ "category": "geography",
+ "flavor": "Sunny islands where money goes to hide. The deep knows a thing or two about burying treasure.",
+ "rules": "Any country, territory, state or city widely described as a tax haven or offshore financial centre.",
+ "answers": [
+  {
+   "answer": "Cayman Islands",
+   "aliases": [
+    "Caymans",
+    "Grand Cayman",
+    "Cayman"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Switzerland",
+   "aliases": [
+    "Swiss",
+    "Zurich",
+    "Geneva"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Panama",
+   "tier": 1
+  },
+  {
+   "answer": "Bermuda",
+   "tier": 1
+  },
+  {
+   "answer": "Bahamas",
+   "aliases": [
+    "Nassau"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "British Virgin Islands",
+   "aliases": [
+    "BVI",
+    "Virgin Islands",
+    "Tortola"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Luxembourg",
+   "aliases": [
+    "Luxemburg"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Monaco",
+   "aliases": [
+    "Monte Carlo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jersey",
+   "tier": 2
+  },
+  {
+   "answer": "Isle of Man",
+   "tier": 2
+  },
+  {
+   "answer": "Ireland",
+   "aliases": [
+    "Dublin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Liechtenstein",
+   "tier": 2
+  },
+  {
+   "answer": "Singapore",
+   "tier": 2
+  },
+  {
+   "answer": "Delaware",
+   "tier": 2
+  },
+  {
+   "answer": "Guernsey",
+   "aliases": [
+    "Channel Islands"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hong Kong",
+   "tier": 3
+  },
+  {
+   "answer": "Netherlands",
+   "aliases": [
+    "Holland",
+    "Amsterdam"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cyprus",
+   "tier": 3
+  },
+  {
+   "answer": "Malta",
+   "tier": 3
+  },
+  {
+   "answer": "Andorra",
+   "tier": 3
+  },
+  {
+   "answer": "Gibraltar",
+   "tier": 3
+  },
+  {
+   "answer": "Dubai",
+   "aliases": [
+    "United Arab Emirates",
+    "UAE"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mauritius",
+   "tier": 3
+  },
+  {
+   "answer": "Vanuatu",
+   "tier": 3
+  },
+  {
+   "answer": "Belize",
+   "tier": 3
+  },
+  {
+   "answer": "Seychelles",
+   "tier": 3
+  },
+  {
+   "answer": "Barbados",
+   "tier": 3
+  },
+  {
+   "answer": "Bahrain",
+   "tier": 3
+  },
+  {
+   "answer": "Cook Islands",
+   "tier": 4
+  },
+  {
+   "answer": "Samoa",
+   "tier": 4
+  },
+  {
+   "answer": "Marshall Islands",
+   "tier": 4
+  },
+  {
+   "answer": "Nevis",
+   "aliases": [
+    "St Kitts and Nevis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Antigua",
+   "aliases": [
+    "Antigua and Barbuda"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Anguilla",
+   "tier": 4
+  },
+  {
+   "answer": "Turks and Caicos",
+   "aliases": [
+    "Turks and Caicos Islands"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Curaçao",
+   "tier": 4
+  },
+  {
+   "answer": "Aruba",
+   "tier": 4
+  },
+  {
+   "answer": "Macau",
+   "aliases": [
+    "Macao"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Labuan",
+   "tier": 4
+  },
+  {
+   "answer": "Puerto Rico",
+   "tier": 4
+  },
+  {
+   "answer": "San Marino",
+   "tier": 4
+  },
+  {
+   "answer": "Montserrat",
+   "tier": 4
+  },
+  {
+   "answer": "St Lucia",
+   "tier": 4
+  },
+  {
+   "answer": "Grenada",
+   "tier": 4
+  },
+  {
+   "answer": "St Vincent",
+   "tier": 4,
+   "aliases": [
+    "Saint Vincent and the Grenadines"
+   ]
+  },
+  {
+   "answer": "Dominica",
+   "tier": 4
+  },
+  {
+   "answer": "Nevada",
+   "tier": 4
+  },
+  {
+   "answer": "Wyoming",
+   "tier": 4
+  },
+  {
+   "answer": "South Dakota",
+   "tier": 4
+  },
+  {
+   "answer": "City of London",
+   "aliases": [
+    "London"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More financial hub than island hideaway, but its web of offshore territories earns it a place. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Nauru",
+   "tier": 6,
+   "lore": "In the 1990s tiny Nauru licensed hundreds of offshore banks, many no more than a mailbox, and was accused of handling billions in Russian money."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Tax haven",
+   "aliases": [
+    "Offshore",
+    "Island",
+    "Bank",
+    "Swiss bank",
+    "Bank account",
+    "Shell company"
+   ],
+   "reason": "Which place? The deep wants a name."
+  }
+ ],
+ "section": "Policy"
+}

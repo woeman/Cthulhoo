@@ -1,0 +1,698 @@
+{
+ "id": "languages-baby-animals",
+ "text": "Name a word for a baby animal.",
+ "category": "nature",
+ "flavor": "Everything down here was small once. Some of it remembers, and is hungry in the old way.",
+ "rules": "Any special word for an animal in its first days or months, such as the word for a very little dog or frog. The animal's own name doesn't count.",
+ "answers": [
+  {
+   "answer": "Puppy",
+   "aliases": [
+    "Pup",
+    "Puppies",
+    "Pups",
+    "Puppy dog",
+    "Whelp"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kitten",
+   "aliases": [
+    "Kittens",
+    "Kitty"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Calf",
+   "aliases": [
+    "Calves",
+    "Calfs",
+    "Carf"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lamb",
+   "aliases": [
+    "Lambs",
+    "Lambkin",
+    "Lam"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Chick",
+   "aliases": [
+    "Chicks",
+    "Chicky",
+    "Chickling",
+    "Baby chick"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cub",
+   "aliases": [
+    "Cubs",
+    "Bear cub",
+    "Lion cub",
+    "Tiger cub",
+    "Wolf cub"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Foal",
+   "aliases": [
+    "Foals",
+    "Fole"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Duckling",
+   "aliases": [
+    "Ducklings",
+    "Duckie",
+    "Ducklin"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Piglet",
+   "aliases": [
+    "Piglets",
+    "Piggy",
+    "Shoat",
+    "Piglit",
+    "Farrow",
+    "Suckling pig",
+    "Sucker"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Joey",
+   "aliases": [
+    "Joeys",
+    "Joe",
+    "Joy"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tadpole",
+   "aliases": [
+    "Tadpoles",
+    "Polliwog",
+    "Pollywog",
+    "Tadpol",
+    "Taddie",
+    "Taddy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kid",
+   "aliases": [
+    "Kids",
+    "Kidling"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fawn",
+   "aliases": [
+    "Fawns",
+    "Faun",
+    "Forn"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bunny",
+   "aliases": [
+    "Bunnies",
+    "Kit",
+    "Kits",
+    "Leveret",
+    "Leverets",
+    "Bunny rabbit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Caterpillar",
+   "aliases": [
+    "Caterpillars",
+    "Catapillar",
+    "Grub",
+    "Grubs",
+    "Larva",
+    "Larvae",
+    "Maggot",
+    "Maggots",
+    "Nymph",
+    "Wriggler",
+    "Pupa",
+    "Chrysalis",
+    "Witchetty grub"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gosling",
+   "aliases": [
+    "Goslings"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cygnet",
+   "aliases": [
+    "Cygnets",
+    "Signet",
+    "Cignet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Colt",
+   "aliases": [
+    "Filly",
+    "Fillies",
+    "Colts",
+    "Yearling",
+    "Weanling"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Owlet",
+   "aliases": [
+    "Owlets"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hatchling",
+   "aliases": [
+    "Hatchlings"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fry",
+   "aliases": [
+    "Fingerling",
+    "Fingerlings",
+    "Small fry",
+    "Whitebait",
+    "Minnow fry"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eaglet",
+   "aliases": [
+    "Eaglets"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Heifer",
+   "aliases": [
+    "Poddy",
+    "Poddy calf",
+    "Vealer",
+    "Weaner",
+    "Bobby calf"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fledgling",
+   "aliases": [
+    "Fledgeling",
+    "Nestling",
+    "Fledglings",
+    "Nestlings"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Baby",
+   "aliases": [
+    "Infant",
+    "Bub",
+    "Bubba",
+    "Toddler",
+    "Newborn",
+    "Babe",
+    "Child",
+    "Bairn",
+    "Neonate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spiderling",
+   "aliases": [
+    "Spiderlings"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Puggle",
+   "aliases": [
+    "Puggles"
+   ],
+   "tier": 3,
+   "lore": "The word for a baby echidna or platypus was borrowed from a 1990s range of soft toys."
+  },
+  {
+   "answer": "Hoglet",
+   "aliases": [
+    "Hoglets",
+    "Piggie",
+    "Urchin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pinkie",
+   "aliases": [
+    "Pinky",
+    "Pinkies"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Squab",
+   "aliases": [
+    "Squeaker",
+    "Squabs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Poult",
+   "aliases": [
+    "Poults",
+    "Turkey chick"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Elver",
+   "aliases": [
+    "Elvers",
+    "Leptocephalus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Smolt",
+   "aliases": [
+    "Parr",
+    "Alevin",
+    "Grilse",
+    "Samlet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gilt",
+   "aliases": [
+    "Hogget",
+    "Teg",
+    "Shearling"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cria",
+   "aliases": [
+    "Crias"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Keet",
+   "aliases": [
+    "Keets"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cockerel",
+   "aliases": [
+    "Pullet",
+    "Pullets",
+    "Cockerels",
+    "Poussin",
+    "Spring chicken"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Porcupette",
+   "aliases": [
+    "Porcupettes"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Antling",
+   "aliases": [
+    "Antlings"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ephyra",
+   "aliases": [
+    "Ephyrae",
+    "Planula",
+    "Polyp"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Spat",
+   "aliases": [
+    "Spats"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Codling",
+   "aliases": [
+    "Codlings",
+    "Sprag"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Eyas",
+   "aliases": [
+    "Eyass",
+    "Eyases"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Snakelet",
+   "aliases": [
+    "Snakeling"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Froglet",
+   "aliases": [
+    "Froglets",
+    "Toadlet",
+    "Toadlets"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Whelps",
+   "aliases": [
+    "Peep",
+    "Peeps",
+    "Crocklet",
+    "Turtlet"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Juvenile",
+   "aliases": [
+    "Subadult",
+    "Youngster"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Runt",
+   "aliases": [
+    "Bonham",
+    "Bonnive"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cosset",
+   "aliases": [
+    "Cade",
+    "Cade lamb",
+    "Poddy lamb",
+    "Pet lamb"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cheeper",
+   "aliases": [
+    "Cheepers"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sprat",
+   "aliases": [
+    "Brit",
+    "Blenny fry"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Zoea",
+   "tier": 5
+  },
+  {
+   "answer": "Megalopa",
+   "tier": 5
+  },
+  {
+   "answer": "Nauplius",
+   "tier": 5
+  },
+  {
+   "answer": "Naupliar",
+   "tier": 5
+  },
+  {
+   "answer": "Veliger",
+   "tier": 5
+  },
+  {
+   "answer": "Glochidium",
+   "tier": 5
+  },
+  {
+   "answer": "Trochophore",
+   "tier": 5
+  },
+  {
+   "answer": "Cyprid",
+   "tier": 5
+  },
+  {
+   "answer": "Tornaria",
+   "tier": 5
+  },
+  {
+   "answer": "Bipinnaria",
+   "tier": 5
+  },
+  {
+   "answer": "Pluteus",
+   "tier": 5
+  },
+  {
+   "answer": "Phyllosoma",
+   "tier": 5
+  },
+  {
+   "answer": "Paralarva",
+   "aliases": [
+    "Paralarvae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Naiad",
+   "aliases": [
+    "Instar",
+    "Imago"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Stirk",
+   "aliases": [
+    "Stot",
+    "Maverick",
+    "Dogie"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hob",
+   "aliases": [
+    "Jill"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Brocket",
+   "aliases": [
+    "Pricket",
+    "Knobber",
+    "Spiker"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pickerel",
+   "aliases": [
+    "Jack",
+    "Jackfish",
+    "Pinkeen"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chicklet",
+   "tier": 5
+  },
+  {
+   "answer": "Ducky",
+   "tier": 5
+  },
+  {
+   "answer": "Birdling",
+   "tier": 5
+  },
+  {
+   "answer": "Catling",
+   "tier": 5
+  },
+  {
+   "answer": "Kitling",
+   "tier": 5
+  },
+  {
+   "answer": "Wolfling",
+   "tier": 5
+  },
+  {
+   "answer": "Bearling",
+   "tier": 5
+  },
+  {
+   "answer": "Scrag",
+   "aliases": [
+    "Tegling"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kindle",
+   "aliases": [
+    "Kindling"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Poot",
+   "aliases": [
+    "Pout"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Flapper",
+   "aliases": [
+    "Flappers"
+   ],
+   "tier": 6,
+   "lore": "A young wild duck that cannot yet fly is a flapper. The dancers of the 1920s were named after it."
+  },
+  {
+   "answer": "Glass eel",
+   "aliases": [
+    "Glass eels"
+   ],
+   "tier": 6,
+   "lore": "European eels hatch in the Sargasso Sea and drift 5,000 km to Europe as see-through glass eels before they darken."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Dog",
+   "aliases": [
+    "Cat",
+    "Cow",
+    "Sheep",
+    "Horse",
+    "Pig",
+    "Duck",
+    "Goat",
+    "Frog",
+    "Kangaroo",
+    "Bear",
+    "Lion",
+    "Chicken",
+    "Swan",
+    "Goose",
+    "Deer",
+    "Rabbit"
+   ],
+   "reason": "That's the grown animal. The deep wants the word for its little one."
+  },
+  {
+   "answer": "Baby animal",
+   "aliases": [
+    "Animal",
+    "Young animal",
+    "Young",
+    "Offspring",
+    "Small",
+    "Little one",
+    "Cute"
+   ],
+   "reason": "Which word? The deep wants a name."
+  },
+  {
+   "answer": "Egg",
+   "aliases": [
+    "Eggs",
+    "Cocoon",
+    "Nest",
+    "Pouch",
+    "Womb"
+   ],
+   "reason": "Where it starts, not what it's called."
+  }
+ ],
+ "decoys": [
+  "Pop",
+  "Pip",
+  "Cab",
+  "Cob",
+  "Fool",
+  "Foil",
+  "Chic",
+  "Chuck",
+  "Kip",
+  "Lamp",
+  "Limb"
+ ],
+ "section": "Word play"
+}

@@ -1,0 +1,1114 @@
+{
+ "id": "history-old-currencies",
+ "text": "Name a currency that is no longer used.",
+ "category": "history",
+ "flavor": "Coins with forgotten faces, still glinting in the wrecks. The deep keeps every one.",
+ "rules": "Any money that has stopped being legal tender, from ancient coins to currencies replaced by the euro.",
+ "answers": [
+  {
+   "answer": "Deutsche Mark",
+   "tier": 1,
+   "aliases": [
+    "Deutschmark"
+   ]
+  },
+  {
+   "answer": "Mark",
+   "tier": 1
+  },
+  {
+   "answer": "German mark",
+   "tier": 1
+  },
+  {
+   "answer": "DM",
+   "tier": 1
+  },
+  {
+   "answer": "D-Mark",
+   "tier": 1
+  },
+  {
+   "answer": "Marks",
+   "tier": 1
+  },
+  {
+   "answer": "Franc",
+   "aliases": [
+    "French franc",
+    "Francs",
+    "Belgian franc"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lira",
+   "aliases": [
+    "Italian lira",
+    "Lire",
+    "Lira Italiana"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Drachma",
+   "aliases": [
+    "Greek drachma",
+    "Drachmae",
+    "Drachmas"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Peseta",
+   "aliases": [
+    "Spanish peseta",
+    "Pesetas"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Shilling",
+   "aliases": [
+    "Shillings",
+    "Bob",
+    "Australian shilling",
+    "British shilling"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Australian pound",
+   "aliases": [
+    "Aussie pound",
+    "Pound Scots"
+   ],
+   "tier": 1,
+   "lore": "Australia's pound gave way to the dollar on 14 February 1966."
+  },
+  {
+   "answer": "Guilder",
+   "aliases": [
+    "Dutch guilder",
+    "Gulden",
+    "Florin",
+    "Guilders"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Escudo",
+   "aliases": [
+    "Portuguese escudo",
+    "Escudos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Schilling",
+   "aliases": [
+    "Austrian schilling"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Punt",
+   "aliases": [
+    "Irish pound",
+    "Irish punt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Markka",
+   "aliases": [
+    "Finnish markka",
+    "Finnish mark"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Soviet ruble",
+   "aliases": [
+    "Soviet rouble",
+    "Rouble",
+    "Ruble"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Penny",
+   "tier": 2
+  },
+  {
+   "answer": "Pence",
+   "tier": 2
+  },
+  {
+   "answer": "Old penny",
+   "tier": 2
+  },
+  {
+   "answer": "Pennies",
+   "tier": 2
+  },
+  {
+   "answer": "Ha'penny",
+   "tier": 2
+  },
+  {
+   "answer": "Halfpenny",
+   "tier": 2
+  },
+  {
+   "answer": "Farthing",
+   "tier": 2,
+   "aliases": [
+    "Farthings"
+   ]
+  },
+  {
+   "answer": "Groat",
+   "tier": 2
+  },
+  {
+   "answer": "Threepence",
+   "tier": 2
+  },
+  {
+   "answer": "Thruppence",
+   "tier": 2,
+   "aliases": [
+    "Thruppenny bit"
+   ]
+  },
+  {
+   "answer": "Sixpence",
+   "tier": 2
+  },
+  {
+   "answer": "Zack",
+   "tier": 2
+  },
+  {
+   "answer": "Florin coin",
+   "tier": 2
+  },
+  {
+   "answer": "Crown",
+   "tier": 2,
+   "aliases": [
+    "Half crown",
+    "Half a crown"
+   ]
+  },
+  {
+   "answer": "Sovereign",
+   "tier": 2
+  },
+  {
+   "answer": "Guinea",
+   "tier": 2,
+   "aliases": [
+    "Guineas"
+   ]
+  },
+  {
+   "answer": "Tanner",
+   "tier": 2
+  },
+  {
+   "answer": "Quid",
+   "tier": 2
+  },
+  {
+   "answer": "LSD",
+   "tier": 2
+  },
+  {
+   "answer": "Pounds shillings and pence",
+   "tier": 2
+  },
+  {
+   "answer": "£sd",
+   "tier": 2
+  },
+  {
+   "answer": "Denarius",
+   "tier": 2,
+   "aliases": [
+    "Denarii",
+    "Roman denarius"
+   ]
+  },
+  {
+   "answer": "Sestertius",
+   "tier": 2,
+   "aliases": [
+    "Sesterces",
+    "Sestertii"
+   ]
+  },
+  {
+   "answer": "As",
+   "tier": 2
+  },
+  {
+   "answer": "Aureus",
+   "tier": 2
+  },
+  {
+   "answer": "Solidus",
+   "tier": 2
+  },
+  {
+   "answer": "Dupondius",
+   "tier": 2
+  },
+  {
+   "answer": "Quadrans",
+   "tier": 2
+  },
+  {
+   "answer": "Antoninianus",
+   "tier": 2
+  },
+  {
+   "answer": "Follis",
+   "tier": 2
+  },
+  {
+   "answer": "Ducat",
+   "aliases": [
+    "Ducats",
+    "Venetian ducat",
+    "Zecchino",
+    "Sequin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Doubloon",
+   "tier": 2,
+   "aliases": [
+    "Doubloons"
+   ]
+  },
+  {
+   "answer": "Spanish dollar",
+   "tier": 2
+  },
+  {
+   "answer": "Piece of eight",
+   "tier": 2,
+   "aliases": [
+    "Pieces of eight"
+   ]
+  },
+  {
+   "answer": "Real de a ocho",
+   "tier": 2,
+   "aliases": [
+    "Reales",
+    "Real",
+    "Spanish real"
+   ]
+  },
+  {
+   "answer": "Talent",
+   "tier": 2,
+   "aliases": [
+    "Talents"
+   ]
+  },
+  {
+   "answer": "Obol",
+   "tier": 2,
+   "aliases": [
+    "Obols"
+   ]
+  },
+  {
+   "answer": "Stater",
+   "tier": 2
+  },
+  {
+   "answer": "Mina",
+   "tier": 2
+  },
+  {
+   "answer": "Shekel",
+   "tier": 2
+  },
+  {
+   "answer": "Daric",
+   "tier": 2
+  },
+  {
+   "answer": "Siglos",
+   "tier": 2
+  },
+  {
+   "answer": "Tetradrachm",
+   "tier": 2
+  },
+  {
+   "answer": "Owl",
+   "tier": 2
+  },
+  {
+   "answer": "Yugoslav dinar",
+   "aliases": [
+    "Yugoslavian dinar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ecu",
+   "tier": 2,
+   "aliases": [
+    "European Currency Unit"
+   ]
+  },
+  {
+   "answer": "French écu",
+   "tier": 2
+  },
+  {
+   "answer": "Louis d'or",
+   "tier": 2,
+   "aliases": [
+    "Louis"
+   ]
+  },
+  {
+   "answer": "Livre",
+   "tier": 2,
+   "aliases": [
+    "Livres"
+   ]
+  },
+  {
+   "answer": "Sou",
+   "tier": 2
+  },
+  {
+   "answer": "Sous",
+   "tier": 2
+  },
+  {
+   "answer": "Assignat",
+   "tier": 2,
+   "aliases": [
+    "Assignats"
+   ]
+  },
+  {
+   "answer": "Denier",
+   "tier": 2
+  },
+  {
+   "answer": "Napoleon gold coin",
+   "tier": 2
+  },
+  {
+   "answer": "Reichsmark",
+   "tier": 2
+  },
+  {
+   "answer": "Papiermark",
+   "tier": 2
+  },
+  {
+   "answer": "Rentenmark",
+   "tier": 2
+  },
+  {
+   "answer": "Goldmark",
+   "tier": 2
+  },
+  {
+   "answer": "Thaler",
+   "tier": 2
+  },
+  {
+   "answer": "Taler",
+   "tier": 2
+  },
+  {
+   "answer": "Vereinsthaler",
+   "tier": 2
+  },
+  {
+   "answer": "Kreuzer",
+   "tier": 2
+  },
+  {
+   "answer": "Groschen",
+   "tier": 2
+  },
+  {
+   "answer": "Pfennig",
+   "tier": 2
+  },
+  {
+   "answer": "Heller",
+   "tier": 2
+  },
+  {
+   "answer": "Ostmark",
+   "aliases": [
+    "East German mark",
+    "DDR mark",
+    "Mark der DDR"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Holey dollar",
+   "aliases": [
+    "Dump",
+    "Holey dollar and dump"
+   ],
+   "tier": 2,
+   "lore": "Governor Macquarie punched the centres out of Spanish dollars in 1813 to make two coins for New South Wales."
+  },
+  {
+   "answer": "Rum",
+   "aliases": [
+    "Rum currency",
+    "Rum Rebellion"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Rum really was money in early Sydney. The deep accepts payment in kind."
+    }
+   ]
+  },
+  {
+   "answer": "Kroon",
+   "tier": 2,
+   "aliases": [
+    "Estonian kroon"
+   ]
+  },
+  {
+   "answer": "Lats",
+   "tier": 2,
+   "aliases": [
+    "Latvian lats"
+   ]
+  },
+  {
+   "answer": "Litas",
+   "tier": 2,
+   "aliases": [
+    "Lithuanian litas"
+   ]
+  },
+  {
+   "answer": "Tolar",
+   "tier": 2,
+   "aliases": [
+    "Slovenian tolar"
+   ]
+  },
+  {
+   "answer": "Koruna Slovak",
+   "tier": 2,
+   "aliases": [
+    "Slovak koruna"
+   ]
+  },
+  {
+   "answer": "Maltese lira",
+   "tier": 2
+  },
+  {
+   "answer": "Cypriot pound",
+   "tier": 2
+  },
+  {
+   "answer": "Croatian kuna",
+   "tier": 2,
+   "aliases": [
+    "Kuna"
+   ]
+  },
+  {
+   "answer": "Zimbabwe dollar",
+   "aliases": [
+    "Zimbabwean dollar",
+    "Zim dollar",
+    "Bearer cheque"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bolivar fuerte",
+   "aliases": [
+    "Venezuelan bolivar fuerte"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pengo",
+   "aliases": [
+    "Hungarian pengo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cruzeiro",
+   "aliases": [
+    "Cruzado",
+    "Cruzeiro real",
+    "Brazilian cruzeiro",
+    "Cruzado novo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Austral",
+   "aliases": [
+    "Argentine austral",
+    "Peso moneda nacional",
+    "Peso ley"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Inti",
+   "aliases": [
+    "Peruvian inti",
+    "Sol de oro"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sucre",
+   "aliases": [
+    "Ecuadorian sucre",
+    "Colón El Salvador",
+    "Salvadoran colón"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zaire",
+   "aliases": [
+    "Zairean zaire",
+    "Rhodesian dollar",
+    "Rhodesian pound",
+    "Biafran pound",
+    "South African pound"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Piastre",
+   "aliases": [
+    "Indochinese piastre",
+    "French Indochina piastre"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tael",
+   "tier": 2,
+   "aliases": [
+    "Taels"
+   ]
+  },
+  {
+   "answer": "Cash coin",
+   "tier": 2,
+   "aliases": [
+    "Cash"
+   ]
+  },
+  {
+   "answer": "Wen",
+   "tier": 2
+  },
+  {
+   "answer": "Liang",
+   "tier": 2,
+   "aliases": [
+    "Ban Liang"
+   ]
+  },
+  {
+   "answer": "Wu Zhu",
+   "tier": 2
+  },
+  {
+   "answer": "Knife money",
+   "tier": 2
+  },
+  {
+   "answer": "Spade money",
+   "tier": 2
+  },
+  {
+   "answer": "Jiaozi",
+   "tier": 2
+  },
+  {
+   "answer": "Guanzi",
+   "tier": 2
+  },
+  {
+   "answer": "Huizi",
+   "tier": 2
+  },
+  {
+   "answer": "Ryo",
+   "tier": 2
+  },
+  {
+   "answer": "Koban",
+   "tier": 2
+  },
+  {
+   "answer": "Oban",
+   "tier": 2
+  },
+  {
+   "answer": "Mon",
+   "tier": 2
+  },
+  {
+   "answer": "Bu",
+   "tier": 2
+  },
+  {
+   "answer": "Shu",
+   "tier": 2
+  },
+  {
+   "answer": "Japanese ryo",
+   "tier": 2
+  },
+  {
+   "answer": "Kan'ei Tsūhō",
+   "tier": 2
+  },
+  {
+   "answer": "Mohur",
+   "tier": 2
+  },
+  {
+   "answer": "Pagoda",
+   "tier": 2
+  },
+  {
+   "answer": "Pice",
+   "tier": 2
+  },
+  {
+   "answer": "Pie",
+   "tier": 2
+  },
+  {
+   "answer": "Anna",
+   "tier": 2,
+   "aliases": [
+    "Annas"
+   ]
+  },
+  {
+   "answer": "Cowrie shells",
+   "aliases": [
+    "Cowrie",
+    "Cowries",
+    "Cowry"
+   ],
+   "tier": 2,
+   "lore": "Shells counted as money across Africa, India and China for thousands of years."
+  },
+  {
+   "answer": "Wampum",
+   "tier": 2
+  },
+  {
+   "answer": "Rai stones",
+   "aliases": [
+    "Rai",
+    "Stone money",
+    "Yap stone money",
+    "Fei"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Manilla",
+   "tier": 2,
+   "aliases": [
+    "Manillas"
+   ]
+  },
+  {
+   "answer": "Kissi penny",
+   "tier": 2
+  },
+  {
+   "answer": "Katanga cross",
+   "tier": 2
+  },
+  {
+   "answer": "Tally sticks",
+   "tier": 2,
+   "aliases": [
+    "Tally stick"
+   ]
+  },
+  {
+   "answer": "Sycee",
+   "tier": 2
+  },
+  {
+   "answer": "Silver ingots",
+   "tier": 2
+  },
+  {
+   "answer": "Hacksilver",
+   "aliases": [
+    "Viking silver"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Confederate dollar",
+   "tier": 2
+  },
+  {
+   "answer": "Greyback",
+   "tier": 2,
+   "aliases": [
+    "Greybacks"
+   ]
+  },
+  {
+   "answer": "Continental",
+   "tier": 2,
+   "aliases": [
+    "Continental currency",
+    "Not worth a Continental"
+   ]
+  },
+  {
+   "answer": "Shinplaster",
+   "tier": 2,
+   "aliases": [
+    "Shinplasters"
+   ]
+  },
+  {
+   "answer": "Imperial rouble",
+   "tier": 2
+  },
+  {
+   "answer": "Polushka",
+   "tier": 2
+  },
+  {
+   "answer": "Altyn",
+   "tier": 2
+  },
+  {
+   "answer": "Kerenka",
+   "tier": 2
+  },
+  {
+   "answer": "Chervonets",
+   "tier": 2
+  },
+  {
+   "answer": "Imperial ruble",
+   "tier": 2
+  },
+  {
+   "answer": "Reis",
+   "aliases": [
+    "Real Portuguese",
+    "Mil reis",
+    "Conto"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scudo",
+   "tier": 2,
+   "aliases": [
+    "Papal scudo"
+   ]
+  },
+  {
+   "answer": "Testone",
+   "tier": 2
+  },
+  {
+   "answer": "Baiocco",
+   "tier": 2
+  },
+  {
+   "answer": "Soldo",
+   "tier": 2
+  },
+  {
+   "answer": "Grosso",
+   "tier": 2
+  },
+  {
+   "answer": "Florin of Florence",
+   "tier": 2
+  },
+  {
+   "answer": "Fiorino",
+   "tier": 2
+  },
+  {
+   "answer": "Riksdaler",
+   "tier": 2
+  },
+  {
+   "answer": "Rixdollar",
+   "tier": 2
+  },
+  {
+   "answer": "Rijksdaalder",
+   "tier": 2
+  },
+  {
+   "answer": "Daalder",
+   "tier": 2
+  },
+  {
+   "answer": "Stuiver",
+   "tier": 2
+  },
+  {
+   "answer": "Duit",
+   "tier": 2
+  },
+  {
+   "answer": "Escalin",
+   "tier": 2
+  },
+  {
+   "answer": "Ducaton",
+   "tier": 2
+  },
+  {
+   "answer": "Patagon",
+   "tier": 2
+  },
+  {
+   "answer": "Maria Theresa thaler",
+   "tier": 2
+  },
+  {
+   "answer": "Levant dollar",
+   "tier": 2
+  },
+  {
+   "answer": "Athenian owl",
+   "tier": 2
+  },
+  {
+   "answer": "Cuban convertible peso",
+   "tier": 3,
+   "aliases": [
+    "CUC"
+   ]
+  },
+  {
+   "answer": "Sudanese dinar",
+   "tier": 3
+  },
+  {
+   "answer": "Swiss dinar",
+   "tier": 3
+  },
+  {
+   "answer": "Netherlands Antillean guilder",
+   "tier": 3
+  },
+  {
+   "answer": "Malagasy franc",
+   "tier": 3
+  },
+  {
+   "answer": "Somaliland shilling",
+   "tier": 3
+  },
+  {
+   "answer": "Bracteate",
+   "tier": 3
+  },
+  {
+   "answer": "Sceat",
+   "tier": 3,
+   "aliases": [
+    "Sceattas"
+   ]
+  },
+  {
+   "answer": "Mancus",
+   "tier": 3
+  },
+  {
+   "answer": "Styca",
+   "tier": 3
+  },
+  {
+   "answer": "Penning",
+   "tier": 3
+  },
+  {
+   "answer": "Hyperpyron",
+   "tier": 3
+  },
+  {
+   "answer": "Bezant",
+   "tier": 3,
+   "aliases": [
+    "Besant"
+   ]
+  },
+  {
+   "answer": "Gros tournois",
+   "tier": 3
+  },
+  {
+   "answer": "Écu d'or",
+   "tier": 3
+  },
+  {
+   "answer": "Noble",
+   "tier": 3,
+   "aliases": [
+    "Rose noble",
+    "Angel"
+   ]
+  },
+  {
+   "answer": "Unite",
+   "tier": 3
+  },
+  {
+   "answer": "Laurel",
+   "tier": 3
+  },
+  {
+   "answer": "Ryal",
+   "tier": 3
+  },
+  {
+   "answer": "Fanam",
+   "tier": 3
+  },
+  {
+   "answer": "Kina shell",
+   "tier": 3
+  },
+  {
+   "answer": "Tabua",
+   "tier": 3,
+   "aliases": [
+    "Whale's tooth"
+   ]
+  },
+  {
+   "answer": "Edan",
+   "tier": 3
+  },
+  {
+   "answer": "Mondua",
+   "tier": 3
+  },
+  {
+   "answer": "Hundi money",
+   "tier": 3
+  },
+  {
+   "answer": "Tobacco notes",
+   "tier": 3
+  },
+  {
+   "answer": "Tobacco money",
+   "tier": 3
+  },
+  {
+   "answer": "Beaver pelt",
+   "tier": 3
+  },
+  {
+   "answer": "Salt bars",
+   "tier": 3,
+   "aliases": [
+    "Amole"
+   ]
+  },
+  {
+   "answer": "Tea bricks",
+   "tier": 3,
+   "aliases": [
+    "Brick tea"
+   ]
+  },
+  {
+   "answer": "Tevau",
+   "aliases": [
+    "Red feather money",
+    "Feather money"
+   ],
+   "tier": 6,
+   "lore": "Santa Cruz islanders wove coils of red honeyeater feathers into money: one coil took up to 300 birds and hundreds of hours."
+  },
+  {
+   "answer": "Made beaver",
+   "tier": 6,
+   "lore": "The Hudson's Bay Company priced everything in Made Beaver, one prime pelt: a kettle cost so many, a gun so many more. It even struck tokens."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Money",
+   "aliases": [
+    "Currency",
+    "Coin",
+    "Coins",
+    "Cash money",
+    "Notes",
+    "Gold",
+    "Silver",
+    "Bitcoin",
+    "Barter"
+   ],
+   "reason": "Which currency? The deep wants a name stamped on the coin."
+  },
+  {
+   "answer": "Dollar",
+   "aliases": [
+    "Euro",
+    "Yen",
+    "Rupee",
+    "Peso",
+    "Yuan",
+    "Pound",
+    "Pound sterling",
+    "Dinar",
+    "Rand",
+    "Krona",
+    "Krone",
+    "Won",
+    "Rouble Russian"
+   ],
+   "reason": "That one is still in pockets today."
+  }
+ ],
+ "section": "World"
+}

@@ -1,0 +1,426 @@
+{
+ "id": "languages-sea-words",
+ "text": "Give a word for the sea, or for a body of salt water.",
+ "category": "language",
+ "flavor": "The briny, the main, the drink. The deep answers to all of them, and to a few older names besides.",
+ "rules": "Any word or phrase for the sea or the ocean, or for a kind of salt-water body like a bay or a lagoon.",
+ "answers": [
+  {
+   "answer": "Ocean",
+   "tier": 1
+  },
+  {
+   "answer": "Sea",
+   "tier": 1
+  },
+  {
+   "answer": "Bay",
+   "tier": 1
+  },
+  {
+   "answer": "Gulf",
+   "tier": 1
+  },
+  {
+   "answer": "Lagoon",
+   "tier": 1
+  },
+  {
+   "answer": "Main",
+   "aliases": [
+    "Briny"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Deep",
+   "tier": 2
+  },
+  {
+   "answer": "Drink",
+   "tier": 2
+  },
+  {
+   "answer": "Waves",
+   "aliases": [
+    "Brine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blue",
+   "aliases": [
+    "The big blue"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "High seas",
+   "aliases": [
+    "Open sea",
+    "Open ocean",
+    "Offshore"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Seven seas",
+   "tier": 2
+  },
+  {
+   "answer": "Abyss",
+   "tier": 2
+  },
+  {
+   "answer": "Strait",
+   "aliases": [
+    "Straits"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sound",
+   "tier": 2
+  },
+  {
+   "answer": "Channel",
+   "tier": 2
+  },
+  {
+   "answer": "Inlet",
+   "tier": 2
+  },
+  {
+   "answer": "Cove",
+   "tier": 2
+  },
+  {
+   "answer": "Harbour",
+   "aliases": [
+    "Harbor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Estuary",
+   "tier": 2
+  },
+  {
+   "answer": "Fjord",
+   "aliases": [
+    "Fiord"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Firth",
+   "tier": 2
+  },
+  {
+   "answer": "Bight",
+   "tier": 2
+  },
+  {
+   "answer": "Sea loch",
+   "aliases": [
+    "Loch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lough",
+   "tier": 2
+  },
+  {
+   "answer": "Atoll",
+   "tier": 2
+  },
+  {
+   "answer": "Reef",
+   "tier": 2
+  },
+  {
+   "answer": "Shoal",
+   "aliases": [
+    "Shallows"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shelf",
+   "aliases": [
+    "Continental shelf"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trench",
+   "aliases": [
+    "Ocean trench"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Basin",
+   "aliases": [
+    "Ocean basin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Marina",
+   "tier": 3
+  },
+  {
+   "answer": "Roadstead",
+   "aliases": [
+    "Roads"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Haven",
+   "tier": 3
+  },
+  {
+   "answer": "Port",
+   "tier": 3
+  },
+  {
+   "answer": "Oceanic",
+   "tier": 3
+  },
+  {
+   "answer": "Marine",
+   "tier": 3
+  },
+  {
+   "answer": "Maritime",
+   "tier": 3
+  },
+  {
+   "answer": "Saltwater",
+   "tier": 3
+  },
+  {
+   "answer": "Billow",
+   "aliases": [
+    "Billows"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Swell",
+   "tier": 3
+  },
+  {
+   "answer": "Surf",
+   "tier": 3
+  },
+  {
+   "answer": "Tide",
+   "aliases": [
+    "Tides"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Neptune's realm",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The gods' own address. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Poseidon's realm",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The gods' own address. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Davy Jones' locker",
+   "aliases": [
+    "Davy Jones's locker"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Whale-road",
+   "tier": 3
+  },
+  {
+   "answer": "Swan-road",
+   "tier": 3
+  },
+  {
+   "answer": "Pond",
+   "aliases": [
+    "Across the pond"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The Atlantic, as Brits and Americans joke. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Ditch",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The Tasman Sea, to Aussies and Kiwis. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Wine-dark sea",
+   "tier": 3
+  },
+  {
+   "answer": "Thalassa",
+   "aliases": [
+    "Thalassic"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pelagic",
+   "tier": 3
+  },
+  {
+   "answer": "Mare",
+   "tier": 3
+  },
+  {
+   "answer": "Pacific",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Atlantic",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Indian Ocean",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Arctic",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Southern Ocean",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Mediterranean",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Tasman Sea",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Hydrosphere",
+   "tier": 3
+  },
+  {
+   "answer": "Littoral",
+   "tier": 3
+  },
+  {
+   "answer": "Benthic",
+   "tier": 4
+  },
+  {
+   "answer": "Abyssal",
+   "tier": 4
+  },
+  {
+   "answer": "Hadal",
+   "tier": 4
+  },
+  {
+   "answer": "Sargasso",
+   "aliases": [
+    "Sargasso Sea"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Polynya",
+   "tier": 4
+  },
+  {
+   "answer": "Thalassocracy",
+   "tier": 6,
+   "lore": "A kingdom whose power rested on rule of the sea, like Minoan Crete or Venice. From thalassa, Greek for sea. The deep has its own."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Lake",
+   "aliases": [
+    "River",
+    "Stream",
+    "Creek",
+    "Puddle",
+    "Pool"
+   ],
+   "reason": "Fresh water. The deep wants salt."
+  },
+  {
+   "answer": "Water",
+   "aliases": [
+    "Wet",
+    "Fish",
+    "Ship",
+    "Beach",
+    "Sand",
+    "Island"
+   ],
+   "reason": "Close, but a word for the sea itself?"
+  }
+ ],
+ "section": "Word play"
+}

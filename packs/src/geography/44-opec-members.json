@@ -1,0 +1,152 @@
+{
+ "id": "geography-opec-members",
+ "text": "Name a country that is or was in OPEC.",
+ "category": "geography",
+ "flavor": "Twelve nations and a lot of barrels. The deep remembers when oil was just old sea life.",
+ "rules": "Any current or former member of the Organization of the Petroleum Exporting Countries, by country name.",
+ "answers": [
+  {
+   "answer": "Saudi Arabia",
+   "aliases": [
+    "Saudi",
+    "KSA",
+    "Kingdom of Saudi Arabia"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Iran",
+   "aliases": [
+    "Islamic Republic of Iran"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Iraq",
+   "tier": 1
+  },
+  {
+   "answer": "Kuwait",
+   "tier": 1
+  },
+  {
+   "answer": "Venezuela",
+   "tier": 2
+  },
+  {
+   "answer": "United Arab Emirates",
+   "aliases": [
+    "UAE",
+    "Emirates"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nigeria",
+   "tier": 2
+  },
+  {
+   "answer": "Libya",
+   "tier": 2
+  },
+  {
+   "answer": "Algeria",
+   "tier": 3
+  },
+  {
+   "answer": "Qatar",
+   "tier": 3
+  },
+  {
+   "answer": "Angola",
+   "tier": 3
+  },
+  {
+   "answer": "Ecuador",
+   "tier": 4
+  },
+  {
+   "answer": "Indonesia",
+   "tier": 4
+  },
+  {
+   "answer": "Gabon",
+   "tier": 5
+  },
+  {
+   "answer": "Republic of the Congo",
+   "aliases": [
+    "Congo",
+    "Congo-Brazzaville",
+    "Republic of Congo"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Persia",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Iran's older name. The deep has been around long enough to use it too."
+    }
+   ]
+  },
+  {
+   "answer": "Abu Dhabi",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An emirate, not the whole country. Abu Dhabi did join OPEC alone in 1967. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Dubai",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An emirate, not the whole country. Abu Dhabi did join OPEC alone in 1967. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Equatorial Guinea",
+   "tier": 6,
+   "lore": "One of Africa's smallest countries, rich from offshore oil found in the 1990s, joined OPEC in 2017."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Russia",
+   "aliases": [
+    "Mexico",
+    "Norway",
+    "Kazakhstan",
+    "Oman",
+    "Bahrain",
+    "Brunei",
+    "Malaysia",
+    "Sudan",
+    "South Sudan",
+    "Azerbaijan",
+    "Brazil",
+    "United States",
+    "USA",
+    "Canada"
+   ],
+   "reason": "A big oil producer, some in OPEC+, but never a full member."
+  },
+  {
+   "answer": "OPEC",
+   "aliases": [
+    "Oil",
+    "Petrol",
+    "Barrel",
+    "Middle East",
+    "Arab"
+   ],
+   "reason": "Which country? The deep wants a name."
+  }
+ ],
+ "section": "World"
+}

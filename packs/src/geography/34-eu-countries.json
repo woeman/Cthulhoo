@@ -1,0 +1,232 @@
+{
+ "id": "geography-eu-countries",
+ "text": "Name a country in the European Union.",
+ "category": "geography",
+ "flavor": "Twenty-seven flags on one blue banner. The deep is not a member, but it borders all of them eventually.",
+ "rules": "Any of the 27 current member states of the European Union, by name.",
+ "answers": [
+  {
+   "answer": "France",
+   "aliases": [
+    "République française"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Germany",
+   "aliases": [
+    "Deutschland"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Italy",
+   "aliases": [
+    "Italia"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Spain",
+   "aliases": [
+    "España"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Netherlands",
+   "aliases": [
+    "Holland",
+    "Nederland"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Belgium",
+   "tier": 2
+  },
+  {
+   "answer": "Portugal",
+   "tier": 2
+  },
+  {
+   "answer": "Greece",
+   "aliases": [
+    "Hellas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ireland",
+   "aliases": [
+    "Republic of Ireland",
+    "Eire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Austria",
+   "aliases": [
+    "Österreich"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sweden",
+   "aliases": [
+    "Sverige"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Poland",
+   "aliases": [
+    "Polska"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Denmark",
+   "aliases": [
+    "Danmark"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Finland",
+   "aliases": [
+    "Suomi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Czechia",
+   "aliases": [
+    "Czech Republic",
+    "Czech",
+    "Czechoslovakia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hungary",
+   "aliases": [
+    "Magyarország"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Romania",
+   "aliases": [
+    "Rumania"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bulgaria",
+   "tier": 3
+  },
+  {
+   "answer": "Croatia",
+   "aliases": [
+    "Hrvatska"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Slovakia",
+   "tier": 4
+  },
+  {
+   "answer": "Slovenia",
+   "tier": 4
+  },
+  {
+   "answer": "Lithuania",
+   "tier": 4
+  },
+  {
+   "answer": "Latvia",
+   "tier": 4
+  },
+  {
+   "answer": "Estonia",
+   "tier": 4
+  },
+  {
+   "answer": "Luxembourg",
+   "aliases": [
+    "Luxemburg"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cyprus",
+   "tier": 5
+  },
+  {
+   "answer": "United Kingdom",
+   "aliases": [
+    "UK",
+    "Britain",
+    "Great Britain",
+    "England",
+    "Scotland",
+    "Wales",
+    "Northern Ireland"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A member until 2020. The deep remembers, and lets it back in for one dive."
+    }
+   ]
+  },
+  {
+   "answer": "Malta",
+   "tier": 6,
+   "lore": "The smallest member of the EU by size and by people. It joined in 2004 with nine other countries."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Norway",
+   "aliases": [
+    "Switzerland",
+    "Iceland",
+    "Turkey",
+    "Serbia",
+    "Ukraine",
+    "Albania",
+    "Bosnia",
+    "Montenegro",
+    "North Macedonia",
+    "Macedonia",
+    "Moldova",
+    "Georgia",
+    "Russia",
+    "Belarus",
+    "Liechtenstein",
+    "Monaco",
+    "Andorra",
+    "San Marino",
+    "Vatican City",
+    "Vatican",
+    "Kosovo"
+   ],
+   "reason": "In Europe, but not in the EU."
+  },
+  {
+   "answer": "EU",
+   "aliases": [
+    "Europe",
+    "European Union",
+    "Brussels",
+    "Schengen",
+    "Eurozone"
+   ],
+   "reason": "Which country? The deep wants a name."
+  }
+ ],
+ "section": "World"
+}
