@@ -20,7 +20,7 @@
       "Alpher",
       "Alfer"
      ],
-     "line": "{said}. Spelt the way it sounds round here. The deep has an accent of its own. Counted."
+     "line": "{said}. That is how it sounds, not how it is spelt. The deep has an accent too. Counted."
     }
    ]
   },
@@ -38,7 +38,7 @@
      "said": [
       "Beater"
      ],
-     "line": "{said}. Spelt the way it sounds round here. The deep has an accent of its own. Counted."
+     "line": "{said}. That is how it sounds, not how it is spelt. The deep has an accent too. Counted."
     }
    ]
   },
@@ -64,7 +64,7 @@
      "said": [
       "Delter"
      ],
-     "line": "{said}. Spelt the way it sounds round here. The deep has an accent of its own. Counted."
+     "line": "{said}. That is how it sounds, not how it is spelt. The deep has an accent too. Counted."
     }
    ]
   },
@@ -80,7 +80,7 @@
      "said": [
       "Omeger"
      ],
-     "line": "{said}. Spelt the way it sounds round here. The deep has an accent of its own. Counted."
+     "line": "{said}. That is how it sounds, not how it is spelt. The deep has an accent too. Counted."
     }
    ]
   },
@@ -99,7 +99,7 @@
       "Pie",
       "Pye"
      ],
-     "line": "Pi, spelt like the dessert. The deep is not above a pun. Counted."
+     "line": "Pi, spelt like a dessert. The deep enjoys a pun, on rare occasions. This is one. Counted."
     }
    ]
   },
@@ -117,7 +117,7 @@
      "said": [
       "Sigmer"
      ],
-     "line": "{said}. Spelt the way it sounds round here. The deep has an accent of its own. Counted."
+     "line": "{said}. That is how it sounds, not how it is spelt. The deep has an accent too. Counted."
     }
    ]
   },
@@ -136,7 +136,7 @@
      "said": [
       "Theter"
      ],
-     "line": "{said}. Spelt the way it sounds round here. The deep has an accent of its own. Counted."
+     "line": "{said}. That is how it sounds, not how it is spelt. The deep has an accent too. Counted."
     }
    ]
   },
@@ -156,7 +156,7 @@
       "Lamder",
       "Lambder"
      ],
-     "line": "{said}. Spelt the way it sounds round here. The deep has an accent of its own. Counted."
+     "line": "{said}. That is how it sounds, not how it is spelt. The deep has an accent too. Counted."
     }
    ]
   },
@@ -178,7 +178,7 @@
      "said": [
       "Zeter"
      ],
-     "line": "{said}. Spelt the way it sounds round here. The deep has an accent of its own. Counted."
+     "line": "{said}. That is how it sounds, not how it is spelt. The deep has an accent too. Counted."
     }
    ]
   },
@@ -209,7 +209,7 @@
       "Fie",
       "Fi"
      ],
-     "line": "Phi, as the giant up the beanstalk would spell it. Counted."
+     "line": "Phi, as spelt by a giant up a beanstalk. Counted, fee fi fo fum."
     }
    ]
   },
@@ -229,7 +229,7 @@
      "said": [
       "Sigh"
      ],
-     "line": "Psi, spelt as a sigh. The deep sighs back and counts it."
+     "line": "Psi, spelt as a sigh. The deep sighs back. Counted."
     }
    ]
   },
@@ -250,13 +250,13 @@
      "said": [
       "Moo"
      ],
-     "line": "Mu, as a cow would spell it. Counted."
+     "line": "Mu, as spelt by a cow. Counted."
     },
     {
      "said": [
       "Mew"
      ],
-     "line": "Mu, as a cat would spell it. Counted."
+     "line": "Mu, as spelt by a cat. Counted."
     }
    ]
   },
@@ -278,7 +278,7 @@
      "said": [
       "Hi"
      ],
-     "line": "Chi, as a Greek today might spell it for you. Hello to you too. Counted."
+     "line": "Chi, spelt like a greeting. Hello to you too. Counted."
     }
    ]
   },
@@ -298,7 +298,7 @@
       "Tor",
       "Tow"
      ],
-     "line": "Tau, spelt by ear. The ear was close enough for the deep. Counted."
+     "line": "Tau, spelt by ear. Your ear was close enough. Counted."
     }
    ]
   },
@@ -316,13 +316,13 @@
      "said": [
       "Row"
      ],
-     "line": "Rho, spelt like something done in a boat. The deep approves of boats. Counted."
+     "line": "Rho, spelt like what you do in a boat. Counted, only because the deep likes boats."
     },
     {
      "said": [
       "Roe"
      ],
-     "line": "Rho, spelt like fish eggs. The deep has plenty of those. Counted."
+     "line": "Rho, spelt like fish eggs. The deep is full of those. Counted."
     }
    ]
   },
@@ -364,7 +364,7 @@
      "said": [
       "New"
      ],
-     "line": "Nu, spelt like the opposite of old. The deep heard what you meant. Counted."
+     "line": "Nu, spelt as the opposite of old. Points for confidence. Counted."
     }
    ]
   },

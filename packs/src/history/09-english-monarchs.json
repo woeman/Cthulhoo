@@ -24,7 +24,7 @@
       "Henry",
       "King Henry"
      ],
-     "line": "There was more than one {said}. The deep has picked for you, and is not taking questions. Counted."
+     "line": "There was more than one {said}. You did not say which. The deep chose for you and is not taking questions. Counted."
     }
    ]
   },
@@ -77,7 +77,7 @@
       "Her Majesty the Queen",
       "HM The Queen"
      ],
-     "line": "There have been several. The deep knows which one you mean, and so does everyone else. Counted."
+     "line": "There have been several. Everybody knows which one you mean, which is the only reason this works. Counted."
     },
     {
      "said": [
@@ -88,27 +88,27 @@
       "Queen Lizzie",
       "Liz II"
      ],
-     "line": "Seventy years on the throne, and you are on first-name terms. The deep allows it, with a small bow."
+     "line": "Seventy years on the throne and you call her that. The deep bows on your behalf. Counted."
     },
     {
      "said": [
       "Lilibet"
      ],
-     "line": "Her family's name for her. The deep was not aware you were family. Counted."
+     "line": "That is what her family called her. The deep was not aware you were family. Counted."
     },
     {
      "said": [
       "QE2",
       "QEII"
      ],
-     "line": "That is the ocean liner, strictly. The deep assumes you meant the monarch and not the ship. Counted."
+     "line": "That is an ocean liner. The deep assumes you meant the monarch the ship was named after. Counted."
     },
     {
      "said": [
       "Elizabeth",
       "Queen Elizabeth"
      ],
-     "line": "There was more than one {said}. The deep has picked for you, and is not taking questions. Counted."
+     "line": "There was more than one {said}. You did not say which. The deep chose for you and is not taking questions. Counted."
     }
    ]
   },
@@ -134,7 +134,7 @@
      "said": [
       "Queen Vic"
      ],
-     "line": "Queen Vic is a market in Melbourne and a pub on television. The deep assumes the lady they were named for. Counted."
+     "line": "That is a market in Melbourne, or a pub on television. The deep assumes the woman they are named after. Counted."
     },
     {
      "said": [
@@ -142,7 +142,7 @@
       "Vic",
       "Queen Vicky"
      ],
-     "line": "First-name terms with the Empress of India. She would not be amused. The deep is. Counted."
+     "line": "First-name terms with the Empress of India. She would not be amused. The deep is, slightly. Counted."
     }
    ]
   },
@@ -174,32 +174,32 @@
       "His Majesty the King",
       "HM The King"
      ],
-     "line": "Dozens of them have been the King. The deep assumes the one on the new coins. Counted."
+     "line": "Dozens of people have been the King. The deep assumes the one on the new coins. Counted."
     },
     {
      "said": [
       "Chuck",
       "King Chuck"
      ],
-     "line": "The deep would not say that to his face. Counted."
+     "line": "The deep would not call him that to his face. You, apparently, would. Counted."
     },
     {
      "said": [
       "Prince Charles"
      ],
-     "line": "He was that for seventy-odd years. He has been promoted. Counted."
+     "line": "He held that title for seventy years. He has since been promoted, which you missed. Counted."
     },
     {
      "said": [
       "King Charles"
      ],
-     "line": "King Charles is also a spaniel. The deep assumes the one with the crown. Counted."
+     "line": "King Charles is also a breed of spaniel. The deep assumes you meant the one with the crown. Counted."
     },
     {
      "said": [
       "Charles"
      ],
-     "line": "There was more than one {said}. The deep has picked for you, and is not taking questions. Counted."
+     "line": "There was more than one {said}. You did not say which. The deep chose for you and is not taking questions. Counted."
     }
    ]
   },
@@ -225,7 +225,7 @@
       "William",
       "King William"
      ],
-     "line": "There was more than one {said}. The deep has picked for you, and is not taking questions. Counted."
+     "line": "There was more than one {said}. You did not say which. The deep chose for you and is not taking questions. Counted."
     }
    ]
   },
@@ -250,7 +250,7 @@
       "Richard",
       "King Richard"
      ],
-     "line": "There was more than one {said}. The deep has picked for you, and is not taking questions. Counted."
+     "line": "There was more than one {said}. You did not say which. The deep chose for you and is not taking questions. Counted."
     }
    ]
   },
@@ -272,7 +272,7 @@
       "George",
       "King George"
      ],
-     "line": "There was more than one {said}. The deep has picked for you, and is not taking questions. Counted."
+     "line": "There was more than one {said}. You did not say which. The deep chose for you and is not taking questions. Counted."
     }
    ]
   },
@@ -356,14 +356,14 @@
      "said": [
       "Duke of Windsor"
      ],
-     "line": "That was the consolation prize. He was king for 326 days first, so it counts."
+     "line": "That was the consolation prize for quitting. He was King for 326 days first, so it counts."
     },
     {
      "said": [
       "Edward",
       "King Edward"
      ],
-     "line": "There was more than one {said}. The deep has picked for you, and is not taking questions. Counted."
+     "line": "There was more than one {said}. You did not say which. The deep chose for you and is not taking questions. Counted."
     }
    ]
   },
@@ -382,7 +382,7 @@
      "said": [
       "Bertie"
      ],
-     "line": "Two kings were Bertie at home. The deep gave you the one from the film. Counted."
+     "line": "Two kings were called Bertie at home. The deep gave you the one from the film. Counted."
     }
    ]
   },
@@ -405,7 +405,7 @@
       "Mary",
       "Queen Mary"
      ],
-     "line": "There was more than one {said}. The deep has picked for you, and is not taking questions. Counted."
+     "line": "There was more than one {said}. You did not say which. The deep chose for you and is not taking questions. Counted."
     }
    ]
   },
@@ -752,7 +752,7 @@
       "Harold",
       "King Harold"
      ],
-     "line": "There was more than one {said}. The deep has picked for you, and is not taking questions. Counted."
+     "line": "There was more than one {said}. You did not say which. The deep chose for you and is not taking questions. Counted."
     }
    ]
   },

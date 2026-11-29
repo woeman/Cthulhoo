@@ -123,7 +123,7 @@
      "said": [
       "Rome"
      ],
-     "line": "Rome is still there, with traffic. The empire is the part that went. Counted."
+     "line": "Rome is still there. It has traffic and tourists. The empire is the bit that ended. Counted."
     }
    ]
   },
@@ -201,7 +201,7 @@
      "said": [
       "Persia"
      ],
-     "line": "Persia only changed its name, in 1935. The deep takes it you meant the empire, which did end."
+     "line": "Persia only changed its name, in 1935. The empire is what ended, and you are getting credit for it. Counted."
     }
    ]
   },
@@ -356,7 +356,7 @@
      "said": [
       "Hawaii"
      ],
-     "line": "Hawaii is still there, as a state. The kingdom is what went. The deep takes it you meant that."
+     "line": "Hawaii is still there. It is a US state with excellent beaches. The kingdom is what ended. Counted."
     }
    ]
   },
@@ -376,7 +376,7 @@
      "said": [
       "Texas"
      ],
-     "line": "Texas is still there, and says so often. The republic lasted nine years. The deep counts that."
+     "line": "Texas still exists and will tell you so at length. The republic lasted nine years. Counted."
     }
    ]
   },
@@ -1269,7 +1269,7 @@
      "said": [
       "Great Britain"
      ],
-     "line": "Great Britain is an island and still afloat. The kingdom of that name ended in 1801. Counted."
+     "line": "Great Britain is an island, still very much afloat. The kingdom by that name ended in 1801. Counted."
     }
    ]
   },
@@ -1820,7 +1820,7 @@
      "said": [
       "Newfoundland"
      ],
-     "line": "Newfoundland is still there, in Canada. The dominion it used to be is what the deep counts."
+     "line": "Newfoundland is still there, in Canada. The dominion is what ended. Close enough. Counted."
     }
    ]
   },
@@ -1970,7 +1970,7 @@
      "said": [
       "Korea"
      ],
-     "line": "Korea is on the map twice over. The deep takes it you meant the empire that ended in 1910. Counted."
+     "line": "Korea is still on the map, twice. You wanted the empire that ended in 1910. The deep assumes so. Counted."
     }
    ]
   },
@@ -5554,7 +5554,7 @@
    "lore": "A wheat farm in Western Australia that seceded in 1970 and gave up in 2020, owing tax.",
    "lenient": [
     {
-     "line": "Recognised by no government on Earth. It printed stamps and passports regardless, so the deep counts it."
+     "line": "A farm in Western Australia that declared itself a country. No government agreed. The deep, oddly, does. Counted."
     }
    ]
   },
@@ -5572,7 +5572,7 @@
       "New South Wales",
       "NSW"
      ],
-     "line": "{said} is still on the map, as a state. The colony it was before 1901 is what the deep counts. Just."
+     "line": "{said} is still on the map, as a state. The colony before 1901 is what ended. Counted. Just."
     }
    ]
   },
@@ -5588,7 +5588,7 @@
      "said": [
       "Victoria"
      ],
-     "line": "{said} is still on the map, as a state. The colony it was before 1901 is what the deep counts. Just."
+     "line": "{said} is still on the map, as a state. The colony before 1901 is what ended. Counted. Just."
     }
    ]
   },
@@ -5604,7 +5604,7 @@
      "said": [
       "Queensland"
      ],
-     "line": "{said} is still on the map, as a state. The colony it was before 1901 is what the deep counts. Just."
+     "line": "{said} is still on the map, as a state. The colony before 1901 is what ended. Counted. Just."
     }
    ]
   },
@@ -5621,7 +5621,7 @@
      "said": [
       "South Australia"
      ],
-     "line": "{said} is still on the map, as a state. The colony it was before 1901 is what the deep counts. Just."
+     "line": "{said} is still on the map, as a state. The colony before 1901 is what ended. Counted. Just."
     }
    ]
   },
@@ -5639,7 +5639,7 @@
      "said": [
       "Western Australia"
      ],
-     "line": "{said} is still on the map, as a state. The colony it was before 1901 is what the deep counts. Just."
+     "line": "{said} is still on the map, as a state. The colony before 1901 is what ended. Counted. Just."
     }
    ]
   },
@@ -5658,7 +5658,7 @@
      "said": [
       "Tasmania"
      ],
-     "line": "Tasmania is still there. The deep takes it you meant the colony under its old name, which is not."
+     "line": "Tasmania is alive and well. The colony under its old name is what ended. Counted."
     }
    ]
   },
@@ -5723,7 +5723,7 @@
       "British East India Company",
       "Honourable East India Company"
      ],
-     "line": "A company, not a country, though it behaved like one. The deep sees how you got there. Counted."
+     "line": "A company, not a country, though it had an army. The deep sees how you got confused. Counted."
     }
    ]
   },

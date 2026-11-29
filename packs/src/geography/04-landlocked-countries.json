@@ -95,7 +95,7 @@
      "said": [
       "Czechoslovakia"
      ],
-     "line": "That country split in 1993. Both halves are landlocked, so the deep gave you the Czech one. Counted."
+     "line": "That country has not existed since 1993. Both halves are landlocked, which is the only reason this works. Counted."
     }
    ]
   },
@@ -208,7 +208,7 @@
      "said": [
       "Northern Rhodesia"
      ],
-     "line": "{said} is what the old atlas calls it. Landlocked under either name, so the deep counts it."
+     "line": "{said}: you are working from a very old atlas. Landlocked under either name, so it squeaks through. Counted."
     }
    ]
   },
@@ -225,7 +225,7 @@
       "Rhodesia",
       "Southern Rhodesia"
      ],
-     "line": "{said} is what the old atlas calls it. Landlocked under either name, so the deep counts it."
+     "line": "{said}: you are working from a very old atlas. Landlocked under either name, so it squeaks through. Counted."
     }
    ]
   },
@@ -242,7 +242,7 @@
      "said": [
       "Abyssinia"
      ],
-     "line": "{said} is what the old atlas calls it. Landlocked under either name, so the deep counts it."
+     "line": "{said}: you are working from a very old atlas. Landlocked under either name, so it squeaks through. Counted."
     }
    ]
   },
@@ -258,7 +258,7 @@
      "said": [
       "French Sudan"
      ],
-     "line": "{said} is what the old atlas calls it. Landlocked under either name, so the deep counts it."
+     "line": "{said}: you are working from a very old atlas. Landlocked under either name, so it squeaks through. Counted."
     }
    ]
   },
@@ -335,7 +335,7 @@
      "said": [
       "Bechuanaland"
      ],
-     "line": "{said} is what the old atlas calls it. Landlocked under either name, so the deep counts it."
+     "line": "{said}: you are working from a very old atlas. Landlocked under either name, so it squeaks through. Counted."
     }
    ]
   },
@@ -356,7 +356,7 @@
      "said": [
       "Basutoland"
      ],
-     "line": "{said} is what the old atlas calls it. Landlocked under either name, so the deep counts it."
+     "line": "{said}: you are working from a very old atlas. Landlocked under either name, so it squeaks through. Counted."
     }
    ]
   },
@@ -372,7 +372,7 @@
      "said": [
       "Nyasaland"
      ],
-     "line": "{said} is what the old atlas calls it. Landlocked under either name, so the deep counts it."
+     "line": "{said}: you are working from a very old atlas. Landlocked under either name, so it squeaks through. Counted."
     }
    ]
   },
@@ -413,7 +413,7 @@
      "said": [
       "Upper Volta"
      ],
-     "line": "{said} is what the old atlas calls it. Landlocked under either name, so the deep counts it."
+     "line": "{said}: you are working from a very old atlas. Landlocked under either name, so it squeaks through. Counted."
     }
    ]
   },
@@ -475,7 +475,7 @@
      "said": [
       "Urundi"
      ],
-     "line": "{said} is what the old atlas calls it. Landlocked under either name, so the deep counts it."
+     "line": "{said}: you are working from a very old atlas. Landlocked under either name, so it squeaks through. Counted."
     }
    ]
   },
@@ -496,7 +496,7 @@
      "said": [
       "Ubangi-Shari"
      ],
-     "line": "{said} is what the old atlas calls it. Landlocked under either name, so the deep counts it."
+     "line": "{said}: you are working from a very old atlas. Landlocked under either name, so it squeaks through. Counted."
     }
    ]
   },
@@ -533,7 +533,7 @@
      "said": [
       "Swaziland"
      ],
-     "line": "{said} is what the old atlas calls it. Landlocked under either name, so the deep counts it."
+     "line": "{said}: you are working from a very old atlas. Landlocked under either name, so it squeaks through. Counted."
     }
    ]
   },
