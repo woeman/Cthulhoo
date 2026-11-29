@@ -144,8 +144,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - White blood cells
 - Platelets
 - Pulse
-- Small intestine — Small bowel | Small intestines
-- Large intestine — Large bowel | Large intestines
+- Small intestine — Small bowel | Small intestines | Little intestine
+- Large intestine — Large bowel | Large intestines | Big intestine
 - Colon — Ascending colon | Transverse colon | Descending colon
 - Pancreas
 - Spleen

@@ -6,7 +6,7 @@ Rules: Any musical staged in a theatre, on Broadway, in the West End or anywhere
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (637 answers)
+## Accepted now (648 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -22,9 +22,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Grease — Grease the Musical | Grease musical
 - Chicago — Chicago the Musical | Chicago musical
 - The Sound of Music — The Sound of Music the Musical | The Sound of Music musical
-- West Side Story — West Side Story the Musical | West Side Story musical
+- West Side Story — West Side Story the Musical | West Side Story musical | West Side
 - Matilda — Matilda the Musical | Matilda musical
-- Oliver! — Oliver the Musical | Oliver! musical
+- Oliver! — Oliver the Musical | Oliver! musical | Oliver Twist
 - Joseph and the Amazing Technicolor Dreamcoat — Joseph | Joseph and the Amazing Technicolour Dreamcoat | Technicolor Dreamcoat | Technicolour Dreamcoat | Joseph and the Amazing Technicolor Dreamcoat the Musical | Joseph and the Technicolor Dreamcoat | Joseph and the Technicolour Dreamcoat | Amazing Technicolor Dreamcoat | Amazing Technicolour Dreamcoat | Joseph and the Amazing Technicolor Dreamcoat musical | Joseph the Musical | Joseph musical | Joseph and the Amazing Technicolour Dreamcoat the Musical | Joseph and the Amazing Technicolour Dreamcoat musical | Technicolor Dreamcoat the Musical | Technicolor Dreamcoat musical | Technicolour Dreamcoat the Musical | Technicolour Dreamcoat musical | Joseph and the Technicolor Dreamcoat the Musical | Joseph and the Technicolor Dreamcoat musical | Joseph and the Technicolour Dreamcoat the Musical | Joseph and the Technicolour Dreamcoat musical | Amazing Technicolor Dreamcoat the Musical | Amazing Technicolor Dreamcoat musical | Amazing Technicolour Dreamcoat the Musical | Amazing Technicolour Dreamcoat musical
 
 ### Tier 2: common (39)
@@ -98,7 +98,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - In the Heights — In the Heights the Musical | In the Heights musical
 - Next to Normal — Next to Normal the Musical | Next to Normal musical
 - Rock of Ages — Rock of Ages the Musical | Rock of Ages musical
-- Priscilla, Queen of the Desert — Priscilla | Priscilla, Queen of the Desert the Musical | Priscilla, Queen of the Desert musical | Priscilla the Musical | Priscilla musical
+- Priscilla, Queen of the Desert — Priscilla | Priscilla, Queen of the Desert the Musical | Priscilla, Queen of the Desert musical | Priscilla the Musical | Priscilla musical | The Adventures of Priscilla | The Adventures of Priscilla, Queen of the Desert
 - Sister Act — Sister Act the Musical | Sister Act musical
 - The Bodyguard — The Bodyguard the Musical | The Bodyguard musical
 - Ghost — Ghost the Musical | Ghost musical
@@ -200,7 +200,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - The Woman in White — The Woman in White the Musical | The Woman in White musical
 - By Jeeves — Jeeves | By Jeeves the Musical | By Jeeves musical | Jeeves the Musical | Jeeves musical
 - Tell Me on a Sunday — Tell Me on a Sunday the Musical | Tell Me on a Sunday musical
-- Cinderella — Bad Cinderella | Cinderella the Musical | Cinderella musical | Bad Cinderella the Musical | Bad Cinderella musical
+- Cinderella — Bad Cinderella | Cinderella the Musical | Cinderella musical | Bad Cinderella the Musical | Bad Cinderella musical | Rodgers and Hammerstein's Cinderella | Rodgers + Hammerstein's Cinderella
 - Flower Drum Song — Flower Drum Song the Musical | Flower Drum Song musical
 - Brigadoon — Brigadoon the Musical | Brigadoon musical
 - Paint Your Wagon — Paint Your Wagon the Musical | Paint Your Wagon musical
@@ -305,7 +305,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Oh, What a Lovely War! — Oh, What a Lovely War! the Musical | Oh, What a Lovely War! musical
 - Violet — Violet the Musical | Violet musical
 
-### Tier 5: expert (351)
+### Tier 5: expert (362)
 
 - Applause — Applause the Musical | Applause musical
 - Shenandoah — Shenandoah the Musical | Shenandoah musical
@@ -658,6 +658,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Les cloches de Corneville — The Bells of Corneville | The Chimes of Normandy | Les cloches de Corneville the Musical | Les cloches de Corneville musical | The Bells of Corneville the Musical | The Bells of Corneville musical | The Chimes of Normandy the Musical | The Chimes of Normandy musical
 - La fille de Madame Angot — La fille de Madame Angot the Musical | La fille de Madame Angot musical
 - Véronique — Véronique the Musical | Véronique musical
+- Fangirls — Fangirls the Musical
+- Shout! — Shout! The Legend of the Wild One | Shout! The Mod Musical
+- Dusty — Dusty the Musical | Dusty: The Original Pop Diva
+- Bran Nue Dae — Bran New Day
+- Hot Shoe Shuffle
+- Georgy Girl — Georgy Girl: The Seekers Musical
+- Dream Lover — Dream Lover: The Bobby Darin Musical
+- The Sentimental Bloke
+- Eurobeat — Eurobeat: Almost Eurovision
+- Lola Montez
+- Sweet Smell of Success
 
 ### Tier 6: rare jackpots (3)
 
@@ -665,7 +676,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dance a Little Closer — Dance a Little Closer the Musical | Dance a Little Closer musical
 - Chu Chin Chow — Chu Chin Chow the Musical | Chu Chin Chow musical
 
-## Refused on purpose (21)
+## Refused on purpose (24)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -677,7 +688,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Harry Potter and the Cursed Child | Cursed Child | Harry Potter — "A play, not a musical, for all its magic."
 - War Horse — "A play with songs and puppets, not a musical."
 - Pygmalion — "A play. Its musical version is My Fair Lady."
-- Rocketman | Mamma Mia! Here We Go Again | Grease 2 — "A film musical, never staged."
+- Rocketman | Mamma Mia! Here We Go Again | Grease 2 | Pitch Perfect | Mary Poppins Returns — "A film musical, never staged."
 - La La Land — "A film musical. Its stage version is still in the works."
 - Encanto — "A film musical. Its first full stage musical is still to come."
 - KPop Demon Hunters — "An animated film, not a stage musical (yet)."
@@ -685,8 +696,11 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Dick Whittington | Mother Goose | Jack and the Beanstalk | Babes in the Wood | Pantomime — "A pantomime, not a musical."
 - Andrew Lloyd Webber | Lloyd Webber | Stephen Sondheim | Sondheim | Rodgers and Hammerstein | Lin-Manuel Miranda | Tim Rice | Cameron Mackintosh — "The name behind the musicals, not a musical."
 - Broadway | West End | Off-Broadway | Theatreland | Shaftesbury Avenue — "A theatre district, not a musical."
-- Glee — "A TV series, not a stage musical."
+- Glee | Bluey | The Wiggles | Hi-5 — "A TV series, not a stage musical."
 - Stranger Things — "A play, not a musical."
 - Stereophonic — "A play with music, not a musical."
 - Spirited Away | My Neighbour Totoro | My Neighbor Totoro — "A stage play with music, not a musical."
 - Dear England — "A play, not a musical."
+- Bluey's Big Play | Bluey's Big Play the Stage Show — "A puppet play with a score by Joff Bush, not a musical."
+- Riverdance | Lord of the Dance | Stomp | Tap Dogs | Burn the Floor | Blue Man Group — "A dance show, not a musical."
+- Cirque du Soleil | Circus Oz — "A circus, however theatrical, not a musical."

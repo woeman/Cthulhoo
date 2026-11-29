@@ -105,7 +105,8 @@
    "answer": "Small intestine",
    "aliases": [
     "Small bowel",
-    "Small intestines"
+    "Small intestines",
+    "Little intestine"
    ],
    "tier": 2
   },
@@ -113,7 +114,8 @@
    "answer": "Large intestine",
    "aliases": [
     "Large bowel",
-    "Large intestines"
+    "Large intestines",
+    "Big intestine"
    ],
    "tier": 2
   },
@@ -2945,7 +2947,8 @@
     "Stem cell",
     "Sperm",
     "Egg",
-    "Ovum"
+    "Ovum",
+    "Kupffer cells"
    ],
    "reason": "A single cell, far too small to be an organ."
   },

@@ -13,7 +13,8 @@
     "United States of America",
     "America",
     "The States",
-    "Estados Unidos"
+    "Estados Unidos",
+    "Murica"
    ],
    "tier": 1,
    "lenient": [
@@ -58,6 +59,9 @@
   },
   {
    "answer": "Chile",
+   "aliases": [
+    "Chilli"
+   ],
    "tier": 2
   },
   {
@@ -152,14 +156,17 @@
    "aliases": [
     "DR",
     "Dominican",
-    "República Dominicana"
+    "República Dominicana",
+    "Dominican Rep",
+    "Dom Rep"
    ],
    "tier": 3
   },
   {
    "answer": "Bahamas",
    "aliases": [
-    "Commonwealth of the Bahamas"
+    "Commonwealth of the Bahamas",
+    "Bahama Islands"
    ],
    "tier": 3
   },
@@ -547,6 +554,85 @@
     "DC"
    ],
    "reason": "The US capital district, not a country."
+  },
+  {
+   "answer": "California",
+   "aliases": [
+    "Florida",
+    "New York",
+    "New York State",
+    "Louisiana",
+    "Arizona",
+    "Nevada",
+    "Colorado",
+    "Oregon",
+    "Washington State",
+    "North Carolina",
+    "South Carolina",
+    "Virginia",
+    "Kentucky",
+    "Tennessee",
+    "Michigan",
+    "Illinois",
+    "Montana"
+   ],
+   "reason": "A US state, not a country of its own."
+  },
+  {
+   "answer": "New Mexico",
+   "reason": "A US state. Without the New, it's the country next door."
+  },
+  {
+   "answer": "Mexico City",
+   "aliases": [
+    "Buenos Aires",
+    "Lima",
+    "Bogota",
+    "Havana",
+    "Santiago",
+    "Caracas",
+    "Quito",
+    "Montevideo",
+    "Asunción",
+    "La Paz",
+    "Kingston",
+    "Ottawa",
+    "Rio",
+    "Rio de Janeiro",
+    "São Paulo",
+    "Toronto",
+    "Vancouver",
+    "Montreal",
+    "Los Angeles",
+    "New York City"
+   ],
+   "reason": "A city. Name the country it's in."
+  },
+  {
+   "answer": "Spain",
+   "aliases": [
+    "Portugal"
+   ],
+   "reason": "It once ruled much of the Americas, but it's in Europe."
+  },
+  {
+   "answer": "Iceland",
+   "reason": "It straddles the American and Eurasian plates, but it counts as Europe."
+  },
+  {
+   "answer": "Inca Empire",
+   "aliases": [
+    "Inca",
+    "Incas",
+    "Aztec Empire",
+    "Aztecs",
+    "Aztec",
+    "Maya",
+    "Mayans",
+    "Maya civilisation",
+    "Olmecs"
+   ],
+   "reason": "An empire long gone, not a country today."
   }
  ],
  "decoys": [

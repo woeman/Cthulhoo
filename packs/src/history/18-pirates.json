@@ -1724,7 +1724,9 @@
     "Captain James Hook",
     "Captain Billy Bones",
     "Captain Luffy",
-    "Captain Will Turner"
+    "Captain Will Turner",
+    "Pirate Pete",
+    "Pegleg Pete"
    ],
    "reason": "A pirate of books, films or cartoons, not of history."
   },
@@ -1762,7 +1764,8 @@
     "Black Sails",
     "Our Flag Means Death",
     "One Piece",
-    "The Goonies"
+    "The Goonies",
+    "Mutiny on the Bounty"
    ],
    "reason": "A story, not a pirate."
   },
@@ -1787,7 +1790,13 @@
     "Ferdinand Magellan",
     "Magellan",
     "Erik the Red",
-    "Leif Erikson"
+    "Leif Erikson",
+    "Abel Tasman",
+    "Matthew Flinders",
+    "William Bligh",
+    "Captain Bligh",
+    "Arthur Phillip",
+    "Captain Arthur Phillip"
    ],
    "reason": "A navy man or an explorer, not a pirate."
   },
@@ -1822,7 +1831,11 @@
     "Dick Turpin",
     "Ned Kelly",
     "Jesse James",
-    "Bonnie and Clyde"
+    "Bonnie and Clyde",
+    "Captain Thunderbolt",
+    "Ben Hall",
+    "Captain Moonlite",
+    "Frank Gardiner"
    ],
    "reason": "An outlaw, but on land, not at sea."
   },
@@ -1948,6 +1961,33 @@
     "Crusoe"
    ],
    "reason": "A castaway of fiction, not a pirate."
+  },
+  {
+   "answer": "Queen Anne's Revenge",
+   "aliases": [
+    "Whydah",
+    "Whydah Gally",
+    "Adventure Galley",
+    "Royal Fortune",
+    "Golden Hind",
+    "Golden Hinde",
+    "Flying Dutchman"
+   ],
+   "reason": "A ship, not a pirate."
+  },
+  {
+   "answer": "Fletcher Christian",
+   "reason": "Led the mutiny on the Bounty, then hid on Pitcairn. A mutineer, not a pirate."
+  },
+  {
+   "answer": "Captain Haddock",
+   "aliases": [
+    "Captain Birdseye",
+    "Captain Barnacles",
+    "Captain Ahab",
+    "Popeye"
+   ],
+   "reason": "A sea captain of fiction, and no pirate even there."
   }
  ],
  "section": "World"

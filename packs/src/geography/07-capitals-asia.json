@@ -315,7 +315,8 @@
   {
    "answer": "Bandar Seri Begawan",
    "aliases": [
-    "Brunei Town"
+    "Brunei Town",
+    "BSB"
    ],
    "tier": 4
   },
@@ -415,7 +416,9 @@
     "Yokohama",
     "Nagoya",
     "Hiroshima",
-    "Sapporo"
+    "Sapporo",
+    "Nagasaki",
+    "Fukuoka"
    ],
    "reason": "A great Japanese city, but not the capital."
   },
@@ -452,7 +455,8 @@
    "aliases": [
     "Macau",
     "Macao",
-    "Kowloon"
+    "Kowloon",
+    "Hong Kong Island"
    ],
    "reason": "A special administrative region of China, not a country."
   },
@@ -488,7 +492,17 @@
     "Chennai",
     "Madras",
     "Hyderabad",
-    "Jaipur"
+    "Jaipur",
+    "Varanasi",
+    "Benares",
+    "Goa",
+    "Pune",
+    "Ahmedabad",
+    "Amritsar",
+    "Lucknow",
+    "Kochi",
+    "Cochin",
+    "Bodh Gaya"
    ],
    "reason": "An Indian city, but not the capital."
   },
@@ -519,7 +533,9 @@
    "answer": "Ho Chi Minh City",
    "aliases": [
     "Saigon",
-    "HCMC"
+    "HCMC",
+    "Ho Chi Minh",
+    "Ho Chi Min"
    ],
    "reason": "Vietnam's biggest city, and capital of South Vietnam until 1975, but not Vietnam's capital."
   },
@@ -615,6 +631,10 @@
   },
   {
    "answer": "Tel Aviv",
+   "aliases": [
+    "Tel Aviv-Yafo",
+    "Tel Aviv-Jaffa"
+   ],
    "reason": "Home to most foreign embassies, but Israel's government sits in Jerusalem."
   },
   {
@@ -765,6 +785,101 @@
     "Greece"
    ],
    "reason": "That's the country. Name its capital."
+  },
+  {
+   "answer": "Canberra",
+   "aliases": [
+    "Wellington",
+    "Port Moresby",
+    "Suva",
+    "Honiara",
+    "Port Vila",
+    "Nuku'alofa",
+    "Apia",
+    "Tarawa",
+    "South Tarawa",
+    "Majuro",
+    "Palikir",
+    "Funafuti",
+    "Ngerulmud"
+   ],
+   "reason": "A capital in Oceania, not Asia."
+  },
+  {
+   "answer": "Incheon",
+   "aliases": [
+    "Daegu",
+    "Gwangju",
+    "Daejeon",
+    "Ulsan"
+   ],
+   "reason": "A South Korean city, home to its biggest airport, but not the capital."
+  },
+  {
+   "answer": "Kota Kinabalu",
+   "aliases": [
+    "George Town",
+    "Kuching",
+    "Johor Bahru",
+    "Malacca",
+    "Melaka",
+    "Ipoh",
+    "Langkawi"
+   ],
+   "reason": "A Malaysian city or island, but not the capital."
+  },
+  {
+   "answer": "Peshawar",
+   "aliases": [
+    "Quetta",
+    "Multan",
+    "Faisalabad"
+   ],
+   "reason": "A Pakistani city, but not the capital."
+  },
+  {
+   "answer": "Herat",
+   "aliases": [
+    "Mazar-i-Sharif",
+    "Mazar-e-Sharif",
+    "Jalalabad"
+   ],
+   "reason": "An Afghan city, but not the capital."
+  },
+  {
+   "answer": "Jaffna",
+   "aliases": [
+    "Negombo",
+    "Trincomalee"
+   ],
+   "reason": "A Sri Lankan city, but not the capital."
+  },
+  {
+   "answer": "Shiraz",
+   "reason": "Persia's capital under the Zand shahs in the 1700s, but not Iran's now."
+  },
+  {
+   "answer": "Sharjah",
+   "aliases": [
+    "Ras Al Khaimah"
+   ],
+   "reason": "An emirate and its city, but not the UAE's capital."
+  },
+  {
+   "answer": "Giza",
+   "aliases": [
+    "Sharm el-Sheikh",
+    "Port Said",
+    "Suez"
+   ],
+   "reason": "An Egyptian city, pyramids and all, but not the capital."
+  },
+  {
+   "answer": "Luxor",
+   "aliases": [
+    "Thebes"
+   ],
+   "reason": "Ancient Thebes, Egypt's capital long ago, but not now."
   }
  ],
  "decoys": [

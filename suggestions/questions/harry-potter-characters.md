@@ -6,7 +6,7 @@ Rules: Anyone named in the seven novels, The Cursed Child, the Fantastic Beasts 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (525 answers)
+## Accepted now (526 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -21,7 +21,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rubeus Hagrid — Hagrid | Rubeus | Professor Hagrid
 - Draco Malfoy — Malfoy | Draco | Draco Lucius Malfoy
 - Sirius Black — Black | Sirius | Padfoot | Snuffles
-- Dobby — Dobby the House-Elf | Dobbie
+- Dobby — Dobby the House-Elf | Dobbie | Dobby the elf
 - Neville Longbottom — Neville | Longbottom
 - Ginny Weasley — Ginny | Ginevra Weasley | Ginevra | Ginny Potter | Ginerva | Ginerva Weasley
 - Minerva McGonagall — McGonagall | Professor McGonagall | MacGonagall | Minerva
@@ -43,12 +43,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Narcissa Malfoy — Mrs Malfoy | Narcissa Black | Cissy | Narcissa
 - Cedric Diggory — Diggory | Cedric
 - Cho Chang — Cho | Chang
-- Peter Pettigrew — Wormtail | Scabbers | Peter | Pettigrew
-- Hedwig
-- Crookshanks
-- Fawkes
-- Buckbeak — Witherwings
-- Nagini
+- Peter Pettigrew — Wormtail | Scabbers | Peter | Pettigrew | Scabbers the rat
+- Hedwig — Hedwig the owl
+- Crookshanks — Crookshanks the cat
+- Fawkes — Fawkes the phoenix
+- Buckbeak — Witherwings | Buckbeak the hippogriff
+- Nagini — Nagini the snake
 - Kreacher — Kreature
 - Moaning Myrtle — Myrtle | Myrtle Warren
 - Nearly Headless Nick — Sir Nicholas de Mimsy-Porpington | Sir Nicholas | Headless Nick | Nick
@@ -81,7 +81,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rowena Ravenclaw — Ravenclaw | Rowena
 - Barty Crouch Jr — Barty Crouch Junior | Bartemius Crouch Jr | Young Barty Crouch | Bartemius Crouch Junior | Crouch | Barty | Bartemius
 - Fenrir Greyback — Fenrir | Greyback
-- Aragog
+- Aragog — Aragog the spider
 - Griphook
 - Winky
 - Poppy Pomfrey — Madam Pomfrey | Poppy | Pomfrey
@@ -97,11 +97,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dean Thomas — Thomas | Dean
 - Oliver Wood — Oliver | Wood
 - Lavender Brown — Lavender | Brown
-- Vincent Crabbe — Vincent | Crabbe
+- Vincent Crabbe — Vincent | Crabbe | Crab
 - Gregory Goyle — Gregory | Goyle
-- Fang
-- Fluffy
-- Norbert — Norberta
+- Fang — Fang the dog
+- Fluffy — Fluffy the dog | Fluffy the three-headed dog
+- Norbert — Norberta | Norbert the dragon
 - Madam Hooch — Rolanda Hooch | Hooch
 
 ### Tier 3: known to fans (113)
@@ -132,7 +132,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cormac McLaggen — Cormac | McLaggen
 - Romilda Vane — Romilda | Vane
 - Blaise Zabini — Blaise | Zabini
-- Theodore Nott — Theodore | Nott
+- Theodore Nott — Theodore | Nott | Theo Nott
 - Millicent Bulstrode — Millicent | Bulstrode
 - Marcus Flint — Marcus | Flint
 - Ernie Macmillan — Ernie | Macmillan
@@ -327,7 +327,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mr Granger — Wendell Wilkins | Wendell
 - Mrs Granger — Monica Wilkins | Monica
 
-### Tier 5: expert (217)
+### Tier 5: expert (218)
 
 - Galatea Merrythought — Professor Merrythought | Merrythought
 - Herbert Beery — Professor Beery | Beery
@@ -546,6 +546,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mustafa Kama
 - Laurena Kama — Laurena
 - Carrow
+- Bathsheda Babbling — Professor Babbling
 
 ### Tier 6: rare jackpots (3)
 
@@ -562,13 +563,13 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Gandalf | Saruman | Radagast | Frodo | Bilbo | Gollum | Legolas — "Tolkien's, not Rowling's."
 - Percy Jackson — "Rick Riordan's demigod, not Rowling's."
 - Mildred Hubble | The Worst Witch — "Jill Murphy's Worst Witch, who went to a school for witches years before Harry."
-- Hogwarts | Hogsmeade | Diagon Alley | Gringotts | The Burrow | Azkaban | Privet Drive | Godric's Hollow | Little Hangleton | Knockturn Alley | Grimmauld Place | Platform Nine and Three-Quarters | Shell Cottage — "A place, not a character."
+- Hogwarts | Hogsmeade | Diagon Alley | Gringotts | The Burrow | Azkaban | Privet Drive | Godric's Hollow | Little Hangleton | Knockturn Alley | Grimmauld Place | Platform Nine and Three-Quarters | Shell Cottage | Borgin and Burkes — "A place, not a character."
 - Dementor | Dementors — "A whole race of prison guards, not one character."
-- House-elf | Hippogriff | Thestral | Centaur | Giant | Goblin | Werewolf | Phoenix | Dragon | Owl | Acromantula | Niffler | Bowtruckle | Boggart | Inferius | Inferi | Pygmy Puff — "A kind of creature. Name one."
+- House-elf | Hippogriff | Thestral | Centaur | Giant | Goblin | Werewolf | Phoenix | Dragon | Owl | Acromantula | Niffler | Bowtruckle | Boggart | Inferius | Inferi | Pygmy Puff | Gnome | Garden gnome | Cornish pixie | Spider | Grindylow | Kelpie | Merpeople | Mermaid | Mountain troll — "A kind of creature. Name one."
 - Muggle | Squib | Wizard | Witch | Auror | Animagus | Metamorphmagus — "A kind of person in the books, not a character."
 - Golden Snitch | Snitch | Bludger | Quaffle — "A ball, not a character."
 - Whomping Willow — "A violent tree, not a character."
-- Mirror of Erised | Marauder's Map | Elder Wand | Invisibility Cloak | Philosopher's Stone | Sorcerer's Stone | Horcrux | Deathly Hallows | Resurrection Stone | Tom Riddle's Diary | Goblet of Fire | Remembrall | Howler — "A magical object, not a character."
+- Mirror of Erised | Marauder's Map | Elder Wand | Invisibility Cloak | Philosopher's Stone | Sorcerer's Stone | Horcrux | Deathly Hallows | Resurrection Stone | Tom Riddle's Diary | Goblet of Fire | Remembrall | Howler | The Monster Book of Monsters — "A magical object, not a character."
 - Dumbledore's Army | Order of the Phoenix | Death Eaters | The Marauders | The Golden Trio | Weird Sisters | Snatchers — "A group, not one character."
 - Fred and George | The Weasley Twins | Gred and Forge — "One twin at a time."
 - Sebastian Sallow | Ominis Gaunt | Poppy Sweeting | Natsai Onai | Eleazar Fig | Professor Fig | Victor Rookwood — "From the Hogwarts Legacy video game, not the books or films."

@@ -98,7 +98,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lê Đức Thọ
 - Norman Borlaug — Borlaug
 - René Cassin — Cassin
-- Albert Lutuli — Luthuli | Albert Luthuli | Lutuli | Chief Albert Luthuli
+- Albert Lutuli — Luthuli | Albert Luthuli | Lutuli | Chief Albert Luthuli | Chief Luthuli | Chief Lutuli
 - Philip Noel-Baker — Noel-Baker
 - Ralph Bunche — Bunche
 - Cordell Hull — Hull
@@ -173,7 +173,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Mahatma Gandhi | Gandhi | Mohandas Gandhi | Mahatma | Mohandas Karamchand Gandhi | Ghandi | Mahatma Ghandi | Bapu — "Never a winner: an omission the Nobel Committee has since publicly regretted."
-- Greta Thunberg | Thunberg | Donald Trump | Trump | Volodymyr Zelenskyy | Zelenskyy | Zelensky | Eleanor Roosevelt | Greta — "Nominated, but never a winner."
+- Greta Thunberg | Thunberg | Donald Trump | Trump | Volodymyr Zelenskyy | Zelenskyy | Zelensky | Eleanor Roosevelt | Greta | Julian Assange | Assange | Edward Snowden | Snowden — "Nominated, but never a winner."
 - Franklin D. Roosevelt | FDR | Franklin Roosevelt | Franklin Delano Roosevelt — "Not Franklin. The Roosevelt who won was Theodore."
 - Neville Chamberlain — "Not Neville, though the family did win one."
 - Gunnar Myrdal — "His Nobel was for economics. His wife's was the peace prize."
@@ -183,7 +183,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Marie Curie | Curie — "She won two Nobel Prizes, for Physics and Chemistry, but not for peace."
 - Albert Einstein | Einstein — "His Nobel was for Physics."
 - Alfred Nobel | Nobel — "He founded the prizes, but never won one."
-- Bono | Bob Geldof | Geldof | John Lennon | Princess Diana | Diana | Pope Francis | Pope John Paul II | Václav Havel | Havel | Oskar Schindler | Raoul Wallenberg | Ronald Reagan | Tony Blair | Bill Clinton | George Mitchell | Gerry Adams | Steve Biko | Clinton | Blair | Reagan | Biko | Schindler | Wallenberg | Lennon | John Paul II | Pope John Paul | Pope Benedict XVI | Pope Leo XIV | Angela Merkel | Merkel | Alexei Navalny | Navalny | Ban Ki-moon | Rosa Parks | Florence Nightingale — "Never a winner of the Peace Prize."
+- Bono | Bob Geldof | Geldof | John Lennon | Princess Diana | Diana | Pope Francis | Pope John Paul II | Václav Havel | Havel | Oskar Schindler | Raoul Wallenberg | Ronald Reagan | Tony Blair | Bill Clinton | George Mitchell | Gerry Adams | Steve Biko | Clinton | Blair | Reagan | Biko | Schindler | Wallenberg | Lennon | John Paul II | Pope John Paul | Pope Benedict XVI | Pope Leo XIV | Angela Merkel | Merkel | Alexei Navalny | Navalny | Ban Ki-moon | Rosa Parks | Florence Nightingale | Fred Hollows | Jacinda Ardern | Ardern | Steve Irwin | Kevin Rudd | Bob Hawke | Gough Whitlam | Malcolm Fraser | Elon Musk — "Never a winner of the Peace Prize."
 - World Health Organization | WHO | World Health Organisation | Greenpeace | Oxfam | NATO | Save the Children | UNRWA | International Criminal Court | UNESCO | WWF | League of Nations | World Bank — "Never a winner of the Peace Prize."
 - Rabindranath Tagore | Tagore — "His Nobel was for Literature, in 1913."
 - Aleksandr Solzhenitsyn | Solzhenitsyn | Alexander Solzhenitsyn — "His Nobel was for Literature, in 1970."

@@ -16,7 +16,10 @@
     "Cotton wool",
     "Popcorn cloud",
     "Popcorn cumulus",
-    "Heap cloud"
+    "Heap cloud",
+    "Puffy cloud",
+    "Woolpack",
+    "Woolpack cloud"
    ],
    "tier": 1,
    "lore": "From the Latin for 'heap'. A big fair-weather cumulus holds water weighing as much as a hundred elephants.",
@@ -27,7 +30,8 @@
       "Fluffy cloud",
       "Cotton candy cloud",
       "Popcorn cloud",
-      "Cotton wool"
+      "Cotton wool",
+      "Puffy cloud"
      ],
      "line": "A child's description, and an accurate one. The deep counts the cumulus."
     }
@@ -142,7 +146,8 @@
     "Pancake cloud",
     "Altocumulus standing lenticular",
     "ACSL",
-    "Standing wave cloud"
+    "Standing wave cloud",
+    "Lee wave cloud"
    ],
    "tier": 2,
    "lore": "Smooth, lens-shaped and strangely still, they hover over mountains and are often reported as UFOs."
@@ -208,7 +213,8 @@
     "Fire cloud",
     "Flammagenitus",
     "Cumulus flammagenitus",
-    "Pyrocumulus cloud"
+    "Pyrocumulus cloud",
+    "Bushfire cloud"
    ],
    "tier": 2
   },
@@ -238,7 +244,8 @@
     "Mother-of-pearl cloud",
     "Mother-of-pearl",
     "Polar stratospheric cloud",
-    "PSC"
+    "PSC",
+    "Polar stratospheric"
    ],
    "tier": 3,
    "lore": "Iridescent clouds that form in the polar stratosphere, about 20 km up, and help to destroy ozone."
@@ -347,7 +354,9 @@
     "Scarf cloud",
     "Cumulus pileus",
     "Cumulonimbus pileus",
-    "Pileus cloud"
+    "Pileus cloud",
+    "Hood cloud",
+    "Hat cloud"
    ],
    "tier": 3
   },
@@ -360,7 +369,8 @@
     "Cirrus castellanus",
     "Cirrocumulus castellanus",
     "Stratocumulus castellanus",
-    "Castellanus cloud"
+    "Castellanus cloud",
+    "Cumulus castellanus"
    ],
    "tier": 3
   },
@@ -380,7 +390,8 @@
     "Cumulus congestus",
     "Towering cumulus",
     "Congestus cloud",
-    "TCU"
+    "TCU",
+    "Cauliflower cloud"
    ],
    "tier": 3
   },
@@ -594,7 +605,8 @@
    "answer": "Iridescent cloud",
    "aliases": [
     "Rainbow cloud",
-    "Iridescent"
+    "Iridescent",
+    "Cloud iridescence"
    ],
    "tier": 4
   },

@@ -6,7 +6,7 @@ Rules: Any named chocolate bar, or bar coated in chocolate, wafer and biscuit ba
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (237 answers)
+## Accepted now (243 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -39,7 +39,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Topic — Topic bar | Mars Topic
 - Fudge — Cadbury Fudge | Finger of fudge | Fudge bar | Cadbury Fudge bar | Finger of fudge bar
 - Curly Wurly — Curly Wurly bar | Cadbury Curly Wurly
-- Freddo — Freddo Frog | Freddo the Frog | Freddo Caramel | Freddo bar | Freddo Frog bar | Freddo the Frog bar | Freddo Caramel bar | Cadbury Freddo | Chocolate Frog
+- Freddo — Freddo Frog | Freddo the Frog | Freddo Caramel | Freddo bar | Freddo Frog bar | Freddo the Frog bar | Freddo Caramel bar | Cadbury Freddo | Chocolate Frog | Caramel Freddo
 - Caramel — Cadbury Caramel | Dairy Milk Caramel | Caramel bar | Cadbury Caramel bar | Dairy Milk Caramel bar | Cadbury Dairy Milk Caramel | Cadbury Dairy Milk Caramel bar
 - Fruit & Nut — Dairy Milk Fruit & Nut | Fruit 'n' Nut | Fruit & Nut bar | Dairy Milk Fruit & Nut bar | Fruit 'n' Nut bar | Cadbury Fruit & Nut | Cadbury Dairy Milk Fruit & Nut | Cadbury Dairy Milk Fruit & Nut bar
 - Whole Nut — Dairy Milk Whole Nut | Whole Nut bar | Dairy Milk Whole Nut bar | Cadbury Whole Nut | Cadbury Dairy Milk Whole Nut | Cadbury Dairy Milk Whole Nut bar
@@ -92,7 +92,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Club — Jacob's Club | Orange Club | Mint Club | Fruit Club | Club bar | Jacob's Club bar | Orange Club bar | Mint Club bar | Fruit Club bar
 - Blue Riband — Blue Riband bar | Nestlé Blue Riband
 
-### Tier 4: obscure (58)
+### Tier 4: obscure (62)
 
 - Krackel — Hershey's Krackel | Krackel bar | Hershey's Krackel bar
 - Zero — Zero bar | Hershey's Zero
@@ -112,13 +112,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Caramilk — Caramilk bar | Cadbury Caramilk
 - Big Turk — Big Turk bar | Nestlé Big Turk
 - Violet Crumble — Violet Crumble bar | Nestlé Violet Crumble
-- Caramello — Caramello Koala | Caramello bar | Caramello Koala bar | Cadbury Caramello | Hershey's Caramello
+- Caramello — Caramello Koala | Caramello bar | Caramello Koala bar | Cadbury Caramello | Hershey's Caramello | Caramelo
 - Polly Waffle — Polly Waffle bar | Nestlé Polly Waffle
 - Chokito — Chokito bar | Nestlé Chokito
 - Moro — Moro bar | Cadbury Moro
 - Peppermint Crisp — Peppermint Crisp bar | Nestlé Peppermint Crisp
 - Top Deck — Top Deck bar | Cadbury Top Deck
-- Whittaker's — Whittaker's bar | Whittaker's chocolate | Whittaker's bar chocolate
+- Whittaker's — Whittaker's bar | Whittaker's chocolate | Whittaker's bar chocolate | Whittaker's Creamy Milk
 - Lunch Bar — Cadbury Lunch Bar
 - Bar-One — Nestlé Bar-One
 - Tex — Nestlé Tex
@@ -152,8 +152,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Chocolate fish — Chocolate fish bar
 - Godiva — Godiva bar | Godiva chocolate | Godiva bar chocolate
 - Thorntons — Thorntons bar | Thorntons chocolate | Thorntons bar chocolate
+- Mint Pattie — Mint Patties | Mint Patty | Nestlé Mint Pattie
+- Marble — Cadbury Marble | Dairy Milk Marble
+- Bubbly — Cadbury Bubbly | Dairy Milk Bubbly
+- Rocky Road — Rocky Road bar | Cadbury Rocky Road
 
-### Tier 5: expert (104)
+### Tier 5: expert (106)
 
 - Idaho Spud — Idaho Spud bar
 - Goo Goo Cluster — Goo Goo | Goo Goo Cluster bar | Goo Goo bar
@@ -241,7 +245,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Schogetten — Schogetten bar | Schogetten chocolate | Schogetten bar chocolate
 - Wildlife bar — Cadbury Wildlife bar
 - Bertie Beetle — Bertie Beetle bar
-- Peanut Slab — Peanut Slab bar
+- Peanut Slab — Peanut Slab bar | Whittaker's Peanut Slab
 - Burnt Almond — Burnt Almond bar
 - Stratos — Stratos bar
 - Pätkis — Pätkis bar
@@ -259,6 +263,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Vego — Vego bar | Vego chocolate | Vego bar chocolate
 - Nomo — Nomo bar | Nomo chocolate | Nomo bar chocolate
 - Fox's Classic — Fox's Classic bar
+- Rocklea Road — Darrell Lea Rocklea Road | Rocklea Road bar
+- Furry Friends — Cadbury Furry Friends
 
 ### Tier 6: rare jackpots (2)
 
@@ -270,8 +276,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Chocolate | Chocolate bar | Candy bar | Bar of chocolate | Milk chocolate | Dark chocolate | White chocolate | Plain chocolate | Bar — "Which bar?"
-- Nestlé | Rowntree's | Mondelez | Ferrero | Mars Wrigley — "A maker, not a bar. Which of its bars?"
-- Maltesers | Malteasers | Minstrels | Buttons | Chocolate buttons | Giant Buttons | M&M's | Peanut M&M's | Revels | Treets | Galaxy Counters | Aero Bubbles | Magic Stars | Hershey's Kisses | Kisses | Reese's Pieces | Whoppers | Milk Duds | Raisinets | Goobers | Junior Mints | Sno-Caps | Glosette | Jaffas | Fantales | Astros | Twirl Bites | Galaxy Minstrels | Pineapple Lumps — "A bag of chocolates, not a bar."
+- Nestlé | Rowntree's | Mondelez | Ferrero | Mars Wrigley | Darrell Lea | Haigh's — "A maker, not a bar. Which of its bars?"
+- Maltesers | Malteasers | Minstrels | Buttons | Chocolate buttons | Giant Buttons | M&M's | Peanut M&M's | Revels | Treets | Galaxy Counters | Aero Bubbles | Magic Stars | Hershey's Kisses | Kisses | Reese's Pieces | Whoppers | Milk Duds | Raisinets | Goobers | Junior Mints | Sno-Caps | Glosette | Jaffas | Fantales | Astros | Twirl Bites | Galaxy Minstrels | Pineapple Lumps | Clinkers | Crunchie Rocks — "A bag of chocolates, not a bar."
 - Smarties | Rolo | Munchies | Gems — "A tube of chocolates, not a bar."
 - Creme Egg | Cadbury Creme Egg | Kinder Surprise | Kinder Egg | Kinder Joy | Mini Eggs | Easter egg | Caramel Egg — "An egg, not a bar."
 - Quality Street | Roses | Celebrations | Heroes | Milk Tray | Ferrero Rocher | Raffaello | Mon Chéri | Merci | Baci | Black Magic | All Gold | Terry's All Gold | After Eight | Matchmakers | Guylian | Leonidas | Toffifee | Mozartkugel | Whitman's Sampler | Russell Stover | Andes — "A box of chocolates, not a bar."
@@ -280,9 +286,9 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Skittles | Spangles | Fruit Pastilles | Wine Gums | Haribo | Jelly Babies | Chewits | Fruit-tella | Polo | Refreshers | Love Hearts | Drumstick | Sherbet Fountain | Tunes | Fizzers | Toffo | Werther's Original | Jelly Tots | Fruit Gums | Toffee | Fruit salad chews — "Sweets, with no chocolate in them."
 - PayDay | Big Hunk | Abba-Zaba | Bit-O-Honey | Chick-O-Stick | Sugar Daddy | Turkish Taffy | Salted Nut Roll | Zagnut — "Not a scrap of chocolate in it."
 - Cereal bar | Granola bar | Nature Valley | Nutri-Grain | Alpen | Protein bar | Flapjack | Clif bar | Rice Krispies Squares | Tracker | Kudos — "A cereal bar, not a chocolate bar."
-- Magnum | Choc ice | Feast | Cornetto | Twister | Klondike | Viennetta | Solero | Golden Gaytime — "An ice cream, however much chocolate is on it."
+- Magnum | Choc ice | Feast | Cornetto | Twister | Klondike | Viennetta | Solero | Golden Gaytime | Choc Wedge | Paddle Pop | Bubble O'Bill | Monaco Bar — "An ice cream, however much chocolate is on it."
 - Nutella | Chocolate spread — "A spread, not a bar."
 - Hot chocolate | Cocoa | Drinking chocolate | Ovaltine | Horlicks — "A drink, not a bar."
 - Chocolate digestive | Hobnob | Oreo | Jaffa Cake | Jaffa Cakes | Bourbon | Abbey Crunch | Tim Tam | Mint Slice | Toffee Pops | Pocky | Alfort | Viscount | Wagon Wheel | Tunnock's Teacake | Chocolate biscuit | Cadbury Fingers | Chocolate fingers | Chocolate Hobnob | Teacake — "A biscuit, not a bar."
 - Tootsie Roll | Tootsie Rolls — "A chewy sweet, only flavoured with cocoa."
-- Knoppers — "A filled wafer with no chocolate coating, not a bar."
+- Knoppers | Hanuta — "A filled wafer with no chocolate coating, not a bar."
