@@ -2,6 +2,7 @@ import placeholder from '../content/theme.placeholder.json';
 import careerPlaceholder from '../content/career.placeholder.json';
 import type { CareerCopy, CreatureDef, CultRank, Landmark, MilestoneDef, ThemeCopy, TierDef, ZoneDef, ZoneKey } from './types';
 import { hashString } from './daily';
+import { usableLenient } from './lenient';
 import { usableSlips } from './slips';
 
 // Copy comes from data/theme.json (question-bank thread). Until that file is in
@@ -202,6 +203,7 @@ export function buildTheme(raw: unknown): ThemeCopy {
   }
   const share: Json = isObj(r.share) ? r.share : {};
   const slips: Json = isObj(r.slips) ? r.slips : {};
+  const lenient: Json = isObj(r.lenient) ? r.lenient : {};
 
   return {
     maxDepth: num(r.maxDepth, 7000),
@@ -233,6 +235,7 @@ export function buildTheme(raw: unknown): ThemeCopy {
     },
     howToPlay: strs(r.howToPlay, []),
     slips: { lines: usableSlips(slips.lines) },
+    lenient: { lines: usableLenient(lenient.lines) },
     cultRanks: CULT_RANKS,
     career: buildCareer(r.career),
     bestiary: buildBestiary(r.bestiary),

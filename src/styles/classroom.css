@@ -211,6 +211,12 @@
   color: var(--color-glow);
 }
 
+/* A borderline answer the deep let through, said under the line to the diver who gave it. */
+.cv-lenient {
+  font-style: italic;
+  color: var(--color-ink-muted);
+}
+
 /* ------------------------------------------------------------ answers, once they surface */
 
 .cv-answers {

@@ -2,7 +2,7 @@
 // séance with a host who never answers. The surface relay runs them. Nothing
 // here may touch the DOM or the bundler: the relay imports this file.
 
-import type { PromptDef } from '../game/types';
+import type { Leniency, PromptDef } from '../game/types';
 import {
   CLASS_LANTERNS,
   CLASS_MAX_SEATS,
@@ -369,7 +369,7 @@ function placeOf(prompt: PromptDef, answer: string): number {
 }
 
 export type ClassHeard =
-  | { kind: 'sealed'; input: string; answer: string; sealed: number }
+  | { kind: 'sealed'; input: string; answer: string; sealed: number; lenient?: Leniency }
   | { kind: 'refused'; text: string; verdict: ClassVerdict; reason?: string }
   | { kind: 'empty' };
 
@@ -416,6 +416,8 @@ export function say(room: ClassRoom, id: string, rawText: unknown, now: number):
   if (res.kind === 'refused') return refuse(res.verdict, res.reason);
   const place = placeOf(prompt, res.answer);
   if (place < 0) return refuse('unknown');
+  // A borderline answer the deep let through: the diver who gave it is told, and nobody else.
+  const stretch = res.lenient ? { lenient: res.lenient } : {};
   if (bout) {
     if (bout.said.includes(place)) {
       dim(bout, side);
@@ -429,7 +431,7 @@ export function say(room: ClassRoom, id: string, rawText: unknown, now: number):
     seat.typed.push(text);
     bout.beat = { kind: 'said', side, name: seat.name, answer: res.answer, tier: res.tier, depth: depthOf(room, prompt, place, false) };
     const over = settle(room, bout, now);
-    return { ok: true, heard: { kind: 'sealed', input: text, answer: res.answer, sealed: seat.said.length }, turn: over ? 'over' : 'next' };
+    return { ok: true, heard: { kind: 'sealed', input: text, answer: res.answer, sealed: seat.said.length, ...stretch }, turn: over ? 'over' : 'next' };
   }
   // Their own answer again: said so, and not kept with what the deep refused (the host's record lists those).
   if (seat.said.includes(place)) return { ok: true, heard: { kind: 'refused', text, verdict: 'said', reason: `You have already given ${res.answer}.` } };
@@ -437,7 +439,7 @@ export function say(room: ClassRoom, id: string, rawText: unknown, now: number):
   seat.typed.push(text);
   // The last of the class to answer closes a classic question a moment early.
   if (!room.earlyAt && everyoneIn(room)) room.earlyAt = now + ALL_IN_MS;
-  return { ok: true, heard: { kind: 'sealed', input: text, answer: res.answer, sealed: seat.said.length } };
+  return { ok: true, heard: { kind: 'sealed', input: text, answer: res.answer, sealed: seat.said.length, ...stretch } };
 }
 
 // ---------------------------------------------------- last diver standing

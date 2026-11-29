@@ -2,8 +2,9 @@
 // them for a séance across many devices; pass-and-play uses the scoring alone.
 // Nothing here may touch the DOM or the bundler: the relay imports this file.
 
+import { cleanLenient, lenientFor } from '../game/lenient';
 import { matchAnswer } from '../game/matcher';
-import type { AnswerDef, PromptDef, TrapDef } from '../game/types';
+import type { AnswerDef, Leniency, PromptDef, TrapDef } from '../game/types';
 import {
   CANDLE_CHOICES,
   DEFAULT_CONFIG,
@@ -53,6 +54,8 @@ export interface Seal {
   answer: string;
   tier: number;
   at: number;
+  /** A borderline answer the deep let through: told to the one who gave it, and to nobody else. */
+  lenient?: Leniency;
 }
 
 export interface Room {
@@ -93,14 +96,17 @@ export function candleDepth(base: number, voices: number): number {
   return round10(voices === 1 ? base * LONE_BONUS : base / voices);
 }
 
-export type Heard = { kind: 'sealed'; answer: string; tier: number } | { kind: 'refused'; verdict: Verdict; reason?: string } | { kind: 'empty' };
+export type Heard = { kind: 'sealed'; answer: string; tier: number; lenient?: Leniency } | { kind: 'refused'; verdict: Verdict; reason?: string } | { kind: 'empty' };
 
 /** Say an answer to the deep: it is sealed if the deep takes it, refused if not. */
 export function hear(prompt: PromptDef, text: string): Heard {
   const res = matchAnswer(prompt, text);
   switch (res.kind) {
-    case 'accept':
-      return { kind: 'sealed', answer: res.answer.answer, tier: res.answer.tier };
+    case 'accept': {
+      // A spelling the bank marks as a stretch is sealed like any other, and said to be one.
+      const lenient = lenientFor(res.answer, res.via);
+      return { kind: 'sealed', answer: res.answer.answer, tier: res.answer.tier, ...(lenient ? { lenient } : {}) };
+    }
     case 'trap':
       return { kind: 'refused', verdict: 'trap', reason: res.trap.reason };
     case 'decoy':
@@ -189,7 +195,8 @@ export function cleanPrompts(list: unknown, max: number): PromptDef[] {
       const ar = a as Record<string, unknown>;
       const answer = str(ar.answer, WORDS_MAX);
       const tier = typeof ar.tier === 'number' && Number.isFinite(ar.tier) ? Math.max(1, Math.min(6, Math.round(ar.tier))) : 0;
-      if (answer && tier) answers.push({ answer, aliases: strs(ar.aliases, WORDS_MAX, SPELLINGS_MAX), tier });
+      const lenient = cleanLenient(ar.lenient);
+      if (answer && tier) answers.push({ answer, aliases: strs(ar.aliases, WORDS_MAX, SPELLINGS_MAX), tier, ...(lenient ? { lenient } : {}) });
     }
     if (!answers.length) continue;
     const traps: TrapDef[] = [];
@@ -435,7 +442,7 @@ export function speak(room: Room, actor: string, rawText: unknown, now: number):
     const tries = (room.tries[actor] ??= []);
     if (!tries.some((t) => fold(t) === fold(text)) && tries.length < 30) tries.push(text);
   } else if (heard.kind === 'sealed') {
-    room.seals[actor] = { sitter: actor, input: text, answer: heard.answer, tier: heard.tier, at: now };
+    room.seals[actor] = { sitter: actor, input: text, answer: heard.answer, tier: heard.tier, at: now, ...(heard.lenient ? { lenient: heard.lenient } : {}) };
     settle(room, now);
   }
   return { ok: true, heard };
@@ -531,7 +538,7 @@ export function viewFor(room: Room, viewer: string, now: number): SeanceView {
     litAt: room.litAt,
     deadline: room.deadline,
     sealed: room.phase === 'candle' ? room.circle.filter((id) => room.seals[id]) : [],
-    yours: mine ? { input: mine.input, answer: mine.answer, tier: mine.tier } : null,
+    yours: mine ? { input: mine.input, answer: mine.answer, tier: mine.tier, ...(mine.lenient ? { lenient: mine.lenient } : {}) } : null,
     tries: room.phase === 'candle' ? [...(room.tries[viewer] ?? [])] : [],
     results: room.results,
     totals: { ...room.totals },

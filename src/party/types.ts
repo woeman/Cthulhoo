@@ -1,7 +1,7 @@
 // The Séance: shapes shared by the game in the browser and the surface relay
 // (a Cloudflare Worker). Nothing here may touch the DOM or the bundler.
 
-import type { PromptDef } from '../game/types';
+import type { Leniency, PromptDef } from '../game/types';
 
 export const MAX_SITTERS = 12;
 export const MAX_TABLES = 4;
@@ -75,6 +75,8 @@ export interface YourSeal {
   input: string;
   answer: string;
   tier: number;
+  /** A borderline answer the deep let through, with its own remark when it has one. Only its giver is told. */
+  lenient?: Leniency;
 }
 
 /** Everything one device is shown. Answers stay sealed until the candle is out. */

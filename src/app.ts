@@ -10,6 +10,7 @@ import { resultsNews, titleNews, type News } from './game/news';
 import { personaFor } from './game/persona';
 import { computeSigils } from './game/sigils';
 import { isEphemeral, loadTopics, saveTopics, keepCensus, loadCensusKept, loadDays, loadDisputes, loadFlag, loadNumber, loadRiddles, loadSettings, loadSightings, playerId, saveDay, saveFlag, saveNumber, saveSettings, saveSighting } from './game/storage';
+import { lenientFor, lenientRemark, type Leniency } from './game/lenient';
 import { slipRemark } from './game/slips';
 import { cultRankFor, landmarkFor, pickLine, tierDef, zoneFor } from './game/theme';
 import { TopicBook, filedUnder, packFetcher } from './game/packs';
@@ -24,6 +25,7 @@ import { ICONS } from './ui/icons';
 import { MadText, calmAll, icon, madden, madnessForDepth, sealSvg, wordmarkMarkup } from './ui/art';
 import { careerGainPlate, careerStrip, countUp, telegramEl } from './ui/career';
 import { disputeBlock } from './ui/disputes';
+import { lenientNode } from './ui/lenient';
 import { bestiaryBody, sightingCard } from './ui/bestiary';
 import { loadPlate } from './ui/plates';
 import { SIGHTING_TIER, sightingAlong, type Sighting } from './game/bestiary';
@@ -1055,7 +1057,7 @@ export class App {
         locked = true;
         input.blur();
         input.disabled = true;
-        void this.accept(prompt, res.answer, text, plate, res.fuzzy);
+        void this.accept(prompt, res.answer, text, plate, res.fuzzy, lenientFor(res.answer, res.via));
         return;
       }
       let line = '';
@@ -1107,7 +1109,7 @@ export class App {
   }
 
   /** `slip`: the deep forgave a spelling slip, so the reveal says so and shows the right spelling. */
-  private async accept(prompt: PromptDef, answer: AnswerDef, input: string, plate: HTMLElement, slip = false) {
+  private async accept(prompt: PromptDef, answer: AnswerDef, input: string, plate: HTMLElement, slip = false, lenient: Leniency | null = null) {
     const rec = this.rec!;
     const index = rec.answers.length;
     const omen = omenById(rec.omen);
@@ -1147,7 +1149,7 @@ export class App {
     const screen = plate.closest('.screen');
     if (screen) screen.classList.add(this.reduced ? 'fade-away' : 'sink-away');
     await this.descend(before, before + gain, record);
-    this.showReveal(record, prompt, answer, sighting, slip);
+    this.showReveal(record, prompt, answer, sighting, slip, lenient);
   }
 
   private async timeout(prompt: PromptDef) {
@@ -1274,7 +1276,7 @@ export class App {
     window.setTimeout(() => b.remove(), 700);
   }
 
-  private showReveal(record: AnswerRecord, prompt: PromptDef, answer: AnswerDef | null, sighting: Sighting | null = null, slip = false) {
+  private showReveal(record: AnswerRecord, prompt: PromptDef, answer: AnswerDef | null, sighting: Sighting | null = null, slip = false, lenient: Leniency | null = null) {
     const rec = this.rec!;
     const n = rec.answers.length;
     const count = rec.promptIds.length;
@@ -1287,12 +1289,15 @@ export class App {
     if (tier && answer) {
       const bell = isBellQuestion(rec, n - 1);
       const line = answer.openSecret ? pickLine(this.theme.openSecret.lines, prompt.id, answer.answer) : pickLine(tier.lines, prompt.id, answer.answer);
-      // A spelling slip the deep forgave gets a wry word, and the right spelling.
-      const remark = slip ? slipRemark(this.theme.slips.lines, answer.answer, prompt.id, record.input ?? '') : null;
+      // A borderline answer the deep let through is told how lenient the deep is being. It shows the
+      // spelling that was taken, so it stands in for the wry word a forgiven spelling slip gets.
+      const stretch = lenient ? lenientRemark(this.theme.lenient.lines, lenient, prompt.id) : null;
+      const remark = slip && !stretch ? slipRemark(this.theme.slips.lines, answer.answer, prompt.id, record.input ?? '') : null;
       kids.push(
         medallion(tier.tier, 88),
         h('h2', { class: `tier-name${tier.tier === 6 ? ' iridescent' : ''}`, id: 'reveal-title', style: `--tier-color: var(--color-tier-${tier.tier})` }, tier.name),
         h('div', { class: 'answer-row' }, h('p', { class: 'echo' }, `“${answer.answer}”`), h('p', { class: 'gain' }, `+${fmtMetres(record.depth)} m`)),
+        stretch ? lenientNode('p', 'slip lenient', stretch) : null,
         remark ? h('p', { class: 'slip' }, remark.before, h('span', { class: 'spelt' }, remark.answer), remark.after) : null,
         census?.el ?? null,
         bell ? h('p', { class: 'bell-mark' }, '♁ The bell tolled: twice as deep') : null,
@@ -1300,7 +1305,7 @@ export class App {
         h('p', { class: 'line' }, line),
         answer.lore ? h('p', { class: 'lore' }, answer.lore) : null,
       );
-      said.push(`${tier.name}. ${answer.answer}.`, remark?.text ?? '', `${fmtMetres(record.depth)} metres deeper, ${fmtMetres(total)} in all.`, census?.said ?? '');
+      said.push(`${tier.name}. ${answer.answer}.`, stretch?.text ?? remark?.text ?? '', `${fmtMetres(record.depth)} metres deeper, ${fmtMetres(total)} in all.`, census?.said ?? '');
       if (bell) said.push('The bell tolled: twice as deep.');
       if (answer.openSecret) said.push(`${this.theme.openSecret.name}.`);
       // Some lines open with the tier's own name; say it once.
