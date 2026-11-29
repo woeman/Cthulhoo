@@ -1,0 +1,71 @@
+id: cartoon-characters
+text: Name a cartoon character.
+category: culture
+flavor: Saturday mornings of anvils, carrots and talking dogs. Even the drowned remember the theme songs.
+rules: Any character from an animated TV show, film or comic strip, by name.
+---
+1 Mickey Mouse | Mickey | Micky Mouse
+1 Bugs Bunny | Bugs
+1 SpongeBob | SpongeBob SquarePants | Spongebob Squarepants | Sponge Bob
+1+ Homer Simpson / Homer | Bart Simpson / Bart | Lisa Simpson | Marge Simpson | Maggie Simpson
+1+ Scooby-Doo / Scooby Doo / Scooby | Shaggy
+1 Donald Duck | Donald
+1+ Peppa Pig / Peppa | George Pig
+1+ Bluey | Bingo | Bandit
+1+ Tom and Jerry | Tom | Jerry
+1+ Pikachu | Ash Ketchum / Ash
+2+ Goofy | Pluto | Minnie Mouse / Minnie | Daisy Duck
+2+ Daffy Duck | Porky Pig | Tweety / Tweety Bird | Sylvester | Road Runner | Wile E. Coyote / Wile E Coyote | Taz / Tasmanian Devil | Elmer Fudd | Yosemite Sam | Foghorn Leghorn | Speedy Gonzales | Pepé Le Pew | Marvin the Martian | Lola Bunny
+2+ Patrick Star / Patrick | Squidward | Mr Krabs | Sandy Cheeks | Plankton | Gary
+2+ Fred Flintstone / Fred | Wilma | Barney Rubble | Betty Rubble | Pebbles | Bamm-Bamm | Dino
+2+ George Jetson | The Jetsons | Astro | Rosie the Robot
+2+ Yogi Bear | Boo-Boo | Huckleberry Hound | Top Cat | Snagglepuss | Quick Draw McGraw
+2+ Popeye | Olive Oyl | Bluto
+2+ Garfield | Odie | Jon Arbuckle
+2+ Snoopy | Charlie Brown | Woodstock | Linus | Lucy | Peppermint Patty
+2+ Winnie the Pooh / Pooh / Pooh Bear | Tigger | Piglet | Eeyore | Christopher Robin
+2+ Shrek | Donkey | Fiona | Puss in Boots
+2+ Woody | Buzz Lightyear / Buzz | Jessie | Rex | Mr Potato Head
+2+ Nemo | Dory | Marlin
+2+ Simba | Mufasa | Scar | Timon | Pumbaa | Nala
+2+ Elsa | Anna | Olaf | Kristoff | Sven
+2+ Ariel | Belle | Cinderella | Snow White | Aurora | Jasmine | Moana | Rapunzel | Mulan | Tiana | Pocahontas
+2 Stitch | Lilo
+2+ Dumbo | Bambi | Thumper | Pinocchio | Jiminy Cricket
+2+ Peter Griffin | Stewie | Brian | Family Guy
+2+ Rick | Morty | Rick and Morty
+2 Ben 10 / Ben Tennyson
+2+ Dora / Dora the Explorer | Boots | Swiper
+2+ Paw Patrol | Chase | Marshall | Skye | Rubble | Ryder
+2 Thomas the Tank Engine / Thomas
+2~ Teletubbies :: A puppet show rather than a cartoon, but the deep says eh-oh.
+2+ Dennis the Menace | Gnasher | Calvin | Hobbes | Calvin and Hobbes
+2+ Tintin | Snowy | Captain Haddock
+2+ Asterix | Obelix | Getafix
+2+ Astro Boy | Doraemon | Hello Kitty | Totoro | Sailor Moon | Goku | Naruto | Luffy
+2+ Mario | Luigi | Sonic / Sonic the Hedgehog
+2+ Pink Panther | Inspector Gadget | Penny | Brain
+2+ Felix the Cat | Betty Boop | Casper / Casper the Friendly Ghost
+2+ Woody Woodpecker | Mighty Mouse | Underdog
+2+ He-Man | She-Ra | Skeletor
+2+ Optimus Prime | Megatron | Transformers
+2+ Leonardo | Michelangelo | Donatello | Raphael | Teenage Mutant Ninja Turtles / Ninja Turtles | Splinter | Shredder
+2+ Powerpuff Girls | Blossom | Bubbles | Buttercup | Mojo Jojo
+2+ Dexter | Johnny Bravo | Courage the Cowardly Dog / Courage
+2+ Phineas | Ferb | Perry the Platypus | Doofenshmirtz
+2+ Finn | Jake | Adventure Time
+2+ Fireman Sam | Postman Pat | Bob the Builder | Noddy | Wallace | Gromit | Shaun the Sheep
+2+ Dogtanian | Danger Mouse | Penfold | Count Duckula | Bananaman
+2+ Kim Possible | Ron Stoppable | Rufus
+2+ Arthur | DW | Franklin | Clifford | Caillou
+2~ The Wiggles :: Real people, not cartoons, though they have been drawn. The deep lets them dance in.
+2+ Blinky Bill | Ruff Ruff | Possum Magic
+2+ Grug | Hamish the Hippo | Bananas in Pyjamas
+3+ Mr Magoo | Droopy | Deputy Dawg | Hong Kong Phooey | Scrappy-Doo
+3 Jessica Rabbit | Roger Rabbit
+3+ Bojack Horseman | Bob Belcher | Tina Belcher | Hank Hill | Beavis | Butt-Head
+3+ Dick Dastardly | Muttley | Penelope Pitstop
+3 Gumby | Pokey
+3+ Ludwig | Roobarb | Custard | Mr Benn | Bod
+6 Gertie the Dinosaur :: Winsor McCay's 1914 dinosaur, one of the first cartoon characters with a personality of her own.
+x Cartoon | Cartoons | Animation | Anime | Comic | Disney | Pixar | Looney Tunes | Nickelodeon | Cartoon Network :: A studio or a kind of show. Which character?

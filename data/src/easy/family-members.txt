@@ -1,0 +1,49 @@
+id: family-members
+text: Name a member of the family.
+category: misc
+flavor: Aunts, cousins and a great-uncle nobody mentions. Every family has one who went down to the sea.
+rules: Any family relation, by its usual word, including informal names like Nan or Pop.
+---
+1 Mum | Mother | Mom | Mam | Mummy | Mommy | Ma | Mama | Mamma | Mumma | Mutha
+1 Dad | Father | Daddy | Pa | Papa | Pop | Da | Old man | Pater
+1 Brother | Bro | Brothers | Big brother | Little brother | Bruv | Brotha
+1 Sister | Sis | Sisters | Big sister | Little sister | Sista
+1 Grandma | Grandmother | Nan | Nana | Nanna | Granny | Gran | Nonna | Oma | Yaya | Grandmum | Grandmom | Baba | Bubbe | Nanny | Mamie
+1 Grandpa | Grandfather | Pop | Poppy | Grandad | Granddad | Gramps | Grandpop | Nonno | Opa | Pappou | Papou | Pa | Zaide | Pepere
+1 Aunt | Auntie | Aunty | Aunts | Zia | Tia | Tante
+1 Uncle | Uncles | Unc | Zio | Tio | Onkel
+1 Cousin | Cousins | Cuz | Coz | First cousin | Second cousin
+2 Baby | Babies | Newborn | Bub | Bubba
+2 Son | Sons
+2 Daughter | Daughters
+2 Niece | Nieces
+2 Nephew | Nephews
+2 Husband | Hubby | Wife | Wifey | Spouse | Partner | Missus | Other half
+2 Grandson | Granddaughter | Grandchild | Grandchildren | Grandkid | Grandkids
+2 Great-grandmother | Great-grandfather | Great-grandparent | Great-grandma | Great-grandpa | Great-nan | Great-gran | Great-grandparents
+2 Great-aunt | Great aunt | Great-uncle | Great uncle | Grand-uncle | Grand-aunt
+2 Twin | Twins | Twin brother | Twin sister | Triplets
+2 Stepmum | Stepmother | Stepmom | Stepdad | Stepfather | Step-parent | Stepbrother | Stepsister | Stepson | Stepdaughter | Stepkids
+2 Half-brother | Half-sister | Half brother | Half sister | Half-sibling
+2 Mother-in-law | Father-in-law | In-laws | Brother-in-law | Sister-in-law | Son-in-law | Daughter-in-law | Outlaws
+2 Godmother | Godfather | Godparent | Godson | Goddaughter | Godchild | Godparents
+2 Parents | Parent | Folks | Oldies | The olds
+2 Grandparents | Grandparent
+2 Sibling | Siblings | Sibs
+2 Children | Child | Kids | Kid | Offspring | Kiddies | Rugrats
+2~ Pet | Dog | Cat | The family dog :: A furry member of the family. The deep would never leave it out.
+2 Ancestor | Ancestors | Forebears | Descendant | Descendants | Heir
+2 Fiancé | Fiancée | Fiance | Fiancee | Bride | Groom
+2 Ex | Ex-husband | Ex-wife
+2 Foster parent | Foster mum | Foster dad | Foster child | Adopted son | Adopted daughter
+2 Guardian
+2~ Black sheep :: Every family has one. The deep counts them.
+3 Second cousin once removed | Once removed | Third cousin
+3 Matriarch | Patriarch | Head of the family
+3 Widow | Widower | Orphan
+3 Firstborn | Eldest | Youngest | Middle child | Baby of the family | Only child
+
+3 Kin | Kinfolk | Relatives | Relations | Rellies | Rellos
+3 Co-parent | Co-mother-in-law | Machatunim
+6 Cousin-german | Cousin german :: An old phrase for a first cousin, from the Latin germanus, of the same stock.
+x Family | Families | Family tree | Household | Home :: The family itself. Which member?
