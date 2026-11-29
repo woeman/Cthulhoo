@@ -6,16 +6,16 @@ Rules: Any god, demigod, hero, demon or monster from the myths of Sumer, Akkad, 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (126 answers)
+## Accepted now (139 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (7)
 
-- Gilgamesh — Bilgames | Gilgameš | Gilgamish | Gilgamesch
+- Gilgamesh — Bilgames | Gilgameš | Gilgamish | Gilgamesch | Bilgamesh
 - Enkidu — Enkido | Enkiddu | Enkid | Enkiu | Eabani
 - Marduk — Bel | Amar-Utu | Merodach | Bel Marduk | Belus
-- Inanna (Ishtar) — Inanna | Ishtar | Innana | Inana | Ištar | Ishtar of Nineveh | Queen of Heaven | Ianna | Ishtra | Ninsianna | Irnini
+- Inanna (Ishtar) — Inanna | Ishtar | Innana | Inana | Ištar | Ishtar of Nineveh | Queen of Heaven | Ianna | Ishtra | Ninsianna | Irnini | Ninanna
 - Tiamat — Tiamath | Tamtu
 - Enlil — Ellil | Nunamnir
 - Enki (Ea) — Enki | Ea | Nudimmud | Ea-Enki
@@ -24,16 +24,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Anu — An | Anum
 - Utu (Shamash) — Utu | Shamash | Šamaš | Shamshu
-- Nanna (Sin) — Nanna | Sin | Suen | Nannar
-- Ereshkigal — Ereškigal | Irkalla | Allatu
-- Humbaba — Huwawa | Humbaba the Terrible | Kumbaba | Khumbaba
+- Nanna (Sin) — Nanna | Sin | Suen | Nannar | Nanna-Suen
+- Ereshkigal — Ereškigal | Irkalla | Allatu | Erishkigal
+- Humbaba — Huwawa | Humbaba the Terrible | Kumbaba | Khumbaba | Guardian of the Cedar Forest
 - Pazuzu — Pazuzzu
-- Lamassu — Shedu | Lamassus | Lumasi | Winged bull | Human-headed winged bull | Aladlammu | Lamma
+- Lamassu — Shedu | Lamassus | Lumasi | Winged bull | Human-headed winged bull | Aladlammu | Lamma | Lamasu | Human-headed bull
 - Utnapishtim — Uta-napishti | Utanapishtim | Ziusudra | Atrahasis | Xisuthros
-- Nergal — Erra | Irra | Meslamtaea
-- Ashur — Assur | Ashshur
-- Dumuzid (Tammuz) — Dumuzid | Dumuzi | Tammuz | Dumuzid the Shepherd
-- Ninhursag — Ninhursaga | Ninmah | Belet-ili | Mami | Nintu | Aruru
+- Nergal — Erra | Irra | Meslamtaea | Lugal-irra
+- Ashur — Assur | Ashshur | Asshur
+- Dumuzid (Tammuz) — Dumuzid | Dumuzi | Tammuz | Dumuzid the Shepherd | Thammuz
+- Ninhursag — Ninhursaga | Ninmah | Belet-ili | Mami | Nintu | Aruru | Ninmena
 - Ishkur (Adad) — Ishkur | Iškur | Adad | Addu | Hadad
 - Nabu — Nebo
 - Ninurta — Ningirsu | Ninib
@@ -48,12 +48,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lamashtu — Lamaštu | Dimme
 - Ninkasi
 - Gula — Ninisina | Nintinugga
-- Ninlil — Mullissu | Sud
-- Ningal
-- Mušḫuššu — Mushhushshu | Sirrush | Snake-dragon | Dragon of Babylon
-- Anzû — Imdugud | Zu
+- Ninlil — Mullissu | Sud | Belit | Beltis
+- Ningal — Nikkal
+- Mušḫuššu — Mushhushshu | Sirrush | Snake-dragon | Dragon of Babylon | Dragon of Marduk
+- Anzû — Imdugud | Zu | Anzud
 - Bull of Heaven — Gugalanna | Celestial Bull
-- Scorpion men — Scorpion man | Girtablilu | Aqrabuamelu
+- Scorpion men — Scorpion man | Girtablilu | Aqrabuamelu | Girtablullu
 - Shamhat — Shamkhat | Šamhat
 - Siduri — Sabitu
 - Adapa
@@ -61,7 +61,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 4: obscure (32)
 
-- Nisaba
+- Nisaba — Nidaba
 - Bau — Baba
 - Ningishzida — Ningizzida | Ninĝišzida
 - Nanaya — Nanaia
@@ -71,9 +71,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lugalbanda
 - Enmerkar
 - Geshtinanna — Ĝeštinanna
-- Ninshubur — Ninšubur
+- Ninshubur — Ninšubur | Ilabrat
 - Namtar
-- Nammu
+- Nammu — Namma
 - Mummu
 - Lahmu
 - Anshar
@@ -84,8 +84,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Asag — Azag | Asakku
 - Apkallu — Abgal | Seven Sages | Apkallus
 - Oannes
-- Utukku — Udug
-- Gallu — Galla | Gallas
+- Utukku — Udug | Utukki
+- Gallu — Galla | Gallas | Galla demons
 - Edimmu — Etemmu | Gidim | Ekimmu
 - Urshanabi — Sursunabu
 - Igigi — Igigu
@@ -94,7 +94,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Aya — Aja | Sherida
 - Nanshe — Nanše
 
-### Tier 5: expert (52)
+### Tier 5: expert (65)
 
 - Zababa
 - Ishara
@@ -102,7 +102,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ninazu
 - Belet-Seri — Belet-tseri
 - Kur
-- Enmesarra
+- Enmesarra — Enmesharra
 - Lahamu
 - Emesh
 - Enbilulu
@@ -120,11 +120,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kusarikku — Bull-man
 - Urmahlullu — Lion-man
 - Ugallu
-- Bašmu
+- Bašmu — Bashmu
 - Ušumgallu — Ushumgallu
 - Rabisu
 - Ardat-lili
-- Sebitti — Sibitti | The Seven
+- Sebitti — Sibitti | The Seven | Seven demons
 - Hanbi
 - Uridimmu
 - Ninti
@@ -148,18 +148,31 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Alulim
 - Enmeduranki
 - Ensuhkeshdanna — En-suhgir-ana | Lord of Aratta
+- Belili
+- Kusu
+- Lahar
+- Ashnan
+- Hanish
+- Shullat
+- Ninimma
+- Alala
+- Ninsikila
+- Ningikuga
+- Ninagal
+- Ninegal — Ninegalla
+- Kuliltu — Kulili | Fish-woman
 
 ### Tier 6: rare jackpots (2)
 
-- Neti — Bidu
+- Neti — Bidu | Nedu
 - Enten
 
 ## Refused on purpose (17)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Sargon of Akkad | Sargon — "A real king, though legend set him adrift in a basket as a baby."
-- Hammurabi | Hammurapi | Nebuchadnezzar | Nebuchadnezzar II | Ashurbanipal | Sennacherib | Naram-Sin | Belshazzar | Shulgi | Ur-Nammu | Enheduanna | Tiglath-Pileser | Esarhaddon | Nabonidus — "A real person from history, not a figure of myth."
+- Sargon of Akkad | Sargon | Sargon the Great — "A real king, though legend set him adrift in a basket as a baby."
+- Hammurabi | Hammurapi | Nebuchadnezzar | Nebuchadnezzar II | Ashurbanipal | Sennacherib | Naram-Sin | Belshazzar | Shulgi | Ur-Nammu | Enheduanna | Tiglath-Pileser | Esarhaddon | Nabonidus | Lugalzagesi — "A real person from history, not a figure of myth."
 - Semiramis | Shammuramat | Sammu-ramat — "A Greek legend about a real Assyrian queen, not a Mesopotamian myth."
 - Noah | Noah's Ark — "The Bible's flood hero. Mesopotamia's older tablets tell of their own."
 - Nimrod | Abraham | Daniel | Jonah | Leviathan | Behemoth | Abram | Shadrach | Meshach | Abednego — "A figure from the Bible, not Mesopotamian myth."

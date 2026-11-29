@@ -9,9 +9,39 @@
    "answer": "Japan",
    "aliases": [
     "Nippon",
-    "Nihon"
+    "Nihon",
+    "State of Japan",
+    "Japanese islands",
+    "Japanese archipelago",
+    "Nippon-koku",
+    "Nihon-koku",
+    "Land of the Rising Sun",
+    "Zipangu",
+    "Cipangu",
+    "Japanese"
    ],
-   "tier": 1
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Land of the Rising Sun"
+     ],
+     "line": "Japan, poetically. Counted."
+    },
+    {
+     "said": [
+      "Zipangu",
+      "Cipangu"
+     ],
+     "line": "Japan as Marco Polo heard of it. Counted."
+    },
+    {
+     "said": [
+      "Japanese"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    }
+   ]
   },
   {
    "answer": "United Kingdom",
@@ -20,7 +50,13 @@
     "Great Britain",
     "Britain",
     "GB",
-    "United Kingdom of Great Britain and Northern Ireland"
+    "United Kingdom of Great Britain and Northern Ireland",
+    "Great Britain and Northern Ireland",
+    "Blighty",
+    "Old Blighty",
+    "Albion",
+    "Britannia",
+    "British"
    ],
    "tier": 1,
    "lenient": [
@@ -30,6 +66,26 @@
       "Britain"
      ],
      "line": "Great Britain is one island. The country also has Northern Ireland and a great many rocks. Counted."
+    },
+    {
+     "said": [
+      "Blighty",
+      "Old Blighty"
+     ],
+     "line": "The UK, as a homesick soldier says it. Counted."
+    },
+    {
+     "said": [
+      "Albion",
+      "Britannia"
+     ],
+     "line": "Britain in old poetry and Latin. Counted."
+    },
+    {
+     "said": [
+      "British"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
     }
    ]
   },
@@ -38,74 +94,289 @@
    "aliases": [
     "Republic of Ireland",
     "Éire",
-    "Irish Republic"
+    "Irish Republic",
+    "Emerald Isle",
+    "Hibernia",
+    "Irish"
    ],
-   "tier": 1
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Emerald Isle"
+     ],
+     "line": "Ireland, in green. Counted."
+    },
+    {
+     "said": [
+      "Hibernia"
+     ],
+     "line": "Ireland, in Latin. Counted."
+    },
+    {
+     "said": [
+      "Irish"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    }
+   ]
   },
   {
    "answer": "Iceland",
-   "tier": 1
+   "aliases": [
+    "Republic of Iceland",
+    "Land of Fire and Ice",
+    "Icelandic",
+    "Icelander"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Land of Fire and Ice"
+     ],
+     "line": "Iceland, by its own tourist board. Counted."
+    },
+    {
+     "said": [
+      "Icelandic",
+      "Icelander"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    }
+   ]
   },
   {
    "answer": "New Zealand",
    "aliases": [
     "NZ",
-    "Aotearoa"
+    "Aotearoa",
+    "Realm of New Zealand",
+    "Dominion of New Zealand",
+    "Land of the Long White Cloud",
+    "Kiwiland",
+    "Godzone",
+    "En Zed",
+    "Kiwi",
+    "Kiwis",
+    "New Zealander"
    ],
-   "tier": 1
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Land of the Long White Cloud"
+     ],
+     "line": "Aotearoa, translated. New Zealand counts."
+    },
+    {
+     "said": [
+      "Kiwiland",
+      "Godzone",
+      "En Zed"
+     ],
+     "line": "New Zealand, in its own slang. Counted."
+    },
+    {
+     "said": [
+      "Kiwi",
+      "Kiwis"
+     ],
+     "line": "A bird, a fruit and a nickname. The deep knows where you mean. Counted."
+    },
+    {
+     "said": [
+      "New Zealander"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    }
+   ]
   },
   {
    "answer": "Cuba",
-   "tier": 1
+   "aliases": [
+    "Republic of Cuba",
+    "Pearl of the Antilles",
+    "Cuban"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Pearl of the Antilles"
+     ],
+     "line": "Cuba, as the Spanish crown called it. Counted."
+    },
+    {
+     "said": [
+      "Cuban"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    }
+   ]
   },
   {
    "answer": "Jamaica",
-   "tier": 1
+   "aliases": [
+    "Jamaican"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Jamaican"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    }
+   ]
   },
   {
    "answer": "Madagascar",
    "aliases": [
-    "Malagasy Republic"
+    "Malagasy Republic",
+    "Republic of Madagascar",
+    "Malagasy"
    ],
    "tier": 1,
-   "lore": "The fourth-largest island on Earth."
+   "lore": "The fourth-largest island on Earth.",
+   "lenient": [
+    {
+     "said": [
+      "Malagasy"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    }
+   ]
   },
   {
    "answer": "Philippines",
    "aliases": [
     "Pilipinas",
     "Philippine Islands",
-    "Republic of the Philippines"
+    "Republic of the Philippines",
+    "Pearl of the Orient Seas",
+    "Filipino",
+    "Filipina"
    ],
    "tier": 1,
-   "lore": "Officially has 7,641 islands, after a survey in 2016 found hundreds more than the old count."
+   "lore": "Officially has 7,641 islands, after a survey in 2016 found hundreds more than the old count.",
+   "lenient": [
+    {
+     "said": [
+      "Pearl of the Orient Seas"
+     ],
+     "line": "The Philippines, as its anthem has it. Counted."
+    },
+    {
+     "said": [
+      "Filipino",
+      "Filipina"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    }
+   ]
   },
   {
    "answer": "Indonesia",
    "aliases": [
     "Republic of Indonesia",
-    "Dutch East Indies"
+    "Dutch East Indies",
+    "Indonesian"
    ],
    "tier": 1,
-   "lore": "The largest archipelagic state on Earth, with about 17,000 islands."
+   "lore": "The largest archipelagic state on Earth, with about 17,000 islands.",
+   "lenient": [
+    {
+     "said": [
+      "Indonesian"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    }
+   ]
   },
   {
    "answer": "Sri Lanka",
    "aliases": [
-    "Ceylon"
+    "Ceylon",
+    "Democratic Socialist Republic of Sri Lanka",
+    "Taprobane",
+    "Pearl of the Indian Ocean",
+    "Lanka",
+    "Serendib",
+    "Serendip",
+    "Sri Lankan"
    ],
-   "tier": 1
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Pearl of the Indian Ocean",
+      "Lanka",
+      "Serendib",
+      "Serendip"
+     ],
+     "line": "Sri Lanka by an older name. Counted."
+    },
+    {
+     "said": [
+      "Sri Lankan"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    }
+   ]
   },
   {
    "answer": "Malta",
-   "tier": 1
+   "aliases": [
+    "Republic of Malta",
+    "Maltese"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Maltese"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    }
+   ]
   },
   {
    "answer": "Australia",
+   "aliases": [
+    "Commonwealth of Australia",
+    "Straya",
+    "Oz",
+    "Aus",
+    "Down Under",
+    "Land Down Under",
+    "The Lucky Country",
+    "New Holland",
+    "Terra Australis",
+    "Australian",
+    "Aussie"
+   ],
    "tier": 2,
    "openSecret": true,
    "lore": "Geographers call it a continent, which is why Greenland is the largest island. The deep lets it pass.",
    "lenient": [
+    {
+     "said": [
+      "Down Under",
+      "Land Down Under",
+      "The Lucky Country",
+      "New Holland",
+      "Terra Australis"
+     ],
+     "line": "Australia, under another name. Counted."
+    },
+    {
+     "said": [
+      "Australian",
+      "Aussie"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    },
     {
      "line": "A continent, usually. It is also an island, and nobody is going to argue with Australia. Counted."
     }
@@ -115,13 +386,43 @@
    "answer": "Cyprus",
    "aliases": [
     "Kypros",
-    "Republic of Cyprus"
+    "Republic of Cyprus",
+    "Cypriot"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Cypriot"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    }
+   ]
   },
   {
    "answer": "Singapore",
-   "tier": 2
+   "aliases": [
+    "Republic of Singapore",
+    "Lion City",
+    "Little Red Dot",
+    "Singaporean"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Lion City",
+      "Little Red Dot"
+     ],
+     "line": "Singapore, by nickname. Counted."
+    },
+    {
+     "said": [
+      "Singaporean"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    }
+   ]
   },
   {
    "answer": "Taiwan",
@@ -129,52 +430,169 @@
     "Republic of China",
     "ROC",
     "Formosa",
-    "Chinese Taipei"
+    "Chinese Taipei",
+    "Ilha Formosa",
+    "Taiwanese"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Taiwanese"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    }
+   ]
   },
   {
    "answer": "Fiji",
-   "tier": 2
+   "aliases": [
+    "Republic of Fiji",
+    "Fiji Islands",
+    "Republic of the Fiji Islands",
+    "Matanitu ko Viti",
+    "Fijian"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Matanitu ko Viti"
+     ],
+     "line": "Fiji, in Fijian. Counted."
+    },
+    {
+     "said": [
+      "Fijian"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    }
+   ]
   },
   {
    "answer": "Bahamas",
-   "tier": 2
+   "aliases": [
+    "Commonwealth of the Bahamas",
+    "The Bahama Islands",
+    "Bahamian"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Bahamian"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    }
+   ]
   },
   {
    "answer": "Barbados",
-   "tier": 2
+   "aliases": [
+    "Barbadian",
+    "Bajan"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Barbadian",
+      "Bajan"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    }
+   ]
   },
   {
    "answer": "Maldives",
    "aliases": [
-    "Maldive Islands"
+    "Maldive Islands",
+    "Republic of Maldives",
+    "Republic of the Maldives",
+    "Maldivian"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Maldivian"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    }
+   ]
   },
   {
    "answer": "Haiti",
    "aliases": [
-    "Ayiti"
+    "Ayiti",
+    "Republic of Haiti",
+    "Haitian"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Haitian"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    }
+   ]
   },
   {
    "answer": "Mauritius",
-   "tier": 2
+   "aliases": [
+    "Republic of Mauritius",
+    "Mauritian"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Mauritian"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    }
+   ]
   },
   {
    "answer": "Seychelles",
-   "tier": 2
+   "aliases": [
+    "Republic of Seychelles",
+    "Republic of the Seychelles",
+    "Seychellois"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Seychellois"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    }
+   ]
   },
   {
    "answer": "Trinidad and Tobago",
    "aliases": [
     "Trinidad",
     "Tobago",
-    "T&T"
+    "T&T",
+    "Republic of Trinidad and Tobago",
+    "Trinidadian",
+    "Tobagonian",
+    "Trini"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Trinidadian",
+      "Tobagonian",
+      "Trini"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    }
+   ]
   },
   {
    "answer": "Dominican Republic",
@@ -188,92 +606,238 @@
   {
    "answer": "Bahrain",
    "aliases": [
-    "Bahrein"
+    "Bahrein",
+    "Kingdom of Bahrain",
+    "Bahraini"
    ],
    "tier": 2,
-   "lore": "An archipelago in the Gulf, joined to Saudi Arabia by a causeway about 25 km long."
+   "lore": "An archipelago in the Gulf, joined to Saudi Arabia by a causeway about 25 km long.",
+   "lenient": [
+    {
+     "said": [
+      "Bahraini"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    }
+   ]
   },
   {
    "answer": "Papua New Guinea",
    "aliases": [
-    "PNG"
+    "PNG",
+    "Independent State of Papua New Guinea",
+    "Papua",
+    "Papua New Guinean"
    ],
    "tier": 3,
-   "lore": "Shares New Guinea, the world's second-largest island, with Indonesia."
+   "lore": "Shares New Guinea, the world's second-largest island, with Indonesia.",
+   "lenient": [
+    {
+     "said": [
+      "Papua"
+     ],
+     "line": "Papua New Guinea, said in a hurry. Counted."
+    },
+    {
+     "said": [
+      "Papua New Guinean"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    }
+   ]
   },
   {
    "answer": "Samoa",
    "aliases": [
-    "Western Samoa"
+    "Western Samoa",
+    "Independent State of Samoa",
+    "Samoan"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Samoan"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    }
+   ]
   },
   {
    "answer": "Tonga",
    "aliases": [
-    "Friendly Islands"
+    "Friendly Islands",
+    "Kingdom of Tonga",
+    "Tongan"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Tongan"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    }
+   ]
   },
   {
    "answer": "Solomon Islands",
    "aliases": [
-    "Solomons"
+    "Solomons",
+    "Solomon Islander"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Solomon Islander"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    }
+   ]
   },
   {
    "answer": "Vanuatu",
    "aliases": [
-    "New Hebrides"
+    "New Hebrides",
+    "Republic of Vanuatu",
+    "Ni-Vanuatu"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Ni-Vanuatu"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    }
+   ]
   },
   {
    "answer": "Grenada",
-   "tier": 3
+   "aliases": [
+    "Spice Isle",
+    "Isle of Spice",
+    "Island of Spice",
+    "Grenadian"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Spice Isle",
+      "Isle of Spice",
+      "Island of Spice"
+     ],
+     "line": "Grenada, nutmeg and all. Counted."
+    },
+    {
+     "said": [
+      "Grenadian"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    }
+   ]
   },
   {
    "answer": "Saint Lucia",
    "aliases": [
-    "St Lucia"
+    "St Lucia",
+    "Saint Lucian",
+    "St Lucian"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Saint Lucian",
+      "St Lucian"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    }
+   ]
   },
   {
    "answer": "Antigua and Barbuda",
    "aliases": [
     "Antigua",
-    "Barbuda"
+    "Barbuda",
+    "Antiguan",
+    "Barbudan"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Antiguan",
+      "Barbudan"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    }
+   ]
   },
   {
    "answer": "Cabo Verde",
    "aliases": [
     "Cape Verde",
-    "Cape Verde Islands"
+    "Cape Verde Islands",
+    "Republic of Cabo Verde",
+    "Republic of Cape Verde",
+    "Cape Verdean",
+    "Cabo Verdean"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Cape Verdean",
+      "Cabo Verdean"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    }
+   ]
   },
   {
    "answer": "Timor-Leste",
    "aliases": [
-    "East Timor"
+    "East Timor",
+    "Democratic Republic of Timor-Leste",
+    "Timorese"
    ],
    "tier": 3,
-   "lore": "Shares Timor with Indonesia, and keeps an exclave, Oecusse, on the far side of the border."
+   "lore": "Shares Timor with Indonesia, and keeps an exclave, Oecusse, on the far side of the border.",
+   "lenient": [
+    {
+     "said": [
+      "Timorese"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    }
+   ]
   },
   {
    "answer": "Dominica",
+   "aliases": [
+    "Commonwealth of Dominica"
+   ],
    "tier": 3
   },
   {
    "answer": "Comoros",
    "aliases": [
-    "Comoro Islands"
+    "Comoro Islands",
+    "Union of the Comoros",
+    "Comorian"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Comorian"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    }
+   ]
   },
   {
    "answer": "Saint Kitts and Nevis",
@@ -282,9 +846,21 @@
     "Saint Kitts",
     "St Kitts",
     "Saint Christopher and Nevis",
-    "Nevis"
+    "Nevis",
+    "Federation of Saint Kitts and Nevis",
+    "Kittitian",
+    "Nevisian"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Kittitian",
+      "Nevisian"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    }
+   ]
   },
   {
    "answer": "Saint Vincent and the Grenadines",
@@ -292,84 +868,198 @@
     "St Vincent and the Grenadines",
     "Saint Vincent",
     "St Vincent",
-    "SVG"
+    "SVG",
+    "Vincentian"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Vincentian"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    }
+   ]
   },
   {
    "answer": "Kiribati",
    "aliases": [
-    "Gilbert Islands"
+    "Gilbert Islands",
+    "Republic of Kiribati",
+    "Kiribas",
+    "I-Kiribati"
    ],
    "tier": 4,
-   "lore": "The only country that lies in all four hemispheres."
+   "lore": "The only country that lies in all four hemispheres.",
+   "lenient": [
+    {
+     "said": [
+      "Kiribas"
+     ],
+     "line": "Spelt the way it's said: in Kiribati, ti sounds like s. Counted."
+    },
+    {
+     "said": [
+      "I-Kiribati"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    }
+   ]
   },
   {
    "answer": "Tuvalu",
    "aliases": [
-    "Ellice Islands"
+    "Ellice Islands",
+    "Tuvaluan"
    ],
    "tier": 4,
-   "lore": "Earns part of its income by renting out its internet domain, .tv."
+   "lore": "Earns part of its income by renting out its internet domain, .tv.",
+   "lenient": [
+    {
+     "said": [
+      "Tuvaluan"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    }
+   ]
   },
   {
    "answer": "Nauru",
    "aliases": [
-    "Pleasant Island"
+    "Pleasant Island",
+    "Republic of Nauru",
+    "Nauruan"
    ],
    "tier": 4,
-   "lore": "The smallest island country, and one of the few countries with no official capital."
+   "lore": "The smallest island country, and one of the few countries with no official capital.",
+   "lenient": [
+    {
+     "said": [
+      "Nauruan"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    }
+   ]
   },
   {
    "answer": "Palau",
    "aliases": [
-    "Belau"
+    "Belau",
+    "Republic of Palau",
+    "Palauan"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Palauan"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    }
+   ]
   },
   {
    "answer": "Marshall Islands",
    "aliases": [
     "Marshalls",
-    "Republic of the Marshall Islands"
+    "Republic of the Marshall Islands",
+    "Marshallese"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Marshallese"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    }
+   ]
   },
   {
    "answer": "Micronesia",
    "aliases": [
     "Federated States of Micronesia",
-    "FSM"
+    "FSM",
+    "Micronesian"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Micronesian"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    }
+   ]
   },
   {
    "answer": "São Tomé and Príncipe",
    "aliases": [
-    "São Tomé"
+    "São Tomé",
+    "Democratic Republic of São Tomé and Príncipe",
+    "Santomean"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Santomean"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    }
+   ]
   },
   {
    "answer": "Brunei",
    "aliases": [
-    "Brunei Darussalam"
+    "Brunei Darussalam",
+    "Nation of Brunei",
+    "Nation of Brunei, the Abode of Peace",
+    "Bruneian"
    ],
    "tier": 5,
-   "lore": "Its whole territory lies on Borneo, an island it shares with Malaysia and Indonesia."
+   "lore": "Its whole territory lies on Borneo, an island it shares with Malaysia and Indonesia.",
+   "lenient": [
+    {
+     "said": [
+      "Bruneian"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    }
+   ]
   },
   {
    "answer": "Cook Islands",
+   "aliases": [
+    "Cook Islander"
+   ],
    "tier": 5,
-   "lore": "Self-governing since 1965, in free association with New Zealand. Its people carry New Zealand passports."
+   "lore": "Self-governing since 1965, in free association with New Zealand. Its people carry New Zealand passports.",
+   "lenient": [
+    {
+     "said": [
+      "Cook Islander"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    }
+   ]
   },
   {
    "answer": "Niue",
    "aliases": [
-    "Savage Island"
+    "Savage Island",
+    "Niuean"
    ],
    "tier": 6,
-   "lore": "One of the largest raised coral islands on Earth, home to fewer than 2,000 people. Captain Cook called it Savage Island."
+   "lore": "One of the largest raised coral islands on Earth, home to fewer than 2,000 people. Captain Cook called it Savage Island.",
+   "lenient": [
+    {
+     "said": [
+      "Niuean"
+     ],
+     "line": "That's the people, not the place, but the deep knows where you mean. Counted."
+    }
+   ]
   }
  ],
  "traps": [
@@ -426,7 +1116,12 @@
     "Saint Helena",
     "St Helena",
     "Pitcairn Islands",
-    "Pitcairn"
+    "Pitcairn",
+    "Tristan da Cunha",
+    "Ascension Island",
+    "Diego Garcia",
+    "British Indian Ocean Territory",
+    "South Georgia"
    ],
    "reason": "A British Overseas Territory, not a sovereign state."
   },
@@ -457,7 +1152,12 @@
     "Martinique",
     "Guadeloupe",
     "Mayotte",
-    "Wallis and Futuna"
+    "Wallis and Futuna",
+    "Saint Barthélemy",
+    "St Barts",
+    "St Barths",
+    "Saint Pierre and Miquelon",
+    "Kerguelen Islands"
    ],
    "reason": "Part of France overseas, not a sovereign state."
   },
@@ -512,6 +1212,10 @@
   },
   {
    "answer": "Tasmania",
+   "aliases": [
+    "Van Diemen's Land",
+    "Lutruwita"
+   ],
    "reason": "A state of Australia, not a country of its own."
   },
   {
@@ -535,7 +1239,27 @@
     "Åland",
     "Socotra",
     "Hainan",
-    "Zealand"
+    "Zealand",
+    "Jeju",
+    "Jeju Island",
+    "Andaman Islands",
+    "Andaman and Nicobar Islands",
+    "Nicobar Islands",
+    "Lakshadweep",
+    "Easter Island",
+    "Rapa Nui",
+    "Galápagos",
+    "Galápagos Islands",
+    "Tierra del Fuego",
+    "Chiloé",
+    "Vancouver Island",
+    "Baffin Island",
+    "Long Island",
+    "Manhattan",
+    "Newfoundland",
+    "Prince Edward Island",
+    "Cape Breton Island",
+    "Sakhalin"
    ],
    "reason": "An island, but part of a country with a mainland."
   },
@@ -547,7 +1271,24 @@
     "Lombok",
     "Flores",
     "Komodo",
-    "Sumba"
+    "Sumba",
+    "Bintan",
+    "Batam",
+    "Madura",
+    "Halmahera",
+    "Seram",
+    "Ambon",
+    "Ternate",
+    "Moluccas",
+    "Maluku",
+    "Gili Islands",
+    "Gili Trawangan",
+    "Nusa Penida",
+    "Nusa Lembongan",
+    "Bangka",
+    "Belitung",
+    "Mentawai Islands",
+    "Raja Ampat"
    ],
    "reason": "An island of Indonesia, not a country of its own."
   },
@@ -558,7 +1299,9 @@
     "Azores",
     "Madeira",
     "Balearic Islands",
-    "Balearics"
+    "Balearics",
+    "Madera",
+    "Madira"
    ],
    "reason": "Islands that belong to Spain or Portugal, not countries of their own."
   },
@@ -568,7 +1311,42 @@
     "Norfolk Island",
     "Cocos Islands",
     "Cocos (Keeling) Islands",
-    "Lord Howe Island"
+    "Lord Howe Island",
+    "Kangaroo Island",
+    "K'gari",
+    "Fraser Island",
+    "Rottnest Island",
+    "Rottnest",
+    "Phillip Island",
+    "Torres Strait Islands",
+    "Thursday Island",
+    "Magnetic Island",
+    "Hamilton Island",
+    "Whitsunday Islands",
+    "Whitsundays",
+    "Moreton Island",
+    "Stradbroke Island",
+    "North Stradbroke Island",
+    "Straddie",
+    "Bruny Island",
+    "King Island",
+    "Flinders Island",
+    "Melville Island",
+    "Tiwi Islands",
+    "Groote Eylandt",
+    "Dirk Hartog Island",
+    "Heron Island",
+    "Lady Elliot Island",
+    "Hinchinbrook Island",
+    "Fitzroy Island",
+    "Bribie Island",
+    "Great Keppel Island",
+    "Daydream Island",
+    "Lizard Island",
+    "Macquarie Island",
+    "Heard Island",
+    "French Island",
+    "Maria Island"
    ],
    "reason": "Australian, not a country of its own."
   },
@@ -634,6 +1412,71 @@
   {
    "answer": "Antarctica",
    "reason": "A continent, and nobody's country."
+  },
+  {
+   "answer": "North Island",
+   "aliases": [
+    "South Island",
+    "Te Ika-a-Māui",
+    "Te Waipounamu",
+    "Stewart Island",
+    "Rakiura",
+    "Waiheke Island",
+    "Waiheke",
+    "Great Barrier Island",
+    "Chatham Islands",
+    "Rangitoto",
+    "Rangitoto Island",
+    "Kapiti Island",
+    "White Island",
+    "Whakaari",
+    "Auckland Islands",
+    "Campbell Island",
+    "Kermadec Islands"
+   ],
+   "reason": "Part of New Zealand, not a country of its own."
+  },
+  {
+   "answer": "Luzon",
+   "aliases": [
+    "Mindanao",
+    "Visayas",
+    "Palawan",
+    "Boracay",
+    "Bohol",
+    "Mindoro",
+    "Leyte"
+   ],
+   "reason": "An island of the Philippines, not a country of its own."
+  },
+  {
+   "answer": "Viti Levu",
+   "aliases": [
+    "Vanua Levu",
+    "Taveuni",
+    "Upolu",
+    "Savai'i",
+    "Tongatapu",
+    "Efate",
+    "Espiritu Santo",
+    "Guadalcanal",
+    "Rarotonga",
+    "Aitutaki",
+    "Gozo",
+    "Tarawa",
+    "Funafuti",
+    "Majuro",
+    "Babeldaob",
+    "Mahé",
+    "Grande Comore",
+    "New Britain",
+    "New Ireland"
+   ],
+   "reason": "One island of an island country. Name the country."
+  },
+  {
+   "answer": "British Isles",
+   "reason": "Home to two island countries, the United Kingdom and Ireland. Name one."
   }
  ],
  "decoys": [

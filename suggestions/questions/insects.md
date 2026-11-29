@@ -6,19 +6,19 @@ Rules: Any insect, living or extinct, as a group or a single species, young ones
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (747 answers)
+## Accepted now (757 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (13)
 
 - Ant — Ants | Flying ant | Worker ant | Queen ant
-- Bee — Bees
+- Bee — Bees | Native bee | Native bees | Australian native bee
 - Butterfly — Butterflies | Lepidoptera | Rhopalocera
 - Beetle — Beetles | Beatle | Coleoptera
 - Fly — Flies | Diptera
 - Wasp — Hymenoptera
-- Mosquito — Mosquitoes | Mozzie | Skeeter | Mossie
+- Mosquito — Mosquitoes | Mozzie | Skeeter | Mossie | Mozzy | Mozzi
 - Ladybird — Ladybug | Lady beetle | Ladybird beetle
 - Grasshopper — Chapulines | Chapulin | Orthoptera
 - Moth — Moths
@@ -56,7 +56,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Stag Beetle — Giant stag beetle | Lucanus cervus
 - Dung Beetle — Dung roller
 - Bed Bug — Cimex lectularius | Cimex
-- Monarch Butterfly — Monarch | Wanderer | Danaus plexippus
+- Monarch Butterfly — Monarch | Wanderer | Danaus plexippus | Wanderer butterfly
 - Red Admiral — Vanessa atalanta
 - Fire Ant — Red imported fire ant | Solenopsis
 - Maggot — Maggots
@@ -68,7 +68,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Water Boatman — Water boatmen
 - Pond Skater — Water strider | Jesus bug
-- Cabbage White — Large white | Small white | Cabbage butterfly | White butterfly | Pieris brassicae
+- Cabbage White — Large white | Small white | Cabbage butterfly | White butterfly | Pieris brassicae | Cabbage white butterfly
 - Peacock Butterfly — Peacock
 - Painted Lady — Vanessa cardui
 - Swallowtail — Swallowtail butterfly
@@ -130,7 +130,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Velvet Ant — Cow killer
 - Mud Dauber — Mud wasp
 - Ichneumon — Ichneumon wasp | Ichneumon fly | Giant ichneumon
-- Sawfly
+- Sawfly — Spitfire | Spitfires | Spitfire grub | Sawfly larvae | Sawfly larva
 - Gall Wasp
 - Fig Wasp
 - Spotted Lanternfly — Lanternfly
@@ -148,7 +148,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Backswimmer
 - Head Louse — Head lice
 - Cat Flea
-- Booklouse — Booklice | Psocoptera
+- Booklouse — Booklice | Psocoptera | Psocid | Psocids
 - Thrips — Thunderfly | Thunderbug | Thysanoptera
 - Caddisfly — Caddis | Trichoptera
 - Stonefly — Plecoptera
@@ -184,9 +184,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fritillary — Fritillary butterfly
 - Skipper — Skipper butterfly
 - True Bug — Hemiptera
-- Witchetty Grub — Witchety grub | Witjuti grub | Bardi grub
+- Witchetty Grub — Witchety grub | Witjuti grub | Bardi grub | Witchetty
 
-### Tier 4: obscure (218)
+### Tier 4: obscure (222)
 
 - Oriental Cockroach
 - Jerusalem Cricket — Potato bug
@@ -198,7 +198,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - European Mantis — Mantis religiosa
 - Spongy Moth — Lymantria dispar
 - Codling Moth
-- Bogong Moth
+- Bogong Moth — Bogong
 - Purple Emperor
 - Speckled Wood
 - Gatekeeper — Hedge brown
@@ -250,7 +250,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Soldier Beetle
 - Sexton Beetle — Burying beetle
 - Carrion Beetle
-- Darkling Beetle — Stink beetle | Pinacate beetle
+- Darkling Beetle — Stink beetle | Pinacate beetle | Mealworm beetle
 - Flour Beetle
 - Furniture Beetle
 - Jewel Beetle
@@ -275,7 +275,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cardinal Beetle
 - Mining Bee
 - Sweat Bee
-- Stingless Bee
+- Stingless Bee — Sugarbag bee | Australian stingless bee
 - Orchid Bee
 - Cuckoo Bee
 - Spider Wasp
@@ -286,13 +286,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cicada Killer
 - Wood Wasp — Horntail | Giant woodwasp
 - Parasitic Wasp — Parasitoid wasp
-- German Wasp
+- German Wasp — European wasp
 - Common Wasp
 - Pharaoh Ant
 - Argentine Ant
 - Driver Ant — Siafu
 - Trap-jaw Ant
-- Jack Jumper — Jack jumper ant
+- Jack Jumper — Jack jumper ant | Jumping jack | Jumping jack ant | Hopper ant
 - Bulldog Ant — Bull ant
 - Harvester Ant
 - Squash Bug
@@ -353,7 +353,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Armyworm — Fall armyworm
 - Cutworm
 - Bollworm — Cotton bollworm | Corn earworm | Helicoverpa
-- Bagworm — Bagworm moth
+- Bagworm — Bagworm moth | Case moth | Case moths
 - Tent Caterpillar
 - Leaf Miner
 - Palm Weevil — Red palm weevil | Sago grub | Sago worm | Rhynchophorus
@@ -401,13 +401,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Common Blue Damselfly
 - Wheel Bug
 - Brown Marmorated Stink Bug — Marmorated stink bug
-- Green Grocer
+- Green Grocer — Greengrocer cicada
 - Rocky Mountain Locust
 - Field Grasshopper
 - Tree Cricket — Snowy tree cricket | Thermometer cricket | Oecanthus
 - Indian Stick Insect — Laboratory stick insect | Carausius morosus
+- Queensland Fruit Fly — Q-fly | Bactrocera tryoni
+- Tree Weta — Wellington tree weta
+- Cave Weta
+- New Zealand Glow-worm — NZ glow-worm | Arachnocampa | Arachnocampa luminosa | Titiwai | Waitomo glow-worm
 
-### Tier 5: expert (359)
+### Tier 5: expert (365)
 
 - Buckeye — Common buckeye
 - Question Mark
@@ -424,7 +428,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Southern Birdwing
 - Kaiser-i-Hind
 - Indian Leafwing — Oakleaf butterfly | Dead leaf butterfly | Orange oakleaf | Kallima
-- Ulysses Butterfly — Blue emperor | Ulysses | Ulysses swallowtail | Papilio ulysses
+- Ulysses Butterfly — Blue emperor | Ulysses | Ulysses swallowtail | Papilio ulysses | Blue Mountain butterfly | Blue Mountain swallowtail
 - Cairns Birdwing
 - Duke of Burgundy
 - Silver-washed Fritillary
@@ -710,13 +714,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cottony Cushion Scale
 - Dog-day Cicada — Annual cicada
 - Yellow Monday
-- Black Prince
+- Black Prince — Black Prince cicada
 - Cherry Nose
 - Floury Baker
 - Double Drummer
 - Brown Locust
 - Red Locust
-- Australian Plague Locust
+- Australian Plague Locust — Plague locust
 - Spur-throated Locust
 - Bombay Locust
 - Common Green Grasshopper
@@ -768,10 +772,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Drywood Termite
 - Subterranean Termite
 - Giant Northern Termite — Mastotermes
+- Razor Grinder — Razor grinder cicada
+- Green-head Ant — Metallic pony ant | Rhytidoponera metallica
+- Bag-shelter Moth — Bag moth | Ochrogaster lunifer
+- Cup Moth — Cup moths | Chinese junk caterpillar | Mottled cup moth | Doratifera
+- Grapevine Moth — Phalaenoides glycinae
+- Bush Cockroach — Ellipsidion | Ellipsidion australe
 
 ### Tier 6: rare jackpots (3)
 
-- Lord Howe Island Stick Insect — Lord Howe stick insect | Tree lobster | Dryococelus australis | Lord Howe Island phasmid | Dryococelus
+- Lord Howe Island Stick Insect — Lord Howe stick insect | Tree lobster | Dryococelus australis | Lord Howe Island phasmid | Dryococelus | Land lobster
 - Heel-walker — Gladiator | Mantophasmatodea | Mantophasmid
 - Diabolical Ironclad Beetle — Ironclad beetle | Phloeodes diabolicus
 
@@ -781,9 +791,9 @@ These are refused with the reason shown. If one of them is in fact a right answe
 
 - Insect | Insects — "That's the question. Name one."
 - Creepy-crawly | Minibeast | Critter — "A word for any small creature, not just insects. Name one."
-- Spider | Spiders | Tarantula | Black widow | Wolf spider | Money spider | Cellar spider | Daddy longlegs spider | Spiderling | Whip spider | Amblypygid | Book scorpion | Whip scorpion | Vinegaroon | Pseudoscorpion | Camel spider | Solifuge | Sun spider — "An arachnid, with eight legs. Insects have six."
+- Spider | Spiders | Tarantula | Black widow | Wolf spider | Money spider | Cellar spider | Daddy longlegs spider | Spiderling | Whip spider | Amblypygid | Book scorpion | Whip scorpion | Vinegaroon | Pseudoscorpion | Camel spider | Solifuge | Sun spider | Huntsman | Huntsman spider | Huntsmen | Redback | Redback spider | Funnel-web | Funnel-web spider | Sydney funnel-web | White-tail spider | White-tailed spider | Trapdoor spider | Peacock spider | Golden orb weaver | Orb weaver | St Andrew's Cross spider | Mouse spider | Jumping spider | Katipō — "An arachnid, with eight legs. Insects have six."
 - Scorpion | Scorpions — "An arachnid, with eight legs and a sting in its tail."
-- Tick | Ticks | Deer tick | Dog tick — "An arachnid, related to spiders. Count its legs: eight."
+- Tick | Ticks | Deer tick | Dog tick | Paralysis tick | Scrub tick | Bush tick | Cattle tick — "An arachnid, related to spiders. Count its legs: eight."
 - Mites | Dust mite | Spider mite | Red spider mite | Chigger | Harvest mite | Varroa mite — "An arachnid, a tiny cousin of the ticks."
 - Harvestman | Harvestmen | Harvest spider — "An arachnid, neither spider nor insect."
 - Centipede | Centipedes | Garden centipede | House centipede | Pauropod | Symphylan — "A myriapod, with far too many legs to be an insect."

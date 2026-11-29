@@ -6,14 +6,14 @@ Rules: Any character from the films, TV series, games, books and comics, includi
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (843 answers)
+## Accepted now (848 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (15)
 
 - Luke Skywalker — Luke | Master Luke | Red Five | Skywalker
-- Darth Vader — Vader | Lord Vader | Anakin Skywalker | Anakin | Ani | Darth Vadar | Annie
+- Darth Vader — Vader | Lord Vader | Anakin Skywalker | Anakin | Ani | Darth Vadar | Annie | Anikan | Anakan | Anikin | Anikan Skywalker | Anakan Skywalker
 - Princess Leia — Leia | Leia Organa | Leia Organa Solo | General Leia | General Organa | Leia Skywalker | Princess Leia Organa | Senator Leia | Leah | Organa
 - Han Solo — Han | Solo | Hans Solo | Hans | Captain Solo
 - Chewbacca — Chewie | Chewy | Chewbaca
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Boba Fett — Boba | Fett
 - Jabba the Hutt — Jabba | Jaba | Jabba Desilijic Tiure
 - Darth Maul — Maul
-- Grogu — Baby Yoda | The Child | Din Grogu
+- Grogu — Baby Yoda | The Child | Din Grogu | Grogu Djarin | Grogoo
 - Kylo Ren — Kylo | Ben Solo | Supreme Leader Kylo Ren | Ren
 - R2-D2 — Artoo | Artoo-Detoo | R2
 - C-3PO — C-3P0 | Threepio | See-Threepio | 3PO
@@ -301,7 +301,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Paploo
 - Klaatu
 - Snap Wexley — Temmin Wexley | Snap | Wexley
-- Kaydel Ko Connix — Connix
+- Kaydel Ko Connix — Connix | Lieutenant Connix
 - Lieutenant Mitaka — Mitaka
 - Lyra Erso — Lyra
 - General Draven — Draven
@@ -422,7 +422,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Trace Martez — Trace | Martez
 - Rafa Martez — Rafa
 
-### Tier 5: expert (440)
+### Tier 5: expert (445)
 
 - Commander Bacara — Bacara
 - Commander Neyo — Neyo
@@ -864,6 +864,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Benthic Two Tubes — Two Tubes
 - Weeteef Cyu-Bee
 - Nubs
+- Cin Drallig
+- R2-Q5
+- Beilert Valance — Valance
+- Jessika Pava
+- Vober Dand
 
 ### Tier 6: rare jackpots (3)
 
@@ -871,7 +876,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Willrow Hood — Ice Cream Maker Guy
 - Snaggletooth — Zutton
 
-## Refused on purpose (30)
+## Refused on purpose (33)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -901,7 +906,10 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Tatooine | Hoth | Endor | Naboo | Coruscant | Dagobah | Alderaan | Mustafar | Kashyyyk | Jakku | Bespin | Kamino | Geonosis | Lothal | Scarif | Jedha | Exegol | Yavin | Yavin 4 | Mos Eisley | Cloud City | Utapau | Ferrix | Ahch-To | Crait | Dathomir — "A planet, not a character."
 - Mark Hamill | Harrison Ford | Carrie Fisher | George Lucas | Ewan McGregor | Hayden Christensen | Natalie Portman | Adam Driver | Daisy Ridley | John Boyega | Oscar Isaac | Pedro Pascal | James Earl Jones | Alec Guinness | Peter Mayhew | Anthony Daniels | Kenny Baker | Liam Neeson | Ian McDiarmid | Samuel L. Jackson | Christopher Lee | Billy Dee Williams | Diego Luna | Felicity Jones | Rosario Dawson | Temuera Morrison | Frank Oz | Ray Park | David Prowse | Jude Law | Amandla Stenberg | Andy Serkis | Domhnall Gleeson | Gwendoline Christie | Kelly Marie Tran | Lupita Nyong'o | Donald Glover | Alden Ehrenreich | Emilia Clarke | Peter Cushing | Ahmed Best | Jon Favreau | Dave Filoni | J. J. Abrams | Rian Johnson | John Williams — "A real person behind the films, not a character."
 - Spock | Mr. Spock | Captain Kirk | James T. Kirk | Jean-Luc Picard | Picard | Worf | Uhura | Scotty | Sulu | Chekov — "Star Trek, not Star Wars."
-- Dark Helmet | Lone Starr | Barf | President Skroob | Yogurt | Princess Vespa | Pizza the Hutt | Dot Matrix — "From Spaceballs, Mel Brooks's spoof, not Star Wars."
+- Dark Helmet | Lone Starr | Barf | President Skroob | Yogurt | Princess Vespa | Pizza the Hutt | Dot Matrix | Spaceballs — "From Spaceballs, Mel Brooks's spoof, not Star Wars."
 - Luke Starkiller — "Luke's surname in early drafts of the script. He became a Skywalker."
 - Mandalorians — "A whole people, not one character. Din Djarin is the one you're thinking of."
 - Mandalore — "A planet, and a title many Mandalorians have held. Name one of them."
+- Star Wars — "The whole saga, not one character."
+- Gandalf | Frodo Baggins | Gollum | Aragorn | Bilbo Baggins | Legolas — "Wrong saga: that's Middle-earth."
+- Rocket Raccoon | Baby Groot | Star-Lord — "Marvel, not Star Wars."

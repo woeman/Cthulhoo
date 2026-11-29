@@ -12,9 +12,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 1: what most people say (13)
 
-- Cinderella — Cendrillon | Aschenputtel | Cenerentola | Ashputtel | The Little Glass Slipper | The Cat Cinderella | La Cenicienta | Cinderella, or the Little Glass Slipper | The Glass Slipper | Aschenbrödel | Zolushka
+- Cinderella — Cendrillon | Aschenputtel | Cenerentola | Ashputtel | The Little Glass Slipper | The Cat Cinderella | La Cenicienta | Cinderella, or the Little Glass Slipper | The Glass Slipper | Aschenbrödel | Zolushka | Cinderella and the Glass Slipper
 - Snow White — Snow White and the Seven Dwarfs | Snow White and the Seven Dwarves | Schneewittchen | Little Snow-White | Blancanieves | Biancaneve
-- Little Red Riding Hood — Red Riding Hood | Little Red Cap | Rotkäppchen | Le Petit Chaperon Rouge | Caperucita Roja | Cappuccetto Rosso
+- Little Red Riding Hood — Red Riding Hood | Little Red Cap | Rotkäppchen | Le Petit Chaperon Rouge | Caperucita Roja | Cappuccetto Rosso | Little Red Riding Hood and the Wolf | Red Riding Hood and the Wolf
 - Hansel and Gretel — Hänsel und Gretel | Hansel | Gretel
 - Rapunzel
 - Sleeping Beauty — Little Briar Rose | Briar Rose | Brier Rose | Dornröschen | La Belle au bois dormant | The Sleeping Beauty in the Wood
@@ -34,10 +34,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Puss in Boots — The Master Cat | Le Maître chat | Le Chat botté | Der gestiefelte Kater
 - Three Billy Goats Gruff — Billy Goats Gruff | Three Billy Goats | Billy Goat Gruff
 - The Gingerbread Man — The Gingerbread Boy
-- Aladdin — Aladdin and the Wonderful Lamp | Aladdin and the Magic Lamp | Aladdin's Lamp
+- Aladdin — Aladdin and the Wonderful Lamp | Aladdin and the Magic Lamp | Aladdin's Lamp | Alladin | Alladdin | Aladin
 - The Snow Queen — Snedronningen
 - Thumbelina — Thumbelisa | Tommelise | Inchelina | Thumblina | Thumbalina | Little Tiny | Little Tiny, or Thumbelina
-- The Little Match Girl — The Little Match Seller | The Match Girl
+- The Little Match Girl — The Little Match Seller | The Match Girl | The Little Matchstick Girl
 - The Pied Piper of Hamelin — Pied Piper | The Ratcatcher of Hamelin
 - The Elves and the Shoemaker — The Shoemaker and the Elves | The Elves
 - Bluebeard — Barbe bleue | La Barbe bleue
@@ -60,7 +60,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - The Golden Goose — Die goldene Gans
 - The Brave Little Tailor — The Valiant Little Tailor | Seven at One Blow | The Gallant Tailor | Das tapfere Schneiderlein
-- Snow-White and Rose-Red — Schneeweißchen und Rosenrot
+- Snow-White and Rose-Red — Schneeweißchen und Rosenrot | Rose Red
 - The Goose Girl — Die Gänsemagd
 - The Fisherman and His Wife — Von dem Fischer un syner Fru
 - The Wolf and the Seven Little Kids — The Wolf and the Seven Young Goats | The Wolf and the Seven Kids | The Wolf and the Seven Goats | The Wolf and the Seven Young Kids | Der Wolf und die sieben jungen Geißlein
@@ -80,14 +80,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Babes in the Wood — The Children in the Wood
 - East of the Sun and West of the Moon — East o' the Sun and West o' the Moon
 - Vasilisa the Beautiful — Vasilisa the Fair | Vasilisa | Wassilissa the Beautiful | Vasilisa Prekrasnaya
-- The Frog Princess — The Frog Tsarevna | The Frog Queen | Tsarevna Lyagushka
+- The Frog Princess — The Frog Tsarevna | The Frog Queen | Tsarevna Lyagushka | Vasilisa the Wise
 - The Firebird — Ivan Tsarevich, the Firebird and the Grey Wolf | Tsarevich Ivan, the Firebird and the Grey Wolf | Prince Ivan, the Firebird and the Grey Wolf | The Tale of the Firebird
 - The Snow Maiden — Snegurochka
 - Baba Yaga
 - Masha and the Bear — Masha i Medved
 - Momotaro — Peach Boy
 - Urashima Taro — Urashima
-- The Tale of the Bamboo Cutter — Princess Kaguya | Kaguya-hime | The Tale of Princess Kaguya | Taketori Monogatari
+- The Tale of the Bamboo Cutter — Princess Kaguya | Kaguya-hime | The Tale of Princess Kaguya | Taketori Monogatari | Bamboo Cutter
 - King Thrushbeard — King Grisly-Beard | König Drosselbart
 - Iron John — Iron Hans | Eisenhans
 - The Water of Life — Das Wasser des Lebens
@@ -160,13 +160,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - The Fool of the World and the Flying Ship — The Flying Ship
 - The Little Humpbacked Horse — The Humpbacked Horse | Konyok-Gorbunok
 - The Tale of Tsar Saltan — Tsar Saltan
-- The Tale of the Fisherman and the Fish — The Fisherman and the Golden Fish | The Golden Fish
+- The Tale of the Fisherman and the Fish — The Fisherman and the Golden Fish | The Golden Fish | The Fisherman and the Fish
 - The Golden Cockerel — The Tale of the Golden Cockerel
 - Kolobok — The Bun | The Little Bun
 - The Twelve Months
 - Ivan the Fool — Ivan the Ninny
 - The Fisherman and the Jinni — The Fisherman and the Genie | The Fisherman and the Djinn
-- Hop-o'-My-Thumb — Le Petit Poucet | Little Thumb | Little Poucet
+- Hop-o'-My-Thumb — Le Petit Poucet | Little Thumb | Little Poucet | Little Thumbling
 - Donkeyskin — Peau d'Âne
 - Diamonds and Toads — The Fairies | Toads and Diamonds
 - The White Cat
@@ -176,7 +176,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - The Crane Wife — The Grateful Crane | Tsuru no Ongaeshi | Tsuru Nyobo
 - Kintaro — Golden Boy
 - The Tongue-Cut Sparrow — Shita-kiri Suzume
-- Ye Xian — Yeh-Shen
+- Ye Xian — Yeh-Shen | Chinese Cinderella
 - Lon Po Po
 - The Cowherd and the Weaver Girl — The Weaver Girl and the Cowherd | The Cowherd and the Weaver
 - The Butterfly Lovers — Liang Zhu | Liang Shanbo and Zhu Yingtai
@@ -663,13 +663,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - The Three Princes of Serendip — The Three Princes of Serendippo | Three Princes of Sarandib
 - The Buried Moon — The Dead Moon
 
-## Refused on purpose (38)
+## Refused on purpose (40)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - The Tortoise and the Hare | The Hare and the Tortoise | The Boy Who Cried Wolf | The Ant and the Grasshopper | The Fox and the Grapes | The Lion and the Mouse | The Town Mouse and the Country Mouse | The Goose That Laid the Golden Eggs | The North Wind and the Sun | The Crow and the Pitcher | The Wolf in Sheep's Clothing | The Fox and the Crow | The Dog and His Reflection | The Grasshopper and the Ant | The Ant and the Dove | The Mouse and the Lion | The Country Mouse and the Town Mouse | The City Mouse and the Country Mouse | Sour Grapes | The Thirsty Crow | The Fox and the Stork | The Frog and the Ox | The Dog in the Manger | The Milkmaid and Her Pail | The Fox and the Goat | The Wolf and the Crane | The Frogs Who Desired a King | Androcles and the Lion | The Wind and the Sun — "One of Aesop's fables, not a fairy tale."
 - Panchatantra | Jataka tales | Hitopadesha | The Monkey and the Crocodile | The Blue Jackal | The Lion and the Rabbit | The Talkative Tortoise | The Loyal Mongoose — "Indian fables, not fairy tales."
-- Humpty Dumpty | Old Mother Hubbard | Little Bo Peep | Jack and Jill | Little Miss Muffet | Three Blind Mice | Old King Cole | Simple Simon | Little Boy Blue | Hey Diddle Diddle | Baa Baa Black Sheep | Mary Had a Little Lamb | The Grand Old Duke of York | Hickory Dickory Dock | Little Jack Horner | Georgie Porgie | The Old Woman Who Lived in a Shoe | There Was an Old Woman Who Lived in a Shoe | Twinkle Twinkle Little Star | Ring a Ring o' Roses | Ring Around the Rosie | Sing a Song of Sixpence | Who Killed Cock Robin | The House That Jack Built | Wee Willie Winkie | Jack Sprat | Mary Mary Quite Contrary | Pop Goes the Weasel | London Bridge Is Falling Down | Incy Wincy Spider | Itsy Bitsy Spider | Rock-a-bye Baby | Oranges and Lemons | Polly Put the Kettle On | The Muffin Man | Doctor Foster | Solomon Grundy | Peter Piper | Goosey Goosey Gander | Ding Dong Bell | Tom Tom the Piper's Son | Little Tommy Tucker — "A nursery rhyme, not a fairy tale."
+- Humpty Dumpty | Old Mother Hubbard | Little Bo Peep | Jack and Jill | Little Miss Muffet | Three Blind Mice | Old King Cole | Simple Simon | Little Boy Blue | Hey Diddle Diddle | Baa Baa Black Sheep | Mary Had a Little Lamb | The Grand Old Duke of York | Hickory Dickory Dock | Little Jack Horner | Georgie Porgie | The Old Woman Who Lived in a Shoe | There Was an Old Woman Who Lived in a Shoe | Twinkle Twinkle Little Star | Ring a Ring o' Roses | Ring Around the Rosie | Sing a Song of Sixpence | Who Killed Cock Robin | The House That Jack Built | Wee Willie Winkie | Jack Sprat | Mary Mary Quite Contrary | Pop Goes the Weasel | London Bridge Is Falling Down | Incy Wincy Spider | Itsy Bitsy Spider | Rock-a-bye Baby | Oranges and Lemons | Polly Put the Kettle On | The Muffin Man | Doctor Foster | Solomon Grundy | Peter Piper | Goosey Goosey Gander | Ding Dong Bell | Tom Tom the Piper's Son | Little Tommy Tucker | Three Little Kittens — "A nursery rhyme, not a fairy tale."
 - Mother Goose | Tales of Mother Goose | Mother Goose Tales — "Perrault's tales went out under her name, but which tale?"
 - Arabian Nights | One Thousand and One Nights | 1001 Nights | Thousand and One Nights | Grimms' Fairy Tales | Brothers Grimm | Grimm | Hans Christian Andersen | Andersen | Charles Perrault | Perrault | Andrew Lang | The Blue Fairy Book | Kinder- und Hausmärchen | Children's and Household Tales | Scheherazade | Shahrazad | Pentamerone | Il Pentamerone | Giambattista Basile | Basile | Madame d'Aulnoy | d'Aulnoy | Joseph Jacobs | English Fairy Tales | Alexander Afanasyev | Afanasyev | Russian Fairy Tales | Asbjornsen and Moe | Norwegian Folktales | Italo Calvino | Italian Folktales | Oscar Wilde | Wilhelm Hauff | Ludwig Bechstein | Rudyard Kipling | Kipling | Just So Stories | The Red Fairy Book | The Green Fairy Book | The Yellow Fairy Book | Thakurmar Jhuli | Kathasaritsagara | Lang's Fairy Books — "The whole collection, or its teller. Which tale?"
 - Pinocchio | The Adventures of Pinocchio — "A novel, first serialised in an Italian children's magazine."
@@ -691,17 +691,19 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - The Call of Cthulhu | Cthulhu — "A horror story by H. P. Lovecraft, not a fairy tale."
 - Narnia | The Lion, the Witch and the Wardrobe | The Chronicles of Narnia — "Novels by C. S. Lewis."
 - The Canterville Ghost — "A comic ghost story by Oscar Wilde, not one of his fairy tales."
-- The Gruffalo | The Very Hungry Caterpillar | Where the Wild Things Are | The Paper Bag Princess | The Tiger Who Came to Tea | Room on the Broom | The Snail and the Whale | Stick Man | The Cat in the Hat | Green Eggs and Ham | The Stinky Cheese Man — "A picture book, not a fairy tale."
+- The Gruffalo | The Very Hungry Caterpillar | Where the Wild Things Are | The Paper Bag Princess | The Tiger Who Came to Tea | Room on the Broom | The Snail and the Whale | Stick Man | The Cat in the Hat | Green Eggs and Ham | The Stinky Cheese Man | Possum Magic | Where Is the Green Sheep? | Wombat Stew | Edward the Emu | Diary of a Wombat | Pig the Pug | The Very Cranky Bear | Hairy Maclary | Hairy Maclary from Donaldson's Dairy | Peter Rabbit | The Tale of Peter Rabbit | The Little Engine That Could | Snugglepot and Cuddlepie | Blinky Bill — "A picture book, not a fairy tale."
 - The Legend of Sleepy Hollow | Sleepy Hollow | The Headless Horseman — "A ghost story by Washington Irving, not a fairy tale."
 - King Arthur | Merlin | Camelot | Excalibur | The Sword in the Stone | Lancelot | Guinevere | The Holy Grail | Sir Gawain and the Green Knight | The Green Knight | Knights of the Round Table — "From the legends of King Arthur, which don't count here."
 - Beowulf | Gilgamesh | The Epic of Gilgamesh | The Kalevala | The Nibelungenlied | The Song of Roland — "An epic poem, not a fairy tale."
 - A Little Princess | The Secret Garden | Sara Crewe — "A novel by Frances Hodgson Burnett."
 - Swan Lake | The Swan Princess — "A ballet and the films made from it, not a fairy tale, though it borrows from them."
-- The Princess Bride | Stardust | Coraline | The NeverEnding Story | Howl's Moving Castle | Ella Enchanted | The Princess and the Goblin | At the Back of the North Wind | The Wind in the Willows | The Wonderful Adventures of Nils — "A novel, not a fairy tale."
-- Spirited Away | Labyrinth | Pan's Labyrinth | Ever After | Mirror Mirror | Snow White and the Huntsman | Three Hazelnuts for Cinderella | Three Wishes for Cinderella — "A film, not a fairy tale."
+- The Princess Bride | Stardust | Coraline | The NeverEnding Story | Howl's Moving Castle | Ella Enchanted | The Princess and the Goblin | At the Back of the North Wind | The Wind in the Willows | The Wonderful Adventures of Nils | The Magic Pudding | Winnie-the-Pooh | Seven Little Australians | Dot and the Kangaroo | The Muddle-Headed Wombat — "A novel, not a fairy tale."
+- Spirited Away | Labyrinth | Pan's Labyrinth | Ever After | Mirror Mirror | Snow White and the Huntsman | Three Hazelnuts for Cinderella | Three Wishes for Cinderella | Princess Mononoke — "A film, not a fairy tale."
 - Wicked | Wicked: For Good — "A novel, a musical and two films spun from Oz, not a fairy tale."
 - Struwwelpeter | Shockheaded Peter | Slovenly Peter | Max and Moritz — "Cautionary tales in verse, not fairy tales."
 - Romulus and Remus | Pyramus and Thisbe — "A Roman myth, not a fairy tale."
 - Thor | Odin | Loki | Ragnarok | Norse Myths | Norse Mythology | Sigurd | Fafnir — "A Norse myth, not a fairy tale."
 - Santa Claus | Father Christmas | Tooth Fairy | Easter Bunny | Bogeyman | Boogeyman — "A figure of folklore, not a tale."
 - La Fontaine | Jean de La Fontaine | Ivan Krylov | Krylov | Aesop | Aesop's Fables — "Fables, and the writers who told them, don't count here."
+- Fairy tale | Fairy story | Folk tale | Once upon a time | Happily ever after — "Which one? The deep wants a title."
+- Poisoned apple | Magic mirror | Gingerbread house | Pumpkin carriage | Magic beans — "A thing from a tale, not the tale itself. Which tale?"
