@@ -5,7 +5,7 @@ rules: Any way of paying for goods or services, by method or by a common payment
 section: Banking
 ---
 1 Cash | Notes | Coins | Money | Physical cash
-1 Card | Credit card | Debit card | Bank card | Plastic
+1 Card | Credit card | Debit card | Bank card | Plastic | Debit | Credit
 1 EFTPOS | Eftpos card
 1 Tap | Tap and go | Contactless | PayWave | PayPass | Tap to pay
 1 Apple Pay | Phone | Mobile phone | Pay with phone

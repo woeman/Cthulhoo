@@ -34,7 +34,7 @@
    "group": "Business",
    "file": "ethics.json",
    "prompts": 50,
-   "answers": 3922
+   "answers": 3923
   },
   {
    "id": "anatomy",
@@ -46,7 +46,7 @@
    "asOf": "2026-11-28",
    "file": "anatomy.json",
    "prompts": 50,
-   "answers": 4813
+   "answers": 4814
   },
   {
    "id": "chemistry",
