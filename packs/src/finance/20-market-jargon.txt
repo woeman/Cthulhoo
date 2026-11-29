@@ -1,0 +1,83 @@
+id: finance-market-jargon
+text: Name a word or phrase from share-market jargon.
+flavor: On the trading floor beneath the sea the opening bell rings. No one alive has heard it ring for the close.
+rules: Any term traders and investors use about shares and markets: types of stock, orders, moves, people or strategies. Names of particular exchanges, indices or companies are other questions.
+section: Markets
+---
+1 Bull market | Bull | Bullish | Bulls
+1 Bear market | Bear | Bearish | Bears
+1 Dividend | Dividends | Div | Divvy | Dividend yield
+1 IPO | Initial public offering | Float | Floating | Listing | Going public | Public offering | Initial Public Offering | Floated | Delisting | Delisted | Delist | Listed
+1 Shares | Share | Stock | Stocks | Equity | Equities | Shareholder | Stockholder | Securities | Security | Scrip | Stoks
+1 Crash | Stock market crash | Market crash | Meltdown | Black Monday | Black Tuesday
+1 Portfolio | Stock portfolio | Share portfolio
+1 Blue chip | Blue-chip | Blue chips | Blue chip stocks | Blue-chip stocks
+2 Short selling | Shorting | Short | Going short | Short seller | Short sell | Short position | Naked short selling | Short squeeze
+2 Going long | Long | Long position | Buy and hold | Buy-and-hold
+2 Penny stock | Penny stocks | Penny shares | Small cap | Small caps | Micro cap | Microcap | Mid cap | Large cap | Mega cap | Market cap | Market capitalisation | Market capitalization
+2 Broker | Stockbroker | Brokers | Brokerage | Stock broker | Trader
+2 Correction | Market correction | Pullback | Dip | Buy the dip | Buying the dip | BTFD
+2 Rally | Bounce | Relief rally | Santa rally | Santa Claus rally | Surge | Rebound | Recovery | Melt-up | Melt up | Moon | Mooning
+2 Bubble | Speculative bubble | Mania | Froth | Irrational exuberance
+2 Volatility | Volatile | VIX | Fear index | Fear gauge | Choppy | Whipsaw | Whipsawed | Sideways | Sideways market | Range bound | Range-bound | Trading range
+2 Bid | Ask | Bid-ask spread | Offer | Spread | Bid price | Ask price | Asking price | Bid and ask
+2 Market order | Limit order | Stop loss | Stop-loss | Stop order | Stop-loss order | Trailing stop | Order
+2 Liquidity | Liquid | Illiquid | Volume | Turnover
+2 Hedge | Hedging | Hedge fund | Hedged
+2 Diversification | Diversify | Diversified | Don't put all your eggs in one basket
+2 Capital gain | Capital gains | Capital loss | Profit | Return | Returns | Yield | Gains | Losses
+2 Insider trading | Insider dealing | Insider | Inside information
+2 Growth stock | Growth stocks | Value stock | Value stocks | Value investing | Growth investing | Income stock | Defensive stock | Cyclical stock | Defensive | Cyclical
+2 Meme stock | Meme stocks | Stonks | To the moon | Diamond hands | Paper hands | HODL | Hodl | Apes | YOLO | Tendies | WallStreetBets :: The language of the 2021 GameStop squeeze, when an online crowd forced short sellers to buy back shares at many times the price.
+2 Index fund | Index funds | ETF | ETFs | Exchange traded fund | Exchange-traded fund | Passive investing | Tracker fund
+2 Market maker | Market makers | Specialist | Jobber
+2 Ticker | Ticker symbol | Stock ticker | Ticker tape | Stock code | Ticker code
+2 Options | Option | Call | Put | Call option | Put option | Futures | Derivatives | Strike price | Expiry | Options expiry | Expiry day | Expiration
+2 Margin | Margin call | Margin loan | Leverage | Gearing | Geared | Leveraged | Buying on margin
+2 Earnings | Earnings season | Profit season | Reporting season | Earnings report | EPS | Earnings per share | Profit warning | Guidance | Earnings call
+2 P/E ratio | PE ratio | Price to earnings | Price-earnings ratio | P/E | PE | Multiple
+2 Stock split | Share split | Split | Reverse split | Consolidation
+2 Buyback | Share buyback | Stock buyback | Buy-back | Share buy-back
+2 Takeover | Takeover bid | Hostile takeover | Merger | Acquisition | M&A | Mergers and acquisitions | Leveraged buyout | LBO
+2 Capital raising | Placement | Rights issue | Share purchase plan | SPP | Secondary offering | Dilution | Diluted
+2 All-time high | All time high | ATH | Record high | 52-week high | 52 week high | 52-week low | New high
+2 Wall Street | The Street | Main Street | Big Board
+2 Sell-off | Selloff | Sell off | Rout | Plunge | Slump | Tank | Tanking | Bloodbath | Red day
+2 Green day | In the green | In the red
+2 Open | Close | Opening bell | Closing bell | Pre-market | After hours | After-hours trading | Market open | Market close | Trading day | Trading halt | Halt | Circuit breaker
+2 Bull run | Bull trap | Bear trap | Bear raid | Bear hug | Dead cat bounce
+2 Unicorn | Unicorns | Decacorn
+2 FOMO | Fear of missing out | Panic selling | Panic buying | Capitulation | Herd mentality | Fear and greed
+2 Pump and dump | Pump-and-dump | Ramping | Ramp | Ponzi | Ponzi scheme | Market manipulation | Wash trading | Spoofing | Pumping | Dumping | Rug pull | Rugpull
+2 Retail investor | Retail investors | Mum and dad investors | Mom and pop investors | Institutional investor | Institutional investors | Smart money | Dumb money | Whale | Whales
+2 Day trading | Day trader | Day traders | Swing trading | Scalping | Momentum trading | Algorithmic trading | Algo trading | High-frequency trading | HFT | Quant | Quants
+2 Bonds | Bond | Fixed income | Yield curve | Inverted yield curve | Treasuries
+3 Ex-dividend | Ex dividend | Ex-date | Record date | Franking credits | Franked dividend | Fully franked
+3 Dollar-cost averaging | Dollar cost averaging | DCA | Averaging down | Averaging in
+3 Arbitrage | Arb | Arbitrageur
+3 Blue sky | Blue-sky | Spec stock | Speculative stock | Spec | Punt | Punter
+3 Dog | Dogs of the Dow | Lemon | Dud | Bag holder | Bagholder | Left holding the bag | Falling knife | Catching a falling knife | Value trap
+3 Ten-bagger | Tenbagger | Multi-bagger | Multibagger | Moonshot | Rocket :: Peter Lynch's word for a stock that rises to ten times what you paid.
+3 Window dressing | Painting the tape | Front running | Churning | Bucket shop
+3 Black swan | Black swan event | Fat tail | Tail risk
+3 Sell in May and go away | Sell in May | January effect | Monday effect | Halloween indicator | Witching hour | Triple witching | Quadruple witching
+3 Golden cross | Death cross | Head and shoulders | Double top | Double bottom | Resistance | Support | Candlestick | Moving average | Technical analysis | Charting | Chartist | Fundamental analysis | Breakout | Gap up | Gap down | Gap | Overbought | Oversold | RSI | Relative strength index | MACD | Bollinger bands
+3 Activist investor | Activist | Corporate raider | Greenmail | Poison pill | White knight | Black knight | Golden parachute | Shark repellent | Pac-Man defence | Crown jewel defence
+3 Lock-up period | Lockup | Lock-up | Escrow | Quiet period | Roadshow | Book build | Bookbuild | Bookrunner | Underwriter | Grey market | Stag | Stagging
+3 Free float | Float adjusted | Closely held | Substantial holder | Cornerstone investor
+3 Ticker tape parade | Tape | Reading the tape
+3 Animal spirits | Mr Market | Greater fool | Greater fool theory | Wall of worry | Climbing a wall of worry
+3 Beta | Alpha | Sharpe ratio | Drawdown | Max drawdown
+3 Fallen angel | Junk bond | High yield | Investment grade | Rating downgrade | Downgrade | Upgrade | Outperform | Underperform | Overweight | Underweight | Buy rating | Sell rating | Hold rating | Price target
+3 Window | Trading window | Blackout period | Continuous disclosure | Price sensitive | Announcement
+3 Smallies | Mid-caps | Chips | Miners | Lithium stocks | Tech stocks | Bank stocks | Big four | FAANG | Magnificent Seven | Mag 7 | Nifty Fifty
+3 Yield trap | Dividend trap | Dividend reinvestment plan | DRP | DRIP
+3 Squeeze | Gamma squeeze | Short interest | Cover | Short covering
+3 Dark pool | Dark pools | Dark liquidity
+4 Hindenburg Omen | Hemline index | Super Bowl indicator | Lipstick index | Skyscraper index :: Folk market omens: skirts, football and the world's tallest buildings have all been read as signs of a coming crash.
+4 Stub | Stub quote | Fat finger | Fat-finger error | Flash crash
+4 Cat bond | Catastrophe bond
+5 Kerb market | Curb market | Kerbside | Curb exchange :: New York brokers once traded on the street outside, signalling to clerks at office windows. The Curb moved indoors in 1921 and became the American Stock Exchange.
+6 Buttonwood Agreement | Buttonwood tree | Buttonwood :: In 1792, 24 brokers signed an agreement under a buttonwood tree on Wall Street. It is the founding story of the New York Stock Exchange.
+2 Priced in | Buy low, sell high | Buy low sell high | Time in the market | Time in the market beats timing the market | Buy the rumour, sell the news | Buy the rumor sell the news | The trend is your friend | Never catch a falling knife
+x Nasdaq | ASX | NYSE | Dow Jones | S&P 500 :: That's an exchange or an index, which are other questions. Name a piece of jargon.

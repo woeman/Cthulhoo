@@ -1,0 +1,62 @@
+id: economics-economy-states
+text: Name a word or phrase used to describe how an economy is doing.
+flavor: The forecast never changes down here. Pressure: crushing. Outlook: dark. Recovery: not expected.
+rules: Any term for a state, stage or turn of an economy or the business cycle, good or bad, formal or everyday.
+section: Macroeconomics
+---
+1 Recession | Recessions | Technical recession | Economic recession
+1 Boom | Economic boom | Booming | Boom times | Mining boom | Resources boom | Housing boom | Baby boom
+1 Depression | Great Depression | Economic depression | Depressed
+1 Inflation | Inflationary | High inflation | Rising prices | Price rises
+1 Growth | Economic growth | Growing | Expansion | Expanding | Expansionary | Economic expansion | Groth
+2 Bust | Boom and bust | Boom-bust | Boom bust cycle
+2 Recovery | Recovering | Economic recovery | Rebound | Bounce back | Bouncing back | V-shaped recovery | U-shaped recovery | W-shaped recovery | K-shaped recovery | L-shaped recovery
+2 Stagflation
+2 Deflation | Deflationary | Falling prices
+2 Hyperinflation | Runaway inflation
+2 Slump | Slowdown | Downturn | Economic downturn | Slowing | Slowing down | Sluggish | Weak | Weakening | Softening | Soft | Fragile | Struggling | Cooling | Cooling down | Cooling off | Faltering | Ailing | Sick | In trouble | Tough times | Hard times
+2 Contraction | Contracting | Shrinking | Negative growth | Contractionary
+2 Upturn | Upswing | Pickup | Picking up | Strengthening | Improving | Strong | Robust | Healthy | Buoyant | Thriving | Prosperity | Prosperous | Affluent | Flourishing | Humming | Firing on all cylinders
+2 Crash | Collapse | Meltdown | Crisis | Economic crisis | Financial crisis | Market crash | Freefall
+2 Stagnation | Stagnant | Flat | Flatlining | Stalled | Standstill | Secular stagnation
+2 Bubble | Asset bubble | Housing bubble | Speculative bubble | Frothy | Froth | Bubble burst | Bursting bubble | Burst bubble
+2 Peak | Trough | Top of the cycle | Bottom of the cycle | Business cycle | Economic cycle | Trade cycle
+2 Full employment | Unemployment | High unemployment | Low unemployment | Mass unemployment
+2 Cost of living crisis | Cost of living | Cost-of-living crisis
+2 Soft landing | Hard landing | Crash landing
+2 Overheating | Overheated | Running hot | Red hot | Heating up | Hot
+3 Double-dip recession | Double dip | Double-dip | Double dip recession
+3 Disinflation | Falling inflation
+3 Reflation | Reflationary
+3 Goldilocks economy | Goldilocks | Goldilocks zone :: Not too hot, not too cold: an economy growing steadily with low inflation, named for the girl and the three bowls of porridge.
+3 Per capita recession | Per-capita recession | Recession per person
+3 Jobless recovery | Jobless growth
+3 Rolling recession
+3 Lost decade | Lost decades | Japanese stagnation
+3 Bull market | Bear market | Bullish | Bearish
+3 Credit crunch | Liquidity crisis | Liquidity trap | Credit squeeze
+3 Austerity | Belt-tightening | Tightening | Easing
+3 Two-speed economy | Two speed economy | Patchwork economy | Multi-speed economy
+3 Boomtime | Golden age | Long boom | Postwar boom | Post-war boom | Roaring Twenties | Miracle | Economic miracle | Wirtschaftswunder | Tiger economy | Celtic Tiger | Asian Tigers
+3 Panic | Bank run | Run on the banks | Bank panic
+3 Correction | Market correction
+3 Capacity constraints | Spare capacity | Output gap | Slack | Tight labour market | Labour shortage | Labour shortages | Skills shortage | Skills shortages | Worker shortage
+3 Biflation | Shrinkflation | Greedflation | Skimpflation
+3 Dead cat bounce
+3 Productivity slump | Productivity growth | Productivity
+4 Sclerosis | Eurosclerosis
+4 Dutch disease :: Named for the Netherlands after it found North Sea gas in 1959: a boom in one export lifts the currency and starves every other industry.
+4 Stagflationary | Slumpflation
+4 Balance sheet recession
+4 Great Moderation :: The calm from the mid-1980s to 2007, when growth and inflation in rich countries swung far less than before. It ended rather abruptly.
+4 Recession we had to have | The recession we had to have :: Paul Keating's phrase as Treasurer in November 1990, for the slump of 1990 to 1991.
+4 Banana republic :: Keating again, warning in 1986 that Australia could become one if its debt and deficits kept growing.
+5 Kondratiev wave | Kondratieff wave | Long wave | K-wave | Supercycle | Commodity supercycle
+5 Juglar cycle | Kitchin cycle | Kuznets swing | Kuznets cycle
+6 Great Stagnation | Great Recession | GFC | Global financial crisis | Global Financial Crisis | The GFC :: The deepest slump in rich countries since the 1930s, from late 2007 to mid-2009. Australia, alone among them, dodged a technical recession.
+2 Stable | Steady | Steady growth | Stability | Resilient | Resilience | Moderate growth | Balanced
+2 Volatile | Uncertain | Uncertainty | Volatility | Shaky | Rocky | Turbulent | Turbulence | Unstable | Instability
+3 Poverty | Hardship | Destitution | Austerity times
+3 Bankrupt | Insolvent | Broke | Default | Sovereign default | Debt crisis | Sovereign debt crisis
+x Economy | Economics | GDP | The economy :: Name how it is doing, not the thing itself.
+- Good | Bad | Fine | OK | Okay

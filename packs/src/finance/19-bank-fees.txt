@@ -1,0 +1,60 @@
+id: finance-bank-fees
+text: Name a fee or charge a bank or lender might make.
+flavor: The interest compounds in the dark. It always has, since long before the first bank was built over the trench.
+rules: Any fee, charge, penalty or interest a bank, card provider or lender may charge a customer, now or in the past.
+section: Personal finance
+---
+1 Interest | Interest charges | Interest rate | Loan interest | Credit card interest | Mortgage interest | Interest on loans | Compound interest | Interest on credit cards
+1 ATM fee | ATM fees | ATM withdrawal fee | Cash machine fee | Foreign ATM fee | Withdrawal fee | ATM charge | Non-bank ATM fee
+1 Account keeping fee | Account fee | Monthly account fee | Monthly fee | Account keeping | Account maintenance fee | Monthly service fee | Account service fee | Maintenance fee | Service fee | Keeping fee | Account-keeping fee
+1 Overdraft fee | Overdrawn fee | Overdraft | Overdrawn account fee | Overdraft charge | Overdrawn | Overdrawing fee | Overdraft interest
+1 Late payment fee | Late fee | Late payment | Late charge | Late repayment fee | Missed payment fee | Late penalty
+1 Annual fee | Card fee | Credit card fee | Annual card fee | Yearly fee | Credit card annual fee
+2 Foreign transaction fee | International transaction fee | Overseas transaction fee | Currency conversion fee | Foreign currency fee | FX fee | Exchange fee | Conversion fee | International fee | Foreign currency conversion fee | Currency conversion fee | Overseas ATM fee
+2 Dishonour fee | Dishonour | Dishonoured payment fee | Bounced cheque fee | Bounce fee | Returned payment fee | Insufficient funds fee | NSF fee | Rejected payment fee | Failed payment fee | Dishonor fee | Declined payment fee | Declined transaction fee
+2 Establishment fee | Application fee | Setup fee | Set-up fee | Loan establishment fee | Origination fee | Loan application fee | Upfront fee | Arrangement fee | Loan fee | Loan fees | Home loan fee | Processing fee | Loan processing fee
+2 Break fee | Break cost | Break costs | Early repayment fee | Early exit fee | Exit fee | Prepayment penalty | Early termination fee | Early repayment penalty | Discharge fee | Mortgage discharge fee
+2 Transaction fee | Transaction fees | Per transaction fee | EFTPOS fee | Card surcharge | Surcharge | Merchant fee | Merchant fees | Merchant service fee | Payment surcharge | Booking fee | Convenience fee | Card payment surcharge
+2 Cash advance fee | Cash advance | Cash advance interest
+2 Over-limit fee | Over limit fee | Overlimit fee | Over the limit fee
+2 International transfer fee | Wire fee | Wire transfer fee | Telegraphic transfer fee | SWIFT fee | Transfer fee | Bank transfer fee | International money transfer fee
+2 Balance transfer fee | Balance transfer
+2 Lenders mortgage insurance | LMI | Mortgage insurance | Lender's mortgage insurance | PMI | Private mortgage insurance
+2 Penalty interest | Default interest | Penalty rate | Default fee | Arrears fee | Arrears
+2 Cheque fee | Cheque book fee | Chequebook fee | Cheque fee per cheque | Counter cheque fee | Bank cheque fee | Bank cheque
+2 Branch fee | Over the counter fee | Teller fee | Counter fee | Branch withdrawal fee | Assisted transaction fee | Staff-assisted fee
+2 Replacement card fee | Card replacement fee | Lost card fee | New card fee
+2 Paper statement fee | Statement fee | Paper statement | Statement copy fee | Paper fee | Fee for paper statements
+2 Valuation fee | Property valuation fee | Valuation
+2 Settlement fee | Settlement | Conveyancing fee
+2 Annual package fee | Package fee | Loan package fee | Ongoing fee | Loan service fee | Monthly loan fee
+2 Exchange rate margin | Exchange rate spread | Currency spread | Spread | Markup on exchange rate | Commission | Commission on currency
+2 Brokerage | Brokerage fee | Trading fee | Share trading fee | Broker fee | Commission fee
+3 Redraw fee | Redraw
+3 Switching fee | Switch fee | Variation fee | Loan variation fee | Fixed rate lock fee | Rate lock fee | Rate lock
+3 Inactivity fee | Dormant account fee | Dormancy fee | Inactive account fee
+3 Stop payment fee | Stop cheque fee | Stopped cheque fee
+3 Account closure fee | Closing fee | Closure fee | Account closing fee
+3 Safe deposit box fee | Safety deposit box fee | Safe deposit box | Safety deposit box
+3 Comparison rate | Annual percentage rate | APR | Effective interest rate :: Not a fee itself, but the yardstick: Australian lenders must quote a comparison rate that folds most fees into one interest rate.
+3 Search fee | Document fee | Title search fee | Documentation fee | Legal fee | Legal fees
+3 Line fee | Commitment fee | Undrawn fee | Facility fee | Unused line fee
+3 Chargeback fee | Chargeback | Dispute fee
+3 Minimum balance fee | Below minimum balance fee | Low balance fee
+3 Foreign currency account fee | Travel card fee | Travel money card fee | Reload fee
+3 Bill payment fee | BPAY fee | Direct debit fee | Periodical payment fee | Periodic payment fee | Scheduled payment fee
+3 Loan admin fee | Loan administration fee | Admin fee | Administration fee | Admin charge
+3 Default notice fee | Collection fee | Collections fee | Debt collection fee | Repossession fee
+3 Buy now pay later fee | Afterpay late fee | Missed instalment fee
+3 Mortgage registration fee | Registration fee | Title registration fee
+3 Portability fee | Substitution of security fee | Security substitution fee
+4 Negative interest | Negative interest rates | Negative rates :: Some European banks charged big depositors to hold their money when the European Central Bank cut its deposit rate below zero, from 2014 to 2022.
+4 Interchange fee | Interchange | Scheme fee | Interchange fees
+4 Points conversion fee | Rewards fee | Frequent flyer fee | Rewards program fee
+4 Coin counting fee | Coin deposit fee | Cash deposit fee | Cash handling fee | Deposit fee | Coin fee
+4 Notary fee | Witnessing fee | Certification fee
+4 Underwriting fee | Arrangement fee for bonds | Advisory fee | Success fee | Management fee | Performance fee | Trail commission | Trailing commission
+6 Fees for no service | Fee for no service :: Banks charged ongoing advice fees to customers who got no advice, some of them dead. The Hayne royal commission named it in 2018.
+5 Usury | Usurious interest
+3 Payday loan fee | Payday lending | Small amount credit contract | SACC | Pawnbroker fee | Pawnbroking | Pawn fee | Payday loan | Payday loans | Payday loan interest :: Australian law caps the fees on a small cash loan at 20 per cent of the amount to set it up, plus 4 per cent a month.
+x Bank | Loan | Mortgage :: That's the lender or the thing borrowed. Name the charge.
