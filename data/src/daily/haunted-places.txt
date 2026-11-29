@@ -1,0 +1,81 @@
+id: haunted-places
+text: Name a place said to be haunted.
+category: myth
+flavor: Castles, prisons and old hotels where the lights flicker. The deep counts every shipwreck as one.
+rules: Any real building, ship, town or site with a famous reputation for ghosts, by its name.
+---
+1 Tower of London
+1 Port Arthur | Port Arthur Historic Site
+1 Monte Cristo Homestead | Monte Cristo
+1 The Stanley Hotel | Stanley Hotel
+1 Amityville | Amityville Horror house | 112 Ocean Avenue
+2 Edinburgh Castle
+2 Edinburgh Vaults | Mary King's Close
+2 Hampton Court | Hampton Court Palace
+2 Borley Rectory
+2 Pendle Hill
+2 Glamis Castle
+2 Paris Catacombs | Catacombs of Paris | Catacombs
+2 Poveglia | Poveglia Island
+2 Bran Castle | Dracula's Castle
+2 Eastern State Penitentiary
+2 Alcatraz
+2 Winchester Mystery House | Winchester House
+2 Lizzie Borden House
+2 Myrtles Plantation
+2 Waverly Hills Sanatorium | Waverly Hills
+2 Queen Mary | RMS Queen Mary
+2 Gettysburg
+2~ The White House :: The deep has heard Lincoln walks there. It allows it.
+2 Hotel del Coronado
+2 LaLaurie Mansion
+2 New Orleans | French Quarter
+2 Salem
+2 Sleepy Hollow
+2 Quarantine Station | North Head Quarantine Station | Q Station
+2 Old Melbourne Gaol | Melbourne Gaol
+2 Fremantle Prison
+2 Old Geelong Gaol
+3 Boggo Road Gaol
+3 Beechworth Lunatic Asylum | Beechworth Asylum
+3 Aradale | Aradale Lunatic Asylum | Ararat asylum
+3 Picton | Picton tunnel | Mushroom Tunnel
+3 Old Adelaide Gaol | Adelaide Gaol
+3 Parramatta Female Factory
+3 Hobart Penitentiary
+3 Richmond Gaol
+3 Cockatoo Island
+3 Maitland Gaol
+3 J Ward
+3 Hellfire Club
+3 Leap Castle
+3 Charleville Castle
+3 Loftus Hall
+3 Chillingham Castle
+3 Berry Pomeroy Castle
+3 Jamaica Inn
+3 Ancient Ram Inn
+3 Pluckley
+3 Highgate Cemetery
+3 Bodmin Jail | Bodmin Gaol
+3 Raynham Hall | The Brown Lady
+3 Culloden
+3 Blickling Hall
+3 Château de Brissac | Chateau de Brissac
+3 Bhangarh Fort | Bhangarh
+3 Island of the Dolls | Isla de las Muñecas
+3 Hoia Baciu Forest | Hoia-Baciu
+3 Akershus Fortress
+3 Pripyat | Chernobyl
+3 Hashima | Gunkanjima | Battleship Island
+3 Changi | Changi Prison
+3~ Mary Celeste :: A ghost ship rather than a haunted place, but the deep knows it well. Allowed.
+3~ Flying Dutchman :: A legend of the sea, a ship forever haunted. The deep has seen it.
+3~ Bermuda Triangle :: More mystery than haunting, but the deep allows it. It has a hand in it.
+3~ Haunted house | Haunted mansion | Haunted Mansion :: Disney's version, or any house you like. The deep allows it.
+3~ Overlook Hotel :: Fictional, from The Shining, but based on the real Stanley. The deep allows it.
+3+~ Hill House | Bly Manor :: Fictional, but the deep likes a good ghost story.
+3 Sedlec Ossuary | Bone church
+3 Fisher's Ghost Creek | Campbelltown
+6 Ballygally Castle :: A castle hotel in Northern Ireland that keeps a room set aside for its ghost, Lady Isobel Shaw, who is said to knock on guests' doors.
+x Graveyard | Cemetery | Castle | Prison | Asylum | Hospital | Church | Forest | House :: Which place? The deep wants a name.
