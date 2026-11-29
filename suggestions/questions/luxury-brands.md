@@ -6,67 +6,67 @@ Rules: Any high-end fashion, leather goods, jewellery or watch house, by its bra
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (331 answers)
+## Accepted now (479 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (7)
 
-- Gucci — Guccio Gucci
-- Louis Vuitton — LV | Vuitton | Louis Vitton | Luis Vuitton | Louis Viton
-- Chanel — Coco Chanel | Channel | Gabrielle Chanel
-- Prada — Miu Miu
-- Versace — Gianni Versace | Donatella Versace
-- Dior — Christian Dior | Dior Homme
-- Armani — Giorgio Armani | Emporio Armani | Armani Exchange
+- Gucci — Guccio Gucci | Guci | Gucchi | House of Gucci
+- Louis Vuitton — LV | Vuitton | Louis Vitton | Luis Vuitton | Louis Viton | Louis Vutton | Louie Vuitton | Louis Vuiton | Lewis Vuitton | Louie V | LVMH
+- Chanel — Coco Chanel | Channel | Gabrielle Chanel | Chanell | House of Chanel | Chanel No 5
+- Prada — Miu Miu | Pradda | Prada Milano
+- Versace — Gianni Versace | Donatella Versace | Versachi | Versarche | Versace Jeans
+- Dior — Christian Dior | Dior Homme | Christian Diore | House of Dior | Miss Dior
+- Armani — Giorgio Armani | Emporio Armani | Armani Exchange | Georgio Armani | Giorgio Armani Privé | Armani Privé
 
 ### Tier 2: common (33)
 
-- Hermes — Hermes Paris | Ermes | Air-mez
-- Burberry — Burberrys | Burbury | Burberry London
-- Yves Saint Laurent — YSL | Saint Laurent | Saint Laurent Paris | Yves St Laurent
-- Givenchy — Hubert de Givenchy
-- Balenciaga — Cristobal Balenciaga
-- Fendi
-- Dolce & Gabbana — D&G | Dolce Gabbana | Dolce
-- Valentino — Valentino Garavani
-- Cartier
-- Tiffany — Tiffany & Co | Tiffanys
-- Rolex
-- Calvin Klein — CK | Calvin Kline
-- Ralph Lauren — Polo Ralph Lauren | Polo | Ralph Loren
-- Tommy Hilfiger — Hilfiger | Tommy
-- Michael Kors — Kors
-- Coach
-- Kate Spade
-- Marc Jacobs
-- Tom Ford
+- Hermes — Hermes Paris | Ermes | Air-mez | Hermes Birkin | Birkin | Birkin bag | Kelly bag
+- Burberry — Burberrys | Burbury | Burberry London | Burberry check | Burberry trench
+- Yves Saint Laurent — YSL | Saint Laurent | Saint Laurent Paris | Yves St Laurent | YSL Beauty
+- Givenchy — Hubert de Givenchy | Givenchey
+- Balenciaga — Cristobal Balenciaga | Balenciagga | Balenciaga Paris
+- Fendi — Fendi Baguette | Fendy
+- Dolce & Gabbana — D&G | Dolce Gabbana | Dolce | Dolce n Gabbana | Dolce and Gabana
+- Valentino — Valentino Garavani | Valentino Rockstud
+- Cartier — Cartier Paris | Love bracelet
+- Tiffany — Tiffany & Co | Tiffanys | Tiffanys and Co
+- Rolex — Rolex watches | Rollex
+- Calvin Klein — CK | Calvin Kline | Calvin Klein Jeans
+- Ralph Lauren — Polo Ralph Lauren | Polo | Ralph Loren | Polo by Ralph Lauren
+- Tommy Hilfiger — Hilfiger | Tommy | Tommy H
+- Michael Kors — Kors | Micheal Kors | MK
+- Coach — Coach New York
+- Kate Spade — Kate Spade New York
+- Marc Jacobs — Marc by Marc Jacobs
+- Tom Ford — TF
 - Alexander McQueen — McQueen | Lee McQueen
 - Stella McCartney
-- Vivienne Westwood — Westwood
-- Bottega Veneta — Bottega
-- Celine
-- Loewe
-- Moschino
+- Vivienne Westwood — Westwood | Viv Westwood
+- Bottega Veneta — Bottega | Bottega Venetta
+- Celine — Céline Paris
+- Loewe — Loewe Paris
+- Moschino — Moschino Couture
 - Jimmy Choo — Choo
-- Christian Louboutin — Louboutin | Louboutins
+- Christian Louboutin — Louboutin | Louboutins | Red bottoms | Red soles
 - Manolo Blahnik — Manolo | Manolos | Blahnik
-- Salvatore Ferragamo — Ferragamo
+- Salvatore Ferragamo — Ferragamo | Ferragamo shoes
 - Hugo Boss — Boss
-- Lacoste
-- Zimmermann — Zimmerman
+- Lacoste — Lacoste crocodile
+- Zimmermann — Zimmerman | Zimmermann Australia
 
-### Tier 3: known to fans (120)
+### Tier 3: known to fans (268)
 
-- Diesel
-- Moncler
-- Off-White
+- Diesel — Diesel Jeans
+- Moncler — Moncler jackets
+- Off-White — Virgil Abloh
 - Palm Angels
 - Supreme
 - Bape
 - A Bathing Ape
 - Stone Island
-- Canada Goose
+- Canada Goose — Canada Goose jackets
 - Camilla — Camilla Franks | Camilla and Marc
 - Scanlan Theodore
 - Carla Zampatti — Zampatti
@@ -106,7 +106,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - TAG Heuer
 - Breitling
 - IWC
-- Jaeger-LeCoultre
+- Jaeger-LeCoultre — JLC
 - Vacheron Constantin — Vacheron
 - Panerai
 - Hublot
@@ -136,8 +136,6 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Uniqlo
 - Cotton On
 - Sportsgirl
-- Kmart
-- Target
 - Primark
 - Shein
 - Temu
@@ -178,6 +176,156 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Craig Green
 - Grace Ling
 - Daniel Lee
+- Visvim
+- Mame Kurogouchi
+- Ambush
+- Molly Goddard
+- Richard Quinn
+- Mary Katrantzou
+- Jenny Packham
+- Ted Baker
+- Karen Millen
+- Reiss
+- Whistles
+- AllSaints
+- Belstaff
+- Hackett
+- Anderson & Sheppard
+- Henry Poole
+- Charvet
+- Norman Hartnell
+- Bruce Oldfield
+- Jean Muir
+- Jasper Conran
+- Catherine Walker
+- Phoebe Philo
+- Ralph & Russo
+- Reem Acra
+- Georges Hobeika
+- Rami Kadi
+- Geoffrey Beene
+- Anne Klein
+- Betsey Johnson
+- Altuzarra
+- Gabriela Hearst
+- Phillip Lim — 3.1 Phillip Lim
+- Narciso Rodriguez
+- Jeremy Scott
+- Chrome Hearts
+- Kith
+- Aimé Leon Dore
+- Hood by Air
+- Christopher John Rogers
+- LaQuan Smith
+- Sergio Hudson
+- Willy Chavarria
+- Luar
+- Collina Strada
+- Eckhaus Latta
+- Our Legacy
+- Joop
+- Wolfgang Joop
+- Strenesse
+- Dsquared2 — DSquared
+- Golden Goose
+- Ermanno Scervino
+- Alberta Ferretti
+- Blumarine
+- Iceberg
+- Byblos
+- Fiorucci
+- Elio Fiorucci
+- Gianfranco Ferré — Ferré
+- Romeo Gigli
+- Krizia
+- Laura Biagiotti
+- Damiani
+- Valextra
+- Akris
+- AMI — Ami Paris
+- Maison Kitsuné
+- Sandro
+- Maje
+- The Kooples
+- APC — A.P.C.
+- Agnès b
+- Zadig & Voltaire — Zadig et Voltaire
+- Guy Laroche
+- Ted Lapidus
+- Fauré Le Page
+- Longchamp — Le Pliage
+- Lancel
+- Mauboussin
+- Lalique
+- Baccarat
+- Christofle
+- Tasaki
+- Sir the Label — SIR.
+- Alemais
+- Rebecca Vallance
+- Nicholas — Nicholas the Label
+- Manning Cartell
+- Shona Joy
+- Spell — Spell & the Gypsy Collective | Spell and the Gypsy
+- Faithfull the Brand — Faithfull
+- Matteau
+- Bondi Born
+- Lee Mathews
+- Christopher Esber — Esber
+- Rachel Gilbert
+- Thurley
+- Leo Lin
+- Steven Khalil
+- Jason Grech
+- J'Aton
+- Martin Grant
+- Kit Willow — Kitx
+- Josh Goot
+- Gail Sorronda
+- Gary Bigeni
+- Kirrily Johnston
+- Jac + Jack — Jac and Jack
+- Bassike
+- Venroy
+- P. Johnson
+- M.J. Bale
+- Rodd & Gunn
+- Calibre
+- Politix
+- Henne
+- Viktoria & Woods
+- Kookai
+- Akubra
+- Driza-Bone
+- UGG Australia — Ugg | UGGs
+- Deus Ex Machina — Deus
+- Linneys
+- Gregory Jewellers
+- Natalie Marie
+- Sarah & Sebastian
+- Meadowlark
+- Lucy Folk
+- Holly Ryan
+- Cult Gaia
+- Mango
+- Topshop
+- Nike
+- Adidas
+- Puma
+- Converse
+- Vans
+- Levi's
+- Dr Martens — Doc Martens | Docs
+- Birkenstock
+- Crocs
+- Gucci Gang — Lil Pump
+- Devil Wears Prada — Miranda Priestly | Runway magazine
+- Phantom Thread — House of Woodcock
+- Zoolander — Derek Zoolander | Mugatu | Jacobim Mugatu | Derelicte
+- Edna Mode
+- Cruella — Cruella de Vil | House of Baroness
+- Kmart
+- Target
 
 ### Tier 4: obscure (169)
 
@@ -236,7 +384,6 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ozwald Boateng
 - Turnbull & Asser
 - Gieves & Hawkes
-- Savile Row
 - Jaeger
 - Mary Quant — Quant
 - Biba
@@ -249,18 +396,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Simone Rocha
 - Christopher Kane
 - Jonathan Anderson — JW Anderson
-- Victoria Beckham
+- Victoria Beckham — VB
 - Temperley — Temperley London | Alice Temperley | Hardy Amies London
 - Charlotte Olympia
 - Rupert Sanderson
 - Anya Hindmarch — Hindmarch
 - Oscar de la Renta — De la Renta
 - Carolina Herrera — Herrera
-- Vera Wang — Wang | Alexander Wang
+- Vera Wang — Alexander Wang | Wang
 - Diane von Furstenberg — DVF
 - Donna Karan
 - DKNY
-- Halston
+- Halston — Roy Halston
 - Bill Blass — Blass
 - Anna Sui — Sui
 - Proenza Schouler
@@ -279,7 +426,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Christian Siriano — Siriano
 - Telfar
 - Pyer Moss
-- Fear of God
+- Fear of God — Essentials
 - Rag & Bone
 - Ralph Rucci
 - Isaac Mizrahi — Mizrahi
@@ -287,9 +434,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Claire McCardell
 - Mainbocher
 - Charles James
-- Issey Miyake — Miyake
-- Yohji Yamamoto — Yamamoto
-- Comme des Garcons
+- Issey Miyake — Miyake | Pleats Please
+- Yohji Yamamoto — Yamamoto | Yohji | Y-3
+- Comme des Garcons — Play CDG
 - CDG
 - Rei Kawakubo
 - Kenzo Takada
@@ -319,7 +466,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Viktor & Rolf
 - Iris van Herpen
 - Delvaux
-- Van Cleef & Arpels — Van Cleef
+- Van Cleef & Arpels — Van Cleef | VCA
 - Harry Winston — Winston
 - Boucheron
 - Chaumet
@@ -336,7 +483,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hardy Brothers — Hardys
 - Calleija
 - Musson
-- Goyard
+- Goyard — Maison Goyard
 - Moynat
 - Berluti
 - Pierre Hardy
@@ -350,6 +497,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - John Lobb — Lobb
 - Edward Green
 - Crockett & Jones
+- Savile Row
 
 ### Tier 6: rare jackpots (2)
 

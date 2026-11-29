@@ -6,22 +6,22 @@ Rules: Any kind of borrowing, from mortgages to payday loans, by its usual name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (167 answers)
+## Accepted now (205 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (21)
 
-- Mortgage — Home loan | Housing loan | Mortgages | House loan
-- Car loan
+- Mortgage — Home loan | Housing loan | Mortgages | House loan | Home mortgage | Mortage | Morgage | Fixed-rate mortgage | Variable-rate mortgage | Owner-occupier loan
+- Car loan — Auto finance | Motor finance
 - Auto loan
 - Car finance
 - Vehicle loan
 - Motor loan
 - Car lease
-- Personal loan — Personal loans
-- Credit card — Credit cards | Credit card debt | Store card
-- Student loan
+- Personal loan — Personal loans | Unsecured personal loan
+- Credit card — Credit cards | Credit card debt | Store card | Charge card
+- Student loan — College loan | VET Student Loan
 - HECS
 - HELP — HECS-HELP | HECS debt | HELP debt
 - Student debt
@@ -29,26 +29,26 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - FEE-HELP
 - Student loans
 - Overdraft — Bank overdraft | Overdraft facility
-- Payday loan — Payday | Payday lender
+- Payday loan — Payday | Payday lender | SACC
 - Cash advance
 - Short term loan
 - Small amount credit contract
 
 ### Tier 2: common (17)
 
-- Business loan — Commercial loan | Small business loan | Business line of credit
-- Line of credit — Credit line | Revolving credit | Revolver | Credit facility
-- Home equity loan — Home equity | HELOC | Home equity line of credit | Equity loan | Redraw | Redraw facility | Equity release
+- Business loan — Commercial loan | Small business loan | Business line of credit | SBA loan
+- Line of credit — Credit line | Revolving credit | Revolver | Credit facility | Revolving line of credit | Revolving credit facility
+- Home equity loan — Home equity | HELOC | Home equity line of credit | Equity loan | Redraw | Redraw facility | Equity release | Second mortgage
 - Bridging loan — Bridging finance | Bridge loan
 - Construction loan — Building loan
-- Investment loan — Investment property loan | Margin loan | Margin lending | Margin | Buying on margin
+- Investment loan — Investment property loan | Margin loan | Margin lending | Margin | Buying on margin | Margin account
 - Reverse mortgage — Home reversion | Lifetime mortgage
-- Guarantor loan — Guarantor | Family guarantee | Co-signed loan | Cosigner loan
+- Guarantor loan — Guarantor | Family guarantee | Co-signed loan | Cosigner loan | Guarantor home loan
 - Secured loan — Unsecured loan | Secured | Unsecured
 - Debt consolidation — Consolidation loan | Debt consolidation loan | Refinance | Refinancing
-- Microloan — Microcredit | Microfinance | Kiva loan
+- Microloan — Microcredit | Microfinance | Kiva loan | Grameen loan
 - Pawn loan — Pawnshop loan | Pawn | Pawnbroker | Pawning | Hock
-- Title loan — Car title loan | Logbook loan
+- Title loan — Car title loan | Logbook loan | Title pawn
 - Peer-to-peer lending — Peer to peer | P2P lending | P2P | Crowdlending | Crowdfunding loan
 - Bank loan — Loan | IOU | Promissory note | Credit
 - Green loan — Green mortgage | Solar loan | Sustainability-linked loan | Social loan
@@ -56,7 +56,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 3: known to fans (127)
 
-- Buy now pay later
+- Buy now pay later — Zip Pay | Klarna | Humm
 - BNPL
 - Afterpay
 - Zip
@@ -64,7 +64,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Instalment plan — Installment plan
 - Hire purchase — HP
 - Rent to own
-- Interest only loan — Interest-only | Principal and interest | P&I
+- Interest only loan — Interest-only | Principal and interest | P&I | Interest-only mortgage
 - Variable rate loan — Fixed rate loan | Fixed rate | Variable rate
 - Split loan
 - Offset account
@@ -112,14 +112,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Halal mortgage
 - Government loan
 - Sovereign debt — Sovereign loan
-- IMF loan
+- IMF loan — IMF bailout
 - Bailout — Bailout loan
 - World Bank loan
 - Concessional loan
 - Soft loan
 - Development loan
 - Interbank loan
-- Overnight loan
+- Overnight loan — Interbank lending
 - Repo
 - Repurchase agreement
 - Reverse repo
@@ -183,6 +183,47 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pardner
 - Partner hand
 - Sou-sou
+
+### Tier 4: obscure (38)
+
+- Leveraged buyout loan — LBO
+- Debtor finance
+- Amortising loan — Amortizing loan
+- Low-deposit loan — Low deposit home loan
+- 100% mortgage
+- Jumbo loan
+- FHA loan
+- VA loan
+- USDA loan
+- Alt-A
+- Shared appreciation mortgage
+- Vacant land loan
+- No interest loan — NILS | No Interest Loan Scheme
+- Centrelink advance — Advance payment
+- Life insurance loan — Policy loan
+- 401(k) loan
+- SMSF loan — Limited recourse borrowing
+- Hard money loan
+- Private money loan
+- Qard hasan
+- Call loan
+- Demand loan
+- Stock loan — Securities lending
+- Vendor finance
+- Seller financing
+- Owner finance
+- Credit union loan
+- Building society mortgage
+- Secured credit card
+- On the cuff
+- Put it on the slate — Slate
+- Layaway
+- Parent PLUS loan
+- Perkins loan
+- Stafford loan
+- Income-contingent loan
+- Gold loan
+- Zero-interest loan
 
 ### Tier 6: rare jackpots (2)
 

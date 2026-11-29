@@ -6,46 +6,48 @@ Rules: Any current or former member of the Organization of the Petroleum Exporti
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (19 answers)
+## Accepted now (21 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (4)
 
-- Saudi Arabia — Saudi | KSA | Kingdom of Saudi Arabia
-- Iran — Islamic Republic of Iran
-- Iraq
-- Kuwait
+- Saudi Arabia — Saudi | KSA | Kingdom of Saudi Arabia | Saudia Arabia | The Kingdom
+- Iran — Islamic Republic of Iran | Islamic Republic
+- Iraq — Republic of Iraq
+- Kuwait — State of Kuwait | Quwait
 
 ### Tier 2: common (5)
 
-- Venezuela
-- United Arab Emirates — UAE | Emirates
-- Nigeria
-- Libya
+- Venezuela — Venezuala | Venezeula | Bolivarian Republic of Venezuela
+- United Arab Emirates — UAE | Emirates | Arab Emirates
+- Nigeria — Federal Republic of Nigeria
+- Libya — Lybia | Libia
 - Persia
 
-### Tier 3: known to fans (5)
+### Tier 3: known to fans (7)
 
-- Algeria
-- Qatar
-- Angola
+- Algeria — Algiers
+- Qatar — Quatar | Katar | Qatr
+- Angola — Republic of Angola
 - Abu Dhabi
 - Dubai
+- Mesopotamia
+- Arabia
 
 ### Tier 4: obscure (2)
 
-- Ecuador
-- Indonesia
+- Ecuador — Equador | Ecquador
+- Indonesia — Indonasia | Republic of Indonesia
 
 ### Tier 5: expert (2)
 
-- Gabon
-- Republic of the Congo — Congo | Congo-Brazzaville | Republic of Congo
+- Gabon — Gabonese Republic
+- Republic of the Congo — Congo | Congo-Brazzaville | Republic of Congo | Congo Republic | Congo-Brazaville | Brazzaville
 
 ### Tier 6: rare jackpots (1)
 
-- Equatorial Guinea
+- Equatorial Guinea — Equitorial Guinea | Eq Guinea
 
 ## Refused on purpose (2)
 

@@ -6,31 +6,31 @@ rules: Any person named in the Old Testament or Hebrew Bible, by any common Engl
 ---
 1 Adam
 1 Eve
-1 Noah
-1 Moses
-1 Abraham | Abram
-1 David | King David
-1 Goliath
-2 Solomon | King Solomon
-2 Jonah
-2 Samson
-2 Delilah
+1 Noah | Noach | Nuh | Noe
+1 Moses | Moshe | Mosheh | Musa | Moises
+1 Abraham | Abram | Avraham | Ibrahim | Father Abraham
+1 David | King David | Dawid | Dovid
+1 Goliath | Goliath of Gath | Goliah
+2 Solomon | King Solomon | Shlomo | Sulaiman | Salomon
+2 Jonah | Jonas | Yonah | Yunus
+2 Samson | Shimshon
+2 Delilah | Dalila
 2 Cain
 2 Abel
-2 Isaac
-2 Jacob | Israel
-2 Joseph
+2 Isaac | Yitzhak | Itzhak | Ishaq | Isaak
+2 Jacob | Israel | Yaakov | Yakov
+2 Joseph | Yosef | Yusuf
 2 Daniel
-2 Esther | Queen Esther
+2 Esther | Queen Esther | Hadassah
 2 Ruth
 2 Job
-2 Elijah
-2 Isaiah
-2 Jeremiah
-2 Ezekiel
-2 Methuselah
-2 Sarah | Sarai
-2 Rebecca | Rebekah
+2 Elijah | Elias | Eliyahu | Ilyas
+2 Isaiah | Isaias | Yeshayahu
+2 Jeremiah | Jeremias | Yirmiyahu
+2 Ezekiel | Ezechiel
+2 Methuselah | Methusaleh | Methusela | Metushelach
+2 Sarah | Sarai | Sara
+2 Rebecca | Rebekah | Rivka | Rivkah
 2 Rachel
 2 Leah
 2 Aaron
@@ -47,7 +47,7 @@ rules: Any person named in the Old Testament or Hebrew Bible, by any common Engl
 2 Jezebel
 3 Ahab | King Ahab
 3 Elisha
-3 Nebuchadnezzar
+3 Nebuchadnezzar | Nebuchadrezzar | Nebuchadnezzer
 3 Belshazzar
 3+ Shadrach | Meshach | Abednego
 3 Pharaoh
@@ -60,7 +60,7 @@ rules: Any person named in the Old Testament or Hebrew Bible, by any common Engl
 3 Lamech
 3+ Shem | Ham | Japheth
 3 Nimrod
-3 Melchizedek
+3 Melchizedek | Melchisedech | Melchizedeck
 3 Benjamin
 3 Judah
 3 Reuben
@@ -92,7 +92,7 @@ rules: Any person named in the Old Testament or Hebrew Bible, by any common Engl
 3 Nehemiah
 3 Mordecai
 3 Haman
-3 Ahasuerus | Xerxes
+3 Ahasuerus | Xerxes | King Xerxes
 3 Cyrus | Cyrus the Great
 3 Darius
 3 Hosea
@@ -114,7 +114,7 @@ rules: Any person named in the Old Testament or Hebrew Bible, by any common Engl
 4 Othniel
 4 Achan
 4 Korah
-4 Zipporah
+4 Zipporah | Sepphora
 4 Jethro
 4 Phinehas
 4 Naaman
@@ -130,3 +130,5 @@ rules: Any person named in the Old Testament or Hebrew Bible, by any common Engl
 6 Og | Og of Bashan :: A giant king whose iron bed was nine cubits long, about four metres. Legend says he survived the Flood by riding on the roof of Noah's ark.
 x Jesus | Mary | Peter | Paul | Judas | John the Baptist | Pontius Pilate | Lazarus :: From the New Testament, not the Old.
 x Bible | Old Testament | Genesis | Exodus | Prophet | King | Israelite :: Which person? The deep wants a name.
+# Widened 29 Nov 2026
+4+ Adah | Zillah | Tubal-cain / Tubal Cain | Jubal | Jabal | Naamah | Enosh / Enos | Kenan / Cainan | Mahalalel | Jared | Canaan | Cush | Mizraim | Asshur | Arphaxad | Eber | Peleg | Terah | Nahor | Haran | Milcah | Keturah | Bethuel | Laban | Eliezer | Abimelech | Ephraim | Bilhah | Zilpah | Shechem | Hamor | Onan | Perez | Zerah | Asenath | Jochebed | Amram | Shiphrah | Puah | Nadab | Abihu | Eleazar | Ithamar | Hur | Bezalel | Oholiab | Dathan | Abiram | Balak | Zelophehad | Hobab | Sihon | Eglon | Shamgar | Barak | Tola | Jair | Ibzan | Elon | Abdon | Orpah | Obed | Peninnah | Hophni | Ichabod | Kish | Abner | Ish-bosheth / Ishbosheth | Mephibosheth | Ahinoam | Agag | Doeg | Ahimelech | Nabal | Witch of Endor / Medium of Endor | Amnon | Adonijah | Zadok | Abiathar | Hiram | Benaiah | Ittai | Hushai | Ahithophel | Shimei | Barzillai | Uzzah | Abishai | Asahel | Amasa | Ziba | Abishag | Naamah the Ammonite | Abijah | Asa | Jehoshaphat | Jehoram | Ahaziah | Joash / Jehoash | Amaziah | Uzziah / Azariah | Jotham | Ahaz | Amon | Jehoahaz | Jehoiakim | Jehoiachin | Zedekiah | Baasha | Elah | Zimri | Tibni | Jeroboam II | Shallum | Menahem | Pekahiah | Pekah | Hoshea | Ben-Hadad | Hazael | Rezin | Tiglath-Pileser | Shalmaneser | Sargon | Sennacherib | Esarhaddon | Merodach-Baladan | Pharaoh Necho / Necho | Shishak | Evil-Merodach | Darius the Mede | Artaxerxes | Huldah | Hilkiah | Shaphan | Baruch | Ebed-Melech | Gedaliah | Pashhur | Hananiah | Mishael | Ashpenaz | Arioch | Zerubbabel | Joshua the High Priest | Sheshbazzar | Sanballat | Tobiah | Geshem | Jeshua | Bigthan | Zeresh | Hegai | Elihu | Eliphaz | Bildad | Zophar | Jemima | Keziah | Keren-happuch | Agur | Lemuel | Shulamite / Shulammite | Gomer | Beeri | Amittai | Iddo | Ahijah | Micaiah | Shemaiah | Jahaziel | Oded | Gad the seer | Asaph | Heman | Ethan | Jabez | Obed-Edom | Ezer | Tirzah | Mahlah | Noa | Hoglah | Cozbi | Rizpah | Achsah | Heber | Abital | Haggith | Maacah | Holofernes | Susanna | Tobias | Judas Maccabeus / Judah Maccabee / Judas Maccabaeus | Mattathias | Antiochus Epiphanes / Antiochus | Eleazar the martyr

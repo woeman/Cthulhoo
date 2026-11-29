@@ -6,52 +6,52 @@ Rules: Any word for part of a ship or boat, or any term sailors use, by its name
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (121 answers)
+## Accepted now (371 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (8)
 
-- Port
-- Starboard
-- Bow
-- Stern
-- Deck
+- Port — Port side | Larboard
+- Starboard — Starboard side | Stbd
+- Bow — Bows | Bow of a ship
+- Stern — Sternpost
+- Deck — Main deck | Upper deck | Lower deck | Top deck | Below deck
 - Mast
-- Anchor
+- Anchor — Drop anchor | Weigh anchor | Anchors aweigh
 - Hull
 
-### Tier 2: common (37)
+### Tier 2: common (287)
 
-- Keel
+- Keel — Even keel | On an even keel
 - Rudder
 - Helm — Wheel | Tiller
 - Sail — Sails
 - Mainsail
 - Jib
 - Spinnaker
-- Galley
+- Galley — Ship's galley
 - Cabin — Berth | Bunk
 - Hatch
-- Porthole
+- Porthole — Scuttle hole
 - Crow's nest
-- Rigging
+- Rigging — Standing rigging | Running rigging
 - Boom
 - Bilge — Bilges
-- Ahoy — Ahoy there
-- Aye aye — Aye
+- Ahoy — Ahoy there | Land ahoy | Land ho
+- Aye aye — Aye | Aye aye captain | Aye aye sir
 - Avast — Avast ye
-- Knot — Knots
+- Knot — Knots | Bowline | Reef knot | Clove hitch | Sheet bend | Figure-eight knot | Figure of eight
 - Fathom — Fathoms
 - Nautical mile
-- Mayday
+- Mayday — Mayday mayday | SOS
 - Man overboard
 - Aft
 - Fore — Forward
 - Abaft
-- Leeward — Windward | Lee
+- Leeward — Windward | Lee | Windward side | Lee side | Leeward side | Weather side
 - Bulkhead
-- Gangplank — Gangway
+- Gangplank — Gangway | Gangboard
 - Poop deck
 - Forecastle — Fo'c'sle
 - Quarterdeck
@@ -60,6 +60,256 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Yardarm — Yard
 - Mizzen — Mizzenmast
 - Foremast — Mainmast
+- Abeam
+- Astern — Full astern
+- Ahead — Full ahead | Full steam ahead
+- Amidships — Midships
+- Athwartships
+- Aboard — On board
+- Ashore
+- Aloft
+- Alongside
+- Adrift
+- Aground — Run aground
+- Afloat
+- Aweigh
+- Becalmed
+- Capsize — Capsized
+- Founder — Foundered
+- Scuttled
+- Shipwreck — Wreck
+- Sea legs — Find your sea legs
+- Seasick — Seasickness
+- Shore leave
+- Bell-bottoms
+- Pea coat
+- Sou'wester — Southwester
+- Oilskins
+- Ditty bag
+- Hammock
+- Mess — Mess deck | Messmate
+- Wardroom
+- Bridge
+- Wheelhouse
+- Chart room
+- Engine room
+- Boiler room
+- Orlop — Orlop deck
+- Gun deck
+- Lido deck
+- Sun deck
+- Promenade deck
+- Poop
+- Fantail
+- Taffrail
+- Rail — Railing
+- Stanchion
+- Scupper — Scuppers
+- Hawsehole — Hawsepipe
+- Chain locker
+- Anchor chain — Cable
+- Kedge — Kedge anchor
+- Sea anchor — Drogue
+- Mooring line — Mooring lines
+- Warp
+- Bitts
+- Fairlead
+- Winch
+- Block and tackle — Block | Tackle
+- Sheave
+- Shackle
+- Thimble
+- Grommet
+- Marlinspike
+- Fid
+- Monkey's fist
+- Lanyard
+- Whipping
+- Seizing
+- Splice — Eye splice
+- Belay — Belay that
+- Make fast
+- Cast off
+- Hoist
+- Haul — Heave | Heave ho
+- Two six heave
+- Trim — Trim the sails
+- Reef — Reefing | Reef the sails
+- Furl — Furled
+- Luff — Luffing
+- Leech
+- Clew
+- Batten
+- Boom vang — Vang
+- Kicker
+- Traveller
+- Outhaul
+- Downhaul
+- Cunningham
+- Topping lift
+- Backstay
+- Forestay
+- Headstay
+- Jackstay
+- Spreaders
+- Crosstrees
+- Masthead
+- Truck
+- Topmast
+- Jib boom
+- Martingale — Dolphin striker
+- Bobstay
+- Gaff rig — Gaff-rigged
+- Square rig — Square-rigged
+- Fore-and-aft rig
+- Lateen — Lateen sail
+- Genoa — Genny
+- Staysail
+- Topsail
+- Foresail
+- Mainsheet
+- Jibsheet
+- Gennaker
+- Code zero
+- Storm jib
+- Trysail
+- Studding sail — Stunsail
+- Skysail — Moonraker
+- Close-hauled
+- Beam reach — Broad reach | Close reach | Reach
+- Running — Run | Downwind
+- Upwind — Beat | Beating
+- Point of sail
+- In irons
+- Bear away — Bear off
+- Head up
+- Come about — Coming about | Ready about | Lee-oh | Lee ho
+- Gybe-oh — Jibe ho
+- Heel — Heeling
+- Pitch — Pitching
+- Roll — Rolling
+- Yaw — Yawing
+- Broach — Broaching
+- Pitchpole
+- Knockdown
+- Weather helm
+- Lee helm
+- Dead reckoning
+- Celestial navigation
+- Chart — Nautical chart | Sea chart
+- Chartplotter
+- Sonar
+- Echo sounder — Depth sounder
+- Lead line — Sounding | Soundings
+- Mark twain
+- By the mark
+- Log line — Chip log
+- Chronometer
+- Octant — Quadrant | Astrolabe
+- Lighthouse
+- Lightship
+- Buoy — Buoys
+- Channel marker — Port marker | Starboard marker
+- Cardinal mark
+- Beacon
+- Sea mark
+- Foghorn
+- Helmsman — Wheelman
+- Lookout
+- Navigator
+- Purser
+- Quartermaster
+- Midshipman — Middy
+- Petty officer
+- Able seaman — AB | Able-bodied seaman
+- Ordinary seaman
+- Cabin boy
+- Powder monkey
+- Ship's cook — Cookie
+- Ship's surgeon — Sawbones
+- Shipwright
+- Sailmaker
+- Stevedore — Docker | Longshoreman
+- Harbourmaster
+- Pilot — Harbour pilot
+- Tug — Tugboat
+- Lighter
+- Barge
+- Ferry
+- Tender boat
+- Launch
+- Pinnace
+- Cutter
+- Sloop
+- Ketch
+- Yawl
+- Schooner
+- Brigantine
+- Barque — Bark
+- Clipper
+- Frigate
+- Corvette
+- Destroyer
+- Galleon
+- Man-of-war — Man o' war
+- Ship of the line
+- Junk
+- Dhow
+- Felucca
+- Coracle
+- Punt
+- Skiff
+- Rowboat — Rowing boat
+- Oar — Oars
+- Rowlock — Oarlock
+- Sculling — Scull
+- Shanghaied — Shanghai
+- Press gang — Pressganged
+- Mutiny — Mutineer
+- Cat o' nine tails
+- Flogging round the fleet
+- Marooned — Maroon
+- Castaway
+- Yo ho ho
+- Me hearties — Hearties
+- Matey — Me matey
+- Scallywag
+- Scurvy — Scurvy dog | Scurvy knave
+- Bilge water
+- Swab the deck — Swab the decks
+- Hornpipe — Sailor's hornpipe
+- Sea shanty — Shanty | Shanties
+- Old salt — Salt | Sea dog
+- Jack tar — Tar
+- Matelot
+- Bluejacket
+- Limey
+- Three sheets to the wind — Three sheets in the wind
+- Loose cannon
+- Show your true colours — True colours
+- Nail your colours to the mast
+- Taken aback
+- Learn the ropes — Know the ropes | Show the ropes
+- By and large
+- Hand over fist
+- Toe the line
+- Cut of his jib — Cut of your jib
+- Pipe down
+- Piping hot
+- Between the devil and the deep blue sea — Devil to pay
+- No room to swing a cat
+- Above board
+- High and dry
+- Chock-a-block
+- Bitter end — To the bitter end
+- Copper-bottomed
+- Freeze the balls off a brass monkey — Brass monkey
+- Plain sailing — Smooth sailing
+- Run a tight ship — Tight ship
+- Shake a leg
+- Sling your hook
+- Sails close to the wind — Sailing close to the wind
+- Take the wind out of his sails
 
 ### Tier 3: known to fans (65)
 
@@ -68,21 +318,21 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bollard
 - Cleat
 - Halyard — Sheet | Line
-- Bosun — Boatswain
+- Bosun — Boatswain | Bos'n | Boatswain's mate | Bosun's chair
 - Coxswain — Cox
-- Skipper — Captain
+- Skipper — Captain | Skip | Cap'n
 - First mate — Mate
 - Deckhand — Swab | Swabbie
 - Landlubber
 - Shipshape
-- Batten down the hatches
+- Batten down the hatches — Batten the hatches | Batten down
 - Splice the mainbrace
 - Walk the plank
 - Shiver me timbers
 - Davy Jones' locker — Davy Jones's locker | Davy Jones
 - Scuttle — Scuttlebutt
 - Bulwark
-- Gunwale — Gunnel
+- Gunwale — Gunnel | Gunwhale
 - Transom
 - Prow
 - Stem
@@ -96,7 +346,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sextant
 - Compass — Binnacle
 - Log — Logbook
-- Ensign — Jolly Roger
+- Ensign — Jolly Roger | Red Ensign | Blue Ensign | White Ensign
 - Tack — Tacking
 - Jibe — Gybe
 - Heave to
@@ -105,9 +355,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bilge rat
 - Grog
 - Hardtack
-- Doldrums
-- Dog watch — Watch
-- Bells — Eight bells
+- Doldrums — In the doldrums
+- Dog watch — Watch | First watch | Middle watch | Morning watch | Forenoon watch | Afternoon watch
+- Bells — Eight bells | Ship's bell
 - Squall
 - Swell
 - Wake
@@ -116,7 +366,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lagan
 - Derelict
 - Mooring — Moor
-- Dock
+- Dock — Dockside | Marina
 - Quay
 - Wharf
 - Pier

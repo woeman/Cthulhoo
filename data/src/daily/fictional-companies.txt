@@ -6,12 +6,12 @@ rules: Any made-up company, corporation, shop or brand from film, TV, books, com
 ---
 1 Acme | Acme Corporation | ACME | Acme Corp
 1 Wayne Enterprises | Wayne Industries | Wayne Corp | Wayne Tech | WayneTech
-1 Stark Industries | Stark Enterprises | Stark Tech
-1 Wonka | Wonka Industries | Willy Wonka's Chocolate Factory | Wonka Chocolate Factory | Wonka Factory | Wonka's
+1 Stark Industries | Stark Enterprises | Stark Tech | Stark Corp
+1 Wonka | Wonka Industries | Willy Wonka's Chocolate Factory | Wonka Chocolate Factory | Wonka Factory | Wonka's | Wonka's Factory
 1 Umbrella Corporation | Umbrella | Umbrella Corp
-1 Dunder Mifflin | Dunder Mifflin Paper Company | Dunder-Mifflin
+1 Dunder Mifflin | Dunder Mifflin Paper Company | Dunder-Mifflin | Dunder Miflin | Dunder Mifflin Sabre
 1 Monsters Inc | Monsters Incorporated | Monsters, Inc.
-2 Krusty Krab | The Krusty Krab | Chum Bucket
+2 Krusty Krab | The Krusty Krab | Chum Bucket | Krusty Crab
 2 Los Pollos Hermanos | Pollos Hermanos
 2 Cyberdyne | Cyberdyne Systems | Skynet
 2 Weyland-Yutani | Weyland Yutani | Weyland Corp | Weyland Corporation | The Company
@@ -20,14 +20,14 @@ rules: Any made-up company, corporation, shop or brand from film, TV, books, com
 2 LexCorp | Lexcorp | Lex Corp
 2 Initech
 2 Vandelay Industries | Vandelay
-2 Bluth Company | The Bluth Company | Bluth's Original Frozen Banana Stand | Bluth's Frozen Bananas | Banana stand
+2 Bluth Company | The Bluth Company | Bluth's Original Frozen Banana Stand | Bluth's Frozen Bananas | Banana stand | Bluth Development | Bluth's Original Frozen Banana | Bluth's Banana Stand
 2 Waystar Royco | Waystar | Royco
-2 Pied Piper | Hooli
+2 Pied Piper
 2 Soylent | Soylent Corporation | Soylent Green
 2 Gringotts | Gringotts Wizarding Bank | Gringotts Bank
-2 Oceanic Airlines | Oceanic | Oceanic 815
+2 Oceanic Airlines | Oceanic | Oceanic 815 | Oceanic Air
 2 Duff | Duff Beer | Duff Brewery
-2 Kwik-E-Mart | Kwik E Mart | Kwikemart
+2 Kwik-E-Mart | Kwik E Mart | Kwikemart | Quik-E-Mart
 2 Springfield Nuclear Power Plant | Springfield Nuclear | Burns' power plant | Burns Nuclear Plant | Power plant
 2 Moe's Tavern | Moe's | Moes
 2 Buy n Large | BnL | BNL | Buy N Large
@@ -82,7 +82,7 @@ rules: Any made-up company, corporation, shop or brand from film, TV, books, com
 2 Dharma Initiative | Dharma | Hanso Foundation | Widmore Industries | Mr Cluck's Chicken Shack
 2+ Gekko & Co / Gekko and Co | Bluestar Airlines / Bluestar
 3~ Stratton Oakmont :: Stratton Oakmont was horribly real. The deep accepts it, with a stern look at Jordan Belfort.
-2+ Benthic Petroleum | Tyrell Systems | Veidt Enterprises | Pym Technologies | Hammer Industries | Roxxon | Kord Industries | Queen Consolidated | Merdeka Oil | Rand Corporation | Alchemax | Damage Control | AIM / Advanced Idea Mechanics | HYDRA / Hydra | SHIELD / S.H.I.E.L.D.
+2+ Benthic Petroleum | Tyrell Systems | Veidt Enterprises | Pym Technologies | Hammer Industries | Roxxon | Kord Industries | Queen Consolidated / Queen Industries | Merdeka Oil | Rand Corporation | Alchemax | Damage Control | AIM / Advanced Idea Mechanics | HYDRA / Hydra | SHIELD / S.H.I.E.L.D.
 3 Very Big Corporation of America | VBCA
 2+ Mr Sparkle | Ah! Fudge | Buzz Cola | Krusty-O's / Krusty Burger | Lard Lad / Lard Lad Donuts | Try-N-Save | Leftorium | Android's Dungeon | Frying Dutchman
 2+ Fawlty Towers | Grace Brothers | Are You Being Served | Trotters Independent Traders / Trotters Independent Trading | TITCO | Nelson Mandela House
@@ -98,9 +98,11 @@ rules: Any made-up company, corporation, shop or brand from film, TV, books, com
 2+ Summer Bay Diner / Summerbay Diner | Summer Bay Surf Club | Bayside Diner | Lassiters / Lassiter's / Lassiters Hotel | The Waterhole | Scarlet Bar | Harold's Store / Harolds Store | Grease Monkeys | Erinsborough High
 3 Nation Building Authority | NBA
 4+ Arkham Asylum | Ace Chemicals | Gotham Gazette | Iceberg Lounge | Kord Omniversal | Wayne Foundation | Ferris Aircraft
-4+ Ellingson Mineral | Gattaca | Tessier-Ashpool / Tessier Ashpool | Hosaka | Maas Biolabs | Sense/Net | Ono-Sendai | Mitsubishi-Genentech
+4+ Ellingson Mineral / Ellingson | Gattaca | Tessier-Ashpool / Tessier Ashpool | Hosaka | Maas Biolabs | Sense/Net | Ono-Sendai | Mitsubishi-Genentech
 4+ Brown & Brown | Sternwood | Duke & Duke / Duke and Duke / Duke & Duke Commodity Brokers | Randolph and Mortimer | Clifford Bros | Blue Star | Teldar Paper | Rio Grande Pictures | Kinderhook
 4+ Spishak | Gizmonic Institute | Gizmonics | Cybertron | Sentinel Services | Primatech | Pembrook | Initrode | Chotchkie's / Chotchkies | Flingers | Penetrode | Intertrode
 4+ Ultor / Ultor Corp | Ingsoc | Ministry of Truth | Central Services | Department of Records | Shimazu | Tai Yong Medical | Sarif Industries | Versalife | Page Industries | Jenson | Fraser Industries | Spacer's Choice | Auntie Cleo's | Halcyon Holdings
 x Company | Corporation | Corp | Business | Firm | Megacorp | Evil corporation | Startup | Shop | Brand | Factory :: Which one? The deep wants a name on the letterhead.
 x Apple | Google | Microsoft | Amazon | Enron | Tesla | Coca-Cola | McDonald's | Nike | Disney | Pixar | Marvel | Warner Bros :: That one is all too real. The deep wants an invented company.
+# Widened 29 Nov 2026
+4+ Dillinger | Dewey Cheatem & Howe | Vought / Vought International | Mann Co. / Mann Co | Red Apple / Red Apple cigarettes | Morley / Morley cigarettes | Fruit Brute | MacLaren's / MacLaren's Pub | Luke's Diner | The Max | The Peach Pit | Arnold's / Arnold's Drive-In | Al's Diner | Itchy & Scratchy Studios | Burns Casino | Laramie cigarettes | Squishee | Krustyco | Slurm | Applied Cryogenics | Gas 'n' Go | Entertainment 720 | Very Good Building & Development | Vance Refrigeration | Sitwell Enterprises | Austero / Austero Bluth | Hamlin, Hamlin & McGill / HHM | Davis & Main | Madrigal Electromotive / Madrigal | Gray Matter Technologies / Gray Matter | Saul Goodman & Associates | Pearson Hardman / Pearson Specter Litt | Bendix | Lumon Industries / Lumon | Raviga | Aviato | Delos / Delos Incorporated | Incom | Sienar | Kuat Drive Yards | Corellian Engineering Corporation | Czerka | Tagge Company | Megadodo Publications | Milliways / Restaurant at the End of the Universe | Virtucon | Globodyne | Veridian Dynamics | Palmer Technologies | S.T.A.R. Labs / STAR Labs | Rearden Steel / Rearden Metal | Taggart Transcontinental | d'Anconia Copper | Bertie Bott's / Bertie Bott's Every Flavour Beans | Monarch Solutions / Monarch | Rossum's Universal Robots / RUR | U.S. Robots and Mechanical Men / US Robots | Adipose Industries | Cybus Industries | E Corp / Evil Corp / ECorp | Allsafe | Waystar Studios | Pierce Global Media / PGM | GoJo | ATN | Gortz Media / Big Gortz | Hooli

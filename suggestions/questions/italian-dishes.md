@@ -6,76 +6,76 @@ Rules: Any dish, food, drink or dessert from Italian cooking, by its Italian or 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (101 answers)
+## Accepted now (387 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (7)
 
-- Pizza — Margherita | Pizza margherita
-- Spaghetti bolognese — Spag bol | Bolognese | Ragù
-- Lasagne — Lasagna
-- Risotto
-- Tiramisu
-- Gelato
-- Carbonara — Spaghetti carbonara
+- Pizza — Margherita | Pizza margherita | Pizza Napoletana | Neapolitan pizza | Pizza marinara
+- Spaghetti bolognese — Spag bol | Bolognese | Ragù | Spaghetti bolognaise | Spag bog | Bolognaise | Ragù alla bolognese | Tagliatelle al ragù
+- Lasagne — Lasagna | Lasagne al forno | Lasagna Bolognese | Lasagne verdi
+- Risotto — Risotto alla milanese | Saffron risotto | Mushroom risotto | Risotto ai funghi
+- Tiramisu — Tiramasu
+- Gelato — Gelati
+- Carbonara — Spaghetti carbonara | Pasta carbonara | Spaghetti alla carbonara
 
 ### Tier 2: common (38)
 
-- Ravioli
-- Gnocchi
-- Pesto — Pesto Genovese
-- Bruschetta
-- Minestrone
+- Ravioli — Raviolo | Ravioli di ricotta
+- Gnocchi — Potato gnocchi | Gnocchi di patate | Nocchi
+- Pesto — Pesto Genovese | Basil pesto | Pesto alla genovese | Trofie al pesto
+- Bruschetta — Bruchetta | Brushetta
+- Minestrone — Minestrone soup
 - Calzone
 - Panini — Panino
-- Focaccia
+- Focaccia — Focaccia genovese | Focaccia di Recco
 - Ciabatta
-- Prosciutto — Parma ham
+- Prosciutto — Parma ham | Prosciutto crudo | Prosciutto di Parma | Prosciutto e melone | Prosciutto di San Daniele
 - Salami — Salame
 - Mozzarella — Buffalo mozzarella
 - Burrata
-- Parmesan — Parmigiano-Reggiano | Parmigiano
+- Parmesan — Parmigiano-Reggiano | Parmigiano | Grana Padano | Grana
 - Mascarpone
 - Ricotta
 - Pecorino
 - Gorgonzola
 - Provolone
-- Arancini
-- Osso buco
+- Arancini — Arancino | Arancina | Arancine | Rice balls
+- Osso buco — Osso bucco | Ossobuco alla milanese
 - Veal parmigiana — Parmigiana | Chicken parmigiana | Parma | Parmy | Eggplant parmigiana | Melanzane alla parmigiana
 - Cannoli
 - Panna cotta
-- Biscotti
-- Panettone
+- Biscotti — Cantucci | Cantuccini
+- Panettone — Panetone
 - Affogato
 - Espresso
 - Cappuccino
 - Latte
 - Macchiato
 - Polenta
-- Antipasto — Antipasti
+- Antipasto — Antipasti | Antipasto platter
 - Caprese — Insalata caprese | Caprese salad
 - Fettuccine alfredo — Alfredo
-- Amatriciana — Bucatini all'amatriciana
-- Cacio e pepe
+- Amatriciana — Bucatini all'amatriciana | All'amatriciana | Matriciana
+- Cacio e pepe — Cacio pepe | Spaghetti cacio e pepe
 - Aglio e olio — Spaghetti aglio e olio
 
-### Tier 3: known to fans (55)
+### Tier 3: known to fans (341)
 
 - Puttanesca
 - Arrabbiata — Penne all'arrabbiata
 - Vongole — Spaghetti alle vongole
 - Marinara
 - Pasta e fagioli — Pasta fazool
-- Tortellini — Tortelloni
+- Tortellini — Tortelloni | Tortellini in brodo | Cappelletti
 - Cannelloni
 - Saltimbocca
 - Vitello tonnato
 - Carpaccio
-- Bistecca alla fiorentina — Florentine steak
+- Bistecca alla fiorentina — Florentine steak | Fiorentina | T-bone Florentine
 - Porchetta
-- Cotoletta — Cotoletta alla milanese
+- Cotoletta — Cotoletta alla milanese | Milanese | Veal Milanese | Cotoletta milanese
 - Pollo alla cacciatora — Cacciatore | Chicken cacciatore
 - Ribollita
 - Panzanella
@@ -87,11 +87,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Meatballs — Polpette | Spaghetti and meatballs
 - Zabaglione — Zabaione
 - Semifreddo
-- Sfogliatella — Sfogliatelle
+- Sfogliatella — Sfogliatelle | Sfogliatella riccia | Lobster tail pastry
 - Zeppole
-- Granita
+- Granita — Granita siciliana | Granita con brioche
 - Cassata
-- Torrone — Nougat
+- Torrone — Nougat | Torrone nougat
 - Amaretti
 - Pandoro
 - Bomboloni
@@ -118,6 +118,292 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Coppa — Capicola
 - Balsamic vinegar — Balsamic
 - Olive oil
+- Pappardelle — Pappardelle al cinghiale
+- Bucatini
+- Paccheri
+- Ziti — Baked ziti
+- Maccheroni — Macaroni
+- Strozzapreti
+- Trofie
+- Pici — Pici cacio e pepe
+- Garganelli
+- Cavatelli
+- Malloreddus
+- Culurgiones
+- Casoncelli
+- Agnolotti — Agnolotti del plin | Plin
+- Cappellacci
+- Tortelli — Tortelli di zucca
+- Anolini
+- Pansoti
+- Mezzelune
+- Sorrentino
+- Tagliolini — Tagliolini al tartufo
+- Tajarin
+- Bigoli — Bigoli in salsa
+- Spaghetti alla chitarra — Chitarra
+- Busiate
+- Pasta alla Norma
+- Pasta con le sarde
+- Pasta alla gricia — Gricia
+- Spaghetti all'assassina — Assassina
+- Spaghetti alla nerano — Nerano
+- Spaghetti al nero di seppia — Squid ink pasta | Nero di seppia
+- Linguine allo scoglio — Scoglio
+- Spaghetti ai frutti di mare — Frutti di mare
+- Linguine al pesto
+- Orecchiette con cime di rapa — Cime di rapa
+- Pasta al forno
+- Timballo — Timpano
+- Vincisgrassi
+- Pasta alla genovese — Genovese
+- Ragù napoletano — Neapolitan ragù
+- Sugo — Sugo di pomodoro
+- Pomodoro — Spaghetti al pomodoro | Pasta al pomodoro
+- Pasta alla vodka — Penne alla vodka
+- Pasta primavera
+- Pasta e ceci
+- Pasta e patate
+- Pasta alla zozzona
+- Tagliatelle ai funghi porcini — Porcini pasta
+- Risi e bisi
+- Risotto al nero
+- Risotto alla pescatora
+- Risotto ai frutti di mare
+- Risotto alla parmigiana
+- Risotto al radicchio
+- Risotto alla Piemontese
+- Riso al salto
+- Pizza bianca
+- Pizza al taglio — Pizza by the slice
+- Pizza fritta — Fried pizza
+- Pizza Diavola — Diavola
+- Quattro formaggi — Pizza quattro formaggi | Four cheese pizza
+- Quattro stagioni — Pizza quattro stagioni
+- Capricciosa — Pizza capricciosa
+- Pizza Napoli — Napoletana
+- Pizza Romana
+- Pinsa — Pinsa romana
+- Sfincione
+- Scaccia
+- Panzerotti — Panzerotto
+- Pizzette
+- Schiacciata
+- Farinata — Cecina
+- Sardenaira
+- Torta al testo
+- Crescia
+- Gnocco fritto
+- Tigelle — Crescentine
+- Taralli
+- Friselle — Frisella
+- Pane carasau — Carta da musica
+- Pane di Altamura
+- Pane toscano
+- Michetta — Rosetta
+- Pane casereccio
+- Ciambella
+- Crostini — Crostini toscani
+- Fettunta
+- Tramezzino — Tramezzini
+- Mozzarella in carrozza
+- Fritto misto — Fritto misto di mare
+- Frittelle
+- Fiori di zucca — Fried zucchini flowers | Zucchini flowers
+- Carciofi alla giudia — Jewish-style artichokes
+- Carciofi alla romana
+- Caponata
+- Peperonata
+- Melanzane ripiene
+- Insalata di mare
+- Insalata russa
+- Puntarelle
+- Vignarola
+- Giardiniera
+- Bagna càuda
+- Fonduta
+- Pinzimonio
+- Bollito misto
+- Brasato al Barolo — Brasato
+- Stracotto
+- Peposo
+- Tagliata — Tagliata di manzo
+- Abbacchio — Abbacchio alla scottadito
+- Coda alla vaccinara
+- Trippa — Trippa alla romana | Lampredotto
+- Cotechino — Cotechino con lenticchie
+- Zampone
+- Salsiccia — Italian sausage
+- Luganega
+- Arrosticini
+- Bombette
+- Involtini
+- Braciole — Braciola | Braciolone
+- Spiedini
+- Scaloppine — Scaloppini | Veal scaloppine
+- Piccata — Chicken piccata | Veal piccata
+- Pollo alla diavola
+- Pollo al mattone
+- Coniglio — Rabbit cacciatore | Coniglio alla ligure
+- Fegato alla veneziana
+- Polpettone
+- Veal marsala — Chicken marsala
+- Ossobuco con gremolata — Gremolata
+- Cacciucco
+- Brodetto
+- Baccalà — Baccalà mantecato
+- Stoccafisso
+- Sarde in saor — Sarde a beccafico
+- Fritto di paranza
+- Branzino — Spigola
+- Acqua pazza — Pesce all'acqua pazza
+- Cozze — Impepata di cozze
+- Calamari fritti — Fried calamari | Calamari
+- Polpo alla luciana
+- Bottarga
+- Alici marinate
+- Crudo — Pesce crudo
+- Cioppino
+- Zuppa di pesce
+- Stracciatella soup — Stracciatella
+- Pasta in brodo
+- Acquacotta
+- Pappa al pomodoro
+- Zuppa toscana
+- Zuppa inglese
+- Minestra
+- Pancotto
+- Cannolo — Cannoli siciliani
+- Babà — Rum baba | Babà al rum
+- Pastiera — Pastiera napoletana
+- Zeppole di San Giuseppe
+- Struffoli
+- Chiacchiere — Crostoli | Frappe | Bugie
+- Castagnole
+- Frittelle di carnevale
+- Crostata
+- Torta caprese
+- Torta della nonna
+- Torta di riso
+- Torta Barozzi
+- Sbrisolona
+- Panforte
+- Ricciarelli
+- Brutti ma buoni
+- Baci di dama
+- Amaretti di Saronno
+- Savoiardi — Ladyfingers
+- Pizzelle
+- Biscotti di Prato
+- Cuccidati
+- Pignoli
+- Ossi dei morti
+- Colomba — Colomba pasquale
+- Buccellato
+- Pandolce
+- Pan di Spagna
+- Maritozzi — Maritozzo
+- Bombolone
+- Cornetto — Cornetti
+- Brioche col tuppo
+- Bigné — Profiteroles
+- Sfinci
+- Sfogliatelle frolle
+- Cassata siciliana
+- Cassatella
+- Frutta martorana — Marzipan fruit
+- Gianduja — Gianduiotto
+- Bonet
+- Zuccotto
+- Spumoni
+- Tartufo — Tartufo di Pizzo
+- Stracciatella gelato
+- Sorbetto
+- Bicerin
+- Caffè corretto
+- Ristretto
+- Lungo
+- Marocchino
+- Shakerato — Caffè shakerato
+- Espresso martini
+- Moka
+- Granita di caffè
+- Grappa
+- Amaretto
+- Sambuca
+- Frangelico
+- Marsala wine
+- Vin santo
+- Lambrusco
+- Montepulciano
+- Sangiovese
+- Nero d'Avola
+- Bellini
+- Spritz — Hugo spritz
+- Americano
+- Sgroppino
+- Amaro — Averna | Fernet | Fernet-Branca
+- Cynar
+- Aperol
+- Martini
+- San Pellegrino
+- Stracchino
+- Taleggio
+- Fontina
+- Asiago
+- Scamorza
+- Caciocavallo
+- Fior di latte
+- Stracciatella cheese
+- Robiola
+- Castelmagno
+- Montasio
+- Bel Paese
+- Ricotta salata
+- Pecorino Romano
+- Pecorino Sardo
+- Pecorino Toscano
+- Provola
+- Bocconcini
+- Ovoline
+- Ciliegine
+- Toma
+- Bitto
+- Crescenza
+- Squacquerone
+- Lardo — Lardo di Colonnata
+- Speck
+- Culatello
+- Soppressata — Sopressa
+- Finocchiona
+- Salame Milano — Milano salami
+- Cacciatorini
+- Salame Napoli
+- Lonza
+- Prosciutto cotto
+- Capocollo
+- Ciauscolo
+- Sanguinaccio
+- Garlic bread
+- Chicken parm
+- Pepperoni pizza
+- Hawaiian pizza
+- Chicago deep dish — Deep dish pizza
+- New York pizza
+- Italian beef sandwich
+- Muffuletta
+- Hero — Hoagie | Sub
+- Mostaccioli
+- Lasagna roll-ups
+- Garlic knots
+- Fried ravioli — Toasted ravioli
+- Chicken alfredo
+- Shrimp scampi — Scampi
+- Italian wedding soup — Wedding soup
+- Pasta salad
+- Tuscan chicken
+- Pasta bake
+- Fettuccine — Fettuccini | Fettucine
 
 ### Tier 6: rare jackpots (1)
 

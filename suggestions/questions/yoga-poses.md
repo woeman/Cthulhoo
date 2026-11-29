@@ -6,50 +6,50 @@ Rules: Any yoga posture (asana), by its English or Sanskrit name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (96 answers)
+## Accepted now (122 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (7)
 
-- Downward Dog — Downward-Facing Dog | Down Dog | Adho Mukha Svanasana
+- Downward Dog — Downward-Facing Dog | Down Dog | Adho Mukha Svanasana | Adho Mukha Shvanasana | Downwards dog
 - Child's Pose — Child Pose | Balasana
 - Tree Pose — Tree | Vrksasana | Vrikshasana
-- Warrior — Warrior Pose | Warrior One | Warrior I | Warrior Two | Warrior II | Warrior Three | Warrior III | Virabhadrasana
-- Lotus — Lotus Pose | Padmasana
+- Warrior — Warrior Pose | Warrior One | Warrior I | Warrior Two | Warrior II | Warrior Three | Warrior III | Virabhadrasana | Virabhadrasana I | Virabhadrasana II | Virabhadrasana III
+- Lotus — Lotus Pose | Padmasana | Full lotus | Half lotus | Ardha Padmasana
 - Cobra — Cobra Pose | Bhujangasana
 - Corpse Pose — Corpse | Savasana | Shavasana
 
 ### Tier 2: common (30)
 
-- Mountain Pose — Mountain | Tadasana
+- Mountain Pose — Mountain | Tadasana | Samasthiti
 - Upward Dog — Upward-Facing Dog | Up Dog | Urdhva Mukha Svanasana
-- Cat Pose — Cat | Cow Pose | Cow | Cat-Cow | Marjaryasana | Bitilasana
-- Plank — Plank Pose | Phalakasana
-- Bridge Pose — Bridge | Setu Bandhasana
-- Triangle Pose — Triangle | Trikonasana
-- Chair Pose — Chair | Utkatasana
-- Pigeon Pose — Pigeon | Kapotasana | Eka Pada Rajakapotasana
-- Boat Pose — Boat | Navasana
-- Crow Pose — Crow | Bakasana | Crane
-- Headstand — Sirsasana | Shirshasana
-- Shoulder Stand — Sarvangasana
+- Cat Pose — Cat | Cow Pose | Cow | Cat-Cow | Marjaryasana | Bitilasana | Cat-cow stretch
+- Plank — Plank Pose | Phalakasana | High plank | Forearm plank
+- Bridge Pose — Bridge | Setu Bandhasana | Setu Bandha Sarvangasana
+- Triangle Pose — Triangle | Trikonasana | Utthita Trikonasana | Extended Triangle
+- Chair Pose — Chair | Utkatasana | Fierce pose | Awkward pose
+- Pigeon Pose — Pigeon | Kapotasana | Eka Pada Rajakapotasana | Half pigeon | Sleeping pigeon
+- Boat Pose — Boat | Navasana | Paripurna Navasana
+- Crow Pose — Crow | Bakasana | Crane | Kakasana
+- Headstand — Sirsasana | Shirshasana | Salamba Sirsasana | Tripod headstand
+- Shoulder Stand — Sarvangasana | Salamba Sarvangasana | Candle pose
 - Plough Pose — Plow Pose | Plough | Plow | Halasana
 - Camel Pose — Camel | Ustrasana
 - Bow Pose — Bow | Dhanurasana
 - Fish Pose — Fish | Matsyasana
-- Wheel Pose — Wheel | Upward Bow | Urdhva Dhanurasana | Chakrasana
+- Wheel Pose — Wheel | Upward Bow | Urdhva Dhanurasana | Chakrasana | Full wheel
 - Happy Baby — Happy Baby Pose | Ananda Balasana
 - Eagle Pose — Eagle | Garudasana
 - Half Moon — Half Moon Pose | Ardha Chandrasana
 - Forward Fold — Forward Bend | Standing Forward Bend | Uttanasana
 - Seated Forward Bend — Seated Forward Fold | Paschimottanasana
-- Easy Pose — Cross-Legged | Sukhasana
+- Easy Pose — Cross-Legged | Sukhasana | Easy seat
 - Lizard Pose — Lizard | Utthan Pristhasana
 - Sphinx Pose — Sphinx | Salamba Bhujangasana
 - Dancer Pose — Dancer | Lord of the Dance | Natarajasana
 - Butterfly — Bound Angle | Bound Angle Pose | Cobbler's Pose | Baddha Konasana
-- Locust — Locust Pose | Salabhasana
+- Locust — Locust Pose | Salabhasana | Shalabhasana
 - Garland Pose — Garland | Yogi Squat | Malasana
 - Side Plank — Vasisthasana
 
@@ -64,19 +64,19 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Reverse Warrior — Peaceful Warrior | Viparita Virabhadrasana
 - Legs Up the Wall — Viparita Karani
 - Cow Face — Cow Face Pose | Gomukhasana
-- Seated Twist — Half Lord of the Fishes | Ardha Matsyendrasana
+- Seated Twist — Half Lord of the Fishes | Ardha Matsyendrasana | Lord of the Fishes
 - Gate Pose — Gate | Parighasana
 - Firefly — Firefly Pose | Tittibhasana
 - Handstand — Adho Mukha Vrksasana
-- Scorpion — Scorpion Pose | Vrschikasana
+- Scorpion — Scorpion Pose | Vrschikasana | Vrischikasana
 - Peacock — Peacock Pose | Mayurasana
 - Staff Pose — Staff | Dandasana
 - Thunderbolt — Diamond Pose | Vajrasana
-- Sun Salutation — Surya Namaskar
+- Sun Salutation — Surya Namaskar | Sun salutation A | Sun salutation B
 - Wide-Legged Forward Bend — Prasarita Padottanasana
 - Pyramid — Pyramid Pose | Intense Side Stretch | Parsvottanasana
 - Revolved Triangle — Parivrtta Trikonasana
-- Revolved Chair — Parivrtta Utkatasana
+- Revolved Chair — Parivrtta Utkatasana | Twisted chair
 - Head-to-Knee — Janu Sirsasana
 - Supine Twist — Reclined Twist | Supta Matsyendrasana
 - Reclining Bound Angle — Supta Baddha Konasana
@@ -99,12 +99,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Extended Hand-to-Big-Toe — Hand to Big Toe | Utthita Hasta Padangusthasana
 - Reclining Hand-to-Big-Toe — Supta Padangusthasana
 - Standing Split — Urdhva Prasarita Eka Padasana
-- Sage Pose — Marichyasana
+- Sage Pose — Marichyasana | Marichi's pose
 - Embryo — Garbha Pindasana
 - Ear Pressure — Karnapidasana
 - Rabbit — Rabbit Pose | Sasangasana
 - Accomplished Pose — Siddhasana
-- Auspicious Pose — Svastikasana
+- Auspicious Pose — Svastikasana | Swastikasana
 - Mermaid — Mermaid Pose
 - Puppy — Puppy Pose | Extended Puppy | Uttana Shishosana
 - Three-Legged Dog — Eka Pada Adho Mukha Svanasana
@@ -112,6 +112,35 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Humble Warrior — Baddha Virabhadrasana
 - Thread the Needle
 - Archer — Akarna Dhanurasana
+
+### Tier 4: obscure (26)
+
+- Parivrtta Parsvakonasana — Revolved Side Angle
+- Ardha Uttanasana — Halfway lift
+- Urdhva Hastasana — Upward Salute
+- Eka Pada Koundinyasana
+- Bhujapidasana
+- Uttana Padasana
+- Jathara Parivartanasana
+- Ardha Chandra Chapasana — Sugarcane pose
+- Anahatasana
+- Salamba Kapotasana
+- Tolasana — Scale pose
+- Lolasana
+- Chandra Namaskar — Moon salutation
+- Tabletop — Table pose
+- Bird dog
+- Knees to chest — Apanasana
+- Wind-relieving pose — Pavanamuktasana
+- Revolved Head-to-Knee
+- Visvamitrasana
+- Koundinyasana
+- Bhairavasana
+- Durvasasana
+- Kala Bhairavasana
+- Padangusthasana — Big toe pose
+- Padahastasana — Hand under foot
+- Exalted Warrior
 
 ### Tier 6: rare jackpots (2)
 

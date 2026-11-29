@@ -6,48 +6,48 @@ Rules: Any dish, food, drink or snack from Mexican or Tex-Mex cooking, by its na
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (74 answers)
+## Accepted now (197 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (6)
 
-- Taco — Tacos | Fish taco | Fish tacos
-- Burrito — Burritos
-- Nachos
-- Quesadilla — Quesadillas
-- Guacamole — Guac
-- Enchilada — Enchiladas
+- Taco — Tacos | Fish taco | Fish tacos | Soft taco | Hard taco | Crispy taco | Street tacos | Tacos de canasta | Tacos dorados
+- Burrito — Burritos | Breakfast burrito | Bean burrito | Mission burrito | Wet burrito
+- Nachos — Nachos supreme | Loaded nachos
+- Quesadilla — Quesadillas | Quesedilla | Quesadila
+- Guacamole — Guac | Guacamoli | Guacomole | Wacamole
+- Enchilada — Enchiladas | Enchiladas verdes | Enchiladas rojas | Enchiladas suizas | Enmoladas | Entomatadas
 
 ### Tier 2: common (28)
 
-- Fajitas — Fajita
-- Salsa — Pico de gallo | Salsa verde
-- Churros — Churro
-- Tortilla — Tortillas | Corn tortilla
-- Tamales — Tamale | Tamal
-- Chilli con carne — Chili con carne | Chilli
-- Mole — Mole poblano
+- Fajitas — Fajita | Chicken fajitas | Beef fajitas | Fahitas
+- Salsa — Pico de gallo | Salsa verde | Salsa roja | Salsa fresca | Salsa mexicana | Chunky salsa
+- Churros — Churro | Churros con chocolate
+- Tortilla — Tortillas | Corn tortilla | Flour tortilla | Tortilla de maíz | Tortillas de harina
+- Tamales — Tamale | Tamal | Tamalli
+- Chilli con carne — Chili con carne | Chilli | Chile con carne | Texas chili
+- Mole — Mole poblano | Mole negro | Mole verde | Mole rojo | Mole amarillo
 - Tostada — Tostadas
 - Chimichanga
-- Refried beans — Frijoles refritos | Frijoles
-- Taquitos — Flautas
+- Refried beans — Frijoles refritos | Frijoles | Refritos
+- Taquitos — Flautas | Rolled tacos
 - Elote — Mexican street corn | Esquites
 - Ceviche
 - Pozole
 - Carnitas
 - Al pastor — Tacos al pastor
 - Barbacoa
-- Birria — Birria tacos
+- Birria — Birria tacos | Quesabirria | Birria de res
 - Chilaquiles
 - Huevos rancheros
 - Sopes — Sope
 - Gorditas — Gordita
 - Tlayuda
-- Torta — Tortas
-- Tortilla chips — Corn chips
-- Queso — Chile con queso | Queso dip
-- Chiles rellenos — Chile relleno
+- Torta — Tortas | Torta ahogada | Pambazo | Cemita
+- Tortilla chips — Corn chips | Totopos
+- Queso — Chile con queso | Queso dip | Queso fundido | Choriqueso
+- Chiles rellenos — Chile relleno | Chili relleno
 - Chiles en nogada
 
 ### Tier 3: known to fans (39)
@@ -57,7 +57,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sopa de lima
 - Tortilla soup — Sopa de tortilla
 - Pan dulce — Concha | Conchas
-- Tres leches — Tres leches cake
+- Tres leches — Tres leches cake | Pastel de tres leches
 - Flan
 - Arroz con leche
 - Horchata
@@ -66,10 +66,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Margarita
 - Mezcal
 - Paloma
-- Corona
+- Corona — Corona beer | Mexican beer | Dos Equis | Modelo | Pacifico
 - Michelada
-- Jalapeño
-- Chipotle
+- Jalapeño — Jalapeño poppers
+- Chipotle — Chipotles en adobo
 - Habanero
 - Poblano
 - Taco salad — Taco bowl
@@ -83,7 +83,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Picadillo
 - Cabrito
 - Aguachile
-- Camarones — Shrimp cocktail | Cóctel de camarón
+- Camarones — Shrimp cocktail | Cóctel de camarón | Camarones a la diabla | Cóctel de camarones
 - Carne asada
 - Pan de muerto
 - Champurrado
@@ -91,6 +91,132 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rosca de reyes
 - Mazapán
 - Tajín
+
+### Tier 4: obscure (123)
+
+- Pozole rojo — Pozole verde | Pozole blanco
+- Menudo rojo
+- Caldo de res
+- Caldo de pollo
+- Caldo tlalpeño
+- Sopa de fideo — Fideo
+- Sopa azteca
+- Albóndigas — Sopa de albóndigas
+- Frijoles charros — Charro beans
+- Frijoles de la olla
+- Frijoles borrachos
+- Chilorio
+- Carne en su jugo
+- Puerco en salsa verde — Chile verde
+- Chile colorado
+- Tacos de lengua — Lengua
+- Tacos de tripa — Tripas
+- Suadero
+- Barbacoa de borrego
+- Cecina
+- Arrachera
+- Tampiqueña — Carne a la tampiqueña
+- Milanesa
+- Pollo asado
+- Pollo con mole
+- Pollo pibil
+- Poc chuc
+- Panuchos
+- Salbutes
+- Papadzules
+- Relleno negro
+- Sikil pak
+- Brazo de reina
+- Huevos motuleños
+- Huevos divorciados
+- Huevos a la mexicana
+- Migas
+- Chorizo con huevo
+- Machacado con huevo
+- Tacos de guisado
+- Tacos árabes
+- Gringas
+- Volcanes
+- Alambre
+- Campechanos
+- Mulitas
+- Vampiros
+- Quesatacos
+- Tlacoyos
+- Huaraches
+- Memelas
+- Garnachas
+- Chalupas
+- Molotes
+- Enfrijoladas
+- Chilaquiles verdes — Chilaquiles rojos
+- Tetelas
+- Zacahuil
+- Pescado a la talla
+- Pescado zarandeado — Zarandeado
+- Coctel de pulpo
+- Vuelve a la vida
+- Callo de hacha
+- Aguachile verde
+- Camarones al mojo de ajo — Mojo de ajo
+- Huachinango a la veracruzana — Pescado a la veracruzana
+- Tikin xic
+- Langosta Puerto Nuevo
+- Pipián
+- Salsa macha
+- Salsa borracha
+- Salsa taquera
+- Mango con chile
+- Fruta con chile
+- Pepino con chile
+- Raspados — Raspado
+- Paletas — Paleta
+- Mangonada — Chamoyada
+- Chamoy
+- Tostilocos
+- Dorilocos
+- Duros — Chicharrones de harina
+- Chicharrón
+- Cueritos
+- Tamales oaxaqueños
+- Tamales de rajas
+- Uchepos
+- Corundas
+- Atole de chocolate
+- Café de olla
+- Tejate
+- Tepache
+- Pulque
+- Agua de jamaica — Jamaica
+- Agua de tamarindo — Tamarindo
+- Chocolate caliente — Mexican hot chocolate
+- Rompope
+- Sangrita
+- Cantarito
+- Polvorones — Mexican wedding cookies
+- Marranitos — Puerquitos
+- Empanadas de calabaza
+- Buñuelos
+- Sopapillas — Sopaipillas
+- Capirotada
+- Cajeta
+- Alegrías — Alegria
+- Cocadas
+- Dulce de calabaza — Calabaza en tacha
+- Pay de queso
+- Nopales — Nopalitos | Ensalada de nopales
+- Flor de calabaza — Squash blossom
+- Gusanos de maguey
+- Chinicuiles
+- Jumiles
+- Tortas de camarón
+- Bacalao a la vizcaína
+- Pavo en mole
+- Tamales de Navidad
+- Frito pie — Walking taco
+- Breakfast taco
+- Puffy tacos
+- King Ranch chicken
 
 ### Tier 6: rare jackpots (1)
 

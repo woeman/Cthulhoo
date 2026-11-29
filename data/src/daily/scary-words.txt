@@ -4,25 +4,25 @@ category: language
 flavor: Eerie, uncanny, blood-curdling. The deep collects these words; it is described by most of them.
 rules: Any adjective meaning scary, frightening, creepy or horrifying.
 ---
-1 Scary
-1 Frightening
-1 Creepy
-1 Spooky
-1 Terrifying
-1 Horrifying
-1 Eerie
-2 Petrifying
-2 Chilling
+1 Scary | Scarey | Scarry
+1 Frightening | Frightning | Frighting
+1 Creepy | Creepie
+1 Spooky | Spookie | Spooky-ooky
+1 Terrifying | Terrifiying | Terryfying
+1 Horrifying | Horifying
+1 Eerie | Eery | Eirie | Erie
+2 Petrifying | Petrifiying
+2 Chilling | Chillin
 2 Spine-chilling | Spine chilling
 2 Hair-raising | Hair raising
 2 Bloodcurdling | Blood-curdling
-2 Ghastly
-2 Gruesome
-2 Grisly
-2 Macabre
+2 Ghastly | Gastly
+2 Gruesome | Grusome | Grewsome
+2 Grisly | Grizzly
+2 Macabre | Macarbre | Macabe
 2 Sinister
 2 Menacing
-2 Ominous
+2 Ominous | Omninous
 2 Uncanny
 2 Unnerving
 2 Unsettling
@@ -32,14 +32,14 @@ rules: Any adjective meaning scary, frightening, creepy or horrifying.
 2 Intimidating
 2 Fearsome
 2 Fearful
-2 Dreadful
+2 Dreadful | Dread
 2 Horrible | Horrid
 2 Horrific
 2 Horrendous
 2 Hideous
 2 Monstrous
-2 Nightmarish
-2 Haunting
+2 Nightmarish | Nightmare | Nightmareish
+2 Haunting | Haunted
 2 Ghostly
 3 Ghoulish
 3 Spectral
@@ -67,7 +67,7 @@ rules: Any adjective meaning scary, frightening, creepy or horrifying.
 3 Terrible
 3 Baleful
 3 Malevolent
-3 Malignant
+3 Malignant | Malign
 3 Threatening
 3 Foreboding
 3 Portentous
@@ -86,6 +86,15 @@ rules: Any adjective meaning scary, frightening, creepy or horrifying.
 4+~ Squamous | Rugose :: Lovecraft's favourite words, meaning scaly and wrinkled. The deep is both.
 4~ Terrific :: It once meant terrifying, before it meant great. The deep remembers.
 4~ Awesome :: It once meant full of awe and dread. The deep allows it.
-4 Creepy-crawly | Creepy crawly
+4 Creepy-crawly | Creepy crawly | Crawly
 6 Cyclopean :: Built of huge rough stones, as if by the Cyclopes. Lovecraft used it so often for R'lyeh's walls that it came to mean vast and terrifying.
 x Fear | Scared | Afraid | Frightened | Terrified | Horror | Monster | Ghost :: That describes the one who is scared, or the thing itself. Which word means scary?
+# Widened 29 Nov 2026
+2+ Hair-raiser | Spine-tingler | Frightful / Frightfully | Terrorising / Terrorizing | Fear-inducing / Fear inducing | Panic-inducing / Panic inducing | Scaring | Spine-chiller | Goosebump-inducing / Goosebumps / Gives me goosebumps | Shuddersome | Shuddery | Bone-chiller
+3+ Spookified | Creepified | Haunt-ridden | Wicked | Evil | Malefic / Maleficent | Baneful | Accursed / Cursed | Damned | Satanic | Infernal | Stygian | Abysmal | Tenebrous | Murky | Shadowy / Shady | Dark | Gloomy / Gloom-laden | Funereal | Sepulchral | Deathly | Deathlike | Corpse-like / Corpselike | Cadaverous | Skeletal | Wraithlike / Wraith-like | Phantasmal / Phantasmagorical | Ghostlike / Ghost-like | Supernatural | Paranormal | Occult | Arcane | Witchy | Spellbinding | Bewitched / Bewitching | Hexed | Possessed | Spooktacular
+3+ Distressing | Upsetting | Traumatic / Traumatising / Traumatizing | Scarring | Terrorful | Panicky | Jumpy | Jarring | Jolting | Hair-curling | Toe-curling | Stomach-churning / Stomach churning | Gut-wrenching / Gut wrenching | Heart-pounding / Heart pounding | Pulse-pounding / Pulse pounding | White-knuckle / White knuckle / White-knuckled | Edge-of-your-seat / Edge of your seat | Nail-biting / Nail biting | Suspenseful / Tense | Gripping | Thrilling | Shuddering | Quaking | Trembling | Cold-blooded | Blood-chilling / Blood chilling | Blood-freezing | Flesh-creeping / Flesh creeping | Creepsome | Skin-prickling | Hackle-raising
+3+ Bloodthirsty | Murderous | Deadly | Lethal | Savage | Feral | Ferocious | Fierce | Vicious | Brutal | Cruel | Merciless | Ruthless | Remorseless | Unrelenting | Relentless | Predatory | Bestial | Inhuman | Unnatural | Unspeakable | Unmentionable | Unnameable / Unnamable | Indescribable | Nameless | Unknowable | Incomprehensible | Inconceivable | Abyssal | Lovecraftesque | Cthulhoid / Cthulhian | Antediluvian | Blasphemous | Non-Euclidean | Gibbous | Tentacular / Tentacled | Batrachian | Ichthyic | Fungoid | Noisome | Charnel | Putrid / Putrescent | Fetid / Foetid | Mephitic | Loathsome | Foul | Vile | Odious | Execrable | Detestable | Repugnant | Nauseating | Sickening | Disgusting | Gross | Icky | Yucky
+3+ Bogeyman-ish | Boo | Spoopy | Creeptastic | Freaky-deaky | Freaking scary / Freaking terrifying | Frickin scary | Hella scary / Mad scary | Scaresome | Awe-inspiring | Dread-inducing | Dread-filled | Fraught | Perilous | Dangerous | Hazardous | Risky | Treacherous | Precarious | Hairy | Dicey | Sketchy | Dodgy | Dark and stormy | Grimdark | Bleak | Dismal | Desolate | Forlorn | Bloody awful
+4+~ Spooky season | Halloween | Halloweeny / Halloweenish :: The season, not quite the word. The deep allows it.
+4+~ Awful-awesome | Sublime :: The old sense: grand enough to frighten. Counted.
+4+ Eldritchian | Unhallowed | Daemonic / Daemoniac | Pandemoniac | Hellborn | Nightmare-fuel / Nightmare fuel | Uncanny valley | Liminal | Creepypasta | Spine-freezing | Hair-whitening | Grave-cold | Witching-hour

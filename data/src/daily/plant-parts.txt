@@ -4,38 +4,38 @@ category: science
 flavor: Root, shoot and flower, reaching up for a sun it will never see down here. The deep grows kelp instead.
 rules: Any part or structure of a plant or flower, from root to seed.
 ---
-1 Leaf | Leaves
-1 Root | Roots
-1 Stem | Stems | Stalk
-1 Flower | Flowers | Bloom | Blossom
-1 Seed | Seeds
-1 Petal | Petals
-2 Fruit
+1 Leaf | Leaves | Leaflet | Foliage
+1 Root | Roots | Root system | Rootlet
+1 Stem | Stems | Stalk | Stem of a plant | Main stem
+1 Flower | Flowers | Bloom | Blossom | Floret
+1 Seed | Seeds | Seedling | Pip | Pips
+1 Petal | Petals | Petals of a flower
+2 Fruit | Berry | Berries
 2 Branch | Branches | Twig | Twigs
 2 Trunk
-2 Bark
-2 Thorn | Thorns | Prickle | Spine | Spines
-2 Bud | Buds
-2 Pollen
-2 Stamen | Stamens
-2 Pistil | Carpel
-2 Stigma
+2 Bark | Outer bark | Inner bark
+2 Thorn | Thorns | Prickle | Spine | Spines | Barb
+2 Bud | Buds | Flower bud | Leaf bud
+2 Pollen | Pollen grain
+2 Stamen | Stamens | Androecium
+2 Pistil | Carpel | Gynoecium
+2 Stigma | Stigmata
 2 Style
-2 Ovary
+2 Ovary | Ovaries
 2 Anther | Anthers
 2 Filament
-2 Sepal | Sepals
-2 Nectar | Nectary
-2 Shoot | Shoots
+2 Sepal | Sepals | Sepals of a flower
+2 Nectar | Nectary | Nectaries | Nectar gland
+2 Shoot | Shoots | New growth
 2 Bulb | Bulbs
 2 Tuber | Tubers
-2 Vein | Veins
+2 Vein | Veins | Leaf vein | Venation
 2 Chlorophyll
-2 Chloroplast | Chloroplasts
+2 Chloroplast | Chloroplasts | Plastid
 2 Stomata | Stoma | Stomates
-2 Xylem
-2 Phloem
-2 Cuticle
+2 Xylem | Xylem vessels | Vessels | Tracheids
+2 Phloem | Sieve tubes | Companion cells
+2 Cuticle | Waxy cuticle
 2 Node | Internode
 3 Root hair | Root hairs
 3 Taproot
@@ -43,44 +43,44 @@ rules: Any part or structure of a plant or flower, from root to seed.
 3 Runner | Stolon
 3 Corm
 3 Tendril | Tendrils
-3 Cotyledon | Seed leaf
+3 Cotyledon | Seed leaf | Seed leaves | Dicotyledon | Monocotyledon
 3 Embryo
 3 Seed coat | Testa
 3 Endosperm
 3 Ovule
 3 Receptacle
-3 Pedicel | Peduncle
+3 Pedicel | Peduncle | Flower stalk
 3 Petiole | Leaf stalk
-3 Blade | Lamina
+3 Blade | Lamina | Leaf blade
 3 Midrib
-3 Axil | Axillary bud
-3 Terminal bud
-3 Cambium
-3 Pith
+3 Axil | Axillary bud | Leaf axil
+3 Terminal bud | Apical bud | Apical meristem
+3 Cambium | Vascular cambium | Cork cambium
+3 Pith | Albedo
 3 Cortex
-3 Epidermis
+3 Epidermis | Upper epidermis | Lower epidermis
 3 Guard cells
-3 Palisade layer | Spongy layer | Mesophyll
-3 Calyx
+3 Palisade layer | Spongy layer | Mesophyll | Palisade cells | Palisade mesophyll | Spongy mesophyll
+3 Calyx | Calyxes
 3 Corolla
 3 Bract
 3 Spathe | Spadix
 3 Catkin
-3 Cone | Pine cone
+3 Cone | Pine cone | Fir cone
 3 Spore | Spores
 3 Frond
-3 Needle | Needles
+3 Needle | Needles | Pine needles
 3 Sap
 3 Resin
 3 Germ
-3 Husk | Hull | Shell | Pod
+3 Husk | Hull | Shell | Pod | Pods | Seed pod
 3 Kernel
-3 Pit | Stone
-3 Rind | Peel | Skin
+3 Pit | Stone | Pits
+3 Rind | Peel | Skin | Zest
 3 Flesh | Pulp
-3 Core
+3 Core | Apple core
 3 Heartwood | Sapwood
-3 Tree ring | Growth ring | Rings
+3 Tree ring | Growth ring | Rings | Annual rings
 3 Leaf scar | Lenticel
 3 Ligule | Stipule
 3 Aerial root | Prop root | Pneumatophore
@@ -89,3 +89,8 @@ rules: Any part or structure of a plant or flower, from root to seed.
 3 Burr | Bur
 6 Velamen :: A spongy coat on the roots of many orchids that soaks up rain and dew from the air like blotting paper. It makes the roots look silvery white.
 x Plant | Plants | Tree | Bush | Shrub | Grass | Weed | Garden | Soil | Water | Sunlight :: Which part? The deep wants a name.
+# Widened 29 Nov 2026
+3+ Meristem / Meristems | Root cap | Root tip | Root nodule / Nodules | Lateral root | Fibrous roots / Fibrous root | Adventitious root / Adventitious roots | Buttress root / Buttress roots | Storage root | Tuberous root | Rootstock | Crown | Canopy | Limb | Bough | Sprig | Spur | Sucker / Suckers | Water shoot | Offset | Pup | Bulbil | Plantlet | Cladode | Phylloclade | Scape | Rachis | Inflorescence | Raceme | Panicle | Umbel | Spike | Spikelet | Capitulum / Flower head | Disc florets / Ray florets | Cyme | Corymb | Tepal / Tepals | Perianth | Hypanthium | Nectar guide | Anther sac | Pollen sac | Pollen tube | Micropyle | Funicle | Placenta | Locule | Septum | Hilum | Radicle | Plumule | Hypocotyl | Epicotyl | Coleoptile | Coleorhiza | Scutellum | Aleurone layer | Bran | Awn | Glume | Lemma | Palea | Chaff | Ear / Ear of corn / Cob | Silk / Corn silk | Tassel | Pericarp | Exocarp | Mesocarp | Endocarp | Aril | Elaiosome | Caruncle | Samara / Helicopter seed / Wing | Achene | Nut / Nutshell | Drupe | Pome | Legume | Capsule | Silique | Follicle | Caryopsis | Hip / Rose hip | Flavedo | Juice vesicles
+3+ Cell wall | Cellulose | Lignin | Vacuole | Central vacuole | Starch grain / Starch | Chromoplast | Amyloplast | Plasmodesmata | Collenchyma | Sclerenchyma | Parenchyma | Endodermis | Casparian strip | Pericycle | Vascular bundle / Vascular bundles | Vascular tissue | Ground tissue | Dermal tissue | Hypodermis | Bundle sheath | Cork | Phellem | Resin duct / Resin canal | Latex | Gum | Wax | Trichome / Trichomes / Leaf hairs / Hairs | Glandular hairs | Stinging hairs | Aerenchyma | Mycorrhiza / Mycorrhizae | Pseudobulb | Keiki | Climbing roots | Holdfast | Phyllode | Ocrea | Pulvinus | Sheath / Leaf sheath | Auricle | Leaf margin / Margin | Leaf tip / Apex | Leaf base | Serration | Lobe / Lobes | Sinus | Petiolule
+3+~ Sapling | Clove | Garlic clove | Acorn | Conker | Gumnut | Wattle | Thistle down / Thistledown | Dandelion clock :: More a plant product or kind than a part of one, but the deep lets it grow.
+3+ Wood / Timber | Grain | Wheat germ | Flower spur

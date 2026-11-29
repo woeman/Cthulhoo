@@ -4,43 +4,43 @@ category: nature
 flavor: Fangs, stings and spines in every bush and rock pool. The deep is flattered by the competition.
 rules: Any venomous animal found in Australia or its waters, land or sea, by its common or scientific name.
 ---
-1 Redback spider | Redback | Red back spider | Redbacks
-1 Funnel-web spider | Funnel web | Sydney funnel-web | Funnelweb | Funnel-web
-1 Box jellyfish | Box jelly | Sea wasp | Chironex
-1 Inland taipan | Taipan | Fierce snake | Coastal taipan
-1 Eastern brown snake | Brown snake | Eastern brown
-2 Blue-ringed octopus | Blue ringed octopus | Blue-ring
-2 Stonefish | Reef stonefish
-2 Irukandji | Irukandji jellyfish
-2 Platypus
-2 Tiger snake
-2 Death adder | Common death adder
-2 Red-bellied black snake | Red belly black snake | Red-bellied black
-2 Mulga snake | King brown | King brown snake
-2 Copperhead | Lowland copperhead
-2 Bluebottle | Portuguese man o' war | Portuguese man-of-war | Man o' war
-2 Cone snail | Cone shell | Geographer cone
-2 Sea snake | Sea snakes | Olive sea snake | Beaked sea snake
-2 Stingray | Stingrays | Ray
-2 Bull ant | Bull ants | Jack jumper | Jack jumper ant | Inchman
-2 Scorpion | Scorpions
-2 Centipede | Centipedes | Giant centipede
-2 White-tailed spider | White tail spider | White-tail
-2 Mouse spider
-2 Huntsman | Huntsman spider
+1 Redback spider | Redback | Red back spider | Redbacks | Latrodectus hasselti
+1 Funnel-web spider | Funnel web | Sydney funnel-web | Funnelweb | Funnel-web | Sydney funnel-web spider | Northern tree funnel-web | Blue Mountains funnel-web | Atrax robustus | Atrax
+1 Box jellyfish | Box jelly | Sea wasp | Chironex | Box jellies | Box jellyfishes | Chironex fleckeri | Marine stinger
+1 Inland taipan | Taipan | Fierce snake | Coastal taipan | Western taipan | Small-scaled snake | Oxyuranus | Taipan snake
+1 Eastern brown snake | Brown snake | Eastern brown | Common brown snake | Pseudonaja textilis | Pseudonaja
+2 Blue-ringed octopus | Blue ringed octopus | Blue-ring | Blue-ringed octopuses | Blue ring octopus | Blue-ringed octopi | Hapalochlaena
+2 Stonefish | Reef stonefish | Estuarine stonefish | Synanceia
+2 Irukandji | Irukandji jellyfish | Irukandji jellyfishes | Irukandji stinger | Carukia barnesi | Carukia
+2 Platypus | Platypuses | Duck-billed platypus
+2 Tiger snake | Mainland tiger snake | Black tiger snake | Notechis
+2 Death adder | Common death adder | Northern death adder | Desert death adder | Acanthophis
+2 Red-bellied black snake | Red belly black snake | Red-bellied black | Red-belly | Pseudechis porphyriacus
+2 Mulga snake | King brown | King brown snake | Pseudechis australis
+2 Copperhead | Lowland copperhead | Copperhead snake | Highland copperhead | Pygmy copperhead | Austrelaps
+2 Bluebottle | Portuguese man o' war | Portuguese man-of-war | Man o' war | Man-of-war | Physalia
+2 Cone snail | Cone shell | Geographer cone | Textile cone | Conus
+2 Sea snake | Sea snakes | Olive sea snake | Beaked sea snake | Yellow-bellied sea snake | Sea krait | Stokes' sea snake | Turtle-headed sea snake
+2 Stingray | Stingrays | Ray | Smooth stingray | Eagle ray | Bull ray | Fiddler ray | Stingaree
+2 Bull ant | Bull ants | Jack jumper | Jack jumper ant | Inchman | Bulldog ant | Jumper ant | Hopper ant | Green-head ant | Green-headed ant | Myrmecia
+2 Scorpion | Scorpions | Desert scorpion | Marbled scorpion | Black rock scorpion | Wood scorpion
+2 Centipede | Centipedes | Giant centipede | Giant desert centipede | Banded centipede | Scolopendra
+2 White-tailed spider | White tail spider | White-tail | Lampona
+2 Mouse spider | Red-headed mouse spider | Eastern mouse spider | Missulena
+2 Huntsman | Huntsman spider | Giant huntsman
 2 Wolf spider
-2 Bees | Honey bee | European honey bee
-2 Paper wasp | Wasps | European wasp
+2 Bees | Honey bee | European honey bee | Native bee | Blue-banded bee | Carpenter bee | Bumblebee
+2 Paper wasp | Wasps | European wasp | Hornet | Mud dauber | Mud wasp | Spider wasp | Cicada killer | Thynnid wasp | Flower wasp
 2~ Gympie-Gympie :: A stinging tree, not an animal, but its sting is legendary. The deep allows it.
-2 Lionfish | Firefish
+2 Lionfish | Firefish | Red lionfish | Zebrafish
 3 Scorpionfish | Butterfly cod
-3 Crown-of-thorns starfish | Crown of thorns
-3 Fire coral
-3 Stinging hydroid
-3 Rough-scaled snake
+3 Crown-of-thorns starfish | Crown of thorns | COTS
+3 Fire coral | Stinging coral
+3 Stinging hydroid | Hydroids | Fern hydroid
+3 Rough-scaled snake | Clarence River snake
 3 Small-eyed snake
-3 Black whip snake | Whip snake
-3 Western brown snake | Gwardar
+3 Black whip snake | Whip snake | Yellow-faced whip snake
+3 Western brown snake | Gwardar | Gwardar snake | Western brown
 3 Dugite
 3 Speckled brown snake
 3 Broad-headed snake
@@ -48,22 +48,24 @@ rules: Any venomous animal found in Australia or its waters, land or sea, by its
 3 Pale-headed snake
 3 Bandy-bandy
 3 Ringed brown snake
-3 Spotted black snake | Blue-bellied black snake
+3 Spotted black snake | Blue-bellied black snake | Blue-bellied black
 3 Collett's snake
 3 Brown widow
 3 Trapdoor spider
-3~ Saddleback caterpillar | Itchy grub | Processionary caterpillar | Bag-shelter moth :: Stinging hairs rather than true venom. The deep allows it.
+3~ Saddleback caterpillar | Itchy grub | Processionary caterpillar | Bag-shelter moth | Processionary moth :: Stinging hairs rather than true venom. The deep allows it.
 3 Slender stingray
-3 Catfish | Striped catfish | Estuary catfish
-3 Stinging fish | Bullrout | Fortescue
-3 Sea anemone
-3 Tick | Paralysis tick | Ticks
-3 Golden orb weaver | Golden orb-weaver
-3 St Andrew's Cross spider | St Andrews Cross spider
+3 Catfish | Striped catfish | Estuary catfish | Eeltail catfish | Freshwater catfish | Fork-tailed catfish
+3 Stinging fish | Bullrout | Fortescue | Bullrout fish | Waspfish | Rabbitfish | Spinefoot | Old wife | Flathead | Red rock cod | Rock cod | Eastern fortescue | Freshwater stonefish
+3 Sea anemone | Anemones | Hell's fire anemone
+3 Tick | Paralysis tick | Ticks | Scrub tick | Ixodes holocyclus
+3 Golden orb weaver | Golden orb-weaver | Golden silk orb-weaver
+3 St Andrew's Cross spider | St Andrews Cross spider | St Andrew's Cross
 3 Daddy long legs | Daddy long-legs spider
 3 Jumping spider | Peacock spider
-3 Black house spider | Black house
-3 Garden orb weaver | Orb weaver
+3 Black house spider | Black house | Window spider
+3 Garden orb weaver | Orb weaver | Orb-weaving spider | Orb spider
 6 Morbakka | Morbakka jellyfish | Moreton Bay stinger | Fire jelly :: A large Irukandji-type jellyfish of Queensland waters, its sting can cause the same agonising Irukandji syndrome. Locals call it the fire jelly.
 x Snake | Snakes | Spider | Spiders | Jellyfish | Fish | Insect | Bug :: Which one? The deep wants a name.
 x Saltwater crocodile | Crocodile | Croc | Shark | Great white | Cassowary | Dropbear | Drop bear :: Deadly, but not venomous.
+# Widened 29 Nov 2026
+3+ Brown tree snake | Mangrove snake | Keelback | Red-naped snake | Yellow-naped snake | Golden-crowned snake | Dwyer's snake | Ornamental snake | Curl snake / Myall snake | De Vis' banded snake | Marsh snake | White-lipped snake | Crowned snake | Grey snake | Masters' snake | Hooded snake | Little whip snake | Mitchell's short-tailed snake | Coral snake / Australian coral snake | Desert banded snake | Moon snake | Dunmall's snake | Horned sea snake | Spine-bellied sea snake | Dubois' sea snake | Elegant sea snake | Olive-headed sea snake | Peninsula brown snake | Ingram's brown snake | Strap-snouted brown snake | Northern brown snake | Dusky brown snake | Pygmy mulga snake | Butler's mulga snake | Papuan black snake | Eastern small-eyed snake | Desert spadenose / Ringed snake | Black-headed snake | Southern dwarf crowned snake | Brown-headed snake | Shovel-nosed snake | Jan's banded snake | Half-girdled snake | Narrow-banded snake | Rosen's snake | Southern shovel-nosed snake | Little spotted snake | Black-striped snake | Black-naped snake | Northern tree funnel-web spider | Southern tree funnel-web spider | Darling Downs funnel-web | Port Macquarie funnel-web | Toowoomba funnel-web | Victorian funnel-web | Wishbone spider | Black wishbone spider | Whistling spider / Barking spider / Bird-eating spider / Queensland whistling tarantula / Australian tarantula | Sac spider / Yellow sac spider | Slender sac spider | Grey house spider | Badge huntsman | Net-casting spider / Ogre-faced spider | Spitting spider | Six-eyed sand spider | Bird-dropping spider | Christmas spider | Spiny orb-weaver | Leaf-curling spider | Tree-stump spider | Ant-mimicking spider | Flower spider / Crab spider | Lynx spider | Lace-web spider | Velvet spider | Comb-footed spider | Hairy stinger / Lion's mane jellyfish / Lion's mane | Jimble | Mauve stinger | Snottie / Snotty | Sea nettle | Upside-down jellyfish | Fire jellyfish | Stinging jellyfish | Barnes' jellyfish | Malo kingi / Malo | Flecker's box jellyfish | Chiropsella | Stinging sponge | Fire sponge | Bristle worm / Fireworm / Fire worm | Sea urchin / Sea urchins / Flower urchin / Fire urchin / Diadema | Geographic cone / Geography cone | Marbled cone | Tulip cone | Blue-lined octopus / Southern blue-ringed octopus / Greater blue-ringed octopus | Stargazer | Stinging catfish | Coral catfish / Striped eel catfish | Velvetfish | Soldierfish | Goblinfish | Devil scorpionfish | Zebra lionfish | Bearded ghoul / Ghoulfish | Fire ant / Red imported fire ant / Fire ants | Green ant / Green tree ant / Weaver ant | Inch ant | Assassin bug / Assassin bugs | Water bug / Giant water bug / Toe-biter | Stinging caterpillar / Cup moth caterpillar / Cup moth / Spitfire caterpillar | Bag moth | Indo-Pacific man o' war | Glaucus / Blue dragon / Blue sea dragon / Blue glaucus

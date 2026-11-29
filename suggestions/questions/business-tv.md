@@ -6,16 +6,16 @@ Rules: Any TV series, drama, comedy or reality show set mainly around a business
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (134 answers)
+## Accepted now (250 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (7)
 
 - Succession
-- The Office — The Office US | The Office UK
-- Shark Tank
-- The Apprentice — Celebrity Apprentice
+- The Office — The Office US | The Office UK | The Office Australia
+- Shark Tank — Shark Tank US
+- The Apprentice — Celebrity Apprentice | The Apprentice UK | The Apprentice Australia
 - Mad Men
 - Billions
 - Suits
@@ -30,14 +30,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Superstore
 - The IT Crowd
 - Better Call Saul
-- Breaking Bad
+- Breaking Bad — Breakin Bad
 - Ozark
 - Mr Selfridge
 - Dallas
 - Dynasty
 - Yellowstone
 - The Bear
-- Ted Lasso
+- Ted Lasso — Lasso
 - Utopia
 - Frontline
 - The Hollowmen
@@ -52,7 +52,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Selling Sunset
 - Property Brothers
 - Gruen — Gruen Transfer
-- Kitchen Nightmares — Ramsay's Kitchen Nightmares
+- Kitchen Nightmares — Ramsay's Kitchen Nightmares | Gordon Ramsay's Kitchen Nightmares
 - Hotel Hell
 - Bar Rescue
 - The Profit
@@ -72,7 +72,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Temptation
 - The Simpsons
 - Bob's Burgers
-- Brooklyn Nine-Nine
+- Brooklyn Nine-Nine — B99
 - Scrubs
 - Grey's Anatomy
 - ER
@@ -85,13 +85,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Veep
 - The West Wing
 - Arrested Development
-- Schitt's Creek
+- Schitt's Creek — Shitt's Creek
 - Kim's Convenience
 - Corner Gas
 - Cheers
 - Taxi
 - Fawlty Towers
-- Only Fools and Horses — Del Boy
+- Only Fools and Horses — Del Boy | Only Fools
 - Are You Being Served
 - Open All Hours
 - Black Books
@@ -107,7 +107,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Two Broke Girls
 - Halt and Catch Fire
 - Mythic Quest
-- Abbott Elementary
+- Abbott Elementary — Abbott
 - The Morning Show
 - Mrs America
 - Bad Sisters
@@ -151,6 +151,125 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - The Brittas Empire
 - The Rag Trade
 - Trevor's World of Sport
+
+### Tier 4: obscure (116)
+
+- Workaholics
+- Party Down
+- Peep Show
+- Extras
+- The Larry Sanders Show
+- Episodes
+- Entourage
+- Ballers
+- House of Lies
+- Dopesick
+- The Playlist
+- Dirty Money
+- American Greed
+- The Hotel Inspector
+- Million Dollar Listing LA
+- Flip or Flop
+- Fixer Upper
+- Below Deck
+- Deadliest Catch
+- Ice Road Truckers
+- Gold Rush
+- Outback Truckers
+- Outback Opal Hunters
+- Aussie Gold Hunters
+- Border Security
+- Airport
+- Airline
+- The Good Wife
+- The Good Fight
+- Boston Legal
+- Ally McBeal
+- LA Law
+- Damages
+- Janet King
+- Crownies
+- All Saints
+- Kath & Kim
+- Housos
+- Upper Middle Bogan
+- Colin from Accounts
+- The Newsreader
+- Fat Tony & Co
+- Diary of an Uber Driver
+- Aunty Donna's Coffee Café — Coffee Cafe
+- Trailer Park Boys
+- Die Höhle der Löwen
+- Tigers of Money
+- Golden Balls
+- Cash Cab
+- Rich House, Poor House
+- Back to the Floor
+- The Checkout
+- Money Talks
+- Squawk Box
+- Fast Money
+- Shark Tank India
+- Young Apprentice
+- Junior Apprentice
+- The Apprentice: You're Fired — You're Fired
+- The Paradise
+- Upstairs Downstairs
+- Downton Abbey
+- The Gilded Age
+- Falcon Crest
+- Knots Landing
+- Empire
+- Power
+- Weeds
+- The Wire
+- Gomorrah
+- McMafia
+- Top Boy
+- Snowfall
+- Griselda
+- Money Heist — La Casa de Papel
+- Hustle
+- Leverage
+- White Collar
+- Suits LA
+- Pearson
+- Franklin & Bash
+- Kitchen Confidential
+- Archer
+- Detroiters
+- The Repair Shop
+- Dickinson's Real Deal
+- Hardcore Pawn
+- Storage Hunters
+- Auction Hunters
+- Barter Kings
+- American Restoration
+- Counting Cars
+- Fast N' Loud
+- West Coast Customs
+- American Chopper — Orange County Choppers
+- Duck Dynasty
+- Cake Boss
+- Ace of Cakes
+- DC Cupcakes
+- Say Yes to the Dress
+- Ink Master
+- Project Runway
+- The Hills
+- Emily in Paris
+- Younger
+- The Bold Type
+- Girlboss
+- Halston
+- The Newsroom
+- Sports Night
+- Studio 60 on the Sunset Strip — Studio 60
+- The Mary Tyler Moore Show — Mary Tyler Moore
+- Frasier
+- Just Shoot Me
+- Spin City
+- Cybill
 
 ### Tier 6: rare jackpots (1)
 

@@ -6,77 +6,77 @@ Rules: Any famous real trial or court case, by its usual name or the name of the
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (170 answers)
+## Accepted now (398 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (12)
 
-- Nuremberg Trials — Nuremberg | Nuremberg trial | Nuremburg | Nuremberg Trials 1945
-- Salem Witch Trials — Salem | Salem witch trial | Witch trials | Salem trials
-- O J Simpson
+- Nuremberg Trials — Nuremberg | Nuremberg trial | Nuremburg | Nuremberg Trials 1945 | Nurnberg trials | Nuremberg tribunal | International Military Tribunal | Nazi war crimes trials | Nazi trials
+- Salem Witch Trials — Salem | Salem witch trial | Witch trials | Salem trials | Salem witch-hunt | The Crucible trials | Witch trials of Salem
+- O J Simpson — The People v. O.J. Simpson | People v Simpson | Juice
 - OJ
 - Simpson
 - Trial of the Century — OJ trial
-- Socrates — Trial of Socrates
+- Socrates — Trial of Socrates | Death of Socrates
 - Jesus — Trial of Jesus | Jesus Christ
 - Pontius Pilate — Pilate
 - Christ
-- Lindy Chamberlain — Chamberlain | Dingo trial | Azaria Chamberlain | A dingo took my baby | Dingo's got my baby | Michael Chamberlain
-- Ned Kelly — Kelly | Ned Kelly trial
+- Lindy Chamberlain — Chamberlain | Dingo trial | Azaria Chamberlain | A dingo took my baby | Dingo's got my baby | Michael Chamberlain | Azaria | Dingo baby
+- Ned Kelly — Kelly | Ned Kelly trial | Edward Kelly
 
 ### Tier 2: common (69)
 
-- Galileo — Trial of Galileo | Galileo Galilei
-- Scopes Trial — Scopes | Monkey Trial | Scopes Monkey Trial | John Scopes
-- Joan of Arc — Trial of Joan of Arc | Jeanne d'Arc
-- Oscar Wilde — Wilde | Trial of Oscar Wilde
-- Dreyfus — Dreyfus affair | Alfred Dreyfus | J'accuse
-- Brown v Board of Education — Brown v. Board | Brown versus Board of Education
-- Roe v Wade — Roe versus Wade | Roe
-- Mabo — Mabo v Queensland | Mabo case | Mabo decision | Eddie Mabo
-- Eichmann — Adolf Eichmann | Eichmann trial
+- Galileo — Trial of Galileo | Galileo Galilei | Galileo affair
+- Scopes Trial — Scopes | Monkey Trial | Scopes Monkey Trial | John Scopes | Tennessee v Scopes | State v Scopes | Inherit the Wind
+- Joan of Arc — Trial of Joan of Arc | Jeanne d'Arc | Saint Joan
+- Oscar Wilde — Wilde | Trial of Oscar Wilde | Queensberry trial | Gross indecency
+- Dreyfus — Dreyfus affair | Alfred Dreyfus | J'accuse | Captain Dreyfus
+- Brown v Board of Education — Brown v. Board | Brown versus Board of Education | Brown v Board of Ed
+- Roe v Wade — Roe versus Wade | Roe | Roe vs Wade | Roe v. Wade case
+- Mabo — Mabo v Queensland | Mabo case | Mabo decision | Eddie Mabo | Mabo v Queensland No 2 | Mabo No. 2
+- Eichmann — Adolf Eichmann | Eichmann trial | Eichmann in Jerusalem
 - Rivonia Trial — Rivonia | Nelson Mandela trial | Mandela | Treason Trial
-- Charles I — Trial of Charles I | King Charles I
-- Louis XVI — Trial of Louis XVI | Marie Antoinette | Trial of Marie Antoinette
+- Charles I — Trial of Charles I | King Charles I | Trial of King Charles I | Regicide
+- Louis XVI — Trial of Louis XVI | Marie Antoinette | Trial of Marie Antoinette | Trial of Louis Capet
 - Sacco and Vanzetti — Sacco | Vanzetti
-- Rosenbergs — Rosenberg trial | Julius and Ethel Rosenberg | Ethel Rosenberg | Julius Rosenberg
-- Chicago Seven — Chicago Eight | Trial of the Chicago 7
-- Lady Chatterley — Lady Chatterley trial | Lady Chatterley's Lover | R v Penguin Books
-- Michael Jackson — Michael Jackson trial | Conrad Murray
-- Johnny Depp — Depp v Heard | Amber Heard | Depp Heard trial
+- Rosenbergs — Rosenberg trial | Julius and Ethel Rosenberg | Ethel Rosenberg | Julius Rosenberg | Rosenberg case | Atom spies
+- Chicago Seven — Chicago Eight | Trial of the Chicago 7 | Trial of the Chicago Seven
+- Lady Chatterley — Lady Chatterley trial | Lady Chatterley's Lover | R v Penguin Books | Penguin Books trial
+- Michael Jackson — Michael Jackson trial | Conrad Murray | People v Jackson
+- Johnny Depp — Depp v Heard | Amber Heard | Depp Heard trial | Depp vs Heard | Heard trial
 - Ted Bundy — Bundy
-- Charles Manson — Manson | Manson Family | Tate murders
-- Saddam Hussein — Saddam | Trial of Saddam Hussein
-- Tokyo Trials — Tokyo Trial | International Military Tribunal for the Far East | Tojo
+- Charles Manson — Manson | Manson Family | Tate murders | Tate–LaBianca
+- Saddam Hussein — Saddam | Trial of Saddam Hussein | Iraqi Special Tribunal | Al-Dujail trial
+- Tokyo Trials — Tokyo Trial | International Military Tribunal for the Far East | Tojo | Tokyo war crimes trials | Tokyo tribunal
 - Harvey Weinstein — Weinstein
 - Bill Cosby — Cosby
 - Derek Chauvin — Chauvin | George Floyd trial
 - Elizabeth Holmes — Holmes | Theranos trial
 - Sam Bankman-Fried — SBF | Bankman-Fried | FTX trial
-- Bernie Madoff — Madoff
-- Enron — Enron trial | Ken Lay | Jeffrey Skilling | Skilling
-- Martha Stewart — Stewart
-- Al Capone — Capone
-- Donald Trump — Trump | Trump trial | Hush money trial | Trump impeachment | Impeachment
-- Bill Clinton — Clinton impeachment | Monica Lewinsky | Lewinsky
-- Nixon — Watergate | Watergate trials | United States v Nixon
+- Bernie Madoff — Madoff | Madoff scandal
+- Enron — Enron trial | Ken Lay | Jeffrey Skilling | Skilling | Enron scandal
+- Martha Stewart — Stewart | ImClone
+- Al Capone — Capone | Capone tax trial | Scarface
+- Donald Trump — Trump | Trump trial | Hush money trial | Trump impeachment | Impeachment | Trump hush money | Stormy Daniels | People v Trump
+- Bill Clinton — Clinton impeachment | Monica Lewinsky | Lewinsky | Lewinsky scandal
+- Nixon — Watergate | Watergate trials | United States v Nixon | Nixon impeachment | Watergate scandal
 - George Pell — Pell | Cardinal Pell
-- Ben Roberts-Smith — Roberts-Smith | BRS
-- Bruce Lehrmann — Lehrmann | Brittany Higgins
-- Ivan Milat — Milat | Backpacker murders
-- Snowtown — Snowtown murders | John Bunting
-- Martin Bryant — Port Arthur
-- Kathleen Folbigg — Folbigg
+- Ben Roberts-Smith — Roberts-Smith | BRS | Roberts-Smith defamation
+- Bruce Lehrmann — Lehrmann | Brittany Higgins | Lehrmann defamation | Lehrmann v Network Ten | Higgins trial
+- Ivan Milat — Milat | Backpacker murders | Belanglo
+- Snowtown — Snowtown murders | John Bunting | Bodies in barrels | Bodies in the barrels
+- Martin Bryant — Port Arthur | Port Arthur massacre
+- Kathleen Folbigg — Folbigg | Folbigg inquiry | Folbigg pardon
 - Schapelle Corby — Corby | Bali Nine | Andrew Chan | Myuran Sukumaran
 - Chris Dawson — Dawson | Teacher's Pet | Lynette Dawson
-- Breaker Morant — Morant | Harry Morant
-- Amanda Knox — Knox
-- Oscar Pistorius — Pistorius
-- Ghislaine Maxwell — Maxwell | Jeffrey Epstein | Epstein
-- Julian Assange — Assange
-- Chelsea Manning — Manning | Bradley Manning
-- Lizzie Borden — Borden
+- Breaker Morant — Morant | Harry Morant | Breaker Morant court martial
+- Amanda Knox — Knox | Meredith Kercher
+- Oscar Pistorius — Pistorius | Blade Runner trial | Reeva Steenkamp
+- Ghislaine Maxwell — Maxwell | Jeffrey Epstein | Epstein | Epstein case
+- Julian Assange — Assange | Assange extradition | WikiLeaks
+- Chelsea Manning — Manning | Bradley Manning | Manning court martial
+- Lizzie Borden — Borden | Borden murders | Lizzie Borden took an axe
 - Dr Crippen — Crippen | Hawley Crippen
 - Jack the Ripper
 - Guy Fawkes — Fawkes | Gunpowder Plot
@@ -85,19 +85,19 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - William Wallace — Wallace
 - Captain Kidd — William Kidd | Kidd
 - Bounty mutineers — Bounty court martial | Mutiny on the Bounty
-- Lord Haw-Haw — William Joyce | Joyce
+- Lord Haw-Haw — William Joyce | Joyce | Haw Haw
 - Ruth Ellis — Ellis
 - Derek Bentley — Bentley | Let him have it
 - Profumo — Profumo affair | Stephen Ward | Christine Keeler | Keeler
-- Jeremy Thorpe — Thorpe
+- Jeremy Thorpe — Thorpe | Thorpe affair
 - Birmingham Six — Guildford Four | Maguire Seven | Bloody Sunday inquiry
-- Lockerbie — Lockerbie trial | Megrahi | Abdelbaset al-Megrahi
+- Lockerbie — Lockerbie trial | Megrahi | Abdelbaset al-Megrahi | Lockerbie bombing trial
 - Rubin Carter — Hurricane | Rubin Hurricane Carter
 - Scottsboro Boys — Scottsboro
 - Leopold and Loeb — Leopold | Loeb
-- Lindbergh kidnapping — Bruno Hauptmann | Hauptmann | Lindbergh
+- Lindbergh kidnapping — Bruno Hauptmann | Hauptmann | Lindbergh | Lindbergh baby
 
-### Tier 3: known to fans (87)
+### Tier 3: known to fans (315)
 
 - Slobodan Milošević
 - Milosevic
@@ -109,7 +109,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - ICTY
 - Joe Cinque
 - Anu Singh
-- Erin Patterson — Patterson
+- Erin Patterson — Patterson | Mushroom cook | Death cap mushroom trial | Beef Wellington trial
 - Mushroom trial — Mushroom murders | Leongatha mushroom
 - Carl Williams — Williams
 - Underbelly
@@ -142,25 +142,25 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cole v Whitfield
 - Cubillo
 - Bropho
-- Trial of the Templars — Knights Templar
+- Trial of the Templars — Knights Templar | Templar trials | Jacques de Molay
 - Jan Hus — Hus
 - Giordano Bruno — Bruno
 - Thomas Cranmer — Cranmer
 - Walter Raleigh — Sir Walter Raleigh
 - Earl of Essex
-- Earl of Strafford
-- Warren Hastings — Hastings
-- Queen Caroline
+- Earl of Strafford — Strafford
+- Warren Hastings — Hastings | Hastings impeachment
+- Queen Caroline — Caroline of Brunswick
 - Titus Oates
 - Seven Bishops
 - John Peter Zenger — Zenger
 - Aaron Burr — Burr
-- Lincoln conspirators — Mary Surratt
+- Lincoln conspirators — Mary Surratt | Booth conspirators
 - Andrew Johnson impeachment
 - Mata Hari
 - Roger Casement — Casement
 - Nikolai Bukharin — Bukharin
-- Moscow Trials — Show trials
+- Moscow Trials — Show trials | Great Purge trials | Stalin show trials
 - Slánský trial
 - Rajk trial
 - Gang of Four
@@ -168,7 +168,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Gilles de Rais
 - Elizabeth Báthory — Bathory
 - Pendle witches — Pendle witch trials
-- North Berwick witch trials
+- North Berwick witch trials — Berwick witches
 - Würzburg witch trials
 - Matthew Hopkins
 - Cagliostro
@@ -186,6 +186,234 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mr Cruel
 - Truro murders
 - Beaumont children
+- Hurricane Carter
+- Kyle Rittenhouse — Rittenhouse
+- Casey Anthony — Casey Anthony trial
+- Scott Peterson — Peterson
+- Jodi Arias — Arias
+- Phil Spector — Spector
+- Robert Blake
+- Menendez brothers — Menendez | Lyle and Erik Menendez
+- Rodney King — Rodney King trial | LAPD officers
+- Trayvon Martin — George Zimmerman | Zimmerman
+- Alex Murdaugh — Murdaugh
+- Karen Read
+- Diddy — Sean Combs | P Diddy | Puff Daddy | Combs trial
+- R Kelly
+- Bryan Kohberger — Kohberger | Idaho murders
+- Luigi Mangione — Mangione
+- Gypsy Rose — Gypsy Rose Blanchard
+- Steven Avery — Avery | Making a Murderer | Brendan Dassey
+- Adnan Syed — Serial | Hae Min Lee
+- West Memphis Three — Paradise Lost
+- Central Park Five — Exonerated Five
+- Jeffrey Dahmer — Dahmer
+- John Wayne Gacy — Gacy
+- Son of Sam — David Berkowitz
+- Zodiac
+- Unabomber — Ted Kaczynski | Kaczynski
+- Timothy McVeigh — McVeigh | Oklahoma City bombing
+- Tsarnaev — Boston Marathon bombing | Dzhokhar Tsarnaev
+- Zacarias Moussaoui — Moussaoui
+- Khalid Sheikh Mohammed — KSM | Guantanamo trials | 9/11 trials
+- Anders Breivik — Breivik
+- Brenton Tarrant — Tarrant | Christchurch
+- Dominique Pelicot — Pelicot | Gisèle Pelicot | Mazan trial
+- Gerry Adams
+- Nelson Mandela Treason Trial
+- Steve Biko inquest
+- Gandhi trial — Great Trial of 1922 | Mahatma Gandhi
+- Bhagat Singh — Lahore Conspiracy Case
+- Nathuram Godse — Godse
+- Red Fort trials — INA trials
+- Alfred Dreyfus court martial
+- Émile Zola trial — Zola
+- Captain Alfred
+- Jesus before Pilate — Sanhedrin
+- Paul before Agrippa
+- Thomas Becket
+- Martin Luther — Diet of Worms
+- William Tyndale — Tyndale
+- Basque witch trials
+- Spanish Inquisition — Inquisition | Auto-da-fé
+- Archbishop Laud
+- Captain Bligh
+- John Brown — Harpers Ferry
+- Lizzie Borden case
+- Ceaușescu — Ceaușescu trial | Nicolae Ceaușescu
+- Pinochet — Pinochet case
+- Fujimori — Alberto Fujimori
+- Charles Taylor — Taylor
+- Hissène Habré — Habre
+- Khmer Rouge Tribunal — Khmer Rouge trials | Duch | Kang Kek Iew
+- Rwanda tribunal — ICTR | Akayesu
+- Ríos Montt
+- Mubarak trial — Hosni Mubarak
+- Gaddafi — Saif al-Islam
+- Yoon Suk Yeol
+- Park Geun-hye
+- Lula — Lula trial | Lava Jato | Car Wash | Operation Car Wash
+- Bolsonaro — Jair Bolsonaro trial
+- Berlusconi — Bunga bunga
+- Sarkozy — Nicolas Sarkozy
+- Netanyahu — Netanyahu trial
+- Imran Khan
+- Alexei Navalny — Navalny
+- Pussy Riot
+- Khodorkovsky — Mikhail Khodorkovsky
+- Ai Weiwei
+- Jimmy Lai
+- Hong Kong 47
+- Aung San Suu Kyi — Suu Kyi
+- Anwar Ibrahim — Anwar sodomy trial
+- Ninoy Aquino
+- Marcos
+- Lee Kuan Yew
+- Lindy Chamberlain royal commission — Morling inquiry
+- Bradley Murdoch — Peter Falconio | Falconio
+- Joanne Lees
+- Keli Lane — Lane
+- Rovana Sefton
+- Gordon Wood — Caroline Byrne
+- Robert Xie — Lin family
+- Simon Gittany
+- Daniel Morcombe — Brett Cowan | Cowan
+- Jill Meagher — Adrian Bayley
+- Gerard Baden-Clay — Baden-Clay | Allison Baden-Clay
+- Rolf Harris
+- Robert Hughes
+- Graham Ashton
+- Alan Jones
+- Geoffrey Rush — Rush v Nationwide
+- Rebel Wilson — Wilson v Bauer
+- Barnaby Joyce
+- Craig Thomson
+- Eddie Obeid — Obeid
+- Ian Macdonald
+- Gladys Berejiklian — ICAC
+- Christian Porter
+- Peter Dutton
+- Kerry Packer
+- Lionel Murphy
+- Juni Morosi
+- Dismissal
+- Hilton bombing — Hilton Hotel bombing
+- Granny killer — John Glover
+- Moorhouse
+- Leigh Leigh
+- Anita Cobby — Cobby murder
+- Azaria inquest
+- Truscott — Steven Truscott
+- David Milgaard
+- Guy Paul Morin
+- Donald Marshall
+- Robert Pickton — Pickton
+- Paul Bernardo — Bernardo | Karla Homolka | Homolka
+- Arthur Allan Thomas
+- Teina Pora
+- David Bain — Bain | Bain family
+- Mark Lundy — Lundy
+- Scott Watson — Watson
+- Peter Ellis — Christchurch Civic Creche
+- Rainbow Warrior trial — Rainbow Warrior bombing
+- Parker–Hulme — Heavenly Creatures | Juliet Hulme | Anne Perry
+- Minnie Dean
+- Ewen Macdonald
+- Grace Millane — Millane
+- Mark Lundy retrial
+- Shipman — Harold Shipman | Dr Death
+- Fred West — Rose West | Wests | Cromwell Street
+- Moors murders — Ian Brady | Myra Hindley | Brady and Hindley
+- Yorkshire Ripper — Peter Sutcliffe | Sutcliffe
+- Kray twins — Krays | Ronnie Kray | Reggie Kray
+- Great Train Robbery — Train robbers | Ronnie Biggs
+- Lucy Letby — Letby
+- Stephen Lawrence — Lawrence trial | Gary Dobson | David Norris
+- Jamie Bulger — James Bulger | Bulger trial | Venables | Thompson and Venables
+- Soham — Ian Huntley
+- Jeremy Bamber — White House Farm
+- Barry George — Jill Dando
+- Sally Clark
+- Angela Cannings
+- Colin Pitchfork
+- Craig and Bentley
+- Christie — John Christie | Timothy Evans | 10 Rillington Place
+- Hanratty — James Hanratty | A6 murder
+- Oz trial — Oz obscenity trial
+- Spycatcher — Peter Wright
+- McLibel — McDonald's v Steel
+- Jonathan Aitken — Aitken
+- Jeffrey Archer — Archer
+- Rebekah Brooks — Andy Coulson | Phone hacking trial
+- Max Clifford
+- Harry and Meghan
+- Prince Harry — Prince Harry v Mirror
+- Vardy — Coleen Rooney | Wagatha Christie | Rebekah Vardy
+- Chicago Black Sox — Black Sox scandal | Shoeless Joe Jackson
+- Mumia Abu-Jamal — Mumia
+- Leonard Peltier — Peltier
+- Angela Davis
+- Huey Newton
+- Bobby Seale
+- Patty Hearst — Hearst
+- Claus von Bülow — Von Bulow
+- Jean Harris
+- Lorena Bobbitt — Bobbitt
+- Marv Albert
+- Michael Vick
+- Mike Tyson — Tyson trial
+- Kobe Bryant case
+- Aaron Hernandez — Hernandez
+- Ray Rice
+- Pete Rose
+- Barry Bonds
+- Roger Clemens
+- Lance Armstrong
+- Tonya Harding — Harding
+- Nancy Kerrigan
+- Jussie Smollett — Smollett
+- Winona Ryder
+- Paris Hilton
+- Lindsay Lohan
+- Britney Spears conservatorship — Free Britney
+- Gwyneth Paltrow — Paltrow ski trial | Ski trial
+- Alec Baldwin — Rust trial | Rust shooting
+- Johnny Depp v The Sun — Depp v News Group
+- Blake Lively — Justin Baldoni
+- Taylor Swift groping trial — Taylor Swift
+- Ed Sheeran — Thinking Out Loud trial
+- Led Zeppelin — Stairway to Heaven trial
+- Blurred Lines — Robin Thicke | Pharrell
+- George Harrison — My Sweet Lord | He's So Fine
+- Men at Work — Kookaburra | Down Under case
+- Napster
+- Sony v Universal — Betamax case
+- Apple v Samsung
+- Google antitrust — United States v Google
+- Microsoft antitrust — United States v Microsoft
+- Standard Oil — Standard Oil case
+- AT&T breakup
+- Epic v Apple
+- Oracle v Google
+- Big Tobacco — Tobacco trials | Cipollone
+- Erin Brockovich — Hinkley | PG&E
+- McDonald's coffee case — Hot coffee | Liebeck v McDonald's | Stella Liebeck
+- Love Canal case
+- Exxon Valdez
+- Deepwater Horizon — BP oil spill trial
+- Purdue Pharma — Sackler | Sacklers | OxyContin
+- Johnson & Johnson talc — Talc trial
+- Bayer Roundup — Roundup | Monsanto
+- Thalidomide — Thalidomide case
+- Hardie — James Hardie
+- Robodebt — Robodebt royal commission
+- Hayne royal commission — Banking royal commission
+- Juukan Gorge
+- Grenfell inquiry — Grenfell
+- Hillsborough inquest — Hillsborough | Hillsborough inquests
+- Post Office scandal — Post Office Horizon | Horizon | Bates v Post Office | Mr Bates
+- Infected blood inquiry
+- Bloody Sunday
 
 ### Tier 6: rare jackpots (2)
 

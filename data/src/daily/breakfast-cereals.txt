@@ -6,9 +6,9 @@ rules: Any brand or kind of breakfast cereal, by its name.
 ---
 1 Weet-Bix | Weetbix | Weet Bix | Weetabix
 1 Corn Flakes | Cornflakes | Kellogg's Corn Flakes
-1 Coco Pops | Cocoa Pops | Coco Puffs | Cocoa Puffs
+1 Coco Pops | Cocoa Pops | Coco Puffs | Cocoa Puffs | Choco Krispies | Coco Rice
 1 Nutri-Grain | Nutrigrain | Nutri Grain
-1 Rice Bubbles | Rice Krispies
+1 Rice Bubbles | Rice Krispies | Rice Crispies
 1 Froot Loops | Fruit Loops
 1 Cheerios
 2 Special K
@@ -17,13 +17,13 @@ rules: Any brand or kind of breakfast cereal, by its name.
 2 Frosties | Frosted Flakes
 2 Crunchy Nut | Crunchy Nut Corn Flakes
 2 All-Bran | All Bran
-2 Muesli | Bircher muesli | Toasted muesli
-2 Porridge | Oats | Oatmeal | Rolled oats | Uncle Tobys Oats | Quick Oats
+2 Muesli | Bircher muesli | Toasted muesli | Bircher | Swiss muesli
+2 Porridge | Oats | Oatmeal | Rolled oats | Uncle Tobys Oats | Quick Oats | Instant oats | Overnight oats | Steel-cut oats | Quaker Oats
 2 Granola
-2+ Mini-Wheats / Mini Wheats / Frosted Mini-Wheats | Shredded Wheat
-2+ Honey Smacks / Honey Puffs | Sugar Puffs | Golden Nuggets
+2+ Mini-Wheats / Mini Wheats / Frosted Mini-Wheats | Shredded Wheat / Uncle Tobys Shredded Wheat
+2+ Honey Smacks / Honey Puffs / Sugar Smacks / Smacks | Sugar Puffs / Honey Monster Puffs | Golden Nuggets
 2 Lucky Charms
-2+ Cinnamon Toast Crunch / Cini Minis
+2+ Cinnamon Toast Crunch / Cini Minis / Cinnamon Grahams / Curiously Cinnamon
 2 Cap'n Crunch | Captain Crunch
 2 Trix
 2 Golden Grahams
@@ -39,7 +39,7 @@ rules: Any brand or kind of breakfast cereal, by its name.
 2 Apple Jacks
 3 Corn Pops
 3 Bran Flakes
-3+ Chex / Rice Chex / Corn Chex
+3+ Chex / Rice Chex / Corn Chex / Wheat Chex
 3 Kix
 3 Grape-Nuts | Grape Nuts
 3+ Puffed Wheat | Puffed Rice
@@ -52,3 +52,5 @@ rules: Any brand or kind of breakfast cereal, by its name.
 6 Granula :: The first cold breakfast cereal, made in 1863 in New York from baked graham flour. The nuggets had to be soaked overnight before anyone could chew them.
 x Cereal | Breakfast | Milk | Bowl | Toast | Eggs | Bacon :: Which cereal? The deep wants a name.
 x Kellogg's | Kelloggs | Sanitarium | Uncle Tobys | Nestlé | General Mills :: The company, not the cereal. Which one?
+# Widened 29 Nov 2026
+4+ Wheaties | Total | Life cereal / Life | Quaker Life | Honey Bunches of Oats | Cocoa Krispies | Fruit 'n Fibre / Fruit and Fibre | Weetos | Coco Shreddies / Frosted Shreddies | Lion cereal | Nesquik cereal | Optivita | Oat Bran | Kellogg's Special K Red Berries / Special K Red Berries | Uncle Tobys Oat Brits / Oat Brits | Weet-Bix Bites / Weet-Bix Blends | Bran Buds | Kellogg's Guardian / Guardian | Reese's Puffs / Reese's Cereal | Oreo O's | Quisp | Kaboom | Peanut Butter Crunch | Crunch Berries | Cap'n Crunch's Crunch Berries | Honeycomb | Cracklin' Oat Bran | Fiber One | Kashi | Post Toasties | Alpha-Bits / Alphabets | Waffle Crisp | Product 19 | Smart Start | Mueslix | Basic 4 | Barbara's Puffins / Puffins | Nature's Path | Malt-O-Meal | Weet-Bix Hi-Bran | Carman's Granola Clusters | Freedom Foods | Ready Brek Chocolate | Weeties | Puffed Corn | Puffed quinoa | Cream of Rice | Grits | Wheat germ

@@ -4,37 +4,37 @@ category: food
 flavor: Sizzling on the barbecue, rare or well done. The deep likes its meat very, very rare.
 rules: Any cut of beef or style of steak, by its butcher's or common name.
 ---
-1 Rump | Rump steak
-1 Scotch fillet | Ribeye | Rib eye | Rib-eye | Scotch
-1 Sirloin | Porterhouse | Striploin | New York strip | Strip steak
+1 Rump | Rump steak | Rump roast | Top sirloin
+1 Scotch fillet | Ribeye | Rib eye | Rib-eye | Scotch | Scotch filet | Rib fillet | Entrecôte | Spencer steak | Beauty steak
+1 Sirloin | Porterhouse | Striploin | New York strip | Strip steak | NY strip | Kansas City strip | Contre-filet | Faux-filet | Top loin
 1 T-bone | T bone | Tbone
-1 Eye fillet | Fillet | Tenderloin | Filet mignon | Fillet steak
-1 Mince | Mincemeat | Ground beef | Beef mince
-2 Brisket
-2 Chuck | Chuck steak | Blade | Blade steak
-2 Topside
-2 Silverside | Corned beef
+1 Eye fillet | Fillet | Tenderloin | Filet mignon | Fillet steak | Eye filet | Filet | Tournedos | Medallions | Fillet mignon | Filet mignonette
+1 Mince | Mincemeat | Ground beef | Beef mince | Minced beef | Hamburger mince | Lean mince | Premium mince | Hamburger meat
+2 Brisket | Point brisket | Flat brisket | Brisket point | Brisket flat | Deckle
+2 Chuck | Chuck steak | Blade | Blade steak | Chuck roast | Chuck eye | Chuck eye roll | Chuck tender | Blade roast | Top blade | Chuck flap | Mock tender
+2 Topside | Topside roast | Top round | Inside round | London broil
+2 Silverside | Corned beef | Bottom round | Outside flat | Salt beef
 2 Round | Round steak
-2 Oyster blade | Flat iron | Flat iron steak
-2 Skirt | Skirt steak
-2 Flank | Flank steak
-2 Hanger | Hanger steak | Butcher's steak
-2 Tri-tip | Tri tip
-2 Short ribs | Short rib | Beef ribs | Ribs
-2 Tomahawk | Tomahawk steak | Cowboy steak
-2 Prime rib | Rib roast | Standing rib roast
-2 Osso buco | Osso bucco | Shin | Shank | Gravy beef
-2 Oxtail | Ox tail
-2 Cheek | Beef cheek | Beef cheeks
-2 Picanha | Rump cap | Coulotte
-2 Tongue | Ox tongue
-2 Bavette
-2 Denver steak
+2 Oyster blade | Flat iron | Flat iron steak | Butler's steak
+2 Skirt | Skirt steak | Inside skirt | Outside skirt | Thin skirt | Arrachera | Fajita steak
+2 Flank | Flank steak | Bavette d'aloyau
+2 Hanger | Hanger steak | Butcher's steak | Onglet | Hanging tender | Hangar steak
+2 Tri-tip | Tri tip | Triangle steak | Santa Maria steak | Bottom sirloin | Tri-tip roast
+2 Short ribs | Short rib | Beef ribs | Ribs | Flanken | Flanken ribs | Galbi | Kalbi | Asado ribs | Plate ribs | Dino ribs | Back ribs | Chuck ribs | Spare ribs
+2 Tomahawk | Tomahawk steak | Cowboy steak | Tomahawk ribeye | Axe handle steak | Bone-in ribeye | Cowboy ribeye
+2 Prime rib | Rib roast | Standing rib roast | Standing rib | Rib of beef | Fore rib | Wing rib | Roast beef | Sunday roast
+2 Osso buco | Osso bucco | Shin | Shank | Gravy beef | Fore shank | Hind shank | Shin of beef | Gravy meat
+2 Oxtail | Ox tail | Beef tail
+2 Cheek | Beef cheek | Beef cheeks | Ox cheek
+2 Picanha | Rump cap | Coulotte | Top sirloin cap | Sirloin cap | Culotte | Picana
+2 Tongue | Ox tongue | Lengua
+2 Bavette | Flap meat | Sirloin flap
+2 Denver steak | Denver cut
 2 Spider steak
-2 Cube roll
+2 Cube roll | Rib roll
 2 Knuckle
-2 Eye round | Eye of round
-3 Point end | Navel end
+2 Eye round | Eye of round | Eye of the round | Round roast
+3 Point end | Navel end | Brisket point end | Navel end brisket
 3 Chateaubriand
 3~ Wagyu :: A breed of cattle, not a cut, but it ends up on the plate. The deep allows it.
 3~ Kobe :: Beef from a place, not a cut. The deep lets it sizzle in.
@@ -43,7 +43,14 @@ rules: Any cut of beef or style of steak, by its butcher's or common name.
 3 Club steak | Delmonico
 3 Minute steak
 3~ Schnitzel | Beef schnitzel :: A way of cooking rather than a cut. The deep allows it.
-3~ Jerky :: Dried beef rather than a cut. The deep chews it anyway.
+3~ Jerky | Biltong :: Dried beef rather than a cut. The deep chews it anyway.
 3~ Pastrami :: Cured beef rather than a cut. The deep allows it.
-6 Spinalis | Ribeye cap | Spinalis dorsi :: The curved outer muscle of the ribeye, called the best bite on the steer by many butchers. One cow gives only a few small strips of it.
+6 Spinalis | Ribeye cap | Spinalis dorsi | Rib cap :: The curved outer muscle of the ribeye, called the best bite on the steer by many butchers. One cow gives only a few small strips of it.
 x Beef | Meat | Cow | Bull | Burger | Sausage | Pork | Lamb | Chicken :: Which cut? The deep wants a name.
+# Widened 29 Nov 2026
+3+ Kansas City steak | Wing steak | Shell steak | Ambassador steak | Sirloin tip / Knuckle tip / Round tip | Ball tip | Thick flank | Thin flank | Petite tender / Teres major / Shoulder tender | Ranch steak | Shoulder clod / Clod | Chuck clod | Shoulder steak | Brick | Bolar blade / Bolar roast | 7-bone roast / Seven-bone steak | Under blade / Chuck roll | Neck / Beef neck / Neck chops | Las Vegas strip | Sierra steak | Rib finger / Finger meat / Intercostals / Rib fingers | Rib tips | Plate / Short plate / Navel | Beef belly / Navel plate | Sirloin butt | Top butt | Bottom butt | Rump tail | Heel / Heel muscle / Heel of round | Silverside eye / Eye of silverside | Outside round | Rump eye | Stir-fry strips / Stir fry beef | Diced beef / Stewing steak / Stewing beef / Casserole steak | Braising steak | Kabob / Kebab meat / Beef kebabs | Rolled rib / Rolled rib roast | Rolled brisket
+3+ Dry-aged / Dry aged beef / Dry-aged ribeye
+3+~ Sweetbreads / Sweetbread | Tripe honeycomb / Honeycomb tripe | Beef tendon / Tendon | Ox heart | Ox liver / Calf's liver / Calves liver | Ox kidney / Steak and kidney | Beef suet / Suet | Tallow / Beef tallow / Dripping / Beef dripping | Beef bones / Soup bones / Knuckle bones | Marrow | Brain / Brains / Beef brain | Testicles / Rocky Mountain oysters / Prairie oysters :: Offal, odds and ends rather than a cut, but the butcher sells it. The deep allows it.
+3+~ Angus / Black Angus / Angus beef | Hereford | Shorthorn | Brahman | Murray Grey | Charolais | Limousin | Simmental | Galloway | Highland / Highland cattle | Longhorn / Texas Longhorn | Chianina | Piedmontese | Hanwoo | Matsusaka beef / Matsusaka | Omi beef | Mishima | Rubia Gallega / Galician beef :: A breed or a label, not a cut, but it ends up on the plate. The deep allows it.
+3 Pot roast | Pot roast beef
+3 Steak tartare | Beef tartare | Tartare

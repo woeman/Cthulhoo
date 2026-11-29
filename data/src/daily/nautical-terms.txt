@@ -4,40 +4,40 @@ category: language
 flavor: Port, starboard, and a few words not fit for polite company. The deep speaks fluent sailor.
 rules: Any word for part of a ship or boat, or any term sailors use, by its name.
 ---
-1 Port
-1 Starboard
-1 Bow
-1 Stern
-1 Deck
+1 Port | Port side | Larboard
+1 Starboard | Starboard side | Stbd
+1 Bow | Bows | Bow of a ship
+1 Stern | Sternpost
+1 Deck | Main deck | Upper deck | Lower deck | Top deck | Below deck
 1 Mast
-1 Anchor
+1 Anchor | Drop anchor | Weigh anchor | Anchors aweigh
 1 Hull
-2 Keel
+2 Keel | Even keel | On an even keel
 2 Rudder
 2 Helm | Wheel | Tiller
 2+ Sail / Sails | Mainsail | Jib | Spinnaker
-2 Galley
+2 Galley | Ship's galley
 2 Cabin | Berth | Bunk
 2 Hatch
-2 Porthole
+2 Porthole | Scuttle hole
 2 Crow's nest
-2 Rigging
+2 Rigging | Standing rigging | Running rigging
 2 Boom
 2 Bilge | Bilges
-2 Ahoy | Ahoy there
-2 Aye aye | Aye
+2 Ahoy | Ahoy there | Land ahoy | Land ho
+2 Aye aye | Aye | Aye aye captain | Aye aye sir
 2 Avast | Avast ye
-2 Knot | Knots
+2 Knot | Knots | Bowline | Reef knot | Clove hitch | Sheet bend | Figure-eight knot | Figure of eight
 2 Fathom | Fathoms
 2 Nautical mile
-2 Mayday
+2 Mayday | Mayday mayday | SOS
 2 Man overboard
 2 Aft
 2 Fore | Forward
 2 Abaft
-2 Leeward | Windward | Lee
+2 Leeward | Windward | Lee | Windward side | Lee side | Leeward side | Weather side
 2 Bulkhead
-2 Gangplank | Gangway
+2 Gangplank | Gangway | Gangboard
 2 Poop deck
 2 Forecastle | Fo'c'sle
 2 Quarterdeck
@@ -51,21 +51,21 @@ rules: Any word for part of a ship or boat, or any term sailors use, by its name
 3 Bollard
 3 Cleat
 3 Halyard | Sheet | Line
-3 Bosun | Boatswain
+3 Bosun | Boatswain | Bos'n | Boatswain's mate | Bosun's chair
 3 Coxswain | Cox
-3 Skipper | Captain
+3 Skipper | Captain | Skip | Cap'n
 3 First mate | Mate
 3 Deckhand | Swab | Swabbie
 3 Landlubber
 3 Shipshape
-3 Batten down the hatches
+3 Batten down the hatches | Batten the hatches | Batten down
 3 Splice the mainbrace
 3 Walk the plank
 3~ Shiver me timbers :: More pirate film than real sailor, but the deep cannot resist.
 3 Davy Jones' locker | Davy Jones's locker | Davy Jones
 3 Scuttle | Scuttlebutt
 3 Bulwark
-3 Gunwale | Gunnel
+3 Gunwale | Gunnel | Gunwhale
 3 Transom
 3 Prow
 3 Stem
@@ -79,7 +79,7 @@ rules: Any word for part of a ship or boat, or any term sailors use, by its name
 3 Sextant
 3 Compass | Binnacle
 3 Log | Logbook
-3 Ensign | Jolly Roger
+3 Ensign | Jolly Roger | Red Ensign | Blue Ensign | White Ensign
 3+ Tack / Tacking | Jibe / Gybe
 3 Heave to
 3 Leeway
@@ -87,15 +87,15 @@ rules: Any word for part of a ship or boat, or any term sailors use, by its name
 3 Bilge rat
 3 Grog
 3 Hardtack
-3 Doldrums
-3 Dog watch | Watch
-3 Bells | Eight bells
+3 Doldrums | In the doldrums
+3 Dog watch | Watch | First watch | Middle watch | Morning watch | Forenoon watch | Afternoon watch
+3 Bells | Eight bells | Ship's bell
 3 Squall
 3 Swell
 3 Wake
 3+ Flotsam | Jetsam | Lagan | Derelict
 3 Mooring | Moor
-3+ Dock | Quay | Wharf | Pier | Jetty
+3+ Dock / Dockside / Marina | Quay | Wharf | Pier | Jetty
 3 Hawser
 3 Painter
 3 Fender
@@ -112,3 +112,7 @@ rules: Any word for part of a ship or boat, or any term sailors use, by its name
 4 Topgallant | Royal
 6 Futtock shrouds | Futtocks :: Short iron rods or ropes running from the mast up to the edge of the fighting top. Sailors climbing past them hung almost upside down.
 x Ship | Boat | Sea | Ocean | Sailor | Pirate | Navy | Water :: Which word? The deep wants the sailor's term.
+# Widened 29 Nov 2026
+2+ Abeam | Astern / Full astern | Ahead / Full ahead / Full steam ahead | Amidships / Midships | Athwartships | Aboard / On board | Ashore | Aloft | Alongside | Adrift | Aground / Run aground | Afloat | Aweigh | Becalmed | Capsize / Capsized | Founder / Foundered | Scuttled | Shipwreck / Wreck | Sea legs / Find your sea legs | Seasick / Seasickness | Shore leave | Bell-bottoms | Pea coat / Peacoat | Sou'wester / Southwester | Oilskins | Ditty bag | Hammock | Mess / Mess deck / Messmate | Wardroom | Bridge | Wheelhouse | Chart room / Chartroom | Engine room | Boiler room | Orlop / Orlop deck | Gun deck | Lido deck | Sun deck | Promenade deck | Poop | Fantail | Taffrail | Rail / Railing | Stanchion | Scupper / Scuppers | Hawsehole / Hawsepipe | Chain locker | Anchor chain / Cable | Kedge / Kedge anchor | Sea anchor / Drogue | Mooring line / Mooring lines | Warp | Bitts | Fairlead | Winch | Block and tackle / Block / Tackle | Sheave | Shackle | Thimble | Grommet | Marlinspike / Marlin spike | Fid | Monkey's fist | Lanyard | Whipping | Seizing | Splice / Eye splice | Belay / Belay that | Make fast | Cast off | Hoist | Haul / Heave / Heave ho / Heave-ho | Two six heave | Trim / Trim the sails | Reef / Reefing / Reef the sails | Furl / Furled | Luff / Luffing | Leech | Clew | Batten | Boom vang / Vang | Kicker | Traveller | Outhaul | Downhaul | Cunningham | Topping lift | Backstay | Forestay | Headstay | Jackstay | Spreaders | Crosstrees | Masthead | Truck | Topmast | Jib boom | Martingale / Dolphin striker | Bobstay | Gaff rig / Gaff-rigged | Square rig / Square-rigged | Fore-and-aft rig | Lateen / Lateen sail | Genoa / Genny | Staysail | Topsail | Foresail | Mainsheet | Jibsheet / Jib sheet | Gennaker | Code zero | Storm jib | Trysail | Studding sail / Stunsail | Skysail / Moonraker
+2+ Close-hauled / Close hauled | Beam reach / Broad reach / Close reach / Reach | Running / Run / Downwind | Upwind / Beat / Beating | Point of sail | In irons | Bear away / Bear off | Head up | Come about / Coming about / Ready about / Lee-oh / Lee ho | Gybe-oh / Jibe ho | Heel / Heeling | Pitch / Pitching | Roll / Rolling | Yaw / Yawing | Broach / Broaching | Pitchpole | Knockdown | Weather helm | Lee helm | Dead reckoning | Celestial navigation | Chart / Nautical chart / Sea chart | Chartplotter | Sonar | Echo sounder / Depth sounder | Lead line / Sounding / Soundings | Mark twain | By the mark | Log line / Chip log | Chronometer | Octant / Quadrant / Astrolabe | Lighthouse | Lightship | Buoy / Buoys | Channel marker / Port marker / Starboard marker | Cardinal mark | Beacon | Sea mark | Foghorn / Fog horn | Helmsman / Wheelman | Lookout | Navigator | Purser | Quartermaster | Midshipman / Middy | Petty officer | Able seaman / AB / Able-bodied seaman | Ordinary seaman | Cabin boy | Powder monkey | Ship's cook / Cookie | Ship's surgeon / Sawbones | Shipwright | Sailmaker | Stevedore / Docker / Longshoreman | Harbourmaster / Harbour master | Pilot / Harbour pilot | Tug / Tugboat | Lighter | Barge | Ferry | Tender boat | Launch | Pinnace | Cutter | Sloop | Ketch | Yawl | Schooner | Brigantine | Barque / Bark | Clipper | Frigate | Corvette | Destroyer | Galleon | Man-of-war / Man o' war | Ship of the line | Junk | Dhow | Felucca | Coracle | Punt | Skiff | Rowboat / Rowing boat | Oar / Oars | Rowlock / Oarlock | Sculling / Scull
+2+ Shanghaied / Shanghai | Press gang / Pressganged | Mutiny / Mutineer | Cat o' nine tails / Cat-o'-nine-tails | Flogging round the fleet | Marooned / Maroon | Castaway | Yo ho ho / Yo-ho-ho | Me hearties / Hearties | Matey / Me matey | Scallywag | Scurvy / Scurvy dog / Scurvy knave | Bilge water / Bilgewater | Swab the deck / Swab the decks | Hornpipe / Sailor's hornpipe | Sea shanty / Shanty / Shanties | Old salt / Salt / Sea dog | Jack tar / Tar | Matelot | Bluejacket | Limey | Three sheets to the wind / Three sheets in the wind | Loose cannon | Show your true colours / True colours | Nail your colours to the mast | Taken aback | Learn the ropes / Know the ropes / Show the ropes | By and large | Hand over fist | Toe the line | Cut of his jib / Cut of your jib | Pipe down | Piping hot | Between the devil and the deep blue sea / Devil to pay | No room to swing a cat | Above board | High and dry | Chock-a-block / Chockablock | Bitter end / To the bitter end | Copper-bottomed | Freeze the balls off a brass monkey / Brass monkey | Plain sailing / Smooth sailing | Run a tight ship / Tight ship | Shake a leg | Sling your hook | Sails close to the wind / Sailing close to the wind | Take the wind out of his sails
