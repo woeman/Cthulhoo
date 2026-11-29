@@ -1,0 +1,110 @@
+id: detectives
+text: Name a famous fictional detective.
+category: culture
+flavor: A pipe, a magnifying glass and the truth at the bottom of the harbour. The deep keeps all the unsolved ones.
+rules: Any detective, sleuth or crime-solver from books, film or TV, by name.
+---
+1 Sherlock Holmes | Sherlock | Holmes | Sherlock Homes
+1 Hercule Poirot | Poirot | Hercules Poirot | Perot
+1 Miss Marple | Jane Marple | Marple
+1 Scooby-Doo | Scooby Doo | Mystery Inc | Mystery Incorporated
+1 Inspector Gadget | Gadget
+1 Nancy Drew
+1 Columbo | Lieutenant Columbo
+2 Dr Watson | Watson | John Watson | Doctor Watson
+2 Inspector Clouseau | Clouseau | Jacques Clouseau
+2 Inspector Morse | Morse | Endeavour Morse
+2 Jessica Fletcher | Murder, She Wrote
+2 Phryne Fisher | Miss Fisher
+2 Jack Irish
+2 Jack Reacher | Reacher
+2 Harry Bosch | Bosch
+2 Philip Marlowe | Marlowe
+2 Sam Spade
+2 Dick Tracy
+2 Kojak
+2 Magnum | Magnum PI | Thomas Magnum
+2 Veronica Mars
+2 Adrian Monk | Monk
+2 Shawn Spencer | Psych
+2 Rebus | John Rebus
+2 Vera | Vera Stanhope
+2 Jane Tennison | Tennison
+2 Inspector Lynley | Lynley
+2 Inspector Barnaby | Barnaby
+2 Father Brown
+2 Lord Peter Wimsey | Peter Wimsey | Wimsey
+2 Inspector Wexford | Wexford
+2 Cormoran Strike | Strike
+2 Precious Ramotswe | Mma Ramotswe | The No. 1 Ladies' Detective Agency
+2 Kurt Wallander | Wallander
+2+ Sarah Lund / Lund | Saga Norén / Saga Noren / Saga
+2 Lisbeth Salander | Salander
+2+ The Hardy Boys / Hardy Boys | Frank Hardy | Joe Hardy
+3+ Famous Five | Secret Seven
+3 Encyclopedia Brown
+3+ Cam Jansen | Nate the Great
+3 Detective Pikachu
+3 Conan Edogawa | Detective Conan | Case Closed
+3 Batman
+3 Dirk Gently
+3 Benoit Blanc | Knives Out
+3 Inspector Rex | Rex
+3+ Rosemary and Thyme | Rosemary Boxer | Laura Thyme
+3 DCI Banks | Alan Banks
+3 Jimmy Perez | Shetland
+3 Hamish Macbeth
+3 Inspector Montalbano | Montalbano
+3 Maigret | Jules Maigret | Inspector Maigret
+3 Brother Cadfael | Cadfael
+3 Judge Dee
+3 Charlie Chan
+3 Mike Hammer
+3+ Nero Wolfe | Archie Goodwin
+3 Ellery Queen
+3~ Perry Mason :: More lawyer than detective, but he always found the killer. The deep counts him.
+3+ Rizzoli | Isles | Rizzoli and Isles
+3+ Olivia Benson / Benson | Elliot Stabler / Stabler
+3 Lennie Briscoe | Briscoe
+4+ Starsky | Hutch | Starsky and Hutch
+4+ Cagney | Lacey | Cagney and Lacey
+4+ Rust Cohle | Marty Hart
+4 Luther | John Luther
+4 Jackson Brodie | Brodie
+4 DI Jack Frost | Frost | A Touch of Frost
+4 Inspector Gently | George Gently
+4 Hetty Wainthropp
+4 Agatha Raisin
+4 Mrs Bradley
+4+ Tommy and Tuppence | Tuppence | Tommy Beresford
+4 Ace Ventura | Pet detective
+4 Eddie Valiant | Who Framed Roger Rabbit
+4 Basil of Baker Street | The Great Mouse Detective | Basil
+4+ Jake Peralta | Rosa Diaz | Amy Santiago
+4+ Fox Mulder / Mulder | Dana Scully / Scully
+4+ Gil Grissom / Grissom | Horatio Caine
+4+ Temperance Brennan / Bones | Seeley Booth / Booth
+4 Patrick Jane | The Mentalist
+4+ Richard Castle / Castle | Kate Beckett / Beckett
+4+ Ellie Miller | Alec Hardy
+4 Jack Taylor
+3 Auguste Dupin | C. Auguste Dupin | Dupin
+3+ Sergeant Cuff | Inspector Bucket
+3 Father Dowling
+3 Albert Campion | Campion
+3 Roderick Alleyn | Alleyn | Inspector Alleyn
+3 Napoleon Bonaparte detective | Bony | Inspector Bonaparte
+3 Cat Kinsella | Kinsella
+3 Aaron Falk | Falk
+3 Inspector Lestrade | Lestrade
+3~ Professor Moriarty | Moriarty :: A villain, not a detective, but he never lost to anyone but Holmes. The deep lets him in.
+3 Harriet Vane | Vane
+3+ Kinsey Millhone | V. I. Warshawski / VI Warshawski | Stephanie Plum
+3 Easy Rawlins
+3+ Lew Archer | Travis McGee
+3+ Cordelia Gray | Adam Dalgliesh / Dalgliesh
+3 Inspector Ghote
+3 Sister Fidelma
+3 Brunetti | Commissario Brunetti | Guido Brunetti
+6 Monsieur Lecoq | Lecoq :: Émile Gaboriau's 1860s French policeman, a master of disguise and evidence, said to have inspired Sherlock Holmes.
+x Detective | Detectives | Sleuth | Private eye | Investigator | Police | Cop | Inspector | Magnifying glass | Mystery :: Which detective? The deep wants a name.
