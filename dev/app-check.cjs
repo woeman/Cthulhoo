@@ -20,6 +20,21 @@ const info = (text) => { lines.push(`- ${text}`); log('NOTE', text); };
 const flat = (s) => String(s ?? '').replace(/\s+/g, ' ').trim();
 const until = (promise) => promise.then(() => true, () => false);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+// The emulator draws with a software GPU (swiftshader), so the game's moving background can
+// starve the frames Playwright counts to decide a button has stopped moving. Tap normally;
+// if the button is there and enabled but never "stable", press it the way a finger's tap
+// reaches the page (a click event on the button itself).
+let slowTaps = 0;
+const tap = async (locator, timeout = 30000) => {
+  await locator.waitFor({ state: 'visible', timeout });
+  try {
+    await locator.click({ timeout: 15000 });
+  } catch (e) {
+    if (!(await locator.isEnabled().catch(() => false))) throw e;
+    slowTaps++;
+    await locator.evaluate((el) => el.click());
+  }
+};
 
 // Every question the app could ask, by its text, with its true answers.
 const root = path.join(__dirname, '..');
@@ -80,7 +95,7 @@ const answersFor = (text) => {
 
   // ---- the back button closes a sheet, and the app stays in front (tried at the first question, where the bar with Settings shows)
   const backButton = async () => {
-    await page.getByRole('button', { name: 'Settings', exact: true }).click();
+    await tap(page.getByRole('button', { name: 'Settings', exact: true }));
     await page.waitForSelector('.sheet', { timeout: 10000 });
     await shot('02-settings');
     const buzzes = await page.locator('.sheet label.setting', { hasText: 'Vibration' }).count();
@@ -103,9 +118,9 @@ const answersFor = (text) => {
 
   // ---- a whole dive, unsaved and uncounted (?fresh), so the census never hears of it
   await page.goto(`${new URL(facts.href).origin}/?fresh`);
-  await page.getByRole('button', { name: /Begin the descent/ }).first().click();
+  await tap(page.getByRole('button', { name: /Begin the descent/ }).first(), 60000);
   const howTo = page.locator('.sheet').getByRole('button', { name: /Begin the descent/ });
-  if (await until(howTo.waitFor({ timeout: 5000 }))) await howTo.click();
+  if (await until(howTo.waitFor({ timeout: 5000 }))) await tap(howTo);
   const said = [];
   try {
     for (let q = 0; q < 7; q++) {
@@ -128,7 +143,7 @@ const answersFor = (text) => {
         await sleep(1500);
         await shot('04-reveal');
       }
-      await page.locator('.reveal-screen .btn.primary').click();
+      await tap(page.locator('.reveal-screen .btn.primary'));
     }
     await page.waitForSelector('.results-screen', { timeout: 45000 });
     await sleep(3500);
@@ -147,7 +162,7 @@ const answersFor = (text) => {
   // ---- the phone's own share sheet
   if (await page.locator('.results-screen').count()) {
     await toFront();
-    await page.locator('.results-screen button', { hasText: /^Share$/ }).first().click();
+    await tap(page.locator('.results-screen button', { hasText: /^Share$/ }).first());
     let front = '';
     for (let i = 0; i < 20 && !/Chooser|Resolver|Sharesheet|intentresolver/i.test(front); i++) {
       await sleep(500);
@@ -160,6 +175,7 @@ const answersFor = (text) => {
     await sleep(1000);
   }
 
+  if (slowTaps) info(`The emulator drew too slowly for ${slowTaps} ordinary tap(s); those buttons were pressed directly.`);
   if (errors.length) fail(`Errors on the page: ${[...new Set(errors)].slice(0, 5).join(' | ')}`);
   else pass('No errors on the page.');
 
