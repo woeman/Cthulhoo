@@ -23,35 +23,35 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tom Watson — Watson | Wason
 - Scottie Scheffler — Scottie | Scheffler
 - Ben Hogan — Bantam Ben | The Hawk | Wee Ice Mon | Hogan
-- Greg Norman — The Shark | Norman
+- Greg Norman — The Shark | Norman | Great White Shark
 
 ### Tier 2: common (38)
 
 - Ernie Els — The Big Easy | Els
 - Lee Trevino — Supermex | Merry Mex | Trevino | Lee
 - Sam Snead — Slammin' Sammy | Sammy Snead | Snead
-- Bobby Jones — Bob Jones | Robert Tyre Jones | Jones
+- Bobby Jones — Bob Jones | Robert Tyre Jones | Jones | Robert Jones
 - Walter Hagen — The Haig | Hagen
 - Jordan Spieth — Spith | Jordan Speith | Spieth
 - Brooks Koepka — Koepka | Brooks
-- Bryson DeChambeau — Bryson | DeChambeau
+- Bryson DeChambeau — Bryson | DeChambeau | Dechambo | Bryson Dechambo
 - Jon Rahm — Rahm
 - Justin Rose — Rose
 - Sergio García — El Niño | García
-- Pádraig Harrington — Paddy Harrington | Harrington
+- Pádraig Harrington — Paddy Harrington | Harrington | Patrick Harrington
 - Ian Woosnam — Woosie | Woosnam
 - Sandy Lyle — Lyle
 - Bernhard Langer — Langer
 - Tony Jacklin — Jacklin
 - Shane Lowry — Lowry
 - Darren Clarke — Clarke
-- Graeme McDowell — McDowell
+- Graeme McDowell — McDowell | G-Mac
 - Dustin Johnson — DJ | Johnson
 - Adam Scott — Scott
 - Vijay Singh — Singh
 - Payne Stewart — Stewart
-- John Daly — Long John Daly | Daly
-- Fred Couples — Freddie Couples | Boom Boom Couples | Couples
+- John Daly — Long John Daly | Daly | Long John | Wild Thing
+- Fred Couples — Freddie Couples | Boom Boom Couples | Couples | Boom Boom
 - Bubba Watson — Bubba | Gerry Watson
 - Xander Schauffele — Xander | Alexander Schauffele | Schauffele
 - Collin Morikawa — Morikawa
@@ -71,7 +71,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Danny Willett — Willett
 - Henrik Stenson — Stenson
 - Martin Kaymer — Kaymer | Martin
-- José María Olazábal — Ollie | Chema Olazabal | Olazábal
+- José María Olazábal — Ollie | Chema Olazabal | Olazábal | Chema
 - Retief Goosen — The Goose | Goosen
 - Jim Furyk — Furyk
 - Davis Love III — Davis Love | Love
@@ -115,13 +115,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tom Kite — Kite
 - Curtis Strange — Strange
 - Hale Irwin — Irwin
-- Raymond Floyd — Floyd
+- Raymond Floyd — Floyd | Ray Floyd
 - Johnny Miller — Miller
 - Ben Crenshaw — Gentle Ben | Crenshaw
 - Fuzzy Zoeller — Fuzzy | Frank Zoeller | Zoeller
-- Craig Stadler — Stadler
+- Craig Stadler — Stadler | The Walrus
 - Larry Mize — Mize
-- Gene Sarazen — Sarazen
+- Gene Sarazen — Sarazen | The Squire
 - Peter Thomson — Thomson
 - Bobby Locke — Locke
 - Henry Cotton — Cotton
@@ -162,7 +162,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Betsy King — King
 - Pat Bradley
 - Patty Sheehan — Sheehan
-- JoAnne Carner — Carner
+- JoAnne Carner — Carner | Big Mama
 - Beth Daniel — Daniel
 - Amy Alcott — Alcott
 - Meg Mallon — Mallon
@@ -198,13 +198,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Shaun Micheel — Micheel
 - Hubert Green
 - Andy North — North
-- Steve Elkington — Elkington
+- Steve Elkington — Elkington | Elk
 - Lee Janzen — Janzen
 - Mark Brooks
 - Steve Jones
 - Willie Anderson — Anderson
 - Jim Barnes — Barnes
-- Tommy Armour — Armour
+- Tommy Armour — Armour | The Silver Scot
 - Denny Shute — Densmore Shute | Shute
 - Ralph Guldahl — Guldahl
 - Jimmy Demaret — Demaret
@@ -225,7 +225,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - David Graham — Graham
 - Lloyd Mangrum — Mangrum
 - Ken Venturi — Venturi
-- Tony Lema — Lema
+- Tony Lema — Lema | Champagne Tony
 - Gene Littler — Littler
 - Gay Brewer — Brewer
 - Orville Moody — Moody
@@ -410,7 +410,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jack Fleck — Fleck
 - Catherine Lacoste — Lacoste
 
-## Refused on purpose (11)
+## Refused on purpose (13)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -425,3 +425,5 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Doug Sanders — "Missed a short putt to win the 1970 Open, then lost the play-off."
 - Sophie Gustafson | Penny Grice-Whittaker | Debbie Massey | Jenny Lee Smith | Emilee Klein | Karen Lunn — "Won the Women's British Open before 2001, when it became a major."
 - Happy Gilmore | Roy McAvoy | Tin Cup | Bagger Vance | Carl Spackler | Shooter McGavin | Rannulph Junuh — "A film golfer. Not real, sadly."
+- Jack Newton — "Lost a play-off for the 1975 Open to Tom Watson and was runner-up at the 1980 Masters, but never won a major."
+- Bruce Crampton — "Runner-up in four majors, every time to Jack Nicklaus."

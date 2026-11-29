@@ -6,22 +6,22 @@ Rules: Any spider, living or extinct, as a group or a single species: tarantulas
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (238 answers)
+## Accepted now (242 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (12)
 
-- Tarantula — Theraphosid | Theraphosidae | Tarantula spider | Aphonopelma
+- Tarantula — Theraphosid | Theraphosidae | Tarantula spider | Aphonopelma | Tarranchula
 - Black Widow — Hourglass spider | Black Widow spider
 - Wolf Spider — Lycosid | Lycosidae | Lycosa
 - House Spider — Common house spider | Domestic house spider | Barn funnel weaver | Tegenaria
 - Money Spider — Dwarf spider | Erigone
 - Cellar Spider — Daddy long-legs | Daddy long-legs spider | Long-bodied cellar spider | Skull spider | Pholcid | Pholcus | Pholcus phalangioides | Pholcidae
 - Jumping Spider — Jumper | Salticid | Salticidae
-- Huntsman Spider — Huntsman | Giant crab spider | Sparassid
+- Huntsman Spider — Huntsman | Giant crab spider | Sparassid | Brown huntsman | Golden huntsman
 - Funnel-web Spider — Funnel-web | Australian funnel-web | Atracid | Atrax | Hadronyche | Atracidae
-- Redback Spider — Redback | Australian black widow | Latrodectus hasselti
+- Redback Spider — Redback | Australian black widow | Latrodectus hasselti | Australian redback | Australian redback spider
 - Garden Spider — European garden spider | Cross spider | Cross orb-weaver | Diadem spider | Crowned orb-weaver | Araneus diadematus
 - Brown Recluse — Fiddleback | Fiddleback spider | Violin spider | Loxosceles reclusa | Brown Recluse spider
 
@@ -29,7 +29,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Goliath Birdeater — Goliath | Goliath bird-eating spider | Goliath tarantula | Goliath spider | Theraphosa blondi | Goliath Birdeater spider | Goliath Birdeater tarantula
 - Sydney Funnel-web — Atrax robustus | Sydney Funnel-web spider
-- Orb-weaver — Orb-web spider | Araneid | Orb-weaver spider | Orb spider | Araneidae | Araneus
+- Orb-weaver — Orb-web spider | Araneid | Orb-weaver spider | Orb spider | Araneidae | Araneus | Orb-weaving spider
 - Trapdoor Spider — Trapdoor | Ctenizid | Idiopidae
 - Crab Spider — Flower spider | Thomisid
 - Water Spider — Diving bell spider | Argyroneta
@@ -43,7 +43,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Recluse Spider — Recluse | Loxosceles | Sicariid
 - Mexican Red-knee Tarantula — Mexican red-knee | Red-kneed tarantula | Brachypelma smithi | Brachypelma hamorii | Mexican Red-knee Tarantula spider | Redknee | Brachypelma
 - Chilean Rose Tarantula — Chilean rose | Rose hair tarantula | Rose-haired tarantula | Grammostola rosea | Chilean Rose Tarantula spider | Chilean rose hair | Rosehair | Grammostola
-- Golden Silk Orb-weaver — Golden orb-weaver | Golden silk spider | Giant wood spider | Nephila | Trichonephila | Golden Silk Orb-weaver spider | Australian golden orb-weaver | Golden orb | Golden orb spider
+- Golden Silk Orb-weaver — Golden orb-weaver | Golden silk spider | Giant wood spider | Nephila | Trichonephila | Golden Silk Orb-weaver spider | Australian golden orb-weaver | Golden orb | Golden orb spider | Giant golden orb-weaver
 - Giant House Spider — Giant European house spider | Eratigena atrica
 - Mouse Spider — Missulena | Scotophaeus
 - White-tailed Spider — White-tail spider | White-tail | Lampona
@@ -54,7 +54,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Raft Spider — Dolomedes fimbriatus
 - Fishing Spider — Dock spider | Dolomedes
 - Cave Spider — European cave spider | Meta menardi
-- Cobweb Spider — Comb-footed spider | Tangle-web spider | Theridiid | Theridiidae
+- Cobweb Spider — Comb-footed spider | Tangle-web spider | Theridiid | Theridiidae | Cobweb weaver
 - Hobo Spider — Hobo | Eratigena agrestis | Aggressive house spider | Tegenaria agrestis
 - Yellow Sac Spider — Cheiracanthium
 - Brown Widow — Brown button spider | Grey widow | Latrodectus geometricus | Gray widow | Brown Widow spider
@@ -100,11 +100,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Marbled Orb-weaver — Pumpkin spider | Araneus marmoreus | Marbled Orb-weaver spider
 - Cucumber Spider — Cucumber green spider | Araniella
 - Banded Garden Spider — Banded argiope | Argiope trifasciata
-- Garden Orb-weaver — Australian garden orb-weaver | Eriophora | Hortophora | Garden Orb-weaver spider
-- Jewel Spider — Christmas spider | Austracantha
+- Garden Orb-weaver — Australian garden orb-weaver | Eriophora | Hortophora | Garden Orb-weaver spider | Garden orb
+- Jewel Spider — Christmas spider | Austracantha | Christmas jewel spider
 - Darwin's Bark Spider — Caerostris darwini
 - Bolas Spider — Mastophora
-- Bird-dropping Spider — Celaenia
+- Bird-dropping Spider — Celaenia | Bird dung spider
 - American House Spider — Parasteatoda tepidariorum
 - Cupboard Spider — Brown house spider | Steatoda grossa
 - Red Widow — Latrodectus bishopi | Red Widow spider
@@ -138,19 +138,19 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Button Spider — Black button spider
 - Bark Spider — Caerostris
 - Pantropical Huntsman — Cane spider | Heteropoda venatoria | Pantropical Huntsman spider
-- Whistling Spider — Barking spider | Australian tarantula | Selenocosmia
+- Whistling Spider — Barking spider | Australian tarantula | Selenocosmia | Queensland whistling tarantula | Queensland whistling spider
 - Green Huntsman Spider — Green huntsman | Micrommata virescens
 - Orchard Orb-weaver — Orchard spider | Leucauge venusta | Orchard Orb-weaver spider
 
-### Tier 5: expert (115)
+### Tier 5: expert (119)
 
 - Araneomorph — Araneomorphae | True spider | Araneomorph spider
 - Segmented Spider — Liphistius | Mesothelae | Liphistiid
 - Cork-lid Trapdoor Spider — Cork-lid trapdoor
 - Brush-footed Trapdoor Spider — Brushed trapdoor spider | Barychelid
-- Wishbone Spider
+- Wishbone Spider — Black wishbone spider
 - Curtain-web Spider — Diplurid
-- Velvet Spider — Eresid | Stegodyphus | Community nest spider | Social velvet spider | Eresidae
+- Velvet Spider — Eresid | Stegodyphus | Community nest spider | Social velvet spider | Eresidae | Social spider
 - Hackled Orb-weaver — Uloborid | Cribellate orb-weaver | Hackled Orb-weaver spider
 - Feather-legged Spider — Uloborus
 - Dewdrop Spider — Argyrodes
@@ -163,7 +163,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mesh-web Spider — Mesh-web weaver | Dictynid
 - Running Crab Spider — Philodromid
 - Trashline Orb-weaver — Cyclosa | Trashline Orb-weaver spider
-- Tent-web Spider — Cyrtophora | Tent spider
+- Tent-web Spider — Cyrtophora | Tent spider | Tropical tent spider | Tropical tent-web spider
 - Spined Micrathena — Micrathena | Spined Micrathena spider
 - Leaf-curling Spider — Phonognatha
 - Silver Argiope — Argiope argentata | Silver Argiope spider | Silver garden spider
@@ -185,11 +185,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tan Jumping Spider — Platycryptus undatus
 - Johnson Jumper — Phidippus johnsoni | Johnson Jumper spider
 - Mount Everest Jumping Spider — Himalayan jumping spider | Everest spider | Euophrys omnisuperstes
-- Social Huntsman — Flat huntsman | Delena cancerides | Social Huntsman spider
-- Badge Huntsman — Neosparassus | Badge Huntsman spider
+- Social Huntsman — Flat huntsman | Delena cancerides | Social Huntsman spider | Delena
+- Badge Huntsman — Neosparassus | Badge Huntsman spider | Shield huntsman
 - Dancing White Lady Spider — Leucorchestris arenicola
 - Eastern Mouse Spider — Missulena bradleyi
-- Northern Tree Funnel-web — Hadronyche formidabilis | Northern Tree Funnel-web spider
+- Northern Tree Funnel-web — Hadronyche formidabilis | Northern Tree Funnel-web spider | Tree funnel-web | Tree-dwelling funnel-web
 - Blue Mountains Funnel-web — Hadronyche versuta | Blue Mountains Funnel-web spider
 - Newcastle Funnel-web — Big Boy | Atrax christenseni | Newcastle Funnel-web spider
 - Two-tailed Spider — Hersiliid | Tree trunk spider
@@ -205,7 +205,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Goblin Spider — Oonopid | Oonopidae
 - Prowling Spider — Miturgid
 - Comb-tailed Spider — Hahniid | Hahniidae
-- Brown Trapdoor Spider
+- Brown Trapdoor Spider — Brown trapdoor
 - Golden Trapdoor Spider — Euoplos
 - Marbled Cellar Spider — Holocnemus pluchei
 - Bridge Spider — Bridge orb-weaver | Larinioides sclopetarius
@@ -226,7 +226,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sun Jumper — Heliophanus | Sun Jumper spider | Copper sun jumper
 - Common Crab Spider — Xysticus cristatus
 - Lesser Garden Spider — Autumn spider | Metellina segmentata
-- Scorpion-tailed Spider — Arachnura
+- Scorpion-tailed Spider — Arachnura | Tailed spider
 - Wrap-around Spider — Dolophones
 - Two-spined Spider — Poecilopachys
 - Magnificent Spider — Ordgarius magnificus
@@ -259,6 +259,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Socotra Island Blue Baboon — Socotra blue baboon | Monocentropus balfouri | Socotra Island Blue Baboon spider | Socotra Island Blue Baboon tarantula
 - Mexican Flame Knee — Brachypelma auratum | Mexican Flame Knee spider | Mexican Flame Knee tarantula
 - Southern Sydney Funnel-web — Atrax montanus | Southern Sydney Funnel-web spider
+- Toowoomba Funnel-web — Darling Downs funnel-web | Fraser Island funnel-web | K'gari funnel-web | Hadronyche infensa
+- Port Macquarie Funnel-web — Hadronyche macquariensis
+- Mirror Spider — Sequined spider | Sequinned spider | Thwaitesia | Thwaitesia argentiopunctata
+- Spotted Ground Swift Spider — Ground swift spider | Swift spider | Nyssus | Nyssus coloripes
 
 ### Tier 6: rare jackpots (3)
 

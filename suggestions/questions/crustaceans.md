@@ -6,7 +6,7 @@ Rules: Any crustacean, living or extinct, as a group or a single species: crabs,
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (254 answers)
+## Accepted now (257 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -21,7 +21,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Barnacle — Cirripede | Cirripedia
 - Woodlouse — Woodlice | Slater | Sow bug | Chiggy pig | Cheesy bug | Cheeselog | Oniscidea | Granny grey | Gramersow | Grammersow | Chucky pig | Chisel pig | Wood pig | Wood bug | Butcher boy | Butchy boy | Boat-builder | Hog-louse | Potato bug
 - Hermit Crab — Hermit | Common hermit crab | Pagurus | Pagurus bernhardus | Paguridae | Paguroidea
-- King Crab — Alaskan king crab | Alaska king crab | Lithodid
+- King Crab — Alaskan king crab | Alaska king crab | Lithodid | Paralithodes
 
 ### Tier 2: common (27)
 
@@ -38,8 +38,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Shore Crab — Green crab | European green crab | Common shore crab | Carcinus | Carcinus maenas
 - Fiddler Crab — Fiddler | Uca
 - Coconut Crab — Robber crab | Palm thief | Birgus | Birgus latro
-- Christmas Island Red Crab — Christmas Island crab | Red crab | Gecarcoidea natalis
-- Mantis Shrimp — Stomatopod | Stomatopoda | Thumb splitter | Prawn killer | Shako | Squilla | Squilla mantis
+- Christmas Island Red Crab — Christmas Island crab | Red crab | Gecarcoidea natalis | Christmas crab
+- Mantis Shrimp — Stomatopod | Stomatopoda | Thumb splitter | Prawn killer | Shako | Squilla | Squilla mantis | Mantis prawn
 - Pistol Shrimp — Snapping shrimp | Alpheus | Alpheid | Alpheidae
 - Tiger Prawn — Black tiger prawn | Giant tiger prawn | Tiger shrimp | Black tiger shrimp | Sugpo | Bagda chingri | Penaeus monodon
 - King Prawn — King shrimp | Western king prawn | Eastern king prawn | Melicertus
@@ -57,10 +57,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Red King Crab — Kamchatka crab | Russian king crab | Tarabagani | Paralithodes camtschaticus
 - Stone Crab — Florida stone crab | Menippe | Menippe mercenaria
-- Mud Crab — Mangrove crab | Giant mud crab | Scylla | Scylla serrata
+- Mud Crab — Mangrove crab | Giant mud crab | Scylla | Scylla serrata | Muddy | Muddie | Muddies
 - Ghost Crab — Atlantic ghost crab | Horn-eyed ghost crab | Ocypode
 - Sand Crab — Mole crab | Emerita
-- Blue Swimmer Crab — Blue swimmer | Flower crab | Blue manna crab | Portunus pelagicus | Portunus armatus
+- Blue Swimmer Crab — Blue swimmer | Flower crab | Blue manna crab | Portunus pelagicus | Portunus armatus | Blue manna
 - Velvet Crab — Velvet swimming crab | Devil crab | Necora | Necora puber
 - Chinese Mitten Crab — Mitten crab | Hairy crab | Shanghai hairy crab | Eriocheir | Eriocheir sinensis
 - Sally Lightfoot Crab — Sally Lightfoot | Grapsus | Grapsus grapsus
@@ -71,8 +71,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Land Hermit Crab — Caribbean hermit crab | Purple pincher | Coenobita
 - Soldier Crab — Blue soldier crab | Mictyris
 - Squat Lobster — Galatheid | Galathea | Munida | Lobster krill | Langostino | Langostino lobster
-- Slipper Lobster — Shovel-nosed lobster | Flathead lobster | Spanish lobster | Scyllarid | Scyllarides
-- Moreton Bay Bug — Bay bug | Bay lobster | Thenus | Thenus orientalis
+- Slipper Lobster — Shovel-nosed lobster | Flathead lobster | Spanish lobster | Scyllarid | Scyllarides | Bug
+- Moreton Bay Bug — Bay bug | Bay lobster | Thenus | Thenus orientalis | Moreton bug
 - Balmain Bug — Ibacus | Ibacus peronii
 - Blue Lobster
 - Signal Crayfish — American signal crayfish | Pacifastacus | Pacifastacus leniusculus
@@ -81,10 +81,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Marbled Crayfish — Marmorkrebs | Procambarus virginalis
 - Yabby — Yabbie | Common yabby | Cherax destructor
 - Marron — Cherax cainii | Cherax tenuimanus | Hairy marron | Smooth marron
-- Tasmanian Giant Freshwater Crayfish — Giant freshwater crayfish | Tasmanian giant crayfish | Astacopsis | Astacopsis gouldi
+- Tasmanian Giant Freshwater Crayfish — Giant freshwater crayfish | Tasmanian giant crayfish | Astacopsis | Astacopsis gouldi | Tassie giant crayfish | Tassie giant freshwater crayfish
 - Peacock Mantis Shrimp — Harlequin mantis shrimp | Clown mantis shrimp | Odontodactylus | Odontodactylus scyllarus
 - Cleaner Shrimp — Lysmata
-- Ghost Shrimp — Glass shrimp | Burrowing ghost shrimp | Callianassa
+- Ghost Shrimp — Glass shrimp | Burrowing ghost shrimp | Callianassa | Nipper | Pink nipper | Ghost nipper | Bass yabby | Trypaea | Trypaea australiensis
 - Cherry Shrimp — Red cherry shrimp | Neocaridina | Neocaridina davidi
 - Amano Shrimp — Yamato shrimp | Caridina multidentata
 - Banana Prawn — Fenneropenaeus merguiensis | Penaeus merguiensis
@@ -106,7 +106,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tongue-eating Louse — Tongue-eating isopod | Tongue biter | Cymothoa | Cymothoa exigua
 - Decapod — Decapoda
 
-### Tier 4: obscure (68)
+### Tier 4: obscure (70)
 
 - Blue King Crab — Paralithodes platypus
 - Golden King Crab — Brown king crab | Lithodes aequispinus
@@ -118,7 +118,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Box Crab — Shame-faced crab | Calappa | Calappid
 - Arrow Crab — Stenorhynchus
 - Spanner Crab — Frog crab | Red frog crab | Ranina | Ranina ranina
-- Sand Bubbler Crab — Sand bubbler | Scopimera | Dotilla
+- Sand Bubbler Crab — Sand bubbler | Scopimera | Dotilla | Bubbler crab
 - Vampire Crab — Geosesarma
 - Rainbow Crab — Cardisoma armatum
 - Halloween Crab — Halloween moon crab | Moon crab | Gecarcinus quadratus
@@ -132,11 +132,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cancer
 - European Spiny Lobster — Common spiny lobster | Palinurus elephas
 - Argentine Red Shrimp — Argentinian red shrimp | Argentinian prawn | Pleoticus muelleri
-- Painted Spiny Lobster — Painted rock lobster | Panulirus versicolor | Painted crayfish
+- Painted Spiny Lobster — Painted rock lobster | Panulirus versicolor | Painted crayfish | Painted cray
 - Caribbean Spiny Lobster — Florida lobster | Bahamian lobster | Panulirus argus
 - California Spiny Lobster — Californian spiny lobster | Panulirus interruptus
 - Ornate Rock Lobster — Tropical rock lobster | Ornate spiny lobster | Panulirus ornatus
-- Southern Rock Lobster — Red rock lobster | Tasmanian rock lobster | Jasus | Jasus edwardsii
+- Southern Rock Lobster — Red rock lobster | Tasmanian rock lobster | Jasus | Jasus edwardsii | Tassie lobster | Tassie rock lobster | Tassie cray
 - Western Rock Lobster — Western crayfish | Panulirus cygnus
 - Noble Crayfish — European crayfish | Broad-fingered crayfish | Astacus | Astacus astacus
 - Narrow-clawed Crayfish — Turkish crayfish | Galician crayfish | Danube crayfish | Astacus leptodactylus | Pontastacus leptodactylus
@@ -176,8 +176,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Branchiopod — Branchiopoda
 - Malacostracan — Malacostraca
 - School Prawn — Metapenaeus macleayi
+- Tasmanian giant crab — Giant crab | Giant Tasmanian crab | Tasmanian king crab | Giant deepwater crab | Australian giant crab | Pseudocarcinus | Pseudocarcinus gigas
+- Brown Tiger Prawn — Brown tiger | Penaeus esculentus
 
-### Tier 5: expert (96)
+### Tier 5: expert (97)
 
 - Southern King Crab — Centolla | Lithodes santolla
 - Coral Crab — Guard crab | Trapezia
@@ -198,7 +200,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Spiny-cheek Crayfish — Faxonius limosus | Orconectes limosus
 - Virile Crayfish — Northern crayfish | Faxonius virilis
 - Cave Crayfish
-- Spiny Crayfish — Euastacus
+- Spiny Crayfish — Euastacus | Spiny cray
 - Dwarf Crayfish — Mexican dwarf crayfish | Cambarellus
 - Vampire Shrimp — Viper shrimp | African fan shrimp | Atya gabonensis
 - Bumblebee Shrimp — Gnathophyllum
@@ -250,14 +252,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Calico Crayfish — Faxonius immunis | Orconectes immunis
 - Maxillopod — Maxillopoda
 - Peracarid — Peracarida
-- Gazami Crab — Japanese blue crab | Horse crab | Portunus trituberculatus
+- Gazami Crab — Japanese blue crab | Horse crab | Portunus trituberculatus | Gazami
 - Eocarcinus — Eocarcinus praecursor
 - Gilgie — Gilgies | Cherax quinquecarinatus
 - Koonac — Cherax preissii
 - Endeavour Prawn — Metapenaeus endeavouri
 - Greasyback Prawn — Metapenaeus bennettae
 - Paddle Crab — Ovalipes catharus
-- Lamington Blue Crayfish — Lamington spiny crayfish | Euastacus sulcatus
+- Lamington Blue Crayfish — Lamington spiny crayfish | Euastacus sulcatus | Blue spiny crayfish
 - Strawberry Hermit Crab — Coenobita perlatus
 - Ecuadorian Hermit Crab — Coenobita compressus
 - Three-spot Swimming Crab — Three-spotted crab | Portunus sanguinolentus
@@ -275,6 +277,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Volcano Barnacle — Tetraclita
 - Star Barnacle — Chthamalus | Chthamalus stellatus | Chthamalus montagui
 - Dulcibella camanchaca
+- Royal red prawn — Royal red | Haliporoides sibogae
 
 ### Tier 6: rare jackpots (3)
 
@@ -294,7 +297,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Trilobite — "An extinct arthropod of its own, not a crustacean."
 - Sea scorpion | Eurypterid — "An extinct cousin of scorpions, not a crustacean."
 - Anomalocaris — "An ancient sea predator of its own, not a crustacean."
-- Molluscs | Mollusk | Oysters | Mussels | Clams | Scallops | Cockles | Whelks | Winkles | Periwinkles | Snails | Sea snail | Slugs | Sea slug | Squids | Octopus | Cuttlefish | Abalone | Conch | Limpets | Nautilus — "A mollusc, not a crustacean."
+- Molluscs | Mollusk | Oysters | Mussels | Clams | Scallops | Cockles | Whelks | Winkles | Periwinkles | Snails | Sea snail | Slugs | Sea slug | Squids | Octopus | Cuttlefish | Abalone | Conch | Limpets | Nautilus | Pipis | Pippies — "A mollusc, not a crustacean."
 - Starfish | Sea star | Sea urchin | Sea cucumber | Brittle star | Sand dollar — "An echinoderm, not a crustacean."
 - Jellyfish | Coral | Sea anemone | Anemone — "A cnidarian, not a crustacean."
 - Crab louse | Crab lice | Pubic louse | Pubic lice — "An insect, not a crustacean, whatever its name."
@@ -308,7 +311,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Plankton | Zooplankton — "A way of life shared by many kinds of drifter. Name one."
 - Barnacle goose — "A goose, named after the barnacles it was once thought to hatch from."
 - Crab sticks | Seafood sticks | Surimi | Kanikama | Imitation crab — "Made mostly from white fish, not crab."
-- Lobster thermidor | Lobster bisque | Lobster rolls | Crab cake | Prawn cocktail | Shrimp cocktail | Prawn crackers | Crab rangoon | Shrimp scampi | Potted shrimps | Popcorn shrimp | Scampi and chips — "A dish, not an animal. Name what goes into it."
+- Lobster thermidor | Lobster bisque | Lobster rolls | Crab cake | Prawn cocktail | Shrimp cocktail | Prawn crackers | Crab rangoon | Shrimp scampi | Potted shrimps | Popcorn shrimp | Scampi and chips | Chilli crab | Chili crab — "A dish, not an animal. Name what goes into it."
 - Mr Krabs | Eugene Krabs | Sebastian | Tamatoa | Larry the Lobster | Zoidberg | Pinchy — "A cartoon character, not a species. Name a real one."
 - Krabby | Kingler | Corphish | Crawdaunt | Clauncher | Clawitzer | Crabrawler | Crabominable | Dwebble | Crustle | Binacles | Barbaracle | Klawf | Kabuto | Kabutops | Wimpod | Golisopod — "A Pokémon, not a crustacean of this world."
 - Crab Nebula — "A cloud in space, not a crustacean."

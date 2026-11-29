@@ -6,21 +6,21 @@ Rules: Any gemstone: precious or semi-precious, organic gems such as pearl and a
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (312 answers)
+## Accepted now (320 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (10)
 
-- Diamond — Heera | Hira | Lab-grown diamond | Synthetic diamond | White diamond | Adamant | Lab diamond | Lab-created diamond | Lab-made diamond | Man-made diamond | CVD diamond | HPHT diamond
-- Ruby — Manik | Manikya | Pigeon's blood ruby | Synthetic ruby | Lab-grown ruby | Lab-created ruby | Burmese ruby | Burma ruby | Yaqoot | Yakut
+- Diamond — Heera | Hira | Lab-grown diamond | Synthetic diamond | White diamond | Adamant | Lab diamond | Lab-created diamond | Lab-made diamond | Man-made diamond | CVD diamond | HPHT diamond | Rough diamond | Raw diamond
+- Ruby — Manik | Manikya | Pigeon's blood ruby | Synthetic ruby | Lab-grown ruby | Lab-created ruby | Burmese ruby | Burma ruby | Yaqoot | Yakut | Rubie | Rubi
 - Emerald — Panna | Synthetic emerald | Lab-grown emerald | Lab-created emerald | Colombian emerald | Smaragd | Zamurrad
-- Sapphire — Neelam | Blue sapphire | Synthetic sapphire | Lab-grown sapphire | Lab-created sapphire | Ceylon sapphire | Kashmir sapphire | Burmese sapphire | Teal sapphire
+- Sapphire — Neelam | Blue sapphire | Synthetic sapphire | Lab-grown sapphire | Lab-created sapphire | Ceylon sapphire | Kashmir sapphire | Burmese sapphire | Teal sapphire | Saffire | Australian sapphire
 - Pearl — Moti | Cultured pearl | Natural pearl
 - Amethyst — Purple quartz
-- Opal — Precious opal | White opal | Synthetic opal | Lab-grown opal | Australian opal
+- Opal — Precious opal | White opal | Synthetic opal | Lab-grown opal | Australian opal | Coober Pedy opal | Opal doublet | Opal triplet
 - Topaz — Blue topaz | White topaz | London blue topaz | Swiss blue topaz | Sky blue topaz | Mystic topaz | Pink topaz | Golden topaz | Sherry topaz
-- Jade
+- Jade — Jade stone
 - Garnet — Carbuncle | Red garnet
 
 ### Tier 2: common (25)
@@ -66,16 +66,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sodalite
 - Fluorite — Fluorspar
 - Aventurine — Green aventurine | Indian jade
-- Chrysoprase
+- Chrysoprase — Australian jade
 - Sardonyx
 - Smoky quartz — Smokey quartz | Cairngorm | Smoky topaz
-- Rock crystal — Clear quartz
+- Rock crystal — Clear quartz | Crystal quartz
 - Ametrine
 - Moissanite — Carborundum
 - Black opal — Lightning Ridge opal
 - Fire opal — Mexican fire opal
 - Star sapphire
-- Pink diamond
+- Pink diamond — Argyle pink | Argyle pink diamond | Argyle diamond
 - Black pearl — Tahitian pearl
 - Mother-of-pearl — Nacre
 - Cat's eye — Cymophane | Lehsunia | Vaidurya | Chrysoberyl cat's eye
@@ -87,7 +87,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Marcasite
 - Olivine
 - Jadeite — Imperial jade | Burmese jade | Lavender jade
-- Nephrite — Pounamu | Greenstone | Hetian jade | Hotan jade | Khotan jade | Mutton-fat jade
+- Nephrite — Pounamu | Greenstone | Hetian jade | Hotan jade | Khotan jade | Mutton-fat jade | New Zealand jade
 - Chrysoberyl
 - Heliodor — Golden beryl | Yellow beryl
 - Hope Diamond — Hope
@@ -105,7 +105,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Padparadscha
 - Black diamond — Carbonado
 
-### Tier 4: obscure (51)
+### Tier 4: obscure (52)
 
 - Andalusite
 - Diopside
@@ -139,14 +139,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Copal
 - Abalone — Paua | Paua shell | Ormer | Abalone shell
 - Ivory
-- Akoya pearl
-- South Sea pearl
+- Akoya pearl — Akoya
+- South Sea pearl — Broome pearl | Paspaley pearl
 - Blue John — Derbyshire Spar
 - Selenite
 - Howlite
 - Petrified wood — Fossilised wood | Fossilized wood | Fossil wood
 - Herkimer diamond
-- Boulder opal
+- Boulder opal — Yowah nut | Yowah opal | Pipe opal
 - Indicolite — Blue tourmaline
 - Imperial topaz
 - Star ruby
@@ -158,8 +158,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Star of India
 - Black Prince's Ruby — Black Prince Ruby
 - Ethiopian opal — Welo opal | Wollo opal
+- Matrix opal — Opal matrix
 
-### Tier 5: expert (173)
+### Tier 5: expert (180)
 
 - Benitoite
 - Euclase
@@ -174,13 +175,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Epidote
 - Pietersite
 - Tiger iron
-- Tektite
+- Tektite — Australite
 - Tortoiseshell
 - Conch pearl
 - Freshwater pearl
 - Melo pearl
 - Baroque pearl
-- Keshi pearl
+- Keshi pearl — Keshi
 - Spectrolite
 - Orthoclase
 - Lazurite
@@ -261,7 +262,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Logan Sapphire
 - Darya-i-Noor — Darya-ye Noor | Sea of Light
 - Idol's Eye
-- Tiffany Yellow Diamond — Tiffany Diamond
+- Tiffany Yellow Diamond — Tiffany Diamond | Tiffany Yellow
 - Millennium Star
 - Golden Jubilee — Golden Jubilee Diamond
 - Lesedi La Rona
@@ -315,7 +316,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Excelsior Diamond — Excelsior
 - Jubilee Diamond
 - Centenary Diamond
-- Wittelsbach Diamond — Wittelsbach-Graff Diamond | Wittelsbach-Graff
+- Wittelsbach Diamond — Wittelsbach-Graff Diamond | Wittelsbach-Graff | Wittelsbach
 - Heart of Eternity
 - Oppenheimer Blue
 - Sunrise Ruby
@@ -334,13 +335,20 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Star of Bombay
 - Star of Adam
 - Noor-ul-Ain
+- Argyle Pink Jubilee — Pink Jubilee
+- Andamooka Opal — Andamooka | Queen's Andamooka Opal
+- Olympic Australis — Olympic Australis opal
+- Fire of Australia — Fire of Australia opal
+- Aurora Australis — Aurora Australis opal
+- Halley's Comet — Halley's Comet opal
+- Virgin Rainbow — Virgin Rainbow opal
 
 ### Tier 6: rare jackpots (2)
 
 - Painite
 - Taaffeite
 
-## Refused on purpose (26)
+## Refused on purpose (29)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -362,7 +370,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Salt | Halite | Rock salt | Talc | Mica — "A mineral, but not a gemstone."
 - Ambergris — "A waxy substance from sperm whales, prized in perfume. Not a gem."
 - Zirconium — "A metal. The gem is zircon."
-- Cabochon | Brilliant | Brilliant cut | Princess cut | Baguette | Rose cut | Facet — "A way of cutting a stone, not a stone. Name the gem."
+- Cabochon | Brilliant | Brilliant cut | Princess cut | Baguette | Rose cut | Facet | Emerald cut | Cushion cut | Round brilliant — "A way of cutting a stone, not a stone. Name the gem."
 - Carat | Karat — "A unit of weight for gems, not a gem."
 - Navaratna | Navratna | Nine gems — "Nine gems, not one. Name one of them."
 - Geode | Thunder egg — "A hollow rock lined with crystals. Name the crystal."
@@ -370,3 +378,6 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Cherry quartz — "Glass made by people to look like a gem."
 - Imitation pearl | Faux pearl | Majorica pearl | Fake pearl | Glass pearl — "Glass or plastic, coated to look like pearl."
 - Lignite — "Brown coal, not a gemstone. Its cousin jet is the gem."
+- Pink Panther | Pink Panther diamond — "The diamond in the Pink Panther films is made up."
+- Kyber crystal | Kyber crystals — "Star Wars' lightsaber crystals are made up."
+- Vibranium | Adamantium | Mithril | Unobtainium — "A made-up metal, and metals don't count anyway."

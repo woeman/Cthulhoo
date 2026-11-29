@@ -6,18 +6,18 @@ Rules: Any game played mainly with cards: traditional and gambling games, patien
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (305 answers)
+## Accepted now (311 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (8)
 
-- Poker — Poker card game
+- Poker — Poker card game | Poka
 - Blackjack — Twenty-one | 21
 - Snap — Animal Snap
-- Rummy — Rum | Rhummy
+- Rummy — Rum | Rhummy | Rummie
 - Bridge — Contract bridge | Duplicate bridge | Rubber bridge | Auction bridge
-- Patience — Solitaire | Windows Solitaire | Patience card game
+- Patience — Solitaire | Windows Solitaire | Patience card game | Microsoft solitaire
 - Uno — Uno Flip | Uno No Mercy | Uno Attack
 - Go Fish — Go Fishing | Fish
 
@@ -28,10 +28,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Spades
 - Gin rummy — Gin | Gin rum | Oklahoma gin
 - Canasta — Kanasta
-- Cribbage — Crib
+- Cribbage — Crib | Cribbage board
 - Pontoon — Vingt-et-un | Vingt-un | Van John
-- Baccarat — Baccara | Bacarat
-- Texas hold 'em — Hold 'em | Ultimate Texas hold 'em
+- Baccarat — Baccara | Bacarat | Mini baccarat
+- Texas hold 'em — Hold 'em | Ultimate Texas hold 'em | Hold em poker
 - Old Maid — Babanuki
 - Happy Families
 - Cheat — I Doubt It | Bullshit | BS | Bluff
@@ -42,9 +42,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Exploding Kittens
 - Cards Against Humanity — CAH
 - Magic: The Gathering — Magic | MTG | MTG Arena | Magic Arena
-- Pokémon Trading Card Game — Pokémon TCG | Pokémon cards | Pokémon | Pokémon TCG Pocket | Pokemon card game
-- Yu-Gi-Oh! — Yu-Gi-Oh Trading Card Game
-- Euchre — Euker
+- Pokémon Trading Card Game — Pokémon TCG | Pokémon cards | Pokémon | Pokémon TCG Pocket | Pokemon card game | Pokemon TCG Live
+- Yu-Gi-Oh! — Yu-Gi-Oh Trading Card Game | Duel Links | Master Duel | Yu-Gi-Oh! Duel Links | Yu-Gi-Oh! Master Duel
+- Euchre — Euker | Bid euchre
 
 ### Tier 3: known to fans (39)
 
@@ -53,12 +53,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - FreeCell — FreeCell solitaire
 - Solo whist — Solo
 - Knockout whist — Knockout
-- Oh Hell — Oh Well | Oh Heck | Nomination whist | Blackout | Up and down the river | Contract whist | Estimation whist | Judgement | Kachuful | Kachufool
+- Oh Hell — Oh Well | Oh Heck | Nomination whist | Blackout | Up and down the river | Contract whist | Estimation whist | Judgement | Kachuful | Kachufool | Blob
 - Pinochle — Pinocle | Penuchle | Binocle
 - Bezique — Bésigue
 - Skat
 - Napoleon — Nap
-- Cassino — Casino
+- Cassino — Casino | Royal casino
 - Brag — Three card brag | 3 card brag
 - Omaha — Omaha hold 'em | Omaha poker | Pot-limit Omaha | PLO
 - Seven-card stud — 7 card stud | Stud poker | Stud
@@ -72,8 +72,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Spit
 - Speed
 - Racing Demon — Nertz | Pounce | Race patience | Nerts
-- Sevens — Fan Tan | Parliament | Card dominoes | Badam Satti | Badam Saat
-- President — Scum | Arsehole | Asshole | President and Scum | Daifugō | Daihinmin
+- Sevens — Fan Tan | Parliament | Card dominoes | Badam Satti | Badam Saat | Satte pe satta
+- President — Scum | Arsehole | Asshole | President and Scum | Daifugō | Daihinmin | Kings and peasants | Capitalism
 - Palace — Shithead | Karma | Shed
 - Switch — Two-Four-Jack | Last Card
 - Skip-Bo
@@ -88,7 +88,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Newmarket — Michigan | Boodle | Stops
 - Ring of Fire — Kings | King's Cup | Circle of Death
 
-### Tier 4: obscure (62)
+### Tier 4: obscure (65)
 
 - Piquet — Picquet
 - Écarté
@@ -103,7 +103,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pitch — Setback | High-low-jack | Auction pitch
 - Bid whist
 - Black Maria — Black Lady
-- Durak
+- Durak — Fool
 - Mau-Mau
 - Mao
 - Chase the Ace — Ranter-go-round | Screw your neighbour | Cuckoo
@@ -127,14 +127,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Truco — Truc | Truque
 - Tichu
 - Big Two — Big Deuce | Pusoy Dos | Choi Dai Di | Cho Dai Di | Deuces
-- Dou dizhu — Fight the Landlord
+- Dou dizhu — Fight the Landlord | Landlord
 - Tiến lên — Thirteen | Viet 13
-- Teen Patti — Flush | Flash
+- Teen Patti — Flush | Flash | Teen patti gold
 - Hanafuda — Flower cards | Hwatu | Hanafuda cards
 - Apples to Apples
 - Mille Bornes
 - Love Letter
-- Sushi Go!
+- Sushi Go! — Sushi Go Party
 - Coup
 - Dominion
 - Fluxx
@@ -152,12 +152,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Higher or lower — Play Your Cards Right | Hi-lo
 - Kings in the Corner — Kings Corner
 - Werewolf — Mafia | Ultimate Werewolf | One Night Ultimate Werewolf
+- Double Solitaire — Double Klondike
+- Screw the Dealer — Fuck the dealer | F the dealer | Frick the dealer
+- AFL Teamcoach — Teamcoach | Teamcoach cards | AFL Teamcoach cards
 
-### Tier 5: expert (171)
+### Tier 5: expert (174)
 
 - German whist
 - Minnesota whist
-- Twenty-five — Forty-fives | Forty-five
+- Twenty-five — Forty-fives | Forty-five | 45s
 - Spoil Five — Spoil 5
 - All Fours — Seven Up | Old Sledge
 - Ombre — Hombre | L'Hombre
@@ -260,7 +263,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Legends of Runeterra — Runeterra
 - Flesh and Blood
 - One Piece Card Game — One Piece TCG
-- Digimon Card Game — Digimon TCG
+- Digimon Card Game — Digimon TCG | Digimon cards
 - Star Wars: Unlimited
 - Netrunner — Android: Netrunner
 - Vampire: The Eternal Struggle — VTES | Jyhad
@@ -306,12 +309,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pusoy
 - Lucky 9
 - Dragon Tiger
-- Ride the bus
+- Ride the bus — Bus driver
 - Wizard
 - Skull King
 - Skyjo
 - Flip 7
-- Taco Cat Goat Cheese Pizza
+- Taco Cat Goat Cheese Pizza — Taco cat
 - Rat-a-Tat Cat
 - Dos
 - Lowball
@@ -326,6 +329,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Union Arena
 - Grand Archive
 - Final Fantasy Trading Card Game — FFTCG
+- Sergeant Major — 3-5-8 | Three five eight
+- Zheng Shangyou
+- The Resistance — The Resistance: Avalon | Avalon
 
 ### Tier 6: rare jackpots (3)
 
@@ -342,12 +348,12 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Royal flush | Full house | Straight flush | Straight | Four of a kind | Three of a kind | Dead man's hand — "A winning hand at poker, not a game."
 - Mahjong | Mahjongg | Mahjong solitaire | Dominoes | Rummikub | Mexican Train | Scrabble | Bananagrams — "Played with tiles, not cards."
 - Monopoly | Cluedo | Clue | Ticket to Ride | Catan | Settlers of Catan | Trivial Pursuit | Risk | Chess | Snakes and ladders | Ludo | Backgammon | Draughts | Checkers | Pandemic | Wingspan — "A board game, even if cards come into it."
-- Bingo | Lotto | Keno | Scratchcard | Lottery — "Played on a printed card, but a numbers game, not a card game."
+- Bingo | Lotto | Keno | Scratchcard | Lottery | Scratchies — "Played on a printed card, but a numbers game, not a card game."
 - Yahtzee | Craps | Liar's dice | Farkle | Dice | Perudo — "Played with dice."
 - Roulette | Slots | Slot machine | Fruit machine | Pachinko | Pokies | Poker machine — "A gambling game, but played on a wheel."
 - Tarot reading | Tarot card reading | Fortune telling | Cartomancy | Oracle cards — "Fortune-telling, not a game, though the packs it uses were made for one."
 - Card trick | Magic trick | Sleight of hand | Shuffling | House of cards | Card castle — "A trick or a feat, not a game."
-- Panini stickers | Football stickers | Sticker album | Baseball cards | Cigarette cards | Football cards — "Collected and swapped, but not played."
+- Panini stickers | Football stickers | Sticker album | Baseball cards | Cigarette cards | Football cards | Footy cards | NRL cards | AFL cards — "Collected and swapped, but not played."
 - Credit card | Debit card | Business card | Birthday card | Christmas card | Red card | Yellow card | Green card | Report card | SIM card | Library card — "Accepted almost everywhere, but not here."
 - Pokémon Go — "A phone game for catching monsters, not a card game."
 - Two-up — "Played by tossing coins, not cards."

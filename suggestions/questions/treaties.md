@@ -6,18 +6,18 @@ Rules: Any named treaty, pact, accord, convention or peace agreed between states
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (519 answers)
+## Accepted now (532 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (7)
 
-- Treaty of Versailles — Versailles | Treaty of Versailles 1919 | Versailles Treaty | Peace of Versailles | Versailles 1919 | Versailles Treaty 1919 | Peace of Versailles 1919
+- Treaty of Versailles — Versailles | Treaty of Versailles 1919 | Versailles Treaty | Peace of Versailles | Versailles 1919 | Versailles Treaty 1919 | Peace of Versailles 1919 | Versai | Treaty of Versai
 - Treaty of Paris — Paris Peace Treaties | Treaty of Paris 1763 | Treaty of Paris 1783 | Treaty of Paris 1814 | Treaty of Paris 1815 | Treaty of Paris 1856 | Treaty of Paris 1898 | Treaty of Paris 1947 | Treaty of Paris 1951 | Paris Treaty | Peace of Paris | Peace of Paris 1763 | Peace of Paris 1783 | Peace of Paris 1856 | Paris
 - Peace of Westphalia — Westphalia | Treaty of Munster | Treaty of Osnabruck | Westphalian peace | Peace of Westphalia 1648 | Treaty of Westphalia | Treaty of Westphalia 1648 | Westphalia 1648
-- Warsaw Pact — Warsaw Treaty | Warsaw Treaty Organization | Treaty of Warsaw | Treaty of Warsaw 1955 | Warsaw Treaty of 1955 | Warsaw Pact 1955 | Treaty of Friendship, Cooperation and Mutual Assistance
-- Geneva Conventions — Geneva Convention | Fourth Geneva Convention | First Geneva Convention | Geneva Convention 1949 | Geneva Conventions of 1949 | Geneva Convention 1864 | Geneva | Treaty of Geneva
-- Good Friday Agreement — Belfast Agreement | Good Friday | Good Friday Accord | Good Friday Accords | Good Friday Agreement 1998 | Belfast Agreement 1998
+- Warsaw Pact — Warsaw Treaty | Warsaw Treaty Organization | Treaty of Warsaw | Treaty of Warsaw 1955 | Warsaw Treaty of 1955 | Warsaw Pact 1955 | Treaty of Friendship, Cooperation and Mutual Assistance | Warsaw
+- Geneva Conventions — Geneva Convention | Fourth Geneva Convention | First Geneva Convention | Geneva Convention 1949 | Geneva Conventions of 1949 | Geneva Convention 1864 | Geneva | Treaty of Geneva | Convention of Geneva
+- Good Friday Agreement — Belfast Agreement | Good Friday | Good Friday Accord | Good Friday Accords | Good Friday Agreement 1998 | Belfast Agreement 1998 | Good Friday Peace Agreement
 - Treaty of Maastricht — Maastricht | Maastricht Treaty | Peace of Maastricht | Treaty on European Union | TEU | Maastricht Treaty 1992 | Treaty of Maastricht 1992
 
 ### Tier 2: common (26)
@@ -25,15 +25,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Treaty of Rome — Treaty of Rome 1957 | Rome Treaty | Peace of Rome | Treaty on the Functioning of the European Union | TFEU | EEC Treaty | Treaty establishing the European Economic Community | Rome
 - Treaty of Lisbon — Lisbon | Treaty of Lisbon 2007 | Lisbon Treaty | Peace of Lisbon | Treaty of Lisbon 2009 | Reform Treaty | Treaty of Lisbon 1668
 - Treaty of Utrecht — Utrecht | Treaty of Utrecht 1713 | Utrecht Treaty | Peace of Utrecht
-- Treaty of Waitangi — Waitangi | Te Tiriti o Waitangi | Waitangi Treaty | Peace of Waitangi | Te Tiriti | Tiriti o Waitangi | Treaty of Waitangi 1840
+- Treaty of Waitangi — Waitangi | Te Tiriti o Waitangi | Waitangi Treaty | Peace of Waitangi | Te Tiriti | Tiriti o Waitangi | Treaty of Waitangi 1840 | Tiriti
 - Treaty of Tordesillas — Tordesillas | Tordesillas Treaty | Peace of Tordesillas | Treaty of Tordesillas 1494
-- Paris Agreement — Paris Climate Agreement | Paris Climate Accord | Paris Climate Accords | Paris Accord | Paris Accords | Paris Agreement 2015 | Paris Climate Agreement 2015 | Paris Accord 2015
+- Paris Agreement — Paris Climate Agreement | Paris Climate Accord | Paris Climate Accords | Paris Accord | Paris Accords | Paris Agreement 2015 | Paris Climate Agreement 2015 | Paris Accord 2015 | Paris climate deal | Paris climate treaty | COP21
 - Kyoto Protocol — Kyoto | Kyoto Agreement | Kyoto Treaty | Kyoto Accord | Kyoto Protocol 1997
-- Molotov–Ribbentrop Pact — Nazi-Soviet Pact | Hitler-Stalin Pact | German-Soviet Pact | Treaty of Non-Aggression between Germany and the Soviet Union | Molotov–Ribbentrop | Molotov–Ribbentrop Pact 1939 | Nazi-Soviet Pact 1939
+- Molotov–Ribbentrop Pact — Nazi-Soviet Pact | Hitler-Stalin Pact | German-Soviet Pact | Treaty of Non-Aggression between Germany and the Soviet Union | Molotov–Ribbentrop | Molotov–Ribbentrop Pact 1939 | Nazi-Soviet Pact 1939 | Ribbentrop–Molotov Pact | Ribbentrop–Molotov | Nazi-Soviet Non-Aggression Pact | German-Soviet Non-Aggression Pact
 - Munich Agreement — Munich Pact | Munich | Munich Accord | Munich Accords | Munich Agreement 1938
 - Camp David Accords — Camp David | Camp David Agreement | Camp David Accords 1978
-- Oslo Accords — Oslo | Oslo Agreement | Oslo Accords 1993
-- Treaty of Brest-Litovsk — Brest-Litovsk | Brest-Litovsk Treaty | Peace of Brest-Litovsk | Treaty of Brest-Litovsk 1918 | Brest-Litovsk 1918
+- Oslo Accords — Oslo | Oslo Agreement | Oslo Accords 1993 | Oslo peace accords
+- Treaty of Brest-Litovsk — Brest-Litovsk | Brest-Litovsk Treaty | Peace of Brest-Litovsk | Treaty of Brest-Litovsk 1918 | Brest-Litovsk 1918 | Treaty of Brest | Brest
 - Congress of Vienna — Treaty of Vienna | Final Act of the Congress of Vienna | Vienna Settlement | Treaty of Vienna 1815 | Congress of Vienna 1815 | Vienna Congress | Vienna
 - North Atlantic Treaty — Washington Treaty | NATO Treaty | North Atlantic Pact | North Atlantic Treaty 1949
 - Treaty of Ghent — Ghent | Ghent Treaty | Peace of Ghent | Treaty of Ghent 1814
@@ -46,7 +46,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kellogg–Briand Pact — Pact of Paris | Kellogg Pact | Kellogg–Briand | Kellogg–Briand Pact 1928
 - Treaty of Guadalupe Hidalgo — Guadalupe Hidalgo | Guadalupe Hidalgo Treaty | Peace of Guadalupe Hidalgo | Treaty of Guadalupe Hidalgo 1848
 - Treaty of London — Treaty of London 1839 | Treaty of London 1840 | Treaty of London 1913 | Treaty of London 1915 | Treaty of London 1949 | London Treaty | Peace of London | London
-- Dayton Agreement — Dayton Accords | Dayton | Dayton Peace Agreement | Dayton Accord | Dayton Agreement 1995 | Dayton Accords 1995
+- Dayton Agreement — Dayton Accords | Dayton | Dayton Peace Agreement | Dayton Accord | Dayton Agreement 1995 | Dayton Accords 1995 | Dayton Peace Accords
 - Entente Cordiale — Entente Cordiale 1904
 
 ### Tier 3: known to fans (72)
@@ -70,10 +70,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Treaty of Aix-la-Chapelle — Aix-la-Chapelle | Treaty of Aix-la-Chapelle 1668 | Treaty of Aix-la-Chapelle 1748 | Aix-la-Chapelle Treaty | Peace of Aix-la-Chapelle | Treaty of Aachen | Peace of Aachen | Aachen Treaty | Aachen
 - Treaty of Nijmegen — Nijmegen | Nijmegen Treaty | Peace of Nijmegen | Treaty of Nijmegen 1678
 - Treaty of Ryswick — Ryswick | Treaty of Rijswijk | Ryswick Treaty | Peace of Ryswick | Treaty of Ryswick 1697
-- Treaty of the Pyrenees — the Pyrenees Treaty | Peace of the Pyrenees | Treaty of the Pyrenees 1659
+- Treaty of the Pyrenees — the Pyrenees Treaty | Peace of the Pyrenees | Treaty of the Pyrenees 1659 | Pyrenees
 - Peace of Augsburg — Augsburg | Treaty of Augsburg | Peace of Augsburg 1555
 - Treaty of Troyes — Troyes | Troyes Treaty | Peace of Troyes | Treaty of Troyes 1420
-- Treaty of Verdun — Verdun Treaty | Peace of Verdun | Treaty of Verdun 843
+- Treaty of Verdun — Verdun Treaty | Peace of Verdun | Treaty of Verdun 843 | Verdun
 - Treaty of Wedmore — Wedmore | Wedmore Treaty | Peace of Wedmore | Treaty of Wedmore 878
 - Treaty of Edinburgh–Northampton — Treaty of Northampton | Edinburgh–Northampton Treaty | Peace of Edinburgh–Northampton | Treaty of Edinburgh–Northampton 1328
 - Treaty of Limerick — Limerick | Limerick Treaty | Peace of Limerick | Treaty of Limerick 1691
@@ -90,17 +90,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Oregon Treaty — Oregon Treaty 1846
 - Treaty of Fort Laramie — Fort Laramie Treaty | Treaty of Fort Laramie 1851 | Treaty of Fort Laramie 1868 | Peace of Fort Laramie
 - Treaty of Greenville — Greenville Treaty | Peace of Greenville | Treaty of Greenville 1795
-- Helsinki Accords — Helsinki Final Act | Helsinki Declaration | Helsinki Agreement | Helsinki Accords 1975
+- Helsinki Accords — Helsinki Final Act | Helsinki Declaration | Helsinki Agreement | Helsinki Accords 1975 | Helsinki
 - Antarctic Treaty — Antarctic Treaty 1959
-- Outer Space Treaty — Outer Space Treaty 1967
+- Outer Space Treaty — Outer Space Treaty 1967 | Space Treaty
 - Partial Test Ban Treaty — Test Ban Treaty | Limited Test Ban Treaty | Nuclear Test Ban Treaty | Partial Test Ban Treaty 1963
 - SALT — SALT I | SALT II | SALT treaties | Strategic Arms Limitation Treaty | Strategic Arms Limitation Talks
 - START — START I | START II | Strategic Arms Reduction Treaty
-- INF Treaty — Intermediate-Range Nuclear Forces Treaty | INF Treaty 1987
+- INF Treaty — Intermediate-Range Nuclear Forces Treaty | INF Treaty 1987 | INF
 - Montreal Protocol — Montreal Protocol 1987
 - Charter of the United Nations — UN Charter | United Nations Charter | UN Charter 1945
-- Treaty of Nice — Nice Treaty | Peace of Nice | Treaty of Nice 2001
-- Treaty of Amsterdam — Amsterdam Treaty | Peace of Amsterdam | Treaty of Amsterdam 1997
+- Treaty of Nice — Nice Treaty | Peace of Nice | Treaty of Nice 2001 | Nice
+- Treaty of Amsterdam — Amsterdam Treaty | Peace of Amsterdam | Treaty of Amsterdam 1997 | Amsterdam
 - Rome Statute — Rome Statute of the International Criminal Court | Statute of Rome | ICC Statute | Rome Statute 1998
 - Potsdam Agreement — Potsdam | Potsdam Accord | Potsdam Accords | Potsdam Conference | Potsdam Agreement 1945
 - Washington Naval Treaty — Five-Power Treaty | Washington Naval Agreement | Washington Naval Treaty 1922
@@ -111,11 +111,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Treaty of Karlowitz — Karlowitz | Treaty of Carlowitz | Karlowitz Treaty | Peace of Karlowitz | Treaty of Karlowitz 1699
 - Treaty of Küçük Kaynarca — Kucuk Kaynarca | Treaty of Kuchuk Kainarji | Küçük Kaynarca Treaty | Peace of Küçük Kaynarca | Treaty of Küçük Kaynarca 1774
 - Treaty of Nystad — Nystad | Treaty of Uusikaupunki | Nystad Treaty | Peace of Nystad | Treaty of Nystad 1721
-- Brexit Withdrawal Agreement — Withdrawal Agreement | Brexit deal | Brexit Withdrawal Accord | Brexit Withdrawal Accords
+- Brexit Withdrawal Agreement — Withdrawal Agreement | Brexit deal | Brexit Withdrawal Accord | Brexit Withdrawal Accords | Brexit agreement
 - Abraham Accords — Abraham Agreement | Abraham Accords 2020
-- Joint Comprehensive Plan of Action — JCPOA | Iran nuclear deal | Iran deal
+- Joint Comprehensive Plan of Action — JCPOA | Iran nuclear deal | Iran deal | Iran nuclear agreement
 - Sino-British Joint Declaration — Sino-British Joint Declaration 1984
-- AUKUS — AUKUS pact | AUKUS 2021
+- AUKUS — AUKUS pact | AUKUS 2021 | AUKUS deal | AUKUS agreement | AUKUS treaty | AUKUS partnership | AUKUS alliance
 - Armistice of 11 November 1918 — Armistice of Compiegne | 1918 Armistice | Armistice of 1918 | Armistice
 - General Act of the Berlin Conference — Berlin Conference | General Act of Berlin | Berlin Act
 - Treaty of Breda — Breda Treaty | Peace of Breda | Treaty of Breda 1667
@@ -242,7 +242,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Gandhi–Irwin Pact — Gandhi–Irwin
 - Treaty of London (1604)
 
-### Tier 5: expert (296)
+### Tier 5: expert (309)
 
 - Treaty of Windsor (1175) — 1175 Treaty of Windsor | Treaty of Windsor | Windsor Treaty
 - Treaty of Windsor (1899) — 1899 Treaty of Windsor
@@ -341,7 +341,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Treaty of Amritsar — Treaty of Amritsar 1809 | Treaty of Amritsar 1846 | Amritsar Treaty | Peace of Amritsar
 - Treaty of Lahore — Treaty of Lahore 1846 | Lahore Treaty | Peace of Lahore
 - Treaty of Gandamak — Gandamak Treaty | Peace of Gandamak
-- Durand Line Agreement — Durand Line Accord | Durand Line Accords
+- Durand Line Agreement — Durand Line Accord | Durand Line Accords | Durand Line
 - Treaty of Rawalpindi — Rawalpindi Treaty | Peace of Rawalpindi
 - Treaty of Jeddah — Jeddah Treaty | Peace of Jeddah
 - Anglo-Egyptian Treaty
@@ -387,8 +387,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Moon Treaty — Moon Agreement
 - Biological Weapons Convention — BWC
 - Arms Trade Treaty
-- Treaty on the Prohibition of Nuclear Weapons — TPNW | Nuclear Weapon Ban Treaty
-- Convention on Cluster Munitions
+- Treaty on the Prohibition of Nuclear Weapons — TPNW | Nuclear Weapon Ban Treaty | Nuclear Ban Treaty
+- Convention on Cluster Munitions — Cluster Munitions Convention
 - Treaty on Open Skies — Open Skies Treaty
 - CFE Treaty — Treaty on Conventional Armed Forces in Europe
 - Ramsar Convention
@@ -413,7 +413,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Treaty of Rastatt — Peace of Rastatt | Treaty of Rastadt | Rastatt Treaty
 - Svalbard Treaty — Spitsbergen Treaty | Treaty of Spitsbergen
 - Lombok Treaty — Treaty of Lombok
-- Treaty of Le Touquet — Le Touquet Treaty | Le Touquet agreement
+- Treaty of Le Touquet — Le Touquet Treaty | Le Touquet agreement | Le Touquet
 - Treaty of Durham — Durham Treaty | Peace of Durham
 - Regional Comprehensive Economic Partnership — RCEP
 - Marrakesh Agreement — Marrakech Agreement | WTO Agreement | Marrakesh Agreement Establishing the World Trade Organization | Marrakesh Accord | Marrakesh Accords
@@ -466,7 +466,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Treaty of Lhasa — Convention of Lhasa | Anglo-Tibetan Treaty | Lhasa Treaty | Peace of Lhasa
 - Treaty of Saigon — Treaty of Saigon 1862 | Treaty of Saigon 1874 | Saigon Treaty | Peace of Saigon
 - Warsaw Convention — Warsaw Convention 1929
-- UKUSA Agreement — Five Eyes agreement | UKUSA Accord | UKUSA Accords
+- UKUSA Agreement — Five Eyes agreement | UKUSA Accord | UKUSA Accords | UKUSA
 - Treaty of Björkö — Bjorko Treaty
 - Treaty of Versailles (1783) — Peace of Versailles 1783
 - First Treaty of Versailles — Treaty of Versailles 1756
@@ -497,7 +497,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Halibut Treaty
 - Batman's Treaty — Batman Treaty
 - Torres Strait Treaty
-- Timor Gap Treaty
+- Timor Gap Treaty — Timor Gap
 - Treaty of Rarotonga — South Pacific Nuclear Free Zone Treaty | Rarotonga Treaty
 - Treaty of Pelindaba — African Nuclear-Weapon-Free Zone Treaty | Pelindaba Treaty
 - Treaty of Bangkok — Southeast Asian Nuclear-Weapon-Free Zone Treaty | Bangkok Treaty
@@ -512,7 +512,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Treaty of Teschen — Peace of Teschen | Teschen Treaty
 - Treaty of Copenhagen — Peace of Copenhagen | Copenhagen Treaty
 - Treaty of Ankara — Franklin-Bouillon Agreement | Ankara Treaty | Peace of Ankara
-- Four Power Agreement on Berlin — Quadripartite Agreement on Berlin | Berlin Agreement 1971
+- Four Power Agreement on Berlin — Quadripartite Agreement on Berlin | Berlin Agreement 1971 | Four Power Agreement
 - German–Polish Non-Aggression Pact — Polish–German Non-Aggression Pact | German–Polish Declaration of Non-Aggression
 - Little Entente
 - Balkan Pact — Balkan Entente
@@ -540,6 +540,19 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Treaty of London (1852) — London Protocol of 1852
 - Treaty of London (1864)
 - Treaty of London (1867) — Second Treaty of London
+- Constitution of Medina — Treaty of Medina | Charter of Medina | Medina Charter | Covenant of Medina | Pact of Medina
+- Canberra Pact — ANZAC Pact | ANZAC Agreement | Australian–New Zealand Agreement | Australia–New Zealand Agreement | Canberra Agreement
+- Timor Sea Treaty — Timor Sea Treaty 2002 | Timor Sea Treaty 2018 | CMATS | Timor Sea maritime boundary treaty | Timor-Leste maritime boundary treaty | Australia–Timor-Leste maritime boundary treaty
+- Closer Economic Relations — CER | ANZCERTA | CER Agreement | Closer Economic Relations Trade Agreement | Australia–New Zealand Closer Economic Relations Trade Agreement
+- Australia–United States Free Trade Agreement — AUSFTA | Australia–US Free Trade Agreement | US–Australia Free Trade Agreement | Australia–US FTA
+- China–Australia Free Trade Agreement — ChAFTA | Australia–China Free Trade Agreement | China–Australia FTA | Australia–China FTA
+- Korea–Australia Free Trade Agreement — KAFTA | Australia–Korea Free Trade Agreement | Korea–Australia FTA | Australia–Korea FTA
+- Australia–UK Free Trade Agreement — A-UKFTA | UK–Australia Free Trade Agreement | Australia–United Kingdom Free Trade Agreement | Australia–UK FTA | UK–Australia FTA
+- Falepili Union — Falepili | Falepili Union Treaty | Australia–Tuvalu Falepili Union | Australia–Tuvalu treaty
+- Pukpuk Treaty — Pukpuk | Pukpuk Mutual Defence Treaty | Australia–Papua New Guinea Mutual Defence Treaty | Australia–PNG Mutual Defence Treaty | Australia–PNG defence treaty | Australia–PNG treaty
+- Nauru–Australia Treaty — Nauru Treaty | Australia–Nauru Treaty
+- Japan–Australia Economic Partnership Agreement — JAEPA | Australia–Japan Economic Partnership Agreement | Japan–Australia Free Trade Agreement | Australia–Japan Free Trade Agreement | Japan–Australia FTA | Australia–Japan FTA
+- Five Power Defence Arrangements — FPDA | Five Power Defence Arrangement | Five Powers Defence Arrangements | Five Power Defense Arrangements
 
 ### Tier 6: rare jackpots (3)
 
@@ -547,16 +560,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Treaty of Windsor (1386) — 1386 Treaty of Windsor
 - Treaty of Nerchinsk — Nerchinsk | Nerchinsk Treaty | Peace of Nerchinsk
 
-## Refused on purpose (19)
+## Refused on purpose (20)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Peace treaty | Treaty | Pact | Accord | Agreement | Peace Accord | Peace deal — "Every answer here is one. Give this one its name."
-- Declaration of Independence | US Declaration of Independence | Balfour Declaration | Universal Declaration of Human Rights | Atlantic Charter | Emancipation Proclamation | Fourteen Points | Potsdam Declaration | Cairo Declaration | Schuman Declaration | Downing Street Declaration | Declaration of Arbroath | Uluru Statement from the Heart | Panmunjom Declaration — "A declaration, not a treaty."
-- Monroe Doctrine | Truman Doctrine | Brezhnev Doctrine | Marshall Plan | Lend-Lease | Open Door Policy | New Deal | Appeasement | Containment | Detente — "A policy, not a treaty."
-- Edict of Nantes | Edict of Worms | Bill of Rights | Habeas Corpus | Statute of Westminster | Petition of Right | Corn Laws | Stamp Act | Reform Act | US Constitution | Constitution — "A decree or a law, not a treaty between powers."
+- Declaration of Independence | US Declaration of Independence | Balfour Declaration | Universal Declaration of Human Rights | Atlantic Charter | Emancipation Proclamation | Fourteen Points | Potsdam Declaration | Cairo Declaration | Schuman Declaration | Downing Street Declaration | Declaration of Arbroath | Panmunjom Declaration — "A declaration, not a treaty."
+- Monroe Doctrine | Truman Doctrine | Brezhnev Doctrine | Marshall Plan | Lend-Lease | Open Door Policy | New Deal | Appeasement | Containment | Detente | White Australia Policy — "A policy, not a treaty."
+- Edict of Nantes | Edict of Worms | Bill of Rights | Habeas Corpus | Statute of Westminster | Petition of Right | Corn Laws | Stamp Act | Reform Act | US Constitution | Constitution | Native Title Act | Australia Act | Australian Constitution — "A decree or a law, not a treaty between powers."
 - Zimmermann Telegram | Zimmerman Telegram — "A secret telegram, not a treaty."
-- NATO | North Atlantic Treaty Organization | EU | European Union | UN | United Nations | League of Nations | EEC | Common Market | Commonwealth | SEATO | CENTO | OPEC | ASEAN | African Union | WTO | OSCE | Council of Europe | Mercosur | EFTA | Five Eyes | CARICOM | ECOWAS | SAARC — "An organisation, not the treaty behind it."
+- NATO | North Atlantic Treaty Organization | EU | European Union | UN | United Nations | League of Nations | EEC | Common Market | Commonwealth | SEATO | CENTO | OPEC | ASEAN | African Union | WTO | OSCE | Council of Europe | Mercosur | EFTA | Five Eyes | CARICOM | ECOWAS | SAARC | ICC | International Criminal Court | Colombo Plan | Pacific Islands Forum — "An organisation, not the treaty behind it."
 - Brexit — "The departure, not the deal. The deal has a duller name."
 - Tehran Conference | Casablanca Conference | Tehran | Casablanca — "A wartime conference, not a treaty."
 - Paris Peace Conference — "A conference. The treaties it produced had names of their own."
@@ -570,3 +583,4 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Armistice Day | Remembrance Day | Veterans Day — "The day it is remembered, not the agreement itself."
 - G7 | G20 | BRICS | Quad — "A forum of states that meets to talk. No treaty founded it."
 - Edict of Milan — "An edict: two emperors agreed it, but it bound their subjects, not each other."
+- Uluru Statement from the Heart | Uluru Statement | Statement from the Heart — "It calls for a treaty but isn't one itself."
