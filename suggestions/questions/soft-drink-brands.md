@@ -1,6 +1,6 @@
 # Name a soft drink brand.
 
-Question id: `soft-drinks` · category: food · source: `data/daily-more.json`
+Question id: `soft-drink-brands` · category: food · source: `data/daily-more.json`
 
 Rules: Any brand of soft drink, soda or fizzy drink, from anywhere, by its name.
 

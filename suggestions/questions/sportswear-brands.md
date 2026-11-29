@@ -1,6 +1,6 @@
 # Name a sportswear or sports gear brand.
 
-Question id: `sports-brands` · category: sport · source: `data/daily-more.json`
+Question id: `sportswear-brands` · category: sport · source: `data/daily-more.json`
 
 Rules: Any brand of sportswear, sports shoes or sporting equipment, by its name.
 

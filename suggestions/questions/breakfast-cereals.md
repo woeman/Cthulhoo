@@ -1,6 +1,6 @@
 # Name a breakfast cereal.
 
-Question id: `cereal-brands` · category: food · source: `data/daily-more.json`
+Question id: `breakfast-cereals` · category: food · source: `data/daily-more.json`
 
 Rules: Any brand or kind of breakfast cereal, by its name.
 
