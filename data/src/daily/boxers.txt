@@ -1,0 +1,90 @@
+id: boxers
+text: Name a famous boxer.
+category: sport
+flavor: Gloves up, chin down, bell rings. The deep counts every knockdown, slowly, to ten.
+rules: Any professional or Olympic boxer, past or present, by name or famous nickname.
+---
+1 Muhammad Ali | Ali | Cassius Clay | The Greatest
+1 Mike Tyson | Tyson | Iron Mike
+1 Floyd Mayweather | Mayweather | Floyd Mayweather Jr | Money Mayweather
+1 Manny Pacquiao | Pacquiao | Pacman
+1 George Foreman | Foreman
+1 Rocky Marciano | Marciano
+1 Joe Frazier | Smokin' Joe | Smokin Joe Frazier
+2 Sugar Ray Leonard | Ray Leonard
+2 Sugar Ray Robinson | Ray Robinson
+2 Joe Louis | The Brown Bomber
+2 Jack Dempsey | Dempsey
+2 Evander Holyfield | Holyfield
+2 Lennox Lewis | Lennox
+2 Tyson Fury | Fury | The Gypsy King
+2 Anthony Joshua | AJ | Joshua
+2 Oleksandr Usyk | Usyk
+2 Deontay Wilder | Wilder | Bronze Bomber
+2 Canelo Álvarez | Canelo Alvarez | Canelo | Saúl Álvarez
+2 Oscar De La Hoya | De La Hoya | Golden Boy
+2 Marvin Hagler | Marvelous Marvin Hagler | Hagler
+2 Thomas Hearns | Hitman Hearns | Tommy Hearns
+2 Roberto Durán | Roberto Duran | Duran | Hands of Stone
+2 Julio César Chávez | Julio Cesar Chavez | Chávez | Chavez
+2 Jake LaMotta | LaMotta | Raging Bull
+2 Sonny Liston | Liston
+2 Jack Johnson | Galveston Giant
+2 Larry Holmes | Holmes
+2 Ken Norton
+2 Gene Tunney | Tunney
+2 Joe Calzaghe | Calzaghe
+2 Ricky Hatton | Hatton
+2 Naseem Hamed | Prince Naseem | Prince Naz | Naz
+2 Frank Bruno | Bruno
+2+ Chris Eubank / Eubank | Chris Eubank Jr
+2 Nigel Benn | The Dark Destroyer
+2 Amir Khan
+2 Carl Froch | Froch
+2 Barry McGuigan | McGuigan
+2 Katie Taylor
+3 Claressa Shields | Shields
+3 Nicola Adams
+3 Laila Ali
+3 Jeff Fenech | Fenech
+3+ Kostya Tszyu / Tszyu | Tim Tszyu | Nikita Tszyu
+3 Lionel Rose
+3 Danny Green
+3 Jeff Horn | Horn
+3 Anthony Mundine | Mundine | The Man
+3 Les Darcy | Darcy
+3 Johnny Famechon | Famechon
+3 Vasiliy Lomachenko | Lomachenko | Loma
+3 Gennady Golovkin | GGG | Triple G | Golovkin
+3+ Wladimir Klitschko / Klitschko / Klitschko brothers | Vitali Klitschko
+3 Naoya Inoue | Inoue | The Monster
+3 Terence Crawford | Crawford | Bud
+3 Errol Spence | Errol Spence Jr
+3 Gervonta Davis | Tank Davis | Tank
+3 Ryan Garcia
+3 Shakur Stevenson
+3 Bernard Hopkins | The Executioner
+3 Roy Jones Jr | Roy Jones Junior | Roy Jones
+3 James Toney | Lights Out
+3 Pernell Whitaker | Sweet Pea
+3 Riddick Bowe | Bowe
+3 Buster Douglas | James Buster Douglas
+4+ Michael Spinks / Spinks | Leon Spinks
+4 Archie Moore
+4 Henry Armstrong
+4 Willie Pep
+4 Max Schmeling | Schmeling
+4 Primo Carnera | Carnera
+4 James J. Braddock | James Braddock | Braddock | Cinderella Man
+4 John L. Sullivan | John L Sullivan
+4 Jim Corbett | Gentleman Jim
+4+ Ingemar Johansson | Floyd Patterson / Patterson
+4 Henry Cooper | Our Enery
+4+ Teófilo Stevenson / Teofilo Stevenson | Félix Savón / Felix Savon
+4 Jake Paul
+4+~ Rocky Balboa / Rocky | Apollo Creed | Adonis Creed / Creed | Ivan Drago / Drago | Clubber Lang :: A boxer from the films. The deep counts him, cue the music.
+3~ Conor McGregor | McGregor :: A UFC fighter who boxed once, against Mayweather. The deep counts it.
+6 Daniel Mendoza :: A Jewish boxer from 18th-century London who became English champion and fought with a scientific style. He sold tickets to his own lessons.
+6 Tom Molineaux :: A man born into slavery in Virginia who fought England's champion Tom Cribb for the title in 1810, and was said to be cheated of it.
+x Boxer | Boxing | Champion | Heavyweight | Boxing glove | Gloves | Referee | Knockout | Ring | Promoter | Don King :: Which boxer? The deep wants a name.
+x Ronda Rousey | Jon Jones | Khabib :: A UFC fighter, not a boxer. Which boxer?

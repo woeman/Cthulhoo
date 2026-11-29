@@ -1,0 +1,70 @@
+id: horse-races
+text: Name a famous horse race.
+category: sport
+flavor: The race that stops a nation, and the punters who never stop. The deep has the form guide for every one.
+rules: Any famous horse race, flat, jumps or harness, from anywhere, by its name.
+---
+1 Melbourne Cup | The Melbourne Cup | The Cup
+1 Kentucky Derby | The Kentucky Derby
+1 Grand National | The Grand National | Aintree Grand National
+1 Cox Plate | W. S. Cox Plate | WS Cox Plate
+1 Golden Slipper | Golden Slipper Stakes | The Slipper
+1 Caulfield Cup
+1 The Everest | Everest
+2 Epsom Derby | The Derby | Derby
+2+ Royal Ascot / Ascot | Ascot Gold Cup / Gold Cup
+2 Cheltenham Gold Cup | Cheltenham | Cheltenham Festival
+2 Prix de l'Arc de Triomphe | Arc | The Arc | Arc de Triomphe
+2 Preakness Stakes | Preakness
+2 Belmont Stakes | Belmont
+2~ Triple Crown :: A series of three races, not one. The deep lets it through the gate.
+2 Breeders' Cup | Breeders Cup
+2 Dubai World Cup
+2 Japan Cup
+2+ Hong Kong Cup | Hong Kong Vase | Hong Kong Mile | Hong Kong Sprint | Hong Kong International Races
+2 Sydney Cup
+2 Doncaster Mile | The Doncaster
+2 Stradbroke Handicap | The Stradbroke | Stradbroke
+2+ Australian Derby | Victoria Derby / VRC Derby / Derby Day
+2+ VRC Oaks / Oaks | Epsom Oaks / The Oaks
+2 Queen Elizabeth Stakes
+2+ Caulfield Guineas | Golden Rose
+2 Blue Diamond Stakes | Blue Diamond
+2+ Lightning Stakes | Newmarket Handicap
+2 Moonee Valley Cup
+2 Adelaide Cup
+2+ Perth Cup | Railway Stakes
+2 Brisbane Cup
+2+ Hobart Cup | Launceston Cup
+2+ Darwin Cup | Alice Springs Cup | Birdsville Races / Birdsville Cup
+2+ Wellington Cup | Auckland Cup | New Zealand Derby / NZ Derby
+2 Inter Dominion
+2 Miracle Mile
+2 Hambletonian
+3+ Irish Derby | Irish Grand National
+3+ 2000 Guineas / Two Thousand Guineas | 1000 Guineas / One Thousand Guineas
+3 St Leger | St. Leger | St Leger Stakes
+3+ King George VI and Queen Elizabeth Stakes / King George | King George VI Chase
+3 Champion Hurdle
+3+ Scottish Grand National | Welsh Grand National
+3 Prix du Jockey Club | French Derby
+3 Prix de Diane | French Oaks
+3 Pegasus World Cup
+3 Santa Anita Handicap
+3 Travers Stakes
+3~ Melbourne Cup Carnival | Spring Carnival | Spring Racing Carnival :: A festival of races, not a race. The deep has its fascinator ready.
+3 Palio di Siena | Palio | Il Palio
+3~ Naadam | Naadam horse race :: A festival with horse races in it. The deep counts the race across the steppe.
+3 Pardubice | Velká Pardubická | Velka Pardubicka
+3 Maryland Hunt Cup
+3 King's Plate | Queen's Plate
+3 Durban July
+3+ Tenno Sho / Tennō Shō | Arima Kinen
+3 Singapore Gold Cup
+4 Saudi Cup
+4 Mongolia Derby
+4~ The Championships | Sydney Autumn Carnival :: A carnival of races, not one. The deep counts it.
+6 Kiplingcotes Derby :: Run in Yorkshire since 1519, said to be England's oldest horse race. The runner-up can win more money than the winner.
+6 Chester Cup | Roodee :: Chester's Roodee course, by the city's Roman walls, has held races since 1539. It is said to be the oldest racecourse still in use.
+x Horse | Horse racing | Racing | Jockey | Trainer | Punt | Betting | Racecourse | Racetrack | Flemington | Randwick | Rosehill | Caulfield racecourse | Moonee Valley :: A racecourse or the sport, not a race. Which race?
+x Phar Lap | Makybe Diva | Winx | Black Caviar | Red Rum | Secretariat | Seabiscuit | Frankel :: A famous horse, not a race. Which race did it win?

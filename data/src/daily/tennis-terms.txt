@@ -1,0 +1,94 @@
+id: tennis-terms
+text: Name a tennis term.
+category: sport
+flavor: Love means nothing, and deuce means it goes on. The deep has served faults since time began.
+rules: Any word or phrase used in tennis for scoring, shots, play, rules or the court.
+---
+1 Ace
+1 Love
+1 Deuce
+1 Serve | Service
+1 Volley
+1 Forehand
+1 Backhand
+1 Advantage | Ad | Ad in | Ad out
+2 Lob
+2 Smash | Overhead | Overhead smash
+2 Drop shot | Dropshot
+2 Fault
+2 Double fault
+2 Let
+2 Tiebreak | Tie-break | Tiebreaker
+2 Set
+2 Match point
+2 Break point
+2 Break | Break of serve
+2 Game
+2 Set point
+2 Baseline
+2 Net
+2 Rally
+2 Slice
+2 Topspin
+2 Backspin | Underspin
+2 Return | Return of serve
+2 Grand Slam | Slam | Major
+2 Seed | Seeding | Top seed
+2 Wildcard | Wild card
+2+ Umpire / Chair umpire | Line judge / Linesman | Ball boy / Ball girl / Ball kid
+2 Hawk-Eye | Hawkeye | Challenge
+2+ Baseliner | Serve and volley | Serve-and-volley
+2 Passing shot
+2 Half volley
+2 Approach shot
+2 Groundstroke | Ground stroke
+2+ Two-handed backhand | One-handed backhand
+2 Unforced error
+3 Winner
+3+ Bagel | Breadstick
+3 Golden set
+3+ Doubles | Singles | Mixed doubles
+3 Tramlines | Alley | Doubles alley
+3+ Service line | Service box | Centre mark / Center mark
+3 Foot fault
+3+ Clay court / Clay | Grass court / Grass | Hard court / Hardcourt
+3+ Racquet / Racket | Strings | Grip
+3+ Fifteen | Thirty | Forty
+3+ All / Love all | Fifteen all | Thirty all
+3 Hold | Hold serve
+3 Love game
+3+ Retirement | Walkover | Bye
+3+ Rankings | ATP | WTA
+3 Tweener | Between the legs
+3 Moonball
+3 Kick serve | Kicker
+3 Flat serve
+3 Body serve
+3 Bagel set | Double bagel
+3+ Bounce | Second serve | First serve
+3 Dead rubber
+3 Golden Slam | Calendar Slam
+3 Career Slam | Career Grand Slam
+3 Cyclops
+3 Chip and charge | Chip
+3 Inside out | Inside-out forehand
+3 Down the line
+3 Cross court | Crosscourt
+3 Short angle
+3 Junk ball
+3+ Pusher | Grinder | Counterpuncher
+3 Split step
+3+ Continental grip | Eastern grip | Western grip | Semi-western
+3 Sweet spot
+3 Frame | Shank | Mishit
+3+ Code violation | Time violation | Warning | Point penalty
+3 Coaching
+3 Hindrance
+3 Super tiebreak | Match tiebreak | Champions tiebreak
+3 No-ad | No ad scoring
+3 Lucky loser
+3 Qualifier
+3 Dirtballer
+6 Real tennis | Royal tennis | Jeu de paume :: The indoor ancestor of tennis, still played in a few courts like Hampton Court. Its odd scoring by fifteens may come from a clock face.
+6 Chase :: In real tennis, a chase is where a ball's second bounce lands, a mark that can later be played off for the point.
+x Tennis | Wimbledon | US Open | French Open | Roland Garros | Australian Open | Federer | Nadal | Djokovic | Serena Williams :: A tournament or player, not a term. What do they call it?

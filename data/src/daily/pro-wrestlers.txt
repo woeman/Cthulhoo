@@ -1,0 +1,84 @@
+id: pro-wrestlers
+text: Name a professional wrestler.
+category: sport
+flavor: Chairs, ladders and long-held grudges. The deep has a tag team that never leaves the ring.
+rules: Any professional wrestler, past or present, by ring name or real name.
+---
+1 Hulk Hogan | Hogan | Hulkster | Terry Bollea
+1 The Rock | Dwayne Johnson | Rock | Rocky Maivia
+1 John Cena | Cena
+1 Stone Cold Steve Austin | Stone Cold | Steve Austin
+1 The Undertaker | Undertaker | Taker | Mark Calaway
+1 Randy Savage | Macho Man | Macho Man Randy Savage
+1 André the Giant | Andre the Giant | Andre
+2 Ric Flair | Nature Boy | Flair
+2 Triple H | HHH | Hunter Hearst Helmsley | Paul Levesque
+2 Shawn Michaels | HBK | Heartbreak Kid
+2 Bret Hart | Bret the Hitman Hart | The Hitman | Hitman
+2 The Ultimate Warrior | Ultimate Warrior | Warrior
+2 Rey Mysterio | Rey Mysterio Jr | Mysterio
+2 Kane
+2 Mick Foley | Mankind | Cactus Jack | Dude Love
+2 Batista | Dave Bautista
+2 Brock Lesnar | Lesnar
+2 Roman Reigns | Reigns
+2 Randy Orton | Orton
+2 Edge | Adam Copeland
+2 Chris Jericho | Y2J | Jericho
+2 Eddie Guerrero | Eddie
+2 Kurt Angle
+2 Goldberg | Bill Goldberg
+2 Sting
+2 Big Show | The Big Show | Paul Wight
+2 The Iron Sheik | Iron Sheik
+2 Jake the Snake Roberts | Jake Roberts | Jake the Snake
+2 Rowdy Roddy Piper | Roddy Piper
+2~ Mr. T :: An actor who headlined the first WrestleMania. The deep counts him.
+2 CM Punk | Punk
+2 Daniel Bryan | Bryan Danielson
+2 Seth Rollins | Rollins
+2 Dean Ambrose | Jon Moxley | Moxley
+2 Bray Wyatt | The Fiend
+2 Becky Lynch | The Man
+2 Charlotte Flair | Charlotte
+3 Ronda Rousey | Rousey
+3+ Trish Stratus | Lita | Chyna
+3+ Sasha Banks / Mercedes Moné / Mercedes Mone
+3+ Bianca Belair | Rhea Ripley | Asuka | Bayley | Alexa Bliss | Liv Morgan
+3+ Cody Rhodes | Dusty Rhodes | Goldust
+3 AJ Styles
+3+ Kevin Owens | Sami Zayn | Finn Bálor / Finn Balor | Drew McIntyre | Gunther
+3+ Jey Uso | Jimmy Uso | The Usos | Solo Sikoa | Jacob Fatu
+3 Logan Paul
+3~ Bad Bunny :: A singer who wrestled at WrestleMania. The deep counts him, if only just.
+3+ The British Bulldog / Davey Boy Smith / British Bulldog | Dynamite Kid
+3+ Kenny Omega | Kazuchika Okada / Okada | Hiroshi Tanahashi
+3+ Big Daddy | Giant Haystacks
+3 Mr. Perfect | Curt Hennig
+3+ Razor Ramon / Scott Hall | Diesel / Kevin Nash
+3+ Booker T | Junkyard Dog | Ted DiBiase / Million Dollar Man
+3+ Yokozuna | Vader | Bam Bam Bigelow
+3 Jerry Lawler | The King | Jerry the King Lawler
+3+ The Hardy Boyz / Hardy Boyz / Hardys | Jeff Hardy | Matt Hardy
+3+ The Dudley Boyz / Dudley Boyz | Bubba Ray Dudley | D-Von Dudley
+4+ Rikishi | Umaga | Samoa Joe
+4+ The Giant Gonzalez / Giant Gonzalez | The Great Khali / Great Khali
+4+ Sgt. Slaughter / Sergeant Slaughter | Hacksaw Jim Duggan / Jim Duggan
+4+ Ravishing Rick Rude / Rick Rude | Ricky Steamboat
+4+ The Fabulous Moolah / Fabulous Moolah | Mae Young
+4 Bruno Sammartino | Sammartino
+4+ Mil Máscaras / Mil Mascaras | El Santo / Santo | Blue Demon
+4+ Rikidōzan / Rikidozan | Antonio Inoki | Giant Baba
+4+ Tiger Mask | Jushin Thunder Liger / Jushin Liger
+4 Grado
+4+ Rhyno | Bobby Roode | Christian Cage / Christian
+4+ The Miz / Miz | Dolph Ziggler | Zack Ryder | MVP
+4+ Sheamus | Wade Barrett / Bad News Barrett | William Regal
+4+ Mark Henry | Bobby Lashley / Lashley | Braun Strowman
+4+ The Godfather | X-Pac | Billy Gunn | Road Dogg
+4+ Hillbilly Jim | Koko B. Ware | Tito Santana | Brutus Beefcake | Greg Valentine
+4+ Demolition | The Road Warriors / Legion of Doom | Hawk | Animal
+4+~ Shane McMahon | Vince McMahon | Stephanie McMahon :: A McMahon, who owned the show and wrestled on it too. The deep counts them.
+6 Gorgeous George :: The 1940s wrestler who wore robes and perfumed the ring. A young Muhammad Ali borrowed his boasting style after seeing him.
+6 Frank Gotch :: An Iowa farm boy who became America's world heavyweight champion in 1908, when wrestling was largely a real contest.
+x Wrestler | Wrestling | WWE | WWF | WCW | AEW | Smackdown | Raw | WrestleMania | Royal Rumble | Sumo :: Which wrestler? The deep wants a name.
