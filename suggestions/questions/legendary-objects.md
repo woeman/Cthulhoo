@@ -6,7 +6,7 @@ Rules: Any weapon or magical object from myth, legend, folklore, scripture, epic
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (416 answers)
+## Accepted now (417 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -15,7 +15,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Excalibur — Caliburn | Caledfwlch | Caliburnus | Escalibor | King Arthur's sword | Arthur's sword | Sword of Arthur
 - Holy Grail — Grail | Sangreal | Holy Chalice | Sangraal | Cup of Christ | Gral | Grai | Holy Chalice of Valencia | Santo Cáliz | Nanteos Cup | Chalice of Christ | Cup of the Last Supper | Last Supper cup
 - Mjölnir — Mjollnir | Thor's hammer | Hammer of Thor | Mjölner
-- Pandora's box — Pandora's jar | Pithos | Box of Pandora | Jar of Pandora
+- Pandora's box — Pandora's jar | Pithos | Box of Pandora | Jar of Pandora | Pandora's casket
 - Golden Fleece — Fleece of gold | Jason's fleece | Fleece | Golden ram's fleece
 - Philosopher's stone — Sorcerer's stone | Lapis philosophorum
 - Aladdin's lamp — Magic lamp | Genie's lamp | Genie lamp | Aladdin's magic lamp | Wonderful lamp | Lamp | Lamp of Aladdin
@@ -98,7 +98,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Emerald Tablet — Tabula Smaragdina | Emerald Tablet of Hermes | Smaragdine Table | Tablet of Hermes
 - Sudarshana Chakra — Sudarshan Chakra | Sudarshana | Vishnu's discus | Chakra of Vishnu | Chakra | Vishnu's chakra
 - Vajra — Indra's thunderbolt | Dorje | Indra's vajra
-- Trishula — Trishul | Shiva's trident | Trisula | Shiva's trishul
+- Trishula — Trishul | Shiva's trident | Trisula | Shiva's trishul | Trident of Shiva
 - Brahmastra — Brahma's weapon
 - Amrita — Amrit | Amritam | Nectar of immortality
 - Zulfiqar — Dhu al-Fiqar | Zulfikar | Zu al-Faqar | Dhulfiqar | Zulfaqar | Sword of Ali
@@ -129,7 +129,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Golem — Golem of Prague | Prague Golem | Clay golem
 - Plant of immortality — Plant of youth | Gilgamesh's plant | Plant of rejuvenation | Plant of heartbeat
 
-### Tier 4: obscure (141)
+### Tier 4: obscure (142)
 
 - Andvaranaut — Andvari's ring | Ring of the Nibelung | Nibelung ring | Ring of the Nibelungs
 - Mead of Poetry — Mead of Suttungr | Poetic mead | Kvasir's mead | Mead of Suttung | Óðrerir | Odhroerir
@@ -147,7 +147,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dagda's harp — Uaithne | Harp of the Dagda
 - Cauldron of Rebirth — Pair Dadeni | Peir Dadeni | Cauldron of regeneration
 - Carnwennan — Arthur's dagger | Carnwenhau
-- Rhongomyniad — Rhongomiant | Arthur's spear | Rhon
+- Rhongomyniad — Rhongomiant | Arthur's spear | Rhon | Ron
 - Prydwen — Pridwen | Arthur's ship
 - Siege Perilous — Perilous Seat
 - Clarent
@@ -272,6 +272,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Red thread of fate — Red string of fate | Red thread | Red string | Akai ito | Red thread of destiny
 - Dreamcatcher — Asabikeshiinh
 - Hope Diamond — Hope diamond curse | Cursed Hope Diamond
+- Koh-i-Noor — Koh-i-Noor diamond | Mountain of Light
 
 ### Tier 5: expert (162)
 
@@ -467,7 +468,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Shining Trapezohedron | Elder Sign | Silver Key | Pnakotic Manuscripts — "Invented by H. P. Lovecraft for his stories."
 - Cthulhu | Cthulhu idol | Idol of Cthulhu — "A monster from H. P. Lovecraft's stories, and not an object either."
 - Ouija board | Ouija | Talking board | Planchette | Spirit board — "A board game sold in America since the 1890s, not an object of legend."
-- Rabbit's foot | Lucky rabbit's foot | Horseshoe | Lucky horseshoe | Four-leaf clover | Lucky penny | Lucky charm | Wishbone | Shamrock | Lucky coin | Lucky dice | Cornicello | Corno | Lucky bamboo | Maneki-neko | Lucky cat | Nazar | Evil eye bead — "An everyday lucky charm, not an object of legend."
+- Rabbit's foot | Lucky rabbit's foot | Horseshoe | Lucky horseshoe | Four-leaf clover | Lucky penny | Lucky charm | Wishbone | Shamrock | Lucky coin | Lucky dice | Cornicello | Corno | Lucky bamboo | Maneki-neko | Lucky cat | Nazar | Evil eye bead | Evil eye | Evil eye charm — "An everyday lucky charm, not an object of legend."
 - Tarot cards | Tarot | Tarot deck — "Real cards, for games and fortune-telling, not an object of legend."
 - Rosetta Stone — "A real stone in the British Museum, more useful than magical."
 - Voynich manuscript | Voynich | Voynich Codex — "A real book from the 1400s, kept at Yale. Mysterious, and still unread, but not magical."
@@ -478,13 +479,13 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Medusa | Gorgon — "The Gorgon herself. Think of what Perseus carried away."
 - Midas touch | Golden touch | King Midas | Midas — "A gift, or a curse, rather than an object."
 - Achilles' heel — "A weak spot, rather than an object."
-- Dragon | Pegasus | Sleipnir | Unicorn | Phoenix | Minotaur | Cerberus | Kraken | Griffin | Hydra | Arion | Bucephalus | Firebird | Red Hare | Bayard | Nemean lion | Leviathan | Ceryneian Hind — "A creature, not an object."
+- Dragon | Pegasus | Sleipnir | Unicorn | Phoenix | Minotaur | Cerberus | Kraken | Griffin | Hydra | Arion | Bucephalus | Firebird | Red Hare | Bayard | Nemean lion | Leviathan | Ceryneian Hind | Bunyip | Yowie | Taniwha — "A creature, not an object."
 - Atlantis | Camelot | El Dorado | Mount Olympus | Valhalla | Asgard | Labyrinth | Bifröst | Garden of Eden | Tower of Babel — "A place, rather than an object."
 - Yggdrasil | World tree | Yggdrasill — "A tree that links the nine worlds, rather than an object."
 - Thirteen Treasures of Britain | Thirteen Treasures | Thirteen Treasures of the Island of Britain — "All thirteen at once. Name one of them."
 - Four Treasures of the Tuatha Dé Danann | Four Treasures | Four Jewels of the Tuatha Dé Danann — "All four at once. Name one of them."
 - Imperial Regalia of Japan | Three Sacred Treasures | Sanshu no Jingi | Three treasures | Imperial regalia | Three Sacred Treasures of Japan | Japanese regalia — "All three at once. Name one of them."
-- Sword | Magic sword | Enchanted sword | Legendary sword | Spear | Magic spear | Ring | Magic ring | Enchanted ring | Hammer | Magic hammer | Shield | Magic shield | Harp | Mirror | Apple | Magic apple | Staff | Magic staff | Wizard's staff | Horn | Magic horn | Amulet | Magic amulet | Talisman | Chalice | Cup | Crown | Bow | Arrow | Axe | Potion | Magic potion | Necklace | Cloak | Magic cloak | Boots | Magic boots | Key | Magic key | Stone | Magic stone | Jewel | Gem | Belt | Helmet | Chariot | Ship | Drum | Flute | Pipe | Dagger | Knife | Lance | Trumpet | Feather — "Which one? Legend is full of them, so name a particular one."
+- Sword | Magic sword | Enchanted sword | Legendary sword | Spear | Magic spear | Ring | Magic ring | Enchanted ring | Hammer | Magic hammer | Shield | Magic shield | Harp | Mirror | Apple | Magic apple | Staff | Magic staff | Wizard's staff | Horn | Magic horn | Amulet | Magic amulet | Talisman | Chalice | Cup | Crown | Bow | Arrow | Axe | Potion | Magic potion | Necklace | Cloak | Magic cloak | Boots | Magic boots | Key | Magic key | Stone | Magic stone | Jewel | Gem | Belt | Helmet | Chariot | Ship | Drum | Flute | Pipe | Dagger | Knife | Lance | Trumpet | Feather | Whip | Sceptre | Scepter | Scroll | Orb — "Which one? Legend is full of them, so name a particular one."
 - Golden ticket | Wonka's golden ticket | Wishing chair — "Made up for a children's book of the 20th century, not handed down in legend."
 - Stormbringer | Mournblade | Sword of Shannara | Sword of Truth | Callandor — "Invented for modern fantasy novels."
 - Tenka Goken | Five Swords under Heaven — "All five at once. Name one of them."

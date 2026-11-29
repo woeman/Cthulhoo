@@ -6,7 +6,7 @@ Rules: Any named part of the human brain: lobes, folds, nuclei, chambers and the
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (211 answers)
+## Accepted now (215 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -16,9 +16,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cerebrum — Telencephalon
 - Frontal lobe — Frontal lobes | Frontal cortex | Frontal
 - Brainstem
-- Hippocampus — Hippocampi | Hippocampal formation | Ammon's horn | Cornu ammonis | CA1 | CA3
+- Hippocampus — Hippocampi | Hippocampal formation | Ammon's horn | Cornu ammonis | CA1 | CA3 | Hippocampus gland | Memory centre | Memory center
 - Hypothalamus — Hypothalmus
-- Amygdala — Amygdalae | Amygdaloid body | Amygdaloid nucleus
+- Amygdala — Amygdalae | Amygdaloid body | Amygdaloid nucleus | Amygdala gland | Fear centre | Fear center
 - Cerebral cortex — Cortex | Neocortex | Isocortex | Cerebral mantle
 
 ### Tier 2: common (19)
@@ -29,17 +29,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Medulla oblongata — Medulla | Myelencephalon
 - Thalamus — Thalami
 - Pons — Pons Varolii
-- Pituitary gland — Pituitary | Hypophysis | Master gland | Anterior pituitary | Posterior pituitary | Adenohypophysis | Neurohypophysis
-- Pineal gland — Pineal | Pineal body | Epiphysis cerebri | Third eye
+- Pituitary gland — Pituitary | Hypophysis | Master gland | Anterior pituitary | Posterior pituitary | Adenohypophysis | Neurohypophysis | Pituitary body
+- Pineal gland — Pineal | Pineal body | Epiphysis cerebri | Third eye | Epiphysis | Third eye gland | Seat of the soul
 - Corpus callosum
 - Grey matter — Gray matter | Little grey cells | Grey cells
 - White matter
-- Prefrontal cortex — PFC | Dorsolateral prefrontal cortex | Ventromedial prefrontal cortex | vmPFC | DLPFC
+- Prefrontal cortex — PFC | Dorsolateral prefrontal cortex | Ventromedial prefrontal cortex | vmPFC | DLPFC | Prefrontal
 - Cerebral hemispheres — Cerebral hemisphere | Hemisphere | Hemispheres | Left hemisphere | Right hemisphere | Left brain | Right brain
 - Midbrain — Mesencephalon
-- Limbic system — Limbic lobe
-- Broca's area — Broca area | Broca's region | Broca's
-- Wernicke's area — Wernicke area | Wernicke's
+- Limbic system — Limbic lobe | Limbic
+- Broca's area — Broca area | Broca's region | Broca's | Speech centre | Speech center | Language centre | Language center
+- Wernicke's area — Wernicke area | Wernicke's | Wernicke's region
 - Motor cortex — Primary motor cortex | Motor strip
 - Visual cortex — Primary visual cortex | Striate cortex | V1
 
@@ -50,7 +50,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ventricles — Ventricle | Ventricular system | Brain ventricles | Cerebral ventricles
 - Hindbrain — Rhombencephalon
 - Forebrain — Prosencephalon
-- Insula — Insular cortex | Insular lobe | Island of Reil
+- Insula — Insular cortex | Insular lobe | Island of Reil | Insula of Reil
 - Olfactory bulb — Olfactory bulbs
 - Dura mater — Dura
 - Pia mater — Pia
@@ -104,7 +104,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ventral tegmental area — VTA
 - Periaqueductal grey — Periaqueductal gray | Central grey | Central gray
 - Raphe nuclei — Raphe nucleus
-- Olive — Olivary body | Olivary nucleus | Olives
+- Olive — Olivary body | Olivary nucleus | Olives | Inferior olive
 - Medullary pyramids — Pyramids | Pyramids of the medulla
 - Flocculus
 - Cerebellar hemispheres — Cerebellar hemisphere
@@ -156,7 +156,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Basal forebrain
 - Cerebellar cortex
 
-### Tier 5: expert (74)
+### Tier 5: expert (78)
 
 - Area postrema
 - Arbor vitae
@@ -200,7 +200,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Gyrus rectus
 - Paracentral lobule
 - Retrosplenial cortex
-- Piriform cortex
+- Piriform cortex — Olfactory cortex
 - Medial forebrain bundle
 - Uncinate fasciculus
 - Superior longitudinal fasciculus
@@ -232,6 +232,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rhinencephalon — Smell brain | Olfactory brain
 - Pyramidal decussation — Decussation of the pyramids | Motor decussation
 - Area MT — V5 | MT | Middle temporal area
+- Optic radiation — Optic radiations | Geniculocalcarine tract
+- Interpeduncular nucleus
+- Gustatory cortex — Taste cortex
+- Frontal operculum
 
 ### Tier 6: rare jackpots (3)
 
@@ -247,11 +251,11 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Lobe — "The brain has several lobes. Name one."
 - Nucleus — "The brain has hundreds of nuclei. Name one."
 - Spinal cord — "Joined to the brain at its base, but not part of it."
-- Skull | Cranium | Braincase — "The bone around the brain, not part of it."
+- Skull | Cranium | Braincase | Sella turcica — "The bone around the brain, not part of it."
 - Neuron | Neurone | Nerve cell | Brain cell — "A single cell. The brain has some 86 billion of them."
 - Synapse — "A junction between two cells, far too small to count as a part."
 - Optic nerve — "Strictly an outgrowth of the brain, but it counts as a nerve, and nerves are left out."
-- Cranial nerves | Cranial nerve | Olfactory nerve | Vagus nerve | Trigeminal nerve | Facial nerve | Auditory nerve | Oculomotor nerve — "A nerve leaving the brain, not part of it."
+- Cranial nerves | Cranial nerve | Olfactory nerve | Vagus nerve | Trigeminal nerve | Facial nerve | Auditory nerve | Oculomotor nerve | Nerve | Nerves — "A nerve leaving the brain, not part of it."
 - Cerebrospinal fluid | CSF | Spinal fluid — "The fluid the brain floats in, not a part of it."
 - Mind | Consciousness | Subconscious | Psyche | Memory — "What the brain does, not a part of it."
 - Ego | Id | Superego — "Freud's parts of the mind, not of the brain."

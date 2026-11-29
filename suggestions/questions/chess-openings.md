@@ -6,7 +6,7 @@ Rules: Any named opening, defence, gambit or attack counts, and so do named vari
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (264 answers)
+## Accepted now (266 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -18,12 +18,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ruy Lopez — Spanish Game | Spanish Opening | Spanish | Ruy | Lopez | Closed Ruy Lopez | Open Ruy Lopez | Ruy Lopez Opening | Ruy Lopez Exchange | Exchange Ruy Lopez | Exchange Spanish | Spanish Exchange | Closed Spanish | Open Spanish | Ruy Lopez Classical Variation | Ruy Lopez Classical | Ruy Lopez Exchange Variation | Ruy Lopez Closed | Ruy Lopez Closed Variation | Ruy Lopez Open Variation | Spanish Game Exchange Variation | Spanish Exchange Variation | Spanish Game Closed | Spanish Game Open
 - King's Gambit — King Gambit | KG
 - Caro–Kann Defence — Caro-Kann Advance | Advance Caro-Kann | Caro-Kann Exchange | Exchange Caro-Kann | Classical Caro-Kann | Caro-Kann Classical | Caro | Caro–Kann | Caro–Kann Opening | Caro-Kann Defence Advance Variation | Caro-Kann Advance Variation | Caro-Kann Defence Advance | Caro-Kann Defence Modern Variation | Caro-Kann Modern Variation | Caro-Kann Defence Modern | Caro-Kann Modern | Caro-Kann Defence Exchange Variation | Caro-Kann Exchange Variation | Caro-Kann Defence Exchange | Caro-Kann Defence Classical Variation | Caro-Kann Classical Variation | Caro-Kann Defence Classical | Advance Caro-Kann Defence | Exchange Caro-Kann Defence
-- Italian Game — Giuoco Piano | Giuoco Pianissimo | Giocco Piano | Italian Opening | Italian | Italian Game Classical Variation | Italian Classical Variation | Italian Game Classical | Italian Classical | Italian Game Giuoco Piano | Italian Game Giuoco Pianissimo
+- Italian Game — Giuoco Piano | Giuoco Pianissimo | Giocco Piano | Italian Opening | Italian | Italian Game Classical Variation | Italian Classical Variation | Italian Game Classical | Italian Classical | Italian Game Giuoco Piano | Italian Game Giuoco Pianissimo | Italian Gambit
 - English Opening — Symmetrical English | English Symmetrical | Reversed Sicilian | Anglo-Indian Defence | Anglo-Indian Defense | Anglo-Dutch Defence | Anglo-Dutch Defense | English | Anglo-Indian | Anglo-Indian Opening | Anglo-Dutch | Anglo-Dutch Opening | English Opening Closed | English Closed | English Opening Closed Variation | English Closed Variation | English Opening Symmetrical Variation | English Symmetrical Variation | English Opening Symmetrical | Closed English | King's English | King's English Variation | English Opening King's English Variation | English Opening Anglo-Indian Defence | English Opening Anglo-Dutch Defence
 
 ### Tier 2: common (22)
 
-- London System — London | Queen's Pawn Game London System | Indian Defence London System | Accelerated London | Accelerated London System
+- London System — London | Queen's Pawn Game London System | Indian Defence London System | Accelerated London | Accelerated London System | London Attack
 - King's Indian Defence — KID | Classical King's Indian | Classical King Indian | Fianchetto King's Indian | Fianchetto King Indian | King's Indian | King Indian | King's Indian Opening | King Indian Opening | King's Indian Defence Fianchetto Variation | King's Indian Fianchetto Variation | King's Indian Defence Fianchetto | King's Indian Fianchetto | King's Indian Defence Exchange Variation | King's Indian Exchange Variation | King's Indian Defence Exchange | King's Indian Exchange | King's Indian Classical | KID Classical | KID Classical Variation | KID Fianchetto | KID Fianchetto Variation
 - Nimzo-Indian Defence — Nimzo | Nimzo-Indian | Nimzo-Indian Opening | Nimzo-Indian Defence Classical Variation | Nimzo-Indian Classical Variation | Nimzo-Indian Defence Classical | Nimzo-Indian Classical | Classical Nimzo-Indian
 - Grünfeld Defence — Gruenfeld Defence | Gruenfeld Defense | Exchange Grünfeld | Grünfeld Exchange | Grünfeld | Grünfeld Opening | Gruenfeld | Gruenfeld Opening | Grünfeld Defence Exchange Variation | Grünfeld Exchange Variation | Grünfeld Defence Exchange
@@ -41,7 +41,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Alekhine's Defence — Alekhine | Alekhine's | Alekhine's Opening | Alekhine Opening | Alekhine's Defence Exchange Variation | Alekhine Exchange Variation | Alekhine's Defence Exchange | Alekhine Exchange | Alekhine's Defence Modern Variation | Alekhine Modern Variation | Alekhine's Defence Modern | Alekhine Modern
 - Réti Opening — Réti | Réti Opening Advance Variation | Réti Advance Variation | Réti Opening Advance | Réti Advance
 - Vienna Game — Vienna
-- Catalan Opening — Catalan | Catalan Opening Closed | Catalan Closed | Catalan Opening Closed Variation | Catalan Closed Variation | Open Catalan | Closed Catalan | Catalan Opening Open Defence | Catalan Open Defence
+- Catalan Opening — Catalan | Catalan Opening Closed | Catalan Closed | Catalan Opening Closed Variation | Catalan Closed Variation | Open Catalan | Closed Catalan | Catalan Opening Open Defence | Catalan Open Defence | Catalan Gambit
 - Benoni Defence — Modern Benoni | Old Benoni | Benoni | Benoni Opening | Benoni Defence Modern Variation | Benoni Modern Variation | Benoni Defence Modern | Benoni Modern | Benoni Defence Fianchetto Variation | Benoni Fianchetto Variation | Benoni Defence Fianchetto | Benoni Fianchetto | Benoni Defence Classical Variation | Benoni Classical Variation | Benoni Defence Classical | Benoni Classical | Modern Benoni Defence | Benoni Defence Old Benoni
 - Two Knights Defence — Two Knights Variation | Two Knights | Two Knights Opening | Italian Game Two Knights Defence | Italian Two Knights Defence | Italian Two Knights
 - Danish Gambit — Danish | Nordic Gambit | Norwegian Gambit | Danish Gambit Accepted | Danish Gambit Declined
@@ -77,14 +77,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Taimanov Variation — Taimanov | Sicilian Taimanov Variation | Sicilian Taimanov | Taimanov Sicilian | Sicilian Defence Taimanov Variation | Sicilian Defense Taimanov Variation | Sicilian Defence Taimanov | Sicilian Defense Taimanov
 - Accelerated Dragon — Accelerated Fianchetto | Sicilian Accelerated Dragon | Accelerated Dragon Sicilian | Sicilian Defence Accelerated Dragon | Sicilian Defense Accelerated Dragon
 - Alapin Variation — Alapin | Sicilian Alapin Variation | Sicilian Alapin | Alapin Sicilian | Sicilian Defence Alapin Variation | Sicilian Defense Alapin Variation | Sicilian Defence Alapin | Sicilian Defense Alapin
-- Berlin Defence — Berlin Wall | Berlin | Berlin Opening | Ruy Lopez Berlin Defence | Ruy Lopez Berlin Defense | Ruy Lopez Berlin | Spanish Berlin Defence | Spanish Berlin Defense | Spanish Berlin
+- Berlin Defence — Berlin Wall | Berlin | Berlin Opening | Ruy Lopez Berlin Defence | Ruy Lopez Berlin Defense | Ruy Lopez Berlin | Spanish Berlin Defence | Spanish Berlin Defense | Spanish Berlin | Berlin Endgame
 - Marshall Attack — Marshall Gambit | Marshall | Ruy Lopez Marshall Attack | Ruy Lopez Marshall | Spanish Marshall Attack | Spanish Marshall
 - Winawer Variation — Winawer | French Winawer Variation | French Winawer | Winawer French | French Defence Winawer Variation | French Defense Winawer Variation | French Defence Winawer | French Defense Winawer
 - Bongcloud Attack — Bongcloud Opening | Double Bongcloud | Bongcloud
 - Queen's Pawn Game — Queen's Pawn Opening | Queen Pawn Opening | Queen's Pawn | Queen Pawn | Queen's Pawn Game Symmetrical Variation | Queen's Pawn Symmetrical Variation | Queen's Pawn Game Symmetrical | Queen's Pawn Symmetrical
 - King's Pawn Game — King's Pawn Opening | King Pawn Opening | King's Pawn | King Pawn
 - Indian Defence — Indian Game | Indian
-- Open Game — Double King's Pawn Opening | Double King's Pawn Game
+- Open Game — Double King's Pawn Opening | Double King's Pawn Game | Double King's Pawn
 - Closed Game — Double Queen's Pawn Opening | Double Queen's Pawn Game
 
 ### Tier 4: obscure (67)
@@ -116,7 +116,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Yugoslav Attack — Yugoslav Variation | Yugoslav | Sicilian Yugoslav Attack | Sicilian Yugoslav | Yugoslav Sicilian | Sicilian Defence Yugoslav Attack | Sicilian Defense Yugoslav Attack | Sicilian Defence Yugoslav | Sicilian Defense Yugoslav
 - English Attack — Sicilian English Attack | Sicilian English | English Sicilian | Sicilian Defence English Attack | Sicilian Defense English Attack | Sicilian Defence English | Sicilian Defense English
 - Moscow Variation — Moscow | Sicilian Moscow Variation | Sicilian Moscow | Moscow Sicilian | Sicilian Defence Moscow Variation | Sicilian Defense Moscow Variation | Sicilian Defence Moscow | Sicilian Defense Moscow | Slav Moscow Variation | Slav Moscow | Moscow Slav | Semi-Slav Moscow Variation | Semi-Slav Moscow | Moscow Semi-Slav | Slav Defence Moscow Variation | Slav Defense Moscow Variation | Slav Defence Moscow | Slav Defense Moscow | Semi-Slav Defence Moscow Variation | Semi-Slav Defense Moscow Variation | Semi-Slav Defence Moscow | Semi-Slav Defense Moscow
-- Wing Gambit — Wing | Sicilian Wing Gambit | Sicilian Wing | Wing Sicilian | Sicilian Defence Wing Gambit | Sicilian Defense Wing Gambit | Sicilian Defence Wing | Sicilian Defense Wing | French Wing Gambit | French Wing | Wing French | French Defence Wing Gambit | French Defense Wing Gambit | French Defence Wing | French Defense Wing
+- Wing Gambit — Wing | Sicilian Wing Gambit | Sicilian Wing | Wing Sicilian | Sicilian Defence Wing Gambit | Sicilian Defense Wing Gambit | Sicilian Defence Wing | Sicilian Defense Wing | French Wing Gambit | French Wing | Wing French | French Defence Wing Gambit | French Defense Wing Gambit | French Defence Wing | French Defense Wing | Wing Gambit French | Wing Gambit Sicilian
 - Leningrad Dutch — Leningrad Variation | Leningrad | Dutch Leningrad | Dutch Leningrad Dutch | Dutch Defence Leningrad Dutch | Dutch Defense Leningrad Dutch | Dutch Defence Leningrad Variation | Dutch Leningrad Variation
 - Stonewall Dutch — Stonewall Defence | Stonewall Defense | Dutch Stonewall | Dutch Stonewall Dutch | Dutch Defence Stonewall Dutch | Dutch Defense Stonewall Dutch
 - Stonewall Attack — Stonewall | Queen's Pawn Game Stonewall Attack
@@ -128,9 +128,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sokolsky Opening — Polish Opening | Orangutan Opening | Orangutan | Sokolsky | Polish | Polish Opening Symmetrical Variation | Polish Opening Symmetrical
 - Hippopotamus Defence — Hippo | Hippopotamus | Hippopotamus Opening
 - Hedgehog System — Hedgehog Defence | Hedgehog Defense | Hedgehog | Hedgehog Opening
-- Black Knights' Tango — Mexican Defence | Mexican Defense | Kevitz–Trajkovic Defence | Kevitz–Trajkovic Defense | Mexican | Mexican Opening | Kevitz–Trajkovic | Kevitz–Trajkovic Opening
+- Black Knights' Tango — Mexican Defence | Mexican Defense | Kevitz–Trajkovic Defence | Kevitz–Trajkovic Defense | Mexican | Mexican Opening | Kevitz–Trajkovic | Kevitz–Trajkovic Opening | Tango
 - Blumenfeld Gambit — Blumenfeld | Blumenfeld Countergambit | Blumenfeld Countergambit Accepted
-- Chigorin Defence — Tchigorin | Chigorin | Chigorin Opening | QGD Chigorin Defence | QGD Chigorin Defense | QGD Chigorin | Queen's Gambit Declined Chigorin Defence | Queen's Gambit Declined Chigorin Defense | Queen Gambit Declined Chigorin Defence | Queen Gambit Declined Chigorin Defense | Queen's Gambit Declined Chigorin | Queen Gambit Declined Chigorin | Queen's Gambit Chigorin Defence | Queen's Gambit Chigorin Defense | Queen Gambit Chigorin Defence | Queen Gambit Chigorin Defense | Queen's Gambit Chigorin | Queen Gambit Chigorin
+- Chigorin Defence — Tchigorin | Chigorin | Chigorin Opening | QGD Chigorin Defence | QGD Chigorin Defense | QGD Chigorin | Queen's Gambit Declined Chigorin Defence | Queen's Gambit Declined Chigorin Defense | Queen Gambit Declined Chigorin Defence | Queen Gambit Declined Chigorin Defense | Queen's Gambit Declined Chigorin | Queen Gambit Declined Chigorin | Queen's Gambit Chigorin Defence | Queen's Gambit Chigorin Defense | Queen Gambit Chigorin Defence | Queen Gambit Chigorin Defense | Queen's Gambit Chigorin | Queen Gambit Chigorin | Chigorin Queen's Gambit
 - Breyer Variation — Breyer | Ruy Lopez Breyer Variation | Ruy Lopez Breyer | Spanish Breyer Variation | Spanish Breyer
 - Mar del Plata Variation — Mar del Plata | King's Indian Mar del Plata Variation | King Indian Mar del Plata Variation | King's Indian Mar del Plata | King Indian Mar del Plata | King's Indian Defence Mar del Plata Variation | King's Indian Defense Mar del Plata Variation | King Indian Defence Mar del Plata Variation | King Indian Defense Mar del Plata Variation | King's Indian Defence Mar del Plata | King's Indian Defense Mar del Plata | King Indian Defence Mar del Plata | King Indian Defense Mar del Plata | KID Mar del Plata Variation | KID Mar del Plata
 - Sämisch Variation — Saemisch Variation | Sämisch | Saemisch | King's Indian Sämisch Variation | King Indian Sämisch Variation | King's Indian Sämisch | King Indian Sämisch | King's Indian Defence Sämisch Variation | King's Indian Defense Sämisch Variation | King Indian Defence Sämisch Variation | King Indian Defense Sämisch Variation | King's Indian Defence Sämisch | King's Indian Defense Sämisch | King Indian Defence Sämisch | King Indian Defense Sämisch | KID Sämisch Variation | KID Sämisch | Nimzo-Indian Sämisch Variation | Nimzo-Indian Sämisch | Nimzo Sämisch Variation | Nimzo Sämisch | Nimzo-Indian Defence Sämisch Variation
@@ -157,7 +157,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Poisoned Pawn Variation — Poisoned Pawn | Najdorf Poisoned Pawn | Sicilian Poisoned Pawn | Winawer Poisoned Pawn | French Poisoned Pawn | Trompowsky Poisoned Pawn
 - King's Knight Opening — King's Knight
 
-### Tier 5: expert (127)
+### Tier 5: expert (129)
 
 - Steinitz Gambit — Vienna Steinitz Gambit | Vienna Steinitz | Vienna Game Steinitz Gambit | Vienna Game Steinitz
 - Jerome Gambit — Jerome | Italian Jerome Gambit | Italian Jerome | Italian Game Jerome Gambit | Italian Game Jerome | Two Knights Jerome Gambit | Two Knights Jerome | Two Knights Defence Jerome Gambit | Two Knights Defense Jerome Gambit | Two Knights Defence Jerome | Two Knights Defense Jerome | Giuoco Piano Jerome Gambit | Giuoco Piano Jerome
@@ -286,6 +286,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Yusupov–Rubinstein System
 - Marienbad System
 - Rubinstein Opening
+- Mikėnas–Carls Variation — Mikenas Variation | Mikenas | Mikenas-Carls | Flohr-Mikenas Variation | Flohr-Mikenas Attack | Flohr-Mikenas
+- Lemberger Countergambit — Lemberger | Lemberger Gambit
 
 ### Tier 6: rare jackpots (2)
 
@@ -298,11 +300,11 @@ These are refused with the reason shown. If one of them is in fact a right answe
 
 - Exchange Variation | Advance Variation | Classical Variation | Closed Variation | Open Variation | Main Line | Fianchetto Variation | Symmetrical Variation | Modern Variation | Normal Variation | Exchange | Advance | Classical | Accelerated | Accepted | Declined | Classical Defence — "Lots of openings have one. Name the opening too."
 - Centre — "That's only half a name. Give the whole opening."
-- Gambit | Countergambit — "That's a kind of opening. Name a particular one."
+- Gambit | Countergambit | Opening | Defence | Defense | Attack — "That's a kind of opening. Name a particular one."
 - Anti-Sicilian | Anti-Sicilians — "That's a whole family of ways to dodge the Sicilian. Name one."
-- Semi-Open Game | Semi-Closed Game | Flank Opening | Hypermodern | Hypermodern Opening | Irregular Opening — "A whole family of openings, not one. Name one of them."
+- Semi-Open Game | Semi-Closed Game | Flank Opening | Hypermodern | Hypermodern Opening | Irregular Opening | Semi-Open | Semi-Closed | Irregular | Uncommon Opening | Unusual Opening — "A whole family of openings, not one. Name one of them."
 - Fool's Mate | Scholar's Mate | Légal's Mate | Back-rank mate | Smothered mate | Anastasia's mate | Four-move checkmate | Checkmate | Two-move checkmate | Blackburne's Mate — "A quick checkmate, not an opening."
-- Lasker Trap | Noah's Ark Trap | Elephant Trap | Fishing Pole Trap | Légal Trap | Siberian Trap | Rubinstein Trap | Mortimer Trap | Tarrasch Trap | Magnus Smith Trap | Würzburger Trap | Marshall Trap — "A trap set inside an opening, not an opening itself."
+- Lasker Trap | Noah's Ark Trap | Elephant Trap | Fishing Pole Trap | Légal Trap | Siberian Trap | Rubinstein Trap | Mortimer Trap | Tarrasch Trap | Magnus Smith Trap | Würzburger Trap | Marshall Trap | Englund Gambit Trap — "A trap set inside an opening, not an opening itself."
 - Castling | En passant | Fianchetto | Promotion | Zugzwang | Zwischenzug | Fork | Pin | Skewer | Discovered check | Gambit pawn — "A chess idea, not an opening."
 - Lucena position | Philidor position | Vancura position — "An endgame position, not an opening."
 - Fischer Random | Chess960 | Freestyle chess — "A version of chess with the pieces shuffled, not an opening."

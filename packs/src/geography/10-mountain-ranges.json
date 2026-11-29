@@ -47,7 +47,8 @@
    "aliases": [
     "Rockies",
     "Rocky Mountain Range",
-    "Canadian Rockies"
+    "Canadian Rockies",
+    "Rockys"
    ],
    "tier": 1
   },
@@ -133,7 +134,8 @@
     "Grampian Mountains",
     "Grampian",
     "Grampian Hills",
-    "Gariwerd"
+    "Gariwerd",
+    "Grampians Victoria"
    ],
    "tier": 2
   },
@@ -152,7 +154,9 @@
     "Sierra Nevadas",
     "High Sierra",
     "The Sierra",
-    "Sierras"
+    "Sierras",
+    "Sierra Nevada Spain",
+    "Sierra Nevada California"
    ],
    "tier": 2
   },
@@ -189,7 +193,8 @@
    "aliases": [
     "Great Divide",
     "Great Dividing Mountains",
-    "Great Dividing"
+    "Great Dividing",
+    "Eastern Highlands"
    ],
    "tier": 2
   },
@@ -245,6 +250,9 @@
   },
   {
    "answer": "Blue Mountains",
+   "aliases": [
+    "Blue Mtns"
+   ],
    "tier": 2
   },
   {
@@ -553,7 +561,8 @@
    "aliases": [
     "Tetons",
     "Teton Mountains",
-    "Teton"
+    "Teton",
+    "Grand Tetons"
    ],
    "tier": 3
   },
@@ -619,6 +628,10 @@
   },
   {
    "answer": "Snowy Mountains",
+   "aliases": [
+    "Snowys",
+    "The Snowies"
+   ],
    "tier": 3
   },
   {
@@ -725,7 +738,8 @@
     "Annamites",
     "Truong Son",
     "Annamite Mountains",
-    "Annamite"
+    "Annamite",
+    "Annamese Cordillera"
    ],
    "tier": 4
   },
@@ -1051,7 +1065,15 @@
    "answer": "MacDonnell Ranges",
    "aliases": [
     "MacDonnell Range",
-    "MacDonnell"
+    "MacDonnell",
+    "MacDonald Ranges",
+    "McDonald Ranges",
+    "McDonnell Ranges",
+    "West MacDonnell Ranges",
+    "West MacDonnells",
+    "West Macs",
+    "East MacDonnell Ranges",
+    "Tjoritja"
    ],
    "tier": 4
   },
@@ -1601,9 +1623,18 @@
   {
    "answer": "Mount Lofty Ranges",
    "aliases": [
-    "Mount Lofty Range"
+    "Mount Lofty Range",
+    "Adelaide Hills"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Adelaide Hills"
+     ],
+     "line": "The Adelaide Hills are the Mount Lofty Ranges with vineyards on. Counted."
+    }
+   ]
   },
   {
    "answer": "Dandenong Ranges",
@@ -2247,7 +2278,9 @@
   {
    "answer": "Stirling Range",
    "aliases": [
-    "Stirling Mountains"
+    "Stirling Mountains",
+    "Stirlings",
+    "Koikyennuruff"
    ],
    "tier": 5
   },
@@ -2255,7 +2288,8 @@
    "answer": "Darling Range",
    "aliases": [
     "Darling Scarp",
-    "Darling Mountains"
+    "Darling Mountains",
+    "Perth Hills"
    ],
    "tier": 5
   },
@@ -2286,7 +2320,9 @@
   {
    "answer": "Kaikōura Ranges",
    "aliases": [
-    "Kaikōura Range"
+    "Kaikōura Range",
+    "Seaward Kaikōura Range",
+    "Inland Kaikōura Range"
    ],
    "tier": 5
   },
@@ -3201,7 +3237,8 @@
   {
    "answer": "McPherson Range",
    "aliases": [
-    "McPherson Mountains"
+    "McPherson Mountains",
+    "Border Ranges"
    ],
    "tier": 5
   },
@@ -3277,6 +3314,10 @@
   },
   {
    "answer": "Great Western Tiers",
+   "aliases": [
+    "Western Tiers",
+    "Kooparoona Niara"
+   ],
    "tier": 5
   },
   {
@@ -3852,6 +3893,11 @@
   },
   {
    "answer": "Serranía de Perijá",
+   "aliases": [
+    "Sierra de Perijá",
+    "Serranía del Perijá",
+    "Perija Mountains"
+   ],
    "tier": 5
   },
   {
@@ -4956,6 +5002,9 @@
   },
   {
    "answer": "Admiralty Mountains",
+   "aliases": [
+    "Admiralty Range"
+   ],
    "tier": 5
   },
   {
@@ -5229,6 +5278,362 @@
    "tier": 5
   },
   {
+   "answer": "Main Range",
+   "aliases": [
+    "Kosciuszko Main Range",
+    "Main Range Queensland",
+    "Main Range NSW"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Peak Range",
+   "tier": 5
+  },
+  {
+   "answer": "Mann Ranges",
+   "tier": 5
+  },
+  {
+   "answer": "Scenic Rim",
+   "tier": 5
+  },
+  {
+   "answer": "Bellenden Ker Range",
+   "tier": 5
+  },
+  {
+   "answer": "D'Aguilar Range",
+   "tier": 5
+  },
+  {
+   "answer": "Conondale Range",
+   "tier": 5
+  },
+  {
+   "answer": "Blackall Range",
+   "tier": 5
+  },
+  {
+   "answer": "Gregory Range",
+   "tier": 5
+  },
+  {
+   "answer": "Selwyn Range",
+   "tier": 5
+  },
+  {
+   "answer": "Clarke Range",
+   "tier": 5
+  },
+  {
+   "answer": "Expedition Range",
+   "tier": 5
+  },
+  {
+   "answer": "Drummond Range",
+   "tier": 5
+  },
+  {
+   "answer": "Seaview Range",
+   "tier": 5
+  },
+  {
+   "answer": "Paluma Range",
+   "tier": 5
+  },
+  {
+   "answer": "Gibraltar Range",
+   "tier": 5
+  },
+  {
+   "answer": "Moonbi Range",
+   "tier": 5
+  },
+  {
+   "answer": "Nandewar Range",
+   "tier": 5
+  },
+  {
+   "answer": "Watagan Mountains",
+   "tier": 5
+  },
+  {
+   "answer": "Tinderry Range",
+   "tier": 5
+  },
+  {
+   "answer": "Gourock Range",
+   "tier": 5
+  },
+  {
+   "answer": "Brokenback Range",
+   "tier": 5
+  },
+  {
+   "answer": "Mount Royal Range",
+   "tier": 5
+  },
+  {
+   "answer": "Bimberi Range",
+   "tier": 5
+  },
+  {
+   "answer": "Tidbinbilla Range",
+   "tier": 5
+  },
+  {
+   "answer": "Barrier Range",
+   "tier": 5
+  },
+  {
+   "answer": "Illawarra Range",
+   "aliases": [
+    "Illawarra Escarpment"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Macedon Ranges",
+   "tier": 5
+  },
+  {
+   "answer": "Black Range",
+   "tier": 5
+  },
+  {
+   "answer": "Cathedral Range",
+   "tier": 5
+  },
+  {
+   "answer": "Arthur Range",
+   "tier": 5
+  },
+  {
+   "answer": "Frankland Range",
+   "tier": 5
+  },
+  {
+   "answer": "King William Range",
+   "tier": 5
+  },
+  {
+   "answer": "West Coast Range",
+   "tier": 5
+  },
+  {
+   "answer": "Denison Range",
+   "tier": 5
+  },
+  {
+   "answer": "Eldon Range",
+   "tier": 5
+  },
+  {
+   "answer": "Tyndall Range",
+   "tier": 5
+  },
+  {
+   "answer": "Wilmot Range",
+   "tier": 5
+  },
+  {
+   "answer": "Wellington Range",
+   "tier": 5
+  },
+  {
+   "answer": "The Hazards",
+   "tier": 5
+  },
+  {
+   "answer": "Durack Range",
+   "tier": 5
+  },
+  {
+   "answer": "Chichester Range",
+   "tier": 5
+  },
+  {
+   "answer": "Ophthalmia Range",
+   "tier": 5
+  },
+  {
+   "answer": "Barlee Range",
+   "tier": 5
+  },
+  {
+   "answer": "Collier Range",
+   "tier": 5
+  },
+  {
+   "answer": "Robinson Ranges",
+   "tier": 5
+  },
+  {
+   "answer": "James Range",
+   "tier": 5
+  },
+  {
+   "answer": "Krichauff Range",
+   "tier": 5
+  },
+  {
+   "answer": "Chewings Range",
+   "tier": 5
+  },
+  {
+   "answer": "Harts Range",
+   "tier": 5
+  },
+  {
+   "answer": "Strangways Range",
+   "tier": 5
+  },
+  {
+   "answer": "Davenport Range",
+   "tier": 5
+  },
+  {
+   "answer": "George Gill Range",
+   "tier": 5
+  },
+  {
+   "answer": "Everard Ranges",
+   "tier": 5
+  },
+  {
+   "answer": "Tomkinson Ranges",
+   "tier": 5
+  },
+  {
+   "answer": "Heysen Range",
+   "tier": 5
+  },
+  {
+   "answer": "Willouran Range",
+   "tier": 5
+  },
+  {
+   "answer": "Glass House Mountains",
+   "aliases": [
+    "Glass Houses"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A crowd of old volcanic plugs rather than a chain. The deep allows it. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Kata Tjuta",
+   "aliases": [
+    "The Olgas"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "Thirty-six domes huddled in the desert. Not quite a range, but near enough. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Barrington Tops",
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A plateau, strictly, riding on the Mount Royal Range. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Tasman Mountains",
+   "tier": 5
+  },
+  {
+   "answer": "St Arnaud Range",
+   "tier": 5
+  },
+  {
+   "answer": "Craigieburn Range",
+   "tier": 5
+  },
+  {
+   "answer": "Two Thumb Range",
+   "tier": 5
+  },
+  {
+   "answer": "Eyre Mountains",
+   "tier": 5
+  },
+  {
+   "answer": "Kepler Mountains",
+   "tier": 5
+  },
+  {
+   "answer": "Hawkdun Range",
+   "tier": 5
+  },
+  {
+   "answer": "St Bathans Range",
+   "tier": 5
+  },
+  {
+   "answer": "Dunstan Mountains",
+   "tier": 5
+  },
+  {
+   "answer": "Pisa Range",
+   "tier": 5
+  },
+  {
+   "answer": "Harris Mountains",
+   "tier": 5
+  },
+  {
+   "answer": "Huiarau Range",
+   "tier": 5
+  },
+  {
+   "answer": "Ikawhenua Range",
+   "tier": 5
+  },
+  {
+   "answer": "Torlesse Range",
+   "tier": 5
+  },
+  {
+   "answer": "Murchison Mountains",
+   "tier": 5
+  },
+  {
+   "answer": "Liebig Range",
+   "tier": 5
+  },
+  {
+   "answer": "Old Man Range",
+   "tier": 5
+  },
+  {
+   "answer": "Garvie Mountains",
+   "tier": 5
+  },
+  {
+   "answer": "Kakanui Range",
+   "tier": 5
+  },
+  {
+   "answer": "Puketoi Range",
+   "tier": 5
+  },
+  {
+   "answer": "Aorangi Range",
+   "aliases": [
+    "Haurangi Range"
+   ],
+   "tier": 5
+  },
+  {
    "answer": "Gamburtsev Mountains",
    "aliases": [
     "Gamburtsev Subglacial Mountains",
@@ -5327,7 +5732,10 @@
    "aliases": [
     "Fuji",
     "Fujiyama",
-    "Fuji-san"
+    "Fuji-san",
+    "Mount Taranaki",
+    "Taranaki",
+    "Mount Egmont"
    ],
    "reason": "A single volcano, standing alone."
   },
@@ -5507,7 +5915,30 @@
     "Mount Meru",
     "Ras Dashen",
     "Mount Wellington",
-    "Mount Roraima"
+    "Mount Roraima",
+    "Mount Ruapehu",
+    "Ruapehu",
+    "Mount Ngauruhoe",
+    "Ngauruhoe",
+    "Mount Buller",
+    "Mount Hotham",
+    "Mount Bogong",
+    "kunanyi",
+    "Mount Townsend",
+    "Mount Bartle Frere",
+    "Mount Warning",
+    "Wollumbin",
+    "Mount Feathertop",
+    "Cradle Mountain",
+    "Mount Ossa",
+    "Mount Coot-tha",
+    "Mount Dandenong",
+    "Mount Macedon",
+    "Mount Augustus",
+    "Mount Zeil",
+    "Mount Kaputar",
+    "Mount Aspiring",
+    "Mount Hutt"
    ],
    "reason": "A single mountain, not a range."
   },
@@ -5557,7 +5988,9 @@
   {
    "answer": "Snowdonia",
    "aliases": [
-    "Eryri"
+    "Eryri",
+    "Alpine National Park",
+    "Kosciuszko National Park"
    ],
    "reason": "A national park full of mountains, not one range. Name one of its ranges."
   },
@@ -5666,6 +6099,13 @@
   },
   {
    "answer": "Cordillera",
+   "aliases": [
+    "Mountain range",
+    "Mountain ranges",
+    "Mountain chain",
+    "Hills",
+    "Massif"
+   ],
    "reason": "That's just the word for a mountain chain. Name one."
   },
   {

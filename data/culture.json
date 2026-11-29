@@ -6822,7 +6822,7 @@
       "rules": "Any character from the films, TV series, games, books and comics, including droids and creatures. Whole peoples and armies, like Ewoks or stormtroopers, don't count.",
       "answers": [
         {"answer": "Luke Skywalker", "aliases": ["Luke", "Master Luke", "Red Five", "Skywalker"], "tier": 1},
-        {"answer": "Darth Vader", "aliases": ["Vader", "Lord Vader", "Anakin Skywalker", "Anakin", "Ani", "Darth Vadar", "Annie"], "tier": 1, "lore": "Played in the suit by David Prowse, voiced by James Earl Jones and unmasked by Sebastian Shaw.", "lenient": [{"said": ["Anakin Skywalker", "Anakin", "Ani", "Annie"], "line": "The same man, before the helmet. The deep counts Vader."}]},
+        {"answer": "Darth Vader", "aliases": ["Vader", "Lord Vader", "Anakin Skywalker", "Anakin", "Ani", "Darth Vadar", "Annie", "Anikan", "Anakan", "Anikin", "Anikan Skywalker", "Anakan Skywalker"], "tier": 1, "lore": "Played in the suit by David Prowse, voiced by James Earl Jones and unmasked by Sebastian Shaw.", "lenient": [{"said": ["Anakin Skywalker", "Anakin", "Ani", "Annie"], "line": "The same man, before the helmet. The deep counts Vader."}]},
         {"answer": "Princess Leia", "aliases": ["Leia", "Leia Organa", "Leia Organa Solo", "General Leia", "General Organa", "Leia Skywalker", "Princess Leia Organa", "Senator Leia", "Leah", "Organa"], "tier": 1},
         {"answer": "Han Solo", "aliases": ["Han", "Solo", "Hans Solo", "Hans", "Captain Solo"], "tier": 1},
         {"answer": "Chewbacca", "aliases": ["Chewie", "Chewy", "Chewbaca"], "tier": 1, "lore": "His voice mixes bears with a walrus, a lion and a badger, among others, recorded by sound designer Ben Burtt."},
@@ -6832,7 +6832,7 @@
         {"answer": "Boba Fett", "aliases": ["Boba", "Fett"], "tier": 1, "lore": "First appeared on screen in a cartoon in the 1978 Holiday Special, two years before The Empire Strikes Back."},
         {"answer": "Jabba the Hutt", "aliases": ["Jabba", "Jaba", "Jabba Desilijic Tiure"], "tier": 1, "lore": "Played by a human actor, Declan Mulholland, in a 1977 scene that was cut. A computer-made Jabba replaced him in 1997."},
         {"answer": "Darth Maul", "aliases": ["Maul"], "tier": 1},
-        {"answer": "Grogu", "aliases": ["Baby Yoda", "The Child", "Din Grogu"], "tier": 1, "lenient": [{"said": ["Baby Yoda"], "line": "Not Yoda, and not a baby: he is fifty. The deep counts Grogu."}]},
+        {"answer": "Grogu", "aliases": ["Baby Yoda", "The Child", "Din Grogu", "Grogu Djarin", "Grogoo"], "tier": 1, "lenient": [{"said": ["Baby Yoda"], "line": "Not Yoda, and not a baby: he is fifty. The deep counts Grogu."}]},
         {"answer": "Kylo Ren", "aliases": ["Kylo", "Ben Solo", "Supreme Leader Kylo Ren", "Ren"], "tier": 1},
         {"answer": "R2-D2", "aliases": ["Artoo", "Artoo-Detoo", "R2"], "tier": 1, "lore": "Legend says the name came from 'Reel 2, Dialogue 2', heard while George Lucas was making American Graffiti."},
         {"answer": "C-3PO", "aliases": ["C-3P0", "Threepio", "See-Threepio", "3PO"], "tier": 1},
@@ -7101,7 +7101,7 @@
         {"answer": "Paploo", "tier": 4},
         {"answer": "Klaatu", "tier": 4},
         {"answer": "Snap Wexley", "aliases": ["Temmin Wexley", "Snap", "Wexley"], "tier": 4},
-        {"answer": "Kaydel Ko Connix", "aliases": ["Connix"], "tier": 4},
+        {"answer": "Kaydel Ko Connix", "aliases": ["Connix", "Lieutenant Connix"], "tier": 4},
         {"answer": "Lieutenant Mitaka", "aliases": ["Mitaka"], "tier": 4},
         {"answer": "Lyra Erso", "aliases": ["Lyra"], "tier": 4},
         {"answer": "General Draven", "aliases": ["Draven"], "tier": 4},
@@ -7661,6 +7661,11 @@
         {"answer": "Benthic Two Tubes", "aliases": ["Two Tubes"], "tier": 5},
         {"answer": "Weeteef Cyu-Bee", "tier": 5},
         {"answer": "Nubs", "tier": 5},
+        {"answer": "Cin Drallig", "tier": 5},
+        {"answer": "R2-Q5", "tier": 5},
+        {"answer": "Beilert Valance", "aliases": ["Valance"], "tier": 5},
+        {"answer": "Jessika Pava", "tier": 5},
+        {"answer": "Vober Dand", "tier": 5},
         {"answer": "Lumpy", "aliases": ["Lumpawarrump", "Lumpawaroo"], "tier": 6, "lore": "Chewbacca's son, from the 1978 Holiday Special. George Lucas is said to have wished he could smash every copy with a sledgehammer."},
         {"answer": "Willrow Hood", "aliases": ["Ice Cream Maker Guy"], "tier": 6, "lore": "The Cloud City extra seen fleeing with what fans call an ice-cream maker. He was later given a name and his own action figure."},
         {"answer": "Snaggletooth", "aliases": ["Zutton"], "tier": 6, "lore": "A cantina regular. Kenner's first toy of him was tall, blue and in silver boots: its makers are said to have seen only his head."}
@@ -7692,10 +7697,13 @@
         {"answer": "Tatooine", "aliases": ["Hoth", "Endor", "Naboo", "Coruscant", "Dagobah", "Alderaan", "Mustafar", "Kashyyyk", "Jakku", "Bespin", "Kamino", "Geonosis", "Lothal", "Scarif", "Jedha", "Exegol", "Yavin", "Yavin 4", "Mos Eisley", "Cloud City", "Utapau", "Ferrix", "Ahch-To", "Crait", "Dathomir"], "reason": "A planet, not a character."},
         {"answer": "Mark Hamill", "aliases": ["Harrison Ford", "Carrie Fisher", "George Lucas", "Ewan McGregor", "Hayden Christensen", "Natalie Portman", "Adam Driver", "Daisy Ridley", "John Boyega", "Oscar Isaac", "Pedro Pascal", "James Earl Jones", "Alec Guinness", "Peter Mayhew", "Anthony Daniels", "Kenny Baker", "Liam Neeson", "Ian McDiarmid", "Samuel L. Jackson", "Christopher Lee", "Billy Dee Williams", "Diego Luna", "Felicity Jones", "Rosario Dawson", "Temuera Morrison", "Frank Oz", "Ray Park", "David Prowse", "Jude Law", "Amandla Stenberg", "Andy Serkis", "Domhnall Gleeson", "Gwendoline Christie", "Kelly Marie Tran", "Lupita Nyong'o", "Donald Glover", "Alden Ehrenreich", "Emilia Clarke", "Peter Cushing", "Ahmed Best", "Jon Favreau", "Dave Filoni", "J. J. Abrams", "Rian Johnson", "John Williams"], "reason": "A real person behind the films, not a character."},
         {"answer": "Spock", "aliases": ["Mr. Spock", "Captain Kirk", "James T. Kirk", "Jean-Luc Picard", "Picard", "Worf", "Uhura", "Scotty", "Sulu", "Chekov"], "reason": "Star Trek, not Star Wars."},
-        {"answer": "Dark Helmet", "aliases": ["Lone Starr", "Barf", "President Skroob", "Yogurt", "Princess Vespa", "Pizza the Hutt", "Dot Matrix"], "reason": "From Spaceballs, Mel Brooks's spoof, not Star Wars."},
+        {"answer": "Dark Helmet", "aliases": ["Lone Starr", "Barf", "President Skroob", "Yogurt", "Princess Vespa", "Pizza the Hutt", "Dot Matrix", "Spaceballs"], "reason": "From Spaceballs, Mel Brooks's spoof, not Star Wars."},
         {"answer": "Luke Starkiller", "reason": "Luke's surname in early drafts of the script. He became a Skywalker."},
         {"answer": "Mandalorians", "reason": "A whole people, not one character. Din Djarin is the one you're thinking of."},
-        {"answer": "Mandalore", "reason": "A planet, and a title many Mandalorians have held. Name one of them."}
+        {"answer": "Mandalore", "reason": "A planet, and a title many Mandalorians have held. Name one of them."},
+        {"answer": "Star Wars", "reason": "The whole saga, not one character."},
+        {"answer": "Gandalf", "aliases": ["Frodo Baggins", "Gollum", "Aragorn", "Bilbo Baggins", "Legolas"], "reason": "Wrong saga: that's Middle-earth."},
+        {"answer": "Rocket Raccoon", "aliases": ["Baby Groot", "Star-Lord"], "reason": "Marvel, not Star Wars."}
       ]
     },
     {

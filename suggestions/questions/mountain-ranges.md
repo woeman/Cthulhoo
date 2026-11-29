@@ -6,7 +6,7 @@ Rules: Any named range or chain of mountains or hills, large or small, including
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (860 answers)
+## Accepted now (941 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -15,7 +15,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Alps — Alpes | Alpen | Alpi | European Alps | Swiss Alps | French Alps | Italian Alps | Austrian Alps
 - Andes — Andes Mountains | Andean Mountains | Cordillera de los Andes | Andean Cordillera
 - Himalayas — Himalaya | Himalayan Mountains | Himalaya Mountains | Himalayan Range | Great Himalaya
-- Rocky Mountains — Rockies | Rocky Mountain Range | Canadian Rockies
+- Rocky Mountains — Rockies | Rocky Mountain Range | Canadian Rockies | Rockys
 - Pyrenees — Pirineos | Pirineus | Pyrenees Mountains
 
 ### Tier 2: common (23)
@@ -27,20 +27,20 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Apennines — Apennine Mountains | Apennine | Appennini
 - Dolomites — Dolomiti | Dolomite Alps | Dolomite Mountains
 - Pennines — Pennine Hills | Pennine Chain | Pennine Range | Pennine | Backbone of England
-- Grampians — Grampian Mountains | Grampian | Grampian Hills | Gariwerd
+- Grampians — Grampian Mountains | Grampian | Grampian Hills | Gariwerd | Grampians Victoria
 - Cairngorms — Cairngorm Mountains | Cairngorm
-- Sierra Nevada — Sierra Nevada Mountains | Sierra Nevadas | High Sierra | The Sierra | Sierras
+- Sierra Nevada — Sierra Nevada Mountains | Sierra Nevadas | High Sierra | The Sierra | Sierras | Sierra Nevada Spain | Sierra Nevada California
 - Caucasus Mountains — Caucasus Range | Caucasian Mountains | Greater Caucasus | Kavkaz | Caucasus
 - Karakoram — Karakorum | Karakoram Range | Karakoram Mountains
 - Hindu Kush — Hindu Kush Mountains | Hindu Kush Range
-- Great Dividing Range — Great Divide | Great Dividing Mountains | Great Dividing
+- Great Dividing Range — Great Divide | Great Dividing Mountains | Great Dividing | Eastern Highlands
 - Drakensberg — Drakensberg Mountains | Drakensberge | uKhahlamba | Dragon Mountains
 - Blue Ridge Mountains — Blue Ridge
 - Cascade Range — Cascades | Cascade Mountains | Cascade
 - Brecon Beacons — Bannau Brycheiniog
 - Sierra Madre — Sierra Madre Mountains
 - Southern Alps — New Zealand Alps | Kā Tiritiri o te Moana
-- Blue Mountains
+- Blue Mountains — Blue Mtns
 - Great Smoky Mountains — Smokies | Smoky Mountains | Great Smokies | Great Smoky
 - Mid-Atlantic Ridge — Atlantic Ridge
 
@@ -81,7 +81,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Alaska Range — Alaska Mountains
 - Brooks Range — Brooks Mountains
 - Coast Mountains — Coast Range | Coast Ranges | Pacific Coast Ranges
-- Teton Range — Tetons | Teton Mountains | Teton
+- Teton Range — Tetons | Teton Mountains | Teton | Grand Tetons
 - Adirondack Mountains — Adirondacks | Adirondack
 - Catskill Mountains — Catskills | Catskill
 - Ozark Mountains — Ozarks | Ozark Plateau | Ozark
@@ -90,7 +90,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Black Hills
 - Transantarctic Mountains — Transantarctic
 - Rwenzori Mountains — Ruwenzori | Ruwenzori Mountains | Mountains of the Moon | Rwenzori
-- Snowy Mountains
+- Snowy Mountains — Snowys | The Snowies
 - Flinders Ranges — Flinders Range | Flinders
 - Australian Alps — Victorian Alps
 - Mid-Ocean Ridge — Mid-Oceanic Ridge | Global Mid-Ocean Ridge | Oceanic Ridge
@@ -106,7 +106,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Aravalli Range — Aravallis | Aravali | Aravalli Mountains | Aravalli
 - Satpura Range — Satpuras | Satpura Mountains | Satpura
 - Nilgiri Hills — Nilgiris | Nilgiri Mountains
-- Annamite Range — Annamites | Truong Son | Annamite Mountains | Annamite
+- Annamite Range — Annamites | Truong Son | Annamite Mountains | Annamite | Annamese Cordillera
 - Qinling — Qinling Mountains | Tsinling | Qin Mountains
 - Sayan Mountains — Sayans | Sayan
 - Verkhoyansk Range — Verkhoyansk Mountains | Verkhoyansk
@@ -150,7 +150,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lincolnshire Wolds
 - Yorkshire Wolds — Wolds
 - Ellsworth Mountains — Ellsworth
-- MacDonnell Ranges — MacDonnell Range | MacDonnell
+- MacDonnell Ranges — MacDonnell Range | MacDonnell | MacDonald Ranges | McDonald Ranges | McDonnell Ranges | West MacDonnell Ranges | West MacDonnells | West Macs | East MacDonnell Ranges | Tjoritja
 - Bungle Bungle Range — Bungle Bungles | Purnululu | Bungle Bungle Mountains | Bungle Bungle
 - Owen Stanley Range — Owen Stanley Mountains | Owen Stanley
 - Remarkables
@@ -232,13 +232,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Middle Atlas
 - Ngong Hills
 - Waitākere Ranges — Waitākere Range | Waitākere
-- Mount Lofty Ranges — Mount Lofty Range
+- Mount Lofty Ranges — Mount Lofty Range | Adelaide Hills
 - Dandenong Ranges — Dandenongs | Dandenong Range
 - Presidential Range — Presidential Mountains
 - North Pennines
 - Titiwangsa Mountains — Banjaran Titiwangsa | Titiwangsa
 
-### Tier 5: expert (641)
+### Tier 5: expert (722)
 
 - Qilian Mountains — Qilian Shan | Qilian
 - Hengduan Mountains — Hengduan
@@ -333,12 +333,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sandia Mountains — Sandia
 - Musgrave Ranges — Musgrave Range | Musgrave
 - Hamersley Range — Hamersley Mountains | Hamersley
-- Stirling Range — Stirling Mountains
-- Darling Range — Darling Scarp | Darling Mountains
+- Stirling Range — Stirling Mountains | Stirlings | Koikyennuruff
+- Darling Range — Darling Scarp | Darling Mountains | Perth Hills
 - Warrumbungles — Warrumbungle Range | Warrumbungle Mountains
 - Tararua Range — Tararua Mountains | Tararua
 - Ruahine Range — Ruahine Mountains | Ruahine
-- Kaikōura Ranges — Kaikōura Range
+- Kaikōura Ranges — Kaikōura Range | Seaward Kaikōura Range | Inland Kaikōura Range
 - Sentinel Range — Sentinel Mountains
 - Prince Charles Mountains
 - Queen Maud Mountains
@@ -489,7 +489,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hunua Ranges — Hunua Range | Hunua
 - Rock and Pillar Range — Rock and Pillar Mountains | Rock and Pillar
 - Liverpool Range — Liverpool Mountains
-- McPherson Range — McPherson Mountains
+- McPherson Range — McPherson Mountains | Border Ranges
 - Otway Ranges — Otways | Otway Range
 - Strzelecki Ranges — Strzelecki Range
 - Brindabella Range — Brindabellas | Brindabella Mountains | Brindabella
@@ -499,7 +499,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Gawler Ranges — Gawler Range
 - Wunaamin Miliwundi Ranges — King Leopold Ranges | Wunaamin Miliwundi Range | Wunaamin Miliwundi
 - Porongurup Range — Porongurup Mountains | Porongurup
-- Great Western Tiers
+- Great Western Tiers — Western Tiers | Kooparoona Niara
 - Du Cane Range — Du Cane Mountains
 - Bismarck Range — Bismarck Mountains
 - Finisterre Range — Finisterre Mountains
@@ -602,7 +602,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cordillera Apolobamba
 - Cordillera de la Costa
 - Cordillera de Mérida
-- Serranía de Perijá
+- Serranía de Perijá — Sierra de Perijá | Serranía del Perijá | Perija Mountains
 - Sierra de la Ventana
 - Sierra de Famatina
 - Cordillera del Paine — Paine Massif
@@ -817,7 +817,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Schwaner Mountains
 - Queen Alexandra Range — Queen Alexandra Mountains
 - Britannia Range — Britannia Mountains
-- Admiralty Mountains
+- Admiralty Mountains — Admiralty Range
 - Pensacola Mountains
 - Shackleton Range — Shackleton Mountains
 - Horlick Mountains
@@ -881,6 +881,87 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Caloris Montes
 - Boösaule Montes
 - Euboea Montes
+- Main Range — Kosciuszko Main Range | Main Range Queensland | Main Range NSW
+- Peak Range
+- Mann Ranges
+- Scenic Rim
+- Bellenden Ker Range
+- D'Aguilar Range
+- Conondale Range
+- Blackall Range
+- Gregory Range
+- Selwyn Range
+- Clarke Range
+- Expedition Range
+- Drummond Range
+- Seaview Range
+- Paluma Range
+- Gibraltar Range
+- Moonbi Range
+- Nandewar Range
+- Watagan Mountains
+- Tinderry Range
+- Gourock Range
+- Brokenback Range
+- Mount Royal Range
+- Bimberi Range
+- Tidbinbilla Range
+- Barrier Range
+- Illawarra Range — Illawarra Escarpment
+- Macedon Ranges
+- Black Range
+- Cathedral Range
+- Arthur Range
+- Frankland Range
+- King William Range
+- West Coast Range
+- Denison Range
+- Eldon Range
+- Tyndall Range
+- Wilmot Range
+- Wellington Range
+- The Hazards
+- Durack Range
+- Chichester Range
+- Ophthalmia Range
+- Barlee Range
+- Collier Range
+- Robinson Ranges
+- James Range
+- Krichauff Range
+- Chewings Range
+- Harts Range
+- Strangways Range
+- Davenport Range
+- George Gill Range
+- Everard Ranges
+- Tomkinson Ranges
+- Heysen Range
+- Willouran Range
+- Glass House Mountains — Glass Houses
+- Kata Tjuta — The Olgas
+- Barrington Tops
+- Tasman Mountains
+- St Arnaud Range
+- Craigieburn Range
+- Two Thumb Range
+- Eyre Mountains
+- Kepler Mountains
+- Hawkdun Range
+- St Bathans Range
+- Dunstan Mountains
+- Pisa Range
+- Harris Mountains
+- Huiarau Range
+- Ikawhenua Range
+- Torlesse Range
+- Murchison Mountains
+- Liebig Range
+- Old Man Range
+- Garvie Mountains
+- Kakanui Range
+- Puketoi Range
+- Aorangi Range — Haurangi Range
 
 ### Tier 6: rare jackpots (3)
 
@@ -901,7 +982,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Snowdon | Yr Wyddfa | Mount Snowdon — "A single peak, the highest in Wales."
 - Scafell Pike | Scafell — "A single peak, the highest in England."
 - Denali | Mount McKinley | McKinley | Mount Denali — "A single peak, the highest in North America."
-- Mount Fuji | Fuji | Fujiyama | Fuji-san — "A single volcano, standing alone."
+- Mount Fuji | Fuji | Fujiyama | Fuji-san | Mount Taranaki | Taranaki | Mount Egmont — "A single volcano, standing alone."
 - Mount Olympus | Olympus — "A single mountain, home of the Greek gods."
 - Olympus Mons — "A single volcano on Mars, the tallest known in the Solar System."
 - Table Mountain — "A single flat-topped mountain, looking down on Cape Town."
@@ -915,14 +996,14 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Mount Sinai | Jabal Musa — "A single mountain, where Moses is said to have received the Ten Commandments."
 - Mount Vinson | Vinson — "Antarctica's highest peak, not a range."
 - Pen y Fan — "A single peak, the highest in the Brecon Beacons."
-- Mount Kailash | Eiger | Jungfrau | Zugspitze | Triglav | Mont Ventoux | Grossglockner | Brocken | Aneto | Mulhacén | Monte Perdido | Kangchenjunga | Kanchenjunga | Lhotse | Makalu | Cho Oyu | Dhaulagiri | Manaslu | Nanga Parbat | Annapurna | Broad Peak | Shishapangma | Ama Dablam | Kailash | Nanda Devi | Mount Damavand | Damavand | Mount Kinabalu | Kinabalu | Mount Cook | Aoraki | Mount Logan | Mount Whitney | Mount Rainier | Mount Hood | Mount Shasta | Mount Washington | Pikes Peak | Longs Peak | Grand Teton | Half Dome | El Capitan | Mauna Kea | Mauna Loa | Chimborazo | Cotopaxi | Huascarán | Illimani | Mount Etna | Etna | Vesuvius | Mount Vesuvius | Teide | Mount Teide | Stromboli | Krakatoa | Mount St Helens | Popocatépetl | Mount Ida | Mount Parnassus | Parnassus | Mount Athos | Mount Hermon | Mount Tabor | Mount Zion | Helvellyn | Skiddaw | Cadair Idris | Cader Idris | Ben Lomond | Ben Macdui | Schiehallion | Slieve Donard | Carrauntoohil | Croagh Patrick | Arthur's Seat | The Wrekin | Kinder Scout | Cross Fell | Pendle Hill | Glastonbury Tor | Mount Erebus | Puncak Jaya | Carstensz Pyramid | Mount Apo | Mount Pinatubo | Mount Bromo | Mount Merapi | Mount Agung | Toubkal | Jebel Toubkal | Mount Cameroon | Mount Elgon | Mount Meru | Ras Dashen | Mount Wellington | Mount Roraima — "A single mountain, not a range."
+- Mount Kailash | Eiger | Jungfrau | Zugspitze | Triglav | Mont Ventoux | Grossglockner | Brocken | Aneto | Mulhacén | Monte Perdido | Kangchenjunga | Kanchenjunga | Lhotse | Makalu | Cho Oyu | Dhaulagiri | Manaslu | Nanga Parbat | Annapurna | Broad Peak | Shishapangma | Ama Dablam | Kailash | Nanda Devi | Mount Damavand | Damavand | Mount Kinabalu | Kinabalu | Mount Cook | Aoraki | Mount Logan | Mount Whitney | Mount Rainier | Mount Hood | Mount Shasta | Mount Washington | Pikes Peak | Longs Peak | Grand Teton | Half Dome | El Capitan | Mauna Kea | Mauna Loa | Chimborazo | Cotopaxi | Huascarán | Illimani | Mount Etna | Etna | Vesuvius | Mount Vesuvius | Teide | Mount Teide | Stromboli | Krakatoa | Mount St Helens | Popocatépetl | Mount Ida | Mount Parnassus | Parnassus | Mount Athos | Mount Hermon | Mount Tabor | Mount Zion | Helvellyn | Skiddaw | Cadair Idris | Cader Idris | Ben Lomond | Ben Macdui | Schiehallion | Slieve Donard | Carrauntoohil | Croagh Patrick | Arthur's Seat | The Wrekin | Kinder Scout | Cross Fell | Pendle Hill | Glastonbury Tor | Mount Erebus | Puncak Jaya | Carstensz Pyramid | Mount Apo | Mount Pinatubo | Mount Bromo | Mount Merapi | Mount Agung | Toubkal | Jebel Toubkal | Mount Cameroon | Mount Elgon | Mount Meru | Ras Dashen | Mount Wellington | Mount Roraima | Mount Ruapehu | Ruapehu | Mount Ngauruhoe | Ngauruhoe | Mount Buller | Mount Hotham | Mount Bogong | kunanyi | Mount Townsend | Mount Bartle Frere | Mount Warning | Wollumbin | Mount Feathertop | Cradle Mountain | Mount Ossa | Mount Coot-tha | Mount Dandenong | Mount Macedon | Mount Augustus | Mount Zeil | Mount Kaputar | Mount Aspiring | Mount Hutt — "A single mountain, not a range."
 - Mountains of Madness | At the Mountains of Madness — "From H. P. Lovecraft's story At the Mountains of Madness, and found on no real map."
 - Lonely Mountain | Erebor | Mount Doom | Orodruin — "A single mountain, and Tolkien's besides."
 - Big Rock Candy Mountains | Big Rock Candy Mountain — "A hobo's paradise from an old folk song. The lemonade springs are not real."
 - Mountains of Kong | Kong Mountains — "Drawn on maps of West Africa for most of the 19th century. They never existed."
 - Brokeback Mountain — "Fictional, from a short story and the film made of it."
 - Highlands | Scottish Highlands | Highlands of Scotland | Northwest Highlands — "A region of Scotland, not one range. The Grampians would count."
-- Snowdonia | Eryri — "A national park full of mountains, not one range. Name one of its ranges."
+- Snowdonia | Eryri | Alpine National Park | Kosciuszko National Park — "A national park full of mountains, not one range. Name one of its ranges."
 - Lake District | Lakeland — "A national park, not a range, though the mountains in it would count."
 - Peak District | The Peaks | Dark Peak | White Peak — "A national park at the southern end of the Pennines."
 - Yorkshire Dales — "Valleys and the fells between them. The Pennines run through them."
@@ -937,7 +1018,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Balkans | Balkan Peninsula — "A peninsula and a region, not a range."
 - Patagonia — "A region at the tip of South America, not a range."
 - Tyrol | Tirol | South Tyrol — "A region of the Alps, not a range of its own."
-- Cordillera — "That's just the word for a mountain chain. Name one."
+- Cordillera | Mountain range | Mountain ranges | Mountain chain | Hills | Massif — "That's just the word for a mountain chain. Name one."
 - Kerry Mountains — "Kerry has several ranges. Name one of them."
 - Hottentots-Holland Mountains | Hottentots Holland — "A real range near Cape Town, but its name holds an old slur for the Khoikhoi people, so the deep won't take it."
 - Continental Divide — "A watershed line along the crests of the Rockies and the Andes, not a range of its own."

@@ -136,7 +136,13 @@
     "Qantas Airways",
     "Qantas Airlines",
     "Qantas Empire Airways",
-    "Qantas Air"
+    "Qantas Air",
+    "Quantus",
+    "Qantis",
+    "Quantis",
+    "Kantas",
+    "Qantas Freight",
+    "Quantas"
    ],
    "tier": 1,
    "lore": "Its name began as an acronym: Queensland and Northern Territory Aerial Services."
@@ -389,7 +395,8 @@
     "Air NZ",
     "Tasman Empire Airways",
     "Tasman Empire Airways Limited",
-    "Air New Zealand Link"
+    "Air New Zealand Link",
+    "TEAL"
    ],
    "tier": 2
   },
@@ -1475,7 +1482,8 @@
    "aliases": [
     "Air Pacific",
     "Fiji Link",
-    "Fiji Airlines"
+    "Fiji Airlines",
+    "Pacific Sun"
    ],
    "tier": 3
   },
@@ -2773,7 +2781,18 @@
   },
   {
    "answer": "Air Niugini",
-   "tier": 4
+   "aliases": [
+    "Air New Guinea"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Air New Guinea"
+     ],
+     "line": "Niugini is New Guinea in Tok Pisin. Counted."
+    }
+   ]
   },
   {
    "answer": "Air Vanuatu",
@@ -6901,7 +6920,8 @@
    "answer": "NAC",
    "aliases": [
     "National Airways Corporation",
-    "NAC Airlines"
+    "NAC Airlines",
+    "New Zealand National Airways Corporation"
    ],
    "tier": 5
   },
@@ -6945,7 +6965,8 @@
    "answer": "Kendell Airlines",
    "aliases": [
     "Kendell Airways",
-    "Kendell Air"
+    "Kendell Air",
+    "Kendell"
    ],
    "tier": 5
   },
@@ -6953,7 +6974,8 @@
    "answer": "Hazelton Airlines",
    "aliases": [
     "Hazelton Airways",
-    "Hazelton Air"
+    "Hazelton Air",
+    "Hazelton"
    ],
    "tier": 5
   },
@@ -6978,7 +7000,9 @@
    "answer": "MacRobertson Miller Airlines",
    "aliases": [
     "MacRobertson Miller Airways",
-    "MacRobertson Miller Air"
+    "MacRobertson Miller Air",
+    "MMA",
+    "MacRobertson Miller"
    ],
    "tier": 5
   },
@@ -6986,7 +7010,8 @@
    "answer": "Connellan Airways",
    "aliases": [
     "Connellan Airlines",
-    "Connellan Air"
+    "Connellan Air",
+    "Connair"
    ],
    "tier": 5
   },
@@ -7027,6 +7052,9 @@
   },
   {
    "answer": "Air Fiji",
+   "aliases": [
+    "Fiji Air"
+   ],
    "tier": 5
   },
   {
@@ -7084,6 +7112,100 @@
    "lore": "The world's first airline, founded in 1909. It flew its passengers in Zeppelins."
   },
   {
+   "answer": "Sharp Airlines",
+   "tier": 5
+  },
+  {
+   "answer": "Hinterland Aviation",
+   "tier": 5
+  },
+  {
+   "answer": "Butler Air Transport",
+   "tier": 5
+  },
+  {
+   "answer": "Airlines of New South Wales",
+   "tier": 5
+  },
+  {
+   "answer": "Eastern Australia Airlines",
+   "tier": 5
+  },
+  {
+   "answer": "Sunstate Airlines",
+   "tier": 5
+  },
+  {
+   "answer": "Southern Australia Airlines",
+   "tier": 5
+  },
+  {
+   "answer": "Norfolk Air",
+   "tier": 5
+  },
+  {
+   "answer": "Originair",
+   "tier": 5
+  },
+  {
+   "answer": "Barrier Air",
+   "tier": 5
+  },
+  {
+   "answer": "Stewart Island Flights",
+   "tier": 5
+  },
+  {
+   "answer": "Golden Bay Air",
+   "tier": 5
+  },
+  {
+   "answer": "Air2there",
+   "tier": 5
+  },
+  {
+   "answer": "Air Safaris",
+   "tier": 5
+  },
+  {
+   "answer": "Talofa Airways",
+   "tier": 5
+  },
+  {
+   "answer": "Air Australia",
+   "aliases": [
+    "Strategic Airlines"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Air Queensland",
+   "aliases": [
+    "Bush Pilots Airways"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "National Jet Systems",
+   "aliases": [
+    "Cobham Aviation",
+    "Cobham Aviation Services",
+    "National Jet"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Toll Aviation",
+   "aliases": [
+    "Toll Priority"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pel-Air",
+   "tier": 5
+  },
+  {
    "answer": "Aéropostale",
    "aliases": [
     "Compagnie générale aéropostale",
@@ -7118,7 +7240,8 @@
     "Budget airline",
     "Low-cost airline",
     "Flag carrier",
-    "Charter flights"
+    "Charter flights",
+    "Flight"
    ],
    "reason": "Which airline? The deep wants its name."
   },
@@ -7204,7 +7327,9 @@
     "lastminute.com",
     "Kayak",
     "Trivago",
-    "Google Flights"
+    "Google Flights",
+    "Flight Centre",
+    "Wotif"
    ],
    "reason": "A booking site, not an airline."
   },
@@ -7215,7 +7340,10 @@
     "US Air Force",
     "Luftwaffe",
     "Red Arrows",
-    "Air Force One"
+    "Air Force One",
+    "Royal Australian Air Force",
+    "RNZAF",
+    "Royal New Zealand Air Force"
    ],
    "reason": "Military flying, not an airline."
   },
@@ -7234,6 +7362,15 @@
   {
    "answer": "National Express",
    "reason": "A coach company. It keeps to the roads."
+  },
+  {
+   "answer": "Royal Flying Doctor Service",
+   "aliases": [
+    "Flying Doctor",
+    "Flying Doctors",
+    "RFDS"
+   ],
+   "reason": "An air ambulance, and an Australian treasure, but not an airline."
   }
  ],
  "section": "Brands"

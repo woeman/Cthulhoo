@@ -1631,7 +1631,8 @@
     "Anterior pituitary",
     "Posterior pituitary",
     "Adenohypophysis",
-    "Neurohypophysis"
+    "Neurohypophysis",
+    "Pituitary body"
    ]
   },
   {
@@ -2017,7 +2018,10 @@
     "Pineal",
     "Pineal body",
     "Third eye",
-    "Epiphysis cerebri"
+    "Epiphysis cerebri",
+    "Epiphysis",
+    "Third eye gland",
+    "Seat of the soul"
    ]
   },
   {
@@ -2026,7 +2030,10 @@
    "aliases": [
     "Amygdalae",
     "Amygdaloid body",
-    "Amygdaloid nucleus"
+    "Amygdaloid nucleus",
+    "Amygdala gland",
+    "Fear centre",
+    "Fear center"
    ]
   },
   {
@@ -2038,7 +2045,10 @@
     "Ammon's horn",
     "Cornu ammonis",
     "CA1",
-    "CA3"
+    "CA3",
+    "Hippocampus gland",
+    "Memory centre",
+    "Memory center"
    ]
   },
   {
@@ -4282,11 +4292,67 @@
    ]
   },
   {
+   "answer": "Prefrontal",
+   "tier": 4
+  },
+  {
+   "answer": "Limbic",
+   "tier": 4
+  },
+  {
+   "answer": "Speech centre",
+   "tier": 4,
+   "aliases": [
+    "Speech center",
+    "Language centre",
+    "Language center"
+   ]
+  },
+  {
+   "answer": "Wernicke's region",
+   "tier": 4
+  },
+  {
+   "answer": "Insula of Reil",
+   "tier": 4
+  },
+  {
    "answer": "Dencephalon",
    "tier": 4,
    "aliases": [
     "Iencephalon"
    ]
+  },
+  {
+   "answer": "Inferior olive",
+   "tier": 5
+  },
+  {
+   "answer": "Olfactory cortex",
+   "tier": 5
+  },
+  {
+   "answer": "Optic radiation",
+   "tier": 5,
+   "aliases": [
+    "Optic radiations",
+    "Geniculocalcarine tract"
+   ]
+  },
+  {
+   "answer": "Interpeduncular nucleus",
+   "tier": 5
+  },
+  {
+   "answer": "Gustatory cortex",
+   "tier": 5,
+   "aliases": [
+    "Taste cortex"
+   ]
+  },
+  {
+   "answer": "Frontal operculum",
+   "tier": 5
   },
   {
    "answer": "Gluteus medius",
