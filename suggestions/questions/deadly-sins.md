@@ -12,22 +12,22 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 1: what most people say (6)
 
-- Greed — Avarice | Covetousness | Avaritia
-- Pride — Vanity | Hubris | Superbia
-- Gluttony — Gula
-- Lust — Luxuria
-- Envy — Jealousy | Invidia
-- Wrath — Anger | Rage | Ira
+- Greed — Avarice | Covetousness | Avaritia | Greediness | Avidity | Cupidity | Avarise | Avarace | Avarance | Avaraice | Materialism | Covet | Coveting
+- Pride — Vanity | Hubris | Superbia | Proud | Prideful | Pridefulness | Arrogance | Conceit | Egotism | Narcissism | Self-love | Haughtiness | Vain
+- Gluttony — Gula | Glutony | Gluttonny | Gluttiny | Glutton | Gluttonous | Overeating | Gourmandise
+- Lust — Luxuria | Lustfulness | Lechery | Lasciviousness | Desire | Concupiscence | Luxury | Lustful
+- Envy — Jealousy | Invidia | Envious | Enviousness | Envyness | Jealous
+- Wrath — Anger | Rage | Ira | Wroth | Rath | Fury | Ire
 
 ### Tier 2: common (3)
 
-- Sloth — Laziness | Idleness
+- Sloth — Laziness | Idleness | Slothful | Slothfulness | Lazy | Lazyness | Apathy | Indolence | Torpor | Sluggishness
 - Vainglory
 - Sadness — Melancholy | Tristitia
 
 ### Tier 3: known to fans (1)
 
-- Despair
+- Despair — Hopelessness
 
 ### Tier 6: rare jackpots (1)
 
