@@ -60,7 +60,12 @@
     "Dead"
    ],
    "tier": 1,
-   "lore": "Its shore is the lowest land on Earth, more than 400 m below sea level."
+   "lore": "Its shore is the lowest land on Earth, more than 400 m below sea level.",
+   "lenient": [
+    {
+     "line": "A salt lake with no way out to any ocean. It is called a sea, though, and the deep goes by names."
+    }
+   ]
   },
   {
    "answer": "Caribbean Sea",
@@ -113,7 +118,12 @@
     "Mare Caspium",
     "Mare Hyrcanium"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "The world's largest lake, or a sea, depending on which of its lawyers you ask. The deep counts it."
+    }
+   ]
   },
   {
    "answer": "Irish Sea",
@@ -209,7 +219,15 @@
     "The Ditch",
     "Tasmanian Sea"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "The Ditch"
+     ],
+     "line": "What the two countries on either side of it call it. The deep answers to worse. Counted."
+    }
+   ]
   },
   {
    "answer": "Ionian Sea",
@@ -321,7 +339,12 @@
     "Aral"
    ],
    "tier": 3,
-   "lore": "Once one of the four largest lakes in the world, now mostly dust after its rivers were diverted."
+   "lore": "Once one of the four largest lakes in the world, now mostly dust after its rivers were diverted.",
+   "lenient": [
+    {
+     "line": "A lake, and these days mostly a desert. It is still called a sea, so the deep counts it."
+    }
+   ]
   },
   {
    "answer": "Sea of Galilee",
@@ -340,7 +363,12 @@
     "Yam Kinneret",
     "Galilee"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A freshwater lake you can see across. It has been called a sea for two thousand years, so the deep goes along."
+    }
+   ]
   },
   {
    "answer": "Sea of Marmara",
@@ -409,7 +437,12 @@
     "Salton"
    ],
    "tier": 3,
-   "lore": "Created by accident in 1905, when the Colorado River burst through an irrigation canal."
+   "lore": "Created by accident in 1905, when the Colorado River burst through an irrigation canal.",
+   "lenient": [
+    {
+     "line": "A salty lake made by accident in California, when a canal burst. It is called a sea, so it counts."
+    }
+   ]
   },
   {
    "answer": "Sea of Azov",
@@ -684,7 +717,12 @@
     "Mare Serenitatis",
     "Serenity Sea"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "On the Moon, and dry as a bone since before there were bones. It is called a sea, and the deep goes by the name."
+    }
+   ]
   },
   {
    "answer": "Sea of Rains",
@@ -693,7 +731,12 @@
     "Sea of Showers",
     "Rains Sea"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "On the Moon, and dry as a bone since before there were bones. It is called a sea, and the deep goes by the name."
+    }
+   ]
   },
   {
    "answer": "Sea of Clouds",
@@ -701,7 +744,12 @@
     "Mare Nubium",
     "Clouds Sea"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "On the Moon, and dry as a bone since before there were bones. It is called a sea, and the deep goes by the name."
+    }
+   ]
   },
   {
    "answer": "Sea of Tranquility",
@@ -713,7 +761,12 @@
     "Tranquillity"
    ],
    "tier": 4,
-   "lore": "On the Moon. Apollo 11 landed there in 1969. It has never held a drop of water."
+   "lore": "On the Moon. Apollo 11 landed there in 1969. It has never held a drop of water.",
+   "lenient": [
+    {
+     "line": "On the Moon, and dry as a bone since before there were bones. It is called a sea, and the deep goes by the name."
+    }
+   ]
   },
   {
    "answer": "Iceland Sea",
@@ -737,7 +790,12 @@
     "Paleo-Tethys",
     "Neo-Tethys"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "It closed up millions of years ago. The deep remembers it fondly, and counts it."
+    }
+   ]
   },
   {
    "answer": "Savu Sea",
@@ -958,7 +1016,12 @@
     "Mare Fecunditatis",
     "Fertility Sea"
    ],
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "On the Moon, and dry as a bone since before there were bones. It is called a sea, and the deep goes by the name."
+    }
+   ]
   },
   {
    "answer": "Sea of Nectar",
@@ -966,7 +1029,12 @@
     "Mare Nectaris",
     "Nectar Sea"
    ],
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "On the Moon, and dry as a bone since before there were bones. It is called a sea, and the deep goes by the name."
+    }
+   ]
   },
   {
    "answer": "Sea of Vapours",
@@ -975,7 +1043,12 @@
     "Sea of Vapors",
     "Vapours Sea"
    ],
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "On the Moon, and dry as a bone since before there were bones. It is called a sea, and the deep goes by the name."
+    }
+   ]
   },
   {
    "answer": "Sea of Cold",
@@ -983,7 +1056,12 @@
     "Mare Frigoris",
     "Cold Sea"
    ],
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "On the Moon, and dry as a bone since before there were bones. It is called a sea, and the deep goes by the name."
+    }
+   ]
   },
   {
    "answer": "Sea of Moisture",
@@ -991,7 +1069,12 @@
     "Mare Humorum",
     "Moisture Sea"
    ],
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "On the Moon, and dry as a bone since before there were bones. It is called a sea, and the deep goes by the name."
+    }
+   ]
   },
   {
    "answer": "Sea of Islands",
@@ -999,7 +1082,12 @@
     "Mare Insularum",
     "Islands Sea"
    ],
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "On the Moon, and dry as a bone since before there were bones. It is called a sea, and the deep goes by the name."
+    }
+   ]
   },
   {
    "answer": "Sea of Waves",
@@ -1007,7 +1095,12 @@
     "Mare Undarum",
     "Waves Sea"
    ],
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "On the Moon, and dry as a bone since before there were bones. It is called a sea, and the deep goes by the name."
+    }
+   ]
   },
   {
    "answer": "Sea of Moscow",
@@ -1016,7 +1109,12 @@
     "Moscow Sea"
    ],
    "tier": 5,
-   "lore": "One of the few seas on the far side of the Moon, named by the Soviets who first photographed it."
+   "lore": "One of the few seas on the far side of the Moon, named by the Soviets who first photographed it.",
+   "lenient": [
+    {
+     "line": "On the Moon, and dry as a bone since before there were bones. It is called a sea, and the deep goes by the name."
+    }
+   ]
   },
   {
    "answer": "Samar Sea",
@@ -1043,7 +1141,12 @@
     "Known Sea",
     "Sea that has become Known"
    ],
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "On the Moon, and dry as a bone since before there were bones. It is called a sea, and the deep goes by the name."
+    }
+   ]
   },
   {
    "answer": "Mare Orientale",
@@ -1051,14 +1154,24 @@
     "Eastern Sea",
     "Orientale"
    ],
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "On the Moon, and dry as a bone since before there were bones. It is called a sea, and the deep goes by the name."
+    }
+   ]
   },
   {
    "answer": "Mare Australe",
    "aliases": [
     "Southern Sea"
    ],
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "On the Moon, and dry as a bone since before there were bones. It is called a sea, and the deep goes by the name."
+    }
+   ]
   },
   {
    "answer": "Mare Marginis",
@@ -1066,14 +1179,24 @@
     "Sea of the Edge",
     "Border Sea"
    ],
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "On the Moon, and dry as a bone since before there were bones. It is called a sea, and the deep goes by the name."
+    }
+   ]
   },
   {
    "answer": "Mare Smythii",
    "aliases": [
     "Smyth's Sea"
    ],
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "On the Moon, and dry as a bone since before there were bones. It is called a sea, and the deep goes by the name."
+    }
+   ]
   },
   {
    "answer": "Mare Ingenii",
@@ -1081,7 +1204,12 @@
     "Sea of Cleverness",
     "Sea of Ingenuity"
    ],
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "On the Moon, and dry as a bone since before there were bones. It is called a sea, and the deep goes by the name."
+    }
+   ]
   },
   {
    "answer": "Ligeia Mare",
@@ -1208,7 +1336,12 @@
    "aliases": [
     "Serpent Sea"
    ],
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "On the Moon, and dry as a bone since before there were bones. It is called a sea, and the deep goes by the name."
+    }
+   ]
   },
   {
    "answer": "Mare Humboldtianum",
@@ -1216,7 +1349,12 @@
     "Humboldt's Sea",
     "Sea of Humboldt"
    ],
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "On the Moon, and dry as a bone since before there were bones. It is called a sea, and the deep goes by the name."
+    }
+   ]
   },
   {
    "answer": "Mare Spumans",
@@ -1224,7 +1362,12 @@
     "Foaming Sea",
     "Sea of Foam"
    ],
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "On the Moon, and dry as a bone since before there were bones. It is called a sea, and the deep goes by the name."
+    }
+   ]
   },
   {
    "answer": "Punga Mare",
@@ -1238,7 +1381,12 @@
    "aliases": [
     "Acidalian Sea"
    ],
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A dark patch on Mars that old astronomers took for water. They named it a sea, and the deep goes by the name."
+    }
+   ]
   },
   {
    "answer": "Mare Sirenum",
@@ -1246,11 +1394,21 @@
     "Sea of the Sirens",
     "Sirens Sea"
    ],
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A dark patch on Mars that old astronomers took for water. They named it a sea, and the deep goes by the name."
+    }
+   ]
   },
   {
    "answer": "Mare Cimmerium",
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A dark patch on Mars that old astronomers took for water. They named it a sea, and the deep goes by the name."
+    }
+   ]
   },
   {
    "answer": "Eromanga Sea",
@@ -1274,7 +1432,12 @@
     "Crises Sea"
    ],
    "tier": 6,
-   "lore": "On the Moon. In 1976 the Soviet probe Luna 24 scooped up its soil and flew it back to Earth."
+   "lore": "On the Moon. In 1976 the Soviet probe Luna 24 scooped up its soil and flew it back to Earth.",
+   "lenient": [
+    {
+     "line": "On the Moon, and dry as a bone since before there were bones. It is called a sea, and the deep goes by the name."
+    }
+   ]
   },
   {
    "answer": "Kraken Mare",
@@ -1282,7 +1445,12 @@
     "Kraken Sea"
    ],
    "tier": 6,
-   "lore": "The largest sea on Saturn's moon Titan, made of liquid methane and ethane rather than water."
+   "lore": "The largest sea on Saturn's moon Titan, made of liquid methane and ethane rather than water.",
+   "lenient": [
+    {
+     "line": "No water in it, and a billion kilometres from the nearest beach. A sea all the same. Counted."
+    }
+   ]
   }
  ],
  "traps": [

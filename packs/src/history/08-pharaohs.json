@@ -47,7 +47,16 @@
     "Tootankarmoon"
    ],
    "tier": 1,
-   "lore": "A minor king made immortal when Howard Carter found his tomb almost untouched in 1922."
+   "lore": "A minor king made immortal when Howard Carter found his tomb almost untouched in 1922.",
+   "lenient": [
+    {
+     "said": [
+      "King Tut",
+      "Tut"
+     ],
+     "line": "{said}: the short form, for a king who had five names. The deep counts it. His priests would not have."
+    }
+   ]
   },
   {
    "answer": "Ramesses II",
@@ -98,7 +107,17 @@
     "King Ramzes"
    ],
    "tier": 1,
-   "lore": "Ruled for 66 years. Shelley's poem 'Ozymandias' is about him."
+   "lore": "Ruled for 66 years. Shelley's poem 'Ozymandias' is about him.",
+   "lenient": [
+    {
+     "said": [
+      "Ramesses",
+      "Ramses",
+      "Rameses"
+     ],
+     "line": "Eleven kings answered to that. The deep gives you the Second, since everyone means him. Counted."
+    }
+   ]
   },
   {
    "answer": "Cleopatra VII",
@@ -128,7 +147,15 @@
     "Cleopatria"
    ],
    "tier": 1,
-   "lore": "The last active ruler of Ptolemaic Egypt, and the first of her Greek dynasty to learn Egyptian."
+   "lore": "The last active ruler of Ptolemaic Egypt, and the first of her Greek dynasty to learn Egyptian.",
+   "lenient": [
+    {
+     "said": [
+      "Cleo"
+     ],
+     "line": "On nickname terms with a queen who had her own sister killed. The deep admires your nerve. Counted."
+    }
+   ]
   },
   {
    "answer": "Khufu",
@@ -282,7 +309,16 @@
     "King Tuthmosis the Great",
     "Napoleon of Egypt"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Thutmose",
+      "Tuthmosis"
+     ],
+     "line": "There was more than one {said}. The deep has picked for you and will not ask which you meant. Counted."
+    }
+   ]
   },
   {
    "answer": "Seti I",
@@ -322,7 +358,16 @@
     "King Sethy",
     "King Sethy I"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Seti",
+      "Sethos"
+     ],
+     "line": "There was more than one {said}. The deep has picked for you and will not ask which you meant. Counted."
+    }
+   ]
   },
   {
    "answer": "Khafre",
@@ -441,7 +486,15 @@
     "King Nebmaatre",
     "Amenhotep the Magnificent"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Amenhotep"
+     ],
+     "line": "There was more than one {said}. The deep has picked for you and will not ask which you meant. Counted."
+    }
+   ]
   },
   {
    "answer": "Narmer",
@@ -508,7 +561,15 @@
     "Ptolemy the Saviour",
     "Tolomy"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Ptolemy"
+     ],
+     "line": "Fifteen kings answered to that. The deep has given you the first and is not taking questions. Counted."
+    }
+   ]
   },
   {
    "answer": "Caesarion",
@@ -768,7 +829,15 @@
     "King Amasis I",
     "King Nebpehtire"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Ahmose"
+     ],
+     "line": "There was more than one {said}. The deep has picked for you and will not ask which you meant. Counted."
+    }
+   ]
   },
   {
    "answer": "Sobekneferu",
@@ -811,7 +880,15 @@
     "Pharaoh Montuhotep II",
     "King Montuhotep II"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Mentuhotep"
+     ],
+     "line": "There was more than one {said}. The deep has picked for you and will not ask which you meant. Counted."
+    }
+   ]
   },
   {
    "answer": "Senusret I",
@@ -973,7 +1050,15 @@
     "Pepy"
    ],
    "tier": 3,
-   "lore": "Said to have reigned for over 90 years, the longest reign in history, though scholars now doubt it."
+   "lore": "Said to have reigned for over 90 years, the longest reign in history, though scholars now doubt it.",
+   "lenient": [
+    {
+     "said": [
+      "Pepi"
+     ],
+     "line": "There was more than one {said}. The deep has picked for you and will not ask which you meant. Counted."
+    }
+   ]
   },
   {
    "answer": "Unas",
@@ -1127,7 +1212,15 @@
     "King Necos"
    ],
    "tier": 3,
-   "lore": "Herodotus says he sent Phoenician sailors all the way around Africa."
+   "lore": "Herodotus says he sent Phoenician sailors all the way around Africa.",
+   "lenient": [
+    {
+     "said": [
+      "Necho"
+     ],
+     "line": "There was more than one {said}. The deep has picked for you and will not ask which you meant. Counted."
+    }
+   ]
   },
   {
    "answer": "Nectanebo II",
@@ -1153,7 +1246,15 @@
     "King Nektanebo II"
    ],
    "tier": 3,
-   "lore": "The last native Egyptian pharaoh, who fled the Persians in 343 BC."
+   "lore": "The last native Egyptian pharaoh, who fled the Persians in 343 BC.",
+   "lenient": [
+    {
+     "said": [
+      "Nectanebo"
+     ],
+     "line": "There was more than one {said}. The deep has picked for you and will not ask which you meant. Counted."
+    }
+   ]
   },
   {
    "answer": "Ptolemy II Philadelphus",
@@ -1242,7 +1343,15 @@
     "King Alexandros"
    ],
    "tier": 3,
-   "lore": "Crowned pharaoh in 332 BC. The oracle at Siwa hailed him as son of Amun."
+   "lore": "Crowned pharaoh in 332 BC. The oracle at Siwa hailed him as son of Amun.",
+   "lenient": [
+    {
+     "said": [
+      "Alexander"
+     ],
+     "line": "Egypt had several kings called Alexander. The deep assumes the Great one. Counted."
+    }
+   ]
   },
   {
    "answer": "Seti II",
@@ -1490,7 +1599,15 @@
     "King Psametik",
     "King Wahibre Psamtik"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Psamtik"
+     ],
+     "line": "There was more than one {said}. The deep has picked for you and will not ask which you meant. Counted."
+    }
+   ]
   },
   {
    "answer": "Psamtik III",
@@ -1523,7 +1640,15 @@
     "Pharaoh Arsinoe Philadelphus",
     "Queen Arsinoe Philadelphus"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Arsinoe"
+     ],
+     "line": "There was more than one {said}. The deep has picked for you and will not ask which you meant. Counted."
+    }
+   ]
   },
   {
    "answer": "Ramesses IV",
@@ -1755,7 +1880,15 @@
     "Pharaoh Kambyses",
     "King Kambyses"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Cambyses"
+     ],
+     "line": "There was more than one {said}. The deep has picked for you and will not ask which you meant. Counted."
+    }
+   ]
   },
   {
    "answer": "Darius I",
@@ -1774,7 +1907,15 @@
     "Pharaoh Dareios",
     "King Dareios"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Darius"
+     ],
+     "line": "There was more than one {said}. The deep has picked for you and will not ask which you meant. Counted."
+    }
+   ]
   },
   {
    "answer": "Ptolemy XII Auletes",
@@ -1836,7 +1977,15 @@
     "King Scorpion II"
    ],
    "tier": 4,
-   "lore": "A shadowy ruler from before the first dynasty, known from a carved mace head. Hollywood made him the Scorpion King."
+   "lore": "A shadowy ruler from before the first dynasty, known from a carved mace head. Hollywood made him the Scorpion King.",
+   "lenient": [
+    {
+     "said": [
+      "Scorpion King"
+     ],
+     "line": "The deep takes it you meant the king on the mace head, and not the wrestler in the film. Counted."
+    }
+   ]
   },
   {
    "answer": "Djet",
@@ -1999,7 +2148,15 @@
     "Pharaoh Berenice Epiphaneia",
     "Queen Berenice Epiphaneia"
    ],
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "said": [
+      "Berenice"
+     ],
+     "line": "There was more than one {said}. The deep has picked for you and will not ask which you meant. Counted."
+    }
+   ]
   },
   {
    "answer": "Cleopatra I",
@@ -2431,7 +2588,15 @@
     "Sobekhotep",
     "Sebekhotep"
    ],
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "said": [
+      "Sobekhotep"
+     ],
+     "line": "There was more than one {said}. The deep has picked for you and will not ask which you meant. Counted."
+    }
+   ]
   },
   {
    "answer": "Neferhotep I",
@@ -2676,7 +2841,15 @@
     "King Xerxes",
     "King Xerxes the Great"
    ],
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "said": [
+      "Xerxes"
+     ],
+     "line": "There was more than one {said}. The deep has picked for you and will not ask which you meant. Counted."
+    }
+   ]
   },
   {
    "answer": "Artaxerxes III",
@@ -2687,7 +2860,15 @@
     "King Artaxerxes III",
     "Artaxerxes"
    ],
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "said": [
+      "Artaxerxes"
+     ],
+     "line": "There was more than one {said}. The deep has picked for you and will not ask which you meant. Counted."
+    }
+   ]
   },
   {
    "answer": "Smendes",

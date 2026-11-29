@@ -154,7 +154,17 @@
     "Germaphobe",
     "Germophobe"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Germophobia",
+      "Germaphobia",
+      "Germaphobe"
+     ],
+     "line": "Not the name a doctor would write down, but the deep knows what you are afraid of. Counted."
+    }
+   ]
   },
   {
    "answer": "Cynophobia",
@@ -283,7 +293,12 @@
    "aliases": [
     "Fotophobia"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A symptom, not a fear: light hurts the eyes. It ends in the right six letters, so the deep counts it."
+    }
+   ]
   },
   {
    "answer": "Biphobia",
@@ -366,7 +381,15 @@
     "Commitment phobia",
     "Commitment-phobe"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Commitment phobia"
+     ],
+     "line": "Not a name a doctor would write down. The deep knows what you are avoiding, though. Counted."
+    }
+   ]
   },
   {
    "answer": "Philophobia",

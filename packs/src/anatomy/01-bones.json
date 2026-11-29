@@ -22,7 +22,21 @@
     "Thigh"
    ],
    "tier": 1,
-   "lore": "The longest and strongest bone in the body."
+   "lore": "The longest and strongest bone in the body.",
+   "lenient": [
+    {
+     "said": [
+      "Thigh"
+     ],
+     "line": "The thigh is the part with the meat on. The bone inside is the femur. Counted."
+    },
+    {
+     "said": [
+      "Leg bone"
+     ],
+     "line": "A leg has four bones, counting the kneecap. The deep has given you the biggest. Counted."
+    }
+   ]
   },
   {
    "answer": "Skull",
@@ -50,7 +64,16 @@
     "Thoracic cage",
     "Rib bones"
    ],
-   "tier": 1
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Rib cage",
+      "Thoracic cage"
+     ],
+     "line": "That is twenty-four ribs and a good deal else. The deep counts one of them and calls it even."
+    }
+   ]
   },
   {
    "answer": "Tibia",
@@ -64,7 +87,16 @@
     "Shins",
     "Tibier"
    ],
-   "tier": 1
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Shin",
+      "Shins"
+     ],
+     "line": "The shin is where the coffee table gets you. The bone is the tibia. Counted."
+    }
+   ]
   },
   {
    "answer": "Humerus",
@@ -79,7 +111,22 @@
     "Humerous bone",
     "Hewmerus"
    ],
-   "tier": 1
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Arm bone"
+     ],
+     "line": "An arm has three long bones. The deep has given you the top one. Counted."
+    },
+    {
+     "said": [
+      "Humorous",
+      "Humourous"
+     ],
+     "line": "Humerus, spelt as a joke. The deep has heard the joke before. Counted."
+    }
+   ]
   },
   {
    "answer": "Patella",
@@ -194,7 +241,18 @@
     "T12",
     "C7"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Spine",
+      "Backbone",
+      "Spinal column",
+      "Vertebral column"
+     ],
+     "line": "That is thirty-three vertebrae, not one bone. The deep counts a single vertebra and lets the rest go."
+    }
+   ]
   },
   {
    "answer": "Sternum",
@@ -219,7 +277,15 @@
     "Lower jawbone",
     "Mandable"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Jaw"
+     ],
+     "line": "The jaw is the hinge and all. The bone is the mandible. Counted."
+    }
+   ]
   },
   {
    "answer": "Coccyx",
@@ -366,7 +432,15 @@
     "Calcanei",
     "Heel"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Heel"
+     ],
+     "line": "The heel is the part that blisters. The bone under it is the calcaneus. Counted."
+    }
+   ]
   },
   {
    "answer": "Carpal",

@@ -89,7 +89,15 @@
     "Czechoslovakia",
     "Checkia"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Czechoslovakia"
+     ],
+     "line": "That country split in 1993. Both halves are landlocked, so the deep gave you the Czech one. Counted."
+    }
+   ]
   },
   {
    "answer": "Luxembourg",
@@ -194,7 +202,15 @@
     "Republic of Zambia",
     "Zambier"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Northern Rhodesia"
+     ],
+     "line": "{said} is what the old atlas calls it. Landlocked under either name, so the deep counts it."
+    }
+   ]
   },
   {
    "answer": "Zimbabwe",
@@ -202,7 +218,16 @@
     "Rhodesia",
     "Southern Rhodesia"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Rhodesia",
+      "Southern Rhodesia"
+     ],
+     "line": "{said} is what the old atlas calls it. Landlocked under either name, so the deep counts it."
+    }
+   ]
   },
   {
    "answer": "Ethiopia",
@@ -211,7 +236,15 @@
     "Ethiopier"
    ],
    "tier": 3,
-   "lore": "Landlocked since Eritrea became independent in 1993."
+   "lore": "Landlocked since Eritrea became independent in 1993.",
+   "lenient": [
+    {
+     "said": [
+      "Abyssinia"
+     ],
+     "line": "{said} is what the old atlas calls it. Landlocked under either name, so the deep counts it."
+    }
+   ]
   },
   {
    "answer": "Mali",
@@ -219,7 +252,15 @@
     "French Sudan",
     "Republic of Mali"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "French Sudan"
+     ],
+     "line": "{said} is what the old atlas calls it. Landlocked under either name, so the deep counts it."
+    }
+   ]
   },
   {
    "answer": "Niger",
@@ -288,7 +329,15 @@
     "Bechuanaland",
     "Republic of Botswana"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Bechuanaland"
+     ],
+     "line": "{said} is what the old atlas calls it. Landlocked under either name, so the deep counts it."
+    }
+   ]
   },
   {
    "answer": "Lesotho",
@@ -301,7 +350,15 @@
     "Lasutu"
    ],
    "tier": 4,
-   "lore": "Entirely surrounded by South Africa."
+   "lore": "Entirely surrounded by South Africa.",
+   "lenient": [
+    {
+     "said": [
+      "Basutoland"
+     ],
+     "line": "{said} is what the old atlas calls it. Landlocked under either name, so the deep counts it."
+    }
+   ]
   },
   {
    "answer": "Malawi",
@@ -309,7 +366,15 @@
     "Nyasaland",
     "Republic of Malawi"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Nyasaland"
+     ],
+     "line": "{said} is what the old atlas calls it. Landlocked under either name, so the deep counts it."
+    }
+   ]
   },
   {
    "answer": "Moldova",
@@ -342,7 +407,15 @@
     "Haute-Volta",
     "Republic of Upper Volta"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Upper Volta"
+     ],
+     "line": "{said} is what the old atlas calls it. Landlocked under either name, so the deep counts it."
+    }
+   ]
   },
   {
    "answer": "Armenia",
@@ -396,7 +469,15 @@
     "Urundi",
     "Republic of Burundi"
    ],
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "said": [
+      "Urundi"
+     ],
+     "line": "{said} is what the old atlas calls it. Landlocked under either name, so the deep counts it."
+    }
+   ]
   },
   {
    "answer": "Central African Republic",
@@ -409,7 +490,15 @@
     "Central African Rep",
     "Central Africa"
    ],
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "said": [
+      "Ubangi-Shari"
+     ],
+     "line": "{said} is what the old atlas calls it. Landlocked under either name, so the deep counts it."
+    }
+   ]
   },
   {
    "answer": "South Sudan",
@@ -438,7 +527,15 @@
     "Kingdom of Swaziland"
    ],
    "tier": 6,
-   "lore": "Called Swaziland until 2018, it is one of the world's last absolute monarchies."
+   "lore": "Called Swaziland until 2018, it is one of the world's last absolute monarchies.",
+   "lenient": [
+    {
+     "said": [
+      "Swaziland"
+     ],
+     "line": "{said} is what the old atlas calls it. Landlocked under either name, so the deep counts it."
+    }
+   ]
   },
   {
    "answer": "Azerbaijan",

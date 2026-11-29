@@ -12,7 +12,7 @@
 import { readFileSync, readdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { compilePrompt, fold, keysOf, matchAnswer, normalize } from "./lib/matcher.mjs";
+import { compilePrompt, fold, keysOf, matchAnswer, normalize, toKey } from "./lib/matcher.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const dataDir = join(root, "data");
@@ -27,7 +27,10 @@ const warn = (where, msg) => warnings.push(`${where}: ${msg}`);
 const PROMPT_FIELDS = new Set(["id", "text", "category", "flavor", "rules", "exact", "answers", "traps", "decoys"]);
 // Class packs may also label a prompt (see packs/README.md).
 const PACK_PROMPT_FIELDS = new Set(["section", "asOf", "source"]);
-const ANSWER_FIELDS = new Set(["answer", "aliases", "tier", "lore", "openSecret"]);
+const ANSWER_FIELDS = new Set(["answer", "aliases", "tier", "lore", "openSecret", "lenient"]);
+// A lenient answer is a stretch that counts in full: the game says so with a dry line (docs/content.md).
+const LENIENT_GROUP_FIELDS = new Set(["said", "line"]);
+const MAX_LENIENT_LINE = 160;
 const TRAP_FIELDS = new Set(["answer", "aliases", "reason"]);
 const RIDDLE_FIELDS = new Set(["id", "verse", "answers", "hints", "traps", "page", "exact"]);
 const RIDDLE_ANSWER_FIELDS = new Set(["answer", "aliases"]);
@@ -121,6 +124,55 @@ function loadLexicons() {
     .map((l) => ({ name: l.data.name ?? l.file, guards: new Set(l.data.guards ?? []), entries: l.data.entries ?? [] }));
 }
 
+// -------------------------------------------------------------- lenient ----
+
+// "lenient" on an answer is true (every spelling of it is a stretch) or a list of groups
+// { said?, line? }. A group's said lists spellings of that same answer; a group without said
+// covers every spelling. The game takes the first group that fits, so a spelling may be listed
+// once and a catch-all group must come last. A line may hold {said} and nothing else in braces.
+function checkLenientLine(al, line) {
+  if (!isText(line)) return error(al, "a lenient line must be text");
+  if (line.length > MAX_LENIENT_LINE) error(al, `a lenient line is ${line.length} characters; ${MAX_LENIENT_LINE} at most`);
+  for (const m of line.matchAll(/\{([^{}]*)\}?|\}/g)) {
+    if (m[0] !== "{said}") error(al, `a lenient line may hold {said} and no other braces (found "${m[0]}")`);
+  }
+}
+
+function checkLenient(a, al, exactMode) {
+  const v = a.lenient;
+  if (exactMode) error(al, "lenient is not for an exact question: there every spelling is its own answer");
+  if (v === true) return;
+  if (!Array.isArray(v) || v.length === 0) {
+    error(al, "lenient must be true or a list of groups such as { \"said\": [...], \"line\": \"...\" }");
+    return;
+  }
+  const own = new Set([a.answer, ...(isTextList(a.aliases) ? a.aliases : [])].filter(isText).map(toKey));
+  const seen = new Map();
+  v.forEach((g, i) => {
+    if (!g || typeof g !== "object" || Array.isArray(g)) {
+      error(al, `lenient group ${i + 1} must be an object`);
+      return;
+    }
+    for (const field of Object.keys(g)) if (!LENIENT_GROUP_FIELDS.has(field)) error(al, `lenient group ${i + 1} has an unknown field "${field}"`);
+    if (g.line !== undefined) checkLenientLine(al, g.line);
+    if (g.said === undefined) {
+      if (i !== v.length - 1) error(al, `lenient group ${i + 1} has no said, so it covers every spelling and the groups after it are never reached; put it last`);
+      else if (v.length === 1 && g.line === undefined) warn(al, 'lenient is a single empty group; write "lenient": true');
+      return;
+    }
+    if (!isTextList(g.said) || g.said.length === 0) {
+      error(al, `lenient group ${i + 1}: said must be a list of spellings`);
+      return;
+    }
+    for (const form of g.said) {
+      const key = toKey(form);
+      if (!own.has(key)) error(al, `lenient group ${i + 1}: "${form}" is not a spelling of this answer (said takes its name or one of its aliases)`);
+      else if (seen.has(key)) error(al, `lenient: "${form}" is listed twice (also as "${seen.get(key)}"); only the first is ever used`);
+      else seen.set(key, form);
+    }
+  });
+}
+
 // --------------------------------------------------------------- prompts ---
 
 function checkPrompt(prompt, where, theme, seenIds, lexicons) {
@@ -169,13 +221,15 @@ function checkPrompt(prompt, where, theme, seenIds, lexicons) {
     if (isText(a?.lore) && a.lore.length > 170) warn(al, `lore is long (${a.lore.length} chars)`);
     if (a?.openSecret !== undefined && a.openSecret !== true) error(al, "openSecret should be true or left out");
     if (a?.openSecret && a.tier > 2) warn(al, "an open secret is a common answer, so tier 1 or 2 is expected");
+    if (a?.lenient !== undefined && isText(a?.answer)) checkLenient(a, al, prompt.exact === true);
   }
   const traps = Array.isArray(prompt.traps) ? prompt.traps : [];
   if (prompt.traps !== undefined && !Array.isArray(prompt.traps)) error(label, "traps must be a list");
   for (const t of traps) {
     const tl = `${label} › trap ${t?.answer ?? "?"}`;
     for (const field of Object.keys(t ?? {})) {
-      if (!TRAP_FIELDS.has(field)) warn(tl, `unknown field "${field}"`);
+      if (field === "lenient") error(tl, "lenient belongs on an answer; a refusal already has its reason");
+      else if (!TRAP_FIELDS.has(field)) warn(tl, `unknown field "${field}"`);
     }
     if (!isText(t?.answer) || !isText(t?.reason)) error(tl, "a trap needs answer and reason");
     if (t?.aliases !== undefined && !isTextList(t.aliases)) error(tl, "aliases must be a list of text");
@@ -232,6 +286,19 @@ function checkPrompt(prompt, where, theme, seenIds, lexicons) {
       const r = matchAnswer(compiled, form);
       if (r.status !== "accepted" || r.answer !== a) {
         error(label, `typing "${form}" gives ${r.status}${r.answer ? ` (${r.answer.answer})` : ""}, expected ${a.answer}`);
+      }
+    }
+  }
+
+  // A lenient spelling must come back as its own answer through the real matcher too.
+  for (const a of answers) {
+    if (!isText(a?.answer) || !Array.isArray(a.lenient)) continue;
+    for (const g of a.lenient) {
+      for (const form of isTextList(g?.said) ? g.said : []) {
+        const r = matchAnswer(compiled, form);
+        if (r.status !== "accepted" || r.answer !== a) {
+          error(label, `lenient: typing "${form}" gives ${r.status}${r.answer ? ` (${r.answer.answer})` : ""}, expected ${a.answer}`);
+        }
       }
     }
   }
@@ -470,7 +537,10 @@ function checkRiddle(riddle, where, seen) {
   if (answers.length === 0) error(label, "needs at least one answer");
   answers.forEach((a, i) => {
     const al = `${label} › answer #${i + 1}`;
-    for (const field of Object.keys(a ?? {})) if (!RIDDLE_ANSWER_FIELDS.has(field)) warn(al, `unknown field "${field}"`);
+    for (const field of Object.keys(a ?? {})) {
+      if (field === "lenient") error(al, "lenient is for the questions of a dive, not for a riddle");
+      else if (!RIDDLE_ANSWER_FIELDS.has(field)) warn(al, `unknown field "${field}"`);
+    }
     if (!isText(a?.answer)) error(al, "answer text is required");
     if (a?.aliases !== undefined && !isTextList(a.aliases)) error(al, "aliases must be a list of text");
   });
