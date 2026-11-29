@@ -1,0 +1,116 @@
+id: berries
+text: Name a kind of berry.
+category: food
+flavor: Small, dark and juicy, picked from a bramble at dusk. Not every berry in the woods is safe to eat.
+rules: Any fruit commonly called a berry, wild or farmed, including native Australian berries. Botanical berries like grapes and tomatoes count too.
+---
+1 Strawberry | Strawberries | Strawbery | Strawberrys
+1 Blueberry | Blueberries | Bluberry | Blueberrys
+1 Raspberry | Raspberries | Rasberry | Rasberries | Razzberry
+1 Blackberry | Blackberries | Bramble | Brambles | Blackbery
+1 Cranberry | Cranberries
+1 Gooseberry | Gooseberries | Goosberry
+1 Mulberry | Mulberries
+1 Boysenberry | Boysenberries
+1 Goji berry | Goji | Goji berries | Wolfberry
+2 Blackcurrant | Black currant | Blackcurrants | Cassis
+2 Redcurrant | Red currant | Redcurrants
+2 Whitecurrant | White currant
+2 Elderberry | Elderberries | Elder
+2 Acai | Açaí | Acai berry | Açaí berry
+2 Loganberry | Loganberries
+2 Lingonberry | Lingonberries | Cowberry
+2 Huckleberry | Huckleberries
+2 Cloudberry | Cloudberries | Bakeapple
+2 Bilberry | Bilberries | Whortleberry | Blaeberry
+2 Dewberry | Dewberries
+2 Marionberry
+2 Tayberry
+2 Youngberry
+2 Silvanberry
+2 Olallieberry
+2 Jostaberry
+2 Barberry | Barberries | Zereshk
+2 Juniper berry | Juniper | Juniper berries
+2 Sea buckthorn | Seaberry | Sea-buckthorn
+2 Chokeberry | Aronia | Aronia berry
+2 Chokecherry
+2 Salmonberry
+2 Thimbleberry
+2 Wineberry | Japanese wineberry
+2 Serviceberry | Saskatoon berry | Saskatoon | Juneberry
+2 Rowan berry | Rowan | Mountain ash berry
+2 Hawthorn berry | Haw | Haws
+2 Golden berry | Goldenberry | Cape gooseberry | Physalis | Inca berry
+2 Lilly pilly | Lillypilly | Lilli pilli | Riberry
+2 Muntries | Muntrie | Emu apple
+2 Midyim | Midgen berry
+2 Native raspberry | Rose-leaf bramble
+2 Grape | Grapes
+2 Tomato | Tomatoes
+2 Banana | Bananas
+3 Kiwifruit | Kiwi | Kiwi fruit
+3 Pepperberry | Mountain pepper | Tasmanian pepperberry
+3 Snowberry
+3 Holly berry | Holly
+3 Mistletoe berry
+3 Coffee berry | Coffee cherry
+3 Miracle berry | Miracle fruit
+3 Maqui berry | Maqui
+3 Honeyberry | Haskap | Blue honeysuckle
+3 Pink peppercorn | Pink pepper
+3 Allspice berry | Allspice
+3 Bearberry | Kinnikinnick
+3 Crowberry
+3 Partridgeberry | Twinberry
+3 Wintergreen berry | Teaberry | Checkerberry
+3 Baneberry
+3 Deadly nightshade | Belladonna
+3 Ivy berry
+3 Pokeberry | Pokeweed
+3 Sloe | Sloes | Blackthorn
+3 Currant | Currants
+3 Bush tomato | Kutjera | Desert raisin
+4 Kiwiberry | Hardy kiwi | Baby kiwi
+4 Cudrang | Che fruit | Chinese mulberry
+4 Lowbush blueberry | Wild blueberry
+4 Highbush blueberry
+4 Rabbiteye blueberry
+4 Bog bilberry
+4 Arctic bramble | Nagoonberry | Arctic raspberry
+4 Stone bramble
+4 Black raspberry | Blackcap
+4 Purple raspberry
+4 Golden raspberry | Yellow raspberry
+4 Alpine strawberry | Wild strawberry | Fraise des bois | Woodland strawberry
+4 Musk strawberry | Hautbois strawberry
+4 Beach strawberry
+4 Mock strawberry
+4 Salal | Salal berry
+4 Oregon grape
+4 Buffaloberry
+4 Silverberry
+4 Goumi
+4 Autumn olive
+4 Schisandra | Magnolia berry | Five-flavour berry
+4 Jabuticaba
+4 Camu camu
+4 Pitanga | Surinam cherry
+4 Grumichama
+4 Ugni | Chilean guava | Tazziberry
+4 Murta
+4 Kangaroo apple
+4 Ruby saltbush
+4 Native mulberry
+4 Blue flax-lily berry | Dianella
+4 Atherton raspberry
+4 Appleberry
+4 Native cranberry | Astroloma
+4 Wild gooseberry
+4 Indian gooseberry | Amla
+4 Otaheite gooseberry
+4 Karonda
+6 Calafate :: A Patagonian barberry with dark blue fruit. Local legend says anyone who eats one is sure to come back to Patagonia.
+x Berry | Berries | Fruit | Forest fruits | Mixed berries :: Which berry? The deep wants a kind.
+x Cherry | Cherries | Plum | Peach :: A fruit, but not usually called a berry. Which berry?
+x Halle Berry | Chuck Berry | Mary Berry :: A famous Berry, not a fruit. Which berry?

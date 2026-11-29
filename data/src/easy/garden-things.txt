@@ -1,0 +1,59 @@
+id: garden-things
+text: Name something you might find in a garden.
+category: nature
+flavor: Roses, a shed and a gnome that watches. The deep's gardens grow in the dark.
+rules: Anything found in a garden or backyard: plants, creatures, tools or furniture, by its everyday name.
+---
+1 Flowers | Flower | Flowerbed | Flower bed | Flowers bed
+1 Grass | Lawn | Turf
+1 Tree | Trees | Fruit tree | Lemon tree | Apple tree
+1 Shed | Garden shed | Tool shed
+1 Hose | Garden hose | Hosepipe | Sprinkler | Sprinklers
+1 Rose | Roses | Rose bush
+1 Worm | Worms | Earthworm | Earthworms
+1 Gnome | Gnomes | Garden gnome
+1 Bird | Birds | Birdbath | Bird bath | Bird feeder | Birdhouse | Bird house
+2 Lawnmower | Lawn mower | Mower | Ride-on mower | Whipper snipper | Whippersnipper | Edger | Brushcutter
+2+ Spade / Shovel | Trowel | Fork | Garden fork | Rake | Hoe | Secateurs | Shears | Pruners | Clippers | Watering can | Wheelbarrow / Barrow | Gardening gloves / Gloves
+2+ Vegetable patch / Veggie patch / Vegie garden / Vegetable garden / Veggies | Tomatoes | Tomato | Carrots | Lettuce | Pumpkin | Zucchini | Beans | Peas | Potatoes
+2+ Herbs / Herb garden | Basil | Mint | Parsley | Rosemary | Thyme | Coriander
+2 Weeds | Weed | Dandelion | Dandelions | Clover | Thistle | Bindi | Prickles
+2 Bee | Bees | Beehive | Hive | Bumblebee
+2 Butterfly | Butterflies | Caterpillar | Caterpillars
+2 Snail | Snails | Slug | Slugs
+2+ Ant / Ants / Ant nest | Spider / Spiders / Spider web | Ladybird / Ladybug | Beetle | Grasshopper | Cricket | Moth | Fly | Mozzie
+2 Bush | Bushes | Shrub | Shrubs | Hedge | Hedges
+2 Pot plant | Pot | Pots | Plant pot | Planter | Hanging basket | Window box
+2 Soil | Dirt | Mud | Compost | Compost bin | Manure | Mulch | Potting mix | Fertiliser | Fertilizer
+2 Seeds | Seed | Seedlings | Bulbs
+2 Fence | Gate | Wall | Trellis | Arch | Pergola
+2 Path | Pathway | Stepping stones | Paving | Pavers | Gravel | Pebbles | Rocks
+2 Pond | Fish pond | Fountain | Water feature | Frog | Frogs | Toad | Goldfish
+2 Bench | Garden bench | Chair | Table | Outdoor setting | Hammock | Swing | Seat
+2 Barbecue | BBQ | Barbie | Fire pit | Pizza oven
+2 Clothesline | Hills Hoist | Washing line | Pegs
+2+ Trampoline | Swing set | Cubby house / Cubby | Treehouse / Tree house | Sandpit | Slide | Paddling pool | Swimming pool / Pool
+2 Greenhouse | Glasshouse | Hothouse | Shade house
+2 Scarecrow
+2+ Dog | Cat | Rabbit | Chickens / Chooks / Chook pen / Hen house | Kennel / Dog kennel
+2+ Possum / Possums | Lizard | Blue tongue | Skink | Magpie / Magpies | Rainbow lorikeet | Bird of paradise
+2+ Daisy / Daisies | Sunflower / Sunflowers | Tulip / Tulips | Lavender | Hydrangea | Geranium | Marigold | Petunia | Camellia | Lily | Orchid | Pansy | Violet | Daffodil
+2 Vine | Ivy | Climbing plant | Creeper | Passionfruit vine | Grapevine
+2+ Cactus | Succulent / Succulents | Aloe vera | Palm tree / Palm | Fern / Ferns
+2 Leaves | Leaf | Fallen leaves | Twigs | Sticks | Branches
+2 Fruit
+2+ Lemons | Oranges | Apples | Figs | Mulberries | Strawberries | Berries | Mandarins
+2 Tap | Garden tap | Rainwater tank | Water tank | Tank | Bucket
+2 Lights | Solar lights | Fairy lights | Lanterns
+2+ Statue | Garden ornament / Ornament | Sundial | Wind chimes / Wind chime | Pink flamingo
+2 Letterbox | Mailbox
+2 Ball | Footy | Cricket stumps | Toys | Bike
+3 Topiary | Bonsai | Espalier
+3 Mushroom | Mushrooms | Toadstool | Fungi
+3 Gazebo | Summerhouse | Folly
+3 Rockery | Rock garden | Zen garden
+3 Worm farm | Bokashi bin
+3 Mole | Moles | Wombat hole | Burrow
+3+ Weeping willow | Wisteria | Jacaranda | Frangipani | Bougainvillea | Banksia | Grevillea | Wattle
+6 Ha-ha :: A sunken wall and ditch that keeps cattle out of a grand garden without spoiling the view. Startled walkers said "ha-ha" on finding it.
+x Garden | Gardens | Backyard | Yard | Outside | Nature | Gardening | Plant | Plants :: The garden itself. What is in it?

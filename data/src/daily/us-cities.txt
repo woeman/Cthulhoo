@@ -1,0 +1,224 @@
+id: us-cities
+text: Name a city in the United States.
+category: geography
+flavor: Skyscrapers, freeways, neon in the fog. Far below, the sunken towns keep their own lights on.
+rules: Any city in the fifty US states or Washington DC, by its usual name or a well-known nickname.
+---
+1 New York | New York City | NYC | NY | The Big Apple | Manhattan | New Yawk
+1 Los Angeles | LA | L.A. | Los Angelas | Los Angles
+1 Chicago | Chi-town | The Windy City | Chicargo
+1 Las Vegas | Vegas | Las Vagas | Sin City
+1 San Francisco | SF | Frisco | San Fran
+1 Miami
+1 Washington DC | Washington | Washington D.C. | DC | D.C.
+1 Boston
+1 Seattle
+1 Houston
+2 Dallas
+2 Philadelphia | Philly
+2 New Orleans | NOLA | Nawlins | The Big Easy
+2 Atlanta | ATL
+2 Detroit | Motor City | Motown
+2 San Diego
+2 Phoenix
+2 Denver
+2 Nashville
+2 Orlando
+2 Honolulu
+2 Austin
+2 San Antonio
+2 Portland
+2 Minneapolis
+2 Baltimore
+2 Memphis
+2 Cleveland
+2 Pittsburgh | Pittsburg
+2 St. Louis | St Louis | Saint Louis
+2 Salt Lake City | Salt Lake
+2 Anchorage
+2 Kansas City
+2 Cincinnati | Cincinatti
+2 Milwaukee | Milwaukie
+2 Indianapolis | Indy
+2 Charlotte
+2 Sacramento
+2 Buffalo
+3 Albuquerque | Albuquerque NM | Albequerque | Alburquerque
+3 Tucson
+3 El Paso
+3 Fort Worth
+3 Oklahoma City | OKC
+3 Tulsa
+3 Omaha
+3 Columbus
+3 Jacksonville
+3 Tampa
+3 St. Petersburg | St Petersburg Florida | Saint Petersburg
+3 Fort Lauderdale
+3 Key West
+3 Savannah
+3 Charleston
+3 Raleigh
+3 Richmond
+3 Louisville
+3 Lexington
+3 Birmingham
+3 Montgomery
+3 Mobile
+3 Jackson
+3 Little Rock
+3 Baton Rouge
+3 Des Moines
+3 Topeka
+3 Wichita
+3 Lincoln
+3 Boise
+3 Spokane
+3 Tacoma
+3 Reno
+3 Henderson
+3 Oakland
+3 San Jose
+3 Fresno
+3 Long Beach
+3 Anaheim
+3 Santa Barbara
+3 Santa Monica
+3 Pasadena
+3 Palm Springs
+3 Berkeley
+3 Hollywood
+3 Beverly Hills
+3 Malibu
+3 Santa Fe
+3 Scottsdale
+3 Mesa
+3 Flagstaff
+3 Colorado Springs
+3 Aspen
+3 Boulder
+3 Cheyenne
+3 Billings
+3 Fargo
+3 Sioux Falls
+3 Madison
+3 Green Bay
+3 St. Paul | St Paul | Saint Paul
+3 Duluth
+3 Chattanooga
+3 Knoxville
+3 Atlantic City
+3 Newark
+3 Jersey City
+3 Hoboken
+3 Princeton
+3 Providence
+3 Hartford
+3 New Haven
+3 Albany
+3 Rochester
+3 Syracuse
+3 Burlington
+3 Portland Maine
+3 Cambridge
+3 Salem
+3 Plymouth
+3 Annapolis
+3 Dover
+3 Wilmington
+3 Norfolk
+3 Virginia Beach
+3 Miami Beach
+3 Tallahassee
+3 Hilo
+3 Juneau
+3 Fairbanks
+3 Ann Arbor
+3 Flint
+3 Grand Rapids
+3 Akron
+3 Toledo
+3 Dayton
+3 Springfield
+3 Peoria
+3 Dearborn
+3 Harrisburg
+3 Scranton
+3 Gettysburg
+3 Roswell
+3 Tombstone
+3 Dodge City
+3 Deadwood
+4 Laredo
+4 Corpus Christi
+4 Amarillo
+4 Lubbock
+4 Galveston
+4 Waco
+4 Plano
+4 Bakersfield
+4 Stockton
+4 Riverside
+4 Modesto
+4 Chula Vista
+4 Eugene
+4 Olympia
+4 Bellingham
+4 Missoula
+4 Bozeman
+4 Helena
+4 Bismarck
+4 Rapid City
+4 Pierre
+4 Carson City
+4 Provo
+4 Ogden
+4 Santa Rosa
+4 Las Cruces
+4 Pensacola
+4 Gainesville
+4 Daytona Beach
+4 Naples
+4 Sarasota
+4 Asheville
+4 Durham
+4 Greensboro
+4 Winston-Salem
+4 Augusta
+4 Macon
+4 Huntsville
+4 Tuscaloosa
+4 Biloxi
+4 Shreveport
+4 Lafayette
+4 Evansville
+4 Fort Wayne
+4 South Bend
+4 Cedar Rapids
+4 Davenport
+4 Kalamazoo
+4 Lansing
+4 Erie
+4 Allentown
+4 Yonkers
+4 Ithaca
+4 Worcester
+4 Lowell
+4 Concord
+4 Manchester
+4 Montpelier
+4 Bangor
+4 Nantucket
+4 Bridgeport
+4 Stamford
+4 Trenton
+4 Camden
+4 Frankfort
+4 Charleston West Virginia
+4 Wheeling
+4 Huntington
+6 Truth or Consequences :: A spa town in New Mexico that renamed itself in 1950 after a radio quiz show, to win a broadcast from the town.
+6 Kodiak :: A fishing city on Alaska's Kodiak Island, home to one of the busiest fishing ports in the United States and to the huge Kodiak brown bear.
+x City | Town | America | USA | United States | Texas | California | Florida | Ohio | Alaska | Hawaii :: That is a state or a country. Which city?
+x Toronto | Vancouver | Montreal | Ottawa | Calgary | Mexico City | Havana :: A city, but not in the United States.
+x Gotham | Gotham City | Metropolis | Hill Valley | Hawkins | Twin Peaks | Bikini Bottom :: A city from fiction. The deep wants one on the real map.

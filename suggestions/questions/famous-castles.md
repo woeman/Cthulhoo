@@ -1,0 +1,314 @@
+# Name a famous castle.
+
+Question id: `famous-castles` · category: history · source: `data/daily-more.json`
+
+Rules: Any real castle, palace-fortress or citadel known as a castle, anywhere in the world, by its usual name.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (280 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (9)
+
+- Edinburgh Castle — Edinburgh
+- Windsor Castle — Windsor
+- Neuschwanstein — Neuschwanstein Castle | Neuswanstein | Neuschwanstien
+- Tower of London — The Tower
+- Bran Castle — Dracula's Castle | Bran
+- Himeji Castle — Himeji | White Heron Castle
+- Warwick Castle — Warwick
+- Balmoral — Balmoral Castle
+- Leeds Castle
+
+### Tier 2: common (33)
+
+- Stirling Castle — Stirling
+- Eilean Donan — Eilean Donan Castle
+- Urquhart Castle — Urquhart
+- Dover Castle — Dover
+- Caernarfon Castle — Caernarfon | Caernarvon
+- Conwy Castle — Conwy | Conway Castle
+- Harlech Castle — Harlech
+- Cardiff Castle
+- Alnwick Castle — Alnwick | Hogwarts castle
+- Bamburgh Castle — Bamburgh
+- Tintagel Castle — Tintagel
+- Blarney Castle — Blarney
+- Château de Chambord — Chambord
+- Château de Chenonceau — Chenonceau | Chenonceaux
+- Mont-Saint-Michel
+- Carcassonne — Cité de Carcassonne
+- Hohenzollern Castle — Burg Hohenzollern | Hohenzollern
+- Heidelberg Castle — Heidelberg
+- Eltz Castle — Burg Eltz | Eltz
+- Prague Castle — Hradčany
+- Malbork Castle — Malbork | Marienburg
+- Wawel Castle — Wawel
+- Alhambra
+- Alcázar of Segovia — Segovia Alcazar | Alcazar
+- Castel Sant'Angelo — Castle Sant'Angelo
+- Kronborg — Elsinore | Hamlet's castle
+- Peleș Castle — Peles
+- Osaka Castle — Osaka
+- Matsumoto Castle — Matsumoto | Crow Castle
+- Kremlin — Moscow Kremlin
+- Hearst Castle
+- Chillon Castle — Château de Chillon | Chillon
+- Krak des Chevaliers — Crac des Chevaliers | Krak
+
+### Tier 3: known to fans (190)
+
+- Beaumaris Castle — Beaumaris
+- Hever Castle — Hever
+- Bodiam Castle — Bodiam
+- Corfe Castle — Corfe
+- Arundel Castle — Arundel
+- Kilkenny Castle
+- Dublin Castle
+- Bunratty Castle — Bunratty
+- Blair Castle
+- Glamis Castle — Glamis
+- Dunnottar Castle — Dunnottar
+- Castle Howard
+- Wartburg
+- Corvin Castle — Hunyad Castle | Hunedoara Castle
+- Edo Castle — Tokyo Imperial Palace
+- Casa Loma
+- Castillo de San Marcos
+- Larnach Castle — Larnach
+- Lichtenstein Castle — Schloss Lichtenstein
+- Kenilworth Castle — Kenilworth
+- Lancaster Castle
+- Durham Castle
+- Rochester Castle
+- Pembroke Castle — Pembroke
+- Caerphilly Castle — Caerphilly
+- Raglan Castle — Raglan
+- Chepstow Castle — Chepstow
+- Kidwelly Castle — Kidwelly
+- Carreg Cennen
+- Castell Coch
+- Powis Castle
+- Rhuddlan Castle
+- Criccieth Castle
+- Dunstanburgh Castle — Dunstanburgh
+- Lindisfarne Castle
+- Richmond Castle
+- Scarborough Castle
+- Pontefract Castle
+- Conisbrough Castle
+- Bolton Castle
+- Skipton Castle
+- Lincoln Castle
+- Nottingham Castle
+- Belvoir Castle — Belvoir
+- Ludlow Castle — Ludlow
+- Berkeley Castle
+- Sudeley Castle
+- Highclere Castle — Highclere | Downton Abbey
+- Orford Castle
+- Framlingham Castle
+- Colchester Castle
+- Hedingham Castle
+- Pevensey Castle
+- Herstmonceux Castle — Herstmonceux
+- Lewes Castle
+- Portchester Castle
+- Carisbrooke Castle — Carisbrooke
+- Pendennis Castle
+- St Michael's Mount
+- Restormel Castle
+- Launceston Castle
+- Totnes Castle
+- Powderham Castle
+- Old Wardour Castle
+- Sherborne Castle
+- Lulworth Castle
+- Farnham Castle
+- Caerlaverock Castle — Caerlaverock
+- Tantallon Castle
+- Dunrobin Castle — Dunrobin
+- Cawdor Castle — Cawdor
+- Inveraray Castle — Inveraray
+- Kilchurn Castle
+- Castle Stalker
+- Duart Castle
+- Dunvegan Castle — Dunvegan
+- Craigievar Castle — Craigievar
+- Crathes Castle
+- Fyvie Castle
+- Doune Castle — Doune
+- Blackness Castle
+- Linlithgow Palace — Linlithgow
+- Culzean Castle — Culzean
+- Floors Castle
+- Dunluce Castle — Dunluce
+- Carrickfergus Castle — Carrickfergus
+- Trim Castle
+- Cahir Castle
+- Rock of Cashel — Cashel
+- Ashford Castle
+- Malahide Castle
+- Dunguaire Castle
+- Ross Castle
+- Château d'Amboise — Amboise
+- Château de Blois — Blois
+- Château de Villandry — Villandry
+- Château d'Ussé — Usse
+- Château de Pierrefonds — Pierrefonds
+- Château Gaillard
+- Château de Vincennes — Vincennes
+- Château de Fontainebleau — Fontainebleau
+- Château d'If
+- Haut-Koenigsbourg — Château du Haut-Kœnigsbourg
+- Château de Chantilly — Chantilly
+- Palais des Papes — Papal Palace
+- Hohensalzburg Fortress — Hohensalzburg
+- Burg Kreuzenstein — Kreuzenstein
+- Hochosterwitz
+- Marksburg
+- Reichsburg Cochem — Cochem Castle
+- Rheinstein Castle
+- Burg Rheinfels — Rheinfels
+- Pfalzgrafenstein
+- Schwerin Castle — Schwerin
+- Moritzburg
+- Linderhof
+- Herrenchiemsee
+- Hohenschwangau
+- Colditz Castle — Colditz
+- Karlštejn
+- Český Krumlov Castle — Cesky Krumlov
+- Bojnice Castle — Bojnice
+- Spiš Castle — Spišský hrad
+- Čachtice Castle — Cachtice
+- Buda Castle — Buda
+- Trakai Castle — Trakai
+- Turaida Castle
+- Tallinn Toompea — Toompea
+- Olavinlinna — Olavinlinna Castle
+- Kalmar Castle — Kalmar
+- Gripsholm
+- Frederiksborg Castle — Frederiksborg
+- Egeskov Castle — Egeskov
+- Rosenborg Castle — Rosenborg
+- Akershus Fortress — Akershus
+- Muiderslot
+- Gravensteen
+- Castle of Vianden — Vianden
+- Castello Sforzesco — Sforza Castle
+- Castel del Monte
+- Castel Nuovo — Maschio Angioino
+- Castello Estense
+- Castello di Miramare — Miramare
+- Castello Scaligero — Sirmione Castle
+- Rocca Calascio
+- Castello di Gradara — Gradara
+- Bellinzona castles — Castelgrande
+- Castillo de Coca — Coca Castle
+- Castillo de Loarre — Loarre
+- Castillo de Peñafiel — Penafiel
+- Castle of Montjuïc — Montjuic Castle
+- Bellver Castle — Castell de Bellver
+- Alcázar of Seville — Real Alcázar | Royal Alcazar
+- Alcazaba of Málaga — Alcazaba
+- Pena Palace — Palácio da Pena
+- Castle of the Moors — Castelo dos Mouros
+- São Jorge Castle — Castelo de São Jorge
+- Guimarães Castle
+- Kyrenia Castle
+- Kolossi Castle
+- Rumeli Hisarı — Rumeli Fortress
+- Bodrum Castle — Castle of St Peter
+- Palace of the Grand Master — Grand Master's Palace Rhodes
+- Kerak Castle — Kerak | Al-Karak
+- Citadel of Aleppo — Aleppo Citadel
+- Qaitbay Citadel — Fort Qaitbay
+- Cairo Citadel — Saladin Citadel
+- Mehrangarh — Mehrangarh Fort
+- Amber Fort — Amer Fort
+- Red Fort — Lal Qila
+- Golconda Fort — Golconda
+- Chittorgarh — Chittor Fort
+- Hikone Castle — Hikone
+- Matsue Castle
+- Inuyama Castle
+- Nagoya Castle
+- Kumamoto Castle — Kumamoto
+- Hiroshima Castle
+- Nijo Castle
+- Shuri Castle — Shuri
+- Hwaseong Fortress — Hwaseong
+- Boldt Castle
+- Bishop's Castle
+- Castillo San Felipe del Morro — El Morro | Castillo del Morro
+- Chapultepec Castle — Castillo de Chapultepec
+- Bled Castle
+- Ljubljana Castle
+- Clifford's Tower — York Castle
+- Barnard Castle
+- Kryal Castle
+
+### Tier 4: obscure (46)
+
+- Orava Castle — Oravský hrad
+- Bouzov Castle — Bouzov
+- Burghausen Castle — Burghausen
+- Hohenwerfen Castle — Hohenwerfen
+- Riegersburg
+- Aggstein
+- Trakošćan
+- Château de Chaumont — Chaumont-sur-Loire
+- Château de Cheverny — Cheverny
+- Château de Montsoreau — Montsoreau
+- Château de Beynac — Beynac
+- Château de Foix
+- Peyrepertuse
+- Quéribus
+- Château de Bonaguil — Bonaguil
+- Château de Suscinio — Suscinio
+- Mir Castle
+- Nesvizh Castle — Nesvizh
+- Khotyn Fortress — Khotyn
+- Kamianets-Podilskyi Castle — Kamianets-Podilskyi
+- Swallow's Nest
+- Vyborg Castle
+- Castle Tioram — Tioram
+- Hermitage Castle
+- Threave Castle
+- Kisimul Castle
+- Duntulm Castle
+- Slains Castle
+- Goodrich Castle
+- Peveril Castle
+- Beeston Castle
+- Prudhoe Castle
+- Warkworth Castle
+- Raby Castle
+- Middleham Castle
+- Helmsley Castle
+- Tattershall Castle
+- Kirby Muxloe Castle
+- Dolbadarn Castle
+- Dolwyddelan Castle
+- Penrhyn Castle
+- Gwrych Castle
+- Manorbier Castle
+- Carew Castle
+- Cilgerran Castle
+- White Castle
+
+### Tier 6: rare jackpots (2)
+
+- Montségur — Château de Montségur
+- Predjama Castle — Predjama
+
+## Refused on purpose (3)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Castle | Fortress | Fort | Keep | Moat | Drawbridge | Dungeon — "Which castle? The deep wants a name."
+- Hogwarts | Camelot | Winterfell | Castle Greyskull | Cinderella Castle | Sleeping Beauty Castle | Cair Paravel | Castle Black — "A castle from story or a theme park. Which real one?"
+- Buckingham Palace | Versailles | Palace of Versailles | Hampton Court | Kensington Palace — "A grand palace, but not a castle."

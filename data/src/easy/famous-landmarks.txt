@@ -1,0 +1,96 @@
+id: famous-landmarks
+text: Name a famous landmark or monument.
+category: geography
+flavor: Towers, temples and a rock that glows red at dusk. The deep has a few landmarks of its own, under the waves.
+rules: Any world-famous building, monument or natural landmark, by its usual name.
+---
+1 Eiffel Tower | Eifel Tower | Eiffel Tour | Tour Eiffel | Effiel Tower
+1 Sydney Opera House | Opera House | The Opera House
+1 Sydney Harbour Bridge | Harbour Bridge | The Coathanger | Harbor Bridge
+1 Statue of Liberty | Lady Liberty
+1 Great Wall of China | Great Wall | Wall of China
+1 Big Ben | Elizabeth Tower | Houses of Parliament
+1 Pyramids | Pyramids of Giza | Great Pyramid | Great Pyramid of Giza | Pyramid | Egyptian pyramids
+1 Uluru | Ayers Rock | Ayer's Rock
+1 Taj Mahal
+1 Colosseum | Coliseum | Roman Colosseum | Colloseum
+2 Leaning Tower of Pisa | Tower of Pisa | Pisa | Leaning tower
+2 Stonehenge
+2 Machu Picchu | Machu Pichu
+2 Christ the Redeemer | Cristo Redentor | Jesus statue
+2 Mount Rushmore | Rushmore
+2 Golden Gate Bridge | Golden Gate
+2+ Tower Bridge | London Bridge
+2 Buckingham Palace
+2 Tower of London
+2 London Eye
+2 Empire State Building | Empire State
+2 Grand Canyon
+2 Niagara Falls | Niagara
+2 Mount Everest | Everest
+2 Great Barrier Reef | Barrier Reef | The Reef
+2 Petra
+2 Angkor Wat
+2 Acropolis | Parthenon
+2 Sphinx | Great Sphinx
+2 Burj Khalifa
+2 Arc de Triomphe
+2 Notre-Dame | Notre Dame | Notre Dame Cathedral
+2 Louvre | The Louvre | Louvre pyramid
+2 Sagrada Família | Sagrada Familia
+2+ Kremlin | Red Square | St Basil's Cathedral / Saint Basil's
+2 Brandenburg Gate
+2 Neuschwanstein | Neuschwanstein Castle | Disney castle
+2 Mount Fuji | Fuji | Fujisan
+2 Forbidden City
+2 Terracotta Army | Terracotta Warriors
+2 Chichén Itzá | Chichen Itza
+2 Easter Island heads | Easter Island | Moai
+2 Hollywood sign | Hollywood
+2 Times Square
+2 White House
+2 Space Needle
+2 CN Tower
+2+ Sydney Tower / Centrepoint Tower | Sky Tower / Auckland Sky Tower
+2+ Big Banana | Big Pineapple | Big Merino | Big Prawn | Big Things
+2 Twelve Apostles | 12 Apostles
+2 Bondi Beach | Bondi
+2+ Flinders Street Station | MCG | Federation Square
+2+ Parliament House / Parliament House Canberra | Australian War Memorial
+2 Victoria Falls
+2 Iguazu Falls
+2 Hagia Sophia
+2 Blue Mosque
+2 Pantheon
+2 Trevi Fountain
+2+ St Peter's Basilica / Vatican | Sistine Chapel
+2+ Westminster Abbey | St Paul's Cathedral
+2 Edinburgh Castle
+2 Cliffs of Moher
+2 Atomium
+2 Little Mermaid | Little Mermaid statue
+2 Manneken Pis
+2 Petronas Towers
+2+ Marina Bay Sands | Merlion
+2 Golden Temple
+2+ Gateway of India | India Gate
+2 Table Mountain
+2 Kilimanjaro | Mount Kilimanjaro
+2 Alhambra
+2 Hoover Dam
+2 Gateway Arch
+2+ Lincoln Memorial | Washington Monument
+2+ Mount Cook / Aoraki | Milford Sound
+2 Galápagos | Galapagos
+3 Bran Castle | Dracula's Castle
+3 Mont-Saint-Michel | Mont Saint Michel
+3 Borobudur
+3 Shwedagon Pagoda
+3 Potala Palace
+3 Hallgrímskirkja | Hallgrimskirkja
+3+ Wave Rock | Bungle Bungles | Kata Tjuta / The Olgas | Three Sisters
+3 Giant's Causeway
+3 Statue of Unity
+3 Lotus Temple
+6 Colossus of Rhodes :: A bronze giant of the sun god that stood at Rhodes harbour, until an earthquake toppled it after only 54 years.
+x Landmark | Monument | Statue | Tower | Bridge | Building | Castle | Temple | Church :: Which one? The deep wants a name.

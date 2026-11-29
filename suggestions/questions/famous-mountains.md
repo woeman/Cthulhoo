@@ -1,0 +1,317 @@
+# Name a famous mountain.
+
+Question id: `famous-mountains` · category: geography · source: `data/daily-more.json`
+
+Rules: Any named mountain or peak, volcanoes included, but not a whole range.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (283 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (9)
+
+- Mount Everest — Everest | Mt Everest | Sagarmatha | Chomolungma | Qomolangma | Mount Everist
+- K2 — Mount Godwin-Austen | Chhogori
+- Kilimanjaro — Mount Kilimanjaro | Mt Kilimanjaro | Kilimanjiro | Kili
+- Mount Fuji — Fuji | Mt Fuji | Fujisan | Fujiyama
+- Mount Kosciuszko — Kosciuszko | Kosciusko | Mt Kosciuszko | Mount Kosciusko | Kozzie
+- Matterhorn — Monte Cervino | Mont Cervin
+- Mont Blanc — Monte Bianco
+- Uluru — Ayers Rock
+- Mount Olympus — Olympus | Mt Olympus
+
+### Tier 2: common (52)
+
+- Denali — Mount McKinley | McKinley
+- Aconcagua
+- Mount Elbrus — Elbrus
+- Vinson — Mount Vinson | Vinson Massif
+- Puncak Jaya — Carstensz Pyramid | Carstensz
+- Mount Cook — Aoraki | Aoraki Mount Cook | Mt Cook
+- Mount Kenya
+- Mount Rainier — Rainier | Tahoma
+- Mount St. Helens — Mt St Helens | St Helens
+- Mount Rushmore — Rushmore
+- Mount Whitney — Whitney
+- Mount Etna — Etna
+- Mount Vesuvius — Vesuvius
+- Ben Nevis
+- Snowdon — Yr Wyddfa | Mount Snowdon
+- Scafell Pike — Scafell
+- Table Mountain
+- Sugarloaf Mountain — Sugarloaf | Pão de Açúcar
+- Corcovado
+- Mount Sinai — Sinai | Jabal Musa
+- Mount Ararat — Ararat | Agri Dagi
+- Annapurna
+- Kangchenjunga — Kanchenjunga | Kangchenjanga
+- Lhotse
+- Makalu
+- Cho Oyu
+- Nanga Parbat
+- Dhaulagiri
+- Manaslu
+- Eiger
+- Jungfrau
+- Mount Kailash — Kailash
+- Mount Taranaki — Taranaki | Mount Egmont | Egmont
+- Mount Ruapehu — Ruapehu
+- Mount Ngauruhoe — Ngauruhoe | Mount Doom
+- Mount Wellington — kunanyi | kunanyi Mount Wellington
+- Cradle Mountain
+- Mount Buller — Buller
+- Mount Hotham — Hotham
+- Mount Warning — Wollumbin
+- Mount Tamborine — Tamborine Mountain
+- Mount Hood
+- Pikes Peak
+- Half Dome
+- El Capitan
+- Mount Kinabalu — Kinabalu
+- Mount Pinatubo — Pinatubo
+- Krakatoa — Krakatau
+- Mount Tambora — Tambora
+- Mount Zion — Zion
+- Mount Tabor — Tabor
+- Mount of Olives
+
+### Tier 3: known to fans (149)
+
+- Mount Erebus — Erebus
+- Mount Kirkpatrick
+- Mount Logan
+- Mount Robson
+- Mount Saint Elias — Mount St Elias
+- Mount Shasta — Shasta
+- Mount Mitchell
+- Mount Washington
+- Mount Katahdin — Katahdin
+- Grand Teton
+- Longs Peak
+- Mount Elbert
+- Mount Baker
+- Mount Adams
+- Mauna Kea
+- Mauna Loa
+- Kilauea
+- Haleakalā
+- Diamond Head
+- Popocatépetl — Popo
+- Pico de Orizaba — Citlaltépetl | Orizaba
+- Iztaccíhuatl
+- Chimborazo
+- Cotopaxi
+- Huascarán
+- Ojos del Salado
+- Illimani
+- Fitz Roy — Cerro Chaltén | Cerro Fitz Roy
+- Cerro Torre
+- Roraima — Mount Roraima
+- Pico da Neblina
+- Pico Duarte
+- Blue Mountain Peak
+- Mount Pelée — Montagne Pelée
+- Mount Teide — Teide | El Teide | Pico del Teide
+- Pico — Mount Pico
+- Monte Rosa
+- Gran Paradiso
+- Monte Viso — Monviso
+- Dufourspitze
+- Weisshorn
+- Dom
+- Mönch
+- Piz Bernina
+- Zugspitze
+- Grossglockner
+- Triglav
+- Mount Parnassus — Parnassus
+- Mount Athos — Athos
+- Mount Ida — Ida
+- Musala
+- Gerlach — Gerlachovský štít
+- Rysy
+- Mount Hekla — Hekla
+- Eyjafjallajökull — Eyjafjalla
+- Galdhøpiggen
+- Kebnekaise
+- Aneto
+- Mulhacén
+- Montserrat
+- Puy de Dôme
+- Mont Ventoux — Ventoux
+- Brocken
+- Mount Stromboli — Stromboli
+- Carrauntoohil — Carrantuohill
+- Croagh Patrick
+- Slieve Donard
+- Helvellyn
+- Skiddaw
+- Pen y Fan
+- Tryfan
+- Cadair Idris — Cader Idris
+- Schiehallion
+- Cairn Gorm
+- Ben Macdui
+- Ben Lomond
+- Suilven
+- Arthur's Seat
+- Kazbek — Mount Kazbek
+- Mount Damavand — Damavand
+- Mount Hermon — Hermon
+- Mount Carmel — Carmel
+- Mount Nebo — Nebo
+- Jebel Toubkal — Toubkal
+- Mount Cameroon
+- Ras Dashen — Ras Dejen
+- Mount Stanley — Margherita Peak
+- Mount Meru
+- Mount Nyiragongo — Nyiragongo
+- Thabana Ntlenyana
+- Nanda Devi
+- Kamet
+- Ama Dablam
+- Machapuchare — Machhapuchchhre | Fishtail
+- Shishapangma
+- Gasherbrum
+- Broad Peak
+- Rakaposhi
+- Tirich Mir
+- Ismoil Somoni — Communism Peak | Pik Kommunizma
+- Lenin Peak — Pik Lenin
+- Khan Tengri
+- Jengish Chokusu — Victory Peak | Pik Pobeda
+- Mount Tai — Tai Shan
+- Huangshan — Yellow Mountain | Mount Huang
+- Emei Shan — Mount Emei
+- Hua Shan — Mount Hua
+- Mount Wutai — Wutai Shan
+- Yushan — Jade Mountain
+- Hallasan
+- Paektu — Mount Paektu | Changbai | Baekdu
+- Mount Apo
+- Mount Mayon — Mayon
+- Mount Agung — Agung
+- Mount Bromo — Bromo
+- Mount Merapi — Merapi
+- Mount Rinjani — Rinjani
+- Adam's Peak — Sri Pada
+- Mount Wilhelm
+- Mount Ossa
+- Mount Townsend
+- Mount Bogong — Bogong
+- Mount Feathertop — Feathertop
+- Mount Dandenong
+- Mount Macedon
+- Hanging Rock
+- Federation Peak
+- Frenchmans Cap
+- Mount Barney
+- Mount Bartle Frere — Bartle Frere
+- Mount Kaputar
+- Mount Coot-tha — Coot-tha
+- Mount Lofty
+- Mount Augustus — Burringurrah
+- Bluff Knoll
+- Mount Zeil
+- Kata Tjuta — The Olgas
+- Mount Conner
+- Pigeon House Mountain — Didthul
+- Mount Gower
+- Balls Pyramid
+- Mount Aspiring — Tititea
+- Mount Tongariro — Tongariro
+- Mount Tasman
+- Mount Victoria
+- Rangitoto
+- Mount Maunganui — Mauao
+- Mount Eden — Maungawhau
+- Olympus Mons — Mons Olympus
+
+### Tier 4: obscure (71)
+
+- Mount Tyree
+- Mount Shinn
+- Gunnbjørn Fjeld
+- Mount Jackson
+- Mount Sidley
+- Mount Takahe
+- Mount Terror
+- Mount Lucania
+- Mount Foraker
+- Mount Hunter
+- Mount Marcy
+- Mount Saint Helena
+- Mount Tamalpais — Mount Tam
+- Mount Diablo
+- Mount Monadnock — Monadnock
+- Stone Mountain
+- Clingmans Dome
+- Borah Peak
+- Kings Peak
+- Humphreys Peak
+- Wheeler Peak
+- Gannett Peak
+- Granite Peak
+- Harney Peak — Black Elk Peak
+- Devils Tower — Bear Lodge
+- Mount Assiniboine
+- Mount Edith Cavell
+- Mount Columbia
+- Tupungato
+- Sajama
+- Alpamayo
+- Yerupajá
+- Llullaillaco
+- Monte Perdido
+- Pic du Midi
+- Barre des Écrins
+- Grandes Jorasses
+- Aiguille du Midi
+- Dent Blanche
+- Pilatus
+- Rigi
+- Säntis
+- Titlis
+- Marmolada
+- Tre Cime — Tre Cime di Lavaredo
+- Ortler
+- Watzmann
+- Dachstein
+- Mount Lovćen — Lovcen
+- Olympus Cyprus — Mount Olympus Troodos | Chionistra
+- Aragats
+- Uludağ
+- Mount Erciyes — Erciyes
+- Jabal Shams
+- Jebel Musa
+- Mount Elgon — Elgon
+- Mount Karisimbi — Karisimbi
+- Ol Doinyo Lengai
+- Emi Koussi
+- Mount Mulanje — Sapitwa
+- Mount Yotei — Yotei
+- Mount Tate — Tateyama
+- Mount Kita — Kitadake
+- Mount Ontake — Ontake
+- Sakurajima
+- Mount Aso — Aso
+- Mount Unzen — Unzen
+- Mount Takao — Takao
+- Mount Hiei — Hiei
+- Mount Koya — Koyasan
+- Mount Bandai — Bandai
+
+### Tier 6: rare jackpots (2)
+
+- Gangkhar Puensum
+- Mount Thor — Thor Peak
+
+## Refused on purpose (3)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Mountain | Mount | Peak | Hill | Summit | Volcano — "Which mountain? The deep wants a name."
+- Himalayas | Himalaya | Alps | Andes | Rockies | Rocky Mountains | Great Dividing Range | Snowy Mountains | Pyrenees | Urals | Atlas Mountains | Southern Alps — "A whole range. Which single peak?"
+- Misty Mountain | Lonely Mountain | Erebor | Mount Crumpit | Brokeback Mountain — "A mountain from story. Which one is real?"

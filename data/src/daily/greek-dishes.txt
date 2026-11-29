@@ -1,0 +1,153 @@
+id: greek-dishes
+text: Name a Greek dish.
+category: food
+flavor: Olive oil, lemon, oregano and the wine-dark sea. Odysseus ate well before the deep came calling.
+rules: Any dish from Greek or Greek Cypriot cooking, by its Greek name or its usual English menu name.
+---
+1 Souvlaki | Souvlakia | Souvlaki skewers | Suvlaki | Souvlarki
+1 Gyros | Gyro | Yiros | Yeeros | Giros | Yiro
+1 Moussaka | Mousaka | Mousakka | Musaka
+1 Greek salad | Horiatiki | Village salad | Horiatiki salata
+1 Tzatziki | Tzaziki | Tsatsiki | Tzatziki dip | Tsatziki
+1 Spanakopita | Spinach pie | Spanakopitta | Spanikopita | Spanakopita pie
+1 Baklava | Baklawa | Baclava
+1 Dolmades | Dolmas | Dolma | Dolmadakia | Stuffed vine leaves | Stuffed grape leaves | Dolmathes
+1 Pastitsio | Pastitsio pasta | Greek lasagne | Pasticcio | Pastitzio
+1 Saganaki | Fried cheese | Flaming cheese | Saganaki cheese
+2 Lamb kleftiko | Kleftiko | Klephtiko
+2 Loukoumades | Greek doughnuts | Lokma | Loukoumathes | Honey puffs
+2 Galaktoboureko | Galaktobouriko | Custard pie
+2 Taramasalata | Tarama | Taramosalata | Fish roe dip | Taramasalata dip
+2 Melitzanosalata | Eggplant dip | Aubergine dip
+2 Fava | Yellow split pea dip | Greek fava
+2 Skordalia | Garlic dip | Skorthalia
+2 Tirokafteri | Spicy feta dip | Htipiti | Ktipiti
+2 Keftedes | Keftethes | Greek meatballs | Keftedakia
+2 Soutzoukakia | Smyrna meatballs | Soudzoukakia
+2 Stifado | Stifatho | Beef stifado | Rabbit stifado
+2 Gemista | Yemista | Stuffed tomatoes | Stuffed peppers
+2 Fasolada | Bean soup | Fasolatha
+2 Avgolemono | Egg lemon soup | Egg and lemon soup | Kotosoupa avgolemono
+2 Fakes | Lentil soup | Faki
+2 Revithia | Chickpea soup
+2 Gigantes | Giant beans | Gigantes plaki | Baked giant beans
+2 Briam | Tourlou | Roast vegetables
+2 Horta | Boiled greens | Wild greens
+2 Kolokithokeftedes | Zucchini fritters | Courgette fritters | Kolokythokeftedes
+2 Tomatokeftedes | Tomato fritters
+2 Tiropita | Cheese pie | Tyropita | Tiropitakia
+2 Bougatsa | Bougatsa pie
+2 Kotopita | Chicken pie
+2 Hortopita | Greens pie
+2 Kolokithopita | Zucchini pie
+2 Kalamari | Calamari | Kalamarakia | Fried calamari | Fried squid
+2 Grilled octopus | Octopus | Htapodi | Oktapodi | Chtapodi
+2 Garides saganaki | Prawn saganaki | Shrimp saganaki
+2 Whitebait | Marides | Fried whitebait
+2 Bakaliaros | Fried cod | Salt cod with garlic sauce
+2 Psari plaki | Baked fish
+2 Grilled sardines | Sardeles
+2 Lamb on the spit | Spit-roast lamb | Kokoretsi | Ovelias | Arni souvla | Souvla
+2 Lamb chops | Paidakia | Païdakia
+3 Kontosouvli
+3 Bifteki | Biftekia | Greek burger
+3 Loukaniko | Greek sausage | Loukanika
+3 Giouvetsi | Youvetsi | Yiouvetsi
+3 Kritharaki | Orzo | Risoni
+3 Makaronia me kima | Greek spaghetti bolognese
+3 Kokkinisto | Moschari kokkinisto
+3 Youvarlakia | Giouvarlakia | Meatball soup
+3 Magiritsa | Easter soup
+3 Tsoureki | Easter bread | Greek Easter bread
+3 Koulourakia | Easter biscuits | Koulourakia biscuits
+3 Kourabiedes | Kourabiethes | Greek shortbread
+3 Melomakarona | Honey cookies | Finikia
+3 Vasilopita | New Year cake | New Year's cake
+3 Revani | Ravani | Semolina cake
+3 Karidopita | Walnut cake
+3 Portokalopita | Orange cake | Orange pie
+3 Halva | Halvas | Semolina halva
+3 Rizogalo | Rice pudding | Greek rice pudding
+3 Greek yoghurt | Greek yogurt | Yoghurt with honey | Yiaourti me meli
+3 Spoon sweets | Glyko tou koutaliou
+3 Feta | Feta cheese | Baked feta | Feta psiti | Bouyiourdi
+3 Halloumi | Haloumi | Hallumi | Grilled halloumi
+3 Pita bread | Pita | Pitta
+3 Koulouri | Sesame bread ring
+3 Dakos | Cretan rusk salad | Ntakos | Koukouvagia
+3 Kataifi | Kadaifi | Kataifi pastry
+4 Sheftalia | Seftalia
+4 Afelia
+4 Kolokasi
+4 Louvia
+4 Koupepia
+4 Koupes
+4 Loukoumi | Turkish delight
+4 Flaounes | Flaouna
+4 Pourekia | Bourekia
+4 Kalitsounia
+4 Gamopilafo | Wedding pilaf
+4 Staka | Staka me avga
+4 Chochlioi boubouristi | Fried snails | Snails
+4 Kreatopita | Greek meat pie
+4 Spanakorizo | Spinach rice
+4 Lahanorizo | Cabbage rice
+4 Prassorizo | Leek rice
+4 Lahanodolmades | Cabbage rolls
+4 Imam baildi | Imam bayildi
+4 Papoutsakia | Little shoes | Stuffed eggplant
+4 Bamies | Okra stew | Bamies laderes
+4 Fasolakia | Green beans | Fasolakia ladera
+4 Arakas | Peas stew
+4 Ladera
+4 Lagoto
+4 Kakavia | Fish soup
+4 Psarosoupa
+4 Bourdeto
+4 Sofrito
+4 Pastitsada
+4 Kreatotourta
+4 Spetsofai
+4 Tiganopsomo
+4 Lalagides
+4 Kayana | Strapatsada
+4 Sfakiani pita | Sfakianes pites
+4 Hilopites
+4 Trahanas | Trahana soup
+4 Kotopoulo lemonato | Lemon chicken | Greek lemon chicken
+4 Patates lemonates | Lemon potatoes | Greek lemon potatoes
+4 Patatosalata | Potato salad
+4 Lahanosalata | Cabbage salad
+4 Maroulosalata | Lettuce salad
+4 Pantzarosalata | Beetroot salad
+4 Kritamo | Rock samphire
+4 Pikilia | Mixed platter | Meze | Mezze | Mezedes
+4 Ouzo prawns
+4 Mydia saganaki | Mussels saganaki
+4 Astakomakaronada | Lobster spaghetti
+4 Garidomakaronada | Prawn spaghetti
+4 Gavros | Marinated anchovies
+4 Lakerda
+4 Avgotaraho | Bottarga
+4 Splinantero
+4 Gardoumba
+4 Patsas | Tripe soup
+4 Galopoulo | Roast turkey
+4 Arni fricassee | Lamb fricassee
+4 Hirino me selino | Pork with celery
+4 Tigania
+4 Pasteli | Sesame honey bar
+4 Diples | Thiples
+4 Ekmek kataifi
+4 Galatopita | Milk pie
+4 Baklava rolls | Saragli
+4 Amygdalota | Almond biscuits
+4 Kopenhagi
+4 Krema | Greek custard
+4 Kserotigana
+4 Lazarakia
+4 Pastafrola | Pasta flora
+6 Moustalevria | Grape must pudding :: A soft pudding of fresh grape must thickened with flour, made in autumn when the grapes are pressed for wine.
+x Greek food | Food | Olives | Olive oil | Ouzo | Retsina :: Which Greek dish? The deep wants a name.
+x Doner | Doner kebab | Shawarma | Falafel | Hummus :: From a neighbouring kitchen, not quite Greek. Which Greek dish?
+x Pizza | Lasagne | Paella :: From another kitchen by the sea. Which Greek dish?

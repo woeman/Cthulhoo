@@ -1,0 +1,111 @@
+id: chefs
+text: Name a famous chef or TV cook.
+category: food
+flavor: Knives, flames and a shout of "Yes, chef!". The deep's kitchen has been simmering for an age.
+rules: Any chef, cook or food TV presenter, past or present, by name.
+---
+1 Gordon Ramsay | Ramsay | Gordon Ramsey
+1 Jamie Oliver | Jamie | The Naked Chef
+1 Nigella Lawson | Nigella
+1 Julia Child
+1 Curtis Stone
+1 Matt Preston
+1+ George Calombaris | Gary Mehigan | Matt Moran
+2 Heston Blumenthal | Heston
+2 Anthony Bourdain | Bourdain
+2 Mary Berry
+2 Paul Hollywood
+2 Delia Smith | Delia
+2 Rick Stein
+2 Nigel Slater
+2 Marco Pierre White
+2 Wolfgang Puck
+2 Emeril Lagasse | Emeril
+2 Bobby Flay
+2 Guy Fieri
+2 Rachael Ray
+2 Ina Garten | Barefoot Contessa
+2 Martha Stewart
+2 Alton Brown
+2 Giada De Laurentiis | Giada
+2 Ainsley Harriott
+2 Keith Floyd | Floyd
+2 Ken Hom
+2 Yotam Ottolenghi | Ottolenghi
+2 Massimo Bottura
+2 René Redzepi | Rene Redzepi
+2 Alain Ducasse
+2 Joël Robuchon | Joel Robuchon
+2 Paul Bocuse | Bocuse
+2 Auguste Escoffier | Escoffier
+2 Thomas Keller
+2 David Chang
+2 Nobu Matsuhisa | Nobu
+3 Jiro Ono | Jiro
+3 José Andrés | Jose Andres
+3 Ferran Adrià | Ferran Adria
+3 Neil Perry
+3 Kylie Kwong
+3 Maggie Beer
+3 Stephanie Alexander
+3 Margaret Fulton
+3 Bill Granger
+3 Pete Evans
+3 Manu Feildel | Manu
+3 Colin Fassnidge
+3 Poh Ling Yeow | Poh
+3 Adam Liaw
+3 Luke Nguyen
+3+ Andy Allen | Jock Zonfrillo | Melissa Leong
+3 Shannon Bennett
+3 Peter Gilmore
+3 Tetsuya Wakuda | Tetsuya
+3 Ben Shewry
+3 Hugh Fearnley-Whittingstall | Hugh Fearnley Whittingstall
+3 Gino D'Acampo | Gino
+3 James Martin
+3 Tom Kerridge
+3+ Michel Roux / The Roux brothers | Michel Roux Jr | Albert Roux
+4 Raymond Blanc
+4 Fanny Cradock
+4 Graham Kerr | The Galloping Gourmet
+4 Antonio Carluccio | Carluccio
+4 Madhur Jaffrey
+4 Nadiya Hussain | Nadiya
+4 Prue Leith
+4+ Gregg Wallace | John Torode
+4+ The Hairy Bikers / Hairy Bikers | Si King | Dave Myers
+4 Two Fat Ladies
+4 Samin Nosrat
+4 Padma Lakshmi
+4 Tom Colicchio
+4 Christina Tosi
+4 Dominique Ansel
+4 Marcus Samuelsson
+4+ Joe Bastianich | Lidia Bastianich
+4 Aarón Sánchez | Aaron Sanchez
+4+ Gok Wan | Ching He Huang
+4 Swedish Chef
+4 Remy
+4 Chef Boyardee | Hector Boiardi
+4~ Colonel Sanders :: A fried-chicken man more than a chef. The deep lets him in.
+4 Carmy | Carmen Berzatto
+3 Clare Smyth
+3 Dominique Crenn
+3 Anne-Sophie Pic
+3 Vineet Bhatia
+3 Atul Kochhar
+3 Gaggan Anand
+3 Grant Achatz
+3 Daniel Humm
+3 Heinz Beck
+3 Andoni Aduriz
+3 Rachel Khoo
+3+ Sophie Grigson | Jane Grigson
+3 Elizabeth David
+3 Isabella Beeton | Mrs Beeton
+3 Marie-Antoine Carême | Careme | Antonin Careme
+3 Bartolomeo Scappi
+3 Apicius
+6 Vatel | François Vatel :: The chef to the Prince of Condé who, in 1671, killed himself when the fish for a royal feast arrived late.
+x Chef | Cook | Head chef | Sous chef | MasterChef | Kitchen | Restaurant | Michelin | Food :: Which chef? The deep wants a name.

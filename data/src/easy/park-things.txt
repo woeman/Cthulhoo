@@ -1,0 +1,67 @@
+id: park-things
+text: Name something you would find at a park.
+category: misc
+flavor: Swings creak in the wind after dark, and the duck pond is deeper than it looks.
+rules: Anything you might see, use or play on at a park or playground, by its everyday name.
+---
+1 Swing | Swings | Swingset | Swing set | Tyre swing | Tire swing
+1 Slide | Slides | Slippery dip | Slippery slide | Slipery dip | Big slide | Twisty slide
+1 Seesaw | See-saw | See saw | Teeter-totter | Teeter totter | Seasaw
+1 Tree | Trees | Gum tree | Big tree | Tree to climb
+1 Grass | Lawn | Field | Oval | Gras
+1 Bench | Benches | Park bench | Seat | Seats
+1 Playground | Play ground | Play equipment | Jungle gym | Climbing frame | Fort | Play fort
+1 Monkey bars | Monkeybars | Monkey bar
+1 Dog | Dogs | Puppy | Dog walker | Dog park
+1 Ducks | Duck | Duck pond | Ducklings
+2 Pond | Lake | Fountain | Water fountain | Drinking fountain | Bubbler | Bubblers | Creek | Stream
+2 Flowers | Flower | Flower bed | Garden | Gardens | Roses | Rose garden
+2 Picnic | Picnic table | Picnic rug | Picnic area | Picnic tables
+2 Barbecue | BBQ | Barbie | Electric barbecue | Free barbecue | Sausage sizzle
+2 Bin | Bins | Rubbish bin | Trash can | Garbage bin | Recycling bin
+2 Toilets | Toilet | Loos | Dunny | Public toilet | Bathroom | Restroom | Toilet block
+2 Path | Paths | Footpath | Walking track | Track | Bike path | Bike track | Walkway
+2 Bike | Bikes | Bicycle | Scooter | Scooters | Skateboard | Rollerblades | Roller skates | Trike | Balance bike
+2 Skate park | Skatepark | Skate bowl | Half pipe | Halfpipe | Ramp | Ramps
+2 Basketball court | Basketball hoop | Basketball ring | Tennis court | Tennis courts | Netball court | Soccer goals | Goals | Goal posts | Cricket nets
+2 Ball | Footy | Football | Soccer ball | Frisbee | Kite | Kites | Cricket bat | Tennis ball
+2 Sandpit | Sand pit | Sandbox | Sand | Bark chips | Wood chips | Tanbark | Soft fall
+2 Merry-go-round | Merry go round | Roundabout | Spinner | Spinning thing | Carousel | Spinny thing
+2 Flying fox | Zip line | Zipline | Flying-fox
+2 Climbing wall | Rock wall | Climbing rope | Rope | Ropes | Spider web | Rope web | Climbing net | Net
+2 Birds | Bird | Magpie | Magpies | Pigeons | Pigeon | Seagulls | Ibis | Bin chicken | Cockatoo | Cockatoos | Galahs | Crows | Ravens | Kookaburra | Lorikeets | Swans | Geese | Goose
+2 Possum | Possums | Squirrel | Squirrels | Rabbit | Rabbits | Bats | Flying foxes | Fruit bats
+2 Insects | Bugs | Ants | Bees | Butterflies | Ladybirds | Ladybugs | Spiders | Worms | Snails
+2 Kids | Children | Families | Mums and dads | Parents | Grandparents | Babies | Prams | Pram | Stroller
+2 People | Joggers | Jogger | Runners | Walkers | People exercising | Picnickers
+2 Gym equipment | Outdoor gym | Exercise equipment | Chin-up bar | Pull-up bar
+2 Statue | Statues | Monument | Memorial | War memorial | Sculpture
+2 Sign | Signs | Park sign | No dogs sign | Map
+2 Ice cream van | Ice cream truck | Mr Whippy | Food truck | Kiosk | Cafe | Coffee cart
+2 Gazebo | Rotunda | Shelter | Pergola | Bandstand | Shade sail | Shade
+2 Leaves | Leaf | Sticks | Stick | Pine cones | Acorns | Gumnuts | Gum nuts | Rocks | Pebbles | Mud | Puddles | Puddle
+2 Bridge | Footbridge | Little bridge
+2 Lights | Light pole | Lamp post | Street light | Lamppost
+2 Fence | Gate | Fences | Gates
+2 Car park | Carpark | Parking lot
+2 Hill | Hills | Grassy hill | Mound
+2 Tap | Taps | Water tap | Hose | Sprinklers | Sprinkler | Splash pad | Water play | Spray park
+2 Cubby | Cubby house | Cubbyhouse | Treehouse | Tree house | Tunnel | Tunnels | Tube
+2 Rocking horse | Spring rider | Spring horse | Rocker | Bouncy animal
+2 Hopscotch | Four square | Handball court | Chalk | Chalk drawings
+2 Bubbles | Bubble wand | Bubble blower
+2 Sport | Sports | Soccer game | Footy match | Cricket match | Training | Park run | Parkrun
+2 Mower | Lawn mower | Ride-on mower | Gardener | Gardeners | Council workers | Ranger | Park ranger
+2 Hedge | Hedges | Bushes | Bush | Shrubs | Maze | Hedge maze
+3 Totem tennis | Swingball | Tetherball
+3+ Bocce court / Petanque / Boules | Lawn bowls / Bowling green | Croquet lawn
+3+ Hammock / Hammocks | Liberty swing | Basket swing / Nest swing / Birds nest swing | Pendulum swing
+3+ Sundial | Clock tower | Outdoor movie / Movies in the park
+3+ Community garden | Veggie patch | Herb garden | Rose arbour / Arbour | Orchid house / Glasshouse / Conservatory
+3+ Water dragon / Water dragons | Eastern water dragon | Blue tongue lizard / Bluetongue | Turtles / Turtle | Eels / Eel
+3+ Native bees / Bee hotel | Bird bath / Birdbath | Nest box / Bird box | Bird feeder / Birdfeeder
+3+ Fig tree / Moreton Bay fig | Jacaranda / Jacarandas | Palm tree / Palm trees | Weeping willow / Willow | Oak tree / Oak | Pine tree / Pines
+3+ Dog water bowl / Dog bowl | Poo bags / Dog poo bags | Off-leash area
+3+ Fitness bootcamp / Bootcamp | Tai chi | Yoga class
+6 Ha-ha :: A sunken wall and ditch at the edge of old English parks that keeps cattle out without blocking the view. Said to be named for the surprised laugh.
+x Beach | Pool | School | Shops :: That is a different place. Name something at a park.

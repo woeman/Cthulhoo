@@ -1,0 +1,339 @@
+# Name a famous comedian.
+
+Question id: `comedians` · category: culture · source: `data/daily-more.json`
+
+Rules: Any stand-up, sketch or comic performer best known for comedy, past or present, by name or famous stage name.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (310 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (11)
+
+- Rowan Atkinson — Mr Bean | Atkinson
+- Robin Williams
+- Jim Carrey — Jim Carey
+- Charlie Chaplin — Chaplin
+- Hamish Blake — Hamish
+- Kevin Hart
+- Jerry Seinfeld — Seinfeld
+- Adam Sandler — Sandler
+- Celeste Barber
+- Ricky Gervais — Gervais
+- Eddie Murphy
+
+### Tier 2: common (70)
+
+- Steve Martin
+- Will Ferrell — Will Ferrel
+- Mel Brooks
+- Billy Connolly — The Big Yin
+- John Cleese — Cleese
+- Michael McIntyre
+- Peter Kay
+- Eddie Izzard
+- Lee Evans
+- Jimmy Carr
+- Tim Minchin — Minchin
+- Hannah Gadsby
+- Wil Anderson
+- Carl Barron
+- Dave Hughes — Hughesy
+- Shaun Micallef — Micallef
+- Paul Hogan — Hoges
+- Barry Humphries — Dame Edna | Dame Edna Everage | Sir Les Patterson
+- Magda Szubanski — Magda | Sharon Strzelecki
+- Jane Turner
+- Gina Riley
+- Chris Lilley
+- Ronny Chieng
+- Nazeem Hussain
+- Judith Lucy
+- Denise Scott
+- Kitty Flanagan
+- Tom Gleeson — Gleeso
+- Adam Hills
+- Jimmy Rees
+- Rove McManus — Rove
+- Andy Lee
+- Lano and Woodley — Colin Lane | Frank Woodley
+- Roy and HG — Rampaging Roy Slaven | HG Nelson
+- The Chaser — Chas Licciardello | Craig Reucassel | Julian Morrow | Andrew Hansen | Chris Taylor
+- Joan Rivers
+- Lucille Ball
+- Ellen DeGeneres — Ellen
+- Tina Fey
+- Amy Poehler
+- Melissa McCarthy
+- Amy Schumer
+- Ali Wong
+- Sarah Silverman
+- Whoopi Goldberg
+- Dave Chappelle — Chappelle
+- Chris Rock
+- Richard Pryor
+- George Carlin — Carlin
+- Bob Hope
+- Groucho Marx — The Marx Brothers
+- Laurel and Hardy — Stan Laurel | Oliver Hardy
+- Buster Keaton — Keaton
+- Abbott and Costello
+- The Three Stooges
+- Monty Python — Monty Python's Flying Circus
+- Michael Palin
+- Eric Idle
+- Terry Jones
+- Graham Chapman
+- Terry Gilliam
+- Steve Coogan — Alan Partridge
+- Sacha Baron Cohen — Borat | Ali G
+- Matt Lucas
+- David Walliams
+- Sarah Millican
+- Miranda Hart
+- Jennifer Saunders
+- Dawn French
+- French and Saunders
+
+### Tier 3: known to fans (227)
+
+- Victoria Wood
+- Lenny Henry
+- Benny Hill
+- Tommy Cooper
+- Morecambe and Wise — Eric Morecambe | Ernie Wise
+- The Two Ronnies — Ronnie Barker | Ronnie Corbett
+- Spike Milligan
+- Peter Sellers
+- Dudley Moore
+- Peter Cook
+- Frankie Boyle
+- Kevin Bridges
+- Romesh Ranganathan
+- Jack Whitehall
+- James Acaster
+- Greg Davies
+- Alex Horne
+- Bill Bailey
+- Ross Noble
+- Dylan Moran
+- Dara Ó Briain
+- Ed Byrne
+- Tommy Tiernan
+- Graham Norton
+- Stephen Fry
+- Hugh Laurie
+- David Mitchell
+- Robert Webb
+- Lee Mack
+- Rob Brydon
+- Jo Brand
+- Joe Lycett
+- Russell Howard
+- John Oliver
+- Trevor Noah
+- Stephen Colbert
+- Jon Stewart
+- Jimmy Fallon
+- Jimmy Kimmel
+- Conan O'Brien — Conan
+- David Letterman
+- Jay Leno
+- Johnny Carson
+- Steve Carell
+- Seth Rogen
+- Jonah Hill
+- Chris Farley
+- John Belushi
+- Dan Aykroyd
+- Bill Murray
+- Chevy Chase
+- Gilda Radner
+- Mike Myers
+- Dana Carvey
+- Andy Samberg
+- Kristen Wiig
+- Maya Rudolph
+- Kate McKinnon
+- Pete Davidson
+- John Mulaney
+- Bo Burnham
+- Hasan Minhaj
+- Jim Gaffigan
+- Brian Regan
+- Bill Burr
+- Gabriel Iglesias — Fluffy
+- Jeff Foxworthy
+- Larry the Cable Guy
+- Ray Romano
+- Tim Allen
+- Jerry Lewis
+- Dean Martin
+- Danny Kaye
+- Jack Benny
+- George Burns
+- Gracie Allen
+- Phyllis Diller
+- Carol Burnett
+- Lily Tomlin
+- Gilbert Gottfried
+- Rodney Dangerfield
+- Don Rickles
+- Steven Wright
+- Mitch Hedberg
+- Norm Macdonald
+- Andy Kaufman
+- Jim Jefferies
+- Rhys Darby
+- Flight of the Conchords — Jemaine Clement | Bret McKenzie
+- Taika Waititi
+- Graham Kennedy
+- Paul Fenech
+- Austen Tayshus
+- Rod Quantock
+- Steve Vizard
+- Glynn Nicholas
+- Jean Kittson
+- Mary Coustas — Effie
+- Nick Giannopoulos
+- George Kapiniaris
+- Elliot Goblet
+- Anh Do
+- Hung Le
+- Merrick Watts
+- Tommy Little
+- Joel Creasey
+- Josh Thomas
+- Ray O'Leary
+- Sam Simmons
+- Sam Campbell
+- Becky Lucas
+- Urzila Carlson
+- Fiona O'Loughlin
+- Akmal Saleh
+- Arj Barker
+- Peter Helliar
+- Charlie Pickering
+- Mick Molloy
+- Tony Martin
+- Santo Cilauro
+- Tom Gleisner
+- Rob Sitch
+- Jane Kennedy
+- Glenn Robbins
+- Bob Franklin
+- Lehmo — Anthony Lehmann
+- Dave O'Neil
+- Greg Fleet
+- Corinne Grant
+- Mikey Robins
+- Julia Morris
+- Heath Franklin — Chopper
+- Matt Okine
+- Aaron Chen
+- Zoë Coombs Marr
+- Luke McGregor
+- Rhys Nicholson
+- Nath Valvo
+- Alan Brough
+- Kevin Kropinyeri
+- Steph Tisdell
+- Andrew Denton
+- Garry McDonald — Norman Gunston
+- Max Gillies
+- Wendy Harmer
+- Mark Mitchell — Con the Fruiterer
+- Norman Wisdom
+- Les Dawson
+- Ken Dodd
+- Frankie Howerd
+- Kenneth Williams
+- Sid James
+- Max Wall
+- Arthur Askey
+- Tony Hancock
+- Harry Hill
+- Vic Reeves — Bob Mortimer | Reeves and Mortimer | Vic and Bob
+- Paul Merton
+- Jack Dee
+- Sean Lock
+- Stewart Lee
+- Richard Herring
+- Mark Watson
+- Josh Widdicombe
+- Rob Beckett
+- Micky Flanagan
+- Sara Pascoe
+- Katherine Ryan
+- Aisling Bea
+- Nish Kumar
+- Ed Gamble
+- Mo Gilligan
+- Bridget Christie
+- Joe Pasquale
+- Tim Vine
+- Milton Jones
+- Harry Enfield
+- Paul Whitehouse
+- Catherine Tate
+- Jasper Carrott
+- Billy Crystal
+- Martin Short
+- John Candy
+- Eugene Levy
+- Catherine O'Hara
+- Dan Levy
+- Phil Hartman
+- Jack Black
+- Ben Stiller
+- Zach Galifianakis
+- Aziz Ansari
+- Hannibal Buress
+- Wanda Sykes
+- Margaret Cho
+- Tig Notaro
+- Maria Bamford
+- Nate Bargatze
+- Taylor Tomlinson
+- Matt Rife
+- Iliza Shlesinger
+- Patton Oswalt
+- Marc Maron
+- Paul Reiser
+- Ron White
+- Bob Newhart
+- Lenny Bruce
+- Mort Sahl
+- Moms Mabley
+- Redd Foxx
+- Flip Wilson
+- Sid Caesar
+- Milton Berle
+- Red Skelton
+- Harold Lloyd
+- W. C. Fields
+- Mae West
+- Jacques Tati
+- Louis de Funès
+- Fernandel
+- Totò
+- Roberto Benigni
+- Cantinflas
+- Chespirito
+- Rowan and Martin
+- Key and Peele — Keegan-Michael Key | Jordan Peele
+- Nick Kroll
+- John Bishop
+
+### Tier 6: rare jackpots (2)
+
+- Joseph Grimaldi
+- Dan Leno
+
+## Refused on purpose (1)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Comedian | Comic | Clown | Comedy | Stand-up | Jester — "Which comedian? The deep wants a name."

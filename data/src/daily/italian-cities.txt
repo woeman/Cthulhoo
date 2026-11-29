@@ -1,0 +1,166 @@
+id: italian-cities
+text: Name a city or town in Italy.
+category: geography
+flavor: Bells, piazzas and canals that sink a little more each year. The lagoon is patient.
+rules: Any city or town in Italy, Sicily or Sardinia, by its Italian or English name.
+---
+1 Rome | Roma
+1 Venice | Venezia
+1 Milan | Milano
+1 Florence | Firenze
+1 Naples | Napoli
+1 Pisa
+1 Turin | Torino
+1 Verona
+2 Bologna | Bolonia
+2 Genoa | Genova
+2 Palermo
+2 Siena | Sienna
+2 Sorrento
+2 Pompeii | Pompei
+2 Amalfi
+2 Positano
+2 Capri
+2 Bari
+2 Catania
+2 Messina
+2 Syracuse | Siracusa
+2 Taormina
+2 Parma
+2 Modena
+2 Padua | Padova
+2 Bergamo
+2 Brescia
+2 Como
+2 Assisi
+2 Perugia
+2 Lucca
+2 San Gimignano
+2 Cagliari
+2 Trieste
+2 Ravenna
+2 Rimini
+2 Reggio Calabria | Reggio
+2 Salerno
+2 Portofino
+2~ Cinque Terre :: Five cliffside villages, not one town. The deep lets all five in.
+3 Matera
+3 Lecce
+3 Brindisi
+3 Taranto
+3 Foggia
+3 Alberobello
+3 Polignano a Mare
+3 Agrigento
+3 Trapani
+3 Marsala
+3 Cefalù | Cefalu
+3 Ragusa
+3 Noto
+3 Modica
+3 Corleone
+3 Sassari
+3 Olbia
+3 Alghero
+3 Ferrara
+3 Mantua | Mantova
+3 Cremona
+3 Pavia
+3 Vicenza
+3 Treviso
+3 Udine
+3 Trento
+3 Bolzano
+3 Cortina d'Ampezzo | Cortina | Cortina dAmpezzo
+3 Aosta
+3 Asti
+3 Alba
+3 Cuneo
+3 Sanremo | San Remo
+3 La Spezia
+3 Livorno | Leghorn
+3 Arezzo
+3 Cortona
+3 Montepulciano
+3 Montalcino
+3 Orvieto
+3 Spoleto
+3 Urbino
+3 Ancona
+3 Pescara
+3 L'Aquila | LAquila | Aquila
+3 Benevento
+3 Caserta
+3 Ercolano | Herculaneum
+3 Ostia
+3 Tivoli
+3 Frascati
+3 Anzio
+3 Monte Cassino | Cassino
+3 Reggio Emilia
+3 Piacenza
+3 Faenza
+3 Murano
+3 Burano
+3 Lido | Venice Lido
+3 Bellagio
+3 Varese
+3 Monza
+3 Imola
+3 Maranello
+3 Carrara
+3 Viareggio
+3 Vinci
+3 Ravello
+3 Stresa
+3 Sirmione
+4 Novara
+4 Vercelli
+4 Biella
+4 Lodi
+4 Lecco
+4 Sondrio
+4 Belluno
+4 Rovigo
+4 Pordenone
+4 Gorizia
+4 Rovereto
+4 Merano
+4 Bressanone | Brixen
+4 Savona
+4 Imperia
+4 Massa
+4 Pistoia
+4 Prato
+4 Grosseto
+4 Volterra
+4 Terni
+4 Gubbio
+4 Pesaro
+4 Macerata
+4 Ascoli Piceno
+4 Teramo
+4 Chieti
+4 Campobasso
+4 Isernia
+4 Avellino
+4 Potenza
+4 Cosenza
+4 Catanzaro
+4 Crotone
+4 Tropea
+4 Enna
+4 Caltanissetta
+4 Nuoro
+4 Oristano
+4 Latina
+4 Viterbo
+4 Rieti
+4 Gaeta
+4 Amatrice
+4 Norcia
+6 Craco :: A hilltop town in Basilicata abandoned after landslides in the 1960s. Its empty medieval streets have been used as a film set many times.
+6 Civita di Bagnoregio :: A village on a crumbling clay hill near Viterbo, reached only by a long footbridge and nicknamed the dying town.
+x City | Town | Italy | Tuscany | Sicily | Sardinia | Lombardy | Sicilia :: That is a region. Which city or town?
+x Vatican City | Vatican | San Marino | Monaco | Malta :: A tiny country of its own, not an Italian town.
+x Dubrovnik | Split | Nice :: Once linked to Italian states, but not in Italy today.

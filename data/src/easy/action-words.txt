@@ -1,0 +1,121 @@
+id: action-words
+text: Name an action word, a verb like run or jump.
+category: language
+flavor: Down here every verb gets slower the deeper you go. Name one from up in the light.
+rules: Any doing word, an action you can do, in its plain form (run, not running) or any common form.
+---
+1 Run | Running | Ran | Runs | Runing
+1 Jump | Jumping | Jumped | Jumps
+1 Walk | Walking | Walked | Walks
+1 Swim | Swimming | Swam | Swims | Swiming
+1 Skip | Skipping | Skipped | Skips | Skiping
+1 Hop | Hopping | Hopped | Hops
+1 Dance | Dancing | Danced | Dances | Danse
+1 Eat | Eating | Ate | Eats
+1 Sleep | Sleeping | Slept | Sleeps
+1 Climb | Climbing | Climbed | Climbs | Clime
+1 Kick | Kicking | Kicked | Kicks
+1 Throw | Throwing | Threw | Throws | Thrown
+1 Catch | Catching | Caught | Catches
+1 Sing | Singing | Sang | Sings
+2 Clap | Clapping | Clapped | Claps
+2 Crawl | Crawling | Crawled | Crawls
+2 Fly | Flying | Flew | Flies
+2 Read | Reading | Reads
+2 Write | Writing | Wrote | Writes | Written
+2 Draw | Drawing | Drew | Draws
+2 Paint | Painting | Painted | Paints
+2 Play | Playing | Played | Plays
+2 Laugh | Laughing | Laughed | Laughs | Larf
+2 Cry | Crying | Cried | Cries
+2 Smile | Smiling | Smiled | Smiles
+2 Talk | Talking | Talked | Talks
+2 Shout | Shouting | Shouted | Shouts | Yell | Yelling | Yelled | Scream | Screaming | Screamed
+2 Whisper | Whispering | Whispered
+2 Drink | Drinking | Drank | Drinks
+2 Cook | Cooking | Cooked | Cooks
+2 Bake | Baking | Baked | Bakes
+2 Sit | Sitting | Sat | Sits
+2 Stand | Standing | Stood | Stands
+2 Push | Pushing | Pushed | Pushes
+2 Pull | Pulling | Pulled | Pulls
+2 Lift | Lifting | Lifted | Lifts
+2 Carry | Carrying | Carried | Carries
+2 Hit | Hitting | Hits
+2 Bounce | Bouncing | Bounced | Bounces
+2 Roll | Rolling | Rolled | Rolls
+2 Spin | Spinning | Spun | Spins
+2 Twirl | Twirling | Twirled
+2 Slide | Sliding | Slid | Slides
+2 Skate | Skating | Skated
+2 Ride | Riding | Rode | Rides | Ridden
+2 Drive | Driving | Drove | Drives | Driven
+2 Hide | Hiding | Hid | Hides | Hidden
+2 Seek | Seeking | Sought | Search | Searching | Look | Looking | Looked | Find | Finding | Found
+2 Chase | Chasing | Chased
+2 Tag | Tagging | Tagged | Tip
+2 Hug | Hugging | Hugged | Hugs | Cuddle | Cuddling | Cuddled
+2 Kiss | Kissing | Kissed
+2 Wave | Waving | Waved | Waves
+2 Point | Pointing | Pointed
+2 Touch | Touching | Touched
+2 Grab | Grabbing | Grabbed | Hold | Holding | Held
+2 Open | Opening | Opened | Close | Closing | Closed | Shut
+2 Wash | Washing | Washed | Clean | Cleaning | Cleaned | Scrub | Scrubbing
+2 Brush | Brushing | Brushed
+2 Cut | Cutting | Chop | Chopping | Chopped
+2 Build | Building | Built
+2 Make | Making | Made
+2 Dig | Digging | Dug
+2 Plant | Planting | Planted | Grow | Growing | Grew
+2 Think | Thinking | Thought
+2 Learn | Learning | Learnt | Learned | Study | Studying | Studied
+2 Listen | Listening | Listened | Hear | Hearing | Heard
+2 See | Seeing | Saw | Watch | Watching | Watched
+2 Smell | Smelling | Smelled | Smelt | Sniff | Sniffing
+2 Taste | Tasting | Tasted | Lick | Licking | Licked
+2 Bite | Biting | Bit | Chew | Chewing | Chewed
+2 Blink | Blinking | Wink | Winking
+2 Sneeze | Sneezing | Sneezed | Cough | Coughing | Coughed | Yawn | Yawning | Yawned
+2 Breathe | Breathing | Breathed | Breath
+2 Stretch | Stretching | Stretched | Bend | Bending | Bent
+2 Kneel | Kneeling | Knelt | Squat | Squatting | Crouch | Crouching
+2 Tiptoe | Tip-toe | Tiptoeing | Sneak | Sneaking | Snuck | Creep | Creeping | Crept
+2 Gallop | Galloping | Galloped | March | Marching | Marched | Jog | Jogging | Jogged | Sprint | Sprinting | Sprinted
+2 Leap | Leaping | Leapt | Leaped | Bound | Bounding | Spring | Springing | Sprang
+2 Shake | Shaking | Shook | Wiggle | Wiggling | Wriggle | Wriggling | Jiggle | Wobble
+2 Stomp | Stomping | Stamp | Stamping | Tap | Tapping | Clap hands
+2 Fall | Falling | Fell | Trip | Tripping | Tripped | Slip | Slipping | Slipped
+2 Dive | Diving | Dived | Dove | Splash | Splashing | Float | Floating | Paddle | Paddling
+2 Sail | Sailing | Row | Rowing | Surf | Surfing
+2 Shop | Shopping | Buy | Buying | Bought | Pay | Paying | Paid
+2 Give | Giving | Gave | Take | Taking | Took | Share | Sharing | Shared
+2 Help | Helping | Helped
+2 Tidy | Tidying | Sweep | Sweeping | Mop | Mopping | Vacuum | Vacuuming
+2 Type | Typing | Click | Clicking | Text | Texting | Call | Calling
+2 Count | Counting | Spell | Spelling | Add | Adding | Subtract
+2 Knock | Knocking | Ring | Ringing
+2 Fetch | Fetching | Bring | Bringing | Brought
+2 Wait | Waiting | Stop | Stopping | Go | Going | Went
+2 Come | Coming | Came | Leave | Leaving | Left
+2 Win | Winning | Won | Lose | Losing | Lost
+2 Score | Scoring | Shoot | Shooting | Shot | Pass | Passing | Tackle | Tackling | Dribble | Dribbling | Bowl | Bowling | Bat | Batting
+2 Wear | Wearing | Wore | Dress | Dressing | Tie | Tying | Zip | Zipping | Button
+2 Pour | Pouring | Stir | Stirring | Mix | Mixing | Fry | Frying | Boil | Boiling | Toast
+2 Swing | Swinging | Swung | Rock | Rocking | Balance | Balancing
+2 Juggle | Juggling | Cartwheel | Cartwheels | Somersault | Handstand | Flip | Flipping | Tumble | Tumbling
+2 Hum | Humming | Whistle | Whistling | Drum | Drumming | Strum
+2 Love | Like | Hate | Want | Need | Wish | Hope
+2 Dream | Dreaming | Dreamt | Dreamed | Wake | Waking | Woke | Rest | Resting | Nap | Napping
+3+ Saunter | Stroll / Strolling | Amble | Meander | Trudge | Plod | Stride | Stagger | Lurch | Shuffle | Hobble | Waddle | Strut | Prance | Scamper | Scurry | Dash | Dart | Bolt | Zoom | Hurtle
+3+ Slither | Wade | Glide | Soar | Swoop | Hover | Flutter | Drift | Plunge | Sink | Bob
+3+ Clamber | Scramble | Vault | Hurdle | Pounce | Lunge | Dodge | Duck | Swerve
+3+ Mumble | Mutter | Murmur | Giggle | Chuckle | Snort | Sob | Wail | Howl | Groan | Grumble | Sigh
+3+ Gobble | Nibble | Munch | Slurp | Gulp | Sip | Swallow | Devour | Graze | Feast
+3+ Scribble | Doodle | Sketch | Trace | Colour / Color | Glue | Fold | Snip | Tear / Rip | Crumple | Scrunch
+3+ Whittle | Knit | Sew | Weave | Hammer | Drill | Sand | Polish | Carve
+3+ Squeeze | Squash | Squish | Pinch | Poke | Prod | Tickle | Pat | Stroke | Rub | Scratch
+3+ Hurl | Fling | Toss | Lob | Chuck | Pelt
+3+ Ponder | Wonder | Imagine | Guess | Remember | Forget | Decide | Explore | Discover | Invent
+6 Galumph | Galumphing :: To bound along in a clumsy, heavy, happy way. Lewis Carroll made it up for his 1871 poem Jabberwocky, and it stuck.
+x Happy | Big | Red | Quickly | Slowly | Tall :: That is a describing word or a thing, not an action word.

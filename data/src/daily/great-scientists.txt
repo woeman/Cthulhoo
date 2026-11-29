@@ -1,0 +1,315 @@
+id: great-scientists
+text: Name a famous scientist.
+category: science
+flavor: A notebook, a lamp, an idea that changed how the world was seen. The deep has its own laws, unrecorded.
+rules: Any real scientist from any field and era, by name or a well-known nickname.
+---
+1 Albert Einstein | Einstein | Albert Einstien | Einstien
+1 Isaac Newton | Newton | Sir Isaac Newton
+1 Charles Darwin | Darwin
+1 Marie Curie | Curie | Madame Curie | Marie Skłodowska-Curie | Marie Sklodowska Curie
+1 Galileo | Galileo Galilei | Gallileo
+1 Stephen Hawking | Hawking | Steven Hawking
+1 Nikola Tesla | Tesla
+1 Thomas Edison | Edison
+1 Louis Pasteur | Pasteur
+1 Alexander Fleming | Fleming
+2 Nicolaus Copernicus | Copernicus
+2 Johannes Kepler | Kepler
+2 Aristotle
+2 Archimedes
+2 Pythagoras
+2 Leonardo da Vinci | Da Vinci | Leonardo
+2 Michael Faraday | Faraday
+2 James Clerk Maxwell | Maxwell
+2 Gregor Mendel | Mendel
+2 Dmitri Mendeleev | Mendeleev | Mendeleyev
+2 Ernest Rutherford | Rutherford
+2 Niels Bohr | Bohr
+2 Max Planck | Planck
+2 Richard Feynman | Feynman
+2 Robert Oppenheimer | Oppenheimer | J. Robert Oppenheimer
+2 Enrico Fermi | Fermi
+2 Werner Heisenberg | Heisenberg
+2 Erwin Schrödinger | Schrodinger | Schroedinger | Erwin Schrodinger
+3 Paul Dirac | Dirac
+2 Alan Turing | Turing
+2 Rosalind Franklin
+2 James Watson | Watson
+2 Francis Crick | Crick
+2 Jane Goodall | Goodall
+2 David Attenborough | Attenborough
+2 Carl Sagan | Sagan
+3 Neil deGrasse Tyson | Neil deGrasse Tyson | deGrasse Tyson
+3 Bill Nye | Bill Nye the Science Guy
+3 Brian Cox
+2 Karl Kruszelnicki | Dr Karl
+2 Edwin Hubble | Hubble
+3 Robert Hooke | Hooke
+3 Robert Boyle | Boyle
+3 Antoine Lavoisier | Lavoisier
+3 John Dalton | Dalton
+3 Amedeo Avogadro | Avogadro
+3 Alessandro Volta | Volta
+3 André-Marie Ampère | Ampere | Andre-Marie Ampere
+3 Georg Ohm | Ohm
+3 James Watt | Watt
+2 Benjamin Franklin | Franklin | Ben Franklin
+2 Alfred Nobel | Nobel
+2 Edward Jenner | Jenner
+3 Joseph Lister | Lister
+2 Florence Nightingale | Nightingale
+2 Howard Florey | Florey
+2 Ada Lovelace | Lovelace
+2 Charles Babbage | Babbage
+3 Hippocrates
+2 Sigmund Freud | Freud
+3 Ivan Pavlov | Pavlov
+2 Alexander Graham Bell | Graham Bell
+3 Guglielmo Marconi | Marconi
+2 Wright brothers | Orville Wright | Wilbur Wright
+2 Tim Berners-Lee | Berners-Lee
+3 Jonas Salk | Salk
+3 Rachel Carson | Carson
+3 Fiona Wood
+3 Elizabeth Blackburn
+2 Fred Hollows
+3+ Barry Marshall | Robin Warren
+3 Ian Frazer
+3 Frank Fenner
+3 Euclid
+3 Ptolemy
+3 Eratosthenes
+3 Democritus
+3 Thales
+3 Hipparchus
+3 Galen
+3 Avicenna | Ibn Sina
+3 Alhazen | Ibn al-Haytham
+3 Al-Khwarizmi | Khwarizmi
+3 Al-Biruni
+3 Jabir ibn Hayyan | Geber
+3 Zhang Heng
+3 Shen Kuo
+3 Aryabhata
+3 Brahmagupta
+3 Tycho Brahe | Tycho | Brahe
+3 William Harvey
+3 Andreas Vesalius | Vesalius
+3 Paracelsus
+3 Francis Bacon
+3 René Descartes | Rene Descartes | Descartes
+3 Blaise Pascal | Pascal
+3 Christiaan Huygens | Huygens
+3 Antonie van Leeuwenhoek | Leeuwenhoek | Van Leeuwenhoek
+3 Gottfried Leibniz | Leibniz
+3 Carl Linnaeus | Linnaeus
+3 Edmond Halley | Halley | Edmund Halley
+3 Henry Cavendish | Cavendish
+3 Joseph Priestley | Priestley
+3 Daniel Bernoulli | Bernoulli
+3 Leonhard Euler | Euler
+3 Carl Friedrich Gauss | Gauss
+3 Pierre-Simon Laplace | Laplace
+3 Joseph Fourier | Fourier
+3 Humphry Davy | Davy
+3 Jöns Jacob Berzelius | Berzelius
+3 Hans Christian Ørsted | Oersted | Orsted
+3 James Prescott Joule | Joule
+3 Lord Kelvin | Kelvin | William Thomson
+3 Rudolf Clausius | Clausius
+3 Ludwig Boltzmann | Boltzmann
+3 Hermann von Helmholtz | Helmholtz
+3 Heinrich Hertz | Hertz
+3 Wilhelm Röntgen | Roentgen | Rontgen | Wilhelm Roentgen
+3 Henri Becquerel | Becquerel
+3 Pierre Curie
+3 Irène Joliot-Curie | Irene Joliot-Curie
+3 J. J. Thomson | JJ Thomson
+3 James Chadwick | Chadwick
+3 Lise Meitner | Meitner
+3 Otto Hahn | Hahn
+3 Wolfgang Pauli | Pauli
+3 Louis de Broglie | de Broglie
+3 Max Born | Born
+3 Satyendra Nath Bose | Bose
+3 C. V. Raman | CV Raman | Raman
+3 Subrahmanyan Chandrasekhar | Chandrasekhar
+3 Srinivasa Ramanujan | Ramanujan
+3 Emmy Noether | Noether
+3 Peter Higgs | Higgs
+3 Murray Gell-Mann | Gell-Mann
+3 Edward Teller | Teller
+3 John von Neumann | von Neumann
+3 Linus Pauling | Pauling
+3 Dorothy Hodgkin | Hodgkin
+3 Barbara McClintock | McClintock
+3 Chien-Shiung Wu | Madame Wu
+3 Katherine Johnson
+3 Grace Hopper
+3 Hedy Lamarr | Lamarr
+3 Mary Anning | Anning
+3 Caroline Herschel
+3 William Herschel | Herschel
+3 Henrietta Leavitt | Leavitt
+3 Cecilia Payne-Gaposchkin | Cecilia Payne
+3 Vera Rubin
+3 Jocelyn Bell Burnell | Jocelyn Bell
+3 Lynn Margulis
+3 Alfred Russel Wallace | Wallace
+3 Jean-Baptiste Lamarck | Lamarck
+3 Georges Cuvier | Cuvier
+3 Charles Lyell | Lyell
+3 James Hutton | Hutton
+3 Alfred Wegener | Wegener
+3 Alexander von Humboldt | Humboldt
+3 Joseph Banks | Banks | Sir Joseph Banks
+3 Thomas Huxley | Huxley
+3 Richard Dawkins | Dawkins
+3 E. O. Wilson | EO Wilson
+3 Dian Fossey | Fossey
+3 Birutė Galdikas | Birute Galdikas
+3 Robert Koch | Koch
+3 Paul Ehrlich | Ehrlich
+3 Ignaz Semmelweis | Semmelweis
+3 Santiago Ramón y Cajal | Ramon y Cajal | Cajal
+3 Camillo Golgi | Golgi
+3 Frederick Banting | Banting
+3 Albert Sabin | Sabin
+3 Robert Edwards
+3 Kary Mullis | Mullis
+3 Craig Venter | Venter
+3 Jennifer Doudna | Doudna
+3 Emmanuelle Charpentier | Charpentier
+3 Katalin Karikó | Katalin Kariko | Kariko
+3 Tu Youyou
+3 Fritz Haber | Haber
+3 Gertrude Elion | Elion
+3 Wernher von Braun | von Braun
+3 Robert Goddard | Goddard
+3 Konstantin Tsiolkovsky | Tsiolkovsky
+3 Sergei Korolev | Korolev
+3 Andrei Sakharov | Sakharov
+3 Lev Landau | Landau
+3 Pyotr Kapitsa | Kapitsa
+3 Mikhail Lomonosov | Lomonosov
+3 Hideki Yukawa | Yukawa
+3 Shinya Yamanaka | Yamanaka
+3 Abdus Salam | Salam
+3 Homi Bhabha | Bhabha
+3 Jagadish Chandra Bose | J. C. Bose | JC Bose
+3 A. P. J. Abdul Kalam | Abdul Kalam | APJ Abdul Kalam
+3 George Washington Carver | Carver
+3 Charles Drew
+3 Percy Julian
+3 Mae Jemison
+3 Claude Shannon | Shannon
+3 Kip Thorne | Thorne
+3 Roger Penrose | Penrose
+3 Jim Al-Khalili | Al-Khalili
+3 Michio Kaku | Kaku
+3 Lawrence Krauss
+3 Mark Oliphant | Oliphant
+3 William Lawrence Bragg | Lawrence Bragg
+3 William Henry Bragg | Bragg
+3 Macfarlane Burnet | Burnet
+3 John Eccles | Eccles
+3 Brian Schmidt
+3 Ruby Payne-Scott
+3 John Tebbutt
+3 David Unaipon | Unaipon
+3 Graeme Clark
+3 Tim Flannery | Flannery
+3 Suzanne Cory
+3 Michelle Simmons
+4 Ibn Rushd | Averroes
+4 Hypatia
+4 Hero of Alexandria | Heron
+4 Anaximander
+4 Empedocles
+4 Theophrastus
+4 Pliny the Elder
+4 Roger Bacon
+4 Hildegard of Bingen
+4 Robert Grosseteste
+4 Nicole Oresme
+4 Ulugh Beg
+4 Gerolamo Cardano | Cardano
+4 Evangelista Torricelli | Torricelli
+4 Marcello Malpighi | Malpighi
+4 Jan Swammerdam
+4 Maria Sibylla Merian | Merian
+4 Émilie du Châtelet | Emilie du Chatelet
+4 Laura Bassi
+4 Luigi Galvani | Galvani
+4 Lazzaro Spallanzani
+4 Carl Wilhelm Scheele | Scheele
+4 Joseph Black
+4 Mary Somerville
+4 Sophie Germain
+4 Augustin-Jean Fresnel | Fresnel
+4 Thomas Young
+4 Sadi Carnot | Carnot
+4 Christian Doppler | Doppler
+4 Justus von Liebig | Liebig
+4 Friedrich Wöhler | Wohler
+4 August Kekulé | Kekule
+4 Robert Bunsen | Bunsen
+4 Gustav Kirchhoff | Kirchhoff
+4 Josiah Willard Gibbs | Willard Gibbs
+4 Albert Michelson | Michelson
+4 Edward Morley
+4 Pieter Zeeman | Zeeman
+4 Hendrik Lorentz | Lorentz
+4 Heike Kamerlingh Onnes | Kamerlingh Onnes
+4 Svante Arrhenius | Arrhenius
+4 Marie-Anne Lavoisier
+4 Nettie Stevens
+4 Alice Ball
+4 Inge Lehmann
+4 Marie Tharp | Tharp
+4+ Mary Leakey | Louis Leakey / Leakey | Richard Leakey
+4 Raymond Dart | Dart
+4 Rita Levi-Montalcini
+4 Gerty Cori
+4 Tikvah Alper
+4+ Ernest Walton / Walton | John Cockcroft / Cockcroft
+4 Fred Hoyle | Hoyle
+4 Georges Lemaître | Georges Lemaitre | Lemaitre
+4 Alexander Friedmann
+4 Karl Schwarzschild | Schwarzschild
+4 Arthur Eddington | Eddington
+4 Fritz Zwicky | Zwicky
+4 George Gamow | Gamow
+4 Hans Bethe | Bethe
+4 Leo Szilard | Szilard
+4 Eugene Wigner | Wigner
+4 Freeman Dyson | Dyson
+4 Chen Ning Yang | C. N. Yang
+4 Tsung-Dao Lee | T. D. Lee
+4 Nevill Mott
+4 Ernst Mayr
+4 Theodosius Dobzhansky
+4 Sewall Wright
+4 Ronald Fisher | R. A. Fisher
+4 J. B. S. Haldane | JBS Haldane | Haldane
+4 Konrad Lorenz | Lorenz
+4 Niko Tinbergen | Tinbergen
+4 Karl von Frisch | von Frisch
+4 Thomas Hunt Morgan
+4 Oswald Avery
+4 Frederick Sanger | Sanger
+4 Har Gobind Khorana | Khorana
+4 Rosalyn Yalow
+4 Françoise Barré-Sinoussi | Barre-Sinoussi
+4 Luc Montagnier | Montagnier
+4 Peter Doherty | Doherty
+4 Nancy Millis
+4 Isobel Bennett
+4 Gustav Nossal | Nossal
+4 John Cade
+6 Ibn al-Nafis :: A 13th-century Arab physician in Cairo who first described how blood passes through the lungs, nearly 400 years before William Harvey's work.
+6 Lawrence Hargrave | Hargrave :: An Australian who built box kites in the 1890s and once lifted himself off the ground with four of them. He shared his work freely, refusing patents.
+x Scientist | Science | Physicist | Chemist | Biologist | Doctor | Professor | Lab coat :: Which scientist? The deep wants a name.
+x Doc Brown | Emmett Brown | Victor Frankenstein | Frankenstein | Dr Jekyll | Rick Sanchez | Dexter | Sheldon Cooper | Bruce Banner | Professor Frink :: A scientist from fiction. Which real one?
+x Steve Jobs | Bill Gates | Elon Musk | Mark Zuckerberg :: A tech businessman, not a scientist.

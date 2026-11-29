@@ -1,0 +1,185 @@
+id: computer-parts
+text: Name a part of a computer.
+category: science
+flavor: Fans whirring, lights blinking, a warm hum in the dark. Something in the machine is thinking.
+rules: Any hardware part inside a computer or plugged into one, by its name, abbreviation or brand-free everyday term.
+---
+1 Keyboard | Key board | Keybaord
+1 Mouse | Computer mouse
+1 Monitor | Screen | Display | Computer screen
+1 CPU | Processor | Central processing unit | Microprocessor | Chip
+1 RAM | Memory | Random access memory | Ram stick | Memory stick
+1 Hard drive | Hard disk | HDD | Hard disk drive | Hard disc
+1 Motherboard | Mainboard | Mobo | Logic board | System board
+1 Graphics card | GPU | Video card | Graphics processing unit | Graphics processor
+1 Power supply | PSU | Power supply unit
+1 Fan | Cooling fan | Case fan | CPU fan
+2 SSD | Solid state drive | Solid-state drive | NVMe | M.2 drive
+2 Case | Tower | Computer case | Chassis
+2 Heat sink | Heatsink
+2 Speakers | Speaker
+2 Webcam | Camera | Web cam
+2 Microphone | Mic
+2 Headphones | Headset
+2 Printer
+2 Scanner
+2 USB port | USB | USB stick | Flash drive | Thumb drive | Pen drive
+2 CD drive | DVD drive | Optical drive | CD-ROM | Disc drive | Blu-ray drive
+2 Floppy disk | Floppy drive | Floppy | Diskette
+2 Trackpad | Touchpad | Track pad
+2 Touchscreen | Touch screen
+2 Battery | Laptop battery
+2 Charger | Power cable | Power cord | Adapter | Power adapter
+2 Cable | Cables | Wires
+2 Network card | NIC | Ethernet card | Network adapter
+2 Wi-Fi card | WiFi card | Wireless card | WiFi adapter | Wi-Fi | WiFi
+2 Ethernet port | Ethernet | LAN port | RJ45
+2 HDMI | HDMI port | HDMI cable
+2 Sound card | Audio card
+2 BIOS | UEFI | Firmware
+2 CMOS battery | CMOS | Coin cell
+2 Thermal paste | Thermal compound | Thermal grease
+2 Liquid cooling | Water cooling | AIO | Radiator | Water block
+2 Cooler | CPU cooler
+2 Router
+2 Modem
+2 Joystick
+2 Game controller | Controller | Gamepad
+2 Stylus | Pen
+2 Drawing tablet | Graphics tablet
+2 External hard drive | External drive | Portable drive
+2 Cache | CPU cache | L1 cache | L2 cache | L3 cache
+2 Register | Registers
+2 Transistor | Transistors
+2 Microchip | Integrated circuit | IC | Silicon chip
+2 Circuit board | PCB | Printed circuit board
+2 Expansion card | Expansion slot | PCIe slot | PCI slot | PCIe | PCI Express
+2 Power button | On switch | Reset button
+2 Hinge
+2 Bezel
+2 Keycap | Keycaps | Key | Keys
+2 Space bar | Spacebar
+2 Enter key | Return key
+2 Scroll wheel
+2 Mouse pad | Mousepad
+3 ALU | Arithmetic logic unit
+3 Control unit
+3 Clock | System clock | Crystal oscillator
+3 Core | CPU core | Cores
+3 Socket | CPU socket | LGA | PGA
+3 Chipset | Northbridge | Southbridge | Platform controller hub
+3 Bus | System bus | Front-side bus | Data bus | Address bus
+3 VRAM | Video memory | GDDR
+3 DIMM | SO-DIMM | SODIMM | DIMM slot | RAM slot | Memory slot
+3 DDR | DDR4 | DDR5 | DDR3 | SDRAM | DRAM
+3 ROM | Read-only memory | EEPROM | Flash memory | NAND
+3 SATA | SATA cable | SATA port | IDE | PATA | Ribbon cable
+3 Molex | Molex connector
+3 VRM | Voltage regulator
+3 Capacitor | Capacitors
+3 Resistor | Resistors
+3 Diode | Diodes | LED | LEDs
+3 Jumper | Jumpers
+3 Header | Front panel header | Pin header
+3 I/O shield | IO shield | Back plate | Backplate
+3 Standoffs | Motherboard standoffs
+3 Drive bay | Drive cage
+3 Dust filter
+3 Riser cable | Riser
+3 Thunderbolt | Thunderbolt port
+3 USB-C | USB C | Type-C
+3 DisplayPort | Display Port
+3 VGA | VGA port
+3 DVI
+3 Serial port | COM port | RS-232
+3 Parallel port | LPT
+3 PS/2 port | PS2 port
+3 Headphone jack | Audio jack | 3.5mm jack | Line in | Line out
+3 SD card | SD card reader | Card reader | MicroSD
+3 KVM switch | KVM
+3 Docking station | Dock | Hub | USB hub
+3 UPS | Uninterruptible power supply
+3 Surge protector | Power board | Power strip
+3 Bluetooth | Bluetooth adapter
+3 Antenna | Wi-Fi antenna
+3 Trackball
+3 Pointing stick | TrackPoint
+3 Numpad | Number pad | Numeric keypad
+3 Function keys | F keys | Fn key
+3 Escape key | Esc
+3 Shift key | Shift
+3 Control key | Ctrl
+3 Alt key | Alt
+3 Tab key | Tab
+3 Caps Lock | Caps lock key
+3 Backspace | Delete key | Delete
+3 Arrow keys | Cursor keys
+3 Windows key | Command key | Cmd
+3 Mechanical switches | Key switches | Cherry MX
+3 Left click | Right click | Mouse button | Mouse buttons
+3 Optical sensor | Mouse sensor | Mouse ball
+3 Screen panel | LCD | LED panel | OLED | IPS panel | CRT | Cathode ray tube
+3 Backlight
+3 Pixel | Pixels
+3 Digitizer
+3 Inverter
+3 Fingerprint reader | Fingerprint sensor
+3 Accelerometer | Gyroscope
+3 TPM | Trusted Platform Module
+3 NPU | Neural processing unit | AI accelerator
+3 APU
+3 FPGA
+3 SoC | System on a chip
+3 Coprocessor | Math coprocessor | FPU | Floating point unit
+3 Tape drive | Magnetic tape | Tape
+3 Zip drive
+3 Punch card | Punched card
+3 Vacuum tube | Valve
+3 Platter | Platters
+3 Read/write head | Read write head | Disk head
+3 Spindle | Spindle motor
+3 Actuator arm | Actuator
+3 Controller chip | Disk controller | Storage controller | RAID controller
+3 Server | Server rack | Rack
+3 NAS | Network attached storage
+3 Projector
+3 3D printer
+3 Plotter
+3 Barcode scanner
+3 Light pen
+3 VR headset | Virtual reality headset
+4 Memory controller | IMC
+4 MMU | Memory management unit
+4 Program counter | Instruction pointer
+4 Accumulator
+4 Instruction decoder | Decoder
+4 Branch predictor
+4 Pipeline | Instruction pipeline
+4 TLB | Translation lookaside buffer
+4 Die | CPU die | Chiplet
+4 IHS | Integrated heat spreader | Heat spreader
+4 Heat pipe | Heatpipe
+4 Thermal pad | Thermal pads
+4 Peltier | Thermoelectric cooler
+4 Fan controller | Fan hub
+4 RGB strip | LED strip | RGB
+4 Cable ties | Zip ties
+4 Modular cables | Cable extensions
+4 Super I/O | Super IO
+4 Embedded controller | EC
+4 Clock generator
+4 Core memory | Magnetic-core memory | Magnetic core memory
+4 Drum memory | Magnetic drum
+4 Delay line memory | Mercury delay line | Williams tube
+4 Relay | Relays
+4 Nixie tube
+4 Front panel | Blinkenlights | Toggle switches
+4 Teletype | Teleprinter | TTY
+4 Terminal | Dumb terminal | VT100
+4 Light gun
+4 Paper tape | Punched tape
+6 Selectron tube | Selectron :: An RCA memory tube of the 1940s planned for the IAS computer. It proved so hard to build that only one machine, the JOHNNIAC, used it.
+6 Turbo button :: A button on 1980s and 90s PCs that, despite the name, mostly slowed the machine down so old software would run at the right speed.
+x Computer | PC | Laptop | Desktop | Tablet | iPad | Mac | Chromebook :: That is the whole machine. Which part?
+x Windows | macOS | Linux | Operating system | Software | App | Program | Internet | Google | Browser :: Software, not hardware. Which part can you touch?
+x Cloud | Email | Password | Data :: Not a part of the computer. The deep wants hardware.

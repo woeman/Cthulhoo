@@ -1,0 +1,75 @@
+id: chip-flavours
+text: Name a flavour of potato chips (crisps).
+category: food
+flavor: The crinkle of a packet opening in the dark. Every flavour on the shelf, and one that tastes of brine.
+rules: Any flavour that packet potato chips or crisps have been sold in, in Australia or anywhere else.
+---
+1 Salt and vinegar | Salt & vinegar | Salt n vinegar | Salt 'n' vinegar | Vinegar | Salt and vinager | Sea salt and vinegar
+1 Chicken | Chicken chips | Roast chicken | Barbecue chicken | Chicken salt
+1 Plain | Original | Lightly salted | Salted | Ready salted | Sea salt | Salt | Natural
+1 Barbecue | BBQ | Bar-b-que | Barbeque | Smoky barbecue | Smokey BBQ | Barbecue flavour
+1 Sour cream and chives | Sour cream & chives | Sour cream and chive
+1 Sour cream and onion | Sour cream & onion | Cream and onion
+1 Cheese and onion | Cheese & onion | Cheese n onion
+1 Salt and pepper | Salt & pepper | Sea salt and pepper | Sea salt and cracked pepper | Cracked pepper | Sea salt and black pepper
+1 Cheese | Cheddar | Cheesy | Cheddar cheese | Tasty cheese
+1 Honey soy chicken | Honey soy | Honey soy chicken flavour
+2 Sweet chilli | Sweet chili | Thai sweet chilli | Sweet chilli and sour cream | Thai sweet chilli and sour cream
+2 Chilli | Chili | Hot chilli | Spicy | Hot and spicy
+2 Sea salt and balsamic vinegar | Balsamic | Balsamic vinegar | Sea salt and balsamic
+2 Prawn cocktail | Prawn | Shrimp cocktail
+2 Smoky bacon | Bacon | Smokey bacon
+2 Roast beef and mustard | Beef and mustard
+2 Beef | Roast beef
+2 Beef and onion
+2 Pickled onion
+2 Worcestershire sauce | Worcester sauce | Worcestershire
+2 Tomato sauce | Ketchup | Tomato | Tomato ketchup | Ketchup chips
+2 Sour cream | Sour cream and herbs
+2 Jalapeño | Jalapeno | Jalapeño cheddar | Jalapeno cheddar
+2 Lime and black pepper | Lime and pepper | Lime and cracked pepper
+2 Chilli and lime | Lime and chilli | Chili lime | Chilli lime
+2 Garlic | Roasted garlic
+2 Gravy | Roast gravy
+2 Steak and onion
+2 Lamb and mint
+2 Pizza
+2 Cheeseburger | Burger
+2 Truffle | Truffle and sea salt | Black truffle
+2 Sea salt and rosemary | Rosemary
+2 Sriracha
+2 Peri peri | Piri piri | Peri-peri
+2 Buffalo wings | Buffalo | Hot wings
+2 Ranch
+2 Dill pickle | Pickle | Dill
+2 Honey mustard | Mustard
+2 Wasabi
+2 Seaweed | Nori
+2 Tom yum | Tom yam
+2 Vegemite
+2 Paprika
+2 All dressed
+2 Magic masala | Masala
+2 Marmite
+2 Malt vinegar | Sea salt and malt vinegar
+3 Habanero
+3 Chipotle
+3 Lime | Zesty lime
+3 Haggis and black pepper | Haggis
+3 Pigs in blankets
+3 Brussels sprouts | Brussels sprout | Sprouts
+3 Builder's breakfast | Builders breakfast
+3 Cheese and Branston pickle | Branston pickle | Cheese and pickle
+3 Chicken tikka masala | Tikka masala
+3 Cappuccino
+3 Cucumber
+3 Old Bay | Crab spice | Crab
+3 Salted egg | Salted egg yolk
+3 Biscuits and gravy
+3 Honey butter
+3 Mentaiko | Cod roe
+3 Consommé | Consomme
+3 Poutine
+6 Cajun squirrel :: A flavour put forward by the public in a 2008 Walkers competition in Britain. The chips contained no squirrel.
+x Chips | Crisps | Potato | Flavour | Flavours :: Which flavour? The deep wants a taste.
+x Smith's | Smiths | Doritos | Pringles | Kettle | Red Rock Deli | Thins | Lay's | Lays | Walkers | Burger Rings | Twisties :: A brand, not a flavour. Which flavour?

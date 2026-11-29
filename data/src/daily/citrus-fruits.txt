@@ -1,0 +1,159 @@
+id: citrus-fruits
+text: Name a citrus fruit.
+category: food
+flavor: Sharp, bright and sour, the cure for scurvy on a long voyage. Some sailors never got one.
+rules: Any citrus fruit or citrus variety, including hybrids, native Australian citrus and named varieties of orange, lemon and mandarin.
+---
+1 Orange | Oranges | Navel orange | Navel | Navels | Valencia orange | Valencia
+1 Lemon | Lemons
+1 Lime | Limes | Tahitian lime | Persian lime
+1 Mandarin | Mandarins | Mandarine | Manderin | Mandrin
+1 Grapefruit | Grapefruits | Pink grapefruit | Ruby grapefruit | Ruby red grapefruit
+1 Tangerine | Tangerines
+1 Clementine | Clementines
+1 Kumquat | Cumquat | Kumquats | Cumquats
+1 Blood orange | Blood oranges | Moro | Tarocco | Sanguinello
+2 Finger lime | Finger limes | Caviar lime | Citrus caviar
+2 Pomelo | Pummelo | Pomello | Shaddock | Pomelos
+2 Yuzu
+2 Key lime | Mexican lime | West Indian lime | Key limes
+2 Kaffir lime | Makrut lime | Makrut | Lime leaves | Limau purut
+2 Meyer lemon | Meyer lemons
+2 Bergamot | Bergamot orange
+2 Citron | Etrog | Cedrat
+2 Buddha's hand | Buddhas hand | Fingered citron | Buddha hand
+2 Satsuma | Satsuma mandarin | Satsumas
+2 Tangelo | Tangelos | Minneola | Minneola tangelo | Honeybell
+2 Ugli fruit | Ugli | Uniq fruit | Jamaican tangelo
+2 Seville orange | Bitter orange | Sour orange | Marmalade orange
+2 Cara cara | Cara cara orange | Cara cara navel
+2 Imperial mandarin | Imperial
+2 Murcott | Honey murcott | Murcott mandarin
+2 Afourer | Afourer mandarin | Nadorcott
+2 Sumo | Sumo citrus | Dekopon | Shiranui | Hallabong
+2 Calamansi | Calamondin | Kalamansi | Philippine lime
+2 Desert lime | Australian desert lime
+2 Lemonade | Lemonade fruit | Lemonade lemon
+2 Rangpur | Rangpur lime | Mandarin lime
+2 Limequat
+2 Orangequat
+2 Mandarinquat
+2 Sweet lime | Sweet lemon | Mosambi | Limetta
+2 Eureka lemon | Eureka
+2 Lisbon lemon | Lisbon
+2 Ponderosa lemon
+2 Sudachi
+2 Kabosu
+2 Jabara
+2 Iyokan
+2 Hassaku
+2 Amanatsu | Natsumikan
+3 Ponkan
+3 Kinnow
+3 Oroblanco | Sweetie | Sweetie grapefruit
+3 Hamlin | Hamlin orange
+3 Jaffa orange | Jaffa | Shamouti
+3 Pineapple orange
+3 Lane Late | Lane Late navel
+3 Washington navel
+3 Ellendale | Ellendale mandarin
+3 Emperor mandarin | Emperor
+3 Daisy mandarin
+3 Fremont mandarin
+3 Mandora | Mandora mandarin
+3 Tango mandarin
+3 Pixie mandarin
+3 Fairchild mandarin
+3 Ortanique
+3 Temple orange | Temple
+3 Star Ruby | Star Ruby grapefruit
+3 Marsh grapefruit | Marsh
+3 Rio Red | Rio Red grapefruit
+3 Thompson pink
+3 Chinotto | Myrtle-leaved orange
+3 Australian round lime | Round lime
+3 Sunrise lime
+3 Blood lime
+3 Rough lemon | Bush lemon
+3 Volkamer lemon | Volkameriana
+3 Trifoliate orange | Poncirus | Hardy orange | Japanese bitter orange
+3 Citrange
+3 Citrumelo
+3 Kumquat Nagami | Nagami
+3 Marumi kumquat | Marumi
+3 Meiwa kumquat | Meiwa
+3 Palestine sweet lime
+3 Bearss lime
+4 Mountain citron
+4 Ichang papeda | Ichang lemon
+4 Papeda
+4 Khasi papeda
+4 Yuko
+4 Hyuganatsu
+4 Kiyomi
+4 Setoka
+4 Harumi
+4 Shikuwasa | Shiikuwasa | Hirami lemon
+4 Tachibana orange | Tachibana
+4 Kishu mandarin | Kishu
+4 Cleopatra mandarin
+4 Sunki
+4 Corsican citron
+4 Diamante citron
+4 Florentine citron
+4 Femminello lemon | Femminello
+4 Verna lemon | Verna
+4 Primofiori
+4 Sorrento lemon | Amalfi lemon | Sfusato
+4 Interdonato lemon
+4 Villafranca lemon
+4 Genoa lemon
+4 Pink lemonade lemon | Variegated pink lemon | Pink variegated Eureka
+4 Bonnie Brae navel
+4 Navelina
+4 Powell navel
+4 Chislett navel
+4 Leng navel
+4 Atwood navel
+4 Salustiana
+4 Delta Valencia
+4 Midknight Valencia
+4 Pera orange
+4 Gold Nugget mandarin
+4 Kara mandarin
+4 Dancy tangerine
+4 Sunburst tangerine
+4 Honey tangerine
+4 Encore mandarin
+4 Wilking mandarin
+4 Clemenule | Nules clementine
+4 Fina clementine
+4 Marisol clementine
+4 Hernandina clementine
+4 Owari satsuma | Owari
+4 Okitsu satsuma
+4 Miho satsuma
+4 Page orange
+4 Nova mandarin
+4 Orlando tangelo
+4 Seminole tangelo
+4 Wekiwa | Lavender gem
+4 Kusaie lime
+4 Kumquat Fukushu | Fukushu
+4 Hong Kong kumquat
+4 Limequat Eustis | Eustis limequat
+4 Lakeland limequat
+4 Tavares limequat
+4 Citrangequat
+4 Sinton citrangequat
+4 Yuzuquat
+4 Procimequat
+4 Microcitrus
+4 Mount White lime
+4 Russell River lime
+4 Brown River finger lime
+4 New Guinea wild lime
+6 Faustrime :: A rare hybrid that crosses an Australian finger lime with a kumquat and a calamondin.
+x Citrus | Fruit | Citrus fruit :: Which citrus fruit? The deep wants a kind.
+x Lemon myrtle | Lemongrass | Lemon balm | Lemon verbena :: A lemony herb, not a citrus fruit. Which citrus?
+x Passionfruit | Passion fruit | Kiwi | Kiwifruit | Pineapple | Mango | Gooseberry :: A tangy fruit, but not a citrus. Which citrus?

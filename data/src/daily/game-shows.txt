@@ -1,0 +1,96 @@
+id: game-shows
+text: Name a TV game show or quiz show.
+category: culture
+flavor: A spinning wheel, a buzzer and a host with perfect teeth. The deep's own quiz has a much longer final round.
+rules: Any television game show, quiz show or panel game, by its title.
+---
+1 Who Wants to Be a Millionaire? | Who Wants to Be a Millionaire | Millionaire | Who Wants To Be A Millionaire
+1 Wheel of Fortune
+1+ Family Feud | Family Fortunes
+1 Jeopardy! | Jeopardy
+1 The Price Is Right | Price is Right | The Price is Right
+1 Deal or No Deal
+2~ Hey Hey It's Saturday :: A variety show with Red Faces and more. The deep counts it.
+2 Sale of the Century
+2 The Chase | The Chase Australia
+2 Hard Quiz
+2 Millionaire Hot Seat | Hot Seat
+2 Pointless
+2 Countdown
+2 Letters and Numbers
+2 Mastermind
+2 University Challenge
+2 The Weakest Link | Weakest Link | You are the weakest link
+2 Blockbusters
+2 Catchphrase
+2 The Crystal Maze | Crystal Maze
+2 Fort Boyard
+2 Gladiators
+2 Minute to Win It
+2 Wipeout
+2 Takeshi's Castle
+2 Ninja Warrior | Australian Ninja Warrior | American Ninja Warrior | Sasuke
+2 The Cube
+2 Tipping Point
+2 Eggheads
+2 Only Connect
+2 QI
+2 Taskmaster
+2 Spicks and Specks
+2 Talkin' 'Bout Your Generation | Talkin Bout Your Generation
+2 Have You Been Paying Attention? | Have You Been Paying Attention | HYBPA
+2 Thank God You're Here
+3 Celebrity Name Game | Name Game
+3 1 vs 100 | One vs One Hundred
+3 Are You Smarter Than a 5th Grader? | Are You Smarter Than a Fifth Grader
+3+ The Million Pound Drop | The Million Dollar Drop / Million Dollar Drop
+3+ Hollywood Squares | Celebrity Squares
+3 The Newlywed Game
+3+ The Dating Game | Perfect Match | Blind Date
+3 Supermarket Sweep
+3~ Big Brother :: A reality show more than a game show, but someone wins. The deep allows it.
+3~ Survivor :: A reality contest with a prize. The deep allows it.
+3 Temptation
+3 It's a Knockout | It's A Knockout
+3 Child's Play | Celebrity Child's Play
+3 The Krypton Factor
+3 Bullseye
+3+ Blankety Blanks / Blankety Blank | The Match Game / Match Game
+3 A Question of Sport
+3 Would I Lie to You? | Would I Lie to You
+3 8 Out of 10 Cats | 8 Out of 10 Cats Does Countdown
+3 Never Mind the Buzzcocks
+3 Have I Got News for You
+3 Mock the Week
+4 Whose Line Is It Anyway? | Whose Line Is It Anyway
+4~ The Masked Singer :: A singing contest rather than a quiz, but there are guesses. The deep counts it.
+4+ Shafted | Golden Balls | The Bank Job
+4 The Wall
+4+ Tenable | Impossible | The 1% Club / 1% Club
+4 Lingo
+4 Press Your Luck | Whammy
+4 Beat the Chasers
+4 Who Dares Wins
+4 Hole in the Wall
+4 Squid Game: The Challenge | Squid Game The Challenge
+3 The $64,000 Question | The 64000 Dollar Question | Sixty-Four Thousand Dollar Question | $64,000 Question
+3 Twenty-One | 21
+3 What's My Line? | What's My Line
+3 To Tell the Truth
+3 The Generation Game | Generation Game
+3 Bob's Full House
+3 3-2-1 | Three Two One | Dusty Bin
+3 Going for Gold
+3 Fifteen to One | 15 to 1
+3+ Strike It Lucky | Strike It Rich
+3 The Golden Shot
+3 Pick a Box | Bob and Dolly Dyer
+3 Man O Man
+3 The Mole
+3 Russian Roulette
+3+ Card Sharks | Play Your Cards Right
+3 Concentration
+3+ Password | Pyramid / The $10,000 Pyramid
+3 Win, Lose or Draw
+6 Information Please :: A 1938 American radio quiz where listeners sent questions to stump a panel of experts, and were paid if they won.
+x Game show | Quiz | Quiz show | TV show | Show | Host | Buzzer | Prize | Contestant :: Which show? The deep wants a title.
