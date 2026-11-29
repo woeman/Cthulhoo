@@ -5884,7 +5884,8 @@
         {"answer": "CU", "aliases": ["ZN", "PB", "SN", "HG", "MG", "CA", "KR", "AU"], "reason": "A chemical symbol, not a word."},
         {"answer": "LE", "aliases": ["IL", "DU", "TU", "JE", "NI", "SE", "SU"], "reason": "French, not English, so not allowed."},
         {"answer": "XO", "reason": "Hugs and kisses, but not a word Scrabble knows."},
-        {"answer": "I", "aliases": ["O"], "reason": "One letter. The question wants two."}
+        {"answer": "I", "aliases": ["O", "B", "C", "D", "E", "F", "G", "H", "J", "K", "L", "M", "N", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z"], "reason": "One letter. The question wants two."},
+        {"answer": "Hmm", "aliases": ["Mmm", "Shh", "Ssh", "Psst", "Brr", "Pfft", "Tsk", "Zzz", "Grr", "Uhh", "Umm", "Err", "Erm", "Oops", "Aha", "Ah ha", "Okay", "Okey", "Yeah", "Yep", "Nah", "Nay", "Yay", "Hey", "Hah", "Oh no", "Doh", "Ray", "Fah", "Soh", "Lah", "Sol", "Bye", "AAA"], "reason": "Over two letters. Many have a two-letter cousin that counts, like HM, OK or YA."}
       ]
     },
     {
