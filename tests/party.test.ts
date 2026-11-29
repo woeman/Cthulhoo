@@ -254,6 +254,60 @@ describe('what a device may send', () => {
   });
 });
 
+const whales: PromptDef = {
+  id: 'whales',
+  text: 'Name a whale.',
+  category: 'nature',
+  answers: [
+    { answer: 'Sperm Whale', aliases: ['Cachalot', 'Moby Dick'], tier: 1, lenient: [{ said: ['Moby Dick'], line: 'One whale in particular. The deep waves it through.' }] },
+    { answer: 'Narwhal', tier: 2, lenient: true },
+    { answer: 'Blue Whale', tier: 1 },
+  ],
+};
+const MOBY = { said: 'Moby Dick', line: 'One whale in particular. The deep waves it through.' };
+
+describe('a borderline answer in a séance', () => {
+  it('is sealed like any other, and said to be a stretch', () => {
+    expect(hear(whales, 'moby dik')).toEqual({ kind: 'sealed', answer: 'Sperm Whale', tier: 1, lenient: MOBY });
+    expect(hear(whales, 'narwhals')).toEqual({ kind: 'sealed', answer: 'Narwhal', tier: 2, lenient: { said: 'Narwhal' } });
+    expect(hear(whales, 'cachalot')).toEqual({ kind: 'sealed', answer: 'Sperm Whale', tier: 1 });
+    expect(hear(whales, 'Blue whale')).toEqual({ kind: 'sealed', answer: 'Blue Whale', tier: 1 });
+  });
+
+  it('keeps its mark when a medium’s questions are cleaned, and no mark the relay cannot read', () => {
+    const junk = [
+      { answer: 'Orca', tier: 1, lenient: 'yes' },
+      { answer: 'Beluga', tier: 2, lenient: [{ said: [] }, 7] },
+      { answer: 'Minke', tier: 3, lenient: [{ said: ['Minke'], line: 'x'.repeat(500), extra: 1 }] },
+    ];
+    const [p] = cleanPrompts([{ ...whales, answers: [...whales.answers, ...junk] }], 5);
+    expect(p.answers.map((a) => a.lenient)).toEqual([[{ said: ['Moby Dick'], line: MOBY.line }], [{}], undefined, undefined, undefined, [{ said: ['Minke'] }]]);
+    expect('lenient' in p.answers[2]).toBe(false);
+    expect(hear(p, 'Moby Dick')).toEqual({ kind: 'sealed', answer: 'Sperm Whale', tier: 1, lenient: MOBY });
+  });
+
+  it('is told to the sitter who gave it, and to nobody else', () => {
+    const r = room();
+    expect(begin(r, 'ada1', [whales], DEPTHS, 10_000).ok).toBe(true);
+    expect(speak(r, 'ada1', 'Moby Dick', 13_000)).toEqual({ ok: true, heard: { kind: 'sealed', answer: 'Sperm Whale', tier: 1, lenient: MOBY } });
+    expect(viewFor(r, 'ada1', 13_100).yours).toEqual({ input: 'Moby Dick', answer: 'Sperm Whale', tier: 1, lenient: MOBY });
+    for (const other of ['bram', 'cleo', 'tele']) {
+      const seen = JSON.stringify(viewFor(r, other, 13_100));
+      expect(seen).not.toContain('Moby');
+      expect(seen).not.toContain('lenient');
+    }
+    expect(speak(r, 'bram', 'cachalot', 14_000).ok).toBe(true);
+    expect(viewFor(r, 'bram', 14_100).yours).toEqual({ input: 'cachalot', answer: 'Sperm Whale', tier: 1 });
+    speak(r, 'cleo', 'narwhal', 15_000);
+    expect(r.phase).toBe('reveal');
+    // It counts in full: the same answer as Bram's, so the two share its depth, and Cleo's sinks alone.
+    expect(r.totals).toEqual({ ada1: 50, bram: 50, cleo: 380 });
+    // When the answers surface, nobody is shown whose answer the deep was lenient with.
+    expect(JSON.stringify(viewFor(r, 'bram', 15_100).results)).not.toContain('lenient');
+    expect(JSON.stringify(viewFor(r, 'tele', 15_100))).not.toContain('lenient');
+  });
+});
+
 function room(): Room {
   const r = newRoom('DAGON-7', 1000);
   join(r, 'ada1', 'Ada', false, 1000);

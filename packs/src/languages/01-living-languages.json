@@ -379,7 +379,16 @@
     "Moldovan",
     "Moldavian"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Moldovan",
+      "Moldavian"
+     ],
+     "line": "Moldova calls it its own. Linguists call it Romanian. The deep calls it counted."
+    }
+   ]
   },
   {
    "answer": "Bulgarian",
@@ -419,7 +428,16 @@
     "Yugoslav",
     "Yugoslavian"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Yugoslav",
+      "Yugoslavian"
+     ],
+     "line": "A country that no longer exists. Its language does, under several names. Counted."
+    }
+   ]
   },
   {
    "answer": "Slovak",
@@ -811,14 +829,30 @@
     "Myanmar",
     "Bamar"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Myanmar"
+     ],
+     "line": "That is the country. The deep counts the language spoken in it."
+    }
+   ]
   },
   {
    "answer": "Khmer",
    "aliases": [
     "Cambodian"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Cambodian"
+     ],
+     "line": "That is the person, or the country. The deep counts what they speak. Counted."
+    }
+   ]
   },
   {
    "answer": "Lao",
@@ -846,7 +880,15 @@
     "Bahasa Indonesia",
     "Bahasa"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Bahasa"
+     ],
+     "line": "Bahasa just means language. The deep has assumed you meant Indonesian. Counted."
+    }
+   ]
   },
   {
    "answer": "Malay",
@@ -979,7 +1021,16 @@
     "Pidgin",
     "Pidgin English"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Pidgin",
+      "Pidgin English"
+     ],
+     "line": "There are dozens of pidgins. The deep gave you the one from Papua New Guinea. Counted."
+    }
+   ]
   },
   {
    "answer": "Maya",
@@ -1008,7 +1059,15 @@
     "Sign language",
     "Signing"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Signing"
+     ],
+     "line": "There are hundreds of sign languages. The deep gave you the American one. Counted."
+    }
+   ]
   },
   {
    "answer": "Montenegrin",

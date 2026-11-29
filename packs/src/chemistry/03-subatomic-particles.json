@@ -66,7 +66,19 @@
     "X-rays"
    ],
    "tier": 1,
-   "lore": "Einstein won his Nobel Prize for showing that light comes in packets, the particles later named photons."
+   "lore": "Einstein won his Nobel Prize for showing that light comes in packets, the particles later named photons.",
+   "lenient": [
+    {
+     "said": [
+      "X-ray",
+      "X-rays",
+      "Gamma ray",
+      "Gamma rays",
+      "Gamma radiation"
+     ],
+     "line": "{said} is a kind of light, and light is photons. The deep counts the particle."
+    }
+   ]
   },
   {
    "answer": "Neutrino",
@@ -87,7 +99,15 @@
    ],
    "tier": 1,
    "openSecret": true,
-   "lore": "Predicted in 1964 and found at CERN in 2012. Peter Higgs disliked its nickname, the God particle."
+   "lore": "Predicted in 1964 and found at CERN in 2012. Peter Higgs disliked its nickname, the God particle.",
+   "lenient": [
+    {
+     "said": [
+      "God particle"
+     ],
+     "line": "A publisher's nickname that physicists hate. The deep counts the boson."
+    }
+   ]
   },
   {
    "answer": "Positron",

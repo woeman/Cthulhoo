@@ -218,6 +218,9 @@ export class HandoffScene extends Scene {
 }
 
 /** Sealed, or burnt out: hide the screen and hand it on. */
+/** What the deep says of a borderline answer when the screen is about to be passed on: nothing that names it. */
+export const LANTERN_WINK = 'The deep let that one through, and would like it known that it noticed.';
+
 export class LanternSealedScene extends Scene {
   readonly key: string;
 
@@ -228,6 +231,9 @@ export class LanternSealedScene extends Scene {
     const who = order[state.turn];
     const last = state.turn + 1 >= order.length;
     const titleId = uniq('sc-lsealed');
+    // A borderline answer the deep let through. The lantern is about to change hands, so the
+    // deep says only that it noticed: the remark that names the answer would give it away.
+    const wink = sealed && who && state.seals[who.id]?.lenient ? LANTERN_WINK : '';
     const pass = h('button', { class: 'btn primary', type: 'button' }, last ? 'Let the answers surface' : 'Pass the lantern on') as HTMLButtonElement;
     pass.addEventListener('click', () => {
       if (pass.disabled) return;
@@ -241,9 +247,10 @@ export class LanternSealedScene extends Scene {
       { class: `sc-scene sc-lantern-sealed${sealed ? '' : ' is-out'}`, 'aria-labelledby': titleId, style: sitterStyle(who?.mark ?? 0) },
       sealed ? h('span', { class: 'sc-sealed-hand is-large', html: handSvg() }) : h('span', { class: 'sc-spent', html: candleSvg() }),
       h('h2', { class: 'sc-title', id: titleId, tabindex: '-1' }, sealed ? 'Sealed.' : 'The candle went out.'),
+      wink ? h('p', { class: 'sc-lede sc-lantern-wink' }, wink) : null,
       h('p', { class: 'sc-lede' }, last ? 'Hide the screen, and gather round: the answers are ready to surface.' : 'Hide the screen and pass the lantern on.'),
       pass,
     );
-    this.env.announce(`${sealed ? 'Sealed.' : 'The candle went out.'} ${last ? 'Gather round: the answers are ready to surface.' : 'Hide the screen and pass the lantern on.'}`);
+    this.env.announce(`${sealed ? 'Sealed.' : 'The candle went out.'} ${wink ? `${wink} ` : ''}${last ? 'Gather round: the answers are ready to surface.' : 'Hide the screen and pass the lantern on.'}`);
   }
 }

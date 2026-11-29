@@ -6,7 +6,7 @@
 // hundred or more, and nobody but the host is ever sent the answers or the
 // whole roll. The relay hears every answer itself.
 
-import type { PromptDef } from '../game/types';
+import type { Leniency, PromptDef } from '../game/types';
 import type { CandlePrompt, Verdict } from './types';
 
 /** Divers one convocation holds. */
@@ -320,6 +320,6 @@ export type ClassServerMsg =
   /** Last diver standing: a turn has passed. Everyone is told at once. */
   | { t: 'turn'; last: ClassLastView; seats: number; here: number; answered: number; said: number; now: number }
   /** To a diver: the deep took the answer. `sealed` is everything of theirs sealed so far. */
-  | { t: 'heard'; input: string; answer: string; sealed: number }
+  | { t: 'heard'; input: string; answer: string; sealed: number; lenient?: Leniency }
   | { t: 'refused'; text: string; verdict: ClassVerdict; reason?: string }
   | { t: 'error'; code: ClassErrorCode; message: string };

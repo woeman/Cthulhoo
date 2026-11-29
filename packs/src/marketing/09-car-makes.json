@@ -116,7 +116,26 @@
     "Merc G-Wagon",
     "Merc Sprinter"
    ],
-   "tier": 1
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Merc A-Class",
+      "Merc C-Class",
+      "Merc E-Class",
+      "Merc S-Class",
+      "Merc G-Wagon",
+      "Merc Sprinter"
+     ],
+     "line": "{said} is a model, and models do not count. The make is right there in front of it, so it does."
+    },
+    {
+     "said": [
+      "AMG"
+     ],
+     "line": "AMG is the go-faster department, not a make of its own. The deep counts Mercedes."
+    }
+   ]
   },
   {
    "answer": "Volkswagen",
@@ -147,7 +166,24 @@
     "VW Jetta",
     "VW Transporter"
    ],
-   "tier": 1
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "VW Golf",
+      "VW Polo",
+      "VW Beetle",
+      "VW Kombi",
+      "VW Passat",
+      "VW Tiguan",
+      "VW Amarok",
+      "VW Touareg",
+      "VW Jetta",
+      "VW Transporter"
+     ],
+     "line": "{said} is a model, and models do not count. The make is right there in front of it, so it does."
+    }
+   ]
   },
   {
    "answer": "Honda",
@@ -269,7 +305,19 @@
     "Chevy Impala",
     "Chevy Bel Air"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Chevy Camaro",
+      "Chevy Corvette",
+      "Chevy Silverado",
+      "Chevy Impala",
+      "Chevy Bel Air"
+     ],
+     "line": "{said} is a model, and models do not count. The make is right there in front of it, so it does."
+    }
+   ]
   },
   {
    "answer": "Jaguar",
@@ -907,7 +955,16 @@
     "GWM Cannon",
     "GWM ute"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "GWM Cannon",
+      "GWM ute"
+     ],
+     "line": "{said} is a model, and models do not count. The make is right there in front of it, so it does."
+    }
+   ]
   },
   {
    "answer": "NIO",
@@ -1432,7 +1489,15 @@
     "Iso Isetta",
     "Iso Rivolta"
    ],
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "said": [
+      "Isetta"
+     ],
+     "line": "The Isetta is a model, the bubble car. Iso made it first, so the deep counts the make."
+    }
+   ]
   },
   {
    "answer": "Bizzarrini",
@@ -2008,7 +2073,15 @@
     "G-Wiz",
     "Reva G-Wiz"
    ],
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "said": [
+      "G-Wiz"
+     ],
+     "line": "The G-Wiz is a model. The maker was Reva, which the deep will accept on your behalf. Counted."
+    }
+   ]
   },
   {
    "answer": "Bajaj",

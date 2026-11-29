@@ -125,7 +125,7 @@ export function speakPass(s: PassState, prompt: PromptDef, text: string, now: nu
     const tries = (s.tries[who.id] ??= []);
     if (!tries.some((t) => t.toLowerCase() === said.toLowerCase())) tries.push(said);
   } else if (heard.kind === 'sealed') {
-    s.seals[who.id] = { sitter: who.id, input: said, answer: heard.answer, tier: heard.tier, at: now };
+    s.seals[who.id] = { sitter: who.id, input: said, answer: heard.answer, tier: heard.tier, at: now, ...(heard.lenient ? { lenient: heard.lenient } : {}) };
     s.phase = 'sealed';
   }
   return heard;

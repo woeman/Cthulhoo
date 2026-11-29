@@ -246,7 +246,7 @@ export class Classroom extends DurableObject<Env> {
         const seat = room.seats.find((s) => s.id === me);
         if (seat) this.touchSeat(seat);
         if (h.kind === 'refused') this.tell(ws, { t: 'refused', text: h.text, verdict: h.verdict, ...(h.reason ? { reason: h.reason } : {}) });
-        else this.tell(ws, { t: 'heard', input: h.input, answer: h.answer, sealed: h.sealed });
+        else this.tell(ws, { t: 'heard', input: h.input, answer: h.answer, sealed: h.sealed, ...(h.lenient ? { lenient: h.lenient } : {}) });
         // Last diver standing: the turn has passed, and everyone is told at once.
         if (res.turn) return this.turnPassed();
         if (h.kind === 'refused') return;

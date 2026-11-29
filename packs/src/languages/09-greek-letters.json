@@ -13,7 +13,16 @@
     "Alfer"
    ],
    "tier": 1,
-   "lore": "The first, paired with the last: 'I am the Alpha and the Omega,' says the Book of Revelation."
+   "lore": "The first, paired with the last: 'I am the Alpha and the Omega,' says the Book of Revelation.",
+   "lenient": [
+    {
+     "said": [
+      "Alpher",
+      "Alfer"
+     ],
+     "line": "{said}. That is how it sounds, not how it is spelt. The deep has an accent too. Counted."
+    }
+   ]
   },
   {
    "answer": "Beta",
@@ -23,7 +32,15 @@
     "Bayta",
     "Beeta"
    ],
-   "tier": 1
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Beater"
+     ],
+     "line": "{said}. That is how it sounds, not how it is spelt. The deep has an accent too. Counted."
+    }
+   ]
   },
   {
    "answer": "Gamma",
@@ -41,7 +58,15 @@
     "Delter"
    ],
    "tier": 1,
-   "lore": "Its triangle gave its name to river deltas, starting with the Nile's."
+   "lore": "Its triangle gave its name to river deltas, starting with the Nile's.",
+   "lenient": [
+    {
+     "said": [
+      "Delter"
+     ],
+     "line": "{said}. That is how it sounds, not how it is spelt. The deep has an accent too. Counted."
+    }
+   ]
   },
   {
    "answer": "Omega",
@@ -49,7 +74,15 @@
     "Omeger"
    ],
    "tier": 1,
-   "lore": "Means 'great O'. Its little sister is Omicron."
+   "lore": "Means 'great O'. Its little sister is Omicron.",
+   "lenient": [
+    {
+     "said": [
+      "Omeger"
+     ],
+     "line": "{said}. That is how it sounds, not how it is spelt. The deep has an accent too. Counted."
+    }
+   ]
   },
   {
    "answer": "Pi",
@@ -59,7 +92,16 @@
     "Py"
    ],
    "tier": 1,
-   "lore": "Its digits have been worked out into the hundreds of trillions, and they never fall into a pattern."
+   "lore": "Its digits have been worked out into the hundreds of trillions, and they never fall into a pattern.",
+   "lenient": [
+    {
+     "said": [
+      "Pie",
+      "Pye"
+     ],
+     "line": "Pi, spelt like a dessert. The deep enjoys a pun, on rare occasions. This is one. Counted."
+    }
+   ]
   },
   {
    "answer": "Sigma",
@@ -69,7 +111,15 @@
     "Sigmer"
    ],
    "tier": 2,
-   "lore": "It has two lower-case forms: one for the end of a word, and one for everywhere else."
+   "lore": "It has two lower-case forms: one for the end of a word, and one for everywhere else.",
+   "lenient": [
+    {
+     "said": [
+      "Sigmer"
+     ],
+     "line": "{said}. That is how it sounds, not how it is spelt. The deep has an accent too. Counted."
+    }
+   ]
   },
   {
    "answer": "Theta",
@@ -80,7 +130,15 @@
     "Theeta"
    ],
    "tier": 2,
-   "lore": "The Greeks marked the names of the dead with it, for thanatos, death."
+   "lore": "The Greeks marked the names of the dead with it, for thanatos, death.",
+   "lenient": [
+    {
+     "said": [
+      "Theter"
+     ],
+     "line": "{said}. That is how it sounds, not how it is spelt. The deep has an accent too. Counted."
+    }
+   ]
   },
   {
    "answer": "Lambda",
@@ -91,7 +149,16 @@
     "Lamder",
     "Lambder"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Lamder",
+      "Lambder"
+     ],
+     "line": "{said}. That is how it sounds, not how it is spelt. The deep has an accent too. Counted."
+    }
+   ]
   },
   {
    "answer": "Epsilon",
@@ -105,7 +172,15 @@
     "Zayta",
     "Zeeta"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Zeter"
+     ],
+     "line": "{said}. That is how it sounds, not how it is spelt. The deep has an accent too. Counted."
+    }
+   ]
   },
   {
    "answer": "Kappa",
@@ -126,7 +201,17 @@
     "Phy",
     "Fee"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Fee",
+      "Fie",
+      "Fi"
+     ],
+     "line": "Phi, as spelt by a giant up a beanstalk. Counted, fee fi fo fum."
+    }
+   ]
   },
   {
    "answer": "Psi",
@@ -138,7 +223,15 @@
     "Psai",
     "Sigh"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Sigh"
+     ],
+     "line": "Psi, spelt as a sigh. The deep sighs back. Counted."
+    }
+   ]
   },
   {
    "answer": "Mu",
@@ -151,7 +244,21 @@
     "Mue",
     "Miu"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Moo"
+     ],
+     "line": "Mu, as spelt by a cow. Counted."
+    },
+    {
+     "said": [
+      "Mew"
+     ],
+     "line": "Mu, as spelt by a cat. Counted."
+    }
+   ]
   },
   {
    "answer": "Chi",
@@ -165,7 +272,15 @@
     "Chy"
    ],
    "tier": 2,
-   "lore": "Its X shape is why Christmas can be written Xmas, from Christos."
+   "lore": "Its X shape is why Christmas can be written Xmas, from Christos.",
+   "lenient": [
+    {
+     "said": [
+      "Hi"
+     ],
+     "line": "Chi, spelt like a greeting. Hello to you too. Counted."
+    }
+   ]
   },
   {
    "answer": "Tau",
@@ -176,7 +291,16 @@
     "Tor",
     "Tao"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Tor",
+      "Tow"
+     ],
+     "line": "Tau, spelt by ear. Your ear was close enough. Counted."
+    }
+   ]
   },
   {
    "answer": "Rho",
@@ -186,7 +310,21 @@
     "Row",
     "Roh"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Row"
+     ],
+     "line": "Rho, spelt like what you do in a boat. Counted, only because the deep likes boats."
+    },
+    {
+     "said": [
+      "Roe"
+     ],
+     "line": "Rho, spelt like fish eggs. The deep is full of those. Counted."
+    }
+   ]
   },
   {
    "answer": "Iota",
@@ -220,7 +358,15 @@
     "Noo",
     "Niu"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "New"
+     ],
+     "line": "Nu, spelt as the opposite of old. Points for confidence. Counted."
+    }
+   ]
   },
   {
    "answer": "Xi",

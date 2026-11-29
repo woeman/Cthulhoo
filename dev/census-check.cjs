@@ -1,6 +1,7 @@
 // Seeds a preview's census with pretend divers, then plays it on two phones and a
 // desktop: the share on each reveal, the answers most given in the log, and the
-// Reliquary; the questions fetched a file at a time and kept for a log read with
+// Reliquary; a borderline answer taken with its wry remark, where the day's dive
+// has one; the questions fetched a file at a time and kept for a log read with
 // no line; then the topics and the music, a class held on the desk with the
 // phones in it (asked from a set the desk writes itself and from the daily deep,
 // then read back as the class's results and a spreadsheet of marks), and a
@@ -62,6 +63,23 @@ for (const f of files) {
 const answersFor = (text) => {
   const p = byText.get(flat(text));
   return p ? [...p.answers].sort((a, b) => a.tier - b.tier).map((a) => a.answer) : [];
+};
+/**
+ * A spelling of this question the bank marks as borderline ("lenient": true on an
+ * answer, or its groups of spellings), commonest answer first: what to type, and
+ * the answer it is taken as. Null when the question has none.
+ */
+const stretchFor = (text) => {
+  const p = byText.get(flat(text));
+  for (const a of p ? [...p.answers].sort((x, y) => x.tier - y.tier) : []) {
+    if (a.lenient === true) return { word: a.answer, answer: a.answer };
+    for (const g of Array.isArray(a.lenient) ? a.lenient : []) {
+      if (!g || typeof g !== 'object') continue;
+      const word = g.said === undefined ? a.answer : [].concat(g.said).find((w) => typeof w === 'string' && w.trim());
+      if (word) return { word, answer: a.answer };
+    }
+  }
+  return null;
 };
 
 // ------------------------------------------------------------ pretend divers
@@ -175,9 +193,11 @@ const divers = (text) => Number((/(?:today’s|first) ([\d,]+)/.exec(text)?.[1] 
 
 /**
  * One whole daily dive. `pick` chooses from the true answers, commonest first.
+ * With `stretch`, a question that has a spelling the bank marks as borderline is
+ * answered with that spelling, and the remark its reveal makes is read.
  * Returns what each reveal's census said.
  */
-async function dive(page, who, pick, shots) {
+async function dive(page, who, pick, shots, stretch = false) {
   await page.getByRole('button', { name: /Begin the descent/ }).first().click();
   const said = [];
   for (let q = 0; q < 7; q++) {
@@ -187,7 +207,8 @@ async function dive(page, who, pick, shots) {
     const text = await page.locator('.prompt-screen .question').innerText();
     const list = answersFor(text);
     if (!list.length) throw new Error(`no answers known for "${flat(text)}"`);
-    const word = pick(list, q);
+    const thin = stretch ? stretchFor(text) : null;
+    const word = thin ? thin.word : pick(list, q);
     await page.fill('input.answer', word);
     await page.press('input.answer', 'Enter');
     await page.waitForSelector('.reveal-screen', { timeout: 20000 });
@@ -196,7 +217,17 @@ async function dive(page, who, pick, shots) {
     // A headless browser drawing the sea in software is slow: give each read some time.
     const tier = flat(await page.locator('#reveal-title').first().textContent({ timeout: 10000 }).catch(() => ''));
     const census = flat(await page.locator('.reveal-screen .census').first().textContent({ timeout: 10000 }).catch(() => ''));
-    said.push({ question: flat(text), word, tier, census });
+    const entry = { question: flat(text), word, tier, census };
+    if (thin) {
+      entry.stretch = thin;
+      entry.taken = flat(await page.locator('.reveal-screen .echo').first().textContent({ timeout: 10000 }).catch(() => ''));
+      entry.lenient = flat(await page.locator('.reveal-screen .slip.lenient').first().textContent({ timeout: 3000 }).catch(() => ''));
+      if (shots || said.every((x) => !x.stretch)) {
+        await page.waitForTimeout(1400);
+        await shot(page, `${who}-lenient-${q + 1}`);
+      }
+    }
+    said.push(entry);
     if (shots && (q === 0 || /^(Unspeakable|Forbidden)$/.test(tier))) {
       await page.waitForTimeout(1400);
       await shot(page, `${who}-reveal-${q + 1}`);
@@ -343,16 +374,26 @@ async function reliquary(page, who) {
     const bram = await device(browser, 'Bram');
     const b = await bram.open(`${BASE}?scale=1`);
     await b.waitForSelector('.title-screen', { timeout: 45000 });
-    const bSaid = await dive(b, 'bram', (list) => list[0], false);
+    // Where a question has a spelling the bank marks as borderline, Bram gives that one.
+    const bSaid = await dive(b, 'bram', (list) => list[0], false, true);
     const before = divers(a[0].census);
     const after = divers(bSaid[0].census);
     if (a[0].question !== bSaid[0].question) info(`Midnight came between the two dives (Bram was asked “${bSaid[0].question}”), so their counts are not compared.`);
     else if (before && after === before + 1) pass(`Bram, diving after Wren, is counted as one more: ${before} divers, then ${after}.`);
     else fail(`Bram's count did not follow Wren's: "${a[0].census}", then "${bSaid[0].census}".`);
+    // ------------------------------------------------ borderline answers: taken in full, with a word on how lenient the deep is
+    const thin = bSaid.filter((x) => x.stretch);
+    if (!thin.length) info('No question of this dive has a spelling the bank marks as borderline, so the lenient remark was not seen here.');
+    else {
+      const told = (x) => `“${x.word}” for ${x.stretch.answer} (${x.tier}): "${x.lenient || 'no remark'}"`;
+      const bad = thin.filter((x) => !x.lenient || !x.taken.includes(x.stretch.answer) || !x.tier || /Out of air/.test(x.tier));
+      if (!bad.length) pass(`A borderline answer is taken in full and told how lenient the deep is being: ${thin.map(told).join('; ')}`);
+      else fail(`A borderline answer was not taken with its remark: ${bad.map((x) => `${told(x)}, shown as ${x.taken || 'nothing'}`).join('; ')}`);
+    }
     const log2 = await readLog(b, 'bram');
     if (!log2.shared) fail('Bram’s log showed no shares.');
     const r2 = await reliquary(b, 'bram');
-    info(`Bram gave only commonplace answers, so the Reliquary says: "${r2.note}" (${r2.relics.length} kept).`);
+    info(`After Bram's dive the Reliquary says: "${r2.note}" (${r2.relics.length} kept).`);
 
     // ------------------------------------------------ the desktop, opening the log Wren left
     const desk = await device(browser, 'Desk', { desktop: true });
@@ -469,12 +510,29 @@ async function reliquary(page, who) {
           await bram.page.waitForFunction((w) => (document.querySelector('.cv-ask .feedback')?.textContent ?? '').includes(w), OWN.wrong, { timeout: 20000 });
           told = flat(await bram.page.textContent('.cv-ask .feedback'));
         }
-        await give(ada, answers[0]);
+        // After the first question, where the bank marks a spelling of this one as borderline, Ada gives that:
+        // her own phone is told how lenient the deep is being, and the desk, in front of the class, is not.
+        const thin = first || mine ? null : stretchFor(q);
+        await give(ada, thin ? thin.word : answers[0]);
+        let stretch = null;
+        /** Whether the desk, the screen the whole class sees, shows Ada's remark. */
+        const onDesk = async () => !!stretch.lenient && flat(await d.locator('body').innerText()).includes(stretch.lenient);
+        if (thin) {
+          await ada.page.waitForSelector('.cv-ask .sc-sealed', { timeout: 20000 });
+          stretch = {
+            ...thin,
+            sealed: flat(await ada.page.textContent('.cv-ask .sc-sealed-line')),
+            lenient: flat(await ada.page.locator('.cv-ask .sc-sealed-lenient').first().textContent({ timeout: 3000 }).catch(() => '')),
+          };
+          await shot(ada.page, 'class-diver-lenient');
+          stretch.desk = await onDesk();
+        }
         await give(bram, answers[answers.length - 1]);
         // Everyone has answered, so the question closes by itself.
         await d.waitForSelector('.cv-host-reveal', { timeout: 45000 });
         for (const dev of [ada, bram]) await dev.page.waitForSelector('.cv-reveal', { timeout: 20000 });
-        return { q, mine, told, answers };
+        if (stretch && !stretch.desk) stretch.desk = await onDesk();
+        return { q, mine, told, answers, stretch };
       };
       const one = await round(true);
       await d.waitForTimeout(800);
@@ -495,6 +553,10 @@ async function reliquary(page, who) {
         asked.push(two);
         if (two.mine) fail(`The second question was the desk's own again ("${two.q}"), not one from the daily topic ticked beside it.`);
         else pass(`Asked from both in turn, the class's second question came from the daily deep: "${two.q}"`);
+        const st = two.stretch;
+        if (!st) info('The class was asked no question with a spelling the bank marks as borderline, so the lenient remark was not seen on a diver’s phone.');
+        else if (st.lenient && st.sealed.includes(st.answer) && !st.desk) pass(`In the class a borderline answer is sealed in full and only its giver is told: Ada gave “${st.word}”, her phone says "${st.sealed}" and "${st.lenient}", and the desk shows no such remark.`);
+        else fail(`In the class a borderline answer went wrong: Ada gave “${st.word}” for ${st.answer}; her phone says "${st.sealed}" and "${st.lenient || 'no remark'}"; the desk ${st.desk ? 'shows the remark to the whole class' : 'shows no remark'}.`);
       }
       // The host ends the class: it ends for the phones too, and the desk keeps what it came to.
       await d.click('.cv-end-btn');

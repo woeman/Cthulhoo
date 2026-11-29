@@ -43,7 +43,15 @@
     "American Revolution of 1776",
     "1776"
    ],
-   "tier": 1
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Revolutionary War"
+     ],
+     "line": "That is the war inside the revolution. The deep counts both."
+    }
+   ]
   },
   {
    "answer": "Industrial Revolution",

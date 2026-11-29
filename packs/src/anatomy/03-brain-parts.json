@@ -146,7 +146,15 @@
     "Third eye"
    ],
    "tier": 2,
-   "lore": "Named for its pine-cone shape. Descartes believed it was the principal seat of the soul."
+   "lore": "Named for its pine-cone shape. Descartes believed it was the principal seat of the soul.",
+   "lenient": [
+    {
+     "said": [
+      "Third eye"
+     ],
+     "line": "A mystic's name for it. It is a gland, and it sees nothing at all. Counted."
+    }
+   ]
   },
   {
    "answer": "Corpus callosum",
@@ -188,7 +196,16 @@
     "Left brain",
     "Right brain"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Left brain",
+      "Right brain"
+     ],
+     "line": "One half. The left-brain, right-brain personality idea is a myth. The deep counts the hemisphere."
+    }
+   ]
   },
   {
    "answer": "Midbrain",
@@ -369,7 +386,18 @@
     "Reward centre",
     "Reward center"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Pleasure centre",
+      "Pleasure center",
+      "Reward centre",
+      "Reward center"
+     ],
+     "line": "A pop-science nickname. The real thing is a good deal more complicated. Counted."
+    }
+   ]
   },
   {
    "answer": "Optic chiasm",

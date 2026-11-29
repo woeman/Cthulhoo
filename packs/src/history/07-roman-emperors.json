@@ -68,7 +68,21 @@
     "Gaius Caligula"
    ],
    "tier": 1,
-   "lore": "Said to have planned to make his horse a consul, though the tale may be slander."
+   "lore": "Said to have planned to make his horse a consul, though the tale may be slander.",
+   "lenient": [
+    {
+     "said": [
+      "Little Boots"
+     ],
+     "line": "His soldiers' nickname, from the tiny army boots he wore as a boy. He hated it. Counted."
+    },
+    {
+     "said": [
+      "Gaius"
+     ],
+     "line": "Half the men of Rome were called Gaius. The deep gave you Caligula. Counted."
+    }
+   ]
   },
   {
    "answer": "Marcus Aurelius",
@@ -85,7 +99,17 @@
     "The Philosopher"
    ],
    "tier": 1,
-   "lore": "A philosopher-emperor whose private notebook, the Meditations, is still a bestseller."
+   "lore": "A philosopher-emperor whose private notebook, the Meditations, is still a bestseller.",
+   "lenient": [
+    {
+     "said": [
+      "Philosopher king",
+      "Philosopher emperor",
+      "The Philosopher"
+     ],
+     "line": "{said} is an epithet, not a name. The deep knows which emperor earned it. Counted."
+    }
+   ]
   },
   {
    "answer": "Hadrian",
@@ -177,7 +201,15 @@
     "Emperor Marcus Ulpius Traianus",
     "Emperor Optimus Princeps"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Optimus Princeps"
+     ],
+     "line": "{said} is an epithet, not a name. The deep knows which emperor earned it. Counted."
+    }
+   ]
   },
   {
    "answer": "Vespasian",
@@ -334,7 +366,15 @@
     "Emperor Julian the Philosopher",
     "The Apostate"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "The Apostate"
+     ],
+     "line": "{said} is an epithet, not a name. The deep knows which emperor earned it. Counted."
+    }
+   ]
   },
   {
    "answer": "Galba",
@@ -429,7 +469,15 @@
     "Thrax",
     "The Thracian"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "The Thracian"
+     ],
+     "line": "{said} is an epithet, not a name. The deep knows which emperor earned it. Counted."
+    }
+   ]
   },
   {
    "answer": "Philip the Arab",
@@ -484,7 +532,15 @@
     "Restitutor Orbis",
     "Emperor Restitutor Orbis"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Restitutor Orbis"
+     ],
+     "line": "{said} is an epithet, not a name. The deep knows which emperor earned it. Counted."
+    }
+   ]
   },
   {
    "answer": "Probus",
@@ -638,7 +694,16 @@
     "Bulgar Slayer"
    ],
    "tier": 3,
-   "lore": "Called the Bulgar-Slayer. He ruled for almost 50 years, and never married."
+   "lore": "Called the Bulgar-Slayer. He ruled for almost 50 years, and never married.",
+   "lenient": [
+    {
+     "said": [
+      "Bulgar Slayer",
+      "Bulgaroktonos"
+     ],
+     "line": "{said} is an epithet, not a name. The deep knows which emperor earned it. Counted."
+    }
+   ]
   },
   {
    "answer": "Constantine XI",
@@ -674,7 +739,15 @@
     "Emperor Justinian the Slit-nosed"
    ],
    "tier": 3,
-   "lore": "Had his nose cut off when deposed, then came back and ruled again, some say with a golden one."
+   "lore": "Had his nose cut off when deposed, then came back and ruled again, some say with a golden one.",
+   "lenient": [
+    {
+     "said": [
+      "Rhinotmetos"
+     ],
+     "line": "It means slit-nosed, after what his enemies did. He came back and ruled again anyway. Counted."
+    }
+   ]
   },
   {
    "answer": "Irene",
@@ -959,7 +1032,16 @@
     "Emperor Macsen Wledig",
     "Emperor Macsen"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Macsen Wledig",
+      "Macsen"
+     ],
+     "line": "His name in Welsh legend, where he marries a woman from a dream. The deep counts the emperor."
+    }
+   ]
   },
   {
    "answer": "Eugenius",
@@ -1202,7 +1284,16 @@
     "Emperor Kopronymos",
     "Emperor Constantine Kopronymos"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Copronymus",
+      "Kopronymos"
+     ],
+     "line": "A rude nickname his enemies gave him. The deep will not translate it. Counted."
+    }
+   ]
   },
   {
    "answer": "Basil I",
@@ -1232,7 +1323,15 @@
     "Leo VI the Wise",
     "The Wise"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "The Wise"
+     ],
+     "line": "{said} is an epithet, not a name. The deep knows which emperor earned it. Counted."
+    }
+   ]
   },
   {
    "answer": "Nikephoros II Phokas",

@@ -4,11 +4,13 @@
 // puts out one of the side's lanterns, and the last side with one lit wins the
 // bout. Here are its two screens: the big one for the room, and a diver's phone.
 
+import { lenientRemark } from '../../game/lenient';
 import { filedUnder } from '../../game/packs';
 import { pickLine } from '../../game/theme';
 import type { ClassLastView, ClassView } from '../../party/class-types';
 import type { ClassHeard, ClassRefusal } from '../../party/class-link';
 import { h } from '../../ui/dom';
+import { lenientNode } from '../../ui/lenient';
 import { questionBlock } from '../seance/candle';
 import { sameWords } from '../seance/model';
 import { addTry, answerForm, CandleRow, type FormParts } from '../seance/parts';
@@ -317,8 +319,11 @@ export class DiverLastScene extends Scene {
     const fb = this.parts.feedback;
     fb.textContent = '';
     fb.append(h('span', { class: 'cv-took' }, 'Named: ', h('q', {}, hd.answer), sameWords(hd.input, hd.answer) ? '.' : `, from “${hd.input}”.`));
+    // A borderline answer the deep let through: this diver is told so, on their own screen and no other.
+    const stretch = hd.lenient ? lenientRemark(this.env.theme.lenient.lines, hd.lenient, this.view.prompt?.id ?? '') : null;
+    if (stretch) fb.append(' ', lenientNode('span', 'cv-lenient', stretch));
     this.parts.input.value = '';
-    this.env.announce(`Named: ${hd.answer}.`);
+    this.env.announce(`Named: ${hd.answer}.${stretch ? ` ${stretch.text}` : ''}`);
     this.env.buzz?.(20);
   }
 

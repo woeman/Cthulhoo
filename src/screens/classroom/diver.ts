@@ -2,12 +2,15 @@
 // answering by candlelight (one answer in a classic question, every one they can
 // in a blitz), and reading how they and the class did once the answers surface.
 
+import { lenientRemark } from '../../game/lenient';
 import { filedUnder } from '../../game/packs';
 import { pickLine } from '../../game/theme';
+import type { Leniency } from '../../game/types';
 import type { ClassAnswerRow, ClassView } from '../../party/class-types';
 import type { ClassHeard, ClassRefusal } from '../../party/class-link';
 import { signSpoken } from '../../party/codes';
 import { fmtMetres, h } from '../../ui/dom';
+import { lenientNode } from '../../ui/lenient';
 import { handSvg } from '../seance/art';
 import { questionBlock, riseMs } from '../seance/candle';
 import { sameWords } from '../seance/model';
@@ -220,7 +223,7 @@ export class DiverAskScene extends Scene {
   heard(hd: ClassHeard) {
     this.release();
     if (this.gone) return;
-    this.seal(hd.input, hd.answer, true);
+    this.seal(hd.input, hd.answer, true, hd.lenient);
   }
 
   /** The deep would not take it: the daily's own words for why. */
@@ -260,22 +263,25 @@ export class DiverAskScene extends Scene {
     this.env.announce(message);
   }
 
-  private seal(input: string, answer: string, say: boolean) {
+  private seal(input: string, answer: string, say: boolean, lenient?: Leniency) {
     if (this.sealed.includes(answer)) return;
     this.sealed.push(answer);
     const style = this.view.you?.table ? tableStyle(this.view.you.table) : '--sitter: var(--color-glow)';
+    // A borderline answer the deep let through: this diver is told so, on their own screen and no other.
+    const stretch = lenient ? lenientRemark(this.env.theme.lenient.lines, lenient, this.view.prompt?.id ?? '') : null;
     if (!this.blitz) {
       const panel = h(
         'div',
-        { class: 'sc-sealed', role: 'status', style },
+        { class: `sc-sealed${stretch ? ' has-lenient' : ''}`, role: 'status', style },
         h('span', { class: 'sc-sealed-hand', html: handSvg() }),
         h('p', { class: 'sc-sealed-line' }, 'Sealed: ', h('q', {}, answer), '.'),
+        stretch ? lenientNode('p', 'sc-sealed-lenient', stretch) : null,
         h('p', { class: 'sc-sealed-sub' }, this.clock.isOut ? 'The candle is out. The answers are surfacing.' : 'It stays sealed until the candle is out.'),
       );
       this.parts.input.blur();
       this.slot.replaceChildren(panel);
       this.parts.feedback.textContent = '';
-      if (say) this.env.announce(`Sealed: ${answer}. It stays sealed until the candle is out.`);
+      if (say) this.env.announce(`Sealed: ${answer}. ${stretch ? `${stretch.text} ` : ''}It stays sealed until the candle is out.`);
     } else {
       this.mine.prepend(h('li', { class: 'cv-mine-a' }, answer));
       this.tally.hidden = false;
@@ -283,9 +289,10 @@ export class DiverAskScene extends Scene {
       const fb = this.parts.feedback;
       fb.textContent = '';
       fb.append(h('span', { class: 'cv-took' }, 'Sealed: ', h('q', {}, answer), sameWords(input, answer) ? '.' : `, from “${input}”.`));
+      if (stretch) fb.append(' ', lenientNode('span', 'cv-lenient', stretch));
       this.parts.input.value = '';
       if (say) {
-        this.env.announce(`Sealed: ${answer}. ${plural(this.sealed.length, 'answer')} so far.`);
+        this.env.announce(`Sealed: ${answer}. ${stretch ? `${stretch.text} ` : ''}${plural(this.sealed.length, 'answer')} so far.`);
         if (!this.locked) this.parts.input.focus();
       }
     }

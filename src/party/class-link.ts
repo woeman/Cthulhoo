@@ -2,6 +2,7 @@
 // after one, and the socket the host's screen or a diver's phone sits on. It
 // comes back by itself after a drop, as a séance's does.
 
+import type { Leniency } from '../game/types';
 import type { ClassClientMsg, ClassErrorCode, ClassPhase, ClassSeatPublic, ClassServerMsg, ClassVerdict, ClassView } from './class-types';
 import { call, RELAY_URL, RelayError, type LinkStatus } from './online';
 
@@ -41,6 +42,8 @@ export interface ClassHeard {
   input: string;
   answer: string;
   sealed: number;
+  /** A borderline answer the deep let through: this diver alone is told. */
+  lenient?: Leniency;
 }
 
 export interface ClassHandlers {

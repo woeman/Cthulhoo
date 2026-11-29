@@ -15,6 +15,7 @@ on:
       - 'worker/**'
       - 'src/party/**'
       - 'src/game/matcher.ts'
+      - 'src/game/lenient.ts'
       - 'src/game/daily.ts'
       - 'src/game/types.ts'
       - '.github/workflows/relay.yml'

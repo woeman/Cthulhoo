@@ -21,16 +21,21 @@ import type { AnswerDef, PromptDef, TrapDef } from './types';
 //   before any typo is forgiven (see secondChances).
 
 export type MatchResult =
-  /** `fuzzy`: a spelling slip was forgiven, so the player may want to see the answer's right spelling. */
-  | { kind: 'accept'; answer: AnswerDef; fuzzy: boolean }
+  /**
+   * `fuzzy`: a spelling slip was forgiven, so the player may want to see the answer's right spelling.
+   * `via`: the spelling the input was read as, exactly as the bank writes it (the answer's name or one
+   * of its aliases). It changes no verdict: it says which of the answer's spellings was meant, so that a
+   * spelling taken with a raised eyebrow can be told from the rest (see lenient.ts).
+   */
+  | { kind: 'accept'; answer: AnswerDef; fuzzy: boolean; via: string }
   | { kind: 'trap'; trap: TrapDef }
   | { kind: 'decoy'; decoy: string }
   | { kind: 'ambiguous'; options: string[] }
   | { kind: 'reject' }
   | { kind: 'empty' };
 
-/** `typo`: whether typos may reach this key; `digits`: its digits in order, which a typo never changes. */
-type Entry = { key: string; typo: boolean; digits: string } & (
+/** `form`: the spelling as the bank writes it; `typo`: whether typos may reach this key; `digits`: its digits in order, which a typo never changes. */
+type Entry = { key: string; form: string; typo: boolean; digits: string } & (
   | { kind: 'answer'; ref: AnswerDef }
   | { kind: 'trap'; ref: TrapDef }
   | { kind: 'decoy'; ref: string }
@@ -322,7 +327,7 @@ function compile(p: PromptDef): Compiled {
   // One entry per key per spelling, the plain key before the folded one.
   const add = (form: string, ref: Pick<Entry, 'kind' | 'ref'>) => {
     const typoKeys = exactMode ? [] : typoKeysOf(form);
-    for (const key of keysOf(form, exactMode)) entries.push({ key, typo: typoKeys.includes(key), digits: digitsOf(key), ...ref } as Entry);
+    for (const key of keysOf(form, exactMode)) entries.push({ key, form, typo: typoKeys.includes(key), digits: digitsOf(key), ...ref } as Entry);
   };
   for (const a of objectsOf<AnswerDef>(p.answers)) for (const f of [a.answer, ...listOf(a.aliases)]) add(f, { kind: 'answer', ref: a });
   for (const t of objectsOf<TrapDef>(p.traps)) for (const f of [t.answer, ...listOf(t.aliases)]) add(f, { kind: 'trap', ref: t });
@@ -456,7 +461,7 @@ export function keyVariants(key: string): string[] {
 }
 
 function verdict(e: Entry, fuzzy: boolean): MatchResult {
-  if (e.kind === 'answer') return { kind: 'accept', answer: e.ref, fuzzy };
+  if (e.kind === 'answer') return { kind: 'accept', answer: e.ref, fuzzy, via: e.form };
   if (e.kind === 'trap') return { kind: 'trap', trap: e.ref };
   return { kind: 'decoy', decoy: e.ref };
 }

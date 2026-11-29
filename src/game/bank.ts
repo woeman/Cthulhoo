@@ -1,6 +1,7 @@
 import * as built from 'virtual:daily-bank';
 import placeholderBank from '../content/placeholder-bank.json';
 import { PROMPTS_PER_DAY } from './daily';
+import { cleanLenient } from './lenient';
 import { PLACEHOLDER_THEME, buildTheme } from './theme';
 import type { AnswerDef, BankDay, PromptDef, PromptMeta, ThemeCopy, TrapDef } from './types';
 
@@ -59,7 +60,7 @@ const forms = (v: unknown): string[] =>
 
 function cleanAnswer(a: unknown): AnswerDef | null {
   if (!isObj(a) || !text(a.answer) || typeof a.tier !== 'number' || !Number.isFinite(a.tier)) return null;
-  return { ...(a as unknown as AnswerDef), aliases: forms(a.aliases), lore: text(a.lore), tier: Math.max(1, Math.min(6, Math.round(a.tier))) };
+  return { ...(a as unknown as AnswerDef), aliases: forms(a.aliases), lore: text(a.lore), tier: Math.max(1, Math.min(6, Math.round(a.tier))), lenient: cleanLenient(a.lenient) };
 }
 
 /** Traps keep their reason; one without a reason to show is still wrong, so it is refused as a decoy. */

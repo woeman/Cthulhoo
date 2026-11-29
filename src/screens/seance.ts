@@ -523,7 +523,7 @@ class SeanceScreen {
           deadline: v.deadline,
           seats,
           sealed: v.sealed,
-          yours: v.yours ? { answer: v.yours.answer } : null,
+          yours: v.yours ? { answer: v.yours.answer, ...(v.yours.lenient ? { lenient: v.yours.lenient } : {}) } : null,
           tries: v.tries,
           sign: v.sign,
         };

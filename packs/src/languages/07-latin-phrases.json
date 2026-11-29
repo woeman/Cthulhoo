@@ -22,7 +22,15 @@
     "Ect",
     "Ektsetera"
    ],
-   "tier": 1
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Ect"
+     ],
+     "line": "That is the usual misspelling of etc. The deep has seen it on a lot of forms. Counted."
+    }
+   ]
   },
   {
    "answer": "Ad hoc",
@@ -1544,7 +1552,15 @@
     "£sd"
    ],
    "tier": 5,
-   "lore": "Pounds, shillings and pence. It is why the pound sign is an L and old pennies were written d."
+   "lore": "Pounds, shillings and pence. It is why the pound sign is an L and old pennies were written d.",
+   "lenient": [
+    {
+     "said": [
+      "LSD"
+     ],
+     "line": "Pounds, shillings and pence. The other LSD is not Latin. Counted."
+    }
+   ]
   },
   {
    "answer": "Nemine contradicente",
@@ -2701,7 +2717,15 @@
     "Elizabeth II Regina",
     "Victoria Regina"
    ],
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "said": [
+      "Charles Rex"
+     ],
+     "line": "Wrong monarch for the abbreviation you were thinking of, but the right idea. Long live the king. Counted."
+    }
+   ]
   },
   {
    "answer": "Draco dormiens nunquam titillandus",

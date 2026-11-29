@@ -11,7 +11,15 @@
     "Ticker"
    ],
    "tier": 1,
-   "lore": "Beats about 100,000 times a day: some two and a half billion times in a long life."
+   "lore": "Beats about 100,000 times a day: some two and a half billion times in a long life.",
+   "lenient": [
+    {
+     "said": [
+      "Ticker"
+     ],
+     "line": "Slang, and it keeps on going. Counted."
+    }
+   ]
   },
   {
    "answer": "Brain",
@@ -203,7 +211,15 @@
     "Voice box",
     "Adam's apple"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Adam's apple"
+     ],
+     "line": "That is the bump at the front of the neck, which is the larynx showing off. Counted."
+    }
+   ]
   },
   {
    "answer": "Tonsils",
@@ -294,7 +310,15 @@
     "Epiphysis cerebri"
    ],
    "tier": 3,
-   "lore": "A gland the size of a grain of rice, deep in the brain. Descartes called it the principal seat of the soul."
+   "lore": "A gland the size of a grain of rice, deep in the brain. Descartes called it the principal seat of the soul.",
+   "lenient": [
+    {
+     "said": [
+      "Third eye"
+     ],
+     "line": "A mystic's name for it. It is a gland, and it sees nothing at all. Counted."
+    }
+   ]
   },
   {
    "answer": "Hypothalamus",
@@ -426,7 +450,15 @@
     "Spinal nerves",
     "Funny bone"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Funny bone"
+     ],
+     "line": "Not a bone, and never funny. It is a nerve. Counted."
+    }
+   ]
   },
   {
    "answer": "Placenta",

@@ -31,7 +31,15 @@
     "Mrs T"
    ],
    "tier": 1,
-   "lore": "The first woman prime minister, and the longest-serving of the 20th century, at eleven and a half years."
+   "lore": "The first woman prime minister, and the longest-serving of the 20th century, at eleven and a half years.",
+   "lenient": [
+    {
+     "said": [
+      "Iron Lady"
+     ],
+     "line": "A Soviet newspaper's nickname, meant as an insult. She rather liked it. Counted."
+    }
+   ]
   },
   {
    "answer": "Tony Blair",
@@ -176,7 +184,16 @@
     "People's William"
    ],
    "tier": 2,
-   "lore": "Prime minister four times, the last time at 82: the oldest ever to take office."
+   "lore": "Prime minister four times, the last time at 82: the oldest ever to take office.",
+   "lenient": [
+    {
+     "said": [
+      "Grand Old Man",
+      "GOM"
+     ],
+     "line": "His nickname. Disraeli said it stood for God's Only Mistake. Counted."
+    }
+   ]
   },
   {
    "answer": "Robert Walpole",
@@ -197,7 +214,15 @@
     "Earl of Stockton",
     "Lord Stockton"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Supermac"
+     ],
+     "line": "A cartoonist's nickname, meant as a joke. It stuck. Counted."
+    }
+   ]
   },
   {
    "answer": "Anthony Eden",
@@ -217,7 +242,15 @@
     "Sunny Jim",
     "Lord Callaghan"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Sunny Jim"
+     ],
+     "line": "His nickname, and not always accurate. Counted."
+    }
+   ]
   },
   {
    "answer": "David Lloyd George",

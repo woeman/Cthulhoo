@@ -102,7 +102,16 @@
     "Ancient Egyptian language"
    ],
    "tier": 1,
-   "lore": "Cracked in 1822 by Champollion, using the Rosetta Stone."
+   "lore": "Cracked in 1822 by Champollion, using the Rosetta Stone.",
+   "lenient": [
+    {
+     "said": [
+      "Egyptian",
+      "Egyptian language"
+     ],
+     "line": "Egyptians speak Arabic now. The deep assumes you meant the one carved on temple walls. Counted."
+    }
+   ]
   },
   {
    "answer": "Cornish",
@@ -114,7 +123,12 @@
     "Cornish language"
    ],
    "tier": 2,
-   "lore": "Dolly Pentreath, who died in 1777, is often called its last native speaker. It has since been revived."
+   "lore": "Dolly Pentreath, who died in 1777, is often called its last native speaker. It has since been revived.",
+   "lenient": [
+    {
+     "line": "It has speakers again, and road signs. The deep counts the death and ignores the comeback."
+    }
+   ]
   },
   {
    "answer": "Manx",
@@ -126,7 +140,12 @@
     "Manks"
    ],
    "tier": 2,
-   "lore": "Its last native speaker, Ned Maddrell, died in 1974. It has since been revived."
+   "lore": "Its last native speaker, Ned Maddrell, died in 1974. It has since been revived.",
+   "lenient": [
+    {
+     "line": "Declared extinct in 2009, much to the annoyance of the people still speaking it. Counted."
+    }
+   ]
   },
   {
    "answer": "Sumerian",
@@ -257,7 +276,12 @@
     "Hebru"
    ],
    "tier": 2,
-   "lore": "Nobody's mother tongue for some 1,700 years, until Eliezer Ben-Yehuda raised his son in it in 1880s Jerusalem."
+   "lore": "Nobody's mother tongue for some 1,700 years, until Eliezer Ben-Yehuda raised his son in it in 1880s Jerusalem.",
+   "lenient": [
+    {
+     "line": "Spoken by millions today, which is quite lively for a dead language. It did die once. Counted."
+    }
+   ]
   },
   {
    "answer": "Old Church Slavonic",

@@ -27,7 +27,17 @@
     "Flaming Cliffs",
     "Bayanzag"
    ],
-   "tier": 1
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Flaming Cliffs",
+      "Bayanzag",
+      "Khongoryn Els"
+     ],
+     "line": "{said} is one corner of a desert, not the desert itself. The deep has widened the view. Counted."
+    }
+   ]
   },
   {
    "answer": "Kalahari",
@@ -57,7 +67,16 @@
     "Death Valley",
     "Death Valley Desert"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Death Valley",
+      "Death Valley Desert"
+     ],
+     "line": "{said} is one corner of a desert, not the desert itself. The deep has widened the view. Counted."
+    }
+   ]
   },
   {
    "answer": "Sonoran",
@@ -87,7 +106,15 @@
    ],
    "tier": 2,
    "openSecret": true,
-   "lore": "The largest desert on Earth. Deserts are defined by how little falls from the sky, not by heat."
+   "lore": "The largest desert on Earth. Deserts are defined by how little falls from the sky, not by heat.",
+   "lenient": [
+    {
+     "said": [
+      "South Pole"
+     ],
+     "line": "A point on a map, not a desert. Around it lies the biggest desert there is, so it counts."
+    }
+   ]
   },
   {
    "answer": "Namib",
@@ -101,7 +128,17 @@
     "Deadvlei",
     "Skeleton Coast"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Skeleton Coast",
+      "Sossusvlei",
+      "Deadvlei"
+     ],
+     "line": "{said} is one corner of a desert, not the desert itself. The deep has widened the view. Counted."
+    }
+   ]
   },
   {
    "answer": "Great Victoria Desert",
@@ -135,7 +172,16 @@
     "Tarim Basin",
     "Tarim"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Tarim Basin",
+      "Tarim"
+     ],
+     "line": "{said} is one corner of a desert, not the desert itself. The deep has widened the view. Counted."
+    }
+   ]
   },
   {
    "answer": "Chihuahuan",
@@ -145,7 +191,15 @@
     "Chihuahua",
     "White Sands"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "White Sands"
+     ],
+     "line": "{said} is one corner of a desert, not the desert itself. The deep has widened the view. Counted."
+    }
+   ]
   },
   {
    "answer": "Great Basin Desert",
@@ -177,7 +231,15 @@
     "Arctic Polar Desert",
     "North Pole"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "North Pole"
+     ],
+     "line": "A point on a map, in the middle of a frozen sea. The deep counts the desert around it."
+    }
+   ]
   },
   {
    "answer": "Negev",
@@ -484,7 +546,15 @@
     "Anza-Borrego",
     "Anza-Borrego Desert"
    ],
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "said": [
+      "Anza-Borrego"
+     ],
+     "line": "{said} is one corner of a desert, not the desert itself. The deep has widened the view. Counted."
+    }
+   ]
   },
   {
    "answer": "Yuma Desert",
@@ -908,7 +978,15 @@
    "aliases": [
     "Merzouga dunes"
    ],
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "said": [
+      "Merzouga dunes"
+     ],
+     "line": "{said} is one corner of a desert, not the desert itself. The deep has widened the view. Counted."
+    }
+   ]
   },
   {
    "answer": "Grand Erg Oriental",
@@ -1088,7 +1166,12 @@
     "Dungeness Desert"
    ],
    "tier": 5,
-   "lore": "A shingle headland in Kent, often called Britain's only desert, though it is far too wet to be one by most definitions."
+   "lore": "A shingle headland in Kent, often called Britain's only desert, though it is far too wet to be one by most definitions.",
+   "lenient": [
+    {
+     "line": "A shingle headland in Kent with a power station on it. Britain calls it a desert. Meteorologists do not. Counted."
+    }
+   ]
   },
   {
    "answer": "Little Desert",
@@ -1120,7 +1203,12 @@
   {
    "answer": "Desert of Maine",
    "tier": 5,
-   "lore": "Forty acres of glacial silt among the pine woods, laid bare by a farm that failed."
+   "lore": "Forty acres of glacial silt among the pine woods, laid bare by a farm that failed.",
+   "lenient": [
+    {
+     "line": "A patch of sand in a Maine forest, run as a tourist attraction. A desert by marketing. Counted."
+    }
+   ]
   },
   {
    "answer": "Richtersveld",

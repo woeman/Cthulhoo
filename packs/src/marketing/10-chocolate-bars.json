@@ -22,7 +22,16 @@
     "Mars Snickers"
    ],
    "tier": 1,
-   "lore": "Sold in Britain as Marathon until 1990. Its name came from the Mars family's favourite horse."
+   "lore": "Sold in Britain as Marathon until 1990. Its name came from the Mars family's favourite horse.",
+   "lenient": [
+    {
+     "said": [
+      "Marathon",
+      "Marathon bar"
+     ],
+     "line": "Its old British name, before 1990. The deep remembers. Counted."
+    }
+   ]
   },
   {
    "answer": "Twix",
@@ -33,7 +42,16 @@
     "Mars Twix"
    ],
    "tier": 1,
-   "lore": "Sold as Raider in much of Europe until 1991."
+   "lore": "Sold as Raider in much of Europe until 1991.",
+   "lenient": [
+    {
+     "said": [
+      "Raider",
+      "Raider bar"
+     ],
+     "line": "Its old name in Europe. The deep remembers. Counted."
+    }
+   ]
   },
   {
    "answer": "Kit Kat",
@@ -70,7 +88,20 @@
     "Cadbury's bar chocolate",
     "Cadbury's Dairy Milk bar chocolate"
    ],
-   "tier": 1
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Cadbury",
+      "Cadbury's",
+      "Cadbury bar",
+      "Cadbury's bar",
+      "Cadbury chocolate",
+      "Cadbury's chocolate"
+     ],
+     "line": "That is the company, not the bar. The deep assumes Dairy Milk. Counted."
+    }
+   ]
   },
   {
    "answer": "Galaxy",
@@ -287,7 +318,15 @@
     "Chocolate Frog"
    ],
    "tier": 2,
-   "lore": "A frog because, the story goes, a mouse was thought likely to put customers off."
+   "lore": "A frog because, the story goes, a mouse was thought likely to put customers off.",
+   "lenient": [
+    {
+     "said": [
+      "Chocolate Frog"
+     ],
+     "line": "Chocolate frogs hop about in Harry Potter. Freddo is the one you can buy. Counted."
+    }
+   ]
   },
   {
    "answer": "Caramel",
@@ -413,7 +452,15 @@
     "Peanut butter cups bar",
     "Reese's Peanut Butter Cup bar"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Peanut butter cups"
+     ],
+     "line": "Cups, strictly, not a bar. The deep is not that strict. Counted."
+    }
+   ]
   },
   {
    "answer": "Butterfinger",
