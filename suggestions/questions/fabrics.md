@@ -6,7 +6,7 @@ Rules: Any cloth, natural or synthetic, woven, knitted or felted, including name
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (272 answers)
+## Accepted now (279 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -16,7 +16,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Silk — Pure silk | Mulberry silk
 - Wool — Woollen | Woolen | Wool cloth | Virgin wool | Pure new wool
 - Linen — Flax | Irish linen | Linen cloth
-- Denim — Selvedge denim | Selvage denim | Raw denim
+- Denim — Selvedge denim | Selvage denim | Raw denim | Stretch denim
 - Polyester — Poly | Terylene | Dacron
 - Nylon — Polyamide | Bri-Nylon
 - Velvet — Crushed velvet | Panne velvet | Silk velvet
@@ -29,7 +29,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lycra — Spandex | Elastane
 - Fleece — Polar fleece | Microfleece | Polartec
 - Lace
-- Felt — Wool felt
+- Felt — Wool felt | Felted wool
 - Cashmere — Kashmir | Cachemire
 - Chiffon
 - Canvas — Cotton canvas
@@ -101,13 +101,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Gore-Tex
 - Neoprene
 - Ripstop — Ripstop nylon
-- Oilskin
+- Oilskin — Driza-Bone
 - Oilcloth
 
-### Tier 4: obscure (63)
+### Tier 4: obscure (65)
 
 - Lamé — Gold lamé | Silver lamé
-- Cloth of gold
+- Cloth of gold — Gold cloth
 - Crêpe de Chine
 - Charmeuse
 - Dupioni — Dupion | Doupioni
@@ -128,7 +128,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Donegal tweed — Donegal
 - Homespun
 - Fustian
-- Flannelette — Brushed cotton | Winceyette | Wincey
+- Flannelette — Brushed cotton | Winceyette | Wincey | Flanno | Flannie
 - Moleskin
 - Drill — Cotton drill
 - Toile — Toile de Jouy
@@ -152,7 +152,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sackcloth — Sacking
 - Ramie
 - Raffia — Raffia cloth | Kuba cloth
-- Barkcloth — Tapa | Tapa cloth | Kapa | Ngatu | Masi
+- Barkcloth — Tapa | Tapa cloth | Kapa | Ngatu | Masi | Siapo
 - Ikat
 - Ankara — African wax print | Dutch wax print | Wax print
 - Tapestry
@@ -169,8 +169,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Interfacing — Vilene | Interlining
 - Aida — Aida cloth | Binca | Cross-stitch fabric
 - Waxed cotton — Waxed canvas
+- Cordura
+- Possum merino — Possum wool | Merino possum | Possumdown
 
-### Tier 5: expert (121)
+### Tier 5: expert (126)
 
 - Pongee
 - Habotai — Habutai | China silk
@@ -226,7 +228,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ottoman
 - Matelassé
 - Cloqué
-- Devoré — Burnout velvet
+- Devoré — Burnout velvet | Burnout
 - Moquette
 - Needle lace
 - Valenciennes lace
@@ -239,7 +241,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Marquisette
 - Ninon
 - Haircloth — Horsehair
-- Nettle cloth
+- Nettle cloth — Nettle | Nettle fibre | Nettle fiber | Nettle fabric
 - Abacá — Manila hemp
 - Piña — Pineapple cloth
 - Mudcloth — Bogolan | Bògòlanfini
@@ -254,10 +256,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Paithani
 - Kasuri
 - Chirimen
-- Cupro
+- Cupro — Bemberg
 - Triacetate
 - Modacrylic
-- Polypropylene
+- Polypropylene — Olefin
 - Nomex
 - Tyvek
 - Dyneema
@@ -293,6 +295,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Plissé
 - Bedford cord
 - Fibreglass — Fiberglass | Glass fibre | Glass fiber
+- Sendal — Cendal
+- Beaver cloth
+- Petersham — Petersham ribbon | Petersham cloth
+- Crépon
+- Batting — Wadding | Quilt batting | Cotton batting | Quilt wadding
 
 ### Tier 6: rare jackpots (3)
 
@@ -305,7 +312,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Leather | Suede | Nubuck | Patent leather | Sheepskin | Shearling | Chamois | Snakeskin | Crocodile skin — "A hide, not a woven fabric. The faux kind counts."
-- Fur | Mink | Sable | Ermine | Rabbit fur — "A pelt, not a fabric. The faux kind counts."
+- Fur | Mink | Sable | Ermine | Rabbit fur | Possum fur — "A pelt, not a fabric. The faux kind counts."
 - Rubber | Latex | Plastic | Polythene | Cellophane — "Rubber, not cloth."
 - Paisley | Polka dot | Polka dots | Stripes | Pinstripe | Argyle | Floral | Camouflage | Leopard print | Animal print | Check | Checks | Chevron — "A pattern, not a fabric. It turns up on all sorts of cloth."
 - Jeans | T-shirt | Jumper | Sweater | Shirt | Dress | Skirt | Kilt | Blazer | Cardigan | Hoodie | Trousers | Socks | Towel | Blanket | Curtains | Tablecloth | Duvet — "Made from cloth, not a cloth itself. Name what it's made of."

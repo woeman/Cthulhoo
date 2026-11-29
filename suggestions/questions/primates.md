@@ -229,7 +229,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Guatemalan Black Howler — Yucatán black howler | Mexican black howler
 - Black-headed Spider Monkey
 - Brown Spider Monkey — Variegated spider monkey
-- Red-faced Spider Monkey — Guiana spider monkey | Red-faced black spider monkey
+- Red-faced Spider Monkey — Guiana spider monkey | Red-faced black spider monkey | Black spider monkey
 - Common Woolly Monkey — Brown woolly monkey | Humboldt's woolly monkey
 - Yellow-tailed Woolly Monkey — Peruvian yellow-tailed woolly monkey
 - Diademed Sifaka — Diademed simpona
@@ -614,7 +614,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Donkey Kong | Diddy Kong | Dixie Kong | Cranky Kong | Funky Kong — "A video game ape, not a species."
 - Curious George | Rafiki | King Louie | Abu | King Julien | Mojo Jojo | Marcel the monkey | Grape Ape | Magilla Gorilla | Mr Nilsson — "A character from a book or cartoon, not a species."
 - Tarzan — "Raised by apes in the stories, but a fictional man, not a kind of primate."
-- Monkey King | Sun Wukong | Wukong — "Sun Wukong, the trickster hero of the Chinese legend Journey to the West. Not a species."
+- Monkey King | Sun Wukong | Wukong | Monkey Magic — "Sun Wukong, the trickster hero of the Chinese legend Journey to the West. Not a species."
 - Yeti | Bigfoot | Sasquatch | Abominable Snowman | Yowie | Skunk ape | Orang pendek | Almas | Yeren — "A creature of legend. No one has ever caught one."
 - Missing link — "A phrase, not a species. Evolution never had just one."
 - Piltdown Man | Piltdown — "A famous fake, exposed in 1953: a human skull with an orangutan's jaw."

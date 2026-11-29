@@ -6,7 +6,7 @@ Rules: Any species from the main games, from Bulbasaur to the newest, the Winds 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (1027 answers)
+## Accepted now (1028 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,8 +23,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Psyduck — Shiny Psyduck | Shadow Psyduck | Dynamax Psyduck
 - Gengar — Mega Gengar | Gigantamax Gengar | G-Max Gengar | Shiny Gengar | Gengar Mega | Gengar Gmax | Shadow Gengar | Dynamax Gengar
 - Magikarp — Shiny Magikarp | Shadow Magikarp | Dynamax Magikarp
-- Eevee — Gigantamax Eevee | G-Max Eevee | Evie | Shiny Eevee | Eevee Gmax | Partner Eevee | Shadow Eevee | Dynamax Eevee
-- Snorlax — Gigantamax Snorlax | G-Max Snorlax | Shiny Snorlax | Snorlax Gmax | Shadow Snorlax | Dynamax Snorlax
+- Eevee — Gigantamax Eevee | G-Max Eevee | Evie | Shiny Eevee | Eevee Gmax | Partner Eevee | Shadow Eevee | Dynamax Eevee | Eve
+- Snorlax — Gigantamax Snorlax | G-Max Snorlax | Shiny Snorlax | Snorlax Gmax | Shadow Snorlax | Dynamax Snorlax | Snorlacks
 - Mewtwo — Mega Mewtwo | Mega Mewtwo X | Mega Mewtwo Y | Mew 2 | Armoured Mewtwo | Armored Mewtwo | Shiny Mewtwo | Mewtwo Mega | Mewtwo Mega X | Mewtwo X | Mewtwo Mega Y | Shadow Mewtwo | Dynamax Mewtwo
 - Mew — Shiny Mew | Shadow Mew | Dynamax Mew
 
@@ -746,7 +746,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pombon — Shiny Pombon | Shadow Pombon | Dynamax Pombon
 - Gecqua — Shiny Gecqua | Shadow Gecqua | Dynamax Gecqua
 
-### Tier 5: expert (300)
+### Tier 5: expert (301)
 
 - Patrat — Shiny Patrat | Shadow Patrat | Dynamax Patrat
 - Watchog — Shiny Watchog | Shadow Watchog | Dynamax Watchog
@@ -1048,6 +1048,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Raging Bolt — Shiny Raging Bolt | Shadow Raging Bolt | Dynamax Raging Bolt
 - Iron Boulder — Shiny Iron Boulder | Shadow Iron Boulder | Dynamax Iron Boulder
 - Iron Crown — Shiny Iron Crown | Shadow Iron Crown | Dynamax Iron Crown
+- Missingno — Missing Number
 
 ### Tier 6: rare jackpots (3)
 
@@ -1055,14 +1056,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Relicanth — Shiny Relicanth | Shadow Relicanth | Dynamax Relicanth
 - Dhelmise — Shiny Dhelmise | Shadow Dhelmise | Dynamax Dhelmise
 
-## Refused on purpose (7)
+## Refused on purpose (6)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Pokémon | Pocket monster | Pocket monsters | Legendary | Legendary Pokémon — "Which Pokémon? The deep wants its name."
 - Poké Ball | Master Ball | Great Ball | Ultra Ball | Pokédex | Rare Candy | Potion | Pokémon Centre | Pokemon Center | Gym badge — "A trainer's gear, not a Pokémon."
 - Ash Ketchum | Ash | Misty | Brock | Professor Oak | Team Rocket | Jessie | James | Gary Oak | Nurse Joy | Officer Jenny | Liko | Roy — "A trainer, not a Pokémon."
-- Missingno — "A glitch in the first games, not a real Pokémon."
 - Mewthree | Mew 3 — "A playground rumour. It never existed."
 - Digimon | Agumon | Gabumon | Patamon — "From a rival franchise. The deep wants a Pokémon."
 - Eeveelution | Eeveelutions — "Which one? Eevee has eight."

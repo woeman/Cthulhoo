@@ -19927,7 +19927,11 @@
     "Bush nut",
     "Bauple nut",
     "Mac nut",
-    "Macadamia nut"
+    "Macadamia nut",
+    "Bopple nut",
+    "Gympie nut",
+    "Hawaii nut",
+    "Hawaiian nut"
    ]
   },
   {
@@ -20113,7 +20117,9 @@
    "tier": 5,
    "aliases": [
     "Bunya pine nut",
-    "Bunya"
+    "Bunya",
+    "Bunya bunya",
+    "Bunya bunya nut"
    ]
   },
   {
@@ -20371,6 +20377,29 @@
    "tier": 5,
    "aliases": [
     "Tung"
+   ]
+  },
+  {
+   "answer": "Argan nut",
+   "tier": 5,
+   "aliases": [
+    "Argan",
+    "Argan kernel"
+   ]
+  },
+  {
+   "answer": "Palm nut",
+   "tier": 5,
+   "aliases": [
+    "Oil palm nut",
+    "Palm kernel"
+   ]
+  },
+  {
+   "answer": "Quandong nut",
+   "tier": 5,
+   "aliases": [
+    "Quandong kernel"
    ]
   },
   {

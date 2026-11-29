@@ -58,7 +58,7 @@
    "asOf": "2026-11-28",
    "file": "chemistry.json",
    "prompts": 90,
-   "answers": 16176
+   "answers": 16187
   },
   {
    "id": "geography",
@@ -94,7 +94,7 @@
    "asOf": "2026-11-28",
    "file": "history.json",
    "prompts": 90,
-   "answers": 19183
+   "answers": 19235
   },
   {
    "id": "accounting",
@@ -106,7 +106,7 @@
    "asOf": "2026-11-28",
    "file": "accounting.json",
    "prompts": 90,
-   "answers": 8962
+   "answers": 8965
   },
   {
    "id": "marketing",
@@ -118,7 +118,7 @@
    "asOf": "2026-11-28",
    "file": "marketing.json",
    "prompts": 90,
-   "answers": 19469
+   "answers": 19471
   },
   {
    "id": "law",
