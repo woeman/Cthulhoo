@@ -48,7 +48,15 @@
     "SPQR"
    ],
    "tier": 1,
-   "lore": "At its height, under Trajan around AD 117, its empire stretched from Britain to Mesopotamia."
+   "lore": "At its height, under Trajan around AD 117, its empire stretched from Britain to Mesopotamia.",
+   "lenient": [
+    {
+     "said": [
+      "SPQR"
+     ],
+     "line": "The letters on the legions' standards. The deep counts the Romans who carried them."
+    }
+   ]
   },
   {
    "answer": "Ancient Greece",
