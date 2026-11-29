@@ -6,7 +6,7 @@ Rules: A word blended from parts of two or more others, like brunch or Brexit, n
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (282 answers)
+## Accepted now (322 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -54,7 +54,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Breathalyser — Breathalyzer
 - Cyborg
 
-### Tier 3: known to fans (71)
+### Tier 3: known to fans (72)
 
 - Guesstimate — Guestimate
 - Fantabulous
@@ -127,8 +127,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bootylicious
 - Pescatarian — Pescetarian
 - Athleisure
+- Tex-Mex
 
-### Tier 4: obscure (118)
+### Tier 4: obscure (123)
 
 - Megxit
 - Grexit
@@ -248,8 +249,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Karaoke
 - Brainiac
 - Jedward
+- Prequel — Prequels
+- Workation
+- Adorkable
+- Mathlete — Mathletes
+- Obamacare
 
-### Tier 5: expert (53)
+### Tier 5: expert (87)
 
 - Comintern
 - Nabisco
@@ -260,7 +266,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cattalo
 - Leopon
 - Cama
-- Schnoodle
+- Schnoodle — Shnoodle
 - Yorkipoo
 - Maltipoo
 - Chiweenie
@@ -304,18 +310,52 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kidult
 - Docusoap
 - Webisode
+- Blotch
+- Glocal
+- Skyjack — Skyjacking | Skyjacker
+- Linner
+- Billary
+- Sexpert
+- Womance
+- Clamato
+- Cybrarian
+- Fauxhawk
+- Hasbro
+- Moobs
+- Motorama
+- Gaybourhood — Gayborhood
+- Coronacoaster
+- Quarantini
+- Greedflation
+- Momager — Mumager
+- Voluntourism
+- Aussiedoodle
+- Jackapoo — Jackadoodle
+- Sheepadoodle
+- Shih-poo — Shoodle
+- Morkie
+- Chorkie
+- Bordoodle
+- Smash
+- Flare
+- Clash
+- Crunk
+- Bodacious
+- Telstra
+- Vegemite
+- Spotify
 
 ### Tier 6: rare jackpots (2)
 
 - Slithy
 - Squarson
 
-## Refused on purpose (15)
+## Refused on purpose (16)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Toothbrush | Sunflower | Football | Butterfly | Rainbow | Cupcake | Keyboard | Snowman | Firework | Notebook | Bedroom | Cheesecake | Cheeseburger | Hashtag | Breakfast | Nightmare | Manspreading | Smartphone | Laptop | Website | Bluetooth | Facebook | YouTube | Snapchat | Skyscraper | Bookworm | Tupperware | Compound word | Compound — "A compound: both words kept whole, so not a blend."
-- Scuba | Laser | Radar | Sonar | NATO | NASA | NIMBY | Yuppie | Ikea | ASAP | Acronym — "An acronym, built from initial letters, not a blend."
+- Scuba | Laser | Radar | Sonar | NATO | NASA | NIMBY | Yuppie | Ikea | ASAP | Acronym | Qantas — "An acronym, built from initial letters, not a blend."
 - Taser | Tazer — "An acronym: Thomas A. Swift's Electric Rifle."
 - Emoji | Emojis — "Japanese: e, picture, plus moji, character. Any echo of 'emotion' is a coincidence."
 - Spandex — "An anagram of 'expands', not a blend."
@@ -326,4 +366,5 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Audi — "Latin for 'listen!', a pun on its founder's surname, Horch. Not a blend."
 - Can't | Won't | Don't | Isn't | Contraction — "A contraction with an apostrophe, not a blend."
 - Portmanteau | Blend | Portmanteau word — "Which one? Name a particular blend. The word itself is French for a coat-carrier."
+- Arvo | Brekky | Servo | Avo | Maccas | Straya | Ambo | Bottle-o — "Australian shorthand, clipped from a longer word rather than blended from two."
 - Refused without a reason (near misses of real answers): Tiger | Horse | Donkey

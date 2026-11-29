@@ -12,7 +12,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 1: what most people say (6)
 
-- Cumulus — Cotton wool cloud | Fluffy cloud | Cumulus cloud | Cu | Cotton candy cloud | Cotton wool | Popcorn cloud | Popcorn cumulus | Heap cloud
+- Cumulus — Cotton wool cloud | Fluffy cloud | Cumulus cloud | Cu | Cotton candy cloud | Cotton wool | Popcorn cloud | Popcorn cumulus | Heap cloud | Puffy cloud | Woolpack | Woolpack cloud
 - Cirrus — Cirrus cloud | Ci | Wispy cloud | Ice cloud
 - Stratus — Stratus cloud | St | Layer cloud | Sheet cloud
 - Cumulonimbus — Thundercloud | Thunderhead | Storm cloud | Cumulonimbus cloud | Cb | Thunderstorm cloud | Hail cloud
@@ -26,17 +26,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Stratocumulus — Stratocumulus cloud | Sc
 - Cirrocumulus — Mackerel sky | Cirrocumulus cloud | Cc
 - Cirrostratus — Cirrostratus cloud | Cs
-- Lenticular cloud — Lenticular | Lenticularis | Altocumulus lenticularis | Wave cloud | Lennie | UFO cloud | Cirrocumulus lenticularis | Stratocumulus lenticularis | Stack of plates | Pancake cloud | Altocumulus standing lenticular | ACSL | Standing wave cloud
+- Lenticular cloud — Lenticular | Lenticularis | Altocumulus lenticularis | Wave cloud | Lennie | UFO cloud | Cirrocumulus lenticularis | Stratocumulus lenticularis | Stack of plates | Pancake cloud | Altocumulus standing lenticular | ACSL | Standing wave cloud | Lee wave cloud
 - Mammatus — Mamma | Mammatus cloud | Mammatocumulus | Cirrus mamma | Cirrocumulus mamma | Altocumulus mamma | Altostratus mamma | Stratocumulus mamma | Cumulonimbus mamma | Cirrus mammatus | Cirrocumulus mammatus | Altocumulus mammatus | Altostratus mammatus | Stratocumulus mammatus | Cumulonimbus mammatus
 - Fog — Fog bank | Fog cloud | Pea-souper | Pea soup fog | London fog
 - Contrail — Vapour trail | Vapor trail | Condensation trail | Homogenitus | Cirrus homogenitus | Aviaticus | Contrail cloud
-- Pyrocumulus — Fire cloud | Flammagenitus | Cumulus flammagenitus | Pyrocumulus cloud
+- Pyrocumulus — Fire cloud | Flammagenitus | Cumulus flammagenitus | Pyrocumulus cloud | Bushfire cloud
 - Mist — Mist cloud | Scotch mist
 
 ### Tier 3: known to fans (17)
 
 - Noctilucent — Noctilucent cloud | Polar mesospheric cloud | Night-shining cloud | NLC
-- Nacreous — Nacreous cloud | Mother-of-pearl cloud | Mother-of-pearl | Polar stratospheric cloud | PSC
+- Nacreous — Nacreous cloud | Mother-of-pearl cloud | Mother-of-pearl | Polar stratospheric cloud | PSC | Polar stratospheric
 - Shelf cloud — Arcus | Cumulus arcus | Cumulonimbus arcus | Shelf
 - Funnel cloud — Tuba | Cumulus tuba | Cumulonimbus tuba | Funnel
 - Wall cloud — Murus | Cumulonimbus murus | Wall
@@ -45,10 +45,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Virga — Fallstreaks | Jellyfish cloud | Cirrocumulus virga | Altocumulus virga | Altostratus virga | Nimbostratus virga | Stratocumulus virga | Cumulus virga | Cumulonimbus virga | Virga cloud
 - Fallstreak hole — Hole-punch cloud | Punch-hole cloud | Cavum | Cirrocumulus cavum | Altocumulus cavum | Stratocumulus cavum | Fallstreak hole cloud
 - Kelvin-Helmholtz cloud — Kelvin-Helmholtz | Fluctus | Billow cloud | Kelvin-Helmholtz wave | Cirrus fluctus | Altocumulus fluctus | Stratocumulus fluctus | Stratus fluctus | Cumulus fluctus | Billow | KH cloud
-- Pileus — Cap cloud | Scarf cloud | Cumulus pileus | Cumulonimbus pileus | Pileus cloud
-- Castellanus — Altocumulus castellanus | Castellatus | Turret cloud | Cirrus castellanus | Cirrocumulus castellanus | Stratocumulus castellanus | Castellanus cloud
+- Pileus — Cap cloud | Scarf cloud | Cumulus pileus | Cumulonimbus pileus | Pileus cloud | Hood cloud | Hat cloud
+- Castellanus — Altocumulus castellanus | Castellatus | Turret cloud | Cirrus castellanus | Cirrocumulus castellanus | Stratocumulus castellanus | Castellanus cloud | Cumulus castellanus
 - Uncinus — Cirrus uncinus | Mares' tails | Mare's tail | Uncinus cloud
-- Congestus — Cumulus congestus | Towering cumulus | Congestus cloud | TCU
+- Congestus — Cumulus congestus | Towering cumulus | Congestus cloud | TCU | Cauliflower cloud
 - Fractus — Stratus fractus | Cumulus fractus | Fractostratus | Fractocumulus | Scud | Fractus cloud
 - Pyrocumulonimbus — PyroCb | Cumulonimbus flammagenitus | Fire thunderstorm | Pyrocumulonimbus cloud
 - Supercell — Supercell cloud | Supercell thunderstorm | Supercell storm
@@ -73,7 +73,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Velum — Veil cloud | Cumulus velum | Cumulonimbus velum | Velum cloud
 - Pannus — Altostratus pannus | Nimbostratus pannus | Cumulus pannus | Cumulonimbus pannus | Pannus cloud | Fractonimbus
 - Cumulus homogenitus — Stratus homogenitus | Stratocumulus homogenitus | Cooling tower cloud | Power station cloud | Industrial cloud | Cumulus homogenitus cloud
-- Iridescent cloud — Rainbow cloud | Iridescent
+- Iridescent cloud — Rainbow cloud | Iridescent | Cloud iridescence
 - Chinook arch — Chinook arch cloud
 - Tule fog — Tule fog cloud
 

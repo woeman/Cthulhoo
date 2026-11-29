@@ -523,6 +523,11 @@
    "tier": 3
   },
   {
+   "answer": "Tex-Mex",
+   "tier": 3,
+   "lore": "Texan plus Mexican, on one plate."
+  },
+  {
    "answer": "Megxit",
    "tier": 4
   },
@@ -1043,6 +1048,41 @@
    "tier": 4
   },
   {
+   "answer": "Prequel",
+   "aliases": [
+    "Prequels"
+   ],
+   "tier": 4,
+   "lore": "Pre plus sequel: the story before the story."
+  },
+  {
+   "answer": "Workation",
+   "tier": 4,
+   "lore": "Work plus vacation, the holiday with a laptop."
+  },
+  {
+   "answer": "Adorkable",
+   "tier": 4,
+   "lore": "Adorable plus dork."
+  },
+  {
+   "answer": "Mathlete",
+   "aliases": [
+    "Mathletes"
+   ],
+   "tier": 4,
+   "lore": "Maths plus athlete."
+  },
+  {
+   "answer": "Obamacare",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Obama plus care, more glued than blended. The deep is being lenient."
+    }
+   ]
+  },
+  {
    "answer": "Comintern",
    "tier": 5
   },
@@ -1080,6 +1120,9 @@
   },
   {
    "answer": "Schnoodle",
+   "aliases": [
+    "Shnoodle"
+   ],
    "tier": 5
   },
   {
@@ -1259,6 +1302,222 @@
    "tier": 5
   },
   {
+   "answer": "Blotch",
+   "tier": 5,
+   "lore": "Blot plus botch, the dictionaries reckon."
+  },
+  {
+   "answer": "Glocal",
+   "tier": 5,
+   "lore": "Global plus local: thinking of both at once."
+  },
+  {
+   "answer": "Skyjack",
+   "aliases": [
+    "Skyjacking",
+    "Skyjacker"
+   ],
+   "tier": 5,
+   "lore": "Sky plus hijack."
+  },
+  {
+   "answer": "Linner",
+   "tier": 5,
+   "lore": "Lunch plus dinner, eaten somewhere in between."
+  },
+  {
+   "answer": "Billary",
+   "tier": 5,
+   "lore": "Bill plus Hillary, a pairing the press coined in the 1990s."
+  },
+  {
+   "answer": "Sexpert",
+   "tier": 5
+  },
+  {
+   "answer": "Womance",
+   "tier": 5,
+   "lore": "Woman plus romance, the bromance's counterpart."
+  },
+  {
+   "answer": "Clamato",
+   "tier": 5,
+   "lore": "Clam plus tomato, a juice that is exactly as it sounds."
+  },
+  {
+   "answer": "Cybrarian",
+   "tier": 5,
+   "lore": "Cyber plus librarian."
+  },
+  {
+   "answer": "Fauxhawk",
+   "tier": 5,
+   "lore": "Faux plus mohawk: the haircut without the commitment."
+  },
+  {
+   "answer": "Hasbro",
+   "tier": 5,
+   "lore": "Hassenfeld plus Brothers, the family who founded it."
+  },
+  {
+   "answer": "Moobs",
+   "tier": 5,
+   "lore": "Man plus boobs."
+  },
+  {
+   "answer": "Motorama",
+   "tier": 5,
+   "lore": "Motor plus panorama: General Motors' travelling car show."
+  },
+  {
+   "answer": "Gaybourhood",
+   "aliases": [
+    "Gayborhood"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Coronacoaster",
+   "tier": 5,
+   "lore": "Corona plus rollercoaster, the ups and downs of 2020."
+  },
+  {
+   "answer": "Quarantini",
+   "tier": 5,
+   "lore": "Quarantine plus martini."
+  },
+  {
+   "answer": "Greedflation",
+   "tier": 5,
+   "lore": "Greed plus inflation."
+  },
+  {
+   "answer": "Momager",
+   "aliases": [
+    "Mumager"
+   ],
+   "tier": 5,
+   "lore": "Mom plus manager."
+  },
+  {
+   "answer": "Voluntourism",
+   "tier": 5,
+   "lore": "Volunteer plus tourism."
+  },
+  {
+   "answer": "Aussiedoodle",
+   "tier": 5,
+   "lore": "Australian shepherd plus poodle."
+  },
+  {
+   "answer": "Jackapoo",
+   "aliases": [
+    "Jackadoodle"
+   ],
+   "tier": 5,
+   "lore": "Jack Russell plus poodle."
+  },
+  {
+   "answer": "Sheepadoodle",
+   "tier": 5,
+   "lore": "Old English sheepdog plus poodle."
+  },
+  {
+   "answer": "Shih-poo",
+   "aliases": [
+    "Shoodle"
+   ],
+   "tier": 5,
+   "lore": "Shih tzu plus poodle."
+  },
+  {
+   "answer": "Morkie",
+   "tier": 5,
+   "lore": "Maltese plus Yorkie."
+  },
+  {
+   "answer": "Chorkie",
+   "tier": 5,
+   "lore": "Chihuahua plus Yorkie."
+  },
+  {
+   "answer": "Bordoodle",
+   "tier": 5,
+   "lore": "Border collie plus poodle."
+  },
+  {
+   "answer": "Smash",
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "Smack plus mash, the dictionaries guess. The deep is being lenient."
+    }
+   ]
+  },
+  {
+   "answer": "Flare",
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "Flame plus glare, perhaps; the dictionaries hedge. The deep is being lenient."
+    }
+   ]
+  },
+  {
+   "answer": "Clash",
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "Clap plus crash, some say; others say it's only the noise. The deep is being lenient."
+    }
+   ]
+  },
+  {
+   "answer": "Crunk",
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "Crazy plus drunk, or so the story goes. The deep is being lenient."
+    }
+   ]
+  },
+  {
+   "answer": "Bodacious",
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "Bold plus audacious, by way of an old dialect word. The deep is being lenient."
+    }
+   ]
+  },
+  {
+   "answer": "Telstra",
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "Telecom plus Australia, give or take a few letters. The deep is being lenient."
+    }
+   ]
+  },
+  {
+   "answer": "Vegemite",
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "Vegetable plus a wink at Marmite, its British rival. The deep is being lenient."
+    }
+   ]
+  },
+  {
+   "answer": "Spotify",
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "Spot plus identify, the founders decided after the fact. The deep is being lenient."
+    }
+   ]
+  },
+  {
    "answer": "Slithy",
    "tier": 6,
    "lore": "Humpty Dumpty's example: lithe and slimy. 'You see it's like a portmanteau,' he says, coining the sense."
@@ -1316,7 +1575,8 @@
     "Yuppie",
     "Ikea",
     "ASAP",
-    "Acronym"
+    "Acronym",
+    "Qantas"
    ],
    "reason": "An acronym, built from initial letters, not a blend."
   },
@@ -1378,6 +1638,19 @@
     "Portmanteau word"
    ],
    "reason": "Which one? Name a particular blend. The word itself is French for a coat-carrier."
+  },
+  {
+   "answer": "Arvo",
+   "aliases": [
+    "Brekky",
+    "Servo",
+    "Avo",
+    "Maccas",
+    "Straya",
+    "Ambo",
+    "Bottle-o"
+   ],
+   "reason": "Australian shorthand, clipped from a longer word rather than blended from two."
   }
  ],
  "decoys": [

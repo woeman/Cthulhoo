@@ -28,8 +28,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Appendix — Vermiform appendix
 - Gallbladder
-- Small intestine — Small bowel | Small intestines
-- Large intestine — Large bowel | Large intestines
+- Small intestine — Small bowel | Small intestines | Little intestine
+- Large intestine — Large bowel | Large intestines | Big intestine
 - Eyes — Eye | Eyeball | Eyeballs
 - Ears — Ear
 - Tongue
@@ -448,7 +448,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Lymph — "A fluid. The glands it flows through would count."
 - Fat | Adipose tissue | Body fat | Blubber — "A tissue, though it makes hormones like a gland."
 - Cartilage | Gristle — "A tissue, found in many organs, not one itself."
-- Cell | Neuron | Red blood cell | White blood cell | Platelet | Stem cell | Sperm | Egg | Ovum — "A single cell, far too small to be an organ."
+- Cell | Neuron | Red blood cell | White blood cell | Platelet | Stem cell | Sperm | Egg | Ovum | Kupffer cells — "A single cell, far too small to be an organ."
 - Hair | Eyelash | Eyebrow | Beard | Moustache | Mustache — "Dead keratin, grown by the skin. Not an organ."
 - Nails | Fingernail | Toenail — "Hard keratin, grown by the skin. Not an organ."
 - Bile | Saliva | Urine | Mucus | Snot | Phlegm | Tears | Sweat | Earwax | Semen | Cerebrospinal fluid | Aqueous humour | Aqueous humor | Stomach acid — "A fluid the body makes, not an organ."

@@ -61,7 +61,9 @@
     "Blanc Fumé grape",
     "Sauvignon",
     "Sauv",
-    "Savvy"
+    "Savvy",
+    "Sav",
+    "Sav B"
    ],
    "tier": 1,
    "lenient": [
@@ -69,7 +71,9 @@
      "said": [
       "Savvy B",
       "Savvy B grape",
-      "Savvy"
+      "Savvy",
+      "Sav",
+      "Sav B"
      ],
      "line": "Wine-bar slang. The deep will not be ordering it that way. Counted."
     }
@@ -237,7 +241,8 @@
     "Prugnolo Gentile grape",
     "Nielluccio grape",
     "Sangiovese Grosso grape",
-    "Sangioveto grape"
+    "Sangioveto grape",
+    "Sangio"
    ],
    "tier": 2,
    "lore": "Its name is said to come from sanguis Jovis, Latin for 'the blood of Jupiter'."
@@ -356,7 +361,15 @@
     "Moscato Rosa",
     "Brown Muscat",
     "Muscat Hamburg",
-    "Muscat of Hamburg"
+    "Muscat of Hamburg",
+    "Frontignac",
+    "Frontignan",
+    "Muscat à Petits Grains",
+    "Rutherglen Muscat",
+    "Lexia",
+    "Muscat Gordo Blanco",
+    "Gordo Blanco",
+    "Gordo"
    ],
    "tier": 2,
    "lore": "One of the oldest grape families, and one of the few whose wines taste of fresh grapes."
@@ -364,7 +377,10 @@
   {
    "answer": "Sémillon",
    "aliases": [
-    "Sémillon grape"
+    "Sémillon grape",
+    "Hunter Semillon",
+    "Hunter Valley Semillon",
+    "Hunter River Riesling"
    ],
    "tier": 2
   },
@@ -810,7 +826,8 @@
     "PX",
     "Pedro Jiménez",
     "Pedro Ximénez grape",
-    "Pedro Jiménez grape"
+    "Pedro Jiménez grape",
+    "Pedro"
    ],
    "tier": 3
   },
@@ -3109,6 +3126,21 @@
    "tier": 5
   },
   {
+   "answer": "Doradillo",
+   "tier": 5,
+   "lore": "A Spanish grape once planted across Australia for fortified wine and brandy."
+  },
+  {
+   "answer": "Crouchen",
+   "aliases": [
+    "Clare Riesling",
+    "Cape Riesling",
+    "Paarl Riesling"
+   ],
+   "tier": 5,
+   "lore": "A French grape long sold in Australia and South Africa under Riesling's name."
+  },
+  {
    "answer": "Žametovka",
    "aliases": [
     "Žametna črnina",
@@ -3255,7 +3287,18 @@
     "Margaret River",
     "Mendoza",
     "Stellenbosch",
-    "Vino Nobile di Montepulciano"
+    "Vino Nobile di Montepulciano",
+    "Sauternes",
+    "Sauterne",
+    "Central Otago",
+    "McLaren Vale",
+    "Yarra Valley",
+    "Clare Valley",
+    "Eden Valley",
+    "Mudgee",
+    "Rutherglen",
+    "King Valley",
+    "Tamar Valley"
    ],
    "reason": "A region, not a grape."
   },
@@ -3291,7 +3334,16 @@
     "Auslese",
     "Kabinett",
     "Trockenbeerenauslese",
-    "Grand cru"
+    "Grand cru",
+    "Sparkling",
+    "Bubbles",
+    "Bubbly",
+    "Fizz",
+    "Goon",
+    "Goon bag",
+    "Cask wine",
+    "Bag of goon",
+    "Box wine"
    ],
    "reason": "A style, not a grape."
   },
@@ -3324,7 +3376,19 @@
     "Cuvée",
     "Blend",
     "Bull's Blood",
-    "Egri Bikavér"
+    "Egri Bikavér",
+    "Cab Merlot",
+    "Cabernet Merlot",
+    "Cab Sav Merlot",
+    "Shiraz Viognier",
+    "Shiraz Cabernet",
+    "Cabernet Shiraz",
+    "SBS",
+    "SSB",
+    "Sem Sav",
+    "Sem Sauv",
+    "Semillon Sauvignon Blanc",
+    "Sauvignon Blanc Semillon"
    ],
    "reason": "A blend of grapes, not one."
   },
@@ -3403,7 +3467,29 @@
     "Apothic",
     "Kendall-Jackson",
     "Robert Mondavi",
-    "Beringer"
+    "Beringer",
+    "Penfolds Grange",
+    "Brown Brothers",
+    "Banrock Station",
+    "Coolabah",
+    "Passion Pop",
+    "Fruity Lexia",
+    "McGuigan",
+    "De Bortoli",
+    "Yalumba",
+    "Henschke",
+    "Hill of Grace",
+    "Wynns",
+    "Rosemount",
+    "Tyrrell's",
+    "Kim Crawford",
+    "Villa Maria",
+    "Stoneleigh",
+    "Brancott Estate",
+    "Grant Burge",
+    "Peter Lehmann",
+    "Rawson's Retreat",
+    "Seppelt"
    ],
    "reason": "A brand, not a grape."
   }

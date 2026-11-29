@@ -6,7 +6,7 @@ Rules: Any named trophy, cup, shield, plate or belt in sport, plus famous prizes
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (432 answers)
+## Accepted now (452 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -14,15 +14,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - FIFA World Cup Trophy — World Cup | Wold Cup | World Cup trophy | FIFA World Cup
 - FA Cup — Football Association Challenge Cup | Emirates FA Cup
-- Stanley Cup — Lord Stanley's Cup | Lord Stanley's Mug | Dominion Hockey Challenge Cup | Stanley
+- Stanley Cup — Lord Stanley's Cup | Lord Stanley's Mug | Dominion Hockey Challenge Cup | Stanley | NHL trophy | NHL cup | NHL championship trophy
 - The Ashes — Ashes urn | The urn | Women's Ashes
-- Claret Jug — Golf Champion Trophy | Open Championship trophy | The Open trophy
-- Webb Ellis Cup — William Webb Ellis Cup | Webb Ellis | Rugby World Cup | Rugby World Cup trophy | William Webb Ellis Trophy | Webb Ellis Trophy
-- Vince Lombardi Trophy — Lombardi Trophy | Lombardi | Super Bowl trophy | Vince Lombardi
+- Claret Jug — Golf Champion Trophy | Open Championship trophy | The Open trophy | British Open trophy
+- Webb Ellis Cup — William Webb Ellis Cup | Webb Ellis | Rugby World Cup | Rugby World Cup trophy | William Webb Ellis Trophy | Webb Ellis Trophy | Bill
+- Vince Lombardi Trophy — Lombardi Trophy | Lombardi | Super Bowl trophy | Vince Lombardi | NFL trophy | NFL championship trophy
 - Ryder Cup
 - Davis Cup
 - Green Jacket — Masters green jacket
-- European Cup — European Champion Clubs' Cup | Big Ears | Old Big Ears | Champions League trophy | UEFA Champions League trophy
+- European Cup — European Champion Clubs' Cup | Big Ears | Old Big Ears | Champions League trophy | UEFA Champions League trophy | Champions League cup | UEFA Champions League cup
 - America's Cup — Auld Mug | Hundred Guinea Cup
 
 ### Tier 2: common (27)
@@ -30,21 +30,21 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jules Rimet Trophy — Jules Rimet | Jules Rimet Cup
 - League Cup — EFL Cup | Carabao Cup | Football League Cup | Milk Cup | Littlewoods Cup | Rumbelows Cup | Coca-Cola Cup | Worthington Cup | Carling Cup | Capital One Cup
 - Community Shield — Charity Shield | FA Community Shield | FA Charity Shield
-- UEFA Cup — Europa League trophy | UEFA Europa League trophy
+- UEFA Cup — Europa League trophy | UEFA Europa League trophy | Europa League cup
 - Copa América
 - Copa Libertadores — Libertadores
 - Copa del Rey — King's Cup
-- Premier League trophy — Premiership trophy
+- Premier League trophy — Premiership trophy | EPL trophy | Prem trophy | Premier League cup | English Premier League trophy
 - Calcutta Cup
 - Bledisloe Cup — Bledisloe
 - Heineken Cup — Champions Cup | Heineken Champions Cup | Investec Champions Cup | European Rugby Champions Cup
 - Challenge Cup — Rugby League Challenge Cup
-- Larry O'Brien Trophy — Larry O'Brien | Larry O'Brien Championship Trophy | NBA championship trophy
+- Larry O'Brien Trophy — Larry O'Brien | Larry O'Brien Championship Trophy | NBA championship trophy | O'Brien Trophy | NBA trophy | NBA Finals trophy | NBA champions trophy
 - Heisman Trophy — Heisman | Heisman Memorial Trophy
 - Wanamaker Trophy — Wanamaker | Rodman Wanamaker Trophy | PGA Championship trophy
 - Solheim Cup
 - Billie Jean King Cup — Fed Cup | Federation Cup | BJK Cup
-- Venus Rosewater Dish — Rosewater Dish | Wimbledon trophy
+- Venus Rosewater Dish — Rosewater Dish | Wimbledon trophy | Venus Rosewater | Wimbledon plate | Wimbledon dish
 - Lonsdale Belt — Lonsdale | Lonsdale Challenge Belt
 - Melbourne Cup
 - Cheltenham Gold Cup — Gold Cup
@@ -70,11 +70,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Coppa Italia
 - Coupe de France
 - FIFA Women's World Cup trophy — Women's World Cup
-- Six Nations Trophy
+- Six Nations Trophy — Six Nations Championship trophy
 - Currie Cup
-- Ranfurly Shield — Ranfurly
+- Ranfurly Shield — Ranfurly | Log o' Wood | Log of Wood
 - Grey Cup
-- Commissioner's Trophy — World Series trophy
+- Commissioner's Trophy — World Series trophy | MLB trophy | MLB championship trophy
 - Conn Smythe Trophy — Conn Smythe
 - Walker Cup
 - Curtis Cup
@@ -83,7 +83,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hopman Cup
 - Laver Cup
 - Coupe des Mousquetaires — Musketeers' Cup | Musketeers Trophy | French Open trophy
-- Gentlemen's Singles Trophy
+- Gentlemen's Singles Trophy — Wimbledon Cup
 - Border–Gavaskar Trophy — BGT
 - Ranji Trophy
 - Sheffield Shield
@@ -100,17 +100,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Gold Glove — Rawlings Gold Glove | Gold Glove Award
 - Golden Glove
 - Golden Ball
-- AFL premiership cup — Premiership cup | AFL trophy
+- AFL premiership cup — Premiership cup | AFL trophy | AFL Cup | AFL premiership trophy | AFL Grand Final trophy
 - Little Brown Jug
 - Meisterschale — Bundesliga trophy | Salad bowl | Salatschüssel
 - Super League trophy
 - Brownlow Medal — Brownlow
 - Scudetto
 - Asia Cup — Asia Cup trophy
-- MLS Cup — Philip F. Anschutz Trophy | Anschutz Trophy
+- MLS Cup — Philip F. Anschutz Trophy | Anschutz Trophy | MLS trophy | Major League Soccer trophy
 - Bill Russell Trophy — Bill Russell NBA Finals MVP Award
 
-### Tier 4: obscure (94)
+### Tier 4: obscure (99)
 
 - Scottish League Cup — Premier Sports Cup | Viaplay Cup
 - Welsh Cup
@@ -126,8 +126,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Women's FA Cup — Adobe Women's FA Cup
 - European Challenge Cup — EPCR Challenge Cup | Amlin Challenge Cup
 - Triple Crown — Triple Crown trophy
-- State of Origin Shield — Origin Shield | State of Origin trophy
-- Provan-Summons Trophy — NRL premiership trophy | NRL trophy
+- State of Origin Shield — Origin Shield | State of Origin trophy | Origin trophy
+- Provan-Summons Trophy — NRL premiership trophy | NRL trophy | Provan-Summons | NRL Grand Final trophy
 - Lance Todd Trophy
 - Presidents' Trophy
 - Hart Trophy — Hart Memorial Trophy
@@ -143,7 +143,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Silver Slugger — Silver Slugger Award
 - Seve Trophy
 - Vardon Trophy — Harry Vardon Trophy
-- Masters Trophy
+- Masters Trophy — Augusta trophy
 - Wightman Cup
 - United Cup
 - Norman Brookes Challenge Cup — Norman Brookes Cup | Australian Open trophy
@@ -183,8 +183,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sports Personality of the Year trophy — Sports Personality of the Year | SPOTY | BBC Sports Personality of the Year
 - Puskás Award — Puskás
 - Hexagoal — Ligue 1 trophy
-- Norm Smith Medal
-- Dally M Medal
+- Norm Smith Medal — Norm Smith
+- Dally M Medal — Dally M
 - U.S. Open Trophy
 - Coppa Campioni d'Italia — Serie A trophy
 - Golden Boy — Golden Boy Award
@@ -206,8 +206,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Emperor's Cup
 - Red jersey — Maillot rojo
 - White jersey — Maillot blanc | Maglia bianca
+- Australia Cup — FFA Cup | Australia Cup trophy
+- J. J. Giltinan Shield — Giltinan Shield
+- Allan Border Medal — AB Medal
+- Netball World Cup trophy — Netball World Cup
+- Golden Slipper — Golden Slipper Stakes
 
-### Tier 5: expert (244)
+### Tier 5: expert (259)
 
 - Anglo-Italian Cup
 - Full Members' Cup — Simod Cup | Zenith Data Systems Cup
@@ -221,12 +226,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Doddie Weir Cup
 - Auld Alliance Trophy
 - Freedom Cup
-- Mandela Challenge Plate
+- Mandela Challenge Plate — Mandela Plate
 - Hopetoun Cup
 - Lansdowne Cup
 - Puma Trophy
 - Tom Richards Cup
-- Paul Barrière Trophy — Rugby League World Cup trophy
+- Paul Barrière Trophy — Rugby League World Cup trophy | Rugby League World Cup
 - Harry Sunderland Trophy
 - Man of Steel
 - Calder Trophy — Calder Memorial Trophy
@@ -287,7 +292,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Harley J. Earl Trophy — Harley Earl Trophy | Daytona 500 trophy
 - Lorenzo Bandini Trophy — Bandini Trophy
 - Gordon Bennett Cup
-- Peter Brock Trophy
+- Peter Brock Trophy — Brock Trophy | Bathurst trophy | Bathurst 1000 trophy
 - Diamond Challenge Sculls — Diamond Sculls
 - Ladies' Challenge Plate
 - Wingfield Sculls
@@ -375,7 +380,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Minto Cup
 - Woodlawn Vase
 - August Belmont Trophy
-- Kentucky Derby Trophy
+- Kentucky Derby Trophy — Kentucky Derby cup
 - Saudi Cup
 - Hong Kong Cup
 - Goodwood Cup
@@ -453,6 +458,21 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ella-Mobbs Trophy
 - Trophée des Bicentenaires
 - Baskerville Shield
+- Tattersall Cup — Tattersall's Cup | Sydney to Hobart trophy | Sydney Hobart trophy | Sydney to Hobart cup
+- J. H. Illingworth Trophy — Illingworth Trophy
+- John Eales Medal
+- Commonwealth Bank Trophy
+- Grand National trophy — Grand National cup
+- A-League Championship trophy — A-League trophy | A-Leagues trophy | A-League Championship | A-League Grand Final trophy
+- Big Bash trophy — BBL trophy | Big Bash League trophy | KFC BBL trophy | WBBL trophy
+- Super Netball trophy — Suncorp Super Netball trophy | Super Netball Championship trophy
+- NBL Championship trophy — NBL trophy | NBL Grand Final trophy
+- WNBL Championship trophy — WNBL trophy | WNBL Grand Final trophy
+- AFLW premiership cup — AFLW trophy | AFLW premiership trophy | AFLW cup | AFLW Grand Final trophy
+- NRLW premiership trophy — NRLW trophy | NRLW Grand Final trophy | NRLW premiership cup
+- Super Rugby trophy — Super Rugby Pacific trophy
+- Trofeo Senza Fine — Endless Trophy | Giro trophy | Giro d'Italia trophy
+- The Everest — Everest trophy
 
 ### Tier 6: rare jackpots (3)
 
@@ -460,12 +480,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Floyd of Rosedale
 - Challenge Belt — Open Championship belt
 
-## Refused on purpose (19)
+## Refused on purpose (24)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Champions League | UEFA Champions League | Europa League | UEFA Europa League | Conference League | Europa Conference League | UEFA Conference League | Nations League | UEFA Nations League — "That's the competition. Its trophy has a name of its own."
-- Premier League | La Liga | Serie A | Bundesliga | Ligue 1 | Super League | NRL | AFL | Eredivisie | Premiership | Six Nations | Six Nations Championship | MLS | Major League Soccer | NFL | NBA | NHL | MLB | IPL | Super Rugby — "That's the league. Name its trophy."
+- Premier League | La Liga | Serie A | Bundesliga | Ligue 1 | Super League | NRL | AFL | Eredivisie | Premiership | Six Nations | Six Nations Championship | MLS | Major League Soccer | NFL | NBA | NHL | MLB | IPL | Super Rugby | A-League | A-Leagues | Big Bash | Big Bash League | BBL | WBBL | NBL | WNBL | Super Netball | Suncorp Super Netball | AFLW | NRLW — "That's the league. Name its trophy."
 - Super Bowl — "That's the game. Its trophy is named after a famous coach."
 - World Series — "That's the series. Its trophy has a plainer name."
 - NBA Finals | NBA Championship — "That's the series. Its trophy is named after a former commissioner."
@@ -483,3 +503,8 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Trophy | Cup | Plate | Shield | Belt | Trophy cabinet — "Name one in particular."
 - Holy Grail — "A legend, not a sports trophy."
 - Lanterne rouge — "The name for the last rider home, not a prize."
+- State of Origin | State of Origin series | Origin — "That's the series. Its winners lift a shield."
+- Grand Final | NRL Grand Final | AFL Grand Final | AFLW Grand Final — "That's the match. Name the trophy its winners lift."
+- Bathurst 1000 | Bathurst | The Great Race — "That's the race. Its winners take home a trophy named after Peter Brock."
+- Kentucky Derby | Grand National | Indianapolis 500 | Indy 500 | Daytona 500 — "That's the race. Name the trophy its winner takes home."
+- Grand Final trophy — "Which grand final? The AFL and the NRL each lift a trophy of their own."

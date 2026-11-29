@@ -541,6 +541,22 @@
    "tier": 5
   },
   {
+   "answer": "Slapdown",
+   "tier": 5
+  },
+  {
+   "answer": "Pared-down",
+   "tier": 5
+  },
+  {
+   "answer": "Dress-down",
+   "tier": 5
+  },
+  {
+   "answer": "Dressed-down",
+   "tier": 5
+  },
+  {
    "answer": "Adnoun",
    "tier": 6,
    "lore": "An adjective doing a noun's job, like 'meek' in 'Blessed are the meek'. It rhymes with noun, naturally."
@@ -578,7 +594,11 @@
     "Pronouns",
     "Nightgowns",
     "Countdowns",
-    "Breakdowns"
+    "Breakdowns",
+    "Uptowns",
+    "Sundowns",
+    "Lockdowns",
+    "Meltdowns"
    ],
    "reason": "The S spoils the rhyme."
   },
@@ -599,7 +619,15 @@
     "Browned",
     "Gowned",
     "Downed",
-    "Clowned"
+    "Clowned",
+    "Crowd",
+    "Loud",
+    "Cloud",
+    "Proud",
+    "Shroud",
+    "Allowed",
+    "Aloud",
+    "Renowned"
    ],
    "reason": "Close, but the D on the end spoils it."
   },
@@ -657,7 +685,13 @@
     "Frowning",
     "Crowning",
     "Downy",
-    "Browning"
+    "Browning",
+    "Downer",
+    "Sundowner",
+    "Browny",
+    "Clowny",
+    "Frowny",
+    "Towny"
    ],
    "reason": "An extra syllable spoils it."
   },
@@ -719,6 +753,65 @@
     "James Brown"
    ],
    "reason": "A name, not an everyday word."
+  },
+  {
+   "answer": "Down under",
+   "reason": "Ends in under, so it rhymes with thunder. Down on its own would do."
+  },
+  {
+   "answer": "Brownout",
+   "aliases": [
+    "Brown-nose",
+    "Brownstone",
+    "Downturn",
+    "Downpour",
+    "Downhill",
+    "Downstairs",
+    "Downward",
+    "Downwards",
+    "Downfall",
+    "Downside",
+    "Download",
+    "Downgrade",
+    "Downsize",
+    "Downstream",
+    "Downwind",
+    "Townhouse",
+    "Townsfolk",
+    "Township"
+   ],
+   "reason": "It starts with the rhyme, but it ends somewhere else."
+  },
+  {
+   "answer": "Now",
+   "aliases": [
+    "How",
+    "Cow",
+    "Wow",
+    "Plow",
+    "Plough",
+    "Brow",
+    "Prow",
+    "Vow",
+    "Chow",
+    "Scow",
+    "Dhow",
+    "Thou",
+    "Pow",
+    "Ow",
+    "Allow",
+    "Endow",
+    "Somehow",
+    "Eyebrow",
+    "Highbrow",
+    "Lowbrow",
+    "Anyhow",
+    "Meow",
+    "Miaow",
+    "Bough",
+    "Kowtow"
+   ],
+   "reason": "Close, but it stops short: no N, no rhyme."
   }
  ],
  "section": "Word play"
