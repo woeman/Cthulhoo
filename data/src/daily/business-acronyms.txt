@@ -1,0 +1,119 @@
+id: business-acronyms
+text: Name an acronym or abbreviation used in business.
+category: language
+flavor: KPIs, ROI and a meeting about the meeting. The deep has only one acronym: RIP.
+rules: Any acronym or abbreviation common in business, work, finance or the office, by its letters or what they stand for.
+---
+1 CEO | Chief Executive Officer
+1 ASAP | As soon as possible
+1 HR | Human resources
+1 GST | Goods and services tax
+1 Ltd | Limited
+1 Pty Ltd | Pty | Proprietary limited
+1 Inc | Incorporated
+2 CFO | Chief Financial Officer
+2 COO | Chief Operating Officer
+2 CTO | Chief Technology Officer
+2 CMO | Chief Marketing Officer
+2 KPI | Key performance indicator | KPIs
+2 ROI | Return on investment
+2 B2B | Business to business
+2 B2C | Business to consumer
+2 IPO | Initial public offering
+2 GDP | Gross domestic product
+2 VAT | Value added tax
+2 ABN | Australian Business Number
+2 ACN | Australian Company Number
+2 TFN | Tax file number
+2 ATO | Australian Taxation Office
+2 ASX | Australian Securities Exchange
+2 ASIC | Australian Securities and Investments Commission
+2 ACCC
+2 EOFY | End of financial year
+2 EOD | End of day
+2 COB | Close of business
+2 OOO | Out of office
+2 FYI | For your information
+2 TBC | To be confirmed
+2 TBA | To be announced
+2 ETA | Estimated time of arrival
+2 RSVP
+2 AGM | Annual general meeting
+2 PR | Public relations
+2 IT | Information technology
+3 R&D | Research and development
+3 P&L | Profit and loss
+3 EBITDA
+3 EBIT
+3 EPS | Earnings per share
+3 P/E | PE ratio | Price to earnings
+3 NPV | Net present value
+3 IRR | Internal rate of return
+3 CAGR
+3 YoY | Year on year
+3 QoQ | Quarter on quarter
+3 YTD | Year to date
+3 MTD
+3 FY | Financial year
+3+ Q1 | Q2 | Q3 | Q4
+3 SWOT | SWOT analysis
+3 SMART | SMART goals
+3 OKR | OKRs | Objectives and key results
+3 USP | Unique selling point | Unique selling proposition
+3 CRM | Customer relationship management
+3 ERP | Enterprise resource planning
+3 SaaS | Software as a service
+3 SME | SMEs | Small and medium enterprises
+3 MVP | Minimum viable product
+3 SEO | Search engine optimisation
+3 PPC | Pay per click
+3 CTA | Call to action
+3 CSR | Corporate social responsibility
+3 ESG | Environmental, social and governance
+3 NDA | Non-disclosure agreement
+3 MOU | Memorandum of understanding
+3 SLA | Service level agreement
+3+ RFP / Request for proposal | RFQ | RFT / Request for tender
+3 PO | Purchase order
+3 COGS | Cost of goods sold
+3+ AR / Accounts receivable | AP / Accounts payable
+3+ GAAP | IFRS
+3+ CPA | CA / Chartered accountant
+3 MBA
+3 WFH | Work from home
+3 PTO | Paid time off
+3 KYC | Know your customer
+3 AML | Anti-money laundering
+3 FMCG | Fast-moving consumer goods
+3 M&A | Mergers and acquisitions
+3 LBO | Leveraged buyout
+3 VC | Venture capital
+3 PE | Private equity
+3 AUM | Assets under management
+3+ NFP / Not for profit | NGO
+4 JV | Joint venture
+4+ OHS | WHS / Work health and safety
+4 PAYG | Pay as you go
+4 FBT | Fringe benefits tax
+4 CGT | Capital gains tax
+4 BAS | Business activity statement
+4 SMSF | Self-managed super fund
+4 RBA | Reserve Bank of Australia
+4 CPI | Consumer price index
+4~ FOMO :: More internet slang than business, but markets run on it. The deep allows it.
+4~ TL;DR | TLDR :: Internet slang rather than business, but every inbox needs it. The deep allows it.
+4 AOB | Any other business
+4 WIP | Work in progress
+4~ LOL :: Texting slang, not business. The deep laughed and let it in.
+4 BYOD | Bring your own device
+4 SOP | Standard operating procedure
+4 SKU | Stock keeping unit
+4 RRP | Recommended retail price
+4 POS | Point of sale
+4 EFTPOS
+4 BNPL | Buy now pay later
+4+ LTV / Lifetime value | CAC / Customer acquisition cost
+4 NPS | Net promoter score
+4+ ARR | MRR
+6 Quango | QUANGO :: A quasi-autonomous non-governmental organisation: a body paid for by government but run at arm's length. The word was coined in the 1960s.
+x Acronym | Abbreviation | Business | Office | Meeting | Email :: Which one? The deep wants the letters.

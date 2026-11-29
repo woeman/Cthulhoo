@@ -1,0 +1,73 @@
+id: money-slang
+text: Give a slang word for money.
+category: language
+flavor: Dough, moolah, a pineapple or two. The deep calls it ballast.
+rules: Any slang or informal word for money, cash or a particular note or sum, from anywhere English is spoken.
+---
+1 Dough
+1 Cash
+1 Bucks | Buck
+1 Moolah | Moola
+1 Bread
+1 Quid
+1 Dosh
+2 Loot
+2~ Bling :: More jewellery than cash. The deep accepts the sparkle.
+2 Coin | Coins | Coinage
+2 Wonga
+2 Readies | The readies
+2 Lolly
+2 Brass
+2 Folding | Folding stuff | Folding money
+2 Greenbacks | Greenback
+2 Benjamins | Benjamin | Bens
+2 Grand | Grands | G
+2 K | Ks
+2 Pineapple | Pineapples
+2 Lobster | Lobsters
+2 Prawn | Prawns
+2 Blue swimmer | Blue swimmers | Blue
+2 Green | Greens | The green stuff
+2~ Bacon :: Bring home the bacon. The deep allows it.
+2 Cheddar | Cheese
+2 Paper
+2 Scratch
+2 Simoleons | Simoleon
+2 Clams | Clam
+2 Smackers | Smackeroos
+2 Bones | Bone
+2 Clams
+3 Wad | A wad
+3 Stash
+3 Ackers
+3 Lucre | Filthy lucre
+3 Gelt
+3 Shekels | Shekel
+3 Rhino
+3 Tin
+3 Lettuce
+3 Cabbage
+3 Bob | Bob's worth
+3+ Fiver | Tenner | Twenty | Fifty | Hundred
+3 Pony
+3 Monkey
+3 Score
+3 Ton
+3 Bag | A bag
+3 Shrapnel
+3 Bits | Two bits
+3 Sawbuck | Fin | Double sawbuck
+3 C-note | C note | Century
+3 Large | Large ones
+3 Racks | Rack
+3 Bands | Band
+3 Guap | Gwop
+3 Mazuma
+3 Boodle
+3+~ Pocket money | Pin money | Mad money | Funny money | Monopoly money :: An everyday phrase for a kind of money. The deep allows it.
+3+~ Peanuts | Chicken feed | Small change :: For a little money. The deep counts it.
+4 Megabucks | Big bucks | Mega bucks
+4~ Cha-ching | Ka-ching :: The sound rather than the money. The deep allows it.
+4 Brass razoo
+6 Spondulicks | Spondulix | Spondoolies :: An old American word for money from the 1850s. Nobody is quite sure where it came from, which the deep finds charming.
+x Money | Currency | Dollar | Dollars | Pound | Pounds | Euro | Note | Notes :: The proper word, not slang. Give the deep some slang.
