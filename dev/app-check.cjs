@@ -64,16 +64,18 @@ const answersFor = (text) => {
   if (facts.workers === 0) pass('No service worker: the game is read from the files inside the app.');
   else fail('A service worker was registered inside the app.');
 
-  // ---- the back button closes a sheet, and the app stays in front
-  await page.getByRole('button', { name: 'Settings', exact: true }).click();
-  await page.waitForSelector('.sheet', { timeout: 10000 });
-  await shot('02-settings');
-  const buzzes = await page.locator('.sheet label.setting', { hasText: 'Vibration' }).count();
-  if (buzzes) pass('Settings offers vibration.');
-  else fail('Settings does not offer vibration.');
-  await sh('input keyevent KEYCODE_BACK');
-  if (await until(page.waitForSelector('.sheet', { state: 'detached', timeout: 8000 })) && (await focus()).includes(PKG)) pass('The back button closes the sheet on top and the app stays open.');
-  else fail(`The back button did not close the sheet (in front: ${await focus()}).`);
+  // ---- the back button closes a sheet, and the app stays in front (tried at the first question, where the bar with Settings shows)
+  const backButton = async () => {
+    await page.getByRole('button', { name: 'Settings', exact: true }).click();
+    await page.waitForSelector('.sheet', { timeout: 10000 });
+    await shot('02-settings');
+    const buzzes = await page.locator('.sheet label.setting', { hasText: 'Vibration' }).count();
+    if (buzzes) pass('Settings offers vibration.');
+    else fail('Settings does not offer vibration.');
+    await sh('input keyevent KEYCODE_BACK');
+    if (await until(page.waitForSelector('.sheet', { state: 'detached', timeout: 8000 })) && (await focus()).includes(PKG)) pass('The back button closes the sheet on top and the app stays open.');
+    else fail(`The back button did not close the sheet (in front: ${await focus()}).`);
+  };
 
   // ---- a whole dive, unsaved and uncounted (?fresh), so the census never hears of it
   await page.goto(`${new URL(facts.href).origin}/?fresh`);
@@ -90,7 +92,10 @@ const answersFor = (text) => {
       const list = answersFor(text);
       if (!list.length) throw new Error(`no answers known for the question "${flat(text)}"`);
       const word = list[(q * 3) % list.length];
-      if (q === 0) await shot('03-question');
+      if (q === 0) {
+        await shot('03-question');
+        await backButton();
+      }
       await page.fill('input.answer', word);
       await page.press('input.answer', 'Enter');
       await page.waitForSelector('.reveal-screen', { timeout: 30000 });
