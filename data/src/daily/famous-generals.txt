@@ -1,0 +1,264 @@
+id: famous-generals
+text: Name a famous general or army commander.
+category: history
+flavor: Maps on the table, candles low, a decision before dawn. The deep keeps the names of the fallen.
+rules: Any real general, marshal or land commander from any era, by name or well-known title. Admirals do not count.
+---
+1 Napoleon | Napoleon Bonaparte | Bonaparte | Napolean | Napoleon I
+1 Julius Caesar | Caesar | Julius Ceasar
+1 Alexander the Great | Alexander | Alexander of Macedon
+1 Hannibal | Hannibal Barca
+1 George Washington | Washington
+1 Duke of Wellington | Wellington | Arthur Wellesley | The Iron Duke
+1 George Patton | Patton | General Patton
+1 Dwight Eisenhower | Eisenhower | Ike
+1 Douglas MacArthur | MacArthur | Macarthur
+1 Sun Tzu | Sun Zi | Sunzi
+1 John Monash | Monash | Sir John Monash
+2 Robert E. Lee | Robert E Lee | Robert Lee | General Lee
+2 Ulysses S. Grant | Ulysses Grant | Ulysses S Grant | General Grant
+2 Stonewall Jackson | Thomas Jackson
+2 William Tecumseh Sherman | Sherman
+2 Erwin Rommel | Rommel | Desert Fox
+2 Bernard Montgomery | Montgomery | Monty
+2 Georgy Zhukov | Zhukov | Georgi Zhukov
+2 Genghis Khan | Chinggis Khan | Temujin | Ghengis Khan
+2 Attila | Attila the Hun
+2 Saladin | Salah ad-Din | Salahuddin
+2 Charlemagne
+2 William the Conqueror | William I
+2 Joan of Arc | Jeanne d'Arc | Saint Joan
+2 Scipio Africanus | Scipio
+2 Spartacus
+2 Mark Antony | Marc Antony | Antony
+2 Pompey | Pompey the Great
+2 Leonidas | King Leonidas
+2 Xerxes
+2 Cyrus the Great | Cyrus
+2 Ramesses II | Ramses II | Ramesses the Great
+2 Charles de Gaulle | De Gaulle
+2 Ferdinand Foch | Foch
+2 Douglas Haig | Haig
+2 Kitchener | Lord Kitchener | Herbert Kitchener
+2 Colin Powell | Powell
+2 Norman Schwarzkopf | Stormy Norman | Schwarzkopf
+2 Omar Bradley | Bradley
+2 George Custer | Custer | George Armstrong Custer
+2 Simón Bolívar | Simon Bolivar | Bolivar | El Libertador
+2 José de San Martín | San Martin | Jose de San Martin
+2 Giuseppe Garibaldi | Garibaldi
+2 Oliver Cromwell | Cromwell
+2 Vo Nguyen Giap | Giap | Võ Nguyên Giáp
+2 Tokugawa Ieyasu | Ieyasu
+2 Oda Nobunaga | Nobunaga
+2 Toyotomi Hideyoshi | Hideyoshi
+2 Shaka Zulu | Shaka | Chaka
+2 Crazy Horse
+2 Sitting Bull
+2 Geronimo
+2 Harry Chauvel | Chauvel
+2 Peter Cosgrove | Cosgrove
+2 Thomas Blamey | Blamey
+2 Pompey Elliott | Harold Elliott
+3 Belisarius
+3 Khalid ibn al-Walid | Khalid ibn Walid
+3 Tariq ibn Ziyad | Tariq
+3 Timur | Tamerlane | Tamburlaine
+3 Subutai | Subotai
+3 Kublai Khan
+3 Baybars
+3 El Cid | Rodrigo Díaz de Vivar | Rodrigo Diaz
+3 Charles Martel
+3 Richard the Lionheart | Richard I | Lionheart
+3 Edward the Black Prince | Black Prince
+3 Henry V
+3 Robert the Bruce | Robert Bruce
+3 William Wallace | Wallace
+3 Owain Glyndŵr | Owain Glyndwr | Owen Glendower
+3 Boudica | Boadicea | Boudicca
+3 Vercingetorix
+3 Arminius | Hermann
+3 Marius | Gaius Marius
+3 Sulla
+3 Agrippa | Marcus Agrippa
+3 Germanicus
+3 Trajan
+3 Epaminondas
+3 Themistocles
+3 Miltiades
+3 Pyrrhus | Pyrrhus of Epirus
+3 Philip II of Macedon | Philip II
+3 Hamilcar Barca | Hamilcar
+3 Hasdrubal
+3 Fabius Maximus | Fabius | Cunctator
+3 Thutmose III
+3 Sargon of Akkad | Sargon
+3 Ashurbanipal
+3 Nebuchadnezzar
+3 Chandragupta Maurya | Chandragupta
+3 Ashoka | Asoka
+3 Babur
+3 Akbar
+3 Shivaji
+3 Ranjit Singh
+3 Tipu Sultan
+3 Bai Qi
+3 Han Xin
+3 Cao Cao
+3 Zhuge Liang
+3 Guan Yu
+3 Yue Fei
+3 Qi Jiguang
+3 Zhu De
+3 Lin Biao
+3 Takeda Shingen
+3 Uesugi Kenshin
+3 Minamoto no Yoshitsune | Yoshitsune
+3 Tomoyuki Yamashita | Yamashita
+3 Gustavus Adolphus
+3 Wallenstein | Albrecht von Wallenstein
+3 Tilly | Count Tilly
+3 Turenne
+3 Condé | Conde | Great Condé
+3 Vauban
+3 Marlborough | Duke of Marlborough | John Churchill
+3 Prince Eugene | Eugene of Savoy
+3 Frederick the Great | Frederick II
+3 Alexander Suvorov | Suvorov
+3 Mikhail Kutuzov | Kutuzov
+3 Blücher | Blucher
+3 Michel Ney | Marshal Ney | Ney
+3 Joachim Murat | Murat
+3 Louis-Nicolas Davout | Davout
+3 Jean Lannes | Lannes
+3 Archduke Charles
+3 Carl von Clausewitz | Clausewitz
+3 Helmuth von Moltke | Moltke
+3 Paul von Hindenburg | Hindenburg
+3 Erich Ludendorff | Ludendorff
+3 Philippe Pétain | Philippe Petain | Petain
+3 Joseph Joffre | Joffre
+3 Robert Nivelle | Nivelle
+3 John Pershing | Pershing | Black Jack Pershing
+3 Allenby | Edmund Allenby
+3~ T. E. Lawrence | Lawrence of Arabia | TE Lawrence :: A colonel, not a general, though he led a desert army of sorts. The deep counts him.
+3 Mustafa Kemal Atatürk | Ataturk | Mustafa Kemal
+3 Otto Liman von Sanders | Liman von Sanders
+3 Ian Hamilton
+3 William Birdwood | Birdwood
+3 Brudenell White | Cyril Brudenell White
+3 William Bridges
+3 Leslie Morshead | Morshead | Ming the Merciless
+3 Sydney Rowell
+3 George Vasey
+3 Bernard Freyberg | Freyberg
+3 Arthur Currie | Currie
+3 William Slim | Slim | Uncle Bill
+3 Claude Auchinleck | Auchinleck | The Auk
+3 Archibald Wavell | Wavell
+3 Harold Alexander | Alexander of Tunis
+3 Orde Wingate | Wingate
+3 Alan Brooke | Alanbrooke
+3 Heinz Guderian | Guderian
+3 Erich von Manstein | Manstein
+3 Gerd von Rundstedt | Rundstedt
+3 Friedrich Paulus | Paulus
+3 Walter Model | Model
+3 Konstantin Rokossovsky | Rokossovsky
+3 Ivan Konev | Konev
+3 Vasily Chuikov | Chuikov
+3 Aleksandr Vasilevsky | Vasilevsky
+3 Mark Clark
+3 Joseph Stilwell | Vinegar Joe | Stilwell
+3 Matthew Ridgway | Ridgway
+3 Jonathan Wainwright | Wainwright
+3 Claire Chennault | Chennault
+3 Curtis LeMay | LeMay
+3 Hap Arnold | Henry Arnold
+3 Chiang Kai-shek | Chiang Kai shek
+3 William Westmoreland | Westmoreland
+3 Creighton Abrams | Abrams
+3 David Petraeus | Petraeus
+3 Stanley McChrystal | McChrystal
+3 Moshe Dayan | Dayan
+3 Ariel Sharon
+3 Yitzhak Rabin
+3 Gamal Abdel Nasser | Nasser
+3 Toussaint Louverture | Toussaint L'Ouverture
+3 Bernardo O'Higgins | O'Higgins
+3 Antonio José de Sucre | Sucre
+3 Antonio López de Santa Anna | Santa Anna
+3 Pancho Villa
+3 Emiliano Zapata | Zapata
+3 Winfield Scott
+3 Andrew Jackson
+3 Nathanael Greene
+3 Benedict Arnold
+3 Lafayette | Marquis de Lafayette
+3 Cornwallis | Charles Cornwallis
+3 James Wolfe | Wolfe
+3 Montcalm
+3 Isaac Brock | Brock
+3 Tecumseh
+3 Philip Sheridan | Sheridan
+3 George McClellan | McClellan
+3 George Meade | Meade
+3 James Longstreet | Longstreet
+3 J.E.B. Stuart | JEB Stuart | Jeb Stuart
+3 Joseph Hooker | Hooker
+3 Ambrose Burnside | Burnside
+3 Joshua Chamberlain
+3 Red Cloud
+3 Cetshwayo
+3 Menelik II | Menelik
+3 Samori Ture | Samory Touré
+3 Yaa Asantewaa
+3 Rani of Jhansi | Lakshmibai | Rani Lakshmibai
+4 Narses
+4 Aetius | Flavius Aetius
+4 Stilicho
+4 Aurelian
+4 Sertorius
+4 Lucullus
+4 Lysander
+4 Brasidas
+4 Xenophon
+4 Iphicrates
+4 Parmenion
+4 Seleucus | Seleucus I
+4 Ptolemy I | Ptolemy
+4 Antigonus | Antigonus One-Eyed
+4 Jan Žižka | Jan Zizka
+4 John Hunyadi | Hunyadi
+4 Skanderbeg
+4 Jan Sobieski | John III Sobieski | Sobieski
+4 Bertrand du Guesclin | du Guesclin
+4 Gonzalo de Córdoba | Gran Capitán | Gonzalo de Cordoba
+4 Duke of Alba | Alba
+4 Hernán Cortés | Hernan Cortes | Cortes
+4 Francisco Pizarro | Pizarro
+4 Nader Shah
+4 Zheng Chenggong | Koxinga
+4 Lachit Borphukan
+4 Bajirao | Bajirao I
+4 Tran Hung Dao | Trần Hưng Đạo
+4 Le Loi
+4 Eulji Mundeok
+4 Józef Piłsudski | Jozef Pilsudski | Pilsudski
+4 Carl Gustaf Mannerheim | Mannerheim
+4 Tadeusz Kościuszko | Tadeusz Kosciuszko
+4 Casimir Pulaski | Pulaski
+4 Friedrich von Steuben | von Steuben | Baron von Steuben
+4 Horatio Gates
+4 Daniel Morgan
+4 Paul von Lettow-Vorbeck | Lettow-Vorbeck
+4 Henri Guisan
+4 Philippe Leclerc | Leclerc
+4 Jean de Lattre de Tassigny | de Lattre
+4 Alphonse Juin | Juin
+4 Władysław Anders | Wladyslaw Anders
+6 Fu Hao :: A queen and general of China's Shang dynasty around 1200 BC who led armies of thousands. Her untouched tomb was found at Anyang in 1976.
+6 Zenobia :: A queen of Palmyra in Syria who led her armies against Rome around AD 270 and took Egypt, before the emperor Aurelian defeated her.
+x General | Commander | Marshal | Field marshal | Colonel | Captain | Soldier | Army :: Which general? The deep wants a name.
+x Horatio Nelson | Nelson | Francis Drake | Drake | Isoroku Yamamoto | Yamamoto | Chester Nimitz | Nimitz | Yi Sun-sin | Admiral Yi :: An admiral or sea captain. The deep wants a commander on land.
+x Colonel Sanders | Major Tom | General Grievous | Captain America | Captain Hook :: A rank in a name, not a real commander.

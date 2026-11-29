@@ -1,0 +1,393 @@
+# Name a rock band.
+
+Question id: `rock-bands` · category: culture · source: `data/daily-more.json`
+
+Rules: Any rock band of any style (classic, punk, metal, grunge, indie, pub rock), from any country, by its band name.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (359 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (10)
+
+- The Beatles — The Beetles
+- Queen
+- AC/DC
+- The Rolling Stones — The Stones
+- Led Zeppelin — Led Zepplin | Led Zep | Zeppelin
+- Nirvana
+- Pink Floyd — Floyd
+- U2
+- INXS
+- Coldplay
+
+### Tier 2: common (70)
+
+- Midnight Oil — The Oils
+- Cold Chisel — Chisel
+- Foo Fighters — Foos
+- Guns N' Roses — Guns and Roses | GNR
+- Metallica
+- The Who
+- Red Hot Chili Peppers — Chili Peppers | RHCP | Red Hot Chilli Peppers | Chilli Peppers
+- Pearl Jam
+- Green Day
+- Oasis
+- Radiohead
+- The Killers
+- Arctic Monkeys
+- Fleetwood Mac
+- The Doors
+- Aerosmith
+- Bon Jovi
+- Kiss
+- Black Sabbath — Sabbath
+- Iron Maiden
+- Def Leppard
+- Van Halen
+- Eagles
+- Deep Purple
+- The Clash
+- Sex Pistols
+- Ramones
+- The Police
+- Dire Straits
+- Genesis
+- The Cure
+- The Smiths
+- R.E.M.
+- Muse
+- Blur
+- Linkin Park
+- Imagine Dragons
+- Kings of Leon
+- The White Stripes
+- The Strokes
+- Silverchair
+- Powderfinger
+- Crowded House
+- Men at Work
+- Hunters & Collectors
+- The Angels — The Angels from Angel City | Angel City
+- Rose Tattoo
+- Australian Crawl
+- Wolfmother
+- Jet
+- The Living End
+- Spiderbait
+- You Am I
+- The Church
+- Tame Impala
+- King Gizzard & the Lizard Wizard — King Gizzard | King Gizz
+- Skyhooks
+- The Easybeats
+- Daddy Cool
+- Mental As Anything
+- Hoodoo Gurus
+- Noiseworks
+- Icehouse
+- Divinyls
+- Boom Crash Opera
+- The Screaming Jets
+- Grinspoon
+- Something for Kate
+- Regurgitator
+- Eskimo Joe
+
+### Tier 3: known to fans (247)
+
+- The Vines
+- Airbourne
+- Rush
+- The Kinks
+- The Beach Boys
+- Creedence Clearwater Revival — CCR | Creedence
+- Lynyrd Skynyrd — Lynyrd Skynard | Leonard Skynyrd
+- ZZ Top
+- Journey
+- Boston
+- Toto
+- Foreigner
+- Styx
+- Status Quo
+- Thin Lizzy
+- Motörhead
+- Judas Priest
+- Slayer
+- Megadeth
+- Pantera
+- Soundgarden
+- Alice in Chains
+- Stone Temple Pilots — STP
+- Smashing Pumpkins
+- Rage Against the Machine — RATM
+- System of a Down — SOAD
+- Blink-182
+- The Offspring
+- Weezer
+- Fall Out Boy
+- Paramore
+- My Chemical Romance — MCR
+- Evanescence
+- Nickelback
+- Creed
+- 3 Doors Down — Three Doors Down
+- Bush
+- Pixies
+- Sonic Youth
+- Talking Heads
+- Joy Division
+- New Order
+- The Stone Roses
+- Pulp
+- Suede
+- Franz Ferdinand
+- Kasabian
+- The Libertines
+- Arcade Fire
+- The Black Keys
+- Queens of the Stone Age — QOTSA
+- Tool
+- Slipknot
+- Korn
+- Limp Bizkit
+- Deftones
+- Rammstein
+- Scorpions
+- Europe
+- Jefferson Airplane — Jefferson Starship | Starship
+- The Grateful Dead
+- The Velvet Underground
+- Cream
+- The Yardbirds
+- The Animals
+- Yes
+- Jethro Tull
+- King Crimson
+- Supertramp
+- Electric Light Orchestra — ELO
+- Steely Dan
+- Heart
+- The Pretenders
+- Blondie
+- Duran Duran
+- Simple Minds
+- Tears for Fears
+- Mötley Crüe
+- Twisted Sister
+- Poison
+- Whitesnake
+- Bad Company
+- Free
+- The Hives
+- Nine Inch Nails — NIN
+- Placebo
+- Manic Street Preachers — Manics
+- Stereophonics
+- Snow Patrol
+- Keane
+- The Verve
+- Travis
+- Elbow
+- Biffy Clyro
+- Royal Blood
+- Foals
+- The 1975
+- Måneskin
+- Ghost
+- Greta Van Fleet
+- The Saints
+- Radio Birdman
+- The Go-Betweens
+- The Triffids
+- The Birthday Party
+- Nick Cave and the Bad Seeds — The Bad Seeds
+- The Superjesus
+- Custard
+- The Cruel Sea
+- The Whitlams
+- Things of Stone and Wood
+- Weddings Parties Anything
+- The Sunnyboys
+- The Models
+- Mondo Rock
+- The Choirboys
+- Dragon
+- Sherbet
+- Masters Apprentices
+- Billy Thorpe and the Aztecs — The Aztecs
+- The Sports
+- Ganggajang
+- Gyroscope
+- Kisschasy
+- Violent Soho
+- DMA's
+- Ocean Alley
+- Lime Cordiale
+- The Rubens
+- Gang of Youths
+- Middle Kids
+- Amyl and the Sniffers
+- The Chats
+- Dune Rats
+- Bodyjar
+- Frenzal Rhomb
+- Parkway Drive
+- Northlane
+- The Amity Affliction
+- Karnivool
+- Dead Letter Circus
+- Tumbleweed
+- Jebediah
+- Pond
+- The Temper Trap
+- Birds of Tokyo
+- Thirsty Merc
+- Hoobastank
+- Incubus
+- Audioslave
+- Velvet Revolver
+- Mudhoney
+- Melvins
+- Screaming Trees
+- Hole
+- L7
+- Bikini Kill
+- Sleater-Kinney
+- The Runaways
+- Joan Jett and the Blackhearts — The Blackhearts
+- The Stooges — Iggy and the Stooges
+- MC5
+- New York Dolls
+- Television
+- Patti Smith Group
+- The Damned
+- Buzzcocks
+- The Jam
+- Stiff Little Fingers
+- The Undertones
+- Siouxsie and the Banshees — The Banshees
+- Bauhaus
+- The Sisters of Mercy
+- The Jesus and Mary Chain
+- My Bloody Valentine
+- Ride
+- Slowdive
+- The Replacements
+- Hüsker Dü
+- Dinosaur Jr
+- Black Flag
+- Dead Kennedys
+- Bad Religion
+- Fugazi
+- Rancid
+- NOFX
+- Pennywise
+- Sum 41
+- Good Charlotte
+- Simple Plan
+- Yellowcard
+- Jimmy Eat World
+- Brand New
+- Taking Back Sunday
+- Thirty Seconds to Mars
+- Panic! at the Disco
+- The All-American Rejects
+- Interpol
+- Yeah Yeah Yeahs
+- The National
+- Vampire Weekend
+- Modest Mouse
+- The Shins
+- Death Cab for Cutie
+- Wilco
+- The War on Drugs
+- Cage the Elephant
+- Bring Me the Horizon — BMTH
+- Avenged Sevenfold
+- Mastodon
+- Opeth
+- Gojira
+- Sepultura
+- Anthrax
+- Testament
+- Dio
+- Rainbow
+- Blue Öyster Cult
+- Cheap Trick
+- The Cars
+- Kansas
+- REO Speedwagon
+- Survivor
+- Big Country
+- The Waterboys
+- Echo & the Bunnymen
+- The Stranglers
+- XTC
+- The Byrds
+- Buffalo Springfield
+- Crosby, Stills, Nash & Young — CSNY | Crosby Stills and Nash
+- Little Feat
+- The Allman Brothers Band — Allman Brothers
+- The Zombies
+- The Hollies
+- The Small Faces — The Faces
+- Procol Harum
+- The Moody Blues
+- Traffic
+- Emerson, Lake & Palmer — ELP
+- Golden Earring
+- Alice Cooper
+- T. Rex
+- Roxy Music
+- Slade
+- Sweet
+- Wings
+
+### Tier 4: obscure (31)
+
+- The Celibate Rifles
+- Hard-Ons
+- The Cosmic Psychos
+- Magic Dirt
+- Ratcat
+- The Hummingbirds
+- The Clouds
+- The Atlantics
+- Buffalo
+- Coloured Balls
+- The Dingoes
+- Jo Jo Zep and the Falcons
+- Machinations
+- The Johnnys
+- Painters and Dockers
+- The Scientists
+- Died Pretty
+- The Lime Spiders
+- Children Collide
+- Cog
+- The Mark of Cain
+- Minor Threat
+- Uriah Heep
+- Hawkwind
+- Wire
+- The Fall
+- Gang of Four
+- Wishbone Ash
+- Focus
+- Can
+- Mott the Hoople
+
+### Tier 6: rare jackpots (1)
+
+- The Missing Links
+
+## Refused on purpose (3)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Rock | Rock and roll | Band | Heavy metal | Punk | Grunge — "Which band? The deep wants a name."
+- Bruce Springsteen | Jimmy Barnes | John Farnham | David Bowie | Elvis Presley | Elvis — "A solo singer, not a band."
+- One Direction | Backstreet Boys | Spice Girls | ABBA — "A pop group, not a rock band."

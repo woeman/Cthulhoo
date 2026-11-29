@@ -1,0 +1,179 @@
+id: southeast-asian-cities
+text: Name a city in Southeast Asia.
+category: geography
+flavor: Monsoon rain on tin roofs, scooters in the steam, temples in the jungle. The warm sea is never far.
+rules: Any city or large town in Southeast Asia, from Myanmar to Timor-Leste and the Philippines, by its local or English name.
+---
+1 Bangkok | Krung Thep
+1 Singapore
+1 Kuala Lumpur | KL
+1 Jakarta | Djakarta
+1 Manila
+1 Ho Chi Minh City | Saigon | HCMC
+1 Hanoi
+1 Phuket
+1 Denpasar
+2 Ubud
+2 Kuta
+2 Seminyak
+2 Chiang Mai
+2 Pattaya
+2 Phnom Penh
+2 Siem Reap
+2 Vientiane
+2 Luang Prabang
+2 Yangon | Rangoon
+2 Mandalay
+2 Naypyidaw | Nay Pyi Taw
+2 Bandar Seri Begawan
+2 Dili
+2 Penang | George Town | Georgetown
+2 Malacca | Melaka
+2 Kota Kinabalu
+2 Kuching
+2 Langkawi
+2 Cebu | Cebu City
+2 Davao | Davao City
+2 Quezon City
+2 Makati
+2 Boracay
+2 Da Nang | Danang
+2 Hoi An
+2 Hue | Huế
+2 Nha Trang
+2 Ha Long | Halong
+2 Yogyakarta | Jogja | Jogjakarta
+2 Surabaya
+2 Bandung
+2 Krabi
+3 Medan
+3 Semarang
+3 Makassar | Ujung Pandang
+3 Palembang
+3 Pekanbaru
+3 Padang
+3 Banda Aceh | Aceh
+3 Balikpapan
+3 Samarinda
+3 Pontianak
+3 Banjarmasin
+3 Manado
+3 Ambon
+3 Jayapura
+3 Kupang
+3 Mataram
+3 Malang
+3 Solo | Surakarta
+3 Bogor
+3 Batam
+3 Nusantara
+3 Sanur
+3 Canggu
+3 Nusa Dua
+3 Johor Bahru | JB
+3 Ipoh
+3 Putrajaya
+3 Shah Alam
+3 Petaling Jaya
+3 Kota Bharu
+3 Kuantan
+3 Seremban
+3 Sandakan
+3 Miri
+3 Alor Setar
+3 Cameron Highlands
+3 Ayutthaya
+3 Sukhothai
+3 Chiang Rai
+3 Hua Hin
+3 Ko Samui | Koh Samui
+3 Khon Kaen
+3 Udon Thani
+3 Nakhon Ratchasima | Korat
+3 Hat Yai
+3 Surat Thani
+3 Kanchanaburi
+3 Pai
+3 Battambang
+3 Sihanoukville
+3 Kampot
+3 Kep
+3 Pakse
+3 Vang Vieng
+3 Bagan | Pagan
+3 Inle Lake | Nyaungshwe
+3 Mawlamyine | Moulmein
+3 Bago | Pegu
+3 Sittwe
+3 Haiphong | Hai Phong
+3 Can Tho
+3 Dalat | Da Lat
+3 Vung Tau
+3 Sapa | Sa Pa
+3 Phu Quoc
+3 Quy Nhon
+3 Mui Ne
+3 Dien Bien Phu
+3 Baguio
+3 Iloilo
+3 Zamboanga
+3 Cagayan de Oro
+3 Bacolod
+3 Puerto Princesa
+3 El Nido
+3 Tagaytay
+3 Vigan
+3 Legazpi
+3 Tacloban
+3 Angeles | Angeles City
+3 Baucau
+4 Bukittinggi
+4 Tanjung Pinang
+4 Jambi
+4 Bengkulu
+4 Cirebon
+4 Tasikmalaya
+4 Ternate
+4 Sorong
+4 Labuan Bajo
+4 Labuan
+4 Bintulu
+4 Sibu
+4 Taiping
+4 Kuala Terengganu
+4 Kangar
+4 Lampang
+4 Nan
+4 Mae Hong Son
+4 Nong Khai
+4 Ubon Ratchathani
+4 Trang
+4 Kratie
+4 Kampong Cham
+4 Savannakhet
+4 Phonsavan
+4 Luang Namtha
+4 Myitkyina
+4 Taunggyi
+4 Pyin Oo Lwin | Maymyo
+4 Dawei
+4 Pathein
+4 Nam Dinh
+4 Vinh
+4 Buon Ma Thuot
+4 Pleiku
+4 Lao Cai
+4 Dumaguete
+4 Tuguegarao
+4 Cotabato
+4 Marawi
+4 General Santos
+4 Ormoc
+4 Kuala Belait
+4 Seria
+4 Maliana
+6 Mrauk U :: A temple-strewn town in Myanmar's Rakhine State, once capital of the rich Arakan kingdom whose port drew Portuguese, Dutch and Persian traders.
+6 Trowulan :: A village in East Java on the site of Majapahit's capital, seat of the great Hindu-Buddhist empire that ruled much of the archipelago in the 1300s.
+x City | Town | Asia | Southeast Asia | Thailand | Vietnam | Indonesia | Bali | Java | Borneo | Malaysia :: That is a country or an island. Which city?
+x Angkor Wat | Borobudur :: A great temple site, not a city today.
+x Hong Kong | Taipei | Guangzhou | Kolkata | Dhaka :: A city in Asia, but outside Southeast Asia.

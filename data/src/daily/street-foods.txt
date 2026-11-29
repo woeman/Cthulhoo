@@ -1,0 +1,243 @@
+id: street-foods
+text: Name a street food.
+category: food
+flavor: Smoke from a cart, a queue at a stall, something hot wrapped in paper. Night markets run late, down here too.
+rules: Any food commonly sold and eaten on the street, from carts, stalls, vans or markets, anywhere in the world.
+---
+1 Hot dog | Hot dogs | Hotdog | Frankfurter | Frank | Sausage in a bun
+1 Taco | Tacos | Street tacos
+1 Kebab | Kebabs | Doner kebab | Döner | Doner | Kabab
+1 Sausage sizzle | Snag | Snags | Sausage in bread | Bunnings sausage | Democracy sausage | Sausage sanga
+1 Pretzel | Pretzels | Soft pretzel
+1 Churros | Churro
+1 Hot chips | Chips | Fries | French fries | Hot chippies
+1 Pie | Meat pie | Pies | Pie floater | Pie cart
+1 Fairy floss | Cotton candy | Candy floss | Candyfloss
+1 Crêpe | Crepe | Crepes | Crêpes
+2 Falafel | Falafels | Felafel
+2 Shawarma | Shwarma | Chicken shawarma
+2 Gyros | Gyro | Yiros | Souvlaki
+2 Burrito | Burritos
+2 Quesadilla | Quesadillas
+2 Elote | Mexican street corn | Corn on the cob | Grilled corn | Esquites
+2 Tamale | Tamales
+2 Empanada | Empanadas
+2 Arepa | Arepas
+2 Pupusa | Pupusas
+2 Satay | Sate | Satay sticks | Satay skewers
+2 Skewers | Kebab sticks
+2 Yakitori
+2 Dumplings | Dumpling | Jiaozi | Gyoza
+2 Bao | Bao buns | Steamed buns | Baozi | Gua bao
+2 Spring rolls | Spring roll
+2 Dim sim | Dim sims
+2 Banh mi | Bánh mì | Bahn mi | Vietnamese roll | Pork roll
+2 Pho | Phở
+2 Pad thai | Phad thai
+2 Takoyaki | Octopus balls
+2 Okonomiyaki
+2 Taiyaki
+2 Ramen
+2 Onigiri | Rice ball
+2 Jianbing
+2 Stinky tofu
+2 Egg waffle | Bubble waffle | Gai daan jai
+2 Fish balls | Curry fish balls | Fishballs
+2 Tteokbokki | Ddeokbokki | Topokki
+2 Hotteok
+2 Korean corn dog | Corn dog | Dagwood dog | Pluto pup | Dippy dog
+2 Samosa | Samosas
+2 Pani puri | Golgappa | Gol gappa | Puchka | Panipuri
+2 Bhel puri | Bhelpuri | Chaat | Papdi chaat
+3 Vada pav | Vada pao
+3 Pav bhaji
+3 Pakora | Pakoras | Bhaji | Onion bhaji
+3 Kathi roll | Kati roll | Frankie
+3 Dosa | Masala dosa
+3 Jalebi
+3 Roti canai | Roti prata | Murtabak
+3 Nasi lemak
+3 Char kway teow | Char kuey teow
+2 Laksa
+3 Hainanese chicken rice | Chicken rice
+3 Martabak
+3 Lumpia
+3 Balut
+3 Isaw
+2 Fish and chips | Fish n chips | Fish 'n' chips
+2 Burger | Burgers | Hamburger | Cheeseburger
+2 Pizza slice | Pizza | Slice of pizza
+3 Bratwurst | Currywurst | Wurst | Bratwurst in a roll
+3 Pommes | Frites | Belgian fries
+3 Poffertjes
+3 Stroopwafel | Stroopwafels
+3 Herring | Raw herring | Haring
+3 Kibbeling
+2 Waffle | Waffles | Belgian waffle
+3 Roasted chestnuts | Chestnuts | Hot chestnuts
+3 Roasted nuts | Candied nuts | Hot nuts | Gebrannte Mandeln
+3 Langos | Lángos
+3 Trdelník | Trdelnik | Chimney cake | Kürtőskalács
+2 Arancini
+3 Panelle | Pane e panelle
+3 Supplì | Suppli
+3 Lampredotto
+2 Gelato | Ice cream | Soft serve | Mr Whippy | Ice cream cone
+3 Pastel de nata | Portuguese tart
+3 Bifana
+3 Simit
+3 Gözleme | Gozleme
+3 Lahmacun
+3 Kokoreç | Kokorec
+3 Balık ekmek | Balik ekmek | Fish sandwich
+3 Börek | Borek | Burek
+3 Manakish | Manoushe
+3 Koshari | Kushari
+3 Bunny chow
+3 Boerewors roll | Boerewors | Boerie roll
+3 Suya
+3 Puff-puff | Puff puff
+3 Rolex | Ugandan rolex
+3 Mandazi
+3 Bake and shark
+3 Doubles
+3 Jerk chicken
+3 Beef patty | Jamaican patty
+3 Poutine
+3 Pierogi
+3 Beavertails | Beaver tail
+3 Funnel cake
+3 Cheesesteak | Philly cheesesteak
+3 Lobster roll
+3 Pulled pork | Pulled pork sandwich
+3 Halal cart | Chicken over rice
+3 Knish
+3 Bagel | Bagels
+3 Donut | Doughnut | Doughnuts | Donuts | Jam donut | Hot jam doughnut
+3 Popcorn
+3 Toffee apple | Candy apple | Caramel apple
+3 Nachos
+3 Loaded fries | Dirty fries | Chilli cheese fries
+3 Halloumi fries
+3 Toastie | Toasted sandwich | Jaffle | Grilled cheese
+3 Bacon and egg roll | Egg and bacon roll | Bacon roll
+3 Kransky
+4 Choripán | Choripan
+4 Anticuchos
+4 Salteñas | Saltena
+4 Acarajé | Acaraje
+4 Pastel | Pastel de feira
+4 Coxinha
+4 Pão de queijo | Pao de queijo | Cheese bread
+4 Tlayuda
+4 Sope | Sopes
+4 Gordita | Gorditas
+4 Torta | Tortas
+4 Chicharrón | Chicharron
+4 Tostada | Tostadas
+4 Raspado | Shaved ice | Snow cone | Shave ice
+4 Halo-halo | Halo halo
+4 Kwek-kwek | Kwek kwek
+4 Turon
+4 Banana cue | Banana-cue
+4 Taho
+4 Mango sticky rice
+4 Som tam | Papaya salad
+4 Moo ping
+4 Khanom buang
+4 Roti gluay | Banana roti
+4 Bánh xèo | Banh xeo
+4 Bánh cuốn | Banh cuon
+4 Bún chả | Bun cha
+4 Gỏi cuốn | Goi cuon | Rice paper rolls | Summer rolls | Fresh spring rolls
+4 Bánh tráng nướng | Vietnamese pizza
+4 Num pang
+4 Kuy teav
+4 Mohinga
+4 Momo | Momos
+4 Chole bhature
+4 Aloo tikki
+4 Dabeli
+4 Kachori
+4 Bhutta
+4 Kulfi
+4 Kottu roti | Kottu
+4 Isso vadai | Prawn vadai
+4 Chicken 65
+4 Oden
+4 Yakisoba
+4 Imagawayaki
+4 Dango
+4 Karaage | Chicken karaage
+4 Odeng | Eomuk
+4 Gyeranppang
+4 Bungeoppang
+4 Soondae | Sundae | Korean blood sausage
+4 Xiao long bao
+4 Sheng jian bao
+4 Cong you bing | Scallion pancake
+4 Rou jia mo | Roujiamo
+4 Chuanr | Lamb skewers
+4 Tanghulu | Candied hawthorn
+4 Youtiao
+4 Oyster omelette | Oh-a-jian
+4 Popcorn chicken
+4 Pepper bun | Hu jiao bing
+4 Chicken cutlet | Taiwanese fried chicken
+4 Putu mayam
+4 Apam balik
+4 Otak-otak
+4 Pisang goreng
+4 Satay celup
+4 Cendol
+4 Ais kacang
+4 Bakso
+4 Siomay
+4 Gorengan
+4 Kerak telor
+4 Sate padang
+4 Bakwan
+4 Tahu goreng | Tahu isi
+4 Ta'ameya
+4 Sfenj
+4 Msemen
+4 Brochettes
+4 Fatayer
+4 Ka'ak
+4 Shish tawook
+4 Kumpir
+4 Midye dolma
+4 Tantuni
+4 Çiğ köfte
+4 Pljeskavica
+4 Ćevapi | Cevapi | Cevapcici
+4 Zapiekanka
+4 Pirozhki | Piroshki
+4 Chebureki
+4 Placinta
+4 Socca
+4 Pan bagnat
+4 Galette-saucisse
+4 Bocadillo de calamares
+4 Piadina
+4 Sfincione
+4 Cuoppo
+4 Pizza fritta | Fried pizza
+4 Frikandel
+4 Bitterballen
+4 Kroket
+4 Leberkässemmel | Leberkäse
+4 Fischbrötchen
+4 Pasty | Cornish pasty
+4 Sausage roll | Sausage rolls
+4 Jellied eels
+4 Bacon butty | Bacon sandwich | Bacon sarnie
+4 Scotch egg
+4 Chip butty
+4 Haggis supper
+4 Pie and mash
+4 Whitebait fritter
+4 Corn fritters
+6 Pani ca meusa | Pane con la milza :: Palermo's spleen sandwich: veal spleen and lung simmered in lard and piled into a soft sesame roll, sold from stalls for centuries.
+x Food | Street | Food truck | Food van | Market :: Which street food? The deep wants a name.
+x Roast dinner | Sunday roast | Lasagne | Casserole :: That is a sit-down dinner, not street food. Which street food?

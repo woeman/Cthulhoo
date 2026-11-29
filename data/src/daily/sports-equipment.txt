@@ -1,0 +1,80 @@
+id: sports-equipment
+text: Name a piece of sports equipment.
+category: sport
+flavor: Bats, balls and a whistle on a string. The deep has a shed full of things lost over the fence.
+rules: Any ball, bat, racquet, protective gear or other item used to play or train for a sport.
+---
+1+ Ball | Football / Soccer ball | Basketball | Tennis ball | Cricket ball | Netball | Rugby ball / Footy | Volleyball | Golf ball | Baseball | Softball | Beach ball
+1 Bat | Cricket bat | Baseball bat | Softball bat
+1 Racquet | Racket | Tennis racquet | Squash racquet | Badminton racquet | Tennis racket
+1+ Golf club / Golf clubs / Club | Driver | Putter | Iron | Wedge
+1 Helmet | Bike helmet | Cricket helmet | Football helmet
+1 Net | Nets | Goal net | Tennis net
+1 Goal | Goals | Goalposts | Goal posts | Hoop | Basketball hoop | Ring
+1 Skateboard | Skate board | Board
+1 Bicycle | Bike | Push bike | Racing bike | BMX | Mountain bike
+1 Whistle | Referee's whistle
+2 Hockey stick | Stick | Ice hockey stick
+2 Puck | Hockey puck
+2 Shuttlecock | Birdie | Shuttle
+2+ Stumps | Bails | Wicket | Wickets
+2+ Pads / Cricket pads / Leg guards | Shin pads / Shin guards | Knee pads | Elbow pads
+2+ Gloves / Batting gloves | Boxing gloves | Keeping gloves / Wicketkeeping gloves | Goalkeeper gloves | Golf glove
+2 Mitt | Baseball glove | Catcher's mitt | Baseball mitt
+2 Mouthguard | Mouth guard | Gum shield
+2+ Boots / Football boots / Footy boots / Soccer boots / Cleats | Studs | Spikes / Running spikes
+2 Sneakers | Runners | Trainers | Running shoes | Tennis shoes
+2+ Goggles / Swimming goggles | Swim cap / Swimming cap
+2+ Surfboard | Boogie board | Bodyboard | Paddleboard | Kickboard | Kick board
+2+ Skis / Ski | Ski poles / Poles | Snowboard | Ski boots
+2+ Ice skates / Skates | Roller skates | Rollerblades / Inline skates
+2+ Oar / Oars / Scull | Paddle / Paddles | Kayak | Canoe | Rowing boat
+2+ Bow / Bow and arrow | Arrow / Arrows | Target | Quiver
+2+ Sword | Foil | Épée | Epee | Sabre | Fencing mask
+2+ Javelin | Discus | Shot put / Shot | Hammer | Vault pole / Pole | Hurdles / Hurdle | Starting blocks | Baton / Relay baton
+2+ Dumbbell / Dumbbells | Barbell | Weights / Weight plates | Kettlebell | Weight bench / Bench
+2+ Treadmill | Exercise bike | Rowing machine | Cross trainer | Stepper
+2 Skipping rope | Jump rope | Rope
+2+ Yoga mat | Mat | Gym mat | Crash mat
+2 Trampoline
+2+ Medicine ball | Swiss ball / Exercise ball / Gym ball
+2+ Punching bag / Boxing bag / Punch bag / Heavy bag | Speed ball
+2 Tee | Golf tee | Kicking tee
+2 Cones | Witches hats | Marker cones
+2+ Bib | Bibs | Pinnie | Training bib
+2 Stopwatch | Timer | Scoreboard
+2+ Golf bag | Golf buggy / Golf cart
+2 Darts | Dartboard | Dart board
+2+ Cue / Pool cue / Snooker cue | Pool table / Snooker table | Billiard balls
+2+ Bowling ball | Bowling pins / Skittles / Ten pins / Pins
+2+ Lawn bowls | Bowls | Jack | Kitty
+2+ Croquet mallet / Mallet | Hoops
+2 Frisbee | Disc
+2+ Saddle | Stirrups | Reins | Bridle | Horseshoe | Riding crop / Whip
+2+ Wetsuit | Rash vest | Fins / Flippers | Snorkel | Scuba tank / Air tank
+2+ Harness | Carabiner | Climbing rope | Chalk bag | Climbing shoes | Belay device
+2 Parachute | Hang glider | Paraglider
+2 Uniform | Jersey | Guernsey | Kit | Footy jumper | Tracksuit
+2 Box | Protector | Abdominal guard | Cup
+2+ Knee brace | Strapping tape / Sports tape | Ankle brace
+2 Sweatband | Headband | Wristband
+2 Water bottle | Drink bottle | Sports drink
+2+ Ping pong paddle / Table tennis bat / Ping pong bat | Ping pong ball / Table tennis ball
+2+ Lacrosse stick | Hurley | Sliotar | Shinty stick | Polo mallet
+2+ Curling stone / Stone | Curling broom / Broom
+2+ Sled / Sledge / Toboggan | Bobsleigh | Luge
+2 Bowling machine | Pitching machine
+2 Life jacket | Life vest | Buoyancy aid
+2+ Gymnastics rings / Rings | Parallel bars | Pommel horse | Balance beam / Beam | Vault | Springboard | Uneven bars | High bar
+2 Boxing ring | Ropes
+2 Scooter | Unicycle | Pogo stick
+3+ Overgrip / Grip | Strings / Racquet strings
+3 Sight screen | Bowling crease | Roller
+3 Tackle bag | Tackle pad | Scrum machine
+3+ Speed ladder / Agility ladder | Resistance band | Foam roller
+3 Bat grip | Bat oil | Linseed oil
+3 Ski wax | Surf wax | Board wax
+3 Starting pistol
+3 Chalk
+6 Hoop and stick | Hoop rolling :: Children raced wooden hoops along streets with a stick for centuries, and it was once an Olympic-style school sport.
+x Sport | Sports | Game | Equipment | Gear | Training | Exercise | Gym | Team :: Which item? The deep wants a thing.

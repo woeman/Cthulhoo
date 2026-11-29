@@ -1,0 +1,437 @@
+# Name a video game.
+
+Question id: `video-games` · category: culture · source: `data/daily-more.json`
+
+Rules: Any video game for any console, computer, arcade or phone, by its title or its series name.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (404 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (12)
+
+- Minecraft
+- Fortnite — Fortnight
+- Super Mario Bros. — Super Mario | Mario | Super Mario Brothers | Mario Bros
+- Tetris
+- Pac-Man
+- Pokémon — Pokemon Go | Pokemon Red | Pokemon Blue
+- Call of Duty — COD
+- Grand Theft Auto — GTA | GTA V | Grand Theft Auto V
+- Roblox
+- Mario Kart — Mario Kart 8
+- The Legend of Zelda — Zelda | Breath of the Wild | Tears of the Kingdom | Ocarina of Time
+- FIFA — EA Sports FC | EA FC
+
+### Tier 2: common (70)
+
+- Sonic the Hedgehog — Sonic
+- Space Invaders
+- Donkey Kong
+- Angry Birds
+- Candy Crush — Candy Crush Saga
+- Among Us
+- The Sims
+- Animal Crossing — Animal Crossing: New Horizons
+- Halo
+- Street Fighter — Street Fighter II
+- Mortal Kombat — Mortal Combat
+- Tomb Raider — Lara Croft
+- Crash Bandicoot — Crash
+- Spyro the Dragon — Spyro
+- Super Smash Bros. — Smash Bros | Smash
+- Wii Sports
+- Overwatch
+- League of Legends — LoL
+- World of Warcraft — WoW | Warcraft
+- Counter-Strike — CS:GO | CS2
+- Apex Legends — Apex
+- Valorant
+- PUBG — PlayerUnknown's Battlegrounds
+- Red Dead Redemption — Red Dead | Red Dead Redemption 2
+- The Last of Us
+- God of War
+- Uncharted
+- The Elder Scrolls — Skyrim | Oblivion
+- Fallout
+- Elden Ring
+- Dark Souls
+- Assassin's Creed
+- Doom
+- Wolfenstein — Wolfenstein 3D
+- Half-Life
+- Portal
+- Resident Evil
+- Silent Hill
+- Metal Gear Solid — Metal Gear
+- Final Fantasy
+- Kingdom Hearts
+- Diablo
+- StarCraft
+- Age of Empires
+- Civilization — Sid Meier's Civilization | Civ
+- SimCity
+- RollerCoaster Tycoon
+- Stardew Valley
+- Terraria
+- Rocket League
+- Fall Guys
+- Clash of Clans
+- Clash Royale
+- Subway Surfers
+- Temple Run
+- Fruit Ninja
+- Flappy Bird
+- Crossy Road
+- Plants vs. Zombies
+- Doodle Jump
+- Cut the Rope
+- Geometry Dash
+- Five Nights at Freddy's — FNAF
+- Undertale
+- Cuphead
+- Hollow Knight
+- Celeste
+- Hades
+- Splatoon
+- Kirby
+
+### Tier 3: known to fans (275)
+
+- Metroid
+- Star Fox
+- Pikmin
+- Luigi's Mansion
+- Super Mario 64 — Mario 64
+- Super Mario Odyssey
+- Super Mario Galaxy
+- Mario Party
+- Yoshi's Island
+- GoldenEye 007 — GoldenEye
+- Banjo-Kazooie
+- Ratchet & Clank
+- Jak and Daxter
+- Sly Cooper
+- Gran Turismo
+- Need for Speed
+- Forza — Forza Horizon
+- Burnout
+- Tony Hawk's Pro Skater — Tony Hawk
+- Guitar Hero
+- Rock Band
+- Just Dance
+- Dance Dance Revolution — DDR
+- SingStar
+- Madden — Madden NFL
+- NBA 2K
+- AFL — AFL Evolution
+- Rugby League Live
+- Cricket 24 — Cricket 22
+- Wii Fit
+- Brain Age — Dr Kawashima's Brain Training | Brain Training
+- Nintendogs
+- Duck Hunt
+- Galaga
+- Asteroids
+- Pong
+- Frogger
+- Centipede
+- Dig Dug
+- Q*bert
+- Defender
+- Missile Command
+- Breakout
+- Lemmings
+- Worms
+- Prince of Persia
+- Myst
+- Oregon Trail
+- Where in the World Is Carmen Sandiego? — Carmen Sandiego
+- Spore
+- BioShock
+- Mass Effect
+- Dragon Age
+- The Witcher — Witcher 3
+- Cyberpunk 2077 — Cyberpunk
+- Baldur's Gate — Baldur's Gate 3
+- Destiny
+- Borderlands
+- Battlefield
+- Titanfall
+- Gears of War
+- Far Cry
+- Watch Dogs
+- Hitman
+- Splinter Cell
+- Rainbow Six — Rainbow Six Siege
+- Ghost of Tsushima
+- Horizon Zero Dawn — Horizon
+- Spider-Man — Marvel's Spider-Man
+- Batman: Arkham — Arkham Asylum | Arkham City
+- Lego Star Wars
+- Lego Batman
+- Star Wars Battlefront — Battlefront
+- Death Stranding
+- Bloodborne
+- Sekiro
+- Monster Hunter
+- Persona
+- Dragon Quest
+- Chrono Trigger
+- EarthBound
+- Fire Emblem
+- Xenoblade Chronicles — Xenoblade
+- Donkey Kong Country
+- Contra
+- Mega Man
+- Castlevania
+- Bomberman
+- Tekken
+- Soulcalibur
+- Dead or Alive
+- Ms. Pac-Man
+- Pinball
+- Solitaire
+- Minesweeper
+- Snake
+- Wordle
+- Genshin Impact
+- Honkai: Star Rail
+- Palworld
+- Helldivers 2 — Helldivers
+- Lethal Company
+- Phasmophobia
+- It Takes Two
+- Overcooked
+- Untitled Goose Game
+- Goat Simulator
+- Garry's Mod — Gmod
+- Team Fortress 2 — TF2
+- Left 4 Dead
+- Dota 2 — Dota
+- Hearthstone
+- RuneScape
+- EVE Online
+- Club Penguin
+- Neopets
+- Moshi Monsters
+- Habbo — Habbo Hotel
+- Webkinz
+- Poptropica
+- Bloons — Bloons TD
+- Slither.io
+- Agar.io
+- Ty the Tasmanian Tiger — Ty the Tassie Tiger
+- Hollow Knight: Silksong — Silksong
+- Real Racing — Real Racing 3
+- Unpacking
+- Moving Out
+- Disco Elysium
+- Outer Wilds
+- Inside
+- Limbo
+- Braid
+- Fez
+- Journey
+- Flower
+- Shadow of the Colossus
+- Okami
+- Katamari Damacy — Katamari
+- Psychonauts
+- Grim Fandango
+- Monkey Island — The Secret of Monkey Island
+- Day of the Tentacle
+- Sam & Max
+- King's Quest
+- Championship Manager — Football Manager
+- Theme Park
+- Theme Hospital
+- Fable
+- Perfect Dark
+- Conker's Bad Fur Day
+- Diddy Kong Racing
+- Crash Team Racing — CTR
+- MediEvil
+- Ape Escape
+- Parappa the Rapper
+- Little Big Planet
+- Dreams
+- Astro Bot
+- Returnal
+- Demon's Souls
+- Nier: Automata — Nier
+- Bayonetta
+- Devil May Cry
+- Ninja Gaiden
+- Streets of Rage
+- Golden Axe
+- Altered Beast
+- Ecco the Dolphin — Ecco
+- Jet Set Radio
+- Crazy Taxi
+- Shenmue
+- Sonic Adventure
+- Super Monkey Ball — Monkey Ball
+- Sega Rally
+- OutRun
+- Daytona USA
+- Virtua Fighter
+- House of the Dead
+- Time Crisis
+- Metal Slug
+- King of Fighters
+- Bubble Bobble
+- Gauntlet
+- Paperboy
+- Rampage
+- Burger Time
+- Kid Icarus
+- Excitebike
+- Punch-Out!! — Mike Tyson's Punch-Out!!
+- Earthworm Jim
+- Rayman
+- Croc
+- Viva Piñata
+- Sea of Thieves
+- Grounded
+- Valheim
+- Rust
+- ARK: Survival Evolved — ARK
+- DayZ
+- Don't Starve
+- Subnautica
+- No Man's Sky
+- Factorio
+- Satisfactory
+- Cities: Skylines
+- Planet Coaster
+- Planet Zoo
+- Zoo Tycoon
+- Two Point Hospital
+- Prison Architect
+- RimWorld
+- Slay the Spire
+- Balatro
+- Vampire Survivors
+- Dead Cells
+- Spelunky
+- The Binding of Isaac
+- Enter the Gungeon
+- Risk of Rain
+- Cult of the Lamb
+- Ori and the Blind Forest — Ori
+- Shovel Knight
+- Super Meat Boy
+- Brawl Stars
+- Pokémon Unite
+- Hay Day
+- Farmville
+- Words with Friends
+- Monument Valley
+- Alto's Adventure
+- 2048
+- Plague Inc.
+- Papers, Please
+- This War of Mine
+- Frostpunk
+- Firewatch
+- Gone Home
+- What Remains of Edith Finch
+- Stray
+- Tunic
+- Hi-Fi Rush
+- Sifu
+- Dave the Diver
+- Abzû
+- Dishonored
+- Prey
+- Deus Ex
+- System Shock
+- Thief
+- Quake
+- Unreal Tournament — Unreal
+- Duke Nukem
+- Max Payne
+- Alan Wake
+- Control
+- L.A. Noire
+- Bully
+- Mafia
+- Saints Row
+- Sleeping Dogs
+- Just Cause
+- Crackdown
+- Dead Rising
+- Dead Space
+- The Evil Within
+- Amnesia: The Dark Descent — Amnesia
+- Outlast
+- Alien: Isolation
+- Until Dawn
+- Detroit: Become Human
+- Heavy Rain
+- Life Is Strange
+- The Walking Dead
+- The Wolf Among Us
+
+### Tier 4: obscure (45)
+
+- Hand of Fate
+- Armello
+- Florence
+- Return of the Obra Dinn — Obra Dinn
+- Ico
+- Zork
+- Elite
+- Manic Miner
+- Jet Set Willy
+- Dizzy
+- Sensible Soccer
+- Dungeon Keeper
+- Populous
+- Black & White
+- Vib-Ribbon
+- LocoRoco
+- Shinobi
+- Toejam & Earl
+- Phantasy Star
+- Rainbow Islands
+- Marble Madness
+- Joust
+- Robotron: 2084 — Robotron
+- Tempest
+- Berzerk
+- Battlezone
+- Pole Position
+- Spy Hunter
+- Dragon's Lair
+- Mappy
+- Xevious
+- Ice Climber
+- Balloon Fight
+- Gex
+- Glover
+- Blinx
+- Kameo
+- Kerbal Space Program
+- Dwarf Fortress
+- Threes
+- Kentucky Route Zero
+- Commander Keen
+- Serious Sam
+- Painkiller
+- SOMA
+
+### Tier 6: rare jackpots (2)
+
+- Tennis for Two
+- Spacewar!
+
+## Refused on purpose (2)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Video game | Game | Computer game | App | Board game | Card game — "Which game? The deep wants a title."
+- PlayStation | Xbox | Nintendo Switch | Switch | Wii | Game Boy | Nintendo | Sega | Atari — "A console or a company, not a game."

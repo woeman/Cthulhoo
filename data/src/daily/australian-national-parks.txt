@@ -1,0 +1,221 @@
+id: australian-national-parks
+text: Name a national park in Australia.
+category: geography
+flavor: Red rock, old gums, a track that fades into scrub. Take water, and tell someone where you are going.
+rules: Any Australian national park, by its official, former or everyday name. The words National Park are optional.
+---
+1 Kakadu | Kakadu National Park | Kakkadu
+1 Uluru-Kata Tjuta | Uluru | Uluru Kata Tjuta | Ayers Rock | Kata Tjuta | The Olgas
+1 Blue Mountains | Blue Mountains National Park | Blue Mountians
+1 Royal National Park | Royal | The Royal | Royal NP
+1 Daintree | Daintree National Park | Daintree Rainforest
+1 Grampians | Gariwerd | The Grampians
+1 Wilsons Promontory | Wilsons Prom | The Prom | Wilson's Promontory
+1 Kosciuszko | Kosciusko | Kosciuszko National Park | Kozzie | Mount Kosciuszko
+1 Cradle Mountain-Lake St Clair | Cradle Mountain | Lake St Clair | Cradle Mountain Lake St Clair
+2 Litchfield
+2 Freycinet | Wineglass Bay
+2 Ku-ring-gai Chase | Kuringgai Chase | Ku ring gai | Kuring-gai Chase
+2 Lamington | O'Reilly's | Binna Burra
+2 Springbrook
+2 Nambung | The Pinnacles | Pinnacles
+2 Karijini
+2 Purnululu | Bungle Bungles | Bungle Bungle | The Bungle Bungles
+2 Kalbarri
+2 Cape Le Grand | Lucky Bay
+2 Ikara-Flinders Ranges | Flinders Ranges | Wilpena Pound
+2 Port Campbell | Twelve Apostles | 12 Apostles
+2 Great Otway | Otways | Otway
+2 Dandenong Ranges | Dandenongs
+2 Mount Field | Mt Field
+2 Southwest | South West | Southwest National Park
+2 Franklin-Gordon Wild Rivers | Franklin Gordon | Franklin River
+2 Carnarvon | Carnarvon Gorge
+2 Girraween
+2 Noosa
+2 Great Sandy | K'gari | Kgari | Fraser Island | Cooloola
+2 Watarrka | Kings Canyon
+2 Nitmiluk | Katherine Gorge
+2 Barrington Tops
+2 Dorrigo
+2 Myall Lakes
+2 Booderee
+2 Namadgi
+2 Alpine | Alpine National Park | Victorian Alps
+2 Mount Buffalo | Mt Buffalo
+2 Croajingolong
+2 Sydney Harbour | Sydney Harbour National Park
+2 Lane Cove
+2 Wollemi
+2 Whitsunday Islands | Whitsundays | Whitsunday
+2 Hinchinbrook | Hinchinbrook Island
+2 Glass House Mountains | Glasshouse Mountains
+2 Flinders Chase
+2 Tasman | Tasman National Park
+2 Maria Island
+2 Mungo | Lake Mungo
+2 Warrumbungle | Warrumbungles
+3 Morton
+3 Murramarang
+3 Garigal
+3 Dharug
+3 Brisbane Water
+3 Bouddi
+3 Kamay Botany Bay | Botany Bay | Kurnell
+3 Heathcote
+3 Berowra Valley
+3 Marramarra
+3 Yengo
+3 Gardens of Stone
+3 Kanangra-Boyd | Kanangra Boyd
+3 Thirlmere Lakes
+3 Watagans
+3 Jervis Bay National Park | Jervis Bay
+3 Seven Mile Beach National Park | Seven Mile Beach
+3 Budderoo
+3 Beowa | Ben Boyd
+3 Mimosa Rocks
+3 Biamanga
+3 Deua
+3 Budawang
+3 Kinchega
+3 Sturt
+3 Mutawintji
+3 Gibraltar Range
+3 Washpool
+3 Border Ranges
+3 Nightcap
+3 Wollumbin | Mount Warning
+3 Arakwal
+3 Mount Kaputar
+3 Werrikimbe
+3 Oxley Wild Rivers
+3 New England
+3 Yuraygir
+3 Bundjalung
+3 Hat Head
+3 Crowdy Bay
+3 Wyrrabalong
+3 Eungella
+3 Paluma Range | Paluma
+3 Wooroonooran | Josephine Falls | Bellenden Ker
+3 Barron Gorge | Kuranda
+3 D'Aguilar | DAguilar
+3 Main Range
+3 Bunya Mountains
+3 Burleigh Head | Burleigh Heads
+3 Tamborine | Mount Tamborine
+3 Conondale
+3 Magnetic Island
+3 Cape Hillsborough
+3 Mulgumpin | Moreton Island
+3 Naree Budjong Djara | North Stradbroke Island | Straddie
+3 Kalkajaka | Black Mountain
+3 Boodjamulla | Lawn Hill
+3 Undara Volcanic | Undara | Undara lava tubes
+3 Porcupine Gorge
+3 Chillagoe-Mungana Caves | Chillagoe
+3 Munga-Thirri | Simpson Desert
+3 Kati Thanda-Lake Eyre | Lake Eyre
+3 Coorong
+3 Innes | Dhilba Guuranda-Innes
+3 Coffin Bay
+3 Belair
+3 Lincoln
+3 Gawler Ranges
+3 Naracoorte Caves | Naracoorte
+3 Mount Remarkable
+3 Nullarbor
+3 Murray River National Park
+3 Witjira
+3 Leeuwin-Naturaliste | Leeuwin Naturaliste
+3 Walpole-Nornalup | Valley of the Giants | Tree Top Walk
+3 William Bay
+3 Torndirrup
+3 Stirling Range
+3 Porongurup
+3 Fitzgerald River
+3 Cape Arid
+3 Francois Peron | François Peron
+3 Cape Range
+3 Millstream Chichester | Millstream-Chichester
+3 Mirima | Hidden Valley
+3 Danggu Geikie Gorge | Geikie Gorge | Danggu
+3 Bandilngan | Windjana Gorge
+3 Mitchell River
+3 John Forrest
+3 Yanchep
+3 Kennedy Range
+3 Wolfe Creek Crater | Wolfe Creek
+3 D'Entrecasteaux | DEntrecasteaux
+3 Mornington Peninsula
+3 Point Nepean
+3 Organ Pipes
+3 Brisbane Ranges
+3 Kinglake
+3 Yarra Ranges
+3 Baw Baw
+3 Snowy River
+3 Errinundra
+3 Little Desert
+3 Wyperfeld
+3 Murray-Sunset | Murray Sunset
+3 Hattah-Kulkyne | Hattah Kulkyne
+3 Lower Glenelg
+3 Budj Bim | Mount Eccles
+3 Tarra-Bulga | Tarra Bulga
+3 Tjoritja | West MacDonnell | West MacDonnell Ranges | West Macs
+3 Judbarra | Gregory
+3 Keep River
+3 Elsey
+3 Finke Gorge
+3 Limmen
+3 Narawntapu
+3 Ben Lomond
+3 Douglas-Apsley | Douglas Apsley
+3 Hartz Mountains
+3 Mole Creek Karst | Mole Creek
+3 Walls of Jerusalem
+3 Mount William
+3 Rocky Cape
+3 Christmas Island
+3 Norfolk Island
+4 Sundown
+4 Blackdown Tableland
+4 Mount Barney
+4 Kroombit Tops
+4 Crows Nest
+4 Byfield
+4 Mount Etna Caves
+4 Capricornia Cays
+4 Kutini-Payamu | Iron Range
+4 Rinyirru | Lakefield
+4 Mungkan Kandju
+4 Djukbinj
+4 Cattai
+4 Scheyville
+4 Goulburn River
+4 Wadbilliga
+4 South East Forest
+4 Bournda
+4 Gundabooka
+4 Toorale
+4 Paroo-Darling | Paroo Darling
+4 Canunda
+4 Onkaparinga River
+4 Lesueur
+4 Shannon
+4 Beedelup
+4 Serpentine
+4 Avon Valley
+4 Greater Bendigo
+4 Chiltern-Mt Pilot | Chiltern Mount Pilot
+4 Lake Eildon
+4 Strzelecki
+4 Savage River
+4 Kent Group
+6 Pulu Keeling :: Australia's only national park on a coral atoll, North Keeling Island in the Cocos Islands. The cruiser Emden was run aground on its reef in 1914.
+6 Garig Gunak Barlu | Cobourg :: A park on the Cobourg Peninsula in Arnhem Land, owned by its Aboriginal people. It holds the ruins of Victoria, a failed British settlement of the 1840s.
+x National park | Park | Bush | Outback | Rainforest | The bush | Great Barrier Reef :: Which national park? The deep wants a name.
+x Yellowstone | Yosemite | Grand Canyon | Banff | Fiordland | Kruger | Serengeti :: A national park, but not in Australia.
+x Centennial Park | Kings Park | Hyde Park | Royal Botanic Garden | Tidbinbilla :: A city park, garden or reserve, not a national park.

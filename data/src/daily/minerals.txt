@@ -1,0 +1,272 @@
+id: minerals
+text: Name a mineral.
+category: science
+flavor: Crystals growing in the dark for a million years, one atom at a time. Nothing down here is in a hurry.
+rules: Any naturally occurring mineral, by its mineral name or a common gem or ore name. Native elements count.
+---
+1 Quartz | Quarts | Rose quartz | Smoky quartz | Rock crystal
+1 Diamond | Diamonds
+1 Gold | Native gold
+1 Salt | Halite | Rock salt | Table salt
+1 Mica | Micas
+1 Feldspar | Feldspars
+1 Opal | Opals | Black opal | Boulder opal
+1 Calcite
+1 Talc
+1 Graphite
+2 Silver | Native silver
+2 Copper | Native copper
+2 Sulfur | Sulphur | Brimstone | Native sulfur
+2 Platinum | Native platinum
+3 Iron | Native iron
+2 Pyrite | Fool's gold | Fools gold | Iron pyrite | Pyrites
+2 Gypsum | Selenite | Alabaster | Desert rose
+2 Fluorite | Fluorspar | Blue John
+2 Corundum | Ruby | Sapphire | Rubies | Sapphires
+2 Beryl | Emerald | Aquamarine | Morganite | Heliodor | Emeralds
+2 Topaz
+2 Garnet | Garnets | Almandine | Pyrope | Grossular | Andradite | Spessartine | Uvarovite
+2 Tourmaline | Schorl | Elbaite
+2 Olivine | Peridot | Forsterite | Fayalite
+3 Zircon
+2 Amethyst
+2 Citrine
+2 Agate
+2 Jasper
+2 Onyx
+2 Chalcedony | Carnelian | Cornelian | Chrysoprase | Bloodstone
+2~ Flint | Chert :: Strictly a rock made of tiny quartz crystals, but nearly pure. The deep counts it.
+2 Jade | Jadeite | Nephrite | Greenstone | Pounamu
+2 Turquoise
+2 Lazurite | Lapis lazuli | Lapis
+2 Malachite
+2 Azurite
+2 Hematite | Haematite
+2 Magnetite | Lodestone
+2~ Bauxite :: Strictly a rock, a mix of aluminium minerals like gibbsite. The deep counts it.
+2 Galena
+2 Cinnabar
+3 Asbestos | Chrysotile
+3 Apatite
+3 Orthoclase
+3 Kaolinite | Kaolin | China clay
+3 Hornblende
+3 Augite
+3 Pyroxene | Pyroxenes
+3 Amphibole | Amphiboles
+3 Garnierite
+3 Muscovite
+3 Biotite
+3 Serpentine
+2 Dolomite
+3 Aragonite
+3 Borax
+3 Uraninite | Pitchblende
+3 Cassiterite | Tinstone
+3 Chalcopyrite
+3 Sphalerite | Zinc blende
+3 Bornite | Peacock ore
+2 Moonstone
+2 Labradorite
+3 Sunstone
+3 Spinel
+3 Tanzanite | Zoisite
+3 Kunzite | Spodumene
+3 Alexandrite | Chrysoberyl
+3 Rhodochrosite
+3 Rhodonite
+3 Sodalite
+2 Tiger's eye | Tigers eye | Tiger eye
+3 Aventurine
+3 Ice | Water ice
+3 Plagioclase | Albite | Anorthite | Oligoclase | Andesine | Bytownite
+3 Microcline | Amazonite
+3 Sanidine
+3 Nepheline
+3 Leucite
+3 Zeolite | Zeolites | Natrolite | Stilbite | Heulandite | Chabazite
+3 Kyanite
+3 Andalusite | Chiastolite
+3 Sillimanite
+3 Staurolite | Fairy cross
+3 Epidote
+3 Vesuvianite | Idocrase
+3 Titanite | Sphene
+3 Rutile
+3 Ilmenite
+3 Chromite
+3 Pyrolusite
+3 Wolframite
+3 Scheelite
+3 Molybdenite
+3 Stibnite
+3 Realgar
+3 Orpiment
+3 Arsenopyrite
+3 Pyrrhotite
+3 Pentlandite
+3 Marcasite
+3 Cuprite
+3 Chalcocite
+3 Covellite
+3 Tetrahedrite
+3 Enargite
+3 Smithsonite
+3 Hemimorphite
+3 Cerussite
+3 Anglesite
+3 Pyromorphite
+3 Vanadinite
+3 Wulfenite
+3 Crocoite
+3 Barite | Baryte
+3 Celestine | Celestite
+3 Anhydrite
+3 Siderite
+3 Magnesite
+3 Rhodolite
+3 Witherite
+3 Strontianite
+3 Sylvite
+3 Carnallite
+3 Trona
+3 Natron
+3 Nitratine | Chile saltpetre
+3 Niter | Nitre | Saltpetre | Saltpeter
+3 Cryolite
+3 Monazite
+3 Bastnäsite | Bastnasite
+3 Xenotime
+3 Columbite | Tantalite | Coltan
+3 Pollucite
+3 Lepidolite
+3 Petalite
+3 Amblygonite
+3 Lazulite
+3 Variscite
+3 Chrysocolla
+3 Dioptase
+3 Prehnite
+3 Datolite
+3 Axinite
+3 Benitoite
+3 Cordierite | Iolite
+3 Diopside | Chrome diopside
+3 Enstatite
+3 Hypersthene
+3 Wollastonite
+3 Tremolite
+3 Actinolite
+3 Glaucophane
+3 Chlorite
+3 Vermiculite
+3 Montmorillonite | Bentonite
+3 Illite
+3 Glauconite
+3 Halloysite
+3 Gibbsite
+3 Boehmite
+3 Goethite
+3 Limonite
+3 Lepidocrocite
+3 Psilomelane
+3 Manganite
+3 Cobaltite
+3 Erythrite | Cobalt bloom
+3 Annabergite
+3 Nickeline | Niccolite
+3 Millerite
+3 Proustite | Ruby silver
+3 Pyrargyrite
+3 Argentite | Acanthite
+3 Electrum
+3 Sperrylite
+3 Calaverite
+3 Sylvanite
+3 Krennerite
+3 Native bismuth | Bismuth
+3 Native arsenic | Arsenic
+3 Native mercury | Mercury | Quicksilver
+3 Native lead | Lead
+3 Native zinc | Zinc
+3 Native tin | Tin
+3 Palladium | Native palladium
+3 Osmiridium | Iridosmine
+3 Moissanite
+3 Lonsdaleite
+3 Stishovite
+3 Coesite
+3 Tridymite
+3 Cristobalite
+3 Ulexite | TV rock | Television stone
+3 Colemanite
+3 Kernite
+3 Hanksite
+3 Thenardite
+3 Mirabilite | Glauber's salt
+3 Epsomite | Epsom salt
+3 Alunite
+3 Jarosite
+3 Atacamite
+3 Brochantite
+3 Linarite
+3 Boleite
+3 Torbernite
+3 Autunite
+3 Carnotite
+3 Coffinite
+3 Thorianite
+3 Thorite
+4 Painite
+4 Taaffeite
+4 Grandidierite
+4 Jeremejevite
+4 Poudretteite
+4 Musgravite
+4 Serendibite
+4 Red beryl | Bixbite
+4 Larimar | Pectolite
+4 Charoite
+4 Sugilite
+4 Seraphinite | Clinochlore
+4 Kammererite
+4 Cavansite
+4 Pentagonite
+4 Apophyllite
+4 Okenite
+4 Thomsonite
+4 Scolecite
+4 Mesolite
+4 Analcime
+4 Hauyne | Haüyne
+4 Scapolite
+4 Cancrinite
+4 Pyrophyllite
+4 Sepiolite | Meerschaum
+4 Palygorskite | Attapulgite
+4 Zunyite
+4 Hambergite
+4 Phenakite | Phenacite
+4 Euclase
+4 Bertrandite
+4 Antigorite
+4 Lizardite
+4 Brucite
+4 Periclase
+4 Bridgmanite
+4 Ringwoodite
+4 Wadsleyite
+4 Majorite
+4 Davemaoite
+4 Zabuyelite
+4 Schreibersite
+4 Troilite
+4+ Kamacite | Taenite
+4+ Tranquillityite | Armalcolite | Pyroxferroite
+6 Jadarite :: A borate mineral found in Serbia's Jadar valley in 2004. Its formula matched the fictional kryptonite in a Superman film, though it is white and not glowing.
+6 Edscottite :: An iron carbide first described in 2019 from the Wedderburn meteorite, found in Victoria in 1951. It had never been seen in nature before.
+x Mineral | Minerals | Crystal | Gem | Gemstone | Rock | Ore | Stone :: Which mineral? The deep wants a name.
+x Granite | Basalt | Marble | Limestone | Sandstone | Slate | Shale | Pumice | Chalk | Coal | Lava | Gneiss :: A rock, made of several minerals or of no single one. Which mineral is in it?
+x Pearl | Amber | Coral | Jet | Ivory :: Made by a living thing, not a true mineral.
+x Kryptonite | Vibranium | Adamantium | Mithril | Dilithium :: A mineral from fiction. The deep wants one from the ground.
+x Steel | Bronze | Brass | Aluminium foil | Concrete | Glass :: Made by people, not found in nature.

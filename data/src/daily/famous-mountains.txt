@@ -1,0 +1,292 @@
+id: famous-mountains
+text: Name a famous mountain.
+category: geography
+flavor: Snow on the summit, cloud on the ridge, a long way down on every side. The deep is a mountain upside down.
+rules: Any named mountain or peak, volcanoes included, but not a whole range.
+---
+1 Mount Everest | Everest | Mt Everest | Sagarmatha | Chomolungma | Qomolangma | Mount Everist
+1 K2 | Mount Godwin-Austen | Chhogori
+1 Kilimanjaro | Mount Kilimanjaro | Mt Kilimanjaro | Kilimanjiro | Kili
+1 Mount Fuji | Fuji | Mt Fuji | Fujisan | Fuji-san | Fujiyama
+1 Mount Kosciuszko | Kosciuszko | Kosciusko | Mt Kosciuszko | Mount Kosciusko | Kozzie
+1 Matterhorn | Monte Cervino | Mont Cervin
+1 Mont Blanc | Monte Bianco
+1 Uluru | Ayers Rock
+1 Mount Olympus | Olympus | Mt Olympus
+2 Denali | Mount McKinley | McKinley
+2 Aconcagua
+2 Mount Elbrus | Elbrus
+2 Vinson | Mount Vinson | Vinson Massif
+2 Puncak Jaya | Carstensz Pyramid | Carstensz
+2 Mount Cook | Aoraki | Aoraki Mount Cook | Mt Cook
+2 Mount Kenya
+2 Mount Rainier | Rainier | Tahoma
+2 Mount St. Helens | Mount St Helens | Mt St Helens | St Helens
+2 Mount Rushmore | Rushmore
+2 Mount Whitney | Whitney
+2 Mount Etna | Etna
+2 Mount Vesuvius | Vesuvius
+2 Ben Nevis
+2 Snowdon | Yr Wyddfa | Mount Snowdon
+2 Scafell Pike | Scafell
+2 Table Mountain
+2 Sugarloaf Mountain | Sugarloaf | Pão de Açúcar
+2 Corcovado
+2 Mount Sinai | Sinai | Jabal Musa
+2 Mount Ararat | Ararat | Agri Dagi
+2 Annapurna
+2 Kangchenjunga | Kanchenjunga | Kangchenjanga
+2 Lhotse
+2 Makalu
+2 Cho Oyu
+2 Nanga Parbat
+2 Dhaulagiri
+2 Manaslu
+2 Eiger
+2 Jungfrau
+2 Mount Kailash | Kailash
+2 Mount Taranaki | Taranaki | Mount Egmont | Egmont
+2 Mount Ruapehu | Ruapehu
+2 Mount Ngauruhoe | Ngauruhoe | Mount Doom
+2 Mount Wellington | kunanyi | kunanyi Mount Wellington
+2 Cradle Mountain
+2 Mount Buller | Buller
+2 Mount Hotham | Hotham
+2 Mount Warning | Wollumbin
+2 Mount Tamborine | Tamborine Mountain
+2 Mount Hood
+2 Pikes Peak | Pike's Peak
+2 Half Dome
+2 El Capitan
+2 Mount Kinabalu | Kinabalu
+2 Mount Pinatubo | Pinatubo
+2 Krakatoa | Krakatau
+2 Mount Tambora | Tambora
+2 Mount Zion | Zion
+2 Mount Tabor | Tabor
+2 Mount of Olives
+3 Mount Erebus | Erebus
+3 Mount Kirkpatrick
+3 Mount Logan
+3 Mount Robson
+3 Mount Saint Elias | Mount St Elias
+3 Mount Shasta | Shasta
+3 Mount Mitchell
+3 Mount Washington
+3 Mount Katahdin | Katahdin
+3 Grand Teton
+3 Longs Peak
+3 Mount Elbert
+3 Mount Baker
+3 Mount Adams
+3 Mauna Kea
+3 Mauna Loa
+3 Kilauea
+3 Haleakalā | Haleakala
+3 Diamond Head
+3 Popocatépetl | Popocatepetl | Popo
+3 Pico de Orizaba | Citlaltépetl | Orizaba
+3 Iztaccíhuatl | Iztaccihuatl
+3 Chimborazo
+3 Cotopaxi
+3 Huascarán | Huascaran
+3 Ojos del Salado
+3 Illimani
+3 Fitz Roy | Fitzroy | Cerro Chaltén | Cerro Fitz Roy
+3 Cerro Torre
+3 Roraima | Mount Roraima
+3 Pico da Neblina
+3 Pico Duarte
+3 Blue Mountain Peak
+3 Mount Pelée | Mount Pelee | Montagne Pelée
+3 Mount Teide | Teide | El Teide | Pico del Teide
+3 Pico | Mount Pico
+3 Monte Rosa
+3 Gran Paradiso
+3 Monte Viso | Monviso
+3 Dufourspitze
+3 Weisshorn
+3 Dom
+3 Mönch | Monch
+3 Piz Bernina
+3 Zugspitze
+3 Grossglockner | Großglockner
+3 Triglav
+3 Mount Parnassus | Parnassus
+3 Mount Athos | Athos
+3 Mount Ida | Ida
+3 Musala
+3 Gerlach | Gerlachovský štít | Gerlachovsky stit
+3 Rysy
+3 Mount Hekla | Hekla
+3 Eyjafjallajökull | Eyjafjallajokull | Eyjafjalla
+3 Galdhøpiggen | Galdhopiggen
+3 Kebnekaise
+3 Aneto
+3 Mulhacén | Mulhacen
+3 Montserrat
+3 Puy de Dôme | Puy de Dome
+3 Mont Ventoux | Ventoux
+3 Brocken
+3 Mount Stromboli | Stromboli
+3 Carrauntoohil | Carrantuohill
+3 Croagh Patrick
+3 Slieve Donard
+3 Helvellyn
+3 Skiddaw
+3 Pen y Fan
+3 Tryfan
+3 Cadair Idris | Cader Idris
+3 Schiehallion
+3 Cairn Gorm | Cairngorm
+3 Ben Macdui
+3 Ben Lomond
+3 Suilven
+3 Arthur's Seat | Arthurs Seat
+3 Kazbek | Mount Kazbek
+3 Mount Damavand | Damavand
+3 Mount Hermon | Hermon
+3 Mount Carmel | Carmel
+3 Mount Nebo | Nebo
+3 Jebel Toubkal | Toubkal
+3 Mount Cameroon
+3 Ras Dashen | Ras Dejen
+3 Mount Stanley | Margherita Peak
+3 Mount Meru
+3 Mount Nyiragongo | Nyiragongo
+3 Thabana Ntlenyana
+3 Nanda Devi
+3 Kamet
+3 Ama Dablam
+3 Machapuchare | Machhapuchchhre | Fishtail
+3 Shishapangma | Shisha Pangma
+3 Gasherbrum
+3 Broad Peak
+3 Rakaposhi
+3 Tirich Mir
+3 Ismoil Somoni | Communism Peak | Pik Kommunizma
+3 Lenin Peak | Pik Lenin
+3 Khan Tengri
+3 Jengish Chokusu | Victory Peak | Pik Pobeda
+3 Mount Tai | Tai Shan | Taishan
+3 Huangshan | Yellow Mountain | Mount Huang
+3 Emei Shan | Mount Emei | Emeishan
+3 Hua Shan | Mount Hua | Huashan
+3 Mount Wutai | Wutai Shan
+3 Yushan | Jade Mountain
+3 Hallasan
+3 Paektu | Mount Paektu | Changbai | Baekdu
+3 Mount Apo
+3 Mount Mayon | Mayon
+3 Mount Agung | Agung
+3 Mount Bromo | Bromo
+3 Mount Merapi | Merapi
+3 Mount Rinjani | Rinjani
+3 Adam's Peak | Sri Pada
+3 Mount Wilhelm
+3 Mount Ossa
+3 Mount Townsend
+3 Mount Bogong | Bogong
+3 Mount Feathertop | Feathertop
+3 Mount Dandenong
+3 Mount Macedon
+3 Hanging Rock
+3 Federation Peak
+3 Frenchmans Cap
+3 Mount Barney
+3 Mount Bartle Frere | Bartle Frere
+3 Mount Kaputar
+3 Mount Coot-tha | Coot-tha
+3 Mount Lofty
+3 Mount Augustus | Burringurrah
+3 Bluff Knoll
+3 Mount Zeil
+3 Kata Tjuta | The Olgas
+3 Mount Conner
+3 Pigeon House Mountain | Didthul
+3 Mount Gower
+3 Balls Pyramid | Ball's Pyramid
+3 Mount Aspiring | Tititea
+3 Mount Tongariro | Tongariro
+3 Mount Tasman
+3 Mount Victoria
+3 Rangitoto
+3 Mount Maunganui | Mauao
+3 Mount Eden | Maungawhau
+3 Olympus Mons | Mons Olympus
+4 Mount Tyree
+4 Mount Shinn
+4 Gunnbjørn Fjeld | Gunnbjorn Fjeld
+4 Mount Jackson
+4 Mount Sidley
+4 Mount Takahe
+4 Mount Terror
+4 Mount Lucania
+4 Mount Foraker
+4 Mount Hunter
+4 Mount Marcy
+4 Mount Saint Helena
+4 Mount Tamalpais | Mount Tam
+4 Mount Diablo
+4 Mount Monadnock | Monadnock
+4 Stone Mountain
+4 Clingmans Dome
+4 Borah Peak
+4 Kings Peak
+4 Humphreys Peak
+4 Wheeler Peak
+4 Gannett Peak
+4 Granite Peak
+4 Harney Peak | Black Elk Peak
+4 Devils Tower | Bear Lodge
+4 Mount Assiniboine
+4 Mount Edith Cavell
+4 Mount Columbia
+4 Tupungato
+4 Sajama
+4 Alpamayo
+4 Yerupajá | Yerupaja
+4 Llullaillaco
+4 Monte Perdido
+4 Pic du Midi
+4 Barre des Écrins | Barre des Ecrins
+4 Grandes Jorasses
+4 Aiguille du Midi
+4 Dent Blanche
+4 Pilatus
+4 Rigi
+4 Säntis | Santis
+4 Titlis
+4 Marmolada
+4 Tre Cime | Tre Cime di Lavaredo
+4 Ortler
+4 Watzmann
+4 Dachstein
+4 Mount Lovćen | Lovcen
+4 Olympus Cyprus | Mount Olympus Troodos | Chionistra
+4 Aragats
+4 Uludağ | Uludag
+4 Mount Erciyes | Erciyes
+4 Jabal Shams
+4 Jebel Musa
+4 Mount Elgon | Elgon
+4 Mount Karisimbi | Karisimbi
+4 Ol Doinyo Lengai
+4 Emi Koussi
+4 Mount Mulanje | Sapitwa
+4 Mount Yotei | Yotei
+4 Mount Tate | Tateyama
+4 Mount Kita | Kitadake
+4 Mount Ontake | Ontake
+4 Sakurajima
+4 Mount Aso | Aso
+4 Mount Unzen | Unzen
+4 Mount Takao | Takao
+4 Mount Hiei | Hiei
+4 Mount Koya | Koyasan
+4 Mount Bandai | Bandai
+6 Gangkhar Puensum :: In Bhutan, perhaps the highest mountain never climbed, at about 7,570 m. Bhutan banned climbing peaks above 6,000 m in 1994, partly out of respect for local beliefs.
+6 Mount Thor | Thor Peak :: A granite peak on Baffin Island with the greatest purely vertical drop on Earth: a sheer face of about 1,250 metres.
+x Mountain | Mount | Peak | Hill | Summit | Volcano :: Which mountain? The deep wants a name.
+x Himalayas | Himalaya | Alps | Andes | Rockies | Rocky Mountains | Great Dividing Range | Snowy Mountains | Pyrenees | Urals | Atlas Mountains | Southern Alps :: A whole range. Which single peak?
+x Misty Mountain | Lonely Mountain | Erebor | Mount Crumpit | Brokeback Mountain :: A mountain from story. Which one is real?

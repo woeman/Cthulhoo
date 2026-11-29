@@ -1,0 +1,172 @@
+id: french-cities
+text: Name a city or town in France.
+category: geography
+flavor: Cobbles, cafés and church bells over the river. The drowned villages ring theirs underwater.
+rules: Any city or town in mainland France or Corsica, by its French or English name.
+---
+1 Paris | Paree
+1 Marseille | Marseilles | Marsielle
+1 Lyon | Lyons
+1 Nice | Nizza
+1 Bordeaux | Bordeau
+1 Toulouse
+1 Cannes
+1 Lille
+1 Strasbourg | Strasburg
+2 Nantes
+2 Montpellier | Montpelier
+2 Rennes
+2 Reims | Rheims
+2 Calais
+2 Versailles
+2 Avignon
+2 Grenoble
+2 Dijon
+2 Le Havre
+2 Rouen
+2 Orléans | Orleans
+2 Tours
+2 Caen
+2 Cherbourg
+2 Brest
+2 Saint-Tropez | St Tropez | St-Tropez | Saint Tropez
+2 Chamonix
+2 Lourdes
+2 Le Mans
+2 Limoges
+2 Nîmes | Nimes
+2 Arles
+2 Aix-en-Provence | Aix
+2 Biarritz
+2 Carcassonne
+2 Dunkirk | Dunkerque
+2 Boulogne | Boulogne-sur-Mer
+2 Chartres
+2 Amiens
+2 Toulon
+2 Antibes
+2 Perpignan
+2 Clermont-Ferrand | Clermont Ferrand
+2 Metz
+2 Nancy
+2 Ajaccio
+3 Saint-Étienne | Saint-Etienne | St Etienne | St-Étienne
+3 Angers
+3 Pau
+3 Bayonne
+3 Saint-Malo | St Malo | St-Malo
+3 Saint-Nazaire | St Nazaire
+3 La Rochelle
+3 Poitiers
+3 Angoulême | Angouleme
+3 Cognac
+3 Épernay | Epernay
+3 Troyes
+3 Besançon | Besancon
+3 Mulhouse
+3 Colmar
+3 Annecy
+3 Chambéry | Chambery
+3 Valence
+3 Vichy
+3 Bourges
+3 Blois
+3 Amboise
+3 Vannes
+3 Quimper
+3 Lorient
+3 Saint-Brieuc | St Brieuc
+3 Menton
+3 Grasse
+3 Fréjus | Frejus
+3 Saint-Raphaël | St Raphael | Saint-Raphael
+3 Bastia
+3 Calvi
+3 Bonifacio
+3 Montélimar | Montelimar
+3 Orange
+3 Carpentras
+3 Albi
+3 Cahors
+3 Montauban
+3 Narbonne
+3 Béziers | Beziers
+3 Sète | Sete
+3 Agen
+3 Périgueux | Perigueux
+3 Bergerac
+3 Verdun
+3 Sedan
+3 Arras
+3 Lens
+3 Roubaix
+3 Tourcoing
+3 Valenciennes
+3 Beauvais
+3 Compiègne | Compiegne
+3 Fontainebleau
+3 Giverny
+3 Deauville
+3 Honfleur
+3 Bayeux
+3 Étretat | Etretat
+3 Le Touquet
+3 Mont-Saint-Michel | Mont Saint Michel | Mont St Michel
+3 Évian | Evian | Évian-les-Bains
+3 Courchevel
+3 Val d'Isère | Val d'Isere | Val dIsere
+3 Limoux
+4 Saint-Denis | St Denis
+4 Boulogne-Billancourt
+4 Nanterre
+4 Argenteuil
+4 Montreuil
+4 Créteil | Creteil
+4 Vincennes
+4 Saint-Germain-en-Laye
+4 Chantilly
+4 Laon
+4 Soissons
+4 Charleville-Mézières | Charleville-Mezieres | Charleville
+4 Auxerre
+4 Chablis
+4 Beaune
+4 Mâcon | Macon
+4 Nevers
+4 Châteauroux | Chateauroux
+4 Niort
+4 Brive | Brive-la-Gaillarde
+4 Tulle
+4 Rodez
+4 Millau
+4 Aurillac
+4 Le Puy-en-Velay | Le Puy
+4 Gap
+4 Briançon | Briancon
+4 Digne
+4 Draguignan
+4 Hyères | Hyeres
+4 Auch
+4 Tarbes
+4 Foix
+4 Dax
+4 Mont-de-Marsan
+4 Laval
+4 Cholet
+4 Saumur
+4 Chinon
+4 Alençon | Alencon
+4 Évreux | Evreux
+4 Dieppe
+4 Fécamp | Fecamp
+4 Abbeville
+4 Saint-Quentin | St Quentin
+4 Épinal | Epinal
+4 Belfort
+4 Thionville
+4 Haguenau
+6 Oradour-sur-Glane :: A village left in ruins since June 1944 as a memorial to the 642 people killed there by an SS unit. A new village was built beside it.
+6 Ornans :: A small town on the Loue river in eastern France where the realist painter Gustave Courbet was born in 1819, and which he painted again and again.
+x City | Town | France | Provence | Normandy | Brittany | Burgundy | Alsace | Riviera | Côte d'Azur :: That is a region. Which city or town?
+x Monaco | Monte Carlo :: A tiny country of its own beside France, not a French town.
+x Brussels | Geneva | Quebec | Montreal | Luxembourg :: French-speaking, but not in France.

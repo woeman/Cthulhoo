@@ -1,0 +1,179 @@
+id: measuring-instruments
+text: Name an instrument or tool used for measuring.
+category: science
+flavor: Needles twitching, mercury rising, a gauge creeping into the red. The pressure down here would break it.
+rules: Any device, gauge, meter or tool made to measure something: length, time, weight, heat, pressure, speed, sound and more.
+---
+1 Ruler | Rule | Metre ruler | Meter stick | Ruller
+1 Thermometer | Thermometre
+1 Tape measure | Measuring tape | Tape
+1 Scales | Scale | Weighing scales | Bathroom scales | Kitchen scales
+1 Clock | Watch | Wristwatch
+1 Stopwatch | Timer | Stop watch
+1 Speedometer | Speedo
+1 Barometer
+1 Measuring cup | Measuring jug | Measuring spoon | Measuring spoons | Cup measure
+2 Protractor
+2 Compass
+2 Balance | Beam balance | Triple beam balance | Spring balance | Electronic balance
+2 Measuring cylinder | Graduated cylinder
+2 Odometer
+2 Tachometer | Rev counter
+2 Fuel gauge | Petrol gauge
+2 Pressure gauge | Tyre gauge | Tire pressure gauge
+2 Rain gauge
+2 Anemometer
+2 Wind vane | Weather vane | Windsock
+2 Hygrometer
+2 Seismometer | Seismograph
+2 Voltmeter
+2 Ammeter
+2 Multimeter
+2 Ohmmeter
+2 Calipers | Callipers | Vernier calipers | Vernier caliper
+2 Micrometer | Micrometer screw gauge
+2 Spirit level | Level | Bubble level
+2 Set square
+2 Trundle wheel | Measuring wheel | Surveyor's wheel
+2 Sundial
+2 Hourglass | Egg timer | Sand timer
+2 Sphygmomanometer | Blood pressure cuff | Blood pressure monitor
+2 Pedometer | Step counter | Fitbit
+2 Breathalyser | Breathalyzer
+2 Speed camera | Radar gun | Speed gun
+2 Geiger counter
+2 Light meter | Exposure meter
+2 Sound level meter | Decibel meter
+2 pH meter | pH paper | Litmus paper | Universal indicator
+2 Sextant
+2 Altimeter
+2 Depth gauge | Depth sounder
+3 Fathometer | Echo sounder | Sonar
+3 Sounding line | Lead line | Plumb line | Plumb bob
+3 Log line | Chip log | Ship's log
+3 Chronometer | Marine chronometer
+3 Astrolabe
+3 Quadrant
+3 Octant
+3 Theodolite
+3 Total station
+3 Dumpy level
+3 Surveyor's chain | Gunter's chain | Chain
+3 Range finder | Rangefinder | Laser distance meter
+3 Lidar
+3 GPS receiver | GPS
+3 Inclinometer | Clinometer
+3 Gyroscope
+3 Accelerometer
+3 Airspeed indicator | Pitot tube
+3 Variometer
+3 Artificial horizon | Attitude indicator
+3 Mach meter | Machmeter
+3 Manometer
+3 Bourdon gauge
+3 Aneroid barometer
+3 Barograph
+3 Thermograph
+3 Psychrometer | Wet and dry bulb thermometer
+3 Campbell-Stokes recorder | Sunshine recorder
+3 Pyranometer
+3 Weather balloon | Radiosonde
+3 Weather radar | Doppler radar
+3 Ceilometer
+3 Snow gauge
+3 Tide gauge
+3 Current meter | Flow meter
+3 Water meter
+3 Gas meter
+3 Electricity meter | Smart meter | Power meter
+3 Wattmeter
+3 Galvanometer
+3 Oscilloscope
+3 Spectrum analyser | Spectrum analyzer
+3 Frequency counter
+3 Electroscope
+3 Spectrometer | Spectroscope | Spectrophotometer
+3 Mass spectrometer
+3 Colorimeter
+3 Refractometer
+3 Polarimeter
+3 Hydrometer
+3 Saccharometer
+3 Viscometer
+3 Calorimeter
+3 Bomb calorimeter
+3 Burette | Buret
+3 Pipette | Pipet
+3 Volumetric flask
+3 Dosimeter
+3 Scintillation counter
+3 Infrared thermometer | Laser thermometer | Forehead thermometer
+3 Thermal camera | Thermal imager
+3 Thermocouple
+3 Pyrometer
+3 Meat thermometer
+3 Candy thermometer | Sugar thermometer
+3 Clinical thermometer | Digital thermometer
+3 Pulse oximeter | Oximeter
+3 Glucometer | Blood glucose meter
+3 ECG | Electrocardiograph | EKG
+3 EEG
+3 Spirometer | Peak flow meter
+3 Audiometer
+3 Tonometer
+3 Eye chart | Snellen chart
+3 Height chart | Stadiometer
+3 Skinfold calipers
+3 Heart rate monitor
+3 Smartwatch
+3 Metronome
+3 Chromatic tuner | Tuner
+3 Feeler gauge
+3 Torque wrench
+3 Dial indicator | Dial gauge
+3 Depth micrometer
+3 Bore gauge
+3 Thread gauge
+3 Steel rule
+3 Folding rule
+3 Yardstick
+3 Carpenter's square | Try square | Speed square
+3 Bevel gauge | Sliding bevel
+3 Stud finder
+3 Moisture meter
+3 Soil thermometer
+3 Kitchen timer
+3 Oven thermometer
+3 Atomic clock
+3 Water clock | Clepsydra
+3 Candle clock
+3 Pendulum clock
+3 Calendar
+3 Taximeter | Taxi meter
+3 Parking meter
+3 Weighbridge
+3 Steelyard
+3 Postal scale
+3 Load cell
+3 Strain gauge
+3 Dynamometer
+3 Newton meter | Force meter | Spring scale
+3 Interferometer
+4 Gravimeter
+4 Magnetometer
+4 Ammeter clamp | Clamp meter
+4 Megger | Insulation tester
+4 Planimeter
+4 Opisometer | Map measurer | Curvimeter
+4 Nilometer
+4 Gnomon
+4 Groma
+4 Dioptra
+4 Cross-staff | Jacob's staff
+4 Backstaff
+4 Kamal
+4 Torquetum
+6 Cyanometer :: A ring of 53 blue shades, invented by Horace-Bénédict de Saussure in 1789 to measure how blue the sky is. He used it in the Alps to compare the sky at different heights.
+6 Tempest Prognosticator | Leech barometer :: A Victorian weather forecaster in which twelve leeches in jars rang a bell when they climbed in fear of storms. It was shown at the 1851 Great Exhibition.
+x Measurement | Measure | Metre | Kilogram | Litre | Degree | Inch | Unit :: A unit, not the tool. What measures it?
+x Pen | Pencil | Eraser | Calculator | Scissors | Hammer :: A tool, but not one that measures.

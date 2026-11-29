@@ -1,0 +1,161 @@
+id: country-singers
+text: Name a country music singer or group.
+category: culture
+flavor: A steel guitar weeps somewhere out on the plain. The deep hums along, slow and lonesome.
+rules: Any country or country-pop singer or group, from the US, Australia or anywhere else, by name.
+---
+1 Dolly Parton | Dolly
+1 Johnny Cash | The Man in Black
+1 Keith Urban
+1 Shania Twain | Shania
+1 Garth Brooks
+1 Willie Nelson
+1 Taylor Swift | Taylor
+1 Slim Dusty
+1 Kenny Rogers
+1 Lee Kernaghan
+2 Luke Bryan
+2 Blake Shelton
+2 Carrie Underwood
+2 Reba McEntire | Reba
+2 Patsy Cline
+2 Hank Williams | Hank Williams Sr
+2 Loretta Lynn
+2 Tammy Wynette
+2 Glen Campbell
+2 John Denver
+2 Waylon Jennings
+2 George Strait
+2 Tim McGraw
+2 Faith Hill
+2 Alan Jackson
+2 Brad Paisley
+2 Kenny Chesney
+2 Morgan Wallen
+2 Luke Combs
+2 Chris Stapleton
+2 Miranda Lambert
+2 Kacey Musgraves
+2 Billy Ray Cyrus
+2 LeAnn Rimes | Leann Rimes
+2 The Chicks | Dixie Chicks
+2 Lady A | Lady Antebellum
+2 Rascal Flatts
+2 John Williamson
+2 Kasey Chambers
+2 Troy Cassar-Daley
+3 Beccy Cole
+3 Adam Brand
+3 Gina Jeffreys
+3 James Blundell
+3 Graeme Connors
+3 Sara Storer
+3 Felicity Urquhart
+3 Melinda Schneider
+3 Catherine Britt
+3 Morgan Evans
+3 Casey Barnes
+3 The McClymonts | McClymonts | Brooke McClymont
+3 Travis Collins
+4 Jayne Denham
+3 Smoky Dawson
+3 Tex Morton
+3 Chad Morgan
+4 Reg Lindsay
+4 Jean Stafford
+3 Jimmy Little
+4 Buddy Williams
+4 Shirley Thoms
+3 Anne Kirkpatrick
+4 Kevin Bennett | The Flood
+4 Dobe Newton | The Bushwackers
+3 Merle Haggard
+3 Buck Owens
+3 Conway Twitty
+3 Charley Pride
+3 George Jones
+3 Randy Travis
+3 Vince Gill
+3 Clint Black
+3 Travis Tritt
+3 Brooks & Dunn | Brooks and Dunn
+3 Toby Keith
+3 Trisha Yearwood
+3 Martina McBride
+3 Wynonna Judd | The Judds | Naomi Judd
+3 Crystal Gayle
+3 Emmylou Harris
+3 Linda Ronstadt
+3 Kris Kristofferson
+4 Johnny Paycheck
+3 Roy Acuff
+4 Jimmie Rodgers
+4 Ernest Tubb
+3 Bill Monroe
+3 Gene Autry
+3 Roy Rogers
+3 Jim Reeves
+3 Marty Robbins
+4 Charlie Rich
+3 Don Williams
+3 Ricky Skaggs
+3 Alison Krauss
+3 Dierks Bentley
+3 Jason Aldean
+3 Eric Church
+3 Thomas Rhett
+3 Sam Hunt
+3 Kane Brown
+3 Zac Brown Band | Zac Brown
+3 Florida Georgia Line
+3 Dan + Shay | Dan and Shay
+3 Maren Morris
+3 Gabby Barrett
+3 Lainey Wilson
+3 Zach Bryan
+3 Jelly Roll
+3 Kelsea Ballerini
+3 Hunter Hayes
+3 Darius Rucker
+3 Little Big Town
+3 Sugarland
+3 The Band Perry
+3 Old Dominion
+3 Chris Young
+3 Cole Swindell
+3 Jake Owen
+3 Brett Eldredge
+3 Lee Brice
+3 Sturgill Simpson
+3 Tyler Childers
+3 Jason Isbell
+3 Brandi Carlile
+3 Dwight Yoakam
+3 Trace Adkins
+3 Josh Turner
+3 Gretchen Wilson
+3 Sara Evans
+3 Jo Dee Messina
+3 Deana Carter
+3 Patty Loveless
+3 Mary Chapin Carpenter
+3 Kathy Mattea
+3 Lorrie Morgan
+3 Pam Tillis
+3 Lyle Lovett
+3 Steve Earle
+3 Townes Van Zandt
+3 Guy Clark
+4 Kitty Wells
+3 June Carter Cash | June Carter | The Carter Family
+4 Lefty Frizzell
+4 Hank Snow
+3 Bobbie Gentry
+4 Jeannie C. Riley | Jeannie C Riley
+4 Lindsay Ell
+4 Kaylee Bell
+4 Tania Kernaghan
+4 Wolfe Brothers | The Wolfe Brothers
+6 Vernon Dalhart :: An opera-trained singer whose 1924 record The Wreck of the Old 97 is often called the first country music million-seller.
+x Country | Country music | Cowboy | Nashville | Tamworth | Bluegrass :: Who? The deep wants a singer's name.
+x Bruce Springsteen | Coldplay | Ed Sheeran | Kylie Minogue :: A pop or rock star, not a country singer.

@@ -1,0 +1,406 @@
+# Name a Nintendo character.
+
+Question id: `nintendo-characters` · category: culture · source: `data/daily-more.json`
+
+Rules: Any character from a game made or published by Nintendo, including Mario, Zelda, Kirby, Pokémon and Smash Bros. guests.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (370 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (11)
+
+- Mario — Super Mario | Mario Mario
+- Luigi
+- Princess Peach — Peach | Princess Toadstool
+- Bowser — King Koopa | Koopa
+- Yoshi
+- Donkey Kong — DK
+- Link
+- Princess Zelda — Zelda
+- Pikachu
+- Kirby
+- Toad
+
+### Tier 2: common (60)
+
+- Wario
+- Waluigi
+- Princess Daisy — Daisy
+- Rosalina
+- Diddy Kong — Diddy
+- Bowser Jr. — Bowser Junior
+- Toadette
+- Ganondorf — Ganon
+- Samus Aran — Samus
+- Fox McCloud — Fox
+- Captain Falcon
+- Ness
+- Pit
+- Marth
+- Ike
+- Villager
+- Isabelle
+- Tom Nook — Nook
+- Olimar — Captain Olimar
+- Inkling — Inklings | Squid
+- King Dedede — Dedede
+- Meta Knight
+- Jigglypuff
+- Mewtwo
+- Charizard
+- Lucario
+- Greninja
+- Ash Ketchum — Ash
+- Boo — Boos
+- Goomba — Goombas
+- Koopa Troopa — Koopa Troopas
+- Shy Guy — Shy Guys
+- Piranha Plant — Piranha Plants
+- Lakitu
+- Kamek
+- Birdo
+- King Boo
+- Dry Bones
+- Chain Chomp
+- Bullet Bill — Bullet Bills
+- Blooper — Bloopers
+- Cheep Cheep
+- Thwomp
+- Wiggler
+- Cappy
+- Pauline
+- Professor E. Gadd — E. Gadd | Professor Elvin Gadd
+- Navi
+- Epona
+- Impa
+- Tingle
+- Midna
+- Sheik
+- Cranky Kong
+- Dixie Kong
+- Funky Kong
+- Candy Kong
+- King K. Rool — K. Rool | Kaptain K. Rool | Baron K. Roolenstein
+- Ridley
+- Mother Brain
+
+### Tier 3: known to fans (295)
+
+- Falco — Falco Lombardi
+- Slippy — Slippy Toad
+- Peppy — Peppy Hare
+- Star Fox
+- Lucas
+- Captain Toad
+- Nabbit
+- Petey Piranha
+- Pom Pom
+- Boom Boom
+- Koopalings — Larry Koopa | Morton Koopa | Wendy O. Koopa | Iggy Koopa | Roy Koopa | Lemmy Koopa | Ludwig von Koopa
+- Cat Mario
+- Baby Mario
+- Baby Luigi
+- Baby Peach
+- Dry Bowser
+- Metal Mario
+- Lumas — Luma
+- Polterpup
+- Toadsworth
+- Shadow Mario
+- Pianta — Piantas
+- Noki
+- Magikoopa — Magikoopas
+- Hammer Bro — Hammer Bros | Hammer Brother
+- Spiny — Spinies
+- Buzzy Beetle
+- Monty Mole
+- Pokey
+- Fuzzy
+- Bob-omb — Bob-ombs
+- Paratroopa
+- Banzai Bill
+- Rex
+- Whomp
+- Sledge Bro
+- Waddle Dee — Bandana Waddle Dee
+- Waddle Doo
+- Magolor
+- Marx
+- Kracko
+- Whispy Woods
+- Gooey
+- Ribbon
+- Adeleine
+- Daroach
+- Elfilin
+- Digby
+- K.K. Slider
+- Blathers
+- Celeste
+- Mabel
+- Sable
+- Label
+- Reese
+- Cyrus
+- Timmy and Tommy — Timmy | Tommy
+- Kapp'n
+- Resetti — Mr. Resetti
+- Redd — Crazy Redd
+- Gulliver
+- Saharah
+- Katrina
+- Pascal
+- Brewster
+- Daisy Mae
+- Joan
+- Leif
+- Raymond
+- Marshal
+- Ankha
+- Bob
+- Lolly
+- Sherb
+- Punchy
+- Zucker
+- Judy
+- Audie
+- Fauna
+- Molly
+- Marina
+- Pearl
+- Callie
+- Marie
+- Frye
+- Shiver
+- Big Man
+- Agent 3
+- Agent 8
+- DJ Octavio
+- Little Mac
+- Doc Louis
+- Glass Joe
+- King Hippo
+- Ice Climbers — Popo | Nana
+- Mr. Game & Watch — Game & Watch
+- R.O.B. — Robotic Operating Buddy
+- Duck Hunt Dog — Duck Hunt Duo | The Dog
+- Wii Fit Trainer
+- Mii — Miis
+- Shulk
+- Pyra
+- Mythra
+- Noah
+- Mio
+- Robin
+- Lucina
+- Roy
+- Chrom
+- Corrin
+- Byleth
+- Edelgard
+- Dimitri
+- Claude
+- Alear
+- Eirika
+- Lyn
+- Hector
+- Sigurd
+- Palutena
+- Dark Pit — Pittoo
+- Medusa
+- Viridi
+- Hades
+- Kammy Koopa
+- Count Bleck
+- Dimentio
+- Fawful
+- Cackletta
+- Prince Peasley
+- Starlow
+- Geno
+- Mallow
+- Smithy
+- Tatanga
+- Princess Shokora
+- Fracktail
+- Klaptrap
+- Kritter
+- Rambi
+- Squawks
+- Expresso
+- Enguarde
+- Kiddy Kong
+- Wrinkly Kong
+- Swanky Kong
+- Lanky Kong
+- Chunky Kong
+- Tiny Kong
+- Krow
+- Tiki Tong
+- Lord Fredrik
+- Zant
+- Ghirahim
+- Demise
+- Vaati
+- Majora — Majora's Mask
+- Skull Kid
+- Tatl
+- Tael
+- Fi
+- Groose
+- Daruk
+- Mipha
+- Revali
+- Urbosa
+- King Rhoam
+- Sidon — Prince Sidon
+- Riju
+- Yunobo
+- Teba
+- Hestu
+- Kass
+- Beedle
+- Malon
+- Talon
+- Ingo
+- Saria
+- Darunia
+- Ruto — Princess Ruto
+- Nabooru
+- Rauru
+- Sonia
+- Mineru
+- Purah
+- Robbie
+- Paya
+- Great Deku Tree — Deku Tree
+- Korok — Koroks
+- Tetra
+- King of Red Lions
+- Linebeck
+- Ravio
+- Hilda
+- Agahnim
+- Moblin — Moblins
+- Bokoblin — Bokoblins
+- Lynel
+- Guardian
+- Calamity Ganon
+- Octorok
+- Like Like
+- Dark Link
+- Young Link
+- Toon Link
+- Wolf Link
+- Adam Malkovich — Adam
+- Metroid
+- Dark Samus
+- Kraid
+- Sylux
+- Wolf O'Donnell — Wolf
+- Andross
+- General Pepper
+- ROB 64
+- Krystal
+- Porky Minch — Porky
+- Giygas
+- Paula
+- Jeff
+- Poo
+- Claus
+- Duster
+- Kumatora
+- Mr. Saturn
+- Ninten
+- Louie
+- Alph
+- Brittany
+- Charlie
+- The President
+- Bulborb
+- Pikmin — Red Pikmin | Blue Pikmin | Yellow Pikmin
+- Oatchi
+- 9-Volt
+- 18-Volt
+- Mona
+- Jimmy T.
+- Ashley
+- Red
+- Kat & Ana
+- Dribble and Spitz — Dribble | Spitz
+- Orbulon
+- Dr. Crygor
+- Penny Crygor
+- Young Cricket
+- Master Mantis
+- Lip
+- Isaac
+- Mia
+- Felix
+- Captain Rainbow
+- Chibi-Robo
+- Dillon
+- Takamaru
+- Bayonetta
+- Min Min
+- Spring Man
+- Ribbon Girl
+- Twintelle
+- Pokemon Trainer
+- Professor Oak
+- Team Rocket — Jessie | James
+- Meowth
+- Eevee
+- Bulbasaur
+- Squirtle
+- Charmander
+- Snorlax
+- Mew
+- Psyduck
+- Gengar
+- Magikarp
+- Gyarados
+- Lugia
+- Ho-Oh
+- Rayquaza
+- Arceus
+- Ditto
+- Togepi
+- Pichu
+- Raichu
+- Machamp
+- Sonic — Sonic the Hedgehog
+- Solid Snake — Snake
+- Cloud Strife — Cloud
+- Steve
+- Pac-Man
+- Mega Man
+- Ryu
+- Terry Bogard
+- Kazuya
+- Sora
+- Joker
+- Simon Belmont
+
+### Tier 4: obscure (2)
+
+- Stanley the Bugman — Stanley
+- Mr. L
+
+### Tier 5: expert (1)
+
+- Mr. Video
+
+### Tier 6: rare jackpots (1)
+
+- Jumpman
+
+## Refused on purpose (2)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Nintendo | Switch | Game Boy | Wii | Character — "Which character? The deep wants a name."
+- Crash Bandicoot | Spyro | Master Chief | Lara Croft | Kratos — "From another company's games, not Nintendo's."

@@ -1,0 +1,174 @@
+id: african-cities
+text: Name a city in Africa.
+category: geography
+flavor: Heat shimmer, market drums, a great river sliding to the sea. The old trade winds still blow here.
+rules: Any city or large town in an African country, including its islands, by its local or English name.
+---
+1 Cairo | Al-Qahira | Kairo
+1 Cape Town | Capetown
+1 Johannesburg | Joburg | Jo'burg | Jozi
+1 Nairobi
+1 Lagos
+1 Marrakesh | Marrakech
+1 Casablanca
+1 Alexandria
+1 Durban
+2 Pretoria | Tshwane
+2 Addis Ababa
+2 Accra
+2 Dakar
+2 Tunis
+2 Algiers | Alger
+2 Tripoli
+2 Khartoum
+2 Kinshasa
+2 Luanda
+2 Dar es Salaam | Dar
+2 Zanzibar City | Stone Town | Zanzibar
+2 Kampala
+2 Kigali
+2 Mombasa
+2 Harare
+2 Lusaka
+2 Maputo
+2 Windhoek
+2 Gaborone
+2 Abuja
+2 Timbuktu | Tombouctou
+2 Fez | Fes
+2 Tangier | Tangiers | Tanger
+2 Rabat
+2 Luxor | Thebes
+2 Aswan
+2 Port Elizabeth | Gqeberha
+2 Antananarivo | Tana
+2 Mogadishu
+2 Freetown
+2 Monrovia
+3 Giza
+3 Port Said
+3 Suez
+3 Sharm el-Sheikh | Sharm el Sheikh | Sharm
+3 Hurghada
+3 Benghazi
+3 Sfax
+3 Sousse
+3 Kairouan
+3 Carthage
+3 Oran
+3 Constantine
+3 Meknes
+3 Agadir
+3 Essaouira
+3 Chefchaouen
+3 Ouarzazate
+3 Nouakchott
+3 Bamako
+3 Djenné | Djenne
+3 Ouagadougou
+3 Niamey
+3 Agadez
+3 N'Djamena | Ndjamena
+3 Abidjan
+3 Yamoussoukro
+3 Kumasi
+3 Lomé | Lome
+3 Cotonou
+3 Porto-Novo | Porto Novo
+3 Ibadan
+3 Kano
+3 Port Harcourt
+3 Banjul
+3 Bissau
+3 Conakry
+3 Praia
+3 Douala
+3 Yaoundé | Yaounde
+3 Libreville
+3 Malabo
+3 Bangui
+3 Brazzaville
+3 Lubumbashi
+3 Goma
+3 Kisangani
+3 Juba
+3 Asmara
+3 Djibouti
+3 Hargeisa
+3 Gondar
+3 Lalibela
+3 Arusha
+3 Dodoma
+3 Kisumu
+3 Lamu
+3 Entebbe
+3 Bujumbura
+3 Gitega
+3 Lilongwe
+3 Blantyre
+3 Bulawayo
+3 Victoria Falls
+3 Livingstone
+3 Beira
+3 Maseru
+3 Mbabane
+3 Lobamba
+3 Bloemfontein
+3 Pietermaritzburg
+3 Soweto
+3 Stellenbosch
+3 East London
+3 Kimberley
+3 Polokwane
+3 Nelspruit | Mbombela
+3 Swakopmund
+3 Walvis Bay
+3 Port Louis
+3 Victoria Seychelles | Victoria
+3 Moroni
+3 São Tomé | Sao Tome
+4 Siwa
+4 Ghadames
+4 Tamanrasset
+4 Ghardaïa | Ghardaia
+4 Gao
+4 Mopti
+4 Ségou | Segou
+4 Bobo-Dioulasso
+4 Maiduguri
+4 Enugu
+4 Benin City
+4 Calabar
+4 Tamale
+4 Cape Coast
+4 Saint-Louis Senegal | Saint-Louis
+4 Pointe-Noire
+4 Ndola
+4 Mutare
+4 Nampula
+4 Bahir Dar
+4 Harar
+4 Axum | Aksum
+4 Omdurman
+4 Port Sudan
+4 Wadi Halfa
+4 Berbera
+4 Massawa
+4 Gulu
+4 Jinja
+4 Mwanza
+4 Moshi
+4 Nakuru
+4 Malindi
+4 George
+4 Knysna
+4 Upington
+4 Mahikeng | Mafikeng
+4 Francistown
+4 Maun
+4 Lüderitz | Luderitz
+6 Chinguetti :: An old caravan town in Mauritania's desert, once a holy city of learning. Its families still guard libraries of medieval manuscripts as sand creeps in.
+6 Kerma :: A town in northern Sudan beside the ruins of one of Africa's oldest cities, capital of the Kingdom of Kush around 2000 BC, with a huge mudbrick temple.
+x City | Town | Africa | Egypt | Nigeria | South Africa | Kenya | Morocco | Sahara :: That is a country or a region. Which city?
+x Wakanda | Zamunda :: A place from the films. The deep wants one on the map.
+x Dubai | Riyadh | Mecca | Jerusalem :: A city in the Middle East, not Africa.

@@ -1,0 +1,246 @@
+id: astronomers
+text: Name a famous astronomer or astrophysicist.
+category: science
+flavor: A cold night, a brass eyepiece, a sky full of distant fires. Some stars are looking back.
+rules: Any real person known for studying the sky: astronomers, astrophysicists, cosmologists and famous amateurs, from any era.
+---
+1 Galileo | Galileo Galilei | Gallileo
+1 Nicolaus Copernicus | Copernicus | Nicholas Copernicus
+1 Johannes Kepler | Kepler
+1 Edwin Hubble | Hubble
+1 Carl Sagan | Sagan
+1 Stephen Hawking | Hawking | Steven Hawking
+1 Isaac Newton | Newton
+1 Neil deGrasse Tyson | deGrasse Tyson | Neil Tyson
+2 Tycho Brahe | Tycho | Brahe
+2 Ptolemy | Claudius Ptolemy
+2 Edmond Halley | Halley | Edmund Halley
+2 William Herschel | Herschel
+2 Caroline Herschel
+2 John Herschel
+2 Brian Cox
+2 Patrick Moore | Sir Patrick Moore
+2 Albert Einstein | Einstein
+2 Aristarchus | Aristarchus of Samos
+2 Hipparchus
+2 Eratosthenes
+2 Charles Messier | Messier
+2 Henrietta Swan Leavitt | Henrietta Leavitt | Leavitt
+2 Annie Jump Cannon | Annie Cannon
+2 Cecilia Payne-Gaposchkin | Cecilia Payne
+2 Vera Rubin | Rubin
+2 Jocelyn Bell Burnell | Jocelyn Bell
+2 Clyde Tombaugh | Tombaugh
+2 Percival Lowell | Lowell
+2 Giovanni Cassini | Cassini
+2 Christiaan Huygens | Huygens
+2 Urbain Le Verrier | Le Verrier | Leverrier
+2 John Couch Adams
+2 Giordano Bruno | Bruno
+2 Ulugh Beg
+2 Aryabhata
+2 Subrahmanyan Chandrasekhar | Chandrasekhar | Chandra
+2 Georges Lemaître | Georges Lemaitre | Lemaitre
+2 Fred Hoyle | Hoyle
+2 Arthur Eddington | Eddington
+2 Roger Penrose | Penrose
+2 Kip Thorne | Thorne
+2 Brian Schmidt
+2 Fred Watson
+2 Lisa Harvey-Smith
+2 John Tebbutt | Tebbutt
+2 Ruby Payne-Scott
+2+ Gene Shoemaker / Shoemaker | Carolyn Shoemaker
+2 David Levy
+2 Michel Mayor
+2 Didier Queloz
+2 Andrea Ghez | Ghez
+2 Reinhard Genzel | Genzel
+2 Jill Tarter | Tarter
+2 Frank Drake | Drake
+2 Mike Brown | Michael Brown | Pluto killer
+2 Heather Couper
+2 Maggie Aderin-Pocock | Maggie Aderin Pocock
+3 Anaximander
+3 Thales
+3 Pythagoras
+3 Philolaus
+3 Eudoxus | Eudoxus of Cnidus
+3 Heraclides Ponticus | Heraclides
+3 Hypatia
+3 Al-Battani | Albategnius
+3 Al-Sufi | Abd al-Rahman al-Sufi | Azophi
+3 Al-Biruni
+3 Ibn al-Shatir
+3 Nasir al-Din al-Tusi | Al-Tusi | Tusi
+3 Omar Khayyam | Khayyam
+3 Zhang Heng
+3 Shen Kuo
+3 Guo Shoujing
+3 Brahmagupta
+3 Bhaskara | Bhaskara II
+3 Varahamihira
+3 Jai Singh | Sawai Jai Singh | Jai Singh II
+3 Regiomontanus
+3 Georg Peuerbach | Peuerbach
+3 Johannes Hevelius | Hevelius
+3 Elisabeth Hevelius
+3 Simon Marius
+3+ David Fabricius | Johannes Fabricius
+3 Thomas Harriot
+3 Jeremiah Horrocks | Horrocks
+3 John Flamsteed | Flamsteed
+3 James Bradley
+3 Ole Rømer | Ole Romer | Roemer
+3 Nevil Maskelyne | Maskelyne
+3 Pierre-Simon Laplace | Laplace
+3 Joseph-Louis Lagrange | Lagrange
+3 Giuseppe Piazzi | Piazzi
+3 Heinrich Olbers | Olbers
+3 Friedrich Bessel | Bessel
+3 Johann Galle | Galle
+3 Wilhelm Struve | Struve
+3 William Lassell | Lassell
+3 Lord Rosse | William Parsons | Earl of Rosse
+3 Angelo Secchi | Secchi
+3 Giovanni Schiaparelli | Schiaparelli
+3 Asaph Hall
+3 William Huggins | Huggins
+3 Norman Lockyer | Lockyer
+3 Joseph von Fraunhofer | Fraunhofer
+3 Maria Mitchell
+3 Williamina Fleming
+3 Antonia Maury
+3 Edward Pickering | Pickering
+3 Ejnar Hertzsprung | Hertzsprung
+3 Henry Norris Russell
+3 Harlow Shapley | Shapley
+3 Heber Curtis
+3 Vesto Slipher | Slipher
+3 Milton Humason | Humason
+3 George Ellery Hale | Hale
+3 Karl Schwarzschild | Schwarzschild
+3 Fritz Zwicky | Zwicky
+3 Walter Baade | Baade
+3 Jan Oort | Oort
+3 Gerard Kuiper | Kuiper
+3 Karl Jansky | Jansky
+3 Grote Reber
+3 Bernard Lovell | Lovell
+3 Martin Ryle | Ryle
+3 Antony Hewish | Hewish
+3 Arno Penzias | Penzias
+3 Robert Wilson
+3 George Gamow | Gamow
+3 Ralph Alpher
+3 Alan Guth | Guth
+3 Dennis Sciama
+3 Martin Rees | Lord Rees
+3+ Margaret Burbidge | Geoffrey Burbidge
+3 Beatrice Tinsley | Tinsley
+3 Nancy Grace Roman | Nancy Roman
+3 Sandra Faber
+3 Wendy Freedman
+3 Saul Perlmutter | Perlmutter
+3 Adam Riess | Riess
+3 Gerard de Vaucouleurs
+3 Allan Sandage | Sandage
+3 Maarten Schmidt
+3 Halton Arp | Arp
+3 James Van Allen | Van Allen
+3 Eugene Parker
+3 Jayant Narlikar | Narlikar
+3 Meghnad Saha | Saha
+3 Vainu Bappu
+3 Jim Peebles | James Peebles | Peebles
+3 Rainer Weiss | Weiss
+3 Barry Barish
+3 Priyamvada Natarajan | Natarajan
+3 Katie Bouman | Bouman
+3 Sara Seager | Seager
+3 Debra Fischer
+3 Geoff Marcy | Marcy
+3 William Borucki | Borucki
+3 Alan Stern | Stern
+3 Heidi Hammel
+3 Carolyn Porco | Porco
+3 Steve Squyres
+3 Robert McNaught | McNaught
+3 Terry Lovejoy | Lovejoy
+3 Bernard Mills | Mills Cross
+3 Ron Bracewell | Bracewell
+3 Paul Wild | John Paul Wild
+3 Joseph Pawsey | Pawsey
+3 John Bolton
+3 Ken Freeman | Kenneth Freeman
+3 Ray Norris
+3 Duane Hamacher
+3 Phil Plait | Bad Astronomer
+3 Becky Smethurst | Dr Becky
+3 Chris Lintott
+4 Aglaonike | Aganice
+4 Meton | Meton of Athens
+4 Callippus
+4 Seleucus of Seleucia
+4 Sosigenes
+4 Gan De
+4 Shi Shen
+4 Su Song
+4 Yi Xing
+4 Nilakantha Somayaji
+4 Madhava
+4 Taqi al-Din
+4 Al-Zarqali | Arzachel
+4 Thabit ibn Qurra
+4 Habash al-Hasib
+4 Al-Farghani | Alfraganus
+4 Ibn Yunus
+4 Abraham Zacuto
+4 Peter Apian | Petrus Apianus
+4 Michael Maestlin | Maestlin
+4 Christoph Scheiner | Scheiner
+4 Pierre Gassendi | Gassendi
+4 Giovanni Riccioli | Riccioli
+4 Francesco Grimaldi
+4 Maria Cunitz
+4 Maria Margarethe Kirch | Maria Kirch
+4 Gottfried Kirch
+4 Nicolas-Louis de Lacaille | Lacaille
+4 Joseph-Nicolas Delisle | Delisle
+4 Jérôme Lalande | Lalande
+4 Pierre Méchain | Mechain
+4 Jean-Baptiste Delambre | Delambre
+4 Johann Bode | Bode
+4 Johann Titius | Titius
+4 Johann Schröter | Schroter
+4 Franz Xaver von Zach | von Zach
+4 Karl Harding
+4+ Wilhelm Beer | Johann Mädler / Madler
+4 James Dunlop | Dunlop
+4 Thomas Brisbane | Brisbane
+4 Charles Todd
+4 Henry Chamberlain Russell | H. C. Russell
+4 Walter Gale
+4 Agnes Clerke
+4 Margaret Huggins
+4+ Annie Maunder | Walter Maunder / Maunder
+4+ Mary Proctor | Richard Proctor
+4 Fiammetta Wilson
+4 Edward Emerson Barnard | E. E. Barnard
+4 James Keeler | Keeler
+4 Sherburne Burnham | S. W. Burnham
+4 Henrietta Swope
+4 Ida Barney
+4 Charlotte Moore Sitterly
+4 Dorrit Hoffleit
+4 Antonín Bečvář | Becvar
+4 Bernhard Schmidt
+4 Minoru Honda
+4+ Kaoru Ikeya / Ikeya | Tsutomu Seki / Seki
+4+ Alan Hale | Thomas Bopp
+4 Yuji Hyakutake | Hyakutake
+6 Benjamin Banneker | Banneker :: A free Black American from Maryland who taught himself astronomy, predicted a 1789 solar eclipse and published popular almanacs in the 1790s.
+6 Wang Zhenyi :: A Qing dynasty scholar who died at 29 in 1797. She showed how lunar eclipses work using a lamp, a mirror and a round table as Earth.
+x Astronomer | Astronomy | Astrologer | Stargazer | Telescope | Star | Planet :: Which astronomer? The deep wants a name.
+x Nostradamus | Mystic Meg :: An astrologer or seer. The deep wants someone who studied the sky, not fortunes.
+x Neil Armstrong | Buzz Aldrin | Yuri Gagarin :: An astronaut who flew in space, not an astronomer.

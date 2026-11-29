@@ -1,0 +1,206 @@
+id: poets
+text: Name a famous poet.
+category: culture
+flavor: They wrote of the sea, of drowning, of what waits below. Some of their lines still wash ashore.
+rules: Any poet, from any country or era, by full name or surname. People best known as poets, not only as songwriters.
+---
+1 William Shakespeare | Shakespeare | The Bard | Shakespear | Shakspeare
+1 Banjo Paterson | A. B. Paterson | AB Paterson | Andrew Barton Paterson | Banjo Patterson | Paterson
+1 Henry Lawson | Lawson
+1 Edgar Allan Poe | Poe | Edgar Allen Poe | Edgar Poe
+1 Robert Frost | Frost
+1 William Wordsworth | Wordsworth
+1 Emily Dickinson | Dickinson
+1 Dr. Seuss | Dr Seuss | Theodor Geisel | Doctor Seuss
+1 Maya Angelou | Angelou
+1 Dorothea Mackellar | Mackellar | Dorothea McKellar
+2 Lord Byron | Byron | George Gordon Byron
+2 Percy Bysshe Shelley | Percy Shelley | Shelley
+2 John Keats | Keats
+2 Samuel Taylor Coleridge | Coleridge
+2 William Blake | Blake
+2 Alfred, Lord Tennyson | Alfred Tennyson | Lord Tennyson | Tennyson
+2 T. S. Eliot | TS Eliot | T.S. Eliot | Eliot
+2 Dylan Thomas
+2 W. B. Yeats | WB Yeats | Yeats | William Butler Yeats
+2 Walt Whitman | Whitman
+2 Sylvia Plath | Plath
+2 Langston Hughes
+2 Rudyard Kipling | Kipling
+2 Robert Burns | Burns | Rabbie Burns
+2 John Milton | Milton
+2 Geoffrey Chaucer | Chaucer
+2 Homer
+2 Virgil | Vergil
+2 Dante Alighieri | Dante
+2 Oodgeroo Noonuccal | Oodgeroo | Kath Walker
+2 Lewis Carroll | Carroll
+2 Edward Lear | Lear
+2 Wilfred Owen | Owen
+2 Siegfried Sassoon | Sassoon
+2 Rupert Brooke
+2 John Donne | Donne
+2 Elizabeth Barrett Browning | Barrett Browning
+2 Robert Browning
+2 Christina Rossetti | Rossetti
+2 Henry Wadsworth Longfellow | Longfellow
+2 E. E. Cummings | e e cummings | ee cummings | EE Cummings | Cummings
+2 W. H. Auden | WH Auden | Auden
+2 Seamus Heaney | Heaney
+2 Pablo Neruda | Neruda
+2 Rumi
+2 Spike Milligan | Milligan
+2 Shel Silverstein | Silverstein
+3 Roald Dahl | Dahl
+2 Amanda Gorman
+2 Rupi Kaur
+2 Allen Ginsberg | Ginsberg
+2 Les Murray
+2 Judith Wright
+2 C. J. Dennis | CJ Dennis
+3 Kenneth Slessor | Slessor
+3 A. D. Hope | AD Hope | Alec Hope
+3 Adam Lindsay Gordon
+3 Henry Kendall | Kendall
+3 Mary Gilmore | Dame Mary Gilmore
+3 John Shaw Neilson | Shaw Neilson
+3 Bruce Dawe | Dawe
+3 Gwen Harwood
+3 Dorothy Porter
+3 John Kinsella
+3 Ali Cobby Eckermann
+3 Jack Davis
+3 Kevin Gilbert
+3 Michael Dransfield
+3 Douglas Stewart
+3 David Campbell
+3 Francis Webb
+3 Christopher Brennan
+3 Lionel Fogarty
+3 Ellen van Neerven
+3 Tony Birch
+3 Omar Musa
+3 Pam Ayres
+3 Ogden Nash
+3 Hilaire Belloc | Belloc
+3 Roger McGough
+3 Michael Rosen
+3 Benjamin Zephaniah
+3 John Agard
+3 Grace Nichols
+3 Carol Ann Duffy
+3 Simon Armitage
+3 Ted Hughes
+3 Philip Larkin | Larkin
+3 John Betjeman | Betjeman
+3 Stevie Smith
+3 Thomas Hardy
+3 Gerard Manley Hopkins | Hopkins
+3 Matthew Arnold
+3 A. E. Housman | AE Housman | Housman
+3 Walter de la Mare | de la Mare
+3 John Masefield | Masefield
+3 Robert Graves
+3 Edward Thomas
+3 Isaac Rosenberg
+3 Thomas Gray
+3 Alexander Pope | Pope
+3 Andrew Marvell | Marvell
+3 Ben Jonson
+3 Edmund Spenser | Spenser
+3 Christopher Marlowe | Marlowe
+3 Sir Philip Sidney | Philip Sidney
+3 George Herbert
+3 Robert Herrick
+3 John Dryden | Dryden
+3 Oscar Wilde
+3 Robert Louis Stevenson
+3 Walter Scott | Sir Walter Scott
+3 Elizabeth Bishop
+3 Robert Lowell
+3 Anne Sexton
+3 Mary Oliver
+3 Billy Collins
+3 Carl Sandburg | Sandburg
+3 William Carlos Williams
+3 Wallace Stevens
+3 Ezra Pound
+3 Hilda Doolittle | H.D.
+3 Marianne Moore
+3 Gwendolyn Brooks
+3 Robert Service
+3 Joyce Kilmer
+3 Emma Lazarus
+3 Paul Laurence Dunbar
+3 Ella Wheeler Wilcox
+3 Edna St. Vincent Millay | Edna St Vincent Millay
+3 Dorothy Parker
+3 Charles Bukowski | Bukowski
+3 Jack Kerouac
+3 Lawrence Ferlinghetti
+3 Audre Lorde
+3 Nikki Giovanni
+3 Ocean Vuong
+3 Warsan Shire
+3 Kahlil Gibran | Khalil Gibran
+3 Omar Khayyam | Omar Khayyám
+3 Hafez | Hafiz
+3 Ovid
+3 Sappho
+3 Horace
+3 Catullus
+3 Petrarch
+3 Goethe | Johann Wolfgang von Goethe
+3 Friedrich Schiller | Schiller
+3 Heinrich Heine | Heine
+3 Rainer Maria Rilke | Rilke
+3 Charles Baudelaire | Baudelaire
+3 Arthur Rimbaud | Rimbaud
+3 Paul Verlaine | Verlaine
+3 Victor Hugo
+3 Alexander Pushkin | Pushkin
+3 Anna Akhmatova | Akhmatova
+3 Federico García Lorca | Federico Garcia Lorca | Lorca
+3 Octavio Paz
+3 Gabriela Mistral
+3 Rabindranath Tagore | Tagore
+3 Matsuo Bashō | Matsuo Basho | Basho | Bashō
+3 Li Bai | Li Po
+3 Du Fu
+3 Wisława Szymborska | Wislawa Szymborska | Szymborska
+3 Czesław Miłosz | Czeslaw Milosz
+3 Derek Walcott
+3 Joseph Brodsky
+3 Leonard Cohen
+3 Bob Dylan
+3 James K. Baxter | James K Baxter
+3 Hone Tuwhare
+3 Patrick Kavanagh
+3 Eavan Boland
+3 Hugh MacDiarmid
+3 Edwin Morgan
+3 Jackie Kay
+3 R. S. Thomas | RS Thomas
+3 John Clare
+4 Barcroft Boake
+4 Charles Harpur
+4 John O'Brien | Patrick Joseph Hartigan
+4 Will Ogilvie
+4 Bernard O'Dowd
+4 Victor Daley
+4 Hugh McCrae
+4 Rosemary Dobson
+4 Judith Beveridge
+4 Robert Adamson
+4 John Tranter
+4 Kevin Hart
+4 Peter Porter
+4 Vincent Buckley
+4 R. D. FitzGerald | Robert D. FitzGerald
+4 Lesbia Harford
+4 Anne Bradstreet
+4 Phillis Wheatley
+6 Enheduanna :: A high priestess of the moon god in the Sumerian city of Ur, around 2300 BC. She is the earliest writer in history known by name.
+x Poet | Poetry | Poem | Writer | Novelist :: Which poet? The deep wants a name.
+x Charles Dickens | Jane Austen | J. K. Rowling | JK Rowling | Stephen King :: A novelist, not a poet.
+x Taylor Swift | Ed Sheeran | Paul Kelly :: A songwriter, and the deep wants a poet.

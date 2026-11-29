@@ -1,0 +1,250 @@
+id: natural-disaster-types
+text: Name a type of natural disaster, or a famous one.
+category: science
+flavor: The ground shakes, the sky darkens, the water rises. The deep remembers every coast it has reclaimed.
+rules: Any kind of natural hazard that can cause a disaster, or a specific, well-known natural disaster by name, place or year.
+---
+1 Earthquake | Earthquakes | Quake | Earth quake | Tremor | Seismic event
+1 Tsunami | Tidal wave | Tsunamis | Sunami
+1 Volcano | Volcanic eruption | Eruption | Volcanoes | Volcanic
+1 Hurricane | Hurricanes
+1 Tornado | Tornadoes | Twister | Tornados
+1 Flood | Floods | Flooding | Flash flood
+1 Bushfire | Wildfire | Forest fire | Bush fire | Grass fire | Wild fire
+1 Cyclone | Cyclones | Tropical cyclone
+1 Drought | Droughts
+2 Typhoon | Typhoons
+2 Landslide | Landslip | Rockslide | Rock fall | Rockfall
+2 Avalanche | Snow avalanche
+2 Mudslide | Mudflow | Debris flow
+2 Blizzard | Snowstorm | Snow storm
+2 Heatwave | Heat wave | Extreme heat
+2 Hailstorm | Hail | Hail storm
+2 Sandstorm | Dust storm | Duststorm | Haboob
+2 Thunderstorm | Supercell | Lightning | Lightning strike | Storm
+2 Storm surge
+2 Sinkhole | Sink hole
+2 Pandemic | Epidemic | Plague
+2 Famine
+2 Lahar
+2 Pyroclastic flow
+2 Ice storm
+2 Cold snap | Cold wave | Big freeze
+2 Waterspout
+2 Monsoon | Monsoon floods
+2 Meteor strike | Asteroid impact | Meteorite | Asteroid | Meteor | Comet impact
+2 Solar storm | Geomagnetic storm | Solar flare
+2 Rogue wave
+2 Limnic eruption
+2 Glacial lake outburst flood | GLOF | Jökulhlaup | Jokulhlaup
+2 Pompeii | Vesuvius | Eruption of Vesuvius | Mount Vesuvius | AD 79 eruption
+2 Boxing Day tsunami | 2004 tsunami | Indian Ocean tsunami | 2004 Indian Ocean earthquake | Sumatra earthquake
+2 Hurricane Katrina | Katrina
+2 Black Saturday | Black Saturday bushfires | 2009 bushfires
+2 Black Summer | 2019-20 bushfires | 2019 bushfires | 2020 bushfires
+2 Ash Wednesday | Ash Wednesday bushfires | Ash Wednesday fires
+2 Cyclone Tracy | Tracy
+2 Krakatoa | Krakatau | 1883 Krakatoa eruption
+2 Mount St. Helens | Mount St Helens | Mt St Helens
+2 Tōhoku earthquake | Tohoku earthquake | 2011 Japan earthquake | 2011 Japan tsunami | Fukushima | Great East Japan Earthquake | Tohoku tsunami
+2 Christchurch earthquake | 2011 Christchurch earthquake | Canterbury earthquake
+2 San Francisco earthquake | 1906 San Francisco earthquake
+2 Newcastle earthquake | 1989 Newcastle earthquake
+2 Haiti earthquake | 2010 Haiti earthquake
+2 Lisbon earthquake | 1755 Lisbon earthquake | Great Lisbon earthquake
+2 Brisbane floods | 2011 Brisbane floods | 1974 Brisbane flood | Queensland floods | 2022 floods
+2 Dust Bowl
+2 Great Famine | Irish Famine | Irish Potato Famine | Potato famine | An Gorta Mór
+2 Black Death | Bubonic plague
+2 Spanish flu | 1918 flu | 1918 influenza pandemic
+2 COVID-19 | Covid | Coronavirus | Covid pandemic | COVID-19 pandemic
+2 Chicxulub | Chicxulub impact | Dinosaur extinction | Asteroid that killed the dinosaurs | K-Pg extinction
+2 Tunguska | Tunguska event
+2 Mount Tambora | Tambora | 1815 Tambora eruption | Year Without a Summer
+3 Hurricane Andrew | Andrew
+3 Hurricane Sandy | Superstorm Sandy | Sandy
+3 Hurricane Harvey | Harvey
+3 Hurricane Maria | Maria
+3 Hurricane Irma | Irma
+3 Hurricane Ian
+3 Hurricane Mitch
+3 Hurricane Camille
+3 Hurricane Helene | Helene
+3 Hurricane Milton | Milton
+3 Galveston hurricane | 1900 Galveston hurricane
+3 Great Hurricane of 1780
+3 Hurricane Dorian | Dorian
+3 Hurricane Melissa | Melissa
+3 Cyclone Yasi | Yasi
+3 Cyclone Larry | Larry
+3 Cyclone Debbie | Debbie
+3 Cyclone Alfred | Alfred
+3 Cyclone Gabrielle | Gabrielle
+3 Cyclone Nargis | Nargis
+3 Cyclone Idai | Idai
+3 Cyclone Pam
+3 Cyclone Winston | Winston
+3 Bhola cyclone | 1970 Bhola cyclone
+3 Typhoon Haiyan | Haiyan | Yolanda | Super Typhoon Haiyan
+3 Typhoon Tip
+3 Typhoon Vera | Isewan typhoon
+3 Kamikaze typhoons | Divine wind
+3 Joplin tornado | 2011 Joplin tornado
+3 Tri-State Tornado | Tristate Tornado
+3 Moore tornado | 2013 Moore tornado
+3 Super Outbreak | 1974 Super Outbreak | 2011 Super Outbreak
+3 Daulatpur–Saturia tornado | Daulatpur Saturia tornado
+3 Great Kantō earthquake | Great Kanto earthquake | 1923 Kanto earthquake
+3 Kobe earthquake | Great Hanshin earthquake | 1995 Kobe earthquake
+3 Valdivia earthquake | Great Chilean earthquake | 1960 Chile earthquake
+3 Alaska earthquake | Good Friday earthquake | 1964 Alaska earthquake
+3 Northridge earthquake | Northridge
+3 Loma Prieta earthquake | Loma Prieta
+3 Tangshan earthquake | 1976 Tangshan earthquake
+3 Sichuan earthquake | Wenchuan earthquake | 2008 Sichuan earthquake
+3 Shaanxi earthquake | 1556 Shaanxi earthquake
+3 Gorkha earthquake | Nepal earthquake | 2015 Nepal earthquake
+3 Kashmir earthquake | 2005 Kashmir earthquake
+3 Bam earthquake | 2003 Bam earthquake
+3 Turkey-Syria earthquake | 2023 Turkey earthquake | Kahramanmaraş earthquake | Kahramanmaras earthquake
+3 Izmit earthquake | 1999 Izmit earthquake
+3 Messina earthquake | 1908 Messina earthquake
+3 Mexico City earthquake | 1985 Mexico City earthquake
+3 Armenian earthquake | Spitak earthquake | 1988 Armenian earthquake
+3 Gujarat earthquake | Bhuj earthquake | 2001 Gujarat earthquake
+3 Kaikōura earthquake | Kaikoura earthquake | 2016 Kaikoura earthquake
+3 Napier earthquake | Hawke's Bay earthquake | 1931 Napier earthquake
+3 Meckering earthquake
+3 New Madrid earthquakes | New Madrid
+3 Cascadia earthquake | 1700 Cascadia earthquake
+3 Antioch earthquake
+3 Mount Pelée | Mount Pelee | 1902 Pelée eruption | Saint-Pierre
+3 Nevado del Ruiz | Armero | Armero tragedy
+3 Mount Pinatubo | Pinatubo | 1991 Pinatubo eruption
+3 Eyjafjallajökull | Eyjafjallajokull | 2010 Iceland eruption | Iceland ash cloud
+3 Laki | Laki eruption | Skaftáreldar
+3 Hunga Tonga | Hunga Tonga-Hunga Ha'apai | 2022 Tonga eruption | Tonga eruption
+3 Whakaari | White Island | White Island eruption
+3 Tarawera | Mount Tarawera | Pink and White Terraces
+3 Mount Unzen | Unzen
+3 Nyiragongo
+3 Kilauea | Kīlauea
+3 Santorini eruption | Minoan eruption | Thera eruption
+3 Toba | Toba eruption | Toba catastrophe
+3 Yellowstone | Yellowstone supervolcano
+3 Lake Nyos | Lake Nyos disaster
+3 Mount Huascarán | Huascarán | Yungay | Ancash earthquake
+3 Vargas tragedy | Vargas mudslides
+3 Thredbo landslide | Thredbo
+3 Frank Slide
+3 Lituya Bay megatsunami | Lituya Bay
+3 Storegga Slide | Storegga
+3 Galtür avalanche | Galtur avalanche
+3 Wellington avalanche | 1910 Wellington avalanche
+3 Great Blizzard of 1888 | Blizzard of 1888
+3 Schoolhouse Blizzard | Children's Blizzard
+3 1931 China floods | Yangtze flood | Yellow River flood | 1931 floods
+3 Johnstown Flood | Johnstown
+3 Great Mississippi Flood | 1927 Mississippi flood
+3 North Sea flood | 1953 North Sea flood | Watersnoodramp
+3 St. Elizabeth's flood | St Elizabeth flood
+3 Pakistan floods | 2010 Pakistan floods | 2022 Pakistan floods
+3 Gundagai flood | 1852 Gundagai flood
+3 Lismore floods | 2022 Lismore floods | Northern Rivers floods
+3 Toowoomba flood | Grantham flood | Lockyer Valley floods
+3 Valencia floods | 2024 Valencia floods | DANA
+3 Black Friday bushfires | Black Friday | 1939 bushfires
+3 Black Tuesday | 1967 Tasmanian fires | Black Tuesday bushfires
+3 Canberra bushfires | 2003 Canberra bushfires
+3 Peshtigo Fire | Peshtigo
+3 Camp Fire | Paradise fire | 2018 Camp Fire
+3 Maui wildfires | Lahaina fire | 2023 Lahaina fire
+3 Los Angeles wildfires | 2025 LA fires | Palisades Fire | Eaton Fire
+3 Fort McMurray wildfire | Fort McMurray fire
+3 Black Dragon fire
+3 Federation Drought
+3 Millennium Drought | Big Dry
+3 European heatwave | 2003 heatwave | 2003 European heat wave
+3 Chicago heat wave | 1995 Chicago heat wave
+3 Great Famine of 1315 | Great Famine 1315
+3 Plague of Justinian | Justinianic Plague
+3 Antonine Plague
+3 Great Plague of London | Great Plague | 1665 plague
+3 Smallpox epidemic | Smallpox
+3 Cholera | Cholera pandemic
+3 Ebola | Ebola epidemic | West African Ebola epidemic
+3 HIV/AIDS | AIDS pandemic | HIV
+3 Asian flu | 1957 flu
+3 Hong Kong flu | 1968 flu
+3 Swine flu | H1N1 | 2009 flu pandemic
+3 SARS | SARS outbreak
+3 Locust plague | Locusts | Locust swarm
+3 Mouse plague | Mice plague
+3 Carrington Event | 1859 solar storm
+3 Chelyabinsk meteor | Chelyabinsk
+3 Ice age
+3 Snowball Earth
+3 Permian extinction | Great Dying | Permian-Triassic extinction
+3 Mass extinction | Extinction event
+3 El Niño | El Nino | La Niña | La Nina
+3 Derecho
+3 Microburst
+3 Bomb cyclone | Explosive cyclogenesis
+3 Polar vortex
+3 Firestorm | Fire tornado | Firenado | Pyrocumulonimbus
+3 Megadrought
+3 Megathrust earthquake | Megaquake
+3 Megatsunami
+3 Supervolcano | Supervolcanic eruption
+3 Seiche
+3 King tide
+3 Coastal erosion | Erosion
+3 Subsidence | Land subsidence
+3 Liquefaction | Soil liquefaction
+3 Aftershock
+3 Dzud | Zud
+3 Black blizzard
+3 Whiteout
+3 Dust devil
+3 Willy-willy
+3 Squall | Squall line
+3 Flash drought
+4 Ruapehu lahar | Tangiwai disaster | Tangiwai
+4 Mount Lamington eruption | Mount Lamington
+4 Rabaul eruption | 1994 Rabaul eruption | 1937 Rabaul eruption
+4 Mount Agung eruption | 1963 Agung eruption
+4 Mount Merapi eruption | Merapi
+4 Mount Kelud | Kelud | Kelut
+4 Taal | Taal Volcano | Taal eruption
+4 Mount Ontake eruption | Ontake
+4 Heimaey eruption | Eldfell
+4 Montserrat eruption | Soufrière Hills | Soufriere Hills
+4 La Soufrière | La Soufriere | St Vincent eruption
+4 Cumbre Vieja | La Palma eruption | 2021 La Palma eruption
+4 Mount Mazama | Crater Lake
+4 1883 Ischia earthquake | Casamicciola earthquake
+4 1693 Sicily earthquake | Val di Noto earthquake
+4 Basel earthquake | 1356 Basel earthquake
+4 Dover Straits earthquake | 1580 Dover Straits earthquake
+4 Port Royal earthquake | 1692 Port Royal earthquake | Port Royal
+4 Lake Monoun
+4 Burchardi flood
+4 Grote Mandrenke | Saint Marcellus flood
+4 Bristol Channel floods | 1607 Bristol Channel flood
+4 Lynmouth flood | Lynmouth
+4 Great Storm of 1703 | Great Storm 1703
+4 Great Storm of 1987 | Great Storm 1987 | 1987 storm
+4 Sydney hailstorm | 1999 Sydney hailstorm
+4 Cyclone Monica | Monica
+4 Cyclone Vance | Vance
+4 Cyclone Althea | Althea
+4 Cyclone Wanda
+4 Tennant Creek earthquake | 1988 Tennant Creek earthquakes
+4 Kalgoorlie earthquake | 2010 Kalgoorlie earthquake
+4 Mansfield earthquake | 2021 Victorian earthquake | Woods Point earthquake
+4 Katherine flood | 1998 Katherine flood
+4 Maitland flood | 1955 Hunter Valley flood | 1955 Maitland flood
+6 Cyclone Mahina | Mahina | Bathurst Bay cyclone :: Cyclone Mahina struck Bathurst Bay on Cape York in 1899 with a storm surge said to be among the highest ever recorded. It is remembered as Australia's deadliest cyclone.
+6 Hekla :: An Icelandic volcano that medieval Europeans believed was a gateway to the underworld. Its eruption in 1104 buried farms across a whole valley.
+x Disaster | Natural disaster | Catastrophe | Weather | Climate change | Global warming | Rain | Wind | Snow :: Which disaster? The deep wants a kind or a name.
+x Chernobyl | Fukushima Daiichi | Bhopal | Titanic | Hindenburg | Exxon Valdez | Deepwater Horizon | Great Fire of London :: A disaster, but not a natural one. People caused it.

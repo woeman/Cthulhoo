@@ -1,0 +1,209 @@
+id: seabirds
+text: Name a seabird.
+category: nature
+flavor: They ride the storms and sleep on the swell. Some have seen what rises at night, and they do not land.
+rules: Any bird that lives at sea or feeds mainly from the ocean, including gulls, terns, penguins and shorebirds of the coast.
+---
+1 Seagull | Gull | Seagulls | Gulls | Silver gull | Sea gull
+1 Pelican | Pelicans | Australian pelican | Brown pelican
+1 Albatross | Albatrosses | Wandering albatross | Albatros
+1 Penguin | Penguins | Little penguin | Fairy penguin | Little blue penguin | Emperor penguin | King penguin
+1 Puffin | Puffins | Atlantic puffin
+1 Cormorant | Cormorants | Shag | Shags
+1 Tern | Terns | Crested tern | Arctic tern | Sooty tern
+1 Gannet | Gannets | Australasian gannet
+1 Frigatebird | Frigate bird | Man o' war bird | Frigatebirds
+2 Booby | Boobies | Blue-footed booby | Red-footed booby | Brown booby | Masked booby
+2 Petrel | Petrels | Storm petrel | Giant petrel
+2 Shearwater | Shearwaters | Muttonbird | Mutton bird | Short-tailed shearwater | Wedge-tailed shearwater
+2 Fulmar | Northern fulmar
+2 Prion | Prions
+2 Skua | Skuas | Great skua | Bonxie
+2 Jaeger | Parasitic jaeger | Arctic skua
+2 Kittiwake | Black-legged kittiwake
+2 Auk | Little auk | Dovekie
+2 Guillemot | Common murre | Murre
+2 Razorbill
+2 Tropicbird | Red-tailed tropicbird | White-tailed tropicbird | Bosun bird
+2 Noddy | Brown noddy | Black noddy
+2 Pacific gull
+2 Kelp gull | Dominican gull
+2 Herring gull
+2 Black-backed gull | Great black-backed gull | Lesser black-backed gull
+2 Laughing gull
+2 Black-headed gull
+2 Oystercatcher | Pied oystercatcher | Sooty oystercatcher
+2 Sandpiper | Sandpipers
+2 Plover | Hooded plover | Red-capped plover
+2 Sanderling
+2 Osprey | Sea hawk | Eastern osprey
+2 Sea eagle | White-bellied sea eagle | White-tailed eagle | Steller's sea eagle
+2 Brahminy kite
+2 Eider | Common eider | Eider duck
+2 Scoter
+2 Loon | Diver | Common loon | Great northern diver
+2 Rockhopper penguin | Rockhopper
+2 Macaroni penguin
+2 Gentoo penguin | Gentoo
+2 Adélie penguin | Adelie penguin | Adelie
+2 Chinstrap penguin | Chinstrap
+2 Yellow-eyed penguin | Hoiho
+3 Galápagos penguin | Galapagos penguin
+3 Humboldt penguin
+3 African penguin | Jackass penguin
+3 Magellanic penguin
+3 Royal penguin
+3 Fiordland penguin
+3 Snares penguin
+3 Erect-crested penguin
+3 Royal albatross | Southern royal albatross | Northern royal albatross
+3 Black-browed albatross | Mollymawk | Mollymawks
+3 Laysan albatross | Wisdom
+3 Sooty albatross | Light-mantled albatross
+3 Shy albatross | White-capped albatross
+3 Waved albatross
+3 Short-tailed albatross | Steller's albatross
+3 Snow petrel
+3 Cape petrel | Pintado petrel
+3 Diving petrel
+3 Wilson's storm petrel | Wilsons storm petrel
+3 Gadfly petrel
+3 Mottled petrel
+3 Westland petrel
+3 Gould's petrel
+3 Providence petrel
+3 Kermadec petrel
+3 Sooty shearwater | Tītī | Titi
+3 Fluttering shearwater
+3 Hutton's shearwater
+3 Manx shearwater
+3 Flesh-footed shearwater
+3 Little shearwater
+3 Caspian tern
+3+ Fairy tern | Little tern
+3 White tern | Angel tern
+3 Roseate tern
+3 Bridled tern
+3 Common tern
+3 Gull-billed tern
+3 Inca tern
+3 Black skimmer | Skimmer
+3 Pied cormorant | Little pied cormorant | Black-faced cormorant
+3 King shag | Imperial shag | Spotted shag
+3 Flightless cormorant | Galápagos cormorant
+3 Northern gannet
+3 Cape gannet
+4 Tufted puffin
+4 Horned puffin
+4 Rhinoceros auklet | Auklet | Crested auklet | Least auklet
+4 Murrelet | Marbled murrelet | Ancient murrelet
+4 Black guillemot | Tystie
+4 Thick-billed murre | Brünnich's guillemot
+4 Ivory gull
+4 Ross's gull
+4 Sabine's gull
+4 Glaucous gull
+4 Iceland gull
+4 Franklin's gull
+4 Heermann's gull
+4 Swallow-tailed gull
+4 Lava gull
+4 Dolphin gull
+4 Western gull
+4 California gull
+4 Ring-billed gull
+4 Mew gull | Common gull
+4 Little gull
+4 Sooty gull
+4 Red-billed gull
+4 Black-billed gull
+4 Antarctic tern
+4 Kerguelen tern
+4 Sandwich tern
+4 Elegant tern
+4 Royal tern
+4 Lesser crested tern
+4 Whiskered tern | Marsh tern
+4 White-fronted tern
+4 Black-naped tern
+4 Grey noddy | Blue noddy
+4 Abbott's booby
+4 Nazca booby
+4 Peruvian booby
+4 Magnificent frigatebird
+4 Great frigatebird
+4 Lesser frigatebird
+4 Christmas frigatebird | Christmas Island frigatebird
+4 Antarctic petrel
+4 Kerguelen petrel
+4 Great-winged petrel | Grey-faced petrel
+4 White-chinned petrel
+4 Black petrel | Parkinson's petrel
+4 Grey petrel
+4 Blue petrel
+4 Chatham petrel
+4 Bermuda petrel | Cahow
+4 Hawaiian petrel
+4 Herald petrel
+4 Tahiti petrel
+4 Fiji petrel
+4 Southern giant petrel | Northern giant petrel
+4 White-faced storm petrel
+4 Black-bellied storm petrel
+4 Leach's storm petrel
+4 European storm petrel
+4 Ashy storm petrel
+4 New Zealand storm petrel
+4 Common diving petrel | South Georgian diving petrel
+4 Fairy prion | Antarctic prion | Broad-billed prion | Fulmar prion
+4 Buller's shearwater
+4 Pink-footed shearwater
+4 Cory's shearwater
+4 Balearic shearwater
+4 Great shearwater
+4 Christmas shearwater
+4 Townsend's shearwater
+4 Tristan albatross
+4 Amsterdam albatross
+4 Antipodean albatross | Gibson's albatross
+4 Grey-headed albatross
+4 Buller's albatross
+4 Salvin's albatross
+4 Chatham albatross
+4 Yellow-nosed albatross | Atlantic yellow-nosed albatross | Indian yellow-nosed albatross
+4 Black-footed albatross
+4 Campbell albatross
+4 South polar skua
+4 Brown skua | Subantarctic skua
+4 Pomarine skua | Pomarine jaeger
+4 Long-tailed skua | Long-tailed jaeger
+4 Sheathbill | Snowy sheathbill
+4 Phalarope | Red phalarope | Red-necked phalarope
+4 Ruddy turnstone | Turnstone
+4 Bar-tailed godwit | Godwit
+4 Red knot | Knot
+4 Eastern curlew | Curlew
+4 Whimbrel
+4 Red-necked stint | Stint
+4 Beach stone-curlew | Beach thick-knee
+4 Reef egret | Eastern reef egret
+4 Harlequin duck
+4 Long-tailed duck | Oldsquaw
+4 Steamer duck
+4 Red-throated loon | Red-throated diver
+4 Emperor shag
+4 Bank cormorant
+4 Guanay cormorant
+4 Brandt's cormorant
+4 Double-crested cormorant
+4 Great cormorant
+4 Pelagic cormorant
+4 Peruvian pelican
+4 Dalmatian pelican
+4 Great white pelican
+6 Great auk :: A flightless North Atlantic bird, the first bird to be called a penguin. The last confirmed pair was killed in Iceland in 1844.
+6 Magenta petrel | Chatham Island taiko | Taiko :: A Chatham Islands petrel lost to science after 1867 for over a century, until it was found again in 1978.
+x Bird | Seabird | Sea bird | Waterbird :: Which seabird? The deep wants a kind.
+x Swan | Black swan | Goose :: A water bird, but not one of the open sea. Which seabird?
+x Flamingo | Emu | Ibis | Bin chicken :: Not a seabird. Which one rides the ocean?
+x Seahorse | Sea dragon :: A fish, not a bird. Which seabird?

@@ -1,0 +1,303 @@
+id: famous-painters
+text: Name a famous painter.
+category: culture
+flavor: Oil, egg and pigment on canvas. The deep keeps a gallery where the paint never dries.
+rules: Any real artist known mainly for painting, by surname or full name. Sculptors and photographers only count if they also painted.
+---
+1 Leonardo da Vinci | Leonardo | Da Vinci | Leonardo Da Vinci | Davinci | Leonardo daVinci
+1 Vincent van Gogh | Van Gogh | Vincent | Van Gough | Vangogh | Van Goh
+1 Pablo Picasso | Picasso | Picaso
+1 Claude Monet | Monet
+1 Michelangelo | Michelangelo Buonarroti | Michaelangelo | Michael Angelo
+1 Rembrandt | Rembrandt van Rijn | Rembrant | Rembrandt van Ryn
+1 Salvador Dalí | Salvador Dali | Dali | Dalí
+1 Frida Kahlo | Kahlo | Frida
+1 Andy Warhol | Warhol
+2 Raphael | Raffaello | Raffaello Sanzio | Rafael
+2 Johannes Vermeer | Vermeer | Jan Vermeer
+2 Pierre-Auguste Renoir | Renoir | Auguste Renoir
+2 Edgar Degas | Degas
+2 Paul Cézanne | Paul Cezanne | Cezanne | Cézanne
+2 Paul Gauguin | Gauguin | Gaugin
+2 Henri Matisse | Matisse
+2 Édouard Manet | Edouard Manet | Manet
+2 Georgia O'Keeffe | O'Keeffe | Georgia O'Keefe | O'Keefe
+2 Jackson Pollock | Pollock
+2 Gustav Klimt | Klimt
+2 Edvard Munch | Munch
+2 Wassily Kandinsky | Kandinsky | Vasily Kandinsky
+2 Joan Miró | Joan Miro | Miro | Miró
+2 René Magritte | Rene Magritte | Magritte
+2 Sandro Botticelli | Botticelli | Boticelli
+2 Caravaggio | Michelangelo Merisi da Caravaggio
+2 J. M. W. Turner | JMW Turner | Turner | William Turner
+2 John Constable | Constable
+2 Francisco Goya | Goya | Francisco de Goya
+2 Diego Velázquez | Diego Velazquez | Velazquez | Velázquez
+2 Titian | Tiziano | Tiziano Vecellio
+2 Edward Hopper | Hopper
+2 Roy Lichtenstein | Lichtenstein
+2 Piet Mondrian | Mondrian
+2 Georges Seurat | Seurat
+2 Henri de Toulouse-Lautrec | Toulouse-Lautrec | Toulouse Lautrec | Lautrec
+2 Mark Rothko | Rothko
+2 Jean-Michel Basquiat | Basquiat
+2 Banksy
+2 Bob Ross
+2 Sidney Nolan | Nolan
+2 Albert Namatjira | Namatjira
+2 Ken Done
+2 Pro Hart | Kevin Charles Hart
+2 Tom Roberts
+2 Frederick McCubbin | McCubbin | Fred McCubbin
+2 Arthur Streeton | Streeton
+2 Brett Whiteley | Whiteley
+2 Norman Lindsay
+2 Margaret Olley | Olley
+2 David Hockney | Hockney
+2 Hieronymus Bosch | Bosch
+2 Pieter Bruegel | Bruegel | Brueghel | Breughel | Pieter Bruegel the Elder
+2 Jan van Eyck | Van Eyck
+2 Peter Paul Rubens | Rubens
+2 Marc Chagall | Chagall
+2 Paul Klee | Klee
+2 Camille Pissarro | Pissarro | Pisarro
+2 Alfred Sisley | Sisley
+2 Berthe Morisot | Morisot
+2 Mary Cassatt | Cassatt
+2 Grant Wood
+2 Norman Rockwell | Rockwell
+2 Andrew Wyeth | Wyeth
+2 Gustave Courbet | Courbet
+2 Eugène Delacroix | Eugene Delacroix | Delacroix
+2 Jacques-Louis David | Jacques Louis David
+2 Francis Bacon
+2 Lucian Freud | Freud
+2 L. S. Lowry | LS Lowry | Lowry
+2 Gustave Caillebotte | Caillebotte
+2 Amedeo Modigliani | Modigliani
+2 Egon Schiele | Schiele
+2 Katsushika Hokusai | Hokusai
+2 Giotto | Giotto di Bondone
+2 El Greco | Domenikos Theotokopoulos
+2 Albrecht Dürer | Albrecht Durer | Durer | Dürer
+2 Hans Holbein | Holbein | Hans Holbein the Younger
+2 Thomas Gainsborough | Gainsborough
+2 Joshua Reynolds | Sir Joshua Reynolds | Reynolds
+2 William Blake
+2 Dante Gabriel Rossetti | Rossetti
+2 John Everett Millais | Millais
+2 Yayoi Kusama | Kusama
+2 Keith Haring | Haring
+3 Grace Cossington Smith | Cossington Smith
+3 Clarice Beckett | Beckett
+3 Russell Drysdale | Drysdale
+3 William Dobell | Dobell
+3 Arthur Boyd
+3 Charles Conder | Conder
+3 Jane Sutherland
+3 Hugh Ramsay
+3 John Olsen | Olsen
+3 Fred Williams
+3 Lloyd Rees
+3 Emily Kame Kngwarreye | Emily Kngwarreye | Kngwarreye
+3 Clifford Possum Tjapaltjarri | Clifford Possum
+3 Rover Thomas
+3 Margaret Preston | Preston
+3 Ben Quilty | Quilty
+3 Del Kathryn Barton
+3 Tom Thomson
+3 Emily Carr
+3 Lawren Harris
+3 Colin McCahon | McCahon
+3 Frances Hodgkins | Hodgkins
+3 Gerhard Richter | Richter
+3 Anselm Kiefer | Kiefer
+3 Willem de Kooning | de Kooning
+3 Franz Kline
+3 Helen Frankenthaler | Frankenthaler
+3 Joan Mitchell
+3 Lee Krasner | Krasner
+3 Cy Twombly | Twombly
+3 Jasper Johns
+3 Robert Rauschenberg | Rauschenberg
+3 Frank Stella
+3 Bridget Riley
+3 Agnes Martin
+3 Alice Neel | Neel
+3 Tamara de Lempicka | de Lempicka | Lempicka
+3 Georges Braque | Braque
+3 Juan Gris
+3 Fernand Léger | Fernand Leger | Leger
+3 André Derain | Andre Derain | Derain
+3 Maurice de Vlaminck | Vlaminck
+3 Raoul Dufy | Dufy
+3 Pierre Bonnard | Bonnard
+3 Édouard Vuillard | Edouard Vuillard | Vuillard
+3 Henri Rousseau | Rousseau | Le Douanier Rousseau
+3 Paul Signac | Signac
+3 Odilon Redon | Redon
+3 Gustave Moreau
+3 Pierre Puvis de Chavannes | Puvis de Chavannes
+3 Jean-François Millet | Jean-Francois Millet | Millet
+3 Camille Corot | Corot | Jean-Baptiste-Camille Corot
+3 Jean-Auguste-Dominique Ingres | Ingres
+3 Théodore Géricault | Theodore Gericault | Gericault
+3 Antoine Watteau | Watteau
+3 Jean-Honoré Fragonard | Jean-Honore Fragonard | Fragonard
+3 François Boucher | Francois Boucher | Boucher
+3 Nicolas Poussin | Poussin
+3 Claude Lorrain | Claude Lorraine
+3 Georges de La Tour | Georges de la Tour
+3 Élisabeth Vigée Le Brun | Elisabeth Vigee Le Brun | Vigee Le Brun | Vigée Le Brun
+3 Artemisia Gentileschi | Gentileschi | Artemisia
+3 Canaletto
+3 Tintoretto
+3 Paolo Veronese | Veronese
+3 Giovanni Bellini | Bellini
+3 Andrea Mantegna | Mantegna
+3 Piero della Francesca | Della Francesca
+3 Fra Angelico
+3 Masaccio
+3 Filippo Lippi | Fra Filippo Lippi
+3 Domenico Ghirlandaio | Ghirlandaio
+3 Giorgione
+3 Correggio
+3 Parmigianino
+3 Tiepolo | Giovanni Battista Tiepolo
+3 Anthony van Dyck | Van Dyck | Anthony Van Dyke
+3 Frans Hals | Hals
+3 Jan Steen
+3 Pieter de Hooch | de Hooch
+3 Rogier van der Weyden | Van der Weyden
+3 Hans Memling | Memling
+3 Lucas Cranach | Cranach
+3 Caspar David Friedrich | Friedrich
+3 Francisco de Zurbarán | Zurbaran | Zurbarán
+3 Bartolomé Esteban Murillo | Murillo
+3 Joaquín Sorolla | Joaquin Sorolla | Sorolla
+3 Diego Rivera | Rivera
+3 José Clemente Orozco | Orozco
+3 Fernando Botero | Botero
+3 Ilya Repin | Repin
+3 Ivan Aivazovsky | Aivazovsky
+3 Kazimir Malevich | Malevich
+3 Alphonse Mucha | Mucha
+3 Utagawa Hiroshige | Hiroshige | Ando Hiroshige
+3 James McNeill Whistler | Whistler
+3 John Singer Sargent | Sargent
+3 Winslow Homer | Homer
+3 Thomas Cole
+3 Albert Bierstadt | Bierstadt
+3 Frederic Edwin Church
+3 Gilbert Stuart
+3 George Stubbs | Stubbs
+3 William Hogarth | Hogarth
+3 John William Waterhouse | Waterhouse
+3 Edward Burne-Jones | Burne-Jones | Burne Jones
+3 William Holman Hunt | Holman Hunt
+3 Walter Sickert | Sickert
+3 Stanley Spencer
+3 Paula Rego | Rego
+3 Jenny Saville | Saville
+3 Peter Doig | Doig
+3 Damien Hirst | Hirst
+3 Howard Arkley | Arkley
+3 Jeffrey Smart
+3 John Brack | Brack
+3 Eugene von Guérard | Eugene von Guerard | von Guerard
+3 John Glover
+3 Conrad Martens | Martens
+4 Hilma af Klint | af Klint
+4 Sofonisba Anguissola | Anguissola
+4 Judith Leyster | Leyster
+4 Rachel Ruysch | Ruysch
+4 Clara Peeters | Peeters
+4 Angelica Kauffman | Kauffman | Angelika Kauffmann
+4 Rosa Bonheur | Bonheur
+4 Suzanne Valadon | Valadon
+4 Gwen John
+4 Leonora Carrington | Carrington
+4 Remedios Varo | Varo
+4 Yves Tanguy | Tanguy
+4 Giorgio de Chirico | de Chirico
+4 Max Ernst | Ernst
+4 Paul Delvaux | Delvaux
+4 Arshile Gorky | Gorky
+4 Clyfford Still
+4 Barnett Newman
+4 Robert Motherwell | Motherwell
+4 Hans Hofmann
+4 Morris Louis
+4 Ellsworth Kelly
+4 Mark Tobey
+4 Ernst Ludwig Kirchner | Kirchner
+4 Franz Marc
+4 August Macke | Macke
+4 Emil Nolde | Nolde
+4 Oskar Kokoschka | Kokoschka
+4 Otto Dix
+4 Max Beckmann | Beckmann
+4 Lyonel Feininger | Feininger
+4 Chaim Soutine | Soutine
+4 Maurice Utrillo | Utrillo
+4 Kees van Dongen | Van Dongen
+4 James Ensor | Ensor
+4 Vilhelm Hammershøi | Vilhelm Hammershoi | Hammershoi
+4 Akseli Gallen-Kallela | Gallen-Kallela
+4 Anders Zorn | Zorn
+4 Carl Larsson
+4 Ivan Shishkin | Shishkin
+4 Arkhip Kuindzhi | Kuindzhi
+4 Isaac Levitan | Levitan
+4 Natalia Goncharova | Goncharova
+4 Lubaina Himid | Himid
+4 Ito Jakuchu | Jakuchu | Itō Jakuchū
+4 Ogata Korin | Korin
+4 Qi Baishi
+4 Amrita Sher-Gil | Sher-Gil
+4 Raja Ravi Varma | Ravi Varma
+4 Jean Siméon Chardin | Jean-Baptiste-Simeon Chardin | Chardin
+4 Hubert Robert
+4 Joseph Wright of Derby | Wright of Derby
+4 Richard Dadd | Dadd
+4 John Martin
+4 Samuel Palmer
+4 Ford Madox Brown
+4 Atkinson Grimshaw | Grimshaw
+4 Thomas Eakins | Eakins
+4 George Bellows
+4 Charles Demuth
+4 Stuart Davis
+4 Thomas Hart Benton
+4 Jacob Lawrence
+4 Horace Pippin
+4 Henry Ossawa Tanner | Henry Tanner
+4 Ethel Carrick
+4 Hilda Rix Nicholas
+4 E. Phillips Fox | Emanuel Phillips Fox | Phillips Fox
+4 Ian Fairweather | Fairweather
+4 Roy de Maistre | de Maistre
+4 Albert Tucker
+4 Joy Hester
+5 Antonello da Messina
+5 Cimabue
+5 Duccio | Duccio di Buoninsegna
+5 Simone Martini
+5 Paolo Uccello | Uccello
+5 Carlo Crivelli | Crivelli
+5 Adriaen Coorte | Coorte
+5 Carel Fabritius | Fabritius
+5 Michael Sweerts | Sweerts
+5 Hendrick Avercamp | Avercamp
+5 Jean Fouquet | Fouquet
+5 Konrad Witz
+5 Matthias Grünewald | Matthias Grunewald | Grunewald
+5 Jan Gossaert | Mabuse
+5 Benjamin Duterrau | Duterrau
+5 Louis Buvelot | Buvelot
+6 Augustus Earle | Earle :: A roving English painter who sailed on the Beagle with Darwin as its first artist and painted early Sydney and New Zealand scenes.
+x Painter | Artist | Painting | Impressionist | Impressionism | Cubism | Surrealism | Renaissance :: A style or the job itself, not a painter. Which painter?
+x Mona Lisa | The Starry Night | Starry Night | The Scream | Sunflowers | Water Lilies :: A famous painting, not the person who made it.
+x Auguste Rodin | Rodin | Donatello | Ron Mueck :: A sculptor, not a painter.
+x Ansel Adams | Annie Leibovitz | Max Dupain :: A photographer, not a painter.

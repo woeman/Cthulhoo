@@ -1,0 +1,165 @@
+id: chemical-compounds
+text: Name a chemical compound.
+category: science
+flavor: Two elements meet in the dark, bond, and become something new. Seawater is a soup of them.
+rules: Any substance made of two or more elements chemically joined, by its chemical name, formula or everyday name.
+---
+1 Water | H2O | Dihydrogen monoxide | Hydrogen oxide
+1 Carbon dioxide | CO2
+1 Salt | Sodium chloride | NaCl | Table salt
+1 Sugar | Sucrose | Table sugar
+1 Glucose | C6H12O6 | Dextrose
+1 Methane | CH4
+1 Ammonia | NH3
+1 Hydrogen peroxide | H2O2 | Peroxide
+1 Baking soda | Sodium bicarbonate | Bicarb | Bicarbonate of soda | NaHCO3 | Sodium hydrogen carbonate
+1 Carbon monoxide | CO
+2 Hydrochloric acid | HCl | Hydrogen chloride
+2 Sulfuric acid | Sulphuric acid | H2SO4
+2 Nitric acid | HNO3
+2 Acetic acid | Ethanoic acid | Vinegar
+2 Citric acid
+2 Ethanol | Alcohol | Ethyl alcohol | C2H5OH
+2 Methanol | Methyl alcohol | Wood alcohol
+2 Sodium hydroxide | Caustic soda | Lye | NaOH
+2 Calcium carbonate | Chalk | Limestone | CaCO3
+2 Rust | Iron oxide | Iron(III) oxide | Fe2O3
+2 Ozone | O3
+2 Propane
+2 Butane
+2 Octane
+2 Benzene
+2 Caffeine
+2 Nicotine
+2 Aspirin | Acetylsalicylic acid
+2 Paracetamol | Acetaminophen
+2 Bleach | Sodium hypochlorite
+2 Chlorophyll
+2 Haemoglobin | Hemoglobin
+2 DNA | Deoxyribonucleic acid
+2 Protein | Proteins
+2 Starch
+2 Cellulose
+2 Fructose
+2 Lactose
+2 Sulfur dioxide | Sulphur dioxide | SO2
+2 Nitrous oxide | Laughing gas | N2O
+2 Copper sulfate | Copper sulphate | CuSO4
+2 Potassium permanganate | Condy's crystals
+3 Nitrogen dioxide | NO2
+3 Nitric oxide | NO
+3 Hydrogen sulfide | Hydrogen sulphide | H2S | Rotten egg gas
+3 Hydrogen cyanide | Prussic acid | HCN
+3 Phosphoric acid
+3 Carbonic acid
+3 Hydrofluoric acid | Hydrogen fluoride | HF
+3 Formic acid | Methanoic acid
+3 Lactic acid
+3 Ascorbic acid | Vitamin C
+3 Oxalic acid
+3 Sodium carbonate | Washing soda | Soda ash
+3 Potassium hydroxide | Caustic potash | KOH
+3 Calcium hydroxide | Slaked lime | Limewater
+3 Calcium oxide | Quicklime | Lime
+3 Magnesium hydroxide | Milk of magnesia
+3 Magnesium sulfate | Epsom salts | Epsom salt
+3 Aluminium oxide | Aluminum oxide | Alumina
+3 Silicon dioxide | Silica | Quartz | SiO2
+3 Titanium dioxide
+3 Zinc oxide
+3 Silver nitrate
+3 Silver chloride
+3 Potassium nitrate | Saltpetre | Saltpeter
+3 Ammonium nitrate
+3 Potassium chloride
+3 Sodium fluoride
+3 Calcium sulfate | Gypsum | Plaster of Paris
+3 Calcium phosphate
+3 Iron sulfide | Pyrite | Fool's gold
+3 Lead oxide
+3 Copper oxide
+3 Magnesium oxide
+3 Sodium nitrate
+3 Sodium sulfate
+3 Potassium iodide
+3 Lithium carbonate
+3 Ammonium chloride
+3 Ethene | Ethylene
+3 Ethyne | Acetylene
+3 Ethane
+3 Pentane
+3 Hexane
+3 Toluene
+3 Xylene
+3 Naphthalene | Mothballs
+3 Acetone | Propanone | Nail polish remover
+3 Formaldehyde | Methanal
+3 Glycerol | Glycerine | Glycerin
+3 Isopropyl alcohol | Rubbing alcohol | Isopropanol
+3 Ethylene glycol | Antifreeze
+3 Chloroform
+3 Ether | Diethyl ether
+3 Urea
+3 Chlorofluorocarbons | CFCs | CFC | Freon
+3 TNT | Trinitrotoluene
+3 Nitroglycerin | Nitroglycerine
+3 PVC | Polyvinyl chloride
+3 Polyethylene | Polythene
+3 Polystyrene
+3 Nylon
+3 Teflon | PTFE
+3 Glycine
+3 Cholesterol
+3 Adrenaline | Epinephrine
+3 Dopamine
+3 Serotonin
+3 Insulin
+3 Testosterone
+3 Oestrogen | Estrogen
+3 Melatonin
+3 Morphine
+3 Penicillin
+3 Quinine
+3 Capsaicin
+3 Menthol
+3 Vanillin
+3 Theobromine
+3 Carotene | Beta-carotene
+3 Keratin
+3 Collagen
+3 ATP | Adenosine triphosphate
+3 RNA
+3 Sodium glutamate | MSG | Monosodium glutamate
+3 Aspartame
+3 Saccharin
+3 Sucralose
+3 Maltose
+3 Galactose
+3 Glycogen
+3 Chitin
+3 Lignin
+3 Latex | Rubber
+4 Boron nitride
+4 Silicon carbide | Carborundum
+4 Tungsten carbide
+4 Gallium arsenide
+4 Uranium hexafluoride
+4 Xenon hexafluoride | Xenon tetrafluoride
+4 Sulfur hexafluoride | SF6
+4 Dinitrogen tetroxide
+4 Hydrazine
+4 Prussian blue
+4 Verdigris | Copper acetate
+4 Cinnabar | Mercury sulfide
+4 Galena | Lead sulfide
+4 Borax
+4 Alum
+4 Cisplatin
+4 Cubane
+4 Ferrocene
+4 Thioacetone
+6 Dioxygen difluoride | FOOF :: A fiercely reactive orange compound of oxygen and fluorine, stable only far below freezing. Chemists nicknamed it FOOF from its formula.
+6 Penguinone :: A real organic molecule, a cyclohexadienone, named because its drawn structure looks like a penguin.
+x Element | Molecule | Atom | Compound | Mixture | Chemical :: Which compound? The deep wants a name.
+x Oxygen | Hydrogen | Nitrogen | Carbon | Gold | Iron | Helium | Sodium | Chlorine | Diamond :: A pure element, not a compound of two or more.
+x Air | Seawater | Steel | Brass | Bronze | Milk | Soil | Petrol :: A mixture or alloy, not a single compound.

@@ -1,0 +1,157 @@
+id: korean-dishes
+text: Name a Korean dish.
+category: food
+flavor: Sizzling on the grill, fiery red, a dozen little bowls. The deep sets its own table, and waits.
+rules: Any dish from Korean cooking, by its Korean name or its usual English menu name.
+---
+1 Kimchi | Kimchee | Kim chi | Gimchi | Kimchii
+1 Bibimbap | Bibimbab | Bi bim bap | Bibimbop | Dolsot bibimbap | Mixed rice
+1 Korean fried chicken | Chikin | Yangnyeom chicken | Fried chicken | Korean chicken | Yangnyeom tongdak
+1 Bulgogi | Bulgolgi | Beef bulgogi | Pork bulgogi
+1 Korean barbecue | Korean BBQ | KBBQ | Gogi-gui | Gogigui
+1 Tteokbokki | Topokki | Ddeokbokki | Tteok-bokki | Dukbokki | Topokki rice cakes | Spicy rice cakes | Tokbokki
+1 Japchae | Chapchae | Jap chae | Japchae noodles | Glass noodles
+1 Samgyeopsal | Pork belly | Samgyupsal | Korean pork belly | Samgyeopsal-gui
+1 Kimbap | Gimbap | Kim bap | Korean sushi roll
+2 Galbi | Kalbi | Short ribs | Korean short ribs | LA galbi | Galbi-gui
+2 Kimchi jjigae | Kimchi stew | Kimchi chigae
+2 Sundubu jjigae | Soft tofu stew | Soondubu | Sundubu
+2 Doenjang jjigae | Soybean paste stew | Doenjang stew
+2 Budae jjigae | Army stew | Army base stew | Budae
+2 Jjigae | Chigae | Korean stew
+2 Pajeon | Korean pancake | Green onion pancake | Haemul pajeon | Seafood pancake
+2 Kimchijeon | Kimchi pancake | Kimchi jeon
+2 Jeon | Jun | Buchimgae
+2 Bindaetteok | Mung bean pancake | Nokdu jeon
+2 Hotteok | Hoddeok | Sweet pancake | Korean sweet pancake
+2 Mandu | Korean dumplings | Gun mandu | Mandoo
+2 Jajangmyeon | Jjajangmyeon | Jajangmyun | Black bean noodles | Jjajangmyun
+2 Jjamppong | Jjambbong | Champon | Spicy seafood noodle soup
+2 Naengmyeon | Naengmyun | Cold noodles | Mul naengmyeon | Bibim naengmyeon
+2 Ramyeon | Ramyun | Shin ramyun | Korean instant noodles
+2 Kalguksu | Knife-cut noodles | Kalgooksu
+2 Japguksu | Janchi guksu | Banquet noodles
+2 Bibim guksu | Spicy cold noodles
+2 Samgyetang | Ginseng chicken soup | Samgyetang soup
+2 Galbitang | Short rib soup
+2 Seolleongtang | Ox bone soup | Seollongtang
+2 Gomtang | Beef bone soup
+2 Yukgaejang | Spicy beef soup
+2 Haejangguk | Hangover soup
+2 Gamjatang | Pork bone soup | Pork backbone stew
+2 Miyeokguk | Seaweed soup | Birthday soup
+2 Tteokguk | Rice cake soup | New Year soup
+2 Kongguksu | Soy milk noodles
+2 Dakgalbi | Dak galbi | Spicy stir-fried chicken
+2 Jjimdak | Andong jjimdak | Braised chicken
+2 Dakbokkeumtang | Dakdoritang | Spicy braised chicken
+2 Bossam | Boiled pork wraps
+2 Jokbal | Pig's trotters | Pigs trotters
+2 Sundae | Korean blood sausage
+3 Eomuk | Odeng | Fish cake skewers | Korean fish cake
+3 Bungeoppang | Fish-shaped bread | Fish bread
+3 Bingsu | Patbingsu | Bingsoo | Shaved ice
+3 Yakgwa | Honey cookie
+3 Tteok | Rice cake | Korean rice cake | Ddeok
+3 Songpyeon
+3 Ssiat hotteok | Seed hotteok
+3 Banchan | Side dishes
+3 Kkakdugi | Radish kimchi | Cubed radish kimchi
+3 Baek kimchi | White kimchi
+3 Oi sobagi | Cucumber kimchi
+3 Kongnamul | Soybean sprouts
+3 Sigeumchi namul | Spinach side dish
+3 Namul | Seasoned vegetables
+3 Gyeran-jjim | Steamed egg | Korean steamed egg | Gyeranjjim
+3 Gyeran-mari | Rolled omelette | Gyeranmari
+3 Gamja jorim | Braised potatoes
+3 Jangjorim | Soy braised beef
+3 Myeolchi bokkeum | Stir-fried anchovies
+3 Dubu jorim | Braised tofu
+3 Korean corn dog | Corn dog | Gamja hotdog
+3 Bokkeumbap | Kimchi fried rice | Kimchi bokkeumbap
+3 Juk | Korean porridge | Hobakjuk | Pumpkin porridge | Jeonbokjuk | Abalone porridge
+3 Galbi-jjim | Galbijjim | Braised short ribs
+3 Ssam | Lettuce wraps
+4 Dongchimi | Water kimchi
+4 Nabak kimchi
+4 Pa kimchi | Green onion kimchi
+4 Gat kimchi | Mustard leaf kimchi
+4 Chonggak kimchi | Ponytail radish kimchi
+4 Bossam kimchi
+4 Yeolmu kimchi
+4 Mul kimchi
+4 Haemul jjim | Seafood braise
+4 Agujjim | Braised monkfish | Agwi-jjim
+4 Godeungeo jorim | Braised mackerel
+4 Galchi jorim | Braised cutlassfish
+4 Saengseon gui | Grilled fish
+4 Hoe | Hwe | Korean raw fish
+4 Hoedeopbap | Raw fish bibimbap
+4 Sannakji | Live octopus
+4 Nakji bokkeum | Spicy octopus
+4 Ojingeo bokkeum | Spicy squid
+4 Jjukkumi | Webfoot octopus
+4 Ganjang gejang | Soy-marinated crab | Gejang
+4 Yangnyeom gejang | Spicy marinated crab
+4 Haemultang | Spicy seafood stew
+4 Maeuntang | Spicy fish stew
+4 Altang | Fish roe soup
+4 Bugeoguk | Dried pollock soup
+4 Kongbiji jjigae | Soybean pulp stew
+4 Cheonggukjang | Fermented soybean stew
+4 Gochujang jjigae
+4 Dwaeji gukbap | Pork rice soup | Gukbap
+4 Kongnamul gukbap | Bean sprout rice soup
+4 Sundaeguk | Blood sausage soup
+4 Chueotang | Loach soup
+4 Mandu-guk | Dumpling soup
+4 Ttukbaegi bulgogi
+4 Tteokgalbi | Grilled short rib patties
+4 Dwaeji bulgogi | Jeyuk bokkeum | Spicy pork | Jeyuk
+4 Dak-kkochi | Chicken skewers
+4 Makchang | Gopchang | Grilled intestines | Daechang
+4 Gopchang jeongol | Intestine hot pot
+4 Jeongol | Korean hot pot
+4 Gujeolpan | Platter of nine delicacies
+4 Hwayangjeok
+4 Yukhoe | Korean beef tartare
+4 Yukhoe bibimbap
+4 Bulgogi deopbap | Deopbap
+4 Rabokki | Ramen tteokbokki
+4 Gungjung tteokbokki | Royal tteokbokki
+4 Gilgeori toast | Street toast
+4 Gyeranppang | Egg bread
+4 Hodu-gwaja | Walnut cakes
+4 Dalgona | Ppopgi | Honeycomb toffee
+4 Injeolmi | Bean-powder rice cake
+4 Garaetteok
+4 Sikhye | Sweet rice drink
+4 Sujeonggwa | Cinnamon punch
+4 Hwachae | Fruit punch
+4 Yaksik | Yakbap | Sweet rice with nuts
+4 Dasik | Tea cookies
+4 Jeonbok gui | Grilled abalone
+4 Dotorimuk | Acorn jelly
+4 Cheongpomuk | Mung bean jelly
+4 Tangpyeongchae
+4 Kongjaban | Sweet black beans
+4 Gim | Gim snack | Laver | Seasoned seaweed
+4 Mak guksu | Buckwheat noodles
+4 Jjolmyeon | Chewy cold noodles
+4 Milmyeon | Busan wheat noodles
+4 Jaengban guksu
+4 Andong guksu
+4 Chuncheon dakgalbi
+4 Mapo galbi
+4 Haemul sundubu
+4 Kimchi mandu
+4 Kimchi jjim | Braised kimchi
+4 Chungmu gimbap | Chungmu kimbap
+4 Samgak gimbap | Triangle kimbap
+4 Mayak gimbap | Mini kimbap
+6 Sinseollo :: A royal court hot pot cooked at the table in a brass pot, with a chimney of hot coals rising through the middle.
+x Korean food | Food | Rice | Noodles | Chopsticks :: Which Korean dish? The deep wants a name.
+x Sushi | Ramen | Dim sum | Pad thai | Pho :: From another kitchen in Asia. Which Korean dish?
+x Gochujang | Ssamjang | Doenjang :: A Korean sauce or paste, not a dish on its own. Which dish?
+x Soju | Makgeolli | Banana milk :: A Korean drink. The deep wants a dish.

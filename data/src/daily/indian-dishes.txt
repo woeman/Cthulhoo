@@ -1,0 +1,131 @@
+id: indian-dishes
+text: Name an Indian dish that isn't a curry.
+category: food
+flavor: Hot breads from the tandoor, crisp snacks from a cart, sweets in syrup. The deep has its own spice route.
+rules: Any dish from Indian cooking that is not a curry, such as breads, rice dishes, snacks, sides, tandoori dishes and sweets.
+---
+1 Naan | Nan | Naan bread | Garlic naan | Cheese naan | Butter naan | Peshwari naan | Keema naan
+1 Samosa | Samosas | Samoosa
+1 Biryani | Biriyani | Biriani | Chicken biryani | Lamb biryani | Dum biryani
+1 Pakora | Pakoras | Bhaji | Onion bhaji | Bhajji | Onion pakora
+1 Poppadom | Poppadum | Papadum | Pappadum | Papad | Pappadam | Poppadoms
+1 Dosa | Masala dosa | Dosai | Thosai | Plain dosa
+1 Roti | Chapati | Chapatti | Phulka
+1 Tandoori chicken | Tandoori | Chicken tikka | Tikka
+1 Raita | Cucumber raita
+1 Mango lassi | Lassi | Sweet lassi | Salt lassi
+2 Paratha | Parotta | Aloo paratha | Parantha | Lachha paratha
+2 Puri | Poori | Bhatura | Chole bhature | Luchi
+2 Idli | Idly | Idli sambar
+2 Vada | Medu vada | Vadai | Wada
+2 Uttapam | Uthappam | Oothappam
+2 Pulao | Pilau | Pilaf | Jeera rice | Pulav | Peas pulao
+2 Dal | Dhal | Daal | Dahl | Dal tadka | Dal makhani | Tarka dal
+2 Sambar | Sambhar
+2 Rasam
+2 Chutney | Mango chutney | Mint chutney | Coconut chutney | Tamarind chutney
+2 Pickle | Achar | Lime pickle | Mango pickle
+2 Pani puri | Golgappa | Puchka | Gol gappa | Panipuri
+2 Bhel puri | Bhelpuri | Bhel
+2 Chaat | Papdi chaat | Aloo chaat | Samosa chaat
+2 Vada pav | Vada pao
+2 Pav bhaji
+2 Aloo tikki | Tikki
+2 Kachori
+2 Dhokla
+2 Seekh kebab | Sheekh kebab | Seekh kabab
+2 Shami kebab
+2 Paneer tikka | Tandoori paneer
+2 Tandoori prawns | Tandoori fish
+2 Kathi roll | Kati roll | Frankie
+2 Gulab jamun | Gulab jamon | Gulabjamun
+2 Jalebi | Jilebi
+2 Kulfi
+2 Rasgulla | Rasogolla | Rosogolla
+2 Kheer | Payasam | Rice pudding
+2 Gajar halwa | Gajar ka halwa | Carrot halwa | Halwa
+2 Barfi | Burfi
+2 Ladoo | Laddu | Laddoo | Besan ladoo | Motichoor ladoo
+2 Masala chai | Chai | Chai tea
+2 Bombay mix | Chivda | Namkeen | Bhujia | Bhuja
+3 Upma
+3 Poha
+3 Khichdi | Khichri | Kitchari
+3 Appam
+3 Idiyappam | String hoppers
+3 Puttu
+3 Pesarattu
+3 Rava dosa
+3 Set dosa
+3 Neer dosa
+3 Adai
+3 Pongal | Ven pongal
+3 Curd rice | Thayir sadam
+3 Lemon rice
+3 Tamarind rice | Puliyogare
+3 Bisi bele bath
+3 Tehri
+3 Kulcha | Amritsari kulcha
+3 Thepla
+3 Bhakri
+3 Missi roti
+3 Makki di roti | Makki ki roti
+3 Rumali roti
+3 Sheermal
+3 Litti chokha | Litti
+3 Thalipeeth
+3 Misal pav | Misal
+3 Dabeli
+3 Sev puri
+3 Dahi puri
+3 Dahi vada | Dahi bhalla
+3 Ragda pattice
+3 Khandvi
+3 Handvo
+3 Fafda
+3 Khakhra
+3 Murukku | Chakli
+3 Mathri
+3 Sabudana vada
+3 Sabudana khichdi
+3 Bonda | Aloo bonda
+3 Mirchi bajji | Mirchi vada
+3 Bread pakora
+3 Momos | Momo
+3 Galouti kebab
+3 Kakori kebab
+3 Reshmi kebab
+4 Boti kebab
+4 Chicken 65
+4 Chilli chicken | Chilli paneer
+4 Gobi manchurian | Manchurian
+4 Keema pav
+4 Raan | Raan musallam
+4 Fish fry | Fish amritsari | Amritsari fish
+4 Prawn balchao | Balchao
+4 Baingan bharta | Bharta
+4 Aloo jeera | Jeera aloo
+4 Kachumber
+4 Thali
+4 Sandesh
+4 Rasmalai | Ras malai
+4 Cham cham
+4 Mishti doi
+4 Peda
+4 Kaju katli
+4 Soan papdi
+4 Mysore pak
+4 Shrikhand
+4 Basundi
+4 Rabri
+4 Malpua
+4 Imarti
+4 Phirni
+4 Modak
+4 Puran poli
+4 Gujiya
+4 Chikki
+4 Falooda
+6 Dal baati churma | Baati :: A Rajasthani meal of hard wheat balls baked in coals, cracked open with ghee and dal, finished with sweet crumbled churma.
+x Curry | Butter chicken | Tikka masala | Korma | Vindaloo | Rogan josh | Madras | Saag paneer | Palak paneer | Jalfrezi | Dopiaza | Bhuna :: That's a curry, and the deep wants something else. Which Indian dish?
+x Indian food | Food | Rice | Spices | Garam masala :: Which Indian dish? The deep wants a name.

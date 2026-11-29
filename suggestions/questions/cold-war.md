@@ -1,0 +1,314 @@
+# Name something from the Cold War.
+
+Question id: `cold-war` · category: history · source: `data/daily-more.json`
+
+Rules: Any event, crisis, leader, spy, place, weapon, treaty, alliance or term tied to the Cold War, roughly 1947 to 1991.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (281 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (12)
+
+- Berlin Wall — The Wall | Fall of the Berlin Wall
+- Cuban Missile Crisis — October Crisis | Missile crisis
+- Space Race
+- Iron Curtain
+- Nuclear weapons — Nukes | Atomic bomb | Atom bomb | A-bomb | Nuclear bomb | Hydrogen bomb | H-bomb | Nuclear arms
+- Arms race — Nuclear arms race
+- USSR — Soviet Union | Soviets | CCCP
+- KGB
+- CIA
+- Sputnik — Sputnik 1
+- Korean War — Korea
+- Vietnam War — Vietnam
+
+### Tier 2: common (34)
+
+- United States — USA | America | US | United States of America
+- Russia
+- Mutually assured destruction — MAD
+- Checkpoint Charlie
+- Berlin Airlift — Berlin Blockade
+- NATO
+- Warsaw Pact
+- Red Scare — McCarthyism | Joseph McCarthy | McCarthy
+- Marshall Plan
+- Bay of Pigs — Bay of Pigs invasion
+- U-2 incident — U-2 | Gary Powers | Francis Gary Powers
+- Fallout shelter — Bomb shelter
+- Glasnost
+- Perestroika
+- Mikhail Gorbachev — Gorbachev | Gorby
+- Ronald Reagan — Reagan
+- Nikita Khrushchev — Khrushchev | Kruschev | Krushchev
+- John F. Kennedy — JFK | Kennedy | John Kennedy
+- Joseph Stalin — Stalin
+- Harry Truman — Truman
+- Richard Nixon — Nixon
+- Fidel Castro — Castro
+- Che Guevara — Che
+- Mao Zedong — Mao | Chairman Mao | Mao Tse-tung
+- Margaret Thatcher — Thatcher | Iron Lady
+- Moon landing — Apollo 11 | Apollo
+- Star Wars — Strategic Defense Initiative | SDI
+- Chernobyl
+- East Germany — GDR | DDR | German Democratic Republic
+- West Germany — FRG | BRD | Federal Republic of Germany
+- Stasi
+- Communism — Communist | Communists | Reds
+- Capitalism
+- ICBM — Intercontinental ballistic missile
+
+### Tier 3: known to fans (193)
+
+- China — People's Republic of China | PRC
+- Cuba
+- James Bond — 007
+- George Smiley — Smiley
+- Dr. Strangelove
+- Rocky IV
+- The Spy Who Came in from the Cold
+- Domino theory
+- Containment
+- Truman Doctrine
+- Hotline — Red telephone | Moscow-Washington hotline | Red phone
+- Duck and cover
+- Détente
+- Ho Chi Minh
+- Leonid Brezhnev — Brezhnev
+- Lech Wałęsa — Walesa
+- Solidarity — Solidarność
+- Prague Spring
+- Hungarian Revolution — 1956 Hungarian uprising | Hungarian uprising
+- Yuri Gagarin — Gagarin
+- Afghan war — Soviet-Afghan War | Soviet war in Afghanistan
+- Proxy war
+- MI6
+- Cambridge Five — Kim Philby | Philby | Guy Burgess | Donald Maclean | Anthony Blunt | John Cairncross
+- Rosenbergs — Julius Rosenberg | Ethel Rosenberg | Julius and Ethel Rosenberg
+- Petrov Affair — Vladimir Petrov | Evdokia Petrov
+- Tear down this wall
+- Ich bin ein Berliner
+- Reykjavík Summit
+- Yalta — Yalta Conference
+- Potsdam — Potsdam Conference
+- Iron Curtain speech — Fulton speech
+- Superpower — Superpowers
+- Doomsday Clock
+- Nuclear test — Bikini Atoll | Castle Bravo | Maralinga | Monte Bello Islands
+- Tsar Bomba
+- Polaris — Trident | Minuteman | Titan missile | Pershing II | SS-20
+- Nuclear submarine — Ballistic missile submarine | K-19 | Typhoon class
+- Pine Gap
+- Woomera
+- ANZUS — ANZUS Treaty
+- SEATO
+- CENTO — Baghdad Pact
+- Non-Aligned Movement — Non-aligned
+- Comecon
+- Cominform
+- Eastern Bloc — Soviet Bloc | East Bloc
+- Satellite state — Satellite states
+- Third World
+- SALT — SALT I | SALT II | Strategic Arms Limitation Talks
+- START — START I | Strategic Arms Reduction Treaty
+- INF Treaty — Intermediate-Range Nuclear Forces Treaty
+- Nuclear Non-Proliferation Treaty — NPT | Non-Proliferation Treaty
+- Partial Test Ban Treaty — Test Ban Treaty | Limited Test Ban Treaty
+- Anti-Ballistic Missile Treaty — ABM Treaty
+- Helsinki Accords — Helsinki Final Act
+- Kitchen Debate
+- Sino-Soviet split
+- Ping-pong diplomacy
+- Nixon in China — Nixon visit to China
+- Khrushchev shoe-banging — Shoe banging | Shoe incident
+- We will bury you
+- Secret Speech — On the Cult of Personality
+- Able Archer — Able Archer 83
+- Stanislav Petrov — Petrov incident | 1983 false alarm
+- Vasili Arkhipov — Arkhipov
+- Korean Air Lines Flight 007 — KAL 007
+- Pueblo incident — USS Pueblo
+- Gulf of Tonkin incident — Gulf of Tonkin
+- Tet Offensive — Tet
+- Fall of Saigon — Saigon
+- Khmer Rouge — Pol Pot
+- Iran-Contra affair — Iran-Contra | Oliver North
+- Contras — Sandinistas | Nicaragua
+- Operation Condor
+- Grenada invasion — Invasion of Grenada | Operation Urgent Fury
+- Suez Crisis — Suez
+- Berlin Crisis — Berlin crisis of 1961
+- Malayan Emergency
+- Konfrontasi — Indonesia-Malaysia confrontation
+- Greek Civil War
+- Chinese Civil War
+- Angolan Civil War — Angola
+- Ogaden War
+- Velvet Revolution
+- Baltic Way
+- Pan-European Picnic
+- Romanian Revolution — Ceaușescu | Nicolae Ceaușescu
+- Tiananmen Square — Tiananmen | Tiananmen protests
+- August coup — 1991 coup | Soviet coup attempt
+- Boris Yeltsin — Yeltsin
+- Erich Honecker — Honecker
+- Walter Ulbricht — Ulbricht
+- Willy Brandt — Brandt | Ostpolitik
+- Helmut Kohl — Kohl
+- Konrad Adenauer — Adenauer
+- Josip Broz Tito — Tito | Yugoslavia
+- Enver Hoxha — Hoxha
+- Imre Nagy
+- Alexander Dubček — Dubcek
+- Václav Havel — Havel
+- Pope John Paul II — John Paul II
+- Kim Il Sung
+- Syngman Rhee
+- Chiang Kai-shek
+- Zhou Enlai — Chou En-lai
+- Deng Xiaoping
+- Dwight Eisenhower — Eisenhower | Ike
+- Lyndon Johnson — LBJ | Lyndon B Johnson
+- Gerald Ford
+- Jimmy Carter — Carter
+- George H. W. Bush — George Bush Senior | Bush Senior
+- Henry Kissinger — Kissinger
+- John Foster Dulles — Dulles | Allen Dulles
+- J. Edgar Hoover — Edgar Hoover | Hoover
+- Douglas MacArthur — MacArthur
+- Winston Churchill — Churchill
+- Clement Attlee — Attlee
+- Harold Macmillan — Macmillan | Supermac
+- Robert Menzies — Menzies
+- Yuri Andropov — Andropov
+- Konstantin Chernenko — Chernenko
+- Lavrentiy Beria — Beria
+- Andrei Gromyko — Gromyko
+- Eduard Shevardnadze — Shevardnadze
+- Andrei Sakharov — Sakharov
+- Aleksandr Solzhenitsyn — Solzhenitsyn
+- Gulag
+- Dissident — Dissidents | Samizdat
+- Refusenik — Refuseniks
+- Defector — Defection | Rudolf Nureyev | Nureyev
+- Bobby Fischer — Boris Spassky | Fischer v Spassky | Match of the Century
+- Miracle on Ice
+- Olympic boycott — 1980 Olympic boycott | 1984 Olympic boycott | Moscow Olympics boycott
+- Laika
+- Vostok 1 — Vostok
+- Explorer 1
+- Apollo-Soyuz — Apollo-Soyuz Test Project
+- NASA
+- Mir
+- Valentina Tereshkova — Tereshkova
+- Alexei Leonov — Leonov
+- Wernher von Braun — von Braun
+- Sergei Korolev — Korolev
+- Lunokhod
+- Vela incident
+- Bomber gap — Missile gap
+- SR-71 Blackbird — SR-71 | Blackbird
+- MiG — MiG-15 | MiG-21 | MiG-29
+- Espionage — Spying | Spy | Spies | Double agent | Sleeper agent
+- Aldrich Ames — Ames
+- Robert Hanssen — Hanssen
+- Oleg Gordievsky — Gordievsky
+- Oleg Penkovsky — Penkovsky
+- Rudolf Abel — Bridge of Spies | Glienicke Bridge
+- Klaus Fuchs — Fuchs
+- Alger Hiss — Hiss
+- Whittaker Chambers
+- Hollywood Ten — Hollywood blacklist | Blacklist
+- HUAC — House Un-American Activities Committee
+- Venona — Venona project
+- Operation Gold — Berlin Tunnel
+- Gladio — Operation Gladio
+- Radio Free Europe — Voice of America
+- Propaganda
+- Agent Orange
+- Napalm
+- Ho Chi Minh Trail
+- DMZ — Demilitarized Zone | 38th parallel
+- Panmunjom
+- Inchon — Incheon | Battle of Inchon
+- Kapyong — Battle of Kapyong
+- Long Tan — Battle of Long Tan
+- Conscription — National Service | Draft | Birthday ballot
+- Moratorium — Vietnam Moratorium | Anti-war protests
+- Brezhnev Doctrine
+- Reagan Doctrine
+- Eisenhower Doctrine
+- Nixon Doctrine — Guam Doctrine
+- Carter Doctrine
+- Peaceful coexistence
+- Brinkmanship
+- Massive retaliation
+- Deterrence — Nuclear deterrence
+- Second strike
+- First strike
+- Nuclear winter
+- CND — Campaign for Nuclear Disarmament
+- Greenham Common
+- Bunker — Diefenbunker | Cheyenne Mountain | Burlington bunker
+- NORAD
+- DEFCON — DEFCON 2
+- Strategic Air Command — SAC
+
+### Tier 4: obscure (40)
+
+- Operation Ajax — 1953 Iranian coup
+- Operation PBSuccess — 1954 Guatemalan coup
+- Congo Crisis — Patrice Lumumba | Lumumba
+- Chilean coup — Salvador Allende | Allende | Augusto Pinochet | Pinochet
+- Taiwan Strait Crisis — Quemoy | Matsu
+- East German uprising — 1953 uprising | June 17 uprising
+- Poznań protests — Poznan 1956
+- Martial law in Poland — Jaruzelski | Wojciech Jaruzelski
+- Gdańsk Shipyard — Lenin Shipyard
+- Charter 77
+- Sinatra Doctrine
+- Two plus Four — Two Plus Four Treaty | German reunification | Reunification
+- Belavezha Accords — CIS
+- Trabant — Trabi
+- Lada
+- Ostalgie
+- Tempelhof — Candy bombers | Raisin bombers | Gail Halvorsen
+- Teufelsberg
+- Spandau
+- Hohenschönhausen
+- Mitrokhin Archive — Vasili Mitrokhin | Mitrokhin
+- Gouzenko Affair — Igor Gouzenko | Gouzenko
+- Profumo affair — John Profumo | Profumo
+- Portland Spy Ring
+- Bulgarian umbrella — Georgi Markov | Markov
+- SMERSH
+- GRU
+- Iron Felix — Felix Dzerzhinsky | Dzerzhinsky
+- Lubyanka
+- Kyshtym disaster — Kyshtym
+- Semipalatinsk — Polygon
+- Novaya Zemlya
+- Thule — Thule Air Base
+- Palomares — Palomares incident
+- Goldsboro — Goldsboro B-52 crash
+- Operation Chrome Dome — Chrome Dome
+- DEW Line — Distant Early Warning Line
+- Project Iceworm — Camp Century
+- Operation Paperclip — Paperclip
+- Mercury Seven
+
+### Tier 6: rare jackpots (2)
+
+- The Thing — Great Seal bug
+- Ivy Bells — Operation Ivy Bells
+
+## Refused on purpose (2)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- War | World War | World War II | WW2 | World War One | WW1 — "A hot war, not the cold one."
+- Cold | Ice | Winter | Snow | Frozen — "A different sort of cold. The deep wants the history."

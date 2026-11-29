@@ -1,0 +1,275 @@
+id: aussie-beaches
+text: Name a beach in Australia.
+category: geography
+flavor: Golden sand, flags up, a rip running quietly out past the break. Swim between them.
+rules: Any named beach or surf break in Australia, or a seaside town best known for its beach. The word Beach is optional.
+---
+1 Bondi | Bondi Beach | Bondai | Bundi
+1 Manly | Manly Beach
+1 Surfers Paradise | Surfers | Surfer's Paradise
+1 Coogee | Coogee Beach | Coogie
+1 Bells Beach | Bells | Bell's Beach
+1 Cable Beach | Cable
+1 Whitehaven | Whitehaven Beach | White Haven
+1 St Kilda | St Kilda Beach | Saint Kilda
+1 Byron Bay | Byron | Main Beach Byron
+2 Bronte | Bronte Beach
+2 Tamarama | Tamarama Beach | Glamarama
+2 Maroubra | Maroubra Beach
+2 Cronulla | Cronulla Beach
+2 Palm Beach | Palmy
+2 Avalon | Avalon Beach
+2 Dee Why | Dee Why Beach
+2 Collaroy | Collaroy Beach
+2 Narrabeen | Narrabeen Beach
+2 Freshwater | Freshwater Beach | Harbord
+2 Curl Curl
+2 Clovelly
+2 Shelly Beach
+2 Balmoral | Balmoral Beach
+2 Nielsen Park | Shark Beach
+2 Watsons Bay
+2 Burleigh Heads | Burleigh
+2 Coolangatta
+2 Snapper Rocks | Snapper
+2 Kirra
+2 Noosa | Noosa Main Beach
+2 Mooloolaba
+2 Hyams Beach
+2 Cottesloe | Cott
+2 Scarborough | Scarborough Beach
+2 Glenelg
+2 Torquay | Torquay Beach
+2 Lorne
+2 Brighton | Brighton Beach
+2 Four Mile Beach | Four Mile
+2 Mission Beach
+2 Wineglass Bay
+2 Seventy Five Mile Beach | 75 Mile Beach
+2 Lucky Bay
+2 Squeaky Beach
+2 Turquoise Bay
+3 Greenmount | Greenmount Beach
+3 Rainbow Bay
+3 Currumbin
+3 Main Beach
+3 Broadbeach
+3 Mermaid Beach
+3 Tallebudgera
+3 Sunshine Beach
+3 Coolum
+3 Kings Beach
+3 Rainbow Beach
+3 Agnes Water
+3 Airlie Beach
+3 Trinity Beach
+3 Palm Cove
+3 Clifton Beach
+3 Yeppoon
+3 Bowen
+3 Horseshoe Bay
+3 Alma Bay
+3 Bilinga
+3 Tugun
+3 Kingscliff
+3 Cabarita
+3 Lennox Head
+3 Wategos | Watego's | Wategos Beach
+3 The Pass
+3 Tallow Beach
+3 Belongil
+3 Broken Head
+3 Ballina
+3 Yamba
+3 Angourie
+3 Coffs Harbour | Coffs
+3 Sawtell
+3 Port Macquarie | Port Mac
+3 Crescent Head
+3 Forster
+3 Nelson Bay
+3 Stockton Beach
+3 Merewether
+3 Bar Beach
+3 Newcastle Beach | Nobbys | Nobbys Beach
+3 Redhead
+3 The Entrance
+3 Terrigal
+3 Avoca
+3 Copacabana
+3 Umina
+3 Whale Beach
+3 Bilgola
+3 Newport
+3 Mona Vale
+3 Bungan
+3 Warriewood
+3 Long Reef
+3 Queenscliff
+3 North Steyne
+3 South Steyne
+3 Camp Cove
+3 Lady Bay
+3 Gordons Bay
+3 Little Bay
+3 Wanda | Wanda Beach
+3 Elouera
+3 North Cronulla
+3 Garie
+3 Wattamolla
+3 Stanwell Park
+3 Austinmer
+3 Thirroul
+3 Bulli
+3 North Wollongong
+3 Kiama
+3 Gerringong
+3 Seven Mile Beach
+3~ Jervis Bay :: A bay with a dozen white beaches rather than one. Close enough.
+3 Mollymook
+3 Ulladulla
+3 Batemans Bay
+3 Merimbula
+3 Eden
+3 Portsea
+3 Sorrento
+3 Gunnamatta
+3 Rye
+3 Point Leo
+3 Woolamai | Woolamai Beach | Cape Woolamai
+3 Jan Juc
+3 Anglesea
+3 Apollo Bay
+3 Port Fairy
+3 Elwood
+3 Frankston
+3 Mornington
+3 Henley Beach | Henley
+3 Semaphore
+3 Moana
+3 Victor Harbor
+3 Port Elliot
+3 Middleton
+3 Trigg
+3 City Beach
+3 Leighton
+3 The Basin | The Basin Rottnest | The Basin Pittwater
+3+~ Rottnest / Rottnest Island / Rotto | Phillip Island | Magnetic Island :: An island, not one beach, but it is ringed with them. The deep counts it.
+3 Margaret River
+3 Yallingup
+3 Smiths Beach
+3 Busselton
+3 Esperance
+3 Coral Bay
+3 Monkey Mia
+3 Shell Beach
+3 Mindil Beach | Mindil
+3 Casuarina
+3 Bay of Fires
+3 Friendly Beaches
+3 Boat Harbour
+3 Kingston Beach
+3+~ K'gari / Kgari / Fraser Island | Moreton Island / Moreton | Stradbroke Island / Straddie / North Stradbroke :: An island, though much of it is one great sweep of sand. The deep counts it.
+4 Cylinder Beach
+4 Main Beach Point Lookout | Point Lookout
+4 Moffat Beach
+4 Dicky Beach
+4 Alexandra Headland | Alex Heads
+4 Peregian
+4 Marcus Beach
+4 Castaways
+4 Tea Tree Bay
+4 Little Cove
+4 Granite Bay
+4 Tangalooma
+4 Woorim | Woorim Beach
+4 Redcliffe
+4 Hervey Bay
+4 Bargara
+4 Emu Park
+4 Ellis Beach
+4 Etty Bay
+4 Cape Tribulation
+4 Cow Bay
+4 Thala Beach
+4 Pebbly Beach
+4 Honeymoon Bay
+4 Murrays Beach
+4 Greenfield Beach
+4 Callala Beach
+4 Gerroa
+4 Werri Beach
+4 Bombo
+4 Jones Beach
+4 Coledale
+4 Wombarra
+4 Coalcliff
+4 Era Beach
+4 Little Marley
+4 Bundeena
+4 Kurnell
+4 Silver Beach
+4 Brighton-le-Sands
+4 Frenchmans Bay
+4 Malabar
+4 Marley Beach
+4 Obelisk Beach
+4 Chinamans Beach | Chinaman's Beach
+4 Reef Beach
+4 Fairy Bower
+4 Fishermans Beach
+4 Turimetta
+4 Great Mackerel Beach | Mackerel Beach
+4 Patonga
+4 Pearl Beach
+4 MacMasters Beach
+4 Catherine Hill Bay | Catho
+4 Caves Beach
+4 Birubi
+4 One Mile Beach
+4 Boomerang Beach
+4 Blueys Beach
+4 Diamond Head
+4 Hat Head
+4 South West Rocks
+4 Scotts Head
+4 Diggers Beach
+4 Moonee Beach
+4 Minnie Water
+4 Brooms Head
+4 Suffolk Park
+4 Hastings Point
+4 Fingal Head
+4 Duranbah | D-Bah | DBah
+4 Bastion Point
+4 Norman Beach | Tidal River
+4 Ninety Mile Beach | 90 Mile Beach
+4 Thirteenth Beach
+4 Johanna Beach
+4 Gibson Steps
+4 Aldinga
+4 Maslin Beach
+4 Second Valley
+4 Hallett Cove
+4 Vivonne Bay
+4 Stokes Bay
+4 Cosy Corner
+4 Greens Pool
+4 Elephant Rocks
+4 Hellfire Bay
+4 Twilight Beach
+4 Cape Le Grand
+4 Gnarabup
+4 Prevelly
+4 Mettams Pool
+4 Floreat
+4 Swanbourne
+4 Port Beach
+4 Eighty Mile Beach | 80 Mile Beach
+4 Ocean Beach
+4 Spring Beach
+4 Binalong Bay
+6 Gunyah Beach :: A remote beach in Coffin Bay National Park, SA, reached by four-wheel drive over high dunes, known for big, lonely surf.
+x Beach | Sand | Surf | Waves | Ocean | Sea | Coast | The beach :: Which beach? The deep wants a name.
+x Gold Coast | Sunshine Coast | Great Barrier Reef | Great Ocean Road :: That is a region or a reef, not a single beach.
+x Waikiki | Copacabana Beach | Malibu | Piha | Bora Bora :: A famous beach, but not in Australia.

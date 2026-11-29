@@ -1,0 +1,115 @@
+id: animals-with-horns
+text: Name an animal with horns.
+category: nature
+flavor: Curled, spiked, twisted or straight, worn for battle and for show. Some things in the deep wear horns too.
+rules: Any real animal that grows horns or antlers, including beetles, lizards and fish with horn-like spikes. Tusks do not count.
+---
+1 Cow | Cows | Bull | Bulls | Cattle | Ox | Oxen | Steer
+1 Goat | Goats | Billy goat | Nanny goat | Mountain goat
+1 Rhino | Rhinoceros | Rhinos | White rhino | Black rhino | Indian rhino
+1 Deer | Stag | Stags | Reindeer | Caribou | Moose | Elk | Red deer
+1 Ram | Sheep | Rams | Bighorn sheep | Bighorn
+1 Buffalo | Water buffalo | Cape buffalo | African buffalo | Bison
+1 Antelope | Antelopes
+1 Yak | Yaks
+1 Giraffe | Giraffes
+1 Ibex | Alpine ibex | Nubian ibex
+2 Gazelle | Gazelles
+2 Impala
+2 Kudu | Greater kudu | Lesser kudu
+2 Oryx | Gemsbok | Arabian oryx | Scimitar-horned oryx
+2 Wildebeest | Gnu
+2 Springbok
+2 Eland
+2 Okapi
+2 Markhor
+2 Musk ox | Muskox
+2 Chameleon | Jackson's chameleon | Three-horned chameleon
+2 Horned lizard | Horny toad | Horned toad
+2 Thorny devil | Thorny dragon
+2 Rhinoceros beetle | Hercules beetle | Atlas beetle | Horned beetle | Unicorn beetle
+2 Stag beetle
+2 Dung beetle | Horned dung beetle
+2 Highland cow | Highland cattle | Hairy coo
+2 Longhorn | Texas longhorn | Longhorn cattle
+2 Zebu | Brahman | Brahman cattle
+2 Watusi | Ankole cattle | Ankole-Watusi
+2 Gaur | Indian bison
+2 Pronghorn | Pronghorn antelope
+2 Chamois
+2 Mouflon | Mouflon sheep
+2 Argali
+2 Dall sheep
+2 Barbary sheep | Aoudad
+2 Blackbuck
+2 Nyala
+2 Bongo
+2 Sable antelope | Sable
+2 Waterbuck
+2 Hartebeest
+2 Addax
+2 Takin
+2 Saiga | Saiga antelope
+3 Horned viper | Saharan horned viper | Rhinoceros viper | Sand viper
+3 Horned frog | Pacman frog | Argentine horned frog
+3 Unicornfish
+3 Longhorn cowfish | Cowfish
+3 Jacob sheep | Four-horned sheep
+3 Four-horned antelope | Chousingha
+3 Tibetan antelope | Chiru
+3 Mountain nyala
+3 Sitatunga
+3 Lechwe
+3 Bushbuck
+3 Duiker
+3 Dik-dik | Dik dik
+3 Klipspringer
+3 Steenbok
+3 Gerenuk
+3 Topi
+3 Blesbok
+3 Bontebok
+3 Roan antelope
+3 Reedbuck
+3 Oribi
+3 Hirola
+3 Nilgai
+3 Serow
+3 Goral
+3 Tahr | Himalayan tahr
+3 Bharal | Blue sheep
+3 Urial
+3 Snow sheep
+3 Anoa
+3 Tamaraw
+3 Banteng
+3 Kouprey
+3 Saola
+4 Wisent | European bison
+4 Aurochs
+4 Gayal | Mithun
+4 Fallow deer
+4 Sika deer
+4 Sambar
+4 Chital
+4 Muntjac
+4 Roe deer
+4 White-tailed deer
+4 Mule deer
+4 Wapiti
+4 Père David's deer
+4 Barasingha
+4 Rusa deer
+4 Pudu
+4 Triceratops
+4 Styracosaurus
+4 Carnotaurus
+4 Ankylosaurus
+4 Woolly rhinoceros
+4 Irish elk
+4 Rhinoceros iguana
+6 Elasmotherium :: An extinct giant rhino of the Eurasian steppes, nicknamed the Siberian unicorn for the single huge horn it is thought to have carried.
+3+~ Great horned owl / Horned owl | Horned puffin | Horned lark | Horned grebe | Horned screamer | Horned guan :: Feathery tufts or a spike rather than true horns, but the name says horned. The deep allows it.
+x Unicorn | Minotaur | Dragon | Devil | Satyr :: A creature from myth, not a real animal. Which real animal has horns?
+x Elephant | Walrus | Warthog | Boar :: Tusks, not horns. Which animal has horns?
+x Horse | Pig | Dog | Cat | Kangaroo :: No horns on that one. Which animal has horns?

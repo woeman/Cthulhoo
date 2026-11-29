@@ -1,0 +1,346 @@
+# Name a famous island.
+
+Question id: `famous-islands` · category: geography · source: `data/daily-more.json`
+
+Rules: Any real island anywhere in the world, by its local or English name. Island nations count by their main island.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (312 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (12)
+
+- Hawaii — Big Island
+- Tasmania — Tassie | Tazzie | Van Diemen's Land
+- Bali
+- Greenland
+- Iceland
+- Madagascar
+- Ireland — Eire
+- Great Britain — Britain
+- Sicily — Sicilia
+- Fiji
+- Jamaica
+- Cuba
+
+### Tier 2: common (52)
+
+- Australia
+- North Island — Te Ika-a-Maui
+- South Island — Te Waipounamu
+- Borneo
+- Sumatra
+- Java
+- New Guinea — Papua New Guinea | PNG | Papua
+- Sri Lanka — Ceylon
+- Honshu
+- Taiwan — Formosa
+- Singapore
+- Phuket
+- Maldives
+- Mauritius
+- Zanzibar
+- Crete
+- Santorini — Thira | Thera
+- Mykonos
+- Cyprus
+- Malta
+- Sardinia — Sardegna
+- Corsica
+- Capri
+- Ibiza
+- Mallorca — Majorca
+- Tenerife
+- Isle of Man
+- Isle of Wight
+- Skye — Isle of Skye
+- Alcatraz
+- Manhattan
+- Long Island
+- Puerto Rico
+- Barbados
+- Bermuda
+- Bahamas — Nassau | New Providence
+- Galápagos — Galapagos Islands
+- Easter Island — Rapa Nui
+- Tahiti
+- Bora Bora
+- Samoa — Upolu | Savai'i
+- Christmas Island
+- Norfolk Island
+- Lord Howe Island — Lord Howe
+- Rottnest — Rottnest Island | Rotto
+- K'gari — Fraser Island
+- Kangaroo Island — KI
+- Phillip Island
+- Hamilton Island — Hammo
+- Baffin Island
+- Vancouver Island
+- Newfoundland
+
+### Tier 3: known to fans (208)
+
+- Hokkaido
+- Okinawa
+- Hong Kong Island — Hong Kong
+- Ko Samui — Koh Samui | Samui
+- Boracay
+- Luzon
+- Mindanao
+- Seychelles — Mahé
+- Corfu
+- Rhodes
+- Gran Canaria
+- Lanzarote
+- Madeira
+- Jersey
+- Guernsey
+- Ellis Island
+- Staten Island
+- Martha's Vineyard
+- Nantucket
+- Key West
+- Trinidad
+- Tobago
+- Hispaniola
+- Tonga — Tongatapu
+- Vanuatu
+- Magnetic Island — Maggie
+- Whitsunday Island
+- Thursday Island — TI
+- Cockatoo Island
+- Stradbroke — North Stradbroke | Straddie
+- Moreton Island
+- Prince Edward Island — PEI
+- Robben Island
+- St Helena
+- Elba
+- Murano
+- Burano
+- Lindisfarne — Holy Island
+- Iona
+- Anglesey — Ynys Môn
+- Orkney — Mainland Orkney
+- Shetland
+- Lewis — Isle of Lewis | Lewis and Harris | Harris
+- Mull — Isle of Mull
+- Islay
+- Arran — Isle of Arran
+- St Michael's Mount
+- Lundy
+- Ascension Island — Ascension
+- Tristan da Cunha
+- Pitcairn — Pitcairn Island
+- Falklands — Falkland Islands | East Falkland | West Falkland | Malvinas
+- South Georgia
+- Svalbard — Spitsbergen
+- Faroe Islands — Faroes | Streymoy
+- Gotland
+- Bornholm
+- Saaremaa
+- Heligoland — Helgoland
+- Sylt
+- Rügen
+- Mont-Saint-Michel
+- Belle-Île
+- Île de Ré
+- Ischia
+- Lampedusa
+- Stromboli
+- Vulcano
+- Lipari
+- Hvar
+- Korčula
+- Brač
+- Krk
+- Kefalonia — Cephalonia
+- Zakynthos — Zante
+- Lesbos — Lesvos
+- Kos
+- Naxos
+- Paros
+- Ithaca
+- Delos
+- Patmos
+- Euboea — Evia
+- Aegina
+- Hydra
+- Menorca — Minorca
+- Formentera
+- Fuerteventura
+- La Palma
+- Azores — São Miguel
+- Cape Verde — Santiago Cape Verde
+- Bioko
+- Socotra
+- Bahrain
+- Hormuz — Hormuz Island
+- Lakshadweep
+- Andaman Islands — Andamans
+- Langkawi
+- Penang
+- Lombok
+- Komodo
+- Flores
+- Sulawesi — Celebes
+- Timor
+- Ambon
+- Palawan
+- Cebu
+- Bohol
+- Jeju — Jeju Island | Cheju
+- Hainan
+- Kyushu
+- Shikoku
+- Sakhalin
+- Miyajima — Itsukushima
+- Iwo Jima — Iwo To
+- Guam
+- Saipan
+- Midway — Midway Atoll
+- Wake Island
+- Bikini Atoll — Bikini
+- Tarawa
+- Guadalcanal
+- Bougainville
+- New Caledonia — Grande Terre
+- Rarotonga
+- Aitutaki
+- Moorea
+- Nuku Hiva
+- Maui
+- Oahu
+- Kauai
+- Molokai
+- Lanai
+- Aleutian Islands — Aleutians
+- Kodiak
+- Victoria Island
+- Ellesmere Island
+- Cape Breton
+- Montreal Island — Île de Montréal
+- Roanoke
+- Mackinac Island — Mackinac
+- Catalina — Santa Catalina
+- Angel Island
+- Coney Island
+- Rikers Island — Rikers
+- Isla Margarita — Margarita
+- Curaçao
+- Aruba
+- Bonaire
+- St Lucia
+- Grenada
+- Antigua
+- St Kitts
+- Martinique
+- Guadeloupe
+- Dominica
+- Anguilla
+- Montserrat
+- Grand Cayman — Cayman Islands | Caymans
+- Turks and Caicos — Providenciales
+- Isla Mujeres
+- Cozumel
+- Chiloé
+- Tierra del Fuego
+- Marajó
+- Robinson Crusoe Island — Más a Tierra
+- Devil's Island
+- Bruny Island — Bruny
+- Maria Island
+- Flinders Island
+- King Island
+- Melville Island
+- Groote Eylandt
+- Heron Island
+- Lizard Island
+- Dunk Island
+- Green Island
+- Dirk Hartog Island
+- Barrow Island
+- Macquarie Island
+- Heard Island
+- Waiheke
+- Stewart Island — Rakiura
+- White Island — Whakaari
+- Chatham Islands — Chatham Island | Rekohu
+- Kiritimati — Christmas Island Kiribati
+- Banaba
+- Nauru
+- Tuvalu — Funafuti
+- Kiribati
+- Palau
+- Yap
+- Pohnpei
+- Diego Garcia
+- Réunion
+- Rodrigues
+- Fernando de Noronha
+- Inishmore — Aran Islands | Inis Mór
+- Skellig Michael — Skelligs
+- Achill — Achill Island
+- Rathlin Island — Rathlin
+- St Kilda — Hirta
+- Fair Isle
+- Bass Rock
+- Alderney
+- Sark
+- Herm
+- Isles of Scilly — Scilly Isles | Scilly | Tresco | St Mary's
+
+### Tier 4: obscure (38)
+
+- Surtsey
+- Heimaey
+- Jan Mayen
+- Bear Island — Bjørnøya
+- Novaya Zemlya
+- Wrangel Island
+- Kerguelen — Kerguelen Islands
+- Bouvet Island — Bouvet
+- Clipperton Island — Clipperton
+- Henderson Island
+- Tromelin
+- Ilha da Queimada Grande — Snake Island
+- Hashima — Gunkanjima | Battleship Island
+- Poveglia
+- Okunoshima — Rabbit Island
+- Aogashima
+- Ganghwa — Ganghwado
+- Kinmen — Quemoy
+- Zealand — Sjælland
+- Funen — Fyn
+- Öland
+- Åland
+- Usedom
+- Texel
+- Walcheren
+- Pantelleria
+- Gozo
+- Comino
+- Mljet
+- Vis
+- Lastovo
+- Ikaria
+- Samos
+- Chios
+- Symi
+- Karpathos
+- Milos
+- Spinalonga
+
+### Tier 6: rare jackpots (2)
+
+- North Sentinel Island — North Sentinel | Sentinel Island
+- Isla de la Juventud — Isle of Youth | Isla de Pinos | Isle of Pines
+
+## Refused on purpose (3)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Island | Isle | Atoll | Archipelago | Reef | Peninsula — "Which island? The deep wants a name."
+- Atlantis | Neverland | Skull Island | Lilliput | Themyscira | Amity Island | Isla Nublar — "An island from story or legend. The deep wants one on the map."
+- Florida | Crimea | Cape York | Gallipoli | Jutland — "A peninsula, joined to the mainland."

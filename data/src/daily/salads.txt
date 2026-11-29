@@ -1,0 +1,182 @@
+id: salads
+text: Name a kind of salad.
+category: food
+flavor: Cool, crisp and green, with a drizzle of dressing. Kelp makes a poor salad, but the deep eats it anyway.
+rules: Any named salad or common kind of salad, from anywhere in the world.
+---
+1 Caesar salad | Caesar | Ceasar salad | Cesar salad | Chicken Caesar | Caeser salad
+1 Greek salad | Horiatiki | Village salad
+1 Garden salad | Green salad | Tossed salad | Side salad | Leaf salad | Mixed leaf salad | House salad
+1 Potato salad | Potatoe salad | German potato salad
+1 Coleslaw | Slaw | Cole slaw | Coleslaw salad | Red cabbage slaw | Asian slaw
+1 Pasta salad | Macaroni salad | Mac salad
+1 Fruit salad | Fruit cocktail | Tropical fruit salad
+1 Tuna salad
+1 Chicken salad
+1 Egg salad | Egg mayonnaise
+2 Niçoise salad | Nicoise salad | Salade niçoise | Nicoise
+2 Waldorf salad | Waldorf
+2 Cobb salad | Cobb
+2 Caprese salad | Caprese | Insalata caprese | Tomato and mozzarella
+2 Tabbouleh | Tabouli | Tabouleh | Tabbouli
+2 Fattoush | Fatoush
+2 Thai beef salad | Yum nua | Beef salad | Nam tok
+2 Papaya salad | Som tam | Green papaya salad | Som tum
+2 Larb | Laab | Larp
+2 Rocket salad | Arugula salad | Rocket and parmesan salad | Rocket pear and parmesan
+2 Spinach salad
+2 Wedge salad | Iceberg wedge | Wedge
+2 Chef's salad | Chef salad | Chefs salad
+2 Taco salad
+2 Three bean salad | Bean salad | Four bean salad | Mixed bean salad
+2 Rice salad
+2 Quinoa salad
+2 Couscous salad
+2 Lentil salad
+2 Chickpea salad
+2 Pearl barley salad | Barley salad
+2 Noodle salad | Soba noodle salad | Vermicelli salad
+2 Glass noodle salad | Yum woon sen
+2 Beetroot salad | Beet salad | Beetroot and feta salad
+2 Pumpkin salad | Roast pumpkin salad | Pumpkin and feta salad
+2 Roast vegetable salad
+2 Sweet potato salad
+2 Tomato salad | Tomato and onion salad
+2 Cucumber salad | Smacked cucumber | Cucumber and yoghurt
+2 Carrot salad | Grated carrot salad | Carrot and raisin salad
+2 Corn salad
+2 Avocado salad
+2 Watermelon salad | Watermelon and feta salad
+2 Mango salad
+2 Orange salad
+3 Pear and walnut salad
+3 Apple salad
+3 Seafood salad | Marinara salad
+3 Prawn salad | Prawn cocktail
+3 Salmon salad | Smoked salmon salad
+3 Crab salad
+3 Calamari salad | Squid salad | Salt and pepper squid salad
+3 Ham salad
+3 Steak salad
+3 Duck salad | Crispy duck salad
+3 Haloumi salad | Halloumi salad
+3 Goat's cheese salad | Goats cheese salad | Warm goat's cheese salad
+3 Panzanella | Bread salad
+3 Fennel salad | Fennel and orange salad
+3 Kale salad | Kale caesar
+3 Broccoli salad
+3 Cauliflower salad
+3 Brussels sprout salad
+3 Asian salad | Chinese chicken salad | Chang's crispy noodle salad | Crispy noodle salad
+3 Seaweed salad | Wakame salad | Wakame
+3 Poke bowl | Poke | Poké
+3 Buddha bowl | Grain bowl | Nourish bowl
+3 Olivier salad | Russian salad | Ensaladilla rusa | Salade Olivier
+3 Herring salad | Herring under a fur coat | Shuba | Dressed herring
+3 Vinegret | Vinaigrette salad
+3 Shirazi salad
+3 Israeli salad | Jerusalem salad
+3 Kachumber | Kachumbar
+3 Ambrosia salad | Ambrosia
+3 Jelly salad | Jello salad | Aspic | Jelly ring
+3 Watergate salad
+3 Seven-layer salad | Seven layer salad | Layered salad
+3 Kosambari
+3 Gado-gado | Gado gado
+3 Rojak | Rujak
+3 Urap
+3 Pecel
+3 Lawar
+3 Kerabu
+3 Ulam
+3 Goi | Gỏi | Vietnamese salad | Goi ga | Chicken cabbage salad
+3 Lotus stem salad | Goi ngo sen
+3 Yum talay | Thai seafood salad
+3 Pomelo salad | Yum som o
+3 Burmese tea leaf salad | Lahpet thoke | Laphet thoke | Tea leaf salad
+3 Ginger salad | Gin thoke
+3 Kimchi salad | Geotjeori
+3 Korean radish salad | Musaengchae
+3 Japanese potato salad
+3 Sunomono
+3 Ohitashi
+3 Goma-ae | Gomaae | Sesame spinach
+3 Tofu salad
+3 Bang bang chicken salad
+3 Lo hei | Yusheng | Prosperity toss
+3 Jellyfish salad
+3 Wood ear salad
+4 Salade lyonnaise | Lyonnaise salad
+4 Frisée aux lardons | Frisee salad
+4 Salade de chèvre chaud
+4 Salade composée
+4 Salade landaise
+4 Céleri rémoulade | Celeriac remoulade | Remoulade
+4 Carottes râpées
+4 Salade piémontaise
+4 Insalata di rinforzo
+4 Insalata tricolore | Tricolore salad
+4 Insalata di mare
+4 Puntarelle | Puntarelle alla romana
+4 Pinzimonio
+4 Ensalada mixta
+4 Ensalada de pimientos | Pepper salad
+4 Pipirrana
+4 Esqueixada
+4 Xató
+4 Remojón
+4 Salada de polvo | Octopus salad
+4 Horta
+4 Dakos
+4 Politiki salata
+4 Maroulosalata
+4 Choban salatasi | Shepherd's salad | Çoban salatası
+4 Piyaz
+4 Kisir
+4 Gavurdağı salatası
+4 Ezme
+4 Mechouia | Salade méchouia
+4 Taktouka
+4 Zaalouk
+4 Salata baladi
+4 Tunisian salad | Salade tunisienne
+4 Moroccan carrot salad
+4 Matbucha
+4 Kartoffelsalat
+4 Wurstsalat | Sausage salad
+4 Krautsalat
+4 Gurkensalat
+4 Schopska salad | Shopska salad | Shopska
+4 Snezhanka
+4 Mizeria
+4 Sałatka jarzynowa
+4 Surówka
+4 Huzarensalade
+4 Rødbedesalat
+4 Sillsallad
+4 Pea salad
+4 Broccoli slaw
+4 Kohlrabi slaw
+4 Ensalada de nopales | Nopales salad | Cactus salad
+4 Pico de gallo
+4 Ceviche salad | Ceviche
+4 Solterito
+4 Ensalada chilena
+4 Salpicón | Salpicon
+4 Curtido
+4 Chop salad | Chopped salad
+4 Green goddess salad | Green goddess
+4 Crab Louie | Crab Louis | Shrimp Louie
+4 Shrimp salad
+4 Cranberry salad
+4 Pretzel salad | Strawberry pretzel salad
+4 Snickers salad
+4 Cookie salad
+4 Frog eye salad | Frog-eye salad
+4 Kani salad | Crab stick salad
+4 Daikon salad
+4 Nam khao | Crispy rice salad
+4 Spaghetti salad
+6 Salmagundi | Salmagundy :: A grand English salad of the 1600s and 1700s, with cold meats, eggs, anchovies, pickles and greens piled up in layers.
+x Salad | Lettuce | Dressing | Vinaigrette | Mayo :: Which salad? The deep wants a kind.
+x Salad sandwich | Salad roll :: A sandwich with salad in it. Which salad?

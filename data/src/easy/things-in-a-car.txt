@@ -1,0 +1,61 @@
+id: things-in-a-car
+text: Name something you would find in or on a car.
+category: misc
+flavor: A long drive along the coast road at night, the radio hissing. Something tapped on the window.
+rules: Any part of a car, or anything people usually keep or use in a car, by its everyday name.
+---
+1 Steering wheel | Wheel | Steering | Steerin wheel | Stearing wheel
+1 Seat | Seats | Car seat | Front seat | Back seat | Driver's seat | Passenger seat | Booster seat | Baby seat | Baby capsule
+1 Seatbelt | Seat belt | Seatbelts | Seat belts | Safety belt | Belt
+1 Tyre | Tyres | Tire | Tires | Wheels | Spare tyre | Spare tire | Spare wheel
+1 Radio | Car radio | Stereo | Music | Car stereo | Speakers | Speaker
+1 Window | Windows | Windscreen | Windshield | Back window | Wind screen
+1 Mirror | Mirrors | Rear-view mirror | Rearview mirror | Rear view mirror | Side mirror | Side mirrors | Wing mirror
+1 Engine | Motor | Engin | Car engine
+1 Door | Doors | Car door | Car doors
+1 Horn | Car horn | Beep | Beeper
+2 Windscreen wipers | Wipers | Wiper | Windshield wipers | Window wipers
+2 Headlights | Headlight | Lights | Tail lights | Brake lights | Indicators | Indicator | Blinker | Blinkers | Fog lights | High beam | Hazard lights
+2 Pedals | Pedal | Accelerator | Brake | Brakes | Clutch | Gas pedal | Brake pedal | Handbrake | Hand brake | Park brake
+2 Gear stick | Gearstick | Gear lever | Gears | Gear shift | Gearbox | Gear box | Stick shift
+2 Dashboard | Dash | Speedometer | Speedo | Fuel gauge | Petrol gauge | Odometer | Rev counter | Tachometer | Warning lights
+2 Glove box | Glovebox | Glove compartment | Centre console | Console | Cup holder | Cupholder | Cup holders
+2 Boot | Trunk | Car boot | Hatch | Hatchback | Tailgate | Roof racks | Roof rack | Tow bar | Towbar
+2 Bonnet | Hood | Car bonnet | Grille | Bumper | Bumper bar | Number plate | Licence plate | License plate | Rego plate | Rego sticker
+2 Key | Keys | Car keys | Car key | Key fob | Ignition | Start button
+2 Petrol | Fuel | Gas | Diesel | Petrol tank | Fuel tank | Battery | Car battery | Electric charger | Charging cable
+2 Air conditioning | Air con | Aircon | AC | Heater | Fan | Vents | Air vents | Demister
+2 Sun visor | Sun visors | Visor | Sunshade | Sun shade | Window shade
+2 GPS | Sat nav | Satnav | Navigation | Map | Maps | Street directory | Phone holder | Phone mount
+2 Phone | Phone charger | Charger | USB cable | Bluetooth | Car charger | Phone cable
+2 Air freshener | Car air freshener | Little tree air freshener | Little trees
+2 Tissues | Tissue box | Wet wipes | Wipes | Napkins | Serviettes | Paper towel | Hand sanitiser | Hand sanitizer
+2 Rubbish | Wrappers | Chip packets | Lolly wrappers | Crumbs | Receipts | Parking tickets | Coins | Loose change | Toll pass | E-tag | E-toll tag
+2 Water bottle | Drink bottle | Drinks | Snacks | Lollies | Chips | Takeaway | Fast food | Coffee cup | Coffee
+2 Sunglasses | Sunnies | Hat | Umbrella | Brolly | Jacket | Blanket | Pillow | Travel pillow
+2 Toys | Toy | Books | Colouring books | iPad | Tablet | Headphones | Games | Car games | I spy | Movies
+2 Kids | Children | Baby | Babies | Family | Mum | Dad | Driver | Passenger | Passengers | Dog | Dog in the back
+2 Shopping bags | Shopping | Groceries | Reusable bags | Green bags | Esky | Cooler
+2 Jack | Car jack | Wheel brace | Tyre iron | Tool kit | Toolbox | Jumper leads | Jumper cables | Tow rope | Spanner
+2 First aid kit | First-aid kit | Fire extinguisher | Torch | Flashlight | Warning triangle | Hi-vis vest
+2 Logbook | Log book | Owner's manual | Car manual | Service book | Registration papers | Licence | Driver's licence | Driving licence | L plates | P plates | L-plates | P-plates
+2 Aerial | Antenna | Car aerial
+2 Exhaust | Exhaust pipe | Muffler | Tail pipe | Tailpipe
+2 Wheel arch | Mudflaps | Mud flaps | Hubcaps | Hubcap | Rims | Alloy wheels | Mag wheels | Mags
+2 Airbag | Airbags | Air bag | Air bags
+2 Armrest | Arm rest | Headrest | Head rest | Floor mats | Car mats | Mats | Carpet | Sunroof | Moonroof | Roof | Child lock
+2 Brake fluid | Oil | Engine oil | Coolant | Water | Windscreen washer | Washer fluid | Radiator | Fan belt | Spark plugs | Spark plug | Pistons | Alternator | Gearbox oil | Dipstick | Air filter
+2 Camera | Reversing camera | Reverse camera | Parking sensors | Dash cam | Dashcam | Screen | Touchscreen | Cruise control
+2 Bumper sticker | Stickers | Baby on board sign | Fluffy dice | Dice | Bobblehead | Nodding dog | Hula girl | Car flag
+2 Bike rack | Bike | Bikes | Surfboard | Surfboards | Roof box | Trailer | Caravan | Kayak
+2 Sick bag | Bucket | Vomit bag | Car sickness | Plastic bag
+2 Fuel cap | Petrol cap | Fuel flap | Petrol flap | Charging port
+2 Lock | Locks | Central locking | Window button | Window winder | Electric windows | Power windows
+3+ Differential / Diff | Axle / Axles | Drive shaft / Driveshaft | Crankshaft | Camshaft | Catalytic converter | Turbo / Turbocharger | Fuel injector | Carburettor / Carburetor | Distributor | Timing belt | Shock absorbers / Shocks | Suspension | Struts | Brake pads | Brake discs / Rotors | Drum brakes | Fuse box | Starter motor
+3+ Bull bar / Roo bar | Snorkel | Winch | Spotlights | Light bar | Long-range fuel tank | Swag | Jerry can / Jerrycan | UHF radio / CB radio | Snatch strap | Recovery tracks / Maxtrax
+3+ Cigarette lighter / Lighter socket / 12V socket | Ashtray | Cassette player / Tape deck | CD player | 8-track
+3+ Steering lock / Club lock | Immobiliser / Immobilizer | Car alarm | Tracker
+3+ Trip meter | Head-up display / HUD | Lane assist | Blind spot monitor | Rain sensor
+3+ Tyre pressure gauge | Ice scraper | Chamois / Shammy | Car wash sponge | Car cover
+6 Trafficator :: A little arm that flipped out of the side of old cars to signal a turn, lit from inside. Flashing indicator lights replaced them by the 1950s and 60s.
+x Road | Petrol station | Garage | Car park | Car wash :: That is around the car, not in or on it.
