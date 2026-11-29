@@ -6,7 +6,7 @@ Rules: Any named sandwich, hot or cold, open or closed, from the BLT to the club
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (194 answers)
+## Accepted now (198 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -14,7 +14,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - BLT — Bacon, lettuce and tomato | Bacon lettuce tomato | Bacon, lettuce and tomato sandwich | Bacon lettuce tomato sandwich
 - Club sandwich — Club | Clubhouse sandwich | Triple-decker | Turkey club | Chicken club
-- Ham sandwich — Ham and cheese | Ham and cheese sandwich | Ham and mustard | Ham salad | Ham roll | Ham butty | Ham | Cheese and ham | Ham and swiss | Ham and cheese toastie
+- Ham sandwich — Ham and cheese | Ham and cheese sandwich | Ham and mustard | Ham salad | Ham roll | Ham butty | Ham | Cheese and ham | Ham and swiss | Ham and cheese toastie | Ham cheese and tomato | Ham and tomato | Ham salad roll | Ham salad sandwich | Ham and salad roll | Ham and salad sandwich | Ham sanga | Cheese and ham toastie | Ham and cheese jaffle | Ham, cheese and tomato toastie
 - Cheese sandwich — Cheese and tomato | Cheese and onion | Cheese salad | Cheese butty | Cheese roll | Cheese
 - Egg sandwich — Egg mayo | Egg mayonnaise | Egg and cress | Egg salad sandwich | Egg salad | Fried egg sandwich | Egg butty | Egg banjo | Egg | Egg and lettuce
 - Tuna sandwich — Tuna mayo | Tuna mayonnaise | Tuna salad sandwich | Tuna and sweetcorn | Tuna
@@ -22,7 +22,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bacon sandwich — Bacon butty | Bacon buttie | Bacon sarnie | Bacon roll | Bacon bap | Bacon barm | Bacon cob | Bacon sarny | Bacon
 - Grilled cheese — Grilled cheese sandwich | Cheese toastie | Toasted cheese | Toasted cheese sandwich | Cheese melt | Toastie | Toasty | Toasted sandwich | Tostie | Toasty sandwich | Toastie sandwich | Toasted sarnie
 - Peanut butter and jelly — PB&J | PBJ | Peanut butter and jam | Peanut butter sandwich
-- Submarine sandwich — Sub | Submarine | Sub sandwich | Hoagie | Hero | Grinder | Italian sub | Italian hero | Spuckie | Wedge | Torpedo | Zeppelin
+- Submarine sandwich — Sub | Submarine | Sub sandwich | Hoagie | Hero | Grinder | Italian sub | Italian hero | Spuckie | Wedge | Torpedo | Zeppelin | Footlong | Footlong sub
 - Panini — Panino | Toasted panini
 
 ### Tier 2: common (27)
@@ -35,17 +35,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Po' boy — Poor boy | Shrimp po' boy | Oyster po' boy | Po' boy sandwich | Poor boy sandwich | Shrimp po' boy sandwich | Oyster po' boy sandwich
 - Cuban sandwich — Cubano | Sándwich cubano | Cuban
 - Croque monsieur — Croque | Croque monsieur sandwich | Croque sandwich
-- Bánh mì — Bahn mi | Vietnamese sandwich | Bánh mì sandwich | Bahn mi sandwich
+- Bánh mì — Bahn mi | Vietnamese sandwich | Bánh mì sandwich | Bahn mi sandwich | Pork roll | Vietnamese pork roll | Vietnamese roll | Viet roll | Banh mi roll | Pork banh mi | Chicken banh mi | Banh mi thit
 - Tuna melt — Tuna melt sandwich | Tuna toastie
 - Meatball sub — Meatball sandwich | Meatball hero | Meatball marinara
 - Lobster roll — Maine lobster roll | Connecticut lobster roll
-- Pulled pork sandwich — Pulled pork bun | Pulled pork roll | Pulled pork | BBQ sandwich | Barbecue sandwich
+- Pulled pork sandwich — Pulled pork bun | Pulled pork roll | Pulled pork | BBQ sandwich | Barbecue sandwich | Pulled pork slider | Pulled pork burger
 - Pastrami on rye — Pastrami | Pastrami sandwich | Hot pastrami
 - Turkey sandwich — Turkey and cranberry | Turkey | Turkey and stuffing | Thanksgiving sandwich | Turkey and swiss
 - Roast beef sandwich — Beef sandwich | Roast beef and horseradish | Roast beef | Beef and horseradish
-- Steak sandwich — Steak sarnie | Steak roll | Steak
-- Sausage sandwich — Sausage butty | Sausage sarnie | Sausage bap | Sausage barm | Sausage | Sausage sizzle | Sausage in bread | Snag in bread | Square sausage roll | Lorne sausage roll
-- Chip butty — Chip buttie | Chip sandwich | Chip barm | Chip sarnie | Chip cob | Chip bap
+- Steak sandwich — Steak sarnie | Steak roll | Steak | Steak sanga | Steak sanger | Steak and onion sandwich
+- Sausage sandwich — Sausage butty | Sausage sarnie | Sausage bap | Sausage barm | Sausage | Sausage sizzle | Sausage in bread | Snag in bread | Square sausage roll | Lorne sausage roll | Bunnings snag | Bunnings sausage | Bunnings sausage sizzle | Democracy sausage | Sausage sanga | Snag sanga | Sausage on bread | Snag on bread
+- Chip butty — Chip buttie | Chip sandwich | Chip barm | Chip sarnie | Chip cob | Chip bap | Chip sanga | Chip sanger | Chip roll | Hot chip roll | Hot chip sandwich | Hot chip sanga
 - Crisp sandwich — Crisp butty | Crisp sarnie | Crisp
 - Jam sandwich — Jam butty | Jelly sandwich | Jeely piece | Jam | Jam piece
 - Fish finger sandwich — Fish finger butty | Fish stick sandwich | Fish finger
@@ -65,18 +65,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Corned beef sandwich — Corned beef on rye | Corned beef
 - Salt beef bagel — Salt beef beigel | Salt beef sandwich
 - Lox bagel — Bagel and lox | Bagel with lox | Lox and cream cheese | Smoked salmon bagel | Salmon and cream cheese bagel
-- Breakfast sandwich — Bacon and egg roll | Bacon egg and cheese | BEC | Breakfast muffin | Breakfast bap | Breakfast roll | Egg and bacon muffin | Egg and bacon | Bacon and egg | Sausage and egg | Sausage and egg muffin | Egg and cheese | Biscuit sandwich | Chicken biscuit | Sausage biscuit
+- Breakfast sandwich — Bacon and egg roll | Bacon egg and cheese | BEC | Breakfast muffin | Breakfast bap | Breakfast roll | Egg and bacon muffin | Egg and bacon | Bacon and egg | Sausage and egg | Sausage and egg muffin | Egg and cheese | Biscuit sandwich | Chicken biscuit | Sausage biscuit | Egg and bacon roll | Bacon and egg sandwich | Egg and bacon sandwich | Bacon and egg sanga | Brekky roll | Brekkie roll | Breakfast burger | Brekky burger
 - Jambon-beurre — Parisien | Ham baguette | Jambon-beurre sandwich | Parisien sandwich
-- Ploughman's — Ploughman's sandwich | Cheese ploughman's | Cheese ploughman's sandwich
-- Salad sandwich — Veggie sandwich | Vegetable sandwich | Veg sandwich | Salad roll
+- Ploughman's — Ploughman's sandwich | Cheese ploughman's | Cheese ploughman's sandwich | Ploughman's lunch | Plowman's | Plowman's lunch
+- Salad sandwich — Veggie sandwich | Vegetable sandwich | Veg sandwich | Salad roll | Salad sanga | Salad sanger
 - Banana sandwich — Banana butty | Banana
 - Marmite sandwich — Marmite
-- Vegemite sandwich — Vegemite | Vegemite and cheese
+- Vegemite sandwich — Vegemite | Vegemite and cheese | Vegemite sanga | Vegemite sanger | Cheese and Vegemite | Vegemite and cheese sandwich
 - Ice cream sandwich
 - Katsu sando — Katsu sandwich | Tonkatsu sandwich
 - Tamago sando — Egg sando | Japanese egg sandwich
 - Vada pav — Wada pav | Vada pao | Bombay burger | Vada pav sandwich | Wada pav sandwich | Vada pao sandwich | Bombay burger sandwich
-- Gua bao — Kua pao | Pork belly bao | Taiwanese hamburger
+- Gua bao — Kua pao | Pork belly bao | Taiwanese hamburger | Bao bun | Bao buns | Pork bao | Bao
 - Gyro — Gyros | Gyros pita | Pita gyros | Gyro sandwich | Gyros sandwich | Gyros pita sandwich | Pita gyros sandwich | Yiros | Yeeros
 - Torta — Torta mexicana | Torta sandwich | Torta mexicana sandwich
 - Choripán — Chori | Choripán sandwich | Chori sandwich
@@ -96,14 +96,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Brisket sandwich — Brisket
 - Christmas sandwich — Christmas dinner sandwich | Christmas
 - Brie and cranberry — Brie and cranberry sandwich | Brie and grape
-- Chicken parm sandwich — Chicken parm sub | Chicken parm hero | Chicken parmesan sandwich | Chicken parm
+- Chicken parm sandwich — Chicken parm sub | Chicken parm hero | Chicken parmesan sandwich | Chicken parm | Chicken parmigiana sandwich | Chicken parmi roll | Chicken parma roll | Parmi roll | Parma roll | Chicken parmi sandwich | Chicken parma sandwich
 - Montreal smoked meat — Smoked meat sandwich | Montreal smoked meat sandwich
 - Whopper
 - Quarter Pounder — Royale with cheese | Quarter Pounder with cheese
-- Egg McMuffin — McMuffin | Sausage McMuffin
+- Egg McMuffin — McMuffin | Sausage McMuffin | Bacon and Egg McMuffin | Sausage and Egg McMuffin
 - Filet-O-Fish — Fillet-o-Fish
 
-### Tier 4: obscure (51)
+### Tier 4: obscure (55)
 
 - Medianoche — Medianoche sandwich
 - Rachel — Rachel sandwich
@@ -131,7 +131,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Piadina — Piada | Piadina romagnola | Piadina sandwich | Piada sandwich | Piadina romagnola sandwich
 - Porchetta sandwich — Porchetta roll | Panino con porchetta | Porchetta
 - Fischbrötchen — Fish roll | Bismarckbrötchen | Matjesbrötchen
-- Schnitzel sandwich — Schnitzelsemmel | Schnitzel roll | Schnitzelbrötchen | Schnitzel | Chicken schnitzel sandwich | Milanesa sandwich | Sándwich de milanesa
+- Schnitzel sandwich — Schnitzelsemmel | Schnitzel roll | Schnitzelbrötchen | Schnitzel | Chicken schnitzel sandwich | Milanesa sandwich | Sándwich de milanesa | Schnitty roll | Schnitzel sanga | Schnitty sanga | Chicken schnitzel roll
 - Zapiekanka — Zapiekanki
 - Broodje kroket — Kroket sandwich | Croquette sandwich
 - Chicken fillet roll
@@ -156,6 +156,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - McChicken
 - McRib
 - Zinger — Zinger burger
+- Curried egg sandwich — Curried egg | Curry egg sandwich | Curried egg sanga | Curried egg and lettuce
+- Souvlaki — Souva | Souvlaki pita | Pita souvlaki | Chicken souvlaki | Lamb souvlaki
+- Mortadella sandwich — Mortadella | Mortadella panino | Panino con mortadella | Mortadella and pistachio
+- Croissant sandwich — Ham and cheese croissant | Ham cheese croissant | Croissant sanga
 
 ### Tier 5: expert (57)
 
@@ -222,17 +226,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mitraillette — Mitraillette sandwich
 - Halve Hahn — Halver Hahn | Halber Hahn
 
-## Refused on purpose (16)
+## Refused on purpose (17)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Sandwich | Sarnie | Sarny | Butty | Buttie | Sanger | Sanga | Sammich | Sammie | Sando | Sandes — "Which sandwich?"
-- Bap | Barm | Barm cake | Cob | Bread roll | Roll | Batch | Breadcake | Bun | Baguette | Bread | Sliced bread | Bagel | Beigel | Pita | Ciabatta | Focaccia | Croissant | Brioche | Naan | Pav | Bolillo — "The bread, not the sandwich."
+- Bap | Barm | Barm cake | Cob | Bread roll | Roll | Batch | Breadcake | Bun | Baguette | Bread | Sliced bread | Bagel | Beigel | Pita | Ciabatta | Focaccia | Croissant | Brioche | Naan | Pav | Bolillo | Crumpet | English muffin | Turkish bread | Sourdough | Damper — "The bread, not the sandwich."
 - Wrap | Burrito | Fajita | Quesadilla | Enchilada | Kati roll | Chicken wrap | Tortilla wrap | Rolex — "A wrap, not a sandwich."
 - Taco — "A taco, not a sandwich."
 - Pizza | Calzone | Stromboli — "A pizza, not a sandwich."
 - Pasty | Cornish pasty | Sausage roll | Empanada | Samosa | Pie — "A pastry, not a sandwich."
-- Beans on toast | Cheese on toast | Welsh rarebit | Rarebit | Bruschetta | Crostini | Avocado toast | Toast Hawaii | Prawn toast | Shrimp toast — "On toast, not in a sandwich."
+- Beans on toast | Cheese on toast | Welsh rarebit | Rarebit | Bruschetta | Crostini | Avocado toast | Toast Hawaii | Prawn toast | Shrimp toast | Smashed avo | Smashed avocado | Smashed avo on toast | Avo toast | Avo on toast | Avocado on toast — "On toast, not in a sandwich."
 - Toast | French toast | Eggy bread | Garlic bread — "Toast, not a sandwich."
 - Victoria sandwich | Victoria sponge | Victoria sandwich cake — "A sponge cake, despite the name."
 - Earl of Sandwich | John Montagu — "The man, not the snack."
@@ -242,3 +246,4 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Subway | Pret | Pret a Manger | Greggs | Jimmy John's | Jersey Mike's | Quiznos | Hot Pocket | McDonald's | Burger King | KFC — "A brand, not a type of sandwich."
 - Corn dog — "Battered on a stick, not in bread."
 - Sandwich biscuit | Sandwich cookie | Oreo | Custard cream | Bourbon biscuit | Jammie Dodger — "A biscuit, despite the name."
+- Char siu bao | Cha siu bao | Baozi | Steamed bun | BBQ pork bun | Barbecue pork bun — "A steamed bun sealed round its filling: closer to a dumpling than a sandwich."

@@ -1951,6 +1951,11 @@
   },
   {
    "answer": "The Phantom",
+   "aliases": [
+    "The Ghost Who Walks",
+    "Kit Walker",
+    "The Man Who Cannot Die"
+   ],
    "tier": 4
   },
   {
@@ -1990,7 +1995,8 @@
   {
    "answer": "Ladybug",
    "aliases": [
-    "Marinette Dupain-Cheng"
+    "Marinette Dupain-Cheng",
+    "Miraculous Ladybug"
    ],
    "tier": 4
   },
@@ -4298,6 +4304,57 @@
    "tier": 5
   },
   {
+   "answer": "Manifold",
+   "aliases": [
+    "Eden Fesi"
+   ],
+   "tier": 5,
+   "lore": "Eden Fesi, an Aboriginal Australian mutant who can fold space, from Marvel's Secret Warriors and the Avengers."
+  },
+  {
+   "answer": "Gateway",
+   "tier": 5,
+   "lore": "An Aboriginal Australian mutant of the X-Men comics who opens doorways across the world."
+  },
+  {
+   "answer": "Captain Goodvibes",
+   "aliases": [
+    "Pig of Steel"
+   ],
+   "tier": 5,
+   "lore": "Tony Edwards's surfing pig in a cape, the star of Tracks magazine's cartoons in the 1970s."
+  },
+  {
+   "answer": "Captain Australia",
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "Less famous than Captain America, but the deep salutes the effort. The deep is being lenient."
+    }
+   ]
+  },
+  {
+   "answer": "Billy Butcher",
+   "aliases": [
+    "Butcher",
+    "William Butcher"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "He hates supes and only borrows their powers now and then, but antiheroes count. The deep is being lenient."
+    }
+   ]
+  },
+  {
+   "answer": "Tonto",
+   "tier": 5
+  },
+  {
+   "answer": "Super Why",
+   "tier": 5
+  },
+  {
    "answer": "Matter-Eater Lad",
    "aliases": [
     "Tenzil Kem"
@@ -4655,7 +4712,9 @@
     "Legion of Super-Pets",
     "Guardians",
     "West Coast Avengers",
-    "Secret Avengers"
+    "Secret Avengers",
+    "Paw Patrol",
+    "Mighty Pups"
    ],
    "reason": "A whole team. Name one of its members."
   },
@@ -4728,6 +4787,52 @@
     "Ichigo Kurosaki"
    ],
    "reason": "A Soul Reaper, not a superhero."
+  },
+  {
+   "answer": "Bluey",
+   "aliases": [
+    "Super Bluey",
+    "Bluey Heeler"
+   ],
+   "reason": "A Blue Heeler from Brisbane, and a hero to many, but not a super one."
+  },
+  {
+   "answer": "Crocodile Dundee",
+   "aliases": [
+    "Mick Dundee",
+    "Skippy",
+    "Skippy the Bush Kangaroo",
+    "Mr Squiggle",
+    "Blinky Bill",
+    "Paddle Pop Lion"
+   ],
+   "reason": "An Aussie legend of the screen, but no superhero."
+  },
+  {
+   "answer": "Steve Irwin",
+   "aliases": [
+    "Crocodile Hunter"
+   ],
+   "reason": "A real-life hero to wildlife, but no cape."
+  },
+  {
+   "answer": "Super Mario",
+   "aliases": [
+    "Super Mario Bros",
+    "Mario Bros",
+    "Luigi",
+    "Sonic the Hedgehog",
+    "Master Chief",
+    "Samus",
+    "Samus Aran",
+    "Pikachu",
+    "Ash Ketchum",
+    "Crash Bandicoot",
+    "Donkey Kong",
+    "Princess Zelda",
+    "Zelda"
+   ],
+   "reason": "A video game hero, but no superhero, whatever the mushrooms do."
   }
  ],
  "section": "Brands"

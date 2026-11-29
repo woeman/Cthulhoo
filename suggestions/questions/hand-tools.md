@@ -6,13 +6,13 @@ Rules: Any tool worked by hand, from the toolbox, workshop, garden shed or farmy
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (356 answers)
+## Accepted now (361 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (14)
 
-- Hammer — Hammers | Carpenter's hammer
+- Hammer — Hammers | Carpenter's hammer | Hammer and sickle
 - Screwdriver — Screwdrivers | Flathead screwdriver | Flat screwdriver | Slotted screwdriver | Flat-blade screwdriver | Flathead | Slotted
 - Saw — Handsaw | Wood saw | Carpenter's saw
 - Spanner — Wrench | Spanners | Wrenches | Sanner
@@ -48,10 +48,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Scythe
 - Sickle — Reaping hook | Grass hook
 - Pickaxe — Pick | Pickax
-- Hatchet — Hand axe | Camp axe
+- Hatchet — Hand axe | Camp axe | Tomahawk | Tommy hawk | Stone axe
 - Machete — Panga | Bush knife | Cane knife | Bolo | Parang | Golok | Cutlass
 - Plane — Hand plane | Wood plane | Carpenter's plane | Bench plane
-- Rasp — Hoof rasp | Farrier's rasp
+- Rasp — Hoof rasp | Farrier's rasp | Rasp file
 - File — Metal file | Flat file | Half-round file | Bastard file | Mill file | Files | Hand file | Wood file
 - Whetstone — Sharpening stone | Oilstone | Water stone | Honing stone | Hone | Grindstone
 - Coping saw
@@ -127,7 +127,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wheelbarrow — Barrow
 - Broom — Yard broom | Yard brush | Besom | Push broom | Stiff broom | Garden broom | Stable broom
 
-### Tier 4: obscure (95)
+### Tier 4: obscure (97)
 
 - Cross-peen hammer — Cross pein hammer | Warrington hammer
 - Pin hammer
@@ -224,8 +224,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Digging bar — Spud bar | Digging iron
 - Sack truck — Hand truck | Sack barrow
 - Oil can — Pump oiler
+- Tamper — Hand tamper | Hand rammer | Earth tamper | Soil tamper
+- Digging stick — Yam stick
 
-### Tier 5: expert (150)
+### Tier 5: expert (153)
 
 - Upholstery hammer
 - Drywall hammer
@@ -330,7 +332,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Weeder — Daisy grubber | Dandelion weeder | Weeding tool | Patio knife
 - Lawn aerator — Aerator | Aerating fork | Hollow tine aerator
 - Garden sieve — Riddle | Soil sieve
-- Post driver — Post rammer | Post knocker | Fence post driver | Post pounder
+- Post driver — Post rammer | Post knocker | Fence post driver | Post pounder | Star picket driver | Picket driver
 - Pin vice — Pin vise | Hand vice
 - Spudger
 - Fid — Splicing fid
@@ -377,6 +379,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Podger
 - Feather edge
 - Plastering spatula — Skimming spatula | Filling spatula
+- Woomera — Spear-thrower | Woomerah
+- Grinding stone
+- Boomerang
 
 ### Tier 6: rare jackpots (3)
 
@@ -384,7 +389,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Caulking iron — Caulking chisel | Making iron | Reaming iron
 - Croze — Crozer | Croze iron
 
-## Refused on purpose (20)
+## Refused on purpose (21)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -393,7 +398,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Jigsaw — "A power saw, unless you mean the puzzle. Either way, no."
 - Strimmer | Weed whacker | Weed eater | Weedwacker | Line trimmer | String trimmer | Brush cutter | Leaf blower | Rotavator | Rototiller | Pressure washer | Jet washer | Power washer | Whipper snipper — "It runs on a motor, so it's a power tool."
 - Hedge trimmer — "A power tool. Its hand-worked cousin is a pair of shears."
-- Lawnmower | Ride-on mower — "Most run on a motor. Name the kind you push by hand."
+- Lawnmower | Ride-on mower | Victa mower — "Most run on a motor. Name the kind you push by hand."
 - Lathe | Milling machine | Pillar drill | Drill press | Arc welder | Welding machine | Planer thicknesser | Thicknesser — "A machine tool, bolted to the floor, not a hand tool."
 - Anvil | Workbench | Sawhorse — "A tool, but far too heavy to count as a hand tool."
 - Whisk | Ladle | Rolling pin | Potato masher | Peeler | Potato peeler | Grater | Cheese grater | Tin opener | Can opener | Corkscrew | Garlic press | Colander | Fish slice | Wooden spoon | Pestle and mortar | Mortar and pestle | Nutcracker | Meat tenderiser | Bottle opener | Egg whisk | Pizza cutter | Zester | Cleaver | Chopsticks | Cutlery | Spoon — "A kitchen utensil. The deep wants the toolbox or the shed."
@@ -401,10 +406,11 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Toolbox | Toolkit | Tool belt — "Where the tools sleep, not a tool."
 - Ladder | Stepladder | Scaffolding — "Something to stand on, not a tool."
 - Screw | Screws | Bolt | Washer | Rawlplug | Wall plug | Drill bit | Saw blade | Blade | Nails — "Something a tool drives in, not a tool itself."
-- Duct tape | Gaffer tape | Gaffa tape | Masking tape | Sellotape | Superglue | WD-40 | Glues — "Handy, but not a tool."
+- Duct tape | Gaffer tape | Gaffa tape | Masking tape | Sellotape | Superglue | WD-40 | Glues | Cable ties | Cable tie | Zip ties | Zip tie | Paint tray | Drop sheet | Drop cloth — "Handy, but not a tool."
 - Sonic screwdriver — "Only the Doctor has one."
 - Tool | Tools | Hand tool | Hand tools — "Which tool? The deep wants a name."
-- Bare hands | Fingers — "The oldest tools of all, but they don't count."
+- Bare hands | Fingers | Teeth | My hands | Bare fists — "The oldest tools of all, but they don't count."
 - Hose | Garden hose | Hosepipe — "A pipe for water, not a tool."
 - Plough | Plow | Harrows | Tractor | Combine harvester | Seed drill — "Farm machinery, pulled by animals or a tractor or with an engine of its own: not a hand tool."
 - Spatula — "Which kind? A kitchen spatula doesn't count, but a plasterer's would."
+- Mjölnir | Thor's hammer | Stormbreaker — "Thor's hammer, which no shed could hold and only the worthy can lift."

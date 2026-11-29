@@ -6,7 +6,7 @@ Rules: Any snake, living or extinct, as a group or a single species: cobras, pyt
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (415 answers)
+## Accepted now (421 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -46,7 +46,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Death Adder — Common death adder | Death Adder snake | Northern death adder | Desert death adder | Acanthophis | Acanthophis antarcticus
 - Taipan — Taipan snake | Oxyuranus
 - Inland Taipan — Fierce snake | Small-scaled snake | Western taipan | Inland Taipan snake | Oxyuranus microlepidotus
-- Tiger Snake — Mainland tiger snake | Eastern tiger snake | Black tiger snake | Notechis | Notechis scutatus
+- Tiger Snake — Mainland tiger snake | Eastern tiger snake | Black tiger snake | Notechis | Notechis scutatus | Tasmanian tiger snake | Chappell Island tiger snake | Western tiger snake
 - Brown Snake — DeKay's brown snake | Pseudonaja
 - Krait — Krait snake | Bungarus
 - Boomslang — Boomslang snake | Dispholidus typus
@@ -107,11 +107,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Egg-eating Snake — Egg eater | Dasypeltis
 - Mangrove Snake — Gold-ringed cat snake
 - Keelback — Keelback snake | Freshwater snake | Tropidonophis mairii
-- Red-bellied Black Snake — Red-bellied black | Pseudechis porphyriacus
+- Red-bellied Black Snake — Red-bellied black | Pseudechis porphyriacus | Redbelly | Redbelly black
 - King Brown — Mulga snake | King brown snake | Pseudechis australis
 - Coastal Taipan — Common taipan | Eastern taipan | Coastal Taipan snake | Oxyuranus scutellatus
 - Eastern Brown Snake — Common brown snake | Eastern brown | Pseudonaja textilis
-- Carpet Python — Jungle carpet python | Carpet Python snake | Coastal carpet python | Murray-Darling carpet python | Morelia spilota
+- Carpet Python — Jungle carpet python | Carpet Python snake | Coastal carpet python | Murray-Darling carpet python | Morelia spilota | Carpet snake | Jungle python
 - Rock Python — Rock Python snake
 - Sand Boa — Sand Boa snake | Javelin sand boa | Eryx
 - Emerald Tree Boa — Emerald Tree Boa snake | Corallus caninus
@@ -163,7 +163,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Western Brown Snake — Gwardar | Western brown
 - Dugite — Dugite snake
 - Bandy-bandy — Bandy-bandy snake
-- Diamond Python — Diamond Python snake
+- Diamond Python — Diamond Python snake | Diamond snake
 - Children's Python — Children's Python snake
 - Woma — Woma python | Woma snake
 - Black-headed Python — Black-headed Python snake
@@ -228,7 +228,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Central American Boa — Boa imperator | Central American Boa snake
 - Honduran Milk Snake — Lampropeltis hondurensis
 
-### Tier 5: expert (206)
+### Tier 5: expert (212)
 
 - Caspian Cobra — Oxus cobra | Caspian Cobra snake
 - Snouted Cobra — Snouted Cobra snake
@@ -342,7 +342,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Slug-eating Snake — Slug eater | Slug snake
 - Snail-eating Snake — Snail eater
 - Shovel-snout — Shovel-snout snake
-- Dog-faced Water Snake
+- Dog-faced Water Snake — Bockadam
 - Shieldtail — Shield-tailed snake | Shieldtail snake
 - Texas Blind Snake
 - Wood Snake — Dwarf boa
@@ -436,6 +436,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - DiCaprio's Himalayan Snake — Anguiculus dicaprioi | DiCaprio's snake
 - Tachymenoides goodallae
 - Tachymenoides harrisonfordi
+- Golden-crowned Snake — Cacophis squamulosus
+- Dwyer's Snake — Dwyer's black-headed snake | Parasuta dwyeri
+- Centralian Python — Bredl's python | Centralian carpet python | Morelia bredli
+- Arafura File Snake — Acrochordus arafurae
+- Little File Snake — Acrochordus granulatus
+- White-bellied Mangrove Snake — Fordonia leucobalia
 
 ### Tier 6: rare jackpots (3)
 
@@ -443,7 +449,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Barbados Threadsnake — Leptotyphlops carlae | Tetracheilostoma carlae
 - Salazar's Pit Viper — Salazar pit viper | Trimeresurus salazar | Salazar's Pit Viper snake
 
-## Refused on purpose (30)
+## Refused on purpose (34)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -456,7 +462,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Eel | Moray eel | Electric eel | Conger eel | Snake eel | Lamprey | Hagfish — "A fish, however much it looks the part."
 - Snakehead | Snakehead fish — "A fish, named for its head."
 - Worm | Earthworm | Tapeworm | Ribbon worm | Bootlace worm — "No backbone at all, let alone a snake's."
-- Lizard | Komodo dragon | Gila monster | Iguana | Monitor lizard — "It has legs. Snakes gave theirs up long ago."
+- Lizard | Komodo dragon | Gila monster | Iguana | Monitor lizard | Blue-tongue lizard | Blue tongue | Blue-tongued skink | Shingleback | Goanna | Frill-necked lizard | Frilled lizard | Thorny devil | Bearded dragon — "It has legs. Snakes gave theirs up long ago."
 - Basilisk | Cockatrice — "In legend, the king of serpents. In life, a lizard that runs on water."
 - Jörmungandr | Midgard Serpent | World Serpent — "The World Serpent of Norse myth."
 - Ouroboros | Uroboros — "A symbol: a serpent eating its own tail."
@@ -477,3 +483,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Snakefly — "An insect with a long neck, not a snake."
 - Viperfish — "A deep-sea fish with fangs, not a viper."
 - Big Four — "India's four most dangerous snakes, together. Name one of them."
+- Snake-necked turtle | Long-necked turtle | Eastern long-necked turtle — "A turtle, neck and all."
+- Rainbow Serpent | Wagyl | Waugal | Ngalyod — "An ancestral creator being in Aboriginal belief, not a species in any field guide."
+- Snake bean | Snake beans | Yardlong bean | Snake gourd — "A long green bean, not a snake."
+- Snakes and ladders | Chutes and Ladders — "A board game. The snakes are only drawn on."

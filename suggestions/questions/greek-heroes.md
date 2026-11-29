@@ -13,16 +13,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 ### Tier 1: what most people say (11)
 
 - Heracles — Hercules | Herakles | Alcides | Herc
-- Achilles — Achilleus | Akhilleus | Achillies | Akilles
+- Achilles — Achilleus | Akhilleus | Achillies | Akilles | Achilles heel | Achilles tendon
 - Odysseus — Ulysses | Ulixes | Odysseas
 - Perseus — Pereus
 - Theseus
-- Jason — Iason
-- Hector — Hektor
+- Jason — Iason | Jason and the Argonauts
+- Hector — Hektor | Hector of Troy | Prince Hector
 - Helen of Troy — Helen | Helen of Sparta | Helene
 - Orpheus — Orfeus
 - Icarus — Ikaros
-- Paris — Alexandros | Alexander
+- Paris — Alexandros | Alexander | Paris of Troy | Prince Paris
 
 ### Tier 2: common (31)
 
@@ -32,7 +32,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Aeneas — Aineias | Aeneus
 - Atalanta — Atalante
 - Penelope
-- Oedipus — Oidipous
+- Oedipus — Oidipous | Oedipus Rex | Oedipus the King | King Oedipus
 - Antigone
 - Medea — Medeia
 - Ariadne
@@ -56,17 +56,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Clytemnestra — Klytaimnestra | Clytaemnestra | Clytemnestre
 - Iphigenia — Iphigeneia
 - Ajax the Great — Telamonian Ajax | Great Ajax | Ajax Telamon | Ajax son of Telamon | Big Ajax | Ajax the Greater | Ajax | Aias | Ajax Major
-- Hero
+- Hero — Hero and Leander
 
 ### Tier 3: known to fans (59)
 
 - Nestor
 - Diomedes — Diomede
-- Philoctetes — Philoktetes
+- Philoctetes — Philoktetes | Phil
 - Neoptolemus — Neoptolemos | Pyrrhus
 - Andromache
 - Hecuba — Hekabe | Hecabe
-- Peleus
+- Peleus — Peleus and Thetis
 - Telamon
 - Meleager — Meleagros
 - Cadmus — Kadmos
@@ -357,11 +357,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Thamyris — Thamyras
 - Euphorbus — Euphorbos
 
-## Refused on purpose (37)
+## Refused on purpose (39)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Zeus | Hera | Poseidon | Hades | Athena | Apollo | Artemis | Ares | Aphrodite | Hermes | Hephaestus | Dionysus | Demeter | Hestia | Persephone | Eros | Hecate | Pan — "A god. Heroes had the inconvenience of being mortal."
+- Zeus | Hera | Poseidon | Hades | Athena | Apollo | Artemis | Ares | Aphrodite | Hermes | Hephaestus | Dionysus | Demeter | Hestia | Persephone | Eros | Hecate | Pan | Jupiter | Juno | Neptune | Pluto | Mercury | Minerva | Vulcan | Bacchus | Cupid | Vesta | Proserpina | Hygieia — "A god. Heroes had the inconvenience of being mortal."
 - Prometheus — "A Titan, not a mortal, though he did more for mortals than most."
 - Medusa | Gorgon | Minotaur | Hydra | Cerberus | Chimera | Sphinx | Cyclops | Scylla | Charybdis | Typhon | Harpy | Siren | Sirens | Nemean Lion | Python | Ladon | Geryon | Talos | Antaeus | Echidna | Asterion | Asterius — "A monster to be slain, not one of the slayers."
 - Polyphemus — "The Cyclops Odysseus blinded. Monstrous, and on the wrong side of the story."
@@ -398,3 +398,5 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Bucephalus — "Alexander the Great's horse: real, and a horse."
 - Troy | Athens | Sparta | Ithaca | Mycenae | Ilium — "A city, not a hero."
 - Cressida | Criseyde | Criseida — "Added to the tale of Troy in the Middle Ages, so not Greek myth."
+- Nymph | Nymphs | Dryad | Nereid | Oceanid | Syrinx | Arethusa — "A nature spirit, and no mortal. Name a hero."
+- Brad Pitt | Eric Bana | Orlando Bloom | Kevin Sorbo | Dwayne Johnson | The Rock | Sean Bean | Gerard Butler | Matt Damon | Tom Holland | Anne Hathaway | Steve Reeves | Harry Hamlin | Sam Worthington | Liam Neeson — "An actor who played a hero, not the hero himself."

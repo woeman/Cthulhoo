@@ -20,16 +20,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Boston Celtics — Celts | Celtics | Boston
 - Chicago Bulls — Bulls | Chicago
 - Golden State Warriors — Dubs | GSW | Philadelphia Warriors | San Francisco Warriors | Warriors | Golden State
-- Los Angeles Lakers — Minneapolis Lakers | LA Lakers | Lakers | Los Angeles | LA
+- Los Angeles Lakers — Minneapolis Lakers | LA Lakers | Lakers | Los Angeles | LA | Lake Show | Showtime Lakers
 - New York Knicks — Nicks | New York Nicks | Knickerbockers | New York Knickerbockers | NY Knicks | Knicks
-- Boston Red Sox — BoSox | Boston Americans | Boston Pilgrims | Red Sox | Sox
+- Boston Red Sox — BoSox | Boston Americans | Boston Pilgrims | Red Sox | Sox | Sawx
 - New York Yankees — Yanks | Bronx Bombers | New York Highlanders | New York Yanks | NY Yankees | Yankees | New York | NY | NYC | New York City
 
 ### Tier 2: common (35)
 
 - Baltimore Ravens — Ravens | Baltimore
 - Buffalo Bills — Bills | Buffalo
-- Chicago Bears — Da Bears | Decatur Staleys | Chicago Staleys | Bears
+- Chicago Bears — Da Bears | Decatur Staleys | Chicago Staleys | Bears | Monsters of the Midway
 - Denver Broncos — Broncos | Denver
 - Jacksonville Jaguars — Jags | Jaguars | Jacksonville
 - Las Vegas Raiders — Oakland Raiders | Los Angeles Raiders | LA Raiders | Vegas Raiders | Raiders | Las Vegas | Vegas | Oakland
@@ -37,8 +37,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Minnesota Vikings — Vikes | Vikings | Minnesota
 - New York Giants — Big Blue | G-Men | New York Football Giants | NY Giants | Giants
 - New York Jets — New York Titans | Gang Green | NY Jets | Jets
-- Philadelphia Eagles — Philly Eagles | Eagles | Philadelphia | Philly
-- Pittsburgh Steelers — Steelers | Pittsburgh
+- Philadelphia Eagles — Philly Eagles | Eagles | Philadelphia | Philly | Iggles
+- Pittsburgh Steelers — Steelers | Pittsburgh | Stillers | Steel Curtain
 - San Francisco 49ers — Niners | Forty Niners | SF 49ers | 49ers | San Francisco | SF
 - Seattle Seahawks — Seahawks | Seattle
 - Tampa Bay Buccaneers — Bucs | Tampa Bay Bucs | Tampa Buccaneers | Buccaneers | Tampa Bay | Tampa
@@ -47,14 +47,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cleveland Cavaliers — Cavs | Cavaliers | Cleveland
 - Detroit Pistons — Fort Wayne Pistons | Pistons
 - Houston Rockets — San Diego Rockets | Rockets | Houston
-- Miami Heat — Heat
+- Miami Heat — Heat | Heatles
 - Philadelphia 76ers — Sixers | Seventy-Sixers | Philadelphia Seventy-Sixers | Philadelphia Sixers | Philly Sixers | Syracuse Nationals | Philly 76ers | 76ers
 - San Antonio Spurs — Dallas Chaparrals | Texas Chaparrals | Spurs | San Antonio
 - Toronto Raptors — Raps | Raptors
-- Chicago Cubs — Cubbies | Chicago Orphans | Chicago Colts | Chicago White Stockings | Cubs
+- Chicago Cubs — Cubbies | Chicago Orphans | Chicago Colts | Chicago White Stockings | Cubs | North Siders
 - Los Angeles Dodgers — Brooklyn Dodgers | Brooklyn Robins | Brooklyn Superbas | Brooklyn Bridegrooms | Brooklyn Trolley Dodgers | Brooklyn Atlantics | Brooklyn Grays | Brooklyn Grooms | Bums | Dem Bums | LA Dodgers | Dodgers
-- New York Mets — Amazin' Mets | NY Mets | Mets
-- Boston Bruins — Bruins
+- New York Mets — Amazin' Mets | NY Mets | Mets | Amazins
+- Boston Bruins — Bruins | B's
 - Chicago Blackhawks — Blackhawks
 - Detroit Red Wings — Wings | Detroit Cougars | Red Wings | Detroit
 - Edmonton Oilers — Alberta Oilers | Oilers | Edmonton
@@ -66,7 +66,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 ### Tier 3: known to fans (46)
 
 - Arizona Cardinals — Phoenix Cardinals | Chicago Cardinals | Racine Cardinals | Arizona
-- Atlanta Falcons — Falcons
+- Atlanta Falcons — Falcons | Dirty Birds
 - Carolina Panthers — Panthers | Carolina
 - Cincinnati Bengals — Bengals | Cincinnati
 - Cleveland Browns — Browns
@@ -89,7 +89,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Oklahoma City Thunder — Seattle SuperSonics | SuperSonics | Sonics | Seattle Sonics | OKC | Oklahoma | Oklahoma Thunder | OKC Thunder | Thunder | Oklahoma City
 - Orlando Magic — Magic | Orlando
 - Phoenix Suns — Suns | Phoenix
-- Portland Trail Blazers — Blazers | Trailblazers | Portland
+- Portland Trail Blazers — Blazers | Trailblazers | Portland | Rip City
 - Sacramento Kings — Kansas City Kings | Cincinnati Royals | Rochester Royals | Kansas City-Omaha Kings | Omaha Kings | Sacramento
 - Utah Jazz — New Orleans Jazz | Jazz | Utah
 - Washington Wizards — Washington Bullets | Bullets | Baltimore Bullets | Capital Bullets | Chicago Zephyrs | Chicago Packers | Wizards
@@ -97,10 +97,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Baltimore Orioles — O's | St. Louis Browns | Orioles
 - Detroit Tigers — Tigers
 - Houston Astros — Stros | Houston Colt .45s | Colt .45s | Astros
-- Philadelphia Phillies — Phils | Philly Phillies | Phillies
+- Philadelphia Phillies — Phils | Philly Phillies | Phillies | Fightin' Phils
 - San Francisco Giants — New York Gothams | SF Giants
 - Seattle Mariners — M's | Mariners
-- St. Louis Cardinals — St. Louis Perfectos | St. Louis Brown Stockings | Cardinals | St. Louis | Cards
+- St. Louis Cardinals — St. Louis Perfectos | St. Louis Brown Stockings | Cardinals | St. Louis | Cards | Redbirds
 - Toronto Blue Jays — Jays | Blue Jays
 - Calgary Flames — Atlanta Flames | Flames | Calgary
 - Colorado Avalanche — Avs | Quebec Nordiques | Nordiques | Avalanche | Colorado
@@ -115,10 +115,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 ### Tier 4: obscure (33)
 
 - Arizona Diamondbacks — D-backs | Diamondbacks
-- Chicago White Sox — ChiSox | Pale Hose | White Sox
-- Cincinnati Reds — Cincinnati Red Stockings | Cincinnati Redlegs | Reds
-- Cleveland Guardians — Cleveland Indians | Cleveland Naps | Cleveland Bronchos | Cleveland Blues | Tribe | Guardians
-- Colorado Rockies — Rockies
+- Chicago White Sox — ChiSox | Pale Hose | White Sox | South Siders
+- Cincinnati Reds — Cincinnati Red Stockings | Cincinnati Redlegs | Reds | Big Red Machine
+- Cleveland Guardians — Cleveland Indians | Cleveland Naps | Cleveland Bronchos | Cleveland Blues | Tribe | Guardians | Indians
+- Colorado Rockies — Rockies | Rox
 - Kansas City Royals — KC Royals | Royals
 - Los Angeles Angels — California Angels | Anaheim Angels | Los Angeles Angels of Anaheim | Halos | LA Angels | Angels
 - Miami Marlins — Florida Marlins | Marlins
@@ -312,7 +312,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Toronto Huskies
 - Cleveland Spiders
 
-## Refused on purpose (18)
+## Refused on purpose (19)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -330,7 +330,8 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - New Jersey Generals | Birmingham Stallions | Michigan Panthers | Memphis Showboats | Houston Gamblers | Tampa Bay Bandits | Oakland Invaders | St. Louis Battlehawks | DC Defenders | Houston Roughnecks | Arlington Renegades | San Antonio Brahmas | Seattle Sea Dragons — "A spring-league team: the USFL, the XFL or their like, not the NFL."
 - Kentucky Colonels | Spirits of St. Louis | Virginia Squires | Utah Stars | Pittsburgh Pipers | Miami Floridians | Carolina Cougars | San Diego Conquistadors — "An ABA team that never made it into the NBA."
 - Cincinnati Stingers | Birmingham Bulls | Indianapolis Racers | Minnesota Fighting Saints | Cleveland Crusaders | Toronto Toros | Calgary Cowboys — "A WHA team that never made it into the NHL."
-- Durham Bulls | Toledo Mud Hens | Albuquerque Isotopes | Hershey Bears — "A minor-league team. The deep wants the big four."
+- Durham Bulls | Toledo Mud Hens | Albuquerque Isotopes | Hershey Bears | Montreal Royals — "A minor-league team. The deep wants the big four."
 - Springfield Isotopes | Isotopes — "The Simpsons' baseball team. Albuquerque's minor-leaguers borrowed the name."
 - Tune Squad | Monstars | Toon Squad — "Space Jam's team. Not real, sadly."
 - Bad News Bears | Hickory Huskers | Dillon Panthers | Miami Sharks | Charlestown Chiefs | Washington Sentinels — "A film team. Not real, sadly."
+- Sydney Kings | Brisbane Broncos | Penrith Panthers | Melbourne Storm | Sydney Roosters | Roosters | South Sydney Rabbitohs | Rabbitohs | Souths | Parramatta Eels | Manly Sea Eagles | Manly Warringah Sea Eagles | Cronulla Sharks | Cronulla-Sutherland Sharks | Canterbury Bulldogs | Canterbury-Bankstown Bulldogs | St George Illawarra Dragons | St George Dragons | Wests Tigers | Balmain Tigers | Canberra Raiders | Newcastle Knights | North Queensland Cowboys | Gold Coast Titans | New Zealand Warriors | Redcliffe Dolphins | North Sydney Bears | Sydney Swans | Collingwood | Collingwood Magpies | Essendon | Essendon Bombers | Richmond Tigers | Carlton | Carlton Blues | Hawthorn | Hawthorn Hawks | Geelong | Geelong Cats | Melbourne Demons | Adelaide Crows | Port Adelaide | Port Adelaide Power | Fremantle Dockers | West Coast Eagles | Brisbane Lions | Gold Coast Suns | GWS Giants | Greater Western Sydney Giants | North Melbourne Kangaroos | Western Bulldogs | Footscray | St Kilda | St Kilda Saints | Perth Wildcats | Melbourne United | Adelaide 36ers | Brisbane Bullets | Cairns Taipans | Illawarra Hawks | New Zealand Breakers | Tasmania JackJumpers | South East Melbourne Phoenix | Sydney Sixers | Sydney Thunder | Melbourne Stars | Melbourne Renegades | Perth Scorchers | Brisbane Heat | Adelaide Strikers | Hobart Hurricanes | Sydney FC | Western Sydney Wanderers | Melbourne Victory | Melbourne City | Brisbane Roar | Perth Glory | Adelaide United | Central Coast Mariners | Newcastle Jets | Wellington Phoenix | Macarthur FC | Auckland FC | NSW Waratahs | Waratahs | Queensland Reds | ACT Brumbies | Brumbies | Western Force | Wallabies | Socceroos | Matildas | Boomers | Kangaroos | All Blacks — "A team from this side of the Pacific. The deep wants one from the NFL, NBA, MLB or NHL."

@@ -6,7 +6,7 @@ Rules: Any movement, style or school of art, architecture or design, from antiqu
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (437 answers)
+## Accepted now (444 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -44,7 +44,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Brutalism — Brutalist | New Brutalism | Brutalist architecture | Brutalist style | Brutalism movement | Brutalism style | Brutalism art | Brutalism architecture | Brutalist movement | Brutalist art | New Brutalism movement | New Brutalism style | New Brutalism art | New Brutalism architecture | Brutalist architecture movement | Brutalist architecture style | Brutalist architecture art | Brutalist style movement | Brutalist style art | Brutalist style architecture
 - Arts and Crafts — Arts and Crafts movement | Arts and Crafts style | Arts and Crafts art | Arts and Crafts architecture | Arts and Crafts movement style | Arts and Crafts movement art | Arts and Crafts movement architecture | Arts and Crafts style movement | Arts and Crafts style art | Arts and Crafts style architecture
 - Postmodernism — Postmodern | Postmodern architecture | Postmodernism movement | Postmodernism style | Postmodernism art | Postmodernism architecture | Postmodern movement | Postmodern style | Postmodern art | Postmodern architecture movement | Postmodern architecture style | Postmodern architecture art
-- Street art — Street art movement | Street art style | Street art architecture
+- Street art — Street art movement | Street art style | Street art architecture | Stencil art
 - Mannerism — Mannerist | Late Renaissance | Mannerism movement | Mannerism style | Mannerism art | Mannerism architecture | Mannerist movement | Mannerist style | Mannerist art | Mannerist architecture | Late Renaissance movement | Late Renaissance style | Late Renaissance art | Late Renaissance architecture
 - Op Art — Optical art | Op Art movement | Op Art style | Op Art architecture | Optical art movement | Optical art style | Optical art architecture
 - Classicism — Classical | Classical architecture | Classical art | Classical style | Classicism movement | Classicism style | Classicism art | Classicism architecture | Classical movement | Classical architecture movement | Classical architecture style | Classical architecture art | Classical art movement | Classical art style | Classical art architecture | Classical style movement | Classical style art | Classical style architecture
@@ -163,7 +163,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Nihonga — Nihonga movement | Nihonga style | Nihonga art | Nihonga architecture
 - Bengal School — Bengal School movement | Bengal School style | Bengal School art | Bengal School architecture
 - Mughal painting — Mughal | Mughal art | Mogul painting | Moghul painting | Mughal painting movement | Mughal painting style | Mughal painting art | Mughal painting architecture | Mughal movement | Mughal style | Mughal architecture | Mughal art movement | Mughal art style | Mughal art architecture | Mogul painting movement | Mogul painting style | Mogul painting art | Mogul painting architecture | Moghul painting movement | Moghul painting style | Moghul painting art | Moghul painting architecture
-- Dot painting — Aboriginal dot painting | Dot painting movement | Dot painting style | Dot painting art | Dot painting architecture | Aboriginal dot painting movement | Aboriginal dot painting style | Aboriginal dot painting art | Aboriginal dot painting architecture
+- Dot painting — Aboriginal dot painting | Dot painting movement | Dot painting style | Dot painting art | Dot painting architecture | Aboriginal dot painting movement | Aboriginal dot painting style | Aboriginal dot painting art | Aboriginal dot painting architecture | Dot art | Aboriginal dot art
 - Afrofuturism — Afrofuturism movement | Afrofuturism style | Afrofuturism art | Afrofuturism architecture
 - Digital art — Digital art movement | Digital art style | Digital art architecture
 - Generative art — Algorithmic art | Generative art movement | Generative art style | Generative art architecture | Algorithmic art movement | Algorithmic art style | Algorithmic art architecture
@@ -172,7 +172,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - High-tech architecture — High-tech | High-tech architecture movement | High-tech architecture style | High-tech architecture art | High-tech movement | High-tech style | High-tech art
 - Prairie School — Prairie style | Prairie School movement | Prairie School style | Prairie School art | Prairie School architecture | Prairie style movement | Prairie style art | Prairie style architecture
 - Chicago School — Chicago School movement | Chicago School style | Chicago School art | Chicago School architecture
-- Memphis Group — Memphis | Memphis Group movement | Memphis Group style | Memphis Group art | Memphis Group architecture | Memphis movement | Memphis style | Memphis art | Memphis architecture
+- Memphis Group — Memphis | Memphis Group movement | Memphis Group style | Memphis Group art | Memphis Group architecture | Memphis movement | Memphis style | Memphis art | Memphis architecture | Memphis design
 - Primitivism — Primitivism movement | Primitivism style | Primitivism art | Primitivism architecture
 - Visionary art — Visionary art movement | Visionary art style | Visionary art architecture
 - Installation art — Installation | Installation art movement | Installation art style | Installation art architecture | Installation movement | Installation style | Installation architecture
@@ -192,7 +192,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Italianate — Italianate architecture | Italianate style | Italianate movement | Italianate art | Italianate architecture movement | Italianate architecture style | Italianate architecture art | Italianate style movement | Italianate style art | Italianate style architecture
 - Russian avant-garde — Russian avant-garde movement | Russian avant-garde style | Russian avant-garde art | Russian avant-garde architecture
 
-### Tier 5: expert (265)
+### Tier 5: expert (272)
 
 - Severe style — Severe style movement | Severe style art | Severe style architecture
 - Geometric style — Geometric art | Geometric style movement | Geometric style art | Geometric style architecture | Geometric art movement | Geometric art style | Geometric art architecture
@@ -303,8 +303,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Indo-Saracenic — Indo-Saracenic movement | Indo-Saracenic style | Indo-Saracenic art | Indo-Saracenic architecture
 - Dravidian architecture — Dravidian architecture movement | Dravidian architecture style | Dravidian architecture art
 - Moorish — Moorish architecture | Moorish style | Moorish movement | Moorish art | Moorish architecture movement | Moorish architecture style | Moorish architecture art | Moorish style movement | Moorish style art | Moorish style architecture
-- Papunya Tula — Western Desert art movement | Papunya Tula movement | Papunya Tula style | Papunya Tula art | Papunya Tula architecture | Western Desert art movement style | Western Desert art movement art | Western Desert art movement architecture
-- Antipodeans — Antipodeans movement | Antipodeans style | Antipodeans art | Antipodeans architecture
+- Papunya Tula — Western Desert art movement | Papunya Tula movement | Papunya Tula style | Papunya Tula art | Papunya Tula architecture | Western Desert art movement style | Western Desert art movement art | Western Desert art movement architecture | Western Desert art | Western Desert painting | Western Desert
+- Antipodeans — Antipodeans movement | Antipodeans style | Antipodeans art | Antipodeans architecture | Antipodean Group
 - Angry Penguins — Angry Penguins movement | Angry Penguins style | Angry Penguins art | Angry Penguins architecture
 - Tingatinga — Tingatinga movement | Tingatinga style | Tingatinga art | Tingatinga architecture
 - Estridentismo — Stridentism | Estridentismo movement | Estridentismo style | Estridentismo art | Estridentismo architecture | Stridentism movement | Stridentism style | Stridentism art | Stridentism architecture
@@ -406,7 +406,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - New Leipzig School — Neue Leipziger Schule | Leipzig School | New Leipzig School movement | New Leipzig School style | New Leipzig School art | New Leipzig School architecture | Neue Leipziger Schule movement | Neue Leipziger Schule style | Neue Leipziger Schule art | Neue Leipziger Schule architecture | Leipzig School movement | Leipzig School style | Leipzig School art | Leipzig School architecture
 - London Group — London Group movement | London Group style | London Group art | London Group architecture
 - Glasgow Girls — Glasgow Girls movement | Glasgow Girls style | Glasgow Girls art | Glasgow Girls architecture
-- Hermannsburg School — Hermannsburg | Hermannsburg School movement | Hermannsburg School style | Hermannsburg School art | Hermannsburg School architecture | Hermannsburg movement | Hermannsburg style | Hermannsburg art | Hermannsburg architecture
+- Hermannsburg School — Hermannsburg | Hermannsburg School movement | Hermannsburg School style | Hermannsburg School art | Hermannsburg School architecture | Hermannsburg movement | Hermannsburg style | Hermannsburg art | Hermannsburg architecture | Hermannsburg watercolours | Hermannsburg watercolourists | Hermannsburg painters
 - Antropofagia — Anthropophagy | Anthropophagic movement | Movimento Antropofágico | Brazilian Modernism | Antropofagia movement | Antropofagia style | Antropofagia art | Antropofagia architecture | Anthropophagy movement | Anthropophagy style | Anthropophagy art | Anthropophagy architecture | Anthropophagic movement style | Anthropophagic movement art | Anthropophagic movement architecture | Movimento Antropofágico movement | Movimento Antropofágico style | Movimento Antropofágico art | Movimento Antropofágico architecture | Brazilian Modernism movement | Brazilian Modernism style | Brazilian Modernism art | Brazilian Modernism architecture
 - Madí — Arte Madí | Madi movement | Madí style | Madí art | Madí architecture | Arte Madí movement | Arte Madí style | Arte Madí art | Arte Madí architecture | Madi movement style | Madi movement art | Madi movement architecture
 - Archigram — Archigram movement | Archigram style | Archigram art | Archigram architecture
@@ -459,6 +459,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pompeian styles — Four Pompeian styles | Pompeian styles movement | Pompeian styles style | Pompeian styles art | Pompeian styles architecture | Four Pompeian styles movement | Four Pompeian styles style | Four Pompeian styles art | Four Pompeian styles architecture
 - Orientalizing — Orientalising | Orientalizing style | Orientalizing period | Orientalizing movement | Orientalizing art | Orientalizing architecture | Orientalising movement | Orientalising style | Orientalising art | Orientalising architecture | Orientalizing style movement | Orientalizing style art | Orientalizing style architecture | Orientalizing period movement | Orientalizing period style | Orientalizing period art | Orientalizing period architecture
 - Massurrealism — Massurrealism movement | Massurrealism style | Massurrealism art | Massurrealism architecture
+- Australian Tonalism — Melbourne Tonalists | Melbourne Tonalism | Meldrum school
+- Sydney Moderns
+- Annandale Imitation Realists — Imitation Realists
+- Charm School — Sydney Charm School
+- Gwion Gwion — Bradshaw paintings | Bradshaw art | Bradshaws | Gwion Gwion paintings
+- Wandjina — Wanjina | Wandjina paintings
+- Utopia art movement — Utopia art | Utopia batik | Utopia painting
 
 ### Tier 6: rare jackpots (2)
 
@@ -469,18 +476,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Fresco | Sfumato | Chiaroscuro | Impasto | Tempera | Oil painting | Watercolour | Watercolor | Trompe-l'oeil | Perspective | Collage | Decoupage | Mosaic | Etching | Engraving | Lithography | Woodcut | Screen printing | Encaustic | Gouache | Pastel | Frottage | Grisaille | Sgraffito | Anamorphosis | Drip painting | Stippling | Cross-hatching | Decalcomania — "A technique, not a movement."
+- Fresco | Sfumato | Chiaroscuro | Impasto | Tempera | Oil painting | Watercolour | Watercolor | Trompe-l'oeil | Perspective | Collage | Decoupage | Mosaic | Etching | Engraving | Lithography | Woodcut | Screen printing | Encaustic | Gouache | Pastel | Frottage | Grisaille | Sgraffito | Anamorphosis | Drip painting | Stippling | Cross-hatching | Decalcomania | X-ray art — "A technique, not a movement."
 - Portrait | Portraiture | Landscape | Still life | Nude | History painting | Genre painting | Self-portrait | Seascape | Marine painting | Religious art | Caricature | Cartoon — "A genre, not a movement."
-- Sculpture | Painting | Drawing | Photography | Printmaking | Ceramics | Pottery | Architecture | Calligraphy | Tapestry | Cave painting | Animation | Origami | Graphic design — "An art form, not a movement."
+- Sculpture | Painting | Drawing | Photography | Printmaking | Ceramics | Pottery | Architecture | Calligraphy | Tapestry | Cave painting | Animation | Origami | Graphic design | Rock painting | Rock carving | Rock carvings | Petroglyphs | Bark painting — "An art form, not a movement."
 - Anime | Manga — "A medium with many styles, not a movement."
 - Picasso | Pablo Picasso | Monet | Claude Monet | Manet | Van Gogh | Vincent van Gogh | Dalí | Salvador Dalí | Warhol | Andy Warhol | Banksy | Michelangelo | Leonardo da Vinci | Da Vinci | Rembrandt | Frida Kahlo | Kahlo | Pollock | Jackson Pollock | Matisse | Kandinsky | Mondrian | Klimt | Magritte | Hockney | Turner | Constable | Caravaggio | Raphael | Botticelli | Cézanne | Renoir | Degas | Seurat | Gauguin | Munch | Klee | Rothko | Lichtenstein | Basquiat | Hokusai | Duchamp | Vermeer | Goya | Titian | Bosch | Escher | Lowry | Damien Hirst | Tracey Emin | William Morris | Mucha | Gaudí | Rodin — "An artist, not a movement."
 - Contemporary art | Contemporary — "A label for art made now, not one movement."
 - Avant-garde — "A label for any boundary-pushing art, not one movement."
 - Middle Ages | Medieval | Medieval art | Dark Ages — "An era, not a movement. Its styles, like Gothic, count."
 - Antiquity | Stone Age | Prehistoric | Prehistoric art | Bronze Age | Iron Age | Ancient Greece | Ancient Rome | Ancient Egypt | Belle Époque | Jazz Age | Gilded Age | Roaring Twenties — "An era, not an art movement."
-- Egyptian art | Ancient Egyptian art | Egyptian | Greek art | Ancient Greek art | Roman art | Ancient Roman art | Chinese art | Japanese art | Indian art | Islamic art | African art | Aboriginal art | Native American art | Aztec art | Mayan art | Inca art — "A whole culture's art, spanning many styles, not one movement."
+- Egyptian art | Ancient Egyptian art | Egyptian | Greek art | Ancient Greek art | Roman art | Ancient Roman art | Chinese art | Japanese art | Indian art | Islamic art | African art | Aboriginal art | Native American art | Aztec art | Mayan art | Inca art | Indigenous art | Indigenous Australian art | First Nations art — "A whole culture's art, spanning many styles, not one movement."
 - Enlightenment | Age of Enlightenment | Existentialism | Humanism | Nihilism | Transcendentalism — "A movement of ideas, not of art."
-- Beat Generation | The Beats | Imagism | Sturm und Drang — "A literary movement, not an art one."
+- Beat Generation | The Beats | Imagism | Sturm und Drang | Négritude — "A literary movement, not an art one."
 - Dogme 95 | Dogme | French New Wave | Nouvelle Vague | New Wave | Italian Neorealism | Neorealism | New Hollywood | Mumblecore | Soviet Montage — "A film movement, not an art one."
 - Grunge | Britpop | Jazz | Bebop — "A music scene, not an art movement."
 - Degenerate art | Entartete Kunst — "The Nazis' smear for modern art, not a movement."

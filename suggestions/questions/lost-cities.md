@@ -6,7 +6,7 @@ Rules: Any city of the ancient world that now lies in ruins: from before about A
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (501 answers)
+## Accepted now (516 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -118,7 +118,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Chang'an — Daxing | Ancient Chang'an | Ancient Daxing
 - Skara Brae — Ancient Skara Brae
 
-### Tier 4: obscure (148)
+### Tier 4: obscure (149)
 
 - Byblos — Jbeil | Ancient Byblos | Ancient Jbeil
 - Calakmul — Ancient Calakmul
@@ -210,7 +210,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Shahr-e Sukhteh — Burnt City | Shahr-i Sokhta | Ancient Shahr-e Sukhteh
 - Ai-Khanoum — Ai Khanum | Alexandria on the Oxus | Ancient Ai-Khanoum
 - Dholavira — Ancient Dholavira
-- Yinxu — Ruins of Yin | Ancient Yinxu
+- Yinxu — Ruins of Yin | Ancient Yinxu | Anyang
 - Sanxingdui — Ancient Sanxingdui
 - Jiaohe — Ancient Jiaohe
 - Gaochang — Khocho | Qocho | Ancient Gaochang | Ancient Khocho | Ancient Qocho
@@ -268,8 +268,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Derinkuyu — Derinkuyu underground city | Ancient Derinkuyu
 - Pisac — Pisaq | Ancient Pisac | Ancient Pisaq
 - Huacas de Moche — Huaca del Sol | Huaca de la Luna | Huacas del Sol y de la Luna
+- Bactra — Ancient Bactra
 
-### Tier 5: expert (251)
+### Tier 5: expert (265)
 
 - Piedras Negras — Ancient Piedras Negras
 - Uaxactun — Ancient Uaxactun
@@ -522,6 +523,20 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ingapirca — Ancient Ingapirca
 - Jarlshof — Ancient Jarlshof
 - Tashbulak — Ancient Tashbulak
+- Amri
+- Mrauk U — Mrohaung
+- Old Kandahar — Shahr-i Kuhna
+- Shubat-Enlil — Tell Leilan
+- Alalakh — Tell Atchana
+- Atlit Yam
+- Olous
+- Helike — Helice | Heliki
+- Kekova — Dolichiste | Kekova sunken city
+- Loropéni — Ruins of Loropéni
+- Shi Cheng — Lion City | Lion City of Qiandao Lake
+- Thinis
+- Itjtawy
+- Budj Bim — Budj Bim stone houses | Lake Condah
 
 ### Tier 6: rare jackpots (3)
 
@@ -529,25 +544,25 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ani — Ancient Ani
 - Nan Madol — Ancient Nan Madol
 
-## Refused on purpose (35)
+## Refused on purpose (38)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Atlantis | Lost City of Atlantis | Ancient Atlantis — "A legend, first told by Plato."
 - El Dorado | City of Gold | Ancient El Dorado — "A legend of a gilded king that grew into a city of gold. No one ever found it."
 - Camelot | Avalon | Lyonesse | Ancient Camelot | Ancient Avalon | Ancient Lyonesse — "King Arthur's court belongs to legend."
-- Ys | Kitezh | Vineta | Lemuria | Mu | Hy-Brasil | Thule | Shambhala | Agartha | Zerzura | Paititi | Lost City of Z | Z | Kumari Kandam | Ancient Ys | Ancient Kitezh | Ancient Vineta | Ancient Lemuria | Ancient Mu | Ancient Hy-Brasil | Ancient Thule | Ancient Shambhala | Ancient Agartha | Ancient Zerzura | Ancient Paititi | Ancient Kumari Kandam — "A place of legend, never found."
+- Ys | Kitezh | Vineta | Lemuria | Mu | Hy-Brasil | Thule | Shambhala | Agartha | Zerzura | Paititi | Lost City of Z | Z | Kumari Kandam | Ancient Ys | Ancient Kitezh | Ancient Vineta | Ancient Lemuria | Ancient Mu | Ancient Hy-Brasil | Ancient Thule | Ancient Shambhala | Ancient Agartha | Ancient Zerzura | Ancient Paititi | Ancient Kumari Kandam | Ophir | Hyperborea — "A place of legend, never found."
 - Ubar | Iram | Iram of the Pillars | Ancient Ubar | Ancient Iram — "A lost city of legend, though a desert site in Oman has been claimed for it."
 - Ciudad Blanca | White City | City of the Monkey God | Ancient Ciudad Blanca | Ancient White City — "A legend, though ruins found in the Honduran jungle have been linked to it."
 - Tartessos | Tartessus | Ancient Tartessos | Ancient Tartessus — "Its people were real, but their city has never been found."
-- Sodom | Gomorrah | Sodom and Gomorrah | Ancient Sodom | Ancient Gomorrah — "A city of the Bible whose site has never been firmly identified."
+- Sodom | Gomorrah | Sodom and Gomorrah | Ancient Sodom | Ancient Gomorrah | Tarshish — "A city of the Bible whose site has never been firmly identified."
 - Tower of Babel — "A tower of legend, though the city it stood in is real."
 - Dwarka | Ancient Dwarka — "Still a living city. Its drowned forerunner belongs to legend."
-- R'lyeh | Kadath | Innsmouth | Arkham | Nameless City — "From H. P. Lovecraft's stories, not from history."
+- R'lyeh | Kadath | Innsmouth | Arkham | Nameless City | Plateau of Leng | Ib | Ulthar | Celephaïs | Dylath-Leen — "From H. P. Lovecraft's stories, not from history."
 - Sarnath | Ancient Sarnath — "A real Buddhist holy place in India, and a doomed city in H. P. Lovecraft's stories. Neither is a ruined ancient city."
-- Minas Tirith | Gondor | Asgard | Rivendell | Wakanda | Gotham | Shangri-La | King's Landing | Valyria | Old Valyria | Ancient Minas Tirith | Ancient Gondor | Ancient Asgard | Ancient Rivendell | Ancient Wakanda | Ancient Gotham | Ancient Shangri-La | Ancient King's Landing | Ancient Valyria | Ancient Old Valyria — "A city of fiction."
-- Rome | Athens | Jerusalem | Damascus | Aleppo | Alexandria | Cairo | Constantinople | Istanbul | Byzantium | Thessaloniki | Syracuse | Naples | Marseille | Antioch | Sidon | Beirut | Gaza | Tunis | Varanasi | Xi'an | Beijing | Luoyang | Cusco | Cuzco | Quito | Mexico City | Cholula | Ollantaytambo | London | York | Bath | Trier | Mérida | Tarragona | Split | Plovdiv | Cologne | Samarkand | Bukhara | Timbuktu | Djenné | Sana'a | Baghdad | Mosul | Erbil | Hamadan | Ecbatana | Kyoto | Gyeongju | Halicarnassus | Bodrum | Smyrna | Izmir | Rhodes | Lalibela | Basel | Ancient Rome | Ancient Athens | Ancient Alexandria | Ancient Jerusalem | Heian-kyō | Heian | Ayodhya | Patna | Budapest | Lutetia | Paris | Camulodunum | Colchester | Eboracum | Aquae Sulis | Deva | Chester | Kanchipuram | Madurai | Ujjain | Mathura | Balkh | Herat | Ghazni | Khiva | Ancient Damascus | Ancient Aleppo | Ancient Cairo | Ancient Constantinople | Ancient Istanbul | Ancient Byzantium | Ancient Thessaloniki | Ancient Syracuse | Ancient Naples | Ancient Marseille | Ancient Antioch | Ancient Sidon | Ancient Beirut | Ancient Gaza | Ancient Tunis | Ancient Varanasi | Ancient Xi'an | Ancient Beijing | Ancient Luoyang | Ancient Cusco | Ancient Cuzco | Ancient Quito | Ancient Mexico City | Ancient Cholula | Ancient Ollantaytambo | Ancient London | Ancient York | Ancient Bath | Ancient Trier | Ancient Mérida | Ancient Tarragona | Ancient Split | Ancient Plovdiv | Ancient Cologne | Ancient Samarkand | Ancient Bukhara | Ancient Timbuktu | Ancient Djenné | Ancient Sana'a | Ancient Baghdad | Ancient Mosul | Ancient Erbil | Ancient Hamadan | Ancient Ecbatana | Ancient Kyoto | Ancient Gyeongju | Ancient Halicarnassus | Ancient Bodrum | Ancient Smyrna | Ancient Izmir | Ancient Rhodes | Ancient Lalibela | Ancient Basel | Ancient Heian-kyō | Ancient Heian | Ancient Ayodhya | Ancient Patna | Ancient Budapest | Ancient Lutetia | Ancient Paris | Ancient Camulodunum | Ancient Colchester | Ancient Eboracum | Ancient Aquae Sulis | Ancient Deva | Ancient Chester | Ancient Kanchipuram | Ancient Madurai | Ancient Ujjain | Ancient Mathura | Ancient Balkh | Ancient Herat | Ancient Ghazni | Ancient Khiva — "Still a living city, ruins and all."
-- Stonehenge | Avebury | Newgrange | Carnac | Gobekli Tepe | Nazca Lines | Borobudur | Prambanan | Colosseum | Parthenon | Acropolis | Pantheon | Roman Forum | Hadrian's Wall | Great Wall of China | Great Wall | Terracotta Army | Taj Mahal | Alhambra | Ajanta | Ellora | Sanchi | Mount Nemrut | Abu Simbel | Karnak | Luxor Temple | Philae | Dendera | Edfu | Kom Ombo | Deir el-Bahari | My Son | Ta Prohm | Hadrian's Villa | Moray | Sphinx | Great Sphinx | Tara | Hill of Tara | Ancient Stonehenge | Ancient Avebury | Ancient Newgrange | Ancient Carnac | Ancient Gobekli Tepe | Ancient Nazca Lines | Ancient Borobudur | Ancient Prambanan | Ancient Colosseum | Ancient Parthenon | Ancient Acropolis | Ancient Pantheon | Ancient Roman Forum | Ancient Hadrian's Wall | Ancient Great Wall | Ancient Terracotta Army | Ancient Taj Mahal | Ancient Alhambra | Ancient Ajanta | Ancient Ellora | Ancient Sanchi | Ancient Mount Nemrut | Ancient Abu Simbel | Ancient Karnak | Ancient Luxor Temple | Ancient Philae | Ancient Dendera | Ancient Edfu | Ancient Kom Ombo | Ancient Deir el-Bahari | Ancient My Son | Ancient Ta Prohm | Ancient Hadrian's Villa | Ancient Moray | Ancient Sphinx | Ancient Great Sphinx | Ancient Tara — "A monument or temple, not a city."
+- Minas Tirith | Gondor | Asgard | Rivendell | Wakanda | Gotham | Shangri-La | King's Landing | Valyria | Old Valyria | Ancient Minas Tirith | Ancient Gondor | Ancient Asgard | Ancient Rivendell | Ancient Wakanda | Ancient Gotham | Ancient Shangri-La | Ancient King's Landing | Ancient Valyria | Ancient Old Valyria | King Solomon's Mines — "A city of fiction."
+- Rome | Athens | Jerusalem | Damascus | Aleppo | Alexandria | Cairo | Constantinople | Istanbul | Byzantium | Thessaloniki | Syracuse | Naples | Marseille | Antioch | Sidon | Beirut | Gaza | Tunis | Varanasi | Xi'an | Beijing | Luoyang | Cusco | Cuzco | Quito | Mexico City | Cholula | Ollantaytambo | London | York | Bath | Trier | Mérida | Tarragona | Split | Plovdiv | Cologne | Samarkand | Bukhara | Timbuktu | Djenné | Sana'a | Baghdad | Mosul | Erbil | Hamadan | Ecbatana | Kyoto | Gyeongju | Halicarnassus | Bodrum | Smyrna | Izmir | Rhodes | Lalibela | Basel | Ancient Rome | Ancient Athens | Ancient Alexandria | Ancient Jerusalem | Heian-kyō | Heian | Ayodhya | Patna | Budapest | Lutetia | Paris | Camulodunum | Colchester | Eboracum | Aquae Sulis | Deva | Chester | Kanchipuram | Madurai | Ujjain | Mathura | Balkh | Herat | Ghazni | Khiva | Ancient Damascus | Ancient Aleppo | Ancient Cairo | Ancient Constantinople | Ancient Istanbul | Ancient Byzantium | Ancient Thessaloniki | Ancient Syracuse | Ancient Naples | Ancient Marseille | Ancient Antioch | Ancient Sidon | Ancient Beirut | Ancient Gaza | Ancient Tunis | Ancient Varanasi | Ancient Xi'an | Ancient Beijing | Ancient Luoyang | Ancient Cusco | Ancient Cuzco | Ancient Quito | Ancient Mexico City | Ancient Cholula | Ancient Ollantaytambo | Ancient London | Ancient York | Ancient Bath | Ancient Trier | Ancient Mérida | Ancient Tarragona | Ancient Split | Ancient Plovdiv | Ancient Cologne | Ancient Samarkand | Ancient Bukhara | Ancient Timbuktu | Ancient Djenné | Ancient Sana'a | Ancient Baghdad | Ancient Mosul | Ancient Erbil | Ancient Hamadan | Ancient Ecbatana | Ancient Kyoto | Ancient Gyeongju | Ancient Halicarnassus | Ancient Bodrum | Ancient Smyrna | Ancient Izmir | Ancient Rhodes | Ancient Lalibela | Ancient Basel | Ancient Heian-kyō | Ancient Heian | Ancient Ayodhya | Ancient Patna | Ancient Budapest | Ancient Lutetia | Ancient Paris | Ancient Camulodunum | Ancient Colchester | Ancient Eboracum | Ancient Aquae Sulis | Ancient Deva | Ancient Chester | Ancient Kanchipuram | Ancient Madurai | Ancient Ujjain | Ancient Mathura | Ancient Balkh | Ancient Herat | Ancient Ghazni | Ancient Khiva | Hue — "Still a living city, ruins and all."
+- Stonehenge | Avebury | Newgrange | Carnac | Gobekli Tepe | Nazca Lines | Borobudur | Prambanan | Colosseum | Parthenon | Acropolis | Pantheon | Roman Forum | Hadrian's Wall | Great Wall of China | Great Wall | Terracotta Army | Taj Mahal | Alhambra | Ajanta | Ellora | Sanchi | Mount Nemrut | Abu Simbel | Karnak | Luxor Temple | Philae | Dendera | Edfu | Kom Ombo | Deir el-Bahari | My Son | Ta Prohm | Hadrian's Villa | Moray | Sphinx | Great Sphinx | Tara | Hill of Tara | Ancient Stonehenge | Ancient Avebury | Ancient Newgrange | Ancient Carnac | Ancient Gobekli Tepe | Ancient Nazca Lines | Ancient Borobudur | Ancient Prambanan | Ancient Colosseum | Ancient Parthenon | Ancient Acropolis | Ancient Pantheon | Ancient Roman Forum | Ancient Hadrian's Wall | Ancient Great Wall | Ancient Terracotta Army | Ancient Taj Mahal | Ancient Alhambra | Ancient Ajanta | Ancient Ellora | Ancient Sanchi | Ancient Mount Nemrut | Ancient Abu Simbel | Ancient Karnak | Ancient Luxor Temple | Ancient Philae | Ancient Dendera | Ancient Edfu | Ancient Kom Ombo | Ancient Deir el-Bahari | Ancient My Son | Ancient Ta Prohm | Ancient Hadrian's Villa | Ancient Moray | Ancient Sphinx | Ancient Great Sphinx | Ancient Tara | Wat Phou | Banteay Srei | Preah Khan — "A monument or temple, not a city."
 - Giza | Pyramids | Pyramids of Giza | Ancient Giza | Ancient Pyramids — "Giza is a busy living city, and its pyramids stand in a burial ground."
 - Hanging Gardens of Babylon | Hanging Gardens | Colossus of Rhodes | Lighthouse of Alexandria | Pharos | Great Pyramid | Great Pyramid of Giza | Temple of Artemis | Statue of Zeus | Mausoleum of Halicarnassus | Seven Wonders | Ancient Hanging Gardens | Ancient Pharos | Ancient Great Pyramid | Ancient Seven Wonders — "A wonder of the ancient world, not a city."
 - Masada | Sacsayhuaman | Vindolanda | Housesteads | Maiden Castle | Herodium | Krak des Chevaliers | Ancient Masada | Ancient Sacsayhuaman | Ancient Vindolanda | Ancient Housesteads | Ancient Maiden Castle | Ancient Herodium — "A fortress, not a city."
@@ -555,8 +570,8 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Nalanda | Vikramashila | Somapura | Paharpur | Odantapuri | Ancient Nalanda | Ancient Vikramashila | Ancient Somapura | Ancient Paharpur | Ancient Odantapuri — "A great Buddhist monastery and university, not a city."
 - L'Anse aux Meadows — "A Norse camp of a few buildings, not a city."
 - Easter Island | Rapa Nui | Ancient Easter Island | Ancient Rapa Nui — "An island famous for its statues, not a city."
-- Pripyat | Chernobyl | Kolmanskop | Hashima | Battleship Island | Bodie | Centralia | Varosha | Kayakoy | Belchite | Fatehpur Sikri | Birka | Hedeby | Dunwich | Mystras | Mistra | Medina Azahara | Madinat al-Zahra | Old Goa | Ancient Pripyat | Ancient Chernobyl | Ancient Kolmanskop | Ancient Hashima | Ancient Battleship Island | Ancient Bodie | Ancient Centralia | Ancient Varosha | Ancient Kayakoy | Ancient Belchite | Ancient Fatehpur Sikri | Ancient Birka | Ancient Hedeby | Ancient Dunwich | Ancient Mystras | Ancient Mistra | Ancient Medina Azahara | Ancient Madinat al-Zahra | Ancient Old Goa — "Built or abandoned too late to count as ancient here."
-- Maya | Mayans | Inca | Incas | Aztec | Aztecs | Sumer | Sumerians | Mesopotamia | Indus Valley | Indus Valley Civilisation | Assyria | Babylonia | Akkadian Empire | Egypt | Ancient Egypt | Ancient Greece | Etruscans | Phoenicia | Persia | Persian Empire | Roman Empire | Nubia | Kush | Olmec | Olmecs | Minoans | Mycenaeans | Hittites | Khmer Empire | Mali Empire | Dilmun | Nabataeans | Toltecs | Zapotecs | Romans | Greeks | Carthaginians | Egyptians | Khmer | Moche | Chimú | Ghana | Ghana Empire | Mali | Songhai | Aksumites | Bactria | Kemet | Ancient Maya | Ancient Mayans | Ancient Inca | Ancient Incas | Ancient Aztec | Ancient Aztecs | Ancient Sumer | Ancient Sumerians | Ancient Mesopotamia | Ancient Indus Valley | Ancient Assyria | Ancient Babylonia | Ancient Etruscans | Ancient Phoenicia | Ancient Persia | Ancient Nubia | Ancient Kush | Ancient Olmec | Ancient Olmecs | Ancient Minoans | Ancient Mycenaeans | Ancient Hittites | Ancient Dilmun | Ancient Nabataeans | Ancient Toltecs | Ancient Zapotecs | Ancient Romans | Ancient Greeks | Ancient Carthaginians | Ancient Egyptians | Ancient Khmer | Ancient Moche | Ancient Chimú | Ancient Ghana | Ancient Mali | Ancient Songhai | Ancient Aksumites | Ancient Bactria | Ancient Kemet | Ancient Africa | Ancient Asia | Ancient Europe | Ancient Mexico | Ancient Nigeria | Ancient Spain | Ancient Italy | Ancient Russia | Ancient Syria | Ancient Turkey | Ancient Anatolia | Ancient Cambodia | Ancient Yemen | Ancient Libya | Ancient Tunisia | Ancient Jordan | Ancient Thailand | Ancient Indonesia | Ancient Afghanistan | Ancient Pakistan | Ancient Sri Lanka | Ancient Bolivia | Ancient Colombia | Ancient Guatemala | Ancient Ireland | Ancient Scotland | Ancient America | Ancient Americas | Ancient China | Ancient Japan | Ancient Korea | Ancient India | Ancient Iraq | Ancient Iran | Ancient Israel | Ancient Lebanon | Ancient Sudan | Ancient Britain | Ancient France | Ancient Germany | Ancient Gaul | Ancient Arabia | Ancient Ethiopia | Ancient Peru | Ancient Vietnam — "A civilisation, people or land, not a city. Name one of its cities."
+- Pripyat | Chernobyl | Kolmanskop | Hashima | Battleship Island | Bodie | Centralia | Varosha | Kayakoy | Belchite | Fatehpur Sikri | Birka | Hedeby | Dunwich | Mystras | Mistra | Medina Azahara | Madinat al-Zahra | Old Goa | Ancient Pripyat | Ancient Chernobyl | Ancient Kolmanskop | Ancient Hashima | Ancient Battleship Island | Ancient Bodie | Ancient Centralia | Ancient Varosha | Ancient Kayakoy | Ancient Belchite | Ancient Fatehpur Sikri | Ancient Birka | Ancient Hedeby | Ancient Dunwich | Ancient Mystras | Ancient Mistra | Ancient Medina Azahara | Ancient Madinat al-Zahra | Ancient Old Goa | Port Arthur | Port Royal — "Built or abandoned too late to count as ancient here."
+- Maya | Mayans | Inca | Incas | Aztec | Aztecs | Sumer | Sumerians | Mesopotamia | Indus Valley | Indus Valley Civilisation | Assyria | Babylonia | Akkadian Empire | Egypt | Ancient Egypt | Ancient Greece | Etruscans | Phoenicia | Persia | Persian Empire | Roman Empire | Nubia | Kush | Olmec | Olmecs | Minoans | Mycenaeans | Hittites | Khmer Empire | Mali Empire | Dilmun | Nabataeans | Toltecs | Zapotecs | Romans | Greeks | Carthaginians | Egyptians | Khmer | Moche | Chimú | Ghana | Ghana Empire | Mali | Songhai | Aksumites | Bactria | Kemet | Ancient Maya | Ancient Mayans | Ancient Inca | Ancient Incas | Ancient Aztec | Ancient Aztecs | Ancient Sumer | Ancient Sumerians | Ancient Mesopotamia | Ancient Indus Valley | Ancient Assyria | Ancient Babylonia | Ancient Etruscans | Ancient Phoenicia | Ancient Persia | Ancient Nubia | Ancient Kush | Ancient Olmec | Ancient Olmecs | Ancient Minoans | Ancient Mycenaeans | Ancient Hittites | Ancient Dilmun | Ancient Nabataeans | Ancient Toltecs | Ancient Zapotecs | Ancient Romans | Ancient Greeks | Ancient Carthaginians | Ancient Egyptians | Ancient Khmer | Ancient Moche | Ancient Chimú | Ancient Ghana | Ancient Mali | Ancient Songhai | Ancient Aksumites | Ancient Bactria | Ancient Kemet | Ancient Africa | Ancient Asia | Ancient Europe | Ancient Mexico | Ancient Nigeria | Ancient Spain | Ancient Italy | Ancient Russia | Ancient Syria | Ancient Turkey | Ancient Anatolia | Ancient Cambodia | Ancient Yemen | Ancient Libya | Ancient Tunisia | Ancient Jordan | Ancient Thailand | Ancient Indonesia | Ancient Afghanistan | Ancient Pakistan | Ancient Sri Lanka | Ancient Bolivia | Ancient Colombia | Ancient Guatemala | Ancient Ireland | Ancient Scotland | Ancient America | Ancient Americas | Ancient China | Ancient Japan | Ancient Korea | Ancient India | Ancient Iraq | Ancient Iran | Ancient Israel | Ancient Lebanon | Ancient Sudan | Ancient Britain | Ancient France | Ancient Germany | Ancient Gaul | Ancient Arabia | Ancient Ethiopia | Ancient Peru | Ancient Vietnam | Majapahit | Srivijaya | Funan — "A civilisation, people or land, not a city. Name one of its cities."
 - Lost City | Ancient Lost City | Ancient City | Ancient cities | Ancient Ruins | Ruins | Ruined city — "Many cities have been lost. Name one."
 - Aztlan | Ancient Aztlan — "The Aztecs' homeland of legend, never found."
 - Valley of the Kings | Valley of the Queens | Saqqara | Sakkara | Dahshur | Sutton Hoo | Necropolis | Sipán | Ancient Saqqara | Ancient Sakkara | Ancient Dahshur | Ancient Sutton Hoo | Ancient Necropolis | Ancient Sipán — "A burial ground, not a city."
@@ -564,4 +579,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Cibola | Seven Cities of Gold | Seven Cities of Cibola | Quivira | Ancient Cibola | Ancient Quivira — "Coronado went looking in 1540 and 1541 and found farming villages, with no gold at all."
 - Indraprastha | Indraprasth | Ancient Indraprastha | Ancient Indraprasth — "The Pandavas' city in the Mahabharata. Some place it under Delhi's Old Fort, but that is unproven."
 - Clonmacnoise | Glendalough | Lindisfarne | Iona | Jarrow | Skellig Michael | Ancient Clonmacnoise | Ancient Glendalough | Ancient Lindisfarne | Ancient Iona | Ancient Jarrow | Ancient Skellig Michael — "A monastery, not a city."
+- Uluru | Ayers Rock | Kata Tjuta — "A sacred rock, far older than any city, and never one."
+- Yonaguni Monument | Yonaguni — "Stepped rocks under the sea off Japan. Most geologists say the sea cut them, not people."
+- Bimini Road — "A line of stones off the Bahamas that some call Atlantis's road. Geologists call it beach rock."
 - Refused without a reason (near misses of real answers): Suva | Cuba | Guyana | Malta

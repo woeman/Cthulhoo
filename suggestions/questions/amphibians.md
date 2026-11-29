@@ -6,7 +6,7 @@ Rules: Any amphibian, living or extinct, as a group or a single species: frogs, 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (364 answers)
+## Accepted now (380 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -28,7 +28,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tadpole — Polliwog | Pollywog | Poliwog
 - Caecilian — Gymnophiona | Gymnophionan | Apoda | Apodan
 - Red-eyed Tree Frog — Red-eyed leaf frog | Agalychnis callidryas | Agalychnis
-- White's Tree Frog — Australian green tree frog | Green tree frog | Dumpy tree frog | Litoria caerulea | Ranoidea caerulea
+- White's Tree Frog — Australian green tree frog | Green tree frog | Dumpy tree frog | Litoria caerulea | Ranoidea caerulea | Dumpy frog
 - Common Toad — European toad | Bufo bufo
 - Natterjack Toad — Natterjack | Epidalea calamita | Bufo calamita
 - American Toad — Anaxyrus americanus | Bufo americanus | Anaxyrus
@@ -170,7 +170,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Yellow-banded Poison Frog — Bumblebee poison frog | Yellow-headed poison frog | Dendrobates leucomelas | Bumblebee dart frog | Bumblebee poison dart frog
 - Mountain Chicken — Mountain chicken frog | Giant ditch frog | Leptodactylus fallax
 - Marsupial Frog — Gastrotheca
-- Green and Golden Bell Frog — Green and gold bell frog | Litoria aurea | Golden bell frog
+- Green and Golden Bell Frog — Green and gold bell frog | Litoria aurea | Golden bell frog | Bell frog
 - New Zealand Frog — Leiopelma | Leiopelmatid | Pepeketua
 - Water Frog — Pelophylax | European water frog
 - Brook Salamander — Eurycea
@@ -179,7 +179,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Diplocaulus
 - Ichthyostega
 
-### Tier 5: expert (204)
+### Tier 5: expert (220)
 
 - Italian Crested Newt — Triturus carnifex
 - Danube Crested Newt — Triturus dobrogicus
@@ -309,8 +309,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Túngara Frog — Engystomops pustulosus
 - Polka-dot Tree Frog — Boana punctata | Hypsiboas punctatus
 - Dainty Green Tree Frog — Litoria gracilenta
-- Striped Marsh Frog — Limnodynastes peronii
-- Brown Tree Frog — Southern brown tree frog | Ewing's tree frog | Litoria ewingii
+- Striped Marsh Frog — Limnodynastes peronii | Brown striped frog | Brown-striped marsh frog
+- Brown Tree Frog — Southern brown tree frog | Ewing's tree frog | Litoria ewingii | Whistling tree frog
 - Peron's Tree Frog — Emerald-spotted tree frog | Litoria peronii
 - White-lipped Tree Frog — Giant tree frog | Litoria infrafrenata | Nyctimystes infrafrenatus
 - Seymouria
@@ -385,6 +385,22 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Proterogyrinus
 - Brachycephalus dacnis
 - Brazilian Gold Frog — Flea frog | Izecksohn's toad | Brachycephalus didactylus
+- Litoria
+- Pseudophryne
+- Limnodynastes
+- Barking Marsh Frog — Barking frog | Limnodynastes fletcheri
+- Sandpaper Frog — Lechriodus fletcheri
+- Blue Mountains Tree Frog — Litoria citropa
+- Leaf Green Tree Frog — Litoria phyllochroa
+- Heath Frog — Litoria littlejohni
+- Eastern Dwarf Tree Frog — Dwarf tree frog | Litoria fallax
+- Smooth Toadlet — Uperoleia laevigata
+- Tasmanian Froglet — Crinia tasmaniensis
+- Tasmanian Tree Frog — Burrows's tree frog | Litoria burrowsae
+- Alpine Tree Frog — Litoria verreauxii alpina
+- Trilling Frog — Neobatrachus centralis
+- Southern Day Frog — Mount Glorious day frog | Taudactylus diurnus
+- Kroombit Tinkerfrog — Taudactylus pleione
 
 ### Tier 6: rare jackpots (3)
 
@@ -392,20 +408,20 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Paedophryne amauensis — Paedophryne
 - Beelzebufo — Beelzebufo ampinga | Devil frog | Devil toad
 
-## Refused on purpose (27)
+## Refused on purpose (29)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Amphibian — "That's the question. Which one?"
-- Lizard | Reptile | Gecko | Iguana | Chameleon | Skink | Anole | Monitor lizard | Komodo dragon | Bearded dragon | Water dragon | Leopard gecko | Crested gecko | Basilisk | Gila monster | Snake | Turtle | Tortoise | Terrapin | Crocodile | Alligator | Caiman | Gharial | Dinosaur — "A reptile, not an amphibian."
+- Lizard | Reptile | Gecko | Iguana | Chameleon | Skink | Anole | Monitor lizard | Komodo dragon | Bearded dragon | Water dragon | Leopard gecko | Crested gecko | Basilisk | Gila monster | Snake | Turtle | Tortoise | Terrapin | Crocodile | Alligator | Caiman | Gharial | Dinosaur | Saltie | Saltwater crocodile | Saltwater croc | Freshie | Freshwater crocodile | Goanna | Blue-tongue lizard | Bluetongue | Shingleback | Eastern water dragon | Frill-necked lizard | Frilled lizard | Thorny devil | Perentie | Sea snake | Long-necked turtle | Snake-necked turtle — "A reptile, not an amphibian."
 - Slow worm | Blindworm | Glass lizard | Legless lizard | Worm lizard | Amphisbaena | Amphisbaenian — "A legless reptile, not an amphibian."
 - Tuatara — "A reptile from New Zealand, the last of an ancient line, not an amphibian."
 - Horned toad | Horned lizard | Horny toad — "A lizard, despite the name."
-- Mudskipper | Lungfish | Walking catfish | Bichir | Snakehead — "A fish, not an amphibian, however long it spends out of water."
+- Mudskipper | Lungfish | Walking catfish | Bichir | Snakehead | Queensland lungfish | Australian lungfish | Neoceratodus — "A fish, not an amphibian, however long it spends out of water."
 - Toadfish | Frogfish | Conger eels | Eel | Coelacanth — "A fish, not an amphibian."
 - Tiktaalik — "A fish with fins on the way to becoming legs, not yet an amphibian."
-- Frogmouth | Tawny frogmouth | Penguin | Ducks — "A bird, not an amphibian."
-- Crab | Crayfish | Lobster — "A crustacean, not an amphibian, though some live both in water and on land."
+- Frogmouth | Tawny frogmouth | Penguin | Ducks | Mopoke | Morepork — "A bird, not an amphibian."
+- Crab | Crayfish | Lobster | Yabby | Yabbie | Yabbies | Redclaw | Marron | Gilgie | Koonac | Murray crayfish | Moreton Bay bug | Prawn | Shrimp — "A crustacean, not an amphibian, though some live both in water and on land."
 - Froghopper | Spittlebug — "An insect, not an amphibian."
 - Tadpole shrimp | Triops — "A crustacean, not an amphibian, whatever its name."
 - Toad lily | Toadflax | Frogbit | Frog orchid — "A plant, not an amphibian."
@@ -413,13 +429,15 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Platypus | Duck-billed platypus | Otter | Beaver | Hippopotamus | Hippo | Seals | Water vole | Capybara — "A mammal at home in water and on land, but not an amphibian."
 - Earthworm | Worm | Leech — "A worm, not an amphibian, though some amphibians look like one."
 - Slug | Snail — "A mollusc, not an amphibian, however slimy."
-- Kermit | Kermit the Frog | Mr Toad | Toad of Toad Hall | Pepe the Frog | Michigan J. Frog | Froggers | Jeremy Fisher | Mr Jeremy Fisher | Frog prince | Prince Naveen | Crazy Frog | Hypnotoad | Keroppi | Slippy Toad | Gill-man | Creature from the Black Lagoon — "A character, not a species. Name a real one."
+- Kermit | Kermit the Frog | Mr Toad | Toad of Toad Hall | Pepe the Frog | Michigan J. Frog | Froggers | Jeremy Fisher | Mr Jeremy Fisher | Frog prince | Prince Naveen | Crazy Frog | Hypnotoad | Keroppi | Slippy Toad | Gill-man | Creature from the Black Lagoon | Princess Tiana — "A character, not a species. Name a real one."
 - Chocolate frog | Freddo | Freddo Frog — "A sweet, not an amphibian."
 - Froakie | Frogadier | Greninja | Poliwags | Poliwhirl | Poliwrath | Politoed | Wooper | Quagsire | Clodsire | Mudkip | Marshtomp | Swampert | Croagunk | Toxicroak | Tympoles | Palpitoad | Seismitoad — "A Pokémon, not an amphibian of this world."
-- Deep One | Deep Ones — "A creature from H. P. Lovecraft's stories, not a real amphibian."
+- Deep One | Deep Ones | Dagon | Father Dagon | Mother Hydra — "A creature from H. P. Lovecraft's stories, not a real amphibian."
 - Tsathoggua — "A toad-like god from Clark Ashton Smith's stories, borrowed by H. P. Lovecraft. Not a real amphibian."
 - Tetrapod — "Too broad. Amphibians are tetrapods, but so are you."
 - Amphibious vehicle | Hovercraft | Duck boat | DUKW — "A vehicle, not an animal."
 - Frogman — "A diver, not an amphibian."
 - Frogspawn | Toadspawn — "Eggs. Name what hatches out of them."
 - Toad in the hole | Frogs' legs | Frog legs — "A dish, not an animal."
+- Innsmouth | The Shadow over Innsmouth | Innsmouth look — "Lovecraft's fishing town, where people take on a frog-like look as they age. Not a species."
+- Bunyip — "A creature of Aboriginal legend that haunts billabongs, not a species in any field guide."

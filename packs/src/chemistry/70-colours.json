@@ -47,7 +47,8 @@
    "answer": "White",
    "aliases": [
     "Wite",
-    "Snow white"
+    "Snow white",
+    "Paper white"
    ],
    "tier": 1
   },
@@ -740,8 +741,20 @@
   },
   {
    "answer": "Sepia",
+   "aliases": [
+    "Cuttlefish ink",
+    "Squid ink"
+   ],
    "tier": 3,
-   "lore": "Named after the Greek for cuttlefish, whose ink was used to make it."
+   "lore": "Named after the Greek for cuttlefish, whose ink was used to make it.",
+   "lenient": [
+    {
+     "said": [
+      "Squid ink"
+     ],
+     "line": "Sepia is named for cuttlefish ink, and squid is close enough for the deep. Counted."
+    }
+   ]
   },
   {
    "answer": "Ginger",
@@ -783,7 +796,10 @@
    "aliases": [
     "Jet black",
     "Pitch black",
-    "Coal black"
+    "Coal black",
+    "Coal",
+    "Ink black",
+    "Inky black"
    ],
    "tier": 3
   },
@@ -795,7 +811,8 @@
    "answer": "Sand",
    "aliases": [
     "Sandy",
-    "Sand colour"
+    "Sand colour",
+    "Desert sand"
    ],
    "tier": 3
   },
@@ -1139,6 +1156,9 @@
   },
   {
    "answer": "Oxblood",
+   "aliases": [
+    "Oxblood red"
+   ],
    "tier": 4
   },
   {
@@ -1199,7 +1219,8 @@
   {
    "answer": "Bubblegum pink",
    "aliases": [
-    "Bubblegum"
+    "Bubblegum",
+    "Candy pink"
    ],
    "tier": 4
   },
@@ -1308,6 +1329,10 @@
   },
   {
    "answer": "Gunmetal",
+   "aliases": [
+    "Gunmetal grey",
+    "Gunmetal gray"
+   ],
    "tier": 4
   },
   {
@@ -1597,6 +1622,86 @@
   {
    "answer": "Cadbury purple",
    "tier": 4
+  },
+  {
+   "answer": "Latte",
+   "aliases": [
+    "Caffe latte",
+    "Café latte",
+    "Latte brown"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cappuccino",
+   "aliases": [
+    "Cappucino",
+    "Cappuccino brown"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Smoke",
+   "aliases": [
+    "Smoke grey",
+    "Smoke gray",
+    "Smoky grey",
+    "Smoky gray",
+    "Smokey grey"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Obsidian",
+   "aliases": [
+    "Obsidian black"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Wattle",
+   "aliases": [
+    "Wattle yellow",
+    "Wattle gold",
+    "Golden wattle"
+   ],
+   "tier": 4,
+   "lore": "The yellow of the golden wattle, Australia's floral emblem and the gold in its green and gold."
+  },
+  {
+   "answer": "Eucalyptus",
+   "aliases": [
+    "Eucalyptus green",
+    "Eucalypt",
+    "Eucalypt green",
+    "Gum leaf",
+    "Gum leaf green",
+    "Gum green"
+   ],
+   "tier": 4,
+   "lore": "The grey-green of gum leaves, and a colour on most Australian paint charts."
+  },
+  {
+   "answer": "Sandstone",
+   "tier": 4,
+   "lore": "The honey-gold rock that Sydney is built on and out of, and a colour on most paint charts."
+  },
+  {
+   "answer": "Jacaranda",
+   "aliases": [
+    "Jacaranda purple",
+    "Jacaranda blue"
+   ],
+   "tier": 4,
+   "lore": "The blue-violet of the jacarandas that flower across Sydney and Brisbane in late spring."
+  },
+  {
+   "answer": "Opal",
+   "aliases": [
+    "Opal white"
+   ],
+   "tier": 4,
+   "lore": "A milky blue-white named for the gem, which Australia mines more of than anywhere else."
   },
   {
    "answer": "Eton blue",
@@ -2169,6 +2274,9 @@
   },
   {
    "answer": "Antique white",
+   "aliases": [
+    "Antique White USA"
+   ],
    "tier": 5
   },
   {
@@ -2301,6 +2409,238 @@
    "tier": 5
   },
   {
+   "answer": "Monument",
+   "tier": 5,
+   "lore": "One of the Colorbond steel colours on Australian roofs and fences."
+  },
+  {
+   "answer": "Surfmist",
+   "tier": 5,
+   "lore": "One of the Colorbond steel colours on Australian roofs and fences."
+  },
+  {
+   "answer": "Woodland Grey",
+   "aliases": [
+    "Woodland Gray"
+   ],
+   "tier": 5,
+   "lore": "One of the Colorbond steel colours on Australian roofs and fences."
+  },
+  {
+   "answer": "Basalt",
+   "tier": 5,
+   "lore": "One of the Colorbond steel colours on Australian roofs and fences."
+  },
+  {
+   "answer": "Shale Grey",
+   "aliases": [
+    "Shale Gray"
+   ],
+   "tier": 5,
+   "lore": "One of the Colorbond steel colours on Australian roofs and fences."
+  },
+  {
+   "answer": "Dune",
+   "tier": 5,
+   "lore": "One of the Colorbond steel colours on Australian roofs and fences."
+  },
+  {
+   "answer": "Paperbark",
+   "tier": 5,
+   "lore": "One of the Colorbond steel colours on Australian roofs and fences."
+  },
+  {
+   "answer": "Manor Red",
+   "tier": 5,
+   "lore": "One of the Colorbond steel colours on Australian roofs and fences."
+  },
+  {
+   "answer": "Classic Cream",
+   "tier": 5,
+   "lore": "One of the Colorbond steel colours on Australian roofs and fences."
+  },
+  {
+   "answer": "Jasper",
+   "tier": 5,
+   "lore": "One of the Colorbond steel colours on Australian roofs and fences."
+  },
+  {
+   "answer": "Evening Haze",
+   "tier": 5,
+   "lore": "One of the Colorbond steel colours on Australian roofs and fences."
+  },
+  {
+   "answer": "Cottage Green",
+   "tier": 5,
+   "lore": "One of the Colorbond steel colours on Australian roofs and fences."
+  },
+  {
+   "answer": "Deep Ocean",
+   "tier": 5,
+   "lore": "One of the Colorbond steel colours on Australian roofs and fences."
+  },
+  {
+   "answer": "Wallaby",
+   "tier": 5,
+   "lore": "One of the Colorbond steel colours on Australian roofs and fences."
+  },
+  {
+   "answer": "Windspray",
+   "tier": 5,
+   "lore": "One of the Colorbond steel colours on Australian roofs and fences."
+  },
+  {
+   "answer": "Ironstone",
+   "tier": 5,
+   "lore": "One of the Colorbond steel colours on Australian roofs and fences."
+  },
+  {
+   "answer": "Gully",
+   "tier": 5,
+   "lore": "One of the Colorbond steel colours on Australian roofs and fences."
+  },
+  {
+   "answer": "Bluegum",
+   "tier": 5,
+   "lore": "One of the Colorbond steel colours on Australian roofs and fences."
+  },
+  {
+   "answer": "Night Sky",
+   "tier": 5,
+   "lore": "One of the Colorbond steel colours on Australian roofs and fences."
+  },
+  {
+   "answer": "Mangrove",
+   "tier": 5,
+   "lore": "One of the Colorbond steel colours on Australian roofs and fences."
+  },
+  {
+   "answer": "Pale Eucalypt",
+   "tier": 5,
+   "lore": "One of the Colorbond steel colours on Australian roofs and fences."
+  },
+  {
+   "answer": "Dover White",
+   "tier": 5,
+   "lore": "One of the Colorbond steel colours on Australian roofs and fences."
+  },
+  {
+   "answer": "Southerly",
+   "tier": 5,
+   "lore": "One of the Colorbond steel colours on Australian roofs and fences."
+  },
+  {
+   "answer": "Natural White",
+   "tier": 5,
+   "lore": "A Dulux paint colour, and a favourite on Australian walls."
+  },
+  {
+   "answer": "Vivid White",
+   "tier": 5,
+   "lore": "A Dulux paint colour, and a favourite on Australian walls."
+  },
+  {
+   "answer": "Lexicon Quarter",
+   "aliases": [
+    "Lexicon",
+    "Lexicon Half"
+   ],
+   "tier": 5,
+   "lore": "A Dulux paint colour, and a favourite on Australian walls."
+  },
+  {
+   "answer": "Hog Bristle",
+   "aliases": [
+    "Hog Bristle Quarter",
+    "Hog Bristle Half"
+   ],
+   "tier": 5,
+   "lore": "A Dulux paint colour, and a favourite on Australian walls."
+  },
+  {
+   "answer": "Pantone 448 C",
+   "aliases": [
+    "Opaque couché",
+    "Drab dark brown",
+    "Ugliest colour",
+    "Ugliest color",
+    "World's ugliest colour",
+    "Ugliest colour in the world",
+    "Ugliest color in the world"
+   ],
+   "tier": 5,
+   "lore": "The drab olive-brown on Australia's plain cigarette packs since 2012, picked because smokers found it the least appealing colour."
+  },
+  {
+   "answer": "Cosmic latte",
+   "aliases": [
+    "Cosmic beige",
+    "Colour of the universe",
+    "Color of the universe",
+    "Average colour of the universe",
+    "Average color of the universe"
+   ],
+   "tier": 5,
+   "lore": "The average colour of all the light in the universe, a pale beige that astronomers worked out and named in 2002."
+  },
+  {
+   "answer": "Black 3.0",
+   "aliases": [
+    "Black 2.0"
+   ],
+   "tier": 5,
+   "lore": "Stuart Semple's super-black paint, made for every artist after Anish Kapoor took sole rights to Vantablack."
+  },
+  {
+   "answer": "Musou black",
+   "tier": 5,
+   "lore": "A Japanese paint that soaks up more than 99 per cent of the light that falls on it."
+  },
+  {
+   "answer": "Blurple",
+   "tier": 5,
+   "lore": "Blue and purple squashed together, and the name of Discord's brand colour."
+  },
+  {
+   "answer": "Snot green",
+   "aliases": [
+    "Booger green"
+   ],
+   "tier": 5,
+   "lore": "James Joyce gave the sea this colour in the opening pages of Ulysses."
+  },
+  {
+   "answer": "Puke green",
+   "aliases": [
+    "Vomit green",
+    "Baby puke green"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A real entry from a huge online colour-naming survey, which says more about people than colours. The deep is being lenient."
+    }
+   ]
+  },
+  {
+   "answer": "Baby poo brown",
+   "aliases": [
+    "Baby poop brown",
+    "Poo brown",
+    "Poop brown",
+    "Baby poo",
+    "Baby poop",
+    "Baby poo green",
+    "Baby poop green"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A real entry from a huge online colour-naming survey, which says more about people than colours. The deep is being lenient."
+    }
+   ]
+  },
+  {
    "answer": "Eigengrau",
    "aliases": [
     "Eigenlicht",
@@ -2350,7 +2690,8 @@
     "Multicoloured",
     "Multicolored",
     "Rainbow colours",
-    "Tie-dye"
+    "Tie-dye",
+    "Roy G Biv"
    ],
    "reason": "Every colour at once. The deep wants just one."
   },
@@ -2441,9 +2782,48 @@
     "Flesh-coloured",
     "Skin colour",
     "Skin color",
-    "Skin tone"
+    "Skin tone",
+    "Skin"
    ],
    "reason": "Skin comes in every shade. Crayola renamed its flesh crayon peach in 1962."
+  },
+  {
+   "answer": "Dulux",
+   "aliases": [
+    "Taubmans",
+    "Haymes",
+    "Wattyl",
+    "Resene",
+    "British Paints",
+    "Colorbond",
+    "Colourbond",
+    "Pantone",
+    "Crayola",
+    "Benjamin Moore",
+    "Sherwin-Williams",
+    "Farrow & Ball",
+    "Valspar"
+   ],
+   "reason": "A maker of colours, not a colour. Name one off its chart."
+  },
+  {
+   "answer": "Green and gold",
+   "aliases": [
+    "Green and yellow",
+    "Black and white",
+    "Red and white",
+    "Blue and white",
+    "Red, white and blue",
+    "Black and gold",
+    "Red and black",
+    "Blue and gold",
+    "Maroon and gold"
+   ],
+   "reason": "A pair. Even Australia's own colours count as two. The deep wants just one."
+  },
+  {
+   "answer": "Hooloovoo",
+   "reason": "A superintelligent shade of blue from The Hitchhiker's Guide, so a someone, not a colour."
   }
  ],
  "section": "Starters"

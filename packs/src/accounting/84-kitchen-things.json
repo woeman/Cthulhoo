@@ -736,7 +736,8 @@
    "tier": 4,
    "aliases": [
     "Hammers",
-    "Carpenter's hammer"
+    "Carpenter's hammer",
+    "Hammer and sickle"
    ]
   },
   {
@@ -1056,7 +1057,10 @@
    "tier": 4,
    "aliases": [
     "Hand axe",
-    "Camp axe"
+    "Camp axe",
+    "Tomahawk",
+    "Tommy hawk",
+    "Stone axe"
    ]
   },
   {
@@ -1087,7 +1091,8 @@
    "tier": 4,
    "aliases": [
     "Hoof rasp",
-    "Farrier's rasp"
+    "Farrier's rasp",
+    "Rasp file"
    ]
   },
   {
@@ -2397,6 +2402,23 @@
    ]
   },
   {
+   "answer": "Tamper",
+   "tier": 5,
+   "aliases": [
+    "Hand tamper",
+    "Hand rammer",
+    "Earth tamper",
+    "Soil tamper"
+   ]
+  },
+  {
+   "answer": "Digging stick",
+   "tier": 5,
+   "aliases": [
+    "Yam stick"
+   ]
+  },
+  {
    "answer": "Upholstery hammer",
    "tier": 5
   },
@@ -3063,7 +3085,9 @@
     "Post rammer",
     "Post knocker",
     "Fence post driver",
-    "Post pounder"
+    "Post pounder",
+    "Star picket driver",
+    "Picket driver"
    ]
   },
   {
@@ -3322,6 +3346,22 @@
     "Skimming spatula",
     "Filling spatula"
    ]
+  },
+  {
+   "answer": "Woomera",
+   "tier": 5,
+   "aliases": [
+    "Spear-thrower",
+    "Woomerah"
+   ]
+  },
+  {
+   "answer": "Grinding stone",
+   "tier": 5
+  },
+  {
+   "answer": "Boomerang",
+   "tier": 5
   },
   {
    "answer": "Marlinspike",

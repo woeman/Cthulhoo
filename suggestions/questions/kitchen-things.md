@@ -6,7 +6,7 @@ Rules: Any appliance, utensil, piece of cookware, fitting or food you would find
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (2543 answers)
+## Accepted now (2548 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -119,7 +119,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Salamander grill
 - Aga — Range cooker
 - Lazy Susan
-- Hammer — Hammers | Carpenter's hammer
+- Hammer — Hammers | Carpenter's hammer | Hammer and sickle
 - Screwdriver — Screwdrivers | Flathead screwdriver | Flat screwdriver | Slotted screwdriver | Flat-blade screwdriver | Flathead | Slotted
 - Saw — Handsaw | Wood saw | Carpenter's saw
 - Spanner — Wrench | Spanners | Wrenches | Sanner
@@ -151,10 +151,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Scythe
 - Sickle — Reaping hook | Grass hook
 - Pickaxe — Pick | Pickax
-- Hatchet — Hand axe | Camp axe
+- Hatchet — Hand axe | Camp axe | Tomahawk | Tommy hawk | Stone axe
 - Machete — Panga | Bush knife | Cane knife | Bolo | Parang | Golok | Cutlass
 - Plane — Hand plane | Wood plane | Carpenter's plane | Bench plane
-- Rasp — Hoof rasp | Farrier's rasp
+- Rasp — Hoof rasp | Farrier's rasp | Rasp file
 - File — Metal file | Flat file | Half-round file | Bastard file | Mill file | Files | Hand file | Wood file
 - Whetstone — Sharpening stone | Oilstone | Water stone | Honing stone | Hone | Grindstone
 - Coping saw
@@ -751,7 +751,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pili nut — Pili
 - Soy nut — Soya nut | Roasted soybean | Roasted soybean nut
 
-### Tier 5: expert (1813)
+### Tier 5: expert (1818)
 
 - Cross-peen hammer — Cross pein hammer | Warrington hammer
 - Pin hammer
@@ -846,6 +846,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Digging bar — Spud bar | Digging iron
 - Sack truck — Hand truck | Sack barrow
 - Oil can — Pump oiler
+- Tamper — Hand tamper | Hand rammer | Earth tamper | Soil tamper
+- Digging stick — Yam stick
 - Upholstery hammer
 - Drywall hammer
 - Soft-faced hammer — Soft face hammer | Copper mallet | Rawhide mallet
@@ -949,7 +951,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Weeder — Daisy grubber | Dandelion weeder | Weeding tool | Patio knife
 - Lawn aerator — Aerator | Aerating fork | Hollow tine aerator
 - Garden sieve — Riddle | Soil sieve
-- Post driver — Post rammer | Post knocker | Fence post driver | Post pounder
+- Post driver — Post rammer | Post knocker | Fence post driver | Post pounder | Star picket driver | Picket driver
 - Pin vice — Pin vise | Hand vice
 - Spudger
 - Fid — Splicing fid
@@ -996,6 +998,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Podger
 - Feather edge
 - Plastering spatula — Skimming spatula | Filling spatula
+- Woomera — Spear-thrower | Woomerah
+- Grinding stone
+- Boomerang
 - Marlinspike — Marline spike
 - Caulking iron — Caulking chisel | Making iron | Reaming iron
 - Croze — Crozer | Croze iron

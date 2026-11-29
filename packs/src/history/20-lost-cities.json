@@ -1691,7 +1691,8 @@
    "answer": "Yinxu",
    "aliases": [
     "Ruins of Yin",
-    "Ancient Yinxu"
+    "Ancient Yinxu",
+    "Anyang"
    ],
    "tier": 4
   },
@@ -2149,6 +2150,14 @@
     "Huacas del Sol y de la Luna"
    ],
    "tier": 4
+  },
+  {
+   "answer": "Bactra",
+   "aliases": [
+    "Ancient Bactra"
+   ],
+   "tier": 4,
+   "lore": "The ancient capital of Bactria, whose walls stand in ruins beside Balkh."
   },
   {
    "answer": "Piedras Negras",
@@ -4047,6 +4056,123 @@
    "tier": 5
   },
   {
+   "answer": "Amri",
+   "tier": 5,
+   "lore": "A town of the Indus valley on the river in Sindh, lived in before Mohenjo-daro was built."
+  },
+  {
+   "answer": "Mrauk U",
+   "aliases": [
+    "Mrohaung"
+   ],
+   "tier": 5,
+   "lore": "The ruined royal city of Arakan, in western Myanmar."
+  },
+  {
+   "answer": "Old Kandahar",
+   "aliases": [
+    "Shahr-i Kuhna"
+   ],
+   "tier": 5,
+   "lore": "The walled city that Kandahar grew out of, now ruins beside it."
+  },
+  {
+   "answer": "Shubat-Enlil",
+   "aliases": [
+    "Tell Leilan"
+   ],
+   "tier": 5,
+   "lore": "A city of Assyria's king Shamshi-Adad, buried under a Syrian mound."
+  },
+  {
+   "answer": "Alalakh",
+   "aliases": [
+    "Tell Atchana"
+   ],
+   "tier": 5,
+   "lore": "A Bronze Age city state on the Orontes, in what is now Turkey."
+  },
+  {
+   "answer": "Atlit Yam",
+   "tier": 5,
+   "lore": "A stone-age village drowned off the coast of Israel."
+  },
+  {
+   "answer": "Olous",
+   "tier": 5,
+   "lore": "A Cretan city that slid beneath the sea off Elounda."
+  },
+  {
+   "answer": "Helike",
+   "aliases": [
+    "Helice",
+    "Heliki"
+   ],
+   "tier": 5,
+   "lore": "A Greek city swallowed by an earthquake and a flood in 373 BC, and found again in 2001."
+  },
+  {
+   "answer": "Kekova",
+   "aliases": [
+    "Dolichiste",
+    "Kekova sunken city"
+   ],
+   "tier": 5,
+   "lore": "A Lycian town half sunk by earthquakes, its walls still visible under the water."
+  },
+  {
+   "answer": "Loropéni",
+   "aliases": [
+    "Ruins of Loropéni"
+   ],
+   "tier": 5,
+   "lore": "Stone-walled ruins in Burkina Faso, a thousand years old."
+  },
+  {
+   "answer": "Shi Cheng",
+   "aliases": [
+    "Lion City",
+    "Lion City of Qiandao Lake"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "Founded under the Han, drowned by a dam in 1959: more flooded than fallen. The deep is being lenient."
+    }
+   ]
+  },
+  {
+   "answer": "Thinis",
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "Egypt's first capital was real, but nobody has found its ruins yet. The deep is being lenient."
+    }
+   ]
+  },
+  {
+   "answer": "Itjtawy",
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "The Middle Kingdom's capital was real, but it is still waiting to be found. The deep is being lenient."
+    }
+   ]
+  },
+  {
+   "answer": "Budj Bim",
+   "aliases": [
+    "Budj Bim stone houses",
+    "Lake Condah"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "Stone houses and eel traps older than the pyramids: more village than city. The deep is being lenient."
+    }
+   ]
+  },
+  {
    "answer": "Sybaris",
    "aliases": [
     "Ancient Sybaris"
@@ -4126,7 +4252,9 @@
     "Ancient Agartha",
     "Ancient Zerzura",
     "Ancient Paititi",
-    "Ancient Kumari Kandam"
+    "Ancient Kumari Kandam",
+    "Ophir",
+    "Hyperborea"
    ],
    "reason": "A place of legend, never found."
   },
@@ -4165,7 +4293,8 @@
     "Gomorrah",
     "Sodom and Gomorrah",
     "Ancient Sodom",
-    "Ancient Gomorrah"
+    "Ancient Gomorrah",
+    "Tarshish"
    ],
    "reason": "A city of the Bible whose site has never been firmly identified."
   },
@@ -4186,7 +4315,12 @@
     "Kadath",
     "Innsmouth",
     "Arkham",
-    "Nameless City"
+    "Nameless City",
+    "Plateau of Leng",
+    "Ib",
+    "Ulthar",
+    "Celephaïs",
+    "Dylath-Leen"
    ],
    "reason": "From H. P. Lovecraft's stories, not from history."
   },
@@ -4218,7 +4352,8 @@
     "Ancient Shangri-La",
     "Ancient King's Landing",
     "Ancient Valyria",
-    "Ancient Old Valyria"
+    "Ancient Old Valyria",
+    "King Solomon's Mines"
    ],
    "reason": "A city of fiction."
   },
@@ -4379,7 +4514,8 @@
     "Ancient Balkh",
     "Ancient Herat",
     "Ancient Ghazni",
-    "Ancient Khiva"
+    "Ancient Khiva",
+    "Hue"
    ],
    "reason": "Still a living city, ruins and all."
   },
@@ -4460,7 +4596,10 @@
     "Ancient Moray",
     "Ancient Sphinx",
     "Ancient Great Sphinx",
-    "Ancient Tara"
+    "Ancient Tara",
+    "Wat Phou",
+    "Banteay Srei",
+    "Preah Khan"
    ],
    "reason": "A monument or temple, not a city."
   },
@@ -4586,7 +4725,9 @@
     "Ancient Mistra",
     "Ancient Medina Azahara",
     "Ancient Madinat al-Zahra",
-    "Ancient Old Goa"
+    "Ancient Old Goa",
+    "Port Arthur",
+    "Port Royal"
    ],
    "reason": "Built or abandoned too late to count as ancient here."
   },
@@ -4724,7 +4865,10 @@
     "Ancient Arabia",
     "Ancient Ethiopia",
     "Ancient Peru",
-    "Ancient Vietnam"
+    "Ancient Vietnam",
+    "Majapahit",
+    "Srivijaya",
+    "Funan"
    ],
    "reason": "A civilisation, people or land, not a city. Name one of its cities."
   },
@@ -4813,6 +4957,25 @@
     "Ancient Skellig Michael"
    ],
    "reason": "A monastery, not a city."
+  },
+  {
+   "answer": "Uluru",
+   "aliases": [
+    "Ayers Rock",
+    "Kata Tjuta"
+   ],
+   "reason": "A sacred rock, far older than any city, and never one."
+  },
+  {
+   "answer": "Yonaguni Monument",
+   "aliases": [
+    "Yonaguni"
+   ],
+   "reason": "Stepped rocks under the sea off Japan. Most geologists say the sea cut them, not people."
+  },
+  {
+   "answer": "Bimini Road",
+   "reason": "A line of stones off the Bahamas that some call Atlantis's road. Geologists call it beach rock."
   }
  ],
  "decoys": [
